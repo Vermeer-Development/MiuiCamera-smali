@@ -214,12 +214,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -776,10 +775,10 @@
 
     if-eqz v1, :cond_0
 
+    const/4 p0, 0x0
+
     .line 5
     monitor-exit v0
-
-    const/4 p0, 0x0
 
     return-object p0
 
@@ -1031,7 +1030,7 @@
     :try_end_1
     .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
@@ -1040,7 +1039,6 @@
 
     invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
 
-    :goto_0
     return-void
 
     :catchall_0

@@ -146,11 +146,11 @@
 
     invoke-virtual {p1, v3}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
     const v3, 0x7f060b2e
 
-    invoke-virtual {p1, v3, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v3, v0}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -196,11 +196,11 @@
 
     iget-object p1, p0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
 
-    sget-object v3, LY/d;->c:LY/d;
+    sget-object v3, La0/d;->c:La0/d;
 
     const v4, 0x7f060b31
 
-    invoke-virtual {v3, v4, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v3, v4, v0}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -249,11 +249,11 @@
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setFocusable(Z)V
 
-    new-instance v3, LK2/j;
+    new-instance v3, LP2/a;
 
-    const/4 v4, 0x1
+    const/4 v4, 0x3
 
-    invoke-direct {v3, p0, v4}, LK2/j;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p0, v4}, LP2/a;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v3}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -427,9 +427,9 @@
 
     iget-object v1, p0, Lcom/android/camera/ui/DollyProcessView;->k:Landroid/animation/ValueAnimator;
 
-    new-instance v2, LHa/a;
+    new-instance v2, LJa/e;
 
-    invoke-direct {v2, p0, v0}, LHa/a;-><init>(Landroid/view/View;I)V
+    invoke-direct {v2, p0, v0}, LJa/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
@@ -443,7 +443,7 @@
 
     iget-object v0, p0, Lcom/android/camera/ui/DollyProcessView;->k:Landroid/animation/ValueAnimator;
 
-    invoke-static {v0}, LBf/a;->s(Landroid/animation/ValueAnimator;)V
+    invoke-static {v0}, LA/b;->r(Landroid/animation/ValueAnimator;)V
 
     iget-object p0, p0, Lcom/android/camera/ui/DollyProcessView;->k:Landroid/animation/ValueAnimator;
 
@@ -504,13 +504,13 @@
 
     check-cast v0, Lcom/android/camera/features/mode/cinematic/FragmentCinematicDollyProcess;
 
-    invoke-virtual {v0}, Lcom/android/camera/features/mode/cinematic/FragmentCinematicDollyProcess;->Wc()Z
+    invoke-virtual {v0}, Lcom/android/camera/features/mode/cinematic/FragmentCinematicDollyProcess;->id()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
@@ -527,7 +527,7 @@
 
     if-ne p1, v0, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     const/4 v0, -0x1
@@ -552,25 +552,25 @@
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LV3/d;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v3, La2/c;
+    new-instance v3, Lcom/android/camera/features/mode/capture/h;
 
-    const/4 v4, 0x6
+    const/4 v4, 0x3
 
-    invoke-direct {v3, v4}, La2/c;-><init>(I)V
+    invoke-direct {v3, v4}, Lcom/android/camera/features/mode/capture/h;-><init>(I)V
 
     invoke-virtual {p1, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/w;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/w;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v3, Lcom/android/camera/features/mode/cinematic/i;
+    new-instance v3, Lcom/android/camera/features/mode/cinematic/m;
 
-    invoke-direct {v3, v0, v1, v2}, Lcom/android/camera/features/mode/cinematic/i;-><init>(FFF)V
+    invoke-direct {v3, v0, v1, v2}, Lcom/android/camera/features/mode/cinematic/m;-><init>(FFF)V
 
     invoke-virtual {p1, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -595,25 +595,25 @@
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LV3/d;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v3, La2/c;
+    new-instance v3, Lcom/android/camera/features/mode/capture/h;
 
-    const/4 v4, 0x6
+    const/4 v4, 0x3
 
-    invoke-direct {v3, v4}, La2/c;-><init>(I)V
+    invoke-direct {v3, v4}, Lcom/android/camera/features/mode/capture/h;-><init>(I)V
 
     invoke-virtual {p1, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/w;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/w;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v3, Lcom/android/camera/features/mode/cinematic/i;
+    new-instance v3, Lcom/android/camera/features/mode/cinematic/m;
 
-    invoke-direct {v3, v0, v1, v2}, Lcom/android/camera/features/mode/cinematic/i;-><init>(FFF)V
+    invoke-direct {v3, v0, v1, v2}, Lcom/android/camera/features/mode/cinematic/m;-><init>(FFF)V
 
     invoke-virtual {p1, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -622,99 +622,98 @@
     invoke-virtual {p0}, Lcom/android/camera/ui/DollyProcessView;->b()V
 
     :cond_4
+    :goto_1
     return-void
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 23
+    .locals 21
 
     move-object/from16 v0, p0
 
-    move-object/from16 v9, p1
+    iget v9, v0, Lcom/android/camera/ui/DollyProcessView;->o:I
 
-    iget v10, v0, Lcom/android/camera/ui/DollyProcessView;->o:I
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v1
 
     int-to-float v2, v1
 
-    const/high16 v11, 0x40000000    # 2.0f
+    const/high16 v10, 0x40000000    # 2.0f
 
-    div-float/2addr v2, v11
+    div-float/2addr v2, v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v3
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
-    move-result v12
+    move-result v11
 
-    iget v13, v0, Lcom/android/camera/ui/DollyProcessView;->b:I
+    iget v12, v0, Lcom/android/camera/ui/DollyProcessView;->b:I
 
     iget v4, v0, Lcom/android/camera/ui/DollyProcessView;->e:I
 
     int-to-float v5, v4
 
-    div-float v14, v5, v11
+    div-float v13, v5, v10
 
-    sget-object v6, LY/d;->c:LY/d;
+    sget-object v6, La0/d;->c:La0/d;
 
     const v7, 0x7f060b41
 
     const/4 v8, 0x1
 
-    invoke-virtual {v6, v7, v8}, LY/d;->a(IZ)I
+    invoke-virtual {v6, v7, v8}, La0/d;->a(IZ)I
 
     move-result v6
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v7
 
-    const-class v15, Lf0/s0;
+    const-class v14, Lh0/y0;
 
-    invoke-virtual {v7, v15}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v7, v14}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v7
 
-    check-cast v7, Lf0/s0;
+    check-cast v7, Lh0/y0;
 
-    invoke-virtual {v7}, Lf0/s0;->b()I
+    invoke-virtual {v7}, Lh0/y0;->b()I
 
     move-result v7
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
-    move-result v15
+    move-result v14
 
-    if-nez v15, :cond_1
+    if-nez v14, :cond_1
 
-    const/4 v15, 0x4
+    const/4 v14, 0x4
 
-    if-eq v7, v15, :cond_0
+    if-eq v7, v14, :cond_0
 
     goto :goto_0
 
     :cond_0
-    sget-boolean v7, Ls0/e;->n:Z
+    sget-boolean v7, Lu0/d;->n:Z
 
     if-nez v7, :cond_2
 
-    sget-object v7, LY/a;->f:LY/a;
+    sget-object v7, La0/a;->f:La0/a;
 
-    iget-boolean v7, v7, LY/a;->b:Z
+    iget-boolean v7, v7, La0/a;->b:Z
 
     if-nez v7, :cond_2
 
     :cond_1
-    sget-object v6, LY/d;->c:LY/d;
+    sget-object v6, La0/d;->c:La0/d;
 
     const v7, 0x7f060b42
 
-    invoke-virtual {v6, v7, v8}, LY/d;->a(IZ)I
+    invoke-virtual {v6, v7, v8}, La0/d;->a(IZ)I
 
     move-result v6
 
@@ -724,25 +723,27 @@
 
     int-to-float v1, v3
 
-    div-float/2addr v1, v11
+    div-float/2addr v1, v10
 
-    int-to-float v15, v13
+    int-to-float v14, v12
 
-    mul-float/2addr v2, v15
+    mul-float/2addr v2, v14
 
-    sub-float v16, v1, v2
+    sub-float v15, v1, v2
 
-    sub-int v3, v13, v4
+    sub-int v3, v12, v4
 
     int-to-float v3, v3
 
-    div-float/2addr v3, v11
+    div-float/2addr v3, v10
 
-    add-float v7, v16, v3
+    add-float v7, v15, v3
 
     const/4 v8, 0x0
 
     sub-float/2addr v7, v8
+
+    move/from16 v16, v8
 
     iget v8, v0, Lcom/android/camera/ui/DollyProcessView;->f:I
 
@@ -750,62 +751,71 @@
 
     sub-float/2addr v7, v8
 
-    move/from16 v18, v14
+    move/from16 v17, v10
 
-    sub-int v14, v12, v4
+    sub-int v10, v11, v4
 
-    int-to-float v14, v14
+    int-to-float v10, v10
 
-    div-float/2addr v14, v11
+    div-float v10, v10, v17
 
-    sub-float/2addr v14, v8
+    sub-float/2addr v10, v8
 
     add-float/2addr v1, v2
 
     sub-float/2addr v1, v3
 
-    const/4 v2, 0x0
+    add-float v1, v1, v16
 
-    add-float/2addr v1, v2
+    add-float/2addr v1, v8
 
-    add-float v3, v1, v8
+    add-int v2, v11, v4
 
-    add-int v1, v12, v4
+    int-to-float v2, v2
 
-    int-to-float v1, v1
+    div-float v2, v2, v17
 
-    div-float/2addr v1, v11
+    add-float/2addr v2, v8
 
-    add-float/2addr v8, v1
+    iget v3, v0, Lcom/android/camera/ui/DollyProcessView;->g:F
 
-    iget v1, v0, Lcom/android/camera/ui/DollyProcessView;->g:F
+    const/high16 v8, -0x40800000    # -1.0f
 
-    const/high16 v2, -0x40800000    # -1.0f
+    cmpl-float v3, v3, v8
 
-    cmpl-float v1, v1, v2
+    if-nez v3, :cond_3
 
-    if-nez v1, :cond_3
+    move/from16 v3, v17
 
-    invoke-static {v3, v7, v11, v7}, LA/X;->d(FFFF)F
+    invoke-static {v1, v7, v3, v7}, LC3/A2;->a(FFFF)F
 
-    move-result v1
+    move-result v8
 
-    iput v1, v0, Lcom/android/camera/ui/DollyProcessView;->g:F
+    iput v8, v0, Lcom/android/camera/ui/DollyProcessView;->g:F
 
-    iput v1, v0, Lcom/android/camera/ui/DollyProcessView;->h:F
+    iput v8, v0, Lcom/android/camera/ui/DollyProcessView;->h:F
+
+    goto :goto_1
 
     :cond_3
-    invoke-static {v8, v14, v11, v14}, LA/X;->d(FFFF)F
+    move/from16 v3, v17
 
-    move-result v17
+    :goto_1
+    invoke-static {v2, v10, v3, v10}, LC3/A2;->a(FFFF)F
 
-    const/high16 v1, 0x41000000    # 8.0f
+    move-result v16
 
-    div-float v19, v5, v1
+    const/high16 v3, 0x41000000    # 8.0f
 
-    const/16 v1, 0x2d
+    div-float v18, v5, v3
 
-    int-to-double v1, v1
+    const/16 v3, 0x2d
+
+    move v5, v1
+
+    move v8, v2
+
+    int-to-double v1, v3
 
     invoke-static {v1, v2}, Ljava/lang/Math;->tan(D)D
 
@@ -813,7 +823,7 @@
 
     double-to-float v1, v1
 
-    div-float v20, v19, v1
+    div-float v19, v18, v1
 
     iget-boolean v1, v0, Lcom/android/camera/ui/DollyProcessView;->p:Z
 
@@ -821,7 +831,7 @@
 
     iget v1, v0, Lcom/android/camera/ui/DollyProcessView;->h:F
 
-    sub-float v1, v1, v20
+    sub-float v1, v1, v19
 
     iput v1, v0, Lcom/android/camera/ui/DollyProcessView;->h:F
 
@@ -830,215 +840,228 @@
 
     const/high16 v2, 0x41200000    # 10.0f
 
-    add-float v21, v1, v2
+    add-float v20, v1, v2
 
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    move-result v5
+    move-result v1
 
-    iget-object v1, v0, Lcom/android/camera/ui/DollyProcessView;->a:Landroid/graphics/Paint;
+    iget-object v2, v0, Lcom/android/camera/ui/DollyProcessView;->a:Landroid/graphics/Paint;
 
-    invoke-virtual {v1, v6}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v2, v6}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget-object v1, v0, Lcom/android/camera/ui/DollyProcessView;->a:Landroid/graphics/Paint;
+    iget-object v2, v0, Lcom/android/camera/ui/DollyProcessView;->a:Landroid/graphics/Paint;
 
-    sget-object v2, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
+    sget-object v3, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
-    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    iget v1, v0, Lcom/android/camera/ui/DollyProcessView;->f:I
+    iget v2, v0, Lcom/android/camera/ui/DollyProcessView;->f:I
 
-    mul-int/lit8 v1, v1, 0x2
+    mul-int/lit8 v2, v2, 0x2
 
-    add-int/2addr v1, v4
+    add-int/2addr v2, v4
 
-    int-to-float v1, v1
+    int-to-float v2, v2
 
-    div-float v22, v1, v11
+    const/high16 v17, 0x40000000    # 2.0f
 
-    iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->a:Landroid/graphics/Paint;
+    div-float v6, v2, v17
 
-    move-object/from16 v1, p1
+    move v2, v8
+
+    iget-object v8, v0, Lcom/android/camera/ui/DollyProcessView;->a:Landroid/graphics/Paint;
+
+    move v4, v5
+
+    move v5, v2
 
     move v2, v7
 
-    move v4, v3
+    move v7, v6
 
-    move v3, v14
+    move v3, v10
 
-    move v14, v5
+    move v10, v1
 
-    move v5, v8
-
-    move-object v8, v6
-
-    move/from16 v6, v22
-
-    move/from16 v7, v22
+    move-object/from16 v1, p1
 
     invoke-virtual/range {v1 .. v8}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual {v9, v14}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v1, v10}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    iget-boolean v1, v0, Lcom/android/camera/ui/DollyProcessView;->p:Z
+    iget-boolean v2, v0, Lcom/android/camera/ui/DollyProcessView;->p:Z
 
-    if-eqz v1, :cond_5
+    if-eqz v2, :cond_5
 
     iget v4, v0, Lcom/android/camera/ui/DollyProcessView;->h:F
 
-    sub-float v2, v4, v20
+    sub-float v2, v4, v19
 
-    sub-float v7, v17, v19
+    sub-float v3, v16, v18
+
+    iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
+
+    move/from16 v5, v16
+
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    move/from16 v16, v3
+
+    move v3, v5
+
+    iget v2, v0, Lcom/android/camera/ui/DollyProcessView;->h:F
+
+    sub-float v4, v2, v19
+
+    add-float v5, v3, v18
 
     iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
 
     move-object/from16 v1, p1
 
-    move v3, v7
-
-    move/from16 v5, v17
-
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    iget v2, v0, Lcom/android/camera/ui/DollyProcessView;->h:F
+    move v7, v5
 
-    sub-float v4, v2, v20
-
-    add-float v8, v17, v19
+    sub-float v2, v20, v19
 
     iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
 
-    move/from16 v3, v17
+    move v5, v3
 
-    move v5, v8
+    move/from16 v3, v16
+
+    move/from16 v4, v20
 
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    sub-float v14, v21, v20
+    move v3, v4
+
+    move v4, v2
+
+    move v2, v3
+
+    move v3, v5
 
     iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
 
-    move v2, v14
-
-    move v3, v7
-
-    move/from16 v4, v21
-
-    move/from16 v5, v17
+    move v5, v7
 
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
-
-    move/from16 v2, v21
-
-    move/from16 v3, v17
-
-    move v4, v14
-
-    move v5, v8
-
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_1
-
-    :cond_5
-    iget v4, v0, Lcom/android/camera/ui/DollyProcessView;->h:F
-
-    add-float v2, v4, v20
-
-    sub-float v7, v17, v19
-
-    iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
-
-    move-object/from16 v1, p1
-
-    move v3, v7
-
-    move/from16 v5, v17
-
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    iget v2, v0, Lcom/android/camera/ui/DollyProcessView;->h:F
-
-    add-float v4, v2, v20
-
-    add-float v8, v17, v19
-
-    iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
-
-    move/from16 v3, v17
-
-    move v5, v8
-
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    add-float v14, v21, v20
-
-    iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
-
-    move v2, v14
-
-    move v3, v7
-
-    move/from16 v4, v21
-
-    move/from16 v5, v17
-
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
-
-    move/from16 v2, v21
-
-    move/from16 v3, v17
-
-    move v4, v14
-
-    move v5, v8
-
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    :goto_1
-    const/4 v1, 0x0
-
-    int-to-float v1, v1
-
-    add-float v1, v16, v1
-
-    mul-int/2addr v13, v10
-
-    int-to-float v2, v13
-
-    add-float v16, v16, v2
-
-    const/4 v2, -0x1
-
-    if-eq v10, v2, :cond_7
-
-    if-nez v10, :cond_6
 
     goto :goto_2
 
-    :cond_6
-    move/from16 v1, v16
+    :cond_5
+    move/from16 v3, v16
+
+    move/from16 v7, v20
+
+    iget v4, v0, Lcom/android/camera/ui/DollyProcessView;->h:F
+
+    add-float v2, v4, v19
+
+    sub-float v16, v3, v18
+
+    iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
+
+    move-object/from16 v1, p1
+
+    move v5, v3
+
+    move/from16 v3, v16
+
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    move v3, v5
+
+    iget v2, v0, Lcom/android/camera/ui/DollyProcessView;->h:F
+
+    add-float v4, v2, v19
+
+    add-float v5, v3, v18
+
+    iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
+
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    move v8, v5
+
+    add-float v2, v7, v19
+
+    iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
+
+    move v5, v3
+
+    move v4, v7
+
+    move/from16 v3, v16
+
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    move v3, v4
+
+    move v4, v2
+
+    move v2, v3
+
+    move v3, v5
+
+    iget-object v6, v0, Lcom/android/camera/ui/DollyProcessView;->j:Landroid/graphics/Paint;
+
+    move v5, v8
+
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     :goto_2
-    div-float/2addr v15, v11
+    const/4 v2, 0x0
 
-    add-float/2addr v15, v1
+    int-to-float v2, v2
 
-    int-to-float v1, v12
+    add-float/2addr v2, v15
 
-    div-float/2addr v1, v11
+    mul-int/2addr v12, v9
 
-    iget-object v2, v0, Lcom/android/camera/ui/DollyProcessView;->i:Landroid/graphics/Paint;
+    int-to-float v3, v12
 
-    move/from16 v5, v18
+    add-float/2addr v15, v3
 
-    invoke-virtual {v9, v15, v1, v5, v2}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    const/4 v3, -0x1
+
+    if-eq v9, v3, :cond_8
+
+    if-nez v9, :cond_6
+
+    :goto_3
+    const/high16 v17, 0x40000000    # 2.0f
+
+    goto :goto_4
+
+    :cond_6
+    move v2, v15
+
+    goto :goto_3
+
+    :goto_4
+    div-float v14, v14, v17
+
+    add-float/2addr v14, v2
+
+    int-to-float v2, v11
+
+    div-float v2, v2, v17
+
+    iget-object v3, v0, Lcom/android/camera/ui/DollyProcessView;->i:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, v14, v2, v13, v3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    goto :goto_5
 
     :cond_7
+    move-object/from16 v1, p1
+
+    :cond_8
+    :goto_5
     invoke-super/range {p0 .. p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
     return-void
@@ -1121,7 +1144,7 @@
 
     iget v3, p0, Lcom/android/camera/ui/DollyProcessView;->b:I
 
-    invoke-static {v2, v3, p2, v1}, LFa/b;->b(IIII)I
+    invoke-static {v2, v3, p2, v1}, LC/g2;->c(IIII)I
 
     move-result v1
 
@@ -1248,7 +1271,7 @@
 
     iget v0, p0, Lcom/android/camera/ui/DollyProcessView;->c:I
 
-    invoke-static {v0, v2, v4, v3}, LA/y3;->b(IIII)I
+    invoke-static {v0, v2, v4, v3}, LC/s2;->c(IIII)I
 
     move-result v0
 

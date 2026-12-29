@@ -2,32 +2,36 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LH7/d;
+
+# static fields
+.field public static final a:[Ljava/lang/String;
 
 
-# virtual methods
-.method public final a(Ljava/lang/StringBuilder;)Ljava/lang/StringBuilder;
-    .locals 1
+# direct methods
+.method static constructor <clinit>()V
+    .locals 8
 
-    sget-object p0, LH7/d;->a:LH7/d$a;
+    const-string v6, "update_download.diff_hash"
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-string v7, "update_download.apk_path"
 
-    sget-object p0, LH7/d$a;->b:Ljava/lang/String;
+    const-string v0, "update_download.package_name"
 
-    const-string v0, "NoMadrid"
+    const-string v1, "update_download.download_id"
 
-    invoke-virtual {v0, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    const-string v2, "update_download.version_code"
 
-    move-result p0
+    const-string v3, "update_download.apk_url"
 
-    if-eqz p0, :cond_0
+    const-string v4, "update_download.apk_hash"
 
-    const-string p0, "_m"
+    const-string v5, "update_download.diff_url"
 
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    filled-new-array/range {v0 .. v7}, [Ljava/lang/String;
 
-    :cond_0
-    return-object p1
+    move-result-object v0
+
+    sput-object v0, LH7/e;->a:[Ljava/lang/String;
+
+    return-void
 .end method

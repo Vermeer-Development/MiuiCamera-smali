@@ -35,12 +35,11 @@
 
     invoke-interface {p0, p1}, Landroidx/core/internal/view/SupportMenu;->setGroupDividerEnabled(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p0, p1}, Landroidx/core/view/MenuCompat$Api28Impl;->setGroupDividerEnabled(Landroid/view/Menu;Z)V
 
-    :goto_0
     return-void
 .end method
 

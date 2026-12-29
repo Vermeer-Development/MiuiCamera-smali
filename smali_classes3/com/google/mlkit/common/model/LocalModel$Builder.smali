@@ -110,7 +110,7 @@
 
     invoke-static {v1, v0}, Lcom/google/android/gms/common/internal/Preconditions;->checkArgument(ZLjava/lang/Object;)V
 
-    new-instance v0, Lcom/google/mlkit/common/model/LocalModel;
+    new-instance v2, Lcom/google/mlkit/common/model/LocalModel;
 
     iget-object v3, p0, Lcom/google/mlkit/common/model/LocalModel$Builder;->zza:Ljava/lang/String;
 
@@ -122,11 +122,9 @@
 
     const/4 v7, 0x0
 
-    move-object v2, v0
-
     invoke-direct/range {v2 .. v7}, Lcom/google/mlkit/common/model/LocalModel;-><init>(Ljava/lang/String;Ljava/lang/String;Landroid/net/Uri;ZLcom/google/mlkit/common/model/zzc;)V
 
-    return-object v0
+    return-object v2
 .end method
 
 .method public setAbsoluteFilePath(Ljava/lang/String;)Lcom/google/mlkit/common/model/LocalModel$Builder;

@@ -44,7 +44,7 @@
     .line 2
     iput p1, p0, Landroidx/emoji2/text/flatbuffer/Struct;->bb_pos:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
@@ -52,6 +52,5 @@
     .line 3
     iput p1, p0, Landroidx/emoji2/text/flatbuffer/Struct;->bb_pos:I
 
-    :goto_0
     return-void
 .end method

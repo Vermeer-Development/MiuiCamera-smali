@@ -28,7 +28,7 @@
         "signal",
         "(Landroidx/room/RoomDatabase;Landroidx/sqlite/db/SupportSQLiteQuery;ZLandroid/os/CancellationSignal;)Landroid/database/Cursor;",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
-        "Lkf/A;",
+        "Lnf/x;",
         "dropFtsSyncTriggers",
         "(Landroidx/sqlite/db/SupportSQLiteDatabase;)V",
         "",
@@ -75,7 +75,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {}, LAe/b;->i()Lmf/b;
+    invoke-static {}, LA/b;->k()Lpf/b;
 
     move-result-object v0
 
@@ -105,7 +105,7 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v3}, Lpf/b;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
@@ -115,19 +115,19 @@
     goto :goto_2
 
     :cond_0
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object v2, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     const/4 v2, 0x0
 
-    invoke-static {v1, v2}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v2}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    invoke-static {v0}, LAe/b;->c(Lmf/b;)Lmf/b;
+    invoke-static {v0}, LA/b;->h(Ljava/util/List;)Lpf/b;
 
     move-result-object v0
 
-    invoke-virtual {v0, v4}, Lmf/b;->listIterator(I)Ljava/util/ListIterator;
+    invoke-virtual {v0, v4}, Lpf/b;->listIterator(I)Ljava/util/ListIterator;
 
     move-result-object v0
 
@@ -135,15 +135,15 @@
     :goto_1
     move-object v1, v0
 
-    check-cast v1, Lmf/b$b;
+    check-cast v1, Lpf/b$b;
 
-    invoke-virtual {v1}, Lmf/b$b;->hasNext()Z
+    invoke-virtual {v1}, Lpf/b$b;->hasNext()Z
 
     move-result v2
 
     if-eqz v2, :cond_2
 
-    invoke-virtual {v1}, Lmf/b$b;->next()Ljava/lang/Object;
+    invoke-virtual {v1}, Lpf/b$b;->next()Ljava/lang/Object;
 
     move-result-object v1
 
@@ -155,7 +155,7 @@
 
     const-string/jumbo v2, "room_fts_content_sync_"
 
-    invoke-static {v1, v2, v4}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v1, v2, v4}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v2
 
@@ -183,7 +183,7 @@
     :catchall_1
     move-exception v0
 
-    invoke-static {v1, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v1, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
 .end method
@@ -232,13 +232,13 @@
 
     if-gtz v0, :cond_0
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     const/4 p1, 0x0
 
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     return-void
 
@@ -270,7 +270,7 @@
     :catchall_1
     move-exception v0
 
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
 .end method
@@ -413,7 +413,7 @@
 
     const-string v4, ", Foreign Key Constraint Index = "
 
-    invoke-static {v0, v3, v1, v4, v2}, LA3/h2;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v3, v1, v4, v2}, LAc/N;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v1, "\n"
 
@@ -520,7 +520,7 @@
 .end method
 
 .method public static final readVersion(Ljava/io/File;)I
-    .locals 8
+    .locals 7
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -537,14 +537,14 @@
 
     invoke-virtual {v0}, Ljava/io/FileInputStream;->getChannel()Ljava/nio/channels/FileChannel;
 
-    move-result-object p0
+    move-result-object v1
 
-    const/4 v0, 0x4
+    const/4 p0, 0x4
 
     :try_start_0
-    invoke-static {v0}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+    invoke-static {p0}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
 
-    move-result-object v7
+    move-result-object v0
 
     const-wide/16 v4, 0x4
 
@@ -552,61 +552,61 @@
 
     const-wide/16 v2, 0x3c
 
-    move-object v1, p0
-
     invoke-virtual/range {v1 .. v6}, Ljava/nio/channels/FileChannel;->tryLock(JJZ)Ljava/nio/channels/FileLock;
 
-    const-wide/16 v1, 0x3c
+    const-wide/16 v2, 0x3c
 
-    invoke-virtual {p0, v1, v2}, Ljava/nio/channels/FileChannel;->position(J)Ljava/nio/channels/FileChannel;
+    invoke-virtual {v1, v2, v3}, Ljava/nio/channels/FileChannel;->position(J)Ljava/nio/channels/FileChannel;
 
-    invoke-virtual {p0, v7}, Ljava/nio/channels/FileChannel;->read(Ljava/nio/ByteBuffer;)I
+    invoke-virtual {v1, v0}, Ljava/nio/channels/FileChannel;->read(Ljava/nio/ByteBuffer;)I
 
-    move-result v1
+    move-result v2
 
-    if-ne v1, v0, :cond_0
+    if-ne v2, p0, :cond_0
 
-    invoke-virtual {v7}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    invoke-virtual {v7}, Ljava/nio/ByteBuffer;->getInt()I
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->getInt()I
 
-    move-result v0
+    move-result p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
-    invoke-static {p0, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    return v0
+    return p0
 
     :catchall_0
     move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 
     :cond_0
     :try_start_1
-    new-instance v0, Ljava/io/IOException;
+    new-instance p0, Ljava/io/IOException;
 
-    const-string v1, "Bad database header, unable to read 4 bytes at offset 60"
+    const-string v0, "Bad database header, unable to read 4 bytes at offset 60"
 
-    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :goto_0
     :try_start_2
-    throw v0
+    throw p0
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
     :catchall_1
-    move-exception v1
+    move-exception v0
 
-    invoke-static {p0, v0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v1, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    throw v1
+    throw v0
 .end method

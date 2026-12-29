@@ -40,7 +40,7 @@
 
     const-string v0, "onAnimationComplete: "
 
-    invoke-static {p1, v0}, LA/Q;->j(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LAc/N;->e(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 

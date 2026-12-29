@@ -156,11 +156,11 @@
     const/4 v0, 0x1
 
     :goto_1
-    const-string v1, "passive location requests must have an explicit minimum update interval"
+    const-string/jumbo v1, "passive location requests must have an explicit minimum update interval"
 
     invoke-static {v0, v1}, Landroidx/core/util/Preconditions;->checkState(ZLjava/lang/String;)V
 
-    new-instance v0, Landroidx/core/location/LocationRequestCompat;
+    new-instance v2, Landroidx/core/location/LocationRequestCompat;
 
     iget-wide v3, p0, Landroidx/core/location/LocationRequestCompat$Builder;->mIntervalMillis:J
 
@@ -170,9 +170,9 @@
 
     iget v8, p0, Landroidx/core/location/LocationRequestCompat$Builder;->mMaxUpdates:I
 
-    iget-wide v1, p0, Landroidx/core/location/LocationRequestCompat$Builder;->mMinUpdateIntervalMillis:J
+    iget-wide v0, p0, Landroidx/core/location/LocationRequestCompat$Builder;->mMinUpdateIntervalMillis:J
 
-    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v0, v1, v3, v4}, Ljava/lang/Math;->min(JJ)J
 
     move-result-wide v9
 
@@ -180,11 +180,9 @@
 
     iget-wide v12, p0, Landroidx/core/location/LocationRequestCompat$Builder;->mMaxUpdateDelayMillis:J
 
-    move-object v2, v0
-
     invoke-direct/range {v2 .. v13}, Landroidx/core/location/LocationRequestCompat;-><init>(JIJIJFJ)V
 
-    return-object v0
+    return-object v2
 .end method
 
 .method public clearMinUpdateIntervalMillis()Landroidx/core/location/LocationRequestCompat$Builder;

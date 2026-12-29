@@ -235,7 +235,7 @@
 .end method
 
 .method private static retrieveLogicalCameraId(Landroid/hardware/camera2/CaptureRequest;)Ljava/lang/String;
-    .locals 3
+    .locals 4
 
     :try_start_0
     const-class v0, Landroid/hardware/camera2/CaptureRequest;
@@ -244,7 +244,9 @@
 
     const/4 v2, 0x0
 
-    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v3, v2, [Ljava/lang/Class;
+
+    invoke-virtual {v0, v1, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v0
 
@@ -254,7 +256,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
-    invoke-virtual {v0, p0, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v1, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v0, p0, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -404,27 +408,27 @@
 
     .line 6
     :try_start_1
-    sget-object v18, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+    sget-object v12, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
-    sget-object v22, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
+    sget-object v16, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
 
     const-class v19, Ljava/lang/String;
 
-    move-object/from16 v12, v18
+    move-object v13, v12
 
-    move-object/from16 v13, v18
+    move-object v14, v12
 
-    move-object/from16 v14, v18
+    move-object v15, v12
 
-    move-object/from16 v15, v18
+    move-object/from16 v17, v12
 
-    move-object/from16 v16, v22
+    move-object/from16 v18, v12
 
-    move-object/from16 v17, v18
+    move-object/from16 v20, v16
 
-    move-object/from16 v20, v22
+    move-object/from16 v21, v16
 
-    move-object/from16 v21, v22
+    move-object/from16 v22, v16
 
     filled-new-array/range {v12 .. v22}, [Ljava/lang/Class;
 
@@ -505,21 +509,21 @@
     invoke-static {v0, v8}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     .line 12
-    sget-object v18, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+    sget-object v12, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
     sget-object v16, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
 
     const-class v19, Ljava/lang/String;
 
-    move-object/from16 v12, v18
+    move-object v13, v12
 
-    move-object/from16 v13, v18
+    move-object v14, v12
 
-    move-object/from16 v14, v18
+    move-object v15, v12
 
-    move-object/from16 v15, v18
+    move-object/from16 v17, v12
 
-    move-object/from16 v17, v18
+    move-object/from16 v18, v12
 
     filled-new-array/range {v12 .. v19}, [Ljava/lang/Class;
 
@@ -576,25 +580,25 @@
     :catch_1
     move-exception v0
 
-    goto/16 :goto_6
+    goto/16 :goto_8
 
     .line 17
     :cond_1
-    sget-object v18, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+    sget-object v12, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
     sget-object v16, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
 
     const-class v19, Ljava/lang/String;
 
-    move-object/from16 v12, v18
+    move-object v13, v12
 
-    move-object/from16 v13, v18
+    move-object v14, v12
 
-    move-object/from16 v14, v18
+    move-object v15, v12
 
-    move-object/from16 v15, v18
+    move-object/from16 v17, v12
 
-    move-object/from16 v17, v18
+    move-object/from16 v18, v12
 
     filled-new-array/range {v12 .. v19}, [Ljava/lang/Class;
 
@@ -651,31 +655,31 @@
     .line 22
     :cond_2
     :goto_1
-    sget-object v18, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+    sget-object v12, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
-    sget-object v24, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
+    sget-object v16, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
 
     const-class v19, Ljava/lang/String;
 
     sget-object v23, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
-    move-object/from16 v12, v18
+    move-object v13, v12
 
-    move-object/from16 v13, v18
+    move-object v14, v12
 
-    move-object/from16 v14, v18
+    move-object v15, v12
 
-    move-object/from16 v15, v18
+    move-object/from16 v17, v12
 
-    move-object/from16 v16, v24
+    move-object/from16 v18, v12
 
-    move-object/from16 v17, v18
+    move-object/from16 v20, v16
 
-    move-object/from16 v20, v24
+    move-object/from16 v21, v16
 
-    move-object/from16 v21, v24
+    move-object/from16 v22, v16
 
-    move-object/from16 v22, v24
+    move-object/from16 v24, v16
 
     filled-new-array/range {v12 .. v24}, [Ljava/lang/Class;
 
@@ -831,9 +835,9 @@
     :goto_5
     invoke-static {v8}, Lcom/xiaomi/protocol/ICustomCaptureResult;->getCameraMetaDataCopy(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v16
 
-    if-nez v6, :cond_7
+    if-nez v16, :cond_7
 
     .line 41
     sget-object v0, Lcom/xiaomi/protocol/ICustomCaptureResult;->TAG:Ljava/lang/String;
@@ -850,25 +854,25 @@
 
     .line 42
     :cond_7
-    sget v8, Landroid/os/Build$VERSION;->SDK_INT:I
+    sget v6, Landroid/os/Build$VERSION;->SDK_INT:I
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
 
     .line 43
-    const-string v9, "android.hardware.camera2.impl.PhysicalCaptureResultInfo"
+    const-string v8, "android.hardware.camera2.impl.PhysicalCaptureResultInfo"
 
-    if-gt v8, v7, :cond_8
+    if-gt v6, v7, :cond_8
 
     .line 44
     :try_start_3
-    invoke-static {v9}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-static {v8}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
-    move-result-object v7
+    move-result-object v6
 
     .line 45
-    invoke-static {v7, v11}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
+    invoke-static {v6, v11}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
 
-    move-result-object v22
+    move-result-object v17
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_1
 
@@ -877,36 +881,55 @@
     invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/protocol/ICustomCaptureResult;->getRequest()Landroid/hardware/camera2/CaptureRequest;
 
     move-result-object v13
+    :try_end_4
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_4 .. :try_end_4} :catch_2
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_1
 
-    invoke-static/range {p1 .. p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-object/from16 v12, v16
+
+    :try_start_5
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v16
 
     const/4 v15, 0x0
 
-    move-object v12, v6
-
-    move-object/from16 v17, v22
-
     filled-new-array/range {v12 .. v17}, [Ljava/lang/Object;
 
-    move-result-object v7
+    move-result-object v6
+    :try_end_5
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_5 .. :try_end_5} :catch_3
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_1
+
+    move-object/from16 v16, v12
 
     .line 47
-    invoke-virtual {v0, v7}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    :try_start_6
+    invoke-virtual {v0, v6}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v7
+    move-result-object v6
 
-    check-cast v7, Landroid/hardware/camera2/TotalCaptureResult;
-    :try_end_4
-    .catch Ljava/lang/IllegalArgumentException; {:try_start_4 .. :try_end_4} :catch_2
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_1
+    check-cast v6, Landroid/hardware/camera2/TotalCaptureResult;
+    :try_end_6
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_6 .. :try_end_6} :catch_2
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_1
 
-    return-object v7
+    return-object v6
+
+    :catch_2
+    :goto_6
+    move-object/from16 v22, v17
+
+    goto :goto_7
+
+    :catch_3
+    move-object/from16 v16, v12
+
+    goto :goto_6
 
     .line 48
-    :catch_2
-    :try_start_5
+    :goto_7
+    :try_start_7
     invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/protocol/ICustomCaptureResult;->getRequest()Landroid/hardware/camera2/CaptureRequest;
 
     move-result-object v17
@@ -917,23 +940,23 @@
     move-result-object v15
 
     .line 50
-    sget-object v7, Lcom/xiaomi/protocol/ICustomCaptureResult;->TAG:Ljava/lang/String;
+    sget-object v6, Lcom/xiaomi/protocol/ICustomCaptureResult;->TAG:Ljava/lang/String;
 
-    new-instance v8, Ljava/lang/StringBuilder;
+    new-instance v7, Ljava/lang/StringBuilder;
 
-    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v9, "Still sdk 30: logicalCameraId is "
+    const-string v8, "Still sdk 30: logicalCameraId is "
 
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v8
+    move-result-object v7
 
-    invoke-static {v7, v8}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     .line 51
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -944,13 +967,11 @@
 
     move-result-object v19
 
-    invoke-static/range {p1 .. p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v21
 
     const/16 v20, 0x0
-
-    move-object/from16 v16, v6
 
     filled-new-array/range {v15 .. v22}, [Ljava/lang/Object;
 
@@ -967,12 +988,12 @@
 
     .line 53
     :cond_8
-    invoke-static {v9}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-static {v8}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
-    move-result-object v7
+    move-result-object v6
 
     .line 54
-    invoke-static {v7, v11}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
+    invoke-static {v6, v11}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
 
     move-result-object v22
 
@@ -987,23 +1008,23 @@
     move-result-object v15
 
     .line 57
-    sget-object v7, Lcom/xiaomi/protocol/ICustomCaptureResult;->TAG:Ljava/lang/String;
+    sget-object v6, Lcom/xiaomi/protocol/ICustomCaptureResult;->TAG:Ljava/lang/String;
 
-    new-instance v8, Ljava/lang/StringBuilder;
+    new-instance v7, Ljava/lang/StringBuilder;
 
-    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v9, "logicalCameraId is "
+    const-string v8, "logicalCameraId is "
 
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v8
+    move-result-object v7
 
-    invoke-static {v7, v8}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v6, v7}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     .line 58
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -1014,13 +1035,11 @@
 
     move-result-object v19
 
-    invoke-static/range {p1 .. p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v21
 
     const/16 v20, 0x0
-
-    move-object/from16 v16, v6
 
     filled-new-array/range {v15 .. v22}, [Ljava/lang/Object;
 
@@ -1032,13 +1051,13 @@
     move-result-object v0
 
     check-cast v0, Landroid/hardware/camera2/TotalCaptureResult;
-    :try_end_5
-    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_1
+    :try_end_7
+    .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_1
 
     return-object v0
 
     .line 60
-    :goto_6
+    :goto_8
     invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
 
     .line 61

@@ -128,7 +128,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     iget-object v0, p0, Lcom/google/gson/internal/bind/TreeTypeAdapter;->gson:Lcom/google/gson/Gson;
@@ -143,7 +143,6 @@
 
     iput-object v0, p0, Lcom/google/gson/internal/bind/TreeTypeAdapter;->delegate:Lcom/google/gson/TypeAdapter;
 
-    :goto_0
     return-object v0
 .end method
 

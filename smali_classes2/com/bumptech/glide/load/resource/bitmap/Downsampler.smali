@@ -318,15 +318,15 @@
 
     iget-object v0, p0, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->hardwareConfigState:Lcom/bumptech/glide/load/resource/bitmap/HardwareConfigState;
 
-    move v1, p6
-
-    move v2, p7
-
-    move-object v3, p5
-
     move v4, p3
 
     move v5, p4
+
+    move-object v3, p5
+
+    move v1, p6
+
+    move v2, p7
 
     invoke-virtual/range {v0 .. v5}, Lcom/bumptech/glide/load/resource/bitmap/HardwareConfigState;->setHardwareConfigIfAllowed(IILandroid/graphics/BitmapFactory$Options;ZZ)Z
 
@@ -334,7 +334,7 @@
 
     if-eqz p0, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     sget-object p0, Lcom/bumptech/glide/load/DecodeFormat;->PREFER_ARGB_8888:Lcom/bumptech/glide/load/DecodeFormat;
@@ -355,7 +355,9 @@
     goto :goto_0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     const/4 p1, 0x3
 
@@ -395,7 +397,7 @@
     sget-object p0, Landroid/graphics/Bitmap$Config;->RGB_565:Landroid/graphics/Bitmap$Config;
 
     :goto_1
-    iput-object p0, p5, Landroid/graphics/BitmapFactory$Options;->inPreferredConfig:Landroid/graphics/Bitmap$Config;
+    iput-object p0, v3, Landroid/graphics/BitmapFactory$Options;->inPreferredConfig:Landroid/graphics/Bitmap$Config;
 
     sget-object p1, Landroid/graphics/Bitmap$Config;->RGB_565:Landroid/graphics/Bitmap$Config;
 
@@ -403,21 +405,22 @@
 
     const/4 p0, 0x1
 
-    iput-boolean p0, p5, Landroid/graphics/BitmapFactory$Options;->inDither:Z
+    iput-boolean p0, v3, Landroid/graphics/BitmapFactory$Options;->inDither:Z
 
     :cond_3
+    :goto_2
     return-void
 
     :cond_4
     sget-object p0, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
 
-    iput-object p0, p5, Landroid/graphics/BitmapFactory$Options;->inPreferredConfig:Landroid/graphics/Bitmap$Config;
+    iput-object p0, v3, Landroid/graphics/BitmapFactory$Options;->inPreferredConfig:Landroid/graphics/Bitmap$Config;
 
     return-void
 .end method
 
 .method private static calculateScaling(Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;IIIIILandroid/graphics/BitmapFactory$Options;)V
-    .locals 16
+    .locals 19
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -444,7 +447,7 @@
 
     const-string/jumbo v9, "x"
 
-    if-lez v2, :cond_10
+    if-lez v2, :cond_f
 
     if-gtz v3, :cond_0
 
@@ -477,13 +480,13 @@
 
     cmpg-float v13, v12, v13
 
-    if-lez v13, :cond_f
+    if-lez v13, :cond_e
 
     invoke-virtual {v1, v10, v11, v4, v5}, Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;->getSampleSizeRounding(IIII)Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy$SampleSizeRounding;
 
     move-result-object v7
 
-    if-eqz v7, :cond_e
+    if-eqz v7, :cond_d
 
     int-to-float v13, v10
 
@@ -497,47 +500,51 @@
 
     int-to-float v15, v11
 
-    mul-float v2, v12, v15
+    move/from16 v16, v10
 
-    float-to-double v2, v2
+    mul-float v10, v12, v15
 
-    invoke-static {v2, v3}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->round(D)I
+    move/from16 v17, v11
 
-    move-result v2
+    float-to-double v10, v10
 
-    div-int v3, v10, v14
+    invoke-static {v10, v11}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->round(D)I
 
-    div-int v2, v11, v2
+    move-result v10
+
+    div-int v11, v16, v14
+
+    div-int v10, v17, v10
 
     sget-object v14, Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy$SampleSizeRounding;->MEMORY:Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy$SampleSizeRounding;
 
     if-ne v7, v14, :cond_2
 
-    invoke-static {v3, v2}, Ljava/lang/Math;->max(II)I
+    invoke-static {v11, v10}, Ljava/lang/Math;->max(II)I
 
-    move-result v2
+    move-result v10
 
     goto :goto_1
 
     :cond_2
-    invoke-static {v3, v2}, Ljava/lang/Math;->min(II)I
+    invoke-static {v11, v10}, Ljava/lang/Math;->min(II)I
 
-    move-result v2
+    move-result v10
 
     :goto_1
-    invoke-static {v2}, Ljava/lang/Integer;->highestOneBit(I)I
+    invoke-static {v10}, Ljava/lang/Integer;->highestOneBit(I)I
 
-    move-result v2
+    move-result v10
 
-    const/4 v3, 0x1
+    const/4 v11, 0x1
 
-    invoke-static {v3, v2}, Ljava/lang/Math;->max(II)I
+    invoke-static {v11, v10}, Ljava/lang/Math;->max(II)I
 
-    move-result v2
+    move-result v10
 
     if-ne v7, v14, :cond_3
 
-    int-to-float v7, v2
+    int-to-float v7, v10
 
     const/high16 v14, 0x3f800000    # 1.0f
 
@@ -547,20 +554,18 @@
 
     if-gez v7, :cond_3
 
-    shl-int/lit8 v2, v2, 0x1
+    shl-int/lit8 v10, v10, 0x1
 
     :cond_3
-    iput v2, v6, Landroid/graphics/BitmapFactory$Options;->inSampleSize:I
+    iput v10, v6, Landroid/graphics/BitmapFactory$Options;->inSampleSize:I
 
     sget-object v7, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->JPEG:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
-
-    const/4 v14, 0x0
 
     if-ne v0, v7, :cond_4
 
     const/16 v0, 0x8
 
-    invoke-static {v2, v0}, Ljava/lang/Math;->min(II)I
+    invoke-static {v10, v0}, Ljava/lang/Math;->min(II)I
 
     move-result v0
 
@@ -568,62 +573,70 @@
 
     div-float/2addr v13, v0
 
-    float-to-double v10, v13
+    move v7, v15
 
-    invoke-static {v10, v11}, Ljava/lang/Math;->ceil(D)D
+    const/16 v18, 0x0
 
-    move-result-wide v10
+    float-to-double v14, v13
 
-    double-to-int v7, v10
+    invoke-static {v14, v15}, Ljava/lang/Math;->ceil(D)D
 
-    div-float/2addr v15, v0
+    move-result-wide v13
 
-    float-to-double v10, v15
+    double-to-int v13, v13
 
-    invoke-static {v10, v11}, Ljava/lang/Math;->ceil(D)D
+    div-float v15, v7, v0
 
-    move-result-wide v10
+    float-to-double v14, v15
 
-    double-to-int v0, v10
+    invoke-static {v14, v15}, Ljava/lang/Math;->ceil(D)D
 
-    div-int/lit8 v10, v2, 0x8
+    move-result-wide v14
 
-    if-lez v10, :cond_b
+    double-to-int v0, v14
 
-    div-int/2addr v7, v10
+    div-int/lit8 v7, v10, 0x8
 
-    div-int/2addr v0, v10
+    if-lez v7, :cond_b
+
+    div-int/2addr v13, v7
+
+    div-int/2addr v0, v7
 
     goto :goto_5
 
     :cond_4
-    sget-object v7, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->PNG:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    move v7, v15
 
-    if-eq v0, v7, :cond_a
+    const/16 v18, 0x0
 
-    sget-object v7, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->PNG_A:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    sget-object v14, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->PNG:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
-    if-ne v0, v7, :cond_5
+    if-eq v0, v14, :cond_a
+
+    sget-object v14, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->PNG_A:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+
+    if-ne v0, v14, :cond_5
 
     goto :goto_4
 
     :cond_5
-    sget-object v7, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->WEBP:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    sget-object v14, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->WEBP:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
-    if-eq v0, v7, :cond_9
+    if-eq v0, v14, :cond_9
 
-    sget-object v7, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->WEBP_A:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    sget-object v14, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->WEBP_A:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
-    if-ne v0, v7, :cond_6
+    if-ne v0, v14, :cond_6
 
     goto :goto_3
 
     :cond_6
-    rem-int v0, v10, v2
+    rem-int v0, v16, v10
 
     if-nez v0, :cond_7
 
-    rem-int v0, v11, v2
+    rem-int v0, v17, v10
 
     if-eqz v0, :cond_8
 
@@ -632,39 +645,39 @@
 
     move-object/from16 v7, p2
 
-    move-object/from16 v10, p3
+    move-object/from16 v13, p3
 
     goto :goto_2
 
     :cond_8
-    div-int v7, v10, v2
+    div-int v13, v16, v10
 
-    div-int v0, v11, v2
+    div-int v0, v17, v10
 
     goto :goto_5
 
     :goto_2
-    invoke-static {v0, v6, v7, v10}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->getDimensions(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Landroid/graphics/BitmapFactory$Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)[I
+    invoke-static {v0, v6, v7, v13}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->getDimensions(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Landroid/graphics/BitmapFactory$Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)[I
 
     move-result-object v0
 
-    aget v7, v0, v14
+    aget v13, v0, v18
 
-    aget v0, v0, v3
+    aget v0, v0, v11
 
     goto :goto_5
 
     :cond_9
     :goto_3
-    int-to-float v0, v2
+    int-to-float v0, v10
 
     div-float/2addr v13, v0
 
     invoke-static {v13}, Ljava/lang/Math;->round(F)I
 
-    move-result v7
+    move-result v13
 
-    div-float/2addr v15, v0
+    div-float v15, v7, v0
 
     invoke-static {v15}, Ljava/lang/Math;->round(F)I
 
@@ -674,62 +687,64 @@
 
     :cond_a
     :goto_4
-    int-to-float v0, v2
+    int-to-float v0, v10
 
     div-float/2addr v13, v0
 
-    float-to-double v10, v13
+    float-to-double v13, v13
 
-    invoke-static {v10, v11}, Ljava/lang/Math;->floor(D)D
+    invoke-static {v13, v14}, Ljava/lang/Math;->floor(D)D
 
-    move-result-wide v10
+    move-result-wide v13
 
-    double-to-int v7, v10
+    double-to-int v13, v13
 
-    div-float/2addr v15, v0
+    div-float v15, v7, v0
 
-    float-to-double v10, v15
+    float-to-double v14, v15
 
-    invoke-static {v10, v11}, Ljava/lang/Math;->floor(D)D
+    invoke-static {v14, v15}, Ljava/lang/Math;->floor(D)D
 
-    move-result-wide v10
+    move-result-wide v14
 
-    double-to-int v0, v10
+    double-to-int v0, v14
 
     :cond_b
     :goto_5
-    invoke-virtual {v1, v7, v0, v4, v5}, Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;->getScaleFactor(IIII)F
+    invoke-virtual {v1, v13, v0, v4, v5}, Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;->getScaleFactor(IIII)F
 
     move-result v1
 
-    float-to-double v10, v1
+    float-to-double v14, v1
 
-    invoke-static {v10, v11}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->adjustTargetDensityForError(D)I
+    invoke-static {v14, v15}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->adjustTargetDensityForError(D)I
 
     move-result v1
 
     iput v1, v6, Landroid/graphics/BitmapFactory$Options;->inTargetDensity:I
 
-    invoke-static {v10, v11}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->getDensityMultiplier(D)I
+    invoke-static {v14, v15}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->getDensityMultiplier(D)I
 
     move-result v1
 
     iput v1, v6, Landroid/graphics/BitmapFactory$Options;->inDensity:I
 
-    invoke-static/range {p10 .. p10}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->isScaling(Landroid/graphics/BitmapFactory$Options;)Z
+    invoke-static {v6}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->isScaling(Landroid/graphics/BitmapFactory$Options;)Z
 
     move-result v1
 
     if-eqz v1, :cond_c
 
-    iput-boolean v3, v6, Landroid/graphics/BitmapFactory$Options;->inScaled:Z
+    iput-boolean v11, v6, Landroid/graphics/BitmapFactory$Options;->inScaled:Z
 
     goto :goto_6
 
     :cond_c
-    iput v14, v6, Landroid/graphics/BitmapFactory$Options;->inTargetDensity:I
+    move/from16 v1, v18
 
-    iput v14, v6, Landroid/graphics/BitmapFactory$Options;->inDensity:I
+    iput v1, v6, Landroid/graphics/BitmapFactory$Options;->inTargetDensity:I
+
+    iput v1, v6, Landroid/graphics/BitmapFactory$Options;->inDensity:I
 
     :goto_6
     const/4 v1, 0x2
@@ -738,29 +753,25 @@
 
     move-result v1
 
-    if-eqz v1, :cond_d
+    if-eqz v1, :cond_10
 
     const-string v1, "Calculate scaling, source: ["
 
-    const-string v3, "], degreesToRotate: "
+    const-string v7, "], degreesToRotate: "
 
-    move/from16 v13, p6
-
-    move/from16 v14, p7
-
-    invoke-static {v13, v14, v1, v9, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v3, v1, v9, v7}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
-    const-string v3, ", target: ["
+    const-string v2, ", target: ["
 
-    move/from16 v13, p5
+    move/from16 v3, p5
 
-    invoke-static {v1, v13, v3, v4, v9}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v3, v2, v4, v9}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
-    const-string v3, "], power of two scaled: ["
+    const-string v2, "], power of two scaled: ["
 
-    invoke-static {v1, v5, v3, v7, v9}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {v1, v5, v2, v13, v9}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -774,13 +785,13 @@
 
     invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     const-string v0, ", adjusted scale factor: "
 
     invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1, v10, v11}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v14, v15}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
     const-string v0, ", target density: "
 
@@ -804,10 +815,9 @@
 
     invoke-static {v8, v0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
-    :cond_d
     return-void
 
-    :cond_e
+    :cond_d
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
     const-string v1, "Cannot round with null rounding"
@@ -816,36 +826,32 @@
 
     throw v0
 
-    :cond_f
-    move v13, v2
-
-    move v14, v3
-
+    :cond_e
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    new-instance v6, Ljava/lang/StringBuilder;
 
-    const-string v3, "Cannot scale with factor: "
+    const-string v8, "Cannot scale with factor: "
 
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v6, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v2, v12}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v12}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    const-string v3, " from: "
+    const-string v8, " from: "
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     const-string v1, ", source: ["
 
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v1, "], target: ["
 
-    invoke-static {v2, v13, v9, v14, v1}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {v6, v2, v9, v3, v1}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
-    invoke-static {v2, v4, v9, v5, v7}, LA3/h2;->h(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v4, v9, v5, v7}, LC/S1;->f(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -853,7 +859,7 @@
 
     throw v0
 
-    :cond_10
+    :cond_f
     :goto_7
     const/4 v1, 0x3
 
@@ -861,7 +867,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_11
+    if-eqz v1, :cond_10
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -889,12 +895,12 @@
 
     invoke-static {v8, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    :cond_11
+    :cond_10
     return-void
 .end method
 
 .method private decode(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;IILcom/bumptech/glide/load/Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;)Lcom/bumptech/glide/load/engine/Resource;
-    .locals 15
+    .locals 13
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -915,12 +921,10 @@
         }
     .end annotation
 
-    move-object v12, p0
-
     move-object/from16 v0, p4
 
     .line 4
-    iget-object v1, v12, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->byteArrayPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;
+    iget-object v1, p0, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->byteArrayPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;
 
     const/high16 v2, 0x10000
 
@@ -930,75 +934,73 @@
 
     move-result-object v1
 
-    move-object v13, v1
-
-    check-cast v13, [B
+    check-cast v1, [B
 
     .line 5
     invoke-static {}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->getDefaultOptions()Landroid/graphics/BitmapFactory$Options;
 
-    move-result-object v14
+    move-result-object v4
 
     .line 6
-    iput-object v13, v14, Landroid/graphics/BitmapFactory$Options;->inTempStorage:[B
+    iput-object v1, v4, Landroid/graphics/BitmapFactory$Options;->inTempStorage:[B
 
     .line 7
-    sget-object v1, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->DECODE_FORMAT:Lcom/bumptech/glide/load/Option;
+    sget-object v2, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->DECODE_FORMAT:Lcom/bumptech/glide/load/Option;
 
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/load/Options;->get(Lcom/bumptech/glide/load/Option;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    move-object v5, v1
-
-    check-cast v5, Lcom/bumptech/glide/load/DecodeFormat;
-
-    .line 8
-    sget-object v1, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->PREFERRED_COLOR_SPACE:Lcom/bumptech/glide/load/Option;
-
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/load/Options;->get(Lcom/bumptech/glide/load/Option;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    move-object v6, v1
-
-    check-cast v6, Lcom/bumptech/glide/load/PreferredColorSpace;
-
-    .line 9
-    sget-object v1, Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;->OPTION:Lcom/bumptech/glide/load/Option;
-
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/load/Options;->get(Lcom/bumptech/glide/load/Option;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    move-object v4, v1
-
-    check-cast v4, Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;
-
-    .line 10
-    sget-object v1, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->FIX_BITMAP_SIZE_TO_REQUESTED_DIMENSIONS:Lcom/bumptech/glide/load/Option;
-
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/load/Options;->get(Lcom/bumptech/glide/load/Option;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Boolean;
-
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v10
-
-    .line 11
-    sget-object v1, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->ALLOW_HARDWARE_CONFIG:Lcom/bumptech/glide/load/Option;
-
-    .line 12
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/load/Options;->get(Lcom/bumptech/glide/load/Option;)Ljava/lang/Object;
+    invoke-virtual {v0, v2}, Lcom/bumptech/glide/load/Options;->get(Lcom/bumptech/glide/load/Option;)Ljava/lang/Object;
 
     move-result-object v2
 
-    if-eqz v2, :cond_0
+    move-object v6, v2
 
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/load/Options;->get(Lcom/bumptech/glide/load/Option;)Ljava/lang/Object;
+    check-cast v6, Lcom/bumptech/glide/load/DecodeFormat;
+
+    .line 8
+    sget-object v2, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->PREFERRED_COLOR_SPACE:Lcom/bumptech/glide/load/Option;
+
+    invoke-virtual {v0, v2}, Lcom/bumptech/glide/load/Options;->get(Lcom/bumptech/glide/load/Option;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    move-object v7, v2
+
+    check-cast v7, Lcom/bumptech/glide/load/PreferredColorSpace;
+
+    .line 9
+    sget-object v2, Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;->OPTION:Lcom/bumptech/glide/load/Option;
+
+    invoke-virtual {v0, v2}, Lcom/bumptech/glide/load/Options;->get(Lcom/bumptech/glide/load/Option;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    move-object v5, v2
+
+    check-cast v5, Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;
+
+    .line 10
+    sget-object v2, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->FIX_BITMAP_SIZE_TO_REQUESTED_DIMENSIONS:Lcom/bumptech/glide/load/Option;
+
+    invoke-virtual {v0, v2}, Lcom/bumptech/glide/load/Options;->get(Lcom/bumptech/glide/load/Option;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Boolean;
+
+    invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v11
+
+    .line 11
+    sget-object v2, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->ALLOW_HARDWARE_CONFIG:Lcom/bumptech/glide/load/Option;
+
+    .line 12
+    invoke-virtual {v0, v2}, Lcom/bumptech/glide/load/Options;->get(Lcom/bumptech/glide/load/Option;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_0
+
+    invoke-virtual {v0, v2}, Lcom/bumptech/glide/load/Options;->get(Lcom/bumptech/glide/load/Option;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -1013,7 +1015,17 @@
     const/4 v0, 0x1
 
     :goto_0
-    move v7, v0
+    move-object v2, p0
+
+    move-object v3, p1
+
+    move v9, p2
+
+    move/from16 v10, p3
+
+    move-object/from16 v12, p5
+
+    move v8, v0
 
     goto :goto_1
 
@@ -1022,272 +1034,242 @@
 
     goto :goto_0
 
-    :goto_1
-    move-object v1, p0
-
-    move-object/from16 v2, p1
-
-    move-object v3, v14
-
-    move/from16 v8, p2
-
-    move/from16 v9, p3
-
-    move-object/from16 v11, p5
-
     .line 13
+    :goto_1
     :try_start_0
-    invoke-direct/range {v1 .. v11}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->decodeFromWrappedStreams(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Landroid/graphics/BitmapFactory$Options;Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;Lcom/bumptech/glide/load/DecodeFormat;Lcom/bumptech/glide/load/PreferredColorSpace;ZIIZLcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;)Landroid/graphics/Bitmap;
+    invoke-direct/range {v2 .. v12}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->decodeFromWrappedStreams(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Landroid/graphics/BitmapFactory$Options;Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;Lcom/bumptech/glide/load/DecodeFormat;Lcom/bumptech/glide/load/PreferredColorSpace;ZIIZLcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;)Landroid/graphics/Bitmap;
 
-    move-result-object v0
+    move-result-object p1
 
     .line 14
-    iget-object v1, v12, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
+    iget-object p2, p0, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
 
-    invoke-static {v0, v1}, Lcom/bumptech/glide/load/resource/bitmap/BitmapResource;->obtain(Landroid/graphics/Bitmap;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)Lcom/bumptech/glide/load/resource/bitmap/BitmapResource;
+    invoke-static {p1, p2}, Lcom/bumptech/glide/load/resource/bitmap/BitmapResource;->obtain(Landroid/graphics/Bitmap;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)Lcom/bumptech/glide/load/resource/bitmap/BitmapResource;
 
-    move-result-object v0
+    move-result-object p1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 15
-    invoke-static {v14}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->releaseOptions(Landroid/graphics/BitmapFactory$Options;)V
+    invoke-static {v4}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->releaseOptions(Landroid/graphics/BitmapFactory$Options;)V
 
     .line 16
-    iget-object v1, v12, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->byteArrayPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;
+    iget-object p0, p0, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->byteArrayPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;
 
-    invoke-interface {v1, v13}, Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;->put(Ljava/lang/Object;)V
+    invoke-interface {p0, v1}, Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;->put(Ljava/lang/Object;)V
 
-    return-object v0
+    return-object p1
 
     :catchall_0
     move-exception v0
 
+    move-object p1, v0
+
     .line 17
-    invoke-static {v14}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->releaseOptions(Landroid/graphics/BitmapFactory$Options;)V
+    invoke-static {v4}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->releaseOptions(Landroid/graphics/BitmapFactory$Options;)V
 
     .line 18
-    iget-object v1, v12, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->byteArrayPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;
+    iget-object p0, p0, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->byteArrayPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;
 
-    invoke-interface {v1, v13}, Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;->put(Ljava/lang/Object;)V
+    invoke-interface {p0, v1}, Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;->put(Ljava/lang/Object;)V
 
-    throw v0
+    throw p1
 .end method
 
 .method private decodeFromWrappedStreams(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Landroid/graphics/BitmapFactory$Options;Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;Lcom/bumptech/glide/load/DecodeFormat;Lcom/bumptech/glide/load/PreferredColorSpace;ZIIZLcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;)Landroid/graphics/Bitmap;
-    .locals 26
+    .locals 20
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    move-object/from16 v8, p0
+    move-object/from16 v0, p0
 
-    move-object/from16 v7, p1
+    move-object/from16 v1, p1
 
-    move-object/from16 v6, p2
+    move-object/from16 v5, p2
 
-    move-object/from16 v5, p10
+    move-object/from16 v3, p10
 
     invoke-static {}, Lcom/bumptech/glide/util/LogTime;->getLogTime()J
 
-    move-result-wide v20
+    move-result-wide v12
 
-    iget-object v0, v8, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
+    iget-object v2, v0, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
 
-    invoke-static {v7, v6, v5, v0}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->getDimensions(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Landroid/graphics/BitmapFactory$Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)[I
+    invoke-static {v1, v5, v3, v2}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->getDimensions(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Landroid/graphics/BitmapFactory$Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)[I
 
-    move-result-object v0
+    move-result-object v2
 
-    const/4 v1, 0x0
+    const/4 v4, 0x0
 
-    aget v4, v0, v1
+    aget v7, v2, v4
 
-    const/4 v2, 0x1
+    const/4 v6, 0x1
 
-    aget v3, v0, v2
+    aget v8, v2, v6
 
-    iget-object v2, v6, Landroid/graphics/BitmapFactory$Options;->outMimeType:Ljava/lang/String;
+    iget-object v14, v5, Landroid/graphics/BitmapFactory$Options;->outMimeType:Ljava/lang/String;
 
-    const/4 v0, -0x1
+    const/4 v2, -0x1
 
-    if-eq v4, v0, :cond_1
+    if-eq v7, v2, :cond_1
 
-    if-ne v3, v0, :cond_0
+    if-ne v8, v2, :cond_0
 
     goto :goto_0
 
     :cond_0
-    move/from16 v22, p6
+    move/from16 v15, p6
 
     goto :goto_1
 
     :cond_1
     :goto_0
-    move/from16 v22, v1
+    move v15, v4
 
     :goto_1
-    invoke-interface/range {p1 .. p1}, Lcom/bumptech/glide/load/resource/bitmap/ImageReader;->getImageOrientation()I
+    invoke-interface {v1}, Lcom/bumptech/glide/load/resource/bitmap/ImageReader;->getImageOrientation()I
 
-    move-result v1
+    move-result v2
 
-    invoke-static {v1}, Lcom/bumptech/glide/load/resource/bitmap/TransformationUtils;->getExifOrientationDegrees(I)I
+    invoke-static {v2}, Lcom/bumptech/glide/load/resource/bitmap/TransformationUtils;->getExifOrientationDegrees(I)I
 
-    move-result v14
+    move-result v6
 
-    invoke-static {v1}, Lcom/bumptech/glide/load/resource/bitmap/TransformationUtils;->isExifOrientationRequired(I)Z
+    invoke-static {v2}, Lcom/bumptech/glide/load/resource/bitmap/TransformationUtils;->isExifOrientationRequired(I)Z
 
-    move-result v23
+    move-result v16
 
-    const/high16 v0, -0x80000000
+    const/high16 v4, -0x80000000
 
-    move/from16 v15, p7
+    move/from16 v9, p7
 
-    if-ne v15, v0, :cond_3
+    if-ne v9, v4, :cond_3
 
-    invoke-static {v14}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->isRotationRequired(I)Z
+    invoke-static {v6}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->isRotationRequired(I)Z
 
-    move-result v9
+    move-result v10
 
-    move/from16 v13, p8
+    if-eqz v10, :cond_2
 
-    if-eqz v9, :cond_2
+    move/from16 v10, p8
 
-    move/from16 v24, v3
+    move v9, v8
 
     goto :goto_2
 
     :cond_2
-    move/from16 v24, v4
+    move/from16 v10, p8
+
+    move v9, v7
 
     goto :goto_2
 
     :cond_3
-    move/from16 v13, p8
-
-    move/from16 v24, v15
+    move/from16 v10, p8
 
     :goto_2
-    if-ne v13, v0, :cond_5
+    if-ne v10, v4, :cond_5
 
-    invoke-static {v14}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->isRotationRequired(I)Z
+    invoke-static {v6}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->isRotationRequired(I)Z
 
-    move-result v0
+    move-result v4
 
-    if-eqz v0, :cond_4
+    if-eqz v4, :cond_4
 
-    move/from16 v25, v4
+    move v10, v7
 
     goto :goto_3
 
     :cond_4
-    move/from16 v25, v3
-
-    goto :goto_3
+    move v10, v8
 
     :cond_5
-    move/from16 v25, v13
-
     :goto_3
     invoke-interface/range {p1 .. p1}, Lcom/bumptech/glide/load/resource/bitmap/ImageReader;->getImageType()Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget-object v12, v8, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
+    iget-object v4, v0, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
 
-    move-object v9, v0
+    move-object v11, v5
 
-    move-object/from16 v10, p1
+    move-wide/from16 v17, v12
 
-    move-object/from16 v11, p10
+    move-object/from16 v5, p3
 
-    move-object/from16 v13, p3
+    move v12, v2
 
-    move v15, v4
+    move-object/from16 v2, p1
 
-    move/from16 v16, v3
+    invoke-static/range {v1 .. v11}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->calculateScaling(Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;IIIIILandroid/graphics/BitmapFactory$Options;)V
 
-    move/from16 v17, v24
+    move v6, v9
 
-    move/from16 v18, v25
+    move-object v5, v11
 
-    move-object/from16 v19, p2
+    move/from16 v4, v16
 
-    invoke-static/range {v9 .. v19}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->calculateScaling(Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;IIIIILandroid/graphics/BitmapFactory$Options;)V
+    move-object v11, v1
 
-    move-object/from16 v0, p0
+    move-object v1, v2
 
-    move v15, v1
+    move v9, v7
 
-    move-object/from16 v1, p1
-
-    move-object v11, v2
+    move v7, v10
 
     move-object/from16 v2, p4
 
-    move v10, v3
+    move v10, v8
 
-    move/from16 v3, v22
+    move-object v8, v3
 
-    move v12, v4
-
-    move/from16 v4, v23
-
-    move-object v13, v5
-
-    move-object/from16 v5, p2
-
-    move-object v14, v6
-
-    move/from16 v6, v24
-
-    move/from16 p3, v15
-
-    move-object v15, v7
-
-    move/from16 v7, v25
+    move v3, v15
 
     invoke-direct/range {v0 .. v7}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->calculateConfig(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Lcom/bumptech/glide/load/DecodeFormat;ZZLandroid/graphics/BitmapFactory$Options;II)V
 
-    invoke-direct {v8, v9}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->shouldUsePool(Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;)Z
+    move-object v13, v0
+
+    invoke-direct {v13, v11}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->shouldUsePool(Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;)Z
 
     move-result v0
 
-    const/4 v1, 0x2
-
-    const-string v2, "Downsampler"
+    const-string v3, "Downsampler"
 
     if-eqz v0, :cond_9
 
-    if-ltz v12, :cond_6
+    if-ltz v9, :cond_6
 
     if-ltz v10, :cond_6
 
     if-eqz p9, :cond_6
 
-    move/from16 v4, v24
+    move/from16 v19, v7
 
-    move/from16 v5, v25
+    move-object v7, v3
+
+    move/from16 v3, v19
 
     goto :goto_5
 
     :cond_6
-    invoke-static/range {p2 .. p2}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->isScaling(Landroid/graphics/BitmapFactory$Options;)Z
+    invoke-static {v5}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->isScaling(Landroid/graphics/BitmapFactory$Options;)Z
 
     move-result v0
 
     if-eqz v0, :cond_7
 
-    iget v0, v14, Landroid/graphics/BitmapFactory$Options;->inTargetDensity:I
+    iget v0, v5, Landroid/graphics/BitmapFactory$Options;->inTargetDensity:I
 
     int-to-float v0, v0
 
-    iget v3, v14, Landroid/graphics/BitmapFactory$Options;->inDensity:I
+    iget v4, v5, Landroid/graphics/BitmapFactory$Options;->inDensity:I
 
-    int-to-float v3, v3
+    int-to-float v4, v4
 
-    div-float/2addr v0, v3
+    div-float/2addr v0, v4
 
     goto :goto_4
 
@@ -1295,91 +1277,97 @@
     const/high16 v0, 0x3f800000    # 1.0f
 
     :goto_4
-    iget v3, v14, Landroid/graphics/BitmapFactory$Options;->inSampleSize:I
+    iget v4, v5, Landroid/graphics/BitmapFactory$Options;->inSampleSize:I
 
-    int-to-float v4, v12
+    int-to-float v6, v9
 
-    int-to-float v5, v3
+    int-to-float v7, v4
 
-    div-float/2addr v4, v5
+    div-float/2addr v6, v7
 
-    float-to-double v6, v4
+    move-object/from16 p4, v3
+
+    float-to-double v2, v6
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v2
+
+    double-to-int v2, v2
+
+    int-to-float v3, v10
+
+    div-float/2addr v3, v7
+
+    float-to-double v6, v3
 
     invoke-static {v6, v7}, Ljava/lang/Math;->ceil(D)D
 
     move-result-wide v6
 
-    double-to-int v4, v6
+    double-to-int v3, v6
 
-    int-to-float v6, v10
+    int-to-float v2, v2
 
-    div-float/2addr v6, v5
+    mul-float/2addr v2, v0
 
-    float-to-double v5, v6
+    invoke-static {v2}, Ljava/lang/Math;->round(F)I
 
-    invoke-static {v5, v6}, Ljava/lang/Math;->ceil(D)D
+    move-result v2
 
-    move-result-wide v5
+    int-to-float v3, v3
 
-    double-to-int v5, v5
+    mul-float/2addr v3, v0
 
-    int-to-float v4, v4
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
 
-    mul-float/2addr v4, v0
+    move-result v3
 
-    invoke-static {v4}, Ljava/lang/Math;->round(F)I
+    move-object/from16 v7, p4
 
-    move-result v4
+    const/4 v6, 0x2
 
-    int-to-float v5, v5
+    invoke-static {v7, v6}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
 
-    mul-float/2addr v5, v0
+    move-result v11
 
-    invoke-static {v5}, Ljava/lang/Math;->round(F)I
-
-    move-result v5
-
-    invoke-static {v2, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_8
+    if-eqz v11, :cond_8
 
     const-string v6, "Calculated target ["
 
-    const-string/jumbo v7, "x"
+    const-string/jumbo v11, "x"
 
-    const-string v9, "] for source ["
+    const-string v15, "] for source ["
 
-    invoke-static {v4, v5, v6, v7, v9}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v3, v6, v11, v15}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v6
 
-    const-string v9, "], sampleSize: "
+    const-string v15, "], sampleSize: "
 
-    invoke-static {v6, v12, v7, v10, v9}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {v6, v9, v11, v10, v15}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
-    invoke-virtual {v6, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v3, ", targetDensity: "
+    const-string v4, ", targetDensity: "
 
-    invoke-virtual {v6, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v3, v14, Landroid/graphics/BitmapFactory$Options;->inTargetDensity:I
+    iget v4, v5, Landroid/graphics/BitmapFactory$Options;->inTargetDensity:I
 
-    invoke-virtual {v6, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v3, ", density: "
+    const-string v4, ", density: "
 
-    invoke-virtual {v6, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v3, v14, Landroid/graphics/BitmapFactory$Options;->inDensity:I
+    iget v4, v5, Landroid/graphics/BitmapFactory$Options;->inDensity:I
 
-    invoke-virtual {v6, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v3, ", density multiplier: "
+    const-string v4, ", density multiplier: "
 
-    invoke-virtual {v6, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v6, v0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
@@ -1387,119 +1375,123 @@
 
     move-result-object v0
 
-    invoke-static {v2, v0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v7, v0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_8
+    move v6, v2
+
     :goto_5
-    if-lez v4, :cond_9
+    if-lez v6, :cond_a
 
-    if-lez v5, :cond_9
+    if-lez v3, :cond_a
 
-    iget-object v0, v8, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
+    iget-object v0, v13, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
 
-    invoke-static {v14, v0, v4, v5}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->setInBitmap(Landroid/graphics/BitmapFactory$Options;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;II)V
+    invoke-static {v5, v0, v6, v3}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->setInBitmap(Landroid/graphics/BitmapFactory$Options;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;II)V
+
+    goto :goto_6
 
     :cond_9
+    move-object v7, v3
+
+    :cond_a
+    :goto_6
     sget-object v0, Lcom/bumptech/glide/load/PreferredColorSpace;->DISPLAY_P3:Lcom/bumptech/glide/load/PreferredColorSpace;
 
-    move-object/from16 v3, p5
+    move-object/from16 v2, p5
 
-    if-ne v3, v0, :cond_a
+    if-ne v2, v0, :cond_b
 
-    iget-object v0, v14, Landroid/graphics/BitmapFactory$Options;->outColorSpace:Landroid/graphics/ColorSpace;
+    iget-object v0, v5, Landroid/graphics/BitmapFactory$Options;->outColorSpace:Landroid/graphics/ColorSpace;
 
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_b
 
     invoke-virtual {v0}, Landroid/graphics/ColorSpace;->isWideGamut()Z
 
     move-result v0
 
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_b
 
     sget-object v0, Landroid/graphics/ColorSpace$Named;->DISPLAY_P3:Landroid/graphics/ColorSpace$Named;
-
-    goto :goto_6
-
-    :cond_a
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->SRGB:Landroid/graphics/ColorSpace$Named;
-
-    :goto_6
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    iput-object v0, v14, Landroid/graphics/BitmapFactory$Options;->inPreferredColorSpace:Landroid/graphics/ColorSpace;
-
-    iget-object v0, v8, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
-
-    invoke-static {v15, v14, v13, v0}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->decodeStream(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Landroid/graphics/BitmapFactory$Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)Landroid/graphics/Bitmap;
-
-    move-result-object v0
-
-    iget-object v3, v8, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
-
-    invoke-interface {v13, v3, v0}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;->onDecodeComplete(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;Landroid/graphics/Bitmap;)V
-
-    invoke-static {v2, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_b
-
-    move v9, v12
-
-    move-object/from16 v12, p2
-
-    move-object v13, v0
-
-    move/from16 v14, p7
-
-    move/from16 v1, p3
-
-    move/from16 v15, p8
-
-    move-wide/from16 v16, v20
-
-    invoke-static/range {v9 .. v17}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->logDecode(IILjava/lang/String;Landroid/graphics/BitmapFactory$Options;Landroid/graphics/Bitmap;IIJ)V
 
     goto :goto_7
 
     :cond_b
-    move/from16 v1, p3
+    sget-object v0, Landroid/graphics/ColorSpace$Named;->SRGB:Landroid/graphics/ColorSpace$Named;
 
     :goto_7
+    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
+
+    move-result-object v0
+
+    iput-object v0, v5, Landroid/graphics/BitmapFactory$Options;->inPreferredColorSpace:Landroid/graphics/ColorSpace;
+
+    iget-object v0, v13, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
+
+    invoke-static {v1, v5, v8, v0}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->decodeStream(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Landroid/graphics/BitmapFactory$Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)Landroid/graphics/Bitmap;
+
+    move-result-object v4
+
+    iget-object v0, v13, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
+
+    invoke-interface {v8, v0, v4}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;->onDecodeComplete(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;Landroid/graphics/Bitmap;)V
+
+    const/4 v6, 0x2
+
+    invoke-static {v7, v6}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
+
+    move-result v0
+
     if-eqz v0, :cond_c
 
-    iget-object v2, v8, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->displayMetrics:Landroid/util/DisplayMetrics;
+    move/from16 v6, p8
 
-    iget v2, v2, Landroid/util/DisplayMetrics;->densityDpi:I
+    move-object v3, v5
 
-    invoke-virtual {v0, v2}, Landroid/graphics/Bitmap;->setDensity(I)V
+    move v0, v9
 
-    iget-object v2, v8, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
+    move v1, v10
 
-    invoke-static {v2, v0, v1}, Lcom/bumptech/glide/load/resource/bitmap/TransformationUtils;->rotateImageExif(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;Landroid/graphics/Bitmap;I)Landroid/graphics/Bitmap;
+    move-object v2, v14
 
-    move-result-object v1
+    move-wide/from16 v7, v17
 
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    move/from16 v5, p7
 
-    move-result v2
-
-    if-nez v2, :cond_d
-
-    iget-object v2, v8, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
-
-    invoke-interface {v2, v0}, Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;->put(Landroid/graphics/Bitmap;)V
-
-    goto :goto_8
+    invoke-static/range {v0 .. v8}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->logDecode(IILjava/lang/String;Landroid/graphics/BitmapFactory$Options;Landroid/graphics/Bitmap;IIJ)V
 
     :cond_c
-    const/4 v1, 0x0
+    if-eqz v4, :cond_e
+
+    iget-object v0, v13, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->displayMetrics:Landroid/util/DisplayMetrics;
+
+    iget v0, v0, Landroid/util/DisplayMetrics;->densityDpi:I
+
+    invoke-virtual {v4, v0}, Landroid/graphics/Bitmap;->setDensity(I)V
+
+    iget-object v0, v13, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
+
+    invoke-static {v0, v4, v12}, Lcom/bumptech/glide/load/resource/bitmap/TransformationUtils;->rotateImageExif(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;Landroid/graphics/Bitmap;I)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-virtual {v4, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_d
+
+    iget-object v1, v13, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
+
+    invoke-interface {v1, v4}, Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;->put(Landroid/graphics/Bitmap;)V
 
     :cond_d
-    :goto_8
-    return-object v1
+    return-object v0
+
+    :cond_e
+    const/4 v0, 0x0
+
+    return-object v0
 .end method
 
 .method private static decodeStream(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;Landroid/graphics/BitmapFactory$Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)Landroid/graphics/Bitmap;
@@ -1541,6 +1533,7 @@
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-static {}, Lcom/bumptech/glide/load/resource/bitmap/TransformationUtils;->getBitmapDrawableLock()Ljava/util/concurrent/locks/Lock;
 
     move-result-object p1
@@ -1548,11 +1541,6 @@
     invoke-interface {p1}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     return-object p0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_0
 
     :catch_0
     move-exception v4
@@ -1595,13 +1583,7 @@
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_1
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    invoke-static {}, Lcom/bumptech/glide/load/resource/bitmap/TransformationUtils;->getBitmapDrawableLock()Ljava/util/concurrent/locks/Lock;
-
-    move-result-object p1
-
-    invoke-interface {p1}, Ljava/util/concurrent/locks/Lock;->unlock()V
-
-    return-object p0
+    goto :goto_0
 
     :catch_1
     :try_start_3
@@ -1612,7 +1594,9 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    :goto_0
+    :catchall_0
+    move-exception p0
+
     invoke-static {}, Lcom/bumptech/glide/load/resource/bitmap/TransformationUtils;->getBitmapDrawableLock()Ljava/util/concurrent/locks/Lock;
 
     move-result-object p1
@@ -1852,13 +1836,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1877,12 +1860,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1915,7 +1897,7 @@
 
     const-string v1, " with inBitmap "
 
-    invoke-static {v0, p1, p4, p2, v1}, LA/P;->m(Ljava/lang/StringBuilder;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p1, p4, p2, v1}, LAc/N;->m(Ljava/lang/StringBuilder;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-static {p3}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->getInBitmapString(Landroid/graphics/BitmapFactory$Options;)Ljava/lang/String;
 
@@ -2003,7 +1985,7 @@
 
     const-string v3, ", outMimeType: "
 
-    invoke-static {p1, p2, v1, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v2, v3}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -2247,7 +2229,7 @@
 .end method
 
 .method public decode(Ljava/io/InputStream;IILcom/bumptech/glide/load/Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;)Lcom/bumptech/glide/load/engine/Resource;
-    .locals 6
+    .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -2268,26 +2250,18 @@
         }
     .end annotation
 
-    .line 2
-    new-instance v1, Lcom/bumptech/glide/load/resource/bitmap/ImageReader$InputStreamImageReader;
+    move-object v0, p1
 
-    iget-object v0, p0, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->parsers:Ljava/util/List;
+    .line 2
+    new-instance p1, Lcom/bumptech/glide/load/resource/bitmap/ImageReader$InputStreamImageReader;
+
+    iget-object v1, p0, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->parsers:Ljava/util/List;
 
     iget-object v2, p0, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->byteArrayPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;
 
-    invoke-direct {v1, p1, v0, v2}, Lcom/bumptech/glide/load/resource/bitmap/ImageReader$InputStreamImageReader;-><init>(Ljava/io/InputStream;Ljava/util/List;Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;)V
+    invoke-direct {p1, v0, v1, v2}, Lcom/bumptech/glide/load/resource/bitmap/ImageReader$InputStreamImageReader;-><init>(Ljava/io/InputStream;Ljava/util/List;Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;)V
 
-    move-object v0, p0
-
-    move v2, p2
-
-    move v3, p3
-
-    move-object v4, p4
-
-    move-object v5, p5
-
-    invoke-direct/range {v0 .. v5}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->decode(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;IILcom/bumptech/glide/load/Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;)Lcom/bumptech/glide/load/engine/Resource;
+    invoke-direct/range {p0 .. p5}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->decode(Lcom/bumptech/glide/load/resource/bitmap/ImageReader;IILcom/bumptech/glide/load/Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;)Lcom/bumptech/glide/load/engine/Resource;
 
     move-result-object p0
 

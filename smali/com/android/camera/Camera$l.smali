@@ -18,12 +18,12 @@
 
 
 # virtual methods
-.method public final getYuvProcessor()Laa/j;
+.method public final getYuvProcessor()Lca/j;
     .locals 0
 
-    sget-object p0, LV0/c$a;->a:LV0/c;
+    sget-object p0, LX0/c$a;->a:LX0/c;
 
-    invoke-virtual {p0}, LV0/c;->a()LV0/g;
+    invoke-virtual {p0}, LX0/c;->a()LX0/g;
 
     move-result-object p0
 

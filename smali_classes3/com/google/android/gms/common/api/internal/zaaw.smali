@@ -132,9 +132,7 @@
 
     iget-object v0, v0, Lcom/google/android/gms/common/api/internal/zabi;->zag:Lcom/google/android/gms/common/api/internal/zabe;
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object v1
+    sget-object v1, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     iput-object v1, v0, Lcom/google/android/gms/common/api/internal/zabe;->zad:Ljava/util/Set;
 
@@ -606,7 +604,7 @@
 
     const-string v2, "mRemainingConnections="
 
-    invoke-static {v0, v2, v1}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2, v1}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
     iget v0, p0, Lcom/google/android/gms/common/api/internal/zaaw;->zag:I
 
@@ -618,7 +616,7 @@
 
     const-string v3, " but received callback for step "
 
-    invoke-static {v2, v0, v3}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v0, v3}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -828,11 +826,9 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
+    sget-object p0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
-    move-result-object p0
-
-    goto :goto_1
+    return-object p0
 
     :cond_0
     new-instance v1, Ljava/util/HashSet;
@@ -898,10 +894,7 @@
     goto :goto_0
 
     :cond_2
-    move-object p0, v1
-
-    :goto_1
-    return-object p0
+    return-object v1
 .end method
 
 .method public static bridge synthetic zap(Lcom/google/android/gms/common/api/internal/zaaw;)Ljava/util/concurrent/locks/Lock;
@@ -1344,9 +1337,9 @@
 
     invoke-virtual {v0, v2}, Lcom/google/android/gms/common/internal/ClientSettings;->zae(Ljava/lang/Integer;)V
 
-    new-instance v10, Lcom/google/android/gms/common/api/internal/zaat;
+    new-instance v9, Lcom/google/android/gms/common/api/internal/zaat;
 
-    invoke-direct {v10, p0, v1}, Lcom/google/android/gms/common/api/internal/zaat;-><init>(Lcom/google/android/gms/common/api/internal/zaaw;Lcom/google/android/gms/common/api/internal/zaas;)V
+    invoke-direct {v9, p0, v1}, Lcom/google/android/gms/common/api/internal/zaat;-><init>(Lcom/google/android/gms/common/api/internal/zaaw;Lcom/google/android/gms/common/api/internal/zaas;)V
 
     iget-object v4, p0, Lcom/google/android/gms/common/api/internal/zaaw;->zat:Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;
 
@@ -1366,7 +1359,7 @@
 
     move-result-object v8
 
-    move-object v9, v10
+    move-object v10, v9
 
     invoke-virtual/range {v4 .. v10}, Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;->buildClient(Landroid/content/Context;Landroid/os/Looper;Lcom/google/android/gms/common/internal/ClientSettings;Ljava/lang/Object;Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)Lcom/google/android/gms/common/api/Api$Client;
 

@@ -130,16 +130,16 @@
     return p0
 .end method
 
-.method public final notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+.method public final notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
     .locals 0
 
-    invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/AbstractFragment;->notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+    invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/AbstractFragment;->notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/BaseFragmentTopBar;->getTopBar()Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;
 
     move-result-object p0
 
-    invoke-interface {p0, p1, p2, p3, p4}, Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;->notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+    invoke-interface {p0, p1, p2, p3, p4}, Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;->notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
 
     return-void
 .end method
@@ -190,16 +190,16 @@
     return-void
 .end method
 
-.method public final onLayoutChange(Lk3/g;Lk3/g;)V
+.method public final onLayoutChange(Lm3/g;Lm3/g;)V
     .locals 0
 
-    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->onLayoutChange(Lk3/g;Lk3/g;)V
+    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->onLayoutChange(Lm3/g;Lm3/g;)V
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/BaseFragmentTopBar;->getTopBar()Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;
 
     move-result-object p0
 
-    invoke-interface {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;->onLayoutChange(Lk3/g;Lk3/g;)V
+    invoke-interface {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;->onLayoutChange(Lm3/g;Lm3/g;)V
 
     return-void
 .end method
@@ -326,10 +326,10 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 0
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/BaseFragmentTopBar;->getTopBar()Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;
 
@@ -354,10 +354,10 @@
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 0
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/BaseFragmentTopBar;->getTopBar()Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;
 

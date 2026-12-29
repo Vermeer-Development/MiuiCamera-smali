@@ -38,7 +38,7 @@
         "",
         "Lokhttp3/Protocol;",
         "protocols",
-        "Lkf/A;",
+        "Lnf/x;",
         "configureTlsExtensions",
         "(Ljavax/net/ssl/SSLSocket;Ljava/lang/String;Ljava/util/List;)V",
         "getSelectedProtocol",
@@ -69,7 +69,7 @@
 .method public constructor <init>(Lokhttp3/internal/platform/android/DeferredSocketAdapter$Factory;)V
     .locals 1
 
-    const-string/jumbo v0, "socketAdapterFactory"
+    const-string v0, "socketAdapterFactory"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -148,7 +148,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sslSocket"
+    const-string v0, "sslSocket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -162,19 +162,18 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {p0, p1, p2, p3}, Lokhttp3/internal/platform/android/SocketAdapter;->configureTlsExtensions(Ljavax/net/ssl/SSLSocket;Ljava/lang/String;Ljava/util/List;)V
 
-    :goto_0
     return-void
 .end method
 
 .method public getSelectedProtocol(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
     .locals 1
 
-    const-string/jumbo v0, "sslSocket"
+    const-string v0, "sslSocket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -186,14 +185,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p0, p1}, Lokhttp3/internal/platform/android/SocketAdapter;->getSelectedProtocol(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -208,7 +206,7 @@
 .method public matchesSocket(Ljavax/net/ssl/SSLSocket;)Z
     .locals 1
 
-    const-string/jumbo v0, "sslSocket"
+    const-string v0, "sslSocket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

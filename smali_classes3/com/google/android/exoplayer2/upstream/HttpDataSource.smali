@@ -108,7 +108,9 @@
 
     if-nez p0, :cond_2
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
     return v0

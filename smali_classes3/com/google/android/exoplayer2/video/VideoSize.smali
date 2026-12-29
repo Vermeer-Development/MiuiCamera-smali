@@ -76,11 +76,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/video/VideoSize;->UNKNOWN:Lcom/google/android/exoplayer2/video/VideoSize;
 
-    new-instance v0, Landroidx/appcompat/app/h;
+    new-instance v0, LC/L;
 
-    const/16 v1, 0xc
+    const/16 v1, 0xb
 
-    invoke-direct {v0, v1}, Landroidx/appcompat/app/h;-><init>(I)V
+    invoke-direct {v0, v1}, LC/L;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/video/VideoSize;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -247,7 +247,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_1
 
     check-cast p1, Lcom/google/android/exoplayer2/video/VideoSize;
 
@@ -277,15 +277,9 @@
 
     if-nez p0, :cond_1
 
-    goto :goto_0
-
-    :cond_1
-    move v0, v2
-
-    :goto_0
     return v0
 
-    :cond_2
+    :cond_1
     return v2
 .end method
 

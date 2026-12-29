@@ -94,10 +94,6 @@
 
 .method public containsKey(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/common/collect/Multimaps$AsMap;->multimap:Lcom/google/common/collect/Multimap;
 
@@ -130,12 +126,6 @@
 
 .method public bridge synthetic get(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     invoke-virtual {p0, p1}, Lcom/google/common/collect/Multimaps$AsMap;->get(Ljava/lang/Object;)Ljava/util/Collection;
@@ -147,10 +137,6 @@
 
 .method public get(Ljava/lang/Object;)Ljava/util/Collection;
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -159,9 +145,6 @@
             "Ljava/util/Collection<",
             "TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     .line 2
@@ -177,12 +160,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -219,12 +201,6 @@
 
 .method public bridge synthetic remove(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     invoke-virtual {p0, p1}, Lcom/google/common/collect/Multimaps$AsMap;->remove(Ljava/lang/Object;)Ljava/util/Collection;
@@ -236,10 +212,6 @@
 
 .method public remove(Ljava/lang/Object;)Ljava/util/Collection;
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -248,9 +220,6 @@
             "Ljava/util/Collection<",
             "TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     .line 2
@@ -266,21 +235,16 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
 .method public removeValuesForKey(Ljava/lang/Object;)V
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/common/collect/Multimaps$AsMap;->multimap:Lcom/google/common/collect/Multimap;
 

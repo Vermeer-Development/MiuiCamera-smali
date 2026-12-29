@@ -3,24 +3,28 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # instance fields
-.field public final synthetic a:Ljava/util/List;
+.field public final synthetic a:I
 
-.field public final synthetic b:Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;
+.field public final synthetic b:I
+
+.field public final synthetic c:Lkotlin/jvm/internal/z;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/util/List;Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;)V
+.method public synthetic constructor <init>(IILkotlin/jvm/internal/z;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;->a:Ljava/util/List;
+    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;->a:I
 
-    iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;->b:Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;
+    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;->b:I
+
+    iput-object p3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;->c:Lkotlin/jvm/internal/z;
 
     return-void
 .end method
@@ -28,15 +32,17 @@
 
 # virtual methods
 .method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+    .locals 2
 
-    check-cast p1, Lb0/x;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;->c:Lkotlin/jvm/internal/z;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;->a:Ljava/util/List;
+    check-cast p1, Ld0/w;
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;->b:Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;
+    iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;->a:I
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->oe(Ljava/util/List;Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Lkf/A;
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/b;->b:I
+
+    invoke-static {v1, p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorHelperKt;->a(IILkotlin/jvm/internal/z;Ld0/w;)Lnf/x;
 
     move-result-object p0
 

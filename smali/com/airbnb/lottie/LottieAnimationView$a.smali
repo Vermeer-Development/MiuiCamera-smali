@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lm/n;
+.implements Lo/n;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lm/n<",
+        "Lo/n<",
         "Ljava/lang/Throwable;",
         ">;"
     }
@@ -32,7 +32,7 @@
 
     check-cast p1, Ljava/lang/Throwable;
 
-    sget-object p0, Ly/g;->a:Landroid/graphics/PathMeasure;
+    sget-object p0, LA/h;->a:Landroid/graphics/PathMeasure;
 
     instance-of p0, p1, Ljava/net/SocketException;
 
@@ -75,11 +75,11 @@
 
     :cond_1
     :goto_0
-    sget-object p0, Ly/c;->a:Ly/b;
+    sget-object p0, LA/d;->a:LA/c;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-object p0, Ly/b;->a:Ljava/util/HashSet;
+    sget-object p0, LA/c;->a:Ljava/util/HashSet;
 
     const-string v0, "Unable to load composition."
 
@@ -89,7 +89,7 @@
 
     if-eqz v1, :cond_2
 
-    goto :goto_1
+    return-void
 
     :cond_2
     const-string v1, "LOTTIE"
@@ -98,6 +98,5 @@
 
     invoke-virtual {p0, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    :goto_1
     return-void
 .end method

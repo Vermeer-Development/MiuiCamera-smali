@@ -42,9 +42,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     iput-object v0, p0, Lcom/google/android/exoplayer2/text/tx3g/Tx3gSubtitle;->cues:Ljava/util/List;
 
@@ -88,14 +86,11 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/text/tx3g/Tx3gSubtitle;->cues:Ljava/util/List;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
-    move-result-object p0
-
-    :goto_0
     return-object p0
 .end method
 
@@ -138,11 +133,10 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method

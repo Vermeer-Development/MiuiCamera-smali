@@ -71,7 +71,7 @@
     return v1
 
     :cond_1
-    invoke-static {}, LV3/h;->a()LV3/h;
+    invoke-static {}, LX3/h;->a()LX3/h;
 
     move-result-object p0
 
@@ -89,7 +89,7 @@
 
     float-to-int p2, p2
 
-    invoke-interface {p0, p1, p2}, LV3/h;->handleBackStackFromTapDown(II)Z
+    invoke-interface {p0, p1, p2}, LX3/h;->handleBackStackFromTapDown(II)Z
 
     move-result p0
 
@@ -123,7 +123,7 @@
     return v1
 
     :cond_5
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result v2
 
@@ -133,7 +133,7 @@
 
     float-to-int p2, p2
 
-    sget v3, Ls0/e;->f:I
+    sget v3, Lu0/d;->f:I
 
     sub-int v2, v3, v2
 

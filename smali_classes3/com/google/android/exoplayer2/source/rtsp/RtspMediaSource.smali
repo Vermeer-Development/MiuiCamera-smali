@@ -130,9 +130,9 @@
 .end method
 
 .method private notifySourceInfoRefreshed()V
-    .locals 9
+    .locals 8
 
-    new-instance v8, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;
+    new-instance v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;
 
     iget-wide v1, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource;->timelineDurationUs:J
 
@@ -146,22 +146,20 @@
 
     const/4 v4, 0x0
 
-    move-object v0, v8
-
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;-><init>(JZZZLjava/lang/Object;Lcom/google/android/exoplayer2/MediaItem;)V
 
-    iget-boolean v0, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource;->timelineIsPlaceholder:Z
+    iget-boolean v1, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource;->timelineIsPlaceholder:Z
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
-    new-instance v0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource$2;
+    new-instance v1, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource$2;
 
-    invoke-direct {v0, p0, v8}, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource$2;-><init>(Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource;Lcom/google/android/exoplayer2/Timeline;)V
+    invoke-direct {v1, p0, v0}, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource$2;-><init>(Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource;Lcom/google/android/exoplayer2/Timeline;)V
 
-    move-object v8, v0
+    move-object v0, v1
 
     :cond_0
-    invoke-virtual {p0, v8}, Lcom/google/android/exoplayer2/source/BaseMediaSource;->refreshSourceInfo(Lcom/google/android/exoplayer2/Timeline;)V
+    invoke-virtual {p0, v0}, Lcom/google/android/exoplayer2/source/BaseMediaSource;->refreshSourceInfo(Lcom/google/android/exoplayer2/Timeline;)V
 
     return-void
 .end method
@@ -171,7 +169,7 @@
 .method public createPeriod(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/upstream/Allocator;J)Lcom/google/android/exoplayer2/source/MediaPeriod;
     .locals 8
 
-    new-instance p1, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;
+    new-instance v0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource;->rtpDataChannelFactory:Lcom/google/android/exoplayer2/source/rtsp/RtpDataChannel$Factory;
 
@@ -187,13 +185,11 @@
 
     iget-boolean v7, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaSource;->debugLoggingEnabled:Z
 
-    move-object v0, p1
-
     move-object v1, p2
 
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;-><init>(Lcom/google/android/exoplayer2/upstream/Allocator;Lcom/google/android/exoplayer2/source/rtsp/RtpDataChannel$Factory;Landroid/net/Uri;Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod$Listener;Ljava/lang/String;Ljavax/net/SocketFactory;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method public getMediaItem()Lcom/google/android/exoplayer2/MediaItem;

@@ -7,7 +7,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter<",
-        "LZ2/c;",
+        "Lb3/c;",
         ">;"
     }
 .end annotation
@@ -33,7 +33,7 @@
 .method public final e(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter$SingleChoiceViewHolder;I)V
     .locals 6
 
-    check-cast p1, LZ2/c;
+    check-cast p1, Lb3/c;
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;->d:Ljava/util/ArrayList;
 
@@ -79,11 +79,11 @@
 
     move-result v2
 
-    iget v3, p1, LZ2/c;->c:I
+    iget v3, p1, Lb3/c;->c:I
 
-    iget-object v4, p1, LZ2/c;->e:Landroid/widget/ImageView;
+    iget-object v4, p1, Lb3/c;->e:Landroid/widget/ImageView;
 
-    iget-object v5, p1, LZ2/c;->d:Landroid/view/ViewGroup;
+    iget-object v5, p1, Lb3/c;->d:Landroid/view/ViewGroup;
 
     if-nez v3, :cond_2
 
@@ -99,7 +99,7 @@
     move v1, v2
 
     :goto_1
-    iget-object p1, p1, LZ2/c;->h:Landroid/widget/TextView;
+    iget-object p1, p1, Lb3/c;->h:Landroid/widget/TextView;
 
     invoke-virtual {p1, v1}, Landroid/widget/TextView;->setTextColor(I)V
 
@@ -107,7 +107,7 @@
 
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    const v0, 0x7f141065
+    const v0, 0x7f1411ed
 
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(I)V
 
@@ -116,7 +116,7 @@
     :cond_2
     invoke-virtual {v5, v1}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v1, v0, LZ2/b;->b:Ljava/lang/String;
+    iget-object v1, v0, Lb3/b;->b:Ljava/lang/String;
 
     invoke-virtual {v5, v1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
@@ -130,13 +130,13 @@
 
     move-result-object v1
 
-    iget-object v3, v0, LZ2/b;->c:Ljava/lang/String;
+    iget-object v3, v0, Lb3/b;->c:Ljava/lang/String;
 
     invoke-virtual {v1, v3}, Lcom/bumptech/glide/RequestBuilder;->load(Ljava/lang/String;)Lcom/bumptech/glide/RequestBuilder;
 
     move-result-object v1
 
-    sget-object v3, LZ2/c;->i:Lcom/bumptech/glide/request/RequestOptions;
+    sget-object v3, Lb3/c;->i:Lcom/bumptech/glide/request/RequestOptions;
 
     invoke-virtual {v1, v3}, Lcom/bumptech/glide/RequestBuilder;->apply(Lcom/bumptech/glide/request/BaseRequestOptions;)Lcom/bumptech/glide/RequestBuilder;
 
@@ -150,7 +150,7 @@
 
     check-cast v1, Lcom/bumptech/glide/RequestBuilder;
 
-    iget-object v3, p1, LZ2/c;->f:LZ2/c$a;
+    iget-object v3, p1, Lb3/c;->f:Lb3/c$a;
 
     invoke-virtual {v1, v3}, Lcom/bumptech/glide/RequestBuilder;->listener(Lcom/bumptech/glide/request/RequestListener;)Lcom/bumptech/glide/RequestBuilder;
 
@@ -160,7 +160,7 @@
 
     iget v0, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;->f:I
 
-    iget-object p1, p1, LZ2/c;->g:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/DownloadView;
+    iget-object p1, p1, Lb3/c;->g:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/DownloadView;
 
     invoke-virtual {p1, v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/DownloadView;->setStateImage(I)V
 
@@ -182,7 +182,7 @@
     return-void
 .end method
 
-.method public final f(Landroid/view/ViewGroup;I)LZ2/c;
+.method public final f(Landroid/view/ViewGroup;I)Lb3/c;
     .locals 2
 
     if-nez p2, :cond_0
@@ -203,9 +203,9 @@
 
     move-result-object p0
 
-    new-instance p1, LZ2/c;
+    new-instance p1, Lb3/c;
 
-    invoke-direct {p1, p0, p2}, LZ2/c;-><init>(Landroid/view/View;I)V
+    invoke-direct {p1, p0, p2}, Lb3/c;-><init>(Landroid/view/View;I)V
 
     return-object p1
 .end method
@@ -242,7 +242,7 @@
 
     const-string/jumbo p1, "type_local"
 
-    iget-object p0, p0, LZ2/b;->a:Ljava/lang/String;
+    iget-object p0, p0, Lb3/b;->a:Ljava/lang/String;
 
     invoke-virtual {p1, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

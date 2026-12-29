@@ -158,11 +158,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/text/Cue;->EMPTY:Lcom/google/android/exoplayer2/text/Cue;
 
-    new-instance v0, LA3/E2;
+    new-instance v0, LC/H;
 
     const/16 v1, 0xe
 
-    invoke-direct {v0, v1}, LA3/E2;-><init>(I)V
+    invoke-direct {v0, v1}, LC/H;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/text/Cue;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -244,6 +244,20 @@
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
+    const/high16 v16, -0x80000000
+
+    const/16 v17, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const v13, -0x800001
+
+    const/4 v14, 0x0
+
+    const/high16 v15, -0x1000000
+
     move-object/from16 v0, p0
 
     move-object/from16 v1, p1
@@ -266,20 +280,6 @@
 
     move/from16 v11, p10
 
-    const/high16 v16, -0x80000000
-
-    const/16 v17, 0x0
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x0
-
-    const v13, -0x800001
-
-    const/4 v14, 0x0
-
-    const/high16 v15, -0x1000000
-
     .line 4
     invoke-direct/range {v0 .. v17}, Lcom/google/android/exoplayer2/text/Cue;-><init>(Ljava/lang/CharSequence;Landroid/text/Layout$Alignment;Landroid/text/Layout$Alignment;Landroid/graphics/Bitmap;FIIFIIFFFZIIF)V
 
@@ -294,6 +294,20 @@
     .end param
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
+
+    const/high16 v16, -0x80000000
+
+    const/16 v17, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/high16 v10, -0x80000000
+
+    const v11, -0x800001
+
+    const v13, -0x800001
 
     move-object/from16 v0, p0
 
@@ -317,20 +331,6 @@
 
     move/from16 v15, p10
 
-    const/high16 v16, -0x80000000
-
-    const/16 v17, 0x0
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x0
-
-    const/high16 v10, -0x80000000
-
-    const v11, -0x800001
-
-    const v13, -0x800001
-
     .line 5
     invoke-direct/range {v0 .. v17}, Lcom/google/android/exoplayer2/text/Cue;-><init>(Ljava/lang/CharSequence;Landroid/text/Layout$Alignment;Landroid/text/Layout$Alignment;Landroid/graphics/Bitmap;FIIFIIFFFZIIF)V
 
@@ -338,7 +338,7 @@
 .end method
 
 .method private constructor <init>(Ljava/lang/CharSequence;Landroid/text/Layout$Alignment;Landroid/text/Layout$Alignment;Landroid/graphics/Bitmap;FIIFIIFFFZIIF)V
-    .locals 4
+    .locals 1
     .param p1    # Ljava/lang/CharSequence;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -356,16 +356,10 @@
         .end annotation
     .end param
 
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move-object v2, p4
-
     .line 6
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    if-nez v1, :cond_0
+    if-nez p1, :cond_0
 
     .line 7
     invoke-static {p4}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
@@ -373,133 +367,106 @@
     goto :goto_1
 
     :cond_0
-    if-nez v2, :cond_1
+    if-nez p4, :cond_1
 
-    const/4 v3, 0x1
+    const/4 v0, 0x1
 
     goto :goto_0
 
     :cond_1
-    const/4 v3, 0x0
+    const/4 v0, 0x0
 
     .line 8
     :goto_0
-    invoke-static {v3}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
+    invoke-static {v0}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
 
     .line 9
     :goto_1
-    instance-of v3, v1, Landroid/text/Spanned;
+    instance-of v0, p1, Landroid/text/Spanned;
 
-    if-eqz v3, :cond_2
+    if-eqz v0, :cond_2
 
     .line 10
     invoke-static {p1}, Landroid/text/SpannedString;->valueOf(Ljava/lang/CharSequence;)Landroid/text/SpannedString;
 
-    move-result-object v1
+    move-result-object p1
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/text/Cue;->text:Ljava/lang/CharSequence;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/text/Cue;->text:Ljava/lang/CharSequence;
 
-    :goto_2
-    move-object v1, p2
-
-    goto :goto_3
+    goto :goto_2
 
     :cond_2
-    if-eqz v1, :cond_3
+    if-eqz p1, :cond_3
 
     .line 11
     invoke-interface {p1}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p1
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/text/Cue;->text:Ljava/lang/CharSequence;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/text/Cue;->text:Ljava/lang/CharSequence;
 
     goto :goto_2
 
     :cond_3
-    const/4 v1, 0x0
+    const/4 p1, 0x0
 
     .line 12
-    iput-object v1, v0, Lcom/google/android/exoplayer2/text/Cue;->text:Ljava/lang/CharSequence;
-
-    goto :goto_2
+    iput-object p1, p0, Lcom/google/android/exoplayer2/text/Cue;->text:Ljava/lang/CharSequence;
 
     .line 13
-    :goto_3
-    iput-object v1, v0, Lcom/google/android/exoplayer2/text/Cue;->textAlignment:Landroid/text/Layout$Alignment;
-
-    move-object v1, p3
+    :goto_2
+    iput-object p2, p0, Lcom/google/android/exoplayer2/text/Cue;->textAlignment:Landroid/text/Layout$Alignment;
 
     .line 14
-    iput-object v1, v0, Lcom/google/android/exoplayer2/text/Cue;->multiRowAlignment:Landroid/text/Layout$Alignment;
+    iput-object p3, p0, Lcom/google/android/exoplayer2/text/Cue;->multiRowAlignment:Landroid/text/Layout$Alignment;
 
     .line 15
-    iput-object v2, v0, Lcom/google/android/exoplayer2/text/Cue;->bitmap:Landroid/graphics/Bitmap;
-
-    move v1, p5
+    iput-object p4, p0, Lcom/google/android/exoplayer2/text/Cue;->bitmap:Landroid/graphics/Bitmap;
 
     .line 16
-    iput v1, v0, Lcom/google/android/exoplayer2/text/Cue;->line:F
-
-    move v1, p6
+    iput p5, p0, Lcom/google/android/exoplayer2/text/Cue;->line:F
 
     .line 17
-    iput v1, v0, Lcom/google/android/exoplayer2/text/Cue;->lineType:I
-
-    move v1, p7
+    iput p6, p0, Lcom/google/android/exoplayer2/text/Cue;->lineType:I
 
     .line 18
-    iput v1, v0, Lcom/google/android/exoplayer2/text/Cue;->lineAnchor:I
-
-    move v1, p8
+    iput p7, p0, Lcom/google/android/exoplayer2/text/Cue;->lineAnchor:I
 
     .line 19
-    iput v1, v0, Lcom/google/android/exoplayer2/text/Cue;->position:F
-
-    move v1, p9
+    iput p8, p0, Lcom/google/android/exoplayer2/text/Cue;->position:F
 
     .line 20
-    iput v1, v0, Lcom/google/android/exoplayer2/text/Cue;->positionAnchor:I
-
-    move/from16 v1, p12
+    iput p9, p0, Lcom/google/android/exoplayer2/text/Cue;->positionAnchor:I
 
     .line 21
-    iput v1, v0, Lcom/google/android/exoplayer2/text/Cue;->size:F
-
-    move/from16 v1, p13
+    iput p12, p0, Lcom/google/android/exoplayer2/text/Cue;->size:F
 
     .line 22
-    iput v1, v0, Lcom/google/android/exoplayer2/text/Cue;->bitmapHeight:F
-
-    move/from16 v1, p14
+    iput p13, p0, Lcom/google/android/exoplayer2/text/Cue;->bitmapHeight:F
 
     .line 23
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/text/Cue;->windowColorSet:Z
+    iput-boolean p14, p0, Lcom/google/android/exoplayer2/text/Cue;->windowColorSet:Z
 
-    move/from16 v1, p15
+    move/from16 p1, p15
 
     .line 24
-    iput v1, v0, Lcom/google/android/exoplayer2/text/Cue;->windowColor:I
-
-    move v1, p10
+    iput p1, p0, Lcom/google/android/exoplayer2/text/Cue;->windowColor:I
 
     .line 25
-    iput v1, v0, Lcom/google/android/exoplayer2/text/Cue;->textSizeType:I
-
-    move v1, p11
+    iput p10, p0, Lcom/google/android/exoplayer2/text/Cue;->textSizeType:I
 
     .line 26
-    iput v1, v0, Lcom/google/android/exoplayer2/text/Cue;->textSize:F
+    iput p11, p0, Lcom/google/android/exoplayer2/text/Cue;->textSize:F
 
-    move/from16 v1, p16
+    move/from16 p1, p16
 
     .line 27
-    iput v1, v0, Lcom/google/android/exoplayer2/text/Cue;->verticalType:I
+    iput p1, p0, Lcom/google/android/exoplayer2/text/Cue;->verticalType:I
 
-    move/from16 v1, p17
+    move/from16 p1, p17
 
     .line 28
-    iput v1, v0, Lcom/google/android/exoplayer2/text/Cue;->shearDegrees:F
+    iput p1, p0, Lcom/google/android/exoplayer2/text/Cue;->shearDegrees:F
 
     return-void
 .end method
@@ -930,7 +897,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_4
+    if-eqz p1, :cond_3
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -940,7 +907,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto/16 :goto_2
+    goto/16 :goto_1
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/text/Cue;
@@ -1079,16 +1046,10 @@
 
     if-nez p0, :cond_3
 
-    goto :goto_1
-
-    :cond_3
-    move v0, v1
-
-    :goto_1
     return v0
 
-    :cond_4
-    :goto_2
+    :cond_3
+    :goto_1
     return v1
 .end method
 
@@ -1171,19 +1132,23 @@
 
     move-result-object v15
 
-    move-object/from16 v18, v1
+    move-object/from16 v16, v1
 
     iget v1, v0, Lcom/google/android/exoplayer2/text/Cue;->verticalType:I
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v16
+    move-result-object v1
 
     iget v0, v0, Lcom/google/android/exoplayer2/text/Cue;->shearDegrees:F
 
     invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     move-result-object v17
+
+    move-object/from16 v18, v16
+
+    move-object/from16 v16, v1
 
     move-object/from16 v1, v18
 

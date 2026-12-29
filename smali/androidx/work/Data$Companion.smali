@@ -144,7 +144,7 @@
     :cond_0
     const-string v0, "Unsupported version number: "
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -161,7 +161,7 @@
     :cond_1
     const-string p0, "Magic number doesn\'t match: "
 
-    invoke-static {v0, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -183,7 +183,7 @@
 
     if-nez p1, :cond_0
 
-    goto/16 :goto_7
+    return-object v0
 
     :cond_0
     const/4 v1, 0x1
@@ -196,9 +196,9 @@
 
     invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
-    move-result-object v0
+    move-result-object p0
 
-    goto/16 :goto_7
+    return-object p0
 
     :cond_1
     const/4 v1, 0x2
@@ -211,9 +211,9 @@
 
     invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
 
-    move-result-object v0
+    move-result-object p0
 
-    goto/16 :goto_7
+    return-object p0
 
     :cond_2
     const/4 v1, 0x3
@@ -226,9 +226,9 @@
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v0
+    move-result-object p0
 
-    goto/16 :goto_7
+    return-object p0
 
     :cond_3
     const/4 v1, 0x4
@@ -241,9 +241,9 @@
 
     invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object v0
+    move-result-object p0
 
-    goto/16 :goto_7
+    return-object p0
 
     :cond_4
     const/4 v1, 0x5
@@ -256,9 +256,9 @@
 
     invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    move-result-object v0
+    move-result-object p0
 
-    goto/16 :goto_7
+    return-object p0
 
     :cond_5
     const/4 v1, 0x6
@@ -271,9 +271,9 @@
 
     invoke-static {p0, p1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
-    move-result-object v0
+    move-result-object p0
 
-    goto/16 :goto_7
+    return-object p0
 
     :cond_6
     const/4 v1, 0x7
@@ -282,16 +282,16 @@
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readUTF()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    goto/16 :goto_7
+    return-object p0
 
     :cond_7
     const/16 v1, 0x8
 
     const/4 v2, 0x0
 
-    if-ne p1, v1, :cond_8
+    if-ne p1, v1, :cond_9
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readInt()I
 
@@ -300,7 +300,7 @@
     new-array v0, p1, [Ljava/lang/Boolean;
 
     :goto_0
-    if-ge v2, p1, :cond_10
+    if-ge v2, p1, :cond_8
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readBoolean()Z
 
@@ -317,9 +317,12 @@
     goto :goto_0
 
     :cond_8
+    return-object v0
+
+    :cond_9
     const/16 v1, 0x9
 
-    if-ne p1, v1, :cond_9
+    if-ne p1, v1, :cond_b
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readInt()I
 
@@ -328,7 +331,7 @@
     new-array v0, p1, [Ljava/lang/Byte;
 
     :goto_1
-    if-ge v2, p1, :cond_10
+    if-ge v2, p1, :cond_a
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readByte()B
 
@@ -344,10 +347,13 @@
 
     goto :goto_1
 
-    :cond_9
+    :cond_a
+    return-object v0
+
+    :cond_b
     const/16 v1, 0xa
 
-    if-ne p1, v1, :cond_a
+    if-ne p1, v1, :cond_d
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readInt()I
 
@@ -356,7 +362,7 @@
     new-array v0, p1, [Ljava/lang/Integer;
 
     :goto_2
-    if-ge v2, p1, :cond_10
+    if-ge v2, p1, :cond_c
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readInt()I
 
@@ -372,10 +378,13 @@
 
     goto :goto_2
 
-    :cond_a
+    :cond_c
+    return-object v0
+
+    :cond_d
     const/16 v1, 0xb
 
-    if-ne p1, v1, :cond_b
+    if-ne p1, v1, :cond_f
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readInt()I
 
@@ -384,7 +393,7 @@
     new-array v0, p1, [Ljava/lang/Long;
 
     :goto_3
-    if-ge v2, p1, :cond_10
+    if-ge v2, p1, :cond_e
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readLong()J
 
@@ -400,10 +409,13 @@
 
     goto :goto_3
 
-    :cond_b
+    :cond_e
+    return-object v0
+
+    :cond_f
     const/16 v1, 0xc
 
-    if-ne p1, v1, :cond_c
+    if-ne p1, v1, :cond_11
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readInt()I
 
@@ -428,10 +440,13 @@
 
     goto :goto_4
 
-    :cond_c
+    :cond_10
+    return-object v0
+
+    :cond_11
     const/16 v1, 0xd
 
-    if-ne p1, v1, :cond_d
+    if-ne p1, v1, :cond_13
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readInt()I
 
@@ -440,7 +455,7 @@
     new-array v0, p1, [Ljava/lang/Double;
 
     :goto_5
-    if-ge v2, p1, :cond_10
+    if-ge v2, p1, :cond_12
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readDouble()D
 
@@ -456,10 +471,13 @@
 
     goto :goto_5
 
-    :cond_d
+    :cond_12
+    return-object v0
+
+    :cond_13
     const/16 v1, 0xe
 
-    if-ne p1, v1, :cond_11
+    if-ne p1, v1, :cond_16
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readInt()I
 
@@ -468,7 +486,7 @@
     new-array v1, p1, [Ljava/lang/String;
 
     :goto_6
-    if-ge v2, p1, :cond_f
+    if-ge v2, p1, :cond_15
 
     invoke-virtual {p0}, Ljava/io/DataInputStream;->readUTF()Ljava/lang/String;
 
@@ -480,30 +498,26 @@
 
     move-result v4
 
-    if-eqz v4, :cond_e
+    if-eqz v4, :cond_14
 
     move-object v3, v0
 
-    :cond_e
+    :cond_14
     aput-object v3, v1, v2
 
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_6
 
-    :cond_f
-    move-object v0, v1
+    :cond_15
+    return-object v1
 
-    :cond_10
-    :goto_7
-    return-object v0
-
-    :cond_11
+    :cond_16
     new-instance p0, Ljava/lang/IllegalStateException;
 
     const-string v0, "Unsupported type "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -521,13 +535,13 @@
 
     sget-object v1, Lkotlin/jvm/internal/D;->a:Lkotlin/jvm/internal/E;
 
-    invoke-virtual {v1, v0}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v1, v0}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v0
 
     const-class v2, [Ljava/lang/Boolean;
 
-    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v2
 
@@ -558,7 +572,7 @@
     :cond_0
     const-class v2, [Ljava/lang/Byte;
 
-    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v2
 
@@ -575,7 +589,7 @@
     :cond_1
     const-class v2, [Ljava/lang/Integer;
 
-    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v2
 
@@ -592,7 +606,7 @@
     :cond_2
     const-class v2, [Ljava/lang/Long;
 
-    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v2
 
@@ -609,7 +623,7 @@
     :cond_3
     const-class v2, [Ljava/lang/Float;
 
-    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v2
 
@@ -626,7 +640,7 @@
     :cond_4
     const-class v2, [Ljava/lang/Double;
 
-    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v2
 
@@ -643,7 +657,7 @@
     :cond_5
     const-class v2, [Ljava/lang/String;
 
-    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v1, v2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v2
 
@@ -883,11 +897,11 @@
 
     move-result-object p1
 
-    invoke-virtual {v1, p1}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v1, p1}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object p1
 
-    invoke-interface {p1}, LGf/d;->getQualifiedName()Ljava/lang/String;
+    invoke-interface {p1}, LJf/d;->getQualifiedName()Ljava/lang/String;
 
     move-result-object p1
 
@@ -1071,11 +1085,11 @@
 
     sget-object v0, Lkotlin/jvm/internal/D;->a:Lkotlin/jvm/internal/E;
 
-    invoke-virtual {v0, p2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v0, p2}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object p2
 
-    invoke-interface {p2}, LGf/d;->getSimpleName()Ljava/lang/String;
+    invoke-interface {p2}, LJf/d;->getSimpleName()Ljava/lang/String;
 
     move-result-object p2
 
@@ -1107,7 +1121,7 @@
 
 # virtual methods
 .method public final fromByteArray([B)Landroidx/work/Data;
-    .locals 7
+    .locals 6
     .annotation build Landroidx/room/TypeConverter;
     .end annotation
 
@@ -1147,8 +1161,6 @@
 
     const/4 v2, 0x0
 
-    const/4 v3, 0x0
-
     if-eqz p1, :cond_2
 
     new-instance p1, Ljava/io/ObjectInputStream;
@@ -1168,17 +1180,17 @@
 
     invoke-virtual {p1}, Ljava/io/ObjectInputStream;->readUTF()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    const-string/jumbo v5, "readUTF()"
+    const-string/jumbo v4, "readUTF()"
 
-    invoke-static {v4, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-virtual {p1}, Ljava/io/ObjectInputStream;->readObject()Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-interface {v0, v4, v5}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v3, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -1193,22 +1205,12 @@
 
     :cond_1
     :try_start_2
-    invoke-static {p1, v3}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {p1}, Ljava/io/Closeable;->close()V
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_1
     .catch Ljava/lang/ClassNotFoundException; {:try_start_2 .. :try_end_2} :catch_0
 
     goto :goto_6
-
-    :catch_0
-    move-exception p1
-
-    goto :goto_4
-
-    :catch_1
-    move-exception p1
-
-    goto :goto_5
 
     :goto_1
     :try_start_3
@@ -1220,9 +1222,19 @@
     move-exception v2
 
     :try_start_4
-    invoke-static {p1, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p1, v1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v2
+
+    :catch_0
+    move-exception p1
+
+    goto :goto_4
+
+    :catch_1
+    move-exception p1
+
+    goto :goto_5
 
     :cond_2
     new-instance p1, Ljava/io/DataInputStream;
@@ -1244,21 +1256,21 @@
 
     invoke-virtual {p1}, Ljava/io/DataInputStream;->readByte()B
 
-    move-result v4
+    move-result v3
 
-    invoke-static {p1, v4}, Landroidx/work/Data$Companion;->fromByteArray$readValue(Ljava/io/DataInputStream;B)Ljava/lang/Object;
+    invoke-static {p1, v3}, Landroidx/work/Data$Companion;->fromByteArray$readValue(Ljava/io/DataInputStream;B)Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v3
 
     invoke-virtual {p1}, Ljava/io/DataInputStream;->readUTF()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v4
 
-    const-string v6, "key"
+    const-string v5, "key"
 
-    invoke-static {v5, v6}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {v0, v5, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v4, v3}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_2
 
@@ -1273,7 +1285,7 @@
 
     :cond_3
     :try_start_6
-    invoke-static {p1, v3}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {p1}, Ljava/io/Closeable;->close()V
     :try_end_6
     .catch Ljava/io/IOException; {:try_start_6 .. :try_end_6} :catch_1
     .catch Ljava/lang/ClassNotFoundException; {:try_start_6 .. :try_end_6} :catch_0
@@ -1290,7 +1302,7 @@
     move-exception v2
 
     :try_start_8
-    invoke-static {p1, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p1, v1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v2
     :try_end_8
@@ -1362,7 +1374,7 @@
 
     invoke-direct {v0, p0}, Ljava/io/ObjectOutputStream;-><init>(Ljava/io/OutputStream;)V
     :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_2
 
     :try_start_2
     invoke-virtual {p1}, Landroidx/work/Data;->size()I
@@ -1418,19 +1430,17 @@
     goto :goto_1
 
     :cond_0
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    const/4 p1, 0x0
-
     :try_start_3
-    invoke-static {v0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {v0}, Ljava/io/Closeable;->close()V
     :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+    .catchall {:try_start_3 .. :try_end_3} :catchall_2
 
     :try_start_4
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {p0}, Ljava/io/Closeable;->close()V
 
     invoke-virtual {p0}, Ljava/io/ByteArrayOutputStream;->size()I
 
@@ -1448,12 +1458,7 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    goto :goto_4
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_3
+    return-object p0
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -1466,28 +1471,25 @@
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
-    :catchall_1
-    move-exception p1
-
-    goto :goto_2
-
     :goto_1
     :try_start_5
     throw p1
     :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_2
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
-    :catchall_2
+    :catchall_1
     move-exception v1
 
     :try_start_6
-    invoke-static {v0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v1
     :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+    .catchall {:try_start_6 .. :try_end_6} :catchall_2
 
-    :goto_2
+    :catchall_2
+    move-exception p1
+
     :try_start_7
     throw p1
     :try_end_7
@@ -1497,13 +1499,15 @@
     move-exception v0
 
     :try_start_8
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
     :try_end_8
     .catch Ljava/io/IOException; {:try_start_8 .. :try_end_8} :catch_0
 
-    :goto_3
+    :catch_0
+    move-exception p0
+
     invoke-static {}, Landroidx/work/Data_Kt;->access$getTAG$p()Ljava/lang/String;
 
     move-result-object p1
@@ -1520,7 +1524,6 @@
 
     new-array p0, p0, [B
 
-    :goto_4
     return-object p0
 .end method
 
@@ -1620,10 +1623,8 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    const/4 p1, 0x0
-
     :try_start_2
-    invoke-static {v0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {v0}, Ljava/io/Closeable;->close()V
 
     const-string/jumbo p1, "{\n                ByteAr\u2026          }\n            }"
 
@@ -1631,12 +1632,7 @@
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_3
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
+    return-object p0
 
     :cond_1
     :try_start_3
@@ -1660,13 +1656,15 @@
     move-exception p1
 
     :try_start_5
-    invoke-static {v0, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw p1
     :try_end_5
     .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_0
 
-    :goto_2
+    :catch_0
+    move-exception p0
+
     invoke-static {}, Landroidx/work/Data_Kt;->access$getTAG$p()Ljava/lang/String;
 
     move-result-object p1
@@ -1683,6 +1681,5 @@
 
     new-array p0, p0, [B
 
-    :goto_3
     return-object p0
 .end method

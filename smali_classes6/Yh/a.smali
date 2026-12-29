@@ -4,5 +4,8 @@
 
 
 # virtual methods
-.method public abstract l(Landroid/graphics/Rect;)V
+.method public abstract g1(I)Z
+.end method
+
+.method public abstract lc(I)V
 .end method

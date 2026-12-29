@@ -4,243 +4,166 @@
 
 
 # static fields
-.field public static final c:J
+.field public static final f:Ljava/util/regex/Pattern;
+
+.field public static final g:Ljava/util/regex/Pattern;
 
 
 # instance fields
-.field public final a:Ljava/util/HashMap;
-    .annotation build Landroidx/annotation/NonNull;
+.field public a:Z
+
+.field public b:J
+    .annotation build Landroidx/annotation/IntRange;
+        from = -0x1L
     .end annotation
 .end field
 
-.field public final b:Ljava/util/HashMap;
-    .annotation build Landroidx/annotation/NonNull;
+.field public c:Ljava/lang/String;
+    .annotation build Landroidx/annotation/Nullable;
     .end annotation
 .end field
+
+.field public d:Ljava/lang/String;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+.end field
+
+.field public e:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 1
 
-    sget-object v0, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+    const-string v0, "attachment;\\s*filename\\s*=\\s*\"([^\"]*)\""
 
-    const-wide/16 v1, 0x64
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
 
-    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/TimeUnit;->toNanos(J)J
+    move-result-object v0
 
-    move-result-wide v0
+    sput-object v0, LEe/c;->f:Ljava/util/regex/Pattern;
 
-    sput-wide v0, LEe/c;->c:J
+    const-string v0, "attachment;\\s*filename\\s*=\\s*(.*)"
 
-    return-void
-.end method
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
 
-.method public constructor <init>()V
-    .locals 2
+    move-result-object v0
 
-    new-instance v0, Ljava/util/HashMap;
-
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-
-    new-instance v1, Ljava/util/HashMap;
-
-    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object v0, p0, LEe/c;->a:Ljava/util/HashMap;
-
-    iput-object v1, p0, LEe/c;->b:Ljava/util/HashMap;
+    sput-object v0, LEe/c;->g:Ljava/util/regex/Pattern;
 
     return-void
 .end method
 
+.method public static a(Lcom/xiaomi/okdownload/core/connection/a$a;)Ljava/lang/String;
+    .locals 5
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
 
-# virtual methods
-.method public final a(Ljava/lang/String;)V
-    .locals 4
-    .param p1    # Ljava/lang/String;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
 
-    iget-object v0, p0, LEe/c;->a:Ljava/util/HashMap;
+    const-string v0, "Content-Disposition"
 
-    monitor-enter v0
+    invoke-interface {p0, v0}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
 
-    :try_start_0
-    iget-object v1, p0, LEe/c;->a:Ljava/util/HashMap;
+    move-result-object p0
 
-    invoke-virtual {v1, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    const-string v0, "The filename ["
 
-    move-result-object v1
+    const/4 v1, 0x0
 
-    check-cast v1, Ljava/util/concurrent/atomic/AtomicInteger;
-
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_2
-
-    if-eqz v1, :cond_2
-
-    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
-
-    move-result v0
-
-    if-nez v0, :cond_2
-
-    iget-object v0, p0, LEe/c;->b:Ljava/util/HashMap;
-
-    monitor-enter v0
-
-    :try_start_1
-    iget-object v2, p0, LEe/c;->b:Ljava/util/HashMap;
-
-    invoke-virtual {v2, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Ljava/lang/Thread;
-
-    if-eqz v2, :cond_0
-
-    iget-object v3, p0, LEe/c;->b:Ljava/util/HashMap;
-
-    invoke-virtual {v3, p1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_0
-    :goto_0
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    if-eqz v2, :cond_1
-
-    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    invoke-static {v2}, Ljava/util/concurrent/locks/LockSupport;->unpark(Ljava/lang/Thread;)V
-
-    :cond_1
-    iget-object v1, p0, LEe/c;->a:Ljava/util/HashMap;
-
-    monitor-enter v1
-
-    :try_start_2
-    iget-object p0, p0, LEe/c;->a:Ljava/util/HashMap;
-
-    invoke-virtual {p0, p1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    monitor-exit v1
+    if-nez p0, :cond_0
 
     goto :goto_2
 
-    :catchall_1
-    move-exception p0
-
-    monitor-exit v1
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
-
-    throw p0
-
-    :goto_1
-    :try_start_3
-    monitor-exit v0
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    throw p0
-
-    :cond_2
-    :goto_2
-    return-void
-
-    :catchall_2
-    move-exception p0
-
-    :try_start_4
-    monitor-exit v0
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_2
-
-    throw p0
-.end method
-
-.method public final b(Ljava/lang/String;)V
-    .locals 2
-    .param p1    # Ljava/lang/String;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-
-    iget-object v0, p0, LEe/c;->a:Ljava/util/HashMap;
-
-    monitor-enter v0
-
+    :cond_0
     :try_start_0
-    iget-object v1, p0, LEe/c;->a:Ljava/util/HashMap;
+    sget-object v2, LEe/c;->f:Ljava/util/regex/Pattern;
 
-    invoke-virtual {v1, p1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, p0}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
 
-    move-result-object v1
+    move-result-object v2
 
-    check-cast v1, Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-virtual {v2}, Ljava/util/regex/Matcher;->find()Z
 
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+    move-result v3
 
-    if-nez v1, :cond_0
+    const/4 v4, 0x1
 
-    new-instance v1, Ljava/util/concurrent/atomic/AtomicInteger;
+    if-eqz v3, :cond_1
 
-    const/4 v0, 0x0
+    invoke-virtual {v2, v4}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
 
-    invoke-direct {v1, v0}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
-
-    iget-object v0, p0, LEe/c;->a:Ljava/util/HashMap;
-
-    monitor-enter v0
-
-    :try_start_1
-    iget-object p0, p0, LEe/c;->a:Ljava/util/HashMap;
-
-    invoke-virtual {p0, p1, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    monitor-exit v0
+    move-result-object p0
 
     goto :goto_0
 
-    :catchall_0
-    move-exception p0
+    :cond_1
+    sget-object v2, LEe/c;->g:Ljava/util/regex/Pattern;
 
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    invoke-virtual {v2, p0}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
 
-    throw p0
+    move-result-object p0
 
-    :cond_0
+    invoke-virtual {p0}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    invoke-virtual {p0, v4}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    goto :goto_0
+
+    :cond_2
+    move-object p0, v1
+
     :goto_0
-    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+    if-eqz p0, :cond_4
 
-    return-void
+    const-string v2, "../"
 
-    :catchall_1
-    move-exception p0
+    invoke-virtual {p0, v2}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
-    :try_start_2
-    monitor-exit v0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+    move-result v2
 
-    throw p0
+    if-nez v2, :cond_3
+
+    goto :goto_1
+
+    :cond_3
+    new-instance v2, LFe/a;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, "] from the response is not allowable, because it contains \'../\', which can raise the directory traversal vulnerability"
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v2, p0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v2
+    :try_end_0
+    .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_4
+    :goto_1
+    return-object p0
+
+    :catch_0
+    :goto_2
+    return-object v1
 .end method

@@ -1,5 +1,5 @@
 .class public Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;
-.super LZ2/b;
+.super Lb3/b;
 .source "SourceFile"
 
 # interfaces
@@ -10,7 +10,7 @@
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "LZ2/b;",
+        "Lb3/b;",
         "Landroid/os/Parcelable;",
         "Ljava/lang/Comparable<",
         "Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;",
@@ -59,7 +59,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const v0, 0x7f140afc
+    const v0, 0x7f140bd3
 
     iput v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;->d:I
 
@@ -83,9 +83,9 @@
 
     const-string/jumbo v1, "type_local"
 
-    iput-object v1, v0, LZ2/b;->a:Ljava/lang/String;
+    iput-object v1, v0, Lb3/b;->a:Ljava/lang/String;
 
-    const v1, 0x7f140afc
+    const v1, 0x7f140bd3
 
     iput v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;->d:I
 
@@ -97,7 +97,7 @@
 
     move-result-object v1
 
-    iput-object v1, v0, LZ2/b;->b:Ljava/lang/String;
+    iput-object v1, v0, Lb3/b;->b:Ljava/lang/String;
 
     const-string v1, "mipro-medium"
 
@@ -114,14 +114,14 @@
 
 
 # virtual methods
-.method public b()Ljava/lang/String;
+.method public a()Ljava/lang/String;
     .locals 3
 
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v0, LHh/c;->a:Ljava/lang/String;
+    sget-object v0, LLg/n;->a:Ljava/lang/String;
 
     invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -129,7 +129,7 @@
 
     const-wide/16 v1, 0x0
 
-    invoke-static {v1, v2, v0, p0}, LA/c0;->b(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v2, v0, p0}, LQ1/w;->c(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -154,14 +154,22 @@
     return p0
 .end method
 
-.method public final d()Ljava/lang/String;
+.method public final describeContents()I
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final e()Ljava/lang/String;
     .locals 1
 
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;->b()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;->a()Ljava/lang/String;
 
     move-result-object p0
 
@@ -178,14 +186,6 @@
     return-object p0
 .end method
 
-.method public final describeContents()I
-    .locals 0
-
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
 .method public equals(Ljava/lang/Object;)Z
     .locals 4
 
@@ -198,7 +198,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_4
+    if-eqz p1, :cond_3
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -210,7 +210,7 @@
 
     if-eq v2, v3, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;
@@ -228,9 +228,9 @@
     if-eqz v2, :cond_3
 
     :cond_2
-    iget-object v2, p0, LZ2/b;->a:Ljava/lang/String;
+    iget-object v2, p0, Lb3/b;->a:Ljava/lang/String;
 
-    iget-object v3, p1, LZ2/b;->a:Ljava/lang/String;
+    iget-object v3, p1, Lb3/b;->a:Ljava/lang/String;
 
     invoke-static {v2, v3}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
@@ -238,9 +238,9 @@
 
     if-eqz v2, :cond_3
 
-    iget-object p0, p0, LZ2/b;->b:Ljava/lang/String;
+    iget-object p0, p0, Lb3/b;->b:Ljava/lang/String;
 
-    iget-object p1, p1, LZ2/b;->b:Ljava/lang/String;
+    iget-object p1, p1, Lb3/b;->b:Ljava/lang/String;
 
     invoke-static {p0, p1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
@@ -248,16 +248,10 @@
 
     if-eqz p0, :cond_3
 
-    goto :goto_0
-
-    :cond_3
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_4
-    :goto_1
+    :cond_3
+    :goto_0
     return v1
 .end method
 

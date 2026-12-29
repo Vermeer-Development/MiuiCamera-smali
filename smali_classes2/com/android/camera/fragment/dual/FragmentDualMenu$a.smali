@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/dual/FragmentDualMenu;->K7()V
+    value = Lcom/android/camera/fragment/dual/FragmentDualMenu;->J7()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

@@ -6,7 +6,7 @@
 # annotations
 .annotation build Landroidx/room/Database;
     entities = {
-        LS7/a;
+        LU7/a;
     }
     version = 0x1
 .end annotation
@@ -47,5 +47,5 @@
 
 
 # virtual methods
-.method public abstract a()LT7/a;
+.method public abstract a()LV7/a;
 .end method

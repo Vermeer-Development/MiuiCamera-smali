@@ -11,6 +11,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation system Ldalvik/annotation/EnclosingClass;
     value = Lcom/google/common/base/Predicates;
 .end annotation
@@ -90,10 +93,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/base/Predicates$ContainsPatternPredicate;
 
@@ -135,7 +134,9 @@
 
     if-ne p0, p1, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -208,17 +209,11 @@
 
     move-result-object p0
 
-    const/16 v0, 0x15
+    const-string v0, "Predicates.contains("
 
-    invoke-static {v0, p0}, LA/S;->d(ILjava/lang/String;)I
+    const-string v1, ")"
 
-    move-result v0
-
-    const-string v1, "Predicates.contains("
-
-    const-string v2, ")"
-
-    invoke-static {v0, v1, p0, v2}, LA/H2;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

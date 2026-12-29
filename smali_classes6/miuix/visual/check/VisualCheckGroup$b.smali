@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract c(Lmiuix/visual/check/VisualCheckGroup;I)V
+.method public abstract e(Lmiuix/visual/check/VisualCheckGroup;I)V
     .param p2    # I
         .annotation build Landroidx/annotation/IdRes;
         .end annotation

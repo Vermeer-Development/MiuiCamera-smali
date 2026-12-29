@@ -17,7 +17,7 @@
         "contains",
         "(Landroid/util/SparseArray;I)Z",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "set",
         "(Landroid/util/SparseArray;ILjava/lang/Object;)V",
         "other",
@@ -31,7 +31,7 @@
         "(Landroid/util/SparseArray;ILjava/lang/Object;)Ljava/lang/Object;",
         "Lkotlin/Function0;",
         "getOrElse",
-        "(Landroid/util/SparseArray;ILzf/a;)Ljava/lang/Object;",
+        "(Landroid/util/SparseArray;ILCf/a;)Ljava/lang/Object;",
         "isEmpty",
         "(Landroid/util/SparseArray;)Z",
         "isNotEmpty",
@@ -42,10 +42,10 @@
         "Lkotlin/Function2;",
         "action",
         "forEach",
-        "(Landroid/util/SparseArray;Lzf/p;)V",
-        "Llf/A;",
+        "(Landroid/util/SparseArray;LCf/p;)V",
+        "Lof/C;",
         "keyIterator",
-        "(Landroid/util/SparseArray;)Llf/A;",
+        "(Landroid/util/SparseArray;)Lof/C;",
         "",
         "valueIterator",
         "(Landroid/util/SparseArray;)Ljava/util/Iterator;",
@@ -85,12 +85,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -114,12 +113,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -143,16 +141,15 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public static final forEach(Landroid/util/SparseArray;Lzf/p;)V
+.method public static final forEach(Landroid/util/SparseArray;LCf/p;)V
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -161,11 +158,11 @@
             ">(",
             "Landroid/util/SparseArray<",
             "TT;>;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Ljava/lang/Integer;",
             "-TT;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -191,7 +188,7 @@
 
     move-result-object v3
 
-    invoke-interface {p1, v2, v3}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2, v3}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     add-int/lit8 v1, v1, 0x1
 
@@ -219,16 +216,13 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-object p2
 
     :cond_0
-    move-object p2, p0
-
-    :goto_0
-    return-object p2
+    return-object p0
 .end method
 
-.method public static final getOrElse(Landroid/util/SparseArray;ILzf/a;)Ljava/lang/Object;
+.method public static final getOrElse(Landroid/util/SparseArray;ILCf/a;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -237,7 +231,7 @@
             ">(",
             "Landroid/util/SparseArray<",
             "TT;>;I",
-            "Lzf/a<",
+            "LCf/a<",
             "+TT;>;)TT;"
         }
     .end annotation
@@ -248,7 +242,7 @@
 
     if-nez p0, :cond_0
 
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -295,12 +289,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -324,16 +317,15 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public static final keyIterator(Landroid/util/SparseArray;)Llf/A;
+.method public static final keyIterator(Landroid/util/SparseArray;)Lof/C;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -342,7 +334,7 @@
             ">(",
             "Landroid/util/SparseArray<",
             "TT;>;)",
-            "Llf/A;"
+            "Lof/C;"
         }
     .end annotation
 

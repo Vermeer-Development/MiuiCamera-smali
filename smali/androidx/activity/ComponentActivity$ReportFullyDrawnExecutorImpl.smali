@@ -31,7 +31,7 @@
         "(Landroidx/activity/ComponentActivity;)V",
         "Landroid/view/View;",
         "view",
-        "Lkf/A;",
+        "Lnf/x;",
         "viewCreated",
         "(Landroid/view/View;)V",
         "activityDestroyed",
@@ -218,12 +218,12 @@
 
     invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->postInvalidate()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     new-instance v0, Landroidx/activity/f;
@@ -232,7 +232,6 @@
 
     invoke-virtual {p1, v0}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -301,7 +300,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
@@ -329,7 +328,6 @@
     invoke-virtual {v0, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

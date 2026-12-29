@@ -3,42 +3,56 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Function;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lr2/f;
+.field public final synthetic a:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;
 
-.field public final synthetic b:I
+.field public final synthetic b:Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;
+
+.field public final synthetic c:Lt2/e;
+
+.field public final synthetic d:I
+
+.field public final synthetic e:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lr2/f;I)V
+.method public synthetic constructor <init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;Lt2/e;II)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->a:Lr2/f;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->a:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;
 
-    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->b:I
+    iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->b:Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;
+
+    iput-object p3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->c:Lt2/e;
+
+    iput p4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->d:I
+
+    iput p5, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->e:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final run()V
+    .locals 4
 
-    check-cast p1, Lf0/k0;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->a:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->a:Lr2/f;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->c:Lt2/e;
 
-    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->b:I
+    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->b:Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->a(Lr2/f;ILf0/k0;)Ljava/lang/Boolean;
+    iget v3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->d:I
 
-    move-result-object p0
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/b;->e:I
 
-    return-object p0
+    invoke-static {v0, v2, v1, v3, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->f(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;Lt2/e;II)V
+
+    return-void
 .end method

@@ -36,7 +36,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$s;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Ij(Lcom/android/camera/fragment/top/FragmentTopAlert;)V
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Jj(Lcom/android/camera/fragment/top/FragmentTopAlert;)V
 
     const/4 v0, 0x1
 

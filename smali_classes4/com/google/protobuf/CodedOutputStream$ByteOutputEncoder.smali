@@ -430,14 +430,13 @@
 
     invoke-virtual {p0, p1}, Lcom/google/protobuf/CodedOutputStream$ByteOutputEncoder;->writeUInt32NoTag(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     int-to-long v0, p1
 
     invoke-virtual {p0, v0, v1}, Lcom/google/protobuf/CodedOutputStream$ByteOutputEncoder;->writeUInt64NoTag(J)V
 
-    :goto_0
     return-void
 .end method
 
@@ -639,7 +638,7 @@
 
     invoke-virtual {p0, v0, v1, p1}, Lcom/google/protobuf/CodedOutputStream$ByteOutputEncoder;->write([BII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Ljava/nio/ByteBuffer;->duplicate()Ljava/nio/ByteBuffer;
@@ -650,7 +649,6 @@
 
     invoke-virtual {p0, p1}, Lcom/google/protobuf/CodedOutputStream$ByteOutputEncoder;->write(Ljava/nio/ByteBuffer;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -789,17 +787,12 @@
 
     iput v1, p0, Lcom/google/protobuf/CodedOutputStream$AbstractBufferedEncoder;->totalBytesWritten:I
 
-    goto :goto_2
+    return-void
 
     :catch_0
-    move-exception p0
-
-    goto :goto_0
-
-    :catch_1
     move-exception v1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_2
     invoke-static {p1}, Lcom/google/protobuf/Utf8;->encodedLength(Ljava/lang/CharSequence;)I
@@ -824,19 +817,21 @@
 
     iput v2, p0, Lcom/google/protobuf/CodedOutputStream$AbstractBufferedEncoder;->totalBytesWritten:I
     :try_end_0
-    .catch Lcom/google/protobuf/Utf8$UnpairedSurrogateException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/protobuf/Utf8$UnpairedSurrogateException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_1
 
-    goto :goto_2
+    return-void
 
-    :goto_0
+    :catch_1
+    move-exception p0
+
     new-instance p1, Lcom/google/protobuf/CodedOutputStream$OutOfSpaceException;
 
     invoke-direct {p1, p0}, Lcom/google/protobuf/CodedOutputStream$OutOfSpaceException;-><init>(Ljava/lang/Throwable;)V
 
     throw p1
 
-    :goto_1
+    :goto_0
     iget v2, p0, Lcom/google/protobuf/CodedOutputStream$AbstractBufferedEncoder;->totalBytesWritten:I
 
     iget v3, p0, Lcom/google/protobuf/CodedOutputStream$AbstractBufferedEncoder;->position:I
@@ -851,7 +846,6 @@
 
     invoke-virtual {p0, p1, v1}, Lcom/google/protobuf/CodedOutputStream;->inefficientWriteStringNoTag(Ljava/lang/String;Lcom/google/protobuf/Utf8$UnpairedSurrogateException;)V
 
-    :goto_2
     return-void
 .end method
 

@@ -83,9 +83,6 @@
 
 .method public static closed(II)Lcom/google/common/collect/ContiguousSet;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(II)",
@@ -121,9 +118,6 @@
 
 .method public static closed(JJ)Lcom/google/common/collect/ContiguousSet;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(JJ)",
@@ -159,9 +153,6 @@
 
 .method public static closedOpen(II)Lcom/google/common/collect/ContiguousSet;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(II)",
@@ -197,9 +188,6 @@
 
 .method public static closedOpen(JJ)Lcom/google/common/collect/ContiguousSet;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(JJ)",
@@ -274,11 +262,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_3
-
     :cond_0
     move-object v0, p0
 
@@ -344,17 +327,18 @@
 
     invoke-direct {p0, p1}, Lcom/google/common/collect/EmptyContiguousSet;-><init>(Lcom/google/common/collect/DiscreteDomain;)V
 
-    goto :goto_2
+    return-object p0
 
     :cond_3
     new-instance p0, Lcom/google/common/collect/RegularContiguousSet;
 
     invoke-direct {p0, v0, p1}, Lcom/google/common/collect/RegularContiguousSet;-><init>(Lcom/google/common/collect/Range;Lcom/google/common/collect/DiscreteDomain;)V
 
-    :goto_2
     return-object p0
 
-    :goto_3
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/IllegalArgumentException;
 
     invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/Throwable;)V

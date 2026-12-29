@@ -1,78 +1,91 @@
-.class public interface abstract Lcom/android/camera/fragment/beauty/q;
-.super Ljava/lang/Object;
+.class public final Lcom/android/camera/fragment/beauty/q;
+.super Landroid/view/animation/LinearInterpolator;
 .source "SourceFile"
 
 
-# virtual methods
-.method public abstract U()V
-.end method
+# instance fields
+.field public final synthetic a:Lcom/android/camera/ui/ColorImageView;
 
-.method public abstract a()Ljava/util/List;
-.end method
+.field public final synthetic b:Landroid/widget/TextView;
 
-.method public abstract b(Lc6/a;ZZ)V
-.end method
+.field public final synthetic c:Landroid/widget/ImageView;
 
-.method public abstract c()I
-.end method
+.field public final synthetic d:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;
 
-.method public d()Z
+
+# direct methods
+.method public constructor <init>(Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;Lcom/android/camera/ui/ColorImageView;Landroid/widget/TextView;Landroid/widget/ImageView;)V
     .locals 0
 
-    const/4 p0, 0x0
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/q;->d:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;
 
-    return p0
-.end method
+    iput-object p2, p0, Lcom/android/camera/fragment/beauty/q;->a:Lcom/android/camera/ui/ColorImageView;
 
-.method public abstract e()I
-.end method
+    iput-object p3, p0, Lcom/android/camera/fragment/beauty/q;->b:Landroid/widget/TextView;
 
-.method public abstract f()V
-.end method
+    iput-object p4, p0, Lcom/android/camera/fragment/beauty/q;->c:Landroid/widget/ImageView;
 
-.method public abstract g()V
-.end method
-
-.method public abstract h()Ljava/lang/String;
-.end method
-
-.method public i()V
-    .locals 0
+    invoke-direct {p0}, Landroid/view/animation/LinearInterpolator;-><init>()V
 
     return-void
 .end method
 
-.method public j()Z
-    .locals 0
 
-    const/4 p0, 0x1
+# virtual methods
+.method public final getInterpolation(F)F
+    .locals 3
 
-    return p0
-.end method
+    invoke-super {p0, p1}, Landroid/view/animation/LinearInterpolator;->getInterpolation(F)F
 
-.method public abstract k(I)V
-.end method
+    move-result p1
 
-.method public l()Ljava/util/List;
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/List<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/q;->d:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;
 
-    const/4 p0, 0x0
+    iget-object v0, v0, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->e:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;
 
-    return-object p0
-.end method
+    iget-object v0, v0, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->g:Landroid/animation/ArgbEvaluator;
 
-.method public m()Z
-    .locals 0
+    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
 
-    const/4 p0, 0x1
+    move-result v1
 
-    return p0
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    invoke-static {}, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->e()I
+
+    move-result v2
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-virtual {v0, p1, v1, v2}, Landroid/animation/ArgbEvaluator;->evaluate(FLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Integer;
+
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    iget-object v1, p0, Lcom/android/camera/fragment/beauty/q;->a:Lcom/android/camera/ui/ColorImageView;
+
+    invoke-virtual {v1, v0}, Lcom/android/camera/ui/ColorImageView;->setColorAndRefresh(I)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/q;->b:Landroid/widget/TextView;
+
+    const/4 v1, -0x1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/q;->c:Landroid/widget/ImageView;
+
+    check-cast p0, Lcom/android/camera/ui/ColorImageView;
+
+    invoke-virtual {p0, v1}, Lcom/android/camera/ui/ColorImageView;->setColorAndRefresh(I)V
+
+    return p1
 .end method

@@ -139,12 +139,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -179,7 +178,7 @@
 
     if-lez v0, :cond_0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     cmpl-float p0, p1, p2
@@ -190,22 +189,15 @@
 
     if-lez p0, :cond_1
 
-    move p0, p1
-
-    goto :goto_0
+    return p1
 
     :cond_1
     cmpl-float p0, p2, p3
 
     if-lez p0, :cond_2
 
-    move p0, p2
-
-    goto :goto_0
+    return p2
 
     :cond_2
-    move p0, p3
-
-    :goto_0
-    return p0
+    return p3
 .end method

@@ -74,7 +74,7 @@
 
     invoke-direct {p0, v0}, Lokhttp3/internal/platform/OpenJSSEPlatform;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    move-object v0, p0
+    return-object p0
 
     :cond_0
     return-object v0

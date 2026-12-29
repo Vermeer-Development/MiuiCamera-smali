@@ -180,11 +180,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_1
     sget-object p0, Landroid/text/TextDirectionHeuristics;->LTR:Landroid/text/TextDirectionHeuristic;
 
@@ -193,27 +188,27 @@
 
     const-class v1, Ljava/lang/CharSequence;
 
-    sget-object v13, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+    sget-object v2, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
     const-class v4, Landroid/text/TextPaint;
 
     const-class v6, Landroid/text/Layout$Alignment;
 
-    sget-object v9, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
+    sget-object v8, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
 
     sget-object v10, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
     const-class v11, Landroid/text/TextUtils$TruncateAt;
 
-    move-object v2, v13
+    move-object v3, v2
 
-    move-object v3, v13
+    move-object v5, v2
 
-    move-object v5, v13
+    move-object v9, v8
 
-    move-object v8, v9
+    move-object v12, v2
 
-    move-object v12, v13
+    move-object v13, v2
 
     filled-new-array/range {v1 .. v13}, [Ljava/lang/Class;
 
@@ -235,7 +230,11 @@
 
     return-void
 
-    :goto_1
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
     new-instance v0, Lcom/google/android/material/internal/StaticLayoutBuilderCompat$StaticLayoutBuilderCompatException;
 
     invoke-direct {v0, p0}, Lcom/google/android/material/internal/StaticLayoutBuilderCompat$StaticLayoutBuilderCompatException;-><init>(Ljava/lang/Throwable;)V

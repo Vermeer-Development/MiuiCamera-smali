@@ -4,29 +4,27 @@
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
-.implements LV3/Y;
-.implements LV3/w1;
+.implements LX3/Y;
+.implements LX3/w1;
 .implements Lcom/xiaomi/milab/videosdk/interfaces/PlayCallback;
-.implements Lad/k;
+.implements Lcd/n;
 .implements Lcom/android/camera/ui/m0;
 
 
 # instance fields
 .field public A:Lcom/android/camera/fragment/beauty/CenterLayoutManager;
 
-.field public A0:Lp4/a;
+.field public A0:Landroid/view/View;
 
-.field public B0:Landroid/view/View;
+.field public B0:I
 
 .field public C:Landroidx/recyclerview/widget/RecyclerView;
 
-.field public C0:I
+.field public final C0:Landroid/os/Handler;
 
-.field public final D0:Landroid/os/Handler;
+.field public D0:Z
 
-.field public E0:Z
-
-.field public F0:Landroid/animation/ObjectAnimator;
+.field public E0:Landroid/animation/ObjectAnimator;
 
 .field public H:Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;
 
@@ -44,21 +42,23 @@
 
 .field public c:Landroid/view/View;
 
+.field public c0:Landroid/net/Uri;
+
 .field public d:Landroid/widget/FrameLayout;
 
-.field public d0:Landroid/net/Uri;
+.field public d0:Landroid/content/ContentValues;
 
 .field public e:Landroid/widget/TextView;
 
-.field public e0:Landroid/content/ContentValues;
+.field public e0:Z
 
 .field public f:Landroid/widget/FrameLayout;
 
-.field public f0:Z
+.field public f0:I
 
 .field public g:Landroid/widget/FrameLayout;
 
-.field public g0:I
+.field public g0:Landroid/widget/ImageView;
 
 .field public h:Landroid/widget/FrameLayout;
 
@@ -66,55 +66,55 @@
 
 .field public i:Landroid/widget/FrameLayout;
 
-.field public i0:Landroid/widget/ImageView;
+.field public i0:Z
 
 .field public j:Landroid/widget/FrameLayout;
 
-.field public j0:Z
+.field public j0:Lcom/android/camera/ui/TextureVideoView;
 
 .field public k:Landroid/widget/ImageView;
 
-.field public k0:Lcom/android/camera/ui/TextureVideoView;
+.field public k0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
 
 .field public l:Landroid/widget/ImageView;
 
-.field public l0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
+.field public l0:Z
 
 .field public m:Lcom/android/camera/ui/CameraSnapView;
 
-.field public m0:Z
+.field public m0:Landroid/widget/FrameLayout;
 
 .field public n:Landroid/widget/TextView;
 
-.field public n0:Landroid/widget/FrameLayout;
+.field public n0:Lcom/airbnb/lottie/LottieAnimationView;
 
 .field public o:Landroid/widget/FrameLayout;
 
-.field public o0:Lcom/airbnb/lottie/LottieAnimationView;
+.field public o0:Lo/j;
 
 .field public p:Landroid/widget/ImageView;
 
-.field public p0:Lm/j;
+.field public p0:Lo/j;
 
 .field public q:Landroid/widget/TextView;
 
-.field public q0:Lm/j;
+.field public q0:Lcom/android/camera/data/observeable/d;
 
 .field public r:Landroid/widget/ImageView;
 
-.field public r0:Lcom/android/camera/data/observeable/d;
+.field public r0:Lmiuix/appcompat/app/AlertDialog;
 
 .field public s:Lcom/airbnb/lottie/LottieAnimationView;
 
-.field public s0:Lmiuix/appcompat/app/AlertDialog;
+.field public s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
 .field public t:Landroid/widget/ImageView;
 
-.field public t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+.field public t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
 .field public u:Landroid/widget/ImageView;
 
-.field public u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+.field public u0:Z
 
 .field public v0:Z
 
@@ -130,7 +130,7 @@
 
 .field public y0:Z
 
-.field public z0:Z
+.field public z0:Lr4/a;
 
 
 # direct methods
@@ -147,15 +147,15 @@
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m0:Z
+    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l0:Z
+
+    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Z
 
     iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
 
     iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
 
     iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x0:Z
-
-    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y0:Z
 
     new-instance v0, Landroid/os/Handler;
 
@@ -165,12 +165,12 @@
 
     invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->D0:Landroid/os/Handler;
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C0:Landroid/os/Handler;
 
     return-void
 .end method
 
-.method public static Cf(I)Landroid/widget/FrameLayout$LayoutParams;
+.method public static Df(I)Landroid/widget/FrameLayout$LayoutParams;
     .locals 2
 
     new-instance v0, Landroid/widget/FrameLayout$LayoutParams;
@@ -179,7 +179,7 @@
 
     invoke-direct {v0, v1, v1}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
-    invoke-static {p0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p0
 
@@ -209,15 +209,15 @@
 .method public static Lg()Z
     .locals 3
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/v0;
+    new-instance v1, LC3/d0;
 
-    const/4 v2, 0x6
+    const/16 v2, 0xc
 
-    invoke-direct {v1, v2}, LA3/v0;-><init>(I)V
+    invoke-direct {v1, v2}, LC3/d0;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -238,7 +238,7 @@
     return v0
 .end method
 
-.method public static Pd(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;Landroid/widget/CheckBox;ZZ)V
+.method public static Rd(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;Landroid/widget/CheckBox;ZZ)V
     .locals 2
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -269,17 +269,17 @@
 
     const-string v1, "showExitConfirm onClick positive, isChecked="
 
-    invoke-static {v1, p2, p1}, LA/P;->l(Ljava/lang/String;Ljava/lang/String;Z)V
+    invoke-static {v1, p2, p1}, LM4/w;->m(Ljava/lang/String;Ljava/lang/String;Z)V
 
     if-eqz p3, :cond_2
 
-    invoke-static {}, LV3/v1;->a()LV3/v1;
+    invoke-static {}, LX3/v1;->a()LX3/v1;
 
     move-result-object p2
 
     if-eqz p2, :cond_3
 
-    invoke-interface {p2, p1}, LV3/v1;->J5(Z)V
+    invoke-interface {p2, p1}, LX3/v1;->M5(Z)V
 
     goto :goto_2
 
@@ -294,15 +294,76 @@
     :goto_2
     invoke-virtual {p0, v0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Pi(ZZ)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->oe()V
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->se()V
 
     return-void
 .end method
 
-.method public static Wc(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;Lcom/android/camera/data/observeable/RxData$c;)V
-    .locals 11
+.method public static Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 10
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportFeatureVlogProMode"
+        type = 0x0
+    .end annotation
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    new-instance v0, LWb/h;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    const-string v1, "key_vlog2_click"
+
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
+
+    new-instance v1, LWb/f;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    new-instance v2, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    new-instance v2, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
+
+    new-instance v2, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
+
+    iput-object v1, v0, LWb/h;->b:LWb/f;
+
+    new-instance v3, Lcc/a;
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x0
+
+    move-object v4, p0
+
+    move-object v5, p1
+
+    move-object v6, p2
+
+    invoke-direct/range {v3 .. v9}, Lcc/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v0, v3}, LWb/h;->a(Ljava/lang/Object;)V
+
+    invoke-virtual {v0}, LWb/h;->d()V
+
+    return-void
+.end method
+
+.method public static id(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;Lcom/android/camera/data/observeable/RxData$c;)V
+    .locals 11
 
     iget-object p1, p1, Lcom/android/camera/data/observeable/RxData$c;->a:Ljava/io/Serializable;
 
@@ -316,7 +377,7 @@
 
     const-string v1, "newState: "
 
-    invoke-static {p1, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
@@ -328,7 +389,7 @@
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    invoke-static {p1, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -350,7 +411,7 @@
 
     invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_0
     const/16 v0, 0x8
@@ -361,17 +422,17 @@
 
     packed-switch p1, :pswitch_data_0
 
-    goto/16 :goto_2
+    return-void
 
     :pswitch_0
-    invoke-virtual {p0, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->sh(Z)V
+    invoke-virtual {p0, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->th(Z)V
 
-    goto/16 :goto_2
+    return-void
 
     :pswitch_1
-    invoke-virtual {p0, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->sh(Z)V
+    invoke-virtual {p0, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->th(Z)V
 
-    goto/16 :goto_2
+    return-void
 
     :pswitch_2
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k:Landroid/widget/ImageView;
@@ -390,20 +451,20 @@
 
     invoke-virtual {p0, v3}, Landroid/view/View;->setVisibility(I)V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_1
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
 
-    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
 
-    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
 
-    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -424,7 +485,7 @@
     invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     :cond_2
-    new-instance p1, Landroid/view/animation/RotateAnimation;
+    new-instance v4, Landroid/view/animation/RotateAnimation;
 
     const/4 v7, 0x1
 
@@ -438,57 +499,55 @@
 
     const/high16 v10, 0x3f000000    # 0.5f
 
-    move-object v4, p1
-
     invoke-direct/range {v4 .. v10}, Landroid/view/animation/RotateAnimation;-><init>(FFIFIF)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v0
+    move-result-object p1
 
-    const v4, 0x7f0c006f
+    const v0, 0x7f0c006f
 
-    invoke-virtual {v0, v4}, Landroid/content/res/Resources;->getInteger(I)I
+    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getInteger(I)I
 
-    move-result v0
+    move-result p1
 
-    int-to-long v4, v0
+    int-to-long v5, p1
 
-    invoke-virtual {p1, v4, v5}, Landroid/view/animation/Animation;->setDuration(J)V
+    invoke-virtual {v4, v5, v6}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    new-instance v0, Landroid/view/animation/LinearInterpolator;
+    new-instance p1, Landroid/view/animation/LinearInterpolator;
 
-    invoke-direct {v0}, Landroid/view/animation/LinearInterpolator;-><init>()V
+    invoke-direct {p1}, Landroid/view/animation/LinearInterpolator;-><init>()V
 
-    invoke-virtual {p1, v0}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
+    invoke-virtual {v4, p1}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
 
-    invoke-virtual {p1, v2}, Landroid/view/animation/Animation;->setRepeatMode(I)V
+    invoke-virtual {v4, v2}, Landroid/view/animation/Animation;->setRepeatMode(I)V
 
-    invoke-virtual {p1, v1}, Landroid/view/animation/Animation;->setRepeatCount(I)V
+    invoke-virtual {v4, v1}, Landroid/view/animation/Animation;->setRepeatCount(I)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r:Landroid/widget/ImageView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r:Landroid/widget/ImageView;
 
-    invoke-virtual {v0, p1}, Landroid/view/View;->setAnimation(Landroid/view/animation/Animation;)V
+    invoke-virtual {p1, v4}, Landroid/view/View;->setAnimation(Landroid/view/animation/Animation;)V
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r:Landroid/widget/ImageView;
 
     invoke-virtual {p0, v3}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto/16 :goto_2
+    return-void
 
     :pswitch_3
     invoke-virtual {p0, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ej(Z)V
 
-    goto/16 :goto_2
+    return-void
 
     :pswitch_4
-    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
+    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
 
     if-eqz p1, :cond_3
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
 
-    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     goto :goto_0
 
@@ -504,16 +563,16 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    goto/16 :goto_2
+    return-void
 
     :pswitch_5
-    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
+    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
 
     if-eqz p1, :cond_4
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
 
-    invoke-static {v2, v2, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v2, v2, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     goto :goto_1
 
@@ -525,7 +584,7 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    goto/16 :goto_2
+    return-void
 
     :pswitch_6
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h:Landroid/widget/FrameLayout;
@@ -534,29 +593,29 @@
 
     invoke-virtual {p0, v3, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ti(ZZ)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:Landroid/widget/ImageView;
 
-    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w:Landroid/widget/ImageView;
 
-    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
-    invoke-virtual {p0, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->sf(Z)V
+    invoke-virtual {p0, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->uf(Z)V
 
-    invoke-virtual {p0, v3, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ce(ZZ)V
+    invoke-virtual {p0, v3, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ge(ZZ)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
 
-    invoke-static {v2, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v2, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
 
-    invoke-static {v2, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v2, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-static {v2, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v2, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
@@ -582,7 +641,7 @@
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s:Lcom/airbnb/lottie/LottieAnimationView;
 
-    const v0, 0x7f08075d
+    const v0, 0x7f08075e
 
     invoke-virtual {p1, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
 
@@ -594,21 +653,21 @@
 
     invoke-virtual {p1, v3}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LW5/d;
+    new-instance v0, LC3/e;
 
-    const/4 v1, 0x5
+    const/16 v1, 0x1b
 
-    invoke-direct {v0, v1}, LW5/d;-><init>(I)V
+    invoke-direct {v0, v1}, LC3/e;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Q:Landroid/widget/ProgressBar;
 
-    invoke-static {v2, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v2, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
 
@@ -616,10 +675,10 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundColor(I)V
 
-    goto/16 :goto_2
+    return-void
 
     :pswitch_7
-    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
+    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
 
     if-eqz p1, :cond_5
 
@@ -629,114 +688,111 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
 
-    invoke-static {v2, v2, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v2, v2, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
-    goto :goto_2
+    return-void
 
     :cond_5
     invoke-virtual {p0, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ej(Z)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n:Landroid/widget/TextView;
 
-    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
-    invoke-virtual {p0, v2, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ce(ZZ)V
+    invoke-virtual {p0, v2, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ge(ZZ)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:Landroid/widget/ImageView;
 
-    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     invoke-virtual {p0, v3, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ti(ZZ)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
 
-    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
-    invoke-virtual {p0, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->sf(Z)V
+    invoke-virtual {p0, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->uf(Z)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w:Landroid/widget/ImageView;
 
-    invoke-static {v2, v2, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v2, v2, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
     iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w:Landroid/widget/ImageView;
 
-    invoke-static {v2, p1, v1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->me(ZLcom/android/camera/ui/CameraSnapView;Landroid/widget/ImageView;)V
+    invoke-static {v2, p1, v1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->qe(ZLcom/android/camera/ui/CameraSnapView;Landroid/widget/ImageView;)V
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Q:Landroid/widget/ProgressBar;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_2
+    return-void
 
     :pswitch_8
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:Landroid/widget/ImageView;
 
-    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     invoke-virtual {p0, v3, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ti(ZZ)V
 
-    invoke-virtual {p0, v3, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ce(ZZ)V
+    invoke-virtual {p0, v3, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ge(ZZ)V
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n:Landroid/widget/TextView;
 
-    invoke-static {v2, v2, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v2, v2, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
-    goto :goto_2
+    return-void
 
     :pswitch_9
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:Landroid/widget/ImageView;
 
-    invoke-static {v2, v2, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v2, v2, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     invoke-virtual {p0, v2, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ti(ZZ)V
 
-    goto :goto_2
+    return-void
 
     :pswitch_a
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n:Landroid/widget/TextView;
 
-    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w:Landroid/widget/ImageView;
 
-    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v1, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
-    invoke-virtual {p0, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->sf(Z)V
+    invoke-virtual {p0, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->uf(Z)V
 
-    invoke-virtual {p0, v2, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ce(ZZ)V
+    invoke-virtual {p0, v2, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ge(ZZ)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:Landroid/widget/ImageView;
 
-    invoke-static {v2, v2, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v2, v2, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     invoke-virtual {p0, v2, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ti(ZZ)V
 
-    iput-boolean v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
+    iput-boolean v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
 
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w:Landroid/widget/ImageView;
 
-    invoke-static {v3, p1, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->me(ZLcom/android/camera/ui/CameraSnapView;Landroid/widget/ImageView;)V
+    invoke-static {v3, p1, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->qe(ZLcom/android/camera/ui/CameraSnapView;Landroid/widget/ImageView;)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LV1/B;
+    new-instance p1, LR/d;
 
-    const/4 v0, 0x2
+    const/4 v0, 0x6
 
-    invoke-direct {p1, v0}, LV1/B;-><init>(I)V
+    invoke-direct {p1, v0}, LR/d;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :goto_2
     return-void
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x2
@@ -754,72 +810,7 @@
     .end packed-switch
 .end method
 
-.method public static Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 10
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportFeatureVlogProMode"
-        type = 0x0
-    .end annotation
-
-    new-instance v0, LUb/h;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    const-string v1, "key_vlog2_click"
-
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
-
-    new-instance v1, LUb/f;
-
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
-    new-instance v2, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
-
-    new-instance v2, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
-
-    new-instance v2, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
-
-    iput-object v1, v0, LUb/h;->b:LUb/f;
-
-    new-instance v1, Lac/a;
-
-    const/4 v7, 0x0
-
-    const/4 v8, 0x0
-
-    const/4 v9, 0x0
-
-    move-object v3, v1
-
-    move-object v4, p0
-
-    move-object v5, p1
-
-    move-object v6, p2
-
-    invoke-direct/range {v3 .. v9}, Lac/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-virtual {v0, v1}, LUb/h;->a(Ljava/lang/Object;)V
-
-    invoke-virtual {v0}, LUb/h;->d()V
-
-    return-void
-.end method
-
-.method public static fe(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;)V
+.method public static je(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;)V
     .locals 2
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -834,15 +825,15 @@
 
     invoke-static {v0, v1, v1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->oe()V
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->se()V
 
     return-void
 .end method
 
-.method public static me(ZLcom/android/camera/ui/CameraSnapView;Landroid/widget/ImageView;)V
+.method public static qe(ZLcom/android/camera/ui/CameraSnapView;Landroid/widget/ImageView;)V
     .locals 4
 
-    invoke-virtual {p1}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ll5/b;
+    invoke-virtual {p1}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ln5/b;
 
     move-result-object v0
 
@@ -851,82 +842,81 @@
     return-void
 
     :cond_0
-    iget-object v1, v0, Ll5/b;->g:Ll5/p;
+    iget-object v1, v0, Ln5/b;->g:Ln5/o;
 
-    iget-object v2, v0, Ll5/b;->d:Ll5/v;
+    iget-object v2, v0, Ln5/b;->d:Ln5/u;
 
-    iget-object v0, v0, Ll5/b;->f:Ll5/o;
+    iget-object v0, v0, Ln5/b;->f:Ln5/n;
 
     const/4 v3, 0x0
 
     if-eqz p0, :cond_1
 
-    iput v3, v2, Lh5/c;->i:I
+    iput v3, v2, Lj5/c;->i:I
 
-    invoke-virtual {v2, v3}, Lh5/c;->i(I)V
+    invoke-virtual {v2, v3}, Lj5/c;->i(I)V
 
-    invoke-virtual {v2}, Ll5/v;->h()V
+    invoke-virtual {v2}, Ln5/u;->h()V
 
-    iget p0, v2, Ll5/v;->Z:F
+    iget p0, v2, Ln5/u;->Z:F
 
-    invoke-virtual {v2, p0, v3}, Ll5/v;->r(FI)V
+    invoke-virtual {v2, p0, v3}, Ln5/u;->r(FI)V
 
     const/high16 p0, 0x40300000    # 2.75f
 
-    invoke-static {p0}, Ls0/e;->b(F)I
+    invoke-static {p0}, Lu0/d;->b(F)I
 
     move-result p0
 
     int-to-float p0, p0
 
-    invoke-virtual {v0, p0}, Ll5/o;->q(F)V
+    invoke-virtual {v0, p0}, Ln5/n;->q(F)V
 
-    invoke-virtual {v0, v3}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v3}, Lj5/c;->i(I)V
 
-    invoke-virtual {v0}, Ll5/o;->h()V
+    invoke-virtual {v0}, Ln5/n;->h()V
 
     const/16 p0, 0x64
 
-    invoke-virtual {v0, p0}, Ll5/o;->s(I)V
+    invoke-virtual {v0, p0}, Ln5/n;->s(I)V
 
     const/16 p0, 0x8
 
-    iput p0, v1, Lh5/c;->e:I
+    iput p0, v1, Lj5/c;->e:I
 
     invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
-    const p0, 0x7f08075e
+    const p0, 0x7f08075f
 
     invoke-virtual {p2, p0}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 p1, 0x1
 
     const v0, 0x7f060b0e
 
-    invoke-virtual {p0, p2, v0, p1}, LY/d;->f(Landroid/widget/ImageView;IZ)V
+    invoke-virtual {p0, p2, v0, p1}, La0/d;->f(Landroid/widget/ImageView;IZ)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/16 p0, 0xff
 
-    iput p0, v2, Lh5/c;->i:I
+    iput p0, v2, Lj5/c;->i:I
 
-    invoke-virtual {v2, p0}, Lh5/c;->i(I)V
+    invoke-virtual {v2, p0}, Lj5/c;->i(I)V
 
-    invoke-virtual {v2}, Ll5/v;->h()V
+    invoke-virtual {v2}, Ln5/u;->h()V
 
-    iput v3, v1, Lh5/c;->e:I
+    iput v3, v1, Lj5/c;->e:I
 
     invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
-    :goto_0
     return-void
 .end method
 
-.method public static re(IZLandroid/view/View;)V
+.method public static ve(IZLandroid/view/View;)V
     .locals 3
 
     const/4 v0, 0x2
@@ -957,7 +947,7 @@
     :goto_1
     invoke-virtual {p2, v1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_3
+    return-void
 
     :cond_2
     if-eqz v2, :cond_3
@@ -998,9 +988,9 @@
     invoke-virtual {p0, p1}, Landroid/animation/ObjectAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
     :goto_2
-    new-instance p1, Lij/j;
+    new-instance p1, Lmj/j;
 
-    invoke-direct {p1}, Lij/j;-><init>()V
+    invoke-direct {p1}, Lmj/j;-><init>()V
 
     invoke-virtual {p0, p1}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
@@ -1010,7 +1000,6 @@
 
     invoke-virtual {p0}, Landroid/animation/ObjectAnimator;->start()V
 
-    :goto_3
     return-void
 
     :array_0
@@ -1026,7 +1015,7 @@
     .end array-data
 .end method
 
-.method public static uf(ILandroid/view/View;)V
+.method public static wf(ILandroid/view/View;)V
     .locals 5
 
     const/4 v0, 0x0
@@ -1064,7 +1053,7 @@
     :cond_3
     if-eqz v2, :cond_5
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p0
 
@@ -1080,35 +1069,34 @@
 
     const/16 v1, 0x96
 
-    invoke-static {p1, v0, p0, v1}, LM/i;->c(Landroid/view/View;III)V
+    invoke-static {p1, v0, p0, v1}, LO/h;->c(Landroid/view/View;III)V
 
-    goto :goto_2
+    return-void
 
     :cond_5
-    invoke-static {p0, v1, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {p0, v1, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
-    :goto_2
     return-void
 .end method
 
-.method public static synthetic vd(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;Ljava/lang/String;Lio/reactivex/CompletableEmitter;)V
+.method public static synthetic yd(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;Ljava/lang/String;Lio/reactivex/CompletableEmitter;)V
     .locals 2
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LV3/t1;->a()LV3/t1;
+    invoke-static {}, LX3/t1;->a()LX3/t1;
 
     move-result-object v0
 
     if-eqz v0, :cond_2
 
-    invoke-static {p1}, Ll4/A;->B(Ljava/lang/String;)Z
+    invoke-static {p1}, Ln4/C;->B(Ljava/lang/String;)Z
 
     move-result v1
 
     if-eqz v1, :cond_1
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A0:Lp4/a;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->z0:Lr4/a;
 
     if-nez p1, :cond_0
 
@@ -1122,487 +1110,30 @@
 
     invoke-static {p0, p2, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
-    invoke-virtual {p1}, Lp4/a;->h()Landroid/net/Uri;
+    invoke-virtual {p1}, Lr4/a;->h()Landroid/net/Uri;
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A0:Lp4/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->z0:Lr4/a;
 
-    invoke-interface {v0, p0}, LV3/u1;->x(Lp4/a;)V
+    invoke-interface {v0, p0}, LX3/u1;->x(Lr4/a;)V
 
     goto :goto_0
 
     :cond_1
-    invoke-interface {v0, p1}, LV3/u1;->r(Ljava/lang/String;)V
+    invoke-interface {v0, p1}, LX3/u1;->r(Ljava/lang/String;)V
 
     :cond_2
     :goto_0
     invoke-interface {p2}, Lio/reactivex/CompletableEmitter;->onComplete()V
 
-    :goto_1
     return-void
 .end method
 
 
 # virtual methods
-.method public final Ce(ZZ)V
-    .locals 1
-
-    const/4 v0, -0x1
-
-    if-eqz p1, :cond_1
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->gh()Z
-
-    move-result p1
-
-    if-nez p1, :cond_1
-
-    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
-
-    if-eqz p1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x1
-
-    :goto_0
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-static {v0, p2, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
-
-    neg-int p1, v0
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
-
-    invoke-virtual {p0, p1, p2, v0}, Lcom/android/camera/fragment/BaseFragment;->animateViews(IZLandroid/view/View;)V
-
-    goto :goto_1
-
-    :cond_1
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
-
-    const/4 p2, 0x0
-
-    invoke-virtual {p0, v0, p2, p1}, Lcom/android/camera/fragment/BaseFragment;->animateViews(IZLandroid/view/View;)V
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-static {v0, p2, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
-
-    :goto_1
-    return-void
-.end method
-
-.method public final Df()Z
-    .locals 3
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o:Landroid/widget/FrameLayout;
-
-    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    if-nez v0, :cond_1
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->isAnimating()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v0, "mFVSegmentView isAnimating"
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    invoke-static {p0, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return v1
-
-    :cond_0
-    const/4 v0, -0x1
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o:Landroid/widget/FrameLayout;
-
-    invoke-static {v0, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->uf(ILandroid/view/View;)V
-
-    const/4 p0, 0x1
-
-    return p0
-
-    :cond_1
-    return v1
-.end method
-
-.method public final Fe(Z)V
-    .locals 6
-
-    const/4 v0, 0x2
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x1
-
-    if-eqz p1, :cond_0
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->gh()Z
-
-    move-result v3
-
-    if-nez v3, :cond_0
-
-    move v3, v2
-
-    goto :goto_0
-
-    :cond_0
-    move v3, v1
-
-    :goto_0
-    iget-boolean v4, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
-
-    const/4 v5, -0x1
-
-    if-eqz v4, :cond_2
-
-    if-eqz v3, :cond_1
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
-
-    invoke-static {v2, v2, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
-
-    goto :goto_1
-
-    :cond_1
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
-
-    invoke-static {v5, v1, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
-
-    :goto_1
-    return-void
-
-    :cond_2
-    invoke-static {}, LX3/e;->impl()Ljava/util/Optional;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Ljava/util/Optional;->isPresent()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_3
-
-    invoke-static {}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Lg()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_3
-
-    invoke-static {}, LX3/e;->a()LX3/e;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_3
-
-    invoke-interface {v2}, LX3/e;->Dc()V
-
-    :cond_3
-    if-eqz p1, :cond_4
-
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
-
-    move-result p1
-
-    if-nez p1, :cond_4
-
-    return-void
-
-    :cond_4
-    if-eqz v3, :cond_7
-
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-static {}, Ls0/b;->U()Z
-
-    move-result v1
-
-    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->a:Landroid/animation/AnimatorSet;
-
-    if-eqz v2, :cond_5
-
-    invoke-virtual {v2}, Landroid/animation/AnimatorSet;->isRunning()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_5
-
-    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->a:Landroid/animation/AnimatorSet;
-
-    invoke-virtual {v2}, Landroid/animation/AnimatorSet;->cancel()V
-
-    :cond_5
-    if-eqz v1, :cond_6
-
-    new-array v1, v0, [F
-
-    fill-array-data v1, :array_0
-
-    const-string v2, "translationX"
-
-    invoke-static {p1, v2, v1}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
-
-    move-result-object v1
-
-    goto :goto_2
-
-    :cond_6
-    new-array v1, v0, [F
-
-    fill-array-data v1, :array_1
-
-    const-string v2, "translationY"
-
-    invoke-static {p1, v2, v1}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
-
-    move-result-object v1
-
-    :goto_2
-    new-array v0, v0, [F
-
-    fill-array-data v0, :array_2
-
-    const-string v2, "alpha"
-
-    invoke-static {p1, v2, v0}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
-
-    move-result-object v0
-
-    new-instance v2, Ljava/util/ArrayList;
-
-    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
-
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    new-instance v0, Landroid/animation/AnimatorSet;
-
-    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
-
-    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->a:Landroid/animation/AnimatorSet;
-
-    invoke-virtual {v0, v2}, Landroid/animation/AnimatorSet;->playTogether(Ljava/util/Collection;)V
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->a:Landroid/animation/AnimatorSet;
-
-    const-wide/16 v1, 0x12c
-
-    invoke-virtual {v0, v1, v2}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->a:Landroid/animation/AnimatorSet;
-
-    new-instance v1, Lad/j;
-
-    invoke-direct {v1, p0, p1}, Lad/j;-><init>(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;Landroid/view/View;)V
-
-    invoke-virtual {v0, v1}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->a:Landroid/animation/AnimatorSet;
-
-    invoke-virtual {p0}, Landroid/animation/AnimatorSet;->start()V
-
-    goto :goto_3
-
-    :cond_7
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-static {v5, v1, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
-
-    :goto_3
-    return-void
-
-    :array_0
-    .array-data 4
-        -0x3d900000    # -60.0f
-        0x0
-    .end array-data
-
-    :array_1
-    .array-data 4
-        0x42700000    # 60.0f
-        0x0
-    .end array-data
-
-    :array_2
-    .array-data 4
-        0x3c23d70a    # 0.01f
-        0x3f800000    # 1.0f
-    .end array-data
-.end method
-
-.method public final Ff()V
-    .locals 5
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
-
-    invoke-virtual {v0}, Landroid/view/ViewGroup;->removeAllViews()V
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
-
-    const/4 v0, 0x3
-
-    invoke-static {v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Cf(I)Landroid/widget/FrameLayout$LayoutParams;
-
-    move-result-object v1
-
-    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j:Landroid/widget/FrameLayout;
-
-    invoke-virtual {v2, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
-
-    move-result v2
-
-    const/4 v3, 0x1
-
-    invoke-static {v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Cf(I)Landroid/widget/FrameLayout$LayoutParams;
-
-    move-result-object v4
-
-    if-eqz v2, :cond_0
-
-    new-instance v0, Lcom/xiaomi/milab/videosdk/XmsTextureView;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v2
-
-    invoke-direct {v0, v2}, Lcom/xiaomi/milab/videosdk/XmsTextureView;-><init>(Landroid/content/Context;)V
-
-    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
-
-    const/4 v2, 0x2
-
-    invoke-virtual {v0, v2}, Landroid/view/View;->setImportantForAccessibility(I)V
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
-
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
-
-    invoke-virtual {v0, v1, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k:Landroid/widget/ImageView;
-
-    invoke-virtual {v0, v4}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
-
-    new-instance v1, LA3/g2;
-
-    const/4 v2, 0x6
-
-    invoke-direct {v1, p0, v2}, LA3/g2;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v1}, Lcom/xiaomi/milab/videosdk/XmsTextureView;->setCreatedLister(Lcom/xiaomi/milab/videosdk/interfaces/SurfaceCreatedCallback;)V
-
-    goto :goto_1
-
-    :cond_0
-    new-instance v1, Lcom/android/camera/ui/TextureVideoView;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v2
-
-    invoke-direct {v1, v2}, Lcom/android/camera/ui/TextureVideoView;-><init>(Landroid/content/Context;)V
-
-    iput-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
-
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
-
-    invoke-virtual {v1, v4}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
-
-    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
-
-    invoke-virtual {v1, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
-
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
-
-    invoke-virtual {v1, v3}, Lcom/android/camera/ui/TextureVideoView;->setLoop(Z)V
-
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
-
-    const/4 v2, 0x0
-
-    invoke-virtual {v1, v2}, Lcom/android/camera/ui/TextureVideoView;->setClearSurface(Z)V
-
-    invoke-static {}, Ls0/b;->U()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_1
-
-    sget-boolean v1, Ls0/e;->n:Z
-
-    if-eqz v1, :cond_1
-
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
-
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/TextureVideoView;->setScaleType(I)V
-
-    goto :goto_0
-
-    :cond_1
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
-
-    const/4 v1, 0x6
-
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TextureVideoView;->setScaleType(I)V
-
-    :goto_0
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
-
-    invoke-virtual {v0, v2}, Lcom/android/camera/ui/TextureVideoView;->setRotateDegrees(I)V
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
-
-    const/4 v1, 0x4
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
-
-    new-instance v1, Lad/i;
-
-    invoke-direct {v1, p0}, Lad/i;-><init>(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;)V
-
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TextureVideoView;->setMediaPlayerCallback(Lcom/android/camera/ui/TextureVideoView$d;)V
-
-    :goto_1
-    return-void
-.end method
-
-.method public final H9(Lcom/xiaomi/microfilm/vlogpro/vp/a;)V
+.method public final E9(Lcom/xiaomi/microfilm/vlogpro/vp/a;)V
     .locals 2
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
@@ -1651,7 +1182,7 @@
 
     move-result p1
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
 
     move-result v0
 
@@ -1661,27 +1192,505 @@
 
     :cond_2
     :goto_0
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ui()V
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Th()V
 
     return-void
 .end method
 
-.method public final Kf()V
+.method public final Ef()Z
+    .locals 3
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->isAnimating()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v0, "mFVSegmentView isAnimating"
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    invoke-static {p0, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return v1
+
+    :cond_0
+    const/4 v0, -0x1
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o:Landroid/widget/FrameLayout;
+
+    invoke-static {v0, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->wf(ILandroid/view/View;)V
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_1
+    return v1
+.end method
+
+.method public final Ge(ZZ)V
+    .locals 2
+
+    const/4 v0, -0x1
+
+    if-eqz p1, :cond_2
+
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
+
+    invoke-virtual {p1}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
+
+    move-result p1
+
+    const/4 v1, 0x3
+
+    if-eq p1, v1, :cond_2
+
+    const/4 v1, 0x4
+
+    if-ne p1, v1, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Z
+
+    if-eqz p1, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const/4 v0, 0x1
+
+    :goto_0
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-static {v0, p2, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
+
+    neg-int p1, v0
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
+
+    invoke-virtual {p0, p1, p2, v0}, Lcom/android/camera/fragment/BaseFragment;->animateViews(IZLandroid/view/View;)V
+
+    return-void
+
+    :cond_2
+    :goto_1
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
+
+    const/4 p2, 0x0
+
+    invoke-virtual {p0, v0, p2, p1}, Lcom/android/camera/fragment/BaseFragment;->animateViews(IZLandroid/view/View;)V
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-static {v0, p2, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
+
+    return-void
+.end method
+
+.method public final Gf()V
+    .locals 5
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->removeAllViews()V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    const/4 v0, 0x3
+
+    invoke-static {v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Df(I)Landroid/widget/FrameLayout$LayoutParams;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v2, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
+
+    move-result v2
+
+    const/4 v3, 0x1
+
+    invoke-static {v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Df(I)Landroid/widget/FrameLayout$LayoutParams;
+
+    move-result-object v4
+
+    if-eqz v2, :cond_0
+
+    new-instance v0, Lcom/xiaomi/milab/videosdk/XmsTextureView;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    invoke-direct {v0, v2}, Lcom/xiaomi/milab/videosdk/XmsTextureView;-><init>(Landroid/content/Context;)V
+
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
+
+    const/4 v2, 0x2
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->setImportantForAccessibility(I)V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
+
+    invoke-virtual {v0, v1, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k:Landroid/widget/ImageView;
+
+    invoke-virtual {v0, v4}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
+
+    new-instance v1, LAc/e;
+
+    const/4 v2, 0x7
+
+    invoke-direct {v1, p0, v2}, LAc/e;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Lcom/xiaomi/milab/videosdk/XmsTextureView;->setCreatedLister(Lcom/xiaomi/milab/videosdk/interfaces/SurfaceCreatedCallback;)V
+
+    return-void
+
+    :cond_0
+    new-instance v1, Lcom/android/camera/ui/TextureVideoView;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Lcom/android/camera/ui/TextureVideoView;-><init>(Landroid/content/Context;)V
+
+    iput-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v1, v4}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
+
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
+
+    invoke-virtual {v1, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
+
+    invoke-virtual {v1, v3}, Lcom/android/camera/ui/TextureVideoView;->setLoop(Z)V
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v1, v2}, Lcom/android/camera/ui/TextureVideoView;->setClearSurface(Z)V
+
+    invoke-static {}, Lu0/b;->U()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    sget-boolean v1, Lu0/d;->n:Z
+
+    if-eqz v1, :cond_1
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
+
+    invoke-virtual {v1, v0}, Lcom/android/camera/ui/TextureVideoView;->setScaleType(I)V
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
+
+    const/4 v1, 0x6
+
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TextureVideoView;->setScaleType(I)V
+
+    :goto_0
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
+
+    invoke-virtual {v0, v2}, Lcom/android/camera/ui/TextureVideoView;->setRotateDegrees(I)V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
+
+    const/4 v1, 0x4
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
+
+    new-instance v1, Lcd/l;
+
+    invoke-direct {v1, p0}, Lcd/l;-><init>(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;)V
+
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TextureVideoView;->setMediaPlayerCallback(Lcom/android/camera/ui/TextureVideoView$d;)V
+
+    return-void
+.end method
+
+.method public final Je(Z)V
+    .locals 6
+
+    const/4 v0, 0x2
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    if-eqz p1, :cond_1
+
+    iget-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
+
+    invoke-virtual {v3}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
+
+    move-result v3
+
+    const/4 v4, 0x3
+
+    if-eq v3, v4, :cond_1
+
+    const/4 v4, 0x4
+
+    if-ne v3, v4, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    move v3, v2
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    move v3, v1
+
+    :goto_1
+    iget-boolean v4, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Z
+
+    const/4 v5, -0x1
+
+    if-eqz v4, :cond_3
+
+    if-eqz v3, :cond_2
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
+
+    invoke-static {v2, v2, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
+
+    return-void
+
+    :cond_2
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
+
+    invoke-static {v5, v1, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
+
+    return-void
+
+    :cond_3
+    invoke-static {}, LZ3/e;->impl()Ljava/util/Optional;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/util/Optional;->isPresent()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4
+
+    invoke-static {}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Lg()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4
+
+    invoke-static {}, LZ3/e;->a()LZ3/e;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_4
+
+    invoke-interface {v2}, LZ3/e;->Fc()V
+
+    :cond_4
+    if-eqz p1, :cond_5
+
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+
+    move-result p1
+
+    if-nez p1, :cond_5
+
+    return-void
+
+    :cond_5
+    if-eqz v3, :cond_8
+
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-static {}, Lu0/b;->U()Z
+
+    move-result v1
+
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->a:Landroid/animation/AnimatorSet;
+
+    if-eqz v2, :cond_6
+
+    invoke-virtual {v2}, Landroid/animation/AnimatorSet;->isRunning()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_6
+
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->a:Landroid/animation/AnimatorSet;
+
+    invoke-virtual {v2}, Landroid/animation/AnimatorSet;->cancel()V
+
+    :cond_6
+    if-eqz v1, :cond_7
+
+    new-array v1, v0, [F
+
+    fill-array-data v1, :array_0
+
+    const-string v2, "translationX"
+
+    invoke-static {p1, v2, v1}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
+
+    move-result-object v1
+
+    goto :goto_2
+
+    :cond_7
+    new-array v1, v0, [F
+
+    fill-array-data v1, :array_1
+
+    const-string v2, "translationY"
+
+    invoke-static {p1, v2, v1}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
+
+    move-result-object v1
+
+    :goto_2
+    new-array v0, v0, [F
+
+    fill-array-data v0, :array_2
+
+    const-string v2, "alpha"
+
+    invoke-static {p1, v2, v0}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
+
+    move-result-object v0
+
+    new-instance v2, Ljava/util/ArrayList;
+
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v0, Landroid/animation/AnimatorSet;
+
+    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
+
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->a:Landroid/animation/AnimatorSet;
+
+    invoke-virtual {v0, v2}, Landroid/animation/AnimatorSet;->playTogether(Ljava/util/Collection;)V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->a:Landroid/animation/AnimatorSet;
+
+    const-wide/16 v1, 0x12c
+
+    invoke-virtual {v0, v1, v2}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->a:Landroid/animation/AnimatorSet;
+
+    new-instance v1, Lcd/m;
+
+    invoke-direct {v1, p0, p1}, Lcd/m;-><init>(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;Landroid/view/View;)V
+
+    invoke-virtual {v0, v1}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->a:Landroid/animation/AnimatorSet;
+
+    invoke-virtual {p0}, Landroid/animation/AnimatorSet;->start()V
+
+    return-void
+
+    :cond_8
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-static {v5, v1, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
+
+    return-void
+
+    nop
+
+    :array_0
+    .array-data 4
+        -0x3d900000    # -60.0f
+        0x0
+    .end array-data
+
+    :array_1
+    .array-data 4
+        0x42700000    # 60.0f
+        0x0
+    .end array-data
+
+    :array_2
+    .array-data 4
+        0x3c23d70a    # 0.01f
+        0x3f800000    # 1.0f
+    .end array-data
+.end method
+
+.method public final Lf()V
     .locals 8
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     const/16 v1, 0xdb
 
-    if-ne v0, v1, :cond_2
+    if-ne v0, v1, :cond_3
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v0
 
     const-class v2, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
-    invoke-virtual {v0, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -1695,9 +1704,9 @@
 
     const/16 v3, 0x8
 
-    if-ne v2, v3, :cond_3
+    if-ne v2, v3, :cond_2
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_2
 
     iget-object v2, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -1721,9 +1730,9 @@
 
     invoke-static {v2, v4, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
-    sget-object v4, LX/g;->d:Ljava/lang/String;
+    sget-object v4, LZ/g;->d:Ljava/lang/String;
 
     iget-object v6, v0, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
 
@@ -1731,13 +1740,13 @@
 
     move-result-object v2
 
-    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
-    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
 
-    iput-boolean v5, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->z0:Z
+    iput-boolean v5, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y0:Z
 
     new-instance v2, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;
 
@@ -1745,7 +1754,7 @@
 
     move-result-object v4
 
-    iget-object v6, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object v6, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object v6, v6, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->j:Ljava/util/ArrayList;
 
@@ -1773,7 +1782,7 @@
 
     iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->H:Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;
 
-    iget-object v4, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v4, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     iput-object v4, v2, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;->f:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
@@ -1787,7 +1796,7 @@
 
     invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    new-instance v2, Lad/h;
+    new-instance v2, Lcd/k;
 
     invoke-direct {v2}, Lcom/android/camera/fragment/DefaultItemAnimator;-><init>()V
 
@@ -1815,7 +1824,7 @@
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v1}, Lf0/t0;->c(I)Lf0/t0;
+    invoke-static {v1}, Lh0/z0;->c(I)Lh0/z0;
 
     move-result-object v1
 
@@ -1823,29 +1832,29 @@
 
     const/4 v4, -0x1
 
-    invoke-static {v2, v4}, LGg/s;->g(II)I
+    invoke-static {v2, v4}, LC5/b;->o(II)I
 
     move-result v2
 
-    iput v2, v1, Lf0/t0;->e:I
+    iput v2, v1, Lh0/z0;->e:I
 
     iget v2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v2}, LGg/s;->i(I)Z
+    invoke-static {v2}, LC5/b;->q(I)Z
 
     move-result v2
 
-    iput-boolean v2, v1, Lf0/t0;->d:Z
+    iput-boolean v2, v1, Lh0/z0;->d:Z
 
     iget v2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v2}, LGg/s;->j(I)Z
+    invoke-static {v2}, LC5/b;->r(I)Z
 
     move-result v2
 
-    iput-boolean v2, v1, Lf0/t0;->f:Z
+    iput-boolean v2, v1, Lh0/z0;->f:Z
 
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/CameraSnapView;->setParameters(Lf0/t0;)V
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/CameraSnapView;->setParameters(Lh0/z0;)V
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
@@ -1877,46 +1886,46 @@
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
 
-    invoke-static {v4, v5, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v4, v5, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
 
-    invoke-static {v4, v5, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v4, v5, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
 
-    invoke-static {v4, v5, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v4, v5, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-static {v4, v5, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v4, v5, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w:Landroid/widget/ImageView;
 
-    invoke-static {v4, v5, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {v4, v5, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ui()V
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Th()V
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ff()V
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Gf()V
 
-    invoke-static {}, LV3/v1;->a()LV3/v1;
+    invoke-static {}, LX3/v1;->a()LX3/v1;
 
     move-result-object v0
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    iget-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
+    iget-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Z
 
     if-nez v1, :cond_0
 
-    invoke-interface {v0}, LV3/v1;->hide()V
+    invoke-interface {v0}, LX3/v1;->hide()V
 
     :cond_0
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->e()I
 
@@ -1930,177 +1939,18 @@
     move v6, v5
 
     :goto_0
-    invoke-interface {v0, v5, v6}, LV3/v1;->e3(ZZ)V
-
-    goto :goto_1
+    invoke-interface {v0, v5, v6}, LX3/v1;->f3(ZZ)V
 
     :cond_2
+    return-void
+
+    :cond_3
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y()V
 
-    :cond_3
-    :goto_1
     return-void
 .end method
 
-.method public final Ki(IZ)V
-    .locals 4
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
-
-    iget-object v0, v0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->j:Ljava/util/ArrayList;
-
-    const-string v1, "onItemSelected position="
-
-    if-ltz p1, :cond_0
-
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    move-result v2
-
-    if-ge p1, v2, :cond_0
-
-    iget-object v2, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v3, ", duration="
-
-    invoke-static {p1, v1, v3}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v0
-
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v2, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_0
-
-    :cond_0
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    invoke-static {p1, v1, v0}, LB3/d;->d(ILjava/lang/String;Ljava/lang/String;)V
-
-    :goto_0
-    iput p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C0:I
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A:Lcom/android/camera/fragment/beauty/CenterLayoutManager;
-
-    invoke-virtual {p0, p1, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ri(ILcom/android/camera/fragment/beauty/CenterLayoutManager;)V
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Df()Z
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->cj(I)V
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
-
-    move-result v0
-
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
-
-    iget v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:I
-
-    invoke-virtual {v1, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->c(I)Lcom/xiaomi/microfilm/vlogpro/vp/a$b;
-
-    move-result-object v1
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x1
-
-    if-eqz v1, :cond_1
-
-    move v1, v3
-
-    goto :goto_1
-
-    :cond_1
-    move v1, v2
-
-    :goto_1
-    if-eqz v0, :cond_2
-
-    invoke-virtual {p0, p1, v2, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ui(IZZ)V
-
-    goto :goto_2
-
-    :cond_2
-    invoke-virtual {p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Qi(I)V
-
-    if-eqz v1, :cond_3
-
-    iput-boolean v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->z0:Z
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Wi()V
-
-    goto :goto_2
-
-    :cond_3
-    iput-boolean v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->z0:Z
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Yi()V
-
-    :goto_2
-    if-nez p2, :cond_4
-
-    return-void
-
-    :cond_4
-    if-eqz v0, :cond_5
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
-
-    const/4 p1, 0x0
-
-    const-string p2, "edit_play_segment"
-
-    invoke-static {p2, p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_4
-
-    :cond_5
-    if-eqz v1, :cond_6
-
-    const-string p2, "play_segment"
-
-    goto :goto_3
-
-    :cond_6
-    const-string p2, "click_segment"
-
-    :goto_3
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
-
-    add-int/2addr p1, v3
-
-    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {p2, p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    :goto_4
-    return-void
-.end method
-
-.method public final M2()Z
-    .locals 0
-
-    iget-boolean p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->z0:Z
-
-    return p0
-.end method
-
-.method public final Mi(II[I)V
+.method public final Li(II[I)V
     .locals 9
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
@@ -2158,7 +2008,7 @@
 
     move-result-object v4
 
-    invoke-static {v4}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v4}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v4
 
@@ -2178,7 +2028,7 @@
 
     check-cast v6, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v7
 
@@ -2200,7 +2050,7 @@
 
     const/4 p3, 0x2
 
-    invoke-static {p2, v3, p3, p1}, LFa/b;->b(IIII)I
+    invoke-static {p2, v3, p3, p1}, LC/g2;->c(IIII)I
 
     move-result p1
 
@@ -2234,7 +2084,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o:Landroid/widget/FrameLayout;
 
-    invoke-static {v8, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->uf(ILandroid/view/View;)V
+    invoke-static {v8, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->wf(ILandroid/view/View;)V
 
     return-void
 
@@ -2249,6 +2099,14 @@
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
+.end method
+
+.method public final M2()Z
+    .locals 0
+
+    iget-boolean p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y0:Z
+
+    return p0
 .end method
 
 .method public final Nf()V
@@ -2266,9 +2124,9 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/net/Uri;
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->c0:Landroid/net/Uri;
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     const/4 v2, 0x6
 
@@ -2280,13 +2138,13 @@
 
     invoke-virtual {p0, v1, v0, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ui(IZZ)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
 
-    new-instance v1, LN2/a;
+    new-instance v1, Lcd/e;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, LN2/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lcd/e;-><init>(Lcom/android/camera/fragment/BaseFragment;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -2296,13 +2154,13 @@
 .method public final Ni(Z)V
     .locals 5
 
-    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
+    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     invoke-virtual {v0}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
 
@@ -2333,7 +2191,7 @@
     return-void
 
     :cond_1
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
 
     move-result v0
 
@@ -2341,7 +2199,7 @@
 
     const-string v3, "pausePlay isRecordFinish: "
 
-    invoke-static {v3, v0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v3, v0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v3
 
@@ -2351,11 +2209,11 @@
 
     if-eqz v0, :cond_5
 
-    invoke-static {}, LV3/t1;->a()LV3/t1;
+    invoke-static {}, LX3/t1;->a()LX3/t1;
 
     move-result-object v0
 
-    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
 
     if-eqz v2, :cond_4
 
@@ -2374,7 +2232,7 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->dj()V
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     const/4 p1, 0x5
 
@@ -2383,16 +2241,16 @@
     goto :goto_1
 
     :cond_3
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     const/4 p1, 0x7
 
     invoke-virtual {p0, p1}, Lcom/android/camera/data/observeable/d;->updateState(I)V
 
     :goto_1
-    invoke-interface {v0}, LV3/u1;->k()V
+    invoke-interface {v0}, LX3/u1;->k()V
 
-    goto :goto_3
+    return-void
 
     :cond_4
     :goto_2
@@ -2409,7 +2267,6 @@
     :cond_5
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Yi()V
 
-    :goto_3
     return-void
 .end method
 
@@ -2418,9 +2275,9 @@
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y0:Z
+    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x0:Z
 
-    invoke-static {}, LV3/t1;->a()LV3/t1;
+    invoke-static {}, LX3/t1;->a()LX3/t1;
 
     move-result-object v0
 
@@ -2428,7 +2285,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-interface {v0}, LV3/u1;->W()Z
+    invoke-interface {v0}, LX3/u1;->S()Z
 
     move-result v1
 
@@ -2444,7 +2301,7 @@
 
     invoke-static {v1, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-interface {v0, p1, p0}, LV3/u1;->R(Lcom/xiaomi/milab/videosdk/XmsTextureView;Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;)V
+    invoke-interface {v0, p1, p0}, LX3/u1;->R(Lcom/xiaomi/milab/videosdk/XmsTextureView;Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;)V
 
     :cond_0
     return-void
@@ -2457,7 +2314,7 @@
 
     const-string v1, "quitLiveRecordPreview completed: "
 
-    invoke-static {v1, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v1, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2467,7 +2324,7 @@
 
     invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-boolean v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->E0:Z
+    iput-boolean v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->D0:Z
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x:Landroid/widget/RelativeLayout;
 
@@ -2507,17 +2364,17 @@
 
     iput-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->H:Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;
 
-    iput-boolean v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
-
     iput-boolean v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
+
+    iput-boolean v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Z
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Xi()V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     invoke-virtual {v0}, Lcom/android/camera/data/observeable/d;->rollbackData()V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     if-eqz v0, :cond_3
 
@@ -2531,7 +2388,7 @@
 
     invoke-static {p2, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object p2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     invoke-virtual {p2}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->i()V
 
@@ -2542,7 +2399,7 @@
 
     const-string v3, "checked: confirm cache: "
 
-    invoke-static {v3, p2}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v3, p2}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v3
 
@@ -2550,7 +2407,7 @@
 
     invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     iget-object v2, v0, Lcom/xiaomi/microfilm/vlogpro/vp/a;->h:Ljava/util/TreeMap;
 
@@ -2576,73 +2433,35 @@
 
     :cond_3
     :goto_0
-    sget-object p2, LS3/g$a;->a:LS3/g;
+    sget-object p2, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/v1;
+    const-class v0, LX3/v1;
 
-    invoke-virtual {p2, v0}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p2, v0}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance v0, LA/u;
+    new-instance v0, LB2/j;
 
-    const/16 v2, 0x15
+    const/16 v2, 0x18
 
-    invoke-direct {v0, v2}, LA/u;-><init>(I)V
+    invoke-direct {v0, v2}, LB2/j;-><init>(I)V
 
     invoke-virtual {p2, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    iput-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/net/Uri;
+    iput-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->c0:Landroid/net/Uri;
 
-    invoke-static {}, LV3/p;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/p;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p2, LA3/M;
+    new-instance p2, LC3/p;
 
-    const/4 v0, 0x1
+    const/4 v0, 0x3
 
-    invoke-direct {p2, p1, v0}, LA3/M;-><init>(ZI)V
+    invoke-direct {p2, p1, v0}, LC3/p;-><init>(ZI)V
 
     invoke-virtual {p0, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    return-void
-.end method
-
-.method public final Qd(Z)V
-    .locals 2
-
-    xor-int/lit8 v0, p1, 0x1
-
-    invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Fe(Z)V
-
-    if-nez p1, :cond_0
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->gh()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_0
-
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n:Landroid/widget/TextView;
-
-    const/4 v0, 0x1
-
-    invoke-static {v0, v0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
-
-    goto :goto_0
-
-    :cond_0
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n:Landroid/widget/TextView;
-
-    const/4 v0, -0x1
-
-    const/4 v1, 0x0
-
-    invoke-static {v0, v1, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
-
-    :goto_0
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->aj()V
 
     return-void
 .end method
@@ -2650,24 +2469,24 @@
 .method public final Qi(I)V
     .locals 3
 
-    invoke-static {}, LV3/t1;->a()LV3/t1;
+    invoke-static {}, LX3/t1;->a()LX3/t1;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0, p1}, LV3/x1;->n0(I)V
+    invoke-interface {v0, p1}, LX3/x1;->n0(I)V
 
     :cond_0
-    invoke-static {}, LV3/v1;->a()LV3/v1;
+    invoke-static {}, LX3/v1;->a()LX3/v1;
 
     move-result-object v0
 
     if-eqz v0, :cond_2
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
-    iget v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:I
+    iget v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f0:I
 
     invoke-virtual {v1, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->c(I)Lcom/xiaomi/microfilm/vlogpro/vp/a$b;
 
@@ -2675,28 +2494,27 @@
 
     if-eqz v1, :cond_1
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    iget-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f0:Z
+    iget-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->e0:Z
 
     if-nez v1, :cond_2
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
-    invoke-interface {v0, p0, p1}, LV3/v1;->t3(Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;I)V
+    invoke-interface {v0, p0, p1}, LX3/v1;->u3(Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;I)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
 .method public final Ri(ILcom/android/camera/fragment/beauty/CenterLayoutManager;)V
     .locals 3
 
-    iput p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:I
+    iput p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f0:I
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     iput p1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/a;->f:I
 
@@ -2754,7 +2572,7 @@
 
     invoke-virtual {p2, p0, v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->scrollToPositionWithOffset(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     if-lt p1, v2, :cond_3
@@ -2774,10 +2592,57 @@
     return-void
 .end method
 
+.method public final Sd(Z)V
+    .locals 2
+
+    xor-int/lit8 v0, p1, 0x1
+
+    invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Je(Z)V
+
+    if-nez p1, :cond_1
+
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
+
+    invoke-virtual {p1}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
+
+    move-result p1
+
+    const/4 v0, 0x3
+
+    if-eq p1, v0, :cond_0
+
+    const/4 v0, 0x4
+
+    if-ne p1, v0, :cond_1
+
+    :cond_0
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n:Landroid/widget/TextView;
+
+    const/4 v0, 0x1
+
+    invoke-static {v0, v0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
+
+    goto :goto_0
+
+    :cond_1
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n:Landroid/widget/TextView;
+
+    const/4 v0, -0x1
+
+    const/4 v1, 0x0
+
+    invoke-static {v0, v1, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
+
+    :goto_0
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->aj()V
+
+    return-void
+.end method
+
 .method public final Si()V
     .locals 6
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     invoke-virtual {v0}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
 
@@ -2787,54 +2652,54 @@
 
     if-ne v0, v1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     invoke-static {}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Lg()Z
 
     move-result v0
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    const-class v2, Lf0/b0;
+    const-class v2, Lh0/g0;
 
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lf0/b0;
+    check-cast v1, Lh0/g0;
 
-    invoke-virtual {v1}, Lf0/b0;->z()Ljava/util/List;
+    invoke-virtual {v1}, Lh0/g0;->z()Ljava/util/List;
 
     move-result-object v2
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v3
 
-    new-instance v4, LW5/d;
-
-    const/4 v5, 0x7
-
-    invoke-direct {v4, v5}, LW5/d;-><init>(I)V
-
-    invoke-virtual {v3, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
-
-    move-result-object v3
-
-    new-instance v4, LA3/A;
+    new-instance v4, Lcom/android/camera/features/mode/capture/d;
 
     const/4 v5, 0x2
 
-    invoke-direct {v4, v5, v1, v2}, LA3/A;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v4, v5}, Lcom/android/camera/features/mode/capture/d;-><init>(I)V
 
     invoke-virtual {v3, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    iget-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
+
+    move-result-object v3
+
+    new-instance v4, Lcom/android/camera/features/mode/capture/A;
+
+    const/4 v5, 0x0
+
+    invoke-direct {v4, v5, v1, v2}, Lcom/android/camera/features/mode/capture/A;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-virtual {v3, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    iget-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Z
 
     const/4 v2, 0x0
 
@@ -2872,12 +2737,96 @@
 
     if-nez v2, :cond_3
 
+    :goto_2
     return-void
 
     :cond_3
     xor-int/2addr v0, v3
 
-    invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Qd(Z)V
+    invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Sd(Z)V
+
+    return-void
+.end method
+
+.method public final Th()V
+    .locals 5
+
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
+
+    move-result v0
+
+    invoke-static {}, LX3/v1;->a()LX3/v1;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v3, "onSegmentsChanged isRecordFinish: "
+
+    invoke-static {v3, v0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v3, 0x0
+
+    new-array v4, v3, [Ljava/lang/Object;
+
+    invoke-static {v2, v0, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y0:Z
+
+    iget-boolean v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Z
+
+    if-eqz v2, :cond_0
+
+    iput-boolean v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Z
+
+    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
+
+    invoke-static {}, LX3/t1;->a()LX3/t1;
+
+    move-result-object v0
+
+    invoke-interface {v0}, LX3/u1;->P()V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Gf()V
+
+    :goto_0
+    if-eqz v1, :cond_1
+
+    invoke-interface {v1}, LX3/v1;->hide()V
+
+    :cond_1
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
+
+    const/4 v0, 0x5
+
+    invoke-virtual {p0, v0}, Lcom/android/camera/data/observeable/d;->updateState(I)V
+
+    return-void
+
+    :cond_2
+    if-eqz v1, :cond_3
+
+    invoke-interface {v1}, LX3/v1;->show()V
+
+    :cond_3
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
+
+    const/4 v0, 0x2
+
+    invoke-virtual {p0, v0}, Lcom/android/camera/data/observeable/d;->updateState(I)V
 
     return-void
 .end method
@@ -2885,11 +2834,11 @@
 .method public final Ti(ZZ)V
     .locals 1
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -2903,49 +2852,17 @@
     const/4 p1, -0x1
 
     :goto_0
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i0:Landroid/widget/ImageView;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
 
-    invoke-static {p1, p2, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    invoke-static {p1, p2, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
     return-void
-.end method
-
-.method public final Ug()Z
-    .locals 1
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->e()I
-
-    move-result v0
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->j:Ljava/util/ArrayList;
-
-    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
-
-    move-result p0
-
-    if-ne v0, p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
 .end method
 
 .method public final Ui(IZZ)V
     .locals 3
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
 
     if-eqz v0, :cond_4
 
@@ -2958,13 +2875,13 @@
     goto :goto_2
 
     :cond_0
-    invoke-static {}, LV3/t1;->a()LV3/t1;
+    invoke-static {}, LX3/t1;->a()LX3/t1;
 
     move-result-object v0
 
     if-eqz v0, :cond_3
 
-    invoke-interface {v0}, LV3/u1;->W()Z
+    invoke-interface {v0}, LX3/u1;->S()Z
 
     move-result v1
 
@@ -2975,7 +2892,7 @@
     :cond_1
     if-eqz p2, :cond_2
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     const/16 v2, 0x8
 
@@ -2984,20 +2901,20 @@
     goto :goto_0
 
     :cond_2
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     const/4 v2, 0x7
 
     invoke-virtual {v1, v2}, Lcom/android/camera/data/observeable/d;->updateState(I)V
 
     :goto_0
-    invoke-interface {v0, p1, p2, p3}, LV3/u1;->f0(IZZ)V
+    invoke-interface {v0, p1, p2, p3}, LX3/u1;->f0(IZZ)V
 
-    iput-boolean p2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m0:Z
+    iput-boolean p2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l0:Z
 
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y0:Z
+    iput-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x0:Z
 
     :cond_3
     :goto_1
@@ -3007,7 +2924,7 @@
     :goto_2
     const/4 p1, 0x1
 
-    iput-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Z
+    iput-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i0:Z
 
     return-void
 .end method
@@ -3025,7 +2942,7 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Z
+    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i0:Z
 
     if-eqz v0, :cond_0
 
@@ -3036,7 +2953,7 @@
 
     iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->b:Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess$a;
 
-    sget v2, LX/d;->a:I
+    sget v2, LZ/d;->a:I
 
     int-to-long v2, v2
 
@@ -3044,13 +2961,13 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Xi()V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     const/16 v1, 0xa
 
     invoke-virtual {v0, v1}, Lcom/android/camera/data/observeable/d;->updateState(I)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->e0:Landroid/content/ContentValues;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/content/ContentValues;
 
     if-nez v0, :cond_1
 
@@ -3060,18 +2977,18 @@
 
     check-cast v0, Lcom/android/camera/ActivityBase;
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
     check-cast v0, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;
 
     invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->showPreview()V
 
     :cond_1
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     if-eqz v0, :cond_2
 
@@ -3081,15 +2998,15 @@
 
     move-result v0
 
-    new-instance v1, LUb/h;
+    new-instance v1, LWb/h;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     const-string v2, "key_vlog2"
 
-    iput-object v2, v1, LUb/h;->a:Ljava/lang/String;
+    iput-object v2, v1, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v2, LUb/f;
+    new-instance v2, LWb/f;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
@@ -3097,29 +3014,29 @@
 
     invoke-direct {v3}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v3, v2, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v3, v2, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v3, Ljava/util/LinkedHashMap;
 
     invoke-direct {v3}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v3, v2, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v3, v2, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v3, Ljava/util/LinkedHashMap;
 
     invoke-direct {v3}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v3, v2, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v3, v2, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v2, v1, LUb/h;->b:LUb/f;
+    iput-object v2, v1, LWb/h;->b:LWb/f;
 
-    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object v2, v2, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
 
     const-string v3, "attr_vv_template_name"
 
-    invoke-virtual {v1, v2, v3}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v1, v2, v3}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v2, "attr_beauty"
 
@@ -3127,12 +3044,12 @@
 
     move-result-object v0
 
-    invoke-virtual {v1, v0, v2}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v1, v0, v2}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v1}, LUb/h;->d()V
+    invoke-virtual {v1}, LWb/h;->d()V
 
     :cond_2
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->e0:Landroid/content/ContentValues;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/content/ContentValues;
 
     const-string v1, "_data"
 
@@ -3140,9 +3057,11 @@
 
     move-result-object v0
 
-    new-instance v1, LL2/i;
+    new-instance v1, Lcd/f;
 
-    invoke-direct {v1, p0, v0}, LL2/i;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    const/4 v2, 0x0
+
+    invoke-direct {v1, v2, p0, v0}, Lcd/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-static {v1}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -3162,9 +3081,9 @@
 .method public final Wi()V
     .locals 5
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
-    iget v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:I
+    iget v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f0:I
 
     invoke-virtual {v0, v1}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->c(I)Lcom/xiaomi/microfilm/vlogpro/vp/a$b;
 
@@ -3176,7 +3095,7 @@
 
     const-string v2, "startSegmentPreview videoPath: "
 
-    invoke-static {v2, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -3195,13 +3114,13 @@
     return-void
 
     :cond_0
-    invoke-static {}, LV3/v1;->a()LV3/v1;
+    invoke-static {}, LX3/v1;->a()LX3/v1;
 
     move-result-object v1
 
     if-eqz v1, :cond_1
 
-    invoke-interface {v1}, LV3/v1;->l7()V
+    invoke-interface {v1}, LX3/v1;->m7()V
 
     :cond_1
     iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f:Landroid/widget/FrameLayout;
@@ -3210,25 +3129,25 @@
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v1, v3}, Lcom/android/camera/ui/TextureVideoView;->setClearSurface(Z)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v1, v0}, Lcom/android/camera/ui/TextureVideoView;->setVideoPath(Ljava/lang/String;)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {v0}, Lcom/android/camera/ui/TextureVideoView;->i()V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->D0:Landroid/os/Handler;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C0:Landroid/os/Handler;
 
-    new-instance v1, LA2/b;
+    new-instance v1, LC/t1;
 
-    const/16 v2, 0x9
+    const/16 v2, 0x8
 
-    invoke-direct {v1, p0, v2}, LA2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/t1;-><init>(Ljava/lang/Object;I)V
 
     const-wide/16 v2, 0x12c
 
@@ -3250,7 +3169,7 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
+    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
 
     if-eqz v0, :cond_0
 
@@ -3261,7 +3180,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v1, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->uf(ILandroid/view/View;)V
+    invoke-static {v1, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->wf(ILandroid/view/View;)V
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x:Landroid/widget/RelativeLayout;
 
@@ -3275,12 +3194,12 @@
 
     iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o:Landroid/widget/FrameLayout;
 
-    invoke-static {v0, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->uf(ILandroid/view/View;)V
+    invoke-static {v0, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->wf(ILandroid/view/View;)V
 
     :cond_1
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x:Landroid/widget/RelativeLayout;
 
-    invoke-static {v1, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->uf(ILandroid/view/View;)V
+    invoke-static {v1, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->wf(ILandroid/view/View;)V
 
     return-void
 .end method
@@ -3288,13 +3207,13 @@
 .method public final Xi()V
     .locals 4
 
-    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
+    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     invoke-virtual {v0}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
 
@@ -3325,7 +3244,7 @@
     return-void
 
     :cond_1
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
 
     move-result v0
 
@@ -3333,7 +3252,7 @@
 
     const-string v3, "stopPlay isRecordFinish: "
 
-    invoke-static {v3, v0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v3, v0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v3
 
@@ -3343,7 +3262,7 @@
 
     if-eqz v0, :cond_3
 
-    invoke-static {}, LV3/t1;->a()LV3/t1;
+    invoke-static {}, LX3/t1;->a()LX3/t1;
 
     move-result-object p0
 
@@ -3352,14 +3271,13 @@
     return-void
 
     :cond_2
-    invoke-interface {p0}, LV3/u1;->t()V
+    invoke-interface {p0}, LX3/u1;->t()V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Yi()V
 
-    :goto_1
     return-void
 .end method
 
@@ -3376,7 +3294,7 @@
 
     invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/v1;->a()LV3/v1;
+    invoke-static {}, LX3/v1;->a()LX3/v1;
 
     move-result-object v0
 
@@ -3388,20 +3306,20 @@
 
     if-nez v2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-virtual {v2}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v2}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v2
 
-    iget-object v2, v2, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object v2, v2, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
     if-eqz v0, :cond_1
 
     if-eqz v2, :cond_1
 
-    invoke-interface {v2}, Lcom/android/camera/module/M;->getModuleIndex()I
+    invoke-interface {v2}, Lcom/android/camera/module/H;->getModuleIndex()I
 
     move-result v2
 
@@ -3409,23 +3327,24 @@
 
     if-ne v2, v3, :cond_1
 
-    invoke-interface {v0}, LV3/v1;->i5()V
+    invoke-interface {v0}, LX3/v1;->l5()V
 
     :cond_1
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
     if-nez v0, :cond_2
 
+    :goto_0
     return-void
 
     :cond_2
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->D0:Landroid/os/Handler;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C0:Landroid/os/Handler;
 
     const/4 v2, 0x0
 
     invoke-virtual {v0, v2}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
     const/4 v3, 0x1
 
@@ -3435,7 +3354,7 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
     const/4 v1, 0x4
 
@@ -3445,7 +3364,7 @@
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
     invoke-virtual {p0}, Lcom/android/camera/ui/TextureVideoView;->j()V
 
@@ -3455,11 +3374,11 @@
 .method public final aj()V
     .locals 5
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -3467,7 +3386,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lcom/android/camera/data/data/j;->q0(ILcom/android/camera/fragment/beauty/o;)Z
+    invoke-static {v0, v1}, Lcom/android/camera/data/data/j;->q0(ILcom/android/camera/fragment/beauty/k;)Z
 
     move-result v0
 
@@ -3475,7 +3394,7 @@
 
     const-string v3, "updateBeautyView beautyOn: "
 
-    invoke-static {v3, v0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v3, v0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v3
 
@@ -3489,7 +3408,7 @@
 
     move-result-object v2
 
-    const v3, 0x7f080758
+    const v3, 0x7f080759
 
     invoke-static {v2, v3, v1}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
 
@@ -3505,18 +3424,18 @@
 
     const/4 v3, 0x1
 
-    invoke-static {v0, v3}, LY/a;->e(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v0, v3}, La0/a;->e(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v0
 
     invoke-virtual {v2, v0}, Landroid/graphics/drawable/Drawable;->setColorFilter(Landroid/graphics/ColorFilter;)V
 
     :cond_0
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i0:Landroid/widget/ImageView;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
 
     const/16 v0, 0xc1
 
-    invoke-static {v0}, LV1/M;->a(I)Z
+    invoke-static {v0}, LX1/J;->a(I)Z
 
     move-result v0
 
@@ -3539,25 +3458,25 @@
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v1, v0, v0, v0, v0}, LU1/c;->b(IZZZZ)LU1/c;
+    invoke-static {v1, v0, v0, v0, v0}, LW1/b;->b(IZZZZ)LW1/b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LU1/c;->a()V
+    invoke-virtual {v0}, LW1/b;->a()V
 
     iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/CameraSnapView;->t(LU1/c;)V
+    invoke-virtual {v1, v0}, Lcom/android/camera/ui/CameraSnapView;->t(LW1/b;)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_0
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
-    const v1, 0x7f140105
+    const v1, 0x7f140108
 
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -3626,13 +3545,13 @@
 
     if-eqz v5, :cond_0
 
-    sget p1, Ls0/e;->g:I
+    sget p1, Lu0/d;->g:I
 
-    sget v1, Ls0/e;->f:I
+    sget v1, Lu0/d;->f:I
 
     const/4 v2, 0x2
 
-    invoke-static {v1, p1, v2, v4}, LFa/b;->b(IIII)I
+    invoke-static {v1, p1, v2, v4}, LC/g2;->c(IIII)I
 
     move-result p1
 
@@ -3642,7 +3561,7 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 v4, 0xb4
@@ -3658,7 +3577,7 @@
     invoke-virtual {p1, v1}, Landroid/view/View;->setRotation(F)V
 
     :cond_1
-    invoke-static {}, Ls0/b;->G()I
+    invoke-static {}, Lu0/b;->G()I
 
     move-result p1
 
@@ -3670,7 +3589,6 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3691,17 +3609,17 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v1, v2, v1, v1}, LU1/c;->b(IZZZZ)LU1/c;
+    invoke-static {v0, v1, v2, v1, v1}, LW1/b;->b(IZZZZ)LW1/b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LU1/c;->a()V
+    invoke-virtual {v0}, LW1/b;->a()V
 
-    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object v2, v2, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->j:Ljava/util/ArrayList;
 
-    iget-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     iget v3, v3, Lcom/xiaomi/microfilm/vlogpro/vp/a;->f:I
 
@@ -3717,23 +3635,23 @@
 
     long-to-int v2, v2
 
-    invoke-virtual {v0, v2}, LU1/c;->d(I)V
+    invoke-virtual {v0, v2}, LW1/b;->d(I)V
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/ui/CameraSnapView;->t(LU1/c;)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/ui/CameraSnapView;->t(LW1/b;)V
 
-    invoke-static {}, LV3/v1;->a()LV3/v1;
-
-    move-result-object p0
-
-    invoke-interface {p0}, LV3/v1;->t()V
-
-    invoke-static {}, LV3/v1;->a()LV3/v1;
+    invoke-static {}, LX3/v1;->a()LX3/v1;
 
     move-result-object p0
 
-    invoke-interface {p0, v1}, LV3/v1;->Z4(Z)V
+    invoke-interface {p0}, LX3/v1;->t()V
+
+    invoke-static {}, LX3/v1;->a()LX3/v1;
+
+    move-result-object p0
+
+    invoke-interface {p0, v1}, LX3/v1;->b5(Z)V
 
     return-void
 .end method
@@ -3769,7 +3687,7 @@
 .method public final cj(I)V
     .locals 1
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     if-eqz v0, :cond_4
 
@@ -3780,7 +3698,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
@@ -3794,10 +3712,10 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/EdgeGradientView;->setEdgeFlags(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object v0, v0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->j:Ljava/util/ArrayList;
 
@@ -3815,7 +3733,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/EdgeGradientView;->setEdgeFlags(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y:Lcom/android/camera/ui/EdgeGradientView;
@@ -3824,7 +3742,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/EdgeGradientView;->setEdgeFlags(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y:Lcom/android/camera/ui/EdgeGradientView;
@@ -3841,19 +3759,19 @@
 .method public final d()V
     .locals 3
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     const/4 v1, 0x4
 
     invoke-virtual {v0, v1}, Lcom/android/camera/data/observeable/d;->updateState(I)V
 
-    invoke-static {}, LX3/e;->a()LX3/e;
+    invoke-static {}, LZ3/e;->a()LZ3/e;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, LX3/e;->Dc()V
+    invoke-interface {v0}, LZ3/e;->Fc()V
 
     :cond_0
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -3862,21 +3780,21 @@
 
     const/4 v2, 0x0
 
-    invoke-static {v0, v2, v1, v2, v2}, LU1/c;->b(IZZZZ)LU1/c;
+    invoke-static {v0, v2, v1, v2, v2}, LW1/b;->b(IZZZZ)LW1/b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LU1/c;->a()V
+    invoke-virtual {v0}, LW1/b;->a()V
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/ui/CameraSnapView;->l(LU1/c;)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/ui/CameraSnapView;->l(LW1/b;)V
 
-    invoke-static {}, LV3/v1;->a()LV3/v1;
+    invoke-static {}, LX3/v1;->a()LX3/v1;
 
     move-result-object p0
 
-    invoke-interface {p0}, LV3/v1;->l7()V
+    invoke-interface {p0}, LX3/v1;->m7()V
 
     return-void
 .end method
@@ -3897,14 +3815,14 @@
 
     if-eqz v0, :cond_2
 
-    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
+    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
 
     if-nez v0, :cond_0
 
     goto :goto_1
 
     :cond_0
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->d()Ljava/util/TreeMap;
 
@@ -3938,7 +3856,7 @@
 
     iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k:Landroid/widget/ImageView;
 
-    invoke-static {v0}, Ljc/e;->g(Ljava/lang/String;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Llc/e;->g(Ljava/lang/String;)Landroid/graphics/Bitmap;
 
     move-result-object v0
 
@@ -3960,13 +3878,13 @@
 
     if-eqz p1, :cond_1
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    const v1, 0x7f1400ae
+    const v1, 0x7f1400b0
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -3974,37 +3892,37 @@
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
     invoke-virtual {p1}, Landroid/widget/ImageView;->getDrawable()Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lm/j;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p0:Lo/j;
 
     if-ne p1, v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
     invoke-virtual {p1, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lm/j;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p0:Lo/j;
 
-    invoke-virtual {p0}, Lm/j;->f()V
+    invoke-virtual {p0}, Lo/j;->f()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    const v1, 0x7f1400ad
+    const v1, 0x7f1400af
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -4012,28 +3930,28 @@
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
     invoke-virtual {p1}, Landroid/widget/ImageView;->getDrawable()Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p0:Lm/j;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lo/j;
 
     if-ne p1, v0, :cond_2
 
+    :goto_0
     return-void
 
     :cond_2
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
     invoke-virtual {p1, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p0:Lm/j;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lo/j;
 
-    invoke-virtual {p0}, Lm/j;->f()V
+    invoke-virtual {p0}, Lo/j;->f()V
 
-    :goto_0
     return-void
 .end method
 
@@ -4044,35 +3962,35 @@
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v1, v0, v0, v0, v0}, LU1/c;->b(IZZZZ)LU1/c;
+    invoke-static {v1, v0, v0, v0, v0}, LW1/b;->b(IZZZZ)LW1/b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LU1/c;->a()V
+    invoke-virtual {v0}, LW1/b;->a()V
 
     iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/CameraSnapView;->k(LU1/c;)V
+    invoke-virtual {v1, v0}, Lcom/android/camera/ui/CameraSnapView;->k(LW1/b;)V
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
     invoke-virtual {v0}, Lcom/android/camera/ui/CameraSnapView;->a()V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     const/4 v1, 0x3
 
     invoke-virtual {v0, v1}, Lcom/android/camera/data/observeable/d;->updateState(I)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_0
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
-    const v1, 0x7f140105
+    const v1, 0x7f140108
 
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -4081,19 +3999,50 @@
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
     :cond_0
-    invoke-static {}, LV3/v1;->a()LV3/v1;
+    invoke-static {}, LX3/v1;->a()LX3/v1;
 
     move-result-object p0
 
-    invoke-interface {p0}, LV3/v1;->k()V
+    invoke-interface {p0}, LX3/v1;->k()V
 
     return-void
+.end method
+
+.method public final fh()Z
+    .locals 1
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->e()I
+
+    move-result v0
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->j:Ljava/util/ArrayList;
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    move-result p0
+
+    if-ne v0, p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public final g(Landroid/net/Uri;Ljava/lang/String;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/net/Uri;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->c0:Landroid/net/Uri;
 
     iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Z:Z
 
@@ -4111,37 +4060,36 @@
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
 
-    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f0:Z
+    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->e0:Z
 
     if-eqz p1, :cond_0
 
-    invoke-static {}, LV3/p;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/p;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/p;
+    new-instance p1, LC3/e;
 
-    const/16 p2, 0x18
+    const/16 p2, 0x14
 
-    invoke-direct {p1, p2}, LA/p;-><init>(I)V
+    invoke-direct {p1, p2}, LC3/e;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object p1
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/net/Uri;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->c0:Landroid/net/Uri;
 
     const/4 p2, 0x1
 
-    invoke-static {p0, p1, p2}, Ljc/a;->e(Landroid/net/Uri;Landroid/content/Context;Z)V
+    invoke-static {p0, p1, p2}, Llc/a;->e(Landroid/net/Uri;Landroid/content/Context;Z)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -4171,38 +4119,6 @@
     return-object p0
 .end method
 
-.method public final gh()Z
-    .locals 1
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
-
-    invoke-virtual {p0}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
-
-    move-result p0
-
-    const/4 v0, 0x3
-
-    if-eq p0, v0, :cond_1
-
-    const/4 v0, 0x4
-
-    if-ne p0, v0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    const/4 p0, 0x1
-
-    :goto_1
-    return p0
-.end method
-
 .method public final h()V
     .locals 3
 
@@ -4221,31 +4137,31 @@
 
     const/4 v2, 0x0
 
-    invoke-static {v0, v2, v1, v2, v2}, LU1/c;->b(IZZZZ)LU1/c;
+    invoke-static {v0, v2, v1, v2, v2}, LW1/b;->b(IZZZZ)LW1/b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LU1/c;->a()V
+    invoke-virtual {v0}, LW1/b;->a()V
 
     iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/CameraSnapView;->p(LU1/c;)V
+    invoke-virtual {v1, v0}, Lcom/android/camera/ui/CameraSnapView;->p(LW1/b;)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     const/4 v1, 0x4
 
     invoke-virtual {v0, v1}, Lcom/android/camera/data/observeable/d;->updateState(I)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_1
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
-    const v1, 0x7f14010b
+    const v1, 0x7f14010e
 
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -4254,11 +4170,11 @@
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
     :cond_1
-    invoke-static {}, LV3/v1;->a()LV3/v1;
+    invoke-static {}, LX3/v1;->a()LX3/v1;
 
     move-result-object p0
 
-    invoke-interface {p0}, LV3/v1;->q()V
+    invoke-interface {p0}, LX3/v1;->q()V
 
     return-void
 .end method
@@ -4266,13 +4182,13 @@
 .method public final i()Landroid/content/ContentValues;
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->e0:Landroid/content/ContentValues;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/content/ContentValues;
 
     return-object p0
 .end method
 
 .method public final initView(Landroid/view/View;)V
-    .locals 11
+    .locals 10
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -4283,531 +4199,531 @@
         }
     .end annotation
 
-    const/4 v0, 0x6
+    const/4 v0, 0x2
 
-    const/4 v1, 0x2
-
-    const/4 v2, 0x1
+    const/4 v1, 0x1
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
     iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->c:Landroid/view/View;
 
-    const v3, 0x7f0b09ff
+    const v2, 0x7f0b09ff
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/FrameLayout;
+    check-cast v2, Landroid/widget/FrameLayout;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d:Landroid/widget/FrameLayout;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d:Landroid/widget/FrameLayout;
 
-    const v3, 0x7f0b0a1c
+    const v2, 0x7f0b0a1c
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/TextView;
+    check-cast v2, Landroid/widget/TextView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->e:Landroid/widget/TextView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->e:Landroid/widget/TextView;
 
-    const v3, 0x7f0b0a0f
+    const v2, 0x7f0b0a0f
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/FrameLayout;
+    check-cast v2, Landroid/widget/FrameLayout;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h:Landroid/widget/FrameLayout;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h:Landroid/widget/FrameLayout;
 
-    const v3, 0x7f0b0a06
+    const v2, 0x7f0b0a06
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/FrameLayout;
+    check-cast v2, Landroid/widget/FrameLayout;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
 
-    const v3, 0x7f0b0a11
+    const v2, 0x7f0b0a11
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/FrameLayout;
+    check-cast v2, Landroid/widget/FrameLayout;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j:Landroid/widget/FrameLayout;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j:Landroid/widget/FrameLayout;
 
-    const v3, 0x7f0b0a0e
+    const v2, 0x7f0b0a0e
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/ImageView;
+    check-cast v2, Landroid/widget/ImageView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k:Landroid/widget/ImageView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k:Landroid/widget/ImageView;
 
-    const v3, 0x7f0b09dd
+    const v2, 0x7f0b09dd
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/ProgressBar;
+    check-cast v2, Landroid/widget/ProgressBar;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Q:Landroid/widget/ProgressBar;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Q:Landroid/widget/ProgressBar;
 
-    const v3, 0x7f0b0a17
+    const v2, 0x7f0b0a17
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/ProgressBar;
+    check-cast v2, Landroid/widget/ProgressBar;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Y:Landroid/widget/ProgressBar;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Y:Landroid/widget/ProgressBar;
 
-    const v3, 0x7f0b09d4
+    const v2, 0x7f0b09d4
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/RelativeLayout;
+    check-cast v2, Landroid/widget/RelativeLayout;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x:Landroid/widget/RelativeLayout;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x:Landroid/widget/RelativeLayout;
 
-    const v3, 0x7f0b09d1
+    const v2, 0x7f0b09d1
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Lcom/android/camera/ui/EdgeGradientView;
+    check-cast v2, Lcom/android/camera/ui/EdgeGradientView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y:Lcom/android/camera/ui/EdgeGradientView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y:Lcom/android/camera/ui/EdgeGradientView;
 
-    const v3, 0x7f0b09d0
+    const v2, 0x7f0b09d0
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroidx/recyclerview/widget/RecyclerView;
+    check-cast v2, Landroidx/recyclerview/widget/RecyclerView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v3, Lcom/android/camera/fragment/beauty/CenterLayoutManager;
+    new-instance v2, Lcom/android/camera/fragment/beauty/CenterLayoutManager;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-direct {v3, v4}, Lcom/android/camera/fragment/beauty/CenterLayoutManager;-><init>(Landroid/content/Context;)V
+    invoke-direct {v2, v3}, Lcom/android/camera/fragment/beauty/CenterLayoutManager;-><init>(Landroid/content/Context;)V
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A:Lcom/android/camera/fragment/beauty/CenterLayoutManager;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A:Lcom/android/camera/fragment/beauty/CenterLayoutManager;
 
-    iget-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
 
-    const/4 v4, 0x0
+    const/4 v3, 0x0
 
-    invoke-virtual {v3, v4}, Landroid/view/View;->setFocusable(Z)V
+    invoke-virtual {v2, v3}, Landroid/view/View;->setFocusable(Z)V
 
-    iget-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v3, v4}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v2, v3}, Landroid/view/View;->setVisibility(I)V
 
-    new-instance v3, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;
+    new-instance v2, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
+    move-result-object v4
+
+    invoke-direct {v2}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;-><init>()V
+
+    invoke-virtual {v4}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
     move-result-object v5
 
-    invoke-direct {v3}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;-><init>()V
+    const v6, 0x7f07153d
 
-    invoke-virtual {v5}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v5
+
+    invoke-virtual {v4}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
-    const v7, 0x7f07153d
+    const v7, 0x7f071518
 
     invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v6
 
-    invoke-virtual {v5}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    iput v6, v2, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;->d:I
 
-    move-result-object v7
+    sub-int v7, v6, v5
 
-    const v8, 0x7f071518
+    iput v7, v2, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;->b:I
 
-    invoke-virtual {v7, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    iput v7, v2, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;->a:I
 
-    move-result v7
+    mul-int/2addr v5, v0
 
-    iput v7, v3, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;->d:I
+    sub-int/2addr v6, v5
 
-    sub-int v8, v7, v6
+    iput v6, v2, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;->c:I
 
-    iput v8, v3, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;->b:I
+    invoke-static {v4}, Llc/N;->b(Landroid/content/Context;)Z
 
-    iput v8, v3, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;->a:I
+    move-result v4
 
-    mul-int/2addr v6, v1
+    iput-boolean v4, v2, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;->e:Z
 
-    sub-int/2addr v7, v6
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->M:Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;
 
-    iput v7, v3, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;->c:I
+    iget-object v4, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-static {v5}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-virtual {v4, v2}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
 
-    move-result v5
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
 
-    iput-boolean v5, v3, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;->e:Z
+    new-instance v4, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess$b;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->M:Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;
+    invoke-direct {v4, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess$b;-><init>(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;)V
 
-    iget-object v5, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
+    invoke-virtual {v2, v4}, Landroidx/recyclerview/widget/RecyclerView;->addOnScrollListener(Landroidx/recyclerview/widget/RecyclerView$OnScrollListener;)V
 
-    invoke-virtual {v5, v3}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
+    const v2, 0x7f0b09cd
 
-    iget-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    new-instance v5, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess$b;
+    move-result-object v2
 
-    invoke-direct {v5, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess$b;-><init>(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;)V
+    check-cast v2, Landroid/widget/FrameLayout;
 
-    invoke-virtual {v3, v5}, Landroidx/recyclerview/widget/RecyclerView;->addOnScrollListener(Landroidx/recyclerview/widget/RecyclerView$OnScrollListener;)V
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o:Landroid/widget/FrameLayout;
 
-    const v3, 0x7f0b09cd
+    const v2, 0x7f0b09cc
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/FrameLayout;
+    check-cast v2, Landroid/widget/ImageView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o:Landroid/widget/FrameLayout;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p:Landroid/widget/ImageView;
 
-    const v3, 0x7f0b09cc
+    const v2, 0x7f0b09c6
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/ImageView;
+    check-cast v2, Landroid/widget/TextView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p:Landroid/widget/ImageView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n:Landroid/widget/TextView;
 
-    const v3, 0x7f0b09c6
+    const v2, 0x7f0b01e4
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/TextView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A0:Landroid/view/View;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n:Landroid/widget/TextView;
+    const v2, 0x7f0b09bb
 
-    const v3, 0x7f0b01e4
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    move-result-object v2
 
-    move-result-object v3
+    check-cast v2, Landroid/widget/TextView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->B0:Landroid/view/View;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
 
-    const v3, 0x7f0b09bb
+    const v2, 0x7f0b0a0b
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/TextView;
+    check-cast v2, Lcom/android/camera/ui/CameraSnapView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
-    const v3, 0x7f0b0a0b
+    invoke-virtual {v2, p0}, Lcom/android/camera/ui/CameraSnapView;->setSnapListener(Lcom/android/camera/ui/m0;)V
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    const v2, 0x7f0b0a08
 
-    move-result-object v3
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    check-cast v3, Lcom/android/camera/ui/CameraSnapView;
+    move-result-object v2
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
+    check-cast v2, Landroid/widget/ImageView;
 
-    invoke-virtual {v3, p0}, Lcom/android/camera/ui/CameraSnapView;->setSnapListener(Lcom/android/camera/ui/m0;)V
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r:Landroid/widget/ImageView;
 
-    const v3, 0x7f0b0a08
+    const v2, 0x7f0b0a0a
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/ImageView;
+    check-cast v2, Lcom/airbnb/lottie/LottieAnimationView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r:Landroid/widget/ImageView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s:Lcom/airbnb/lottie/LottieAnimationView;
 
-    const v3, 0x7f0b0a0a
+    const v2, 0x7f0b09fb
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Lcom/airbnb/lottie/LottieAnimationView;
+    check-cast v2, Landroid/widget/ImageView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s:Lcom/airbnb/lottie/LottieAnimationView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
 
-    const v3, 0x7f0b09fb
+    const v2, 0x7f0b0a0c
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/ImageView;
+    check-cast v2, Landroid/widget/ImageView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
-
-    const v3, 0x7f0b0a0c
-
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v3
-
-    check-cast v3, Landroid/widget/ImageView;
-
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v5
+    move-result-object v4
 
-    const v6, 0x7f080722
+    const v5, 0x7f080723
 
-    invoke-virtual {v5, v6}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v4, v5}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-virtual {v3, v5}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v2, v4}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    const v3, 0x7f0b0a09
+    const v2, 0x7f0b0a09
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/ImageView;
+    check-cast v2, Landroid/widget/ImageView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v5
+    move-result-object v4
 
-    const v6, 0x7f080706
+    const v5, 0x7f080707
 
-    const v7, 0x7f080707
+    const v6, 0x7f080708
 
-    invoke-static {v6, v5, v7}, Lcom/android/camera/fragment/g;->d(ILandroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v5, v4, v6}, Lcom/android/camera/fragment/g;->d(ILandroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-virtual {v3, v5}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v2, v4}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    const v3, 0x7f0b0a07
+    const v2, 0x7f0b0a07
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/ImageView;
+    check-cast v2, Landroid/widget/ImageView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w:Landroid/widget/ImageView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w:Landroid/widget/ImageView;
 
-    const v3, 0x7f0b09ba
+    const v2, 0x7f0b09ba
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/ImageView;
+    check-cast v2, Landroid/widget/ImageView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:Landroid/widget/ImageView;
 
-    const v3, 0x7f0b09b9
+    const v2, 0x7f0b09b9
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/ImageView;
+    check-cast v2, Landroid/widget/ImageView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i0:Landroid/widget/ImageView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
 
-    const v3, 0x7f0b09d3
+    const v2, 0x7f0b09d3
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/FrameLayout;
+    check-cast v2, Landroid/widget/FrameLayout;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Landroid/widget/FrameLayout;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m0:Landroid/widget/FrameLayout;
 
-    const v3, 0x7f0b09d2
+    const v2, 0x7f0b09d2
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Lcom/airbnb/lottie/LottieAnimationView;
+    check-cast v2, Lcom/airbnb/lottie/LottieAnimationView;
 
-    iput-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iput-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
-    iget-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
 
-    iget-object v5, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
+    iget-object v4, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
 
-    iget-object v6, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
+    iget-object v5, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
+
+    iget-object v6, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:Landroid/widget/ImageView;
 
     iget-object v7, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
 
-    iget-object v8, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i0:Landroid/widget/ImageView;
+    iget-object v8, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w:Landroid/widget/ImageView;
 
-    iget-object v9, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w:Landroid/widget/ImageView;
+    const/4 v9, 0x6
 
-    new-array v10, v0, [Landroid/view/View;
+    new-array v9, v9, [Landroid/view/View;
 
-    aput-object v3, v10, v4
+    aput-object v2, v9, v3
 
-    aput-object v5, v10, v2
+    aput-object v4, v9, v1
 
-    aput-object v6, v10, v1
+    aput-object v5, v9, v0
 
-    const/4 v1, 0x3
+    const/4 v0, 0x3
 
-    aput-object v7, v10, v1
+    aput-object v6, v9, v0
 
-    const/4 v1, 0x4
+    const/4 v0, 0x4
 
-    aput-object v8, v10, v1
+    aput-object v7, v9, v0
 
-    const/4 v1, 0x5
+    const/4 v0, 0x5
 
-    aput-object v9, v10, v1
+    aput-object v8, v9, v0
 
-    const v1, 0x3f7ae148    # 0.98f
+    const v0, 0x3f7ae148    # 0.98f
 
-    invoke-static {v1, v10}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {v0, v9}, LO/h;->j(F[Landroid/view/View;)V
 
-    iget-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s:Lcom/airbnb/lottie/LottieAnimationView;
 
-    new-array v5, v2, [Landroid/view/View;
+    new-array v4, v1, [Landroid/view/View;
 
-    aput-object v3, v5, v4
+    aput-object v2, v4, v3
 
-    invoke-static {v1, v5}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {v0, v4}, LO/h;->j(F[Landroid/view/View;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
 
-    new-array v3, v2, [Landroid/view/View;
+    new-array v2, v1, [Landroid/view/View;
 
-    aput-object v1, v3, v4
+    aput-object v0, v2, v3
 
-    const v1, 0x7f060ae5
+    const v0, 0x7f060ae5
 
-    invoke-static {v1, v3}, LM/i;->g(I[Landroid/view/View;)V
+    invoke-static {v0, v2}, LO/h;->g(I[Landroid/view/View;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p:Landroid/widget/ImageView;
 
-    new-array v3, v2, [Landroid/view/View;
+    new-array v2, v1, [Landroid/view/View;
 
-    aput-object v1, v3, v4
+    aput-object v0, v2, v3
 
-    const v1, 0x7f060ae8
+    const v0, 0x7f060ae8
 
-    invoke-static {v1, v3}, LM/i;->g(I[Landroid/view/View;)V
+    invoke-static {v0, v2}, LO/h;->g(I[Landroid/view/View;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
 
-    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
 
-    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
 
-    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:Landroid/widget/ImageView;
 
-    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w:Landroid/widget/ImageView;
 
-    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p:Landroid/widget/ImageView;
 
-    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
 
-    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h:Landroid/widget/FrameLayout;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h:Landroid/widget/FrameLayout;
 
-    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i0:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
 
-    invoke-virtual {v1, v4}, Landroid/widget/ImageView;->setVisibility(I)V
+    invoke-virtual {v0, v3}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i0:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
 
-    invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    const v1, 0x7f0b09fc
+    const v0, 0x7f0b09fc
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroid/widget/FrameLayout;
+    check-cast v0, Landroid/widget/FrameLayout;
 
-    iput-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f:Landroid/widget/FrameLayout;
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f:Landroid/widget/FrameLayout;
 
-    const v1, 0x7f0b09fd
+    const v0, 0x7f0b09fd
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object p1
 
@@ -4815,27 +4731,27 @@
 
     iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g:Landroid/widget/FrameLayout;
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object p1
 
-    const-class v1, Lcom/android/camera/data/observeable/d;
+    const-class v0, Lcom/android/camera/data/observeable/d;
 
-    invoke-virtual {p1, v1}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {p1, v0}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object p1
 
     check-cast p1, Lcom/android/camera/data/observeable/d;
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     invoke-virtual {p1}, Lcom/android/camera/data/observeable/d;->rollbackData()V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
-    new-instance v1, LB3/e;
+    new-instance v0, LC/v1;
 
-    invoke-direct {v1, p0, v0}, LB3/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/v1;-><init>(Ljava/lang/Object;I)V
 
     iget-object p1, p1, Lcom/android/camera/data/observeable/d;->a:Lcom/android/camera/data/observeable/RxData;
 
@@ -4843,7 +4759,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p1, v1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
+    invoke-virtual {p1, v0}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
     iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -4854,11 +4770,11 @@
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y()V
 
     :cond_0
-    new-instance p1, Lm/j;
+    new-instance p1, Lo/j;
 
-    invoke-direct {p1}, Lm/j;-><init>()V
+    invoke-direct {p1}, Lo/j;-><init>()V
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p0:Lm/j;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lo/j;
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
 
@@ -4870,27 +4786,27 @@
 
     const v0, 0x7f1301ca
 
-    invoke-static {p1, v0}, Lm/e;->d(Landroid/content/Context;I)Lm/q;
+    invoke-static {p1, v0}, Lo/e;->d(Landroid/content/Context;I)Lo/q;
 
     move-result-object p1
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p0:Lm/j;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lo/j;
 
-    iget-object p1, p1, Lm/q;->a:Ljava/lang/Object;
+    iget-object p1, p1, Lo/q;->a:Ljava/lang/Object;
 
-    check-cast p1, Lm/d;
+    check-cast p1, Lo/d;
 
-    invoke-virtual {v0, p1}, Lm/j;->i(Lm/d;)Z
+    invoke-virtual {v0, p1}, Lo/j;->i(Lo/d;)Z
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p0:Lm/j;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lo/j;
 
-    invoke-virtual {p1, v4}, Lm/j;->t(I)V
+    invoke-virtual {p1, v3}, Lo/j;->t(I)V
 
-    new-instance p1, Lm/j;
+    new-instance p1, Lo/j;
 
-    invoke-direct {p1}, Lm/j;-><init>()V
+    invoke-direct {p1}, Lo/j;-><init>()V
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lm/j;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p0:Lo/j;
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
 
@@ -4902,23 +4818,23 @@
 
     const v0, 0x7f1301c9
 
-    invoke-static {p1, v0}, Lm/e;->d(Landroid/content/Context;I)Lm/q;
+    invoke-static {p1, v0}, Lo/e;->d(Landroid/content/Context;I)Lo/q;
 
     move-result-object p1
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lm/j;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p0:Lo/j;
 
-    iget-object p1, p1, Lm/q;->a:Ljava/lang/Object;
+    iget-object p1, p1, Lo/q;->a:Ljava/lang/Object;
 
-    check-cast p1, Lm/d;
+    check-cast p1, Lo/d;
 
-    invoke-virtual {v0, p1}, Lm/j;->i(Lm/d;)Z
+    invoke-virtual {v0, p1}, Lo/j;->i(Lo/d;)Z
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lm/j;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p0:Lo/j;
 
-    invoke-virtual {p1, v4}, Lm/j;->t(I)V
+    invoke-virtual {p1, v3}, Lo/j;->t(I)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     invoke-virtual {p1}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
 
@@ -4926,30 +4842,30 @@
 
     const/4 v0, 0x7
 
-    const/16 v1, 0x8
+    const/16 v2, 0x8
 
     if-ne v0, p1, :cond_1
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p0:Lm/j;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lo/j;
 
     invoke-virtual {p1, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     goto :goto_0
 
     :cond_1
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     invoke-virtual {p1}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
 
     move-result p1
 
-    if-ne v1, p1, :cond_2
+    if-ne v2, p1, :cond_2
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lm/j;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p0:Lo/j;
 
     invoke-virtual {p1, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
@@ -4957,15 +4873,15 @@
     :goto_0
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d:Landroid/widget/FrameLayout;
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p1, v2}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
-    new-array p1, v2, [Landroid/view/View;
+    new-array p1, v1, [Landroid/view/View;
 
-    aput-object p0, p1, v4
+    aput-object p0, p1, v3
 
-    invoke-static {p1}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->m([Landroid/view/View;)V
 
     return-void
 .end method
@@ -4983,32 +4899,59 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/net/Uri;
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->c0:Landroid/net/Uri;
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->e0:Landroid/content/ContentValues;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/content/ContentValues;
 
-    new-instance p1, Lp4/a;
+    new-instance p1, Lr4/a;
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
 
     move-result-object v0
 
-    invoke-direct {p1, v0}, Lp4/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {p1, v0}, Lr4/a;-><init>(Landroid/content/Context;)V
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A0:Lp4/a;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->z0:Lr4/a;
 
-    invoke-virtual {p1}, Lp4/a;->a()V
+    invoke-virtual {p1}, Lr4/a;->a()V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A0:Lp4/a;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->z0:Lr4/a;
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->e0:Landroid/content/ContentValues;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/content/ContentValues;
 
-    iput-object p0, p1, Lp4/a;->d:Landroid/content/ContentValues;
+    iput-object p0, p1, Lr4/a;->d:Landroid/content/ContentValues;
 
     return-void
 .end method
 
-.method public final nh()V
+.method public final notifyAfterFrameAvailable(I)V
+    .locals 0
+
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->notifyAfterFrameAvailable(I)V
+
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Lf()V
+
+    const/4 p1, 0x1
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Je(Z)V
+
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->aj()V
+
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Oi(Lcom/xiaomi/milab/videosdk/XmsTextureView;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final oh()V
     .locals 4
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -5023,37 +4966,37 @@
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->z0:Z
+    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y0:Z
 
-    invoke-static {}, LV3/t1;->a()LV3/t1;
+    invoke-static {}, LX3/t1;->a()LX3/t1;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, LV3/x1;->M0()V
+    invoke-interface {v0}, LX3/x1;->M0()V
 
     :cond_0
-    invoke-static {}, LV3/v1;->a()LV3/v1;
+    invoke-static {}, LX3/v1;->a()LX3/v1;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-interface {v0}, LV3/v1;->t()V
+    invoke-interface {v0}, LX3/v1;->t()V
 
-    invoke-interface {v0}, LV3/v1;->hide()V
+    invoke-interface {v0}, LX3/v1;->hide()V
 
     :cond_1
-    iput-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
+    iput-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Z
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
 
     if-eqz v0, :cond_2
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     const/4 v0, 0x5
 
@@ -5063,62 +5006,10 @@
     return-void
 .end method
 
-.method public final notifyAfterFrameAvailable(I)V
-    .locals 0
-
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->notifyAfterFrameAvailable(I)V
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Kf()V
-
-    const/4 p1, 0x1
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Fe(Z)V
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->aj()V
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_0
-
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Oi(Lcom/xiaomi/milab/videosdk/XmsTextureView;)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final oe()V
-    .locals 1
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lmiuix/appcompat/app/AlertDialog;
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {v0}, Landroid/app/Dialog;->isShowing()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lmiuix/appcompat/app/AlertDialog;
-
-    invoke-virtual {v0}, Lmiuix/appcompat/app/AlertDialog;->dismiss()V
-
-    :cond_0
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lmiuix/appcompat/app/AlertDialog;
-
-    return-void
-.end method
-
 .method public final onBackEvent(I)Z
     .locals 0
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Df()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ef()Z
 
     move-result p0
 
@@ -5134,7 +5025,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_c
+    if-eqz v0, :cond_b
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r:Landroid/widget/ImageView;
 
@@ -5142,7 +5033,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_c
+    if-eqz v0, :cond_b
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Y:Landroid/widget/ProgressBar;
 
@@ -5152,10 +5043,10 @@
 
     if-nez v0, :cond_0
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     :cond_0
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Df()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ef()Z
 
     invoke-virtual {p1}, Landroid/view/View;->getId()I
 
@@ -5188,7 +5079,7 @@
 
     sparse-switch v0, :sswitch_data_0
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     :sswitch_0
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -5197,7 +5088,7 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object p1, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
 
@@ -5205,45 +5096,45 @@
 
     invoke-static {v0, p1, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/net/Uri;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->c0:Landroid/net/Uri;
 
     if-eqz p1, :cond_3
 
-    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f0:Z
+    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->e0:Z
 
     if-eqz p1, :cond_2
 
-    invoke-static {}, LV3/p;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/p;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/p;
+    new-instance p1, LC3/e;
 
-    const/16 v0, 0x18
+    const/16 v0, 0x14
 
-    invoke-direct {p1, v0}, LA/p;-><init>(I)V
+    invoke-direct {p1, v0}, LC3/e;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto/16 :goto_3
+    return-void
 
     :cond_2
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object p1
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/net/Uri;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->c0:Landroid/net/Uri;
 
-    invoke-static {p0, p1, v1}, Ljc/a;->e(Landroid/net/Uri;Landroid/content/Context;Z)V
+    invoke-static {p0, p1, v1}, Llc/a;->e(Landroid/net/Uri;Landroid/content/Context;Z)V
 
-    goto/16 :goto_3
+    return-void
 
     :cond_3
     iput-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Z:Z
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Vi()V
 
-    goto/16 :goto_3
+    return-void
 
     :sswitch_1
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -5252,7 +5143,7 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object p1, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
 
@@ -5260,20 +5151,20 @@
 
     invoke-static {v0, p1, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d0:Landroid/net/Uri;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->c0:Landroid/net/Uri;
 
     if-eqz p1, :cond_4
 
     invoke-virtual {p0, v1, v4}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Pi(ZZ)V
 
-    goto/16 :goto_3
+    return-void
 
     :cond_4
     iput-boolean v4, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Z:Z
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Vi()V
 
-    goto/16 :goto_3
+    return-void
 
     :sswitch_2
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -5282,7 +5173,7 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object p1, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
 
@@ -5298,16 +5189,16 @@
 
     invoke-static {p1, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
 
     move-result p1
 
     if-nez p1, :cond_5
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     :cond_5
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     invoke-virtual {p1}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
 
@@ -5319,22 +5210,22 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Nf()V
 
-    goto/16 :goto_3
+    return-void
 
     :cond_6
-    invoke-static {}, LV3/t1;->a()LV3/t1;
+    invoke-static {}, LX3/t1;->a()LX3/t1;
 
     move-result-object p1
 
-    if-eqz p1, :cond_c
+    if-eqz p1, :cond_b
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     invoke-virtual {p0, v2}, Lcom/android/camera/data/observeable/d;->updateState(I)V
 
-    invoke-interface {p1}, LV3/u1;->q()V
+    invoke-interface {p1}, LX3/u1;->q()V
 
-    goto/16 :goto_3
+    return-void
 
     :sswitch_3
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -5343,25 +5234,25 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/t1;->a()LV3/t1;
+    invoke-static {}, LX3/t1;->a()LX3/t1;
 
     move-result-object p1
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
 
     move-result v0
 
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_b
 
     if-eqz p1, :cond_7
 
-    invoke-interface {p1}, LV3/u1;->W()Z
+    invoke-interface {p1}, LX3/u1;->S()Z
 
     move-result p1
 
     if-nez p1, :cond_7
 
-    goto :goto_0
+    goto/16 :goto_2
 
     :cond_7
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
@@ -5370,17 +5261,17 @@
 
     check-cast p1, Lcom/android/camera/ActivityBase;
 
-    invoke-virtual {p1}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {p1}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object p1
 
-    iget-object p1, p1, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object p1, p1, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
     check-cast p1, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;
 
     invoke-virtual {p1}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->showPreview()V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object p1, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
 
@@ -5388,16 +5279,12 @@
 
     invoke-static {v0, p1, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    iput-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
+    iput-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
 
-    iput-boolean v4, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->E0:Z
+    iput-boolean v4, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->D0:Z
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Nf()V
 
-    goto/16 :goto_3
-
-    :cond_8
-    :goto_0
     return-void
 
     :sswitch_4
@@ -5409,7 +5296,7 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p()V
 
-    goto/16 :goto_3
+    return-void
 
     :sswitch_5
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -5418,7 +5305,7 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object p1, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
 
@@ -5426,26 +5313,26 @@
 
     invoke-static {v0, p1, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     invoke-virtual {p1}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
 
     move-result p1
 
-    if-ne p1, v2, :cond_9
+    if-ne p1, v2, :cond_8
 
     invoke-virtual {p0, v4}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ni(Z)V
 
-    goto/16 :goto_3
+    return-void
 
-    :cond_9
+    :cond_8
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->H:Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;
 
-    if-eqz p1, :cond_c
+    if-eqz p1, :cond_b
 
-    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y0:Z
+    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x0:Z
 
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_9
 
     invoke-virtual {p1, v4}, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;->e(I)V
 
@@ -5453,27 +5340,27 @@
 
     invoke-virtual {p0, v4, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ri(ILcom/android/camera/fragment/beauty/CenterLayoutManager;)V
 
-    goto :goto_1
+    goto :goto_0
 
-    :cond_a
-    iget v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:I
+    :cond_9
+    iget v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f0:I
 
     invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(I)V
 
-    :goto_1
-    invoke-static {}, Loc/c;->h()Loc/c;
+    :goto_0
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Loc/c;->q()V
+    invoke-virtual {p1}, Lqc/c;->o()V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     iget p1, p1, Lcom/xiaomi/microfilm/vlogpro/vp/a;->f:I
 
     invoke-virtual {p0, p1, v1, v4}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ui(IZZ)V
 
-    goto/16 :goto_3
+    return-void
 
     :sswitch_6
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -5484,7 +5371,7 @@
 
     invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:I
+    iget v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f0:I
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -5494,9 +5381,9 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:I
+    iget p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f0:I
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
 
     move-result v0
 
@@ -5524,49 +5411,49 @@
 
     invoke-virtual {p0, v4}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ni(Z)V
 
-    iput-boolean v4, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->z0:Z
+    iput-boolean v4, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y0:Z
 
-    if-eqz v0, :cond_b
+    if-eqz v0, :cond_a
 
-    iput-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
+    iput-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Z
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->D0:Landroid/os/Handler;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C0:Landroid/os/Handler;
 
-    new-instance v1, LA/K1;
+    new-instance v1, LC/e0;
 
-    const/16 v2, 0xd
+    const/16 v2, 0x11
 
-    invoke-direct {v1, p0, v2}, LA/K1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/e0;-><init>(Ljava/lang/Object;I)V
 
     const-wide/16 v4, 0x190
 
     invoke-virtual {v0, v1, v4, v5}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/v1;
+    const-class v1, LX3/v1;
 
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LW5/e;
+    new-instance v1, LA2/s;
 
-    const/4 v2, 0x4
+    const/16 v2, 0x14
 
-    invoke-direct {v1, v2}, LW5/e;-><init>(I)V
+    invoke-direct {v1, v2}, LA2/s;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Qi(I)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     const/4 v1, 0x2
 
     invoke-virtual {v0, v1}, Lcom/android/camera/data/observeable/d;->updateState(I)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object v0, v0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
 
@@ -5574,16 +5461,16 @@
 
     invoke-static {v1, v0, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_2
+    goto :goto_1
 
-    :cond_b
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    :cond_a
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     invoke-virtual {v0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->b(I)V
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->H:Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;
 
-    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     iput-object v2, v0, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;->f:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
@@ -5595,7 +5482,7 @@
 
     invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(I)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object v0, v0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
 
@@ -5609,18 +5496,18 @@
 
     invoke-static {v2, v0, v1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_2
-    invoke-static {}, LV3/v1;->a()LV3/v1;
+    :goto_1
+    invoke-static {}, LX3/v1;->a()LX3/v1;
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
-    invoke-interface {v0, v1, p1}, LV3/v1;->t3(Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;I)V
+    invoke-interface {v0, v1, p1}, LX3/v1;->u3(Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;I)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Df()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ef()Z
 
-    goto :goto_3
+    return-void
 
     :sswitch_7
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -5629,7 +5516,7 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object p1, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
 
@@ -5637,9 +5524,9 @@
 
     invoke-static {v0, p1, v3}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->nh()V
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->oh()V
 
-    goto :goto_3
+    return-void
 
     :sswitch_8
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -5648,19 +5535,19 @@
 
     invoke-static {p0, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/p;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/p;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/R1;
+    new-instance v0, Lcd/i;
 
-    const/16 v1, 0x9
+    const/4 v1, 0x0
 
-    invoke-direct {v0, p1, v1}, LA/R1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, Lcd/i;-><init>(Landroid/view/View;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_3
+    return-void
 
     :sswitch_9
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -5671,9 +5558,11 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Si()V
 
-    :cond_c
-    :goto_3
+    :cond_b
+    :goto_2
     return-void
+
+    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -5737,17 +5626,17 @@
     :cond_1
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q:Landroid/widget/TextView;
 
-    invoke-static {v0}, LM/i;->d(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->d(Landroid/view/View;)V
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->p:Landroid/widget/ImageView;
 
-    invoke-static {v0}, LM/i;->d(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->d(Landroid/view/View;)V
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r:Landroid/widget/ImageView;
 
     invoke-virtual {v0}, Landroid/view/View;->clearAnimation()V
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->oe()V
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->se()V
 
     return-void
 .end method
@@ -5757,7 +5646,7 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->onDetach()V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->F0:Landroid/animation/ObjectAnimator;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->E0:Landroid/animation/ObjectAnimator;
 
     if-eqz v0, :cond_0
 
@@ -5767,13 +5656,13 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->F0:Landroid/animation/ObjectAnimator;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->E0:Landroid/animation/ObjectAnimator;
 
     invoke-virtual {v0}, Landroid/animation/ObjectAnimator;->cancel()V
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->F0:Landroid/animation/ObjectAnimator;
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->E0:Landroid/animation/ObjectAnimator;
 
     :cond_0
     return-void
@@ -5796,20 +5685,19 @@
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f0:Z
+    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->e0:Z
 
-    iget-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
+    iget-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Z
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->nh()V
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->oh()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ni(Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -5833,9 +5721,9 @@
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y0:Z
+    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x0:Z
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     const/16 v0, 0x9
 
@@ -5852,14 +5740,14 @@
         }
     .end annotation
 
-    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m0:Z
+    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l0:Z
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
     iget-object v0, v0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->k:Ljava/util/ArrayList;
 
@@ -5940,11 +5828,11 @@
 
     invoke-static {v0, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     iget p1, p1, Lcom/xiaomi/microfilm/vlogpro/vp/a;->f:I
 
-    iget-object p2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object p2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     invoke-virtual {p2}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
 
@@ -5967,6 +5855,7 @@
     invoke-virtual {p0, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ri(ILcom/android/camera/fragment/beauty/CenterLayoutManager;)V
 
     :cond_4
+    :goto_2
     return-void
 .end method
 
@@ -5985,29 +5874,29 @@
 
     invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f0:Z
+    iput-boolean v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->e0:Z
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->e()I
 
     move-result v0
 
-    iget v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C0:I
+    iget v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->B0:I
 
     if-ne v0, v2, :cond_0
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->d()Ljava/util/TreeMap;
 
@@ -6026,20 +5915,20 @@
     if-eqz v0, :cond_1
 
     :cond_0
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->e()I
 
     move-result v0
 
-    iput v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C0:I
+    iput v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->B0:I
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
-    invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->H9(Lcom/xiaomi/microfilm/vlogpro/vp/a;)V
+    invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->E9(Lcom/xiaomi/microfilm/vlogpro/vp/a;)V
 
     :cond_1
-    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->E0:Z
+    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->D0:Z
 
     if-eqz v0, :cond_2
 
@@ -6132,35 +6021,35 @@
     goto :goto_0
 
     :cond_3
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
     if-eqz v0, :cond_4
 
-    invoke-interface {v0}, Lcom/android/camera/module/M;->getUserEventMgr()Ls3/i;
+    invoke-interface {v0}, Lcom/android/camera/module/H;->getUserEventMgr()Lu3/j;
 
     move-result-object v1
 
-    invoke-interface {v1}, Ls3/i;->isIgnoreTouchEvent()Z
+    invoke-interface {v1}, Lu3/j;->isIgnoreTouchEvent()Z
 
     move-result v1
 
     if-eqz v1, :cond_4
 
-    invoke-interface {v0}, Lcom/android/camera/module/M;->getCameraManager()Ls3/j;
+    invoke-interface {v0}, Lcom/android/camera/module/H;->getCameraManager()Lu3/k;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/j;->K()Z
+    invoke-interface {v0}, Lu3/k;->K()Z
 
     move-result v0
 
     if-nez v0, :cond_4
 
-    return-void
+    goto :goto_0
 
     :cond_4
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -6169,15 +6058,15 @@
 
     if-ne p0, v0, :cond_5
 
-    invoke-static {}, LV3/p;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/p;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lad/e;
+    new-instance v0, LA2/n;
 
-    const/4 v1, 0x0
+    const/16 v1, 0x1c
 
-    invoke-direct {v0, v1}, Lad/e;-><init>(I)V
+    invoke-direct {v0, v1}, LA2/n;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -6235,7 +6124,7 @@
 
     invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x0:Z
+    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -6249,13 +6138,13 @@
 
     invoke-static {p1, p2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x0:Z
+    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
 
     if-eqz p1, :cond_0
 
-    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x0:Z
+    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->w0:Z
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/xiaomi/milab/videosdk/XmsTextureView;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
@@ -6296,7 +6185,7 @@
 
     const-string v0, "onTimelineStateChanged state: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -6318,7 +6207,7 @@
 
     const-string v0, "onTimelineSurfaceChange i"
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -6348,7 +6237,7 @@
 .end method
 
 .method public final p()V
-    .locals 10
+    .locals 9
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
 
@@ -6369,7 +6258,7 @@
     return-void
 
     :cond_0
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
     invoke-virtual {v0}, Lcom/android/camera/data/observeable/d;->getCurrentState()I
 
@@ -6379,10 +6268,10 @@
 
     if-ne v0, v2, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lmiuix/appcompat/app/AlertDialog;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lmiuix/appcompat/app/AlertDialog;
 
     if-eqz v0, :cond_2
 
@@ -6392,6 +6281,7 @@
 
     if-eqz v0, :cond_2
 
+    :goto_0
     return-void
 
     :cond_2
@@ -6407,20 +6297,20 @@
 
     move v0, v2
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_3
     move v0, v1
 
-    :goto_0
-    iget-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+    :goto_1
+    iget-object v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
     if-nez v3, :cond_5
 
     :cond_4
     move v3, v1
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_5
     iget-object v3, v3, Lcom/xiaomi/microfilm/vlogpro/vp/a;->g:Ljava/util/TreeMap;
@@ -6433,7 +6323,7 @@
 
     move v3, v2
 
-    :goto_1
+    :goto_2
     new-instance v4, Lmiuix/appcompat/app/AlertDialog$a;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
@@ -6483,15 +6373,13 @@
 
     check-cast v3, Landroid/widget/TextView;
 
-    const v8, 0x7f1407b2
+    const v8, 0x7f14087c
 
     invoke-virtual {v3, v8}, Landroid/widget/TextView;->setText(I)V
 
-    new-instance v8, LQ2/c;
+    new-instance v8, Lcd/g;
 
-    const/4 v9, 0x1
-
-    invoke-direct {v8, v6, v9}, LQ2/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v8, v6}, Lcd/g;-><init>(Landroid/widget/CheckBox;)V
 
     invoke-virtual {v3, v8}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -6504,25 +6392,25 @@
 
     invoke-static {v2, v7, v7}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    const v2, 0x7f1407b1
+    const v2, 0x7f14087b
 
     invoke-virtual {v4, v2}, Lmiuix/appcompat/app/AlertDialog$a;->J(I)V
 
-    new-instance v2, Lad/f;
+    new-instance v2, Lcd/h;
 
-    invoke-direct {v2, p0, v6, v0, v1}, Lad/f;-><init>(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;Landroid/widget/CheckBox;ZZ)V
+    invoke-direct {v2, p0, v6, v0, v1}, Lcd/h;-><init>(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;Landroid/widget/CheckBox;ZZ)V
 
-    const v0, 0x7f1407b0
+    const v0, 0x7f14087a
 
     invoke-virtual {v4, v0, v2}, Lmiuix/appcompat/app/AlertDialog$a;->D(ILandroid/content/DialogInterface$OnClickListener;)V
 
-    new-instance v0, LX1/f;
+    new-instance v0, LZ1/g;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, p0, v1}, LX1/f;-><init>(Landroidx/fragment/app/Fragment;I)V
+    invoke-direct {v0, p0, v1}, LZ1/g;-><init>(Landroidx/fragment/app/Fragment;I)V
 
-    const v1, 0x7f140fe2
+    const v1, 0x7f141169
 
     invoke-virtual {v4, v1, v0}, Lmiuix/appcompat/app/AlertDialog$a;->u(ILandroid/content/DialogInterface$OnClickListener;)V
 
@@ -6530,7 +6418,7 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lmiuix/appcompat/app/AlertDialog;
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lmiuix/appcompat/app/AlertDialog;
 
     return-void
 .end method
@@ -6548,13 +6436,13 @@
 
     invoke-super {p0, p1, p2, p3}, Lcom/android/camera/fragment/BaseFragment;->provideAnimateElement(ILjava/util/List;I)V
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object p1
 
     const-class p2, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
-    invoke-virtual {p1, p2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -6562,14 +6450,14 @@
 
     if-nez p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Kf()V
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Lf()V
 
     return-void
 
     :cond_0
-    iget-object p2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
+    iget-object p2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->q0:Lcom/android/camera/data/observeable/d;
 
-    sget-object p3, LX/g;->d:Ljava/lang/String;
+    sget-object p3, LZ/g;->d:Ljava/lang/String;
 
     iget-object v0, p1, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
 
@@ -6579,9 +6467,9 @@
 
     iget-object p1, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->j:Ljava/util/ArrayList;
 
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_2
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_2
 
     invoke-virtual {p2}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->e()I
 
@@ -6591,12 +6479,17 @@
 
     move-result p1
 
-    if-eq p2, p1, :cond_2
+    if-eq p2, p1, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Kf()V
+    return-void
 
     :cond_2
+    :goto_0
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Lf()V
+
     return-void
 .end method
 
@@ -6617,11 +6510,11 @@
 
     invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:Landroid/widget/ImageView;
 
     invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i0:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
 
     invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -6629,7 +6522,7 @@
 
     invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
     invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -6762,23 +6655,178 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/w1;
+    const-class v0, LX3/w1;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
     return-void
 .end method
 
-.method public final sf(Z)V
+.method public final se()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lmiuix/appcompat/app/AlertDialog;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Landroid/app/Dialog;->isShowing()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lmiuix/appcompat/app/AlertDialog;
+
+    invoke-virtual {v0}, Lmiuix/appcompat/app/AlertDialog;->dismiss()V
+
+    :cond_0
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lmiuix/appcompat/app/AlertDialog;
+
+    return-void
+.end method
+
+.method public final th(Z)V
+    .locals 4
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v1, "combineFinished "
+
+    invoke-static {v1, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    new-array v3, v2, [Ljava/lang/Object;
+
+    invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d:Landroid/widget/FrameLayout;
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d:Landroid/widget/FrameLayout;
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->b:Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess$a;
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->D0:Z
+
+    if-eqz p1, :cond_2
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/android/camera/ActivityBase;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+
+    move-result-object v1
+
+    iget-object v1, v1, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+
+    move-result-object v1
+
+    iget-object v1, v1, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
+
+    invoke-interface {v1}, Lcom/android/camera/module/H;->getModuleIndex()I
+
+    move-result v1
+
+    const/16 v3, 0xdb
+
+    if-eq v1, v3, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
+
+    check-cast v0, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;
+
+    invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->startSaveToLocal()V
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    new-array v1, v2, [Ljava/lang/Object;
+
+    const-string v3, "combineSuccess and share is not allowed!!!"
+
+    invoke-static {v0, v3, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_2
+    :goto_1
+    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Z:Z
+
+    if-eqz v0, :cond_3
+
+    if-eqz p1, :cond_3
+
+    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string p1, "combineFinished and share"
+
+    new-array v0, v2, [Ljava/lang/Object;
+
+    invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_3
+    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v0, "combineFinished and finish"
+
+    new-array v1, v2, [Ljava/lang/Object;
+
+    invoke-static {p1, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    sget-object p1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
+
+    new-instance v0, LC/s1;
+
+    const/16 v1, 0x9
+
+    invoke-direct {v0, p0, v1}, LC/s1;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {p1, v0}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+
+    return-void
+.end method
+
+.method public final uf(Z)V
     .locals 9
 
     const/4 v0, 0x1
@@ -6841,7 +6889,7 @@
 
     move-result-object v2
 
-    invoke-static {v2}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v2}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v2
 
@@ -6857,7 +6905,7 @@
     sub-int v2, v8, p1
 
     :goto_0
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
@@ -6901,17 +6949,15 @@
     move-result-object p1
 
     :goto_1
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->F0:Landroid/animation/ObjectAnimator;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->E0:Landroid/animation/ObjectAnimator;
 
-    new-instance v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess$c;
-
-    move-object v3, v0
+    new-instance v3, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess$c;
 
     move-object v4, p0
 
     invoke-direct/range {v3 .. v8}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess$c;-><init>(Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentItemPadding;ILandroid/view/ViewGroup$MarginLayoutParams;I)V
 
-    invoke-virtual {p1, v0}, Landroid/animation/ObjectAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {p1, v3}, Landroid/animation/ObjectAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
     const-wide/16 v0, 0x12c
 
@@ -6919,31 +6965,33 @@
 
     invoke-virtual {p1}, Landroid/animation/ObjectAnimator;->start()V
 
-    goto :goto_3
+    return-void
 
     :cond_2
-    const/4 p1, -0x1
+    move-object v4, p0
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Landroid/widget/FrameLayout;
+    const/4 p0, -0x1
 
-    invoke-static {p1, v3, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    iget-object p1, v4, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->m0:Landroid/widget/FrameLayout;
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y:Lcom/android/camera/ui/EdgeGradientView;
+    invoke-static {p0, v3, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->setVisibility(I)V
+    iget-object p0, v4, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y:Lcom/android/camera/ui/EdgeGradientView;
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-virtual {p0, v3}, Landroid/view/View;->setVisibility(I)V
 
-    move-result p1
+    invoke-static {}, Lu0/b;->U()Z
 
-    if-eqz p1, :cond_3
+    move-result p0
+
+    if-eqz p0, :cond_3
 
     iput v3, v7, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
     goto :goto_2
 
     :cond_3
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y:Lcom/android/camera/ui/EdgeGradientView;
+    iget-object p0, v4, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y:Lcom/android/camera/ui/EdgeGradientView;
 
     invoke-virtual {p0, v3}, Lcom/android/camera/ui/EdgeGradientView;->setEdgeFlags(I)V
 
@@ -6952,237 +7000,21 @@
 
     iput v3, v7, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    :goto_3
     return-void
 .end method
 
-.method public final sh(Z)V
-    .locals 4
-
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v1, "combineFinished "
-
-    invoke-static {v1, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
-
-    move-result-object v1
-
-    const/4 v2, 0x0
-
-    new-array v3, v2, [Ljava/lang/Object;
-
-    invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d:Landroid/widget/FrameLayout;
-
-    const/16 v1, 0x8
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->d:Landroid/widget/FrameLayout;
-
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->b:Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess$a;
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->E0:Z
-
-    if-eqz p1, :cond_2
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/android/camera/ActivityBase;
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
-
-    move-result-object v1
-
-    iget-object v1, v1, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
-
-    if-eqz v1, :cond_1
-
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
-
-    move-result-object v1
-
-    iget-object v1, v1, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
-
-    invoke-interface {v1}, Lcom/android/camera/module/M;->getModuleIndex()I
-
-    move-result v1
-
-    const/16 v3, 0xdb
-
-    if-eq v1, v3, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
-
-    move-result-object v0
-
-    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
-
-    check-cast v0, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;
-
-    invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->startSaveToLocal()V
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    new-array v1, v2, [Ljava/lang/Object;
-
-    const-string v3, "combineSuccess and share is not allowed!!!"
-
-    invoke-static {v0, v3, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_2
-    :goto_1
-    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Z:Z
-
-    if-eqz v0, :cond_3
-
-    if-eqz p1, :cond_3
-
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string p1, "combineFinished and share"
-
-    new-array v0, v2, [Ljava/lang/Object;
-
-    invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    goto :goto_2
-
-    :cond_3
-    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v0, "combineFinished and finish"
-
-    new-array v1, v2, [Ljava/lang/Object;
-
-    invoke-static {p1, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    sget-object p1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
-
-    new-instance v0, LA3/P;
-
-    const/16 v1, 0xa
-
-    invoke-direct {v0, p0, v1}, LA3/P;-><init>(Ljava/lang/Object;I)V
-
-    invoke-static {p1, v0}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
-
-    :goto_2
-    return-void
-.end method
-
-.method public final ui()V
-    .locals 5
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
-
-    move-result v0
-
-    invoke-static {}, LV3/v1;->a()LV3/v1;
-
-    move-result-object v1
-
-    iget-object v2, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v3, "onSegmentsChanged isRecordFinish: "
-
-    invoke-static {v3, v0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
-
-    move-result-object v0
-
-    const/4 v3, 0x0
-
-    new-array v4, v3, [Ljava/lang/Object;
-
-    invoke-static {v2, v0, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ug()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->z0:Z
-
-    iget-boolean v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
-
-    if-eqz v2, :cond_0
-
-    iput-boolean v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->v0:Z
-
-    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->x0:Z
-
-    invoke-static {}, LV3/t1;->a()LV3/t1;
-
-    move-result-object v0
-
-    invoke-interface {v0}, LV3/u1;->Q()V
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ff()V
-
-    :goto_0
-    if-eqz v1, :cond_1
-
-    invoke-interface {v1}, LV3/v1;->hide()V
-
-    :cond_1
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
-
-    const/4 v0, 0x5
-
-    invoke-virtual {p0, v0}, Lcom/android/camera/data/observeable/d;->updateState(I)V
-
-    goto :goto_1
-
-    :cond_2
-    if-eqz v1, :cond_3
-
-    invoke-interface {v1}, LV3/v1;->show()V
-
-    :cond_3
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->r0:Lcom/android/camera/data/observeable/d;
-
-    const/4 v0, 0x2
-
-    invoke-virtual {p0, v0}, Lcom/android/camera/data/observeable/d;->updateState(I)V
-
-    :goto_1
-    return-void
-.end method
-
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/w1;
+    const-class v0, LX3/w1;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
     return-void
 .end method
@@ -7211,6 +7043,8 @@
 
     move-object/from16 v0, p0
 
+    const/4 v1, 0x4
+
     const/4 v2, 0x3
 
     const/4 v3, 0x2
@@ -7221,7 +7055,7 @@
 
     iget-object v6, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A:Lcom/android/camera/fragment/beauty/CenterLayoutManager;
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v7
 
@@ -7231,7 +7065,7 @@
 
     iput-boolean v5, v6, Lcom/android/camera/fragment/beauty/CenterLayoutManager;->a:Z
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+    invoke-virtual {v0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
     move-result v6
 
@@ -7269,7 +7103,7 @@
 
     check-cast v9, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    iget-object v10, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->B0:Landroid/view/View;
+    iget-object v10, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A0:Landroid/view/View;
 
     invoke-virtual {v10}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
@@ -7277,7 +7111,7 @@
 
     check-cast v10, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->H()I
+    invoke-static {}, Lu0/b;->H()I
 
     move-result v11
 
@@ -7287,7 +7121,7 @@
 
     invoke-virtual {v11, v9}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v11
 
@@ -7297,7 +7131,7 @@
 
     iget-object v11, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y:Lcom/android/camera/ui/EdgeGradientView;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v13
 
@@ -7325,11 +7159,11 @@
 
     invoke-virtual {v11, v13}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
-    iget v11, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C0:I
+    iget v11, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->B0:I
 
     invoke-virtual {v0, v11}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->cj(I)V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v11
 
@@ -7350,25 +7184,25 @@
 
     move-result-object v11
 
-    check-cast v11, Lc1/n;
+    check-cast v11, Le1/l;
 
-    invoke-interface {v11}, Lc1/n;->i()LV1/f;
+    invoke-interface {v11}, Le1/l;->i()LX1/g;
 
     move-result-object v11
 
     if-eqz v11, :cond_1
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v13
 
-    invoke-virtual {v11}, LV1/f;->a()I
+    invoke-virtual {v11}, LX1/g;->a()I
 
     move-result v11
 
-    sget-boolean v14, Ls0/e;->n:Z
+    sget-boolean v14, Lu0/d;->n:Z
 
-    invoke-static {v13, v11, v14}, LV1/g;->a(Landroid/content/Context;IZ)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v13, v11, v14}, LX1/h;->a(Landroid/content/Context;IZ)Landroid/widget/FrameLayout$LayoutParams;
 
     move-result-object v11
 
@@ -7393,19 +7227,19 @@
 
     iput v11, v6, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    invoke-static {}, Ls0/b;->C()I
+    invoke-static {}, Lu0/b;->C()I
 
     move-result v11
 
     iput v11, v6, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    invoke-static {}, Ls0/b;->B()I
+    invoke-static {}, Lu0/b;->B()I
 
     move-result v11
 
     iput v11, v6, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    sget v11, Ls0/e;->h:I
+    sget v11, Lu0/d;->h:I
 
     iget v13, v6, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
@@ -7413,13 +7247,13 @@
 
     iput v11, v6, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/fragment/BaseFragment;->getFatAlignHorizontal()I
+    invoke-virtual {v0}, Lcom/android/camera/fragment/BaseFragment;->getFatAlignHorizontal()I
 
     move-result v11
 
     iget-object v13, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
 
-    iget-object v14, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i0:Landroid/widget/ImageView;
+    iget-object v14, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
 
     new-array v15, v3, [Landroid/view/View;
 
@@ -7429,129 +7263,129 @@
 
     invoke-virtual {v0, v11, v15}, Lcom/android/camera/fragment/BaseFragment;->alignSnapBottom(I[Landroid/view/View;)V
 
-    iget-object v13, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
+    iget-object v13, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:Landroid/widget/ImageView;
 
     iget-object v14, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
 
     iget-object v15, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Y:Landroid/widget/ProgressBar;
 
-    new-array v1, v2, [Landroid/view/View;
+    move/from16 p1, v3
 
-    aput-object v13, v1, v4
+    new-array v3, v2, [Landroid/view/View;
 
-    aput-object v14, v1, v5
+    aput-object v13, v3, v4
 
-    aput-object v15, v1, v3
+    aput-object v14, v3, v5
 
-    invoke-virtual {v0, v11, v1}, Lcom/android/camera/fragment/BaseFragment;->alignSnapTop(I[Landroid/view/View;)V
+    aput-object v15, v3, p1
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0, v11, v3}, Lcom/android/camera/fragment/BaseFragment;->alignSnapTop(I[Landroid/view/View;)V
 
-    move-result-object v1
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v3
 
     const v11, 0x7f07152b
 
-    invoke-virtual {v1, v11}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    invoke-virtual {v3, v11}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
-    move-result v1
+    move-result v3
 
-    iput v1, v8, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+    iput v3, v8, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v1
+    move-result-object v3
 
     const v11, 0x7f07152c
 
-    invoke-virtual {v1, v11}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    invoke-virtual {v3, v11}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
-    move-result v1
+    move-result v3
 
-    iput v1, v8, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+    iput v3, v8, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    sget-boolean v1, Ls0/e;->n:Z
+    sget-boolean v3, Lu0/d;->n:Z
 
-    if-nez v1, :cond_2
+    if-nez v3, :cond_2
 
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v11
 
-    const v13, 0x7f080ce6
+    const v13, 0x7f080cea
 
     invoke-static {v11, v13, v12}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
 
     move-result-object v11
 
-    invoke-virtual {v1, v11}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v3, v11}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
     goto :goto_0
 
     :cond_2
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->o0:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->n0:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v11
 
-    const v13, 0x7f080ce5
+    const v13, 0x7f080ce9
 
     invoke-static {v11, v13, v12}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
 
     move-result-object v11
 
-    invoke-virtual {v1, v11}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v3, v11}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
     :goto_0
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
-    if-eqz v1, :cond_4
+    if-eqz v3, :cond_5
 
-    invoke-static {v5}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Cf(I)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v5}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Df(I)Landroid/widget/FrameLayout$LayoutParams;
 
-    move-result-object v1
-
-    iget-object v11, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
-
-    invoke-virtual {v11, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    move-result-object v3
 
     iget-object v11, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
 
-    invoke-virtual {v11, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {v11, v3}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
+    iget-object v11, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
 
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->removeAllViews()V
+    invoke-virtual {v11, v3}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
 
-    iget-object v11, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    invoke-virtual {v3}, Landroid/view/ViewGroup;->removeAllViews()V
 
-    invoke-virtual {v1, v11}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i:Landroid/widget/FrameLayout;
 
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v11, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
-    invoke-virtual {v1, v5}, Lcom/android/camera/ui/TextureVideoView;->setLoop(Z)V
+    invoke-virtual {v3, v11}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
-    invoke-virtual {v1, v4}, Lcom/android/camera/ui/TextureVideoView;->setClearSurface(Z)V
+    invoke-virtual {v3, v5}, Lcom/android/camera/ui/TextureVideoView;->setLoop(Z)V
 
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
-    invoke-virtual {v1, v4}, Lcom/android/camera/ui/TextureVideoView;->setRotateDegrees(I)V
+    invoke-virtual {v3, v4}, Lcom/android/camera/ui/TextureVideoView;->setClearSurface(Z)V
 
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
-    const/4 v11, 0x4
+    invoke-virtual {v3, v4}, Lcom/android/camera/ui/TextureVideoView;->setRotateDegrees(I)V
 
-    invoke-virtual {v1, v11}, Landroid/view/View;->setVisibility(I)V
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
 
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->k0:Lcom/android/camera/ui/TextureVideoView;
+    invoke-virtual {v3, v1}, Landroid/view/View;->setVisibility(I)V
 
-    sget-boolean v11, Ls0/e;->n:Z
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->j0:Lcom/android/camera/ui/TextureVideoView;
+
+    sget-boolean v11, Lu0/d;->n:Z
 
     if-eqz v11, :cond_3
 
@@ -7563,89 +7397,95 @@
     const/4 v11, 0x6
 
     :goto_1
-    invoke-virtual {v1, v11}, Lcom/android/camera/ui/TextureVideoView;->setScaleType(I)V
+    invoke-virtual {v3, v11}, Lcom/android/camera/ui/TextureVideoView;->setScaleType(I)V
+
+    goto :goto_2
 
     :cond_4
-    invoke-static {}, Ls0/b;->S()Z
-
-    move-result v1
-
-    if-nez v1, :cond_5
-
-    invoke-static {}, Ls0/b;->L()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_7
+    move/from16 p1, v3
 
     :cond_5
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y:Lcom/android/camera/ui/EdgeGradientView;
+    :goto_2
+    invoke-static {}, Lu0/b;->S()Z
 
-    invoke-virtual {v1, v4}, Lcom/android/camera/ui/EdgeGradientView;->setEdgeFlags(I)V
+    move-result v3
 
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A:Lcom/android/camera/fragment/beauty/CenterLayoutManager;
+    if-nez v3, :cond_6
 
-    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->setReverseLayout(Z)V
+    invoke-static {}, Lu0/b;->L()Z
 
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
+    move-result v3
+
+    if-eqz v3, :cond_8
+
+    :cond_6
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y:Lcom/android/camera/ui/EdgeGradientView;
+
+    invoke-virtual {v3, v4}, Lcom/android/camera/ui/EdgeGradientView;->setEdgeFlags(I)V
+
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A:Lcom/android/camera/fragment/beauty/CenterLayoutManager;
+
+    invoke-virtual {v3, v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->setReverseLayout(Z)V
+
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->C:Landroidx/recyclerview/widget/RecyclerView;
 
     iget-object v11, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A:Lcom/android/camera/fragment/beauty/CenterLayoutManager;
 
-    invoke-virtual {v1, v11}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+    invoke-virtual {v3, v11}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
-    const/16 v1, 0x50
+    const/16 v3, 0x50
 
-    iput v1, v6, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+    iput v3, v6, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
-    move-result v1
+    move-result v3
 
-    iput v1, v6, Landroid/widget/FrameLayout$LayoutParams;->height:I
+    iput v3, v6, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->h()I
+    invoke-static {}, Lu0/b;->h()I
 
-    move-result v1
+    move-result v3
 
-    int-to-float v1, v1
+    int-to-float v3, v3
 
     const v6, 0x3f4ccccd    # 0.8f
 
-    mul-float/2addr v1, v6
+    mul-float/2addr v3, v6
 
-    invoke-static {v1}, Ljava/lang/Math;->round(F)I
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
 
-    move-result v1
+    move-result v3
 
-    iput v1, v7, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+    iput v3, v7, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->j()I
+    invoke-static {}, Lu0/b;->j()I
 
-    move-result v1
+    move-result v3
 
-    iput v1, v7, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    iput v3, v7, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    invoke-static {}, Ls0/b;->h()I
+    invoke-static {}, Lu0/b;->h()I
 
-    move-result v1
+    move-result v3
 
-    int-to-float v1, v1
+    int-to-float v3, v3
 
     const v6, 0x3e99999a    # 0.3f
 
-    mul-float/2addr v1, v6
+    mul-float/2addr v3, v6
 
-    invoke-static {v1}, Ljava/lang/Math;->round(F)I
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
 
-    move-result v1
+    move-result v3
 
-    iput v1, v7, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+    iput v3, v7, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    invoke-static {}, Ls0/b;->j()I
+    invoke-static {}, Lu0/b;->j()I
 
-    move-result v1
+    move-result v3
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v6
 
@@ -7659,137 +7499,286 @@
 
     move-result v6
 
-    add-int/2addr v6, v1
+    add-int/2addr v6, v3
 
     iput v6, v8, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
     iput v6, v10, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
-    move-result v1
+    move-result v3
 
-    iput v1, v9, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+    iput v3, v9, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->f()Z
+    invoke-static {}, Lu0/b;->f()Z
 
-    move-result v1
+    move-result v3
 
-    if-eqz v1, :cond_6
+    if-eqz v3, :cond_7
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v3, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v1}, LG7/b;->h0()V
+    invoke-virtual {v3}, LI7/c;->g0()V
 
-    :cond_6
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    :cond_7
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object v3
 
     iget-object v6, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
 
-    iget-object v7, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->i0:Landroid/widget/ImageView;
+    iget-object v7, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
 
-    new-array v8, v3, [Landroid/view/View;
+    move/from16 v8, p1
 
-    aput-object v6, v8, v4
-
-    aput-object v7, v8, v5
-
-    invoke-static {v1, v8}, Lr5/c;->d(Landroid/content/Context;[Landroid/view/View;)V
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v1
-
-    iget-object v6, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
-
-    iget-object v7, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
-
-    iget-object v8, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Y:Landroid/widget/ProgressBar;
-
-    new-array v9, v2, [Landroid/view/View;
+    new-array v9, v8, [Landroid/view/View;
 
     aput-object v6, v9, v4
 
     aput-object v7, v9, v5
 
-    aput-object v8, v9, v3
+    invoke-static {v3, v9}, Lt5/c;->d(Landroid/content/Context;[Landroid/view/View;)V
 
-    invoke-static {v1, v9}, Lr5/c;->e(Landroid/content/Context;[Landroid/view/View;)V
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
+    move-result-object v3
+
+    iget-object v6, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:Landroid/widget/ImageView;
+
+    iget-object v7, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
+
+    iget-object v9, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Y:Landroid/widget/ProgressBar;
+
+    new-array v10, v2, [Landroid/view/View;
+
+    aput-object v6, v10, v4
+
+    aput-object v7, v10, v5
+
+    aput-object v9, v10, v8
+
+    invoke-static {v3, v10}, Lt5/c;->e(Landroid/content/Context;[Landroid/view/View;)V
+
+    iget-object v3, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t:Landroid/widget/ImageView;
 
     iget-object v6, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->u:Landroid/widget/ImageView;
 
     iget-object v7, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Y:Landroid/widget/ProgressBar;
 
-    iget-object v8, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
+    iget-object v9, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->l:Landroid/widget/ImageView;
 
-    const/4 v9, 0x4
+    new-array v1, v1, [Landroid/view/View;
 
-    new-array v9, v9, [Landroid/view/View;
+    aput-object v3, v1, v4
 
-    aput-object v1, v9, v4
+    aput-object v6, v1, v5
 
-    aput-object v6, v9, v5
+    aput-object v7, v1, v8
 
-    aput-object v7, v9, v3
+    aput-object v9, v1, v2
 
-    aput-object v8, v9, v2
+    invoke-static {v4, v1}, Lcom/android/camera/fragment/g;->f(Z[Landroid/view/View;)V
 
-    invoke-static {v4, v9}, Lcom/android/camera/fragment/g;->f(Z[Landroid/view/View;)V
-
-    :cond_7
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    :cond_8
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v1
 
-    const v2, 0x7f080703
+    const v2, 0x7f080704
 
-    const v3, 0x7f080704
+    const v3, 0x7f080705
 
     invoke-static {v2, v1, v3}, Lcom/android/camera/fragment/g;->d(ILandroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v1
 
-    iget-object v2, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->h0:Landroid/widget/ImageView;
+    iget-object v2, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->g0:Landroid/widget/ImageView;
 
     const/16 v3, 0xc1
 
-    invoke-static {v3}, LV1/M;->a(I)Z
+    invoke-static {v3}, LX1/J;->a(I)Z
 
     move-result v3
 
-    if-nez v3, :cond_8
+    if-nez v3, :cond_9
 
     invoke-virtual {v2, v12}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
     invoke-virtual {v2, v12}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    :cond_8
+    :cond_9
     invoke-virtual {v2, v1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     iget-object v1, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->H:Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;
 
-    if-eqz v1, :cond_9
+    if-eqz v1, :cond_a
 
     invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    :cond_9
-    invoke-virtual {v0, v4}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Qd(Z)V
+    :cond_a
+    invoke-virtual {v0, v4}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Sd(Z)V
 
     return-void
 .end method
 
-.method public final v()Lp4/a;
+.method public final v()Lr4/a;
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A0:Lp4/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->z0:Lr4/a;
 
     return-object p0
+.end method
+
+.method public final vi(IZ)V
+    .locals 4
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+
+    iget-object v0, v0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->j:Ljava/util/ArrayList;
+
+    const-string v1, "onItemSelected position="
+
+    if-ltz p1, :cond_0
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    if-ge p1, v2, :cond_0
+
+    iget-object v2, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v3, ", duration="
+
+    invoke-static {p1, v1, v3}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v2, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    invoke-static {p1, v1, v0}, LAc/N;->j(ILjava/lang/String;Ljava/lang/String;)V
+
+    :goto_0
+    iput p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->B0:I
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->A:Lcom/android/camera/fragment/beauty/CenterLayoutManager;
+
+    invoke-virtual {p0, p1, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ri(ILcom/android/camera/fragment/beauty/CenterLayoutManager;)V
+
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ef()Z
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->cj(I)V
+
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->fh()Z
+
+    move-result v0
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->s0:Lcom/xiaomi/microfilm/vlogpro/vp/a;
+
+    iget v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->f0:I
+
+    invoke-virtual {v1, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/a;->c(I)Lcom/xiaomi/microfilm/vlogpro/vp/a$b;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    if-eqz v1, :cond_1
+
+    move v1, v3
+
+    goto :goto_1
+
+    :cond_1
+    move v1, v2
+
+    :goto_1
+    if-eqz v0, :cond_2
+
+    invoke-virtual {p0, p1, v2, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ui(IZZ)V
+
+    goto :goto_2
+
+    :cond_2
+    invoke-virtual {p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Qi(I)V
+
+    if-eqz v1, :cond_3
+
+    iput-boolean v3, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y0:Z
+
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Wi()V
+
+    goto :goto_2
+
+    :cond_3
+    iput-boolean v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->y0:Z
+
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Yi()V
+
+    :goto_2
+    if-nez p2, :cond_4
+
+    return-void
+
+    :cond_4
+    if-eqz v0, :cond_5
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
+
+    const/4 p1, 0x0
+
+    const-string p2, "edit_play_segment"
+
+    invoke-static {p2, p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_5
+    if-eqz v1, :cond_6
+
+    const-string p2, "play_segment"
+
+    goto :goto_3
+
+    :cond_6
+    const-string p2, "click_segment"
+
+    :goto_3
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->t0:Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
+
+    add-int/2addr p1, v3
+
+    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p2, p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Zi(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
 .end method
 
 .method public final y()V
@@ -7801,13 +7790,13 @@
 
     if-ne v0, v1, :cond_0
 
-    invoke-static {}, LV3/v1;->a()LV3/v1;
+    invoke-static {}, LX3/v1;->a()LX3/v1;
 
     move-result-object v0
 
     const/4 v1, 0x1
 
-    invoke-interface {v0, v1, v1}, LV3/v1;->e3(ZZ)V
+    invoke-interface {v0, v1, v1}, LX3/v1;->f3(ZZ)V
 
     :cond_0
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->c:Landroid/view/View;

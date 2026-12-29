@@ -44,9 +44,9 @@
 
     iget-object p0, p0, Lcom/uber/rxdogtag/j;->c:Ljava/lang/Object;
 
-    check-cast p0, LHj/d;
+    check-cast p0, LKj/d;
 
-    invoke-static {v0, p0}, Lcom/uber/rxdogtag/DogTagSubscriber;->c(Lcom/uber/rxdogtag/DogTagSubscriber;LHj/d;)V
+    invoke-static {v0, p0}, Lcom/uber/rxdogtag/DogTagSubscriber;->c(Lcom/uber/rxdogtag/DogTagSubscriber;LKj/d;)V
 
     return-void
 

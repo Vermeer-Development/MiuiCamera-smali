@@ -21,7 +21,7 @@
 
 .field final mMainThreadHandler:Landroid/os/Handler;
 
-.field private final mTaskDispatcher:LSg/B;
+.field private final mTaskDispatcher:LVg/B;
 
 
 # direct methods
@@ -56,11 +56,11 @@
 
     iput-object v0, p0, Landroidx/work/impl/utils/taskexecutor/WorkManagerTaskExecutor;->mBackgroundExecutor:Landroidx/work/impl/utils/SerialExecutorImpl;
 
-    invoke-static {v0}, LA3/o2;->c(Ljava/util/concurrent/Executor;)LSg/B;
+    invoke-static {v0}, LGc/h;->f(Ljava/util/concurrent/Executor;)LVg/B;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/work/impl/utils/taskexecutor/WorkManagerTaskExecutor;->mTaskDispatcher:LSg/B;
+    iput-object p1, p0, Landroidx/work/impl/utils/taskexecutor/WorkManagerTaskExecutor;->mTaskDispatcher:LVg/B;
 
     return-void
 .end method
@@ -101,12 +101,12 @@
     return-object p0
 .end method
 
-.method public getTaskCoroutineDispatcher()LSg/B;
+.method public getTaskCoroutineDispatcher()LVg/B;
     .locals 0
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    iget-object p0, p0, Landroidx/work/impl/utils/taskexecutor/WorkManagerTaskExecutor;->mTaskDispatcher:LSg/B;
+    iget-object p0, p0, Landroidx/work/impl/utils/taskexecutor/WorkManagerTaskExecutor;->mTaskDispatcher:LVg/B;
 
     return-object p0
 .end method

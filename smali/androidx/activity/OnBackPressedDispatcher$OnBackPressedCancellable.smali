@@ -27,7 +27,7 @@
         "onBackPressedCallback",
         "<init>",
         "(Landroidx/activity/OnBackPressedDispatcher;Landroidx/activity/OnBackPressedCallback;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "cancel",
         "()V",
         "Landroidx/activity/OnBackPressedCallback;",
@@ -60,7 +60,7 @@
         }
     .end annotation
 
-    const-string v0, "onBackPressedCallback"
+    const-string/jumbo v0, "onBackPressedCallback"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -80,13 +80,13 @@
 
     iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher$OnBackPressedCancellable;->this$0:Landroidx/activity/OnBackPressedDispatcher;
 
-    invoke-static {v0}, Landroidx/activity/OnBackPressedDispatcher;->access$getOnBackPressedCallbacks$p(Landroidx/activity/OnBackPressedDispatcher;)Llf/h;
+    invoke-static {v0}, Landroidx/activity/OnBackPressedDispatcher;->access$getOnBackPressedCallbacks$p(Landroidx/activity/OnBackPressedDispatcher;)Lof/h;
 
     move-result-object v0
 
     iget-object v1, p0, Landroidx/activity/OnBackPressedDispatcher$OnBackPressedCancellable;->onBackPressedCallback:Landroidx/activity/OnBackPressedCallback;
 
-    invoke-virtual {v0, v1}, Llf/h;->remove(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1}, Lof/h;->remove(Ljava/lang/Object;)Z
 
     iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher$OnBackPressedCancellable;->this$0:Landroidx/activity/OnBackPressedDispatcher;
 
@@ -119,18 +119,18 @@
 
     iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher$OnBackPressedCancellable;->onBackPressedCallback:Landroidx/activity/OnBackPressedCallback;
 
-    invoke-virtual {v0}, Landroidx/activity/OnBackPressedCallback;->getEnabledChangedCallback$activity_release()Lzf/a;
+    invoke-virtual {v0}, Landroidx/activity/OnBackPressedCallback;->getEnabledChangedCallback$activity_release()LCf/a;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-interface {v0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v0}, LCf/a;->invoke()Ljava/lang/Object;
 
     :cond_1
     iget-object p0, p0, Landroidx/activity/OnBackPressedDispatcher$OnBackPressedCancellable;->onBackPressedCallback:Landroidx/activity/OnBackPressedCallback;
 
-    invoke-virtual {p0, v1}, Landroidx/activity/OnBackPressedCallback;->setEnabledChangedCallback$activity_release(Lzf/a;)V
+    invoke-virtual {p0, v1}, Landroidx/activity/OnBackPressedCallback;->setEnabledChangedCallback$activity_release(LCf/a;)V
 
     return-void
 .end method

@@ -3,13 +3,13 @@
   xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape android:shape="rectangle">
-            <stroke android:width="@dimen/e0p" android:color="@color/white" />
+            <stroke android:width="@dimen/e0t" android:color="@color/white" />
         </shape>
     </item>
     <item>
         <shape android:shape="rectangle">
-            <stroke android:width="@dimen/e0p" android:color="@color/white" />
-            <corners android:radius="@dimen/bw9" />
+            <stroke android:width="@dimen/e0t" android:color="@color/white" />
+            <corners android:radius="@dimen/bwc" />
         </shape>
     </item>
 </layer-list>

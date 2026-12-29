@@ -119,77 +119,77 @@
     .line 6
     invoke-static/range {v1 .. v6}, Lcom/google/android/material/internal/ThemeEnforcement;->obtainStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
-    move-result-object p2
+    move-result-object p1
 
     .line 7
-    sget p3, Lcom/google/android/material/R$styleable;->MaterialDivider_dividerColor:I
+    sget p2, Lcom/google/android/material/R$styleable;->MaterialDivider_dividerColor:I
 
     .line 8
-    invoke-static {p1, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v1, p1, p2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+
+    move-result-object p2
+
+    .line 9
+    invoke-virtual {p2}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+
+    move-result p2
+
+    iput p2, p0, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->color:I
+
+    .line 10
+    sget p2, Lcom/google/android/material/R$styleable;->MaterialDivider_dividerThickness:I
+
+    .line 11
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object p3
 
-    .line 9
-    invoke-virtual {p3}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+    sget v1, Lcom/google/android/material/R$dimen;->material_divider_thickness:I
+
+    invoke-virtual {p3, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p3
 
-    iput p3, p0, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->color:I
-
-    .line 10
-    sget p3, Lcom/google/android/material/R$styleable;->MaterialDivider_dividerThickness:I
-
-    .line 11
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p1
-
-    sget v1, Lcom/google/android/material/R$dimen;->material_divider_thickness:I
-
-    invoke-virtual {p1, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result p1
-
     .line 12
-    invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result p1
+    move-result p2
 
-    iput p1, p0, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->thickness:I
+    iput p2, p0, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->thickness:I
 
     .line 13
-    sget p1, Lcom/google/android/material/R$styleable;->MaterialDivider_dividerInsetStart:I
+    sget p2, Lcom/google/android/material/R$styleable;->MaterialDivider_dividerInsetStart:I
 
     .line 14
-    invoke-virtual {p2, p1, v0}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
-    move-result p1
+    move-result p2
 
-    iput p1, p0, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->insetStart:I
+    iput p2, p0, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->insetStart:I
 
     .line 15
-    sget p1, Lcom/google/android/material/R$styleable;->MaterialDivider_dividerInsetEnd:I
+    sget p2, Lcom/google/android/material/R$styleable;->MaterialDivider_dividerInsetEnd:I
 
-    invoke-virtual {p2, p1, v0}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
-    move-result p1
+    move-result p2
 
-    iput p1, p0, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->insetEnd:I
+    iput p2, p0, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->insetEnd:I
 
     .line 16
-    sget p1, Lcom/google/android/material/R$styleable;->MaterialDivider_lastItemDecorated:I
+    sget p2, Lcom/google/android/material/R$styleable;->MaterialDivider_lastItemDecorated:I
 
     const/4 p3, 0x1
 
     .line 17
-    invoke-virtual {p2, p1, p3}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result p1
+    move-result p2
 
-    iput-boolean p1, p0, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->lastItemDecorated:Z
+    iput-boolean p2, p0, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->lastItemDecorated:Z
 
     .line 18
-    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 19
     new-instance p1, Landroid/graphics/drawable/ShapeDrawable;
@@ -606,7 +606,7 @@
 
     if-eqz p0, :cond_2
 
-    move v0, v1
+    return v1
 
     :cond_2
     return v0
@@ -693,7 +693,7 @@
 
     iput p0, p1, Landroid/graphics/Rect;->bottom:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p3}, Lcom/google/android/material/internal/ViewUtils;->isLayoutRtl(Landroid/view/View;)Z
@@ -706,7 +706,7 @@
 
     iput p0, p1, Landroid/graphics/Rect;->left:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget p0, p0, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->thickness:I
@@ -714,7 +714,6 @@
     iput p0, p1, Landroid/graphics/Rect;->right:I
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -766,12 +765,11 @@
 
     invoke-direct {p0, p1, p2}, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->drawForVerticalOrientation(Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0, p1, p2}, Lcom/google/android/material/divider/MaterialDividerItemDecoration;->drawForHorizontalOrientation(Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -951,7 +949,7 @@
 
     const-string v1, ". It should be either HORIZONTAL or VERTICAL"
 
-    invoke-static {v0, p1, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

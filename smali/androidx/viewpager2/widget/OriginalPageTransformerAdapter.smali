@@ -43,7 +43,7 @@
 
     if-nez p3, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     neg-float p2, p2
@@ -104,7 +104,7 @@
 
     const-string v1, " while transforming pages"
 
-    invoke-static {p3, p0, p2, v0, v1}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p0, p2, v0, v1}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -113,6 +113,7 @@
     throw p1
 
     :cond_2
+    :goto_1
     return-void
 .end method
 

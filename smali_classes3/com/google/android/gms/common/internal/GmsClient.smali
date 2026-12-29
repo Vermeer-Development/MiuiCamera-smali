@@ -91,29 +91,29 @@
     .line 4
     invoke-static {p4}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
 
-    check-cast p1, Lcom/google/android/gms/common/internal/ClientSettings;
+    check-cast p0, Lcom/google/android/gms/common/internal/ClientSettings;
 
-    iput-object p1, p0, Lcom/google/android/gms/common/internal/GmsClient;->zab:Lcom/google/android/gms/common/internal/ClientSettings;
+    iput-object p0, v0, Lcom/google/android/gms/common/internal/GmsClient;->zab:Lcom/google/android/gms/common/internal/ClientSettings;
 
     .line 5
     invoke-virtual {p4}, Lcom/google/android/gms/common/internal/ClientSettings;->getAccount()Landroid/accounts/Account;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Lcom/google/android/gms/common/internal/GmsClient;->zad:Landroid/accounts/Account;
+    iput-object p0, v0, Lcom/google/android/gms/common/internal/GmsClient;->zad:Landroid/accounts/Account;
 
     .line 6
     invoke-virtual {p4}, Lcom/google/android/gms/common/internal/ClientSettings;->getAllRequestedScopes()Ljava/util/Set;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-direct {p0, p1}, Lcom/google/android/gms/common/internal/GmsClient;->zaa(Ljava/util/Set;)Ljava/util/Set;
+    invoke-direct {v0, p0}, Lcom/google/android/gms/common/internal/GmsClient;->zaa(Ljava/util/Set;)Ljava/util/Set;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Lcom/google/android/gms/common/internal/GmsClient;->zac:Ljava/util/Set;
+    iput-object p0, v0, Lcom/google/android/gms/common/internal/GmsClient;->zac:Ljava/util/Set;
 
     return-void
 .end method
@@ -269,7 +269,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/os/Looper;Lcom/google/android/gms/common/internal/GmsClientSupervisor;Lcom/google/android/gms/common/GoogleApiAvailability;ILcom/google/android/gms/common/internal/ClientSettings;Lcom/google/android/gms/common/api/internal/ConnectionCallbacks;Lcom/google/android/gms/common/api/internal/OnConnectionFailedListener;)V
-    .locals 10
+    .locals 9
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -301,8 +301,6 @@
     .annotation build Landroidx/annotation/VisibleForTesting;
     .end annotation
 
-    move-object v9, p0
-
     move-object/from16 v0, p7
 
     move-object/from16 v1, p8
@@ -326,21 +324,22 @@
     :goto_0
     if-nez v1, :cond_1
 
+    :goto_1
     move-object v7, v2
 
-    goto :goto_1
+    goto :goto_2
 
     .line 17
     :cond_1
-    new-instance v0, Lcom/google/android/gms/common/internal/zai;
+    new-instance v2, Lcom/google/android/gms/common/internal/zai;
 
-    invoke-direct {v0, v1}, Lcom/google/android/gms/common/internal/zai;-><init>(Lcom/google/android/gms/common/api/internal/OnConnectionFailedListener;)V
+    invoke-direct {v2, v1}, Lcom/google/android/gms/common/internal/zai;-><init>(Lcom/google/android/gms/common/api/internal/OnConnectionFailedListener;)V
 
-    move-object v7, v0
+    goto :goto_1
 
     .line 18
-    :goto_1
-    invoke-virtual/range {p6 .. p6}, Lcom/google/android/gms/common/internal/ClientSettings;->zac()Ljava/lang/String;
+    :goto_2
+    invoke-virtual {p6}, Lcom/google/android/gms/common/internal/ClientSettings;->zac()Ljava/lang/String;
 
     move-result-object v8
 
@@ -359,27 +358,25 @@
     .line 19
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/internal/BaseGmsClient;-><init>(Landroid/content/Context;Landroid/os/Looper;Lcom/google/android/gms/common/internal/GmsClientSupervisor;Lcom/google/android/gms/common/GoogleApiAvailabilityLight;ILcom/google/android/gms/common/internal/BaseGmsClient$BaseConnectionCallbacks;Lcom/google/android/gms/common/internal/BaseGmsClient$BaseOnConnectionFailedListener;Ljava/lang/String;)V
 
-    move-object/from16 v0, p6
-
-    iput-object v0, v9, Lcom/google/android/gms/common/internal/GmsClient;->zab:Lcom/google/android/gms/common/internal/ClientSettings;
+    iput-object p6, p0, Lcom/google/android/gms/common/internal/GmsClient;->zab:Lcom/google/android/gms/common/internal/ClientSettings;
 
     .line 20
-    invoke-virtual/range {p6 .. p6}, Lcom/google/android/gms/common/internal/ClientSettings;->getAccount()Landroid/accounts/Account;
+    invoke-virtual {p6}, Lcom/google/android/gms/common/internal/ClientSettings;->getAccount()Landroid/accounts/Account;
+
+    move-result-object v2
+
+    iput-object v2, p0, Lcom/google/android/gms/common/internal/GmsClient;->zad:Landroid/accounts/Account;
+
+    .line 21
+    invoke-virtual {p6}, Lcom/google/android/gms/common/internal/ClientSettings;->getAllRequestedScopes()Ljava/util/Set;
 
     move-result-object v1
 
-    iput-object v1, v9, Lcom/google/android/gms/common/internal/GmsClient;->zad:Landroid/accounts/Account;
+    invoke-direct {p0, v1}, Lcom/google/android/gms/common/internal/GmsClient;->zaa(Ljava/util/Set;)Ljava/util/Set;
 
-    .line 21
-    invoke-virtual/range {p6 .. p6}, Lcom/google/android/gms/common/internal/ClientSettings;->getAllRequestedScopes()Ljava/util/Set;
+    move-result-object v1
 
-    move-result-object v0
-
-    invoke-direct {p0, v0}, Lcom/google/android/gms/common/internal/GmsClient;->zaa(Ljava/util/Set;)Ljava/util/Set;
-
-    move-result-object v0
-
-    iput-object v0, v9, Lcom/google/android/gms/common/internal/GmsClient;->zac:Ljava/util/Set;
+    iput-object v1, p0, Lcom/google/android/gms/common/internal/GmsClient;->zac:Ljava/util/Set;
 
     return-void
 .end method
@@ -533,14 +530,11 @@
 
     iget-object p0, p0, Lcom/google/android/gms/common/internal/GmsClient;->zac:Ljava/util/Set;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
+    sget-object p0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
-    move-result-object p0
-
-    :goto_0
     return-object p0
 .end method
 

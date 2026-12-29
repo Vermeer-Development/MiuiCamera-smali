@@ -61,18 +61,18 @@
 
     move-result-object p2
 
-    invoke-static {p2}, LJ2/h;->a(Landroid/text/Editable;)Z
+    invoke-static {p2}, LL2/i;->c(Landroid/text/Editable;)Z
 
     move-result p2
 
     if-eqz p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    sget-object p2, Lx9/H;->a:Lx9/H;
+    sget-object p2, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {p2}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {p2}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p2
 
@@ -86,11 +86,11 @@
 
     invoke-static {p3, p4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p2}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {p2}, Lcom/xiaomi/cam/watermark/b;->p()LJc/a;
 
     move-result-object p2
 
-    invoke-virtual {p2, p0, p3}, LHc/a;->z(Landroid/content/Context;Ljava/lang/String;)Z
+    invoke-virtual {p2, p0, p3}, LJc/a;->B(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result p2
 
@@ -141,5 +141,6 @@
     invoke-virtual {p0, p1}, Landroid/widget/EditText;->setSelection(I)V
 
     :cond_1
+    :goto_0
     return-void
 .end method

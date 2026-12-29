@@ -98,7 +98,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p0, p1}, Lcom/google/common/graph/Graph;->adjacentNodes(Ljava/lang/Object;)Ljava/util/Set;
@@ -113,7 +113,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -139,7 +138,7 @@
     .line 2
     check-cast p0, Lcom/google/common/graph/ImmutableGraph;
 
-    goto :goto_0
+    return-object p0
 
     .line 3
     :cond_0
@@ -170,10 +169,7 @@
 
     invoke-direct {v0, v1}, Lcom/google/common/graph/ImmutableGraph;-><init>(Lcom/google/common/graph/BaseGraph;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public static copyOf(Lcom/google/common/graph/ImmutableGraph;)Lcom/google/common/graph/ImmutableGraph;
@@ -253,7 +249,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->build()Lcom/google/common/collect/ImmutableMap;
+    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->buildOrThrow()Lcom/google/common/collect/ImmutableMap;
 
     move-result-object p0
 

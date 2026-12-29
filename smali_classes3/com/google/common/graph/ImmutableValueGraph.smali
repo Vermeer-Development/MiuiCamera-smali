@@ -70,6 +70,16 @@
     return-void
 .end method
 
+.method public static synthetic b(Lcom/google/common/graph/ValueGraph;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-static {p0, p1, p2}, Lcom/google/common/graph/ImmutableValueGraph;->lambda$connectionsOf$0(Lcom/google/common/graph/ValueGraph;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method private static connectionsOf(Lcom/google/common/graph/ValueGraph;Ljava/lang/Object;)Lcom/google/common/graph/GraphConnections;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
@@ -86,9 +96,9 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/google/common/graph/ImmutableValueGraph$1;
+    new-instance v0, Lcom/google/common/graph/n;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/common/graph/ImmutableValueGraph$1;-><init>(Lcom/google/common/graph/ValueGraph;Ljava/lang/Object;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/common/graph/n;-><init>(Lcom/google/common/graph/ValueGraph;Ljava/lang/Object;)V
 
     invoke-interface {p0}, Lcom/google/common/graph/ValueGraph;->isDirected()Z
 
@@ -104,7 +114,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p0, p1}, Lcom/google/common/graph/ValueGraph;->adjacentNodes(Ljava/lang/Object;)Ljava/util/Set;
@@ -119,7 +129,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -176,7 +185,7 @@
     .line 2
     check-cast p0, Lcom/google/common/graph/ImmutableValueGraph;
 
-    goto :goto_0
+    return-object p0
 
     .line 3
     :cond_0
@@ -184,10 +193,7 @@
 
     invoke-direct {v0, p0}, Lcom/google/common/graph/ImmutableValueGraph;-><init>(Lcom/google/common/graph/ValueGraph;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method private static getNodeConnections(Lcom/google/common/graph/ValueGraph;)Lcom/google/common/collect/ImmutableMap;
@@ -240,9 +246,23 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->build()Lcom/google/common/collect/ImmutableMap;
+    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->buildOrThrow()Lcom/google/common/collect/ImmutableMap;
 
     move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static synthetic lambda$connectionsOf$0(Lcom/google/common/graph/ValueGraph;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-interface {p0, p1, p2, v0}, Lcom/google/common/graph/ValueGraph;->edgeValueOrDefault(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-object p0
 .end method
@@ -300,12 +320,6 @@
 
 .method public bridge synthetic edgeValueOrDefault(Lcom/google/common/graph/EndpointPair;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     invoke-super {p0, p1, p2}, Lcom/google/common/graph/StandardValueGraph;->edgeValueOrDefault(Lcom/google/common/graph/EndpointPair;Ljava/lang/Object;)Ljava/lang/Object;
@@ -317,12 +331,6 @@
 
 .method public bridge synthetic edgeValueOrDefault(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .param p3    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 2
     invoke-super {p0, p1, p2, p3}, Lcom/google/common/graph/StandardValueGraph;->edgeValueOrDefault(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;

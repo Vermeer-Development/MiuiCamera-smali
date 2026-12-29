@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
-.implements LV3/Y;
+.implements LX3/Y;
 
 
 # instance fields
@@ -16,9 +16,9 @@
 
 .field public d:I
 
-.field public e:Lc2/a;
+.field public e:Le2/a;
 
-.field public f:Lc2/f;
+.field public f:LX1/G;
 
 .field public g:I
 
@@ -38,7 +38,33 @@
 
 
 # virtual methods
-.method public final Wc(Landroid/view/View;)V
+.method public final getFragmentId()I
+    .locals 0
+
+    const p0, 0xfffff4
+
+    return p0
+.end method
+
+.method public final getLayoutResourceId()I
+    .locals 0
+
+    const p0, 0x7f0e0173
+
+    return p0
+.end method
+
+.method public final getLogTag()Ljava/lang/String;
+    .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    const-string p0, "FragmentFilmPreview"
+
+    return-object p0
+.end method
+
+.method public final id(Landroid/view/View;)V
     .locals 3
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getFragmentManager()Landroidx/fragment/app/FragmentManager;
@@ -90,15 +116,15 @@
 
     iput p0, p1, Lcom/android/camera/fragment/film/FragmentFilmGallery;->h:I
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v1, LA3/j;
+    new-instance v1, LC/p;
 
-    const/4 v2, 0x7
+    const/16 v2, 0x18
 
-    invoke-direct {v1, v2}, LA3/j;-><init>(I)V
+    invoke-direct {v1, v2}, LC/p;-><init>(I)V
 
     invoke-virtual {p0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -152,45 +178,19 @@
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitAllowingStateLoss()I
 
     :goto_0
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/S0;
+    new-instance p1, Lcom/android/camera/features/mode/capture/j;
 
-    const/16 v0, 0x1b
+    const/16 v0, 0x16
 
-    invoke-direct {p1, v0}, LA/S0;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/android/camera/features/mode/capture/j;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
-.end method
-
-.method public final getFragmentId()I
-    .locals 0
-
-    const p0, 0xfffff4
-
-    return p0
-.end method
-
-.method public final getLayoutResourceId()I
-    .locals 0
-
-    const p0, 0x7f0e0173
-
-    return p0
-.end method
-
-.method public final getLogTag()Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    const-string p0, "FragmentFilmPreview"
-
-    return-object p0
 .end method
 
 .method public final initView(Landroid/view/View;)V
@@ -202,7 +202,7 @@
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
-    invoke-static {p1}, Lr5/c;->b(Landroid/view/View;)V
+    invoke-static {p1}, Lt5/c;->b(Landroid/view/View;)V
 
     const v0, 0x7f0b0a06
 
@@ -224,19 +224,19 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/film/FragmentFilmPreview;->b:Landroidx/viewpager/widget/ViewPager;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class v0, Lf0/s0;
+    const-class v0, Lh0/y0;
 
-    invoke-virtual {p1, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/s0;
+    check-cast p1, Lh0/y0;
 
-    iget-object p1, p1, Lf0/s0;->b:Lf0/t0;
+    iget-object p1, p1, Lh0/y0;->b:Lh0/z0;
 
     if-eqz p1, :cond_0
 
@@ -248,7 +248,7 @@
 
     check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-virtual {p1}, Lf0/t0;->e()Landroid/graphics/Rect;
+    invoke-virtual {p1}, Lh0/z0;->d()Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -287,7 +287,7 @@
 
     float-to-int v1, v1
 
-    sget v4, Ls0/e;->g:I
+    sget v4, Lu0/d;->g:I
 
     if-le v1, v4, :cond_1
 
@@ -338,17 +338,17 @@
 
     iget-object v5, p0, Lcom/android/camera/fragment/film/FragmentFilmPreview;->b:Landroidx/viewpager/widget/ViewPager;
 
-    new-instance v6, Lc2/g;
+    new-instance v6, Le2/f;
 
-    invoke-direct {v6, p0}, Lc2/g;-><init>(Lcom/android/camera/fragment/film/FragmentFilmPreview;)V
+    invoke-direct {v6, p0}, Le2/f;-><init>(Lcom/android/camera/fragment/film/FragmentFilmPreview;)V
 
     invoke-virtual {v5, v6}, Landroidx/viewpager/widget/ViewPager;->addOnPageChangeListener(Landroidx/viewpager/widget/ViewPager$OnPageChangeListener;)V
 
     iget-object v5, p0, Lcom/android/camera/fragment/film/FragmentFilmPreview;->a:Landroid/view/ViewGroup;
 
-    new-instance v6, Lc2/h;
+    new-instance v6, Le2/g;
 
-    invoke-direct {v6, p0, v3, p1}, Lc2/h;-><init>(Lcom/android/camera/fragment/film/FragmentFilmPreview;II)V
+    invoke-direct {v6, p0, v3, p1}, Le2/g;-><init>(Lcom/android/camera/fragment/film/FragmentFilmPreview;II)V
 
     invoke-virtual {v5, v6}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
@@ -368,9 +368,9 @@
 
     new-instance p1, Ljava/util/ArrayList;
 
-    iget-object v2, p0, Lcom/android/camera/fragment/film/FragmentFilmPreview;->e:Lc2/a;
+    iget-object v2, p0, Lcom/android/camera/fragment/film/FragmentFilmPreview;->e:Le2/a;
 
-    iget-object v2, v2, Lc4/e;->b:Ljava/util/ArrayList;
+    iget-object v2, v2, Le4/e;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
 
@@ -383,9 +383,9 @@
     move v5, v2
 
     :goto_0
-    iget-object v6, p0, Lcom/android/camera/fragment/film/FragmentFilmPreview;->e:Lc2/a;
+    iget-object v6, p0, Lcom/android/camera/fragment/film/FragmentFilmPreview;->e:Le2/a;
 
-    iget-object v6, v6, Lc4/e;->b:Ljava/util/ArrayList;
+    iget-object v6, v6, Le4/e;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
 
@@ -397,9 +397,9 @@
 
     invoke-direct {v6}, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;-><init>()V
 
-    iget-object v7, p0, Lcom/android/camera/fragment/film/FragmentFilmPreview;->e:Lc2/a;
+    iget-object v7, p0, Lcom/android/camera/fragment/film/FragmentFilmPreview;->e:Le2/a;
 
-    invoke-virtual {v7, v5}, Lc4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
+    invoke-virtual {v7, v5}, Le4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
 
     move-result-object v7
 
@@ -481,7 +481,7 @@
     :cond_0
     const/4 p1, 0x0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/film/FragmentFilmPreview;->Wc(Landroid/view/View;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/film/FragmentFilmPreview;->id(Landroid/view/View;)V
 
     const/4 p0, 0x1
 
@@ -499,7 +499,7 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -528,9 +528,8 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/film/FragmentFilmPreview;->Wc(Landroid/view/View;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/film/FragmentFilmPreview;->id(Landroid/view/View;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -551,7 +550,7 @@
 
     if-eq v1, v2, :cond_0
 
-    invoke-static {}, Lcom/android/camera/module/d;->a()V
+    invoke-static {}, Lcom/android/camera/module/c;->a()V
 
     iget p0, p0, Lcom/android/camera/fragment/film/FragmentFilmPreview;->g:I
 
@@ -572,7 +571,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Lcom/android/camera/module/d;->b()V
+    invoke-static {}, Lcom/android/camera/module/c;->b()V
 
     invoke-virtual {v0}, Landroid/app/Activity;->getVolumeControlStream()I
 
@@ -588,22 +587,22 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 0
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 0
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
     return-void
 .end method

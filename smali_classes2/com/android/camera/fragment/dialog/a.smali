@@ -149,7 +149,7 @@
     goto :goto_0
 
     :cond_3
-    sget v0, Ls0/e;->g:I
+    sget v0, Lu0/d;->g:I
 
     sub-int/2addr v0, v4
 

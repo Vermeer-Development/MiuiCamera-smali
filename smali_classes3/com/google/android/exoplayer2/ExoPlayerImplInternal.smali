@@ -199,207 +199,189 @@
 
 # direct methods
 .method public constructor <init>([Lcom/google/android/exoplayer2/Renderer;Lcom/google/android/exoplayer2/trackselection/TrackSelector;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Lcom/google/android/exoplayer2/LoadControl;Lcom/google/android/exoplayer2/upstream/BandwidthMeter;IZLcom/google/android/exoplayer2/analytics/AnalyticsCollector;Lcom/google/android/exoplayer2/SeekParameters;Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;JZLandroid/os/Looper;Lcom/google/android/exoplayer2/util/Clock;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdateListener;Lcom/google/android/exoplayer2/analytics/PlayerId;)V
-    .locals 12
+    .locals 5
 
-    move-object v0, p0
+    move-wide/from16 v0, p11
 
-    move-object v1, p1
+    move-object/from16 v2, p15
 
-    move-object v2, p2
-
-    move-object/from16 v3, p5
-
-    move-object/from16 v4, p8
-
-    move-wide/from16 v5, p11
-
-    move-object/from16 v7, p15
-
-    move-object/from16 v8, p17
+    move-object/from16 v3, p17
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-object/from16 v9, p16
+    move-object/from16 v4, p16
 
-    iput-object v9, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfoUpdateListener:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdateListener;
+    iput-object v4, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfoUpdateListener:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdateListener;
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
 
-    iput-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->trackSelector:Lcom/google/android/exoplayer2/trackselection/TrackSelector;
+    iput-object p2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->trackSelector:Lcom/google/android/exoplayer2/trackselection/TrackSelector;
 
-    move-object v9, p3
+    iput-object p3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->emptyTrackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
-    iput-object v9, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->emptyTrackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    iput-object p4, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->loadControl:Lcom/google/android/exoplayer2/LoadControl;
 
-    move-object/from16 v10, p4
+    iput-object p5, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->bandwidthMeter:Lcom/google/android/exoplayer2/upstream/BandwidthMeter;
 
-    iput-object v10, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->loadControl:Lcom/google/android/exoplayer2/LoadControl;
+    iput p6, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->repeatMode:I
 
-    iput-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->bandwidthMeter:Lcom/google/android/exoplayer2/upstream/BandwidthMeter;
+    iput-boolean p7, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shuffleModeEnabled:Z
 
-    move/from16 v11, p6
+    move-object v4, p9
 
-    iput v11, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->repeatMode:I
+    iput-object v4, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->seekParameters:Lcom/google/android/exoplayer2/SeekParameters;
 
-    move/from16 v11, p7
+    move-object v4, p10
 
-    iput-boolean v11, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shuffleModeEnabled:Z
+    iput-object v4, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->livePlaybackSpeedControl:Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;
 
-    move-object/from16 v11, p9
+    iput-wide v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->releaseTimeoutMs:J
 
-    iput-object v11, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->seekParameters:Lcom/google/android/exoplayer2/SeekParameters;
+    iput-wide v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setForegroundModeTimeoutMs:J
 
-    move-object/from16 v11, p10
+    move/from16 v0, p13
 
-    iput-object v11, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->livePlaybackSpeedControl:Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;
+    iput-boolean v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pauseAtEndOfWindow:Z
 
-    iput-wide v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->releaseTimeoutMs:J
+    iput-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->clock:Lcom/google/android/exoplayer2/util/Clock;
 
-    iput-wide v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setForegroundModeTimeoutMs:J
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
-    move/from16 v5, p13
+    iput-wide v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackMaybeBecameStuckAtMs:J
 
-    iput-boolean v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pauseAtEndOfWindow:Z
+    invoke-interface {p4}, Lcom/google/android/exoplayer2/LoadControl;->getBackBufferDurationUs()J
 
-    iput-object v7, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->clock:Lcom/google/android/exoplayer2/util/Clock;
+    move-result-wide v0
 
-    const-wide v5, -0x7fffffffffffffffL    # -4.9E-324
+    iput-wide v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->backBufferDurationUs:J
 
-    iput-wide v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackMaybeBecameStuckAtMs:J
+    invoke-interface {p4}, Lcom/google/android/exoplayer2/LoadControl;->retainBackBufferFromKeyframe()Z
 
-    invoke-interface/range {p4 .. p4}, Lcom/google/android/exoplayer2/LoadControl;->getBackBufferDurationUs()J
+    move-result p4
 
-    move-result-wide v5
-
-    iput-wide v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->backBufferDurationUs:J
-
-    invoke-interface/range {p4 .. p4}, Lcom/google/android/exoplayer2/LoadControl;->retainBackBufferFromKeyframe()Z
-
-    move-result v5
-
-    iput-boolean v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->retainBackBufferFromKeyframe:Z
+    iput-boolean p4, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->retainBackBufferFromKeyframe:Z
 
     invoke-static {p3}, Lcom/google/android/exoplayer2/PlaybackInfo;->createDummy(Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;)Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-object v5
+    move-result-object p3
 
-    iput-object v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object p3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    new-instance v6, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;
+    new-instance p4, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;
 
-    invoke-direct {v6, v5}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;-><init>(Lcom/google/android/exoplayer2/PlaybackInfo;)V
+    invoke-direct {p4, p3}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;-><init>(Lcom/google/android/exoplayer2/PlaybackInfo;)V
 
-    iput-object v6, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfoUpdate:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;
+    iput-object p4, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfoUpdate:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;
 
-    array-length v5, v1
+    array-length p3, p1
 
-    new-array v5, v5, [Lcom/google/android/exoplayer2/RendererCapabilities;
+    new-array p3, p3, [Lcom/google/android/exoplayer2/RendererCapabilities;
 
-    iput-object v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererCapabilities:[Lcom/google/android/exoplayer2/RendererCapabilities;
+    iput-object p3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererCapabilities:[Lcom/google/android/exoplayer2/RendererCapabilities;
 
-    const/4 v5, 0x0
+    const/4 p3, 0x0
 
     :goto_0
-    array-length v6, v1
+    array-length p4, p1
 
-    if-ge v5, v6, :cond_0
+    if-ge p3, p4, :cond_0
 
-    aget-object v6, v1, v5
+    aget-object p4, p1, p3
 
-    invoke-interface {v6, v5, v8}, Lcom/google/android/exoplayer2/Renderer;->init(ILcom/google/android/exoplayer2/analytics/PlayerId;)V
+    invoke-interface {p4, p3, v3}, Lcom/google/android/exoplayer2/Renderer;->init(ILcom/google/android/exoplayer2/analytics/PlayerId;)V
 
-    iget-object v6, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererCapabilities:[Lcom/google/android/exoplayer2/RendererCapabilities;
+    iget-object p4, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererCapabilities:[Lcom/google/android/exoplayer2/RendererCapabilities;
 
-    aget-object v9, v1, v5
+    aget-object v0, p1, p3
 
-    invoke-interface {v9}, Lcom/google/android/exoplayer2/Renderer;->getCapabilities()Lcom/google/android/exoplayer2/RendererCapabilities;
+    invoke-interface {v0}, Lcom/google/android/exoplayer2/Renderer;->getCapabilities()Lcom/google/android/exoplayer2/RendererCapabilities;
 
-    move-result-object v9
+    move-result-object v0
 
-    aput-object v9, v6, v5
+    aput-object v0, p4, p3
 
-    add-int/lit8 v5, v5, 0x1
+    add-int/lit8 p3, p3, 0x1
 
     goto :goto_0
 
     :cond_0
-    new-instance v1, Lcom/google/android/exoplayer2/DefaultMediaClock;
+    new-instance p1, Lcom/google/android/exoplayer2/DefaultMediaClock;
 
-    invoke-direct {v1, p0, v7}, Lcom/google/android/exoplayer2/DefaultMediaClock;-><init>(Lcom/google/android/exoplayer2/DefaultMediaClock$PlaybackParametersListener;Lcom/google/android/exoplayer2/util/Clock;)V
+    invoke-direct {p1, p0, v2}, Lcom/google/android/exoplayer2/DefaultMediaClock;-><init>(Lcom/google/android/exoplayer2/DefaultMediaClock$PlaybackParametersListener;Lcom/google/android/exoplayer2/util/Clock;)V
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
 
-    new-instance v1, Ljava/util/ArrayList;
+    new-instance p1, Ljava/util/ArrayList;
 
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingMessages:Ljava/util/ArrayList;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingMessages:Ljava/util/ArrayList;
 
     invoke-static {}, Lcom/google/common/collect/Sets;->newIdentityHashSet()Ljava/util/Set;
 
-    move-result-object v1
+    move-result-object p1
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderersToReset:Ljava/util/Set;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderersToReset:Ljava/util/Set;
 
-    new-instance v1, Lcom/google/android/exoplayer2/Timeline$Window;
+    new-instance p1, Lcom/google/android/exoplayer2/Timeline$Window;
 
-    invoke-direct {v1}, Lcom/google/android/exoplayer2/Timeline$Window;-><init>()V
+    invoke-direct {p1}, Lcom/google/android/exoplayer2/Timeline$Window;-><init>()V
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->window:Lcom/google/android/exoplayer2/Timeline$Window;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->window:Lcom/google/android/exoplayer2/Timeline$Window;
 
-    new-instance v1, Lcom/google/android/exoplayer2/Timeline$Period;
+    new-instance p1, Lcom/google/android/exoplayer2/Timeline$Period;
 
-    invoke-direct {v1}, Lcom/google/android/exoplayer2/Timeline$Period;-><init>()V
+    invoke-direct {p1}, Lcom/google/android/exoplayer2/Timeline$Period;-><init>()V
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    invoke-virtual {p2, p0, v3}, Lcom/google/android/exoplayer2/trackselection/TrackSelector;->init(Lcom/google/android/exoplayer2/trackselection/TrackSelector$InvalidationListener;Lcom/google/android/exoplayer2/upstream/BandwidthMeter;)V
+    invoke-virtual {p2, p0, p5}, Lcom/google/android/exoplayer2/trackselection/TrackSelector;->init(Lcom/google/android/exoplayer2/trackselection/TrackSelector$InvalidationListener;Lcom/google/android/exoplayer2/upstream/BandwidthMeter;)V
 
-    const/4 v1, 0x1
+    const/4 p1, 0x1
 
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->deliverPendingMessageAtStartPositionRequired:Z
+    iput-boolean p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->deliverPendingMessageAtStartPositionRequired:Z
 
-    new-instance v1, Landroid/os/Handler;
+    new-instance p1, Landroid/os/Handler;
 
-    move-object/from16 v2, p14
+    move-object/from16 p2, p14
 
-    invoke-direct {v1, v2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+    invoke-direct {p1, p2}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    new-instance v2, Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    new-instance p2, Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    invoke-direct {v2, v4, v1}, Lcom/google/android/exoplayer2/MediaPeriodQueue;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsCollector;Landroid/os/Handler;)V
+    invoke-direct {p2, p8, p1}, Lcom/google/android/exoplayer2/MediaPeriodQueue;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsCollector;Landroid/os/Handler;)V
 
-    iput-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iput-object p2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    new-instance v2, Lcom/google/android/exoplayer2/MediaSourceList;
+    new-instance p2, Lcom/google/android/exoplayer2/MediaSourceList;
 
-    invoke-direct {v2, p0, v4, v1, v8}, Lcom/google/android/exoplayer2/MediaSourceList;-><init>(Lcom/google/android/exoplayer2/MediaSourceList$MediaSourceListInfoRefreshListener;Lcom/google/android/exoplayer2/analytics/AnalyticsCollector;Landroid/os/Handler;Lcom/google/android/exoplayer2/analytics/PlayerId;)V
+    invoke-direct {p2, p0, p8, p1, v3}, Lcom/google/android/exoplayer2/MediaSourceList;-><init>(Lcom/google/android/exoplayer2/MediaSourceList$MediaSourceListInfoRefreshListener;Lcom/google/android/exoplayer2/analytics/AnalyticsCollector;Landroid/os/Handler;Lcom/google/android/exoplayer2/analytics/PlayerId;)V
 
-    iput-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaSourceList:Lcom/google/android/exoplayer2/MediaSourceList;
+    iput-object p2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaSourceList:Lcom/google/android/exoplayer2/MediaSourceList;
 
-    new-instance v1, Landroid/os/HandlerThread;
+    new-instance p1, Landroid/os/HandlerThread;
 
-    const-string v2, "ExoPlayer:Playback"
+    const-string p2, "ExoPlayer:Playback"
 
-    const/16 v3, -0x10
+    const/16 p3, -0x10
 
-    invoke-direct {v1, v2, v3}, Landroid/os/HandlerThread;-><init>(Ljava/lang/String;I)V
+    invoke-direct {p1, p2, p3}, Landroid/os/HandlerThread;-><init>(Ljava/lang/String;I)V
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->internalPlaybackThread:Landroid/os/HandlerThread;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->internalPlaybackThread:Landroid/os/HandlerThread;
 
-    invoke-virtual {v1}, Ljava/lang/Thread;->start()V
+    invoke-virtual {p1}, Ljava/lang/Thread;->start()V
 
-    invoke-virtual {v1}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
+    invoke-virtual {p1}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
 
-    move-result-object v1
+    move-result-object p1
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackLooper:Landroid/os/Looper;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackLooper:Landroid/os/Looper;
 
-    invoke-interface {v7, v1, p0}, Lcom/google/android/exoplayer2/util/Clock;->createHandler(Landroid/os/Looper;Landroid/os/Handler$Callback;)Lcom/google/android/exoplayer2/util/HandlerWrapper;
+    invoke-interface {v2, p1, p0}, Lcom/google/android/exoplayer2/util/Clock;->createHandler(Landroid/os/Looper;Landroid/os/Handler$Callback;)Lcom/google/android/exoplayer2/util/HandlerWrapper;
 
-    move-result-object v1
+    move-result-object p1
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handler:Lcom/google/android/exoplayer2/util/HandlerWrapper;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handler:Lcom/google/android/exoplayer2/util/HandlerWrapper;
 
     return-void
 .end method
@@ -596,7 +578,7 @@
 
     move-result-wide v1
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePeriods()V
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePeriods()V
 
     iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
@@ -610,7 +592,7 @@
 
     if-ne v3, v6, :cond_0
 
-    goto/16 :goto_11
+    goto/16 :goto_12
 
     :cond_0
     iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
@@ -632,7 +614,7 @@
 
     invoke-static {v9}, Lcom/google/android/exoplayer2/util/TraceUtil;->beginSection(Ljava/lang/String;)V
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePlaybackPositions()V
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePlaybackPositions()V
 
     iget-boolean v9, v3, Lcom/google/android/exoplayer2/MediaPeriodHolder;->prepared:Z
 
@@ -640,7 +622,7 @@
 
     const/4 v12, 0x0
 
-    if-eqz v9, :cond_a
+    if-eqz v9, :cond_b
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
@@ -673,7 +655,7 @@
 
     array-length v11, v10
 
-    if-ge v7, v11, :cond_b
+    if-ge v7, v11, :cond_a
 
     aget-object v10, v10, v7
 
@@ -683,9 +665,13 @@
 
     if-nez v11, :cond_2
 
+    move v15, v5
+
     goto :goto_7
 
     :cond_2
+    move v15, v5
+
     iget-wide v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
 
     invoke-interface {v10, v4, v5, v13, v14}, Lcom/google/android/exoplayer2/Renderer;->render(JJ)V
@@ -698,7 +684,7 @@
 
     if-eqz v4, :cond_3
 
-    const/4 v8, 0x1
+    move v8, v15
 
     goto :goto_1
 
@@ -716,7 +702,7 @@
 
     if-eq v4, v5, :cond_4
 
-    const/4 v4, 0x1
+    move v4, v15
 
     goto :goto_2
 
@@ -732,7 +718,7 @@
 
     if-eqz v5, :cond_5
 
-    const/4 v5, 0x1
+    move v5, v15
 
     goto :goto_3
 
@@ -765,14 +751,14 @@
 
     :cond_7
     :goto_4
-    const/4 v4, 0x1
+    move v4, v15
 
     :goto_5
     if-eqz v9, :cond_8
 
     if-eqz v4, :cond_8
 
-    const/4 v9, 0x1
+    move v9, v15
 
     goto :goto_6
 
@@ -788,20 +774,27 @@
     :goto_7
     add-int/lit8 v7, v7, 0x1
 
-    const/4 v5, 0x1
+    move v5, v15
 
     goto :goto_0
 
     :cond_a
+    move v15, v5
+
+    goto :goto_8
+
+    :cond_b
+    move v15, v5
+
     iget-object v4, v3, Lcom/google/android/exoplayer2/MediaPeriodHolder;->mediaPeriod:Lcom/google/android/exoplayer2/source/MediaPeriod;
 
     invoke-interface {v4}, Lcom/google/android/exoplayer2/source/MediaPeriod;->maybeThrowPrepareError()V
 
-    const/4 v8, 0x1
+    move v8, v15
 
-    const/4 v9, 0x1
+    move v9, v8
 
-    :cond_b
+    :goto_8
     iget-object v4, v3, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
     iget-wide v4, v4, Lcom/google/android/exoplayer2/MediaPeriodInfo;->durationUs:J
@@ -827,14 +820,14 @@
     if-gtz v4, :cond_d
 
     :cond_c
-    const/4 v4, 0x1
+    move v4, v15
 
-    goto :goto_8
+    goto :goto_9
 
     :cond_d
     move v4, v12
 
-    :goto_8
+    :goto_9
     if-eqz v4, :cond_e
 
     iget-boolean v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingPauseAtEndOfPeriod:Z
@@ -864,18 +857,18 @@
 
     invoke-direct {v0, v6}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setState(I)V
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->stopRenderers()V
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->stopRenderers()V
 
-    goto :goto_9
+    goto :goto_a
 
     :cond_f
     iget-object v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     iget v4, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    const/4 v7, 0x2
+    const/4 v11, 0x2
 
-    if-ne v4, v7, :cond_10
+    if-ne v4, v11, :cond_10
 
     invoke-direct {v0, v9}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shouldTransitionToReadyState(Z)Z
 
@@ -889,15 +882,15 @@
 
     iput-object v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingRecoverableRendererError:Lcom/google/android/exoplayer2/ExoPlaybackException;
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shouldPlayWhenReady()Z
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shouldPlayWhenReady()Z
 
     move-result v4
 
     if-eqz v4, :cond_14
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->startRenderers()V
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->startRenderers()V
 
-    goto :goto_9
+    goto :goto_a
 
     :cond_10
     iget-object v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
@@ -910,54 +903,54 @@
 
     if-nez v4, :cond_11
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isTimelineReady()Z
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isTimelineReady()Z
 
     move-result v4
 
     if-eqz v4, :cond_12
 
-    goto :goto_9
+    goto :goto_a
 
     :cond_11
     if-nez v9, :cond_14
 
     :cond_12
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shouldPlayWhenReady()Z
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shouldPlayWhenReady()Z
 
     move-result v4
 
     iput-boolean v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isRebuffering:Z
 
-    const/4 v4, 0x2
+    const/4 v11, 0x2
 
-    invoke-direct {v0, v4}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setState(I)V
+    invoke-direct {v0, v11}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setState(I)V
 
     iget-boolean v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isRebuffering:Z
 
     if-eqz v4, :cond_13
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->notifyTrackSelectionRebuffer()V
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->notifyTrackSelectionRebuffer()V
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->livePlaybackSpeedControl:Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;
 
     invoke-interface {v4}, Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;->notifyRebuffer()V
 
     :cond_13
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->stopRenderers()V
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->stopRenderers()V
 
     :cond_14
-    :goto_9
+    :goto_a
     iget-object v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     iget v4, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    const/4 v7, 0x2
+    const/4 v11, 0x2
 
-    if-ne v4, v7, :cond_19
+    if-ne v4, v11, :cond_19
 
     move v4, v12
 
-    :goto_a
+    :goto_b
     iget-object v7, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
 
     array-length v8, v7
@@ -995,7 +988,7 @@
     :cond_15
     add-int/lit8 v4, v4, 0x1
 
-    goto :goto_a
+    goto :goto_b
 
     :cond_16
     iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
@@ -1012,7 +1005,7 @@
 
     if-gez v3, :cond_19
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isLoadingPossible()Z
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isLoadingPossible()Z
 
     move-result v3
 
@@ -1032,7 +1025,7 @@
 
     iput-wide v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackMaybeBecameStuckAtMs:J
 
-    goto :goto_b
+    goto :goto_c
 
     :cond_17
     iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->clock:Lcom/google/android/exoplayer2/util/Clock;
@@ -1051,7 +1044,7 @@
 
     if-gez v3, :cond_18
 
-    goto :goto_b
+    goto :goto_c
 
     :cond_18
     new-instance v0, Ljava/lang/IllegalStateException;
@@ -1065,7 +1058,7 @@
     :cond_19
     iput-wide v13, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackMaybeBecameStuckAtMs:J
 
-    :goto_b
+    :goto_c
     iget-boolean v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->offloadSchedulingEnabled:Z
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
@@ -1081,7 +1074,7 @@
     iput-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     :cond_1a
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shouldPlayWhenReady()Z
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shouldPlayWhenReady()Z
 
     move-result v3
 
@@ -1093,36 +1086,34 @@
 
     if-eq v3, v5, :cond_1b
 
-    goto :goto_d
-
-    :cond_1b
-    :goto_c
-    const-wide/16 v3, 0xa
-
     goto :goto_e
 
-    :cond_1c
+    :cond_1b
     :goto_d
+    const-wide/16 v3, 0xa
+
+    goto :goto_f
+
+    :cond_1c
+    :goto_e
     iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     iget v3, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    const/4 v4, 0x2
+    const/4 v11, 0x2
 
-    if-ne v3, v4, :cond_1d
+    if-ne v3, v11, :cond_1d
 
-    goto :goto_c
+    goto :goto_d
 
-    :goto_e
+    :goto_f
     invoke-direct {v0, v1, v2, v3, v4}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->maybeScheduleWakeup(JJ)Z
 
     move-result v1
 
-    const/4 v2, 0x1
+    xor-int/2addr v1, v15
 
-    xor-int/2addr v1, v2
-
-    goto :goto_10
+    goto :goto_11
 
     :cond_1d
     iget v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->enabledRendererCount:I
@@ -1135,19 +1126,19 @@
 
     invoke-direct {v0, v1, v2, v3, v4}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->scheduleNextWork(JJ)V
 
-    goto :goto_f
+    goto :goto_10
 
     :cond_1e
     iget-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handler:Lcom/google/android/exoplayer2/util/HandlerWrapper;
 
-    const/4 v2, 0x2
+    const/4 v11, 0x2
 
-    invoke-interface {v1, v2}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->removeMessages(I)V
-
-    :goto_f
-    move v1, v12
+    invoke-interface {v1, v11}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->removeMessages(I)V
 
     :goto_10
+    move v1, v12
+
+    :goto_11
     iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     iget-boolean v3, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->sleepingForOffload:Z
@@ -1168,170 +1159,161 @@
     return-void
 
     :cond_20
-    :goto_11
+    :goto_12
     iget-object v0, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handler:Lcom/google/android/exoplayer2/util/HandlerWrapper;
 
-    const/4 v1, 0x2
+    const/4 v11, 0x2
 
-    invoke-interface {v0, v1}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->removeMessages(I)V
+    invoke-interface {v0, v11}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->removeMessages(I)V
 
     return-void
 .end method
 
 .method private enableRenderer(IZ)V
-    .locals 17
+    .locals 14
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/ExoPlaybackException;
         }
     .end annotation
 
-    move-object/from16 v0, p0
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
 
-    iget-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
-
-    aget-object v1, v1, p1
+    aget-object v1, v0, p1
 
     invoke-static {v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isRendererEnabled(Lcom/google/android/exoplayer2/Renderer;)Z
 
-    move-result v2
+    move-result v0
 
-    if-eqz v2, :cond_0
+    if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
-    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getReadingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getReadingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+
+    move-result-object v0
+
+    iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
 
     move-result-object v2
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    const/4 v3, 0x0
 
-    invoke-virtual {v3}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+    const/4 v4, 0x1
 
-    move-result-object v3
+    if-ne v0, v2, :cond_1
 
-    const/4 v4, 0x0
-
-    const/4 v5, 0x1
-
-    if-ne v2, v3, :cond_1
-
-    move v9, v5
+    move v8, v4
 
     goto :goto_0
 
     :cond_1
-    move v9, v4
+    move v8, v3
 
     :goto_0
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getTrackSelectorResult()Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getTrackSelectorResult()Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
-    move-result-object v3
+    move-result-object v2
 
-    iget-object v6, v3, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->rendererConfigurations:[Lcom/google/android/exoplayer2/RendererConfiguration;
+    iget-object v5, v2, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->rendererConfigurations:[Lcom/google/android/exoplayer2/RendererConfiguration;
 
-    aget-object v6, v6, p1
+    aget-object v5, v5, p1
 
-    iget-object v3, v3, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->selections:[Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;
+    iget-object v2, v2, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->selections:[Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;
 
-    aget-object v3, v3, p1
+    aget-object v2, v2, p1
 
-    invoke-static {v3}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getFormats(Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;)[Lcom/google/android/exoplayer2/Format;
+    invoke-static {v2}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getFormats(Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;)[Lcom/google/android/exoplayer2/Format;
 
-    move-result-object v7
+    move-result-object v2
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shouldPlayWhenReady()Z
+    invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shouldPlayWhenReady()Z
 
-    move-result v3
+    move-result v6
 
-    if-eqz v3, :cond_2
+    if-eqz v6, :cond_2
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v6, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget v3, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    iget v6, v6, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    const/4 v8, 0x3
+    const/4 v7, 0x3
 
-    if-ne v3, v8, :cond_2
+    if-ne v6, v7, :cond_2
 
-    move v14, v5
+    move v13, v4
 
     goto :goto_1
 
     :cond_2
-    move v14, v4
+    move v13, v3
 
     :goto_1
     if-nez p2, :cond_3
 
-    if-eqz v14, :cond_3
+    if-eqz v13, :cond_3
 
-    move v8, v5
+    move v7, v4
 
     goto :goto_2
 
     :cond_3
-    move v8, v4
+    move v7, v3
 
     :goto_2
-    iget v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->enabledRendererCount:I
+    iget v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->enabledRendererCount:I
 
-    add-int/2addr v3, v5
+    add-int/2addr v3, v4
 
-    iput v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->enabledRendererCount:I
+    iput v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->enabledRendererCount:I
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderersToReset:Ljava/util/Set;
+    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderersToReset:Ljava/util/Set;
 
     invoke-interface {v3, v1}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
 
-    iget-object v3, v2, Lcom/google/android/exoplayer2/MediaPeriodHolder;->sampleStreams:[Lcom/google/android/exoplayer2/source/SampleStream;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->sampleStreams:[Lcom/google/android/exoplayer2/source/SampleStream;
 
-    aget-object v5, v3, p1
+    aget-object v4, v3, p1
 
-    iget-wide v10, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
+    move-object v3, v2
 
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getStartPositionRendererTime()J
+    move-object v2, v5
 
-    move-result-wide v12
+    iget-wide v5, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
 
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getRendererOffset()J
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getStartPositionRendererTime()J
 
-    move-result-wide v15
+    move-result-wide v9
 
-    move-object v2, v1
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getRendererOffset()J
 
-    move-object v3, v6
+    move-result-wide v11
 
-    move-object v4, v7
+    invoke-interface/range {v1 .. v12}, Lcom/google/android/exoplayer2/Renderer;->enable(Lcom/google/android/exoplayer2/RendererConfiguration;[Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/source/SampleStream;JZZJJ)V
 
-    move-wide v6, v10
+    new-instance v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$1;
 
-    move-wide v10, v12
+    invoke-direct {v0, p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$1;-><init>(Lcom/google/android/exoplayer2/ExoPlayerImplInternal;)V
 
-    move-wide v12, v15
+    const/16 v2, 0xb
 
-    invoke-interface/range {v2 .. v13}, Lcom/google/android/exoplayer2/Renderer;->enable(Lcom/google/android/exoplayer2/RendererConfiguration;[Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/source/SampleStream;JZZJJ)V
+    invoke-interface {v1, v2, v0}, Lcom/google/android/exoplayer2/PlayerMessage$Target;->handleMessage(ILjava/lang/Object;)V
 
-    new-instance v2, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$1;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
 
-    invoke-direct {v2, v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$1;-><init>(Lcom/google/android/exoplayer2/ExoPlayerImplInternal;)V
+    invoke-virtual {p0, v1}, Lcom/google/android/exoplayer2/DefaultMediaClock;->onRendererEnabled(Lcom/google/android/exoplayer2/Renderer;)V
 
-    const/16 v3, 0xb
-
-    invoke-interface {v1, v3, v2}, Lcom/google/android/exoplayer2/PlayerMessage$Target;->handleMessage(ILjava/lang/Object;)V
-
-    iget-object v0, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
-
-    invoke-virtual {v0, v1}, Lcom/google/android/exoplayer2/DefaultMediaClock;->onRendererEnabled(Lcom/google/android/exoplayer2/Renderer;)V
-
-    if-eqz v14, :cond_4
+    if-eqz v13, :cond_4
 
     invoke-interface {v1}, Lcom/google/android/exoplayer2/Renderer;->start()V
 
     :cond_4
+    :goto_3
     return-void
 .end method
 
@@ -1543,14 +1525,13 @@
 
     move-result-object p0
 
-    goto :goto_2
+    return-object p0
 
     :cond_3
     invoke-static {}, Lcom/google/common/collect/ImmutableList;->of()Lcom/google/common/collect/ImmutableList;
 
     move-result-object p0
 
-    :goto_2
     return-object p0
 .end method
 
@@ -1826,47 +1807,47 @@
 
     invoke-virtual/range {v3 .. v8}, Lcom/google/android/exoplayer2/Timeline;->getPeriodPositionUs(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IJ)Landroid/util/Pair;
 
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+
+    iget-object v4, p1, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    invoke-virtual {v0, v3, v4, v1, v2}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->resolveMediaPeriodIdForAdsAfterPeriodPositionChange(Lcom/google/android/exoplayer2/Timeline;Ljava/lang/Object;J)Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+
     move-result-object v0
 
-    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget-object p1, p1, Landroid/util/Pair;->second:Ljava/lang/Object;
 
-    iget-object v4, v0, Landroid/util/Pair;->first:Ljava/lang/Object;
+    check-cast p1, Ljava/lang/Long;
 
-    invoke-virtual {v3, p1, v4, v1, v2}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->resolveMediaPeriodIdForAdsAfterPeriodPositionChange(Lcom/google/android/exoplayer2/Timeline;Ljava/lang/Object;J)Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
-
-    move-result-object v3
-
-    iget-object v0, v0, Landroid/util/Pair;->second:Ljava/lang/Object;
-
-    check-cast v0, Ljava/lang/Long;
-
-    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
 
     move-result-wide v4
 
-    invoke-virtual {v3}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->isAd()Z
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->isAd()Z
 
-    move-result v0
+    move-result p1
 
-    if-eqz v0, :cond_2
+    if-eqz p1, :cond_2
 
-    iget-object v0, v3, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
+    iget-object p1, v0, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
     iget-object v4, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    invoke-virtual {p1, v0, v4}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+    invoke-virtual {v3, p1, v4}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
 
-    iget p1, v3, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adIndexInAdGroup:I
+    iget p1, v0, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adIndexInAdGroup:I
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
+    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    iget v4, v3, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adGroupIndex:I
+    iget v4, v0, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adGroupIndex:I
 
-    invoke-virtual {v0, v4}, Lcom/google/android/exoplayer2/Timeline$Period;->getFirstAdIndexToPlay(I)I
+    invoke-virtual {v3, v4}, Lcom/google/android/exoplayer2/Timeline$Period;->getFirstAdIndexToPlay(I)I
 
-    move-result v0
+    move-result v3
 
-    if-ne p1, v0, :cond_1
+    if-ne p1, v3, :cond_1
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
@@ -1882,7 +1863,7 @@
 
     move-result-object p0
 
-    invoke-static {v3, p0}, Landroid/util/Pair;->create(Ljava/lang/Object;Ljava/lang/Object;)Landroid/util/Pair;
+    invoke-static {v0, p0}, Landroid/util/Pair;->create(Ljava/lang/Object;Ljava/lang/Object;)Landroid/util/Pair;
 
     move-result-object p0
 
@@ -2101,152 +2082,170 @@
 .end method
 
 .method private handleMediaSourceListInfoRefreshed(Lcom/google/android/exoplayer2/Timeline;Z)V
-    .locals 24
+    .locals 22
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/ExoPlaybackException;
         }
     .end annotation
 
-    move-object/from16 v11, p0
+    move-object/from16 v1, p0
 
-    move-object/from16 v12, p1
+    iget-object v3, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v2, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v4, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingInitialSeekPosition:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;
 
-    iget-object v3, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingInitialSeekPosition:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;
+    iget-object v5, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    iget-object v4, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget v6, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->repeatMode:I
 
-    iget v5, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->repeatMode:I
+    iget-boolean v7, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shuffleModeEnabled:Z
 
-    iget-boolean v6, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shuffleModeEnabled:Z
+    iget-object v8, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->window:Lcom/google/android/exoplayer2/Timeline$Window;
 
-    iget-object v7, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->window:Lcom/google/android/exoplayer2/Timeline$Window;
+    iget-object v9, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    iget-object v8, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
+    move-object/from16 v2, p1
 
-    move-object/from16 v1, p1
+    invoke-static/range {v2 .. v9}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolvePositionForPlaylistChange(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/PlaybackInfo;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;Lcom/google/android/exoplayer2/MediaPeriodQueue;IZLcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;
 
-    invoke-static/range {v1 .. v8}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolvePositionForPlaylistChange(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/PlaybackInfo;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;Lcom/google/android/exoplayer2/MediaPeriodQueue;IZLcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;
+    move-result-object v8
 
-    move-result-object v7
+    iget-object v9, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-object v8, v7, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-wide v10, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->requestedContentPositionUs:J
 
-    iget-wide v9, v7, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->requestedContentPositionUs:J
+    iget-boolean v0, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->forceBufferingState:Z
 
-    iget-boolean v0, v7, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->forceBufferingState:Z
+    iget-wide v12, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->periodPositionUs:J
 
-    iget-wide v13, v7, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->periodPositionUs:J
+    iget-object v2, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v2, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    invoke-virtual {v2, v9}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->equals(Ljava/lang/Object;)Z
 
-    invoke-virtual {v1, v8}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->equals(Ljava/lang/Object;)Z
+    move-result v2
 
-    move-result v1
+    const/4 v14, 0x1
 
-    const/4 v15, 0x1
+    const/4 v15, 0x0
 
-    const/4 v5, 0x0
+    if-eqz v2, :cond_1
 
-    if-eqz v1, :cond_1
+    iget-object v2, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-wide v2, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    iget-wide v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+    cmp-long v2, v12, v2
 
-    cmp-long v1, v13, v1
-
-    if-eqz v1, :cond_0
+    if-eqz v2, :cond_0
 
     goto :goto_0
 
     :cond_0
-    move/from16 v16, v5
+    move/from16 v16, v15
 
     goto :goto_1
 
     :cond_1
     :goto_0
-    move/from16 v16, v15
+    move/from16 v16, v14
 
     :goto_1
-    const/4 v6, 0x0
+    const/4 v2, 0x0
 
     const/16 v17, 0x3
+
+    const/4 v3, -0x1
 
     const-wide v18, -0x7fffffffffffffffL    # -4.9E-324
 
     const/4 v4, 0x4
 
     :try_start_0
-    iget-boolean v1, v7, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->endPlayback:Z
+    iget-boolean v5, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->endPlayback:Z
 
-    if-eqz v1, :cond_3
+    if-eqz v5, :cond_3
 
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v5, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    iget v5, v5, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    if-eq v1, v15, :cond_2
+    if-eq v5, v14, :cond_2
 
-    invoke-direct {v11, v4}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setState(I)V
+    invoke-direct {v1, v4}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setState(I)V
 
     goto :goto_2
 
     :catchall_0
     move-exception v0
 
-    move/from16 v20, v4
+    move v14, v3
 
-    move v15, v5
+    move/from16 v21, v4
 
-    goto/16 :goto_8
+    move-object v3, v9
+
+    move-wide v9, v10
+
+    move-object/from16 v11, p1
+
+    goto/16 :goto_d
 
     :cond_2
     :goto_2
-    invoke-direct {v11, v5, v5, v5, v15}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetInternal(ZZZZ)V
+    invoke-direct {v1, v15, v15, v15, v14}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetInternal(ZZZZ)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     :cond_3
     if-nez v16, :cond_4
 
+    move-object v5, v2
+
     :try_start_1
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget-object v2, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
     :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_3
+    .catchall {:try_start_1 .. :try_end_1} :catchall_5
+
+    move v7, v4
+
+    move-object v6, v5
 
     :try_start_2
-    iget-wide v3, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
-
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getMaxRendererReadPositionUs()J
-
-    move-result-wide v21
+    iget-wide v4, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
     :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_4
 
-    move-object/from16 v2, p1
+    move-object/from16 v20, v6
 
-    const/4 v15, -0x1
-
-    const/16 v20, 0x4
-
-    move v15, v5
-
-    move-wide/from16 v5, v21
+    move/from16 v21, v7
 
     :try_start_3
-    invoke-virtual/range {v1 .. v6}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->updateQueuedPeriods(Lcom/google/android/exoplayer2/Timeline;JJ)Z
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getMaxRendererReadPositionUs()J
+
+    move-result-wide v6
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_3
+
+    move v14, v3
+
+    move-object/from16 v3, p1
+
+    :try_start_4
+    invoke-virtual/range {v2 .. v7}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->updateQueuedPeriods(Lcom/google/android/exoplayer2/Timeline;JJ)Z
 
     move-result v0
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_2
+
+    move-object v2, v3
 
     if-nez v0, :cond_7
 
-    invoke-direct {v11, v15}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->seekToCurrentPosition(Z)V
+    :try_start_5
+    invoke-direct {v1, v15}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->seekToCurrentPosition(Z)V
 
     goto :goto_5
 
@@ -2254,365 +2253,400 @@
     move-exception v0
 
     :goto_3
-    const/4 v6, 0x0
+    move-object v3, v9
 
-    goto/16 :goto_8
+    move-wide v9, v10
+
+    move-object v11, v2
+
+    goto/16 :goto_d
 
     :catchall_2
     move-exception v0
 
-    move v15, v5
-
-    const/16 v20, 0x4
+    move-object v2, v3
 
     goto :goto_3
 
     :catchall_3
     move-exception v0
 
-    move/from16 v20, v4
+    move-object/from16 v2, p1
 
-    move v15, v5
+    move v14, v3
+
+    goto :goto_3
+
+    :catchall_4
+    move-exception v0
+
+    move-object/from16 v2, p1
+
+    move v14, v3
+
+    move/from16 v21, v7
+
+    goto :goto_3
+
+    :catchall_5
+    move-exception v0
+
+    move-object/from16 v2, p1
+
+    move v14, v3
+
+    move/from16 v21, v4
 
     goto :goto_3
 
     :cond_4
-    move/from16 v20, v4
+    move-object/from16 v2, p1
 
-    move v15, v5
+    move v14, v3
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
+    move/from16 v21, v4
 
-    move-result v1
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
-    if-nez v1, :cond_7
+    move-result v3
 
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    if-nez v3, :cond_7
 
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+    iget-object v3, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    move-result-object v1
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+
+    move-result-object v3
 
     :goto_4
-    if-eqz v1, :cond_6
+    if-eqz v3, :cond_6
 
-    iget-object v2, v1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
+    iget-object v4, v3, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
-    iget-object v2, v2, Lcom/google/android/exoplayer2/MediaPeriodInfo;->id:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v4, v4, Lcom/google/android/exoplayer2/MediaPeriodInfo;->id:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    invoke-virtual {v2, v8}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v9}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->equals(Ljava/lang/Object;)Z
 
-    move-result v2
+    move-result v4
 
-    if-eqz v2, :cond_5
+    if-eqz v4, :cond_5
 
-    iget-object v2, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget-object v4, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    iget-object v3, v1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
+    iget-object v5, v3, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
-    invoke-virtual {v2, v12, v3}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getUpdatedMediaPeriodInfo(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/MediaPeriodInfo;)Lcom/google/android/exoplayer2/MediaPeriodInfo;
+    invoke-virtual {v4, v2, v5}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getUpdatedMediaPeriodInfo(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/MediaPeriodInfo;)Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
-    move-result-object v2
+    move-result-object v4
 
-    iput-object v2, v1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
+    iput-object v4, v3, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->updateClipping()V
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->updateClipping()V
 
     :cond_5
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getNext()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getNext()Lcom/google/android/exoplayer2/MediaPeriodHolder;
 
-    move-result-object v1
+    move-result-object v3
 
     goto :goto_4
 
     :cond_6
-    invoke-direct {v11, v8, v13, v14, v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->seekToPeriodPosition(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JZ)J
+    invoke-direct {v1, v9, v12, v13, v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->seekToPeriodPosition(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JZ)J
 
-    move-result-wide v0
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
-
-    move-wide v13, v0
+    move-result-wide v12
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
     :cond_7
     :goto_5
-    iget-object v0, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
     iget-object v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-boolean v0, v7, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->setTargetLiveOffset:Z
+    iget-boolean v0, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->setTargetLiveOffset:Z
 
     if-eqz v0, :cond_8
 
-    move-wide v6, v13
+    move-wide v6, v12
 
-    goto :goto_6
+    :goto_6
+    move-object v3, v9
+
+    goto :goto_7
 
     :cond_8
     move-wide/from16 v6, v18
 
-    :goto_6
-    move-object/from16 v1, p0
+    goto :goto_6
 
-    move-object/from16 v2, p1
-
-    move-object v3, v8
-
+    :goto_7
     invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePlaybackSpeedSettingsForNewPeriod(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;J)V
 
-    if-nez v16, :cond_9
+    if-nez v16, :cond_a
 
-    iget-object v0, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-wide v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    cmp-long v0, v9, v0
+    cmp-long v0, v10, v4
 
-    if-eqz v0, :cond_c
+    if-eqz v0, :cond_9
+
+    goto :goto_8
 
     :cond_9
-    iget-object v0, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    move-object v11, v2
 
-    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    goto :goto_c
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
+    :cond_a
+    :goto_8
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+
+    iget-object v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+
+    iget-object v4, v4, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    if-eqz v16, :cond_a
+    if-eqz v16, :cond_b
 
-    if-eqz p2, :cond_a
+    if-eqz p2, :cond_b
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
-    move-result v2
+    move-result v5
 
-    if-nez v2, :cond_a
+    if-nez v5, :cond_b
 
-    iget-object v2, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
+    iget-object v5, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    invoke-virtual {v0, v1, v2}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+    invoke-virtual {v0, v4, v5}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
 
     move-result-object v0
 
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/Timeline$Period;->isPlaceholder:Z
 
-    if-nez v0, :cond_a
+    if-nez v0, :cond_b
 
-    const/16 v23, 0x1
+    const/4 v9, 0x1
 
-    goto :goto_7
+    goto :goto_9
 
-    :cond_a
-    move/from16 v23, v15
+    :cond_b
+    move v9, v15
 
-    :goto_7
-    iget-object v0, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    :goto_9
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-wide v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    iget-wide v7, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
-    invoke-virtual {v12, v1}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+    invoke-virtual {v2, v4}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
 
     move-result v0
 
-    const/4 v1, -0x1
+    if-ne v0, v14, :cond_c
 
-    if-ne v0, v1, :cond_b
+    move-wide v5, v10
 
-    move/from16 v17, v20
+    move/from16 v10, v21
 
-    :cond_b
-    move-object/from16 v1, p0
+    :goto_a
+    move-object v11, v2
 
-    move-object v2, v8
+    move-object v2, v3
 
-    move-wide v3, v13
+    move-wide v3, v12
 
-    move-wide v7, v5
+    goto :goto_b
 
-    move-wide v5, v9
-
-    move/from16 v9, v23
+    :cond_c
+    move-wide v5, v10
 
     move/from16 v10, v17
 
+    goto :goto_a
+
+    :goto_b
     invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handlePositionDiscontinuity(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJZI)Lcom/google/android/exoplayer2/PlaybackInfo;
 
     move-result-object v0
 
-    iput-object v0, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    :cond_c
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetPendingPauseAtEndOfPeriod()V
+    :goto_c
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetPendingPauseAtEndOfPeriod()V
 
-    iget-object v0, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    invoke-direct {v11, v12, v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolvePendingMessagePositions(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/Timeline;)V
+    invoke-direct {v1, v11, v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolvePendingMessagePositions(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/Timeline;)V
 
-    iget-object v0, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    invoke-virtual {v0, v12}, Lcom/google/android/exoplayer2/PlaybackInfo;->copyWithTimeline(Lcom/google/android/exoplayer2/Timeline;)Lcom/google/android/exoplayer2/PlaybackInfo;
+    invoke-virtual {v0, v11}, Lcom/google/android/exoplayer2/PlaybackInfo;->copyWithTimeline(Lcom/google/android/exoplayer2/Timeline;)Lcom/google/android/exoplayer2/PlaybackInfo;
 
     move-result-object v0
 
-    iput-object v0, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
+    invoke-virtual {v11}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
     move-result v0
 
     if-nez v0, :cond_d
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
-    iput-object v6, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingInitialSeekPosition:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;
+    iput-object v5, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingInitialSeekPosition:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;
 
     :cond_d
-    invoke-direct {v11, v15}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handleLoadingMediaPeriodChanged(Z)V
+    invoke-direct {v1, v15}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handleLoadingMediaPeriodChanged(Z)V
 
     return-void
 
-    :goto_8
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    :goto_d
+    iget-object v2, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v4, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v4, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget-object v5, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v5, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-boolean v1, v7, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->setTargetLiveOffset:Z
+    iget-boolean v2, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;->setTargetLiveOffset:Z
 
-    if-eqz v1, :cond_e
+    if-eqz v2, :cond_e
 
-    move-wide/from16 v18, v13
+    move-wide v6, v12
+
+    :goto_e
+    move-object v2, v11
+
+    goto :goto_f
 
     :cond_e
-    move-object/from16 v1, p0
-
-    move-object/from16 v2, p1
-
-    move-object v3, v8
-
-    move-object v15, v6
-
     move-wide/from16 v6, v18
 
+    goto :goto_e
+
+    :goto_f
     invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePlaybackSpeedSettingsForNewPeriod(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;J)V
+
+    move-object v11, v2
 
     if-nez v16, :cond_f
 
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v2, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-wide v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    iget-wide v4, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    cmp-long v1, v9, v1
+    cmp-long v2, v9, v4
 
-    if-eqz v1, :cond_12
+    if-eqz v2, :cond_12
 
     :cond_f
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v2, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v2, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v4, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-object v2, v2, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
+    iget-object v4, v4, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v2, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
     if-eqz v16, :cond_10
 
     if-eqz p2, :cond_10
 
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
-    move-result v3
+    move-result v5
 
-    if-nez v3, :cond_10
+    if-nez v5, :cond_10
 
-    iget-object v3, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
+    iget-object v5, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    invoke-virtual {v1, v2, v3}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+    invoke-virtual {v2, v4, v5}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
 
-    move-result-object v1
+    move-result-object v2
 
-    iget-boolean v1, v1, Lcom/google/android/exoplayer2/Timeline$Period;->isPlaceholder:Z
+    iget-boolean v2, v2, Lcom/google/android/exoplayer2/Timeline$Period;->isPlaceholder:Z
 
-    if-nez v1, :cond_10
-
-    const/16 v23, 0x1
-
-    goto :goto_9
-
-    :cond_10
-    const/16 v23, 0x0
-
-    :goto_9
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
-
-    iget-wide v5, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
-
-    invoke-virtual {v12, v2}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
-
-    move-result v1
-
-    const/4 v2, -0x1
-
-    if-ne v1, v2, :cond_11
-
-    move/from16 v17, v20
-
-    :cond_11
-    move-object/from16 v1, p0
-
-    move-object v2, v8
-
-    move-wide v3, v13
-
-    move-wide v7, v5
+    if-nez v2, :cond_10
 
     move-wide v5, v9
 
-    move/from16 v9, v23
+    const/4 v9, 0x1
 
+    goto :goto_10
+
+    :cond_10
+    move-wide v5, v9
+
+    move v9, v15
+
+    :goto_10
+    iget-object v2, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+
+    iget-wide v7, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+
+    invoke-virtual {v11, v4}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+
+    move-result v2
+
+    if-ne v2, v14, :cond_11
+
+    move/from16 v10, v21
+
+    :goto_11
+    move-object v2, v3
+
+    move-wide v3, v12
+
+    goto :goto_12
+
+    :cond_11
     move/from16 v10, v17
 
+    goto :goto_11
+
+    :goto_12
     invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handlePositionDiscontinuity(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJZI)Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-object v1
+    move-result-object v2
 
-    iput-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object v2, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     :cond_12
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetPendingPauseAtEndOfPeriod()V
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetPendingPauseAtEndOfPeriod()V
 
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v2, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v2, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    invoke-direct {v11, v12, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolvePendingMessagePositions(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/Timeline;)V
+    invoke-direct {v1, v11, v2}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolvePendingMessagePositions(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/Timeline;)V
 
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v2, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    invoke-virtual {v1, v12}, Lcom/google/android/exoplayer2/PlaybackInfo;->copyWithTimeline(Lcom/google/android/exoplayer2/Timeline;)Lcom/google/android/exoplayer2/PlaybackInfo;
+    invoke-virtual {v2, v11}, Lcom/google/android/exoplayer2/PlaybackInfo;->copyWithTimeline(Lcom/google/android/exoplayer2/Timeline;)Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-object v1
+    move-result-object v2
 
-    iput-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object v2, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
+    invoke-virtual {v11}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
-    move-result v1
+    move-result v2
 
-    if-nez v1, :cond_13
+    if-nez v2, :cond_13
 
-    iput-object v15, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingInitialSeekPosition:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;
+    const/4 v5, 0x0
+
+    iput-object v5, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingInitialSeekPosition:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;
 
     :cond_13
-    const/4 v1, 0x0
-
-    invoke-direct {v11, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handleLoadingMediaPeriodChanged(Z)V
+    invoke-direct {v1, v15}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handleLoadingMediaPeriodChanged(Z)V
 
     throw v0
 .end method
@@ -2688,7 +2722,7 @@
 
     iget-object p1, p1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
-    iget-wide v7, p1, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
+    iget-wide v3, p1, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
 
     iget-wide v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
@@ -2696,18 +2730,23 @@
 
     const/4 v10, 0x5
 
-    move-object v1, p0
+    move-wide v7, v3
 
-    move-wide v3, v7
+    move-object v1, p0
 
     invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handlePositionDiscontinuity(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJZI)Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object p0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+
+    goto :goto_0
 
     :cond_1
-    invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->maybeContinueLoading()V
+    move-object v1, p0
+
+    :goto_0
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->maybeContinueLoading()V
 
     return-void
 .end method
@@ -2798,192 +2837,176 @@
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
 
-    move-object v0, p0
-
-    move-object v1, p1
-
     move-wide/from16 v4, p4
 
-    iget-boolean v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->deliverPendingMessageAtStartPositionRequired:Z
+    iget-boolean v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->deliverPendingMessageAtStartPositionRequired:Z
 
-    if-nez v2, :cond_1
+    if-nez v0, :cond_1
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-wide v2, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+    iget-wide v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    cmp-long v2, p2, v2
+    cmp-long v0, p2, v0
 
-    if-nez v2, :cond_1
+    if-nez v0, :cond_1
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v2, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    invoke-virtual {p1, v2}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p1, v0}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->equals(Ljava/lang/Object;)Z
 
-    move-result v2
+    move-result v0
 
-    if-nez v2, :cond_0
+    if-nez v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    const/4 v2, 0x0
+    const/4 v0, 0x0
 
     goto :goto_1
 
     :cond_1
     :goto_0
-    const/4 v2, 0x1
+    const/4 v0, 0x1
 
     :goto_1
-    iput-boolean v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->deliverPendingMessageAtStartPositionRequired:Z
+    iput-boolean v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->deliverPendingMessageAtStartPositionRequired:Z
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetPendingPauseAtEndOfPeriod()V
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v3, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
-    iget-object v6, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
-    iget-object v2, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+    iget-object v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
 
-    iget-object v7, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaSourceList:Lcom/google/android/exoplayer2/MediaSourceList;
+    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaSourceList:Lcom/google/android/exoplayer2/MediaSourceList;
 
-    invoke-virtual {v7}, Lcom/google/android/exoplayer2/MediaSourceList;->isPrepared()Z
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/MediaSourceList;->isPrepared()Z
 
-    move-result v7
+    move-result v3
 
-    if-eqz v7, :cond_5
+    if-eqz v3, :cond_5
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
 
-    move-result-object v2
+    move-result-object v0
 
-    if-nez v2, :cond_2
+    if-nez v0, :cond_2
 
-    sget-object v3, Lcom/google/android/exoplayer2/source/TrackGroupArray;->EMPTY:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    sget-object v1, Lcom/google/android/exoplayer2/source/TrackGroupArray;->EMPTY:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
     goto :goto_2
 
     :cond_2
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getTrackGroups()Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getTrackGroups()Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
-    move-result-object v3
+    move-result-object v1
 
     :goto_2
-    if-nez v2, :cond_3
+    if-nez v0, :cond_3
 
-    iget-object v6, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->emptyTrackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->emptyTrackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
     goto :goto_3
 
     :cond_3
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getTrackSelectorResult()Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getTrackSelectorResult()Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+
+    move-result-object v2
+
+    :goto_3
+    iget-object v3, v2, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->selections:[Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;
+
+    invoke-direct {p0, v3}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->extractMetadataFromTrackSelectionArray([Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;)Lcom/google/common/collect/ImmutableList;
+
+    move-result-object v3
+
+    if-eqz v0, :cond_4
+
+    iget-object v6, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
+
+    iget-wide v7, v6, Lcom/google/android/exoplayer2/MediaPeriodInfo;->requestedContentPositionUs:J
+
+    cmp-long v7, v7, v4
+
+    if-eqz v7, :cond_4
+
+    invoke-virtual {v6, v4, v5}, Lcom/google/android/exoplayer2/MediaPeriodInfo;->copyWithRequestedContentPositionUs(J)Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
     move-result-object v6
 
-    :goto_3
-    iget-object v7, v6, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->selections:[Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;
-
-    invoke-direct {p0, v7}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->extractMetadataFromTrackSelectionArray([Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;)Lcom/google/common/collect/ImmutableList;
-
-    move-result-object v7
-
-    if-eqz v2, :cond_4
-
-    iget-object v8, v2, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
-
-    iget-wide v9, v8, Lcom/google/android/exoplayer2/MediaPeriodInfo;->requestedContentPositionUs:J
-
-    cmp-long v9, v9, v4
-
-    if-eqz v9, :cond_4
-
-    invoke-virtual {v8, v4, v5}, Lcom/google/android/exoplayer2/MediaPeriodInfo;->copyWithRequestedContentPositionUs(J)Lcom/google/android/exoplayer2/MediaPeriodInfo;
-
-    move-result-object v8
-
-    iput-object v8, v2, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
+    iput-object v6, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
     :cond_4
-    move-object v10, v3
+    move-object v10, v1
 
-    move-object v11, v6
+    move-object v11, v2
 
-    move-object v12, v7
+    move-object v12, v3
 
     goto :goto_4
 
     :cond_5
-    iget-object v7, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v7, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v3, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    invoke-virtual {p1, v7}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p1, v3}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->equals(Ljava/lang/Object;)Z
 
-    move-result v7
+    move-result v3
 
-    if-nez v7, :cond_6
+    if-nez v3, :cond_6
 
-    sget-object v2, Lcom/google/android/exoplayer2/source/TrackGroupArray;->EMPTY:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    sget-object v1, Lcom/google/android/exoplayer2/source/TrackGroupArray;->EMPTY:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->emptyTrackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->emptyTrackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
     invoke-static {}, Lcom/google/common/collect/ImmutableList;->of()Lcom/google/common/collect/ImmutableList;
 
-    move-result-object v6
-
-    move-object v10, v2
-
-    move-object v11, v3
-
-    move-object v12, v6
-
-    goto :goto_4
+    move-result-object v0
 
     :cond_6
-    move-object v12, v2
+    move-object v12, v0
 
-    move-object v10, v3
+    move-object v10, v1
 
-    move-object v11, v6
+    move-object v11, v2
 
     :goto_4
     if-eqz p8, :cond_7
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfoUpdate:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfoUpdate:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;
 
-    move/from16 v3, p9
+    move/from16 v1, p9
 
-    invoke-virtual {v2, v3}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;->setPositionDiscontinuity(I)V
+    invoke-virtual {v0, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;->setPositionDiscontinuity(I)V
 
     :cond_7
-    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getTotalBufferedDurationUs()J
 
     move-result-wide v8
 
-    move-object v0, v2
-
     move-object v1, p1
 
     move-wide v2, p2
-
-    move-wide/from16 v4, p4
 
     move-wide/from16 v6, p6
 
     invoke-virtual/range {v0 .. v12}, Lcom/google/android/exoplayer2/PlaybackInfo;->copyWithNewPosition(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJJLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;)Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method private hasReachedServerSideInsertedAdsTransition(Lcom/google/android/exoplayer2/Renderer;Lcom/google/android/exoplayer2/MediaPeriodHolder;)Z
@@ -3026,12 +3049,11 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3169,7 +3191,7 @@
 
     if-eq p0, p1, :cond_1
 
-    move v0, p2
+    return p2
 
     :cond_1
     return v0
@@ -3189,7 +3211,7 @@
 
     if-eqz p0, :cond_3
 
-    move v0, p2
+    return p2
 
     :cond_3
     :goto_0
@@ -3241,12 +3263,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3290,12 +3311,11 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3327,13 +3347,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -3798,9 +3817,9 @@
 
     invoke-virtual {v0, v1, v2, v3}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getNextMediaPeriodInfo(JLcom/google/android/exoplayer2/PlaybackInfo;)Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
-    move-result-object v0
+    move-result-object v9
 
-    if-eqz v0, :cond_1
+    if-eqz v9, :cond_1
 
     iget-object v4, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
@@ -3808,9 +3827,9 @@
 
     iget-object v6, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->trackSelector:Lcom/google/android/exoplayer2/trackselection/TrackSelector;
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->loadControl:Lcom/google/android/exoplayer2/LoadControl;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->loadControl:Lcom/google/android/exoplayer2/LoadControl;
 
-    invoke-interface {v1}, Lcom/google/android/exoplayer2/LoadControl;->getAllocator()Lcom/google/android/exoplayer2/upstream/Allocator;
+    invoke-interface {v0}, Lcom/google/android/exoplayer2/LoadControl;->getAllocator()Lcom/google/android/exoplayer2/upstream/Allocator;
 
     move-result-object v7
 
@@ -3818,27 +3837,25 @@
 
     iget-object v10, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->emptyTrackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
-    move-object v9, v0
-
     invoke-virtual/range {v4 .. v10}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->enqueueNextMediaPeriodHolder([Lcom/google/android/exoplayer2/RendererCapabilities;Lcom/google/android/exoplayer2/trackselection/TrackSelector;Lcom/google/android/exoplayer2/upstream/Allocator;Lcom/google/android/exoplayer2/MediaSourceList;Lcom/google/android/exoplayer2/MediaPeriodInfo;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;)Lcom/google/android/exoplayer2/MediaPeriodHolder;
+
+    move-result-object v0
+
+    iget-object v1, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->mediaPeriod:Lcom/google/android/exoplayer2/source/MediaPeriod;
+
+    iget-wide v2, v9, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
+
+    invoke-interface {v1, p0, v2, v3}, Lcom/google/android/exoplayer2/source/MediaPeriod;->prepare(Lcom/google/android/exoplayer2/source/MediaPeriod$Callback;J)V
+
+    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
 
     move-result-object v1
 
-    iget-object v2, v1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->mediaPeriod:Lcom/google/android/exoplayer2/source/MediaPeriod;
+    if-ne v1, v0, :cond_0
 
-    iget-wide v3, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
-
-    invoke-interface {v2, p0, v3, v4}, Lcom/google/android/exoplayer2/source/MediaPeriod;->prepare(Lcom/google/android/exoplayer2/source/MediaPeriod$Callback;J)V
-
-    iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
-
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
-
-    move-result-object v2
-
-    if-ne v2, v1, :cond_0
-
-    iget-wide v0, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
+    iget-wide v0, v9, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
 
     invoke-direct {p0, v0, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetRendererPosition(J)V
 
@@ -3860,12 +3877,11 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updateIsLoading()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->maybeContinueLoading()V
 
-    :goto_0
     return-void
 .end method
 
@@ -3961,7 +3977,7 @@
 
     iget-object v5, v1, Lcom/google/android/exoplayer2/MediaPeriodInfo;->id:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v10, v1, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
+    iget-wide v6, v1, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
 
     iget-wide v8, v1, Lcom/google/android/exoplayer2/MediaPeriodInfo;->requestedContentPositionUs:J
 
@@ -3969,21 +3985,23 @@
 
     const/4 v13, 0x0
 
-    move-object v4, p0
+    move-wide v10, v6
 
-    move-wide v6, v10
+    move-object v4, p0
 
     invoke-direct/range {v4 .. v13}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handlePositionDiscontinuity(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJZI)Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-object v1
+    move-result-object p0
 
-    iput-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object p0, v4, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetPendingPauseAtEndOfPeriod()V
+    invoke-direct {v4}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetPendingPauseAtEndOfPeriod()V
 
-    invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePlaybackPositions()V
+    invoke-direct {v4}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePlaybackPositions()V
 
     move v1, v3
+
+    move-object p0, v4
 
     goto :goto_0
 
@@ -4002,7 +4020,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_5
 
     :cond_0
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getNext()Lcom/google/android/exoplayer2/MediaPeriodHolder;
@@ -4013,31 +4031,34 @@
 
     const-wide v3, -0x7fffffffffffffffL    # -4.9E-324
 
-    if-eqz v1, :cond_9
+    if-eqz v1, :cond_1
 
     iget-boolean v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingPauseAtEndOfPeriod:Z
 
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_2
+
+    :cond_1
+    move-object v8, p0
 
     goto/16 :goto_2
 
-    :cond_1
+    :cond_2
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->hasReadingPeriodFinishedReading()Z
 
     move-result v1
 
-    if-nez v1, :cond_2
+    if-nez v1, :cond_3
 
-    return-void
+    goto/16 :goto_5
 
-    :cond_2
+    :cond_3
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getNext()Lcom/google/android/exoplayer2/MediaPeriodHolder;
 
     move-result-object v1
 
     iget-boolean v1, v1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->prepared:Z
 
-    if-nez v1, :cond_3
+    if-nez v1, :cond_4
 
     iget-wide v5, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
 
@@ -4051,11 +4072,11 @@
 
     cmp-long v1, v5, v7
 
-    if-gez v1, :cond_3
+    if-gez v1, :cond_4
 
-    return-void
+    goto/16 :goto_5
 
-    :cond_3
+    :cond_4
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getTrackSelectorResult()Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
     move-result-object v1
@@ -4072,7 +4093,7 @@
 
     iget-object v7, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v11, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v9, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
     iget-object v7, v5, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
@@ -4084,199 +4105,196 @@
 
     const-wide v13, -0x7fffffffffffffffL    # -4.9E-324
 
-    move-object v8, p0
+    move-object v11, v9
 
-    move-object v9, v11
+    move-object v8, p0
 
     invoke-direct/range {v8 .. v14}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePlaybackSpeedSettingsForNewPeriod(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;J)V
 
-    iget-boolean v0, v5, Lcom/google/android/exoplayer2/MediaPeriodHolder;->prepared:Z
+    iget-boolean p0, v5, Lcom/google/android/exoplayer2/MediaPeriodHolder;->prepared:Z
 
-    if-eqz v0, :cond_4
+    if-eqz p0, :cond_5
 
-    iget-object v0, v5, Lcom/google/android/exoplayer2/MediaPeriodHolder;->mediaPeriod:Lcom/google/android/exoplayer2/source/MediaPeriod;
+    iget-object p0, v5, Lcom/google/android/exoplayer2/MediaPeriodHolder;->mediaPeriod:Lcom/google/android/exoplayer2/source/MediaPeriod;
 
-    invoke-interface {v0}, Lcom/google/android/exoplayer2/source/MediaPeriod;->readDiscontinuity()J
+    invoke-interface {p0}, Lcom/google/android/exoplayer2/source/MediaPeriod;->readDiscontinuity()J
 
-    move-result-wide v7
+    move-result-wide v9
 
-    cmp-long v0, v7, v3
+    cmp-long p0, v9, v3
 
-    if-eqz v0, :cond_4
+    if-eqz p0, :cond_5
 
     invoke-virtual {v5}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getStartPositionRendererTime()J
 
     move-result-wide v0
 
-    invoke-direct {p0, v0, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setAllRendererStreamsFinal(J)V
+    invoke-direct {v8, v0, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setAllRendererStreamsFinal(J)V
 
     return-void
 
-    :cond_4
-    move v0, v2
+    :cond_5
+    move p0, v2
 
     :goto_0
-    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
+    iget-object v0, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
 
-    array-length v3, v3
+    array-length v0, v0
 
-    if-ge v0, v3, :cond_8
+    if-ge p0, v0, :cond_c
 
-    invoke-virtual {v1, v0}, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->isRendererEnabled(I)Z
+    invoke-virtual {v1, p0}, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->isRendererEnabled(I)Z
 
-    move-result v3
+    move-result v0
 
-    invoke-virtual {v6, v0}, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->isRendererEnabled(I)Z
-
-    move-result v4
-
-    if-eqz v3, :cond_7
-
-    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
-
-    aget-object v3, v3, v0
-
-    invoke-interface {v3}, Lcom/google/android/exoplayer2/Renderer;->isCurrentStreamFinal()Z
+    invoke-virtual {v6, p0}, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->isRendererEnabled(I)Z
 
     move-result v3
 
-    if-nez v3, :cond_7
+    if-eqz v0, :cond_8
 
-    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererCapabilities:[Lcom/google/android/exoplayer2/RendererCapabilities;
+    iget-object v0, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
 
-    aget-object v3, v3, v0
+    aget-object v0, v0, p0
 
-    invoke-interface {v3}, Lcom/google/android/exoplayer2/RendererCapabilities;->getTrackType()I
+    invoke-interface {v0}, Lcom/google/android/exoplayer2/Renderer;->isCurrentStreamFinal()Z
 
-    move-result v3
+    move-result v0
 
-    const/4 v7, -0x2
+    if-nez v0, :cond_8
 
-    if-ne v3, v7, :cond_5
+    iget-object v0, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererCapabilities:[Lcom/google/android/exoplayer2/RendererCapabilities;
 
-    const/4 v3, 0x1
+    aget-object v0, v0, p0
+
+    invoke-interface {v0}, Lcom/google/android/exoplayer2/RendererCapabilities;->getTrackType()I
+
+    move-result v0
+
+    const/4 v4, -0x2
+
+    if-ne v0, v4, :cond_6
+
+    const/4 v0, 0x1
 
     goto :goto_1
 
-    :cond_5
-    move v3, v2
+    :cond_6
+    move v0, v2
 
     :goto_1
-    iget-object v7, v1, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->rendererConfigurations:[Lcom/google/android/exoplayer2/RendererConfiguration;
+    iget-object v4, v1, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->rendererConfigurations:[Lcom/google/android/exoplayer2/RendererConfiguration;
 
-    aget-object v7, v7, v0
+    aget-object v4, v4, p0
 
-    iget-object v8, v6, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->rendererConfigurations:[Lcom/google/android/exoplayer2/RendererConfiguration;
+    iget-object v7, v6, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->rendererConfigurations:[Lcom/google/android/exoplayer2/RendererConfiguration;
 
-    aget-object v8, v8, v0
-
-    if-eqz v4, :cond_6
-
-    invoke-virtual {v8, v7}, Lcom/google/android/exoplayer2/RendererConfiguration;->equals(Ljava/lang/Object;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_6
+    aget-object v7, v7, p0
 
     if-eqz v3, :cond_7
 
-    :cond_6
-    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
+    invoke-virtual {v7, v4}, Lcom/google/android/exoplayer2/RendererConfiguration;->equals(Ljava/lang/Object;)Z
 
-    aget-object v3, v3, v0
+    move-result v3
+
+    if-eqz v3, :cond_7
+
+    if-eqz v0, :cond_8
+
+    :cond_7
+    iget-object v0, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
+
+    aget-object v0, v0, p0
 
     invoke-virtual {v5}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getStartPositionRendererTime()J
 
-    move-result-wide v7
+    move-result-wide v3
 
-    invoke-direct {p0, v3, v7, v8}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setCurrentStreamFinal(Lcom/google/android/exoplayer2/Renderer;J)V
+    invoke-direct {v8, v0, v3, v4}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setCurrentStreamFinal(Lcom/google/android/exoplayer2/Renderer;J)V
 
-    :cond_7
-    add-int/lit8 v0, v0, 0x1
+    :cond_8
+    add-int/lit8 p0, p0, 0x1
 
     goto :goto_0
 
-    :cond_8
-    return-void
+    :goto_2
+    iget-object p0, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
+
+    iget-boolean p0, p0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFinal:Z
+
+    if-nez p0, :cond_9
+
+    iget-boolean p0, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingPauseAtEndOfPeriod:Z
+
+    if-eqz p0, :cond_c
 
     :cond_9
-    :goto_2
-    iget-object v1, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
-
-    iget-boolean v1, v1, Lcom/google/android/exoplayer2/MediaPeriodInfo;->isFinal:Z
-
-    if-nez v1, :cond_a
-
-    iget-boolean v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingPauseAtEndOfPeriod:Z
-
-    if-eqz v1, :cond_d
-
-    :cond_a
     :goto_3
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
+    iget-object p0, v8, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
 
-    array-length v5, v1
+    array-length v1, p0
 
-    if-ge v2, v5, :cond_d
+    if-ge v2, v1, :cond_c
+
+    aget-object p0, p0, v2
+
+    iget-object v1, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->sampleStreams:[Lcom/google/android/exoplayer2/source/SampleStream;
 
     aget-object v1, v1, v2
 
-    iget-object v5, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->sampleStreams:[Lcom/google/android/exoplayer2/source/SampleStream;
+    if-eqz v1, :cond_b
 
-    aget-object v5, v5, v2
+    invoke-interface {p0}, Lcom/google/android/exoplayer2/Renderer;->getStream()Lcom/google/android/exoplayer2/source/SampleStream;
 
-    if-eqz v5, :cond_c
+    move-result-object v5
 
-    invoke-interface {v1}, Lcom/google/android/exoplayer2/Renderer;->getStream()Lcom/google/android/exoplayer2/source/SampleStream;
+    if-ne v5, v1, :cond_b
 
-    move-result-object v6
+    invoke-interface {p0}, Lcom/google/android/exoplayer2/Renderer;->hasReadStreamToEnd()Z
 
-    if-ne v6, v5, :cond_c
+    move-result v1
 
-    invoke-interface {v1}, Lcom/google/android/exoplayer2/Renderer;->hasReadStreamToEnd()Z
+    if-eqz v1, :cond_b
 
-    move-result v5
+    iget-object v1, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
-    if-eqz v5, :cond_c
+    iget-wide v5, v1, Lcom/google/android/exoplayer2/MediaPeriodInfo;->durationUs:J
 
-    iget-object v5, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
+    cmp-long v1, v5, v3
 
-    iget-wide v5, v5, Lcom/google/android/exoplayer2/MediaPeriodInfo;->durationUs:J
+    if-eqz v1, :cond_a
 
-    cmp-long v7, v5, v3
+    const-wide/high16 v9, -0x8000000000000000L
 
-    if-eqz v7, :cond_b
+    cmp-long v1, v5, v9
 
-    const-wide/high16 v7, -0x8000000000000000L
-
-    cmp-long v5, v5, v7
-
-    if-eqz v5, :cond_b
+    if-eqz v1, :cond_a
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getRendererOffset()J
 
     move-result-wide v5
 
-    iget-object v7, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
-    iget-wide v7, v7, Lcom/google/android/exoplayer2/MediaPeriodInfo;->durationUs:J
+    iget-wide v9, v1, Lcom/google/android/exoplayer2/MediaPeriodInfo;->durationUs:J
 
-    add-long/2addr v5, v7
+    add-long/2addr v5, v9
 
     goto :goto_4
 
-    :cond_b
+    :cond_a
     move-wide v5, v3
 
     :goto_4
-    invoke-direct {p0, v1, v5, v6}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setCurrentStreamFinal(Lcom/google/android/exoplayer2/Renderer;J)V
+    invoke-direct {v8, p0, v5, v6}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setCurrentStreamFinal(Lcom/google/android/exoplayer2/Renderer;J)V
 
-    :cond_c
+    :cond_b
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_3
 
-    :cond_d
+    :cond_c
+    :goto_5
     return-void
 .end method
 
@@ -4780,285 +4798,275 @@
         }
     .end annotation
 
-    move-object/from16 v10, p0
+    move-object/from16 v0, p0
 
-    iget-object v0, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/DefaultMediaClock;->getPlaybackParameters()Lcom/google/android/exoplayer2/PlaybackParameters;
-
-    move-result-object v0
-
-    iget v0, v0, Lcom/google/android/exoplayer2/PlaybackParameters;->speed:F
-
-    iget-object v1, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
-
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/DefaultMediaClock;->getPlaybackParameters()Lcom/google/android/exoplayer2/PlaybackParameters;
 
     move-result-object v1
 
-    iget-object v2, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget v1, v1, Lcom/google/android/exoplayer2/PlaybackParameters;->speed:F
 
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getReadingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
 
     move-result-object v2
 
-    const/4 v3, 0x1
+    iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getReadingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+
+    move-result-object v3
+
+    const/4 v10, 0x1
+
+    move v4, v10
 
     :goto_0
-    if-eqz v1, :cond_b
+    if-eqz v2, :cond_a
 
-    iget-boolean v4, v1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->prepared:Z
+    iget-boolean v5, v2, Lcom/google/android/exoplayer2/MediaPeriodHolder;->prepared:Z
 
-    if-nez v4, :cond_0
+    if-nez v5, :cond_0
 
-    goto/16 :goto_6
+    goto/16 :goto_5
 
     :cond_0
-    iget-object v4, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v4, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v5, v5, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    invoke-virtual {v1, v0, v4}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->selectTracks(FLcom/google/android/exoplayer2/Timeline;)Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    invoke-virtual {v2, v1, v5}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->selectTracks(FLcom/google/android/exoplayer2/Timeline;)Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
-    move-result-object v13
+    move-result-object v12
 
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getTrackSelectorResult()Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getTrackSelectorResult()Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {v13, v4}, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->isEquivalent(Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;)Z
+    invoke-virtual {v12, v5}, Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;->isEquivalent(Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;)Z
 
-    move-result v4
+    move-result v5
 
-    const/4 v9, 0x0
+    const/4 v6, 0x0
 
-    if-nez v4, :cond_9
+    if-nez v5, :cond_8
 
-    const/4 v8, 0x4
+    const/4 v1, 0x4
 
-    if-eqz v3, :cond_7
+    if-eqz v4, :cond_6
 
-    iget-object v0, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
 
-    move-result-object v6
+    move-result-object v11
 
-    iget-object v0, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    invoke-virtual {v0, v6}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->removeAfter(Lcom/google/android/exoplayer2/MediaPeriodHolder;)Z
+    invoke-virtual {v2, v11}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->removeAfter(Lcom/google/android/exoplayer2/MediaPeriodHolder;)Z
 
-    move-result v16
+    move-result v15
 
-    iget-object v0, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
 
-    array-length v0, v0
+    array-length v2, v2
 
-    new-array v7, v0, [Z
+    new-array v2, v2, [Z
 
-    iget-object v0, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-wide v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+    iget-wide v13, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    move-object v12, v6
+    move-object/from16 v16, v2
 
-    move-object/from16 v17, v7
+    invoke-virtual/range {v11 .. v16}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->applyTrackSelection(Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;JZ[Z)J
 
-    invoke-virtual/range {v12 .. v17}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->applyTrackSelection(Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;JZ[Z)J
+    move-result-wide v2
 
-    move-result-wide v12
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v0, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget v5, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    iget v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    if-eq v5, v1, :cond_1
 
-    if-eq v1, v8, :cond_1
+    iget-wide v4, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    iget-wide v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+    cmp-long v4, v2, v4
 
-    cmp-long v0, v12, v0
+    if-eqz v4, :cond_1
 
-    if-eqz v0, :cond_1
-
-    const/4 v14, 0x1
+    move v8, v10
 
     goto :goto_1
 
     :cond_1
-    move v14, v9
+    move v8, v6
 
     :goto_1
-    iget-object v0, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    move v5, v1
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    iget-object v1, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    iget-wide v12, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    const/4 v15, 0x5
+    iget-wide v14, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
-    move-object/from16 v0, p0
+    const/4 v9, 0x5
 
-    move-wide/from16 v16, v2
+    move-wide/from16 v17, v12
 
-    move-wide v2, v12
+    move v13, v5
 
-    move-object v11, v6
+    move-wide/from16 v4, v17
 
-    move-object/from16 v18, v7
+    move v12, v6
 
-    move-wide/from16 v6, v16
-
-    move v8, v14
-
-    move v9, v15
+    move-wide v6, v14
 
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handlePositionDiscontinuity(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJZI)Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-object v0
+    move-result-object v1
 
-    iput-object v0, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    if-eqz v14, :cond_2
+    if-eqz v8, :cond_2
 
-    invoke-direct {v10, v12, v13}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetRendererPosition(J)V
+    invoke-direct {v0, v2, v3}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetRendererPosition(J)V
 
     :cond_2
-    iget-object v0, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
 
-    array-length v0, v0
+    array-length v1, v1
 
-    new-array v0, v0, [Z
+    new-array v1, v1, [Z
 
-    const/4 v9, 0x0
+    move v6, v12
 
     :goto_2
-    iget-object v1, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->renderers:[Lcom/google/android/exoplayer2/Renderer;
 
-    array-length v2, v1
+    array-length v3, v2
 
-    if-ge v9, v2, :cond_5
+    if-ge v6, v3, :cond_5
 
-    aget-object v1, v1, v9
+    aget-object v2, v2, v6
 
-    invoke-static {v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isRendererEnabled(Lcom/google/android/exoplayer2/Renderer;)Z
+    invoke-static {v2}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isRendererEnabled(Lcom/google/android/exoplayer2/Renderer;)Z
 
-    move-result v2
+    move-result v3
 
-    aput-boolean v2, v0, v9
+    aput-boolean v3, v1, v6
 
-    iget-object v3, v11, Lcom/google/android/exoplayer2/MediaPeriodHolder;->sampleStreams:[Lcom/google/android/exoplayer2/source/SampleStream;
+    iget-object v4, v11, Lcom/google/android/exoplayer2/MediaPeriodHolder;->sampleStreams:[Lcom/google/android/exoplayer2/source/SampleStream;
 
-    aget-object v3, v3, v9
+    aget-object v4, v4, v6
 
-    if-eqz v2, :cond_4
+    if-eqz v3, :cond_4
 
-    invoke-interface {v1}, Lcom/google/android/exoplayer2/Renderer;->getStream()Lcom/google/android/exoplayer2/source/SampleStream;
+    invoke-interface {v2}, Lcom/google/android/exoplayer2/Renderer;->getStream()Lcom/google/android/exoplayer2/source/SampleStream;
 
-    move-result-object v2
+    move-result-object v3
 
-    if-eq v3, v2, :cond_3
+    if-eq v4, v3, :cond_3
 
-    invoke-direct {v10, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->disableRenderer(Lcom/google/android/exoplayer2/Renderer;)V
+    invoke-direct {v0, v2}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->disableRenderer(Lcom/google/android/exoplayer2/Renderer;)V
 
     goto :goto_3
 
     :cond_3
-    aget-boolean v2, v18, v9
+    aget-boolean v3, v16, v6
 
-    if-eqz v2, :cond_4
+    if-eqz v3, :cond_4
 
-    iget-wide v2, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
 
-    invoke-interface {v1, v2, v3}, Lcom/google/android/exoplayer2/Renderer;->resetPosition(J)V
+    invoke-interface {v2, v3, v4}, Lcom/google/android/exoplayer2/Renderer;->resetPosition(J)V
 
     :cond_4
     :goto_3
-    add-int/lit8 v9, v9, 0x1
+    add-int/lit8 v6, v6, 0x1
 
     goto :goto_2
 
     :cond_5
-    invoke-direct {v10, v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->enableRenderers([Z)V
-
-    :cond_6
-    :goto_4
-    const/4 v5, 0x1
-
-    goto :goto_5
-
-    :cond_7
-    iget-object v0, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
-
-    invoke-virtual {v0, v1}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->removeAfter(Lcom/google/android/exoplayer2/MediaPeriodHolder;)Z
-
-    iget-boolean v0, v1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->prepared:Z
-
-    if-eqz v0, :cond_6
-
-    iget-object v0, v1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
-
-    iget-wide v2, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
-
-    iget-wide v4, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
-
-    invoke-virtual {v1, v4, v5}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->toPeriodTime(J)J
-
-    move-result-wide v4
-
-    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->max(JJ)J
-
-    move-result-wide v2
-
-    const/4 v4, 0x0
-
-    invoke-virtual {v1, v13, v2, v3, v4}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->applyTrackSelection(Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;JZ)J
+    invoke-direct {v0, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->enableRenderers([Z)V
 
     goto :goto_4
 
-    :goto_5
-    invoke-direct {v10, v5}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handleLoadingMediaPeriodChanged(Z)V
+    :cond_6
+    move v13, v1
 
-    iget-object v0, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    move-object v1, v12
 
-    iget v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    move v12, v6
 
-    const/4 v1, 0x4
+    iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    if-eq v0, v1, :cond_8
+    invoke-virtual {v3, v2}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->removeAfter(Lcom/google/android/exoplayer2/MediaPeriodHolder;)Z
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->maybeContinueLoading()V
+    iget-boolean v3, v2, Lcom/google/android/exoplayer2/MediaPeriodHolder;->prepared:Z
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePlaybackPositions()V
+    if-eqz v3, :cond_7
 
-    iget-object v0, v10, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handler:Lcom/google/android/exoplayer2/util/HandlerWrapper;
+    iget-object v3, v2, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
+
+    iget-wide v3, v3, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
+
+    iget-wide v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
+
+    invoke-virtual {v2, v5, v6}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->toPeriodTime(J)J
+
+    move-result-wide v5
+
+    invoke-static {v3, v4, v5, v6}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v3
+
+    invoke-virtual {v2, v1, v3, v4, v12}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->applyTrackSelection(Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;JZ)J
+
+    :cond_7
+    :goto_4
+    invoke-direct {v0, v10}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handleLoadingMediaPeriodChanged(Z)V
+
+    iget-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+
+    iget v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+
+    if-eq v1, v13, :cond_a
+
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->maybeContinueLoading()V
+
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePlaybackPositions()V
+
+    iget-object v0, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handler:Lcom/google/android/exoplayer2/util/HandlerWrapper;
 
     const/4 v1, 0x2
 
     invoke-interface {v0, v1}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->sendEmptyMessage(I)Z
 
-    :cond_8
     return-void
 
+    :cond_8
+    move v12, v6
+
+    if-ne v2, v3, :cond_9
+
+    move v4, v12
+
     :cond_9
-    move v4, v9
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getNext()Lcom/google/android/exoplayer2/MediaPeriodHolder;
 
-    const/4 v5, 0x1
-
-    if-ne v1, v2, :cond_a
-
-    move v3, v4
-
-    :cond_a
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getNext()Lcom/google/android/exoplayer2/MediaPeriodHolder;
-
-    move-result-object v1
+    move-result-object v2
 
     goto/16 :goto_0
 
-    :cond_b
-    :goto_6
+    :cond_a
+    :goto_5
     return-void
 .end method
 
@@ -5154,11 +5162,9 @@
     :catch_1
     move-exception v0
 
-    move-object v8, v0
+    const-string v8, "Reset failed."
 
-    const-string v0, "Reset failed."
-
-    invoke-static {v7, v0, v8}, Lcom/google/android/exoplayer2/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v7, v8, v0}, Lcom/google/android/exoplayer2/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_1
     :goto_3
@@ -5250,9 +5256,9 @@
     const/4 v0, 0x1
 
     :goto_6
-    move-object/from16 v17, v4
+    move-wide v9, v5
 
-    move-wide/from16 v25, v5
+    move-object v6, v4
 
     goto :goto_7
 
@@ -5268,13 +5274,13 @@
 
     iput-boolean v3, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shouldContinueLoading:Z
 
-    new-instance v3, Lcom/google/android/exoplayer2/PlaybackInfo;
+    new-instance v4, Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v4, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v3, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v5, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v5, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget v11, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    iget v11, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
     if-eqz p4, :cond_6
 
@@ -5284,7 +5290,7 @@
     goto :goto_9
 
     :cond_6
-    iget-object v2, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
+    iget-object v2, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
 
     goto :goto_8
 
@@ -5299,7 +5305,7 @@
     goto :goto_b
 
     :cond_7
-    iget-object v2, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    iget-object v2, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
     goto :goto_a
 
@@ -5314,7 +5320,7 @@
     goto :goto_d
 
     :cond_8
-    iget-object v2, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    iget-object v2, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
     goto :goto_c
 
@@ -5331,7 +5337,7 @@
     goto :goto_f
 
     :cond_9
-    iget-object v0, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+    iget-object v0, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
 
     goto :goto_e
 
@@ -5340,37 +5346,35 @@
 
     iget-boolean v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
 
-    move/from16 v18, v2
-
-    iget v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
-
-    move/from16 v19, v2
+    iget v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
 
-    move-object/from16 v20, v0
-
-    iget-boolean v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->offloadSchedulingEnabled:Z
-
-    move/from16 v27, v0
+    iget-boolean v13, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->offloadSchedulingEnabled:Z
 
     const/16 v28, 0x0
+
+    move/from16 v27, v13
 
     const/4 v13, 0x0
 
     const-wide/16 v23, 0x0
 
-    move-object v4, v3
+    move-object/from16 v17, v6
 
-    move-object/from16 v6, v17
+    move-wide/from16 v21, v9
 
-    move-wide/from16 v9, v25
+    move-wide/from16 v25, v9
 
-    move-wide/from16 v21, v25
+    move-object/from16 v20, v0
+
+    move/from16 v18, v2
+
+    move/from16 v19, v3
 
     invoke-direct/range {v4 .. v28}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
 
-    iput-object v3, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object v4, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     if-eqz p3, :cond_a
 
@@ -5531,227 +5535,219 @@
 .end method
 
 .method private static resolvePendingMessagePosition(Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/Timeline;IZLcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)Z
-    .locals 15
+    .locals 11
 
-    move-object v0, p0
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->resolvedPeriodUid:Ljava/lang/Object;
 
-    move-object/from16 v8, p1
+    const/4 v7, 0x0
 
-    move-object/from16 v1, p2
+    const/4 v8, 0x1
 
-    move-object/from16 v9, p5
+    const-wide/high16 v9, -0x8000000000000000L
 
-    move-object/from16 v10, p6
+    if-nez v0, :cond_3
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->resolvedPeriodUid:Ljava/lang/Object;
+    iget-object p2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
 
-    const/4 v11, 0x0
+    invoke-virtual {p2}, Lcom/google/android/exoplayer2/PlayerMessage;->getPositionMs()J
 
-    const/4 v12, 0x1
+    move-result-wide v0
 
-    const-wide/high16 v13, -0x8000000000000000L
+    cmp-long p2, v0, v9
 
-    if-nez v2, :cond_3
+    if-nez p2, :cond_0
 
-    iget-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
-
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/PlayerMessage;->getPositionMs()J
-
-    move-result-wide v1
-
-    cmp-long v1, v1, v13
-
-    if-nez v1, :cond_0
-
-    const-wide v1, -0x7fffffffffffffffL    # -4.9E-324
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
     goto :goto_0
 
     :cond_0
-    iget-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
+    iget-object p2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
 
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/PlayerMessage;->getPositionMs()J
+    invoke-virtual {p2}, Lcom/google/android/exoplayer2/PlayerMessage;->getPositionMs()J
 
-    move-result-wide v1
+    move-result-wide v0
 
-    invoke-static {v1, v2}, Lcom/google/android/exoplayer2/util/Util;->msToUs(J)J
+    invoke-static {v0, v1}, Lcom/google/android/exoplayer2/util/Util;->msToUs(J)J
 
-    move-result-wide v1
+    move-result-wide v0
 
     :goto_0
-    new-instance v3, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;
+    new-instance p2, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;
 
-    iget-object v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
+    iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
 
-    invoke-virtual {v4}, Lcom/google/android/exoplayer2/PlayerMessage;->getTimeline()Lcom/google/android/exoplayer2/Timeline;
-
-    move-result-object v4
-
-    iget-object v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
-
-    invoke-virtual {v5}, Lcom/google/android/exoplayer2/PlayerMessage;->getMediaItemIndex()I
-
-    move-result v5
-
-    invoke-direct {v3, v4, v5, v1, v2}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;-><init>(Lcom/google/android/exoplayer2/Timeline;IJ)V
-
-    const/4 v4, 0x0
-
-    move-object/from16 v1, p1
-
-    move-object v2, v3
-
-    move v3, v4
-
-    move/from16 v4, p3
-
-    move/from16 v5, p4
-
-    move-object/from16 v6, p5
-
-    move-object/from16 v7, p6
-
-    invoke-static/range {v1 .. v7}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolveSeekPositionUs(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;ZIZLcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)Landroid/util/Pair;
-
-    move-result-object v1
-
-    if-nez v1, :cond_1
-
-    return v11
-
-    :cond_1
-    iget-object v2, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
-
-    invoke-virtual {v8, v2}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
-
-    move-result v2
-
-    iget-object v3, v1, Landroid/util/Pair;->second:Ljava/lang/Object;
-
-    check-cast v3, Ljava/lang/Long;
-
-    invoke-virtual {v3}, Ljava/lang/Long;->longValue()J
-
-    move-result-wide v3
-
-    iget-object v1, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
-
-    invoke-virtual {p0, v2, v3, v4, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->setResolvedPosition(IJLjava/lang/Object;)V
-
-    iget-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
-
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/PlayerMessage;->getPositionMs()J
-
-    move-result-wide v1
-
-    cmp-long v1, v1, v13
-
-    if-nez v1, :cond_2
-
-    invoke-static {v8, p0, v9, v10}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolvePendingMessageEndOfStreamPosition(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)V
-
-    :cond_2
-    return v12
-
-    :cond_3
-    invoke-virtual {v8, v2}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
-
-    move-result v2
-
-    const/4 v3, -0x1
-
-    if-ne v2, v3, :cond_4
-
-    return v11
-
-    :cond_4
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
-
-    invoke-virtual {v3}, Lcom/google/android/exoplayer2/PlayerMessage;->getPositionMs()J
-
-    move-result-wide v3
-
-    cmp-long v3, v3, v13
-
-    if-nez v3, :cond_5
-
-    invoke-static {v8, p0, v9, v10}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolvePendingMessageEndOfStreamPosition(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)V
-
-    return v12
-
-    :cond_5
-    iput v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->resolvedPeriodIndex:I
-
-    iget-object v2, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->resolvedPeriodUid:Ljava/lang/Object;
-
-    invoke-virtual {v1, v2, v10}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
-
-    iget-boolean v2, v10, Lcom/google/android/exoplayer2/Timeline$Period;->isPlaceholder:Z
-
-    if-eqz v2, :cond_6
-
-    iget v2, v10, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
-
-    invoke-virtual {v1, v2, v9}, Lcom/google/android/exoplayer2/Timeline;->getWindow(ILcom/google/android/exoplayer2/Timeline$Window;)Lcom/google/android/exoplayer2/Timeline$Window;
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/PlayerMessage;->getTimeline()Lcom/google/android/exoplayer2/Timeline;
 
     move-result-object v2
 
-    iget v2, v2, Lcom/google/android/exoplayer2/Timeline$Window;->firstPeriodIndex:I
+    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->resolvedPeriodUid:Ljava/lang/Object;
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/PlayerMessage;->getMediaItemIndex()I
 
-    invoke-virtual {v1, v3}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+    move-result v3
 
-    move-result v1
+    invoke-direct {p2, v2, v3, v0, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;-><init>(Lcom/google/android/exoplayer2/Timeline;IJ)V
 
-    if-ne v2, v1, :cond_6
+    const/4 v2, 0x0
 
-    iget-wide v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->resolvedPeriodTimeUs:J
+    move-object v0, p1
 
-    invoke-virtual/range {p6 .. p6}, Lcom/google/android/exoplayer2/Timeline$Period;->getPositionInWindowUs()J
+    move-object v1, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move-object/from16 v5, p5
+
+    move-object/from16 v6, p6
+
+    invoke-static/range {v0 .. v6}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolveSeekPositionUs(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;ZIZLcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)Landroid/util/Pair;
+
+    move-result-object p2
+
+    move-object v1, v5
+
+    move-object v2, v6
+
+    if-nez p2, :cond_1
+
+    return v7
+
+    :cond_1
+    iget-object p4, p2, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    invoke-virtual {p1, p4}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+
+    move-result p4
+
+    iget-object v0, p2, Landroid/util/Pair;->second:Ljava/lang/Object;
+
+    check-cast v0, Ljava/lang/Long;
+
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
 
     move-result-wide v3
 
-    add-long v5, v3, v1
+    iget-object p2, p2, Landroid/util/Pair;->first:Ljava/lang/Object;
 
-    iget-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->resolvedPeriodUid:Ljava/lang/Object;
+    invoke-virtual {p0, p4, v3, v4, p2}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->setResolvedPosition(IJLjava/lang/Object;)V
 
-    invoke-virtual {v8, v1, v10}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+    iget-object p2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
 
-    move-result-object v1
-
-    iget v4, v1, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
-
-    move-object/from16 v1, p1
-
-    move-object/from16 v2, p5
-
-    move-object/from16 v3, p6
-
-    invoke-virtual/range {v1 .. v6}, Lcom/google/android/exoplayer2/Timeline;->getPeriodPositionUs(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IJ)Landroid/util/Pair;
-
-    move-result-object v1
-
-    iget-object v2, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
-
-    invoke-virtual {v8, v2}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
-
-    move-result v2
-
-    iget-object v3, v1, Landroid/util/Pair;->second:Ljava/lang/Object;
-
-    check-cast v3, Ljava/lang/Long;
-
-    invoke-virtual {v3}, Ljava/lang/Long;->longValue()J
+    invoke-virtual {p2}, Lcom/google/android/exoplayer2/PlayerMessage;->getPositionMs()J
 
     move-result-wide v3
 
-    iget-object v1, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
+    cmp-long p2, v3, v9
 
-    invoke-virtual {p0, v2, v3, v4, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->setResolvedPosition(IJLjava/lang/Object;)V
+    if-nez p2, :cond_2
+
+    invoke-static {p1, p0, v1, v2}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolvePendingMessageEndOfStreamPosition(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)V
+
+    :cond_2
+    return v8
+
+    :cond_3
+    move-object/from16 v1, p5
+
+    move-object/from16 v2, p6
+
+    invoke-virtual {p1, v0}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+
+    move-result p4
+
+    const/4 v0, -0x1
+
+    if-ne p4, v0, :cond_4
+
+    return v7
+
+    :cond_4
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
+
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/PlayerMessage;->getPositionMs()J
+
+    move-result-wide v3
+
+    cmp-long v0, v3, v9
+
+    if-nez v0, :cond_5
+
+    invoke-static {p1, p0, v1, v2}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolvePendingMessageEndOfStreamPosition(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)V
+
+    return v8
+
+    :cond_5
+    iput p4, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->resolvedPeriodIndex:I
+
+    iget-object p4, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->resolvedPeriodUid:Ljava/lang/Object;
+
+    invoke-virtual {p2, p4, v2}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+
+    iget-boolean p4, v2, Lcom/google/android/exoplayer2/Timeline$Period;->isPlaceholder:Z
+
+    if-eqz p4, :cond_6
+
+    iget p4, v2, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
+
+    invoke-virtual {p2, p4, v1}, Lcom/google/android/exoplayer2/Timeline;->getWindow(ILcom/google/android/exoplayer2/Timeline$Window;)Lcom/google/android/exoplayer2/Timeline$Window;
+
+    move-result-object p4
+
+    iget p4, p4, Lcom/google/android/exoplayer2/Timeline$Window;->firstPeriodIndex:I
+
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->resolvedPeriodUid:Ljava/lang/Object;
+
+    invoke-virtual {p2, v0}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+
+    move-result p2
+
+    if-ne p4, p2, :cond_6
+
+    iget-wide v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->resolvedPeriodTimeUs:J
+
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/Timeline$Period;->getPositionInWindowUs()J
+
+    move-result-wide v5
+
+    add-long v4, v5, v3
+
+    iget-object p2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->resolvedPeriodUid:Ljava/lang/Object;
+
+    invoke-virtual {p1, p2, v2}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+
+    move-result-object p2
+
+    iget v3, p2, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
+
+    move-object v0, p1
+
+    invoke-virtual/range {v0 .. v5}, Lcom/google/android/exoplayer2/Timeline;->getPeriodPositionUs(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IJ)Landroid/util/Pair;
+
+    move-result-object p2
+
+    iget-object p3, p2, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    invoke-virtual {p1, p3}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+
+    move-result p1
+
+    iget-object p3, p2, Landroid/util/Pair;->second:Ljava/lang/Object;
+
+    check-cast p3, Ljava/lang/Long;
+
+    invoke-virtual {p3}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide p3
+
+    iget-object p2, p2, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    invoke-virtual {p0, p1, p3, p4, p2}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->setResolvedPosition(IJLjava/lang/Object;)V
 
     :cond_6
-    return v12
+    return v8
 .end method
 
 .method private resolvePendingMessagePositions(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/Timeline;)V
@@ -5807,30 +5803,34 @@
 
     invoke-static/range {v2 .. v8}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolvePendingMessagePosition(Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/Timeline;IZLcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)Z
 
-    move-result v1
+    move-result p1
 
-    if-nez v1, :cond_1
+    if-nez p1, :cond_1
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingMessages:Ljava/util/ArrayList;
+    iget-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingMessages:Ljava/util/ArrayList;
 
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object p1
 
-    check-cast v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;
+    check-cast p1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
+    iget-object p1, p1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;->message:Lcom/google/android/exoplayer2/PlayerMessage;
 
-    const/4 v2, 0x0
+    const/4 p2, 0x0
 
-    invoke-virtual {v1, v2}, Lcom/google/android/exoplayer2/PlayerMessage;->markAsProcessed(Z)V
+    invoke-virtual {p1, p2}, Lcom/google/android/exoplayer2/PlayerMessage;->markAsProcessed(Z)V
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingMessages:Ljava/util/ArrayList;
+    iget-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingMessages:Ljava/util/ArrayList;
 
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
     :cond_1
     add-int/lit8 v0, v0, -0x1
+
+    move-object p1, v3
+
+    move-object p2, v4
 
     goto :goto_0
 
@@ -5843,21 +5843,15 @@
 .end method
 
 .method private static resolvePositionForPlaylistChange(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/PlaybackInfo;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;Lcom/google/android/exoplayer2/MediaPeriodQueue;IZLcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;
-    .locals 30
+    .locals 31
     .param p2    # Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
 
-    move-object/from16 v7, p0
+    move-object/from16 v7, p1
 
-    move-object/from16 v8, p1
-
-    move-object/from16 v9, p2
-
-    move/from16 v10, p5
-
-    move-object/from16 v11, p7
+    move-object/from16 v2, p7
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
@@ -5865,7 +5859,7 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;
+    new-instance v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;
 
     invoke-static {}, Lcom/google/android/exoplayer2/PlaybackInfo;->getDummyPeriodForEmptyTimeline()Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
@@ -5881,22 +5875,20 @@
 
     const/4 v7, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v9}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;-><init>(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJZZZ)V
 
-    return-object v0
+    return-object v1
 
     :cond_0
-    iget-object v14, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v9, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-object v12, v14, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
+    iget-object v8, v9, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
-    invoke-static {v8, v11}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isUsingPlaceholderPeriod(Lcom/google/android/exoplayer2/PlaybackInfo;Lcom/google/android/exoplayer2/Timeline$Period;)Z
+    invoke-static {v7, v2}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isUsingPlaceholderPeriod(Lcom/google/android/exoplayer2/PlaybackInfo;Lcom/google/android/exoplayer2/Timeline$Period;)Z
 
-    move-result v13
+    move-result v10
 
-    iget-object v0, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v0, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->isAd()Z
 
@@ -5904,34 +5896,34 @@
 
     if-nez v0, :cond_2
 
-    if-eqz v13, :cond_1
+    if-eqz v10, :cond_1
 
     goto :goto_1
 
     :cond_1
-    iget-wide v0, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+    iget-wide v0, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
     :goto_0
-    move-wide v15, v0
+    move-wide v11, v0
 
     goto :goto_2
 
     :cond_2
     :goto_1
-    iget-wide v0, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    iget-wide v0, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
     goto :goto_0
 
     :goto_2
-    const-wide v17, -0x7fffffffffffffffL    # -4.9E-324
+    const-wide v13, -0x7fffffffffffffffL    # -4.9E-324
 
-    const/4 v6, -0x1
+    const/4 v15, -0x1
 
-    const/16 v19, 0x0
+    const/16 v16, 0x0
 
-    const/16 v20, 0x1
+    const/16 v17, 0x1
 
-    if-eqz v9, :cond_6
+    if-eqz p2, :cond_6
 
     const/4 v2, 0x1
 
@@ -5945,265 +5937,272 @@
 
     move-object/from16 v5, p6
 
-    move-object/from16 v21, v14
-
-    move v14, v6
-
     move-object/from16 v6, p7
 
     invoke-static/range {v0 .. v6}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolveSeekPositionUs(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;ZIZLcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)Landroid/util/Pair;
 
-    move-result-object v0
+    move-result-object v2
 
-    if-nez v0, :cond_3
+    move v3, v4
 
-    invoke-virtual {v7, v10}, Lcom/google/android/exoplayer2/Timeline;->getFirstWindowIndex(Z)I
+    if-nez v2, :cond_3
 
-    move-result v0
+    invoke-virtual {v0, v3}, Lcom/google/android/exoplayer2/Timeline;->getFirstWindowIndex(Z)I
 
-    move v6, v0
+    move-result v1
 
-    move-wide v0, v15
+    move v3, v1
 
-    move/from16 v2, v19
+    move-wide v1, v11
 
-    move v3, v2
+    move-wide/from16 v18, v13
 
-    move/from16 v4, v20
+    move/from16 v4, v16
+
+    move v5, v4
+
+    move/from16 v13, v17
 
     goto :goto_5
 
     :cond_3
-    iget-wide v1, v9, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->windowPositionUs:J
+    iget-wide v3, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->windowPositionUs:J
 
-    cmp-long v1, v1, v17
+    cmp-long v1, v3, v13
 
     if-nez v1, :cond_4
 
-    iget-object v0, v0, Landroid/util/Pair;->first:Ljava/lang/Object;
+    iget-object v1, v2, Landroid/util/Pair;->first:Ljava/lang/Object;
 
-    invoke-virtual {v7, v0, v11}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+    invoke-virtual {v0, v1, v6}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget v6, v0, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
+    iget v1, v1, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
 
-    move-wide v0, v15
+    move v3, v1
 
-    move/from16 v2, v19
+    move-wide v1, v11
+
+    move/from16 v4, v16
 
     goto :goto_3
 
     :cond_4
-    iget-object v12, v0, Landroid/util/Pair;->first:Ljava/lang/Object;
+    iget-object v8, v2, Landroid/util/Pair;->first:Ljava/lang/Object;
 
-    iget-object v0, v0, Landroid/util/Pair;->second:Ljava/lang/Object;
+    iget-object v1, v2, Landroid/util/Pair;->second:Ljava/lang/Object;
 
-    check-cast v0, Ljava/lang/Long;
+    check-cast v1, Ljava/lang/Long;
 
-    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+    invoke-virtual {v1}, Ljava/lang/Long;->longValue()J
 
-    move-result-wide v0
+    move-result-wide v1
 
-    move v6, v14
+    move v3, v15
 
-    move/from16 v2, v20
+    move/from16 v4, v17
 
     :goto_3
-    iget v3, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    iget v5, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    const/4 v4, 0x4
+    move-wide/from16 v18, v13
 
-    if-ne v3, v4, :cond_5
+    const/4 v13, 0x4
 
-    move/from16 v3, v20
+    if-ne v5, v13, :cond_5
+
+    move/from16 v5, v17
 
     goto :goto_4
 
     :cond_5
-    move/from16 v3, v19
+    move/from16 v5, v16
 
     :goto_4
-    move/from16 v4, v19
+    move/from16 v13, v16
 
     :goto_5
-    move-object/from16 v9, p6
-
-    move/from16 v29, v2
-
-    move/from16 v27, v3
-
     move/from16 v28, v4
 
-    move v3, v6
+    move/from16 v26, v5
 
-    :goto_6
-    move-object/from16 v6, v21
+    move/from16 v27, v13
 
-    goto/16 :goto_a
+    goto/16 :goto_b
 
     :cond_6
-    move-object/from16 v21, v14
-
-    move v14, v6
-
-    iget-object v0, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
-
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_7
-
-    invoke-virtual {v7, v10}, Lcom/google/android/exoplayer2/Timeline;->getFirstWindowIndex(Z)I
-
-    move-result v0
-
-    :goto_7
-    move-object/from16 v9, p6
-
-    move v3, v0
-
-    move-wide v0, v15
-
-    move/from16 v27, v19
-
-    move/from16 v28, v27
-
-    move/from16 v29, v28
-
-    goto :goto_6
-
-    :cond_7
-    invoke-virtual {v7, v12}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
-
-    move-result v0
-
-    if-ne v0, v14, :cond_9
-
-    iget-object v5, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
-
-    move-object/from16 v0, p6
-
-    move-object/from16 v1, p7
-
-    move/from16 v2, p4
+    move-object/from16 v0, p0
 
     move/from16 v3, p5
 
-    move-object v4, v12
+    move-object v6, v2
 
-    move-object/from16 v6, p0
+    move-wide/from16 v18, v13
 
-    invoke-static/range {v0 .. v6}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolveSubsequentPeriod(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IZLjava/lang/Object;Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/Timeline;)Ljava/lang/Object;
+    iget-object v1, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    move-result-object v0
-
-    if-nez v0, :cond_8
-
-    invoke-virtual {v7, v10}, Lcom/google/android/exoplayer2/Timeline;->getFirstWindowIndex(Z)I
-
-    move-result v0
-
-    move/from16 v4, v20
-
-    goto :goto_8
-
-    :cond_8
-    invoke-virtual {v7, v0, v11}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
-
-    move-result-object v0
-
-    iget v0, v0, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
-
-    move/from16 v4, v19
-
-    :goto_8
-    move-object/from16 v9, p6
-
-    move v3, v0
-
-    move/from16 v28, v4
-
-    move-wide v0, v15
-
-    move/from16 v27, v19
-
-    move/from16 v29, v27
-
-    goto :goto_6
-
-    :cond_9
-    cmp-long v0, v15, v17
-
-    if-nez v0, :cond_a
-
-    invoke-virtual {v7, v12, v11}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
-
-    move-result-object v0
-
-    iget v0, v0, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
-
-    goto :goto_7
-
-    :cond_a
-    if-eqz v13, :cond_c
-
-    iget-object v0, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
-
-    move-object/from16 v6, v21
-
-    iget-object v1, v6, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
-
-    invoke-virtual {v0, v1, v11}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
-
-    iget-object v0, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
-
-    iget v1, v11, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
-
-    move-object/from16 v9, p6
-
-    invoke-virtual {v0, v1, v9}, Lcom/google/android/exoplayer2/Timeline;->getWindow(ILcom/google/android/exoplayer2/Timeline$Window;)Lcom/google/android/exoplayer2/Timeline$Window;
-
-    move-result-object v0
-
-    iget v0, v0, Lcom/google/android/exoplayer2/Timeline$Window;->firstPeriodIndex:I
-
-    iget-object v1, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
-
-    iget-object v2, v6, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
-
-    invoke-virtual {v1, v2}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
     move-result v1
 
-    if-ne v0, v1, :cond_b
+    if-eqz v1, :cond_7
 
-    invoke-virtual/range {p7 .. p7}, Lcom/google/android/exoplayer2/Timeline$Period;->getPositionInWindowUs()J
+    invoke-virtual {v0, v3}, Lcom/google/android/exoplayer2/Timeline;->getFirstWindowIndex(Z)I
 
-    move-result-wide v0
+    move-result v3
 
-    add-long v4, v0, v15
+    :goto_6
+    move-wide v1, v11
 
-    invoke-virtual {v7, v12, v11}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+    :goto_7
+    move/from16 v26, v16
 
-    move-result-object v0
+    move/from16 v27, v26
 
-    iget v3, v0, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
+    move/from16 v28, v27
 
-    move-object/from16 v0, p0
+    goto/16 :goto_b
 
-    move-object/from16 v1, p6
+    :cond_7
+    invoke-virtual {v0, v8}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
 
-    move-object/from16 v2, p7
+    move-result v1
+
+    if-ne v1, v15, :cond_9
+
+    iget-object v5, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+
+    move/from16 v2, p4
+
+    move-object v1, v6
+
+    move-object v4, v8
+
+    move-object v6, v0
+
+    move-object/from16 v0, p6
+
+    invoke-static/range {v0 .. v6}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolveSubsequentPeriod(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IZLjava/lang/Object;Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/Timeline;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    move-object v0, v6
+
+    move-object v6, v1
+
+    if-nez v2, :cond_8
+
+    invoke-virtual {v0, v3}, Lcom/google/android/exoplayer2/Timeline;->getFirstWindowIndex(Z)I
+
+    move-result v1
+
+    move/from16 v13, v17
+
+    :goto_8
+    move v3, v1
+
+    goto :goto_9
+
+    :cond_8
+    invoke-virtual {v0, v2, v6}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+
+    move-result-object v1
+
+    iget v1, v1, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
+
+    move/from16 v13, v16
+
+    goto :goto_8
+
+    :goto_9
+    move-object v8, v4
+
+    move-wide v1, v11
+
+    move/from16 v27, v13
+
+    move/from16 v26, v16
+
+    move/from16 v28, v26
+
+    goto/16 :goto_b
+
+    :cond_9
+    move-object v4, v8
+
+    cmp-long v1, v11, v18
+
+    if-nez v1, :cond_a
+
+    invoke-virtual {v0, v4, v6}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+
+    move-result-object v1
+
+    iget v3, v1, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
+
+    move-object v8, v4
+
+    goto :goto_6
+
+    :cond_a
+    if-eqz v10, :cond_c
+
+    iget-object v1, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+
+    iget-object v2, v9, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
+
+    invoke-virtual {v1, v2, v6}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+
+    iget-object v1, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+
+    iget v2, v6, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
+
+    move-object/from16 v5, p6
+
+    invoke-virtual {v1, v2, v5}, Lcom/google/android/exoplayer2/Timeline;->getWindow(ILcom/google/android/exoplayer2/Timeline$Window;)Lcom/google/android/exoplayer2/Timeline$Window;
+
+    move-result-object v1
+
+    iget v1, v1, Lcom/google/android/exoplayer2/Timeline$Window;->firstPeriodIndex:I
+
+    iget-object v2, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+
+    iget-object v3, v9, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
+
+    invoke-virtual {v2, v3}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+
+    move-result v2
+
+    if-ne v1, v2, :cond_b
+
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/Timeline$Period;->getPositionInWindowUs()J
+
+    move-result-wide v1
+
+    add-long/2addr v1, v11
+
+    invoke-virtual {v0, v4, v6}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+
+    move-result-object v3
+
+    iget v3, v3, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
+
+    move-wide/from16 v29, v1
+
+    move-object v1, v5
+
+    move-wide/from16 v4, v29
+
+    move-object v2, v6
 
     invoke-virtual/range {v0 .. v5}, Lcom/google/android/exoplayer2/Timeline;->getPeriodPositionUs(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IJ)Landroid/util/Pair;
 
-    move-result-object v0
+    move-result-object v3
 
-    iget-object v12, v0, Landroid/util/Pair;->first:Ljava/lang/Object;
+    iget-object v8, v3, Landroid/util/Pair;->first:Ljava/lang/Object;
 
-    iget-object v0, v0, Landroid/util/Pair;->second:Ljava/lang/Object;
+    iget-object v0, v3, Landroid/util/Pair;->second:Ljava/lang/Object;
 
     check-cast v0, Ljava/lang/Long;
 
@@ -6211,39 +6210,37 @@
 
     move-result-wide v0
 
-    goto :goto_9
-
-    :cond_b
-    move-wide v0, v15
-
-    :goto_9
-    move v3, v14
-
-    move/from16 v27, v19
-
-    move/from16 v28, v27
-
-    move/from16 v29, v20
+    move-wide v1, v0
 
     goto :goto_a
 
-    :cond_c
-    move-object/from16 v9, p6
+    :cond_b
+    move-object v8, v4
 
-    move-object/from16 v6, v21
-
-    move v3, v14
-
-    move-wide v0, v15
-
-    move/from16 v27, v19
-
-    move/from16 v28, v27
-
-    move/from16 v29, v28
+    move-wide v1, v11
 
     :goto_a
-    if-eq v3, v14, :cond_d
+    move v3, v15
+
+    move/from16 v26, v16
+
+    move/from16 v27, v26
+
+    move/from16 v28, v17
+
+    goto :goto_b
+
+    :cond_c
+    move-object v8, v4
+
+    move-wide v1, v11
+
+    move v3, v15
+
+    goto/16 :goto_7
+
+    :goto_b
+    if-eq v3, v15, :cond_d
 
     const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
 
@@ -6255,172 +6252,173 @@
 
     invoke-virtual/range {v0 .. v5}, Lcom/google/android/exoplayer2/Timeline;->getPeriodPositionUs(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IJ)Landroid/util/Pair;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget-object v12, v0, Landroid/util/Pair;->first:Ljava/lang/Object;
+    move-object v6, v2
 
-    iget-object v0, v0, Landroid/util/Pair;->second:Ljava/lang/Object;
+    iget-object v8, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
 
-    check-cast v0, Ljava/lang/Long;
+    iget-object v1, v1, Landroid/util/Pair;->second:Ljava/lang/Object;
 
-    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+    check-cast v1, Ljava/lang/Long;
 
-    move-result-wide v0
+    invoke-virtual {v1}, Ljava/lang/Long;->longValue()J
 
-    move-object/from16 v2, p3
+    move-result-wide v1
 
-    move-wide/from16 v25, v17
+    move-wide/from16 v24, v18
 
-    goto :goto_b
-
-    :cond_d
-    move-object/from16 v2, p3
-
-    move-wide/from16 v25, v0
-
-    :goto_b
-    invoke-virtual {v2, v7, v12, v0, v1}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->resolveMediaPeriodIdForAdsAfterPeriodPositionChange(Lcom/google/android/exoplayer2/Timeline;Ljava/lang/Object;J)Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
-
-    move-result-object v2
-
-    iget v3, v2, Lcom/google/android/exoplayer2/source/MediaPeriodId;->nextAdGroupIndex:I
-
-    if-eq v3, v14, :cond_f
-
-    iget v4, v6, Lcom/google/android/exoplayer2/source/MediaPeriodId;->nextAdGroupIndex:I
-
-    if-eq v4, v14, :cond_e
-
-    if-lt v3, v4, :cond_e
-
-    goto :goto_c
-
-    :cond_e
-    move/from16 v3, v19
+    :goto_c
+    move-object/from16 v3, p3
 
     goto :goto_d
 
-    :cond_f
-    :goto_c
-    move/from16 v3, v20
+    :cond_d
+    move-object/from16 v0, p0
+
+    move-object/from16 v6, p7
+
+    move-wide/from16 v24, v1
+
+    goto :goto_c
 
     :goto_d
-    iget-object v4, v6, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
+    invoke-virtual {v3, v0, v8, v1, v2}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->resolveMediaPeriodIdForAdsAfterPeriodPositionChange(Lcom/google/android/exoplayer2/Timeline;Ljava/lang/Object;J)Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    invoke-virtual {v4, v12}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    move-result-object v3
 
-    move-result v4
+    iget v4, v3, Lcom/google/android/exoplayer2/source/MediaPeriodId;->nextAdGroupIndex:I
 
-    if-eqz v4, :cond_10
+    if-eq v4, v15, :cond_f
 
-    invoke-virtual {v6}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->isAd()Z
+    iget v5, v9, Lcom/google/android/exoplayer2/source/MediaPeriodId;->nextAdGroupIndex:I
 
-    move-result v4
+    if-eq v5, v15, :cond_e
 
-    if-nez v4, :cond_10
-
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->isAd()Z
-
-    move-result v4
-
-    if-nez v4, :cond_10
-
-    if-eqz v3, :cond_10
+    if-lt v4, v5, :cond_e
 
     goto :goto_e
 
-    :cond_10
-    move/from16 v20, v19
+    :cond_e
+    move/from16 v4, v16
 
+    goto :goto_f
+
+    :cond_f
     :goto_e
-    invoke-virtual {v7, v12, v11}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+    move/from16 v4, v17
 
-    move-result-object v17
+    :goto_f
+    iget-object v5, v9, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
-    move v12, v13
+    invoke-virtual {v5, v8}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
-    move-object v13, v6
+    move-result v5
 
-    move-object v3, v6
+    if-eqz v5, :cond_10
 
-    move-wide v14, v15
+    invoke-virtual {v9}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->isAd()Z
 
-    move-object/from16 v16, v2
+    move-result v5
 
-    move-wide/from16 v18, v25
+    if-nez v5, :cond_10
 
-    invoke-static/range {v12 .. v19}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isIgnorableServerSideAdInsertionPeriodChange(ZLcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JLcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/Timeline$Period;J)Z
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->isAd()Z
 
-    move-result v4
+    move-result v5
 
-    if-nez v20, :cond_11
+    if-nez v5, :cond_10
 
-    if-eqz v4, :cond_12
+    if-eqz v4, :cond_10
+
+    move/from16 v16, v17
+
+    :cond_10
+    invoke-virtual {v0, v8, v6}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+
+    move-result-object v13
+
+    move v8, v10
+
+    move-wide v10, v11
+
+    move-wide/from16 v14, v24
+
+    move-object v12, v3
+
+    invoke-static/range {v8 .. v15}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->isIgnorableServerSideAdInsertionPeriodChange(ZLcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JLcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/Timeline$Period;J)Z
+
+    move-result v3
+
+    if-nez v16, :cond_11
+
+    if-eqz v3, :cond_12
 
     :cond_11
-    move-object v2, v3
+    move-object v12, v9
 
     :cond_12
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->isAd()Z
+    invoke-virtual {v12}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->isAd()Z
 
-    move-result v4
+    move-result v3
 
-    if-eqz v4, :cond_13
+    if-eqz v3, :cond_13
 
-    invoke-virtual {v2, v3}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v12, v9}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->equals(Ljava/lang/Object;)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_14
+    if-eqz v1, :cond_14
 
-    iget-wide v0, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+    iget-wide v1, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
     :cond_13
-    :goto_f
-    move-wide/from16 v23, v0
+    :goto_10
+    move-wide/from16 v22, v1
 
-    goto :goto_10
+    goto :goto_12
 
     :cond_14
-    iget-object v0, v2, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
+    iget-object v1, v12, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
-    invoke-virtual {v7, v0, v11}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+    invoke-virtual {v0, v1, v6}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
 
-    iget v0, v2, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adIndexInAdGroup:I
+    iget v0, v12, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adIndexInAdGroup:I
 
-    iget v1, v2, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adGroupIndex:I
+    iget v1, v12, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adGroupIndex:I
 
-    invoke-virtual {v11, v1}, Lcom/google/android/exoplayer2/Timeline$Period;->getFirstAdIndexToPlay(I)I
+    invoke-virtual {v6, v1}, Lcom/google/android/exoplayer2/Timeline$Period;->getFirstAdIndexToPlay(I)I
 
     move-result v1
 
     if-ne v0, v1, :cond_15
 
-    invoke-virtual/range {p7 .. p7}, Lcom/google/android/exoplayer2/Timeline$Period;->getAdResumePositionUs()J
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/Timeline$Period;->getAdResumePositionUs()J
 
     move-result-wide v0
 
-    goto :goto_f
+    :goto_11
+    move-wide v1, v0
+
+    goto :goto_10
 
     :cond_15
     const-wide/16 v0, 0x0
 
-    goto :goto_f
+    goto :goto_11
 
-    :goto_10
-    new-instance v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;
+    :goto_12
+    new-instance v20, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;
 
-    move-object/from16 v21, v0
+    move-object/from16 v21, v12
 
-    move-object/from16 v22, v2
+    invoke-direct/range {v20 .. v28}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;-><init>(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJZZZ)V
 
-    invoke-direct/range {v21 .. v29}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PositionUpdateForPlaylistChange;-><init>(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJZZZ)V
-
-    return-object v0
+    return-object v20
 .end method
 
 .method private static resolveSeekPositionUs(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;ZIZLcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)Landroid/util/Pair;
-    .locals 12
+    .locals 9
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -6440,164 +6438,151 @@
         }
     .end annotation
 
-    move-object v7, p0
-
-    move-object v0, p1
-
-    move-object/from16 v8, p6
-
-    iget-object v1, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v2, p1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
-    move-result v2
+    move-result v3
 
-    const/4 v9, 0x0
+    const/4 v8, 0x0
 
-    if-eqz v2, :cond_0
+    if-eqz v3, :cond_0
 
-    return-object v9
+    return-object v8
 
     :cond_0
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    move-object v10, v7
-
-    goto :goto_0
-
-    :cond_1
-    move-object v10, v1
-
-    :goto_0
-    :try_start_0
-    iget v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->windowIndex:I
-
-    iget-wide v5, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->windowPositionUs:J
-
-    move-object v1, v10
-
-    move-object/from16 v2, p5
-
-    move-object/from16 v3, p6
-
-    invoke-virtual/range {v1 .. v6}, Lcom/google/android/exoplayer2/Timeline;->getPeriodPositionUs(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IJ)Landroid/util/Pair;
-
-    move-result-object v1
-    :try_end_0
-    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
-
-    invoke-virtual {p0, v10}, Lcom/google/android/exoplayer2/Timeline;->equals(Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_2
-
-    return-object v1
-
-    :cond_2
-    iget-object v2, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
-
-    invoke-virtual {p0, v2}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
-
-    move-result v2
-
-    const/4 v3, -0x1
-
-    if-eq v2, v3, :cond_4
-
-    iget-object v2, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
-
-    invoke-virtual {v10, v2, v8}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
-
-    move-result-object v2
-
-    iget-boolean v2, v2, Lcom/google/android/exoplayer2/Timeline$Period;->isPlaceholder:Z
-
-    if-eqz v2, :cond_3
-
-    iget v2, v8, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
-
-    move-object/from16 v11, p5
-
-    invoke-virtual {v10, v2, v11}, Lcom/google/android/exoplayer2/Timeline;->getWindow(ILcom/google/android/exoplayer2/Timeline$Window;)Lcom/google/android/exoplayer2/Timeline$Window;
-
-    move-result-object v2
-
-    iget v2, v2, Lcom/google/android/exoplayer2/Timeline$Window;->firstPeriodIndex:I
-
-    iget-object v3, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
-
-    invoke-virtual {v10, v3}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
     move-result v3
 
-    if-ne v2, v3, :cond_3
+    if-eqz v3, :cond_1
 
-    iget-object v1, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
+    move-object v2, p0
 
-    invoke-virtual {p0, v1, v8}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+    :cond_1
+    :try_start_0
+    iget v5, p1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->windowIndex:I
 
-    move-result-object v1
+    iget-wide v6, p1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->windowPositionUs:J
 
-    iget v3, v1, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
+    move-object v3, p5
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->windowPositionUs:J
+    move-object v4, p6
+
+    invoke-virtual/range {v2 .. v7}, Lcom/google/android/exoplayer2/Timeline;->getPeriodPositionUs(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IJ)Landroid/util/Pair;
+
+    move-result-object v5
+    :try_end_0
+    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
+
+    move-object v3, v2
+
+    invoke-virtual {p0, v3}, Lcom/google/android/exoplayer2/Timeline;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_2
+
+    return-object v5
+
+    :cond_2
+    iget-object v4, v5, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    invoke-virtual {p0, v4}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+
+    move-result v4
+
+    const/4 v6, -0x1
+
+    if-eq v4, v6, :cond_4
+
+    iget-object v4, v5, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    invoke-virtual {v3, v4, p6}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+
+    move-result-object v4
+
+    iget-boolean v4, v4, Lcom/google/android/exoplayer2/Timeline$Period;->isPlaceholder:Z
+
+    if-eqz v4, :cond_3
+
+    iget v4, p6, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
+
+    invoke-virtual {v3, v4, p5}, Lcom/google/android/exoplayer2/Timeline;->getWindow(ILcom/google/android/exoplayer2/Timeline$Window;)Lcom/google/android/exoplayer2/Timeline$Window;
+
+    move-result-object v4
+
+    iget v4, v4, Lcom/google/android/exoplayer2/Timeline$Window;->firstPeriodIndex:I
+
+    iget-object v7, v5, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    invoke-virtual {v3, v7}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+
+    move-result v3
+
+    if-ne v4, v3, :cond_3
+
+    iget-object v3, v5, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    invoke-virtual {p0, v3, p6}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+
+    move-result-object v3
+
+    iget v3, v3, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
+
+    iget-wide v4, p1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->windowPositionUs:J
 
     move-object v0, p0
 
-    move-object/from16 v1, p5
+    move-object v1, p5
 
-    move-object/from16 v2, p6
+    move-object v2, p6
 
     invoke-virtual/range {v0 .. v5}, Lcom/google/android/exoplayer2/Timeline;->getPeriodPositionUs(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IJ)Landroid/util/Pair;
 
-    move-result-object v1
+    move-result-object v0
+
+    return-object v0
 
     :cond_3
-    return-object v1
+    return-object v5
 
     :cond_4
-    move-object/from16 v11, p5
-
     if-eqz p2, :cond_5
 
-    iget-object v4, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
-
-    move-object/from16 v0, p5
-
-    move-object/from16 v1, p6
-
-    move v2, p3
-
-    move/from16 v3, p4
-
-    move-object v5, v10
+    iget-object v4, v5, Landroid/util/Pair;->first:Ljava/lang/Object;
 
     move-object v6, p0
 
+    move v2, p3
+
+    move-object v0, p5
+
+    move-object v1, p6
+
+    move-object v5, v3
+
+    move v3, p4
+
     invoke-static/range {v0 .. v6}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolveSubsequentPeriod(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IZLjava/lang/Object;Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/Timeline;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v2
 
-    if-eqz v0, :cond_5
+    if-eqz v2, :cond_5
 
-    invoke-virtual {p0, v0, v8}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+    invoke-virtual {p0, v2, p6}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
 
-    move-result-object v0
+    move-result-object v2
 
-    iget v3, v0, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
+    iget v3, v2, Lcom/google/android/exoplayer2/Timeline$Period;->windowIndex:I
 
     const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
 
     move-object v0, p0
 
-    move-object/from16 v1, p5
+    move-object v1, p5
 
-    move-object/from16 v2, p6
+    move-object v2, p6
 
     invoke-virtual/range {v0 .. v5}, Lcom/google/android/exoplayer2/Timeline;->getPeriodPositionUs(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IJ)Landroid/util/Pair;
 
@@ -6607,7 +6592,7 @@
 
     :catch_0
     :cond_5
-    return-object v9
+    return-object v8
 .end method
 
 .method public static resolveSubsequentPeriod(Lcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;IZLjava/lang/Object;Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/Timeline;)Ljava/lang/Object;
@@ -6636,15 +6621,15 @@
 
     if-ne p4, v1, :cond_1
 
-    move-object v3, p5
+    move-object v6, p0
 
     move-object v5, p1
-
-    move-object v6, p0
 
     move v7, p2
 
     move v8, p3
+
+    move-object v3, p5
 
     invoke-virtual/range {v3 .. v8}, Lcom/google/android/exoplayer2/Timeline;->getNextPeriodIndex(ILcom/google/android/exoplayer2/Timeline$Period;Lcom/google/android/exoplayer2/Timeline$Window;IZ)I
 
@@ -6655,15 +6640,25 @@
     goto :goto_1
 
     :cond_0
-    invoke-virtual {p5, v4}, Lcom/google/android/exoplayer2/Timeline;->getUidOfPeriod(I)Ljava/lang/Object;
+    invoke-virtual {v3, v4}, Lcom/google/android/exoplayer2/Timeline;->getUidOfPeriod(I)Ljava/lang/Object;
 
-    move-result-object p4
+    move-result-object p0
 
-    invoke-virtual {p6, p4}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
+    invoke-virtual {p6, p0}, Lcom/google/android/exoplayer2/Timeline;->getIndexOfPeriod(Ljava/lang/Object;)I
 
     move-result p4
 
     add-int/lit8 v2, v2, 0x1
+
+    move-object p5, v3
+
+    move-object p1, v5
+
+    move-object p0, v6
+
+    move p2, v7
+
+    move p3, v8
 
     goto :goto_0
 
@@ -6673,14 +6668,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_2
+    return-object p0
 
     :cond_2
     invoke-virtual {p6, p4}, Lcom/google/android/exoplayer2/Timeline;->getUidOfPeriod(I)Ljava/lang/Object;
 
     move-result-object p0
 
-    :goto_2
     return-object p0
 .end method
 
@@ -6718,11 +6712,11 @@
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->info:Lcom/google/android/exoplayer2/MediaPeriodInfo;
 
-    iget-object v0, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->id:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->id:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-wide v3, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
     const/4 v5, 0x1
 
@@ -6730,491 +6724,522 @@
 
     move-object v1, p0
 
-    move-object v2, v0
-
     invoke-direct/range {v1 .. v6}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->seekToPeriodPosition(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JZZ)J
 
     move-result-wide v3
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object p0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-wide v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+    iget-wide v5, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    cmp-long v1, v3, v1
+    cmp-long p0, v3, v5
 
-    if-eqz v1, :cond_0
+    if-eqz p0, :cond_0
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object p0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-wide v5, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    iget-wide v5, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    iget-wide v7, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    iget-wide v7, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
     const/4 v10, 0x5
-
-    move-object v1, p0
-
-    move-object v2, v0
 
     move v9, p1
 
     invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handlePositionDiscontinuity(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJZI)Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object p0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     :cond_0
     return-void
 .end method
 
 .method private seekToInternal(Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;)V
-    .locals 18
+    .locals 19
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/ExoPlaybackException;
         }
     .end annotation
 
-    move-object/from16 v11, p0
+    move-object/from16 v1, p0
 
-    move-object/from16 v0, p1
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfoUpdate:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;
 
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfoUpdate:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;
+    const/4 v9, 0x1
 
-    const/4 v8, 0x1
+    invoke-virtual {v0, v9}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;->incrementPendingOperationAcks(I)V
 
-    invoke-virtual {v1, v8}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PlaybackInfoUpdate;->incrementPendingOperationAcks(I)V
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget v5, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->repeatMode:I
 
-    iget v4, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->repeatMode:I
+    iget-boolean v6, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shuffleModeEnabled:Z
 
-    iget-boolean v5, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shuffleModeEnabled:Z
+    iget-object v7, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->window:Lcom/google/android/exoplayer2/Timeline$Window;
 
-    iget-object v6, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->window:Lcom/google/android/exoplayer2/Timeline$Window;
+    iget-object v8, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    iget-object v7, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
+    const/4 v4, 0x1
 
-    const/4 v3, 0x1
+    move-object/from16 v3, p1
 
-    move-object/from16 v2, p1
+    invoke-static/range {v2 .. v8}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolveSeekPositionUs(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;ZIZLcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)Landroid/util/Pair;
 
-    invoke-static/range {v1 .. v7}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolveSeekPositionUs(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;ZIZLcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)Landroid/util/Pair;
+    move-result-object v0
 
-    move-result-object v1
+    const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
 
-    const-wide/16 v2, 0x0
+    const/4 v2, 0x0
 
-    const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
+    if-nez v0, :cond_0
 
-    const/4 v6, 0x0
+    iget-object v8, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    if-nez v1, :cond_0
+    iget-object v8, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget-object v7, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    invoke-direct {v1, v8}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getPlaceholderFirstMediaPeriodPositionUs(Lcom/google/android/exoplayer2/Timeline;)Landroid/util/Pair;
 
-    iget-object v7, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    move-result-object v8
 
-    invoke-direct {v11, v7}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getPlaceholderFirstMediaPeriodPositionUs(Lcom/google/android/exoplayer2/Timeline;)Landroid/util/Pair;
+    iget-object v10, v8, Landroid/util/Pair;->first:Ljava/lang/Object;
 
-    move-result-object v7
+    check-cast v10, Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-object v9, v7, Landroid/util/Pair;->first:Ljava/lang/Object;
+    iget-object v8, v8, Landroid/util/Pair;->second:Ljava/lang/Object;
 
-    check-cast v9, Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    check-cast v8, Ljava/lang/Long;
 
-    iget-object v7, v7, Landroid/util/Pair;->second:Ljava/lang/Object;
+    invoke-virtual {v8}, Ljava/lang/Long;->longValue()J
 
-    check-cast v7, Ljava/lang/Long;
+    move-result-wide v11
 
-    invoke-virtual {v7}, Ljava/lang/Long;->longValue()J
+    iget-object v8, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-wide v12
+    iget-object v8, v8, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget-object v7, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    invoke-virtual {v8}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
-    iget-object v7, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    move-result v8
 
-    invoke-virtual {v7}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
+    xor-int/2addr v8, v9
 
-    move-result v7
-
-    xor-int/2addr v7, v8
-
-    move v10, v7
-
-    move-wide/from16 v16, v4
+    move-wide v5, v6
 
     :goto_0
-    move-wide v4, v12
+    const-wide/16 v15, 0x0
 
-    move-wide/from16 v12, v16
-
-    goto/16 :goto_4
+    goto :goto_4
 
     :cond_0
-    iget-object v7, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
+    iget-object v8, v0, Landroid/util/Pair;->first:Ljava/lang/Object;
 
-    iget-object v9, v1, Landroid/util/Pair;->second:Ljava/lang/Object;
+    iget-object v10, v0, Landroid/util/Pair;->second:Ljava/lang/Object;
 
-    check-cast v9, Ljava/lang/Long;
+    check-cast v10, Ljava/lang/Long;
 
-    invoke-virtual {v9}, Ljava/lang/Long;->longValue()J
+    invoke-virtual {v10}, Ljava/lang/Long;->longValue()J
 
-    move-result-wide v12
+    move-result-wide v11
 
-    iget-wide v9, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->windowPositionUs:J
+    iget-wide v13, v3, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->windowPositionUs:J
 
-    cmp-long v9, v9, v4
+    cmp-long v10, v13, v6
 
-    if-nez v9, :cond_1
+    if-nez v10, :cond_1
 
-    move-wide v9, v4
+    move-wide v13, v6
 
     goto :goto_1
 
     :cond_1
-    move-wide v9, v12
+    move-wide v13, v11
 
     :goto_1
-    iget-object v14, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget-object v10, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    iget-object v15, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v15, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     iget-object v15, v15, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    invoke-virtual {v14, v15, v7, v12, v13}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->resolveMediaPeriodIdForAdsAfterPeriodPositionChange(Lcom/google/android/exoplayer2/Timeline;Ljava/lang/Object;J)Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    invoke-virtual {v10, v15, v8, v11, v12}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->resolveMediaPeriodIdForAdsAfterPeriodPositionChange(Lcom/google/android/exoplayer2/Timeline;Ljava/lang/Object;J)Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    move-result-object v7
+    move-result-object v10
 
-    invoke-virtual {v7}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->isAd()Z
+    invoke-virtual {v10}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->isAd()Z
 
-    move-result v14
+    move-result v8
 
-    if-eqz v14, :cond_3
+    if-eqz v8, :cond_3
 
-    iget-object v4, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v6, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v4, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v6, v6, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget-object v5, v7, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
+    iget-object v7, v10, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
-    iget-object v12, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
+    iget-object v8, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    invoke-virtual {v4, v5, v12}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
+    invoke-virtual {v6, v7, v8}, Lcom/google/android/exoplayer2/Timeline;->getPeriodByUid(Ljava/lang/Object;Lcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
 
-    iget-object v4, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
+    iget-object v6, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    iget v5, v7, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adGroupIndex:I
+    iget v7, v10, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adGroupIndex:I
 
-    invoke-virtual {v4, v5}, Lcom/google/android/exoplayer2/Timeline$Period;->getFirstAdIndexToPlay(I)I
+    invoke-virtual {v6, v7}, Lcom/google/android/exoplayer2/Timeline$Period;->getFirstAdIndexToPlay(I)I
 
-    move-result v4
+    move-result v6
 
-    iget v5, v7, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adIndexInAdGroup:I
+    iget v7, v10, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adIndexInAdGroup:I
 
-    if-ne v4, v5, :cond_2
+    if-ne v6, v7, :cond_2
 
-    iget-object v4, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
+    iget-object v6, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    invoke-virtual {v4}, Lcom/google/android/exoplayer2/Timeline$Period;->getAdResumePositionUs()J
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/Timeline$Period;->getAdResumePositionUs()J
 
-    move-result-wide v4
+    move-result-wide v6
 
-    move-wide v12, v4
+    move-wide v11, v6
 
     goto :goto_2
 
     :cond_2
-    move-wide v12, v2
+    const-wide/16 v11, 0x0
 
     :goto_2
-    move-wide v4, v12
+    move v8, v9
 
-    move-wide v12, v9
+    move-wide v5, v13
 
-    move-object v9, v7
-
-    move v10, v8
-
-    goto :goto_4
+    goto :goto_0
 
     :cond_3
-    iget-wide v14, v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->windowPositionUs:J
+    const-wide/16 v15, 0x0
 
-    cmp-long v4, v14, v4
+    iget-wide v4, v3, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;->windowPositionUs:J
+
+    cmp-long v4, v4, v6
 
     if-nez v4, :cond_4
 
-    move v4, v8
+    move v8, v9
 
     goto :goto_3
 
     :cond_4
-    move v4, v6
+    move v8, v2
 
     :goto_3
-    move-wide/from16 v16, v9
-
-    move v10, v4
-
-    move-object v9, v7
-
-    goto :goto_0
+    move-wide v5, v13
 
     :goto_4
     :try_start_0
-    iget-object v7, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v4, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v7, v7, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v4, v4, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    invoke-virtual {v7}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
+    invoke-virtual {v4}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
-    move-result v7
+    move-result v4
 
-    if-eqz v7, :cond_5
+    if-eqz v4, :cond_5
 
-    iput-object v0, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingInitialSeekPosition:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;
+    iput-object v3, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingInitialSeekPosition:Lcom/google/android/exoplayer2/ExoPlayerImplInternal$SeekPosition;
 
-    goto :goto_5
+    goto :goto_6
 
     :catchall_0
     move-exception v0
 
-    move-wide v7, v4
+    move v9, v8
 
-    goto/16 :goto_a
-
-    :cond_5
-    const/4 v0, 0x4
-
-    if-nez v1, :cond_7
-
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
-
-    iget v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
-
-    if-eq v1, v8, :cond_6
-
-    invoke-direct {v11, v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setState(I)V
-
-    :cond_6
-    invoke-direct {v11, v6, v8, v6, v8}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetInternal(ZZZZ)V
+    move-object v2, v10
 
     :goto_5
-    move-wide v7, v4
+    move-wide v3, v11
 
-    goto/16 :goto_9
+    goto/16 :goto_10
 
-    :cond_7
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    :cond_5
+    const/4 v3, 0x4
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    if-nez v0, :cond_7
 
-    invoke-virtual {v9, v1}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->equals(Ljava/lang/Object;)Z
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result v1
+    iget v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    if-eqz v1, :cond_a
+    if-eq v0, v9, :cond_6
 
-    iget-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    invoke-direct {v1, v3}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->setState(I)V
 
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_8
-
-    iget-boolean v7, v1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->prepared:Z
-
-    if-eqz v7, :cond_8
-
-    cmp-long v2, v4, v2
-
-    if-eqz v2, :cond_8
-
-    iget-object v1, v1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->mediaPeriod:Lcom/google/android/exoplayer2/source/MediaPeriod;
-
-    iget-object v2, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->seekParameters:Lcom/google/android/exoplayer2/SeekParameters;
-
-    invoke-interface {v1, v4, v5, v2}, Lcom/google/android/exoplayer2/source/MediaPeriod;->getAdjustedSeekPositionUs(JLcom/google/android/exoplayer2/SeekParameters;)J
-
-    move-result-wide v1
-
-    goto :goto_6
-
-    :cond_8
-    move-wide v1, v4
+    :cond_6
+    invoke-direct {v1, v2, v9, v2, v9}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetInternal(ZZZZ)V
 
     :goto_6
-    invoke-static {v1, v2}, Lcom/google/android/exoplayer2/util/Util;->usToMs(J)J
+    move-object v2, v10
 
-    move-result-wide v14
+    move-wide v3, v11
 
-    iget-object v3, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    :goto_7
+    move v9, v8
 
-    iget-wide v6, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+    goto/16 :goto_e
 
-    invoke-static {v6, v7}, Lcom/google/android/exoplayer2/util/Util;->usToMs(J)J
+    :cond_7
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-wide v6
+    iget-object v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    cmp-long v3, v14, v6
+    invoke-virtual {v10, v0}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_b
-
-    iget-object v3, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
-
-    iget v6, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
-
-    const/4 v7, 0x2
-
-    if-eq v6, v7, :cond_9
-
-    const/4 v7, 0x3
-
-    if-ne v6, v7, :cond_b
-
-    :cond_9
-    iget-wide v7, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+    move-result v0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    const/4 v0, 0x2
+    if-eqz v0, :cond_b
 
-    move-object/from16 v1, p0
+    :try_start_1
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    move-object v2, v9
-
-    move-wide v3, v7
-
-    move-wide v5, v12
-
-    move v9, v10
-
-    move v10, v0
-
-    invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handlePositionDiscontinuity(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJZI)Lcom/google/android/exoplayer2/PlaybackInfo;
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
 
     move-result-object v0
-
-    iput-object v0, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
-
-    return-void
-
-    :cond_a
-    move-wide v1, v4
-
-    :cond_b
-    :try_start_1
-    iget-object v3, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
-
-    iget v3, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
-
-    if-ne v3, v0, :cond_c
-
-    move v0, v8
-
-    goto :goto_7
-
-    :cond_c
-    const/4 v0, 0x0
-
-    :goto_7
-    invoke-direct {v11, v9, v1, v2, v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->seekToPeriodPosition(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JZ)J
-
-    move-result-wide v14
     :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_2
 
-    cmp-long v0, v4, v14
+    if-eqz v0, :cond_8
 
-    if-eqz v0, :cond_d
+    :try_start_2
+    iget-boolean v4, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->prepared:Z
+
+    if-eqz v4, :cond_8
+
+    cmp-long v4, v11, v15
+
+    if-eqz v4, :cond_8
+
+    iget-object v0, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->mediaPeriod:Lcom/google/android/exoplayer2/source/MediaPeriod;
+
+    iget-object v4, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->seekParameters:Lcom/google/android/exoplayer2/SeekParameters;
+
+    invoke-interface {v0, v11, v12, v4}, Lcom/google/android/exoplayer2/source/MediaPeriod;->getAdjustedSeekPositionUs(JLcom/google/android/exoplayer2/SeekParameters;)J
+
+    move-result-wide v13
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     goto :goto_8
 
-    :cond_d
-    const/4 v8, 0x0
+    :cond_8
+    move-wide v13, v11
 
     :goto_8
-    or-int/2addr v8, v10
+    :try_start_3
+    invoke-static {v13, v14}, Lcom/google/android/exoplayer2/util/Util;->usToMs(J)J
 
-    :try_start_2
-    iget-object v0, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    move-result-wide v15
 
-    iget-object v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_2
 
-    iget-object v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    move-object v4, v10
 
-    move-object/from16 v1, p0
+    :try_start_4
+    iget-wide v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+
+    invoke-static {v9, v10}, Lcom/google/android/exoplayer2/util/Util;->usToMs(J)J
+
+    move-result-wide v9
+
+    cmp-long v0, v15, v9
+
+    if-nez v0, :cond_9
+
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+
+    iget v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+
+    const/4 v10, 0x2
+
+    if-eq v9, v10, :cond_a
+
+    const/4 v10, 0x3
+
+    if-ne v9, v10, :cond_9
+
+    goto :goto_9
+
+    :cond_9
+    move v9, v8
+
+    goto :goto_c
+
+    :cond_a
+    :goto_9
+    iget-wide v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    const/4 v10, 0x2
+
+    move v9, v8
+
+    move-wide v7, v2
+
+    move-wide/from16 v17, v2
 
     move-object v2, v4
 
-    move-object v3, v9
+    move-wide/from16 v3, v17
 
-    move-wide v6, v12
-
-    invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePlaybackSpeedSettingsForNewPeriod(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;J)V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
-
-    move v10, v8
-
-    move-wide v7, v14
-
-    :goto_9
-    const/4 v0, 0x2
-
-    move-object/from16 v1, p0
-
-    move-object v2, v9
-
-    move-wide v3, v7
-
-    move-wide v5, v12
-
-    move v9, v10
-
-    move v10, v0
-
+    :goto_a
     invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handlePositionDiscontinuity(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJZI)Lcom/google/android/exoplayer2/PlaybackInfo;
 
     move-result-object v0
 
-    iput-object v0, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     return-void
 
     :catchall_1
     move-exception v0
 
-    move v10, v8
+    move v9, v8
 
-    move-wide v7, v14
+    :goto_b
+    move-object v2, v4
 
-    :goto_a
-    const/4 v14, 0x2
+    goto :goto_5
+
+    :catchall_2
+    move-exception v0
+
+    move v9, v8
+
+    move-object v4, v10
+
+    goto :goto_b
+
+    :cond_b
+    move v9, v8
+
+    move-object v4, v10
+
+    move-wide v13, v11
+
+    :goto_c
+    :try_start_5
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+
+    iget v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+
+    if-ne v0, v3, :cond_c
+
+    const/4 v0, 0x1
+
+    goto :goto_d
+
+    :cond_c
+    move v0, v2
+
+    :goto_d
+    invoke-direct {v1, v4, v13, v14, v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->seekToPeriodPosition(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JZ)J
+
+    move-result-wide v13
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_5
+
+    cmp-long v0, v11, v13
+
+    if-eqz v0, :cond_d
+
+    const/4 v2, 0x1
+
+    :cond_d
+    or-int v8, v9, v2
+
+    :try_start_6
+    iget-object v0, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+
+    iget-object v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_4
+
+    move-object v3, v4
+
+    move-object v4, v2
+
+    move-wide v6, v5
+
+    move-object v5, v0
+
+    :try_start_7
+    invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePlaybackSpeedSettingsForNewPeriod(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;J)V
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_3
+
+    move-object v2, v3
+
+    move-wide v5, v6
+
+    move-wide v3, v13
+
+    goto/16 :goto_7
+
+    :goto_e
+    const/4 v10, 0x2
+
+    move-wide v7, v3
 
     move-object/from16 v1, p0
 
-    move-object v2, v9
+    goto :goto_a
 
-    move-wide v3, v7
+    :catchall_3
+    move-exception v0
 
-    move-wide v5, v12
+    move-object v2, v3
 
-    move v9, v10
+    move-wide v5, v6
 
-    move v10, v14
+    :goto_f
+    move v9, v8
+
+    move-wide v3, v13
+
+    goto :goto_10
+
+    :catchall_4
+    move-exception v0
+
+    move-object v2, v4
+
+    goto :goto_f
+
+    :catchall_5
+    move-exception v0
+
+    goto :goto_b
+
+    :goto_10
+    const/4 v10, 0x2
+
+    move-wide v7, v3
 
     invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handlePositionDiscontinuity(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJZI)Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-object v1
+    move-result-object v2
 
-    iput-object v1, v11, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object v2, v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     throw v0
 .end method
@@ -7246,6 +7271,14 @@
     const/4 v0, 0x1
 
     :goto_0
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move-wide v3, p2
+
+    move v6, p4
+
     move v5, v0
 
     goto :goto_1
@@ -7255,16 +7288,8 @@
 
     goto :goto_0
 
-    :goto_1
-    move-object v1, p0
-
-    move-object v2, p1
-
-    move-wide v3, p2
-
-    move v6, p4
-
     .line 3
+    :goto_1
     invoke-direct/range {v1 .. v6}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->seekToPeriodPosition(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JZZ)J
 
     move-result-wide p0
@@ -7512,7 +7537,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->sendMessageToTarget(Lcom/google/android/exoplayer2/PlayerMessage;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
@@ -7533,16 +7558,16 @@
 
     invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    new-instance v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;
+    new-instance v1, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;
 
-    invoke-direct {v0, p1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;-><init>(Lcom/google/android/exoplayer2/PlayerMessage;)V
+    invoke-direct {v1, p1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;-><init>(Lcom/google/android/exoplayer2/PlayerMessage;)V
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v3, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
     iget v4, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->repeatMode:I
 
@@ -7552,32 +7577,29 @@
 
     iget-object v7, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    move-object v1, v0
-
-    move-object v2, v3
+    move-object v3, v2
 
     invoke-static/range {v1 .. v7}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resolvePendingMessagePosition(Lcom/google/android/exoplayer2/ExoPlayerImplInternal$PendingMessageInfo;Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/Timeline;IZLcom/google/android/exoplayer2/Timeline$Window;Lcom/google/android/exoplayer2/Timeline$Period;)Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_2
+    if-eqz v0, :cond_2
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingMessages:Ljava/util/ArrayList;
 
-    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->pendingMessages:Ljava/util/ArrayList;
 
     invoke-static {p0}, Ljava/util/Collections;->sort(Ljava/util/List;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const/4 p0, 0x0
 
     invoke-virtual {p1, p0}, Lcom/google/android/exoplayer2/PlayerMessage;->markAsProcessed(Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -7595,7 +7617,7 @@
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackLooper:Landroid/os/Looper;
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_2
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->deliverMessage(Lcom/google/android/exoplayer2/PlayerMessage;)V
 
@@ -7607,18 +7629,24 @@
 
     const/4 v1, 0x2
 
-    if-eq p1, v0, :cond_0
+    if-eq p1, v0, :cond_1
 
-    if-ne p1, v1, :cond_2
+    if-ne p1, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handler:Lcom/google/android/exoplayer2/util/HandlerWrapper;
 
     invoke-interface {p0, v1}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->sendEmptyMessage(I)Z
 
-    goto :goto_0
+    return-void
 
-    :cond_1
+    :cond_2
     iget-object p0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handler:Lcom/google/android/exoplayer2/util/HandlerWrapper;
 
     const/16 v0, 0xf
@@ -7629,8 +7657,6 @@
 
     invoke-interface {p0}, Lcom/google/android/exoplayer2/util/HandlerWrapper$Message;->sendToTarget()V
 
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -7790,7 +7816,7 @@
 
     monitor-exit p0
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p1
@@ -7802,7 +7828,6 @@
     throw p1
 
     :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -7911,7 +7936,7 @@
 
     invoke-interface {p0, p1}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->sendEmptyMessage(I)Z
 
-    goto :goto_1
+    return-void
 
     :cond_2
     :goto_0
@@ -7921,7 +7946,6 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    :goto_1
     return-void
 .end method
 
@@ -8007,7 +8031,7 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->updatePlaybackPositions()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
@@ -8026,7 +8050,7 @@
 
     invoke-interface {p0, p3}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->sendEmptyMessage(I)Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-ne p1, p3, :cond_2
@@ -8036,7 +8060,6 @@
     invoke-interface {p0, p3}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->sendEmptyMessage(I)Z
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -8248,7 +8271,9 @@
 
     if-eqz p0, :cond_3
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_3
     return v1
@@ -8296,9 +8321,10 @@
 
     move-result-wide v0
 
+    :goto_0
     move-wide v4, v0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_1
     iget-wide v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
@@ -8311,11 +8337,11 @@
 
     iget-wide v3, v0, Lcom/google/android/exoplayer2/MediaPeriodInfo;->startPositionUs:J
 
-    sub-long/2addr v1, v3
+    sub-long v0, v1, v3
 
-    move-wide v4, v1
+    goto :goto_0
 
-    :goto_0
+    :goto_1
     iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->loadControl:Lcom/google/android/exoplayer2/LoadControl;
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
@@ -8348,12 +8374,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -8472,9 +8497,9 @@
     move p1, v0
 
     :goto_3
-    if-nez v1, :cond_6
+    if-nez v1, :cond_7
 
-    if-nez p1, :cond_6
+    if-nez p1, :cond_7
 
     iget-object v5, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->loadControl:Lcom/google/android/exoplayer2/LoadControl;
 
@@ -8496,13 +8521,16 @@
 
     move-result p0
 
-    if-eqz p0, :cond_7
+    if-eqz p0, :cond_6
+
+    goto :goto_4
 
     :cond_6
-    move v0, v2
+    return v0
 
     :cond_7
-    return v0
+    :goto_4
+    return v2
 .end method
 
 .method private shouldUseLivePlaybackSpeedControl(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;)Z
@@ -8561,7 +8589,9 @@
 
     if-eqz p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     :goto_0
@@ -8799,232 +8829,239 @@
 .end method
 
 .method private updatePlaybackPositions()V
-    .locals 11
+    .locals 13
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/ExoPlaybackException;
         }
     .end annotation
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getPlayingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-nez v0, :cond_0
+    if-nez v1, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
-    iget-boolean v1, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->prepared:Z
+    iget-boolean v2, v1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->prepared:Z
 
-    const-wide v2, -0x7fffffffffffffffL    # -4.9E-324
+    const-wide v3, -0x7fffffffffffffffL    # -4.9E-324
 
-    if-eqz v1, :cond_1
+    if-eqz v2, :cond_1
 
-    iget-object v1, v0, Lcom/google/android/exoplayer2/MediaPeriodHolder;->mediaPeriod:Lcom/google/android/exoplayer2/source/MediaPeriod;
+    iget-object v2, v1, Lcom/google/android/exoplayer2/MediaPeriodHolder;->mediaPeriod:Lcom/google/android/exoplayer2/source/MediaPeriod;
 
-    invoke-interface {v1}, Lcom/google/android/exoplayer2/source/MediaPeriod;->readDiscontinuity()J
+    invoke-interface {v2}, Lcom/google/android/exoplayer2/source/MediaPeriod;->readDiscontinuity()J
 
-    move-result-wide v4
-
-    move-wide v6, v4
+    move-result-wide v5
 
     goto :goto_0
 
     :cond_1
-    move-wide v6, v2
+    move-wide v5, v3
 
     :goto_0
-    cmp-long v1, v6, v2
+    cmp-long v2, v5, v3
 
     const/4 v10, 0x0
 
-    if-eqz v1, :cond_2
+    if-eqz v2, :cond_2
 
-    invoke-direct {p0, v6, v7}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetRendererPosition(J)V
+    invoke-direct {p0, v5, v6}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->resetRendererPosition(J)V
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-wide v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
+    iget-wide v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    cmp-long v0, v6, v0
+    cmp-long v1, v5, v1
 
-    if-eqz v0, :cond_4
+    if-eqz v1, :cond_4
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v2, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    iget-wide v3, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
     const/4 v8, 0x1
 
     const/4 v9, 0x5
 
-    move-object v0, p0
+    move-object v1, v2
 
-    move-wide v2, v6
+    move-wide v11, v5
+
+    move-wide v4, v3
+
+    move-wide v2, v11
+
+    move-wide v6, v2
+
+    move-object v0, p0
 
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handlePositionDiscontinuity(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJZI)Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-object v0
+    move-result-object v1
 
-    iput-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iput-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
     goto :goto_2
 
     :cond_2
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
+    iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
 
-    iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getReadingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getReadingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
 
-    move-result-object v2
+    move-result-object v3
 
-    if-eq v0, v2, :cond_3
+    if-eq v1, v3, :cond_3
 
-    const/4 v2, 0x1
+    const/4 v3, 0x1
 
     goto :goto_1
 
     :cond_3
-    move v2, v10
+    move v3, v10
 
     :goto_1
-    invoke-virtual {v1, v2}, Lcom/google/android/exoplayer2/DefaultMediaClock;->syncAndGetPositionUs(Z)J
-
-    move-result-wide v1
-
-    iput-wide v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
-
-    invoke-virtual {v0, v1, v2}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->toPeriodTime(J)J
-
-    move-result-wide v0
-
-    iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
-
-    iget-wide v2, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
-
-    invoke-direct {p0, v2, v3, v0, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->maybeTriggerPendingMessages(JJ)V
-
-    iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
-
-    iput-wide v0, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
-
-    :cond_4
-    :goto_2
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
-
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getLoadingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
-
-    invoke-virtual {v0}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getBufferedPositionUs()J
+    invoke-virtual {v2, v3}, Lcom/google/android/exoplayer2/DefaultMediaClock;->syncAndGetPositionUs(Z)J
 
     move-result-wide v2
 
-    iput-wide v2, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
+    iput-wide v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->rendererPositionUs:J
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
-
-    invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getTotalBufferedDurationUs()J
+    invoke-virtual {v1, v2, v3}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->toPeriodTime(J)J
 
     move-result-wide v1
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->totalBufferedDurationUs:J
+    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-wide v3, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    iget-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+    invoke-direct {p0, v3, v4, v1, v2}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->maybeTriggerPendingMessages(JJ)V
 
-    if-eqz v1, :cond_5
+    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    iput-wide v1, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    const/4 v2, 0x3
+    :cond_4
+    :goto_2
+    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->queue:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    if-ne v1, v2, :cond_5
-
-    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
-
-    iget-object v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
-
-    invoke-direct {p0, v1, v0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shouldUseLivePlaybackSpeedControl(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_5
-
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
-
-    iget-object v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
-
-    iget v0, v0, Lcom/google/android/exoplayer2/PlaybackParameters;->speed:F
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    cmpl-float v0, v0, v1
-
-    if-nez v0, :cond_5
-
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->livePlaybackSpeedControl:Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;
-
-    invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getCurrentLiveOffsetUs()J
-
-    move-result-wide v1
-
-    invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getTotalBufferedDurationUs()J
-
-    move-result-wide v3
-
-    invoke-interface {v0, v1, v2, v3, v4}, Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;->getAdjustedPlaybackSpeed(JJ)F
-
-    move-result v0
-
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
-
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/DefaultMediaClock;->getPlaybackParameters()Lcom/google/android/exoplayer2/PlaybackParameters;
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->getLoadingPeriod()Lcom/google/android/exoplayer2/MediaPeriodHolder;
 
     move-result-object v1
-
-    iget v1, v1, Lcom/google/android/exoplayer2/PlaybackParameters;->speed:F
-
-    cmpl-float v1, v1, v0
-
-    if-eqz v1, :cond_5
-
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v2, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/MediaPeriodHolder;->getBufferedPositionUs()J
 
-    invoke-virtual {v2, v0}, Lcom/google/android/exoplayer2/PlaybackParameters;->withSpeed(F)Lcom/google/android/exoplayer2/PlaybackParameters;
+    move-result-wide v3
 
-    move-result-object v0
+    iput-wide v3, v2, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
 
-    invoke-virtual {v1, v0}, Lcom/google/android/exoplayer2/DefaultMediaClock;->setPlaybackParameters(Lcom/google/android/exoplayer2/PlaybackParameters;)V
+    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+    invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getTotalBufferedDurationUs()J
 
-    iget-object v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
+    move-result-wide v2
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
+    iput-wide v2, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->totalBufferedDurationUs:J
 
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/DefaultMediaClock;->getPlaybackParameters()Lcom/google/android/exoplayer2/PlaybackParameters;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-result-object v1
+    iget-boolean v2, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+
+    if-eqz v2, :cond_5
+
+    iget v2, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+
+    const/4 v3, 0x3
+
+    if-ne v2, v3, :cond_5
+
+    iget-object v2, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+
+    iget-object v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+
+    invoke-direct {p0, v2, v1}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->shouldUseLivePlaybackSpeedControl(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_5
+
+    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+
+    iget-object v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
 
     iget v1, v1, Lcom/google/android/exoplayer2/PlaybackParameters;->speed:F
 
-    invoke-direct {p0, v0, v1, v10, v10}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handlePlaybackParameters(Lcom/google/android/exoplayer2/PlaybackParameters;FZZ)V
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    cmpl-float v1, v1, v2
+
+    if-nez v1, :cond_5
+
+    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->livePlaybackSpeedControl:Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;
+
+    invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getCurrentLiveOffsetUs()J
+
+    move-result-wide v2
+
+    invoke-direct {p0}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->getTotalBufferedDurationUs()J
+
+    move-result-wide v4
+
+    invoke-interface {v1, v2, v3, v4, v5}, Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;->getAdjustedPlaybackSpeed(JJ)F
+
+    move-result v1
+
+    iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
+
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/DefaultMediaClock;->getPlaybackParameters()Lcom/google/android/exoplayer2/PlaybackParameters;
+
+    move-result-object v2
+
+    iget v2, v2, Lcom/google/android/exoplayer2/PlaybackParameters;->speed:F
+
+    cmpl-float v2, v2, v1
+
+    if-eqz v2, :cond_5
+
+    iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
+
+    iget-object v3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+
+    iget-object v3, v3, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
+
+    invoke-virtual {v3, v1}, Lcom/google/android/exoplayer2/PlaybackParameters;->withSpeed(F)Lcom/google/android/exoplayer2/PlaybackParameters;
+
+    move-result-object v1
+
+    invoke-virtual {v2, v1}, Lcom/google/android/exoplayer2/DefaultMediaClock;->setPlaybackParameters(Lcom/google/android/exoplayer2/PlaybackParameters;)V
+
+    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->playbackInfo:Lcom/google/android/exoplayer2/PlaybackInfo;
+
+    iget-object v1, v1, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
+
+    iget-object v2, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
+
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/DefaultMediaClock;->getPlaybackParameters()Lcom/google/android/exoplayer2/PlaybackParameters;
+
+    move-result-object v2
+
+    iget v2, v2, Lcom/google/android/exoplayer2/PlaybackParameters;->speed:F
+
+    invoke-direct {p0, v1, v2, v10, v10}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handlePlaybackParameters(Lcom/google/android/exoplayer2/PlaybackParameters;FZZ)V
 
     :cond_5
+    :goto_3
     return-void
 .end method
 
@@ -9035,7 +9072,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_2
+    if-nez v0, :cond_1
 
     invoke-virtual {p2}, Lcom/google/android/exoplayer2/source/MediaPeriodId;->isAd()Z
 
@@ -9063,16 +9100,15 @@
 
     move-result p2
 
-    if-nez p2, :cond_1
+    if-nez p2, :cond_4
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->mediaClock:Lcom/google/android/exoplayer2/DefaultMediaClock;
 
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/DefaultMediaClock;->setPlaybackParameters(Lcom/google/android/exoplayer2/PlaybackParameters;)V
 
-    :cond_1
     return-void
 
-    :cond_2
+    :cond_1
     iget-object v0, p2, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->period:Lcom/google/android/exoplayer2/Timeline$Period;
@@ -9105,7 +9141,7 @@
 
     cmp-long v2, p5, v0
 
-    if-eqz v2, :cond_3
+    if-eqz v2, :cond_2
 
     iget-object p3, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->livePlaybackSpeedControl:Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;
 
@@ -9117,9 +9153,9 @@
 
     invoke-interface {p3, p0, p1}, Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;->setTargetLiveOffsetOverrideUs(J)V
 
-    goto :goto_2
+    return-void
 
-    :cond_3
+    :cond_2
     iget-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->window:Lcom/google/android/exoplayer2/Timeline$Window;
 
     iget-object p1, p1, Lcom/google/android/exoplayer2/Timeline$Window;->uid:Ljava/lang/Object;
@@ -9128,7 +9164,7 @@
 
     move-result p2
 
-    if-nez p2, :cond_4
+    if-nez p2, :cond_3
 
     iget-object p2, p4, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
@@ -9150,7 +9186,7 @@
 
     goto :goto_1
 
-    :cond_4
+    :cond_3
     const/4 p2, 0x0
 
     :goto_1
@@ -9158,14 +9194,13 @@
 
     move-result p1
 
-    if-nez p1, :cond_5
+    if-nez p1, :cond_4
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->livePlaybackSpeedControl:Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;
 
     invoke-interface {p0, v0, v1}, Lcom/google/android/exoplayer2/LivePlaybackSpeedControl;->setTargetLiveOffsetOverrideUs(J)V
 
-    :cond_5
-    :goto_2
+    :cond_4
     return-void
 .end method
 
@@ -9323,7 +9358,7 @@
 
 # virtual methods
 .method public addMediaSources(ILjava/util/List;Lcom/google/android/exoplayer2/source/ShuffleOrder;)V
-    .locals 8
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I",
@@ -9337,15 +9372,13 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handler:Lcom/google/android/exoplayer2/util/HandlerWrapper;
 
-    new-instance v7, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$MediaSourceListUpdateMessage;
+    new-instance v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$MediaSourceListUpdateMessage;
 
     const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
 
     const/4 v6, 0x0
 
     const/4 v3, -0x1
-
-    move-object v0, v7
 
     move-object v1, p2
 
@@ -9357,7 +9390,7 @@
 
     const/4 p3, 0x0
 
-    invoke-interface {p0, p2, p1, p3, v7}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->obtainMessage(IIILjava/lang/Object;)Lcom/google/android/exoplayer2/util/HandlerWrapper$Message;
+    invoke-interface {p0, p2, p1, p3, v0}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->obtainMessage(IIILjava/lang/Object;)Lcom/google/android/exoplayer2/util/HandlerWrapper$Message;
 
     move-result-object p0
 
@@ -10320,7 +10353,7 @@
 .end method
 
 .method public setMediaSources(Ljava/util/List;IJLcom/google/android/exoplayer2/source/ShuffleOrder;)V
-    .locals 8
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -10334,25 +10367,23 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal;->handler:Lcom/google/android/exoplayer2/util/HandlerWrapper;
 
-    new-instance v7, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$MediaSourceListUpdateMessage;
+    new-instance v0, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$MediaSourceListUpdateMessage;
 
     const/4 v6, 0x0
 
-    move-object v0, v7
-
     move-object v1, p1
-
-    move-object v2, p5
 
     move v3, p2
 
     move-wide v4, p3
 
+    move-object v2, p5
+
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/ExoPlayerImplInternal$MediaSourceListUpdateMessage;-><init>(Ljava/util/List;Lcom/google/android/exoplayer2/source/ShuffleOrder;IJLcom/google/android/exoplayer2/ExoPlayerImplInternal$1;)V
 
     const/16 p1, 0x11
 
-    invoke-interface {p0, p1, v7}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->obtainMessage(ILjava/lang/Object;)Lcom/google/android/exoplayer2/util/HandlerWrapper$Message;
+    invoke-interface {p0, p1, v0}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->obtainMessage(ILjava/lang/Object;)Lcom/google/android/exoplayer2/util/HandlerWrapper$Message;
 
     move-result-object p0
 

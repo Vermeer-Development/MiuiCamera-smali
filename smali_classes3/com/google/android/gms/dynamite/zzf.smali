@@ -41,7 +41,7 @@
 
     iput v0, p0, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->selection:I
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p3, p1, p2}, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$IVersions;->zza(Landroid/content/Context;Ljava/lang/String;)I
@@ -57,6 +57,5 @@
     iput p1, p0, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->selection:I
 
     :cond_1
-    :goto_0
     return-object p0
 .end method

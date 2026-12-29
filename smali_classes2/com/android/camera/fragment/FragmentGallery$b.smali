@@ -39,7 +39,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentGallery$b;->a:Lcom/android/camera/fragment/FragmentGallery;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/FragmentGallery;->vd(Lcom/android/camera/fragment/FragmentGallery;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/android/camera/fragment/FragmentGallery;->yd(Lcom/android/camera/fragment/FragmentGallery;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -59,7 +59,7 @@
 
     invoke-virtual {v1, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
-    invoke-virtual {v0}, Lcom/android/camera/fragment/FragmentGallery;->Pd()V
+    invoke-virtual {v0}, Lcom/android/camera/fragment/FragmentGallery;->Rd()V
 
     return-void
 .end method

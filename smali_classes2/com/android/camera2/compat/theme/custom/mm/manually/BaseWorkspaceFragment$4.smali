@@ -100,7 +100,7 @@
     :goto_0
     const-string p2, "onTextChanged hasValidText = "
 
-    invoke-static {p2, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p2, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p2
 

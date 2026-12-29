@@ -24,17 +24,17 @@
 .method private getFitCenterWidth(Landroid/content/Context;)I
     .locals 0
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p0
 
-    invoke-static {p1}, Lr5/c;->k(Landroid/content/Context;)I
+    invoke-static {p1}, Lt5/c;->k(Landroid/content/Context;)I
 
     move-result p1
 
@@ -42,14 +42,13 @@
 
     sub-int/2addr p0, p1
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -103,10 +102,10 @@
     return p0
 .end method
 
-.method private onLongExposeFinish(LU1/c;Ll5/b;)V
+.method private onLongExposeFinish(LW1/b;Ln5/b;)V
     .locals 1
 
-    iget-object p0, p2, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object p0, p2, Ln5/b;->k:Ljava/util/ArrayList;
 
     invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -123,46 +122,46 @@
 
     move-result-object p1
 
-    check-cast p1, Lh5/c;
+    check-cast p1, Lj5/c;
 
-    iget v0, p1, Lh5/c;->h:F
+    iget v0, p1, Lj5/c;->h:F
 
-    invoke-virtual {p1, v0}, Lh5/c;->k(F)V
+    invoke-virtual {p1, v0}, Lj5/c;->k(F)V
 
-    iget v0, p1, Lh5/c;->g:F
+    iget v0, p1, Lj5/c;->g:F
 
-    invoke-virtual {p1, v0}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {p1, v0}, Lj5/c;->m(F)Lj5/c;
 
     move-result-object v0
 
-    iget p1, p1, Lh5/c;->i:I
+    iget p1, p1, Lj5/c;->i:I
 
-    invoke-virtual {v0, p1}, Lh5/c;->i(I)V
+    invoke-virtual {v0, p1}, Lj5/c;->i(I)V
 
     goto :goto_0
 
     :cond_0
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Ll5/v;->Y:F
+    iget p1, p0, Ln5/u;->Y:F
 
-    invoke-virtual {p0, p1}, Ll5/v;->t(F)V
+    invoke-virtual {p0, p1}, Ln5/u;->t(F)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Ll5/v;->c0:I
+    iget p1, p0, Ln5/u;->c0:I
 
-    invoke-virtual {p0, p1}, Ll5/v;->s(I)V
+    invoke-virtual {p0, p1}, Ln5/u;->s(I)V
 
-    iget-object p0, p2, Ll5/b;->f:Ll5/o;
+    iget-object p0, p2, Ln5/b;->f:Ln5/n;
 
-    iget p1, p0, Ll5/o;->T:I
+    iget p1, p0, Ln5/n;->T:I
 
-    iput p1, p0, Ll5/o;->S:I
+    iput p1, p0, Ln5/n;->S:I
 
     const/4 p1, 0x0
 
-    iput p1, p0, Ll5/o;->U:I
+    iput p1, p0, Ln5/n;->U:I
 
     return-void
 .end method
@@ -204,19 +203,19 @@
 .method public adjustMiLiveTintColor(Landroid/widget/ImageView;Landroid/widget/ImageView;Landroid/widget/ImageView;Landroid/content/Context;)V
     .locals 3
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const/4 v1, 0x1
 
     const v2, 0x7f060ac8
 
-    invoke-virtual {v0, v2, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v2, v1}, La0/d;->a(IZ)I
 
     move-result v0
 
-    sget-object v1, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
-    iget-boolean v2, v1, LY/a;->b:Z
+    iget-boolean v2, v1, La0/a;->b:Z
 
     if-nez v2, :cond_0
 
@@ -227,7 +226,7 @@
     invoke-virtual {p3}, Landroid/widget/ImageView;->clearColorFilter()V
 
     :cond_0
-    const v2, 0x7f080721
+    const v2, 0x7f080722
 
     invoke-direct {p0, p4, v2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->getIconDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
@@ -235,7 +234,7 @@
 
     invoke-virtual {p1, v2}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    const v2, 0x7f080697
+    const v2, 0x7f080698
 
     invoke-direct {p0, p4, v2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->getIconDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
@@ -243,7 +242,7 @@
 
     invoke-virtual {p2, v2}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    const v2, 0x7f080705
+    const v2, 0x7f080706
 
     invoke-direct {p0, p4, v2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->getIconDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
@@ -251,7 +250,7 @@
 
     invoke-virtual {p3, p0}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    iget-boolean p0, v1, LY/a;->b:Z
+    iget-boolean p0, v1, La0/a;->b:Z
 
     if-eqz p0, :cond_1
 
@@ -275,21 +274,21 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p2}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ll5/b;
+    invoke-virtual {p2}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ln5/b;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p2}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ll5/b;
+    invoke-virtual {p2}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ln5/b;
 
     move-result-object p0
 
-    iget-object p1, p0, Ll5/b;->f:Ll5/o;
+    iget-object p1, p0, Ln5/b;->f:Ln5/n;
 
     const/16 v0, 0x8
 
-    iput v0, p1, Lh5/c;->e:I
+    iput v0, p1, Lj5/c;->e:I
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -382,9 +381,9 @@
 
     iput p1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    sget-object p0, LY/a;->f:LY/a;
+    sget-object p0, La0/a;->f:La0/a;
 
-    iget-boolean p0, p0, LY/a;->b:Z
+    iget-boolean p0, p0, La0/a;->b:Z
 
     if-eqz p0, :cond_0
 
@@ -392,80 +391,78 @@
 
     move-result-object p0
 
-    const p1, 0x7f080cfd
+    const p1, 0x7f080d01
 
     invoke-virtual {p0, p1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p3}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p0
 
-    const p1, 0x7f080cfc
+    const p1, 0x7f080d00
 
     invoke-virtual {p0, p1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
 .method public adjustSnapAndPreViewNext(ZLcom/android/camera/ui/CameraSnapView;Landroid/widget/ImageView;)V
     .locals 2
 
-    invoke-virtual {p2}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ll5/b;
+    invoke-virtual {p2}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ln5/b;
 
     move-result-object p0
 
-    iget-object p0, p0, Ll5/b;->g:Ll5/p;
+    iget-object p0, p0, Ln5/b;->g:Ln5/o;
 
-    invoke-virtual {p2}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ll5/b;
+    invoke-virtual {p2}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ln5/b;
 
     move-result-object v0
 
-    iget-object v0, v0, Ll5/b;->d:Ll5/v;
+    iget-object v0, v0, Ln5/b;->d:Ln5/u;
 
     const/4 v1, 0x0
 
     if-eqz p1, :cond_0
 
-    iput v1, v0, Lh5/c;->i:I
+    iput v1, v0, Lj5/c;->i:I
 
-    invoke-virtual {v0, v1}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v1}, Lj5/c;->i(I)V
 
-    invoke-virtual {v0}, Ll5/v;->h()V
+    invoke-virtual {v0}, Ln5/u;->h()V
 
     const/16 p1, 0x8
 
-    iput p1, p0, Lh5/c;->e:I
+    iput p1, p0, Lj5/c;->e:I
 
     invoke-virtual {p2}, Landroid/view/View;->invalidate()V
 
-    const p0, 0x7f08075e
+    const p0, 0x7f08075f
 
     invoke-virtual {p3, p0}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 p1, 0xff
 
-    iput p1, v0, Lh5/c;->i:I
+    iput p1, v0, Lj5/c;->i:I
 
-    invoke-virtual {v0, p1}, Lh5/c;->i(I)V
+    invoke-virtual {v0, p1}, Lj5/c;->i(I)V
 
-    invoke-virtual {v0}, Ll5/v;->h()V
+    invoke-virtual {v0}, Ln5/u;->h()V
 
-    iput v1, p0, Lh5/c;->e:I
+    iput v1, p0, Lj5/c;->e:I
 
     invoke-virtual {p2}, Landroid/view/View;->invalidate()V
 
-    :goto_0
     return-void
 .end method
 
@@ -485,7 +482,7 @@
 
     move-result-object p0
 
-    const v0, 0x7f080734
+    const v0, 0x7f080735
 
     const/4 v1, 0x0
 
@@ -505,9 +502,9 @@
 
     invoke-virtual {p0, v3, v3, v0, v2}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    iget-boolean v0, v0, LY/a;->b:Z
+    iget-boolean v0, v0, La0/a;->b:Z
 
     if-eqz v0, :cond_1
 
@@ -540,7 +537,7 @@
 
     move-result-object p1
 
-    const v0, 0x7f080735
+    const v0, 0x7f080736
 
     invoke-virtual {p1, v0, v1}, Landroid/content/res/Resources;->getDrawable(ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
 
@@ -628,7 +625,7 @@
 
     iput v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    const p0, 0x7f080dbf
+    const p0, 0x7f080dc3
 
     invoke-virtual {p1, p0}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -919,9 +916,9 @@
 .method public getAnimationInterpolator()Landroid/view/animation/Interpolator;
     .locals 0
 
-    new-instance p0, Lij/j;
+    new-instance p0, Lmj/j;
 
-    invoke-direct {p0}, Lij/j;-><init>()V
+    invoke-direct {p0}, Lmj/j;-><init>()V
 
     return-object p0
 .end method
@@ -1030,7 +1027,7 @@
     return p2
 
     :pswitch_5
-    const p0, 0x7f08068d
+    const p0, 0x7f08068e
 
     return p0
 
@@ -1137,19 +1134,19 @@
     return p0
 
     :cond_0
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result p0
 
     if-eqz p0, :cond_1
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result p0
 
@@ -1194,7 +1191,7 @@
 .method public getTransFrom(Landroid/view/View;Z)F
     .locals 0
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result p0
 
@@ -1202,13 +1199,13 @@
 
     if-eqz p0, :cond_0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result p0
 
@@ -1240,7 +1237,7 @@
 .method public getTransTo(Landroid/view/View;Z)F
     .locals 1
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result p0
 
@@ -1248,13 +1245,13 @@
 
     if-eqz p0, :cond_0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result p0
 
@@ -1266,6 +1263,7 @@
 
     neg-int p0, p0
 
+    :goto_0
     int-to-float p0, p0
 
     div-float/2addr p0, v0
@@ -1284,11 +1282,7 @@
     :cond_1
     mul-int/lit8 p0, p0, 0x3
 
-    int-to-float p0, p0
-
-    div-float/2addr p0, v0
-
-    return p0
+    goto :goto_0
 .end method
 
 .method public getVideoSwitcherDefaultMarginEnd(Landroid/content/Context;I)I
@@ -1298,7 +1292,7 @@
 
     iget p2, p0, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->externalMargin:I
 
-    invoke-static {p1}, Lr5/c;->k(Landroid/content/Context;)I
+    invoke-static {p1}, Lt5/c;->k(Landroid/content/Context;)I
 
     move-result v0
 
@@ -1334,21 +1328,20 @@
 
     const p0, 0x7f06014c
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, 0x7f06013f
 
-    :goto_0
     return p0
 .end method
 
 .method public getViewBackgroundIconRes(ZII)I
     .locals 0
 
-    sget-object p0, LY/a;->f:LY/a;
+    sget-object p0, La0/a;->f:La0/a;
 
-    iget-boolean p0, p0, LY/a;->b:Z
+    iget-boolean p0, p0, La0/a;->b:Z
 
     if-eqz p0, :cond_0
 
@@ -1369,7 +1362,7 @@
     return p0
 .end method
 
-.method public handleIntoPattern(Lf0/t0;Ll5/b;)Z
+.method public handleIntoPattern(Lh0/z0;Ln5/b;)Z
     .locals 18
 
     move-object/from16 v0, p1
@@ -1378,23 +1371,23 @@
 
     const v2, 0x3e428f5c    # 0.19f
 
-    iput v2, v1, Ll5/b;->j:F
+    iput v2, v1, Ln5/b;->j:F
 
-    iget-object v2, v1, Ll5/b;->d:Ll5/v;
+    iget-object v2, v1, Ln5/b;->d:Ln5/u;
 
-    iget v3, v2, Lh5/c;->g:F
+    iget v3, v2, Lj5/c;->g:F
 
     const/4 v4, 0x0
 
-    invoke-virtual {v2, v3, v4}, Ll5/v;->r(FI)V
+    invoke-virtual {v2, v3, v4}, Ln5/u;->r(FI)V
 
-    iget-object v2, v1, Ll5/b;->f:Ll5/o;
+    iget-object v2, v1, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {v2, v4}, Ll5/o;->o(I)V
+    invoke-virtual {v2, v4}, Ln5/n;->o(I)V
 
-    sget-object v2, LY/c;->c:LY/c;
+    sget-object v2, La0/c;->c:La0/c;
 
-    iget v2, v2, LY/c;->a:I
+    iget v2, v2, La0/c;->a:I
 
     const/4 v3, 0x1
 
@@ -1422,7 +1415,7 @@
     :goto_1
     if-eqz v2, :cond_2
 
-    const v7, 0x4d444444    # 2.05800512E8f
+    const v7, 0x4d444444    # 2.0580051E8f
 
     goto :goto_2
 
@@ -1440,13 +1433,15 @@
     move v8, v5
 
     :goto_3
-    iget v9, v0, Lf0/t0;->a:I
+    iget v9, v0, Lh0/z0;->a:I
 
-    iget-object v10, v1, Ll5/b;->l:Landroid/content/Context;
+    iget-object v10, v1, Ln5/b;->l:Landroid/content/Context;
 
-    iget-object v11, v1, Ll5/b;->g:Ll5/p;
+    iget-object v11, v1, Ln5/b;->g:Ln5/o;
 
-    iget-object v12, v1, Ll5/b;->e:Ll5/x;
+    iget-object v12, v1, Ln5/b;->e:Ln5/w;
+
+    move/from16 p0, v3
 
     const/high16 v16, 0x25000000
 
@@ -1463,66 +1458,66 @@
     packed-switch v9, :pswitch_data_0
 
     :pswitch_0
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0}, Ll5/v;->q()V
+    invoke-virtual {v0}, Ln5/u;->q()V
 
     return v4
 
     :pswitch_1
-    iget-object v6, v1, Ll5/b;->c:Ll5/q;
+    iget-object v6, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-static/range {v17 .. v17}, Ls0/e;->b(F)I
+    invoke-static/range {v17 .. v17}, Lu0/d;->b(F)I
 
     move-result v7
 
     int-to-float v7, v7
 
-    invoke-virtual {v6, v14, v5, v4, v7}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v6, v14, v5, v4, v7}, Lj5/c;->l(FIIF)V
 
-    iget-object v6, v1, Ll5/b;->d:Ll5/v;
+    iget-object v6, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v6, v15, v5}, Ll5/v;->r(FI)V
+    invoke-virtual {v6, v15, v5}, Ln5/u;->r(FI)V
 
-    iget-object v6, v1, Ll5/b;->d:Ll5/v;
+    iget-object v6, v1, Ln5/b;->d:Ln5/u;
 
-    iget v7, v1, Ll5/b;->j:F
+    iget v7, v1, Ln5/b;->j:F
 
     mul-float/2addr v7, v14
 
-    invoke-virtual {v6, v7, v5, v4, v13}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v6, v7, v5, v4, v13}, Lj5/c;->l(FIIF)V
 
-    invoke-virtual {v12, v15, v5, v4, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v12, v15, v5, v4, v3}, Lj5/c;->l(FIIF)V
 
-    invoke-virtual {v12}, Ll5/x;->o()V
+    invoke-virtual {v12}, Ln5/w;->o()V
 
-    iget v0, v0, Lf0/t0;->e:I
+    iget v0, v0, Lh0/z0;->e:I
 
-    invoke-static {v0, v4}, LGg/s;->q(IZ)Z
+    invoke-static {v0, v4}, LC5/b;->x(IZ)Z
 
     move-result v0
 
     if-eqz v0, :cond_4
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     const/16 v5, 0x2e
 
     const v6, 0x2effffff
 
-    invoke-virtual {v0, v15, v6, v5, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v15, v6, v5, v3}, Lj5/c;->l(FIIF)V
 
     goto :goto_4
 
     :cond_4
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     const/16 v6, 0x21
 
-    invoke-virtual {v0, v15, v5, v6, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v15, v5, v6, v3}, Lj5/c;->l(FIIF)V
 
     :goto_4
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     if-eqz v2, :cond_5
 
@@ -1534,384 +1529,381 @@
     move/from16 v1, v16
 
     :goto_5
-    invoke-virtual {v0, v1}, Ll5/o;->o(I)V
+    invoke-virtual {v0, v1}, Ln5/n;->o(I)V
 
     const/16 v0, 0xff
 
-    invoke-virtual {v11, v0}, Lh5/c;->i(I)V
+    invoke-virtual {v11, v0}, Lj5/c;->i(I)V
 
-    iput v4, v11, Lh5/c;->e:I
+    iput v4, v11, Lj5/c;->e:I
 
-    const v0, 0x7f08075e
+    const v0, 0x7f08075f
 
-    invoke-virtual {v11, v10, v0}, Ll5/p;->p(Landroid/content/Context;I)V
+    invoke-virtual {v11, v10, v0}, Ln5/o;->p(Landroid/content/Context;I)V
 
-    :goto_6
-    const/4 v0, 0x1
-
-    goto/16 :goto_10
+    return p0
 
     :pswitch_2
-    sget-boolean v9, LG7/b;->i:Z
+    sget-boolean v9, LI7/c;->i:Z
 
-    sget-object v9, LG7/b$b;->a:LG7/b;
+    sget-object v9, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v9}, LG7/b;->k0()Z
+    invoke-virtual {v9}, LI7/c;->j0()Z
 
     move-result v9
 
     if-eqz v9, :cond_8
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v9
 
-    const-class v3, Lf0/A;
+    const-class v3, Lh0/C;
 
-    invoke-virtual {v9, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v9, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v3
 
-    check-cast v3, Lf0/A;
+    check-cast v3, Lh0/C;
 
-    iget-boolean v3, v3, Lf0/A;->a:Z
+    iget-boolean v3, v3, Lh0/C;->a:Z
 
     if-eqz v3, :cond_8
 
-    iget-object v3, v1, Ll5/b;->c:Ll5/q;
+    iget-object v3, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-static/range {v17 .. v17}, Ls0/e;->b(F)I
+    invoke-static/range {v17 .. v17}, Lu0/d;->b(F)I
 
     move-result v6
 
     int-to-float v6, v6
 
-    invoke-virtual {v3, v14, v5, v4, v6}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v3, v14, v5, v4, v6}, Lj5/c;->l(FIIF)V
 
-    iget-object v3, v1, Ll5/b;->d:Ll5/v;
+    iget-object v3, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v3, v15, v5}, Ll5/v;->r(FI)V
+    invoke-virtual {v3, v15, v5}, Ln5/u;->r(FI)V
 
-    iget-object v3, v1, Ll5/b;->d:Ll5/v;
+    iget-object v3, v1, Ln5/b;->d:Ln5/u;
 
-    iget v6, v1, Ll5/b;->j:F
+    iget v6, v1, Ln5/b;->j:F
 
     mul-float/2addr v6, v14
 
-    invoke-virtual {v3, v6, v5, v4, v13}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v3, v6, v5, v4, v13}, Lj5/c;->l(FIIF)V
 
     const/high16 v3, 0x40400000    # 3.0f
 
-    invoke-virtual {v12, v15, v5, v4, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v12, v15, v5, v4, v3}, Lj5/c;->l(FIIF)V
 
-    invoke-virtual {v12}, Ll5/x;->o()V
+    invoke-virtual {v12}, Ln5/w;->o()V
 
-    iget v0, v0, Lf0/t0;->e:I
+    iget v0, v0, Lh0/z0;->e:I
 
-    invoke-static {v0, v4}, LGg/s;->q(IZ)Z
+    invoke-static {v0, v4}, LC5/b;->x(IZ)Z
 
     move-result v0
 
     if-eqz v0, :cond_6
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     const/16 v5, 0x2e
 
     const v6, 0x2effffff
 
-    invoke-virtual {v0, v15, v6, v5, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v15, v6, v5, v3}, Lj5/c;->l(FIIF)V
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_6
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     const/16 v6, 0x21
 
-    invoke-virtual {v0, v15, v5, v6, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v15, v5, v6, v3}, Lj5/c;->l(FIIF)V
 
-    :goto_7
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    :goto_6
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     if-eqz v2, :cond_7
 
     move v1, v4
 
-    goto :goto_8
+    goto :goto_7
 
     :cond_7
     move/from16 v1, v16
 
-    :goto_8
-    invoke-virtual {v0, v1}, Ll5/o;->o(I)V
+    :goto_7
+    invoke-virtual {v0, v1}, Ln5/n;->o(I)V
 
     const/16 v0, 0xff
 
-    invoke-virtual {v11, v0}, Lh5/c;->i(I)V
+    invoke-virtual {v11, v0}, Lj5/c;->i(I)V
 
-    iput v4, v11, Lh5/c;->e:I
+    iput v4, v11, Lj5/c;->e:I
 
-    const v0, 0x7f08075e
+    const v0, 0x7f08075f
 
-    invoke-virtual {v11, v10, v0}, Ll5/p;->p(Landroid/content/Context;I)V
+    invoke-virtual {v11, v10, v0}, Ln5/o;->p(Landroid/content/Context;I)V
 
-    goto :goto_6
+    return p0
 
     :cond_8
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-static/range {v17 .. v17}, Ls0/e;->b(F)I
+    invoke-static/range {v17 .. v17}, Lu0/d;->b(F)I
 
     move-result v3
 
     int-to-float v3, v3
 
-    invoke-virtual {v0, v14, v7, v4, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v14, v7, v4, v3}, Lj5/c;->l(FIIF)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v15, v6}, Ll5/v;->r(FI)V
+    invoke-virtual {v0, v15, v6}, Ln5/u;->r(FI)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v3, v1, Ll5/b;->j:F
+    iget v3, v1, Ln5/b;->j:F
 
     const v6, -0x1ee4e5
 
     const/16 v7, 0xff
 
-    invoke-virtual {v0, v3, v6, v7, v13}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v3, v6, v7, v13}, Lj5/c;->l(FIIF)V
 
-    const/high16 v0, 0x40400000    # 3.0f
+    const/high16 v3, 0x40400000    # 3.0f
 
-    invoke-virtual {v12, v15, v5, v4, v0}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v12, v15, v5, v4, v3}, Lj5/c;->l(FIIF)V
 
-    invoke-virtual {v12}, Ll5/x;->o()V
+    invoke-virtual {v12}, Ln5/w;->o()V
 
-    iget-object v3, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     const/16 v5, 0x33
 
-    invoke-virtual {v3, v15, v8, v5, v0}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v15, v8, v5, v3}, Lj5/c;->l(FIIF)V
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     if-eqz v2, :cond_9
 
-    goto :goto_9
+    goto :goto_8
 
     :cond_9
     move/from16 v4, v16
 
-    :goto_9
-    invoke-virtual {v0, v4}, Ll5/o;->o(I)V
+    :goto_8
+    invoke-virtual {v0, v4}, Ln5/n;->o(I)V
 
-    goto/16 :goto_6
+    return p0
 
     :pswitch_3
-    iget-boolean v3, v0, Lf0/t0;->d:Z
+    iget-boolean v3, v0, Lh0/z0;->d:Z
 
     if-eqz v3, :cond_b
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-static/range {v17 .. v17}, Ls0/e;->b(F)I
+    invoke-static/range {v17 .. v17}, Lu0/d;->b(F)I
 
     move-result v3
 
     int-to-float v3, v3
 
-    invoke-virtual {v0, v14, v7, v4, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v14, v7, v4, v3}, Lj5/c;->l(FIIF)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v15, v6}, Ll5/v;->r(FI)V
+    invoke-virtual {v0, v15, v6}, Ln5/u;->r(FI)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v3, v1, Ll5/b;->j:F
+    iget v3, v1, Ln5/b;->j:F
 
     const v6, -0x1ee4e5
 
     const/16 v7, 0xff
 
-    invoke-virtual {v0, v3, v6, v7, v13}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v3, v6, v7, v13}, Lj5/c;->l(FIIF)V
 
-    const/high16 v0, 0x40400000    # 3.0f
+    const/high16 v3, 0x40400000    # 3.0f
 
-    invoke-virtual {v12, v15, v5, v4, v0}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v12, v15, v5, v4, v3}, Lj5/c;->l(FIIF)V
 
-    invoke-virtual {v12}, Ll5/x;->o()V
+    invoke-virtual {v12}, Ln5/w;->o()V
 
-    iget-object v3, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     const/16 v5, 0x33
 
-    invoke-virtual {v3, v15, v8, v5, v0}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v15, v8, v5, v3}, Lj5/c;->l(FIIF)V
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
-    iput v4, v0, Lh5/c;->e:I
+    iput v4, v0, Lj5/c;->e:I
 
     if-eqz v2, :cond_a
 
-    goto :goto_a
+    goto :goto_9
 
     :cond_a
     move/from16 v4, v16
 
-    :goto_a
-    invoke-virtual {v0, v4}, Ll5/o;->o(I)V
+    :goto_9
+    invoke-virtual {v0, v4}, Ln5/n;->o(I)V
 
-    goto/16 :goto_6
+    return p0
 
     :cond_b
-    iget-object v3, v1, Ll5/b;->c:Ll5/q;
+    iget-object v3, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-static/range {v17 .. v17}, Ls0/e;->b(F)I
+    invoke-static/range {v17 .. v17}, Lu0/d;->b(F)I
 
     move-result v9
 
     int-to-float v9, v9
 
-    invoke-virtual {v3, v14, v7, v4, v9}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v3, v14, v7, v4, v9}, Lj5/c;->l(FIIF)V
 
-    iget-object v3, v1, Ll5/b;->d:Ll5/v;
+    iget-object v3, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v3, v15, v6}, Ll5/v;->r(FI)V
+    invoke-virtual {v3, v15, v6}, Ln5/u;->r(FI)V
 
-    iget-object v3, v1, Ll5/b;->d:Ll5/v;
+    iget-object v3, v1, Ln5/b;->d:Ln5/u;
 
-    iget v6, v1, Ll5/b;->j:F
+    iget v6, v1, Ln5/b;->j:F
 
     mul-float/2addr v6, v14
 
-    invoke-virtual {v3, v6, v5, v4, v13}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v3, v6, v5, v4, v13}, Lj5/c;->l(FIIF)V
 
     const/high16 v3, 0x40400000    # 3.0f
 
-    invoke-virtual {v12, v15, v5, v4, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v12, v15, v5, v4, v3}, Lj5/c;->l(FIIF)V
 
-    invoke-virtual {v12}, Ll5/x;->o()V
+    invoke-virtual {v12}, Ln5/w;->o()V
 
-    iget v0, v0, Lf0/t0;->e:I
+    iget v0, v0, Lh0/z0;->e:I
 
-    invoke-static {v0, v4}, LGg/s;->q(IZ)Z
+    invoke-static {v0, v4}, LC5/b;->x(IZ)Z
 
     move-result v0
 
     if-eqz v0, :cond_c
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     const/16 v5, 0x2e
 
     const v6, 0x2effffff
 
-    invoke-virtual {v0, v15, v6, v5, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v15, v6, v5, v3}, Lj5/c;->l(FIIF)V
 
-    goto :goto_b
+    goto :goto_a
 
     :cond_c
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     const/16 v5, 0x33
 
-    invoke-virtual {v0, v15, v8, v5, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v15, v8, v5, v3}, Lj5/c;->l(FIIF)V
 
-    :goto_b
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    :goto_a
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
-    iput v4, v0, Lh5/c;->e:I
+    iput v4, v0, Lj5/c;->e:I
 
     if-eqz v2, :cond_d
 
-    goto :goto_c
+    goto :goto_b
 
     :cond_d
     move/from16 v4, v16
 
-    :goto_c
-    invoke-virtual {v0, v4}, Ll5/o;->o(I)V
+    :goto_b
+    invoke-virtual {v0, v4}, Ln5/n;->o(I)V
 
-    goto/16 :goto_6
+    return p0
 
     :pswitch_4
-    iget-object v3, v1, Ll5/b;->c:Ll5/q;
+    iget-object v3, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-static/range {v17 .. v17}, Ls0/e;->b(F)I
+    invoke-static/range {v17 .. v17}, Lu0/d;->b(F)I
 
     move-result v9
 
     int-to-float v9, v9
 
-    invoke-virtual {v3, v14, v7, v4, v9}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v3, v14, v7, v4, v9}, Lj5/c;->l(FIIF)V
 
-    iget-object v3, v1, Ll5/b;->d:Ll5/v;
+    iget-object v3, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v3, v15, v6}, Ll5/v;->r(FI)V
+    invoke-virtual {v3, v15, v6}, Ln5/u;->r(FI)V
 
-    iget-object v3, v1, Ll5/b;->d:Ll5/v;
+    iget-object v3, v1, Ln5/b;->d:Ln5/u;
 
-    iget v7, v1, Ll5/b;->j:F
+    iget v7, v1, Ln5/b;->j:F
 
     mul-float/2addr v7, v14
 
-    invoke-virtual {v3, v7, v6, v4, v13}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v3, v7, v6, v4, v13}, Lj5/c;->l(FIIF)V
 
     const/high16 v3, 0x40400000    # 3.0f
 
-    invoke-virtual {v12, v15, v5, v4, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v12, v15, v5, v4, v3}, Lj5/c;->l(FIIF)V
 
-    invoke-virtual {v12}, Ll5/x;->o()V
+    invoke-virtual {v12}, Ln5/w;->o()V
 
-    iget v0, v0, Lf0/t0;->e:I
+    iget v0, v0, Lh0/z0;->e:I
 
-    invoke-static {v0, v4}, LGg/s;->q(IZ)Z
+    invoke-static {v0, v4}, LC5/b;->x(IZ)Z
 
     move-result v0
 
     if-eqz v0, :cond_e
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     const/16 v5, 0x2e
 
     const v6, 0x2effffff
 
-    invoke-virtual {v0, v15, v6, v5, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v15, v6, v5, v3}, Lj5/c;->l(FIIF)V
 
-    goto :goto_d
+    goto :goto_c
 
     :cond_e
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     const/16 v5, 0x33
 
-    invoke-virtual {v0, v15, v8, v5, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v15, v8, v5, v3}, Lj5/c;->l(FIIF)V
 
-    :goto_d
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    :goto_c
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     if-eqz v2, :cond_f
 
-    goto :goto_e
+    goto :goto_d
 
     :cond_f
     move/from16 v4, v16
 
-    :goto_e
-    invoke-virtual {v0, v4}, Ll5/o;->o(I)V
+    :goto_d
+    invoke-virtual {v0, v4}, Ln5/n;->o(I)V
 
-    goto/16 :goto_6
+    return p0
 
     :pswitch_5
     const/16 v0, 0xa4
 
     if-ne v9, v0, :cond_10
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v0
 
@@ -1919,65 +1911,62 @@
 
     const v0, 0x3e0ff972    # 0.1406f
 
-    iput v0, v1, Ll5/b;->j:F
+    iput v0, v1, Ln5/b;->j:F
 
     const v15, 0x3f0bfb16    # 0.5468f
 
     :cond_10
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-static/range {v17 .. v17}, Ls0/e;->b(F)I
+    invoke-static/range {v17 .. v17}, Lu0/d;->b(F)I
 
     move-result v3
 
     int-to-float v3, v3
 
-    invoke-virtual {v0, v14, v7, v4, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v14, v7, v4, v3}, Lj5/c;->l(FIIF)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v15, v6}, Ll5/v;->r(FI)V
+    invoke-virtual {v0, v15, v6}, Ln5/u;->r(FI)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v3, v1, Ll5/b;->j:F
+    iget v3, v1, Ln5/b;->j:F
 
     const v6, -0x1ee4e5
 
     const/16 v7, 0xff
 
-    invoke-virtual {v0, v3, v6, v7, v13}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v3, v6, v7, v13}, Lj5/c;->l(FIIF)V
 
-    const/high16 v0, 0x40400000    # 3.0f
+    const/high16 v3, 0x40400000    # 3.0f
 
-    invoke-virtual {v12, v15, v5, v4, v0}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v12, v15, v5, v4, v3}, Lj5/c;->l(FIIF)V
 
-    invoke-virtual {v12}, Ll5/x;->o()V
+    invoke-virtual {v12}, Ln5/w;->o()V
 
-    iget-object v3, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
     const/16 v5, 0x33
 
-    invoke-virtual {v3, v15, v8, v5, v0}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v0, v15, v8, v5, v3}, Lj5/c;->l(FIIF)V
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
-    iput v4, v0, Lh5/c;->e:I
+    iput v4, v0, Lj5/c;->e:I
 
     if-eqz v2, :cond_11
 
-    goto :goto_f
+    goto :goto_e
 
     :cond_11
     move/from16 v4, v16
 
-    :goto_f
-    invoke-virtual {v0, v4}, Ll5/o;->o(I)V
+    :goto_e
+    invoke-virtual {v0, v4}, Ln5/n;->o(I)V
 
-    goto/16 :goto_6
-
-    :goto_10
-    return v0
+    return p0
 
     nop
 
@@ -2052,10 +2041,10 @@
     .end packed-switch
 .end method
 
-.method public handleLongExposeCaptureCompleted(LU1/c;Ll5/b;)Z
+.method public handleLongExposeCaptureCompleted(LW1/b;Ln5/b;)Z
     .locals 2
 
-    iget p0, p1, LU1/c;->a:I
+    iget p0, p1, LW1/b;->a:I
 
     const/16 v0, 0xa7
 
@@ -2066,13 +2055,13 @@
     return v1
 
     :cond_0
-    iget-boolean p0, p1, LU1/c;->k:Z
+    iget-boolean p0, p1, LW1/b;->k:Z
 
     if-eqz p0, :cond_1
 
-    iget-object p0, p2, Ll5/b;->f:Ll5/o;
+    iget-object p0, p2, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {p0, v1}, Ll5/o;->s(I)V
+    invoke-virtual {p0, v1}, Ln5/n;->s(I)V
 
     invoke-virtual {p2}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -2082,14 +2071,14 @@
     return p0
 .end method
 
-.method public handlePrepareRecording(LU1/c;Ll5/b;)Z
+.method public handlePrepareRecording(LW1/b;Ln5/b;)Z
     .locals 16
 
     move-object/from16 v0, p1
 
     move-object/from16 v1, p2
 
-    iget v2, v0, LU1/c;->a:I
+    iget v2, v0, LW1/b;->a:I
 
     const/16 v3, 0xa6
 
@@ -2103,7 +2092,7 @@
 
     const/4 v8, 0x1
 
-    if-eq v2, v3, :cond_10
+    if-eq v2, v3, :cond_11
 
     const/16 v3, 0xa7
 
@@ -2196,59 +2185,59 @@
     return v13
 
     :pswitch_0
-    iget-boolean v0, v0, LU1/c;->e:Z
+    iget-boolean v0, v0, LW1/b;->e:Z
 
     if-eqz v0, :cond_0
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v2, v0, Ll5/v;->Y:F
+    iget v2, v0, Ln5/u;->Y:F
 
     mul-float/2addr v2, v14
 
-    invoke-virtual {v0, v2}, Ll5/v;->t(F)V
+    invoke-virtual {v0, v2}, Ln5/u;->t(F)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v13}, Ll5/v;->s(I)V
+    invoke-virtual {v0, v13}, Ln5/u;->s(I)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v2, v0, Lh5/c;->g:F
+    iget v2, v0, Lj5/c;->g:F
 
-    invoke-virtual {v0, v2}, Ll5/v;->u(F)V
+    invoke-virtual {v0, v2}, Ln5/u;->u(F)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v7}, Ll5/v;->v(F)V
+    invoke-virtual {v0, v7}, Ln5/u;->v(F)V
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {v0, v8}, Ll5/q;->p(Z)V
+    invoke-virtual {v0, v8}, Ln5/p;->p(Z)V
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
     const/4 v2, 0x0
 
-    iput v2, v0, Ll5/q;->I:F
+    iput v2, v0, Ln5/p;->I:F
 
     const/16 v2, 0x66
 
-    iput v2, v0, Ll5/q;->O:I
+    iput v2, v0, Ln5/p;->O:I
 
-    invoke-static {v12}, Ls0/e;->b(F)I
+    invoke-static {v12}, Lu0/d;->b(F)I
 
     move-result v2
 
     int-to-float v2, v2
 
-    invoke-virtual {v0, v2}, Lh5/c;->k(F)V
+    invoke-virtual {v0, v2}, Lj5/c;->k(F)V
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    iget v0, v0, Lh5/c;->p:F
+    iget v0, v0, Lj5/c;->p:F
 
-    invoke-static {v12}, Ls0/e;->b(F)I
+    invoke-static {v12}, Lu0/d;->b(F)I
 
     move-result v2
 
@@ -2256,13 +2245,13 @@
 
     sub-float/2addr v0, v2
 
-    iget-object v2, v1, Ll5/b;->c:Ll5/q;
+    iget-object v2, v1, Ln5/b;->c:Ln5/p;
 
-    iget v3, v2, Lh5/c;->A:F
+    iget v3, v2, Lj5/c;->A:F
 
     div-float/2addr v0, v3
 
-    iget v3, v2, Lh5/c;->g:F
+    iget v3, v2, Lj5/c;->g:F
 
     div-float/2addr v0, v15
 
@@ -2270,263 +2259,263 @@
 
     mul-float/2addr v0, v3
 
-    invoke-virtual {v2, v0}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {v2, v0}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {v0}, Ll5/q;->o()V
+    invoke-virtual {v0}, Ln5/p;->o()V
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
 
-    iget-object v1, v1, Ll5/b;->c:Ll5/q;
+    iget-object v1, v1, Ln5/b;->c:Ln5/p;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_0
+    return v8
 
     :cond_0
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v2, v0, Lh5/c;->g:F
+    iget v2, v0, Lj5/c;->g:F
 
-    invoke-virtual {v0, v2}, Ll5/v;->u(F)V
+    invoke-virtual {v0, v2}, Ln5/u;->u(F)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v2, v0, Ll5/v;->Y:F
-
-    mul-float/2addr v2, v14
-
-    invoke-virtual {v0, v2}, Ll5/v;->t(F)V
-
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
-
-    invoke-virtual {v0, v13}, Ll5/q;->p(Z)V
-
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
-
-    iget v2, v0, Lh5/c;->g:F
+    iget v2, v0, Ln5/u;->Y:F
 
     mul-float/2addr v2, v14
 
-    invoke-virtual {v0, v2}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {v0, v2}, Ln5/u;->t(F)V
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    iget v2, v0, Lh5/c;->g:F
+    invoke-virtual {v0, v13}, Ln5/p;->p(Z)V
+
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
+
+    iget v2, v0, Lj5/c;->g:F
 
     mul-float/2addr v2, v14
 
-    invoke-virtual {v0, v2}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {v0, v2}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
-    invoke-static {v12}, Ls0/e;->b(F)I
+    iget v2, v0, Lj5/c;->g:F
+
+    mul-float/2addr v2, v14
+
+    invoke-virtual {v0, v2}, Lj5/c;->m(F)Lj5/c;
+
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
+
+    invoke-static {v12}, Lu0/d;->b(F)I
 
     move-result v2
 
     int-to-float v2, v2
 
-    invoke-virtual {v0, v2}, Ll5/o;->q(F)V
+    invoke-virtual {v0, v2}, Ln5/n;->q(F)V
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
 
-    iget-object v2, v1, Ll5/b;->c:Ll5/q;
+    iget-object v2, v1, Ln5/b;->c:Ln5/p;
 
     invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
 
-    iget-object v1, v1, Ll5/b;->f:Ll5/o;
+    iget-object v1, v1, Ln5/b;->f:Ln5/n;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_0
+    return v8
 
     :cond_1
     :pswitch_1
-    iget-boolean v2, v0, LU1/c;->l:Z
+    iget-boolean v2, v0, LW1/b;->l:Z
 
     if-eqz v2, :cond_2
 
-    invoke-virtual/range {p0 .. p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposePrepare(LU1/c;Ll5/b;)V
+    invoke-virtual/range {p0 .. p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposePrepare(LW1/b;Ln5/b;)V
 
-    goto/16 :goto_0
+    return v8
 
     :cond_2
-    iget-boolean v2, v0, LU1/c;->p:Z
+    iget-boolean v2, v0, LW1/b;->p:Z
 
     if-eqz v2, :cond_3
 
-    iget-object v2, v1, Ll5/b;->f:Ll5/o;
+    iget-object v2, v1, Ln5/b;->f:Ln5/n;
 
-    iget v3, v2, Ll5/o;->T:I
+    iget v3, v2, Ln5/n;->T:I
 
-    iput v3, v2, Ll5/o;->S:I
+    iput v3, v2, Ln5/n;->S:I
 
-    iput v6, v2, Ll5/o;->U:I
+    iput v6, v2, Ln5/n;->U:I
 
-    iget v3, v2, Ll5/o;->b0:F
+    iget v3, v2, Ln5/n;->b0:F
 
-    iput v3, v2, Ll5/o;->a0:F
+    iput v3, v2, Ln5/n;->a0:F
 
-    iput v14, v2, Ll5/o;->c0:F
+    iput v14, v2, Ln5/n;->c0:F
 
-    invoke-virtual {v2}, Ll5/o;->h()V
+    invoke-virtual {v2}, Ln5/n;->h()V
 
     :cond_3
-    iget-boolean v0, v0, LU1/c;->n:Z
+    iget-boolean v0, v0, LW1/b;->n:Z
 
     if-eqz v0, :cond_4
 
     move v10, v11
 
     :cond_4
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
-    iput-object v9, v0, Ll5/o;->Q:Ljava/lang/String;
+    iput-object v9, v0, Ln5/n;->Q:Ljava/lang/String;
 
-    iget v2, v0, Lh5/c;->g:F
+    iget v2, v0, Lj5/c;->g:F
 
     mul-float/2addr v2, v10
 
-    invoke-virtual {v0, v2}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {v0, v2}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
-    invoke-static {v12}, Ls0/e;->b(F)I
+    invoke-static {v12}, Lu0/d;->b(F)I
 
     move-result v2
 
     int-to-float v2, v2
 
-    invoke-virtual {v0, v2}, Ll5/o;->q(F)V
+    invoke-virtual {v0, v2}, Ln5/n;->q(F)V
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {v0, v13}, Ll5/q;->p(Z)V
+    invoke-virtual {v0, v13}, Ln5/p;->p(Z)V
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    iget v2, v0, Lh5/c;->g:F
-
-    mul-float/2addr v2, v10
-
-    invoke-virtual {v0, v2}, Lh5/c;->m(F)Lh5/c;
-
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
-
-    invoke-virtual {v0, v13}, Lh5/c;->i(I)V
-
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
-
-    iget v2, v0, Ll5/v;->Y:F
+    iget v2, v0, Lj5/c;->g:F
 
     mul-float/2addr v2, v10
 
-    invoke-virtual {v0, v2}, Ll5/v;->t(F)V
+    invoke-virtual {v0, v2}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {v0, v13}, Ll5/v;->s(I)V
+    invoke-virtual {v0, v13}, Lj5/c;->i(I)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iput-boolean v8, v0, Ll5/v;->Q:Z
+    iget v2, v0, Ln5/u;->Y:F
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    mul-float/2addr v2, v10
 
-    iget-object v2, v1, Ll5/b;->c:Ll5/q;
+    invoke-virtual {v0, v2}, Ln5/u;->t(F)V
+
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
+
+    invoke-virtual {v0, v13}, Ln5/u;->s(I)V
+
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
+
+    iput-boolean v8, v0, Ln5/u;->Q:Z
+
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
+
+    iget-object v2, v1, Ln5/b;->c:Ln5/p;
 
     invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
 
-    iget-object v1, v1, Ll5/b;->f:Ll5/o;
+    iget-object v1, v1, Ln5/b;->f:Ln5/n;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_0
+    return v8
 
     :cond_5
-    invoke-virtual/range {p0 .. p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposePrepare(LU1/c;Ll5/b;)V
+    invoke-virtual/range {p0 .. p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposePrepare(LW1/b;Ln5/b;)V
 
-    iget-object v0, v1, Ll5/b;->g:Ll5/p;
+    iget-object v0, v1, Ln5/b;->g:Ln5/o;
 
-    invoke-virtual {v0, v13}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v13}, Lj5/c;->i(I)V
 
-    iget-object v0, v1, Ll5/b;->g:Ll5/p;
+    iget-object v0, v1, Ln5/b;->g:Ln5/o;
 
-    iput-boolean v8, v0, Lh5/c;->b:Z
+    iput-boolean v8, v0, Lj5/c;->b:Z
 
-    iget-object v0, v0, Ll5/p;->K:Landroid/graphics/Paint;
+    iget-object v0, v0, Ln5/o;->K:Landroid/graphics/Paint;
 
     invoke-virtual {v0, v8}, Landroid/graphics/Paint;->setFakeBoldText(Z)V
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
 
-    iget-object v1, v1, Ll5/b;->g:Ll5/p;
+    iget-object v1, v1, Ln5/b;->g:Ln5/o;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_0
+    return v8
 
     :cond_6
-    invoke-virtual/range {p0 .. p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposePrepare(LU1/c;Ll5/b;)V
+    invoke-virtual/range {p0 .. p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposePrepare(LW1/b;Ln5/b;)V
 
-    iget-object v0, v1, Ll5/b;->g:Ll5/p;
+    iget-object v0, v1, Ln5/b;->g:Ln5/o;
 
     const v2, 0x3e4ccccd    # 0.2f
 
-    invoke-virtual {v0, v2}, Ll5/p;->q(F)V
+    invoke-virtual {v0, v2}, Ln5/o;->q(F)V
 
-    iget-object v0, v1, Ll5/b;->g:Ll5/p;
+    iget-object v0, v1, Ln5/b;->g:Ln5/o;
 
-    invoke-virtual {v0, v13}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v13}, Lj5/c;->i(I)V
 
-    iget-object v0, v1, Ll5/b;->g:Ll5/p;
+    iget-object v0, v1, Ln5/b;->g:Ln5/o;
 
-    iput-boolean v8, v0, Lh5/c;->b:Z
+    iput-boolean v8, v0, Lj5/c;->b:Z
 
-    iget-object v1, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object v1, v1, Ln5/b;->k:Ljava/util/ArrayList;
 
     invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_0
+    return v8
 
     :cond_7
-    iget-boolean v2, v0, LU1/c;->d:Z
+    iget-boolean v2, v0, LW1/b;->d:Z
 
     if-eqz v2, :cond_8
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v4}, Lh5/c;->j(I)V
+    invoke-virtual {v0, v4}, Lj5/c;->j(I)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0}, Ll5/v;->h()V
+    invoke-virtual {v0}, Ln5/u;->h()V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v6}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v6}, Lj5/c;->i(I)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v2, v0, Lh5/c;->g:F
+    iget v2, v0, Lj5/c;->g:F
 
     div-float/2addr v2, v5
 
-    invoke-virtual {v0, v2}, Ll5/v;->u(F)V
+    invoke-virtual {v0, v2}, Ln5/u;->u(F)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v7}, Ll5/v;->v(F)V
+    invoke-virtual {v0, v7}, Ln5/u;->v(F)V
 
-    goto/16 :goto_0
+    return v8
 
     :cond_8
-    iget v2, v0, LU1/c;->g:I
+    iget v2, v0, LW1/b;->g:I
 
     int-to-long v2, v2
 
@@ -2538,60 +2527,60 @@
 
     if-eqz v2, :cond_9
 
-    invoke-virtual/range {p0 .. p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposePrepare(LU1/c;Ll5/b;)V
+    invoke-virtual/range {p0 .. p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposePrepare(LW1/b;Ln5/b;)V
 
-    goto/16 :goto_0
+    return v8
 
     :cond_9
-    iput-boolean v8, v0, LU1/c;->o:Z
+    iput-boolean v8, v0, LW1/b;->o:Z
 
-    goto/16 :goto_0
+    return v8
 
     :cond_a
     :pswitch_2
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v2, v0, Ll5/v;->Y:F
+    iget v2, v0, Ln5/u;->Y:F
 
     mul-float/2addr v2, v14
 
-    invoke-virtual {v0, v2}, Ll5/v;->t(F)V
+    invoke-virtual {v0, v2}, Ln5/u;->t(F)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v13}, Ll5/v;->s(I)V
+    invoke-virtual {v0, v13}, Ln5/u;->s(I)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v2, v0, Lh5/c;->g:F
+    iget v2, v0, Lj5/c;->g:F
 
-    invoke-virtual {v0, v2}, Ll5/v;->u(F)V
+    invoke-virtual {v0, v2}, Ln5/u;->u(F)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v7}, Ll5/v;->v(F)V
+    invoke-virtual {v0, v7}, Ln5/u;->v(F)V
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {v0, v8}, Ll5/q;->p(Z)V
+    invoke-virtual {v0, v8}, Ln5/p;->p(Z)V
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    iput v13, v0, Ll5/q;->O:I
+    iput v13, v0, Ln5/p;->O:I
 
-    invoke-static {v12}, Ls0/e;->b(F)I
+    invoke-static {v12}, Lu0/d;->b(F)I
 
     move-result v2
 
     int-to-float v2, v2
 
-    invoke-virtual {v0, v2}, Lh5/c;->k(F)V
+    invoke-virtual {v0, v2}, Lj5/c;->k(F)V
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    iget v0, v0, Lh5/c;->p:F
+    iget v0, v0, Lj5/c;->p:F
 
-    invoke-static {v12}, Ls0/e;->b(F)I
+    invoke-static {v12}, Lu0/d;->b(F)I
 
     move-result v2
 
@@ -2599,13 +2588,13 @@
 
     sub-float/2addr v0, v2
 
-    iget-object v2, v1, Ll5/b;->c:Ll5/q;
+    iget-object v2, v1, Ln5/b;->c:Ln5/p;
 
-    iget v3, v2, Lh5/c;->A:F
+    iget v3, v2, Lj5/c;->A:F
 
     div-float/2addr v0, v3
 
-    iget v3, v2, Lh5/c;->g:F
+    iget v3, v2, Lj5/c;->g:F
 
     div-float/2addr v0, v15
 
@@ -2613,271 +2602,270 @@
 
     mul-float/2addr v0, v3
 
-    invoke-virtual {v2, v0}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {v2, v0}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {v0}, Ll5/q;->o()V
+    invoke-virtual {v0}, Ln5/p;->o()V
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
 
-    iget-object v1, v1, Ll5/b;->c:Ll5/q;
+    iget-object v1, v1, Ln5/b;->c:Ln5/p;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_0
+    return v8
 
     :cond_b
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060a30
 
-    invoke-virtual {v2, v3, v8}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v8}, La0/d;->a(IZ)I
 
     move-result v2
 
-    invoke-virtual {v0, v2}, Lh5/c;->j(I)V
+    invoke-virtual {v0, v2}, Lj5/c;->j(I)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0}, Ll5/v;->h()V
+    invoke-virtual {v0}, Ln5/u;->h()V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v6}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v6}, Lj5/c;->i(I)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v2, v0, Lh5/c;->g:F
+    iget v2, v0, Lj5/c;->g:F
 
     div-float/2addr v2, v5
 
-    invoke-virtual {v0, v2}, Ll5/v;->u(F)V
+    invoke-virtual {v0, v2}, Ln5/u;->u(F)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v7}, Ll5/v;->v(F)V
+    invoke-virtual {v0, v7}, Ln5/u;->v(F)V
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
 
-    iget-object v1, v1, Ll5/b;->f:Ll5/o;
+    iget-object v1, v1, Ln5/b;->f:Ln5/n;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_0
+    return v8
 
     :cond_c
     :pswitch_3
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v2, v0, Lh5/c;->g:F
+    iget v2, v0, Lj5/c;->g:F
 
-    invoke-virtual {v0, v2}, Ll5/v;->u(F)V
+    invoke-virtual {v0, v2}, Ln5/u;->u(F)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v2, v0, Ll5/v;->Y:F
-
-    mul-float/2addr v2, v14
-
-    invoke-virtual {v0, v2}, Ll5/v;->t(F)V
-
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
-
-    invoke-virtual {v0, v13}, Ll5/q;->p(Z)V
-
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
-
-    iget v2, v0, Lh5/c;->g:F
+    iget v2, v0, Ln5/u;->Y:F
 
     mul-float/2addr v2, v14
 
-    invoke-virtual {v0, v2}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {v0, v2}, Ln5/u;->t(F)V
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    iget v2, v0, Lh5/c;->g:F
+    invoke-virtual {v0, v13}, Ln5/p;->p(Z)V
+
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
+
+    iget v2, v0, Lj5/c;->g:F
 
     mul-float/2addr v2, v14
 
-    invoke-virtual {v0, v2}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {v0, v2}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
-    invoke-static {v12}, Ls0/e;->b(F)I
+    iget v2, v0, Lj5/c;->g:F
+
+    mul-float/2addr v2, v14
+
+    invoke-virtual {v0, v2}, Lj5/c;->m(F)Lj5/c;
+
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
+
+    invoke-static {v12}, Lu0/d;->b(F)I
 
     move-result v2
 
     int-to-float v2, v2
 
-    invoke-virtual {v0, v2}, Ll5/o;->q(F)V
+    invoke-virtual {v0, v2}, Ln5/n;->q(F)V
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
 
-    iget-object v2, v1, Ll5/b;->c:Ll5/q;
+    iget-object v2, v1, Ln5/b;->c:Ln5/p;
 
     invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
 
-    iget-object v1, v1, Ll5/b;->f:Ll5/o;
+    iget-object v1, v1, Ln5/b;->f:Ln5/n;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_0
+    return v8
 
     :cond_d
     move-object/from16 v4, p0
 
-    iget-boolean v2, v0, LU1/c;->l:Z
+    iget-boolean v2, v0, LW1/b;->l:Z
 
-    if-eqz v2, :cond_e
+    if-eqz v2, :cond_f
 
-    invoke-virtual/range {p0 .. p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposePrepare(LU1/c;Ll5/b;)V
+    invoke-virtual/range {p0 .. p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposePrepare(LW1/b;Ln5/b;)V
 
-    iget-boolean v0, v0, LU1/c;->k:Z
+    iget-boolean v0, v0, LW1/b;->k:Z
 
-    if-eqz v0, :cond_11
+    if-eqz v0, :cond_e
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iput-boolean v13, v0, Ll5/v;->Q:Z
+    iput-boolean v13, v0, Ln5/u;->Q:Z
 
     const/4 v2, -0x1
 
-    invoke-virtual {v0, v2}, Lh5/c;->j(I)V
+    invoke-virtual {v0, v2}, Lj5/c;->j(I)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0}, Ll5/v;->h()V
+    invoke-virtual {v0}, Ln5/u;->h()V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v6}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v6}, Lj5/c;->i(I)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v2, v0, Lh5/c;->g:F
+    iget v2, v0, Lj5/c;->g:F
 
     div-float/2addr v2, v5
 
-    invoke-virtual {v0, v2}, Ll5/v;->u(F)V
+    invoke-virtual {v0, v2}, Ln5/u;->u(F)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v7}, Ll5/v;->v(F)V
-
-    goto :goto_0
+    invoke-virtual {v0, v7}, Ln5/u;->v(F)V
 
     :cond_e
-    iget-boolean v0, v0, LU1/c;->n:Z
+    return v8
 
-    if-eqz v0, :cond_f
+    :cond_f
+    iget-boolean v0, v0, LW1/b;->n:Z
+
+    if-eqz v0, :cond_10
 
     move v10, v11
 
-    :cond_f
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    :cond_10
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
-    iput-object v9, v0, Ll5/o;->Q:Ljava/lang/String;
+    iput-object v9, v0, Ln5/n;->Q:Ljava/lang/String;
 
-    iget v2, v0, Lh5/c;->g:F
+    iget v2, v0, Lj5/c;->g:F
 
     mul-float/2addr v2, v10
 
-    invoke-virtual {v0, v2}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {v0, v2}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object v0, v1, Ll5/b;->f:Ll5/o;
+    iget-object v0, v1, Ln5/b;->f:Ln5/n;
 
-    invoke-static {v12}, Ls0/e;->b(F)I
+    invoke-static {v12}, Lu0/d;->b(F)I
 
     move-result v2
 
     int-to-float v2, v2
 
-    invoke-virtual {v0, v2}, Ll5/o;->q(F)V
+    invoke-virtual {v0, v2}, Ln5/n;->q(F)V
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {v0, v13}, Ll5/q;->p(Z)V
+    invoke-virtual {v0, v13}, Ln5/p;->p(Z)V
 
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    iget v2, v0, Lh5/c;->g:F
-
-    mul-float/2addr v2, v10
-
-    invoke-virtual {v0, v2}, Lh5/c;->m(F)Lh5/c;
-
-    iget-object v0, v1, Ll5/b;->c:Ll5/q;
-
-    invoke-virtual {v0, v13}, Lh5/c;->i(I)V
-
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
-
-    iget v2, v0, Ll5/v;->Y:F
+    iget v2, v0, Lj5/c;->g:F
 
     mul-float/2addr v2, v10
 
-    invoke-virtual {v0, v2}, Ll5/v;->t(F)V
+    invoke-virtual {v0, v2}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {v0, v13}, Ll5/v;->s(I)V
+    invoke-virtual {v0, v13}, Lj5/c;->i(I)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iput-boolean v8, v0, Ll5/v;->Q:Z
+    iget v2, v0, Ln5/u;->Y:F
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    mul-float/2addr v2, v10
 
-    iget-object v2, v1, Ll5/b;->c:Ll5/q;
+    invoke-virtual {v0, v2}, Ln5/u;->t(F)V
+
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
+
+    invoke-virtual {v0, v13}, Ln5/u;->s(I)V
+
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
+
+    iput-boolean v8, v0, Ln5/u;->Q:Z
+
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
+
+    iget-object v2, v1, Ln5/b;->c:Ln5/p;
 
     invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
 
-    iget-object v1, v1, Ll5/b;->f:Ll5/o;
+    iget-object v1, v1, Ln5/b;->f:Ln5/n;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return v8
 
-    :cond_10
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    :cond_11
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v4}, Lh5/c;->j(I)V
+    invoke-virtual {v0, v4}, Lj5/c;->j(I)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0}, Ll5/v;->h()V
+    invoke-virtual {v0}, Ln5/u;->h()V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v6}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v6}, Lj5/c;->i(I)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    iget v2, v0, Lh5/c;->g:F
+    iget v2, v0, Lj5/c;->g:F
 
     div-float/2addr v2, v5
 
-    invoke-virtual {v0, v2}, Ll5/v;->u(F)V
+    invoke-virtual {v0, v2}, Ln5/u;->u(F)V
 
-    iget-object v0, v1, Ll5/b;->d:Ll5/v;
+    iget-object v0, v1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v7}, Ll5/v;->v(F)V
+    invoke-virtual {v0, v7}, Ln5/u;->v(F)V
 
-    iget-object v0, v1, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/b;->k:Ljava/util/ArrayList;
 
-    iget-object v1, v1, Ll5/b;->f:Ll5/o;
+    iget-object v1, v1, Ln5/b;->f:Ln5/n;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :cond_11
-    :goto_0
     return v8
 
     :pswitch_data_0
@@ -2903,46 +2891,46 @@
     .end packed-switch
 .end method
 
-.method public handleScaleDown(ILl5/b;)Z
+.method public handleScaleDown(ILn5/b;)Z
     .locals 1
 
-    iget-object p0, p2, Ll5/b;->c:Ll5/q;
+    iget-object p0, p2, Ln5/b;->c:Ln5/p;
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
     const v0, 0x3f733333    # 0.95f
 
     mul-float/2addr p1, v0
 
-    invoke-virtual {p0, p1}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {p0, p1}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Lh5/c;->g:F
-
-    mul-float/2addr p1, v0
-
-    invoke-virtual {p0, p1}, Ll5/v;->m(F)Lh5/c;
-
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
-
-    iget p1, p0, Ll5/v;->Y:F
+    iget p1, p0, Lj5/c;->g:F
 
     mul-float/2addr p1, v0
 
-    invoke-virtual {p0, p1}, Ll5/v;->t(F)V
+    invoke-virtual {p0, p1}, Ln5/u;->m(F)Lj5/c;
 
-    iget-object p0, p2, Ll5/b;->f:Ll5/o;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Lh5/c;->o:I
+    iget p1, p0, Ln5/u;->Y:F
+
+    mul-float/2addr p1, v0
+
+    invoke-virtual {p0, p1}, Ln5/u;->t(F)V
+
+    iget-object p0, p2, Ln5/b;->f:Ln5/n;
+
+    iget p1, p0, Lj5/c;->o:I
 
     if-eqz p1, :cond_0
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
     mul-float/2addr p1, v0
 
-    invoke-virtual {p0, p1}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {p0, p1}, Lj5/c;->m(F)Lj5/c;
 
     :cond_0
     const/4 p0, 0x1
@@ -2950,7 +2938,7 @@
     return p0
 .end method
 
-.method public handleScaleUp(ILl5/b;)Z
+.method public handleScaleUp(ILn5/b;)Z
     .locals 0
 
     const/4 p0, 0x0
@@ -2958,10 +2946,10 @@
     return p0
 .end method
 
-.method public handleStartRecording(LU1/c;Ll5/b;)Z
+.method public handleStartRecording(LW1/b;Ln5/b;)Z
     .locals 3
 
-    iget p2, p1, LU1/c;->a:I
+    iget p2, p1, LW1/b;->a:I
 
     const/16 v0, 0xa2
 
@@ -3014,7 +3002,7 @@
     return v2
 
     :cond_0
-    iget p1, p1, LU1/c;->g:I
+    iget p1, p1, LW1/b;->g:I
 
     int-to-long p1, p1
 
@@ -3030,7 +3018,7 @@
     return v2
 
     :cond_2
-    iget-boolean p0, p1, LU1/c;->e:Z
+    iget-boolean p0, p1, LW1/b;->e:Z
 
     if-eqz p0, :cond_3
 
@@ -3040,10 +3028,10 @@
     return v1
 .end method
 
-.method public handleStopRecording(LU1/c;Ll5/b;)Z
+.method public handleStopRecording(LW1/b;Ln5/b;)Z
     .locals 5
 
-    iget v0, p1, LU1/c;->a:I
+    iget v0, p1, LW1/b;->a:I
 
     const/16 v1, 0xa6
 
@@ -3132,7 +3120,7 @@
     return v4
 
     :cond_0
-    iget-object p0, p2, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object p0, p2, Ln5/b;->k:Ljava/util/ArrayList;
 
     invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -3149,128 +3137,128 @@
 
     move-result-object p1
 
-    check-cast p1, Lh5/c;
+    check-cast p1, Lj5/c;
 
-    iget v0, p1, Lh5/c;->h:F
+    iget v0, p1, Lj5/c;->h:F
 
-    invoke-virtual {p1, v0}, Lh5/c;->k(F)V
+    invoke-virtual {p1, v0}, Lj5/c;->k(F)V
 
-    iget v0, p1, Lh5/c;->g:F
+    iget v0, p1, Lj5/c;->g:F
 
-    invoke-virtual {p1, v0}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {p1, v0}, Lj5/c;->m(F)Lj5/c;
 
     move-result-object v0
 
-    iget p1, p1, Lh5/c;->i:I
+    iget p1, p1, Lj5/c;->i:I
 
-    invoke-virtual {v0, p1}, Lh5/c;->i(I)V
+    invoke-virtual {v0, p1}, Lj5/c;->i(I)V
 
     goto :goto_0
 
     :cond_1
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Ll5/v;->c0:I
+    iget p1, p0, Ln5/u;->c0:I
 
-    invoke-virtual {p0, p1}, Ll5/v;->s(I)V
+    invoke-virtual {p0, p1}, Ln5/u;->s(I)V
 
     goto/16 :goto_2
 
     :cond_2
     :pswitch_0
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposeFinish(LU1/c;Ll5/b;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposeFinish(LW1/b;Ln5/b;)V
 
     goto/16 :goto_2
 
     :cond_3
     :pswitch_1
-    iget-object p0, p2, Ll5/b;->c:Ll5/q;
+    iget-object p0, p2, Ln5/b;->c:Ln5/p;
 
-    iget p1, p0, Lh5/c;->h:F
+    iget p1, p0, Lj5/c;->h:F
 
-    invoke-virtual {p0, p1}, Lh5/c;->k(F)V
+    invoke-virtual {p0, p1}, Lj5/c;->k(F)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Ll5/v;->c0:I
+    iget p1, p0, Ln5/u;->c0:I
 
-    invoke-virtual {p0, p1}, Ll5/v;->s(I)V
+    invoke-virtual {p0, p1}, Ln5/u;->s(I)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
-    invoke-virtual {p0, p1}, Ll5/v;->u(F)V
+    invoke-virtual {p0, p1}, Ln5/u;->u(F)V
 
     goto/16 :goto_2
 
     :cond_4
-    iget-object p0, p2, Ll5/b;->f:Ll5/o;
+    iget-object p0, p2, Ln5/b;->f:Ln5/n;
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
-    invoke-virtual {p0, p1}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {p0, p1}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p0, v4}, Lh5/c;->i(I)V
+    invoke-virtual {p0, v4}, Lj5/c;->i(I)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
     div-float/2addr p1, v3
 
-    invoke-virtual {p0, p1}, Ll5/v;->w(F)V
+    invoke-virtual {p0, p1}, Ln5/u;->w(F)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p0, v2}, Ll5/v;->v(F)V
+    invoke-virtual {p0, v2}, Ln5/u;->v(F)V
 
     goto/16 :goto_2
 
     :cond_5
     :pswitch_2
-    iget-boolean p0, p1, LU1/c;->c:Z
+    iget-boolean p0, p1, LW1/b;->c:Z
 
     if-eqz p0, :cond_6
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p0, v4}, Lh5/c;->i(I)V
+    invoke-virtual {p0, v4}, Lj5/c;->i(I)V
 
     :cond_6
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
-    invoke-virtual {p0, p1}, Ll5/v;->u(F)V
+    invoke-virtual {p0, p1}, Ln5/u;->u(F)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
-    invoke-virtual {p0, p1}, Ll5/v;->m(F)Lh5/c;
+    invoke-virtual {p0, p1}, Ln5/u;->m(F)Lj5/c;
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Ll5/v;->Y:F
+    iget p1, p0, Ln5/u;->Y:F
 
-    invoke-virtual {p0, p1}, Ll5/v;->t(F)V
+    invoke-virtual {p0, p1}, Ln5/u;->t(F)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Ll5/v;->c0:I
+    iget p1, p0, Ln5/u;->c0:I
 
-    invoke-virtual {p0, p1}, Ll5/v;->s(I)V
+    invoke-virtual {p0, p1}, Ln5/u;->s(I)V
 
-    iget-object p0, p2, Ll5/b;->f:Ll5/o;
+    iget-object p0, p2, Ln5/b;->f:Ln5/n;
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
-    invoke-virtual {p0, p1}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {p0, p1}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object p0, p2, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object p0, p2, Ln5/b;->k:Ljava/util/ArrayList;
 
     invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -3287,65 +3275,65 @@
 
     move-result-object p1
 
-    check-cast p1, Lh5/c;
+    check-cast p1, Lj5/c;
 
-    iget p2, p1, Lh5/c;->g:F
+    iget p2, p1, Lj5/c;->g:F
 
-    invoke-virtual {p1, p2}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {p1, p2}, Lj5/c;->m(F)Lj5/c;
 
-    iget p2, p1, Lh5/c;->i:I
+    iget p2, p1, Lj5/c;->i:I
 
-    invoke-virtual {p1, p2}, Lh5/c;->i(I)V
+    invoke-virtual {p1, p2}, Lj5/c;->i(I)V
 
     goto :goto_1
 
     :cond_7
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposeFinish(LU1/c;Ll5/b;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/cv/MiThemeOperationBottomCV;->onLongExposeFinish(LW1/b;Ln5/b;)V
 
-    iget-boolean p0, p1, LU1/c;->k:Z
+    iget-boolean p0, p1, LW1/b;->k:Z
 
     if-eqz p0, :cond_9
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p0, v4}, Lh5/c;->i(I)V
+    invoke-virtual {p0, v4}, Lj5/c;->i(I)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
     div-float/2addr p1, v3
 
-    invoke-virtual {p0, p1}, Ll5/v;->w(F)V
+    invoke-virtual {p0, p1}, Ln5/u;->w(F)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p0, v2}, Ll5/v;->v(F)V
+    invoke-virtual {p0, v2}, Ln5/u;->v(F)V
 
     goto :goto_2
 
     :cond_8
-    iget-object p0, p2, Ll5/b;->f:Ll5/o;
+    iget-object p0, p2, Ln5/b;->f:Ln5/n;
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
-    invoke-virtual {p0, p1}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {p0, p1}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p0, v4}, Lh5/c;->i(I)V
+    invoke-virtual {p0, v4}, Lj5/c;->i(I)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
     div-float/2addr p1, v3
 
-    invoke-virtual {p0, p1}, Ll5/v;->w(F)V
+    invoke-virtual {p0, p1}, Ln5/u;->w(F)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p0, v2}, Ll5/v;->v(F)V
+    invoke-virtual {p0, v2}, Ln5/u;->v(F)V
 
     :cond_9
     :goto_2
@@ -3376,7 +3364,7 @@
     .end packed-switch
 .end method
 
-.method public handleSuspendShutterIntoPattern(Lf0/t0;Ll5/F;)Z
+.method public handleSuspendShutterIntoPattern(Lh0/z0;Ln5/E;)Z
     .locals 4
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -3384,9 +3372,9 @@
         type = 0x0
     .end annotation
 
-    iget p0, p1, Lf0/t0;->a:I
+    iget p0, p1, Lh0/z0;->a:I
 
-    invoke-static {p0}, Lcom/android/camera/module/O;->b(I)Z
+    invoke-static {p0}, Lcom/android/camera/module/J;->b(I)Z
 
     move-result p0
 
@@ -3397,11 +3385,11 @@
     return p1
 
     :cond_0
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p0}, Ll5/v;->q()V
+    invoke-virtual {p0}, Ln5/u;->q()V
 
-    iget-object p0, p2, Ll5/b;->c:Ll5/q;
+    iget-object p0, p2, Ln5/b;->c:Ln5/p;
 
     const/high16 v0, -0x1000000
 
@@ -3411,13 +3399,13 @@
 
     const/high16 v3, 0x40000000    # 2.0f
 
-    invoke-virtual {p0, v1, v0, v2, v3}, Lh5/c;->l(FIIF)V
+    invoke-virtual {p0, v1, v0, v2, v3}, Lj5/c;->l(FIIF)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p0, p1}, Lh5/c;->i(I)V
+    invoke-virtual {p0, p1}, Lj5/c;->i(I)V
 
-    iget-object p0, p2, Ll5/b;->f:Ll5/o;
+    iget-object p0, p2, Ln5/b;->f:Ln5/n;
 
     const/high16 p1, 0x40400000    # 3.0f
 
@@ -3425,14 +3413,14 @@
 
     const/16 v0, 0xff
 
-    invoke-virtual {p0, v1, p2, v0, p1}, Lh5/c;->l(FIIF)V
+    invoke-virtual {p0, v1, p2, v0, p1}, Lj5/c;->l(FIIF)V
 
     const/4 p0, 0x1
 
     return p0
 .end method
 
-.method public handleSuspendShutterScaleDown(Ll5/F;)Z
+.method public handleSuspendShutterScaleDown(Ln5/E;)Z
     .locals 2
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -3440,27 +3428,27 @@
         type = 0x0
     .end annotation
 
-    iget-object p0, p1, Ll5/b;->c:Ll5/q;
+    iget-object p0, p1, Ln5/b;->c:Ln5/p;
 
-    iget v0, p0, Lh5/c;->g:F
+    iget v0, p0, Lj5/c;->g:F
 
     const v1, 0x3f733333    # 0.95f
 
     mul-float/2addr v0, v1
 
-    invoke-virtual {p0, v0}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {p0, v0}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object p0, p1, Ll5/b;->f:Ll5/o;
+    iget-object p0, p1, Ln5/b;->f:Ln5/n;
 
-    iget p1, p0, Lh5/c;->o:I
+    iget p1, p0, Lj5/c;->o:I
 
     if-eqz p1, :cond_0
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
     mul-float/2addr p1, v1
 
-    invoke-virtual {p0, p1}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {p0, p1}, Lj5/c;->m(F)Lj5/c;
 
     :cond_0
     const/4 p0, 0x1
@@ -3468,10 +3456,10 @@
     return p0
 .end method
 
-.method public handleThemeChanged(ZLf0/t0;Ll5/b;)Z
+.method public handleThemeChanged(ZLh0/z0;Ln5/b;)Z
     .locals 4
 
-    iget p0, p2, Lf0/t0;->a:I
+    iget p0, p2, Lh0/z0;->a:I
 
     const/16 p1, 0xb7
 
@@ -3482,9 +3470,9 @@
     return p2
 
     :cond_0
-    sget-object p0, LY/c;->c:LY/c;
+    sget-object p0, La0/c;->c:La0/c;
 
-    iget p0, p0, LY/c;->a:I
+    iget p0, p0, La0/c;->a:I
 
     const/4 p1, 0x1
 
@@ -3512,7 +3500,7 @@
     :goto_1
     if-eqz p0, :cond_3
 
-    const v2, 0x4d444444    # 2.05800512E8f
+    const v2, 0x4d444444    # 2.0580051E8f
 
     goto :goto_2
 
@@ -3525,43 +3513,43 @@
     const v0, 0x333333
 
     :cond_4
-    iget-object v3, p3, Ll5/b;->c:Ll5/q;
+    iget-object v3, p3, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {v3, v2}, Lh5/c;->j(I)V
+    invoke-virtual {v3, v2}, Lj5/c;->j(I)V
 
-    iget-object v2, p3, Ll5/b;->c:Ll5/q;
+    iget-object v2, p3, Ln5/b;->c:Ln5/p;
 
-    iget v2, v2, Lh5/c;->o:I
+    iget v2, v2, Lj5/c;->o:I
 
-    invoke-virtual {v3, v2}, Lh5/c;->i(I)V
+    invoke-virtual {v3, v2}, Lj5/c;->i(I)V
 
-    invoke-virtual {v3}, Lh5/c;->h()V
+    invoke-virtual {v3}, Lj5/c;->h()V
 
-    iget-object v2, p3, Ll5/b;->d:Ll5/v;
+    iget-object v2, p3, Ln5/b;->d:Ln5/u;
 
-    iget v3, v2, Ll5/v;->Z:F
+    iget v3, v2, Ln5/u;->Z:F
 
-    invoke-virtual {v2, v3, v1}, Ll5/v;->r(FI)V
+    invoke-virtual {v2, v3, v1}, Ln5/u;->r(FI)V
 
-    iget-object v1, p3, Ll5/b;->d:Ll5/v;
+    iget-object v1, p3, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v1, p2}, Ll5/v;->s(I)V
+    invoke-virtual {v1, p2}, Ln5/u;->s(I)V
 
-    invoke-virtual {v1}, Ll5/v;->h()V
+    invoke-virtual {v1}, Ln5/u;->h()V
 
-    iget-object v1, p3, Ll5/b;->f:Ll5/o;
+    iget-object v1, p3, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {v1, v0}, Lh5/c;->j(I)V
+    invoke-virtual {v1, v0}, Lj5/c;->j(I)V
 
-    iget-object v0, p3, Ll5/b;->f:Ll5/o;
+    iget-object v0, p3, Ln5/b;->f:Ln5/n;
 
-    iget v0, v0, Lh5/c;->o:I
+    iget v0, v0, Lj5/c;->o:I
 
-    invoke-virtual {v1, v0}, Lh5/c;->i(I)V
+    invoke-virtual {v1, v0}, Lj5/c;->i(I)V
 
-    invoke-virtual {v1}, Ll5/o;->h()V
+    invoke-virtual {v1}, Ln5/n;->h()V
 
-    iget-object v0, p3, Ll5/b;->f:Ll5/o;
+    iget-object v0, p3, Ln5/b;->f:Ln5/n;
 
     if-eqz p0, :cond_5
 
@@ -3571,7 +3559,7 @@
     const/high16 p2, 0x25000000
 
     :goto_3
-    invoke-virtual {v0, p2}, Ll5/o;->o(I)V
+    invoke-virtual {v0, p2}, Ln5/n;->o(I)V
 
     invoke-virtual {p3}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -3583,7 +3571,7 @@
 
     const p0, 0x3f7ae148    # 0.98f
 
-    invoke-static {p0, p1}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {p0, p1}, LO/h;->j(F[Landroid/view/View;)V
 
     return-void
 .end method
@@ -3619,7 +3607,7 @@
 
     sub-float/2addr v0, v1
 
-    invoke-static {p1}, Lr5/c;->k(Landroid/content/Context;)I
+    invoke-static {p1}, Lt5/c;->k(Landroid/content/Context;)I
 
     move-result p1
 
@@ -3648,12 +3636,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3691,78 +3678,78 @@
     .end packed-switch
 .end method
 
-.method public onLongExposePrepare(LU1/c;Ll5/b;)V
+.method public onLongExposePrepare(LW1/b;Ln5/b;)V
     .locals 2
 
-    iget-object p0, p2, Ll5/b;->f:Ll5/o;
+    iget-object p0, p2, Ln5/b;->f:Ln5/n;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object p0, p2, Ll5/b;->f:Ll5/o;
+    iget-object p0, p2, Ln5/b;->f:Ln5/n;
 
-    iget p1, p0, Lh5/c;->g:F
+    iget p1, p0, Lj5/c;->g:F
 
     const/high16 v0, 0x3f800000    # 1.0f
 
     mul-float/2addr p1, v0
 
-    invoke-virtual {p0, p1}, Lh5/c;->m(F)Lh5/c;
+    invoke-virtual {p0, p1}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object p0, p2, Ll5/b;->f:Ll5/o;
+    iget-object p0, p2, Ln5/b;->f:Ln5/n;
 
     const/high16 p1, 0x40300000    # 2.75f
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
     int-to-float p1, p1
 
-    invoke-virtual {p0, p1}, Ll5/o;->q(F)V
+    invoke-virtual {p0, p1}, Ln5/n;->q(F)V
 
-    iget-object p0, p2, Ll5/b;->c:Ll5/q;
+    iget-object p0, p2, Ln5/b;->c:Ln5/p;
 
     const/4 p1, 0x0
 
-    invoke-virtual {p0, p1}, Ll5/q;->p(Z)V
+    invoke-virtual {p0, p1}, Ln5/p;->p(Z)V
 
-    iget-object p0, p2, Ll5/b;->c:Ll5/q;
+    iget-object p0, p2, Ln5/b;->c:Ln5/p;
 
-    iget v1, p0, Lh5/c;->g:F
-
-    mul-float/2addr v1, v0
-
-    invoke-virtual {p0, v1}, Lh5/c;->m(F)Lh5/c;
-
-    iget-object p0, p2, Ll5/b;->c:Ll5/q;
-
-    invoke-virtual {p0, p1}, Lh5/c;->i(I)V
-
-    iget-object p0, p2, Ll5/b;->c:Ll5/q;
-
-    invoke-virtual {p0}, Lh5/c;->h()V
-
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
-
-    iget v1, p0, Ll5/v;->Y:F
+    iget v1, p0, Lj5/c;->g:F
 
     mul-float/2addr v1, v0
 
-    invoke-virtual {p0, v1}, Ll5/v;->t(F)V
+    invoke-virtual {p0, v1}, Lj5/c;->m(F)Lj5/c;
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {p0, p1}, Ll5/v;->s(I)V
+    invoke-virtual {p0, p1}, Lj5/c;->i(I)V
 
-    iget-object p0, p2, Ll5/b;->d:Ll5/v;
+    iget-object p0, p2, Ln5/b;->c:Ln5/p;
+
+    invoke-virtual {p0}, Lj5/c;->h()V
+
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
+
+    iget v1, p0, Ln5/u;->Y:F
+
+    mul-float/2addr v1, v0
+
+    invoke-virtual {p0, v1}, Ln5/u;->t(F)V
+
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
+
+    invoke-virtual {p0, p1}, Ln5/u;->s(I)V
+
+    iget-object p0, p2, Ln5/b;->d:Ln5/u;
 
     const/4 p1, 0x1
 
-    iput-boolean p1, p0, Ll5/v;->Q:Z
+    iput-boolean p1, p0, Ln5/u;->Q:Z
 
-    iget-object p0, p2, Ll5/b;->k:Ljava/util/ArrayList;
+    iget-object p0, p2, Ln5/b;->k:Ljava/util/ArrayList;
 
-    iget-object p1, p2, Ll5/b;->f:Ll5/o;
+    iget-object p1, p2, Ln5/b;->f:Ln5/n;
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -3783,10 +3770,10 @@
     return p2
 .end method
 
-.method public playPickersAnimation(LV1/M;)V
+.method public playPickersAnimation(LX1/J;)V
     .locals 0
 
-    invoke-virtual {p1}, LV1/M;->c()V
+    invoke-virtual {p1}, LX1/J;->c()V
 
     return-void
 .end method
@@ -3799,7 +3786,7 @@
         type = 0x2
     .end annotation
 
-    invoke-static {p1}, Lcom/android/camera/features/mode/capture/w;->e(Landroid/view/View;)V
+    invoke-static {p1}, Lcom/android/camera/features/mode/capture/E;->e(Landroid/view/View;)V
 
     return-void
 .end method
@@ -3812,7 +3799,7 @@
         type = 0x0
     .end annotation
 
-    const p0, 0x7f080698
+    const p0, 0x7f080699
 
     invoke-virtual {p2, p0}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -3905,7 +3892,7 @@
 
     move-result-object p0
 
-    const v0, 0x7f08069a
+    const v0, 0x7f08069b
 
     const/4 v1, 0x0
 
@@ -3925,27 +3912,27 @@
 
     invoke-virtual {p0, v3, v3, v0, v2}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    iget-boolean v0, v0, LY/a;->b:Z
+    iget-boolean v0, v0, La0/a;->b:Z
 
     if-eqz v0, :cond_0
 
     invoke-virtual {p2, p0}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 p1, 0x1
 
     const v0, 0x7f060ac9
 
-    invoke-virtual {p0, v0, p1}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v0, p1}, La0/d;->a(IZ)I
 
     move-result p0
 
     invoke-virtual {p2, p0}, Landroid/widget/ImageView;->setColorFilter(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
@@ -3964,7 +3951,7 @@
 
     move-result-object p1
 
-    const v0, 0x7f08069b
+    const v0, 0x7f08069c
 
     invoke-virtual {p1, v0, v1}, Landroid/content/res/Resources;->getDrawable(ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
 
@@ -3990,20 +3977,19 @@
 
     invoke-virtual {p2, v0}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_0
     return-void
 .end method
 
 .method public setMoreModePopUpIconColor(Landroid/widget/ImageView;)V
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060950
 
-    invoke-virtual {p0, p1, v1, v0}, LY/d;->f(Landroid/widget/ImageView;IZ)V
+    invoke-virtual {p0, p1, v1, v0}, La0/d;->f(Landroid/widget/ImageView;IZ)V
 
     return-void
 .end method
@@ -4045,9 +4031,9 @@
 
     invoke-virtual {p2, p0}, Lcom/airbnb/lottie/LottieAnimationView;->setScale(F)V
 
-    sget-object p0, LY/a;->f:LY/a;
+    sget-object p0, La0/a;->f:La0/a;
 
-    iget-boolean p0, p0, LY/a;->b:Z
+    iget-boolean p0, p0, La0/a;->b:Z
 
     if-eqz p0, :cond_1
 
@@ -4101,9 +4087,9 @@
 
     invoke-virtual {p1, p0}, Lcom/airbnb/lottie/LottieAnimationView;->setScale(F)V
 
-    sget-object p0, LY/a;->f:LY/a;
+    sget-object p0, La0/a;->f:La0/a;
 
-    iget-boolean p0, p0, LY/a;->b:Z
+    iget-boolean p0, p0, La0/a;->b:Z
 
     if-eqz p0, :cond_0
 
@@ -4137,19 +4123,19 @@
 .method public setPickersSwitchCameraColor(Lcom/airbnb/lottie/LottieAnimationView;)V
     .locals 2
 
-    sget-object p0, LY/a;->f:LY/a;
+    sget-object p0, La0/a;->f:La0/a;
 
-    iget-boolean p0, p0, LY/a;->b:Z
+    iget-boolean p0, p0, La0/a;->b:Z
 
     if-eqz p0, :cond_0
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060ac8
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -4198,31 +4184,31 @@
 
     const/16 v2, 0x2bc
 
-    invoke-static {v0, v1, v2}, Lq6/a;->j(Landroid/widget/TextView;Landroid/graphics/Typeface;I)Z
+    invoke-static {v0, v1, v2}, Ls6/a;->j(Landroid/widget/TextView;Landroid/graphics/Typeface;I)Z
 
     const/4 v1, -0x1
 
     if-eqz p2, :cond_2
 
-    invoke-static {p1}, Lcom/android/camera/features/mode/capture/w;->e(Landroid/view/View;)V
+    invoke-static {p1}, Lcom/android/camera/features/mode/capture/E;->e(Landroid/view/View;)V
 
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
     invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p1
 
-    const v2, 0x7f0806ff
+    const v2, 0x7f080700
 
     invoke-virtual {p1, v2}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v2}, LG7/b;->s1()Z
+    invoke-virtual {v2}, LI7/c;->s1()Z
 
     move-result v3
 
@@ -4240,13 +4226,13 @@
     :goto_0
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p1, v3}, LY/d;->b(Landroid/graphics/drawable/Drawable;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {p1, v3}, La0/d;->b(Landroid/graphics/drawable/Drawable;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    invoke-virtual {v2}, LG7/b;->s1()Z
+    invoke-virtual {v2}, LI7/c;->s1()Z
 
     move-result p0
 
@@ -4260,10 +4246,10 @@
     :goto_1
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_2
-    invoke-static {p1}, Lcom/android/camera/features/mode/capture/w;->e(Landroid/view/View;)V
+    invoke-static {p1}, Lcom/android/camera/features/mode/capture/E;->e(Landroid/view/View;)V
 
     const p1, 0x7f0804b4
 
@@ -4271,6 +4257,5 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    :goto_2
     return-void
 .end method

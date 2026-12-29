@@ -152,11 +152,13 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/manually/adapter/a;->h(I)Z
+    if-ltz p1, :cond_0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/adapter/a;->getItemCount()I
 
     move-result v0
 
-    if-eqz v0, :cond_0
+    if-ge p1, v0, :cond_0
 
     iget-object p0, p0, Lcom/android/camera/fragment/manually/adapter/a;->i:Ljava/util/List;
 
@@ -201,11 +203,10 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method

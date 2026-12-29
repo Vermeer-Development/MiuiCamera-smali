@@ -187,11 +187,11 @@
 
 .field public static final btn_radio_on_to_off_mtrl_animation:I = 0x7f08018d
 
-.field public static final test_level_drawable:I = 0x7f080d6a
+.field public static final test_level_drawable:I = 0x7f080d6e
 
-.field public static final tooltip_frame_dark:I = 0x7f080d77
+.field public static final tooltip_frame_dark:I = 0x7f080d7b
 
-.field public static final tooltip_frame_light:I = 0x7f080d78
+.field public static final tooltip_frame_light:I = 0x7f080d7c
 
 
 # direct methods

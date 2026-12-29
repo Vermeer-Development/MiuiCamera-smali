@@ -45,7 +45,7 @@
 
     invoke-virtual {p1, p2, v3}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
-    move-result-object v0
+    move-result-object v5
 
     const/4 v6, 0x0
 
@@ -57,31 +57,29 @@
 
     move-object v4, p2
 
-    move-object v5, v0
-
     invoke-static/range {v1 .. v7}, Landroidx/core/view/ViewCompat;->saveAttributeDataForStyleable(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
-    sget p1, Landroidx/appcompat/R$styleable;->ButtonBarLayout_allowStacking:I
+    sget p0, Landroidx/appcompat/R$styleable;->ButtonBarLayout_allowStacking:I
 
-    const/4 p2, 0x1
+    const/4 p1, 0x1
 
-    invoke-virtual {v0, p1, p2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v5, p0, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result p1
+    move-result p0
 
-    iput-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->mAllowStacking:Z
+    iput-boolean p0, v1, Landroidx/appcompat/widget/ButtonBarLayout;->mAllowStacking:Z
 
-    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {v5}, Landroid/content/res/TypedArray;->recycle()V
 
-    invoke-virtual {p0}, Landroid/widget/LinearLayout;->getOrientation()I
+    invoke-virtual {v1}, Landroid/widget/LinearLayout;->getOrientation()I
 
-    move-result p1
+    move-result p0
 
-    if-ne p1, p2, :cond_0
+    if-ne p0, p1, :cond_0
 
-    iget-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->mAllowStacking:Z
+    iget-boolean p0, v1, Landroidx/appcompat/widget/ButtonBarLayout;->mAllowStacking:Z
 
-    invoke-direct {p0, p1}, Landroidx/appcompat/widget/ButtonBarLayout;->setStacked(Z)V
+    invoke-direct {v1, p0}, Landroidx/appcompat/widget/ButtonBarLayout;->setStacked(Z)V
 
     :cond_0
     return-void

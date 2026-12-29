@@ -44,7 +44,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Ce()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Ge()V
 
     :cond_0
     return-void

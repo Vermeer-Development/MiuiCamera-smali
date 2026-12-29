@@ -28,7 +28,7 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/n;->a:Lcom/google/android/exoplayer2/source/ProgressiveMediaPeriod;
 
-    invoke-static {p0}, Lcom/google/android/exoplayer2/source/ProgressiveMediaPeriod;->b(Lcom/google/android/exoplayer2/source/ProgressiveMediaPeriod;)V
+    invoke-static {p0}, Lcom/google/android/exoplayer2/source/ProgressiveMediaPeriod;->c(Lcom/google/android/exoplayer2/source/ProgressiveMediaPeriod;)V
 
     return-void
 .end method

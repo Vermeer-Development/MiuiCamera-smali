@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lof/h$a;
+.implements Lrf/g$a;
 
 
 # annotations
@@ -19,7 +19,7 @@
     }
     d2 = {
         "Landroidx/datastore/core/UpdatingDataContextElement;",
-        "Lof/h$a;",
+        "Lrf/g$a;",
         "parent",
         "Landroidx/datastore/core/DataStoreImpl;",
         "instance",
@@ -27,14 +27,14 @@
         "(Landroidx/datastore/core/UpdatingDataContextElement;Landroidx/datastore/core/DataStoreImpl;)V",
         "Landroidx/datastore/core/DataStore;",
         "candidate",
-        "Lkf/A;",
+        "Lnf/x;",
         "checkNotUpdating",
         "(Landroidx/datastore/core/DataStore;)V",
         "Landroidx/datastore/core/UpdatingDataContextElement;",
         "Landroidx/datastore/core/DataStoreImpl;",
-        "Lof/h$b;",
+        "Lrf/g$b;",
         "getKey",
-        "()Lof/h$b;",
+        "()Lrf/g$b;",
         "key",
         "Companion",
         "datastore-core_release"
@@ -162,52 +162,52 @@
     throw p0
 .end method
 
-.method public fold(Ljava/lang/Object;Lzf/p;)Ljava/lang/Object;
+.method public fold(Ljava/lang/Object;LCf/p;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
             "Ljava/lang/Object;",
             ">(TR;",
-            "Lzf/p<",
+            "LCf/p<",
             "-TR;-",
-            "Lof/h$a;",
+            "Lrf/g$a;",
             "+TR;>;)TR;"
         }
     .end annotation
 
-    invoke-static {p0, p1, p2}, Lof/h$a$a;->a(Lof/h$a;Ljava/lang/Object;Lzf/p;)Ljava/lang/Object;
+    invoke-static {p0, p1, p2}, Lrf/g$a$a;->a(Lrf/g$a;Ljava/lang/Object;LCf/p;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public get(Lof/h$b;)Lof/h$a;
+.method public get(Lrf/g$b;)Lrf/g$a;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E::",
-            "Lof/h$a;",
+            "Lrf/g$a;",
             ">(",
-            "Lof/h$b<",
+            "Lrf/g$b<",
             "TE;>;)TE;"
         }
     .end annotation
 
-    invoke-static {p0, p1}, Lof/h$a$a;->b(Lof/h$a;Lof/h$b;)Lof/h$a;
+    invoke-static {p0, p1}, Lrf/g$a$a;->b(Lrf/g$a;Lrf/g$b;)Lrf/g$a;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public getKey()Lof/h$b;
+.method public getKey()Lrf/g$b;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lof/h$b<",
+            "Lrf/g$b<",
             "*>;"
         }
     .end annotation
@@ -217,28 +217,28 @@
     return-object p0
 .end method
 
-.method public minusKey(Lof/h$b;)Lof/h;
+.method public minusKey(Lrf/g$b;)Lrf/g;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/h$b<",
+            "Lrf/g$b<",
             "*>;)",
-            "Lof/h;"
+            "Lrf/g;"
         }
     .end annotation
 
-    invoke-static {p0, p1}, Lof/h$a$a;->c(Lof/h$a;Lof/h$b;)Lof/h;
+    invoke-static {p0, p1}, Lrf/g$a$a;->c(Lrf/g$a;Lrf/g$b;)Lrf/g;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public plus(Lof/h;)Lof/h;
+.method public plus(Lrf/g;)Lrf/g;
     .locals 0
 
-    invoke-static {p0, p1}, Lof/h$a$a;->d(Lof/h$a;Lof/h;)Lof/h;
+    invoke-static {p0, p1}, Lrf/g$a$a;->d(Lrf/g$a;Lrf/g;)Lrf/g;
 
     move-result-object p0
 

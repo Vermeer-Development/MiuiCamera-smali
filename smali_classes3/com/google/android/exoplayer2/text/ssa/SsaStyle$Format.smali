@@ -74,8 +74,6 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    const/4 v0, 0x1
-
     const/4 v1, 0x7
 
     move-object/from16 v2, p0
@@ -139,171 +137,195 @@
 
     sparse-switch v17, :sswitch_data_0
 
-    :goto_1
-    move v1, v3
+    move v0, v3
+
+    const/16 v17, 0x1
 
     goto/16 :goto_2
 
     :sswitch_0
-    const-string v1, "outlinecolour"
+    const/16 v17, 0x1
 
-    invoke-virtual {v6, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v0, "outlinecolour"
 
-    move-result v1
+    invoke-virtual {v6, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v1, :cond_0
+    move-result v0
 
-    goto :goto_1
+    if-nez v0, :cond_0
+
+    goto/16 :goto_1
 
     :cond_0
-    const/16 v1, 0x9
+    const/16 v0, 0x9
 
     goto/16 :goto_2
 
     :sswitch_1
-    const-string v1, "alignment"
+    const/16 v17, 0x1
 
-    invoke-virtual {v6, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v0, "alignment"
 
-    move-result v1
+    invoke-virtual {v6, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v1, :cond_1
+    move-result v0
 
-    goto :goto_1
+    if-nez v0, :cond_1
+
+    goto/16 :goto_1
 
     :cond_1
-    const/16 v1, 0x8
+    const/16 v0, 0x8
 
     goto/16 :goto_2
 
     :sswitch_2
-    const-string v1, "borderstyle"
+    const/16 v17, 0x1
 
-    invoke-virtual {v6, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v0, "borderstyle"
 
-    move-result v1
+    invoke-virtual {v6, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v1, :cond_2
+    move-result v0
 
-    goto :goto_1
+    if-nez v0, :cond_2
+
+    goto/16 :goto_1
 
     :cond_2
-    const/4 v1, 0x7
+    move v0, v1
 
-    goto :goto_2
+    goto/16 :goto_2
 
     :sswitch_3
-    const-string v1, "fontsize"
+    const/16 v17, 0x1
 
-    invoke-virtual {v6, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v0, "fontsize"
 
-    move-result v1
+    invoke-virtual {v6, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v1, :cond_3
+    move-result v0
+
+    if-nez v0, :cond_3
 
     goto :goto_1
 
     :cond_3
-    const/4 v1, 0x6
+    const/4 v0, 0x6
 
     goto :goto_2
 
     :sswitch_4
-    const-string v1, "name"
+    const/16 v17, 0x1
 
-    invoke-virtual {v6, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v0, "name"
 
-    move-result v1
+    invoke-virtual {v6, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v1, :cond_4
+    move-result v0
+
+    if-nez v0, :cond_4
 
     goto :goto_1
 
     :cond_4
-    const/4 v1, 0x5
+    const/4 v0, 0x5
 
     goto :goto_2
 
     :sswitch_5
-    const-string v1, "bold"
+    const/16 v17, 0x1
 
-    invoke-virtual {v6, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v0, "bold"
 
-    move-result v1
+    invoke-virtual {v6, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v1, :cond_5
+    move-result v0
+
+    if-nez v0, :cond_5
 
     goto :goto_1
 
     :cond_5
-    const/4 v1, 0x4
+    const/4 v0, 0x4
 
     goto :goto_2
 
     :sswitch_6
-    const-string v1, "primarycolour"
+    const/16 v17, 0x1
 
-    invoke-virtual {v6, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v0, "primarycolour"
 
-    move-result v1
+    invoke-virtual {v6, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v1, :cond_6
+    move-result v0
+
+    if-nez v0, :cond_6
 
     goto :goto_1
 
     :cond_6
-    const/4 v1, 0x3
+    const/4 v0, 0x3
 
     goto :goto_2
 
     :sswitch_7
-    const-string/jumbo v1, "strikeout"
+    const/16 v17, 0x1
 
-    invoke-virtual {v6, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string/jumbo v0, "strikeout"
 
-    move-result v1
+    invoke-virtual {v6, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v1, :cond_7
+    move-result v0
+
+    if-nez v0, :cond_7
 
     goto :goto_1
 
     :cond_7
-    const/4 v1, 0x2
+    const/4 v0, 0x2
 
     goto :goto_2
 
     :sswitch_8
-    const-string/jumbo v1, "underline"
+    const/16 v17, 0x1
 
-    invoke-virtual {v6, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string/jumbo v0, "underline"
 
-    move-result v1
+    invoke-virtual {v6, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v1, :cond_8
+    move-result v0
+
+    if-nez v0, :cond_8
 
     goto :goto_1
 
     :cond_8
-    move v1, v0
+    move/from16 v0, v17
 
     goto :goto_2
 
     :sswitch_9
-    const-string v1, "italic"
+    const/16 v17, 0x1
 
-    invoke-virtual {v6, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v0, "italic"
 
-    move-result v1
+    invoke-virtual {v6, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v1, :cond_9
+    move-result v0
 
-    goto :goto_1
+    if-nez v0, :cond_9
+
+    :goto_1
+    move v0, v3
+
+    goto :goto_2
 
     :cond_9
-    move v1, v4
+    move v0, v4
 
     :goto_2
-    packed-switch v1, :pswitch_data_0
+    packed-switch v0, :pswitch_data_0
 
     goto :goto_3
 
@@ -356,31 +378,26 @@
     move v13, v5
 
     :goto_3
-    add-int/2addr v5, v0
-
-    const/4 v1, 0x7
+    add-int/lit8 v5, v5, 0x1
 
     goto/16 :goto_0
 
     :cond_a
     if-eq v7, v3, :cond_b
 
-    new-instance v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;
+    new-instance v6, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;
 
-    array-length v1, v2
+    array-length v0, v2
 
-    move-object v6, v0
-
-    move/from16 v17, v1
+    move/from16 v17, v0
 
     invoke-direct/range {v6 .. v17}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;-><init>(IIIIIIIIIII)V
 
-    goto :goto_4
+    return-object v6
 
     :cond_b
     const/4 v0, 0x0
 
-    :goto_4
     return-object v0
 
     nop

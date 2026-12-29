@@ -263,7 +263,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -300,7 +300,6 @@
     invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->c(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -322,7 +321,7 @@
 
     if-eqz v1, :cond_0
 
-    goto/16 :goto_4
+    goto/16 :goto_3
 
     :cond_0
     const/4 v1, 0x0
@@ -366,7 +365,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_3
+    goto :goto_2
 
     :catch_0
     move-exception p0
@@ -418,7 +417,7 @@
     .line 15
     invoke-static {p0}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/Closeable;)V
 
-    goto :goto_2
+    return-void
 
     :catchall_1
     move-exception p1
@@ -427,7 +426,7 @@
 
     move-object p0, p1
 
-    goto :goto_3
+    goto :goto_2
 
     :catch_1
     move-exception p1
@@ -462,17 +461,16 @@
     .line 17
     invoke-static {v1}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/Closeable;)V
 
-    :goto_2
-    return-void
+    goto :goto_3
 
-    :goto_3
+    :goto_2
     invoke-static {v1}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/Closeable;)V
 
     .line 18
     throw p0
 
     :cond_3
-    :goto_4
+    :goto_3
     return-void
 .end method
 
@@ -552,7 +550,7 @@
 
     move-object v1, v3
 
-    goto :goto_6
+    goto :goto_5
 
     :catch_0
     move-exception p0
@@ -606,7 +604,7 @@
     :catchall_1
     move-exception p0
 
-    goto :goto_6
+    goto :goto_5
 
     :catch_1
     move-exception p0
@@ -649,7 +647,7 @@
     :goto_3
     invoke-static {v1}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/Closeable;)V
 
-    goto :goto_5
+    return-object v0
 
     .line 52
     :goto_4
@@ -662,13 +660,12 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    goto :goto_3
+    .line 53
+    invoke-static {v1}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/Closeable;)V
 
-    :goto_5
     return-object v0
 
-    .line 53
-    :goto_6
+    :goto_5
     invoke-static {v1}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/Closeable;)V
 
     .line 54
@@ -699,7 +696,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 3
     :cond_0
@@ -734,7 +731,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -786,7 +783,7 @@
 
     sget-object v0, Ljava/io/File;->separator:Ljava/lang/String;
 
-    invoke-static {v1, v0, p0}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0, p0}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -805,7 +802,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     move-exception v0
@@ -813,6 +810,5 @@
     invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_0
-    :goto_0
     return-object p0
 .end method

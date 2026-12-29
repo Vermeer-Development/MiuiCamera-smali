@@ -26,7 +26,7 @@
         "",
         "detectDarkMode",
         "<init>",
-        "(IIILzf/l;)V",
+        "(IIILCf/l;)V",
         "isDark",
         "getScrim$activity_release",
         "(Z)I",
@@ -37,9 +37,9 @@
         "getDarkScrim$activity_release",
         "()I",
         "getNightMode$activity_release",
-        "Lzf/l;",
+        "LCf/l;",
         "getDetectDarkMode$activity_release",
-        "()Lzf/l;",
+        "()LCf/l;",
         "Companion",
         "activity_release"
     }
@@ -60,10 +60,10 @@
 # instance fields
 .field private final darkScrim:I
 
-.field private final detectDarkMode:Lzf/l;
+.field private final detectDarkMode:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroid/content/res/Resources;",
             "Ljava/lang/Boolean;",
             ">;"
@@ -91,12 +91,12 @@
     return-void
 .end method
 
-.method private constructor <init>(IIILzf/l;)V
+.method private constructor <init>(IIILCf/l;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(III",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/content/res/Resources;",
             "Ljava/lang/Boolean;",
@@ -117,16 +117,16 @@
     iput p3, p0, Landroidx/activity/SystemBarStyle;->nightMode:I
 
     .line 6
-    iput-object p4, p0, Landroidx/activity/SystemBarStyle;->detectDarkMode:Lzf/l;
+    iput-object p4, p0, Landroidx/activity/SystemBarStyle;->detectDarkMode:LCf/l;
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(IIILzf/l;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+.method public synthetic constructor <init>(IIILCf/l;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/activity/SystemBarStyle;-><init>(IIILzf/l;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/activity/SystemBarStyle;-><init>(IIILCf/l;)V
 
     return-void
 .end method
@@ -152,7 +152,7 @@
     return-object p0
 .end method
 
-.method public static final auto(IILzf/l;)Landroidx/activity/SystemBarStyle;
+.method public static final auto(IILCf/l;)Landroidx/activity/SystemBarStyle;
     .locals 1
     .param p0    # I
         .annotation build Landroidx/annotation/ColorInt;
@@ -165,7 +165,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(II",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/content/res/Resources;",
             "Ljava/lang/Boolean;",
@@ -177,7 +177,7 @@
     .line 2
     sget-object v0, Landroidx/activity/SystemBarStyle;->Companion:Landroidx/activity/SystemBarStyle$Companion;
 
-    invoke-virtual {v0, p0, p1, p2}, Landroidx/activity/SystemBarStyle$Companion;->auto(IILzf/l;)Landroidx/activity/SystemBarStyle;
+    invoke-virtual {v0, p0, p1, p2}, Landroidx/activity/SystemBarStyle$Companion;->auto(IILCf/l;)Landroidx/activity/SystemBarStyle;
 
     move-result-object p0
 
@@ -230,19 +230,19 @@
     return p0
 .end method
 
-.method public final getDetectDarkMode$activity_release()Lzf/l;
+.method public final getDetectDarkMode$activity_release()LCf/l;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lzf/l<",
+            "LCf/l<",
             "Landroid/content/res/Resources;",
             "Ljava/lang/Boolean;",
             ">;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/activity/SystemBarStyle;->detectDarkMode:Lzf/l;
+    iget-object p0, p0, Landroidx/activity/SystemBarStyle;->detectDarkMode:LCf/l;
 
     return-object p0
 .end method
@@ -262,12 +262,11 @@
 
     iget p0, p0, Landroidx/activity/SystemBarStyle;->darkScrim:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Landroidx/activity/SystemBarStyle;->lightScrim:I
 
-    :goto_0
     return p0
 .end method
 
@@ -280,18 +279,17 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     if-eqz p1, :cond_1
 
     iget p0, p0, Landroidx/activity/SystemBarStyle;->darkScrim:I
 
-    goto :goto_0
+    return p0
 
     :cond_1
     iget p0, p0, Landroidx/activity/SystemBarStyle;->lightScrim:I
 
-    :goto_0
     return p0
 .end method

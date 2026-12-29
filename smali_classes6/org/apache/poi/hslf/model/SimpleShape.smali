@@ -287,12 +287,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -319,12 +318,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -407,14 +405,13 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherSimpleProperty;->getPropertyValue()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -443,14 +440,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherSimpleProperty;->getPropertyValue()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -479,7 +475,7 @@
 
     const-wide/high16 v0, 0x3fe8000000000000L    # 0.75
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherSimpleProperty;->getPropertyValue()I
@@ -492,7 +488,6 @@
 
     div-double/2addr v0, v2
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -748,7 +743,9 @@
 
     invoke-interface {p0}, Ljava/awt/Shape;->getBounds2D()Ljava/awt/geom/Rectangle2D;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_5
     return-object v0
@@ -963,7 +960,7 @@
 
     invoke-static {p0, v0, p1}, Lorg/apache/poi/hslf/model/Shape;->setEscherProperty(Lorg/apache/poi/ddf/EscherOptRecord;SI)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v1, Ljava/awt/Color;
@@ -996,7 +993,6 @@
 
     invoke-static {p0, v0, p1}, Lorg/apache/poi/hslf/model/Shape;->setEscherProperty(Lorg/apache/poi/ddf/EscherOptRecord;SI)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1125,11 +1121,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
     iget-object p0, p0, Lorg/apache/poi/hslf/model/SimpleShape;->_clientData:Lorg/apache/poi/ddf/EscherClientDataRecord;
 
@@ -1139,9 +1130,11 @@
 
     invoke-virtual {p0, v0}, Lorg/apache/poi/ddf/EscherClientDataRecord;->setRemainingData([B)V
 
-    goto :goto_2
+    return-void
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance v0, Lorg/apache/poi/hslf/exceptions/HSLFException;
 
     invoke-direct {v0, p0}, Lorg/apache/poi/hslf/exceptions/HSLFException;-><init>(Ljava/lang/Throwable;)V
@@ -1149,6 +1142,5 @@
     throw v0
 
     :cond_1
-    :goto_2
     return-void
 .end method

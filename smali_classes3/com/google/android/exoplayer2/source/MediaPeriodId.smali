@@ -161,10 +161,10 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    new-instance v0, Lcom/google/android/exoplayer2/source/MediaPeriodId;
+    new-instance v1, Lcom/google/android/exoplayer2/source/MediaPeriodId;
 
     iget v3, p0, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adGroupIndex:I
 
@@ -174,16 +174,11 @@
 
     iget v7, p0, Lcom/google/android/exoplayer2/source/MediaPeriodId;->nextAdGroupIndex:I
 
-    move-object v1, v0
-
     move-object v2, p1
 
     invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/source/MediaPeriodId;-><init>(Ljava/lang/Object;IIJI)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v1
 .end method
 
 .method public copyWithWindowSequenceNumber(J)Lcom/google/android/exoplayer2/source/MediaPeriodId;
@@ -195,10 +190,10 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    new-instance v0, Lcom/google/android/exoplayer2/source/MediaPeriodId;
+    new-instance v1, Lcom/google/android/exoplayer2/source/MediaPeriodId;
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
@@ -208,16 +203,11 @@
 
     iget v7, p0, Lcom/google/android/exoplayer2/source/MediaPeriodId;->nextAdGroupIndex:I
 
-    move-object v1, v0
-
     move-wide v5, p1
 
     invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/source/MediaPeriodId;-><init>(Ljava/lang/Object;IIJI)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v1
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
@@ -281,13 +271,10 @@
 
     if-ne p0, p1, :cond_2
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public hashCode()I
@@ -341,11 +328,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

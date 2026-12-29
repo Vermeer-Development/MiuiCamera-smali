@@ -101,7 +101,7 @@
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView;->postAnimationRunner()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, v0, Landroidx/recyclerview/widget/RecyclerView;->mItemAnimator:Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
@@ -117,7 +117,6 @@
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView;->postAnimationRunner()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

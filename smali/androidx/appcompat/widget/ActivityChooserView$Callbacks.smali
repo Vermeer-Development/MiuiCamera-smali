@@ -59,7 +59,7 @@
 
     iget-object v1, v0, Landroidx/appcompat/widget/ActivityChooserView;->mDefaultActivityButton:Landroid/widget/FrameLayout;
 
-    if-ne p1, v1, :cond_0
+    if-ne p1, v1, :cond_1
 
     invoke-virtual {v0}, Landroidx/appcompat/widget/ActivityChooserView;->dismissPopup()Z
 
@@ -95,7 +95,7 @@
 
     move-result-object p1
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_0
 
     const/high16 v0, 0x80000
 
@@ -109,9 +109,10 @@
 
     invoke-virtual {p0, p1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
 
-    goto :goto_0
-
     :cond_0
+    return-void
+
+    :cond_1
     iget-object p0, v0, Landroidx/appcompat/widget/ActivityChooserView;->mExpandActivityOverflowButton:Landroid/widget/FrameLayout;
 
     if-ne p1, p0, :cond_2
@@ -124,8 +125,6 @@
 
     invoke-virtual {v0, p0}, Landroidx/appcompat/widget/ActivityChooserView;->showPopupUnchecked(I)V
 
-    :cond_1
-    :goto_0
     return-void
 
     :cond_2
@@ -189,7 +188,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/appcompat/widget/ActivityChooserView;->showPopupUnchecked(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -219,7 +218,7 @@
 
     invoke-virtual {p0, p3}, Landroidx/appcompat/widget/ActivityChooserModel;->setDefaultActivity(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     iget-object p1, p1, Landroidx/appcompat/widget/ActivityChooserView;->mAdapter:Landroidx/appcompat/widget/ActivityChooserView$ActivityChooserViewAdapter;
@@ -263,7 +262,6 @@
     invoke-virtual {p0, p1}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
 
     :cond_4
-    :goto_1
     return-void
 .end method
 

@@ -15,22 +15,22 @@
         "source",
         "Landroidx/lifecycle/EmittedSource;",
         "addDisposableSource",
-        "(Landroidx/lifecycle/MediatorLiveData;Landroidx/lifecycle/LiveData;Lof/e;)Ljava/lang/Object;",
-        "Lof/h;",
+        "(Landroidx/lifecycle/MediatorLiveData;Landroidx/lifecycle/LiveData;Lrf/e;)Ljava/lang/Object;",
+        "Lrf/g;",
         "context",
         "",
         "timeoutInMs",
         "Lkotlin/Function2;",
         "Landroidx/lifecycle/LiveDataScope;",
-        "Lof/e;",
-        "Lkf/A;",
+        "Lrf/e;",
+        "Lnf/x;",
         "",
         "block",
         "liveData",
-        "(Lof/h;JLzf/p;)Landroidx/lifecycle/LiveData;",
+        "(Lrf/g;JLCf/p;)Landroidx/lifecycle/LiveData;",
         "Ljava/time/Duration;",
         "timeout",
-        "(Ljava/time/Duration;Lof/h;Lzf/p;)Landroidx/lifecycle/LiveData;",
+        "(Ljava/time/Duration;Lrf/g;LCf/p;)Landroidx/lifecycle/LiveData;",
         "DEFAULT_TIMEOUT",
         "J",
         "Block",
@@ -51,7 +51,7 @@
 
 
 # direct methods
-.method public static final addDisposableSource(Landroidx/lifecycle/MediatorLiveData;Landroidx/lifecycle/LiveData;Lof/e;)Ljava/lang/Object;
+.method public static final addDisposableSource(Landroidx/lifecycle/MediatorLiveData;Landroidx/lifecycle/LiveData;Lrf/e;)Ljava/lang/Object;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -62,7 +62,7 @@
             "TT;>;",
             "Landroidx/lifecycle/LiveData<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/lifecycle/EmittedSource;",
             ">;)",
@@ -70,11 +70,11 @@
         }
     .end annotation
 
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    sget-object v0, LXg/o;->a:LTg/f;
+    sget-object v0, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {v0}, LTg/f;->k()LTg/f;
+    invoke-virtual {v0}, LWg/f;->h()LWg/f;
 
     move-result-object v0
 
@@ -82,16 +82,107 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, p1, v2}, Landroidx/lifecycle/CoroutineLiveDataKt$addDisposableSource$2;-><init>(Landroidx/lifecycle/MediatorLiveData;Landroidx/lifecycle/LiveData;Lof/e;)V
+    invoke-direct {v1, p0, p1, v2}, Landroidx/lifecycle/CoroutineLiveDataKt$addDisposableSource$2;-><init>(Landroidx/lifecycle/MediatorLiveData;Landroidx/lifecycle/LiveData;Lrf/e;)V
 
-    invoke-static {v1, v0, p2}, LSg/f;->d(Lzf/p;Lof/h;Lof/e;)Ljava/lang/Object;
+    invoke-static {v1, v0, p2}, LVg/e;->d(LCf/p;Lrf/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final liveData(Ljava/time/Duration;Lof/h;Lzf/p;)Landroidx/lifecycle/LiveData;
+.method public static final liveData(LCf/p;)Landroidx/lifecycle/LiveData;
+    .locals 7
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "LCf/p<",
+            "-",
+            "Landroidx/lifecycle/LiveDataScope<",
+            "TT;>;-",
+            "Lrf/e<",
+            "-",
+            "Lnf/x;",
+            ">;+",
+            "Ljava/lang/Object;",
+            ">;)",
+            "Landroidx/lifecycle/LiveData<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 1
+    const-string v0, "block"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v5, 0x3
+
+    const/4 v6, 0x0
+
+    const/4 v1, 0x0
+
+    const-wide/16 v2, 0x0
+
+    move-object v4, p0
+
+    invoke-static/range {v1 .. v6}, Landroidx/lifecycle/CoroutineLiveDataKt;->liveData$default(Lrf/g;JLCf/p;ILjava/lang/Object;)Landroidx/lifecycle/LiveData;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static final liveData(Ljava/time/Duration;LCf/p;)Landroidx/lifecycle/LiveData;
+    .locals 2
+    .annotation build Landroidx/annotation/RequiresApi;
+        value = 0x1a
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Ljava/time/Duration;",
+            "LCf/p<",
+            "-",
+            "Landroidx/lifecycle/LiveDataScope<",
+            "TT;>;-",
+            "Lrf/e<",
+            "-",
+            "Lnf/x;",
+            ">;+",
+            "Ljava/lang/Object;",
+            ">;)",
+            "Landroidx/lifecycle/LiveData<",
+            "TT;>;"
+        }
+    .end annotation
+
+    .line 2
+    const-string/jumbo v0, "timeout"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "block"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x2
+
+    invoke-static {p0, v0, p1, v1, v0}, Landroidx/lifecycle/CoroutineLiveDataKt;->liveData$default(Ljava/time/Duration;Lrf/g;LCf/p;ILjava/lang/Object;)Landroidx/lifecycle/LiveData;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static final liveData(Ljava/time/Duration;Lrf/g;LCf/p;)Landroidx/lifecycle/LiveData;
     .locals 3
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x1a
@@ -103,14 +194,14 @@
             "Ljava/lang/Object;",
             ">(",
             "Ljava/time/Duration;",
-            "Lof/h;",
-            "Lzf/p<",
+            "Lrf/g;",
+            "LCf/p<",
             "-",
             "Landroidx/lifecycle/LiveDataScope<",
             "TT;>;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;)",
@@ -140,74 +231,27 @@
 
     move-result-wide v1
 
-    invoke-direct {v0, p1, v1, v2, p2}, Landroidx/lifecycle/CoroutineLiveData;-><init>(Lof/h;JLzf/p;)V
+    invoke-direct {v0, p1, v1, v2, p2}, Landroidx/lifecycle/CoroutineLiveData;-><init>(Lrf/g;JLCf/p;)V
 
     return-object v0
 .end method
 
-.method public static final liveData(Ljava/time/Duration;Lzf/p;)Landroidx/lifecycle/LiveData;
-    .locals 2
-    .annotation build Landroidx/annotation/RequiresApi;
-        value = 0x1a
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T:",
-            "Ljava/lang/Object;",
-            ">(",
-            "Ljava/time/Duration;",
-            "Lzf/p<",
-            "-",
-            "Landroidx/lifecycle/LiveDataScope<",
-            "TT;>;-",
-            "Lof/e<",
-            "-",
-            "Lkf/A;",
-            ">;+",
-            "Ljava/lang/Object;",
-            ">;)",
-            "Landroidx/lifecycle/LiveData<",
-            "TT;>;"
-        }
-    .end annotation
-
-    .line 1
-    const-string/jumbo v0, "timeout"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "block"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/4 v0, 0x0
-
-    const/4 v1, 0x2
-
-    invoke-static {p0, v0, p1, v1, v0}, Landroidx/lifecycle/CoroutineLiveDataKt;->liveData$default(Ljava/time/Duration;Lof/h;Lzf/p;ILjava/lang/Object;)Landroidx/lifecycle/LiveData;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static final liveData(Lof/h;JLzf/p;)Landroidx/lifecycle/LiveData;
+.method public static final liveData(Lrf/g;JLCf/p;)Landroidx/lifecycle/LiveData;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lof/h;",
+            "Lrf/g;",
             "J",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Landroidx/lifecycle/LiveDataScope<",
             "TT;>;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;)",
@@ -227,26 +271,26 @@
     .line 4
     new-instance v0, Landroidx/lifecycle/CoroutineLiveData;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Landroidx/lifecycle/CoroutineLiveData;-><init>(Lof/h;JLzf/p;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Landroidx/lifecycle/CoroutineLiveData;-><init>(Lrf/g;JLCf/p;)V
 
     return-object v0
 .end method
 
-.method public static final liveData(Lof/h;Lzf/p;)Landroidx/lifecycle/LiveData;
+.method public static final liveData(Lrf/g;LCf/p;)Landroidx/lifecycle/LiveData;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lof/h;",
-            "Lzf/p<",
+            "Lrf/g;",
+            "LCf/p<",
             "-",
             "Landroidx/lifecycle/LiveDataScope<",
             "TT;>;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;)",
@@ -255,7 +299,7 @@
         }
     .end annotation
 
-    .line 2
+    .line 3
     const-string v0, "context"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
@@ -274,58 +318,14 @@
 
     move-object v4, p1
 
-    invoke-static/range {v1 .. v6}, Landroidx/lifecycle/CoroutineLiveDataKt;->liveData$default(Lof/h;JLzf/p;ILjava/lang/Object;)Landroidx/lifecycle/LiveData;
+    invoke-static/range {v1 .. v6}, Landroidx/lifecycle/CoroutineLiveDataKt;->liveData$default(Lrf/g;JLCf/p;ILjava/lang/Object;)Landroidx/lifecycle/LiveData;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final liveData(Lzf/p;)Landroidx/lifecycle/LiveData;
-    .locals 7
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<T:",
-            "Ljava/lang/Object;",
-            ">(",
-            "Lzf/p<",
-            "-",
-            "Landroidx/lifecycle/LiveDataScope<",
-            "TT;>;-",
-            "Lof/e<",
-            "-",
-            "Lkf/A;",
-            ">;+",
-            "Ljava/lang/Object;",
-            ">;)",
-            "Landroidx/lifecycle/LiveData<",
-            "TT;>;"
-        }
-    .end annotation
-
-    .line 3
-    const-string v0, "block"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/4 v5, 0x3
-
-    const/4 v6, 0x0
-
-    const/4 v1, 0x0
-
-    const-wide/16 v2, 0x0
-
-    move-object v4, p0
-
-    invoke-static/range {v1 .. v6}, Landroidx/lifecycle/CoroutineLiveDataKt;->liveData$default(Lof/h;JLzf/p;ILjava/lang/Object;)Landroidx/lifecycle/LiveData;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static synthetic liveData$default(Ljava/time/Duration;Lof/h;Lzf/p;ILjava/lang/Object;)Landroidx/lifecycle/LiveData;
+.method public static synthetic liveData$default(Ljava/time/Duration;Lrf/g;LCf/p;ILjava/lang/Object;)Landroidx/lifecycle/LiveData;
     .locals 0
 
     and-int/lit8 p3, p3, 0x2
@@ -333,18 +333,18 @@
     if-eqz p3, :cond_0
 
     .line 3
-    sget-object p1, Lof/i;->a:Lof/i;
+    sget-object p1, Lrf/h;->a:Lrf/h;
 
     .line 4
     :cond_0
-    invoke-static {p0, p1, p2}, Landroidx/lifecycle/CoroutineLiveDataKt;->liveData(Ljava/time/Duration;Lof/h;Lzf/p;)Landroidx/lifecycle/LiveData;
+    invoke-static {p0, p1, p2}, Landroidx/lifecycle/CoroutineLiveDataKt;->liveData(Ljava/time/Duration;Lrf/g;LCf/p;)Landroidx/lifecycle/LiveData;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic liveData$default(Lof/h;JLzf/p;ILjava/lang/Object;)Landroidx/lifecycle/LiveData;
+.method public static synthetic liveData$default(Lrf/g;JLCf/p;ILjava/lang/Object;)Landroidx/lifecycle/LiveData;
     .locals 0
 
     and-int/lit8 p5, p4, 0x1
@@ -352,7 +352,7 @@
     if-eqz p5, :cond_0
 
     .line 1
-    sget-object p0, Lof/i;->a:Lof/i;
+    sget-object p0, Lrf/h;->a:Lrf/h;
 
     :cond_0
     and-int/lit8 p4, p4, 0x2
@@ -363,7 +363,7 @@
 
     .line 2
     :cond_1
-    invoke-static {p0, p1, p2, p3}, Landroidx/lifecycle/CoroutineLiveDataKt;->liveData(Lof/h;JLzf/p;)Landroidx/lifecycle/LiveData;
+    invoke-static {p0, p1, p2, p3}, Landroidx/lifecycle/CoroutineLiveDataKt;->liveData(Lrf/g;JLCf/p;)Landroidx/lifecycle/LiveData;
 
     move-result-object p0
 

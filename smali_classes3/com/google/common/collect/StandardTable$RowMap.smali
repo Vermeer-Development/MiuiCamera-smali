@@ -48,10 +48,6 @@
 # virtual methods
 .method public containsKey(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/common/collect/StandardTable$RowMap;->this$0:Lcom/google/common/collect/StandardTable;
 
@@ -84,12 +80,6 @@
 
 .method public bridge synthetic get(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     invoke-virtual {p0, p1}, Lcom/google/common/collect/StandardTable$RowMap;->get(Ljava/lang/Object;)Ljava/util/Map;
@@ -101,10 +91,6 @@
 
 .method public get(Ljava/lang/Object;)Ljava/util/Map;
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -113,9 +99,6 @@
             "Ljava/util/Map<",
             "TC;TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     .line 2
@@ -135,23 +118,16 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
 .method public bridge synthetic remove(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     invoke-virtual {p0, p1}, Lcom/google/common/collect/StandardTable$RowMap;->remove(Ljava/lang/Object;)Ljava/util/Map;
@@ -163,10 +139,6 @@
 
 .method public remove(Ljava/lang/Object;)Ljava/util/Map;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -177,14 +149,11 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     if-nez p1, :cond_0
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     .line 2
     :cond_0
@@ -198,6 +167,5 @@
 
     check-cast p0, Ljava/util/Map;
 
-    :goto_0
     return-object p0
 .end method

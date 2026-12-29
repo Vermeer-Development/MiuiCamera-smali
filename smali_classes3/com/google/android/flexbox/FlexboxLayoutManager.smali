@@ -432,7 +432,7 @@
 
     if-gt p0, p2, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -454,7 +454,7 @@
 
     if-lt p1, p0, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1
@@ -493,7 +493,7 @@
 
     if-gt v0, p2, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -507,7 +507,7 @@
 
     if-gt p0, p2, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1
@@ -873,7 +873,7 @@
 
     iput-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mSubOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {p0}, Landroidx/recyclerview/widget/OrientationHelper;->createVerticalHelper(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)Landroidx/recyclerview/widget/OrientationHelper;
@@ -888,7 +888,7 @@
 
     iput-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mSubOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexWrap:I
@@ -907,7 +907,7 @@
 
     iput-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mSubOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    goto :goto_0
+    return-void
 
     :cond_3
     invoke-static {p0}, Landroidx/recyclerview/widget/OrientationHelper;->createHorizontalHelper(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)Landroidx/recyclerview/widget/OrientationHelper;
@@ -922,7 +922,6 @@
 
     iput-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mSubOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    :goto_0
     return-void
 .end method
 
@@ -1506,13 +1505,10 @@
     :cond_6
     if-eqz v3, :cond_7
 
-    goto :goto_4
+    return-object v3
 
     :cond_7
-    move-object v3, v4
-
-    :goto_4
-    return-object v3
+    return-object v4
 .end method
 
 .method private fixLayoutEndGap(ILandroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;Z)I
@@ -1902,7 +1898,7 @@
 
     if-nez p1, :cond_0
 
-    goto/16 :goto_5
+    goto :goto_2
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/flexbox/FlexboxLayoutManager;->ensureOrientationHelper()V
@@ -1971,7 +1967,7 @@
 
     neg-int p0, p0
 
-    goto :goto_4
+    return p0
 
     :cond_3
     iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
@@ -1982,7 +1978,7 @@
 
     add-int/2addr v0, p1
 
-    if-lez v0, :cond_7
+    if-lez v0, :cond_6
 
     iget-object p0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
 
@@ -1990,7 +1986,9 @@
 
     move-result p0
 
-    goto :goto_2
+    neg-int p0, p0
+
+    return p0
 
     :cond_4
     if-lez p1, :cond_5
@@ -2009,7 +2007,7 @@
 
     move-result p0
 
-    goto :goto_4
+    return p0
 
     :cond_5
     iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
@@ -2020,29 +2018,24 @@
 
     add-int/2addr v0, p1
 
-    if-ltz v0, :cond_6
-
-    goto :goto_3
+    if-ltz v0, :cond_7
 
     :cond_6
+    return p1
+
+    :cond_7
     iget-object p0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
 
     invoke-static {p0}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$2400(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
 
     move-result p0
 
-    :goto_2
-    neg-int p1, p0
+    neg-int p0, p0
 
-    :cond_7
-    :goto_3
-    move p0, p1
-
-    :goto_4
     return p0
 
     :cond_8
-    :goto_5
+    :goto_2
     const/4 p0, 0x0
 
     return p0
@@ -2085,7 +2078,7 @@
     :cond_1
     if-ne p1, p0, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1
@@ -2096,7 +2089,7 @@
     :cond_4
     if-lt p1, p0, :cond_5
 
-    move v1, v2
+    return v2
 
     :cond_5
     return v1
@@ -2215,26 +2208,20 @@
 
     if-eqz v2, :cond_6
 
-    goto :goto_6
+    return p1
 
     :cond_6
-    move p1, v7
-
-    :goto_6
-    return p1
+    return v7
 
     :cond_7
     if-eqz v0, :cond_8
 
     if-eqz p0, :cond_8
 
-    goto :goto_7
+    return p1
 
     :cond_8
-    move p1, v7
-
-    :goto_7
-    return p1
+    return v7
 .end method
 
 .method private layoutFlexLine(Lcom/google/android/flexbox/FlexLine;Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
@@ -2261,106 +2248,106 @@
 .end method
 
 .method private layoutFlexLineMainAxisHorizontal(Lcom/google/android/flexbox/FlexLine;Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
-    .locals 21
+    .locals 18
 
     move-object/from16 v0, p0
 
-    move-object/from16 v8, p1
+    move-object/from16 v3, p1
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingLeft()I
 
     move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingRight()I
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingRight()I
 
     move-result v2
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getWidth()I
-
-    move-result v3
-
-    invoke-static/range {p2 .. p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1000(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getWidth()I
 
     move-result v4
 
-    invoke-static/range {p2 .. p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2300(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
+    invoke-static/range {p2 .. p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1000(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
 
     move-result v5
 
-    const/4 v6, -0x1
+    invoke-static/range {p2 .. p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2300(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
 
-    if-ne v5, v6, :cond_0
+    move-result v6
 
-    iget v5, v8, Lcom/google/android/flexbox/FlexLine;->mCrossSize:I
+    const/4 v7, -0x1
 
-    sub-int/2addr v4, v5
+    if-ne v6, v7, :cond_0
+
+    iget v6, v3, Lcom/google/android/flexbox/FlexLine;->mCrossSize:I
+
+    sub-int/2addr v5, v6
 
     :cond_0
-    move v9, v4
+    move v8, v5
 
     invoke-static/range {p2 .. p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2200(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
 
-    move-result v10
+    move-result v9
 
-    iget v4, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mJustifyContent:I
+    iget v5, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mJustifyContent:I
 
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
-    const/4 v11, 0x1
+    const/4 v10, 0x1
 
-    if-eqz v4, :cond_9
+    if-eqz v5, :cond_9
 
-    if-eq v4, v11, :cond_8
+    if-eq v5, v10, :cond_8
 
-    const/4 v6, 0x2
+    const/4 v7, 0x2
 
-    const/high16 v7, 0x40000000    # 2.0f
+    const/high16 v11, 0x40000000    # 2.0f
 
-    if-eq v4, v6, :cond_7
+    if-eq v5, v7, :cond_7
 
-    const/4 v6, 0x3
+    const/4 v7, 0x3
 
-    if-eq v4, v6, :cond_5
+    if-eq v5, v7, :cond_5
 
-    const/4 v6, 0x4
+    const/4 v7, 0x4
 
-    if-eq v4, v6, :cond_3
+    if-eq v5, v7, :cond_3
 
-    const/4 v6, 0x5
+    const/4 v7, 0x5
 
-    if-ne v4, v6, :cond_2
+    if-ne v5, v7, :cond_2
 
-    iget v4, v8, Lcom/google/android/flexbox/FlexLine;->mItemCount:I
+    iget v5, v3, Lcom/google/android/flexbox/FlexLine;->mItemCount:I
 
-    if-eqz v4, :cond_1
+    if-eqz v5, :cond_1
 
-    iget v6, v8, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
+    iget v7, v3, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
 
-    sub-int v6, v3, v6
+    sub-int v7, v4, v7
 
-    int-to-float v6, v6
+    int-to-float v7, v7
 
-    add-int/2addr v4, v11
+    add-int/2addr v5, v10
 
-    int-to-float v4, v4
+    int-to-float v5, v5
 
-    div-float/2addr v6, v4
+    div-float/2addr v7, v5
 
     goto :goto_0
 
     :cond_1
-    move v6, v5
+    move v7, v6
 
     :goto_0
     int-to-float v1, v1
 
-    add-float/2addr v1, v6
+    add-float/2addr v1, v7
 
-    sub-int/2addr v3, v2
+    sub-int/2addr v4, v2
 
-    int-to-float v2, v3
+    int-to-float v2, v4
 
-    sub-float/2addr v2, v6
+    sub-float/2addr v2, v7
 
     goto :goto_4
 
@@ -2386,271 +2373,273 @@
     throw v1
 
     :cond_3
-    iget v4, v8, Lcom/google/android/flexbox/FlexLine;->mItemCount:I
+    iget v5, v3, Lcom/google/android/flexbox/FlexLine;->mItemCount:I
 
-    if-eqz v4, :cond_4
+    if-eqz v5, :cond_4
 
-    iget v6, v8, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
+    iget v7, v3, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
 
-    sub-int v6, v3, v6
+    sub-int v7, v4, v7
 
-    int-to-float v6, v6
+    int-to-float v7, v7
 
-    int-to-float v4, v4
+    int-to-float v5, v5
 
-    div-float/2addr v6, v4
+    div-float/2addr v7, v5
 
     goto :goto_1
 
     :cond_4
-    move v6, v5
+    move v7, v6
 
     :goto_1
     int-to-float v1, v1
 
-    div-float v4, v6, v7
+    div-float v5, v7, v11
 
-    add-float/2addr v1, v4
+    add-float/2addr v1, v5
 
-    sub-int/2addr v3, v2
+    sub-int/2addr v4, v2
 
-    int-to-float v2, v3
+    int-to-float v2, v4
 
-    sub-float/2addr v2, v4
+    sub-float/2addr v2, v5
 
     goto :goto_4
 
     :cond_5
     int-to-float v1, v1
 
-    iget v4, v8, Lcom/google/android/flexbox/FlexLine;->mItemCount:I
+    iget v5, v3, Lcom/google/android/flexbox/FlexLine;->mItemCount:I
 
-    if-eq v4, v11, :cond_6
+    if-eq v5, v10, :cond_6
 
-    sub-int/2addr v4, v11
+    sub-int/2addr v5, v10
 
-    int-to-float v4, v4
+    int-to-float v5, v5
 
     goto :goto_2
 
     :cond_6
-    const/high16 v4, 0x3f800000    # 1.0f
+    const/high16 v5, 0x3f800000    # 1.0f
 
     :goto_2
-    iget v6, v8, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
+    iget v7, v3, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
 
-    sub-int v6, v3, v6
+    sub-int v7, v4, v7
 
-    int-to-float v6, v6
+    int-to-float v7, v7
 
-    div-float/2addr v6, v4
+    div-float/2addr v7, v5
 
-    sub-int/2addr v3, v2
+    sub-int/2addr v4, v2
 
-    int-to-float v2, v3
+    int-to-float v2, v4
 
     goto :goto_4
 
     :cond_7
     int-to-float v1, v1
 
-    iget v4, v8, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
+    iget v5, v3, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
 
-    sub-int v6, v3, v4
+    sub-int v7, v4, v5
 
-    int-to-float v6, v6
+    int-to-float v7, v7
 
-    div-float/2addr v6, v7
+    div-float/2addr v7, v11
 
-    add-float/2addr v1, v6
+    add-float/2addr v1, v7
 
-    sub-int v2, v3, v2
+    sub-int v2, v4, v2
 
     int-to-float v2, v2
 
-    sub-int/2addr v3, v4
+    sub-int/2addr v4, v5
 
-    int-to-float v3, v3
+    int-to-float v4, v4
 
-    div-float/2addr v3, v7
+    div-float/2addr v4, v11
 
-    sub-float/2addr v2, v3
+    sub-float/2addr v2, v4
 
     :goto_3
-    move v6, v5
+    move v7, v6
 
     goto :goto_4
 
     :cond_8
-    iget v4, v8, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
+    iget v5, v3, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
 
-    sub-int/2addr v3, v4
+    sub-int/2addr v4, v5
 
-    add-int/2addr v3, v2
+    add-int/2addr v4, v2
 
-    int-to-float v2, v3
+    int-to-float v2, v4
 
-    sub-int/2addr v4, v1
+    sub-int/2addr v5, v1
 
-    int-to-float v1, v4
+    int-to-float v1, v5
 
-    move v6, v5
-
-    move/from16 v20, v2
+    move v7, v2
 
     move v2, v1
 
-    move/from16 v1, v20
+    move v1, v7
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_9
     int-to-float v1, v1
 
-    sub-int/2addr v3, v2
+    sub-int/2addr v4, v2
 
-    int-to-float v2, v3
+    int-to-float v2, v4
 
     goto :goto_3
 
     :goto_4
-    iget-object v3, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
+    iget-object v4, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
 
-    invoke-static {v3}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$2400(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
+    invoke-static {v4}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$2400(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
 
-    move-result v3
+    move-result v4
 
-    int-to-float v3, v3
+    int-to-float v4, v4
 
-    sub-float/2addr v1, v3
+    sub-float/2addr v1, v4
 
-    iget-object v3, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
+    iget-object v4, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
 
-    invoke-static {v3}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$2400(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
+    invoke-static {v4}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$2400(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
 
-    move-result v3
+    move-result v4
 
-    int-to-float v3, v3
+    int-to-float v4, v4
 
-    sub-float/2addr v2, v3
+    sub-float/2addr v2, v4
 
-    invoke-static {v6, v5}, Ljava/lang/Math;->max(FF)F
+    invoke-static {v7, v6}, Ljava/lang/Math;->max(FF)F
+
+    move-result v11
+
+    invoke-virtual {v3}, Lcom/google/android/flexbox/FlexLine;->getItemCount()I
 
     move-result v12
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/flexbox/FlexLine;->getItemCount()I
+    const/4 v4, 0x0
 
-    move-result v13
-
-    const/4 v3, 0x0
-
-    move v14, v10
+    move v13, v9
 
     :goto_5
-    add-int v4, v10, v13
+    add-int v5, v9, v12
 
-    if-ge v14, v4, :cond_e
+    if-ge v13, v5, :cond_e
 
-    invoke-virtual {v0, v14}, Lcom/google/android/flexbox/FlexboxLayoutManager;->getFlexItemAt(I)Landroid/view/View;
+    move v5, v2
 
-    move-result-object v15
+    invoke-virtual {v0, v13}, Lcom/google/android/flexbox/FlexboxLayoutManager;->getFlexItemAt(I)Landroid/view/View;
 
-    if-nez v15, :cond_a
+    move-result-object v2
+
+    if-nez v2, :cond_a
+
+    move v2, v5
 
     goto/16 :goto_9
 
     :cond_a
     invoke-static/range {p2 .. p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2300(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
 
-    move-result v4
+    move-result v6
 
-    if-ne v4, v11, :cond_b
+    if-ne v6, v10, :cond_b
 
-    sget-object v4, Lcom/google/android/flexbox/FlexboxLayoutManager;->TEMP_RECT:Landroid/graphics/Rect;
+    sget-object v6, Lcom/google/android/flexbox/FlexboxLayoutManager;->TEMP_RECT:Landroid/graphics/Rect;
 
-    invoke-virtual {v0, v15, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->calculateItemDecorationsForChild(Landroid/view/View;Landroid/graphics/Rect;)V
+    invoke-virtual {v0, v2, v6}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->calculateItemDecorationsForChild(Landroid/view/View;Landroid/graphics/Rect;)V
 
-    invoke-virtual {v0, v15}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addView(Landroid/view/View;)V
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addView(Landroid/view/View;)V
 
     :goto_6
-    move/from16 v16, v3
+    move v14, v4
 
     goto :goto_7
 
     :cond_b
-    sget-object v4, Lcom/google/android/flexbox/FlexboxLayoutManager;->TEMP_RECT:Landroid/graphics/Rect;
+    sget-object v6, Lcom/google/android/flexbox/FlexboxLayoutManager;->TEMP_RECT:Landroid/graphics/Rect;
 
-    invoke-virtual {v0, v15, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->calculateItemDecorationsForChild(Landroid/view/View;Landroid/graphics/Rect;)V
+    invoke-virtual {v0, v2, v6}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->calculateItemDecorationsForChild(Landroid/view/View;Landroid/graphics/Rect;)V
 
-    invoke-virtual {v0, v15, v3}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addView(Landroid/view/View;I)V
+    invoke-virtual {v0, v2, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addView(Landroid/view/View;I)V
 
-    add-int/lit8 v3, v3, 0x1
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_6
 
     :goto_7
-    iget-object v3, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
+    iget-object v4, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    iget-object v4, v3, Lcom/google/android/flexbox/FlexboxHelper;->mMeasureSpecCache:[J
+    iget-object v6, v4, Lcom/google/android/flexbox/FlexboxHelper;->mMeasureSpecCache:[J
 
-    aget-wide v4, v4, v14
+    aget-wide v6, v6, v13
 
-    invoke-virtual {v3, v4, v5}, Lcom/google/android/flexbox/FlexboxHelper;->extractLowerInt(J)I
-
-    move-result v3
-
-    iget-object v6, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
-
-    invoke-virtual {v6, v4, v5}, Lcom/google/android/flexbox/FlexboxHelper;->extractHigherInt(J)I
+    invoke-virtual {v4, v6, v7}, Lcom/google/android/flexbox/FlexboxHelper;->extractLowerInt(J)I
 
     move-result v4
 
-    invoke-virtual {v15}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    iget-object v15, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    move-result-object v5
+    invoke-virtual {v15, v6, v7}, Lcom/google/android/flexbox/FlexboxHelper;->extractHigherInt(J)I
 
-    move-object v7, v5
+    move-result v6
 
-    check-cast v7, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutParams;
+    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    invoke-direct {v0, v15, v3, v4, v7}, Lcom/google/android/flexbox/FlexboxLayoutManager;->shouldMeasureChild(Landroid/view/View;IILandroidx/recyclerview/widget/RecyclerView$LayoutParams;)Z
+    move-result-object v7
 
-    move-result v5
+    move-object v15, v7
 
-    if-eqz v5, :cond_c
+    check-cast v15, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutParams;
 
-    invoke-virtual {v15, v3, v4}, Landroid/view/View;->measure(II)V
+    invoke-direct {v0, v2, v4, v6, v15}, Lcom/google/android/flexbox/FlexboxLayoutManager;->shouldMeasureChild(Landroid/view/View;IILandroidx/recyclerview/widget/RecyclerView$LayoutParams;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_c
+
+    invoke-virtual {v2, v4, v6}, Landroid/view/View;->measure(II)V
 
     :cond_c
-    iget v3, v7, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+    iget v4, v15, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
-    invoke-virtual {v0, v15}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getLeftDecorationWidth(Landroid/view/View;)I
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getLeftDecorationWidth(Landroid/view/View;)I
+
+    move-result v6
+
+    add-int/2addr v6, v4
+
+    int-to-float v4, v6
+
+    add-float v16, v1, v4
+
+    iget v1, v15, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getRightDecorationWidth(Landroid/view/View;)I
 
     move-result v4
 
-    add-int/2addr v4, v3
+    add-int/2addr v4, v1
 
-    int-to-float v3, v4
+    int-to-float v1, v4
 
-    add-float v17, v1, v3
+    sub-float v17, v5, v1
 
-    iget v1, v7, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    invoke-virtual {v0, v15}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getRightDecorationWidth(Landroid/view/View;)I
-
-    move-result v3
-
-    add-int/2addr v3, v1
-
-    int-to-float v1, v3
-
-    sub-float v18, v2, v1
-
-    invoke-virtual {v0, v15}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getTopDecorationHeight(Landroid/view/View;)I
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getTopDecorationHeight(Landroid/view/View;)I
 
     move-result v1
 
-    add-int v5, v1, v9
+    add-int v5, v1, v8
 
     iget-boolean v1, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mIsRtl:Z
 
@@ -2658,118 +2647,106 @@
 
     iget-object v1, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    invoke-static/range {v18 .. v18}, Ljava/lang/Math;->round(F)I
+    invoke-static/range {v17 .. v17}, Ljava/lang/Math;->round(F)I
 
-    move-result v2
+    move-result v4
 
-    invoke-virtual {v15}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v3
-
-    sub-int v4, v2, v3
-
-    invoke-static/range {v18 .. v18}, Ljava/lang/Math;->round(F)I
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v6
 
-    invoke-virtual {v15}, Landroid/view/View;->getMeasuredHeight()I
+    sub-int/2addr v4, v6
 
-    move-result v2
+    invoke-static/range {v17 .. v17}, Ljava/lang/Math;->round(F)I
 
-    add-int v19, v2, v5
+    move-result v6
 
-    move-object v2, v15
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-object/from16 v3, p1
+    move-result v7
 
-    move-object v11, v7
-
-    move/from16 v7, v19
+    add-int/2addr v7, v5
 
     invoke-virtual/range {v1 .. v7}, Lcom/google/android/flexbox/FlexboxHelper;->layoutSingleChildHorizontal(Landroid/view/View;Lcom/google/android/flexbox/FlexLine;IIII)V
 
     goto :goto_8
 
     :cond_d
-    move-object v11, v7
-
     iget-object v1, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    invoke-static/range {v17 .. v17}, Ljava/lang/Math;->round(F)I
+    invoke-static/range {v16 .. v16}, Ljava/lang/Math;->round(F)I
 
     move-result v4
 
-    invoke-static/range {v17 .. v17}, Ljava/lang/Math;->round(F)I
-
-    move-result v2
-
-    invoke-virtual {v15}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-static/range {v16 .. v16}, Ljava/lang/Math;->round(F)I
 
     move-result v3
 
-    add-int v6, v3, v2
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
-    invoke-virtual {v15}, Landroid/view/View;->getMeasuredHeight()I
+    move-result v6
 
-    move-result v2
+    add-int/2addr v6, v3
 
-    add-int v7, v2, v5
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-object v2, v15
+    move-result v3
+
+    add-int v7, v3, v5
 
     move-object/from16 v3, p1
 
     invoke-virtual/range {v1 .. v7}, Lcom/google/android/flexbox/FlexboxHelper;->layoutSingleChildHorizontal(Landroid/view/View;Lcom/google/android/flexbox/FlexLine;IIII)V
 
     :goto_8
-    invoke-virtual {v15}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v1
 
-    iget v2, v11, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+    iget v3, v15, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
 
-    add-int/2addr v1, v2
+    add-int/2addr v1, v3
 
-    invoke-virtual {v0, v15}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getRightDecorationWidth(Landroid/view/View;)I
-
-    move-result v2
-
-    add-int/2addr v2, v1
-
-    int-to-float v1, v2
-
-    add-float/2addr v1, v12
-
-    add-float v1, v1, v17
-
-    invoke-virtual {v15}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v2
-
-    iget v3, v11, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    add-int/2addr v2, v3
-
-    invoke-virtual {v0, v15}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getLeftDecorationWidth(Landroid/view/View;)I
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getRightDecorationWidth(Landroid/view/View;)I
 
     move-result v3
 
-    add-int/2addr v3, v2
+    add-int/2addr v3, v1
 
-    int-to-float v2, v3
+    int-to-float v1, v3
 
-    add-float/2addr v2, v12
+    add-float/2addr v1, v11
 
-    sub-float v18, v18, v2
+    add-float v1, v1, v16
 
-    move/from16 v3, v16
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
-    move/from16 v2, v18
+    move-result v3
+
+    iget v4, v15, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+
+    add-int/2addr v3, v4
+
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getLeftDecorationWidth(Landroid/view/View;)I
+
+    move-result v2
+
+    add-int/2addr v2, v3
+
+    int-to-float v2, v2
+
+    add-float/2addr v2, v11
+
+    sub-float v17, v17, v2
+
+    move v4, v14
+
+    move/from16 v2, v17
 
     :goto_9
-    add-int/lit8 v14, v14, 0x1
+    add-int/lit8 v13, v13, 0x1
 
-    const/4 v11, 0x1
+    move-object/from16 v3, p1
 
     goto/16 :goto_5
 
@@ -2792,25 +2769,21 @@
 .end method
 
 .method private layoutFlexLineMainAxisVertical(Lcom/google/android/flexbox/FlexLine;Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
-    .locals 25
+    .locals 20
 
     move-object/from16 v0, p0
 
-    move-object/from16 v9, p1
+    move-object/from16 v3, p1
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingTop()I
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingTop()I
 
     move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingBottom()I
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingBottom()I
 
     move-result v2
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getHeight()I
-
-    move-result v3
-
-    invoke-static/range {p2 .. p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1000(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getHeight()I
 
     move-result v4
 
@@ -2818,88 +2791,92 @@
 
     move-result v5
 
-    invoke-static/range {p2 .. p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2300(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
+    invoke-static/range {p2 .. p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1000(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
 
     move-result v6
 
-    const/4 v7, -0x1
+    invoke-static/range {p2 .. p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2300(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
 
-    if-ne v6, v7, :cond_0
+    move-result v7
 
-    iget v6, v9, Lcom/google/android/flexbox/FlexLine;->mCrossSize:I
+    const/4 v8, -0x1
 
-    sub-int/2addr v4, v6
+    if-ne v7, v8, :cond_0
 
-    add-int/2addr v5, v6
+    iget v7, v3, Lcom/google/android/flexbox/FlexLine;->mCrossSize:I
+
+    sub-int/2addr v5, v7
+
+    add-int/2addr v6, v7
 
     :cond_0
-    move v10, v4
+    move v9, v5
 
-    move v11, v5
+    move v10, v6
 
     invoke-static/range {p2 .. p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2200(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
 
-    move-result v12
+    move-result v11
 
-    iget v4, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mJustifyContent:I
+    iget v5, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mJustifyContent:I
 
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
-    const/4 v13, 0x1
+    const/4 v12, 0x1
 
-    if-eqz v4, :cond_9
+    if-eqz v5, :cond_9
 
-    if-eq v4, v13, :cond_8
+    if-eq v5, v12, :cond_8
 
-    const/4 v6, 0x2
+    const/4 v7, 0x2
 
-    const/high16 v7, 0x40000000    # 2.0f
+    const/high16 v8, 0x40000000    # 2.0f
 
-    if-eq v4, v6, :cond_7
+    if-eq v5, v7, :cond_7
 
-    const/4 v6, 0x3
+    const/4 v7, 0x3
 
-    if-eq v4, v6, :cond_5
+    if-eq v5, v7, :cond_5
 
-    const/4 v6, 0x4
+    const/4 v7, 0x4
 
-    if-eq v4, v6, :cond_3
+    if-eq v5, v7, :cond_3
 
-    const/4 v6, 0x5
+    const/4 v7, 0x5
 
-    if-ne v4, v6, :cond_2
+    if-ne v5, v7, :cond_2
 
-    iget v4, v9, Lcom/google/android/flexbox/FlexLine;->mItemCount:I
+    iget v5, v3, Lcom/google/android/flexbox/FlexLine;->mItemCount:I
 
-    if-eqz v4, :cond_1
+    if-eqz v5, :cond_1
 
-    iget v6, v9, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
+    iget v7, v3, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
 
-    sub-int v6, v3, v6
+    sub-int v7, v4, v7
 
-    int-to-float v6, v6
+    int-to-float v7, v7
 
-    add-int/2addr v4, v13
+    add-int/2addr v5, v12
 
-    int-to-float v4, v4
+    int-to-float v5, v5
 
-    div-float/2addr v6, v4
+    div-float/2addr v7, v5
 
     goto :goto_0
 
     :cond_1
-    move v6, v5
+    move v7, v6
 
     :goto_0
     int-to-float v1, v1
 
-    add-float/2addr v1, v6
+    add-float/2addr v1, v7
 
-    sub-int/2addr v3, v2
+    sub-int/2addr v4, v2
 
-    int-to-float v2, v3
+    int-to-float v2, v4
 
-    sub-float/2addr v2, v6
+    sub-float/2addr v2, v7
 
     goto :goto_4
 
@@ -2925,283 +2902,283 @@
     throw v1
 
     :cond_3
-    iget v4, v9, Lcom/google/android/flexbox/FlexLine;->mItemCount:I
+    iget v5, v3, Lcom/google/android/flexbox/FlexLine;->mItemCount:I
 
-    if-eqz v4, :cond_4
+    if-eqz v5, :cond_4
 
-    iget v6, v9, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
+    iget v7, v3, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
 
-    sub-int v6, v3, v6
+    sub-int v7, v4, v7
 
-    int-to-float v6, v6
+    int-to-float v7, v7
 
-    int-to-float v4, v4
+    int-to-float v5, v5
 
-    div-float/2addr v6, v4
+    div-float/2addr v7, v5
 
     goto :goto_1
 
     :cond_4
-    move v6, v5
+    move v7, v6
 
     :goto_1
     int-to-float v1, v1
 
-    div-float v4, v6, v7
+    div-float v5, v7, v8
 
-    add-float/2addr v1, v4
+    add-float/2addr v1, v5
 
-    sub-int/2addr v3, v2
+    sub-int/2addr v4, v2
 
-    int-to-float v2, v3
+    int-to-float v2, v4
 
-    sub-float/2addr v2, v4
+    sub-float/2addr v2, v5
 
     goto :goto_4
 
     :cond_5
     int-to-float v1, v1
 
-    iget v4, v9, Lcom/google/android/flexbox/FlexLine;->mItemCount:I
+    iget v5, v3, Lcom/google/android/flexbox/FlexLine;->mItemCount:I
 
-    if-eq v4, v13, :cond_6
+    if-eq v5, v12, :cond_6
 
-    sub-int/2addr v4, v13
+    sub-int/2addr v5, v12
 
-    int-to-float v4, v4
+    int-to-float v5, v5
 
     goto :goto_2
 
     :cond_6
-    const/high16 v4, 0x3f800000    # 1.0f
+    const/high16 v5, 0x3f800000    # 1.0f
 
     :goto_2
-    iget v6, v9, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
+    iget v7, v3, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
 
-    sub-int v6, v3, v6
+    sub-int v7, v4, v7
 
-    int-to-float v6, v6
+    int-to-float v7, v7
 
-    div-float/2addr v6, v4
+    div-float/2addr v7, v5
 
-    sub-int/2addr v3, v2
+    sub-int/2addr v4, v2
 
-    int-to-float v2, v3
+    int-to-float v2, v4
 
     goto :goto_4
 
     :cond_7
     int-to-float v1, v1
 
-    iget v4, v9, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
+    iget v5, v3, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
 
-    sub-int v6, v3, v4
+    sub-int v7, v4, v5
 
-    int-to-float v6, v6
+    int-to-float v7, v7
 
-    div-float/2addr v6, v7
+    div-float/2addr v7, v8
 
-    add-float/2addr v1, v6
+    add-float/2addr v1, v7
 
-    sub-int v2, v3, v2
+    sub-int v2, v4, v2
 
     int-to-float v2, v2
 
-    sub-int/2addr v3, v4
+    sub-int/2addr v4, v5
 
-    int-to-float v3, v3
+    int-to-float v4, v4
 
-    div-float/2addr v3, v7
+    div-float/2addr v4, v8
 
-    sub-float/2addr v2, v3
+    sub-float/2addr v2, v4
 
     :goto_3
-    move v6, v5
+    move v7, v6
 
     goto :goto_4
 
     :cond_8
-    iget v4, v9, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
+    iget v5, v3, Lcom/google/android/flexbox/FlexLine;->mMainSize:I
 
-    sub-int/2addr v3, v4
+    sub-int/2addr v4, v5
 
-    add-int/2addr v3, v2
+    add-int/2addr v4, v2
 
-    int-to-float v2, v3
+    int-to-float v2, v4
 
-    sub-int/2addr v4, v1
+    sub-int/2addr v5, v1
 
-    int-to-float v1, v4
+    int-to-float v1, v5
 
-    move v6, v5
-
-    move/from16 v24, v2
+    move v7, v2
 
     move v2, v1
 
-    move/from16 v1, v24
+    move v1, v7
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_9
     int-to-float v1, v1
 
-    sub-int/2addr v3, v2
+    sub-int/2addr v4, v2
 
-    int-to-float v2, v3
+    int-to-float v2, v4
 
     goto :goto_3
 
     :goto_4
-    iget-object v3, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
+    iget-object v4, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
 
-    invoke-static {v3}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$2400(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
+    invoke-static {v4}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$2400(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
 
-    move-result v3
+    move-result v4
 
-    int-to-float v3, v3
+    int-to-float v4, v4
 
-    sub-float/2addr v1, v3
+    sub-float/2addr v1, v4
 
-    iget-object v3, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
+    iget-object v4, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
 
-    invoke-static {v3}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$2400(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
+    invoke-static {v4}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$2400(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
 
-    move-result v3
+    move-result v4
 
-    int-to-float v3, v3
+    int-to-float v4, v4
 
-    sub-float/2addr v2, v3
+    sub-float/2addr v2, v4
 
-    invoke-static {v6, v5}, Ljava/lang/Math;->max(FF)F
+    invoke-static {v7, v6}, Ljava/lang/Math;->max(FF)F
+
+    move-result v13
+
+    invoke-virtual {v3}, Lcom/google/android/flexbox/FlexLine;->getItemCount()I
 
     move-result v14
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/flexbox/FlexLine;->getItemCount()I
+    const/4 v4, 0x0
 
-    move-result v15
-
-    const/4 v3, 0x0
-
-    move v8, v12
+    move v15, v11
 
     :goto_5
-    add-int v4, v12, v15
+    add-int v5, v11, v14
 
-    if-ge v8, v4, :cond_10
+    if-ge v15, v5, :cond_10
 
-    invoke-virtual {v0, v8}, Lcom/google/android/flexbox/FlexboxLayoutManager;->getFlexItemAt(I)Landroid/view/View;
+    move v5, v2
 
-    move-result-object v7
+    invoke-virtual {v0, v15}, Lcom/google/android/flexbox/FlexboxLayoutManager;->getFlexItemAt(I)Landroid/view/View;
 
-    if-nez v7, :cond_a
+    move-result-object v2
 
-    move/from16 v23, v8
+    if-nez v2, :cond_a
 
-    move/from16 v22, v13
+    move v2, v5
+
+    move/from16 v19, v12
 
     goto/16 :goto_9
 
     :cond_a
-    iget-object v4, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
+    iget-object v6, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    iget-object v5, v4, Lcom/google/android/flexbox/FlexboxHelper;->mMeasureSpecCache:[J
+    iget-object v7, v6, Lcom/google/android/flexbox/FlexboxHelper;->mMeasureSpecCache:[J
 
-    aget-wide v5, v5, v8
+    aget-wide v7, v7, v15
 
-    invoke-virtual {v4, v5, v6}, Lcom/google/android/flexbox/FlexboxHelper;->extractLowerInt(J)I
-
-    move-result v4
-
-    iget-object v13, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
-
-    invoke-virtual {v13, v5, v6}, Lcom/google/android/flexbox/FlexboxHelper;->extractHigherInt(J)I
-
-    move-result v5
-
-    invoke-virtual {v7}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v6
-
-    move-object v13, v6
-
-    check-cast v13, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutParams;
-
-    invoke-direct {v0, v7, v4, v5, v13}, Lcom/google/android/flexbox/FlexboxLayoutManager;->shouldMeasureChild(Landroid/view/View;IILandroidx/recyclerview/widget/RecyclerView$LayoutParams;)Z
+    invoke-virtual {v6, v7, v8}, Lcom/google/android/flexbox/FlexboxHelper;->extractLowerInt(J)I
 
     move-result v6
 
-    if-eqz v6, :cond_b
+    iget-object v12, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    invoke-virtual {v7, v4, v5}, Landroid/view/View;->measure(II)V
+    invoke-virtual {v12, v7, v8}, Lcom/google/android/flexbox/FlexboxHelper;->extractHigherInt(J)I
+
+    move-result v7
+
+    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v8
+
+    move-object v12, v8
+
+    check-cast v12, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutParams;
+
+    invoke-direct {v0, v2, v6, v7, v12}, Lcom/google/android/flexbox/FlexboxLayoutManager;->shouldMeasureChild(Landroid/view/View;IILandroidx/recyclerview/widget/RecyclerView$LayoutParams;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_b
+
+    invoke-virtual {v2, v6, v7}, Landroid/view/View;->measure(II)V
 
     :cond_b
-    iget v4, v13, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+    iget v6, v12, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    invoke-virtual {v0, v7}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getTopDecorationHeight(Landroid/view/View;)I
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getTopDecorationHeight(Landroid/view/View;)I
 
-    move-result v5
+    move-result v7
 
-    add-int/2addr v5, v4
+    add-int/2addr v7, v6
 
-    int-to-float v4, v5
+    int-to-float v6, v7
 
-    add-float v17, v1, v4
+    add-float v17, v1, v6
 
-    iget v1, v13, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+    iget v1, v12, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
 
-    invoke-virtual {v0, v7}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getBottomDecorationHeight(Landroid/view/View;)I
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getBottomDecorationHeight(Landroid/view/View;)I
 
-    move-result v4
+    move-result v6
 
-    add-int/2addr v4, v1
+    add-int/2addr v6, v1
 
-    int-to-float v1, v4
+    int-to-float v1, v6
 
-    sub-float v18, v2, v1
+    sub-float v18, v5, v1
 
     invoke-static/range {p2 .. p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2300(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
 
     move-result v1
 
-    const/4 v6, 0x1
+    const/4 v5, 0x1
 
-    if-ne v1, v6, :cond_c
+    if-ne v1, v5, :cond_c
 
     sget-object v1, Lcom/google/android/flexbox/FlexboxLayoutManager;->TEMP_RECT:Landroid/graphics/Rect;
 
-    invoke-virtual {v0, v7, v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->calculateItemDecorationsForChild(Landroid/view/View;Landroid/graphics/Rect;)V
+    invoke-virtual {v0, v2, v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->calculateItemDecorationsForChild(Landroid/view/View;Landroid/graphics/Rect;)V
 
-    invoke-virtual {v0, v7}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addView(Landroid/view/View;)V
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addView(Landroid/view/View;)V
 
     :goto_6
-    move/from16 v16, v3
+    move/from16 v16, v4
 
     goto :goto_7
 
     :cond_c
     sget-object v1, Lcom/google/android/flexbox/FlexboxLayoutManager;->TEMP_RECT:Landroid/graphics/Rect;
 
-    invoke-virtual {v0, v7, v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->calculateItemDecorationsForChild(Landroid/view/View;Landroid/graphics/Rect;)V
+    invoke-virtual {v0, v2, v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->calculateItemDecorationsForChild(Landroid/view/View;Landroid/graphics/Rect;)V
 
-    invoke-virtual {v0, v7, v3}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addView(Landroid/view/View;I)V
+    invoke-virtual {v0, v2, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addView(Landroid/view/View;I)V
 
-    add-int/lit8 v3, v3, 0x1
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_6
 
     :goto_7
-    invoke-virtual {v0, v7}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getLeftDecorationWidth(Landroid/view/View;)I
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getLeftDecorationWidth(Landroid/view/View;)I
 
     move-result v1
 
-    add-int v5, v1, v10
+    add-int/2addr v1, v9
 
-    invoke-virtual {v0, v7}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getRightDecorationWidth(Landroid/view/View;)I
+    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getRightDecorationWidth(Landroid/view/View;)I
 
-    move-result v1
+    move-result v4
 
-    sub-int v19, v11, v1
+    sub-int v7, v10, v4
 
     iget-boolean v4, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mIsRtl:Z
 
@@ -3213,60 +3190,46 @@
 
     iget-object v1, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    invoke-virtual {v7}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
-    move-result v2
+    move-result v6
 
-    sub-int v5, v19, v2
-
-    invoke-static/range {v18 .. v18}, Ljava/lang/Math;->round(F)I
-
-    move-result v2
-
-    invoke-virtual {v7}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v3
-
-    sub-int v20, v2, v3
+    sub-int v6, v7, v6
 
     invoke-static/range {v18 .. v18}, Ljava/lang/Math;->round(F)I
 
-    move-result v21
+    move-result v8
 
-    move-object v2, v7
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-object/from16 v3, p1
+    move-result v19
 
-    move/from16 v22, v6
+    sub-int v8, v8, v19
 
-    move/from16 v6, v20
+    move/from16 v19, v5
 
-    move-object/from16 v20, v7
+    move v5, v6
 
-    move/from16 v7, v19
+    move v6, v8
 
-    move/from16 v23, v8
+    invoke-static/range {v18 .. v18}, Ljava/lang/Math;->round(F)I
 
-    move/from16 v8, v21
+    move-result v8
 
     invoke-virtual/range {v1 .. v8}, Lcom/google/android/flexbox/FlexboxHelper;->layoutSingleChildVertical(Landroid/view/View;Lcom/google/android/flexbox/FlexLine;ZIIII)V
 
-    goto/16 :goto_8
+    goto :goto_8
 
     :cond_d
-    move/from16 v22, v6
-
-    move-object/from16 v20, v7
-
-    move/from16 v23, v8
+    move/from16 v19, v5
 
     iget-object v1, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    invoke-virtual/range {v20 .. v20}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
-    move-result v2
+    move-result v3
 
-    sub-int v5, v19, v2
+    sub-int v5, v7, v3
 
     invoke-static/range {v17 .. v17}, Ljava/lang/Math;->round(F)I
 
@@ -3274,58 +3237,50 @@
 
     invoke-static/range {v17 .. v17}, Ljava/lang/Math;->round(F)I
 
-    move-result v2
-
-    invoke-virtual/range {v20 .. v20}, Landroid/view/View;->getMeasuredHeight()I
-
     move-result v3
 
-    add-int v8, v3, v2
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-object/from16 v2, v20
+    move-result v8
+
+    add-int/2addr v8, v3
 
     move-object/from16 v3, p1
-
-    move/from16 v7, v19
 
     invoke-virtual/range {v1 .. v8}, Lcom/google/android/flexbox/FlexboxHelper;->layoutSingleChildVertical(Landroid/view/View;Lcom/google/android/flexbox/FlexLine;ZIIII)V
 
     goto :goto_8
 
     :cond_e
-    move/from16 v22, v6
+    move/from16 v19, v5
 
-    move-object/from16 v20, v7
+    iget-boolean v3, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFromBottomToTop:Z
 
-    move/from16 v23, v8
+    if-eqz v3, :cond_f
 
-    iget-boolean v1, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFromBottomToTop:Z
-
-    if-eqz v1, :cond_f
+    move v5, v1
 
     iget-object v1, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
     invoke-static/range {v18 .. v18}, Ljava/lang/Math;->round(F)I
 
-    move-result v2
+    move-result v3
 
-    invoke-virtual/range {v20 .. v20}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v6
+
+    sub-int v6, v3, v6
+
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v3
 
-    sub-int v6, v2, v3
-
-    invoke-virtual/range {v20 .. v20}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v2
-
-    add-int v7, v2, v5
+    add-int v7, v3, v5
 
     invoke-static/range {v18 .. v18}, Ljava/lang/Math;->round(F)I
 
     move-result v8
-
-    move-object/from16 v2, v20
 
     move-object/from16 v3, p1
 
@@ -3334,44 +3289,42 @@
     goto :goto_8
 
     :cond_f
+    move v5, v1
+
     iget-object v1, v0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
     invoke-static/range {v17 .. v17}, Ljava/lang/Math;->round(F)I
 
     move-result v6
 
-    invoke-virtual/range {v20 .. v20}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v2
-
-    add-int v7, v2, v5
-
-    invoke-static/range {v17 .. v17}, Ljava/lang/Math;->round(F)I
-
-    move-result v2
-
-    invoke-virtual/range {v20 .. v20}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v3
 
-    add-int v8, v3, v2
+    add-int v7, v3, v5
 
-    move-object/from16 v2, v20
+    invoke-static/range {v17 .. v17}, Ljava/lang/Math;->round(F)I
+
+    move-result v3
+
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v8
+
+    add-int/2addr v8, v3
 
     move-object/from16 v3, p1
 
     invoke-virtual/range {v1 .. v8}, Lcom/google/android/flexbox/FlexboxHelper;->layoutSingleChildVertical(Landroid/view/View;Lcom/google/android/flexbox/FlexLine;ZIIII)V
 
     :goto_8
-    invoke-virtual/range {v20 .. v20}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v1
 
-    iget v2, v13, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+    iget v3, v12, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    add-int/2addr v1, v2
-
-    move-object/from16 v2, v20
+    add-int/2addr v1, v3
 
     invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getBottomDecorationHeight(Landroid/view/View;)I
 
@@ -3381,7 +3334,7 @@
 
     int-to-float v1, v3
 
-    add-float/2addr v1, v14
+    add-float/2addr v1, v13
 
     add-float v1, v1, v17
 
@@ -3389,7 +3342,7 @@
 
     move-result v3
 
-    iget v4, v13, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    iget v4, v12, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
     add-int/2addr v3, v4
 
@@ -3401,18 +3354,20 @@
 
     int-to-float v2, v2
 
-    add-float/2addr v2, v14
+    add-float/2addr v2, v13
 
     sub-float v18, v18, v2
 
-    move/from16 v3, v16
+    move/from16 v4, v16
 
     move/from16 v2, v18
 
     :goto_9
-    add-int/lit8 v8, v23, 0x1
+    add-int/lit8 v15, v15, 0x1
 
-    move/from16 v13, v22
+    move-object/from16 v3, p1
+
+    move/from16 v12, v19
 
     goto/16 :goto_5
 
@@ -3456,12 +3411,11 @@
 
     invoke-direct {p0, p1, p2}, Lcom/google/android/flexbox/FlexboxLayoutManager;->recycleFlexLinesFromEnd(Landroidx/recyclerview/widget/RecyclerView$Recycler;Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0, p1, p2}, Lcom/google/android/flexbox/FlexboxLayoutManager;->recycleFlexLinesFromStart(Landroidx/recyclerview/widget/RecyclerView$Recycler;Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3490,7 +3444,7 @@
 
     if-gez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
@@ -3499,7 +3453,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     add-int/lit8 v1, v0, -0x1
@@ -3510,7 +3464,7 @@
 
     if-nez v2, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     iget-object v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
@@ -3527,6 +3481,7 @@
 
     if-ne v2, v3, :cond_3
 
+    :goto_0
     return-void
 
     :cond_3
@@ -3540,7 +3495,7 @@
 
     move v4, v1
 
-    :goto_0
+    :goto_1
     if-ltz v4, :cond_7
 
     invoke-virtual {p0, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildAt(I)Landroid/view/View;
@@ -3549,7 +3504,7 @@
 
     if-nez v5, :cond_4
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_4
     invoke-static {p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2000(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
@@ -3574,7 +3529,7 @@
 
     move v0, v4
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_5
     invoke-static {p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2300(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
@@ -3596,13 +3551,13 @@
     move v0, v4
 
     :cond_6
-    :goto_1
+    :goto_2
     add-int/lit8 v4, v4, -0x1
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_7
-    :goto_2
+    :goto_3
     invoke-direct {p0, p1, v0, v1}, Lcom/google/android/flexbox/FlexboxLayoutManager;->recycleChildren(Landroidx/recyclerview/widget/RecyclerView$Recycler;II)V
 
     return-void
@@ -3617,7 +3572,7 @@
 
     if-gez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
@@ -3626,7 +3581,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     const/4 v1, 0x0
@@ -3637,7 +3592,7 @@
 
     if-nez v2, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     iget-object v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
@@ -3654,6 +3609,7 @@
 
     if-ne v2, v3, :cond_3
 
+    :goto_0
     return-void
 
     :cond_3
@@ -3667,7 +3623,7 @@
 
     move v5, v1
 
-    :goto_0
+    :goto_1
     if-ge v5, v0, :cond_7
 
     invoke-virtual {p0, v5}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildAt(I)Landroid/view/View;
@@ -3676,7 +3632,7 @@
 
     if-nez v6, :cond_4
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_4
     invoke-static {p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2000(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
@@ -3709,7 +3665,7 @@
 
     move v3, v5
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_5
     invoke-static {p2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2300(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
@@ -3731,13 +3687,13 @@
     move v3, v5
 
     :cond_6
-    :goto_1
+    :goto_2
     add-int/lit8 v5, v5, 0x1
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_7
-    :goto_2
+    :goto_3
     invoke-direct {p0, p1, v1, v3}, Lcom/google/android/flexbox/FlexboxLayoutManager;->recycleChildren(Landroidx/recyclerview/widget/RecyclerView$Recycler;II)V
 
     return-void
@@ -3818,7 +3774,7 @@
 
     iput-boolean v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFromBottomToTop:Z
 
-    goto :goto_3
+    return-void
 
     :cond_0
     if-ne v0, v4, :cond_1
@@ -3839,7 +3795,7 @@
     :cond_2
     iput-boolean v4, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFromBottomToTop:Z
 
-    goto :goto_3
+    return-void
 
     :cond_3
     if-ne v0, v4, :cond_4
@@ -3865,7 +3821,7 @@
     :cond_5
     iput-boolean v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFromBottomToTop:Z
 
-    goto :goto_3
+    return-void
 
     :cond_6
     if-eq v0, v4, :cond_7
@@ -3889,7 +3845,7 @@
     :cond_8
     iput-boolean v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFromBottomToTop:Z
 
-    goto :goto_3
+    return-void
 
     :cond_9
     if-ne v0, v4, :cond_a
@@ -3913,7 +3869,6 @@
     :cond_b
     iput-boolean v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFromBottomToTop:Z
 
-    :goto_3
     return-void
 .end method
 
@@ -3961,13 +3916,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -4393,7 +4347,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-direct {p0, p1, p2}, Lcom/google/android/flexbox/FlexboxLayoutManager;->updateAnchorFromChildren(Landroidx/recyclerview/widget/RecyclerView$State;Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)Z
@@ -4402,6 +4356,7 @@
 
     if-eqz p0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -4425,7 +4380,7 @@
 
     if-lt p1, v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
@@ -4452,7 +4407,7 @@
 
     if-lt p1, v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iput p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mDirtyPosition:I
@@ -4463,6 +4418,7 @@
 
     if-nez p1, :cond_2
 
+    :goto_0
     return-void
 
     :cond_2
@@ -4498,7 +4454,7 @@
 
     iput v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mPendingScrollPositionOffset:I
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
@@ -4517,12 +4473,11 @@
 
     iput p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mPendingScrollPositionOffset:I
 
-    :goto_0
     return-void
 .end method
 
 .method private updateFlexLines(I)V
-    .locals 11
+    .locals 10
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getWidth()I
 
@@ -4534,140 +4489,140 @@
 
     invoke-static {v0, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
+    move-result v4
+
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getHeight()I
+
+    move-result v0
+
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getHeightMode()I
+
+    move-result v1
+
+    invoke-static {v0, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v5
+
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getWidth()I
+
     move-result v0
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getHeight()I
 
     move-result v1
 
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getHeightMode()I
-
-    move-result v2
-
-    invoke-static {v1, v2}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v1
-
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getWidth()I
-
-    move-result v2
-
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getHeight()I
-
-    move-result v3
-
     invoke-virtual {p0}, Lcom/google/android/flexbox/FlexboxLayoutManager;->isMainAxisDirectionHorizontal()Z
 
-    move-result v4
+    move-result v2
 
-    const/4 v5, 0x0
+    const/4 v3, 0x0
 
     const/4 v6, 0x1
 
     const/high16 v7, -0x80000000
 
-    if-eqz v4, :cond_2
+    if-eqz v2, :cond_2
 
-    iget v4, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLastWidth:I
+    iget v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLastWidth:I
 
-    if-eq v4, v7, :cond_0
+    if-eq v2, v7, :cond_0
 
-    if-eq v4, v2, :cond_0
+    if-eq v2, v0, :cond_0
 
-    move v5, v6
+    move v3, v6
 
     :cond_0
-    iget-object v4, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
+    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    invoke-static {v4}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1100(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)Z
+    invoke-static {v2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1100(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)Z
 
-    move-result v4
+    move-result v2
 
-    if-eqz v4, :cond_1
+    if-eqz v2, :cond_1
 
-    iget-object v4, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mContext:Landroid/content/Context;
+    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mContext:Landroid/content/Context;
 
-    invoke-virtual {v4}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v4
+    move-result-object v2
 
-    invoke-virtual {v4}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
-    move-result-object v4
+    move-result-object v2
 
-    iget v4, v4, Landroid/util/DisplayMetrics;->heightPixels:I
+    iget v2, v2, Landroid/util/DisplayMetrics;->heightPixels:I
 
     goto :goto_0
 
     :cond_1
-    iget-object v4, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
+    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    invoke-static {v4}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1200(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
+    invoke-static {v2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1200(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
 
-    move-result v4
+    move-result v2
 
     :goto_0
-    move v6, v4
+    move v6, v2
 
     goto :goto_1
 
     :cond_2
-    iget v4, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLastHeight:I
+    iget v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLastHeight:I
 
-    if-eq v4, v7, :cond_3
+    if-eq v2, v7, :cond_3
 
-    if-eq v4, v3, :cond_3
+    if-eq v2, v1, :cond_3
 
-    move v5, v6
+    move v3, v6
 
     :cond_3
-    iget-object v4, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
+    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    invoke-static {v4}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1100(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)Z
+    invoke-static {v2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1100(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)Z
 
-    move-result v4
+    move-result v2
 
-    if-eqz v4, :cond_4
+    if-eqz v2, :cond_4
 
-    iget-object v4, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mContext:Landroid/content/Context;
+    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mContext:Landroid/content/Context;
 
-    invoke-virtual {v4}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v4
+    move-result-object v2
 
-    invoke-virtual {v4}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
-    move-result-object v4
+    move-result-object v2
 
-    iget v4, v4, Landroid/util/DisplayMetrics;->widthPixels:I
+    iget v2, v2, Landroid/util/DisplayMetrics;->widthPixels:I
 
     goto :goto_0
 
     :cond_4
-    iget-object v4, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
+    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    invoke-static {v4}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1200(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
+    invoke-static {v2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1200(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
 
-    move-result v4
+    move-result v2
 
     goto :goto_0
 
     :goto_1
-    iput v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLastWidth:I
+    iput v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLastWidth:I
 
-    iput v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLastHeight:I
+    iput v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLastHeight:I
 
-    iget v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mDirtyPosition:I
+    iget v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mDirtyPosition:I
 
-    const/4 v3, -0x1
+    const/4 v1, -0x1
 
-    if-ne v2, v3, :cond_8
+    if-ne v0, v1, :cond_8
 
-    iget v4, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mPendingScrollPosition:I
+    iget v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mPendingScrollPosition:I
 
-    if-ne v4, v3, :cond_5
+    if-ne v2, v1, :cond_5
 
-    if-eqz v5, :cond_8
+    if-eqz v3, :cond_8
 
     :cond_5
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
@@ -4707,10 +4662,6 @@
 
     iget-object v8, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    move v4, v0
-
-    move v5, v1
-
     invoke-virtual/range {v2 .. v8}, Lcom/google/android/flexbox/FlexboxHelper;->calculateHorizontalFlexLinesToIndex(Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;IIIILjava/util/List;)V
 
     goto :goto_2
@@ -4728,10 +4679,6 @@
 
     iget-object v8, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    move v4, v0
-
-    move v5, v1
-
     invoke-virtual/range {v2 .. v8}, Lcom/google/android/flexbox/FlexboxHelper;->calculateVerticalFlexLinesToIndex(Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;IIIILjava/util/List;)V
 
     :goto_2
@@ -4743,7 +4690,7 @@
 
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    invoke-virtual {p1, v0, v1}, Lcom/google/android/flexbox/FlexboxHelper;->determineMainSize(II)V
+    invoke-virtual {p1, v4, v5}, Lcom/google/android/flexbox/FlexboxHelper;->determineMainSize(II)V
 
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
@@ -4773,59 +4720,59 @@
 
     invoke-static {p1, p0}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1502(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
-    goto/16 :goto_6
+    return-void
 
     :cond_8
-    if-eq v2, v3, :cond_9
+    if-eq v0, v1, :cond_9
 
-    iget-object v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
+    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
 
-    invoke-static {v3}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$1300(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
+    invoke-static {v1}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$1300(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
 
-    move-result v3
+    move-result v1
 
-    invoke-static {v2, v3}, Ljava/lang/Math;->min(II)I
+    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
 
-    move-result v2
+    move-result v0
 
     :goto_3
-    move v10, v2
+    move v7, v0
 
     goto :goto_4
 
     :cond_9
-    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
+    iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mAnchorInfo:Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;
 
-    invoke-static {v2}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$1300(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
+    invoke-static {v0}, Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;->access$1300(Lcom/google/android/flexbox/FlexboxLayoutManager$AnchorInfo;)I
 
-    move-result v2
+    move-result v0
 
     goto :goto_3
 
     :goto_4
-    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLinesResult:Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;
+    iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLinesResult:Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;
 
-    invoke-virtual {v2}, Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;->reset()V
+    invoke-virtual {v0}, Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;->reset()V
 
     invoke-virtual {p0}, Lcom/google/android/flexbox/FlexboxLayoutManager;->isMainAxisDirectionHorizontal()Z
 
-    move-result v2
+    move-result v0
 
-    if-eqz v2, :cond_b
+    if-eqz v0, :cond_b
 
-    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
+    iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    invoke-interface {v2}, Ljava/util/List;->size()I
+    invoke-interface {v0}, Ljava/util/List;->size()I
 
-    move-result v2
+    move-result v0
 
-    if-lez v2, :cond_a
+    if-lez v0, :cond_a
 
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
+    iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    invoke-virtual {p1, v2, v10}, Lcom/google/android/flexbox/FlexboxHelper;->clearFlexLines(Ljava/util/List;I)V
+    invoke-virtual {p1, v0, v7}, Lcom/google/android/flexbox/FlexboxHelper;->clearFlexLines(Ljava/util/List;I)V
 
     iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
@@ -4839,20 +4786,19 @@
 
     iget-object v9, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    move v4, v0
-
-    move v5, v1
-
-    move v7, v10
-
     invoke-virtual/range {v2 .. v9}, Lcom/google/android/flexbox/FlexboxHelper;->calculateFlexLines(Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;IIIIILjava/util/List;)V
 
-    goto :goto_5
+    :goto_5
+    move v0, v7
+
+    goto :goto_6
 
     :cond_a
-    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
+    move v0, v7
 
-    invoke-virtual {v2, p1}, Lcom/google/android/flexbox/FlexboxHelper;->ensureIndexToFlexLine(I)V
+    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
+
+    invoke-virtual {v1, p1}, Lcom/google/android/flexbox/FlexboxHelper;->ensureIndexToFlexLine(I)V
 
     iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
@@ -4862,28 +4808,26 @@
 
     iget-object v8, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    move v4, v0
-
-    move v5, v1
-
     invoke-virtual/range {v2 .. v8}, Lcom/google/android/flexbox/FlexboxHelper;->calculateHorizontalFlexLines(Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;IIIILjava/util/List;)V
 
-    goto :goto_5
+    goto :goto_6
 
     :cond_b
-    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
+    move v0, v7
 
-    invoke-interface {v2}, Ljava/util/List;->size()I
+    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    move-result v2
+    invoke-interface {v1}, Ljava/util/List;->size()I
 
-    if-lez v2, :cond_c
+    move-result v1
+
+    if-lez v1, :cond_c
 
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
+    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    invoke-virtual {p1, v2, v10}, Lcom/google/android/flexbox/FlexboxHelper;->clearFlexLines(Ljava/util/List;I)V
+    invoke-virtual {p1, v1, v0}, Lcom/google/android/flexbox/FlexboxHelper;->clearFlexLines(Ljava/util/List;I)V
 
     iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
@@ -4897,20 +4841,28 @@
 
     iget-object v9, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    move v4, v1
+    move v7, v5
 
-    move v5, v0
+    move v5, v4
 
-    move v7, v10
+    move v4, v7
+
+    move v7, v0
 
     invoke-virtual/range {v2 .. v9}, Lcom/google/android/flexbox/FlexboxHelper;->calculateFlexLines(Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;IIIIILjava/util/List;)V
+
+    move v0, v5
+
+    move v5, v4
+
+    move v4, v0
 
     goto :goto_5
 
     :cond_c
-    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
+    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    invoke-virtual {v2, p1}, Lcom/google/android/flexbox/FlexboxHelper;->ensureIndexToFlexLine(I)V
+    invoke-virtual {v1, p1}, Lcom/google/android/flexbox/FlexboxHelper;->ensureIndexToFlexLine(I)V
 
     iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
@@ -4920,13 +4872,9 @@
 
     iget-object v8, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    move v4, v0
-
-    move v5, v1
-
     invoke-virtual/range {v2 .. v8}, Lcom/google/android/flexbox/FlexboxHelper;->calculateVerticalFlexLines(Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;IIIILjava/util/List;)V
 
-    :goto_5
+    :goto_6
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLinesResult:Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;
 
     iget-object p1, p1, Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;->mFlexLines:Ljava/util/List;
@@ -4935,13 +4883,12 @@
 
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    invoke-virtual {p1, v0, v1, v10}, Lcom/google/android/flexbox/FlexboxHelper;->determineMainSize(III)V
+    invoke-virtual {p1, v4, v5, v0}, Lcom/google/android/flexbox/FlexboxHelper;->determineMainSize(III)V
 
     iget-object p0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    invoke-virtual {p0, v10}, Lcom/google/android/flexbox/FlexboxHelper;->stretchViews(I)V
+    invoke-virtual {p0, v0}, Lcom/google/android/flexbox/FlexboxHelper;->stretchViews(I)V
 
-    :goto_6
     return-void
 .end method
 
@@ -4966,47 +4913,47 @@
 
     invoke-static {v1, v2}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    move-result v1
+    move-result v5
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getHeight()I
 
-    move-result v2
+    move-result v1
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getHeightMode()I
 
-    move-result v3
-
-    invoke-static {v2, v3}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
     move-result v2
 
-    const/4 v3, 0x0
+    invoke-static {v1, v2}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    const/4 v4, 0x1
+    move-result v6
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
 
     if-nez v0, :cond_0
 
-    iget-boolean v5, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mIsRtl:Z
+    iget-boolean v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mIsRtl:Z
 
-    if-eqz v5, :cond_0
+    if-eqz v3, :cond_0
 
-    move v5, v4
+    move v3, v2
 
     goto :goto_0
 
     :cond_0
-    move v5, v3
+    move v3, v1
 
     :goto_0
-    const/4 v6, -0x1
+    const/4 v4, -0x1
 
-    if-ne p1, v4, :cond_6
+    if-ne p1, v2, :cond_6
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
 
     move-result p1
 
-    sub-int/2addr p1, v4
+    sub-int/2addr p1, v2
 
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildAt(I)Landroid/view/View;
 
@@ -5014,7 +4961,7 @@
 
     if-nez p1, :cond_1
 
-    return-void
+    goto/16 :goto_4
 
     :cond_1
     iget-object v7, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
@@ -5051,7 +4998,7 @@
 
     iget-object v8, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    invoke-static {v8, v4}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2502(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
+    invoke-static {v8, v2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2502(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
     iget-object v8, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
@@ -5079,7 +5026,7 @@
 
     iget-object v7, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    invoke-static {v7, v6}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1502(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
+    invoke-static {v7, v4}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1502(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
     goto :goto_1
 
@@ -5099,9 +5046,9 @@
     invoke-static {v7, v8}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1502(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
     :goto_1
-    if-eqz v5, :cond_3
+    if-eqz v3, :cond_3
 
-    iget-object v5, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
+    iget-object v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
     iget-object v7, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
@@ -5109,9 +5056,9 @@
 
     move-result v7
 
-    invoke-static {v5, v7}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
+    invoke-static {v3, v7}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
-    iget-object v5, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
+    iget-object v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
     iget-object v7, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
@@ -5129,50 +5076,50 @@
 
     add-int/2addr v7, p1
 
-    invoke-static {v5, v7}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
+    invoke-static {v3, v7}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
     invoke-static {p1}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2000(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
 
-    move-result v5
-
-    invoke-static {v5, v3}, Ljava/lang/Math;->max(II)I
-
     move-result v3
 
-    invoke-static {p1, v3}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
+    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    invoke-static {p1, v1}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
     goto :goto_2
 
     :cond_3
-    iget-object v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
+    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    iget-object v5, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+    iget-object v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    invoke-virtual {v5, p1}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
+    invoke-virtual {v3, p1}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
 
-    move-result v5
+    move-result v3
 
-    invoke-static {v3, v5}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
+    invoke-static {v1, v3}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
-    iget-object v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
+    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    iget-object v5, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+    iget-object v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    invoke-virtual {v5, p1}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
+    invoke-virtual {v3, p1}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
 
     move-result p1
 
-    iget-object v5, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+    iget-object v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    invoke-virtual {v5}, Landroidx/recyclerview/widget/OrientationHelper;->getEndAfterPadding()I
+    invoke-virtual {v3}, Landroidx/recyclerview/widget/OrientationHelper;->getEndAfterPadding()I
 
-    move-result v5
+    move-result v3
 
-    sub-int/2addr p1, v5
+    sub-int/2addr p1, v3
 
-    invoke-static {v3, p1}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
+    invoke-static {v1, p1}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
     :goto_2
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
@@ -5181,7 +5128,7 @@
 
     move-result p1
 
-    if-eq p1, v6, :cond_4
+    if-eq p1, v4, :cond_4
 
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
@@ -5189,15 +5136,15 @@
 
     move-result p1
 
-    iget-object v3, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
+    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    invoke-interface {v3}, Ljava/util/List;->size()I
+    invoke-interface {v1}, Ljava/util/List;->size()I
 
-    move-result v3
+    move-result v1
 
-    sub-int/2addr v3, v4
+    sub-int/2addr v1, v2
 
-    if-le p1, v3, :cond_c
+    if-le p1, v1, :cond_c
 
     :cond_4
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
@@ -5208,9 +5155,9 @@
 
     invoke-virtual {p0}, Lcom/google/android/flexbox/FlexboxLayoutManager;->getFlexItemCount()I
 
-    move-result v3
+    move-result v1
 
-    if-gt p1, v3, :cond_c
+    if-gt p1, v1, :cond_c
 
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
@@ -5240,10 +5187,6 @@
 
     iget-object v9, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    move v5, v1
-
-    move v6, v2
-
     invoke-virtual/range {v3 .. v9}, Lcom/google/android/flexbox/FlexboxHelper;->calculateHorizontalFlexLines(Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;IIIILjava/util/List;)V
 
     goto :goto_3
@@ -5261,10 +5204,6 @@
 
     iget-object v9, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    move v5, v1
-
-    move v6, v2
-
     invoke-virtual/range {v3 .. v9}, Lcom/google/android/flexbox/FlexboxHelper;->calculateVerticalFlexLines(Lcom/google/android/flexbox/FlexboxHelper$FlexLinesResult;IIIILjava/util/List;)V
 
     :goto_3
@@ -5276,7 +5215,7 @@
 
     move-result v0
 
-    invoke-virtual {p1, v1, v2, v0}, Lcom/google/android/flexbox/FlexboxHelper;->determineMainSize(III)V
+    invoke-virtual {p1, v5, v6, v0}, Lcom/google/android/flexbox/FlexboxHelper;->determineMainSize(III)V
 
     iget-object p1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
@@ -5288,136 +5227,137 @@
 
     invoke-virtual {p1, v0}, Lcom/google/android/flexbox/FlexboxHelper;->stretchViews(I)V
 
-    goto/16 :goto_6
+    goto/16 :goto_7
 
     :cond_6
-    invoke-virtual {p0, v3}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p0, v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildAt(I)Landroid/view/View;
 
     move-result-object p1
 
     if-nez p1, :cond_7
 
+    :goto_4
     return-void
 
     :cond_7
     iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+    iget-object v5, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    invoke-virtual {v1, p1}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedStart(Landroid/view/View;)I
+    invoke-virtual {v5, p1}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedStart(Landroid/view/View;)I
 
-    move-result v1
+    move-result v5
 
-    invoke-static {v0, v1}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
+    invoke-static {v0, v5}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPosition(Landroid/view/View;)I
 
     move-result v0
 
-    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
+    iget-object v5, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    iget-object v1, v1, Lcom/google/android/flexbox/FlexboxHelper;->mIndexToFlexLine:[I
+    iget-object v5, v5, Lcom/google/android/flexbox/FlexboxHelper;->mIndexToFlexLine:[I
 
-    aget v1, v1, v0
+    aget v5, v5, v0
 
-    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
+    iget-object v6, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    invoke-interface {v2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v6, v5}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v5
 
-    check-cast v1, Lcom/google/android/flexbox/FlexLine;
+    check-cast v5, Lcom/google/android/flexbox/FlexLine;
 
-    invoke-direct {p0, p1, v1}, Lcom/google/android/flexbox/FlexboxLayoutManager;->findFirstReferenceViewInLine(Landroid/view/View;Lcom/google/android/flexbox/FlexLine;)Landroid/view/View;
+    invoke-direct {p0, p1, v5}, Lcom/google/android/flexbox/FlexboxLayoutManager;->findFirstReferenceViewInLine(Landroid/view/View;Lcom/google/android/flexbox/FlexLine;)Landroid/view/View;
 
     move-result-object p1
 
-    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
+    iget-object v5, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    invoke-static {v1, v4}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2502(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
+    invoke-static {v5, v2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2502(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
-    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
+    iget-object v5, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexboxHelper:Lcom/google/android/flexbox/FlexboxHelper;
 
-    iget-object v1, v1, Lcom/google/android/flexbox/FlexboxHelper;->mIndexToFlexLine:[I
+    iget-object v5, v5, Lcom/google/android/flexbox/FlexboxHelper;->mIndexToFlexLine:[I
 
-    aget v1, v1, v0
+    aget v5, v5, v0
 
-    if-ne v1, v6, :cond_8
+    if-ne v5, v4, :cond_8
 
-    move v1, v3
+    move v5, v1
 
     :cond_8
-    if-lez v1, :cond_9
+    if-lez v5, :cond_9
 
-    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
+    iget-object v4, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mFlexLines:Ljava/util/List;
 
-    add-int/lit8 v6, v1, -0x1
+    add-int/lit8 v6, v5, -0x1
 
-    invoke-interface {v2, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v4, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v4
 
-    check-cast v2, Lcom/google/android/flexbox/FlexLine;
+    check-cast v4, Lcom/google/android/flexbox/FlexLine;
 
     iget-object v6, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    invoke-virtual {v2}, Lcom/google/android/flexbox/FlexLine;->getItemCount()I
+    invoke-virtual {v4}, Lcom/google/android/flexbox/FlexLine;->getItemCount()I
 
-    move-result v2
+    move-result v4
 
-    sub-int/2addr v0, v2
+    sub-int/2addr v0, v4
 
     invoke-static {v6, v0}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2202(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_9
     iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    invoke-static {v0, v6}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2202(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
-
-    :goto_4
-    iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
-
-    if-lez v1, :cond_a
-
-    sub-int/2addr v1, v4
-
-    goto :goto_5
-
-    :cond_a
-    move v1, v3
+    invoke-static {v0, v4}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2202(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
     :goto_5
-    invoke-static {v0, v1}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1502(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
+    iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    if-eqz v5, :cond_b
+    if-lez v5, :cond_a
+
+    sub-int/2addr v5, v2
+
+    goto :goto_6
+
+    :cond_a
+    move v5, v1
+
+    :goto_6
+    invoke-static {v0, v5}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1502(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
+
+    if-eqz v3, :cond_b
 
     iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    invoke-virtual {v1, p1}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
+    invoke-virtual {v2, p1}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
 
-    move-result v1
+    move-result v2
 
-    invoke-static {v0, v1}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
+    invoke-static {v0, v2}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$1002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
     iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
-    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    invoke-virtual {v1, p1}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
+    invoke-virtual {v2, p1}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedEnd(Landroid/view/View;)I
 
     move-result p1
 
-    iget-object v1, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+    iget-object v2, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    invoke-virtual {v1}, Landroidx/recyclerview/widget/OrientationHelper;->getEndAfterPadding()I
+    invoke-virtual {v2}, Landroidx/recyclerview/widget/OrientationHelper;->getEndAfterPadding()I
 
-    move-result v1
+    move-result v2
 
-    sub-int/2addr p1, v1
+    sub-int/2addr p1, v2
 
     invoke-static {v0, p1}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
@@ -5427,13 +5367,13 @@
 
     move-result v0
 
-    invoke-static {v0, v3}, Ljava/lang/Math;->max(II)I
+    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
 
     move-result v0
 
     invoke-static {p1, v0}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_b
     iget-object v0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
@@ -5467,7 +5407,7 @@
     invoke-static {v0, v1}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2002(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;I)I
 
     :cond_c
-    :goto_6
+    :goto_7
     iget-object p0, p0, Lcom/google/android/flexbox/FlexboxLayoutManager;->mLayoutState:Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;
 
     invoke-static {p0}, Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;->access$2000(Lcom/google/android/flexbox/FlexboxLayoutManager$LayoutState;)I
@@ -5821,7 +5761,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getWidth()I
 
@@ -5843,13 +5783,18 @@
     move p0, v1
 
     :goto_0
-    if-le v0, p0, :cond_3
+    if-le v0, p0, :cond_2
+
+    goto :goto_1
 
     :cond_2
-    const/4 v1, 0x1
+    return v1
 
     :cond_3
-    return v1
+    :goto_1
+    const/4 p0, 0x1
+
+    return p0
 .end method
 
 .method public canScrollVertically()Z
@@ -5901,7 +5846,7 @@
     goto :goto_1
 
     :cond_2
-    move v1, v2
+    return v2
 
     :cond_3
     :goto_1
@@ -6084,14 +6029,13 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPosition(Landroid/view/View;)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -6112,14 +6056,13 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPosition(Landroid/view/View;)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -6142,15 +6085,14 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return v2
 
     :cond_0
     invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPosition(Landroid/view/View;)I
 
-    move-result v2
+    move-result p0
 
-    :goto_0
-    return v2
+    return p0
 .end method
 
 .method public findLastVisibleItemPosition()I
@@ -6172,15 +6114,14 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return v2
 
     :cond_0
     invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPosition(Landroid/view/View;)I
 
-    move-result v2
+    move-result p0
 
-    :goto_0
-    return v2
+    return p0
 .end method
 
 .method public generateDefaultLayoutParams()Landroidx/recyclerview/widget/RecyclerView$LayoutParams;
@@ -6626,7 +6567,9 @@
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
     :goto_0
@@ -6771,7 +6714,7 @@
 
     if-eqz v1, :cond_0
 
-    return-void
+    goto/16 :goto_2
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/flexbox/FlexboxLayoutManager;->resolveLayoutDirection()V
@@ -6953,7 +6896,7 @@
 
     invoke-direct {p0, v0, p1, p2, v2}, Lcom/google/android/flexbox/FlexboxLayoutManager;->fixLayoutStartGap(ILandroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;Z)I
 
-    goto :goto_2
+    return-void
 
     :cond_6
     invoke-direct {p0, v0, p1, p2, v3}, Lcom/google/android/flexbox/FlexboxLayoutManager;->fixLayoutStartGap(ILandroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;Z)I
@@ -7034,7 +6977,7 @@
 
     iput p1, p4, Lcom/google/android/flexbox/FlexLine;->mDividerLengthInMainSize:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getTopDecorationHeight(Landroid/view/View;)I
@@ -7059,7 +7002,6 @@
 
     iput p1, p4, Lcom/google/android/flexbox/FlexLine;->mDividerLengthInMainSize:I
 
-    :goto_0
     return-void
 .end method
 
@@ -7140,12 +7082,11 @@
 
     invoke-static {v0, v1}, Lcom/google/android/flexbox/FlexboxLayoutManager$SavedState;->access$302(Lcom/google/android/flexbox/FlexboxLayoutManager$SavedState;I)I
 
-    goto :goto_0
+    return-object v0
 
     :cond_1
     invoke-static {v0}, Lcom/google/android/flexbox/FlexboxLayoutManager$SavedState;->access$400(Lcom/google/android/flexbox/FlexboxLayoutManager$SavedState;)V
 
-    :goto_0
     return-object v0
 .end method
 

@@ -215,12 +215,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -233,12 +232,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -345,7 +343,7 @@
 .end method
 
 .method public startLoading(Lcom/google/android/exoplayer2/upstream/Loader$Loadable;Lcom/google/android/exoplayer2/upstream/Loader$Callback;I)J
-    .locals 11
+    .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T::",
@@ -374,11 +372,9 @@
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    move-result-wide v9
+    move-result-wide v7
 
-    new-instance v0, Lcom/google/android/exoplayer2/upstream/Loader$LoadTask;
-
-    move-object v1, v0
+    new-instance v1, Lcom/google/android/exoplayer2/upstream/Loader$LoadTask;
 
     move-object v2, p0
 
@@ -388,13 +384,11 @@
 
     move v6, p3
 
-    move-wide v7, v9
-
     invoke-direct/range {v1 .. v8}, Lcom/google/android/exoplayer2/upstream/Loader$LoadTask;-><init>(Lcom/google/android/exoplayer2/upstream/Loader;Landroid/os/Looper;Lcom/google/android/exoplayer2/upstream/Loader$Loadable;Lcom/google/android/exoplayer2/upstream/Loader$Callback;IJ)V
 
     const-wide/16 p0, 0x0
 
-    invoke-virtual {v0, p0, p1}, Lcom/google/android/exoplayer2/upstream/Loader$LoadTask;->start(J)V
+    invoke-virtual {v1, p0, p1}, Lcom/google/android/exoplayer2/upstream/Loader$LoadTask;->start(J)V
 
-    return-wide v9
+    return-wide v7
 .end method

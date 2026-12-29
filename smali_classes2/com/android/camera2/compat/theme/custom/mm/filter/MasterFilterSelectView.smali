@@ -135,7 +135,7 @@
 
     const-string p0, "getItemText fail, pos is "
 
-    invoke-static {p1, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -245,7 +245,9 @@
 
     invoke-static {p0, v0}, Ljava/lang/Math;->max(II)I
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_1
     return v0
@@ -282,17 +284,17 @@
 
     invoke-virtual {p3, p0}, Landroid/view/ViewTreeObserver;->addOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
-    sget-object p3, LA/t2;->f:LA/t2;
+    sget-object p3, LC/a2;->f:LC/a2;
 
-    iget-boolean p3, p3, LA/t2;->d:Z
+    iget-boolean p3, p3, LC/a2;->d:Z
 
     if-eqz p3, :cond_0
 
-    new-instance p3, LA3/P;
+    new-instance p3, LC/B2;
 
-    const/16 v0, 0x14
+    const/16 v0, 0x10
 
-    invoke-direct {p3, p0, v0}, LA3/P;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p3, p0, v0}, LC/B2;-><init>(Ljava/lang/Object;I)V
 
     const-wide/16 v0, 0x190
 
@@ -460,13 +462,13 @@
 
     move-result-object p0
 
-    const v0, 0x7f140102
+    const v0, 0x7f140105
 
     invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {p1, p0}, Lt6/a;->f(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lv6/a;->f(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -518,7 +520,7 @@
 
     const-string v0, "onScrollStateChanged state = "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -554,9 +556,9 @@
 
     const/4 v5, 0x2
 
-    if-eqz v4, :cond_2
+    if-eqz v4, :cond_1
 
-    if-eqz v3, :cond_2
+    if-eqz v3, :cond_1
 
     iput-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView;->mIsOnclick:Z
 
@@ -570,9 +572,9 @@
 
     iput v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView;->mCurIndex:I
 
-    if-ne v0, v5, :cond_1
+    if-ne v0, v5, :cond_2
 
-    if-nez p1, :cond_1
+    if-nez p1, :cond_2
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView;->mFilterSelectedListener:Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView$onFilterChangeListener;
 
@@ -580,19 +582,18 @@
 
     invoke-interface {p1, v1, p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView$onFilterChangeListener;->onFilterStatsTracked(IZ)V
 
-    :cond_1
     return-void
 
-    :cond_2
-    if-eqz v3, :cond_3
+    :cond_1
+    if-eqz v3, :cond_2
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView;->mFilterSelectedListener:Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView$onFilterChangeListener;
 
     invoke-interface {v1}, Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView$onFilterChangeListener;->setAccessibleWhenStateIdle()V
 
-    if-ne v0, v5, :cond_3
+    if-ne v0, v5, :cond_2
 
-    if-nez p1, :cond_3
+    if-nez p1, :cond_2
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView;->mFilterSelectedListener:Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView$onFilterChangeListener;
 
@@ -602,7 +603,7 @@
 
     invoke-interface {p1, v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView$onFilterChangeListener;->onFilterStatsTracked(IZ)V
 
-    :cond_3
+    :cond_2
     return-void
 .end method
 
@@ -615,14 +616,14 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-boolean p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView;->mIsOnclick:Z
 
     if-eqz p1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView;->mCurIndex:I
@@ -641,7 +642,7 @@
 
     const-string v1, " -> "
 
-    invoke-static {p2, v0, p1, v1}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v0, p1, v1}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -657,11 +658,11 @@
 
     if-eq p1, p2, :cond_2
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p2
 
-    invoke-virtual {p2}, Loc/c;->n()V
+    invoke-virtual {p2}, Lqc/c;->l()V
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView;->mCurIndex:I
 
@@ -672,6 +673,7 @@
     invoke-interface {p0, p1, v0}, Lcom/android/camera2/compat/theme/custom/mm/filter/MasterFilterSelectView$onFilterChangeListener;->onFilterItemChange(IZ)V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 

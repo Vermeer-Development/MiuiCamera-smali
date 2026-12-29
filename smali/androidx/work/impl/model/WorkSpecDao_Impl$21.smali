@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/work/impl/model/WorkSpecDao_Impl;->getWorkStatusPojoFlowForTag(Ljava/lang/String;)LVg/e;
+    value = Landroidx/work/impl/model/WorkSpecDao_Impl;->getWorkStatusPojoFlowForTag(Ljava/lang/String;)LYg/f;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -461,6 +461,8 @@
 
     invoke-direct/range {v30 .. v41}, Landroidx/work/Constraints;-><init>(Landroidx/work/impl/utils/NetworkRequestCompat;Landroidx/work/NetworkType;ZZZZJJLjava/util/Set;)V
 
+    move-object/from16 v18, v30
+
     .line 48
     invoke-interface {v2, v6}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
 
@@ -490,14 +492,12 @@
     check-cast v31, Ljava/util/ArrayList;
 
     .line 52
-    new-instance v7, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;
-
-    move-object v8, v7
+    new-instance v8, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;
 
     invoke-direct/range {v8 .. v31}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;-><init>(Ljava/lang/String;Landroidx/work/WorkInfo$State;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJIIJILjava/util/List;Ljava/util/List;)V
 
     .line 53
-    invoke-virtual {v5, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto/16 :goto_2
 

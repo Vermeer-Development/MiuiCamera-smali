@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lc1/l;
+.implements Le1/j;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/features/mode/capture/a;->c()Lc1/l;
+    value = Lcom/android/camera/features/mode/capture/a;->d()Le1/j;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -21,13 +21,13 @@
 .method public final a()Z
     .locals 0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result p0
 
@@ -37,13 +37,13 @@
 .method public final b()Z
     .locals 0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result p0
 
@@ -61,13 +61,13 @@
 .method public final d()Z
     .locals 0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result p0
 
@@ -85,7 +85,7 @@
 .method public final h()I
     .locals 0
 
-    sget p0, Lc1/l;->a:I
+    sget p0, Le1/j;->a:I
 
     return p0
 .end method

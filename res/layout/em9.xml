@@ -1,5 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
-<merge
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <ImageView android:id="@id/action_menu_item_child_icon" style="?h9" />
-</merge>
+<view android:layout_width="wrap_content" android:layout_height="wrap_content" class="miuix.appcompat.internal.app.widget.ScrollingTabContainerView$TabView" style="?android:actionBarTabStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

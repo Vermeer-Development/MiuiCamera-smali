@@ -20,7 +20,7 @@
         "",
         "",
         "enable",
-        "Lkf/A;",
+        "Lnf/x;",
         "enablePrint",
         "(Z)V",
         "",

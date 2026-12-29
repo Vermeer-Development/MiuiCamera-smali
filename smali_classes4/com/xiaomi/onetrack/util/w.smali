@@ -144,15 +144,7 @@
 
     if-eqz v0, :cond_1
 
-    goto :goto_0
-
-    :catch_0
-    move-exception v0
-
-    goto :goto_1
-
     :cond_0
-    :goto_0
     sget-object v0, Lcom/xiaomi/onetrack/util/w;->c:Ljava/util/Set;
 
     const-string v1, "com.mobiletools.systemhelper"
@@ -167,9 +159,11 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
-    :goto_1
+    :catch_0
+    move-exception v0
+
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "static initializer: "
@@ -178,10 +172,9 @@
 
     const-string v2, "PermissionUtil"
 
-    invoke-static {v0, v1, v2}, LA/c0;->k(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {v0, v1, v2}, LC/g2;->k(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_1
-    :goto_2
     return-void
 .end method
 
@@ -235,19 +228,18 @@
 
     const/4 v0, 0x1
 
-    goto :goto_0
+    return v0
 
     :catch_0
     move-exception v1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
-    :goto_0
     return v0
 
     .line 8
-    :goto_1
+    :goto_0
     new-instance v2, Ljava/lang/StringBuilder;
 
     const-string v3, "isRestrictIMEI "
@@ -257,7 +249,7 @@
     const-string v3, "PermissionUtil"
 
     .line 9
-    invoke-static {v1, v2, v3}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {v1, v2, v3}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return v0
 .end method
@@ -294,12 +286,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 
     .line 4
@@ -331,12 +322,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -362,12 +352,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

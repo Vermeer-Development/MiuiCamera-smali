@@ -42,11 +42,11 @@
 .method public final installHandler()V
     .locals 6
 
+    iget-object v0, p0, Lcom/google/firebase/crashlytics/ndk/a;->a:Lcom/google/firebase/crashlytics/ndk/FirebaseCrashlyticsNdk;
+
     iget-object v1, p0, Lcom/google/firebase/crashlytics/ndk/a;->b:Ljava/lang/String;
 
     iget-object v2, p0, Lcom/google/firebase/crashlytics/ndk/a;->c:Ljava/lang/String;
-
-    iget-object v0, p0, Lcom/google/firebase/crashlytics/ndk/a;->a:Lcom/google/firebase/crashlytics/ndk/FirebaseCrashlyticsNdk;
 
     iget-wide v3, p0, Lcom/google/firebase/crashlytics/ndk/a;->d:J
 

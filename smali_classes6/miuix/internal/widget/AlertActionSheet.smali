@@ -41,23 +41,23 @@
 
     move-result-object v2
 
-    sget-object v3, Lpi/a;->a:Lpi/a;
+    sget-object v3, Lti/a;->a:Lti/a;
 
-    invoke-direct {v1, p1, p0, v2, v3}, Lmiuix/internal/widget/a;-><init>(Landroid/content/Context;Lmiuix/appcompat/app/AlertDialog;Landroid/view/Window;Lpi/a;)V
+    invoke-direct {v1, p1, p0, v2, v3}, Lmiuix/internal/widget/a;-><init>(Landroid/content/Context;Lmiuix/appcompat/app/AlertDialog;Landroid/view/Window;Lti/a;)V
 
     iput-object v1, p0, Lmiuix/internal/widget/AlertActionSheet;->e:Lmiuix/internal/widget/a;
 
-    new-instance v2, Lpi/i;
+    new-instance v2, Lti/h;
 
-    invoke-direct {v2, p0}, Lpi/i;-><init>(Lmiuix/internal/widget/AlertActionSheet;)V
+    invoke-direct {v2, p0}, Lti/h;-><init>(Lmiuix/internal/widget/AlertActionSheet;)V
 
-    iput-object v2, v1, Lmiuix/internal/widget/a;->t:Lpi/c;
+    iput-object v2, v1, Lmiuix/internal/widget/a;->t:Lti/c;
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v1
 
-    sget v2, LCh/a$f;->miuix_appcompat_dialog_width_small_margin:I
+    sget v2, LGh/a$f;->miuix_appcompat_dialog_width_small_margin:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -69,7 +69,7 @@
 
     move-result-object v1
 
-    sget v2, LCh/a$f;->miuix_appcompat_dialog_width_margin:I
+    sget v2, LGh/a$f;->miuix_appcompat_dialog_width_margin:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -81,7 +81,7 @@
 
     move-result-object v1
 
-    sget v2, LCh/a$f;->miuix_appcompat_action_sheet_content_alert_max_fixed_width:I
+    sget v2, LGh/a$f;->miuix_appcompat_action_sheet_content_alert_max_fixed_width:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -93,7 +93,7 @@
 
     move-result-object v1
 
-    sget v2, LCh/a$f;->miuix_appcompat_dialog_freeform_bottom_height_phone_t:I
+    sget v2, LGh/a$f;->miuix_appcompat_dialog_freeform_bottom_height_phone_t:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -105,7 +105,7 @@
 
     move-result-object v1
 
-    sget v2, LCh/a$f;->miuix_appcompat_dialog_freeform_bottom_height_tablet_t:I
+    sget v2, LGh/a$f;->miuix_appcompat_dialog_freeform_bottom_height_tablet_t:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -113,11 +113,11 @@
 
     iput v1, p0, Lmiuix/internal/widget/AlertActionSheet;->j:I
 
-    sget-boolean v1, Lwi/a;->g:Z
+    sget-boolean v1, LAi/a;->g:Z
 
     if-eqz v1, :cond_0
 
-    invoke-static {p1}, Lwi/b;->c(Landroid/content/Context;)Z
+    invoke-static {p1}, LAi/b;->c(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -160,18 +160,17 @@
 
     invoke-virtual {p0, p1}, Lmiuix/internal/widget/a;->b(Lmiuix/appcompat/app/h;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    new-instance v0, LA/a0;
+    new-instance v0, Lmiuix/appcompat/internal/app/widget/g;
 
-    const/16 v1, 0x1d
+    const/4 v1, 0x2
 
-    invoke-direct {v0, p0, v1}, LA/a0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lmiuix/appcompat/internal/app/widget/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -244,7 +243,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, LWh/a;->j(Landroid/content/Context;)V
+    invoke-static {v1}, Lai/a;->j(Landroid/content/Context;)V
 
     :cond_4
     invoke-virtual {p0}, Lmiuix/appcompat/app/AlertDialog;->f()Landroid/app/Activity;
@@ -261,12 +260,11 @@
 
     invoke-virtual {p0, v0}, Lmiuix/appcompat/app/AlertDialog;->c(Landroid/view/View;)V
 
-    goto :goto_2
+    return-void
 
     :cond_5
     invoke-virtual {p0, v0}, Lmiuix/appcompat/app/AlertDialog;->e(Landroid/view/View;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -363,19 +361,19 @@
 
     invoke-virtual {v2, v3}, Landroid/view/Window;->setSoftInputMode(I)V
 
-    new-instance v3, Lpi/f;
+    new-instance v3, Lti/e;
 
-    invoke-direct {v3, v1}, Lpi/f;-><init>(Lmiuix/internal/widget/a;)V
+    invoke-direct {v3, v1}, Lti/e;-><init>(Lmiuix/internal/widget/a;)V
 
     invoke-virtual {v2}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 
     move-result-object v4
 
-    invoke-static {v4, v3}, LA/x0;->d(Landroid/view/View;Lpi/f;)V
+    invoke-static {v4, v3}, LH0/i;->e(Landroid/view/View;Lti/e;)V
 
-    new-instance v3, Lpi/g;
+    new-instance v3, Lti/f;
 
-    invoke-direct {v3, v1}, Lpi/g;-><init>(Lmiuix/internal/widget/a;)V
+    invoke-direct {v3, v1}, Lti/f;-><init>(Lmiuix/internal/widget/a;)V
 
     invoke-virtual {v2}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 
@@ -395,14 +393,13 @@
     :goto_1
     if-nez v0, :cond_3
 
-    goto :goto_2
+    return-void
 
     :cond_3
     iget-object p0, p0, Lmiuix/appcompat/app/AlertDialog;->c:Ljava/lang/String;
 
     invoke-static {v0, p0}, Landroidx/core/view/ViewCompat;->setAccessibilityPaneTitle(Landroid/view/View;Ljava/lang/CharSequence;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -457,7 +454,7 @@
 
     iget-object p1, p0, Lmiuix/internal/widget/a;->a:Landroid/content/Context;
 
-    invoke-static {p1}, LWh/a;->f(Landroid/content/Context;)Z
+    invoke-static {p1}, Lai/a;->f(Landroid/content/Context;)Z
 
     move-result v2
 
@@ -469,7 +466,7 @@
 
     invoke-virtual {v3, v2}, Landroidx/appcompat/app/AppCompatDialog;->setContentView(I)V
 
-    sget v2, LCh/a$h;->action_sheet_root_view:I
+    sget v2, LGh/a$h;->action_sheet_root_view:I
 
     iget-object v4, p0, Lmiuix/internal/widget/a;->c:Landroid/view/Window;
 
@@ -489,11 +486,11 @@
 
     iget-object v2, p0, Lmiuix/internal/widget/a;->d:Lmiuix/internal/widget/ActionSheetRootView;
 
-    iget-object v5, p0, Lmiuix/internal/widget/a;->t:Lpi/c;
+    iget-object v5, p0, Lmiuix/internal/widget/a;->t:Lti/c;
 
-    invoke-virtual {v2, v5}, Lmiuix/internal/widget/ActionSheetRootView;->setContentController(Lpi/c;)V
+    invoke-virtual {v2, v5}, Lmiuix/internal/widget/ActionSheetRootView;->setContentController(Lti/c;)V
 
-    sget v2, LCh/a$h;->action_sheet_dim_bg:I
+    sget v2, LGh/a$h;->action_sheet_dim_bg:I
 
     invoke-virtual {v4, v2}, Landroid/view/Window;->findViewById(I)Landroid/view/View;
 
@@ -509,7 +506,7 @@
 
     iget-object v2, p0, Lmiuix/internal/widget/a;->e:Landroid/view/View;
 
-    invoke-static {p1}, Lni/h;->d(Landroid/content/Context;)Z
+    invoke-static {p1}, Lri/h;->d(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -531,7 +528,7 @@
 
     invoke-virtual {v4, p1, p1}, Landroid/view/Window;->setLayout(II)V
 
-    sget p1, LCh/a$e;->miuix_color_transparent:I
+    sget p1, LGh/a$e;->miuix_color_transparent:I
 
     invoke-virtual {v4, p1}, Landroid/view/Window;->setBackgroundDrawableResource(I)V
 
@@ -539,7 +536,7 @@
 
     invoke-virtual {v4, p1}, Landroid/view/Window;->setDimAmount(F)V
 
-    sget p1, LCh/a$l;->Animation_Dialog_NoAnimation:I
+    sget p1, LGh/a$l;->Animation_Dialog_NoAnimation:I
 
     invoke-virtual {v4, p1}, Landroid/view/Window;->setWindowAnimations(I)V
 
@@ -553,9 +550,9 @@
 
     sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
 
-    sget-object v2, Lpi/a;->a:Lpi/a;
+    sget-object v2, Lti/a;->a:Lti/a;
 
-    iget-object v5, p0, Lmiuix/internal/widget/a;->u:Lpi/a;
+    iget-object v5, p0, Lmiuix/internal/widget/a;->u:Lti/a;
 
     const/16 v6, 0x1e
 
@@ -649,7 +646,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Landroidx/core/view/L;->e(Landroid/view/WindowManager$LayoutParams;)V
+    invoke-static {p1}, Landroidx/core/view/v;->e(Landroid/view/WindowManager$LayoutParams;)V
 
     if-ne v5, v2, :cond_a
 
@@ -665,7 +662,7 @@
     move-result-object p1
 
     :goto_6
-    invoke-static {}, Landroidx/core/view/G;->a()I
+    invoke-static {}, Landroidx/core/view/x;->a()I
 
     move-result v2
 
@@ -701,7 +698,7 @@
     invoke-virtual {v4, v5}, Landroid/view/Window;->clearFlags(I)V
 
     :cond_c
-    invoke-static {}, Landroidx/core/view/r;->a()I
+    invoke-static {}, Landroidx/core/view/h;->a()I
 
     move-result v2
 
@@ -896,13 +893,13 @@
 
     iget-object v4, p0, Lmiuix/internal/widget/a;->e:Landroid/view/View;
 
-    sget-boolean v0, Lwi/a;->b:Z
+    sget-boolean v0, LAi/a;->b:Z
 
     if-eqz v0, :cond_2
 
-    sget-object v0, Lpi/a;->b:Lpi/a;
+    sget-object v0, Lti/a;->b:Lti/a;
 
-    iget-object v2, p0, Lmiuix/internal/widget/a;->u:Lpi/a;
+    iget-object v2, p0, Lmiuix/internal/widget/a;->u:Lti/a;
 
     if-ne v2, v0, :cond_2
 
@@ -911,13 +908,13 @@
     :cond_2
     move v5, v1
 
-    iget-object v2, p0, Lmiuix/internal/widget/a;->I:LRh/b;
+    iget-object v2, p0, Lmiuix/internal/widget/a;->I:LVh/b;
 
     const/4 v6, 0x0
 
     iget-object v7, p0, Lmiuix/internal/widget/a;->V:Lmiuix/internal/widget/a$c;
 
-    invoke-virtual/range {v2 .. v7}, LRh/b;->b(Landroid/view/View;Landroid/view/View;ZZLmiuix/appcompat/app/AlertDialog$d;)V
+    invoke-virtual/range {v2 .. v7}, LVh/b;->b(Landroid/view/View;Landroid/view/View;ZZLmiuix/appcompat/app/AlertDialog$d;)V
 
     goto :goto_2
 
@@ -928,7 +925,7 @@
 
     iget-object p0, p0, Lmiuix/internal/widget/a;->a:Landroid/content/Context;
 
-    invoke-static {p0}, Lni/h;->d(Landroid/content/Context;)Z
+    invoke-static {p0}, Lri/h;->d(Landroid/content/Context;)Z
 
     move-result p0
 

@@ -214,13 +214,13 @@
 
     if-eqz p2, :cond_0
 
-    new-instance v1, Landroidx/core/app/JobIntentService$JobWorkEnqueuer;
+    new-instance p2, Landroidx/core/app/JobIntentService$JobWorkEnqueuer;
 
-    invoke-direct {v1, p0, p1, p3}, Landroidx/core/app/JobIntentService$JobWorkEnqueuer;-><init>(Landroid/content/Context;Landroid/content/ComponentName;I)V
+    invoke-direct {p2, p0, p1, p3}, Landroidx/core/app/JobIntentService$JobWorkEnqueuer;-><init>(Landroid/content/Context;Landroid/content/ComponentName;I)V
 
-    invoke-virtual {v0, p1, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-object p2
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -232,7 +232,6 @@
     throw p0
 
     :cond_1
-    :goto_0
     return-object v1
 .end method
 
@@ -285,9 +284,9 @@
     goto :goto_0
 
     :cond_1
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    monitor-exit v0
 
     return-object p0
 
@@ -429,7 +428,7 @@
 
     monitor-exit v0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -441,7 +440,6 @@
     throw p0
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -571,7 +569,7 @@
     :goto_0
     monitor-exit v0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit v0
@@ -581,7 +579,6 @@
     throw p0
 
     :cond_2
-    :goto_2
     return-void
 .end method
 

@@ -19,7 +19,7 @@
 
 
 # static fields
-.field public static final synthetic p0:I
+.field public static final synthetic o0:I
 
 
 # instance fields
@@ -39,53 +39,53 @@
 
 .field public final c:I
 
+.field public c0:F
+
 .field public final d:Z
 
-.field public d0:F
+.field public d0:Ljava/lang/String;
 
 .field public final e:F
 
-.field public e0:Ljava/lang/String;
+.field public final e0:F
 
 .field public final f:F
 
-.field public final f0:F
+.field public final f0:I
 
 .field public final g:F
 
-.field public final g0:I
+.field public g0:Landroid/animation/ObjectAnimator;
 
 .field public final h:I
 
-.field public h0:Landroid/animation/ObjectAnimator;
+.field public h0:Lcom/android/camera/ui/SeekBarCompat$c;
 
 .field public final i:F
 
-.field public i0:Lcom/android/camera/ui/SeekBarCompat$c;
+.field public final i0:LC/N;
 
 .field public final j:Landroid/graphics/Paint;
 
-.field public final j0:LG1/c;
+.field public j0:Z
 
 .field public final k:Landroid/graphics/RectF;
 
-.field public k0:Z
+.field public k0:I
 
 .field public final l:F
 
-.field public l0:I
+.field public l0:F
 
 .field public m:Lcom/android/camera/ui/SeekBarCompat$d;
 
-.field public m0:F
+.field public final m0:Lcom/android/camera/ui/SeekBarCompat$a;
 
 .field public final n:Landroid/graphics/Paint;
 
-.field public final n0:Lcom/android/camera/ui/SeekBarCompat$a;
+.field public final n0:Lcom/android/camera/ui/SeekBarCompat$b;
 
 .field public final o:Landroid/graphics/Paint;
-
-.field public final o0:Lcom/android/camera/ui/SeekBarCompat$b;
 
 .field public final p:Landroid/graphics/Paint;
 
@@ -128,15 +128,15 @@
 
     invoke-direct {v2, p0}, Lcom/android/camera/ui/SeekBarCompat$a;-><init>(Lcom/android/camera/ui/SeekBarCompat;)V
 
-    iput-object v2, p0, Lcom/android/camera/ui/SeekBarCompat;->n0:Lcom/android/camera/ui/SeekBarCompat$a;
+    iput-object v2, p0, Lcom/android/camera/ui/SeekBarCompat;->m0:Lcom/android/camera/ui/SeekBarCompat$a;
 
     new-instance v2, Lcom/android/camera/ui/SeekBarCompat$b;
 
     invoke-direct {v2, p0}, Lcom/android/camera/ui/SeekBarCompat$b;-><init>(Lcom/android/camera/ui/SeekBarCompat;)V
 
-    iput-object v2, p0, Lcom/android/camera/ui/SeekBarCompat;->o0:Lcom/android/camera/ui/SeekBarCompat$b;
+    iput-object v2, p0, Lcom/android/camera/ui/SeekBarCompat;->n0:Lcom/android/camera/ui/SeekBarCompat$b;
 
-    sget-object v2, LA/H3;->SliderBar:[I
+    sget-object v2, LC/g3;->SliderBar:[I
 
     invoke-virtual {p1, p2, v2}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -234,7 +234,7 @@
 
     invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p2
 
@@ -274,25 +274,25 @@
 
     move-result p2
 
-    iput p2, p0, Lcom/android/camera/ui/SeekBarCompat;->g0:I
+    iput p2, p0, Lcom/android/camera/ui/SeekBarCompat;->f0:I
 
     invoke-virtual {p1, v4}, Landroid/content/res/TypedArray;->getIndex(I)I
 
     move-result p2
 
-    iget v2, p0, Lcom/android/camera/ui/SeekBarCompat;->f0:F
+    iget v2, p0, Lcom/android/camera/ui/SeekBarCompat;->e0:F
 
     invoke-virtual {p1, p2, v2}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
     move-result p2
 
-    iput p2, p0, Lcom/android/camera/ui/SeekBarCompat;->f0:F
+    iput p2, p0, Lcom/android/camera/ui/SeekBarCompat;->e0:F
 
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
     const p1, 0x3fe8b439    # 1.818f
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
@@ -382,9 +382,9 @@
 
     iget-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
 
-    iget v3, p0, Lcom/android/camera/ui/SeekBarCompat;->f0:F
+    iget v3, p0, Lcom/android/camera/ui/SeekBarCompat;->e0:F
 
-    iget v5, p0, Lcom/android/camera/ui/SeekBarCompat;->g0:I
+    iget v5, p0, Lcom/android/camera/ui/SeekBarCompat;->f0:I
 
     invoke-virtual {p1, v3, v1, v1, v5}, Landroid/graphics/Paint;->setShadowLayer(FFFI)V
 
@@ -424,7 +424,7 @@
 
     const p1, 0x413451ec    # 11.27f
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
@@ -434,7 +434,7 @@
 
     const p1, 0x4188b852    # 17.09f
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
@@ -448,9 +448,9 @@
 
     iget-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->p:Landroid/graphics/Paint;
 
-    iget p2, p0, Lcom/android/camera/ui/SeekBarCompat;->f0:F
+    iget p2, p0, Lcom/android/camera/ui/SeekBarCompat;->e0:F
 
-    iget v3, p0, Lcom/android/camera/ui/SeekBarCompat;->g0:I
+    iget v3, p0, Lcom/android/camera/ui/SeekBarCompat;->f0:I
 
     invoke-virtual {p1, p2, v1, v1, v3}, Landroid/graphics/Paint;->setShadowLayer(FFFI)V
 
@@ -464,11 +464,11 @@
 
     iget-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->j:Landroid/graphics/Paint;
 
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
     const v3, 0x7f060b0e
 
-    invoke-virtual {p2, v3, v4}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v3, v4}, La0/d;->a(IZ)I
 
     move-result p2
 
@@ -496,9 +496,9 @@
 
     iget-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
 
-    iget p2, p0, Lcom/android/camera/ui/SeekBarCompat;->f0:F
+    iget p2, p0, Lcom/android/camera/ui/SeekBarCompat;->e0:F
 
-    iget v0, p0, Lcom/android/camera/ui/SeekBarCompat;->g0:I
+    iget v0, p0, Lcom/android/camera/ui/SeekBarCompat;->f0:I
 
     invoke-virtual {p1, p2, v1, v1, v0}, Landroid/graphics/Paint;->setShadowLayer(FFFI)V
 
@@ -518,19 +518,19 @@
 
     const p1, 0x400b9581    # 2.181f
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
     iput p1, p0, Lcom/android/camera/ui/SeekBarCompat;->c:I
 
-    new-instance p1, LG1/c;
+    new-instance p1, LC/N;
 
-    const/16 p2, 0x1b
+    const/16 p2, 0x16
 
-    invoke-direct {p1, p0, p2}, LG1/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LC/N;-><init>(Ljava/lang/Object;I)V
 
-    iput-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->j0:LG1/c;
+    iput-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->i0:LC/N;
 
     return-void
 .end method
@@ -560,7 +560,7 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->i0:Lcom/android/camera/ui/SeekBarCompat$c;
+    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->h0:Lcom/android/camera/ui/SeekBarCompat$c;
 
     if-eqz v0, :cond_0
 
@@ -571,7 +571,7 @@
 
     invoke-direct {v0, p0, p1}, Lcom/android/camera/ui/SeekBarCompat$c;-><init>(Lcom/android/camera/ui/SeekBarCompat;Ljava/lang/CharSequence;)V
 
-    iput-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->i0:Lcom/android/camera/ui/SeekBarCompat$c;
+    iput-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->h0:Lcom/android/camera/ui/SeekBarCompat$c;
 
     const-wide/16 v1, 0x1f4
 
@@ -595,7 +595,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->e0:Ljava/lang/String;
+    iput-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->d0:Ljava/lang/String;
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
@@ -616,7 +616,7 @@
     iget p1, p0, Lcom/android/camera/ui/SeekBarCompat;->r:F
 
     :goto_0
-    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->h0:Landroid/animation/ObjectAnimator;
+    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->g0:Landroid/animation/ObjectAnimator;
 
     if-eqz v0, :cond_1
 
@@ -626,12 +626,12 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->h0:Landroid/animation/ObjectAnimator;
+    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->g0:Landroid/animation/ObjectAnimator;
 
     invoke-virtual {v0}, Landroid/animation/ObjectAnimator;->cancel()V
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->o0:Lcom/android/camera/ui/SeekBarCompat$b;
+    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->n0:Lcom/android/camera/ui/SeekBarCompat$b;
 
     iget v1, p0, Lcom/android/camera/ui/SeekBarCompat;->t:F
 
@@ -651,7 +651,7 @@
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->h0:Landroid/animation/ObjectAnimator;
+    iput-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->g0:Landroid/animation/ObjectAnimator;
 
     new-instance v0, Lmiuix/animation/utils/EaseManager$SpringInterpolator;
 
@@ -671,13 +671,13 @@
 
     invoke-virtual {p1, v0}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    iget-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->h0:Landroid/animation/ObjectAnimator;
+    iget-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->g0:Landroid/animation/ObjectAnimator;
 
     const-wide/16 v0, 0x12c
 
     invoke-virtual {p1, v0, v1}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
 
-    iget-object p0, p0, Lcom/android/camera/ui/SeekBarCompat;->h0:Landroid/animation/ObjectAnimator;
+    iget-object p0, p0, Lcom/android/camera/ui/SeekBarCompat;->g0:Landroid/animation/ObjectAnimator;
 
     invoke-virtual {p0}, Landroid/animation/ObjectAnimator;->start()V
 
@@ -705,7 +705,7 @@
 
     move-result v1
 
-    iget-object v3, p0, Lcom/android/camera/ui/SeekBarCompat;->n0:Lcom/android/camera/ui/SeekBarCompat$a;
+    iget-object v3, p0, Lcom/android/camera/ui/SeekBarCompat;->m0:Lcom/android/camera/ui/SeekBarCompat$a;
 
     if-nez v1, :cond_0
 
@@ -755,7 +755,7 @@
 
     invoke-interface {p0, p1}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/ui/SeekBarCompat;->H:Lmiuix/animation/IFolme;
@@ -776,7 +776,6 @@
 
     invoke-interface {p0, p1}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    :goto_0
     return-void
 .end method
 
@@ -838,14 +837,14 @@
 
     invoke-super {p0}, Landroid/view/View;->onDetachedFromWindow()V
 
-    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->i0:Lcom/android/camera/ui/SeekBarCompat$c;
+    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->h0:Lcom/android/camera/ui/SeekBarCompat$c;
 
     if-eqz v0, :cond_0
 
     invoke-virtual {p0, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->j0:LG1/c;
+    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->i0:LC/N;
 
     if-eqz v0, :cond_1
 
@@ -856,319 +855,319 @@
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 16
+    .locals 18
 
     move-object/from16 v0, p0
 
-    move-object/from16 v9, p1
+    move-object/from16 v1, p1
 
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->Q:I
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->Q:I
 
-    const/4 v2, 0x3
+    const/4 v3, 0x3
 
-    const/4 v10, 0x0
+    const/4 v9, 0x0
 
-    const/high16 v11, 0x40000000    # 2.0f
+    const/high16 v10, 0x40000000    # 2.0f
 
-    if-ne v2, v1, :cond_4
+    if-ne v3, v2, :cond_4
 
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->e0:Ljava/lang/String;
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->d0:Ljava/lang/String;
 
-    if-eqz v1, :cond_4
+    if-eqz v2, :cond_4
 
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
 
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+    invoke-virtual {v2}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
 
-    move-result-object v1
+    move-result-object v2
 
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->d0:F
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->c0:F
 
-    cmpl-float v3, v2, v10
+    cmpl-float v4, v3, v9
 
-    if-nez v3, :cond_0
+    if-nez v4, :cond_0
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
-
-    move-result v2
-
-    div-int/lit8 v2, v2, 0x2
-
-    int-to-float v2, v2
-
-    goto :goto_0
-
-    :cond_0
-    iget-boolean v3, v0, Lcom/android/camera/ui/SeekBarCompat;->d:Z
-
-    if-eqz v3, :cond_1
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
-
-    move-result v2
-
-    int-to-float v2, v2
-
-    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->d0:F
-
-    sub-float/2addr v2, v3
-
-    :cond_1
-    :goto_0
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->M:I
-
-    if-eqz v3, :cond_3
-
-    const/16 v4, 0xb4
-
-    if-ne v3, v4, :cond_2
-
-    goto :goto_1
-
-    :cond_2
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v3
-
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
-
-    sub-int/2addr v3, v4
-
-    int-to-float v3, v3
-
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->f:F
-
-    sub-float/2addr v3, v4
-
-    iget-object v4, v0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
-
-    iget-object v5, v0, Lcom/android/camera/ui/SeekBarCompat;->e0:Ljava/lang/String;
-
-    invoke-virtual {v4, v5}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result v4
-
-    sub-float/2addr v3, v4
-
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->M:I
-
-    int-to-float v4, v4
-
-    iget-object v5, v0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
-
-    iget-object v6, v0, Lcom/android/camera/ui/SeekBarCompat;->e0:Ljava/lang/String;
-
-    invoke-virtual {v5, v6}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result v5
-
-    div-float/2addr v5, v11
-
-    add-float/2addr v5, v3
-
-    invoke-virtual {v9, v4, v2, v5}, Landroid/graphics/Canvas;->rotate(FFF)V
-
-    iget-object v4, v0, Lcom/android/camera/ui/SeekBarCompat;->e0:Ljava/lang/String;
-
-    iget-object v5, v0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
-
-    invoke-virtual {v5, v4}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result v5
-
-    div-float/2addr v5, v11
-
-    add-float/2addr v5, v3
-
-    iget v3, v1, Landroid/graphics/Paint$FontMetricsInt;->descent:I
-
-    iget v1, v1, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
-    sub-int/2addr v3, v1
 
     div-int/lit8 v3, v3, 0x2
 
     int-to-float v3, v3
 
-    sub-float/2addr v5, v3
+    goto :goto_0
 
-    int-to-float v1, v1
+    :cond_0
+    iget-boolean v4, v0, Lcom/android/camera/ui/SeekBarCompat;->d:Z
 
-    sub-float/2addr v5, v1
+    if-eqz v4, :cond_1
 
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
-
-    invoke-virtual {v9, v4, v2, v5, v1}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    goto :goto_2
-
-    :cond_3
-    :goto_1
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v3
 
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
-
-    sub-int/2addr v3, v4
-
     int-to-float v3, v3
 
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->g:F
+    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->c0:F
 
     sub-float/2addr v3, v4
 
-    iget v4, v1, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+    :cond_1
+    :goto_0
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
 
-    iget v5, v1, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->M:I
+
+    if-eqz v4, :cond_3
+
+    const/16 v5, 0xb4
+
+    if-ne v4, v5, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    move-result v4
+
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
 
     sub-int/2addr v4, v5
 
-    int-to-float v5, v4
+    int-to-float v4, v4
 
-    sub-float/2addr v3, v5
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->f:F
+
+    sub-float/2addr v4, v5
+
+    iget-object v5, v0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
+
+    iget-object v6, v0, Lcom/android/camera/ui/SeekBarCompat;->d0:Ljava/lang/String;
+
+    invoke-virtual {v5, v6}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v5
+
+    sub-float/2addr v4, v5
 
     iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->M:I
 
     int-to-float v5, v5
 
+    iget-object v6, v0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
+
+    iget-object v7, v0, Lcom/android/camera/ui/SeekBarCompat;->d0:Ljava/lang/String;
+
+    invoke-virtual {v6, v7}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v6
+
+    div-float/2addr v6, v10
+
+    add-float/2addr v6, v4
+
+    invoke-virtual {v1, v5, v3, v6}, Landroid/graphics/Canvas;->rotate(FFF)V
+
+    iget-object v5, v0, Lcom/android/camera/ui/SeekBarCompat;->d0:Ljava/lang/String;
+
+    iget-object v6, v0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
+
+    invoke-virtual {v6, v5}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v6
+
+    div-float/2addr v6, v10
+
+    add-float/2addr v6, v4
+
+    iget v4, v2, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    iget v2, v2, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    sub-int/2addr v4, v2
+
     div-int/lit8 v4, v4, 0x2
 
     int-to-float v4, v4
 
-    add-float/2addr v4, v3
-
-    invoke-virtual {v9, v5, v2, v4}, Landroid/graphics/Canvas;->rotate(FFF)V
-
-    iget-object v4, v0, Lcom/android/camera/ui/SeekBarCompat;->e0:Ljava/lang/String;
-
-    iget v1, v1, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
-    int-to-float v1, v1
-
-    sub-float/2addr v3, v1
-
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
-
-    invoke-virtual {v9, v4, v2, v3, v1}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    :goto_2
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
-
-    :cond_4
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
-
-    move-result v1
-
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
-
-    div-int/lit8 v2, v2, 0x2
-
-    sub-int v8, v1, v2
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
-
-    cmpl-float v1, v1, v10
-
-    if-nez v1, :cond_5
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
-
-    move-result v1
-
-    int-to-float v1, v1
-
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
-
-    mul-float/2addr v2, v11
-
-    sub-float/2addr v1, v2
-
-    iput v1, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
-
-    :cond_5
-    iget-boolean v1, v0, Lcom/android/camera/ui/SeekBarCompat;->A:Z
-
-    if-eqz v1, :cond_6
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->x:F
-
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
+    sub-float/2addr v6, v4
 
     int-to-float v2, v2
 
-    add-float/2addr v1, v2
+    sub-float/2addr v6, v2
+
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
+
+    invoke-virtual {v1, v5, v3, v6, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    goto :goto_2
+
+    :cond_3
+    :goto_1
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    move-result v4
+
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
+
+    sub-int/2addr v4, v5
+
+    int-to-float v4, v4
+
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->g:F
+
+    sub-float/2addr v4, v5
+
+    iget v5, v2, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    iget v6, v2, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    sub-int/2addr v5, v6
+
+    int-to-float v6, v5
+
+    sub-float/2addr v4, v6
+
+    iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->M:I
+
+    int-to-float v6, v6
+
+    div-int/lit8 v5, v5, 0x2
+
+    int-to-float v5, v5
+
+    add-float/2addr v5, v4
+
+    invoke-virtual {v1, v6, v3, v5}, Landroid/graphics/Canvas;->rotate(FFF)V
+
+    iget-object v5, v0, Lcom/android/camera/ui/SeekBarCompat;->d0:Ljava/lang/String;
+
+    iget v2, v2, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    int-to-float v2, v2
+
+    sub-float/2addr v4, v2
+
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->b:Landroid/text/TextPaint;
+
+    invoke-virtual {v1, v5, v3, v4, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    :goto_2
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
+
+    :cond_4
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    move-result v2
+
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
+
+    div-int/lit8 v3, v3, 0x2
+
+    sub-int v8, v2, v3
+
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+
+    cmpl-float v2, v2, v9
+
+    if-nez v2, :cond_5
+
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
+
+    mul-float/2addr v3, v10
+
+    sub-float/2addr v2, v3
+
+    iput v2, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+
+    :cond_5
+    iget-boolean v2, v0, Lcom/android/camera/ui/SeekBarCompat;->A:Z
+
+    if-eqz v2, :cond_6
+
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->x:F
+
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
+
+    int-to-float v3, v3
+
+    add-float/2addr v2, v3
 
     :goto_3
-    move v12, v1
+    move v11, v2
 
     goto :goto_4
 
     :cond_6
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->x:F
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->x:F
 
     goto :goto_3
 
     :goto_4
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
 
-    iget-boolean v2, v0, Lcom/android/camera/ui/SeekBarCompat;->d:Z
+    iget-boolean v3, v0, Lcom/android/camera/ui/SeekBarCompat;->d:Z
 
-    if-eqz v2, :cond_7
+    if-eqz v3, :cond_7
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
-    move-result v2
+    move-result v3
 
-    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
+    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
 
-    sub-int/2addr v2, v3
+    sub-int/2addr v3, v4
 
     goto :goto_5
 
     :cond_7
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
 
     :goto_5
-    int-to-float v2, v2
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v3
-
     int-to-float v3, v3
 
-    div-float/2addr v2, v3
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
-    mul-float/2addr v2, v1
+    move-result v4
 
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
+    int-to-float v4, v4
 
-    add-float v13, v2, v1
+    div-float/2addr v3, v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    mul-float/2addr v3, v2
 
-    move-result v1
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
 
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
+    add-float v12, v3, v2
 
-    sub-int/2addr v1, v2
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
-    int-to-float v3, v1
+    move-result v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
 
-    move-result v1
+    sub-int/2addr v2, v3
 
-    int-to-float v4, v1
+    int-to-float v3, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
-    move-result v1
+    move-result v2
 
-    int-to-float v5, v1
+    int-to-float v4, v2
+
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    move-result v2
+
+    int-to-float v5, v2
 
     const/16 v7, 0x1f
 
@@ -1176,11 +1175,9 @@
 
     const/4 v6, 0x0
 
-    move-object/from16 v1, p1
-
     invoke-virtual/range {v1 .. v7}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;I)I
 
-    move-result v14
+    move-result v13
 
     iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
 
@@ -1194,17 +1191,17 @@
 
     move-result v2
 
-    div-float/2addr v2, v11
+    div-float/2addr v2, v10
 
     sub-float v2, v1, v2
 
-    int-to-float v15, v8
+    int-to-float v14, v8
 
     iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->u:F
 
-    div-float/2addr v1, v11
+    div-float/2addr v1, v10
 
-    sub-float v1, v15, v1
+    sub-float v1, v14, v1
 
     iget-object v3, v0, Lcom/android/camera/ui/SeekBarCompat;->n:Landroid/graphics/Paint;
 
@@ -1212,11 +1209,11 @@
 
     move-result v3
 
-    div-float/2addr v3, v11
+    div-float/2addr v3, v10
 
     sub-float v3, v1, v3
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
@@ -1234,7 +1231,7 @@
 
     move-result v5
 
-    div-float/2addr v5, v11
+    div-float/2addr v5, v10
 
     sub-float/2addr v4, v5
 
@@ -1242,9 +1239,9 @@
 
     iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->u:F
 
-    div-float/2addr v1, v11
+    div-float/2addr v1, v10
 
-    add-float/2addr v1, v15
+    add-float/2addr v1, v14
 
     iget-object v5, v0, Lcom/android/camera/ui/SeekBarCompat;->n:Landroid/graphics/Paint;
 
@@ -1252,7 +1249,7 @@
 
     move-result v5
 
-    div-float/2addr v5, v11
+    div-float/2addr v5, v10
 
     add-float/2addr v5, v1
 
@@ -1274,11 +1271,11 @@
 
     iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->u:F
 
-    div-float/2addr v1, v11
+    div-float/2addr v1, v10
 
-    sub-float v3, v15, v1
+    sub-float v3, v14, v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
@@ -1294,9 +1291,9 @@
 
     iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->u:F
 
-    div-float/2addr v1, v11
+    div-float/2addr v1, v10
 
-    add-float v5, v1, v15
+    add-float v5, v1, v14
 
     iget-object v8, v0, Lcom/android/camera/ui/SeekBarCompat;->q:Landroid/graphics/Paint;
 
@@ -1304,619 +1301,304 @@
 
     invoke-virtual/range {v1 .. v8}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
-    iget-boolean v1, v0, Lcom/android/camera/ui/SeekBarCompat;->d:Z
+    iget-boolean v2, v0, Lcom/android/camera/ui/SeekBarCompat;->d:Z
 
-    const/4 v2, 0x1
+    const/4 v3, 0x1
 
-    const v3, 0x7f060b0e
+    const v4, 0x7f060b0e
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
-    const-string v5, "current progress:"
+    const-string v6, "current progress:"
 
-    const-string v6, "SeekBarCompat"
+    const-string v7, "SeekBarCompat"
 
-    const/4 v8, -0x1
+    const/4 v15, -0x1
 
-    if-eqz v1, :cond_f
+    if-eqz v2, :cond_f
 
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    const/high16 v16, 0x3f800000    # 1.0f
 
-    move-result v7
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
-    int-to-float v7, v7
+    move-result v8
+
+    int-to-float v8, v8
+
+    move/from16 v17, v10
 
     iget v10, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
 
-    sub-float/2addr v7, v10
+    sub-float/2addr v8, v10
 
     iget v10, v0, Lcom/android/camera/ui/SeekBarCompat;->r:F
 
-    add-float/2addr v7, v10
+    add-float/2addr v8, v10
 
-    iput v7, v1, Landroid/graphics/RectF;->left:F
+    iput v8, v2, Landroid/graphics/RectF;->left:F
 
-    iget-boolean v1, v0, Lcom/android/camera/ui/SeekBarCompat;->A:Z
+    iget-boolean v2, v0, Lcom/android/camera/ui/SeekBarCompat;->A:Z
 
-    if-eqz v1, :cond_a
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
-
-    int-to-float v1, v1
-
-    cmpg-float v2, v12, v1
-
-    if-gtz v2, :cond_8
-
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
-
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->l:F
-
-    add-float/2addr v2, v13
-
-    iput v2, v1, Landroid/graphics/RectF;->left:F
-
-    goto :goto_6
-
-    :cond_8
-    cmpl-float v1, v12, v1
-
-    if-lez v1, :cond_9
-
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
-
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->l:F
-
-    sub-float v2, v13, v2
-
-    iput v2, v1, Landroid/graphics/RectF;->left:F
-
-    :cond_9
-    :goto_6
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
-
-    invoke-virtual {v1, v8}, Landroid/graphics/Paint;->setColor(I)V
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v1, v12}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    new-array v2, v4, [Ljava/lang/Object;
-
-    invoke-static {v6, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    goto :goto_7
-
-    :cond_a
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
-
-    int-to-float v1, v1
-
-    cmpg-float v1, v12, v1
-
-    if-gtz v1, :cond_b
-
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
-
-    invoke-virtual {v1, v8}, Landroid/graphics/Paint;->setColor(I)V
-
-    goto :goto_7
-
-    :cond_b
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
-
-    sget-object v4, LY/d;->c:LY/d;
-
-    invoke-virtual {v4, v3, v2}, LY/d;->a(IZ)I
-
-    move-result v2
-
-    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setColor(I)V
-
-    :goto_7
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
-
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v3
-
-    int-to-float v3, v3
-
-    sub-float/2addr v3, v12
-
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
-
-    mul-float/2addr v3, v4
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v4
-
-    int-to-float v4, v4
-
-    div-float/2addr v3, v4
-
-    add-float/2addr v3, v2
-
-    iput v3, v1, Landroid/graphics/RectF;->right:F
-
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
-
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->u:F
-
-    div-float/2addr v2, v11
-
-    sub-float v3, v15, v2
-
-    iput v3, v1, Landroid/graphics/RectF;->top:F
-
-    add-float/2addr v2, v15
-
-    iput v2, v1, Landroid/graphics/RectF;->bottom:F
-
-    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->j:Landroid/graphics/Paint;
-
-    const/4 v3, 0x0
-
-    invoke-virtual {v9, v1, v3, v3, v2}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
-
-    if-eqz v1, :cond_c
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->l:F
-
-    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
-
-    invoke-virtual {v9, v13, v15, v1, v2}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
-    :cond_c
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->C:Landroid/graphics/Rect;
-
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
-
-    float-to-double v2, v2
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v4
-
-    int-to-float v4, v4
-
-    sub-float/2addr v4, v12
-
-    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
-
-    mul-float/2addr v4, v5
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v5
-
-    int-to-float v5, v5
-
-    div-float/2addr v4, v5
-
-    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
-
-    sub-float/2addr v4, v5
-
-    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->c:I
-
-    int-to-float v5, v5
-
-    sub-float/2addr v4, v5
-
-    float-to-double v4, v4
-
-    invoke-static {v4, v5}, Ljava/lang/Math;->floor(D)D
-
-    move-result-wide v4
-
-    add-double/2addr v4, v2
-
-    double-to-int v2, v4
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
-
-    move-result v3
-
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
-
-    sub-int/2addr v3, v4
-
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
-
-    float-to-double v4, v4
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v6
-
-    int-to-float v6, v6
-
-    sub-float/2addr v6, v12
-
-    iget v7, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
-
-    mul-float/2addr v6, v7
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v7
-
-    int-to-float v7, v7
-
-    div-float/2addr v6, v7
-
-    iget v7, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
-
-    add-float/2addr v6, v7
-
-    iget v7, v0, Lcom/android/camera/ui/SeekBarCompat;->c:I
-
-    int-to-float v7, v7
-
-    add-float/2addr v6, v7
-
-    float-to-double v6, v6
-
-    invoke-static {v6, v7}, Ljava/lang/Math;->ceil(D)D
-
-    move-result-wide v6
-
-    add-double/2addr v6, v4
-
-    double-to-int v4, v6
-
-    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
-
-    invoke-virtual {v1, v2, v3, v4, v5}, Landroid/graphics/Rect;->set(IIII)V
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
-
-    float-to-double v1, v1
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v3
-
-    int-to-float v3, v3
-
-    sub-float/2addr v3, v12
-
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
-
-    mul-float/2addr v3, v4
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v4
-
-    int-to-float v4, v4
-
-    div-float/2addr v3, v4
-
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
-
-    sub-float/2addr v3, v4
-
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->c:I
-
-    int-to-float v4, v4
-
-    sub-float/2addr v3, v4
-
-    float-to-double v3, v3
-
-    invoke-static {v3, v4}, Ljava/lang/Math;->floor(D)D
-
-    move-result-wide v3
-
-    add-double/2addr v3, v1
-
-    double-to-int v1, v3
-
-    int-to-float v2, v1
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
-
-    sub-float v3, v15, v1
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
-
-    float-to-double v4, v1
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v1
-
-    int-to-float v1, v1
-
-    sub-float/2addr v1, v12
-
-    iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
-
-    mul-float/2addr v1, v6
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v6
-
-    int-to-float v6, v6
-
-    div-float/2addr v1, v6
-
-    iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
-
-    add-float/2addr v1, v6
-
-    iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->c:I
-
-    int-to-float v6, v6
-
-    add-float/2addr v1, v6
-
-    float-to-double v6, v1
-
-    invoke-static {v6, v7}, Ljava/lang/Math;->ceil(D)D
-
-    move-result-wide v6
-
-    add-double/2addr v6, v4
-
-    double-to-int v1, v6
-
-    int-to-float v4, v1
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
-
-    add-float v5, v15, v1
-
-    iget-object v6, v0, Lcom/android/camera/ui/SeekBarCompat;->a:Landroid/graphics/Paint;
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v2
-
-    int-to-float v2, v2
-
-    sub-float/2addr v2, v12
-
-    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
-
-    mul-float/2addr v2, v3
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v3
-
-    int-to-float v3, v3
-
-    div-float/2addr v2, v3
-
-    add-float/2addr v2, v1
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMin()I
-
-    move-result v1
-
-    int-to-float v1, v1
-
-    cmpl-float v1, v12, v1
-
-    if-nez v1, :cond_d
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    sub-float/2addr v2, v1
-
-    goto :goto_8
-
-    :cond_d
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
-
-    move-result v3
-
-    int-to-float v3, v3
-
-    cmpl-float v3, v12, v3
-
-    if-nez v3, :cond_e
-
-    add-float/2addr v2, v1
-
-    :cond_e
-    :goto_8
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
-
-    iget-object v3, v0, Lcom/android/camera/ui/SeekBarCompat;->p:Landroid/graphics/Paint;
-
-    invoke-virtual {v3}, Landroid/graphics/Paint;->getStrokeWidth()F
-
-    move-result v3
-
-    div-float/2addr v3, v11
-
-    sub-float/2addr v1, v3
-
-    iget-object v0, v0, Lcom/android/camera/ui/SeekBarCompat;->p:Landroid/graphics/Paint;
-
-    invoke-virtual {v9, v2, v15, v1, v0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
-    goto/16 :goto_c
-
-    :cond_f
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
-
-    iget v7, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
-
-    iget v10, v0, Lcom/android/camera/ui/SeekBarCompat;->r:F
-
-    sub-float/2addr v7, v10
-
-    iput v7, v1, Landroid/graphics/RectF;->left:F
-
-    iget-boolean v7, v0, Lcom/android/camera/ui/SeekBarCompat;->A:Z
-
-    if-eqz v7, :cond_12
+    if-eqz v2, :cond_a
 
     iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
 
     int-to-float v2, v2
 
-    cmpg-float v3, v12, v2
+    cmpg-float v3, v11, v2
 
-    if-gtz v3, :cond_10
+    if-gtz v3, :cond_8
 
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->l:F
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
 
-    sub-float v2, v13, v2
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->l:F
 
-    iput v2, v1, Landroid/graphics/RectF;->left:F
+    add-float/2addr v3, v12
 
-    goto :goto_9
+    iput v3, v2, Landroid/graphics/RectF;->left:F
 
-    :cond_10
-    cmpl-float v2, v12, v2
+    goto :goto_6
 
-    if-lez v2, :cond_11
+    :cond_8
+    cmpl-float v2, v11, v2
 
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->l:F
+    if-lez v2, :cond_9
 
-    add-float/2addr v2, v13
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
 
-    iput v2, v1, Landroid/graphics/RectF;->left:F
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->l:F
 
-    :cond_11
-    :goto_9
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
+    sub-float v3, v12, v3
 
-    invoke-virtual {v1, v8}, Landroid/graphics/Paint;->setColor(I)V
+    iput v3, v2, Landroid/graphics/RectF;->left:F
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    :cond_9
+    :goto_6
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
 
-    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v2, v15}, Landroid/graphics/Paint;->setColor(I)V
 
-    invoke-virtual {v1, v12}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-direct {v2, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move-result-object v1
+    invoke-virtual {v2, v11}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    new-array v2, v4, [Ljava/lang/Object;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-static {v6, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    move-result-object v2
 
-    goto :goto_a
+    new-array v3, v5, [Ljava/lang/Object;
 
-    :cond_12
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
+    invoke-static {v7, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    int-to-float v1, v1
+    goto :goto_7
 
-    cmpg-float v1, v12, v1
+    :cond_a
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
 
-    if-gtz v1, :cond_13
+    int-to-float v2, v2
 
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
+    cmpg-float v2, v11, v2
 
-    invoke-virtual {v1, v8}, Landroid/graphics/Paint;->setColor(I)V
+    if-gtz v2, :cond_b
 
-    goto :goto_a
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
 
-    :cond_13
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
+    invoke-virtual {v2, v15}, Landroid/graphics/Paint;->setColor(I)V
 
-    sget-object v4, LY/d;->c:LY/d;
+    goto :goto_7
 
-    invoke-virtual {v4, v3, v2}, LY/d;->a(IZ)I
+    :cond_b
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
 
-    move-result v2
+    sget-object v5, La0/d;->c:La0/d;
 
-    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v5, v4, v3}, La0/d;->a(IZ)I
 
-    :goto_a
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
+    move-result v3
 
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+    :goto_7
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
 
-    mul-float/2addr v3, v12
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
     move-result v4
 
     int-to-float v4, v4
 
-    div-float/2addr v3, v4
+    sub-float/2addr v4, v11
 
-    add-float/2addr v3, v2
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
 
-    iput v3, v1, Landroid/graphics/RectF;->right:F
+    mul-float/2addr v4, v5
 
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->u:F
+    move-result v5
 
-    div-float/2addr v2, v11
+    int-to-float v5, v5
 
-    sub-float v3, v15, v2
+    div-float/2addr v4, v5
 
-    iput v3, v1, Landroid/graphics/RectF;->top:F
+    add-float/2addr v4, v3
 
-    add-float/2addr v2, v15
+    iput v4, v2, Landroid/graphics/RectF;->right:F
 
-    iput v2, v1, Landroid/graphics/RectF;->bottom:F
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
 
-    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->j:Landroid/graphics/Paint;
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->u:F
 
-    const/4 v3, 0x0
+    div-float v3, v3, v17
 
-    invoke-virtual {v9, v1, v3, v3, v2}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+    sub-float v4, v14, v3
 
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
+    iput v4, v2, Landroid/graphics/RectF;->top:F
 
-    if-eqz v1, :cond_14
+    add-float/2addr v3, v14
 
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->l:F
+    iput v3, v2, Landroid/graphics/RectF;->bottom:F
 
-    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
+    iget-object v3, v0, Lcom/android/camera/ui/SeekBarCompat;->j:Landroid/graphics/Paint;
 
-    invoke-virtual {v9, v13, v15, v1, v2}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v1, v2, v9, v9, v3}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
 
-    :cond_14
-    iget-object v1, v0, Lcom/android/camera/ui/SeekBarCompat;->C:Landroid/graphics/Rect;
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
+
+    if-eqz v2, :cond_c
+
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->l:F
+
+    iget-object v3, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, v12, v14, v2, v3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    :cond_c
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->C:Landroid/graphics/Rect;
+
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
+
+    float-to-double v3, v3
+
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    sub-float/2addr v5, v11
+
+    iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+
+    mul-float/2addr v5, v6
+
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
+
+    move-result v6
+
+    int-to-float v6, v6
+
+    div-float/2addr v5, v6
+
+    iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
+
+    sub-float/2addr v5, v6
+
+    iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->c:I
+
+    int-to-float v6, v6
+
+    sub-float/2addr v5, v6
+
+    float-to-double v5, v5
+
+    invoke-static {v5, v6}, Ljava/lang/Math;->floor(D)D
+
+    move-result-wide v5
+
+    add-double/2addr v5, v3
+
+    double-to-int v3, v5
+
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    move-result v4
+
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
+
+    sub-int/2addr v4, v5
+
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
+
+    float-to-double v5, v5
+
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
+
+    move-result v7
+
+    int-to-float v7, v7
+
+    sub-float/2addr v7, v11
+
+    iget v8, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+
+    mul-float/2addr v7, v8
+
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
+
+    move-result v8
+
+    int-to-float v8, v8
+
+    div-float/2addr v7, v8
+
+    iget v8, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
+
+    add-float/2addr v7, v8
+
+    iget v8, v0, Lcom/android/camera/ui/SeekBarCompat;->c:I
+
+    int-to-float v8, v8
+
+    add-float/2addr v7, v8
+
+    float-to-double v7, v7
+
+    invoke-static {v7, v8}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v7
+
+    add-double/2addr v7, v5
+
+    double-to-int v5, v7
+
+    iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
+
+    invoke-virtual {v2, v3, v4, v5, v6}, Landroid/graphics/Rect;->set(IIII)V
 
     iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
 
     float-to-double v2, v2
 
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
-    mul-float/2addr v4, v12
+    move-result v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
+    int-to-float v4, v4
+
+    sub-float/2addr v4, v11
+
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+
+    mul-float/2addr v4, v5
+
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
     move-result v5
 
@@ -1944,23 +1626,29 @@
 
     double-to-int v2, v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    int-to-float v2, v2
 
-    move-result v3
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
 
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
-
-    sub-int/2addr v3, v4
+    sub-float v3, v14, v3
 
     iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
 
     float-to-double v4, v4
 
-    iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
-    mul-float/2addr v6, v12
+    move-result v6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
+    int-to-float v6, v6
+
+    sub-float/2addr v6, v11
+
+    iget v7, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+
+    mul-float/2addr v6, v7
+
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
     move-result v7
 
@@ -1988,19 +1676,31 @@
 
     double-to-int v4, v6
 
-    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
+    int-to-float v4, v4
 
-    invoke-virtual {v1, v2, v3, v4, v5}, Landroid/graphics/Rect;->set(IIII)V
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
 
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
+    add-float/2addr v5, v14
 
-    float-to-double v1, v1
+    iget-object v6, v0, Lcom/android/camera/ui/SeekBarCompat;->a:Landroid/graphics/Paint;
 
-    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    mul-float/2addr v3, v12
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
+
+    move-result v3
+
+    int-to-float v3, v3
+
+    sub-float/2addr v3, v11
+
+    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+
+    mul-float/2addr v3, v4
+
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
     move-result v4
 
@@ -2008,59 +1708,354 @@
 
     div-float/2addr v3, v4
 
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
+    add-float/2addr v3, v2
 
-    sub-float/2addr v3, v4
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMin()I
 
-    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->c:I
+    move-result v2
 
-    int-to-float v4, v4
+    int-to-float v2, v2
 
-    sub-float/2addr v3, v4
+    cmpl-float v2, v11, v2
+
+    if-nez v2, :cond_d
+
+    sub-float v3, v3, v16
+
+    goto :goto_8
+
+    :cond_d
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    cmpl-float v2, v11, v2
+
+    if-nez v2, :cond_e
+
+    add-float v3, v3, v16
+
+    :cond_e
+    :goto_8
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
+
+    iget-object v4, v0, Lcom/android/camera/ui/SeekBarCompat;->p:Landroid/graphics/Paint;
+
+    invoke-virtual {v4}, Landroid/graphics/Paint;->getStrokeWidth()F
+
+    move-result v4
+
+    div-float v4, v4, v17
+
+    sub-float/2addr v2, v4
+
+    iget-object v0, v0, Lcom/android/camera/ui/SeekBarCompat;->p:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, v3, v14, v2, v0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    goto/16 :goto_c
+
+    :cond_f
+    move/from16 v17, v10
+
+    const/high16 v16, 0x3f800000    # 1.0f
+
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
+
+    iget v8, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
+
+    iget v10, v0, Lcom/android/camera/ui/SeekBarCompat;->r:F
+
+    sub-float/2addr v8, v10
+
+    iput v8, v2, Landroid/graphics/RectF;->left:F
+
+    iget-boolean v8, v0, Lcom/android/camera/ui/SeekBarCompat;->A:Z
+
+    if-eqz v8, :cond_12
+
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
+
+    int-to-float v3, v3
+
+    cmpg-float v4, v11, v3
+
+    if-gtz v4, :cond_10
+
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->l:F
+
+    sub-float v3, v12, v3
+
+    iput v3, v2, Landroid/graphics/RectF;->left:F
+
+    goto :goto_9
+
+    :cond_10
+    cmpl-float v3, v11, v3
+
+    if-lez v3, :cond_11
+
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->l:F
+
+    add-float/2addr v3, v12
+
+    iput v3, v2, Landroid/graphics/RectF;->left:F
+
+    :cond_11
+    :goto_9
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
+
+    invoke-virtual {v2, v15}, Landroid/graphics/Paint;->setColor(I)V
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2, v11}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    new-array v3, v5, [Ljava/lang/Object;
+
+    invoke-static {v7, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    goto :goto_a
+
+    :cond_12
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
+
+    int-to-float v2, v2
+
+    cmpg-float v2, v11, v2
+
+    if-gtz v2, :cond_13
+
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
+
+    invoke-virtual {v2, v15}, Landroid/graphics/Paint;->setColor(I)V
+
+    goto :goto_a
+
+    :cond_13
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
+
+    sget-object v5, La0/d;->c:La0/d;
+
+    invoke-virtual {v5, v4, v3}, La0/d;->a(IZ)I
+
+    move-result v3
+
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
+
+    :goto_a
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
+
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
+
+    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+
+    mul-float/2addr v4, v11
+
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    div-float/2addr v4, v5
+
+    add-float/2addr v4, v3
+
+    iput v4, v2, Landroid/graphics/RectF;->right:F
+
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->k:Landroid/graphics/RectF;
+
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->u:F
+
+    div-float v3, v3, v17
+
+    sub-float v4, v14, v3
+
+    iput v4, v2, Landroid/graphics/RectF;->top:F
+
+    add-float/2addr v3, v14
+
+    iput v3, v2, Landroid/graphics/RectF;->bottom:F
+
+    iget-object v3, v0, Lcom/android/camera/ui/SeekBarCompat;->j:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, v2, v9, v9, v3}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->y:I
+
+    if-eqz v2, :cond_14
+
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->l:F
+
+    iget-object v3, v0, Lcom/android/camera/ui/SeekBarCompat;->o:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, v12, v14, v2, v3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    :cond_14
+    iget-object v2, v0, Lcom/android/camera/ui/SeekBarCompat;->C:Landroid/graphics/Rect;
+
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
 
     float-to-double v3, v3
 
-    invoke-static {v3, v4}, Ljava/lang/Math;->floor(D)D
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
 
-    move-result-wide v3
+    mul-float/2addr v5, v11
 
-    add-double/2addr v3, v1
-
-    double-to-int v1, v3
-
-    int-to-float v2, v1
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
-
-    sub-float v3, v15, v1
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
-
-    float-to-double v4, v1
-
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
-
-    mul-float/2addr v1, v12
-
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
     move-result v6
 
     int-to-float v6, v6
 
-    div-float/2addr v1, v6
+    div-float/2addr v5, v6
 
     iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
 
-    add-float/2addr v1, v6
+    sub-float/2addr v5, v6
 
     iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->c:I
 
     int-to-float v6, v6
 
-    add-float/2addr v1, v6
+    sub-float/2addr v5, v6
 
-    float-to-double v6, v1
+    float-to-double v5, v5
+
+    invoke-static {v5, v6}, Ljava/lang/Math;->floor(D)D
+
+    move-result-wide v5
+
+    add-double/2addr v5, v3
+
+    double-to-int v3, v5
+
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    move-result v4
+
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
+
+    sub-int/2addr v4, v5
+
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
+
+    float-to-double v5, v5
+
+    iget v7, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+
+    mul-float/2addr v7, v11
+
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
+
+    move-result v8
+
+    int-to-float v8, v8
+
+    div-float/2addr v7, v8
+
+    iget v8, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
+
+    add-float/2addr v7, v8
+
+    iget v8, v0, Lcom/android/camera/ui/SeekBarCompat;->c:I
+
+    int-to-float v8, v8
+
+    add-float/2addr v7, v8
+
+    float-to-double v7, v7
+
+    invoke-static {v7, v8}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v7
+
+    add-double/2addr v7, v5
+
+    double-to-int v5, v7
+
+    iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->h:I
+
+    invoke-virtual {v2, v3, v4, v5, v6}, Landroid/graphics/Rect;->set(IIII)V
+
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
+
+    float-to-double v2, v2
+
+    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+
+    mul-float/2addr v4, v11
+
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    div-float/2addr v4, v5
+
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
+
+    sub-float/2addr v4, v5
+
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->c:I
+
+    int-to-float v5, v5
+
+    sub-float/2addr v4, v5
+
+    float-to-double v4, v4
+
+    invoke-static {v4, v5}, Ljava/lang/Math;->floor(D)D
+
+    move-result-wide v4
+
+    add-double/2addr v4, v2
+
+    double-to-int v2, v4
+
+    int-to-float v2, v2
+
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
+
+    sub-float v3, v14, v3
+
+    iget v4, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
+
+    float-to-double v4, v4
+
+    iget v6, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+
+    mul-float/2addr v6, v11
+
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
+
+    move-result v7
+
+    int-to-float v7, v7
+
+    div-float/2addr v6, v7
+
+    iget v7, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
+
+    add-float/2addr v6, v7
+
+    iget v7, v0, Lcom/android/camera/ui/SeekBarCompat;->c:I
+
+    int-to-float v7, v7
+
+    add-float/2addr v6, v7
+
+    float-to-double v6, v6
 
     invoke-static {v6, v7}, Ljava/lang/Math;->ceil(D)D
 
@@ -2068,87 +2063,81 @@
 
     add-double/2addr v6, v4
 
-    double-to-int v1, v6
+    double-to-int v4, v6
 
-    int-to-float v4, v1
+    int-to-float v4, v4
 
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
+    iget v5, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
 
-    add-float v5, v15, v1
+    add-float/2addr v5, v14
 
     iget-object v6, v0, Lcom/android/camera/ui/SeekBarCompat;->a:Landroid/graphics/Paint;
 
-    move-object/from16 v1, p1
-
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->s:F
 
-    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
+    iget v3, v0, Lcom/android/camera/ui/SeekBarCompat;->w:F
 
-    mul-float/2addr v2, v12
+    mul-float/2addr v3, v11
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
-    move-result v3
+    move-result v4
 
-    int-to-float v3, v3
+    int-to-float v4, v4
 
-    div-float/2addr v2, v3
+    div-float/2addr v3, v4
 
-    add-float/2addr v2, v1
+    add-float/2addr v3, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMin()I
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMin()I
 
-    move-result v1
+    move-result v2
 
-    int-to-float v1, v1
+    int-to-float v2, v2
 
-    cmpl-float v1, v12, v1
+    cmpl-float v2, v11, v2
 
-    if-nez v1, :cond_15
+    if-nez v2, :cond_15
 
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    add-float/2addr v2, v1
+    add-float v3, v3, v16
 
     goto :goto_b
 
     :cond_15
-    const/high16 v1, 0x3f800000    # 1.0f
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
+    move-result v2
 
-    move-result v3
+    int-to-float v2, v2
 
-    int-to-float v3, v3
+    cmpl-float v2, v11, v2
 
-    cmpl-float v3, v12, v3
+    if-nez v2, :cond_16
 
-    if-nez v3, :cond_16
-
-    sub-float/2addr v2, v1
+    sub-float v3, v3, v16
 
     :cond_16
     :goto_b
-    iget v1, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
+    iget v2, v0, Lcom/android/camera/ui/SeekBarCompat;->t:F
 
-    iget-object v3, v0, Lcom/android/camera/ui/SeekBarCompat;->p:Landroid/graphics/Paint;
+    iget-object v4, v0, Lcom/android/camera/ui/SeekBarCompat;->p:Landroid/graphics/Paint;
 
-    invoke-virtual {v3}, Landroid/graphics/Paint;->getStrokeWidth()F
+    invoke-virtual {v4}, Landroid/graphics/Paint;->getStrokeWidth()F
 
-    move-result v3
+    move-result v4
 
-    div-float/2addr v3, v11
+    div-float v4, v4, v17
 
-    sub-float/2addr v1, v3
+    sub-float/2addr v2, v4
 
     iget-object v0, v0, Lcom/android/camera/ui/SeekBarCompat;->p:Landroid/graphics/Paint;
 
-    invoke-virtual {v9, v2, v15, v1, v0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v1, v3, v14, v2, v0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     :goto_c
-    invoke-virtual {v9, v14}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v1, v13}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     return-void
 .end method
@@ -2184,22 +2173,22 @@
 
     if-ne p2, v0, :cond_0
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Loc/c;->a()V
+    invoke-virtual {v0}, Lqc/c;->a()V
 
-    iput p2, p0, Lcom/android/camera/ui/SeekBarCompat;->l0:I
+    iput p2, p0, Lcom/android/camera/ui/SeekBarCompat;->k0:I
 
     goto :goto_0
 
     :cond_0
-    iget-boolean v1, p0, Lcom/android/camera/ui/SeekBarCompat;->k0:Z
+    iget-boolean v1, p0, Lcom/android/camera/ui/SeekBarCompat;->j0:Z
 
     if-eqz v1, :cond_2
 
-    iget v1, p0, Lcom/android/camera/ui/SeekBarCompat;->l0:I
+    iget v1, p0, Lcom/android/camera/ui/SeekBarCompat;->k0:I
 
     if-eq p2, v1, :cond_1
 
@@ -2215,14 +2204,14 @@
 
     if-ge v0, v1, :cond_1
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Loc/c;->a()V
+    invoke-virtual {v0}, Lqc/c;->a()V
 
     :cond_1
-    iput p2, p0, Lcom/android/camera/ui/SeekBarCompat;->l0:I
+    iput p2, p0, Lcom/android/camera/ui/SeekBarCompat;->k0:I
 
     :cond_2
     :goto_0
@@ -2423,7 +2412,7 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->e0:Ljava/lang/String;
+    iput-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->d0:Ljava/lang/String;
 
     :cond_7
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
@@ -2445,7 +2434,7 @@
     goto :goto_2
 
     :cond_8
-    iget v0, p0, Lcom/android/camera/ui/SeekBarCompat;->m0:F
+    iget v0, p0, Lcom/android/camera/ui/SeekBarCompat;->l0:F
 
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
 
@@ -2455,14 +2444,14 @@
 
     if-nez v0, :cond_9
 
-    return v3
+    goto/16 :goto_3
 
     :cond_9
-    iget-boolean v0, p0, Lcom/android/camera/ui/SeekBarCompat;->k0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/SeekBarCompat;->j0:Z
 
     if-nez v0, :cond_a
 
-    iget v0, p0, Lcom/android/camera/ui/SeekBarCompat;->l0:I
+    iget v0, p0, Lcom/android/camera/ui/SeekBarCompat;->k0:I
 
     invoke-virtual {p0}, Landroid/widget/ProgressBar;->getProgress()I
 
@@ -2474,9 +2463,9 @@
 
     move-result v0
 
-    iput v0, p0, Lcom/android/camera/ui/SeekBarCompat;->l0:I
+    iput v0, p0, Lcom/android/camera/ui/SeekBarCompat;->k0:I
 
-    iput-boolean v3, p0, Lcom/android/camera/ui/SeekBarCompat;->k0:Z
+    iput-boolean v3, p0, Lcom/android/camera/ui/SeekBarCompat;->j0:Z
 
     :cond_a
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/SeekBarCompat;->d(I)V
@@ -2484,7 +2473,7 @@
     goto :goto_2
 
     :cond_b
-    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->j0:LG1/c;
+    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->i0:LC/N;
 
     if-eqz v0, :cond_c
 
@@ -2493,7 +2482,7 @@
     invoke-virtual {p0, v0, v5, v6}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
     :cond_c
-    iput-boolean v1, p0, Lcom/android/camera/ui/SeekBarCompat;->k0:Z
+    iput-boolean v1, p0, Lcom/android/camera/ui/SeekBarCompat;->j0:Z
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/SeekBarCompat;->d(I)V
 
@@ -2508,7 +2497,7 @@
     goto :goto_2
 
     :cond_d
-    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->j0:LG1/c;
+    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->i0:LC/N;
 
     if-eqz v0, :cond_e
 
@@ -2532,13 +2521,13 @@
 
     move-result v0
 
-    iput v0, p0, Lcom/android/camera/ui/SeekBarCompat;->l0:I
+    iput v0, p0, Lcom/android/camera/ui/SeekBarCompat;->k0:I
 
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
 
     move-result v0
 
-    iput v0, p0, Lcom/android/camera/ui/SeekBarCompat;->m0:F
+    iput v0, p0, Lcom/android/camera/ui/SeekBarCompat;->l0:F
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/SeekBarCompat;->d(I)V
 
@@ -2585,6 +2574,7 @@
 
     if-nez p2, :cond_12
 
+    :goto_3
     return v3
 
     :cond_12
@@ -2664,7 +2654,7 @@
     invoke-virtual {p0}, Lcom/android/camera/ui/SeekBarCompat;->b()V
 
     .line 6
-    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->i0:Lcom/android/camera/ui/SeekBarCompat$c;
+    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->h0:Lcom/android/camera/ui/SeekBarCompat$c;
 
     if-eqz v0, :cond_1
 
@@ -2673,7 +2663,7 @@
 
     .line 8
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->j0:LG1/c;
+    iget-object v0, p0, Lcom/android/camera/ui/SeekBarCompat;->i0:LC/N;
 
     if-eqz v0, :cond_2
 
@@ -2701,7 +2691,7 @@
     .line 13
     invoke-super {p0, p1}, Landroid/widget/ProgressBar;->setProgress(I)V
 
-    goto :goto_0
+    return-void
 
     .line 14
     :cond_5
@@ -2747,7 +2737,7 @@
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -2757,7 +2747,6 @@
 
     invoke-static {p1, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2803,7 +2792,7 @@
 .method public setValuePaddingStart(F)V
     .locals 0
 
-    iput p1, p0, Lcom/android/camera/ui/SeekBarCompat;->d0:F
+    iput p1, p0, Lcom/android/camera/ui/SeekBarCompat;->c0:F
 
     return-void
 .end method
@@ -2821,35 +2810,34 @@
 
     if-eqz p0, :cond_2
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060b0e
 
-    invoke-virtual {p1, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v1, v0}, La0/d;->a(IZ)I
 
     move-result p1
 
     invoke-virtual {p0, p1}, Landroid/graphics/Paint;->setColor(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->i0:Lcom/android/camera/ui/SeekBarCompat$c;
+    iget-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->h0:Lcom/android/camera/ui/SeekBarCompat$c;
 
     if-eqz p1, :cond_1
 
     invoke-virtual {p0, p1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     :cond_1
-    iget-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->j0:LG1/c;
+    iget-object p1, p0, Lcom/android/camera/ui/SeekBarCompat;->i0:LC/N;
 
     if-eqz p1, :cond_2
 
     invoke-virtual {p0, p1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     :cond_2
-    :goto_0
     return-void
 .end method

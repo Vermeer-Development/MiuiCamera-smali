@@ -12,20 +12,20 @@
         "T",
         "Landroidx/lifecycle/LifecycleOwner;",
         "Lkotlin/Function2;",
-        "LSg/E;",
-        "Lof/e;",
+        "LVg/E;",
+        "Lrf/e;",
         "",
         "block",
         "whenCreated",
-        "(Landroidx/lifecycle/LifecycleOwner;Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/lifecycle/LifecycleOwner;LCf/p;Lrf/e;)Ljava/lang/Object;",
         "Landroidx/lifecycle/Lifecycle;",
-        "(Landroidx/lifecycle/Lifecycle;Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/lifecycle/Lifecycle;LCf/p;Lrf/e;)Ljava/lang/Object;",
         "whenStarted",
         "whenResumed",
         "Landroidx/lifecycle/Lifecycle$State;",
         "minState",
         "whenStateAtLeast",
-        "(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;LCf/p;Lrf/e;)Ljava/lang/Object;",
         "lifecycle-common"
     }
     k = 0x2
@@ -39,7 +39,7 @@
 
 
 # direct methods
-.method public static final whenCreated(Landroidx/lifecycle/Lifecycle;Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public static final whenCreated(Landroidx/lifecycle/Lifecycle;LCf/p;Lrf/e;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -47,15 +47,15 @@
             "Ljava/lang/Object;",
             ">(",
             "Landroidx/lifecycle/Lifecycle;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -64,14 +64,14 @@
     .line 2
     sget-object v0, Landroidx/lifecycle/Lifecycle$State;->CREATED:Landroidx/lifecycle/Lifecycle$State;
 
-    invoke-static {p0, v0, p1, p2}, Landroidx/lifecycle/PausingDispatcherKt;->whenStateAtLeast(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, v0, p1, p2}, Landroidx/lifecycle/PausingDispatcherKt;->whenStateAtLeast(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final whenCreated(Landroidx/lifecycle/LifecycleOwner;Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public static final whenCreated(Landroidx/lifecycle/LifecycleOwner;LCf/p;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -79,15 +79,15 @@
             "Ljava/lang/Object;",
             ">(",
             "Landroidx/lifecycle/LifecycleOwner;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -98,14 +98,14 @@
 
     move-result-object p0
 
-    invoke-static {p0, p1, p2}, Landroidx/lifecycle/PausingDispatcherKt;->whenCreated(Landroidx/lifecycle/Lifecycle;Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p1, p2}, Landroidx/lifecycle/PausingDispatcherKt;->whenCreated(Landroidx/lifecycle/Lifecycle;LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final whenResumed(Landroidx/lifecycle/Lifecycle;Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public static final whenResumed(Landroidx/lifecycle/Lifecycle;LCf/p;Lrf/e;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -113,15 +113,15 @@
             "Ljava/lang/Object;",
             ">(",
             "Landroidx/lifecycle/Lifecycle;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -130,14 +130,14 @@
     .line 2
     sget-object v0, Landroidx/lifecycle/Lifecycle$State;->RESUMED:Landroidx/lifecycle/Lifecycle$State;
 
-    invoke-static {p0, v0, p1, p2}, Landroidx/lifecycle/PausingDispatcherKt;->whenStateAtLeast(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, v0, p1, p2}, Landroidx/lifecycle/PausingDispatcherKt;->whenStateAtLeast(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final whenResumed(Landroidx/lifecycle/LifecycleOwner;Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public static final whenResumed(Landroidx/lifecycle/LifecycleOwner;LCf/p;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -145,15 +145,15 @@
             "Ljava/lang/Object;",
             ">(",
             "Landroidx/lifecycle/LifecycleOwner;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -164,14 +164,14 @@
 
     move-result-object p0
 
-    invoke-static {p0, p1, p2}, Landroidx/lifecycle/PausingDispatcherKt;->whenResumed(Landroidx/lifecycle/Lifecycle;Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p1, p2}, Landroidx/lifecycle/PausingDispatcherKt;->whenResumed(Landroidx/lifecycle/Lifecycle;LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final whenStarted(Landroidx/lifecycle/Lifecycle;Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public static final whenStarted(Landroidx/lifecycle/Lifecycle;LCf/p;Lrf/e;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -179,15 +179,15 @@
             "Ljava/lang/Object;",
             ">(",
             "Landroidx/lifecycle/Lifecycle;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -196,14 +196,14 @@
     .line 2
     sget-object v0, Landroidx/lifecycle/Lifecycle$State;->STARTED:Landroidx/lifecycle/Lifecycle$State;
 
-    invoke-static {p0, v0, p1, p2}, Landroidx/lifecycle/PausingDispatcherKt;->whenStateAtLeast(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, v0, p1, p2}, Landroidx/lifecycle/PausingDispatcherKt;->whenStateAtLeast(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final whenStarted(Landroidx/lifecycle/LifecycleOwner;Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public static final whenStarted(Landroidx/lifecycle/LifecycleOwner;LCf/p;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -211,15 +211,15 @@
             "Ljava/lang/Object;",
             ">(",
             "Landroidx/lifecycle/LifecycleOwner;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -230,14 +230,14 @@
 
     move-result-object p0
 
-    invoke-static {p0, p1, p2}, Landroidx/lifecycle/PausingDispatcherKt;->whenStarted(Landroidx/lifecycle/Lifecycle;Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p1, p2}, Landroidx/lifecycle/PausingDispatcherKt;->whenStarted(Landroidx/lifecycle/Lifecycle;LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final whenStateAtLeast(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public static final whenStateAtLeast(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;LCf/p;Lrf/e;)Ljava/lang/Object;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -246,25 +246,25 @@
             ">(",
             "Landroidx/lifecycle/Lifecycle;",
             "Landroidx/lifecycle/Lifecycle$State;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    sget-object v0, LXg/o;->a:LTg/f;
+    sget-object v0, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {v0}, LTg/f;->k()LTg/f;
+    invoke-virtual {v0}, LWg/f;->h()LWg/f;
 
     move-result-object v0
 
@@ -272,9 +272,9 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, p1, p2, v2}, Landroidx/lifecycle/PausingDispatcherKt$whenStateAtLeast$2;-><init>(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Lzf/p;Lof/e;)V
+    invoke-direct {v1, p0, p1, p2, v2}, Landroidx/lifecycle/PausingDispatcherKt$whenStateAtLeast$2;-><init>(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;LCf/p;Lrf/e;)V
 
-    invoke-static {v1, v0, p3}, LSg/f;->d(Lzf/p;Lof/h;Lof/e;)Ljava/lang/Object;
+    invoke-static {v1, v0, p3}, LVg/e;->d(LCf/p;Lrf/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

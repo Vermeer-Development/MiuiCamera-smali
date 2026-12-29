@@ -29,7 +29,7 @@
         "()V",
         "Landroidx/lifecycle/ReportFragment$ActivityInitializationListener;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "dispatchCreate",
         "(Landroidx/lifecycle/ReportFragment$ActivityInitializationListener;)V",
         "dispatchStart",

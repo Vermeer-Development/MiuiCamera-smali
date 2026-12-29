@@ -166,7 +166,7 @@
 
     if-eq v0, p2, :cond_0
 
-    goto :goto_0
+    return-void
 
     .line 3
     :cond_0
@@ -174,7 +174,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;->adjustLayoutParams(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_1
@@ -197,7 +197,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;->adjustLayoutParams(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     .line 8
     :cond_2
@@ -228,7 +228,6 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setRotation(F)V
 
-    :goto_0
     return-void
 .end method
 
@@ -279,7 +278,7 @@
     move-result-object p2
 
     .line 3
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 

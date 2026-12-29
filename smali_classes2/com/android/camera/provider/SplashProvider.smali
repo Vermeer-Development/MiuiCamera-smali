@@ -58,28 +58,28 @@
 
     move-result-object p1
 
-    sget-boolean p2, LG7/b;->i:Z
+    sget-boolean p2, LI7/c;->i:Z
 
-    sget-object p2, LG7/b$b;->a:LG7/b;
+    sget-object p2, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result p2
 
     if-eqz p2, :cond_1
 
-    invoke-static {p1}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p1}, Lu0/b;->I(Landroid/content/Context;)V
 
     :cond_1
     invoke-virtual {p0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
 
     move-result-object p0
 
-    invoke-static {p0}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p0}, Lu0/b;->I(Landroid/content/Context;)V
 
-    invoke-static {}, Ls0/e;->t()Z
+    invoke-static {}, Lu0/d;->t()Z
 
     move-result p1
 
@@ -111,28 +111,28 @@
     const/4 p0, 0x0
 
     :goto_0
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object p1
 
-    iput-boolean p0, p1, Ld0/j;->q:Z
+    iput-boolean p0, p1, Lf0/j;->q:Z
 
     :cond_3
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    iget p1, p0, Le0/o;->s:I
+    iget p1, p0, Lg0/s;->s:I
 
-    invoke-virtual {p0, p1}, Le0/o;->B(I)I
+    invoke-virtual {p0, p1}, Lg0/s;->B(I)I
 
     move-result p0
 
-    invoke-static {p0}, La1/a;->c(I)Lcom/android/camera/module/entry/a;
+    invoke-static {p0}, Lc1/a;->c(I)Lcom/android/camera/module/entry/a;
 
     move-result-object p0
 
-    invoke-interface {p0}, Lcom/android/camera/module/entry/a;->getModeUI()Lc1/n;
+    invoke-interface {p0}, Lcom/android/camera/module/entry/a;->getModeUI()Le1/l;
 
     move-result-object p0
 
@@ -140,7 +140,7 @@
 
     const/4 p2, 0x0
 
-    invoke-static {p2, p0, p1}, LF0/j;->i(Landroidx/fragment/app/FragmentActivity;Lc1/n;I)Lk3/k;
+    invoke-static {p2, p0, p1}, LGc/h;->j(Landroidx/fragment/app/FragmentActivity;Le1/l;I)Lm3/k;
 
     throw p2
 .end method

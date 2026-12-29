@@ -37,7 +37,7 @@
 
     move-result-object v1
 
-    sget-object v2, LCh/a$m;->CollapseTitleView:[I
+    sget-object v2, LGh/a$m;->CollapseTitleView:[I
 
     const/4 v3, 0x0
 
@@ -45,7 +45,7 @@
 
     move-result-object p2
 
-    sget v0, LCh/a$m;->CollapseTitleView_smallTextSizeEnabled:I
+    sget v0, LGh/a$m;->CollapseTitleView_smallTextSizeEnabled:I
 
     const/4 v1, 0x1
 
@@ -55,13 +55,13 @@
 
     iput-boolean v0, p0, Lmiuix/appcompat/internal/view/CollapseTitleTextView;->a:Z
 
-    sget v0, LCh/a$m;->CollapseTitleView_smallTextSize:I
+    sget v0, LGh/a$m;->CollapseTitleView_smallTextSize:I
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
 
-    sget v1, LCh/a$f;->miuix_font_size_headline1:I
+    sget v1, LGh/a$f;->miuix_font_size_headline1:I
 
     invoke-virtual {p1, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -87,7 +87,7 @@
 
     iget-boolean v0, p0, Lmiuix/appcompat/internal/view/CollapseTitleTextView;->a:Z
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     iget v0, p0, Lmiuix/appcompat/internal/view/CollapseTitleTextView;->b:F
 
@@ -95,7 +95,7 @@
 
     cmpl-float v2, v0, v1
 
-    if-lez v2, :cond_2
+    if-lez v2, :cond_3
 
     const/4 v2, 0x0
 
@@ -129,7 +129,7 @@
     move v4, v2
 
     :goto_0
-    if-ge v4, v3, :cond_3
+    if-ge v4, v3, :cond_2
 
     invoke-virtual {v0, v4}, Landroid/text/Layout;->getEllipsisCount(I)I
 
@@ -142,7 +142,7 @@
 
     invoke-super {p0, p1, p2}, Landroidx/appcompat/widget/AppCompatTextView;->onMeasure(II)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     add-int/lit8 v4, v4, 0x1
@@ -150,10 +150,11 @@
     goto :goto_0
 
     :cond_2
-    invoke-super {p0, p1, p2}, Landroidx/appcompat/widget/AppCompatTextView;->onMeasure(II)V
+    return-void
 
     :cond_3
-    :goto_2
+    invoke-super {p0, p1, p2}, Landroidx/appcompat/widget/AppCompatTextView;->onMeasure(II)V
+
     return-void
 .end method
 

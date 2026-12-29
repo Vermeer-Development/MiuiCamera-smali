@@ -44,9 +44,9 @@
 .end method
 
 .method private static buildTrackEncryptionBoxes([B)[Lcom/google/android/exoplayer2/extractor/mp4/TrackEncryptionBox;
-    .locals 9
+    .locals 8
 
-    new-instance v8, Lcom/google/android/exoplayer2/extractor/mp4/TrackEncryptionBox;
+    new-instance v0, Lcom/google/android/exoplayer2/extractor/mp4/TrackEncryptionBox;
 
     invoke-static {p0}, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifestParser$ProtectionParser;->getProtectionElementKeyId([B)[B
 
@@ -64,11 +64,9 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v8
-
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/extractor/mp4/TrackEncryptionBox;-><init>(ZLjava/lang/String;I[BII[B)V
 
-    filled-new-array {v8}, [Lcom/google/android/exoplayer2/extractor/mp4/TrackEncryptionBox;
+    filled-new-array {v0}, [Lcom/google/android/exoplayer2/extractor/mp4/TrackEncryptionBox;
 
     move-result-object p0
 
@@ -182,7 +180,7 @@
 
     if-ne v0, v2, :cond_0
 
-    invoke-static {v1, v1, p0}, LA/T;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v1, p0}, LM4/w;->f(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

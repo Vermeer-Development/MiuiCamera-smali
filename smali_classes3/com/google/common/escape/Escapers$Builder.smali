@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation system Ldalvik/annotation/EnclosingClass;
     value = Lcom/google/common/escape/Escapers;
 .end annotation
@@ -34,9 +31,6 @@
 .field private safeMin:C
 
 .field private unsafeReplacement:Ljava/lang/String;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods

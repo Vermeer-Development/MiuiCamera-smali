@@ -137,15 +137,14 @@
 
     invoke-direct {v1, p0}, Lcom/google/android/exoplayer2/HeartRating;-><init>(Z)V
 
-    goto :goto_1
+    return-object v1
 
     :cond_1
-    new-instance v1, Lcom/google/android/exoplayer2/HeartRating;
+    new-instance p0, Lcom/google/android/exoplayer2/HeartRating;
 
-    invoke-direct {v1}, Lcom/google/android/exoplayer2/HeartRating;-><init>()V
+    invoke-direct {p0}, Lcom/google/android/exoplayer2/HeartRating;-><init>()V
 
-    :goto_1
-    return-object v1
+    return-object p0
 .end method
 
 .method private static keyForField(I)Ljava/lang/String;
@@ -192,7 +191,9 @@
 
     if-ne p0, p1, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1

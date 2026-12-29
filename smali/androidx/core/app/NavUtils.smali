@@ -67,7 +67,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 6
     :cond_2
@@ -81,7 +81,6 @@
     :try_end_0
     .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
     return-object p0
 
     .line 7
@@ -162,7 +161,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 18
     :cond_1
@@ -174,7 +173,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -240,7 +238,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 12
     :cond_1
@@ -252,7 +250,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -377,7 +374,9 @@
 
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_3
     return-object p1

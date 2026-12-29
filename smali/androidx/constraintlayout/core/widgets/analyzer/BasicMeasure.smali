@@ -490,7 +490,7 @@
 
 # virtual methods
 .method public solverMeasure(Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;IIIIIIIII)J
-    .locals 23
+    .locals 22
 
     move-object/from16 v0, p0
 
@@ -502,7 +502,7 @@
 
     move/from16 v4, p7
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->getMeasurer()Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure$Measurer;
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->getMeasurer()Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure$Measurer;
 
     move-result-object v5
 
@@ -512,11 +512,11 @@
 
     move-result v6
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
 
     move-result v7
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
 
     move-result v8
 
@@ -710,9 +710,11 @@
 
     if-eqz v2, :cond_16
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getMaxWidth()I
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getMaxWidth()I
 
     move-result v15
+
+    move-wide/from16 v16, v12
 
     move/from16 v12, p6
 
@@ -720,7 +722,7 @@
 
     move-result v12
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getMaxHeight()I
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getMaxHeight()I
 
     move-result v13
 
@@ -732,7 +734,7 @@
 
     if-ne v3, v10, :cond_f
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
 
     move-result v15
 
@@ -740,12 +742,12 @@
 
     invoke-virtual {v1, v12}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setWidth(I)V
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->invalidateGraph()V
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->invalidateGraph()V
 
     :cond_f
     if-ne v4, v10, :cond_10
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
 
     move-result v12
 
@@ -753,7 +755,7 @@
 
     invoke-virtual {v1, v13}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setHeight(I)V
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->invalidateGraph()V
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->invalidateGraph()V
 
     :cond_10
     if-ne v3, v10, :cond_11
@@ -834,125 +836,148 @@
     goto :goto_d
 
     :cond_16
+    move-wide/from16 v16, v12
+
     move v9, v11
 
     move v13, v9
 
     :cond_17
     :goto_d
-    if-eqz v9, :cond_18
+    const-wide/16 v3, 0x0
 
-    if-eq v13, v14, :cond_34
+    if-eqz v9, :cond_19
+
+    if-eq v13, v14, :cond_18
+
+    goto :goto_e
 
     :cond_18
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->getOptimizationLevel()I
-
-    move-result v3
-
-    if-lez v6, :cond_19
-
-    invoke-direct/range {p0 .. p1}, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->measureChildren(Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;)V
+    return-wide v3
 
     :cond_19
-    invoke-virtual/range {p0 .. p1}, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->updateHierarchy(Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;)V
+    :goto_e
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->getOptimizationLevel()I
 
-    iget-object v4, v0, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->mVariableDimensionsWidgets:Ljava/util/ArrayList;
-
-    invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
-
-    move-result v4
+    move-result v9
 
     if-lez v6, :cond_1a
 
+    invoke-direct/range {p0 .. p1}, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->measureChildren(Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;)V
+
+    :cond_1a
+    invoke-virtual/range {p0 .. p1}, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->updateHierarchy(Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;)V
+
+    iget-object v10, v0, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->mVariableDimensionsWidgets:Ljava/util/ArrayList;
+
+    invoke-virtual {v10}, Ljava/util/ArrayList;->size()I
+
+    move-result v10
+
+    if-lez v6, :cond_1b
+
     const-string v6, "First pass"
 
-    const/4 v9, 0x0
+    const/4 v12, 0x0
 
-    move-object/from16 p2, p0
+    move-object/from16 p2, v0
 
-    move-object/from16 p3, p1
+    move-object/from16 p3, v1
 
     move-object/from16 p4, v6
-
-    move/from16 p5, v9
 
     move/from16 p6, v7
 
     move/from16 p7, v8
 
+    move/from16 p5, v12
+
     invoke-direct/range {p2 .. p7}, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->solveLinearSystem(Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;Ljava/lang/String;III)V
 
-    :cond_1a
-    if-lez v4, :cond_33
+    move/from16 v6, p6
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHorizontalDimensionBehaviour()Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
-
-    move-result-object v6
-
-    sget-object v9, Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;->WRAP_CONTENT:Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
-
-    if-ne v6, v9, :cond_1b
-
-    const/4 v15, 0x1
-
-    goto :goto_e
-
-    :cond_1b
-    move v15, v11
-
-    :goto_e
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getVerticalDimensionBehaviour()Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
-
-    move-result-object v6
-
-    if-ne v6, v9, :cond_1c
-
-    const/4 v6, 0x1
+    move/from16 v7, p7
 
     goto :goto_f
 
-    :cond_1c
-    move v6, v11
+    :cond_1b
+    move v6, v7
+
+    move v7, v8
 
     :goto_f
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
+    if-lez v10, :cond_34
 
-    move-result v9
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHorizontalDimensionBehaviour()Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
 
-    iget-object v10, v0, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->constraintWidgetContainer:Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;
+    move-result-object v8
 
-    invoke-virtual {v10}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getMinWidth()I
+    sget-object v12, Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;->WRAP_CONTENT:Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
 
-    move-result v10
+    if-ne v8, v12, :cond_1c
 
-    invoke-static {v9, v10}, Ljava/lang/Math;->max(II)I
+    const/4 v15, 0x1
 
-    move-result v9
+    goto :goto_10
 
-    invoke-virtual/range {p1 .. p1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
+    :cond_1c
+    move v15, v11
 
-    move-result v10
+    :goto_10
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getVerticalDimensionBehaviour()Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
 
-    iget-object v12, v0, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->constraintWidgetContainer:Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;
+    move-result-object v8
 
-    invoke-virtual {v12}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getMinHeight()I
+    if-ne v8, v12, :cond_1d
+
+    const/4 v8, 0x1
+
+    goto :goto_11
+
+    :cond_1d
+    move v8, v11
+
+    :goto_11
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
 
     move-result v12
 
-    invoke-static {v10, v12}, Ljava/lang/Math;->max(II)I
+    iget-object v13, v0, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->constraintWidgetContainer:Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;
 
-    move-result v10
+    invoke-virtual {v13}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getMinWidth()I
 
-    move v12, v11
+    move-result v13
 
-    move v13, v12
+    invoke-static {v12, v13}, Ljava/lang/Math;->max(II)I
 
-    :goto_10
-    if-ge v12, v4, :cond_23
+    move-result v12
+
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
+
+    move-result v13
+
+    move-wide/from16 v18, v3
+
+    iget-object v3, v0, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->constraintWidgetContainer:Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;
+
+    invoke-virtual {v3}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getMinHeight()I
+
+    move-result v3
+
+    invoke-static {v13, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v3
+
+    move v4, v11
+
+    move v13, v4
+
+    :goto_12
+    if-ge v4, v10, :cond_24
 
     iget-object v11, v0, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->mVariableDimensionsWidgets:Ljava/util/ArrayList;
 
-    invoke-virtual {v11, v12}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v11, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v11
 
@@ -960,362 +985,109 @@
 
     instance-of v14, v11, Landroidx/constraintlayout/core/widgets/VirtualLayout;
 
-    if-nez v14, :cond_1d
+    if-nez v14, :cond_1e
 
-    move/from16 p8, v3
+    move/from16 v20, v2
 
-    move/from16 v19, v7
+    move/from16 p2, v4
 
-    move/from16 v18, v8
+    move/from16 p6, v6
 
-    goto/16 :goto_12
+    move/from16 p7, v7
 
-    :cond_1d
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
-
-    move-result v14
-
-    move/from16 p8, v3
-
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
-
-    move-result v3
-
-    move/from16 v18, v8
-
-    sget v8, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure$Measure;->TRY_GIVEN_DIMENSIONS:I
-
-    invoke-direct {v0, v5, v11, v8}, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->measure(Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure$Measurer;Landroidx/constraintlayout/core/widgets/ConstraintWidget;I)Z
-
-    move-result v8
-
-    or-int/2addr v8, v13
-
-    iget-object v13, v1, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->mMetrics:Landroidx/constraintlayout/core/Metrics;
-
-    move/from16 v19, v7
-
-    move/from16 p2, v8
-
-    if-eqz v13, :cond_1e
-
-    iget-wide v7, v13, Landroidx/constraintlayout/core/Metrics;->measuredMatchWidgets:J
-
-    const-wide/16 v16, 0x1
-
-    add-long v7, v7, v16
-
-    iput-wide v7, v13, Landroidx/constraintlayout/core/Metrics;->measuredMatchWidgets:J
+    goto/16 :goto_13
 
     :cond_1e
     invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
 
-    move-result v7
-
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
-
-    move-result v8
-
-    if-eq v7, v14, :cond_20
-
-    invoke-virtual {v11, v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setWidth(I)V
-
-    if-eqz v15, :cond_1f
-
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getRight()I
-
-    move-result v7
-
-    if-le v7, v9, :cond_1f
-
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getRight()I
-
-    move-result v7
-
-    sget-object v13, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->RIGHT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
-
-    invoke-virtual {v11, v13}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
-
-    move-result-object v13
-
-    invoke-virtual {v13}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->getMargin()I
-
-    move-result v13
-
-    add-int/2addr v13, v7
-
-    invoke-static {v9, v13}, Ljava/lang/Math;->max(II)I
-
-    move-result v9
-
-    :cond_1f
-    const/4 v7, 0x1
-
-    goto :goto_11
-
-    :cond_20
-    move/from16 v7, p2
-
-    :goto_11
-    if-eq v8, v3, :cond_22
-
-    invoke-virtual {v11, v8}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setHeight(I)V
-
-    if-eqz v6, :cond_21
-
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getBottom()I
-
-    move-result v3
-
-    if-le v3, v10, :cond_21
-
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getBottom()I
-
-    move-result v3
-
-    sget-object v7, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->BOTTOM:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
-
-    invoke-virtual {v11, v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
-
-    move-result-object v7
-
-    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->getMargin()I
-
-    move-result v7
-
-    add-int/2addr v7, v3
-
-    invoke-static {v10, v7}, Ljava/lang/Math;->max(II)I
-
-    move-result v10
-
-    :cond_21
-    const/4 v7, 0x1
-
-    :cond_22
-    check-cast v11, Landroidx/constraintlayout/core/widgets/VirtualLayout;
-
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/VirtualLayout;->needSolverPass()Z
-
-    move-result v3
-
-    or-int v13, v7, v3
-
-    :goto_12
-    add-int/lit8 v12, v12, 0x1
-
-    move/from16 v3, p8
-
-    move/from16 v8, v18
-
-    move/from16 v7, v19
-
-    const/4 v11, 0x0
-
-    const/4 v14, 0x2
-
-    goto/16 :goto_10
-
-    :cond_23
-    move/from16 p8, v3
-
-    move/from16 v19, v7
-
-    move/from16 v18, v8
-
-    move v3, v14
-
-    const/4 v7, 0x0
-
-    :goto_13
-    if-ge v7, v3, :cond_32
-
-    const/4 v8, 0x0
-
-    :goto_14
-    if-ge v8, v4, :cond_31
-
-    iget-object v11, v0, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->mVariableDimensionsWidgets:Ljava/util/ArrayList;
-
-    invoke-virtual {v11, v8}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v11
-
-    check-cast v11, Landroidx/constraintlayout/core/widgets/ConstraintWidget;
-
-    instance-of v12, v11, Landroidx/constraintlayout/core/widgets/Helper;
-
-    if-eqz v12, :cond_24
-
-    instance-of v12, v11, Landroidx/constraintlayout/core/widgets/VirtualLayout;
-
-    if-eqz v12, :cond_28
-
-    :cond_24
-    instance-of v12, v11, Landroidx/constraintlayout/core/widgets/Guideline;
-
-    if-eqz v12, :cond_25
-
-    goto :goto_15
-
-    :cond_25
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getVisibility()I
-
-    move-result v12
-
-    const/16 v14, 0x8
-
-    if-ne v12, v14, :cond_26
-
-    goto :goto_15
-
-    :cond_26
-    if-eqz v2, :cond_27
-
-    iget-object v12, v11, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->horizontalRun:Landroidx/constraintlayout/core/widgets/analyzer/HorizontalWidgetRun;
-
-    iget-object v12, v12, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->dimension:Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;
-
-    iget-boolean v12, v12, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->resolved:Z
-
-    if-eqz v12, :cond_27
-
-    iget-object v12, v11, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->verticalRun:Landroidx/constraintlayout/core/widgets/analyzer/VerticalWidgetRun;
-
-    iget-object v12, v12, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->dimension:Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;
-
-    iget-boolean v12, v12, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->resolved:Z
-
-    if-eqz v12, :cond_27
-
-    goto :goto_15
-
-    :cond_27
-    instance-of v12, v11, Landroidx/constraintlayout/core/widgets/VirtualLayout;
-
-    if-eqz v12, :cond_29
-
-    :cond_28
-    :goto_15
-    move/from16 v21, v2
-
-    move/from16 v22, v4
-
-    move-object/from16 v20, v5
-
-    const-wide/16 v16, 0x1
-
-    goto/16 :goto_17
-
-    :cond_29
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
-
-    move-result v12
-
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
-
     move-result v14
 
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getBaselineDistance()I
+    move/from16 v20, v2
 
-    move-result v3
-
-    sget v20, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure$Measure;->TRY_GIVEN_DIMENSIONS:I
-
-    move/from16 v21, v2
-
-    const/4 v2, 0x1
-
-    if-ne v7, v2, :cond_2a
-
-    sget v20, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure$Measure;->USE_GIVEN_DIMENSIONS:I
-
-    :cond_2a
-    move/from16 v2, v20
-
-    invoke-direct {v0, v5, v11, v2}, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->measure(Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure$Measurer;Landroidx/constraintlayout/core/widgets/ConstraintWidget;I)Z
+    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
 
     move-result v2
 
-    or-int/2addr v2, v13
+    move/from16 p2, v4
+
+    sget v4, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure$Measure;->TRY_GIVEN_DIMENSIONS:I
+
+    invoke-direct {v0, v5, v11, v4}, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->measure(Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure$Measurer;Landroidx/constraintlayout/core/widgets/ConstraintWidget;I)Z
+
+    move-result v4
+
+    or-int/2addr v4, v13
 
     iget-object v13, v1, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->mMetrics:Landroidx/constraintlayout/core/Metrics;
 
-    move/from16 v22, v4
+    move/from16 p6, v6
 
-    move-object/from16 v20, v5
+    move/from16 p7, v7
 
-    if-eqz v13, :cond_2b
+    if-eqz v13, :cond_1f
 
-    iget-wide v4, v13, Landroidx/constraintlayout/core/Metrics;->measuredMatchWidgets:J
+    iget-wide v6, v13, Landroidx/constraintlayout/core/Metrics;->measuredMatchWidgets:J
 
-    const-wide/16 v16, 0x1
+    add-long v6, v6, v16
 
-    add-long v4, v4, v16
+    iput-wide v6, v13, Landroidx/constraintlayout/core/Metrics;->measuredMatchWidgets:J
 
-    iput-wide v4, v13, Landroidx/constraintlayout/core/Metrics;->measuredMatchWidgets:J
-
-    goto :goto_16
-
-    :cond_2b
-    const-wide/16 v16, 0x1
-
-    :goto_16
+    :cond_1f
     invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
 
-    move-result v4
+    move-result v6
 
     invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
 
-    move-result v5
+    move-result v7
 
-    if-eq v4, v12, :cond_2d
+    if-eq v6, v14, :cond_21
 
-    invoke-virtual {v11, v4}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setWidth(I)V
+    invoke-virtual {v11, v6}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setWidth(I)V
 
-    if-eqz v15, :cond_2c
-
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getRight()I
-
-    move-result v2
-
-    if-le v2, v9, :cond_2c
+    if-eqz v15, :cond_20
 
     invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getRight()I
-
-    move-result v2
-
-    sget-object v4, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->RIGHT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
-
-    invoke-virtual {v11, v4}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
-
-    move-result-object v4
-
-    invoke-virtual {v4}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->getMargin()I
 
     move-result v4
 
-    add-int/2addr v4, v2
+    if-le v4, v12, :cond_20
 
-    invoke-static {v9, v4}, Ljava/lang/Math;->max(II)I
+    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getRight()I
 
-    move-result v9
+    move-result v4
 
-    :cond_2c
-    const/4 v2, 0x1
+    sget-object v6, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->RIGHT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
 
-    :cond_2d
-    if-eq v5, v14, :cond_2f
+    invoke-virtual {v11, v6}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
-    invoke-virtual {v11, v5}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setHeight(I)V
+    move-result-object v6
 
-    if-eqz v6, :cond_2e
+    invoke-virtual {v6}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->getMargin()I
+
+    move-result v6
+
+    add-int/2addr v6, v4
+
+    invoke-static {v12, v6}, Ljava/lang/Math;->max(II)I
+
+    move-result v12
+
+    :cond_20
+    const/4 v4, 0x1
+
+    :cond_21
+    if-eq v7, v2, :cond_23
+
+    invoke-virtual {v11, v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setHeight(I)V
+
+    if-eqz v8, :cond_22
 
     invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getBottom()I
 
     move-result v2
 
-    if-le v2, v10, :cond_2e
+    if-le v2, v3, :cond_22
 
     invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getBottom()I
 
@@ -1333,102 +1105,315 @@
 
     add-int/2addr v4, v2
 
-    invoke-static {v10, v4}, Ljava/lang/Math;->max(II)I
+    invoke-static {v3, v4}, Ljava/lang/Math;->max(II)I
 
-    move-result v10
+    move-result v3
+
+    :cond_22
+    const/4 v4, 0x1
+
+    :cond_23
+    check-cast v11, Landroidx/constraintlayout/core/widgets/VirtualLayout;
+
+    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/VirtualLayout;->needSolverPass()Z
+
+    move-result v2
+
+    or-int v13, v4, v2
+
+    :goto_13
+    add-int/lit8 v4, p2, 0x1
+
+    move/from16 v6, p6
+
+    move/from16 v7, p7
+
+    move/from16 v2, v20
+
+    const/4 v11, 0x0
+
+    const/4 v14, 0x2
+
+    goto/16 :goto_12
+
+    :cond_24
+    move/from16 v20, v2
+
+    move/from16 p6, v6
+
+    move/from16 p7, v7
+
+    move v2, v14
+
+    const/4 v4, 0x0
+
+    :goto_14
+    if-ge v4, v2, :cond_35
+
+    const/4 v6, 0x0
+
+    :goto_15
+    if-ge v6, v10, :cond_32
+
+    iget-object v7, v0, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->mVariableDimensionsWidgets:Ljava/util/ArrayList;
+
+    invoke-virtual {v7, v6}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, Landroidx/constraintlayout/core/widgets/ConstraintWidget;
+
+    instance-of v11, v7, Landroidx/constraintlayout/core/widgets/Helper;
+
+    if-eqz v11, :cond_25
+
+    instance-of v11, v7, Landroidx/constraintlayout/core/widgets/VirtualLayout;
+
+    if-eqz v11, :cond_29
+
+    :cond_25
+    instance-of v11, v7, Landroidx/constraintlayout/core/widgets/Guideline;
+
+    if-eqz v11, :cond_26
+
+    goto :goto_16
+
+    :cond_26
+    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getVisibility()I
+
+    move-result v11
+
+    const/16 v14, 0x8
+
+    if-ne v11, v14, :cond_27
+
+    goto :goto_16
+
+    :cond_27
+    if-eqz v20, :cond_28
+
+    iget-object v11, v7, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->horizontalRun:Landroidx/constraintlayout/core/widgets/analyzer/HorizontalWidgetRun;
+
+    iget-object v11, v11, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->dimension:Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;
+
+    iget-boolean v11, v11, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->resolved:Z
+
+    if-eqz v11, :cond_28
+
+    iget-object v11, v7, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->verticalRun:Landroidx/constraintlayout/core/widgets/analyzer/VerticalWidgetRun;
+
+    iget-object v11, v11, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->dimension:Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;
+
+    iget-boolean v11, v11, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->resolved:Z
+
+    if-eqz v11, :cond_28
+
+    goto :goto_16
+
+    :cond_28
+    instance-of v11, v7, Landroidx/constraintlayout/core/widgets/VirtualLayout;
+
+    if-eqz v11, :cond_2a
+
+    :cond_29
+    :goto_16
+    move/from16 p2, v6
+
+    goto/16 :goto_17
+
+    :cond_2a
+    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
+
+    move-result v11
+
+    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
+
+    move-result v14
+
+    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getBaselineDistance()I
+
+    move-result v2
+
+    sget v21, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure$Measure;->TRY_GIVEN_DIMENSIONS:I
+
+    move/from16 p2, v6
+
+    const/4 v6, 0x1
+
+    if-ne v4, v6, :cond_2b
+
+    sget v21, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure$Measure;->USE_GIVEN_DIMENSIONS:I
+
+    :cond_2b
+    move/from16 v6, v21
+
+    invoke-direct {v0, v5, v7, v6}, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->measure(Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure$Measurer;Landroidx/constraintlayout/core/widgets/ConstraintWidget;I)Z
+
+    move-result v6
+
+    or-int/2addr v6, v13
+
+    iget-object v13, v1, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->mMetrics:Landroidx/constraintlayout/core/Metrics;
+
+    if-eqz v13, :cond_2c
+
+    iget-wide v0, v13, Landroidx/constraintlayout/core/Metrics;->measuredMatchWidgets:J
+
+    add-long v0, v0, v16
+
+    iput-wide v0, v13, Landroidx/constraintlayout/core/Metrics;->measuredMatchWidgets:J
+
+    :cond_2c
+    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
+
+    move-result v0
+
+    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHeight()I
+
+    move-result v1
+
+    if-eq v0, v11, :cond_2e
+
+    invoke-virtual {v7, v0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setWidth(I)V
+
+    if-eqz v15, :cond_2d
+
+    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getRight()I
+
+    move-result v0
+
+    if-le v0, v12, :cond_2d
+
+    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getRight()I
+
+    move-result v0
+
+    sget-object v6, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->RIGHT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+
+    invoke-virtual {v7, v6}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->getMargin()I
+
+    move-result v6
+
+    add-int/2addr v6, v0
+
+    invoke-static {v12, v6}, Ljava/lang/Math;->max(II)I
+
+    move-result v12
+
+    :cond_2d
+    const/4 v6, 0x1
 
     :cond_2e
-    const/4 v2, 0x1
+    if-eq v1, v14, :cond_30
+
+    invoke-virtual {v7, v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setHeight(I)V
+
+    if-eqz v8, :cond_2f
+
+    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getBottom()I
+
+    move-result v0
+
+    if-le v0, v3, :cond_2f
+
+    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getBottom()I
+
+    move-result v0
+
+    sget-object v1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->BOTTOM:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
+
+    invoke-virtual {v7, v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getAnchor(Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;)Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->getMargin()I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v3
 
     :cond_2f
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->hasBaseline()Z
+    const/4 v6, 0x1
 
-    move-result v4
+    :cond_30
+    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->hasBaseline()Z
 
-    if-eqz v4, :cond_30
+    move-result v0
 
-    invoke-virtual {v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getBaselineDistance()I
+    if-eqz v0, :cond_31
 
-    move-result v4
+    invoke-virtual {v7}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getBaselineDistance()I
 
-    if-eq v3, v4, :cond_30
+    move-result v0
+
+    if-eq v2, v0, :cond_31
 
     const/4 v13, 0x1
 
     goto :goto_17
 
-    :cond_30
-    move v13, v2
+    :cond_31
+    move v13, v6
 
     :goto_17
-    add-int/lit8 v8, v8, 0x1
+    add-int/lit8 v6, p2, 0x1
 
-    move-object/from16 v5, v20
+    move-object/from16 v0, p0
 
-    move/from16 v2, v21
+    move-object/from16 v1, p1
 
-    move/from16 v4, v22
+    const/4 v2, 0x2
 
-    const/4 v3, 0x2
+    goto/16 :goto_15
 
-    goto/16 :goto_14
+    :cond_32
+    if-eqz v13, :cond_33
 
-    :cond_31
-    move/from16 v21, v2
+    add-int/lit8 v4, v4, 0x1
 
-    move/from16 v22, v4
-
-    move-object/from16 v20, v5
-
-    const-wide/16 v16, 0x1
-
-    if-eqz v13, :cond_32
-
-    add-int/lit8 v7, v7, 0x1
-
-    const-string v2, "intermediate pass"
+    const-string v0, "intermediate pass"
 
     move-object/from16 p2, p0
 
     move-object/from16 p3, p1
 
-    move-object/from16 p4, v2
+    move-object/from16 p4, v0
 
-    move/from16 p5, v7
-
-    move/from16 p6, v19
-
-    move/from16 p7, v18
+    move/from16 p5, v4
 
     invoke-direct/range {p2 .. p7}, Landroidx/constraintlayout/core/widgets/analyzer/BasicMeasure;->solveLinearSystem(Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;Ljava/lang/String;III)V
 
-    move-object/from16 v5, v20
+    move-object/from16 v0, p0
 
-    move/from16 v2, v21
+    move-object/from16 v1, p3
 
-    move/from16 v4, v22
-
-    const/4 v3, 0x2
+    const/4 v2, 0x2
 
     const/4 v13, 0x0
 
-    goto/16 :goto_13
+    goto/16 :goto_14
 
-    :cond_32
-    move/from16 v0, p8
+    :cond_33
+    move-object/from16 v1, p1
 
     goto :goto_18
 
-    :cond_33
-    move v0, v3
-
-    :goto_18
-    invoke-virtual {v1, v0}, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->setOptimizationLevel(I)V
-
     :cond_34
-    const-wide/16 v0, 0x0
+    move-wide/from16 v18, v3
 
-    return-wide v0
+    :cond_35
+    :goto_18
+    invoke-virtual {v1, v9}, Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;->setOptimizationLevel(I)V
+
+    return-wide v18
 .end method
 
 .method public updateHierarchy(Landroidx/constraintlayout/core/widgets/ConstraintWidgetContainer;)V

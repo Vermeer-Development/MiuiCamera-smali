@@ -3,13 +3,13 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lld/d;
+.implements Lnd/d;
 
 
 # instance fields
 .field public final A:Landroid/os/Handler;
 
-.field public final C:LA3/P;
+.field public final C:LC/r1;
 
 .field public H:Landroid/net/Uri;
 
@@ -17,7 +17,7 @@
 
 .field public Q:J
 
-.field public Y:Lgd/s;
+.field public Y:Lid/s;
 
 .field public Z:Z
 
@@ -25,9 +25,9 @@
 
 .field public c:Landroid/view/View;
 
-.field public d:Landroid/view/ViewGroup;
+.field public c0:Z
 
-.field public d0:Z
+.field public d:Landroid/view/ViewGroup;
 
 .field public e:Landroid/widget/FrameLayout;
 
@@ -86,13 +86,13 @@
 
     iput-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->A:Landroid/os/Handler;
 
-    new-instance v0, LA3/P;
+    new-instance v0, LC/r1;
 
-    const/16 v1, 0x1a
+    const/16 v1, 0x19
 
-    invoke-direct {v0, p0, v1}, LA3/P;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/r1;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->C:LA3/P;
+    iput-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->C:LC/r1;
 
     const/4 v0, 0x0
 
@@ -101,7 +101,7 @@
     return-void
 .end method
 
-.method public static synthetic vd(Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;)V
+.method public static synthetic yd(Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;)V
     .locals 6
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -116,7 +116,7 @@
 
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->x:Ljava/lang/String;
 
-    invoke-static {v0}, Lgd/q;->a(Ljava/lang/String;)Z
+    invoke-static {v0}, Lid/q;->a(Ljava/lang/String;)Z
 
     move-result v0
 
@@ -148,7 +148,7 @@
 
     const-string v2, "mp4"
 
-    invoke-static {v0, v2}, Lgd/q;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2}, Lid/q;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -156,7 +156,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v3, Ll4/A;->f:Ljava/lang/String;
+    sget-object v3, Ln4/C;->f:Ljava/lang/String;
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -178,7 +178,7 @@
 
     const/4 v5, 0x1
 
-    invoke-static {v3, v2, v0, v4, v5}, Lq4/d;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;I)Landroid/net/Uri;
+    invoke-static {v3, v2, v0, v4, v5}, Ls4/d;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;I)Landroid/net/Uri;
 
     move-result-object v0
 
@@ -196,12 +196,12 @@
     goto :goto_0
 
     :catch_0
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->t8()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->o8()V
 
     goto :goto_0
 
     :cond_2
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->t8()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->o8()V
 
     :goto_0
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -217,7 +217,7 @@
 
 
 # virtual methods
-.method public final G8()V
+.method public final B8()V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -235,6 +235,41 @@
     iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->y:Landroid/graphics/Bitmap;
 
     return-object p0
+.end method
+
+.method public final M9(ILjava/lang/String;)V
+    .locals 3
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const-string v2, "mimoji void concatResult[]"
+
+    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v0
+
+    new-instance v1, Lkd/c;
+
+    invoke-direct {v1, p0, p1, p2}, Lkd/c;-><init>(Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;ILjava/lang/String;)V
+
+    invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    return-void
 .end method
 
 .method public final O2()V
@@ -306,13 +341,13 @@
 
     iput-object v5, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->g:Lcom/android/camera/ui/ColorImageView;
 
-    const v6, 0x7f0806f5
+    const v6, 0x7f0806f6
 
     invoke-virtual {v5, v6}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
 
     iget-object v5, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->g:Lcom/android/camera/ui/ColorImageView;
 
-    invoke-static {v5}, Lcom/android/camera/features/mode/capture/w;->e(Landroid/view/View;)V
+    invoke-static {v5}, Lcom/android/camera/features/mode/capture/E;->e(Landroid/view/View;)V
 
     const v5, 0x7f0b0415
 
@@ -396,7 +431,7 @@
 
     iget v6, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v6}, Lf0/t0;->c(I)Lf0/t0;
+    invoke-static {v6}, Lh0/z0;->c(I)Lh0/z0;
 
     move-result-object v6
 
@@ -404,29 +439,29 @@
 
     const/4 v8, -0x1
 
-    invoke-static {v7, v8}, LGg/s;->g(II)I
+    invoke-static {v7, v8}, LC5/b;->o(II)I
 
     move-result v7
 
-    iput v7, v6, Lf0/t0;->e:I
+    iput v7, v6, Lh0/z0;->e:I
 
     iget v7, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v7}, LGg/s;->i(I)Z
+    invoke-static {v7}, LC5/b;->q(I)Z
 
     move-result v7
 
-    iput-boolean v7, v6, Lf0/t0;->d:Z
+    iput-boolean v7, v6, Lh0/z0;->d:Z
 
     iget v7, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v7}, LGg/s;->j(I)Z
+    invoke-static {v7}, LC5/b;->r(I)Z
 
     move-result v7
 
-    iput-boolean v7, v6, Lf0/t0;->f:Z
+    iput-boolean v7, v6, Lh0/z0;->f:Z
 
-    invoke-virtual {v5, v6}, Lcom/android/camera/ui/CameraSnapView;->setParameters(Lf0/t0;)V
+    invoke-virtual {v5, v6}, Lcom/android/camera/ui/CameraSnapView;->setParameters(Lh0/z0;)V
 
     iget-object v5, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->i:Lcom/android/camera/ui/CameraSnapView;
 
@@ -464,7 +499,7 @@
 
     move-result-object v6
 
-    const v7, 0x7f080698
+    const v7, 0x7f080699
 
     invoke-virtual {v6, v7}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -486,7 +521,7 @@
 
     move-result-object v6
 
-    const v7, 0x7f080722
+    const v7, 0x7f080723
 
     invoke-virtual {v6, v7}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -504,7 +539,7 @@
 
     iput-object v5, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->h:Landroid/widget/ImageView;
 
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Pd()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Rd()V
 
     const v5, 0x7f0b04b9
 
@@ -570,7 +605,7 @@
 
     aput-object v5, v6, v2
 
-    invoke-static {v6}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {v6}, LO/h;->m([Landroid/view/View;)V
 
     const v5, 0x7f0b04ae
 
@@ -588,13 +623,13 @@
 
     check-cast v5, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-static {}, Ls0/b;->H()I
+    invoke-static {}, Lu0/b;->H()I
 
     move-result v6
 
     iput v6, v5, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v6
 
@@ -620,7 +655,7 @@
 
     const v5, 0x3f7ae148    # 0.98f
 
-    invoke-static {v5, v8}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {v5, v8}, LO/h;->j(F[Landroid/view/View;)V
 
     iget-object v6, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->j:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -628,9 +663,9 @@
 
     aput-object v6, v7, v2
 
-    invoke-static {v5, v7}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {v5, v7}, LO/h;->j(F[Landroid/view/View;)V
 
-    invoke-static {v4}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v4}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v5
 
@@ -662,23 +697,23 @@
 
     check-cast v3, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v8
 
     if-eqz v8, :cond_0
 
-    sget-object v8, LG7/b$b;->a:LG7/b;
+    sget-object v8, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v8
 
     if-eqz v8, :cond_0
 
-    sget v3, Ls0/e;->g:I
+    sget v3, Lu0/d;->g:I
 
     iget v5, v5, Landroid/graphics/Rect;->right:I
 
@@ -686,7 +721,7 @@
 
     iput v3, v7, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->B()I
+    invoke-static {}, Lu0/b;->B()I
 
     move-result v3
 
@@ -723,13 +758,13 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result v5
 
     iput v5, v7, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->h()I
+    invoke-static {}, Lu0/b;->h()I
 
     move-result v5
 
@@ -745,13 +780,13 @@
 
     iput v5, v3, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->j()I
+    invoke-static {}, Lu0/b;->j()I
 
     move-result v5
 
     iput v5, v3, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    invoke-static {}, Ls0/b;->h()I
+    invoke-static {}, Lu0/b;->h()I
 
     move-result v5
 
@@ -767,15 +802,15 @@
 
     iput v5, v3, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    invoke-static {}, Ls0/b;->f()Z
+    invoke-static {}, Lu0/b;->f()Z
 
     move-result v3
 
     if-eqz v3, :cond_1
 
-    sget-object v3, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v3}, LG7/b;->h0()V
+    invoke-virtual {v3}, LI7/c;->g0()V
 
     :cond_1
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
@@ -792,7 +827,7 @@
 
     aput-object v7, v8, v4
 
-    invoke-static {v3, v8}, Lr5/c;->d(Landroid/content/Context;[Landroid/view/View;)V
+    invoke-static {v3, v8}, Lt5/c;->d(Landroid/content/Context;[Landroid/view/View;)V
 
     iget-object v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->g:Lcom/android/camera/ui/ColorImageView;
 
@@ -820,7 +855,7 @@
 
     aput-object v7, v8, v4
 
-    invoke-static {v3, v8}, Lr5/c;->e(Landroid/content/Context;[Landroid/view/View;)V
+    invoke-static {v3, v8}, Lt5/c;->e(Landroid/content/Context;[Landroid/view/View;)V
 
     iget-object v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->k:Landroid/widget/ImageView;
 
@@ -852,13 +887,13 @@
     invoke-virtual {v6, v3}, Landroid/view/View;->setBackgroundResource(I)V
 
     :cond_2
-    sget-object v3, LY/a;->f:LY/a;
+    sget-object v3, La0/a;->f:La0/a;
 
-    invoke-virtual {v3}, LY/a;->h()Z
+    invoke-virtual {v3}, La0/a;->h()Z
 
     move-result v3
 
-    sget-object v5, LY/d;->c:LY/d;
+    sget-object v5, La0/d;->c:La0/d;
 
     iget-object v6, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->h:Landroid/widget/ImageView;
 
@@ -866,47 +901,47 @@
 
     const v8, 0x7f06013e
 
-    invoke-virtual {v5, v6, v7, v8, v3}, LY/d;->c(Landroid/view/View;IIZ)V
+    invoke-virtual {v5, v6, v7, v8, v3}, La0/d;->c(Landroid/view/View;IIZ)V
 
     iget-object v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->e:Landroid/widget/FrameLayout;
 
-    invoke-static {v3, v2, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v3, v2, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     iget-object v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->p:Landroid/widget/ImageView;
 
-    invoke-static {v3, v2, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v3, v2, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     iget-object v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->q:Landroid/widget/ProgressBar;
 
-    invoke-static {v3, v2, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v3, v2, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     iget-object v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->r:Landroid/widget/ProgressBar;
 
-    invoke-static {v3, v2, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v3, v2, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     iget-object v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->u:Landroid/view/ViewGroup;
 
-    invoke-static {v3, v2, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v3, v2, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     iget-object v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->c:Landroid/view/View;
 
-    invoke-static {v3, v4, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v3, v4, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
-    invoke-virtual {p0, v4}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->of(Z)V
+    invoke-virtual {p0, v4}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->qf(Z)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v3
-
-    const-class v5, Lf0/s0;
-
-    invoke-virtual {v3, v5}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v3
 
-    check-cast v3, Lf0/s0;
+    const-class v5, Lh0/y0;
 
-    invoke-virtual {v3}, Lf0/s0;->b()I
+    invoke-virtual {v3, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lh0/y0;
+
+    invoke-virtual {v3}, Lh0/y0;->b()I
 
     move-result v3
 
@@ -922,9 +957,9 @@
 
     if-eq v3, v7, :cond_3
 
-    sget-object v3, LY/d;->c:LY/d;
+    sget-object v3, La0/d;->c:La0/d;
 
-    invoke-virtual {v3, v5, v4}, LY/d;->a(IZ)I
+    invoke-virtual {v3, v5, v4}, La0/d;->a(IZ)I
 
     move-result v3
 
@@ -949,13 +984,13 @@
 
     move-result v3
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v5
 
     add-int/2addr v5, v3
 
-    invoke-static {}, Ls0/b;->H()I
+    invoke-static {}, Lu0/b;->H()I
 
     move-result v3
 
@@ -968,9 +1003,9 @@
     goto :goto_1
 
     :cond_4
-    sget-object v3, LY/d;->c:LY/d;
+    sget-object v3, La0/d;->c:La0/d;
 
-    invoke-virtual {v3, v5, v4}, LY/d;->a(IZ)I
+    invoke-virtual {v3, v5, v4}, La0/d;->a(IZ)I
 
     move-result v3
 
@@ -1015,32 +1050,32 @@
 
     invoke-static {v6, v1}, Lcom/android/camera/fragment/g;->f(Z[Landroid/view/View;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Pd()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Rd()V
 
-    iget-object v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
+    iget-object v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
 
-    iget v1, v1, Lgd/s;->f:I
+    iget v1, v1, Lid/s;->f:I
 
     if-ne v1, v0, :cond_5
 
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->d:Landroid/view/ViewGroup;
 
-    invoke-static {v0, v4, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v0, v4, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->g:Lcom/android/camera/ui/ColorImageView;
 
-    invoke-static {v0, v2, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v0, v2, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     goto :goto_2
 
     :cond_5
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->d:Landroid/view/ViewGroup;
 
-    invoke-static {v0, v2, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v0, v2, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->g:Lcom/android/camera/ui/ColorImageView;
 
-    invoke-static {v0, v4, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v0, v4, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     :goto_2
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->h:Landroid/widget/ImageView;
@@ -1103,11 +1138,11 @@
 
     invoke-static {v0, v1}, Landroidx/core/view/ViewCompat;->setRotation(Landroid/view/View;F)V
 
-    new-instance v0, LO/a;
+    new-instance v0, LQ/a;
 
     iget-object v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->i:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-direct {v0, v1}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, v1}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {v0}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -1115,11 +1150,11 @@
 
     invoke-virtual {v0}, Lio/reactivex/Completable;->subscribe()Lio/reactivex/disposables/Disposable;
 
-    new-instance v0, LO/a;
+    new-instance v0, LQ/a;
 
     iget-object v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->j:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-direct {v0, v1}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, v1}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {v0}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -1127,11 +1162,11 @@
 
     invoke-virtual {v0}, Lio/reactivex/Completable;->subscribe()Lio/reactivex/disposables/Disposable;
 
-    new-instance v0, LO/a;
+    new-instance v0, LQ/a;
 
     iget-object v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->k:Landroid/widget/ImageView;
 
-    invoke-direct {v0, v1}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, v1}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {v0}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -1139,11 +1174,11 @@
 
     invoke-virtual {v0}, Lio/reactivex/Completable;->subscribe()Lio/reactivex/disposables/Disposable;
 
-    new-instance v0, LO/a;
+    new-instance v0, LQ/a;
 
     iget-object v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->h:Landroid/widget/ImageView;
 
-    invoke-direct {v0, v1}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, v1}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {v0}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -1165,7 +1200,7 @@
 
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->j:Lcom/airbnb/lottie/LottieAnimationView;
 
-    const v1, 0x7f08075d
+    const v1, 0x7f08075e
 
     invoke-virtual {v0, v1}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
 
@@ -1177,11 +1212,11 @@
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
 
-    new-instance v0, LO/a;
+    new-instance v0, LQ/a;
 
     iget-object v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->l:Landroid/widget/ImageView;
 
-    invoke-direct {v0, v1}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, v1}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {v0}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -1189,7 +1224,7 @@
 
     invoke-virtual {v0}, Lio/reactivex/Completable;->subscribe()Lio/reactivex/disposables/Disposable;
 
-    invoke-static {}, Lld/b;->a()Lld/b;
+    invoke-static {}, Lnd/b;->a()Lnd/b;
 
     move-result-object v0
 
@@ -1205,7 +1240,7 @@
 
     move-result-wide v0
 
-    invoke-static {v0, v1}, LAe/b;->f(J)Ljava/lang/String;
+    invoke-static {v0, v1}, Lca/A;->g(J)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1215,11 +1250,11 @@
 
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->s:Landroid/widget/TextView;
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
     const v3, 0x7f0603ee
 
-    invoke-virtual {v1, v3, v4}, LY/d;->a(IZ)I
+    invoke-virtual {v1, v3, v4}, La0/d;->a(IZ)I
 
     move-result v1
 
@@ -1232,53 +1267,16 @@
     :cond_6
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->h:Landroid/widget/ImageView;
 
-    invoke-static {v0, v2, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v0, v2, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->o:Landroid/widget/ProgressBar;
 
-    invoke-static {p0, v4, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {p0, v4, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     return-void
 .end method
 
-.method public final O9(ILjava/lang/String;)V
-    .locals 3
-
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const/4 v1, 0x0
-
-    new-array v1, v1, [Ljava/lang/Object;
-
-    const-string v2, "mimoji void concatResult[]"
-
-    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v0
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v0
-
-    new-instance v1, Lcom/xiaomi/idm/api/d;
-
-    const/4 v2, 0x1
-
-    invoke-direct {v1, p0, p2, p1, v2}, Lcom/xiaomi/idm/api/d;-><init>(Ljava/lang/Object;Ljava/lang/String;II)V
-
-    invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
-
-    return-void
-.end method
-
-.method public final Pd()V
+.method public final Rd()V
     .locals 9
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -1286,7 +1284,7 @@
         type = 0x0
     .end annotation
 
-    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
+    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
 
     const/4 v1, 0x3
 
@@ -1294,7 +1292,7 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lgd/s;->a(Ljava/lang/Integer;)Lcom/xiaomi/mimoji/common/bean/MimojiItem;
+    invoke-virtual {v0, v1}, Lid/s;->a(Ljava/lang/Integer;)Lcom/xiaomi/mimoji/common/bean/MimojiItem;
 
     move-result-object v0
 
@@ -1322,17 +1320,17 @@
 
     move-result-object p0
 
-    sget-object v6, LY/a;->f:LY/a;
+    sget-object v6, La0/a;->f:La0/a;
 
-    invoke-virtual {v6}, LY/a;->h()Z
+    invoke-virtual {v6}, La0/a;->h()Z
 
     move-result v6
 
-    sget-object v7, LY/d;->c:LY/d;
+    sget-object v7, La0/d;->c:La0/d;
 
     const v8, 0x7f060ac8
 
-    invoke-virtual {v7, v8, v2}, LY/d;->a(IZ)I
+    invoke-virtual {v7, v8, v2}, La0/d;->a(IZ)I
 
     move-result v2
 
@@ -1345,7 +1343,7 @@
     invoke-virtual {v5}, Landroid/widget/ImageView;->clearColorFilter()V
 
     :cond_1
-    const v7, 0x7f080698
+    const v7, 0x7f080699
 
     invoke-virtual {p0, v7}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -1353,7 +1351,7 @@
 
     invoke-virtual {v3, v7}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    const v7, 0x7f080722
+    const v7, 0x7f080723
 
     invoke-virtual {p0, v7}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -1361,7 +1359,7 @@
 
     invoke-virtual {v4, p0}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    const p0, 0x7f0806f5
+    const p0, 0x7f0806f6
 
     invoke-virtual {v5, p0}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
 
@@ -1391,14 +1389,6 @@
     return-void
 .end method
 
-.method public final S5()Landroid/net/Uri;
-    .locals 0
-
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->H:Landroid/net/Uri;
-
-    return-object p0
-.end method
-
 .method public final varargs U2([Ljava/lang/String;)V
     .locals 4
 
@@ -1408,9 +1398,9 @@
 
     if-ne v0, v1, :cond_2
 
-    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
+    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
 
-    invoke-virtual {v0}, Lgd/s;->c()Z
+    invoke-virtual {v0}, Lid/s;->c()Z
 
     move-result v0
 
@@ -1458,11 +1448,11 @@
 
     move-result-object p1
 
-    new-instance v0, Lcom/xiaomi/camera/mivi/qcom/a;
+    new-instance v0, LC/k1;
 
-    const/4 v1, 0x5
+    const/16 v1, 0x1b
 
-    invoke-direct {v0, p0, v1}, Lcom/xiaomi/camera/mivi/qcom/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/k1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
@@ -1471,23 +1461,31 @@
     return-void
 .end method
 
-.method public final Xg(IIJ)V
+.method public final V5()Landroid/net/Uri;
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->H:Landroid/net/Uri;
+
+    return-object p0
+.end method
+
+.method public final Wg(IIJ)V
     .locals 3
 
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->n:Landroid/widget/TextView;
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->A:Landroid/os/Handler;
 
-    iget-object v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->C:LA3/P;
+    iget-object v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->C:LC/r1;
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
-    if-nez p1, :cond_1
+    if-nez p1, :cond_2
 
     iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->n:Landroid/widget/TextView;
 
@@ -1517,13 +1515,15 @@
 
     cmp-long p0, p3, p0
 
-    if-lez p0, :cond_2
+    if-lez p0, :cond_1
 
     invoke-virtual {v0, v1, p3, p4}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_0
-
     :cond_1
+    :goto_0
+    return-void
+
+    :cond_2
     iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->n:Landroid/widget/TextView;
 
     const-string p2, ""
@@ -1536,19 +1536,17 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    :cond_2
-    :goto_0
     return-void
 .end method
 
-.method public final b1(Landroid/net/Uri;)V
+.method public final c1(Landroid/net/Uri;)V
     .locals 1
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
     const-string v0, "MIMOJI onMimojiSaveToLocalFinished"
 
-    invoke-static {p1, v0}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1557,33 +1555,6 @@
     new-array v0, v0, [Ljava/lang/Object;
 
     invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public final fe()V
-    .locals 2
-
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const/4 v0, 0x0
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    const-string v1, "mimoji void resumePlay[]"
-
-    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-static {}, Lld/g;->a()Lld/g;
-
-    move-result-object p0
-
-    if-nez p0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-interface {p0}, Lld/g;->k()Z
 
     return-void
 .end method
@@ -1638,110 +1609,64 @@
 
     iput-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->b:Landroid/view/ViewStub;
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object p1
 
-    const-class v0, Lgd/s;
+    const-class v0, Lid/s;
 
-    invoke-virtual {p1, v0}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {p1, v0}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object p1
 
-    check-cast p1, Lgd/s;
+    check-cast p1, Lid/s;
 
-    iput-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
+    iput-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
 
     const/4 p0, 0x0
 
-    iput p0, p1, Lgd/s;->f:I
+    iput p0, p1, Lid/s;->f:I
 
     return-void
 .end method
 
-.method public final me()V
-    .locals 4
+.method public final je()V
+    .locals 2
 
-    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
-
-    iget v1, v0, Lgd/s;->g:I
-
-    const/4 v2, 0x4
-
-    const/4 v3, 0x0
-
-    if-ne v1, v2, :cond_0
-
-    invoke-virtual {v0, v3}, Lgd/s;->h(I)V
-
-    :cond_0
-    iput-boolean v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->w:Z
+    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->y:Landroid/graphics/Bitmap;
+    new-array v0, v0, [Ljava/lang/Object;
 
-    invoke-virtual {p0, v3}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->of(Z)V
+    const-string v1, "mimoji void resumePlay[]"
 
-    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->o:Landroid/widget/ProgressBar;
+    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {v0, v3, v3}, LA/O2;->r(Landroid/view/View;ZZ)Z
-
-    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->p:Landroid/widget/ImageView;
-
-    invoke-static {v0, v3, v3}, LA/O2;->r(Landroid/view/View;ZZ)Z
-
-    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->q:Landroid/widget/ProgressBar;
-
-    invoke-static {v0, v3, v3}, LA/O2;->r(Landroid/view/View;ZZ)Z
-
-    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->c:Landroid/view/View;
-
-    invoke-static {v0, v3, v3}, LA/O2;->r(Landroid/view/View;ZZ)Z
-
-    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->c:Landroid/view/View;
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {v0, v3}, Landroid/view/View;->setBackgroundColor(I)V
-
-    :cond_1
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->oe()V
-
-    invoke-static {}, Lld/g;->a()Lld/g;
+    invoke-static {}, Lnd/g;->a()Lnd/g;
 
     move-result-object p0
 
-    if-eqz p0, :cond_2
+    if-nez p0, :cond_0
 
-    invoke-interface {p0}, Lld/g;->Yh()V
+    return-void
 
-    :cond_2
+    :cond_0
+    invoke-interface {p0}, Lnd/g;->k()Z
+
     return-void
 .end method
 
-.method public final nc()Z
+.method public final notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->c:Landroid/view/View;
+    invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/AbstractFragment;->notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
 
-    invoke-static {p0}, LA/O2;->o(Landroid/view/View;)Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
-    .locals 0
-
-    invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/AbstractFragment;->notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
-
-    sget-object p1, Lk3/o;->a:Lk3/o;
+    sget-object p1, Lm3/o;->a:Lm3/o;
 
     if-eq p4, p1, :cond_1
 
-    sget-object p1, Lk3/o;->b:Lk3/o;
+    sget-object p1, Lm3/o;->b:Lm3/o;
 
     if-ne p4, p1, :cond_0
 
@@ -1757,75 +1682,60 @@
     const/4 p1, 0x1
 
     :goto_1
-    iput-boolean p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->d0:Z
+    iput-boolean p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->c0:Z
 
     return-void
 .end method
 
-.method public final oe()V
-    .locals 2
+.method public final o8()V
+    .locals 3
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    const/4 v0, 0x0
+    const/16 v1, 0xcb
 
-    iput v0, p0, Lgd/s;->f:I
+    if-ne v0, v1, :cond_1
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
-    move-result-object p0
+    move-result-object v0
 
-    new-instance v0, Lcom/android/camera/features/mode/cinematic/d;
+    if-eqz v0, :cond_1
 
-    const/16 v1, 0x1c
+    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
 
-    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/d;-><init>(I)V
+    invoke-virtual {v0}, Lid/s;->c()Z
 
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    move-result v0
 
-    return-void
-.end method
-
-.method public final of(Z)V
-    .locals 2
-
-    const/4 v0, 0x0
-
-    if-eqz p1, :cond_0
-
-    iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->y:Landroid/graphics/Bitmap;
-
-    if-eqz p1, :cond_0
-
-    invoke-virtual {p1}, Landroid/graphics/Bitmap;->isRecycled()Z
-
-    move-result p1
-
-    if-nez p1, :cond_0
-
-    iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->m:Landroid/widget/ImageView;
-
-    if-eqz p1, :cond_0
-
-    iget-object v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->y:Landroid/graphics/Bitmap;
-
-    invoke-virtual {p1, v1}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
-
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->m:Landroid/widget/ImageView;
-
-    const/4 p1, 0x1
-
-    invoke-static {p0, p1, v0}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    if-eqz v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->m:Landroid/widget/ImageView;
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
-    invoke-static {p0, v0, v0}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    move-result-object v0
 
+    new-instance v1, Ljd/b;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v1, p0, v2}, Ljd/b;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
+
+    :cond_1
     :goto_0
     return-void
+.end method
+
+.method public final o9()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->x:Ljava/lang/String;
+
+    return-object p0
 .end method
 
 .method public final onBackEvent(I)Z
@@ -1841,7 +1751,7 @@
 
     iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->c:Landroid/view/View;
 
-    invoke-static {p1}, LA/O2;->o(Landroid/view/View;)Z
+    invoke-static {p1}, LIg/u;->B(Landroid/view/View;)Z
 
     move-result p1
 
@@ -1849,7 +1759,7 @@
 
     iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->u:Landroid/view/ViewGroup;
 
-    invoke-static {p1}, LA/O2;->o(Landroid/view/View;)Z
+    invoke-static {p1}, LIg/u;->B(Landroid/view/View;)Z
 
     move-result p1
 
@@ -1863,7 +1773,7 @@
 
     invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return v1
 
     :cond_0
     iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->k:Landroid/widget/ImageView;
@@ -1876,13 +1786,12 @@
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
 
-    new-instance p1, Lid/c;
+    new-instance p1, Lkd/d;
 
-    invoke-direct {p1, p0}, Lid/c;-><init>(Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;)V
+    invoke-direct {p1, p0}, Lkd/d;-><init>(Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;)V
 
-    invoke-virtual {p0, p1}, Lcom/xiaomi/mimoji/common/mvp/base/BaseFragmentMimoji;->Wc(Lcom/xiaomi/mimoji/common/mvp/base/BaseFragmentMimoji$b;)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/mimoji/common/mvp/base/BaseFragmentMimoji;->id(Lcom/xiaomi/mimoji/common/mvp/base/BaseFragmentMimoji$b;)V
 
-    :goto_0
     return v1
 
     :cond_1
@@ -1892,7 +1801,7 @@
 .method public final onClick(Landroid/view/View;)V
     .locals 7
 
-    invoke-static {}, Lld/g;->a()Lld/g;
+    invoke-static {}, Lnd/g;->a()Lnd/g;
 
     move-result-object v0
 
@@ -1906,7 +1815,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, Lld/g;->fd()Z
+    invoke-interface {v0}, Lnd/g;->gd()Z
 
     move-result v0
 
@@ -1959,7 +1868,7 @@
 
     invoke-static {p0, p1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto/16 :goto_2
+    return-void
 
     :sswitch_1
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -1985,7 +1894,7 @@
     :cond_2
     const-string p1, "mimoji_play_share"
 
-    invoke-virtual {p0, p1}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->re(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->ve(Ljava/lang/String;)V
 
     iput-boolean v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->w:Z
 
@@ -1994,18 +1903,18 @@
     :try_start_0
     iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->x:Ljava/lang/String;
 
-    invoke-static {p1}, Lgd/q;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lid/q;->a(Ljava/lang/String;)Z
 
     move-result p1
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    const-class v2, Lld/g;
+    const-class v2, Lnd/g;
 
     if-eqz p1, :cond_5
 
     :try_start_1
-    sget-object p1, Lgd/q;->h:Ljava/lang/String;
+    sget-object p1, Lid/q;->h:Ljava/lang/String;
 
     iget-object v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->x:Ljava/lang/String;
 
@@ -2015,7 +1924,7 @@
 
     if-nez p1, :cond_3
 
-    sget-object p1, Lgd/q;->i:Ljava/lang/String;
+    sget-object p1, Lid/q;->i:Ljava/lang/String;
 
     iget-object v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->x:Ljava/lang/String;
 
@@ -2026,17 +1935,17 @@
     if-eqz p1, :cond_5
 
     :cond_3
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    invoke-virtual {p1, v2}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p1, v2}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v3, Lcom/android/camera/fragment/top/w;
+    new-instance v3, Lcom/android/camera/features/mode/capture/j;
 
-    const/16 v4, 0x18
+    const/16 v4, 0x1d
 
-    invoke-direct {v3, v4}, Lcom/android/camera/fragment/top/w;-><init>(I)V
+    invoke-direct {v3, v4}, Lcom/android/camera/features/mode/capture/j;-><init>(I)V
 
     invoke-virtual {p1, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2044,7 +1953,7 @@
 
     const-string v3, "mp4"
 
-    invoke-static {p1, v3}, Lgd/q;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v3}, Lid/q;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -2052,7 +1961,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v4, Ll4/A;->f:Ljava/lang/String;
+    sget-object v4, Ln4/C;->f:Ljava/lang/String;
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -2072,7 +1981,7 @@
 
     move-result-object v5
 
-    invoke-static {v4, v3, p1, v5, v1}, Lq4/d;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;I)Landroid/net/Uri;
+    invoke-static {v4, v3, p1, v5, v1}, Ls4/d;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;I)Landroid/net/Uri;
 
     move-result-object p1
 
@@ -2084,13 +1993,13 @@
 
     move-result-object p1
 
-    invoke-static {}, Lq3/b;->j()Lq3/b;
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
     move-result-object v3
 
-    iget-object v3, v3, Lq3/b;->a:Lq3/a;
+    iget-object v3, v3, Ls3/b;->a:Ls3/a;
 
-    invoke-interface {v3}, Lq3/a;->c()Landroid/location/Location;
+    invoke-interface {v3}, Ls3/a;->c()Landroid/location/Location;
 
     move-result-object v3
 
@@ -2099,50 +2008,50 @@
     goto :goto_0
 
     :cond_4
-    invoke-static {}, Lq3/b;->j()Lq3/b;
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
     move-result-object v3
 
-    iget-object v3, v3, Lq3/b;->a:Lq3/a;
+    iget-object v3, v3, Ls3/b;->a:Ls3/a;
 
-    invoke-interface {v3}, Lq3/a;->d()Landroid/location/Location;
+    invoke-interface {v3}, Ls3/a;->d()Landroid/location/Location;
 
     move-result-object v3
 
     :goto_0
-    invoke-static {}, LC9/d;->b()I
+    invoke-static {}, LD9/d;->b()I
 
     move-result v4
 
-    new-instance v5, Ll4/C$a;
+    new-instance v5, Ln4/E$a;
 
-    invoke-direct {v5}, Ll4/b$a;-><init>()V
+    invoke-direct {v5}, Ln4/b$a;-><init>()V
 
     iget-object v6, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->H:Landroid/net/Uri;
 
-    iput-object v6, v5, Ll4/b$a;->a:Landroid/net/Uri;
+    iput-object v6, v5, Ln4/b$a;->a:Landroid/net/Uri;
 
     iget-object v6, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->x:Ljava/lang/String;
 
-    iput-object v6, v5, Ll4/C$a;->r:Ljava/lang/String;
+    iput-object v6, v5, Ln4/E$a;->r:Ljava/lang/String;
 
-    iput-object p1, v5, Ll4/C$a;->t:Landroid/content/ContentValues;
+    iput-object p1, v5, Ln4/E$a;->t:Landroid/content/ContentValues;
 
-    iput-boolean v0, v5, Ll4/C$a;->u:Z
+    iput-boolean v0, v5, Ln4/E$a;->u:Z
 
-    iput-boolean v0, v5, Ll4/C$a;->v:Z
+    iput-boolean v0, v5, Ln4/E$a;->v:Z
 
-    iput-object v3, v5, Ll4/b$a;->l:Landroid/location/Location;
+    iput-object v3, v5, Ln4/b$a;->l:Landroid/location/Location;
 
-    iput v4, v5, Ll4/C$a;->w:I
+    iput v4, v5, Ln4/E$a;->w:I
 
     const/4 p1, 0x0
 
-    iput-object p1, v5, Ll4/C$a;->s:Ljava/lang/String;
+    iput-object p1, v5, Ln4/E$a;->s:Ljava/lang/String;
 
-    iput-object p1, v5, Ll4/C$a;->x:Ljava/util/List;
+    iput-object p1, v5, Ln4/E$a;->x:Ljava/util/List;
 
-    invoke-virtual {v5}, Ll4/C$a;->a()Ll4/C;
+    invoke-virtual {v5}, Ln4/E$a;->a()Ln4/E;
 
     move-result-object p1
 
@@ -2154,9 +2063,9 @@
 
     check-cast v3, Lcom/android/camera/Camera;
 
-    iget-object v3, v3, Lcom/android/camera/Camera;->g1:Ll4/j;
+    iget-object v3, v3, Lcom/android/camera/Camera;->f1:Ln4/k;
 
-    invoke-virtual {v3, p1}, Ll4/j;->g(Ll4/C;)Landroid/net/Uri;
+    invoke-virtual {v3, p1}, Ln4/k;->g(Ln4/E;)Landroid/net/Uri;
 
     iput-boolean v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->M:Z
 
@@ -2167,29 +2076,29 @@
 
     iget-object v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->H:Landroid/net/Uri;
 
-    invoke-static {v3, p1, v1}, Ljc/a;->e(Landroid/net/Uri;Landroid/content/Context;Z)V
+    invoke-static {v3, p1, v1}, Llc/a;->e(Landroid/net/Uri;Landroid/content/Context;Z)V
 
     iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->g:Lcom/android/camera/ui/ColorImageView;
 
-    invoke-static {p1, v1, v0}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {p1, v1, v0}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    invoke-virtual {p1, v2}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p1, v2}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v1, Lcom/xiaomi/mimoji/common/module/g;
+    new-instance v1, Lh6/b;
 
-    const/16 v2, 0xb
+    const/4 v2, 0x6
 
-    invoke-direct {v1, v2}, Lcom/xiaomi/mimoji/common/module/g;-><init>(I)V
+    invoke-direct {v1, v2}, Lh6/b;-><init>(I)V
 
     invoke-virtual {p1, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
-    goto/16 :goto_2
+    return-void
 
     :catch_0
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -2200,7 +2109,7 @@
 
     invoke-static {p1, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->t8()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->o8()V
 
     goto/16 :goto_2
 
@@ -2217,9 +2126,9 @@
     return-void
 
     :sswitch_2
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->xc()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->yc()V
 
-    goto :goto_2
+    return-void
 
     :sswitch_3
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -2230,21 +2139,21 @@
 
     iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->o:Landroid/widget/ProgressBar;
 
-    invoke-static {p1, v0, v0}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {p1, v0, v0}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->h:Landroid/widget/ImageView;
 
-    invoke-static {p0, v0, v0}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {p0, v0, v0}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
-    invoke-static {}, Lld/g;->a()Lld/g;
+    invoke-static {}, Lnd/g;->a()Lnd/g;
 
     move-result-object p0
 
     if-eqz p0, :cond_7
 
-    invoke-interface {p0}, Lld/g;->m1()V
+    invoke-interface {p0}, Lnd/g;->X0()V
 
-    goto :goto_2
+    return-void
 
     :sswitch_4
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -2253,23 +2162,23 @@
 
     invoke-static {p1, v2}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->oe()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->se()V
 
     iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->g:Lcom/android/camera/ui/ColorImageView;
 
-    invoke-static {p1}, LA/O2;->o(Landroid/view/View;)Z
+    invoke-static {p1}, LIg/u;->B(Landroid/view/View;)Z
 
     move-result p1
 
     if-nez p1, :cond_7
 
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Pd()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Rd()V
 
     iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->g:Lcom/android/camera/ui/ColorImageView;
 
-    invoke-static {p0, v1, v0}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {p0, v1, v0}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
-    goto :goto_2
+    return-void
 
     :sswitch_5
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -2288,13 +2197,13 @@
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
 
-    new-instance p1, Lid/c;
+    new-instance p1, Lkd/d;
 
-    invoke-direct {p1, p0}, Lid/c;-><init>(Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;)V
+    invoke-direct {p1, p0}, Lkd/d;-><init>(Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;)V
 
-    invoke-virtual {p0, p1}, Lcom/xiaomi/mimoji/common/mvp/base/BaseFragmentMimoji;->Wc(Lcom/xiaomi/mimoji/common/mvp/base/BaseFragmentMimoji$b;)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/mimoji/common/mvp/base/BaseFragmentMimoji;->id(Lcom/xiaomi/mimoji/common/mvp/base/BaseFragmentMimoji$b;)V
 
-    goto :goto_2
+    return-void
 
     :sswitch_6
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -2303,33 +2212,31 @@
 
     invoke-static {p1, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
+    iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
 
     const/4 v1, 0x3
 
-    iput v1, p1, Lgd/s;->f:I
+    iput v1, p1, Lid/s;->f:I
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v1, Ldd/d;
+    new-instance v1, Le1/h;
 
-    const/4 v2, 0x7
+    const/4 v2, 0x6
 
-    invoke-direct {v1, v2}, Ldd/d;-><init>(I)V
+    invoke-direct {v1, v2}, Le1/h;-><init>(I)V
 
     invoke-virtual {p1, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->g:Lcom/android/camera/ui/ColorImageView;
 
-    invoke-static {p0, v0, v0}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {p0, v0, v0}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
     :cond_7
     :goto_2
     return-void
-
-    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -2368,7 +2275,7 @@
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onPause()V
 
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->fe()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->je()V
 
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->y:Landroid/graphics/Bitmap;
 
@@ -2404,15 +2311,15 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->onResume()V
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/z0;
+    const-class v1, LX3/z0;
 
-    invoke-virtual {v0, v1}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {v0, v1}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
 
     move-result-object v0
 
-    check-cast v0, LV3/z0;
+    check-cast v0, LX3/z0;
 
     const/4 v1, 0x0
 
@@ -2428,9 +2335,9 @@
     iput-boolean v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->w:Z
 
     :cond_1
-    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
+    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
 
-    iget v0, v0, Lgd/s;->g:I
+    iget v0, v0, Lid/s;->g:I
 
     const/4 v2, 0x4
 
@@ -2444,13 +2351,13 @@
 
     invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Lld/g;->a()Lld/g;
+    invoke-static {}, Lnd/g;->a()Lnd/g;
 
     move-result-object v0
 
     if-eqz v0, :cond_2
 
-    invoke-interface {v0}, Lld/g;->c8()V
+    invoke-interface {v0}, Lnd/g;->F8()V
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -2474,19 +2381,19 @@
 
     if-eqz v0, :cond_0
 
-    sget-object v0, Lgd/q;->g:Ljava/lang/String;
+    sget-object v0, Lid/q;->g:Ljava/lang/String;
 
-    sget-object v1, Lgd/q;->k:Ljava/lang/String;
+    sget-object v1, Lid/q;->k:Ljava/lang/String;
 
-    sget-object v2, Lgd/q;->m:Ljava/lang/String;
+    sget-object v2, Lid/q;->m:Ljava/lang/String;
 
-    sget-object v3, Lgd/q;->j:Ljava/lang/String;
+    sget-object v3, Lid/q;->j:Ljava/lang/String;
 
     filled-new-array {v0, v1, v2, v3}, [Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/y;->b([Ljava/lang/String;)V
+    invoke-static {v0}, Llc/x;->b([Ljava/lang/String;)V
 
     const/4 v0, 0x0
 
@@ -2496,6 +2403,18 @@
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStop()V
 
     return-void
+.end method
+
+.method public final pc()Z
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->c:Landroid/view/View;
+
+    invoke-static {p0}, LIg/u;->B(Landroid/view/View;)Z
+
+    move-result p0
+
+    return p0
 .end method
 
 .method public final provideAnimateElement(ILjava/util/List;I)V
@@ -2515,19 +2434,19 @@
 
     if-ne p3, p1, :cond_3
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object p1
 
     const/4 p2, 0x1
 
-    iput-boolean p2, p1, Ld0/j;->r:Z
+    iput-boolean p2, p1, Lf0/j;->r:Z
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    iput-boolean p2, p1, Le0/o;->q:Z
+    iput-boolean p2, p1, Lg0/s;->q:Z
 
     iget-object p1, p0, Lcom/xiaomi/mimoji/common/mvp/base/BaseFragmentMimoji;->a:Lmiuix/appcompat/app/AlertDialog;
 
@@ -2540,11 +2459,11 @@
     iput-object p1, p0, Lcom/xiaomi/mimoji/common/mvp/base/BaseFragmentMimoji;->a:Lmiuix/appcompat/app/AlertDialog;
 
     :cond_0
-    iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
+    iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
 
-    iget-object p2, p1, Lgd/s;->n:Lmiuix/appcompat/app/ProgressDialog;
+    iget-object p2, p1, Lid/s;->n:Lmiuix/appcompat/app/ProgressDialog;
 
-    iget-object p1, p1, Lgd/s;->o:Lgd/i;
+    iget-object p1, p1, Lid/s;->o:Lid/h;
 
     :try_start_0
     invoke-virtual {p2}, Landroid/app/Dialog;->isShowing()Z
@@ -2572,49 +2491,49 @@
     :goto_0
     if-eqz p1, :cond_2
 
-    iget-object p2, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
+    iget-object p2, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
 
-    iget-boolean p2, p2, Lgd/s;->l:Z
+    iget-boolean p2, p2, Lid/s;->l:Z
 
     if-eqz p2, :cond_2
 
-    invoke-virtual {p1}, Lgd/i;->a()V
+    invoke-virtual {p1}, Lid/h;->a()V
 
     :cond_2
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance p2, Lid/b;
+    new-instance p2, Lcom/android/camera/features/mode/cinematic/j;
 
-    const/4 p3, 0x0
+    const/16 p3, 0x18
 
-    invoke-direct {p2, p3}, Lid/b;-><init>(I)V
+    invoke-direct {p2, p3}, Lcom/android/camera/features/mode/cinematic/j;-><init>(I)V
 
     invoke-virtual {p1, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->t8()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->o8()V
 
     :cond_3
     iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->c:Landroid/view/View;
 
-    invoke-static {p1}, LA/O2;->o(Landroid/view/View;)Z
+    invoke-static {p1}, LIg/u;->B(Landroid/view/View;)Z
 
     move-result p1
 
     if-eqz p1, :cond_4
 
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->me()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->qe()V
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lad/e;
+    new-instance p1, Lcom/android/camera/fragment/top/n;
 
-    const/16 p2, 0x1b
+    const/16 p2, 0x10
 
-    invoke-direct {p1, p2}, Lad/e;-><init>(I)V
+    invoke-direct {p1, p2}, Lcom/android/camera/fragment/top/n;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2698,10 +2617,304 @@
     return-void
 .end method
 
-.method public final re(Ljava/lang/String;)V
+.method public final qe()V
     .locals 4
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
+    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
+
+    iget v1, v0, Lid/s;->g:I
+
+    const/4 v2, 0x4
+
+    const/4 v3, 0x0
+
+    if-ne v1, v2, :cond_0
+
+    invoke-virtual {v0, v3}, Lid/s;->h(I)V
+
+    :cond_0
+    iput-boolean v3, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->w:Z
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->y:Landroid/graphics/Bitmap;
+
+    invoke-virtual {p0, v3}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->qf(Z)V
+
+    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->o:Landroid/widget/ProgressBar;
+
+    invoke-static {v0, v3, v3}, LIg/u;->F(Landroid/view/View;ZZ)Z
+
+    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->p:Landroid/widget/ImageView;
+
+    invoke-static {v0, v3, v3}, LIg/u;->F(Landroid/view/View;ZZ)Z
+
+    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->q:Landroid/widget/ProgressBar;
+
+    invoke-static {v0, v3, v3}, LIg/u;->F(Landroid/view/View;ZZ)Z
+
+    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->c:Landroid/view/View;
+
+    invoke-static {v0, v3, v3}, LIg/u;->F(Landroid/view/View;ZZ)Z
+
+    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->c:Landroid/view/View;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0, v3}, Landroid/view/View;->setBackgroundColor(I)V
+
+    :cond_1
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->se()V
+
+    invoke-static {}, Lnd/g;->a()Lnd/g;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_2
+
+    invoke-interface {p0}, Lnd/g;->ai()V
+
+    :cond_2
+    return-void
+.end method
+
+.method public final qf(Z)V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_0
+
+    iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->y:Landroid/graphics/Bitmap;
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p1}, Landroid/graphics/Bitmap;->isRecycled()Z
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->m:Landroid/widget/ImageView;
+
+    if-eqz p1, :cond_0
+
+    iget-object v1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->y:Landroid/graphics/Bitmap;
+
+    invoke-virtual {p1, v1}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->m:Landroid/widget/ImageView;
+
+    const/4 p1, 0x1
+
+    invoke-static {p0, p1, v0}, LIg/u;->F(Landroid/view/View;ZZ)Z
+
+    return-void
+
+    :cond_0
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->m:Landroid/widget/ImageView;
+
+    invoke-static {p0, v0, v0}, LIg/u;->F(Landroid/view/View;ZZ)Z
+
+    return-void
+.end method
+
+.method public final register(LU3/f;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
+
+    const-class v0, Lnd/d;
+
+    check-cast p1, LU3/g;
+
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
+
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
+
+    iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
+
+    if-nez p1, :cond_0
+
+    invoke-static {}, Lb0/a;->d()Lj0/a;
+
+    move-result-object p1
+
+    const-class v0, Lid/s;
+
+    invoke-virtual {p1, v0}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
+
+    move-result-object p1
+
+    check-cast p1, Lid/s;
+
+    iput-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
+
+    :cond_0
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
+
+    iget-boolean p0, p0, Lid/s;->l:Z
+
+    if-eqz p0, :cond_1
+
+    sget-object p0, Lid/h;->o:Lio/reactivex/disposables/CompositeDisposable;
+
+    sget-object p0, Lid/h$b;->a:Lid/h;
+
+    invoke-virtual {p0}, Lid/h;->a()V
+
+    :cond_1
+    return-void
+.end method
+
+.method public final requestRender()V
+    .locals 1
+
+    iget-boolean v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->c0:Z
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/android/camera/ActivityBase;
+
+    iget-object p0, p0, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
+
+    invoke-virtual {p0}, Lq5/f;->requestRender()V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public final sa(J)V
+    .locals 0
+
+    iput-wide p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Q:J
+
+    return-void
+.end method
+
+.method public final se()V
+    .locals 2
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lid/s;->f:I
+
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, Lkd/a;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lkd/a;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final unRegister(LU3/f;)V
+    .locals 2
+
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
+
+    const-class v0, Lnd/d;
+
+    check-cast p1, LU3/g;
+
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
+
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->se()V
+
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
+
+    invoke-static {}, Lnd/b;->a()Lnd/b;
+
+    move-result-object p1
+
+    if-nez p1, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
+
+    invoke-virtual {p0}, Lid/s;->reset()V
+
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, Lcom/android/camera/features/mode/cinematic/e;
+
+    const/16 v0, 0x1d
+
+    invoke-direct {p1, v0}, Lcom/android/camera/features/mode/cinematic/e;-><init>(I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    goto :goto_0
+
+    :cond_0
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    const/16 v1, 0xb8
+
+    if-eq v0, v1, :cond_1
+
+    const/16 v1, 0xcb
+
+    if-eq v0, v1, :cond_1
+
+    invoke-interface {p1}, Lnd/b;->rh()V
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
+
+    invoke-virtual {p0}, Lid/s;->reset()V
+
+    :cond_1
+    :goto_0
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, Le2/h;
+
+    const/16 v0, 0x9
+
+    invoke-direct {p1, v0}, Le2/h;-><init>(I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final v0(Landroid/graphics/Bitmap;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->y:Landroid/graphics/Bitmap;
+
+    return-void
+.end method
+
+.method public final ve(Ljava/lang/String;)V
+    .locals 4
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lid/s;
 
     const/4 v0, 0x1
 
@@ -2709,7 +2922,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lgd/s;->a(Ljava/lang/Integer;)Lcom/xiaomi/mimoji/common/bean/MimojiItem;
+    invoke-virtual {p0, v0}, Lid/s;->a(Ljava/lang/Integer;)Lcom/xiaomi/mimoji/common/bean/MimojiItem;
 
     move-result-object p0
 
@@ -2727,15 +2940,15 @@
     move-object p0, v0
 
     :goto_0
-    new-instance v1, LUb/h;
+    new-instance v1, LWb/h;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     const-string v2, "key_mimoji_click"
 
-    iput-object v2, v1, LUb/h;->a:Ljava/lang/String;
+    iput-object v2, v1, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v2, LUb/f;
+    new-instance v2, LWb/f;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
@@ -2743,259 +2956,39 @@
 
     invoke-direct {v3}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v3, v2, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v3, v2, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v3, Ljava/util/LinkedHashMap;
 
     invoke-direct {v3}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v3, v2, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v3, v2, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v3, Ljava/util/LinkedHashMap;
 
     invoke-direct {v3}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v3, v2, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v3, v2, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v2, v1, LUb/h;->b:LUb/f;
+    iput-object v2, v1, LWb/h;->b:LWb/f;
 
-    new-instance v2, Lod/a;
+    new-instance v2, Lqd/a;
 
     const-string v3, "null"
 
-    invoke-direct {v2, p1, v0, v3, p0}, Lod/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v2, p1, v0, v3, p0}, Lqd/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v1, v2}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {v1, v2}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {v1}, LUb/h;->d()V
+    invoke-virtual {v1}, LWb/h;->d()V
 
     return-void
 .end method
 
-.method public final register(LS3/f;)V
-    .locals 1
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
-
-    const-class v0, Lld/d;
-
-    check-cast p1, LS3/g;
-
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
-
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
-
-    iget-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
-
-    if-nez p1, :cond_0
-
-    invoke-static {}, LZ/a;->e()Lh0/a;
-
-    move-result-object p1
-
-    const-class v0, Lgd/s;
-
-    invoke-virtual {p1, v0}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
-
-    move-result-object p1
-
-    check-cast p1, Lgd/s;
-
-    iput-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
-
-    :cond_0
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
-
-    iget-boolean p0, p0, Lgd/s;->l:Z
-
-    if-eqz p0, :cond_1
-
-    sget-object p0, Lgd/i;->o:Lio/reactivex/disposables/CompositeDisposable;
-
-    sget-object p0, Lgd/i$b;->a:Lgd/i;
-
-    invoke-virtual {p0}, Lgd/i;->a()V
-
-    :cond_1
-    return-void
-.end method
-
-.method public final requestRender()V
-    .locals 1
-
-    iget-boolean v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->d0:Z
-
-    if-eqz v0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object p0
-
-    check-cast p0, Lcom/android/camera/ActivityBase;
-
-    iget-object p0, p0, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
-
-    invoke-virtual {p0}, Lo5/f;->requestRender()V
-
-    :cond_1
-    return-void
-.end method
-
-.method public final t8()V
+.method public final yc()V
     .locals 3
 
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    const/16 v1, 0xcb
-
-    if-ne v0, v1, :cond_1
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_1
-
-    iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
-
-    invoke-virtual {v0}, Lgd/s;->c()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v0
-
-    new-instance v1, LA/x1;
-
-    const/16 v2, 0x1d
-
-    invoke-direct {v1, p0, v2}, LA/x1;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
-
-    :cond_1
-    :goto_0
-    return-void
-.end method
-
-.method public final t9()Ljava/lang/String;
-    .locals 0
-
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->x:Ljava/lang/String;
-
-    return-object p0
-.end method
-
-.method public final ua(J)V
-    .locals 0
-
-    iput-wide p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Q:J
-
-    return-void
-.end method
-
-.method public final unRegister(LS3/f;)V
-    .locals 2
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
-
-    const-class v0, Lld/d;
-
-    check-cast p1, LS3/g;
-
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
-
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->oe()V
-
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
-
-    invoke-static {}, Lld/b;->a()Lld/b;
-
-    move-result-object p1
-
-    if-nez p1, :cond_0
-
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
-
-    invoke-virtual {p0}, Lgd/s;->reset()V
-
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, Lcom/android/camera/features/mode/cinematic/h;
-
-    const/16 v0, 0x15
-
-    const/4 v1, 0x0
-
-    invoke-direct {p1, v0, v1}, Lcom/android/camera/features/mode/cinematic/h;-><init>(IB)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    goto :goto_0
-
-    :cond_0
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    const/16 v1, 0xb8
-
-    if-eq v0, v1, :cond_1
-
-    const/16 v1, 0xcb
-
-    if-eq v0, v1, :cond_1
-
-    invoke-interface {p1}, Lld/b;->qh()V
-
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->Y:Lgd/s;
-
-    invoke-virtual {p0}, Lgd/s;->reset()V
-
-    :cond_1
-    :goto_0
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, LV1/G;
-
-    const/16 v0, 0x1d
-
-    invoke-direct {p1, v0}, LV1/G;-><init>(I)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    return-void
-.end method
-
-.method public final w0(Landroid/graphics/Bitmap;)V
-    .locals 0
-
-    iput-object p1, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->y:Landroid/graphics/Bitmap;
-
-    return-void
-.end method
-
-.method public final xc()V
-    .locals 3
-
-    invoke-static {}, Lld/g;->a()Lld/g;
+    invoke-static {}, Lnd/g;->a()Lnd/g;
 
     move-result-object v0
 
@@ -3009,7 +3002,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, Lld/g;->fd()Z
+    invoke-interface {v0}, Lnd/g;->gd()Z
 
     move-result v0
 
@@ -3049,19 +3042,19 @@
 
     invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, Lrd/b;->c()Lrd/b;
+    invoke-static {}, Ltd/b;->c()Ltd/b;
 
     move-result-object v0
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1, v1}, Lrd/b;->a(II)V
+    invoke-virtual {v0, v1, v1}, Ltd/b;->a(II)V
 
     const-string v0, "mimoji_play_save"
 
-    invoke-virtual {p0, v0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->re(Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->ve(Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->fe()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->je()V
 
     iget-object v0, p0, Lcom/xiaomi/mimoji/common/fragment/other/FragmentMimojiFullScreen;->h:Landroid/widget/ImageView;
 
@@ -3092,33 +3085,33 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v2, v1}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v0, v2, v1}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, Lld/g;
+    const-class v1, Lnd/g;
 
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lcom/xiaomi/milive/mode/e;
+    new-instance v1, Lh2/c;
 
-    const/4 v2, 0x5
+    const/4 v2, 0x4
 
-    invoke-direct {v1, v2}, Lcom/xiaomi/milive/mode/e;-><init>(I)V
+    invoke-direct {v1, v2}, Lh2/c;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraWorkScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v1, Lid/a;
+    new-instance v1, LC/z1;
 
-    const/4 v2, 0x0
+    const/16 v2, 0x16
 
-    invoke-direct {v1, p0, v2}, Lid/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/z1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_3
     :goto_0

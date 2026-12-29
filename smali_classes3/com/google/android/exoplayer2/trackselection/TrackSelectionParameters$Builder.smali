@@ -1014,16 +1014,6 @@
 
 .method private init(Lcom/google/android/exoplayer2/trackselection/TrackSelectionParameters;)V
     .locals 2
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "preferredVideoMimeTypes",
-            "preferredAudioLanguages",
-            "preferredAudioMimeTypes",
-            "preferredTextLanguages",
-            "overrides",
-            "disabledTrackTypes"
-        }
-    .end annotation
 
     iget v0, p1, Lcom/google/android/exoplayer2/trackselection/TrackSelectionParameters;->maxVideoWidth:I
 
@@ -1214,7 +1204,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const-string v0, "captioning"
@@ -1547,7 +1537,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     filled-new-array {p1}, [Ljava/lang/String;
@@ -1558,7 +1548,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1591,7 +1580,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     filled-new-array {p1}, [Ljava/lang/String;
@@ -1602,7 +1591,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1643,7 +1631,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     filled-new-array {p1}, [Ljava/lang/String;
@@ -1654,7 +1642,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1710,7 +1697,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     filled-new-array {p1}, [Ljava/lang/String;
@@ -1721,7 +1708,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1766,7 +1752,7 @@
 
     invoke-virtual {p2, p1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p2, p0, Lcom/google/android/exoplayer2/trackselection/TrackSelectionParameters$Builder;->disabledTrackTypes:Ljava/util/HashSet;
@@ -1777,7 +1763,6 @@
 
     invoke-virtual {p2, p1}, Ljava/util/HashSet;->remove(Ljava/lang/Object;)Z
 
-    :goto_0
     return-object p0
 .end method
 

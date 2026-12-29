@@ -36,27 +36,27 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$v;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Ej(Lcom/android/camera/fragment/top/FragmentTopAlert;)V
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Fj(Lcom/android/camera/fragment/top/FragmentTopAlert;)V
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Qj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/TextView;
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Rj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/TextView;
 
     move-result-object v0
 
-    invoke-static {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Wj(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/view/View;)V
+    invoke-static {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Xj(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/view/View;)V
 
-    sget-object p0, LS3/g$a;->a:LS3/g;
+    sget-object p0, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/g1;
+    const-class v0, LX3/g1;
 
-    invoke-virtual {p0, v0}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p0, v0}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LV1/z;
+    new-instance v0, Lcom/android/camera/features/mode/capture/j;
 
-    const/16 v1, 0xa
+    const/4 v1, 0x4
 
-    invoke-direct {v0, v1}, LV1/z;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/capture/j;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

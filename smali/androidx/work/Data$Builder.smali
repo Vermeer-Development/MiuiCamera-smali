@@ -156,13 +156,13 @@
 
     sget-object v2, Lkotlin/jvm/internal/D;->a:Lkotlin/jvm/internal/E;
 
-    invoke-virtual {v2, v1}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v1}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v1
 
     sget-object v3, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -181,7 +181,7 @@
     :cond_1
     sget-object v3, Ljava/lang/Byte;->TYPE:Ljava/lang/Class;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -199,7 +199,7 @@
     :cond_2
     sget-object v3, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -217,7 +217,7 @@
     :cond_3
     sget-object v3, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -235,7 +235,7 @@
     :cond_4
     sget-object v3, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -253,7 +253,7 @@
     :cond_5
     sget-object v3, Ljava/lang/Double;->TYPE:Ljava/lang/Class;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -271,7 +271,7 @@
     :cond_6
     const-class v3, Ljava/lang/String;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -289,7 +289,7 @@
     :cond_7
     const-class v3, [Ljava/lang/Boolean;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -307,7 +307,7 @@
     :cond_8
     const-class v3, [Ljava/lang/Byte;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -325,7 +325,7 @@
     :cond_9
     const-class v3, [Ljava/lang/Integer;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -343,7 +343,7 @@
     :cond_a
     const-class v3, [Ljava/lang/Long;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -361,7 +361,7 @@
     :cond_b
     const-class v3, [Ljava/lang/Float;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -379,7 +379,7 @@
     :cond_c
     const-class v3, [Ljava/lang/Double;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -395,7 +395,7 @@
     :cond_d
     const-class v3, [Ljava/lang/String;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -411,7 +411,7 @@
     :cond_e
     const-class v3, [Z
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -432,7 +432,7 @@
     :cond_f
     const-class v3, [B
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -453,7 +453,7 @@
     :cond_10
     const-class v3, [I
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -474,7 +474,7 @@
     :cond_11
     const-class v3, [J
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -495,7 +495,7 @@
     :cond_12
     const-class v3, [F
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v3
 
@@ -516,7 +516,7 @@
     :cond_13
     const-class v3, [D
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v2
 

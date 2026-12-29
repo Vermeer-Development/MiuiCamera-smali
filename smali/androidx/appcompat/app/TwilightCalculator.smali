@@ -66,7 +66,7 @@
 
 # virtual methods
 .method public calculateTwilight(JDD)V
-    .locals 19
+    .locals 17
 
     move-object/from16 v0, p0
 
@@ -88,93 +88,89 @@
 
     add-float/2addr v4, v5
 
-    float-to-double v11, v4
+    float-to-double v5, v4
 
     const-wide v7, 0x3fa11c5fc0000000L    # 0.03341960161924362
 
-    move-wide v5, v11
+    move-wide v9, v5
 
-    move-wide v9, v11
+    invoke-static/range {v5 .. v10}, LAc/d0;->a(DDD)D
 
-    invoke-static/range {v5 .. v10}, Landroidx/appcompat/app/h;->d(DDD)D
+    move-result-wide v15
 
-    move-result-wide v17
+    const/high16 v7, 0x40000000    # 2.0f
 
-    const/high16 v5, 0x40000000    # 2.0f
+    mul-float/2addr v7, v4
 
-    mul-float/2addr v5, v4
+    float-to-double v11, v7
 
-    float-to-double v13, v5
+    const-wide v13, 0x3f36e05b00000000L    # 3.4906598739326E-4
 
-    const-wide v15, 0x3f36e05b00000000L    # 3.4906598739326E-4
-
-    invoke-static/range {v13 .. v18}, Landroidx/appcompat/app/h;->d(DDD)D
-
-    move-result-wide v5
-
-    const/high16 v7, 0x40400000    # 3.0f
-
-    mul-float/2addr v4, v7
-
-    float-to-double v7, v4
-
-    invoke-static {v7, v8}, Ljava/lang/Math;->sin(D)D
+    invoke-static/range {v11 .. v16}, LAc/d0;->a(DDD)D
 
     move-result-wide v7
 
-    const-wide v9, 0x3ed5f61cc0000000L    # 5.236000106378924E-6
+    const/high16 v9, 0x40400000    # 3.0f
 
-    mul-double/2addr v7, v9
+    mul-float/2addr v4, v9
 
-    add-double/2addr v7, v5
+    float-to-double v9, v4
 
-    const-wide v4, 0x3ffcbed85e1ce332L    # 1.796593063
+    invoke-static {v9, v10}, Ljava/lang/Math;->sin(D)D
 
-    add-double/2addr v7, v4
+    move-result-wide v9
 
-    const-wide v4, 0x400921fb54442d18L    # Math.PI
+    const-wide v11, 0x3ed5f61cc0000000L    # 5.236000106378924E-6
 
-    add-double v13, v7, v4
+    mul-double/2addr v9, v11
 
-    move-wide/from16 v4, p5
+    add-double/2addr v9, v7
 
-    neg-double v4, v4
+    const-wide v7, 0x3ffcbed85e1ce332L    # 1.796593063
 
-    const-wide v6, 0x4076800000000000L    # 360.0
+    add-double/2addr v9, v7
 
-    div-double/2addr v4, v6
+    const-wide v7, 0x400921fb54442d18L    # Math.PI
 
-    const v6, 0x3a6bedfa    # 9.0E-4f
+    add-double v11, v9, v7
 
-    sub-float/2addr v3, v6
+    move-wide/from16 v7, p5
 
-    float-to-double v7, v3
+    neg-double v7, v7
 
-    sub-double/2addr v7, v4
+    const-wide v9, 0x4076800000000000L    # 360.0
 
-    invoke-static {v7, v8}, Ljava/lang/Math;->round(D)J
+    div-double/2addr v7, v9
 
-    move-result-wide v7
+    const v4, 0x3a6bedfa    # 9.0E-4f
 
-    long-to-float v3, v7
+    sub-float/2addr v3, v4
 
-    add-float/2addr v3, v6
+    float-to-double v9, v3
 
-    float-to-double v6, v3
+    sub-double/2addr v9, v7
 
-    add-double v9, v6, v4
+    invoke-static {v9, v10}, Ljava/lang/Math;->round(D)J
+
+    move-result-wide v9
+
+    long-to-float v3, v9
+
+    add-float/2addr v3, v4
+
+    float-to-double v3, v3
+
+    add-double v9, v3, v7
 
     const-wide v7, 0x3f75b573eab367a1L    # 0.0053
 
-    move-wide v5, v11
-
-    invoke-static/range {v5 .. v10}, Landroidx/appcompat/app/h;->d(DDD)D
+    invoke-static/range {v5 .. v10}, LAc/d0;->a(DDD)D
 
     move-result-wide v3
 
     const-wide/high16 v5, 0x4000000000000000L    # 2.0
 
-    mul-double/2addr v5, v13
+    mul-double/2addr v5, v11
 
     invoke-static {v5, v6}, Ljava/lang/Math;->sin(D)D
 
@@ -186,7 +182,7 @@
 
     add-double/2addr v5, v3
 
-    invoke-static {v13, v14}, Ljava/lang/Math;->sin(D)D
+    invoke-static {v11, v12}, Ljava/lang/Math;->sin(D)D
 
     move-result-wide v3
 
@@ -322,11 +318,10 @@
 
     iput v11, v0, Landroidx/appcompat/app/TwilightCalculator;->state:I
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iput v4, v0, Landroidx/appcompat/app/TwilightCalculator;->state:I
 
-    :goto_0
     return-void
 .end method

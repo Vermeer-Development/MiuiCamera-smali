@@ -1,84 +1,154 @@
 .class public final LZ8/c;
-.super LZ8/f;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "LZ8/f<",
-        "Ljava/lang/Object;",
-        ">;"
-    }
-.end annotation
-
-
 # instance fields
-.field public final synthetic a:Ljava/lang/reflect/Method;
+.field public final a:Ljava/lang/ThreadLocal;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/lang/ThreadLocal<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public final synthetic b:Ljava/lang/Object;
-
-.field public final synthetic c:Ljava/lang/Class;
+.field public final b:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/reflect/Method;Ljava/lang/Object;Ljava/lang/Class;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LZ8/c;->a:Ljava/lang/reflect/Method;
+    new-instance v0, Ljava/lang/ThreadLocal;
 
-    iput-object p2, p0, LZ8/c;->b:Ljava/lang/Object;
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
 
-    iput-object p3, p0, LZ8/c;->c:Ljava/lang/Class;
+    iput-object v0, p0, LZ8/c;->a:Ljava/lang/ThreadLocal;
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, LZ8/c;->b:Ljava/util/ArrayList;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/lang/Object;"
-        }
-    .end annotation
+.method public final varargs declared-synchronized a(ILjava/lang/String;[Ljava/lang/Object;)V
+    .locals 1
+    .param p2    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p3    # [Ljava/lang/Object;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
 
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/reflect/InvocationTargetException;,
-            Ljava/lang/IllegalAccessException;
-        }
-    .end annotation
+    monitor-enter p0
 
-    iget-object v0, p0, LZ8/c;->c:Ljava/lang/Class;
+    :try_start_0
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    filled-new-array {v0}, [Ljava/lang/Object;
+    iget-object p1, p0, LZ8/c;->a:Ljava/lang/ThreadLocal;
+
+    invoke-virtual {p1}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
 
     move-result-object v0
 
-    iget-object v1, p0, LZ8/c;->a:Ljava/lang/reflect/Method;
+    check-cast v0, Ljava/lang/String;
 
-    iget-object p0, p0, LZ8/c;->b:Ljava/lang/Object;
+    if-eqz v0, :cond_0
 
-    invoke-virtual {v1, p0, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1}, Ljava/lang/ThreadLocal;->remove()V
 
-    move-result-object p0
+    :cond_0
+    array-length p1, p3
 
-    return-object p0
-.end method
+    if-nez p1, :cond_1
 
-.method public final toString()Ljava/lang/String;
-    .locals 0
+    goto :goto_0
 
-    iget-object p0, p0, LZ8/c;->c:Ljava/lang/Class;
+    :cond_1
+    invoke-static {p2, p3}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
-    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    :goto_0
+    monitor-enter p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    move-result-object p0
+    :try_start_1
+    iget-object p1, p0, LZ8/c;->b:Ljava/util/ArrayList;
 
-    return-object p0
+    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :cond_2
+    :goto_1
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_3
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, LZ8/a;
+
+    invoke-interface {p2}, LZ8/a;->b()Z
+
+    move-result p3
+
+    if-eqz p3, :cond_2
+
+    invoke-interface {p2}, LZ8/a;->a()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    goto :goto_1
+
+    :catchall_0
+    move-exception p1
+
+    goto :goto_2
+
+    :cond_3
+    :try_start_2
+    monitor-exit p0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    monitor-exit p0
+
+    return-void
+
+    :goto_2
+    :try_start_3
+    monitor-exit p0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    :try_start_4
+    throw p1
+
+    :goto_3
+    monitor-exit p0
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    throw p1
+
+    :catchall_1
+    move-exception p1
+
+    goto :goto_3
 .end method

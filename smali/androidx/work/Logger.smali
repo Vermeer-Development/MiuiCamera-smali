@@ -147,15 +147,13 @@
 
     move-result v0
 
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const/16 v2, 0x17
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+    const/16 v1, 0x17
 
     const-string v2, "WM-"
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v2}, LAc/d0;->k(ILjava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
 
     sget v2, Landroidx/work/Logger;->MAX_PREFIXED_TAG_LENGTH:I
 

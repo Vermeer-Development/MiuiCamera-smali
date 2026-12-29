@@ -73,13 +73,12 @@
     .line 2
     iput p3, p0, Landroidx/core/view/NestedScrollingParentHelper;->mNestedScrollAxesNonTouch:I
 
-    goto :goto_0
+    return-void
 
     .line 3
     :cond_0
     iput p3, p0, Landroidx/core/view/NestedScrollingParentHelper;->mNestedScrollAxesTouch:I
 
-    :goto_0
     return-void
 .end method
 
@@ -114,12 +113,11 @@
     .line 2
     iput v0, p0, Landroidx/core/view/NestedScrollingParentHelper;->mNestedScrollAxesNonTouch:I
 
-    goto :goto_0
+    return-void
 
     .line 3
     :cond_0
     iput v0, p0, Landroidx/core/view/NestedScrollingParentHelper;->mNestedScrollAxesTouch:I
 
-    :goto_0
     return-void
 .end method

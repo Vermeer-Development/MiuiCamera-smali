@@ -651,12 +651,11 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/material/snackbar/BaseTransientBottomBar;->startFadeOutAnimation(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1}, Lcom/google/android/material/snackbar/BaseTransientBottomBar;->startSlideOutAnimation(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -889,12 +888,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -976,12 +974,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -996,7 +993,7 @@
 
     invoke-virtual {p0}, Lcom/google/android/material/snackbar/BaseTransientBottomBar;->animateViewIn()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar;->view:Lcom/google/android/material/snackbar/BaseTransientBottomBar$SnackbarBaseLayout;
@@ -1016,7 +1013,6 @@
     :cond_1
     invoke-virtual {p0}, Lcom/google/android/material/snackbar/BaseTransientBottomBar;->onViewShown()V
 
-    :goto_0
     return-void
 .end method
 
@@ -1281,7 +1277,7 @@
 
     if-nez v1, :cond_2
 
-    return-void
+    goto/16 :goto_3
 
     :cond_2
     invoke-virtual {p0}, Lcom/google/android/material/snackbar/BaseTransientBottomBar;->getAnchorView()Landroid/view/View;
@@ -1413,6 +1409,7 @@
     invoke-virtual {v0, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     :cond_8
+    :goto_3
     return-void
 .end method
 
@@ -1507,14 +1504,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/android/material/snackbar/BaseTransientBottomBar$Anchor;->getAnchorView()Landroid/view/View;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1591,12 +1587,11 @@
 
     sget p0, Lcom/google/android/material/R$layout;->mtrl_layout_snackbar:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     sget p0, Lcom/google/android/material/R$layout;->design_layout_snackbar:I
 
-    :goto_0
     return p0
 .end method
 
@@ -1633,7 +1628,9 @@
 
     if-eq v2, v1, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0
@@ -1658,12 +1655,11 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/material/snackbar/BaseTransientBottomBar;->animateViewOut(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p1}, Lcom/google/android/material/snackbar/BaseTransientBottomBar;->onViewHidden(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1898,13 +1894,14 @@
 
     if-nez p1, :cond_0
 
-    return-object p0
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/snackbar/BaseTransientBottomBar;->callbacks:Ljava/util/List;
 
     if-nez v0, :cond_1
 
+    :goto_0
     return-object p0
 
     :cond_1
@@ -1951,7 +1948,7 @@
     const-string v0, "Unable to find anchor view with id: "
 
     .line 7
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -2105,13 +2102,12 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public show()V

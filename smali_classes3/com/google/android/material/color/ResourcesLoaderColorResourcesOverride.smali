@@ -117,7 +117,7 @@
 
     if-eqz p2, :cond_0
 
-    move-object p1, p0
+    return-object p0
 
     :cond_0
     return-object p1

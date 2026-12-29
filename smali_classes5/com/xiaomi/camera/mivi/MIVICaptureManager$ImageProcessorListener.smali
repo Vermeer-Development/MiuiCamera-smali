@@ -15,5 +15,5 @@
 
 
 # virtual methods
-.method public abstract getYuvProcessor()Laa/j;
+.method public abstract getYuvProcessor()Lca/j;
 .end method

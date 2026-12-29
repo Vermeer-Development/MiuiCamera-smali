@@ -180,7 +180,7 @@
     :goto_0
     const-string p0, "measureHeight: "
 
-    invoke-static {p1, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -251,7 +251,7 @@
     :goto_0
     const-string p0, "measureWidth: "
 
-    invoke-static {p1, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -632,7 +632,7 @@
 
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawTextOnPath(Ljava/lang/String;Landroid/graphics/Path;FFLandroid/graphics/Paint;)V
 
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
 
     return-void
 .end method
@@ -670,22 +670,28 @@
 
     const/4 v1, 0x2
 
-    if-eq v0, v1, :cond_2
+    if-eq v0, v1, :cond_3
 
     const/4 v1, 0x3
 
     if-ne v0, v1, :cond_0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     const/4 v1, 0x1
 
-    if-ne v0, v1, :cond_3
+    if-ne v0, v1, :cond_1
+
+    goto :goto_0
 
     :cond_1
+    return-void
+
+    :cond_2
+    :goto_0
     invoke-direct {p0, p1}, Lcom/android/camera/ui/VerticalLabelView;->measureWidth(I)I
 
     move-result p1
@@ -696,10 +702,10 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    goto :goto_1
+    return-void
 
-    :cond_2
-    :goto_0
+    :cond_3
+    :goto_1
     invoke-direct {p0, p1}, Lcom/android/camera/ui/VerticalLabelView;->measureHeight(I)I
 
     move-result p1
@@ -710,8 +716,6 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    :cond_3
-    :goto_1
     return-void
 .end method
 

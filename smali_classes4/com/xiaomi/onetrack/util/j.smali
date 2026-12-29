@@ -27,9 +27,9 @@
 
     sput v0, Lcom/xiaomi/onetrack/util/j;->b:I
 
-    new-instance v0, Ljava/util/concurrent/ThreadPoolExecutor;
+    new-instance v2, Ljava/util/concurrent/ThreadPoolExecutor;
 
-    sget v4, Lcom/xiaomi/onetrack/util/j;->b:I
+    sget v3, Lcom/xiaomi/onetrack/util/j;->b:I
 
     sget-object v7, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
 
@@ -39,15 +39,13 @@
 
     const-wide/16 v5, 0xa
 
-    move-object v2, v0
-
-    move v3, v4
+    move v4, v3
 
     invoke-direct/range {v2 .. v8}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;)V
 
-    sput-object v0, Lcom/xiaomi/onetrack/util/j;->a:Ljava/util/concurrent/ThreadPoolExecutor;
+    sput-object v2, Lcom/xiaomi/onetrack/util/j;->a:Ljava/util/concurrent/ThreadPoolExecutor;
 
-    invoke-virtual {v0, v1}, Ljava/util/concurrent/ThreadPoolExecutor;->allowCoreThreadTimeOut(Z)V
+    invoke-virtual {v2, v1}, Ljava/util/concurrent/ThreadPoolExecutor;->allowCoreThreadTimeOut(Z)V
 
     return-void
 .end method

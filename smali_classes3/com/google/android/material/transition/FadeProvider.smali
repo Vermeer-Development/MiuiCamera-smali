@@ -24,7 +24,7 @@
 .end method
 
 .method private static createFadeAnimator(Landroid/view/View;FFFFF)Landroid/animation/Animator;
-    .locals 8
+    .locals 7
     .param p3    # F
         .annotation build Landroidx/annotation/FloatRange;
             from = 0.0
@@ -48,9 +48,7 @@
 
     move-result-object v0
 
-    new-instance v7, Lcom/google/android/material/transition/FadeProvider$1;
-
-    move-object v1, v7
+    new-instance v1, Lcom/google/android/material/transition/FadeProvider$1;
 
     move-object v2, p0
 
@@ -64,17 +62,15 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/google/android/material/transition/FadeProvider$1;-><init>(Landroid/view/View;FFFF)V
 
-    invoke-virtual {v0, v7}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    new-instance p1, Lcom/google/android/material/transition/FadeProvider$2;
+    new-instance p0, Lcom/google/android/material/transition/FadeProvider$2;
 
-    invoke-direct {p1, p0, p5}, Lcom/google/android/material/transition/FadeProvider$2;-><init>(Landroid/view/View;F)V
+    invoke-direct {p0, v2, p5}, Lcom/google/android/material/transition/FadeProvider$2;-><init>(Landroid/view/View;F)V
 
-    invoke-virtual {v0, p1}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {v0, p0}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
     return-object v0
-
-    nop
 
     :array_0
     .array-data 4
@@ -111,7 +107,7 @@
     const/high16 p1, 0x3f800000    # 1.0f
 
     :goto_0
-    move v5, p1
+    move v2, p1
 
     goto :goto_1
 
@@ -129,9 +125,9 @@
 
     const/4 v1, 0x0
 
-    move-object v0, p2
+    move v5, v2
 
-    move v2, v5
+    move-object v0, p2
 
     invoke-static/range {v0 .. v5}, Lcom/google/android/material/transition/FadeProvider;->createFadeAnimator(Landroid/view/View;FFFFF)Landroid/animation/Animator;
 
@@ -166,7 +162,7 @@
     const/high16 p0, 0x3f800000    # 1.0f
 
     :goto_0
-    move v5, p0
+    move v1, p0
 
     goto :goto_1
 
@@ -184,9 +180,9 @@
 
     const/4 v2, 0x0
 
-    move-object v0, p2
+    move v5, v1
 
-    move v1, v5
+    move-object v0, p2
 
     invoke-static/range {v0 .. v5}, Lcom/google/android/material/transition/FadeProvider;->createFadeAnimator(Landroid/view/View;FFFFF)Landroid/animation/Animator;
 

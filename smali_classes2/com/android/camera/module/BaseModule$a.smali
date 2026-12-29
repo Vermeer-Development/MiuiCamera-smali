@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements LA/v3$a;
+.implements LC/U2$a;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/module/BaseModule;->getMutexCallback()LA/v3$a;
+    value = Lcom/android/camera/module/BaseModule;->getMutexCallback()LC/U2$a;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

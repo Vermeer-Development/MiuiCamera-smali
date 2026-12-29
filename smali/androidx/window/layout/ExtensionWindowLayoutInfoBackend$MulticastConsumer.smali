@@ -44,7 +44,7 @@
         "<init>",
         "(Landroid/app/Activity;)V",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "accept",
         "(Landroidx/window/extensions/layout/WindowLayoutInfo;)V",
         "Landroidx/core/util/Consumer;",
@@ -192,7 +192,7 @@
 
     .line 7
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

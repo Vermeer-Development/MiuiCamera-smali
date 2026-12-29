@@ -126,13 +126,12 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    iget-object v0, p0, Lcom/bumptech/glide/manager/RequestManagerFragment;->parentFragmentHint:Landroid/app/Fragment;
+    iget-object p0, p0, Lcom/bumptech/glide/manager/RequestManagerFragment;->parentFragmentHint:Landroid/app/Fragment;
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method private isDescendant(Landroid/app/Fragment;)Z
@@ -334,9 +333,7 @@
     return-object p0
 
     :cond_3
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     return-object p0
 .end method
@@ -381,7 +378,7 @@
     :try_end_0
     .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -401,7 +398,6 @@
     invoke-static {v0, p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :cond_0
-    :goto_0
     return-void
 .end method
 

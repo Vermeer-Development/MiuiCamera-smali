@@ -65,12 +65,11 @@
 
     iget p0, p0, Landroidx/appcompat/widget/RtlSpacingHelper;->mLeft:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Landroidx/appcompat/widget/RtlSpacingHelper;->mRight:I
 
-    :goto_0
     return p0
 .end method
 
@@ -99,12 +98,11 @@
 
     iget p0, p0, Landroidx/appcompat/widget/RtlSpacingHelper;->mRight:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Landroidx/appcompat/widget/RtlSpacingHelper;->mLeft:I
 
-    :goto_0
     return p0
 .end method
 
@@ -178,7 +176,7 @@
     :goto_1
     iput p1, p0, Landroidx/appcompat/widget/RtlSpacingHelper;->mRight:I
 
-    goto :goto_4
+    return-void
 
     :cond_3
     iget p1, p0, Landroidx/appcompat/widget/RtlSpacingHelper;->mStart:I
@@ -205,7 +203,7 @@
     :goto_3
     iput p1, p0, Landroidx/appcompat/widget/RtlSpacingHelper;->mRight:I
 
-    goto :goto_4
+    return-void
 
     :cond_6
     iget p1, p0, Landroidx/appcompat/widget/RtlSpacingHelper;->mExplicitLeft:I
@@ -216,7 +214,6 @@
 
     iput p1, p0, Landroidx/appcompat/widget/RtlSpacingHelper;->mRight:I
 
-    :goto_4
     return-void
 .end method
 
@@ -246,7 +243,7 @@
 
     iput p1, p0, Landroidx/appcompat/widget/RtlSpacingHelper;->mRight:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-eq p1, v1, :cond_2
@@ -259,6 +256,5 @@
     iput p2, p0, Landroidx/appcompat/widget/RtlSpacingHelper;->mRight:I
 
     :cond_3
-    :goto_0
     return-void
 .end method

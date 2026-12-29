@@ -52,9 +52,9 @@
 
 # virtual methods
 .method public build()Lcom/google/android/datatransport/cct/internal/AndroidClientInfo;
-    .locals 15
+    .locals 14
 
-    new-instance v14, Lcom/google/android/datatransport/cct/internal/AutoValue_AndroidClientInfo;
+    new-instance v0, Lcom/google/android/datatransport/cct/internal/AutoValue_AndroidClientInfo;
 
     iget-object v1, p0, Lcom/google/android/datatransport/cct/internal/AutoValue_AndroidClientInfo$Builder;->sdkVersion:Ljava/lang/Integer;
 
@@ -82,11 +82,9 @@
 
     const/4 v13, 0x0
 
-    move-object v0, v14
-
     invoke-direct/range {v0 .. v13}, Lcom/google/android/datatransport/cct/internal/AutoValue_AndroidClientInfo;-><init>(Ljava/lang/Integer;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/android/datatransport/cct/internal/AutoValue_AndroidClientInfo$1;)V
 
-    return-object v14
+    return-object v0
 .end method
 
 .method public setApplicationBuild(Ljava/lang/String;)Lcom/google/android/datatransport/cct/internal/AndroidClientInfo$Builder;

@@ -69,7 +69,7 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-boolean v0, Lu5/a;->a:Z
+    sget-boolean v0, Lw5/a;->a:Z
 
     sput-boolean v0, Lcom/android/camera/videoplayer/ui/a;->m:Z
 
@@ -143,7 +143,7 @@
 
     const-string v3, "constructor of MediaPlayerWrapper"
 
-    invoke-static {v1, v3}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     if-eqz v2, :cond_1
@@ -164,7 +164,7 @@
 
     move-result-object v3
 
-    invoke-static {v1, v3}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
     if-eqz v2, :cond_2
@@ -185,7 +185,7 @@
 
     move-result-object v2
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
     invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
@@ -261,7 +261,7 @@
 
     move-result-object v2
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v1, p0, Lcom/android/camera/videoplayer/ui/a;->f:Ljava/util/concurrent/atomic/AtomicReference;
@@ -313,7 +313,7 @@
 
     move-result-object p0
 
-    invoke-static {v0, p0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
     return-void
@@ -354,7 +354,7 @@
 
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/a;->a:Ljava/lang/String;
 
-    invoke-static {p1}, LFg/C;->b(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1}, LB5/b;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -431,7 +431,7 @@
 
     move-result-object v3
 
-    invoke-static {v2, v3}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v2, p0, Lcom/android/camera/videoplayer/ui/a;->f:Ljava/util/concurrent/atomic/AtomicReference;
@@ -531,7 +531,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LFg/C;->b(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, LB5/b;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -563,7 +563,7 @@
 
     move-result-object p0
 
-    invoke-static {v0, p0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
     return-void
@@ -635,7 +635,7 @@
 
     move-result-object v2
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v1, p0, Lcom/android/camera/videoplayer/ui/a;->f:Ljava/util/concurrent/atomic/AtomicReference;
@@ -675,7 +675,7 @@
 
     move-result-object p0
 
-    invoke-static {v0, p0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
     return-void
@@ -716,7 +716,7 @@
 
     move-result-object v3
 
-    invoke-static {v2, v3}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v2, p0, Lcom/android/camera/videoplayer/ui/a;->f:Ljava/util/concurrent/atomic/AtomicReference;
@@ -802,7 +802,7 @@
 
     move-result-object p0
 
-    invoke-static {v0, p0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
     return-void
@@ -888,7 +888,9 @@
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 
@@ -960,7 +962,7 @@
 
     move-result-object v1
 
-    invoke-static {v3, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1047,7 +1049,7 @@
 
     move-result-object v2
 
-    invoke-static {v0, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     if-eqz v1, :cond_1
@@ -1066,7 +1068,7 @@
 
     move-result-object v2
 
-    invoke-static {v0, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
     iget-object v2, p0, Lcom/android/camera/videoplayer/ui/a;->e:Landroid/media/MediaPlayer;
@@ -1103,7 +1105,7 @@
 
     move-result-object p0
 
-    invoke-static {v0, p0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
     return-void
@@ -1112,13 +1114,13 @@
 .method public final i()V
     .locals 13
 
-    const-string/jumbo v0, "start, video is "
+    const-string v0, "start, video is "
 
-    const-string/jumbo v1, "start, called from illegal state "
+    const-string v1, "start, called from illegal state "
 
-    const-string/jumbo v2, "start, called from illegal state "
+    const-string v2, "start, called from illegal state "
 
-    const-string/jumbo v3, "start, mState "
+    const-string v3, "start, mState "
 
     sget-boolean v4, Lcom/android/camera/videoplayer/ui/a;->m:Z
 
@@ -1128,7 +1130,7 @@
 
     const-string v6, ">> start"
 
-    invoke-static {v5, v6}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v5, v6}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v5, p0, Lcom/android/camera/videoplayer/ui/a;->f:Ljava/util/concurrent/atomic/AtomicReference;
@@ -1152,12 +1154,14 @@
 
     move-result-object v3
 
-    invoke-static {v6, v3}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v6, v3}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto/16 :goto_2
 
@@ -1219,7 +1223,7 @@
 
     move-result-object v0
 
-    invoke-static {v1, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/a;->e:Landroid/media/MediaPlayer;
@@ -1230,7 +1234,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "startPositionUpdateNotifier, mPositionUpdateNotifier "
+    const-string v1, "startPositionUpdateNotifier, mPositionUpdateNotifier "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1244,7 +1248,7 @@
 
     iget-object v1, p0, Lcom/android/camera/videoplayer/ui/a;->a:Ljava/lang/String;
 
-    invoke-static {v1, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
     iget-object v7, p0, Lcom/android/camera/videoplayer/ui/a;->l:Lcom/android/camera/videoplayer/ui/a$d;
@@ -1280,7 +1284,7 @@
 
     const-string v0, "<< start"
 
-    invoke-static {p0, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_4
     return-void
@@ -1332,7 +1336,7 @@
 
     const-string v0, "cannot stop. Player in mState "
 
-    const-string/jumbo v1, "stop, mState "
+    const-string v1, "stop, mState "
 
     sget-boolean v2, Lcom/android/camera/videoplayer/ui/a;->m:Z
 
@@ -1342,7 +1346,7 @@
 
     const-string v4, ">> stop"
 
-    invoke-static {v3, v4}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v4}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v3, p0, Lcom/android/camera/videoplayer/ui/a;->f:Ljava/util/concurrent/atomic/AtomicReference;
@@ -1366,7 +1370,7 @@
 
     move-result-object v1
 
-    invoke-static {v4, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v4, v1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1396,7 +1400,7 @@
     :pswitch_0
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo v0, "stop, already stopped"
+    const-string v0, "stop, already stopped"
 
     invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
@@ -1412,7 +1416,7 @@
 
     const-string v1, ">> stop"
 
-    invoke-static {v0, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/a;->e:Landroid/media/MediaPlayer;
@@ -1425,7 +1429,7 @@
 
     const-string v1, "<< stop"
 
-    invoke-static {v0, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/a;->f:Ljava/util/concurrent/atomic/AtomicReference;
@@ -1460,7 +1464,7 @@
 
     const-string v0, "<< stop"
 
-    invoke-static {p0, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_5
     return-void
@@ -1518,7 +1522,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "stopPositionUpdateNotifier, mPositionUpdateNotifier "
+    const-string v1, "stopPositionUpdateNotifier, mPositionUpdateNotifier "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1532,7 +1536,7 @@
 
     iget-object v1, p0, Lcom/android/camera/videoplayer/ui/a;->a:Ljava/lang/String;
 
-    invoke-static {v1, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/a;->b:Ljava/util/concurrent/ScheduledFuture;
@@ -1585,7 +1589,7 @@
 
     move-result-object v0
 
-    invoke-static {p1, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object p1, p0, Lcom/android/camera/videoplayer/ui/a;->f:Ljava/util/concurrent/atomic/AtomicReference;
@@ -1656,7 +1660,7 @@
 
     move-result-object v1
 
-    invoke-static {v0, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/a;->f:Ljava/util/concurrent/atomic/AtomicReference;
@@ -1699,7 +1703,7 @@
 
     move-result-object v0
 
-    invoke-static {p1, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
     iget-object p0, p0, Lcom/android/camera/videoplayer/ui/a;->g:Ljava/lang/ref/WeakReference;
@@ -1741,7 +1745,7 @@
 
     const-string p3, "onInfo"
 
-    invoke-static {p0, p3}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p3}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     const/4 p3, 0x1
@@ -1771,7 +1775,7 @@
 
     const-string p1, "onInfo, MEDIA_INFO_METADATA_UPDATE"
 
-    invoke-static {p0, p1}, LFg/C;->q(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->f(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1780,7 +1784,7 @@
 
     const-string p1, "onInfo, MEDIA_INFO_NOT_SEEKABLE"
 
-    invoke-static {p0, p1}, LFg/C;->q(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->f(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1789,7 +1793,7 @@
 
     const-string p1, "onInfo, MEDIA_INFO_BAD_INTERLEAVING"
 
-    invoke-static {p0, p1}, LFg/C;->q(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->f(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1798,7 +1802,7 @@
 
     const-string p1, "onInfo, MEDIA_INFO_BUFFERING_END"
 
-    invoke-static {p0, p1}, LFg/C;->q(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->f(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1807,7 +1811,7 @@
 
     const-string p1, "onInfo, MEDIA_INFO_BUFFERING_START"
 
-    invoke-static {p0, p1}, LFg/C;->q(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->f(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1816,7 +1820,7 @@
 
     const-string p1, "onInfo, MEDIA_INFO_VIDEO_TRACK_LAGGING"
 
-    invoke-static {p0, p1}, LFg/C;->q(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->f(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1825,7 +1829,7 @@
 
     const-string p1, "onInfo, MEDIA_INFO_SUBTITLE_TIMED_OUT"
 
-    invoke-static {p0, p1}, LFg/C;->q(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->f(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1834,7 +1838,7 @@
 
     const-string p1, "onInfo, MEDIA_INFO_UNSUPPORTED_SUBTITLE"
 
-    invoke-static {p0, p1}, LFg/C;->q(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->f(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1843,7 +1847,7 @@
 
     const-string p1, "onInfo, MEDIA_INFO_VIDEO_RENDERING_START"
 
-    invoke-static {p0, p1}, LFg/C;->q(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->f(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1852,7 +1856,7 @@
 
     const-string p1, "onInfo, MEDIA_INFO_UNKNOWN"
 
-    invoke-static {p0, p1}, LFg/C;->q(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LB5/b;->f(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_5
     :goto_0
@@ -1888,13 +1892,13 @@
 
     const-string v0, ", height "
 
-    invoke-static {p2, p3, p1, v0}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p1, v0}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/a;->a:Ljava/lang/String;
 
-    invoke-static {v0, p1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/videoplayer/ui/a;->g:Ljava/lang/ref/WeakReference;

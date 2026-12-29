@@ -38,10 +38,10 @@
 
 
 # direct methods
-.method public constructor <init>(Lp6/g;I)V
+.method public constructor <init>(Lr6/g;I)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera/effect/renders/k;-><init>(Lp6/g;I)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera/effect/renders/k;-><init>(Lr6/g;I)V
 
     const/4 p1, 0x0
 
@@ -148,10 +148,10 @@
     return-void
 .end method
 
-.method public draw(LQ0/b;)Z
+.method public draw(LS0/b;)Z
     .locals 2
 
-    iget v0, p1, LQ0/b;->a:I
+    iget v0, p1, LS0/b;->a:I
 
     invoke-virtual {p0, v0}, Lcom/android/camera/effect/renders/r;->isAttriSupported(I)Z
 
@@ -164,7 +164,7 @@
     return p0
 
     :cond_0
-    iget v0, p1, LQ0/b;->a:I
+    iget v0, p1, LS0/b;->a:I
 
     const/4 v1, 0x5
 
@@ -179,13 +179,13 @@
     :cond_1
     move-object v0, p1
 
-    check-cast v0, LQ0/g;
+    check-cast v0, LS0/g;
 
-    iget v1, v0, LQ0/g;->c:I
+    iget v1, v0, LS0/g;->c:I
 
     iput v1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/MadridEffectRender;->mSourceTexture:I
 
-    iget-boolean v0, v0, LQ0/g;->d:Z
+    iget-boolean v0, v0, LS0/g;->d:Z
 
     iput-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/MadridEffectRender;->mIsSnapshot:Z
 
@@ -194,22 +194,22 @@
     :cond_2
     move-object v0, p1
 
-    check-cast v0, LQ0/c;
+    check-cast v0, LS0/c;
 
-    iget-object v1, v0, LQ0/c;->c:Lp6/b;
+    iget-object v1, v0, LS0/c;->c:Lr6/b;
 
-    invoke-virtual {v1}, Lp6/b;->b()I
+    invoke-virtual {v1}, Lr6/b;->b()I
 
     move-result v1
 
     iput v1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/MadridEffectRender;->mSourceTexture:I
 
-    iget-boolean v0, v0, LQ0/c;->d:Z
+    iget-boolean v0, v0, LS0/c;->d:Z
 
     iput-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/MadridEffectRender;->mIsSnapshot:Z
 
     :goto_0
-    invoke-super {p0, p1}, Lcom/android/camera/effect/renders/k;->draw(LQ0/b;)Z
+    invoke-super {p0, p1}, Lcom/android/camera/effect/renders/k;->draw(LS0/b;)Z
 
     move-result p0
 
@@ -223,9 +223,9 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "shading_script/frag_madrid.c"
+    const-string v0, "shading_script/frag_madrid.c"
 
-    invoke-static {p0, v0}, Ljc/M;->h(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, Llc/G;->h(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

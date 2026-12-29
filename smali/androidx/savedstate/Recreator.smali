@@ -27,7 +27,7 @@
         "(Landroidx/savedstate/SavedStateRegistryOwner;)V",
         "",
         "className",
-        "Lkf/A;",
+        "Lnf/x;",
         "reflectiveNew",
         "(Ljava/lang/String;)V",
         "Landroidx/lifecycle/LifecycleOwner;",
@@ -81,7 +81,7 @@
 .method public constructor <init>(Landroidx/savedstate/SavedStateRegistryOwner;)V
     .locals 1
 
-    const-string v0, "owner"
+    const-string/jumbo v0, "owner"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -93,7 +93,7 @@
 .end method
 
 .method private final reflectiveNew(Ljava/lang/String;)V
-    .locals 3
+    .locals 4
 
     const-string v0, "Class "
 
@@ -110,22 +110,22 @@
 
     move-result-object v1
 
-    const-class v2, Landroidx/savedstate/SavedStateRegistry$AutoRecreated;
+    const-class v3, Landroidx/savedstate/SavedStateRegistry$AutoRecreated;
 
-    invoke-virtual {v1, v2}, Ljava/lang/Class;->asSubclass(Ljava/lang/Class;)Ljava/lang/Class;
+    invoke-virtual {v1, v3}, Ljava/lang/Class;->asSubclass(Ljava/lang/Class;)Ljava/lang/Class;
 
     move-result-object v1
 
-    const-string/jumbo v2, "{\n                Class.\u2026class.java)\n            }"
+    const-string/jumbo v3, "{\n                Class.\u2026class.java)\n            }"
 
-    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_2
 
-    const/4 v2, 0x0
-
     :try_start_1
-    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v3, v2, [Ljava/lang/Class;
+
+    invoke-virtual {v1, v3}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object v0
     :try_end_1
@@ -136,7 +136,9 @@
     invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
     :try_start_2
-    invoke-virtual {v0, v2}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v1, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -161,7 +163,7 @@
 
     const-string v1, "Failed to instantiate "
 
-    invoke-static {v1, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -203,7 +205,7 @@
 
     const-string v2, " wasn\'t found"
 
-    invoke-static {v0, p1, v2}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, v2}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -249,7 +251,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const-string p2, "classes_to_restore"
@@ -282,6 +284,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 
     :cond_2

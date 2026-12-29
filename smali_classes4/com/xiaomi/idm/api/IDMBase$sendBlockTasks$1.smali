@@ -30,7 +30,7 @@
         "Ljava/util/concurrent/ConcurrentLinkedDeque;",
         "Lcom/xiaomi/idm/task/SendBlockTask;",
         "e",
-        "Lkf/A;",
+        "Lnf/x;",
         "addFirst",
         "(Lcom/xiaomi/idm/task/SendBlockTask;)V",
         "pollLast",
@@ -82,7 +82,8 @@
 
     if-nez p1, :cond_1
 
-    goto :goto_0
+    :goto_0
+    return-void
 
     :cond_1
     array-length p1, p1
@@ -115,7 +116,6 @@
 
     invoke-static {v0, p0, p1}, Lcom/xiaomi/idm/util/LogUtil;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -193,9 +193,9 @@
 
     if-nez v0, :cond_0
 
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/xiaomi/idm/api/IDMBase$sendBlockTasks$1;->this$0:Lcom/xiaomi/idm/api/IDMBase;
@@ -234,7 +234,6 @@
 
     invoke-static {v2, p0, v1}, Lcom/xiaomi/idm/util/LogUtil;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-object v0
 .end method
 

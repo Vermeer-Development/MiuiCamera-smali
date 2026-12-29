@@ -92,7 +92,7 @@
 
     const-wide/16 v1, 0x190
 
-    invoke-static {v0, v1, v2}, Lic/f;->f(Ljava/lang/String;J)J
+    invoke-static {v0, v1, v2}, Lkc/f;->f(Ljava/lang/String;J)J
 
     move-result-wide v0
 
@@ -164,7 +164,7 @@
 
     move-result-object p0
 
-    sget v1, Leb/b;->document_preview_rect_width:I
+    sget v1, Lgb/b;->document_preview_rect_width:I
 
     invoke-virtual {p0, v1}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -174,7 +174,7 @@
 
     invoke-virtual {p2, p0}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    sget p0, Leb/a;->camera_colorPrimary_select_color:I
+    sget p0, Lgb/a;->camera_colorPrimary_select_color:I
 
     invoke-virtual {p1, p0}, Landroid/content/Context;->getColor(I)I
 
@@ -186,7 +186,7 @@
 
     invoke-virtual {v0, p0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    sget p0, Leb/a;->doc_view_layer:I
+    sget p0, Lgb/a;->doc_view_layer:I
 
     invoke-virtual {p1, p0}, Landroid/content/Context;->getColor(I)I
 

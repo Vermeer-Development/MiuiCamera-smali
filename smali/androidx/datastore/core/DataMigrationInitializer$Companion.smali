@@ -28,13 +28,13 @@
         "migrations",
         "Landroidx/datastore/core/InitializerApi;",
         "api",
-        "Lkf/A;",
+        "Lnf/x;",
         "runMigrations",
-        "(Ljava/util/List;Landroidx/datastore/core/InitializerApi;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/util/List;Landroidx/datastore/core/InitializerApi;Lrf/e;)Ljava/lang/Object;",
         "Lkotlin/Function2;",
-        "Lof/e;",
+        "Lrf/e;",
         "getInitializer",
-        "(Ljava/util/List;)Lzf/p;",
+        "(Ljava/util/List;)LCf/p;",
         "datastore-core_release"
     }
     k = 0x1
@@ -66,17 +66,17 @@
     return-void
 .end method
 
-.method public static final synthetic access$runMigrations(Landroidx/datastore/core/DataMigrationInitializer$Companion;Ljava/util/List;Landroidx/datastore/core/InitializerApi;Lof/e;)Ljava/lang/Object;
+.method public static final synthetic access$runMigrations(Landroidx/datastore/core/DataMigrationInitializer$Companion;Ljava/util/List;Landroidx/datastore/core/InitializerApi;Lrf/e;)Ljava/lang/Object;
     .locals 0
 
-    invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/core/DataMigrationInitializer$Companion;->runMigrations(Ljava/util/List;Landroidx/datastore/core/InitializerApi;Lof/e;)Ljava/lang/Object;
+    invoke-direct {p0, p1, p2, p3}, Landroidx/datastore/core/DataMigrationInitializer$Companion;->runMigrations(Ljava/util/List;Landroidx/datastore/core/InitializerApi;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private final runMigrations(Ljava/util/List;Landroidx/datastore/core/InitializerApi;Lof/e;)Ljava/lang/Object;
+.method private final runMigrations(Ljava/util/List;Landroidx/datastore/core/InitializerApi;Lrf/e;)Ljava/lang/Object;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -89,9 +89,9 @@
             "TT;>;>;",
             "Landroidx/datastore/core/InitializerApi<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -122,12 +122,12 @@
     :cond_0
     new-instance v0, Landroidx/datastore/core/DataMigrationInitializer$Companion$runMigrations$1;
 
-    invoke-direct {v0, p0, p3}, Landroidx/datastore/core/DataMigrationInitializer$Companion$runMigrations$1;-><init>(Landroidx/datastore/core/DataMigrationInitializer$Companion;Lof/e;)V
+    invoke-direct {v0, p0, p3}, Landroidx/datastore/core/DataMigrationInitializer$Companion$runMigrations$1;-><init>(Landroidx/datastore/core/DataMigrationInitializer$Companion;Lrf/e;)V
 
     :goto_0
     iget-object p0, v0, Landroidx/datastore/core/DataMigrationInitializer$Companion$runMigrations$1;->result:Ljava/lang/Object;
 
-    sget-object p3, Lpf/a;->a:Lpf/a;
+    sget-object p3, Lsf/a;->a:Lsf/a;
 
     iget v1, v0, Landroidx/datastore/core/DataMigrationInitializer$Companion$runMigrations$1;->label:I
 
@@ -150,7 +150,7 @@
     check-cast p2, Lkotlin/jvm/internal/C;
 
     :try_start_0
-    invoke-static {p0}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p0}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -159,7 +159,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -175,12 +175,12 @@
 
     check-cast p1, Ljava/util/List;
 
-    invoke-static {p0}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p0}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
     :cond_3
-    invoke-static {p0}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p0}, Lnf/j;->b(Ljava/lang/Object;)V
 
     new-instance p0, Ljava/util/ArrayList;
 
@@ -190,19 +190,19 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v1, p1, p0, v4}, Landroidx/datastore/core/DataMigrationInitializer$Companion$runMigrations$2;-><init>(Ljava/util/List;Ljava/util/List;Lof/e;)V
+    invoke-direct {v1, p1, p0, v4}, Landroidx/datastore/core/DataMigrationInitializer$Companion$runMigrations$2;-><init>(Ljava/util/List;Ljava/util/List;Lrf/e;)V
 
     iput-object p0, v0, Landroidx/datastore/core/DataMigrationInitializer$Companion$runMigrations$1;->L$0:Ljava/lang/Object;
 
     iput v3, v0, Landroidx/datastore/core/DataMigrationInitializer$Companion$runMigrations$1;->label:I
 
-    invoke-interface {p2, v1, v0}, Landroidx/datastore/core/InitializerApi;->updateData(Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p2, v1, v0}, Landroidx/datastore/core/InitializerApi;->updateData(LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p1
 
     if-ne p1, p3, :cond_4
 
-    return-object p3
+    goto :goto_3
 
     :cond_4
     move-object p1, p0
@@ -232,7 +232,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lzf/l;
+    check-cast p0, LCf/l;
 
     :try_start_1
     iput-object p2, v0, Landroidx/datastore/core/DataMigrationInitializer$Companion$runMigrations$1;->L$0:Ljava/lang/Object;
@@ -241,7 +241,7 @@
 
     iput v2, v0, Landroidx/datastore/core/DataMigrationInitializer$Companion$runMigrations$1;->label:I
 
-    invoke-interface {p0, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
     :try_end_1
@@ -249,9 +249,10 @@
 
     if-ne p0, p3, :cond_5
 
+    :goto_3
     return-object p3
 
-    :goto_3
+    :goto_4
     iget-object v1, p2, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
 
     if-nez v1, :cond_6
@@ -265,7 +266,7 @@
 
     check-cast v1, Ljava/lang/Throwable;
 
-    invoke-static {v1, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {v1, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     goto :goto_2
 
@@ -276,7 +277,7 @@
 
     if-nez p0, :cond_8
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 
@@ -286,7 +287,7 @@
 
 
 # virtual methods
-.method public final getInitializer(Ljava/util/List;)Lzf/p;
+.method public final getInitializer(Ljava/util/List;)LCf/p;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -297,12 +298,12 @@
             "+",
             "Landroidx/datastore/core/DataMigration<",
             "TT;>;>;)",
-            "Lzf/p<",
+            "LCf/p<",
             "Landroidx/datastore/core/InitializerApi<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
             "Ljava/lang/Object;",
             ">;"
@@ -317,7 +318,7 @@
 
     const/4 v0, 0x0
 
-    invoke-direct {p0, p1, v0}, Landroidx/datastore/core/DataMigrationInitializer$Companion$getInitializer$1;-><init>(Ljava/util/List;Lof/e;)V
+    invoke-direct {p0, p1, v0}, Landroidx/datastore/core/DataMigrationInitializer$Companion$getInitializer$1;-><init>(Ljava/util/List;Lrf/e;)V
 
     return-object p0
 .end method

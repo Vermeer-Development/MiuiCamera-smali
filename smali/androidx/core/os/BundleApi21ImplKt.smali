@@ -23,7 +23,7 @@
         "key",
         "Landroid/util/Size;",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "putSize",
         "(Landroid/os/Bundle;Ljava/lang/String;Landroid/util/Size;)V",
         "Landroid/util/SizeF;",

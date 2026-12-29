@@ -69,7 +69,7 @@
     .locals 8
 
     .line 1
-    const-string/jumbo v0, "sessionId"
+    const-string v0, "sessionId"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -104,7 +104,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sessionId"
+    const-string v0, "sessionId"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -135,7 +135,7 @@
     if-eqz p5, :cond_0
 
     .line 6
-    sget-object p4, Llf/w;->a:Llf/w;
+    sget-object p4, Lof/x;->a:Lof/x;
 
     .line 7
     :cond_0
@@ -225,7 +225,7 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "sessionId"
+    const-string p0, "sessionId"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -349,7 +349,7 @@
 
     iget-wide v2, p0, Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;->timestamp:J
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/appcompat/app/h;->e(IIJ)I
+    invoke-static {v0, v1, v2, v3}, LIg/v0;->e(IIJ)I
 
     move-result v0
 

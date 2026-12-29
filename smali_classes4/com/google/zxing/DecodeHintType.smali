@@ -102,7 +102,9 @@
 
     sput-object v3, Lcom/google/zxing/DecodeHintType;->TRY_HARDER:Lcom/google/zxing/DecodeHintType;
 
-    new-instance v5, Lcom/google/zxing/DecodeHintType;
+    move-object v5, v4
+
+    new-instance v4, Lcom/google/zxing/DecodeHintType;
 
     const/4 v6, 0x4
 
@@ -110,11 +112,13 @@
 
     const-string v8, "CHARACTER_SET"
 
-    invoke-direct {v5, v8, v6, v7}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    invoke-direct {v4, v8, v6, v7}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
 
-    sput-object v5, Lcom/google/zxing/DecodeHintType;->CHARACTER_SET:Lcom/google/zxing/DecodeHintType;
+    sput-object v4, Lcom/google/zxing/DecodeHintType;->CHARACTER_SET:Lcom/google/zxing/DecodeHintType;
 
-    new-instance v6, Lcom/google/zxing/DecodeHintType;
+    move-object v6, v5
+
+    new-instance v5, Lcom/google/zxing/DecodeHintType;
 
     const-string v7, "ALLOWED_LENGTHS"
 
@@ -122,41 +126,49 @@
 
     const-class v9, [I
 
-    invoke-direct {v6, v7, v8, v9}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    invoke-direct {v5, v7, v8, v9}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
 
-    sput-object v6, Lcom/google/zxing/DecodeHintType;->ALLOWED_LENGTHS:Lcom/google/zxing/DecodeHintType;
+    sput-object v5, Lcom/google/zxing/DecodeHintType;->ALLOWED_LENGTHS:Lcom/google/zxing/DecodeHintType;
 
-    new-instance v7, Lcom/google/zxing/DecodeHintType;
+    move-object v7, v6
+
+    new-instance v6, Lcom/google/zxing/DecodeHintType;
 
     const-string v8, "ASSUME_CODE_39_CHECK_DIGIT"
 
     const/4 v10, 0x6
 
-    invoke-direct {v7, v8, v10, v4}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    invoke-direct {v6, v8, v10, v7}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
 
-    sput-object v7, Lcom/google/zxing/DecodeHintType;->ASSUME_CODE_39_CHECK_DIGIT:Lcom/google/zxing/DecodeHintType;
+    sput-object v6, Lcom/google/zxing/DecodeHintType;->ASSUME_CODE_39_CHECK_DIGIT:Lcom/google/zxing/DecodeHintType;
 
-    new-instance v8, Lcom/google/zxing/DecodeHintType;
+    move-object v8, v7
+
+    new-instance v7, Lcom/google/zxing/DecodeHintType;
 
     const-string v10, "ASSUME_GS1"
 
     const/4 v11, 0x7
 
-    invoke-direct {v8, v10, v11, v4}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    invoke-direct {v7, v10, v11, v8}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
 
-    sput-object v8, Lcom/google/zxing/DecodeHintType;->ASSUME_GS1:Lcom/google/zxing/DecodeHintType;
+    sput-object v7, Lcom/google/zxing/DecodeHintType;->ASSUME_GS1:Lcom/google/zxing/DecodeHintType;
 
-    new-instance v10, Lcom/google/zxing/DecodeHintType;
+    move-object v10, v8
+
+    new-instance v8, Lcom/google/zxing/DecodeHintType;
 
     const-string v11, "RETURN_CODABAR_START_END"
 
     const/16 v12, 0x8
 
-    invoke-direct {v10, v11, v12, v4}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    invoke-direct {v8, v11, v12, v10}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
 
-    sput-object v10, Lcom/google/zxing/DecodeHintType;->RETURN_CODABAR_START_END:Lcom/google/zxing/DecodeHintType;
+    sput-object v8, Lcom/google/zxing/DecodeHintType;->RETURN_CODABAR_START_END:Lcom/google/zxing/DecodeHintType;
 
-    new-instance v11, Lcom/google/zxing/DecodeHintType;
+    move-object v11, v9
+
+    new-instance v9, Lcom/google/zxing/DecodeHintType;
 
     const/16 v12, 0x9
 
@@ -164,45 +176,31 @@
 
     const-string v14, "NEED_RESULT_POINT_CALLBACK"
 
-    invoke-direct {v11, v14, v12, v13}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    invoke-direct {v9, v14, v12, v13}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
 
-    sput-object v11, Lcom/google/zxing/DecodeHintType;->NEED_RESULT_POINT_CALLBACK:Lcom/google/zxing/DecodeHintType;
+    sput-object v9, Lcom/google/zxing/DecodeHintType;->NEED_RESULT_POINT_CALLBACK:Lcom/google/zxing/DecodeHintType;
 
-    new-instance v12, Lcom/google/zxing/DecodeHintType;
+    move-object v12, v10
+
+    new-instance v10, Lcom/google/zxing/DecodeHintType;
 
     const-string v13, "ALLOWED_EAN_EXTENSIONS"
 
     const/16 v14, 0xa
 
-    invoke-direct {v12, v13, v14, v9}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    invoke-direct {v10, v13, v14, v11}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
 
-    sput-object v12, Lcom/google/zxing/DecodeHintType;->ALLOWED_EAN_EXTENSIONS:Lcom/google/zxing/DecodeHintType;
+    sput-object v10, Lcom/google/zxing/DecodeHintType;->ALLOWED_EAN_EXTENSIONS:Lcom/google/zxing/DecodeHintType;
 
-    new-instance v13, Lcom/google/zxing/DecodeHintType;
+    new-instance v11, Lcom/google/zxing/DecodeHintType;
 
-    const-string v9, "ALSO_INVERTED"
+    const-string v13, "ALSO_INVERTED"
 
     const/16 v14, 0xb
 
-    invoke-direct {v13, v9, v14, v4}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
+    invoke-direct {v11, v13, v14, v12}, Lcom/google/zxing/DecodeHintType;-><init>(Ljava/lang/String;ILjava/lang/Class;)V
 
-    sput-object v13, Lcom/google/zxing/DecodeHintType;->ALSO_INVERTED:Lcom/google/zxing/DecodeHintType;
-
-    move-object v4, v5
-
-    move-object v5, v6
-
-    move-object v6, v7
-
-    move-object v7, v8
-
-    move-object v8, v10
-
-    move-object v9, v11
-
-    move-object v10, v12
-
-    move-object v11, v13
+    sput-object v11, Lcom/google/zxing/DecodeHintType;->ALSO_INVERTED:Lcom/google/zxing/DecodeHintType;
 
     filled-new-array/range {v0 .. v11}, [Lcom/google/zxing/DecodeHintType;
 

@@ -10,6 +10,9 @@
 .annotation build Lcom/google/common/annotations/GwtCompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -33,9 +36,6 @@
             "Ljava/lang/Long;",
             ">;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -195,7 +195,7 @@
 
     if-nez v0, :cond_1
 
-    return-wide p2
+    goto :goto_0
 
     :cond_1
     invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
@@ -220,6 +220,7 @@
 
     if-eqz v0, :cond_0
 
+    :goto_0
     return-wide p2
 
     :cond_2
@@ -322,14 +323,13 @@
 
     const-wide/16 p0, 0x0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
 
     move-result-wide p0
 
-    :goto_0
     return-wide p0
 .end method
 
@@ -845,9 +845,6 @@
 
 .method public removeIfZero(Ljava/lang/Object;)Z
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -890,7 +887,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v3, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v3
@@ -906,15 +905,14 @@
 
     if-nez p0, :cond_2
 
-    goto :goto_0
+    return v3
 
     :cond_2
     invoke-virtual {p0, p2, p3, p4, p5}, Ljava/util/concurrent/atomic/AtomicLong;->compareAndSet(JJ)Z
 
-    move-result v3
+    move-result p0
 
-    :goto_0
-    return v3
+    return p0
 .end method
 
 .method public size()I

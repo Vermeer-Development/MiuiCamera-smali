@@ -26,15 +26,15 @@
 .method static constructor <clinit>()V
     .locals 7
 
-    new-instance v2, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzu;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzu;
 
-    invoke-direct {v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzu;-><init>()V
+    invoke-direct {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzu;-><init>()V
 
-    sput-object v2, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzu;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzu;
+    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzu;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzu;
 
     const-class v0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzu;
 
-    invoke-static {v0, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzeh;->zzV(Ljava/lang/Class;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzeh;)V
+    invoke-static {v0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzeh;->zzV(Ljava/lang/Class;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzeh;)V
 
     invoke-static {}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzjv;->zzf()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzjv;
 
@@ -48,7 +48,7 @@
 
     const-class v6, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzu;
 
-    move-object v1, v2
+    move-object v2, v1
 
     invoke-static/range {v0 .. v6}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzeh;->zzI(Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzfm;Ljava/lang/Object;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzfm;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzek;ILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzhf;Ljava/lang/Class;)Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzef;
 

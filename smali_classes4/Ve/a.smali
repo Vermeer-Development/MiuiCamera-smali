@@ -1,31 +1,23 @@
 .class public final LVe/a;
-.super Ljava/lang/Object;
+.super LVe/e;
 .source "SourceFile"
 
 
 # instance fields
-.field public a:I
-
 .field public b:I
 
-.field public c:Landroid/graphics/RectF;
+.field public c:F
 
-.field public d:Ljava/lang/String;
-
-.field public e:Landroid/graphics/Bitmap;
-
-.field public f:I
-
-.field public g:I
-
-.field public h:I
+.field public d:Landroid/graphics/Bitmap;
 
 
-# direct methods
-.method public constructor <init>()V
+# virtual methods
+.method public final toString()Ljava/lang/String;
     .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string p0, "[AnimRendererAttribute] mCapAnimDuration:Int, mCapAnimAlphaPercent:Float"
 
-    return-void
+    return-object p0
 .end method

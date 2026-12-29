@@ -101,121 +101,121 @@
 
     invoke-direct/range {v19 .. v19}, Lcom/google/zxing/client/result/VINResultParser;-><init>()V
 
-    move-object/from16 v20, v15
+    move-object/from16 v20, v0
 
-    const/16 v15, 0x14
+    const/16 v0, 0x14
 
-    new-array v15, v15, [Lcom/google/zxing/client/result/ResultParser;
+    new-array v0, v0, [Lcom/google/zxing/client/result/ResultParser;
 
-    move-object/from16 v21, v14
+    move-object/from16 v21, v0
 
-    const/4 v14, 0x0
+    const/4 v0, 0x0
 
-    aput-object v0, v15, v14
+    aput-object v20, v21, v0
 
-    const/4 v0, 0x1
+    const/16 v20, 0x1
 
-    aput-object v1, v15, v0
+    aput-object v1, v21, v20
 
-    const/4 v0, 0x2
+    const/4 v1, 0x2
 
-    aput-object v2, v15, v0
+    aput-object v2, v21, v1
 
-    const/4 v0, 0x3
+    const/4 v1, 0x3
 
-    aput-object v3, v15, v0
+    aput-object v3, v21, v1
 
-    const/4 v0, 0x4
+    const/4 v1, 0x4
 
-    aput-object v4, v15, v0
+    aput-object v4, v21, v1
 
-    const/4 v0, 0x5
+    const/4 v1, 0x5
 
-    aput-object v5, v15, v0
+    aput-object v5, v21, v1
 
-    const/4 v0, 0x6
+    const/4 v1, 0x6
 
-    aput-object v6, v15, v0
+    aput-object v6, v21, v1
 
-    const/4 v0, 0x7
+    const/4 v1, 0x7
 
-    aput-object v7, v15, v0
+    aput-object v7, v21, v1
 
-    const/16 v0, 0x8
+    const/16 v1, 0x8
 
-    aput-object v8, v15, v0
+    aput-object v8, v21, v1
 
-    const/16 v0, 0x9
+    const/16 v1, 0x9
 
-    aput-object v9, v15, v0
+    aput-object v9, v21, v1
 
-    const/16 v0, 0xa
+    const/16 v1, 0xa
 
-    aput-object v10, v15, v0
+    aput-object v10, v21, v1
 
-    const/16 v0, 0xb
+    const/16 v1, 0xb
 
-    aput-object v11, v15, v0
+    aput-object v11, v21, v1
 
-    const/16 v0, 0xc
+    const/16 v1, 0xc
 
-    aput-object v12, v15, v0
+    aput-object v12, v21, v1
 
-    const/16 v0, 0xd
+    const/16 v1, 0xd
 
-    aput-object v13, v15, v0
+    aput-object v13, v21, v1
 
-    const/16 v0, 0xe
+    const/16 v1, 0xe
 
-    aput-object v21, v15, v0
+    aput-object v14, v21, v1
 
-    const/16 v0, 0xf
+    const/16 v1, 0xf
 
-    aput-object v20, v15, v0
+    aput-object v15, v21, v1
 
-    const/16 v0, 0x10
+    const/16 v1, 0x10
 
-    aput-object v16, v15, v0
+    aput-object v16, v21, v1
 
-    const/16 v0, 0x11
+    const/16 v1, 0x11
 
-    aput-object v17, v15, v0
+    aput-object v17, v21, v1
 
-    const/16 v0, 0x12
+    const/16 v1, 0x12
 
-    aput-object v18, v15, v0
+    aput-object v18, v21, v1
 
-    const/16 v0, 0x13
+    const/16 v1, 0x13
 
-    aput-object v19, v15, v0
+    aput-object v19, v21, v1
 
-    sput-object v15, Lcom/google/zxing/client/result/ResultParser;->PARSERS:[Lcom/google/zxing/client/result/ResultParser;
+    sput-object v21, Lcom/google/zxing/client/result/ResultParser;->PARSERS:[Lcom/google/zxing/client/result/ResultParser;
 
-    const-string v0, "\\d+"
+    const-string v1, "\\d+"
 
-    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+    invoke-static {v1}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
 
-    move-result-object v0
+    move-result-object v1
 
-    sput-object v0, Lcom/google/zxing/client/result/ResultParser;->DIGITS:Ljava/util/regex/Pattern;
+    sput-object v1, Lcom/google/zxing/client/result/ResultParser;->DIGITS:Ljava/util/regex/Pattern;
 
-    const-string v0, "&"
+    const-string v1, "&"
 
-    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+    invoke-static {v1}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
 
-    move-result-object v0
+    move-result-object v1
 
-    sput-object v0, Lcom/google/zxing/client/result/ResultParser;->AMPERSAND:Ljava/util/regex/Pattern;
+    sput-object v1, Lcom/google/zxing/client/result/ResultParser;->AMPERSAND:Ljava/util/regex/Pattern;
 
-    const-string v0, "="
+    const-string v1, "="
 
-    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
+    invoke-static {v1}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
 
-    move-result-object v0
+    move-result-object v1
 
-    sput-object v0, Lcom/google/zxing/client/result/ResultParser;->EQUALS:Ljava/util/regex/Pattern;
+    sput-object v1, Lcom/google/zxing/client/result/ResultParser;->EQUALS:Ljava/util/regex/Pattern;
 
-    new-array v0, v14, [Ljava/lang/String;
+    new-array v0, v0, [Ljava/lang/String;
 
     sput-object v0, Lcom/google/zxing/client/result/ResultParser;->EMPTY_STR_ARRAY:[Ljava/lang/String;
 
@@ -312,7 +312,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "\ufeff"
+    const-string v0, "\ufeff"
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
@@ -357,12 +357,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -402,7 +401,9 @@
 
     if-eqz p0, :cond_1
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     :goto_0
@@ -565,14 +566,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p1, 0x0
 
     aget-object p0, p0, p1
 
-    :goto_0
     return-object p0
 .end method
 
@@ -631,7 +631,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 v0, 0x1
@@ -642,10 +642,7 @@
 
     aput-object p0, v0, v1
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public static parseHexDigit(C)I

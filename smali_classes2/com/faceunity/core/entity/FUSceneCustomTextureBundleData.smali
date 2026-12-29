@@ -22,7 +22,7 @@
         "customTexture",
         "",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "setCustomTexture",
         "(Lcom/faceunity/core/entity/FUCustomTexture;Z)V",
         "clone",
@@ -142,14 +142,14 @@
     .line 3
     invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    iput-object p2, p0, Lcom/faceunity/core/entity/FUSceneCustomTextureBundleData;->texture:Lcom/faceunity/core/entity/FUCustomTexture;
+    iput-object p2, v1, Lcom/faceunity/core/entity/FUSceneCustomTextureBundleData;->texture:Lcom/faceunity/core/entity/FUCustomTexture;
 
-    iput-object p3, p0, Lcom/faceunity/core/entity/FUSceneCustomTextureBundleData;->mode:Lcom/faceunity/core/enumeration/FUSceneCustomTextureModeEnum;
+    iput-object p3, v1, Lcom/faceunity/core/entity/FUSceneCustomTextureBundleData;->mode:Lcom/faceunity/core/enumeration/FUSceneCustomTextureModeEnum;
 
-    const-wide/16 p1, -0x1
+    const-wide/16 p0, -0x1
 
     .line 4
-    iput-wide p1, p0, Lcom/faceunity/core/entity/FUSceneCustomTextureBundleData;->mSceneId:J
+    iput-wide p0, v1, Lcom/faceunity/core/entity/FUSceneCustomTextureBundleData;->mSceneId:J
 
     return-void
 .end method

@@ -215,7 +215,7 @@
 
     invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -231,7 +231,6 @@
 
     invoke-interface {p0, p1}, Ljava/util/function/IntConsumer;->accept(I)V
 
-    :goto_1
     return-void
 .end method
 

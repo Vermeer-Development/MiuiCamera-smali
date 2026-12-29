@@ -11,18 +11,18 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, Landroidx/appcompat/app/h;
+    new-instance v0, LC/L;
 
-    const/16 v1, 0xb
+    const/16 v1, 0xa
 
-    invoke-direct {v0, v1}, Landroidx/appcompat/app/h;-><init>(I)V
+    invoke-direct {v0, v1}, LC/L;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/upstream/cache/CacheKeyFactory;->DEFAULT:Lcom/google/android/exoplayer2/upstream/cache/CacheKeyFactory;
 
     return-void
 .end method
 
-.method public static synthetic c(Lcom/google/android/exoplayer2/upstream/DataSpec;)Ljava/lang/String;
+.method public static synthetic a(Lcom/google/android/exoplayer2/upstream/DataSpec;)Ljava/lang/String;
     .locals 0
 
     invoke-static {p0}, Lcom/google/android/exoplayer2/upstream/cache/CacheKeyFactory;->lambda$static$0(Lcom/google/android/exoplayer2/upstream/DataSpec;)Ljava/lang/String;
@@ -39,17 +39,16 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
 
     invoke-virtual {p0}, Landroid/net/Uri;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 

@@ -21,7 +21,7 @@
         "display",
         "Landroid/graphics/Point;",
         "point",
-        "Lkf/A;",
+        "Lnf/x;",
         "getRealSize",
         "(Landroid/view/Display;Landroid/graphics/Point;)V",
         "window_release"
@@ -70,7 +70,7 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "point"
+    const-string/jumbo p0, "point"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

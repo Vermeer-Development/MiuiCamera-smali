@@ -178,7 +178,7 @@
 
     aget-object v9, p1, v6
 
-    invoke-static {v8, v9, v7}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v9, v7}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v7
 

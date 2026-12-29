@@ -15,7 +15,7 @@
         "()V",
         "",
         "enable",
-        "Lkf/A;",
+        "Lnf/x;",
         "setEnable",
         "(Z)V",
         "getEnable",
@@ -141,14 +141,14 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-nez p1, :cond_1
 
     if-nez p2, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     if-eqz p1, :cond_2
@@ -161,6 +161,7 @@
 
     if-eqz v0, :cond_2
 
+    :goto_0
     return-void
 
     :cond_2

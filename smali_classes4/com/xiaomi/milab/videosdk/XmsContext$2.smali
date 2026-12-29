@@ -108,7 +108,7 @@
 
     invoke-static {p0, p3}, Lcom/xiaomi/milab/videosdk/XmsContext;->access$302(Lcom/xiaomi/milab/videosdk/XmsContext;I)I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroid/view/Surface;
@@ -153,7 +153,6 @@
 
     invoke-static {p0, p1}, Lcom/xiaomi/milab/videosdk/XmsContext;->access$102(Lcom/xiaomi/milab/videosdk/XmsContext;Z)Z
 
-    :goto_0
     return-void
 .end method
 

@@ -102,7 +102,7 @@
 
     const/16 v14, 0x80
 
-    invoke-static {v8, v12, v13, v14}, LA/y3;->b(IIII)I
+    invoke-static {v8, v12, v13, v14}, LC/s2;->c(IIII)I
 
     move-result v12
 
@@ -118,7 +118,7 @@
 
     const/16 v15, 0x70
 
-    invoke-static {v8, v15, v13, v14}, LA/y3;->b(IIII)I
+    invoke-static {v8, v15, v13, v14}, LC/s2;->c(IIII)I
 
     move-result v13
 
@@ -228,11 +228,7 @@
 .end method
 
 .method public static encoderPicture(I[F[FIILcom/faceunity/pta_helper/pic/PictureEncoder$OnEncoderPictureListener;)V
-    .locals 13
-
-    move/from16 v7, p3
-
-    move/from16 v8, p4
+    .locals 10
 
     invoke-static {}, Lcom/faceunity/pta_helper/pic/PictureEncoder;->authCheck()I
 
@@ -240,128 +236,118 @@
 
     if-eqz v0, :cond_0
 
-    mul-int v0, v7, v8
+    mul-int v0, p3, p4
 
     invoke-static {v0}, Ljava/nio/IntBuffer;->allocate(I)Ljava/nio/IntBuffer;
 
-    move-result-object v9
+    move-result-object v7
 
     sget-object v0, Lcom/faceunity/pta_helper/pic/PictureEncoder;->sFBOTextureId:[I
 
     sget-object v1, Lcom/faceunity/pta_helper/pic/PictureEncoder;->sFBOId:[I
 
-    invoke-static {v0, v1, v7, v8}, Lcom/faceunity/pta_helper/gles/core/GlUtil;->createFBO([I[III)V
+    invoke-static {v0, v1, p3, p4}, Lcom/faceunity/pta_helper/gles/core/GlUtil;->createFBO([I[III)V
 
     sget-object v0, Lcom/faceunity/pta_helper/pic/PictureEncoder;->sFBOId:[I
 
-    const/4 v10, 0x0
+    const/4 v8, 0x0
 
-    aget v0, v0, v10
+    aget v0, v0, v8
 
-    const v11, 0x8d40
+    const v9, 0x8d40
 
-    invoke-static {v11, v0}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
+    invoke-static {v9, v0}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
 
     const/4 v0, 0x4
 
-    new-array v12, v0, [I
+    new-array v0, v0, [I
 
-    const/16 v0, 0xba2
+    const/16 v1, 0xba2
 
-    invoke-static {v0, v12, v10}, Landroid/opengl/GLES20;->glGetIntegerv(I[II)V
+    invoke-static {v1, v0, v8}, Landroid/opengl/GLES20;->glGetIntegerv(I[II)V
 
-    invoke-static {v10, v10, v7, v8}, Landroid/opengl/GLES20;->glViewport(IIII)V
+    invoke-static {v8, v8, p3, p4}, Landroid/opengl/GLES20;->glViewport(IIII)V
 
-    new-instance v0, Lcom/faceunity/pta_helper/gles/ProgramTexture2d;
+    new-instance v1, Lcom/faceunity/pta_helper/gles/ProgramTexture2d;
 
-    invoke-direct {v0}, Lcom/faceunity/pta_helper/gles/ProgramTexture2d;-><init>()V
+    invoke-direct {v1}, Lcom/faceunity/pta_helper/gles/ProgramTexture2d;-><init>()V
 
-    move v1, p0
+    invoke-virtual {v1, p0, p1, p2}, Lcom/faceunity/pta_helper/gles/ProgramTexture2d;->drawFrame(I[F[F)V
 
-    move-object v2, p1
+    const/16 v5, 0x1908
 
-    move-object v3, p2
-
-    invoke-virtual {v0, p0, p1, p2}, Lcom/faceunity/pta_helper/gles/ProgramTexture2d;->drawFrame(I[F[F)V
-
-    const/16 v4, 0x1908
-
-    const/16 v5, 0x1401
-
-    const/4 v0, 0x0
+    const/16 v6, 0x1401
 
     const/4 v1, 0x0
 
-    move/from16 v2, p3
+    const/4 v2, 0x0
 
-    move/from16 v3, p4
+    move v3, p3
 
-    move-object v6, v9
+    move v4, p4
 
-    invoke-static/range {v0 .. v6}, Landroid/opengl/GLES20;->glReadPixels(IIIIIILjava/nio/Buffer;)V
+    invoke-static/range {v1 .. v7}, Landroid/opengl/GLES20;->glReadPixels(IIIIIILjava/nio/Buffer;)V
 
     invoke-static {}, Landroid/opengl/GLES20;->glFinish()V
 
-    new-instance v0, Ljava/lang/Thread;
+    new-instance p0, Ljava/lang/Thread;
 
-    new-instance v1, Lcom/faceunity/pta_helper/pic/PictureEncoder$1;
+    new-instance p1, Lcom/faceunity/pta_helper/pic/PictureEncoder$1;
 
-    move-object/from16 v2, p5
+    invoke-direct {p1, v3, v4, v7, p5}, Lcom/faceunity/pta_helper/pic/PictureEncoder$1;-><init>(IILjava/nio/IntBuffer;Lcom/faceunity/pta_helper/pic/PictureEncoder$OnEncoderPictureListener;)V
 
-    invoke-direct {v1, v7, v8, v9, v2}, Lcom/faceunity/pta_helper/pic/PictureEncoder$1;-><init>(IILjava/nio/IntBuffer;Lcom/faceunity/pta_helper/pic/PictureEncoder$OnEncoderPictureListener;)V
+    invoke-direct {p0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
-    invoke-direct {v0, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+    invoke-virtual {p0}, Ljava/lang/Thread;->start()V
 
-    invoke-virtual {v0}, Ljava/lang/Thread;->start()V
+    aget p0, v0, v8
 
-    aget v0, v12, v10
+    const/4 p1, 0x1
 
-    const/4 v1, 0x1
+    aget p2, v0, p1
 
-    aget v2, v12, v1
+    const/4 p3, 0x2
 
-    const/4 v3, 0x2
+    aget p3, v0, p3
 
-    aget v3, v12, v3
+    const/4 p4, 0x3
 
-    const/4 v4, 0x3
+    aget p4, v0, p4
 
-    aget v4, v12, v4
+    invoke-static {p0, p2, p3, p4}, Landroid/opengl/GLES20;->glViewport(IIII)V
 
-    invoke-static {v0, v2, v3, v4}, Landroid/opengl/GLES20;->glViewport(IIII)V
+    const/16 p0, 0xde1
 
-    const/16 v0, 0xde1
+    invoke-static {p0, v8}, Landroid/opengl/GLES20;->glBindTexture(II)V
 
-    invoke-static {v0, v10}, Landroid/opengl/GLES20;->glBindTexture(II)V
+    invoke-static {v9, v8}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
 
-    invoke-static {v11, v10}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
+    sget-object p0, Lcom/faceunity/pta_helper/pic/PictureEncoder;->sFBOTextureId:[I
 
-    sget-object v0, Lcom/faceunity/pta_helper/pic/PictureEncoder;->sFBOTextureId:[I
+    invoke-static {p1, p0, v8}, Landroid/opengl/GLES20;->glDeleteTextures(I[II)V
 
-    invoke-static {v1, v0, v10}, Landroid/opengl/GLES20;->glDeleteTextures(I[II)V
+    sget-object p0, Lcom/faceunity/pta_helper/pic/PictureEncoder;->sFBOId:[I
 
-    sget-object v0, Lcom/faceunity/pta_helper/pic/PictureEncoder;->sFBOId:[I
-
-    invoke-static {v1, v0, v10}, Landroid/opengl/GLES20;->glDeleteFramebuffers(I[II)V
+    invoke-static {p1, p0, v8}, Landroid/opengl/GLES20;->glDeleteFramebuffers(I[II)V
 
     return-void
 
     :cond_0
-    new-instance v0, Ljava/lang/RuntimeException;
+    new-instance p0, Ljava/lang/RuntimeException;
 
-    const-string v1, "Authentication failure"
+    const-string p1, "Authentication failure"
 
-    invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 .end method
 
 .method public static getNV21(IILandroid/graphics/Bitmap;)[B
-    .locals 10
+    .locals 9
 
     mul-int v0, p0, p1
 
-    new-array v9, v0, [I
+    new-array v2, v0, [I
 
     const/4 v5, 0x0
 
@@ -369,15 +355,13 @@
 
     const/4 v3, 0x0
 
-    move-object v1, p2
-
-    move-object v2, v9
+    move v7, p0
 
     move v4, p0
 
-    move v7, p0
-
     move v8, p1
+
+    move-object v1, p2
 
     invoke-virtual/range {v1 .. v8}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
 
@@ -385,17 +369,17 @@
 
     div-int/lit8 v0, v0, 0x2
 
-    new-array v0, v0, [B
+    new-array p0, v0, [B
 
-    invoke-static {v0, v9, p0, p1}, Lcom/faceunity/pta_helper/pic/PictureEncoder;->encodeYUV420SP([B[III)V
+    invoke-static {p0, v2, v4, v8}, Lcom/faceunity/pta_helper/pic/PictureEncoder;->encodeYUV420SP([B[III)V
 
-    invoke-virtual {p2}, Landroid/graphics/Bitmap;->recycle()V
+    invoke-virtual {v1}, Landroid/graphics/Bitmap;->recycle()V
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public static glReadBitmap(I[F[FIILcom/faceunity/pta_helper/pic/PictureEncoder$OnEncoderPictureListener;Z)V
-    .locals 18
+    .locals 16
 
     move/from16 v0, p0
 
@@ -403,27 +387,23 @@
 
     move-object/from16 v2, p2
 
-    move/from16 v12, p3
+    const/4 v12, 0x1
 
-    move/from16 v13, p4
+    new-array v13, v12, [I
 
-    const/4 v14, 0x1
+    const/4 v14, 0x0
 
-    new-array v15, v14, [I
+    invoke-static {v12, v13, v14}, Landroid/opengl/GLES20;->glGenTextures(I[II)V
+
+    aget v3, v13, v14
+
+    const/16 v15, 0xde1
+
+    invoke-static {v15, v3}, Landroid/opengl/GLES20;->glBindTexture(II)V
+
+    const/16 v10, 0x1401
 
     const/4 v11, 0x0
-
-    invoke-static {v14, v15, v11}, Landroid/opengl/GLES20;->glGenTextures(I[II)V
-
-    aget v3, v15, v11
-
-    const/16 v10, 0xde1
-
-    invoke-static {v10, v3}, Landroid/opengl/GLES20;->glBindTexture(II)V
-
-    const/16 v16, 0x1401
-
-    const/16 v17, 0x0
 
     const/16 v3, 0xde1
 
@@ -439,87 +419,81 @@
 
     move/from16 v7, p4
 
-    move/from16 v10, v16
-
-    move-object/from16 v11, v17
-
     invoke-static/range {v3 .. v11}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
 
-    new-array v7, v14, [I
+    move v3, v7
 
-    const/4 v8, 0x0
+    new-array v7, v12, [I
 
-    invoke-static {v14, v7, v8}, Landroid/opengl/GLES20;->glGenFramebuffers(I[II)V
+    invoke-static {v12, v7, v14}, Landroid/opengl/GLES20;->glGenFramebuffers(I[II)V
 
-    const v3, 0x84c0
+    const v4, 0x84c0
 
-    invoke-static {v3}, Landroid/opengl/GLES20;->glActiveTexture(I)V
+    invoke-static {v4}, Landroid/opengl/GLES20;->glActiveTexture(I)V
 
-    aget v3, v15, v8
+    aget v4, v13, v14
 
-    const/16 v9, 0xde1
+    invoke-static {v15, v4}, Landroid/opengl/GLES20;->glBindTexture(II)V
 
-    invoke-static {v9, v3}, Landroid/opengl/GLES20;->glBindTexture(II)V
+    aget v4, v7, v14
 
-    aget v3, v7, v8
+    const v8, 0x8d40
 
-    const v10, 0x8d40
+    invoke-static {v8, v4}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
 
-    invoke-static {v10, v3}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
+    const v4, 0x8ce0
 
-    const v3, 0x8ce0
+    aget v5, v13, v14
 
-    aget v4, v15, v8
+    invoke-static {v8, v4, v15, v5, v14}, Landroid/opengl/GLES20;->glFramebufferTexture2D(IIIII)V
 
-    invoke-static {v10, v3, v9, v4, v8}, Landroid/opengl/GLES20;->glFramebufferTexture2D(IIIII)V
+    const/4 v4, 0x4
 
-    const/4 v3, 0x4
+    new-array v9, v4, [I
 
-    new-array v11, v3, [I
+    const/16 v5, 0xba2
 
-    const/16 v4, 0xba2
+    invoke-static {v5, v9, v14}, Landroid/opengl/GLES20;->glGetIntegerv(I[II)V
 
-    invoke-static {v4, v11, v8}, Landroid/opengl/GLES20;->glGetIntegerv(I[II)V
+    invoke-static {v14, v14, v6, v3}, Landroid/opengl/GLES20;->glViewport(IIII)V
 
-    invoke-static {v8, v8, v12, v13}, Landroid/opengl/GLES20;->glViewport(IIII)V
+    const/4 v5, 0x0
 
-    const/4 v4, 0x0
+    invoke-static {v5, v5, v5, v5}, Landroid/opengl/GLES20;->glClearColor(FFFF)V
 
-    invoke-static {v4, v4, v4, v4}, Landroid/opengl/GLES20;->glClearColor(FFFF)V
+    const/16 v5, 0x4000
 
-    const/16 v4, 0x4000
-
-    invoke-static {v4}, Landroid/opengl/GLES20;->glClear(I)V
+    invoke-static {v5}, Landroid/opengl/GLES20;->glClear(I)V
 
     if-eqz p6, :cond_0
 
-    new-instance v4, Lcom/faceunity/pta_helper/gles/ProgramTextureOES;
+    new-instance v5, Lcom/faceunity/pta_helper/gles/ProgramTextureOES;
 
-    invoke-direct {v4}, Lcom/faceunity/pta_helper/gles/ProgramTextureOES;-><init>()V
+    invoke-direct {v5}, Lcom/faceunity/pta_helper/gles/ProgramTextureOES;-><init>()V
 
-    invoke-virtual {v4, v0, v1, v2}, Lcom/faceunity/pta_helper/gles/ProgramTextureOES;->drawFrame(I[F[F)V
+    invoke-virtual {v5, v0, v1, v2}, Lcom/faceunity/pta_helper/gles/ProgramTextureOES;->drawFrame(I[F[F)V
 
     goto :goto_0
 
     :cond_0
-    new-instance v4, Lcom/faceunity/pta_helper/gles/ProgramTexture2d;
+    new-instance v5, Lcom/faceunity/pta_helper/gles/ProgramTexture2d;
 
-    invoke-direct {v4}, Lcom/faceunity/pta_helper/gles/ProgramTexture2d;-><init>()V
+    invoke-direct {v5}, Lcom/faceunity/pta_helper/gles/ProgramTexture2d;-><init>()V
 
-    invoke-virtual {v4, v0, v1, v2}, Lcom/faceunity/pta_helper/gles/ProgramTexture2d;->drawFrame(I[F[F)V
+    invoke-virtual {v5, v0, v1, v2}, Lcom/faceunity/pta_helper/gles/ProgramTexture2d;->drawFrame(I[F[F)V
 
     :goto_0
-    mul-int v0, v12, v13
+    mul-int v0, v6, v3
 
-    mul-int/2addr v0, v3
+    mul-int/2addr v0, v4
 
     invoke-static {v0}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
 
-    move-result-object v6
+    move-result-object v0
 
-    sget-object v0, Ljava/nio/ByteOrder;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
+    sget-object v1, Ljava/nio/ByteOrder;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
 
-    invoke-virtual {v6, v0}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
+    invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
 
     invoke-static {}, Landroid/opengl/GLES20;->glFinish()V
 
@@ -527,59 +501,59 @@
 
     const/16 v5, 0x1401
 
+    move-object v6, v0
+
     const/4 v0, 0x0
 
     const/4 v1, 0x0
 
     move/from16 v2, p3
 
-    move/from16 v3, p4
-
-    move-object/from16 p0, v6
-
     invoke-static/range {v0 .. v6}, Landroid/opengl/GLES20;->glReadPixels(IIIIIILjava/nio/Buffer;)V
 
-    const-string v0, "glReadPixels"
+    move-object v0, v6
 
-    invoke-static {v0}, Lcom/faceunity/pta_helper/gles/core/GlUtil;->checkGlError(Ljava/lang/String;)V
+    move v6, v2
 
-    invoke-virtual/range {p0 .. p0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
+    const-string v1, "glReadPixels"
 
-    aget v0, v11, v8
+    invoke-static {v1}, Lcom/faceunity/pta_helper/gles/core/GlUtil;->checkGlError(Ljava/lang/String;)V
 
-    aget v1, v11, v14
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    const/4 v2, 0x2
+    aget v1, v9, v14
 
-    aget v2, v11, v2
+    aget v2, v9, v12
 
-    const/4 v3, 0x3
+    const/4 v4, 0x2
 
-    aget v3, v11, v3
+    aget v4, v9, v4
 
-    invoke-static {v0, v1, v2, v3}, Landroid/opengl/GLES20;->glViewport(IIII)V
+    const/4 v5, 0x3
 
-    invoke-static {v9, v8}, Landroid/opengl/GLES20;->glBindTexture(II)V
+    aget v5, v9, v5
 
-    invoke-static {v10, v8}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
+    invoke-static {v1, v2, v4, v5}, Landroid/opengl/GLES20;->glViewport(IIII)V
 
-    invoke-static {v14, v15, v8}, Landroid/opengl/GLES20;->glDeleteTextures(I[II)V
+    invoke-static {v15, v14}, Landroid/opengl/GLES20;->glBindTexture(II)V
 
-    invoke-static {v14, v7, v8}, Landroid/opengl/GLES20;->glDeleteFramebuffers(I[II)V
+    invoke-static {v8, v14}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
 
-    new-instance v0, Ljava/lang/Thread;
+    invoke-static {v12, v13, v14}, Landroid/opengl/GLES20;->glDeleteTextures(I[II)V
 
-    new-instance v1, Lcom/faceunity/pta_helper/pic/PictureEncoder$2;
+    invoke-static {v12, v7, v14}, Landroid/opengl/GLES20;->glDeleteFramebuffers(I[II)V
 
-    move-object/from16 v3, p0
+    new-instance v1, Ljava/lang/Thread;
 
-    move-object/from16 v2, p5
+    new-instance v2, Lcom/faceunity/pta_helper/pic/PictureEncoder$2;
 
-    invoke-direct {v1, v12, v13, v3, v2}, Lcom/faceunity/pta_helper/pic/PictureEncoder$2;-><init>(IILjava/nio/ByteBuffer;Lcom/faceunity/pta_helper/pic/PictureEncoder$OnEncoderPictureListener;)V
+    move-object/from16 v4, p5
 
-    invoke-direct {v0, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+    invoke-direct {v2, v6, v3, v0, v4}, Lcom/faceunity/pta_helper/pic/PictureEncoder$2;-><init>(IILjava/nio/ByteBuffer;Lcom/faceunity/pta_helper/pic/PictureEncoder$OnEncoderPictureListener;)V
 
-    invoke-virtual {v0}, Ljava/lang/Thread;->start()V
+    invoke-direct {v1, v2}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+
+    invoke-virtual {v1}, Ljava/lang/Thread;->start()V
 
     return-void
 .end method

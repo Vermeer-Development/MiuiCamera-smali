@@ -10,6 +10,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/collect/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -139,9 +142,6 @@
 
 .method public static create(Ljava/util/concurrent/ConcurrentMap;)Lcom/google/common/collect/ConcurrentHashMultiset;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -166,6 +166,9 @@
 
 .method private readObject(Ljava/io/ObjectInputStream;)V
     .locals 1
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;,
@@ -347,25 +350,11 @@
     :catch_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    new-instance p1, Ljava/lang/StringBuilder;
+    const-string p1, "Overflow adding "
 
-    const/16 v0, 0x41
+    const-string v0, " occurrences to a count of "
 
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    const-string v0, "Overflow adding "
-
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string p2, " occurrences to a count of "
-
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {p2, v2, p1, v0}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -410,10 +399,6 @@
 
 .method public bridge synthetic contains(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-super {p0, p1}, Lcom/google/common/collect/AbstractMultiset;->contains(Ljava/lang/Object;)Z
 
@@ -424,10 +409,6 @@
 
 .method public count(Ljava/lang/Object;)I
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/common/collect/ConcurrentHashMultiset;->countMap:Ljava/util/concurrent/ConcurrentMap;
 
@@ -441,14 +422,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -602,10 +582,6 @@
 
 .method public remove(Ljava/lang/Object;I)I
     .locals 5
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -670,10 +646,6 @@
 
 .method public removeExactly(Ljava/lang/Object;I)Z
     .locals 5
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -905,7 +877,7 @@
 
     if-nez p0, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1
@@ -942,7 +914,7 @@
 
     move-result-object p3
 
-    if-eqz p3, :cond_5
+    if-eqz p3, :cond_6
 
     iget-object p0, p0, Lcom/google/common/collect/ConcurrentHashMultiset;->countMap:Ljava/util/concurrent/ConcurrentMap;
 
@@ -951,13 +923,16 @@
 
     move-result p0
 
-    if-eqz p0, :cond_6
+    if-eqz p0, :cond_5
+
+    goto :goto_0
 
     :cond_5
-    move v1, v2
+    return v1
 
     :cond_6
-    return v1
+    :goto_0
+    return v2
 
     .line 21
     :cond_7

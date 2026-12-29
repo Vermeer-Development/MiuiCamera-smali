@@ -76,7 +76,7 @@
 .end method
 
 .method public constructor <init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
-    .locals 3
+    .locals 0
     .param p8    # Lcom/google/android/exoplayer2/ExoPlaybackException;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -101,103 +101,69 @@
         }
     .end annotation
 
-    move-object v0, p0
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-object v1, p1
+    iput-object p1, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iput-object p2, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    move-object v1, p2
+    iput-wide p3, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iput-wide p5, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
-    move-wide v1, p3
+    iput p7, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    iput-object p8, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
 
-    move-wide v1, p5
+    iput-boolean p9, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    iput-object p10, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
-    move v1, p7
+    iput-object p11, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
-    iput v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    iput-object p12, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
 
-    move-object v1, p8
+    iput-object p13, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
+    iput-boolean p14, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
 
-    move v1, p9
+    iput p15, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
 
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
+    move-object/from16 p1, p16
 
-    move-object v1, p10
+    iput-object p1, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    move-wide/from16 p1, p17
 
-    move-object v1, p11
+    iput-wide p1, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    move-wide/from16 p1, p19
 
-    move-object v1, p12
+    iput-wide p1, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->totalBufferedDurationUs:J
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+    move-wide/from16 p1, p21
 
-    move-object/from16 v1, p13
+    iput-wide p1, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    move/from16 p1, p23
 
-    move/from16 v1, p14
+    iput-boolean p1, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->offloadSchedulingEnabled:Z
 
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+    move/from16 p1, p24
 
-    move/from16 v1, p15
-
-    iput v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
-
-    move-object/from16 v1, p16
-
-    iput-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
-
-    move-wide/from16 v1, p17
-
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
-
-    move-wide/from16 v1, p19
-
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->totalBufferedDurationUs:J
-
-    move-wide/from16 v1, p21
-
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
-
-    move/from16 v1, p23
-
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->offloadSchedulingEnabled:Z
-
-    move/from16 v1, p24
-
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->sleepingForOffload:Z
+    iput-boolean p1, p0, Lcom/google/android/exoplayer2/PlaybackInfo;->sleepingForOffload:Z
 
     return-void
 .end method
 
 .method public static createDummy(Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;)Lcom/google/android/exoplayer2/PlaybackInfo;
-    .locals 26
+    .locals 25
 
-    move-object/from16 v11, p0
-
-    new-instance v25, Lcom/google/android/exoplayer2/PlaybackInfo;
-
-    move-object/from16 v0, v25
+    new-instance v0, Lcom/google/android/exoplayer2/PlaybackInfo;
 
     sget-object v1, Lcom/google/android/exoplayer2/Timeline;->EMPTY:Lcom/google/android/exoplayer2/Timeline;
 
-    sget-object v13, Lcom/google/android/exoplayer2/PlaybackInfo;->PLACEHOLDER_MEDIA_PERIOD_ID:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
-
-    move-object v2, v13
+    sget-object v2, Lcom/google/android/exoplayer2/PlaybackInfo;->PLACEHOLDER_MEDIA_PERIOD_ID:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
     sget-object v10, Lcom/google/android/exoplayer2/source/TrackGroupArray;->EMPTY:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
@@ -231,9 +197,13 @@
 
     const-wide/16 v21, 0x0
 
+    move-object v13, v2
+
+    move-object/from16 v11, p0
+
     invoke-direct/range {v0 .. v24}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
 
-    return-object v25
+    return-object v0
 .end method
 
 .method public static getDummyPeriodForEmptyTimeline()Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
@@ -253,73 +223,95 @@
 
     move-object/from16 v0, p0
 
-    move/from16 v10, p1
+    new-instance v1, Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    new-instance v26, Lcom/google/android/exoplayer2/PlaybackInfo;
+    move-object v2, v1
 
-    move-object/from16 v1, v26
+    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    move-object v3, v2
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    move-object v5, v3
 
-    iget-wide v6, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    iget v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    move-object v7, v5
 
-    iget-object v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
+    iget-wide v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    move-object v8, v7
 
-    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    iget v7, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+    move-object v9, v8
 
-    iget-object v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
 
-    iget-boolean v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+    iget-object v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
-    move-object/from16 p1, v1
+    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
-    iget v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
+    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
 
-    move/from16 v16, v1
+    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+
+    iget-boolean v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+
+    iget v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
+
+    move-object/from16 v16, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
 
-    move-object/from16 v17, v1
+    move-object/from16 v18, v1
 
-    move-object/from16 v27, v2
+    move-object/from16 v17, v2
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
 
-    move-wide/from16 v18, v1
+    move-wide/from16 v19, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->totalBufferedDurationUs:J
 
-    move-wide/from16 v20, v1
+    move-wide/from16 v21, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    move-wide/from16 v22, v1
+    move-wide/from16 v23, v1
 
     iget-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->offloadSchedulingEnabled:Z
 
-    move/from16 v24, v1
-
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->sleepingForOffload:Z
 
-    move/from16 v25, v0
+    move-object/from16 v2, v17
 
-    move-object/from16 v1, p1
+    move-object/from16 v25, v9
 
-    move-object/from16 v2, v27
+    move/from16 v9, p1
 
-    invoke-direct/range {v1 .. v25}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+    move-wide/from16 v26, v23
 
-    return-object v26
+    move/from16 v24, v0
+
+    move/from16 v23, v1
+
+    move-object/from16 v0, v25
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v18
+
+    move-wide/from16 v17, v19
+
+    move-wide/from16 v19, v21
+
+    move-wide/from16 v21, v26
+
+    invoke-direct/range {v0 .. v24}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+
+    return-object v0
 .end method
 
 .method public copyWithLoadingMediaPeriodId(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;)Lcom/google/android/exoplayer2/PlaybackInfo;
@@ -329,77 +321,107 @@
 
     move-object/from16 v0, p0
 
-    move-object/from16 v14, p1
+    new-instance v1, Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    new-instance v26, Lcom/google/android/exoplayer2/PlaybackInfo;
+    move-object v2, v1
 
-    move-object/from16 v1, v26
+    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    move-object v3, v2
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    move-object v5, v3
 
-    iget-wide v6, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    iget v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    move-object v7, v5
 
-    iget-object v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
+    iget-wide v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
-    iget-boolean v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
+    move-object v8, v7
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    iget v7, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    move-object v9, v8
 
-    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+    iget-object v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
 
-    iget-boolean v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+    move-object v10, v9
 
-    move-object/from16 p1, v1
+    iget-boolean v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
 
-    iget v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
+    move-object v11, v10
 
-    move/from16 v16, v1
+    iget-object v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+
+    move-object v12, v11
+
+    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+
+    move-object v13, v12
+
+    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+
+    iget-boolean v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+
+    iget v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
+
+    move-object/from16 v16, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
 
-    move-object/from16 v17, v1
+    move-object/from16 v18, v1
 
-    move-object/from16 v27, v2
+    move-object/from16 v17, v2
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
 
-    move-wide/from16 v18, v1
+    move-wide/from16 v19, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->totalBufferedDurationUs:J
 
-    move-wide/from16 v20, v1
+    move-wide/from16 v21, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    move-wide/from16 v22, v1
+    move-wide/from16 v23, v1
 
     iget-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->offloadSchedulingEnabled:Z
 
-    move/from16 v24, v1
-
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->sleepingForOffload:Z
 
-    move/from16 v25, v0
+    move-object/from16 v2, v17
 
-    move-object/from16 v1, p1
+    move-object/from16 v25, v13
 
-    move-object/from16 v2, v27
+    move-object/from16 v13, p1
 
-    invoke-direct/range {v1 .. v25}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+    move-wide/from16 v26, v23
 
-    return-object v26
+    move/from16 v24, v0
+
+    move/from16 v23, v1
+
+    move-object/from16 v0, v25
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v18
+
+    move-wide/from16 v17, v19
+
+    move-wide/from16 v19, v21
+
+    move-wide/from16 v21, v26
+
+    invoke-direct/range {v0 .. v24}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+
+    return-object v0
 .end method
 
 .method public copyWithNewPosition(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJJJLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;)Lcom/google/android/exoplayer2/PlaybackInfo;
-    .locals 27
+    .locals 25
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
 
@@ -419,189 +441,229 @@
 
     move-object/from16 v0, p0
 
-    move-object/from16 v3, p1
+    new-instance v1, Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move-wide/from16 v22, p2
+    move-object v2, v1
 
-    move-wide/from16 v4, p4
+    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    move-wide/from16 v6, p6
+    iget v7, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    move-wide/from16 v20, p8
+    iget-object v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
 
-    move-object/from16 v11, p10
+    iget-boolean v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
 
-    move-object/from16 v12, p11
+    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    move-object/from16 v13, p12
+    iget-boolean v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
 
-    new-instance v26, Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
 
-    move-object/from16 v1, v26
+    iget-object v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
 
-    iget v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
-
-    iget-object v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
-
-    iget-boolean v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
-
-    iget-object v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
-
-    iget-boolean v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
-
-    move-object/from16 p1, v1
-
-    iget v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
-
-    move/from16 v16, v1
-
-    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
-
-    move-object/from16 v17, v1
-
-    move-object/from16 p2, v2
-
-    iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
-
-    move-wide/from16 v18, v1
-
-    iget-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->offloadSchedulingEnabled:Z
-
-    move/from16 v24, v1
+    iget-boolean v6, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->offloadSchedulingEnabled:Z
 
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->sleepingForOffload:Z
 
-    move/from16 v25, v0
+    move-wide/from16 v21, p2
 
-    move-object/from16 v1, p1
+    move-wide/from16 v19, p8
 
-    move-object/from16 v2, p2
+    move-object/from16 v10, p10
 
-    invoke-direct/range {v1 .. v25}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+    move-object/from16 v11, p11
 
-    return-object v26
+    move-object/from16 v12, p12
+
+    move/from16 v24, v0
+
+    move-object v0, v2
+
+    move-object/from16 v16, v3
+
+    move-wide/from16 v17, v4
+
+    move/from16 v23, v6
+
+    move-object/from16 v2, p1
+
+    move-wide/from16 v3, p4
+
+    move-wide/from16 v5, p6
+
+    invoke-direct/range {v0 .. v24}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+
+    return-object v0
 .end method
 
 .method public copyWithOffloadSchedulingEnabled(Z)Lcom/google/android/exoplayer2/PlaybackInfo;
-    .locals 28
+    .locals 29
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
 
     move-object/from16 v0, p0
 
-    move/from16 v24, p1
+    new-instance v1, Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    new-instance v26, Lcom/google/android/exoplayer2/PlaybackInfo;
+    move-object v2, v1
 
-    move-object/from16 v1, v26
+    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    move-object v3, v2
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    move-object v5, v3
 
-    iget-wide v6, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    iget v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    move-object v7, v5
 
-    iget-object v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
+    iget-wide v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
-    iget-boolean v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
+    move-object v8, v7
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    iget v7, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    move-object v9, v8
 
-    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+    iget-object v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
 
-    iget-object v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    move-object v10, v9
 
-    iget-boolean v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+    iget-boolean v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
 
-    move-object/from16 p1, v1
+    move-object v11, v10
 
-    iget v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
+    iget-object v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
-    move/from16 v16, v1
+    move-object v12, v11
 
-    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
+    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+
+    move-object v13, v12
+
+    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+
+    move-object v14, v13
+
+    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+
+    move-object v15, v14
+
+    iget-boolean v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+
+    move-object/from16 v16, v15
+
+    iget v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
 
     move-object/from16 v17, v1
 
-    move-object/from16 v27, v2
+    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
+
+    move-object/from16 v19, v1
+
+    move-object/from16 v18, v2
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
 
-    move-wide/from16 v18, v1
+    move-wide/from16 v20, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->totalBufferedDurationUs:J
 
-    move-wide/from16 v20, v1
+    move-wide/from16 v22, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    move-wide/from16 v22, v1
-
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->sleepingForOffload:Z
 
-    move/from16 v25, v0
+    move/from16 v24, v0
 
-    move-object/from16 v1, p1
+    move-object/from16 v0, v16
 
-    move-object/from16 v2, v27
+    move-object/from16 v16, v19
 
-    invoke-direct/range {v1 .. v25}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+    move-wide/from16 v25, v22
 
-    return-object v26
+    move/from16 v23, p1
+
+    move-wide/from16 v27, v1
+
+    move-object/from16 v1, v17
+
+    move-object/from16 v2, v18
+
+    move-wide/from16 v17, v20
+
+    move-wide/from16 v19, v25
+
+    move-wide/from16 v21, v27
+
+    invoke-direct/range {v0 .. v24}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+
+    return-object v0
 .end method
 
 .method public copyWithPlayWhenReady(ZI)Lcom/google/android/exoplayer2/PlaybackInfo;
-    .locals 27
+    .locals 25
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
 
     move-object/from16 v0, p0
 
-    move/from16 v15, p1
+    new-instance v1, Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    move/from16 v16, p2
+    move-object v2, v1
 
-    new-instance v26, Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    move-object/from16 v1, v26
+    move-object v3, v2
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    move-object v5, v3
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    iget-wide v6, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    move-object v7, v5
 
-    iget v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    iget-wide v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
-    iget-object v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
+    move-object v8, v7
 
-    iget-boolean v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
+    iget v7, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    move-object v9, v8
 
-    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    iget-object v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
 
-    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+    move-object v10, v9
 
-    iget-object v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-boolean v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
 
-    move-object/from16 p1, v1
+    move-object v11, v10
 
-    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
+    iget-object v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
-    move-object/from16 v17, v1
+    move-object v12, v11
 
-    move-object/from16 p2, v2
+    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+
+    move-object v13, v12
+
+    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+
+    move-object v14, v13
+
+    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+
+    iget-object v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
+
+    move-object/from16 v16, v1
+
+    move-object/from16 v17, v2
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
 
@@ -617,19 +679,35 @@
 
     iget-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->offloadSchedulingEnabled:Z
 
-    move/from16 v24, v1
-
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->sleepingForOffload:Z
 
-    move/from16 v25, v0
+    move/from16 v24, v0
 
-    move-object/from16 v1, p1
+    move-object v0, v14
 
-    move-object/from16 v2, p2
+    move-object/from16 v2, v17
 
-    invoke-direct/range {v1 .. v25}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+    move-wide/from16 v17, v18
 
-    return-object v26
+    move-wide/from16 v19, v20
+
+    move-wide/from16 v21, v22
+
+    move/from16 v14, p1
+
+    move/from16 v23, v1
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v15
+
+    move/from16 v15, p2
+
+    invoke-direct/range {v0 .. v24}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+
+    move-object v13, v0
+
+    return-object v13
 .end method
 
 .method public copyWithPlaybackError(Lcom/google/android/exoplayer2/ExoPlaybackException;)Lcom/google/android/exoplayer2/PlaybackInfo;
@@ -643,73 +721,93 @@
 
     move-object/from16 v0, p0
 
-    move-object/from16 v9, p1
+    new-instance v1, Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    new-instance v26, Lcom/google/android/exoplayer2/PlaybackInfo;
+    move-object v2, v1
 
-    move-object/from16 v1, v26
+    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    move-object v3, v2
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    move-object v5, v3
 
-    iget-wide v6, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    iget v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    move-object v7, v5
 
-    iget-boolean v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
+    iget-wide v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    move-object v8, v7
 
-    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    iget v7, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+    iget-boolean v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
 
-    iget-object v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
-    iget-boolean v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
-    move-object/from16 p1, v1
+    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
 
-    iget v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
+    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    move/from16 v16, v1
+    iget-boolean v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+
+    iget v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
+
+    move-object/from16 v16, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
 
-    move-object/from16 v17, v1
+    move-object/from16 v18, v1
 
-    move-object/from16 v27, v2
+    move-object/from16 v17, v2
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
 
-    move-wide/from16 v18, v1
+    move-wide/from16 v19, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->totalBufferedDurationUs:J
 
-    move-wide/from16 v20, v1
+    move-wide/from16 v21, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    move-wide/from16 v22, v1
+    move-wide/from16 v23, v1
 
     iget-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->offloadSchedulingEnabled:Z
 
-    move/from16 v24, v1
-
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->sleepingForOffload:Z
 
-    move/from16 v25, v0
+    move-object/from16 v2, v17
 
-    move-object/from16 v1, p1
+    move-object/from16 v25, v8
 
-    move-object/from16 v2, v27
+    move-object/from16 v8, p1
 
-    invoke-direct/range {v1 .. v25}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+    move-wide/from16 v26, v23
 
-    return-object v26
+    move/from16 v24, v0
+
+    move/from16 v23, v1
+
+    move-object/from16 v0, v25
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v18
+
+    move-wide/from16 v17, v19
+
+    move-wide/from16 v19, v21
+
+    move-wide/from16 v21, v26
+
+    invoke-direct/range {v0 .. v24}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+
+    return-object v0
 .end method
 
 .method public copyWithPlaybackParameters(Lcom/google/android/exoplayer2/PlaybackParameters;)Lcom/google/android/exoplayer2/PlaybackInfo;
@@ -719,71 +817,105 @@
 
     move-object/from16 v0, p0
 
-    move-object/from16 v17, p1
+    new-instance v1, Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    new-instance v26, Lcom/google/android/exoplayer2/PlaybackInfo;
+    move-object v2, v1
 
-    move-object/from16 v1, v26
+    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    move-object v3, v2
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    move-object v5, v3
 
-    iget-wide v6, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    iget v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    move-object v7, v5
 
-    iget-object v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
+    iget-wide v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
-    iget-boolean v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
+    move-object v8, v7
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    iget v7, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    move-object v9, v8
 
-    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+    iget-object v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
 
-    iget-object v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    move-object v10, v9
 
-    iget-boolean v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+    iget-boolean v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
 
-    move-object/from16 p1, v1
+    move-object v11, v10
 
-    iget v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
+    iget-object v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
-    move/from16 v16, v1
+    move-object v12, v11
 
-    move-object/from16 v27, v2
+    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+
+    move-object v13, v12
+
+    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+
+    move-object v14, v13
+
+    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+
+    move-object v15, v14
+
+    iget-boolean v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+
+    move-object/from16 v16, v15
+
+    iget v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
+
+    move-object/from16 v17, v1
+
+    move-object/from16 v18, v2
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
 
-    move-wide/from16 v18, v1
+    move-wide/from16 v19, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->totalBufferedDurationUs:J
 
-    move-wide/from16 v20, v1
+    move-wide/from16 v21, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    move-wide/from16 v22, v1
+    move-wide/from16 v23, v1
 
     iget-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->offloadSchedulingEnabled:Z
 
-    move/from16 v24, v1
-
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->sleepingForOffload:Z
 
-    move/from16 v25, v0
+    move-object/from16 v2, v18
 
-    move-object/from16 v1, p1
+    move-object/from16 v25, v16
 
-    move-object/from16 v2, v27
+    move-object/from16 v16, p1
 
-    invoke-direct/range {v1 .. v25}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+    move-wide/from16 v26, v23
 
-    return-object v26
+    move/from16 v24, v0
+
+    move/from16 v23, v1
+
+    move-object/from16 v0, v25
+
+    move-object/from16 v1, v17
+
+    move-wide/from16 v17, v19
+
+    move-wide/from16 v19, v21
+
+    move-wide/from16 v21, v26
+
+    invoke-direct/range {v0 .. v24}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+
+    return-object v0
 .end method
 
 .method public copyWithPlaybackState(I)Lcom/google/android/exoplayer2/PlaybackInfo;
@@ -793,147 +925,199 @@
 
     move-object/from16 v0, p0
 
-    move/from16 v8, p1
+    new-instance v1, Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    new-instance v26, Lcom/google/android/exoplayer2/PlaybackInfo;
+    move-object v2, v1
 
-    move-object/from16 v1, v26
+    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    move-object v3, v2
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    move-object v5, v3
 
-    iget-wide v6, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    iget-object v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
+    move-object v7, v5
 
-    iget-boolean v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
+    iget-wide v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    iget-object v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
 
-    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    iget-boolean v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
 
-    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+    iget-object v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
-    iget-object v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
-    iget-boolean v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
 
-    move-object/from16 p1, v1
+    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
+    iget-boolean v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
 
-    move/from16 v16, v1
+    iget v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
+
+    move-object/from16 v16, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
 
-    move-object/from16 v17, v1
+    move-object/from16 v18, v1
 
-    move-object/from16 v27, v2
+    move-object/from16 v17, v2
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
 
-    move-wide/from16 v18, v1
+    move-wide/from16 v19, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->totalBufferedDurationUs:J
 
-    move-wide/from16 v20, v1
+    move-wide/from16 v21, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    move-wide/from16 v22, v1
+    move-wide/from16 v23, v1
 
     iget-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->offloadSchedulingEnabled:Z
 
-    move/from16 v24, v1
-
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->sleepingForOffload:Z
 
-    move/from16 v25, v0
+    move-object/from16 v2, v17
 
-    move-object/from16 v1, p1
+    move-object/from16 v25, v7
 
-    move-object/from16 v2, v27
+    move/from16 v7, p1
 
-    invoke-direct/range {v1 .. v25}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+    move-wide/from16 v26, v23
 
-    return-object v26
+    move/from16 v24, v0
+
+    move/from16 v23, v1
+
+    move-object/from16 v0, v25
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v18
+
+    move-wide/from16 v17, v19
+
+    move-wide/from16 v19, v21
+
+    move-wide/from16 v21, v26
+
+    invoke-direct/range {v0 .. v24}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+
+    return-object v0
 .end method
 
 .method public copyWithSleepingForOffload(Z)Lcom/google/android/exoplayer2/PlaybackInfo;
-    .locals 28
+    .locals 29
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
 
     move-object/from16 v0, p0
 
-    move/from16 v25, p1
+    new-instance v1, Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    new-instance v26, Lcom/google/android/exoplayer2/PlaybackInfo;
+    move-object v2, v1
 
-    move-object/from16 v1, v26
+    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    move-object v3, v2
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    move-object v5, v3
 
-    iget-wide v6, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    iget v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    move-object v7, v5
 
-    iget-object v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
+    iget-wide v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
-    iget-boolean v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
+    move-object v8, v7
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    iget v7, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    move-object v9, v8
 
-    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+    iget-object v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
 
-    iget-object v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    move-object v10, v9
 
-    iget-boolean v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+    iget-boolean v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
 
-    move-object/from16 p1, v1
+    move-object v11, v10
 
-    iget v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
+    iget-object v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
-    move/from16 v16, v1
+    move-object v12, v11
 
-    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
+    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+
+    move-object v13, v12
+
+    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+
+    move-object v14, v13
+
+    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+
+    move-object v15, v14
+
+    iget-boolean v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
+
+    move-object/from16 v16, v15
+
+    iget v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
 
     move-object/from16 v17, v1
 
-    move-object/from16 v27, v2
+    iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
+
+    move-object/from16 v19, v1
+
+    move-object/from16 v18, v2
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
 
-    move-wide/from16 v18, v1
+    move-wide/from16 v20, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->totalBufferedDurationUs:J
 
-    move-wide/from16 v20, v1
+    move-wide/from16 v22, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    move-wide/from16 v22, v1
-
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->offloadSchedulingEnabled:Z
 
-    move/from16 v24, v0
+    move/from16 v24, p1
 
-    move-object/from16 v1, p1
+    move-wide/from16 v25, v22
 
-    move-object/from16 v2, v27
+    move/from16 v23, v0
 
-    invoke-direct/range {v1 .. v25}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+    move-object/from16 v0, v16
 
-    return-object v26
+    move-object/from16 v16, v19
+
+    move-wide/from16 v27, v1
+
+    move-object/from16 v1, v17
+
+    move-object/from16 v2, v18
+
+    move-wide/from16 v17, v20
+
+    move-wide/from16 v19, v25
+
+    move-wide/from16 v21, v27
+
+    invoke-direct/range {v0 .. v24}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+
+    return-object v0
 .end method
 
 .method public copyWithTimeline(Lcom/google/android/exoplayer2/Timeline;)Lcom/google/android/exoplayer2/PlaybackInfo;
@@ -943,71 +1127,79 @@
 
     move-object/from16 v0, p0
 
-    move-object/from16 v2, p1
+    new-instance v1, Lcom/google/android/exoplayer2/PlaybackInfo;
 
-    new-instance v26, Lcom/google/android/exoplayer2/PlaybackInfo;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    move-object/from16 v1, v26
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->periodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-wide v5, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->requestedContentPositionUs:J
+    iget v7, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
 
-    iget-wide v6, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->discontinuityStartPositionUs:J
+    iget-object v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
 
-    iget v8, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackState:I
+    iget-boolean v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
 
-    iget-object v9, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackError:Lcom/google/android/exoplayer2/ExoPlaybackException;
+    iget-object v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
 
-    iget-boolean v10, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->isLoading:Z
+    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackGroups:Lcom/google/android/exoplayer2/source/TrackGroupArray;
+    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
 
-    iget-object v12, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->trackSelectorResult:Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;
+    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-object v13, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->staticMetadata:Ljava/util/List;
+    iget-boolean v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
 
-    iget-object v14, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->loadingMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
 
-    iget-boolean v15, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playWhenReady:Z
-
-    move-object/from16 p1, v1
-
-    iget v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackSuppressionReason:I
-
-    move/from16 v16, v1
+    move-object/from16 v16, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->playbackParameters:Lcom/google/android/exoplayer2/PlaybackParameters;
 
-    move-object/from16 v17, v1
+    move-object/from16 v18, v1
 
-    move-object/from16 v27, v2
+    move-object/from16 v17, v2
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->bufferedPositionUs:J
 
-    move-wide/from16 v18, v1
+    move-wide/from16 v19, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->totalBufferedDurationUs:J
 
-    move-wide/from16 v20, v1
+    move-wide/from16 v21, v1
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->positionUs:J
 
-    move-wide/from16 v22, v1
+    move-wide/from16 v23, v1
 
     iget-boolean v1, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->offloadSchedulingEnabled:Z
 
-    move/from16 v24, v1
-
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/PlaybackInfo;->sleepingForOffload:Z
 
-    move/from16 v25, v0
+    move-object/from16 v2, v17
+
+    move/from16 v25, v1
 
     move-object/from16 v1, p1
 
-    move-object/from16 v2, v27
+    move-wide/from16 v26, v23
 
-    invoke-direct/range {v1 .. v25}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+    move/from16 v24, v0
 
-    return-object v26
+    move/from16 v23, v25
+
+    move-object/from16 v0, v16
+
+    move-object/from16 v16, v18
+
+    move-wide/from16 v17, v19
+
+    move-wide/from16 v19, v21
+
+    move-wide/from16 v21, v26
+
+    invoke-direct/range {v0 .. v24}, Lcom/google/android/exoplayer2/PlaybackInfo;-><init>(Lcom/google/android/exoplayer2/Timeline;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJILcom/google/android/exoplayer2/ExoPlaybackException;ZLcom/google/android/exoplayer2/source/TrackGroupArray;Lcom/google/android/exoplayer2/trackselection/TrackSelectorResult;Ljava/util/List;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;ZILcom/google/android/exoplayer2/PlaybackParameters;JJJZZ)V
+
+    return-object v0
 .end method

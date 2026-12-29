@@ -9,30 +9,18 @@
 # instance fields
 .field public final synthetic a:Lcom/xiaomi/idm/api/IDMClient;
 
-.field public final synthetic b:Lcom/xiaomi/idm/bean/ConnParam;
-
-.field public final synthetic c:I
-
-.field public final synthetic d:Ljava/lang/String;
-
-.field public final synthetic e:Lcom/xiaomi/idm/bean/EndPoint;
+.field public final synthetic b:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/idm/api/IDMClient;ILjava/lang/String;Lcom/xiaomi/idm/bean/EndPoint;Lcom/xiaomi/idm/bean/ConnParam;)V
+.method public synthetic constructor <init>(Lcom/xiaomi/idm/api/IDMClient;I)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lcom/xiaomi/idm/api/c;->a:Lcom/xiaomi/idm/api/IDMClient;
 
-    iput-object p5, p0, Lcom/xiaomi/idm/api/c;->b:Lcom/xiaomi/idm/bean/ConnParam;
-
-    iput p2, p0, Lcom/xiaomi/idm/api/c;->c:I
-
-    iput-object p3, p0, Lcom/xiaomi/idm/api/c;->d:Ljava/lang/String;
-
-    iput-object p4, p0, Lcom/xiaomi/idm/api/c;->e:Lcom/xiaomi/idm/bean/EndPoint;
+    iput p2, p0, Lcom/xiaomi/idm/api/c;->b:I
 
     return-void
 .end method
@@ -40,19 +28,13 @@
 
 # virtual methods
 .method public final run()V
-    .locals 4
+    .locals 1
 
-    iget-object v0, p0, Lcom/xiaomi/idm/api/c;->b:Lcom/xiaomi/idm/bean/ConnParam;
+    iget-object v0, p0, Lcom/xiaomi/idm/api/c;->a:Lcom/xiaomi/idm/api/IDMClient;
 
-    iget v1, p0, Lcom/xiaomi/idm/api/c;->c:I
+    iget p0, p0, Lcom/xiaomi/idm/api/c;->b:I
 
-    iget-object v2, p0, Lcom/xiaomi/idm/api/c;->a:Lcom/xiaomi/idm/api/IDMClient;
-
-    iget-object v3, p0, Lcom/xiaomi/idm/api/c;->d:Ljava/lang/String;
-
-    iget-object p0, p0, Lcom/xiaomi/idm/api/c;->e:Lcom/xiaomi/idm/bean/EndPoint;
-
-    invoke-static {v2, v1, v3, p0, v0}, Lcom/xiaomi/idm/api/IDMClient;->d(Lcom/xiaomi/idm/api/IDMClient;ILjava/lang/String;Lcom/xiaomi/idm/bean/EndPoint;Lcom/xiaomi/idm/bean/ConnParam;)V
+    invoke-static {v0, p0}, Lcom/xiaomi/idm/api/IDMClient;->c(Lcom/xiaomi/idm/api/IDMClient;I)V
 
     return-void
 .end method

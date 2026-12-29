@@ -45,7 +45,7 @@
     .end annotation
 
     .line 1
-    new-instance v0, Landroidx/profileinstaller/b;
+    new-instance v0, Landroidx/appfunctions/internal/b;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -153,7 +153,7 @@
     const-string p1, "Failed to instantiate downloader for content type "
 
     .line 22
-    invoke-static {p2, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -169,7 +169,7 @@
     const-string p1, "Module missing for content type "
 
     .line 25
-    invoke-static {p2, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -361,7 +361,7 @@
     const-string p1, "Unsupported type: "
 
     .line 7
-    invoke-static {v0, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

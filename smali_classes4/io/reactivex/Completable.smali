@@ -133,12 +133,12 @@
     return-object v0
 .end method
 
-.method public static concat(LHj/b;)Lio/reactivex/Completable;
+.method public static concat(LKj/b;)Lio/reactivex/Completable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/CompletableSource;",
             ">;)",
@@ -160,19 +160,19 @@
     const/4 v0, 0x2
 
     .line 3
-    invoke-static {p0, v0}, Lio/reactivex/Completable;->concat(LHj/b;I)Lio/reactivex/Completable;
+    invoke-static {p0, v0}, Lio/reactivex/Completable;->concat(LKj/b;I)Lio/reactivex/Completable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static concat(LHj/b;I)Lio/reactivex/Completable;
+.method public static concat(LKj/b;I)Lio/reactivex/Completable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/CompletableSource;",
             ">;I)",
@@ -207,7 +207,7 @@
     .line 6
     new-instance v0, Lio/reactivex/internal/operators/completable/CompletableConcat;
 
-    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/completable/CompletableConcat;-><init>(LHj/b;I)V
+    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/completable/CompletableConcat;-><init>(LKj/b;I)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Completable;)Lio/reactivex/Completable;
 
@@ -432,9 +432,7 @@
 
     invoke-static {p6, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    new-instance v0, Lio/reactivex/internal/operators/completable/CompletablePeek;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/completable/CompletablePeek;
 
     move-object v2, p0
 
@@ -452,7 +450,7 @@
 
     invoke-direct/range {v1 .. v8}, Lio/reactivex/internal/operators/completable/CompletablePeek;-><init>(Lio/reactivex/CompletableSource;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Completable;)Lio/reactivex/Completable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Completable;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -703,14 +701,14 @@
     return-object p0
 .end method
 
-.method public static fromPublisher(LHj/b;)Lio/reactivex/Completable;
+.method public static fromPublisher(LKj/b;)Lio/reactivex/Completable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TT;>;)",
             "Lio/reactivex/Completable;"
         }
@@ -736,7 +734,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/completable/CompletableFromPublisher;
 
-    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/completable/CompletableFromPublisher;-><init>(LHj/b;)V
+    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/completable/CompletableFromPublisher;-><init>(LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Completable;)Lio/reactivex/Completable;
 
@@ -810,12 +808,12 @@
     return-object p0
 .end method
 
-.method public static merge(LHj/b;)Lio/reactivex/Completable;
+.method public static merge(LKj/b;)Lio/reactivex/Completable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/CompletableSource;",
             ">;)",
@@ -839,19 +837,19 @@
     const/4 v1, 0x0
 
     .line 3
-    invoke-static {p0, v0, v1}, Lio/reactivex/Completable;->merge0(LHj/b;IZ)Lio/reactivex/Completable;
+    invoke-static {p0, v0, v1}, Lio/reactivex/Completable;->merge0(LKj/b;IZ)Lio/reactivex/Completable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static merge(LHj/b;I)Lio/reactivex/Completable;
+.method public static merge(LKj/b;I)Lio/reactivex/Completable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/CompletableSource;",
             ">;I)",
@@ -873,7 +871,7 @@
     const/4 v0, 0x0
 
     .line 4
-    invoke-static {p0, p1, v0}, Lio/reactivex/Completable;->merge0(LHj/b;IZ)Lio/reactivex/Completable;
+    invoke-static {p0, p1, v0}, Lio/reactivex/Completable;->merge0(LKj/b;IZ)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -920,12 +918,12 @@
     return-object p0
 .end method
 
-.method private static merge0(LHj/b;IZ)Lio/reactivex/Completable;
+.method private static merge0(LKj/b;IZ)Lio/reactivex/Completable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/CompletableSource;",
             ">;IZ)",
@@ -957,7 +955,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/completable/CompletableMerge;
 
-    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/completable/CompletableMerge;-><init>(LHj/b;IZ)V
+    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/completable/CompletableMerge;-><init>(LKj/b;IZ)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Completable;)Lio/reactivex/Completable;
 
@@ -1048,12 +1046,12 @@
     return-object p0
 .end method
 
-.method public static mergeDelayError(LHj/b;)Lio/reactivex/Completable;
+.method public static mergeDelayError(LKj/b;)Lio/reactivex/Completable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/CompletableSource;",
             ">;)",
@@ -1077,19 +1075,19 @@
     const/4 v1, 0x1
 
     .line 3
-    invoke-static {p0, v0, v1}, Lio/reactivex/Completable;->merge0(LHj/b;IZ)Lio/reactivex/Completable;
+    invoke-static {p0, v0, v1}, Lio/reactivex/Completable;->merge0(LKj/b;IZ)Lio/reactivex/Completable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static mergeDelayError(LHj/b;I)Lio/reactivex/Completable;
+.method public static mergeDelayError(LKj/b;I)Lio/reactivex/Completable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/CompletableSource;",
             ">;I)",
@@ -1111,7 +1109,7 @@
     const/4 v0, 0x1
 
     .line 4
-    invoke-static {p0, p1, v0}, Lio/reactivex/Completable;->merge0(LHj/b;IZ)Lio/reactivex/Completable;
+    invoke-static {p0, p1, v0}, Lio/reactivex/Completable;->merge0(LKj/b;IZ)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -1196,9 +1194,7 @@
 
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    new-instance v0, Lio/reactivex/internal/operators/completable/CompletableTimeout;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/completable/CompletableTimeout;
 
     move-object v2, p0
 
@@ -1212,7 +1208,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/completable/CompletableTimeout;-><init>(Lio/reactivex/CompletableSource;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Lio/reactivex/CompletableSource;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Completable;)Lio/reactivex/Completable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Completable;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -1523,14 +1519,14 @@
     return-object p0
 .end method
 
-.method public final andThen(LHj/b;)Lio/reactivex/Flowable;
+.method public final andThen(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -1559,7 +1555,7 @@
     .line 4
     new-instance v0, Lio/reactivex/internal/operators/mixed/CompletableAndThenPublisher;
 
-    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/mixed/CompletableAndThenPublisher;-><init>(Lio/reactivex/CompletableSource;LHj/b;)V
+    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/mixed/CompletableAndThenPublisher;-><init>(Lio/reactivex/CompletableSource;LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -1997,9 +1993,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/completable/CompletableDelay;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/completable/CompletableDelay;
 
     move-object v2, p0
 
@@ -2013,7 +2007,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/completable/CompletableDelay;-><init>(Lio/reactivex/CompletableSource;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Z)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Completable;)Lio/reactivex/Completable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Completable;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -2085,13 +2079,13 @@
 
     move-result-object v2
 
-    sget-object v6, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+    sget-object v3, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+
+    move-object v4, v3
+
+    move-object v6, v3
 
     move-object v0, p0
-
-    move-object v3, v6
-
-    move-object v4, v6
 
     move-object v5, p1
 
@@ -2146,15 +2140,15 @@
 
     move-result-object v2
 
-    sget-object v6, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+    sget-object v4, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+
+    move-object v5, v4
+
+    move-object v6, v4
 
     move-object v0, p0
 
     move-object v3, p1
-
-    move-object v4, v6
-
-    move-object v5, v6
 
     invoke-direct/range {v0 .. v6}, Lio/reactivex/Completable;->doOnLifecycle(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)Lio/reactivex/Completable;
 
@@ -2180,13 +2174,13 @@
 
     move-result-object v2
 
-    sget-object v5, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+    sget-object v3, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+
+    move-object v4, v3
+
+    move-object v5, v3
 
     move-object v0, p0
-
-    move-object v3, v5
-
-    move-object v4, v5
 
     move-object v6, p1
 
@@ -2221,17 +2215,17 @@
 
     move-result-object v1
 
-    sget-object v6, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+    sget-object v3, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+
+    move-object v4, v3
+
+    move-object v5, v3
+
+    move-object v6, v3
 
     move-object v0, p0
 
     move-object v2, p1
-
-    move-object v3, v6
-
-    move-object v4, v6
-
-    move-object v5, v6
 
     invoke-direct/range {v0 .. v6}, Lio/reactivex/Completable;->doOnLifecycle(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)Lio/reactivex/Completable;
 
@@ -2302,17 +2296,17 @@
 
     move-result-object v2
 
-    sget-object v6, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+    sget-object v3, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+
+    move-object v4, v3
+
+    move-object v5, v3
+
+    move-object v6, v3
 
     move-object v0, p0
 
     move-object v1, p1
-
-    move-object v3, v6
-
-    move-object v4, v6
-
-    move-object v5, v6
 
     invoke-direct/range {v0 .. v6}, Lio/reactivex/Completable;->doOnLifecycle(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)Lio/reactivex/Completable;
 
@@ -2338,15 +2332,15 @@
 
     move-result-object v2
 
-    sget-object v6, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+    sget-object v3, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+
+    move-object v5, v3
+
+    move-object v6, v3
 
     move-object v0, p0
 
-    move-object v3, v6
-
     move-object v4, p1
-
-    move-object v5, v6
 
     invoke-direct/range {v0 .. v6}, Lio/reactivex/Completable;->doOnLifecycle(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)Lio/reactivex/Completable;
 
@@ -2637,7 +2631,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LHj/b;)Lio/reactivex/Completable;
+    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LKj/b;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -2662,7 +2656,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LHj/b;)Lio/reactivex/Completable;
+    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LKj/b;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -2686,7 +2680,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LHj/b;)Lio/reactivex/Completable;
+    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LKj/b;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -2703,7 +2697,7 @@
             "Lio/reactivex/Flowable<",
             "Ljava/lang/Object;",
             ">;+",
-            "LHj/b<",
+            "LKj/b<",
             "*>;>;)",
             "Lio/reactivex/Completable;"
         }
@@ -2724,7 +2718,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LHj/b;)Lio/reactivex/Completable;
+    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LKj/b;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -2749,7 +2743,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LHj/b;)Lio/reactivex/Completable;
+    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LKj/b;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -2774,7 +2768,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LHj/b;)Lio/reactivex/Completable;
+    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LKj/b;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -2810,7 +2804,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LHj/b;)Lio/reactivex/Completable;
+    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LKj/b;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -2848,7 +2842,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LHj/b;)Lio/reactivex/Completable;
+    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LKj/b;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -2884,7 +2878,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LHj/b;)Lio/reactivex/Completable;
+    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LKj/b;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -2901,7 +2895,7 @@
             "Lio/reactivex/Flowable<",
             "Ljava/lang/Throwable;",
             ">;+",
-            "LHj/b<",
+            "LKj/b<",
             "*>;>;)",
             "Lio/reactivex/Completable;"
         }
@@ -2922,7 +2916,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LHj/b;)Lio/reactivex/Completable;
+    invoke-static {p0}, Lio/reactivex/Completable;->fromPublisher(LKj/b;)Lio/reactivex/Completable;
 
     move-result-object p0
 
@@ -2966,14 +2960,14 @@
     return-object p0
 .end method
 
-.method public final startWith(LHj/b;)Lio/reactivex/Flowable;
+.method public final startWith(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -3004,7 +2998,7 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->startWith(LHj/b;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->startWith(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -3175,15 +3169,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     .line 7
-    :goto_0
     invoke-static {p0}, Lio/reactivex/exceptions/Exceptions;->throwIfFatal(Ljava/lang/Throwable;)V
 
     .line 8
@@ -3196,8 +3182,10 @@
 
     throw p0
 
+    :catch_0
+    move-exception p0
+
     .line 10
-    :goto_1
     throw p0
 .end method
 

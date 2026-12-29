@@ -45,11 +45,11 @@
 
     iget-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/b;->b:Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView$a;
 
-    iget-object p1, p1, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView$a;->b:LB3/a;
+    iget-object p1, p1, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView$a;->b:LJ1/e;
 
     iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/b;->a:Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;
 
-    invoke-static {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;->a(Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;LB3/a;)V
+    invoke-static {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;->a(Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;LJ1/e;)V
 
     return-void
 .end method

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/i1;
+.implements LX3/i1;
 
 
 # annotations
@@ -47,7 +47,7 @@
 
     if-ne v0, v1, :cond_1
 
-    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Jj(Lcom/android/camera/module/VideoModule;)Z
+    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Kj(Lcom/android/camera/module/VideoModule;)Z
 
     move-result p0
 
@@ -58,24 +58,23 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
 .method public final registerProtocol()V
     .locals 2
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/i1;
+    const-class v1, LX3/i1;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -83,11 +82,11 @@
 .method public final unRegisterProtocol()V
     .locals 2
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/i1;
+    const-class v1, LX3/i1;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method

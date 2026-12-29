@@ -3,34 +3,38 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroidx/savedstate/SavedStateRegistry$SavedStateProvider;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Landroidx/fragment/app/FragmentManager;
+.field public final synthetic a:Landroidx/fragment/app/SpecialEffectsController;
+
+.field public final synthetic b:Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/fragment/app/FragmentManager;)V
+.method public synthetic constructor <init>(Landroidx/fragment/app/SpecialEffectsController;Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/fragment/app/q;->a:Landroidx/fragment/app/FragmentManager;
+    iput-object p1, p0, Landroidx/fragment/app/q;->a:Landroidx/fragment/app/SpecialEffectsController;
+
+    iput-object p2, p0, Landroidx/fragment/app/q;->b:Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final saveState()Landroid/os/Bundle;
-    .locals 0
+.method public final run()V
+    .locals 1
 
-    iget-object p0, p0, Landroidx/fragment/app/q;->a:Landroidx/fragment/app/FragmentManager;
+    iget-object v0, p0, Landroidx/fragment/app/q;->a:Landroidx/fragment/app/SpecialEffectsController;
 
-    invoke-static {p0}, Landroidx/fragment/app/FragmentManager;->b(Landroidx/fragment/app/FragmentManager;)Landroid/os/Bundle;
+    iget-object p0, p0, Landroidx/fragment/app/q;->b:Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;
 
-    move-result-object p0
+    invoke-static {v0, p0}, Landroidx/fragment/app/SpecialEffectsController;->b(Landroidx/fragment/app/SpecialEffectsController;Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;)V
 
-    return-object p0
+    return-void
 .end method

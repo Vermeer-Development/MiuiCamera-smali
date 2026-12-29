@@ -1,102 +1,45 @@
-.class public final Lob/a;
+.class public final synthetic Lob/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;
+
+.field public final synthetic b:Ljava/lang/String;
+
 
 # direct methods
-.method public static a(Landroidx/fragment/app/FragmentActivity;)V
-    .locals 2
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportPrivacyWatermark"
-        type = 0x0
-    .end annotation
+.method public synthetic constructor <init>(Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;Ljava/lang/String;)V
+    .locals 0
 
-    new-instance v0, Landroid/content/Intent;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const-class v1, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/PrivacyWatermarkEditActivity;
+    iput-object p1, p0, Lob/a;->a:Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;
 
-    invoke-direct {v0, p0, v1}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    iput-object p2, p0, Lob/a;->b:Ljava/lang/String;
 
-    invoke-static {p0, v0}, Lob/a;->b(Landroid/app/Activity;Landroid/content/Intent;)V
-
-    :try_start_0
-    invoke-virtual {p0, v0}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
-    :try_end_0
-    .catch Landroid/content/ActivityNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    move-result-object p0
-
-    const-string v0, "launchCatchException: "
-
-    invoke-static {v0, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    const/4 v0, 0x0
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    const-string v1, "ActivityUtils"
-
-    invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :goto_0
     return-void
 .end method
 
-.method public static b(Landroid/app/Activity;Landroid/content/Intent;)V
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
     .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
 
-    invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+    iget-object p1, p0, Lob/a;->a:Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;
 
-    move-result-object p0
+    iget-object p1, p1, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;->a:Lmiuix/appcompat/app/AppCompatActivity;
 
-    invoke-static {p0}, Ljc/f;->n(Landroid/content/Intent;)Z
+    if-eqz p1, :cond_0
 
-    move-result p0
+    iget-object p0, p0, Lob/a;->b:Ljava/lang/String;
 
-    if-eqz p0, :cond_0
-
-    const/4 p0, 0x1
-
-    invoke-static {p1, p0}, Ljc/f;->w(Landroid/content/Intent;Z)V
+    invoke-interface {p1, p0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter$b;->Nf(Ljava/lang/String;)V
 
     :cond_0
     return-void
-.end method
-
-.method public static c(Ljava/lang/String;)Landroid/net/Uri;
-    .locals 2
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    new-instance v0, Landroid/net/Uri$Builder;
-
-    invoke-direct {v0}, Landroid/net/Uri$Builder;-><init>()V
-
-    const-string v1, "photo"
-
-    invoke-virtual {v0, v1}, Landroid/net/Uri$Builder;->scheme(Ljava/lang/String;)Landroid/net/Uri$Builder;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p0}, Landroid/net/Uri$Builder;->path(Ljava/lang/String;)Landroid/net/Uri$Builder;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Landroid/net/Uri$Builder;->build()Landroid/net/Uri;
-
-    move-result-object p0
-
-    return-object p0
 .end method

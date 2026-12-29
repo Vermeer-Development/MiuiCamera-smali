@@ -17,7 +17,7 @@
         "(Lcom/faceunity/core/entity/FUBundleData;)V",
         "",
         "enable",
-        "Lkf/A;",
+        "Lnf/x;",
         "setEnable",
         "(Z)V",
         "getEnable",
@@ -244,7 +244,7 @@
 
     invoke-interface {v5, v1, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v0, Lcom/faceunity/core/entity/FUFeaturesData;
+    new-instance v1, Lcom/faceunity/core/entity/FUFeaturesData;
 
     iget-wide v2, p0, Lcom/faceunity/core/model/prop/Prop;->mModelId:J
 
@@ -260,11 +260,9 @@
 
     const/4 v7, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v10}, Lcom/faceunity/core/entity/FUFeaturesData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public buildPropParam()Ljava/util/LinkedHashMap;

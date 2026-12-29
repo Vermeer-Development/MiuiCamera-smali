@@ -193,6 +193,8 @@
 
     invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     const-string v2, "\tPowerPointExtractor [-notes] <file>"
 
     invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
@@ -253,7 +255,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 p0, 0x0
@@ -289,6 +291,7 @@
     goto :goto_0
 
     :cond_2
+    :goto_1
     return-void
 .end method
 

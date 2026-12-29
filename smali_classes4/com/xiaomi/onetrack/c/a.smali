@@ -97,7 +97,7 @@
     :goto_0
     monitor-exit v1
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit v1
@@ -107,7 +107,6 @@
     throw v0
 
     :cond_1
-    :goto_2
     return-void
 .end method
 

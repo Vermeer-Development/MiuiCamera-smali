@@ -108,9 +108,9 @@
 
     new-instance v0, Landroidx/fragment/app/strictmode/FragmentStrictMode$Policy;
 
-    sget-object v2, Llf/x;->a:Llf/x;
+    sget-object v2, Lof/y;->a:Lof/y;
 
-    sget-object v3, Llf/w;->a:Llf/w;
+    sget-object v3, Lof/x;->a:Lof/x;
 
     invoke-direct {v0, v2, v1, v3}, Landroidx/fragment/app/strictmode/FragmentStrictMode$Policy;-><init>(Ljava/util/Set;Landroidx/fragment/app/strictmode/FragmentStrictMode$OnViolationListener;Ljava/util/Map;)V
 

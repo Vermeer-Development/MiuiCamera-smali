@@ -482,13 +482,11 @@
 .end method
 
 .method public create()Lcom/google/gson/Gson;
-    .locals 23
+    .locals 21
 
     move-object/from16 v0, p0
 
     new-instance v1, Ljava/util/ArrayList;
-
-    move-object/from16 v18, v1
 
     iget-object v2, v0, Lcom/google/gson/GsonBuilder;->factories:Ljava/util/List;
 
@@ -532,61 +530,95 @@
 
     invoke-direct {v0, v2, v3, v4, v1}, Lcom/google/gson/GsonBuilder;->addTypeAdaptersForDate(Ljava/lang/String;IILjava/util/List;)V
 
-    new-instance v21, Lcom/google/gson/Gson;
-
-    move-object/from16 v1, v21
-
-    iget-object v2, v0, Lcom/google/gson/GsonBuilder;->excluder:Lcom/google/gson/internal/Excluder;
-
-    iget-object v3, v0, Lcom/google/gson/GsonBuilder;->fieldNamingPolicy:Lcom/google/gson/FieldNamingStrategy;
-
-    iget-object v4, v0, Lcom/google/gson/GsonBuilder;->instanceCreators:Ljava/util/Map;
-
-    iget-boolean v5, v0, Lcom/google/gson/GsonBuilder;->serializeNulls:Z
-
-    iget-boolean v6, v0, Lcom/google/gson/GsonBuilder;->complexMapKeySerialization:Z
-
-    iget-boolean v7, v0, Lcom/google/gson/GsonBuilder;->generateNonExecutableJson:Z
-
-    iget-boolean v8, v0, Lcom/google/gson/GsonBuilder;->escapeHtmlChars:Z
-
-    iget-boolean v9, v0, Lcom/google/gson/GsonBuilder;->prettyPrinting:Z
-
-    iget-boolean v10, v0, Lcom/google/gson/GsonBuilder;->lenient:Z
-
-    iget-boolean v11, v0, Lcom/google/gson/GsonBuilder;->serializeSpecialFloatingPointValues:Z
-
-    iget-object v12, v0, Lcom/google/gson/GsonBuilder;->longSerializationPolicy:Lcom/google/gson/LongSerializationPolicy;
-
-    iget-object v13, v0, Lcom/google/gson/GsonBuilder;->datePattern:Ljava/lang/String;
-
-    iget v14, v0, Lcom/google/gson/GsonBuilder;->dateStyle:I
-
-    iget v15, v0, Lcom/google/gson/GsonBuilder;->timeStyle:I
-
-    move-object/from16 v22, v1
-
-    iget-object v1, v0, Lcom/google/gson/GsonBuilder;->factories:Ljava/util/List;
-
-    move-object/from16 v16, v1
-
-    iget-object v1, v0, Lcom/google/gson/GsonBuilder;->hierarchyFactories:Ljava/util/List;
+    new-instance v2, Lcom/google/gson/Gson;
 
     move-object/from16 v17, v1
 
-    iget-object v1, v0, Lcom/google/gson/GsonBuilder;->objectToNumberStrategy:Lcom/google/gson/ToNumberStrategy;
+    iget-object v1, v0, Lcom/google/gson/GsonBuilder;->excluder:Lcom/google/gson/internal/Excluder;
+
+    move-object v3, v2
+
+    iget-object v2, v0, Lcom/google/gson/GsonBuilder;->fieldNamingPolicy:Lcom/google/gson/FieldNamingStrategy;
+
+    move-object v4, v3
+
+    iget-object v3, v0, Lcom/google/gson/GsonBuilder;->instanceCreators:Ljava/util/Map;
+
+    move-object v5, v4
+
+    iget-boolean v4, v0, Lcom/google/gson/GsonBuilder;->serializeNulls:Z
+
+    move-object v6, v5
+
+    iget-boolean v5, v0, Lcom/google/gson/GsonBuilder;->complexMapKeySerialization:Z
+
+    move-object v7, v6
+
+    iget-boolean v6, v0, Lcom/google/gson/GsonBuilder;->generateNonExecutableJson:Z
+
+    move-object v8, v7
+
+    iget-boolean v7, v0, Lcom/google/gson/GsonBuilder;->escapeHtmlChars:Z
+
+    move-object v9, v8
+
+    iget-boolean v8, v0, Lcom/google/gson/GsonBuilder;->prettyPrinting:Z
+
+    move-object v10, v9
+
+    iget-boolean v9, v0, Lcom/google/gson/GsonBuilder;->lenient:Z
+
+    move-object v11, v10
+
+    iget-boolean v10, v0, Lcom/google/gson/GsonBuilder;->serializeSpecialFloatingPointValues:Z
+
+    move-object v12, v11
+
+    iget-object v11, v0, Lcom/google/gson/GsonBuilder;->longSerializationPolicy:Lcom/google/gson/LongSerializationPolicy;
+
+    move-object v13, v12
+
+    iget-object v12, v0, Lcom/google/gson/GsonBuilder;->datePattern:Ljava/lang/String;
+
+    move-object v14, v13
+
+    iget v13, v0, Lcom/google/gson/GsonBuilder;->dateStyle:I
+
+    move-object v15, v14
+
+    iget v14, v0, Lcom/google/gson/GsonBuilder;->timeStyle:I
+
+    move-object/from16 v16, v15
+
+    iget-object v15, v0, Lcom/google/gson/GsonBuilder;->factories:Ljava/util/List;
+
+    move-object/from16 v18, v1
+
+    iget-object v1, v0, Lcom/google/gson/GsonBuilder;->hierarchyFactories:Ljava/util/List;
 
     move-object/from16 v19, v1
 
+    iget-object v1, v0, Lcom/google/gson/GsonBuilder;->objectToNumberStrategy:Lcom/google/gson/ToNumberStrategy;
+
     iget-object v0, v0, Lcom/google/gson/GsonBuilder;->numberToNumberStrategy:Lcom/google/gson/ToNumberStrategy;
 
-    move-object/from16 v20, v0
+    move-object/from16 v20, v19
 
-    move-object/from16 v1, v22
+    move-object/from16 v19, v0
 
-    invoke-direct/range {v1 .. v20}, Lcom/google/gson/Gson;-><init>(Lcom/google/gson/internal/Excluder;Lcom/google/gson/FieldNamingStrategy;Ljava/util/Map;ZZZZZZZLcom/google/gson/LongSerializationPolicy;Ljava/lang/String;IILjava/util/List;Ljava/util/List;Ljava/util/List;Lcom/google/gson/ToNumberStrategy;Lcom/google/gson/ToNumberStrategy;)V
+    move-object/from16 v0, v16
 
-    return-object v21
+    move-object/from16 v16, v20
+
+    move-object/from16 v20, v18
+
+    move-object/from16 v18, v1
+
+    move-object/from16 v1, v20
+
+    invoke-direct/range {v0 .. v19}, Lcom/google/gson/Gson;-><init>(Lcom/google/gson/internal/Excluder;Lcom/google/gson/FieldNamingStrategy;Ljava/util/Map;ZZZZZZZLcom/google/gson/LongSerializationPolicy;Ljava/lang/String;IILjava/util/List;Ljava/util/List;Ljava/util/List;Lcom/google/gson/ToNumberStrategy;Lcom/google/gson/ToNumberStrategy;)V
+
+    return-object v0
 .end method
 
 .method public disableHtmlEscaping()Lcom/google/gson/GsonBuilder;

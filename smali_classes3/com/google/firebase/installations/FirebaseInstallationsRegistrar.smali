@@ -167,7 +167,7 @@
 
     move-result-object p0
 
-    new-instance v1, Lcom/google/firebase/installations/c;
+    new-instance v1, Lcom/google/firebase/installations/b;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 

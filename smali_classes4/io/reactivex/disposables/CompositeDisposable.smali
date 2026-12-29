@@ -195,11 +195,11 @@
     :goto_0
     invoke-virtual {v0, p1}, Lio/reactivex/internal/util/OpenHashSet;->add(Ljava/lang/Object;)Z
 
+    const/4 p1, 0x1
+
     monitor-exit p0
 
-    const/4 p0, 0x1
-
-    return p0
+    return p1
 
     :cond_1
     monitor-exit p0
@@ -523,7 +523,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_2
 
     .line 11
     :cond_0
@@ -617,6 +617,7 @@
     throw p0
 
     :cond_5
+    :goto_2
     return-void
 .end method
 

@@ -20,7 +20,7 @@
         "cipher",
         "<init>",
         "(Lokio/BufferedSource;Ljavax/crypto/Cipher;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "refill",
         "()V",
         "update",
@@ -78,7 +78,7 @@
 .method public constructor <init>(Lokio/BufferedSource;Ljavax/crypto/Cipher;)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -145,7 +145,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v1, p0, Lokio/CipherSource;->buffer:Lokio/Buffer;
@@ -199,6 +199,7 @@
     invoke-static {v0}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -236,7 +237,7 @@
 
     invoke-direct {p0}, Lokio/CipherSource;->doFinal()V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lokio/CipherSource;->update()V
@@ -244,7 +245,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method
 
@@ -273,14 +273,16 @@
 
     move-result v2
 
+    move v6, v1
+
     :goto_0
-    const/16 v3, 0x2000
+    const/16 v1, 0x2000
 
-    if-le v2, v3, :cond_1
+    if-le v2, v1, :cond_1
 
-    iget v2, p0, Lokio/CipherSource;->blockSize:I
+    iget v1, p0, Lokio/CipherSource;->blockSize:I
 
-    if-gt v1, v2, :cond_0
+    if-gt v6, v1, :cond_0
 
     const/4 v0, 0x1
 
@@ -309,22 +311,22 @@
     return-void
 
     :cond_0
-    sub-int/2addr v1, v2
+    sub-int/2addr v6, v1
 
-    iget-object v2, p0, Lokio/CipherSource;->cipher:Ljavax/crypto/Cipher;
+    iget-object v1, p0, Lokio/CipherSource;->cipher:Ljavax/crypto/Cipher;
 
-    invoke-virtual {v2, v1}, Ljavax/crypto/Cipher;->getOutputSize(I)I
+    invoke-virtual {v1, v6}, Ljavax/crypto/Cipher;->getOutputSize(I)I
 
     move-result v2
 
     goto :goto_0
 
     :cond_1
-    iget-object v3, p0, Lokio/CipherSource;->buffer:Lokio/Buffer;
+    iget-object v1, p0, Lokio/CipherSource;->buffer:Lokio/Buffer;
 
-    invoke-virtual {v3, v2}, Lokio/Buffer;->writableSegment$okio(I)Lokio/Segment;
+    invoke-virtual {v1, v2}, Lokio/Buffer;->writableSegment$okio(I)Lokio/Segment;
 
-    move-result-object v2
+    move-result-object v1
 
     iget-object v3, p0, Lokio/CipherSource;->cipher:Ljavax/crypto/Cipher;
 
@@ -332,31 +334,29 @@
 
     iget v5, v0, Lokio/Segment;->pos:I
 
-    iget-object v7, v2, Lokio/Segment;->data:[B
+    iget-object v7, v1, Lokio/Segment;->data:[B
 
-    iget v8, v2, Lokio/Segment;->pos:I
-
-    move v6, v1
+    iget v8, v1, Lokio/Segment;->pos:I
 
     invoke-virtual/range {v3 .. v8}, Ljavax/crypto/Cipher;->update([BII[BI)I
 
     move-result v0
 
-    iget-object v3, p0, Lokio/CipherSource;->source:Lokio/BufferedSource;
+    iget-object v2, p0, Lokio/CipherSource;->source:Lokio/BufferedSource;
 
-    int-to-long v4, v1
+    int-to-long v3, v6
 
-    invoke-interface {v3, v4, v5}, Lokio/BufferedSource;->skip(J)V
+    invoke-interface {v2, v3, v4}, Lokio/BufferedSource;->skip(J)V
 
-    iget v1, v2, Lokio/Segment;->limit:I
+    iget v2, v1, Lokio/Segment;->limit:I
 
-    add-int/2addr v1, v0
+    add-int/2addr v2, v0
 
-    iput v1, v2, Lokio/Segment;->limit:I
+    iput v2, v1, Lokio/Segment;->limit:I
 
-    iget-object v1, p0, Lokio/CipherSource;->buffer:Lokio/Buffer;
+    iget-object v2, p0, Lokio/CipherSource;->buffer:Lokio/Buffer;
 
-    invoke-virtual {v1}, Lokio/Buffer;->size()J
+    invoke-virtual {v2}, Lokio/Buffer;->size()J
 
     move-result-wide v3
 
@@ -364,23 +364,23 @@
 
     add-long/2addr v3, v5
 
-    invoke-virtual {v1, v3, v4}, Lokio/Buffer;->setSize$okio(J)V
+    invoke-virtual {v2, v3, v4}, Lokio/Buffer;->setSize$okio(J)V
 
-    iget v0, v2, Lokio/Segment;->pos:I
+    iget v0, v1, Lokio/Segment;->pos:I
 
-    iget v1, v2, Lokio/Segment;->limit:I
+    iget v2, v1, Lokio/Segment;->limit:I
 
-    if-ne v0, v1, :cond_2
+    if-ne v0, v2, :cond_2
 
     iget-object p0, p0, Lokio/CipherSource;->buffer:Lokio/Buffer;
 
-    invoke-virtual {v2}, Lokio/Segment;->pop()Lokio/Segment;
+    invoke-virtual {v1}, Lokio/Segment;->pop()Lokio/Segment;
 
     move-result-object v0
 
     iput-object v0, p0, Lokio/Buffer;->head:Lokio/Segment;
 
-    invoke-static {v2}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
+    invoke-static {v1}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
 
     :cond_2
     return-void
@@ -423,7 +423,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -464,7 +464,7 @@
     :cond_2
     const-string p0, "byteCount < 0: "
 
-    invoke-static {p2, p3, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

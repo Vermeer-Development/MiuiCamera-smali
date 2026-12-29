@@ -239,63 +239,93 @@
 
 # virtual methods
 .method public build()Lcom/google/android/exoplayer2/text/Cue;
-    .locals 22
+    .locals 20
 
     move-object/from16 v0, p0
 
-    new-instance v20, Lcom/google/android/exoplayer2/text/Cue;
+    new-instance v1, Lcom/google/android/exoplayer2/text/Cue;
 
-    move-object/from16 v1, v20
+    move-object v2, v1
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->text:Ljava/lang/CharSequence;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->text:Ljava/lang/CharSequence;
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->textAlignment:Landroid/text/Layout$Alignment;
+    move-object v3, v2
 
-    iget-object v4, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->multiRowAlignment:Landroid/text/Layout$Alignment;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->textAlignment:Landroid/text/Layout$Alignment;
 
-    iget-object v5, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->bitmap:Landroid/graphics/Bitmap;
+    move-object v4, v3
 
-    iget v6, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->line:F
+    iget-object v3, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->multiRowAlignment:Landroid/text/Layout$Alignment;
 
-    iget v7, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->lineType:I
+    move-object v5, v4
 
-    iget v8, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->lineAnchor:I
+    iget-object v4, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->bitmap:Landroid/graphics/Bitmap;
 
-    iget v9, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->position:F
+    move-object v6, v5
 
-    iget v10, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->positionAnchor:I
+    iget v5, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->line:F
 
-    iget v11, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->textSizeType:I
+    move-object v7, v6
 
-    iget v12, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->textSize:F
+    iget v6, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->lineType:I
 
-    iget v13, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->size:F
+    move-object v8, v7
 
-    iget v14, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->bitmapHeight:F
+    iget v7, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->lineAnchor:I
 
-    iget-boolean v15, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->windowColorSet:Z
+    move-object v9, v8
 
-    move-object/from16 v21, v1
+    iget v8, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->position:F
 
-    iget v1, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->windowColor:I
+    move-object v10, v9
 
-    move/from16 v16, v1
+    iget v9, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->positionAnchor:I
+
+    move-object v11, v10
+
+    iget v10, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->textSizeType:I
+
+    move-object v12, v11
+
+    iget v11, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->textSize:F
+
+    move-object v13, v12
+
+    iget v12, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->size:F
+
+    move-object v14, v13
+
+    iget v13, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->bitmapHeight:F
+
+    move-object v15, v14
+
+    iget-boolean v14, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->windowColorSet:Z
+
+    move-object/from16 v16, v15
+
+    iget v15, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->windowColor:I
+
+    move-object/from16 v17, v1
 
     iget v1, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->verticalType:I
 
-    move/from16 v17, v1
-
     iget v0, v0, Lcom/google/android/exoplayer2/text/Cue$Builder;->shearDegrees:F
 
-    move/from16 v18, v0
+    const/16 v18, 0x0
 
-    const/16 v19, 0x0
+    move-object/from16 v19, v17
 
-    move-object/from16 v1, v21
+    move/from16 v17, v0
 
-    invoke-direct/range {v1 .. v19}, Lcom/google/android/exoplayer2/text/Cue;-><init>(Ljava/lang/CharSequence;Landroid/text/Layout$Alignment;Landroid/text/Layout$Alignment;Landroid/graphics/Bitmap;FIIFIIFFFZIIFLcom/google/android/exoplayer2/text/Cue$1;)V
+    move-object/from16 v0, v16
 
-    return-object v20
+    move/from16 v16, v1
+
+    move-object/from16 v1, v19
+
+    invoke-direct/range {v0 .. v18}, Lcom/google/android/exoplayer2/text/Cue;-><init>(Ljava/lang/CharSequence;Landroid/text/Layout$Alignment;Landroid/text/Layout$Alignment;Landroid/graphics/Bitmap;FIIFIIFFFZIIFLcom/google/android/exoplayer2/text/Cue$1;)V
+
+    return-object v0
 .end method
 
 .method public clearWindowColor()Lcom/google/android/exoplayer2/text/Cue$Builder;
@@ -313,9 +343,6 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
-
     iget-object p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->bitmap:Landroid/graphics/Bitmap;
 
     return-object p0
@@ -323,8 +350,6 @@
 
 .method public getBitmapHeight()F
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     iget p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->bitmapHeight:F
 
@@ -333,8 +358,6 @@
 
 .method public getLine()F
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     iget p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->line:F
 
@@ -343,8 +366,6 @@
 
 .method public getLineAnchor()I
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     iget p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->lineAnchor:I
 
@@ -353,8 +374,6 @@
 
 .method public getLineType()I
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     iget p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->lineType:I
 
@@ -363,8 +382,6 @@
 
 .method public getPosition()F
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     iget p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->position:F
 
@@ -373,8 +390,6 @@
 
 .method public getPositionAnchor()I
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     iget p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->positionAnchor:I
 
@@ -383,8 +398,6 @@
 
 .method public getSize()F
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     iget p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->size:F
 
@@ -394,9 +407,6 @@
 .method public getText()Ljava/lang/CharSequence;
     .locals 0
     .annotation build Landroidx/annotation/Nullable;
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
     .end annotation
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->text:Ljava/lang/CharSequence;
@@ -409,9 +419,6 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
-
     iget-object p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->textAlignment:Landroid/text/Layout$Alignment;
 
     return-object p0
@@ -419,8 +426,6 @@
 
 .method public getTextSize()F
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     iget p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->textSize:F
 
@@ -429,8 +434,6 @@
 
 .method public getTextSizeType()I
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     iget p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->textSizeType:I
 
@@ -439,8 +442,6 @@
 
 .method public getVerticalType()I
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     iget p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->verticalType:I
 
@@ -450,9 +451,6 @@
 .method public getWindowColor()I
     .locals 0
     .annotation build Landroidx/annotation/ColorInt;
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
     .end annotation
 
     iget p0, p0, Lcom/google/android/exoplayer2/text/Cue$Builder;->windowColor:I

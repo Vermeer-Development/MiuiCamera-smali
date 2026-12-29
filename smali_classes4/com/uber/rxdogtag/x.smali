@@ -3,38 +3,18 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Thread$UncaughtExceptionHandler;
-
-
-# instance fields
-.field public final synthetic a:Ljava/lang/Thread$UncaughtExceptionHandler;
-
-.field public final synthetic b:Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;
-
-
-# direct methods
-.method public synthetic constructor <init>(Ljava/lang/Thread$UncaughtExceptionHandler;Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lcom/uber/rxdogtag/x;->a:Ljava/lang/Thread$UncaughtExceptionHandler;
-
-    iput-object p2, p0, Lcom/uber/rxdogtag/x;->b:Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;
-
-    return-void
-.end method
+.implements Lcom/uber/rxdogtag/RxDogTag$NonCheckingPredicate;
 
 
 # virtual methods
-.method public final uncaughtException(Ljava/lang/Thread;Ljava/lang/Throwable;)V
-    .locals 1
+.method public final test(Ljava/lang/Object;)Z
+    .locals 0
 
-    iget-object v0, p0, Lcom/uber/rxdogtag/x;->a:Ljava/lang/Thread$UncaughtExceptionHandler;
+    check-cast p1, Ljava/lang/StackTraceElement;
 
-    iget-object p0, p0, Lcom/uber/rxdogtag/x;->b:Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;
+    invoke-static {p1}, Lcom/uber/rxdogtag/RxDogTag;->b(Ljava/lang/StackTraceElement;)Z
 
-    invoke-static {v0, p0, p1, p2}, Lcom/uber/rxdogtag/RxDogTag;->a(Ljava/lang/Thread$UncaughtExceptionHandler;Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;Ljava/lang/Thread;Ljava/lang/Throwable;)V
+    move-result p0
 
-    return-void
+    return p0
 .end method

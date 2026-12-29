@@ -66,7 +66,9 @@
 
     invoke-virtual {p1, p0}, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridLayoutManager;->d(I)[I
 
-    move-result-object p2
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object p2
@@ -114,9 +116,9 @@
 
     invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getFocusedChild()Landroid/view/View;
 
-    move-result-object v0
+    move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_0
     invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
@@ -125,7 +127,7 @@
 
     if-gtz p0, :cond_1
 
-    goto :goto_1
+    return-object v0
 
     :cond_1
     invoke-virtual {p1}, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridLayoutManager;->c()I
@@ -159,9 +161,9 @@
 
     invoke-virtual {p1, v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v0
+    move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     add-int/lit8 v1, v1, 0x1
@@ -171,10 +173,11 @@
     :cond_3
     invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_4
-    :goto_1
     return-object v0
 .end method
 
@@ -227,7 +230,7 @@
     :goto_0
     mul-int/2addr p0, p1
 
-    goto :goto_4
+    return p0
 
     :cond_1
     if-ge p2, v2, :cond_7
@@ -247,9 +250,9 @@
     iget p0, p1, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridLayoutManager;->f:I
 
     :goto_2
-    mul-int/2addr p0, v1
+    mul-int/2addr v1, p0
 
-    goto :goto_4
+    return v1
 
     :cond_3
     invoke-virtual {p1}, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridLayoutManager;->canScrollVertically()Z
@@ -301,7 +304,6 @@
     goto :goto_2
 
     :cond_7
-    :goto_4
     return p0
 .end method
 
@@ -341,8 +343,6 @@
     :cond_0
     instance-of v1, v0, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller$ScrollVectorProvider;
 
-    const/4 v2, 0x0
-
     if-nez v1, :cond_1
 
     goto :goto_0
@@ -365,25 +365,27 @@
 
     if-ne p0, p1, :cond_3
 
-    goto :goto_0
+    :goto_0
+    const/4 p0, 0x0
+
+    goto :goto_1
 
     :cond_3
     invoke-virtual {v1, p0}, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller;->setTargetPosition(I)V
 
     invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->startSmoothScroll(Landroidx/recyclerview/widget/RecyclerView$SmoothScroller;)V
 
-    const/4 v2, 0x1
+    const/4 p0, 0x1
 
-    :goto_0
-    if-eqz v2, :cond_4
+    :goto_1
+    if-eqz p0, :cond_4
 
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_4
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method

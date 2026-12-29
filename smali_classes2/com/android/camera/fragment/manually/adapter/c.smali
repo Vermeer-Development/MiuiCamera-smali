@@ -17,13 +17,13 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/manually/adapter/a;->f:Ljava/lang/String;
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->A()I
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->A()I
 
     move-result v0
 
@@ -69,13 +69,13 @@
 
     move-result p1
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->A()I
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->A()I
 
     move-result v0
 
@@ -231,7 +231,7 @@
 .method public final getDrawable(I)Landroid/graphics/drawable/Drawable;
     .locals 2
 
-    sget-object v0, LX/a;->b:Ljava/lang/String;
+    sget-object v0, LZ/a;->b:Ljava/lang/String;
 
     iget-object v1, p0, Lcom/android/camera/fragment/manually/adapter/a;->i:Ljava/util/List;
 
@@ -251,7 +251,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/manually/adapter/a;->a:Landroid/content/Context;
 
-    const p1, 0x7f0804f2
+    const p1, 0x7f0804f3
 
     invoke-virtual {p0, p1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -306,7 +306,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/manually/adapter/a;->b:Lcom/android/camera/data/data/c;
 
-    instance-of v0, p0, Lb0/p0;
+    instance-of v0, p0, Ld0/o0;
 
     if-eqz v0, :cond_0
 
@@ -344,13 +344,13 @@
 .method public final getMinRotateAngle()F
     .locals 2
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->A()I
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->A()I
 
     move-result v0
 
@@ -393,7 +393,7 @@
 .method public final getScaleTextValue(I)Ljava/lang/String;
     .locals 3
 
-    sget-object v0, LX/a;->b:Ljava/lang/String;
+    sget-object v0, LZ/a;->b:Ljava/lang/String;
 
     iget-object v1, p0, Lcom/android/camera/fragment/manually/adapter/a;->b:Lcom/android/camera/data/data/c;
 
@@ -413,17 +413,16 @@
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/manually/adapter/a;->h(I)Z
+    if-ltz p1, :cond_0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/adapter/c;->getItemCount()I
 
     move-result p0
 
-    if-nez p0, :cond_0
+    if-ge p1, p0, :cond_0
 
-    goto :goto_0
-
-    :cond_0
     new-instance p0, Ljava/lang/StringBuilder;
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
@@ -456,8 +455,7 @@
 
     return-object p0
 
-    :cond_1
-    :goto_0
+    :cond_0
     const/4 p0, 0x0
 
     return-object p0

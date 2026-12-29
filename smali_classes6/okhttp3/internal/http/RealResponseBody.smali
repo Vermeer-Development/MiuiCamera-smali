@@ -44,7 +44,7 @@
 .method public constructor <init>(Ljava/lang/String;JLokio/BufferedSource;)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -78,7 +78,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Lokhttp3/MediaType;->Companion:Lokhttp3/MediaType$Companion;
@@ -87,7 +87,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

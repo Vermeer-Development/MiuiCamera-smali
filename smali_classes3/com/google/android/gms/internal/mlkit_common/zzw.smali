@@ -24,7 +24,7 @@
 
     const-string v1, "=null"
 
-    invoke-static {v0, p0, v1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

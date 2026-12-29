@@ -39,7 +39,7 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$j;->a:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->v1:Lmiuix/appcompat/internal/app/widget/ActionBarView$n;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->u1:Lmiuix/appcompat/internal/app/widget/ActionBarView$n;
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$n;->b:Lmiuix/appcompat/internal/view/menu/f;
 

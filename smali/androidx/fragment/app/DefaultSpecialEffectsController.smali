@@ -31,7 +31,7 @@
         "",
         "Landroidx/fragment/app/SpecialEffectsController$Operation;",
         "operations",
-        "Lkf/A;",
+        "Lnf/x;",
         "syncAnimations",
         "(Ljava/util/List;)V",
         "Landroidx/fragment/app/DefaultSpecialEffectsController$AnimationInfo;",
@@ -157,7 +157,7 @@
 
     check-cast v3, Ljava/lang/Iterable;
 
-    invoke-static {v2, v3}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v2, v3}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     goto :goto_0
 
@@ -460,67 +460,71 @@
     goto :goto_0
 
     :cond_1
-    new-instance v14, Ljava/util/ArrayList;
+    new-instance v1, Ljava/util/ArrayList;
 
-    invoke-direct {v14}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
     invoke-interface {v4}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object v1
+    move-result-object v4
 
     :cond_2
     :goto_1
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v4
+    move-result v5
 
-    if-eqz v4, :cond_3
+    if-eqz v5, :cond_3
 
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v4
-
-    move-object v5, v4
-
-    check-cast v5, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;
-
-    invoke-virtual {v5}, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;->getHandlingImpl()Landroidx/fragment/app/FragmentTransitionImpl;
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v5
 
-    if-eqz v5, :cond_2
-
-    invoke-interface {v14, v4}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
-
-    goto :goto_1
-
-    :cond_3
-    invoke-interface {v14}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v1
-
-    const/4 v5, 0x0
-
-    :goto_2
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v6
-
-    if-eqz v6, :cond_6
-
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v6
+    move-object v6, v5
 
     check-cast v6, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;
 
     invoke-virtual {v6}, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;->getHandlingImpl()Landroidx/fragment/app/FragmentTransitionImpl;
 
+    move-result-object v6
+
+    if-eqz v6, :cond_2
+
+    invoke-interface {v1, v5}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+
+    goto :goto_1
+
+    :cond_3
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object v4
+
+    const/4 v5, 0x0
+
+    move-object v6, v4
+
+    move-object v4, v5
+
+    :goto_2
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_6
+
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
     move-result-object v7
 
-    if-eqz v5, :cond_5
+    check-cast v7, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;
 
-    if-ne v7, v5, :cond_4
+    invoke-virtual {v7}, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;->getHandlingImpl()Landroidx/fragment/app/FragmentTransitionImpl;
+
+    move-result-object v8
+
+    if-eqz v4, :cond_5
+
+    if-ne v8, v4, :cond_4
 
     goto :goto_3
 
@@ -531,7 +535,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v6}, Landroidx/fragment/app/DefaultSpecialEffectsController$SpecialEffectsInfo;->getOperation()Landroidx/fragment/app/SpecialEffectsController$Operation;
+    invoke-virtual {v7}, Landroidx/fragment/app/DefaultSpecialEffectsController$SpecialEffectsInfo;->getOperation()Landroidx/fragment/app/SpecialEffectsController$Operation;
 
     move-result-object v1
 
@@ -545,17 +549,13 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;->getTransition()Ljava/lang/Object;
+    invoke-virtual {v7}, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;->getTransition()Ljava/lang/Object;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    const-string v2, " which uses a different Transition type than other Fragments."
 
-    const-string v1, " which uses a different Transition type than other Fragments."
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v0, v1, v2}, LAc/N;->g(Ljava/lang/StringBuilder;Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -571,14 +571,14 @@
 
     :cond_5
     :goto_3
-    move-object v5, v7
+    move-object v4, v8
 
     goto :goto_2
 
     :cond_6
-    if-nez v5, :cond_7
+    if-nez v4, :cond_7
 
-    return-void
+    goto/16 :goto_14
 
     :cond_7
     new-instance v6, Ljava/util/ArrayList;
@@ -593,13 +593,13 @@
 
     invoke-direct {v8}, Landroidx/collection/ArrayMap;-><init>()V
 
-    new-instance v1, Ljava/util/ArrayList;
-
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
-
     new-instance v9, Ljava/util/ArrayList;
 
     invoke-direct {v9}, Ljava/util/ArrayList;-><init>()V
+
+    new-instance v10, Ljava/util/ArrayList;
+
+    invoke-direct {v10}, Ljava/util/ArrayList;-><init>()V
 
     new-instance v11, Landroidx/collection/ArrayMap;
 
@@ -609,31 +609,26 @@
 
     invoke-direct {v12}, Landroidx/collection/ArrayMap;-><init>()V
 
-    invoke-interface {v14}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+    invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
-    move-result-object v10
+    move-result-object v13
 
-    move-object v13, v1
-
-    move-object v15, v9
+    move-object v14, v5
 
     :goto_4
-    const/4 v9, 0x0
+    invoke-interface {v13}, Ljava/util/Iterator;->hasNext()Z
 
-    :goto_5
-    invoke-interface {v10}, Ljava/util/Iterator;->hasNext()Z
+    move-result v15
 
-    move-result v1
+    if-eqz v15, :cond_1d
 
-    if-eqz v1, :cond_1d
+    invoke-interface {v13}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    invoke-interface {v10}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    move-result-object v15
 
-    move-result-object v1
+    check-cast v15, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;
 
-    check-cast v1, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;
-
-    invoke-virtual {v1}, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;->hasSharedElementTransition()Z
+    invoke-virtual {v15}, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;->hasSharedElementTransition()Z
 
     move-result v16
 
@@ -643,112 +638,114 @@
 
     if-eqz v3, :cond_1c
 
-    invoke-virtual {v1}, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;->getSharedElementTransition()Ljava/lang/Object;
-
-    move-result-object v1
-
-    invoke-virtual {v5, v1}, Landroidx/fragment/app/FragmentTransitionImpl;->cloneTransition(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    invoke-virtual {v5, v1}, Landroidx/fragment/app/FragmentTransitionImpl;->wrapTransitionInSet(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v9
-
-    invoke-virtual/range {p4 .. p4}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroidx/fragment/app/Fragment;->getSharedElementSourceNames()Ljava/util/ArrayList;
-
-    move-result-object v15
-
-    const-string v1, "lastIn.fragment.sharedElementSourceNames"
-
-    invoke-static {v15, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual/range {p3 .. p3}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroidx/fragment/app/Fragment;->getSharedElementSourceNames()Ljava/util/ArrayList;
-
-    move-result-object v1
-
-    const-string v13, "firstOut.fragment.sharedElementSourceNames"
-
-    invoke-static {v1, v13}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual/range {p3 .. p3}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
-
-    move-result-object v13
-
-    invoke-virtual {v13}, Landroidx/fragment/app/Fragment;->getSharedElementTargetNames()Ljava/util/ArrayList;
-
-    move-result-object v13
-
-    const-string v4, "firstOut.fragment.sharedElementTargetNames"
-
-    invoke-static {v13, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual {v13}, Ljava/util/ArrayList;->size()I
-
-    move-result v4
-
-    const/16 v16, 0x0
-
-    move-object/from16 v18, v5
-
-    move-object/from16 v17, v10
-
-    move/from16 v10, v16
-
-    :goto_6
-    const/4 v5, -0x1
-
-    if-ge v10, v4, :cond_9
-
-    move/from16 v19, v4
-
-    invoke-virtual {v13, v10}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v4
-
-    invoke-virtual {v15, v4}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
-
-    move-result v4
-
-    if-eq v4, v5, :cond_8
-
-    invoke-virtual {v1, v10}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v15}, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;->getSharedElementTransition()Ljava/lang/Object;
 
     move-result-object v5
 
-    invoke-virtual {v15, v4, v5}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v4, v5}, Landroidx/fragment/app/FragmentTransitionImpl;->cloneTransition(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Landroidx/fragment/app/FragmentTransitionImpl;->wrapTransitionInSet(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    invoke-virtual {v3}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
+
+    move-result-object v9
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getSharedElementSourceNames()Ljava/util/ArrayList;
+
+    move-result-object v10
+
+    const-string v9, "lastIn.fragment.sharedElementSourceNames"
+
+    invoke-static {v10, v9}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v2}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
+
+    move-result-object v9
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getSharedElementSourceNames()Ljava/util/ArrayList;
+
+    move-result-object v9
+
+    const-string v15, "firstOut.fragment.sharedElementSourceNames"
+
+    invoke-static {v9, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v2}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
+
+    move-result-object v15
+
+    invoke-virtual {v15}, Landroidx/fragment/app/Fragment;->getSharedElementTargetNames()Ljava/util/ArrayList;
+
+    move-result-object v15
+
+    const-string v14, "firstOut.fragment.sharedElementTargetNames"
+
+    invoke-static {v15, v14}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v15}, Ljava/util/ArrayList;->size()I
+
+    move-result v14
+
+    const/16 v16, 0x0
+
+    move-object/from16 v17, v1
+
+    move-object/from16 v18, v4
+
+    move/from16 v1, v16
+
+    :goto_5
+    const/4 v4, -0x1
+
+    if-ge v1, v14, :cond_9
+
+    move-object/from16 v19, v6
+
+    invoke-virtual {v15, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    invoke-virtual {v10, v6}, Ljava/util/ArrayList;->indexOf(Ljava/lang/Object;)I
+
+    move-result v6
+
+    if-eq v6, v4, :cond_8
+
+    invoke-virtual {v9, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    invoke-virtual {v10, v6, v4}, Ljava/util/ArrayList;->set(ILjava/lang/Object;)Ljava/lang/Object;
 
     :cond_8
-    add-int/lit8 v10, v10, 0x1
+    add-int/lit8 v1, v1, 0x1
 
-    move/from16 v4, v19
+    move-object/from16 v6, v19
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_9
-    invoke-virtual/range {p4 .. p4}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
+    move-object/from16 v19, v6
+
+    invoke-virtual {v3}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
 
     move-result-object v1
 
     invoke-virtual {v1}, Landroidx/fragment/app/Fragment;->getSharedElementTargetNames()Ljava/util/ArrayList;
 
-    move-result-object v13
+    move-result-object v9
 
     const-string v1, "lastIn.fragment.sharedElementTargetNames"
 
-    invoke-static {v13, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     if-nez p2, :cond_a
 
-    invoke-virtual/range {p3 .. p3}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
+    invoke-virtual {v2}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
 
     move-result-object v1
 
@@ -756,22 +753,22 @@
 
     move-result-object v1
 
-    invoke-virtual/range {p4 .. p4}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
+    invoke-virtual {v3}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
 
-    move-result-object v4
+    move-result-object v6
 
-    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->getEnterTransitionCallback()Landroidx/core/app/SharedElementCallback;
+    invoke-virtual {v6}, Landroidx/fragment/app/Fragment;->getEnterTransitionCallback()Landroidx/core/app/SharedElementCallback;
 
-    move-result-object v4
+    move-result-object v6
 
-    new-instance v10, Lkf/j;
+    new-instance v14, Lnf/h;
 
-    invoke-direct {v10, v1, v4}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v14, v1, v6}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_a
-    invoke-virtual/range {p3 .. p3}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
+    invoke-virtual {v2}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
 
     move-result-object v1
 
@@ -779,237 +776,235 @@
 
     move-result-object v1
 
-    invoke-virtual/range {p4 .. p4}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
+    invoke-virtual {v3}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
 
-    move-result-object v4
+    move-result-object v6
 
-    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->getExitTransitionCallback()Landroidx/core/app/SharedElementCallback;
+    invoke-virtual {v6}, Landroidx/fragment/app/Fragment;->getExitTransitionCallback()Landroidx/core/app/SharedElementCallback;
 
-    move-result-object v4
+    move-result-object v6
 
-    new-instance v10, Lkf/j;
+    new-instance v14, Lnf/h;
 
-    invoke-direct {v10, v1, v4}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v14, v1, v6}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    :goto_7
-    iget-object v1, v10, Lkf/j;->a:Ljava/lang/Object;
+    :goto_6
+    iget-object v1, v14, Lnf/h;->a:Ljava/lang/Object;
 
     check-cast v1, Landroidx/core/app/SharedElementCallback;
 
-    iget-object v4, v10, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v6, v14, Lnf/h;->b:Ljava/lang/Object;
 
-    check-cast v4, Landroidx/core/app/SharedElementCallback;
+    check-cast v6, Landroidx/core/app/SharedElementCallback;
 
-    invoke-virtual {v15}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v10}, Ljava/util/ArrayList;->size()I
 
-    move-result v10
+    move-result v14
 
-    move/from16 v5, v16
+    move/from16 v15, v16
 
-    move-object/from16 v16, v14
+    move/from16 v16, v4
 
-    :goto_8
-    const-string v14, "enteringNames[i]"
+    :goto_7
+    const-string v4, "enteringNames[i]"
 
     move-object/from16 v20, v7
 
     const-string v7, "exitingNames[i]"
 
-    if-ge v5, v10, :cond_b
+    if-ge v15, v14, :cond_b
 
-    move/from16 v21, v10
+    move-object/from16 v21, v13
 
-    invoke-virtual {v15, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v10, v15}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v10
+    move-result-object v13
 
-    invoke-static {v10, v7}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v13, v7}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v10, Ljava/lang/String;
+    check-cast v13, Ljava/lang/String;
 
-    invoke-virtual {v13, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v9, v15}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v7
 
-    invoke-static {v7, v14}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     check-cast v7, Ljava/lang/String;
 
-    invoke-interface {v8, v10, v7}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v8, v13, v7}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    add-int/lit8 v5, v5, 0x1
+    add-int/lit8 v15, v15, 0x1
 
     move-object/from16 v7, v20
 
-    move/from16 v10, v21
+    move-object/from16 v13, v21
 
-    goto :goto_8
+    goto :goto_7
 
     :cond_b
-    const/4 v5, 0x2
+    move-object/from16 v21, v13
 
-    invoke-static {v5}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
+    const/4 v13, 0x2
 
-    move-result v10
+    invoke-static {v13}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
 
-    const-string v5, "FragmentManager"
+    move-result v14
 
-    if-eqz v10, :cond_d
+    const-string v15, "FragmentManager"
 
-    const-string v10, ">>> entering view names <<<"
+    if-eqz v14, :cond_d
 
-    invoke-static {v5, v10}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+    const-string v14, ">>> entering view names <<<"
 
-    invoke-virtual {v13}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    invoke-static {v15, v14}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
-    move-result-object v10
+    invoke-virtual {v9}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    :goto_9
-    invoke-interface {v10}, Ljava/util/Iterator;->hasNext()Z
+    move-result-object v14
+
+    :goto_8
+    invoke-interface {v14}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v22
 
-    move-object/from16 v23, v6
+    move/from16 v23, v13
 
-    const-string v6, "Name: "
+    const-string v13, "Name: "
 
     if-eqz v22, :cond_c
 
-    invoke-interface {v10}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v14}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v22
 
-    move-object/from16 v24, v10
+    move-object/from16 v24, v14
 
-    move-object/from16 v10, v22
+    move-object/from16 v14, v22
 
-    check-cast v10, Ljava/lang/String;
+    check-cast v14, Ljava/lang/String;
 
-    move-object/from16 v22, v9
+    move-object/from16 v22, v5
 
-    new-instance v9, Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    invoke-direct {v9, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v5
 
-    invoke-static {v5, v6}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v15, v5}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
-    move-object/from16 v9, v22
+    move-object/from16 v5, v22
 
-    move-object/from16 v6, v23
+    move/from16 v13, v23
 
-    move-object/from16 v10, v24
+    move-object/from16 v14, v24
+
+    goto :goto_8
+
+    :cond_c
+    move-object/from16 v22, v5
+
+    const-string v5, ">>> exiting view names <<<"
+
+    invoke-static {v15, v5}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+
+    invoke-virtual {v10}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v5
+
+    :goto_9
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v14
+
+    if-eqz v14, :cond_e
+
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v14
+
+    check-cast v14, Ljava/lang/String;
+
+    move-object/from16 v24, v5
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-static {v15, v5}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+
+    move-object/from16 v5, v24
 
     goto :goto_9
 
-    :cond_c
-    move-object/from16 v22, v9
-
-    const-string v9, ">>> exiting view names <<<"
-
-    invoke-static {v5, v9}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
-
-    invoke-virtual {v15}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    move-result-object v9
-
-    :goto_a
-    invoke-interface {v9}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v10
-
-    if-eqz v10, :cond_e
-
-    invoke-interface {v9}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v10
-
-    check-cast v10, Ljava/lang/String;
-
-    move-object/from16 v24, v9
-
-    new-instance v9, Ljava/lang/StringBuilder;
-
-    invoke-direct {v9, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v9
-
-    invoke-static {v5, v9}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
-
-    move-object/from16 v9, v24
-
-    goto :goto_a
-
     :cond_d
-    move-object/from16 v23, v6
+    move-object/from16 v22, v5
 
-    move-object/from16 v22, v9
+    move/from16 v23, v13
 
     :cond_e
-    invoke-virtual/range {p3 .. p3}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
+    invoke-virtual {v2}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
 
-    move-result-object v6
+    move-result-object v5
 
-    iget-object v6, v6, Landroidx/fragment/app/Fragment;->mView:Landroid/view/View;
+    iget-object v5, v5, Landroidx/fragment/app/Fragment;->mView:Landroid/view/View;
 
-    const-string v9, "firstOut.fragment.mView"
+    const-string v13, "firstOut.fragment.mView"
 
-    invoke-static {v6, v9}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v13}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {v0, v11, v6}, Landroidx/fragment/app/DefaultSpecialEffectsController;->findNamedViews(Ljava/util/Map;Landroid/view/View;)V
+    invoke-direct {v0, v11, v5}, Landroidx/fragment/app/DefaultSpecialEffectsController;->findNamedViews(Ljava/util/Map;Landroid/view/View;)V
 
-    invoke-virtual {v11, v15}, Landroidx/collection/ArrayMap;->retainAll(Ljava/util/Collection;)Z
+    invoke-virtual {v11, v10}, Landroidx/collection/ArrayMap;->retainAll(Ljava/util/Collection;)Z
 
     if-eqz v1, :cond_13
 
-    const/4 v6, 0x2
+    invoke-static/range {v23 .. v23}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
 
-    invoke-static {v6}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
+    move-result v5
 
-    move-result v9
+    if-eqz v5, :cond_f
 
-    if-eqz v9, :cond_f
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    const-string v13, "Executing exit callback for operation "
 
-    const-string v9, "Executing exit callback for operation "
+    invoke-direct {v5, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v6, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v5
 
-    move-result-object v6
-
-    invoke-static {v5, v6}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v15, v5}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_f
-    invoke-virtual {v1, v15, v11}, Landroidx/core/app/SharedElementCallback;->onMapSharedElements(Ljava/util/List;Ljava/util/Map;)V
+    invoke-virtual {v1, v10, v11}, Landroidx/core/app/SharedElementCallback;->onMapSharedElements(Ljava/util/List;Ljava/util/Map;)V
 
-    invoke-virtual {v15}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v10}, Ljava/util/ArrayList;->size()I
 
     move-result v1
 
-    const/4 v6, -0x1
-
-    add-int/2addr v1, v6
+    add-int/lit8 v1, v1, -0x1
 
     if-ltz v1, :cond_14
 
-    :goto_b
-    add-int/lit8 v6, v1, -0x1
+    :goto_a
+    add-int/lit8 v5, v1, -0x1
 
-    invoke-virtual {v15, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v10, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -1017,51 +1012,51 @@
 
     check-cast v1, Ljava/lang/String;
 
-    invoke-virtual {v11, v1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v11, v1}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v9
+    move-result-object v13
 
-    check-cast v9, Landroid/view/View;
+    check-cast v13, Landroid/view/View;
 
-    if-nez v9, :cond_10
+    if-nez v13, :cond_10
 
-    invoke-virtual {v8, v1}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v8, v1}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_c
+    goto :goto_b
 
     :cond_10
-    invoke-static {v9}, Landroidx/core/view/ViewCompat;->getTransitionName(Landroid/view/View;)Ljava/lang/String;
+    invoke-static {v13}, Landroidx/core/view/ViewCompat;->getTransitionName(Landroid/view/View;)Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v14
 
-    invoke-virtual {v1, v10}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v1, v14}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
-    move-result v10
+    move-result v14
 
-    if-nez v10, :cond_11
+    if-nez v14, :cond_11
 
-    invoke-virtual {v8, v1}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v8, v1}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, Ljava/lang/String;
 
-    invoke-static {v9}, Landroidx/core/view/ViewCompat;->getTransitionName(Landroid/view/View;)Ljava/lang/String;
+    invoke-static {v13}, Landroidx/core/view/ViewCompat;->getTransitionName(Landroid/view/View;)Ljava/lang/String;
 
-    move-result-object v9
+    move-result-object v13
 
-    invoke-interface {v8, v9, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v8, v13, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_11
-    :goto_c
-    if-gez v6, :cond_12
+    :goto_b
+    if-gez v5, :cond_12
 
-    goto :goto_d
+    goto :goto_c
 
     :cond_12
-    move v1, v6
+    move v1, v5
 
-    goto :goto_b
+    goto :goto_a
 
     :cond_13
     invoke-virtual {v11}, Landroidx/collection/ArrayMap;->keySet()Ljava/util/Set;
@@ -1071,20 +1066,20 @@
     invoke-virtual {v8, v1}, Landroidx/collection/ArrayMap;->retainAll(Ljava/util/Collection;)Z
 
     :cond_14
-    :goto_d
-    invoke-virtual/range {p4 .. p4}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
+    :goto_c
+    invoke-virtual {v3}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getFragment()Landroidx/fragment/app/Fragment;
 
     move-result-object v1
 
     iget-object v1, v1, Landroidx/fragment/app/Fragment;->mView:Landroid/view/View;
 
-    const-string v6, "lastIn.fragment.mView"
+    const-string v5, "lastIn.fragment.mView"
 
-    invoke-static {v1, v6}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {v0, v12, v1}, Landroidx/fragment/app/DefaultSpecialEffectsController;->findNamedViews(Ljava/util/Map;Landroid/view/View;)V
 
-    invoke-virtual {v12, v13}, Landroidx/collection/ArrayMap;->retainAll(Ljava/util/Collection;)Z
+    invoke-virtual {v12, v9}, Landroidx/collection/ArrayMap;->retainAll(Ljava/util/Collection;)Z
 
     invoke-virtual {v8}, Landroidx/collection/ArrayMap;->values()Ljava/util/Collection;
 
@@ -1092,11 +1087,9 @@
 
     invoke-virtual {v12, v1}, Landroidx/collection/ArrayMap;->retainAll(Ljava/util/Collection;)Z
 
-    if-eqz v4, :cond_19
+    if-eqz v6, :cond_19
 
-    const/4 v1, 0x2
-
-    invoke-static {v1}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
+    invoke-static/range {v23 .. v23}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
 
     move-result v1
 
@@ -1104,9 +1097,9 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v6, "Executing enter callback for operation "
+    const-string v5, "Executing enter callback for operation "
 
-    invoke-direct {v1, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -1114,33 +1107,31 @@
 
     move-result-object v1
 
-    invoke-static {v5, v1}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v15, v1}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_15
-    invoke-virtual {v4, v13, v12}, Landroidx/core/app/SharedElementCallback;->onMapSharedElements(Ljava/util/List;Ljava/util/Map;)V
+    invoke-virtual {v6, v9, v12}, Landroidx/core/app/SharedElementCallback;->onMapSharedElements(Ljava/util/List;Ljava/util/Map;)V
 
-    invoke-virtual {v13}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v9}, Ljava/util/ArrayList;->size()I
 
     move-result v1
 
-    const/4 v4, -0x1
-
-    add-int/2addr v1, v4
+    add-int/lit8 v1, v1, -0x1
 
     if-ltz v1, :cond_1a
 
-    :goto_e
-    add-int/lit8 v4, v1, -0x1
+    :goto_d
+    add-int/lit8 v5, v1, -0x1
 
-    invoke-virtual {v13, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v9, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v1
 
-    invoke-static {v1, v14}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     check-cast v1, Ljava/lang/String;
 
-    invoke-virtual {v12, v1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v12, v1}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v6
 
@@ -1154,9 +1145,9 @@
 
     if-eqz v1, :cond_17
 
-    invoke-virtual {v8, v1}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v8, v1}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_f
+    goto :goto_e
 
     :cond_16
     invoke-static {v6}, Landroidx/core/view/ViewCompat;->getTransitionName(Landroid/view/View;)Ljava/lang/String;
@@ -1182,21 +1173,21 @@
     invoke-interface {v8, v1, v6}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_17
-    :goto_f
-    if-gez v4, :cond_18
+    :goto_e
+    if-gez v5, :cond_18
 
-    goto :goto_10
+    goto :goto_f
 
     :cond_18
-    move v1, v4
+    move v1, v5
 
-    goto :goto_e
+    goto :goto_d
 
     :cond_19
     invoke-static {v8, v12}, Landroidx/fragment/app/FragmentTransition;->retainValues(Landroidx/collection/ArrayMap;Landroidx/collection/ArrayMap;)V
 
     :cond_1a
-    :goto_10
+    :goto_f
     invoke-virtual {v8}, Landroidx/collection/ArrayMap;->keySet()Ljava/util/Set;
 
     move-result-object v1
@@ -1253,76 +1244,81 @@
 
     move-result-object v1
 
-    invoke-static {v5, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v15, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    invoke-virtual/range {v23 .. v23}, Ljava/util/ArrayList;->clear()V
+    invoke-virtual/range {v19 .. v19}, Ljava/util/ArrayList;->clear()V
 
     invoke-virtual/range {v20 .. v20}, Ljava/util/ArrayList;->clear()V
 
-    move-object/from16 v14, v16
+    move-object/from16 v1, v17
 
-    move-object/from16 v10, v17
+    move-object/from16 v4, v18
 
-    move-object/from16 v5, v18
+    move-object/from16 v6, v19
 
     move-object/from16 v7, v20
 
-    move-object/from16 v6, v23
+    move-object/from16 v13, v21
+
+    const/4 v5, 0x0
+
+    :goto_10
+    const/4 v14, 0x0
 
     goto/16 :goto_4
 
     :cond_1b
     move-object/from16 v4, v22
 
-    move-object v9, v4
+    move-object v5, v4
 
     :goto_11
-    move-object/from16 v14, v16
+    move-object/from16 v1, v17
 
-    move-object/from16 v10, v17
+    move-object/from16 v4, v18
 
-    move-object/from16 v5, v18
+    move-object/from16 v6, v19
 
     move-object/from16 v7, v20
 
-    move-object/from16 v6, v23
+    move-object/from16 v13, v21
 
-    goto/16 :goto_5
+    goto :goto_10
 
     :cond_1c
-    move-object/from16 v18, v5
+    move-object/from16 v17, v1
 
-    move-object/from16 v23, v6
+    move-object/from16 v18, v4
+
+    move-object/from16 v19, v6
 
     move-object/from16 v20, v7
 
-    move-object/from16 v17, v10
-
-    move-object/from16 v16, v14
+    move-object/from16 v21, v13
 
     goto :goto_11
 
     :cond_1d
-    move-object/from16 v18, v5
+    move-object/from16 v17, v1
 
-    move-object/from16 v23, v6
+    move-object/from16 v18, v4
+
+    move-object/from16 v19, v6
 
     move-object/from16 v20, v7
 
-    move-object/from16 v16, v14
+    if-nez v5, :cond_20
 
-    if-nez v9, :cond_20
-
-    invoke-interface/range {v16 .. v16}, Ljava/util/Collection;->isEmpty()Z
+    invoke-interface/range {v17 .. v17}, Ljava/util/Collection;->isEmpty()Z
 
     move-result v0
 
     if-eqz v0, :cond_1e
 
-    goto :goto_13
+    return-void
 
     :cond_1e
-    invoke-interface/range {v16 .. v16}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    invoke-interface/range {v17 .. v17}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
@@ -1348,62 +1344,50 @@
     goto :goto_12
 
     :cond_1f
-    :goto_13
     return-void
 
     :cond_20
-    new-instance v14, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionEffect;
-
-    move-object v0, v14
-
-    move-object/from16 v1, v16
-
-    move-object/from16 v2, p3
-
-    move-object/from16 v3, p4
-
-    move-object/from16 v4, v18
-
-    move-object v5, v9
-
-    move-object/from16 v6, v23
-
-    move-object/from16 v7, v20
-
-    move-object v9, v13
-
-    move-object v10, v15
+    new-instance v0, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionEffect;
 
     move/from16 v13, p2
 
+    move-object/from16 v1, v17
+
+    move-object/from16 v4, v18
+
+    move-object/from16 v6, v19
+
+    move-object/from16 v7, v20
+
     invoke-direct/range {v0 .. v13}, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionEffect;-><init>(Ljava/util/List;Landroidx/fragment/app/SpecialEffectsController$Operation;Landroidx/fragment/app/SpecialEffectsController$Operation;Landroidx/fragment/app/FragmentTransitionImpl;Ljava/lang/Object;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroidx/collection/ArrayMap;Ljava/util/ArrayList;Ljava/util/ArrayList;Landroidx/collection/ArrayMap;Landroidx/collection/ArrayMap;Z)V
 
-    invoke-interface/range {v16 .. v16}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v0
-
-    :goto_14
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_21
-
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    check-cast v1, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;
+    :goto_13
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
-    invoke-virtual {v1}, Landroidx/fragment/app/DefaultSpecialEffectsController$SpecialEffectsInfo;->getOperation()Landroidx/fragment/app/SpecialEffectsController$Operation;
+    move-result v2
 
-    move-result-object v1
+    if-eqz v2, :cond_21
 
-    invoke-virtual {v1, v14}, Landroidx/fragment/app/SpecialEffectsController$Operation;->addEffect(Landroidx/fragment/app/SpecialEffectsController$Effect;)V
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    goto :goto_14
+    move-result-object v2
+
+    check-cast v2, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionInfo;
+
+    invoke-virtual {v2}, Landroidx/fragment/app/DefaultSpecialEffectsController$SpecialEffectsInfo;->getOperation()Landroidx/fragment/app/SpecialEffectsController$Operation;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v0}, Landroidx/fragment/app/SpecialEffectsController$Operation;->addEffect(Landroidx/fragment/app/SpecialEffectsController$Effect;)V
+
+    goto :goto_13
 
     :cond_21
+    :goto_14
     return-void
 .end method
 
@@ -1509,7 +1493,7 @@
 
     move-result-object p2
 
-    invoke-interface {p1, p2}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p2}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p2
 
@@ -1541,7 +1525,7 @@
         }
     .end annotation
 
-    invoke-static {p1}, Llf/t;->X(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {p1}, Lof/u;->Z(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1636,7 +1620,7 @@
         }
     .end annotation
 
-    const-string v0, "operations"
+    const-string/jumbo v0, "operations"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1655,7 +1639,7 @@
 
     const/4 v2, 0x0
 
-    const-string v3, "operation.fragment.mView"
+    const-string/jumbo v3, "operation.fragment.mView"
 
     if-eqz v1, :cond_1
 
@@ -1841,11 +1825,11 @@
 
     invoke-virtual {v3, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v5, LA/i2;
+    new-instance v5, LC3/K0;
 
     const/4 v6, 0x4
 
-    invoke-direct {v5, v6, p0, v4}, LA/i2;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v5, v6, p0, v4}, LC3/K0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v4, v5}, Landroidx/fragment/app/SpecialEffectsController$Operation;->addCompletionListener(Ljava/lang/Runnable;)V
 

@@ -39,6 +39,8 @@
 
 .field public c:Ljava/lang/String;
 
+.field public final c0:F
+
 .field public d:I
 
 .field public final d0:F
@@ -96,8 +98,6 @@
 .field public final q0:F
 
 .field public final r:[F
-
-.field public final r0:F
 
 .field public final s:I
 
@@ -183,49 +183,49 @@
     iput v1, p0, Lmiuix/theme/token/MaterialToken;->Z:F
 
     .line 109
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->d0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->c0:F
 
     .line 110
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->e0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->d0:F
 
     .line 111
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->f0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->e0:F
 
     .line 112
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->g0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->f0:F
 
     .line 113
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->h0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->g0:F
 
     .line 114
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->i0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->h0:F
 
     .line 115
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->j0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->i0:F
 
     .line 116
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->k0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->j0:F
 
     .line 117
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->l0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->k0:F
 
     .line 118
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->m0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->l0:F
 
     .line 119
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->n0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->m0:F
 
     .line 120
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->o0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->n0:F
 
     .line 121
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->p0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->o0:F
 
     .line 122
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->q0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->p0:F
 
     .line 123
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->r0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->q0:F
 
     .line 124
     iput p1, p0, Lmiuix/theme/token/MaterialToken;->a:I
@@ -291,49 +291,49 @@
     iput v1, p0, Lmiuix/theme/token/MaterialToken;->Z:F
 
     .line 17
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->d0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->c0:F
 
     .line 18
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->e0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->d0:F
 
     .line 19
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->f0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->e0:F
 
     .line 20
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->g0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->f0:F
 
     .line 21
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->h0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->g0:F
 
     .line 22
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->i0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->h0:F
 
     .line 23
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->j0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->i0:F
 
     .line 24
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->k0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->j0:F
 
     .line 25
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->l0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->k0:F
 
     .line 26
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->m0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->l0:F
 
     .line 27
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->n0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->m0:F
 
     .line 28
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->o0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->n0:F
 
     .line 29
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->p0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->o0:F
 
     .line 30
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->q0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->p0:F
 
     .line 31
-    iput v1, p0, Lmiuix/theme/token/MaterialToken;->r0:F
+    iput v1, p0, Lmiuix/theme/token/MaterialToken;->q0:F
 
     .line 32
     invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
@@ -640,105 +640,105 @@
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->d0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->c0:F
 
     .line 79
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->e0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->d0:F
 
     .line 80
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->f0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->e0:F
 
     .line 81
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->g0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->f0:F
 
     .line 82
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->h0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->g0:F
 
     .line 83
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->i0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->h0:F
 
     .line 84
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->j0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->i0:F
 
     .line 85
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->k0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->j0:F
 
     .line 86
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->l0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->k0:F
 
     .line 87
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->m0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->l0:F
 
     .line 88
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->n0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->m0:F
 
     .line 89
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->o0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->n0:F
 
     .line 90
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->p0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->o0:F
 
     .line 91
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result v0
 
-    iput v0, p0, Lmiuix/theme/token/MaterialToken;->q0:F
+    iput v0, p0, Lmiuix/theme/token/MaterialToken;->p0:F
 
     .line 92
     invoke-virtual {p1}, Landroid/os/Parcel;->readFloat()F
 
     move-result p1
 
-    iput p1, p0, Lmiuix/theme/token/MaterialToken;->r0:F
+    iput p1, p0, Lmiuix/theme/token/MaterialToken;->q0:F
 
     :cond_9
     return-void
@@ -767,7 +767,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "{no token name}@"
+    const-string v1, "{no token name}@"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1125,6 +1125,10 @@
 
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeFloat(F)V
 
+    iget p2, p0, Lmiuix/theme/token/MaterialToken;->c0:F
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeFloat(F)V
+
     iget p2, p0, Lmiuix/theme/token/MaterialToken;->d0:F
 
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeFloat(F)V
@@ -1177,11 +1181,7 @@
 
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeFloat(F)V
 
-    iget p2, p0, Lmiuix/theme/token/MaterialToken;->q0:F
-
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeFloat(F)V
-
-    iget p0, p0, Lmiuix/theme/token/MaterialToken;->r0:F
+    iget p0, p0, Lmiuix/theme/token/MaterialToken;->q0:F
 
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeFloat(F)V
 

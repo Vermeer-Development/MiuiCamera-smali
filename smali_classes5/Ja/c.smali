@@ -1,109 +1,129 @@
-.class public final synthetic LJa/c;
-.super Ljava/lang/Object;
+.class public final LJa/c;
+.super Landroid/animation/AnimatorListenerAdapter;
 .source "SourceFile"
-
-# interfaces
-.implements Lcom/google/android/gms/tasks/OnSuccessListener;
-.implements Lio/reactivex/ObservableOnSubscribe;
-.implements Landroidx/core/util/Supplier;
-.implements Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher$Listener;
-.implements LX0/g;
-.implements Lyc/c$b;
 
 
 # instance fields
-.field public final synthetic a:Ljava/lang/Object;
+.field public final synthetic a:I
+
+.field public final synthetic b:Landroid/view/View;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;)V
+.method public synthetic constructor <init>(Landroid/view/View;I)V
     .locals 0
 
-    iput-object p1, p0, LJa/c;->a:Ljava/lang/Object;
+    iput p2, p0, LJa/c;->a:I
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LJa/c;->b:Landroid/view/View;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a(Landroid/os/Parcelable;)V
-    .locals 0
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 1
 
-    iget-object p0, p0, LJa/c;->a:Ljava/lang/Object;
+    iget v0, p0, LJa/c;->a:I
 
-    check-cast p0, LDb/l$c;
+    packed-switch v0, :pswitch_data_0
 
-    check-cast p1, Lcom/xiaomi/continuity/netbus/AdvertisingResultData;
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationEnd(Landroid/animation/Animator;)V
 
-    invoke-virtual {p0, p1}, LDb/l$c;->onSuccess(Ljava/lang/Object;)V
+    iget-object p0, p0, LJa/c;->b:Landroid/view/View;
 
-    return-void
-.end method
+    check-cast p0, Lcom/android/camera/ui/ToggleSwitch;
 
-.method public c(Z)V
-    .locals 0
+    const/4 p1, 0x0
 
-    iget-object p0, p0, LJa/c;->a:Ljava/lang/Object;
-
-    check-cast p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;
-
-    invoke-static {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;->bb(Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;Z)V
+    iput-boolean p1, p0, Lcom/android/camera/ui/ToggleSwitch;->q:Z
 
     return-void
-.end method
 
-.method public get()Ljava/lang/Object;
-    .locals 0
+    :pswitch_0
+    iget-object p0, p0, LJa/c;->b:Landroid/view/View;
 
-    iget-object p0, p0, LJa/c;->a:Ljava/lang/Object;
+    check-cast p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;
 
-    check-cast p0, Landroid/view/ViewConfiguration;
+    iget-object p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->e:Landroid/graphics/Paint;
 
-    invoke-virtual {p0}, Landroid/view/ViewConfiguration;->getScaledMinimumFlingVelocity()I
+    iget v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->a:I
 
-    move-result p0
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setColor(I)V
 
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    const/4 p1, 0x1
 
-    move-result-object p0
+    iput-boolean p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->t:Z
 
-    return-object p0
-.end method
+    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LFa/a;
 
-.method public onRequirementsStateChanged(Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher;I)V
-    .locals 0
+    iget-object p1, p0, LFa/a;->c:LFa/a$b;
 
-    iget-object p0, p0, LJa/c;->a:Ljava/lang/Object;
+    const/4 v0, -0x1
 
-    check-cast p0, Lcom/google/android/exoplayer2/offline/DownloadManager;
+    iput v0, p1, LFa/a$b;->a:I
 
-    invoke-static {p0, p1, p2}, Lcom/google/android/exoplayer2/offline/DownloadManager;->b(Lcom/google/android/exoplayer2/offline/DownloadManager;Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher;I)V
+    iput v0, p1, LFa/a$b;->b:I
 
-    return-void
-.end method
+    iget-object p1, p0, LFa/a;->d:LFa/a$b;
 
-.method public onSuccess(Ljava/lang/Object;)V
-    .locals 0
+    iput v0, p1, LFa/a$b;->a:I
 
-    iget-object p0, p0, LJa/c;->a:Ljava/lang/Object;
+    iput v0, p1, LFa/a$b;->b:I
 
-    check-cast p0, LJa/b;
-
-    invoke-virtual {p0, p1}, LJa/b;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0}, LFa/a;->j()V
 
     return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public subscribe(Lio/reactivex/ObservableEmitter;)V
-    .locals 0
+.method public final onAnimationStart(Landroid/animation/Animator;)V
+    .locals 1
 
-    iget-object p0, p0, LJa/c;->a:Ljava/lang/Object;
+    iget v0, p0, LJa/c;->a:I
 
-    check-cast p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;
+    packed-switch v0, :pswitch_data_0
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->i0:Lio/reactivex/ObservableEmitter;
+    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationStart(Landroid/animation/Animator;)V
+
+    iget-object p0, p0, LJa/c;->b:Landroid/view/View;
+
+    check-cast p0, Lcom/android/camera/ui/ToggleSwitch;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/android/camera/ui/ToggleSwitch;->q:Z
 
     return-void
+
+    :pswitch_0
+    iget-object p0, p0, LJa/c;->b:Landroid/view/View;
+
+    check-cast p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->t:Z
+
+    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LFa/a;
+
+    invoke-virtual {p0}, LFa/a;->h()V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

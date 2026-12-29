@@ -113,9 +113,9 @@
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_0
-    new-instance v0, LO2/a;
+    new-instance v0, LQ2/a;
 
-    invoke-direct {v0, p0, p2}, LO2/a;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/UnStickLiveData;Landroidx/lifecycle/Observer;)V
+    invoke-direct {v0, p0, p2}, LQ2/a;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/UnStickLiveData;Landroidx/lifecycle/Observer;)V
 
     invoke-super {p0, p1, v0}, Landroidx/lifecycle/LiveData;->observe(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Observer;)V
 

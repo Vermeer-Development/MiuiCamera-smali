@@ -21,7 +21,7 @@
 
     invoke-direct {p0, p1}, Lcom/android/camera/ui/ActivateImageView;-><init>(Landroid/content/Context;)V
 
-    invoke-static {p0}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {p0}, LO/h;->n(Landroid/view/View;)V
 
     return-object p0
 .end method
@@ -34,26 +34,12 @@
     return-object p0
 .end method
 
-.method public getCinemastExtraRecyclerViewAdapter(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILi2/k;II)Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;
-    .locals 7
+.method public getCinemastExtraRecyclerViewAdapter(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILk2/o;II)Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;
+    .locals 0
 
     new-instance p0, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;
 
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move-object v2, p2
-
-    move v3, p3
-
-    move-object v4, p4
-
-    move v5, p5
-
-    move v6, p6
-
-    invoke-direct/range {v0 .. v6}, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;-><init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILi2/k;II)V
+    invoke-direct/range {p0 .. p6}, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;-><init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILk2/o;II)V
 
     return-object p0
 .end method
@@ -114,26 +100,12 @@
     return-object p0
 .end method
 
-.method public getExtraRecyclerViewAdapter(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILi2/k;II)Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;
-    .locals 7
+.method public getExtraRecyclerViewAdapter(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILk2/o;II)Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;
+    .locals 0
 
     new-instance p0, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;
 
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move-object v2, p2
-
-    move v3, p3
-
-    move-object v4, p4
-
-    move v5, p5
-
-    move v6, p6
-
-    invoke-direct/range {v0 .. v6}, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;-><init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILi2/k;II)V
+    invoke-direct/range {p0 .. p6}, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;-><init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILk2/o;II)V
 
     return-object p0
 .end method
@@ -244,7 +216,7 @@
             "(I",
             "Landroid/view/View$OnClickListener;",
             "Ljava/util/List<",
-            "Li2/j;",
+            "Lk2/n;",
             ">;)",
             "Lcom/android/camera/fragment/manually/adapter/ManuallyConfigAdapter;"
         }
@@ -277,7 +249,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p2}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
@@ -288,14 +260,13 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     invoke-virtual {p1, p3}, Lcom/android/camera/data/data/c;->getValueDisplayStringNotFromResource(I)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -346,7 +317,7 @@
 .end method
 
 .method public getPictureStyleTextAdapter(Landroid/content/Context;ILjava/util/List;Ljava/util/Map;Landroid/view/View$OnClickListener;Z)Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;
-    .locals 7
+    .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -367,21 +338,7 @@
 
     new-instance p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;
 
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move v2, p2
-
-    move-object v3, p3
-
-    move-object v4, p4
-
-    move-object v5, p5
-
-    move v6, p6
-
-    invoke-direct/range {v0 .. v6}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;-><init>(Landroid/content/Context;ILjava/util/List;Ljava/util/Map;Landroid/view/View$OnClickListener;Z)V
+    invoke-direct/range {p0 .. p6}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleTextAdapter;-><init>(Landroid/content/Context;ILjava/util/List;Ljava/util/Map;Landroid/view/View$OnClickListener;Z)V
 
     return-object p0
 .end method
@@ -484,7 +441,7 @@
     return p0
 .end method
 
-.method public initManuallyDataListAperture(Ljava/util/List;Lb0/a1;)V
+.method public initManuallyDataListAperture(Ljava/util/List;Ld0/X0;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -492,7 +449,7 @@
             "Ljava/util/List<",
             "Lcom/android/camera/data/data/c;",
             ">;",
-            "Lb0/a1;",
+            "Ld0/X0;",
             ")V"
         }
     .end annotation
@@ -500,7 +457,7 @@
     return-void
 .end method
 
-.method public initManuallyDataListDualLens(Ljava/util/List;Lb0/a1;Z)V
+.method public initManuallyDataListDualLens(Ljava/util/List;Ld0/X0;Z)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -508,7 +465,7 @@
             "Ljava/util/List<",
             "Lcom/android/camera/data/data/c;",
             ">;",
-            "Lb0/a1;",
+            "Ld0/X0;",
             "Z)V"
         }
     .end annotation
@@ -516,7 +473,7 @@
     return-void
 .end method
 
-.method public initManuallyDataListVideoFps(Ljava/util/List;Lb0/a1;IZ)V
+.method public initManuallyDataListVideoFps(Ljava/util/List;Ld0/X0;IZ)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -524,7 +481,7 @@
             "Ljava/util/List<",
             "Lcom/android/camera/data/data/c;",
             ">;",
-            "Lb0/a1;",
+            "Ld0/X0;",
             "IZ)V"
         }
     .end annotation
@@ -532,7 +489,7 @@
     return-void
 .end method
 
-.method public initManuallyDataListVideoQuality(Ljava/util/List;Lb0/a1;IZ)V
+.method public initManuallyDataListVideoQuality(Ljava/util/List;Ld0/X0;IZ)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -540,7 +497,7 @@
             "Ljava/util/List<",
             "Lcom/android/camera/data/data/c;",
             ">;",
-            "Lb0/a1;",
+            "Ld0/X0;",
             "IZ)V"
         }
     .end annotation
@@ -589,7 +546,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    const p0, 0x7f080d4d
+    const p0, 0x7f080d51
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -626,7 +583,7 @@
     return-void
 .end method
 
-.method public setVideoBokehZoomViewPadding(Lcom/android/camera/ui/c;)V
+.method public setVideoBokehZoomViewPadding(Lcom/android/camera/ui/b;)V
     .locals 2
 
     invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;

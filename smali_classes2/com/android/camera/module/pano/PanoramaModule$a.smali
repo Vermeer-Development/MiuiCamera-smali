@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LZ5/a$i;
+.implements Lb6/a$i;
 
 
 # annotations

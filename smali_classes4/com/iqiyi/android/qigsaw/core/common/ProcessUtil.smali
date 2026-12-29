@@ -83,7 +83,7 @@
 
     if-nez p0, :cond_0
 
-    return-object v1
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroid/app/ActivityManager;->getRunningAppProcesses()Ljava/util/List;
@@ -92,6 +92,7 @@
 
     if-nez p0, :cond_1
 
+    :goto_0
     return-object v1
 
     :cond_1
@@ -100,7 +101,7 @@
     move-result-object p0
 
     :cond_2
-    :goto_0
+    :goto_1
     invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v2
@@ -119,7 +120,7 @@
 
     iget-object v1, v2, Landroid/app/ActivityManager$RunningAppProcessInfo;->processName:Ljava/lang/String;
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_3
     return-object v1
@@ -181,7 +182,7 @@
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_1
+    return-object v0
 
     :catchall_0
     move-exception v1
@@ -205,7 +206,6 @@
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
 
     :catch_0
-    :goto_1
     return-object v0
 .end method
 
@@ -222,7 +222,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-virtual {p0}, Landroid/app/ActivityManager;->getRunningAppProcesses()Ljava/util/List;
@@ -231,7 +231,7 @@
 
     if-nez p0, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
@@ -275,5 +275,6 @@
     goto :goto_0
 
     :cond_3
+    :goto_1
     return-void
 .end method

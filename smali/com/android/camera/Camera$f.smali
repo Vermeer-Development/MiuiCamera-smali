@@ -44,27 +44,25 @@
 
     iget-object p0, p0, Lcom/android/camera/Camera$f;->a:Lcom/android/camera/Camera;
 
-    iget-object v1, p0, Lcom/android/camera/Camera;->W0:Ljava/lang/String;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    const-string/jumbo v2, "onReceive: action="
 
-    const-string v3, "onReceive: action="
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v1
 
-    move-result-object v2
+    iget-object v2, p0, Lcom/android/camera/Camera;->V0:Ljava/lang/String;
 
-    invoke-static {v1, v2}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v1}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v1, p0, Lcom/android/camera/Camera;->W0:Ljava/lang/String;
-
-    const/4 v2, -0x1
+    const/4 v1, -0x1
 
     invoke-virtual {p2}, Ljava/lang/String;->hashCode()I
 
@@ -86,7 +84,7 @@
     goto :goto_0
 
     :cond_0
-    const/4 v2, 0x4
+    const/4 v1, 0x4
 
     goto :goto_0
 
@@ -102,7 +100,7 @@
     goto :goto_0
 
     :cond_1
-    const/4 v2, 0x3
+    const/4 v1, 0x3
 
     goto :goto_0
 
@@ -118,7 +116,7 @@
     goto :goto_0
 
     :cond_2
-    const/4 v2, 0x2
+    const/4 v1, 0x2
 
     goto :goto_0
 
@@ -134,7 +132,7 @@
     goto :goto_0
 
     :cond_3
-    const/4 v2, 0x1
+    const/4 v1, 0x1
 
     goto :goto_0
 
@@ -150,10 +148,10 @@
     goto :goto_0
 
     :cond_4
-    move v2, v0
+    move v1, v0
 
     :goto_0
-    packed-switch v2, :pswitch_data_0
+    packed-switch v1, :pswitch_data_0
 
     goto :goto_1
 
@@ -162,83 +160,85 @@
 
     move-result-object p0
 
-    new-instance p1, LA/o2;
+    new-instance p1, LC/W1;
 
-    invoke-direct {p1, v0}, LA/o2;-><init>(I)V
+    invoke-direct {p1, v0}, LC/W1;-><init>(I)V
 
-    invoke-static {p0, p1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p0, p1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     const-string p0, "media scanner started"
 
     new-array p1, v0, [Ljava/lang/Object;
 
-    invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :pswitch_1
     const-string p1, "SD card unavailable"
 
     new-array p2, v0, [Ljava/lang/Object;
 
-    invoke-static {v1, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p1, Lq4/a;->a:Lq4/a$a;
+    sget-object p1, Ls4/a;->a:Ls4/a$a;
 
-    invoke-virtual {p1}, Lq4/a$a;->b()V
+    invoke-virtual {p1}, Ls4/a$a;->b()V
 
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->vd()V
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->yd()V
 
-    invoke-static {}, LN3/d;->d()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_6
-
-    iget-boolean p1, p0, Lcom/android/camera/ActivityBase;->s0:Z
-
-    if-nez p1, :cond_6
-
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->U3()V
-
-    goto :goto_1
-
-    :pswitch_2
-    invoke-static {}, LN3/d;->d()Z
+    invoke-static {}, LP3/d;->d()Z
 
     move-result p1
 
     if-eqz p1, :cond_5
 
-    iget-boolean p1, p0, Lcom/android/camera/ActivityBase;->s0:Z
+    iget-boolean p1, p0, Lcom/android/camera/ActivityBase;->r0:Z
 
     if-nez p1, :cond_5
 
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->U3()V
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->S3()V
 
     :cond_5
+    :goto_1
+    return-void
+
+    :pswitch_2
+    invoke-static {}, LP3/d;->d()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_6
+
+    iget-boolean p1, p0, Lcom/android/camera/ActivityBase;->r0:Z
+
+    if-nez p1, :cond_6
+
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->S3()V
+
+    :cond_6
     const-string p0, "media scanner finished"
 
     new-array p1, v0, [Ljava/lang/Object;
 
-    invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :pswitch_3
     const-string p2, "SD card available"
 
     new-array v0, v0, [Ljava/lang/Object;
 
-    invoke-static {v1, p2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, p2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {p1}, LA/i4;->u(Landroid/content/Context;)V
+    invoke-static {p1}, LVg/I;->s(Landroid/content/Context;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->vd()V
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->yd()V
 
-    :cond_6
-    :goto_1
     return-void
+
+    nop
 
     :sswitch_data_0
     .sparse-switch

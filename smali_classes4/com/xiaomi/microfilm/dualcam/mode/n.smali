@@ -38,14 +38,14 @@
 
     check-cast p0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
 
-    check-cast p1, LV3/G;
+    check-cast p1, LX3/G;
 
-    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Ri(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LV3/G;)V
+    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Si(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LX3/G;)V
 
     return-void
 
     :pswitch_0
-    check-cast p1, LL0/Q;
+    check-cast p1, LN0/W;
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/n;->b:Ljava/lang/Object;
 
@@ -53,7 +53,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {p1}, LL0/Q;->g()Z
+    invoke-virtual {p1}, LN0/W;->g()Z
 
     move-result p1
 
@@ -79,9 +79,9 @@
 
     move-result-object v0
 
-    check-cast v0, LL0/Q;
+    check-cast v0, LN0/W;
 
-    invoke-virtual {v0}, LL0/Q;->g()Z
+    invoke-virtual {v0}, LN0/W;->g()Z
 
     move-result v0
 

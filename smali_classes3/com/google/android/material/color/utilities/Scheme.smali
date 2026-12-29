@@ -85,157 +85,125 @@
 .end method
 
 .method public constructor <init>(IIIIIIIIIIIIIIIIIIIIIIIIIIIII)V
-    .locals 2
-
-    move-object v0, p0
+    .locals 0
 
     .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move v1, p1
-
     .line 3
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->primary:I
-
-    move v1, p2
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->primary:I
 
     .line 4
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->onPrimary:I
-
-    move v1, p3
+    iput p2, p0, Lcom/google/android/material/color/utilities/Scheme;->onPrimary:I
 
     .line 5
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->primaryContainer:I
-
-    move v1, p4
+    iput p3, p0, Lcom/google/android/material/color/utilities/Scheme;->primaryContainer:I
 
     .line 6
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->onPrimaryContainer:I
-
-    move v1, p5
+    iput p4, p0, Lcom/google/android/material/color/utilities/Scheme;->onPrimaryContainer:I
 
     .line 7
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->secondary:I
-
-    move v1, p6
+    iput p5, p0, Lcom/google/android/material/color/utilities/Scheme;->secondary:I
 
     .line 8
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->onSecondary:I
-
-    move v1, p7
+    iput p6, p0, Lcom/google/android/material/color/utilities/Scheme;->onSecondary:I
 
     .line 9
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->secondaryContainer:I
-
-    move v1, p8
+    iput p7, p0, Lcom/google/android/material/color/utilities/Scheme;->secondaryContainer:I
 
     .line 10
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->onSecondaryContainer:I
-
-    move v1, p9
+    iput p8, p0, Lcom/google/android/material/color/utilities/Scheme;->onSecondaryContainer:I
 
     .line 11
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->tertiary:I
-
-    move v1, p10
+    iput p9, p0, Lcom/google/android/material/color/utilities/Scheme;->tertiary:I
 
     .line 12
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->onTertiary:I
-
-    move v1, p11
+    iput p10, p0, Lcom/google/android/material/color/utilities/Scheme;->onTertiary:I
 
     .line 13
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->tertiaryContainer:I
-
-    move v1, p12
+    iput p11, p0, Lcom/google/android/material/color/utilities/Scheme;->tertiaryContainer:I
 
     .line 14
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->onTertiaryContainer:I
-
-    move v1, p13
+    iput p12, p0, Lcom/google/android/material/color/utilities/Scheme;->onTertiaryContainer:I
 
     .line 15
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->error:I
-
-    move/from16 v1, p14
+    iput p13, p0, Lcom/google/android/material/color/utilities/Scheme;->error:I
 
     .line 16
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->onError:I
-
-    move/from16 v1, p15
+    iput p14, p0, Lcom/google/android/material/color/utilities/Scheme;->onError:I
 
     .line 17
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->errorContainer:I
+    iput p15, p0, Lcom/google/android/material/color/utilities/Scheme;->errorContainer:I
 
-    move/from16 v1, p16
+    move/from16 p1, p16
 
     .line 18
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->onErrorContainer:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->onErrorContainer:I
 
-    move/from16 v1, p17
+    move/from16 p1, p17
 
     .line 19
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->background:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->background:I
 
-    move/from16 v1, p18
+    move/from16 p1, p18
 
     .line 20
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->onBackground:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->onBackground:I
 
-    move/from16 v1, p19
+    move/from16 p1, p19
 
     .line 21
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->surface:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->surface:I
 
-    move/from16 v1, p20
+    move/from16 p1, p20
 
     .line 22
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->onSurface:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->onSurface:I
 
-    move/from16 v1, p21
+    move/from16 p1, p21
 
     .line 23
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->surfaceVariant:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->surfaceVariant:I
 
-    move/from16 v1, p22
+    move/from16 p1, p22
 
     .line 24
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->onSurfaceVariant:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->onSurfaceVariant:I
 
-    move/from16 v1, p23
+    move/from16 p1, p23
 
     .line 25
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->outline:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->outline:I
 
-    move/from16 v1, p24
+    move/from16 p1, p24
 
     .line 26
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->outlineVariant:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->outlineVariant:I
 
-    move/from16 v1, p25
+    move/from16 p1, p25
 
     .line 27
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->shadow:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->shadow:I
 
-    move/from16 v1, p26
+    move/from16 p1, p26
 
     .line 28
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->scrim:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->scrim:I
 
-    move/from16 v1, p27
+    move/from16 p1, p27
 
     .line 29
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->inverseSurface:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->inverseSurface:I
 
-    move/from16 v1, p28
+    move/from16 p1, p28
 
     .line 30
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->inverseOnSurface:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->inverseOnSurface:I
 
-    move/from16 v1, p29
+    move/from16 p1, p29
 
     .line 31
-    iput v1, v0, Lcom/google/android/material/color/utilities/Scheme;->inversePrimary:I
+    iput p1, p0, Lcom/google/android/material/color/utilities/Scheme;->inversePrimary:I
 
     return-void
 .end method
@@ -2115,7 +2083,7 @@
 
     const/16 v1, 0x7d
 
-    invoke-static {v0, p0, v1}, LA/S;->i(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 

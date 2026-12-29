@@ -156,14 +156,13 @@
 
     invoke-virtual {p1, v0}, Landroid/os/Parcel;->readByteArray([B)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     new-array p1, v1, [B
 
     iput-object p1, p0, Lcom/xiaomi/continuity/channel/ChannelInfo;->transKey:[B
 
-    :goto_1
     return-void
 .end method
 
@@ -440,7 +439,7 @@
 
     const/16 v1, 0x7d
 
-    invoke-static {v0, p0, v1}, Landroidx/appcompat/app/h;->l(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LAc/d0;->j(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
 
     move-result-object p0
 
@@ -496,7 +495,7 @@
 
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     array-length p2, p2
@@ -507,6 +506,5 @@
 
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    :goto_0
     return-void
 .end method

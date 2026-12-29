@@ -140,7 +140,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     invoke-static {p1, p2, p3, p4}, Landroidx/datastore/preferences/protobuf/RuntimeVersion;->versionString(IIILjava/lang/String;)Ljava/lang/String;
@@ -179,7 +179,7 @@
 
     const-string v5, " is exactly one major version older than the runtime version "
 
-    invoke-static {v4, v0, v5, p1, v1}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v0, v5, p1, v1}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -204,13 +204,13 @@
 
     const-string p2, "Detected mismatched Protobuf Gencode/Runtime major versions when loading "
 
-    invoke-static {p2, p5, v3, v0, v2}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p5, v3, v0, v2}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
     const-string p3, ". Same major version is required."
 
-    invoke-static {p2, p1, p3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, p3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -242,7 +242,7 @@
 
     const-string p2, " is older than the runtime version "
 
-    invoke-static {v4, v0, p2, p1, v1}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v0, p2, p1, v1}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -267,6 +267,7 @@
 
     if-eqz p0, :cond_6
 
+    :goto_1
     return-void
 
     :cond_6
@@ -276,13 +277,13 @@
 
     const-string p2, "Detected mismatched Protobuf Gencode/Runtime version suffixes when loading "
 
-    invoke-static {p2, p5, v3, v0, v2}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p5, v3, v0, v2}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
     const-string p3, ". Version suffixes must be the same."
 
-    invoke-static {p2, p1, p3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, p3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -297,13 +298,13 @@
 
     const-string p2, "Detected incompatible Protobuf Gencode/Runtime versions when loading "
 
-    invoke-static {p2, p5, v3, v0, v2}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p5, v3, v0, v2}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
     const-string p3, ". Runtime version cannot be older than the linked gencode version."
 
-    invoke-static {p2, p1, p3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, p3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -347,7 +348,7 @@
 
     const-string p1, "Invalid gencode version: "
 
-    invoke-static {p1, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

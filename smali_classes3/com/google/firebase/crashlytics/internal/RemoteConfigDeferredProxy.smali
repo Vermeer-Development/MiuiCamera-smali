@@ -69,7 +69,7 @@
 
 # virtual methods
 .method public setupListener(Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata;)V
-    .locals 1
+    .locals 2
 
     if-nez p1, :cond_0
 
@@ -90,9 +90,11 @@
 
     iget-object p0, p0, Lcom/google/firebase/crashlytics/internal/RemoteConfigDeferredProxy;->remoteConfigInteropDeferred:Lcom/google/firebase/inject/Deferred;
 
-    new-instance p1, LB2/a;
+    new-instance p1, LAc/g;
 
-    invoke-direct {p1, v0}, LB2/a;-><init>(Ljava/lang/Object;)V
+    const/16 v1, 0x8
+
+    invoke-direct {p1, v0, v1}, LAc/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {p0, p1}, Lcom/google/firebase/inject/Deferred;->whenAvailable(Lcom/google/firebase/inject/Deferred$DeferredHandler;)V
 

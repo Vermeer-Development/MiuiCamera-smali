@@ -89,10 +89,6 @@
 
 .method public append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
     .locals 0
-    .param p1    # Ljava/lang/CharSequence;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 7
     new-instance p0, Ljava/lang/UnsupportedOperationException;
@@ -104,10 +100,6 @@
 
 .method public append(Ljava/lang/CharSequence;II)Ljava/lang/Appendable;
     .locals 0
-    .param p1    # Ljava/lang/CharSequence;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 6
     new-instance p0, Ljava/lang/UnsupportedOperationException;

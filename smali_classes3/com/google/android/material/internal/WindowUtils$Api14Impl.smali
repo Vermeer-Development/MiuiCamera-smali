@@ -59,13 +59,12 @@
 
     iput v0, v1, Landroid/graphics/Rect;->bottom:I
 
-    goto :goto_1
+    return-object v1
 
     :cond_1
     :goto_0
     invoke-virtual {p0, v1}, Landroid/view/Display;->getRectSize(Landroid/graphics/Rect;)V
 
-    :goto_1
     return-object v1
 .end method
 
@@ -105,7 +104,7 @@
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-object v0
 
     :catch_0
     move-exception p0

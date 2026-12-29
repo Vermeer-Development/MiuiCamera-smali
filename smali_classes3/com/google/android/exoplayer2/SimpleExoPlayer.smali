@@ -29,56 +29,52 @@
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Lcom/google/android/exoplayer2/RenderersFactory;Lcom/google/android/exoplayer2/trackselection/TrackSelector;Lcom/google/android/exoplayer2/source/MediaSource$Factory;Lcom/google/android/exoplayer2/LoadControl;Lcom/google/android/exoplayer2/upstream/BandwidthMeter;Lcom/google/android/exoplayer2/analytics/AnalyticsCollector;ZLcom/google/android/exoplayer2/util/Clock;Landroid/os/Looper;)V
-    .locals 9
+    .locals 8
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
     .line 1
-    new-instance v8, Lcom/google/android/exoplayer2/ExoPlayer$Builder;
-
-    move-object v0, v8
+    new-instance v0, Lcom/google/android/exoplayer2/ExoPlayer$Builder;
 
     move-object v1, p1
 
     move-object v2, p2
 
-    move-object v3, p4
-
     move-object v4, p3
+
+    move-object v3, p4
 
     move-object v5, p5
 
     move-object v6, p6
 
-    move-object/from16 v7, p7
+    move-object v7, p7
 
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/ExoPlayer$Builder;-><init>(Landroid/content/Context;Lcom/google/android/exoplayer2/RenderersFactory;Lcom/google/android/exoplayer2/source/MediaSource$Factory;Lcom/google/android/exoplayer2/trackselection/TrackSelector;Lcom/google/android/exoplayer2/LoadControl;Lcom/google/android/exoplayer2/upstream/BandwidthMeter;Lcom/google/android/exoplayer2/analytics/AnalyticsCollector;)V
 
-    move/from16 v0, p8
+    move/from16 p1, p8
 
     .line 2
-    invoke-virtual {v8, v0}, Lcom/google/android/exoplayer2/ExoPlayer$Builder;->setUseLazyPreparation(Z)Lcom/google/android/exoplayer2/ExoPlayer$Builder;
+    invoke-virtual {v0, p1}, Lcom/google/android/exoplayer2/ExoPlayer$Builder;->setUseLazyPreparation(Z)Lcom/google/android/exoplayer2/ExoPlayer$Builder;
 
-    move-result-object v0
+    move-result-object p1
 
-    move-object/from16 v1, p9
+    move-object/from16 p2, p9
 
     .line 3
-    invoke-virtual {v0, v1}, Lcom/google/android/exoplayer2/ExoPlayer$Builder;->setClock(Lcom/google/android/exoplayer2/util/Clock;)Lcom/google/android/exoplayer2/ExoPlayer$Builder;
+    invoke-virtual {p1, p2}, Lcom/google/android/exoplayer2/ExoPlayer$Builder;->setClock(Lcom/google/android/exoplayer2/util/Clock;)Lcom/google/android/exoplayer2/ExoPlayer$Builder;
 
-    move-result-object v0
+    move-result-object p1
 
-    move-object/from16 v1, p10
+    move-object/from16 p2, p10
 
     .line 4
-    invoke-virtual {v0, v1}, Lcom/google/android/exoplayer2/ExoPlayer$Builder;->setLooper(Landroid/os/Looper;)Lcom/google/android/exoplayer2/ExoPlayer$Builder;
+    invoke-virtual {p1, p2}, Lcom/google/android/exoplayer2/ExoPlayer$Builder;->setLooper(Landroid/os/Looper;)Lcom/google/android/exoplayer2/ExoPlayer$Builder;
 
-    move-result-object v0
-
-    move-object v1, p0
+    move-result-object p1
 
     .line 5
-    invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/SimpleExoPlayer;-><init>(Lcom/google/android/exoplayer2/ExoPlayer$Builder;)V
+    invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/SimpleExoPlayer;-><init>(Lcom/google/android/exoplayer2/ExoPlayer$Builder;)V
 
     return-void
 .end method

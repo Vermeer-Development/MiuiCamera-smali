@@ -1,3 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.android.camera.ui.ColorActivateTextView android:textSize="@dimen/czc" android:textColor="@color/withe_cv" android:gravity="center" android:id="@id/text_item_title" android:paddingLeft="@dimen/bcs" android:paddingRight="@dimen/bcs" android:focusable="false" android:layout_width="wrap_content" android:layout_height="fill_parent" android:includeFontPadding="false"
-  xmlns:android="http://schemas.android.com/apk/res/android" />
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.camera.ui.ColorImageView android:id="@id/main_image" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+    <com.android.camera.ui.ColorImageView android:id="@id/label_image" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" />
+    <com.android.camera.ui.ScrollTextview android:textSize="@dimen/dsv" android:textColor="@color/white" android:ellipsize="marquee" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/label_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="fill_parent" android:singleLine="true" />
+</merge>

@@ -62,9 +62,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p0}, Lcom/google/common/collect/SortedMultisets$ElementSet;->multiset()Lcom/google/common/collect/SortedMultiset;
 
     move-result-object p0
@@ -144,9 +141,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p0}, Lcom/google/common/collect/SortedMultisets$ElementSet;->multiset()Lcom/google/common/collect/SortedMultiset;
 
     move-result-object p0
@@ -213,9 +207,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p0}, Lcom/google/common/collect/SortedMultisets$ElementSet;->multiset()Lcom/google/common/collect/SortedMultiset;
 
     move-result-object p0
@@ -249,9 +240,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p0}, Lcom/google/common/collect/SortedMultisets$ElementSet;->multiset()Lcom/google/common/collect/SortedMultiset;
 
     move-result-object p0
@@ -281,9 +269,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p0}, Lcom/google/common/collect/SortedMultisets$ElementSet;->multiset()Lcom/google/common/collect/SortedMultiset;
 
     move-result-object p0
@@ -305,9 +290,6 @@
         value = {
             "()TE;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-virtual {p0}, Lcom/google/common/collect/SortedMultisets$ElementSet;->multiset()Lcom/google/common/collect/SortedMultiset;

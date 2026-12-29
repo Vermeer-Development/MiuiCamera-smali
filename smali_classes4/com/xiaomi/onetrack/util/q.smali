@@ -126,7 +126,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 19
     :cond_0
@@ -157,7 +157,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -260,7 +260,9 @@
     goto :goto_0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
@@ -269,7 +271,8 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    :cond_1
+    return-object v1
 
     :goto_1
     sget-object v0, Lcom/xiaomi/onetrack/util/q;->a:Ljava/lang/String;
@@ -278,8 +281,6 @@
 
     invoke-static {v0, v2, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :cond_1
-    :goto_2
     return-object v1
 .end method
 

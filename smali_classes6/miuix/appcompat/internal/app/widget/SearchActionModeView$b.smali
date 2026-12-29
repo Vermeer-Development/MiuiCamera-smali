@@ -40,7 +40,7 @@
     return-void
 .end method
 
-.method public final d(Z)V
+.method public final e(Z)V
     .locals 1
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$b;->a:Lmiuix/appcompat/internal/app/widget/SearchActionModeView;
@@ -63,7 +63,7 @@
     :goto_0
     invoke-virtual {p1, p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContainer;->setVisibility(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->M:Lmiuix/appcompat/internal/app/widget/ActionBarContainer;
@@ -83,11 +83,10 @@
 
     invoke-virtual {p0, v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContainer;->setVisibility(I)V
 
-    :goto_1
     return-void
 .end method
 
-.method public final f(Z)V
+.method public final g(Z)V
     .locals 0
 
     if-eqz p1, :cond_0

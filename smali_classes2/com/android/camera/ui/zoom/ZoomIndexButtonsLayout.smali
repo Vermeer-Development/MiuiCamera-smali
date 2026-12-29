@@ -46,13 +46,13 @@
 
     iput-object p2, p0, Lcom/android/camera/ui/zoom/ZoomIndexButtonsLayout;->c:Ljava/util/ArrayList;
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p2
 
     if-eqz p2, :cond_0
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result p2
 
@@ -126,7 +126,7 @@
 
     iput p1, p0, Lcom/android/camera/ui/zoom/ZoomIndexButtonsLayout;->a:I
 
-    goto :goto_0
+    return-void
 
     :cond_2
     if-eq v0, v2, :cond_3
@@ -142,7 +142,6 @@
     :cond_3
     iput v2, p0, Lcom/android/camera/ui/zoom/ZoomIndexButtonsLayout;->a:I
 
-    :goto_0
     return-void
 .end method
 
@@ -151,15 +150,15 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    invoke-static {}, La4/b;->impl()Ljava/util/Optional;
+    invoke-static {}, Lc4/b;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/m;
+    new-instance v1, LC3/k;
 
-    const/16 v2, 0x1b
+    const/16 v2, 0x1a
 
-    invoke-direct {v1, v2}, LA/m;-><init>(I)V
+    invoke-direct {v1, v2}, LC3/k;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -179,7 +178,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->indexOfChild(Landroid/view/View;)I
@@ -190,6 +189,7 @@
 
     if-ne v0, v1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -220,7 +220,7 @@
 
     iget-object p0, p0, Lcom/android/camera/ui/zoom/ZoomIndexButtonsLayout;->b:Lcom/android/camera/fragment/dual/FragmentDualMenu;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dual/FragmentDualMenu;->vd(Landroid/view/View;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dual/FragmentDualMenu;->yd(Landroid/view/View;)V
 
     return-void
 .end method
@@ -254,7 +254,7 @@
 
     iput p2, p0, Lcom/android/camera/ui/zoom/ZoomIndexButtonsLayout;->g:F
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result p2
 
@@ -268,19 +268,19 @@
 
     if-eqz p2, :cond_0
 
-    sget-boolean p2, LG7/b;->i:Z
+    sget-boolean p2, LI7/c;->i:Z
 
-    sget-object p2, LG7/b$b;->a:LG7/b;
+    sget-object p2, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result p2
 
     if-eqz p2, :cond_0
 
-    invoke-static {p5}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p5}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -288,7 +288,7 @@
 
     move-result p2
 
-    invoke-static {p5}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p5}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -606,9 +606,9 @@
 
     if-nez p1, :cond_0
 
-    sget-object p1, LA/t2;->f:LA/t2;
+    sget-object p1, LC/a2;->f:LC/a2;
 
-    iget-boolean p1, p1, LA/t2;->d:Z
+    iget-boolean p1, p1, LC/a2;->d:Z
 
     if-eqz p1, :cond_0
 

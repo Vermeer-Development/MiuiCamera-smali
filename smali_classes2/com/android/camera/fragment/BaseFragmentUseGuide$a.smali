@@ -36,11 +36,11 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide$a;->a:Lcom/android/camera/fragment/BaseFragmentUseGuide;
 
-    invoke-static {p0, p2}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->Ce(Lcom/android/camera/fragment/BaseFragmentUseGuide;I)V
+    invoke-static {p0, p2}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->Ge(Lcom/android/camera/fragment/BaseFragmentUseGuide;I)V
 
     if-nez p2, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->me(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Ljava/util/List;
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->qe(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Ljava/util/List;
 
     move-result-object p1
 
@@ -50,15 +50,15 @@
 
     if-nez p1, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->re(Lcom/android/camera/fragment/BaseFragmentUseGuide;)LA5/b;
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->ve(Lcom/android/camera/fragment/BaseFragmentUseGuide;)LC5/c;
 
     move-result-object p1
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->Pd(Lcom/android/camera/fragment/BaseFragmentUseGuide;)LC5/a;
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->Rd(Lcom/android/camera/fragment/BaseFragmentUseGuide;)LE5/a;
 
     move-result-object p2
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->fe(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Landroidx/recyclerview/widget/LinearLayoutManager;
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->je(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Landroidx/recyclerview/widget/LinearLayoutManager;
 
     move-result-object v0
 
@@ -66,7 +66,7 @@
 
     move-result v0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->fe(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Landroidx/recyclerview/widget/LinearLayoutManager;
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->je(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Landroidx/recyclerview/widget/LinearLayoutManager;
 
     move-result-object p0
 
@@ -74,9 +74,9 @@
 
     move-result p0
 
-    check-cast p1, LA5/c;
+    check-cast p1, LC5/d;
 
-    invoke-virtual {p1, p2, v0, p0}, LA5/c;->g(LC5/a;II)V
+    invoke-virtual {p1, p2, v0, p0}, LC5/d;->k(LE5/a;II)V
 
     :cond_0
     return-void
@@ -87,7 +87,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide$a;->a:Lcom/android/camera/fragment/BaseFragmentUseGuide;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->me(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Ljava/util/List;
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->qe(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Ljava/util/List;
 
     move-result-object p1
 
@@ -97,15 +97,15 @@
 
     if-nez p1, :cond_7
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->re(Lcom/android/camera/fragment/BaseFragmentUseGuide;)LA5/b;
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->ve(Lcom/android/camera/fragment/BaseFragmentUseGuide;)LC5/c;
 
     move-result-object p1
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->Pd(Lcom/android/camera/fragment/BaseFragmentUseGuide;)LC5/a;
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->Rd(Lcom/android/camera/fragment/BaseFragmentUseGuide;)LE5/a;
 
     move-result-object p2
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->fe(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Landroidx/recyclerview/widget/LinearLayoutManager;
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->je(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Landroidx/recyclerview/widget/LinearLayoutManager;
 
     move-result-object p3
 
@@ -113,33 +113,33 @@
 
     move-result p3
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->fe(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Landroidx/recyclerview/widget/LinearLayoutManager;
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->je(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Landroidx/recyclerview/widget/LinearLayoutManager;
 
     move-result-object v0
 
     invoke-virtual {v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->findLastVisibleItemPosition()I
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->fe(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Landroidx/recyclerview/widget/LinearLayoutManager;
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->je(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Landroidx/recyclerview/widget/LinearLayoutManager;
 
     move-result-object v0
 
     invoke-virtual {v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->findFirstVisibleItemPosition()I
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->oe(Lcom/android/camera/fragment/BaseFragmentUseGuide;)I
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->se(Lcom/android/camera/fragment/BaseFragmentUseGuide;)I
 
     move-result p0
 
-    check-cast p1, LA5/a;
+    check-cast p1, LC5/a;
 
-    iget-object v0, p1, LA5/a;->b:Ljava/lang/Object;
+    iget-object v0, p1, LC5/a;->b:Ljava/lang/Object;
 
-    check-cast v0, LC5/c;
+    check-cast v0, LE5/c;
 
     move-object v1, p2
 
-    check-cast v1, LC5/b;
+    check-cast v1, LE5/b;
 
-    iget-object v1, v1, LC5/b;->a:Ljava/lang/Object;
+    iget-object v1, v1, LE5/b;->a:Ljava/lang/Object;
 
     check-cast v1, Landroidx/recyclerview/widget/LinearLayoutManager;
 
@@ -159,78 +159,78 @@
     move-result v2
 
     :goto_0
-    iget v1, v0, LC5/c;->c:I
+    iget v1, v0, LE5/c;->c:I
 
-    sget-object v3, LC5/c$a;->b:LC5/c$a;
+    sget-object v3, LE5/c$a;->b:LE5/c$a;
 
-    sget-object v4, LC5/c$a;->a:LC5/c$a;
+    sget-object v4, LE5/c$a;->a:LE5/c$a;
 
-    iget-object v5, v0, LC5/c;->a:LA5/a;
+    iget-object v5, v0, LE5/c;->a:LC5/a;
 
     if-ne p3, v1, :cond_2
 
-    iget v1, v0, LC5/c;->b:I
+    iget v1, v0, LE5/c;->b:I
 
     if-le v2, v1, :cond_1
 
-    iget-object v1, v0, LC5/c;->d:LC5/c$a;
+    iget-object v1, v0, LE5/c;->d:LE5/c$a;
 
     if-eq v1, v4, :cond_4
 
-    iput-object v4, v0, LC5/c;->d:LC5/c$a;
+    iput-object v4, v0, LE5/c;->d:LE5/c$a;
 
-    check-cast v5, LA5/c;
+    check-cast v5, LC5/d;
 
-    iput-object v4, v5, LA5/c;->e:LC5/c$a;
+    iput-object v4, v5, LC5/d;->e:LE5/c$a;
 
     goto :goto_1
 
     :cond_1
     if-ge v2, v1, :cond_4
 
-    iget-object v1, v0, LC5/c;->d:LC5/c$a;
+    iget-object v1, v0, LE5/c;->d:LE5/c$a;
 
     if-eq v1, v3, :cond_4
 
-    iput-object v3, v0, LC5/c;->d:LC5/c$a;
+    iput-object v3, v0, LE5/c;->d:LE5/c$a;
 
-    check-cast v5, LA5/c;
+    check-cast v5, LC5/d;
 
-    iput-object v3, v5, LA5/c;->e:LC5/c$a;
+    iput-object v3, v5, LC5/d;->e:LE5/c$a;
 
     goto :goto_1
 
     :cond_2
     if-ge p3, v1, :cond_3
 
-    iget-object v1, v0, LC5/c;->d:LC5/c$a;
+    iget-object v1, v0, LE5/c;->d:LE5/c$a;
 
     if-eq v1, v4, :cond_4
 
-    iput-object v4, v0, LC5/c;->d:LC5/c$a;
+    iput-object v4, v0, LE5/c;->d:LE5/c$a;
 
-    check-cast v5, LA5/c;
+    check-cast v5, LC5/d;
 
-    iput-object v4, v5, LA5/c;->e:LC5/c$a;
+    iput-object v4, v5, LC5/d;->e:LE5/c$a;
 
     goto :goto_1
 
     :cond_3
-    iget-object v1, v0, LC5/c;->d:LC5/c$a;
+    iget-object v1, v0, LE5/c;->d:LE5/c$a;
 
     if-eq v1, v3, :cond_4
 
-    iput-object v3, v0, LC5/c;->d:LC5/c$a;
+    iput-object v3, v0, LE5/c;->d:LE5/c$a;
 
-    check-cast v5, LA5/c;
+    check-cast v5, LC5/d;
 
-    iput-object v3, v5, LA5/c;->e:LC5/c$a;
+    iput-object v3, v5, LC5/d;->e:LE5/c$a;
 
     :cond_4
     :goto_1
-    iput v2, v0, LC5/c;->b:I
+    iput v2, v0, LE5/c;->b:I
 
-    iput p3, v0, LC5/c;->c:I
+    iput p3, v0, LE5/c;->c:I
 
     const/4 p3, 0x1
 
@@ -243,12 +243,12 @@
     goto :goto_2
 
     :cond_5
-    invoke-virtual {p1, p2}, LA5/a;->e(LC5/a;)V
+    invoke-virtual {p1, p2}, LC5/a;->i(LE5/a;)V
 
-    goto :goto_2
+    return-void
 
     :cond_6
-    invoke-virtual {p1, p2}, LA5/a;->e(LC5/a;)V
+    invoke-virtual {p1, p2}, LC5/a;->i(LE5/a;)V
 
     :cond_7
     :goto_2

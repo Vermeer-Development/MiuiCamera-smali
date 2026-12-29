@@ -22,26 +22,26 @@
         "Landroidx/lifecycle/CoroutineLiveData;",
         "T",
         "Landroidx/lifecycle/MediatorLiveData;",
-        "Lof/h;",
+        "Lrf/g;",
         "context",
         "",
         "timeoutInMs",
         "Lkotlin/Function2;",
         "Landroidx/lifecycle/LiveDataScope;",
-        "Lof/e;",
-        "Lkf/A;",
+        "Lrf/e;",
+        "Lnf/x;",
         "",
         "block",
         "<init>",
-        "(Lof/h;JLzf/p;)V",
+        "(Lrf/g;JLCf/p;)V",
         "Landroidx/lifecycle/LiveData;",
         "source",
-        "LSg/X;",
+        "LVg/V;",
         "emitSource$lifecycle_livedata_release",
-        "(Landroidx/lifecycle/LiveData;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/lifecycle/LiveData;Lrf/e;)Ljava/lang/Object;",
         "emitSource",
         "clearSource$lifecycle_livedata_release",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "clearSource",
         "onActive",
         "()V",
@@ -78,20 +78,20 @@
 
 
 # direct methods
-.method public constructor <init>(Lof/h;JLzf/p;)V
+.method public constructor <init>(Lrf/g;JLCf/p;)V
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/h;",
+            "Lrf/g;",
             "J",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Landroidx/lifecycle/LiveDataScope<",
             "TT;>;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;)V"
@@ -110,66 +110,64 @@
     invoke-direct {p0}, Landroidx/lifecycle/MediatorLiveData;-><init>()V
 
     .line 4
-    sget-object v0, LSg/n0$a;->a:LSg/n0$a;
+    sget-object v0, LVg/l0$a;->a:LVg/l0$a;
 
-    invoke-interface {p1, v0}, Lof/h;->get(Lof/h$b;)Lof/h$a;
+    invoke-interface {p1, v0}, Lrf/g;->get(Lrf/g$b;)Lrf/g$a;
 
     move-result-object v0
 
-    check-cast v0, LSg/n0;
+    check-cast v0, LVg/l0;
 
     .line 5
-    new-instance v1, LSg/D0;
+    new-instance v1, LVg/B0;
 
     .line 6
-    invoke-direct {v1, v0}, LSg/p0;-><init>(LSg/n0;)V
+    invoke-direct {v1, v0}, LVg/n0;-><init>(LVg/l0;)V
 
     .line 7
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
     .line 8
-    sget-object v0, LXg/o;->a:LTg/f;
+    sget-object v0, Lbh/o;->a:LWg/f;
 
     .line 9
-    invoke-virtual {v0}, LTg/f;->k()LTg/f;
+    invoke-virtual {v0}, LWg/f;->h()LWg/f;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lof/a;->plus(Lof/h;)Lof/h;
+    invoke-virtual {v0, p1}, Lrf/a;->plus(Lrf/g;)Lrf/g;
 
     move-result-object p1
 
-    invoke-interface {p1, v1}, Lof/h;->plus(Lof/h;)Lof/h;
+    invoke-interface {p1, v1}, Lrf/g;->plus(Lrf/g;)Lrf/g;
 
     move-result-object p1
 
-    invoke-static {p1}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {p1}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object v5
 
     .line 10
-    new-instance p1, Landroidx/lifecycle/BlockRunner;
+    new-instance v0, Landroidx/lifecycle/BlockRunner;
 
     new-instance v6, Landroidx/lifecycle/CoroutineLiveData$1;
 
     invoke-direct {v6, p0}, Landroidx/lifecycle/CoroutineLiveData$1;-><init>(Landroidx/lifecycle/CoroutineLiveData;)V
 
-    move-object v0, p1
-
     move-object v1, p0
-
-    move-object v2, p4
 
     move-wide v3, p2
 
-    invoke-direct/range {v0 .. v6}, Landroidx/lifecycle/BlockRunner;-><init>(Landroidx/lifecycle/CoroutineLiveData;Lzf/p;JLSg/E;Lzf/a;)V
+    move-object v2, p4
 
-    iput-object p1, p0, Landroidx/lifecycle/CoroutineLiveData;->blockRunner:Landroidx/lifecycle/BlockRunner;
+    invoke-direct/range {v0 .. v6}, Landroidx/lifecycle/BlockRunner;-><init>(Landroidx/lifecycle/CoroutineLiveData;LCf/p;JLVg/E;LCf/a;)V
+
+    iput-object v0, v1, Landroidx/lifecycle/CoroutineLiveData;->blockRunner:Landroidx/lifecycle/BlockRunner;
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lof/h;JLzf/p;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+.method public synthetic constructor <init>(Lrf/g;JLCf/p;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 0
 
     and-int/lit8 p6, p5, 0x1
@@ -177,7 +175,7 @@
     if-eqz p6, :cond_0
 
     .line 1
-    sget-object p1, Lof/i;->a:Lof/i;
+    sget-object p1, Lrf/h;->a:Lrf/h;
 
     :cond_0
     and-int/lit8 p5, p5, 0x2
@@ -188,7 +186,7 @@
 
     .line 2
     :cond_1
-    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/lifecycle/CoroutineLiveData;-><init>(Lof/h;JLzf/p;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/lifecycle/CoroutineLiveData;-><init>(Lrf/g;JLCf/p;)V
 
     return-void
 .end method
@@ -203,14 +201,14 @@
 
 
 # virtual methods
-.method public final clearSource$lifecycle_livedata_release(Lof/e;)Ljava/lang/Object;
+.method public final clearSource$lifecycle_livedata_release(Lrf/e;)Ljava/lang/Object;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -241,12 +239,12 @@
     :cond_0
     new-instance v0, Landroidx/lifecycle/CoroutineLiveData$clearSource$1;
 
-    invoke-direct {v0, p0, p1}, Landroidx/lifecycle/CoroutineLiveData$clearSource$1;-><init>(Landroidx/lifecycle/CoroutineLiveData;Lof/e;)V
+    invoke-direct {v0, p0, p1}, Landroidx/lifecycle/CoroutineLiveData$clearSource$1;-><init>(Landroidx/lifecycle/CoroutineLiveData;Lrf/e;)V
 
     :goto_0
     iget-object p1, v0, Landroidx/lifecycle/CoroutineLiveData$clearSource$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Landroidx/lifecycle/CoroutineLiveData$clearSource$1;->label:I
 
@@ -260,7 +258,7 @@
 
     check-cast p0, Landroidx/lifecycle/CoroutineLiveData;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
@@ -274,7 +272,7 @@
     throw p0
 
     :cond_2
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object p1, p0, Landroidx/lifecycle/CoroutineLiveData;->emittedSource:Landroidx/lifecycle/EmittedSource;
 
@@ -284,7 +282,7 @@
 
     iput v3, v0, Landroidx/lifecycle/CoroutineLiveData$clearSource$1;->label:I
 
-    invoke-virtual {p1, v0}, Landroidx/lifecycle/EmittedSource;->disposeNow(Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Landroidx/lifecycle/EmittedSource;->disposeNow(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -298,21 +296,21 @@
 
     iput-object p1, p0, Landroidx/lifecycle/CoroutineLiveData;->emittedSource:Landroidx/lifecycle/EmittedSource;
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method public final emitSource$lifecycle_livedata_release(Landroidx/lifecycle/LiveData;Lof/e;)Ljava/lang/Object;
+.method public final emitSource$lifecycle_livedata_release(Landroidx/lifecycle/LiveData;Lrf/e;)Ljava/lang/Object;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/lifecycle/LiveData<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "LSg/X;",
+            "LVg/V;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -343,12 +341,12 @@
     :cond_0
     new-instance v0, Landroidx/lifecycle/CoroutineLiveData$emitSource$1;
 
-    invoke-direct {v0, p0, p2}, Landroidx/lifecycle/CoroutineLiveData$emitSource$1;-><init>(Landroidx/lifecycle/CoroutineLiveData;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Landroidx/lifecycle/CoroutineLiveData$emitSource$1;-><init>(Landroidx/lifecycle/CoroutineLiveData;Lrf/e;)V
 
     :goto_0
     iget-object p2, v0, Landroidx/lifecycle/CoroutineLiveData$emitSource$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Landroidx/lifecycle/CoroutineLiveData$emitSource$1;->label:I
 
@@ -366,9 +364,9 @@
 
     check-cast p0, Landroidx/lifecycle/CoroutineLiveData;
 
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -390,12 +388,12 @@
 
     check-cast p0, Landroidx/lifecycle/CoroutineLiveData;
 
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
     :cond_3
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iput-object p0, v0, Landroidx/lifecycle/CoroutineLiveData$emitSource$1;->L$0:Ljava/lang/Object;
 
@@ -403,13 +401,13 @@
 
     iput v4, v0, Landroidx/lifecycle/CoroutineLiveData$emitSource$1;->label:I
 
-    invoke-virtual {p0, v0}, Landroidx/lifecycle/CoroutineLiveData;->clearSource$lifecycle_livedata_release(Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/lifecycle/CoroutineLiveData;->clearSource$lifecycle_livedata_release(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p2
 
     if-ne p2, v1, :cond_4
 
-    return-object v1
+    goto :goto_2
 
     :cond_4
     :goto_1
@@ -421,16 +419,17 @@
 
     iput v3, v0, Landroidx/lifecycle/CoroutineLiveData$emitSource$1;->label:I
 
-    invoke-static {p0, p1, v0}, Landroidx/lifecycle/CoroutineLiveDataKt;->addDisposableSource(Landroidx/lifecycle/MediatorLiveData;Landroidx/lifecycle/LiveData;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p1, v0}, Landroidx/lifecycle/CoroutineLiveDataKt;->addDisposableSource(Landroidx/lifecycle/MediatorLiveData;Landroidx/lifecycle/LiveData;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p2
 
     if-ne p2, v1, :cond_5
 
+    :goto_2
     return-object v1
 
     :cond_5
-    :goto_2
+    :goto_3
     check-cast p2, Landroidx/lifecycle/EmittedSource;
 
     iput-object p2, p0, Landroidx/lifecycle/CoroutineLiveData;->emittedSource:Landroidx/lifecycle/EmittedSource;

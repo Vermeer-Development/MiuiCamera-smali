@@ -27,16 +27,16 @@
         "task",
         "",
         "delayNanos",
-        "Lkf/A;",
+        "Lnf/x;",
         "schedule",
         "(Lokhttp3/internal/concurrent/Task;J)V",
         "Lkotlin/Function0;",
         "block",
-        "(Ljava/lang/String;JLzf/a;)V",
+        "(Ljava/lang/String;JLCf/a;)V",
         "",
         "cancelable",
         "execute",
-        "(Ljava/lang/String;JZLzf/a;)V",
+        "(Ljava/lang/String;JZLCf/a;)V",
         "Ljava/util/concurrent/CountDownLatch;",
         "idleLatch",
         "()Ljava/util/concurrent/CountDownLatch;",
@@ -117,7 +117,7 @@
 .method public constructor <init>(Lokhttp3/internal/concurrent/TaskRunner;Ljava/lang/String;)V
     .locals 1
 
-    const-string/jumbo v0, "taskRunner"
+    const-string v0, "taskRunner"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -140,7 +140,7 @@
     return-void
 .end method
 
-.method public static synthetic execute$default(Lokhttp3/internal/concurrent/TaskQueue;Ljava/lang/String;JZLzf/a;ILjava/lang/Object;)V
+.method public static synthetic execute$default(Lokhttp3/internal/concurrent/TaskQueue;Ljava/lang/String;JZLCf/a;ILjava/lang/Object;)V
     .locals 0
 
     and-int/lit8 p7, p6, 0x2
@@ -167,14 +167,14 @@
 
     new-instance p6, Lokhttp3/internal/concurrent/TaskQueue$execute$1;
 
-    invoke-direct {p6, p1, p4, p5}, Lokhttp3/internal/concurrent/TaskQueue$execute$1;-><init>(Ljava/lang/String;ZLzf/a;)V
+    invoke-direct {p6, p1, p4, p5}, Lokhttp3/internal/concurrent/TaskQueue$execute$1;-><init>(Ljava/lang/String;ZLCf/a;)V
 
     invoke-virtual {p0, p6, p2, p3}, Lokhttp3/internal/concurrent/TaskQueue;->schedule(Lokhttp3/internal/concurrent/Task;J)V
 
     return-void
 .end method
 
-.method public static synthetic schedule$default(Lokhttp3/internal/concurrent/TaskQueue;Ljava/lang/String;JLzf/a;ILjava/lang/Object;)V
+.method public static synthetic schedule$default(Lokhttp3/internal/concurrent/TaskQueue;Ljava/lang/String;JLCf/a;ILjava/lang/Object;)V
     .locals 0
 
     and-int/lit8 p5, p5, 0x2
@@ -196,7 +196,7 @@
     .line 3
     new-instance p5, Lokhttp3/internal/concurrent/TaskQueue$schedule$2;
 
-    invoke-direct {p5, p1, p4}, Lokhttp3/internal/concurrent/TaskQueue$schedule$2;-><init>(Ljava/lang/String;Lzf/a;)V
+    invoke-direct {p5, p1, p4}, Lokhttp3/internal/concurrent/TaskQueue$schedule$2;-><init>(Ljava/lang/String;LCf/a;)V
 
     invoke-virtual {p0, p5, p2, p3}, Lokhttp3/internal/concurrent/TaskQueue;->schedule(Lokhttp3/internal/concurrent/Task;J)V
 
@@ -297,7 +297,7 @@
 
     :cond_2
     :goto_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -396,7 +396,7 @@
     :cond_2
     if-gez v3, :cond_3
 
-    goto :goto_1
+    return v2
 
     :cond_3
     move v0, v3
@@ -404,19 +404,18 @@
     goto :goto_0
 
     :cond_4
-    :goto_1
     return v2
 .end method
 
-.method public final execute(Ljava/lang/String;JZLzf/a;)V
+.method public final execute(Ljava/lang/String;JZLCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
             "JZ",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -431,7 +430,7 @@
 
     new-instance v0, Lokhttp3/internal/concurrent/TaskQueue$execute$1;
 
-    invoke-direct {v0, p1, p4, p5}, Lokhttp3/internal/concurrent/TaskQueue$execute$1;-><init>(Ljava/lang/String;ZLzf/a;)V
+    invoke-direct {v0, p1, p4, p5}, Lokhttp3/internal/concurrent/TaskQueue$execute$1;-><init>(Ljava/lang/String;ZLCf/a;)V
 
     invoke-virtual {p0, v0, p2, p3}, Lokhttp3/internal/concurrent/TaskQueue;->schedule(Lokhttp3/internal/concurrent/Task;J)V
 
@@ -500,7 +499,7 @@
 
     check-cast p0, Ljava/lang/Iterable;
 
-    invoke-static {p0}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {p0}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object p0
     :try_end_0
@@ -673,14 +672,14 @@
     throw p0
 .end method
 
-.method public final schedule(Ljava/lang/String;JLzf/a;)V
+.method public final schedule(Ljava/lang/String;JLCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
             "J",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/Long;",
             ">;)V"
         }
@@ -697,7 +696,7 @@
     .line 14
     new-instance v0, Lokhttp3/internal/concurrent/TaskQueue$schedule$2;
 
-    invoke-direct {v0, p1, p4}, Lokhttp3/internal/concurrent/TaskQueue$schedule$2;-><init>(Ljava/lang/String;Lzf/a;)V
+    invoke-direct {v0, p1, p4}, Lokhttp3/internal/concurrent/TaskQueue$schedule$2;-><init>(Ljava/lang/String;LCf/a;)V
 
     invoke-virtual {p0, v0, p2, p3}, Lokhttp3/internal/concurrent/TaskQueue;->schedule(Lokhttp3/internal/concurrent/Task;J)V
 
@@ -707,7 +706,7 @@
 .method public final schedule(Lokhttp3/internal/concurrent/Task;J)V
     .locals 2
 
-    const-string/jumbo v0, "task"
+    const-string v0, "task"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -816,7 +815,7 @@
 
     .line 12
     :cond_4
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -834,7 +833,7 @@
 .method public final scheduleAndDecide$okhttp(Lokhttp3/internal/concurrent/Task;JZ)Z
     .locals 9
 
-    const-string/jumbo v0, "task"
+    const-string v0, "task"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1005,7 +1004,9 @@
 
     if-nez v2, :cond_8
 
-    const/4 v5, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_8
     return v5
@@ -1115,7 +1116,7 @@
 
     :cond_2
     :goto_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

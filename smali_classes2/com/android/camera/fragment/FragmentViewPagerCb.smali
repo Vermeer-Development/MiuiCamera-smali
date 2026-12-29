@@ -56,7 +56,7 @@
 
     const-string v0, "onPageSelected, position : "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 

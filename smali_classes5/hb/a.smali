@@ -1,76 +1,127 @@
-.class public final synthetic Lhb/a;
-.super Ljava/lang/Object;
+.class public final Lhb/a;
+.super Le1/a;
 .source "SourceFile"
 
-# interfaces
-.implements Lio/reactivex/functions/Function;
 
+# virtual methods
+.method public final C(Lb6/c;)Z
+    .locals 4
 
-# instance fields
-.field public final synthetic a:I
+    const/4 p0, 0x0
 
-.field public final synthetic b:Ljava/lang/Object;
+    if-eqz p1, :cond_3
 
+    iget-object v0, p1, Lb6/c;->l4:Ljava/lang/Boolean;
 
-# direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+    const/4 v1, 0x1
+
+    if-nez v0, :cond_2
+
+    sget-object v0, Lp6/h;->p3:Lp6/K;
+
+    sget-boolean v2, LI7/d;->j:Z
+
+    if-eqz v2, :cond_1
+
+    invoke-virtual {v0}, Lp6/K;->b()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p1, v2}, Lb6/c;->B0(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    const v2, 0xbabe
+
+    iget-object v3, p1, Lb6/c;->d:Landroid/hardware/camera2/CameraCharacteristics;
+
+    invoke-static {v3, v0, v2}, Lp6/L;->g(Landroid/hardware/camera2/CameraCharacteristics;Lp6/K;I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Integer;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    and-int/lit8 v0, v0, 0x4
+
+    if-eqz v0, :cond_0
+
+    move v0, v1
+
+    goto :goto_0
+
+    :cond_0
+    move v0, p0
+
+    :goto_0
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    iput-object v0, p1, Lb6/c;->l4:Ljava/lang/Boolean;
+
+    goto :goto_1
+
+    :cond_1
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    iput-object v0, p1, Lb6/c;->l4:Ljava/lang/Boolean;
+
+    :cond_2
+    :goto_1
+    iget-object p1, p1, Lb6/c;->l4:Ljava/lang/Boolean;
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_3
+
+    return v1
+
+    :cond_3
+    return p0
+.end method
+
+.method public final e(Lu3/k;)V
     .locals 0
 
-    iput p2, p0, Lhb/a;->a:I
+    invoke-super {p0, p1}, Le1/d;->e(Lu3/k;)V
 
-    iput-object p1, p0, Lhb/a;->b:Ljava/lang/Object;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0, p1}, Le1/d;->t(Lu3/k;)V
 
     return-void
 .end method
 
+.method public final getModuleId()I
+    .locals 0
 
-# virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+    const/16 p0, 0xba
 
-    iget v0, p0, Lhb/a;->a:I
+    return p0
+.end method
 
-    packed-switch v0, :pswitch_data_0
+.method public final m()Ljava/lang/String;
+    .locals 0
 
-    check-cast p1, Lnc/b;
-
-    iget-object p0, p0, Lhb/a;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/xiaomi/mimoji/gif/FragmentGifEdit;
-
-    iget-object p0, p0, Lcom/xiaomi/mimoji/gif/FragmentGifEdit;->j:Lcom/xiaomi/mimoji/gif/GifEditLayout;
-
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/gif/GifEditLayout;->getResult()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
-
-    move-result-object p0
+    const-string p0, "DocModuleDevice"
 
     return-object p0
+.end method
 
-    :pswitch_0
-    const-string v0, "p0"
+.method public final r(Lu3/k;)V
+    .locals 0
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-super {p0, p1}, Le1/a;->r(Lu3/k;)V
 
-    iget-object p0, p0, Lhb/a;->b:Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Le1/a;->I(Lu3/k;)V
 
-    check-cast p0, Lhb/c$b;
-
-    invoke-virtual {p0, p1}, Lhb/c$b;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Lhb/c$a;
-
-    return-object p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

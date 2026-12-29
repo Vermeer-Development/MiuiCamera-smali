@@ -75,7 +75,7 @@
 
     iput p1, p0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p1
 
@@ -127,13 +127,12 @@
 
     iput p1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    goto :goto_2
+    return-void
 
     :cond_3
     iput p1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
 
     iput v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    :goto_2
     return-void
 .end method

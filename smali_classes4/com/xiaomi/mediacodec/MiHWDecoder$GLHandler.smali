@@ -43,7 +43,7 @@
 
 # virtual methods
 .method public handleMessage(Landroid/os/Message;)V
-    .locals 12
+    .locals 11
 
     iget v0, p1, Landroid/os/Message;->what:I
 
@@ -106,7 +106,7 @@
 
     invoke-virtual/range {v2 .. v8}, Lcom/xiaomi/mediacodec/MiHWDecoder;->onAudioFrameJni(J[BIJ)V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_1
     iget-object p1, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -133,7 +133,7 @@
 
     invoke-virtual {p0, v1, v2, v0, p1}, Lcom/xiaomi/mediacodec/MiHWDecoder;->onAudioFormatJni(JII)V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_2
     iget-object p1, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
@@ -259,7 +259,7 @@
 
     invoke-static {p0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_6
     iget-object p1, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
@@ -350,21 +350,21 @@
 
     invoke-static {p1}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
 
-    move-result-object p1
+    move-result-object v10
 
-    iget-object v0, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
+    iget-object p1, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
 
-    invoke-static {v0}, Lcom/xiaomi/mediacodec/MiHWDecoder;->access$300(Lcom/xiaomi/mediacodec/MiHWDecoder;)I
+    invoke-static {p1}, Lcom/xiaomi/mediacodec/MiHWDecoder;->access$300(Lcom/xiaomi/mediacodec/MiHWDecoder;)I
 
-    move-result v0
+    move-result p1
 
-    const v11, 0x8d40
+    const v0, 0x8d40
 
-    invoke-static {v11, v0}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
+    invoke-static {v0, p1}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
 
-    sget-object v0, Ljava/nio/ByteOrder;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
+    sget-object p1, Ljava/nio/ByteOrder;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
 
-    invoke-virtual {p1, v0}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
+    invoke-virtual {v10, p1}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
 
     sget v6, Lcom/xiaomi/mediacodec/GlUtil;->mWidht:I
 
@@ -378,35 +378,33 @@
 
     const/4 v5, 0x0
 
-    move-object v10, p1
-
     invoke-static/range {v4 .. v10}, Landroid/opengl/GLES20;->glReadPixels(IIIIIILjava/nio/Buffer;)V
 
-    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
+    invoke-virtual {v10}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    sget v0, Lcom/xiaomi/mediacodec/GlUtil;->mWidht:I
+    sget p1, Lcom/xiaomi/mediacodec/GlUtil;->mWidht:I
 
     sget v4, Lcom/xiaomi/mediacodec/GlUtil;->mHeight:I
 
     sget-object v5, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
 
-    invoke-static {v0, v4, v5}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+    invoke-static {p1, v4, v5}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-virtual {v0, p1}, Landroid/graphics/Bitmap;->copyPixelsFromBuffer(Ljava/nio/Buffer;)V
+    invoke-virtual {p1, v10}, Landroid/graphics/Bitmap;->copyPixelsFromBuffer(Ljava/nio/Buffer;)V
 
-    invoke-static {v11, v1}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
+    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glBindFramebuffer(II)V
 
-    iget-object p1, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
 
-    invoke-static {p1}, Lcom/xiaomi/mediacodec/MiHWDecoder;->access$908(Lcom/xiaomi/mediacodec/MiHWDecoder;)I
+    invoke-static {v0}, Lcom/xiaomi/mediacodec/MiHWDecoder;->access$908(Lcom/xiaomi/mediacodec/MiHWDecoder;)I
 
-    new-instance p1, Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "kkk"
 
-    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     iget-object v1, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
 
@@ -414,19 +412,19 @@
 
     move-result v1
 
-    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     const-string v1, ".jpeg"
 
-    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object v0
 
     const-string v1, "/sdcard/kk"
 
-    invoke-static {v0, v1, p1}, Lcom/xiaomi/mediacodec/GlUtil;->saveFile(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;)Ljava/io/File;
+    invoke-static {p1, v1, v0}, Lcom/xiaomi/mediacodec/GlUtil;->saveFile(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;)Ljava/io/File;
 
     :cond_7
     iget-object p1, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
@@ -457,7 +455,7 @@
 
     cmp-long p1, v2, v6
 
-    if-ltz p1, :cond_9
+    if-ltz p1, :cond_a
 
     :cond_8
     iget-object p1, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
@@ -468,7 +466,7 @@
 
     cmp-long p1, v6, v4
 
-    if-eqz p1, :cond_a
+    if-eqz p1, :cond_9
 
     iget-object p1, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
 
@@ -480,11 +478,14 @@
 
     cmp-long p1, v2, v4
 
-    if-gtz p1, :cond_9
+    if-gtz p1, :cond_a
+
+    :cond_9
+    move-wide v4, v0
 
     goto :goto_0
 
-    :cond_9
+    :cond_a
     iget-object p0, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
 
     invoke-virtual {p0}, Lcom/xiaomi/mediacodec/MiHWDecoder;->getPlayer()Lcom/xiaomi/mediacodec/MoviePlayer;
@@ -493,15 +494,16 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/mediacodec/MoviePlayer;->getOneFrame()V
 
-    goto/16 :goto_2
+    return-void
 
-    :cond_a
     :goto_0
-    iget-object p1, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
 
-    invoke-static {p1}, Lcom/xiaomi/mediacodec/MiHWDecoder;->access$1300(Lcom/xiaomi/mediacodec/MiHWDecoder;)J
+    move-wide v6, v2
 
-    move-result-wide v4
+    invoke-static {v0}, Lcom/xiaomi/mediacodec/MiHWDecoder;->access$1300(Lcom/xiaomi/mediacodec/MiHWDecoder;)J
+
+    move-result-wide v1
 
     iget-object p0, p0, Lcom/xiaomi/mediacodec/MiHWDecoder$GLHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWDecoder;
 
@@ -511,29 +513,19 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/mediacodec/OriginalRenderDrawer;->getOutputTextureId()I
 
-    move-result p0
+    move-result v3
 
-    sget v6, Lcom/xiaomi/mediacodec/GlUtil;->mWidht:I
+    move-wide p0, v4
 
-    sget v7, Lcom/xiaomi/mediacodec/GlUtil;->mHeight:I
+    sget v4, Lcom/xiaomi/mediacodec/GlUtil;->mWidht:I
 
-    div-long v8, v2, v0
+    sget v5, Lcom/xiaomi/mediacodec/GlUtil;->mHeight:I
 
-    move-object v0, p1
-
-    move-wide v1, v4
-
-    move v3, p0
-
-    move v4, v6
-
-    move v5, v7
-
-    move-wide v6, v8
+    div-long/2addr v6, p0
 
     invoke-virtual/range {v0 .. v7}, Lcom/xiaomi/mediacodec/MiHWDecoder;->onVideoFrameJni(JIIIJ)V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_b
     new-instance p1, Ljava/lang/StringBuilder;
@@ -590,7 +582,9 @@
     goto :goto_1
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
 

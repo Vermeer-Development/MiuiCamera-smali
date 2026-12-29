@@ -126,7 +126,7 @@
 
     if-nez v1, :cond_0
 
-    return-object p1
+    goto :goto_0
 
     :cond_0
     new-instance v1, Lcom/google/common/reflect/TypeResolver;
@@ -147,6 +147,7 @@
 
     if-eqz p0, :cond_1
 
+    :goto_0
     return-object p1
 
     :cond_1
@@ -248,7 +249,7 @@
     :cond_0
     new-instance p0, Lcom/google/common/reflect/TypeResolver$TypeTable;
 
-    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->build()Lcom/google/common/collect/ImmutableMap;
+    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->buildOrThrow()Lcom/google/common/collect/ImmutableMap;
 
     move-result-object p1
 

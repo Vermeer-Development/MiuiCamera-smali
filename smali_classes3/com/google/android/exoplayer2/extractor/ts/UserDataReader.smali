@@ -61,7 +61,7 @@
 
     if-ge v0, v1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readInt()I
@@ -93,6 +93,7 @@
     invoke-static {p1, p2, p3, p0}, Lcom/google/android/exoplayer2/extractor/CeaUtil;->consumeCcData(JLcom/google/android/exoplayer2/util/ParsableByteArray;[Lcom/google/android/exoplayer2/extractor/TrackOutput;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 

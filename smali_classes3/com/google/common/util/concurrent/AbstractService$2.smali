@@ -60,7 +60,7 @@
 .method public toString()Ljava/lang/String;
     .locals 0
 
-    const-string/jumbo p0, "running()"
+    const-string p0, "running()"
 
     return-object p0
 .end method

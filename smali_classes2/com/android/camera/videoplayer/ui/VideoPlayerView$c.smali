@@ -49,12 +49,12 @@
 
     const-string v3, ">> run, onVideoSizeAvailable"
 
-    invoke-static {v2, v3}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v2, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView$c;->a:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
-    iget-object v2, v2, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v2, v2, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     monitor-enter v2
 
@@ -71,7 +71,7 @@
 
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView$c;->a:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
-    iget-object v0, v0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v0, v0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -79,7 +79,7 @@
 
     move-result-object v0
 
-    invoke-static {v3, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -92,7 +92,7 @@
     :goto_0
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView$c;->a:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
-    iget-object v3, v0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v3, v0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     invoke-virtual {v0}, Lcom/android/camera/videoplayer/ui/b;->getContentHeight()Ljava/lang/Integer;
 
@@ -110,13 +110,13 @@
 
     invoke-direct {v5, v0, v4}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    iput-object v5, v3, Ly5/b;->a:Landroid/util/Pair;
+    iput-object v5, v3, LA5/b;->a:Landroid/util/Pair;
 
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView$c;->a:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
-    iget-object v0, v0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v0, v0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
-    invoke-virtual {v0}, Ly5/b;->a()Z
+    invoke-virtual {v0}, LA5/b;->a()Z
 
     move-result v0
 
@@ -130,42 +130,35 @@
 
     const-string v3, "run, onVideoSizeAvailable, notifyAll"
 
-    invoke-static {v0, v3}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v3}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
     iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView$c;->a:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
-    iget-object v0, v0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:Ly5/b;
+    iget-object v0, v0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->t:LA5/b;
 
     invoke-virtual {v0}, Ljava/lang/Object;->notifyAll()V
 
     :cond_3
     if-eqz v1, :cond_4
 
-    iget-object v0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView$c;->a:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
+    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView$c;->a:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
-    iget-object v0, v0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->m:Ljava/lang/String;
+    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->m:Ljava/lang/String;
 
-    const-string v1, "<< run, onVideoSizeAvailable"
+    const-string v0, "<< run, onVideoSizeAvailable"
 
-    invoke-static {v0, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_4
     monitor-exit v2
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    iget-object p0, p0, Lcom/android/camera/videoplayer/ui/VideoPlayerView$c;->a:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     return-void
 
     :goto_1
-    :try_start_1
     monitor-exit v2
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     throw p0
 .end method

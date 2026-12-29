@@ -51,9 +51,6 @@
             ">;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 
@@ -80,13 +77,13 @@
 
     const-class v3, Ljava/util/Set;
 
-    const-string/jumbo v4, "seenExceptions"
+    const-string v4, "seenExceptions"
 
     invoke-static {v0, v3, v4}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     move-result-object v3
 
-    const-string/jumbo v4, "remaining"
+    const-string v4, "remaining"
 
     invoke-static {v0, v4}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
 
@@ -94,11 +91,12 @@
 
     invoke-direct {v2, v3, v0}, Lcom/google/common/util/concurrent/AggregateFutureState$SafeAtomicHelper;-><init>(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;)V
     :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Error; {:try_start_0 .. :try_end_0} :catch_0
 
     goto :goto_0
 
-    :catchall_0
+    :catch_0
     move-exception v0
 
     new-instance v2, Lcom/google/common/util/concurrent/AggregateFutureState$SynchronizedAtomicHelper;
@@ -232,9 +230,9 @@
 
     invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-object v0, p0
+    check-cast p0, Ljava/util/Set;
 
-    check-cast v0, Ljava/util/Set;
+    return-object p0
 
     :cond_0
     return-object v0

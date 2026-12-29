@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/A1;
+.implements LX3/A1;
 
 
 # annotations
@@ -81,7 +81,7 @@
     return-void
 .end method
 
-.method public static synthetic Pd(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
+.method public static synthetic Rd(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -89,7 +89,7 @@
     return-object p0
 .end method
 
-.method public static synthetic Wc(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
+.method public static synthetic id(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -97,7 +97,7 @@
     return-object p0
 .end method
 
-.method public static synthetic fe(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
+.method public static synthetic je(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -105,7 +105,7 @@
     return-object p0
 .end method
 
-.method public static me(Landroid/view/View;)V
+.method public static qe(Landroid/view/View;)V
     .locals 1
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -119,12 +119,12 @@
     return-void
 
     :cond_0
-    invoke-static {p0}, LO/a;->d(Landroid/view/View;)V
+    invoke-static {p0}, LQ/a;->d(Landroid/view/View;)V
 
     return-void
 .end method
 
-.method public static synthetic vd(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
+.method public static synthetic yd(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -134,7 +134,7 @@
 
 
 # virtual methods
-.method public final Ce(Z)V
+.method public final Ge(Z)V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->g:Landroid/view/ViewGroup;
@@ -194,7 +194,7 @@
 
     iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->topMargin:I
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
@@ -228,26 +228,26 @@
     return-void
 .end method
 
-.method public final Fe()V
+.method public final Je()V
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->d:Landroid/widget/TextView;
 
-    invoke-static {v0}, LO/b;->e(Landroid/view/View;)V
+    invoke-static {v0}, LQ/b;->e(Landroid/view/View;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->e:Landroid/widget/TextView;
 
-    invoke-static {v0}, LO/b;->e(Landroid/view/View;)V
+    invoke-static {v0}, LQ/b;->e(Landroid/view/View;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->f:Landroid/widget/TextView;
 
-    invoke-static {v0}, LO/b;->e(Landroid/view/View;)V
+    invoke-static {v0}, LQ/b;->e(Landroid/view/View;)V
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->A:Z
 
     if-eqz v0, :cond_0
 
-    sget-boolean v0, Ls0/e;->n:Z
+    sget-boolean v0, Lu0/d;->n:Z
 
     iget-object v1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->a:Lcom/android/camera/wideselfie/DrawImageView;
 
@@ -255,15 +255,15 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->d:Landroid/widget/TextView;
 
-    invoke-static {v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->me(Landroid/view/View;)V
+    invoke-static {v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->qe(Landroid/view/View;)V
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->Ce(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->Ge(Z)V
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->oe(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->se(Z)V
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->re(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->ve(Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->isLandScape()Z
@@ -296,7 +296,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->e:Landroid/widget/TextView;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->me(Landroid/view/View;)V
+    invoke-static {v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->qe(Landroid/view/View;)V
 
     goto :goto_0
 
@@ -309,17 +309,17 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->f:Landroid/widget/TextView;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->me(Landroid/view/View;)V
+    invoke-static {v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->qe(Landroid/view/View;)V
 
     :cond_2
     :goto_0
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->Ce(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->Ge(Z)V
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->oe(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->se(Z)V
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->re(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->ve(Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -336,19 +336,65 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->d:Landroid/widget/TextView;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->me(Landroid/view/View;)V
+    invoke-static {v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->qe(Landroid/view/View;)V
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->Ce(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->Ge(Z)V
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->oe(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->se(Z)V
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->re(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->ve(Z)V
 
-    :goto_1
     return-void
 .end method
 
-.method public final a6()V
+.method public final a9(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
+    .locals 3
+    .param p1    # Landroid/graphics/Bitmap;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/UiThread;
+    .end annotation
+
+    if-eqz p1, :cond_0
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->k:Z
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->b:Landroid/widget/RelativeLayout;
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->b:Landroid/widget/RelativeLayout;
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const-string/jumbo v2, "updatePreviewBitmap: set stillPreviewLayout gone"
+
+    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_0
+    iget-object p0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->a:Lcom/android/camera/wideselfie/DrawImageView;
+
+    invoke-virtual {p0, p1, p2, p3}, Lcom/android/camera/wideselfie/DrawImageView;->a(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
+
+    return-void
+.end method
+
+.method public final c6()V
     .locals 5
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -381,7 +427,7 @@
 
     move-result-object v3
 
-    invoke-static {v3}, Ls0/e;->f(Landroid/app/Activity;)I
+    invoke-static {v3}, Lu0/d;->f(Landroid/app/Activity;)I
 
     move-result v3
 
@@ -443,53 +489,6 @@
     return-void
 .end method
 
-.method public final f9(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
-    .locals 3
-    .param p1    # Landroid/graphics/Bitmap;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
-    .annotation build Landroidx/annotation/UiThread;
-    .end annotation
-
-    if-eqz p1, :cond_0
-
-    iget-boolean v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->k:Z
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->b:Landroid/widget/RelativeLayout;
-
-    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->b:Landroid/widget/RelativeLayout;
-
-    const/16 v1, 0x8
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const/4 v1, 0x0
-
-    new-array v1, v1, [Ljava/lang/Object;
-
-    const-string/jumbo v2, "updatePreviewBitmap: set stillPreviewLayout gone"
-
-    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_0
-    iget-object p0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->a:Lcom/android/camera/wideselfie/DrawImageView;
-
-    invoke-virtual {p0, p1, p2, p3}, Lcom/android/camera/wideselfie/DrawImageView;->a(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
-
-    return-void
-.end method
-
 .method public final getFragmentId()I
     .locals 0
 
@@ -525,21 +524,21 @@
 
     check-cast v0, Lcom/android/camera/Camera;
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->R()LA/L2;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->S()LC/o2;
 
     move-result-object v0
 
-    iget v1, v0, LA/L2;->a:I
+    iget v1, v0, LC/o2;->a:I
 
-    iget v2, v0, LA/L2;->b:I
+    iget v2, v0, LC/o2;->b:I
 
     invoke-static {v1, v2}, Ljava/lang/Math;->min(II)I
 
     move-result v1
 
-    iget v2, v0, LA/L2;->a:I
+    iget v2, v0, LC/o2;->a:I
 
-    iget v0, v0, LA/L2;->b:I
+    iget v0, v0, LC/o2;->b:I
 
     invoke-static {v2, v0}, Ljava/lang/Math;->max(II)I
 
@@ -763,11 +762,11 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->c:Lcom/android/camera/ui/GLTextureView;
 
-    new-instance v0, LA/m3;
+    new-instance v0, LJ1/e;
 
-    const/4 v2, 0x5
+    const/4 v2, 0x4
 
-    invoke-direct {v0, p0, v2}, LA/m3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v2}, LJ1/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Lcom/android/camera/ui/GLTextureView;->setEGLShareContextGetter(Lcom/android/camera/ui/GLTextureView$g;)V
 
@@ -782,9 +781,9 @@
     invoke-virtual {p1, v1}, Lcom/android/camera/ui/GLTextureView;->setRenderMode(I)V
 
     :cond_0
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->Ce(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->Ge(Z)V
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->oe(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/FragmentWideSelfie;->se(Z)V
 
     return-void
 .end method
@@ -806,7 +805,7 @@
 
     new-array v1, v0, [Ljava/lang/Object;
 
-    const-string/jumbo v2, "showSmallPreview"
+    const-string v2, "showSmallPreview"
 
     invoke-static {p1, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -818,9 +817,9 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->C:Lcom/android/camera/fragment/FragmentWideSelfie$b;
 
-    iget-object p1, p1, Lcom/android/camera/fragment/FragmentWideSelfie$b;->d:Lp6/h;
+    iget-object p1, p1, Lcom/android/camera/fragment/FragmentWideSelfie$b;->d:Lr6/h;
 
-    iput v1, p1, Lp6/h;->b:I
+    iput v1, p1, Lr6/h;->b:I
 
     iget-object p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->c:Lcom/android/camera/ui/GLTextureView;
 
@@ -863,7 +862,7 @@
 
     iget p1, p1, Landroid/view/ViewGroup$LayoutParams;->width:I
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     iget-object p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->c:Lcom/android/camera/ui/GLTextureView;
 
@@ -873,12 +872,17 @@
 
     iget p1, p1, Landroid/view/ViewGroup$LayoutParams;->height:I
 
-    if-nez p1, :cond_1
+    if-nez p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentWideSelfie;->initPreviewLayout()V
+    return-void
 
     :cond_1
+    :goto_0
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentWideSelfie;->initPreviewLayout()V
+
     return-void
 .end method
 
@@ -911,7 +915,7 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentWideSelfie;->Fe()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentWideSelfie;->Je()V
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->c:Lcom/android/camera/ui/GLTextureView;
 
@@ -919,7 +923,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->d:Landroid/widget/TextView;
 
-    const v1, 0x7f141240
+    const v1, 0x7f1413d1
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
 
@@ -951,98 +955,6 @@
     return-void
 .end method
 
-.method public final oe(Z)V
-    .locals 3
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->a:Lcom/android/camera/wideselfie/DrawImageView;
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/widget/RelativeLayout$LayoutParams;
-
-    if-eqz p1, :cond_2
-
-    iget-boolean p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->A:Z
-
-    if-eqz p1, :cond_1
-
-    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->x:I
-
-    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->width:I
-
-    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->w:I
-
-    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->height:I
-
-    goto :goto_0
-
-    :cond_1
-    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->w:I
-
-    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->width:I
-
-    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->x:I
-
-    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->height:I
-
-    :goto_0
-    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->y:I
-
-    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->topMargin:I
-
-    goto :goto_1
-
-    :cond_2
-    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->s:I
-
-    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->width:I
-
-    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->t:I
-
-    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->height:I
-
-    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->u:I
-
-    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->topMargin:I
-
-    :goto_1
-    invoke-static {}, Ls0/b;->U()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_3
-
-    iget p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->topMargin:I
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v1
-
-    const v2, 0x7f071677
-
-    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v1
-
-    add-int/2addr v1, p1
-
-    iput v1, v0, Landroid/widget/RelativeLayout$LayoutParams;->topMargin:I
-
-    :cond_3
-    iget-object p0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->a:Lcom/android/camera/wideselfie/DrawImageView;
-
-    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
-
-    return-void
-.end method
-
 .method public final onCreate(Landroid/os/Bundle;)V
     .locals 1
     .param p1    # Landroid/os/Bundle;
@@ -1056,7 +968,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, LT5/b;->a(Landroid/content/Context;)LT5/b;
+    invoke-static {p1}, LV5/b;->a(Landroid/content/Context;)LV5/b;
 
     move-result-object p1
 
@@ -1064,57 +976,57 @@
 
     move-result-object v0
 
-    invoke-virtual {p1, v0}, LT5/b;->b(Landroid/content/Context;)V
+    invoke-virtual {p1, v0}, LV5/b;->b(Landroid/content/Context;)V
 
-    iget v0, p1, LT5/b;->a:I
+    iget v0, p1, LV5/b;->a:I
 
     iput v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->l:I
 
-    iget v0, p1, LT5/b;->b:I
+    iget v0, p1, LV5/b;->b:I
 
     iput v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->m:I
 
-    iget v0, p1, LT5/b;->c:I
+    iget v0, p1, LV5/b;->c:I
 
     iput v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->n:I
 
-    iget v0, p1, LT5/b;->d:I
+    iget v0, p1, LV5/b;->d:I
 
     iput v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->o:I
 
-    iget v0, p1, LT5/b;->e:I
+    iget v0, p1, LV5/b;->e:I
 
     iput v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->p:I
 
-    iget v0, p1, LT5/b;->f:I
+    iget v0, p1, LV5/b;->f:I
 
     iput v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->q:I
 
-    iget v0, p1, LT5/b;->g:I
+    iget v0, p1, LV5/b;->g:I
 
     iput v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->r:I
 
-    iget v0, p1, LT5/b;->h:I
+    iget v0, p1, LV5/b;->h:I
 
     iput v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->s:I
 
-    iget v0, p1, LT5/b;->i:I
+    iget v0, p1, LV5/b;->i:I
 
     iput v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->t:I
 
-    iget v0, p1, LT5/b;->j:I
+    iget v0, p1, LV5/b;->j:I
 
     iput v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->u:I
 
-    iget v0, p1, LT5/b;->k:I
+    iget v0, p1, LV5/b;->k:I
 
     iput v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->w:I
 
-    iget v0, p1, LT5/b;->l:I
+    iget v0, p1, LV5/b;->l:I
 
     iput v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->x:I
 
-    iget p1, p1, LT5/b;->m:I
+    iget p1, p1, LV5/b;->m:I
 
     iput p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->y:I
 
@@ -1217,12 +1129,335 @@
     return-void
 
     :cond_1
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentWideSelfie;->Fe()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentWideSelfie;->Je()V
 
     return-void
 .end method
 
-.method public final re(Z)V
+.method public final register(LU3/f;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
+
+    const-class v0, LX3/A1;
+
+    check-cast p1, LU3/g;
+
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
+
+    return-void
+.end method
+
+.method public final requestRender()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->b:Landroid/widget/RelativeLayout;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Landroid/view/View;->isShown()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->c:Lcom/android/camera/ui/GLTextureView;
+
+    invoke-virtual {p0}, Lcom/android/camera/ui/GLTextureView;->d()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final se(Z)V
+    .locals 3
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->a:Lcom/android/camera/wideselfie/DrawImageView;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/RelativeLayout$LayoutParams;
+
+    if-eqz p1, :cond_2
+
+    iget-boolean p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->A:Z
+
+    if-eqz p1, :cond_1
+
+    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->x:I
+
+    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->width:I
+
+    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->w:I
+
+    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->height:I
+
+    goto :goto_0
+
+    :cond_1
+    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->w:I
+
+    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->width:I
+
+    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->x:I
+
+    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->height:I
+
+    :goto_0
+    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->y:I
+
+    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->topMargin:I
+
+    goto :goto_1
+
+    :cond_2
+    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->s:I
+
+    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->width:I
+
+    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->t:I
+
+    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->height:I
+
+    iget p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->u:I
+
+    iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->topMargin:I
+
+    :goto_1
+    invoke-static {}, Lu0/b;->U()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_3
+
+    iget p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->topMargin:I
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    const v2, 0x7f071677
+
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v1
+
+    add-int/2addr v1, p1
+
+    iput v1, v0, Landroid/widget/RelativeLayout$LayoutParams;->topMargin:I
+
+    :cond_3
+    iget-object p0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->a:Lcom/android/camera/wideselfie/DrawImageView;
+
+    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+
+    return-void
+.end method
+
+.method public final sg(I)V
+    .locals 3
+    .param p1    # I
+        .annotation build Landroidx/annotation/StringRes;
+        .end annotation
+    .end param
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->d:Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(I)V
+
+    const v0, 0x7f1413d7
+
+    const v1, 0x7f1413d6
+
+    if-ne p1, v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    if-ne p1, v0, :cond_1
+
+    move v0, v1
+
+    goto :goto_0
+
+    :cond_1
+    move v0, p1
+
+    :goto_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Landroid/content/res/Resources;->getText(I)Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->f:Landroid/widget/TextView;
+
+    invoke-virtual {v1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    const/4 v2, 0x1
+
+    if-nez v1, :cond_2
+
+    iget-object v1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->f:Landroid/widget/TextView;
+
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->f:Landroid/widget/TextView;
+
+    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setSelected(Z)V
+
+    :cond_2
+    const v0, 0x7f1413d4
+
+    const v1, 0x7f1413d5
+
+    if-ne p1, v1, :cond_3
+
+    move p1, v0
+
+    goto :goto_1
+
+    :cond_3
+    if-ne p1, v0, :cond_4
+
+    move p1, v1
+
+    :cond_4
+    :goto_1
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getText(I)Ljava/lang/CharSequence;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->e:Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    invoke-static {p1, v0}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_5
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->e:Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->e:Landroid/widget/TextView;
+
+    invoke-virtual {p0, v2}, Landroid/widget/TextView;->setSelected(Z)V
+
+    :cond_5
+    return-void
+.end method
+
+.method public final unRegister(LU3/f;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
+
+    const-class v0, LX3/A1;
+
+    check-cast p1, LU3/g;
+
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
+
+    return-void
+.end method
+
+.method public final updateView(Landroid/view/View;Landroid/os/Bundle;)V
+    .locals 0
+    .param p2    # Landroid/os/Bundle;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
+
+    invoke-static {}, Lu0/b;->U()Z
+
+    move-result p1
+
+    if-nez p1, :cond_1
+
+    invoke-static {}, Lu0/b;->N()Z
+
+    move-result p1
+
+    if-nez p1, :cond_1
+
+    invoke-static {}, Lu0/b;->P()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const/4 p1, 0x1
+
+    :goto_1
+    iput-boolean p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->A:Z
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    invoke-static {p1}, LV5/b;->a(Landroid/content/Context;)LV5/b;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, LV5/b;->c(Landroid/content/Context;)V
+
+    iget p2, p1, LV5/b;->e:I
+
+    iput p2, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->p:I
+
+    iget p2, p1, LV5/b;->j:I
+
+    iput p2, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->u:I
+
+    iget p1, p1, LV5/b;->m:I
+
+    iput p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->y:I
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentWideSelfie;->Je()V
+
+    return-void
+.end method
+
+.method public final ve(Z)V
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->b:Landroid/widget/RelativeLayout;
@@ -1275,7 +1510,7 @@
 
     iput p1, v0, Landroid/widget/RelativeLayout$LayoutParams;->topMargin:I
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
@@ -1317,7 +1552,7 @@
 
     iget v3, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->m:I
 
-    invoke-static {v1, v3, v2, p1}, LFa/b;->b(IIII)I
+    invoke-static {v1, v3, v2, p1}, LC/g2;->c(IIII)I
 
     move-result p1
 
@@ -1340,238 +1575,7 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
-    .locals 1
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
-
-    const-class v0, LV3/A1;
-
-    check-cast p1, LS3/g;
-
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
-
-    return-void
-.end method
-
-.method public final requestRender()V
-    .locals 1
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->b:Landroid/widget/RelativeLayout;
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {v0}, Landroid/view/View;->isShown()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget-object p0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->c:Lcom/android/camera/ui/GLTextureView;
-
-    invoke-virtual {p0}, Lcom/android/camera/ui/GLTextureView;->d()V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final tg(I)V
-    .locals 3
-    .param p1    # I
-        .annotation build Landroidx/annotation/StringRes;
-        .end annotation
-    .end param
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->d:Landroid/widget/TextView;
-
-    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(I)V
-
-    const v0, 0x7f141246
-
-    const v1, 0x7f141245
-
-    if-ne p1, v1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    if-ne p1, v0, :cond_1
-
-    move v0, v1
-
-    goto :goto_0
-
-    :cond_1
-    move v0, p1
-
-    :goto_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v1
-
-    invoke-virtual {v1, v0}, Landroid/content/res/Resources;->getText(I)Ljava/lang/CharSequence;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->f:Landroid/widget/TextView;
-
-    invoke-virtual {v1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    move-result-object v1
-
-    invoke-static {v0, v1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
-
-    move-result v1
-
-    const/4 v2, 0x1
-
-    if-nez v1, :cond_2
-
-    iget-object v1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->f:Landroid/widget/TextView;
-
-    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->f:Landroid/widget/TextView;
-
-    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setSelected(Z)V
-
-    :cond_2
-    const v0, 0x7f141243
-
-    const v1, 0x7f141244
-
-    if-ne p1, v1, :cond_3
-
-    move p1, v0
-
-    goto :goto_1
-
-    :cond_3
-    if-ne p1, v0, :cond_4
-
-    move p1, v1
-
-    :cond_4
-    :goto_1
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getText(I)Ljava/lang/CharSequence;
-
-    move-result-object p1
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->e:Landroid/widget/TextView;
-
-    invoke-virtual {v0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
-
-    move-result-object v0
-
-    invoke-static {p1, v0}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_5
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->e:Landroid/widget/TextView;
-
-    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->e:Landroid/widget/TextView;
-
-    invoke-virtual {p0, v2}, Landroid/widget/TextView;->setSelected(Z)V
-
-    :cond_5
-    return-void
-.end method
-
-.method public final unRegister(LS3/f;)V
-    .locals 1
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
-
-    const-class v0, LV3/A1;
-
-    check-cast p1, LS3/g;
-
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
-
-    return-void
-.end method
-
-.method public final updateView(Landroid/view/View;Landroid/os/Bundle;)V
-    .locals 0
-    .param p2    # Landroid/os/Bundle;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
-
-    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
-
-    invoke-static {}, Ls0/b;->U()Z
-
-    move-result p1
-
-    if-nez p1, :cond_1
-
-    invoke-static {}, Ls0/b;->N()Z
-
-    move-result p1
-
-    if-nez p1, :cond_1
-
-    invoke-static {}, Ls0/b;->P()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p1, 0x0
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    const/4 p1, 0x1
-
-    :goto_1
-    iput-boolean p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->A:Z
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object p1
-
-    invoke-static {p1}, LT5/b;->a(Landroid/content/Context;)LT5/b;
-
-    move-result-object p1
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object p2
-
-    invoke-virtual {p1, p2}, LT5/b;->c(Landroid/content/Context;)V
-
-    iget p2, p1, LT5/b;->e:I
-
-    iput p2, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->p:I
-
-    iget p2, p1, LT5/b;->j:I
-
-    iput p2, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->u:I
-
-    iget p1, p1, LT5/b;->m:I
-
-    iput p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie;->y:I
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentWideSelfie;->Fe()V
-
-    return-void
-.end method
-
-.method public final v3(IZZ)V
+.method public final w3(IZZ)V
     .locals 2
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -1613,7 +1617,7 @@
 
     if-eqz p3, :cond_1
 
-    invoke-static {v1}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object p3
 
@@ -1632,7 +1636,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {v1}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object p1
 

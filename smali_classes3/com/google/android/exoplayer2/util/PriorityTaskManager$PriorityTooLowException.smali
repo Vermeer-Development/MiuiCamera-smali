@@ -24,7 +24,7 @@
 
     const-string v2, "]"
 
-    invoke-static {p1, p2, v0, v1, v2}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0, v1, v2}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

@@ -309,13 +309,12 @@
 
     if-eqz v4, :cond_0
 
-    goto :goto_0
+    return-object v3
 
     :cond_2
-    const/4 v3, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v3
+    return-object p0
 .end method
 
 .method private initPaint()V
@@ -325,7 +324,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -339,7 +338,7 @@
 
     const-string v0, "performPanelScaleClick(): zoom = "
 
-    invoke-static {v0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -351,7 +350,7 @@
 
     invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/c$e;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/b$e;
 
     if-eqz p0, :cond_0
 
@@ -361,7 +360,7 @@
 
     const/16 v0, 0x13
 
-    invoke-interface {p0, p1, v0}, Lcom/android/camera/ui/c$e;->onClickViewScaleValue(FI)V
+    invoke-interface {p0, p1, v0}, Lcom/android/camera/ui/b$e;->onClickViewScaleValue(FI)V
 
     :cond_0
     return-void
@@ -542,7 +541,7 @@
 
     invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    move p1, v3
+    return v3
 
     :cond_4
     return p1
@@ -557,12 +556,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -583,12 +581,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -853,13 +850,13 @@
 
     move-result-object p0
 
-    const v0, 0x7f140102
+    const v0, 0x7f140105
 
     invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {p1, p0}, Lt6/a;->f(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lv6/a;->f(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -905,12 +902,12 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iput-boolean v2, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->mIsFromOnTouchListener:Z
@@ -948,7 +945,7 @@
     return v3
 
     :cond_0
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getAction()I
 
     move-result v2
 
@@ -972,20 +969,20 @@
 
     const/high16 v12, -0x40800000    # -1.0f
 
-    if-eq v2, v8, :cond_24
+    if-eq v2, v8, :cond_23
 
     if-eq v2, v11, :cond_4
 
     if-eq v2, v5, :cond_1
 
-    goto/16 :goto_13
+    goto/16 :goto_f
 
     :cond_1
-    iget-object v1, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/c$e;
+    iget-object v1, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/b$e;
 
     if-eqz v1, :cond_2
 
-    invoke-interface {v1, v5}, Lcom/android/camera/ui/c$e;->onTouchUpState(I)V
+    invoke-interface {v1, v5}, Lcom/android/camera/ui/b$e;->onTouchUpState(I)V
 
     :cond_2
     iget-object v1, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mVelocityTracker:Landroid/view/VelocityTracker;
@@ -1011,7 +1008,7 @@
 
     invoke-virtual {v0, v3}, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->setZoomPanelZooming(Z)V
 
-    goto/16 :goto_13
+    return v8
 
     :cond_4
     iget-object v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mVelocityTracker:Landroid/view/VelocityTracker;
@@ -1025,21 +1022,21 @@
 
     if-eqz v2, :cond_6
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getY()F
 
     move-result v2
 
     goto :goto_0
 
     :cond_6
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getX()F
 
     move-result v2
 
     :goto_0
     const-string v10, "onTouchEvent mTouch = "
 
-    invoke-static {v10, v2}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v10, v2}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v10
 
@@ -1150,7 +1147,7 @@
     :goto_2
     const-string v13, "onTouchEvent xv0 = "
 
-    invoke-static {v13, v10}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v13, v10}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v13
 
@@ -1265,7 +1262,7 @@
 
     iput v13, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mPreTemp:F
 
-    goto :goto_5
+    return v8
 
     :cond_f
     cmpg-float v3, v13, v9
@@ -1291,7 +1288,7 @@
     :cond_12
     iput v13, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mPreTemp:F
 
-    goto :goto_5
+    return v8
 
     :cond_13
     iput v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mDown:F
@@ -1300,7 +1297,6 @@
 
     iput-boolean v8, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->mPreIsMajorTickMarkSelected:Z
 
-    :goto_5
     return v8
 
     :cond_14
@@ -1324,12 +1320,12 @@
 
     move v7, v6
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_15
     const v7, 0x3f666666    # 0.9f
 
-    :goto_6
+    :goto_5
     mul-float/2addr v7, v4
 
     mul-float/2addr v7, v13
@@ -1364,22 +1360,22 @@
 
     if-eqz v4, :cond_18
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_18
     iget v4, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mCurrentAngle:F
 
     add-float/2addr v4, v7
 
-    goto :goto_8
+    goto :goto_7
 
     :cond_19
-    :goto_7
+    :goto_6
     iget v4, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mCurrentAngle:F
 
     sub-float/2addr v4, v7
 
-    :goto_8
+    :goto_7
     iget v7, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mMinRotateAngle:F
 
     cmpg-float v13, v4, v7
@@ -1398,7 +1394,7 @@
     :cond_1b
     iget-object v7, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mDrawAdapter:Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getAction()I
 
     move-result v13
 
@@ -1441,7 +1437,7 @@
 
     instance-of v10, v7, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleApertureSliderDrawAdapter;
 
-    if-eqz v10, :cond_23
+    if-eqz v10, :cond_22
 
     check-cast v7, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleApertureSliderDrawAdapter;
 
@@ -1449,7 +1445,7 @@
 
     move-result v10
 
-    if-eqz v10, :cond_23
+    if-eqz v10, :cond_22
 
     iget v10, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mCurrentAngle:F
 
@@ -1472,7 +1468,7 @@
 
     cmpg-double v13, v13, v15
 
-    if-gez v13, :cond_20
+    if-gez v13, :cond_1f
 
     if-eqz v3, :cond_1e
 
@@ -1480,10 +1476,10 @@
 
     cmpl-float v13, v13, v9
 
-    if-eqz v13, :cond_1f
+    if-eqz v13, :cond_30
 
     :cond_1e
-    if-nez v3, :cond_20
+    if-nez v3, :cond_1f
 
     iget v13, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mCurrentAngle:F
 
@@ -1493,64 +1489,63 @@
 
     cmpl-float v13, v13, v14
 
-    if-nez v13, :cond_20
+    if-nez v13, :cond_1f
+
+    goto/16 :goto_f
 
     :cond_1f
-    return v8
-
-    :cond_20
     invoke-virtual {v7}, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleApertureSliderDrawAdapter;->getAutoRangeAngle()F
 
     move-result v7
 
-    if-eqz v3, :cond_21
+    if-eqz v3, :cond_20
 
     cmpg-float v13, v10, v7
 
-    if-gez v13, :cond_21
+    if-gez v13, :cond_20
 
     cmpl-float v13, v10, v9
 
-    if-lez v13, :cond_21
+    if-lez v13, :cond_20
 
-    :goto_9
+    :goto_8
     mul-float v9, v7, v12
 
-    goto :goto_a
+    goto :goto_9
 
-    :cond_21
-    if-nez v3, :cond_22
+    :cond_20
+    if-nez v3, :cond_21
 
     sub-float v13, v7, v6
 
     cmpg-float v13, v10, v13
 
-    if-gez v13, :cond_22
+    if-gez v13, :cond_21
 
-    goto :goto_a
+    goto :goto_9
 
-    :cond_22
-    if-nez v3, :cond_23
+    :cond_21
+    if-nez v3, :cond_22
 
     sub-float v3, v7, v6
 
     cmpl-float v3, v10, v3
 
-    if-lez v3, :cond_23
+    if-lez v3, :cond_22
 
     cmpg-float v3, v10, v7
 
-    if-gez v3, :cond_23
+    if-gez v3, :cond_22
 
-    goto :goto_9
+    goto :goto_8
 
-    :cond_23
+    :cond_22
     move v9, v4
 
-    :goto_a
+    :goto_9
     iput v9, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mCurrentAngle:F
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getAction()I
 
     move-result v1
 
@@ -1572,33 +1567,33 @@
 
     iput v11, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->mLastTouchStatus:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
     return v8
 
-    :cond_24
+    :cond_23
     iput-boolean v3, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->isSpeedUp:Z
 
     iput-boolean v3, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->mTouchLock:Z
 
     invoke-virtual {v0, v3}, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->setZoomPanelZooming(Z)V
 
-    iget-object v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/c$e;
+    iget-object v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/b$e;
 
-    if-eqz v2, :cond_25
+    if-eqz v2, :cond_24
 
-    invoke-interface {v2, v5}, Lcom/android/camera/ui/c$e;->onTouchUpState(I)V
+    invoke-interface {v2, v5}, Lcom/android/camera/ui/b$e;->onTouchUpState(I)V
 
-    :cond_25
+    :cond_24
     iget-object v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mVelocityTracker:Landroid/view/VelocityTracker;
 
-    if-eqz v2, :cond_26
+    if-eqz v2, :cond_25
 
     invoke-virtual {v2}, Landroid/view/VelocityTracker;->recycle()V
 
     iput-object v10, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mVelocityTracker:Landroid/view/VelocityTracker;
 
-    :cond_26
+    :cond_25
     invoke-direct/range {p0 .. p1}, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->getClickPanelScaleValue(Landroid/view/MotionEvent;)Ljava/lang/String;
 
     move-result-object v2
@@ -1629,9 +1624,9 @@
 
     iget-boolean v4, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->mIsActionDownInPanelScaleValueRegion:Z
 
-    if-eqz v4, :cond_27
+    if-eqz v4, :cond_26
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getX()F
 
     move-result v4
 
@@ -1651,9 +1646,9 @@
 
     cmpg-float v4, v4, v6
 
-    if-gez v4, :cond_27
+    if-gez v4, :cond_26
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getY()F
 
     move-result v4
 
@@ -1673,15 +1668,15 @@
 
     cmpg-float v4, v4, v6
 
-    if-gez v4, :cond_27
+    if-gez v4, :cond_26
 
-    if-eqz v2, :cond_27
+    if-eqz v2, :cond_26
 
     invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v4
 
-    if-nez v4, :cond_27
+    if-nez v4, :cond_26
 
     invoke-direct {v0, v2}, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->performPanelScaleClick(Ljava/lang/String;)V
 
@@ -1695,23 +1690,23 @@
 
     return v8
 
-    :cond_27
+    :cond_26
     iget-boolean v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mIsVertical:Z
 
-    if-eqz v2, :cond_28
+    if-eqz v2, :cond_27
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
-
-    move-result v2
-
-    goto :goto_b
-
-    :cond_28
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getY()F
 
     move-result v2
 
-    :goto_b
+    goto :goto_a
+
+    :cond_27
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getX()F
+
+    move-result v2
+
+    :goto_a
     new-instance v4, Ljava/lang/StringBuilder;
 
     const-string v6, "onTouchEvent UP: mUpX = "
@@ -1742,13 +1737,13 @@
 
     iget-boolean v4, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mIsMajorTickMarkSelected:Z
 
-    if-eqz v4, :cond_29
+    if-eqz v4, :cond_28
 
     iput v9, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mDistance:F
 
-    goto :goto_c
+    goto :goto_b
 
-    :cond_29
+    :cond_28
     iput v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mDistance:F
 
     iget v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mCurrentAngle:F
@@ -1757,17 +1752,17 @@
 
     cmpl-float v4, v2, v4
 
-    if-eqz v4, :cond_2a
+    if-eqz v4, :cond_29
 
     cmpl-float v2, v2, v9
 
-    if-nez v2, :cond_2b
+    if-nez v2, :cond_2a
 
-    :cond_2a
+    :cond_29
     iput v9, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mDistance:F
 
-    :cond_2b
-    :goto_c
+    :cond_2a
+    :goto_b
     iput v12, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mDown:F
 
     iput v12, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mDownX:F
@@ -1792,82 +1787,84 @@
 
     iget-boolean v3, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mIsVertical:Z
 
-    if-eqz v3, :cond_2c
+    if-eqz v3, :cond_2b
 
     iget-object v3, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mDrawAdapter:Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;
 
     instance-of v3, v3, Lcom/android/camera2/compat/theme/custom/mm/adapter/StopPointScaleZoomSliderDrawAdapter;
 
-    if-nez v3, :cond_2e
+    if-nez v3, :cond_2d
 
-    :cond_2c
+    :cond_2b
     iget-object v3, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mDrawAdapter:Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;
 
     iget-boolean v4, v3, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->mIsVerClockwise:Z
 
-    if-nez v4, :cond_2e
+    if-nez v4, :cond_2d
 
     invoke-virtual {v3}, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->isRtl()Z
 
     move-result v3
 
-    if-eqz v3, :cond_2d
+    if-eqz v3, :cond_2c
 
-    goto :goto_d
+    goto :goto_c
 
-    :cond_2d
+    :cond_2c
     iget v3, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mCurrentAngle:F
 
     add-float/2addr v3, v2
 
-    goto :goto_e
+    goto :goto_d
 
-    :cond_2e
-    :goto_d
+    :cond_2d
+    :goto_c
     iget v3, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mCurrentAngle:F
 
     sub-float/2addr v3, v2
 
-    :goto_e
+    :goto_d
     iget v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mMinRotateAngle:F
 
     cmpg-float v4, v3, v2
 
-    if-gez v4, :cond_2f
+    if-gez v4, :cond_2e
 
     move v3, v2
 
-    :cond_2f
+    :cond_2e
     cmpl-float v2, v3, v9
 
-    if-lez v2, :cond_30
+    if-lez v2, :cond_2f
 
-    goto :goto_f
+    goto :goto_e
 
-    :cond_30
+    :cond_2f
     move v9, v3
 
-    :goto_f
+    :goto_e
     iput v9, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mCurrentAngle:F
 
     iget v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->mLastTouchStatus:I
 
     if-eq v2, v11, :cond_31
 
-    goto/16 :goto_13
+    :cond_30
+    :goto_f
+    return v8
 
     :cond_31
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getAction()I
 
     move-result v1
 
     invoke-virtual {v0, v9, v1, v5}, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->selectByAngle(FII)V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
     iput v8, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->mLastTouchStatus:I
 
-    goto/16 :goto_13
+    return v8
 
     :cond_32
     iput v6, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mSpeedupCoef:F
@@ -1896,27 +1893,27 @@
 
     if-eqz v2, :cond_34
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getY()F
 
     move-result v2
 
     goto :goto_11
 
     :cond_34
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getX()F
 
     move-result v2
 
     :goto_11
     iput v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mDown:F
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getX()F
 
     move-result v2
 
     iput v2, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mDownX:F
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getY()F
 
     move-result v2
 
@@ -1962,7 +1959,7 @@
 
     iget v6, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mCurrentAngle:F
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getAction()I
 
     move-result v10
 
@@ -2012,11 +2009,11 @@
 
     invoke-virtual {v0, v8}, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->setZoomPanelZooming(Z)V
 
-    iget-object v1, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/c$e;
+    iget-object v1, v0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/b$e;
 
     if-eqz v1, :cond_36
 
-    invoke-interface {v1, v5}, Lcom/android/camera/ui/c$e;->onTouchDownState(I)V
+    invoke-interface {v1, v5}, Lcom/android/camera/ui/b$e;->onTouchDownState(I)V
 
     :cond_36
     new-instance v1, Ljava/lang/StringBuilder;
@@ -2067,7 +2064,6 @@
 
     invoke-static {v7, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_13
     return v8
 .end method
 
@@ -2108,18 +2104,23 @@
 
     const/16 p1, 0x8
 
-    if-eq p2, p1, :cond_0
+    if-eq p2, p1, :cond_1
 
     const/4 p1, 0x4
 
-    if-ne p2, p1, :cond_1
+    if-ne p2, p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iput-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/HorizontalScaleZoomView;->mTouchLock:Z
 
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->setZoomPanelZooming(Z)V
 
-    :cond_1
     return-void
 .end method
 
@@ -2228,9 +2229,9 @@
 .method public setDrawAdapter(Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;)V
     .locals 4
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     const/4 v1, 0x1
 

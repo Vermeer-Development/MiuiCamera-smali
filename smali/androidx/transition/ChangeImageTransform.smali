@@ -127,7 +127,7 @@
 
     if-nez v1, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     iget-object p1, p1, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
@@ -466,7 +466,7 @@
 .end method
 
 .method public createAnimator(Landroid/view/ViewGroup;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroid/animation/Animator;
-    .locals 4
+    .locals 3
     .param p1    # Landroid/view/ViewGroup;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -482,24 +482,47 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    const/4 p1, 0x0
-
     if-eqz p2, :cond_a
 
     if-nez p3, :cond_0
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     :cond_0
-    iget-object v0, p2, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+    iget-object p1, p2, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
 
-    const-string v1, "android:changeImageTransform:bounds"
+    const-string v0, "android:changeImageTransform:bounds"
 
-    invoke-interface {v0, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/graphics/Rect;
+
+    iget-object v1, p3, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+
+    invoke-interface {v1, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Landroid/graphics/Rect;
+
+    if-eqz p1, :cond_a
+
+    if-nez v0, :cond_1
+
+    goto :goto_2
+
+    :cond_1
+    iget-object p2, p2, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+
+    const-string v1, "android:changeImageTransform:matrix"
+
+    invoke-interface {p2, v1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Landroid/graphics/Matrix;
 
     iget-object v2, p3, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
 
@@ -507,64 +530,39 @@
 
     move-result-object v1
 
-    check-cast v1, Landroid/graphics/Rect;
-
-    if-eqz v0, :cond_a
-
-    if-nez v1, :cond_1
-
-    goto :goto_3
-
-    :cond_1
-    iget-object p2, p2, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
-
-    const-string v2, "android:changeImageTransform:matrix"
-
-    invoke-interface {p2, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p2
-
-    check-cast p2, Landroid/graphics/Matrix;
-
-    iget-object v3, p3, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
-
-    invoke-interface {v3, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Landroid/graphics/Matrix;
+    check-cast v1, Landroid/graphics/Matrix;
 
     if-nez p2, :cond_2
 
-    if-eqz v2, :cond_3
+    if-eqz v1, :cond_3
 
     :cond_2
     if-eqz p2, :cond_4
 
-    invoke-virtual {p2, v2}, Landroid/graphics/Matrix;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p2, v1}, Landroid/graphics/Matrix;->equals(Ljava/lang/Object;)Z
 
-    move-result v3
+    move-result v2
 
-    if-eqz v3, :cond_4
+    if-eqz v2, :cond_4
 
     :cond_3
-    const/4 v3, 0x1
+    const/4 v2, 0x1
 
     goto :goto_0
 
     :cond_4
-    const/4 v3, 0x0
+    const/4 v2, 0x0
 
     :goto_0
-    invoke-virtual {v0, v1}, Landroid/graphics/Rect;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p1, v0}, Landroid/graphics/Rect;->equals(Ljava/lang/Object;)Z
 
-    move-result v0
+    move-result p1
 
-    if-eqz v0, :cond_5
+    if-eqz p1, :cond_5
 
-    if-eqz v3, :cond_5
+    if-eqz v2, :cond_5
 
-    return-object p1
+    goto :goto_2
 
     :cond_5
     iget-object p1, p3, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
@@ -595,22 +593,22 @@
     sget-object p2, Landroidx/transition/MatrixUtils;->IDENTITY_MATRIX:Landroid/graphics/Matrix;
 
     :cond_7
-    if-nez v2, :cond_8
+    if-nez v1, :cond_8
 
-    sget-object v2, Landroidx/transition/MatrixUtils;->IDENTITY_MATRIX:Landroid/graphics/Matrix;
+    sget-object v1, Landroidx/transition/MatrixUtils;->IDENTITY_MATRIX:Landroid/graphics/Matrix;
 
     :cond_8
     sget-object p3, Landroidx/transition/ChangeImageTransform;->ANIMATED_TRANSFORM_PROPERTY:Landroid/util/Property;
 
     invoke-virtual {p3, p1, p2}, Landroid/util/Property;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-direct {p0, p1, p2, v2}, Landroidx/transition/ChangeImageTransform;->createMatrixAnimator(Landroid/widget/ImageView;Landroid/graphics/Matrix;Landroid/graphics/Matrix;)Landroid/animation/ObjectAnimator;
+    invoke-direct {p0, p1, p2, v1}, Landroidx/transition/ChangeImageTransform;->createMatrixAnimator(Landroid/widget/ImageView;Landroid/graphics/Matrix;Landroid/graphics/Matrix;)Landroid/animation/ObjectAnimator;
 
     move-result-object p3
 
     new-instance v0, Landroidx/transition/ChangeImageTransform$Listener;
 
-    invoke-direct {v0, p1, p2, v2}, Landroidx/transition/ChangeImageTransform$Listener;-><init>(Landroid/widget/ImageView;Landroid/graphics/Matrix;Landroid/graphics/Matrix;)V
+    invoke-direct {v0, p1, p2, v1}, Landroidx/transition/ChangeImageTransform$Listener;-><init>(Landroid/widget/ImageView;Landroid/graphics/Matrix;Landroid/graphics/Matrix;)V
 
     invoke-virtual {p3, v0}, Landroid/animation/ObjectAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
@@ -618,20 +616,21 @@
 
     invoke-virtual {p0, v0}, Landroidx/transition/Transition;->addListener(Landroidx/transition/Transition$TransitionListener;)Landroidx/transition/Transition;
 
-    goto :goto_2
+    return-object p3
 
     :cond_9
     :goto_1
     invoke-direct {p0, p1}, Landroidx/transition/ChangeImageTransform;->createNullAnimator(Landroid/widget/ImageView;)Landroid/animation/ObjectAnimator;
 
-    move-result-object p3
+    move-result-object p0
 
-    :goto_2
-    return-object p3
+    return-object p0
 
     :cond_a
-    :goto_3
-    return-object p1
+    :goto_2
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
 .method public getTransitionProperties()[Ljava/lang/String;

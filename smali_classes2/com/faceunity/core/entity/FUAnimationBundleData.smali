@@ -344,21 +344,13 @@
 .end method
 
 .method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;)V
-    .locals 9
-
-    move-object v7, p0
-
-    move-object v8, p3
+    .locals 7
 
     const-string v0, "path"
-
-    move-object v1, p1
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "name"
-
-    move-object v2, p2
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -376,40 +368,36 @@
 
     move-object v0, p0
 
+    move-object v1, p1
+
+    move-object v2, p2
+
     .line 11
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    iput-object v8, v7, Lcom/faceunity/core/entity/FUAnimationBundleData;->nodeName:Ljava/lang/String;
+    iput-object p3, p0, Lcom/faceunity/core/entity/FUAnimationBundleData;->nodeName:Ljava/lang/String;
 
-    move v0, p4
+    iput-boolean p4, p0, Lcom/faceunity/core/entity/FUAnimationBundleData;->repeatable:Z
 
-    iput-boolean v0, v7, Lcom/faceunity/core/entity/FUAnimationBundleData;->repeatable:Z
+    iput-object p5, p0, Lcom/faceunity/core/entity/FUAnimationBundleData;->internalLerp:Ljava/lang/Boolean;
 
-    move-object v0, p5
+    iput p6, p0, Lcom/faceunity/core/entity/FUAnimationBundleData;->probability:I
 
-    iput-object v0, v7, Lcom/faceunity/core/entity/FUAnimationBundleData;->internalLerp:Ljava/lang/Boolean;
+    iput-object p7, p0, Lcom/faceunity/core/entity/FUAnimationBundleData;->randomGroupMark:Ljava/lang/String;
 
-    move v0, p6
+    move-object v1, p8
 
-    iput v0, v7, Lcom/faceunity/core/entity/FUAnimationBundleData;->probability:I
+    iput-object v1, p0, Lcom/faceunity/core/entity/FUAnimationBundleData;->randomGroupIndex:Ljava/lang/Integer;
 
-    move-object/from16 v0, p7
+    move-object/from16 v1, p9
 
-    iput-object v0, v7, Lcom/faceunity/core/entity/FUAnimationBundleData;->randomGroupMark:Ljava/lang/String;
-
-    move-object/from16 v0, p8
-
-    iput-object v0, v7, Lcom/faceunity/core/entity/FUAnimationBundleData;->randomGroupIndex:Ljava/lang/Integer;
-
-    move-object/from16 v0, p9
-
-    iput-object v0, v7, Lcom/faceunity/core/entity/FUAnimationBundleData;->randomGroupRepeatable:Ljava/lang/Boolean;
+    iput-object v1, p0, Lcom/faceunity/core/entity/FUAnimationBundleData;->randomGroupRepeatable:Ljava/lang/Boolean;
 
     return-void
 .end method
 
 .method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 10
+    .locals 9
 
     move/from16 v0, p10
 
@@ -420,8 +408,6 @@
     .line 9
     sget-object v1, Lcom/faceunity/core/entity/FUBundleData;->Companion:Lcom/faceunity/core/entity/FUBundleData$Companion;
 
-    move-object v2, p1
-
     invoke-virtual {v1, p1}, Lcom/faceunity/core/entity/FUBundleData$Companion;->getFileName(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
@@ -429,97 +415,92 @@
     goto :goto_0
 
     :cond_0
-    move-object v2, p1
-
     move-object v1, p2
 
     :goto_0
-    and-int/lit8 v3, v0, 0x4
+    and-int/lit8 v2, v0, 0x4
 
-    if-eqz v3, :cond_1
+    if-eqz v2, :cond_1
 
-    sget-object v3, Lcom/faceunity/core/entity/FULogicNodeEnum;->DEFAULT:Lcom/faceunity/core/entity/FULogicNodeEnum;
+    sget-object v2, Lcom/faceunity/core/entity/FULogicNodeEnum;->DEFAULT:Lcom/faceunity/core/entity/FULogicNodeEnum;
 
-    invoke-virtual {v3}, Lcom/faceunity/core/entity/FULogicNodeEnum;->getNodeName()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/faceunity/core/entity/FULogicNodeEnum;->getNodeName()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
     goto :goto_1
 
     :cond_1
-    move-object v3, p3
+    move-object v2, p3
 
     :goto_1
-    and-int/lit8 v4, v0, 0x8
+    and-int/lit8 v3, v0, 0x8
 
-    const/4 v5, 0x1
+    const/4 v4, 0x1
 
-    if-eqz v4, :cond_2
+    if-eqz v3, :cond_2
 
-    move v4, v5
+    move v3, v4
 
     goto :goto_2
 
     :cond_2
-    move v4, p4
+    move v3, p4
 
     :goto_2
-    and-int/lit8 v6, v0, 0x10
+    and-int/lit8 v5, v0, 0x10
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
-    if-eqz v6, :cond_3
+    if-eqz v5, :cond_3
 
-    move-object v6, v7
+    move-object v5, v6
 
     goto :goto_3
 
     :cond_3
-    move-object v6, p5
+    move-object v5, p5
 
     :goto_3
-    and-int/lit8 v8, v0, 0x20
+    and-int/lit8 v7, v0, 0x20
 
-    if-eqz v8, :cond_4
+    if-eqz v7, :cond_4
 
     goto :goto_4
 
     :cond_4
-    move/from16 v5, p6
+    move v4, p6
 
     :goto_4
-    and-int/lit8 v8, v0, 0x40
+    and-int/lit8 v7, v0, 0x40
 
-    if-eqz v8, :cond_5
+    if-eqz v7, :cond_5
 
-    move-object v8, v7
+    move-object v7, v6
 
     goto :goto_5
 
     :cond_5
-    move-object/from16 v8, p7
+    move-object/from16 v7, p7
 
     :goto_5
-    and-int/lit16 v9, v0, 0x80
+    and-int/lit16 v8, v0, 0x80
 
-    if-eqz v9, :cond_6
+    if-eqz v8, :cond_6
 
-    move-object v9, v7
+    move-object v8, v6
 
     goto :goto_6
 
     :cond_6
-    move-object/from16 v9, p8
+    move-object/from16 v8, p8
 
     :goto_6
     and-int/lit16 v0, v0, 0x100
 
     if-eqz v0, :cond_7
 
-    goto :goto_7
-
-    :cond_7
-    move-object/from16 v7, p9
+    move-object/from16 p11, v6
 
     :goto_7
     move-object p2, p0
@@ -528,21 +509,27 @@
 
     move-object p4, v1
 
-    move-object p5, v3
+    move-object p5, v2
 
-    move/from16 p6, v4
+    move p6, v3
 
-    move-object/from16 p7, v6
+    move/from16 p8, v4
 
-    move/from16 p8, v5
+    move-object/from16 p7, v5
 
-    move-object/from16 p9, v8
+    move-object/from16 p9, v7
 
-    move-object/from16 p10, v9
+    move-object/from16 p10, v8
 
-    move-object/from16 p11, v7
+    goto :goto_8
+
+    :cond_7
+    move-object/from16 p11, p9
+
+    goto :goto_7
 
     .line 10
+    :goto_8
     invoke-direct/range {p2 .. p11}, Lcom/faceunity/core/entity/FUAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;)V
 
     return-void
@@ -551,10 +538,10 @@
 
 # virtual methods
 .method public clone()Lcom/faceunity/core/entity/FUAnimationBundleData;
-    .locals 11
+    .locals 10
 
     .line 2
-    new-instance v10, Lcom/faceunity/core/entity/FUAnimationBundleData;
+    new-instance v0, Lcom/faceunity/core/entity/FUAnimationBundleData;
 
     invoke-virtual {p0}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
@@ -578,11 +565,9 @@
 
     iget-object v9, p0, Lcom/faceunity/core/entity/FUAnimationBundleData;->randomGroupRepeatable:Ljava/lang/Boolean;
 
-    move-object v0, v10
-
     invoke-direct/range {v0 .. v9}, Lcom/faceunity/core/entity/FUAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public bridge synthetic clone()Lcom/faceunity/core/entity/FUBundleData;
@@ -743,12 +728,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -820,13 +804,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 

@@ -43,11 +43,10 @@
 
     invoke-direct {v0}, Lcom/google/zxing/NotFoundException;-><init>()V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     sget-object v0, Lcom/google/zxing/NotFoundException;->INSTANCE:Lcom/google/zxing/NotFoundException;
 
-    :goto_0
     return-object v0
 .end method

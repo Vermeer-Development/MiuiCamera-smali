@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
@@ -19,8 +19,8 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
-        "Lkf/A;",
+        "LCf/a<",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -30,7 +30,7 @@
         "\u0000\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0010\u0003\u001a\u00020\u0000H\n\u00a2\u0006\u0004\u0008\u0001\u0010\u0002"
     }
     d2 = {
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "()V",
         "<anonymous>"
@@ -97,7 +97,7 @@
     .line 1
     invoke-virtual {p0}, Landroidx/work/impl/utils/CancelWorkRunnable$forId$1;->invoke()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -121,9 +121,9 @@
 
     iget-object v2, p0, Landroidx/work/impl/utils/CancelWorkRunnable$forId$1;->$id:Ljava/util/UUID;
 
-    new-instance v3, Landroidx/work/impl/utils/c;
+    new-instance v3, Landroidx/work/impl/utils/b;
 
-    invoke-direct {v3, v1, v2}, Landroidx/work/impl/utils/c;-><init>(Landroidx/work/impl/WorkManagerImpl;Ljava/util/UUID;)V
+    invoke-direct {v3, v1, v2}, Landroidx/work/impl/utils/b;-><init>(Landroidx/work/impl/WorkManagerImpl;Ljava/util/UUID;)V
 
     invoke-virtual {v0, v3}, Landroidx/room/RoomDatabase;->runInTransaction(Ljava/lang/Runnable;)V
 

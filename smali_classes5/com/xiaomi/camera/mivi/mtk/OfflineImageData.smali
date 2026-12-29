@@ -303,7 +303,7 @@
     :goto_0
     const-string p0, "isDataReady(): "
 
-    invoke-static {p0, v0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p0, v0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p0
 
@@ -341,7 +341,7 @@
 
     invoke-virtual {p0, p2, p1}, Landroid/util/SparseArray;->append(ILjava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x5
@@ -350,7 +350,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageData;->mTuningImage:Landroid/media/Image;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 v0, 0x4
@@ -363,7 +363,7 @@
 
     invoke-virtual {p0, p2, p1}, Landroid/util/SparseArray;->append(ILjava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const/4 v0, 0x2
@@ -372,7 +372,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageData;->mDepthImage:Landroid/media/Image;
 
-    goto :goto_0
+    return-void
 
     :cond_3
     const/4 v0, 0x3
@@ -382,7 +382,6 @@
     iput-object p1, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageData;->mRawImage:Landroid/media/Image;
 
     :cond_4
-    :goto_0
     return-void
 .end method
 

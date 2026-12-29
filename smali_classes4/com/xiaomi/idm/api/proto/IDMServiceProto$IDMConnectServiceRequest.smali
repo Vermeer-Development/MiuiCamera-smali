@@ -325,12 +325,11 @@
 
     iput-object p1, p0, Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMConnectServiceRequest;->connParam_:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iput-object p1, p0, Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMConnectServiceRequest;->connParam_:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam;
 
-    :goto_0
     return-void
 .end method
 
@@ -369,12 +368,11 @@
 
     iput-object p1, p0, Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMConnectServiceRequest;->endpoint_:Lcom/xiaomi/idm/api/proto/IDMServiceProto$Endpoint;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iput-object p1, p0, Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMConnectServiceRequest;->endpoint_:Lcom/xiaomi/idm/api/proto/IDMServiceProto$Endpoint;
 
-    :goto_0
     return-void
 .end method
 
@@ -812,7 +810,7 @@
     :goto_0
     monitor-exit p1
 
-    goto :goto_2
+    return-object p0
 
     :goto_1
     monitor-exit p1
@@ -822,7 +820,6 @@
     throw p0
 
     :cond_1
-    :goto_2
     return-object p0
 
     :pswitch_3
@@ -970,12 +967,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -988,11 +984,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

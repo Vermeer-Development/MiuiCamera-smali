@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Lokhttp3/internal/http2/Http2Reader$Handler;
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
@@ -21,8 +21,8 @@
     value = {
         "Ljava/lang/Object;",
         "Lokhttp3/internal/http2/Http2Reader$Handler;",
-        "Lzf/a<",
-        "Lkf/A;",
+        "LCf/a<",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -35,7 +35,7 @@
         "Lokhttp3/internal/http2/Http2Connection$ReaderRunnable;",
         "Lokhttp3/internal/http2/Http2Reader$Handler;",
         "Lkotlin/Function0;",
-        "Lkf/A;",
+        "Lnf/x;",
         "Lokhttp3/internal/http2/Http2Reader;",
         "reader",
         "<init>",
@@ -130,7 +130,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -178,7 +178,7 @@
 
     const/4 v0, 0x1
 
-    const-string/jumbo v1, "settings"
+    const-string v1, "settings"
 
     invoke-static {p2, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -324,7 +324,7 @@
 
     invoke-virtual {v7, v9, v3, v4}, Lokhttp3/internal/concurrent/TaskQueue;->schedule(Lokhttp3/internal/concurrent/Task;J)V
 
-    sget-object v3, Lkf/A;->a:Lkf/A;
+    sget-object v3, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -361,7 +361,7 @@
     invoke-static {p0, v1}, Lokhttp3/internal/http2/Http2Connection;->access$failConnection(Lokhttp3/internal/http2/Http2Connection;Ljava/io/IOException;)V
 
     :goto_3
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
@@ -383,7 +383,7 @@
     :try_start_5
     invoke-virtual {v1, p1, p2}, Lokhttp3/internal/http2/Http2Stream;->addBytesToWriteWindow(J)V
 
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object v2, Lnf/x;->a:Lnf/x;
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_2
 
@@ -423,7 +423,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -529,7 +529,7 @@
 
     invoke-static {p2, v0}, Lokhttp3/internal/http2/Http2Connection;->access$setShutdown$p(Lokhttp3/internal/http2/Http2Connection;Z)V
 
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object v2, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -629,58 +629,58 @@
     return-void
 
     :cond_0
-    iget-object p0, p0, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable;->this$0:Lokhttp3/internal/http2/Http2Connection;
+    iget-object v2, p0, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable;->this$0:Lokhttp3/internal/http2/Http2Connection;
 
-    monitor-enter p0
+    monitor-enter v2
 
     :try_start_0
-    invoke-virtual {p0, p2}, Lokhttp3/internal/http2/Http2Connection;->getStream(I)Lokhttp3/internal/http2/Http2Stream;
+    invoke-virtual {v2, p2}, Lokhttp3/internal/http2/Http2Connection;->getStream(I)Lokhttp3/internal/http2/Http2Stream;
 
-    move-result-object p3
+    move-result-object p0
 
-    if-nez p3, :cond_4
+    if-nez p0, :cond_4
 
-    invoke-static {p0}, Lokhttp3/internal/http2/Http2Connection;->access$isShutdown$p(Lokhttp3/internal/http2/Http2Connection;)Z
+    invoke-static {v2}, Lokhttp3/internal/http2/Http2Connection;->access$isShutdown$p(Lokhttp3/internal/http2/Http2Connection;)Z
 
-    move-result p3
+    move-result p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    if-eqz p3, :cond_1
+    if-eqz p0, :cond_1
 
-    monitor-exit p0
+    monitor-exit v2
 
     return-void
 
     :cond_1
     :try_start_1
-    invoke-virtual {p0}, Lokhttp3/internal/http2/Http2Connection;->getLastGoodStreamId$okhttp()I
+    invoke-virtual {v2}, Lokhttp3/internal/http2/Http2Connection;->getLastGoodStreamId$okhttp()I
 
-    move-result p3
+    move-result p0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    if-gt p2, p3, :cond_2
+    if-gt p2, p0, :cond_2
 
-    monitor-exit p0
+    monitor-exit v2
 
     return-void
 
     :cond_2
     :try_start_2
-    rem-int/lit8 p3, p2, 0x2
+    rem-int/lit8 p0, p2, 0x2
 
-    invoke-virtual {p0}, Lokhttp3/internal/http2/Http2Connection;->getNextStreamId$okhttp()I
+    invoke-virtual {v2}, Lokhttp3/internal/http2/Http2Connection;->getNextStreamId$okhttp()I
 
-    move-result v0
+    move-result p3
 
-    rem-int/lit8 v0, v0, 0x2
+    rem-int/lit8 p3, p3, 0x2
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    if-ne p3, v0, :cond_3
+    if-ne p0, p3, :cond_3
 
-    monitor-exit p0
+    monitor-exit v2
 
     return-void
 
@@ -690,105 +690,105 @@
 
     move-result-object v5
 
-    new-instance p3, Lokhttp3/internal/http2/Http2Stream;
+    new-instance v0, Lokhttp3/internal/http2/Http2Stream;
 
     const/4 v3, 0x0
 
-    move-object v0, p3
+    move v4, p1
 
     move v1, p2
 
-    move-object v2, p0
-
-    move v4, p1
-
     invoke-direct/range {v0 .. v5}, Lokhttp3/internal/http2/Http2Stream;-><init>(ILokhttp3/internal/http2/Http2Connection;ZZLokhttp3/Headers;)V
 
-    invoke-virtual {p0, p2}, Lokhttp3/internal/http2/Http2Connection;->setLastGoodStreamId$okhttp(I)V
+    invoke-virtual {v2, v1}, Lokhttp3/internal/http2/Http2Connection;->setLastGoodStreamId$okhttp(I)V
 
-    invoke-virtual {p0}, Lokhttp3/internal/http2/Http2Connection;->getStreams$okhttp()Ljava/util/Map;
+    invoke-virtual {v2}, Lokhttp3/internal/http2/Http2Connection;->getStreams$okhttp()Ljava/util/Map;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p4
-
-    invoke-interface {p1, p4, p3}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    invoke-static {p0}, Lokhttp3/internal/http2/Http2Connection;->access$getTaskRunner$p(Lokhttp3/internal/http2/Http2Connection;)Lokhttp3/internal/concurrent/TaskRunner;
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lokhttp3/internal/concurrent/TaskRunner;->newQueue()Lokhttp3/internal/concurrent/TaskQueue;
+    invoke-interface {p0, p1, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object p1
+    invoke-static {v2}, Lokhttp3/internal/http2/Http2Connection;->access$getTaskRunner$p(Lokhttp3/internal/http2/Http2Connection;)Lokhttp3/internal/concurrent/TaskRunner;
 
-    new-instance p4, Ljava/lang/StringBuilder;
+    move-result-object p0
 
-    invoke-direct {p4}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {p0}, Lokhttp3/internal/concurrent/TaskRunner;->newQueue()Lokhttp3/internal/concurrent/TaskQueue;
 
-    invoke-virtual {p0}, Lokhttp3/internal/http2/Http2Connection;->getConnectionName$okhttp()Ljava/lang/String;
+    move-result-object p0
 
-    move-result-object v0
+    new-instance p1, Ljava/lang/StringBuilder;
 
-    invoke-virtual {p4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const/16 v0, 0x5b
-
-    invoke-virtual {p4, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p4, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string p2, "] onStream"
-
-    invoke-virtual {p4, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Lokhttp3/internal/http2/Http2Connection;->getConnectionName$okhttp()Ljava/lang/String;
 
     move-result-object p2
 
-    new-instance p4, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable$headers$lambda-2$$inlined$execute$default$1;
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const/4 v0, 0x1
+    const/16 p2, 0x5b
 
-    invoke-direct {p4, p2, v0, p0, p3}, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable$headers$lambda-2$$inlined$execute$default$1;-><init>(Ljava/lang/String;ZLokhttp3/internal/http2/Http2Connection;Lokhttp3/internal/http2/Http2Stream;)V
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    const-wide/16 p2, 0x0
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1, p4, p2, p3}, Lokhttp3/internal/concurrent/TaskQueue;->schedule(Lokhttp3/internal/concurrent/Task;J)V
+    const-string p2, "] onStream"
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    new-instance p2, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable$headers$lambda-2$$inlined$execute$default$1;
+
+    const/4 p3, 0x1
+
+    invoke-direct {p2, p1, p3, v2, v0}, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable$headers$lambda-2$$inlined$execute$default$1;-><init>(Ljava/lang/String;ZLokhttp3/internal/http2/Http2Connection;Lokhttp3/internal/http2/Http2Stream;)V
+
+    const-wide/16 p3, 0x0
+
+    invoke-virtual {p0, p2, p3, p4}, Lokhttp3/internal/concurrent/TaskQueue;->schedule(Lokhttp3/internal/concurrent/Task;J)V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    monitor-exit p0
+    monitor-exit v2
 
     return-void
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 
     :cond_4
+    move v4, p1
+
     :try_start_4
-    sget-object p2, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    monitor-exit p0
+    monitor-exit v2
 
     invoke-static {p4}, Lokhttp3/internal/Util;->toHeaders(Ljava/util/List;)Lokhttp3/Headers;
 
-    move-result-object p0
+    move-result-object p1
 
-    invoke-virtual {p3, p0, p1}, Lokhttp3/internal/http2/Http2Stream;->receiveHeaders(Lokhttp3/Headers;Z)V
+    invoke-virtual {p0, p1, v4}, Lokhttp3/internal/http2/Http2Stream;->receiveHeaders(Lokhttp3/Headers;Z)V
 
     return-void
 
     :goto_0
-    monitor-exit p0
+    monitor-exit v2
 
-    throw p1
+    throw p0
 .end method
 
 .method public bridge synthetic invoke()Ljava/lang/Object;
@@ -797,7 +797,7 @@
     .line 1
     invoke-virtual {p0}, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable;->invoke()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -850,29 +850,28 @@
     invoke-virtual {v3, v2, v0, v1}, Lokhttp3/internal/http2/Http2Connection;->close$okhttp(Lokhttp3/internal/http2/ErrorCode;Lokhttp3/internal/http2/ErrorCode;Ljava/io/IOException;)V
 
     .line 8
-    :goto_1
     iget-object p0, p0, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable;->reader:Lokhttp3/internal/http2/Http2Reader;
 
     invoke-static {p0}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    goto :goto_3
+    return-void
 
     :catchall_0
     move-exception v3
 
-    goto :goto_4
+    goto :goto_2
 
     :catch_0
     move-exception v1
 
-    goto :goto_2
+    goto :goto_1
 
     :catchall_1
     move-exception v3
 
     move-object v2, v0
 
-    goto :goto_4
+    goto :goto_2
 
     :catch_1
     move-exception v1
@@ -880,7 +879,7 @@
     move-object v2, v0
 
     .line 9
-    :goto_2
+    :goto_1
     :try_start_2
     sget-object v0, Lokhttp3/internal/http2/ErrorCode;->PROTOCOL_ERROR:Lokhttp3/internal/http2/ErrorCode;
     :try_end_2
@@ -891,17 +890,20 @@
 
     invoke-virtual {v2, v0, v0, v1}, Lokhttp3/internal/http2/Http2Connection;->close$okhttp(Lokhttp3/internal/http2/ErrorCode;Lokhttp3/internal/http2/ErrorCode;Ljava/io/IOException;)V
 
-    goto :goto_1
+    .line 11
+    iget-object p0, p0, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable;->reader:Lokhttp3/internal/http2/Http2Reader;
 
-    :goto_3
+    invoke-static {p0}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
+
     return-void
 
-    :goto_4
+    .line 12
+    :goto_2
     iget-object v4, p0, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable;->this$0:Lokhttp3/internal/http2/Http2Connection;
 
     invoke-virtual {v4, v2, v0, v1}, Lokhttp3/internal/http2/Http2Connection;->close$okhttp(Lokhttp3/internal/http2/ErrorCode;Lokhttp3/internal/http2/ErrorCode;Ljava/io/IOException;)V
 
-    .line 11
+    .line 13
     iget-object p0, p0, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable;->reader:Lokhttp3/internal/http2/Http2Reader;
 
     invoke-static {p0}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
@@ -934,12 +936,14 @@
 
     :goto_0
     :try_start_0
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     goto :goto_1
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_2
 
@@ -981,7 +985,7 @@
     :goto_1
     monitor-exit p0
 
-    goto :goto_3
+    return-void
 
     :goto_2
     monitor-exit p0
@@ -1009,11 +1013,9 @@
 
     iget-object v5, p0, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable;->this$0:Lokhttp3/internal/http2/Http2Connection;
 
-    new-instance p0, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable$ping$$inlined$execute$default$1;
+    new-instance v2, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable$ping$$inlined$execute$default$1;
 
     const/4 v4, 0x1
-
-    move-object v2, p0
 
     move v6, p2
 
@@ -1023,9 +1025,8 @@
 
     const-wide/16 p2, 0x0
 
-    invoke-virtual {p1, p0, p2, p3}, Lokhttp3/internal/concurrent/TaskQueue;->schedule(Lokhttp3/internal/concurrent/Task;J)V
+    invoke-virtual {p1, v2, p2, p3}, Lokhttp3/internal/concurrent/TaskQueue;->schedule(Lokhttp3/internal/concurrent/Task;J)V
 
-    :goto_3
     return-void
 .end method
 
@@ -1087,19 +1088,18 @@
 
     if-nez p0, :cond_1
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0, p2}, Lokhttp3/internal/http2/Http2Stream;->receiveRstStream(Lokhttp3/internal/http2/ErrorCode;)V
 
-    :goto_0
     return-void
 .end method
 
 .method public settings(ZLokhttp3/internal/http2/Settings;)V
     .locals 9
 
-    const-string/jumbo v0, "settings"
+    const-string v0, "settings"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1121,11 +1121,9 @@
 
     move-result-object v4
 
-    new-instance v1, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable$settings$$inlined$execute$default$1;
+    new-instance v3, Lokhttp3/internal/http2/Http2Connection$ReaderRunnable$settings$$inlined$execute$default$1;
 
     const/4 v5, 0x1
-
-    move-object v3, v1
 
     move-object v6, p0
 
@@ -1137,7 +1135,7 @@
 
     const-wide/16 p0, 0x0
 
-    invoke-virtual {v0, v1, p0, p1}, Lokhttp3/internal/concurrent/TaskQueue;->schedule(Lokhttp3/internal/concurrent/Task;J)V
+    invoke-virtual {v0, v3, p0, p1}, Lokhttp3/internal/concurrent/TaskQueue;->schedule(Lokhttp3/internal/concurrent/Task;J)V
 
     return-void
 .end method
@@ -1162,13 +1160,13 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->notifyAll()V
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     monitor-exit p0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p1
@@ -1191,13 +1189,13 @@
     :try_start_1
     invoke-virtual {p0, p2, p3}, Lokhttp3/internal/http2/Http2Stream;->addBytesToWriteWindow(J)V
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
     monitor-exit p0
 
-    goto :goto_0
+    return-void
 
     :catchall_1
     move-exception p1
@@ -1207,6 +1205,5 @@
     throw p1
 
     :cond_1
-    :goto_0
     return-void
 .end method

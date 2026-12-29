@@ -201,7 +201,7 @@
 .end method
 
 .method public static synthetic copy$default(Lokhttp3/internal/ws/WebSocketExtensions;ZLjava/lang/Integer;ZLjava/lang/Integer;ZZILjava/lang/Object;)Lokhttp3/internal/ws/WebSocketExtensions;
-    .locals 4
+    .locals 0
 
     and-int/lit8 p8, p7, 0x1
 
@@ -217,57 +217,47 @@
     iget-object p2, p0, Lokhttp3/internal/ws/WebSocketExtensions;->clientMaxWindowBits:Ljava/lang/Integer;
 
     :cond_1
-    move-object p8, p2
+    and-int/lit8 p8, p7, 0x4
 
-    and-int/lit8 p2, p7, 0x4
-
-    if-eqz p2, :cond_2
+    if-eqz p8, :cond_2
 
     iget-boolean p3, p0, Lokhttp3/internal/ws/WebSocketExtensions;->clientNoContextTakeover:Z
 
     :cond_2
-    move v0, p3
+    and-int/lit8 p8, p7, 0x8
 
-    and-int/lit8 p2, p7, 0x8
-
-    if-eqz p2, :cond_3
+    if-eqz p8, :cond_3
 
     iget-object p4, p0, Lokhttp3/internal/ws/WebSocketExtensions;->serverMaxWindowBits:Ljava/lang/Integer;
 
     :cond_3
-    move-object v1, p4
+    and-int/lit8 p8, p7, 0x10
 
-    and-int/lit8 p2, p7, 0x10
-
-    if-eqz p2, :cond_4
+    if-eqz p8, :cond_4
 
     iget-boolean p5, p0, Lokhttp3/internal/ws/WebSocketExtensions;->serverNoContextTakeover:Z
 
     :cond_4
-    move v2, p5
+    and-int/lit8 p7, p7, 0x20
 
-    and-int/lit8 p2, p7, 0x20
-
-    if-eqz p2, :cond_5
+    if-eqz p7, :cond_5
 
     iget-boolean p6, p0, Lokhttp3/internal/ws/WebSocketExtensions;->unknownValues:Z
 
     :cond_5
-    move v3, p6
+    move p7, p5
 
-    move-object p2, p0
+    move p8, p6
+
+    move p5, p3
+
+    move-object p6, p4
 
     move p3, p1
 
-    move-object p4, p8
+    move-object p4, p2
 
-    move p5, v0
-
-    move-object p6, v1
-
-    move p7, v2
-
-    move p8, v3
+    move-object p2, p0
 
     invoke-virtual/range {p2 .. p8}, Lokhttp3/internal/ws/WebSocketExtensions;->copy(ZLjava/lang/Integer;ZLjava/lang/Integer;ZZ)Lokhttp3/internal/ws/WebSocketExtensions;
 
@@ -327,25 +317,11 @@
 .end method
 
 .method public final copy(ZLjava/lang/Integer;ZLjava/lang/Integer;ZZ)Lokhttp3/internal/ws/WebSocketExtensions;
-    .locals 7
+    .locals 0
 
     new-instance p0, Lokhttp3/internal/ws/WebSocketExtensions;
 
-    move-object v0, p0
-
-    move v1, p1
-
-    move-object v2, p2
-
-    move v3, p3
-
-    move-object v4, p4
-
-    move v5, p5
-
-    move v6, p6
-
-    invoke-direct/range {v0 .. v6}, Lokhttp3/internal/ws/WebSocketExtensions;-><init>(ZLjava/lang/Integer;ZLjava/lang/Integer;ZZ)V
+    invoke-direct/range {p0 .. p6}, Lokhttp3/internal/ws/WebSocketExtensions;-><init>(ZLjava/lang/Integer;ZLjava/lang/Integer;ZZ)V
 
     return-object p0
 .end method
@@ -530,12 +506,11 @@
 
     iget-boolean p0, p0, Lokhttp3/internal/ws/WebSocketExtensions;->clientNoContextTakeover:Z
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-boolean p0, p0, Lokhttp3/internal/ws/WebSocketExtensions;->serverNoContextTakeover:Z
 
-    :goto_0
     return p0
 .end method
 
@@ -592,7 +567,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, Landroidx/appcompat/app/h;->l(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LAc/d0;->j(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
 
     move-result-object p0
 

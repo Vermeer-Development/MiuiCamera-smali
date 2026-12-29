@@ -22,7 +22,7 @@
 
 
 # virtual methods
-.method public final Q(ILandroid/os/Bundle;)V
+.method public final L(ILandroid/os/Bundle;)V
     .locals 2
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -35,7 +35,7 @@
     move-result-object v0
 
     :try_start_0
-    sget-object v1, Landroid/support/v4/os/a;->a0:Ljava/lang/String;
+    sget-object v1, Landroid/support/v4/os/a;->W:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
 

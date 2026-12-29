@@ -39,9 +39,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p1}, Ljava/lang/Class;->getEnclosingClass()Ljava/lang/Class;
 
     move-result-object p0

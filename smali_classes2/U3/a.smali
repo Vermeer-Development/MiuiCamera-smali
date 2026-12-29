@@ -2,5 +2,10 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LS3/a;
+
+# virtual methods
+.method public abstract registerProtocol()V
+.end method
+
+.method public abstract unRegisterProtocol()V
+.end method

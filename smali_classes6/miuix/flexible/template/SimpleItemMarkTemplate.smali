@@ -35,7 +35,7 @@
 
     sput-object v0, Lmiuix/flexible/template/SimpleItemMarkTemplate;->NORMAL_PARAMS:Landroid/util/SparseArray;
 
-    sget v1, Lai/a;->area_head:I
+    sget v1, Lei/a;->area_head:I
 
     const/16 v9, 0xa
 
@@ -61,7 +61,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v2, Lai/a;->area_content:I
+    sget v2, Lei/a;->area_content:I
 
     const/4 v3, 0x1
 
@@ -71,7 +71,7 @@
 
     move-result-object v6
 
-    invoke-static {v0, v2, v6}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v2, v6}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -157,13 +157,10 @@
     :goto_0
     if-nez p0, :cond_1
 
-    goto :goto_1
+    return-object p1
 
     :cond_1
-    move-object p1, p0
-
-    :goto_1
-    return-object p1
+    return-object p0
 .end method
 
 .method public onFinishInflate(Landroid/view/ViewGroup;)V
@@ -171,13 +168,13 @@
 
     invoke-super {p0, p1}, Lmiuix/flexible/template/AbstractMarkTemplate;->onFinishInflate(Landroid/view/ViewGroup;)V
 
-    sget v0, Lai/a;->area_head:I
+    sget v0, Lei/a;->area_head:I
 
     invoke-virtual {p0, p1, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 
     move-result-object v0
 
-    sget v1, Lai/a;->area_content:I
+    sget v1, Lei/a;->area_content:I
 
     invoke-virtual {p0, p1, v1}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 

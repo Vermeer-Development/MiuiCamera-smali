@@ -199,7 +199,7 @@
 
     const-wide/16 v0, 0x0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget-object p0, p0, Lnet/majorkernelpanic/streaming/MediaStream;->mPacketizer:Lnet/majorkernelpanic/streaming/rtp/AbstractPacketizer;
@@ -212,7 +212,6 @@
 
     move-result-wide v0
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -510,7 +509,7 @@
     .line 3
     iput p1, p0, Lnet/majorkernelpanic/streaming/MediaStream;->mRtcpPort:I
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
@@ -521,7 +520,6 @@
     .line 5
     iput p1, p0, Lnet/majorkernelpanic/streaming/MediaStream;->mRtcpPort:I
 
-    :goto_0
     return-void
 .end method
 
@@ -667,7 +665,7 @@
 .method public declared-synchronized stop()V
     .locals 5
 
-    const-string/jumbo v0, "stop: "
+    const-string v0, "stop: "
 
     monitor-enter p0
 

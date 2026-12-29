@@ -52,7 +52,7 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    new-instance v0, LA3/h2;
+    new-instance v0, LC3/A2;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -251,7 +251,7 @@
 .end method
 
 .method private static synthetic lambda$static$0(Landroid/net/Uri;Lcom/google/android/exoplayer2/Format;Ljava/util/List;Lcom/google/android/exoplayer2/util/TimestampAdjuster;Ljava/util/Map;Lcom/google/android/exoplayer2/extractor/ExtractorInput;Lcom/google/android/exoplayer2/analytics/PlayerId;)Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;
-    .locals 8
+    .locals 11
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -264,17 +264,17 @@
 
     move-result p0
 
-    const/16 p4, 0xd
+    const/16 v0, 0xd
 
-    if-ne p0, p4, :cond_0
+    if-ne p0, v0, :cond_0
 
     new-instance p0, Lcom/google/android/exoplayer2/source/hls/BundledHlsMediaChunkExtractor;
 
     new-instance p2, Lcom/google/android/exoplayer2/source/hls/WebvttExtractor;
 
-    iget-object p4, p1, Lcom/google/android/exoplayer2/Format;->language:Ljava/lang/String;
+    iget-object v0, p1, Lcom/google/android/exoplayer2/Format;->language:Ljava/lang/String;
 
-    invoke-direct {p2, p4, p3}, Lcom/google/android/exoplayer2/source/hls/WebvttExtractor;-><init>(Ljava/lang/String;Lcom/google/android/exoplayer2/util/TimestampAdjuster;)V
+    invoke-direct {p2, v0, p3}, Lcom/google/android/exoplayer2/source/hls/WebvttExtractor;-><init>(Ljava/lang/String;Lcom/google/android/exoplayer2/util/TimestampAdjuster;)V
 
     invoke-direct {p0, p2, p1, p3}, Lcom/google/android/exoplayer2/source/hls/BundledHlsMediaChunkExtractor;-><init>(Lcom/google/android/exoplayer2/extractor/Extractor;Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/util/TimestampAdjuster;)V
 
@@ -285,12 +285,14 @@
 
     if-eqz p2, :cond_1
 
-    const/4 p4, 0x1
+    const/4 v0, 0x1
+
+    move v3, v0
 
     goto :goto_0
 
     :cond_1
-    move p4, p0
+    move v3, p0
 
     :goto_0
     invoke-static {}, Lcom/google/common/collect/ImmutableList;->builder()Lcom/google/common/collect/ImmutableList$Builder;
@@ -346,11 +348,11 @@
     :cond_3
     invoke-virtual {v0}, Lcom/google/common/collect/ImmutableList$Builder;->build()Lcom/google/common/collect/ImmutableList;
 
-    move-result-object p0
+    move-result-object v4
 
-    new-instance v6, Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;
+    new-instance v1, Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;
 
-    invoke-direct {v6}, Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;-><init>()V
+    invoke-direct {v1}, Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;-><init>()V
 
     if-eqz p2, :cond_4
 
@@ -362,77 +364,71 @@
     move-result-object p2
 
     :goto_2
-    invoke-virtual {v6, p2}, Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;->setMuxedCaptionFormats(Ljava/util/List;)V
+    invoke-virtual {v1, p2}, Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;->setMuxedCaptionFormats(Ljava/util/List;)V
 
-    invoke-virtual {v6, p3}, Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;->setTimestampAdjuster(Lcom/google/android/exoplayer2/util/TimestampAdjuster;)V
+    invoke-virtual {v1, p3}, Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;->setTimestampAdjuster(Lcom/google/android/exoplayer2/util/TimestampAdjuster;)V
 
-    const-string v4, "android.media.mediaparser.Mp3Parser"
+    const-string v9, "android.media.mediaparser.Mp3Parser"
 
-    const-string v5, "android.media.mediaparser.TsParser"
+    const-string v10, "android.media.mediaparser.TsParser"
 
-    const-string v0, "android.media.mediaparser.FragmentedMp4Parser"
+    const-string v5, "android.media.mediaparser.FragmentedMp4Parser"
 
-    const-string v1, "android.media.mediaparser.Ac3Parser"
+    const-string v6, "android.media.mediaparser.Ac3Parser"
 
-    const-string v2, "android.media.mediaparser.Ac4Parser"
+    const-string v7, "android.media.mediaparser.Ac4Parser"
 
-    const-string v3, "android.media.mediaparser.AdtsParser"
+    const-string v8, "android.media.mediaparser.AdtsParser"
 
-    filled-new-array/range {v0 .. v5}, [Ljava/lang/String;
+    filled-new-array/range {v5 .. v10}, [Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v6
 
-    move-object v0, v6
+    move-object v2, p1
 
-    move-object v1, p1
+    move-object/from16 v5, p6
 
-    move v2, p4
+    invoke-static/range {v1 .. v6}, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->createMediaParserInstance(Landroid/media/MediaParser$OutputConsumer;Lcom/google/android/exoplayer2/Format;ZLcom/google/common/collect/ImmutableList;Lcom/google/android/exoplayer2/analytics/PlayerId;[Ljava/lang/String;)Landroid/media/MediaParser;
 
-    move-object v3, p0
-
-    move-object v4, p6
-
-    invoke-static/range {v0 .. v5}, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->createMediaParserInstance(Landroid/media/MediaParser$OutputConsumer;Lcom/google/android/exoplayer2/Format;ZLcom/google/common/collect/ImmutableList;Lcom/google/android/exoplayer2/analytics/PlayerId;[Ljava/lang/String;)Landroid/media/MediaParser;
-
-    move-result-object v1
+    move-result-object p0
 
     new-instance p2, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor$PeekingInputReader;
 
     const/4 p3, 0x0
 
-    invoke-direct {p2, p5, p3}, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor$PeekingInputReader;-><init>(Lcom/google/android/exoplayer2/extractor/ExtractorInput;Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor$1;)V
+    move-object/from16 v0, p5
 
-    invoke-virtual {v1, p2}, Landroid/media/MediaParser;->advance(Landroid/media/MediaParser$SeekableInputReader;)Z
+    invoke-direct {p2, v0, p3}, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor$PeekingInputReader;-><init>(Lcom/google/android/exoplayer2/extractor/ExtractorInput;Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor$1;)V
 
-    invoke-virtual {v1}, Landroid/media/MediaParser;->getParserName()Ljava/lang/String;
+    invoke-virtual {p0, p2}, Landroid/media/MediaParser;->advance(Landroid/media/MediaParser$SeekableInputReader;)Z
+
+    invoke-virtual {p0}, Landroid/media/MediaParser;->getParserName()Ljava/lang/String;
 
     move-result-object p3
 
-    invoke-virtual {v6, p3}, Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;->setSelectedParserName(Ljava/lang/String;)V
+    invoke-virtual {v1, p3}, Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;->setSelectedParserName(Ljava/lang/String;)V
 
-    new-instance p3, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;
+    move v5, v3
+
+    move-object v3, v1
+
+    new-instance v1, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;
 
     invoke-static {p2}, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor$PeekingInputReader;->access$100(Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor$PeekingInputReader;)I
 
-    move-result p2
+    move-result v7
 
-    move-object v0, p3
+    move-object v2, p0
 
-    move-object v2, v6
+    move-object/from16 v8, p6
 
-    move-object v3, p1
+    move-object v6, v4
 
-    move v4, p4
+    move-object v4, p1
 
-    move-object v5, p0
+    invoke-direct/range {v1 .. v8}, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;-><init>(Landroid/media/MediaParser;Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;Lcom/google/android/exoplayer2/Format;ZLcom/google/common/collect/ImmutableList;ILcom/google/android/exoplayer2/analytics/PlayerId;)V
 
-    move v6, p2
-
-    move-object v7, p6
-
-    invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;-><init>(Landroid/media/MediaParser;Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;Lcom/google/android/exoplayer2/Format;ZLcom/google/common/collect/ImmutableList;ILcom/google/android/exoplayer2/analytics/PlayerId;)V
-
-    return-object p3
+    return-object v1
 .end method
 
 
@@ -493,13 +489,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -533,13 +528,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -601,29 +595,29 @@
 
     invoke-static {v0}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
-    new-instance v0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;
+    new-instance v1, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->outputConsumerAdapter:Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;
+    iget-object v2, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->outputConsumerAdapter:Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;
 
-    iget-object v2, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->format:Lcom/google/android/exoplayer2/Format;
+    iget-object v3, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->format:Lcom/google/android/exoplayer2/Format;
 
-    iget-boolean v3, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->overrideInBandCaptionDeclarations:Z
+    iget-boolean v4, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->overrideInBandCaptionDeclarations:Z
 
-    iget-object v4, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->muxedCaptionMediaFormats:Lcom/google/common/collect/ImmutableList;
+    iget-object v5, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->muxedCaptionMediaFormats:Lcom/google/common/collect/ImmutableList;
 
-    iget-object v5, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->playerId:Lcom/google/android/exoplayer2/analytics/PlayerId;
+    iget-object v6, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->playerId:Lcom/google/android/exoplayer2/analytics/PlayerId;
 
-    iget-object v6, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->mediaParser:Landroid/media/MediaParser;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->mediaParser:Landroid/media/MediaParser;
 
-    invoke-virtual {v6}, Landroid/media/MediaParser;->getParserName()Ljava/lang/String;
+    invoke-virtual {v0}, Landroid/media/MediaParser;->getParserName()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v0
 
-    filled-new-array {v6}, [Ljava/lang/String;
+    filled-new-array {v0}, [Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v7
 
-    invoke-static/range {v1 .. v6}, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->createMediaParserInstance(Landroid/media/MediaParser$OutputConsumer;Lcom/google/android/exoplayer2/Format;ZLcom/google/common/collect/ImmutableList;Lcom/google/android/exoplayer2/analytics/PlayerId;[Ljava/lang/String;)Landroid/media/MediaParser;
+    invoke-static/range {v2 .. v7}, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->createMediaParserInstance(Landroid/media/MediaParser$OutputConsumer;Lcom/google/android/exoplayer2/Format;ZLcom/google/common/collect/ImmutableList;Lcom/google/android/exoplayer2/analytics/PlayerId;[Ljava/lang/String;)Landroid/media/MediaParser;
 
     move-result-object v2
 
@@ -639,9 +633,7 @@
 
     iget-object v8, p0, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;->playerId:Lcom/google/android/exoplayer2/analytics/PlayerId;
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v8}, Lcom/google/android/exoplayer2/source/hls/MediaParserHlsMediaChunkExtractor;-><init>(Landroid/media/MediaParser;Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;Lcom/google/android/exoplayer2/Format;ZLcom/google/common/collect/ImmutableList;ILcom/google/android/exoplayer2/analytics/PlayerId;)V
 
-    return-object v0
+    return-object v1
 .end method

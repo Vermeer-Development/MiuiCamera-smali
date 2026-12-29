@@ -161,9 +161,7 @@
 .end method
 
 .method public static create(Landroid/content/Context;Ljava/lang/String;Lcom/google/firebase/crashlytics/internal/common/IdManager;Lcom/google/firebase/crashlytics/internal/network/HttpRequestFactory;Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/crashlytics/internal/persistence/FileStore;Lcom/google/firebase/crashlytics/internal/common/DataCollectionArbiter;)Lcom/google/firebase/crashlytics/internal/settings/SettingsController;
-    .locals 15
-
-    move-object/from16 v1, p1
+    .locals 14
 
     invoke-virtual/range {p2 .. p2}, Lcom/google/firebase/crashlytics/internal/common/IdManager;->getInstallerPackageName()Ljava/lang/String;
 
@@ -189,7 +187,7 @@
 
     const-string v3, "/settings"
 
-    invoke-static {v2, v1, v3}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p1, v3}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -219,7 +217,7 @@
 
     move-object/from16 v7, p5
 
-    filled-new-array {v5, v1, v7, v8}, [Ljava/lang/String;
+    filled-new-array {v5, p1, v7, v8}, [Ljava/lang/String;
 
     move-result-object v5
 
@@ -235,21 +233,21 @@
 
     move-result v9
 
-    new-instance v14, Lcom/google/firebase/crashlytics/internal/settings/SettingsRequest;
+    new-instance v0, Lcom/google/firebase/crashlytics/internal/settings/SettingsRequest;
 
-    move-object v0, v14
+    move-object v1, p1
 
     move-object/from16 v5, p2
 
     invoke-direct/range {v0 .. v9}, Lcom/google/firebase/crashlytics/internal/settings/SettingsRequest;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/crashlytics/internal/common/InstallIdProvider;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
-    new-instance v0, Lcom/google/firebase/crashlytics/internal/settings/SettingsController;
-
-    move-object v1, v0
+    new-instance v1, Lcom/google/firebase/crashlytics/internal/settings/SettingsController;
 
     move-object v2, p0
 
-    move-object v3, v14
+    move-object/from16 v8, p7
+
+    move-object v3, v0
 
     move-object v4, v10
 
@@ -259,11 +257,9 @@
 
     move-object v7, v13
 
-    move-object/from16 v8, p7
-
     invoke-direct/range {v1 .. v8}, Lcom/google/firebase/crashlytics/internal/settings/SettingsController;-><init>(Landroid/content/Context;Lcom/google/firebase/crashlytics/internal/settings/SettingsRequest;Lcom/google/firebase/crashlytics/internal/common/CurrentTimeProvider;Lcom/google/firebase/crashlytics/internal/settings/SettingsJsonParser;Lcom/google/firebase/crashlytics/internal/settings/CachedSettingsIo;Lcom/google/firebase/crashlytics/internal/settings/SettingsSpiCall;Lcom/google/firebase/crashlytics/internal/common/DataCollectionArbiter;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method private getCachedSettingsData(Lcom/google/firebase/crashlytics/internal/settings/SettingsCacheBehavior;)Lcom/google/firebase/crashlytics/internal/settings/Settings;
@@ -333,7 +329,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-object v0
 
     :catch_0
     move-exception p0
@@ -353,9 +349,7 @@
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
-    move-object v0, v2
-
-    goto :goto_2
+    return-object v2
 
     :catch_1
     move-exception p0
@@ -374,7 +368,7 @@
 
     invoke-virtual {p0, p1, v0}, Lcom/google/firebase/crashlytics/internal/Logger;->e(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    goto :goto_2
+    return-object v0
 
     :cond_3
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
@@ -387,7 +381,8 @@
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_2
+    :cond_4
+    return-object v0
 
     :goto_1
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
@@ -398,8 +393,6 @@
 
     invoke-virtual {p1, v1, p0}, Lcom/google/firebase/crashlytics/internal/Logger;->e(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :cond_4
-    :goto_2
     return-object v0
 .end method
 
@@ -430,7 +423,7 @@
 
     move-result-object p0
 
-    invoke-static {p2}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 

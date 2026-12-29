@@ -133,9 +133,9 @@
 
     iget-object v3, v0, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->c:Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;
 
-    iget-object v0, v0, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->a:Lp2/a;
+    iget-object v0, v0, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->a:Lr2/a;
 
-    invoke-virtual {v3, v0}, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->oe(Lp2/a;)Z
+    invoke-virtual {v3, v0}, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->se(Lr2/a;)Z
 
     move-result v0
 
@@ -153,17 +153,17 @@
 
     check-cast v3, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;
 
-    iget-object v4, v3, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->a:Lp2/a;
+    iget-object v4, v3, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->a:Lr2/a;
 
-    iget-boolean v4, v4, Lp2/a;->o:Z
+    iget-boolean v4, v4, Lr2/a;->o:Z
 
     if-nez v4, :cond_0
 
     iget-object v3, v3, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->c:Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;
 
-    invoke-virtual {v3}, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->Zh()V
+    invoke-virtual {v3}, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->bi()V
 
-    invoke-virtual {v3}, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->ie()V
+    invoke-virtual {v3}, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->me()V
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
@@ -185,15 +185,15 @@
 
     check-cast v3, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;
 
-    iget-object v3, v3, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->b:Lp2/a$b;
+    iget-object v3, v3, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->b:Lr2/a$b;
 
-    check-cast v3, LH1/b;
+    check-cast v3, LJ1/b;
 
     const/4 v4, 0x0
 
     const/4 v5, 0x0
 
-    invoke-virtual {v3, v4, p1, v5, v5}, LH1/b;->onFling(Landroid/view/MotionEvent;Landroid/view/MotionEvent;FF)Z
+    invoke-virtual {v3, v4, p1, v5, v5}, LJ1/b;->onFling(Landroid/view/MotionEvent;Landroid/view/MotionEvent;FF)Z
 
     goto :goto_0
 
@@ -213,7 +213,7 @@
     goto :goto_1
 
     :cond_4
-    move v1, v2
+    return v2
 
     :cond_5
     :goto_1
@@ -268,15 +268,15 @@
 
     invoke-virtual/range {v1 .. v7}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;I)I
 
-    move-result v0
+    move-result p1
 
-    invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
+    invoke-super {p0, v1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
     iget-object p0, p0, Lcom/android/camera/ui/ColorImageView;->mPaint:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, p0}, Landroid/graphics/Canvas;->drawPaint(Landroid/graphics/Paint;)V
+    invoke-virtual {v1, p0}, Landroid/graphics/Canvas;->drawPaint(Landroid/graphics/Paint;)V
 
-    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v1, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     return-void
 .end method

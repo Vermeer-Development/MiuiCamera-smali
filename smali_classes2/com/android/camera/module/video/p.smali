@@ -3,13 +3,13 @@
 .source "SourceFile"
 
 # interfaces
-.implements LS3/e;
+.implements LU3/e;
 
 
 # instance fields
 .field public a:Z
 
-.field public b:LA/f0;
+.field public b:LC/T;
 
 .field public c:Z
 
@@ -30,9 +30,9 @@
 
     const/4 p1, 0x1
 
-    invoke-static {p2, p1}, LA/T3;->e(IZ)V
+    invoke-static {p2, p1}, LC/t3;->e(IZ)V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
@@ -40,11 +40,11 @@
 
     const/4 v2, 0x0
 
-    invoke-virtual {v0, v1, v2}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {v0, v1, v2}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result v0
 
-    invoke-static {}, LS3/e;->impl()Ljava/util/Optional;
+    invoke-static {}, LU3/e;->impl()Ljava/util/Optional;
 
     move-result-object v3
 
@@ -60,9 +60,9 @@
 
     move-result-object v3
 
-    check-cast v3, LS3/e;
+    check-cast v3, LU3/e;
 
-    invoke-interface {v3}, LS3/e;->Lf()Z
+    invoke-interface {v3}, LU3/e;->Mf()Z
 
     move-result v3
 
@@ -74,7 +74,7 @@
     goto :goto_1
 
     :cond_0
-    invoke-static {p2}, LA/T3;->b(I)Z
+    invoke-static {p2}, LC/t3;->b(I)Z
 
     move-result v3
 
@@ -85,7 +85,7 @@
     :cond_1
     const-string v3, "Karaoke state = "
 
-    invoke-static {v3, v0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v3, v0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v3
 
@@ -104,27 +104,27 @@
 
     invoke-static {v3, v4, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/video/p;->b:LA/f0;
+    iget-object v0, p0, Lcom/android/camera/module/video/p;->b:LC/T;
 
     const-string v3, "MiuiAudioMonitor"
 
     if-nez v0, :cond_3
 
-    new-instance v0, LA/f0;
+    new-instance v0, LC/T;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v4, LA/f0$a;
+    new-instance v4, LC/T$a;
 
-    invoke-direct {v4, v0}, LA/f0$a;-><init>(LA/f0;)V
+    invoke-direct {v4, v0}, LC/T$a;-><init>(LC/T;)V
 
-    iput-object v4, v0, LA/f0;->f:LA/f0$a;
+    iput-object v4, v0, LC/T;->f:LC/T$a;
 
     const/4 v4, 0x0
 
-    iput-object v4, v0, LA/f0;->a:Landroid/media/AudioTrack;
+    iput-object v4, v0, LC/T;->a:Landroid/media/AudioTrack;
 
-    iput-boolean v2, v0, LA/f0;->d:Z
+    iput-boolean v2, v0, LC/T;->d:Z
 
     const v4, 0xbb80
 
@@ -136,13 +136,13 @@
 
     move-result v4
 
-    iput v4, v0, LA/f0;->b:I
+    iput v4, v0, LC/T;->b:I
 
     if-lez v4, :cond_2
 
     new-array v4, v4, [S
 
-    iput-object v4, v0, LA/f0;->c:[S
+    iput-object v4, v0, LC/T;->c:[S
 
     invoke-static {v4, v2}, Ljava/util/Arrays;->fill([SS)V
 
@@ -162,10 +162,10 @@
     invoke-static {v3, v6, v4}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :goto_2
-    iput-object v0, p0, Lcom/android/camera/module/video/p;->b:LA/f0;
+    iput-object v0, p0, Lcom/android/camera/module/video/p;->b:LC/T;
 
     :cond_3
-    invoke-static {p2}, LA/T3;->b(I)Z
+    invoke-static {p2}, LC/t3;->b(I)Z
 
     move-result v0
 
@@ -177,7 +177,7 @@
 
     invoke-static {v5, v4, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Lj4/a;->a()Landroid/media/AudioManager;
+    invoke-static {}, Ll4/a;->a()Landroid/media/AudioManager;
 
     move-result-object v0
 
@@ -194,24 +194,24 @@
     :cond_4
     iput-boolean p1, p0, Lcom/android/camera/module/video/p;->a:Z
 
-    iget-object p0, p0, Lcom/android/camera/module/video/p;->b:LA/f0;
+    iget-object p0, p0, Lcom/android/camera/module/video/p;->b:LC/T;
 
     if-eqz p0, :cond_8
 
-    iget-boolean v0, p0, LA/f0;->d:Z
+    iget-boolean v0, p0, LC/T;->d:Z
 
     if-nez v0, :cond_8
 
-    iput-boolean p1, p0, LA/f0;->d:Z
+    iput-boolean p1, p0, LC/T;->d:Z
 
     :try_start_0
-    const-string/jumbo p1, "startThread ..."
+    const-string p1, "startThread ..."
 
     new-array v0, v2, [Ljava/lang/Object;
 
     invoke-static {v3, p1, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p1, p0, LA/f0;->e:Ljava/lang/Thread;
+    iget-object p1, p0, LC/T;->e:Ljava/lang/Thread;
 
     if-eqz p1, :cond_5
 
@@ -226,7 +226,7 @@
     if-ne v0, p1, :cond_5
 
     :try_start_1
-    iget-object p1, p0, LA/f0;->e:Ljava/lang/Thread;
+    iget-object p1, p0, LC/T;->e:Ljava/lang/Thread;
 
     invoke-virtual {p1}, Ljava/lang/Thread;->interrupt()V
     :try_end_1
@@ -242,7 +242,7 @@
 
     :cond_5
     :goto_3
-    iget-object p1, p0, LA/f0;->e:Ljava/lang/Thread;
+    iget-object p1, p0, LC/T;->e:Ljava/lang/Thread;
 
     if-eqz p1, :cond_6
 
@@ -255,14 +255,14 @@
     :cond_6
     new-instance p1, Ljava/lang/Thread;
 
-    iget-object v0, p0, LA/f0;->f:LA/f0$a;
+    iget-object v0, p0, LC/T;->f:LC/T$a;
 
     invoke-direct {p1, v0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 
-    iput-object p1, p0, LA/f0;->e:Ljava/lang/Thread;
+    iput-object p1, p0, LC/T;->e:Ljava/lang/Thread;
 
     :cond_7
-    iget-object p0, p0, LA/f0;->e:Ljava/lang/Thread;
+    iget-object p0, p0, LC/T;->e:Ljava/lang/Thread;
 
     invoke-virtual {p0}, Ljava/lang/Thread;->start()V
     :try_end_2
@@ -277,7 +277,7 @@
 
     :cond_8
     :goto_4
-    invoke-static {}, Lj4/a;->a()Landroid/media/AudioManager;
+    invoke-static {}, Ll4/a;->a()Landroid/media/AudioManager;
 
     move-result-object p0
 
@@ -285,17 +285,17 @@
 
     invoke-virtual {p0, p1}, Landroid/media/AudioManager;->setParameters(Ljava/lang/String;)V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    invoke-virtual {p0, v1, v2}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {p0, v1, v2}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result p0
 
     const-string p1, "openKaraokeState  = "
 
-    invoke-static {p1, p0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p1, p0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p1
 
@@ -303,7 +303,7 @@
 
     invoke-static {v5, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {p2}, LA/T3;->b(I)Z
+    invoke-static {p2}, LC/t3;->b(I)Z
 
     move-result p1
 
@@ -311,7 +311,7 @@
 
     if-eqz p0, :cond_9
 
-    invoke-static {}, Lj4/a;->a()Landroid/media/AudioManager;
+    invoke-static {}, Ll4/a;->a()Landroid/media/AudioManager;
 
     move-result-object p0
 
@@ -323,7 +323,7 @@
     return-void
 .end method
 
-.method public final Lf()Z
+.method public final Mf()Z
     .locals 0
 
     iget-boolean p0, p0, Lcom/android/camera/module/video/p;->c:Z
@@ -331,14 +331,14 @@
     return p0
 .end method
 
-.method public final R6(Landroid/content/Context;I)V
+.method public final T6(Landroid/content/Context;I)V
     .locals 5
 
     const-string p1, "MiuiAudioMonitor"
 
     const/4 v0, 0x0
 
-    invoke-static {p2, v0}, LA/T3;->e(IZ)V
+    invoke-static {p2, v0}, LC/t3;->e(IZ)V
 
     new-array v1, v0, [Ljava/lang/Object;
 
@@ -354,15 +354,15 @@
 
     iput-boolean v0, p0, Lcom/android/camera/module/video/p;->a:Z
 
-    iget-object p0, p0, Lcom/android/camera/module/video/p;->b:LA/f0;
+    iget-object p0, p0, Lcom/android/camera/module/video/p;->b:LC/T;
 
     if-eqz p0, :cond_2
 
-    iget-boolean v1, p0, LA/f0;->d:Z
+    iget-boolean v1, p0, LC/T;->d:Z
 
     if-eqz v1, :cond_2
 
-    iput-boolean v0, p0, LA/f0;->d:Z
+    iput-boolean v0, p0, LC/T;->d:Z
 
     :try_start_0
     const-string v1, "destroyThread ..."
@@ -371,7 +371,7 @@
 
     invoke-static {p1, v1, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, p0, LA/f0;->e:Ljava/lang/Thread;
+    iget-object v1, p0, LC/T;->e:Ljava/lang/Thread;
 
     if-eqz v1, :cond_0
 
@@ -386,7 +386,7 @@
     if-ne v2, v1, :cond_0
 
     :try_start_1
-    iget-object v1, p0, LA/f0;->e:Ljava/lang/Thread;
+    iget-object v1, p0, LC/T;->e:Ljava/lang/Thread;
 
     invoke-virtual {v1}, Ljava/lang/Thread;->interrupt()V
     :try_end_1
@@ -402,7 +402,7 @@
 
     :cond_0
     :goto_0
-    iget-object v1, p0, LA/f0;->a:Landroid/media/AudioTrack;
+    iget-object v1, p0, LC/T;->a:Landroid/media/AudioTrack;
 
     if-eqz v1, :cond_2
 
@@ -410,7 +410,7 @@
 
     move-result v1
 
-    iget-object v2, p0, LA/f0;->a:Landroid/media/AudioTrack;
+    iget-object v2, p0, LC/T;->a:Landroid/media/AudioTrack;
 
     const/4 v4, 0x1
 
@@ -433,13 +433,13 @@
 
     invoke-static {p1, v1, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, p0, LA/f0;->a:Landroid/media/AudioTrack;
+    iget-object v1, p0, LC/T;->a:Landroid/media/AudioTrack;
 
     invoke-virtual {v1}, Landroid/media/AudioTrack;->release()V
 
     const/4 v1, 0x0
 
-    iput-object v1, p0, LA/f0;->a:Landroid/media/AudioTrack;
+    iput-object v1, p0, LC/T;->a:Landroid/media/AudioTrack;
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
 
@@ -452,13 +452,13 @@
 
     :cond_2
     :goto_3
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
     const-string p1, "pref_karaoke_key"
 
-    invoke-virtual {p0, p1, v0}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {p0, p1, v0}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result p0
 
@@ -468,7 +468,7 @@
 
     invoke-static {v1, v3, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {p2}, LA/T3;->b(I)Z
+    invoke-static {p2}, LC/t3;->b(I)Z
 
     move-result p1
 
@@ -482,7 +482,7 @@
 
     invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Lj4/a;->a()Landroid/media/AudioManager;
+    invoke-static {}, Ll4/a;->a()Landroid/media/AudioManager;
 
     move-result-object p0
 
@@ -491,7 +491,7 @@
     invoke-virtual {p0, p1}, Landroid/media/AudioManager;->setParameters(Ljava/lang/String;)V
 
     :cond_3
-    invoke-static {p2}, LA/T3;->b(I)Z
+    invoke-static {p2}, LC/t3;->b(I)Z
 
     move-result p0
 
@@ -503,7 +503,7 @@
 
     invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Lj4/a;->a()Landroid/media/AudioManager;
+    invoke-static {}, Ll4/a;->a()Landroid/media/AudioManager;
 
     move-result-object p0
 
@@ -536,7 +536,7 @@
 
     if-eqz v0, :cond_1
 
-    const-string/jumbo v0, "state"
+    const-string v0, "state"
 
     invoke-virtual {p2, v0}, Landroid/content/Intent;->hasExtra(Ljava/lang/String;)Z
 
@@ -584,13 +584,13 @@
 
     check-cast p2, Lcom/android/camera/ActivityBase;
 
-    invoke-virtual {p2}, Lcom/android/camera/ActivityBase;->v9()I
+    invoke-virtual {p2}, Lcom/android/camera/ActivityBase;->q9()I
 
     move-result p2
 
-    invoke-virtual {p0, p1, p2}, Lcom/android/camera/module/video/p;->R6(Landroid/content/Context;I)V
+    invoke-virtual {p0, p1, p2}, Lcom/android/camera/module/video/p;->T6(Landroid/content/Context;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p2, v0, v2}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
@@ -611,15 +611,15 @@
 
     check-cast p2, Lcom/android/camera/ActivityBase;
 
-    invoke-virtual {p2}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {p2}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object p2
 
-    iget-object p2, p2, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object p2, p2, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
     if-eqz p2, :cond_1
 
-    invoke-interface {p2}, Lcom/android/camera/module/M;->isRecording()Z
+    invoke-interface {p2}, Lcom/android/camera/module/H;->isRecording()Z
 
     move-result p2
 
@@ -633,33 +633,32 @@
 
     check-cast p2, Lcom/android/camera/ActivityBase;
 
-    invoke-virtual {p2}, Lcom/android/camera/ActivityBase;->v9()I
+    invoke-virtual {p2}, Lcom/android/camera/ActivityBase;->q9()I
 
     move-result p2
 
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/module/video/p;->J2(Landroid/content/Context;I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
 .method public final registerProtocol()V
     .locals 3
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LS3/e;
+    const-class v1, LU3/e;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, Lj4/a;->d()Z
+    invoke-static {}, Ll4/a;->d()Z
 
     move-result v0
 
@@ -675,7 +674,7 @@
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroid/content/IntentFilter;
@@ -690,32 +689,31 @@
 
     move-result-object v1
 
-    invoke-static {}, Lt6/a;->d()I
+    invoke-static {}, Lv6/a;->d()I
 
     move-result v2
 
     invoke-virtual {v1, p0, v0, v2}, Landroid/app/Application;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;I)Landroid/content/Intent;
 
-    :goto_0
     return-void
 .end method
 
 .method public final unRegisterProtocol()V
     .locals 2
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LS3/e;
+    const-class v1, LU3/e;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, Lj4/a;->d()Z
+    invoke-static {}, Ll4/a;->d()Z
 
     move-result v0
 
@@ -731,7 +729,7 @@
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
@@ -740,6 +738,5 @@
 
     invoke-virtual {v0, p0}, Landroid/app/Application;->unregisterReceiver(Landroid/content/BroadcastReceiver;)V
 
-    :goto_0
     return-void
 .end method

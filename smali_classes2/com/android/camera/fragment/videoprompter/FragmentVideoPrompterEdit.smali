@@ -33,11 +33,11 @@
 
 .field public i:Landroid/widget/EditText;
 
-.field public j:LE2/u;
+.field public j:LG2/t;
 
 .field public k:Landroid/widget/FrameLayout;
 
-.field public final l:LE2/v;
+.field public final l:LG2/u;
 
 .field public final m:Lio/reactivex/disposables/CompositeDisposable;
 
@@ -50,7 +50,7 @@
 
     invoke-direct {p0}, Lcom/android/camera/fragment/BaseFragment;-><init>()V
 
-    new-instance v0, LE2/v;
+    new-instance v0, LG2/u;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -58,15 +58,15 @@
 
     invoke-direct {v1}, Ljava/util/LinkedList;-><init>()V
 
-    iput-object v1, v0, LE2/v;->a:Ljava/lang/Object;
+    iput-object v1, v0, LG2/u;->a:Ljava/lang/Object;
 
     new-instance v1, Ljava/util/LinkedList;
 
     invoke-direct {v1}, Ljava/util/LinkedList;-><init>()V
 
-    iput-object v1, v0, LE2/v;->b:Ljava/lang/Object;
+    iput-object v1, v0, LG2/u;->b:Ljava/lang/Object;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->l:LE2/v;
+    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->l:LG2/u;
 
     new-instance v0, Lio/reactivex/disposables/CompositeDisposable;
 
@@ -77,23 +77,23 @@
     return-void
 .end method
 
-.method public static synthetic Pd(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
+.method public static synthetic Rd(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
     .locals 2
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "showTipDialog onClick negative"
+    const-string v1, "showTipDialog onClick negative"
 
     invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->b:Lmiuix/appcompat/app/AlertDialog;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->oe(Lmiuix/appcompat/app/AlertDialog;)V
+    invoke-static {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->se(Lmiuix/appcompat/app/AlertDialog;)V
 
     return-void
 .end method
 
-.method public static Wc(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;Landroid/net/Uri;Landroid/content/Context;)Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit$b;
+.method public static id(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;Landroid/net/Uri;Landroid/content/Context;)Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit$b;
     .locals 8
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
@@ -108,11 +108,11 @@
 
     move-result-object v0
 
-    new-instance v1, LA3/j;
+    new-instance v1, LC/Y0;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x4
 
-    invoke-direct {v1, v2}, LA3/j;-><init>(I)V
+    invoke-direct {v1, v2}, LC/Y0;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -197,7 +197,7 @@
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
 
-    goto/16 :goto_a
+    return-object v0
 
     :catch_0
     move-exception p1
@@ -293,7 +293,7 @@
     goto :goto_4
 
     :cond_5
-    invoke-static {p2}, LE2/w;->p(Ljava/io/FileInputStream;)Ljava/lang/String;
+    invoke-static {p2}, LG2/v;->y(Ljava/io/FileInputStream;)Ljava/lang/String;
 
     move-result-object v0
     :try_end_5
@@ -324,7 +324,7 @@
 
     const/16 v4, 0x20
 
-    invoke-static {v0, v4}, LE2/w;->r(Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {v0, v4}, LG2/v;->B(Ljava/lang/String;C)Ljava/lang/String;
 
     move-result-object v0
     :try_end_6
@@ -343,7 +343,7 @@
 
     invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v4}, LA/T;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v4}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -378,7 +378,7 @@
 
     const/16 v4, 0x20
 
-    invoke-static {v0, v4}, LE2/w;->r(Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {v0, v4}, LG2/v;->B(Ljava/lang/String;C)Ljava/lang/String;
 
     move-result-object v0
     :try_end_8
@@ -397,7 +397,7 @@
 
     invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v4}, LA/T;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v4}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -428,9 +428,7 @@
     :try_end_b
     .catch Ljava/lang/Exception; {:try_start_b .. :try_end_b} :catch_0
 
-    move-object v0, v5
-
-    goto :goto_a
+    return-object v5
 
     :goto_5
     :try_start_c
@@ -482,7 +480,7 @@
 
     invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, p2}, LA/T;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -490,20 +488,19 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-instance v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit$b;
+    new-instance p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit$b;
 
-    invoke-direct {v0, v1, v3, v3, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit$b;-><init>(Ljava/lang/String;ZZZ)V
+    invoke-direct {p0, v1, v3, v3, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit$b;-><init>(Ljava/lang/String;ZZZ)V
 
-    :goto_a
-    return-object v0
+    return-object p0
 .end method
 
-.method public static fe(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
+.method public static je(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
     .locals 4
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "showTipDialog onClick positive"
+    const-string v1, "showTipDialog onClick positive"
 
     invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -529,50 +526,50 @@
     :goto_0
     const-string v2, "pref_video_prompter_edit_tip_dialog_shown_key"
 
-    invoke-static {v2, v0}, LA/N;->i(Ljava/lang/String;Z)V
+    invoke-static {v2, v0}, LC/G;->f(Ljava/lang/String;Z)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->b:Lmiuix/appcompat/app/AlertDialog;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->oe(Lmiuix/appcompat/app/AlertDialog;)V
+    invoke-static {v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->se(Lmiuix/appcompat/app/AlertDialog;)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
     move-result-object p0
 
-    sget-object v0, Ljc/x;->g:Ljc/x;
+    sget-object v0, Llc/w;->g:Llc/w;
 
-    sget-object v2, Ljc/x;->h:Ljc/x;
+    sget-object v2, Llc/w;->h:Llc/w;
 
-    sget-object v3, Ljc/x;->i:Ljc/x;
+    sget-object v3, Llc/w;->i:Llc/w;
 
-    filled-new-array {v0, v2, v3}, [Ljc/x;
+    filled-new-array {v0, v2, v3}, [Llc/w;
 
     move-result-object v0
 
     const v2, 0x8c36
 
-    invoke-static {p0, v2, v1, v0}, Ljc/a;->c(Landroidx/fragment/app/FragmentActivity;IZ[Ljc/x;)V
+    invoke-static {p0, v2, v1, v0}, Llc/a;->c(Landroidx/fragment/app/FragmentActivity;IZ[Llc/w;)V
 
     return-void
 .end method
 
-.method public static synthetic me(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
+.method public static synthetic qe(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
     .locals 2
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "showExitDialog onClick negative"
+    const-string v1, "showExitDialog onClick negative"
 
     invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->a:Lmiuix/appcompat/app/AlertDialog;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->oe(Lmiuix/appcompat/app/AlertDialog;)V
+    invoke-static {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->se(Lmiuix/appcompat/app/AlertDialog;)V
 
     return-void
 .end method
 
-.method public static oe(Lmiuix/appcompat/app/AlertDialog;)V
+.method public static se(Lmiuix/appcompat/app/AlertDialog;)V
     .locals 1
 
     if-eqz p0, :cond_0
@@ -589,7 +586,7 @@
     return-void
 .end method
 
-.method public static sf(Landroid/view/View;Z)V
+.method public static uf(Landroid/view/View;Z)V
     .locals 1
 
     if-eqz p1, :cond_0
@@ -608,7 +605,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setClickable(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-nez p1, :cond_1
@@ -628,16 +625,15 @@
     invoke-virtual {p0, p1}, Landroid/view/View;->setClickable(Z)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
-.method public static vd(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
+.method public static yd(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
     .locals 2
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "showExitDialog onClick positive"
+    const-string v1, "showExitDialog onClick positive"
 
     invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -661,11 +657,11 @@
     :goto_0
     const-string v1, "pref_video_prompter_edit_exit_dialog_shown_key"
 
-    invoke-static {v1, v0}, LA/N;->i(Ljava/lang/String;Z)V
+    invoke-static {v1, v0}, LC/G;->f(Ljava/lang/String;Z)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->a:Lmiuix/appcompat/app/AlertDialog;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->oe(Lmiuix/appcompat/app/AlertDialog;)V
+    invoke-static {v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->se(Lmiuix/appcompat/app/AlertDialog;)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
@@ -678,14 +674,14 @@
 
 
 # virtual methods
-.method public final Ce()V
+.method public final Ge()V
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->e:Landroid/widget/ImageView;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->l:LE2/v;
+    iget-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->l:LG2/u;
 
-    iget-object v2, v1, LE2/v;->a:Ljava/lang/Object;
+    iget-object v2, v1, LG2/u;->a:Ljava/lang/Object;
 
     check-cast v2, Ljava/util/LinkedList;
 
@@ -697,11 +693,11 @@
 
     xor-int/2addr v2, v3
 
-    invoke-static {v0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->sf(Landroid/view/View;Z)V
+    invoke-static {v0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->uf(Landroid/view/View;Z)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->f:Landroid/widget/ImageView;
 
-    iget-object v2, v1, LE2/v;->b:Ljava/lang/Object;
+    iget-object v2, v1, LG2/u;->b:Ljava/lang/Object;
 
     check-cast v2, Ljava/util/LinkedList;
 
@@ -711,7 +707,7 @@
 
     xor-int/2addr v2, v3
 
-    invoke-static {v0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->sf(Landroid/view/View;Z)V
+    invoke-static {v0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->uf(Landroid/view/View;Z)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->g:Landroid/widget/ImageView;
 
@@ -719,7 +715,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_0
 
     invoke-virtual {p0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
 
@@ -741,7 +737,7 @@
 
     if-lez p0, :cond_0
 
-    iget-object p0, v1, LE2/v;->a:Ljava/lang/Object;
+    iget-object p0, v1, LG2/u;->a:Ljava/lang/Object;
 
     check-cast p0, Ljava/util/LinkedList;
 
@@ -757,15 +753,12 @@
     move v3, v2
 
     :goto_0
-    move v2, v3
-
-    :cond_1
-    invoke-static {v0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->sf(Landroid/view/View;Z)V
+    invoke-static {v0, v3}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->uf(Landroid/view/View;Z)V
 
     return-void
 .end method
 
-.method public final Fe(Z)V
+.method public final Je(Z)V
     .locals 2
 
     const/4 v0, 0x0
@@ -932,7 +925,7 @@
 
     move-result-object v2
 
-    invoke-static {v2}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v2}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v2
 
@@ -965,9 +958,9 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->k:Landroid/widget/FrameLayout;
 
-    new-instance v2, LE2/s;
+    new-instance v2, LG2/r;
 
-    invoke-direct {v2, p0}, LE2/s;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
+    invoke-direct {v2, p0}, LG2/r;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setOnApplyWindowInsetsListener(Landroid/view/View$OnApplyWindowInsetsListener;)V
 
@@ -1003,9 +996,9 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->i:Landroid/widget/EditText;
 
-    new-instance v1, LE2/t;
+    new-instance v1, LG2/s;
 
-    invoke-direct {v1, p0}, LE2/t;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
+    invoke-direct {v1, p0}, LG2/s;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
 
     const/4 v2, 0x1
 
@@ -1019,7 +1012,7 @@
 
     move-result-object p1
 
-    invoke-static {p1, v0}, LE2/w;->o(Landroidx/fragment/app/FragmentActivity;Z)Ljava/lang/String;
+    invoke-static {p1, v0}, LG2/v;->x(Landroidx/fragment/app/FragmentActivity;Z)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1034,7 +1027,7 @@
     :cond_1
     iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->i:Landroid/widget/EditText;
 
-    const v0, 0x7f1411d7
+    const v0, 0x7f141368
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1051,19 +1044,19 @@
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setHint(Ljava/lang/CharSequence;)V
 
     :goto_0
-    new-instance p1, LE2/u;
+    new-instance p1, LG2/t;
 
-    invoke-direct {p1, p0}, LE2/u;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
+    invoke-direct {p1, p0}, LG2/t;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->j:LE2/u;
+    iput-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->j:LG2/t;
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->i:Landroid/widget/EditText;
 
     invoke-virtual {v0, p1}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->uf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->wf()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->Ce()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->Ge()V
 
     return-void
 .end method
@@ -1075,7 +1068,7 @@
 
     move-result p1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->l:LE2/v;
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->l:LG2/u;
 
     const/4 v1, 0x0
 
@@ -1094,7 +1087,7 @@
 
     const-string p1, "import_text"
 
-    invoke-static {p1}, LG4/a;->i(Ljava/lang/String;)V
+    invoke-static {p1}, LI4/a;->i(Ljava/lang/String;)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
@@ -1113,21 +1106,21 @@
 
     move-result-object p0
 
-    sget-object p1, Ljc/x;->g:Ljc/x;
+    sget-object p1, Llc/w;->g:Llc/w;
 
-    sget-object v0, Ljc/x;->h:Ljc/x;
+    sget-object v0, Llc/w;->h:Llc/w;
 
-    sget-object v2, Ljc/x;->i:Ljc/x;
+    sget-object v2, Llc/w;->i:Llc/w;
 
-    filled-new-array {p1, v0, v2}, [Ljc/x;
+    filled-new-array {p1, v0, v2}, [Llc/w;
 
     move-result-object p1
 
     const v0, 0x8c36
 
-    invoke-static {p0, v0, v1, p1}, Ljc/a;->c(Landroidx/fragment/app/FragmentActivity;IZ[Ljc/x;)V
+    invoke-static {p0, v0, v1, p1}, Llc/a;->c(Landroidx/fragment/app/FragmentActivity;IZ[Llc/w;)V
 
-    goto/16 :goto_7
+    return-void
 
     :cond_1
     new-instance p1, Lmiuix/appcompat/app/AlertDialog$a;
@@ -1138,7 +1131,7 @@
 
     invoke-direct {p1, v0}, Lmiuix/appcompat/app/AlertDialog$a;-><init>(Landroid/content/Context;)V
 
-    const v0, 0x7f1411e4
+    const v0, 0x7f141375
 
     invoke-virtual {p1, v0}, Lmiuix/appcompat/app/AlertDialog$a;->J(I)V
 
@@ -1154,7 +1147,7 @@
 
     move-result-object v0
 
-    const v2, 0x7f1411e2
+    const v2, 0x7f141373
 
     invoke-virtual {p0, v2, v0}, Landroidx/fragment/app/Fragment;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -1162,7 +1155,7 @@
 
     invoke-virtual {p1, v0}, Lmiuix/appcompat/app/AlertDialog$a;->q(Ljava/lang/CharSequence;)V
 
-    const v0, 0x7f1405c0
+    const v0, 0x7f14060f
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1170,23 +1163,21 @@
 
     invoke-virtual {p1, v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->g(Ljava/lang/String;Z)V
 
-    new-instance v0, LE2/q;
+    new-instance v0, LG2/p;
 
-    const/4 v1, 0x0
+    invoke-direct {v0, p0}, LG2/p;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;)V
 
-    invoke-direct {v0, p0, v1}, LE2/q;-><init>(Landroidx/fragment/app/Fragment;I)V
-
-    const v1, 0x7f1411e3
+    const v1, 0x7f141374
 
     invoke-virtual {p1, v1, v0}, Lmiuix/appcompat/app/AlertDialog$a;->D(ILandroid/content/DialogInterface$OnClickListener;)V
 
-    new-instance v0, LE2/r;
+    new-instance v0, LG2/q;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, LE2/r;-><init>(Landroidx/fragment/app/Fragment;I)V
+    invoke-direct {v0, p0, v1}, LG2/q;-><init>(Ljava/lang/Object;I)V
 
-    const v1, 0x7f1411e0
+    const v1, 0x7f141371
 
     invoke-virtual {p1, v1, v0}, Lmiuix/appcompat/app/AlertDialog$a;->u(ILandroid/content/DialogInterface$OnClickListener;)V
 
@@ -1196,7 +1187,7 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->b:Lmiuix/appcompat/app/AlertDialog;
 
-    goto/16 :goto_7
+    return-void
 
     :sswitch_1
     iput-boolean v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->n:Z
@@ -1209,7 +1200,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->i:Landroid/widget/EditText;
 
-    iget-object p1, v0, LE2/v;->a:Ljava/lang/Object;
+    iget-object p1, v0, LG2/u;->a:Ljava/lang/Object;
 
     check-cast p1, Ljava/util/LinkedList;
 
@@ -1217,9 +1208,9 @@
 
     move-result-object p1
 
-    check-cast p1, LE2/a;
+    check-cast p1, LG2/a;
 
-    iget-object v0, v0, LE2/v;->b:Ljava/lang/Object;
+    iget-object v0, v0, LG2/u;->b:Ljava/lang/Object;
 
     check-cast v0, Ljava/util/LinkedList;
 
@@ -1231,20 +1222,20 @@
 
     move-result-object v0
 
-    iget-boolean v1, p1, LE2/a;->d:Z
+    iget-boolean v1, p1, LG2/a;->d:Z
 
-    iget v2, p1, LE2/a;->b:I
+    iget v2, p1, LG2/a;->b:I
 
     if-eqz v1, :cond_2
 
-    iget p1, p1, LE2/a;->c:I
+    iget p1, p1, LG2/a;->c:I
 
     invoke-interface {v0, v2, p1}, Landroid/text/Editable;->delete(II)Landroid/text/Editable;
 
     goto :goto_0
 
     :cond_2
-    iget-object p1, p1, LE2/a;->a:Ljava/lang/CharSequence;
+    iget-object p1, p1, LG2/a;->a:Ljava/lang/CharSequence;
 
     invoke-interface {v0, v2, p1}, Landroid/text/Editable;->insert(ILjava/lang/CharSequence;)Landroid/text/Editable;
 
@@ -1257,7 +1248,7 @@
     :goto_0
     invoke-virtual {p0, v2}, Landroid/widget/EditText;->setSelection(I)V
 
-    goto/16 :goto_7
+    return-void
 
     :sswitch_2
     iput-boolean v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->n:Z
@@ -1270,7 +1261,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->i:Landroid/widget/EditText;
 
-    iget-object p1, v0, LE2/v;->b:Ljava/lang/Object;
+    iget-object p1, v0, LG2/u;->b:Ljava/lang/Object;
 
     check-cast p1, Ljava/util/LinkedList;
 
@@ -1278,9 +1269,9 @@
 
     move-result-object p1
 
-    check-cast p1, LE2/a;
+    check-cast p1, LG2/a;
 
-    iget-object v0, v0, LE2/v;->a:Ljava/lang/Object;
+    iget-object v0, v0, LG2/u;->a:Ljava/lang/Object;
 
     check-cast v0, Ljava/util/LinkedList;
 
@@ -1292,13 +1283,13 @@
 
     move-result-object v0
 
-    iget-boolean v1, p1, LE2/a;->d:Z
+    iget-boolean v1, p1, LG2/a;->d:Z
 
-    iget v2, p1, LE2/a;->b:I
+    iget v2, p1, LG2/a;->b:I
 
     if-eqz v1, :cond_3
 
-    iget-object p1, p1, LE2/a;->a:Ljava/lang/CharSequence;
+    iget-object p1, p1, LG2/a;->a:Ljava/lang/CharSequence;
 
     invoke-interface {v0, v2, p1}, Landroid/text/Editable;->insert(ILjava/lang/CharSequence;)Landroid/text/Editable;
 
@@ -1311,14 +1302,14 @@
     goto :goto_1
 
     :cond_3
-    iget p1, p1, LE2/a;->c:I
+    iget p1, p1, LG2/a;->c:I
 
     invoke-interface {v0, v2, p1}, Landroid/text/Editable;->delete(II)Landroid/text/Editable;
 
     :goto_1
     invoke-virtual {p0, v2}, Landroid/widget/EditText;->setSelection(I)V
 
-    goto/16 :goto_7
+    return-void
 
     :sswitch_3
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -1327,9 +1318,9 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->re()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->ve()V
 
-    goto/16 :goto_7
+    return-void
 
     :sswitch_4
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -1480,15 +1471,15 @@
 
     move-result-object v0
 
-    const v2, 0x7f1411dc
+    const v2, 0x7f14136d
 
-    invoke-static {v0, v2, v1}, LA/g4;->c(Landroid/content/Context;IZ)V
+    invoke-static {v0, v2, v1}, LC/E3;->c(Landroid/content/Context;IZ)V
 
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1500,7 +1491,7 @@
     :goto_6
     const-string p1, "prompter_text_edit_save"
 
-    invoke-static {p1}, LG4/a;->i(Ljava/lang/String;)V
+    invoke-static {p1}, LI4/a;->i(Ljava/lang/String;)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
@@ -1530,7 +1521,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->i:Landroid/widget/EditText;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->j:LE2/u;
+    iget-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->j:LG2/t;
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->removeTextChangedListener(Landroid/text/TextWatcher;)V
 
@@ -1549,11 +1540,11 @@
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onPause()V
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->q1()Z
+    invoke-virtual {v0}, LI7/c;->q1()Z
 
     move-result v0
 
@@ -1569,16 +1560,16 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, LA/Z3;->b(Landroid/app/Application;Z)V
+    invoke-static {v0, v1}, LC/z3;->b(Landroid/app/Application;Z)V
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->b:Lmiuix/appcompat/app/AlertDialog;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->oe(Lmiuix/appcompat/app/AlertDialog;)V
+    invoke-static {v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->se(Lmiuix/appcompat/app/AlertDialog;)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->a:Lmiuix/appcompat/app/AlertDialog;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->oe(Lmiuix/appcompat/app/AlertDialog;)V
+    invoke-static {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->se(Lmiuix/appcompat/app/AlertDialog;)V
 
     return-void
 .end method
@@ -1588,11 +1579,11 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->onResume()V
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->q1()Z
+    invoke-virtual {v0}, LI7/c;->q1()Z
 
     move-result v0
 
@@ -1608,28 +1599,28 @@
 
     move-result-object v0
 
-    invoke-static {v0, v1}, LA/Z3;->b(Landroid/app/Application;Z)V
+    invoke-static {v0, v1}, LC/z3;->b(Landroid/app/Application;Z)V
 
     :cond_0
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
     const-string v2, "pref_video_prompter_edit_exit_dialog_shown_key"
 
-    invoke-virtual {v0, v2, v1}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {v0, v2, v1}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result v0
 
     iput-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->c:Z
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
     const-string v2, "pref_video_prompter_edit_tip_dialog_shown_key"
 
-    invoke-virtual {v0, v2, v1}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {v0, v2, v1}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -1638,7 +1629,7 @@
     return-void
 .end method
 
-.method public final re()V
+.method public final ve()V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->g:Landroid/widget/ImageView;
@@ -1655,7 +1646,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->c:Z
@@ -1668,7 +1659,7 @@
 
     invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     new-instance v0, Lmiuix/appcompat/app/AlertDialog$a;
@@ -1679,7 +1670,7 @@
 
     invoke-direct {v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;-><init>(Landroid/content/Context;)V
 
-    const v1, 0x7f1411da
+    const v1, 0x7f14136b
 
     invoke-virtual {v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->J(I)V
 
@@ -1687,11 +1678,11 @@
 
     invoke-virtual {v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->f(Z)V
 
-    const v1, 0x7f1411d9
+    const v1, 0x7f14136a
 
     invoke-virtual {v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->p(I)V
 
-    const v1, 0x7f1405c0
+    const v1, 0x7f14060f
 
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1701,21 +1692,21 @@
 
     invoke-virtual {v0, v1, v2}, Lmiuix/appcompat/app/AlertDialog$a;->g(Ljava/lang/String;Z)V
 
-    new-instance v1, LE2/n;
+    new-instance v1, LG2/m;
 
-    invoke-direct {v1, p0, v2}, LE2/n;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LG2/m;-><init>(Lcom/android/camera/fragment/BaseFragment;I)V
 
-    const v2, 0x7f1411e3
+    const v2, 0x7f141374
 
     invoke-virtual {v0, v2, v1}, Lmiuix/appcompat/app/AlertDialog$a;->D(ILandroid/content/DialogInterface$OnClickListener;)V
 
-    new-instance v1, LE2/o;
+    new-instance v1, LG2/n;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, v2, p0}, LE2/o;-><init>(ILandroid/view/View$OnClickListener;)V
+    invoke-direct {v1, p0, v2}, LG2/n;-><init>(Lcom/android/camera/fragment/BaseFragment;I)V
 
-    const v2, 0x7f1411e0
+    const v2, 0x7f141371
 
     invoke-virtual {v0, v2, v1}, Lmiuix/appcompat/app/AlertDialog$a;->u(ILandroid/content/DialogInterface$OnClickListener;)V
 
@@ -1725,7 +1716,7 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->a:Lmiuix/appcompat/app/AlertDialog;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
@@ -1734,11 +1725,10 @@
 
     invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
-    :goto_0
     return-void
 .end method
 
-.method public final uf()V
+.method public final wf()V
     .locals 9
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->i:Landroid/widget/EditText;
@@ -1751,7 +1741,7 @@
 
     const v2, 0x7f060adc
 
-    const v3, 0x7f1411e5
+    const v3, 0x7f141376
 
     const/4 v4, 0x0
 
@@ -1801,9 +1791,9 @@
 
     invoke-virtual {v0, v2}, Landroid/widget/TextView;->setTextColor(I)V
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->Fe(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->Je(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->i:Landroid/widget/EditText;
@@ -1858,9 +1848,9 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->Fe(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->Je(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->h:Landroid/widget/TextView;
@@ -1875,9 +1865,8 @@
 
     invoke-virtual {v0, v2}, Landroid/widget/TextView;->setTextColor(I)V
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->Fe(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->Je(Z)V
 
     :cond_2
-    :goto_0
     return-void
 .end method

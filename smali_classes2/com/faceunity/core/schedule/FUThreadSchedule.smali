@@ -13,7 +13,7 @@
         "",
         "<init>",
         "()V",
-        "Lkf/A;",
+        "Lnf/x;",
         "startThread",
         "",
         "isBackgroundThreadStart",
@@ -22,7 +22,7 @@
         "Lkotlin/Function0;",
         "unit",
         "queueBackgroundEvent",
-        "(Lzf/a;)V",
+        "(LCf/a;)V",
         "queueGLEvent",
         "queueThreadPoolEvent",
         "",
@@ -36,7 +36,7 @@
         "Ljava/lang/Object;",
         "Ljava/util/concurrent/ThreadPoolExecutor;",
         "mCachedThreadPool$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMCachedThreadPool",
         "()Ljava/util/concurrent/ThreadPoolExecutor;",
         "mCachedThreadPool",
@@ -52,7 +52,7 @@
 
 
 # instance fields
-.field private final mCachedThreadPool$delegate:Lkf/f;
+.field private final mCachedThreadPool$delegate:Lnf/e;
 
 .field private mControllerHandler:Landroid/os/Handler;
 
@@ -79,11 +79,11 @@
 
     sget-object v0, Lcom/faceunity/core/schedule/FUThreadSchedule$mCachedThreadPool$2;->INSTANCE:Lcom/faceunity/core/schedule/FUThreadSchedule$mCachedThreadPool$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/schedule/FUThreadSchedule;->mCachedThreadPool$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/schedule/FUThreadSchedule;->mCachedThreadPool$delegate:Lnf/e;
 
     return-void
 .end method
@@ -91,9 +91,9 @@
 .method private final getMCachedThreadPool()Ljava/util/concurrent/ThreadPoolExecutor;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/schedule/FUThreadSchedule;->mCachedThreadPool$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/schedule/FUThreadSchedule;->mCachedThreadPool$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -164,7 +164,7 @@
 
     iput-wide v2, p0, Lcom/faceunity/core/schedule/FUThreadSchedule;->mControllerThreadId:J
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -191,22 +191,21 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public final queueBackgroundEvent(Lzf/a;)V
+.method public final queueBackgroundEvent(LCf/a;)V
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -240,9 +239,9 @@
 
     if-nez v0, :cond_1
 
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/faceunity/core/schedule/FUThreadSchedule;->mControllerHandler:Landroid/os/Handler;
@@ -251,22 +250,21 @@
 
     new-instance v0, Lcom/faceunity/core/schedule/FUThreadSchedule$sam$java_lang_Runnable$0;
 
-    invoke-direct {v0, p1}, Lcom/faceunity/core/schedule/FUThreadSchedule$sam$java_lang_Runnable$0;-><init>(Lzf/a;)V
+    invoke-direct {v0, p1}, Lcom/faceunity/core/schedule/FUThreadSchedule$sam$java_lang_Runnable$0;-><init>(LCf/a;)V
 
     invoke-virtual {p0, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
-.method public final queueGLEvent(Lzf/a;)V
+.method public final queueGLEvent(LCf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -281,18 +279,18 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/support/FURenderBridge;->doGLThreadAction$lib_core_release(Lzf/a;)V
+    invoke-virtual {p0, p1}, Lcom/faceunity/core/support/FURenderBridge;->doGLThreadAction$lib_core_release(LCf/a;)V
 
     return-void
 .end method
 
-.method public final queueThreadPoolEvent(Lzf/a;)V
+.method public final queueThreadPoolEvent(LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -307,7 +305,7 @@
 
     new-instance v0, Lcom/faceunity/core/schedule/FUThreadSchedule$sam$java_lang_Runnable$0;
 
-    invoke-direct {v0, p1}, Lcom/faceunity/core/schedule/FUThreadSchedule$sam$java_lang_Runnable$0;-><init>(Lzf/a;)V
+    invoke-direct {v0, p1}, Lcom/faceunity/core/schedule/FUThreadSchedule$sam$java_lang_Runnable$0;-><init>(LCf/a;)V
 
     invoke-virtual {p0, v0}, Ljava/util/concurrent/ThreadPoolExecutor;->execute(Ljava/lang/Runnable;)V
 
@@ -358,7 +356,7 @@
 
     iput-wide v1, p0, Lcom/faceunity/core/schedule/FUThreadSchedule;->mControllerThreadId:J
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

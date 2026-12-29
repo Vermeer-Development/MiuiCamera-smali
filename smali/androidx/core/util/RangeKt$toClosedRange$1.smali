@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements LFf/a;
+.implements LIf/a;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/util/RangeKt;->toClosedRange(Landroid/util/Range;)LFf/a;
+    value = Landroidx/core/util/RangeKt;->toClosedRange(Landroid/util/Range;)LIf/a;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LFf/a<",
+        "LIf/a<",
         "TT;>;"
     }
 .end annotation
@@ -30,7 +30,7 @@
     }
     d2 = {
         "androidx/core/util/RangeKt$toClosedRange$1",
-        "LFf/a;",
+        "LIf/a;",
         "kotlin.jvm.PlatformType",
         "getEndInclusive",
         "()Ljava/lang/Comparable;",
@@ -92,7 +92,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0}, LFf/a;->getStart()Ljava/lang/Comparable;
+    invoke-interface {p0}, LIf/a;->getStart()Ljava/lang/Comparable;
 
     move-result-object v0
 
@@ -102,7 +102,7 @@
 
     if-ltz v0, :cond_0
 
-    invoke-interface {p0}, LFf/a;->getEndInclusive()Ljava/lang/Comparable;
+    invoke-interface {p0}, LIf/a;->getEndInclusive()Ljava/lang/Comparable;
 
     move-result-object p0
 
@@ -114,12 +114,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -160,11 +159,11 @@
 .method public isEmpty()Z
     .locals 1
 
-    invoke-interface {p0}, LFf/a;->getStart()Ljava/lang/Comparable;
+    invoke-interface {p0}, LIf/a;->getStart()Ljava/lang/Comparable;
 
     move-result-object v0
 
-    invoke-interface {p0}, LFf/a;->getEndInclusive()Ljava/lang/Comparable;
+    invoke-interface {p0}, LIf/a;->getEndInclusive()Ljava/lang/Comparable;
 
     move-result-object p0
 
@@ -176,11 +175,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

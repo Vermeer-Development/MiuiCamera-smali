@@ -38,13 +38,13 @@
 
     iget-object p0, p0, Lmiuix/preference/GalleryPreference$c;->a:Lmiuix/preference/GalleryPreference;
 
-    iget-object p3, p0, Lmiuix/preference/GalleryPreference;->r:Lsi/d;
+    iget-object p3, p0, Lmiuix/preference/GalleryPreference;->r:Lwi/f;
 
-    invoke-virtual {p3, p1}, Lsi/d;->setCurrentPosition(I)V
+    invoke-virtual {p3, p1}, Lwi/f;->setCurrentPosition(I)V
 
-    iget-object p0, p0, Lmiuix/preference/GalleryPreference;->r:Lsi/d;
+    iget-object p0, p0, Lmiuix/preference/GalleryPreference;->r:Lwi/f;
 
-    invoke-virtual {p0, p2}, Lsi/d;->setCurrentPositionOffset(F)V
+    invoke-virtual {p0, p2}, Lwi/f;->setCurrentPositionOffset(F)V
 
     return-void
 .end method

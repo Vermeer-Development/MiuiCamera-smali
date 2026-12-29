@@ -16,7 +16,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Landroidx/activity/result/contract/ActivityResultContract<",
-        "Lkf/A;",
+        "Lnf/x;",
         "TO;>;"
     }
 .end annotation
@@ -28,13 +28,13 @@
     d2 = {
         "androidx/activity/result/ActivityResultCallerLauncher$resultContract$2$1",
         "Landroidx/activity/result/contract/ActivityResultContract;",
-        "Lkf/A;",
+        "Lnf/x;",
         "Landroid/content/Context;",
         "context",
         "input",
         "Landroid/content/Intent;",
         "createIntent",
-        "(Landroid/content/Context;Lkf/A;)Landroid/content/Intent;",
+        "(Landroid/content/Context;Lnf/x;)Landroid/content/Intent;",
         "",
         "resultCode",
         "intent",
@@ -87,16 +87,16 @@
     .locals 0
 
     .line 1
-    check-cast p2, Lkf/A;
+    check-cast p2, Lnf/x;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/activity/result/ActivityResultCallerLauncher$resultContract$2$1;->createIntent(Landroid/content/Context;Lkf/A;)Landroid/content/Intent;
+    invoke-virtual {p0, p1, p2}, Landroidx/activity/result/ActivityResultCallerLauncher$resultContract$2$1;->createIntent(Landroid/content/Context;Lnf/x;)Landroid/content/Intent;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public createIntent(Landroid/content/Context;Lkf/A;)Landroid/content/Intent;
+.method public createIntent(Landroid/content/Context;Lnf/x;)Landroid/content/Intent;
     .locals 1
 
     const-string v0, "context"

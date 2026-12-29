@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/android/camera/ui/A;
+.implements Lcom/android/camera/ui/y;
 
 
 # annotations
@@ -15,13 +15,13 @@
 
 
 # static fields
-.field public static final M0:I
+.field public static final L0:I
 
 
 # instance fields
 .field public A:F
 
-.field public A0:I
+.field public A0:Z
 
 .field public B0:Z
 
@@ -29,25 +29,23 @@
 
 .field public C0:Z
 
-.field public D0:Z
+.field public D0:Landroid/animation/ValueAnimator;
 
-.field public E0:Landroid/animation/ValueAnimator;
+.field public final E0:Z
 
-.field public final F0:Z
+.field public F0:F
 
-.field public G0:F
+.field public final G0:Landroid/graphics/Paint;
 
 .field public H:Z
 
-.field public final H0:Landroid/graphics/Paint;
+.field public final H0:I
 
 .field public final I0:I
 
-.field public final J0:I
+.field public final J0:Lcom/android/camera/ui/FocusView$a;
 
-.field public final K0:Lcom/android/camera/ui/FocusView$a;
-
-.field public L0:Z
+.field public K0:Z
 
 .field public M:I
 
@@ -59,6 +57,8 @@
 
 .field public c:I
 
+.field public c0:I
+
 .field public d:I
 
 .field public d0:I
@@ -69,27 +69,27 @@
 
 .field public f:I
 
-.field public f0:I
+.field public f0:F
 
 .field public final g:I
 
-.field public g0:F
+.field public g0:Z
 
 .field public final h:Landroid/graphics/Rect;
 
-.field public h0:Z
+.field public final h0:Landroid/view/GestureDetector;
 
 .field public i:Landroid/graphics/Rect;
 
-.field public final i0:Landroid/view/GestureDetector;
+.field public i0:Lcom/android/camera/ui/x;
 
 .field public j:Landroid/graphics/Rect;
 
-.field public j0:Lcom/android/camera/ui/z;
+.field public j0:Lcom/android/camera/ui/x;
 
 .field public k:F
 
-.field public k0:Lcom/android/camera/ui/z;
+.field public k0:I
 
 .field public l:Z
 
@@ -97,11 +97,11 @@
 
 .field public m:I
 
-.field public m0:I
+.field public m0:Z
 
 .field public n:I
 
-.field public n0:Z
+.field public n0:J
 
 .field public o:I
 
@@ -109,11 +109,11 @@
 
 .field public p:I
 
-.field public p0:J
+.field public p0:Lcom/android/camera/module/BaseModule;
 
 .field public volatile q:Z
 
-.field public q0:Lcom/android/camera/module/BaseModule;
+.field public q0:I
 
 .field public final r:Lcom/android/camera/Camera;
 
@@ -125,27 +125,27 @@
 
 .field public t:I
 
-.field public t0:I
+.field public t0:Z
 
 .field public u:I
 
-.field public u0:Z
+.field public final u0:Lk5/v;
 
-.field public final v0:Li5/z;
+.field public final v0:Lk5/c;
 
 .field public w:I
 
-.field public final w0:Li5/c;
+.field public final w0:Lk5/u;
 
 .field public x:I
 
-.field public final x0:Li5/y;
+.field public final x0:Lk5/e;
 
 .field public y:F
 
-.field public final y0:Li5/f;
+.field public y0:Z
 
-.field public z0:Z
+.field public z0:I
 
 
 # direct methods
@@ -154,11 +154,11 @@
 
     const/high16 v0, 0x40400000    # 3.0f
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v0
 
-    sput v0, Lcom/android/camera/ui/FocusView;->M0:I
+    sput v0, Lcom/android/camera/ui/FocusView;->L0:I
 
     return-void
 .end method
@@ -184,15 +184,15 @@
 
     iput v1, p0, Lcom/android/camera/ui/FocusView;->M:I
 
-    iput v0, p0, Lcom/android/camera/ui/FocusView;->t0:I
+    iput v0, p0, Lcom/android/camera/ui/FocusView;->s0:I
 
     const/4 v2, 0x0
 
-    iput-object v2, p0, Lcom/android/camera/ui/FocusView;->E0:Landroid/animation/ValueAnimator;
+    iput-object v2, p0, Lcom/android/camera/ui/FocusView;->D0:Landroid/animation/ValueAnimator;
 
     const/high16 v2, 0x3f800000    # 1.0f
 
-    iput v2, p0, Lcom/android/camera/ui/FocusView;->G0:F
+    iput v2, p0, Lcom/android/camera/ui/FocusView;->F0:F
 
     new-instance v3, Lcom/android/camera/ui/FocusView$a;
 
@@ -202,9 +202,9 @@
 
     invoke-direct {v3, p0, v4}, Lcom/android/camera/ui/FocusView$a;-><init>(Lcom/android/camera/ui/FocusView;Landroid/os/Looper;)V
 
-    iput-object v3, p0, Lcom/android/camera/ui/FocusView;->K0:Lcom/android/camera/ui/FocusView$a;
+    iput-object v3, p0, Lcom/android/camera/ui/FocusView;->J0:Lcom/android/camera/ui/FocusView$a;
 
-    iput-boolean p2, p0, Lcom/android/camera/ui/FocusView;->L0:Z
+    iput-boolean p2, p0, Lcom/android/camera/ui/FocusView;->K0:Z
 
     new-instance v3, Lcom/android/camera/ui/FocusView$c;
 
@@ -216,7 +216,7 @@
 
     iput-object v4, p0, Lcom/android/camera/ui/FocusView;->r:Lcom/android/camera/Camera;
 
-    invoke-static {}, Ls0/e;->w()Z
+    invoke-static {}, Lu0/d;->w()Z
 
     move-result v5
 
@@ -230,27 +230,27 @@
     const v5, 0x42dc999a    # 110.3f
 
     :goto_0
-    invoke-static {v5}, Ls0/e;->b(F)I
+    invoke-static {v5}, Lu0/d;->b(F)I
 
     move-result v5
 
-    iput v5, p0, Lcom/android/camera/ui/FocusView;->I0:I
+    iput v5, p0, Lcom/android/camera/ui/FocusView;->H0:I
 
     const v5, 0x7f0705c3
 
-    invoke-static {v5}, LA3/E2;->a(I)I
+    invoke-static {v5}, LB2/m;->d(I)I
 
     move-result v5
 
     const v6, 0x3f2a3d71    # 0.665f
 
-    invoke-static {v6}, Ls0/e;->b(F)I
+    invoke-static {v6}, Lu0/d;->b(F)I
 
     move-result v6
 
     sub-int/2addr v5, v6
 
-    iput v5, p0, Lcom/android/camera/ui/FocusView;->J0:I
+    iput v5, p0, Lcom/android/camera/ui/FocusView;->I0:I
 
     new-instance v5, Landroid/graphics/Rect;
 
@@ -270,15 +270,15 @@
 
     invoke-direct {v5, p1, v3, v6}, Landroid/view/GestureDetector;-><init>(Landroid/content/Context;Landroid/view/GestureDetector$OnGestureListener;Landroid/os/Handler;)V
 
-    iput-object v5, p0, Lcom/android/camera/ui/FocusView;->i0:Landroid/view/GestureDetector;
+    iput-object v5, p0, Lcom/android/camera/ui/FocusView;->h0:Landroid/view/GestureDetector;
 
     invoke-virtual {v5, p2}, Landroid/view/GestureDetector;->setIsLongpressEnabled(Z)V
 
-    sget v3, Ls0/e;->g:I
+    sget v3, Lu0/d;->g:I
 
     iput v3, p0, Lcom/android/camera/ui/FocusView;->m:I
 
-    sget v5, Ls0/e;->f:I
+    sget v5, Lu0/d;->f:I
 
     iput v5, p0, Lcom/android/camera/ui/FocusView;->n:I
 
@@ -334,7 +334,7 @@
 
     invoke-virtual {v3, v6}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
-    const v3, 0x7f0806cd
+    const v3, 0x7f0806ce
 
     invoke-static {p1, v3}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
@@ -368,59 +368,59 @@
 
     invoke-virtual {v3, v6}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
-    new-instance v3, Li5/z;
+    new-instance v3, Lk5/v;
 
-    invoke-direct {v3}, Li5/z;-><init>()V
+    invoke-direct {v3}, Lk5/v;-><init>()V
 
-    iput-object v3, p0, Lcom/android/camera/ui/FocusView;->v0:Li5/z;
+    iput-object v3, p0, Lcom/android/camera/ui/FocusView;->u0:Lk5/v;
 
-    new-instance v6, Li5/c;
+    new-instance v6, Lk5/c;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v7
 
-    invoke-direct {v6, v7}, Li5/c;-><init>(Landroid/content/Context;)V
+    invoke-direct {v6, v7}, Lk5/c;-><init>(Landroid/content/Context;)V
 
-    iput-object v6, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iput-object v6, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
-    iget-object v7, v6, Li5/h;->f:Li5/m;
+    iget-object v7, v6, Lk5/f;->f:Lk5/k;
 
-    iput-object v3, v7, Li5/m;->J:Li5/z;
+    iput-object v3, v7, Lk5/k;->J:Lk5/v;
 
     invoke-virtual {v6, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
-    new-instance v6, Li5/a;
+    new-instance v6, Lk5/a;
 
     invoke-direct {v6}, Landroid/graphics/drawable/Drawable;-><init>()V
 
     const/high16 v7, -0x40800000    # -1.0f
 
-    iput v7, v6, Li5/a;->c:F
+    iput v7, v6, Lk5/a;->c:F
 
-    iput v7, v6, Li5/a;->d:F
+    iput v7, v6, Lk5/a;->d:F
 
-    new-instance v7, Li5/l;
+    new-instance v7, Lk5/j;
 
-    invoke-direct {v7, p1}, Lh5/c;-><init>(Landroid/content/Context;)V
+    invoke-direct {v7, p1}, Lj5/c;-><init>(Landroid/content/Context;)V
 
-    iput-object v7, v6, Li5/a;->a:Li5/l;
+    iput-object v7, v6, Lk5/a;->a:Lk5/j;
 
-    new-instance v8, Li5/q;
+    new-instance v8, Lk5/n;
 
-    invoke-direct {v8, p1}, Li5/q;-><init>(Landroid/content/Context;)V
+    invoke-direct {v8, p1}, Lk5/n;-><init>(Landroid/content/Context;)V
 
-    new-instance v9, Li5/r;
+    new-instance v9, Lk5/o;
 
-    invoke-direct {v9, p1}, Li5/r;-><init>(Landroid/content/Context;)V
+    invoke-direct {v9, p1}, Lk5/o;-><init>(Landroid/content/Context;)V
 
-    new-instance v10, Li5/m;
+    new-instance v10, Lk5/k;
 
-    invoke-direct {v10, p1}, Lh5/c;-><init>(Landroid/content/Context;)V
+    invoke-direct {v10, p1}, Lj5/c;-><init>(Landroid/content/Context;)V
 
-    iput-object v10, v6, Li5/a;->b:Li5/m;
+    iput-object v10, v6, Lk5/a;->b:Lk5/k;
 
-    invoke-static {v2}, Ls0/e;->b(F)I
+    invoke-static {v2}, Lu0/d;->b(F)I
 
     move-result v6
 
@@ -430,29 +430,29 @@
 
     const/16 v12, 0xff
 
-    invoke-virtual {v7, v2, v11, v12, v6}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v7, v2, v11, v12, v6}, Lj5/c;->l(FIIF)V
 
-    invoke-static {v2}, Ls0/e;->b(F)I
-
-    move-result v6
-
-    int-to-float v6, v6
-
-    sget v11, Li5/a;->e:I
-
-    invoke-virtual {v8, v2, v11, v12, v6}, Lh5/c;->l(FIIF)V
-
-    invoke-static {v2}, Ls0/e;->b(F)I
+    invoke-static {v2}, Lu0/d;->b(F)I
 
     move-result v6
 
     int-to-float v6, v6
 
-    invoke-virtual {v9, v2, v11, v12, v6}, Lh5/c;->l(FIIF)V
+    sget v11, Lk5/a;->e:I
+
+    invoke-virtual {v8, v2, v11, v12, v6}, Lj5/c;->l(FIIF)V
+
+    invoke-static {v2}, Lu0/d;->b(F)I
+
+    move-result v6
+
+    int-to-float v6, v6
+
+    invoke-virtual {v9, v2, v11, v12, v6}, Lj5/c;->l(FIIF)V
 
     const v6, 0x3fa66666    # 1.3f
 
-    invoke-static {v6}, Ls0/e;->b(F)I
+    invoke-static {v6}, Lu0/d;->b(F)I
 
     move-result v6
 
@@ -460,95 +460,95 @@
 
     const/16 v12, 0xf0
 
-    invoke-virtual {v10, v2, v11, v12, v6}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v10, v2, v11, v12, v6}, Lj5/c;->l(FIIF)V
 
-    invoke-virtual {v7}, Lh5/c;->h()V
+    invoke-virtual {v7}, Lj5/c;->h()V
 
-    invoke-virtual {v8}, Lh5/c;->h()V
+    invoke-virtual {v8}, Lj5/c;->h()V
 
-    invoke-virtual {v9}, Lh5/c;->h()V
+    invoke-virtual {v9}, Lj5/c;->h()V
 
-    invoke-virtual {v10}, Lh5/c;->h()V
+    invoke-virtual {v10}, Lj5/c;->h()V
 
-    iput-object v3, v10, Li5/m;->J:Li5/z;
+    iput-object v3, v10, Lk5/k;->J:Lk5/v;
 
-    new-instance v6, Li5/y;
+    new-instance v6, Lk5/u;
 
-    invoke-direct {v6, p1}, Li5/y;-><init>(Landroid/content/Context;)V
+    invoke-direct {v6, p1}, Lk5/u;-><init>(Landroid/content/Context;)V
 
-    iput-object v6, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    iput-object v6, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
-    new-instance v7, Li5/z;
+    new-instance v7, Lk5/v;
 
-    invoke-direct {v7}, Li5/z;-><init>()V
+    invoke-direct {v7}, Lk5/v;-><init>()V
 
-    iput-object v7, v6, Li5/y;->x:Li5/z;
+    iput-object v7, v6, Lk5/u;->x:Lk5/v;
 
     const/4 v8, 0x6
 
-    iput v8, v7, Li5/z;->a:I
+    iput v8, v7, Lk5/v;->a:I
 
     const/high16 v7, 0x3fc00000    # 1.5f
 
-    invoke-static {v7}, Ls0/e;->b(F)I
+    invoke-static {v7}, Lu0/d;->b(F)I
 
-    iget-object v7, v6, Li5/y;->x:Li5/z;
+    iget-object v7, v6, Lk5/u;->x:Lk5/v;
 
     const/high16 v8, 0x40a00000    # 5.0f
 
-    invoke-static {v8}, Ls0/e;->b(F)I
+    invoke-static {v8}, Lu0/d;->b(F)I
 
     invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v7, v6, Li5/y;->x:Li5/z;
+    iget-object v7, v6, Lk5/u;->x:Lk5/v;
 
     const/high16 v9, 0x40f00000    # 7.5f
 
-    invoke-static {v9}, Ls0/e;->b(F)I
+    invoke-static {v9}, Lu0/d;->b(F)I
 
     invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v7, v6, Li5/y;->x:Li5/z;
+    iget-object v7, v6, Lk5/u;->x:Lk5/v;
 
-    invoke-static {v8}, Ls0/e;->b(F)I
+    invoke-static {v8}, Lu0/d;->b(F)I
 
     invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v7, v6, Li5/y;->x:Li5/z;
+    iget-object v7, v6, Lk5/u;->x:Lk5/v;
 
-    iget-object v8, v6, Li5/y;->w:Li5/m;
+    iget-object v8, v6, Lk5/u;->w:Lk5/k;
 
-    iput-object v7, v8, Li5/m;->J:Li5/z;
+    iput-object v7, v8, Lk5/k;->J:Lk5/v;
 
-    iput-object v5, v8, Li5/m;->I:Landroid/graphics/Bitmap;
+    iput-object v5, v8, Lk5/k;->I:Landroid/graphics/Bitmap;
 
-    new-instance v7, Li5/z;
+    new-instance v7, Lk5/v;
 
-    invoke-direct {v7}, Li5/z;-><init>()V
+    invoke-direct {v7}, Lk5/v;-><init>()V
 
-    iput-object v7, v6, Li5/y;->y:Li5/z;
+    iput-object v7, v6, Lk5/u;->y:Lk5/v;
 
-    iput v0, v7, Li5/z;->a:I
+    iput v0, v7, Lk5/v;->a:I
 
-    iget-object v6, v6, Li5/y;->u:Li5/m;
+    iget-object v6, v6, Lk5/u;->u:Lk5/k;
 
-    iput-object v7, v6, Li5/m;->J:Li5/z;
+    iput-object v7, v6, Lk5/k;->J:Lk5/v;
 
-    iput-object v5, v6, Li5/m;->I:Landroid/graphics/Bitmap;
+    iput-object v5, v6, Lk5/k;->I:Landroid/graphics/Bitmap;
 
-    new-instance v5, Li5/f;
+    new-instance v5, Lk5/e;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v6
 
-    invoke-direct {v5, v6}, Li5/f;-><init>(Landroid/content/Context;)V
+    invoke-direct {v5, v6}, Lk5/e;-><init>(Landroid/content/Context;)V
 
-    iput-object v5, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iput-object v5, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
-    iget-object v6, v5, Li5/h;->f:Li5/m;
+    iget-object v6, v5, Lk5/f;->f:Lk5/k;
 
-    iput-object v3, v6, Li5/m;->J:Li5/z;
+    iput-object v3, v6, Lk5/k;->J:Lk5/v;
 
     invoke-virtual {v5, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
@@ -586,11 +586,11 @@
     move v0, p2
 
     :goto_1
-    iput-boolean v0, p0, Lcom/android/camera/ui/FocusView;->F0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ui/FocusView;->E0:Z
 
     const-string p1, "FocusView: is global animation available: "
 
-    invoke-static {p1, v0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p1, v0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p1
 
@@ -612,9 +612,9 @@
 
     iput-object v0, p2, Lcom/android/camera/ui/FocusView$d;->a:Ljava/lang/ref/WeakReference;
 
-    invoke-static {p1, p2}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p1, p2}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
-    sget-boolean p1, Lt6/b;->J:Z
+    sget-boolean p1, Lv6/b;->J:Z
 
     if-eqz p1, :cond_2
 
@@ -622,7 +622,7 @@
 
     invoke-direct {p1}, Landroid/graphics/Paint;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/ui/FocusView;->H0:Landroid/graphics/Paint;
+    iput-object p1, p0, Lcom/android/camera/ui/FocusView;->G0:Landroid/graphics/Paint;
 
     invoke-virtual {p1, v1}, Landroid/graphics/Paint;->setColor(I)V
 
@@ -670,19 +670,19 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->q0:Lcom/android/camera/module/BaseModule;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->p0:Lcom/android/camera/module/BaseModule;
 
     if-eqz v0, :cond_1
 
-    invoke-interface {v0}, Lcom/android/camera/ui/s;->isShowCaptureButton()Z
+    invoke-interface {v0}, Lcom/android/camera/ui/r;->isShowCaptureButton()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->q0:Lcom/android/camera/module/BaseModule;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->p0:Lcom/android/camera/module/BaseModule;
 
-    invoke-interface {v0}, Lcom/android/camera/ui/s;->isSupportTapShoot()Z
+    invoke-interface {v0}, Lcom/android/camera/ui/r;->isSupportTapShoot()Z
 
     move-result v0
 
@@ -695,19 +695,19 @@
 
     :cond_2
     :goto_0
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     iget v0, p0, Lcom/android/camera/ui/FocusView;->d:I
 
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->v0:Li5/z;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->u0:Lk5/v;
 
-    iput v0, v1, Li5/z;->a:I
+    iput v0, v1, Lk5/v;->a:I
 
     invoke-direct {p0}, Lcom/android/camera/ui/FocusView;->getCurrentAngle()I
 
@@ -758,11 +758,11 @@
 
     if-eq v0, v1, :cond_1
 
-    iget v0, p0, Lcom/android/camera/ui/FocusView;->l0:I
+    iget v0, p0, Lcom/android/camera/ui/FocusView;->k0:I
 
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/z;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->i0:Lcom/android/camera/ui/x;
 
-    iget p0, p0, Lcom/android/camera/ui/z;->d:I
+    iget p0, p0, Lcom/android/camera/ui/x;->d:I
 
     if-lt v0, p0, :cond_0
 
@@ -783,9 +783,9 @@
     move-result p0
 
     :goto_1
-    rsub-int v4, p0, 0x168
+    sub-int/2addr v3, p0
 
-    goto :goto_3
+    return v3
 
     :cond_1
     iget v0, p0, Lcom/android/camera/ui/FocusView;->b:I
@@ -794,13 +794,13 @@
 
     if-ne v0, v6, :cond_3
 
-    iget v0, p0, Lcom/android/camera/ui/FocusView;->r0:I
+    iget v0, p0, Lcom/android/camera/ui/FocusView;->q0:I
 
-    iget v1, p0, Lcom/android/camera/ui/FocusView;->e0:I
+    iget v1, p0, Lcom/android/camera/ui/FocusView;->d0:I
 
     sub-int/2addr v0, v1
 
-    iget p0, p0, Lcom/android/camera/ui/FocusView;->I0:I
+    iget p0, p0, Lcom/android/camera/ui/FocusView;->H0:I
 
     invoke-static {v0, v4, p0}, Landroidx/core/math/MathUtils;->clamp(III)I
 
@@ -837,7 +837,7 @@
 
     if-ne v0, v2, :cond_4
 
-    iget p0, p0, Lcom/android/camera/ui/FocusView;->g0:F
+    iget p0, p0, Lcom/android/camera/ui/FocusView;->f0:F
 
     mul-float/2addr p0, v5
 
@@ -847,14 +847,14 @@
 
     invoke-static {p0, v4, v3}, Landroidx/core/math/MathUtils;->clamp(III)I
 
-    move-result v4
+    move-result p0
 
-    goto :goto_3
+    return p0
 
     :cond_4
     if-ne v0, v1, :cond_5
 
-    iget p0, p0, Lcom/android/camera/ui/FocusView;->g0:F
+    iget p0, p0, Lcom/android/camera/ui/FocusView;->f0:F
 
     const/high16 v0, 0x3f000000    # 0.5f
 
@@ -872,31 +872,32 @@
 
     invoke-static {p0, v4, v3}, Landroidx/core/math/MathUtils;->clamp(III)I
 
-    move-result v4
+    move-result p0
+
+    return p0
 
     :cond_5
-    :goto_3
     return v4
 .end method
 
 .method private getFocusItemByCoordinate()I
     .locals 4
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->k0:Lcom/android/camera/ui/z;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/x;
 
-    iget v0, v0, Lcom/android/camera/ui/z;->c:I
+    iget v0, v0, Lcom/android/camera/ui/x;->c:I
 
     add-int/lit8 v1, v0, -0x1
 
-    iget v2, p0, Lcom/android/camera/ui/FocusView;->r0:I
+    iget v2, p0, Lcom/android/camera/ui/FocusView;->q0:I
 
-    iget v3, p0, Lcom/android/camera/ui/FocusView;->f0:I
+    iget v3, p0, Lcom/android/camera/ui/FocusView;->e0:I
 
     sub-int/2addr v2, v3
 
     mul-int/2addr v2, v1
 
-    iget p0, p0, Lcom/android/camera/ui/FocusView;->I0:I
+    iget p0, p0, Lcom/android/camera/ui/FocusView;->H0:I
 
     div-int/2addr v2, p0
 
@@ -914,21 +915,21 @@
 .method private getItemByCoordinate()I
     .locals 4
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/z;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->i0:Lcom/android/camera/ui/x;
 
-    iget v0, v0, Lcom/android/camera/ui/z;->c:I
+    iget v0, v0, Lcom/android/camera/ui/x;->c:I
 
     add-int/lit8 v1, v0, -0x1
 
-    iget v2, p0, Lcom/android/camera/ui/FocusView;->r0:I
+    iget v2, p0, Lcom/android/camera/ui/FocusView;->q0:I
 
-    iget v3, p0, Lcom/android/camera/ui/FocusView;->e0:I
+    iget v3, p0, Lcom/android/camera/ui/FocusView;->d0:I
 
     sub-int/2addr v2, v3
 
     mul-int/2addr v2, v1
 
-    iget p0, p0, Lcom/android/camera/ui/FocusView;->I0:I
+    iget p0, p0, Lcom/android/camera/ui/FocusView;->H0:I
 
     div-int/2addr v2, p0
 
@@ -996,11 +997,11 @@
 
     if-eq v0, p1, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/z;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->i0:Lcom/android/camera/ui/x;
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v1
 
@@ -1008,13 +1009,13 @@
 
     const-string v3, "0"
 
-    invoke-virtual {v1, v2, v3}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v2, v3}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     const/4 v2, 0x0
 
-    invoke-static {v2, v1}, LF2/a;->G(ILjava/lang/String;)I
+    invoke-static {v2, v1}, LVg/I;->q(ILjava/lang/String;)I
 
     move-result v1
 
@@ -1022,11 +1023,11 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/z;->a(Ljava/lang/Integer;)I
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/x;->a(Ljava/lang/Integer;)I
 
     move-result v0
 
-    iput v0, p0, Lcom/android/camera/ui/FocusView;->l0:I
+    iput v0, p0, Lcom/android/camera/ui/FocusView;->k0:I
 
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->B()V
 
@@ -1041,25 +1042,25 @@
 
     if-nez p1, :cond_3
 
-    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p1}, Li5/h;->a()V
+    invoke-virtual {p1}, Lk5/f;->a()V
 
     :cond_1
-    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
     if-eqz p1, :cond_2
 
-    invoke-virtual {p1}, Li5/h;->a()V
+    invoke-virtual {p1}, Lk5/f;->a()V
 
     :cond_2
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
     if-eqz p0, :cond_3
 
-    invoke-virtual {p0}, Li5/h;->a()V
+    invoke-virtual {p0}, Lk5/f;->a()V
 
     :cond_3
     return-void
@@ -1068,29 +1069,29 @@
 .method private setFocusCurrentItem(I)V
     .locals 2
 
-    iget v0, p0, Lcom/android/camera/ui/FocusView;->m0:I
+    iget v0, p0, Lcom/android/camera/ui/FocusView;->l0:I
 
     if-eq p1, v0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->k0:Lcom/android/camera/ui/z;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/x;
 
     if-eqz v0, :cond_0
 
-    iput p1, p0, Lcom/android/camera/ui/FocusView;->m0:I
+    iput p1, p0, Lcom/android/camera/ui/FocusView;->l0:I
 
-    sget-object p0, LS3/g$a;->a:LS3/g;
+    sget-object p0, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/h0;
+    const-class v0, LX3/h0;
 
-    invoke-virtual {p0, v0}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p0, v0}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LP1/a;
+    new-instance v0, LC/J0;
 
-    const/4 v1, 0x6
+    const/4 v1, 0x5
 
-    invoke-direct {v0, p1, v1}, LP1/a;-><init>(II)V
+    invoke-direct {v0, p1, v1}, LC/J0;-><init>(II)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1103,7 +1104,7 @@
 .method public final A()V
     .locals 1
 
-    invoke-static {}, Ljc/L;->c()Z
+    invoke-static {}, Llc/L;->c()Z
 
     move-result v0
 
@@ -1111,31 +1112,30 @@
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->postInvalidate()V
 
-    :goto_0
     return-void
 .end method
 
 .method public final B()V
     .locals 3
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LF3/f;->R()LZ5/d;
+    invoke-virtual {v0}, LH3/f;->R()Lb6/c;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LZ5/d;->u()Landroid/util/Rational;
+    invoke-virtual {v0}, Lb6/c;->u()Landroid/util/Rational;
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/z;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->i0:Lcom/android/camera/ui/x;
 
     if-nez v1, :cond_0
 
@@ -1144,9 +1144,9 @@
     goto :goto_0
 
     :cond_0
-    iget v2, p0, Lcom/android/camera/ui/FocusView;->l0:I
+    iget v2, p0, Lcom/android/camera/ui/FocusView;->k0:I
 
-    invoke-virtual {v1, v2}, Lcom/android/camera/ui/z;->b(I)I
+    invoke-virtual {v1, v2}, Lcom/android/camera/ui/x;->b(I)I
 
     move-result v1
 
@@ -1167,9 +1167,9 @@
 .method public final a(I)V
     .locals 3
 
-    const-string/jumbo v0, "showStart -> timeout:"
+    const-string v0, "showStart -> timeout:"
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1185,7 +1185,7 @@
 
     add-int/lit16 p1, p1, 0xc8
 
-    invoke-static {}, Ljc/L;->c()Z
+    invoke-static {}, Llc/L;->c()Z
 
     move-result v0
 
@@ -1193,10 +1193,10 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/FocusView;->o(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->K0:Lcom/android/camera/ui/FocusView$a;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->J0:Lcom/android/camera/ui/FocusView$a;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -1210,7 +1210,6 @@
 
     invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
 
-    :goto_0
     return-void
 .end method
 
@@ -1219,26 +1218,26 @@
 
     iget v0, p0, Lcom/android/camera/ui/FocusView;->a:I
 
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
-    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
     const/4 v3, 0x4
 
     if-ne v0, v3, :cond_0
 
-    invoke-virtual {v2}, Li5/h;->c()V
+    invoke-virtual {v2}, Lk5/f;->c()V
 
-    invoke-virtual {v1}, Li5/h;->c()V
+    invoke-virtual {v1}, Lk5/f;->c()V
 
     goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->k()V
 
-    invoke-virtual {v2}, Li5/h;->j()V
+    invoke-virtual {v2}, Lk5/f;->j()V
 
-    invoke-virtual {v1}, Li5/h;->j()V
+    invoke-virtual {v1}, Lk5/f;->j()V
 
     :goto_0
     iput v3, p0, Lcom/android/camera/ui/FocusView;->a:I
@@ -1253,7 +1252,7 @@
 
     new-array v1, v0, [Ljava/lang/Object;
 
-    const-string/jumbo v2, "showSuccess"
+    const-string v2, "showSuccess"
 
     const-string v3, "FocusView"
 
@@ -1288,7 +1287,7 @@
 
     iget-boolean v1, p0, Lcom/android/camera/ui/FocusView;->s:Z
 
-    iget-object v7, p0, Lcom/android/camera/ui/FocusView;->K0:Lcom/android/camera/ui/FocusView$a;
+    iget-object v7, p0, Lcom/android/camera/ui/FocusView;->J0:Lcom/android/camera/ui/FocusView$a;
 
     if-nez v1, :cond_1
 
@@ -1305,7 +1304,7 @@
 
     :cond_2
     :goto_0
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->q0:Lcom/android/camera/module/BaseModule;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->p0:Lcom/android/camera/module/BaseModule;
 
     if-nez v1, :cond_3
 
@@ -1318,13 +1317,13 @@
     return-void
 
     :cond_3
-    invoke-interface {v1}, Lcom/android/camera/ui/s;->isShowAeAfLockIndicator()Z
+    invoke-interface {v1}, Lcom/android/camera/ui/r;->isShowAeAfLockIndicator()Z
 
     move-result v1
 
-    iget-object v3, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v3, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
-    iget-object v7, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object v7, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
     if-eqz v1, :cond_4
 
@@ -1336,7 +1335,7 @@
 
     const-string v8, "CENTER_LOCK"
 
-    invoke-static {v2, v1, v8}, LG4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v2, v1, v8}, LI4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
 
     goto/16 :goto_3
 
@@ -1352,17 +1351,17 @@
     goto/16 :goto_3
 
     :cond_5
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->q0:Lcom/android/camera/module/BaseModule;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->p0:Lcom/android/camera/module/BaseModule;
 
-    invoke-interface {v1}, Lcom/android/camera/ui/s;->isShowCaptureButton()Z
+    invoke-interface {v1}, Lcom/android/camera/ui/r;->isShowCaptureButton()Z
 
     move-result v1
 
     if-eqz v1, :cond_b
 
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->q0:Lcom/android/camera/module/BaseModule;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->p0:Lcom/android/camera/module/BaseModule;
 
-    invoke-interface {v1}, Lcom/android/camera/ui/s;->isSupportTapShoot()Z
+    invoke-interface {v1}, Lcom/android/camera/ui/r;->isSupportTapShoot()Z
 
     move-result v1
 
@@ -1374,7 +1373,7 @@
 
     if-eqz v1, :cond_c
 
-    iget v1, p0, Lcom/android/camera/ui/FocusView;->A0:I
+    iget v1, p0, Lcom/android/camera/ui/FocusView;->z0:I
 
     const/16 v2, 0xa3
 
@@ -1426,19 +1425,19 @@
     goto :goto_1
 
     :cond_7
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->q0:Lcom/android/camera/module/BaseModule;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->p0:Lcom/android/camera/module/BaseModule;
 
     if-eqz v1, :cond_6
 
-    invoke-interface {v1}, Lcom/android/camera/ui/s;->isSupportTapShoot()Z
+    invoke-interface {v1}, Lcom/android/camera/ui/r;->isSupportTapShoot()Z
 
     move-result v1
 
     if-eqz v1, :cond_6
 
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->q0:Lcom/android/camera/module/BaseModule;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->p0:Lcom/android/camera/module/BaseModule;
 
-    invoke-interface {v1}, Lcom/android/camera/ui/s;->isShowAeAfLockIndicator()Z
+    invoke-interface {v1}, Lcom/android/camera/ui/r;->isShowAeAfLockIndicator()Z
 
     move-result v1
 
@@ -1453,17 +1452,17 @@
 
     if-eqz v1, :cond_c
 
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/z;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->i0:Lcom/android/camera/ui/x;
 
     if-eqz v1, :cond_c
 
-    invoke-static {}, LV3/o0;->a()LV3/o0;
+    invoke-static {}, LX3/o0;->a()LX3/o0;
 
     move-result-object v1
 
-    invoke-interface {v1}, LV3/o0;->e9()V
+    invoke-interface {v1}, LX3/o0;->Z8()V
 
-    invoke-static {}, LV3/T0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/T0;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
@@ -1477,9 +1476,9 @@
 
     move-result-object v1
 
-    check-cast v1, LV3/T0;
+    check-cast v1, LX3/T0;
 
-    invoke-interface {v1}, LV3/T0;->isDoingAction()Z
+    invoke-interface {v1}, LX3/T0;->isDoingAction()Z
 
     move-result v1
 
@@ -1494,15 +1493,15 @@
 
     if-eqz v1, :cond_9
 
-    invoke-virtual {v7}, Li5/h;->i()V
+    invoke-virtual {v7}, Lk5/f;->i()V
 
     goto :goto_2
 
     :cond_9
-    invoke-virtual {v3}, Li5/h;->i()V
+    invoke-virtual {v3}, Lk5/f;->i()V
 
     :goto_2
-    invoke-static {}, LV3/T0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/T0;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
@@ -1516,9 +1515,9 @@
 
     move-result-object v1
 
-    check-cast v1, LV3/T0;
+    check-cast v1, LX3/T0;
 
-    invoke-interface {v1}, LV3/T0;->isDoingAction()Z
+    invoke-interface {v1}, LX3/T0;->isDoingAction()Z
 
     move-result v1
 
@@ -1527,15 +1526,15 @@
     goto :goto_3
 
     :cond_a
-    invoke-static {}, LV3/p;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/p;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LA/b2;
+    new-instance v2, LC/l;
 
     const/16 v8, 0x10
 
-    invoke-direct {v2, p0, v8}, LA/b2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v8}, LC/l;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1550,11 +1549,11 @@
 
     move-result v1
 
-    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
     if-eqz v1, :cond_e
 
-    invoke-virtual {v2}, Li5/h;->a()V
+    invoke-virtual {v2}, Lk5/f;->a()V
 
     iget v0, p0, Lcom/android/camera/ui/FocusView;->e:I
 
@@ -1564,7 +1563,7 @@
 
     iget-boolean p0, p0, Lcom/android/camera/ui/FocusView;->s:Z
 
-    invoke-virtual {v2, v0, p0}, Li5/y;->l(IZ)V
+    invoke-virtual {v2, v0, p0}, Lk5/u;->l(IZ)V
 
     goto/16 :goto_8
 
@@ -1577,7 +1576,7 @@
 
     iget-boolean p0, p0, Lcom/android/camera/ui/FocusView;->s:Z
 
-    invoke-virtual {v2, v0, p0}, Li5/y;->l(IZ)V
+    invoke-virtual {v2, v0, p0}, Lk5/u;->l(IZ)V
 
     goto/16 :goto_8
 
@@ -1588,21 +1587,21 @@
 
     if-eqz v1, :cond_11
 
-    invoke-virtual {v2}, Li5/h;->a()V
+    invoke-virtual {v2}, Lk5/f;->a()V
 
     iget v1, p0, Lcom/android/camera/ui/FocusView;->d:I
 
     iget-boolean v2, p0, Lcom/android/camera/ui/FocusView;->s:Z
 
-    invoke-virtual {v7, v1, v2}, Li5/f;->l(IZ)V
+    invoke-virtual {v7, v1, v2}, Lk5/e;->l(IZ)V
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->h2()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->h2()Z
 
     move-result v1
 
@@ -1630,30 +1629,30 @@
     move v0, v4
 
     :goto_5
-    invoke-virtual {v7, v0}, Li5/f;->o(I)V
+    invoke-virtual {v7, v0}, Lk5/e;->o(I)V
 
     if-eqz v6, :cond_14
 
-    invoke-virtual {v7}, Li5/f;->p()V
+    invoke-virtual {v7}, Lk5/e;->p()V
 
     goto :goto_8
 
     :cond_11
-    invoke-virtual {v2}, Li5/h;->a()V
+    invoke-virtual {v2}, Lk5/f;->a()V
 
     iget v1, p0, Lcom/android/camera/ui/FocusView;->d:I
 
     iget-boolean v2, p0, Lcom/android/camera/ui/FocusView;->s:Z
 
-    invoke-virtual {v3, v1, v2}, Li5/c;->l(IZ)V
+    invoke-virtual {v3, v1, v2}, Lk5/c;->l(IZ)V
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->h2()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->h2()Z
 
     move-result v1
 
@@ -1681,33 +1680,33 @@
     move v0, v4
 
     :goto_7
-    iput v0, v3, Li5/c;->q:I
+    iput v0, v3, Lk5/c;->q:I
 
-    iget-object p0, v3, Li5/h;->d:Li5/q;
+    iget-object p0, v3, Lk5/f;->d:Lk5/n;
 
-    iput v0, p0, Lh5/c;->e:I
+    iput v0, p0, Lj5/c;->e:I
 
     invoke-virtual {v3}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     if-eqz v6, :cond_14
 
-    invoke-virtual {v3}, Li5/c;->o()V
+    invoke-virtual {v3}, Lk5/c;->o()V
 
     :cond_14
     :goto_8
-    sget-object p0, LS3/g$a;->a:LS3/g;
+    sget-object p0, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/h0;
+    const-class v0, LX3/h0;
 
-    invoke-virtual {p0, v0}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p0, v0}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LW5/d;
+    new-instance v0, Lcom/android/camera/fragment/q;
 
-    const/16 v1, 0x16
+    const/16 v1, 0x12
 
-    invoke-direct {v0, v1}, LW5/d;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/fragment/q;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1723,26 +1722,26 @@
 
     if-ne v0, v1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->r()Z
 
     move-result v0
 
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
-    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
-    iget-object v3, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v3, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v3}, Li5/h;->a()V
+    invoke-virtual {v3}, Lk5/f;->a()V
 
-    invoke-virtual {v2}, Li5/h;->a()V
+    invoke-virtual {v2}, Lk5/f;->a()V
 
-    invoke-virtual {v1}, Li5/y;->k()V
+    invoke-virtual {v1}, Lk5/u;->k()V
 
     goto :goto_0
 
@@ -1753,25 +1752,25 @@
 
     if-eqz v0, :cond_2
 
-    invoke-virtual {v3}, Li5/h;->a()V
+    invoke-virtual {v3}, Lk5/f;->a()V
 
-    invoke-virtual {v2}, Li5/f;->k()V
+    invoke-virtual {v2}, Lk5/e;->k()V
 
-    invoke-virtual {v1}, Li5/h;->a()V
+    invoke-virtual {v1}, Lk5/f;->a()V
 
     goto :goto_0
 
     :cond_2
-    invoke-virtual {v2}, Li5/h;->a()V
+    invoke-virtual {v2}, Lk5/f;->a()V
 
-    invoke-virtual {v3}, Li5/c;->k()V
+    invoke-virtual {v3}, Lk5/c;->k()V
 
-    invoke-virtual {v1}, Li5/h;->a()V
+    invoke-virtual {v1}, Lk5/f;->a()V
 
     :goto_0
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "showFail, mState:"
+    const-string v1, "showFail, mState:"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1807,7 +1806,7 @@
 
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->K0:Lcom/android/camera/ui/FocusView$a;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->J0:Lcom/android/camera/ui/FocusView$a;
 
     const/4 v1, 0x5
 
@@ -1818,6 +1817,7 @@
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->A()V
 
     :cond_3
+    :goto_1
     return-void
 .end method
 
@@ -1837,23 +1837,23 @@
     return-object p0
 
     :cond_0
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object v0
 
-    iget v1, p0, Lcom/android/camera/ui/FocusView;->A0:I
+    iget v1, p0, Lcom/android/camera/ui/FocusView;->z0:I
 
     const/16 v2, 0xcc
 
     if-eq v1, v2, :cond_2
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v1
 
     if-nez v1, :cond_2
 
-    invoke-static {}, Ls0/b;->L()Z
+    invoke-static {}, Lu0/b;->L()Z
 
     move-result v1
 
@@ -1864,7 +1864,7 @@
     :cond_1
     const/4 v1, 0x0
 
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -1887,11 +1887,11 @@
 
     add-int/2addr v3, v4
 
-    iget v4, p0, Lcom/android/camera/ui/FocusView;->I0:I
+    iget v4, p0, Lcom/android/camera/ui/FocusView;->H0:I
 
     int-to-float v4, v4
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v5
 
@@ -1955,7 +1955,7 @@
 
     iput v3, v5, Landroid/graphics/Rect;->bottom:I
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v3
 
@@ -2036,7 +2036,7 @@
 
     const-string v0, "clear: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2054,20 +2054,20 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, Li5/h;->a()V
+    invoke-virtual {v0}, Lk5/f;->a()V
 
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, Li5/h;->a()V
+    invoke-virtual {v0}, Lk5/f;->a()V
 
     :cond_1
     :goto_0
@@ -2079,7 +2079,7 @@
 .method public final k()V
     .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->K0:Lcom/android/camera/ui/FocusView$a;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->J0:Lcom/android/camera/ui/FocusView$a;
 
     const/16 v0, 0x8
 
@@ -2119,11 +2119,11 @@
 
     move-result v0
 
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
-    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
-    iget-object v3, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    iget-object v3, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
     const/4 v4, 0x0
 
@@ -2135,7 +2135,7 @@
 
     invoke-virtual {v1, v4}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->s()Z
@@ -2150,7 +2150,7 @@
 
     invoke-virtual {v3, v4}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {v2, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
@@ -2159,7 +2159,6 @@
 
     invoke-virtual {v1, v4}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2169,7 +2168,7 @@
     monitor-enter p0
 
     :try_start_0
-    iget-boolean v0, p0, Lcom/android/camera/ui/FocusView;->z0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/FocusView;->y0:Z
 
     if-eqz v0, :cond_0
 
@@ -2183,33 +2182,33 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Li5/h;->e(Landroid/content/Context;)V
+    invoke-virtual {v0, v1}, Lk5/f;->e(Landroid/content/Context;)V
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
-
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Li5/h;->e(Landroid/content/Context;)V
-
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Li5/h;->e(Landroid/content/Context;)V
+    invoke-virtual {v0, v1}, Lk5/f;->e(Landroid/content/Context;)V
+
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lk5/f;->e(Landroid/content/Context;)V
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lcom/android/camera/ui/FocusView;->z0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ui/FocusView;->y0:Z
 
     monitor-exit p0
 
@@ -2236,7 +2235,7 @@
 
     iput v1, p0, Lcom/android/camera/ui/FocusView;->d:I
 
-    iput-boolean v1, p0, Lcom/android/camera/ui/FocusView;->h0:Z
+    iput-boolean v1, p0, Lcom/android/camera/ui/FocusView;->g0:Z
 
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->z()V
 
@@ -2246,41 +2245,41 @@
 
     iput v2, p0, Lcom/android/camera/ui/FocusView;->e:I
 
-    iget-object v3, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    iget-object v3, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
-    iput v2, v3, Li5/h;->k:I
+    iput v2, v3, Lk5/f;->k:I
 
-    iput v2, v3, Li5/y;->r:I
+    iput v2, v3, Lk5/u;->r:I
 
-    iget-object v4, v3, Li5/y;->u:Li5/m;
+    iget-object v4, v3, Lk5/u;->u:Lk5/k;
 
-    invoke-virtual {v4, v2}, Li5/m;->o(I)V
+    invoke-virtual {v4, v2}, Lk5/k;->o(I)V
 
     const/16 v2, -0x31ea
 
-    invoke-virtual {v4, v2}, Lh5/c;->f(I)V
+    invoke-virtual {v4, v2}, Lj5/c;->f(I)V
 
-    invoke-virtual {v4, v2}, Lh5/c;->j(I)V
+    invoke-virtual {v4, v2}, Lj5/c;->j(I)V
 
     const/16 v2, 0xff
 
-    invoke-virtual {v4, v2}, Lh5/c;->e(I)V
+    invoke-virtual {v4, v2}, Lj5/c;->e(I)V
 
-    invoke-virtual {v4, v2}, Lh5/c;->i(I)V
+    invoke-virtual {v4, v2}, Lj5/c;->i(I)V
 
-    invoke-virtual {v4}, Lh5/c;->h()V
+    invoke-virtual {v4}, Lj5/c;->h()V
 
-    iget-object v2, v3, Li5/y;->x:Li5/z;
+    iget-object v2, v3, Lk5/u;->x:Lk5/v;
 
-    iget-object v3, v3, Li5/y;->w:Li5/m;
+    iget-object v3, v3, Lk5/u;->w:Lk5/k;
 
-    iput-object v2, v3, Li5/m;->J:Li5/z;
+    iput-object v2, v3, Lk5/k;->J:Lk5/v;
 
     iget-boolean v2, p0, Lcom/android/camera/ui/FocusView;->q:Z
 
     if-eqz v2, :cond_0
 
-    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->E0:Landroid/animation/ValueAnimator;
+    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->D0:Landroid/animation/ValueAnimator;
 
     if-eqz v2, :cond_0
 
@@ -2299,7 +2298,7 @@
 
     if-ne p1, v0, :cond_2
 
-    iget-boolean v2, p0, Lcom/android/camera/ui/FocusView;->F0:Z
+    iget-boolean v2, p0, Lcom/android/camera/ui/FocusView;->E0:Z
 
     if-eqz v2, :cond_2
 
@@ -2307,7 +2306,7 @@
 
     invoke-direct {v2, p0, p1}, Lcom/android/camera/ui/FocusView$b;-><init>(Lcom/android/camera/ui/FocusView;I)V
 
-    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->E0:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->D0:Landroid/animation/ValueAnimator;
 
     if-nez p1, :cond_1
 
@@ -2315,7 +2314,7 @@
 
     invoke-direct {p1}, Landroid/animation/ValueAnimator;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/ui/FocusView;->E0:Landroid/animation/ValueAnimator;
+    iput-object p1, p0, Lcom/android/camera/ui/FocusView;->D0:Landroid/animation/ValueAnimator;
 
     new-array v3, v0, [F
 
@@ -2327,28 +2326,28 @@
 
     invoke-virtual {p1, v3, v4}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    new-instance v3, Lij/g;
+    new-instance v3, Lmj/g;
 
     invoke-direct {v3}, Ljava/lang/Object;-><init>()V
 
     invoke-virtual {p1, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    new-instance v3, LN0/a;
+    new-instance v3, LZ1/b;
 
-    invoke-direct {v3, p0, v0}, LN0/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p0, v0}, LZ1/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     :cond_1
-    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->E0:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->D0:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p1}, Landroid/animation/ValueAnimator;->removeAllListeners()V
 
-    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->E0:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->D0:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p1, v2}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->E0:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->D0:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p1}, Landroid/animation/ValueAnimator;->start()V
 
@@ -2374,7 +2373,7 @@
 
     if-eqz p1, :cond_4
 
-    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->E0:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Lcom/android/camera/ui/FocusView;->D0:Landroid/animation/ValueAnimator;
 
     if-eqz p1, :cond_3
 
@@ -2424,7 +2423,7 @@
 
     invoke-direct {p0, v1}, Lcom/android/camera/ui/FocusView;->setDraw(Z)V
 
-    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->E0:Landroid/animation/ValueAnimator;
+    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->D0:Landroid/animation/ValueAnimator;
 
     if-eqz v2, :cond_0
 
@@ -2434,50 +2433,50 @@
 
     if-eqz v2, :cond_0
 
-    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->E0:Landroid/animation/ValueAnimator;
+    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->D0:Landroid/animation/ValueAnimator;
 
     invoke-virtual {v2}, Landroid/animation/ValueAnimator;->cancel()V
 
     :cond_0
-    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->q0:Lcom/android/camera/module/BaseModule;
+    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->p0:Lcom/android/camera/module/BaseModule;
 
     if-eqz v2, :cond_2
 
     iget-boolean v4, p0, Lcom/android/camera/ui/FocusView;->s:Z
 
-    iget-object v5, p0, Lcom/android/camera/ui/FocusView;->v0:Li5/z;
+    iget-object v5, p0, Lcom/android/camera/ui/FocusView;->u0:Lk5/v;
 
     if-eqz v4, :cond_1
 
-    invoke-interface {v2}, Lcom/android/camera/ui/s;->isShowCaptureButton()Z
+    invoke-interface {v2}, Lcom/android/camera/ui/r;->isShowCaptureButton()Z
 
     move-result v2
 
     if-eqz v2, :cond_1
 
-    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->q0:Lcom/android/camera/module/BaseModule;
+    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->p0:Lcom/android/camera/module/BaseModule;
 
-    invoke-interface {v2}, Lcom/android/camera/ui/s;->isSupportTapShoot()Z
+    invoke-interface {v2}, Lcom/android/camera/ui/r;->isSupportTapShoot()Z
 
     move-result v2
 
     if-eqz v2, :cond_1
 
-    iput v1, v5, Li5/z;->a:I
+    iput v1, v5, Lk5/v;->a:I
 
     iput v1, p0, Lcom/android/camera/ui/FocusView;->d:I
 
     goto :goto_0
 
     :cond_1
-    iput v0, v5, Li5/z;->a:I
+    iput v0, v5, Lk5/v;->a:I
 
     iput v0, p0, Lcom/android/camera/ui/FocusView;->d:I
 
     goto :goto_0
 
     :cond_2
-    const-string/jumbo v2, "showStart mExposureViewListener is null "
+    const-string v2, "showStart mExposureViewListener is null "
 
     new-array v4, v0, [Ljava/lang/Object;
 
@@ -2490,7 +2489,7 @@
 
     invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v4, p0, Lcom/android/camera/ui/FocusView;->A0:I
+    iget v4, p0, Lcom/android/camera/ui/FocusView;->z0:I
 
     invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -2498,21 +2497,21 @@
 
     invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v4
 
-    const-class v5, Lb0/M;
+    const-class v5, Ld0/L;
 
-    invoke-virtual {v4, v5}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v4, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v4
 
-    check-cast v4, Lb0/M;
+    check-cast v4, Ld0/L;
 
-    iget v5, p0, Lcom/android/camera/ui/FocusView;->A0:I
+    iget v5, p0, Lcom/android/camera/ui/FocusView;->z0:I
 
-    invoke-virtual {v4, v5}, Lb0/M;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {v4, v5}, Ld0/L;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -2530,25 +2529,25 @@
 
     move-result v2
 
-    iget-object v4, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v4, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
-    iget-object v5, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object v5, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
     if-eqz v2, :cond_3
 
-    invoke-virtual {v5}, Li5/f;->m()V
+    invoke-virtual {v5}, Lk5/e;->m()V
 
     goto :goto_1
 
     :cond_3
-    invoke-virtual {v4}, Li5/c;->m()V
+    invoke-virtual {v4}, Lk5/c;->m()V
 
     :goto_1
     iget v2, p0, Lcom/android/camera/ui/FocusView;->e:I
 
     if-ne v2, v1, :cond_4
 
-    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -2556,20 +2555,20 @@
 
     const-string v7, "CameraFocusSplitAnimateDrawable"
 
-    const-string/jumbo v8, "startTouchDownAnimation "
+    const-string v8, "startTouchDownAnimation "
 
     invoke-static {v7, v8, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {v2}, Li5/h;->m()V
+    invoke-virtual {v2}, Lk5/f;->m()V
 
     :cond_4
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
-    iget-object v2, v2, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v2, v2, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->h2()Z
+    invoke-virtual {v2}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->h2()Z
 
     move-result v2
 
@@ -2591,7 +2590,7 @@
     :goto_2
     const-string v2, "handleStartShow() isEvFocusSeparated() needEv is "
 
-    invoke-static {v2, v1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v2, v1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2612,11 +2611,11 @@
     move v3, v0
 
     :cond_6
-    invoke-virtual {v5, v3}, Li5/f;->o(I)V
+    invoke-virtual {v5, v3}, Lk5/e;->o(I)V
 
     if-eqz v1, :cond_9
 
-    invoke-virtual {v5}, Li5/f;->p()V
+    invoke-virtual {v5}, Lk5/e;->p()V
 
     goto :goto_3
 
@@ -2626,17 +2625,17 @@
     move v3, v0
 
     :cond_8
-    iput v3, v4, Li5/c;->q:I
+    iput v3, v4, Lk5/c;->q:I
 
-    iget-object v2, v4, Li5/h;->d:Li5/q;
+    iget-object v2, v4, Lk5/f;->d:Lk5/n;
 
-    iput v3, v2, Lh5/c;->e:I
+    iput v3, v2, Lj5/c;->e:I
 
     invoke-virtual {v4}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     if-eqz v1, :cond_9
 
-    invoke-virtual {v4}, Li5/c;->o()V
+    invoke-virtual {v4}, Lk5/c;->o()V
 
     :cond_9
     :goto_3
@@ -2644,20 +2643,20 @@
 
     if-nez v1, :cond_a
 
+    goto :goto_4
+
+    :cond_a
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->p0:Lcom/android/camera/module/BaseModule;
+
+    if-nez v1, :cond_b
+
     :goto_4
     move v1, v0
 
     goto :goto_5
 
-    :cond_a
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->q0:Lcom/android/camera/module/BaseModule;
-
-    if-nez v1, :cond_b
-
-    goto :goto_4
-
     :cond_b
-    invoke-interface {v1}, Lcom/android/camera/ui/s;->isMeteringAreaOnly()Z
+    invoke-interface {v1}, Lcom/android/camera/ui/r;->isMeteringAreaOnly()Z
 
     move-result v1
 
@@ -2671,7 +2670,7 @@
     :cond_c
     iput v0, p0, Lcom/android/camera/ui/FocusView;->d:I
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->K0:Lcom/android/camera/ui/FocusView$a;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->J0:Lcom/android/camera/ui/FocusView$a;
 
     const/4 v1, 0x4
 
@@ -2698,28 +2697,28 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, Li5/h;->a()V
+    invoke-virtual {v0}, Lk5/f;->a()V
 
     invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, Li5/h;->a()V
+    invoke-virtual {v0}, Lk5/f;->a()V
 
     invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
     :cond_1
     :goto_0
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->K0:Lcom/android/camera/ui/FocusView$a;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->J0:Lcom/android/camera/ui/FocusView$a;
 
     if-eqz p0, :cond_2
 
@@ -2736,7 +2735,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->r()Z
@@ -2745,11 +2744,11 @@
 
     if-eqz v0, :cond_1
 
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
-    invoke-virtual {p0, p1}, Li5/y;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {p0, p1}, Lk5/u;->draw(Landroid/graphics/Canvas;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget v0, p0, Lcom/android/camera/ui/FocusView;->e:I
@@ -2764,22 +2763,22 @@
 
     if-eqz v0, :cond_2
 
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
     if-eqz p0, :cond_3
 
-    invoke-virtual {p0, p1}, Li5/f;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {p0, p1}, Lk5/e;->draw(Landroid/graphics/Canvas;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
     if-eqz v0, :cond_3
 
-    invoke-virtual {v0, p1}, Li5/c;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v0, p1}, Lk5/c;->draw(Landroid/graphics/Canvas;)V
 
-    sget-boolean v0, Lt6/b;->J:Z
+    sget-boolean v0, Lv6/b;->J:Z
 
     if-eqz v0, :cond_3
 
@@ -2791,11 +2790,11 @@
 
     if-eqz v0, :cond_3
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->H0:Landroid/graphics/Paint;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->G0:Landroid/graphics/Paint;
 
     if-eqz v0, :cond_3
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -2813,7 +2812,7 @@
 
     invoke-virtual {v1, v2, v0}, Landroid/graphics/Rect;->offset(II)V
 
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->H0:Landroid/graphics/Paint;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->G0:Landroid/graphics/Paint;
 
     invoke-virtual {p1, v1, p0}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/Rect;Landroid/graphics/Paint;)V
 
@@ -2825,7 +2824,7 @@
 .method public final q()Z
     .locals 1
 
-    iget p0, p0, Lcom/android/camera/ui/FocusView;->A0:I
+    iget p0, p0, Lcom/android/camera/ui/FocusView;->z0:I
 
     const/16 v0, 0xb4
 
@@ -2843,21 +2842,21 @@
 
     if-ne p0, v0, :cond_0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p0}, LG7/b;->o0()Z
+    invoke-virtual {p0}, LI7/c;->n0()Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Le0/o;->I()Z
+    invoke-virtual {p0}, Lg0/s;->I()Z
 
     move-result p0
 
@@ -2868,13 +2867,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2887,21 +2885,21 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/M;
+    const-class v1, Ld0/L;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/M;
+    check-cast v0, Ld0/L;
 
-    iget p0, p0, Lcom/android/camera/ui/FocusView;->A0:I
+    iget p0, p0, Lcom/android/camera/ui/FocusView;->z0:I
 
-    invoke-virtual {v0, p0}, Lb0/M;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {v0, p0}, Ld0/L;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2915,27 +2913,26 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public final s()Z
     .locals 1
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/FocusView;->B0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/FocusView;->A0:Z
 
     if-nez v0, :cond_1
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/FocusView;->C0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/FocusView;->B0:Z
 
     if-eqz v0, :cond_0
 
-    iget-boolean p0, p0, Lcom/android/camera/ui/FocusView;->D0:Z
+    iget-boolean p0, p0, Lcom/android/camera/ui/FocusView;->C0:Z
 
     if-eqz p0, :cond_0
 
@@ -2944,13 +2941,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2975,15 +2971,15 @@
     move v1, v2
 
     :goto_0
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
-    invoke-virtual {v0, v1}, Li5/f;->o(I)V
+    invoke-virtual {v0, v1}, Lk5/e;->o(I)V
 
     if-nez p1, :cond_3
 
-    iget-object p1, v0, Li5/h;->e:Li5/r;
+    iget-object p1, v0, Lk5/f;->e:Lk5/o;
 
-    iput v2, p1, Lh5/c;->e:I
+    iput v2, p1, Lj5/c;->e:I
 
     goto :goto_2
 
@@ -2996,21 +2992,21 @@
     move v1, v2
 
     :goto_1
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
-    iput v1, v0, Li5/c;->q:I
+    iput v1, v0, Lk5/c;->q:I
 
-    iget-object v3, v0, Li5/h;->d:Li5/q;
+    iget-object v3, v0, Lk5/f;->d:Lk5/n;
 
-    iput v1, v3, Lh5/c;->e:I
+    iput v1, v3, Lj5/c;->e:I
 
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     if-nez p1, :cond_3
 
-    iget-object p1, v0, Li5/h;->e:Li5/r;
+    iget-object p1, v0, Lk5/f;->e:Lk5/o;
 
-    iput v2, p1, Lh5/c;->e:I
+    iput v2, p1, Lj5/c;->e:I
 
     :cond_3
     :goto_2
@@ -3022,7 +3018,7 @@
 .method public setEvMappingValue(F)V
     .locals 0
 
-    iput p1, p0, Lcom/android/camera/ui/FocusView;->G0:F
+    iput p1, p0, Lcom/android/camera/ui/FocusView;->F0:F
 
     return-void
 .end method
@@ -3044,11 +3040,11 @@
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
-    invoke-virtual {p0, p1}, Li5/h;->g(F)V
+    invoke-virtual {p0, p1}, Lk5/f;->g(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->s()Z
@@ -3057,25 +3053,24 @@
 
     if-eqz v0, :cond_1
 
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
-    invoke-virtual {p0, p1}, Li5/h;->g(F)V
+    invoke-virtual {p0, p1}, Lk5/f;->g(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
-    invoke-virtual {p0, p1}, Li5/h;->g(F)V
+    invoke-virtual {p0, p1}, Lk5/f;->g(F)V
 
-    :goto_0
     return-void
 .end method
 
 .method public setTrackFocusResult(Landroid/graphics/Rect;)V
     .locals 14
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -3089,13 +3084,13 @@
 
     const/4 v3, 0x1
 
-    invoke-virtual {v0, v1, v2, v3}, Li5/c;->n(IIZ)V
+    invoke-virtual {v0, v1, v2, v3}, Lk5/c;->n(IIZ)V
 
-    iget-object v4, v0, Li5/h;->b:Li5/w;
+    iget-object v4, v0, Lk5/f;->b:Lk5/r;
 
-    iget v5, v0, Li5/c;->r:F
+    iget v5, v0, Lk5/c;->r:F
 
-    iget v6, v0, Li5/c;->s:F
+    iget v6, v0, Lk5/c;->s:F
 
     invoke-virtual {p1}, Landroid/graphics/Rect;->width()I
 
@@ -3117,19 +3112,19 @@
 
     const/high16 v0, 0x41900000    # 18.0f
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v2
 
     int-to-float v9, v2
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v2
 
     int-to-float v10, v2
 
-    invoke-static {v1}, Ls0/e;->b(F)I
+    invoke-static {v1}, Lu0/d;->b(F)I
 
     move-result v2
 
@@ -3137,15 +3132,15 @@
 
     const/high16 v2, 0x41000000    # 8.0f
 
-    invoke-static {v2}, Ls0/e;->b(F)I
+    invoke-static {v2}, Lu0/d;->b(F)I
 
     move-result v12
 
     int-to-float v12, v12
 
-    invoke-virtual/range {v4 .. v12}, Li5/w;->r(FFFFFFFF)V
+    invoke-virtual/range {v4 .. v12}, Lk5/r;->r(FFFFFFFF)V
 
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -3157,21 +3152,21 @@
 
     move-result v5
 
-    invoke-virtual {p0, v4, v5, v3}, Li5/y;->n(IIZ)V
+    invoke-virtual {p0, v4, v5, v3}, Lk5/u;->n(IIZ)V
 
-    iget-object v3, p0, Li5/y;->u:Li5/m;
+    iget-object v3, p0, Lk5/u;->u:Lk5/k;
 
     const/4 v4, 0x0
 
-    invoke-virtual {v3, v4}, Li5/m;->o(I)V
+    invoke-virtual {v3, v4}, Lk5/k;->o(I)V
 
-    iget-object v5, p0, Li5/h;->b:Li5/w;
+    iget-object v5, p0, Lk5/f;->b:Lk5/r;
 
-    iget v3, p0, Li5/y;->p:I
+    iget v3, p0, Lk5/u;->p:I
 
     int-to-float v6, v3
 
-    iget p0, p0, Li5/y;->q:I
+    iget p0, p0, Lk5/u;->q:I
 
     int-to-float v7, p0
 
@@ -3191,31 +3186,31 @@
 
     div-float v9, p0, v1
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result p0
 
     int-to-float v10, p0
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result p0
 
     int-to-float v11, p0
 
-    invoke-static {v1}, Ls0/e;->b(F)I
+    invoke-static {v1}, Lu0/d;->b(F)I
 
     move-result p0
 
     int-to-float v12, p0
 
-    invoke-static {v2}, Ls0/e;->b(F)I
+    invoke-static {v2}, Lu0/d;->b(F)I
 
     move-result p0
 
     int-to-float v13, p0
 
-    invoke-virtual/range {v5 .. v13}, Li5/w;->r(FFFFFFFF)V
+    invoke-virtual/range {v5 .. v13}, Lk5/r;->r(FFFFFFFF)V
 
     return-void
 .end method
@@ -3233,13 +3228,13 @@
 
     invoke-static {v3, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->h()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->h()Landroid/graphics/Rect;
 
     move-result-object v1
 
     iput-object v1, p0, Lcom/android/camera/ui/FocusView;->i:Landroid/graphics/Rect;
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -3299,27 +3294,27 @@
     :goto_0
     iget-object v4, p0, Lcom/android/camera/ui/FocusView;->j:Landroid/graphics/Rect;
 
-    iget-object v5, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v5, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
-    iget-object v6, v5, Li5/h;->d:Li5/q;
+    iget-object v6, v5, Lk5/f;->d:Lk5/n;
 
-    iput-boolean v1, v6, Li5/q;->R:Z
+    iput-boolean v1, v6, Lk5/n;->R:Z
 
-    iput-object v4, v6, Li5/q;->S:Landroid/graphics/Rect;
-
-    iget v1, p0, Lcom/android/camera/ui/FocusView;->o:I
-
-    iget v4, p0, Lcom/android/camera/ui/FocusView;->p:I
-
-    invoke-virtual {v5, v1, v4, v0}, Li5/c;->n(IIZ)V
+    iput-object v4, v6, Lk5/n;->S:Landroid/graphics/Rect;
 
     iget v1, p0, Lcom/android/camera/ui/FocusView;->o:I
 
     iget v4, p0, Lcom/android/camera/ui/FocusView;->p:I
 
-    iget-object v6, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    invoke-virtual {v5, v1, v4, v0}, Lk5/c;->n(IIZ)V
 
-    invoke-virtual {v6, v1, v4, v0}, Li5/y;->n(IIZ)V
+    iget v1, p0, Lcom/android/camera/ui/FocusView;->o:I
+
+    iget v4, p0, Lcom/android/camera/ui/FocusView;->p:I
+
+    iget-object v6, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
+
+    invoke-virtual {v6, v1, v4, v0}, Lk5/u;->n(IIZ)V
 
     invoke-virtual {p0}, Landroid/view/View;->getLayoutDirection()I
 
@@ -3337,35 +3332,35 @@
     :goto_1
     iget-object v4, p0, Lcom/android/camera/ui/FocusView;->i:Landroid/graphics/Rect;
 
-    iget-object v6, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object v6, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
-    iget-object v7, v6, Li5/h;->d:Li5/q;
+    iget-object v7, v6, Lk5/f;->d:Lk5/n;
 
-    iput-boolean v1, v7, Li5/q;->R:Z
+    iput-boolean v1, v7, Lk5/n;->R:Z
 
-    iput-object v4, v7, Li5/q;->S:Landroid/graphics/Rect;
+    iput-object v4, v7, Lk5/n;->S:Landroid/graphics/Rect;
 
-    iget-object v7, v6, Li5/h;->g:Li5/v;
+    iget-object v7, v6, Lk5/f;->g:Lk5/q;
 
-    iput-boolean v1, v7, Li5/v;->Q:Z
+    iput-boolean v1, v7, Lk5/q;->Q:Z
 
-    iput-object v4, v7, Li5/v;->R:Landroid/graphics/Rect;
+    iput-object v4, v7, Lk5/q;->R:Landroid/graphics/Rect;
 
     iget v1, p0, Lcom/android/camera/ui/FocusView;->o:I
 
     iget v4, p0, Lcom/android/camera/ui/FocusView;->p:I
 
-    invoke-virtual {v6, v1, v4}, Li5/f;->n(II)V
+    invoke-virtual {v6, v1, v4}, Lk5/e;->n(II)V
 
-    invoke-static {}, LF3/f;->V()LF3/f;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, LF3/f;->R()LZ5/d;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v1
 
-    invoke-static {v1}, LZ5/e;->p(LZ5/d;)Landroid/util/Range;
+    invoke-virtual {v1}, LH3/f;->R()Lb6/c;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lb6/d;->p(Lb6/c;)Landroid/util/Range;
 
     move-result-object v1
 
@@ -3412,21 +3407,21 @@
     goto/16 :goto_8
 
     :cond_4
-    new-instance v7, Lcom/android/camera/ui/z;
+    new-instance v7, Lcom/android/camera/ui/x;
 
-    invoke-direct {v7, v4, v1}, Lcom/android/camera/ui/z;-><init>(II)V
+    invoke-direct {v7, v4, v1}, Lcom/android/camera/ui/x;-><init>(II)V
 
-    iput-object v7, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/z;
+    iput-object v7, p0, Lcom/android/camera/ui/FocusView;->i0:Lcom/android/camera/ui/x;
 
-    new-instance v1, Lcom/android/camera/ui/z;
+    new-instance v1, Lcom/android/camera/ui/x;
 
     const/16 v4, -0x28
 
     const/16 v7, 0x28
 
-    invoke-direct {v1, v4, v7}, Lcom/android/camera/ui/z;-><init>(II)V
+    invoke-direct {v1, v4, v7}, Lcom/android/camera/ui/x;-><init>(II)V
 
-    iput-object v1, p0, Lcom/android/camera/ui/FocusView;->k0:Lcom/android/camera/ui/z;
+    iput-object v1, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/x;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -3434,7 +3429,7 @@
 
     invoke-direct {v1, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v4, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/z;
+    iget-object v4, p0, Lcom/android/camera/ui/FocusView;->i0:Lcom/android/camera/ui/x;
 
     invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -3446,7 +3441,7 @@
 
     invoke-static {v3, v1, v4}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/z;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->i0:Lcom/android/camera/ui/x;
 
     if-nez v1, :cond_5
 
@@ -3457,21 +3452,21 @@
 
     invoke-direct {p0, v0}, Lcom/android/camera/ui/FocusView;->setDraw(Z)V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    iget v3, v1, Le0/o;->s:I
+    iget v3, v1, Lg0/s;->s:I
 
-    invoke-virtual {v1, v3}, Le0/o;->B(I)I
+    invoke-virtual {v1, v3}, Lg0/s;->B(I)I
 
     move-result v1
 
-    iput v1, p0, Lcom/android/camera/ui/FocusView;->A0:I
+    iput v1, p0, Lcom/android/camera/ui/FocusView;->z0:I
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v1}, LG7/b;->V()Z
+    invoke-virtual {v1}, LI7/c;->V()Z
 
     move-result v1
 
@@ -3479,7 +3474,7 @@
 
     if-eqz v1, :cond_7
 
-    iget v1, p0, Lcom/android/camera/ui/FocusView;->A0:I
+    iget v1, p0, Lcom/android/camera/ui/FocusView;->z0:I
 
     if-eq v1, v3, :cond_6
 
@@ -3502,25 +3497,25 @@
     move v1, v0
 
     :goto_4
-    iput-boolean v1, p0, Lcom/android/camera/ui/FocusView;->B0:Z
+    iput-boolean v1, p0, Lcom/android/camera/ui/FocusView;->A0:Z
 
-    iget v1, p0, Lcom/android/camera/ui/FocusView;->A0:I
+    iget v1, p0, Lcom/android/camera/ui/FocusView;->z0:I
 
     if-ne v1, v3, :cond_8
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v1
 
-    iget-object v1, v1, LF3/f;->a:LF3/b;
+    iget-object v1, v1, LH3/f;->a:LH3/b;
 
-    invoke-interface {v1}, LF3/a;->o()Z
+    invoke-interface {v1}, LH3/a;->o()Z
 
     move-result v1
 
     if-eqz v1, :cond_8
 
-    sget-boolean v1, Lt6/b;->G:Z
+    sget-boolean v1, Lv6/b;->G:Z
 
     if-eqz v1, :cond_8
 
@@ -3532,17 +3527,17 @@
     move v1, v0
 
     :goto_5
-    iput-boolean v1, p0, Lcom/android/camera/ui/FocusView;->C0:Z
+    iput-boolean v1, p0, Lcom/android/camera/ui/FocusView;->B0:Z
 
-    invoke-static {}, La4/c;->impl()Ljava/util/Optional;
+    invoke-static {}, Lc4/c;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v3, LA/t;
+    new-instance v3, LC/f;
 
-    const/16 v4, 0xd
+    const/16 v4, 0x10
 
-    invoke-direct {v3, v4}, LA/t;-><init>(I)V
+    invoke-direct {v3, v4}, LC/f;-><init>(I)V
 
     invoke-virtual {v1, v3}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -3564,7 +3559,7 @@
 
     move-result v1
 
-    invoke-static {}, Lic/g;->d()F
+    invoke-static {}, Lkc/g;->d()F
 
     move-result v3
 
@@ -3586,9 +3581,9 @@
     move v1, v0
 
     :goto_6
-    iput-boolean v1, p0, Lcom/android/camera/ui/FocusView;->D0:Z
+    iput-boolean v1, p0, Lcom/android/camera/ui/FocusView;->C0:Z
 
-    iget v1, p0, Lcom/android/camera/ui/FocusView;->s0:I
+    iget v1, p0, Lcom/android/camera/ui/FocusView;->r0:I
 
     int-to-float v1, v1
 
@@ -3596,7 +3591,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->l()V
 
-    iget v1, p0, Lcom/android/camera/ui/FocusView;->A0:I
+    iget v1, p0, Lcom/android/camera/ui/FocusView;->z0:I
 
     const/16 v3, 0xa7
 
@@ -3610,42 +3605,42 @@
 
     if-eqz v1, :cond_a
 
-    iget-object v1, v6, Li5/h;->e:Li5/r;
+    iget-object v1, v6, Lk5/f;->e:Lk5/o;
 
-    iput v3, v1, Lh5/c;->e:I
+    iput v3, v1, Lj5/c;->e:I
 
     goto :goto_7
 
     :cond_a
-    iget-object v1, v5, Li5/h;->e:Li5/r;
+    iget-object v1, v5, Lk5/f;->e:Lk5/o;
 
-    iput v3, v1, Lh5/c;->e:I
+    iput v3, v1, Lj5/c;->e:I
 
     goto :goto_7
 
     :cond_b
-    iget-object v1, v5, Li5/h;->e:Li5/r;
+    iget-object v1, v5, Lk5/f;->e:Lk5/o;
 
-    iput v0, v1, Lh5/c;->e:I
+    iput v0, v1, Lj5/c;->e:I
 
     :goto_7
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    const-class v3, Lf0/B;
+    const-class v3, Lh0/D;
 
-    invoke-virtual {v1, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lf0/B;
+    check-cast v1, Lh0/D;
 
-    iget-boolean v1, v1, Lf0/B;->f:Z
+    iget-boolean v1, v1, Lh0/D;->f:Z
 
     invoke-virtual {p0, v1, v0}, Lcom/android/camera/ui/FocusView;->x(ZZ)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v1
 
@@ -3653,36 +3648,36 @@
 
     const-string v4, "0"
 
-    invoke-virtual {v1, v3, v4}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v3, v4}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-static {v0, v1}, LF2/a;->G(ILjava/lang/String;)I
+    invoke-static {v0, v1}, LVg/I;->q(ILjava/lang/String;)I
 
     move-result v0
 
-    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/z;
+    iget-object v1, p0, Lcom/android/camera/ui/FocusView;->i0:Lcom/android/camera/ui/x;
 
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
 
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/z;->a(Ljava/lang/Integer;)I
+    invoke-virtual {v1, v0}, Lcom/android/camera/ui/x;->a(Ljava/lang/Integer;)I
 
     move-result v0
 
     if-gez v0, :cond_c
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/z;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->i0:Lcom/android/camera/ui/x;
 
-    iget v0, v0, Lcom/android/camera/ui/z;->c:I
+    iget v0, v0, Lcom/android/camera/ui/x;->c:I
 
     sub-int/2addr v0, v2
 
     div-int/lit8 v0, v0, 0x2
 
     :cond_c
-    iput v0, p0, Lcom/android/camera/ui/FocusView;->l0:I
+    iput v0, p0, Lcom/android/camera/ui/FocusView;->k0:I
 
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->B()V
 
@@ -3706,7 +3701,7 @@
 
     const-string v1, ", is draw = "
 
-    invoke-static {p1, v0, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -3746,7 +3741,7 @@
 
     if-eq v0, v1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-boolean v0, p0, Lcom/android/camera/ui/FocusView;->q:Z
@@ -3761,19 +3756,20 @@
 
     if-eq p1, v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     const/4 v0, 0x3
 
     if-ne p1, v0, :cond_2
 
+    :goto_0
     return-void
 
     :cond_2
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->k()V
 
-    invoke-static {}, Ljc/L;->c()Z
+    invoke-static {}, Llc/L;->c()Z
 
     move-result v0
 
@@ -3781,10 +3777,10 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/FocusView;->n(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->K0:Lcom/android/camera/ui/FocusView$a;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->J0:Lcom/android/camera/ui/FocusView$a;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -3798,14 +3794,13 @@
 
     invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
 
-    :goto_0
     return-void
 .end method
 
 .method public final v()V
     .locals 3
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->K0:Lcom/android/camera/ui/FocusView$a;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->J0:Lcom/android/camera/ui/FocusView$a;
 
     const/16 v1, 0x8
 
@@ -3830,63 +3825,63 @@
 
     const/high16 v0, 0x3f800000    # 1.0f
 
-    iput v0, p0, Lcom/android/camera/ui/FocusView;->G0:F
+    iput v0, p0, Lcom/android/camera/ui/FocusView;->F0:F
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lcom/android/camera/ui/FocusView;->n0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ui/FocusView;->m0:Z
 
     const/4 v1, 0x0
 
     iput v1, p0, Lcom/android/camera/ui/FocusView;->k:F
 
-    iput v0, p0, Lcom/android/camera/ui/FocusView;->l0:I
+    iput v0, p0, Lcom/android/camera/ui/FocusView;->k0:I
 
     iput v0, p0, Lcom/android/camera/ui/FocusView;->Q:I
 
-    iput v0, p0, Lcom/android/camera/ui/FocusView;->e0:I
-
     iput v0, p0, Lcom/android/camera/ui/FocusView;->d0:I
 
-    iput v0, p0, Lcom/android/camera/ui/FocusView;->f0:I
+    iput v0, p0, Lcom/android/camera/ui/FocusView;->c0:I
 
-    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iput v0, p0, Lcom/android/camera/ui/FocusView;->e0:I
 
-    iget-object v3, v2, Li5/h;->d:Li5/q;
+    iget-object v2, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
-    iput-boolean v0, v3, Li5/q;->P:Z
+    iget-object v3, v2, Lk5/f;->d:Lk5/n;
 
-    iput v1, v3, Li5/q;->I:F
+    iput-boolean v0, v3, Lk5/n;->P:Z
 
-    iget-object v4, v2, Li5/h;->g:Li5/v;
+    iput v1, v3, Lk5/n;->I:F
 
-    iput-boolean v0, v4, Li5/v;->O:Z
+    iget-object v4, v2, Lk5/f;->g:Lk5/q;
 
-    iput v1, v4, Li5/v;->I:F
+    iput-boolean v0, v4, Lk5/q;->O:Z
 
-    iget-object v2, v2, Li5/h;->e:Li5/r;
+    iput v1, v4, Lk5/q;->I:F
 
-    iput v1, v2, Li5/r;->I:F
+    iget-object v2, v2, Lk5/f;->e:Lk5/o;
+
+    iput v1, v2, Lk5/o;->I:F
 
     const/16 v2, 0x8
 
-    iput v2, v3, Lh5/c;->e:I
+    iput v2, v3, Lj5/c;->e:I
 
-    iput v2, v4, Lh5/c;->e:I
+    iput v2, v4, Lj5/c;->e:I
 
-    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object p0, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
-    iget-object v3, p0, Li5/h;->d:Li5/q;
+    iget-object v3, p0, Lk5/f;->d:Lk5/n;
 
-    iput-boolean v0, v3, Li5/q;->P:Z
+    iput-boolean v0, v3, Lk5/n;->P:Z
 
-    iput v1, v3, Li5/q;->I:F
+    iput v1, v3, Lk5/n;->I:F
 
-    iget-object p0, p0, Li5/h;->e:Li5/r;
+    iget-object p0, p0, Lk5/f;->e:Lk5/o;
 
-    iput v1, p0, Li5/r;->I:F
+    iput v1, p0, Lk5/o;->I:F
 
-    iput v2, v3, Lh5/c;->e:I
+    iput v2, v3, Lj5/c;->e:I
 
     return-void
 .end method
@@ -3894,7 +3889,7 @@
 .method public final x(ZZ)V
     .locals 3
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->j0:Lcom/android/camera/ui/z;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->i0:Lcom/android/camera/ui/x;
 
     if-eqz v0, :cond_4
 
@@ -3918,15 +3913,15 @@
     move v1, v2
 
     :goto_0
-    iget-object p2, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object p2, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
-    invoke-virtual {p2, v1}, Li5/f;->o(I)V
+    invoke-virtual {p2, v1}, Lk5/e;->o(I)V
 
     if-nez p1, :cond_3
 
-    iget-object p1, p2, Li5/h;->e:Li5/r;
+    iget-object p1, p2, Lk5/f;->e:Lk5/o;
 
-    iput v2, p1, Lh5/c;->e:I
+    iput v2, p1, Lj5/c;->e:I
 
     goto :goto_2
 
@@ -3939,21 +3934,21 @@
     move v1, v2
 
     :goto_1
-    iget-object p2, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object p2, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
-    iput v1, p2, Li5/c;->q:I
+    iput v1, p2, Lk5/c;->q:I
 
-    iget-object v0, p2, Li5/h;->d:Li5/q;
+    iget-object v0, p2, Lk5/f;->d:Lk5/n;
 
-    iput v1, v0, Lh5/c;->e:I
+    iput v1, v0, Lj5/c;->e:I
 
     invoke-virtual {p2}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     if-nez p1, :cond_3
 
-    iget-object p1, p2, Li5/h;->e:Li5/r;
+    iget-object p1, p2, Lk5/f;->e:Lk5/o;
 
-    iput v2, p1, Lh5/c;->e:I
+    iput v2, p1, Lj5/c;->e:I
 
     :cond_3
     :goto_2
@@ -3990,19 +3985,19 @@
 
     iput p3, p0, Lcom/android/camera/ui/FocusView;->p:I
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->w0:Li5/c;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->v0:Lk5/c;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, p2, p3, v1}, Li5/c;->n(IIZ)V
+    invoke-virtual {v0, p2, p3, v1}, Lk5/c;->n(IIZ)V
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->x0:Li5/y;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->w0:Lk5/u;
 
-    invoke-virtual {v0, p2, p3, v1}, Li5/y;->n(IIZ)V
+    invoke-virtual {v0, p2, p3, v1}, Lk5/u;->n(IIZ)V
 
-    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->y0:Li5/f;
+    iget-object v0, p0, Lcom/android/camera/ui/FocusView;->x0:Lk5/e;
 
-    invoke-virtual {v0, p2, p3}, Li5/f;->n(II)V
+    invoke-virtual {v0, p2, p3}, Lk5/e;->n(II)V
 
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->q()Z
 
@@ -4016,7 +4011,7 @@
 
     if-nez p2, :cond_1
 
-    iget p2, p0, Lcom/android/camera/ui/FocusView;->A0:I
+    iget p2, p0, Lcom/android/camera/ui/FocusView;->z0:I
 
     const/16 v3, 0xe3
 
@@ -4031,21 +4026,21 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LV3/I;->a()LV3/I;
+    invoke-static {}, LX3/I;->a()LX3/I;
 
     move-result-object p2
 
     if-eqz p2, :cond_1
 
-    invoke-interface {p2, v1}, LV3/I;->resetEvValue(Z)V
+    invoke-interface {p2, v1}, LX3/I;->resetEvValue(Z)V
 
     :cond_1
     :goto_0
-    iget p2, p0, Lcom/android/camera/ui/FocusView;->e0:I
+    iget p2, p0, Lcom/android/camera/ui/FocusView;->d0:I
 
     if-nez p2, :cond_2
 
-    iget p2, p0, Lcom/android/camera/ui/FocusView;->f0:I
+    iget p2, p0, Lcom/android/camera/ui/FocusView;->e0:I
 
     if-eqz p2, :cond_3
 
@@ -4089,15 +4084,15 @@
 .method public final z()V
     .locals 3
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/FocusView;->n0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/FocusView;->m0:Z
 
     if-eqz v0, :cond_1
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lcom/android/camera/ui/FocusView;->n0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ui/FocusView;->m0:Z
 
-    invoke-static {}, LV3/I;->a()LV3/I;
+    invoke-static {}, LX3/I;->a()LX3/I;
 
     move-result-object v1
 
@@ -4105,7 +4100,7 @@
 
     const/4 v2, 0x2
 
-    invoke-interface {v1, v0, v2}, LV3/I;->onEvChanged(II)V
+    invoke-interface {v1, v0, v2}, LX3/I;->onEvChanged(II)V
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/ui/FocusView;->s()Z
@@ -4114,19 +4109,21 @@
 
     if-eqz p0, :cond_1
 
-    sget-object p0, LS3/g$a;->a:LS3/g;
+    sget-object p0, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/h0;
+    const-class v0, LX3/h0;
 
-    invoke-virtual {p0, v0}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p0, v0}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/module/K;
+    new-instance v0, LX3/l1;
 
-    const/4 v1, 0x6
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1}, Lcom/android/camera/module/K;-><init>(I)V
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, LX3/l1;-><init>(IB)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

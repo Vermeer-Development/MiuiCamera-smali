@@ -28,7 +28,7 @@
         "editor",
         "<init>",
         "(Lokhttp3/Cache;Lokhttp3/internal/cache/DiskLruCache$Editor;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "abort",
         "()V",
         "Lokio/Sink;",
@@ -79,7 +79,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

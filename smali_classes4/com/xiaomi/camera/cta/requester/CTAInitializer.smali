@@ -11,7 +11,7 @@
     value = {
         "Ljava/lang/Object;",
         "Landroidx/startup/Initializer<",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -64,7 +64,7 @@
 
     check-cast p1, Landroid/app/Application;
 
-    sget-object p0, Lcom/xiaomi/camera/cta/requester/c;->a:Ljava/util/concurrent/ConcurrentHashMap;
+    sget-object p0, Lcom/xiaomi/camera/cta/requester/b;->a:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-static {p1}, Landroidx/startup/AppInitializer;->getInstance(Landroid/content/Context;)Landroidx/startup/AppInitializer;
 
@@ -74,7 +74,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/startup/AppInitializer;->initializeComponent(Ljava/lang/Class;)Ljava/lang/Object;
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -92,7 +92,7 @@
         }
     .end annotation
 
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
     return-object p0
 .end method

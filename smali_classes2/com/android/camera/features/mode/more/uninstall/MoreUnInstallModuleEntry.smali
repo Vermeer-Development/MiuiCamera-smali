@@ -28,19 +28,19 @@
     return-object p0
 .end method
 
-.method public getModeUI()Lc1/n;
+.method public getModeUI()Le1/l;
     .locals 1
 
-    new-instance v0, Ly1/a;
+    new-instance v0, LA1/a;
 
     iget-object p0, p0, Lcom/android/camera/module/entry/BaseModuleEntry;->mContext:Landroid/content/Context;
 
-    invoke-direct {v0, p0}, Lc1/c;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p0}, Le1/c;-><init>(Landroid/content/Context;)V
 
     return-object v0
 .end method
 
-.method public getModule()Lcom/android/camera/module/M;
+.method public getModule()Lcom/android/camera/module/H;
     .locals 0
 
     new-instance p0, Lcom/android/camera/module/FakerModule;
@@ -50,12 +50,12 @@
     return-object p0
 .end method
 
-.method public getModuleDevice()Lc1/o;
+.method public getModuleDevice()Le1/m;
     .locals 0
 
-    new-instance p0, Ly1/b;
+    new-instance p0, LA1/b;
 
-    invoke-direct {p0}, Lc1/d;-><init>()V
+    invoke-direct {p0}, Le1/d;-><init>()V
 
     return-object p0
 .end method

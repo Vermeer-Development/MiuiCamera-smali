@@ -50,9 +50,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     :cond_0
     iget-object v0, p0, Lcom/google/common/collect/Multisets$4$1;->val$iterator1:Ljava/util/Iterator;
 

@@ -3,134 +3,40 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lio/reactivex/functions/Action;
+.implements Lio/reactivex/functions/Consumer;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Lcom/android/camera/module/pano/PanoramaModule;
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic b:Ljava/util/concurrent/atomic/AtomicReference;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(Lcom/android/camera/module/pano/PanoramaModule;Ljava/util/concurrent/atomic/AtomicReference;)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera/module/pano/c;->a:I
-
-    iput-object p1, p0, Lcom/android/camera/module/pano/c;->b:Ljava/lang/Object;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera/module/pano/c;->a:Lcom/android/camera/module/pano/PanoramaModule;
+
+    iput-object p2, p0, Lcom/android/camera/module/pano/c;->b:Ljava/util/concurrent/atomic/AtomicReference;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 4
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
 
-    iget v0, p0, Lcom/android/camera/module/pano/c;->a:I
+    iget-object v0, p0, Lcom/android/camera/module/pano/c;->b:Ljava/util/concurrent/atomic/AtomicReference;
 
-    packed-switch v0, :pswitch_data_0
+    check-cast p1, Ljava/lang/Boolean;
 
-    iget-object p0, p0, Lcom/android/camera/module/pano/c;->b:Ljava/lang/Object;
+    iget-object p0, p0, Lcom/android/camera/module/pano/c;->a:Lcom/android/camera/module/pano/PanoramaModule;
 
-    check-cast p0, Lv3/r;
-
-    iget v0, p0, Lv3/r;->b:I
-
-    invoke-static {v0}, Lv3/r;->f(I)V
-
-    iget-object v0, p0, Lv3/r;->j:Ljava/lang/ref/WeakReference;
-
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/android/camera/module/Camera2Module;
-
-    if-eqz v0, :cond_0
-
-    const/4 v1, 0x5
-
-    invoke-virtual {v0, v1}, Lcom/android/camera/module/Camera2Module;->playCameraSound(I)V
-
-    :cond_0
-    sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
-
-    new-instance v1, Ll2/a;
-
-    const/4 v2, 0x7
-
-    invoke-direct {v1, p0, v2}, Ll2/a;-><init>(Ljava/lang/Object;I)V
-
-    const-wide/16 v2, 0x10
-
-    invoke-static {v0, v1, v2, v3}, Laa/D;->r(Lio/reactivex/Scheduler;Ljava/lang/Runnable;J)Lio/reactivex/disposables/Disposable;
+    invoke-static {p0, v0, p1}, Lcom/android/camera/module/pano/PanoramaModule;->V9(Lcom/android/camera/module/pano/PanoramaModule;Ljava/util/concurrent/atomic/AtomicReference;Ljava/lang/Boolean;)V
 
     return-void
-
-    :pswitch_0
-    iget-object p0, p0, Lcom/android/camera/module/pano/c;->b:Ljava/lang/Object;
-
-    check-cast p0, Lv3/k;
-
-    iget-boolean v0, p0, Lv3/k;->j:Z
-
-    if-eqz v0, :cond_1
-
-    const/4 v0, 0x0
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    const-string v1, "LiveMediaManager"
-
-    const-string v2, "forceDispose"
-
-    invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p0, v0}, Lv3/k;->b(Z)V
-
-    :cond_1
-    return-void
-
-    :pswitch_1
-    iget-object p0, p0, Lcom/android/camera/module/pano/c;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;
-
-    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;->Kj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;)V
-
-    return-void
-
-    :pswitch_2
-    iget-object p0, p0, Lcom/android/camera/module/pano/c;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
-
-    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Xi(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;)V
-
-    return-void
-
-    :pswitch_3
-    iget-object p0, p0, Lcom/android/camera/module/pano/c;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera/module/pano/PanoramaModule;
-
-    invoke-static {p0}, Lcom/android/camera/module/pano/PanoramaModule;->j9(Lcom/android/camera/module/pano/PanoramaModule;)V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

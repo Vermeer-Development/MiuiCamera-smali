@@ -78,9 +78,9 @@
 
 # virtual methods
 .method public build()Lcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl;
-    .locals 13
+    .locals 12
 
-    new-instance v12, Lcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl;
+    new-instance v0, Lcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl;
 
     iget v1, p0, Lcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl$Builder;->fallbackMinPlaybackSpeed:F
 
@@ -98,11 +98,9 @@
 
     const/4 v11, 0x0
 
-    move-object v0, v12
-
     invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl;-><init>(FFJFJJFLcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl$1;)V
 
-    return-object v12
+    return-object v0
 .end method
 
 .method public setFallbackMaxPlaybackSpeed(F)Lcom/google/android/exoplayer2/DefaultLivePlaybackSpeedControl$Builder;

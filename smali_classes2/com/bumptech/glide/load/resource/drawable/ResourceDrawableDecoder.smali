@@ -112,7 +112,7 @@
 
     const-string p2, "Failed to obtain context or unrecognized Uri format for: "
 
-    invoke-static {p1, p2}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -154,7 +154,7 @@
 
     const-string v1, "Unrecognized Uri format: "
 
-    invoke-static {p1, v1}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -222,7 +222,7 @@
 
     const-string p1, "Failed to find resource id for: "
 
-    invoke-static {p2, p1}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -274,7 +274,7 @@
 
     const-string p1, "Unrecognized Uri format: "
 
-    invoke-static {p2, p1}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

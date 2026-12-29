@@ -35,7 +35,7 @@
         "(Landroid/content/Context;)V",
         "Landroid/app/Activity;",
         "activity",
-        "Lkf/A;",
+        "Lnf/x;",
         "registerConfigurationChangeListener",
         "(Landroid/app/Activity;)V",
         "unregisterComponentCallback",
@@ -299,7 +299,7 @@
 
     new-instance p0, Landroidx/window/layout/WindowLayoutInfo;
 
-    sget-object p1, Llf/v;->a:Llf/v;
+    sget-object p1, Lof/w;->a:Lof/w;
 
     invoke-direct {p0, p1}, Landroidx/window/layout/WindowLayoutInfo;-><init>(Ljava/util/List;)V
 
@@ -367,7 +367,7 @@
 
     invoke-virtual {p0, v0, p1}, Landroidx/window/layout/SidecarCompat;->register(Landroid/os/IBinder;Landroid/app/Activity;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroidx/window/layout/SidecarCompat$FirstAttachAdapter;
@@ -384,7 +384,6 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -403,7 +402,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     iget-object v1, p0, Landroidx/window/layout/SidecarCompat;->sidecar:Landroidx/window/sidecar/SidecarInterface;
@@ -540,7 +539,7 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroidx/window/layout/SidecarCompat$DistinctSidecarElementCallback;
@@ -559,204 +558,205 @@
 
     invoke-interface {p1, v0}, Landroidx/window/sidecar/SidecarInterface;->setSidecarCallback(Landroidx/window/sidecar/SidecarInterface$SidecarCallback;)V
 
-    :goto_0
     return-void
 .end method
 
 .method public validateExtensionInterface()Z
-    .locals 7
+    .locals 8
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "BanUncheckedReflection"
         }
     .end annotation
 
+    const/4 v0, 0x0
+
     :try_start_0
-    iget-object v0, p0, Landroidx/window/layout/SidecarCompat;->sidecar:Landroidx/window/sidecar/SidecarInterface;
+    iget-object v1, p0, Landroidx/window/layout/SidecarCompat;->sidecar:Landroidx/window/sidecar/SidecarInterface;
 
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
-    if-nez v0, :cond_0
+    if-nez v1, :cond_0
 
     :goto_0
-    move-object v0, v1
+    move-object v1, v2
 
     goto :goto_1
 
     :cond_0
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-nez v0, :cond_1
+    if-nez v1, :cond_1
 
     goto :goto_0
 
     :cond_1
-    const-string/jumbo v2, "setSidecarCallback"
+    const-string/jumbo v3, "setSidecarCallback"
 
-    const-class v3, Landroidx/window/sidecar/SidecarInterface$SidecarCallback;
+    const-class v4, Landroidx/window/sidecar/SidecarInterface$SidecarCallback;
 
-    filled-new-array {v3}, [Ljava/lang/Class;
+    filled-new-array {v4}, [Ljava/lang/Class;
 
-    move-result-object v3
+    move-result-object v4
 
-    invoke-virtual {v0, v2, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v1, v3, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    move-result-object v0
+    move-result-object v1
 
     :goto_1
-    if-nez v0, :cond_2
+    if-nez v1, :cond_2
 
-    move-object v0, v1
+    move-object v1, v2
 
     goto :goto_2
 
     :cond_2
-    invoke-virtual {v0}, Ljava/lang/reflect/Method;->getReturnType()Ljava/lang/Class;
+    invoke-virtual {v1}, Ljava/lang/reflect/Method;->getReturnType()Ljava/lang/Class;
 
-    move-result-object v0
+    move-result-object v1
 
     :goto_2
-    sget-object v2, Ljava/lang/Void;->TYPE:Ljava/lang/Class;
+    sget-object v3, Ljava/lang/Void;->TYPE:Ljava/lang/Class;
 
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v3
+    move-result v4
 
-    if-eqz v3, :cond_15
+    if-eqz v4, :cond_15
 
-    iget-object v0, p0, Landroidx/window/layout/SidecarCompat;->sidecar:Landroidx/window/sidecar/SidecarInterface;
+    iget-object v1, p0, Landroidx/window/layout/SidecarCompat;->sidecar:Landroidx/window/sidecar/SidecarInterface;
 
-    if-nez v0, :cond_3
+    if-nez v1, :cond_3
 
     goto :goto_3
 
     :cond_3
-    invoke-interface {v0}, Landroidx/window/sidecar/SidecarInterface;->getDeviceState()Landroidx/window/sidecar/SidecarDeviceState;
+    invoke-interface {v1}, Landroidx/window/sidecar/SidecarInterface;->getDeviceState()Landroidx/window/sidecar/SidecarDeviceState;
 
     :goto_3
-    iget-object v0, p0, Landroidx/window/layout/SidecarCompat;->sidecar:Landroidx/window/sidecar/SidecarInterface;
+    iget-object v1, p0, Landroidx/window/layout/SidecarCompat;->sidecar:Landroidx/window/sidecar/SidecarInterface;
 
-    const/4 v3, 0x1
+    const/4 v4, 0x1
 
-    if-nez v0, :cond_4
+    if-nez v1, :cond_4
 
     goto :goto_4
 
     :cond_4
-    invoke-interface {v0, v3}, Landroidx/window/sidecar/SidecarInterface;->onDeviceStateListenersChanged(Z)V
+    invoke-interface {v1, v4}, Landroidx/window/sidecar/SidecarInterface;->onDeviceStateListenersChanged(Z)V
 
     :goto_4
-    iget-object v0, p0, Landroidx/window/layout/SidecarCompat;->sidecar:Landroidx/window/sidecar/SidecarInterface;
+    iget-object v1, p0, Landroidx/window/layout/SidecarCompat;->sidecar:Landroidx/window/sidecar/SidecarInterface;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    const-class v4, Landroid/os/IBinder;
+    const-class v5, Landroid/os/IBinder;
 
-    if-nez v0, :cond_5
+    if-nez v1, :cond_5
 
     :goto_5
-    move-object v0, v1
+    move-object v1, v2
 
     goto :goto_6
 
     :cond_5
     :try_start_1
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-nez v0, :cond_6
+    if-nez v1, :cond_6
 
     goto :goto_5
 
     :cond_6
-    const-string v5, "getWindowLayoutInfo"
+    const-string v6, "getWindowLayoutInfo"
 
-    filled-new-array {v4}, [Ljava/lang/Class;
+    filled-new-array {v5}, [Ljava/lang/Class;
 
-    move-result-object v6
+    move-result-object v7
 
-    invoke-virtual {v0, v5, v6}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v1, v6, v7}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    move-result-object v0
+    move-result-object v1
 
     :goto_6
-    if-nez v0, :cond_7
+    if-nez v1, :cond_7
 
-    move-object v0, v1
+    move-object v1, v2
 
     goto :goto_7
 
     :cond_7
-    invoke-virtual {v0}, Ljava/lang/reflect/Method;->getReturnType()Ljava/lang/Class;
+    invoke-virtual {v1}, Ljava/lang/reflect/Method;->getReturnType()Ljava/lang/Class;
 
-    move-result-object v0
+    move-result-object v1
 
     :goto_7
-    const-class v5, Landroidx/window/sidecar/SidecarWindowLayoutInfo;
+    const-class v6, Landroidx/window/sidecar/SidecarWindowLayoutInfo;
 
-    invoke-static {v0, v5}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v6}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-eqz v5, :cond_14
+    if-eqz v6, :cond_14
 
-    iget-object v0, p0, Landroidx/window/layout/SidecarCompat;->sidecar:Landroidx/window/sidecar/SidecarInterface;
+    iget-object v1, p0, Landroidx/window/layout/SidecarCompat;->sidecar:Landroidx/window/sidecar/SidecarInterface;
 
-    if-nez v0, :cond_8
+    if-nez v1, :cond_8
 
     :goto_8
-    move-object v0, v1
+    move-object v1, v2
 
     goto :goto_9
 
     :cond_8
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-nez v0, :cond_9
+    if-nez v1, :cond_9
 
     goto :goto_8
 
     :cond_9
-    const-string v5, "onWindowLayoutChangeListenerAdded"
+    const-string/jumbo v6, "onWindowLayoutChangeListenerAdded"
 
-    filled-new-array {v4}, [Ljava/lang/Class;
+    filled-new-array {v5}, [Ljava/lang/Class;
 
-    move-result-object v6
+    move-result-object v7
 
-    invoke-virtual {v0, v5, v6}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v1, v6, v7}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    move-result-object v0
+    move-result-object v1
 
     :goto_9
-    if-nez v0, :cond_a
+    if-nez v1, :cond_a
 
-    move-object v0, v1
+    move-object v1, v2
 
     goto :goto_a
 
     :cond_a
-    invoke-virtual {v0}, Ljava/lang/reflect/Method;->getReturnType()Ljava/lang/Class;
+    invoke-virtual {v1}, Ljava/lang/reflect/Method;->getReturnType()Ljava/lang/Class;
 
-    move-result-object v0
+    move-result-object v1
 
     :goto_a
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-eqz v5, :cond_13
+    if-eqz v6, :cond_13
 
     iget-object p0, p0, Landroidx/window/layout/SidecarCompat;->sidecar:Landroidx/window/sidecar/SidecarInterface;
 
     if-nez p0, :cond_b
 
     :goto_b
-    move-object p0, v1
+    move-object p0, v2
 
     goto :goto_c
 
@@ -770,34 +770,32 @@
     goto :goto_b
 
     :cond_c
-    const-string v0, "onWindowLayoutChangeListenerRemoved"
+    const-string/jumbo v1, "onWindowLayoutChangeListenerRemoved"
 
-    filled-new-array {v4}, [Ljava/lang/Class;
+    filled-new-array {v5}, [Ljava/lang/Class;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {p0, v0, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {p0, v1, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object p0
 
     :goto_c
     if-nez p0, :cond_d
 
-    move-object p0, v1
-
     goto :goto_d
 
     :cond_d
     invoke-virtual {p0}, Ljava/lang/reflect/Method;->getReturnType()Ljava/lang/Class;
 
-    move-result-object p0
+    move-result-object v2
 
     :goto_d
-    invoke-static {p0, v2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v2, v3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v0
+    move-result p0
 
-    if-eqz v0, :cond_12
+    if-eqz p0, :cond_12
 
     new-instance p0, Landroidx/window/sidecar/SidecarDeviceState;
 
@@ -805,10 +803,10 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    const/4 v0, 0x3
+    const/4 v1, 0x3
 
     :try_start_2
-    iput v0, p0, Landroidx/window/sidecar/SidecarDeviceState;->posture:I
+    iput v1, p0, Landroidx/window/sidecar/SidecarDeviceState;->posture:I
     :try_end_2
     .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
@@ -819,7 +817,7 @@
     :try_start_3
     const-class v2, Landroidx/window/sidecar/SidecarDeviceState;
 
-    const-string/jumbo v4, "setPosture"
+    const-string/jumbo v3, "setPosture"
 
     sget-object v5, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
@@ -827,29 +825,33 @@
 
     move-result-object v5
 
-    invoke-virtual {v2, v4, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v2, v3, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v2
 
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v4
+    move-result-object v3
 
-    filled-new-array {v4}, [Ljava/lang/Object;
+    filled-new-array {v3}, [Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-virtual {v2, p0, v4}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, p0, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     const-class v2, Landroidx/window/sidecar/SidecarDeviceState;
 
-    const-string v4, "getPosture"
+    const-string v3, "getPosture"
 
-    invoke-virtual {v2, v4, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v5, v0, [Ljava/lang/Class;
+
+    invoke-virtual {v2, v3, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v2
 
-    invoke-virtual {v2, p0, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v3, v0, [Ljava/lang/Object;
+
+    invoke-virtual {v2, p0, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -861,7 +863,7 @@
 
     move-result p0
 
-    if-ne p0, v0, :cond_10
+    if-ne p0, v1, :cond_10
 
     :goto_e
     new-instance p0, Landroidx/window/sidecar/SidecarDisplayFeature;
@@ -870,31 +872,31 @@
 
     invoke-virtual {p0}, Landroidx/window/sidecar/SidecarDisplayFeature;->getRect()Landroid/graphics/Rect;
 
-    move-result-object v0
+    move-result-object v1
 
     const-string v2, "displayFeature.rect"
 
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0, v0}, Landroidx/window/sidecar/SidecarDisplayFeature;->setRect(Landroid/graphics/Rect;)V
+    invoke-virtual {p0, v1}, Landroidx/window/sidecar/SidecarDisplayFeature;->setRect(Landroid/graphics/Rect;)V
 
     invoke-virtual {p0}, Landroidx/window/sidecar/SidecarDisplayFeature;->getType()I
 
-    invoke-virtual {p0, v3}, Landroidx/window/sidecar/SidecarDisplayFeature;->setType(I)V
+    invoke-virtual {p0, v4}, Landroidx/window/sidecar/SidecarDisplayFeature;->setType(I)V
 
-    new-instance v0, Landroidx/window/sidecar/SidecarWindowLayoutInfo;
+    new-instance v1, Landroidx/window/sidecar/SidecarWindowLayoutInfo;
 
-    invoke-direct {v0}, Landroidx/window/sidecar/SidecarWindowLayoutInfo;-><init>()V
+    invoke-direct {v1}, Landroidx/window/sidecar/SidecarWindowLayoutInfo;-><init>()V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     :try_start_4
-    iget-object p0, v0, Landroidx/window/sidecar/SidecarWindowLayoutInfo;->displayFeatures:Ljava/util/List;
+    iget-object p0, v1, Landroidx/window/sidecar/SidecarWindowLayoutInfo;->displayFeatures:Ljava/util/List;
     :try_end_4
     .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_1
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    goto/16 :goto_f
+    goto :goto_f
 
     :catch_1
     :try_start_5
@@ -906,7 +908,7 @@
 
     const-class p0, Landroidx/window/sidecar/SidecarWindowLayoutInfo;
 
-    const-string/jumbo v4, "setDisplayFeatures"
+    const-string/jumbo v3, "setDisplayFeatures"
 
     const-class v5, Ljava/util/List;
 
@@ -914,25 +916,29 @@
 
     move-result-object v5
 
-    invoke-virtual {p0, v4, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {p0, v3, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object p0
 
     filled-new-array {v2}, [Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-virtual {p0, v0, v4}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, v1, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     const-class p0, Landroidx/window/sidecar/SidecarWindowLayoutInfo;
 
-    const-string v4, "getDisplayFeatures"
+    const-string v3, "getDisplayFeatures"
 
-    invoke-virtual {p0, v4, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v5, v0, [Ljava/lang/Class;
+
+    invoke-virtual {p0, v3, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object p0
 
-    invoke-virtual {p0, v0, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v3, v0, [Ljava/lang/Object;
+
+    invoke-virtual {p0, v1, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -940,107 +946,108 @@
 
     check-cast p0, Ljava/util/List;
 
-    invoke-static {v2, p0}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {v2, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     move-result p0
 
     if-eqz p0, :cond_e
 
-    goto :goto_f
+    :goto_f
+    move v0, v4
+
+    goto :goto_10
 
     :cond_e
     new-instance p0, Ljava/lang/Exception;
 
-    const-string v0, "Invalid display feature getter/setter"
+    const-string v1, "Invalid display feature getter/setter"
 
-    invoke-direct {p0, v0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_f
     new-instance p0, Ljava/lang/NullPointerException;
 
-    const-string v0, "null cannot be cast to non-null type kotlin.collections.List<androidx.window.sidecar.SidecarDisplayFeature>"
+    const-string v1, "null cannot be cast to non-null type kotlin.collections.List<androidx.window.sidecar.SidecarDisplayFeature>"
 
-    invoke-direct {p0, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_10
     new-instance p0, Ljava/lang/Exception;
 
-    const-string v0, "Invalid device posture getter/setter"
+    const-string v1, "Invalid device posture getter/setter"
 
-    invoke-direct {p0, v0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_11
     new-instance p0, Ljava/lang/NullPointerException;
 
-    const-string v0, "null cannot be cast to non-null type kotlin.Int"
+    const-string v1, "null cannot be cast to non-null type kotlin.Int"
 
-    invoke-direct {p0, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_12
-    new-instance v0, Ljava/lang/NoSuchMethodException;
+    new-instance p0, Ljava/lang/NoSuchMethodException;
 
     const-string v1, "Illegal return type for \'onWindowLayoutChangeListenerRemoved\': "
 
-    invoke-static {p0, v1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object v1
 
-    invoke-direct {v0, p0}, Ljava/lang/NoSuchMethodException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v1}, Ljava/lang/NoSuchMethodException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 
     :cond_13
     new-instance p0, Ljava/lang/NoSuchMethodException;
 
-    const-string v1, "Illegal return type for \'onWindowLayoutChangeListenerAdded\': "
+    const-string v2, "Illegal return type for \'onWindowLayoutChangeListenerAdded\': "
 
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-direct {p0, v0}, Ljava/lang/NoSuchMethodException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v1}, Ljava/lang/NoSuchMethodException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_14
     new-instance p0, Ljava/lang/NoSuchMethodException;
 
-    const-string v1, "Illegal return type for \'getWindowLayoutInfo\': "
+    const-string v2, "Illegal return type for \'getWindowLayoutInfo\': "
 
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-direct {p0, v0}, Ljava/lang/NoSuchMethodException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v1}, Ljava/lang/NoSuchMethodException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_15
     new-instance p0, Ljava/lang/NoSuchMethodException;
 
-    const-string v1, "Illegal return type for \'setSidecarCallback\': "
+    const-string v2, "Illegal return type for \'setSidecarCallback\': "
 
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-direct {p0, v0}, Ljava/lang/NoSuchMethodException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v1}, Ljava/lang/NoSuchMethodException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
     :catchall_0
-    const/4 v3, 0x0
-
-    :goto_f
-    return v3
+    :goto_10
+    return v0
 .end method

@@ -1,11 +1,11 @@
 .class public final Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule$a;
-.super Lv3/e;
+.super Lx3/f;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->genCameraAction()Lv3/e;
+    value = Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->genCameraAction()Lx3/f;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -24,7 +24,7 @@
 
     iput-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule$a;->f:Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;
 
-    invoke-direct {p0, p2}, Lv3/e;-><init>(Lcom/android/camera/module/Camera2Module;)V
+    invoke-direct {p0, p2}, Lx3/f;-><init>(Lcom/android/camera/module/Camera2Module;)V
 
     return-void
 .end method
@@ -36,17 +36,17 @@
 
     iget-object p0, p0, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule$a;->f:Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->access$100(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Lcom/android/camera/module/N;
+    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->access$100(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Lcom/android/camera/module/I;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->access$200(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Lcom/android/camera/module/N;
+    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->access$200(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Lcom/android/camera/module/I;
 
     move-result-object v0
 
-    invoke-interface {v0}, Lcom/android/camera/module/N;->ib()V
+    invoke-interface {v0}, Lcom/android/camera/module/I;->hb()V
 
     :cond_0
     sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
@@ -55,20 +55,20 @@
 
     const-string v2, "quit_screenshot"
 
-    invoke-static {v2, v1, v0}, LG4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v2, v1, v0}, LI4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->sj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Z
+    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->tj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->rj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)V
+    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->sj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)V
 
     :cond_1
     const-string v0, "giveup"
 
-    invoke-static {p0, v0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->uj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->vj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -82,54 +82,54 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera/module/BaseModule;->enableCameraControls(Z)V
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->access$000(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Lcom/android/camera/module/N;
+    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->access$000(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Lcom/android/camera/module/I;
 
     move-result-object v0
 
-    invoke-interface {v0}, Lcom/android/camera/module/N;->Qa()Ll4/j;
+    invoke-interface {v0}, Lcom/android/camera/module/I;->Na()Ln4/k;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->pj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Ll4/u$a;
+    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->qj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Ln4/w$a;
 
     move-result-object v1
 
     if-eqz v1, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->pj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Ll4/u$a;
+    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->qj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Ln4/w$a;
 
     move-result-object v1
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v2, Ll4/u;
+    new-instance v2, Ln4/w;
 
-    invoke-direct {v2, v1}, Ll4/a;-><init>(Ll4/a$a;)V
+    invoke-direct {v2, v1}, Ln4/a;-><init>(Ln4/a$a;)V
 
-    iget-object v3, v1, Ll4/u$a;->y:Landroid/hardware/camera2/CaptureResult;
+    iget-object v3, v1, Ln4/w$a;->y:Landroid/hardware/camera2/CaptureResult;
 
-    iput-object v3, v2, Ll4/u;->Z:Landroid/hardware/camera2/CaptureResult;
+    iput-object v3, v2, Ln4/w;->Z:Landroid/hardware/camera2/CaptureResult;
 
-    iget-object v1, v1, Ll4/u$a;->z:Landroid/graphics/Bitmap;
+    iget-object v1, v1, Ln4/w$a;->z:Landroid/graphics/Bitmap;
 
-    iput-object v1, v2, Ll4/u;->d0:Landroid/graphics/Bitmap;
+    iput-object v1, v2, Ln4/w;->c0:Landroid/graphics/Bitmap;
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->pj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Ll4/u$a;
+    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->qj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)Ln4/w$a;
 
     move-result-object v1
 
-    iget-object v1, v1, Ll4/b$a;->m:LG9/f;
+    iget-object v1, v1, Ln4/b$a;->m:LH9/f;
 
-    invoke-virtual {v0, v2}, Ll4/j;->c(Ll4/a;)V
+    invoke-virtual {v0, v2}, Ln4/k;->c(Ln4/a;)V
 
     :cond_0
     const-string v0, "save"
 
-    invoke-static {p0, v0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->uj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->vj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;Ljava/lang/String;)V
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->rj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)V
+    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->sj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)V
 
     return-void
 .end method
@@ -150,13 +150,13 @@
     return v0
 
     :cond_0
-    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->tj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)V
+    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->uj(Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;)V
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Loc/c;->q()V
+    invoke-virtual {p0}, Lqc/c;->o()V
 
     return v0
 .end method

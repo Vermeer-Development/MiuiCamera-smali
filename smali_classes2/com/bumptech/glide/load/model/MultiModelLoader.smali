@@ -164,15 +164,17 @@
 
     if-eqz v4, :cond_2
 
-    new-instance v2, Lcom/bumptech/glide/load/model/ModelLoader$LoadData;
+    new-instance p1, Lcom/bumptech/glide/load/model/ModelLoader$LoadData;
 
-    new-instance p1, Lcom/bumptech/glide/load/model/MultiModelLoader$MultiFetcher;
+    new-instance p2, Lcom/bumptech/glide/load/model/MultiModelLoader$MultiFetcher;
 
     iget-object p0, p0, Lcom/bumptech/glide/load/model/MultiModelLoader;->exceptionListPool:Landroidx/core/util/Pools$Pool;
 
-    invoke-direct {p1, v1, p0}, Lcom/bumptech/glide/load/model/MultiModelLoader$MultiFetcher;-><init>(Ljava/util/List;Landroidx/core/util/Pools$Pool;)V
+    invoke-direct {p2, v1, p0}, Lcom/bumptech/glide/load/model/MultiModelLoader$MultiFetcher;-><init>(Ljava/util/List;Landroidx/core/util/Pools$Pool;)V
 
-    invoke-direct {v2, v4, p1}, Lcom/bumptech/glide/load/model/ModelLoader$LoadData;-><init>(Lcom/bumptech/glide/load/Key;Lcom/bumptech/glide/load/data/DataFetcher;)V
+    invoke-direct {p1, v4, p2}, Lcom/bumptech/glide/load/model/ModelLoader$LoadData;-><init>(Lcom/bumptech/glide/load/Key;Lcom/bumptech/glide/load/data/DataFetcher;)V
+
+    return-object p1
 
     :cond_2
     return-object v2

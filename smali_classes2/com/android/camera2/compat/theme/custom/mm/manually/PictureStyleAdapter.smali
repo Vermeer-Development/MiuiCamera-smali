@@ -179,7 +179,7 @@
     .line 11
     invoke-virtual {v0, p1}, Landroid/view/View;->setAlpha(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 p2, 0x8
@@ -200,7 +200,6 @@
     .line 15
     invoke-virtual {v0, p1}, Landroid/view/View;->setAlpha(F)V
 
-    :goto_0
     return-void
 .end method
 

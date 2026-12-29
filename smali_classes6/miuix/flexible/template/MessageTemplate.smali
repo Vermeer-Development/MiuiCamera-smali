@@ -25,12 +25,12 @@
 
     if-eq p0, v0, :cond_0
 
-    sget p0, Lai/b;->template_message_large:I
+    sget p0, Lei/b;->template_message_large:I
 
     return p0
 
     :cond_0
-    sget p0, Lai/b;->template_message_normal:I
+    sget p0, Lei/b;->template_message_normal:I
 
     return p0
 .end method
@@ -52,7 +52,7 @@
 
     invoke-super {p0, p1}, Lmiuix/flexible/template/AbstractAreaMappingTemplate;->onFinishLayoutMapping(Landroid/view/ViewGroup;)V
 
-    sget p0, Lai/a;->area_title:I
+    sget p0, Lei/a;->area_title:I
 
     invoke-virtual {p1, p0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 

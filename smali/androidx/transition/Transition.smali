@@ -853,7 +853,7 @@
 
     iget-object v1, p0, Landroidx/transition/TransitionValuesMaps;->mNameValues:Landroidx/collection/ArrayMap;
 
-    invoke-virtual {v1, p2}, Landroidx/collection/SimpleArrayMap;->containsKey(Ljava/lang/Object;)Z
+    invoke-virtual {v1, p2}, Landroidx/collection/ArrayMap;->containsKey(Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -930,7 +930,7 @@
 
     invoke-virtual {p0, v1, v2, v0}, Landroidx/collection/LongSparseArray;->put(JLjava/lang/Object;)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     const/4 p2, 0x1
@@ -942,7 +942,6 @@
     invoke-virtual {p0, v1, v2, p1}, Landroidx/collection/LongSparseArray;->put(JLjava/lang/Object;)V
 
     :cond_5
-    :goto_2
     return-void
 .end method
 
@@ -980,7 +979,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto/16 :goto_5
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->getId()I
@@ -1001,7 +1000,7 @@
 
     if-eqz v1, :cond_1
 
-    return-void
+    goto/16 :goto_5
 
     :cond_1
     iget-object v1, p0, Landroidx/transition/Transition;->mTargetExcludes:Ljava/util/ArrayList;
@@ -1014,7 +1013,7 @@
 
     if-eqz v1, :cond_2
 
-    return-void
+    goto/16 :goto_5
 
     :cond_2
     iget-object v1, p0, Landroidx/transition/Transition;->mTargetTypeExcludes:Ljava/util/ArrayList;
@@ -1046,7 +1045,7 @@
 
     if-eqz v4, :cond_3
 
-    return-void
+    goto/16 :goto_5
 
     :cond_3
     add-int/lit8 v3, v3, 0x1
@@ -1115,7 +1114,7 @@
 
     if-eqz v0, :cond_8
 
-    return-void
+    goto :goto_5
 
     :cond_8
     iget-object v0, p0, Landroidx/transition/Transition;->mTargetChildExcludes:Ljava/util/ArrayList;
@@ -1128,7 +1127,7 @@
 
     if-eqz v0, :cond_9
 
-    return-void
+    goto :goto_5
 
     :cond_9
     iget-object v0, p0, Landroidx/transition/Transition;->mTargetTypeChildExcludes:Ljava/util/ArrayList;
@@ -1158,7 +1157,7 @@
 
     if-eqz v3, :cond_a
 
-    return-void
+    goto :goto_5
 
     :cond_a
     add-int/lit8 v1, v1, 0x1
@@ -1186,6 +1185,7 @@
     goto :goto_4
 
     :cond_c
+    :goto_5
     return-void
 .end method
 
@@ -1213,9 +1213,9 @@
 
     invoke-static {p1, p0}, Landroidx/transition/Transition$ArrayListManager;->add(Ljava/util/ArrayList;Ljava/lang/Object;)Ljava/util/ArrayList;
 
-    move-result-object p1
+    move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -1224,10 +1224,11 @@
 
     invoke-static {p1, p0}, Landroidx/transition/Transition$ArrayListManager;->remove(Ljava/util/ArrayList;Ljava/lang/Object;)Ljava/util/ArrayList;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
-    :goto_0
     return-object p1
 .end method
 
@@ -1253,7 +1254,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p0, p1}, Landroidx/transition/Transition$ArrayListManager;->remove(Ljava/util/ArrayList;Ljava/lang/Object;)Ljava/util/ArrayList;
@@ -1261,7 +1262,6 @@
     move-result-object p0
 
     :cond_1
-    :goto_0
     return-object p0
 .end method
 
@@ -1287,17 +1287,18 @@
 
     invoke-static {p1, p2}, Landroidx/transition/Transition$ArrayListManager;->add(Ljava/util/ArrayList;Ljava/lang/Object;)Ljava/util/ArrayList;
 
-    move-result-object p1
+    move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p1, p2}, Landroidx/transition/Transition$ArrayListManager;->remove(Ljava/util/ArrayList;Ljava/lang/Object;)Ljava/util/ArrayList;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
-    :goto_0
     return-object p1
 .end method
 
@@ -1323,17 +1324,18 @@
 
     invoke-static {p1, p2}, Landroidx/transition/Transition$ArrayListManager;->add(Ljava/util/ArrayList;Ljava/lang/Object;)Ljava/util/ArrayList;
 
-    move-result-object p1
+    move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p1, p2}, Landroidx/transition/Transition$ArrayListManager;->remove(Ljava/util/ArrayList;Ljava/lang/Object;)Ljava/util/ArrayList;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
-    :goto_0
     return-object p1
 .end method
 
@@ -1382,13 +1384,12 @@
 
     if-gt p0, v1, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private static isValueChanged(Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;Ljava/lang/String;)Z
@@ -1412,7 +1413,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_0
     const/4 p2, 0x1
@@ -1430,14 +1431,11 @@
 
     xor-int/2addr p0, p2
 
-    goto :goto_1
+    return p0
 
     :cond_2
     :goto_0
-    move p0, p2
-
-    :goto_1
-    return p0
+    return p2
 .end method
 
 .method private matchIds(Landroidx/collection/ArrayMap;Landroidx/collection/ArrayMap;Landroid/util/SparseArray;Landroid/util/SparseArray;)V
@@ -1503,13 +1501,13 @@
 
     if-eqz v4, :cond_0
 
-    invoke-virtual {p1, v2}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, v2}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
     check-cast v4, Landroidx/transition/TransitionValues;
 
-    invoke-virtual {p2, v3}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p2, v3}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -1527,9 +1525,9 @@
 
     invoke-virtual {v4, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {p1, v2}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, v2}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {p2, v3}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p2, v3}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
@@ -1579,7 +1577,7 @@
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {p2, v1}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p2, v1}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -1681,13 +1679,13 @@
 
     if-eqz v4, :cond_0
 
-    invoke-virtual {p1, v2}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, v2}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
     check-cast v4, Landroidx/transition/TransitionValues;
 
-    invoke-virtual {p2, v3}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p2, v3}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -1705,9 +1703,9 @@
 
     invoke-virtual {v4, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {p1, v2}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, v2}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {p2, v3}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p2, v3}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
@@ -1769,7 +1767,7 @@
 
     move-result-object v3
 
-    invoke-virtual {p4, v3}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p4, v3}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -1783,13 +1781,13 @@
 
     if-eqz v4, :cond_0
 
-    invoke-virtual {p1, v2}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, v2}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
     check-cast v4, Landroidx/transition/TransitionValues;
 
-    invoke-virtual {p2, v3}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p2, v3}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -1807,9 +1805,9 @@
 
     invoke-virtual {v4, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {p1, v2}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, v2}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {p2, v3}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p2, v3}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
@@ -2096,7 +2094,7 @@
 
     const-string v1, "\'"
 
-    invoke-static {v0, v3, v1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v3, v1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2290,7 +2288,7 @@
 
     invoke-virtual {p0}, Landroidx/transition/Transition;->end()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroidx/transition/Transition;->getDuration()J
@@ -2352,7 +2350,6 @@
 
     invoke-virtual {p1}, Landroid/animation/Animator;->start()V
 
-    :goto_0
     return-void
 .end method
 
@@ -2443,7 +2440,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v1, 0x0
@@ -2467,7 +2464,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/transition/TransitionPropagation;->captureValues(Landroidx/transition/TransitionValues;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     add-int/lit8 v1, v1, 0x1
@@ -2703,7 +2700,7 @@
 
     iget-object v3, v3, Landroidx/transition/TransitionValuesMaps;->mNameValues:Landroidx/collection/ArrayMap;
 
-    invoke-virtual {v3, v2}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v3, v2}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -2773,7 +2770,7 @@
 
     invoke-virtual {p0}, Landroidx/collection/LongSparseArray;->clear()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Landroidx/transition/Transition;->mEndValues:Landroidx/transition/TransitionValuesMaps;
@@ -2794,7 +2791,6 @@
 
     invoke-virtual {p0}, Landroidx/collection/LongSparseArray;->clear()V
 
-    :goto_0
     return-void
 .end method
 
@@ -2906,7 +2902,7 @@
 .end method
 
 .method public createAnimators(Landroid/view/ViewGroup;Landroidx/transition/TransitionValuesMaps;Landroidx/transition/TransitionValuesMaps;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
-    .locals 20
+    .locals 22
     .param p1    # Landroid/view/ViewGroup;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -2942,23 +2938,23 @@
         }
     .end annotation
 
-    move-object/from16 v7, p0
+    move-object/from16 v3, p0
 
-    move-object/from16 v8, p1
+    move-object/from16 v7, p1
 
     invoke-static {}, Landroidx/transition/Transition;->getRunningAnimators()Landroidx/collection/ArrayMap;
 
-    move-result-object v9
+    move-result-object v8
 
-    new-instance v10, Landroid/util/SparseIntArray;
+    new-instance v9, Landroid/util/SparseIntArray;
 
-    invoke-direct {v10}, Landroid/util/SparseIntArray;-><init>()V
+    invoke-direct {v9}, Landroid/util/SparseIntArray;-><init>()V
 
     invoke-virtual/range {p4 .. p4}, Ljava/util/ArrayList;->size()I
 
-    move-result v11
+    move-result v10
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getRootTransition()Landroidx/transition/Transition;
+    invoke-virtual {v3}, Landroidx/transition/Transition;->getRootTransition()Landroidx/transition/Transition;
 
     move-result-object v0
 
@@ -2968,380 +2964,404 @@
 
     const/4 v0, 0x1
 
-    move v13, v0
+    move v12, v0
 
     goto :goto_0
 
     :cond_0
-    const/4 v13, 0x0
+    const/4 v12, 0x0
 
     :goto_0
     const-wide v0, 0x7fffffffffffffffL
 
-    const/4 v14, 0x0
+    const/4 v13, 0x0
 
     :goto_1
-    if-ge v14, v11, :cond_e
+    if-ge v13, v10, :cond_f
 
-    move-object/from16 v15, p4
+    move-object/from16 v14, p4
 
-    invoke-virtual {v15, v14}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v14, v13}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Landroidx/transition/TransitionValues;
 
-    move-object/from16 v6, p5
+    move-object/from16 v15, p5
 
-    invoke-virtual {v6, v14}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v15, v13}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v4
 
-    check-cast v3, Landroidx/transition/TransitionValues;
+    check-cast v4, Landroidx/transition/TransitionValues;
 
     if-eqz v2, :cond_1
 
-    iget-object v5, v2, Landroidx/transition/TransitionValues;->mTargetedTransitions:Ljava/util/ArrayList;
+    iget-object v6, v2, Landroidx/transition/TransitionValues;->mTargetedTransitions:Ljava/util/ArrayList;
 
-    invoke-virtual {v5, v7}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+    invoke-virtual {v6, v3}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_1
+    if-nez v6, :cond_1
 
     const/4 v2, 0x0
 
     :cond_1
-    if-eqz v3, :cond_2
+    if-eqz v4, :cond_2
 
-    iget-object v5, v3, Landroidx/transition/TransitionValues;->mTargetedTransitions:Ljava/util/ArrayList;
+    iget-object v6, v4, Landroidx/transition/TransitionValues;->mTargetedTransitions:Ljava/util/ArrayList;
 
-    invoke-virtual {v5, v7}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+    invoke-virtual {v6, v3}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_2
+    if-nez v6, :cond_2
 
-    const/4 v3, 0x0
+    const/4 v4, 0x0
 
     :cond_2
     if-nez v2, :cond_4
 
-    if-nez v3, :cond_4
+    if-nez v4, :cond_4
 
     :cond_3
-    move/from16 v17, v11
+    move/from16 v17, v10
 
-    move/from16 v18, v14
+    move/from16 v18, v12
 
-    goto/16 :goto_6
+    move/from16 v19, v13
+
+    goto/16 :goto_7
 
     :cond_4
     if-eqz v2, :cond_5
 
-    if-eqz v3, :cond_5
+    if-eqz v4, :cond_5
 
-    invoke-virtual {v7, v2, v3}, Landroidx/transition/Transition;->isTransitionRequired(Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Z
+    invoke-virtual {v3, v2, v4}, Landroidx/transition/Transition;->isTransitionRequired(Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Z
 
-    move-result v5
+    move-result v6
 
-    if-eqz v5, :cond_3
+    if-eqz v6, :cond_3
 
     :cond_5
-    invoke-virtual {v7, v8, v2, v3}, Landroidx/transition/Transition;->createAnimator(Landroid/view/ViewGroup;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroid/animation/Animator;
-
-    move-result-object v5
-
-    if-eqz v5, :cond_3
-
-    if-eqz v3, :cond_a
-
-    iget-object v4, v3, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getTransitionProperties()[Ljava/lang/String;
-
-    move-result-object v12
-
-    move-object/from16 v16, v5
-
-    if-eqz v12, :cond_8
-
-    array-length v5, v12
-
-    if-lez v5, :cond_8
-
-    new-instance v5, Landroidx/transition/TransitionValues;
-
-    invoke-direct {v5, v4}, Landroidx/transition/TransitionValues;-><init>(Landroid/view/View;)V
-
-    move/from16 v17, v11
-
-    move-object/from16 v11, p3
-
-    iget-object v6, v11, Landroidx/transition/TransitionValuesMaps;->mViewValues:Landroidx/collection/ArrayMap;
-
-    invoke-virtual {v6, v4}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v3, v7, v2, v4}, Landroidx/transition/Transition;->createAnimator(Landroid/view/ViewGroup;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)Landroid/animation/Animator;
 
     move-result-object v6
 
-    check-cast v6, Landroidx/transition/TransitionValues;
+    if-eqz v6, :cond_3
 
-    if-eqz v6, :cond_6
+    if-eqz v4, :cond_b
 
-    const/4 v11, 0x0
+    iget-object v5, v4, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
 
-    :goto_2
-    array-length v15, v12
+    invoke-virtual {v3}, Landroidx/transition/Transition;->getTransitionProperties()[Ljava/lang/String;
 
-    if-ge v11, v15, :cond_6
+    move-result-object v11
 
-    iget-object v15, v5, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+    move-object/from16 v16, v6
 
-    move/from16 v18, v14
+    if-eqz v11, :cond_a
 
-    aget-object v14, v12, v11
+    array-length v6, v11
 
-    move-object/from16 v19, v12
+    if-lez v6, :cond_a
 
-    iget-object v12, v6, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+    new-instance v6, Landroidx/transition/TransitionValues;
 
-    invoke-interface {v12, v14}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct {v6, v5}, Landroidx/transition/TransitionValues;-><init>(Landroid/view/View;)V
+
+    move/from16 v17, v10
+
+    move/from16 v18, v12
+
+    move-object/from16 v10, p3
+
+    iget-object v12, v10, Landroidx/transition/TransitionValuesMaps;->mViewValues:Landroidx/collection/ArrayMap;
+
+    invoke-virtual {v12, v5}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v12
 
-    invoke-interface {v15, v14, v12}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    check-cast v12, Landroidx/transition/TransitionValues;
 
-    add-int/lit8 v11, v11, 0x1
+    move/from16 v19, v13
 
-    move/from16 v14, v18
+    if-eqz v12, :cond_6
 
-    move-object/from16 v12, v19
+    const/4 v10, 0x0
+
+    :goto_2
+    array-length v13, v11
+
+    if-ge v10, v13, :cond_6
+
+    iget-object v13, v6, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+
+    move/from16 v20, v10
+
+    aget-object v10, v11, v20
+
+    move-object/from16 v21, v11
+
+    iget-object v11, v12, Landroidx/transition/TransitionValues;->values:Ljava/util/Map;
+
+    invoke-interface {v11, v10}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v11
+
+    invoke-interface {v13, v10, v11}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    add-int/lit8 v10, v20, 0x1
+
+    move-object/from16 v11, v21
 
     goto :goto_2
 
     :cond_6
-    move/from16 v18, v14
+    invoke-virtual {v8}, Landroidx/collection/SimpleArrayMap;->size()I
 
-    invoke-virtual {v9}, Landroidx/collection/SimpleArrayMap;->size()I
-
-    move-result v6
+    move-result v10
 
     const/4 v11, 0x0
 
     :goto_3
-    if-ge v11, v6, :cond_9
+    if-ge v11, v10, :cond_9
 
-    invoke-virtual {v9, v11}, Landroidx/collection/SimpleArrayMap;->keyAt(I)Ljava/lang/Object;
+    invoke-virtual {v8, v11}, Landroidx/collection/SimpleArrayMap;->keyAt(I)Ljava/lang/Object;
 
     move-result-object v12
 
     check-cast v12, Landroid/animation/Animator;
 
-    invoke-virtual {v9, v12}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v8, v12}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v12
 
     check-cast v12, Landroidx/transition/Transition$AnimationInfo;
 
-    iget-object v14, v12, Landroidx/transition/Transition$AnimationInfo;->mValues:Landroidx/transition/TransitionValues;
+    iget-object v13, v12, Landroidx/transition/Transition$AnimationInfo;->mValues:Landroidx/transition/TransitionValues;
 
-    if-eqz v14, :cond_7
+    if-eqz v13, :cond_7
 
-    iget-object v14, v12, Landroidx/transition/Transition$AnimationInfo;->mView:Landroid/view/View;
+    iget-object v13, v12, Landroidx/transition/Transition$AnimationInfo;->mView:Landroid/view/View;
 
-    if-ne v14, v4, :cond_7
+    if-ne v13, v5, :cond_7
 
-    iget-object v14, v12, Landroidx/transition/Transition$AnimationInfo;->mName:Ljava/lang/String;
+    iget-object v13, v12, Landroidx/transition/Transition$AnimationInfo;->mName:Ljava/lang/String;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getName()Ljava/lang/String;
+    move-object/from16 v20, v5
 
-    move-result-object v15
+    invoke-virtual {v3}, Landroidx/transition/Transition;->getName()Ljava/lang/String;
 
-    invoke-virtual {v14, v15}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result-object v5
 
-    move-result v14
+    invoke-virtual {v13, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-eqz v14, :cond_7
+    move-result v5
 
-    iget-object v12, v12, Landroidx/transition/Transition$AnimationInfo;->mValues:Landroidx/transition/TransitionValues;
+    if-eqz v5, :cond_8
 
-    invoke-virtual {v12, v5}, Landroidx/transition/TransitionValues;->equals(Ljava/lang/Object;)Z
+    iget-object v5, v12, Landroidx/transition/Transition$AnimationInfo;->mValues:Landroidx/transition/TransitionValues;
 
-    move-result v12
+    invoke-virtual {v5, v6}, Landroidx/transition/TransitionValues;->equals(Ljava/lang/Object;)Z
 
-    if-eqz v12, :cond_7
+    move-result v5
 
-    const/16 v16, 0x0
+    if-eqz v5, :cond_8
+
+    const/4 v5, 0x0
 
     goto :goto_4
 
     :cond_7
+    move-object/from16 v20, v5
+
+    :cond_8
     add-int/lit8 v11, v11, 0x1
+
+    move-object/from16 v5, v20
 
     goto :goto_3
 
-    :cond_8
-    move/from16 v17, v11
-
-    move/from16 v18, v14
-
-    const/4 v5, 0x0
-
     :cond_9
+    move-object/from16 v20, v5
+
+    move-object/from16 v5, v16
+
+    goto :goto_4
+
+    :cond_a
+    move-object/from16 v20, v5
+
+    move/from16 v17, v10
+
+    move/from16 v18, v12
+
+    move/from16 v19, v13
+
+    move-object/from16 v5, v16
+
+    const/4 v6, 0x0
+
     :goto_4
-    move-object/from16 v11, v16
+    move-object/from16 v16, v5
+
+    move-object/from16 v5, v20
 
     goto :goto_5
 
-    :cond_a
-    move-object/from16 v16, v5
+    :cond_b
+    move-object/from16 v16, v6
 
-    move/from16 v17, v11
+    move/from16 v17, v10
 
-    move/from16 v18, v14
+    move/from16 v18, v12
 
-    iget-object v4, v2, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
+    move/from16 v19, v13
 
-    move-object/from16 v11, v16
+    iget-object v5, v2, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
 
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
     :goto_5
-    if-eqz v11, :cond_d
+    if-eqz v16, :cond_e
 
-    iget-object v6, v7, Landroidx/transition/Transition;->mPropagation:Landroidx/transition/TransitionPropagation;
+    iget-object v10, v3, Landroidx/transition/Transition;->mPropagation:Landroidx/transition/TransitionPropagation;
 
-    if-eqz v6, :cond_b
+    if-eqz v10, :cond_c
 
-    invoke-virtual {v6, v8, v7, v2, v3}, Landroidx/transition/TransitionPropagation;->getStartDelay(Landroid/view/ViewGroup;Landroidx/transition/Transition;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)J
+    invoke-virtual {v10, v7, v3, v2, v4}, Landroidx/transition/TransitionPropagation;->getStartDelay(Landroid/view/ViewGroup;Landroidx/transition/Transition;Landroidx/transition/TransitionValues;Landroidx/transition/TransitionValues;)J
 
-    move-result-wide v2
+    move-result-wide v10
 
-    iget-object v6, v7, Landroidx/transition/Transition;->mAnimators:Ljava/util/ArrayList;
+    iget-object v2, v3, Landroidx/transition/Transition;->mAnimators:Ljava/util/ArrayList;
 
-    invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
 
-    move-result v6
+    move-result v2
 
-    long-to-int v12, v2
+    long-to-int v4, v10
 
-    invoke-virtual {v10, v6, v12}, Landroid/util/SparseIntArray;->put(II)V
+    invoke-virtual {v9, v2, v4}, Landroid/util/SparseIntArray;->put(II)V
 
-    invoke-static {v2, v3, v0, v1}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v10, v11, v0, v1}, Ljava/lang/Math;->min(JJ)J
 
     move-result-wide v0
 
-    :cond_b
-    move-wide v14, v0
+    :cond_c
+    move-wide v10, v0
 
-    new-instance v12, Landroidx/transition/Transition$AnimationInfo;
+    new-instance v0, Landroidx/transition/Transition$AnimationInfo;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getName()Ljava/lang/String;
+    invoke-virtual {v3}, Landroidx/transition/Transition;->getName()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getWindowId()Landroid/view/WindowId;
+    invoke-virtual {v7}, Landroid/view/View;->getWindowId()Landroid/view/WindowId;
 
-    move-result-object v6
+    move-result-object v4
 
-    move-object v0, v12
+    move-object v1, v5
 
-    move-object v1, v4
+    move-object v5, v6
 
-    move-object/from16 v3, p0
-
-    move-object v4, v6
-
-    move-object v6, v11
+    move-object/from16 v6, v16
 
     invoke-direct/range {v0 .. v6}, Landroidx/transition/Transition$AnimationInfo;-><init>(Landroid/view/View;Ljava/lang/String;Landroidx/transition/Transition;Landroid/view/WindowId;Landroidx/transition/TransitionValues;Landroid/animation/Animator;)V
 
-    if-eqz v13, :cond_c
+    if-eqz v18, :cond_d
 
-    new-instance v0, Landroid/animation/AnimatorSet;
+    new-instance v1, Landroid/animation/AnimatorSet;
 
-    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
+    invoke-direct {v1}, Landroid/animation/AnimatorSet;-><init>()V
 
-    invoke-virtual {v0, v11}, Landroid/animation/AnimatorSet;->play(Landroid/animation/Animator;)Landroid/animation/AnimatorSet$Builder;
+    invoke-virtual {v1, v6}, Landroid/animation/AnimatorSet;->play(Landroid/animation/Animator;)Landroid/animation/AnimatorSet$Builder;
 
-    move-object v11, v0
-
-    :cond_c
-    invoke-virtual {v9, v11, v12}, Landroidx/collection/SimpleArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    iget-object v0, v7, Landroidx/transition/Transition;->mAnimators:Ljava/util/ArrayList;
-
-    invoke-virtual {v0, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    move-wide v0, v14
+    goto :goto_6
 
     :cond_d
-    :goto_6
-    add-int/lit8 v14, v18, 0x1
+    move-object v1, v6
 
-    move/from16 v11, v17
+    :goto_6
+    invoke-virtual {v8, v1, v0}, Landroidx/collection/SimpleArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    iget-object v0, v3, Landroidx/transition/Transition;->mAnimators:Ljava/util/ArrayList;
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    move-wide v0, v10
+
+    :cond_e
+    :goto_7
+    add-int/lit8 v13, v19, 0x1
+
+    move/from16 v10, v17
+
+    move/from16 v12, v18
 
     goto/16 :goto_1
 
-    :cond_e
-    invoke-virtual {v10}, Landroid/util/SparseIntArray;->size()I
+    :cond_f
+    invoke-virtual {v9}, Landroid/util/SparseIntArray;->size()I
 
     move-result v2
 
-    if-eqz v2, :cond_f
+    if-eqz v2, :cond_10
 
-    const/4 v12, 0x0
+    const/4 v11, 0x0
 
-    :goto_7
-    invoke-virtual {v10}, Landroid/util/SparseIntArray;->size()I
-
-    move-result v2
-
-    if-ge v12, v2, :cond_f
-
-    invoke-virtual {v10, v12}, Landroid/util/SparseIntArray;->keyAt(I)I
+    :goto_8
+    invoke-virtual {v9}, Landroid/util/SparseIntArray;->size()I
 
     move-result v2
 
-    iget-object v3, v7, Landroidx/transition/Transition;->mAnimators:Ljava/util/ArrayList;
+    if-ge v11, v2, :cond_10
 
-    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v9, v11}, Landroid/util/SparseIntArray;->keyAt(I)I
+
+    move-result v2
+
+    iget-object v4, v3, Landroidx/transition/Transition;->mAnimators:Ljava/util/ArrayList;
+
+    invoke-virtual {v4, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Landroid/animation/Animator;
 
-    invoke-virtual {v9, v2}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v8, v2}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Landroidx/transition/Transition$AnimationInfo;
 
-    invoke-virtual {v10, v12}, Landroid/util/SparseIntArray;->valueAt(I)I
+    invoke-virtual {v9, v11}, Landroid/util/SparseIntArray;->valueAt(I)I
 
-    move-result v3
+    move-result v4
 
-    int-to-long v3, v3
+    int-to-long v4, v4
 
-    sub-long/2addr v3, v0
+    sub-long/2addr v4, v0
 
-    iget-object v5, v2, Landroidx/transition/Transition$AnimationInfo;->mAnimator:Landroid/animation/Animator;
+    iget-object v6, v2, Landroidx/transition/Transition$AnimationInfo;->mAnimator:Landroid/animation/Animator;
 
-    invoke-virtual {v5}, Landroid/animation/Animator;->getStartDelay()J
+    invoke-virtual {v6}, Landroid/animation/Animator;->getStartDelay()J
 
-    move-result-wide v5
+    move-result-wide v6
 
-    add-long/2addr v5, v3
+    add-long/2addr v6, v4
 
     iget-object v2, v2, Landroidx/transition/Transition$AnimationInfo;->mAnimator:Landroid/animation/Animator;
 
-    invoke-virtual {v2, v5, v6}, Landroid/animation/Animator;->setStartDelay(J)V
+    invoke-virtual {v2, v6, v7}, Landroid/animation/Animator;->setStartDelay(J)V
 
-    add-int/lit8 v12, v12, 0x1
+    add-int/lit8 v11, v11, 0x1
 
-    goto :goto_7
+    goto :goto_8
 
-    :cond_f
+    :cond_10
     return-void
 .end method
 
@@ -3837,9 +3857,9 @@
 
     move-result-object p0
 
-    move-object v1, p0
+    check-cast p0, Landroidx/transition/TransitionValues;
 
-    check-cast v1, Landroidx/transition/TransitionValues;
+    return-object p0
 
     :cond_7
     return-object v1
@@ -4026,7 +4046,7 @@
     :goto_0
     iget-object p0, p0, Landroidx/transition/TransitionValuesMaps;->mViewValues:Landroidx/collection/ArrayMap;
 
-    invoke-virtual {p0, p1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -4097,7 +4117,7 @@
 
     if-eqz v4, :cond_0
 
-    goto :goto_1
+    return v1
 
     :cond_0
     add-int/lit8 v3, v3, 0x1
@@ -4134,8 +4154,7 @@
 
     if-eqz v2, :cond_2
 
-    :goto_1
-    move v0, v1
+    return v1
 
     :cond_3
     return v0
@@ -4497,7 +4516,7 @@
 
     if-eqz v4, :cond_5
 
-    invoke-virtual {v0, v4}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v4}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -4537,7 +4556,7 @@
 
     iget-object v9, v9, Landroidx/transition/TransitionValuesMaps;->mViewValues:Landroidx/collection/ArrayMap;
 
-    invoke-virtual {v9, v7}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v9, v7}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v7
 
@@ -4575,7 +4594,7 @@
 
     invoke-virtual {v6, v4}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
-    invoke-virtual {v0, v4}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v4}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     iget-object v4, v5, Landroidx/transition/Transition;->mCurrentAnimators:Ljava/util/ArrayList;
 
@@ -4619,7 +4638,7 @@
     goto :goto_1
 
     :cond_3
-    invoke-virtual {v0, v4}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v4}, Landroidx/collection/ArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     goto :goto_2
 
@@ -4648,33 +4667,32 @@
 
     invoke-virtual/range {v4 .. v9}, Landroidx/transition/Transition;->createAnimators(Landroid/view/ViewGroup;Landroidx/transition/TransitionValuesMaps;Landroidx/transition/TransitionValuesMaps;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
 
-    iget-object p1, p0, Landroidx/transition/Transition;->mSeekController:Landroidx/transition/Transition$SeekController;
+    iget-object p0, v4, Landroidx/transition/Transition;->mSeekController:Landroidx/transition/Transition$SeekController;
 
-    if-nez p1, :cond_7
+    if-nez p0, :cond_7
 
-    invoke-virtual {p0}, Landroidx/transition/Transition;->runAnimators()V
+    invoke-virtual {v4}, Landroidx/transition/Transition;->runAnimators()V
 
-    goto :goto_3
+    return-void
 
     :cond_7
-    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
+    sget p0, Landroid/os/Build$VERSION;->SDK_INT:I
 
-    const/16 v0, 0x22
+    const/16 p1, 0x22
 
-    if-lt p1, v0, :cond_8
+    if-lt p0, p1, :cond_8
 
-    invoke-virtual {p0}, Landroidx/transition/Transition;->prepareAnimatorsForSeeking()V
+    invoke-virtual {v4}, Landroidx/transition/Transition;->prepareAnimatorsForSeeking()V
 
-    iget-object p1, p0, Landroidx/transition/Transition;->mSeekController:Landroidx/transition/Transition$SeekController;
+    iget-object p0, v4, Landroidx/transition/Transition;->mSeekController:Landroidx/transition/Transition$SeekController;
 
-    invoke-virtual {p1}, Landroidx/transition/Transition$SeekController;->initPlayTime()V
+    invoke-virtual {p0}, Landroidx/transition/Transition$SeekController;->initPlayTime()V
 
-    iget-object p0, p0, Landroidx/transition/Transition;->mSeekController:Landroidx/transition/Transition$SeekController;
+    iget-object p0, v4, Landroidx/transition/Transition;->mSeekController:Landroidx/transition/Transition$SeekController;
 
     invoke-virtual {p0}, Landroidx/transition/Transition$SeekController;->ready()V
 
     :cond_8
-    :goto_3
     return-void
 .end method
 
@@ -4711,7 +4729,7 @@
 
     check-cast v4, Landroid/animation/Animator;
 
-    invoke-virtual {v0, v4}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v4}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -4820,7 +4838,7 @@
 
     if-nez v0, :cond_0
 
-    return-object p0
+    goto :goto_0
 
     :cond_0
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
@@ -4849,6 +4867,7 @@
     iput-object p1, p0, Landroidx/transition/Transition;->mListeners:Ljava/util/ArrayList;
 
     :cond_2
+    :goto_0
     return-object p0
 .end method
 
@@ -5051,7 +5070,7 @@
 
     check-cast v2, Landroid/animation/Animator;
 
-    invoke-virtual {v0, v2}, Landroidx/collection/SimpleArrayMap;->containsKey(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v2}, Landroidx/collection/ArrayMap;->containsKey(Ljava/lang/Object;)Z
 
     move-result v3
 
@@ -5091,7 +5110,7 @@
 
     move-wide/from16 v1, p1
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getTotalDurationMillis()J
+    invoke-virtual {v0}, Landroidx/transition/Transition;->getTotalDurationMillis()J
 
     move-result-wide v3
 
@@ -5171,50 +5190,46 @@
 
     move-result-wide v14
 
-    move/from16 v16, v10
-
-    move/from16 v17, v11
+    move-wide/from16 v16, v3
 
     invoke-static {v8, v9, v1, v2}, Ljava/lang/Math;->max(JJ)J
 
-    move-result-wide v10
+    move-result-wide v3
 
-    invoke-static {v10, v11, v14, v15}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v3, v4, v14, v15}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide v10
+    move-result-wide v3
 
-    invoke-static {v13, v10, v11}, Landroidx/transition/Transition$Impl26;->setCurrentPlayTime(Landroid/animation/Animator;J)V
+    invoke-static {v13, v3, v4}, Landroidx/transition/Transition$Impl26;->setCurrentPlayTime(Landroid/animation/Animator;J)V
 
     add-int/lit8 v6, v6, 0x1
 
-    move/from16 v10, v16
-
-    move/from16 v11, v17
+    move-wide/from16 v3, v16
 
     goto :goto_1
 
     :cond_4
-    move/from16 v16, v10
+    move-wide/from16 v16, v3
 
     iput-object v12, v0, Landroidx/transition/Transition;->mAnimatorCache:[Landroid/animation/Animator;
 
-    cmp-long v6, v1, v3
+    cmp-long v3, v1, v16
 
-    if-lez v6, :cond_5
+    if-lez v3, :cond_5
 
-    cmp-long v3, p3, v3
+    cmp-long v4, p3, v16
 
-    if-lez v3, :cond_6
+    if-lez v4, :cond_6
 
     :cond_5
     cmp-long v1, v1, v8
 
     if-gez v1, :cond_8
 
-    if-ltz v16, :cond_8
+    if-ltz v10, :cond_8
 
     :cond_6
-    if-lez v6, :cond_7
+    if-lez v3, :cond_7
 
     iput-boolean v7, v0, Landroidx/transition/Transition;->mEnded:Z
 
@@ -5331,7 +5346,7 @@
 
     iput-object p1, p0, Landroidx/transition/Transition;->mMatchOrder:[I
 
-    goto :goto_2
+    return-void
 
     :cond_4
     :goto_1
@@ -5339,7 +5354,6 @@
 
     iput-object p1, p0, Landroidx/transition/Transition;->mMatchOrder:[I
 
-    :goto_2
     return-void
 .end method
 
@@ -5356,12 +5370,11 @@
 
     iput-object p1, p0, Landroidx/transition/Transition;->mPathMotion:Landroidx/transition/PathMotion;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iput-object p1, p0, Landroidx/transition/Transition;->mPathMotion:Landroidx/transition/PathMotion;
 
-    :goto_0
     return-void
 .end method
 

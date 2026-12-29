@@ -183,7 +183,7 @@
 
     invoke-virtual {p0, v1}, Ljava/util/TreeSet;->remove(Ljava/lang/Object;)Z
 
-    goto :goto_2
+    return-void
 
     :cond_1
     if-eqz v2, :cond_3
@@ -222,7 +222,7 @@
     :cond_2
     iput v0, p1, Lcom/google/android/exoplayer2/upstream/CachedRegionTracker$Region;->endOffsetIndex:I
 
-    goto :goto_2
+    return-void
 
     :cond_3
     iget-object p1, p0, Lcom/google/android/exoplayer2/upstream/CachedRegionTracker;->chunkIndex:Lcom/google/android/exoplayer2/extractor/ChunkIndex;
@@ -248,7 +248,6 @@
 
     invoke-virtual {p0, v0}, Ljava/util/TreeSet;->add(Ljava/lang/Object;)Z
 
-    :goto_2
     return-void
 .end method
 
@@ -277,12 +276,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

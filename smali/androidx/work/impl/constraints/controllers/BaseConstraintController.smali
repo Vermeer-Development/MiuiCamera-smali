@@ -35,10 +35,10 @@
         "(Ljava/lang/Object;)Z",
         "Landroidx/work/Constraints;",
         "constraints",
-        "LVg/e;",
+        "LYg/f;",
         "Landroidx/work/impl/constraints/ConstraintsState;",
         "track",
-        "(Landroidx/work/Constraints;)LVg/e;",
+        "(Landroidx/work/Constraints;)LYg/f;",
         "Landroidx/work/impl/model/WorkSpec;",
         "workSpec",
         "isCurrentlyConstrained",
@@ -154,23 +154,22 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public track(Landroidx/work/Constraints;)LVg/e;
+.method public track(Landroidx/work/Constraints;)LYg/f;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/work/Constraints;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Landroidx/work/impl/constraints/ConstraintsState;",
             ">;"
         }
@@ -184,9 +183,9 @@
 
     const/4 v0, 0x0
 
-    invoke-direct {p1, p0, v0}, Landroidx/work/impl/constraints/controllers/BaseConstraintController$track$1;-><init>(Landroidx/work/impl/constraints/controllers/BaseConstraintController;Lof/e;)V
+    invoke-direct {p1, p0, v0}, Landroidx/work/impl/constraints/controllers/BaseConstraintController$track$1;-><init>(Landroidx/work/impl/constraints/controllers/BaseConstraintController;Lrf/e;)V
 
-    invoke-static {p1}, LHh/c;->d(Lzf/p;)LVg/b;
+    invoke-static {p1}, LC3/Y1;->f(LCf/p;)LYg/b;
 
     move-result-object p0
 

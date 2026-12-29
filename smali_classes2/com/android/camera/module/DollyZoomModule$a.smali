@@ -54,7 +54,7 @@
 
     iget-object p0, p0, Lcom/android/camera/module/DollyZoomModule$a;->a:Lcom/android/camera/module/DollyZoomModule;
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera/module/DollyZoomModule;->Qa(Lcom/android/camera/module/DollyZoomModule;J)V
+    invoke-static {p0, p1, p2}, Lcom/android/camera/module/DollyZoomModule;->ab(Lcom/android/camera/module/DollyZoomModule;J)V
 
     return-void
 .end method

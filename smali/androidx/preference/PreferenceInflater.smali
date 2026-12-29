@@ -187,11 +187,6 @@
 
     goto :goto_0
 
-    :catch_2
-    move-exception p0
-
-    goto :goto_4
-
     :cond_1
     :goto_1
     if-nez v5, :cond_4
@@ -288,7 +283,9 @@
 
     throw p2
 
-    :goto_4
+    :catch_2
+    move-exception p0
+
     throw p0
 .end method
 
@@ -310,22 +307,17 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_1
     move-exception p0
 
-    goto :goto_2
-
-    :catch_2
-    move-exception p0
-
-    goto :goto_3
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x0
@@ -338,10 +330,9 @@
     .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
     return-object p0
 
-    :goto_1
+    :goto_0
     new-instance v0, Landroid/view/InflateException;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -370,7 +361,7 @@
 
     throw v0
 
-    :goto_2
+    :goto_1
     new-instance v0, Landroid/view/InflateException;
 
     new-instance v1, Ljava/lang/StringBuilder;
@@ -399,7 +390,9 @@
 
     throw v0
 
-    :goto_3
+    :catch_2
+    move-exception p0
+
     throw p0
 .end method
 

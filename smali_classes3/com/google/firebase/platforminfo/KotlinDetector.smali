@@ -18,9 +18,9 @@
     .end annotation
 
     :try_start_0
-    sget-object v0, Lkf/e;->e:Lkf/e;
+    sget-object v0, Lnf/d;->e:Lnf/d;
 
-    invoke-virtual {v0}, Lkf/e;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Lnf/d;->toString()Ljava/lang/String;
 
     move-result-object v0
     :try_end_0

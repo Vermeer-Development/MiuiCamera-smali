@@ -181,7 +181,9 @@
 
     invoke-virtual {v4, p1}, Lcom/google/zxing/aztec/encoder/State;->endBinaryShift(I)Lcom/google/zxing/aztec/encoder/State;
 
-    move-result-object v4
+    move-result-object p0
+
+    return-object p0
 
     :cond_5
     return-object v4
@@ -395,12 +397,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 

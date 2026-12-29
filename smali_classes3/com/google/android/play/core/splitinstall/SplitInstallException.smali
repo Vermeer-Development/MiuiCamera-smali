@@ -15,7 +15,7 @@
 
     const-string v1, "Split Install Error: "
 
-    invoke-static {v0, p1, v1}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, v1}, LAc/d0;->g(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 

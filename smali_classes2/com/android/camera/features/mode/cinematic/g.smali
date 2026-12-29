@@ -1,91 +1,146 @@
-.class public final synthetic Lcom/android/camera/features/mode/cinematic/g;
-.super Ljava/lang/Object;
+.class public final Lcom/android/camera/features/mode/cinematic/g;
+.super Le1/a;
 .source "SourceFile"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
-
-
-# instance fields
-.field public final synthetic a:Landroid/util/Range;
-
-.field public final synthetic b:Z
-
-
-# direct methods
-.method public synthetic constructor <init>(Landroid/util/Range;Z)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lcom/android/camera/features/mode/cinematic/g;->a:Landroid/util/Range;
-
-    iput-boolean p2, p0, Lcom/android/camera/features/mode/cinematic/g;->b:Z
-
-    return-void
-.end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 2
+.method public final a(Le1/o;)I
+    .locals 0
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "WrongConstant"
+        }
+    .end annotation
 
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    invoke-static {}, Lcom/android/camera/data/data/z;->B()Z
 
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Float;
-
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    move-result p1
-
-    iget-object v0, p0, Lcom/android/camera/features/mode/cinematic/g;->a:Landroid/util/Range;
-
-    invoke-virtual {v0}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Float;
-
-    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
-
-    move-result v1
-
-    invoke-virtual {v0}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Float;
-
-    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
-
-    move-result v0
-
-    invoke-static {p1, v1, v0}, Landroidx/core/math/MathUtils;->clamp(FFF)F
-
-    move-result p1
-
-    invoke-static {}, LV3/v0;->a()LV3/v0;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_1
-
-    iget-boolean p0, p0, Lcom/android/camera/features/mode/cinematic/g;->b:Z
+    move-result p0
 
     if-eqz p0, :cond_0
 
-    const/16 p0, 0xd
+    const p0, 0x8034
+
+    return p0
+
+    :cond_0
+    invoke-static {}, Lcom/android/camera/data/data/z;->y()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_3
+
+    iget p0, p1, Le1/o;->a:I
+
+    invoke-static {p0}, Lcom/android/camera/data/data/z;->I(I)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1
+
+    const p0, 0x8019
 
     goto :goto_0
 
-    :cond_0
-    const/16 p0, 0xc
+    :cond_1
+    const p0, 0x8004
 
     :goto_0
-    invoke-interface {v0, p1, p0}, LV3/v0;->ja(FI)V
+    invoke-static {}, Lcom/android/camera/data/data/k;->J()Z
 
-    :cond_1
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    const p0, 0x8033
+
+    :cond_2
+    return p0
+
+    :cond_3
+    const p0, 0x8032
+
+    return p0
+.end method
+
+.method public final getModuleId()I
+    .locals 0
+
+    const/16 p0, 0xe3
+
+    return p0
+.end method
+
+.method public final q(Lu3/k;)V
+    .locals 4
+
+    invoke-super {p0, p1}, Le1/a;->q(Lu3/k;)V
+
+    invoke-interface {p1}, Lu3/k;->getCapabilities()Lb6/c;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lb6/d;->P2(Lb6/c;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    sget-boolean v0, LI7/c;->i:Z
+
+    sget-object v0, LI7/c$b;->a:LI7/c;
+
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->Z1()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {p1}, Lu3/k;->C0()Lb6/F;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lb6/F;->a:Lb6/G;
+
+    iget-boolean v0, v0, Lb6/G;->Q2:Z
+
+    invoke-interface {p1}, Lu3/k;->C0()Lb6/F;
+
+    move-result-object v1
+
+    iget-object v1, v1, Lb6/F;->b:Lb6/Z0;
+
+    sget-object v2, Lp6/j;->D:Lp6/K;
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v3
+
+    invoke-virtual {v1, v2, v3}, Lb6/Z0;->a(Lp6/K;Ljava/lang/Object;)V
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "applyIntellDollyFeatureEnable: "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    iget-object v2, p0, Le1/d;->a:Ljava/lang/String;
+
+    invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_0
+    invoke-virtual {p0, p1}, Le1/a;->F(Lu3/k;)V
+
     return-void
 .end method

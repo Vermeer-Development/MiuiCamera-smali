@@ -196,89 +196,69 @@
 .end method
 
 .method public init(IIIIIILjava/lang/String;Lcom/faceunity/pta_helper/gif/EncodingType;I)V
-    .locals 10
-
-    move-object v7, p0
+    .locals 4
 
     .line 4
-    iget-wide v0, v7, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->instance:J
+    iget-wide v0, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->instance:J
 
-    const-wide/16 v8, 0x0
+    const-wide/16 v2, 0x0
 
-    cmp-long v0, v8, v0
+    cmp-long v0, v2, v0
 
     if-eqz v0, :cond_0
 
     .line 5
     invoke-virtual {p0}, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->close()V
 
-    :cond_0
-    move v1, p1
-
     .line 6
-    iput v1, v7, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->width:I
-
-    move v2, p2
+    :cond_0
+    iput p1, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->width:I
 
     .line 7
-    iput v2, v7, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->height:I
-
-    move v0, p3
+    iput p2, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->height:I
 
     .line 8
-    iput v0, v7, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->cropX:I
-
-    move v0, p4
+    iput p3, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->cropX:I
 
     .line 9
-    iput v0, v7, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->cropY:I
-
-    move v0, p5
+    iput p4, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->cropY:I
 
     .line 10
-    iput v0, v7, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->textureWidth:I
-
-    move/from16 v0, p6
+    iput p5, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->textureWidth:I
 
     .line 11
-    iput v0, v7, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->textureHeight:I
-
-    move-object/from16 v0, p8
+    iput p6, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->textureHeight:I
 
     .line 12
-    iget v4, v0, Lcom/faceunity/pta_helper/gif/EncodingType;->encodingTypeId:I
+    iget p4, p8, Lcom/faceunity/pta_helper/gif/EncodingType;->encodingTypeId:I
 
-    iget v5, v7, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->threadCount:I
+    iget p5, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->threadCount:I
 
-    move-object v0, p0
+    move-object p3, p7
 
-    move v1, p1
+    move p6, p9
 
-    move-object/from16 v3, p7
+    invoke-direct/range {p0 .. p6}, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->nativeInit(IILjava/lang/String;III)J
 
-    move/from16 v6, p9
+    move-result-wide p1
 
-    invoke-direct/range {v0 .. v6}, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->nativeInit(IILjava/lang/String;III)J
+    iput-wide p1, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->instance:J
 
-    move-result-wide v0
+    cmp-long p0, v2, p1
 
-    iput-wide v0, v7, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->instance:J
-
-    cmp-long v0, v8, v0
-
-    if-eqz v0, :cond_1
+    if-eqz p0, :cond_1
 
     return-void
 
     .line 13
     :cond_1
-    new-instance v0, Ljava/lang/RuntimeException;
+    new-instance p0, Ljava/lang/RuntimeException;
 
-    const-string v1, "FileNotFoundException or Authentication failure"
+    const-string p1, "FileNotFoundException or Authentication failure"
 
-    invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 .end method
 
 .method public init(IILjava/lang/String;)V
@@ -293,15 +273,15 @@
 
     const/4 v4, 0x0
 
+    move v5, p1
+
+    move v6, p2
+
     move-object v0, p0
 
     move v1, p1
 
     move v2, p2
-
-    move v5, p1
-
-    move v6, p2
 
     move-object v7, p3
 
@@ -319,15 +299,15 @@
 
     const/4 v3, 0x0
 
+    move v5, p1
+
+    move v6, p2
+
     move-object v0, p0
 
     move v1, p1
 
     move v2, p2
-
-    move v5, p1
-
-    move v6, p2
 
     move-object v7, p3
 
@@ -346,15 +326,15 @@
 
     const/4 v4, 0x0
 
+    move v5, p1
+
+    move v6, p2
+
     move-object v0, p0
 
     move v1, p1
 
     move v2, p2
-
-    move v5, p1
-
-    move v6, p2
 
     move-object v7, p3
 

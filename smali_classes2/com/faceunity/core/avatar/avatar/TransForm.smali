@@ -19,7 +19,7 @@
         "position",
         "",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "setPosition",
         "(Lcom/faceunity/core/entity/FUCoordinate3DData;Z)V",
         "",
@@ -175,11 +175,6 @@
 
     move v8, v0
 
-    goto :goto_0
-
-    :cond_0
-    move/from16 v8, p7
-
     :goto_0
     move-object v1, p0
 
@@ -195,6 +190,14 @@
 
     move v7, p6
 
+    goto :goto_1
+
+    :cond_0
+    move/from16 v8, p7
+
+    goto :goto_0
+
+    :goto_1
     invoke-virtual/range {v1 .. v8}, Lcom/faceunity/core/avatar/avatar/TransForm;->setDelatTranslationFromDeltaScreenCoordWithLimit(FFFFFFZ)V
 
     return-void
@@ -225,8 +228,6 @@
     const/4 p6, 0x1
 
     :cond_0
-    move v6, p6
-
     move-object v0, p0
 
     move v1, p1
@@ -238,6 +239,8 @@
     move v4, p4
 
     move v5, p5
+
+    move v6, p6
 
     invoke-virtual/range {v0 .. v6}, Lcom/faceunity/core/avatar/avatar/TransForm;->setInstanceTranslationZWithLimit(FFFFFZ)V
 
@@ -502,7 +505,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPosition:Lcom/faceunity/core/entity/FUCoordinate3DData;
+    iget-object p0, p0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPosition:Lcom/faceunity/core/entity/FUCoordinate3DData;
+
+    return-object p0
 
     :cond_0
     return-object v0
@@ -525,8 +530,8 @@
             "(",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;)V"
         }
     .end annotation
@@ -1251,75 +1256,73 @@
 .end method
 
 .method public final setTargetPositionRange(FFFFFFZ)V
-    .locals 12
-
-    move-object v0, p0
+    .locals 11
 
     invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    move-result-object v1
+    move-result-object v0
 
-    iput-object v1, v0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPositionRangeMinX:Ljava/lang/Float;
+    iput-object v0, p0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPositionRangeMinX:Ljava/lang/Float;
 
     invoke-static {p2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    move-result-object v1
+    move-result-object v0
 
-    iput-object v1, v0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPositionRangeMinY:Ljava/lang/Float;
+    iput-object v0, p0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPositionRangeMinY:Ljava/lang/Float;
 
     invoke-static {p3}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    move-result-object v1
+    move-result-object v0
 
-    iput-object v1, v0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPositionRangeMinZ:Ljava/lang/Float;
+    iput-object v0, p0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPositionRangeMinZ:Ljava/lang/Float;
 
-    invoke-static/range {p4 .. p4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    invoke-static {p4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    move-result-object v1
+    move-result-object v0
 
-    iput-object v1, v0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPositionRangeMaxX:Ljava/lang/Float;
+    iput-object v0, p0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPositionRangeMaxX:Ljava/lang/Float;
 
     invoke-static/range {p5 .. p5}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    move-result-object v1
+    move-result-object v0
 
-    iput-object v1, v0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPositionRangeMaxY:Ljava/lang/Float;
+    iput-object v0, p0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPositionRangeMaxY:Ljava/lang/Float;
 
     invoke-static/range {p6 .. p6}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    move-result-object v1
+    move-result-object v0
 
-    iput-object v1, v0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPositionRangeMaxZ:Ljava/lang/Float;
+    iput-object v0, p0, Lcom/faceunity/core/avatar/avatar/TransForm;->mPositionRangeMaxZ:Ljava/lang/Float;
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getHasLoaded$lib_core_release()Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_0
+    if-eqz v0, :cond_0
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
 
-    move-result-object v2
+    move-result-object v1
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMAvatarId$lib_core_release()J
 
-    move-result-wide v3
+    move-result-wide v2
 
-    move v5, p1
+    move v4, p1
 
-    move v6, p2
+    move v5, p2
 
-    move v7, p3
+    move v6, p3
 
-    move/from16 v8, p4
+    move v7, p4
 
-    move/from16 v9, p5
+    move/from16 v8, p5
 
-    move/from16 v10, p6
+    move/from16 v9, p6
 
-    move/from16 v11, p7
+    move/from16 v10, p7
 
-    invoke-virtual/range {v2 .. v11}, Lcom/faceunity/core/avatar/control/AvatarController;->setInstanceTargetPositionRange(JFFFFFFZ)V
+    invoke-virtual/range {v1 .. v10}, Lcom/faceunity/core/avatar/control/AvatarController;->setInstanceTargetPositionRange(JFFFFFFZ)V
 
     :cond_0
     return-void

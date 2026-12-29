@@ -207,8 +207,12 @@
     goto :goto_1
 
     :cond_1
+    const/4 v2, 0x0
+
     :try_start_0
-    invoke-virtual {v0, p1, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v2, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v0, p1, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -248,9 +252,11 @@
 
     invoke-static {p1}, Landroidx/core/graphics/Insets;->of(Landroid/graphics/Rect;)Landroidx/core/graphics/Insets;
 
-    move-result-object v1
+    move-result-object p0
     :try_end_0
     .catch Ljava/lang/ReflectiveOperationException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p0
 
     :cond_3
     return-object v1
@@ -304,6 +310,8 @@
     const-string v2, "getViewRootImpl"
 
     const/4 v3, 0x0
+
+    new-array v3, v3, [Ljava/lang/Class;
 
     invoke-virtual {v1, v2, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 

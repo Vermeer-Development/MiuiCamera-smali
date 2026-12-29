@@ -39,43 +39,43 @@
 
     iget-object p0, p0, Lcom/android/camera/module/SuperMoonModule$a;->a:Lcom/android/camera/module/SuperMoonModule;
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {v0}, Ls3/f;->isPaused()Z
+    invoke-interface {v0}, Lu3/g;->isPaused()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/module/SuperMoonModule;->bb(Lcom/android/camera/module/SuperMoonModule;)Z
+    invoke-static {p0}, Lcom/android/camera/module/SuperMoonModule;->hb(Lcom/android/camera/module/SuperMoonModule;)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/module/SuperMoonModule;->jb(Lcom/android/camera/module/SuperMoonModule;)Z
+    invoke-static {p0}, Lcom/android/camera/module/SuperMoonModule;->Nb(Lcom/android/camera/module/SuperMoonModule;)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    invoke-static {}, LV3/o0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/I0;
+    new-instance v1, LC/B;
 
-    const/16 v2, 0xe
+    const/16 v2, 0xa
 
-    invoke-direct {v1, v2}, LA3/I0;-><init>(I)V
+    invoke-direct {v1, v2}, LC/B;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -113,24 +113,24 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
-    check-cast v0, Ls3/a;
+    check-cast v0, Lu3/a;
 
-    iget v0, v0, Ls3/a;->c:I
+    iget v0, v0, Lu3/a;->c:I
 
     int-to-float v0, v0
 
     :goto_0
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
-    check-cast v1, Ls3/a;
+    check-cast v1, Lu3/a;
 
-    iput v0, v1, Ls3/a;->d:F
+    iput v0, v1, Lu3/a;->d:F
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->q()I
+    invoke-interface {v0}, Lu3/k;->p()I
 
     move-result v0
 
@@ -138,9 +138,9 @@
 
     if-ne v0, v1, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {v0}, Ls3/f;->t()Z
+    invoke-interface {v0}, Lu3/g;->t()Z
 
     move-result v0
 
@@ -151,11 +151,11 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
-    check-cast v1, Ls3/a;
+    check-cast v1, Lu3/a;
 
-    iget v1, v1, Ls3/a;->d:F
+    iget v1, v1, Lu3/a;->d:F
 
     invoke-virtual {p0, v1}, Lcom/android/camera/module/BaseModule;->getShootRotation(F)F
 
@@ -164,9 +164,9 @@
     invoke-virtual {v0, v1}, Lcom/android/camera/effect/EffectController;->L(F)V
 
     :cond_2
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {v0}, Ls3/f;->isPaused()Z
+    invoke-interface {v0}, Lu3/g;->isPaused()Z
 
     move-result v0
 
@@ -184,13 +184,13 @@
 
     move-result p1
 
-    iget-object p2, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object p2, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
-    check-cast p2, Ls3/a;
+    check-cast p2, Lu3/a;
 
-    iget p2, p2, Ls3/a;->c:I
+    iget p2, p2, Lu3/a;->c:I
 
-    invoke-static {p1, p2}, LX9/a;->d(II)I
+    invoke-static {p1, p2}, LZ9/a;->d(II)I
 
     move-result p1
 
@@ -202,7 +202,7 @@
 
     rem-int/lit16 p2, p2, 0x168
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera/module/SuperMoonModule;->Jb(Lcom/android/camera/module/SuperMoonModule;II)V
+    invoke-static {p0, p1, p2}, Lcom/android/camera/module/SuperMoonModule;->Xb(Lcom/android/camera/module/SuperMoonModule;II)V
 
     :cond_3
     return-void
@@ -213,9 +213,9 @@
 
     iget-object p0, p0, Lcom/android/camera/module/SuperMoonModule$a;->a:Lcom/android/camera/module/SuperMoonModule;
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {p0}, Ls3/f;->isPaused()Z
+    invoke-interface {p0}, Lu3/g;->isPaused()Z
 
     move-result p0
 
@@ -242,23 +242,23 @@
 
     iget-object p0, p0, Lcom/android/camera/module/SuperMoonModule$a;->a:Lcom/android/camera/module/SuperMoonModule;
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {v0}, Ls3/f;->isPaused()Z
+    invoke-interface {v0}, Lu3/g;->isPaused()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {p0}, Lcom/android/camera/module/SuperMoonModule;->Qa(Lcom/android/camera/module/SuperMoonModule;)I
+    invoke-static {p0}, Lcom/android/camera/module/SuperMoonModule;->ab(Lcom/android/camera/module/SuperMoonModule;)I
 
     move-result v0
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
-    check-cast v1, Ls3/a;
+    check-cast v1, Lu3/a;
 
-    iget v1, v1, Ls3/a;->b:I
+    iget v1, v1, Lu3/a;->b:I
 
     add-int v2, p1, v1
 
@@ -266,7 +266,7 @@
 
     add-int/2addr v1, p1
 
-    invoke-static {p0, v1}, Lcom/android/camera/module/SuperMoonModule;->ib(Lcom/android/camera/module/SuperMoonModule;I)V
+    invoke-static {p0, v1}, Lcom/android/camera/module/SuperMoonModule;->Jb(Lcom/android/camera/module/SuperMoonModule;I)V
 
     iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
@@ -280,11 +280,11 @@
 
     iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
-    iget-object v2, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object v2, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
-    check-cast v2, Ls3/a;
+    check-cast v2, Lu3/a;
 
-    iget v2, v2, Ls3/a;->b:I
+    iget v2, v2, Lu3/a;->b:I
 
     const/4 v3, 0x1
 
@@ -298,11 +298,11 @@
 
     iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
-    check-cast p0, Ls3/a;
+    check-cast p0, Lu3/a;
 
-    iget p0, p0, Ls3/a;->b:I
+    iget p0, p0, Lu3/a;->b:I
 
     invoke-virtual {p1, v1, v0, p0}, Landroid/os/Handler;->obtainMessage(III)Landroid/os/Message;
 
@@ -312,16 +312,16 @@
 
     invoke-virtual {p1, p0, v0, v1}, Landroid/os/Handler;->sendMessageDelayed(Landroid/os/Message;J)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
-    check-cast p0, Ls3/a;
+    check-cast p0, Lu3/a;
 
-    iget p0, p0, Ls3/a;->b:I
+    iget p0, p0, Lu3/a;->b:I
 
     invoke-virtual {p1, v1, v0, p0}, Landroid/os/Handler;->obtainMessage(III)Landroid/os/Message;
 
@@ -332,7 +332,6 @@
     invoke-virtual {p1, p0, v0, v1}, Landroid/os/Handler;->sendMessageDelayed(Landroid/os/Message;J)Z
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -341,17 +340,17 @@
 
     iget-object p0, p0, Lcom/android/camera/module/SuperMoonModule$a;->a:Lcom/android/camera/module/SuperMoonModule;
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {v0}, Ls3/f;->D()Z
+    invoke-interface {v0}, Lu3/g;->D()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Ls3/j;->q()I
+    invoke-interface {p0}, Lu3/k;->p()I
 
     move-result p0
 
@@ -359,12 +358,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

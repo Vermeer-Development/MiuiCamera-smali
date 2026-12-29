@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Ljava/util/Iterator;
-.implements LAf/a;
+.implements LDf/a;
 
 
 # annotations
@@ -23,7 +23,7 @@
         "Ljava/util/Iterator<",
         "Lokhttp3/internal/cache/DiskLruCache$Snapshot;",
         ">;",
-        "LAf/a;"
+        "LDf/a;"
     }
 .end annotation
 
@@ -41,7 +41,7 @@
         "()Z",
         "next",
         "()Lokhttp3/internal/cache/DiskLruCache$Snapshot;",
-        "Lkf/A;",
+        "Lnf/x;",
         "remove",
         "()V",
         "Lokhttp3/internal/cache/DiskLruCache$Entry;",
@@ -198,7 +198,7 @@
 
     :cond_4
     :try_start_2
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
@@ -278,10 +278,9 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    :catch_0
     iput-object v1, p0, Lokhttp3/internal/cache/DiskLruCache$snapshots$1;->removeSnapshot:Lokhttp3/internal/cache/DiskLruCache$Snapshot;
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception v0
@@ -290,7 +289,9 @@
 
     throw v0
 
-    :goto_0
+    :catch_0
+    iput-object v1, p0, Lokhttp3/internal/cache/DiskLruCache$snapshots$1;->removeSnapshot:Lokhttp3/internal/cache/DiskLruCache$Snapshot;
+
     return-void
 
     :cond_0

@@ -7,6 +7,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -38,9 +41,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/common/util/concurrent/FuturesGetChecked$1;
+    new-instance v1, Lcom/google/common/util/concurrent/r;
 
-    invoke-direct {v1}, Lcom/google/common/util/concurrent/FuturesGetChecked$1;-><init>()V
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     invoke-virtual {v0, v1}, Lcom/google/common/collect/Ordering;->onResultOf(Lcom/google/common/base/Function;)Lcom/google/common/collect/Ordering;
 
@@ -61,6 +64,16 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
+.end method
+
+.method public static synthetic a(Ljava/lang/reflect/Constructor;)Ljava/lang/Boolean;
+    .locals 0
+
+    invoke-static {p0}, Lcom/google/common/util/concurrent/FuturesGetChecked;->lambda$static$0(Ljava/lang/reflect/Constructor;)Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 .method private static bestGetCheckedTypeValidator()Lcom/google/common/util/concurrent/FuturesGetChecked$GetCheckedTypeValidator;
@@ -339,7 +352,8 @@
 
     invoke-static {p0, v0}, Lcom/google/common/util/concurrent/FuturesGetChecked;->newWithCause(Ljava/lang/Class;Ljava/lang/Throwable;)Ljava/lang/Exception;
     :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Error; {:try_start_0 .. :try_end_0} :catch_0
 
     const/4 p0, 0x1
 
@@ -377,6 +391,30 @@
     return p0
 .end method
 
+.method private static synthetic lambda$static$0(Ljava/lang/reflect/Constructor;)Ljava/lang/Boolean;
+    .locals 1
+
+    invoke-virtual {p0}, Ljava/lang/reflect/Constructor;->getParameterTypes()[Ljava/lang/Class;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p0
+
+    const-class v0, Ljava/lang/String;
+
+    invoke-interface {p0, v0}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method private static newFromConstructor(Ljava/lang/reflect/Constructor;Ljava/lang/Throwable;)Ljava/lang/Object;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
@@ -389,9 +427,6 @@
             "Ljava/lang/Throwable;",
             ")TX;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-virtual {p0}, Ljava/lang/reflect/Constructor;->getParameterTypes()[Ljava/lang/Class;
@@ -466,7 +501,7 @@
 .end method
 
 .method private static newWithCause(Ljava/lang/Class;Ljava/lang/Throwable;)Ljava/lang/Exception;
-    .locals 4
+    .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<X:",
@@ -530,21 +565,19 @@
     :cond_2
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
-
-    move-result v1
-
-    add-int/lit8 v1, v1, 0x52
+    new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "No appropriate constructor for exception of type "
 
-    const-string v3, " in response to chained exception"
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v1, v2, p0, v3}, LA/H2;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p0, " in response to chained exception"
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

@@ -242,7 +242,7 @@
 
     invoke-static {v1}, Lcom/xiaomi/asr/engine/utils/MultiWakeupLog;->d(Ljava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception v1
@@ -266,7 +266,7 @@
     :try_end_0
     .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :goto_0
     invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
@@ -280,7 +280,6 @@
     iput-object v0, p0, Lcom/xiaomi/asr/engine/record/VoiceRecord;->mRecordThread:Lcom/xiaomi/asr/engine/record/VoiceRecord$RecordingRunnable;
 
     :cond_1
-    :goto_1
     return-void
 .end method
 
@@ -358,32 +357,31 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iput p2, p0, Lcom/xiaomi/asr/engine/record/VoiceRecord;->mAudioEncodingBits:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iput p2, p0, Lcom/xiaomi/asr/engine/record/VoiceRecord;->mSampleRate:I
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iput p2, p0, Lcom/xiaomi/asr/engine/record/VoiceRecord;->mRecordBufferSize:I
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iput p2, p0, Lcom/xiaomi/asr/engine/record/VoiceRecord;->mAudioSource:I
 
-    goto :goto_0
+    return-void
 
     :cond_4
     iput p2, p0, Lcom/xiaomi/asr/engine/record/VoiceRecord;->mChannels:I
 
-    :goto_0
     return-void
 .end method
 

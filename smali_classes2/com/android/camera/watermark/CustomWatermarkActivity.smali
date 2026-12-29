@@ -18,22 +18,24 @@
 
 
 # virtual methods
-.method public final Mi()V
-    .locals 3
+.method public final Ni()V
+    .locals 4
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/y1;
+    const-class v1, LX3/y1;
 
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/S0;
+    new-instance v1, LB2/h;
 
-    const/16 v2, 0x12
+    const/16 v2, 0x15
 
-    invoke-direct {v1, v2}, LA/S0;-><init>(I)V
+    const/4 v3, 0x0
+
+    invoke-direct {v1, v2, v3}, LB2/h;-><init>(IB)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -42,7 +44,7 @@
     return-void
 .end method
 
-.method public final ej()Ljava/lang/String;
+.method public final fj()Ljava/lang/String;
     .locals 0
 
     invoke-static {}, Lcom/android/camera/data/data/s;->g()Ljava/lang/String;
@@ -52,17 +54,17 @@
     return-object p0
 .end method
 
-.method public final fj()Landroid/text/InputFilter;
+.method public final gj()Landroid/text/InputFilter;
     .locals 0
 
-    new-instance p0, LD5/a;
+    new-instance p0, LF5/b;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-object p0
 .end method
 
-.method public final gj()I
+.method public final hj()I
     .locals 0
 
     const/16 p0, 0xe
@@ -70,10 +72,10 @@
     return p0
 .end method
 
-.method public final hj()Ljava/lang/String;
+.method public final ij()Ljava/lang/String;
     .locals 2
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
@@ -81,14 +83,14 @@
 
     const-string v1, "[]"
 
-    invoke-virtual {p0, v0, v1}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p0, v0, v1}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final ij(Ljava/lang/String;)I
+.method public final jj(Ljava/lang/String;)I
     .locals 0
 
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -102,7 +104,7 @@
     return p0
 
     :cond_0
-    invoke-static {p1}, LF2/a;->I(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1}, LVg/I;->r(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -113,15 +115,15 @@
     return p0
 .end method
 
-.method public final jj()I
+.method public final kj()I
     .locals 0
 
-    const p0, 0x7f140d76
+    const p0, 0x7f140e75
 
     return p0
 .end method
 
-.method public final lj(Ljava/lang/String;)Ljava/lang/String;
+.method public final mj(Ljava/lang/String;)Ljava/lang/String;
     .locals 3
 
     invoke-virtual {p1}, Ljava/lang/String;->trim()Ljava/lang/String;
@@ -147,28 +149,28 @@
 
     if-nez p1, :cond_1
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lea/a;->f()Lea/a;
+    invoke-virtual {p1}, Lga/a;->f()Lga/a;
 
-    invoke-virtual {p1, v1, p0}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {p1, v1, p0}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
-    invoke-virtual {p1}, Lea/a;->b()V
+    invoke-virtual {p1}, Lga/a;->b()V
 
     goto :goto_0
 
     :cond_1
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lea/a;->f()Lea/a;
+    invoke-virtual {p1}, Lga/a;->f()Lga/a;
 
-    invoke-virtual {p1, v1}, Lea/a;->r(Ljava/lang/String;)Lea/a;
+    invoke-virtual {p1, v1}, Lga/a;->r(Ljava/lang/String;)Lga/a;
 
-    invoke-virtual {p1}, Lea/a;->b()V
+    invoke-virtual {p1}, Lga/a;->b()V
 
     :goto_0
     invoke-static {p0, v0}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
@@ -177,15 +179,15 @@
 
     xor-int/lit8 p1, p1, 0x1
 
-    new-instance v0, LUb/h;
+    new-instance v0, LWb/h;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const-string v1, "key_common"
 
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v1, LUb/f;
+    new-instance v1, LWb/f;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -193,45 +195,45 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v1, v0, LUb/h;->b:LUb/f;
+    iput-object v1, v0, LWb/h;->b:LWb/f;
 
-    new-instance v1, LH4/l;
+    new-instance v1, LJ4/l;
 
     invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p1
 
-    invoke-direct {v1, p1}, LH4/l;-><init>(Ljava/lang/Boolean;)V
+    invoke-direct {v1, p1}, LJ4/l;-><init>(Ljava/lang/Boolean;)V
 
-    invoke-virtual {v0, v1}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {v0, v1}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {v0}, LUb/h;->d()V
+    invoke-virtual {v0}, LWb/h;->d()V
 
     return-object p0
 .end method
 
-.method public final mj(Ljava/lang/String;)V
+.method public final nj(Ljava/lang/String;)V
     .locals 2
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lea/a;->f()Lea/a;
+    invoke-virtual {p0}, Lga/a;->f()Lga/a;
 
     const-string v0, "pref_custom_watermark_edit_history"
 
@@ -243,15 +245,15 @@
 
     if-nez v1, :cond_0
 
-    invoke-virtual {p0, v0, p1}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {p0, v0, p1}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0, v0}, Lea/a;->r(Ljava/lang/String;)Lea/a;
+    invoke-virtual {p0, v0}, Lga/a;->r(Ljava/lang/String;)Lga/a;
 
     :goto_0
-    invoke-virtual {p0}, Lea/a;->b()V
+    invoke-virtual {p0}, Lga/a;->b()V
 
     return-void
 .end method

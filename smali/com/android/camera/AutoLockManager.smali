@@ -21,9 +21,9 @@
 
 .field public e:Lcom/android/camera/Camera;
 
-.field public final f:Ljc/F;
+.field public final f:Llc/E;
 
-.field public final g:LA/i0;
+.field public final g:LC/W;
 
 
 # direct methods
@@ -36,23 +36,23 @@
 
     iput-wide v0, p0, Lcom/android/camera/AutoLockManager;->a:J
 
-    new-instance v0, Ljc/F;
+    new-instance v0, Llc/E;
 
-    invoke-direct {v0}, Ljc/F;-><init>()V
+    invoke-direct {v0}, Llc/E;-><init>()V
 
-    iput-object v0, p0, Lcom/android/camera/AutoLockManager;->f:Ljc/F;
+    iput-object v0, p0, Lcom/android/camera/AutoLockManager;->f:Llc/E;
 
-    new-instance v0, LA/i0;
-
-    invoke-direct {v0, p0}, LA/i0;-><init>(Lcom/android/camera/AutoLockManager;)V
-
-    iput-object v0, p0, Lcom/android/camera/AutoLockManager;->g:LA/i0;
-
-    const-string v0, "camera_always_keep_screen_on"
+    new-instance v0, LC/W;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-direct {v0, p0, v1}, LC/W;-><init>(Ljava/lang/Object;I)V
+
+    iput-object v0, p0, Lcom/android/camera/AutoLockManager;->g:LC/W;
+
+    const-string v0, "camera_always_keep_screen_on"
+
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -60,7 +60,7 @@
 
     const-string v0, "camera.debug.hibernation_timeout_seconds"
 
-    invoke-static {v0, v1}, Lic/f;->e(Ljava/lang/String;I)I
+    invoke-static {v0, v1}, Lkc/f;->e(Ljava/lang/String;I)I
 
     move-result v0
 
@@ -82,7 +82,7 @@
 
     const-string v3, ", mScreenOffTimeOut = "
 
-    invoke-static {v0, v1, v2, v3}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v2, v3}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -100,13 +100,13 @@
 
     sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraWorkScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v1, LA/h0;
+    new-instance v1, LC/V;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, LA/h0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/V;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method
@@ -184,14 +184,14 @@
 
     if-ltz v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/AutoLockManager;->g:LA/i0;
+    iget-object v0, p0, Lcom/android/camera/AutoLockManager;->g:LC/W;
 
-    iget-object v1, p0, Lcom/android/camera/AutoLockManager;->f:Ljc/F;
+    iget-object v1, p0, Lcom/android/camera/AutoLockManager;->f:Llc/E;
 
-    invoke-virtual {v1, v0}, Ljc/F;->a(Ljava/lang/Object;)V
+    invoke-virtual {v1, v0}, Llc/E;->a(Ljava/lang/Object;)V
 
     iget-object p0, p0, Lcom/android/camera/AutoLockManager;->e:Lcom/android/camera/Camera;
 
@@ -203,20 +203,20 @@
 
     if-nez v4, :cond_3
 
-    iget-object p0, p0, Lcom/android/camera/ActivityBase;->l0:LA/K3;
+    iget-object p0, p0, Lcom/android/camera/ActivityBase;->k0:LC/k3;
 
     if-eqz p0, :cond_2
 
-    iget-boolean p0, p0, LA/W3;->f:Z
+    iget-boolean p0, p0, LC/w3;->f:Z
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
+    return-void
 
     :cond_2
     sget-object p0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraWorkScheduler:Lio/reactivex/Scheduler;
 
-    invoke-virtual {v1, v0, p0, v2, v3}, Ljc/F;->c(Lio/reactivex/functions/Action;Lio/reactivex/Scheduler;J)V
+    invoke-virtual {v1, v0, p0, v2, v3}, Llc/E;->c(Lio/reactivex/functions/Action;Lio/reactivex/Scheduler;J)V
 
     const-string p0, "AutoLockManager"
 
@@ -232,9 +232,9 @@
 .method public final c()V
     .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/AutoLockManager;->f:Ljc/F;
+    iget-object p0, p0, Lcom/android/camera/AutoLockManager;->f:Llc/E;
 
-    invoke-virtual {p0}, Ljc/F;->b()V
+    invoke-virtual {p0}, Llc/E;->b()V
 
     const-string p0, "AutoLockManager"
 
@@ -276,7 +276,7 @@
 
     const-string v0, "AutoLockManager"
 
-    const-string v1, "onPause: "
+    const-string/jumbo v1, "onPause: "
 
     invoke-static {v0, v1, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -304,7 +304,7 @@
 
     const-string v1, "AutoLockManager"
 
-    const-string v2, "onResume: "
+    const-string/jumbo v2, "onResume: "
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -312,13 +312,13 @@
 
     sget-object p1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraWorkScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v0, LA/h0;
+    new-instance v0, LC/V;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, LA/h0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/V;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {p1, v0}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p1, v0}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method

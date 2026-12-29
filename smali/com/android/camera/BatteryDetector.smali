@@ -55,7 +55,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -122,30 +122,29 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
 .method public final b(I)V
     .locals 3
 
-    const-string v0, "onBatteryNotification action="
+    const-string/jumbo v0, "onBatteryNotification action="
 
     const-string v1, " caller = "
 
-    invoke-static {p1, v0, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
     const/4 v1, 0x5
 
-    invoke-static {v1, v0}, LA/Q;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v0}, LAc/N;->d(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -163,21 +162,19 @@
 
     move-result-object p0
 
-    new-instance v0, LA/t;
+    new-instance v0, LC/p;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, v1}, LA/t;-><init>(I)V
+    invoke-direct {v0, v1}, LC/p;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/p0;
+    new-instance v0, LC/c0;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, LA/p0;-><init>(II)V
+    invoke-direct {v0, p1}, LC/c0;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -187,7 +184,7 @@
 .method public final c()V
     .locals 4
 
-    sget-boolean v0, Lt6/b;->j:Z
+    sget-boolean v0, Lv6/b;->j:Z
 
     if-eqz v0, :cond_0
 
@@ -202,7 +199,7 @@
 
     if-gt v0, v1, :cond_1
 
-    sget-boolean v1, Lt6/b;->q:Z
+    sget-boolean v1, Lv6/b;->q:Z
 
     if-eqz v1, :cond_1
 
@@ -272,13 +269,13 @@
 
     sget-object p1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sSDKScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v0, LA/q0;
+    new-instance v0, LC/d0;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, LA/q0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/d0;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {p1, v0}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p1, v0}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_0
     return-void

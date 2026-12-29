@@ -38,22 +38,22 @@
 .method public constructor <init>()V
     .locals 3
 
-    .line 7
+    .line 11
     invoke-direct {p0}, Lorg/apache/poi/hslf/record/RecordAtom;-><init>()V
 
     const/16 v0, 0x8
 
-    .line 8
+    .line 12
     new-array v0, v0, [B
 
     iput-object v0, p0, Lorg/apache/poi/hslf/record/TextHeaderAtom;->_header:[B
 
     const/4 v1, 0x0
 
-    .line 9
+    .line 13
     invoke-static {v0, v1, v1}, Lorg/apache/poi/util/LittleEndian;->putUShort([BII)V
 
-    .line 10
+    .line 14
     iget-object v0, p0, Lorg/apache/poi/hslf/record/TextHeaderAtom;->_header:[B
 
     sget-wide v1, Lorg/apache/poi/hslf/record/TextHeaderAtom;->_type:J
@@ -64,14 +64,14 @@
 
     invoke-static {v0, v2, v1}, Lorg/apache/poi/util/LittleEndian;->putUShort([BII)V
 
-    .line 11
+    .line 15
     iget-object v0, p0, Lorg/apache/poi/hslf/record/TextHeaderAtom;->_header:[B
 
     const/4 v1, 0x4
 
     invoke-static {v0, v1, v1}, Lorg/apache/poi/util/LittleEndian;->putInt([BII)V
 
-    .line 12
+    .line 16
     iput v1, p0, Lorg/apache/poi/hslf/record/TextHeaderAtom;->textType:I
 
     return-void
@@ -108,14 +108,12 @@
 
     array-length p1, p1
 
-    sub-int/2addr p1, p2
-
-    invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    .line 4
+    invoke-static {p3, p1, p2}, LAc/d0;->i(Ljava/lang/StringBuilder;II)Ljava/lang/String;
 
     move-result-object p1
 
+    .line 5
     invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
     throw p0
@@ -124,19 +122,19 @@
     :goto_0
     const/16 p3, 0x8
 
-    .line 4
+    .line 6
     new-array v0, p3, [B
 
     iput-object v0, p0, Lorg/apache/poi/hslf/record/TextHeaderAtom;->_header:[B
 
     const/4 v1, 0x0
 
-    .line 5
+    .line 7
     invoke-static {p1, p2, v0, v1, p3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     add-int/2addr p2, p3
 
-    .line 6
+    .line 8
     invoke-static {p1, p2}, Lorg/apache/poi/util/LittleEndian;->getInt([BI)I
 
     move-result p1

@@ -1,48 +1,45 @@
-.class public interface abstract LJ/f;
-.super Ljava/lang/Object;
+.class public final LJ/f;
+.super LJ/b;
 .source "SourceFile"
 
 
 # virtual methods
-.method public abstract a(LH/m;)V
-.end method
-
-.method public abstract b(F)[I
-.end method
-
-.method public abstract c()Z
-.end method
-
-.method public abstract d(FILH/m;Landroid/graphics/Rect;)Landroid/widget/FrameLayout$LayoutParams;
-.end method
-
-.method public abstract e(FILH/m;Landroid/graphics/Rect;)V
-.end method
-
-.method public abstract f()I
-    .annotation build Landroidx/annotation/IdRes;
-    .end annotation
-.end method
-
-.method public abstract g(LH/m;FIZ)V
-.end method
-
-.method public abstract getId()I
-    .annotation build Landroidx/annotation/IdRes;
-    .end annotation
-.end method
-
-.method public abstract getLayout()Landroid/view/View;
-.end method
-
-.method public abstract h(LH/m;)V
-.end method
-
-.method public abstract i()Landroid/view/View;
-.end method
-
-.method public release()V
+.method public final a()Ljava/util/ArrayList;
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/ArrayList<",
+            "LJ/m;",
+            ">;"
+        }
+    .end annotation
 
-    return-void
+    const/4 p0, 0x6
+
+    invoke-static {p0}, LJ/b;->c(I)Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final b()Ljava/util/ArrayList;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/ArrayList<",
+            "LJ/m;",
+            ">;"
+        }
+    .end annotation
+
+    const/4 p0, 0x2
+
+    invoke-static {p0}, LJ/b;->c(I)Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    return-object p0
 .end method

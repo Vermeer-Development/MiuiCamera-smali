@@ -20,23 +20,21 @@
 
 # direct methods
 .method public constructor <init>(Lcom/google/android/material/card/MaterialCardViewHelper;Landroid/graphics/drawable/Drawable;IIII)V
-    .locals 6
+    .locals 0
 
     iput-object p1, p0, Lcom/google/android/material/card/MaterialCardViewHelper$1;->this$0:Lcom/google/android/material/card/MaterialCardViewHelper;
 
-    move-object v0, p0
+    move-object p1, p2
 
-    move-object v1, p2
+    move p2, p3
 
-    move v2, p3
+    move p3, p4
 
-    move v3, p4
+    move p4, p5
 
-    move v4, p5
+    move p5, p6
 
-    move v5, p6
-
-    invoke-direct/range {v0 .. v5}, Landroid/graphics/drawable/InsetDrawable;-><init>(Landroid/graphics/drawable/Drawable;IIII)V
+    invoke-direct/range {p0 .. p5}, Landroid/graphics/drawable/InsetDrawable;-><init>(Landroid/graphics/drawable/Drawable;IIII)V
 
     return-void
 .end method

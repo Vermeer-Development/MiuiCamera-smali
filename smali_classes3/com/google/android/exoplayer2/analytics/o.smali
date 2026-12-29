@@ -9,30 +9,22 @@
 # instance fields
 .field public final synthetic a:Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-.field public final synthetic b:Lcom/google/android/exoplayer2/source/LoadEventInfo;
+.field public final synthetic b:Z
 
-.field public final synthetic c:Lcom/google/android/exoplayer2/source/MediaLoadData;
-
-.field public final synthetic d:Ljava/io/IOException;
-
-.field public final synthetic e:Z
+.field public final synthetic c:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;Z)V
+.method public synthetic constructor <init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IZ)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/analytics/o;->a:Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-    iput-object p2, p0, Lcom/google/android/exoplayer2/analytics/o;->b:Lcom/google/android/exoplayer2/source/LoadEventInfo;
+    iput-boolean p3, p0, Lcom/google/android/exoplayer2/analytics/o;->b:Z
 
-    iput-object p3, p0, Lcom/google/android/exoplayer2/analytics/o;->c:Lcom/google/android/exoplayer2/source/MediaLoadData;
-
-    iput-object p4, p0, Lcom/google/android/exoplayer2/analytics/o;->d:Ljava/io/IOException;
-
-    iput-boolean p5, p0, Lcom/google/android/exoplayer2/analytics/o;->e:Z
+    iput p2, p0, Lcom/google/android/exoplayer2/analytics/o;->c:I
 
     return-void
 .end method
@@ -40,23 +32,17 @@
 
 # virtual methods
 .method public final invoke(Ljava/lang/Object;)V
-    .locals 6
+    .locals 2
 
-    move-object v5, p1
-
-    check-cast v5, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;
-
-    iget-object v2, p0, Lcom/google/android/exoplayer2/analytics/o;->c:Lcom/google/android/exoplayer2/source/MediaLoadData;
-
-    iget-object v3, p0, Lcom/google/android/exoplayer2/analytics/o;->d:Ljava/io/IOException;
+    check-cast p1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/analytics/o;->a:Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/analytics/o;->b:Lcom/google/android/exoplayer2/source/LoadEventInfo;
+    iget-boolean v1, p0, Lcom/google/android/exoplayer2/analytics/o;->b:Z
 
-    iget-boolean v4, p0, Lcom/google/android/exoplayer2/analytics/o;->e:Z
+    iget p0, p0, Lcom/google/android/exoplayer2/analytics/o;->c:I
 
-    invoke-static/range {v0 .. v5}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->u(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;ZLcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
+    invoke-static {v0, p0, v1, p1}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->Q(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IZLcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
 
     return-void
 .end method

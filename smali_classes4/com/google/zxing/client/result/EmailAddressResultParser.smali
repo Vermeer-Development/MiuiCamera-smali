@@ -224,19 +224,18 @@
 
     move-object v8, p0
 
-    move-object v4, p1
-
     move-object v6, v0
 
     move-object v5, v1
 
     move-object v7, v2
 
-    goto :goto_3
-
-    :cond_8
+    :goto_3
     move-object v4, p1
 
+    goto :goto_4
+
+    :cond_8
     move-object v5, v0
 
     move-object v6, v5
@@ -245,15 +244,15 @@
 
     move-object v8, v7
 
-    .line 21
-    :goto_3
-    new-instance p0, Lcom/google/zxing/client/result/EmailAddressParsedResult;
+    goto :goto_3
 
-    move-object v3, p0
+    .line 21
+    :goto_4
+    new-instance v3, Lcom/google/zxing/client/result/EmailAddressParsedResult;
 
     invoke-direct/range {v3 .. v8}, Lcom/google/zxing/client/result/EmailAddressParsedResult;-><init>([Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    return-object p0
+    return-object v3
 
     :catch_0
     return-object v0

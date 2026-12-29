@@ -189,7 +189,7 @@
 
     if-eq p1, v1, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     .line 4
     :cond_0
@@ -204,7 +204,7 @@
     .line 7
     invoke-static {p0, v5, v0, v3, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    goto :goto_0
+    return-object v0
 
     .line 8
     :cond_1
@@ -219,7 +219,7 @@
     .line 11
     invoke-static {p0, v2, v0, v3, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    goto :goto_0
+    return-object v0
 
     .line 12
     :cond_2
@@ -234,7 +234,6 @@
     .line 15
     invoke-static {p0, v4, v0, v3, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    :goto_0
     return-object v0
 .end method
 

@@ -21,12 +21,12 @@
         "firebaseApp",
         "Lcom/google/firebase/sessions/settings/SessionsSettings;",
         "settings",
-        "Lof/h;",
+        "Lrf/g;",
         "backgroundDispatcher",
         "Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;",
         "sessionsActivityLifecycleCallbacks",
         "<init>",
-        "(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/sessions/settings/SessionsSettings;Lof/h;Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;)V",
+        "(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/sessions/settings/SessionsSettings;Lrf/g;Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;)V",
         "Lcom/google/firebase/FirebaseApp;",
         "Lcom/google/firebase/sessions/settings/SessionsSettings;",
         "Companion",
@@ -69,9 +69,9 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/sessions/settings/SessionsSettings;Lof/h;Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;)V
+.method public constructor <init>(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/sessions/settings/SessionsSettings;Lrf/g;Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;)V
     .locals 1
-    .param p3    # Lof/h;
+    .param p3    # Lrf/g;
         .annotation runtime Lcom/google/firebase/annotations/concurrent/Background;
         .end annotation
     .end param
@@ -88,7 +88,7 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sessionsActivityLifecycleCallbacks"
+    const-string v0, "sessionsActivityLifecycleCallbacks"
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -120,7 +120,7 @@
 
     invoke-virtual {p1, p4}, Landroid/app/Application;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
 
-    invoke-static {p3}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {p3}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object p1
 
@@ -128,13 +128,13 @@
 
     const/4 p3, 0x0
 
-    invoke-direct {p2, p0, p4, p3}, Lcom/google/firebase/sessions/FirebaseSessions$1;-><init>(Lcom/google/firebase/sessions/FirebaseSessions;Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;Lof/e;)V
+    invoke-direct {p2, p0, p4, p3}, Lcom/google/firebase/sessions/FirebaseSessions$1;-><init>(Lcom/google/firebase/sessions/FirebaseSessions;Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;Lrf/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {p1, p3, p3, p2, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {p1, p3, p3, p2, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/StringBuilder;
@@ -159,7 +159,6 @@
 
     invoke-static {p2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method
 

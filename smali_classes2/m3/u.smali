@@ -1,255 +1,260 @@
-.class public final synthetic Lm3/u;
-.super Ljava/lang/Object;
+.class public Lm3/u;
+.super Lm3/a;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/util/function/Supplier;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/litegallery/a;
+.field public final m:Landroid/graphics/Rect;
+
+.field public final n:Landroid/graphics/Rect;
+
+.field public final o:Landroid/graphics/Rect;
+
+.field public p:Landroid/graphics/Rect;
+
+.field public q:Landroid/graphics/Rect;
+
+.field public final r:[I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/litegallery/a;)V
-    .locals 0
+.method public constructor <init>(Lm3/i;)V
+    .locals 2
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1}, Lm3/a;-><init>(Lm3/i;)V
 
-    iput-object p1, p0, Lm3/u;->a:Lcom/android/camera/litegallery/a;
+    const/4 v0, 0x7
+
+    new-array v0, v0, [I
+
+    fill-array-data v0, :array_0
+
+    iput-object v0, p0, Lm3/a;->e:[I
+
+    const/16 v0, 0xd
+
+    const/16 v1, 0x20
+
+    filled-new-array {v0, v1}, [I
+
+    move-result-object v0
+
+    iput-object v0, p0, Lm3/u;->r:[I
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    iget-object v1, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    invoke-direct {v0, v1}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
+
+    iput-object v0, p0, Lm3/u;->o:Landroid/graphics/Rect;
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    iget-object v1, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    invoke-direct {v0, v1}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
+
+    iput-object v0, p0, Lm3/u;->m:Landroid/graphics/Rect;
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    iget-object v1, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    invoke-direct {v0, v1}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
+
+    iput-object v0, p0, Lm3/u;->n:Landroid/graphics/Rect;
+
+    invoke-virtual {p0, p1}, Lm3/u;->o(Lm3/i;)V
 
     return-void
+
+    :array_0
+    .array-data 4
+        0x2
+        0x1
+        0x7
+        0x6
+        0x4
+        0x15
+        0x16
+    .end array-data
 .end method
 
 
 # virtual methods
-.method public final get()Ljava/lang/Object;
-    .locals 7
+.method public R()Lm3/k;
+    .locals 0
 
-    iget-object p0, p0, Lm3/u;->a:Lcom/android/camera/litegallery/a;
+    sget-object p0, Lm3/k;->k:Lm3/k;
 
-    invoke-virtual {p0}, Lcom/android/camera/litegallery/a;->b()Z
+    return-object p0
+.end method
 
-    move-result v0
+.method public final a()Landroid/graphics/Rect;
+    .locals 0
 
-    sget-object v1, Lcom/android/camera/litegallery/b;->a:Ljava/lang/String;
+    iget-object p0, p0, Lm3/u;->q:Landroid/graphics/Rect;
 
-    const/4 v2, 0x0
+    return-object p0
+.end method
 
-    if-eqz v0, :cond_7
+.method public final b()Landroid/graphics/Rect;
+    .locals 0
 
-    iget-boolean v0, p0, Lcom/android/camera/litegallery/a;->e:Z
+    iget-object p0, p0, Lm3/u;->m:Landroid/graphics/Rect;
+
+    return-object p0
+.end method
+
+.method public final d()Landroid/graphics/Rect;
+    .locals 0
+
+    iget-object p0, p0, Lm3/u;->n:Landroid/graphics/Rect;
+
+    return-object p0
+.end method
+
+.method public final f()Landroid/graphics/Rect;
+    .locals 0
+
+    iget-object p0, p0, Lm3/u;->o:Landroid/graphics/Rect;
+
+    return-object p0
+.end method
+
+.method public final h()Landroid/graphics/Rect;
+    .locals 0
+
+    iget-object p0, p0, Lm3/u;->o:Landroid/graphics/Rect;
+
+    return-object p0
+.end method
+
+.method public final j()Ljava/util/HashMap;
+    .locals 6
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    invoke-super {p0}, Lm3/a;->j()Ljava/util/HashMap;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lm3/u;->r:[I
+
+    array-length v2, v1
 
     const/4 v3, 0x0
 
-    if-eqz v0, :cond_1
-
-    iget-object v0, p0, Lcom/android/camera/litegallery/a;->c:Landroid/net/Uri;
-
-    invoke-static {v0}, Ln3/a;->b(Landroid/net/Uri;)Landroid/graphics/Bitmap;
-
-    invoke-static {}, Lcom/android/camera/litegallery/GalleryContainerManager;->d()Lcom/android/camera/litegallery/GalleryContainerManager;
-
-    move-result-object v0
-
-    iget-object v0, v0, Lcom/android/camera/litegallery/GalleryContainerManager;->o:Lm3/q;
-
-    iget-object v4, v0, Lm3/q;->f:Ljava/util/LinkedList;
-
-    invoke-virtual {v4, p0}, Ljava/util/LinkedList;->contains(Ljava/lang/Object;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_0
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v4, "emitValue innerItemPara: "
-
-    invoke-direct {v0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-static {}, Lcom/android/camera/litegallery/GalleryContainerManager;->d()Lcom/android/camera/litegallery/GalleryContainerManager;
-
-    move-result-object v4
-
-    invoke-virtual {v4, p0}, Lcom/android/camera/litegallery/GalleryContainerManager;->c(Lcom/android/camera/litegallery/a;)I
-
-    move-result v4
-
-    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v4, " already in mPendingItems"
-
-    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    new-array v4, v3, [Ljava/lang/Object;
-
-    sget-object v5, Lm3/q;->g:Ljava/lang/String;
-
-    invoke-static {v5, v0, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    goto :goto_1
-
-    :cond_0
-    iget-object v0, v0, Lm3/q;->a:Lio/reactivex/FlowableEmitter;
-
-    if-eqz v0, :cond_3
-
-    invoke-interface {v0, p0}, Lio/reactivex/Emitter;->onNext(Ljava/lang/Object;)V
-
-    goto :goto_1
-
-    :cond_1
-    iget-object v0, p0, Lcom/android/camera/litegallery/a;->c:Landroid/net/Uri;
-
-    iget-object v4, p0, Lcom/android/camera/litegallery/a;->f:Landroid/util/Size;
-
-    invoke-static {v0, v4}, Lcom/android/camera/litegallery/b;->f(Landroid/net/Uri;Landroid/util/Size;)Landroid/graphics/Bitmap;
-
-    move-result-object v0
-
-    iget v4, p0, Lcom/android/camera/litegallery/a;->b:I
-
-    const/4 v5, 0x2
-
-    if-eq v4, v5, :cond_2
-
-    goto :goto_0
-
-    :cond_2
-    iget-object v4, p0, Lcom/android/camera/litegallery/a;->c:Landroid/net/Uri;
-
-    sget-object v5, Lm3/g;->a:Ljava/lang/String;
-
-    const-string v6, "context"
-
-    invoke-static {v2, v6}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string/jumbo v6, "uri"
-
-    invoke-static {v4, v6}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    :try_start_0
-    throw v2
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    :catchall_0
-    move-exception v2
-
-    invoke-static {v2}, Lkf/l;->a(Ljava/lang/Throwable;)Lkf/k$a;
-
-    move-result-object v2
-
-    invoke-static {v2}, Lkf/k;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_6
-
-    new-instance v4, Ljava/lang/StringBuilder;
-
-    const-string v6, "exception: "
-
-    invoke-direct {v4, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    new-array v4, v3, [Ljava/lang/Object;
-
-    invoke-static {v5, v2, v4}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
     :goto_0
-    move-object v2, v0
+    if-ge v3, v2, :cond_0
 
-    :cond_3
-    :goto_1
-    if-eqz v2, :cond_4
-
-    invoke-virtual {p0, v2}, Lcom/android/camera/litegallery/a;->h(Landroid/graphics/Bitmap;)V
-
-    :cond_4
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v4, "getLoadCompletableFuture result: "
-
-    invoke-direct {v0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    if-nez v2, :cond_5
-
-    move-object v4, v2
-
-    goto :goto_2
-
-    :cond_5
-    invoke-virtual {v2}, Landroid/graphics/Bitmap;->getByteCount()I
-
-    move-result v4
+    aget v4, v1, v3
 
     invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v4
 
-    :goto_2
-    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget-object v5, p0, Lm3/u;->p:Landroid/graphics/Rect;
 
-    const-string v4, ", positionInList: "
+    invoke-virtual {v0, v4, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    add-int/lit8 v3, v3, 0x1
 
-    invoke-static {}, Lcom/android/camera/litegallery/GalleryContainerManager;->d()Lcom/android/camera/litegallery/GalleryContainerManager;
+    goto :goto_0
 
-    move-result-object v4
+    :cond_0
+    return-object v0
+.end method
 
-    invoke-virtual {v4, p0}, Lcom/android/camera/litegallery/GalleryContainerManager;->c(Lcom/android/camera/litegallery/a;)I
+.method public final l(Lcom/android/camera/ActivityBase;)V
+    .locals 2
 
-    move-result p0
+    invoke-super {p0, p1}, Lm3/a;->l(Lcom/android/camera/ActivityBase;)V
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    iget-object v0, p0, Lm3/u;->p:Landroid/graphics/Rect;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget-object v1, p0, Lm3/u;->r:[I
 
-    move-result-object p0
+    invoke-virtual {p0, p1, v1, v0}, Lm3/a;->n(Landroid/app/Activity;[ILandroid/graphics/Rect;)V
 
-    new-array v0, v3, [Ljava/lang/Object;
+    return-void
+.end method
 
-    invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+.method public o(Lm3/i;)V
+    .locals 4
 
-    return-object v2
+    iget-object p1, p1, Lm3/i;->a:Lcom/android/camera/ActivityBase;
 
-    :cond_6
-    new-instance p0, Lkf/c;
+    invoke-static {p1}, LC/u3;->c(Lcom/android/camera/ActivityBase;)Landroid/view/Display;
 
-    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
+    move-result-object p1
 
-    throw p0
+    invoke-static {p1}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
 
-    :cond_7
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    move-result-object p1
 
-    :try_start_1
-    throw v2
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
+    new-instance v0, LC/j;
 
-    :catch_0
-    move-exception p0
+    const/16 v1, 0x18
 
-    const-string v0, "getFileFromContentUri error: "
+    invoke-direct {v0, v1}, LC/j;-><init>(I)V
 
-    invoke-static {v1, v0, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {p1, v0}, Ljava/util/Optional;->flatMap(Ljava/util/function/Function;)Ljava/util/Optional;
 
-    const-string p0, ".mp4"
+    move-result-object p1
 
-    invoke-static {v2, p0}, Ljc/y;->o(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    new-instance v0, LA2/g;
 
-    throw v2
+    const/16 v1, 0x1c
+
+    invoke-direct {v0, p0, v1}, LA2/g;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v0, "initSimpleLayout "
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v0, p0, Lm3/u;->q:Landroid/graphics/Rect;
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const-string v1, "SimpleLayout"
+
+    invoke-static {v1, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance p1, Landroid/graphics/Rect;
+
+    iget-object v0, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    iget v1, v0, Landroid/graphics/Rect;->left:I
+
+    iget-object v2, p0, Lm3/u;->q:Landroid/graphics/Rect;
+
+    iget v2, v2, Landroid/graphics/Rect;->right:I
+
+    add-int/2addr v1, v2
+
+    iget v2, v0, Landroid/graphics/Rect;->top:I
+
+    iget v3, v0, Landroid/graphics/Rect;->right:I
+
+    iget v0, v0, Landroid/graphics/Rect;->bottom:I
+
+    invoke-direct {p1, v1, v2, v3, v0}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    iput-object p1, p0, Lm3/u;->p:Landroid/graphics/Rect;
+
+    return-void
 .end method

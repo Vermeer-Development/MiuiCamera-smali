@@ -152,7 +152,7 @@
     :goto_0
     const-string p1, "intercept ="
 
-    invoke-static {p1, p0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p1, p0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p1
 
@@ -271,7 +271,7 @@
 
     const-string v1, "--moveY = "
 
-    invoke-static {p0, p1, v1, p2}, LA/S;->g(Ljava/lang/String;FLjava/lang/String;F)Ljava/lang/String;
+    invoke-static {p0, p1, v1, p2}, LC/H;->i(Ljava/lang/String;FLjava/lang/String;F)Ljava/lang/String;
 
     move-result-object p0
 
@@ -281,7 +281,7 @@
 
     invoke-static {p2, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_1
+    return-void
 
     :cond_3
     iget-object p1, p0, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->b:Landroidx/recyclerview/widget/RecyclerView;
@@ -294,7 +294,7 @@
 
     iget-boolean v4, p0, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->r:Z
 
-    invoke-static {p0, v3, p1, v4}, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->lj(Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;IIZ)V
+    invoke-static {p0, v3, p1, v4}, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->nj(Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;IIZ)V
 
     iput p1, p0, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->q:I
 
@@ -378,9 +378,9 @@
 
     :cond_6
     :goto_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->oj()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->qj()V
 
-    goto :goto_1
+    return-void
 
     :cond_7
     iput v2, p0, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->q:I
@@ -401,7 +401,7 @@
 
     invoke-virtual {p1, p0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
-    goto :goto_1
+    return-void
 
     :cond_8
     iget-object p1, p0, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->b:Landroidx/recyclerview/widget/RecyclerView;

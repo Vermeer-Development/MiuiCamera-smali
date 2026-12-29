@@ -146,9 +146,9 @@
     return-object v0
 .end method
 
-.method public static fromSubscription(LHj/d;)Lio/reactivex/disposables/Disposable;
+.method public static fromSubscription(LKj/d;)Lio/reactivex/disposables/Disposable;
     .locals 1
-    .param p0    # LHj/d;
+    .param p0    # LKj/d;
         .annotation build Lio/reactivex/annotations/NonNull;
         .end annotation
     .end param
@@ -161,7 +161,7 @@
 
     new-instance v0, Lio/reactivex/disposables/SubscriptionDisposable;
 
-    invoke-direct {v0, p0}, Lio/reactivex/disposables/SubscriptionDisposable;-><init>(LHj/d;)V
+    invoke-direct {v0, p0}, Lio/reactivex/disposables/SubscriptionDisposable;-><init>(LKj/d;)V
 
     return-object v0
 .end method

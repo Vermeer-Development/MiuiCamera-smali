@@ -30,7 +30,7 @@
         "(Lcom/faceunity/core/entity/FUBundleData;)I",
         "loadBundleFile",
         "handle",
-        "Lkf/A;",
+        "Lnf/x;",
         "destroyBundle",
         "(I)V",
         "(Ljava/lang/String;)V",
@@ -350,7 +350,7 @@
 
     invoke-virtual {p0}, Ljava/util/HashMap;->clear()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -713,7 +713,7 @@
 
     :cond_1
     :try_start_3
-    sget-object v3, Lkf/A;->a:Lkf/A;
+    sget-object v3, Lnf/x;->a:Lnf/x;
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 

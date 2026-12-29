@@ -60,7 +60,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v3, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v3
@@ -160,7 +162,7 @@
     goto :goto_1
 
     :cond_1
-    move-object v0, p0
+    return-object p0
 
     :cond_2
     :goto_1
@@ -251,7 +253,7 @@
 
     iput-object p0, p1, Lcom/google/android/exoplayer2/extractor/FlacMetadataReader$FlacStreamMetadataHolder;->flacStreamMetadata:Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
 
-    goto :goto_0
+    return v2
 
     :cond_0
     iget-object v5, p1, Lcom/google/android/exoplayer2/extractor/FlacMetadataReader$FlacStreamMetadataHolder;->flacStreamMetadata:Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
@@ -272,7 +274,7 @@
 
     iput-object p0, p1, Lcom/google/android/exoplayer2/extractor/FlacMetadataReader$FlacStreamMetadataHolder;->flacStreamMetadata:Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
 
-    goto :goto_0
+    return v2
 
     :cond_1
     if-ne v4, v1, :cond_2
@@ -287,7 +289,7 @@
 
     iput-object p0, p1, Lcom/google/android/exoplayer2/extractor/FlacMetadataReader$FlacStreamMetadataHolder;->flacStreamMetadata:Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
 
-    goto :goto_0
+    return v2
 
     :cond_2
     const/4 v6, 0x6
@@ -320,12 +322,11 @@
 
     iput-object p0, p1, Lcom/google/android/exoplayer2/extractor/FlacMetadataReader$FlacStreamMetadataHolder;->flacStreamMetadata:Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;
 
-    goto :goto_0
+    return v2
 
     :cond_3
     invoke-interface {p0, v0}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->skipFully(I)V
 
-    :goto_0
     return v2
 
     :cond_4

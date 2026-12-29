@@ -100,51 +100,51 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 21
+    .locals 22
 
-    const-string/jumbo v19, "target"
+    const-string/jumbo v20, "target"
 
-    const-string v20, "pivotTarget"
+    const-string/jumbo v21, "pivotTarget"
 
-    const-string v0, "curveFit"
+    const-string v1, "curveFit"
 
-    const-string/jumbo v1, "visibility"
+    const-string/jumbo v2, "visibility"
 
-    const-string v2, "alpha"
+    const-string v3, "alpha"
 
-    const-string/jumbo v3, "translationX"
+    const-string/jumbo v4, "translationX"
 
-    const-string/jumbo v4, "translationY"
+    const-string/jumbo v5, "translationY"
 
-    const-string/jumbo v5, "translationZ"
+    const-string/jumbo v6, "translationZ"
 
-    const-string v6, "elevation"
+    const-string v7, "elevation"
 
-    const-string/jumbo v7, "rotationX"
+    const-string/jumbo v8, "rotationX"
 
-    const-string/jumbo v8, "rotationY"
+    const-string/jumbo v9, "rotationY"
 
-    const-string/jumbo v9, "rotationZ"
+    const-string/jumbo v10, "rotationZ"
 
-    const-string/jumbo v10, "scaleX"
+    const-string/jumbo v11, "scaleX"
 
-    const-string/jumbo v11, "scaleY"
+    const-string/jumbo v12, "scaleY"
 
-    const-string v12, "pivotX"
+    const-string/jumbo v13, "pivotX"
 
-    const-string v13, "pivotY"
+    const-string/jumbo v14, "pivotY"
 
-    const-string/jumbo v14, "progress"
+    const-string/jumbo v15, "progress"
 
-    const-string v15, "pathRotate"
+    const-string/jumbo v16, "pathRotate"
 
-    const-string v16, "easing"
+    const-string v17, "easing"
 
-    const-string v17, "CUSTOM"
+    const-string v18, "CUSTOM"
 
-    const-string v18, "frame"
+    const-string v19, "frame"
 
-    filled-new-array/range {v0 .. v20}, [Ljava/lang/String;
+    filled-new-array/range {v1 .. v21}, [Ljava/lang/String;
 
     move-result-object v0
 
@@ -188,7 +188,7 @@
     goto/16 :goto_1
 
     :sswitch_1
-    const-string v1, "pivotTarget"
+    const-string/jumbo v1, "pivotTarget"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -204,7 +204,7 @@
     goto/16 :goto_1
 
     :sswitch_2
-    const-string v1, "pathRotate"
+    const-string/jumbo v1, "pathRotate"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -332,7 +332,7 @@
     goto/16 :goto_1
 
     :sswitch_a
-    const-string v1, "pivotY"
+    const-string/jumbo v1, "pivotY"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -348,7 +348,7 @@
     goto/16 :goto_1
 
     :sswitch_b
-    const-string v1, "pivotX"
+    const-string/jumbo v1, "pivotX"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

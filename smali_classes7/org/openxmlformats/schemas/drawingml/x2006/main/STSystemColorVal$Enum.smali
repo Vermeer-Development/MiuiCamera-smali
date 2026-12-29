@@ -82,329 +82,327 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 34
+    .locals 33
 
     new-instance v0, Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;
 
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+
+    const-string v2, "scrollBar"
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v2, v3}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+
     new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v1, v2
+    const-string v3, "background"
 
-    const-string v3, "scrollBar"
-
-    const/4 v4, 0x1
+    const/4 v4, 0x2
 
     invoke-direct {v2, v3, v4}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v3, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v2, v3
+    const-string v4, "activeCaption"
 
-    const-string v4, "background"
-
-    const/4 v5, 0x2
+    const/4 v5, 0x3
 
     invoke-direct {v3, v4, v5}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v4, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v3, v4
+    const-string v5, "inactiveCaption"
 
-    const-string v5, "activeCaption"
-
-    const/4 v6, 0x3
+    const/4 v6, 0x4
 
     invoke-direct {v4, v5, v6}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v5, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v4, v5
+    const-string v6, "menu"
 
-    const-string v6, "inactiveCaption"
-
-    const/4 v7, 0x4
+    const/4 v7, 0x5
 
     invoke-direct {v5, v6, v7}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v6, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v5, v6
+    const-string v7, "window"
 
-    const-string v7, "menu"
-
-    const/4 v8, 0x5
+    const/4 v8, 0x6
 
     invoke-direct {v6, v7, v8}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v7, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v6, v7
+    const-string v8, "windowFrame"
 
-    const-string v8, "window"
-
-    const/4 v9, 0x6
+    const/4 v9, 0x7
 
     invoke-direct {v7, v8, v9}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v8, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v7, v8
+    const-string v9, "menuText"
 
-    const-string v9, "windowFrame"
-
-    const/4 v10, 0x7
+    const/16 v10, 0x8
 
     invoke-direct {v8, v9, v10}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v9, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v8, v9
+    const-string v10, "windowText"
 
-    const-string v10, "menuText"
-
-    const/16 v11, 0x8
+    const/16 v11, 0x9
 
     invoke-direct {v9, v10, v11}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v10, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v9, v10
+    const-string v11, "captionText"
 
-    const-string v11, "windowText"
-
-    const/16 v12, 0x9
+    const/16 v12, 0xa
 
     invoke-direct {v10, v11, v12}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v11, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v10, v11
+    const-string v12, "activeBorder"
 
-    const-string v12, "captionText"
-
-    const/16 v13, 0xa
+    const/16 v13, 0xb
 
     invoke-direct {v11, v12, v13}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v12, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v11, v12
+    const-string v13, "inactiveBorder"
 
-    const-string v13, "activeBorder"
-
-    const/16 v14, 0xb
+    const/16 v14, 0xc
 
     invoke-direct {v12, v13, v14}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v13, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v12, v13
+    const-string v14, "appWorkspace"
 
-    const-string v14, "inactiveBorder"
-
-    const/16 v15, 0xc
+    const/16 v15, 0xd
 
     invoke-direct {v13, v14, v15}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v14, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object v13, v14
-
-    const-string v15, "appWorkspace"
-
-    move-object/from16 v31, v0
-
-    const/16 v0, 0xd
-
-    invoke-direct {v14, v15, v0}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
-
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
-
-    move-object v14, v0
-
     const-string v15, "highlight"
 
-    move-object/from16 v32, v1
+    move-object/from16 v16, v1
 
     const/16 v1, 0xe
 
-    invoke-direct {v0, v15, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v14, v15, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
-
-    move-object v15, v0
+    new-instance v15, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
     const-string v1, "highlightText"
 
-    move-object/from16 v33, v2
+    move-object/from16 v17, v2
 
     const/16 v2, 0xf
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v15, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v16, v0
+    const-string v2, "btnFace"
 
-    const-string v1, "btnFace"
+    move-object/from16 v18, v3
 
-    const/16 v2, 0x10
+    const/16 v3, 0x10
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v2, v3}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v17, v0
+    const-string v3, "btnShadow"
 
-    const-string v1, "btnShadow"
+    move-object/from16 v19, v1
 
-    const/16 v2, 0x11
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v18, v0
+    const-string v3, "grayText"
 
-    const-string v1, "grayText"
+    move-object/from16 v20, v2
 
     const/16 v2, 0x12
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v19, v0
+    const-string v3, "btnText"
 
-    const-string v1, "btnText"
+    move-object/from16 v21, v1
 
-    const/16 v2, 0x13
+    const/16 v1, 0x13
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v20, v0
+    const-string v3, "inactiveCaptionText"
 
-    const-string v1, "inactiveCaptionText"
+    move-object/from16 v22, v2
 
     const/16 v2, 0x14
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v21, v0
+    const-string v3, "btnHighlight"
 
-    const-string v1, "btnHighlight"
+    move-object/from16 v23, v1
 
-    const/16 v2, 0x15
+    const/16 v1, 0x15
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v22, v0
+    const-string v3, "3dDkShadow"
 
-    const-string v1, "3dDkShadow"
+    move-object/from16 v24, v2
 
     const/16 v2, 0x16
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v23, v0
+    const-string v3, "3dLight"
 
-    const-string v1, "3dLight"
+    move-object/from16 v25, v1
 
-    const/16 v2, 0x17
+    const/16 v1, 0x17
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v24, v0
+    const-string v3, "infoText"
 
-    const-string v1, "infoText"
+    move-object/from16 v26, v2
 
     const/16 v2, 0x18
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v25, v0
+    const-string v3, "infoBk"
 
-    const-string v1, "infoBk"
+    move-object/from16 v27, v1
 
-    const/16 v2, 0x19
+    const/16 v1, 0x19
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v26, v0
+    const-string v3, "hotLight"
 
-    const-string v1, "hotLight"
+    move-object/from16 v28, v2
 
     const/16 v2, 0x1a
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v27, v0
+    const-string v3, "gradientActiveCaption"
 
-    const-string v1, "gradientActiveCaption"
+    move-object/from16 v29, v1
 
-    const/16 v2, 0x1b
+    const/16 v1, 0x1b
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v28, v0
+    const-string v3, "gradientInactiveCaption"
 
-    const-string v1, "gradientInactiveCaption"
+    move-object/from16 v30, v2
 
     const/16 v2, 0x1c
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v29, v0
+    const-string v3, "menuHighlight"
 
-    const-string v1, "menuHighlight"
+    move-object/from16 v31, v1
 
-    const/16 v2, 0x1d
+    const/16 v1, 0x1d
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-object/from16 v30, v0
+    const-string v3, "menuBar"
 
-    const-string v1, "menuBar"
+    move-object/from16 v32, v2
 
     const/16 v2, 0x1e
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;-><init>(Ljava/lang/String;I)V
 
-    move-object/from16 v1, v32
+    move-object/from16 v2, v17
 
-    move-object/from16 v2, v33
+    move-object/from16 v3, v18
+
+    move-object/from16 v17, v20
+
+    move-object/from16 v18, v21
+
+    move-object/from16 v20, v23
+
+    move-object/from16 v21, v24
+
+    move-object/from16 v23, v26
+
+    move-object/from16 v24, v27
+
+    move-object/from16 v26, v29
+
+    move-object/from16 v27, v30
+
+    move-object/from16 v29, v32
+
+    move-object/from16 v30, v1
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v19
+
+    move-object/from16 v19, v22
+
+    move-object/from16 v22, v25
+
+    move-object/from16 v25, v28
+
+    move-object/from16 v28, v31
 
     filled-new-array/range {v1 .. v30}, [Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;
 
-    move-result-object v0
+    move-result-object v1
 
-    move-object/from16 v1, v31
+    invoke-direct {v0, v1}, Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;-><init>([Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
 
-    invoke-direct {v1, v0}, Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;-><init>([Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
-
-    sput-object v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;->table:Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STSystemColorVal$Enum;->table:Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;
 
     return-void
 .end method

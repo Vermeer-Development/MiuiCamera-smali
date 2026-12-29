@@ -21,7 +21,7 @@
         "",
         "statusBarIsDark",
         "navigationBarIsDark",
-        "Lkf/A;",
+        "Lnf/x;",
         "setUp",
         "(Landroidx/activity/SystemBarStyle;Landroidx/activity/SystemBarStyle;Landroid/view/Window;Landroid/view/View;ZZ)V",
         "adjustLayoutInDisplayCutoutMode",

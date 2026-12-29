@@ -316,7 +316,7 @@
 .end method
 
 .method public static LABToColor(DDD)I
-    .locals 8
+    .locals 7
     .param p0    # D
         .annotation build Landroidx/annotation/FloatRange;
             from = 0.0
@@ -340,7 +340,7 @@
 
     invoke-static {}, Landroidx/core/graphics/ColorUtils;->getTempDouble3Array()[D
 
-    move-result-object v7
+    move-result-object v6
 
     move-wide v0, p0
 
@@ -348,21 +348,19 @@
 
     move-wide v4, p4
 
-    move-object v6, v7
-
     invoke-static/range {v0 .. v6}, Landroidx/core/graphics/ColorUtils;->LABToXYZ(DDD[D)V
 
     const/4 p0, 0x0
 
-    aget-wide v0, v7, p0
+    aget-wide v0, v6, p0
 
     const/4 p0, 0x1
 
-    aget-wide v2, v7, p0
+    aget-wide v2, v6, p0
 
     const/4 p0, 0x2
 
-    aget-wide v4, v7, p0
+    aget-wide v4, v6, p0
 
     invoke-static/range {v0 .. v5}, Landroidx/core/graphics/ColorUtils;->XYZToColor(DDD)I
 
@@ -630,7 +628,7 @@
 
     if-nez v0, :cond_2
 
-    invoke-static {p2, p0, v2, v4}, LA/X;->d(FFFF)F
+    invoke-static {p2, p0, v2, v4}, LC3/A2;->a(FFFF)F
 
     move-result p1
 
@@ -639,7 +637,7 @@
     :cond_2
     const/high16 p2, 0x40800000    # 4.0f
 
-    invoke-static {p0, p1, v2, p2}, LA/X;->d(FFFF)F
+    invoke-static {p0, p1, v2, p2}, LC3/A2;->a(FFFF)F
 
     move-result p1
 
@@ -746,7 +744,7 @@
 .end method
 
 .method public static RGBToXYZ(III[D)V
-    .locals 16
+    .locals 20
     .param p0    # I
         .annotation build Landroidx/annotation/IntRange;
             from = 0x0L
@@ -805,6 +803,8 @@
     :goto_0
     move/from16 v7, p1
 
+    move-wide/from16 v16, v3
+
     goto :goto_1
 
     :cond_0
@@ -819,135 +819,131 @@
     goto :goto_0
 
     :goto_1
-    int-to-double v8, v7
+    int-to-double v3, v7
 
-    div-double/2addr v8, v3
+    div-double v3, v3, v16
 
-    cmpg-double v7, v8, v5
+    cmpg-double v7, v3, v5
 
     if-gez v7, :cond_1
 
-    div-double/2addr v8, v14
+    div-double/2addr v3, v14
 
     :goto_2
     move/from16 v7, p2
 
+    move-wide/from16 v18, v5
+
     goto :goto_3
 
     :cond_1
-    add-double/2addr v8, v12
+    add-double/2addr v3, v12
 
-    div-double/2addr v8, v10
+    div-double/2addr v3, v10
 
-    const-wide v10, 0x4003333333333333L    # 2.4
+    invoke-static {v3, v4, v8, v9}, Ljava/lang/Math;->pow(DD)D
 
-    invoke-static {v8, v9, v10, v11}, Ljava/lang/Math;->pow(DD)D
-
-    move-result-wide v8
+    move-result-wide v3
 
     goto :goto_2
 
     :goto_3
-    int-to-double v10, v7
+    int-to-double v5, v7
 
-    div-double/2addr v10, v3
+    div-double v5, v5, v16
 
-    cmpg-double v3, v10, v5
+    cmpg-double v7, v5, v18
 
-    if-gez v3, :cond_2
+    if-gez v7, :cond_2
 
-    div-double/2addr v10, v14
+    div-double/2addr v5, v14
 
     goto :goto_4
 
     :cond_2
-    add-double/2addr v10, v12
+    add-double/2addr v5, v12
 
-    const-wide v3, 0x3ff0e147ae147ae1L    # 1.055
+    div-double/2addr v5, v10
 
-    div-double/2addr v10, v3
+    invoke-static {v5, v6, v8, v9}, Ljava/lang/Math;->pow(DD)D
 
-    const-wide v3, 0x4003333333333333L    # 2.4
-
-    invoke-static {v10, v11, v3, v4}, Ljava/lang/Math;->pow(DD)D
-
-    move-result-wide v10
+    move-result-wide v5
 
     :goto_4
-    const-wide v3, 0x3fda64c2f837b4a2L    # 0.4124
+    const-wide v7, 0x3fda64c2f837b4a2L    # 0.4124
 
-    mul-double/2addr v3, v1
+    mul-double/2addr v7, v1
 
-    const-wide v5, 0x3fd6e2eb1c432ca5L    # 0.3576
+    const-wide v9, 0x3fd6e2eb1c432ca5L    # 0.3576
 
-    mul-double/2addr v5, v8
+    mul-double/2addr v9, v3
 
-    add-double/2addr v5, v3
+    add-double/2addr v9, v7
 
-    const-wide v3, 0x3fc71a9fbe76c8b4L    # 0.1805
+    const-wide v7, 0x3fc71a9fbe76c8b4L    # 0.1805
 
-    mul-double/2addr v3, v10
+    mul-double/2addr v7, v5
 
-    add-double/2addr v3, v5
+    add-double/2addr v7, v9
 
-    const-wide/high16 v5, 0x4059000000000000L    # 100.0
+    const-wide/high16 v9, 0x4059000000000000L    # 100.0
 
-    mul-double/2addr v3, v5
+    mul-double/2addr v7, v9
 
-    const/4 v7, 0x0
+    const/4 v11, 0x0
 
-    aput-wide v3, v0, v7
+    aput-wide v7, v0, v11
 
-    const-wide v3, 0x3fcb367a0f9096bcL    # 0.2126
+    const-wide v7, 0x3fcb367a0f9096bcL    # 0.2126
 
-    mul-double/2addr v3, v1
+    mul-double/2addr v7, v1
 
-    const-wide v12, 0x3fe6e2eb1c432ca5L    # 0.7152
+    const-wide v11, 0x3fe6e2eb1c432ca5L    # 0.7152
 
-    mul-double/2addr v12, v8
+    mul-double/2addr v11, v3
 
-    add-double/2addr v12, v3
+    add-double/2addr v11, v7
 
-    const-wide v3, 0x3fb27bb2fec56d5dL    # 0.0722
+    const-wide v7, 0x3fb27bb2fec56d5dL    # 0.0722
 
-    mul-double/2addr v3, v10
+    mul-double/2addr v7, v5
 
-    add-double/2addr v3, v12
+    add-double/2addr v7, v11
 
-    mul-double/2addr v3, v5
+    mul-double/2addr v7, v9
 
-    const/4 v7, 0x1
+    const/4 v11, 0x1
 
-    aput-wide v3, v0, v7
+    aput-wide v7, v0, v11
 
-    const-wide v3, 0x3f93c36113404ea5L    # 0.0193
+    const-wide v7, 0x3f93c36113404ea5L    # 0.0193
 
-    mul-double/2addr v1, v3
+    mul-double/2addr v1, v7
 
-    const-wide v3, 0x3fbe83e425aee632L    # 0.1192
+    const-wide v7, 0x3fbe83e425aee632L    # 0.1192
 
-    mul-double/2addr v8, v3
+    mul-double/2addr v3, v7
 
-    add-double/2addr v8, v1
+    add-double/2addr v3, v1
 
     const-wide v1, 0x3fee6a7ef9db22d1L    # 0.9505
 
-    mul-double/2addr v10, v1
+    mul-double/2addr v5, v1
 
-    add-double/2addr v10, v8
+    add-double/2addr v5, v3
 
-    mul-double/2addr v10, v5
+    mul-double/2addr v5, v9
 
     const/4 v1, 0x2
 
-    aput-wide v10, v0, v1
+    aput-wide v5, v0, v1
 
     return-void
 
     :cond_3
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    const-string v1, "outXyz must have a length of 3."
+    const-string/jumbo v1, "outXyz must have a length of 3."
 
     invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -1244,7 +1240,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p1, "outLab must have a length of 3."
+    const-string/jumbo p1, "outLab must have a length of 3."
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -1522,7 +1518,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p1, "outResult must have a length of 3."
+    const-string/jumbo p1, "outResult must have a length of 3."
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -1594,7 +1590,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1724,7 +1720,7 @@
 
     invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, p2}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -2018,7 +2014,7 @@
 
     mul-int/2addr p2, p3
 
-    invoke-static {v0, p1, p2, p0}, LA/c0;->a(IIII)I
+    invoke-static {v0, p1, p2, p0}, LA2/l;->f(IIII)I
 
     move-result p0
 
@@ -2036,16 +2032,15 @@
 
     if-gez v0, :cond_0
 
-    goto :goto_0
+    return p1
 
     .line 1
     :cond_0
     invoke-static {p0, p2}, Ljava/lang/Math;->min(FF)F
 
-    move-result p1
+    move-result p0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method private static constrain(III)I
@@ -2053,16 +2048,15 @@
 
     if-ge p0, p1, :cond_0
 
-    goto :goto_0
+    return p1
 
     .line 2
     :cond_0
     invoke-static {p0, p2}, Ljava/lang/Math;->min(II)I
 
-    move-result p1
+    move-result p0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public static distanceEuclidean([D[D)D
@@ -2163,7 +2157,7 @@
 
     move-result-wide p0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     const-wide v0, 0x408c3a6666666666L    # 903.3
@@ -2178,7 +2172,6 @@
 
     div-double/2addr p0, v0
 
-    :goto_0
     return-wide p0
 .end method
 

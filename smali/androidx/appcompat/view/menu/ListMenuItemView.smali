@@ -185,13 +185,12 @@
     .line 3
     invoke-virtual {v0, p1, p2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;I)V
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
     invoke-virtual {p0, p1, p2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -578,7 +577,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object v0, p0, Landroidx/appcompat/view/menu/ListMenuItemView;->mItemData:Landroidx/appcompat/view/menu/MenuItemImpl;
@@ -648,7 +647,7 @@
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_5
     iget-object p1, p0, Landroidx/appcompat/view/menu/ListMenuItemView;->mCheckBox:Landroid/widget/CheckBox;
@@ -779,7 +778,7 @@
 
     if-nez v2, :cond_2
 
-    return-void
+    goto :goto_4
 
     :cond_2
     iget-object v2, p0, Landroidx/appcompat/view/menu/ListMenuItemView;->mIconView:Landroid/widget/ImageView;
@@ -792,7 +791,7 @@
 
     if-nez v3, :cond_3
 
-    return-void
+    goto :goto_4
 
     :cond_3
     if-nez v2, :cond_4
@@ -815,7 +814,7 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_4
+    return-void
 
     :cond_6
     :goto_2
@@ -921,7 +920,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Landroidx/appcompat/view/menu/ListMenuItemView;->mTitleView:Landroid/widget/TextView;
@@ -939,7 +938,6 @@
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

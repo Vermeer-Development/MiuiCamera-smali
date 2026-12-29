@@ -84,9 +84,7 @@
         }
     .end annotation
 
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     invoke-virtual {p0}, Ljava/net/URI;->getRawQuery()Ljava/lang/String;
 
@@ -228,15 +226,7 @@
     :try_start_0
     const-string p1, "ISO-8859-1"
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
-    :goto_0
     invoke-static {p0, p1}, Ljava/net/URLDecoder;->decode(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
@@ -245,7 +235,9 @@
 
     return-object p0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/IllegalArgumentException;
 
     invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/Throwable;)V

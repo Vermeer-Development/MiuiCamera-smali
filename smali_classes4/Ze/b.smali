@@ -1,118 +1,60 @@
-.class public final LZe/b;
-.super LZe/a;
+.class public final synthetic LZe/b;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ljava/util/function/Predicate;
+
+
+# instance fields
+.field public final synthetic a:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    iput p1, p0, LZe/b;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final d()V
-    .locals 2
+.method public final test(Ljava/lang/Object;)Z
+    .locals 0
 
-    const/16 v0, 0x1c
+    iget p0, p0, LZe/b;->a:I
 
-    invoke-static {v0}, Lcom/xiaomi/gl/ShaderManager;->a(I)I
+    packed-switch p0, :pswitch_data_0
 
-    move-result v0
+    check-cast p1, Landroidx/fragment/app/Fragment;
 
-    iput v0, p0, LZe/a;->a:I
+    instance-of p0, p1, LX3/b0;
 
-    if-eqz v0, :cond_0
+    return p0
 
-    invoke-static {v0}, Landroid/opengl/GLES20;->glUseProgram(I)V
+    :pswitch_0
+    check-cast p1, Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    iget v0, p0, LZe/a;->a:I
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopAlertImp;->f0(Lcom/android/camera/fragment/top/FragmentTopAlert;)Z
 
-    const-string v1, "uMVPMatrix"
+    move-result p0
 
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    return p0
 
-    move-result v0
+    :pswitch_1
+    check-cast p1, Ldf/t;
 
-    iput v0, p0, LZe/a;->b:I
+    iget-boolean p0, p1, Ldf/t;->a:Z
 
-    iget v0, p0, LZe/a;->a:I
+    return p0
 
-    const-string v1, "uSTMatrix"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->c:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "sTexture"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->d:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "sTexture2"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->p:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "aPosition"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetAttribLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->e:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "aTexCoord"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetAttribLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->f:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "mixRatio"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->l:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "blurScale"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->m:I
-
-    return-void
-
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    const-class v0, LZe/b;
-
-    const-string v1, "BlackFilterColorProgram: mProgram = 0"
-
-    invoke-static {v0, v1}, LA/Q;->h(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

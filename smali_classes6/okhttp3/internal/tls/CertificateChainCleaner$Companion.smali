@@ -65,7 +65,7 @@
 .method public final get(Ljavax/net/ssl/X509TrustManager;)Lokhttp3/internal/tls/CertificateChainCleaner;
     .locals 0
 
-    const-string/jumbo p0, "trustManager"
+    const-string p0, "trustManager"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

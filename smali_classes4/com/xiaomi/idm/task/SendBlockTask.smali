@@ -31,10 +31,10 @@
         "Lkotlin/Function4;",
         "",
         "Lcom/xiaomi/idm/compat/proto/IPCParam$BlockFragment;",
-        "Lkf/A;",
+        "Lnf/x;",
         "dispatcher",
         "<init>",
-        "([BLcom/xiaomi/idm/internal/Connection;Lzf/r;)V",
+        "([BLcom/xiaomi/idm/internal/Connection;LCf/r;)V",
         "recordTimeConsumed",
         "()V",
         "start",
@@ -56,7 +56,7 @@
         "getData",
         "()[B",
         "Lcom/xiaomi/idm/internal/Connection;",
-        "Lzf/r;",
+        "LCf/r;",
         "",
         "blockId",
         "I",
@@ -73,10 +73,10 @@
         "started",
         "Z",
         "complete",
-        "Lnj/c;",
+        "Lrj/c;",
         "kotlin.jvm.PlatformType",
         "taskMap",
-        "Lnj/c;",
+        "Lrj/c;",
         "getSizePerPacket",
         "sizePerPacket",
         "getMaxParallelTaskNumber",
@@ -114,15 +114,15 @@
 
 .field private final data:[B
 
-.field private final dispatcher:Lzf/r;
+.field private final dispatcher:LCf/r;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/r<",
+            "LCf/r<",
             "Lcom/xiaomi/idm/task/SendBlockTask;",
             "[B",
             "Ljava/lang/String;",
             "Lcom/xiaomi/idm/compat/proto/IPCParam$BlockFragment;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -136,10 +136,10 @@
 
 .field private volatile started:Z
 
-.field private final taskMap:Lnj/c;
+.field private final taskMap:Lrj/c;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lnj/c<",
+            "Lrj/c<",
             "Ljava/lang/String;",
             "Lcom/xiaomi/idm/task/CallFuture<",
             "Ljava/lang/Boolean;",
@@ -172,20 +172,20 @@
     return-void
 .end method
 
-.method public constructor <init>([BLcom/xiaomi/idm/internal/Connection;Lzf/r;)V
+.method public constructor <init>([BLcom/xiaomi/idm/internal/Connection;LCf/r;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "([B",
             "Lcom/xiaomi/idm/internal/Connection;",
-            "Lzf/r<",
+            "LCf/r<",
             "-",
             "Lcom/xiaomi/idm/task/SendBlockTask;",
             "-[B-",
             "Ljava/lang/String;",
             "-",
             "Lcom/xiaomi/idm/compat/proto/IPCParam$BlockFragment;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -208,7 +208,7 @@
 
     iput-object p2, p0, Lcom/xiaomi/idm/task/SendBlockTask;->connection:Lcom/xiaomi/idm/internal/Connection;
 
-    iput-object p3, p0, Lcom/xiaomi/idm/task/SendBlockTask;->dispatcher:Lzf/r;
+    iput-object p3, p0, Lcom/xiaomi/idm/task/SendBlockTask;->dispatcher:LCf/r;
 
     sget-object p1, Lcom/xiaomi/idm/task/SendBlockTask;->BLOCK_ID:Ljava/util/concurrent/atomic/AtomicInteger;
 
@@ -230,7 +230,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/idm/task/SendBlockTask;->sentPackets:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    invoke-static {}, Lnj/c;->b()Lnj/c$e;
+    invoke-static {}, Lrj/c;->a()Lrj/c$e;
 
     move-result-object p1
 
@@ -240,29 +240,29 @@
 
     sget-object v0, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
-    iput-wide p2, p1, Lnj/c$e;->d:J
+    iput-wide p2, p1, Lrj/c$e;->d:J
 
     const-string p2, "timeUnit"
 
-    invoke-static {v0, p2}, LFg/C;->u(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p2}, LC3/Y1;->C(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput-object v0, p1, Lnj/c$e;->c:Ljava/util/concurrent/TimeUnit;
+    iput-object v0, p1, Lrj/c$e;->c:Ljava/util/concurrent/TimeUnit;
 
-    sget-object p2, Lnj/b;->b:Lnj/b;
+    sget-object p2, Lrj/b;->b:Lrj/b;
 
-    iput-object p2, p1, Lnj/c$e;->a:Lnj/b;
+    iput-object p2, p1, Lrj/c$e;->a:Lrj/b;
 
     new-instance p2, Lcom/xiaomi/idm/task/a;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {p1, p2}, Lnj/c$e;->a(Lnj/a;)V
+    invoke-virtual {p1, p2}, Lrj/c$e;->a(Lrj/a;)V
 
-    new-instance p2, Lnj/c;
+    new-instance p2, Lrj/c;
 
-    invoke-direct {p2, p1}, Lnj/c;-><init>(Lnj/c$e;)V
+    invoke-direct {p2, p1}, Lrj/c;-><init>(Lrj/c$e;)V
 
-    iput-object p2, p0, Lcom/xiaomi/idm/task/SendBlockTask;->taskMap:Lnj/c;
+    iput-object p2, p0, Lcom/xiaomi/idm/task/SendBlockTask;->taskMap:Lrj/c;
 
     return-void
 .end method
@@ -342,7 +342,7 @@
 
     iget-wide v3, p0, Lcom/xiaomi/idm/task/SendBlockTask;->initTime:J
 
-    invoke-static {v1, v2, v3, v4, v0}, LA/S;->f(JJLjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v2, v3, v4, v0}, LC/H;->h(JJLjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -482,7 +482,7 @@
     const-string v2, " message=e.message"
 
     .line 17
-    invoke-static {v0, v2, v1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v2, v1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -524,9 +524,9 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v0, p0, Lcom/xiaomi/idm/task/SendBlockTask;->taskMap:Lnj/c;
+    iget-object v0, p0, Lcom/xiaomi/idm/task/SendBlockTask;->taskMap:Lrj/c;
 
-    invoke-virtual {v0, p1}, Lnj/c;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lrj/c;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -545,7 +545,7 @@
 
     const-string v1, " in block="
 
-    invoke-static {v0, p1, v1}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p1, v1}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -646,7 +646,7 @@
 
     const-string v2, " message=e.message"
 
-    invoke-static {v0, v2, v1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v2, v1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -687,9 +687,9 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v0, p0, Lcom/xiaomi/idm/task/SendBlockTask;->taskMap:Lnj/c;
+    iget-object v0, p0, Lcom/xiaomi/idm/task/SendBlockTask;->taskMap:Lrj/c;
 
-    invoke-virtual {v0, p1}, Lnj/c;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Lrj/c;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -699,14 +699,14 @@
 
     invoke-virtual {v0, p2}, Lcom/xiaomi/idm/task/CallFuture;->setFailed(Ljava/lang/Throwable;)Lcom/xiaomi/idm/task/CallFuture;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string p2, "setFailed: could not find the task="
 
     const-string v0, " in block="
 
-    invoke-static {p2, p1, v0}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p1, v0}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -726,7 +726,6 @@
 
     invoke-static {p2, p0, p1}, Lcom/xiaomi/idm/util/LogUtil;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -787,9 +786,9 @@
     monitor-enter p0
 
     :try_start_0
-    iget-object v0, p0, Lcom/xiaomi/idm/task/SendBlockTask;->taskMap:Lnj/c;
+    iget-object v0, p0, Lcom/xiaomi/idm/task/SendBlockTask;->taskMap:Lrj/c;
 
-    invoke-virtual {v0}, Lnj/c;->size()I
+    invoke-virtual {v0}, Lrj/c;->size()I
 
     move-result v0
 
@@ -842,7 +841,7 @@
     :cond_2
     add-int v2, v3, v0
 
-    invoke-static {v1, v3, v2}, LFg/C;->f([BII)[B
+    invoke-static {v1, v3, v2}, LIg/u;->q([BII)[B
 
     move-result-object v1
 
@@ -862,7 +861,7 @@
 
     invoke-virtual {v2, v4}, Lcom/xiaomi/idm/task/CallFuture;->setCallBack(Lcom/xiaomi/idm/task/CallFuture$Callback;)V
 
-    iget-object v4, p0, Lcom/xiaomi/idm/task/SendBlockTask;->taskMap:Lnj/c;
+    iget-object v4, p0, Lcom/xiaomi/idm/task/SendBlockTask;->taskMap:Lrj/c;
 
     const-string v5, "taskMap"
 
@@ -894,7 +893,7 @@
 
     invoke-virtual {v2, v0}, Lcom/xiaomi/idm/compat/proto/IPCParam$BlockFragment$Builder;->setFragmentSize(I)Lcom/xiaomi/idm/compat/proto/IPCParam$BlockFragment$Builder;
 
-    iget-object v0, p0, Lcom/xiaomi/idm/task/SendBlockTask;->dispatcher:Lzf/r;
+    iget-object v0, p0, Lcom/xiaomi/idm/task/SendBlockTask;->dispatcher:LCf/r;
 
     invoke-virtual {v2}, Lcom/google/protobuf/GeneratedMessageLite$Builder;->build()Lcom/google/protobuf/GeneratedMessageLite;
 
@@ -904,7 +903,7 @@
 
     invoke-static {v2, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {v0, p0, v1, v3, v2}, Lzf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p0, v1, v3, v2}, LCf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     iget v0, p0, Lcom/xiaomi/idm/task/SendBlockTask;->offset:I
 

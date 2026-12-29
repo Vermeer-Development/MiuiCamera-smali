@@ -38,7 +38,7 @@
 
     const-string v1, "BluetoothHeadsetReceive"
 
-    const-string v2, "onPause: "
+    const-string/jumbo v2, "onPause: "
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -69,7 +69,7 @@
 
     invoke-virtual {v0, p0}, Landroid/content/Context;->unregisterReceiver(Landroid/content/BroadcastReceiver;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -79,7 +79,6 @@
 
     invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -88,7 +87,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
@@ -113,21 +112,21 @@
 
     iget-object p0, p0, Lcom/android/camera/bluetooth/BluetoothHeadsetReceiver;->a:Lcom/android/camera/Camera;
 
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object p0
 
-    iget-object p0, p0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object p0, p0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
-    instance-of p2, p0, LU/b;
+    instance-of p2, p0, LW/b;
 
     if-eqz p2, :cond_7
 
-    check-cast p0, LU/b;
+    check-cast p0, LW/b;
 
-    invoke-interface {p0, p1}, LU/b;->onBluetoothHeadsetStateChanged(I)V
+    invoke-interface {p0, p1}, LW/b;->onBluetoothHeadsetStateChanged(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const-string v0, "android.bluetooth.headset.profile.action.AUDIO_STATE_CHANGED"
@@ -157,12 +156,12 @@
 
     if-nez p1, :cond_3
 
-    invoke-static {}, Lcom/android/camera/module/d;->b()V
+    invoke-static {}, Lcom/android/camera/module/c;->b()V
 
     :cond_3
-    sget p1, Lcom/android/camera/module/O;->a:I
+    sget p1, Lcom/android/camera/module/J;->a:I
 
-    invoke-static {p1}, LA/T3;->a(I)Z
+    invoke-static {p1}, LC/t3;->a(I)Z
 
     move-result p1
 
@@ -173,15 +172,15 @@
     if-eqz p0, :cond_7
 
     :cond_4
-    invoke-static {}, Lcom/android/camera/module/d;->a()V
+    invoke-static {}, Lcom/android/camera/module/c;->a()V
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    iget-object p0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->F3()Z
+    invoke-virtual {p0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->H3()Z
 
     move-result p0
 
@@ -189,7 +188,7 @@
 
     const-string/jumbo p0, "support_bluetooth_mic"
 
-    invoke-static {p0, v2}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {p0, v2}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result p0
 
@@ -203,10 +202,10 @@
 
     invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
-    invoke-static {}, Lj4/a;->a()Landroid/media/AudioManager;
+    invoke-static {}, Ll4/a;->a()Landroid/media/AudioManager;
 
     move-result-object p0
 
@@ -228,12 +227,12 @@
 
     invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_6
-    sget p0, Lcom/android/camera/module/O;->a:I
+    sget p0, Lcom/android/camera/module/J;->a:I
 
-    invoke-static {p0}, LU/a;->b(I)V
+    invoke-static {p0}, LW/a;->b(I)V
 
     :cond_7
     :goto_0
@@ -255,7 +254,7 @@
 
     const-string v1, "BluetoothHeadsetReceive"
 
-    const-string v2, "onResume: "
+    const-string/jumbo v2, "onResume: "
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -294,13 +293,13 @@
 
     invoke-virtual {p1, v1}, Landroid/content/IntentFilter;->addAction(Ljava/lang/String;)V
 
-    invoke-static {}, Lt6/a;->d()I
+    invoke-static {}, Lv6/a;->d()I
 
     move-result v1
 
     invoke-virtual {v0, p0, p1, v1}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;I)Landroid/content/Intent;
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -310,6 +309,5 @@
 
     invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method

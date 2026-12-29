@@ -133,7 +133,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->getItemCount()I
@@ -212,13 +212,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -501,7 +500,7 @@
 
     if-nez v5, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     iget-object v5, p0, Landroidx/viewpager2/widget/OriginalViewPager2$PageAwareAccessibilityProvider;->this$0:Landroidx/viewpager2/widget/OriginalViewPager2;
@@ -516,7 +515,7 @@
 
     if-nez v5, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     iget-object v6, p0, Landroidx/viewpager2/widget/OriginalViewPager2$PageAwareAccessibilityProvider;->this$0:Landroidx/viewpager2/widget/OriginalViewPager2;
@@ -527,7 +526,7 @@
 
     if-nez v6, :cond_2
 
-    return-void
+    goto :goto_1
 
     :cond_2
     iget-object v6, p0, Landroidx/viewpager2/widget/OriginalViewPager2$PageAwareAccessibilityProvider;->this$0:Landroidx/viewpager2/widget/OriginalViewPager2;
@@ -592,7 +591,7 @@
 
     invoke-static {v0, v2, v7, p0}, Landroidx/core/view/ViewCompat;->replaceAccessibilityAction(Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$AccessibilityActionCompat;Ljava/lang/CharSequence;Landroidx/core/view/accessibility/AccessibilityViewCommand;)V
 
-    goto :goto_1
+    return-void
 
     :cond_6
     iget-object v1, p0, Landroidx/viewpager2/widget/OriginalViewPager2$PageAwareAccessibilityProvider;->this$0:Landroidx/viewpager2/widget/OriginalViewPager2;

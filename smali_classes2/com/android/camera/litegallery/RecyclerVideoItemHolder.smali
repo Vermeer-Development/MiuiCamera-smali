@@ -10,7 +10,7 @@
 
 .field public h:Landroid/widget/ImageView;
 
-.field public i:Lm3/a;
+.field public i:Lo3/a;
 
 
 # virtual methods
@@ -27,13 +27,13 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, p0, Lcom/android/camera/litegallery/RecyclerVideoItemHolder;->i:Lm3/a;
+    iget-object p0, p0, Lcom/android/camera/litegallery/RecyclerVideoItemHolder;->i:Lo3/a;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lm3/a;->release()V
+    invoke-virtual {p0}, Lo3/a;->release()V
 
-    invoke-virtual {p0}, Lm3/a;->c()V
+    invoke-virtual {p0}, Lo3/a;->c()V
 
     :cond_0
     return-void
@@ -68,7 +68,7 @@
 
     invoke-super {p0, p1}, Lcom/android/camera/litegallery/RecyclerBaseItemHolder;->c(Lcom/android/camera/litegallery/a;)V
 
-    iget-object v0, p0, Lcom/android/camera/litegallery/RecyclerVideoItemHolder;->i:Lm3/a;
+    iget-object v0, p0, Lcom/android/camera/litegallery/RecyclerVideoItemHolder;->i:Lo3/a;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -76,68 +76,47 @@
 
     new-array v2, v1, [Ljava/lang/Object;
 
-    sget-object v3, Lm3/a;->k:Ljava/lang/String;
+    sget-object v3, Lo3/a;->k:Ljava/lang/String;
 
     const-string v4, "processVideo"
 
     invoke-static {v3, v4, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-object p1, v0, Lm3/a;->b:Lcom/android/camera/litegallery/a;
+    iput-object p1, v0, Lo3/a;->b:Lcom/android/camera/litegallery/a;
 
     invoke-static {}, Lcom/android/camera/litegallery/GalleryContainerManager;->d()Lcom/android/camera/litegallery/GalleryContainerManager;
 
     move-result-object v2
 
-    iget-object v4, v0, Lm3/a;->b:Lcom/android/camera/litegallery/a;
+    iget-object v4, v0, Lo3/a;->b:Lcom/android/camera/litegallery/a;
 
     invoke-virtual {v2, v4}, Lcom/android/camera/litegallery/GalleryContainerManager;->i(Lcom/android/camera/litegallery/a;)V
 
     const-string v2, "processVideo duration: 0"
 
-    new-array v4, v1, [Ljava/lang/Object;
+    new-array v1, v1, [Ljava/lang/Object;
 
-    invoke-static {v3, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v3, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-boolean v2, p1, Lcom/android/camera/litegallery/a;->g:Z
+    iget-boolean v1, p1, Lcom/android/camera/litegallery/a;->c:Z
 
-    invoke-virtual {v0, p1, v2}, Lm3/a;->a(Lcom/android/camera/litegallery/a;Z)V
+    invoke-virtual {v0, p1, v1}, Lo3/a;->a(Lcom/android/camera/litegallery/a;Z)V
 
-    const-wide/16 v2, 0x0
+    const-wide/16 v1, 0x0
 
-    invoke-virtual {v0, v2, v3}, Lm3/a;->d(J)V
+    invoke-virtual {v0, v1, v2}, Lo3/a;->d(J)V
 
     iget-object p0, p0, Lcom/android/camera/litegallery/RecyclerVideoItemHolder;->h:Landroid/widget/ImageView;
 
-    iget p1, p1, Lcom/android/camera/litegallery/a;->b:I
+    const/4 p1, 0x0
 
-    const/4 v0, 0x0
+    sget-object v0, Lo3/l;->a:Ljava/lang/String;
 
-    if-nez p1, :cond_0
+    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    sget-object p1, Lm3/l;->a:Ljava/lang/String;
+    const/4 p1, 0x4
 
-    goto :goto_0
-
-    :cond_0
-    sget-object v2, Lm3/l;->b:Landroid/util/SparseArray;
-
-    invoke-virtual {v2, p1, v0}, Landroid/util/SparseArray;->get(ILjava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    move-object v0, p1
-
-    check-cast v0, Landroid/graphics/drawable/Drawable;
-
-    :goto_0
-    invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    if-nez v0, :cond_1
-
-    const/4 v1, 0x4
-
-    :cond_1
-    invoke-virtual {p0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setVisibility(I)V
 
     return-void
 .end method
@@ -149,7 +128,7 @@
 
     move-result p2
 
-    sget v0, Lm3/z;->playerButton:I
+    sget v0, Lo3/w;->playerButton:I
 
     const/4 v1, 0x0
 
@@ -175,11 +154,11 @@
 
     iget-object p1, p0, Lcom/android/camera/litegallery/RecyclerBaseItemHolder;->a:Lcom/android/camera/litegallery/a;
 
-    iget-object v0, p0, Lcom/android/camera/litegallery/RecyclerVideoItemHolder;->i:Lm3/a;
+    iget-object v0, p0, Lcom/android/camera/litegallery/RecyclerVideoItemHolder;->i:Lo3/a;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p1}, Lm3/a;->b(Lcom/android/camera/litegallery/a;)Z
+    invoke-static {p1}, Lo3/a;->b(Lcom/android/camera/litegallery/a;)Z
 
     move-result p1
 
@@ -191,42 +170,44 @@
 
     iget-object p0, p0, Lcom/android/camera/litegallery/RecyclerBaseItemHolder;->a:Lcom/android/camera/litegallery/a;
 
-    iget-object p0, p0, Lcom/android/camera/litegallery/a;->c:Landroid/net/Uri;
+    const/4 v0, 0x0
 
-    iget-object p1, p1, Lcom/android/camera/litegallery/GalleryContainerManager;->i:Lcom/android/camera/fragment/BaseFragment;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p1}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
+    iget-object p0, p1, Lcom/android/camera/litegallery/GalleryContainerManager;->i:Lcom/android/camera/fragment/BaseFragment;
 
-    move-result-object p1
+    invoke-static {p0}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
 
-    new-instance v0, LA/A1;
+    move-result-object p0
 
-    const/16 v1, 0x1d
+    new-instance p1, Lo3/i;
 
-    invoke-direct {v0, p0, v1}, LA/A1;-><init>(Ljava/lang/Object;I)V
+    const/4 v1, 0x0
 
-    invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-direct {p1, v0, v1}, Lo3/i;-><init>(Ljava/lang/Object;I)V
 
-    goto :goto_1
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return p2
 
     :cond_1
     invoke-static {}, Lcom/android/camera/litegallery/GalleryContainerManager;->d()Lcom/android/camera/litegallery/GalleryContainerManager;
 
     move-result-object p0
 
-    iget-object p1, v0, Lm3/a;->b:Lcom/android/camera/litegallery/a;
+    iget-object p1, v0, Lo3/a;->b:Lcom/android/camera/litegallery/a;
 
     invoke-virtual {p0, p1}, Lcom/android/camera/litegallery/GalleryContainerManager;->i(Lcom/android/camera/litegallery/a;)V
 
-    iget-object p0, v0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
+    iget-object p0, v0, Lo3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
 
     if-nez p0, :cond_2
 
-    iget-object p0, v0, Lm3/a;->b:Lcom/android/camera/litegallery/a;
+    iget-object p0, v0, Lo3/a;->b:Lcom/android/camera/litegallery/a;
 
-    invoke-virtual {v0, p0, p2}, Lm3/a;->a(Lcom/android/camera/litegallery/a;Z)V
+    invoke-virtual {v0, p0, p2}, Lo3/a;->a(Lcom/android/camera/litegallery/a;Z)V
 
-    goto :goto_1
+    return p2
 
     :cond_2
     new-instance p0, Ljava/lang/StringBuilder;
@@ -235,7 +216,7 @@
 
     invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object p1, v0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
+    iget-object p1, v0, Lo3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
 
     invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getPlaybackState()I
 
@@ -247,7 +228,7 @@
 
     invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, v0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
+    iget-object p1, v0, Lo3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
 
     invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getPlayWhenReady()Z
 
@@ -261,11 +242,11 @@
 
     new-array p1, v1, [Ljava/lang/Object;
 
-    sget-object v2, Lm3/a;->k:Ljava/lang/String;
+    sget-object v2, Lo3/a;->k:Ljava/lang/String;
 
     invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, v0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
+    iget-object p0, v0, Lo3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
 
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Player;->getPlaybackState()I
 
@@ -273,16 +254,16 @@
 
     if-ne p0, p2, :cond_3
 
-    iget-object p0, v0, Lm3/a;->b:Lcom/android/camera/litegallery/a;
+    iget-object p0, v0, Lo3/a;->b:Lcom/android/camera/litegallery/a;
 
-    invoke-virtual {v0, p0, p2}, Lm3/a;->a(Lcom/android/camera/litegallery/a;Z)V
+    invoke-virtual {v0, p0, p2}, Lo3/a;->a(Lcom/android/camera/litegallery/a;Z)V
 
-    invoke-virtual {v0, p2}, Lm3/a;->e(Z)V
+    invoke-virtual {v0, p2}, Lo3/a;->e(Z)V
 
-    goto :goto_1
+    return p2
 
     :cond_3
-    iget-object p0, v0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
+    iget-object p0, v0, Lo3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
 
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Player;->getPlayWhenReady()Z
 
@@ -290,23 +271,22 @@
 
     if-eqz p0, :cond_4
 
-    iget-object p0, v0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
+    iget-object p0, v0, Lo3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
 
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Player;->pause()V
 
-    invoke-virtual {v0, v1}, Lm3/a;->e(Z)V
+    invoke-virtual {v0, v1}, Lo3/a;->e(Z)V
 
-    goto :goto_1
+    return p2
 
     :cond_4
-    iget-object p0, v0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
+    iget-object p0, v0, Lo3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
 
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Player;->play()V
 
-    invoke-virtual {v0, p2}, Lm3/a;->e(Z)V
+    invoke-virtual {v0, p2}, Lo3/a;->e(Z)V
 
     :cond_5
-    :goto_1
     return p2
 
     :cond_6
@@ -316,11 +296,11 @@
 .method public final e()V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/litegallery/RecyclerVideoItemHolder;->i:Lm3/a;
+    iget-object v0, p0, Lcom/android/camera/litegallery/RecyclerVideoItemHolder;->i:Lo3/a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lm3/a;->release()V
+    invoke-virtual {v0}, Lo3/a;->release()V
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/litegallery/RecyclerVideoItemHolder;->f:Landroid/view/SurfaceView;

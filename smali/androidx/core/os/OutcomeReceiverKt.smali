@@ -16,10 +16,10 @@
         "R",
         "",
         "E",
-        "Lof/e;",
+        "Lrf/e;",
         "Landroid/os/OutcomeReceiver;",
         "asOutcomeReceiver",
-        "(Lof/e;)Landroid/os/OutcomeReceiver;",
+        "(Lrf/e;)Landroid/os/OutcomeReceiver;",
         "core-ktx_release"
     }
     k = 0x2
@@ -33,7 +33,7 @@
 
 
 # direct methods
-.method public static final asOutcomeReceiver(Lof/e;)Landroid/os/OutcomeReceiver;
+.method public static final asOutcomeReceiver(Lrf/e;)Landroid/os/OutcomeReceiver;
     .locals 1
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x1f
@@ -46,7 +46,7 @@
             "E:",
             "Ljava/lang/Throwable;",
             ">(",
-            "Lof/e<",
+            "Lrf/e<",
             "-TR;>;)",
             "Landroid/os/OutcomeReceiver;"
         }
@@ -54,9 +54,9 @@
 
     new-instance v0, Landroidx/core/os/ContinuationOutcomeReceiver;
 
-    invoke-direct {v0, p0}, Landroidx/core/os/ContinuationOutcomeReceiver;-><init>(Lof/e;)V
+    invoke-direct {v0, p0}, Landroidx/core/os/ContinuationOutcomeReceiver;-><init>(Lrf/e;)V
 
-    invoke-static {v0}, Landroidx/core/os/a;->a(Ljava/lang/Object;)Landroid/os/OutcomeReceiver;
+    invoke-static {v0}, Landroidx/appfunctions/k;->h(Ljava/lang/Object;)Landroid/os/OutcomeReceiver;
 
     move-result-object p0
 

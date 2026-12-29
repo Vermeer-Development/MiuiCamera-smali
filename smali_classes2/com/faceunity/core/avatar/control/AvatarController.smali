@@ -21,7 +21,7 @@
         "listener",
         "",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "doAddScene$lib_core_release",
         "(Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/avatar/entity/FUASceneData;Lcom/faceunity/core/listener/OnExecuteListener;Z)V",
         "doAddScene",
@@ -53,7 +53,7 @@
         "Lkotlin/Function0;",
         "block",
         "doGLAction$lib_core_release",
-        "(Lzf/a;Z)V",
+        "(LCf/a;Z)V",
         "doGLAction",
         "bundle",
         "preloadBundle",
@@ -382,7 +382,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$bindItemListJsonToScene$1;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -402,7 +402,7 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/control/AvatarController$clearCameraAnimationGraphAndLogic$1;->INSTANCE:Lcom/faceunity/core/avatar/control/AvatarController$clearCameraAnimationGraphAndLogic$1;
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -412,7 +412,7 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/control/AvatarController$clearInstanceAnimationGraphAndLogic$1;->INSTANCE:Lcom/faceunity/core/avatar/control/AvatarController$clearInstanceAnimationGraphAndLogic$1;
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -456,9 +456,7 @@
 
     invoke-virtual {v5, v0, v1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->setDataTime(J)V
 
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$doAddScene$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$doAddScene$1;
 
     move-object v2, p0
 
@@ -470,7 +468,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$doAddScene$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/avatar/entity/FUASceneData;Lcom/faceunity/core/avatar/entity/FUACompareData;Lcom/faceunity/core/listener/OnExecuteListener;)V
 
-    invoke-virtual {p0, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionAdapter(ZLzf/a;)V
+    invoke-virtual {v2, p4, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionAdapter(ZLCf/a;)V
 
     return-void
 .end method
@@ -492,18 +490,18 @@
 
     invoke-direct {v0, p0, p1, p2}, Lcom/faceunity/core/avatar/control/AvatarController$doFrameAction$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/avatar/entity/FUACompareData;Lcom/faceunity/core/listener/OnExecuteListener;)V
 
-    invoke-virtual {p0, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionAdapter(ZLzf/a;)V
+    invoke-virtual {p0, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionAdapter(ZLCf/a;)V
 
     return-void
 .end method
 
-.method public final doGLAction$lib_core_release(Lzf/a;Z)V
+.method public final doGLAction$lib_core_release(LCf/a;Z)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;Z)V"
         }
     .end annotation
@@ -514,9 +512,9 @@
 
     new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$doGLAction$1;
 
-    invoke-direct {v0, p0, p2, p1}, Lcom/faceunity/core/avatar/control/AvatarController$doGLAction$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;ZLzf/a;)V
+    invoke-direct {v0, p0, p2, p1}, Lcom/faceunity/core/avatar/control/AvatarController$doGLAction$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;ZLCf/a;)V
 
-    invoke-virtual {p0, p2, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionBackgroundGL(ZLzf/a;)V
+    invoke-virtual {p0, p2, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionBackgroundGL(ZLCf/a;)V
 
     return-void
 .end method
@@ -542,7 +540,7 @@
 
     invoke-direct {v1, p0, p1, v0, p2}, Lcom/faceunity/core/avatar/control/AvatarController$doRemoveScene$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/avatar/entity/FUASceneData;Lcom/faceunity/core/avatar/entity/FUACompareData;Lcom/faceunity/core/listener/OnExecuteListener;)V
 
-    invoke-virtual {p0, p3, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionAdapter(ZLzf/a;)V
+    invoke-virtual {p0, p3, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionAdapter(ZLCf/a;)V
 
     return-void
 .end method
@@ -568,9 +566,7 @@
 
     invoke-virtual {v5, v0, v1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->setDataTime(J)V
 
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$doReplaceScene$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$doReplaceScene$1;
 
     move-object v2, p0
 
@@ -582,7 +578,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$doReplaceScene$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/avatar/entity/FUASceneData;Lcom/faceunity/core/avatar/entity/FUASceneData;Lcom/faceunity/core/avatar/entity/FUACompareData;Lcom/faceunity/core/listener/OnExecuteListener;)V
 
-    invoke-virtual {p0, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionAdapter(ZLzf/a;)V
+    invoke-virtual {v2, p4, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionAdapter(ZLCf/a;)V
 
     return-void
 .end method
@@ -594,7 +590,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableARMode$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -606,7 +602,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableBackgroundColor$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -618,7 +614,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableDynamicBone$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -630,7 +626,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableFaceProcessor$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -642,7 +638,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableFaceProcessorTransitionWhenDetectFace$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -654,7 +650,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableFaceProcessorTransitionWhenLostFace$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -666,7 +662,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableGroundReflection$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -678,7 +674,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableHDRRGBA16F$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -690,7 +686,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableHumanProcessor$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -702,7 +698,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableInstanceDynamicBoneTeleportMode$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -714,7 +710,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableInstanceExpressionBlend$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -726,7 +722,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableInstanceFaceProcessorRotateByHeadCenter$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -738,7 +734,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableInstanceFaceUpMode$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -750,7 +746,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableInstanceFocusEyeToCamera$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -762,7 +758,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableInstanceModelMatToBone$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -774,7 +770,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableInstanceRiggingRetargeterBreathPalm$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -786,7 +782,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableInstanceRotateWithoutAnimationTranslation$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -802,7 +798,7 @@
 
     invoke-direct {v0, p0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$enableInstanceSingleDynamicBone$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Z)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -814,7 +810,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableLowQualityLighting$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -826,7 +822,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableRender$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -838,7 +834,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableRenderCamera$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -850,7 +846,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableRiggingBVHInputProcessor$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -862,7 +858,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableSetAnimationTime$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -874,7 +870,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableShadow$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -886,7 +882,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$enableTrigger$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -2596,137 +2592,109 @@
 .end method
 
 .method public final getInstanceBoundingBoxScreenCoordinateWithOffset(JFFFFFF)[F
-    .locals 9
+    .locals 1
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMAvatarIdMap()Ljava/util/concurrent/ConcurrentHashMap;
 
-    move-result-object v0
+    move-result-object p0
 
     invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
     move-result-object v0
 
-    check-cast v0, Ljava/lang/Integer;
+    invoke-virtual {p0, v0}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    if-eqz v0, :cond_0
+    move-result-object p0
 
-    sget-object v1, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    check-cast p0, Ljava/lang/Integer;
 
-    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+    if-eqz p0, :cond_0
 
-    move-result v2
+    sget-object p1, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
-    move v3, p3
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
 
-    move v4, p4
+    move-result p2
 
-    move v5, p5
+    invoke-virtual/range {p1 .. p8}, Lcom/faceunity/core/support/FUSDKController;->getInstanceBoundingBoxScreenCoordinateWithOffset(IFFFFFF)[F
 
-    move v6, p6
+    move-result-object p0
 
-    move/from16 v7, p7
-
-    move/from16 v8, p8
-
-    invoke-virtual/range {v1 .. v8}, Lcom/faceunity/core/support/FUSDKController;->getInstanceBoundingBoxScreenCoordinateWithOffset(IFFFFFF)[F
-
-    move-result-object v0
-
-    return-object v0
+    return-object p0
 
     :cond_0
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string v1, "getInstanceBoundingBoxScreenCoordinateWithOffset failed,avatarId:"
+    const-string p3, "getInstanceBoundingBoxScreenCoordinateWithOffset failed,avatarId:"
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move-wide v1, p1
+    invoke-virtual {p0, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object p0
 
-    move-result-object v0
+    const-string p1, "KIT_FUAvatarController"
 
-    const-string v1, "KIT_FUAvatarController"
+    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->w(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->w(Ljava/lang/String;Ljava/lang/String;)V
+    const/4 p0, 0x0
 
-    const/4 v0, 0x0
-
-    return-object v0
+    return-object p0
 .end method
 
 .method public final getInstanceBoundingBoxScreenCoordinateWithOffsetNoLimit(JFFFFFF)[F
-    .locals 9
+    .locals 1
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMAvatarIdMap()Ljava/util/concurrent/ConcurrentHashMap;
 
-    move-result-object v0
+    move-result-object p0
 
     invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
     move-result-object v0
 
-    check-cast v0, Ljava/lang/Integer;
+    invoke-virtual {p0, v0}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    if-eqz v0, :cond_0
+    move-result-object p0
 
-    sget-object v1, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    check-cast p0, Ljava/lang/Integer;
 
-    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+    if-eqz p0, :cond_0
 
-    move-result v2
+    sget-object p1, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
-    move v3, p3
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
 
-    move v4, p4
+    move-result p2
 
-    move v5, p5
+    invoke-virtual/range {p1 .. p8}, Lcom/faceunity/core/support/FUSDKController;->getInstanceBoundingBoxScreenCoordinateWithOffsetNoLimit(IFFFFFF)[F
 
-    move v6, p6
+    move-result-object p0
 
-    move/from16 v7, p7
-
-    move/from16 v8, p8
-
-    invoke-virtual/range {v1 .. v8}, Lcom/faceunity/core/support/FUSDKController;->getInstanceBoundingBoxScreenCoordinateWithOffsetNoLimit(IFFFFFF)[F
-
-    move-result-object v0
-
-    return-object v0
+    return-object p0
 
     :cond_0
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string v1, "getInstanceBoundingBoxScreenCoordinateWithOffsetNoLimit failed,avatarId:"
+    const-string p3, "getInstanceBoundingBoxScreenCoordinateWithOffsetNoLimit failed,avatarId:"
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move-wide v1, p1
+    invoke-virtual {p0, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object p0
 
-    move-result-object v0
+    const-string p1, "KIT_FUAvatarController"
 
-    const-string v1, "KIT_FUAvatarController"
+    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->w(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->w(Ljava/lang/String;Ljava/lang/String;)V
+    const/4 p0, 0x0
 
-    const/4 v0, 0x0
-
-    return-object v0
+    return-object p0
 .end method
 
 .method public final getInstanceFaceUpOriginalValue(JLjava/lang/String;)F
@@ -3067,7 +3035,7 @@
 
     invoke-direct {v0, p3, p4, p5}, Lcom/faceunity/core/avatar/control/AvatarController$getInstanceModifyTestResult$1;-><init>(Lcom/faceunity/core/enumeration/FUInstanceBundleOPEnum;Ljava/util/List;Lcom/faceunity/core/listener/OnAvatarModifyListener;)V
 
-    invoke-virtual {p0, p1, p2, p6, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p6, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3132,7 +3100,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$humanProcessorSet3DScene$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3148,7 +3116,7 @@
 
     invoke-direct {v0, p0, p3, p1, p2}, Lcom/faceunity/core/avatar/control/AvatarController$loadSceneItemBundle$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;J)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionAdapter(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionAdapter(JZLCf/l;)V
 
     return-void
 .end method
@@ -3158,7 +3126,7 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/control/AvatarController$pauseCameraAnimation$1;->INSTANCE:Lcom/faceunity/core/avatar/control/AvatarController$pauseCameraAnimation$1;
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3168,7 +3136,7 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/control/AvatarController$pauseInstanceAnimation$1;->INSTANCE:Lcom/faceunity/core/avatar/control/AvatarController$pauseInstanceAnimation$1;
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3184,7 +3152,7 @@
 
     invoke-direct {v0, p0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$playAvatarAnimation$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUAnimationBundleData;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3200,7 +3168,7 @@
 
     invoke-direct {v0, p0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$playCameraAnimation$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUAnimationBundleData;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3224,7 +3192,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$refreshInstanceDynamicBone$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3256,21 +3224,19 @@
 
     invoke-virtual {v6, v0, v1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->setDataTime(J)V
 
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$removeAvatar$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$removeAvatar$1;
 
     move-object v2, p0
 
-    move-object v3, p3
-
     move-wide v4, p1
+
+    move-object v3, p3
 
     move-object v7, p4
 
     invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/avatar/control/AvatarController$removeAvatar$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Ljava/util/List;JLcom/faceunity/core/avatar/entity/FUACompareData;Lcom/faceunity/core/listener/OnExecuteListener;)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionAdapter(JZLzf/l;)V
+    invoke-virtual {v2, v4, v5, p5, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionAdapter(JZLCf/l;)V
 
     return-void
 .end method
@@ -3290,7 +3256,7 @@
 
     invoke-direct {v0, p0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$removeCameraAnimationLogicNode$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3310,7 +3276,7 @@
 
     invoke-direct {v0, p0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$removeInstanceAnimationLogicNode$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3326,7 +3292,7 @@
 
     invoke-direct {v0, p0, p1}, Lcom/faceunity/core/avatar/control/AvatarController$removePreLoadedBundle$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Ljava/lang/String;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(LCf/a;)V
 
     return-void
 .end method
@@ -3342,13 +3308,13 @@
 
     invoke-direct {v0, p0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$removeSceneItemBundle$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
 
 .method public final replaceAvatar$lib_core_release(JLcom/faceunity/core/avatar/entity/FUAAvatarData;Lcom/faceunity/core/avatar/entity/FUAAvatarData;Lcom/faceunity/core/listener/OnExecuteListener;Z)V
-    .locals 9
+    .locals 8
 
     new-instance v6, Lcom/faceunity/core/avatar/entity/FUACompareData;
 
@@ -3360,23 +3326,21 @@
 
     invoke-virtual {v6, v0, v1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->setDataTime(J)V
 
-    new-instance v8, Lcom/faceunity/core/avatar/control/AvatarController$replaceAvatar$1;
-
-    move-object v0, v8
+    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$replaceAvatar$1;
 
     move-object v1, p0
+
+    move-wide v4, p1
 
     move-object v2, p3
 
     move-object v3, p4
 
-    move-wide v4, p1
-
     move-object v7, p5
 
     invoke-direct/range {v0 .. v7}, Lcom/faceunity/core/avatar/control/AvatarController$replaceAvatar$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/avatar/entity/FUAAvatarData;Lcom/faceunity/core/avatar/entity/FUAAvatarData;JLcom/faceunity/core/avatar/entity/FUACompareData;Lcom/faceunity/core/listener/OnExecuteListener;)V
 
-    invoke-virtual {p0, p1, p2, p6, v8}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionAdapter(JZLzf/l;)V
+    invoke-virtual {v1, v4, v5, p6, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionAdapter(JZLCf/l;)V
 
     return-void
 .end method
@@ -3405,21 +3369,19 @@
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$replaceAvatarAnimationData$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$replaceAvatarAnimationData$1;
 
     move-object v2, p0
-
-    move-object v3, p4
 
     move-wide v4, p1
 
     move-object v6, p3
 
+    move-object v3, p4
+
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$replaceAvatarAnimationData$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Ljava/util/List;JLjava/util/List;)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionAdapter(JZLzf/l;)V
+    invoke-virtual {v2, v4, v5, p5, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionAdapter(JZLCf/l;)V
 
     return-void
 .end method
@@ -3452,45 +3414,41 @@
 
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$replaceAvatarBundleData$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$replaceAvatarBundleData$1;
 
     move-object v2, p0
-
-    move-object v3, p4
 
     move-wide v4, p1
 
     move-object v6, p3
 
+    move-object v3, p4
+
     move-object v7, p5
 
     invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/avatar/control/AvatarController$replaceAvatarBundleData$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Ljava/util/List;JLjava/util/List;[I)V
 
-    invoke-virtual {p0, p1, p2, p6, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionAdapter(JZLzf/l;)V
+    invoke-virtual {v2, v4, v5, p6, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionAdapter(JZLCf/l;)V
 
     return-void
 .end method
 
 .method public final replaceCameraAnimationData(JLcom/faceunity/core/entity/FUAnimationBundleData;Lcom/faceunity/core/entity/FUAnimationBundleData;Z)V
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/faceunity/core/avatar/control/AvatarController$replaceCameraAnimationData$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$replaceCameraAnimationData$1;
 
     move-object v1, p0
-
-    move-object v2, p4
 
     move-wide v3, p1
 
     move-object v5, p3
 
+    move-object v2, p4
+
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/avatar/control/AvatarController$replaceCameraAnimationData$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUAnimationBundleData;JLcom/faceunity/core/entity/FUAnimationBundleData;)V
 
-    invoke-virtual {p0, p1, p2, p5, v6}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionAdapter(JZLzf/l;)V
+    invoke-virtual {v1, v3, v4, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionAdapter(JZLCf/l;)V
 
     return-void
 .end method
@@ -3506,21 +3464,19 @@
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$replaceSceneItemBundle$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$replaceSceneItemBundle$1;
 
     move-object v2, p0
-
-    move-object v3, p4
 
     move-wide v4, p1
 
     move-object v6, p3
 
+    move-object v3, p4
+
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$replaceSceneItemBundle$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;JLcom/faceunity/core/entity/FUBundleData;)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionAdapter(JZLzf/l;)V
+    invoke-virtual {v2, v4, v5, p5, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionAdapter(JZLCf/l;)V
 
     return-void
 .end method
@@ -3530,7 +3486,7 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/control/AvatarController$resetAnimationTime$1;->INSTANCE:Lcom/faceunity/core/avatar/control/AvatarController$resetAnimationTime$1;
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3540,7 +3496,7 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/control/AvatarController$resetCameraAnimation$1;->INSTANCE:Lcom/faceunity/core/avatar/control/AvatarController$resetCameraAnimation$1;
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3550,7 +3506,7 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/control/AvatarController$resetInstanceAnimation$1;->INSTANCE:Lcom/faceunity/core/avatar/control/AvatarController$resetInstanceAnimation$1;
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3562,7 +3518,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$resetInstanceDynamicBone$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3574,7 +3530,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setAnimationDeltaTime$1;-><init>(F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3590,7 +3546,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setBackgroundColor$1;-><init>(Lcom/faceunity/core/entity/FUColorRGBData;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3643,7 +3599,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationGraphAndLogic$1;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3660,7 +3616,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationGraphParam$3;-><init>(Ljava/lang/String;F)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3677,7 +3633,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationGraphParam$2;-><init>(Ljava/lang/String;I)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3698,7 +3654,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationGraphParam$5;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3715,7 +3671,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationGraphParam$4;-><init>(Ljava/lang/String;Z)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3741,7 +3697,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationGraphParam$1;-><init>(Ljava/util/HashMap;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3762,9 +3718,7 @@
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationLogicNodeParam$2;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationLogicNodeParam$2;
 
     move-object v2, p0
 
@@ -3778,7 +3732,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationLogicNodeParam$2;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;Ljava/lang/String;F)V
 
-    invoke-virtual {p0, p1, p2, p7, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {v2, p1, p2, p7, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3799,9 +3753,7 @@
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationLogicNodeParam$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationLogicNodeParam$1;
 
     move-object v2, p0
 
@@ -3815,7 +3767,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationLogicNodeParam$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;Ljava/lang/String;I)V
 
-    invoke-virtual {p0, p1, p2, p7, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {v2, p1, p2, p7, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3840,9 +3792,7 @@
     invoke-static {p6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationLogicNodeParam$4;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationLogicNodeParam$4;
 
     move-object v2, p0
 
@@ -3856,7 +3806,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationLogicNodeParam$4;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0, p1, p2, p7, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {v2, p1, p2, p7, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3877,9 +3827,7 @@
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 3
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationLogicNodeParam$3;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationLogicNodeParam$3;
 
     move-object v2, p0
 
@@ -3893,7 +3841,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$setCameraAnimationLogicNodeParam$3;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;Ljava/lang/String;Z)V
 
-    invoke-virtual {p0, p1, p2, p7, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {v2, p1, p2, p7, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3903,7 +3851,7 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/control/AvatarController$setCurrentScene$1;->INSTANCE:Lcom/faceunity/core/avatar/control/AvatarController$setCurrentScene$1;
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3919,7 +3867,7 @@
 
     invoke-direct {v0, p0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setCustomTexture$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUSceneCustomTextureBundleData;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3931,7 +3879,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setGroundReflectionHeight$1;-><init>(F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3943,7 +3891,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setGroundReflectionParameters$1;-><init>(FF)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3963,7 +3911,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationGraphAndLogic$1;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3980,7 +3928,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationGraphParam$2;-><init>(Ljava/lang/String;F)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -3997,7 +3945,7 @@
 
     invoke-direct {v0, p0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationGraphParam$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Ljava/lang/String;I)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4018,7 +3966,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationGraphParam$4;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4035,7 +3983,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationGraphParam$3;-><init>(Ljava/lang/String;Z)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4061,7 +4009,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationGraphParam$5;-><init>(Ljava/util/HashMap;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4082,9 +4030,7 @@
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationLogicNodeParam$2;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationLogicNodeParam$2;
 
     move-object v2, p0
 
@@ -4098,7 +4044,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationLogicNodeParam$2;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;Ljava/lang/String;F)V
 
-    invoke-virtual {p0, p1, p2, p7, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {v2, p1, p2, p7, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4119,9 +4065,7 @@
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationLogicNodeParam$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationLogicNodeParam$1;
 
     move-object v2, p0
 
@@ -4135,7 +4079,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationLogicNodeParam$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;Ljava/lang/String;I)V
 
-    invoke-virtual {p0, p1, p2, p7, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {v2, p1, p2, p7, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4160,9 +4104,7 @@
     invoke-static {p6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationLogicNodeParam$4;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationLogicNodeParam$4;
 
     move-object v2, p0
 
@@ -4176,7 +4118,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationLogicNodeParam$4;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0, p1, p2, p7, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {v2, p1, p2, p7, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4197,9 +4139,7 @@
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 3
-    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationLogicNodeParam$3;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationLogicNodeParam$3;
 
     move-object v2, p0
 
@@ -4213,7 +4153,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationLogicNodeParam$3;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;Ljava/lang/String;Z)V
 
-    invoke-virtual {p0, p1, p2, p7, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {v2, p1, p2, p7, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4229,7 +4169,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceBlendExpression$1;-><init>([F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4245,7 +4185,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceBodyInvisibleList$1;-><init>([I)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4265,7 +4205,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceColor$1;-><init>(Ljava/lang/String;Lcom/faceunity/core/entity/FUColorRGBData;)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4281,7 +4221,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceColorIntensity$1;-><init>(Ljava/lang/String;F)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4297,7 +4237,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceDeformation$1;-><init>(Ljava/lang/String;F)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4309,17 +4249,15 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceDelatTranslationFromDeltaScreenCoord$1;-><init>(FF)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
 
 .method public final setInstanceDelatTranslationFromDeltaScreenCoordWithLimit(JFFFFFFZ)V
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceDelatTranslationFromDeltaScreenCoordWithLimit$1;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceDelatTranslationFromDeltaScreenCoordWithLimit$1;
 
     move v1, p3
 
@@ -4331,17 +4269,13 @@
 
     move v5, p7
 
-    move/from16 v6, p8
+    move v6, p8
 
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceDelatTranslationFromDeltaScreenCoordWithLimit$1;-><init>(FFFFFF)V
 
-    move-object v0, p0
+    move/from16 p3, p9
 
-    move-wide v1, p1
-
-    move/from16 v3, p9
-
-    invoke-virtual {p0, p1, p2, v3, v7}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4353,7 +4287,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceEnableHumanAnimDriver$1;-><init>(Z)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4369,7 +4303,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceExpressionWeight0$1;-><init>([F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4385,17 +4319,15 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceExpressionWeight1$1;-><init>([F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
 
 .method public final setInstanceEyeRotationRange(JFFFFFFZ)V
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceEyeRotationRange$1;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceEyeRotationRange$1;
 
     move v1, p3
 
@@ -4407,17 +4339,13 @@
 
     move v5, p7
 
-    move/from16 v6, p8
+    move v6, p8
 
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceEyeRotationRange$1;-><init>(FFFFFF)V
 
-    move-object v0, p0
+    move/from16 p3, p9
 
-    move-wide v1, p1
-
-    move/from16 v3, p9
-
-    invoke-virtual {p0, p1, p2, v3, v7}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4437,7 +4365,7 @@
 
     invoke-direct {v0, p0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceFaceBeautyColor$1;-><init>(Lcom/faceunity/core/avatar/control/AvatarController;Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/entity/FUColorRGBData;)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4449,7 +4377,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceFaceProcessorFaceId$1;-><init>(I)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4465,7 +4393,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceFaceProcessorOuterResultPtr$1;-><init>([F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4481,7 +4409,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceFaceProcessorType$1;-><init>(Lcom/faceunity/core/enumeration/FUAIFaceProcessorTypeEnum;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4497,7 +4425,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceFacePup$1;-><init>(Ljava/lang/String;F)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4509,7 +4437,7 @@
 
     invoke-direct {v0, p3, p4, p5}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceFocusEyeToCameraParams$1;-><init>(FFF)V
 
-    invoke-virtual {p0, p1, p2, p6, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p6, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4521,7 +4449,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceHeadRotationZRange$1;-><init>(FF)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4533,7 +4461,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceHumanProcessorFaceProcessorRotationWeight$1;-><init>(F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4549,7 +4477,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceHumanProcessorType$1;-><init>(Lcom/faceunity/core/enumeration/FUAIHumanProcessorTypeEnum;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4565,7 +4493,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceRiggingRetargeterAvatarFixModeTransScale$1;-><init>(Lcom/faceunity/core/entity/FUAvatarFixModeTransScale;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4581,7 +4509,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceRiggingRetargeterAvatarFollowMode$1;-><init>(Lcom/faceunity/core/enumeration/FUAIHumanAvatarFollowModeEnum;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4593,7 +4521,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceRotDelta$1;-><init>(F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4605,7 +4533,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceScaleDelta$1;-><init>(F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4617,7 +4545,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceShadowPCFLevel$1;-><init>(I)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4629,7 +4557,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTargetAngle$1;-><init>(F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4641,7 +4569,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTargetAngleGradually$1;-><init>(FI)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4657,7 +4585,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTargetPosition$1;-><init>(Lcom/faceunity/core/entity/FUCoordinate3DData;)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4673,23 +4601,21 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTargetPositionGradually$1;-><init>(Lcom/faceunity/core/entity/FUCoordinate3DData;I)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
 
 .method public final setInstanceTargetPositionRange(IFFFFFF)I
-    .locals 11
+    .locals 9
 
     .line 2
     invoke-static/range {p1 .. p7}, Lcom/faceunity/wrapper/faceunity;->fuSetInstanceTargetPositionRange(IFFFFFF)I
 
-    move-result v9
+    move-result v8
 
     .line 3
-    new-instance v10, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTargetPositionRange$2;
-
-    move-object v0, v10
+    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTargetPositionRange$2;
 
     move v1, p1
 
@@ -4699,30 +4625,26 @@
 
     move v4, p4
 
-    move/from16 v5, p5
+    move v5, p5
 
-    move/from16 v6, p6
+    move v6, p6
 
     move/from16 v7, p7
 
-    move v8, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTargetPositionRange$2;-><init>(IFFFFFFI)V
 
-    const-string v0, "KIT_FUAvatarController"
+    const-string p0, "KIT_FUAvatarController"
 
-    invoke-static {v0, v10}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return v9
+    return v8
 .end method
 
 .method public final setInstanceTargetPositionRange(JFFFFFFZ)V
-    .locals 8
+    .locals 7
 
     .line 1
-    new-instance v7, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTargetPositionRange$1;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTargetPositionRange$1;
 
     move v1, p3
 
@@ -4734,17 +4656,13 @@
 
     move v5, p7
 
-    move/from16 v6, p8
+    move v6, p8
 
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTargetPositionRange$1;-><init>(FFFFFF)V
 
-    move-object v0, p0
+    move/from16 p3, p9
 
-    move-wide v1, p1
-
-    move/from16 v3, p9
-
-    invoke-virtual {p0, p1, p2, v3, v7}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4756,17 +4674,15 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTranslateDelta$1;-><init>(F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
 
 .method public final setInstanceTranslationZWithLimit(JFFFFFZ)V
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTranslationZWithLimit$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTranslationZWithLimit$1;
 
     move v1, p3
 
@@ -4780,7 +4696,7 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceTranslationZWithLimit$1;-><init>(FFFFF)V
 
-    invoke-virtual {p0, p1, p2, p8, v6}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p8, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4796,7 +4712,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceUVAnimArray$1;-><init>([I)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4808,7 +4724,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setProjectionMatrixFov$1;-><init>(F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4820,7 +4736,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setProjectionMatrixOrthoSize$1;-><init>(F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4832,7 +4748,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setProjectionMatrixZfar$1;-><init>(F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4844,7 +4760,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setProjectionMatrixZnear$1;-><init>(F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4864,7 +4780,7 @@
 
     invoke-direct {v0, p3, p4}, Lcom/faceunity/core/avatar/control/AvatarController$setRiggingBVHInputProcessorConfig$1;-><init>([B[B)V
 
-    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p5, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4880,7 +4796,7 @@
 
     invoke-direct {v0, p3}, Lcom/faceunity/core/avatar/control/AvatarController$setRiggingBVHInputProcessorMotionFrame$1;-><init>([F)V
 
-    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4890,7 +4806,7 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/control/AvatarController$startCameraAnimation$1;->INSTANCE:Lcom/faceunity/core/avatar/control/AvatarController$startCameraAnimation$1;
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4900,7 +4816,7 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/control/AvatarController$startInstanceAnimation$1;->INSTANCE:Lcom/faceunity/core/avatar/control/AvatarController$startInstanceAnimation$1;
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method
@@ -4910,7 +4826,7 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/control/AvatarController$stopInstanceAnimation$1;->INSTANCE:Lcom/faceunity/core/avatar/control/AvatarController$stopInstanceAnimation$1;
 
-    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 .end method

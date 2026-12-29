@@ -151,9 +151,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p0, p1, p2}, Lcom/google/common/collect/Maps$AbstractFilteredMap;->apply(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v0

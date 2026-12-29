@@ -1,19 +1,24 @@
-.class public final LQ8/a;
+.class public abstract LQ8/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LQ8/a$a;,
+        LQ8/a$b;,
+        LQ8/a$c;,
+        LQ8/a$d;
+    }
+.end annotation
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>()V
+    .locals 0
 
-    sget-object v0, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->DEFAULT:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
-
-    sput-object v0, LQ8/a;->a:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method

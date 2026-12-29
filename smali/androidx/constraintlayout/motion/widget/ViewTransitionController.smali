@@ -85,7 +85,7 @@
 .end method
 
 .method private listenForSharedVariable(Landroidx/constraintlayout/motion/widget/ViewTransition;Z)V
-    .locals 9
+    .locals 8
 
     invoke-virtual {p1}, Landroidx/constraintlayout/motion/widget/ViewTransition;->getSharedValueID()I
 
@@ -103,9 +103,7 @@
 
     move-result v7
 
-    new-instance v8, Landroidx/constraintlayout/motion/widget/ViewTransitionController$1;
-
-    move-object v0, v8
+    new-instance v0, Landroidx/constraintlayout/motion/widget/ViewTransitionController$1;
 
     move-object v1, p0
 
@@ -115,7 +113,7 @@
 
     invoke-direct/range {v0 .. v5}, Landroidx/constraintlayout/motion/widget/ViewTransitionController$1;-><init>(Landroidx/constraintlayout/motion/widget/ViewTransitionController;Landroidx/constraintlayout/motion/widget/ViewTransition;IZI)V
 
-    invoke-virtual {v6, v7, v8}, Landroidx/constraintlayout/widget/SharedValues;->addListener(ILandroidx/constraintlayout/widget/SharedValues$SharedValuesListener;)V
+    invoke-virtual {v6, v7, v0}, Landroidx/constraintlayout/widget/SharedValues;->addListener(ILandroidx/constraintlayout/widget/SharedValues$SharedValuesListener;)V
 
     return-void
 .end method
@@ -184,31 +182,30 @@
     :cond_1
     iget-object v3, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
 
-    move-object v1, p1
-
     move-object v2, p0
+
+    move-object v1, p1
 
     move-object v6, p2
 
     invoke-virtual/range {v1 .. v6}, Landroidx/constraintlayout/motion/widget/ViewTransition;->applyTransition(Landroidx/constraintlayout/motion/widget/ViewTransitionController;Landroidx/constraintlayout/motion/widget/MotionLayout;ILandroidx/constraintlayout/widget/ConstraintSet;[Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
+
+    :cond_2
+    move-object v2, p0
+
+    move-object v1, p1
+
+    move-object v6, p2
 
     .line 8
-    :cond_2
-    iget-object v3, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
+    iget-object v3, v2, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
 
     const/4 v5, 0x0
 
-    move-object v1, p1
-
-    move-object v2, p0
-
-    move-object v6, p2
-
     invoke-virtual/range {v1 .. v6}, Landroidx/constraintlayout/motion/widget/ViewTransition;->applyTransition(Landroidx/constraintlayout/motion/widget/ViewTransitionController;Landroidx/constraintlayout/motion/widget/MotionLayout;ILandroidx/constraintlayout/widget/ConstraintSet;[Landroid/view/View;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -237,7 +234,7 @@
 
     invoke-direct {p0, p1, v0}, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->listenForSharedVariable(Landroidx/constraintlayout/motion/widget/ViewTransition;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroidx/constraintlayout/motion/widget/ViewTransition;->getStateTransition()I
@@ -253,7 +250,6 @@
     invoke-direct {p0, p1, v0}, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->listenForSharedVariable(Landroidx/constraintlayout/motion/widget/ViewTransition;Z)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -285,7 +281,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
@@ -333,6 +329,7 @@
     iput-object v0, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->animations:Ljava/util/ArrayList;
 
     :cond_2
+    :goto_1
     return-void
 .end method
 
@@ -521,68 +518,68 @@
 .end method
 
 .method public touchEvent(Landroid/view/MotionEvent;)V
-    .locals 14
+    .locals 11
 
     iget-object v0, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
 
     invoke-virtual {v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->getCurrentState()I
 
-    move-result v0
+    move-result v4
 
-    const/4 v1, -0x1
+    const/4 v0, -0x1
 
-    if-ne v0, v1, :cond_0
+    if-ne v4, v0, :cond_0
 
-    return-void
+    goto/16 :goto_5
 
     :cond_0
-    iget-object v1, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mRelatedViews:Ljava/util/HashSet;
+    iget-object v0, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mRelatedViews:Ljava/util/HashSet;
 
-    if-nez v1, :cond_3
+    if-nez v0, :cond_3
 
-    new-instance v1, Ljava/util/HashSet;
+    new-instance v0, Ljava/util/HashSet;
 
-    invoke-direct {v1}, Ljava/util/HashSet;-><init>()V
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
 
-    iput-object v1, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mRelatedViews:Ljava/util/HashSet;
+    iput-object v0, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mRelatedViews:Ljava/util/HashSet;
 
-    iget-object v1, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->viewTransitions:Ljava/util/ArrayList;
+    iget-object v0, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->viewTransitions:Ljava/util/ArrayList;
 
-    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v0
+
+    :cond_1
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
 
-    :cond_1
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+    check-cast v1, Landroidx/constraintlayout/motion/widget/ViewTransition;
+
+    iget-object v2, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
+
+    invoke-virtual {v2}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v2
 
-    if-eqz v2, :cond_3
-
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Landroidx/constraintlayout/motion/widget/ViewTransition;
-
-    iget-object v3, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
-
-    invoke-virtual {v3}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v3
-
-    const/4 v4, 0x0
+    const/4 v3, 0x0
 
     :goto_0
-    if-ge v4, v3, :cond_1
+    if-ge v3, v2, :cond_1
 
     iget-object v5, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
 
-    invoke-virtual {v5, v4}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {v5, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v5
 
-    invoke-virtual {v2, v5}, Landroidx/constraintlayout/motion/widget/ViewTransition;->matchesView(Landroid/view/View;)Z
+    invoke-virtual {v1, v5}, Landroidx/constraintlayout/motion/widget/ViewTransition;->matchesView(Landroid/view/View;)Z
 
     move-result v6
 
@@ -595,22 +592,22 @@
     invoke-virtual {v6, v5}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     :cond_2
-    add-int/lit8 v4, v4, 0x1
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
     :cond_3
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
 
-    move-result v7
+    move-result v0
 
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
 
-    move-result v8
+    move-result v7
 
-    new-instance v9, Landroid/graphics/Rect;
+    new-instance v8, Landroid/graphics/Rect;
 
-    invoke-direct {v9}, Landroid/graphics/Rect;-><init>()V
+    invoke-direct {v8}, Landroid/graphics/Rect;-><init>()V
 
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
 
@@ -645,7 +642,7 @@
 
     check-cast v2, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;
 
-    invoke-virtual {v2, p1, v7, v8}, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;->reactTo(IFF)V
+    invoke-virtual {v2, p1, v0, v7}, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;->reactTo(IFF)V
 
     goto :goto_1
 
@@ -656,103 +653,109 @@
 
     if-eq p1, v1, :cond_5
 
-    goto :goto_3
+    goto :goto_5
 
     :cond_5
     iget-object v1, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
 
-    invoke-virtual {v1, v0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->getConstraintSet(I)Landroidx/constraintlayout/widget/ConstraintSet;
+    invoke-virtual {v1, v4}, Landroidx/constraintlayout/motion/widget/MotionLayout;->getConstraintSet(I)Landroidx/constraintlayout/widget/ConstraintSet;
 
-    move-result-object v10
+    move-result-object v5
 
     iget-object v1, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->viewTransitions:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    move-result-object v11
+    move-result-object v9
 
-    :cond_6
-    invoke-interface {v11}, Ljava/util/Iterator;->hasNext()Z
+    :goto_2
+    invoke-interface {v9}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v1
 
     if-eqz v1, :cond_9
 
-    invoke-interface {v11}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v9}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v1
 
-    move-object v12, v1
+    check-cast v1, Landroidx/constraintlayout/motion/widget/ViewTransition;
 
-    check-cast v12, Landroidx/constraintlayout/motion/widget/ViewTransition;
-
-    invoke-virtual {v12, p1}, Landroidx/constraintlayout/motion/widget/ViewTransition;->supports(I)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_6
-
-    iget-object v1, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mRelatedViews:Ljava/util/HashSet;
-
-    invoke-virtual {v1}, Ljava/util/HashSet;->iterator()Ljava/util/Iterator;
-
-    move-result-object v13
-
-    :cond_7
-    :goto_2
-    invoke-interface {v13}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_6
-
-    invoke-interface {v13}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/view/View;
-
-    invoke-virtual {v12, v1}, Landroidx/constraintlayout/motion/widget/ViewTransition;->matchesView(Landroid/view/View;)Z
+    invoke-virtual {v1, p1}, Landroidx/constraintlayout/motion/widget/ViewTransition;->supports(I)Z
 
     move-result v2
 
-    if-nez v2, :cond_8
+    if-eqz v2, :cond_8
 
-    goto :goto_2
+    iget-object v2, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mRelatedViews:Ljava/util/HashSet;
 
-    :cond_8
-    invoke-virtual {v1, v9}, Landroid/view/View;->getHitRect(Landroid/graphics/Rect;)V
+    invoke-virtual {v2}, Ljava/util/HashSet;->iterator()Ljava/util/Iterator;
 
-    float-to-int v2, v7
+    move-result-object v10
 
-    float-to-int v3, v8
-
-    invoke-virtual {v9, v2, v3}, Landroid/graphics/Rect;->contains(II)Z
+    :goto_3
+    invoke-interface {v10}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v2
 
-    if-eqz v2, :cond_7
+    if-eqz v2, :cond_8
+
+    invoke-interface {v10}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/view/View;
+
+    invoke-virtual {v1, v2}, Landroidx/constraintlayout/motion/widget/ViewTransition;->matchesView(Landroid/view/View;)Z
+
+    move-result v3
+
+    if-nez v3, :cond_6
+
+    goto :goto_3
+
+    :cond_6
+    invoke-virtual {v2, v8}, Landroid/view/View;->getHitRect(Landroid/graphics/Rect;)V
+
+    float-to-int v3, v0
+
+    float-to-int v6, v7
+
+    invoke-virtual {v8, v3, v6}, Landroid/graphics/Rect;->contains(II)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_7
 
     iget-object v3, p0, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
 
-    filled-new-array {v1}, [Landroid/view/View;
+    filled-new-array {v2}, [Landroid/view/View;
 
     move-result-object v6
 
-    move-object v1, v12
-
     move-object v2, p0
 
-    move v4, v0
-
-    move-object v5, v10
-
     invoke-virtual/range {v1 .. v6}, Landroidx/constraintlayout/motion/widget/ViewTransition;->applyTransition(Landroidx/constraintlayout/motion/widget/ViewTransitionController;Landroidx/constraintlayout/motion/widget/MotionLayout;ILandroidx/constraintlayout/widget/ConstraintSet;[Landroid/view/View;)V
+
+    goto :goto_4
+
+    :cond_7
+    move-object v2, p0
+
+    :goto_4
+    move-object p0, v2
+
+    goto :goto_3
+
+    :cond_8
+    move-object v2, p0
+
+    move-object p0, v2
 
     goto :goto_2
 
     :cond_9
-    :goto_3
+    :goto_5
     return-void
 .end method
 

@@ -173,7 +173,9 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
@@ -216,7 +218,7 @@
 
     invoke-interface {p2, p1}, Lcom/bumptech/glide/load/data/DataFetcher$DataCallback;->onLoadFailed(Ljava/lang/Exception;)V
 
-    goto :goto_3
+    return-void
 
     :cond_2
     new-instance p0, Ljava/io/File;
@@ -225,6 +227,5 @@
 
     invoke-interface {p2, p0}, Lcom/bumptech/glide/load/data/DataFetcher$DataCallback;->onDataReady(Ljava/lang/Object;)V
 
-    :goto_3
     return-void
 .end method

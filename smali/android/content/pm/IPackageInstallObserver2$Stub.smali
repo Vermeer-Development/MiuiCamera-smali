@@ -109,15 +109,20 @@
     :cond_0
     const v2, 0x5f4e5446
 
-    if-eq p1, v2, :cond_5
+    if-ne p1, v2, :cond_1
 
+    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    return v1
+
+    :cond_1
     const/4 v0, 0x0
 
-    if-eq p1, v1, :cond_3
+    if-eq p1, v1, :cond_4
 
     const/4 v2, 0x2
 
-    if-eq p1, v2, :cond_1
+    if-eq p1, v2, :cond_2
 
     invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
@@ -125,7 +130,7 @@
 
     return p0
 
-    :cond_1
+    :cond_2
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object p1
@@ -144,42 +149,36 @@
 
     move-result v3
 
-    if-eqz v3, :cond_2
+    if-eqz v3, :cond_3
 
     invoke-interface {v2, p2}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
 
     move-result-object v0
 
-    :cond_2
+    :cond_3
     check-cast v0, Landroid/os/Bundle;
 
     invoke-interface {p0, p1, p3, p4, v0}, Landroid/content/pm/IPackageInstallObserver2;->onPackageInstalled(Ljava/lang/String;ILjava/lang/String;Landroid/os/Bundle;)V
 
-    goto :goto_0
+    return v1
 
-    :cond_3
+    :cond_4
     sget-object p1, Landroid/content/Intent;->CREATOR:Landroid/os/Parcelable$Creator;
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result p3
 
-    if-eqz p3, :cond_4
+    if-eqz p3, :cond_5
 
     invoke-interface {p1, p2}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
 
     move-result-object v0
 
-    :cond_4
+    :cond_5
     check-cast v0, Landroid/content/Intent;
 
     invoke-interface {p0, v0}, Landroid/content/pm/IPackageInstallObserver2;->onUserActionRequired(Landroid/content/Intent;)V
-
-    :goto_0
-    return v1
-
-    :cond_5
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
     return v1
 .end method

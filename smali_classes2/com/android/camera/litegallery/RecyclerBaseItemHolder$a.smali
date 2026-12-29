@@ -30,9 +30,9 @@
 
     if-ne p2, v0, :cond_0
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_0
 

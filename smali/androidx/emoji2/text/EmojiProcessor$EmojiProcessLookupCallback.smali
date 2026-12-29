@@ -95,7 +95,9 @@
     :cond_0
     if-gt p3, p1, :cond_1
 
-    const/4 p4, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return p4

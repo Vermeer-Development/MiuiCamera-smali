@@ -33,7 +33,7 @@
         "windowBackend",
         "Landroidx/window/layout/WindowInfoTrackerDecorator;",
         "overridingDecorator",
-        "Lkf/A;",
+        "Lnf/x;",
         "overrideDecorator",
         "(Landroidx/window/layout/WindowInfoTrackerDecorator;)V",
         "reset",
@@ -81,11 +81,11 @@
 
     const-class v1, Landroidx/window/layout/WindowInfoTracker;
 
-    invoke-virtual {v0, v1}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v0, v1}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v0
 
-    invoke-interface {v0}, LGf/d;->getSimpleName()Ljava/lang/String;
+    invoke-interface {v0}, LJf/d;->getSimpleName()Ljava/lang/String;
 
     move-result-object v0
 
@@ -142,7 +142,7 @@
         }
     .end annotation
 
-    const-string p0, "overridingDecorator"
+    const-string/jumbo p0, "overridingDecorator"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

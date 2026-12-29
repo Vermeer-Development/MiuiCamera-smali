@@ -77,7 +77,7 @@
 .method public constructor <init>(Lokhttp3/internal/tls/TrustRootIndex;)V
     .locals 1
 
-    const-string/jumbo v0, "trustRootIndex"
+    const-string v0, "trustRootIndex"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -119,7 +119,9 @@
     :try_end_0
     .catch Ljava/security/GeneralSecurityException; {:try_start_0 .. :try_end_0} :catch_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :catch_0
     return v0
@@ -233,7 +235,7 @@
 
     if-eqz v1, :cond_2
 
-    return-object p1
+    goto :goto_1
 
     :cond_2
     move v1, v3
@@ -288,6 +290,7 @@
     :cond_6
     if-eqz v1, :cond_7
 
+    :goto_1
     return-object p1
 
     :cond_7
@@ -324,7 +327,7 @@
 
     if-ne p1, p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     instance-of v1, p1, Lokhttp3/internal/tls/BasicCertificateChainCleaner;
@@ -343,13 +346,12 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public hashCode()I

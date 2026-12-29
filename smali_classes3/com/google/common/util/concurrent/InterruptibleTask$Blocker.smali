@@ -78,6 +78,18 @@
 
 
 # virtual methods
+.method public getOwner()Ljava/lang/Thread;
+    .locals 0
+    .annotation build Lcom/google/common/annotations/VisibleForTesting;
+    .end annotation
+
+    invoke-virtual {p0}, Ljava/util/concurrent/locks/AbstractOwnableSynchronizer;->getExclusiveOwnerThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method public run()V
     .locals 0
 

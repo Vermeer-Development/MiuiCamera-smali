@@ -65,7 +65,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     :try_start_0
@@ -74,6 +74,7 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     :catch_0
+    :goto_0
     return-void
 .end method
 

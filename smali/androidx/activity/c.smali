@@ -28,7 +28,7 @@
 
     iget-object p0, p0, Landroidx/activity/c;->a:Landroidx/activity/ComponentActivity;
 
-    invoke-static {p0}, Landroidx/activity/ComponentActivity;->Si(Landroidx/activity/ComponentActivity;)Landroid/os/Bundle;
+    invoke-static {p0}, Landroidx/activity/ComponentActivity;->Ti(Landroidx/activity/ComponentActivity;)Landroid/os/Bundle;
 
     move-result-object p0
 

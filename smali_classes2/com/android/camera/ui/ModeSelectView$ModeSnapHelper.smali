@@ -72,7 +72,7 @@
 
     aput p0, v0, p1
 
-    goto :goto_2
+    return-object v0
 
     :cond_1
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
@@ -92,6 +92,5 @@
     aput p0, v0, p1
 
     :cond_3
-    :goto_2
     return-object v0
 .end method

@@ -138,7 +138,7 @@
     :cond_4
     if-nez v1, :cond_5
 
-    move v0, v4
+    return v4
 
     :cond_5
     return v0
@@ -186,7 +186,7 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p0}, LQg/p;->g0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {p0}, LTg/p;->V(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object p0
 

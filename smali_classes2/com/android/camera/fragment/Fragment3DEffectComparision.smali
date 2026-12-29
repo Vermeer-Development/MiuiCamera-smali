@@ -43,7 +43,7 @@
     return-void
 .end method
 
-.method public static J9(Landroid/view/View;)V
+.method public static V9(Landroid/view/View;)V
     .locals 5
 
     invoke-virtual {p0}, Landroid/view/View;->isShown()Z
@@ -126,7 +126,7 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setTouchDelegate(Landroid/view/TouchDelegate;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
@@ -150,7 +150,6 @@
     invoke-virtual {p0, v0}, Landroid/view/View;->setTouchDelegate(Landroid/view/TouchDelegate;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -224,7 +223,7 @@
 
     if-eqz p1, :cond_1
 
-    return-void
+    goto/16 :goto_0
 
     :cond_1
     iget-object p1, p0, Lcom/android/camera/fragment/Fragment3DEffectComparision;->h:Landroid/media/MediaPlayer;
@@ -298,7 +297,7 @@
 
     invoke-virtual {p0, v7}, Landroid/widget/TextView;->setSelected(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object p1, p0, Lcom/android/camera/fragment/Fragment3DEffectComparision;->h:Landroid/media/MediaPlayer;
@@ -311,7 +310,7 @@
 
     if-eqz p1, :cond_4
 
-    return-void
+    goto :goto_0
 
     :cond_4
     iget-object p1, p0, Lcom/android/camera/fragment/Fragment3DEffectComparision;->g:Landroid/media/MediaPlayer;
@@ -385,7 +384,7 @@
 
     invoke-virtual {p0, v1}, Landroid/widget/TextView;->setSelected(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_6
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
@@ -538,7 +537,7 @@
 
     iget-object p2, p0, Lcom/android/camera/fragment/Fragment3DEffectComparision;->f:Lcom/android/camera/ui/ColorImageView;
 
-    invoke-static {p2}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {p2}, LO/h;->n(Landroid/view/View;)V
 
     iget-object p2, p0, Lcom/android/camera/fragment/Fragment3DEffectComparision;->d:Landroid/widget/TextView;
 
@@ -559,7 +558,7 @@
 
     aget-object v1, v3, p2
 
-    invoke-static {v1}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {v1}, LO/h;->n(Landroid/view/View;)V
 
     add-int/2addr p2, p3
 

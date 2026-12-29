@@ -6,10 +6,6 @@
 # direct methods
 .method public static zza(Ljava/lang/Object;)I
     .locals 4
-    .param p0    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-nez p0, :cond_0
 

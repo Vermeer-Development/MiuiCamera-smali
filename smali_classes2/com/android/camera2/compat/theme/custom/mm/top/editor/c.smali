@@ -3,90 +3,48 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/l;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic b:I
+
+.field public final synthetic c:Lkotlin/jvm/internal/z;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(IILkotlin/jvm/internal/z;)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;->a:I
-
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;->b:Ljava/lang/Object;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;->a:I
+
+    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;->b:I
+
+    iput-object p3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;->c:Lkotlin/jvm/internal/z;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 2
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;->a:I
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;->c:Lkotlin/jvm/internal/z;
 
-    packed-switch v0, :pswitch_data_0
+    check-cast p1, Ld0/w;
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;->b:Ljava/lang/Object;
+    iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;->a:I
 
-    check-cast p0, Lcom/xiaomi/camera/upgrade/fragment/UpdateDialogFragment;
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;->b:I
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
-
-    move-result-object p0
-
-    const-string v0, "requireContext(...)"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "com.android.camera.upgrade_preferences"
-
-    const/4 v1, 0x0
-
-    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
-    move-result-object p0
-
-    const-string v0, "getSharedPreferences(...)"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    return-object p0
-
-    :pswitch_0
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/google/firebase/sessions/ProcessDataManagerImpl;
-
-    invoke-static {p0}, Lcom/google/firebase/sessions/ProcessDataManagerImpl;->b(Lcom/google/firebase/sessions/ProcessDataManagerImpl;)Ljava/lang/String;
+    invoke-static {v1, p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorHelperKt;->e(IILkotlin/jvm/internal/z;Ld0/w;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
-
-    :pswitch_1
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/c;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;
-
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;->b(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$TopEditorItemTouchHelperCallback;)Lkf/A;
-
-    move-result-object p0
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

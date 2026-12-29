@@ -77,11 +77,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/MediaItem$ClippingConfiguration;->UNSET:Lcom/google/android/exoplayer2/MediaItem$ClippingConfiguration;
 
-    new-instance v0, LE5/a;
+    new-instance v0, LM4/w;
 
-    const/16 v1, 0x8
+    const/16 v1, 0xc
 
-    invoke-direct {v0, v1}, LE5/a;-><init>(I)V
+    invoke-direct {v0, v1}, LM4/w;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/MediaItem$ClippingConfiguration;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -324,13 +324,10 @@
 
     if-ne p0, p1, :cond_2
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public hashCode()I

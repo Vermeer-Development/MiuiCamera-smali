@@ -127,36 +127,36 @@
 
     const-wide/16 v1, 0x0
 
+    move-wide v3, v1
+
     :goto_0
-    const-wide v3, 0x4076800000000000L    # 360.0
+    const-wide v1, 0x4076800000000000L    # 360.0
 
-    cmpg-double v3, v1, v3
+    cmpg-double v1, v3, v1
 
-    if-gtz v3, :cond_1
+    if-gtz v1, :cond_1
 
-    iget-object v3, p0, Lcom/google/android/material/color/utilities/TemperatureCache;->input:Lcom/google/android/material/color/utilities/Hct;
+    iget-object v1, p0, Lcom/google/android/material/color/utilities/TemperatureCache;->input:Lcom/google/android/material/color/utilities/Hct;
 
-    invoke-virtual {v3}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
+    invoke-virtual {v1}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
 
     move-result-wide v5
 
-    iget-object v3, p0, Lcom/google/android/material/color/utilities/TemperatureCache;->input:Lcom/google/android/material/color/utilities/Hct;
+    iget-object v1, p0, Lcom/google/android/material/color/utilities/TemperatureCache;->input:Lcom/google/android/material/color/utilities/Hct;
 
-    invoke-virtual {v3}, Lcom/google/android/material/color/utilities/Hct;->getTone()D
+    invoke-virtual {v1}, Lcom/google/android/material/color/utilities/Hct;->getTone()D
 
     move-result-wide v7
 
-    move-wide v3, v1
-
     invoke-static/range {v3 .. v8}, Lcom/google/android/material/color/utilities/Hct;->from(DDD)Lcom/google/android/material/color/utilities/Hct;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    const-wide/high16 v3, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v1, 0x3ff0000000000000L    # 1.0
 
-    add-double/2addr v1, v3
+    add-double/2addr v3, v1
 
     goto :goto_0
 
@@ -200,11 +200,11 @@
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v1, Lc0/a;
+    new-instance v1, LC3/k1;
 
     const/4 v2, 0x3
 
-    invoke-direct {v1, p0, v2}, Lc0/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC3/k1;-><init>(Ljava/lang/Object;I)V
 
     new-instance v2, Lcom/google/android/material/color/utilities/n;
 
@@ -338,7 +338,7 @@
 
     if-gtz p0, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -346,17 +346,20 @@
     :cond_1
     cmpg-double p2, p2, p0
 
-    if-lez p2, :cond_2
+    if-lez p2, :cond_3
 
     cmpg-double p0, p0, p4
 
-    if-gtz p0, :cond_3
+    if-gtz p0, :cond_2
+
+    goto :goto_0
 
     :cond_2
-    move v1, v2
+    return v1
 
     :cond_3
-    return v1
+    :goto_0
+    return v2
 .end method
 
 .method private synthetic lambda$getHctsByTemp$0(Lcom/google/android/material/color/utilities/Hct;)Ljava/lang/Double;
@@ -475,7 +478,7 @@
 .end method
 
 .method public getAnalogousColors(II)Ljava/util/List;
-    .locals 18
+    .locals 19
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(II)",
@@ -505,7 +508,7 @@
     long-to-int v3, v3
 
     .line 3
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getHctsByHue()Ljava/util/List;
+    invoke-direct {v0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getHctsByHue()Ljava/util/List;
 
     move-result-object v4
 
@@ -530,11 +533,9 @@
 
     const-wide/16 v8, 0x0
 
-    const/4 v10, 0x0
-
     move-wide v12, v8
 
-    move v11, v10
+    const/4 v11, 0x0
 
     :goto_0
     const/16 v14, 0x168
@@ -549,7 +550,7 @@
     move-result v14
 
     .line 8
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getHctsByHue()Ljava/util/List;
+    invoke-direct {v0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getHctsByHue()Ljava/util/List;
 
     move-result-object v15
 
@@ -607,7 +608,7 @@
     move-result v15
 
     .line 14
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getHctsByHue()Ljava/util/List;
+    invoke-direct {v0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getHctsByHue()Ljava/util/List;
 
     move-result-object v6
 
@@ -649,7 +650,7 @@
     goto :goto_2
 
     :cond_1
-    move v4, v10
+    const/4 v4, 0x0
 
     :goto_2
     const/4 v5, 0x1
@@ -674,11 +675,13 @@
 
     add-int/2addr v4, v5
 
-    int-to-double v14, v4
+    move/from16 v18, v11
 
-    mul-double/2addr v14, v12
+    int-to-double v10, v4
 
-    cmpl-double v4, v8, v14
+    mul-double/2addr v10, v12
+
+    cmpl-double v4, v8, v10
 
     if-ltz v4, :cond_2
 
@@ -687,21 +690,21 @@
     goto :goto_4
 
     :cond_2
-    move v4, v10
+    const/4 v4, 0x0
 
     :goto_4
     add-int/lit8 v5, v5, 0x1
 
-    const/16 v14, 0x168
+    move/from16 v11, v18
 
     goto :goto_3
 
     :cond_3
-    add-int/lit8 v11, v11, 0x1
+    move/from16 v18, v11
 
-    const/16 v4, 0x168
+    add-int/lit8 v11, v18, 0x1
 
-    if-le v11, v4, :cond_4
+    if-le v11, v14, :cond_4
 
     .line 21
     :goto_5
@@ -717,8 +720,6 @@
     goto :goto_5
 
     :cond_4
-    move v14, v4
-
     move-wide/from16 v4, v16
 
     goto :goto_1
@@ -795,7 +796,9 @@
 
     check-cast v4, Lcom/google/android/material/color/utilities/Hct;
 
-    invoke-virtual {v2, v10, v4}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+    const/4 v15, 0x0
+
+    invoke-virtual {v2, v15, v4}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
     add-int/lit8 v3, v3, 0x1
 
@@ -857,7 +860,7 @@
 .end method
 
 .method public getComplement()Lcom/google/android/material/color/utilities/Hct;
-    .locals 26
+    .locals 22
 
     move-object/from16 v0, p0
 
@@ -868,19 +871,19 @@
     return-object v1
 
     :cond_0
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getColdest()Lcom/google/android/material/color/utilities/Hct;
+    invoke-direct {v0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getColdest()Lcom/google/android/material/color/utilities/Hct;
 
     move-result-object v1
 
     invoke-virtual {v1}, Lcom/google/android/material/color/utilities/Hct;->getHue()D
 
-    move-result-wide v8
+    move-result-wide v4
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getTempsByHct()Ljava/util/Map;
+    invoke-direct {v0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getTempsByHct()Ljava/util/Map;
 
     move-result-object v1
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getColdest()Lcom/google/android/material/color/utilities/Hct;
+    invoke-direct {v0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getColdest()Lcom/google/android/material/color/utilities/Hct;
 
     move-result-object v2
 
@@ -892,21 +895,21 @@
 
     invoke-virtual {v1}, Ljava/lang/Double;->doubleValue()D
 
-    move-result-wide v10
+    move-result-wide v8
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getWarmest()Lcom/google/android/material/color/utilities/Hct;
+    invoke-direct {v0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getWarmest()Lcom/google/android/material/color/utilities/Hct;
 
     move-result-object v1
 
     invoke-virtual {v1}, Lcom/google/android/material/color/utilities/Hct;->getHue()D
 
-    move-result-wide v12
+    move-result-wide v6
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getTempsByHct()Ljava/util/Map;
+    invoke-direct {v0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getTempsByHct()Ljava/util/Map;
 
     move-result-object v1
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getWarmest()Lcom/google/android/material/color/utilities/Hct;
+    invoke-direct {v0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getWarmest()Lcom/google/android/material/color/utilities/Hct;
 
     move-result-object v2
 
@@ -920,7 +923,7 @@
 
     move-result-wide v1
 
-    sub-double v14, v1, v10
+    sub-double v10, v1, v8
 
     iget-object v1, v0, Lcom/google/android/material/color/utilities/TemperatureCache;->input:Lcom/google/android/material/color/utilities/Hct;
 
@@ -928,33 +931,31 @@
 
     move-result-wide v2
 
-    move-wide v4, v8
-
-    move-wide v6, v12
-
     invoke-static/range {v2 .. v7}, Lcom/google/android/material/color/utilities/TemperatureCache;->isBetween(DDD)Z
 
     move-result v1
 
     if-eqz v1, :cond_1
 
-    move-wide/from16 v16, v12
+    move-wide v14, v6
 
     goto :goto_0
 
     :cond_1
-    move-wide/from16 v16, v8
+    move-wide v14, v4
 
     :goto_0
     if-eqz v1, :cond_2
 
+    move-wide/from16 v16, v4
+
     goto :goto_1
 
     :cond_2
-    move-wide v8, v12
+    move-wide/from16 v16, v6
 
     :goto_1
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getHctsByHue()Ljava/util/List;
+    invoke-direct {v0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getHctsByHue()Ljava/util/List;
 
     move-result-object v1
 
@@ -982,99 +983,97 @@
 
     move-result-wide v2
 
-    const-wide/high16 v12, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v4, 0x3ff0000000000000L    # 1.0
 
-    sub-double v18, v12, v2
+    sub-double v2, v4, v2
 
-    const-wide v2, 0x408f400000000000L    # 1000.0
+    const-wide v6, 0x408f400000000000L    # 1000.0
 
-    const-wide/16 v4, 0x0
+    const-wide/16 v12, 0x0
 
-    move-wide/from16 v20, v2
-
-    move-wide/from16 v22, v4
+    move-wide/from16 v18, v12
 
     :goto_2
-    const-wide v2, 0x4076800000000000L    # 360.0
+    const-wide v12, 0x4076800000000000L    # 360.0
 
-    cmpg-double v2, v22, v2
+    cmpg-double v12, v18, v12
 
-    if-gtz v2, :cond_5
+    if-gtz v12, :cond_5
 
-    mul-double v2, v12, v22
+    mul-double v12, v4, v18
 
-    add-double v2, v2, v16
+    add-double/2addr v12, v14
 
-    invoke-static {v2, v3}, Lcom/google/android/material/color/utilities/MathUtils;->sanitizeDegreesDouble(D)D
+    invoke-static {v12, v13}, Lcom/google/android/material/color/utilities/MathUtils;->sanitizeDegreesDouble(D)D
 
-    move-result-wide v24
+    move-result-wide v12
 
-    move-wide/from16 v2, v24
+    invoke-static/range {v12 .. v17}, Lcom/google/android/material/color/utilities/TemperatureCache;->isBetween(DDD)Z
 
-    move-wide/from16 v4, v16
+    move-result v20
 
-    move-wide v6, v8
+    if-nez v20, :cond_3
 
-    invoke-static/range {v2 .. v7}, Lcom/google/android/material/color/utilities/TemperatureCache;->isBetween(DDD)Z
-
-    move-result v2
-
-    if-nez v2, :cond_3
+    move-wide/from16 v20, v4
 
     goto :goto_3
 
     :cond_3
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getHctsByHue()Ljava/util/List;
+    move-wide/from16 v20, v4
 
-    move-result-object v2
+    invoke-direct {v0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getHctsByHue()Ljava/util/List;
 
-    invoke-static/range {v24 .. v25}, Ljava/lang/Math;->round(D)J
+    move-result-object v4
 
-    move-result-wide v3
+    invoke-static {v12, v13}, Ljava/lang/Math;->round(D)J
 
-    long-to-int v3, v3
+    move-result-wide v12
 
-    invoke-interface {v2, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    long-to-int v5, v12
 
-    move-result-object v2
+    invoke-interface {v4, v5}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    check-cast v2, Lcom/google/android/material/color/utilities/Hct;
+    move-result-object v4
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getTempsByHct()Ljava/util/Map;
+    check-cast v4, Lcom/google/android/material/color/utilities/Hct;
 
-    move-result-object v3
+    invoke-direct {v0}, Lcom/google/android/material/color/utilities/TemperatureCache;->getTempsByHct()Ljava/util/Map;
 
-    invoke-interface {v3, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v5
 
-    move-result-object v3
+    invoke-interface {v5, v4}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    check-cast v3, Ljava/lang/Double;
+    move-result-object v5
 
-    invoke-virtual {v3}, Ljava/lang/Double;->doubleValue()D
+    check-cast v5, Ljava/lang/Double;
 
-    move-result-wide v3
+    invoke-virtual {v5}, Ljava/lang/Double;->doubleValue()D
 
-    sub-double/2addr v3, v10
+    move-result-wide v12
 
-    div-double/2addr v3, v14
+    sub-double/2addr v12, v8
 
-    sub-double v3, v18, v3
+    div-double/2addr v12, v10
 
-    invoke-static {v3, v4}, Ljava/lang/Math;->abs(D)D
+    sub-double v12, v2, v12
 
-    move-result-wide v3
+    invoke-static {v12, v13}, Ljava/lang/Math;->abs(D)D
 
-    cmpg-double v5, v3, v20
+    move-result-wide v12
+
+    cmpg-double v5, v12, v6
 
     if-gez v5, :cond_4
 
-    move-object v1, v2
+    move-object v1, v4
 
-    move-wide/from16 v20, v3
+    move-wide v6, v12
 
     :cond_4
     :goto_3
-    add-double v22, v22, v12
+    add-double v18, v18, v20
+
+    move-wide/from16 v4, v20
 
     goto :goto_2
 

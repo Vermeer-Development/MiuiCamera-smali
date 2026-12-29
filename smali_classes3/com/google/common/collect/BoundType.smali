@@ -100,12 +100,11 @@
 
     sget-object p0, Lcom/google/common/collect/BoundType;->CLOSED:Lcom/google/common/collect/BoundType;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Lcom/google/common/collect/BoundType;->OPEN:Lcom/google/common/collect/BoundType;
 
-    :goto_0
     return-object p0
 .end method
 

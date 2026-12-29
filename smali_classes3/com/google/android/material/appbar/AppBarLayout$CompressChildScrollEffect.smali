@@ -186,7 +186,7 @@
 
     invoke-static {p2, p0}, Landroidx/core/view/ViewCompat;->setClipBounds(Landroid/view/View;Landroid/graphics/Rect;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     const/4 p0, 0x0
@@ -197,6 +197,5 @@
 
     invoke-virtual {p2, v1}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_1
     return-void
 .end method

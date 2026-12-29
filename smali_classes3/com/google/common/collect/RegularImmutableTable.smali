@@ -41,6 +41,16 @@
     return-void
 .end method
 
+.method public static synthetic a(Ljava/util/Comparator;Ljava/util/Comparator;Lcom/google/common/collect/Table$Cell;Lcom/google/common/collect/Table$Cell;)I
+    .locals 0
+
+    invoke-static {p0, p1, p2, p3}, Lcom/google/common/collect/RegularImmutableTable;->lambda$forCells$0(Ljava/util/Comparator;Ljava/util/Comparator;Lcom/google/common/collect/Table$Cell;Lcom/google/common/collect/Table$Cell;)I
+
+    move-result p0
+
+    return p0
+.end method
+
 .method public static forCells(Ljava/lang/Iterable;)Lcom/google/common/collect/RegularImmutableTable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
@@ -72,14 +82,6 @@
 
 .method public static forCells(Ljava/util/List;Ljava/util/Comparator;Ljava/util/Comparator;)Lcom/google/common/collect/RegularImmutableTable;
     .locals 1
-    .param p1    # Ljava/util/Comparator;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p2    # Ljava/util/Comparator;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
@@ -110,9 +112,9 @@
 
     .line 2
     :cond_0
-    new-instance v0, Lcom/google/common/collect/RegularImmutableTable$1;
+    new-instance v0, Lcom/google/common/collect/h;
 
-    invoke-direct {v0, p1, p2}, Lcom/google/common/collect/RegularImmutableTable$1;-><init>(Ljava/util/Comparator;Ljava/util/Comparator;)V
+    invoke-direct {v0, p1, p2}, Lcom/google/common/collect/h;-><init>(Ljava/util/Comparator;Ljava/util/Comparator;)V
 
     .line 3
     invoke-static {p0, v0}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
@@ -128,14 +130,6 @@
 
 .method private static forCellsInternal(Ljava/lang/Iterable;Ljava/util/Comparator;Ljava/util/Comparator;)Lcom/google/common/collect/RegularImmutableTable;
     .locals 5
-    .param p1    # Ljava/util/Comparator;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p2    # Ljava/util/Comparator;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
@@ -299,25 +293,70 @@
 
     invoke-direct {v0, p0, p1, p2}, Lcom/google/common/collect/DenseImmutableTable;-><init>(Lcom/google/common/collect/ImmutableList;Lcom/google/common/collect/ImmutableSet;Lcom/google/common/collect/ImmutableSet;)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/google/common/collect/SparseImmutableTable;
 
     invoke-direct {v0, p0, p1, p2}, Lcom/google/common/collect/SparseImmutableTable;-><init>(Lcom/google/common/collect/ImmutableList;Lcom/google/common/collect/ImmutableSet;Lcom/google/common/collect/ImmutableSet;)V
 
-    :goto_0
     return-object v0
+.end method
+
+.method private static synthetic lambda$forCells$0(Ljava/util/Comparator;Ljava/util/Comparator;Lcom/google/common/collect/Table$Cell;Lcom/google/common/collect/Table$Cell;)I
+    .locals 3
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_0
+
+    move p0, v0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-interface {p2}, Lcom/google/common/collect/Table$Cell;->getRowKey()Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-interface {p3}, Lcom/google/common/collect/Table$Cell;->getRowKey()Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-interface {p0, v1, v2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
+
+    move-result p0
+
+    :goto_0
+    if-eqz p0, :cond_1
+
+    return p0
+
+    :cond_1
+    if-nez p1, :cond_2
+
+    return v0
+
+    :cond_2
+    invoke-interface {p2}, Lcom/google/common/collect/Table$Cell;->getColumnKey()Ljava/lang/Object;
+
+    move-result-object p0
+
+    invoke-interface {p3}, Lcom/google/common/collect/Table$Cell;->getColumnKey()Ljava/lang/Object;
+
+    move-result-object p2
+
+    invoke-interface {p1, p0, p2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
+
+    move-result p0
+
+    return p0
 .end method
 
 
 # virtual methods
 .method public final checkNoDuplicate(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
     .locals 6
-    .param p3    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TR;TC;TV;TV;)V"
@@ -345,9 +384,9 @@
 
     move-object v3, p2
 
-    move-object v4, p4
-
     move-object v5, p3
+
+    move-object v4, p4
 
     invoke-static/range {v0 .. v5}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
@@ -376,7 +415,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Lcom/google/common/collect/RegularImmutableTable$CellSet;
@@ -385,10 +424,7 @@
 
     invoke-direct {v0, p0, v1}, Lcom/google/common/collect/RegularImmutableTable$CellSet;-><init>(Lcom/google/common/collect/RegularImmutableTable;Lcom/google/common/collect/RegularImmutableTable$1;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public bridge synthetic createCellSet()Ljava/util/Set;
@@ -423,7 +459,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Lcom/google/common/collect/RegularImmutableTable$Values;
@@ -432,10 +468,7 @@
 
     invoke-direct {v0, p0, v1}, Lcom/google/common/collect/RegularImmutableTable$Values;-><init>(Lcom/google/common/collect/RegularImmutableTable;Lcom/google/common/collect/RegularImmutableTable$1;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public bridge synthetic createValues()Ljava/util/Collection;

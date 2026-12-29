@@ -27,7 +27,7 @@
         "Lokio/Timeout;",
         "timeout",
         "()Lokio/Timeout;",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "Lokio/BufferedSource;",
@@ -74,7 +74,7 @@
 .method public constructor <init>(Lokio/BufferedSource;)V
     .locals 1
 
-    const-string/jumbo v0, "upstream"
+    const-string v0, "upstream"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -122,7 +122,7 @@
 .method public read(Lokio/Buffer;J)J
     .locals 8
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -222,7 +222,7 @@
 
     invoke-static {p2, p3, v0, v1}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide p2
+    move-result-wide v6
 
     iget-object v2, p0, Lokio/PeekSource;->buffer:Lokio/Buffer;
 
@@ -230,17 +230,15 @@
 
     move-object v3, p1
 
-    move-wide v6, p2
-
     invoke-virtual/range {v2 .. v7}, Lokio/Buffer;->copyTo(Lokio/Buffer;JJ)Lokio/Buffer;
 
-    iget-wide v0, p0, Lokio/PeekSource;->pos:J
+    iget-wide p1, p0, Lokio/PeekSource;->pos:J
 
-    add-long/2addr v0, p2
+    add-long/2addr p1, v6
 
-    iput-wide v0, p0, Lokio/PeekSource;->pos:J
+    iput-wide p1, p0, Lokio/PeekSource;->pos:J
 
-    return-wide p2
+    return-wide v6
 
     :cond_5
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -254,7 +252,7 @@
     :cond_6
     const-string p0, "byteCount < 0: "
 
-    invoke-static {p2, p3, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

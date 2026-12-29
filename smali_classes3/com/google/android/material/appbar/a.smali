@@ -42,11 +42,11 @@
 .method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
     .locals 6
 
+    iget-object v0, p0, Lcom/google/android/material/appbar/a;->a:Lcom/google/android/material/appbar/AppBarLayout;
+
     iget-object v1, p0, Lcom/google/android/material/appbar/a;->b:Landroid/content/res/ColorStateList;
 
     iget-object v2, p0, Lcom/google/android/material/appbar/a;->c:Landroid/content/res/ColorStateList;
-
-    iget-object v0, p0, Lcom/google/android/material/appbar/a;->a:Lcom/google/android/material/appbar/AppBarLayout;
 
     iget-object v3, p0, Lcom/google/android/material/appbar/a;->d:Lcom/google/android/material/shape/MaterialShapeDrawable;
 

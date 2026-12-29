@@ -262,7 +262,9 @@
 
     if-eqz p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -275,7 +277,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     iget-object p0, p0, Lcom/bumptech/glide/load/model/GlideUrl;->url:Ljava/net/URL;
@@ -288,10 +290,9 @@
 
     invoke-virtual {p0}, Ljava/net/URL;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public getHeaders()Ljava/util/Map;

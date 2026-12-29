@@ -550,7 +550,9 @@
 
     if-eqz p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1
@@ -641,13 +643,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public getBottomRightOnBit()[I

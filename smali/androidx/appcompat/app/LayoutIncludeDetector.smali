@@ -65,9 +65,9 @@
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    nop
+    return p0
 
     :catch_0
     :cond_1

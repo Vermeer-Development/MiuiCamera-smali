@@ -51,7 +51,7 @@
 
     iget-object v1, p0, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule$b;->a:Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;
 
-    invoke-static {v1}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->fe(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;)V
+    invoke-static {v1}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->je(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;)V
 
     invoke-static {}, Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;->getInstance()Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;
 
@@ -65,7 +65,7 @@
 
     invoke-virtual {v1}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->startPreview()V
 
-    invoke-static {v1}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->xd(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;)I
+    invoke-static {v1}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->yd(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;)I
 
     move-result p0
 
@@ -77,7 +77,7 @@
 
     invoke-direct {p0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v1}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->xd(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;)I
+    invoke-static {v1}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->yd(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;)I
 
     move-result v2
 
@@ -96,25 +96,24 @@
     invoke-static {v3, p0, v2}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_0
-    invoke-static {v1, v0}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->me(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;I)V
+    invoke-static {v1, v0}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->qe(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    invoke-static {v1}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->xd(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;)I
+    invoke-static {v1}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->yd(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;)I
 
     move-result v0
 
     add-int/lit8 v0, v0, 0xa
 
-    invoke-static {v1, v0}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->me(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;I)V
+    invoke-static {v1, v0}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->qe(Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;I)V
 
     sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraSetupScheduler:Lio/reactivex/Scheduler;
 
     const-wide/16 v1, 0xa
 
-    invoke-static {v0, p0, v1, v2}, Laa/D;->r(Lio/reactivex/Scheduler;Ljava/lang/Runnable;J)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, p0, v1, v2}, LC3/Y1;->G(Lio/reactivex/Scheduler;Ljava/lang/Runnable;J)Lio/reactivex/disposables/Disposable;
 
-    :goto_0
     return-void
 .end method

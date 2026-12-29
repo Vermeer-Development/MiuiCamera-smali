@@ -1147,7 +1147,7 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/work/impl/background/systemalarm/CommandHandler;->handleConstraintsChanged(Landroid/content/Intent;ILandroidx/work/impl/background/systemalarm/SystemAlarmDispatcher;)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
     const-string v1, "ACTION_RESCHEDULE"
@@ -1160,7 +1160,7 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/work/impl/background/systemalarm/CommandHandler;->handleReschedule(Landroid/content/Intent;ILandroidx/work/impl/background/systemalarm/SystemAlarmDispatcher;)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p1}, Landroid/content/Intent;->getExtras()Landroid/os/Bundle;
@@ -1203,7 +1203,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/work/Logger;->error(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const-string v1, "ACTION_SCHEDULE_WORK"
@@ -1216,7 +1216,7 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/work/impl/background/systemalarm/CommandHandler;->handleScheduleWorkIntent(Landroid/content/Intent;ILandroidx/work/impl/background/systemalarm/SystemAlarmDispatcher;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     const-string v1, "ACTION_DELAY_MET"
@@ -1229,7 +1229,7 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/work/impl/background/systemalarm/CommandHandler;->handleDelayMet(Landroid/content/Intent;ILandroidx/work/impl/background/systemalarm/SystemAlarmDispatcher;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     const-string v1, "ACTION_STOP_WORK"
@@ -1242,7 +1242,7 @@
 
     invoke-direct {p0, p1, p3}, Landroidx/work/impl/background/systemalarm/CommandHandler;->handleStopWork(Landroid/content/Intent;Landroidx/work/impl/background/systemalarm/SystemAlarmDispatcher;)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     const-string p3, "ACTION_EXECUTION_COMPLETED"
@@ -1255,7 +1255,7 @@
 
     invoke-direct {p0, p1, p2}, Landroidx/work/impl/background/systemalarm/CommandHandler;->handleExecutionCompleted(Landroid/content/Intent;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_6
     invoke-static {}, Landroidx/work/Logger;->get()Landroidx/work/Logger;
@@ -1278,6 +1278,5 @@
 
     invoke-virtual {p0, p2, p1}, Landroidx/work/Logger;->warning(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method

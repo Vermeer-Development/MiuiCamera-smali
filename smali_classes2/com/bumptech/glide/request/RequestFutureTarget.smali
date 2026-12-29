@@ -353,11 +353,11 @@
 
     if-eqz v0, :cond_0
 
+    const/4 p1, 0x0
+
     monitor-exit p0
 
-    const/4 p0, 0x0
-
-    return p0
+    return p1
 
     :catchall_0
     move-exception p1

@@ -63,7 +63,7 @@
 
     const-string v3, "XMDChannel"
 
-    invoke-static {v3, v2}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v2}, Lv9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/xiaomi/ai/core/XMDChannel$a;->b:Lcom/xiaomi/ai/core/XMDChannel;
 

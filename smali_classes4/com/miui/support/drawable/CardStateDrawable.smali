@@ -68,23 +68,23 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-object v0, LEg/n;->c:Ljava/lang/Boolean;
+    sget-object v0, LH2/a;->a:Ljava/lang/Boolean;
 
     if-nez v0, :cond_2
 
-    invoke-static {}, LZh/a;->k()Z
+    invoke-static {}, Ldi/a;->k()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, LZh/a;->i()Z
+    invoke-static {}, Ldi/a;->i()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, LZh/a;->l()Z
+    invoke-static {}, Ldi/a;->l()Z
 
     move-result v0
 
@@ -106,10 +106,10 @@
 
     move-result-object v0
 
-    sput-object v0, LEg/n;->c:Ljava/lang/Boolean;
+    sput-object v0, LH2/a;->a:Ljava/lang/Boolean;
 
     :cond_2
-    sget-object v0, LEg/n;->c:Ljava/lang/Boolean;
+    sget-object v0, LH2/a;->a:Ljava/lang/Boolean;
 
     invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
 
@@ -402,7 +402,7 @@
 
     iput-object p1, p0, Lcom/miui/support/drawable/CardStateDrawable;->g:[F
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-ne p2, v6, :cond_1
@@ -429,7 +429,7 @@
 
     iput-object p2, p0, Lcom/miui/support/drawable/CardStateDrawable;->g:[F
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-ne p2, v5, :cond_2
@@ -456,7 +456,7 @@
 
     iput-object p2, p0, Lcom/miui/support/drawable/CardStateDrawable;->g:[F
 
-    goto :goto_0
+    return-void
 
     :cond_2
     int-to-float p1, p1
@@ -481,7 +481,6 @@
 
     iput-object p2, p0, Lcom/miui/support/drawable/CardStateDrawable;->g:[F
 
-    :goto_0
     return-void
 .end method
 
@@ -720,7 +719,7 @@
 
     if-eqz p4, :cond_0
 
-    sget-object p1, LT8/b;->CardStateDrawable:[I
+    sget-object p1, LV8/b;->CardStateDrawable:[I
 
     invoke-virtual {p4, p3, p1, p2, p2}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
@@ -729,14 +728,14 @@
     goto :goto_0
 
     :cond_0
-    sget-object p4, LT8/b;->CardStateDrawable:[I
+    sget-object p4, LV8/b;->CardStateDrawable:[I
 
     invoke-virtual {p1, p3, p4}, Landroid/content/res/Resources;->obtainAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
     :goto_0
-    sget p3, LT8/b;->CardStateDrawable_tintColor:I
+    sget p3, LV8/b;->CardStateDrawable_tintColor:I
 
     const/high16 p4, -0x1000000
 
@@ -746,7 +745,7 @@
 
     iput p3, p0, Lcom/miui/support/drawable/CardStateDrawable;->e:I
 
-    sget p3, LT8/b;->CardStateDrawable_tintRadius:I
+    sget p3, LV8/b;->CardStateDrawable_tintRadius:I
 
     invoke-virtual {p1, p3, p2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
@@ -754,7 +753,7 @@
 
     iput p2, p0, Lcom/miui/support/drawable/CardStateDrawable;->c:I
 
-    sget p2, LT8/b;->CardStateDrawable_normalAlpha:I
+    sget p2, LV8/b;->CardStateDrawable_normalAlpha:I
 
     const/4 p3, 0x0
 
@@ -764,7 +763,7 @@
 
     iput p2, p0, Lcom/miui/support/drawable/CardStateDrawable;->n:F
 
-    sget p2, LT8/b;->CardStateDrawable_pressedAlpha:I
+    sget p2, LV8/b;->CardStateDrawable_pressedAlpha:I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -772,7 +771,7 @@
 
     iput p2, p0, Lcom/miui/support/drawable/CardStateDrawable;->o:F
 
-    sget p2, LT8/b;->CardStateDrawable_hoveredAlpha:I
+    sget p2, LV8/b;->CardStateDrawable_hoveredAlpha:I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -780,7 +779,7 @@
 
     iput p2, p0, Lcom/miui/support/drawable/CardStateDrawable;->p:F
 
-    sget p4, LT8/b;->CardStateDrawable_focusedAlpha:I
+    sget p4, LV8/b;->CardStateDrawable_focusedAlpha:I
 
     invoke-virtual {p1, p4, p2}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -788,7 +787,7 @@
 
     iput p2, p0, Lcom/miui/support/drawable/CardStateDrawable;->t:F
 
-    sget p2, LT8/b;->CardStateDrawable_activatedAlpha:I
+    sget p2, LV8/b;->CardStateDrawable_activatedAlpha:I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -796,7 +795,7 @@
 
     iput p2, p0, Lcom/miui/support/drawable/CardStateDrawable;->q:F
 
-    sget p2, LT8/b;->CardStateDrawable_checkedAlpha:I
+    sget p2, LV8/b;->CardStateDrawable_checkedAlpha:I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -804,7 +803,7 @@
 
     iput p2, p0, Lcom/miui/support/drawable/CardStateDrawable;->r:F
 
-    sget p2, LT8/b;->CardStateDrawable_hoveredCheckedAlpha:I
+    sget p2, LV8/b;->CardStateDrawable_hoveredCheckedAlpha:I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -812,7 +811,7 @@
 
     iput p2, p0, Lcom/miui/support/drawable/CardStateDrawable;->s:F
 
-    sget p2, LT8/b;->CardStateDrawable_width:I
+    sget p2, LV8/b;->CardStateDrawable_width:I
 
     const/4 p3, -0x1
 
@@ -822,7 +821,7 @@
 
     iput p2, p0, Lcom/miui/support/drawable/CardStateDrawable;->u:I
 
-    sget p2, LT8/b;->CardStateDrawable_height:I
+    sget p2, LV8/b;->CardStateDrawable_height:I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 

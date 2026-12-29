@@ -91,7 +91,7 @@
 .end method
 
 .method public build(ILandroid/os/Bundle;)Lcom/google/android/gms/common/data/DataHolder;
-    .locals 7
+    .locals 6
     .param p2    # Landroid/os/Bundle;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -103,13 +103,11 @@
     .end annotation
 
     .line 2
-    new-instance v6, Lcom/google/android/gms/common/data/DataHolder;
+    new-instance v0, Lcom/google/android/gms/common/data/DataHolder;
 
     const/4 v4, -0x1
 
     const/4 v5, 0x0
-
-    move-object v0, v6
 
     move-object v1, p0
 
@@ -119,7 +117,7 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/common/data/DataHolder;-><init>(Lcom/google/android/gms/common/data/DataHolder$Builder;ILandroid/os/Bundle;ILcom/google/android/gms/common/data/zae;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public withRow(Landroid/content/ContentValues;)Lcom/google/android/gms/common/data/DataHolder$Builder;

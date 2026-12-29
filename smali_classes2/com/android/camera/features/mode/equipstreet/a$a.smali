@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lc1/l;
+.implements Le1/j;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/features/mode/equipstreet/a;->c()Lc1/l;
+    value = Lcom/android/camera/features/mode/equipstreet/a;->d()Le1/j;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -22,18 +22,18 @@
 
 
 # virtual methods
-.method public final g(Landroid/app/Activity;)LQ3/a;
+.method public final g(Landroid/app/Activity;)LS3/a;
     .locals 2
 
     iget-object v0, p0, Lcom/android/camera/features/mode/equipstreet/a$a;->b:Lcom/android/camera/features/mode/equipstreet/c;
 
     if-nez v0, :cond_0
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->C()V
+    invoke-virtual {v0}, LI7/c;->C()V
 
     new-instance v0, Lcom/android/camera/features/mode/equipstreet/c;
 

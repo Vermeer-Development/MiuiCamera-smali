@@ -1,107 +1,118 @@
-.class public final Lcom/android/camera/fragment/top/T;
-.super Landroid/animation/AnimatorListenerAdapter;
+.class public final synthetic Lcom/android/camera/fragment/top/T;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ljava/util/function/BiConsumer;
 
 
 # instance fields
-.field public final synthetic a:Landroid/view/View;
+.field public final synthetic a:Lcom/android/camera/fragment/top/W;
 
-.field public final synthetic b:LA/o1;
+.field public final synthetic b:Lcom/xiaomi/cam/watermark/b;
 
-.field public final synthetic c:Lcom/android/camera/fragment/top/TopExpendView;
+.field public final synthetic c:Landroid/content/Context;
+
+.field public final synthetic d:Ljava/lang/String;
+
+.field public final synthetic e:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/fragment/top/TopExpendView;Landroid/view/View;LA/o1;)V
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/top/W;Lcom/xiaomi/cam/watermark/b;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera/fragment/top/T;->c:Lcom/android/camera/fragment/top/TopExpendView;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, Lcom/android/camera/fragment/top/T;->a:Landroid/view/View;
+    iput-object p1, p0, Lcom/android/camera/fragment/top/T;->a:Lcom/android/camera/fragment/top/W;
 
-    iput-object p3, p0, Lcom/android/camera/fragment/top/T;->b:LA/o1;
+    iput-object p2, p0, Lcom/android/camera/fragment/top/T;->b:Lcom/xiaomi/cam/watermark/b;
 
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    iput-object p3, p0, Lcom/android/camera/fragment/top/T;->c:Landroid/content/Context;
+
+    iput-object p4, p0, Lcom/android/camera/fragment/top/T;->d:Ljava/lang/String;
+
+    iput-object p5, p0, Lcom/android/camera/fragment/top/T;->e:Ljava/lang/String;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationCancel(Landroid/animation/Animator;)V
-    .locals 2
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    const/4 p1, 0x0
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/T;->c:Lcom/android/camera/fragment/top/TopExpendView;
-
-    iput-boolean p1, v0, Lcom/android/camera/fragment/top/TopExpendView;->f:Z
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/T;->a:Landroid/view/View;
-
-    const/4 v1, 0x4
-
-    invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/top/T;->b:LA/o1;
-
-    if-eqz p0, :cond_0
-
-    invoke-virtual {p0}, LA/o1;->run()V
-
-    :cond_0
-    const/4 p0, 0x0
-
-    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    return-void
-.end method
-
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
+.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
     .locals 2
 
-    const/4 p1, 0x0
+    check-cast p1, Ljava/lang/String;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/T;->c:Lcom/android/camera/fragment/top/TopExpendView;
+    check-cast p2, Ljava/lang/String;
 
-    iput-boolean p1, v0, Lcom/android/camera/fragment/top/TopExpendView;->f:Z
+    iget-object v0, p0, Lcom/android/camera/fragment/top/T;->a:Lcom/android/camera/fragment/top/W;
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/T;->a:Landroid/view/View;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const/4 v1, 0x4
+    const/16 v1, 0x5f
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p1, v1}, Ljava/lang/String;->lastIndexOf(I)I
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/T;->b:LA/o1;
+    move-result v1
 
-    if-eqz p0, :cond_0
+    add-int/lit8 v1, v1, 0x1
 
-    invoke-virtual {p0}, LA/o1;->run()V
+    invoke-virtual {p1, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
-    :cond_0
-    const/4 p0, 0x0
+    move-result-object p1
 
-    invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    iget-boolean v0, v0, Lcom/android/camera/fragment/top/W;->k:Z
+
+    iget-object v1, p0, Lcom/android/camera/fragment/top/T;->b:Lcom/xiaomi/cam/watermark/b;
+
+    if-eqz v0, :cond_0
+
+    iget-object p2, p0, Lcom/android/camera/fragment/top/T;->c:Landroid/content/Context;
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/T;->d:Ljava/lang/String;
+
+    iget-object p0, p0, Lcom/android/camera/fragment/top/T;->e:Ljava/lang/String;
+
+    invoke-virtual {v1, p2, p1, v0, p0}, Lcom/xiaomi/cam/watermark/b;->p0(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
-.end method
 
-.method public final onAnimationStart(Landroid/animation/Animator;)V
-    .locals 1
+    :cond_0
+    const-string p0, "off"
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/T;->a:Landroid/view/View;
+    invoke-virtual {p2, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    const/4 v0, 0x0
+    move-result p0
 
-    invoke-virtual {p1, v0}, Landroid/view/View;->setEnabled(Z)V
+    if-nez p0, :cond_2
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/T;->c:Lcom/android/camera/fragment/top/TopExpendView;
+    const-string p0, "location_latlng"
 
-    const/4 p1, 0x1
+    invoke-virtual {p2, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    iput-boolean p1, p0, Lcom/android/camera/fragment/top/TopExpendView;->f:Z
+    move-result p0
+
+    if-nez p0, :cond_2
+
+    const-string p0, "location_address"
+
+    invoke-virtual {p2, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    return-void
+
+    :cond_2
+    :goto_0
+    const/4 p0, 0x0
+
+    invoke-virtual {v1, p1, p0}, Lcom/xiaomi/cam/watermark/b;->l(Ljava/lang/String;Z)V
 
     return-void
 .end method

@@ -1,20 +1,14 @@
-.class public final Lp9/a;
+.class public interface abstract Lp9/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# annotations
-.annotation runtime Lq9/j;
-    name = "Answer"
-    namespace = "Agent"
-.end annotation
+# virtual methods
+.method public abstract a([B)Z
+.end method
 
+.method public abstract init()Z
+.end method
 
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
+.method public abstract release()V
 .end method

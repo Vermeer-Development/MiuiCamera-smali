@@ -73,7 +73,7 @@
 
     move-result p3
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p4
 

@@ -11,7 +11,7 @@
     d2 = {
         "Lcom/faceunity/core/callback/OnPropCallBack;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "onSuccess",
         "()V",
         "onStart",

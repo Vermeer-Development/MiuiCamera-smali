@@ -28,10 +28,10 @@
 
 
 # instance fields
-.field private final transportFactoryProvider:Ljf/a;
+.field private final transportFactoryProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/inject/Provider<",
             "Lcom/google/android/datatransport/TransportFactory;",
             ">;>;"
@@ -41,12 +41,12 @@
 
 
 # direct methods
-.method public constructor <init>(Ljf/a;)V
+.method public constructor <init>(Lmf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/inject/Provider<",
             "Lcom/google/android/datatransport/TransportFactory;",
             ">;>;)V"
@@ -55,17 +55,17 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/EventGDTLogger_Factory;->transportFactoryProvider:Ljf/a;
+    iput-object p1, p0, Lcom/google/firebase/sessions/EventGDTLogger_Factory;->transportFactoryProvider:Lmf/a;
 
     return-void
 .end method
 
-.method public static create(Ljf/a;)Lcom/google/firebase/sessions/EventGDTLogger_Factory;
+.method public static create(Lmf/a;)Lcom/google/firebase/sessions/EventGDTLogger_Factory;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/inject/Provider<",
             "Lcom/google/android/datatransport/TransportFactory;",
             ">;>;)",
@@ -75,7 +75,7 @@
 
     new-instance v0, Lcom/google/firebase/sessions/EventGDTLogger_Factory;
 
-    invoke-direct {v0, p0}, Lcom/google/firebase/sessions/EventGDTLogger_Factory;-><init>(Ljf/a;)V
+    invoke-direct {v0, p0}, Lcom/google/firebase/sessions/EventGDTLogger_Factory;-><init>(Lmf/a;)V
 
     return-object v0
 .end method
@@ -105,9 +105,9 @@
     .locals 0
 
     .line 2
-    iget-object p0, p0, Lcom/google/firebase/sessions/EventGDTLogger_Factory;->transportFactoryProvider:Ljf/a;
+    iget-object p0, p0, Lcom/google/firebase/sessions/EventGDTLogger_Factory;->transportFactoryProvider:Lmf/a;
 
-    invoke-interface {p0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {p0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object p0
 

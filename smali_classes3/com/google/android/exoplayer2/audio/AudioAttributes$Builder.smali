@@ -52,9 +52,9 @@
 
 # virtual methods
 .method public build()Lcom/google/android/exoplayer2/audio/AudioAttributes;
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/google/android/exoplayer2/audio/AudioAttributes;
+    new-instance v0, Lcom/google/android/exoplayer2/audio/AudioAttributes;
 
     iget v1, p0, Lcom/google/android/exoplayer2/audio/AudioAttributes$Builder;->contentType:I
 
@@ -68,11 +68,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/audio/AudioAttributes;-><init>(IIIIILcom/google/android/exoplayer2/audio/AudioAttributes$1;)V
 
-    return-object v7
+    return-object v0
 .end method
 
 .method public setAllowedCapturePolicy(I)Lcom/google/android/exoplayer2/audio/AudioAttributes$Builder;

@@ -14,10 +14,10 @@
         "commit",
         "Lkotlin/Function1;",
         "Landroid/content/SharedPreferences$Editor;",
-        "Lkf/A;",
+        "Lnf/x;",
         "action",
         "edit",
-        "(Landroid/content/SharedPreferences;ZLzf/l;)V",
+        "(Landroid/content/SharedPreferences;ZLCf/l;)V",
         "core-ktx_release"
     }
     k = 0x2
@@ -31,7 +31,7 @@
 
 
 # direct methods
-.method public static final edit(Landroid/content/SharedPreferences;ZLzf/l;)V
+.method public static final edit(Landroid/content/SharedPreferences;ZLCf/l;)V
     .locals 0
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -44,10 +44,10 @@
             "(",
             "Landroid/content/SharedPreferences;",
             "Z",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/content/SharedPreferences$Editor;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -56,22 +56,21 @@
 
     move-result-object p0
 
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-eqz p1, :cond_0
 
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    :goto_0
     return-void
 .end method
 
-.method public static synthetic edit$default(Landroid/content/SharedPreferences;ZLzf/l;ILjava/lang/Object;)V
+.method public static synthetic edit$default(Landroid/content/SharedPreferences;ZLCf/l;ILjava/lang/Object;)V
     .locals 0
 
     and-int/lit8 p3, p3, 0x1
@@ -85,17 +84,16 @@
 
     move-result-object p0
 
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     if-eqz p1, :cond_1
 
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    :goto_0
     return-void
 .end method

@@ -70,9 +70,6 @@
             "TK;TV;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private final transient keySet:Lcom/google/common/collect/RegularImmutableSortedSet;
@@ -147,10 +144,6 @@
 
 .method public constructor <init>(Lcom/google/common/collect/RegularImmutableSortedSet;Lcom/google/common/collect/ImmutableList;Lcom/google/common/collect/ImmutableSortedMap;)V
     .locals 0
-    .param p3    # Lcom/google/common/collect/ImmutableSortedMap;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -176,6 +169,16 @@
     iput-object p3, p0, Lcom/google/common/collect/ImmutableSortedMap;->descendingMap:Lcom/google/common/collect/ImmutableSortedMap;
 
     return-void
+.end method
+
+.method public static synthetic a(Ljava/util/Comparator;Ljava/util/Map$Entry;Ljava/util/Map$Entry;)I
+    .locals 0
+
+    invoke-static {p0, p1, p2}, Lcom/google/common/collect/ImmutableSortedMap;->lambda$fromEntries$0(Ljava/util/Comparator;Ljava/util/Map$Entry;Ljava/util/Map$Entry;)I
+
+    move-result p0
+
+    return p0
 .end method
 
 .method public static synthetic access$000(Ljava/util/Comparator;Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableSortedMap;
@@ -206,9 +209,6 @@
 
 .method public static copyOf(Ljava/lang/Iterable;)Lcom/google/common/collect/ImmutableSortedMap;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K:",
@@ -240,9 +240,6 @@
 
 .method public static copyOf(Ljava/lang/Iterable;Ljava/util/Comparator;)Lcom/google/common/collect/ImmutableSortedMap;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K:",
@@ -601,8 +598,6 @@
 
     invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    check-cast p1, Ljava/util/Map$Entry;
-
     .line 7
     invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
@@ -628,9 +623,9 @@
 
     .line 12
     :cond_0
-    new-instance p1, Lcom/google/common/collect/ImmutableSortedMap$1;
+    new-instance p1, Lcom/google/common/collect/c;
 
-    invoke-direct {p1, p0}, Lcom/google/common/collect/ImmutableSortedMap$1;-><init>(Ljava/util/Comparator;)V
+    invoke-direct {p1, p0}, Lcom/google/common/collect/c;-><init>(Ljava/util/Comparator;)V
 
     invoke-static {p2, v1, p3, p1}, Ljava/util/Arrays;->sort([Ljava/lang/Object;IILjava/util/Comparator;)V
 
@@ -638,8 +633,6 @@
     aget-object p1, p2, v1
 
     invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    check-cast p1, Ljava/util/Map$Entry;
 
     .line 14
     invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
@@ -673,14 +666,10 @@
 
     invoke-static {v5}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    check-cast v5, Ljava/util/Map$Entry;
-
     .line 19
     aget-object v6, p2, p1
 
     invoke-static {v6}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    check-cast v6, Ljava/util/Map$Entry;
 
     .line 20
     invoke-interface {v6}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
@@ -718,7 +707,7 @@
     :goto_2
     const-string v8, "key"
 
-    invoke-static {v4, v8, v5, v6}, Lcom/google/common/collect/ImmutableMap;->checkNoConflict(ZLjava/lang/String;Ljava/util/Map$Entry;Ljava/util/Map$Entry;)V
+    invoke-static {v4, v8, v5, v6}, Lcom/google/common/collect/ImmutableMap;->checkNoConflict(ZLjava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
 
     add-int/lit8 p1, p1, 0x1
 
@@ -753,8 +742,6 @@
     aget-object p1, p2, v1
 
     invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    check-cast p1, Ljava/util/Map$Entry;
 
     .line 30
     invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
@@ -863,6 +850,28 @@
     invoke-direct {v0, v1, p0}, Lcom/google/common/collect/ImmutableSortedMap;-><init>(Lcom/google/common/collect/RegularImmutableSortedSet;Lcom/google/common/collect/ImmutableList;)V
 
     return-object v0
+.end method
+
+.method private static synthetic lambda$fromEntries$0(Ljava/util/Comparator;Ljava/util/Map$Entry;Ljava/util/Map$Entry;)I
+    .locals 0
+
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {p2}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-interface {p2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object p2
+
+    invoke-interface {p0, p1, p2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
+
+    move-result p0
+
+    return p0
 .end method
 
 .method public static naturalOrder()Lcom/google/common/collect/ImmutableSortedMap$Builder;
@@ -1323,7 +1332,7 @@
 .end method
 
 .method public static of(Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableSortedMap;
-    .locals 0
+    .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K::",
@@ -1337,83 +1346,83 @@
     .end annotation
 
     .line 26
-    invoke-static {p0, p1}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    invoke-static/range {p0 .. p1}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
     move-result-object p0
 
     .line 27
-    invoke-static {p2, p3}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    invoke-static/range {p2 .. p3}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
     move-result-object p1
 
     .line 28
-    invoke-static {p4, p5}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    invoke-static/range {p4 .. p5}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
     move-result-object p2
 
     .line 29
-    invoke-static {p6, p7}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    invoke-static/range {p6 .. p7}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
     move-result-object p3
 
     .line 30
-    invoke-static {p8, p9}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    invoke-static/range {p8 .. p9}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
     move-result-object p4
 
     .line 31
-    invoke-static {p10, p11}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    invoke-static/range {p10 .. p11}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
     move-result-object p5
 
     .line 32
-    invoke-static {p12, p13}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    invoke-static/range {p12 .. p13}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object p6
+    move-result-object v0
 
     .line 33
-    invoke-static {p14, p15}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    invoke-static/range {p14 .. p15}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object p7
+    move-result-object v1
 
-    const/16 p8, 0x8
+    const/16 v2, 0x8
 
-    new-array p8, p8, [Ljava/util/Map$Entry;
+    new-array v2, v2, [Ljava/util/Map$Entry;
 
-    const/4 p9, 0x0
+    const/4 v3, 0x0
 
-    aput-object p0, p8, p9
+    aput-object p0, v2, v3
 
     const/4 p0, 0x1
 
-    aput-object p1, p8, p0
+    aput-object p1, v2, p0
 
     const/4 p0, 0x2
 
-    aput-object p2, p8, p0
+    aput-object p2, v2, p0
 
     const/4 p0, 0x3
 
-    aput-object p3, p8, p0
+    aput-object p3, v2, p0
 
     const/4 p0, 0x4
 
-    aput-object p4, p8, p0
+    aput-object p4, v2, p0
 
     const/4 p0, 0x5
 
-    aput-object p5, p8, p0
+    aput-object p5, v2, p0
 
     const/4 p0, 0x6
 
-    aput-object p6, p8, p0
+    aput-object v0, v2, p0
 
     const/4 p0, 0x7
 
-    aput-object p7, p8, p0
+    aput-object v1, v2, p0
 
     .line 34
-    invoke-static {p8}, Lcom/google/common/collect/ImmutableSortedMap;->fromEntries([Ljava/util/Map$Entry;)Lcom/google/common/collect/ImmutableSortedMap;
+    invoke-static {v2}, Lcom/google/common/collect/ImmutableSortedMap;->fromEntries([Ljava/util/Map$Entry;)Lcom/google/common/collect/ImmutableSortedMap;
 
     move-result-object p0
 
@@ -1421,7 +1430,7 @@
 .end method
 
 .method public static of(Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableSortedMap;
-    .locals 11
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K::",
@@ -1435,100 +1444,100 @@
     .end annotation
 
     .line 35
-    invoke-static {p0, p1}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    invoke-static/range {p0 .. p1}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v0
+    move-result-object p0
 
     .line 36
-    invoke-static {p2, p3}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    invoke-static/range {p2 .. p3}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v1
+    move-result-object p1
 
     .line 37
     invoke-static/range {p4 .. p5}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v2
+    move-result-object p2
 
     .line 38
     invoke-static/range {p6 .. p7}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v3
+    move-result-object p3
 
     .line 39
     invoke-static/range {p8 .. p9}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v4
+    move-result-object p4
 
     .line 40
     invoke-static/range {p10 .. p11}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v5
+    move-result-object v0
 
     .line 41
     invoke-static/range {p12 .. p13}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v6
+    move-result-object v1
 
     .line 42
     invoke-static/range {p14 .. p15}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v7
+    move-result-object v2
 
     .line 43
     invoke-static/range {p16 .. p17}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v8
+    move-result-object v3
 
-    const/16 v9, 0x9
+    const/16 v4, 0x9
 
-    new-array v9, v9, [Ljava/util/Map$Entry;
+    new-array v4, v4, [Ljava/util/Map$Entry;
 
-    const/4 v10, 0x0
+    const/4 v5, 0x0
 
-    aput-object v0, v9, v10
+    aput-object p0, v4, v5
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
 
-    aput-object v1, v9, v0
+    aput-object p1, v4, p0
 
-    const/4 v0, 0x2
+    const/4 p0, 0x2
 
-    aput-object v2, v9, v0
+    aput-object p2, v4, p0
 
-    const/4 v0, 0x3
+    const/4 p0, 0x3
 
-    aput-object v3, v9, v0
+    aput-object p3, v4, p0
 
-    const/4 v0, 0x4
+    const/4 p0, 0x4
 
-    aput-object v4, v9, v0
+    aput-object p4, v4, p0
 
-    const/4 v0, 0x5
+    const/4 p0, 0x5
 
-    aput-object v5, v9, v0
+    aput-object v0, v4, p0
 
-    const/4 v0, 0x6
+    const/4 p0, 0x6
 
-    aput-object v6, v9, v0
+    aput-object v1, v4, p0
 
-    const/4 v0, 0x7
+    const/4 p0, 0x7
 
-    aput-object v7, v9, v0
+    aput-object v2, v4, p0
 
-    const/16 v0, 0x8
+    const/16 p0, 0x8
 
-    aput-object v8, v9, v0
+    aput-object v3, v4, p0
 
     .line 44
-    invoke-static {v9}, Lcom/google/common/collect/ImmutableSortedMap;->fromEntries([Ljava/util/Map$Entry;)Lcom/google/common/collect/ImmutableSortedMap;
+    invoke-static {v4}, Lcom/google/common/collect/ImmutableSortedMap;->fromEntries([Ljava/util/Map$Entry;)Lcom/google/common/collect/ImmutableSortedMap;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public static of(Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;Ljava/lang/Comparable;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableSortedMap;
-    .locals 12
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K::",
@@ -1542,105 +1551,105 @@
     .end annotation
 
     .line 45
-    invoke-static {p0, p1}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    invoke-static/range {p0 .. p1}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v0
+    move-result-object p0
 
     .line 46
-    invoke-static {p2, p3}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
+    invoke-static/range {p2 .. p3}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v1
+    move-result-object p1
 
     .line 47
     invoke-static/range {p4 .. p5}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v2
+    move-result-object p2
 
     .line 48
     invoke-static/range {p6 .. p7}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v3
+    move-result-object p3
 
     .line 49
     invoke-static/range {p8 .. p9}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v4
+    move-result-object v0
 
     .line 50
     invoke-static/range {p10 .. p11}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v5
+    move-result-object v1
 
     .line 51
     invoke-static/range {p12 .. p13}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v6
+    move-result-object v2
 
     .line 52
     invoke-static/range {p14 .. p15}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v7
+    move-result-object v3
 
     .line 53
     invoke-static/range {p16 .. p17}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v8
+    move-result-object v4
 
     .line 54
     invoke-static/range {p18 .. p19}, Lcom/google/common/collect/ImmutableMap;->entryOf(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v9
+    move-result-object v5
 
-    const/16 v10, 0xa
+    const/16 v6, 0xa
 
-    new-array v10, v10, [Ljava/util/Map$Entry;
+    new-array v6, v6, [Ljava/util/Map$Entry;
 
-    const/4 v11, 0x0
+    const/4 v7, 0x0
 
-    aput-object v0, v10, v11
+    aput-object p0, v6, v7
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
 
-    aput-object v1, v10, v0
+    aput-object p1, v6, p0
 
-    const/4 v0, 0x2
+    const/4 p0, 0x2
 
-    aput-object v2, v10, v0
+    aput-object p2, v6, p0
 
-    const/4 v0, 0x3
+    const/4 p0, 0x3
 
-    aput-object v3, v10, v0
+    aput-object p3, v6, p0
 
-    const/4 v0, 0x4
+    const/4 p0, 0x4
 
-    aput-object v4, v10, v0
+    aput-object v0, v6, p0
 
-    const/4 v0, 0x5
+    const/4 p0, 0x5
 
-    aput-object v5, v10, v0
+    aput-object v1, v6, p0
 
-    const/4 v0, 0x6
+    const/4 p0, 0x6
 
-    aput-object v6, v10, v0
+    aput-object v2, v6, p0
 
-    const/4 v0, 0x7
+    const/4 p0, 0x7
 
-    aput-object v7, v10, v0
+    aput-object v3, v6, p0
 
-    const/16 v0, 0x8
+    const/16 p0, 0x8
 
-    aput-object v8, v10, v0
+    aput-object v4, v6, p0
 
-    const/16 v0, 0x9
+    const/16 p0, 0x9
 
-    aput-object v9, v10, v0
+    aput-object v5, v6, p0
 
     .line 55
-    invoke-static {v10}, Lcom/google/common/collect/ImmutableSortedMap;->fromEntries([Ljava/util/Map$Entry;)Lcom/google/common/collect/ImmutableSortedMap;
+    invoke-static {v6}, Lcom/google/common/collect/ImmutableSortedMap;->fromEntries([Ljava/util/Map$Entry;)Lcom/google/common/collect/ImmutableSortedMap;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method private static of(Ljava/util/Comparator;Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableSortedMap;
@@ -1710,6 +1719,26 @@
     return-object v0
 .end method
 
+.method private readObject(Ljava/io/ObjectInputStream;)V
+    .locals 0
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/InvalidObjectException;
+        }
+    .end annotation
+
+    new-instance p0, Ljava/io/InvalidObjectException;
+
+    const-string p1, "Use SerializedForm"
+
+    invoke-direct {p0, p1}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
 .method public static reverseOrder()Lcom/google/common/collect/ImmutableSortedMap$Builder;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
@@ -1751,9 +1780,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     const/4 v0, 0x1
 
     invoke-virtual {p0, p1, v0}, Lcom/google/common/collect/ImmutableSortedMap;->tailMap(Ljava/lang/Object;Z)Lcom/google/common/collect/ImmutableSortedMap;
@@ -1773,9 +1799,6 @@
         value = {
             "(TK;)TK;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-virtual {p0, p1}, Lcom/google/common/collect/ImmutableSortedMap;->ceilingEntry(Ljava/lang/Object;)Ljava/util/Map$Entry;
@@ -1831,17 +1854,14 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Lcom/google/common/collect/ImmutableSortedMap$1EntrySet;
 
     invoke-direct {v0, p0}, Lcom/google/common/collect/ImmutableSortedMap$1EntrySet;-><init>(Lcom/google/common/collect/ImmutableSortedMap;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public createKeySet()Lcom/google/common/collect/ImmutableSet;
@@ -2030,9 +2050,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p0}, Lcom/google/common/collect/ImmutableMap;->isEmpty()Z
 
     move-result v0
@@ -2041,7 +2058,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/common/collect/ImmutableSortedMap;->entrySet()Lcom/google/common/collect/ImmutableSet;
@@ -2060,7 +2077,6 @@
 
     check-cast p0, Ljava/util/Map$Entry;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2093,9 +2109,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     const/4 v0, 0x1
 
     invoke-virtual {p0, p1, v0}, Lcom/google/common/collect/ImmutableSortedMap;->headMap(Ljava/lang/Object;Z)Lcom/google/common/collect/ImmutableSortedMap;
@@ -2117,9 +2130,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p0, p1}, Lcom/google/common/collect/ImmutableSortedMap;->floorEntry(Ljava/lang/Object;)Ljava/util/Map$Entry;
 
     move-result-object p0
@@ -2133,19 +2143,12 @@
 
 .method public get(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
             ")TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     iget-object v0, p0, Lcom/google/common/collect/ImmutableSortedMap;->keySet:Lcom/google/common/collect/RegularImmutableSortedSet;
@@ -2160,7 +2163,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/common/collect/ImmutableSortedMap;->valueList:Lcom/google/common/collect/ImmutableList;
@@ -2169,7 +2172,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2255,9 +2257,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     const/4 v0, 0x0
 
     invoke-virtual {p0, p1, v0}, Lcom/google/common/collect/ImmutableSortedMap;->tailMap(Ljava/lang/Object;Z)Lcom/google/common/collect/ImmutableSortedMap;
@@ -2277,9 +2276,6 @@
         value = {
             "(TK;)TK;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-virtual {p0, p1}, Lcom/google/common/collect/ImmutableSortedMap;->higherEntry(Ljava/lang/Object;)Ljava/util/Map$Entry;
@@ -2317,13 +2313,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2375,9 +2370,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p0}, Lcom/google/common/collect/ImmutableMap;->isEmpty()Z
 
     move-result v0
@@ -2386,7 +2378,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/common/collect/ImmutableSortedMap;->entrySet()Lcom/google/common/collect/ImmutableSet;
@@ -2409,7 +2401,6 @@
 
     check-cast p0, Ljava/util/Map$Entry;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2442,9 +2433,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     const/4 v0, 0x0
 
     invoke-virtual {p0, p1, v0}, Lcom/google/common/collect/ImmutableSortedMap;->headMap(Ljava/lang/Object;Z)Lcom/google/common/collect/ImmutableSortedMap;
@@ -2464,9 +2452,6 @@
         value = {
             "(TK;)TK;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-virtual {p0, p1}, Lcom/google/common/collect/ImmutableSortedMap;->lowerEntry(Ljava/lang/Object;)Ljava/util/Map$Entry;
@@ -2527,9 +2512,6 @@
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     new-instance p0, Ljava/lang/UnsupportedOperationException;
 
     invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
@@ -2555,9 +2537,6 @@
     .end annotation
 
     .annotation runtime Ljava/lang/Deprecated;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     new-instance p0, Ljava/lang/UnsupportedOperationException;
@@ -2778,6 +2757,8 @@
 
 .method public writeReplace()Ljava/lang/Object;
     .locals 1
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
 
     new-instance v0, Lcom/google/common/collect/ImmutableSortedMap$SerializedForm;
 

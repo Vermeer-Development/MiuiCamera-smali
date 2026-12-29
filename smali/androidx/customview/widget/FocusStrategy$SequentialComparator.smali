@@ -127,7 +127,7 @@
 
     if-eqz p0, :cond_2
 
-    move v2, v3
+    return v3
 
     :cond_2
     return v2
@@ -139,13 +139,10 @@
 
     if-eqz p0, :cond_4
 
-    goto :goto_0
+    return v2
 
     :cond_4
-    move v2, v3
-
-    :goto_0
-    return v2
+    return v3
 
     :cond_5
     iget p1, v0, Landroid/graphics/Rect;->bottom:I
@@ -172,7 +169,7 @@
 
     if-eqz p0, :cond_8
 
-    move v2, v3
+    return v3
 
     :cond_8
     return v2
@@ -184,13 +181,10 @@
 
     if-eqz p0, :cond_a
 
-    goto :goto_1
+    return v2
 
     :cond_a
-    move v2, v3
-
-    :goto_1
-    return v2
+    return v3
 
     :cond_b
     const/4 p0, 0x0

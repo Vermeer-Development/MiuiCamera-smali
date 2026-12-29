@@ -32,9 +32,6 @@
             "TE;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private elemCount:I
@@ -48,9 +45,6 @@
             "TE;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private pred:Lcom/google/common/collect/TreeMultiset$AvlNode;
@@ -59,9 +53,6 @@
             "Lcom/google/common/collect/TreeMultiset$AvlNode<",
             "TE;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -72,9 +63,6 @@
             "TE;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private succ:Lcom/google/common/collect/TreeMultiset$AvlNode;
@@ -83,9 +71,6 @@
             "Lcom/google/common/collect/TreeMultiset$AvlNode<",
             "TE;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -434,9 +419,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p0}, Lcom/google/common/collect/TreeMultiset$AvlNode;->getElement()Ljava/lang/Object;
 
     move-result-object v0
@@ -464,12 +446,12 @@
 
     check-cast p0, Lcom/google/common/collect/TreeMultiset$AvlNode;
 
-    :goto_0
     return-object p0
 
     :cond_1
     if-nez v0, :cond_2
 
+    :goto_0
     return-object p0
 
     :cond_2
@@ -479,14 +461,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_1
+    return-object p0
 
     :cond_3
     invoke-direct {p0, p1, p2}, Lcom/google/common/collect/TreeMultiset$AvlNode;->ceiling(Ljava/util/Comparator;Ljava/lang/Object;)Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -498,9 +479,6 @@
             "Lcom/google/common/collect/TreeMultiset$AvlNode<",
             "TE;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     iget v0, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->elemCount:I
@@ -631,9 +609,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p0}, Lcom/google/common/collect/TreeMultiset$AvlNode;->getElement()Ljava/lang/Object;
 
     move-result-object v0
@@ -661,12 +636,12 @@
 
     check-cast p0, Lcom/google/common/collect/TreeMultiset$AvlNode;
 
-    :goto_0
     return-object p0
 
     :cond_1
     if-nez v0, :cond_2
 
+    :goto_0
     return-object p0
 
     :cond_2
@@ -676,23 +651,18 @@
 
     const/4 p0, 0x0
 
-    goto :goto_1
+    return-object p0
 
     :cond_3
     invoke-direct {p0, p1, p2}, Lcom/google/common/collect/TreeMultiset$AvlNode;->floor(Ljava/util/Comparator;Ljava/lang/Object;)Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 
 .method private static height(Lcom/google/common/collect/TreeMultiset$AvlNode;)I
     .locals 0
-    .param p0    # Lcom/google/common/collect/TreeMultiset$AvlNode;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -705,12 +675,11 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->height:I
 
-    :goto_0
     return p0
 .end method
 
@@ -908,9 +877,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     iget-object v0, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->right:Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     if-nez v0, :cond_0
@@ -959,9 +925,6 @@
             "Lcom/google/common/collect/TreeMultiset$AvlNode<",
             "TE;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     iget-object v0, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->left:Lcom/google/common/collect/TreeMultiset$AvlNode;
@@ -1115,10 +1078,6 @@
 
 .method private static totalCount(Lcom/google/common/collect/TreeMultiset$AvlNode;)J
     .locals 2
-    .param p0    # Lcom/google/common/collect/TreeMultiset$AvlNode;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1131,12 +1090,11 @@
 
     const-wide/16 v0, 0x0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget-wide v0, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -1223,7 +1181,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 
     :cond_3
@@ -1273,14 +1230,14 @@
 
     if-ne p1, v3, :cond_6
 
-    goto :goto_1
+    :goto_0
+    return-object p0
 
     :cond_6
     invoke-direct {p0}, Lcom/google/common/collect/TreeMultiset$AvlNode;->rebalance()Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
     :cond_7
@@ -1300,12 +1257,12 @@
 
     if-gtz p1, :cond_8
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_8
     move v1, v2
 
-    :goto_2
+    :goto_1
     invoke-static {v1}, Lcom/google/common/base/Preconditions;->checkArgument(Z)V
 
     iget p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->elemCount:I
@@ -1353,15 +1310,14 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     invoke-virtual {p0, p1, p2}, Lcom/google/common/collect/TreeMultiset$AvlNode;->count(Ljava/util/Comparator;Ljava/lang/Object;)I
 
-    move-result v1
+    move-result p0
 
-    :goto_0
-    return v1
+    return p0
 
     :cond_1
     if-lez v0, :cond_3
@@ -1370,15 +1326,14 @@
 
     if-nez p0, :cond_2
 
-    goto :goto_1
+    return v1
 
     :cond_2
     invoke-virtual {p0, p1, p2}, Lcom/google/common/collect/TreeMultiset$AvlNode;->count(Ljava/util/Comparator;Ljava/lang/Object;)I
 
-    move-result v1
+    move-result p0
 
-    :goto_1
-    return v1
+    return p0
 
     :cond_3
     iget p0, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->elemCount:I
@@ -1428,9 +1383,6 @@
             "Lcom/google/common/collect/TreeMultiset$AvlNode<",
             "TE;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-virtual {p0}, Lcom/google/common/collect/TreeMultiset$AvlNode;->getElement()Ljava/lang/Object;
@@ -1495,14 +1447,13 @@
     :goto_0
     if-nez p1, :cond_3
 
-    goto :goto_1
+    return-object p0
 
     :cond_3
     invoke-direct {p0}, Lcom/google/common/collect/TreeMultiset$AvlNode;->rebalance()Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
     :cond_4
@@ -1543,7 +1494,7 @@
 
     iput-wide p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_6
     iget-wide p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
@@ -1555,7 +1506,7 @@
     iput-wide p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
 
     :cond_7
-    :goto_2
+    :goto_1
     invoke-direct {p0}, Lcom/google/common/collect/TreeMultiset$AvlNode;->rebalance()Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p0
@@ -1607,9 +1558,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     .line 26
     invoke-virtual {p0}, Lcom/google/common/collect/TreeMultiset$AvlNode;->getElement()Ljava/lang/Object;
 
@@ -1621,29 +1569,28 @@
 
     const/4 v1, 0x0
 
-    if-gez v0, :cond_5
+    if-gez v0, :cond_4
 
     .line 27
     iget-object v2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->left:Lcom/google/common/collect/TreeMultiset$AvlNode;
 
-    if-nez v2, :cond_1
+    if-nez v2, :cond_0
 
     .line 28
     aput v1, p5, v1
 
-    if-nez p3, :cond_0
+    if-nez p3, :cond_b
 
-    if-lez p4, :cond_0
+    if-lez p4, :cond_b
 
     .line 29
     invoke-direct {p0, p2, p4}, Lcom/google/common/collect/TreeMultiset$AvlNode;->addLeftChild(Ljava/lang/Object;I)Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p0
 
-    :cond_0
     return-object p0
 
-    :cond_1
+    :cond_0
     move-object v3, p1
 
     move-object v4, p2
@@ -1662,13 +1609,13 @@
     iput-object p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->left:Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     .line 31
-    aget p1, p5, v1
+    aget p1, v7, v1
 
-    if-ne p1, p3, :cond_4
+    if-ne p1, v5, :cond_3
 
-    if-nez p4, :cond_2
+    if-nez v6, :cond_1
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_1
 
     .line 32
     iget p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->distinctElements:I
@@ -1679,10 +1626,10 @@
 
     goto :goto_0
 
-    :cond_2
-    if-lez p4, :cond_3
+    :cond_1
+    if-lez v6, :cond_2
 
-    if-nez p1, :cond_3
+    if-nez p1, :cond_2
 
     .line 33
     iget p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->distinctElements:I
@@ -1692,11 +1639,11 @@
     iput p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->distinctElements:I
 
     .line 34
-    :cond_3
+    :cond_2
     :goto_0
     iget-wide p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
 
-    sub-int/2addr p4, p1
+    sub-int p4, v6, p1
 
     int-to-long p4, p4
 
@@ -1705,37 +1652,14 @@
     iput-wide p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
 
     .line 35
-    :cond_4
+    :cond_3
     invoke-direct {p0}, Lcom/google/common/collect/TreeMultiset$AvlNode;->rebalance()Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p0
 
     return-object p0
 
-    :cond_5
-    if-lez v0, :cond_b
-
-    .line 36
-    iget-object v2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->right:Lcom/google/common/collect/TreeMultiset$AvlNode;
-
-    if-nez v2, :cond_7
-
-    .line 37
-    aput v1, p5, v1
-
-    if-nez p3, :cond_6
-
-    if-lez p4, :cond_6
-
-    .line 38
-    invoke-direct {p0, p2, p4}, Lcom/google/common/collect/TreeMultiset$AvlNode;->addRightChild(Ljava/lang/Object;I)Lcom/google/common/collect/TreeMultiset$AvlNode;
-
-    move-result-object p0
-
-    :cond_6
-    return-object p0
-
-    :cond_7
+    :cond_4
     move-object v3, p1
 
     move-object v4, p2
@@ -1746,7 +1670,29 @@
 
     move-object v7, p5
 
+    if-lez v0, :cond_9
+
+    .line 36
+    iget-object v2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->right:Lcom/google/common/collect/TreeMultiset$AvlNode;
+
+    if-nez v2, :cond_5
+
+    .line 37
+    aput v1, v7, v1
+
+    if-nez v5, :cond_b
+
+    if-lez v6, :cond_b
+
+    .line 38
+    invoke-direct {p0, v4, v6}, Lcom/google/common/collect/TreeMultiset$AvlNode;->addRightChild(Ljava/lang/Object;I)Lcom/google/common/collect/TreeMultiset$AvlNode;
+
+    move-result-object p0
+
+    return-object p0
+
     .line 39
+    :cond_5
     invoke-virtual/range {v2 .. v7}, Lcom/google/common/collect/TreeMultiset$AvlNode;->setCount(Ljava/util/Comparator;Ljava/lang/Object;II[I)Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p1
@@ -1754,13 +1700,13 @@
     iput-object p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->right:Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     .line 40
-    aget p1, p5, v1
+    aget p1, v7, v1
 
-    if-ne p1, p3, :cond_a
+    if-ne p1, v5, :cond_8
 
-    if-nez p4, :cond_8
+    if-nez v6, :cond_6
 
-    if-eqz p1, :cond_8
+    if-eqz p1, :cond_6
 
     .line 41
     iget p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->distinctElements:I
@@ -1771,10 +1717,10 @@
 
     goto :goto_1
 
-    :cond_8
-    if-lez p4, :cond_9
+    :cond_6
+    if-lez v6, :cond_7
 
-    if-nez p1, :cond_9
+    if-nez p1, :cond_7
 
     .line 42
     iget p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->distinctElements:I
@@ -1784,11 +1730,11 @@
     iput p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->distinctElements:I
 
     .line 43
-    :cond_9
+    :cond_7
     :goto_1
     iget-wide p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
 
-    sub-int/2addr p4, p1
+    sub-int p4, v6, p1
 
     int-to-long p4, p4
 
@@ -1797,7 +1743,7 @@
     iput-wide p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
 
     .line 44
-    :cond_a
+    :cond_8
     invoke-direct {p0}, Lcom/google/common/collect/TreeMultiset$AvlNode;->rebalance()Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p0
@@ -1805,14 +1751,14 @@
     return-object p0
 
     .line 45
-    :cond_b
+    :cond_9
     iget p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->elemCount:I
 
-    aput p1, p5, v1
+    aput p1, v7, v1
 
-    if-ne p3, p1, :cond_d
+    if-ne v5, p1, :cond_b
 
-    if-nez p4, :cond_c
+    if-nez v6, :cond_a
 
     .line 46
     invoke-direct {p0}, Lcom/google/common/collect/TreeMultiset$AvlNode;->deleteMe()Lcom/google/common/collect/TreeMultiset$AvlNode;
@@ -1822,21 +1768,21 @@
     return-object p0
 
     .line 47
-    :cond_c
+    :cond_a
     iget-wide p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
 
-    sub-int p1, p4, p1
+    sub-int p4, v6, p1
 
-    int-to-long v0, p1
+    int-to-long p4, p4
 
-    add-long/2addr p2, v0
+    add-long/2addr p2, p4
 
     iput-wide p2, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
 
     .line 48
-    iput p4, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->elemCount:I
+    iput v6, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->elemCount:I
 
-    :cond_d
+    :cond_b
     return-object p0
 .end method
 
@@ -1856,9 +1802,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     .line 1
     invoke-virtual {p0}, Lcom/google/common/collect/TreeMultiset$AvlNode;->getElement()Ljava/lang/Object;
 
@@ -1870,40 +1813,39 @@
 
     const/4 v1, 0x0
 
-    if-gez v0, :cond_4
+    if-gez v0, :cond_3
 
     .line 2
     iget-object v0, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->left:Lcom/google/common/collect/TreeMultiset$AvlNode;
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
 
     .line 3
     aput v1, p4, v1
 
-    if-lez p3, :cond_0
+    if-lez p3, :cond_4
 
     .line 4
     invoke-direct {p0, p2, p3}, Lcom/google/common/collect/TreeMultiset$AvlNode;->addLeftChild(Ljava/lang/Object;I)Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p0
 
-    :cond_0
     return-object p0
 
     .line 5
-    :cond_1
+    :cond_0
     invoke-virtual {v0, p1, p2, p3, p4}, Lcom/google/common/collect/TreeMultiset$AvlNode;->setCount(Ljava/util/Comparator;Ljava/lang/Object;I[I)Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p1
 
     iput-object p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->left:Lcom/google/common/collect/TreeMultiset$AvlNode;
 
-    if-nez p3, :cond_2
+    if-nez p3, :cond_1
 
     .line 6
     aget p1, p4, v1
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_1
 
     .line 7
     iget p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->distinctElements:I
@@ -1914,13 +1856,13 @@
 
     goto :goto_0
 
-    :cond_2
-    if-lez p3, :cond_3
+    :cond_1
+    if-lez p3, :cond_2
 
     .line 8
     aget p1, p4, v1
 
-    if-nez p1, :cond_3
+    if-nez p1, :cond_2
 
     .line 9
     iget p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->distinctElements:I
@@ -1930,7 +1872,7 @@
     iput p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->distinctElements:I
 
     .line 10
-    :cond_3
+    :cond_2
     :goto_0
     iget-wide p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
 
@@ -1951,41 +1893,41 @@
 
     return-object p0
 
-    :cond_4
-    if-lez v0, :cond_9
+    :cond_3
+    if-lez v0, :cond_8
 
     .line 12
     iget-object v0, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->right:Lcom/google/common/collect/TreeMultiset$AvlNode;
 
-    if-nez v0, :cond_6
+    if-nez v0, :cond_5
 
     .line 13
     aput v1, p4, v1
 
-    if-lez p3, :cond_5
+    if-lez p3, :cond_4
 
     .line 14
     invoke-direct {p0, p2, p3}, Lcom/google/common/collect/TreeMultiset$AvlNode;->addRightChild(Ljava/lang/Object;I)Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p0
 
-    :cond_5
+    :cond_4
     return-object p0
 
     .line 15
-    :cond_6
+    :cond_5
     invoke-virtual {v0, p1, p2, p3, p4}, Lcom/google/common/collect/TreeMultiset$AvlNode;->setCount(Ljava/util/Comparator;Ljava/lang/Object;I[I)Lcom/google/common/collect/TreeMultiset$AvlNode;
 
     move-result-object p1
 
     iput-object p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->right:Lcom/google/common/collect/TreeMultiset$AvlNode;
 
-    if-nez p3, :cond_7
+    if-nez p3, :cond_6
 
     .line 16
     aget p1, p4, v1
 
-    if-eqz p1, :cond_7
+    if-eqz p1, :cond_6
 
     .line 17
     iget p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->distinctElements:I
@@ -1996,13 +1938,13 @@
 
     goto :goto_1
 
-    :cond_7
-    if-lez p3, :cond_8
+    :cond_6
+    if-lez p3, :cond_7
 
     .line 18
     aget p1, p4, v1
 
-    if-nez p1, :cond_8
+    if-nez p1, :cond_7
 
     .line 19
     iget p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->distinctElements:I
@@ -2012,7 +1954,7 @@
     iput p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->distinctElements:I
 
     .line 20
-    :cond_8
+    :cond_7
     :goto_1
     iget-wide p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
 
@@ -2034,12 +1976,12 @@
     return-object p0
 
     .line 22
-    :cond_9
+    :cond_8
     iget p1, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->elemCount:I
 
     aput p1, p4, v1
 
-    if-nez p3, :cond_a
+    if-nez p3, :cond_9
 
     .line 23
     invoke-direct {p0}, Lcom/google/common/collect/TreeMultiset$AvlNode;->deleteMe()Lcom/google/common/collect/TreeMultiset$AvlNode;
@@ -2049,7 +1991,7 @@
     return-object p0
 
     .line 24
-    :cond_a
+    :cond_9
     iget-wide v0, p0, Lcom/google/common/collect/TreeMultiset$AvlNode;->totalCount:J
 
     sub-int p1, p3, p1

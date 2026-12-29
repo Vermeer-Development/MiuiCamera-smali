@@ -42,7 +42,7 @@
         "tlsVersions",
         "-deprecated_supportsTlsExtensions",
         "()Z",
-        "Lkf/A;",
+        "Lnf/x;",
         "apply$okhttp",
         "(Ljavax/net/ssl/SSLSocket;Z)V",
         "apply",
@@ -101,7 +101,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 25
+    .locals 18
 
     new-instance v0, Lokhttp3/ConnectionSpec$Companion;
 
@@ -111,79 +111,43 @@
 
     sput-object v0, Lokhttp3/ConnectionSpec;->Companion:Lokhttp3/ConnectionSpec$Companion;
 
-    sget-object v0, Lokhttp3/CipherSuite;->TLS_AES_128_GCM_SHA256:Lokhttp3/CipherSuite;
+    sget-object v2, Lokhttp3/CipherSuite;->TLS_AES_128_GCM_SHA256:Lokhttp3/CipherSuite;
 
-    sget-object v1, Lokhttp3/CipherSuite;->TLS_AES_256_GCM_SHA384:Lokhttp3/CipherSuite;
+    sget-object v3, Lokhttp3/CipherSuite;->TLS_AES_256_GCM_SHA384:Lokhttp3/CipherSuite;
 
-    sget-object v11, Lokhttp3/CipherSuite;->TLS_CHACHA20_POLY1305_SHA256:Lokhttp3/CipherSuite;
+    sget-object v4, Lokhttp3/CipherSuite;->TLS_CHACHA20_POLY1305_SHA256:Lokhttp3/CipherSuite;
 
-    sget-object v12, Lokhttp3/CipherSuite;->TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256:Lokhttp3/CipherSuite;
+    sget-object v5, Lokhttp3/CipherSuite;->TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256:Lokhttp3/CipherSuite;
 
-    sget-object v13, Lokhttp3/CipherSuite;->TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256:Lokhttp3/CipherSuite;
+    sget-object v6, Lokhttp3/CipherSuite;->TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256:Lokhttp3/CipherSuite;
 
-    sget-object v14, Lokhttp3/CipherSuite;->TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384:Lokhttp3/CipherSuite;
+    sget-object v7, Lokhttp3/CipherSuite;->TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384:Lokhttp3/CipherSuite;
 
-    sget-object v15, Lokhttp3/CipherSuite;->TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384:Lokhttp3/CipherSuite;
+    sget-object v8, Lokhttp3/CipherSuite;->TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384:Lokhttp3/CipherSuite;
 
-    sget-object v16, Lokhttp3/CipherSuite;->TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256:Lokhttp3/CipherSuite;
+    sget-object v9, Lokhttp3/CipherSuite;->TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256:Lokhttp3/CipherSuite;
 
-    sget-object v17, Lokhttp3/CipherSuite;->TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256:Lokhttp3/CipherSuite;
-
-    move-object v2, v0
-
-    move-object v3, v1
-
-    move-object v4, v11
-
-    move-object v5, v12
-
-    move-object v6, v13
-
-    move-object v7, v14
-
-    move-object v8, v15
-
-    move-object/from16 v9, v16
-
-    move-object/from16 v10, v17
+    sget-object v10, Lokhttp3/CipherSuite;->TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256:Lokhttp3/CipherSuite;
 
     filled-new-array/range {v2 .. v10}, [Lokhttp3/CipherSuite;
 
-    move-result-object v10
+    move-result-object v0
 
-    sput-object v10, Lokhttp3/ConnectionSpec;->RESTRICTED_CIPHER_SUITES:[Lokhttp3/CipherSuite;
+    sput-object v0, Lokhttp3/ConnectionSpec;->RESTRICTED_CIPHER_SUITES:[Lokhttp3/CipherSuite;
 
-    sget-object v18, Lokhttp3/CipherSuite;->TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA:Lokhttp3/CipherSuite;
+    sget-object v11, Lokhttp3/CipherSuite;->TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA:Lokhttp3/CipherSuite;
 
-    sget-object v19, Lokhttp3/CipherSuite;->TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA:Lokhttp3/CipherSuite;
+    sget-object v12, Lokhttp3/CipherSuite;->TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA:Lokhttp3/CipherSuite;
 
-    sget-object v20, Lokhttp3/CipherSuite;->TLS_RSA_WITH_AES_128_GCM_SHA256:Lokhttp3/CipherSuite;
+    sget-object v13, Lokhttp3/CipherSuite;->TLS_RSA_WITH_AES_128_GCM_SHA256:Lokhttp3/CipherSuite;
 
-    sget-object v21, Lokhttp3/CipherSuite;->TLS_RSA_WITH_AES_256_GCM_SHA384:Lokhttp3/CipherSuite;
+    sget-object v14, Lokhttp3/CipherSuite;->TLS_RSA_WITH_AES_256_GCM_SHA384:Lokhttp3/CipherSuite;
 
-    sget-object v22, Lokhttp3/CipherSuite;->TLS_RSA_WITH_AES_128_CBC_SHA:Lokhttp3/CipherSuite;
+    sget-object v15, Lokhttp3/CipherSuite;->TLS_RSA_WITH_AES_128_CBC_SHA:Lokhttp3/CipherSuite;
 
-    sget-object v23, Lokhttp3/CipherSuite;->TLS_RSA_WITH_AES_256_CBC_SHA:Lokhttp3/CipherSuite;
+    sget-object v16, Lokhttp3/CipherSuite;->TLS_RSA_WITH_AES_256_CBC_SHA:Lokhttp3/CipherSuite;
 
-    sget-object v24, Lokhttp3/CipherSuite;->TLS_RSA_WITH_3DES_EDE_CBC_SHA:Lokhttp3/CipherSuite;
-
-    move-object v0, v10
-
-    move-object/from16 v10, v17
-
-    move-object/from16 v11, v18
-
-    move-object/from16 v12, v19
-
-    move-object/from16 v13, v20
-
-    move-object/from16 v14, v21
-
-    move-object/from16 v15, v22
-
-    move-object/from16 v16, v23
-
-    move-object/from16 v17, v24
+    sget-object v17, Lokhttp3/CipherSuite;->TLS_RSA_WITH_3DES_EDE_CBC_SHA:Lokhttp3/CipherSuite;
 
     filled-new-array/range {v2 .. v17}, [Lokhttp3/CipherSuite;
 
@@ -361,7 +325,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v1, "sslSocket.enabledCipherSuites"
+    const-string v1, "sslSocket.enabledCipherSuites"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -393,13 +357,13 @@
 
     move-result-object v1
 
-    const-string/jumbo v2, "sslSocket.enabledProtocols"
+    const-string v2, "sslSocket.enabledProtocols"
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     iget-object v2, p0, Lokhttp3/ConnectionSpec;->tlsVersionsAsString:[Ljava/lang/String;
 
-    sget-object v3, Lnf/a;->a:Lnf/a;
+    sget-object v3, Lqf/a;->a:Lqf/a;
 
     invoke-static {v1, v2, v3}, Lokhttp3/internal/Util;->intersect([Ljava/lang/String;[Ljava/lang/String;Ljava/util/Comparator;)[Ljava/lang/String;
 
@@ -417,7 +381,7 @@
 
     move-result-object p1
 
-    const-string/jumbo v2, "supportedCipherSuites"
+    const-string v2, "supportedCipherSuites"
 
     invoke-static {p1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -445,7 +409,7 @@
 
     aget-object p1, p1, v2
 
-    const-string/jumbo p2, "supportedCipherSuites[indexOfFallbackScsv]"
+    const-string p2, "supportedCipherSuites[indexOfFallbackScsv]"
 
     invoke-static {p1, p2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -472,7 +436,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "tlsVersionsIntersection"
+    const-string p1, "tlsVersionsIntersection"
 
     invoke-static {v1, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -544,7 +508,7 @@
 .method public final apply$okhttp(Ljavax/net/ssl/SSLSocket;Z)V
     .locals 1
 
-    const-string/jumbo v0, "sslSocket"
+    const-string v0, "sslSocket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -594,7 +558,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_1
+    return-object p0
 
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
@@ -625,11 +589,10 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {v0}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v0}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -754,19 +717,18 @@
 
     add-int/2addr v2, p0
 
-    goto :goto_2
+    return v2
 
     :cond_2
-    const/16 v2, 0x11
+    const/16 p0, 0x11
 
-    :goto_2
-    return v2
+    return p0
 .end method
 
 .method public final isCompatible(Ljavax/net/ssl/SSLSocket;)Z
     .locals 4
 
-    const-string/jumbo v0, "socket"
+    const-string v0, "socket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -787,7 +749,7 @@
 
     move-result-object v2
 
-    sget-object v3, Lnf/a;->a:Lnf/a;
+    sget-object v3, Lqf/a;->a:Lqf/a;
 
     invoke-static {v0, v2, v3}, Lokhttp3/internal/Util;->hasIntersection([Ljava/lang/String;[Ljava/lang/String;Ljava/util/Comparator;)Z
 
@@ -859,7 +821,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_1
+    return-object p0
 
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
@@ -890,11 +852,10 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {v0}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v0}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -950,7 +911,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, Landroidx/appcompat/app/h;->l(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LAc/d0;->j(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
 
     move-result-object p0
 

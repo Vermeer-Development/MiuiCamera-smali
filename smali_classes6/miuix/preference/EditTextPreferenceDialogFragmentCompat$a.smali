@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LJi/d;
+.implements LNi/d;
 
 
 # annotations
@@ -51,7 +51,7 @@
 
     iget-object p0, p0, Lmiuix/preference/EditTextPreferenceDialogFragmentCompat$a;->a:Lmiuix/preference/EditTextPreferenceDialogFragmentCompat;
 
-    invoke-virtual {p0, p1}, Lmiuix/preference/EditTextPreferenceDialogFragmentCompat;->J9(Lmiuix/appcompat/app/AlertDialog$a;)V
+    invoke-virtual {p0, p1}, Lmiuix/preference/EditTextPreferenceDialogFragmentCompat;->V9(Lmiuix/appcompat/app/AlertDialog$a;)V
 
     return-void
 .end method

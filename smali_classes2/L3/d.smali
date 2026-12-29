@@ -1,47 +1,51 @@
 .class public final LL3/d;
-.super LL3/r;
+.super Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitUninstallReporter;
 .source "SourceFile"
 
 
-# instance fields
-.field public g:LL3/e;
-
-
 # virtual methods
-.method public final c()V
+.method public final onSplitUninstallOK(Ljava/util/List;J)V
     .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;J)V"
+        }
+    .end annotation
 
-    iget-object v0, p0, LL3/d;->g:LL3/e;
+    invoke-super {p0, p1, p2, p3}, Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitUninstallReporter;->onSplitUninstallOK(Ljava/util/List;J)V
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    new-instance p0, Ljava/lang/StringBuilder;
 
-    const/4 v0, 0x1
+    const-string v0, "onSplitUninstallOK: uninstalledSplits="
 
-    sput-boolean v0, LL3/e;->a:Z
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v0, p0, LL3/r;->c:Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    monitor-enter v0
+    const-string p1, ", cost="
 
-    :try_start_0
-    iget-object p0, p0, LL3/r;->a:Landroid/os/Handler;
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p0}, Landroid/os/Handler;->getLooper()Landroid/os/Looper;
+    invoke-virtual {p0, p2, p3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, "ms"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Landroid/os/Looper;->quitSafely()V
+    const/4 p1, 0x0
 
-    monitor-exit v0
+    new-array p1, p1, [Ljava/lang/Object;
+
+    const-string p2, "SampleSplitUninstallRep"
+
+    invoke-static {p2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
-
-    :catchall_0
-    move-exception p0
-
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
 .end method

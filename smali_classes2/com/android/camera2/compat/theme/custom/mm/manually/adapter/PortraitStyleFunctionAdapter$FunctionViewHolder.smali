@@ -58,7 +58,7 @@
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PortraitStyleFunctionAdapter$FunctionViewHolder;->mBase:Lcom/android/camera/ui/ColorImageView;
 
-    invoke-static {p2}, LM/i;->e(Landroid/view/View;)V
+    invoke-static {p2}, LO/h;->e(Landroid/view/View;)V
 
     return-void
 .end method
@@ -183,7 +183,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    goto :goto_2
+    return-void
 
     .line 14
     :cond_2
@@ -196,7 +196,6 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    :goto_2
     return-void
 .end method
 

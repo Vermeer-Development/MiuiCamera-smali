@@ -36,7 +36,7 @@
         "Lkotlin/Function1;",
         "block",
         "loadStatusFuture",
-        "(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lzf/l;)Lcom/google/common/util/concurrent/ListenableFuture;",
+        "(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;LCf/l;)Lcom/google/common/util/concurrent/ListenableFuture;",
         "work-runtime_release"
     }
     k = 0x2
@@ -83,7 +83,7 @@
 
     invoke-direct {v0, p2}, Landroidx/work/impl/utils/StatusRunnable$forStringIds$1;-><init>(Ljava/util/List;)V
 
-    invoke-static {p0, p1, v0}, Landroidx/work/impl/utils/StatusRunnable;->loadStatusFuture(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lzf/l;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {p0, p1, v0}, Landroidx/work/impl/utils/StatusRunnable;->loadStatusFuture(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;LCf/l;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 
@@ -122,7 +122,7 @@
 
     invoke-direct {v0, p2}, Landroidx/work/impl/utils/StatusRunnable$forTag$1;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, p1, v0}, Landroidx/work/impl/utils/StatusRunnable;->loadStatusFuture(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lzf/l;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {p0, p1, v0}, Landroidx/work/impl/utils/StatusRunnable;->loadStatusFuture(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;LCf/l;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 
@@ -160,7 +160,7 @@
 
     invoke-direct {v0, p2}, Landroidx/work/impl/utils/StatusRunnable$forUUID$1;-><init>(Ljava/util/UUID;)V
 
-    invoke-static {p0, p1, v0}, Landroidx/work/impl/utils/StatusRunnable;->loadStatusFuture(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lzf/l;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {p0, p1, v0}, Landroidx/work/impl/utils/StatusRunnable;->loadStatusFuture(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;LCf/l;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 
@@ -199,7 +199,7 @@
 
     invoke-direct {v0, p2}, Landroidx/work/impl/utils/StatusRunnable$forUniqueWork$1;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, p1, v0}, Landroidx/work/impl/utils/StatusRunnable;->loadStatusFuture(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lzf/l;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {p0, p1, v0}, Landroidx/work/impl/utils/StatusRunnable;->loadStatusFuture(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;LCf/l;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 
@@ -238,14 +238,14 @@
 
     invoke-direct {v0, p2}, Landroidx/work/impl/utils/StatusRunnable$forWorkQuerySpec$1;-><init>(Landroidx/work/WorkQuery;)V
 
-    invoke-static {p0, p1, v0}, Landroidx/work/impl/utils/StatusRunnable;->loadStatusFuture(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lzf/l;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {p0, p1, v0}, Landroidx/work/impl/utils/StatusRunnable;->loadStatusFuture(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;LCf/l;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static final loadStatusFuture(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lzf/l;)Lcom/google/common/util/concurrent/ListenableFuture;
+.method private static final loadStatusFuture(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;LCf/l;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -254,7 +254,7 @@
             ">(",
             "Landroidx/work/impl/WorkDatabase;",
             "Landroidx/work/impl/utils/taskexecutor/TaskExecutor;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/work/impl/WorkDatabase;",
             "+TT;>;)",
@@ -273,11 +273,11 @@
 
     new-instance v0, Landroidx/work/impl/utils/StatusRunnable$loadStatusFuture$1;
 
-    invoke-direct {v0, p2, p0}, Landroidx/work/impl/utils/StatusRunnable$loadStatusFuture$1;-><init>(Lzf/l;Landroidx/work/impl/WorkDatabase;)V
+    invoke-direct {v0, p2, p0}, Landroidx/work/impl/utils/StatusRunnable$loadStatusFuture$1;-><init>(LCf/l;Landroidx/work/impl/WorkDatabase;)V
 
     const-string p0, "loadStatusFuture"
 
-    invoke-static {p1, p0, v0}, Landroidx/work/ListenableFutureKt;->executeAsync(Ljava/util/concurrent/Executor;Ljava/lang/String;Lzf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {p1, p0, v0}, Landroidx/work/ListenableFutureKt;->executeAsync(Ljava/util/concurrent/Executor;Ljava/lang/String;LCf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 

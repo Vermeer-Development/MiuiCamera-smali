@@ -3,22 +3,18 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/BiConsumer;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/Object;
-
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/u;->a:I
-
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/u;->b:Ljava/lang/Object;
+    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/u;->a:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -27,39 +23,27 @@
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
+.method public final accept(Ljava/lang/Object;)V
+    .locals 0
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/u;->a:I
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/u;->a:I
 
-    packed-switch v0, :pswitch_data_0
+    packed-switch p0, :pswitch_data_0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/u;->b:Ljava/lang/Object;
+    check-cast p1, LX3/d0;
 
-    check-cast p0, Lxc/a$b;
-
-    check-cast p2, Ljava/lang/Throwable;
-
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Lxc/a$b;->h:Ljava/util/concurrent/CompletionStage;
-
-    invoke-virtual {p0, p1, p2}, Lxc/a$b;->h(Ljava/lang/Object;Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspaceBottom;->qj(LX3/d0;)V
 
     return-void
 
     :pswitch_0
-    check-cast p1, Ljava/lang/String;
+    check-cast p1, LX3/s0;
 
-    check-cast p2, Lcom/android/camera/data/data/c;
-
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/u;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;
-
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;->Ug(Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;Ljava/lang/String;Lcom/android/camera/data/data/c;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$OnItemTouchListener;->f(LX3/s0;)V
 
     return-void
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x0

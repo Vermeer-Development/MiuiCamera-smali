@@ -48,7 +48,7 @@
         "sink",
         "(Lokio/Path;Z)Lokio/Sink;",
         "appendingSink",
-        "Lkf/A;",
+        "Lnf/x;",
         "createDirectory",
         "(Lokio/Path;Z)V",
         "target",
@@ -132,14 +132,14 @@
     :try_start_1
     invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-static {v2}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v2}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object v3
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :try_start_2
-    invoke-static {v2, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v2, v1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
@@ -185,7 +185,7 @@
 
     .line 11
     :cond_0
-    invoke-static {p0}, Llf/r;->G(Ljava/util/List;)V
+    invoke-static {p0}, Lof/s;->I(Ljava/util/List;)V
 
     return-object p0
 
@@ -202,7 +202,7 @@
     move-exception v4
 
     :try_start_4
-    invoke-static {v2, v3}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v2, v3}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v4
     :try_end_4
@@ -231,7 +231,7 @@
     const-string p2, "no such file: "
 
     .line 14
-    invoke-static {p1, p2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -247,7 +247,7 @@
     const-string p2, "failed to list "
 
     .line 17
-    invoke-static {p1, p2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -293,22 +293,22 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {}, LAe/b;->i()Lmf/b;
+    invoke-static {}, LA/b;->k()Lpf/b;
 
     move-result-object v0
 
     sget-object v1, Ljava/nio/file/StandardOpenOption;->APPEND:Ljava/nio/file/StandardOpenOption;
 
-    invoke-virtual {v0, v1}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1}, Lpf/b;->add(Ljava/lang/Object;)Z
 
     if-nez p2, :cond_0
 
     sget-object p2, Ljava/nio/file/StandardOpenOption;->CREATE:Ljava/nio/file/StandardOpenOption;
 
-    invoke-virtual {v0, p2}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p2}, Lpf/b;->add(Ljava/lang/Object;)Z
 
     :cond_0
-    invoke-static {v0}, LAe/b;->c(Lmf/b;)Lmf/b;
+    invoke-static {v0}, LA/b;->h(Ljava/util/List;)Lpf/b;
 
     move-result-object p2
 
@@ -320,7 +320,7 @@
 
     new-array p1, p1, [Ljava/nio/file/StandardOpenOption;
 
-    invoke-virtual {p2, p1}, Lmf/b;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {p2, p1}, Lpf/b;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
     move-result-object p1
 
@@ -362,11 +362,11 @@
 
     const/4 v0, 0x2
 
-    const-string/jumbo v1, "source"
+    const-string v1, "source"
 
     invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v1, "target"
+    const-string v1, "target"
 
     invoke-static {p2, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -407,17 +407,12 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
     :try_end_0
-    .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_0
-    .catch Ljava/lang/UnsupportedOperationException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/UnsupportedOperationException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-void
 
     :catch_0
-    move-exception p0
-
-    goto :goto_0
-
-    :catch_1
     new-instance p0, Ljava/io/IOException;
 
     const-string p1, "atomic move not supported"
@@ -426,7 +421,9 @@
 
     throw p0
 
-    :goto_0
+    :catch_1
+    move-exception p0
+
     new-instance p1, Ljava/io/FileNotFoundException;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -460,7 +457,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v2, "toRealPath(...)"
+    const-string v2, "toRealPath(...)"
 
     invoke-static {p0, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -481,7 +478,7 @@
 
     const-string v0, "no such file: "
 
-    invoke-static {p1, v0}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -585,7 +582,7 @@
 
     const-string v0, "failed to create directory: "
 
-    invoke-static {p1, v0}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -597,11 +594,11 @@
 .method public createSymlink(Lokio/Path;Lokio/Path;)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "target"
+    const-string v0, "target"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -657,7 +654,7 @@
     .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     const/4 p2, 0x0
@@ -683,7 +680,7 @@
 
     const-string p2, "failed to delete "
 
-    invoke-static {p1, p2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -702,7 +699,7 @@
 
     const-string p2, "no such file: "
 
-    invoke-static {p1, p2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -834,7 +831,7 @@
 
     const-string v0, "no such file: "
 
-    invoke-static {p1, v0}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -867,23 +864,23 @@
 
     :cond_1
     :goto_0
-    invoke-static {}, LAe/b;->i()Lmf/b;
+    invoke-static {}, LA/b;->k()Lpf/b;
 
     move-result-object v0
 
     sget-object v1, Ljava/nio/file/StandardOpenOption;->READ:Ljava/nio/file/StandardOpenOption;
 
-    invoke-virtual {v0, v1}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1}, Lpf/b;->add(Ljava/lang/Object;)Z
 
     sget-object v1, Ljava/nio/file/StandardOpenOption;->WRITE:Ljava/nio/file/StandardOpenOption;
 
-    invoke-virtual {v0, v1}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1}, Lpf/b;->add(Ljava/lang/Object;)Z
 
     if-eqz p2, :cond_2
 
     sget-object p2, Ljava/nio/file/StandardOpenOption;->CREATE_NEW:Ljava/nio/file/StandardOpenOption;
 
-    invoke-virtual {v0, p2}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p2}, Lpf/b;->add(Ljava/lang/Object;)Z
 
     goto :goto_1
 
@@ -892,11 +889,11 @@
 
     sget-object p2, Ljava/nio/file/StandardOpenOption;->CREATE:Ljava/nio/file/StandardOpenOption;
 
-    invoke-virtual {v0, p2}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p2}, Lpf/b;->add(Ljava/lang/Object;)Z
 
     :cond_3
     :goto_1
-    invoke-static {v0}, LAe/b;->c(Lmf/b;)Lmf/b;
+    invoke-static {v0}, LA/b;->h(Ljava/util/List;)Lpf/b;
 
     move-result-object p2
 
@@ -909,7 +906,7 @@
 
     new-array p3, p3, [Ljava/nio/file/StandardOpenOption;
 
-    invoke-virtual {p2, p3}, Lmf/b;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {p2, p3}, Lpf/b;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
     move-result-object p2
 
@@ -944,7 +941,7 @@
 
     const-string p2, "no such file: "
 
-    invoke-static {p1, p2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -960,7 +957,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {}, LAe/b;->i()Lmf/b;
+    invoke-static {}, LA/b;->k()Lpf/b;
 
     move-result-object v0
 
@@ -968,10 +965,10 @@
 
     sget-object p2, Ljava/nio/file/StandardOpenOption;->CREATE_NEW:Ljava/nio/file/StandardOpenOption;
 
-    invoke-virtual {v0, p2}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p2}, Lpf/b;->add(Ljava/lang/Object;)Z
 
     :cond_0
-    invoke-static {v0}, LAe/b;->c(Lmf/b;)Lmf/b;
+    invoke-static {v0}, LA/b;->h(Ljava/util/List;)Lpf/b;
 
     move-result-object p2
 
@@ -984,7 +981,7 @@
 
     new-array v0, v0, [Ljava/nio/file/StandardOpenOption;
 
-    invoke-virtual {p2, v0}, Lmf/b;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Lpf/b;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
     move-result-object p2
 
@@ -1027,7 +1024,7 @@
 
     const-string p2, "no such file: "
 
-    invoke-static {p1, p2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1079,7 +1076,7 @@
 
     const-string v0, "no such file: "
 
-    invoke-static {p1, v0}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1099,11 +1096,11 @@
 
     sget-object v0, Lkotlin/jvm/internal/D;->a:Lkotlin/jvm/internal/E;
 
-    invoke-virtual {v0, p0}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v0, p0}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object p0
 
-    invoke-interface {p0}, LGf/d;->getSimpleName()Ljava/lang/String;
+    invoke-interface {p0}, LJf/d;->getSimpleName()Ljava/lang/String;
 
     move-result-object p0
 

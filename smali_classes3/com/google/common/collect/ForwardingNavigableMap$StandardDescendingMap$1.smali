@@ -34,9 +34,6 @@
             "TK;TV;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field final synthetic this$1:Lcom/google/common/collect/ForwardingNavigableMap$StandardDescendingMap;
@@ -47,9 +44,6 @@
             "Ljava/util/Map$Entry<",
             "TK;TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -90,12 +84,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

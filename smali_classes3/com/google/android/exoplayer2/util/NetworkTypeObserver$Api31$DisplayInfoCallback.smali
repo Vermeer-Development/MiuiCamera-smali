@@ -37,7 +37,7 @@
 .method public onDisplayInfoChanged(Landroid/telephony/TelephonyDisplayInfo;)V
     .locals 2
 
-    invoke-static {p1}, Landroidx/core/view/B;->b(Landroid/telephony/TelephonyDisplayInfo;)I
+    invoke-static {p1}, LM2/l;->d(Landroid/telephony/TelephonyDisplayInfo;)I
 
     move-result p1
 

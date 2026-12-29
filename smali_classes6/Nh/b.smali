@@ -1,34 +1,35 @@
-.class public final synthetic LNh/b;
+.class public final LNh/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/widget/PopupWindow$OnDismissListener;
-
 
 # instance fields
-.field public final synthetic a:Lmiuix/appcompat/internal/view/menu/b;
+.field public final a:Landroid/view/View;
+
+.field public final b:I
+
+.field public final c:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Lmiuix/appcompat/internal/view/menu/b;)V
-    .locals 0
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LNh/b;->a:Lmiuix/appcompat/internal/view/menu/b;
+    iput-object p1, p0, LNh/b;->a:Landroid/view/View;
 
-    return-void
-.end method
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
 
+    move-result v0
 
-# virtual methods
-.method public final onDismiss()V
-    .locals 0
+    iput v0, p0, LNh/b;->b:I
 
-    iget-object p0, p0, LNh/b;->a:Lmiuix/appcompat/internal/view/menu/b;
+    invoke-virtual {p1}, Landroid/view/View;->getAlpha()F
 
-    invoke-virtual {p0}, Lmiuix/appcompat/internal/view/menu/b;->j()V
+    move-result p1
+
+    iput p1, p0, LNh/b;->c:F
 
     return-void
 .end method

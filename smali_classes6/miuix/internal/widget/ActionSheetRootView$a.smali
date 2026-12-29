@@ -39,17 +39,17 @@
 
     iget-object p0, p0, Lmiuix/internal/widget/ActionSheetRootView$a;->a:Lmiuix/internal/widget/ActionSheetRootView;
 
-    iget-object v0, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lpi/c;
+    iget-object v0, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lti/c;
 
     if-eqz v0, :cond_3
 
-    invoke-interface {v0}, Lpi/c;->c()Landroid/view/View;
+    invoke-interface {v0}, Lti/c;->c()Landroid/view/View;
 
     move-result-object v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     new-instance v1, Landroid/graphics/Point;
@@ -119,5 +119,6 @@
     invoke-virtual {p0}, Lmiuix/internal/widget/ActionSheetRootView;->a()V
 
     :cond_3
+    :goto_0
     return-void
 .end method

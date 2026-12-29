@@ -40,12 +40,11 @@
 
     const/4 v0, 0x1
 
-    goto :goto_0
+    return v0
 
     :cond_0
     const/4 v0, 0x0
 
-    :goto_0
     return v0
 .end method
 
@@ -792,7 +791,7 @@
 
     if-gez v1, :cond_0
 
-    return-object p0
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0, v0}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
@@ -811,6 +810,7 @@
 
     if-eqz p1, :cond_1
 
+    :goto_0
     return-object p0
 
     :cond_1
@@ -822,7 +822,7 @@
 .end method
 
 .method public decodeUtf8Direct(Ljava/nio/ByteBuffer;II)Ljava/lang/String;
-    .locals 19
+    .locals 20
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
@@ -859,127 +859,131 @@
 
     add-long/2addr v4, v2
 
-    new-array v0, v1, [C
+    new-array v10, v1, [C
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
-    move v6, v1
+    move v1, v0
 
     :goto_0
-    cmp-long v7, v2, v4
+    cmp-long v6, v2, v4
 
     const-wide/16 v12, 0x1
 
-    if-gez v7, :cond_1
+    if-gez v6, :cond_1
 
     invoke-static {v2, v3}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
 
+    move-result v6
+
+    invoke-static {v6}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$400(B)Z
+
     move-result v7
 
-    invoke-static {v7}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$400(B)Z
-
-    move-result v8
-
-    if-nez v8, :cond_0
+    if-nez v7, :cond_0
 
     goto :goto_1
 
     :cond_0
     add-long/2addr v2, v12
 
-    add-int/lit8 v8, v6, 0x1
+    add-int/lit8 v7, v1, 0x1
 
-    invoke-static {v7, v0, v6}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$500(B[CI)V
+    invoke-static {v6, v10, v1}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$500(B[CI)V
 
-    move v6, v8
+    move v1, v7
 
     goto :goto_0
 
     :cond_1
     :goto_1
-    move v14, v6
+    move v11, v1
 
     :goto_2
-    cmp-long v6, v2, v4
+    cmp-long v1, v2, v4
 
-    if-gez v6, :cond_a
+    if-gez v1, :cond_a
 
     add-long v6, v2, v12
 
+    move-wide v7, v6
+
     invoke-static {v2, v3}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
 
-    move-result v8
+    move-result v6
 
-    invoke-static {v8}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$400(B)Z
+    invoke-static {v6}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$400(B)Z
 
-    move-result v9
+    move-result v1
 
-    if-eqz v9, :cond_4
+    if-eqz v1, :cond_4
 
-    add-int/lit8 v2, v14, 0x1
+    add-int/lit8 v1, v11, 0x1
 
-    invoke-static {v8, v0, v14}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$500(B[CI)V
+    invoke-static {v6, v10, v11}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$500(B[CI)V
+
+    move-wide v6, v7
 
     :goto_3
-    cmp-long v3, v6, v4
+    cmp-long v2, v6, v4
 
-    if-gez v3, :cond_3
+    if-gez v2, :cond_3
 
     invoke-static {v6, v7}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
 
+    move-result v2
+
+    invoke-static {v2}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$400(B)Z
+
     move-result v3
 
-    invoke-static {v3}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$400(B)Z
-
-    move-result v8
-
-    if-nez v8, :cond_2
+    if-nez v3, :cond_2
 
     goto :goto_4
 
     :cond_2
     add-long/2addr v6, v12
 
-    add-int/lit8 v8, v2, 0x1
+    add-int/lit8 v3, v1, 0x1
 
-    invoke-static {v3, v0, v2}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$500(B[CI)V
+    invoke-static {v2, v10, v1}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$500(B[CI)V
 
-    move v2, v8
+    move v1, v3
 
     goto :goto_3
 
     :cond_3
     :goto_4
-    move v14, v2
+    move v11, v1
 
     move-wide v2, v6
 
     goto :goto_2
 
     :cond_4
-    invoke-static {v8}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$600(B)Z
+    invoke-static {v6}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$600(B)Z
 
-    move-result v9
+    move-result v1
 
-    const-wide/16 v10, 0x2
+    const-wide/16 v14, 0x2
 
-    if-eqz v9, :cond_6
+    if-eqz v1, :cond_6
 
-    cmp-long v9, v6, v4
+    cmp-long v1, v7, v4
 
-    if-gez v9, :cond_5
+    if-gez v1, :cond_5
 
-    add-long/2addr v2, v10
+    add-long/2addr v2, v14
 
-    invoke-static {v6, v7}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
+    invoke-static {v7, v8}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
 
-    move-result v6
+    move-result v1
 
-    add-int/lit8 v7, v14, 0x1
+    add-int/lit8 v7, v11, 0x1
 
-    invoke-static {v8, v6, v0, v14}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$700(BB[CI)V
+    invoke-static {v6, v1, v10, v11}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$700(BB[CI)V
 
-    move v14, v7
+    move v11, v7
 
     goto :goto_2
 
@@ -991,37 +995,37 @@
     throw v0
 
     :cond_6
-    invoke-static {v8}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$800(B)Z
+    invoke-static {v6}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$800(B)Z
 
-    move-result v9
+    move-result v1
 
-    const-wide/16 v15, 0x3
+    const-wide/16 v16, 0x3
 
-    if-eqz v9, :cond_8
+    if-eqz v1, :cond_8
 
-    sub-long v17, v4, v12
+    sub-long v18, v4, v12
 
-    cmp-long v9, v6, v17
+    cmp-long v1, v7, v18
 
-    if-gez v9, :cond_7
+    if-gez v1, :cond_7
 
-    add-long/2addr v10, v2
+    add-long/2addr v14, v2
 
-    invoke-static {v6, v7}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
+    invoke-static {v7, v8}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
 
-    move-result v6
+    move-result v1
 
-    add-long/2addr v2, v15
+    add-long v2, v2, v16
 
-    invoke-static {v10, v11}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
+    invoke-static {v14, v15}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
 
     move-result v7
 
-    add-int/lit8 v9, v14, 0x1
+    add-int/lit8 v8, v11, 0x1
 
-    invoke-static {v8, v6, v7, v0, v14}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$900(BBB[CI)V
+    invoke-static {v6, v1, v7, v10, v11}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$900(BBB[CI)V
 
-    move v14, v9
+    move v11, v8
 
     goto :goto_2
 
@@ -1033,45 +1037,35 @@
     throw v0
 
     :cond_8
-    sub-long v17, v4, v10
+    sub-long v18, v4, v14
 
-    cmp-long v9, v6, v17
+    cmp-long v1, v7, v18
 
-    if-gez v9, :cond_9
+    if-gez v1, :cond_9
 
-    add-long/2addr v10, v2
+    add-long/2addr v14, v2
 
-    invoke-static {v6, v7}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
+    invoke-static {v7, v8}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
 
     move-result v7
 
-    add-long/2addr v15, v2
+    add-long v16, v2, v16
 
-    invoke-static {v10, v11}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
+    invoke-static {v14, v15}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
+
+    move-result v8
+
+    const-wide/16 v14, 0x4
+
+    add-long/2addr v2, v14
+
+    invoke-static/range {v16 .. v17}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
 
     move-result v9
 
-    const-wide/16 v10, 0x4
-
-    add-long/2addr v2, v10
-
-    invoke-static/range {v15 .. v16}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->getByte(J)B
-
-    move-result v10
-
-    move v6, v8
-
-    move v8, v9
-
-    move v9, v10
-
-    move-object v10, v0
-
-    move v11, v14
-
     invoke-static/range {v6 .. v11}, Landroidx/datastore/preferences/protobuf/Utf8$DecodeUtil;->access$1000(BBBB[CI)V
 
-    add-int/lit8 v14, v14, 0x2
+    add-int/lit8 v11, v11, 0x2
 
     goto/16 :goto_2
 
@@ -1083,11 +1077,11 @@
     throw v0
 
     :cond_a
-    new-instance v2, Ljava/lang/String;
+    new-instance v1, Ljava/lang/String;
 
-    invoke-direct {v2, v0, v1, v14}, Ljava/lang/String;-><init>([CII)V
+    invoke-direct {v1, v10, v0, v11}, Ljava/lang/String;-><init>([CII)V
 
-    return-object v2
+    return-object v1
 
     :cond_b
     new-instance v2, Ljava/lang/ArrayIndexOutOfBoundsException;
@@ -1100,11 +1094,11 @@
 
     move-result-object v3
 
-    invoke-static/range {p2 .. p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
 
-    invoke-static/range {p3 .. p3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
 
@@ -1140,7 +1134,7 @@
 
     add-long/2addr v6, v4
 
-    invoke-virtual/range {p1 .. p1}, Ljava/lang/String;->length()I
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     move-result v8
 
@@ -1210,17 +1204,13 @@
 
     invoke-static {v1, v4, v5, v13}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
 
-    move-wide/from16 v21, v6
+    move-wide/from16 v19, v6
 
-    move-object/from16 p0, v9
-
-    move-wide/from16 v19, v11
+    move-wide/from16 p3, v11
 
     move-wide v4, v14
 
-    move-object v14, v10
-
-    goto/16 :goto_3
+    goto/16 :goto_4
 
     :cond_2
     const/16 v14, 0x800
@@ -1235,167 +1225,160 @@
 
     if-gtz v14, :cond_3
 
-    move-object/from16 p0, v9
+    move-wide/from16 p3, v11
 
-    move-object v14, v10
+    add-long v11, v4, p3
 
-    add-long v9, v4, v11
+    ushr-int/lit8 v14, v13, 0x6
 
-    ushr-int/lit8 v11, v13, 0x6
+    or-int/lit16 v14, v14, 0x3c0
 
-    or-int/lit16 v11, v11, 0x3c0
+    int-to-byte v14, v14
 
-    int-to-byte v11, v11
-
-    invoke-static {v1, v4, v5, v11}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
+    invoke-static {v1, v4, v5, v14}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
 
     add-long/2addr v4, v15
 
-    and-int/lit8 v11, v13, 0x3f
+    and-int/lit8 v13, v13, 0x3f
 
-    or-int/2addr v11, v3
+    or-int/2addr v13, v3
 
-    int-to-byte v11, v11
+    int-to-byte v13, v13
 
-    invoke-static {v1, v9, v10, v11}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
+    invoke-static {v1, v11, v12, v13}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
 
-    :goto_2
-    move-wide/from16 v21, v6
+    move-wide/from16 v19, v6
 
-    const-wide/16 v19, 0x1
-
-    goto/16 :goto_3
+    goto/16 :goto_4
 
     :cond_3
-    move-object/from16 p0, v9
+    move-wide/from16 p3, v11
 
-    move-object v14, v10
+    const v11, 0xdfff
 
-    const v9, 0xdfff
+    const v12, 0xd800
 
-    const v10, 0xd800
+    const-wide/16 v17, 0x3
 
-    const-wide/16 v11, 0x3
+    if-lt v13, v12, :cond_5
 
-    if-lt v13, v10, :cond_4
-
-    if-ge v9, v13, :cond_5
-
-    :cond_4
-    sub-long v17, v6, v11
-
-    cmp-long v17, v4, v17
-
-    if-gtz v17, :cond_5
-
-    const-wide/16 v17, 0x1
-
-    add-long v9, v4, v17
-
-    ushr-int/lit8 v11, v13, 0xc
-
-    or-int/lit16 v11, v11, 0x1e0
-
-    int-to-byte v11, v11
-
-    invoke-static {v1, v4, v5, v11}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
-
-    add-long v11, v4, v15
-
-    ushr-int/lit8 v15, v13, 0x6
-
-    and-int/lit8 v15, v15, 0x3f
-
-    or-int/2addr v15, v3
-
-    int-to-byte v15, v15
-
-    invoke-static {v1, v9, v10, v15}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
-
-    const-wide/16 v9, 0x3
-
-    add-long/2addr v4, v9
-
-    and-int/lit8 v9, v13, 0x3f
-
-    or-int/2addr v9, v3
-
-    int-to-byte v9, v9
-
-    invoke-static {v1, v11, v12, v9}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
+    if-ge v11, v13, :cond_4
 
     goto :goto_2
 
+    :cond_4
+    move-wide/from16 v19, v6
+
+    goto :goto_3
+
     :cond_5
-    const-wide/16 v11, 0x4
+    :goto_2
+    sub-long v19, v6, v17
 
-    sub-long v19, v6, v11
+    cmp-long v14, v4, v19
 
-    cmp-long v19, v4, v19
+    if-gtz v14, :cond_4
 
-    if-gtz v19, :cond_8
+    add-long v11, v4, p3
 
-    add-int/lit8 v9, v2, 0x1
+    ushr-int/lit8 v14, v13, 0xc
 
-    if-eq v9, v8, :cond_7
+    or-int/lit16 v14, v14, 0x1e0
 
-    invoke-virtual {v0, v9}, Ljava/lang/String;->charAt(I)C
+    int-to-byte v14, v14
+
+    invoke-static {v1, v4, v5, v14}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
+
+    add-long v14, v4, v15
+
+    ushr-int/lit8 v16, v13, 0x6
+
+    move-wide/from16 v19, v6
+
+    and-int/lit8 v6, v16, 0x3f
+
+    or-int/2addr v6, v3
+
+    int-to-byte v6, v6
+
+    invoke-static {v1, v11, v12, v6}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
+
+    add-long v4, v4, v17
+
+    and-int/lit8 v6, v13, 0x3f
+
+    or-int/2addr v6, v3
+
+    int-to-byte v6, v6
+
+    invoke-static {v1, v14, v15, v6}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
+
+    goto :goto_4
+
+    :goto_3
+    const-wide/16 v6, 0x4
+
+    sub-long v21, v19, v6
+
+    cmp-long v14, v4, v21
+
+    if-gtz v14, :cond_8
+
+    add-int/lit8 v11, v2, 0x1
+
+    if-eq v11, v8, :cond_7
+
+    invoke-virtual {v0, v11}, Ljava/lang/String;->charAt(I)C
 
     move-result v2
 
     invoke-static {v13, v2}, Ljava/lang/Character;->isSurrogatePair(CC)Z
 
-    move-result v10
+    move-result v12
 
-    if-eqz v10, :cond_6
+    if-eqz v12, :cond_6
 
     invoke-static {v13, v2}, Ljava/lang/Character;->toCodePoint(CC)I
 
     move-result v2
 
-    const-wide/16 v19, 0x1
+    add-long v12, v4, p3
 
-    add-long v11, v4, v19
+    ushr-int/lit8 v14, v2, 0x12
 
-    ushr-int/lit8 v10, v2, 0x12
+    or-int/lit16 v14, v14, 0xf0
 
-    or-int/lit16 v10, v10, 0xf0
+    int-to-byte v14, v14
 
-    int-to-byte v10, v10
+    invoke-static {v1, v4, v5, v14}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
 
-    invoke-static {v1, v4, v5, v10}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
+    add-long v14, v4, v15
+
+    ushr-int/lit8 v16, v2, 0xc
 
     move-wide/from16 v21, v6
 
-    add-long v6, v4, v15
+    and-int/lit8 v6, v16, 0x3f
 
-    ushr-int/lit8 v10, v2, 0xc
+    or-int/2addr v6, v3
 
-    and-int/lit8 v10, v10, 0x3f
+    int-to-byte v6, v6
 
-    or-int/2addr v10, v3
+    invoke-static {v1, v12, v13, v6}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
 
-    int-to-byte v10, v10
+    add-long v6, v4, v17
 
-    invoke-static {v1, v11, v12, v10}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
+    ushr-int/lit8 v12, v2, 0x6
 
-    const-wide/16 v10, 0x3
+    and-int/lit8 v12, v12, 0x3f
 
-    add-long v11, v4, v10
+    or-int/2addr v12, v3
 
-    ushr-int/lit8 v10, v2, 0x6
+    int-to-byte v12, v12
 
-    and-int/lit8 v10, v10, 0x3f
+    invoke-static {v1, v14, v15, v12}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
 
-    or-int/2addr v10, v3
-
-    int-to-byte v10, v10
-
-    invoke-static {v1, v6, v7, v10}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
-
-    const-wide/16 v6, 0x4
-
-    add-long/2addr v4, v6
+    add-long v4, v4, v21
 
     and-int/lit8 v2, v2, 0x3f
 
@@ -1403,25 +1386,21 @@
 
     int-to-byte v2, v2
 
-    invoke-static {v1, v11, v12, v2}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
+    invoke-static {v1, v6, v7, v2}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte([BJB)V
 
-    move v2, v9
+    move v2, v11
 
-    :goto_3
+    :goto_4
     add-int/lit8 v2, v2, 0x1
 
-    move-object/from16 v9, p0
+    move-wide/from16 v11, p3
 
-    move-object v10, v14
-
-    move-wide/from16 v11, v19
-
-    move-wide/from16 v6, v21
+    move-wide/from16 v6, v19
 
     goto/16 :goto_1
 
     :cond_6
-    move v2, v9
+    move v2, v11
 
     :cond_7
     new-instance v0, Landroidx/datastore/preferences/protobuf/Utf8$UnpairedSurrogateException;
@@ -1433,9 +1412,9 @@
     throw v0
 
     :cond_8
-    if-gt v10, v13, :cond_a
+    if-gt v12, v13, :cond_a
 
-    if-gt v13, v9, :cond_a
+    if-gt v13, v11, :cond_a
 
     add-int/lit8 v1, v2, 0x1
 
@@ -1463,15 +1442,11 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    move-object v6, v14
-
-    invoke-direct {v1, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v1, v13}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    move-object/from16 v7, p0
-
-    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v1, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
@@ -1489,15 +1464,11 @@
     return v0
 
     :cond_c
-    move-object v7, v9
-
-    move-object v6, v10
-
     new-instance v1, Ljava/lang/ArrayIndexOutOfBoundsException;
 
     new-instance v4, Ljava/lang/StringBuilder;
 
-    invoke-direct {v4, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     add-int/lit8 v8, v8, -0x1
 
@@ -1507,7 +1478,7 @@
 
     invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     add-int v0, v2, v3
 
@@ -1529,11 +1500,11 @@
 
     move-object/from16 v1, p2
 
-    invoke-static/range {p2 .. p2}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->addressOffset(Ljava/nio/ByteBuffer;)J
+    invoke-static {v1}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->addressOffset(Ljava/nio/ByteBuffer;)J
 
     move-result-wide v2
 
-    invoke-virtual/range {p2 .. p2}, Ljava/nio/Buffer;->position()I
+    invoke-virtual {v1}, Ljava/nio/Buffer;->position()I
 
     move-result v4
 
@@ -1541,7 +1512,7 @@
 
     add-long/2addr v4, v2
 
-    invoke-virtual/range {p2 .. p2}, Ljava/nio/Buffer;->limit()I
+    invoke-virtual {v1}, Ljava/nio/Buffer;->limit()I
 
     move-result v6
 
@@ -1549,7 +1520,7 @@
 
     add-long/2addr v6, v2
 
-    invoke-virtual/range {p1 .. p1}, Ljava/lang/String;->length()I
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     move-result v8
 
@@ -1623,164 +1594,180 @@
 
     invoke-static {v4, v5, v15}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
 
-    move-wide/from16 v18, v2
+    move-wide/from16 v22, v2
 
-    move v1, v9
+    move-wide/from16 v24, v6
 
-    move v9, v14
+    move v2, v14
 
     move-wide/from16 v4, v16
 
-    goto/16 :goto_3
+    move-wide/from16 v16, v12
+
+    goto/16 :goto_5
 
     :cond_2
-    const/16 v14, 0x800
+    move-wide/from16 v16, v12
 
-    const-wide/16 v16, 0x2
+    const/16 v12, 0x800
 
-    if-ge v15, v14, :cond_3
+    const-wide/16 v18, 0x2
 
-    sub-long v18, v6, v16
+    if-ge v15, v12, :cond_3
 
-    cmp-long v14, v4, v18
+    sub-long v12, v6, v18
 
-    if-gtz v14, :cond_3
+    cmp-long v12, v4, v12
 
-    move-wide/from16 v18, v2
-
-    add-long v1, v4, v12
-
-    ushr-int/lit8 v3, v15, 0x6
-
-    or-int/lit16 v3, v3, 0x3c0
-
-    int-to-byte v3, v3
-
-    invoke-static {v4, v5, v3}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
-
-    add-long v4, v4, v16
-
-    and-int/lit8 v3, v15, 0x3f
-
-    const/16 v14, 0x80
-
-    or-int/2addr v3, v14
-
-    int-to-byte v3, v3
-
-    invoke-static {v1, v2, v3}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
-
-    :goto_2
-    move v1, v9
-
-    const/16 v9, 0x80
-
-    goto/16 :goto_3
-
-    :cond_3
-    move-wide/from16 v18, v2
-
-    const v1, 0xdfff
-
-    const v2, 0xd800
-
-    const-wide/16 v20, 0x3
-
-    if-lt v15, v2, :cond_4
-
-    if-ge v1, v15, :cond_5
-
-    :cond_4
-    sub-long v22, v6, v20
-
-    cmp-long v3, v4, v22
-
-    if-gtz v3, :cond_5
-
-    add-long v1, v4, v12
-
-    ushr-int/lit8 v3, v15, 0xc
-
-    or-int/lit16 v3, v3, 0x1e0
-
-    int-to-byte v3, v3
-
-    invoke-static {v4, v5, v3}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
+    if-gtz v12, :cond_3
 
     add-long v12, v4, v16
 
-    ushr-int/lit8 v3, v15, 0x6
+    ushr-int/lit8 v14, v15, 0x6
 
-    and-int/lit8 v3, v3, 0x3f
+    or-int/lit16 v14, v14, 0x3c0
 
-    const/16 v14, 0x80
+    int-to-byte v14, v14
 
-    or-int/2addr v3, v14
+    invoke-static {v4, v5, v14}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
 
-    int-to-byte v3, v3
+    add-long v4, v4, v18
 
-    invoke-static {v1, v2, v3}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
+    and-int/lit8 v14, v15, 0x3f
+
+    const/16 v15, 0x80
+
+    or-int/2addr v14, v15
+
+    int-to-byte v14, v14
+
+    invoke-static {v12, v13, v14}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
+
+    move-wide/from16 v22, v2
+
+    move-wide/from16 v24, v6
+
+    :goto_2
+    const/16 v2, 0x80
+
+    goto/16 :goto_5
+
+    :cond_3
+    const v12, 0xdfff
+
+    const v13, 0xd800
+
+    const-wide/16 v20, 0x3
+
+    if-lt v15, v13, :cond_5
+
+    if-ge v12, v15, :cond_4
+
+    goto :goto_3
+
+    :cond_4
+    move-wide/from16 v22, v2
+
+    move-wide/from16 v24, v6
+
+    goto :goto_4
+
+    :cond_5
+    :goto_3
+    sub-long v22, v6, v20
+
+    cmp-long v14, v4, v22
+
+    if-gtz v14, :cond_4
+
+    add-long v12, v4, v16
+
+    ushr-int/lit8 v14, v15, 0xc
+
+    or-int/lit16 v14, v14, 0x1e0
+
+    int-to-byte v14, v14
+
+    invoke-static {v4, v5, v14}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
+
+    move-wide/from16 v22, v2
+
+    add-long v2, v4, v18
+
+    ushr-int/lit8 v14, v15, 0x6
+
+    and-int/lit8 v14, v14, 0x3f
+
+    move-wide/from16 v24, v6
+
+    const/16 v6, 0x80
+
+    or-int/lit16 v7, v14, 0x80
+
+    int-to-byte v7, v7
+
+    invoke-static {v12, v13, v7}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
 
     add-long v4, v4, v20
 
-    and-int/lit8 v1, v15, 0x3f
+    and-int/lit8 v7, v15, 0x3f
 
-    or-int/2addr v1, v14
+    or-int/2addr v7, v6
 
-    int-to-byte v1, v1
+    int-to-byte v6, v7
 
-    invoke-static {v12, v13, v1}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
+    invoke-static {v2, v3, v6}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
 
     goto :goto_2
 
-    :cond_5
-    const-wide/16 v12, 0x4
+    :goto_4
+    const-wide/16 v2, 0x4
 
-    sub-long v24, v6, v12
+    sub-long v6, v24, v2
 
-    cmp-long v3, v4, v24
+    cmp-long v6, v4, v6
 
-    if-gtz v3, :cond_8
+    if-gtz v6, :cond_8
 
-    add-int/lit8 v1, v9, 0x1
+    add-int/lit8 v6, v9, 0x1
 
-    if-eq v1, v8, :cond_7
+    if-eq v6, v8, :cond_7
 
-    invoke-virtual {v0, v1}, Ljava/lang/String;->charAt(I)C
+    invoke-virtual {v0, v6}, Ljava/lang/String;->charAt(I)C
 
-    move-result v2
+    move-result v7
 
-    invoke-static {v15, v2}, Ljava/lang/Character;->isSurrogatePair(CC)Z
+    invoke-static {v15, v7}, Ljava/lang/Character;->isSurrogatePair(CC)Z
 
-    move-result v3
+    move-result v9
 
-    if-eqz v3, :cond_6
+    if-eqz v9, :cond_6
 
-    invoke-static {v15, v2}, Ljava/lang/Character;->toCodePoint(CC)I
+    invoke-static {v15, v7}, Ljava/lang/Character;->toCodePoint(CC)I
 
-    move-result v2
+    move-result v7
 
-    const-wide/16 v14, 0x1
+    add-long v12, v4, v16
 
-    add-long v12, v4, v14
+    ushr-int/lit8 v9, v7, 0x12
 
-    ushr-int/lit8 v3, v2, 0x12
+    or-int/lit16 v9, v9, 0xf0
 
-    or-int/lit16 v3, v3, 0xf0
+    int-to-byte v9, v9
 
-    int-to-byte v3, v3
+    invoke-static {v4, v5, v9}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
 
-    invoke-static {v4, v5, v3}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
+    add-long v14, v4, v18
 
-    add-long v14, v4, v16
+    ushr-int/lit8 v9, v7, 0xc
 
-    ushr-int/lit8 v3, v2, 0xc
+    and-int/lit8 v9, v9, 0x3f
 
-    and-int/lit8 v3, v3, 0x3f
+    move-wide/from16 v18, v2
 
-    const/16 v9, 0x80
+    const/16 v2, 0x80
 
-    or-int/2addr v3, v9
+    or-int/lit16 v3, v9, 0x80
 
     int-to-byte v3, v3
 
@@ -1788,45 +1775,43 @@
 
     add-long v12, v4, v20
 
-    ushr-int/lit8 v3, v2, 0x6
+    ushr-int/lit8 v3, v7, 0x6
 
     and-int/lit8 v3, v3, 0x3f
 
-    or-int/2addr v3, v9
+    or-int/2addr v3, v2
 
     int-to-byte v3, v3
 
     invoke-static {v14, v15, v3}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
 
-    const-wide/16 v14, 0x4
+    add-long v4, v4, v18
 
-    add-long/2addr v4, v14
+    and-int/lit8 v3, v7, 0x3f
 
-    and-int/lit8 v2, v2, 0x3f
+    or-int/2addr v3, v2
 
-    or-int/2addr v2, v9
+    int-to-byte v3, v3
 
-    int-to-byte v2, v2
+    invoke-static {v12, v13, v3}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
 
-    invoke-static {v12, v13, v2}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->putByte(JB)V
+    move v9, v6
 
-    :goto_3
-    add-int/lit8 v1, v1, 0x1
+    :goto_5
+    add-int/lit8 v9, v9, 0x1
 
-    move v14, v9
+    move v14, v2
 
-    move-wide/from16 v2, v18
+    move-wide/from16 v12, v16
 
-    const-wide/16 v12, 0x1
+    move-wide/from16 v2, v22
 
-    move v9, v1
-
-    move-object/from16 v1, p2
+    move-wide/from16 v6, v24
 
     goto/16 :goto_1
 
     :cond_6
-    move v9, v1
+    move v9, v6
 
     :cond_7
     new-instance v0, Landroidx/datastore/preferences/protobuf/Utf8$UnpairedSurrogateException;
@@ -1838,9 +1823,9 @@
     throw v0
 
     :cond_8
-    if-gt v2, v15, :cond_a
+    if-gt v13, v15, :cond_a
 
-    if-gt v15, v1, :cond_a
+    if-gt v15, v12, :cond_a
 
     add-int/lit8 v1, v9, 0x1
 
@@ -1885,13 +1870,11 @@
     throw v0
 
     :cond_b
-    move-wide/from16 v18, v2
+    move-wide/from16 v22, v2
 
-    sub-long v4, v4, v18
+    sub-long v4, v4, v22
 
     long-to-int v0, v4
-
-    move-object/from16 v1, p2
 
     invoke-static {v1, v0}, Landroidx/datastore/preferences/protobuf/Java8Compatibility;->position(Ljava/nio/Buffer;I)V
 
@@ -1914,7 +1897,7 @@
 
     invoke-virtual {v3, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual/range {p2 .. p2}, Ljava/nio/Buffer;->limit()I
+    invoke-virtual {v1}, Ljava/nio/Buffer;->limit()I
 
     move-result v0
 

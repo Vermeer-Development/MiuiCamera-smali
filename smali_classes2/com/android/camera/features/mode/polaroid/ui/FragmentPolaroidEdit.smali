@@ -13,7 +13,7 @@
 
 .field public final c:Landroidx/lifecycle/LifecycleRegistry;
 
-.field public d:LG1/n;
+.field public d:LI1/m;
 
 .field public e:Landroid/widget/TextView;
 
@@ -23,9 +23,9 @@
 
 .field public h:Landroid/widget/ImageView;
 
-.field public i:LG1/f;
+.field public i:LI1/e;
 
-.field public j:LF1/w;
+.field public j:LH1/A;
 
 .field public k:Lmiuix/appcompat/app/AlertDialog;
 
@@ -47,7 +47,7 @@
     return-void
 .end method
 
-.method public static synthetic Df(Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;)V
+.method public static synthetic Ef(Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;)V
     .locals 2
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -56,14 +56,14 @@
 
     new-array v0, v0, [Ljava/lang/Object;
 
-    const-string/jumbo v1, "showCancelDialog onClick negative"
+    const-string v1, "showCancelDialog onClick negative"
 
     invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public static Ff(Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;)V
+.method public static Gf(Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;)V
     .locals 6
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -72,7 +72,7 @@
 
     new-array v2, v1, [Ljava/lang/Object;
 
-    const-string/jumbo v3, "showCancelDialog onClick positive"
+    const-string v3, "showCancelDialog onClick positive"
 
     invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -87,31 +87,31 @@
     iput-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->k:Lmiuix/appcompat/app/AlertDialog;
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->d:LG1/n;
+    iget-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->d:LI1/m;
 
-    iget-object v0, v0, LG1/n;->b:Ljava/lang/Object;
+    iget-object v0, v0, LI1/m;->a:Ljava/lang/Object;
 
     check-cast v0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;
 
-    iget-object v2, v0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->h:LF1/w;
+    iget-object v2, v0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->h:LH1/A;
 
-    iget-object v2, v2, LF1/w;->p:LF1/q;
+    iget-object v2, v2, LH1/A;->p:LH1/t;
 
-    iget v3, v2, LF1/q;->c:I
+    iget v3, v2, LH1/t;->c:I
 
-    invoke-static {v3}, Lcom/android/camera/data/data/j;->s1(I)V
+    invoke-static {v3}, Lcom/android/camera/data/data/j;->t1(I)V
 
     invoke-static {}, Lcom/android/camera/effect/EffectController;->p()Lcom/android/camera/effect/EffectController;
 
     move-result-object v3
 
-    iget v2, v2, LF1/q;->c:I
+    iget v2, v2, LH1/t;->c:I
 
     invoke-virtual {v3, v2}, Lcom/android/camera/effect/EffectController;->M(I)V
 
-    iget-object v2, v0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->h:LF1/w;
+    iget-object v2, v0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->h:LH1/A;
 
-    iget-object v2, v2, LF1/w;->m:LF1/q;
+    iget-object v2, v2, LH1/A;->m:LH1/t;
 
     new-array v3, v1, [Ljava/lang/Object;
 
@@ -123,21 +123,21 @@
 
     const-string v3, "1"
 
-    iput-object v3, v2, LF1/q;->b:Ljava/lang/String;
+    iput-object v3, v2, LH1/t;->b:Ljava/lang/String;
 
-    iput-boolean v1, v2, LF1/q;->d:Z
+    iput-boolean v1, v2, LH1/t;->d:Z
 
-    iput-boolean v1, v2, LF1/q;->e:Z
+    iput-boolean v1, v2, LH1/t;->e:Z
 
-    iput-boolean v1, v2, LF1/q;->f:Z
+    iput-boolean v1, v2, LH1/t;->f:Z
 
-    iget-object v1, v0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->p:LF1/e;
+    iget-object v1, v0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->p:LH1/g;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v2, LF1/d;
+    new-instance v2, LH1/f;
 
-    invoke-direct {v2, v1}, LF1/d;-><init>(LF1/e;)V
+    invoke-direct {v2, v1}, LH1/f;-><init>(LH1/g;)V
 
     invoke-static {v2}, Ljava/util/concurrent/CompletableFuture;->supplyAsync(Ljava/util/function/Supplier;)Ljava/util/concurrent/CompletableFuture;
 
@@ -145,11 +145,11 @@
 
     iput-object v1, v0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->o:Ljava/util/concurrent/CompletableFuture;
 
-    new-instance v2, LA/b2;
+    new-instance v2, LH1/e;
 
-    const/4 v3, 0x4
+    const/4 v3, 0x1
 
-    invoke-direct {v2, v0, v3}, LA/b2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v3}, LH1/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/concurrent/CompletableFuture;->thenAccept(Ljava/util/function/Consumer;)Ljava/util/concurrent/CompletableFuture;
 
@@ -158,7 +158,7 @@
     return-void
 .end method
 
-.method public static synthetic Kf(Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;)Ljava/lang/String;
+.method public static synthetic Lf(Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;)Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -201,11 +201,11 @@
 
     iput-object v4, v1, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    const v4, 0x7f140b05
+    const v4, 0x7f140bdc
 
     iput v4, v1, Lcom/android/camera/data/data/d;->k:I
 
-    invoke-static {v0, v1}, LA/N;->c(Ljava/util/ArrayList;Lcom/android/camera/data/data/d;)Lcom/android/camera/data/data/d;
+    invoke-static {v0, v1}, LC/P;->a(Ljava/util/ArrayList;Lcom/android/camera/data/data/d;)Lcom/android/camera/data/data/d;
 
     move-result-object v1
 
@@ -227,29 +227,29 @@
 
     iput-object v2, v1, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    const v2, 0x7f140b0a
+    const v2, 0x7f140be1
 
     iput v2, v1, Lcom/android/camera/data/data/d;->k:I
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v1, LO/a;
+    new-instance v1, LQ/a;
 
     iget-object v2, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->a:Landroidx/viewpager2/widget/ViewPager2;
 
-    invoke-direct {v1, v2}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v1, v2}, LQ/a;-><init>(Landroid/view/View;)V
 
     const v2, 0x3dcccccd    # 0.1f
 
-    iput v2, v1, LO/a;->i:F
+    iput v2, v1, LQ/a;->i:F
 
-    new-instance v2, LA/q0;
+    new-instance v2, LC/k1;
 
-    const/4 v4, 0x5
+    const/4 v4, 0x4
 
-    invoke-direct {v2, p0, v4}, LA/q0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v4}, LC/k1;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v2, v1, LO/c;->f:Ljava/lang/Runnable;
+    iput-object v2, v1, LQ/c;->f:Ljava/lang/Runnable;
 
     invoke-static {v1}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -284,7 +284,7 @@
 
     invoke-virtual {p0, v1, v3}, Landroidx/viewpager2/widget/ViewPager2;->setCurrentItem(IZ)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
@@ -292,7 +292,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method
 
@@ -331,51 +330,51 @@
     return-void
 
     :cond_1
-    new-instance v0, Lo3/n$b;
+    new-instance v0, Lq3/o$b;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const/high16 v2, 0x3f800000    # 1.0f
 
-    iput v2, v0, Lo3/n$b;->c:F
+    iput v2, v0, Lq3/o$b;->c:F
 
     const/4 v2, 0x0
 
-    iput v2, v0, Lo3/n$b;->d:F
+    iput v2, v0, Lq3/o$b;->d:F
 
     const/16 v3, 0x8
 
-    iput v3, v0, Lo3/n$b;->f:I
+    iput v3, v0, Lq3/o$b;->f:I
 
-    iput v2, v0, Lo3/n$b;->a:F
+    iput v2, v0, Lq3/o$b;->a:F
 
     const/high16 v2, 0x42480000    # 50.0f
 
-    iput v2, v0, Lo3/n$b;->b:F
+    iput v2, v0, Lq3/o$b;->b:F
 
     const-wide/16 v2, 0x64
 
-    iput-wide v2, v0, Lo3/n$b;->e:J
+    iput-wide v2, v0, Lq3/o$b;->e:J
 
     new-instance v2, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit$a;
 
     invoke-direct {v2, p0}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit$a;-><init>(Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;)V
 
-    iput-object v2, v0, Lo3/n$b;->h:Landroid/animation/AnimatorListenerAdapter;
+    iput-object v2, v0, Lq3/o$b;->h:Landroid/animation/AnimatorListenerAdapter;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
 
     move-result-object v2
 
-    new-instance v3, Lo3/n;
+    new-instance v3, Lq3/o;
 
-    invoke-direct {v3, v0}, Lo3/n;-><init>(Lo3/n$b;)V
+    invoke-direct {v3, v0}, Lq3/o;-><init>(Lq3/o$b;)V
 
     filled-new-array {v2}, [Landroid/view/View;
 
     move-result-object v0
 
-    invoke-virtual {v3, v0}, Lo3/n;->a([Landroid/view/View;)V
+    invoke-virtual {v3, v0}, Lq3/o;->a([Landroid/view/View;)V
 
     invoke-virtual {p0, v1}, Lcom/android/camera/fragment/BaseFragment;->exclusiveRequest(Z)V
 
@@ -388,7 +387,7 @@
     return-void
 .end method
 
-.method public final Ug()V
+.method public final fh()V
     .locals 11
 
     iget-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->k:Lmiuix/appcompat/app/AlertDialog;
@@ -408,7 +407,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f140b04
+    const v1, 0x7f140bdb
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -422,33 +421,33 @@
 
     move-result-object v0
 
-    const v1, 0x7f1405ab
+    const v1, 0x7f1405f4
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v5
 
-    new-instance v6, LG1/c;
+    new-instance v6, LB2/d;
 
-    const/4 v0, 0x0
+    const/4 v0, 0x2
 
-    invoke-direct {v6, p0, v0}, LG1/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v6, p0, v0}, LB2/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    const v1, 0x7f140599
+    const v1, 0x7f1405e2
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v9
 
-    new-instance v10, LA/B2;
+    new-instance v10, LC/V;
 
-    const/4 v0, 0x3
+    const/4 v0, 0x5
 
-    invoke-direct {v10, p0, v0}, LA/B2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v10, p0, v0}, LC/V;-><init>(Ljava/lang/Object;I)V
 
     const/4 v7, 0x0
 
@@ -456,17 +455,17 @@
 
     const/4 v4, 0x0
 
-    invoke-static/range {v2 .. v10}, Ljc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
+    invoke-static/range {v2 .. v10}, Llc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
 
     move-result-object v0
 
     iput-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->k:Lmiuix/appcompat/app/AlertDialog;
 
-    new-instance v1, LG1/d;
+    new-instance v1, LI1/c;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, LG1/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v2, p0}, LI1/c;-><init>(ILandroid/view/View$OnClickListener;)V
 
     invoke-virtual {v0, v1}, Landroid/app/Dialog;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
 
@@ -513,13 +512,13 @@
 
     check-cast v1, Landroidx/fragment/app/Fragment;
 
-    instance-of v2, v1, LV3/i;
+    instance-of v2, v1, LX3/i;
 
     if-eqz v2, :cond_1
 
-    check-cast v1, LV3/i;
+    check-cast v1, LX3/i;
 
-    invoke-interface {v1}, LV3/i;->getHeight()I
+    invoke-interface {v1}, LX3/i;->getHeight()I
 
     move-result v1
 
@@ -630,19 +629,19 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object p1
 
-    const-class v0, LF1/w;
+    const-class v0, LH1/A;
 
-    invoke-virtual {p1, v0}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {p1, v0}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object p1
 
-    check-cast p1, LF1/w;
+    check-cast p1, LH1/A;
 
-    iput-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LF1/w;
+    iput-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LH1/A;
 
     new-instance p1, Ljava/util/ArrayList;
 
@@ -674,18 +673,18 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->a:Landroidx/viewpager2/widget/ViewPager2;
 
-    iget-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->i:LG1/f;
+    iget-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->i:LI1/e;
 
     if-nez v0, :cond_0
 
-    new-instance v0, LG1/f;
+    new-instance v0, LI1/e;
 
-    invoke-direct {v0, p0}, LG1/f;-><init>(Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;)V
+    invoke-direct {v0, p0}, LI1/e;-><init>(Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;)V
 
-    iput-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->i:LG1/f;
+    iput-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->i:LI1/e;
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->i:LG1/f;
+    iget-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->i:LI1/e;
 
     invoke-virtual {p1, v0}, Landroidx/viewpager2/widget/ViewPager2;->registerOnPageChangeCallback(Landroidx/viewpager2/widget/ViewPager2$OnPageChangeCallback;)V
 
@@ -701,7 +700,7 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->a:Landroidx/viewpager2/widget/ViewPager2;
 
-    new-instance v0, LG1/e;
+    new-instance v0, LI1/d;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -721,11 +720,11 @@
 
     iput v0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    iget-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LF1/w;
+    iget-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LH1/A;
 
-    iget-object v0, p1, LF1/w;->n:LF1/q;
+    iget-object v0, p1, LH1/A;->n:LH1/t;
 
-    iget-object v0, v0, LF1/q;->a:Ljava/lang/String;
+    iget-object v0, v0, LH1/t;->a:Ljava/lang/String;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -733,11 +732,11 @@
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p1, p1, LF1/w;->n:LF1/q;
+    iget-object p1, p1, LH1/A;->n:LH1/t;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iput-object v0, p1, LF1/q;->a:Ljava/lang/String;
+    iput-object v0, p1, LH1/t;->a:Ljava/lang/String;
 
     invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->Lg(Ljava/lang/String;)V
 
@@ -797,13 +796,13 @@
 
     if-ne p1, v0, :cond_0
 
-    new-instance p1, LUb/h;
+    new-instance p1, LWb/h;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    iput-object v2, p1, LUb/h;->a:Ljava/lang/String;
+    iput-object v2, p1, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v0, LUb/f;
+    new-instance v0, LWb/f;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -811,47 +810,47 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v0, p1, LUb/h;->b:LUb/f;
+    iput-object v0, p1, LWb/h;->b:LWb/f;
 
     const-string v0, "attr_sure"
 
-    invoke-virtual {p1, v0, v1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p1, v0, v1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p1}, LUb/h;->d()V
+    invoke-virtual {p1}, LWb/h;->d()V
 
-    iget-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->d:LG1/n;
+    iget-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->d:LI1/m;
 
-    iget-object p1, p1, LG1/n;->b:Ljava/lang/Object;
+    iget-object p1, p1, LI1/m;->a:Ljava/lang/Object;
 
     check-cast p1, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;
 
-    invoke-virtual {p1}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->uf()V
+    invoke-virtual {p1}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->wf()V
 
     invoke-virtual {p0}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->Nf()V
 
-    new-instance p1, LUb/h;
+    new-instance p1, LWb/h;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     const-string v0, "key_instant_edit"
 
-    iput-object v0, p1, LUb/h;->a:Ljava/lang/String;
+    iput-object v0, p1, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v0, LUb/f;
+    new-instance v0, LWb/f;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -859,53 +858,51 @@
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v0, p1, LUb/h;->b:LUb/f;
+    iput-object v0, p1, LWb/h;->b:LWb/f;
 
-    new-instance v0, LI4/a;
+    new-instance v2, LK4/a;
 
-    iget-object p0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LF1/w;
+    iget-object p0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LH1/A;
 
-    iget-object v1, p0, LF1/w;->o:LF1/q;
+    iget-object v0, p0, LH1/A;->o:LH1/t;
 
-    iget-object v3, v1, LF1/q;->b:Ljava/lang/String;
+    iget-object v3, v0, LH1/t;->b:Ljava/lang/String;
 
-    iget-object v1, p0, LF1/w;->q:LF1/q;
+    iget-object v0, p0, LH1/A;->q:LH1/t;
 
-    iget-boolean v4, v1, LF1/q;->d:Z
+    iget-boolean v4, v0, LH1/t;->d:Z
 
-    iget-object v1, p0, LF1/w;->r:LF1/q;
+    iget-object v0, p0, LH1/A;->r:LH1/t;
 
-    iget-boolean v5, v1, LF1/q;->e:Z
+    iget-boolean v5, v0, LH1/t;->e:Z
 
-    iget-object p0, p0, LF1/w;->s:LF1/q;
+    iget-object p0, p0, LH1/A;->s:LH1/t;
 
-    iget-boolean v6, p0, LF1/q;->f:Z
+    iget-boolean v6, p0, LH1/t;->f:Z
 
     const/4 v7, 0x1
 
-    move-object v2, v0
+    invoke-direct/range {v2 .. v7}, LK4/a;-><init>(Ljava/lang/String;ZZZZ)V
 
-    invoke-direct/range {v2 .. v7}, LI4/a;-><init>(Ljava/lang/String;ZZZZ)V
+    invoke-virtual {p1, v2}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {p1, v0}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {p1}, LWb/h;->d()V
 
-    invoke-virtual {p1}, LUb/h;->d()V
-
-    goto :goto_0
+    return-void
 
     :cond_0
     const v0, 0x7f0b029b
@@ -914,17 +911,17 @@
 
     if-ne p1, v0, :cond_2
 
-    iget-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LF1/w;
+    iget-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LH1/A;
 
-    iget-object v0, p1, LF1/w;->q:LF1/q;
+    iget-object v0, p1, LH1/A;->q:LH1/t;
 
-    iget-boolean v0, v0, LF1/q;->d:Z
+    iget-boolean v0, v0, LH1/t;->d:Z
 
     if-nez v0, :cond_1
 
-    iget-object p1, p1, LF1/w;->p:LF1/q;
+    iget-object p1, p1, LH1/A;->p:LH1/t;
 
-    iget p1, p1, LF1/q;->c:I
+    iget p1, p1, LH1/t;->c:I
 
     invoke-static {}, Lcom/android/camera/data/data/j;->L()I
 
@@ -932,11 +929,11 @@
 
     if-ne p1, v0, :cond_1
 
-    iget-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LF1/w;
+    iget-object p1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LH1/A;
 
-    iget-object p1, p1, LF1/w;->o:LF1/q;
+    iget-object p1, p1, LH1/A;->o:LH1/t;
 
-    iget-object p1, p1, LF1/q;->b:Ljava/lang/String;
+    iget-object p1, p1, LH1/t;->b:Ljava/lang/String;
 
     invoke-static {p1, v3}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
@@ -949,15 +946,15 @@
     return-void
 
     :cond_1
-    invoke-virtual {p0}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->Ug()V
+    invoke-virtual {p0}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->fh()V
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v2, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object v2, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p1, LUb/f;
+    new-instance p1, LWb/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -965,29 +962,29 @@
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p1, p0, LUb/h;->b:LUb/f;
+    iput-object p1, p0, LWb/h;->b:LWb/f;
 
     const-string p1, "attr_cancel"
 
-    invoke-virtual {p0, p1, v1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, p1, v1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const v0, 0x7f0b0888
@@ -996,7 +993,7 @@
 
     invoke-virtual {p0, v3}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->t4(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     const v0, 0x7f0b088a
@@ -1008,7 +1005,6 @@
     invoke-virtual {p0, p1}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->t4(Ljava/lang/String;)V
 
     :cond_4
-    :goto_0
     return-void
 .end method
 
@@ -1056,25 +1052,25 @@
 
     invoke-virtual {p2}, Landroid/view/ViewPropertyAnimator;->cancel()V
 
-    new-instance p2, Lo3/n$b;
+    new-instance p2, Lq3/o$b;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
     const-wide/16 v0, 0x12c
 
-    iput-wide v0, p2, Lo3/n$b;->e:J
+    iput-wide v0, p2, Lq3/o$b;->e:J
 
     const/4 v0, 0x0
 
-    iput v0, p2, Lo3/n$b;->c:F
+    iput v0, p2, Lq3/o$b;->c:F
 
     const/high16 v1, 0x3f800000    # 1.0f
 
-    iput v1, p2, Lo3/n$b;->d:F
+    iput v1, p2, Lq3/o$b;->d:F
 
     const/4 v1, 0x0
 
-    iput v1, p2, Lo3/n$b;->f:I
+    iput v1, p2, Lq3/o$b;->f:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -1092,25 +1088,25 @@
 
     neg-float p0, p0
 
-    iput p0, p2, Lo3/n$b;->a:F
+    iput p0, p2, Lq3/o$b;->a:F
 
-    iput v0, p2, Lo3/n$b;->b:F
+    iput v0, p2, Lq3/o$b;->b:F
 
-    new-instance p0, Lij/g;
+    new-instance p0, Lmj/g;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p0, p2, Lo3/n$b;->g:Lij/g;
+    iput-object p0, p2, Lq3/o$b;->g:Lmj/g;
 
-    new-instance p0, Lo3/n;
+    new-instance p0, Lq3/o;
 
-    invoke-direct {p0, p2}, Lo3/n;-><init>(Lo3/n$b;)V
+    invoke-direct {p0, p2}, Lq3/o;-><init>(Lq3/o$b;)V
 
     filled-new-array {p1}, [Landroid/view/View;
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lo3/n;->a([Landroid/view/View;)V
+    invoke-virtual {p0, p1}, Lq3/o;->a([Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1170,11 +1166,11 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LF1/w;
+    iget-object v0, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LH1/A;
 
-    iget-object v0, v0, LF1/w;->n:LF1/q;
+    iget-object v0, v0, LH1/A;->n:LH1/t;
 
-    iget-object v0, v0, LF1/q;->a:Ljava/lang/String;
+    iget-object v0, v0, LH1/t;->a:Ljava/lang/String;
 
     invoke-static {v0, p1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
@@ -1188,15 +1184,15 @@
 
     move-result v0
 
-    iget-object v1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LF1/w;
+    iget-object v1, p0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->j:LH1/A;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v1, v1, LF1/w;->n:LF1/q;
+    iget-object v1, v1, LH1/A;->n:LH1/t;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iput-object p1, v1, LF1/q;->a:Ljava/lang/String;
+    iput-object p1, v1, LH1/t;->a:Ljava/lang/String;
 
     invoke-virtual {p0, p1}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidEdit;->Lg(Ljava/lang/String;)V
 

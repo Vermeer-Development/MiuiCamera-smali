@@ -74,6 +74,8 @@
 
     invoke-virtual {p0, v0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object p0, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "Dumping "
@@ -97,6 +99,8 @@
     move-result-object p2
 
     invoke-virtual {p0, p2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object p0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -125,6 +129,8 @@
     move-result-object p2
 
     invoke-virtual {p0, p2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object p0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -162,6 +168,8 @@
 
     invoke-virtual {p0, p2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object p0, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     new-instance p2, Ljava/lang/StringBuilder;
 
     const-string v2, "  Runs for  "
@@ -193,6 +201,8 @@
     move-result-object p2
 
     invoke-virtual {p0, p2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object p0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     invoke-virtual {p1}, Lorg/apache/poi/hpbf/model/qcbits/QCBit;->getData()[B
 
@@ -280,6 +290,8 @@
 
     invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     const-string v2, "  PLCDumper <filename>"
 
     invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
@@ -309,13 +321,7 @@
 
     aget-object p0, p0, v2
 
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v1, p0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-static {v3, p0, v1}, LC/S1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/io/PrintStream;)V
 
     invoke-direct {v0}, Lorg/apache/poi/hpbf/dev/PLCDumper;->dumpPLC()V
 

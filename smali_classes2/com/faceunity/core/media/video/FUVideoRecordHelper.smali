@@ -22,7 +22,7 @@
         "()V",
         "Lcom/faceunity/core/media/video/FUVideoRecordHelper$OnVideoRecordingListener;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "bindListener",
         "(Lcom/faceunity/core/media/video/FUVideoRecordHelper$OnVideoRecordingListener;)V",
         "release",
@@ -287,14 +287,14 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v0, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->mRecordLock:Ljava/lang/Object;
+    iget-object v1, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->mRecordLock:Ljava/lang/Object;
 
-    monitor-enter v0
+    monitor-enter v1
 
     :try_start_0
-    iget-object v1, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->mVideoEncoder:Lcom/faceunity/core/media/video/encoder/MediaVideoEncoder;
+    iget-object v0, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->mVideoEncoder:Lcom/faceunity/core/media/video/encoder/MediaVideoEncoder;
 
-    if-eqz v1, :cond_5
+    if-eqz v0, :cond_5
 
     iget-wide v2, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->mFrameAvailableTime:J
 
@@ -313,7 +313,9 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_2
 
@@ -321,21 +323,21 @@
     :goto_0
     invoke-static {p3}, Lcom/faceunity/toolbox/utils/FUDecimalUtils;->copyArray([F)[F
 
-    move-result-object p3
+    move-result-object v2
 
-    iget v2, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->mVideoOrientation:I
+    iget p3, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->mVideoOrientation:I
 
     const/16 v3, 0x5a
 
-    if-eq v2, v3, :cond_3
+    if-eq p3, v3, :cond_3
 
     const/16 v3, 0xb4
 
-    if-eq v2, v3, :cond_2
+    if-eq p3, v3, :cond_2
 
     const/16 v3, 0x10e
 
-    if-eq v2, v3, :cond_1
+    if-eq p3, v3, :cond_1
 
     goto :goto_1
 
@@ -349,8 +351,6 @@
     const/high16 v4, 0x42b40000    # 90.0f
 
     const/4 v5, 0x0
-
-    move-object v2, p3
 
     invoke-static/range {v2 .. v7}, Landroid/opengl/Matrix;->rotateM([FIFFFF)V
 
@@ -367,8 +367,6 @@
 
     const/4 v5, 0x0
 
-    move-object v2, p3
-
     invoke-static/range {v2 .. v7}, Landroid/opengl/Matrix;->rotateM([FIFFFF)V
 
     goto :goto_1
@@ -384,12 +382,10 @@
 
     const/4 v5, 0x0
 
-    move-object v2, p3
-
     invoke-static/range {v2 .. v7}, Landroid/opengl/Matrix;->rotateM([FIFFFF)V
 
     :goto_1
-    invoke-virtual {v1, p1, p2, p3}, Lcom/faceunity/core/media/video/encoder/MediaVideoEncoder;->frameAvailableSoon(I[F[F)Z
+    invoke-virtual {v0, p1, p2, v2}, Lcom/faceunity/core/media/video/encoder/MediaVideoEncoder;->frameAvailableSoon(I[F[F)Z
 
     iget-boolean p1, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->isStopRecording:Z
 
@@ -403,9 +399,9 @@
 
     move-result-wide p2
 
-    iget-wide v1, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->mFrameAvailableTime:J
+    iget-wide v2, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->mFrameAvailableTime:J
 
-    sub-long/2addr p2, v1
+    sub-long/2addr p2, v2
 
     invoke-static {p2, p3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
@@ -414,17 +410,17 @@
     invoke-interface {p1, p0}, Lcom/faceunity/core/media/video/FUVideoRecordHelper$OnVideoRecordingListener;->onProcess(Ljava/lang/Long;)V
 
     :cond_4
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     :cond_5
-    monitor-exit v0
+    monitor-exit v1
 
     return-void
 
     :goto_2
-    monitor-exit v0
+    monitor-exit v1
 
     throw p0
 .end method
@@ -444,7 +440,7 @@
     .line 2
     const-string p0, "KIT_FUVideoRecordHelper"
 
-    const-string/jumbo p1, "startRecording failed ,VideoRecordHelper has  Recording now"
+    const-string p1, "startRecording failed ,VideoRecordHelper has  Recording now"
 
     invoke-static {p0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
@@ -540,16 +536,8 @@
 
     invoke-virtual {p1}, Lcom/faceunity/core/media/video/encoder/MediaMuxerWrapper;->prepare()V
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     .line 13
     :cond_1
-    :goto_0
     iget-object p0, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->mMuxer:Lcom/faceunity/core/media/video/encoder/MediaMuxerWrapper;
 
     if-eqz p0, :cond_2
@@ -558,14 +546,15 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
+
+    :catch_0
+    move-exception p0
 
     .line 14
-    :goto_1
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_2
-    :goto_2
     return-void
 .end method
 
@@ -588,7 +577,7 @@
     .line 16
     const-string p0, "KIT_FUVideoRecordHelper"
 
-    const-string/jumbo p1, "startRecording failed ,VideoRecordHelper has  Recording now"
+    const-string p1, "startRecording failed ,VideoRecordHelper has  Recording now"
 
     invoke-static {p0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
@@ -619,7 +608,7 @@
 
     invoke-direct {p1}, Landroid/media/MediaMetadataRetriever;-><init>()V
     :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_1
 
     .line 22
     :try_start_1
@@ -640,7 +629,7 @@
 
     iput p4, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->mVideoOrientation:I
     :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 24
@@ -648,21 +637,16 @@
     :try_start_2
     invoke-virtual {p1}, Landroid/media/MediaMetadataRetriever;->release()V
     :try_end_2
-    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
+    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_1
 
     goto :goto_1
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_5
 
     :catchall_0
     move-exception p0
 
     goto :goto_4
 
-    :catch_1
+    :catch_0
     move-exception p4
 
     .line 25
@@ -781,7 +765,7 @@
 
     invoke-virtual {p0}, Lcom/faceunity/core/media/video/encoder/MediaMuxerWrapper;->startRecording()V
 
-    goto :goto_6
+    goto :goto_5
 
     .line 34
     :goto_4
@@ -789,13 +773,15 @@
 
     throw p0
     :try_end_4
-    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
+    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_1
+
+    :catch_1
+    move-exception p0
 
     .line 35
-    :goto_5
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_6
+    :goto_5
     return-void
 .end method
 
@@ -833,7 +819,7 @@
     :try_start_0
     iput-object v1, p0, Lcom/faceunity/core/media/video/FUVideoRecordHelper;->mVideoEncoder:Lcom/faceunity/core/media/video/encoder/MediaVideoEncoder;
 
-    sget-object v3, Lkf/A;->a:Lkf/A;
+    sget-object v3, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

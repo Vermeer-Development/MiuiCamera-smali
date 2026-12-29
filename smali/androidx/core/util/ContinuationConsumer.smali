@@ -31,18 +31,18 @@
         "T",
         "Ljava/util/function/Consumer;",
         "Ljava/util/concurrent/atomic/AtomicBoolean;",
-        "Lof/e;",
+        "Lrf/e;",
         "continuation",
         "<init>",
-        "(Lof/e;)V",
+        "(Lrf/e;)V",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "accept",
         "(Ljava/lang/Object;)V",
         "",
         "toString",
         "()Ljava/lang/String;",
-        "Lof/e;",
+        "Lrf/e;",
         "core-ktx_release"
     }
     k = 0x1
@@ -56,10 +56,10 @@
 
 
 # instance fields
-.field private final continuation:Lof/e;
+.field private final continuation:Lrf/e;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lof/e<",
+            "Lrf/e<",
             "TT;>;"
         }
     .end annotation
@@ -67,12 +67,12 @@
 
 
 # direct methods
-.method public constructor <init>(Lof/e;)V
+.method public constructor <init>(Lrf/e;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)V"
         }
     .end annotation
@@ -81,7 +81,7 @@
 
     invoke-direct {p0, v0}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
 
-    iput-object p1, p0, Landroidx/core/util/ContinuationConsumer;->continuation:Lof/e;
+    iput-object p1, p0, Landroidx/core/util/ContinuationConsumer;->continuation:Lrf/e;
 
     return-void
 .end method
@@ -106,9 +106,9 @@
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Landroidx/core/util/ContinuationConsumer;->continuation:Lof/e;
+    iget-object p0, p0, Landroidx/core/util/ContinuationConsumer;->continuation:Lrf/e;
 
-    invoke-interface {p0, p1}, Lof/e;->resumeWith(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, Lrf/e;->resumeWith(Ljava/lang/Object;)V
 
     :cond_0
     return-void

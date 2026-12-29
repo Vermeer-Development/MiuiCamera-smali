@@ -382,7 +382,7 @@
 .end method
 
 .method public static decodeExtension(I[BIILandroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtendableMessage;Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;Landroidx/datastore/preferences/protobuf/UnknownFieldSchema;Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
-    .locals 8
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I[BII",
@@ -464,17 +464,17 @@
     throw p0
 
     :pswitch_0
-    new-instance p0, Landroidx/datastore/preferences/protobuf/IntArrayList;
+    new-instance v3, Landroidx/datastore/preferences/protobuf/IntArrayList;
 
-    invoke-direct {p0}, Landroidx/datastore/preferences/protobuf/IntArrayList;-><init>()V
+    invoke-direct {v3}, Landroidx/datastore/preferences/protobuf/IntArrayList;-><init>()V
 
-    invoke-static {p1, p2, p0, p7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodePackedVarint32List([BILandroidx/datastore/preferences/protobuf/Internal$ProtobufList;Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
+    invoke-static {p1, p2, v3, p7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodePackedVarint32List([BILandroidx/datastore/preferences/protobuf/Internal$ProtobufList;Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
-    move-result p1
+    move-result p0
 
-    iget-object p2, p5, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
+    iget-object p1, p5, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    invoke-virtual {p2}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getEnumType()Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;
+    invoke-virtual {p1}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getEnumType()Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;
 
     move-result-object v4
 
@@ -482,17 +482,15 @@
 
     move-object v1, p4
 
-    move-object v3, p0
-
     move-object v6, p6
 
     invoke-static/range {v1 .. v6}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->filterUnknownEnumList(Ljava/lang/Object;ILjava/util/List;Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/UnknownFieldSchema;)Ljava/lang/Object;
 
-    iget-object p2, p5, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
+    iget-object p1, p5, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    invoke-virtual {v0, p2, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
+    invoke-virtual {v0, p1, v3}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p0
 
     :pswitch_1
     new-instance p0, Landroidx/datastore/preferences/protobuf/LongArrayList;
@@ -507,7 +505,7 @@
 
     invoke-virtual {v0, p2, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_2
     new-instance p0, Landroidx/datastore/preferences/protobuf/IntArrayList;
@@ -522,7 +520,7 @@
 
     invoke-virtual {v0, p2, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_3
     new-instance p0, Landroidx/datastore/preferences/protobuf/BooleanArrayList;
@@ -537,7 +535,7 @@
 
     invoke-virtual {v0, p2, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_4
     new-instance p0, Landroidx/datastore/preferences/protobuf/IntArrayList;
@@ -552,7 +550,7 @@
 
     invoke-virtual {v0, p2, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_5
     new-instance p0, Landroidx/datastore/preferences/protobuf/LongArrayList;
@@ -567,7 +565,7 @@
 
     invoke-virtual {v0, p2, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_6
     new-instance p0, Landroidx/datastore/preferences/protobuf/IntArrayList;
@@ -582,7 +580,7 @@
 
     invoke-virtual {v0, p2, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_7
     new-instance p0, Landroidx/datastore/preferences/protobuf/LongArrayList;
@@ -597,7 +595,7 @@
 
     invoke-virtual {v0, p2, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_8
     new-instance p0, Landroidx/datastore/preferences/protobuf/FloatArrayList;
@@ -612,7 +610,7 @@
 
     invoke-virtual {v0, p2, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_9
     new-instance p0, Landroidx/datastore/preferences/protobuf/DoubleArrayList;
@@ -627,18 +625,22 @@
 
     invoke-virtual {v0, p2, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :cond_0
+    move-object v1, p4
+
+    move-object v6, p6
+
     invoke-virtual {p5}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->getLiteType()Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;
 
     move-result-object p0
 
-    sget-object v1, Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;->ENUM:Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;
+    sget-object p4, Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;->ENUM:Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;
 
-    const/4 v3, 0x0
+    const/4 p6, 0x0
 
-    if-ne p0, v1, :cond_2
+    if-ne p0, p4, :cond_2
 
     invoke-static {p1, p2, p7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint32([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
@@ -660,7 +662,7 @@
 
     iget p0, p7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->int1:I
 
-    invoke-static {p4, v2, p0, v3, p6}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->storeUnknownEnum(Ljava/lang/Object;IILjava/lang/Object;Landroidx/datastore/preferences/protobuf/UnknownFieldSchema;)Ljava/lang/Object;
+    invoke-static {v1, v2, p0, p6, v6}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->storeUnknownEnum(Ljava/lang/Object;IILjava/lang/Object;Landroidx/datastore/preferences/protobuf/UnknownFieldSchema;)Ljava/lang/Object;
 
     return p2
 
@@ -669,9 +671,9 @@
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v3
+    move-result-object p6
 
-    goto/16 :goto_5
+    goto/16 :goto_3
 
     :cond_2
     sget-object p0, Landroidx/datastore/preferences/protobuf/ArrayDecoders$1;->$SwitchMap$com$google$protobuf$WireFormat$FieldType:[I
@@ -688,7 +690,7 @@
 
     packed-switch p0, :pswitch_data_1
 
-    goto/16 :goto_5
+    goto/16 :goto_3
 
     :pswitch_a
     invoke-static {}, Landroidx/datastore/preferences/protobuf/Protobuf;->getInstance()Landroidx/datastore/preferences/protobuf/Protobuf;
@@ -723,7 +725,7 @@
 
     invoke-virtual {v0, p1, p2}, Landroidx/datastore/preferences/protobuf/FieldSet;->addRepeatedField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto :goto_0
+    return p0
 
     :cond_3
     iget-object p0, p5, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
@@ -757,13 +759,20 @@
 
     move-result p0
 
-    :goto_0
     return p0
 
     :pswitch_b
+    move p4, p2
+
+    move v4, p3
+
+    move-object v6, p7
+
+    move-object p3, p1
+
     shl-int/lit8 p0, v2, 0x3
 
-    or-int/lit8 v6, p0, 0x4
+    or-int/lit8 p6, p0, 0x4
 
     invoke-static {}, Landroidx/datastore/preferences/protobuf/Protobuf;->getInstance()Landroidx/datastore/preferences/protobuf/Protobuf;
 
@@ -771,15 +780,15 @@
 
     invoke-virtual {p5}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->getMessageDefaultInstance()Landroidx/datastore/preferences/protobuf/MessageLite;
 
-    move-result-object p4
+    move-result-object p1
 
-    invoke-virtual {p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object p4
+    move-result-object p1
 
-    invoke-virtual {p0, p4}, Landroidx/datastore/preferences/protobuf/Protobuf;->schemaFor(Ljava/lang/Class;)Landroidx/datastore/preferences/protobuf/Schema;
+    invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/Protobuf;->schemaFor(Ljava/lang/Class;)Landroidx/datastore/preferences/protobuf/Schema;
 
-    move-result-object v2
+    move-result-object p2
 
     invoke-virtual {p5}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->isRepeated()Z
 
@@ -787,17 +796,13 @@
 
     if-eqz p0, :cond_5
 
-    move-object v1, v2
+    move-object v1, p2
 
-    move-object v2, p1
+    move-object v2, p3
 
-    move v3, p2
+    move v3, p4
 
-    move v4, p3
-
-    move v5, v6
-
-    move-object v6, p7
+    move v5, p6
 
     invoke-static/range {v1 .. v6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeGroupField(Landroidx/datastore/preferences/protobuf/Schema;[BIIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
@@ -805,11 +810,11 @@
 
     iget-object p1, p5, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    iget-object p2, p7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iget-object p2, v6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
     invoke-virtual {v0, p1, p2}, Landroidx/datastore/preferences/protobuf/FieldSet;->addRepeatedField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto :goto_1
+    return p0
 
     :cond_5
     iget-object p0, p5, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
@@ -820,49 +825,56 @@
 
     if-nez p0, :cond_6
 
-    invoke-interface {v2}, Landroidx/datastore/preferences/protobuf/Schema;->newInstance()Ljava/lang/Object;
+    invoke-interface {p2}, Landroidx/datastore/preferences/protobuf/Schema;->newInstance()Ljava/lang/Object;
 
     move-result-object p0
 
-    iget-object p4, p5, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
+    iget-object p1, p5, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    invoke-virtual {v0, p4, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
+    invoke-virtual {v0, p1, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
     :cond_6
-    move-object v1, p0
+    move-object p1, p0
 
-    move-object v3, p1
+    move p5, v4
 
-    move v4, p2
+    move-object p7, v6
 
-    move v5, p3
-
-    move-object v7, p7
-
-    invoke-static/range {v1 .. v7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->mergeGroupField(Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/Schema;[BIIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
+    invoke-static/range {p1 .. p7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->mergeGroupField(Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/Schema;[BIIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
     move-result p0
 
-    :goto_1
     return p0
 
     :pswitch_c
-    invoke-static {p1, p2, p7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeString([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
+    move-object p3, p1
+
+    move p4, p2
+
+    move-object v6, p7
+
+    invoke-static {p3, p4, v6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeString([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget-object v3, p7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iget-object p6, v6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
-    goto/16 :goto_5
+    goto/16 :goto_3
 
     :pswitch_d
-    invoke-static {p1, p2, p7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeBytes([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
+    move-object p3, p1
+
+    move p4, p2
+
+    move-object v6, p7
+
+    invoke-static {p3, p4, v6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeBytes([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget-object v3, p7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iget-object p6, v6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
-    goto/16 :goto_5
+    goto/16 :goto_3
 
     :pswitch_e
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -874,11 +886,17 @@
     throw p0
 
     :pswitch_f
-    invoke-static {p1, p2, p7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint64([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
+    move-object p3, p1
+
+    move p4, p2
+
+    move-object v6, p7
+
+    invoke-static {p3, p4, v6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint64([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget-wide p0, p7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->long1:J
+    iget-wide p0, v6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->long1:J
 
     invoke-static {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedInputStream;->decodeZigZag64(J)J
 
@@ -886,16 +904,22 @@
 
     invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object v3
+    move-result-object p6
 
-    goto :goto_5
+    goto/16 :goto_3
 
     :pswitch_10
-    invoke-static {p1, p2, p7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint32([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
+    move-object p3, p1
+
+    move p4, p2
+
+    move-object v6, p7
+
+    invoke-static {p3, p4, v6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint32([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget p0, p7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->int1:I
+    iget p0, v6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->int1:I
 
     invoke-static {p0}, Landroidx/datastore/preferences/protobuf/CodedInputStream;->decodeZigZag32(I)I
 
@@ -903,16 +927,22 @@
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v3
+    move-result-object p6
 
-    goto :goto_5
+    goto/16 :goto_3
 
     :pswitch_11
-    invoke-static {p1, p2, p7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint64([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
+    move-object p3, p1
+
+    move p4, p2
+
+    move-object v6, p7
+
+    invoke-static {p3, p4, v6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint64([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget-wide p0, p7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->long1:J
+    iget-wide p0, v6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->long1:J
 
     const-wide/16 p3, 0x0
 
@@ -922,95 +952,123 @@
 
     const/4 p0, 0x1
 
-    goto :goto_2
+    goto :goto_0
 
     :cond_7
     const/4 p0, 0x0
 
-    :goto_2
+    :goto_0
     invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
-    move-result-object v3
+    move-result-object p6
 
-    goto :goto_5
+    goto :goto_3
 
     :pswitch_12
-    invoke-static {p1, p2}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeFixed32([BI)I
+    move-object p3, p1
+
+    move p4, p2
+
+    invoke-static {p3, p4}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeFixed32([BI)I
 
     move-result p0
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v3
+    move-result-object p6
 
-    :goto_3
-    add-int/lit8 p2, p2, 0x4
+    :goto_1
+    add-int/lit8 p2, p4, 0x4
 
-    goto :goto_5
+    goto :goto_3
 
     :pswitch_13
-    invoke-static {p1, p2}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeFixed64([BI)J
+    move-object p3, p1
+
+    move p4, p2
+
+    invoke-static {p3, p4}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeFixed64([BI)J
 
     move-result-wide p0
 
     invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object v3
+    move-result-object p6
 
-    :goto_4
-    add-int/lit8 p2, p2, 0x8
+    :goto_2
+    add-int/lit8 p2, p4, 0x8
 
-    goto :goto_5
+    goto :goto_3
 
     :pswitch_14
-    invoke-static {p1, p2, p7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint32([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
+    move-object p3, p1
+
+    move p4, p2
+
+    move-object v6, p7
+
+    invoke-static {p3, p4, v6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint32([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget p0, p7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->int1:I
+    iget p0, v6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->int1:I
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v3
+    move-result-object p6
 
-    goto :goto_5
+    goto :goto_3
 
     :pswitch_15
-    invoke-static {p1, p2, p7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint64([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
+    move-object p3, p1
+
+    move p4, p2
+
+    move-object v6, p7
+
+    invoke-static {p3, p4, v6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint64([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget-wide p0, p7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->long1:J
+    iget-wide p0, v6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->long1:J
 
     invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object v3
+    move-result-object p6
 
-    goto :goto_5
+    goto :goto_3
 
     :pswitch_16
-    invoke-static {p1, p2}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeFloat([BI)F
+    move-object p3, p1
+
+    move p4, p2
+
+    invoke-static {p3, p4}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeFloat([BI)F
 
     move-result p0
 
     invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    move-result-object v3
+    move-result-object p6
 
-    goto :goto_3
+    goto :goto_1
 
     :pswitch_17
-    invoke-static {p1, p2}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeDouble([BI)D
+    move-object p3, p1
+
+    move p4, p2
+
+    invoke-static {p3, p4}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeDouble([BI)D
 
     move-result-wide p0
 
     invoke-static {p0, p1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
-    move-result-object v3
+    move-result-object p6
 
-    goto :goto_4
+    goto :goto_2
 
-    :goto_5
+    :goto_3
     invoke-virtual {p5}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->isRepeated()Z
 
     move-result p0
@@ -1019,22 +1077,16 @@
 
     iget-object p0, p5, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    invoke-virtual {v0, p0, v3}, Landroidx/datastore/preferences/protobuf/FieldSet;->addRepeatedField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, p6}, Landroidx/datastore/preferences/protobuf/FieldSet;->addRepeatedField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto :goto_6
+    return p2
 
     :cond_8
     iget-object p0, p5, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    invoke-virtual {v0, p0, v3}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
+    invoke-virtual {v0, p0, p6}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    :goto_6
-    move p1, p2
-
-    :goto_7
-    return p1
-
-    nop
+    return p2
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -1078,7 +1130,7 @@
 .end method
 
 .method public static decodeExtensionOrUnknownField(I[BIILjava/lang/Object;Landroidx/datastore/preferences/protobuf/MessageLite;Landroidx/datastore/preferences/protobuf/UnknownFieldSchema;Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
-    .locals 8
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I[BII",
@@ -1105,9 +1157,9 @@
 
     invoke-virtual {v1, p5, v0}, Landroidx/datastore/preferences/protobuf/ExtensionRegistryLite;->findLiteExtensionByNumber(Landroidx/datastore/preferences/protobuf/MessageLite;I)Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;
 
-    move-result-object v5
+    move-result-object p5
 
-    if-nez v5, :cond_0
+    if-nez p5, :cond_0
 
     invoke-static {p4}, Landroidx/datastore/preferences/protobuf/MessageSchema;->getMutableUnknownFields(Ljava/lang/Object;)Landroidx/datastore/preferences/protobuf/UnknownFieldSetLite;
 
@@ -1125,34 +1177,20 @@
 
     invoke-static/range {v0 .. v5}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeUnknownField(I[BIILandroidx/datastore/preferences/protobuf/UnknownFieldSetLite;Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
-    move-result v0
+    move-result p0
 
-    return v0
+    return p0
 
     :cond_0
-    move-object v4, p4
+    check-cast p4, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtendableMessage;
 
-    check-cast v4, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtendableMessage;
+    invoke-virtual {p4}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtendableMessage;->ensureExtensionsAreMutable()Landroidx/datastore/preferences/protobuf/FieldSet;
 
-    invoke-virtual {v4}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtendableMessage;->ensureExtensionsAreMutable()Landroidx/datastore/preferences/protobuf/FieldSet;
+    invoke-static/range {p0 .. p7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeExtension(I[BIILandroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtendableMessage;Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;Landroidx/datastore/preferences/protobuf/UnknownFieldSchema;Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
-    move v0, p0
+    move-result p0
 
-    move-object v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move-object v6, p6
-
-    move-object v7, p7
-
-    invoke-static/range {v0 .. v7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeExtension(I[BIILandroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtendableMessage;Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;Landroidx/datastore/preferences/protobuf/UnknownFieldSchema;Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
-
-    move-result v0
-
-    return v0
+    return p0
 .end method
 
 .method public static decodeFixed32([BI)I
@@ -1475,7 +1513,7 @@
 .end method
 
 .method public static decodeGroupField(Landroidx/datastore/preferences/protobuf/Schema;[BIIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
-    .locals 8
+    .locals 7
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -1484,9 +1522,7 @@
 
     invoke-interface {p0}, Landroidx/datastore/preferences/protobuf/Schema;->newInstance()Ljava/lang/Object;
 
-    move-result-object v7
-
-    move-object v0, v7
+    move-result-object v0
 
     move-object v1, p0
 
@@ -1502,13 +1538,13 @@
 
     invoke-static/range {v0 .. v6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->mergeGroupField(Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/Schema;[BIIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
-    move-result p1
+    move-result p0
 
-    invoke-interface {p0, v7}, Landroidx/datastore/preferences/protobuf/Schema;->makeImmutable(Ljava/lang/Object;)V
+    invoke-interface {v1, v0}, Landroidx/datastore/preferences/protobuf/Schema;->makeImmutable(Ljava/lang/Object;)V
 
-    iput-object v7, p5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iput-object v0, v6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
-    return p1
+    return p0
 .end method
 
 .method public static decodeGroupList(Landroidx/datastore/preferences/protobuf/Schema;I[BIILandroidx/datastore/preferences/protobuf/Internal$ProtobufList;Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
@@ -1533,7 +1569,7 @@
 
     and-int/lit8 v0, p1, -0x8
 
-    or-int/lit8 v0, v0, 0x4
+    or-int/lit8 v5, v0, 0x4
 
     move-object v1, p0
 
@@ -1543,59 +1579,47 @@
 
     move v4, p4
 
-    move v5, v0
-
     move-object v6, p6
 
     invoke-static/range {v1 .. v6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeGroupField(Landroidx/datastore/preferences/protobuf/Schema;[BIIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
-    move-result p3
+    move-result p0
 
-    iget-object v1, p6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iget-object p2, v6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
-    invoke-interface {p5, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {p5, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :goto_0
-    if-ge p3, p4, :cond_1
+    if-ge p0, v4, :cond_1
 
-    invoke-static {p2, p3, p6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint32([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
+    invoke-static {v2, p0, v6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint32([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
     move-result v3
 
-    iget v1, p6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->int1:I
+    iget p2, v6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->int1:I
 
-    if-eq p1, v1, :cond_0
+    if-eq p1, p2, :cond_0
 
     goto :goto_1
 
     :cond_0
-    move-object v1, p0
-
-    move-object v2, p2
-
-    move v4, p4
-
-    move v5, v0
-
-    move-object v6, p6
-
     invoke-static/range {v1 .. v6}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeGroupField(Landroidx/datastore/preferences/protobuf/Schema;[BIIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
-    move-result p3
+    move-result p0
 
-    iget-object v1, p6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iget-object p2, v6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
-    invoke-interface {p5, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {p5, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :cond_1
     :goto_1
-    return p3
+    return p0
 .end method
 
 .method public static decodeMessageField(Landroidx/datastore/preferences/protobuf/Schema;[BIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -1604,9 +1628,7 @@
 
     invoke-interface {p0}, Landroidx/datastore/preferences/protobuf/Schema;->newInstance()Ljava/lang/Object;
 
-    move-result-object v6
-
-    move-object v0, v6
+    move-result-object v0
 
     move-object v1, p0
 
@@ -1620,13 +1642,13 @@
 
     invoke-static/range {v0 .. v5}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->mergeMessageField(Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/Schema;[BIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
-    move-result p1
+    move-result p0
 
-    invoke-interface {p0, v6}, Landroidx/datastore/preferences/protobuf/Schema;->makeImmutable(Ljava/lang/Object;)V
+    invoke-interface {v1, v0}, Landroidx/datastore/preferences/protobuf/Schema;->makeImmutable(Ljava/lang/Object;)V
 
-    iput-object v6, p4, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iput-object v0, v5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
-    return p1
+    return p0
 .end method
 
 .method public static decodeMessageList(Landroidx/datastore/preferences/protobuf/Schema;I[BIILandroidx/datastore/preferences/protobuf/Internal$ProtobufList;Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
@@ -2639,7 +2661,7 @@
 .end method
 
 .method public static decodeUnknownField(I[BIILandroidx/datastore/preferences/protobuf/UnknownFieldSetLite;Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
-    .locals 10
+    .locals 8
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
@@ -2698,11 +2720,11 @@
     :cond_1
     invoke-static {}, Landroidx/datastore/preferences/protobuf/UnknownFieldSetLite;->newInstance()Landroidx/datastore/preferences/protobuf/UnknownFieldSetLite;
 
-    move-result-object v0
+    move-result-object v6
 
-    and-int/lit8 v2, p0, -0x8
+    and-int/lit8 v0, p0, -0x8
 
-    or-int/lit8 v8, v2, 0x4
+    or-int/lit8 v0, v0, 0x4
 
     iget v2, p5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
 
@@ -2715,58 +2737,50 @@
     const/4 v2, 0x0
 
     :goto_0
-    if-ge p2, p3, :cond_3
+    if-ge p2, p3, :cond_2
 
     invoke-static {p1, p2, p5}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint32([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
     move-result v4
 
-    iget p2, p5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->int1:I
+    iget v2, p5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->int1:I
 
-    if-ne p2, v8, :cond_2
-
-    move v2, p2
+    if-ne v2, v0, :cond_3
 
     move p2, v4
 
+    :cond_2
+    move v5, p3
+
+    move-object v7, p5
+
     goto :goto_1
 
-    :cond_2
-    move v2, p2
-
+    :cond_3
     move-object v3, p1
 
     move v5, p3
-
-    move-object v6, v0
 
     move-object v7, p5
 
     invoke-static/range {v2 .. v7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeUnknownField(I[BIILandroidx/datastore/preferences/protobuf/UnknownFieldSetLite;Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
-    move-result v2
-
-    move v9, v2
-
-    move v2, p2
-
-    move p2, v9
+    move-result p2
 
     goto :goto_0
 
-    :cond_3
     :goto_1
-    iget p1, p5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
+    iget p1, v7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
 
     sub-int/2addr p1, v1
 
-    iput p1, p5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
+    iput p1, v7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
 
-    if-gt p2, p3, :cond_4
+    if-gt p2, v5, :cond_4
 
-    if-ne v2, v8, :cond_4
+    if-ne v2, v0, :cond_4
 
-    invoke-virtual {p4, p0, v0}, Landroidx/datastore/preferences/protobuf/UnknownFieldSetLite;->storeField(ILjava/lang/Object;)V
+    invoke-virtual {p4, p0, v6}, Landroidx/datastore/preferences/protobuf/UnknownFieldSetLite;->storeField(ILjava/lang/Object;)V
 
     return p2
 
@@ -2778,39 +2792,43 @@
     throw p0
 
     :cond_5
-    invoke-static {p1, p2, p5}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint32([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
+    move-object v3, p1
 
-    move-result p2
+    move-object v7, p5
 
-    iget p3, p5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->int1:I
+    invoke-static {v3, p2, v7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint32([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
-    if-ltz p3, :cond_8
+    move-result p1
 
-    array-length p5, p1
+    iget p2, v7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->int1:I
 
-    sub-int/2addr p5, p2
+    if-ltz p2, :cond_8
 
-    if-gt p3, p5, :cond_7
+    array-length p3, v3
 
-    if-nez p3, :cond_6
+    sub-int/2addr p3, p1
 
-    sget-object p1, Landroidx/datastore/preferences/protobuf/ByteString;->EMPTY:Landroidx/datastore/preferences/protobuf/ByteString;
+    if-gt p2, p3, :cond_7
 
-    invoke-virtual {p4, p0, p1}, Landroidx/datastore/preferences/protobuf/UnknownFieldSetLite;->storeField(ILjava/lang/Object;)V
+    if-nez p2, :cond_6
+
+    sget-object p3, Landroidx/datastore/preferences/protobuf/ByteString;->EMPTY:Landroidx/datastore/preferences/protobuf/ByteString;
+
+    invoke-virtual {p4, p0, p3}, Landroidx/datastore/preferences/protobuf/UnknownFieldSetLite;->storeField(ILjava/lang/Object;)V
 
     goto :goto_2
 
     :cond_6
-    invoke-static {p1, p2, p3}, Landroidx/datastore/preferences/protobuf/ByteString;->copyFrom([BII)Landroidx/datastore/preferences/protobuf/ByteString;
+    invoke-static {v3, p1, p2}, Landroidx/datastore/preferences/protobuf/ByteString;->copyFrom([BII)Landroidx/datastore/preferences/protobuf/ByteString;
 
-    move-result-object p1
+    move-result-object p3
 
-    invoke-virtual {p4, p0, p1}, Landroidx/datastore/preferences/protobuf/UnknownFieldSetLite;->storeField(ILjava/lang/Object;)V
+    invoke-virtual {p4, p0, p3}, Landroidx/datastore/preferences/protobuf/UnknownFieldSetLite;->storeField(ILjava/lang/Object;)V
 
     :goto_2
-    add-int/2addr p2, p3
+    add-int/2addr p1, p2
 
-    return p2
+    return p1
 
     :cond_7
     invoke-static {}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->truncatedMessage()Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
@@ -2827,7 +2845,9 @@
     throw p0
 
     :cond_9
-    invoke-static {p1, p2}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeFixed64([BI)J
+    move-object v3, p1
+
+    invoke-static {v3, p2}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeFixed64([BI)J
 
     move-result-wide v0
 
@@ -2842,11 +2862,15 @@
     return p2
 
     :cond_a
-    invoke-static {p1, p2, p5}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint64([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
+    move-object v3, p1
+
+    move-object v7, p5
+
+    invoke-static {v3, p2, v7}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->decodeVarint64([BILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
     move-result p1
 
-    iget-wide p2, p5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->long1:J
+    iget-wide p2, v7, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->long1:J
 
     invoke-static {p2, p3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
@@ -3194,40 +3218,32 @@
 .end method
 
 .method public static mergeGroupField(Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/Schema;[BIIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
-    .locals 7
+    .locals 2
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    move-object v0, p1
+    check-cast p1, Landroidx/datastore/preferences/protobuf/MessageSchema;
 
-    check-cast v0, Landroidx/datastore/preferences/protobuf/MessageSchema;
+    iget v0, p6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
 
-    iget p1, p6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
+    add-int/lit8 v0, v0, 0x1
 
-    add-int/lit8 p1, p1, 0x1
+    iput v0, p6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
 
-    iput p1, p6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
+    invoke-static {v0}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->checkRecursionLimit(I)V
 
-    invoke-static {p1}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->checkRecursionLimit(I)V
+    move-object v1, p1
 
-    move-object v1, p0
+    move-object p1, p0
 
-    move-object v2, p2
+    move-object p0, v1
 
-    move v3, p3
+    invoke-virtual/range {p0 .. p6}, Landroidx/datastore/preferences/protobuf/MessageSchema;->parseMessage(Ljava/lang/Object;[BIIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
 
-    move v4, p4
-
-    move v5, p5
-
-    move-object v6, p6
-
-    invoke-virtual/range {v0 .. v6}, Landroidx/datastore/preferences/protobuf/MessageSchema;->parseMessage(Ljava/lang/Object;[BIIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
-
-    move-result p1
+    move-result p0
 
     iget p2, p6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
 
@@ -3235,9 +3251,9 @@
 
     iput p2, p6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
 
-    iput-object p0, p6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iput-object p1, p6, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
-    return p1
+    return p0
 .end method
 
 .method public static mergeMessageField(Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/Schema;[BIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)I
@@ -3277,29 +3293,27 @@
 
     invoke-static {p4}, Landroidx/datastore/preferences/protobuf/ArrayDecoders;->checkRecursionLimit(I)V
 
-    add-int/2addr p3, v3
-
-    move-object v0, p1
+    add-int v4, v3, p3
 
     move-object v1, p0
 
-    move-object v2, p2
+    move-object v0, p1
 
-    move v4, p3
+    move-object v2, p2
 
     move-object v5, p5
 
     invoke-interface/range {v0 .. v5}, Landroidx/datastore/preferences/protobuf/Schema;->mergeFrom(Ljava/lang/Object;[BIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)V
 
-    iget p1, p5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
+    iget p0, v5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
 
-    add-int/lit8 p1, p1, -0x1
+    add-int/lit8 p0, p0, -0x1
 
-    iput p1, p5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
+    iput p0, v5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->recursionDepth:I
 
-    iput-object p0, p5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iput-object v1, v5, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
-    return p3
+    return v4
 
     :cond_1
     invoke-static {}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->truncatedMessage()Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;

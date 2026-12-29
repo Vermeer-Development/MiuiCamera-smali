@@ -3,34 +3,18 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/google/common/base/Predicate;
-
-
-# instance fields
-.field public final synthetic a:Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lcom/google/android/exoplayer2/trackselection/d;->a:Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;
-
-    return-void
-.end method
+.implements Ljava/util/Comparator;
 
 
 # virtual methods
-.method public final apply(Ljava/lang/Object;)Z
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
     .locals 0
 
-    iget-object p0, p0, Lcom/google/android/exoplayer2/trackselection/d;->a:Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;
+    check-cast p1, Ljava/util/List;
 
-    check-cast p1, Lcom/google/android/exoplayer2/Format;
+    check-cast p2, Ljava/util/List;
 
-    invoke-static {p0, p1}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;->a(Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;Lcom/google/android/exoplayer2/Format;)Z
+    invoke-static {p1, p2}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$VideoTrackInfo;->compareSelections(Ljava/util/List;Ljava/util/List;)I
 
     move-result p0
 

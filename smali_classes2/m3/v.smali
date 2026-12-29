@@ -1,89 +1,210 @@
 .class public final Lm3/v;
-.super Ljava/lang/Object;
+.super Lm3/a;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:Ljava/lang/String;
+# instance fields
+.field public m:Landroid/graphics/Rect;
 
-.field public static final b:Lcom/bumptech/glide/request/RequestOptions;
+.field public n:Landroid/graphics/Rect;
+
+.field public o:Landroid/graphics/Rect;
 
 
-# direct methods
-.method static constructor <clinit>()V
+# virtual methods
+.method public final R()Lm3/k;
+    .locals 0
+
+    sget-object p0, Lm3/k;->m:Lm3/k;
+
+    return-object p0
+.end method
+
+.method public final b()Landroid/graphics/Rect;
+    .locals 1
+
+    iget-object v0, p0, Lm3/v;->m:Landroid/graphics/Rect;
+
+    if-nez v0, :cond_0
+
+    invoke-virtual {p0}, Lm3/v;->f()Landroid/graphics/Rect;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lm3/v;->m:Landroid/graphics/Rect;
+
+    :cond_0
+    iget-object p0, p0, Lm3/v;->m:Landroid/graphics/Rect;
+
+    return-object p0
+.end method
+
+.method public final d()Landroid/graphics/Rect;
     .locals 2
 
-    sget-object v0, Lcom/android/camera/litegallery/b;->a:Ljava/lang/String;
+    iget-object v0, p0, Lm3/v;->n:Landroid/graphics/Rect;
 
-    const-string v0, "LGal_"
+    if-nez v0, :cond_0
 
-    const-string v1, "GlideManager"
+    new-instance v0, Landroid/graphics/Rect;
 
-    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    iget-object v1, p0, Lm3/a;->a:Landroid/graphics/Rect;
 
-    move-result-object v0
+    invoke-direct {v0, v1}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
 
-    sput-object v0, Lm3/v;->a:Ljava/lang/String;
+    iput-object v0, p0, Lm3/v;->n:Landroid/graphics/Rect;
 
-    new-instance v0, Lcom/bumptech/glide/request/RequestOptions;
+    :cond_0
+    iget-object p0, p0, Lm3/v;->n:Landroid/graphics/Rect;
 
-    invoke-direct {v0}, Lcom/bumptech/glide/request/RequestOptions;-><init>()V
+    return-object p0
+.end method
 
-    invoke-virtual {v0}, Lcom/bumptech/glide/request/BaseRequestOptions;->dontTransform()Lcom/bumptech/glide/request/BaseRequestOptions;
+.method public final f()Landroid/graphics/Rect;
+    .locals 5
 
-    move-result-object v0
+    iget-object v0, p0, Lm3/v;->o:Landroid/graphics/Rect;
 
-    check-cast v0, Lcom/bumptech/glide/request/RequestOptions;
+    if-nez v0, :cond_1
 
-    sget-object v1, Lcom/bumptech/glide/load/DecodeFormat;->PREFER_ARGB_8888:Lcom/bumptech/glide/load/DecodeFormat;
+    iget-object v0, p0, Lm3/a;->a:Landroid/graphics/Rect;
 
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/request/BaseRequestOptions;->format(Lcom/bumptech/glide/load/DecodeFormat;)Lcom/bumptech/glide/request/BaseRequestOptions;
+    invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
 
-    move-result-object v0
+    move-result v1
 
-    check-cast v0, Lcom/bumptech/glide/request/RequestOptions;
+    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
 
-    const/16 v1, 0x5a
+    move-result v2
 
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/request/BaseRequestOptions;->encodeQuality(I)Lcom/bumptech/glide/request/BaseRequestOptions;
+    int-to-float v2, v2
 
-    move-result-object v0
+    int-to-float v1, v1
 
-    check-cast v0, Lcom/bumptech/glide/request/RequestOptions;
+    div-float/2addr v2, v1
 
-    sget-object v1, Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;->FIT_CENTER:Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;
+    const v1, 0x400e38e4
 
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/request/BaseRequestOptions;->downsample(Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;)Lcom/bumptech/glide/request/BaseRequestOptions;
+    cmpg-float v2, v2, v1
 
-    move-result-object v0
+    if-gez v2, :cond_0
 
-    check-cast v0, Lcom/bumptech/glide/request/RequestOptions;
+    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
 
-    const/4 v1, 0x1
+    move-result v2
 
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/request/BaseRequestOptions;->skipMemoryCache(Z)Lcom/bumptech/glide/request/BaseRequestOptions;
+    int-to-float v2, v2
 
-    move-result-object v0
+    div-float/2addr v2, v1
 
-    check-cast v0, Lcom/bumptech/glide/request/RequestOptions;
+    float-to-int v1, v2
 
-    sget-object v1, Lcom/bumptech/glide/load/engine/DiskCacheStrategy;->NONE:Lcom/bumptech/glide/load/engine/DiskCacheStrategy;
+    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
 
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/request/BaseRequestOptions;->diskCacheStrategy(Lcom/bumptech/glide/load/engine/DiskCacheStrategy;)Lcom/bumptech/glide/request/BaseRequestOptions;
+    move-result v2
 
-    move-result-object v0
+    goto :goto_0
 
-    check-cast v0, Lcom/bumptech/glide/request/RequestOptions;
+    :cond_0
+    invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
 
-    sget-object v1, Lcom/bumptech/glide/Priority;->LOW:Lcom/bumptech/glide/Priority;
+    move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/request/BaseRequestOptions;->priority(Lcom/bumptech/glide/Priority;)Lcom/bumptech/glide/request/BaseRequestOptions;
+    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
 
-    move-result-object v0
+    move-result v2
 
-    check-cast v0, Lcom/bumptech/glide/request/RequestOptions;
+    :goto_0
+    iget v3, v0, Landroid/graphics/Rect;->left:I
 
-    sput-object v0, Lm3/v;->b:Lcom/bumptech/glide/request/RequestOptions;
+    invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
 
-    return-void
+    move-result v4
+
+    sub-int/2addr v4, v1
+
+    div-int/lit8 v4, v4, 0x2
+
+    add-int/2addr v4, v3
+
+    iget v3, v0, Landroid/graphics/Rect;->top:I
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
+
+    move-result v0
+
+    sub-int/2addr v0, v2
+
+    div-int/lit8 v0, v0, 0x2
+
+    add-int/2addr v0, v3
+
+    new-instance v3, Landroid/graphics/Rect;
+
+    add-int/2addr v1, v4
+
+    add-int/2addr v2, v0
+
+    invoke-direct {v3, v4, v0, v1, v2}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    iput-object v3, p0, Lm3/v;->o:Landroid/graphics/Rect;
+
+    :cond_1
+    iget-object p0, p0, Lm3/v;->o:Landroid/graphics/Rect;
+
+    return-object p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "WirelessDisplayLayout{mWholeArea="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mPreviewArea="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Lm3/v;->d()Landroid/graphics/Rect;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mGalleryArea="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Lm3/v;->d()Landroid/graphics/Rect;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mControlArea="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Lm3/v;->f()Landroid/graphics/Rect;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string/jumbo p0, "} "
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

@@ -16,7 +16,7 @@
         "Ljava/io/Closeable;",
         "",
         "index",
-        "Lkf/A;",
+        "Lnf/x;",
         "bindNull",
         "(I)V",
         "",

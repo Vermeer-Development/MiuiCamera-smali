@@ -2,5 +2,5 @@
 <shape
   xmlns:android="http://schemas.android.com/apk/res/android">
     <solid android:color="@color/miuix_appcompat_spinner_popup_checkable_item_bg_color_dark" />
-    <padding android:left="@dimen/cu8" android:top="@dimen/cug" android:right="@dimen/cu7" android:bottom="@dimen/cug" />
+    <padding android:left="@dimen/cub" android:top="@dimen/cuk" android:right="@dimen/cua" android:bottom="@dimen/cuk" />
 </shape>

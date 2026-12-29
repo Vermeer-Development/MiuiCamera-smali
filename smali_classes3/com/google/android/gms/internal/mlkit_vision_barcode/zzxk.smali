@@ -21,16 +21,10 @@
 .field zzc:Ljava/util/concurrent/ScheduledFuture;
     .annotation build Landroidx/annotation/VisibleForTesting;
     .end annotation
-
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
 .end field
 
 .field zzd:Ljava/lang/String;
     .annotation build Landroidx/annotation/VisibleForTesting;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/Nullable;
     .end annotation
 .end field
 
@@ -108,7 +102,7 @@
 
     new-instance v4, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzwi;
 
-    const-string/jumbo v5, "scanner-auto-zoom"
+    const-string v5, "scanner-auto-zoom"
 
     invoke-static {v5}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzwh;->zzd(Ljava/lang/String;)Lcom/google/android/gms/internal/mlkit_vision_barcode/zzwg;
 
@@ -369,10 +363,6 @@
 
 .method private final zzq(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;FFLcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;)V
     .locals 5
-    .param p4    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
 
     iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzd:Ljava/lang/String;
 
@@ -703,7 +693,7 @@
     goto/16 :goto_7
 
     :cond_0
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzh()Z
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzh()Z
 
     move-result v3
 
@@ -757,7 +747,7 @@
 
     const-string v7, "Process PredictedArea: [%.2f, %.2f, %.2f, %.2f, %.2f], frameIndex = %d"
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzc()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzc()F
 
     move-result v8
 
@@ -765,7 +755,7 @@
 
     move-result-object v9
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zze()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zze()F
 
     move-result v8
 
@@ -773,7 +763,7 @@
 
     move-result-object v10
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzb()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzb()F
 
     move-result v8
 
@@ -781,7 +771,7 @@
 
     move-result-object v11
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzd()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzd()F
 
     move-result v8
 
@@ -795,15 +785,13 @@
 
     invoke-static/range {p1 .. p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v8
-
-    move-object v14, v8
+    move-result-object v14
 
     filled-new-array/range {v9 .. v14}, [Ljava/lang/Object;
 
-    move-result-object v9
+    move-result-object v8
 
-    invoke-static {v6, v7, v9}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v6, v7, v8}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -811,7 +799,7 @@
 
     iget-object v3, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzbw;
 
-    invoke-virtual {v3, v8, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzbr;->zzt(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {v3, v14, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzbr;->zzt(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     iget-object v3, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzbw;
 
@@ -947,14 +935,14 @@
 
     if-eqz v9, :cond_7
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzh()Z
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzh()Z
 
     move-result v9
 
     if-nez v9, :cond_8
 
     :cond_7
-    move v10, v4
+    move v9, v4
 
     goto :goto_2
 
@@ -963,7 +951,7 @@
 
     move-result v9
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzc()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzc()F
 
     move-result v10
 
@@ -975,7 +963,7 @@
 
     move-result v9
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zze()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zze()F
 
     move-result v10
 
@@ -987,7 +975,7 @@
 
     move-result v9
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzb()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzb()F
 
     move-result v10
 
@@ -999,7 +987,7 @@
 
     move-result v9
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzd()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzd()F
 
     move-result v10
 
@@ -1007,35 +995,33 @@
 
     move-result v15
 
-    new-instance v9, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxg;
+    new-instance v11, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxg;
 
     const/16 v16, 0x0
 
-    move-object v11, v9
-
     invoke-direct/range {v11 .. v16}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxg;-><init>(FFFFF)V
 
-    invoke-virtual {v9}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzf()F
+    invoke-virtual {v11}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzf()F
 
-    move-result v10
+    move-result v9
 
     invoke-virtual {v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzf()F
 
     move-result v7
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzf()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzf()F
 
-    move-result v11
+    move-result v10
 
-    add-float/2addr v7, v11
+    add-float/2addr v7, v10
 
-    invoke-virtual {v9}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzf()F
+    invoke-virtual {v11}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzf()F
 
-    move-result v9
+    move-result v10
 
-    sub-float/2addr v7, v9
+    sub-float/2addr v7, v10
 
-    div-float/2addr v10, v7
+    div-float/2addr v9, v7
 
     :goto_2
     iget-object v7, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxm;
@@ -1044,7 +1030,7 @@
 
     move-result v7
 
-    cmpl-float v7, v10, v7
+    cmpl-float v7, v9, v7
 
     if-ltz v7, :cond_6
 
@@ -1097,7 +1083,7 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     :try_start_1
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zza()J
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zza()J
 
     move-result-wide v4
 
@@ -1121,7 +1107,7 @@
     goto/16 :goto_5
 
     :cond_b
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzc()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzc()F
 
     move-result v4
 
@@ -1129,7 +1115,7 @@
 
     move-result-object v4
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zze()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zze()F
 
     move-result v5
 
@@ -1137,7 +1123,7 @@
 
     move-result-object v5
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzb()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzb()F
 
     move-result v6
 
@@ -1145,7 +1131,7 @@
 
     move-result-object v6
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzd()F
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;->zzd()F
 
     move-result v7
 
@@ -1446,102 +1432,98 @@
 .end method
 
 .method public final zzl(FLcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;)V
-    .locals 9
-    .param p3    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
+    .locals 8
     .annotation build Landroidx/annotation/VisibleForTesting;
     .end annotation
 
-    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzh:Ljava/lang/Object;
+    iget-object v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzh:Ljava/lang/Object;
 
-    monitor-enter v0
+    monitor-enter v1
 
     :try_start_0
-    iget-object v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzm:Ljava/util/concurrent/Executor;
+    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzm:Ljava/util/concurrent/Executor;
 
-    if-eqz v1, :cond_2
+    if-eqz v0, :cond_2
 
-    iget-object v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzs:Lcom/google/mlkit/vision/barcode/internal/zze;
+    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzs:Lcom/google/mlkit/vision/barcode/internal/zze;
 
-    if-eqz v1, :cond_2
+    if-eqz v0, :cond_2
 
-    iget v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zze:I
+    iget v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zze:I
 
     const/4 v2, 0x2
 
-    if-eq v1, v2, :cond_0
+    if-eq v0, v2, :cond_0
 
     goto :goto_0
 
     :cond_0
-    iget-object v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzg:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzg:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     const/4 v2, 0x0
 
     const/4 v3, 0x1
 
-    invoke-virtual {v1, v2, v3}, Ljava/util/concurrent/atomic/AtomicBoolean;->compareAndSet(ZZ)Z
+    invoke-virtual {v0, v2, v3}, Ljava/util/concurrent/atomic/AtomicBoolean;->compareAndSet(ZZ)Z
 
-    move-result v1
+    move-result v0
 
-    if-nez v1, :cond_1
+    if-nez v0, :cond_1
 
-    monitor-exit v0
+    monitor-exit v1
 
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
     :cond_1
-    iget v4, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzn:F
+    iget v5, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzn:F
 
-    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxh;
+    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxh;
 
-    invoke-direct {v1, p0, p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxh;-><init>(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;F)V
+    invoke-direct {v0, p0, p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxh;-><init>(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;F)V
 
     iget-object v2, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzm:Ljava/util/concurrent/Executor;
 
-    invoke-static {v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzej;->zzc(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxh;Ljava/util/concurrent/Executor;)Lcom/google/android/gms/internal/mlkit_vision_barcode/zzet;
+    invoke-static {v0, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzej;->zzc(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxh;Ljava/util/concurrent/Executor;)Lcom/google/android/gms/internal/mlkit_vision_barcode/zzet;
 
-    move-result-object v7
+    move-result-object v0
 
-    new-instance v8, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxj;
+    new-instance v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxj;
 
-    move-object v1, v8
+    move-object v3, p0
 
-    move-object v2, p0
+    move v7, p1
 
-    move-object v3, p2
+    move-object v4, p2
 
-    move-object v5, p3
+    move-object v6, p3
 
-    move v6, p1
-
-    invoke-direct/range {v1 .. v6}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxj;-><init>(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;FLcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;F)V
+    invoke-direct/range {v2 .. v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxj;-><init>(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;FLcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;F)V
 
     invoke-static {}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzeu;->zza()Ljava/util/concurrent/Executor;
 
     move-result-object p0
 
-    invoke-static {v7, v8, p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzej;->zzb(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzet;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzeh;Ljava/util/concurrent/Executor;)V
+    invoke-static {v0, v2, p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzej;->zzb(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzet;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzeh;Ljava/util/concurrent/Executor;)V
 
-    monitor-exit v0
+    monitor-exit v1
 
     return-void
 
     :cond_2
     :goto_0
-    monitor-exit v0
+    monitor-exit v1
 
     return-void
 
     :goto_1
-    monitor-exit v0
+    monitor-exit v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1551,27 +1533,27 @@
 .method public final zzm()V
     .locals 10
 
-    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzh:Ljava/lang/Object;
+    iget-object v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzh:Ljava/lang/Object;
 
-    monitor-enter v0
+    monitor-enter v1
 
     :try_start_0
-    iget v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zze:I
+    iget v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zze:I
 
     const/4 v2, 0x2
 
-    if-eq v1, v2, :cond_2
+    if-eq v0, v2, :cond_2
 
     const/4 v3, 0x4
 
-    if-ne v1, v3, :cond_0
+    if-ne v0, v3, :cond_0
 
     goto :goto_1
 
     :cond_0
-    const/4 v1, 0x1
+    const/4 v0, 0x1
 
-    invoke-direct {p0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzr(Z)V
+    invoke-direct {p0, v0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzr(Z)V
 
     iget-object v3, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzi:Ljava/util/concurrent/ScheduledExecutorService;
 
@@ -1581,9 +1563,9 @@
 
     sget-object v9, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
-    const-wide/16 v7, 0x1f4
+    const-wide/16 v5, 0x1f4
 
-    move-wide v5, v7
+    move-wide v7, v5
 
     invoke-interface/range {v3 .. v9}, Ljava/util/concurrent/ScheduledExecutorService;->scheduleWithFixedDelay(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
 
@@ -1595,65 +1577,67 @@
 
     const/4 v4, 0x0
 
-    if-ne v3, v1, :cond_1
+    if-ne v3, v0, :cond_1
 
     invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Ljava/util/UUID;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/util/UUID;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    iput-object v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzd:Ljava/lang/String;
+    iput-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzd:Ljava/lang/String;
 
-    iget-object v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzj:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzbb;
+    iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzj:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzbb;
 
-    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzbb;->zza()J
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzbb;->zza()J
 
     move-result-wide v5
 
     iput-wide v5, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzq:J
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
-    iput-boolean v1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzr:Z
+    iput-boolean v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzr:Z
 
-    sget-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;->zzdF:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;
+    sget-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;->zzdF:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;
 
     iget v3, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzn:F
 
-    invoke-direct {p0, v1, v3, v3, v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzq(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;FFLcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;)V
+    invoke-direct {p0, v0, v3, v3, v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzq(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;FFLcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;)V
 
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_2
 
     :cond_1
-    sget-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;->zzdH:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;
+    sget-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;->zzdH:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;
 
     iget v3, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzn:F
 
-    invoke-direct {p0, v1, v3, v3, v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzq(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;FFLcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;)V
+    invoke-direct {p0, v0, v3, v3, v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zzq(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzrc;FFLcom/google/android/gms/internal/mlkit_vision_barcode/zzxn;)V
 
     :goto_0
     iput v2, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;->zze:I
 
-    monitor-exit v0
+    monitor-exit v1
 
     return-void
 
     :cond_2
     :goto_1
-    monitor-exit v0
+    monitor-exit v1
 
     return-void
 
     :goto_2
-    monitor-exit v0
+    monitor-exit v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

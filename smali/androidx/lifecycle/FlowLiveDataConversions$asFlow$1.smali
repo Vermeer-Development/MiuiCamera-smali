@@ -1,14 +1,14 @@
 .class final Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/lifecycle/FlowLiveDataConversions;->asFlow(Landroidx/lifecycle/LiveData;)LVg/e;
+    value = Landroidx/lifecycle/FlowLiveDataConversions;->asFlow(Landroidx/lifecycle/LiveData;)LYg/f;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/p<",
-        "LUg/x<",
+        "Ltf/i;",
+        "LCf/p<",
+        "LXg/v<",
         "-TT;>;",
-        "Lof/e<",
+        "Lrf/e<",
         "-",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;",
         "Ljava/lang/Object;",
         ">;"
@@ -37,10 +37,10 @@
     }
     d2 = {
         "T",
-        "LUg/x;",
-        "Lkf/A;",
+        "LXg/v;",
+        "Lnf/x;",
         "<anonymous>",
-        "(LUg/x;)V"
+        "(LXg/v;)V"
     }
     k = 0x3
     mv = {
@@ -50,7 +50,7 @@
     }
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.lifecycle.FlowLiveDataConversions$asFlow$1"
     f = "FlowLiveData.kt"
     l = {
@@ -79,14 +79,14 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/LiveData;Lof/e;)V
+.method public constructor <init>(Landroidx/lifecycle/LiveData;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/lifecycle/LiveData<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;",
             ">;)V"
@@ -97,39 +97,39 @@
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p2}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, p1, p2}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
-.method public static synthetic a(LUg/x;Ljava/lang/Object;)V
+.method public static synthetic a(LXg/v;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {p0, p1}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->invokeSuspend$lambda$0(LUg/x;Ljava/lang/Object;)V
+    invoke-static {p0, p1}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->invokeSuspend$lambda$0(LXg/v;Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method private static final invokeSuspend$lambda$0(LUg/x;Ljava/lang/Object;)V
+.method private static final invokeSuspend$lambda$0(LXg/v;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-interface {p0, p1}, LUg/A;->u(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LXg/y;->p(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lof/e;)Lof/e;
+.method public final create(Ljava/lang/Object;Lrf/e;)Lrf/e;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lof/e<",
+            "Lrf/e<",
             "*>;)",
-            "Lof/e<",
-            "Lkf/A;",
+            "Lrf/e<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -138,36 +138,36 @@
 
     iget-object p0, p0, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->$this_asFlow:Landroidx/lifecycle/LiveData;
 
-    invoke-direct {v0, p0, p2}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;-><init>(Landroidx/lifecycle/LiveData;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;-><init>(Landroidx/lifecycle/LiveData;Lrf/e;)V
 
     iput-object p1, v0, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->L$0:Ljava/lang/Object;
 
     return-object v0
 .end method
 
-.method public final invoke(LUg/x;Lof/e;)Ljava/lang/Object;
+.method public final invoke(LXg/v;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LUg/x<",
+            "LXg/v<",
             "-TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->create(Ljava/lang/Object;Lof/e;)Lof/e;
+    invoke-virtual {p0, p1, p2}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->create(Ljava/lang/Object;Lrf/e;)Lrf/e;
 
     move-result-object p0
 
     check-cast p0, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -180,11 +180,11 @@
     .locals 0
 
     .line 2
-    check-cast p1, LUg/x;
+    check-cast p1, LXg/v;
 
-    check-cast p2, Lof/e;
+    check-cast p2, Lrf/e;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->invoke(LUg/x;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->invoke(LXg/v;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -194,7 +194,7 @@
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 8
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v1, p0, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->label:I
 
@@ -210,9 +210,9 @@
 
     if-ne v1, v2, :cond_0
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -230,28 +230,28 @@
 
     iget-object v3, p0, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->L$0:Ljava/lang/Object;
 
-    check-cast v3, LUg/x;
+    check-cast v3, LXg/v;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_0
 
     :cond_2
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object p1, p0, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->L$0:Ljava/lang/Object;
 
-    check-cast p1, LUg/x;
+    check-cast p1, LXg/v;
 
     new-instance v1, Landroidx/lifecycle/a;
 
-    invoke-direct {v1, p1}, Landroidx/lifecycle/a;-><init>(LUg/x;)V
+    invoke-direct {v1, p1}, Landroidx/lifecycle/a;-><init>(LXg/v;)V
 
-    sget-object v5, LSg/V;->a:LZg/c;
+    sget-object v5, LVg/T;->a:Ldh/c;
 
-    sget-object v5, LXg/o;->a:LTg/f;
+    sget-object v5, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {v5}, LTg/f;->k()LTg/f;
+    invoke-virtual {v5}, LWg/f;->h()LWg/f;
 
     move-result-object v5
 
@@ -259,7 +259,7 @@
 
     iget-object v7, p0, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->$this_asFlow:Landroidx/lifecycle/LiveData;
 
-    invoke-direct {v6, v7, v1, v4}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1$1;-><init>(Landroidx/lifecycle/LiveData;Landroidx/lifecycle/Observer;Lof/e;)V
+    invoke-direct {v6, v7, v1, v4}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1$1;-><init>(Landroidx/lifecycle/LiveData;Landroidx/lifecycle/Observer;Lrf/e;)V
 
     iput-object p1, p0, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->L$0:Ljava/lang/Object;
 
@@ -267,13 +267,13 @@
 
     iput v3, p0, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->label:I
 
-    invoke-static {v6, v5, p0}, LSg/f;->d(Lzf/p;Lof/h;Lof/e;)Ljava/lang/Object;
+    invoke-static {v6, v5, p0}, LVg/e;->d(LCf/p;Lrf/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object v3
 
     if-ne v3, v0, :cond_3
 
-    return-object v0
+    goto :goto_1
 
     :cond_3
     move-object v3, p1
@@ -291,17 +291,18 @@
 
     iput v2, p0, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1;->label:I
 
-    invoke-static {v3, p1, p0}, LUg/v;->a(LUg/x;Lzf/a;Lqf/c;)Ljava/lang/Object;
+    invoke-static {v3, p1, p0}, LXg/t;->a(LXg/v;LCf/a;Ltf/c;)Ljava/lang/Object;
 
     move-result-object p0
 
     if-ne p0, v0, :cond_4
 
+    :goto_1
     return-object v0
 
     :cond_4
-    :goto_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    :goto_2
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

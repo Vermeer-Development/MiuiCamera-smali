@@ -152,7 +152,7 @@
 
     iput-object v1, p0, Lorg/apache/poi/hslf/record/Sound;->_data:Lorg/apache/poi/hslf/record/SoundData;
 
-    goto :goto_3
+    return-void
 
     :cond_2
     add-int/lit8 v0, v0, 0x1
@@ -160,7 +160,6 @@
     goto :goto_2
 
     :cond_3
-    :goto_3
     return-void
 .end method
 
@@ -187,14 +186,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/hslf/record/SoundData;->getData()[B
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

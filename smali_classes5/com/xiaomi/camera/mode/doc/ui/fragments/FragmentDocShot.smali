@@ -69,19 +69,19 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v0
 
@@ -129,7 +129,7 @@
 .method public final getLayoutResourceId()I
     .locals 0
 
-    sget p0, Leb/f;->fragment_doc_shot:I
+    sget p0, Lgb/f;->fragment_doc_shot:I
 
     return p0
 .end method
@@ -151,7 +151,7 @@
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
-    sget v0, Leb/d;->doc_transition_view:I
+    sget v0, Lgb/d;->doc_transition_view:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -203,7 +203,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Llf/n;->v([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p1}, Lof/o;->x([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p1
 
@@ -273,19 +273,17 @@
 
     aput-object p0, p1, v0
 
-    sget-object p0, Lkc/c;->a:Lkc/c;
-
-    invoke-static {p1, p0}, Ljc/c;->k([Ljava/lang/Object;Ljc/w;)V
+    invoke-static {p1}, Lmc/b;->a([Landroid/animation/Animator;)V
 
     :cond_2
     :goto_0
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
     iget-object p0, p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentDocShot;->a:Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;
 
@@ -303,9 +301,7 @@
 
     aput-object p0, p1, v0
 
-    sget-object p0, Lkc/c;->a:Lkc/c;
-
-    invoke-static {p1, p0}, Ljc/c;->k([Ljava/lang/Object;Ljc/w;)V
+    invoke-static {p1}, Lmc/b;->a([Landroid/animation/Animator;)V
 
     :cond_0
     return-void
@@ -326,27 +322,26 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-static {}, Lnb/a;->impl()Ljava/util/Optional;
+    invoke-static {}, Lpb/a;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance p2, Lcom/android/camera2/compat/theme/custom/mm/top/c1;
+    new-instance p2, LGa/d;
 
-    const/4 v0, 0x2
+    const/4 v0, 0x6
 
-    invoke-direct {p2, p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/c1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LGa/d;-><init>(Ljava/lang/Object;I)V
 
-    new-instance p0, LA/U0;
+    new-instance p0, Lcom/android/camera2/compat/theme/custom/mm/top/b1;
 
-    const/16 v0, 0x18
+    const/16 v0, 0xb
 
-    invoke-direct {p0, p2, v0}, LA/U0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p0, p2, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/b1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :goto_0
     return-void
 .end method

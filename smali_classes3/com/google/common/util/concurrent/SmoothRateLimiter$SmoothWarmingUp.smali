@@ -126,7 +126,7 @@
 
     iput-wide v0, p0, Lcom/google/common/util/concurrent/SmoothRateLimiter;->storedPermits:D
 
-    goto :goto_1
+    return-void
 
     :cond_0
     cmpl-double p3, p1, v0
@@ -145,7 +145,6 @@
     :goto_0
     iput-wide v2, p0, Lcom/google/common/util/concurrent/SmoothRateLimiter;->storedPermits:D
 
-    :goto_1
     return-void
 .end method
 

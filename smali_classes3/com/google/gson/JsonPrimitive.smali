@@ -87,34 +87,42 @@
 
     const/4 v1, 0x0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     check-cast p0, Ljava/lang/Number;
 
     instance-of v0, p0, Ljava/math/BigInteger;
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     instance-of v0, p0, Ljava/lang/Long;
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     instance-of v0, p0, Ljava/lang/Integer;
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     instance-of v0, p0, Ljava/lang/Short;
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     instance-of p0, p0, Ljava/lang/Byte;
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    const/4 v1, 0x1
+    return v1
 
     :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_2
     return v1
 .end method
 
@@ -160,7 +168,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_3
+    goto :goto_1
 
     :cond_1
     check-cast p1, Lcom/google/gson/JsonPrimitive;
@@ -173,13 +181,10 @@
 
     if-nez p0, :cond_2
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v1
-
-    :goto_0
-    return v0
+    return v1
 
     :cond_3
     invoke-static {p0}, Lcom/google/gson/JsonPrimitive;->isIntegral(Lcom/google/gson/JsonPrimitive;)Z
@@ -214,13 +219,10 @@
 
     if-nez p0, :cond_4
 
-    goto :goto_1
+    return v0
 
     :cond_4
-    move v0, v1
-
-    :goto_1
-    return v0
+    return v1
 
     :cond_5
     iget-object v2, p0, Lcom/google/gson/JsonPrimitive;->value:Ljava/lang/Object;
@@ -267,13 +269,13 @@
 
     if-eqz p0, :cond_6
 
-    goto :goto_2
+    goto :goto_0
 
     :cond_6
-    move v0, v1
+    return v1
 
     :cond_7
-    :goto_2
+    :goto_0
     return v0
 
     :cond_8
@@ -286,7 +288,7 @@
     return p0
 
     :cond_9
-    :goto_3
+    :goto_1
     return v1
 .end method
 
@@ -301,7 +303,7 @@
 
     check-cast v0, Ljava/math/BigDecimal;
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Ljava/math/BigDecimal;
@@ -314,7 +316,6 @@
 
     invoke-direct {v0, p0}, Ljava/math/BigDecimal;-><init>(Ljava/lang/String;)V
 
-    :goto_0
     return-object v0
 .end method
 
@@ -329,7 +330,7 @@
 
     check-cast v0, Ljava/math/BigInteger;
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Ljava/math/BigInteger;
@@ -342,7 +343,6 @@
 
     invoke-direct {v0, p0}, Ljava/math/BigInteger;-><init>(Ljava/lang/String;)V
 
-    :goto_0
     return-object v0
 .end method
 
@@ -394,7 +394,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/gson/JsonPrimitive;->getAsString()Ljava/lang/String;
@@ -405,7 +405,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -442,7 +441,7 @@
 
     move-result-wide v0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/gson/JsonPrimitive;->getAsString()Ljava/lang/String;
@@ -453,7 +452,6 @@
 
     move-result-wide v0
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -474,7 +472,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/gson/JsonPrimitive;->getAsString()Ljava/lang/String;
@@ -485,7 +483,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -506,7 +503,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/gson/JsonPrimitive;->getAsString()Ljava/lang/String;
@@ -517,7 +514,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -538,7 +534,7 @@
 
     move-result-wide v0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/gson/JsonPrimitive;->getAsString()Ljava/lang/String;
@@ -549,7 +545,6 @@
 
     move-result-wide v0
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -568,15 +563,12 @@
 
     invoke-direct {v0, p0}, Lcom/google/gson/internal/LazilyParsedNumber;-><init>(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    move-object v0, p0
+    check-cast p0, Ljava/lang/Number;
 
-    check-cast v0, Ljava/lang/Number;
-
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public getAsShort()S
@@ -596,7 +588,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/gson/JsonPrimitive;->getAsString()Ljava/lang/String;
@@ -607,7 +599,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 

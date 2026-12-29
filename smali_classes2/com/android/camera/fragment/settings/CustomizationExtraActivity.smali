@@ -23,7 +23,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {v0}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result v0
 

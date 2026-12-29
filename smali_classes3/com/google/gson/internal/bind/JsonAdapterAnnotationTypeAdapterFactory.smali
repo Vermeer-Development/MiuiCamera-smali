@@ -200,17 +200,17 @@
     :cond_5
     move-object v3, v0
 
-    new-instance p0, Lcom/google/gson/internal/bind/TreeTypeAdapter;
+    new-instance v1, Lcom/google/gson/internal/bind/TreeTypeAdapter;
 
     const/4 v6, 0x0
-
-    move-object v1, p0
 
     move-object v4, p2
 
     move-object v5, p3
 
     invoke-direct/range {v1 .. v6}, Lcom/google/gson/internal/bind/TreeTypeAdapter;-><init>(Lcom/google/gson/JsonSerializer;Lcom/google/gson/JsonDeserializer;Lcom/google/gson/Gson;Lcom/google/gson/reflect/TypeToken;Lcom/google/gson/TypeAdapterFactory;)V
+
+    move-object p0, v1
 
     :goto_2
     if-eqz p0, :cond_6

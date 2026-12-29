@@ -123,12 +123,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -193,14 +192,14 @@
 
     if-nez v1, :cond_0
 
-    invoke-static {v0, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 
     :cond_0
-    invoke-static {v2, p0}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v2, p0}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p0
 

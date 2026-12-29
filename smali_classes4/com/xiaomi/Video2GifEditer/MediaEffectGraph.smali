@@ -196,7 +196,7 @@
     const-string v1, ", "
 
     .line 17
-    invoke-static {p1, p2, v0, v1}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0, v1}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -253,12 +253,12 @@
     const-string v1, ", "
 
     .line 4
-    invoke-static {p1, p2, v0, v1}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0, v1}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
     .line 5
-    invoke-static {p3, p4, p0, v0}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {p3, p4, p0, v0}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     .line 6
     invoke-static {p1, p2, p3, p4, p5}, Lcom/xiaomi/Video2GifEditer/MediaEffectGraph;->AddEffectJni(JJZ)Z
@@ -474,7 +474,7 @@
 
     const-string v0, "remove video source: "
 
-    invoke-static {p1, p2, v0, p0}, Landroidx/appcompat/app/h;->n(JLjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p2, v0, p0}, LC/g2;->j(JLjava/lang/String;Ljava/lang/String;)V
 
     invoke-static {p1, p2}, Lcom/xiaomi/Video2GifEditer/MediaEffectGraph;->RemoveAudioTrackJni(J)Z
 
@@ -515,7 +515,7 @@
     const-string v1, ", "
 
     .line 17
-    invoke-static {p1, p2, v0, v1}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0, v1}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -572,12 +572,12 @@
     const-string v1, ", "
 
     .line 4
-    invoke-static {p1, p2, v0, v1}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0, v1}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
     .line 5
-    invoke-static {p3, p4, p0, v0}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {p3, p4, p0, v0}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     .line 6
     invoke-static {p1, p2, p3, p4, p5}, Lcom/xiaomi/Video2GifEditer/MediaEffectGraph;->RemoveEffectJni(JJZ)Z
@@ -648,7 +648,7 @@
 
     const-string v0, "remove video source: "
 
-    invoke-static {p1, p2, v0, p0}, Landroidx/appcompat/app/h;->n(JLjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p2, v0, p0}, LC/g2;->j(JLjava/lang/String;Ljava/lang/String;)V
 
     invoke-static {p1, p2}, Lcom/xiaomi/Video2GifEditer/MediaEffectGraph;->RemoveVideoSourceJni(J)Z
 
@@ -688,7 +688,7 @@
 
     const-string v0, "set current source id: "
 
-    invoke-static {p1, p2, v0, p0}, Landroidx/appcompat/app/h;->n(JLjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p2, v0, p0}, LC/g2;->j(JLjava/lang/String;Ljava/lang/String;)V
 
     invoke-static {p1, p2}, Lcom/xiaomi/Video2GifEditer/MediaEffectGraph;->SetCurrentSourceJni(J)V
 
@@ -711,7 +711,7 @@
 
     const-string v0, "set param for source, source id: "
 
-    invoke-static {p1, p2, v0, p0}, Landroidx/appcompat/app/h;->n(JLjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p2, v0, p0}, LC/g2;->j(JLjava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
@@ -758,7 +758,7 @@
 
     const-string v5, ", "
 
-    invoke-static {v4, v2, v5}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v2, v5}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v4
 
@@ -847,11 +847,11 @@
 
     const-string v1, ", "
 
-    invoke-static {p1, p2, v0, v1}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0, v1}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
-    invoke-static {p3, p4, p0, v0}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {p3, p4, p0, v0}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     invoke-static {p1, p2, p3, p4}, Lcom/xiaomi/Video2GifEditer/MediaEffectGraph;->SwapVideoSourceJni(JJ)Z
 

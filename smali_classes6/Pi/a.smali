@@ -1,101 +1,91 @@
 .class public final LPi/a;
-.super Landroid/animation/AnimatorListenerAdapter;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final synthetic a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+# static fields
+.field public static final alpha:I = 0x7f040098
 
-.field public final synthetic b:I
+.field public static final dependencyType:I = 0x7f04029e
 
-.field public final synthetic c:Landroid/view/View;
+.field public static final effectiveScreenOrientation:I = 0x7f040304
 
-.field public final synthetic d:I
+.field public static final fastScrollEnabled:I = 0x7f040354
 
-.field public final synthetic e:Landroid/view/ViewPropertyAnimator;
+.field public static final fastScrollHorizontalThumbDrawable:I = 0x7f040355
 
-.field public final synthetic f:Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator;
+.field public static final fastScrollHorizontalTrackDrawable:I = 0x7f040356
 
+.field public static final fastScrollVerticalThumbDrawable:I = 0x7f040357
 
-# direct methods
-.method public constructor <init>(Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILandroid/view/View;ILandroid/view/ViewPropertyAnimator;)V
-    .locals 0
+.field public static final fastScrollVerticalTrackDrawable:I = 0x7f040358
 
-    iput-object p1, p0, LPi/a;->f:Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator;
+.field public static final font:I = 0x7f040395
 
-    iput-object p2, p0, LPi/a;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+.field public static final fontProviderAuthority:I = 0x7f040397
 
-    iput p3, p0, LPi/a;->b:I
+.field public static final fontProviderCerts:I = 0x7f040398
 
-    iput-object p4, p0, LPi/a;->c:Landroid/view/View;
+.field public static final fontProviderFetchStrategy:I = 0x7f040399
 
-    iput p5, p0, LPi/a;->d:I
+.field public static final fontProviderFetchTimeout:I = 0x7f04039a
 
-    iput-object p6, p0, LPi/a;->e:Landroid/view/ViewPropertyAnimator;
+.field public static final fontProviderPackage:I = 0x7f04039b
 
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+.field public static final fontProviderQuery:I = 0x7f04039c
 
-    return-void
-.end method
+.field public static final fontProviderSystemFontFamily:I = 0x7f04039d
 
+.field public static final fontStyle:I = 0x7f04039e
 
-# virtual methods
-.method public final onAnimationCancel(Landroid/animation/Animator;)V
-    .locals 2
+.field public static final fontVariationSettings:I = 0x7f04039f
 
-    iget p1, p0, LPi/a;->b:I
+.field public static final fontWeight:I = 0x7f0403a0
 
-    const/4 v0, 0x0
+.field public static final hideInScreenMode:I = 0x7f0403d6
 
-    iget-object v1, p0, LPi/a;->c:Landroid/view/View;
+.field public static final lStar:I = 0x7f040461
 
-    if-eqz p1, :cond_0
+.field public static final layoutManager:I = 0x7f040474
 
-    invoke-virtual {v1, v0}, Landroid/view/View;->setTranslationX(F)V
+.field public static final level:I = 0x7f0404c6
 
-    :cond_0
-    iget p0, p0, LPi/a;->d:I
+.field public static final maxLevel:I = 0x7f040542
 
-    if-eqz p0, :cond_1
+.field public static final minLevel:I = 0x7f040564
 
-    invoke-virtual {v1, v0}, Landroid/view/View;->setTranslationY(F)V
+.field public static final miuixMarginLeftSystemWindowInsets:I = 0x7f040595
 
-    :cond_1
-    return-void
-.end method
+.field public static final miuixMarginRightSystemWindowInsets:I = 0x7f040596
 
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 1
+.field public static final miuixMarginTopSystemWindowInsets:I = 0x7f040597
 
-    iget-object p1, p0, LPi/a;->e:Landroid/view/ViewPropertyAnimator;
+.field public static final miuixPaddingBottomSystemWindowInsets:I = 0x7f040598
 
-    const/4 v0, 0x0
+.field public static final miuixPaddingLeftSystemWindowInsets:I = 0x7f040599
 
-    invoke-virtual {p1, v0}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+.field public static final miuixPaddingRightSystemWindowInsets:I = 0x7f04059a
 
-    iget-object p1, p0, LPi/a;->f:Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator;
+.field public static final miuixPaddingTopSystemWindowInsets:I = 0x7f04059b
 
-    iget-object p0, p0, LPi/a;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+.field public static final moduleContent:I = 0x7f0405b2
 
-    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/SimpleItemAnimator;->dispatchMoveFinished(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+.field public static final name:I = 0x7f0405e3
 
-    iget-object v0, p1, Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator;->i:Ljava/util/ArrayList;
+.field public static final nestedScrollViewStyle:I = 0x7f0405f6
 
-    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+.field public static final queryPatterns:I = 0x7f0406b6
 
-    invoke-virtual {p1}, Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator;->dispatchFinishedWhenDone()V
+.field public static final recyclerViewStyle:I = 0x7f0406cb
 
-    return-void
-.end method
+.field public static final reverseLayout:I = 0x7f0406d7
 
-.method public final onAnimationStart(Landroid/animation/Animator;)V
-    .locals 0
+.field public static final shortcutMatchRequired:I = 0x7f04072f
 
-    iget-object p1, p0, LPi/a;->f:Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator;
+.field public static final spanCount:I = 0x7f040775
 
-    iget-object p0, p0, LPi/a;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+.field public static final stackFromEnd:I = 0x7f0407c3
 
-    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/SimpleItemAnimator;->dispatchMoveStarting(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+.field public static final targetLevel:I = 0x7f040845
 
-    return-void
-.end method
+.field public static final ttcIndex:I = 0x7f040936

@@ -52,7 +52,7 @@
 
     const-string p1, "onReceive: "
 
-    invoke-static {p1, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -76,15 +76,15 @@
 
     if-eqz p0, :cond_0
 
-    sget-object p0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->l:Lhj/b;
+    sget-object p0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->l:LC5/b;
 
     if-eqz p0, :cond_3
 
     const/4 p0, 0x1
 
-    invoke-static {p0}, Lhj/b;->b(Z)V
+    invoke-static {p0}, LC5/b;->g(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
@@ -106,11 +106,11 @@
     invoke-virtual {p0}, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->hide()V
 
     :cond_1
-    sget-object p0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->l:Lhj/b;
+    sget-object p0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->l:LC5/b;
 
     if-eqz p0, :cond_2
 
-    invoke-static {}, Lhj/b;->m()V
+    invoke-static {}, LC5/b;->t()V
 
     :cond_2
     invoke-static {}, Lio/reactivex/schedulers/Schedulers;->io()Lio/reactivex/Scheduler;
@@ -121,15 +121,14 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p1, LA3/u2;
+    new-instance p1, LH1/n;
 
-    const/4 p2, 0x1
+    const/4 p2, 0x0
 
-    invoke-direct {p1, p2}, LA3/u2;-><init>(I)V
+    invoke-direct {p1, p2}, LH1/n;-><init>(I)V
 
-    invoke-static {p0, p1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p0, p1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_3
-    :goto_0
     return-void
 .end method

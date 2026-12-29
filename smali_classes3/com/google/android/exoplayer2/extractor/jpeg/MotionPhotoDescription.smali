@@ -122,11 +122,11 @@
     const-wide/16 v13, 0x0
 
     :goto_1
-    move-wide/from16 v19, v6
+    move-wide/from16 v19, v13
 
-    move-wide v6, v13
+    move-wide v13, v6
 
-    move-wide/from16 v13, v19
+    move-wide/from16 v6, v19
 
     goto :goto_2
 
@@ -187,15 +187,13 @@
     goto :goto_4
 
     :cond_5
-    new-instance v1, Lcom/google/android/exoplayer2/metadata/mp4/MotionPhotoMetadata;
+    new-instance v8, Lcom/google/android/exoplayer2/metadata/mp4/MotionPhotoMetadata;
 
     iget-wide v13, v0, Lcom/google/android/exoplayer2/extractor/jpeg/MotionPhotoDescription;->photoPresentationTimestampUs:J
 
-    move-object v8, v1
-
     invoke-direct/range {v8 .. v18}, Lcom/google/android/exoplayer2/metadata/mp4/MotionPhotoMetadata;-><init>(JJJJJ)V
 
-    return-object v1
+    return-object v8
 
     :cond_6
     :goto_4

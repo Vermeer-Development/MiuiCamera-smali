@@ -69,7 +69,7 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->c:Lmiuix/appcompat/app/AlertDialog;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x0
@@ -80,6 +80,5 @@
 
     invoke-static {p1, v0, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method

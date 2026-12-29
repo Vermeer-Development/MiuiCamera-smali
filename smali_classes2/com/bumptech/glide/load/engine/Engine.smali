@@ -63,143 +63,130 @@
 .end method
 
 .method public constructor <init>(Lcom/bumptech/glide/load/engine/cache/MemoryCache;Lcom/bumptech/glide/load/engine/cache/DiskCache$Factory;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/Jobs;Lcom/bumptech/glide/load/engine/EngineKeyFactory;Lcom/bumptech/glide/load/engine/ActiveResources;Lcom/bumptech/glide/load/engine/Engine$EngineJobFactory;Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;Lcom/bumptech/glide/load/engine/ResourceRecycler;Z)V
-    .locals 11
+    .locals 8
     .annotation build Landroidx/annotation/VisibleForTesting;
     .end annotation
-
-    move-object v7, p0
-
-    move-object v8, p1
 
     .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 3
-    iput-object v8, v7, Lcom/bumptech/glide/load/engine/Engine;->cache:Lcom/bumptech/glide/load/engine/cache/MemoryCache;
+    iput-object p1, p0, Lcom/bumptech/glide/load/engine/Engine;->cache:Lcom/bumptech/glide/load/engine/cache/MemoryCache;
 
     .line 4
-    new-instance v9, Lcom/bumptech/glide/load/engine/Engine$LazyDiskCacheProvider;
+    new-instance v0, Lcom/bumptech/glide/load/engine/Engine$LazyDiskCacheProvider;
 
-    move-object v0, p2
+    invoke-direct {v0, p2}, Lcom/bumptech/glide/load/engine/Engine$LazyDiskCacheProvider;-><init>(Lcom/bumptech/glide/load/engine/cache/DiskCache$Factory;)V
 
-    invoke-direct {v9, p2}, Lcom/bumptech/glide/load/engine/Engine$LazyDiskCacheProvider;-><init>(Lcom/bumptech/glide/load/engine/cache/DiskCache$Factory;)V
-
-    iput-object v9, v7, Lcom/bumptech/glide/load/engine/Engine;->diskCacheProvider:Lcom/bumptech/glide/load/engine/Engine$LazyDiskCacheProvider;
+    iput-object v0, p0, Lcom/bumptech/glide/load/engine/Engine;->diskCacheProvider:Lcom/bumptech/glide/load/engine/Engine$LazyDiskCacheProvider;
 
     if-nez p9, :cond_0
 
     .line 5
-    new-instance v0, Lcom/bumptech/glide/load/engine/ActiveResources;
+    new-instance p2, Lcom/bumptech/glide/load/engine/ActiveResources;
 
     move/from16 v1, p13
 
-    invoke-direct {v0, v1}, Lcom/bumptech/glide/load/engine/ActiveResources;-><init>(Z)V
+    invoke-direct {p2, v1}, Lcom/bumptech/glide/load/engine/ActiveResources;-><init>(Z)V
 
     goto :goto_0
 
     :cond_0
-    move-object/from16 v0, p9
+    move-object/from16 p2, p9
 
     .line 6
     :goto_0
-    iput-object v0, v7, Lcom/bumptech/glide/load/engine/Engine;->activeResources:Lcom/bumptech/glide/load/engine/ActiveResources;
+    iput-object p2, p0, Lcom/bumptech/glide/load/engine/Engine;->activeResources:Lcom/bumptech/glide/load/engine/ActiveResources;
 
     .line 7
-    invoke-virtual {v0, p0}, Lcom/bumptech/glide/load/engine/ActiveResources;->setListener(Lcom/bumptech/glide/load/engine/EngineResource$ResourceListener;)V
+    invoke-virtual {p2, p0}, Lcom/bumptech/glide/load/engine/ActiveResources;->setListener(Lcom/bumptech/glide/load/engine/EngineResource$ResourceListener;)V
 
     if-nez p8, :cond_1
 
     .line 8
-    new-instance v0, Lcom/bumptech/glide/load/engine/EngineKeyFactory;
+    new-instance p2, Lcom/bumptech/glide/load/engine/EngineKeyFactory;
 
-    invoke-direct {v0}, Lcom/bumptech/glide/load/engine/EngineKeyFactory;-><init>()V
+    invoke-direct {p2}, Lcom/bumptech/glide/load/engine/EngineKeyFactory;-><init>()V
 
     goto :goto_1
 
     :cond_1
-    move-object/from16 v0, p8
+    move-object/from16 p2, p8
 
     .line 9
     :goto_1
-    iput-object v0, v7, Lcom/bumptech/glide/load/engine/Engine;->keyFactory:Lcom/bumptech/glide/load/engine/EngineKeyFactory;
+    iput-object p2, p0, Lcom/bumptech/glide/load/engine/Engine;->keyFactory:Lcom/bumptech/glide/load/engine/EngineKeyFactory;
 
     if-nez p7, :cond_2
 
     .line 10
-    new-instance v0, Lcom/bumptech/glide/load/engine/Jobs;
+    new-instance p7, Lcom/bumptech/glide/load/engine/Jobs;
 
-    invoke-direct {v0}, Lcom/bumptech/glide/load/engine/Jobs;-><init>()V
-
-    goto :goto_2
-
-    :cond_2
-    move-object/from16 v0, p7
+    invoke-direct {p7}, Lcom/bumptech/glide/load/engine/Jobs;-><init>()V
 
     .line 11
-    :goto_2
-    iput-object v0, v7, Lcom/bumptech/glide/load/engine/Engine;->jobs:Lcom/bumptech/glide/load/engine/Jobs;
+    :cond_2
+    iput-object p7, p0, Lcom/bumptech/glide/load/engine/Engine;->jobs:Lcom/bumptech/glide/load/engine/Jobs;
 
     if-nez p10, :cond_3
 
     .line 12
-    new-instance v10, Lcom/bumptech/glide/load/engine/Engine$EngineJobFactory;
+    new-instance v1, Lcom/bumptech/glide/load/engine/Engine$EngineJobFactory;
 
-    move-object v0, v10
-
-    move-object v1, p3
-
-    move-object v2, p4
-
-    move-object/from16 v3, p5
-
-    move-object/from16 v4, p6
-
-    move-object v5, p0
+    move-object v7, p0
 
     move-object v6, p0
 
-    invoke-direct/range {v0 .. v6}, Lcom/bumptech/glide/load/engine/Engine$EngineJobFactory;-><init>(Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/EngineJobListener;Lcom/bumptech/glide/load/engine/EngineResource$ResourceListener;)V
+    move-object v2, p3
 
-    goto :goto_3
+    move-object v3, p4
+
+    move-object v4, p5
+
+    move-object v5, p6
+
+    invoke-direct/range {v1 .. v7}, Lcom/bumptech/glide/load/engine/Engine$EngineJobFactory;-><init>(Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/EngineJobListener;Lcom/bumptech/glide/load/engine/EngineResource$ResourceListener;)V
+
+    goto :goto_2
 
     :cond_3
-    move-object/from16 v10, p10
+    move-object/from16 v1, p10
 
     .line 13
-    :goto_3
-    iput-object v10, v7, Lcom/bumptech/glide/load/engine/Engine;->engineJobFactory:Lcom/bumptech/glide/load/engine/Engine$EngineJobFactory;
+    :goto_2
+    iput-object v1, p0, Lcom/bumptech/glide/load/engine/Engine;->engineJobFactory:Lcom/bumptech/glide/load/engine/Engine$EngineJobFactory;
 
     if-nez p11, :cond_4
 
     .line 14
-    new-instance v0, Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;
+    new-instance p2, Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;
 
-    invoke-direct {v0, v9}, Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;-><init>(Lcom/bumptech/glide/load/engine/DecodeJob$DiskCacheProvider;)V
+    invoke-direct {p2, v0}, Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;-><init>(Lcom/bumptech/glide/load/engine/DecodeJob$DiskCacheProvider;)V
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_4
-    move-object/from16 v0, p11
+    move-object/from16 p2, p11
 
     .line 15
-    :goto_4
-    iput-object v0, v7, Lcom/bumptech/glide/load/engine/Engine;->decodeJobFactory:Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;
+    :goto_3
+    iput-object p2, p0, Lcom/bumptech/glide/load/engine/Engine;->decodeJobFactory:Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;
 
     if-nez p12, :cond_5
 
     .line 16
-    new-instance v0, Lcom/bumptech/glide/load/engine/ResourceRecycler;
+    new-instance p2, Lcom/bumptech/glide/load/engine/ResourceRecycler;
 
-    invoke-direct {v0}, Lcom/bumptech/glide/load/engine/ResourceRecycler;-><init>()V
+    invoke-direct {p2}, Lcom/bumptech/glide/load/engine/ResourceRecycler;-><init>()V
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_5
-    move-object/from16 v0, p12
+    move-object/from16 p2, p12
 
     .line 17
-    :goto_5
-    iput-object v0, v7, Lcom/bumptech/glide/load/engine/Engine;->resourceRecycler:Lcom/bumptech/glide/load/engine/ResourceRecycler;
+    :goto_4
+    iput-object p2, p0, Lcom/bumptech/glide/load/engine/Engine;->resourceRecycler:Lcom/bumptech/glide/load/engine/ResourceRecycler;
 
     .line 18
     invoke-interface {p1, p0}, Lcom/bumptech/glide/load/engine/cache/MemoryCache;->setResourceRemovedListener(Lcom/bumptech/glide/load/engine/cache/MemoryCache$ResourceRemovedListener;)V
@@ -266,38 +253,31 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     instance-of v0, v2, Lcom/bumptech/glide/load/engine/EngineResource;
 
     if-eqz v0, :cond_1
 
-    move-object p0, v2
+    check-cast v2, Lcom/bumptech/glide/load/engine/EngineResource;
 
-    check-cast p0, Lcom/bumptech/glide/load/engine/EngineResource;
-
-    goto :goto_0
+    return-object v2
 
     :cond_1
-    new-instance v0, Lcom/bumptech/glide/load/engine/EngineResource;
+    new-instance v1, Lcom/bumptech/glide/load/engine/EngineResource;
 
     const/4 v3, 0x1
 
     const/4 v4, 0x1
 
-    move-object v1, v0
+    move-object v6, p0
 
     move-object v5, p1
 
-    move-object v6, p0
-
     invoke-direct/range {v1 .. v6}, Lcom/bumptech/glide/load/engine/EngineResource;-><init>(Lcom/bumptech/glide/load/engine/Resource;ZZLcom/bumptech/glide/load/Key;Lcom/bumptech/glide/load/engine/EngineResource$ResourceListener;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v1
 .end method
 
 .method private loadFromActiveResources(Lcom/bumptech/glide/load/Key;)Lcom/bumptech/glide/load/engine/EngineResource;
@@ -423,7 +403,7 @@
 
     const-string v0, " in "
 
-    invoke-static {p0, v0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, v0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -488,15 +468,15 @@
 
     move-object/from16 v2, p19
 
-    move-object/from16 v15, p20
+    move-object/from16 v4, p20
 
-    move-wide/from16 v13, p21
+    move-wide/from16 v9, p21
 
     iget-object v3, v0, Lcom/bumptech/glide/load/engine/Engine;->jobs:Lcom/bumptech/glide/load/engine/Jobs;
 
-    move/from16 v12, p17
+    move/from16 v8, p17
 
-    invoke-virtual {v3, v15, v12}, Lcom/bumptech/glide/load/engine/Jobs;->get(Lcom/bumptech/glide/load/Key;Z)Lcom/bumptech/glide/load/engine/EngineJob;
+    invoke-virtual {v3, v4, v8}, Lcom/bumptech/glide/load/engine/Jobs;->get(Lcom/bumptech/glide/load/Key;Z)Lcom/bumptech/glide/load/engine/EngineJob;
 
     move-result-object v3
 
@@ -510,7 +490,7 @@
 
     const-string v2, "Added to existing load"
 
-    invoke-static {v2, v13, v14, v15}, Lcom/bumptech/glide/load/engine/Engine;->logWithTimeAndKey(Ljava/lang/String;JLcom/bumptech/glide/load/Key;)V
+    invoke-static {v2, v9, v10, v4}, Lcom/bumptech/glide/load/engine/Engine;->logWithTimeAndKey(Ljava/lang/String;JLcom/bumptech/glide/load/Key;)V
 
     :cond_0
     new-instance v2, Lcom/bumptech/glide/load/engine/Engine$LoadStatus;
@@ -522,29 +502,21 @@
     :cond_1
     iget-object v3, v0, Lcom/bumptech/glide/load/engine/Engine;->engineJobFactory:Lcom/bumptech/glide/load/engine/Engine$EngineJobFactory;
 
-    move-object/from16 v4, p20
-
     move/from16 v5, p14
 
     move/from16 v6, p15
 
     move/from16 v7, p16
 
-    move/from16 v8, p17
-
     invoke-virtual/range {v3 .. v8}, Lcom/bumptech/glide/load/engine/Engine$EngineJobFactory;->build(Lcom/bumptech/glide/load/Key;ZZZZ)Lcom/bumptech/glide/load/engine/EngineJob;
 
-    move-result-object v11
-
-    move-object/from16 v19, v11
+    move-result-object v19
 
     iget-object v3, v0, Lcom/bumptech/glide/load/engine/Engine;->decodeJobFactory:Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;
 
     move-object/from16 v4, p1
 
     move-object/from16 v5, p2
-
-    move-object/from16 v6, p20
 
     move-object/from16 v7, p3
 
@@ -554,8 +526,6 @@
 
     move-object/from16 v10, p6
 
-    move-object v1, v11
-
     move-object/from16 v11, p7
 
     move-object/from16 v12, p8
@@ -564,31 +534,27 @@
 
     move-object/from16 v14, p10
 
-    move-object v2, v15
-
     move/from16 v15, p11
 
     move/from16 v16, p12
 
+    move-object/from16 v18, p13
+
     move/from16 v17, p17
 
-    move-object/from16 v18, p13
+    move-object/from16 v6, p20
 
     invoke-virtual/range {v3 .. v19}, Lcom/bumptech/glide/load/engine/Engine$DecodeJobFactory;->build(Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Lcom/bumptech/glide/load/engine/EngineKey;Lcom/bumptech/glide/load/Key;IILjava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/Priority;Lcom/bumptech/glide/load/engine/DiskCacheStrategy;Ljava/util/Map;ZZZLcom/bumptech/glide/load/Options;Lcom/bumptech/glide/load/engine/DecodeJob$Callback;)Lcom/bumptech/glide/load/engine/DecodeJob;
 
     move-result-object v3
 
-    iget-object v4, v0, Lcom/bumptech/glide/load/engine/Engine;->jobs:Lcom/bumptech/glide/load/engine/Jobs;
+    move-object v4, v6
 
-    invoke-virtual {v4, v2, v1}, Lcom/bumptech/glide/load/engine/Jobs;->put(Lcom/bumptech/glide/load/Key;Lcom/bumptech/glide/load/engine/EngineJob;)V
+    move-object/from16 v5, v19
 
-    move-object v5, v1
+    iget-object v6, v0, Lcom/bumptech/glide/load/engine/Engine;->jobs:Lcom/bumptech/glide/load/engine/Jobs;
 
-    move-object v4, v2
-
-    move-object/from16 v1, p18
-
-    move-object/from16 v2, p19
+    invoke-virtual {v6, v4, v5}, Lcom/bumptech/glide/load/engine/Jobs;->put(Lcom/bumptech/glide/load/Key;Lcom/bumptech/glide/load/engine/EngineJob;)V
 
     invoke-virtual {v5, v1, v2}, Lcom/bumptech/glide/load/engine/EngineJob;->addCallback(Lcom/bumptech/glide/request/ResourceCallback;Ljava/util/concurrent/Executor;)V
 
@@ -600,9 +566,9 @@
 
     const-string v2, "Started new load"
 
-    move-wide/from16 v6, p21
+    move-wide/from16 v9, p21
 
-    invoke-static {v2, v6, v7, v4}, Lcom/bumptech/glide/load/engine/Engine;->logWithTimeAndKey(Ljava/lang/String;JLcom/bumptech/glide/load/Key;)V
+    invoke-static {v2, v9, v10, v4}, Lcom/bumptech/glide/load/engine/Engine;->logWithTimeAndKey(Ljava/lang/String;JLcom/bumptech/glide/load/Key;)V
 
     :cond_2
     new-instance v2, Lcom/bumptech/glide/load/engine/Engine$LoadStatus;
@@ -629,7 +595,7 @@
 .end method
 
 .method public load(Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Lcom/bumptech/glide/load/Key;IILjava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/Priority;Lcom/bumptech/glide/load/engine/DiskCacheStrategy;Ljava/util/Map;ZZLcom/bumptech/glide/load/Options;ZZZZLcom/bumptech/glide/request/ResourceCallback;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/load/engine/Engine$LoadStatus;
-    .locals 24
+    .locals 25
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
@@ -659,7 +625,7 @@
         }
     .end annotation
 
-    move-object/from16 v15, p0
+    move-object/from16 v2, p0
 
     sget-boolean v0, Lcom/bumptech/glide/load/engine/Engine;->VERBOSE_IS_LOGGABLE:Z
 
@@ -669,95 +635,88 @@
 
     move-result-wide v0
 
-    :goto_0
-    move-wide v13, v0
-
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     const-wide/16 v0, 0x0
 
-    goto :goto_0
+    :goto_0
+    iget-object v3, v2, Lcom/bumptech/glide/load/engine/Engine;->keyFactory:Lcom/bumptech/glide/load/engine/EngineKeyFactory;
 
-    :goto_1
-    iget-object v0, v15, Lcom/bumptech/glide/load/engine/Engine;->keyFactory:Lcom/bumptech/glide/load/engine/EngineKeyFactory;
+    move-object/from16 v4, p2
 
-    move-object/from16 v1, p2
+    move-object/from16 v5, p3
 
-    move-object/from16 v2, p3
+    move/from16 v6, p4
 
-    move/from16 v3, p4
+    move/from16 v7, p5
 
-    move/from16 v4, p5
+    move-object/from16 v9, p6
 
-    move-object/from16 v5, p10
+    move-object/from16 v10, p7
 
-    move-object/from16 v6, p6
+    move-object/from16 v8, p10
 
-    move-object/from16 v7, p7
+    move-object/from16 v11, p13
 
-    move-object/from16 v8, p13
+    invoke-virtual/range {v3 .. v11}, Lcom/bumptech/glide/load/engine/EngineKeyFactory;->buildKey(Ljava/lang/Object;Lcom/bumptech/glide/load/Key;IILjava/util/Map;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/Options;)Lcom/bumptech/glide/load/engine/EngineKey;
 
-    invoke-virtual/range {v0 .. v8}, Lcom/bumptech/glide/load/engine/EngineKeyFactory;->buildKey(Ljava/lang/Object;Lcom/bumptech/glide/load/Key;IILjava/util/Map;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/Options;)Lcom/bumptech/glide/load/engine/EngineKey;
-
-    move-result-object v0
+    move-result-object v3
 
     monitor-enter p0
 
-    move/from16 v12, p14
+    move/from16 v4, p14
 
     :try_start_0
-    invoke-direct {v15, v0, v12, v13, v14}, Lcom/bumptech/glide/load/engine/Engine;->loadFromMemory(Lcom/bumptech/glide/load/engine/EngineKey;ZJ)Lcom/bumptech/glide/load/engine/EngineResource;
+    invoke-direct {v2, v3, v4, v0, v1}, Lcom/bumptech/glide/load/engine/Engine;->loadFromMemory(Lcom/bumptech/glide/load/engine/EngineKey;ZJ)Lcom/bumptech/glide/load/engine/EngineResource;
 
-    move-result-object v1
+    move-result-object v5
 
-    if-nez v1, :cond_1
+    if-nez v5, :cond_1
 
-    move-object/from16 v1, p0
+    move-object/from16 v5, p3
 
-    move-object/from16 v2, p1
+    move/from16 v6, p4
 
-    move-object/from16 v3, p2
+    move/from16 v7, p5
 
-    move-object/from16 v4, p3
+    move-object/from16 v8, p6
 
-    move/from16 v5, p4
+    move-object/from16 v9, p7
 
-    move/from16 v6, p5
+    move-object/from16 v10, p8
 
-    move-object/from16 v7, p6
+    move-object/from16 v11, p9
 
-    move-object/from16 v8, p7
+    move-object/from16 v12, p10
 
-    move-object/from16 v9, p8
+    move/from16 v13, p11
 
-    move-object/from16 v10, p9
+    move/from16 v14, p12
 
-    move-object/from16 v11, p10
+    move-object/from16 v15, p13
 
-    move/from16 v12, p11
+    move/from16 v17, p15
 
-    move-wide/from16 v22, v13
+    move/from16 v18, p16
 
-    move/from16 v13, p12
+    move/from16 v19, p17
 
-    move-object/from16 v14, p13
+    move-object/from16 v20, p18
 
-    move/from16 v15, p14
+    move-object/from16 v21, p19
 
-    move/from16 v16, p15
+    move-wide/from16 v23, v0
 
-    move/from16 v17, p16
+    move-object/from16 v22, v3
 
-    move/from16 v18, p17
+    move/from16 v16, v4
 
-    move-object/from16 v19, p18
+    move-object/from16 v3, p1
 
-    move-object/from16 v20, p19
+    move-object/from16 v4, p2
 
-    move-object/from16 v21, v0
-
-    invoke-direct/range {v1 .. v23}, Lcom/bumptech/glide/load/engine/Engine;->waitForExistingOrStartNewJob(Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Lcom/bumptech/glide/load/Key;IILjava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/Priority;Lcom/bumptech/glide/load/engine/DiskCacheStrategy;Ljava/util/Map;ZZLcom/bumptech/glide/load/Options;ZZZZLcom/bumptech/glide/request/ResourceCallback;Ljava/util/concurrent/Executor;Lcom/bumptech/glide/load/engine/EngineKey;J)Lcom/bumptech/glide/load/engine/Engine$LoadStatus;
+    invoke-direct/range {v2 .. v24}, Lcom/bumptech/glide/load/engine/Engine;->waitForExistingOrStartNewJob(Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Lcom/bumptech/glide/load/Key;IILjava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/Priority;Lcom/bumptech/glide/load/engine/DiskCacheStrategy;Ljava/util/Map;ZZLcom/bumptech/glide/load/Options;ZZZZLcom/bumptech/glide/request/ResourceCallback;Ljava/util/concurrent/Executor;Lcom/bumptech/glide/load/engine/EngineKey;J)Lcom/bumptech/glide/load/engine/Engine$LoadStatus;
 
     move-result-object v0
 
@@ -768,24 +727,26 @@
     :catchall_0
     move-exception v0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_1
+    move-object v0, v5
+
     monitor-exit p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    sget-object v0, Lcom/bumptech/glide/load/DataSource;->MEMORY_CACHE:Lcom/bumptech/glide/load/DataSource;
+    sget-object v1, Lcom/bumptech/glide/load/DataSource;->MEMORY_CACHE:Lcom/bumptech/glide/load/DataSource;
 
     move-object/from16 v2, p18
 
-    invoke-interface {v2, v1, v0}, Lcom/bumptech/glide/request/ResourceCallback;->onResourceReady(Lcom/bumptech/glide/load/engine/Resource;Lcom/bumptech/glide/load/DataSource;)V
+    invoke-interface {v2, v0, v1}, Lcom/bumptech/glide/request/ResourceCallback;->onResourceReady(Lcom/bumptech/glide/load/engine/Resource;Lcom/bumptech/glide/load/DataSource;)V
 
     const/4 v0, 0x0
 
     return-object v0
 
-    :goto_2
+    :goto_1
     :try_start_1
     monitor-exit p0
     :try_end_1
@@ -911,7 +872,7 @@
 
     invoke-interface {p0, p1, p2}, Lcom/bumptech/glide/load/engine/cache/MemoryCache;->put(Lcom/bumptech/glide/load/Key;Lcom/bumptech/glide/load/engine/Resource;)Lcom/bumptech/glide/load/engine/Resource;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/bumptech/glide/load/engine/Engine;->resourceRecycler:Lcom/bumptech/glide/load/engine/ResourceRecycler;
@@ -920,7 +881,6 @@
 
     invoke-virtual {p0, p2, p1}, Lcom/bumptech/glide/load/engine/ResourceRecycler;->recycle(Lcom/bumptech/glide/load/engine/Resource;Z)V
 
-    :goto_0
     return-void
 .end method
 

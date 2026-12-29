@@ -19,7 +19,7 @@
 
     move-result p2
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p3
 
@@ -45,7 +45,7 @@
     :goto_0
     invoke-virtual {p1, p4, v0, p0, v0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     if-nez p2, :cond_2
@@ -58,11 +58,10 @@
     :goto_1
     invoke-virtual {p1, p0, v0, p4, v0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_2
+    return-void
 
     :cond_3
     invoke-virtual {p1, v0, p4, v0, v0}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_2
     return-void
 .end method

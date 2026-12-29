@@ -44,7 +44,9 @@
 
     invoke-super {p0, p1}, Lcom/google/common/base/CharMatcher;->and(Lcom/google/common/base/CharMatcher;)Lcom/google/common/base/CharMatcher;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object p1
@@ -59,12 +61,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -104,6 +105,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     const/4 v0, 0x0
 
     iget-char v1, p0, Lcom/google/common/base/CharMatcher$IsNot;->match:C
@@ -122,7 +126,13 @@
 .end method
 
 .method public toString()Ljava/lang/String;
-    .locals 3
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "CharMatcher.isNot(\'"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     iget-char p0, p0, Lcom/google/common/base/CharMatcher$IsNot;->match:C
 
@@ -130,17 +140,13 @@
 
     move-result-object p0
 
-    const/16 v0, 0x15
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v0, p0}, LA/S;->d(ILjava/lang/String;)I
+    const-string p0, "\')"
 
-    move-result v0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v1, "CharMatcher.isNot(\'"
-
-    const-string v2, "\')"
-
-    invoke-static {v0, v1, p0, v2}, LA/H2;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

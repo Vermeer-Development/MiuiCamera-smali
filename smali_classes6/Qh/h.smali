@@ -2,57 +2,143 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# instance fields
-.field public final a:Lmiuix/appcompat/internal/view/menu/f;
-
-.field public final b:I
+# interfaces
+.implements Landroid/view/Window$Callback;
 
 
-# direct methods
-.method public constructor <init>()V
-    .locals 1
+# virtual methods
+.method public final dispatchGenericMotionEvent(Landroid/view/MotionEvent;)Z
+    .locals 0
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 p0, 0x0
 
-    const/4 v0, 0x0
+    return p0
+.end method
 
-    .line 2
-    iput-object v0, p0, LQh/h;->a:Lmiuix/appcompat/internal/view/menu/f;
+.method public final dispatchKeyEvent(Landroid/view/KeyEvent;)Z
+    .locals 0
 
-    const/16 v0, -0x64
+    const/4 p0, 0x0
 
-    .line 3
-    iput v0, p0, LQh/h;->b:I
+    return p0
+.end method
+
+.method public final dispatchKeyShortcutEvent(Landroid/view/KeyEvent;)Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final dispatchPopulateAccessibilityEvent(Landroid/view/accessibility/AccessibilityEvent;)Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final dispatchTouchEvent(Landroid/view/MotionEvent;)Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final dispatchTrackballEvent(Landroid/view/MotionEvent;)Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final onAttachedToWindow()V
+    .locals 0
 
     return-void
 .end method
 
-.method public constructor <init>(Lmiuix/appcompat/internal/view/menu/f;)V
+.method public final onContentChanged()V
     .locals 0
 
-    .line 4
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 5
-    iput-object p1, p0, LQh/h;->a:Lmiuix/appcompat/internal/view/menu/f;
-
-    if-eqz p1, :cond_0
-
-    .line 6
-    iget p1, p1, Lmiuix/appcompat/internal/view/menu/f;->a:I
-
-    iput p1, p0, LQh/h;->b:I
-
-    goto :goto_0
-
-    :cond_0
-    const/16 p1, -0xc8
-
-    .line 7
-    iput p1, p0, LQh/h;->b:I
-
-    :goto_0
     return-void
+.end method
+
+.method public final onCreatePanelMenu(ILandroid/view/Menu;)Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final onCreatePanelView(I)Landroid/view/View;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public final onDetachedFromWindow()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final onMenuOpened(ILandroid/view/Menu;)Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final onPreparePanel(ILandroid/view/View;Landroid/view/Menu;)Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final onSearchRequested()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final onSearchRequested(Landroid/view/SearchEvent;)Z
+    .locals 0
+
+    .line 2
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final onWindowAttributesChanged(Landroid/view/WindowManager$LayoutParams;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final onWindowFocusChanged(Z)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final onWindowStartingActionMode(Landroid/view/ActionMode$Callback;I)Landroid/view/ActionMode;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
 .end method

@@ -12,9 +12,9 @@
         "Landroid/app/Activity;",
         "Landroid/view/View;",
         "view",
-        "Lkf/A;",
+        "Lnf/x;",
         "trackPipAnimationHintView",
-        "(Landroid/app/Activity;Landroid/view/View;Lof/e;)Ljava/lang/Object;",
+        "(Landroid/app/Activity;Landroid/view/View;Lrf/e;)Ljava/lang/Object;",
         "activity_release"
     }
     k = 0x2
@@ -38,7 +38,7 @@
     return-object p0
 .end method
 
-.method public static final trackPipAnimationHintView(Landroid/app/Activity;Landroid/view/View;Lof/e;)Ljava/lang/Object;
+.method public static final trackPipAnimationHintView(Landroid/app/Activity;Landroid/view/View;Lrf/e;)Ljava/lang/Object;
     .locals 2
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x1a
@@ -49,9 +49,9 @@
             "(",
             "Landroid/app/Activity;",
             "Landroid/view/View;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -61,9 +61,9 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, v1}, Landroidx/activity/PipHintTrackerKt$trackPipAnimationHintView$flow$1;-><init>(Landroid/view/View;Lof/e;)V
+    invoke-direct {v0, p1, v1}, Landroidx/activity/PipHintTrackerKt$trackPipAnimationHintView$flow$1;-><init>(Landroid/view/View;Lrf/e;)V
 
-    invoke-static {v0}, LHh/c;->d(Lzf/p;)LVg/b;
+    invoke-static {v0}, LC3/Y1;->f(LCf/p;)LYg/b;
 
     move-result-object p1
 
@@ -71,18 +71,18 @@
 
     invoke-direct {v0, p0}, Landroidx/activity/PipHintTrackerKt$trackPipAnimationHintView$2;-><init>(Landroid/app/Activity;)V
 
-    invoke-virtual {p1, v0, p2}, LWg/f;->collect(LVg/f;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, p2}, LZg/f;->collect(LYg/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

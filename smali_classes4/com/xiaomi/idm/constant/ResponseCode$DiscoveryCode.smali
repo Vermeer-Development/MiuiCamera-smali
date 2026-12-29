@@ -174,7 +174,9 @@
 
     sput-object v8, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->NOT_IN_DISCOVERY:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
-    new-instance v9, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+    move-object v9, v8
+
+    new-instance v8, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
     const/16 v10, -0x1a
 
@@ -184,11 +186,13 @@
 
     const/16 v13, 0x8
 
-    invoke-direct {v9, v12, v13, v10, v11}, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v8, v12, v13, v10, v11}, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v9, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->DISC_ERR_DISC_TYPE_NOT_SUPPORTED:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+    sput-object v8, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->DISC_ERR_DISC_TYPE_NOT_SUPPORTED:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
-    new-instance v10, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+    move-object v10, v9
+
+    new-instance v9, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
     const/16 v11, -0x8b
 
@@ -198,11 +202,13 @@
 
     const/16 v14, 0x9
 
-    invoke-direct {v10, v13, v14, v11, v12}, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v9, v13, v14, v11, v12}, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v10, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->DISCOVERY_INTERRUPTED:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+    sput-object v9, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->DISCOVERY_INTERRUPTED:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
-    new-instance v11, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+    move-object v11, v10
+
+    new-instance v10, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
     const/16 v12, -0x2328
 
@@ -210,13 +216,15 @@
 
     const-string v14, "DISCOVERY_PERMISSION_DENIED"
 
-    invoke-direct {v11, v14, v7, v12, v13}, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v10, v14, v7, v12, v13}, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v11, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->DISCOVERY_PERMISSION_DENIED:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+    sput-object v10, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->DISCOVERY_PERMISSION_DENIED:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
-    new-instance v12, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+    move-object v7, v11
 
-    const/16 v7, -0x2329
+    new-instance v11, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+
+    const/16 v12, -0x2329
 
     const-string v13, "Discovery is permission blocked"
 
@@ -224,55 +232,45 @@
 
     const/16 v15, 0xb
 
-    invoke-direct {v12, v14, v15, v7, v13}, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v11, v14, v15, v12, v13}, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v12, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->DISCOVERY_PERMISSION_BLOCKED:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+    sput-object v11, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->DISCOVERY_PERMISSION_BLOCKED:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
-    new-instance v13, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+    new-instance v12, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
-    const/16 v7, -0x2331
+    const/16 v13, -0x2331
 
     const-string v14, "Not support offline account"
 
     const-string v15, "DISC_ERR_NOT_SUPPORT_OFFLINE_ACCOUNT"
 
-    move-object/from16 v16, v12
+    move-object/from16 v16, v0
 
-    const/16 v12, 0xc
+    const/16 v0, 0xc
 
-    invoke-direct {v13, v15, v12, v7, v14}, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v12, v15, v0, v13, v14}, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v13, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->DISC_ERR_NOT_SUPPORT_OFFLINE_ACCOUNT:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+    sput-object v12, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->DISC_ERR_NOT_SUPPORT_OFFLINE_ACCOUNT:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
-    new-instance v14, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+    new-instance v13, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
-    const/16 v7, -0x270f
+    const/16 v0, -0x270f
 
-    const-string v12, "Unknown discovery error"
+    const-string v14, "Unknown discovery error"
 
     const-string v15, "DISC_UNKNOWN"
 
-    move-object/from16 v17, v13
+    move-object/from16 v17, v1
 
-    const/16 v13, 0xd
+    const/16 v1, 0xd
 
-    invoke-direct {v14, v15, v13, v7, v12}, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v13, v15, v1, v0, v14}, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v14, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->DISC_UNKNOWN:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
+    sput-object v13, Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;->DISC_UNKNOWN:Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
-    move-object v7, v8
+    move-object/from16 v0, v16
 
-    move-object v8, v9
-
-    move-object v9, v10
-
-    move-object v10, v11
-
-    move-object/from16 v11, v16
-
-    move-object/from16 v12, v17
-
-    move-object v13, v14
+    move-object/from16 v1, v17
 
     filled-new-array/range {v0 .. v13}, [Lcom/xiaomi/idm/constant/ResponseCode$DiscoveryCode;
 
@@ -369,7 +367,7 @@
 
     const-string v1, "]"
 
-    invoke-static {v0, p0, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

@@ -58,10 +58,6 @@
 # virtual methods
 .method public compareAndSetSeenExceptions(Lcom/google/common/util/concurrent/AggregateFutureState;Ljava/util/Set;Ljava/util/Set;)V
     .locals 1
-    .param p2    # Ljava/util/Set;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -85,7 +81,7 @@
 
     if-eqz v0, :cond_1
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
@@ -94,7 +90,6 @@
 
     if-eq v0, p2, :cond_0
 
-    :goto_0
     return-void
 .end method
 

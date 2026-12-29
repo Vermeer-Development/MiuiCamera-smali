@@ -166,7 +166,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x2
@@ -267,6 +267,7 @@
     goto :goto_0
 
     :cond_3
+    :goto_1
     return-void
 .end method
 
@@ -1013,7 +1014,7 @@
     :cond_b
     invoke-virtual {p2, p1}, Ljava/io/PrintWriter;->print(Ljava/lang/String;)V
 
-    const-string v3, "popEnterAnim=#"
+    const-string/jumbo v3, "popEnterAnim=#"
 
     invoke-virtual {p2, v3}, Ljava/io/PrintWriter;->print(Ljava/lang/String;)V
 
@@ -1047,8 +1048,6 @@
 
     :cond_d
     return-void
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x0
@@ -1650,7 +1649,7 @@
 
     iget v8, v6, Landroidx/fragment/app/Fragment;->mContainerId:I
 
-    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
     move-result v12
 
@@ -2316,15 +2315,13 @@
 .method public toString()Ljava/lang/String;
     .locals 2
 
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const/16 v1, 0x80
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(I)V
+    const/16 v0, 0x80
 
     const-string v1, "BackStackEntry{"
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1}, LAc/d0;->k(ILjava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
 
     invoke-static {p0}, Ljava/lang/System;->identityHashCode(Ljava/lang/Object;)I
 

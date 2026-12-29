@@ -116,7 +116,7 @@
     return p0
 .end method
 
-.method public final d()Z
+.method public final e()Z
     .locals 2
 
     iget-boolean v0, p0, Lcom/xiaomi/mimoji/common/bean/AvatarItem;->l:Z
@@ -148,13 +148,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -290,7 +289,7 @@
 
     invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {p1}, Lvf/j;->B(Ljava/io/File;)Z
+    invoke-static {p1}, Lyf/j;->u(Ljava/io/File;)Z
 
     :cond_2
     iput-object p2, p0, Lcom/android/camera/resource/BaseResourceItem;->baseArchivesFolder:Ljava/lang/String;
@@ -335,7 +334,7 @@
 
     iput-object p1, p0, Lcom/android/camera/resource/BaseResourceItem;->baseArchivesFolder:Ljava/lang/String;
 
-    invoke-static {p1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
@@ -365,7 +364,7 @@
 
     const-string p2, "avatarIcon.png"
 
-    invoke-static {p1, p2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -373,7 +372,7 @@
 
     const-string p2, "avatar.json"
 
-    invoke-static {p1, p2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -536,11 +535,11 @@
 .method public final simpleVerification(Ljava/lang/String;)Z
     .locals 5
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->B0()Z
+    invoke-virtual {v0}, LI7/c;->A0()Z
 
     move-result v0
 
@@ -578,7 +577,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v3, Lgd/q;->b:Ljava/lang/String;
+    sget-object v3, Lid/q;->b:Ljava/lang/String;
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -594,11 +593,11 @@
 
     const-string v4, ".zip"
 
-    invoke-static {v2, v4, v3}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v2, v4, v3}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {v2}, LFa/b;->i(Ljava/lang/String;)Z
+    invoke-static {v2}, LC/F;->k(Ljava/lang/String;)Z
 
     move-result v3
 
@@ -627,25 +626,30 @@
 
     move-result p0
 
-    if-nez p0, :cond_2
+    if-nez p0, :cond_3
 
     invoke-virtual {v0}, Ljava/io/File;->exists()Z
 
     move-result p0
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_2
 
     invoke-virtual {v1}, Ljava/io/File;->exists()Z
 
     move-result p0
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_2
+
+    goto :goto_1
 
     :cond_2
-    const/4 v4, 0x1
+    return v4
 
     :cond_3
-    return v4
+    :goto_1
+    const/4 p0, 0x1
+
+    return p0
 .end method
 
 .method public final versionVerification(Ljava/lang/String;)Z

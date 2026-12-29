@@ -40,36 +40,36 @@
 
 
 # virtual methods
-.method public draw(LQ0/b;ZLp6/g;II)V
+.method public draw(LS0/b;ZLr6/g;II)V
     .locals 0
 
-    invoke-super/range {p0 .. p5}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->drawTexture(LQ0/b;ZLp6/g;II)V
+    invoke-super/range {p0 .. p5}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->drawTexture(LS0/b;ZLr6/g;II)V
 
     if-eqz p2, :cond_0
 
-    check-cast p1, LQ0/c;
+    check-cast p1, LS0/c;
 
-    iget-object p1, p1, LQ0/c;->c:Lp6/b;
+    iget-object p1, p1, LS0/c;->c:Lr6/b;
 
-    invoke-virtual {p1}, Lp6/b;->b()I
+    invoke-virtual {p1}, Lr6/b;->b()I
 
     move-result p1
 
     goto :goto_0
 
     :cond_0
-    check-cast p1, LQ0/g;
+    check-cast p1, LS0/g;
 
-    iget p1, p1, LQ0/g;->c:I
+    iget p1, p1, LS0/g;->c:I
 
     :goto_0
-    invoke-virtual {p0, p3, p1}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->initShaderValue(Lp6/g;I)V
+    invoke-virtual {p0, p3, p1}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->initShaderValue(Lr6/g;I)V
 
     return-void
 .end method
 
-.method public getAvgBright(LQ0/b;ZLp6/g;)F
-    .locals 7
+.method public getAvgBright(LS0/b;ZLr6/g;)F
+    .locals 8
 
     const/16 v4, 0x10
 
@@ -83,95 +83,93 @@
 
     move-object v3, p3
 
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->draw(LQ0/b;ZLp6/g;II)V
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->draw(LS0/b;ZLr6/g;II)V
 
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->mPixelBuffer:Ljava/nio/ByteBuffer;
+    iget-object p0, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->mPixelBuffer:Ljava/nio/ByteBuffer;
 
-    invoke-virtual {p1}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
+    invoke-virtual {p0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    const/16 v5, 0x1401
+    const/16 v6, 0x1401
 
-    iget-object v6, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->mPixelBuffer:Ljava/nio/ByteBuffer;
-
-    const/4 v0, 0x0
+    iget-object v7, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->mPixelBuffer:Ljava/nio/ByteBuffer;
 
     const/4 v1, 0x0
 
-    const/16 v2, 0x10
+    const/4 v2, 0x0
 
     const/16 v3, 0x10
 
-    const/16 v4, 0x1908
+    const/16 v5, 0x1908
 
-    invoke-static/range {v0 .. v6}, Landroid/opengl/GLES20;->glReadPixels(IIIIIILjava/nio/Buffer;)V
+    invoke-static/range {v1 .. v7}, Landroid/opengl/GLES20;->glReadPixels(IIIIIILjava/nio/Buffer;)V
 
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->mPixelBuffer:Ljava/nio/ByteBuffer;
+    iget-object p0, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->mPixelBuffer:Ljava/nio/ByteBuffer;
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->mPixels:[B
+    iget-object p1, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->mPixels:[B
 
-    invoke-virtual {p1, p2}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+    invoke-virtual {p0, p1}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+
+    const/4 p0, 0x0
 
     const/4 p1, 0x0
 
-    const/4 p2, 0x0
-
     :goto_0
-    const/16 p3, 0x100
+    const/16 p2, 0x100
 
-    if-ge p2, p3, :cond_0
+    if-ge p1, p2, :cond_0
 
-    iget-object p3, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->mPixels:[B
+    iget-object p2, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->mPixels:[B
 
-    mul-int/lit8 v0, p2, 0x4
+    mul-int/lit8 p3, p1, 0x4
 
-    aget-byte v1, p3, v0
+    aget-byte v1, p2, p3
 
-    add-int/lit8 v2, v0, 0x1
+    add-int/lit8 v2, p3, 0x1
 
-    aget-byte v2, p3, v2
+    aget-byte v2, p2, v2
 
-    add-int/lit8 v0, v0, 0x2
+    add-int/lit8 p3, p3, 0x2
 
-    aget-byte p3, p3, v0
+    aget-byte p2, p2, p3
 
-    const v0, 0x3e59b3d0    # 0.2126f
+    const p3, 0x3e59b3d0    # 0.2126f
 
     int-to-float v1, v1
 
-    mul-float/2addr v1, v0
+    mul-float/2addr v1, p3
 
-    const v0, 0x3f371759    # 0.7152f
+    const p3, 0x3f371759    # 0.7152f
 
     int-to-float v2, v2
 
-    mul-float/2addr v2, v0
+    mul-float/2addr v2, p3
 
     add-float/2addr v2, v1
 
-    const v0, 0x3d93dd98    # 0.0722f
+    const p3, 0x3d93dd98    # 0.0722f
 
-    int-to-float p3, p3
+    int-to-float p2, p2
 
-    mul-float/2addr p3, v0
+    mul-float/2addr p2, p3
 
-    add-float/2addr p3, v2
+    add-float/2addr p2, v2
 
-    add-float/2addr p1, p3
+    add-float/2addr p0, p2
 
-    add-int/lit8 p2, p2, 0x1
+    add-int/lit8 p1, p1, 0x1
 
     goto :goto_0
 
     :cond_0
-    const/high16 p0, 0x43800000    # 256.0f
+    const/high16 p1, 0x43800000    # 256.0f
 
-    div-float/2addr p1, p0
+    div-float/2addr p0, p1
 
-    const/high16 p0, 0x437f0000    # 255.0f
+    const/high16 p1, 0x437f0000    # 255.0f
 
-    div-float/2addr p1, p0
+    div-float/2addr p0, p1
 
-    return p1
+    return p0
 .end method
 
 .method public initShader()V
@@ -267,7 +265,7 @@
     throw v0
 .end method
 
-.method public initShaderValue(Lp6/g;I)V
+.method public initShaderValue(Lr6/g;I)V
     .locals 13
 
     iget v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributePosition:I
@@ -324,11 +322,11 @@
 
     move-object v1, p1
 
-    check-cast v1, Lp6/a;
+    check-cast v1, Lr6/a;
 
-    iget-object v1, v1, Lp6/a;->c:LP0/f;
+    iget-object v1, v1, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {v1}, LP0/f;->a()[F
+    invoke-virtual {v1}, LR0/g;->a()[F
 
     move-result-object v1
 
@@ -338,11 +336,11 @@
 
     iget p2, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformSTMatrix:I
 
-    check-cast p1, Lp6/a;
+    check-cast p1, Lr6/a;
 
-    iget-object p1, p1, Lp6/a;->c:LP0/f;
+    iget-object p1, p1, Lr6/a;->c:LR0/g;
 
-    iget-object p1, p1, LP0/f;->e:[F
+    iget-object p1, p1, LR0/g;->e:[F
 
     invoke-static {p2, v2, v0, p1, v0}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
 

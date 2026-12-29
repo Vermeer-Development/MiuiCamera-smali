@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/transition/TransitionKt;->addListener$default(Landroid/transition/Transition;Lzf/l;Lzf/l;Lzf/l;Lzf/l;Lzf/l;ILjava/lang/Object;)Landroid/transition/Transition$TransitionListener;
+    value = Landroidx/core/transition/TransitionKt;->addListener$default(Landroid/transition/Transition;LCf/l;LCf/l;LCf/l;LCf/l;LCf/l;ILjava/lang/Object;)Landroid/transition/Transition$TransitionListener;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,9 +19,9 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Landroid/transition/Transition;",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -33,7 +33,7 @@
     d2 = {
         "Landroid/transition/Transition;",
         "it",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "(Landroid/transition/Transition;)V",
         "<anonymous>"
@@ -84,7 +84,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/core/transition/TransitionKt$addListener$2;->invoke(Landroid/transition/Transition;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

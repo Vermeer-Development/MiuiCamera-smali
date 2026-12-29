@@ -608,11 +608,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_3
-
     .line 24
     :cond_2
     invoke-virtual {v1}, Ljava/util/HashMap;->size()I
@@ -621,7 +616,7 @@
 
     if-nez p0, :cond_3
 
-    return-void
+    goto :goto_3
 
     .line 25
     :cond_3
@@ -667,8 +662,10 @@
 
     goto :goto_2
 
+    :catch_0
+    move-exception p0
+
     .line 29
-    :goto_3
     const-string v0, "PSUploadDispense"
 
     const-string v1, "recordUploadSuccessStatsToDb exception "
@@ -676,6 +673,7 @@
     invoke-static {v0, v1, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_4
+    :goto_3
     return-void
 .end method
 
@@ -1079,7 +1077,9 @@
     goto :goto_1
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto/16 :goto_3
 
@@ -1203,7 +1203,7 @@
 
     move-result-object v11
 
-    new-instance v0, Lcom/xiaomi/onetrack/c/m;
+    new-instance v6, Lcom/xiaomi/onetrack/c/m;
 
     const/4 v10, 0x0
 
@@ -1213,11 +1213,9 @@
 
     const/4 v9, 0x0
 
-    move-object v6, v0
-
     invoke-direct/range {v6 .. v14}, Lcom/xiaomi/onetrack/c/m;-><init>(JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;J)V
 
-    invoke-virtual {v3, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

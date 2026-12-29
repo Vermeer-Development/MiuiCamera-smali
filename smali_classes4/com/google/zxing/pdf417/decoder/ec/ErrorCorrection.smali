@@ -185,7 +185,7 @@
 .end method
 
 .method private runEuclideanAlgorithm(Lcom/google/zxing/pdf417/decoder/ec/ModulusPoly;Lcom/google/zxing/pdf417/decoder/ec/ModulusPoly;I)[Lcom/google/zxing/pdf417/decoder/ec/ModulusPoly;
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/zxing/ChecksumException;
@@ -228,11 +228,11 @@
 
     move-object p1, v7
 
-    move-object v8, v1
+    move-object v7, v1
 
     move-object v1, v0
 
-    move-object v0, v8
+    move-object v0, v7
 
     invoke-virtual {p1}, Lcom/google/zxing/pdf417/decoder/ec/ModulusPoly;->getDegree()I
 

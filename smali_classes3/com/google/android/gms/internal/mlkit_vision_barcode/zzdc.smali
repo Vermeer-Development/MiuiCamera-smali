@@ -32,10 +32,6 @@
 
 .method public final contains(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdc;->zzb:Ljava/util/Map;
 
@@ -80,10 +76,6 @@
 
 .method public remove(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-virtual {p0, p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdc;->contains(Ljava/lang/Object;)Z
 

@@ -376,7 +376,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/cv/more/DragLayoutBar;->updateBgColor()V
 
-    new-instance p1, Lij/g;
+    new-instance p1, Lmj/g;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -640,11 +640,11 @@
 
     if-eqz p1, :cond_0
 
-    new-instance p1, LN/a;
+    new-instance p1, LP/a;
 
     iget v0, p0, Lcom/android/camera2/compat/theme/custom/cv/more/DragLayoutBar;->mAlpha:F
 
-    invoke-direct {p1, p0, v0}, LN/a;-><init>(Lcom/android/camera/ui/a;F)V
+    invoke-direct {p1, p0, v0}, LP/a;-><init>(Lcom/android/camera/ui/a;F)V
 
     invoke-static {p1}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -652,14 +652,13 @@
 
     invoke-virtual {p0}, Lio/reactivex/Completable;->subscribe()Lio/reactivex/disposables/Disposable;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -693,11 +692,11 @@
 
     sget-object p0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    const-string/jumbo p0, "start bar animation with invalid state {"
+    const-string p0, "start bar animation with invalid state {"
 
     const-string/jumbo v0, "} , and cur target state {"
 
-    invoke-static {p1, v1, p0, v0, v3}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, p0, v0, v3}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -766,7 +765,7 @@
 
     const-string v7, "cancel running animation, cur process "
 
-    invoke-static {v7, v1}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v7, v1}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v7
 
@@ -861,13 +860,13 @@
 
     iget-boolean v9, p0, Lcom/android/camera2/compat/theme/custom/cv/more/DragLayoutBar;->isUpAnimation:Z
 
-    const-string/jumbo v10, "start animation with states {"
+    const-string v10, "start animation with states {"
 
     const-string/jumbo v11, "} {"
 
     const-string/jumbo v12, "} AND duration {"
 
-    invoke-static {p1, v6, v10, v11, v12}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v6, v10, v11, v12}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -911,17 +910,17 @@
 .method public updateBgColor()V
     .locals 4
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->h()Z
+    invoke-virtual {v0}, La0/a;->h()Z
 
     move-result v0
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
     const v2, 0x7f06093f
 
-    invoke-virtual {v1, v2, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v1, v2, v0}, La0/d;->a(IZ)I
 
     move-result v0
 

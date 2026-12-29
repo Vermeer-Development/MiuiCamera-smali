@@ -41,7 +41,7 @@
     :cond_0
     invoke-virtual {p1, p3, p2}, Lcom/android/camera/fragment/mode/more/BaseEditCommonModeAdapter;->g(ILandroid/view/View;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -63,6 +63,5 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/mode/more/BaseEditCommonModeAdapter$BaseModeSelectViewHolder;->a:Landroid/widget/TextView;
 
-    :goto_1
     return-void
 .end method

@@ -3,24 +3,24 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lio/reactivex/functions/Action;
 
 
 # instance fields
-.field public final synthetic a:LV3/d;
+.field public final synthetic a:I
 
-.field public final synthetic b:Z
+.field public final synthetic b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
 
 
 # direct methods
-.method public synthetic constructor <init>(LV3/d;Z)V
+.method public synthetic constructor <init>(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;I)V
     .locals 0
 
+    iput p2, p0, Lcom/xiaomi/microfilm/dualcam/mode/j;->a:I
+
+    iput-object p1, p0, Lcom/xiaomi/microfilm/dualcam/mode/j;->b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lcom/xiaomi/microfilm/dualcam/mode/j;->a:LV3/d;
-
-    iput-boolean p2, p0, Lcom/xiaomi/microfilm/dualcam/mode/j;->b:Z
 
     return-void
 .end method
@@ -30,11 +30,27 @@
 .method public final run()V
     .locals 1
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/dualcam/mode/j;->a:LV3/d;
+    iget v0, p0, Lcom/xiaomi/microfilm/dualcam/mode/j;->a:I
 
-    iget-boolean p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/j;->b:Z
+    iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/j;->b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
 
-    invoke-static {v0, p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->ui(LV3/d;Z)V
+    packed-switch v0, :pswitch_data_0
+
+    check-cast p0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;
+
+    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;->Qj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;)V
 
     return-void
+
+    :pswitch_0
+    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->fh(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

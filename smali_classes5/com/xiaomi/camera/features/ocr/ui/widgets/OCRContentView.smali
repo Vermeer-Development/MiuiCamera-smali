@@ -17,11 +17,11 @@
 # instance fields
 .field public final a:I
 
-.field public final b:LDa/a;
+.field public final b:LFa/a;
 
 .field public final c:Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;
 
-.field public final d:LGa/a;
+.field public final d:LIa/a;
 
 .field public final e:Landroid/graphics/Paint;
 
@@ -55,7 +55,7 @@
 
 .field public t:Z
 
-.field public u:LDa/a$c;
+.field public u:LFa/a$c;
 
 
 # direct methods
@@ -74,7 +74,7 @@
 
     move-result-object p1
 
-    sget p2, LBa/a;->ocr_content_highlight_color:I
+    sget p2, LDa/a;->ocr_content_highlight_color:I
 
     const/4 v1, 0x0
 
@@ -88,7 +88,7 @@
 
     move-result-object p2
 
-    sget v2, LBa/b;->ocr_selector_width:I
+    sget v2, LDa/b;->ocr_selector_width:I
 
     invoke-virtual {p2, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -102,7 +102,7 @@
 
     move-result-object v2
 
-    sget v3, LBa/b;->ocr_selector_height:I
+    sget v3, LDa/b;->ocr_selector_height:I
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -112,23 +112,23 @@
 
     iput v2, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->m:F
 
-    new-instance v3, LDa/a;
+    new-instance v3, LFa/a;
 
-    invoke-direct {v3, p2, v2}, LDa/a;-><init>(FF)V
+    invoke-direct {v3, p2, v2}, LFa/a;-><init>(FF)V
 
-    iput-object v3, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LDa/a;
+    iput-object v3, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LFa/a;
 
     new-instance v4, Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;
 
-    invoke-direct {v4, p0, v3}, Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;-><init>(Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;LDa/a;)V
+    invoke-direct {v4, p0, v3}, Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;-><init>(Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;LFa/a;)V
 
     iput-object v4, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->c:Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;
 
-    new-instance v3, LGa/a;
+    new-instance v3, LIa/a;
 
-    invoke-direct {v3, p0, p0}, LGa/a;-><init>(Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;)V
+    invoke-direct {v3, p0, p0}, LIa/a;-><init>(Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;)V
 
-    iput-object v3, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->d:LGa/a;
+    iput-object v3, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->d:LIa/a;
 
     new-instance v3, Landroid/graphics/Paint;
 
@@ -172,7 +172,7 @@
 
     move-result-object p1
 
-    sget v3, LBa/c;->ic_ocr_selector_start:I
+    sget v3, LDa/c;->ic_ocr_selector_start:I
 
     invoke-static {p1, v3, v1}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
 
@@ -184,7 +184,7 @@
 
     move-result-object v3
 
-    sget v5, LBa/c;->ic_ocr_selector_end:I
+    sget v5, LDa/c;->ic_ocr_selector_end:I
 
     invoke-static {v3, v5, v1}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
 
@@ -194,9 +194,9 @@
 
     iput-boolean v4, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->t:Z
 
-    sget-object v3, LDa/a$c;->a:LDa/a$c;
+    sget-object v3, LFa/a$c;->a:LFa/a$c;
 
-    iput-object v3, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LDa/a$c;
+    iput-object v3, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LFa/a$c;
 
     if-eqz p1, :cond_0
 
@@ -230,9 +230,9 @@
 .method private getSelectedText()Ljava/lang/String;
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LDa/a;
+    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LFa/a;
 
-    invoke-virtual {p0}, LDa/a;->b()Ljava/lang/String;
+    invoke-virtual {p0}, LFa/a;->b()Ljava/lang/String;
 
     move-result-object p0
 
@@ -244,9 +244,9 @@
 .method public final a()V
     .locals 3
 
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LDa/a;
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LFa/a;
 
-    invoke-virtual {v0}, LDa/a;->d()Z
+    invoke-virtual {v0}, LFa/a;->d()Z
 
     move-result v1
 
@@ -255,21 +255,21 @@
     return-void
 
     :cond_0
-    iget-object v1, v0, LDa/a;->c:LDa/a$b;
+    iget-object v1, v0, LFa/a;->c:LFa/a$b;
 
     const/4 v2, -0x1
 
-    iput v2, v1, LDa/a$b;->a:I
+    iput v2, v1, LFa/a$b;->a:I
 
-    iput v2, v1, LDa/a$b;->b:I
+    iput v2, v1, LFa/a$b;->b:I
 
-    iget-object v1, v0, LDa/a;->d:LDa/a$b;
+    iget-object v1, v0, LFa/a;->d:LFa/a$b;
 
-    iput v2, v1, LDa/a$b;->a:I
+    iput v2, v1, LFa/a$b;->a:I
 
-    iput v2, v1, LDa/a$b;->b:I
+    iput v2, v1, LFa/a$b;->b:I
 
-    invoke-virtual {v0}, LDa/a;->j()V
+    invoke-virtual {v0}, LFa/a;->j()V
 
     iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->o:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView$a;
 
@@ -280,9 +280,9 @@
     invoke-interface {v0, v1}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView$a;->R(Ljava/lang/String;)V
 
     :cond_1
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->d:LGa/a;
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->d:LIa/a;
 
-    iget-object v0, v0, LGa/a;->i:Landroid/view/ActionMode;
+    iget-object v0, v0, LIa/a;->i:Landroid/view/ActionMode;
 
     if-eqz v0, :cond_2
 
@@ -307,18 +307,18 @@
 .method public final b(Landroid/graphics/Canvas;Z)V
     .locals 3
 
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LDa/a;
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LFa/a;
 
     if-eqz p2, :cond_0
 
-    iget-object p2, v0, LDa/a;->j:LDa/a$e;
+    iget-object p2, v0, LFa/a;->j:LFa/a$e;
 
     iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->j:Landroid/graphics/drawable/Drawable;
 
     goto :goto_0
 
     :cond_0
-    iget-object p2, v0, LDa/a;->k:LDa/a$e;
+    iget-object p2, v0, LFa/a;->k:LFa/a$e;
 
     iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->k:Landroid/graphics/drawable/Drawable;
 
@@ -330,7 +330,7 @@
     goto :goto_1
 
     :cond_1
-    iget-object v0, p2, LDa/a$e;->a:[F
+    iget-object v0, p2, LFa/a$e;->a:[F
 
     const/4 v1, 0x2
 
@@ -344,7 +344,7 @@
 
     invoke-virtual {p1, v1, v0}, Landroid/graphics/Canvas;->translate(FF)V
 
-    iget p2, p2, LDa/a$e;->b:F
+    iget p2, p2, LFa/a$e;->b:F
 
     invoke-virtual {p1, p2}, Landroid/graphics/Canvas;->rotate(F)V
 
@@ -360,9 +360,9 @@
 .method public final c()V
     .locals 4
 
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LDa/a;
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LFa/a;
 
-    invoke-virtual {v0}, LDa/a;->e()Z
+    invoke-virtual {v0}, LFa/a;->e()Z
 
     move-result v1
 
@@ -371,9 +371,9 @@
     return-void
 
     :cond_0
-    iget-object v1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->d:LGa/a;
+    iget-object v1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->d:LIa/a;
 
-    iget-object v1, v1, LGa/a;->i:Landroid/view/ActionMode;
+    iget-object v1, v1, LIa/a;->i:Landroid/view/ActionMode;
 
     if-eqz v1, :cond_1
 
@@ -390,7 +390,7 @@
     invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_1
-    invoke-virtual {v0}, LDa/a;->h()V
+    invoke-virtual {v0}, LFa/a;->h()V
 
     iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->o:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView$a;
 
@@ -409,7 +409,7 @@
 
     const-string p0, "ocr_selectall_click"
 
-    invoke-static {p0}, LGa/c;->a(Ljava/lang/String;)V
+    invoke-static {p0}, LIa/c;->a(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -425,9 +425,9 @@
 .method public final d()V
     .locals 5
 
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->d:LGa/a;
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->d:LIa/a;
 
-    iget-object v1, v0, LGa/a;->i:Landroid/view/ActionMode;
+    iget-object v1, v0, LIa/a;->i:Landroid/view/ActionMode;
 
     const-string v2, "OCRContextMenu"
 
@@ -446,15 +446,15 @@
     invoke-static {v2, v4, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_0
-    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LDa/a;
+    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LFa/a;
 
-    invoke-virtual {p0}, LDa/a;->c()Z
+    invoke-virtual {p0}, LFa/a;->c()Z
 
     move-result v1
 
     if-eqz v1, :cond_2
 
-    invoke-virtual {p0}, LDa/a;->d()Z
+    invoke-virtual {p0}, LFa/a;->d()Z
 
     move-result v1
 
@@ -463,19 +463,19 @@
     goto :goto_0
 
     :cond_1
-    iget-object v1, p0, LDa/a;->a:Ljava/util/ArrayList;
+    iget-object v1, p0, LFa/a;->a:Ljava/util/ArrayList;
 
-    iget-object v4, p0, LDa/a;->c:LDa/a$b;
+    iget-object v4, p0, LFa/a;->c:LFa/a$b;
 
-    iget v4, v4, LDa/a$b;->a:I
+    iget v4, v4, LFa/a$b;->a:I
 
     invoke-virtual {v1, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, LDa/a$d;
+    check-cast v1, LFa/a$d;
 
-    iget-object v1, v1, LDa/a$d;->b:[F
+    iget-object v1, v1, LFa/a$d;->b:[F
 
     goto :goto_1
 
@@ -488,17 +488,17 @@
 
     if-lez v4, :cond_6
 
-    invoke-static {v1}, LF2/a;->s([F)Landroid/graphics/Rect;
+    invoke-static {v1}, LC/r2;->m([F)Landroid/graphics/Rect;
 
     move-result-object v1
 
-    iput-object v1, v0, LGa/a;->j:Landroid/graphics/Rect;
+    iput-object v1, v0, LIa/a;->j:Landroid/graphics/Rect;
 
-    invoke-virtual {p0}, LDa/a;->e()Z
+    invoke-virtual {p0}, LFa/a;->e()Z
 
     move-result p0
 
-    iget-object v1, v0, LGa/a;->i:Landroid/view/ActionMode;
+    iget-object v1, v0, LIa/a;->i:Landroid/view/ActionMode;
 
     const/4 v4, 0x1
 
@@ -514,24 +514,24 @@
     :goto_2
     if-nez v1, :cond_5
 
-    iget-object v1, v0, LGa/a;->j:Landroid/graphics/Rect;
+    iget-object v1, v0, LIa/a;->j:Landroid/graphics/Rect;
 
     if-nez v1, :cond_4
 
     goto :goto_3
 
     :cond_4
-    iput-boolean p0, v0, LGa/a;->k:Z
+    iput-boolean p0, v0, LIa/a;->k:Z
 
-    iget-object p0, v0, LGa/a;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;
+    iget-object p0, v0, LIa/a;->b:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;
 
-    iget-object v1, v0, LGa/a;->a:LGa/a$a;
+    iget-object v1, v0, LIa/a;->a:LIa/a$a;
 
     invoke-virtual {p0, v1, v4}, Landroid/view/View;->startActionMode(Landroid/view/ActionMode$Callback;I)Landroid/view/ActionMode;
 
     move-result-object p0
 
-    iput-object p0, v0, LGa/a;->i:Landroid/view/ActionMode;
+    iput-object p0, v0, LIa/a;->i:Landroid/view/ActionMode;
 
     const-string p0, "show: context menu launched"
 
@@ -539,7 +539,7 @@
 
     invoke-static {v2, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_4
+    return-void
 
     :cond_5
     :goto_3
@@ -550,7 +550,6 @@
     invoke-static {v2, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_6
-    :goto_4
     return-void
 .end method
 
@@ -576,13 +575,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -610,13 +608,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -635,11 +632,11 @@
 
     move-result v2
 
-    sget-object v3, LDa/a$c;->c:LDa/a$c;
+    sget-object v3, LFa/a$c;->c:LFa/a$c;
 
-    sget-object v4, LDa/a$c;->b:LDa/a$c;
+    sget-object v4, LFa/a$c;->b:LFa/a$c;
 
-    sget-object v5, LDa/a$c;->a:LDa/a$c;
+    sget-object v5, LFa/a$c;->a:LFa/a$c;
 
     iget-object v6, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->i:Landroid/graphics/PointF;
 
@@ -647,13 +644,13 @@
 
     const/4 v8, 0x1
 
-    iget-object v9, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LDa/a;
+    iget-object v9, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LFa/a;
 
     const-string v10, "OCRContentView"
 
     if-eqz v2, :cond_20
 
-    if-eq v2, v8, :cond_15
+    if-eq v2, v8, :cond_16
 
     const/4 v11, 0x2
 
@@ -661,7 +658,7 @@
 
     const/4 v0, 0x3
 
-    if-eq v2, v0, :cond_15
+    if-eq v2, v0, :cond_16
 
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -688,7 +685,7 @@
 
     move-result p1
 
-    if-ne p1, v8, :cond_1f
+    if-ne p1, v8, :cond_15
 
     iget p1, v6, Landroid/graphics/PointF;->x:F
 
@@ -710,7 +707,7 @@
 
     const-string v12, ", deltaY="
 
-    invoke-static {v6, p1, v12, v2}, LA/S;->g(Ljava/lang/String;FLjava/lang/String;F)Ljava/lang/String;
+    invoke-static {v6, p1, v12, v2}, LC/H;->i(Ljava/lang/String;FLjava/lang/String;F)Ljava/lang/String;
 
     move-result-object v6
 
@@ -726,16 +723,16 @@
 
     cmpl-float p1, v2, v6
 
-    if-lez p1, :cond_1f
+    if-lez p1, :cond_15
 
     :cond_1
     iput-boolean v8, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->s:Z
 
     iget-boolean p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->p:Z
 
-    if-eqz p1, :cond_1f
+    if-eqz p1, :cond_15
 
-    invoke-virtual {v9}, LDa/a;->d()Z
+    invoke-virtual {v9}, LFa/a;->d()Z
 
     move-result p1
 
@@ -750,14 +747,14 @@
 
     if-nez p1, :cond_3
 
-    iget-object v2, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LDa/a$c;
+    iget-object v2, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LFa/a$c;
 
-    if-eq v2, v5, :cond_1f
+    if-eq v2, v5, :cond_15
 
     :cond_3
-    iget-object v2, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LDa/a$c;
+    iget-object v2, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LFa/a$c;
 
-    invoke-virtual {v9}, LDa/a;->c()Z
+    invoke-virtual {v9}, LFa/a;->c()Z
 
     move-result v5
 
@@ -766,13 +763,13 @@
     goto/16 :goto_8
 
     :cond_4
-    iget-object v5, v9, LDa/a;->a:Ljava/util/ArrayList;
+    iget-object v5, v9, LFa/a;->a:Ljava/util/ArrayList;
 
     const/4 v6, -0x1
 
-    iget-object v10, v9, LDa/a;->d:LDa/a$b;
+    iget-object v10, v9, LFa/a;->d:LFa/a$b;
 
-    iget-object v12, v9, LDa/a;->c:LDa/a$b;
+    iget-object v12, v9, LFa/a;->c:LFa/a$b;
 
     if-eqz p1, :cond_b
 
@@ -789,11 +786,11 @@
 
     move-result-object v3
 
-    check-cast v3, LDa/a$d;
+    check-cast v3, LFa/a$d;
 
-    iget-object v4, v3, LDa/a$d;->b:[F
+    iget-object v4, v3, LFa/a$d;->b:[F
 
-    invoke-static {v0, v1, v4}, LF2/a;->x(FF[F)Z
+    invoke-static {v0, v1, v4}, LC/r2;->o(FF[F)Z
 
     move-result v4
 
@@ -802,7 +799,7 @@
     move v4, v7
 
     :goto_1
-    iget-object v11, v3, LDa/a$d;->a:Ljava/util/ArrayList;
+    iget-object v11, v3, LFa/a$d;->a:Ljava/util/ArrayList;
 
     invoke-virtual {v11}, Ljava/util/ArrayList;->size()I
 
@@ -814,11 +811,11 @@
 
     move-result-object v11
 
-    check-cast v11, LDa/a$a;
+    check-cast v11, LFa/a$a;
 
-    iget-object v11, v11, LDa/a$a;->a:[F
+    iget-object v11, v11, LFa/a$a;->a:[F
 
-    invoke-static {v0, v1, v11}, LF2/a;->x(FF[F)Z
+    invoke-static {v0, v1, v11}, LC/r2;->o(FF[F)Z
 
     move-result v11
 
@@ -837,9 +834,9 @@
     :goto_2
     if-ltz v4, :cond_7
 
-    new-instance v0, LDa/a$b;
+    new-instance v0, LFa/a$b;
 
-    invoke-direct {v0, p1, v4}, LDa/a$b;-><init>(II)V
+    invoke-direct {v0, p1, v4}, LFa/a$b;-><init>(II)V
 
     goto :goto_3
 
@@ -849,61 +846,61 @@
     goto :goto_0
 
     :cond_8
-    new-instance v0, LDa/a$b;
+    new-instance v0, LFa/a$b;
 
-    invoke-direct {v0}, LDa/a$b;-><init>()V
+    invoke-direct {v0}, LFa/a$b;-><init>()V
 
     :goto_3
-    iget p1, v0, LDa/a$b;->a:I
+    iget p1, v0, LFa/a$b;->a:I
 
     if-eq p1, v6, :cond_14
 
-    iget p1, v0, LDa/a$b;->b:I
+    iget p1, v0, LFa/a$b;->b:I
 
     if-eq p1, v6, :cond_14
 
-    invoke-virtual {v9}, LDa/a;->d()Z
+    invoke-virtual {v9}, LFa/a;->d()Z
 
     move-result p1
 
-    iget-object v1, v9, LDa/a;->e:LDa/a$b;
+    iget-object v1, v9, LFa/a;->e:LFa/a$b;
 
     if-nez p1, :cond_9
 
     invoke-virtual {v12}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget p1, v0, LDa/a$b;->a:I
+    iget p1, v0, LFa/a$b;->a:I
 
-    iget v3, v0, LDa/a$b;->b:I
+    iget v3, v0, LFa/a$b;->b:I
 
-    iput p1, v12, LDa/a$b;->a:I
+    iput p1, v12, LFa/a$b;->a:I
 
-    iput v3, v12, LDa/a$b;->b:I
+    iput v3, v12, LFa/a$b;->b:I
 
     invoke-virtual {v10}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget p1, v0, LDa/a$b;->a:I
+    iget p1, v0, LFa/a$b;->a:I
 
-    iget v3, v0, LDa/a$b;->b:I
+    iget v3, v0, LFa/a$b;->b:I
 
-    iput p1, v10, LDa/a$b;->a:I
+    iput p1, v10, LFa/a$b;->a:I
 
-    iput v3, v10, LDa/a$b;->b:I
+    iput v3, v10, LFa/a$b;->b:I
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget p1, v0, LDa/a$b;->a:I
+    iget p1, v0, LFa/a$b;->a:I
 
-    iget v0, v0, LDa/a$b;->b:I
+    iget v0, v0, LFa/a$b;->b:I
 
-    iput p1, v1, LDa/a$b;->a:I
+    iput p1, v1, LFa/a$b;->a:I
 
-    iput v0, v1, LDa/a$b;->b:I
+    iput v0, v1, LFa/a$b;->b:I
 
     goto/16 :goto_5
 
     :cond_9
-    invoke-virtual {v0, v1}, LDa/a$b;->b(LDa/a$b;)I
+    invoke-virtual {v0, v1}, LFa/a$b;->b(LFa/a$b;)I
 
     move-result p1
 
@@ -911,46 +908,46 @@
 
     invoke-virtual {v12}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget p1, v0, LDa/a$b;->a:I
+    iget p1, v0, LFa/a$b;->a:I
 
-    iget v0, v0, LDa/a$b;->b:I
+    iget v0, v0, LFa/a$b;->b:I
 
-    iput p1, v12, LDa/a$b;->a:I
+    iput p1, v12, LFa/a$b;->a:I
 
-    iput v0, v12, LDa/a$b;->b:I
+    iput v0, v12, LFa/a$b;->b:I
 
     invoke-virtual {v10}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget p1, v1, LDa/a$b;->a:I
+    iget p1, v1, LFa/a$b;->a:I
 
-    iget v0, v1, LDa/a$b;->b:I
+    iget v0, v1, LFa/a$b;->b:I
 
-    iput p1, v10, LDa/a$b;->a:I
+    iput p1, v10, LFa/a$b;->a:I
 
-    iput v0, v10, LDa/a$b;->b:I
+    iput v0, v10, LFa/a$b;->b:I
 
     goto/16 :goto_5
 
     :cond_a
     invoke-virtual {v12}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget p1, v1, LDa/a$b;->a:I
+    iget p1, v1, LFa/a$b;->a:I
 
-    iget v1, v1, LDa/a$b;->b:I
+    iget v1, v1, LFa/a$b;->b:I
 
-    iput p1, v12, LDa/a$b;->a:I
+    iput p1, v12, LFa/a$b;->a:I
 
-    iput v1, v12, LDa/a$b;->b:I
+    iput v1, v12, LFa/a$b;->b:I
 
     invoke-virtual {v10}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget p1, v0, LDa/a$b;->a:I
+    iget p1, v0, LFa/a$b;->a:I
 
-    iget v0, v0, LDa/a$b;->b:I
+    iget v0, v0, LFa/a$b;->b:I
 
-    iput p1, v10, LDa/a$b;->a:I
+    iput p1, v10, LFa/a$b;->a:I
 
-    iput v0, v10, LDa/a$b;->b:I
+    iput v0, v10, LFa/a$b;->b:I
 
     goto/16 :goto_5
 
@@ -966,9 +963,9 @@
     goto/16 :goto_8
 
     :cond_c
-    iget p1, v10, LDa/a$b;->a:I
+    iget p1, v10, LFa/a$b;->a:I
 
-    invoke-virtual {v9, v0, v1, p1}, LDa/a;->a(FFI)I
+    invoke-virtual {v9, v0, v1, p1}, LFa/a;->a(FFI)I
 
     move-result p1
 
@@ -976,13 +973,13 @@
 
     move-result-object v3
 
-    check-cast v3, LDa/a$d;
+    check-cast v3, LFa/a$d;
 
-    invoke-virtual {v3, v2, v0, v1}, LDa/a$d;->b(LDa/a$c;FF)I
+    invoke-virtual {v3, v2, v0, v1}, LFa/a$d;->b(LFa/a$c;FF)I
 
     move-result v0
 
-    invoke-virtual {v10, p1, v0}, LDa/a$b;->a(II)Z
+    invoke-virtual {v10, p1, v0}, LFa/a$b;->a(II)Z
 
     move-result v1
 
@@ -991,51 +988,51 @@
     goto :goto_8
 
     :cond_d
-    iget v1, v12, LDa/a$b;->a:I
+    iget v1, v12, LFa/a$b;->a:I
 
     if-lt p1, v1, :cond_f
 
     if-ne p1, v1, :cond_e
 
-    iget v1, v12, LDa/a$b;->b:I
+    iget v1, v12, LFa/a$b;->b:I
 
     if-ge v0, v1, :cond_e
 
     goto :goto_4
 
     :cond_e
-    iput p1, v10, LDa/a$b;->a:I
+    iput p1, v10, LFa/a$b;->a:I
 
-    iput v0, v10, LDa/a$b;->b:I
+    iput v0, v10, LFa/a$b;->b:I
 
     goto :goto_5
 
     :cond_f
     :goto_4
-    invoke-virtual {v9, v12, v6}, LDa/a;->g(LDa/a$b;I)LDa/a$b;
+    invoke-virtual {v9, v12, v6}, LFa/a;->g(LFa/a$b;I)LFa/a$b;
 
     move-result-object v1
 
-    iget v2, v1, LDa/a$b;->a:I
+    iget v2, v1, LFa/a$b;->a:I
 
-    iget v1, v1, LDa/a$b;->b:I
+    iget v1, v1, LFa/a$b;->b:I
 
-    iput v2, v10, LDa/a$b;->a:I
+    iput v2, v10, LFa/a$b;->a:I
 
-    iput v1, v10, LDa/a$b;->b:I
+    iput v1, v10, LFa/a$b;->b:I
 
-    iput p1, v12, LDa/a$b;->a:I
+    iput p1, v12, LFa/a$b;->a:I
 
-    iput v0, v12, LDa/a$b;->b:I
+    iput v0, v12, LFa/a$b;->b:I
 
     move-object v3, v4
 
     goto :goto_7
 
     :cond_10
-    iget p1, v12, LDa/a$b;->a:I
+    iget p1, v12, LFa/a$b;->a:I
 
-    invoke-virtual {v9, v0, v1, p1}, LDa/a;->a(FFI)I
+    invoke-virtual {v9, v0, v1, p1}, LFa/a;->a(FFI)I
 
     move-result p1
 
@@ -1043,13 +1040,13 @@
 
     move-result-object v4
 
-    check-cast v4, LDa/a$d;
+    check-cast v4, LFa/a$d;
 
-    invoke-virtual {v4, v2, v0, v1}, LDa/a$d;->b(LDa/a$c;FF)I
+    invoke-virtual {v4, v2, v0, v1}, LFa/a$d;->b(LFa/a$c;FF)I
 
     move-result v0
 
-    invoke-virtual {v12, p1, v0}, LDa/a$b;->a(II)Z
+    invoke-virtual {v12, p1, v0}, LFa/a$b;->a(II)Z
 
     move-result v1
 
@@ -1058,22 +1055,22 @@
     goto :goto_8
 
     :cond_11
-    iget v1, v10, LDa/a$b;->a:I
+    iget v1, v10, LFa/a$b;->a:I
 
     if-gt p1, v1, :cond_13
 
     if-ne p1, v1, :cond_12
 
-    iget v1, v10, LDa/a$b;->b:I
+    iget v1, v10, LFa/a$b;->b:I
 
     if-le v0, v1, :cond_12
 
     goto :goto_6
 
     :cond_12
-    iput p1, v12, LDa/a$b;->a:I
+    iput p1, v12, LFa/a$b;->a:I
 
-    iput v0, v12, LDa/a$b;->b:I
+    iput v0, v12, LFa/a$b;->b:I
 
     :goto_5
     move-object v3, v2
@@ -1082,38 +1079,39 @@
 
     :cond_13
     :goto_6
-    invoke-virtual {v9, v10, v8}, LDa/a;->g(LDa/a$b;I)LDa/a$b;
+    invoke-virtual {v9, v10, v8}, LFa/a;->g(LFa/a$b;I)LFa/a$b;
 
     move-result-object v1
 
-    iget v2, v1, LDa/a$b;->a:I
+    iget v2, v1, LFa/a$b;->a:I
 
-    iget v1, v1, LDa/a$b;->b:I
+    iget v1, v1, LFa/a$b;->b:I
 
-    iput v2, v12, LDa/a$b;->a:I
+    iput v2, v12, LFa/a$b;->a:I
 
-    iput v1, v12, LDa/a$b;->b:I
+    iput v1, v12, LFa/a$b;->b:I
 
-    iput p1, v10, LDa/a$b;->a:I
+    iput p1, v10, LFa/a$b;->a:I
 
-    iput v0, v10, LDa/a$b;->b:I
+    iput v0, v10, LFa/a$b;->b:I
 
     :goto_7
-    invoke-virtual {v9}, LDa/a;->j()V
+    invoke-virtual {v9}, LFa/a;->j()V
 
     move-object v2, v3
 
     :cond_14
     :goto_8
-    iput-object v2, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LDa/a$c;
+    iput-object v2, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LFa/a$c;
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     iput-boolean v8, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->r:Z
 
-    goto/16 :goto_e
-
     :cond_15
+    return v8
+
+    :cond_16
     new-array p1, v7, [Ljava/lang/Object;
 
     const-string v0, "onActionUp: enter"
@@ -1122,31 +1120,31 @@
 
     iget-boolean p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->p:Z
 
-    if-eqz p1, :cond_1d
+    if-eqz p1, :cond_1e
 
     iput-boolean v7, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->q:Z
 
     iput-boolean v8, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->t:Z
 
-    iput-object v5, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LDa/a$c;
+    iput-object v5, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LFa/a$c;
 
     iget-boolean p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->r:Z
 
-    if-eqz p1, :cond_17
+    if-eqz p1, :cond_18
 
     iput-boolean v7, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->r:Z
 
-    invoke-virtual {v9}, LDa/a;->d()Z
+    invoke-virtual {v9}, LFa/a;->d()Z
 
     move-result p1
 
-    if-eqz p1, :cond_16
+    if-eqz p1, :cond_17
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->d()V
 
-    :cond_16
+    :cond_17
     const-string p1, "onActionUp: dragging end"
 
     new-array v0, v7, [Ljava/lang/Object;
@@ -1155,56 +1153,56 @@
 
     goto :goto_b
 
-    :cond_17
+    :cond_18
     iget-boolean p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->s:Z
 
-    if-nez p1, :cond_1c
+    if-nez p1, :cond_1d
 
     iget p1, v6, Landroid/graphics/PointF;->x:F
 
     iget v0, v6, Landroid/graphics/PointF;->y:F
 
-    invoke-virtual {v9, p1, v0}, LDa/a;->i(FF)LDa/a$f;
+    invoke-virtual {v9, p1, v0}, LFa/a;->i(FF)LFa/a$f;
 
     move-result-object p1
 
-    iget v0, p1, LDa/a$f;->a:I
+    iget v0, p1, LFa/a$f;->a:I
 
-    if-gez v0, :cond_18
+    if-gez v0, :cond_19
 
     invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->a()V
 
     goto :goto_a
 
-    :cond_18
-    iget-boolean p1, p1, LDa/a$f;->b:Z
+    :cond_19
+    iget-boolean p1, p1, LFa/a$f;->b:Z
 
-    if-eqz p1, :cond_1a
+    if-eqz p1, :cond_1b
 
-    invoke-virtual {v9}, LDa/a;->c()Z
+    invoke-virtual {v9}, LFa/a;->c()Z
 
     move-result p1
 
-    if-nez p1, :cond_19
+    if-nez p1, :cond_1a
 
     goto :goto_9
 
-    :cond_19
-    iget-object p1, v9, LDa/a;->a:Ljava/util/ArrayList;
+    :cond_1a
+    iget-object p1, v9, LFa/a;->a:Ljava/util/ArrayList;
 
     invoke-virtual {p1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, LDa/a$d;
+    check-cast p1, LFa/a$d;
 
-    iget-object v1, v9, LDa/a;->c:LDa/a$b;
+    iget-object v1, v9, LFa/a;->c:LFa/a$b;
 
-    iput v0, v1, LDa/a$b;->a:I
+    iput v0, v1, LFa/a$b;->a:I
 
-    iput v7, v1, LDa/a$b;->b:I
+    iput v7, v1, LFa/a$b;->b:I
 
-    iget-object p1, p1, LDa/a$d;->a:Ljava/util/ArrayList;
+    iget-object p1, p1, LFa/a$d;->a:Ljava/util/ArrayList;
 
     invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
@@ -1212,27 +1210,27 @@
 
     sub-int/2addr p1, v8
 
-    iget-object v1, v9, LDa/a;->d:LDa/a$b;
+    iget-object v1, v9, LFa/a;->d:LFa/a$b;
 
-    iput v0, v1, LDa/a$b;->a:I
+    iput v0, v1, LFa/a$b;->a:I
 
-    iput p1, v1, LDa/a$b;->b:I
+    iput p1, v1, LFa/a$b;->b:I
 
-    invoke-virtual {v9}, LDa/a;->j()V
+    invoke-virtual {v9}, LFa/a;->j()V
 
     :goto_9
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    :cond_1a
-    invoke-virtual {v9}, LDa/a;->d()Z
+    :cond_1b
+    invoke-virtual {v9}, LFa/a;->d()Z
 
     move-result p1
 
-    if-eqz p1, :cond_1b
+    if-eqz p1, :cond_1c
 
     invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->d()V
 
-    :cond_1b
+    :cond_1c
     :goto_a
     const-string p1, "onActionUp: trigger tap"
 
@@ -1245,15 +1243,15 @@
 
     goto :goto_c
 
-    :cond_1c
+    :cond_1d
     move p1, v7
 
     :goto_c
     iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->o:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView$a;
 
-    if-eqz v0, :cond_1e
+    if-eqz v0, :cond_1f
 
-    if-eqz p1, :cond_1e
+    if-eqz p1, :cond_1f
 
     invoke-direct {p0}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->getSelectedText()Ljava/lang/String;
 
@@ -1263,27 +1261,25 @@
 
     goto :goto_d
 
-    :cond_1d
+    :cond_1e
     iget-boolean p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->s:Z
 
-    if-nez p1, :cond_1e
+    if-nez p1, :cond_1f
 
     invoke-virtual {p0}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->a()V
 
-    :cond_1e
+    :cond_1f
     :goto_d
     iput-boolean v7, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->p:Z
 
     iput-boolean v7, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->s:Z
 
-    :cond_1f
-    :goto_e
     return v8
 
     :cond_20
     iget-object p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->n:Landroid/animation/AnimatorSet;
 
-    invoke-static {p1}, Lkc/d;->b(Landroid/animation/Animator;)Z
+    invoke-static {p1}, Lmc/b;->c(Landroid/animation/Animator;)Z
 
     move-result p1
 
@@ -1322,9 +1318,9 @@
 
     invoke-static {v10, p1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->d:LGa/a;
+    iget-object p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->d:LIa/a;
 
-    iget-object p1, p1, LGa/a;->i:Landroid/view/ActionMode;
+    iget-object p1, p1, LIa/a;->i:Landroid/view/ActionMode;
 
     if-eqz p1, :cond_22
 
@@ -1343,36 +1339,36 @@
 
     if-eqz p1, :cond_26
 
-    invoke-virtual {v9}, LDa/a;->c()Z
+    invoke-virtual {v9}, LFa/a;->c()Z
 
     move-result p1
 
     if-eqz p1, :cond_25
 
-    invoke-virtual {v9}, LDa/a;->d()Z
+    invoke-virtual {v9}, LFa/a;->d()Z
 
     move-result p1
 
     if-eqz p1, :cond_25
 
-    iget-object p1, v9, LDa/a;->j:LDa/a$e;
+    iget-object p1, v9, LFa/a;->j:LFa/a$e;
 
     if-eqz p1, :cond_25
 
-    iget-object p1, v9, LDa/a;->k:LDa/a$e;
+    iget-object p1, v9, LFa/a;->k:LFa/a$e;
 
     if-nez p1, :cond_23
 
-    goto :goto_f
+    goto :goto_e
 
     :cond_23
     new-instance p1, Landroid/graphics/PointF;
 
     invoke-direct {p1, v0, v1}, Landroid/graphics/PointF;-><init>(FF)V
 
-    iget-object v0, v9, LDa/a;->j:LDa/a$e;
+    iget-object v0, v9, LFa/a;->j:LFa/a$e;
 
-    iget-object v0, v0, LDa/a$e;->a:[F
+    iget-object v0, v0, LFa/a$e;->a:[F
 
     aget v1, v0, v7
 
@@ -1386,15 +1382,15 @@
 
     aget v0, v0, v12
 
-    invoke-static {v1, v2, v11, v0}, LF2/a;->p(FFFF)Landroid/graphics/PointF;
+    invoke-static {v1, v2, v11, v0}, LC/r2;->j(FFFF)Landroid/graphics/PointF;
 
     move-result-object v0
 
-    invoke-static {v0, p1}, LF2/a;->o(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
+    invoke-static {v0, p1}, LC/r2;->h(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
 
     move-result v0
 
-    iget v1, v9, LDa/a;->i:F
+    iget v1, v9, LFa/a;->i:F
 
     cmpg-float v0, v0, v1
 
@@ -1402,12 +1398,12 @@
 
     move-object v3, v4
 
-    goto :goto_10
+    goto :goto_f
 
     :cond_24
-    iget-object v0, v9, LDa/a;->k:LDa/a$e;
+    iget-object v0, v9, LFa/a;->k:LFa/a$e;
 
-    iget-object v0, v0, LDa/a$e;->a:[F
+    iget-object v0, v0, LFa/a$e;->a:[F
 
     aget v2, v0, v7
 
@@ -1417,11 +1413,11 @@
 
     aget v0, v0, v12
 
-    invoke-static {v2, v4, v6, v0}, LF2/a;->p(FFFF)Landroid/graphics/PointF;
+    invoke-static {v2, v4, v6, v0}, LC/r2;->j(FFFF)Landroid/graphics/PointF;
 
     move-result-object v0
 
-    invoke-static {v0, p1}, LF2/a;->o(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
+    invoke-static {v0, p1}, LC/r2;->h(Landroid/graphics/PointF;Landroid/graphics/PointF;)F
 
     move-result p1
 
@@ -1429,14 +1425,14 @@
 
     if-gtz p1, :cond_25
 
-    goto :goto_10
+    goto :goto_f
 
     :cond_25
-    :goto_f
+    :goto_e
     move-object v3, v5
 
-    :goto_10
-    iput-object v3, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LDa/a$c;
+    :goto_f
+    iput-object v3, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LFa/a$c;
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -1444,7 +1440,7 @@
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LDa/a$c;
+    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LFa/a$c;
 
     invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -1456,15 +1452,14 @@
 
     invoke-static {v10, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_11
+    return v8
 
     :cond_26
-    invoke-virtual {v9}, LDa/a;->d()Z
+    invoke-virtual {v9}, LFa/a;->d()Z
 
-    move-result v8
+    move-result p0
 
-    :goto_11
-    return v8
+    return p0
 .end method
 
 .method public final e(Landroid/graphics/RectF;)V
@@ -1534,9 +1529,9 @@
 
     invoke-virtual {v1, v2, v4, v3, v5}, Landroid/graphics/RectF;->set(FFFF)V
 
-    iget-object v2, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LDa/a;
+    iget-object v2, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LFa/a;
 
-    iget-object v2, v2, LDa/a;->f:Landroid/graphics/Matrix;
+    iget-object v2, v2, LFa/a;->f:Landroid/graphics/Matrix;
 
     invoke-virtual {v2, v0}, Landroid/graphics/Matrix;->set(Landroid/graphics/Matrix;)V
 
@@ -1660,12 +1655,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1674,9 +1668,9 @@
 
     invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LDa/a;
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LFa/a;
 
-    iget-object v1, v0, LDa/a;->b:Ljava/util/ArrayList;
+    iget-object v1, v0, LFa/a;->b:Ljava/util/ArrayList;
 
     invoke-static {v1}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
 
@@ -1752,7 +1746,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v0}, LDa/a;->d()Z
+    invoke-virtual {v0}, LFa/a;->d()Z
 
     move-result v0
 
@@ -1762,18 +1756,18 @@
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LDa/a$c;
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LFa/a$c;
 
-    sget-object v1, LDa/a$c;->b:LDa/a$c;
+    sget-object v1, LFa/a$c;->b:LFa/a$c;
 
     if-eq v0, v1, :cond_1
 
     invoke-virtual {p0, p1, v3}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b(Landroid/graphics/Canvas;Z)V
 
     :cond_1
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LDa/a$c;
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->u:LFa/a$c;
 
-    sget-object v1, LDa/a$c;->c:LDa/a$c;
+    sget-object v1, LFa/a$c;->c:LFa/a$c;
 
     if-eq v0, v1, :cond_2
 
@@ -1828,9 +1822,9 @@
 .method public setOCRResult(Lcom/xiaomi/ocr/sdk_ocr/OCRData$OCRResult;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LDa/a;
+    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;->b:LFa/a;
 
-    iput-object p1, p0, LDa/a;->l:Lcom/xiaomi/ocr/sdk_ocr/OCRData$OCRResult;
+    iput-object p1, p0, LFa/a;->l:Lcom/xiaomi/ocr/sdk_ocr/OCRData$OCRResult;
 
     return-void
 .end method

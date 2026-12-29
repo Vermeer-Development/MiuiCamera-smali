@@ -2,15 +2,40 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroidx/core/view/DifferentialMotionFlingController$FlingVelocityThresholdCalculator;
 
+# direct methods
+.method public static bridge synthetic a()I
+    .locals 1
 
-# virtual methods
-.method public final calculateFlingVelocityThresholds(Landroid/content/Context;[ILandroid/view/MotionEvent;I)V
+    invoke-static {}, Landroid/view/WindowInsets$Type;->tappableElement()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public static bridge synthetic b(Landroid/app/Activity;)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0}, Landroid/app/Activity;->setTranslucent(Z)Z
+
+    return-void
+.end method
+
+.method public static bridge synthetic c(Landroid/view/WindowInsetsAnimationController;Z)V
     .locals 0
 
-    invoke-static {p1, p2, p3, p4}, Landroidx/core/view/DifferentialMotionFlingController;->a(Landroid/content/Context;[ILandroid/view/MotionEvent;I)V
+    invoke-interface {p0, p1}, Landroid/view/WindowInsetsAnimationController;->finish(Z)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic d(Landroid/view/WindowInsetsController;Landroidx/core/view/m;)V
+    .locals 0
+
+    invoke-interface {p0, p1}, Landroid/view/WindowInsetsController;->removeOnControllableInsetsChangedListener(Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;)V
 
     return-void
 .end method

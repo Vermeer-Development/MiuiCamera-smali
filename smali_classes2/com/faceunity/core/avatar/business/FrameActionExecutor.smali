@@ -23,7 +23,7 @@
         "scene",
         "Lcom/faceunity/core/avatar/model/Avatar;",
         "avatar",
-        "Lkf/A;",
+        "Lnf/x;",
         "addAvatar",
         "(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/avatar/model/Avatar;)V",
         "removeAvatar",
@@ -269,7 +269,7 @@
         "setAvatarPlayAnimationBundle",
         "Lcom/faceunity/core/avatar/control/AvatarController;",
         "mFUAvatarController$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMFUAvatarController",
         "()Lcom/faceunity/core/avatar/control/AvatarController;",
         "mFUAvatarController",
@@ -304,9 +304,9 @@
 # instance fields
 .field private final mFUACompareData:Lcom/faceunity/core/avatar/entity/FUACompareData;
 
-.field private final mFUAvatarController$delegate:Lkf/f;
+.field private final mFUAvatarController$delegate:Lnf/e;
 
-.field private final mFUAvatarDataConverter$delegate:Lkf/f;
+.field private final mFUAvatarDataConverter$delegate:Lnf/e;
 
 
 # direct methods
@@ -331,19 +331,19 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/business/FrameActionExecutor$mFUAvatarController$2;->INSTANCE:Lcom/faceunity/core/avatar/business/FrameActionExecutor$mFUAvatarController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->mFUAvatarController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->mFUAvatarController$delegate:Lnf/e;
 
     sget-object v0, Lcom/faceunity/core/avatar/business/FrameActionExecutor$mFUAvatarDataConverter$2;->INSTANCE:Lcom/faceunity/core/avatar/business/FrameActionExecutor$mFUAvatarDataConverter$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->mFUAvatarDataConverter$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->mFUAvatarDataConverter$delegate:Lnf/e;
 
     new-instance v0, Lcom/faceunity/core/avatar/entity/FUACompareData;
 
@@ -371,8 +371,8 @@
             "(J)",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;"
         }
     .end annotation
@@ -418,9 +418,9 @@
 .method private final getMFUAvatarController()Lcom/faceunity/core/avatar/control/AvatarController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->mFUAvatarController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->mFUAvatarController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -432,9 +432,9 @@
 .method private final getMFUAvatarDataConverter()Lcom/faceunity/core/avatar/business/AvatarDataConverter;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->mFUAvatarDataConverter$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->mFUAvatarDataConverter$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -450,8 +450,8 @@
             "(J)",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;"
         }
     .end annotation
@@ -622,7 +622,7 @@
 
     invoke-direct {v0, p1, p2}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$addAvatar$1;-><init>(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/avatar/model/Avatar;)V
 
-    invoke-virtual {p1, v0}, Lcom/faceunity/core/avatar/model/Scene;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p1, v0}, Lcom/faceunity/core/avatar/model/Scene;->reentrantLock$lib_core_release(LCf/a;)V
 
     invoke-virtual {p1}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getHasLoaded$lib_core_release()Z
 
@@ -780,7 +780,7 @@
 
     const-string v2, "_clearInstanceAnimationGraphAndLogic"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -833,7 +833,7 @@
 
     const-string v2, "_clearCameraAnimationGraphAndLogic"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -884,7 +884,7 @@
 
     const-string v2, "_pauseInstanceAnimation"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -961,7 +961,7 @@
     .line 6
     invoke-direct {p0, p1, p2}, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->setAvatarPlayAnimationBundle(Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/entity/FUAnimationBundleData;)V
 
-    goto :goto_0
+    return-void
 
     .line 7
     :cond_1
@@ -972,7 +972,6 @@
     .line 8
     invoke-direct {p0, p1, v0}, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->setAvatarPlayAnimationBundle(Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/entity/FUAnimationBundleData;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1009,7 +1008,7 @@
     .line 12
     invoke-direct {p0, p1, p2}, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->setAvatarPlayAnimationBundle(Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/entity/FUEmotionBundleData;)V
 
-    goto :goto_0
+    return-void
 
     .line 13
     :cond_0
@@ -1020,7 +1019,6 @@
     .line 14
     invoke-direct {p0, p1, v0}, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->setAvatarPlayAnimationBundle(Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/entity/FUEmotionBundleData;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1054,7 +1052,7 @@
 
     invoke-direct {v0, p1, p2}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$removeAvatar$1;-><init>(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/avatar/model/Avatar;)V
 
-    invoke-virtual {p1, v0}, Lcom/faceunity/core/avatar/model/Scene;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p1, v0}, Lcom/faceunity/core/avatar/model/Scene;->reentrantLock$lib_core_release(LCf/a;)V
 
     invoke-virtual {p1}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getHasLoaded$lib_core_release()Z
 
@@ -1103,7 +1101,7 @@
 
     invoke-direct {v2, p1}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$removeAvatarAllAnimations$1;-><init>(Lcom/faceunity/core/avatar/model/Avatar;)V
 
-    invoke-virtual {v1, v2}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {v1, v2}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(LCf/a;)V
 
     invoke-virtual {p1}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getHasLoaded$lib_core_release()Z
 
@@ -1111,7 +1109,7 @@
 
     if-nez v1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -1150,6 +1148,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 
@@ -1253,7 +1252,7 @@
 
     invoke-direct {v0, p1, p2, p3}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$replaceAvatar$1;-><init>(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/avatar/model/Avatar;)V
 
-    invoke-virtual {p1, v0}, Lcom/faceunity/core/avatar/model/Scene;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p1, v0}, Lcom/faceunity/core/avatar/model/Scene;->reentrantLock$lib_core_release(LCf/a;)V
 
     invoke-virtual {p1}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getHasLoaded$lib_core_release()Z
 
@@ -1336,7 +1335,7 @@
 
     invoke-direct {v0, v3, p1, p3, v3}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$replaceAvatarAnimation$$inlined$let$lambda$1;-><init>(Lcom/faceunity/core/entity/FUAnimationBundleData;Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/entity/FUAnimationBundleData;Lcom/faceunity/core/entity/FUAnimationBundleData;)V
 
-    invoke-virtual {p2, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p2, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(LCf/a;)V
 
     :cond_2
     if-eqz p3, :cond_3
@@ -1347,7 +1346,7 @@
 
     invoke-direct {v0, p3, p1}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$replaceAvatarAnimation$$inlined$let$lambda$2;-><init>(Lcom/faceunity/core/entity/FUAnimationBundleData;Lcom/faceunity/core/avatar/model/Avatar;)V
 
-    invoke-virtual {p2, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p2, v0}, Lcom/faceunity/core/avatar/avatar/Animation;->reentrantLock$lib_core_release(LCf/a;)V
 
     :cond_3
     invoke-virtual {p1}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getHasLoaded$lib_core_release()Z
@@ -1442,7 +1441,7 @@
 
     invoke-direct {p2, v3, p1}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$replaceAvatarComponent$$inlined$let$lambda$1;-><init>(Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/avatar/model/Avatar;)V
 
-    invoke-virtual {p1, p2}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p1, p2}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(LCf/a;)V
 
     :cond_2
     if-eqz p3, :cond_3
@@ -1452,7 +1451,7 @@
 
     invoke-direct {p2, p3, p1}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$replaceAvatarComponent$$inlined$let$lambda$2;-><init>(Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/avatar/model/Avatar;)V
 
-    invoke-virtual {p1, p2}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p1, p2}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(LCf/a;)V
 
     .line 5
     :cond_3
@@ -1502,7 +1501,7 @@
     const-string v1, "_setInstanceBodyInvisibleList"
 
     .line 10
-    invoke-static {p1, v0, v1}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1678,7 +1677,7 @@
 
     invoke-direct {v0, p3, p1, v5}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$replaceAvatarComponent$$inlined$forEach$lambda$1;-><init>(Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/avatar/model/Avatar;Ljava/util/ArrayList;)V
 
-    invoke-virtual {p1, v0}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p1, v0}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(LCf/a;)V
 
     goto :goto_1
 
@@ -1706,7 +1705,7 @@
 
     invoke-direct {v0, p3, p1}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$replaceAvatarComponent$$inlined$forEach$lambda$2;-><init>(Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/avatar/model/Avatar;)V
 
-    invoke-virtual {p1, v0}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p1, v0}, Lcom/faceunity/core/avatar/model/Avatar;->reentrantLock$lib_core_release(LCf/a;)V
 
     goto :goto_2
 
@@ -1756,7 +1755,7 @@
     const-string v1, "_setInstanceBodyInvisibleList"
 
     .line 38
-    invoke-static {p1, v0, v1}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1800,7 +1799,7 @@
 
     const-string v2, "_resetInstanceAnimation"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2151,7 +2150,7 @@
 
     const-string v2, "_setInstanceAnimationGraphAndLogic"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2509,7 +2508,7 @@
 
     const-string v2, "_setInstanceUVAnimArray"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2560,7 +2559,7 @@
 
     const-string v2, "_enableInstanceExpressionBlend"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2607,7 +2606,7 @@
 
     const-string v2, "_setInstanceBlendExpression"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2658,7 +2657,7 @@
 
     const-string v2, "_setInstanceExpressionWeight0"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2709,7 +2708,7 @@
 
     const-string v2, "_setInstanceExpressionWeight1"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2861,7 +2860,7 @@
 .end method
 
 .method public final setAvatarComponentColorByName(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/String;Lcom/faceunity/core/entity/FUColorRGBData;)V
-    .locals 9
+    .locals 8
 
     const-string v0, "avatar"
 
@@ -2895,7 +2894,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p1}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMAvatarId$lib_core_release()J
@@ -2926,23 +2925,22 @@
 
     move-result-object v7
 
-    new-instance v8, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarComponentColorByName$$inlined$let$lambda$1;
-
-    move-object v1, v8
+    new-instance v1, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarComponentColorByName$$inlined$let$lambda$1;
 
     move-object v3, p0
-
-    move-object v4, p3
 
     move-object v5, p1
 
     move-object v6, p2
 
+    move-object v4, p3
+
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarComponentColorByName$$inlined$let$lambda$1;-><init>(Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/avatar/business/FrameActionExecutor;Lcom/faceunity/core/entity/FUColorRGBData;Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/String;)V
 
-    invoke-interface {v0, v7, v8}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v7, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -3045,7 +3043,7 @@
 
     const-string v2, "_setInstanceDelatTranslationFromDeltaScreenCoord"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3059,9 +3057,7 @@
 .end method
 
 .method public final setAvatarDelatTranslationFromDeltaScreenCoordWithLimit(Lcom/faceunity/core/avatar/model/Avatar;FFFFFF)V
-    .locals 12
-
-    move-object v2, p1
+    .locals 11
 
     const-string v0, "avatar"
 
@@ -3080,45 +3076,41 @@
 
     move-result-wide v0
 
-    move-object v3, p0
-
     invoke-direct {p0, v0, v1}, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->getAvatarParamMap(J)Ljava/util/LinkedHashMap;
 
-    move-result-object v9
+    move-result-object v0
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "_setInstanceDelatTranslationFromDeltaScreenCoordWithLimit"
+    const-string v2, "_setInstanceDelatTranslationFromDeltaScreenCoordWithLimit"
 
-    invoke-static {p1, v0, v1}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v1
 
-    new-instance v11, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarDelatTranslationFromDeltaScreenCoordWithLimit$1;
+    new-instance v2, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarDelatTranslationFromDeltaScreenCoordWithLimit$1;
 
-    move-object v0, v11
+    move-object v3, p0
 
-    move-object v1, p0
+    move-object v4, p1
 
-    move-object v2, p1
+    move v5, p2
 
-    move v3, p2
+    move v6, p3
 
-    move v4, p3
+    move v7, p4
 
-    move/from16 v5, p4
+    move/from16 v8, p5
 
-    move/from16 v6, p5
+    move/from16 v9, p6
 
-    move/from16 v7, p6
+    move/from16 v10, p7
 
-    move/from16 v8, p7
+    invoke-direct/range {v2 .. v10}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarDelatTranslationFromDeltaScreenCoordWithLimit$1;-><init>(Lcom/faceunity/core/avatar/business/FrameActionExecutor;Lcom/faceunity/core/avatar/model/Avatar;FFFFFF)V
 
-    invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarDelatTranslationFromDeltaScreenCoordWithLimit$1;-><init>(Lcom/faceunity/core/avatar/business/FrameActionExecutor;Lcom/faceunity/core/avatar/model/Avatar;FFFFFF)V
-
-    invoke-interface {v9, v10, v11}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -3161,7 +3153,7 @@
 
     const-string v2, "_enableInstanceModelMatToBone"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3208,7 +3200,7 @@
 
     const-string v2, "_enableInstanceSingleDynamicBone"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3259,7 +3251,7 @@
 
     const-string v2, "_enableInstanceDynamicBoneTeleportMode"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3302,7 +3294,7 @@
 
     const-string v2, "_refreshInstanceDynamicBone"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3345,7 +3337,7 @@
 
     const-string v2, "_resetInstanceDynamicBone"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3396,7 +3388,7 @@
 
     const-string v2, "_enableInstanceFocusEyeToCamera"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3410,7 +3402,7 @@
 .end method
 
 .method public final setAvatarEyeFocusToCameraParams(Lcom/faceunity/core/avatar/model/Avatar;FFF)V
-    .locals 9
+    .locals 8
 
     const-string v0, "avatar"
 
@@ -3463,13 +3455,11 @@
 
     const-string v2, "_setInstanceFocusEyeToCameraParams"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    new-instance v8, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarEyeFocusToCameraParams$1;
-
-    move-object v2, v8
+    new-instance v2, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarEyeFocusToCameraParams$1;
 
     move-object v3, p0
 
@@ -3483,7 +3473,7 @@
 
     invoke-direct/range {v2 .. v7}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarEyeFocusToCameraParams$1;-><init>(Lcom/faceunity/core/avatar/business/FrameActionExecutor;Lcom/faceunity/core/avatar/model/Avatar;FFF)V
 
-    invoke-interface {v0, v1, v8}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -3595,7 +3585,7 @@
 
     const-string v2, "_enableInstanceFaceUpMode"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3646,7 +3636,7 @@
 
     const-string v2, "_enableInstanceFaceProcessorRotateByHeadCenter"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3697,7 +3687,7 @@
 
     const-string v2, "_enableInstanceRiggingRetargeterBreathPalm"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3711,43 +3701,41 @@
 .end method
 
 .method public final setAvatarProcessorConfigEyeRotationRange(Lcom/faceunity/core/avatar/model/Avatar;FFFFFF)V
-    .locals 12
-
-    move-object v2, p1
+    .locals 11
 
     const-string v0, "avatar"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v0, v2, Lcom/faceunity/core/avatar/model/Avatar;->processorConfig:Lcom/faceunity/core/avatar/avatar/ProcessorConfig;
+    iget-object v0, p1, Lcom/faceunity/core/avatar/model/Avatar;->processorConfig:Lcom/faceunity/core/avatar/avatar/ProcessorConfig;
 
     const/4 v1, 0x6
 
     new-array v1, v1, [F
 
-    const/4 v3, 0x0
+    const/4 v2, 0x0
 
-    aput p2, v1, v3
+    aput p2, v1, v2
 
-    const/4 v3, 0x1
+    const/4 v2, 0x1
 
-    aput p3, v1, v3
+    aput p3, v1, v2
 
-    const/4 v3, 0x2
+    const/4 v2, 0x2
 
-    aput p4, v1, v3
+    aput p4, v1, v2
 
-    const/4 v3, 0x3
+    const/4 v2, 0x3
 
-    aput p5, v1, v3
+    aput p5, v1, v2
 
-    const/4 v3, 0x4
+    const/4 v2, 0x4
 
-    aput p6, v1, v3
+    aput p6, v1, v2
 
-    const/4 v3, 0x5
+    const/4 v2, 0x5
 
-    aput p7, v1, v3
+    aput p7, v1, v2
 
     invoke-virtual {v0, v1}, Lcom/faceunity/core/avatar/avatar/ProcessorConfig;->setMEyeRotationRange$lib_core_release([F)V
 
@@ -3764,45 +3752,41 @@
 
     move-result-wide v0
 
-    move-object v3, p0
-
     invoke-direct {p0, v0, v1}, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->getAvatarParamMap(J)Ljava/util/LinkedHashMap;
 
-    move-result-object v9
+    move-result-object v0
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "_setInstanceEyeRotationRange"
+    const-string v2, "_setInstanceEyeRotationRange"
 
-    invoke-static {p1, v0, v1}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v1
 
-    new-instance v11, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarProcessorConfigEyeRotationRange$1;
+    new-instance v2, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarProcessorConfigEyeRotationRange$1;
 
-    move-object v0, v11
+    move-object v3, p0
 
-    move-object v1, p0
+    move-object v4, p1
 
-    move-object v2, p1
+    move v5, p2
 
-    move v3, p2
+    move v6, p3
 
-    move v4, p3
+    move v7, p4
 
-    move/from16 v5, p4
+    move/from16 v8, p5
 
-    move/from16 v6, p5
+    move/from16 v9, p6
 
-    move/from16 v7, p6
+    move/from16 v10, p7
 
-    move/from16 v8, p7
+    invoke-direct/range {v2 .. v10}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarProcessorConfigEyeRotationRange$1;-><init>(Lcom/faceunity/core/avatar/business/FrameActionExecutor;Lcom/faceunity/core/avatar/model/Avatar;FFFFFF)V
 
-    invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarProcessorConfigEyeRotationRange$1;-><init>(Lcom/faceunity/core/avatar/business/FrameActionExecutor;Lcom/faceunity/core/avatar/model/Avatar;FFFFFF)V
-
-    invoke-interface {v9, v10, v11}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -3845,7 +3829,7 @@
 
     const-string v2, "_setInstanceFaceProcessorOuterResultPtr"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3904,7 +3888,7 @@
 
     const-string v2, "_setInstanceHeadRotationZRange"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3955,7 +3939,7 @@
 
     const-string v2, "_setInstanceEnableHumanAnimDriver"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4006,7 +3990,7 @@
 
     const-string v2, "_setInstanceFaceProcessorFaceId"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4057,7 +4041,7 @@
 
     const-string v2, "_setInstanceFaceProcessorType"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4108,7 +4092,7 @@
 
     const-string v2, "_setInstanceHumanProcessorFaceProcessorRotationWeight"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4159,7 +4143,7 @@
 
     const-string v2, "_setInstanceHumanProcessorType"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4210,7 +4194,7 @@
 
     const-string v2, "_setInstanceRiggingRetargeterAvatarFixModeTransScale"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4261,7 +4245,7 @@
 
     const-string v2, "_setInstanceRiggingRetargeterAvatarFollowMode"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4312,7 +4296,7 @@
 
     const-string v2, "_enableInstanceRotateWithoutAnimationTranslation"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4368,7 +4352,7 @@
     const-string v2, "_setInstanceTargetPosition"
 
     .line 5
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4425,7 +4409,7 @@
     const-string v2, "_setInstanceTargetPosition"
 
     .line 15
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4478,7 +4462,7 @@
     const-string v2, "_setInstanceTargetAngle"
 
     .line 5
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4531,7 +4515,7 @@
     const-string v2, "_setInstanceTargetAngle"
 
     .line 15
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4575,7 +4559,7 @@
 
     const-string v2, "_setInstanceScaleDelta"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4589,15 +4573,13 @@
 .end method
 
 .method public final setAvatarTransFormTargetPositionRange(Lcom/faceunity/core/avatar/model/Avatar;FFFFFF)V
-    .locals 12
-
-    move-object v2, p1
+    .locals 11
 
     const-string v0, "avatar"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v0, v2, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
+    iget-object v0, p1, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
 
     invoke-static {p2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -4605,7 +4587,7 @@
 
     invoke-virtual {v0, v1}, Lcom/faceunity/core/avatar/avatar/TransForm;->setMPositionRangeMinX$lib_core_release(Ljava/lang/Float;)V
 
-    iget-object v0, v2, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
+    iget-object v0, p1, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
 
     invoke-static {p3}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -4613,15 +4595,15 @@
 
     invoke-virtual {v0, v1}, Lcom/faceunity/core/avatar/avatar/TransForm;->setMPositionRangeMinY$lib_core_release(Ljava/lang/Float;)V
 
-    iget-object v0, v2, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
+    iget-object v0, p1, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
 
-    invoke-static/range {p4 .. p4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    invoke-static {p4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     move-result-object v1
 
     invoke-virtual {v0, v1}, Lcom/faceunity/core/avatar/avatar/TransForm;->setMPositionRangeMinZ$lib_core_release(Ljava/lang/Float;)V
 
-    iget-object v0, v2, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
+    iget-object v0, p1, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
 
     invoke-static/range {p5 .. p5}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -4629,7 +4611,7 @@
 
     invoke-virtual {v0, v1}, Lcom/faceunity/core/avatar/avatar/TransForm;->setMPositionRangeMaxX$lib_core_release(Ljava/lang/Float;)V
 
-    iget-object v0, v2, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
+    iget-object v0, p1, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
 
     invoke-static/range {p6 .. p6}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -4637,7 +4619,7 @@
 
     invoke-virtual {v0, v1}, Lcom/faceunity/core/avatar/avatar/TransForm;->setMPositionRangeMaxY$lib_core_release(Ljava/lang/Float;)V
 
-    iget-object v0, v2, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
+    iget-object v0, p1, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
 
     invoke-static/range {p7 .. p7}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -4658,45 +4640,41 @@
 
     move-result-wide v0
 
-    move-object v3, p0
-
     invoke-direct {p0, v0, v1}, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->getAvatarParamMap(J)Ljava/util/LinkedHashMap;
 
-    move-result-object v9
+    move-result-object v0
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "_setInstanceTargetPositionRange"
+    const-string v2, "_setInstanceTargetPositionRange"
 
-    invoke-static {p1, v0, v1}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v1
 
-    new-instance v11, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarTransFormTargetPositionRange$1;
+    new-instance v2, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarTransFormTargetPositionRange$1;
 
-    move-object v0, v11
+    move-object v3, p0
 
-    move-object v1, p0
+    move-object v4, p1
 
-    move-object v2, p1
+    move v5, p2
 
-    move v3, p2
+    move v6, p3
 
-    move v4, p3
+    move v7, p4
 
-    move/from16 v5, p4
+    move/from16 v8, p5
 
-    move/from16 v6, p5
+    move/from16 v9, p6
 
-    move/from16 v7, p6
+    move/from16 v10, p7
 
-    move/from16 v8, p7
+    invoke-direct/range {v2 .. v10}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarTransFormTargetPositionRange$1;-><init>(Lcom/faceunity/core/avatar/business/FrameActionExecutor;Lcom/faceunity/core/avatar/model/Avatar;FFFFFF)V
 
-    invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarTransFormTargetPositionRange$1;-><init>(Lcom/faceunity/core/avatar/business/FrameActionExecutor;Lcom/faceunity/core/avatar/model/Avatar;FFFFFF)V
-
-    invoke-interface {v9, v10, v11}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -4731,7 +4709,7 @@
 
     const-string v2, "_setInstanceTranslateDelta"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4745,9 +4723,7 @@
 .end method
 
 .method public final setAvatarTranslationZWithLimit(Lcom/faceunity/core/avatar/model/Avatar;FFFFF)V
-    .locals 11
-
-    move-object v2, p1
+    .locals 10
 
     const-string v0, "avatar"
 
@@ -4766,43 +4742,39 @@
 
     move-result-wide v0
 
-    move-object v3, p0
-
     invoke-direct {p0, v0, v1}, Lcom/faceunity/core/avatar/business/FrameActionExecutor;->getAvatarParamMap(J)Ljava/util/LinkedHashMap;
 
-    move-result-object v8
+    move-result-object v0
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "_setInstanceTranslationZWithLimit"
+    const-string v2, "_setInstanceTranslationZWithLimit"
 
-    invoke-static {p1, v0, v1}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v9
+    move-result-object v1
 
-    new-instance v10, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarTranslationZWithLimit$1;
+    new-instance v2, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarTranslationZWithLimit$1;
 
-    move-object v0, v10
+    move-object v3, p0
 
-    move-object v1, p0
+    move-object v4, p1
 
-    move-object v2, p1
+    move v5, p2
 
-    move v3, p2
+    move v6, p3
 
-    move v4, p3
+    move v7, p4
 
-    move v5, p4
+    move v8, p5
 
-    move/from16 v6, p5
+    move/from16 v9, p6
 
-    move/from16 v7, p6
+    invoke-direct/range {v2 .. v9}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarTranslationZWithLimit$1;-><init>(Lcom/faceunity/core/avatar/business/FrameActionExecutor;Lcom/faceunity/core/avatar/model/Avatar;FFFFF)V
 
-    invoke-direct/range {v0 .. v7}, Lcom/faceunity/core/avatar/business/FrameActionExecutor$setAvatarTranslationZWithLimit$1;-><init>(Lcom/faceunity/core/avatar/business/FrameActionExecutor;Lcom/faceunity/core/avatar/model/Avatar;FFFFF)V
-
-    invoke-interface {v8, v9, v10}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -4853,7 +4825,7 @@
 
     const-string v2, "_setCameraAnimationGraphAndLogic"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5000,7 +4972,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p1, v2, v1}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v2, v1}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5016,7 +4988,7 @@
 
     const-string v2, "_setBackgroundColor"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5026,14 +4998,14 @@
 
     invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     new-instance p2, Ljava/lang/StringBuilder;
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p1, p2, v1}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v1}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -5043,7 +5015,6 @@
 
     invoke-interface {v0, p2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :goto_0
     return-void
 .end method
 
@@ -5085,7 +5056,7 @@
 
     const-string v2, "_setAnimationDeltaTime"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5136,7 +5107,7 @@
 
     const-string v2, "_enableGroundReflection"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5187,7 +5158,7 @@
 
     const-string v2, "_enableHDRRGBA16F"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5238,7 +5209,7 @@
 
     const-string v2, "_enableRender"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5289,7 +5260,7 @@
 
     const-string v2, "_enableSetAnimationTime"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5340,7 +5311,7 @@
 
     const-string v2, "_enableTrigger"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5391,7 +5362,7 @@
 
     const-string v2, "_setGroundReflectionHeight"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5450,7 +5421,7 @@
 
     const-string v2, "_setGroundReflectionParameters"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5493,7 +5464,7 @@
 
     const-string v2, "_resetAnimationTime"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5624,7 +5595,7 @@
 
     const-string v2, "_enableRenderCamera"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5675,7 +5646,7 @@
 
     const-string v2, "_setProjectionMatrixFov"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5726,7 +5697,7 @@
 
     const-string v2, "_setProjectionMatrixOrthoSize"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5777,7 +5748,7 @@
 
     const-string v2, "_setProjectionMatrixZfar"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -5828,7 +5799,7 @@
 
     const-string v2, "_setProjectionMatrixZnear"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6045,7 +6016,7 @@
 
     const-string v2, "_enableLowQualityLighting"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6096,7 +6067,7 @@
 
     const-string v2, "_enableARMode"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6147,7 +6118,7 @@
 
     const-string v2, "_enableDynamicBone"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6198,7 +6169,7 @@
 
     const-string v2, "_enableFaceProcessor"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6249,7 +6220,7 @@
 
     const-string v2, "_enableFaceProcessorTransitionWhenDetectFace"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6300,7 +6271,7 @@
 
     const-string v2, "_enableFaceProcessorTransitionWhenLostFace"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6351,7 +6322,7 @@
 
     const-string v2, "_enableHumanProcessor"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6402,7 +6373,7 @@
 
     const-string v2, "_enableRiggingBVHInputProcessor"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6461,7 +6432,7 @@
 
     const-string v2, "_setRiggingBVHInputProcessorConfig"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6512,7 +6483,7 @@
 
     const-string v2, "_setRiggingBVHInputProcessorMotionFrame"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6563,7 +6534,7 @@
 
     const-string v2, "_humanProcessorSet3DScene"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6612,7 +6583,7 @@
 
     const-string v2, "_enableShadow"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6661,7 +6632,7 @@
 
     const-string v2, "_setInstanceShadowPCFLevel"
 
-    invoke-static {p1, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6704,7 +6675,7 @@
 
     const-string v2, "_startInstanceAnimation"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6747,7 +6718,7 @@
 
     const-string v2, "_stopInstanceAnimation"
 
-    invoke-static {p1, v1, v2}, LA/N;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, LC/s2;->d(Lcom/faceunity/core/avatar/model/Avatar;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6794,7 +6765,7 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lkf/h;
+    new-instance p0, LCb/B;
 
     invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 

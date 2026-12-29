@@ -81,7 +81,7 @@
 
     const-string v1, ", Size:"
 
-    invoke-static {p1, p0, v0, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -158,7 +158,7 @@
     const/4 v5, 0x2
 
     .line 7
-    invoke-static {v0, v3, v5, v4}, LA/A2;->c(IIII)I
+    invoke-static {v0, v3, v5, v4}, LQ1/w;->a(IIII)I
 
     move-result v0
 
@@ -694,7 +694,7 @@
 
     const/4 v4, 0x1
 
-    invoke-static {v0, v2, v3, v4}, LA/A2;->c(IIII)I
+    invoke-static {v0, v2, v3, v4}, LQ1/w;->a(IIII)I
 
     move-result v2
 

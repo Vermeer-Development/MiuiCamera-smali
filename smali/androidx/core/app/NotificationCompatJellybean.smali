@@ -271,45 +271,43 @@
     goto :goto_0
 
     :cond_0
-    new-instance v0, Landroidx/core/app/RemoteInput;
+    new-instance v1, Landroidx/core/app/RemoteInput;
 
-    const-string/jumbo v1, "resultKey"
+    const-string/jumbo v0, "resultKey"
 
-    invoke-virtual {p0, v1}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    const-string v1, "label"
+    const-string v0, "label"
 
-    invoke-virtual {p0, v1}, Landroid/os/Bundle;->getCharSequence(Ljava/lang/String;)Ljava/lang/CharSequence;
+    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getCharSequence(Ljava/lang/String;)Ljava/lang/CharSequence;
 
     move-result-object v3
 
-    const-string v1, "choices"
+    const-string v0, "choices"
 
-    invoke-virtual {p0, v1}, Landroid/os/Bundle;->getCharSequenceArray(Ljava/lang/String;)[Ljava/lang/CharSequence;
+    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getCharSequenceArray(Ljava/lang/String;)[Ljava/lang/CharSequence;
 
     move-result-object v4
 
-    const-string v1, "allowFreeFormInput"
+    const-string v0, "allowFreeFormInput"
 
-    invoke-virtual {p0, v1}, Landroid/os/Bundle;->getBoolean(Ljava/lang/String;)Z
+    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getBoolean(Ljava/lang/String;)Z
 
     move-result v5
 
-    const-string v1, "extras"
+    const-string v0, "extras"
 
-    invoke-virtual {p0, v1}, Landroid/os/Bundle;->getBundle(Ljava/lang/String;)Landroid/os/Bundle;
+    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getBundle(Ljava/lang/String;)Landroid/os/Bundle;
 
     move-result-object v7
 
     const/4 v6, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v8}, Landroidx/core/app/RemoteInput;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;[Ljava/lang/CharSequence;ZILandroid/os/Bundle;Ljava/util/Set;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method private static fromBundleArray([Landroid/os/Bundle;)[Landroidx/core/app/RemoteInput;
@@ -522,27 +520,27 @@
     :cond_0
     move v10, v2
 
-    new-instance v1, Landroidx/core/app/NotificationCompat$Action;
+    new-instance v3, Landroidx/core/app/NotificationCompat$Action;
 
-    const-string v2, "icon"
+    const-string v1, "icon"
 
-    invoke-virtual {p0, v2}, Landroid/os/Bundle;->getInt(Ljava/lang/String;)I
+    invoke-virtual {p0, v1}, Landroid/os/Bundle;->getInt(Ljava/lang/String;)I
 
     move-result v4
 
-    const-string/jumbo v2, "title"
+    const-string/jumbo v1, "title"
 
-    invoke-virtual {p0, v2}, Landroid/os/Bundle;->getCharSequence(Ljava/lang/String;)Ljava/lang/CharSequence;
+    invoke-virtual {p0, v1}, Landroid/os/Bundle;->getCharSequence(Ljava/lang/String;)Ljava/lang/CharSequence;
 
     move-result-object v5
 
-    const-string v2, "actionIntent"
+    const-string v1, "actionIntent"
 
-    invoke-virtual {p0, v2}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
+    invoke-virtual {p0, v1}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
 
-    move-result-object v2
+    move-result-object v1
 
-    move-object v6, v2
+    move-object v6, v1
 
     check-cast v6, Landroid/app/PendingIntent;
 
@@ -586,11 +584,9 @@
 
     const/4 v14, 0x0
 
-    move-object v3, v1
-
     invoke-direct/range {v3 .. v14}, Landroidx/core/app/NotificationCompat$Action;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;Landroid/os/Bundle;[Landroidx/core/app/RemoteInput;[Landroidx/core/app/RemoteInput;ZIZZZ)V
 
-    return-object v1
+    return-object v3
 .end method
 
 .method private static getActionObjectsLocked(Landroid/app/Notification;)[Ljava/lang/Object;
@@ -957,15 +953,13 @@
 .end method
 
 .method public static readAction(ILjava/lang/CharSequence;Landroid/app/PendingIntent;Landroid/os/Bundle;)Landroidx/core/app/NotificationCompat$Action;
-    .locals 13
+    .locals 12
 
-    move-object/from16 v4, p3
-
-    if-eqz v4, :cond_0
+    if-eqz p3, :cond_0
 
     const-string v0, "android.support.remoteInputs"
 
-    invoke-static {v4, v0}, Landroidx/core/app/NotificationCompatJellybean;->getBundleArrayFromBundle(Landroid/os/Bundle;Ljava/lang/String;)[Landroid/os/Bundle;
+    invoke-static {p3, v0}, Landroidx/core/app/NotificationCompatJellybean;->getBundleArrayFromBundle(Landroid/os/Bundle;Ljava/lang/String;)[Landroid/os/Bundle;
 
     move-result-object v0
 
@@ -975,7 +969,7 @@
 
     const-string v1, "android.support.dataRemoteInputs"
 
-    invoke-static {v4, v1}, Landroidx/core/app/NotificationCompatJellybean;->getBundleArrayFromBundle(Landroid/os/Bundle;Ljava/lang/String;)[Landroid/os/Bundle;
+    invoke-static {p3, v1}, Landroidx/core/app/NotificationCompatJellybean;->getBundleArrayFromBundle(Landroid/os/Bundle;Ljava/lang/String;)[Landroid/os/Bundle;
 
     move-result-object v1
 
@@ -985,7 +979,7 @@
 
     const-string v2, "android.support.allowGeneratedReplies"
 
-    invoke-virtual {v4, v2}, Landroid/os/Bundle;->getBoolean(Ljava/lang/String;)Z
+    invoke-virtual {p3, v2}, Landroid/os/Bundle;->getBoolean(Ljava/lang/String;)Z
 
     move-result v2
 
@@ -993,23 +987,24 @@
 
     move-object v6, v1
 
+    :goto_0
     move v7, v2
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x0
 
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
     move-object v5, v0
 
     move-object v6, v5
 
-    move v7, v1
+    goto :goto_0
 
-    :goto_0
-    new-instance v12, Landroidx/core/app/NotificationCompat$Action;
+    :goto_1
+    new-instance v0, Landroidx/core/app/NotificationCompat$Action;
 
     const/4 v10, 0x0
 
@@ -1019,19 +1014,17 @@
 
     const/4 v9, 0x1
 
-    move-object v0, v12
-
     move v1, p0
 
     move-object v2, p1
 
     move-object v3, p2
 
-    move-object/from16 v4, p3
+    move-object v4, p3
 
     invoke-direct/range {v0 .. v11}, Landroidx/core/app/NotificationCompat$Action;-><init>(ILjava/lang/CharSequence;Landroid/app/PendingIntent;Landroid/os/Bundle;[Landroidx/core/app/RemoteInput;[Landroidx/core/app/RemoteInput;ZIZZZ)V
 
-    return-object v12
+    return-object v0
 .end method
 
 .method private static toBundle(Landroidx/core/app/RemoteInput;)Landroid/os/Bundle;

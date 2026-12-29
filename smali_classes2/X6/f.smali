@@ -1,44 +1,25 @@
-.class public final LX6/f;
-.super LT6/j;
+.class public abstract LX6/f;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # annotations
-.annotation system Ldalvik/annotation/Signature;
+.annotation system Ldalvik/annotation/MemberClasses;
     value = {
-        "LT6/j<",
-        "Ljava/lang/Object;",
-        ">;"
+        LX6/f$a;
     }
 .end annotation
 
 
 # instance fields
-.field public final a:Ljava/lang/NoClassDefFoundError;
+.field public a:LK6/r$b;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/NoClassDefFoundError;)V
+.method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, LT6/j;-><init>()V
-
-    iput-object p1, p0, LX6/f;->a:Ljava/lang/NoClassDefFoundError;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
-.end method
-
-
-# virtual methods
-.method public final e(LJ6/i;LT6/g;)Ljava/lang/Object;
-    .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    iget-object p0, p0, LX6/f;->a:Ljava/lang/NoClassDefFoundError;
-
-    throw p0
 .end method

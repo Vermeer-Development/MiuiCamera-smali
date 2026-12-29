@@ -1,74 +1,137 @@
-.class public final LOd/a;
+.class public final synthetic LOd/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$OnPhotoRecordingListener;
-
-
-# annotations
-.annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LOd/c;->animatedCoverEncoder(LOd/f;LOd/e;)V
-.end annotation
-
-.annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x19
-    name = null
-.end annotation
+.implements LCf/a;
 
 
 # instance fields
-.field public final synthetic a:LOd/e;
+.field public final synthetic a:I
 
-.field public final synthetic b:LOd/f;
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(LOd/e;LOd/f;)V
+.method public synthetic constructor <init>(Ljava/lang/Object;I)V
     .locals 0
 
+    iput p2, p0, LOd/a;->a:I
+
+    iput-object p1, p0, LOd/a;->b:Ljava/lang/Object;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LOd/a;->a:LOd/e;
-
-    iput-object p2, p0, LOd/a;->b:LOd/f;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onRecordSuccess(Landroid/graphics/Bitmap;Ljava/lang/String;)V
-    .locals 3
+.method public final invoke()Ljava/lang/Object;
+    .locals 1
 
-    const-string v0, "tag"
+    iget v0, p0, LOd/a;->a:I
 
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    packed-switch v0, :pswitch_data_0
 
-    iget-object p2, p0, LOd/a;->a:LOd/e;
+    iget-object p0, p0, LOd/a;->b:Ljava/lang/Object;
 
-    if-nez p1, :cond_0
+    check-cast p0, Ljava/lang/Iterable;
 
-    const-string p0, "PhotoRecordHelper   Bitmap is null"
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    invoke-interface {p2, p0}, LOd/e;->onError(Ljava/lang/String;)V
+    move-result-object p0
 
-    return-void
+    return-object p0
+
+    :pswitch_0
+    iget-object p0, p0, LOd/a;->b:Ljava/lang/Object;
+
+    check-cast p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->g:Z
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    iget-object p0, p0, LOd/a;->b:LOd/f;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ge()Lcom/android/camera/fragment/mode/more/ModeAdapter;
 
-    sget-object v0, Landroid/graphics/Bitmap$CompressFormat;->PNG:Landroid/graphics/Bitmap$CompressFormat;
+    move-result-object v0
 
-    const/4 v1, 0x2
+    invoke-virtual {v0}, Lcom/android/camera/fragment/mode/more/ModeAdapter;->f()Z
 
-    const/4 v2, 0x0
+    move-result v0
 
-    iget-object p0, p0, LOd/f;->d:Ljava/lang/String;
+    if-nez v0, :cond_1
 
-    invoke-static {p1, p0, v2, v0, v1}, Ljc/e;->l(Landroid/graphics/Bitmap;Ljava/lang/String;ILandroid/graphics/Bitmap$CompressFormat;I)Z
+    goto :goto_0
 
-    invoke-interface {p2, p0}, LOd/e;->a(Ljava/lang/String;)V
+    :cond_1
+    iget-object p0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->j:Lcom/android/camera/ui/ConfirmBar;
 
-    return-void
+    if-eqz p0, :cond_3
+
+    invoke-virtual {p0}, Lcom/android/camera/ui/ConfirmBar;->getExitDialog()Lmiuix/appcompat/app/AlertDialog;
+
+    move-result-object p0
+
+    if-nez p0, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    :goto_0
+    const/4 p0, 0x0
+
+    goto :goto_2
+
+    :cond_3
+    :goto_1
+    const/4 p0, 0x1
+
+    :goto_2
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_1
+    iget-object p0, p0, LOd/a;->b:Ljava/lang/Object;
+
+    check-cast p0, Landroidx/appfunctions/internal/PlatformAppFunctionManagerApi;
+
+    invoke-static {p0}, Landroidx/appfunctions/internal/PlatformAppFunctionManagerApi;->a(Landroidx/appfunctions/internal/PlatformAppFunctionManagerApi;)Landroid/app/appfunctions/AppFunctionManager;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_2
+    iget-object p0, p0, LOd/a;->b:Ljava/lang/Object;
+
+    check-cast p0, Lcom/faceunity/core/entity/FUAnimationBundleData;
+
+    invoke-virtual {p0}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v0, "playAnimation  animation:"
+
+    invoke-static {v0, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

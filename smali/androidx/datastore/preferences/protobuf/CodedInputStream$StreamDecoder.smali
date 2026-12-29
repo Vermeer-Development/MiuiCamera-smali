@@ -266,9 +266,9 @@
 
     move-result-object p0
 
-    move-object v0, p0
+    check-cast p0, [B
 
-    check-cast v0, [B
+    return-object p0
 
     :cond_0
     return-object v0
@@ -585,14 +585,13 @@
 
     iput v0, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$StreamDecoder;->bufferSize:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
 
     iput v0, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$StreamDecoder;->bufferSizeAfterLimit:I
 
-    :goto_0
     return-void
 .end method
 
@@ -876,12 +875,11 @@
 
     invoke-direct {p0}, Landroidx/datastore/preferences/protobuf/CodedInputStream$StreamDecoder;->skipRawVarintFastPath()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Landroidx/datastore/preferences/protobuf/CodedInputStream$StreamDecoder;->skipRawVarintSlowPath()V
 
-    :goto_0
     return-void
 .end method
 
@@ -1096,14 +1094,13 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_5
     invoke-direct {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedInputStream$StreamDecoder;->tryRefillBuffer(I)Z
 
     move-result p0
 
-    :goto_0
     return p0
 
     :cond_6
@@ -1149,7 +1146,7 @@
 
     const-string v1, " bytes were already available in buffer"
 
-    invoke-static {v0, p1, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1255,13 +1252,12 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public popLimit(I)V
@@ -1346,12 +1342,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3225,11 +3220,10 @@
 
     iput v1, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$StreamDecoder;->pos:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedInputStream$StreamDecoder;->skipRawBytesSlowPath(I)V
 
-    :goto_0
     return-void
 .end method

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lwc/b;
+.implements Lyc/b;
 
 
 # annotations
@@ -45,13 +45,13 @@
 
     const-string v2, "onBinderDied."
 
-    invoke-static {v1, v2, v0}, Lzc/a;->c(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, v2, v0}, LBc/a;->c(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     iget-object p0, p0, Lcom/xiaomi/continuity/channel/b$a;->a:Lcom/xiaomi/continuity/channel/b;
 
     iget-object v0, p0, Lcom/xiaomi/continuity/channel/b;->b:Landroid/os/Handler;
 
-    iget-object v1, p0, Lcom/xiaomi/continuity/channel/b;->d:LA/f2;
+    iget-object v1, p0, Lcom/xiaomi/continuity/channel/b;->d:LC/T0;
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 

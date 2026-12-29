@@ -214,7 +214,7 @@
 
     iput p1, p0, Lnet/majorkernelpanic/streaming/rtp/AbstractPacketizer$Statistics;->m:F
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget v0, p0, Lnet/majorkernelpanic/streaming/rtp/AbstractPacketizer$Statistics;->m:F
@@ -248,7 +248,6 @@
     iput v1, p0, Lnet/majorkernelpanic/streaming/rtp/AbstractPacketizer$Statistics;->q:F
 
     :cond_4
-    :goto_0
     return-void
 .end method
 

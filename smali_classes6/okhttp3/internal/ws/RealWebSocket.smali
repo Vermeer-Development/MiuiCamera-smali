@@ -45,7 +45,7 @@
         "()Lokhttp3/Request;",
         "queueSize",
         "()J",
-        "Lkf/A;",
+        "Lnf/x;",
         "cancel",
         "()V",
         "Lokhttp3/OkHttpClient;",
@@ -272,7 +272,7 @@
 
     sget-object v0, Lokhttp3/Protocol;->HTTP_1_1:Lokhttp3/Protocol;
 
-    invoke-static {v0}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v0}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v0
 
@@ -284,7 +284,7 @@
 .method public constructor <init>(Lokhttp3/internal/concurrent/TaskRunner;Lokhttp3/Request;Lokhttp3/WebSocketListener;Ljava/util/Random;JLokhttp3/internal/ws/WebSocketExtensions;J)V
     .locals 1
 
-    const-string/jumbo v0, "taskRunner"
+    const-string v0, "taskRunner"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -356,7 +356,7 @@
 
     invoke-virtual {p4, p3}, Ljava/util/Random;->nextBytes([B)V
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     const/4 p6, 0x3
 
@@ -443,13 +443,14 @@
 
     if-eqz p0, :cond_0
 
-    return v0
+    goto :goto_0
 
     :cond_0
     iget-object p0, p1, Lokhttp3/internal/ws/WebSocketExtensions;->clientMaxWindowBits:Ljava/lang/Integer;
 
     if-eqz p0, :cond_1
 
+    :goto_0
     return v0
 
     :cond_1
@@ -459,13 +460,13 @@
 
     if-eqz p0, :cond_3
 
-    new-instance p0, LFf/d;
+    new-instance p0, LIf/d;
 
     const/16 v2, 0xf
 
     const/16 v3, 0x8
 
-    invoke-direct {p0, v3, v2, v1}, LFf/b;-><init>(III)V
+    invoke-direct {p0, v3, v2, v1}, LIf/b;-><init>(III)V
 
     iget-object p1, p1, Lokhttp3/internal/ws/WebSocketExtensions;->serverMaxWindowBits:Ljava/lang/Integer;
 
@@ -475,17 +476,16 @@
 
     if-gt v3, p1, :cond_2
 
-    iget p0, p0, LFf/b;->b:I
+    iget p0, p0, LIf/b;->b:I
 
     if-gt p1, p0, :cond_2
 
-    goto :goto_0
+    return v1
 
     :cond_2
     return v0
 
     :cond_3
-    :goto_0
     return v1
 .end method
 
@@ -675,7 +675,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "timeUnit"
+    const-string v0, "timeUnit"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -746,7 +746,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v4, "websocket"
+    const-string v4, "websocket"
 
     invoke-virtual {v4, v0}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -1092,7 +1092,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v2, "websocket"
+    const-string v2, "websocket"
 
     const-string v3, "Upgrade"
 
@@ -1193,7 +1193,7 @@
 
     invoke-virtual {v1}, Lokhttp3/internal/concurrent/TaskQueue;->shutdown()V
 
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -1224,12 +1224,11 @@
     :goto_1
     if-nez v3, :cond_3
 
-    goto :goto_2
+    return-void
 
     :cond_3
     invoke-static {v3}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_2
     return-void
 
     :catchall_0
@@ -1237,28 +1236,28 @@
 
     if-nez v0, :cond_4
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_4
     invoke-static {v0}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_3
+    :goto_2
     if-nez v2, :cond_5
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_5
     invoke-static {v2}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_4
+    :goto_3
     if-nez v3, :cond_6
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_6
     invoke-static {v3}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_5
+    :goto_4
     throw p0
 
     :catchall_1
@@ -1278,7 +1277,7 @@
 .end method
 
 .method public final initReaderAndWriter(Ljava/lang/String;Lokhttp3/internal/ws/RealWebSocket$Streams;)V
-    .locals 10
+    .locals 9
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -1289,7 +1288,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "streams"
+    const-string v0, "streams"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1304,7 +1303,7 @@
 
     iput-object p2, p0, Lokhttp3/internal/ws/RealWebSocket;->streams:Lokhttp3/internal/ws/RealWebSocket$Streams;
 
-    new-instance v9, Lokhttp3/internal/ws/WebSocketWriter;
+    new-instance v1, Lokhttp3/internal/ws/WebSocketWriter;
 
     invoke-virtual {p2}, Lokhttp3/internal/ws/RealWebSocket$Streams;->getClient()Z
 
@@ -1320,19 +1319,17 @@
 
     invoke-virtual {p2}, Lokhttp3/internal/ws/RealWebSocket$Streams;->getClient()Z
 
-    move-result v1
+    move-result v6
 
-    invoke-virtual {v0, v1}, Lokhttp3/internal/ws/WebSocketExtensions;->noContextTakeover(Z)Z
+    invoke-virtual {v0, v6}, Lokhttp3/internal/ws/WebSocketExtensions;->noContextTakeover(Z)Z
 
     move-result v6
 
     iget-wide v7, p0, Lokhttp3/internal/ws/RealWebSocket;->minimumDeflateSize:J
 
-    move-object v1, v9
-
     invoke-direct/range {v1 .. v8}, Lokhttp3/internal/ws/WebSocketWriter;-><init>(ZLokio/BufferedSink;Ljava/util/Random;ZZJ)V
 
-    iput-object v9, p0, Lokhttp3/internal/ws/RealWebSocket;->writer:Lokhttp3/internal/ws/WebSocketWriter;
+    iput-object v1, p0, Lokhttp3/internal/ws/RealWebSocket;->writer:Lokhttp3/internal/ws/WebSocketWriter;
 
     new-instance v1, Lokhttp3/internal/ws/RealWebSocket$WriterTask;
 
@@ -1341,6 +1338,8 @@
     iput-object v1, p0, Lokhttp3/internal/ws/RealWebSocket;->writerTask:Lokhttp3/internal/concurrent/Task;
 
     iget-wide v1, p0, Lokhttp3/internal/ws/RealWebSocket;->pingIntervalMillis:J
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
     const-wide/16 v3, 0x0
 
@@ -1348,6 +1347,7 @@
 
     if-eqz v3, :cond_0
 
+    :try_start_1
     sget-object v3, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
     invoke-virtual {v3, v1, v2}, Ljava/util/concurrent/TimeUnit;->toNanos(J)J
@@ -1367,34 +1367,47 @@
     invoke-direct {v4, p1, p0, v1, v2}, Lokhttp3/internal/ws/RealWebSocket$initReaderAndWriter$lambda-3$$inlined$schedule$1;-><init>(Ljava/lang/String;Lokhttp3/internal/ws/RealWebSocket;J)V
 
     invoke-virtual {v3, v4, v1, v2}, Lokhttp3/internal/concurrent/TaskQueue;->schedule(Lokhttp3/internal/concurrent/Task;J)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
+
+    move-object v4, p0
 
     goto :goto_1
 
     :cond_0
     :goto_0
+    :try_start_2
     iget-object p1, p0, Lokhttp3/internal/ws/RealWebSocket;->messageAndCloseQueue:Ljava/util/ArrayDeque;
 
     invoke-interface {p1}, Ljava/util/Collection;->isEmpty()Z
 
     move-result p1
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
     if-nez p1, :cond_1
 
+    :try_start_3
     invoke-direct {p0}, Lokhttp3/internal/ws/RealWebSocket;->runWriter()V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     :cond_1
-    sget-object p1, Lkf/A;->a:Lkf/A;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    :try_start_4
+    sget-object p1, Lnf/x;->a:Lnf/x;
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
     monitor-exit p0
 
-    new-instance p1, Lokhttp3/internal/ws/WebSocketReader;
+    new-instance v1, Lokhttp3/internal/ws/WebSocketReader;
 
     invoke-virtual {p2}, Lokhttp3/internal/ws/RealWebSocket$Streams;->getClient()Z
 
@@ -1408,26 +1421,31 @@
 
     invoke-virtual {p2}, Lokhttp3/internal/ws/RealWebSocket$Streams;->getClient()Z
 
-    move-result p2
+    move-result p1
 
-    xor-int/lit8 p2, p2, 0x1
+    xor-int/lit8 p1, p1, 0x1
 
-    invoke-virtual {v0, p2}, Lokhttp3/internal/ws/WebSocketExtensions;->noContextTakeover(Z)Z
+    invoke-virtual {v0, p1}, Lokhttp3/internal/ws/WebSocketExtensions;->noContextTakeover(Z)Z
 
     move-result v6
-
-    move-object v1, p1
 
     move-object v4, p0
 
     invoke-direct/range {v1 .. v6}, Lokhttp3/internal/ws/WebSocketReader;-><init>(ZLokio/BufferedSource;Lokhttp3/internal/ws/WebSocketReader$FrameCallback;ZZ)V
 
-    iput-object p1, p0, Lokhttp3/internal/ws/RealWebSocket;->reader:Lokhttp3/internal/ws/WebSocketReader;
+    iput-object v1, v4, Lokhttp3/internal/ws/RealWebSocket;->reader:Lokhttp3/internal/ws/WebSocketReader;
 
     return-void
 
+    :catchall_1
+    move-exception v0
+
+    move-object v4, p0
+
+    move-object p1, v0
+
     :goto_1
-    monitor-exit p0
+    monitor-exit v4
 
     throw p1
 .end method
@@ -1518,7 +1536,7 @@
     :catchall_0
     move-exception p1
 
-    goto :goto_9
+    goto :goto_8
 
     :cond_0
     move-object v2, v1
@@ -1526,7 +1544,7 @@
     move-object v3, v2
 
     :goto_0
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1550,7 +1568,7 @@
     :catchall_1
     move-exception p0
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_1
     :goto_1
@@ -1572,39 +1590,38 @@
     :goto_3
     if-nez v3, :cond_4
 
-    goto :goto_4
+    return-void
 
     :cond_4
     invoke-static {v3}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_4
     return-void
 
-    :goto_5
+    :goto_4
     if-nez v1, :cond_5
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_5
     invoke-static {v1}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_6
+    :goto_5
     if-nez v2, :cond_6
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_6
     invoke-static {v2}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_7
+    :goto_6
     if-nez v3, :cond_7
 
-    goto :goto_8
+    goto :goto_7
 
     :cond_7
     invoke-static {v3}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_8
+    :goto_7
     throw p0
 
     :cond_8
@@ -1619,7 +1636,7 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    :goto_9
+    :goto_8
     monitor-exit p0
 
     throw p1
@@ -1642,7 +1659,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "text"
+    const-string v0, "text"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1868,9 +1885,12 @@
 
     if-ne p0, v1, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
+
+    :cond_0
+    return v0
 
     :catch_0
     move-exception v1
@@ -1879,8 +1899,6 @@
 
     invoke-virtual {p0, v1, v2}, Lokhttp3/internal/ws/RealWebSocket;->failWebSocket(Ljava/lang/Exception;Lokhttp3/Response;)V
 
-    :cond_0
-    :goto_0
     return v0
 .end method
 
@@ -1970,7 +1988,7 @@
 .method public send(Ljava/lang/String;)Z
     .locals 1
 
-    const-string/jumbo v0, "text"
+    const-string v0, "text"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2140,7 +2158,7 @@
     :catchall_0
     move-exception v0
 
-    goto/16 :goto_a
+    goto/16 :goto_9
 
     :cond_1
     move-object v5, v6
@@ -2216,7 +2234,7 @@
 
     :goto_1
     :try_start_2
-    sget-object v6, Lkf/A;->a:Lkf/A;
+    sget-object v6, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
@@ -2236,7 +2254,7 @@
     :catchall_1
     move-exception p0
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_5
     instance-of v2, v4, Lokhttp3/internal/ws/RealWebSocket$Message;
@@ -2341,12 +2359,11 @@
     :goto_4
     if-nez v9, :cond_a
 
-    goto :goto_5
+    return v3
 
     :cond_a
     invoke-static {v9}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_5
     return v3
 
     :cond_b
@@ -2359,34 +2376,34 @@
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_1
 
-    :goto_6
+    :goto_5
     if-nez v5, :cond_c
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_c
     invoke-static {v5}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_7
+    :goto_6
     if-nez v8, :cond_d
 
-    goto :goto_8
+    goto :goto_7
 
     :cond_d
     invoke-static {v8}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_8
+    :goto_7
     if-nez v9, :cond_e
 
-    goto :goto_9
+    goto :goto_8
 
     :cond_e
     invoke-static {v9}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_9
+    :goto_8
     throw p0
 
-    :goto_a
+    :goto_9
     monitor-exit p0
 
     throw v0
@@ -2435,7 +2452,7 @@
     :catchall_0
     move-exception v0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_2
     move v1, v2
@@ -2451,7 +2468,7 @@
 
     iput-boolean v4, p0, Lokhttp3/internal/ws/RealWebSocket;->awaitingPong:Z
 
-    sget-object v3, Lkf/A;->a:Lkf/A;
+    sget-object v3, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
@@ -2481,7 +2498,7 @@
 
     const-string v4, " successful ping/pongs)"
 
-    invoke-static {v2, v4, v1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v2, v4, v1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2499,17 +2516,16 @@
     :try_end_3
     .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception v0
 
     invoke-virtual {p0, v0, v3}, Lokhttp3/internal/ws/RealWebSocket;->failWebSocket(Ljava/lang/Exception;Lokhttp3/Response;)V
 
-    :goto_1
     return-void
 
-    :goto_2
+    :goto_1
     monitor-exit p0
 
     throw v0

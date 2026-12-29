@@ -54,13 +54,12 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    iget-object v0, p0, Landroidx/appcompat/widget/ThemedSpinnerAdapter$Helper;->mInflater:Landroid/view/LayoutInflater;
+    iget-object p0, p0, Landroidx/appcompat/widget/ThemedSpinnerAdapter$Helper;->mInflater:Landroid/view/LayoutInflater;
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public getDropDownViewTheme()Landroid/content/res/Resources$Theme;
@@ -74,7 +73,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/LayoutInflater;->getContext()Landroid/content/Context;
@@ -85,7 +84,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -102,7 +100,7 @@
 
     iput-object p1, p0, Landroidx/appcompat/widget/ThemedSpinnerAdapter$Helper;->mDropDownInflater:Landroid/view/LayoutInflater;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Landroidx/appcompat/widget/ThemedSpinnerAdapter$Helper;->mContext:Landroid/content/Context;
@@ -121,7 +119,7 @@
 
     iput-object p1, p0, Landroidx/appcompat/widget/ThemedSpinnerAdapter$Helper;->mDropDownInflater:Landroid/view/LayoutInflater;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     new-instance v0, Landroidx/appcompat/view/ContextThemeWrapper;
@@ -136,6 +134,5 @@
 
     iput-object p1, p0, Landroidx/appcompat/widget/ThemedSpinnerAdapter$Helper;->mDropDownInflater:Landroid/view/LayoutInflater;
 
-    :goto_0
     return-void
 .end method

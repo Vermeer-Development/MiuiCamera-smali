@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/top/FragmentTopMenu;->sf(IZZ)V
+    value = Lcom/android/camera/fragment/top/FragmentTopMenu;->uf(IZZ)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

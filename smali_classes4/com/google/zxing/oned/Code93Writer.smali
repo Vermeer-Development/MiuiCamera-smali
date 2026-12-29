@@ -482,7 +482,7 @@
 
     add-int/2addr v2, v5
 
-    invoke-static {p0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -527,7 +527,7 @@
 
     const-string v0, "Requested contents should be less than 80 digits long after converting to extended encoding, but got "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

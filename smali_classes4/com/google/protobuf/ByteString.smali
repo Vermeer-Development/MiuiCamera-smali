@@ -154,7 +154,7 @@
 
     check-cast p0, Lcom/google/protobuf/ByteString;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     ushr-int/lit8 v0, p1, 0x1
@@ -173,7 +173,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 
     :cond_1
@@ -183,7 +182,7 @@
 
     const-string v1, ") must be >= 1"
 
-    invoke-static {v0, p1, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -209,7 +208,7 @@
 
     const-string v0, "Index < 0: "
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -224,7 +223,7 @@
 
     const-string v2, ", "
 
-    invoke-static {p0, p1, v1, v2}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -263,7 +262,7 @@
 
     const-string v1, ", "
 
-    invoke-static {p0, p1, v0, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -278,7 +277,7 @@
 
     const-string v1, " >= "
 
-    invoke-static {p1, p2, v0, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -293,7 +292,7 @@
 
     const-string v0, " < 0"
 
-    invoke-static {p2, p0, v0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2, v0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -538,7 +537,7 @@
 
     const-string v2, " must only contain [0-9a-fA-F] but contained "
 
-    invoke-static {v1, p0, v2}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, p0, v2}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -629,7 +628,7 @@
 
     const-string v2, " of length "
 
-    invoke-static {v1, p0, v2}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, p0, v2}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -886,7 +885,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -907,11 +906,10 @@
 
     const-string v1, "..."
 
-    invoke-static {v0, p0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1160,12 +1158,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1220,12 +1217,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1306,7 +1302,9 @@
 
     if-eqz p0, :cond_0
 
-    const/4 v2, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v2
@@ -1386,7 +1384,7 @@
     const-string v4, " contents=\""
 
     .line 11
-    invoke-static {v2, v0, v3, v1, v4}, LA/N;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v0, v3, v1, v4}, LB2/m;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -1394,7 +1392,7 @@
     const-string v1, "\">"
 
     .line 13
-    invoke-static {v0, p0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1450,14 +1448,13 @@
 
     const-string p0, ""
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0, p1}, Lcom/google/protobuf/ByteString;->toStringInternal(Ljava/nio/charset/Charset;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

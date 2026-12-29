@@ -78,7 +78,7 @@
 
     iput-boolean v2, p0, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->forceCopy:Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-boolean p1, p0, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->forceCopy:Z
@@ -96,7 +96,6 @@
     iput-boolean v2, p0, Lcom/google/common/collect/ImmutableCollection$ArrayBasedBuilder;->forceCopy:Z
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

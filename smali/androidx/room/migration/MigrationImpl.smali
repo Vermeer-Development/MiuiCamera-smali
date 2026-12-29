@@ -16,16 +16,16 @@
         "endVersion",
         "Lkotlin/Function1;",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
-        "Lkf/A;",
+        "Lnf/x;",
         "migrateCallback",
         "<init>",
-        "(IILzf/l;)V",
+        "(IILCf/l;)V",
         "db",
         "migrate",
         "(Landroidx/sqlite/db/SupportSQLiteDatabase;)V",
-        "Lzf/l;",
+        "LCf/l;",
         "getMigrateCallback",
-        "()Lzf/l;",
+        "()LCf/l;",
         "room-ktx_release"
     }
     k = 0x1
@@ -39,12 +39,12 @@
 
 
 # instance fields
-.field private final migrateCallback:Lzf/l;
+.field private final migrateCallback:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroidx/sqlite/db/SupportSQLiteDatabase;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -52,41 +52,41 @@
 
 
 # direct methods
-.method public constructor <init>(IILzf/l;)V
+.method public constructor <init>(IILCf/l;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(II",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/sqlite/db/SupportSQLiteDatabase;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
     invoke-direct {p0, p1, p2}, Landroidx/room/migration/Migration;-><init>(II)V
 
-    iput-object p3, p0, Landroidx/room/migration/MigrationImpl;->migrateCallback:Lzf/l;
+    iput-object p3, p0, Landroidx/room/migration/MigrationImpl;->migrateCallback:LCf/l;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final getMigrateCallback()Lzf/l;
+.method public final getMigrateCallback()LCf/l;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lzf/l<",
+            "LCf/l<",
             "Landroidx/sqlite/db/SupportSQLiteDatabase;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/room/migration/MigrationImpl;->migrateCallback:Lzf/l;
+    iget-object p0, p0, Landroidx/room/migration/MigrationImpl;->migrateCallback:LCf/l;
 
     return-object p0
 .end method
@@ -94,9 +94,9 @@
 .method public migrate(Landroidx/sqlite/db/SupportSQLiteDatabase;)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/room/migration/MigrationImpl;->migrateCallback:Lzf/l;
+    iget-object p0, p0, Landroidx/room/migration/MigrationImpl;->migrateCallback:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

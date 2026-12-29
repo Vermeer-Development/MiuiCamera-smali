@@ -35,9 +35,6 @@
         id = 0x2
         type = "android.os.IBinder"
     .end annotation
-
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
 .end field
 
 .field private final zzc:Z
@@ -79,9 +76,6 @@
     .param p2    # Landroid/os/IBinder;
         .annotation build Lcom/google/android/gms/common/internal/safeparcel/SafeParcelable$Param;
             id = 0x2
-        .end annotation
-
-        .annotation runtime Ljavax/annotation/Nullable;
         .end annotation
     .end param
     .param p3    # Z
@@ -174,10 +168,6 @@
 
 .method public constructor <init>(Ljava/lang/String;Lcom/google/android/gms/common/zzj;ZZ)V
     .locals 0
-    .param p2    # Lcom/google/android/gms/common/zzj;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
 
     .line 1
     invoke-direct {p0}, Lcom/google/android/gms/common/internal/safeparcel/AbstractSafeParcelable;-><init>()V

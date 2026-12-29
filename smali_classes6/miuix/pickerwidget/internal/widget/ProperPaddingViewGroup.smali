@@ -46,19 +46,19 @@
     iput v2, p0, Lmiuix/pickerwidget/internal/widget/ProperPaddingViewGroup;->a:F
 
     :try_start_0
-    sget-object v2, Lzi/j;->ProperPaddingViewGroup:[I
+    sget-object v2, LDi/j;->ProperPaddingViewGroup:[I
 
     invoke-virtual {p1, p2, v2}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object v1
 
-    sget p1, Lzi/j;->ProperPaddingViewGroup_horizontalPadding:I
+    sget p1, LDi/j;->ProperPaddingViewGroup_horizontalPadding:I
 
     invoke-virtual {v1, p1, v0}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result p1
 
-    sget p2, Lzi/j;->ProperPaddingViewGroup_horizontalPaddingStart:I
+    sget p2, LDi/j;->ProperPaddingViewGroup_horizontalPaddingStart:I
 
     invoke-virtual {v1, p2, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
@@ -66,7 +66,7 @@
 
     iput p2, p0, Lmiuix/pickerwidget/internal/widget/ProperPaddingViewGroup;->b:I
 
-    sget p2, Lzi/j;->ProperPaddingViewGroup_horizontalPaddingEnd:I
+    sget p2, LDi/j;->ProperPaddingViewGroup_horizontalPaddingEnd:I
 
     invoke-virtual {v1, p2, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
@@ -74,13 +74,13 @@
 
     iput p1, p0, Lmiuix/pickerwidget/internal/widget/ProperPaddingViewGroup;->c:I
 
-    sget p1, Lzi/j;->ProperPaddingViewGroup_smallHorizontalPadding:I
+    sget p1, LDi/j;->ProperPaddingViewGroup_smallHorizontalPadding:I
 
     invoke-virtual {v1, p1, v0}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result p1
 
-    sget p2, Lzi/j;->ProperPaddingViewGroup_smallHorizontalPaddingStart:I
+    sget p2, LDi/j;->ProperPaddingViewGroup_smallHorizontalPaddingStart:I
 
     invoke-virtual {v1, p2, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
@@ -88,7 +88,7 @@
 
     iput p2, p0, Lmiuix/pickerwidget/internal/widget/ProperPaddingViewGroup;->d:I
 
-    sget p2, Lzi/j;->ProperPaddingViewGroup_smallHorizontalPaddingEnd:I
+    sget p2, LDi/j;->ProperPaddingViewGroup_smallHorizontalPaddingEnd:I
 
     invoke-virtual {v1, p2, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 

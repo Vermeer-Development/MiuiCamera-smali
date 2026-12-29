@@ -120,7 +120,7 @@
 .end method
 
 .method private init()V
-    .locals 10
+    .locals 9
 
     new-instance v0, Landroid/graphics/Path;
 
@@ -154,7 +154,7 @@
 
     move-result v0
 
-    new-instance v9, Landroid/graphics/LinearGradient;
+    new-instance v1, Landroid/graphics/LinearGradient;
 
     int-to-float v5, v0
 
@@ -178,11 +178,9 @@
 
     const/4 v4, 0x0
 
-    move-object v1, v9
-
     invoke-direct/range {v1 .. v8}, Landroid/graphics/LinearGradient;-><init>(FFFFIILandroid/graphics/Shader$TileMode;)V
 
-    iput-object v9, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/ScaleZoomMaskCoverView;->mLinearGradient:Landroid/graphics/LinearGradient;
+    iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/ScaleZoomMaskCoverView;->mLinearGradient:Landroid/graphics/LinearGradient;
 
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
@@ -260,24 +258,23 @@
 
     invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/ScaleZoomMaskCoverView;->mPaint:Landroid/graphics/Paint;
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f0609fb
 
-    invoke-virtual {p1, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v1, v0}, La0/d;->a(IZ)I
 
     move-result p1
 
     invoke-virtual {p0, p1}, Landroid/graphics/Paint;->setColor(I)V
 
-    :goto_0
     return-void
 .end method
 

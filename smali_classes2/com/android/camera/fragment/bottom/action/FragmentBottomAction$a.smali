@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->gd(Landroid/view/View;)V
+    value = Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->hd(Landroid/view/View;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -40,9 +40,9 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$a;->b:Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
 
-    iget-object v0, v0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->f:LV1/M;
+    iget-object v0, v0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->f:LX1/J;
 
-    iget v0, v0, LV1/M;->d:I
+    iget v0, v0, LX1/J;->d:I
 
     const/16 v1, 0xc1
 
@@ -50,7 +50,7 @@
 
     iget p0, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$a;->a:I
 
-    invoke-static {p0, p1}, LV1/M;->g(ILandroid/view/View;)V
+    invoke-static {p0, p1}, LX1/J;->g(ILandroid/view/View;)V
 
     invoke-static {p1}, Landroidx/core/view/ViewCompat;->animate(Landroid/view/View;)Landroidx/core/view/ViewPropertyAnimatorCompat;
 

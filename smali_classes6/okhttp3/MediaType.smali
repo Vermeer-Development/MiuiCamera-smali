@@ -237,18 +237,21 @@
 
     if-nez p0, :cond_0
 
-    return-object p1
+    goto :goto_0
 
     .line 3
     :cond_0
     :try_start_0
     invoke-static {p0}, Ljava/nio/charset/Charset;->forName(Ljava/lang/String;)Ljava/nio/charset/Charset;
 
-    move-result-object p1
+    move-result-object p0
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
+    return-object p0
+
     :catch_0
+    :goto_0
     return-object p1
 .end method
 
@@ -273,12 +276,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -311,7 +313,7 @@
 
     const/4 v2, 0x0
 
-    invoke-static {v2, v0, v1}, LA/O2;->n(III)I
+    invoke-static {v2, v0, v1}, Llc/c;->n(III)I
 
     move-result v0
 
@@ -326,7 +328,7 @@
 
     const/4 v4, 0x1
 
-    invoke-static {v3, p1, v4}, LQg/l;->B(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v3, p1, v4}, LTg/l;->q(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v3
 

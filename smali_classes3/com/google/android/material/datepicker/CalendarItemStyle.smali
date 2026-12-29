@@ -170,13 +170,11 @@
 
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
-    new-instance p0, Lcom/google/android/material/datepicker/CalendarItemStyle;
-
-    move-object v5, p0
+    new-instance v5, Lcom/google/android/material/datepicker/CalendarItemStyle;
 
     invoke-direct/range {v5 .. v11}, Lcom/google/android/material/datepicker/CalendarItemStyle;-><init>(Landroid/content/res/ColorStateList;Landroid/content/res/ColorStateList;Landroid/content/res/ColorStateList;ILcom/google/android/material/shape/ShapeAppearanceModel;Landroid/graphics/Rect;)V
 
-    return-object p0
+    return-object v5
 .end method
 
 
@@ -317,7 +315,7 @@
     invoke-direct {v3, p2, v0, v1}, Landroid/graphics/drawable/RippleDrawable;-><init>(Landroid/content/res/ColorStateList;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
     .line 11
-    new-instance p2, Landroid/graphics/drawable/InsetDrawable;
+    new-instance v2, Landroid/graphics/drawable/InsetDrawable;
 
     iget-object p0, p0, Lcom/google/android/material/datepicker/CalendarItemStyle;->insets:Landroid/graphics/Rect;
 
@@ -329,11 +327,9 @@
 
     iget v7, p0, Landroid/graphics/Rect;->bottom:I
 
-    move-object v2, p2
-
     invoke-direct/range {v2 .. v7}, Landroid/graphics/drawable/InsetDrawable;-><init>(Landroid/graphics/drawable/Drawable;IIII)V
 
-    invoke-static {p1, p2}, Landroidx/core/view/ViewCompat;->setBackground(Landroid/view/View;Landroid/graphics/drawable/Drawable;)V
+    invoke-static {p1, v2}, Landroidx/core/view/ViewCompat;->setBackground(Landroid/view/View;Landroid/graphics/drawable/Drawable;)V
 
     return-void
 .end method

@@ -39,7 +39,7 @@
 
     iget-object p0, p0, Lmiuix/appcompat/widget/Spinner$g$b;->a:Lmiuix/appcompat/widget/Spinner$g;
 
-    iget-object p0, p0, Lmiuix/appcompat/widget/Spinner$g;->m0:Lmiuix/appcompat/widget/Spinner;
+    iget-object p0, p0, Lmiuix/appcompat/widget/Spinner$g;->l0:Lmiuix/appcompat/widget/Spinner;
 
     sget-object v0, Lmiuix/appcompat/widget/Spinner;->k:Ljava/lang/reflect/Field;
 

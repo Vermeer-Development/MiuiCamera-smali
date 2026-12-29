@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LZ5/a$i;
+.implements Lb6/a$i;
 
 
 # annotations
@@ -34,32 +34,32 @@
 
 
 # virtual methods
-.method public final onCaptureProgress(LZ5/W0;Landroid/hardware/camera2/CaptureResult;)V
+.method public final onCaptureProgress(Lb6/W0;Landroid/hardware/camera2/CaptureResult;)V
     .locals 1
 
-    sget-boolean p1, LG7/c;->j:Z
+    sget-boolean p1, LI7/d;->j:Z
 
     if-eqz p1, :cond_0
 
     iget-object p0, p0, Lcom/android/camera/module/AmbilightModule$b;->a:Lcom/android/camera/module/AmbilightModule;
 
-    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p1}, Ls3/j;->getCapabilities()LZ5/d;
+    invoke-interface {p1}, Lu3/k;->getCapabilities()Lb6/c;
 
     move-result-object p1
 
-    invoke-static {p1}, LZ5/e;->s1(LZ5/d;)Z
+    invoke-static {p1}, Lb6/d;->r1(Lb6/c;)Z
 
     move-result p1
 
     if-eqz p1, :cond_0
 
-    sget-object p1, Ln6/J;->p1:Ln6/K;
+    sget-object p1, Lp6/J;->p1:Lp6/K;
 
     const v0, 0xbabe
 
-    invoke-static {p2, p1, v0}, Ln6/L;->j(Landroid/hardware/camera2/CaptureResult;Ln6/K;I)Ljava/lang/Object;
+    invoke-static {p2, p1, v0}, Lp6/L;->j(Landroid/hardware/camera2/CaptureResult;Lp6/K;I)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -101,10 +101,10 @@
     return-void
 .end method
 
-.method public final onCaptureStart(Laa/o;LZ5/O;)Laa/o;
+.method public final onCaptureStart(Lca/n;Lb6/M;)Lca/n;
     .locals 1
 
-    iget-object p0, p2, LZ5/O;->b:Landroid/util/Size;
+    iget-object p0, p2, Lb6/M;->b:Landroid/util/Size;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -138,13 +138,13 @@
 
     iget-object p0, p0, Lcom/android/camera/module/AmbilightModule$b;->a:Lcom/android/camera/module/AmbilightModule;
 
-    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->ic(Lcom/android/camera/module/AmbilightModule;)Landroid/hardware/camera2/CaptureResult;
+    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->mc(Lcom/android/camera/module/AmbilightModule;)Landroid/hardware/camera2/CaptureResult;
 
     move-result-object p1
 
     if-nez p1, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->vd(Lcom/android/camera/module/AmbilightModule;)[B
+    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->id(Lcom/android/camera/module/AmbilightModule;)[B
 
     move-result-object p1
 
@@ -154,13 +154,13 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p0, p2}, Lcom/android/camera/module/AmbilightModule;->sf(Lcom/android/camera/module/AmbilightModule;Landroid/hardware/camera2/CaptureResult;)V
+    invoke-static {p0, p2}, Lcom/android/camera/module/AmbilightModule;->uf(Lcom/android/camera/module/AmbilightModule;Landroid/hardware/camera2/CaptureResult;)V
 
     iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
     const/16 p2, 0x66
 
-    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->vd(Lcom/android/camera/module/AmbilightModule;)[B
+    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->id(Lcom/android/camera/module/AmbilightModule;)[B
 
     move-result-object p0
 
@@ -179,13 +179,13 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p1}, Lr6/a;->a(Landroid/media/Image;)[B
+    invoke-static {p1}, Lt6/a;->a(Landroid/media/Image;)[B
 
     move-result-object v0
 
     iget-object p0, p0, Lcom/android/camera/module/AmbilightModule$b;->a:Lcom/android/camera/module/AmbilightModule;
 
-    invoke-static {p0, v0}, Lcom/android/camera/module/AmbilightModule;->Df(Lcom/android/camera/module/AmbilightModule;[B)V
+    invoke-static {p0, v0}, Lcom/android/camera/module/AmbilightModule;->Ef(Lcom/android/camera/module/AmbilightModule;[B)V
 
     invoke-virtual {p1}, Landroid/media/Image;->close()V
 
@@ -195,13 +195,13 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p0, p2}, Lcom/android/camera/module/AmbilightModule;->sf(Lcom/android/camera/module/AmbilightModule;Landroid/hardware/camera2/CaptureResult;)V
+    invoke-static {p0, p2}, Lcom/android/camera/module/AmbilightModule;->uf(Lcom/android/camera/module/AmbilightModule;Landroid/hardware/camera2/CaptureResult;)V
 
     iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
     const/16 p2, 0x66
 
-    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->vd(Lcom/android/camera/module/AmbilightModule;)[B
+    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->id(Lcom/android/camera/module/AmbilightModule;)[B
 
     move-result-object p0
 

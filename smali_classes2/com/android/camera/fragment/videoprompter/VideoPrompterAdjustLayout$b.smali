@@ -71,11 +71,11 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout$b;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
 
-    iget-object p2, p0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->j:LE2/b;
+    iget-object p2, p0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->j:LG2/b;
 
     if-eqz p2, :cond_0
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result p2
 
@@ -85,27 +85,27 @@
 
     if-gez p1, :cond_0
 
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->j:LE2/b;
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->j:LG2/b;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance v0, LA/y;
+    new-instance v0, LC3/a1;
 
-    iget-boolean p1, p1, LE2/b;->a:Z
+    iget-boolean p1, p1, LG2/b;->a:Z
 
-    const/4 v1, 0x5
+    const/4 v1, 0x2
 
-    invoke-direct {v0, p1, v1}, LA/y;-><init>(ZI)V
+    invoke-direct {v0, p1, v1}, LC3/a1;-><init>(ZI)V
 
     invoke-virtual {p2, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     const/4 p1, 0x0
 
-    iput-object p1, p0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->j:LE2/b;
+    iput-object p1, p0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->j:LG2/b;
 
     :cond_0
     return-void

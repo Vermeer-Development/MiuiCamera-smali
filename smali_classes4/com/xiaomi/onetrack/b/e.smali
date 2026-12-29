@@ -72,7 +72,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 3
     :cond_0
@@ -122,16 +122,8 @@
 
     invoke-virtual {v2, v1}, Lcom/xiaomi/onetrack/util/z;->a(Lorg/json/JSONObject;)V
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     .line 9
     :cond_1
-    :goto_0
     invoke-virtual {v0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object v0
@@ -170,10 +162,12 @@
     :try_end_0
     .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
+
+    :catch_0
+    move-exception p0
 
     .line 13
-    :goto_1
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "saveCommonCloudData: "
@@ -195,7 +189,7 @@
     invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
-    :goto_2
+    :goto_0
     return-void
 .end method
 
@@ -210,7 +204,7 @@
 
     invoke-static {}, Lcom/xiaomi/onetrack/b/e;->f()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string v0, "CommonConfigUpdater"
@@ -219,7 +213,6 @@
 
     invoke-static {v0, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -247,11 +240,6 @@
     sget-object v0, Lcom/xiaomi/onetrack/b/e;->f:Ljava/util/concurrent/ConcurrentHashMap;
 
     return-object v0
-
-    :catch_0
-    move-exception v0
-
-    goto :goto_1
 
     :cond_0
     invoke-static {}, Lcom/xiaomi/onetrack/util/ac;->i()Ljava/lang/String;
@@ -322,7 +310,9 @@
 
     goto :goto_0
 
-    :goto_1
+    :catch_0
+    move-exception v0
+
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "getLevelIntervalConfig: "
@@ -356,12 +346,12 @@
 
     move-result-object v0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_3
     sget-object v0, Lcom/xiaomi/onetrack/b/e;->f:Ljava/util/concurrent/ConcurrentHashMap;
 
-    :goto_2
+    :goto_1
     return-object v0
 .end method
 
@@ -455,7 +445,7 @@
 
     if-eqz v2, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
     new-instance v2, Ljava/util/HashMap;
@@ -621,7 +611,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-void
 
     :goto_2
     new-instance v2, Ljava/lang/StringBuilder;
@@ -672,7 +662,7 @@
 
     const/4 v3, 0x2
 
-    invoke-static {v2, v0, v1, v3}, LA/Q;->c(ILjava/util/HashMap;Ljava/lang/Integer;I)Ljava/lang/Integer;
+    invoke-static {v2, v0, v1, v3}, LA2/l;->g(ILjava/util/HashMap;Ljava/lang/Integer;I)Ljava/lang/Integer;
 
     move-result-object v1
 
@@ -680,7 +670,7 @@
 
     const/4 v3, 0x3
 
-    invoke-static {v2, v0, v1, v3}, LA/Q;->c(ILjava/util/HashMap;Ljava/lang/Integer;I)Ljava/lang/Integer;
+    invoke-static {v2, v0, v1, v3}, LA2/l;->g(ILjava/util/HashMap;Ljava/lang/Integer;I)Ljava/lang/Integer;
 
     move-result-object v1
 

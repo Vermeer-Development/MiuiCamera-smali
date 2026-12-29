@@ -3,38 +3,88 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroidx/lifecycle/LifecycleEventObserver;
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final synthetic a:Landroidx/core/view/MenuHostHelper;
+.field public final synthetic a:I
 
-.field public final synthetic b:Landroidx/core/view/MenuProvider;
+.field public final synthetic b:Landroid/view/View;
+
+.field public final synthetic c:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/core/view/MenuHostHelper;Landroidx/core/view/MenuProvider;)V
+.method public synthetic constructor <init>(Landroid/view/View;ILjava/lang/Object;)V
     .locals 0
 
+    iput p2, p0, Landroidx/core/view/p;->a:I
+
+    iput-object p3, p0, Landroidx/core/view/p;->c:Ljava/lang/Object;
+
+    iput-object p1, p0, Landroidx/core/view/p;->b:Landroid/view/View;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Landroidx/core/view/p;->a:Landroidx/core/view/MenuHostHelper;
-
-    iput-object p2, p0, Landroidx/core/view/p;->b:Landroidx/core/view/MenuProvider;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onStateChanged(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
-    .locals 1
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 2
 
-    iget-object v0, p0, Landroidx/core/view/p;->a:Landroidx/core/view/MenuHostHelper;
+    iget v0, p0, Landroidx/core/view/p;->a:I
 
-    iget-object p0, p0, Landroidx/core/view/p;->b:Landroidx/core/view/MenuProvider;
+    packed-switch v0, :pswitch_data_0
 
-    invoke-static {v0, p0, p1, p2}, Landroidx/core/view/MenuHostHelper;->b(Landroidx/core/view/MenuHostHelper;Landroidx/core/view/MenuProvider;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+    iget-object v0, p0, Landroidx/core/view/p;->c:Ljava/lang/Object;
+
+    check-cast v0, Lk5/i;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Float;
+
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    move-result p1
+
+    const/high16 v1, 0x437f0000    # 255.0f
+
+    mul-float/2addr p1, v1
+
+    float-to-int p1, p1
+
+    iget-object v0, v0, Lk5/i;->a:Lk5/r;
+
+    invoke-virtual {v0, p1}, Lj5/c;->e(I)V
+
+    iget-object p0, p0, Landroidx/core/view/p;->b:Landroid/view/View;
+
+    invoke-virtual {p0}, Landroid/view/View;->postInvalidate()V
 
     return-void
+
+    :pswitch_0
+    iget-object v0, p0, Landroidx/core/view/p;->c:Ljava/lang/Object;
+
+    check-cast v0, Landroidx/core/view/ViewPropertyAnimatorUpdateListener;
+
+    iget-object p0, p0, Landroidx/core/view/p;->b:Landroid/view/View;
+
+    invoke-static {v0, p0, p1}, Landroidx/core/view/ViewPropertyAnimatorCompat;->a(Landroidx/core/view/ViewPropertyAnimatorUpdateListener;Landroid/view/View;Landroid/animation/ValueAnimator;)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -50,7 +50,7 @@
 
     const/4 v1, 0x1
 
-    if-ne p1, v1, :cond_0
+    if-ne p1, v1, :cond_1
 
     iget p1, p0, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy$FallbackOptions;->numberOfLocations:I
 
@@ -58,25 +58,24 @@
 
     sub-int/2addr p1, p0
 
-    if-le p1, v1, :cond_1
+    if-le p1, v1, :cond_0
 
-    :goto_0
-    move v0, v1
-
-    goto :goto_1
+    return v1
 
     :cond_0
+    return v0
+
+    :cond_1
     iget p1, p0, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy$FallbackOptions;->numberOfTracks:I
 
     iget p0, p0, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy$FallbackOptions;->numberOfExcludedTracks:I
 
     sub-int/2addr p1, p0
 
-    if-le p1, v1, :cond_1
+    if-le p1, v1, :cond_2
 
-    goto :goto_0
+    return v1
 
-    :cond_1
-    :goto_1
+    :cond_2
     return v0
 .end method

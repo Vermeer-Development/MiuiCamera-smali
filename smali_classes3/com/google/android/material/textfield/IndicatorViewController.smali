@@ -248,12 +248,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -278,35 +277,41 @@
         }
     .end annotation
 
-    if-eqz p3, :cond_4
+    if-eqz p3, :cond_5
 
     if-nez p2, :cond_0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
-    if-eq p4, p6, :cond_1
+    if-eq p4, p6, :cond_2
 
-    if-ne p4, p5, :cond_4
-
-    :cond_1
-    if-ne p6, p4, :cond_2
-
-    const/4 p2, 0x1
+    if-ne p4, p5, :cond_1
 
     goto :goto_0
 
+    :cond_1
+    return-void
+
     :cond_2
+    :goto_0
+    if-ne p6, p4, :cond_3
+
+    const/4 p2, 0x1
+
+    goto :goto_1
+
+    :cond_3
     const/4 p2, 0x0
 
-    :goto_0
+    :goto_1
     invoke-direct {p0, p3, p2}, Lcom/google/android/material/textfield/IndicatorViewController;->createCaptionOpacityAnimator(Landroid/widget/TextView;Z)Landroid/animation/ObjectAnimator;
 
     move-result-object p2
 
-    if-ne p4, p6, :cond_3
+    if-ne p4, p6, :cond_4
 
-    if-eqz p5, :cond_3
+    if-eqz p5, :cond_4
 
     iget v0, p0, Lcom/google/android/material/textfield/IndicatorViewController;->captionFadeOutAnimationDuration:I
 
@@ -314,12 +319,12 @@
 
     invoke-virtual {p2, v0, v1}, Landroid/animation/Animator;->setStartDelay(J)V
 
-    :cond_3
+    :cond_4
     invoke-interface {p1, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    if-ne p6, p4, :cond_4
+    if-ne p6, p4, :cond_5
 
-    if-eqz p5, :cond_4
+    if-eqz p5, :cond_5
 
     invoke-direct {p0, p3}, Lcom/google/android/material/textfield/IndicatorViewController;->createCaptionTranslationYAnimator(Landroid/widget/TextView;)Landroid/animation/ObjectAnimator;
 
@@ -333,8 +338,8 @@
 
     invoke-interface {p1, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    :cond_4
-    :goto_1
+    :cond_5
+    :goto_2
     return-void
 .end method
 
@@ -482,7 +487,9 @@
 
     invoke-virtual {p0, p2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    move-result p3
+    move-result p0
+
+    return p0
 
     :cond_0
     return p3
@@ -507,13 +514,12 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private isCaptionStateHelperText(I)Z
@@ -537,12 +543,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -677,110 +682,103 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method private updateCaptionViewsVisibility(IIZ)V
-    .locals 13
+    .locals 12
 
-    move-object v7, p0
-
-    move v8, p2
-
-    move v9, p1
-
-    move/from16 v10, p3
-
-    if-ne v9, v8, :cond_0
+    if-ne p1, p2, :cond_0
 
     return-void
 
     :cond_0
-    if-eqz v10, :cond_1
+    if-eqz p3, :cond_1
 
-    new-instance v11, Landroid/animation/AnimatorSet;
+    new-instance v0, Landroid/animation/AnimatorSet;
 
-    invoke-direct {v11}, Landroid/animation/AnimatorSet;-><init>()V
+    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
 
-    iput-object v11, v7, Lcom/google/android/material/textfield/IndicatorViewController;->captionAnimator:Landroid/animation/Animator;
+    iput-object v0, p0, Lcom/google/android/material/textfield/IndicatorViewController;->captionAnimator:Landroid/animation/Animator;
 
-    new-instance v12, Ljava/util/ArrayList;
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-direct {v12}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    iget-boolean v2, v7, Lcom/google/android/material/textfield/IndicatorViewController;->helperTextEnabled:Z
+    iget-boolean v3, p0, Lcom/google/android/material/textfield/IndicatorViewController;->helperTextEnabled:Z
 
-    iget-object v3, v7, Lcom/google/android/material/textfield/IndicatorViewController;->helperTextView:Landroid/widget/TextView;
+    iget-object v4, p0, Lcom/google/android/material/textfield/IndicatorViewController;->helperTextView:Landroid/widget/TextView;
 
-    const/4 v4, 0x2
-
-    move-object v0, p0
-
-    move-object v1, v12
-
-    move v5, p1
-
-    move v6, p2
-
-    invoke-direct/range {v0 .. v6}, Lcom/google/android/material/textfield/IndicatorViewController;->createCaptionAnimators(Ljava/util/List;ZLandroid/widget/TextView;III)V
-
-    iget-boolean v2, v7, Lcom/google/android/material/textfield/IndicatorViewController;->errorEnabled:Z
-
-    iget-object v3, v7, Lcom/google/android/material/textfield/IndicatorViewController;->errorView:Landroid/widget/TextView;
-
-    const/4 v4, 0x1
-
-    invoke-direct/range {v0 .. v6}, Lcom/google/android/material/textfield/IndicatorViewController;->createCaptionAnimators(Ljava/util/List;ZLandroid/widget/TextView;III)V
-
-    invoke-static {v11, v12}, Lcom/google/android/material/animation/AnimatorSetCompat;->playTogether(Landroid/animation/AnimatorSet;Ljava/util/List;)V
-
-    invoke-direct {p0, p1}, Lcom/google/android/material/textfield/IndicatorViewController;->getCaptionViewFromDisplayState(I)Landroid/widget/TextView;
-
-    move-result-object v3
-
-    invoke-direct {p0, p2}, Lcom/google/android/material/textfield/IndicatorViewController;->getCaptionViewFromDisplayState(I)Landroid/widget/TextView;
-
-    move-result-object v5
-
-    new-instance v6, Lcom/google/android/material/textfield/IndicatorViewController$1;
-
-    move-object v0, v6
+    const/4 v5, 0x2
 
     move-object v1, p0
 
-    move v2, p2
+    move v6, p1
 
-    move v4, p1
+    move v7, p2
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/android/material/textfield/IndicatorViewController$1;-><init>(Lcom/google/android/material/textfield/IndicatorViewController;ILandroid/widget/TextView;ILandroid/widget/TextView;)V
+    invoke-direct/range {v1 .. v7}, Lcom/google/android/material/textfield/IndicatorViewController;->createCaptionAnimators(Ljava/util/List;ZLandroid/widget/TextView;III)V
 
-    invoke-virtual {v11, v6}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    iget-boolean v3, v1, Lcom/google/android/material/textfield/IndicatorViewController;->errorEnabled:Z
 
-    invoke-virtual {v11}, Landroid/animation/AnimatorSet;->start()V
+    iget-object v4, v1, Lcom/google/android/material/textfield/IndicatorViewController;->errorView:Landroid/widget/TextView;
+
+    const/4 v5, 0x1
+
+    invoke-direct/range {v1 .. v7}, Lcom/google/android/material/textfield/IndicatorViewController;->createCaptionAnimators(Ljava/util/List;ZLandroid/widget/TextView;III)V
+
+    invoke-static {v0, v2}, Lcom/google/android/material/animation/AnimatorSetCompat;->playTogether(Landroid/animation/AnimatorSet;Ljava/util/List;)V
+
+    invoke-direct {v1, v6}, Lcom/google/android/material/textfield/IndicatorViewController;->getCaptionViewFromDisplayState(I)Landroid/widget/TextView;
+
+    move-result-object v9
+
+    invoke-direct {v1, v7}, Lcom/google/android/material/textfield/IndicatorViewController;->getCaptionViewFromDisplayState(I)Landroid/widget/TextView;
+
+    move-result-object v11
+
+    move v10, v6
+
+    new-instance v6, Lcom/google/android/material/textfield/IndicatorViewController$1;
+
+    move v8, v7
+
+    move-object v7, v1
+
+    invoke-direct/range {v6 .. v11}, Lcom/google/android/material/textfield/IndicatorViewController$1;-><init>(Lcom/google/android/material/textfield/IndicatorViewController;ILandroid/widget/TextView;ILandroid/widget/TextView;)V
+
+    invoke-virtual {v0, v6}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    invoke-virtual {v0}, Landroid/animation/AnimatorSet;->start()V
 
     goto :goto_0
 
     :cond_1
-    invoke-direct {p0, p1, p2}, Lcom/google/android/material/textfield/IndicatorViewController;->setCaptionViewVisibilities(II)V
+    move-object v1, p0
+
+    move v6, p1
+
+    move v7, p2
+
+    invoke-direct {v1, v6, v7}, Lcom/google/android/material/textfield/IndicatorViewController;->setCaptionViewVisibilities(II)V
 
     :goto_0
-    iget-object v0, v7, Lcom/google/android/material/textfield/IndicatorViewController;->textInputView:Lcom/google/android/material/textfield/TextInputLayout;
+    iget-object p0, v1, Lcom/google/android/material/textfield/IndicatorViewController;->textInputView:Lcom/google/android/material/textfield/TextInputLayout;
 
-    invoke-virtual {v0}, Lcom/google/android/material/textfield/TextInputLayout;->updateEditTextBackground()V
+    invoke-virtual {p0}, Lcom/google/android/material/textfield/TextInputLayout;->updateEditTextBackground()V
 
-    iget-object v0, v7, Lcom/google/android/material/textfield/IndicatorViewController;->textInputView:Lcom/google/android/material/textfield/TextInputLayout;
+    iget-object p0, v1, Lcom/google/android/material/textfield/IndicatorViewController;->textInputView:Lcom/google/android/material/textfield/TextInputLayout;
 
-    invoke-virtual {v0, v10}, Lcom/google/android/material/textfield/TextInputLayout;->updateLabelState(Z)V
+    invoke-virtual {p0, p3}, Lcom/google/android/material/textfield/TextInputLayout;->updateLabelState(Z)V
 
-    iget-object v0, v7, Lcom/google/android/material/textfield/IndicatorViewController;->textInputView:Lcom/google/android/material/textfield/TextInputLayout;
+    iget-object p0, v1, Lcom/google/android/material/textfield/IndicatorViewController;->textInputView:Lcom/google/android/material/textfield/TextInputLayout;
 
-    invoke-virtual {v0}, Lcom/google/android/material/textfield/TextInputLayout;->updateTextInputBoxState()V
+    invoke-virtual {p0}, Lcom/google/android/material/textfield/TextInputLayout;->updateTextInputBoxState()V
 
     return-void
 .end method
@@ -1035,12 +1033,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -1057,12 +1054,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1097,12 +1093,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1119,12 +1114,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 

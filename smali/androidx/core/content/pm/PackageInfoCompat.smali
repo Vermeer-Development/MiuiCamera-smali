@@ -164,9 +164,7 @@
     :goto_0
     if-nez p0, :cond_1
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 
@@ -299,7 +297,7 @@
 
     const-string p2, "Type must be specified for cert when verifying "
 
-    invoke-static {p2, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -312,7 +310,7 @@
 
     const-string p2, "Cert byte array cannot be null when verifying "
 
-    invoke-static {p2, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -487,7 +485,7 @@
     :cond_c
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    invoke-static {v4, p2}, LB3/d;->b(Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
+    invoke-static {v4, p2}, LJ1/d;->g(Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
 
     move-result-object p1
 

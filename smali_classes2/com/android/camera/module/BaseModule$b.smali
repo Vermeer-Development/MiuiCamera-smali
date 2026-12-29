@@ -21,7 +21,7 @@
         "Ljava/lang/Object;",
         "Ljava/util/function/Function<",
         "Ljava/lang/Integer;",
-        "LUe/a;",
+        "LWe/a;",
         ">;"
     }
 .end annotation
@@ -51,7 +51,7 @@
 
     iget-object p0, p0, Lcom/android/camera/module/BaseModule$b;->a:Lcom/android/camera/module/BaseModule;
 
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getColorSpaceDescription()LUe/a$j;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getColorSpaceDescription()LWe/a$j;
 
     move-result-object p0
 
@@ -81,7 +81,7 @@
 
     invoke-static {v1, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, p0, LUe/a$j;->a:LUe/a;
+    iget-object p0, p0, LWe/a$j;->a:LWe/a;
 
     return-object p0
 .end method

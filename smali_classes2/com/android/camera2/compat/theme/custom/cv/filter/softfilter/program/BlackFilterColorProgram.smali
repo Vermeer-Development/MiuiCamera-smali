@@ -18,18 +18,18 @@
 
 
 # virtual methods
-.method public filterPass(LQ0/b;ZLp6/g;I)V
+.method public filterPass(LS0/b;ZLr6/g;I)V
     .locals 7
 
     if-eqz p2, :cond_0
 
     move-object v0, p1
 
-    check-cast v0, LQ0/c;
+    check-cast v0, LS0/c;
 
-    iget-object v0, v0, LQ0/c;->c:Lp6/b;
+    iget-object v0, v0, LS0/c;->c:Lr6/b;
 
-    invoke-virtual {v0}, Lp6/b;->d()I
+    invoke-virtual {v0}, Lr6/b;->d()I
 
     move-result v0
 
@@ -41,9 +41,9 @@
     :cond_0
     move-object v0, p1
 
-    check-cast v0, LQ0/g;
+    check-cast v0, LS0/g;
 
-    iget-object v0, v0, LQ0/g;->b:Landroid/graphics/Rect;
+    iget-object v0, v0, LS0/g;->b:Landroid/graphics/Rect;
 
     invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
 
@@ -56,33 +56,15 @@
 
     move-object v0, p1
 
-    check-cast v0, LQ0/c;
+    check-cast v0, LS0/c;
 
-    iget-object v0, v0, LQ0/c;->c:Lp6/b;
+    iget-object v0, v0, LS0/c;->c:Lr6/b;
 
-    invoke-virtual {v0}, Lp6/b;->a()I
+    invoke-virtual {v0}, Lr6/b;->a()I
 
     move-result v0
 
     :goto_2
-    move v6, v0
-
-    goto :goto_3
-
-    :cond_1
-    move-object v0, p1
-
-    check-cast v0, LQ0/g;
-
-    iget-object v0, v0, LQ0/g;->b:Landroid/graphics/Rect;
-
-    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
-
-    move-result v0
-
-    goto :goto_2
-
-    :goto_3
     move-object v1, p0
 
     move-object v2, p1
@@ -91,9 +73,27 @@
 
     move-object v4, p3
 
-    invoke-super/range {v1 .. v6}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->drawTexture(LQ0/b;ZLp6/g;II)V
+    move v6, v0
 
-    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BlackFilterColorProgram;->initShaderValue(LQ0/b;ZLp6/g;I)V
+    goto :goto_3
+
+    :cond_1
+    move-object v0, p1
+
+    check-cast v0, LS0/g;
+
+    iget-object v0, v0, LS0/g;->b:Landroid/graphics/Rect;
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
+
+    move-result v0
+
+    goto :goto_2
+
+    :goto_3
+    invoke-super/range {v1 .. v6}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->drawTexture(LS0/b;ZLr6/g;II)V
+
+    invoke-virtual {v1, v2, v3, v4, p4}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BlackFilterColorProgram;->initShaderValue(LS0/b;ZLr6/g;I)V
 
     return-void
 .end method
@@ -221,148 +221,142 @@
     throw v0
 .end method
 
-.method public initShaderValue(LQ0/b;ZLp6/g;I)V
-    .locals 14
+.method public initShaderValue(LS0/b;ZLr6/g;I)V
+    .locals 13
 
-    move-object v0, p0
+    iget v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributePosition:I
 
-    iget v1, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributePosition:I
+    invoke-static {v0}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
 
-    invoke-static {v1}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
+    iget v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributeTexCoor:I
 
-    iget v1, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributeTexCoor:I
+    invoke-static {v0}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
 
-    invoke-static {v1}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
+    iget v1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributePosition:I
 
-    iget v2, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributePosition:I
+    const/16 v5, 0x8
 
-    const/16 v6, 0x8
+    iget-object v6, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mVertexBuffer:Ljava/nio/FloatBuffer;
 
-    iget-object v7, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mVertexBuffer:Ljava/nio/FloatBuffer;
+    const/4 v2, 0x2
 
-    const/4 v3, 0x2
+    const/16 v3, 0x1406
 
-    const/16 v4, 0x1406
+    const/4 v4, 0x0
 
-    const/4 v5, 0x0
+    invoke-static/range {v1 .. v6}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
 
-    invoke-static/range {v2 .. v7}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
+    iget v7, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributeTexCoor:I
 
-    iget v8, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributeTexCoor:I
+    const/16 v11, 0x8
 
-    const/16 v12, 0x8
+    iget-object v12, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mTexCoorBuffer:Ljava/nio/FloatBuffer;
 
-    iget-object v13, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mTexCoorBuffer:Ljava/nio/FloatBuffer;
+    const/4 v8, 0x2
 
-    const/4 v9, 0x2
+    const/16 v9, 0x1406
 
-    const/16 v10, 0x1406
+    const/4 v10, 0x0
 
-    const/4 v11, 0x0
+    invoke-static/range {v7 .. v12}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
 
-    invoke-static/range {v8 .. v13}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
+    const v0, 0x84c0
 
-    const v1, 0x84c0
-
-    invoke-static {v1}, Landroid/opengl/GLES20;->glActiveTexture(I)V
+    invoke-static {v0}, Landroid/opengl/GLES20;->glActiveTexture(I)V
 
     if-eqz p2, :cond_0
 
-    move-object v1, p1
+    check-cast p1, LS0/c;
 
-    check-cast v1, LQ0/c;
+    iget-object p1, p1, LS0/c;->c:Lr6/b;
 
-    iget-object v1, v1, LQ0/c;->c:Lp6/b;
+    invoke-virtual {p1}, Lr6/b;->b()I
 
-    invoke-virtual {v1}, Lp6/b;->b()I
-
-    move-result v1
+    move-result p1
 
     goto :goto_0
 
     :cond_0
-    move-object v1, p1
+    check-cast p1, LS0/g;
 
-    check-cast v1, LQ0/g;
-
-    iget v1, v1, LQ0/g;->c:I
+    iget p1, p1, LS0/g;->c:I
 
     :goto_0
-    const/16 v2, 0xde1
+    const/16 v0, 0xde1
 
-    invoke-static {v2, v1}, Landroid/opengl/GLES20;->glBindTexture(II)V
+    invoke-static {v0, p1}, Landroid/opengl/GLES20;->glBindTexture(II)V
 
-    iget v1, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformTexture:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformTexture:I
 
-    const/4 v3, 0x0
+    const/4 v1, 0x0
 
-    invoke-static {v1, v3}, Landroid/opengl/GLES20;->glUniform1i(II)V
+    invoke-static {p1, v1}, Landroid/opengl/GLES20;->glUniform1i(II)V
 
-    const v1, 0x84c1
+    const p1, 0x84c1
 
-    invoke-static {v1}, Landroid/opengl/GLES20;->glActiveTexture(I)V
+    invoke-static {p1}, Landroid/opengl/GLES20;->glActiveTexture(I)V
 
-    move/from16 v1, p4
+    move/from16 p1, p4
 
-    invoke-static {v2, v1}, Landroid/opengl/GLES20;->glBindTexture(II)V
+    invoke-static {v0, p1}, Landroid/opengl/GLES20;->glBindTexture(II)V
 
-    iget v1, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformOrgTexture:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformOrgTexture:I
 
-    const/4 v2, 0x1
+    const/4 v0, 0x1
 
-    invoke-static {v1, v2}, Landroid/opengl/GLES20;->glUniform1i(II)V
+    invoke-static {p1, v0}, Landroid/opengl/GLES20;->glUniform1i(II)V
 
-    iget v1, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformMixRatio:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformMixRatio:I
 
-    const v4, 0x3e4ccccd    # 0.2f
+    const v2, 0x3e4ccccd    # 0.2f
 
-    invoke-static {v1, v4}, Landroid/opengl/GLES20;->glUniform1f(IF)V
+    invoke-static {p1, v2}, Landroid/opengl/GLES20;->glUniform1f(IF)V
 
-    iget v1, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformBlurScale:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformBlurScale:I
 
-    const/high16 v4, 0x40000000    # 2.0f
+    const/high16 v2, 0x40000000    # 2.0f
 
-    invoke-static {v1, v4}, Landroid/opengl/GLES20;->glUniform1f(IF)V
+    invoke-static {p1, v2}, Landroid/opengl/GLES20;->glUniform1f(IF)V
 
-    iget v1, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformMVPMatrix:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformMVPMatrix:I
 
-    move-object/from16 v4, p3
+    move-object/from16 v2, p3
 
-    check-cast v4, Lp6/a;
+    check-cast v2, Lr6/a;
 
-    iget-object v4, v4, Lp6/a;->c:LP0/f;
+    iget-object v2, v2, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {v4}, LP0/f;->a()[F
+    invoke-virtual {v2}, LR0/g;->a()[F
 
-    move-result-object v4
+    move-result-object v2
 
-    invoke-static {v1, v2, v3, v4, v3}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
+    invoke-static {p1, v0, v1, v2, v1}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
 
-    iget v1, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformSTMatrix:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mUniformSTMatrix:I
 
-    move-object/from16 v4, p3
+    move-object/from16 v2, p3
 
-    check-cast v4, Lp6/a;
+    check-cast v2, Lr6/a;
 
-    iget-object v4, v4, Lp6/a;->c:LP0/f;
+    iget-object v2, v2, Lr6/a;->c:LR0/g;
 
-    iget-object v4, v4, LP0/f;->e:[F
+    iget-object v2, v2, LR0/g;->e:[F
 
-    invoke-static {v1, v2, v3, v4, v3}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
+    invoke-static {p1, v0, v1, v2, v1}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
 
-    const/4 v1, 0x5
+    const/4 p1, 0x5
 
-    const/4 v2, 0x4
+    const/4 v0, 0x4
 
-    invoke-static {v1, v3, v2}, Landroid/opengl/GLES20;->glDrawArrays(III)V
+    invoke-static {p1, v1, v0}, Landroid/opengl/GLES20;->glDrawArrays(III)V
 
-    iget v1, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributePosition:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributePosition:I
 
-    invoke-static {v1}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
+    invoke-static {p1}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
 
-    iget v0, v0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributeTexCoor:I
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mAttributeTexCoor:I
 
-    invoke-static {v0}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
+    invoke-static {p0}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
 
     return-void
 .end method

@@ -293,9 +293,6 @@
 
 .method public static orderedPermutations(Ljava/lang/Iterable;)Ljava/util/Collection;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E::",
@@ -323,9 +320,6 @@
 
 .method public static orderedPermutations(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/Collection;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -351,9 +345,6 @@
 
 .method public static permutations(Ljava/util/Collection;)Ljava/util/Collection;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -380,10 +371,6 @@
 
 .method public static safeContains(Ljava/util/Collection;Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -414,10 +401,6 @@
 
 .method public static safeRemove(Ljava/util/Collection;Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",

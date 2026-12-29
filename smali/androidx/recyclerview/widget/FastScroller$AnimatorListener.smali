@@ -87,7 +87,7 @@
 
     invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/FastScroller;->setState(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Landroidx/recyclerview/widget/FastScroller$AnimatorListener;->this$0:Landroidx/recyclerview/widget/FastScroller;
@@ -98,6 +98,5 @@
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/FastScroller;->requestRedraw()V
 
-    :goto_0
     return-void
 .end method

@@ -26,19 +26,19 @@
         "data",
         "replaceData",
         "Lkotlin/Function0;",
-        "Lkf/A;",
+        "Lnf/x;",
         "unit",
         "<init>",
-        "(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;)V",
+        "(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;)V",
         "component1",
         "()Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;",
         "component2",
         "()Lcom/faceunity/core/entity/FUFeaturesData;",
         "component3",
         "component4",
-        "()Lzf/a;",
+        "()LCf/a;",
         "copy",
-        "(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;)Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;",
+        "(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;)Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;",
         "",
         "toString",
         "()Ljava/lang/String;",
@@ -54,7 +54,7 @@
         "Lcom/faceunity/core/entity/FUFeaturesData;",
         "getData",
         "getReplaceData",
-        "Lzf/a;",
+        "LCf/a;",
         "getUnit",
         "lib_core_release"
     }
@@ -74,11 +74,11 @@
 
 .field private final type:Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;
 
-.field private final unit:Lzf/a;
+.field private final unit:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -86,7 +86,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;)V
+.method public constructor <init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -94,8 +94,8 @@
             "Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;",
             "Lcom/faceunity/core/entity/FUFeaturesData;",
             "Lcom/faceunity/core/entity/FUFeaturesData;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -113,12 +113,12 @@
 
     iput-object p3, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->replaceData:Lcom/faceunity/core/entity/FUFeaturesData;
 
-    iput-object p4, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:Lzf/a;
+    iput-object p4, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:LCf/a;
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+.method public synthetic constructor <init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 1
 
     and-int/lit8 p6, p5, 0x2
@@ -145,12 +145,12 @@
 
     .line 2
     :cond_2
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;)V
 
     return-void
 .end method
 
-.method public static synthetic copy$default(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;ILjava/lang/Object;)Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
+.method public static synthetic copy$default(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;ILjava/lang/Object;)Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
     .locals 0
 
     and-int/lit8 p6, p5, 0x1
@@ -178,10 +178,10 @@
 
     if-eqz p5, :cond_3
 
-    iget-object p4, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:Lzf/a;
+    iget-object p4, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:LCf/a;
 
     :cond_3
-    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->copy(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;)Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->copy(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;)Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
 
     move-result-object p0
 
@@ -214,23 +214,23 @@
     return-object p0
 .end method
 
-.method public final component4()Lzf/a;
+.method public final component4()LCf/a;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:Lzf/a;
+    iget-object p0, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:LCf/a;
 
     return-object p0
 .end method
 
-.method public final copy(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;)Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
+.method public final copy(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;)Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -238,8 +238,8 @@
             "Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;",
             "Lcom/faceunity/core/entity/FUFeaturesData;",
             "Lcom/faceunity/core/entity/FUFeaturesData;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)",
             "Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;"
         }
@@ -251,7 +251,7 @@
 
     new-instance p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
 
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;)V
 
     return-object p0
 .end method
@@ -297,9 +297,9 @@
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:Lzf/a;
+    iget-object p0, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:LCf/a;
 
-    iget-object p1, p1, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:Lzf/a;
+    iget-object p1, p1, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:LCf/a;
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -345,18 +345,18 @@
     return-object p0
 .end method
 
-.method public final getUnit()Lzf/a;
+.method public final getUnit()LCf/a;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:Lzf/a;
+    iget-object p0, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:LCf/a;
 
     return-object p0
 .end method
@@ -418,7 +418,7 @@
 
     mul-int/lit8 v0, v0, 0x1f
 
-    iget-object p0, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:Lzf/a;
+    iget-object p0, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:LCf/a;
 
     if-eqz p0, :cond_3
 
@@ -465,7 +465,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p0, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:Lzf/a;
+    iget-object p0, p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->unit:LCf/a;
 
     invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 

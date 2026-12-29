@@ -37,7 +37,7 @@
 .method public onClick(Landroid/content/DialogInterface;I)V
     .locals 3
 
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result p1
 
@@ -51,7 +51,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment;->dismissDialog()V
 
-    const-string/jumbo p0, "showAdd onClick positive: isDoingAction"
+    const-string p0, "showAdd onClick positive: isDoingAction"
 
     new-array p1, p2, [Ljava/lang/Object;
 
@@ -60,7 +60,7 @@
     return-void
 
     :cond_0
-    const-string/jumbo p1, "showAdd onClick positive"
+    const-string p1, "showAdd onClick positive"
 
     invoke-static {v0, p1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 

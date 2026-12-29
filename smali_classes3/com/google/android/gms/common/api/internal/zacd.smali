@@ -48,7 +48,7 @@
 .end method
 
 .method public static zaa(Lcom/google/android/gms/common/api/internal/GoogleApiManager;ILcom/google/android/gms/common/api/internal/ApiKey;)Lcom/google/android/gms/common/api/internal/zacd;
-    .locals 12
+    .locals 11
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -138,43 +138,36 @@
 
     :cond_3
     :goto_1
-    new-instance v11, Lcom/google/android/gms/common/api/internal/zacd;
+    new-instance v1, Lcom/google/android/gms/common/api/internal/zacd;
 
-    const-wide/16 v1, 0x0
+    const-wide/16 v2, 0x0
 
     if-eqz v0, :cond_4
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v3
+    move-result-wide v4
 
-    move-wide v5, v3
+    move-wide v5, v4
 
     goto :goto_2
 
     :cond_4
-    move-wide v5, v1
+    move-wide v5, v2
 
     :goto_2
     if-eqz v0, :cond_5
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    move-result-wide v0
-
-    move-wide v7, v0
-
-    goto :goto_3
+    move-result-wide v2
 
     :cond_5
-    move-wide v7, v1
+    move-wide v7, v2
 
-    :goto_3
     const/4 v9, 0x0
 
     const/4 v10, 0x0
-
-    move-object v1, v11
 
     move-object v2, p0
 
@@ -184,7 +177,7 @@
 
     invoke-direct/range {v1 .. v10}, Lcom/google/android/gms/common/api/internal/zacd;-><init>(Lcom/google/android/gms/common/api/internal/GoogleApiManager;ILcom/google/android/gms/common/api/internal/ApiKey;JJLjava/lang/String;Ljava/lang/String;)V
 
-    return-object v11
+    return-object v1
 .end method
 
 .method private static zab(Lcom/google/android/gms/common/api/internal/zabq;Lcom/google/android/gms/common/internal/BaseGmsClient;I)Lcom/google/android/gms/common/internal/ConnectionTelemetryConfiguration;
@@ -278,7 +271,7 @@
 
     if-nez v1, :cond_0
 
-    goto/16 :goto_7
+    goto/16 :goto_8
 
     :cond_0
     invoke-static {}, Lcom/google/android/gms/common/internal/RootTelemetryConfigManager;->getInstance()Lcom/google/android/gms/common/internal/RootTelemetryConfigManager;
@@ -518,33 +511,32 @@
 
     sub-long v9, v15, v9
 
-    long-to-int v4, v9
-
-    move/from16 v20, v4
+    long-to-int v11, v9
 
     move-wide v15, v13
 
     move-wide v13, v6
 
-    goto :goto_6
+    :goto_6
+    move/from16 v20, v11
+
+    goto :goto_7
 
     :cond_a
     move-wide v13, v6
 
     move-wide v15, v13
 
-    move/from16 v20, v11
+    goto :goto_6
 
-    :goto_6
+    :goto_7
     iget v10, v0, Lcom/google/android/gms/common/api/internal/zacd;->zab:I
 
-    new-instance v0, Lcom/google/android/gms/common/internal/MethodInvocation;
+    new-instance v9, Lcom/google/android/gms/common/internal/MethodInvocation;
 
     const/16 v17, 0x0
 
     const/16 v18, 0x0
-
-    move-object v9, v0
 
     move v11, v8
 
@@ -552,17 +544,17 @@
 
     int-to-long v14, v2
 
-    move-object v11, v5
-
-    move-object v12, v0
-
     move v13, v1
 
     move/from16 v16, v3
 
+    move-object v11, v5
+
+    move-object v12, v9
+
     invoke-virtual/range {v11 .. v16}, Lcom/google/android/gms/common/api/internal/GoogleApiManager;->zaw(Lcom/google/android/gms/common/internal/MethodInvocation;IJI)V
 
     :cond_b
-    :goto_7
+    :goto_8
     return-void
 .end method

@@ -635,12 +635,10 @@
 .end method
 
 .method public setEGLConfigChooser(IIIIII)V
-    .locals 9
+    .locals 8
 
     .line 4
-    new-instance v8, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;
-
-    move-object v0, v8
+    new-instance v0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;
 
     move-object v1, p0
 
@@ -658,7 +656,7 @@
 
     invoke-direct/range {v0 .. v7}, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;-><init>(Lcom/faceunity/core/weight/GLTextureView;IIIIII)V
 
-    invoke-virtual {p0, v8}, Lcom/faceunity/core/weight/GLTextureView;->setEGLConfigChooser(Lcom/faceunity/core/weight/GLTextureView$EGLConfigChooser;)V
+    invoke-virtual {v1, v0}, Lcom/faceunity/core/weight/GLTextureView;->setEGLConfigChooser(Lcom/faceunity/core/weight/GLTextureView$EGLConfigChooser;)V
 
     return-void
 .end method

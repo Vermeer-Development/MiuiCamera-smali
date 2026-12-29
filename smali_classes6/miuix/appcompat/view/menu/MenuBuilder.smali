@@ -46,7 +46,7 @@
         value = {
             "Ljava/util/concurrent/CopyOnWriteArrayList<",
             "Ljava/lang/ref/WeakReference<",
-            "LQh/k;",
+            "LUh/k;",
             ">;>;"
         }
     .end annotation
@@ -306,7 +306,7 @@
 
     move-result-object v2
 
-    check-cast v2, LQh/k;
+    check-cast v2, LUh/k;
 
     if-nez v2, :cond_1
 
@@ -315,7 +315,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-interface {v2}, LQh/k;->f()V
+    invoke-interface {v2}, LUh/k;->f()V
 
     goto :goto_0
 
@@ -371,7 +371,7 @@
 
     move-result-object v3
 
-    check-cast v3, LQh/k;
+    check-cast v3, LUh/k;
 
     if-nez v3, :cond_2
 
@@ -380,7 +380,7 @@
     goto :goto_0
 
     :cond_2
-    invoke-interface {v3}, LQh/k;->c()Z
+    invoke-interface {v3}, LUh/k;->c()Z
 
     move-result v2
 
@@ -491,7 +491,7 @@
 
     move-result-object v4
 
-    check-cast v4, LQh/k;
+    check-cast v4, LUh/k;
 
     if-nez v4, :cond_2
 
@@ -500,7 +500,7 @@
     goto :goto_0
 
     :cond_2
-    invoke-interface {v4}, LQh/k;->d()Z
+    invoke-interface {v4}, LUh/k;->d()Z
 
     move-result v2
 
@@ -721,7 +721,7 @@
 
     move-result-object v2
 
-    check-cast v2, LQh/k;
+    check-cast v2, LUh/k;
 
     if-nez v2, :cond_1
 
@@ -730,14 +730,14 @@
     goto :goto_0
 
     :cond_1
-    invoke-interface {v2}, LQh/k;->b()V
+    invoke-interface {v2}, LUh/k;->b()V
 
     goto :goto_0
 
     :cond_2
     invoke-virtual {p0}, Lmiuix/appcompat/view/menu/MenuBuilder;->k()V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     const/4 v0, 0x1
@@ -768,7 +768,7 @@
 
     const/4 v0, 0x0
 
-    if-eqz p1, :cond_12
+    if-eqz p1, :cond_11
 
     invoke-virtual {p1}, Lmiuix/appcompat/view/menu/MenuItemImpl;->isEnabled()Z
 
@@ -812,7 +812,7 @@
     :cond_2
     iget-object v1, p1, Lmiuix/appcompat/view/menu/MenuItemImpl;->g:Landroid/content/Intent;
 
-    if-nez v1, :cond_11
+    if-nez v1, :cond_10
 
     iget-object v1, p1, Lmiuix/appcompat/view/menu/MenuItemImpl;->A:Landroidx/core/view/ActionProvider;
 
@@ -852,91 +852,84 @@
 
     move-result v5
 
-    if-eqz v5, :cond_6
+    if-eqz v5, :cond_5
 
     invoke-virtual {p1}, Lmiuix/appcompat/view/menu/MenuItemImpl;->expandActionView()Z
 
     move-result p1
 
-    or-int/2addr p1, v1
+    or-int/2addr v1, p1
 
-    if-eqz p1, :cond_5
+    if-eqz v1, :cond_e
 
     invoke-virtual {p0, v3}, Lmiuix/appcompat/view/menu/MenuBuilder;->b(Z)V
 
+    goto :goto_6
+
     :cond_5
-    :goto_3
-    move v0, p1
-
-    goto :goto_7
-
-    :cond_6
     invoke-virtual {p1}, Lmiuix/appcompat/view/menu/MenuItemImpl;->hasSubMenu()Z
 
     move-result v5
 
-    if-nez v5, :cond_9
+    if-nez v5, :cond_7
 
-    if-eqz v4, :cond_7
+    if-eqz v4, :cond_6
 
-    goto :goto_4
+    goto :goto_3
 
-    :cond_7
+    :cond_6
     and-int/lit8 p1, p2, 0x1
 
-    if-nez p1, :cond_8
+    if-nez p1, :cond_e
 
     invoke-virtual {p0, v3}, Lmiuix/appcompat/view/menu/MenuBuilder;->b(Z)V
 
-    :cond_8
-    move v0, v1
+    goto :goto_6
 
-    goto :goto_7
-
-    :cond_9
-    :goto_4
+    :cond_7
+    :goto_3
     and-int/lit8 p2, p2, 0x4
 
-    if-nez p2, :cond_a
+    if-nez p2, :cond_8
 
     invoke-virtual {p0, v0}, Lmiuix/appcompat/view/menu/MenuBuilder;->b(Z)V
 
-    :cond_a
+    :cond_8
     invoke-virtual {p1}, Lmiuix/appcompat/view/menu/MenuItemImpl;->hasSubMenu()Z
 
     move-result p1
 
-    if-eqz p1, :cond_10
+    if-eqz p1, :cond_f
 
     const/4 p1, 0x0
 
-    if-eqz v4, :cond_b
+    if-eqz v4, :cond_9
 
     invoke-virtual {v2, p1}, Landroidx/core/view/ActionProvider;->onPrepareSubMenu(Landroid/view/SubMenu;)V
 
-    :cond_b
+    :cond_9
     iget-object p1, p0, Lmiuix/appcompat/view/menu/MenuBuilder;->h:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {p1}, Ljava/util/concurrent/CopyOnWriteArrayList;->isEmpty()Z
 
     move-result p2
 
-    if-eqz p2, :cond_c
+    if-eqz p2, :cond_a
 
-    goto :goto_6
+    goto :goto_5
 
-    :cond_c
+    :cond_a
     invoke-virtual {p1}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object p2
 
-    :cond_d
-    :goto_5
+    :cond_b
+    :goto_4
     invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v2
 
-    if-eqz v2, :cond_f
+    if-eqz v2, :cond_d
 
     invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -948,34 +941,36 @@
 
     move-result-object v4
 
-    check-cast v4, LQh/k;
+    check-cast v4, LUh/k;
 
-    if-nez v4, :cond_e
+    if-nez v4, :cond_c
 
     invoke-virtual {p1, v2}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
-    goto :goto_5
+    goto :goto_4
 
-    :cond_e
-    if-nez v0, :cond_d
+    :cond_c
+    if-nez v0, :cond_b
 
-    invoke-interface {v4}, LQh/k;->e()Z
+    invoke-interface {v4}, LUh/k;->e()Z
 
     move-result v0
 
-    goto :goto_5
+    goto :goto_4
 
-    :cond_f
-    :goto_6
-    or-int p1, v1, v0
+    :cond_d
+    :goto_5
+    or-int/2addr v1, v0
 
-    if-nez p1, :cond_5
+    if-nez v1, :cond_e
 
     invoke-virtual {p0, v3}, Lmiuix/appcompat/view/menu/MenuBuilder;->b(Z)V
 
-    goto :goto_3
+    :cond_e
+    :goto_6
+    return v1
 
-    :cond_10
+    :cond_f
     new-instance p0, Lmiuix/appcompat/view/menu/SubMenuBuilder;
 
     invoke-direct {p0}, Lmiuix/appcompat/view/menu/MenuBuilder;-><init>()V
@@ -984,10 +979,10 @@
 
     throw p0
 
-    :cond_11
+    :cond_10
     throw v2
 
-    :cond_12
+    :cond_11
     :goto_7
     return v0
 .end method
@@ -1003,12 +998,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

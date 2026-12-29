@@ -66,14 +66,13 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_0
     return-void
 
     nop
@@ -535,31 +534,29 @@
 
     move-result v15
 
-    new-instance v5, Lorg/apache/poi/hdf/extractor/PropertySet;
+    new-instance v8, Lorg/apache/poi/hdf/extractor/PropertySet;
 
     invoke-virtual {v7}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
 
     move-result-object v9
 
-    mul-int/lit8 v6, v3, 0x4
+    mul-int/lit8 v5, v3, 0x4
 
-    add-int v16, v6, v4
-
-    move-object v8, v5
+    add-int v16, v5, v4
 
     invoke-direct/range {v8 .. v16}, Lorg/apache/poi/hdf/extractor/PropertySet;-><init>(Ljava/lang/String;IIIIIII)V
 
-    iget-object v6, v0, Lorg/apache/poi/hdf/extractor/NewOleFile;->_propertySetsHT:Ljava/util/Hashtable;
+    iget-object v5, v0, Lorg/apache/poi/hdf/extractor/NewOleFile;->_propertySetsHT:Ljava/util/Hashtable;
 
     invoke-virtual {v7}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v6
 
-    invoke-virtual {v6, v7, v5}, Ljava/util/Hashtable;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v6, v8}, Ljava/util/Hashtable;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object v6, v0, Lorg/apache/poi/hdf/extractor/NewOleFile;->_propertySetsV:Ljava/util/Vector;
+    iget-object v5, v0, Lorg/apache/poi/hdf/extractor/NewOleFile;->_propertySetsV:Ljava/util/Vector;
 
-    invoke-virtual {v6, v5}, Ljava/util/Vector;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v8}, Ljava/util/Vector;->add(Ljava/lang/Object;)Z
 
     :cond_1
     add-int/lit8 v4, v4, 0x1

@@ -96,14 +96,13 @@
 
     invoke-virtual {p0, v0, p1}, Lmiuix/autodensity/f;->processBeforeActivityConfigChanged(Landroid/app/Activity;Landroid/content/res/Configuration;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object p1, p0, Lmiuix/autodensity/f$a;->d:Lmiuix/autodensity/f;
 
     invoke-virtual {p1, p0}, Lmiuix/autodensity/f;->unregisterDisplayListener(Lmiuix/autodensity/f$a;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -138,14 +137,13 @@
 
     invoke-virtual {p0, p1, v0}, Lmiuix/autodensity/f;->processOnActivityDisplayChanged(ILandroid/app/Activity;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object p1, p0, Lmiuix/autodensity/f$a;->d:Lmiuix/autodensity/f;
 
     invoke-virtual {p1, p0}, Lmiuix/autodensity/f;->unregisterDisplayListener(Lmiuix/autodensity/f$a;)V
 
-    :goto_1
     return-void
 .end method
 

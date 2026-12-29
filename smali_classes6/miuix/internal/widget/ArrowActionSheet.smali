@@ -35,11 +35,11 @@
 
     if-eq v0, v1, :cond_0
 
-    new-instance v0, Ldd/q;
+    new-instance v0, LC/V;
 
-    const/4 v1, 0x6
+    const/16 v1, 0x1a
 
-    invoke-direct {v0, p0, v1}, Ldd/q;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/V;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 

@@ -50,7 +50,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     iget-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/a$b;->b:Z
@@ -65,7 +65,7 @@
     :goto_0
     new-instance v0, Lmiuix/animation/controller/AnimState;
 
-    const-string/jumbo v1, "to"
+    const-string v1, "to"
 
     invoke-direct {v0, v1}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
 
@@ -174,6 +174,7 @@
     goto :goto_1
 
     :cond_5
+    :goto_2
     return-void
 .end method
 
@@ -298,7 +299,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/a$b;->a:Ljava/util/ArrayList;
@@ -349,6 +350,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 
@@ -359,7 +361,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     new-instance v0, Lmiuix/animation/controller/AnimState;
@@ -464,6 +466,7 @@
     goto :goto_1
 
     :cond_4
+    :goto_2
     return-void
 .end method
 

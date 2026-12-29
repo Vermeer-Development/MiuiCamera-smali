@@ -268,12 +268,12 @@
 
     if-gt p0, p1, :cond_0
 
-    goto :goto_0
+    return v2
 
     :cond_0
-    const/4 v2, 0x0
+    const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     .line 7
     :cond_1
@@ -285,7 +285,6 @@
 
     invoke-static {p1, v0, v1}, Lcom/xiaomi/onetrack/util/ac;->a(Ljava/lang/String;J)V
 
-    :goto_0
     return v2
 .end method
 
@@ -422,7 +421,9 @@
     goto :goto_2
 
     :catchall_1
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_4
 
@@ -499,7 +500,7 @@
     .line 3
     invoke-static {p1, v0, v1}, Lcom/xiaomi/onetrack/util/ac;->a(Ljava/lang/String;J)V
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
@@ -511,7 +512,6 @@
 
     invoke-static {p1, v0, v1}, Lcom/xiaomi/onetrack/util/ac;->a(Ljava/lang/String;J)V
 
-    :goto_0
     return-void
 .end method
 
@@ -570,7 +570,7 @@
     :catch_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     .line 12
     :cond_1
@@ -602,16 +602,13 @@
 
     if-lez p0, :cond_3
 
-    goto :goto_0
-
-    :cond_3
-    move v2, v1
-
-    :goto_0
     return v2
 
+    :cond_3
+    return v1
+
     .line 14
-    :goto_1
+    :goto_0
     const-string p1, "OTMonitorConfigManager"
 
     const-string p2, "hasReportOTFailedTicket error: "
@@ -659,7 +656,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -670,7 +667,6 @@
 
     invoke-static {p1, v0, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -831,7 +827,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-void
 
     .line 33
     :goto_2
@@ -850,7 +846,6 @@
     invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_4
-    :goto_3
     return-void
 .end method
 
@@ -906,11 +901,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
     const/4 p3, 0x0
 
@@ -941,10 +931,12 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
+
+    :catch_0
+    move-exception p0
 
     .line 16
-    :goto_1
     new-instance p1, Ljava/lang/StringBuilder;
 
     const-string p2, "loadLocalMonitorConfig error: "
@@ -962,7 +954,6 @@
     invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
-    :goto_2
     return-void
 .end method
 
@@ -1132,7 +1123,7 @@
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
-    goto :goto_5
+    return-void
 
     .line 51
     :goto_4
@@ -1143,10 +1134,9 @@
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 52
-    invoke-static {p0, p1, v0}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, v0}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_5
-    :goto_5
     return-void
 .end method
 
@@ -1224,7 +1214,9 @@
 
     if-eqz p0, :cond_2
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
     return v1
@@ -1397,7 +1389,7 @@
 
     if-eqz v2, :cond_0
 
-    return-void
+    goto :goto_2
 
     .line 15
     :cond_0
@@ -1421,7 +1413,7 @@
 
     if-eqz v1, :cond_1
 
-    return-void
+    goto :goto_2
 
     .line 18
     :cond_1
@@ -1468,11 +1460,6 @@
 
     goto :goto_1
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
-
     .line 22
     :cond_3
     invoke-virtual {v2, v0}, Lorg/json/JSONObject;->getJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
@@ -1496,16 +1483,18 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-void
+
+    :catch_0
+    move-exception p0
 
     .line 24
-    :goto_2
     const-string p1, "OTMonitorConfigManager"
 
     const-string p2, "updateReportOTFailedTicket error: "
 
     invoke-static {p1, p2, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_3
+    :goto_2
     return-void
 .end method

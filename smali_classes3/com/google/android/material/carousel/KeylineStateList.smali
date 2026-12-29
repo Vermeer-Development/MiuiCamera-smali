@@ -77,7 +77,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v0, p2}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v0, p2}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -105,7 +105,7 @@
 
     iget p1, p1, Lcom/google/android/material/carousel/KeylineState$Keyline;->loc:F
 
-    invoke-static {v0, p3}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v0, p3}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -491,7 +491,7 @@
 .end method
 
 .method private static getStateStepsEnd(Lcom/google/android/material/carousel/Carousel;Lcom/google/android/material/carousel/KeylineState;FF)Ljava/util/List;
-    .locals 19
+    .locals 17
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -516,9 +516,9 @@
 
     invoke-virtual {v3, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineStateList;->findLastNonAnchorKeylineIndex(Lcom/google/android/material/carousel/KeylineState;)I
+    invoke-static {v0}, Lcom/google/android/material/carousel/KeylineStateList;->findLastNonAnchorKeylineIndex(Lcom/google/android/material/carousel/KeylineState;)I
 
-    move-result v11
+    move-result v5
 
     invoke-interface/range {p0 .. p0}, Lcom/google/android/material/carousel/Carousel;->isHorizontal()Z
 
@@ -533,7 +533,7 @@
     :goto_0
     int-to-float v4, v4
 
-    move v12, v4
+    move v10, v4
 
     goto :goto_1
 
@@ -549,62 +549,64 @@
 
     move-result v4
 
-    const/4 v14, 0x0
+    const/4 v11, 0x0
 
-    if-nez v4, :cond_6
+    const/4 v12, 0x0
+
+    if-nez v4, :cond_5
 
     const/4 v4, -0x1
 
-    if-ne v11, v4, :cond_1
+    if-ne v5, v4, :cond_1
 
     goto/16 :goto_4
 
     :cond_1
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getLastFocalKeylineIndex()I
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getLastFocalKeylineIndex()I
 
     move-result v4
 
-    sub-int v15, v11, v4
+    sub-int v13, v5, v4
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getFirstKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getFirstKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
 
     move-result-object v4
 
     iget v4, v4, Lcom/google/android/material/carousel/KeylineState$Keyline;->locOffset:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getFirstKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getFirstKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
 
-    move-result-object v5
+    move-result-object v6
 
-    iget v5, v5, Lcom/google/android/material/carousel/KeylineState$Keyline;->maskedItemSize:F
+    iget v6, v6, Lcom/google/android/material/carousel/KeylineState$Keyline;->maskedItemSize:F
 
-    const/high16 v6, 0x40000000    # 2.0f
+    const/high16 v7, 0x40000000    # 2.0f
 
-    div-float/2addr v5, v6
+    div-float/2addr v6, v7
 
-    sub-float v16, v4, v5
+    sub-float v14, v4, v6
 
-    if-gtz v15, :cond_2
+    if-gtz v13, :cond_2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getLastFocalKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getLastFocalKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
 
     move-result-object v4
 
     iget v4, v4, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
 
-    cmpl-float v4, v4, v14
+    cmpl-float v4, v4, v12
 
     if-lez v4, :cond_2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getLastFocalKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getLastFocalKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
 
     move-result-object v1
 
     iget v1, v1, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
 
-    sub-float v1, v16, v1
+    sub-float/2addr v14, v1
 
-    invoke-static {v0, v1, v12}, Lcom/google/android/material/carousel/KeylineStateList;->shiftKeylinesAndCreateKeylineState(Lcom/google/android/material/carousel/KeylineState;FF)Lcom/google/android/material/carousel/KeylineState;
+    invoke-static {v0, v14, v10}, Lcom/google/android/material/carousel/KeylineStateList;->shiftKeylinesAndCreateKeylineState(Lcom/google/android/material/carousel/KeylineState;FF)Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object v0
 
@@ -613,40 +615,40 @@
     return-object v3
 
     :cond_2
-    move v4, v14
+    move v15, v11
 
-    const/4 v10, 0x0
+    move v4, v12
 
     :goto_2
-    if-ge v10, v15, :cond_5
+    if-ge v15, v13, :cond_6
 
-    const/4 v5, 0x1
+    const/4 v6, 0x1
 
-    invoke-static {v5, v3}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v6, v3}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v7
 
-    check-cast v6, Lcom/google/android/material/carousel/KeylineState;
+    check-cast v7, Lcom/google/android/material/carousel/KeylineState;
 
-    sub-int v7, v11, v10
+    sub-int v8, v5, v15
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getKeylines()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getKeylines()Ljava/util/List;
 
-    move-result-object v8
+    move-result-object v9
 
-    invoke-interface {v8, v7}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v9, v8}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v8
+    move-result-object v9
 
-    check-cast v8, Lcom/google/android/material/carousel/KeylineState$Keyline;
+    check-cast v9, Lcom/google/android/material/carousel/KeylineState$Keyline;
 
-    iget v8, v8, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
+    iget v9, v9, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
 
-    add-float v17, v4, v8
+    add-float v16, v4, v9
 
-    add-int/2addr v7, v5
+    add-int/2addr v8, v6
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getKeylines()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getKeylines()Ljava/util/List;
 
     move-result-object v4
 
@@ -654,13 +656,13 @@
 
     move-result v4
 
-    if-ge v7, v4, :cond_3
+    if-ge v8, v4, :cond_3
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getKeylines()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getKeylines()Ljava/util/List;
 
     move-result-object v4
 
-    invoke-interface {v4, v7}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v4, v8}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -668,95 +670,78 @@
 
     iget v4, v4, Lcom/google/android/material/carousel/KeylineState$Keyline;->mask:F
 
-    invoke-static {v6, v4}, Lcom/google/android/material/carousel/KeylineStateList;->findLastIndexBeforeFirstFocalKeylineWithMask(Lcom/google/android/material/carousel/KeylineState;F)I
+    invoke-static {v7, v4}, Lcom/google/android/material/carousel/KeylineStateList;->findLastIndexBeforeFirstFocalKeylineWithMask(Lcom/google/android/material/carousel/KeylineState;F)I
 
     move-result v4
 
-    add-int/2addr v4, v5
-
-    move v7, v4
+    add-int/2addr v4, v6
 
     goto :goto_3
 
     :cond_3
-    const/4 v7, 0x0
+    move v4, v11
 
     :goto_3
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getFirstFocalKeylineIndex()I
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getFirstFocalKeylineIndex()I
 
-    move-result v4
+    move-result v8
 
-    add-int/2addr v4, v10
+    add-int/2addr v8, v15
 
-    add-int/lit8 v8, v4, 0x1
+    add-int/2addr v8, v6
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getLastFocalKeylineIndex()I
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getLastFocalKeylineIndex()I
 
-    move-result v4
+    move-result v9
 
-    add-int/2addr v4, v10
+    add-int/2addr v9, v15
 
-    add-int/lit8 v9, v4, 0x1
+    add-int/2addr v9, v6
 
-    sub-float v18, v16, v17
+    move v6, v4
 
-    move-object v4, v6
+    move-object v4, v7
 
-    move v5, v11
-
-    move v6, v7
-
-    move/from16 v7, v18
-
-    move v13, v10
-
-    move v10, v12
+    sub-float v7, v14, v16
 
     invoke-static/range {v4 .. v10}, Lcom/google/android/material/carousel/KeylineStateList;->moveKeylineAndCreateKeylineState(Lcom/google/android/material/carousel/KeylineState;IIFIIF)Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object v4
 
-    add-int/lit8 v5, v15, -0x1
+    add-int/lit8 v6, v13, -0x1
 
-    if-ne v13, v5, :cond_4
+    if-ne v15, v6, :cond_4
 
-    cmpl-float v5, v2, v14
+    cmpl-float v6, v2, v12
 
-    if-lez v5, :cond_4
+    if-lez v6, :cond_4
 
-    const/4 v5, 0x0
-
-    invoke-static {v4, v2, v12, v5, v1}, Lcom/google/android/material/carousel/KeylineStateList;->shiftKeylineStateForPadding(Lcom/google/android/material/carousel/KeylineState;FFZF)Lcom/google/android/material/carousel/KeylineState;
+    invoke-static {v4, v2, v10, v11, v1}, Lcom/google/android/material/carousel/KeylineStateList;->shiftKeylineStateForPadding(Lcom/google/android/material/carousel/KeylineState;FFZF)Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object v4
 
     :cond_4
     invoke-virtual {v3, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    add-int/lit8 v10, v13, 0x1
+    add-int/lit8 v15, v15, 0x1
 
-    move/from16 v4, v17
+    move/from16 v4, v16
 
     goto :goto_2
 
     :cond_5
-    return-object v3
-
-    :cond_6
     :goto_4
-    cmpl-float v4, v2, v14
+    cmpl-float v4, v2, v12
 
-    if-lez v4, :cond_7
+    if-lez v4, :cond_6
 
-    const/4 v4, 0x0
-
-    invoke-static {v0, v2, v12, v4, v1}, Lcom/google/android/material/carousel/KeylineStateList;->shiftKeylineStateForPadding(Lcom/google/android/material/carousel/KeylineState;FFZF)Lcom/google/android/material/carousel/KeylineState;
+    invoke-static {v0, v2, v10, v11, v1}, Lcom/google/android/material/carousel/KeylineStateList;->shiftKeylineStateForPadding(Lcom/google/android/material/carousel/KeylineState;FFZF)Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object v0
 
     invoke-virtual {v3, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :cond_7
+    :cond_6
     return-object v3
 .end method
 
@@ -868,9 +853,9 @@
 
     invoke-virtual {v3, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineStateList;->findFirstNonAnchorKeylineIndex(Lcom/google/android/material/carousel/KeylineState;)I
+    invoke-static {v0}, Lcom/google/android/material/carousel/KeylineStateList;->findFirstNonAnchorKeylineIndex(Lcom/google/android/material/carousel/KeylineState;)I
 
-    move-result v11
+    move-result v5
 
     invoke-interface/range {p0 .. p0}, Lcom/google/android/material/carousel/Carousel;->isHorizontal()Z
 
@@ -885,7 +870,7 @@
     :goto_0
     int-to-float v4, v4
 
-    move v12, v4
+    move v10, v4
 
     goto :goto_1
 
@@ -897,68 +882,68 @@
     goto :goto_0
 
     :goto_1
-    invoke-static/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineStateList;->isFirstFocalItemAtLeftOfContainer(Lcom/google/android/material/carousel/KeylineState;)Z
+    invoke-static {v0}, Lcom/google/android/material/carousel/KeylineStateList;->isFirstFocalItemAtLeftOfContainer(Lcom/google/android/material/carousel/KeylineState;)Z
 
     move-result v4
 
-    const/4 v13, 0x0
+    const/4 v11, 0x0
 
-    const/4 v14, 0x1
+    const/4 v12, 0x1
 
-    if-nez v4, :cond_6
+    if-nez v4, :cond_5
 
     const/4 v4, -0x1
 
-    if-ne v11, v4, :cond_1
+    if-ne v5, v4, :cond_1
 
-    goto/16 :goto_4
+    goto/16 :goto_3
 
     :cond_1
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getFirstFocalKeylineIndex()I
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getFirstFocalKeylineIndex()I
 
     move-result v4
 
-    sub-int v15, v4, v11
+    sub-int v13, v4, v5
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getFirstKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getFirstKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
 
     move-result-object v4
 
     iget v4, v4, Lcom/google/android/material/carousel/KeylineState$Keyline;->locOffset:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getFirstKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getFirstKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
 
-    move-result-object v5
+    move-result-object v6
 
-    iget v5, v5, Lcom/google/android/material/carousel/KeylineState$Keyline;->maskedItemSize:F
+    iget v6, v6, Lcom/google/android/material/carousel/KeylineState$Keyline;->maskedItemSize:F
 
-    const/high16 v6, 0x40000000    # 2.0f
+    const/high16 v7, 0x40000000    # 2.0f
 
-    div-float/2addr v5, v6
+    div-float/2addr v6, v7
 
-    sub-float v16, v4, v5
+    sub-float v14, v4, v6
 
-    if-gtz v15, :cond_2
+    if-gtz v13, :cond_2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getFirstFocalKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getFirstFocalKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
 
     move-result-object v4
 
     iget v4, v4, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
 
-    cmpl-float v4, v4, v13
+    cmpl-float v4, v4, v11
 
     if-lez v4, :cond_2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getFirstFocalKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getFirstFocalKeyline()Lcom/google/android/material/carousel/KeylineState$Keyline;
 
     move-result-object v1
 
     iget v1, v1, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
 
-    add-float v1, v16, v1
+    add-float/2addr v14, v1
 
-    invoke-static {v0, v1, v12}, Lcom/google/android/material/carousel/KeylineStateList;->shiftKeylinesAndCreateKeylineState(Lcom/google/android/material/carousel/KeylineState;FF)Lcom/google/android/material/carousel/KeylineState;
+    invoke-static {v0, v14, v10}, Lcom/google/android/material/carousel/KeylineStateList;->shiftKeylinesAndCreateKeylineState(Lcom/google/android/material/carousel/KeylineState;FF)Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object v0
 
@@ -969,54 +954,54 @@
     :cond_2
     const/4 v4, 0x0
 
-    move v10, v4
+    move v15, v4
 
-    move v4, v13
+    move v4, v11
 
     :goto_2
-    if-ge v10, v15, :cond_5
+    if-ge v15, v13, :cond_6
 
-    invoke-static {v14, v3}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v12, v3}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v6
 
-    check-cast v5, Lcom/google/android/material/carousel/KeylineState;
+    check-cast v6, Lcom/google/android/material/carousel/KeylineState;
 
-    add-int v6, v11, v10
+    add-int v7, v5, v15
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getKeylines()Ljava/util/List;
-
-    move-result-object v7
-
-    invoke-interface {v7}, Ljava/util/List;->size()I
-
-    move-result v7
-
-    sub-int/2addr v7, v14
-
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getKeylines()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getKeylines()Ljava/util/List;
 
     move-result-object v8
 
-    invoke-interface {v8, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v8}, Ljava/util/List;->size()I
 
-    move-result-object v8
+    move-result v8
 
-    check-cast v8, Lcom/google/android/material/carousel/KeylineState$Keyline;
+    sub-int/2addr v8, v12
 
-    iget v8, v8, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getKeylines()Ljava/util/List;
 
-    add-float v17, v4, v8
+    move-result-object v9
 
-    sub-int/2addr v6, v14
+    invoke-interface {v9, v7}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    if-ltz v6, :cond_3
+    move-result-object v9
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getKeylines()Ljava/util/List;
+    check-cast v9, Lcom/google/android/material/carousel/KeylineState$Keyline;
+
+    iget v9, v9, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
+
+    add-float v16, v4, v9
+
+    sub-int/2addr v7, v12
+
+    if-ltz v7, :cond_3
+
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getKeylines()Ljava/util/List;
 
     move-result-object v4
 
-    invoke-interface {v4, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v4, v7}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -1024,93 +1009,77 @@
 
     iget v4, v4, Lcom/google/android/material/carousel/KeylineState$Keyline;->mask:F
 
-    invoke-static {v5, v4}, Lcom/google/android/material/carousel/KeylineStateList;->findFirstIndexAfterLastFocalKeylineWithMask(Lcom/google/android/material/carousel/KeylineState;F)I
+    invoke-static {v6, v4}, Lcom/google/android/material/carousel/KeylineStateList;->findFirstIndexAfterLastFocalKeylineWithMask(Lcom/google/android/material/carousel/KeylineState;F)I
 
     move-result v4
-
-    sub-int/2addr v4, v14
-
-    move v6, v4
-
-    goto :goto_3
-
-    :cond_3
-    move v6, v7
-
-    :goto_3
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getFirstFocalKeylineIndex()I
-
-    move-result v4
-
-    sub-int/2addr v4, v10
 
     add-int/lit8 v8, v4, -0x1
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/carousel/KeylineState;->getLastFocalKeylineIndex()I
+    :cond_3
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getFirstFocalKeylineIndex()I
 
     move-result v4
 
-    sub-int/2addr v4, v10
+    sub-int/2addr v4, v15
 
-    add-int/lit8 v9, v4, -0x1
+    sub-int/2addr v4, v12
 
-    add-float v7, v16, v17
+    invoke-virtual {v0}, Lcom/google/android/material/carousel/KeylineState;->getLastFocalKeylineIndex()I
 
-    move-object v4, v5
+    move-result v7
 
-    move v5, v11
+    sub-int/2addr v7, v15
 
-    move v14, v10
+    add-int/lit8 v9, v7, -0x1
 
-    move v10, v12
+    add-float v7, v14, v16
+
+    move/from16 v17, v8
+
+    move v8, v4
+
+    move-object v4, v6
+
+    move/from16 v6, v17
 
     invoke-static/range {v4 .. v10}, Lcom/google/android/material/carousel/KeylineStateList;->moveKeylineAndCreateKeylineState(Lcom/google/android/material/carousel/KeylineState;IIFIIF)Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object v4
 
-    add-int/lit8 v5, v15, -0x1
+    add-int/lit8 v6, v13, -0x1
 
-    if-ne v14, v5, :cond_4
+    if-ne v15, v6, :cond_4
 
-    cmpl-float v5, v2, v13
+    cmpl-float v6, v2, v11
 
-    if-lez v5, :cond_4
+    if-lez v6, :cond_4
 
-    const/4 v5, 0x1
-
-    invoke-static {v4, v2, v12, v5, v1}, Lcom/google/android/material/carousel/KeylineStateList;->shiftKeylineStateForPadding(Lcom/google/android/material/carousel/KeylineState;FFZF)Lcom/google/android/material/carousel/KeylineState;
+    invoke-static {v4, v2, v10, v12, v1}, Lcom/google/android/material/carousel/KeylineStateList;->shiftKeylineStateForPadding(Lcom/google/android/material/carousel/KeylineState;FFZF)Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object v4
 
     :cond_4
     invoke-virtual {v3, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    add-int/lit8 v10, v14, 0x1
+    add-int/lit8 v15, v15, 0x1
 
-    move/from16 v4, v17
-
-    const/4 v14, 0x1
+    move/from16 v4, v16
 
     goto :goto_2
 
     :cond_5
-    return-object v3
+    :goto_3
+    cmpl-float v4, v2, v11
 
-    :cond_6
-    :goto_4
-    cmpl-float v4, v2, v13
+    if-lez v4, :cond_6
 
-    if-lez v4, :cond_7
-
-    const/4 v4, 0x1
-
-    invoke-static {v0, v2, v12, v4, v1}, Lcom/google/android/material/carousel/KeylineStateList;->shiftKeylineStateForPadding(Lcom/google/android/material/carousel/KeylineState;FFZF)Lcom/google/android/material/carousel/KeylineState;
+    invoke-static {v0, v2, v10, v12, v1}, Lcom/google/android/material/carousel/KeylineStateList;->shiftKeylineStateForPadding(Lcom/google/android/material/carousel/KeylineState;FFZF)Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object v0
 
     invoke-virtual {v3, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :cond_7
+    :cond_6
     return-object v3
 .end method
 
@@ -1153,12 +1122,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1216,12 +1184,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1295,46 +1262,46 @@
 
     invoke-virtual {v0, p2, p1}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
-    new-instance p1, Lcom/google/android/material/carousel/KeylineState$Builder;
+    new-instance v1, Lcom/google/android/material/carousel/KeylineState$Builder;
 
     invoke-virtual {p0}, Lcom/google/android/material/carousel/KeylineState;->getItemSize()F
 
     move-result p0
 
-    invoke-direct {p1, p0, p6}, Lcom/google/android/material/carousel/KeylineState$Builder;-><init>(FF)V
+    invoke-direct {v1, p0, p6}, Lcom/google/android/material/carousel/KeylineState$Builder;-><init>(FF)V
 
     const/4 p0, 0x0
 
-    move p2, p0
+    move p1, p0
 
     :goto_0
     invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
-    move-result p6
+    move-result p2
 
-    if-ge p2, p6, :cond_1
+    if-ge p1, p2, :cond_1
 
-    invoke-virtual {v0, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object p6
+    move-result-object p2
 
-    check-cast p6, Lcom/google/android/material/carousel/KeylineState$Keyline;
+    check-cast p2, Lcom/google/android/material/carousel/KeylineState$Keyline;
 
-    iget v4, p6, Lcom/google/android/material/carousel/KeylineState$Keyline;->maskedItemSize:F
+    iget v4, p2, Lcom/google/android/material/carousel/KeylineState$Keyline;->maskedItemSize:F
 
-    const/high16 v1, 0x40000000    # 2.0f
+    const/high16 p6, 0x40000000    # 2.0f
 
-    div-float v1, v4, v1
+    div-float p6, v4, p6
 
-    add-float v2, v1, p3
+    add-float v2, p6, p3
 
-    if-lt p2, p4, :cond_0
+    if-lt p1, p4, :cond_0
 
-    if-gt p2, p5, :cond_0
+    if-gt p1, p5, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p6, 0x1
 
-    move v5, v1
+    move v5, p6
 
     goto :goto_1
 
@@ -1342,26 +1309,24 @@
     move v5, p0
 
     :goto_1
-    iget v3, p6, Lcom/google/android/material/carousel/KeylineState$Keyline;->mask:F
+    iget v3, p2, Lcom/google/android/material/carousel/KeylineState$Keyline;->mask:F
 
-    iget-boolean v6, p6, Lcom/google/android/material/carousel/KeylineState$Keyline;->isAnchor:Z
+    iget-boolean v6, p2, Lcom/google/android/material/carousel/KeylineState$Keyline;->isAnchor:Z
 
-    iget v7, p6, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
-
-    move-object v1, p1
+    iget v7, p2, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
 
     invoke-virtual/range {v1 .. v7}, Lcom/google/android/material/carousel/KeylineState$Builder;->addKeyline(FFFZZF)Lcom/google/android/material/carousel/KeylineState$Builder;
 
-    iget p6, p6, Lcom/google/android/material/carousel/KeylineState$Keyline;->maskedItemSize:F
+    iget p2, p2, Lcom/google/android/material/carousel/KeylineState$Keyline;->maskedItemSize:F
 
-    add-float/2addr p3, p6
+    add-float/2addr p3, p2
 
-    add-int/lit8 p2, p2, 0x1
+    add-int/lit8 p1, p1, 0x1
 
     goto :goto_0
 
     :cond_1
-    invoke-virtual {p1}, Lcom/google/android/material/carousel/KeylineState$Builder;->build()Lcom/google/android/material/carousel/KeylineState;
+    invoke-virtual {v1}, Lcom/google/android/material/carousel/KeylineState$Builder;->build()Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object p0
 
@@ -1369,7 +1334,7 @@
 .end method
 
 .method private static shiftKeylineStateForPadding(Lcom/google/android/material/carousel/KeylineState;FFZF)Lcom/google/android/material/carousel/KeylineState;
-    .locals 18
+    .locals 16
 
     new-instance v0, Ljava/util/ArrayList;
 
@@ -1379,169 +1344,172 @@
 
     invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    new-instance v1, Lcom/google/android/material/carousel/KeylineState$Builder;
+    new-instance v2, Lcom/google/android/material/carousel/KeylineState$Builder;
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/material/carousel/KeylineState;->getItemSize()F
 
-    move-result v2
+    move-result v1
 
     move/from16 v3, p2
 
-    invoke-direct {v1, v2, v3}, Lcom/google/android/material/carousel/KeylineState$Builder;-><init>(FF)V
+    invoke-direct {v2, v1, v3}, Lcom/google/android/material/carousel/KeylineState$Builder;-><init>(FF)V
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/material/carousel/KeylineState;->getNumberOfNonAnchorKeylines()I
 
-    move-result v2
+    move-result v1
 
-    int-to-float v2, v2
+    int-to-float v1, v1
 
-    div-float v11, p1, v2
+    div-float v1, p1, v1
 
-    const/4 v12, 0x0
+    const/4 v11, 0x0
 
     if-eqz p3, :cond_0
 
-    move/from16 v2, p1
+    move/from16 v3, p1
 
     goto :goto_0
 
     :cond_0
-    move v2, v12
+    move v3, v11
 
     :goto_0
-    const/4 v13, 0x0
+    const/4 v12, 0x0
 
-    move v14, v2
+    move v13, v3
 
-    move v15, v13
+    move v14, v12
 
     :goto_1
     invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
-    move-result v2
+    move-result v3
 
-    if-ge v15, v2, :cond_5
+    if-ge v14, v3, :cond_5
 
-    invoke-virtual {v0, v15}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v0, v14}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v3
 
-    check-cast v2, Lcom/google/android/material/carousel/KeylineState$Keyline;
+    check-cast v3, Lcom/google/android/material/carousel/KeylineState$Keyline;
 
-    iget-boolean v3, v2, Lcom/google/android/material/carousel/KeylineState$Keyline;->isAnchor:Z
+    iget-boolean v4, v3, Lcom/google/android/material/carousel/KeylineState$Keyline;->isAnchor:Z
 
-    if-eqz v3, :cond_1
+    if-eqz v4, :cond_1
 
-    iget v3, v2, Lcom/google/android/material/carousel/KeylineState$Keyline;->locOffset:F
+    iget v4, v3, Lcom/google/android/material/carousel/KeylineState$Keyline;->locOffset:F
 
-    iget v4, v2, Lcom/google/android/material/carousel/KeylineState$Keyline;->mask:F
+    move v5, v4
 
-    iget v5, v2, Lcom/google/android/material/carousel/KeylineState$Keyline;->maskedItemSize:F
+    iget v4, v3, Lcom/google/android/material/carousel/KeylineState$Keyline;->mask:F
+
+    move v6, v5
+
+    iget v5, v3, Lcom/google/android/material/carousel/KeylineState$Keyline;->maskedItemSize:F
 
     const/4 v7, 0x1
 
-    iget v8, v2, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
+    iget v8, v3, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
+
+    move v3, v6
 
     const/4 v6, 0x0
 
-    move-object v2, v1
-
     invoke-virtual/range {v2 .. v8}, Lcom/google/android/material/carousel/KeylineState$Builder;->addKeyline(FFFZZF)Lcom/google/android/material/carousel/KeylineState$Builder;
 
-    goto :goto_5
+    move/from16 v15, p4
+
+    goto :goto_6
 
     :cond_1
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/material/carousel/KeylineState;->getFirstFocalKeylineIndex()I
 
-    move-result v3
+    move-result v4
 
-    if-lt v15, v3, :cond_2
+    if-lt v14, v4, :cond_2
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/material/carousel/KeylineState;->getLastFocalKeylineIndex()I
 
-    move-result v3
+    move-result v4
 
-    if-gt v15, v3, :cond_2
+    if-gt v14, v4, :cond_2
 
-    const/4 v3, 0x1
+    const/4 v4, 0x1
 
-    move v6, v3
+    move v6, v4
 
     goto :goto_2
 
     :cond_2
-    move v6, v13
+    move v6, v12
 
     :goto_2
-    iget v3, v2, Lcom/google/android/material/carousel/KeylineState$Keyline;->maskedItemSize:F
+    iget v4, v3, Lcom/google/android/material/carousel/KeylineState$Keyline;->maskedItemSize:F
 
-    sub-float v10, v3, v11
+    sub-float v5, v4, v1
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/material/carousel/KeylineState;->getItemSize()F
 
-    move-result v3
+    move-result v4
 
-    move/from16 v9, p4
+    move/from16 v15, p4
 
-    invoke-static {v10, v3, v9}, Lcom/google/android/material/carousel/CarouselStrategy;->getChildMaskPercentage(FFF)F
+    invoke-static {v5, v4, v15}, Lcom/google/android/material/carousel/CarouselStrategy;->getChildMaskPercentage(FFF)F
 
     move-result v4
 
-    const/high16 v3, 0x40000000    # 2.0f
+    const/high16 v7, 0x40000000    # 2.0f
 
-    div-float v3, v10, v3
+    div-float v7, v5, v7
 
-    add-float/2addr v3, v14
+    add-float/2addr v7, v13
 
-    iget v5, v2, Lcom/google/android/material/carousel/KeylineState$Keyline;->locOffset:F
+    iget v8, v3, Lcom/google/android/material/carousel/KeylineState$Keyline;->locOffset:F
 
-    sub-float v5, v3, v5
+    sub-float v8, v7, v8
 
-    iget v8, v2, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
+    iget v3, v3, Lcom/google/android/material/carousel/KeylineState$Keyline;->cutoff:F
 
     if-eqz p3, :cond_3
 
-    move/from16 v16, v5
+    move v9, v8
 
     goto :goto_3
 
     :cond_3
-    move/from16 v16, v12
+    move v9, v11
 
     :goto_3
     if-eqz p3, :cond_4
 
-    move/from16 v17, v12
+    move v10, v11
+
+    :goto_4
+    move v8, v3
+
+    move v3, v7
+
+    goto :goto_5
+
+    :cond_4
+    move v10, v8
 
     goto :goto_4
 
-    :cond_4
-    move/from16 v17, v5
-
-    :goto_4
+    :goto_5
     const/4 v7, 0x0
-
-    move-object v2, v1
-
-    move v5, v10
-
-    move/from16 v9, v16
-
-    move/from16 v16, v10
-
-    move/from16 v10, v17
 
     invoke-virtual/range {v2 .. v10}, Lcom/google/android/material/carousel/KeylineState$Builder;->addKeyline(FFFZZFFF)Lcom/google/android/material/carousel/KeylineState$Builder;
 
-    add-float v14, v14, v16
+    add-float/2addr v13, v5
 
-    :goto_5
-    add-int/lit8 v15, v15, 0x1
+    :goto_6
+    add-int/lit8 v14, v14, 0x1
 
     goto :goto_1
 
     :cond_5
-    invoke-virtual {v1}, Lcom/google/android/material/carousel/KeylineState$Builder;->build()Lcom/google/android/material/carousel/KeylineState;
+    invoke-virtual {v2}, Lcom/google/android/material/carousel/KeylineState$Builder;->build()Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object v0
 
@@ -1593,7 +1561,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v0, p0}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v0, p0}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1946,7 +1914,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v0, p0}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v0, p0}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 

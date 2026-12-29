@@ -109,7 +109,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
     sget-object v0, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->LEFT:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
@@ -283,7 +283,7 @@
 
     invoke-virtual {p1, p0, p2, v4, v5}, Landroidx/constraintlayout/core/LinearSystem;->addGreaterThan(Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;II)V
 
-    goto :goto_3
+    return-void
 
     :cond_7
     iget p2, p0, Landroidx/constraintlayout/core/widgets/Guideline;->mRelativeEnd:I
@@ -316,7 +316,7 @@
 
     invoke-virtual {p1, v1, p2, v4, v5}, Landroidx/constraintlayout/core/LinearSystem;->addGreaterThan(Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;II)V
 
-    goto :goto_3
+    return-void
 
     :cond_8
     iget p2, p0, Landroidx/constraintlayout/core/widgets/Guideline;->mRelativePercent:F
@@ -409,7 +409,7 @@
 
     invoke-virtual {p0}, Landroidx/constraintlayout/core/widgets/Guideline;->inferRelativePercentPosition()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget v0, p0, Landroidx/constraintlayout/core/widgets/Guideline;->mRelativePercent:F
@@ -422,7 +422,7 @@
 
     invoke-virtual {p0}, Landroidx/constraintlayout/core/widgets/Guideline;->inferRelativeEndPosition()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget v0, p0, Landroidx/constraintlayout/core/widgets/Guideline;->mRelativeEnd:I
@@ -432,7 +432,6 @@
     invoke-virtual {p0}, Landroidx/constraintlayout/core/widgets/Guideline;->inferRelativeBeginPosition()V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -717,12 +716,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -848,7 +846,7 @@
 
     if-ne v0, p1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     iput p1, p0, Landroidx/constraintlayout/core/widgets/Guideline;->mOrientation:I
@@ -901,6 +899,7 @@
     goto :goto_1
 
     :cond_2
+    :goto_2
     return-void
 .end method
 
@@ -946,7 +945,7 @@
 
     invoke-virtual {p0, v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setWidth(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0, v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setX(I)V
@@ -965,6 +964,5 @@
 
     invoke-virtual {p0, v1}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setHeight(I)V
 
-    :goto_0
     return-void
 .end method

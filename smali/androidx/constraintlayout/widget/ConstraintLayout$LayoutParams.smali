@@ -2882,7 +2882,7 @@
 
     iput v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
-    goto :goto_5
+    return-void
 
     :cond_13
     iget p1, p0, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->leftToRight:I
@@ -2900,7 +2900,6 @@
     iput v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
     :cond_14
-    :goto_5
     return-void
 .end method
 
@@ -3007,17 +3006,23 @@
 
     cmpl-float v0, v0, v2
 
-    if-nez v0, :cond_6
+    if-nez v0, :cond_7
 
     iget v0, p0, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->guideBegin:I
 
-    if-ne v0, v5, :cond_6
+    if-ne v0, v5, :cond_7
 
     iget v0, p0, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->guideEnd:I
 
-    if-eq v0, v5, :cond_8
+    if-eq v0, v5, :cond_6
+
+    goto :goto_0
 
     :cond_6
+    return-void
+
+    :cond_7
+    :goto_0
     iput-boolean v1, p0, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->isGuideline:Z
 
     iput-boolean v1, p0, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->horizontalDimensionFixed:Z
@@ -3028,7 +3033,7 @@
 
     instance-of v0, v0, Landroidx/constraintlayout/core/widgets/Guideline;
 
-    if-nez v0, :cond_7
+    if-nez v0, :cond_8
 
     new-instance v0, Landroidx/constraintlayout/core/widgets/Guideline;
 
@@ -3036,7 +3041,7 @@
 
     iput-object v0, p0, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->widget:Landroidx/constraintlayout/core/widgets/ConstraintWidget;
 
-    :cond_7
+    :cond_8
     iget-object v0, p0, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->widget:Landroidx/constraintlayout/core/widgets/ConstraintWidget;
 
     check-cast v0, Landroidx/constraintlayout/core/widgets/Guideline;
@@ -3045,6 +3050,5 @@
 
     invoke-virtual {v0, p0}, Landroidx/constraintlayout/core/widgets/Guideline;->setOrientation(I)V
 
-    :cond_8
     return-void
 .end method

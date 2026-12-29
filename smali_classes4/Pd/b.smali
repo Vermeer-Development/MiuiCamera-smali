@@ -1,95 +1,111 @@
-.class public final synthetic LPd/b;
-.super Ljava/lang/Object;
+.class public final enum LPd/b;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
-# interfaces
-.implements Lzf/l;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "LPd/b;",
+        ">;"
+    }
+.end annotation
 
 
-# instance fields
-.field public final synthetic a:LPd/c;
+# static fields
+.field public static final enum a:LPd/b;
 
-.field public final synthetic b:LNd/e;
+.field public static final enum b:LPd/b;
 
-.field public final synthetic c:Lqe/k;
+.field public static final enum c:LPd/b;
 
-.field public final synthetic d:Ljava/lang/String;
+.field public static final synthetic d:[LPd/b;
 
 
 # direct methods
-.method public synthetic constructor <init>(LPd/c;LNd/e;Lqe/k;Ljava/lang/String;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, LPd/b;
 
-    iput-object p1, p0, LPd/b;->a:LPd/c;
+    const-string v1, "MISMATCH"
 
-    iput-object p2, p0, LPd/b;->b:LNd/e;
+    const/4 v2, 0x0
 
-    iput-object p3, p0, LPd/b;->c:Lqe/k;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    iput-object p4, p0, LPd/b;->d:Ljava/lang/String;
+    sput-object v0, LPd/b;->a:LPd/b;
+
+    new-instance v1, LPd/b;
+
+    const-string v2, "NON_DOWNLOAD"
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v2, LPd/b;
+
+    const-string v3, "DOWNLOADING"
+
+    const/4 v4, 0x2
+
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v2, LPd/b;->b:LPd/b;
+
+    new-instance v3, LPd/b;
+
+    const-string v4, "FINISHED"
+
+    const/4 v5, 0x3
+
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v3, LPd/b;->c:LPd/b;
+
+    filled-new-array {v0, v1, v2, v3}, [LPd/b;
+
+    move-result-object v0
+
+    sput-object v0, LPd/b;->d:[LPd/b;
 
     return-void
 .end method
 
+.method public constructor <init>()V
+    .locals 0
 
-# virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+    const/4 p0, 0x0
 
-    check-cast p1, Ljava/lang/Throwable;
+    throw p0
+.end method
 
-    iget-object v0, p0, LPd/b;->a:LPd/c;
+.method public static valueOf(Ljava/lang/String;)LPd/b;
+    .locals 1
 
-    iget-object v0, v0, LPd/c;->b:Ljava/util/HashMap;
+    const-class v0, LPd/b;
 
-    sget-object v1, LNd/b;->a:LNd/b;
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    iget-object v2, p0, LPd/b;->b:LNd/e;
+    move-result-object p0
 
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    move-result-object p1
-
-    iget-object v0, p0, LPd/b;->c:Lqe/k;
-
-    iget-object p0, p0, LPd/b;->d:Ljava/lang/String;
-
-    iget-object v3, v0, Lqe/k;->a:Lqe/l;
-
-    iget-object v3, v3, Lqe/l;->j:LU1/a;
-
-    iget-object v0, v0, Lqe/k;->b:Ljava/lang/String;
-
-    if-eqz v3, :cond_0
-
-    iget-object v3, v3, LU1/a;->b:Ljava/lang/Object;
-
-    check-cast v3, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;
-
-    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v4
-
-    new-instance v5, Lte/a;
-
-    invoke-direct {v5, v3, v0, v2, v1}, Lte/a;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;Ljava/lang/String;LNd/e;LNd/b;)V
-
-    invoke-virtual {v4, v5}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
-
-    :cond_0
-    new-instance v1, Lqe/j;
-
-    invoke-direct {v1, v0, p0, p1}, Lqe/j;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    const-string p0, "KIT_EditorViewModel"
-
-    invoke-static {p0, v1}, Lcom/faceunity/toolbox/utils/FULogger;->e(Ljava/lang/String;Lzf/a;)V
-
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    check-cast p0, LPd/b;
 
     return-object p0
+.end method
+
+.method public static values()[LPd/b;
+    .locals 1
+
+    sget-object v0, LPd/b;->d:[LPd/b;
+
+    invoke-virtual {v0}, [LPd/b;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [LPd/b;
+
+    return-object v0
 .end method

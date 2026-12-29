@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Ljava/util/Iterator;
-.implements LAf/a;
+.implements LDf/a;
 
 
 # annotations
@@ -23,7 +23,7 @@
         "Ljava/util/Iterator<",
         "Landroid/graphics/Rect;",
         ">;",
-        "LAf/a;"
+        "LDf/a;"
     }
 .end annotation
 

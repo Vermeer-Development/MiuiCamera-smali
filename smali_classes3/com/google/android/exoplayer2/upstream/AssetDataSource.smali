@@ -177,16 +177,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_4
-
     :cond_0
     const-string v1, "/"
 
@@ -283,7 +273,9 @@
     .catch Lcom/google/android/exoplayer2/upstream/AssetDataSource$AssetDataSourceException; {:try_start_1 .. :try_end_1} :catch_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
 
-    :goto_2
+    :catch_0
+    move-exception p0
+
     new-instance p1, Lcom/google/android/exoplayer2/upstream/AssetDataSource$AssetDataSourceException;
 
     instance-of v0, p0, Ljava/io/FileNotFoundException;
@@ -292,17 +284,19 @@
 
     const/16 v0, 0x7d5
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_5
     const/16 v0, 0x7d0
 
-    :goto_3
+    :goto_2
     invoke-direct {p1, p0, v0}, Lcom/google/android/exoplayer2/upstream/AssetDataSource$AssetDataSourceException;-><init>(Ljava/lang/Throwable;I)V
 
     throw p1
 
-    :goto_4
+    :catch_1
+    move-exception p0
+
     throw p0
 .end method
 

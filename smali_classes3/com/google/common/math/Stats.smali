@@ -7,10 +7,10 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
+.annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
-.annotation build Lcom/google/common/annotations/GwtIncompatible;
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
 .end annotation
 
 .annotation runtime Lcom/google/common/math/ElementTypesAreNonnullByDefault;
@@ -592,7 +592,7 @@
 
     invoke-static {v0, v2, v1, v3}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;II)V
 
-    new-instance v0, Lcom/google/common/math/Stats;
+    new-instance v4, Lcom/google/common/math/Stats;
 
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->getLong()J
 
@@ -614,11 +614,9 @@
 
     move-result-wide v13
 
-    move-object v4, v0
-
     invoke-direct/range {v4 .. v14}, Lcom/google/common/math/Stats;-><init>(JDDDD)V
 
-    return-object v0
+    return-object v4
 .end method
 
 
@@ -633,10 +631,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 5
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, 0x0
 
@@ -730,7 +724,9 @@
 
     if-nez p0, :cond_2
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
     return v0

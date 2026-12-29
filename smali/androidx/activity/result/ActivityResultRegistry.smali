@@ -30,7 +30,7 @@
         "data",
         "Landroidx/activity/result/ActivityResultRegistry$CallbackAndContract;",
         "callbackAndContract",
-        "Lkf/A;",
+        "Lnf/x;",
         "doDispatch",
         "(Ljava/lang/String;ILandroid/content/Intent;Landroidx/activity/result/ActivityResultRegistry$CallbackAndContract;)V",
         "registerKey",
@@ -349,7 +349,7 @@
 
     invoke-interface {p0, p1}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object p4, p0, Landroidx/activity/result/ActivityResultRegistry;->parsedPendingResults:Ljava/util/Map;
@@ -364,7 +364,6 @@
 
     invoke-virtual {p0, p1, p4}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -373,13 +372,13 @@
 
     sget-object v0, Landroidx/activity/result/ActivityResultRegistry$generateRandomNumber$1;->INSTANCE:Landroidx/activity/result/ActivityResultRegistry$generateRandomNumber$1;
 
-    invoke-static {v0}, LPg/m;->I(Lzf/a;)LPg/h;
+    invoke-static {v0}, LSg/m;->u(LCf/a;)LSg/h;
 
     move-result-object v0
 
-    check-cast v0, LPg/a;
+    check-cast v0, LSg/a;
 
-    invoke-virtual {v0}, LPg/a;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v0}, LSg/a;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
@@ -518,7 +517,7 @@
 
     invoke-interface {p2, p0}, Landroidx/activity/result/ActivityResultCallback;->onActivityResult(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     sget-object p2, Landroidx/lifecycle/Lifecycle$Event;->ON_STOP:Landroidx/lifecycle/Lifecycle$Event;
@@ -529,7 +528,7 @@
 
     invoke-interface {p0, p1}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     sget-object p2, Landroidx/lifecycle/Lifecycle$Event;->ON_DESTROY:Landroidx/lifecycle/Lifecycle$Event;
@@ -539,7 +538,6 @@
     invoke-virtual {p0, p1}, Landroidx/activity/result/ActivityResultRegistry;->unregister$activity_release(Ljava/lang/String;)V
 
     :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -733,7 +731,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     const-string v0, "KEY_COMPONENT_ACTIVITY_REGISTERED_RCS"
@@ -867,7 +865,7 @@
 .method public final onSaveInstanceState(Landroid/os/Bundle;)V
     .locals 2
 
-    const-string v0, "outState"
+    const-string/jumbo v0, "outState"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1222,7 +1220,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-static {v2, p1, v1}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, p1, v1}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 

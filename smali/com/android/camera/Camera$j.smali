@@ -41,19 +41,19 @@
         .end annotation
     .end param
 
-    sget-object v0, Lcom/android/camera/Camera;->b2:Ljava/util/concurrent/atomic/AtomicBoolean;
+    sget-object v0, Lcom/android/camera/Camera;->a2:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     iget-object p0, p0, Lcom/android/camera/Camera$j;->a:Lcom/android/camera/Camera;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result v0
 
     if-nez v0, :cond_3
 
-    invoke-static {}, Ls0/j;->g()Z
+    invoke-static {}, Lu0/i;->g()Z
 
     move-result v0
 
@@ -62,9 +62,9 @@
     goto :goto_1
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object v0, p0, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
-    iget-object v0, v0, Lo5/f;->r:Landroid/util/Size;
+    iget-object v0, v0, Lq5/f;->r:Landroid/util/Size;
 
     invoke-virtual {v0}, Landroid/util/Size;->getWidth()I
 
@@ -72,9 +72,9 @@
 
     if-nez v0, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object v0, p0, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
-    iget-object v0, v0, Lo5/f;->r:Landroid/util/Size;
+    iget-object v0, v0, Lq5/f;->r:Landroid/util/Size;
 
     invoke-virtual {v0}, Landroid/util/Size;->getHeight()I
 
@@ -85,9 +85,9 @@
     goto :goto_1
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object v0, p0, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
-    iget-object v0, v0, Lo5/f;->r:Landroid/util/Size;
+    iget-object v0, v0, Lq5/f;->r:Landroid/util/Size;
 
     invoke-virtual {v0}, Landroid/util/Size;->getWidth()I
 
@@ -95,9 +95,9 @@
 
     if-ne p3, v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object v0, p0, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
-    iget-object v0, v0, Lo5/f;->r:Landroid/util/Size;
+    iget-object v0, v0, Lq5/f;->r:Landroid/util/Size;
 
     invoke-virtual {v0}, Landroid/util/Size;->getHeight()I
 
@@ -113,11 +113,11 @@
     const/4 v0, 0x4
 
     :goto_0
-    invoke-virtual {p0, v0}, Lcom/android/camera/Camera;->zj(I)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/Camera;->Aj(I)V
 
     :cond_3
     :goto_1
-    iget-object v0, p0, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object v0, p0, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
     if-eqz v0, :cond_4
 
@@ -127,7 +127,7 @@
 
     const-string v2, " height = "
 
-    invoke-static {p2, p3, v0, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p3, v0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
@@ -141,33 +141,33 @@
 
     new-array v0, v0, [Ljava/lang/Object;
 
-    iget-object v1, p0, Lcom/android/camera/Camera;->W0:Ljava/lang/String;
+    iget-object v1, p0, Lcom/android/camera/Camera;->V0:Ljava/lang/String;
 
     invoke-static {v1, p2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, p0, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object p0, p0, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
     invoke-interface {p1}, Landroid/view/SurfaceHolder;->getSurface()Landroid/view/Surface;
 
     move-result-object p1
 
-    iget-object p2, p0, Lo5/f;->p:LPe/g;
+    iget-object p2, p0, Lq5/f;->p:LRe/h;
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const-string v0, "PreviewRenderEngine"
 
-    const-string v1, "onSurfaceChanged start"
+    const-string/jumbo v1, "onSurfaceChanged start"
 
     invoke-static {v0, v1}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    new-instance v1, LPe/d;
+    new-instance v1, LRe/e;
 
-    invoke-direct {v1, p2, p1, p3, p4}, LPe/d;-><init>(LPe/g;Landroid/view/Surface;II)V
+    invoke-direct {v1, p2, p1, p3, p4}, LRe/e;-><init>(LRe/h;Landroid/view/Surface;II)V
 
-    invoke-virtual {p2, v1}, LPe/g;->k(Ljava/lang/Runnable;)V
+    invoke-virtual {p2, v1}, LRe/h;->k(Ljava/lang/Runnable;)V
 
-    const-string p1, "onSurfaceChanged end"
+    const-string/jumbo p1, "onSurfaceChanged end"
 
     invoke-static {v0, p1}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -175,17 +175,17 @@
 
     invoke-direct {p1, p3, p4}, Landroid/util/Size;-><init>(II)V
 
-    iput-object p1, p0, Lo5/f;->r:Landroid/util/Size;
+    iput-object p1, p0, Lq5/f;->r:Landroid/util/Size;
 
-    iget-object p1, p0, Lo5/f;->k:Lcom/android/camera/module/BaseModule;
+    iget-object p1, p0, Lq5/f;->k:Lcom/android/camera/module/BaseModule;
 
     if-eqz p1, :cond_4
 
-    new-instance p2, LPe/e;
+    new-instance p2, LBd/a;
 
-    invoke-direct {p2, p0, p1}, LPe/e;-><init>(Lo5/f;Lo5/j;)V
+    invoke-direct {p2, p0, p1}, LBd/a;-><init>(Lq5/f;Lq5/j;)V
 
-    invoke-virtual {p0, p2}, Lo5/f;->t(Ljava/lang/Runnable;)V
+    invoke-virtual {p0, p2}, Lq5/f;->t(Ljava/lang/Runnable;)V
 
     :cond_4
     return-void
@@ -198,25 +198,25 @@
         .end annotation
     .end param
 
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object p1
 
     const-string v0, "5.1:surfaceViewCreate"
 
-    invoke-virtual {p1, v0}, LL3/n;->c(Ljava/lang/String;)J
+    invoke-virtual {p1, v0}, LN3/m;->c(Ljava/lang/String;)J
 
     iget-object p0, p0, Lcom/android/camera/Camera$j;->a:Lcom/android/camera/Camera;
 
-    iget-object p1, p0, Lcom/android/camera/ActivityBase;->f0:Lcom/android/camera/ui/g;
+    iget-object p1, p0, Lcom/android/camera/ActivityBase;->e0:Lcom/android/camera/ui/f;
 
-    invoke-static {}, Ls0/j;->g()Z
+    invoke-static {}, Lu0/i;->g()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result v0
 
@@ -291,29 +291,29 @@
 
     :cond_1
     :goto_0
-    iget-object p0, p0, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object p0, p0, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
     if-eqz p0, :cond_2
 
-    iget-object p0, p0, Lo5/f;->p:LPe/g;
+    iget-object p0, p0, Lq5/f;->p:LRe/h;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const-string p1, "PreviewRenderEngine"
 
-    const-string v0, "onSurfaceCreated start"
+    const-string/jumbo v0, "onSurfaceCreated start"
 
     invoke-static {p1, v0}, Lcom/xiaomi/renderengine/log/LogRE;->k(Ljava/lang/String;Ljava/lang/String;)V
 
-    new-instance v0, LA/S1;
+    new-instance v0, LC/T0;
 
-    const/16 v1, 0x8
+    const/16 v1, 0x9
 
-    invoke-direct {v0, p0, v1}, LA/S1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/T0;-><init>(Ljava/lang/Object;I)V
 
-    invoke-virtual {p0, v0}, LPe/g;->k(Ljava/lang/Runnable;)V
+    invoke-virtual {p0, v0}, LRe/h;->k(Ljava/lang/Runnable;)V
 
-    const-string p0, "onSurfaceCreated end"
+    const-string/jumbo p0, "onSurfaceCreated end"
 
     invoke-static {p1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -330,25 +330,25 @@
 
     iget-object p0, p0, Lcom/android/camera/Camera$j;->a:Lcom/android/camera/Camera;
 
-    iget-object p0, p0, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object p0, p0, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
     if-eqz p0, :cond_2
 
-    iget-object p0, p0, Lo5/f;->p:LPe/g;
+    iget-object p0, p0, Lq5/f;->p:LRe/h;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const-string p1, "PreviewRenderEngine"
 
-    const-string v0, "onSurfaceDestroyed start"
+    const-string/jumbo v0, "onSurfaceDestroyed start"
 
     invoke-static {p1, v0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v0, p0, LPe/g;->s:Lo5/a;
+    iget-object v0, p0, LRe/h;->s:Lq5/a;
 
     if-eqz v0, :cond_0
 
-    iget-object v0, v0, Lo5/a;->a:Ljava/lang/ref/WeakReference;
+    iget-object v0, v0, Lq5/a;->a:Ljava/lang/ref/WeakReference;
 
     invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
@@ -362,49 +362,49 @@
 
     check-cast v0, Lcom/android/camera/ui/h0;
 
-    invoke-interface {v0}, Lcom/android/camera/ui/h0;->R()LA/L2;
+    invoke-interface {v0}, Lcom/android/camera/ui/h0;->S()LC/o2;
 
     move-result-object v0
 
-    iget-object v0, v0, LA/L2;->y:LA/U2;
+    iget-object v0, v0, LC/o2;->y:LC/x2;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, LA/U2;->releaseRender()V
+    invoke-interface {v0}, LC/x2;->releaseRender()V
 
     :cond_0
-    iget-object v0, p0, LPe/g;->G:Laf/s;
+    iget-object v0, p0, LRe/h;->G:Ldf/s;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v1, LEc/a;
+    new-instance v1, LGc/a;
 
-    new-instance v2, LG1/c;
+    new-instance v2, LC/a1;
 
-    const/16 v3, 0xe
+    const/16 v3, 0x18
 
-    invoke-direct {v2, v0, v3}, LG1/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v3}, LC/a1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v1, v2}, LEc/a;-><init>(Ljava/lang/Runnable;)V
+    invoke-direct {v1, v2}, LGc/a;-><init>(Ljava/lang/Runnable;)V
 
     const-wide/16 v2, 0xbb8
 
-    invoke-virtual {p0, v1, v2, v3}, LPe/g;->l(LEc/a;J)Z
+    invoke-virtual {p0, v1, v2, v3}, LRe/h;->l(LGc/a;J)Z
 
     move-result v1
 
     if-nez v1, :cond_1
 
-    new-instance v1, LG1/c;
+    new-instance v1, LC/a1;
 
-    const/16 v2, 0xe
+    const/16 v2, 0x18
 
-    invoke-direct {v1, v0, v2}, LG1/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, v2}, LC/a1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-virtual {p0, v1}, LPe/g;->k(Ljava/lang/Runnable;)V
+    invoke-virtual {p0, v1}, LRe/h;->k(Ljava/lang/Runnable;)V
 
     :cond_1
-    const-string p0, "onSurfaceDestroyed end"
+    const-string/jumbo p0, "onSurfaceDestroyed end"
 
     invoke-static {p1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 

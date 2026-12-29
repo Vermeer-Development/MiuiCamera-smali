@@ -255,12 +255,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -283,12 +282,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -413,7 +411,7 @@
 
     if-ne p1, v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-super {p0, p1}, Landroid/widget/TextView;->setKeyListener(Landroid/text/method/KeyListener;)V
@@ -427,6 +425,7 @@
     invoke-super {p0, v3}, Landroid/view/View;->setLongClickable(Z)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 

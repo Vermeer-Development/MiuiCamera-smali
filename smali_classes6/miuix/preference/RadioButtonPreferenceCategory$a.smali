@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LJi/f;
+.implements LNi/f;
 
 
 # annotations
@@ -101,7 +101,7 @@
     if-eqz p2, :cond_4
 
     :cond_2
-    invoke-static {p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->h(Landroidx/preference/Preference;)Lmiuix/preference/RadioButtonPreferenceCategory$d;
+    invoke-static {p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->g(Landroidx/preference/Preference;)Lmiuix/preference/RadioButtonPreferenceCategory$d;
 
     move-result-object p1
 
@@ -120,7 +120,7 @@
 
     invoke-virtual {p0, p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->j(Lmiuix/preference/RadioButtonPreferenceCategory$d;)V
 
-    invoke-virtual {p0, p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->i(Lmiuix/preference/RadioButtonPreferenceCategory$d;)V
+    invoke-virtual {p0, p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->h(Lmiuix/preference/RadioButtonPreferenceCategory$d;)V
 
     :cond_4
     :goto_1
@@ -139,13 +139,13 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->h(Landroidx/preference/Preference;)Lmiuix/preference/RadioButtonPreferenceCategory$d;
+    invoke-static {p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->g(Landroidx/preference/Preference;)Lmiuix/preference/RadioButtonPreferenceCategory$d;
 
     move-result-object p1
 
     invoke-virtual {p0, p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->j(Lmiuix/preference/RadioButtonPreferenceCategory$d;)V
 
-    invoke-virtual {p0, p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->i(Lmiuix/preference/RadioButtonPreferenceCategory$d;)V
+    invoke-virtual {p0, p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->h(Lmiuix/preference/RadioButtonPreferenceCategory$d;)V
 
     return-void
 .end method

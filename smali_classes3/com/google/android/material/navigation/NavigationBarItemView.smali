@@ -423,9 +423,9 @@
 
     move-result-object p0
 
-    move-object v0, p0
+    check-cast p0, Landroid/widget/FrameLayout;
 
-    check-cast v0, Landroid/widget/FrameLayout;
+    return-object p0
 
     :cond_0
     return-object v0
@@ -438,13 +438,12 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    iget-object v0, p0, Lcom/google/android/material/navigation/NavigationBarItemView;->icon:Landroid/widget/ImageView;
+    iget-object p0, p0, Lcom/google/android/material/navigation/NavigationBarItemView;->icon:Landroid/widget/ImageView;
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method private getItemVisiblePosition()I
@@ -589,12 +588,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -613,12 +611,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -942,7 +939,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-eqz p1, :cond_1
@@ -962,6 +959,7 @@
     invoke-static {v0, p1, p0}, Lcom/google/android/material/badge/BadgeUtils;->attachBadgeDrawable(Lcom/google/android/material/badge/BadgeDrawable;Landroid/view/View;Landroid/widget/FrameLayout;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -1096,14 +1094,13 @@
 
     iput-object v0, p0, Lcom/google/android/material/navigation/NavigationBarItemView;->activeIndicatorTransform:Lcom/google/android/material/navigation/NavigationBarItemView$ActiveIndicatorTransform;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Lcom/google/android/material/navigation/NavigationBarItemView;->ACTIVE_INDICATOR_LABELED_TRANSFORM:Lcom/google/android/material/navigation/NavigationBarItemView$ActiveIndicatorTransform;
 
     iput-object v0, p0, Lcom/google/android/material/navigation/NavigationBarItemView;->activeIndicatorTransform:Lcom/google/android/material/navigation/NavigationBarItemView$ActiveIndicatorTransform;
 
-    :goto_0
     return-void
 .end method
 
@@ -1769,7 +1766,7 @@
 
     if-ne v0, p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/material/navigation/NavigationBarItemView;->hasBadge()Z
@@ -1802,6 +1799,7 @@
     invoke-direct {p0, p1}, Lcom/google/android/material/navigation/NavigationBarItemView;->tryAttachBadgeToAnchor(Landroid/view/View;)V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
@@ -2172,14 +2170,13 @@
 
     invoke-static {p0, p1}, Landroidx/core/view/ViewCompat;->setPointerIcon(Landroid/view/View;Landroidx/core/view/PointerIconCompat;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
 
     invoke-static {p0, p1}, Landroidx/core/view/ViewCompat;->setPointerIcon(Landroid/view/View;Landroidx/core/view/PointerIconCompat;)V
 
-    :goto_0
     return-void
 .end method
 

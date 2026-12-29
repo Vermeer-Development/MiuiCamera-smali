@@ -22,7 +22,7 @@
         "T",
         "",
         "newValue",
-        "Lkf/A;",
+        "Lnf/x;",
         "onConstraintChanged",
         "(Ljava/lang/Object;)V",
         "work-runtime_release"

@@ -19,7 +19,7 @@
         "Lcom/faceunity/core/camera/base/FUAbstractCamera;",
         "<init>",
         "()V",
-        "Lkf/A;",
+        "Lnf/x;",
         "initCameraInfo",
         "openCamera",
         "startPreview",
@@ -318,25 +318,25 @@
 
     iget p1, p3, Landroid/graphics/RectF;->left:F
 
-    invoke-static {p1}, LBf/a;->w(F)I
+    invoke-static {p1}, Lpc/e;->h(F)I
 
     move-result p1
 
     iget p2, p3, Landroid/graphics/RectF;->top:F
 
-    invoke-static {p2}, LBf/a;->w(F)I
+    invoke-static {p2}, Lpc/e;->h(F)I
 
     move-result p2
 
     iget p4, p3, Landroid/graphics/RectF;->right:F
 
-    invoke-static {p4}, LBf/a;->w(F)I
+    invoke-static {p4}, Lpc/e;->h(F)I
 
     move-result p4
 
     iget p3, p3, Landroid/graphics/RectF;->bottom:F
 
-    invoke-static {p3}, LBf/a;->w(F)I
+    invoke-static {p3}, Lpc/e;->h(F)I
 
     move-result p3
 
@@ -534,20 +534,16 @@
 
     if-le p1, p0, :cond_0
 
-    :goto_0
-    move p1, p0
-
-    goto :goto_1
+    return p0
 
     :cond_0
     const/16 p0, -0x3e8
 
     if-ge p1, p0, :cond_1
 
-    goto :goto_0
+    return p0
 
     :cond_1
-    :goto_1
     return p1
 .end method
 
@@ -590,7 +586,9 @@
 
     invoke-virtual {p0}, Landroid/hardware/Camera$Parameters;->getZoomRatios()Ljava/util/List;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v0
@@ -696,192 +694,183 @@
 .end method
 
 .method private final handleFocusMetering(Landroid/hardware/Camera;FFIIIIII)V
-    .locals 10
-
-    move-object v7, p0
-
-    move-object v8, p1
+    .locals 8
 
     invoke-virtual {p1}, Landroid/hardware/Camera;->getParameters()Landroid/hardware/Camera$Parameters;
 
-    move-result-object v9
-
-    move v0, p4
-
-    int-to-float v0, v0
-
-    div-float v0, p2, v0
-
-    move/from16 v3, p7
-
-    int-to-float v1, v3
-
-    mul-float/2addr v1, v0
-
-    move v0, p5
-
-    int-to-float v0, v0
-
-    div-float v0, p3, v0
-
-    move/from16 v4, p6
-
-    int-to-float v2, v4
-
-    mul-float/2addr v2, v0
-
-    move-object v0, p0
-
-    move/from16 v5, p8
-
-    move/from16 v6, p9
-
-    invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/camera/impl/FUCamera1Impl;->calculateTapArea(FFIIII)Landroid/graphics/Rect;
-
     move-result-object v0
 
-    const-string v1, "parameters"
+    int-to-float p4, p4
 
-    invoke-static {v9, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    div-float/2addr p2, p4
 
-    invoke-virtual {v9}, Landroid/hardware/Camera$Parameters;->getFocusMode()Ljava/lang/String;
+    int-to-float p4, p7
 
-    move-result-object v1
+    mul-float v2, p2, p4
 
-    new-instance v2, Ljava/util/ArrayList;
+    int-to-float p2, p5
 
-    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+    div-float/2addr p3, p2
 
-    new-instance v3, Landroid/hardware/Camera$Area;
+    int-to-float p2, p6
 
-    const/16 v4, 0x3e8
+    mul-float v3, p3, p2
 
-    invoke-direct {v3, v0, v4}, Landroid/hardware/Camera$Area;-><init>(Landroid/graphics/Rect;I)V
+    move-object v1, p0
 
-    invoke-interface {v2, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    move v5, p6
 
-    new-instance v3, Ljava/util/ArrayList;
+    move v4, p7
 
-    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+    move/from16 v6, p8
 
-    new-instance v5, Landroid/hardware/Camera$Area;
+    move/from16 v7, p9
 
-    new-instance v6, Landroid/graphics/Rect;
+    invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/camera/impl/FUCamera1Impl;->calculateTapArea(FFIIII)Landroid/graphics/Rect;
 
-    invoke-direct {v6, v0}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
+    move-result-object p2
 
-    invoke-direct {v5, v6, v4}, Landroid/hardware/Camera$Area;-><init>(Landroid/graphics/Rect;I)V
+    const-string p3, "parameters"
 
-    invoke-interface {v3, v5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-static {v0, p3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v9}, Landroid/hardware/Camera$Parameters;->getMaxNumFocusAreas()I
+    invoke-virtual {v0}, Landroid/hardware/Camera$Parameters;->getFocusMode()Ljava/lang/String;
 
-    move-result v0
+    move-result-object p3
 
-    const-string v4, "auto"
+    new-instance p4, Ljava/util/ArrayList;
 
-    if-lez v0, :cond_2
+    invoke-direct {p4}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-static {v1, v4}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    new-instance p5, Landroid/hardware/Camera$Area;
 
-    move-result v0
+    const/16 p6, 0x3e8
 
-    if-nez v0, :cond_0
+    invoke-direct {p5, p2, p6}, Landroid/hardware/Camera$Area;-><init>(Landroid/graphics/Rect;I)V
 
-    const-string v0, "macro"
+    invoke-interface {p4, p5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    new-instance p5, Ljava/util/ArrayList;
 
-    move-result v0
+    invoke-direct {p5}, Ljava/util/ArrayList;-><init>()V
 
-    if-nez v0, :cond_0
+    new-instance v2, Landroid/hardware/Camera$Area;
 
-    const-string v0, "continuous-picture"
+    new-instance v3, Landroid/graphics/Rect;
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-direct {v3, p2}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
 
-    move-result v0
+    invoke-direct {v2, v3, p6}, Landroid/hardware/Camera$Area;-><init>(Landroid/graphics/Rect;I)V
 
-    if-nez v0, :cond_0
+    invoke-interface {p5, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    const-string v0, "continuous-video"
+    invoke-virtual {v0}, Landroid/hardware/Camera$Parameters;->getMaxNumFocusAreas()I
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    move-result p2
 
-    move-result v0
+    const-string p6, "auto"
 
-    if-eqz v0, :cond_2
+    if-lez p2, :cond_2
+
+    invoke-static {p3, p6}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_0
+
+    const-string p2, "macro"
+
+    invoke-static {p3, p2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_0
+
+    const-string p2, "continuous-picture"
+
+    invoke-static {p3, p2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_0
+
+    const-string p2, "continuous-video"
+
+    invoke-static {p3, p2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_2
 
     :cond_0
-    invoke-virtual {v9, v4}, Landroid/hardware/Camera$Parameters;->setFocusMode(Ljava/lang/String;)V
+    invoke-virtual {v0, p6}, Landroid/hardware/Camera$Parameters;->setFocusMode(Ljava/lang/String;)V
 
-    invoke-virtual {v9, v2}, Landroid/hardware/Camera$Parameters;->setFocusAreas(Ljava/util/List;)V
+    invoke-virtual {v0, p4}, Landroid/hardware/Camera$Parameters;->setFocusAreas(Ljava/util/List;)V
 
-    invoke-virtual {v9}, Landroid/hardware/Camera$Parameters;->getMaxNumMeteringAreas()I
+    invoke-virtual {v0}, Landroid/hardware/Camera$Parameters;->getMaxNumMeteringAreas()I
 
-    move-result v0
+    move-result p2
 
-    if-lez v0, :cond_1
+    if-lez p2, :cond_1
 
-    invoke-virtual {v9, v3}, Landroid/hardware/Camera$Parameters;->setMeteringAreas(Ljava/util/List;)V
+    invoke-virtual {v0, p5}, Landroid/hardware/Camera$Parameters;->setMeteringAreas(Ljava/util/List;)V
 
     :cond_1
     invoke-virtual {p1}, Landroid/hardware/Camera;->cancelAutoFocus()V
 
-    invoke-virtual {p1, v9}, Landroid/hardware/Camera;->setParameters(Landroid/hardware/Camera$Parameters;)V
+    invoke-virtual {p1, v0}, Landroid/hardware/Camera;->setParameters(Landroid/hardware/Camera$Parameters;)V
 
-    new-instance v0, Lcom/faceunity/core/camera/impl/FUCamera1Impl$handleFocusMetering$1;
+    new-instance p2, Lcom/faceunity/core/camera/impl/FUCamera1Impl$handleFocusMetering$1;
 
-    invoke-direct {v0, p0, v1}, Lcom/faceunity/core/camera/impl/FUCamera1Impl$handleFocusMetering$1;-><init>(Lcom/faceunity/core/camera/impl/FUCamera1Impl;Ljava/lang/String;)V
+    invoke-direct {p2, p0, p3}, Lcom/faceunity/core/camera/impl/FUCamera1Impl$handleFocusMetering$1;-><init>(Lcom/faceunity/core/camera/impl/FUCamera1Impl;Ljava/lang/String;)V
 
-    invoke-virtual {p1, v0}, Landroid/hardware/Camera;->autoFocus(Landroid/hardware/Camera$AutoFocusCallback;)V
+    invoke-virtual {p1, p2}, Landroid/hardware/Camera;->autoFocus(Landroid/hardware/Camera$AutoFocusCallback;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    invoke-virtual {v9}, Landroid/hardware/Camera$Parameters;->getMaxNumMeteringAreas()I
+    invoke-virtual {v0}, Landroid/hardware/Camera$Parameters;->getMaxNumMeteringAreas()I
 
-    move-result v0
+    move-result p2
 
-    if-lez v0, :cond_4
+    if-lez p2, :cond_4
 
-    invoke-virtual {v9}, Landroid/hardware/Camera$Parameters;->getSupportedFocusModes()Ljava/util/List;
+    invoke-virtual {v0}, Landroid/hardware/Camera$Parameters;->getSupportedFocusModes()Ljava/util/List;
 
-    move-result-object v0
+    move-result-object p2
 
-    invoke-interface {v0, v4}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+    invoke-interface {p2, p6}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
 
-    move-result v0
+    move-result p2
 
-    if-nez v0, :cond_3
+    if-nez p2, :cond_3
 
-    const-string v0, "KIT_FUCamera1Impl"
+    const-string p2, "KIT_FUCamera1Impl"
 
-    const-string v2, "handleFocusMetering: not support focus"
+    const-string p4, "handleFocusMetering: not support focus"
 
-    invoke-static {v0, v2}, Lcom/faceunity/toolbox/utils/FULogger;->w(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p4}, Lcom/faceunity/toolbox/utils/FULogger;->w(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
-    invoke-virtual {v9, v3}, Landroid/hardware/Camera$Parameters;->setMeteringAreas(Ljava/util/List;)V
+    invoke-virtual {v0, p5}, Landroid/hardware/Camera$Parameters;->setMeteringAreas(Ljava/util/List;)V
 
     invoke-virtual {p1}, Landroid/hardware/Camera;->cancelAutoFocus()V
 
-    invoke-virtual {p1, v9}, Landroid/hardware/Camera;->setParameters(Landroid/hardware/Camera$Parameters;)V
+    invoke-virtual {p1, v0}, Landroid/hardware/Camera;->setParameters(Landroid/hardware/Camera$Parameters;)V
 
-    new-instance v0, Lcom/faceunity/core/camera/impl/FUCamera1Impl$handleFocusMetering$2;
+    new-instance p2, Lcom/faceunity/core/camera/impl/FUCamera1Impl$handleFocusMetering$2;
 
-    invoke-direct {v0, p0, v1}, Lcom/faceunity/core/camera/impl/FUCamera1Impl$handleFocusMetering$2;-><init>(Lcom/faceunity/core/camera/impl/FUCamera1Impl;Ljava/lang/String;)V
+    invoke-direct {p2, p0, p3}, Lcom/faceunity/core/camera/impl/FUCamera1Impl$handleFocusMetering$2;-><init>(Lcom/faceunity/core/camera/impl/FUCamera1Impl;Ljava/lang/String;)V
 
-    invoke-virtual {p1, v0}, Landroid/hardware/Camera;->autoFocus(Landroid/hardware/Camera$AutoFocusCallback;)V
+    invoke-virtual {p1, p2}, Landroid/hardware/Camera;->autoFocus(Landroid/hardware/Camera$AutoFocusCallback;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    invoke-virtual {p1, v0}, Landroid/hardware/Camera;->autoFocus(Landroid/hardware/Camera$AutoFocusCallback;)V
+    invoke-virtual {p1, p0}, Landroid/hardware/Camera;->autoFocus(Landroid/hardware/Camera$AutoFocusCallback;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1041,7 +1030,7 @@
 
     int-to-float v1, v1
 
-    invoke-static {v1, v0, p2, v0}, LA/y3;->a(FFFF)F
+    invoke-static {v1, v0, p2, v0}, LA2/l;->c(FFFF)F
 
     move-result p2
 
@@ -1073,7 +1062,7 @@
 
     invoke-virtual {p1, v0}, Landroid/hardware/Camera$Parameters;->setFocusMode(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string v0, "continuous-picture"
@@ -1086,7 +1075,7 @@
 
     invoke-virtual {p1, v0}, Landroid/hardware/Camera$Parameters;->setFocusMode(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const-string v0, "auto"
@@ -1100,7 +1089,6 @@
     invoke-virtual {p1, v0}, Landroid/hardware/Camera$Parameters;->setFocusMode(Ljava/lang/String;)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -1211,7 +1199,19 @@
     const/4 v0, 0x1
 
     :goto_0
+    move v4, p1
+
+    move v5, p2
+
+    move v2, p3
+
+    move v3, p4
+
+    move v8, p5
+
     move v9, v0
+
+    move-object v0, p0
 
     goto :goto_1
 
@@ -1221,18 +1221,6 @@
     goto :goto_0
 
     :goto_1
-    move-object v0, p0
-
-    move v2, p3
-
-    move v3, p4
-
-    move v4, p1
-
-    move v5, p2
-
-    move v8, p5
-
     invoke-direct/range {v0 .. v9}, Lcom/faceunity/core/camera/impl/FUCamera1Impl;->handleFocusMetering(Landroid/hardware/Camera;FFIIIIII)V
 
     :cond_2
@@ -1675,7 +1663,7 @@
     :goto_2
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "startPreview failed,  mCameraTexId:"
+    const-string v1, "startPreview failed,  mCameraTexId:"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

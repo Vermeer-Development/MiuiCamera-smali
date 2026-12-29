@@ -39,7 +39,7 @@
 
     iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$d;->a:Lmiuix/appcompat/internal/app/widget/ActionBarContextView;
 
-    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->S0:Landroid/widget/Scroller;
+    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->R0:Landroid/widget/Scroller;
 
     invoke-virtual {v1}, Landroid/widget/Scroller;->computeScrollOffset()Z
 
@@ -47,21 +47,21 @@
 
     if-eqz v1, :cond_2
 
-    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->S0:Landroid/widget/Scroller;
+    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->R0:Landroid/widget/Scroller;
 
     invoke-virtual {v1}, Landroid/widget/Scroller;->getCurrY()I
 
     move-result v1
 
-    iget v2, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->L0:I
+    iget v2, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
 
     sub-int/2addr v1, v2
 
-    iput v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
+    iput v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->J0:I
 
     invoke-virtual {v0}, Landroid/view/View;->requestLayout()V
 
-    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->S0:Landroid/widget/Scroller;
+    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->R0:Landroid/widget/Scroller;
 
     invoke-virtual {v1}, Landroid/widget/Scroller;->isFinished()Z
 
@@ -71,16 +71,16 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget-object p0, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->S0:Landroid/widget/Scroller;
+    iget-object p0, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->R0:Landroid/widget/Scroller;
 
     invoke-virtual {p0}, Landroid/widget/Scroller;->getCurrY()I
 
     move-result p0
 
-    iget v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->L0:I
+    iget v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
 
     if-ne p0, v1, :cond_1
 
@@ -88,18 +88,18 @@
 
     invoke-virtual {v0, p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->setExpandState(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    iget-object p0, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->S0:Landroid/widget/Scroller;
+    iget-object p0, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->R0:Landroid/widget/Scroller;
 
     invoke-virtual {p0}, Landroid/widget/Scroller;->getCurrY()I
 
     move-result p0
 
-    iget v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->L0:I
+    iget v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
 
-    iget-object v2, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->J0:Landroid/widget/FrameLayout;
+    iget-object v2, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/FrameLayout;
 
     invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -114,6 +114,5 @@
     invoke-virtual {v0, p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->setExpandState(I)V
 
     :cond_2
-    :goto_0
     return-void
 .end method

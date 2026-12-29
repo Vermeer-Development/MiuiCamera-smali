@@ -333,19 +333,3 @@
 
     return-void
 .end method
-
-.method public static a(I)Ljava/lang/String;
-    .locals 2
-
-    sget-object v0, Lmiuix/view/g;->a:Landroidx/collection/SparseArrayCompat;
-
-    const-string v1, "IllegalFeedback"
-
-    invoke-virtual {v0, p0, v1}, Landroidx/collection/SparseArrayCompat;->get(ILjava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/String;
-
-    return-object p0
-.end method

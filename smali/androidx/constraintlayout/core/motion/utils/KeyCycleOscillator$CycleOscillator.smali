@@ -474,13 +474,12 @@
 
     iput-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mCurveFit:Landroidx/constraintlayout/core/motion/utils/CurveFit;
 
-    goto :goto_1
+    return-void
 
     :cond_3
     const/4 p1, 0x0
 
     iput-object p1, p0, Landroidx/constraintlayout/core/motion/utils/KeyCycleOscillator$CycleOscillator;->mCurveFit:Landroidx/constraintlayout/core/motion/utils/CurveFit;
 
-    :goto_1
     return-void
 .end method

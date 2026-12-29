@@ -26,7 +26,7 @@
         "sink",
         "(Ljava/io/File;)Lokio/Sink;",
         "appendingSink",
-        "Lkf/A;",
+        "Lnf/x;",
         "delete",
         "(Ljava/io/File;)V",
         "",

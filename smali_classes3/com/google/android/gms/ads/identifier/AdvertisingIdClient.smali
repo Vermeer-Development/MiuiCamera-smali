@@ -10,9 +10,6 @@
     }
 .end annotation
 
-.annotation runtime Ljavax/annotation/ParametersAreNonnullByDefault;
-.end annotation
-
 
 # static fields
 .field private static final zzg:Ljava/lang/Object;
@@ -120,7 +117,7 @@
 .end method
 
 .method public static getAdvertisingIdInfo(Landroid/content/Context;)Lcom/google/android/gms/ads/identifier/AdvertisingIdClient$Info;
-    .locals 19
+    .locals 16
     .param p0    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -198,28 +195,30 @@
 
     invoke-static {v2, v4}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    invoke-static/range {p0 .. p0}, Lcom/google/android/gms/ads/identifier/zzd;->zza(Landroid/content/Context;)Lcom/google/android/gms/ads/identifier/zzd;
+    invoke-static {v3}, Lcom/google/android/gms/ads/identifier/zzd;->zza(Landroid/content/Context;)Lcom/google/android/gms/ads/identifier/zzd;
 
     move-result-object v2
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    move-result-wide v13
+    move-result-wide v11
 
-    const/4 v15, -0x1
+    const/4 v13, -0x1
 
     :try_start_1
-    invoke-direct {v1, v15}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zzf(I)Lcom/google/android/gms/ads/identifier/AdvertisingIdClient$Info;
+    invoke-direct {v1, v13}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zzf(I)Lcom/google/android/gms/ads/identifier/AdvertisingIdClient$Info;
 
-    move-result-object v16
+    move-result-object v4
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    move-result-wide v3
+    move-result-wide v5
 
-    sub-long v11, v3, v13
+    sub-long v7, v5, v11
 
     const-string v9, ""
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_5
 
     const/4 v10, 0x0
 
@@ -229,67 +228,109 @@
 
     move-object v3, v1
 
-    move-object/from16 v4, v16
-
-    move-wide v7, v11
-
+    :try_start_2
     invoke-virtual/range {v3 .. v10}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zze(Lcom/google/android/gms/ads/identifier/AdvertisingIdClient$Info;ZFJLjava/lang/String;Ljava/lang/Throwable;)Z
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_4
 
+    move-wide v14, v7
+
+    move-wide v8, v11
+
+    :try_start_3
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v3
+    move-result-wide v10
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
     move-result-wide v5
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_3
 
-    sub-long/2addr v5, v13
+    sub-long/2addr v5, v8
 
     const/4 v7, 0x0
 
-    long-to-int v10, v5
+    long-to-int v12, v5
 
     const v6, 0x8a49
 
     move-object v5, v2
 
-    move-wide v8, v13
-
-    move-wide/from16 v17, v11
-
-    move v12, v10
-
-    move-wide v10, v3
-
+    :try_start_4
     invoke-virtual/range {v5 .. v12}, Lcom/google/android/gms/ads/identifier/zzd;->zzc(IIJJI)V
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
-    const-string v3, "AdvertisingIdClient"
+    move-object v1, v5
 
-    new-instance v4, Ljava/lang/StringBuilder;
+    move-wide v11, v8
 
-    invoke-direct {v4, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    :try_start_5
+    const-string v2, "AdvertisingIdClient"
 
-    move-wide/from16 v5, v17
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-direct {v5, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v14, v15}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     const-string v0, "ms"
 
-    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v3, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
-    return-object v16
+    return-object v4
 
     :catchall_1
     move-exception v0
 
+    :goto_3
+    move-object v10, v0
+
+    goto :goto_6
+
+    :catchall_2
+    move-exception v0
+
+    move-object v1, v5
+
+    :goto_4
+    move-wide v11, v8
+
+    goto :goto_3
+
+    :catchall_3
+    move-exception v0
+
+    move-object v1, v2
+
+    goto :goto_4
+
+    :catchall_4
+    move-exception v0
+
+    :goto_5
+    move-object v1, v2
+
+    goto :goto_3
+
+    :catchall_5
+    move-exception v0
+
+    move-object v3, v1
+
+    goto :goto_5
+
+    :goto_6
     const-wide/16 v7, -0x1
 
     const-string v9, ""
@@ -300,73 +341,67 @@
 
     const/4 v6, 0x0
 
-    move-object v3, v1
-
-    move-object v10, v0
-
     invoke-virtual/range {v3 .. v10}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zze(Lcom/google/android/gms/ads/identifier/AdvertisingIdClient$Info;ZFJLjava/lang/String;Ljava/lang/Throwable;)Z
 
-    instance-of v1, v0, Ljava/io/IOException;
+    move-object v0, v10
 
-    if-nez v1, :cond_5
+    instance-of v2, v0, Ljava/io/IOException;
 
-    instance-of v1, v0, Lcom/google/android/gms/common/GooglePlayServicesNotAvailableException;
+    if-nez v2, :cond_5
 
-    if-nez v1, :cond_4
+    instance-of v2, v0, Lcom/google/android/gms/common/GooglePlayServicesNotAvailableException;
 
-    instance-of v1, v0, Lcom/google/android/gms/common/GooglePlayServicesRepairableException;
+    if-nez v2, :cond_4
 
-    if-nez v1, :cond_3
+    instance-of v2, v0, Lcom/google/android/gms/common/GooglePlayServicesRepairableException;
 
-    instance-of v1, v0, Ljava/lang/IllegalStateException;
+    if-nez v2, :cond_3
 
-    if-eqz v1, :cond_2
+    instance-of v2, v0, Ljava/lang/IllegalStateException;
 
-    const/16 v1, 0x8
+    if-eqz v2, :cond_2
 
-    :goto_3
-    move v7, v1
-
-    goto :goto_4
+    const/16 v13, 0x8
 
     :cond_2
-    move v7, v15
+    :goto_7
+    move-wide v8, v11
 
-    goto :goto_4
+    move v7, v13
+
+    goto :goto_8
 
     :cond_3
-    const/16 v1, 0x10
+    const/16 v13, 0x10
 
-    goto :goto_3
+    goto :goto_7
 
     :cond_4
-    const/16 v1, 0x9
+    const/16 v13, 0x9
 
-    goto :goto_3
+    goto :goto_7
 
     :cond_5
-    const/4 v1, 0x1
+    const/4 v13, 0x1
 
-    goto :goto_3
+    goto :goto_7
 
-    :goto_4
+    :goto_8
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v10
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    move-result-wide v3
+    move-result-wide v2
 
-    sub-long/2addr v3, v13
+    sub-long/2addr v2, v8
 
-    long-to-int v12, v3
+    long-to-int v12, v2
 
     const v6, 0x8a49
 
-    move-object v5, v2
-
-    move-wide v8, v13
+    move-object v5, v1
 
     invoke-virtual/range {v5 .. v12}, Lcom/google/android/gms/ads/identifier/zzd;->zzc(IIJJI)V
 
@@ -390,48 +425,46 @@
         }
     .end annotation
 
-    new-instance v6, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;
-
-    const/4 v4, 0x0
+    new-instance v1, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;
 
     const/4 v5, 0x0
 
-    const-wide/16 v2, -0x1
+    const/4 v6, 0x0
 
-    move-object v0, v6
+    const-wide/16 v3, -0x1
 
-    move-object v1, p0
+    move-object v2, p0
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;-><init>(Landroid/content/Context;JZZ)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;-><init>(Landroid/content/Context;JZZ)V
 
     const/4 p0, 0x0
 
     :try_start_0
-    invoke-virtual {v6, p0}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zzc(Z)V
+    invoke-virtual {v1, p0}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zzc(Z)V
 
     const-string p0, "Calling this from your main thread can lead to deadlock"
 
     invoke-static {p0}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotMainThread(Ljava/lang/String;)V
 
-    monitor-enter v6
+    monitor-enter v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     :try_start_1
-    invoke-virtual {v6}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zzd()V
+    invoke-virtual {v1}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zzd()V
 
-    iget-object p0, v6, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zza:Lcom/google/android/gms/common/BlockingServiceConnection;
+    iget-object p0, v1, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zza:Lcom/google/android/gms/common/BlockingServiceConnection;
 
     invoke-static {p0}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object p0, v6, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zzb:Lcom/google/android/gms/internal/ads_identifier/zzf;
+    iget-object p0, v1, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zzb:Lcom/google/android/gms/internal/ads_identifier/zzf;
 
     invoke-static {p0}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
     :try_start_2
-    iget-object p0, v6, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zzb:Lcom/google/android/gms/internal/ads_identifier/zzf;
+    iget-object p0, v1, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zzb:Lcom/google/android/gms/internal/ads_identifier/zzf;
 
     invoke-interface {p0}, Lcom/google/android/gms/internal/ads_identifier/zzf;->zzd()Z
 
@@ -441,49 +474,55 @@
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
     :try_start_3
-    monitor-exit v6
+    monitor-exit v1
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
     :try_start_4
-    invoke-virtual {v6}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zzb()V
+    invoke-virtual {v1}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zzb()V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    invoke-virtual {v6}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zza()V
+    invoke-virtual {v1}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zza()V
 
     return p0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
     :catchall_1
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     :try_start_5
     const-string v0, "AdvertisingIdClient"
 
-    const-string v1, "GMS remote exception "
+    const-string v2, "GMS remote exception "
 
-    invoke-static {v0, v1, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {v0, v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     new-instance v0, Ljava/io/IOException;
 
-    const-string v1, "Remote exception"
+    const-string v2, "Remote exception"
 
-    invoke-direct {v0, v1, p0}, Ljava/io/IOException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-direct {v0, v2, p0}, Ljava/io/IOException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     throw v0
 
     :goto_0
-    monitor-exit v6
+    monitor-exit v1
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
@@ -493,7 +532,7 @@
     .catchall {:try_start_6 .. :try_end_6} :catchall_0
 
     :goto_1
-    invoke-virtual {v6}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zza()V
+    invoke-virtual {v1}, Lcom/google/android/gms/ads/identifier/AdvertisingIdClient;->zza()V
 
     throw p0
 .end method

@@ -1,472 +1,248 @@
 .class public final LF5/a;
-.super Lp6/d;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # static fields
-.field public static final A:Z
+.field public static final g:LF5/a;
 
 
 # instance fields
-.field public final n:Z
+.field public final a:Ljava/lang/String;
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+.end field
 
-.field public final o:Z
+.field public final b:Z
 
-.field public final p:Ljava/lang/String;
+.field public final c:Z
 
-.field public final q:Landroid/text/TextPaint;
+.field public final d:Ljava/lang/String;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+.end field
 
-.field public final r:I
+.field public final e:Z
 
-.field public final s:Landroid/graphics/drawable/Drawable;
-
-.field public final t:I
-
-.field public final u:I
-
-.field public final v:Ljava/lang/String;
-
-.field public final w:Landroid/text/TextPaint;
-
-.field public final x:Ljava/lang/String;
-
-.field public final y:Landroid/text/TextPaint;
-
-.field public final z:F
+.field public final f:Lcom/xiaomi/cam/watermark/b;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+.end field
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 7
 
-    const-string v0, "ro.miui.ui.font.mi_font_path"
+    new-instance v0, LF5/a;
 
-    const-string/jumbo v1, "system/fonts/MiLanProVF.ttf"
+    const/4 v5, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, LFa/b;->i(Ljava/lang/String;)Z
-
-    move-result v0
-
-    sput-boolean v0, LF5/a;->A:Z
-
-    return-void
-.end method
-
-.method public constructor <init>(IIZZFLjava/lang/String;Landroid/text/TextPaint;ILandroid/graphics/drawable/Drawable;IILjava/lang/String;Landroid/text/TextPaint;Ljava/lang/String;Landroid/text/TextPaint;)V
-    .locals 0
-
-    invoke-direct {p0, p1, p2}, Lp6/d;-><init>(II)V
-
-    iput-boolean p3, p0, LF5/a;->n:Z
-
-    iput-boolean p4, p0, LF5/a;->o:Z
-
-    iput p5, p0, LF5/a;->z:F
-
-    iput-object p6, p0, LF5/a;->p:Ljava/lang/String;
-
-    iput-object p7, p0, LF5/a;->q:Landroid/text/TextPaint;
-
-    iput p8, p0, LF5/a;->r:I
-
-    iput-object p9, p0, LF5/a;->s:Landroid/graphics/drawable/Drawable;
-
-    iput p10, p0, LF5/a;->t:I
-
-    iput p11, p0, LF5/a;->u:I
-
-    iput-object p12, p0, LF5/a;->v:Ljava/lang/String;
-
-    iput-object p13, p0, LF5/a;->w:Landroid/text/TextPaint;
-
-    iput-object p14, p0, LF5/a;->x:Ljava/lang/String;
-
-    iput-object p15, p0, LF5/a;->y:Landroid/text/TextPaint;
-
-    return-void
-.end method
-
-.method public static o(Landroid/graphics/Typeface;F)Landroid/text/TextPaint;
-    .locals 2
-
-    new-instance v0, Landroid/text/TextPaint;
-
-    const/4 v1, 0x1
-
-    invoke-direct {v0, v1}, Landroid/text/TextPaint;-><init>(I)V
-
-    invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setTextSize(F)V
-
-    const/4 p1, -0x1
-
-    invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setColor(I)V
-
-    invoke-virtual {v0, p0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
-
-    const/high16 p0, -0x80000000
-
-    const/high16 p1, 0x3f800000    # 1.0f
+    const/4 v6, 0x0
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, p1, v1, v1, p0}, Landroid/graphics/Paint;->setShadowLayer(FFFI)V
+    const-string v2, ""
 
-    sget-object p0, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
+    const/4 v3, 0x0
 
-    invoke-virtual {v0, p0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    const/4 v4, 0x0
 
-    const p0, 0x3db851ec    # 0.09f
+    invoke-direct/range {v0 .. v6}, LF5/a;-><init>(Lcom/xiaomi/cam/watermark/b;Ljava/lang/String;ZZLjava/lang/String;Z)V
 
-    invoke-virtual {v0, p0}, Landroid/graphics/Paint;->setLetterSpacing(F)V
+    sput-object v0, LF5/a;->g:LF5/a;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/xiaomi/cam/watermark/b;Ljava/lang/String;ZZLjava/lang/String;Z)V
+    .locals 0
+    .param p1    # Lcom/xiaomi/cam/watermark/b;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p5    # Ljava/lang/String;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LF5/a;->f:Lcom/xiaomi/cam/watermark/b;
+
+    iput-object p2, p0, LF5/a;->a:Ljava/lang/String;
+
+    iput-boolean p3, p0, LF5/a;->b:Z
+
+    iput-boolean p4, p0, LF5/a;->c:Z
+
+    iput-object p5, p0, LF5/a;->d:Ljava/lang/String;
+
+    iput-boolean p6, p0, LF5/a;->e:Z
+
+    return-void
+.end method
+
+.method public static b()LF5/a;
+    .locals 8
+
+    sget-object v0, Ly9/I;->m:Ly9/I;
+
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_2
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ly9/M;->x()V
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v0
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    invoke-virtual {v0, v3, v4}, Ly9/M;->w(J)V
+
+    new-instance v1, LF5/a;
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->p()LJc/a;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LJc/a;->w()LMc/a;
+
+    move-result-object v0
+
+    iget-object v3, v0, LMc/a;->q:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    if-eqz v3, :cond_1
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->I()Z
+
+    move-result v4
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v5
+
+    iget-object v5, v5, Ly9/M;->d:Lorg/json/JSONObject;
+
+    if-eqz v5, :cond_0
+
+    const-string v0, "dynamic_effect_switch"
+
+    const/4 v6, 0x1
+
+    invoke-virtual {v5, v0, v6}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;Z)Z
+
+    move-result v5
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ly9/M;->l()Ljava/lang/String;
+
+    move-result-object v6
+
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Ly9/M;->r()Ljava/lang/Boolean;
+
+    move-result-object v7
+
+    invoke-virtual {v0, v7}, Ljava/lang/Boolean;->equals(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    invoke-direct/range {v1 .. v7}, LF5/a;-><init>(Lcom/xiaomi/cam/watermark/b;Ljava/lang/String;ZZLjava/lang/String;Z)V
+
+    return-object v1
+
+    :cond_0
+    const-string v1, "jsonObject"
+
+    invoke-static {v1}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_1
+    const-string v1, "position"
+
+    invoke-static {v1}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_2
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const-string v1, "CloudWmParallelData"
+
+    const-string v2, "getCloudWmParallelData-> watermarkItem is null"
+
+    invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    sget-object v0, LF5/a;->g:LF5/a;
 
     return-object v0
 .end method
 
 
 # virtual methods
-.method public final n(Landroid/graphics/Canvas;Landroid/graphics/Bitmap;)V
-    .locals 20
+.method public final a()Lcom/xiaomi/camera/bean/CloudWmAttribute;
+    .locals 2
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
 
-    move-object/from16 v0, p0
+    iget-object p0, p0, LF5/a;->f:Lcom/xiaomi/cam/watermark/b;
 
-    move-object/from16 v1, p1
+    if-nez p0, :cond_0
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    const/4 p0, 0x0
 
-    const-string v3, "onDraw: bitmap size = "
+    new-array p0, p0, [Ljava/lang/Object;
 
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string v0, "CloudWmParallelData"
 
-    invoke-virtual/range {p2 .. p2}, Landroid/graphics/Bitmap;->getWidth()I
+    const-string v1, "getCloudWmAttribute return null"
 
-    move-result v3
+    invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const/4 p0, 0x0
 
-    const-string/jumbo v3, "x"
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual/range {p2 .. p2}, Landroid/graphics/Bitmap;->getHeight()I
-
-    move-result v3
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v3, ", mIsOneLine="
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-boolean v3, v0, LF5/a;->n:Z
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string v4, ", mIsLTR="
-
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-boolean v4, v0, LF5/a;->o:Z
-
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    const/4 v5, 0x0
-
-    new-array v6, v5, [Ljava/lang/Object;
-
-    const-string v7, "WestCoastDeviceWaterMarkTexture"
-
-    invoke-static {v7, v2, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v2, v0, LF5/a;->q:Landroid/text/TextPaint;
-
-    invoke-virtual {v2}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
-
-    move-result-object v6
-
-    const/4 v7, 0x0
-
-    iget v8, v0, LF5/a;->t:I
-
-    iget v9, v0, LF5/a;->r:I
-
-    iget v10, v0, LF5/a;->u:I
-
-    iget-object v11, v0, LF5/a;->s:Landroid/graphics/drawable/Drawable;
-
-    iget-object v12, v0, LF5/a;->v:Ljava/lang/String;
-
-    iget-object v13, v0, LF5/a;->p:Ljava/lang/String;
-
-    iget-object v14, v0, LF5/a;->w:Landroid/text/TextPaint;
-
-    if-eqz v3, :cond_0
-
-    iget v3, v6, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
-    neg-int v4, v3
-
-    int-to-float v4, v4
-
-    iget v0, v0, Lp6/b;->d:I
-
-    iget v6, v6, Landroid/graphics/Paint$FontMetricsInt;->descent:I
-
-    sub-int/2addr v6, v3
-
-    sub-int/2addr v0, v6
-
-    int-to-float v0, v0
-
-    const/high16 v3, 0x40000000    # 2.0f
-
-    div-float/2addr v0, v3
-
-    add-float/2addr v0, v4
-
-    invoke-virtual {v1, v13, v7, v0, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    invoke-virtual {v2, v13}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result v2
-
-    invoke-virtual {v1, v12, v2, v0, v14}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    invoke-virtual {v14, v12}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result v0
-
-    add-float/2addr v0, v2
-
-    int-to-float v2, v9
-
-    add-float/2addr v0, v2
-
-    float-to-int v0, v0
-
-    add-int/2addr v8, v0
-
-    invoke-virtual {v11, v0, v5, v8, v10}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
-    invoke-virtual {v11, v1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
-
-    goto/16 :goto_1
+    return-object p0
 
     :cond_0
-    sget-boolean v3, LF5/a;->A:Z
+    new-instance v0, Lcom/xiaomi/camera/bean/CloudWmAttribute;
 
-    if-eqz v3, :cond_1
+    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
 
-    const/16 v3, 0xc
+    move-result-object v1
 
-    goto :goto_0
+    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->F()[B
 
-    :cond_1
-    const/16 v3, 0x1c
+    move-result-object p0
 
-    :goto_0
-    iget v15, v6, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+    invoke-direct {v0, v1, p0}, Lcom/xiaomi/camera/bean/CloudWmAttribute;-><init>(Ljava/lang/String;[B)V
 
-    iget v5, v6, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
-    sub-int/2addr v15, v5
-
-    invoke-static {v15, v10}, Ljava/lang/Math;->max(II)I
-
-    move-result v5
-
-    invoke-static {v15, v10}, Ljava/lang/Math;->min(II)I
-
-    move-result v15
-
-    iget v7, v0, LF5/a;->z:F
-
-    const/high16 v17, 0x3f000000    # 0.5f
-
-    move/from16 v18, v7
-
-    iget-object v7, v0, LF5/a;->y:Landroid/text/TextPaint;
-
-    iget-object v0, v0, LF5/a;->x:Ljava/lang/String;
-
-    if-eqz v4, :cond_2
-
-    sub-int v4, v5, v15
-
-    int-to-float v4, v4
-
-    mul-float v4, v4, v17
-
-    iget v6, v6, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
-    int-to-float v6, v6
-
-    sub-float/2addr v4, v6
-
-    const/4 v6, 0x0
-
-    invoke-virtual {v1, v13, v6, v4, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    invoke-virtual {v2, v13}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result v2
-
-    invoke-virtual {v1, v12, v2, v4, v14}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    invoke-virtual {v14, v12}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result v4
-
-    add-float/2addr v4, v2
-
-    int-to-float v2, v9
-
-    add-float/2addr v4, v2
-
-    float-to-int v2, v4
-
-    add-int/2addr v8, v2
-
-    const/4 v4, 0x0
-
-    invoke-virtual {v11, v2, v4, v8, v10}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
-    invoke-virtual {v11, v1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
-
-    int-to-float v2, v5
-
-    int-to-float v3, v3
-
-    mul-float v3, v3, v18
-
-    add-float/2addr v3, v2
-
-    invoke-virtual {v14}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
-
-    move-result-object v2
-
-    iget v2, v2, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
-    int-to-float v2, v2
-
-    sub-float/2addr v3, v2
-
-    const/4 v2, 0x0
-
-    invoke-virtual {v1, v0, v2, v3, v7}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    goto :goto_1
-
-    :cond_2
-    invoke-virtual/range {p2 .. p2}, Landroid/graphics/Bitmap;->getWidth()I
-
-    move-result v4
-
-    int-to-float v4, v4
-
-    invoke-virtual {v2, v13}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result v16
-
-    invoke-virtual {v14, v12}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result v19
-
-    add-float v19, v19, v16
-
-    int-to-float v9, v9
-
-    add-float v19, v19, v9
-
-    move/from16 v16, v3
-
-    int-to-float v3, v8
-
-    add-float v19, v19, v3
-
-    sub-float v4, v4, v19
-
-    sub-int v3, v5, v15
-
-    int-to-float v3, v3
-
-    mul-float v3, v3, v17
-
-    iget v6, v6, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
-    int-to-float v6, v6
-
-    sub-float/2addr v3, v6
-
-    invoke-virtual {v1, v13, v4, v3, v2}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    invoke-virtual {v2, v13}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result v2
-
-    add-float/2addr v2, v4
-
-    invoke-virtual {v1, v12, v2, v3, v14}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    invoke-virtual {v14, v12}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result v3
-
-    add-float/2addr v3, v2
-
-    add-float/2addr v3, v9
-
-    float-to-int v2, v3
-
-    add-int/2addr v8, v2
-
-    const/4 v3, 0x0
-
-    invoke-virtual {v11, v2, v3, v8, v10}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
-    invoke-virtual {v11, v1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
-
-    invoke-virtual/range {p2 .. p2}, Landroid/graphics/Bitmap;->getWidth()I
-
-    move-result v2
-
-    int-to-float v2, v2
-
-    invoke-virtual {v7, v0}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result v3
-
-    sub-float/2addr v2, v3
-
-    int-to-float v3, v5
-
-    move/from16 v4, v16
-
-    int-to-float v4, v4
-
-    mul-float v4, v4, v18
-
-    add-float/2addr v4, v3
-
-    invoke-virtual {v14}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
-
-    move-result-object v3
-
-    iget v3, v3, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
-    int-to-float v3, v3
-
-    sub-float/2addr v4, v3
-
-    invoke-virtual {v1, v0, v2, v4, v7}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    :goto_1
-    return-void
+    return-object v0
 .end method

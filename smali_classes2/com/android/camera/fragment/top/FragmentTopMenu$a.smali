@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/top/FragmentTopMenu;->Pi(Z)V
+    value = Lcom/android/camera/fragment/top/FragmentTopMenu;->Qi(Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -41,7 +41,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result p0
 
@@ -52,12 +52,11 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method

@@ -3,21 +3,21 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/L;
+.implements LX3/L;
 
 
 # instance fields
 .field public a:Landroid/widget/LinearLayout;
 
-.field public b:Ld2/h;
+.field public b:Lf2/g;
 
-.field public c:Ld2/c;
+.field public c:Lf2/b;
 
-.field public d:Ld2/g;
+.field public d:Lf2/f;
 
-.field public e:Ld2/e;
+.field public e:Lf2/d;
 
-.field public f:Ld2/g;
+.field public f:Lf2/f;
 
 .field public g:Ljava/lang/String;
 
@@ -27,7 +27,7 @@
 
 .field public j:I
 
-.field public k:Lf0/E;
+.field public k:Lh0/H;
 
 
 # direct methods
@@ -49,10 +49,47 @@
 
 
 # virtual methods
-.method public final Df(Z)Z
+.method public final Ce()V
+    .locals 2
+
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
+
+    if-eqz p0, :cond_0
+
+    check-cast p0, Lf2/j;
+
+    invoke-static {}, Lcom/android/camera/data/data/z;->i0()Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lf2/i;->c:Lcom/android/camera/ui/M;
+
+    if-eqz v1, :cond_0
+
+    iget-object p0, p0, Lf2/i;->b:Lcom/android/camera/ui/CombineSlideView;
+
+    invoke-interface {v1, v0}, Lcom/android/camera/ui/M;->mapValueToPosition(Ljava/lang/String;)F
+
+    move-result v0
+
+    float-to-int v0, v0
+
+    int-to-float v0, v0
+
+    iget-object p0, p0, Lcom/android/camera/ui/CombineSlideView;->a:Lcom/android/camera/ui/N;
+
+    const/4 v1, 0x1
+
+    invoke-interface {p0, v0, v1}, Lcom/android/camera/ui/N;->c(FZ)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final Ef(Z)Z
     .locals 7
 
-    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Ld2/c;
+    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Lf2/b;
 
     const/4 v1, 0x0
 
@@ -64,9 +101,9 @@
 
     invoke-static {v0, v2}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Ld2/c;
+    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Lf2/b;
 
-    invoke-virtual {v0}, Ld2/c;->c()Z
+    invoke-virtual {v0}, Lf2/b;->c()Z
 
     move-result v0
 
@@ -76,7 +113,7 @@
     move v0, v1
 
     :goto_0
-    iget-object v2, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iget-object v2, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
     if-eqz v2, :cond_1
 
@@ -86,9 +123,9 @@
 
     invoke-static {v2, v3}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iget-object v2, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
-    invoke-virtual {v2}, Ld2/g;->c()Z
+    invoke-virtual {v2}, Lf2/f;->c()Z
 
     move-result v2
 
@@ -98,7 +135,7 @@
     move v2, v1
 
     :goto_1
-    iget-object v3, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object v3, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     if-eqz v3, :cond_2
 
@@ -108,9 +145,9 @@
 
     invoke-static {v3, v4}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v3, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object v3, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
-    invoke-interface {v3}, Ld2/h;->c()Z
+    invoke-interface {v3}, Lf2/g;->c()Z
 
     move-result v3
 
@@ -120,7 +157,7 @@
     move v3, v1
 
     :goto_2
-    iget-object v4, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Ld2/e;
+    iget-object v4, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Lf2/d;
 
     if-eqz v4, :cond_3
 
@@ -130,9 +167,9 @@
 
     invoke-static {v4, v5}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v4, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Ld2/e;
+    iget-object v4, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Lf2/d;
 
-    invoke-virtual {v4}, Ld2/e;->c()Z
+    invoke-virtual {v4}, Lf2/d;->c()Z
 
     move-result v4
 
@@ -142,7 +179,7 @@
     move v4, v1
 
     :goto_3
-    iget-object v5, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Ld2/g;
+    iget-object v5, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Lf2/f;
 
     if-eqz v5, :cond_4
 
@@ -152,9 +189,9 @@
 
     invoke-static {v5, v6}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v5, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Ld2/g;
+    iget-object v5, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Lf2/f;
 
-    invoke-virtual {v5}, Ld2/g;->c()Z
+    invoke-virtual {v5}, Lf2/f;->c()Z
 
     move-result v5
 
@@ -183,13 +220,13 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera/fragment/BaseFragment;->showHideBottomBar(Z)V
 
-    invoke-static {}, LV3/B0;->a()LV3/B0;
+    invoke-static {}, LX3/B0;->a()LX3/B0;
 
     move-result-object v2
 
     if-eqz v2, :cond_6
 
-    invoke-interface {v2, v1, p1}, LV3/B0;->Ai(IZ)V
+    invoke-interface {v2, v1, p1}, LX3/B0;->Bi(IZ)V
 
     :cond_6
     iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -200,36 +237,36 @@
 
     if-eqz p1, :cond_7
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->D()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->D()Z
 
     move-result p1
 
     if-nez p1, :cond_7
 
-    invoke-static {}, La4/d;->impl()Ljava/util/Optional;
+    invoke-static {}, Lc4/d;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v1, LA3/z;
+    new-instance v1, LB2/p;
 
-    const/16 v2, 0x13
+    const/16 v2, 0x1d
 
-    invoke-direct {v1, v2}, LA3/z;-><init>(I)V
+    invoke-direct {v1, v2}, LB2/p;-><init>(I)V
 
     invoke-virtual {p1, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_7
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lf0/E;
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lh0/H;
 
-    iput-boolean v0, p0, Lf0/E;->c:Z
+    iput-boolean v0, p0, Lh0/H;->c:Z
 
     return v0
 .end method
 
-.method public final Ff()V
+.method public final Gf()V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
     if-eqz v0, :cond_0
 
@@ -237,10 +274,10 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Ld2/g;->m(Landroid/content/Context;)V
+    invoke-virtual {v0, v1}, Lf2/f;->m(Landroid/content/Context;)V
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Ld2/e;
+    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Lf2/d;
 
     if-eqz v0, :cond_1
 
@@ -248,10 +285,10 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Ld2/e;->m(Landroid/content/Context;)V
+    invoke-virtual {v0, v1}, Lf2/d;->m(Landroid/content/Context;)V
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Ld2/g;
+    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Lf2/f;
 
     if-eqz v0, :cond_2
 
@@ -259,10 +296,10 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Ld2/g;->m(Landroid/content/Context;)V
+    invoke-virtual {v0, v1}, Lf2/f;->m(Landroid/content/Context;)V
 
     :cond_2
-    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     if-eqz v0, :cond_3
 
@@ -270,47 +307,72 @@
 
     move-result-object p0
 
-    invoke-interface {v0, p0}, Ld2/h;->m(Landroid/content/Context;)V
+    invoke-interface {v0, p0}, Lf2/g;->m(Landroid/content/Context;)V
 
     :cond_3
     return-void
 .end method
 
-.method public final Qb()V
-    .locals 4
+.method public final O6()V
+    .locals 2
 
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
-
-    if-eqz p0, :cond_1
-
-    check-cast p0, Ld2/l;
-
-    invoke-static {}, Lcom/android/camera/data/data/A;->E()Z
-
-    move-result v0
-
-    const/4 v1, 0x3
-
-    const/4 v2, 0x1
+    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Ld2/k;->b:Lcom/android/camera/ui/CombineSlideView;
+    iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    const/high16 v3, -0x40000000    # -2.0f
+    iget-object v1, v0, Lf2/f;->a:Lcom/android/camera/data/data/c;
 
-    invoke-virtual {v0, v3, v2}, Lcom/android/camera/ui/CombineSlideView;->k(FZ)V
+    invoke-virtual {v1, p0}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
 
-    iget-object p0, p0, Ld2/k;->b:Lcom/android/camera/ui/CombineSlideView;
+    move-result-object p0
 
-    const/4 v0, 0x0
+    invoke-virtual {v1, p0}, Lcom/android/camera/data/data/c;->findIndexOfValue(Ljava/lang/String;)I
 
-    invoke-virtual {p0, v1, v0}, Lcom/android/camera/ui/CombineSlideView;->h(IZ)V
+    move-result p0
 
-    goto :goto_0
+    invoke-virtual {v0, p0}, Lf2/f;->a(I)V
 
     :cond_0
-    invoke-static {}, Lcom/android/camera/data/data/A;->i0()Ljava/lang/String;
+    return-void
+.end method
+
+.method public final Qb()V
+    .locals 5
+
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
+
+    if-eqz p0, :cond_2
+
+    check-cast p0, Lf2/j;
+
+    invoke-static {}, Lcom/android/camera/data/data/z;->E()Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    const/4 v3, 0x3
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lf2/i;->b:Lcom/android/camera/ui/CombineSlideView;
+
+    const/high16 v4, -0x40000000    # -2.0f
+
+    invoke-virtual {v0, v4, v2}, Lcom/android/camera/ui/CombineSlideView;->k(FZ)V
+
+    iget-object p0, p0, Lf2/i;->b:Lcom/android/camera/ui/CombineSlideView;
+
+    invoke-virtual {p0, v3, v1}, Lcom/android/camera/ui/CombineSlideView;->h(IZ)V
+
+    return-void
+
+    :cond_0
+    invoke-static {}, Lcom/android/camera/data/data/z;->i0()Ljava/lang/String;
 
     move-result-object v0
 
@@ -326,38 +388,50 @@
 
     move-result-object v0
 
-    iget-object v3, p0, Ld2/k;->c:Lcom/android/camera/ui/M;
+    iget-object v4, p0, Lf2/i;->c:Lcom/android/camera/ui/M;
 
-    invoke-interface {v3, v0}, Lcom/android/camera/ui/M;->mapValueToPosition(Ljava/lang/String;)F
+    invoke-interface {v4, v0}, Lcom/android/camera/ui/M;->mapValueToPosition(Ljava/lang/String;)F
 
     move-result v0
 
     float-to-int v0, v0
 
-    iget-object v3, p0, Ld2/k;->b:Lcom/android/camera/ui/CombineSlideView;
+    iget-object v4, p0, Lf2/i;->b:Lcom/android/camera/ui/CombineSlideView;
 
     int-to-float v0, v0
 
-    invoke-virtual {v3, v0, v2}, Lcom/android/camera/ui/CombineSlideView;->k(FZ)V
+    invoke-virtual {v4, v0, v2}, Lcom/android/camera/ui/CombineSlideView;->k(FZ)V
 
-    iget-object v0, p0, Ld2/k;->b:Lcom/android/camera/ui/CombineSlideView;
+    iget-object v0, p0, Lf2/i;->b:Lcom/android/camera/ui/CombineSlideView;
 
-    iget-object p0, p0, Ld2/k;->e:Lf0/D;
+    iget-object p0, p0, Lf2/i;->e:Lh0/G;
 
-    const/16 v2, 0xab
+    const/16 v4, 0xab
 
-    invoke-virtual {p0, v2}, Lf0/D;->j(I)Z
+    invoke-virtual {p0, v4}, Lh0/G;->getComponentValue(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
 
     move-result p0
 
-    invoke-virtual {v0, v1, p0}, Lcom/android/camera/ui/CombineSlideView;->h(IZ)V
+    const/4 v4, 0x0
+
+    cmpg-float p0, p0, v4
+
+    if-gez p0, :cond_1
+
+    move v1, v2
 
     :cond_1
-    :goto_0
+    invoke-virtual {v0, v3, v1}, Lcom/android/camera/ui/CombineSlideView;->h(IZ)V
+
+    :cond_2
     return-void
 .end method
 
-.method public final U6()Lcom/android/camera/data/data/c;
+.method public final W6()Lcom/android/camera/data/data/c;
     .locals 2
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -368,11 +442,11 @@
 
     if-eqz v1, :cond_0
 
-    iget-object v1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iget-object v1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
     if-eqz v1, :cond_0
 
-    iget-object p0, v1, Ld2/g;->a:Lcom/android/camera/data/data/c;
+    iget-object p0, v1, Lf2/f;->a:Lcom/android/camera/data/data/c;
 
     return-object p0
 
@@ -381,11 +455,11 @@
 
     if-eqz v0, :cond_1
 
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Ld2/e;
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Lf2/d;
 
     if-eqz p0, :cond_1
 
-    iget-object p0, p0, Ld2/e;->a:Lf0/N;
+    iget-object p0, p0, Lf2/d;->a:Lh0/S;
 
     return-object p0
 
@@ -395,10 +469,25 @@
     return-object p0
 .end method
 
-.method public final configFragmentData(LT/b;)V
+.method public final b9(Z)Z
+    .locals 0
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->Ef(Z)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/BasePanelFragment;->unloadFragment()V
+
+    :cond_0
+    return p1
+.end method
+
+.method public final configFragmentData(LV/b;)V
     .locals 2
 
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/4 p0, 0x0
 
@@ -406,73 +495,73 @@
 
     const/4 v1, 0x4
 
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
 
     const/4 v0, 0x6
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/4 v0, 0x2
 
     new-array p0, p0, [I
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
 
-.method public final constructConfigItem()LT/a;
+.method public final constructConfigItem()LV/a;
     .locals 1
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    new-instance p0, LT/a$a;
+    new-instance p0, LV/a$a;
 
-    invoke-direct {p0}, LT/a$a;-><init>()V
+    invoke-direct {p0}, LV/a$a;-><init>()V
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, LT/a$a;->a:Z
+    iput-boolean v0, p0, LV/a$a;->a:Z
 
-    iput-boolean v0, p0, LT/a$a;->b:Z
+    iput-boolean v0, p0, LV/a$a;->b:Z
 
-    iput-boolean v0, p0, LT/a$a;->c:Z
+    iput-boolean v0, p0, LV/a$a;->c:Z
 
     const/4 v0, 0x5
 
-    iput v0, p0, LT/a$a;->e:I
+    iput v0, p0, LV/a$a;->e:I
 
     const/16 v0, 0x8
 
-    iput v0, p0, LT/a$a;->f:I
+    iput v0, p0, LV/a$a;->f:I
 
     const/16 v0, 0xa
 
-    iput v0, p0, LT/a$a;->d:I
+    iput v0, p0, LV/a$a;->d:I
 
-    invoke-virtual {p0}, LT/a$a;->a()LT/a;
+    invoke-virtual {p0}, LV/a$a;->a()LV/a;
 
     move-result-object p0
 
     return-object p0
 
     :cond_0
-    invoke-super {p0}, Lcom/android/camera/fragment/BaseViewPagerFragment;->constructConfigItem()LT/a;
+    invoke-super {p0}, Lcom/android/camera/fragment/BaseViewPagerFragment;->constructConfigItem()LV/a;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final f2()Z
+.method public final e2()Z
     .locals 1
 
     iget p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->i:I
@@ -498,48 +587,233 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
-.method public final g1(Landroid/view/MotionEvent;)V
-    .locals 0
+.method public final f8(II)V
+    .locals 5
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportedBeautyLens"
+        type = 0x2
+    .end annotation
 
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    if-eqz p0, :cond_0
+    move-result-object v0
 
-    invoke-interface {p0, p1}, Ld2/h;->d(Landroid/view/MotionEvent;)V
+    const-class v1, Lh0/d0;
 
-    :cond_0
-    return-void
-.end method
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-.method public final g9(Z)Z
-    .locals 0
+    move-result-object v0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->Df(Z)Z
+    check-cast v0, Lh0/d0;
+
+    iget v1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->i:I
+
+    const/16 v2, 0x40
+
+    const v3, 0x7f140281
+
+    const v4, 0x7f1405bd
+
+    if-ne v1, v2, :cond_2
+
+    if-nez p1, :cond_0
+
+    invoke-virtual {v0}, Lh0/d0;->r()Z
 
     move-result p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/BasePanelFragment;->unloadFragment()V
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
+
+    invoke-interface {p1}, Lf2/g;->b()V
+
+    goto :goto_0
 
     :cond_0
-    return p1
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p2
+
+    invoke-interface {p1, p2}, Lf2/g;->g(Landroid/content/Context;)V
+
+    :goto_0
+    invoke-static {}, Lcom/android/camera/data/data/z;->U()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    move v3, v4
+
+    :cond_1
+    invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->g:Ljava/lang/String;
+
+    goto/16 :goto_4
+
+    :cond_2
+    invoke-static {}, Lcom/android/camera/data/data/z;->d0()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_4
+
+    iget v1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->j:I
+
+    const/4 v2, 0x3
+
+    if-lt v1, v2, :cond_4
+
+    invoke-virtual {v0}, Lh0/d0;->r()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_3
+
+    if-nez p1, :cond_3
+
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
+
+    invoke-interface {p1}, Lf2/g;->b()V
+
+    goto :goto_1
+
+    :cond_3
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p2
+
+    invoke-interface {p1, p2}, Lf2/g;->g(Landroid/content/Context;)V
+
+    :goto_1
+    invoke-virtual {p0, v4}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->g:Ljava/lang/String;
+
+    goto :goto_4
+
+    :cond_4
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    const/16 v1, 0xb4
+
+    const v2, 0x7f140290
+
+    if-ne v0, v1, :cond_7
+
+    if-nez p1, :cond_5
+
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
+
+    invoke-interface {p1}, Lf2/g;->b()V
+
+    goto :goto_2
+
+    :cond_5
+    if-nez p2, :cond_6
+
+    if-eq p2, p1, :cond_6
+
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p2
+
+    invoke-interface {p1, p2}, Lf2/g;->g(Landroid/content/Context;)V
+
+    :cond_6
+    :goto_2
+    invoke-virtual {p0, v2}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->g:Ljava/lang/String;
+
+    goto :goto_4
+
+    :cond_7
+    if-eqz p1, :cond_9
+
+    const/16 p1, 0xe3
+
+    if-ne v0, p1, :cond_8
+
+    goto :goto_3
+
+    :cond_8
+    if-nez p2, :cond_a
+
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
+
+    invoke-interface {p1}, Lf2/g;->b()V
+
+    invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->g:Ljava/lang/String;
+
+    goto :goto_4
+
+    :cond_9
+    :goto_3
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p2
+
+    invoke-interface {p1, p2}, Lf2/g;->g(Landroid/content/Context;)V
+
+    invoke-virtual {p0, v2}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->g:Ljava/lang/String;
+
+    :cond_a
+    :goto_4
+    sget-object p1, LC/a2;->f:LC/a2;
+
+    iget-boolean p1, p1, LC/a2;->d:Z
+
+    if-eqz p1, :cond_b
+
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->a:Landroid/widget/LinearLayout;
+
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->g:Ljava/lang/String;
+
+    invoke-virtual {p1, p0}, Landroid/view/View;->announceForAccessibility(Ljava/lang/CharSequence;)V
+
+    :cond_b
+    return-void
 .end method
 
 .method public final getBottomMenuInfo()I
     .locals 0
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p0
 
@@ -574,7 +848,7 @@
 
     const p0, 0x7f071296
 
-    invoke-static {p0}, LA3/E2;->a(I)I
+    invoke-static {p0}, LB2/m;->d(I)I
 
     move-result p0
 
@@ -593,7 +867,7 @@
 
     const p0, 0x7f070385
 
-    invoke-static {p0}, LA3/E2;->a(I)I
+    invoke-static {p0}, LB2/m;->d(I)I
 
     move-result p0
 
@@ -623,13 +897,26 @@
 .method public final getSeekbarView()Landroid/view/View;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
-    invoke-interface {p0}, Ld2/h;->k()Landroid/view/View;
+    invoke-interface {p0}, Lf2/g;->k()Landroid/view/View;
 
     move-result-object p0
 
     return-object p0
+.end method
+
+.method public final h1(Landroid/view/MotionEvent;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
+
+    if-eqz p0, :cond_0
+
+    invoke-interface {p0, p1}, Lf2/g;->d(Landroid/view/MotionEvent;)V
+
+    :cond_0
+    return-void
 .end method
 
 .method public final initView(Landroid/view/View;)V
@@ -651,19 +938,19 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->a:Landroid/widget/LinearLayout;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class v0, Lf0/E;
+    const-class v0, Lh0/H;
 
-    invoke-virtual {p1, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/E;
+    check-cast p1, Lh0/H;
 
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lf0/E;
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lh0/H;
 
     iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -673,15 +960,15 @@
 
     invoke-virtual {p0, p1, v0, v1}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->provideAnimateElement(ILjava/util/List;I)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lf0/E;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lh0/H;
 
-    invoke-virtual {p1}, Lf0/E;->h()I
+    invoke-virtual {p1}, Lh0/H;->h()I
 
     move-result p1
 
     iput p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->i:I
 
-    invoke-static {}, Lcom/android/camera/data/data/q;->a()I
+    invoke-static {}, Lcom/android/camera/data/data/p;->a()I
 
     move-result p1
 
@@ -702,11 +989,11 @@
     :cond_0
     iput v2, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->h:I
 
-    iput-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Ld2/c;
+    iput-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Lf2/b;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iput-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Ld2/e;
+    iput-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Lf2/d;
 
     if-eq v2, v1, :cond_9
 
@@ -716,7 +1003,7 @@
 
     const/16 p1, 0xa
 
-    const-class v0, Lf0/x;
+    const-class v0, Lh0/z;
 
     if-eq v2, p1, :cond_6
 
@@ -740,7 +1027,7 @@
 
     if-ne v2, p1, :cond_1
 
-    new-instance p1, Ld2/g;
+    new-instance p1, Lf2/f;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -748,23 +1035,23 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->a:Landroid/widget/LinearLayout;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v2
 
-    const-class v5, Lf0/m;
+    const-class v5, Lh0/n;
 
-    invoke-virtual {v2, v5}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v2, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Lcom/android/camera/data/data/c;
 
-    invoke-direct {p1, v0, v1, v2}, Ld2/g;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;Lcom/android/camera/data/data/c;)V
+    invoke-direct {p1, v0, v1, v2}, Lf2/f;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;Lcom/android/camera/data/data/c;)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Ld2/g;
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Lf2/f;
 
-    new-instance p1, Ld2/l;
+    new-instance p1, Lf2/j;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -776,13 +1063,13 @@
 
     move-result v2
 
-    invoke-direct {p1, v0, v1, v2}, Ld2/l;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;I)V
+    invoke-direct {p1, v0, v1, v2}, Lf2/j;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;I)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Ld2/g;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Lf2/f;
 
-    iput-boolean v3, p1, Ld2/g;->h:Z
+    iput-boolean v3, p1, Lf2/f;->h:Z
 
     goto/16 :goto_3
 
@@ -808,7 +1095,7 @@
     throw p1
 
     :cond_2
-    new-instance p1, Ld2/e;
+    new-instance p1, Lf2/d;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -818,11 +1105,11 @@
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    iput v4, p1, Ld2/e;->e:I
+    iput v4, p1, Lf2/d;->e:I
 
-    iput v4, p1, Ld2/e;->f:I
+    iput v4, p1, Lf2/d;->f:I
 
-    iput-boolean v3, p1, Ld2/e;->g:Z
+    iput-boolean v3, p1, Lf2/d;->g:Z
 
     const v2, 0x7f0b0207
 
@@ -832,7 +1119,7 @@
 
     check-cast v5, Landroid/widget/FrameLayout;
 
-    iput-object v5, p1, Ld2/e;->c:Landroid/widget/FrameLayout;
+    iput-object v5, p1, Lf2/d;->c:Landroid/widget/FrameLayout;
 
     const v6, 0x7f0b0206
 
@@ -854,7 +1141,7 @@
 
     check-cast v2, Landroid/widget/FrameLayout;
 
-    iput-object v2, p1, Ld2/e;->c:Landroid/widget/FrameLayout;
+    iput-object v2, p1, Lf2/d;->c:Landroid/widget/FrameLayout;
 
     invoke-virtual {v1, v6}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -862,7 +1149,7 @@
 
     check-cast v1, Landroidx/recyclerview/widget/RecyclerView;
 
-    iput-object v1, p1, Ld2/e;->d:Landroidx/recyclerview/widget/RecyclerView;
+    iput-object v1, p1, Lf2/d;->d:Landroidx/recyclerview/widget/RecyclerView;
 
     new-instance v1, Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;
 
@@ -870,7 +1157,7 @@
 
     invoke-direct {v1, v0, v4, v4, v2}, Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;-><init>(Landroid/content/Context;IZLjava/lang/String;)V
 
-    iget-object v2, p1, Ld2/e;->d:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, p1, Lf2/d;->d:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-virtual {v2, v1}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
@@ -886,11 +1173,11 @@
 
     invoke-virtual {v1, v5, v6}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setAddDuration(J)V
 
-    iget-object v2, p1, Ld2/e;->d:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, p1, Lf2/d;->d:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-virtual {v2, v1}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
 
-    iget-object v1, p1, Ld2/e;->d:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, p1, Lf2/d;->d:Landroidx/recyclerview/widget/RecyclerView;
 
     new-instance v2, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter$CvLensItemPadding;
 
@@ -907,7 +1194,7 @@
 
     check-cast v1, Landroidx/recyclerview/widget/RecyclerView;
 
-    iput-object v1, p1, Ld2/e;->d:Landroidx/recyclerview/widget/RecyclerView;
+    iput-object v1, p1, Lf2/d;->d:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
 
@@ -916,19 +1203,19 @@
     check-cast v1, Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;
 
     :goto_0
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    const-class v2, Lf0/N;
+    const-class v2, Lh0/S;
 
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lf0/N;
+    check-cast v1, Lh0/S;
 
-    iput-object v1, p1, Ld2/e;->a:Lf0/N;
+    iput-object v1, p1, Lf2/d;->a:Lh0/S;
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
@@ -942,11 +1229,11 @@
 
     move-result-object v0
 
-    iput-object v0, p1, Ld2/e;->b:Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;
+    iput-object v0, p1, Lf2/d;->b:Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;
 
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Ld2/e;
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Lf2/d;
 
-    new-instance p1, Ld2/l;
+    new-instance p1, Lf2/j;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -958,14 +1245,14 @@
 
     move-result v2
 
-    invoke-direct {p1, v0, v1, v2}, Ld2/l;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;I)V
+    invoke-direct {p1, v0, v1, v2}, Lf2/j;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;I)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     goto/16 :goto_3
 
     :cond_4
-    new-instance p1, Ld2/c;
+    new-instance p1, Lf2/b;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -975,12 +1262,12 @@
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
-    invoke-direct {p1, v1, v2}, Ld2/c;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;)V
+    invoke-direct {p1, v1, v2}, Lf2/b;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Ld2/c;
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Lf2/b;
 
     :cond_5
-    new-instance p1, Ld2/g;
+    new-instance p1, Lf2/f;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -988,24 +1275,24 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->a:Landroid/widget/LinearLayout;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v5
 
-    invoke-virtual {v5, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v5, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Lcom/android/camera/data/data/c;
 
-    invoke-direct {p1, v1, v2, v0}, Ld2/g;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;Lcom/android/camera/data/data/c;)V
+    invoke-direct {p1, v1, v2, v0}, Lf2/f;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;Lcom/android/camera/data/data/c;)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
     goto :goto_1
 
     :cond_6
-    new-instance p1, Ld2/c;
+    new-instance p1, Lf2/b;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -1015,12 +1302,12 @@
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
-    invoke-direct {p1, v1, v2}, Ld2/c;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;)V
+    invoke-direct {p1, v1, v2}, Lf2/b;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Ld2/c;
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Lf2/b;
 
     :cond_7
-    new-instance p1, Ld2/g;
+    new-instance p1, Lf2/f;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -1028,25 +1315,25 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->a:Landroid/widget/LinearLayout;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v5
 
-    invoke-virtual {v5, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v5, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Lcom/android/camera/data/data/c;
 
-    invoke-direct {p1, v1, v2, v0}, Ld2/g;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;Lcom/android/camera/data/data/c;)V
+    invoke-direct {p1, v1, v2, v0}, Lf2/f;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;Lcom/android/camera/data/data/c;)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
     goto :goto_2
 
     :cond_8
     :goto_1
-    new-instance p1, Ld2/l;
+    new-instance p1, Lf2/j;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -1058,15 +1345,15 @@
 
     move-result v2
 
-    invoke-direct {p1, v0, v1, v2}, Ld2/l;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;I)V
+    invoke-direct {p1, v0, v1, v2}, Lf2/j;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;I)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     goto :goto_3
 
     :cond_9
     :goto_2
-    new-instance p1, Ld2/j;
+    new-instance p1, Lf2/h;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -1078,7 +1365,7 @@
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    iput v1, p1, Ld2/j;->b:I
+    iput v1, p1, Lf2/h;->b:I
 
     const v1, 0x7f0b00e4
 
@@ -1088,7 +1375,7 @@
 
     check-cast v2, Lcom/android/camera/ui/SeekBarCompat;
 
-    iput-object v2, p1, Ld2/j;->a:Lcom/android/camera/ui/SeekBarCompat;
+    iput-object v2, p1, Lf2/h;->a:Lcom/android/camera/ui/SeekBarCompat;
 
     if-nez v2, :cond_a
 
@@ -1112,40 +1399,40 @@
 
     check-cast v0, Lcom/android/camera/ui/SeekBarCompat;
 
-    iput-object v0, p1, Ld2/j;->a:Lcom/android/camera/ui/SeekBarCompat;
+    iput-object v0, p1, Lf2/h;->a:Lcom/android/camera/ui/SeekBarCompat;
 
     :cond_a
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     :goto_3
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
-    invoke-interface {p1}, Ld2/h;->b()V
+    invoke-interface {p1}, Lf2/g;->b()V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Ld2/c;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Lf2/b;
 
     if-eqz p1, :cond_b
 
-    invoke-virtual {p1}, Ld2/c;->b()V
+    invoke-virtual {p1}, Lf2/b;->b()V
 
     :cond_b
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
     if-eqz p1, :cond_c
 
-    invoke-virtual {p1}, Ld2/g;->b()V
+    invoke-virtual {p1}, Lf2/f;->b()V
 
     :cond_c
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Ld2/e;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Lf2/d;
 
     if-eqz p1, :cond_d
 
-    invoke-virtual {p1}, Ld2/e;->b()V
+    invoke-virtual {p1}, Lf2/d;->b()V
 
     :cond_d
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lf0/E;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lh0/H;
 
-    iget-boolean p1, p1, Lf0/E;->c:Z
+    iget-boolean p1, p1, Lh0/H;->c:Z
 
     if-nez p1, :cond_e
 
@@ -1184,15 +1471,15 @@
 
     :cond_f
     :goto_4
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/l;
+    new-instance v0, LC/Y0;
 
-    const/16 v1, 0x1d
+    const/16 v1, 0x19
 
-    invoke-direct {v0, v1}, LA/l;-><init>(I)V
+    invoke-direct {v0, v1}, LC/Y0;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -1212,7 +1499,7 @@
 
     if-eqz p1, :cond_10
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p1
 
@@ -1224,16 +1511,16 @@
 
     invoke-static {p0, p1}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto/16 :goto_6
+    return-void
 
     :cond_10
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     const-string v0, "bokeh panels haven\'t been loaded"
 
     if-nez p1, :cond_11
 
-    iget-object v1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Ld2/c;
+    iget-object v1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Lf2/b;
 
     if-nez v1, :cond_11
 
@@ -1241,12 +1528,12 @@
 
     invoke-static {p0, v0}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto/16 :goto_6
+    return-void
 
     :cond_11
     if-nez p1, :cond_12
 
-    iget-object v1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iget-object v1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
     if-nez v1, :cond_12
 
@@ -1254,12 +1541,12 @@
 
     invoke-static {p0, v0}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto/16 :goto_6
+    return-void
 
     :cond_12
     if-nez p1, :cond_13
 
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Ld2/e;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Lf2/d;
 
     if-nez p1, :cond_13
 
@@ -1269,14 +1556,14 @@
 
     invoke-static {p0, p1}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_6
+    return-void
 
     :cond_13
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "showBokehPanel mSupportShowType is "
+    const-string v1, "showBokehPanel mSupportShowType is "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1292,9 +1579,9 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->a:Landroid/widget/LinearLayout;
 
-    invoke-static {p1}, LO/a;->d(Landroid/view/View;)V
+    invoke-static {p1}, LQ/a;->d(Landroid/view/View;)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Ld2/c;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Lf2/b;
 
     if-eqz p1, :cond_14
 
@@ -1302,12 +1589,12 @@
 
     move-result-object v0
 
-    invoke-virtual {p1, v0}, Ld2/c;->g(Landroid/content/Context;)V
+    invoke-virtual {p1, v0}, Lf2/b;->g(Landroid/content/Context;)V
 
     goto :goto_5
 
     :cond_14
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
     if-eqz p1, :cond_15
 
@@ -1315,12 +1602,12 @@
 
     move-result-object v0
 
-    invoke-virtual {p1, v0}, Ld2/g;->g(Landroid/content/Context;)V
+    invoke-virtual {p1, v0}, Lf2/f;->g(Landroid/content/Context;)V
 
     goto :goto_5
 
     :cond_15
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Ld2/e;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Lf2/d;
 
     if-eqz p1, :cond_16
 
@@ -1328,12 +1615,12 @@
 
     move-result-object v0
 
-    invoke-virtual {p1, v0}, Ld2/e;->g(Landroid/content/Context;)V
+    invoke-virtual {p1, v0}, Lf2/d;->g(Landroid/content/Context;)V
 
     goto :goto_5
 
     :cond_16
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Ld2/g;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Lf2/f;
 
     if-eqz p1, :cond_17
 
@@ -1341,24 +1628,24 @@
 
     move-result-object v0
 
-    invoke-virtual {p1, v0}, Ld2/g;->g(Landroid/content/Context;)V
+    invoke-virtual {p1, v0}, Lf2/f;->g(Landroid/content/Context;)V
 
     goto :goto_5
 
     :cond_17
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    invoke-interface {p1, v0}, Ld2/h;->g(Landroid/content/Context;)V
+    invoke-interface {p1, v0}, Lf2/g;->g(Landroid/content/Context;)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
 
-    const v0, 0x7f14028a
+    const v0, 0x7f140290
 
     invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1369,283 +1656,43 @@
     :goto_5
     invoke-virtual {p0, v3}, Lcom/android/camera/fragment/BasePanelFragment;->showSlideMaskView(Z)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lf0/E;
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lh0/H;
 
-    iput-boolean v4, p0, Lf0/E;->c:Z
+    iput-boolean v4, p0, Lh0/H;->c:Z
 
-    :goto_6
     return-void
 .end method
 
 .method public final isOnlySlideBar()Z
     .locals 2
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/E;
+    const-class v1, Lh0/H;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/E;
+    check-cast v0, Lh0/H;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lf0/E;
+    iput-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lh0/H;
 
-    invoke-virtual {v0}, Lf0/E;->h()I
+    invoke-virtual {v0}, Lh0/H;->h()I
 
     move-result v0
 
     iput v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->i:I
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f2()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e2()Z
 
     move-result p0
 
     xor-int/lit8 p0, p0, 0x1
 
     return p0
-.end method
-
-.method public final j8(II)V
-    .locals 5
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportedBeautyLens"
-        type = 0x2
-    .end annotation
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v0
-
-    const-class v1, Lf0/Z;
-
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lf0/Z;
-
-    iget v1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->i:I
-
-    const/16 v2, 0x40
-
-    const v3, 0x7f14027b
-
-    const v4, 0x7f140574
-
-    if-ne v1, v2, :cond_2
-
-    if-nez p1, :cond_0
-
-    invoke-virtual {v0}, Lf0/Z;->r()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_0
-
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
-
-    invoke-interface {p1}, Ld2/h;->b()V
-
-    goto :goto_0
-
-    :cond_0
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object p2
-
-    invoke-interface {p1, p2}, Ld2/h;->g(Landroid/content/Context;)V
-
-    :goto_0
-    invoke-static {}, Lcom/android/camera/data/data/A;->U()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_1
-
-    move v3, v4
-
-    :cond_1
-    invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->g:Ljava/lang/String;
-
-    goto/16 :goto_4
-
-    :cond_2
-    invoke-static {}, Lcom/android/camera/data/data/A;->d0()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_4
-
-    iget v1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->j:I
-
-    const/4 v2, 0x3
-
-    if-lt v1, v2, :cond_4
-
-    invoke-virtual {v0}, Lf0/Z;->r()Z
-
-    move-result p2
-
-    if-eqz p2, :cond_3
-
-    if-nez p1, :cond_3
-
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
-
-    invoke-interface {p1}, Ld2/h;->b()V
-
-    goto :goto_1
-
-    :cond_3
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object p2
-
-    invoke-interface {p1, p2}, Ld2/h;->g(Landroid/content/Context;)V
-
-    :goto_1
-    invoke-virtual {p0, v4}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->g:Ljava/lang/String;
-
-    goto :goto_4
-
-    :cond_4
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    const/16 v1, 0xb4
-
-    const v2, 0x7f14028a
-
-    if-ne v0, v1, :cond_7
-
-    if-nez p1, :cond_5
-
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
-
-    invoke-interface {p1}, Ld2/h;->b()V
-
-    goto :goto_2
-
-    :cond_5
-    if-nez p2, :cond_6
-
-    if-eq p2, p1, :cond_6
-
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object p2
-
-    invoke-interface {p1, p2}, Ld2/h;->g(Landroid/content/Context;)V
-
-    :cond_6
-    :goto_2
-    invoke-virtual {p0, v2}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->g:Ljava/lang/String;
-
-    goto :goto_4
-
-    :cond_7
-    if-eqz p1, :cond_9
-
-    const/16 p1, 0xe3
-
-    if-ne v0, p1, :cond_8
-
-    goto :goto_3
-
-    :cond_8
-    if-nez p2, :cond_a
-
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
-
-    invoke-interface {p1}, Ld2/h;->b()V
-
-    invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->g:Ljava/lang/String;
-
-    goto :goto_4
-
-    :cond_9
-    :goto_3
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object p2
-
-    invoke-interface {p1, p2}, Ld2/h;->g(Landroid/content/Context;)V
-
-    invoke-virtual {p0, v2}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->g:Ljava/lang/String;
-
-    :cond_a
-    :goto_4
-    sget-object p1, LA/t2;->f:LA/t2;
-
-    iget-boolean p1, p1, LA/t2;->d:Z
-
-    if-eqz p1, :cond_b
-
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->a:Landroid/widget/LinearLayout;
-
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->g:Ljava/lang/String;
-
-    invoke-virtual {p1, p0}, Landroid/view/View;->announceForAccessibility(Ljava/lang/CharSequence;)V
-
-    :cond_b
-    return-void
-.end method
-
-.method public final l6()V
-    .locals 2
-
-    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
-
-    if-eqz v0, :cond_0
-
-    iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    iget-object v1, v0, Ld2/g;->a:Lcom/android/camera/data/data/c;
-
-    invoke-virtual {v1, p0}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v1, p0}, Lcom/android/camera/data/data/c;->findIndexOfValue(Ljava/lang/String;)I
-
-    move-result p0
-
-    invoke-virtual {v0, p0}, Ld2/g;->a(I)V
-
-    :cond_0
-    return-void
 .end method
 
 .method public final mapItemsToStringList()Ljava/util/List;
@@ -1667,46 +1714,46 @@
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iget-object v2, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
     if-eqz v2, :cond_0
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    const-class v1, Lf0/x;
+    const-class v1, Lh0/z;
 
-    invoke-virtual {p0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lf0/x;
+    check-cast p0, Lh0/z;
 
-    invoke-virtual {p0}, Lf0/x;->getItems()Ljava/util/List;
+    invoke-virtual {p0}, Lh0/z;->getItems()Ljava/util/List;
 
     move-result-object v1
 
     goto :goto_0
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Ld2/c;
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Lf2/b;
 
     if-eqz p0, :cond_1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    const-class v1, Lf0/m;
+    const-class v1, Lh0/n;
 
-    invoke-virtual {p0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lf0/m;
+    check-cast p0, Lh0/n;
 
-    invoke-virtual {p0}, Lf0/m;->getItems()Ljava/util/List;
+    invoke-virtual {p0}, Lh0/n;->getItems()Ljava/util/List;
 
     move-result-object v1
 
@@ -1756,11 +1803,11 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Lf0/q0;->u:Z
+    iget-boolean v0, v0, Lh0/w0;->u:Z
 
     if-eqz v0, :cond_0
 
@@ -1780,7 +1827,7 @@
         type = 0x0
     .end annotation
 
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     if-eqz p1, :cond_1
 
@@ -1792,19 +1839,19 @@
 
     move-result-object p2
 
-    invoke-interface {p1, p2}, Ld2/h;->e(Landroid/content/Context;)V
+    invoke-interface {p1, p2}, Lf2/g;->e(Landroid/content/Context;)V
 
     :cond_0
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object p2
 
-    invoke-interface {p1, p2}, Ld2/h;->m(Landroid/content/Context;)V
+    invoke-interface {p1, p2}, Lf2/g;->m(Landroid/content/Context;)V
 
     :cond_1
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Ld2/g;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->f:Lf2/f;
 
     if-eqz p1, :cond_2
 
@@ -1812,10 +1859,10 @@
 
     move-result-object p2
 
-    invoke-virtual {p1, p2}, Ld2/g;->m(Landroid/content/Context;)V
+    invoke-virtual {p1, p2}, Lf2/f;->m(Landroid/content/Context;)V
 
     :cond_2
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
     if-eqz p1, :cond_3
 
@@ -1823,7 +1870,7 @@
 
     move-result-object p0
 
-    invoke-virtual {p1, p0}, Ld2/g;->m(Landroid/content/Context;)V
+    invoke-virtual {p1, p0}, Lf2/f;->m(Landroid/content/Context;)V
 
     :cond_3
     return-void
@@ -1866,7 +1913,7 @@
     :goto_0
     if-nez v0, :cond_1
 
-    return v1
+    goto :goto_2
 
     :cond_1
     const/4 v0, 0x4
@@ -1891,17 +1938,18 @@
 
     if-eq v3, v4, :cond_3
 
-    return v1
+    goto :goto_2
 
     :cond_3
     xor-int/2addr v0, v2
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->Df(Z)Z
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->Ef(Z)Z
 
     move-result v0
 
     if-nez v0, :cond_4
 
+    :goto_2
     return v1
 
     :cond_4
@@ -1917,13 +1965,13 @@
 
     invoke-super {p0, p1, p2, p3}, Lcom/android/camera/fragment/BasePanelFragment;->onContainerVisibilityChange(IIZ)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lf0/E;
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->k:Lh0/H;
 
     if-eqz p0, :cond_0
 
     xor-int/lit8 p1, p3, 0x1
 
-    iput-boolean p1, p0, Lf0/E;->c:Z
+    iput-boolean p1, p0, Lh0/H;->c:Z
 
     :cond_0
     return-void
@@ -1976,9 +2024,9 @@
 
     :cond_1
     :goto_0
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
-    invoke-interface {p0, p1}, Ld2/h;->onCustomWheelScroll(Z)V
+    invoke-interface {p0, p1}, Lf2/g;->onCustomWheelScroll(Z)V
 
     return-void
 .end method
@@ -1986,11 +2034,11 @@
 .method public final onDestroyView()V
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, Ld2/h;->h()V
+    invoke-interface {v0}, Lf2/g;->h()V
 
     :cond_0
     const/4 v0, 0x0
@@ -2007,15 +2055,15 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {}, LV3/C;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/C;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/E;
+    new-instance p1, LC3/f;
 
-    const/16 v0, 0x10
+    const/16 v0, 0x17
 
-    invoke-direct {p1, v0}, LA/E;-><init>(I)V
+    invoke-direct {p1, v0}, LC3/f;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2040,7 +2088,7 @@
 
     if-ne v0, v1, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
@@ -2051,35 +2099,35 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_3
 
     :cond_1
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
     if-nez v0, :cond_2
 
-    return-void
+    goto :goto_3
 
     :cond_2
     invoke-super {p0, p1, p2, p3}, Lcom/android/camera/fragment/BaseFragment;->provideAnimateElement(ILjava/util/List;I)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p2
 
-    const-class v0, Lb0/Y;
+    const-class v0, Ld0/W;
 
-    invoke-virtual {p2, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p2, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p2
 
-    check-cast p2, Lb0/Y;
+    check-cast p2, Ld0/W;
 
-    invoke-virtual {p2, p1}, Lb0/Y;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {p2, p1}, Ld0/W;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -2093,7 +2141,7 @@
 
     if-nez p1, :cond_4
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result p1
 
@@ -2131,10 +2179,10 @@
     :goto_2
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->onBackEvent(I)Z
 
-    goto :goto_3
+    return-void
 
     :cond_6
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     if-eqz p1, :cond_7
 
@@ -2142,7 +2190,7 @@
 
     move-result-object p0
 
-    invoke-interface {p1, p0}, Ld2/h;->e(Landroid/content/Context;)V
+    invoke-interface {p1, p0}, Lf2/g;->e(Landroid/content/Context;)V
 
     :cond_7
     :goto_3
@@ -2165,33 +2213,33 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/BaseFragment;->provideRotateItem(Ljava/util/List;I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Ld2/c;
+    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Lf2/b;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0, p1, p2}, Ld2/c;->provideRotateItem(Ljava/util/List;I)V
+    invoke-virtual {v0, p1, p2}, Lf2/b;->provideRotateItem(Ljava/util/List;I)V
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     if-eqz p0, :cond_1
 
-    invoke-interface {p0, p1, p2}, Ld2/h;->provideRotateItem(Ljava/util/List;I)V
+    invoke-interface {p0, p1, p2}, Lf2/g;->provideRotateItem(Ljava/util/List;I)V
 
     :cond_1
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/L;
+    const-class v0, LX3/L;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -2201,40 +2249,40 @@
 
     invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->setClickEnable(Z)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Ld2/c;
+    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->c:Lf2/b;
 
     if-eqz v0, :cond_0
 
-    iput-boolean p1, v0, Ld2/c;->i:Z
+    iput-boolean p1, v0, Lf2/b;->i:Z
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Ld2/g;
+    iget-object v0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->d:Lf2/f;
 
     if-eqz v0, :cond_1
 
-    iput-boolean p1, v0, Ld2/g;->g:Z
+    iput-boolean p1, v0, Lf2/f;->g:Z
 
     :cond_1
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Ld2/e;
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->e:Lf2/d;
 
     if-eqz p0, :cond_2
 
-    iput-boolean p1, p0, Ld2/e;->g:Z
+    iput-boolean p1, p0, Lf2/d;->g:Z
 
     :cond_2
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/L;
+    const-class v0, LX3/L;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -2251,17 +2299,17 @@
         type = 0x0
     .end annotation
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result p2
 
-    invoke-static {}, Ls0/b;->w()I
+    invoke-static {}, Lu0/b;->w()I
 
     move-result v0
 
     sub-int/2addr p2, v0
 
-    invoke-static {p2, p1}, Lr5/c;->c(ILandroid/view/View;)V
+    invoke-static {p2, p1}, Lt5/c;->c(ILandroid/view/View;)V
 
     iget-object p2, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->a:Landroid/widget/LinearLayout;
 
@@ -2310,7 +2358,7 @@
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setLayoutDirection(I)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     if-eqz p1, :cond_1
 
@@ -2318,10 +2366,10 @@
 
     move-result-object p2
 
-    invoke-interface {p1, p2}, Ld2/h;->m(Landroid/content/Context;)V
+    invoke-interface {p1, p2}, Lf2/g;->m(Landroid/content/Context;)V
 
     :cond_1
-    invoke-virtual {p0}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->Ff()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->Gf()V
 
     return-void
 .end method
@@ -2338,11 +2386,11 @@
         type = 0x0
     .end annotation
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result p2
 
-    invoke-static {p2, p1}, Lr5/c;->c(ILandroid/view/View;)V
+    invoke-static {p2, p1}, Lt5/c;->c(ILandroid/view/View;)V
 
     iget-object p2, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->a:Landroid/widget/LinearLayout;
 
@@ -2352,7 +2400,7 @@
 
     check-cast p2, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -2399,7 +2447,7 @@
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setLayoutDirection(I)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     if-eqz p1, :cond_1
 
@@ -2407,10 +2455,10 @@
 
     move-result-object p2
 
-    invoke-interface {p1, p2}, Ld2/h;->m(Landroid/content/Context;)V
+    invoke-interface {p1, p2}, Lf2/g;->m(Landroid/content/Context;)V
 
     :cond_1
-    invoke-virtual {p0}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->Ff()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->Gf()V
 
     return-void
 .end method
@@ -2424,7 +2472,7 @@
 
     invoke-super {p0, p1, p2, p3}, Lcom/android/camera/fragment/AbstractFragment;->updateView4Flip(Landroid/view/View;Landroid/os/Bundle;Z)V
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result p0
 
@@ -2435,14 +2483,14 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Ls0/b;->w()I
+    invoke-static {}, Lu0/b;->w()I
 
     move-result p2
 
     :goto_0
     sub-int/2addr p0, p2
 
-    invoke-static {p0, p1}, Lr5/c;->c(ILandroid/view/View;)V
+    invoke-static {p0, p1}, Lt5/c;->c(ILandroid/view/View;)V
 
     return-void
 .end method
@@ -2454,17 +2502,17 @@
         .end annotation
     .end param
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result p2
 
-    invoke-static {}, Ls0/b;->w()I
+    invoke-static {}, Lu0/b;->w()I
 
     move-result v0
 
     sub-int/2addr p2, v0
 
-    invoke-static {p2, p1}, Lr5/c;->c(ILandroid/view/View;)V
+    invoke-static {p2, p1}, Lt5/c;->c(ILandroid/view/View;)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->a:Landroid/widget/LinearLayout;
 
@@ -2556,7 +2604,7 @@
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result p2
 
@@ -2570,7 +2618,7 @@
 
     check-cast p2, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    sget-boolean v0, Ls0/e;->n:Z
+    sget-boolean v0, Lu0/d;->n:Z
 
     if-eqz v0, :cond_1
 
@@ -2635,7 +2683,7 @@
 
     :cond_2
     :goto_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->Ff()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->Gf()V
 
     return-void
 .end method
@@ -2702,7 +2750,7 @@
 
     invoke-virtual {p2, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p1, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     if-eqz p1, :cond_1
 
@@ -2710,7 +2758,7 @@
 
     move-result-object p0
 
-    invoke-interface {p1, p0}, Ld2/h;->m(Landroid/content/Context;)V
+    invoke-interface {p1, p0}, Lf2/g;->m(Landroid/content/Context;)V
 
     :cond_1
     return-void
@@ -2725,11 +2773,11 @@
 
     invoke-super {p0, p1, p2, p3}, Lcom/android/camera/fragment/AbstractFragment;->updateView4Simple(Landroid/view/View;Landroid/os/Bundle;Z)V
 
-    invoke-static {}, Ls0/b;->j()I
+    invoke-static {}, Lu0/b;->j()I
 
     move-result p0
 
-    invoke-static {p0, p1}, Lr5/c;->c(ILandroid/view/View;)V
+    invoke-static {p0, p1}, Lt5/c;->c(ILandroid/view/View;)V
 
     return-void
 .end method
@@ -2737,11 +2785,11 @@
 .method public final y4()Z
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
+    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Lf2/g;
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0}, Ld2/h;->f()Z
+    invoke-interface {p0}, Lf2/g;->f()Z
 
     move-result p0
 
@@ -2751,41 +2799,4 @@
     const/4 p0, 0x0
 
     return p0
-.end method
-
-.method public final ye()V
-    .locals 2
-
-    iget-object p0, p0, Lcom/android/camera/fragment/fnumber/FragmentFNumberAdjust;->b:Ld2/h;
-
-    if-eqz p0, :cond_0
-
-    check-cast p0, Ld2/l;
-
-    invoke-static {}, Lcom/android/camera/data/data/A;->i0()Ljava/lang/String;
-
-    move-result-object v0
-
-    iget-object v1, p0, Ld2/k;->c:Lcom/android/camera/ui/M;
-
-    if-eqz v1, :cond_0
-
-    iget-object p0, p0, Ld2/k;->b:Lcom/android/camera/ui/CombineSlideView;
-
-    invoke-interface {v1, v0}, Lcom/android/camera/ui/M;->mapValueToPosition(Ljava/lang/String;)F
-
-    move-result v0
-
-    float-to-int v0, v0
-
-    int-to-float v0, v0
-
-    iget-object p0, p0, Lcom/android/camera/ui/CombineSlideView;->a:Lcom/android/camera/ui/N;
-
-    const/4 v1, 0x1
-
-    invoke-interface {p0, v0, v1}, Lcom/android/camera/ui/N;->c(FZ)V
-
-    :cond_0
-    return-void
 .end method

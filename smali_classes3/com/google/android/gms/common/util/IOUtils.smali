@@ -25,10 +25,6 @@
 
 .method public static closeQuietly(Landroid/os/ParcelFileDescriptor;)V
     .locals 0
-    .param p0    # Landroid/os/ParcelFileDescriptor;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
     .annotation build Lcom/google/android/gms/common/annotation/KeepForSdk;
     .end annotation
 
@@ -47,10 +43,6 @@
 
 .method public static closeQuietly(Ljava/io/Closeable;)V
     .locals 0
-    .param p0    # Ljava/io/Closeable;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
     .annotation build Lcom/google/android/gms/common/annotation/KeepForSdk;
     .end annotation
 

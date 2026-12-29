@@ -75,7 +75,7 @@
 
     if-eqz v1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
@@ -84,7 +84,7 @@
 
     if-nez p0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     const-string v1, "android.intent.action.MAIN"
@@ -129,5 +129,6 @@
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
     :cond_3
+    :goto_0
     return-void
 .end method

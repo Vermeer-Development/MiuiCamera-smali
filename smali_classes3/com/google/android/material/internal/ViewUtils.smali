@@ -373,12 +373,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -659,13 +658,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private static synthetic lambda$requestFocusAndShowKeyboard$0(Landroid/view/View;Z)V
@@ -789,7 +787,7 @@
 
     invoke-static {p0}, Landroidx/core/view/ViewCompat;->requestApplyInsets(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Lcom/google/android/material/internal/ViewUtils$3;
@@ -798,7 +796,6 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
-    :goto_0
     return-void
 .end method
 

@@ -181,7 +181,7 @@
 
     if-ge v0, v1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v1, p0, Lmiuix/view/LinearVibrator;->mIds:Landroidx/collection/SparseArrayCompat;
@@ -224,7 +224,7 @@
 
     if-ge v0, v1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget-object v1, p0, Lmiuix/view/LinearVibrator;->mIds:Landroidx/collection/SparseArrayCompat;
@@ -243,7 +243,7 @@
 
     if-ge v0, v1, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     iget-object v1, p0, Lmiuix/view/LinearVibrator;->mIds:Landroidx/collection/SparseArrayCompat;
@@ -262,6 +262,7 @@
 
     if-ge v0, v1, :cond_3
 
+    :goto_0
     return-void
 
     :cond_3
@@ -440,7 +441,7 @@
 
     invoke-static {v0}, Lmiuix/view/HapticCompat;->registerProvider(Lmiuix/view/h;)V
 
-    const-string/jumbo v0, "setup LinearVibrator success."
+    const-string v0, "setup LinearVibrator success."
 
     invoke-static {v2, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
@@ -499,9 +500,15 @@
 
     move-result-object p0
 
-    invoke-static {p2}, Lmiuix/view/g;->a(I)Ljava/lang/String;
+    sget-object p1, Lmiuix/view/g;->a:Landroidx/collection/SparseArrayCompat;
+
+    const-string v0, "IllegalFeedback"
+
+    invoke-virtual {p1, p2, v0}, Landroidx/collection/SparseArrayCompat;->get(ILjava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
+
+    check-cast p1, Ljava/lang/String;
 
     sget p2, Lmiuix/view/PlatformConstants;->VERSION:I
 
@@ -552,7 +559,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "unsupported feedback: 0x%08x. platform version: %d"
+    const-string p1, "unsupported feedback: 0x%08x. platform version: %d"
 
     invoke-static {p1, p0}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -581,7 +588,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lwh/a;->a(Ljava/lang/String;)V
+    invoke-static {p0}, LAh/a;->a(Ljava/lang/String;)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->performHapticFeedback(I)Z
 
@@ -591,7 +598,7 @@
 .end method
 
 .method public supportLinearMotor(I)Z
-    .locals 3
+    .locals 4
 
     iget-object v0, p0, Lmiuix/view/LinearVibrator;->mIds:Landroidx/collection/SparseArrayCompat;
 
@@ -609,9 +616,15 @@
 
     move-result-object p0
 
-    invoke-static {p1}, Lmiuix/view/g;->a(I)Ljava/lang/String;
+    sget-object v0, Lmiuix/view/g;->a:Landroidx/collection/SparseArrayCompat;
+
+    const-string v3, "IllegalFeedback"
+
+    invoke-virtual {v0, p1, v3}, Landroidx/collection/SparseArrayCompat;->get(ILjava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
+
+    check-cast p1, Ljava/lang/String;
 
     sget v0, Lmiuix/view/PlatformConstants;->VERSION:I
 
@@ -662,7 +675,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "unsupported feedback: 0x%08x. platform version: %d"
+    const-string p1, "unsupported feedback: 0x%08x. platform version: %d"
 
     invoke-static {p1, p0}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 

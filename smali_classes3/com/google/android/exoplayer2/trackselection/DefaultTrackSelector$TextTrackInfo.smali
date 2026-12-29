@@ -309,7 +309,7 @@
 .end method
 
 .method public static createForTrackGroup(ILcom/google/android/exoplayer2/source/TrackGroup;Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$Parameters;[ILjava/lang/String;)Lcom/google/common/collect/ImmutableList;
-    .locals 10
+    .locals 9
     .param p4    # Ljava/lang/String;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -334,22 +334,20 @@
 
     const/4 v1, 0x0
 
+    move v5, v1
+
     :goto_0
-    iget v2, p1, Lcom/google/android/exoplayer2/source/TrackGroup;->length:I
+    iget v1, p1, Lcom/google/android/exoplayer2/source/TrackGroup;->length:I
 
-    if-ge v1, v2, :cond_0
+    if-ge v5, v1, :cond_0
 
-    new-instance v9, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$TextTrackInfo;
+    new-instance v2, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$TextTrackInfo;
 
-    aget v7, p3, v1
-
-    move-object v2, v9
+    aget v7, p3, v5
 
     move v3, p0
 
     move-object v4, p1
-
-    move v5, v1
 
     move-object v6, p2
 
@@ -357,9 +355,9 @@
 
     invoke-direct/range {v2 .. v8}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$TextTrackInfo;-><init>(ILcom/google/android/exoplayer2/source/TrackGroup;ILcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$Parameters;ILjava/lang/String;)V
 
-    invoke-virtual {v0, v9}, Lcom/google/common/collect/ImmutableList$Builder;->add(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
+    invoke-virtual {v0, v2}, Lcom/google/common/collect/ImmutableList$Builder;->add(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
 
-    add-int/lit8 v1, v1, 0x1
+    add-int/lit8 v5, v5, 0x1
 
     goto :goto_0
 

@@ -135,9 +135,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     const/4 v0, 0x1
 
     invoke-virtual {p0, p1, v0}, Lcom/google/common/collect/RegularImmutableSortedSet;->tailIndex(Ljava/lang/Object;Z)I
@@ -152,7 +149,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/common/collect/RegularImmutableSortedSet;->elements:Lcom/google/common/collect/ImmutableList;
@@ -161,16 +158,11 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
 .method public contains(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, 0x0
 
@@ -185,9 +177,9 @@
 
     if-ltz p0, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
 
-    nop
+    return p0
 
     :catch_0
     :cond_0
@@ -361,7 +353,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v1, Lcom/google/common/collect/RegularImmutableSortedSet;
@@ -374,10 +366,7 @@
 
     invoke-direct {v1, p0, v0}, Lcom/google/common/collect/RegularImmutableSortedSet;-><init>(Lcom/google/common/collect/ImmutableList;Ljava/util/Comparator;)V
 
-    move-object p0, v1
-
-    :goto_0
-    return-object p0
+    return-object v1
 .end method
 
 .method public descendingIterator()Lcom/google/common/collect/UnmodifiableIterator;
@@ -422,10 +411,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 5
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, 0x1
 
@@ -567,9 +552,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     const/4 v0, 0x1
 
     invoke-virtual {p0, p1, v0}, Lcom/google/common/collect/RegularImmutableSortedSet;->headIndex(Ljava/lang/Object;Z)I
@@ -584,7 +566,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/common/collect/RegularImmutableSortedSet;->elements:Lcom/google/common/collect/ImmutableList;
@@ -593,7 +575,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -712,9 +693,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     const/4 v0, 0x0
 
     invoke-virtual {p0, p1, v0}, Lcom/google/common/collect/RegularImmutableSortedSet;->tailIndex(Ljava/lang/Object;Z)I
@@ -729,7 +707,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/common/collect/RegularImmutableSortedSet;->elements:Lcom/google/common/collect/ImmutableList;
@@ -738,16 +716,11 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
 .method public indexOf(Ljava/lang/Object;)I
     .locals 2
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, -0x1
 
@@ -771,7 +744,7 @@
 
     if-ltz p0, :cond_1
 
-    move v0, p0
+    return p0
 
     :catch_0
     :cond_1
@@ -780,8 +753,6 @@
 
 .method public internalArray()[Ljava/lang/Object;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     iget-object p0, p0, Lcom/google/common/collect/RegularImmutableSortedSet;->elements:Lcom/google/common/collect/ImmutableList;
 
@@ -903,9 +874,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     const/4 v0, 0x0
 
     invoke-virtual {p0, p1, v0}, Lcom/google/common/collect/RegularImmutableSortedSet;->headIndex(Ljava/lang/Object;Z)I
@@ -920,7 +888,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/common/collect/RegularImmutableSortedSet;->elements:Lcom/google/common/collect/ImmutableList;
@@ -929,7 +897,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -992,12 +959,11 @@
 
     if-eqz p2, :cond_0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     add-int/lit8 p0, p0, 0x1
 
-    :goto_0
     return p0
 
     :cond_1

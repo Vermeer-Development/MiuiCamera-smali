@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lc1/l;
+.implements Le1/j;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LN1/c;->c()Lc1/l;
+    value = LN1/c;->d()Le1/j;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,58 +18,10 @@
 
 
 # virtual methods
-.method public final a()Z
-    .locals 0
-
-    sget-boolean p0, LG7/b;->i:Z
-
-    sget-object p0, LG7/b$b;->a:LG7/b;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {}, LG7/c;->c()Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final b()Z
-    .locals 0
-
-    sget-boolean p0, LG7/b;->i:Z
-
-    sget-object p0, LG7/b$b;->a:LG7/b;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {}, LG7/c;->d()Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final d()Z
-    .locals 0
-
-    sget-boolean p0, LG7/b;->i:Z
-
-    sget-object p0, LG7/b$b;->a:LG7/b;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {}, LG7/c;->d()Z
-
-    move-result p0
-
-    return p0
-.end method
-
 .method public final h()I
     .locals 0
 
-    sget p0, Lc1/l;->a:I
+    const/4 p0, 0x1
 
     return p0
 .end method

@@ -129,7 +129,7 @@
     const/16 v3, 0x68
 
     .line 11
-    invoke-static {p1, v1, v0, v3}, LA/c0;->a(IIII)I
+    invoke-static {p1, v1, v0, v3}, LA2/l;->f(IIII)I
 
     move-result v0
 
@@ -223,7 +223,7 @@
     const/4 v2, 0x2
 
     .line 21
-    invoke-static {p1, v2, v1, v0}, LA/y3;->b(IIII)I
+    invoke-static {p1, v2, v1, v0}, LC/s2;->c(IIII)I
 
     move-result p1
 

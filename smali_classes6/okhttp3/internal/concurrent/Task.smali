@@ -22,7 +22,7 @@
         "()J",
         "Lokhttp3/internal/concurrent/TaskQueue;",
         "queue",
-        "Lkf/A;",
+        "Lnf/x;",
         "initQueue$okhttp",
         "(Lokhttp3/internal/concurrent/TaskQueue;)V",
         "initQueue",
@@ -162,7 +162,7 @@
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo p1, "task is in multiple queues"
+    const-string p1, "task is in multiple queues"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 

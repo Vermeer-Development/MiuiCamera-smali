@@ -45,9 +45,9 @@
 
     iget-object v1, v1, Lcom/android/camera/module/video/A;->h:Ljava/lang/String;
 
-    sget-object v2, Lcom/android/camera/module/video/x;->a:Ljava/util/ArrayList;
+    sget-object v2, Lcom/android/camera/module/video/w;->a:Ljava/util/ArrayList;
 
-    invoke-static {v2, v1}, Llf/t;->J(Ljava/lang/Iterable;Ljava/lang/Object;)Z
+    invoke-static {v2, v1}, Lof/u;->L(Ljava/lang/Iterable;Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -55,28 +55,28 @@
 
     iget v1, v0, Lcom/android/camera/module/BaseModule;->mModuleIndex:I
 
-    invoke-static {v1}, Lcom/android/camera/data/data/l;->P(I)Z
+    invoke-static {v1}, Lcom/android/camera/data/data/k;->P(I)Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    invoke-static {}, LV3/U0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/U0;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, Lcom/android/camera/module/j0;
+    new-instance v2, Lcom/android/camera/module/f0;
 
     const/4 v3, 0x0
 
-    invoke-direct {v2, p0, v3}, Lcom/android/camera/module/j0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v3}, Lcom/android/camera/module/f0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_0
     const/4 p0, 0x0
 
-    invoke-static {p0}, Lcom/android/camera/data/data/l;->w0(Z)V
+    invoke-static {p0}, Lcom/android/camera/data/data/k;->w0(Z)V
 
     invoke-virtual {v0, p0}, Lcom/android/camera/module/VideoModule;->stopVideoRecording(Z)Z
 

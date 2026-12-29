@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/collection/LruCacheKt;->lruCache(ILzf/p;Lzf/l;Lzf/r;)Landroidx/collection/LruCache;
+    value = Landroidx/collection/LruCacheKt;->lruCache(ILCf/p;LCf/l;LCf/r;)Landroidx/collection/LruCache;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -38,43 +38,83 @@
         "evicted",
         "oldValue",
         "newValue",
-        "Lkf/A;",
+        "Lnf/x;",
         "entryRemoved",
         "(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V",
-        "collection-ktx"
+        "collection"
     }
     k = 0x1
     mv = {
         0x1,
-        0x4,
+        0x8,
         0x0
     }
+    xi = 0xb0
 .end annotation
 
 
 # instance fields
-.field final synthetic $create:Lzf/l;
+.field final synthetic $create:LCf/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LCf/l<",
+            "TK;TV;>;"
+        }
+    .end annotation
+.end field
 
-.field final synthetic $maxSize:I
+.field final synthetic $onEntryRemoved:LCf/r;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LCf/r<",
+            "Ljava/lang/Boolean;",
+            "TK;TV;TV;",
+            "Lnf/x;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field final synthetic $onEntryRemoved:Lzf/r;
-
-.field final synthetic $sizeOf:Lzf/p;
+.field final synthetic $sizeOf:LCf/p;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LCf/p<",
+            "TK;TV;",
+            "Ljava/lang/Integer;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(Lzf/p;Lzf/l;Lzf/r;II)V
+.method public constructor <init>(ILCf/p;LCf/l;LCf/r;)V
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I",
+            "LCf/p<",
+            "-TK;-TV;",
+            "Ljava/lang/Integer;",
+            ">;",
+            "LCf/l<",
+            "-TK;+TV;>;",
+            "LCf/r<",
+            "-",
+            "Ljava/lang/Boolean;",
+            "-TK;-TV;-TV;",
+            "Lnf/x;",
+            ">;)V"
+        }
+    .end annotation
 
-    iput-object p1, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$sizeOf:Lzf/p;
+    iput-object p2, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$sizeOf:LCf/p;
 
-    iput-object p2, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$create:Lzf/l;
+    iput-object p3, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$create:LCf/l;
 
-    iput-object p3, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$onEntryRemoved:Lzf/r;
+    iput-object p4, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$onEntryRemoved:LCf/r;
 
-    iput p4, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$maxSize:I
-
-    invoke-direct {p0, p5}, Landroidx/collection/LruCache;-><init>(I)V
+    invoke-direct {p0, p1}, Landroidx/collection/LruCache;-><init>(I)V
 
     return-void
 .end method
@@ -91,11 +131,11 @@
 
     const-string v0, "key"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p0, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$create:Lzf/l;
+    iget-object p0, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$create:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -112,19 +152,19 @@
 
     const-string v0, "key"
 
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "oldValue"
+    const-string/jumbo v0, "oldValue"
 
-    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p0, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$onEntryRemoved:Lzf/r;
+    iget-object p0, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$onEntryRemoved:LCf/r;
 
     invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p1
 
-    invoke-interface {p0, p1, p2, p3, p4}, Lzf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2, p3, p4}, LCf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -139,15 +179,15 @@
 
     const-string v0, "key"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string/jumbo v0, "value"
 
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p0, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$sizeOf:Lzf/p;
+    iget-object p0, p0, Landroidx/collection/LruCacheKt$lruCache$4;->$sizeOf:LCf/p;
 
-    invoke-interface {p0, p1, p2}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 

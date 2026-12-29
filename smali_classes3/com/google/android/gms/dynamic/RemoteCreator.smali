@@ -133,24 +133,11 @@
     .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    goto :goto_0
 
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :catch_2
-    move-exception p0
-
-    goto :goto_2
-
-    :goto_0
     new-instance p1, Lcom/google/android/gms/dynamic/RemoteCreator$RemoteCreatorException;
 
     const-string v0, "Could not access creator."
@@ -159,7 +146,9 @@
 
     throw p1
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     new-instance p1, Lcom/google/android/gms/dynamic/RemoteCreator$RemoteCreatorException;
 
     const-string v0, "Could not instantiate creator."
@@ -168,7 +157,9 @@
 
     throw p1
 
-    :goto_2
+    :catch_2
+    move-exception p0
+
     new-instance p1, Lcom/google/android/gms/dynamic/RemoteCreator$RemoteCreatorException;
 
     const-string v0, "Could not load creator class."
@@ -187,7 +178,7 @@
     throw p0
 
     :cond_1
-    :goto_3
+    :goto_0
     iget-object p0, p0, Lcom/google/android/gms/dynamic/RemoteCreator;->zzb:Ljava/lang/Object;
 
     return-object p0

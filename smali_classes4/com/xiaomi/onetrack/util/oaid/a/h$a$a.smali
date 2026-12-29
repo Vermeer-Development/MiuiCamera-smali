@@ -72,9 +72,9 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    const/4 v2, 0x1
+    const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :catchall_0
     move-exception p0
@@ -86,7 +86,6 @@
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_0
-    :goto_0
     return v2
 .end method
 

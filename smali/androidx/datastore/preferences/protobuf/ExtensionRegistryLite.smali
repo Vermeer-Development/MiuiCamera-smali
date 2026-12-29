@@ -78,13 +78,11 @@
     if-ne p1, v0, :cond_0
 
     .line 5
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     iput-object p1, p0, Landroidx/datastore/preferences/protobuf/ExtensionRegistryLite;->extensionsByNumber:Ljava/util/Map;
 
-    goto :goto_0
+    return-void
 
     .line 6
     :cond_0
@@ -96,7 +94,6 @@
 
     iput-object p1, p0, Landroidx/datastore/preferences/protobuf/ExtensionRegistryLite;->extensionsByNumber:Ljava/util/Map;
 
-    :goto_0
     return-void
 .end method
 
@@ -107,9 +104,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     iput-object p1, p0, Landroidx/datastore/preferences/protobuf/ExtensionRegistryLite;->extensionsByNumber:Ljava/util/Map;
 
@@ -158,7 +153,7 @@
     :goto_0
     monitor-exit v1
 
-    goto :goto_2
+    return-object v0
 
     :goto_1
     monitor-exit v1
@@ -168,7 +163,6 @@
     throw v0
 
     :cond_2
-    :goto_2
     return-object v0
 .end method
 
@@ -191,14 +185,13 @@
 
     invoke-direct {v0}, Landroidx/datastore/preferences/protobuf/ExtensionRegistryLite;-><init>()V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     invoke-static {}, Landroidx/datastore/preferences/protobuf/ExtensionRegistryFactory;->create()Landroidx/datastore/preferences/protobuf/ExtensionRegistryLite;
 
     move-result-object v0
 
-    :goto_0
     return-object v0
 .end method
 
@@ -280,7 +273,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -304,7 +297,6 @@
     throw v0
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

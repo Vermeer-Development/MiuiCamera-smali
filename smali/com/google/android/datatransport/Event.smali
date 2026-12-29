@@ -27,7 +27,7 @@
 .end method
 
 .method public static ofData(ILjava/lang/Object;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -39,7 +39,7 @@
     .end annotation
 
     .line 4
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -51,17 +51,15 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v6
-
     move-object v2, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofData(ILjava/lang/Object;Lcom/google/android/datatransport/EventContext;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p2    # Lcom/google/android/datatransport/EventContext;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -79,7 +77,7 @@
     .end annotation
 
     .line 3
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -89,19 +87,17 @@
 
     const/4 v4, 0x0
 
-    move-object v0, v6
-
     move-object v2, p1
 
     move-object v5, p2
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofData(ILjava/lang/Object;Lcom/google/android/datatransport/ProductData;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p2    # Lcom/google/android/datatransport/ProductData;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -119,7 +115,7 @@
     .end annotation
 
     .line 2
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -129,19 +125,17 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v6
-
     move-object v2, p1
 
     move-object v4, p2
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofData(ILjava/lang/Object;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p2    # Lcom/google/android/datatransport/ProductData;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -164,15 +158,13 @@
     .end annotation
 
     .line 1
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->DEFAULT:Lcom/google/android/datatransport/Priority;
-
-    move-object v0, v6
 
     move-object v2, p1
 
@@ -182,11 +174,11 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofData(Ljava/lang/Object;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -198,7 +190,7 @@
     .end annotation
 
     .line 8
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->DEFAULT:Lcom/google/android/datatransport/Priority;
 
@@ -208,17 +200,15 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     move-object v2, p0
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofData(Ljava/lang/Object;Lcom/google/android/datatransport/EventContext;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p1    # Lcom/google/android/datatransport/EventContext;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -236,7 +226,7 @@
     .end annotation
 
     .line 7
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->DEFAULT:Lcom/google/android/datatransport/Priority;
 
@@ -244,19 +234,17 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     move-object v2, p0
 
     move-object v5, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofData(Ljava/lang/Object;Lcom/google/android/datatransport/ProductData;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p1    # Lcom/google/android/datatransport/ProductData;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -274,7 +262,7 @@
     .end annotation
 
     .line 6
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->DEFAULT:Lcom/google/android/datatransport/Priority;
 
@@ -282,19 +270,17 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     move-object v2, p0
 
     move-object v4, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofData(Ljava/lang/Object;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p1    # Lcom/google/android/datatransport/ProductData;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -317,14 +303,12 @@
     .end annotation
 
     .line 5
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     const/4 v1, 0x0
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->DEFAULT:Lcom/google/android/datatransport/Priority;
 
-    move-object v0, v6
-
     move-object v2, p0
 
     move-object v4, p1
@@ -333,11 +317,11 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofTelemetry(ILjava/lang/Object;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -349,7 +333,7 @@
     .end annotation
 
     .line 4
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -361,17 +345,15 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v6
-
     move-object v2, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofTelemetry(ILjava/lang/Object;Lcom/google/android/datatransport/EventContext;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p2    # Lcom/google/android/datatransport/EventContext;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -389,7 +371,7 @@
     .end annotation
 
     .line 3
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -399,19 +381,17 @@
 
     const/4 v4, 0x0
 
-    move-object v0, v6
-
     move-object v2, p1
 
     move-object v5, p2
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofTelemetry(ILjava/lang/Object;Lcom/google/android/datatransport/ProductData;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p2    # Lcom/google/android/datatransport/ProductData;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -429,7 +409,7 @@
     .end annotation
 
     .line 2
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -439,19 +419,17 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v6
-
     move-object v2, p1
 
     move-object v4, p2
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofTelemetry(ILjava/lang/Object;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p2    # Lcom/google/android/datatransport/ProductData;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -474,15 +452,13 @@
     .end annotation
 
     .line 1
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->VERY_LOW:Lcom/google/android/datatransport/Priority;
-
-    move-object v0, v6
 
     move-object v2, p1
 
@@ -492,11 +468,11 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofTelemetry(Ljava/lang/Object;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -508,7 +484,7 @@
     .end annotation
 
     .line 8
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->VERY_LOW:Lcom/google/android/datatransport/Priority;
 
@@ -518,17 +494,15 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     move-object v2, p0
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofTelemetry(Ljava/lang/Object;Lcom/google/android/datatransport/EventContext;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p1    # Lcom/google/android/datatransport/EventContext;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -546,7 +520,7 @@
     .end annotation
 
     .line 7
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->VERY_LOW:Lcom/google/android/datatransport/Priority;
 
@@ -554,19 +528,17 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     move-object v2, p0
 
     move-object v5, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofTelemetry(Ljava/lang/Object;Lcom/google/android/datatransport/ProductData;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p1    # Lcom/google/android/datatransport/ProductData;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -584,7 +556,7 @@
     .end annotation
 
     .line 6
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->VERY_LOW:Lcom/google/android/datatransport/Priority;
 
@@ -592,19 +564,17 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     move-object v2, p0
 
     move-object v4, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofTelemetry(Ljava/lang/Object;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p1    # Lcom/google/android/datatransport/ProductData;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -627,13 +597,11 @@
     .end annotation
 
     .line 5
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     const/4 v1, 0x0
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->VERY_LOW:Lcom/google/android/datatransport/Priority;
-
-    move-object v0, v6
 
     move-object v2, p0
 
@@ -643,11 +611,11 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofUrgent(ILjava/lang/Object;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -659,7 +627,7 @@
     .end annotation
 
     .line 4
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -671,17 +639,15 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v6
-
     move-object v2, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofUrgent(ILjava/lang/Object;Lcom/google/android/datatransport/EventContext;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p2    # Lcom/google/android/datatransport/EventContext;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -699,7 +665,7 @@
     .end annotation
 
     .line 3
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -709,19 +675,17 @@
 
     const/4 v4, 0x0
 
-    move-object v0, v6
-
     move-object v2, p1
 
     move-object v5, p2
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofUrgent(ILjava/lang/Object;Lcom/google/android/datatransport/ProductData;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p2    # Lcom/google/android/datatransport/ProductData;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -739,7 +703,7 @@
     .end annotation
 
     .line 2
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -749,19 +713,17 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v6
-
     move-object v2, p1
 
     move-object v4, p2
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofUrgent(ILjava/lang/Object;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p2    # Lcom/google/android/datatransport/ProductData;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -784,15 +746,13 @@
     .end annotation
 
     .line 1
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->HIGHEST:Lcom/google/android/datatransport/Priority;
-
-    move-object v0, v6
 
     move-object v2, p1
 
@@ -802,11 +762,11 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofUrgent(Ljava/lang/Object;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -818,7 +778,7 @@
     .end annotation
 
     .line 8
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->HIGHEST:Lcom/google/android/datatransport/Priority;
 
@@ -828,17 +788,15 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     move-object v2, p0
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofUrgent(Ljava/lang/Object;Lcom/google/android/datatransport/EventContext;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p1    # Lcom/google/android/datatransport/EventContext;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -856,7 +814,7 @@
     .end annotation
 
     .line 7
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->HIGHEST:Lcom/google/android/datatransport/Priority;
 
@@ -864,19 +822,17 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     move-object v2, p0
 
     move-object v5, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofUrgent(Ljava/lang/Object;Lcom/google/android/datatransport/ProductData;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p1    # Lcom/google/android/datatransport/ProductData;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -894,7 +850,7 @@
     .end annotation
 
     .line 6
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->HIGHEST:Lcom/google/android/datatransport/Priority;
 
@@ -902,19 +858,17 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     move-object v2, p0
 
     move-object v4, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static ofUrgent(Ljava/lang/Object;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)Lcom/google/android/datatransport/Event;
-    .locals 7
+    .locals 6
     .param p1    # Lcom/google/android/datatransport/ProductData;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -937,13 +891,11 @@
     .end annotation
 
     .line 5
-    new-instance v6, Lcom/google/android/datatransport/AutoValue_Event;
+    new-instance v0, Lcom/google/android/datatransport/AutoValue_Event;
 
     const/4 v1, 0x0
 
     sget-object v3, Lcom/google/android/datatransport/Priority;->HIGHEST:Lcom/google/android/datatransport/Priority;
-
-    move-object v0, v6
 
     move-object v2, p0
 
@@ -953,7 +905,7 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/AutoValue_Event;-><init>(Ljava/lang/Integer;Ljava/lang/Object;Lcom/google/android/datatransport/Priority;Lcom/google/android/datatransport/ProductData;Lcom/google/android/datatransport/EventContext;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 

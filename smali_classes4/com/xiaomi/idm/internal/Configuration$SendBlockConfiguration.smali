@@ -32,7 +32,7 @@
         "(Lcom/xiaomi/idm/compat/proto/IPCParam$SendBlockConfiguration;)V",
         "Lcom/xiaomi/idm/api/IDMBase;",
         "idmBase",
-        "Lkf/A;",
+        "Lnf/x;",
         "enableConfig",
         "(Lcom/xiaomi/idm/api/IDMBase;)V",
         "Lcom/xiaomi/idm/compat/proto/IPCParam$SendBlockConfiguration;",

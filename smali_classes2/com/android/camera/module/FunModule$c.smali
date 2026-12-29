@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/module/FunModule$c;
-.super LB3/l;
+.super LD3/j;
 .source "SourceFile"
 
 
@@ -18,19 +18,19 @@
 .method public final a()V
     .locals 1
 
-    sget-object p0, LS3/g$a;->a:LS3/g;
+    sget-object p0, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/l0;
+    const-class v0, LX3/l0;
 
-    invoke-virtual {p0, v0}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {p0, v0}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
 
     move-result-object p0
 
-    check-cast p0, LV3/l0;
+    check-cast p0, LX3/l0;
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0}, LV3/l0;->n()V
+    invoke-interface {p0}, LX3/l0;->n()V
 
     :cond_0
     return-void

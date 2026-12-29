@@ -1,135 +1,91 @@
 .class public final Li7/q;
-.super Lj7/T;
+.super Li7/w;
 .source "SourceFile"
 
 
+# static fields
+.field public static final a:Li7/q;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Li7/q;
+
+    invoke-direct {v0}, Li7/b;-><init>()V
+
+    sput-object v0, Li7/q;->a:Li7/q;
+
+    return-void
+.end method
+
+
 # virtual methods
-.method public final f(Ljava/lang/Object;LJ6/f;LT6/C;)V
-    .locals 2
+.method public final b(LL6/f;LV6/C;)V
+    .locals 0
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    sget-object v0, LT6/B;->e:LT6/B;
-
-    iget-object v1, p3, LT6/C;->a:LT6/A;
-
-    invoke-virtual {v1, v0}, LT6/A;->r(LT6/B;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    invoke-super {p0, p1, p2, p3}, Lj7/T;->f(Ljava/lang/Object;LJ6/f;LT6/C;)V
+    invoke-virtual {p2, p1}, LV6/C;->o(LL6/f;)V
 
     return-void
-
-    :cond_0
-    invoke-virtual {p0, p3, p1}, Li7/q;->o(LT6/C;Ljava/lang/Object;)V
-
-    const/4 p0, 0x0
-
-    throw p0
 .end method
 
-.method public final g(Ljava/lang/Object;LJ6/f;LT6/C;Le7/h;)V
-    .locals 2
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final c()LL6/l;
+    .locals 0
 
-    sget-object v0, LT6/B;->e:LT6/B;
+    sget-object p0, LL6/l;->u:LL6/l;
 
-    iget-object v1, p3, LT6/C;->a:LT6/A;
-
-    invoke-virtual {v1, v0}, LT6/A;->r(LT6/B;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    invoke-super {p0, p1, p2, p3, p4}, Lj7/T;->g(Ljava/lang/Object;LJ6/f;LT6/C;Le7/h;)V
-
-    return-void
-
-    :cond_0
-    invoke-virtual {p0, p3, p1}, Li7/q;->o(LT6/C;Ljava/lang/Object;)V
-
-    const/4 p0, 0x0
-
-    throw p0
+    return-object p0
 .end method
 
-.method public final o(LT6/C;Ljava/lang/Object;)V
-    .locals 3
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            LT6/k;
-        }
-    .end annotation
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
 
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    if-eq p1, p0, :cond_1
 
-    move-result-object p2
+    instance-of p0, p1, Li7/q;
 
-    invoke-static {p2}, Ll7/w;->a(Ljava/lang/Class;)Z
+    if-eqz p0, :cond_0
 
-    move-result v0
-
-    const/4 v1, 0x0
-
-    const-string v2, "No serializer found for class "
-
-    iget-object p0, p0, Lj7/Q;->a:Ljava/lang/Class;
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p2}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
-    move-result-object p2
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p2, " and no properties discovered to create BeanSerializer (to avoid exception, disable SerializationFeature.FAIL_ON_EMPTY_BEANS). This appears to be a native image, in which case you may need to configure reflection for the class that is to be serialized"
-
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-virtual {p1, p0, p2}, LT6/d;->h(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
-
-    throw v1
+    goto :goto_0
 
     :cond_0
-    invoke-virtual {p2}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    const/4 p0, 0x0
 
-    move-result-object p2
+    return p0
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
 
-    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    return p0
+.end method
 
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+.method public final hashCode()I
+    .locals 0
 
-    const-string p2, " and no properties discovered to create BeanSerializer (to avoid exception, disable SerializationFeature.FAIL_ON_EMPTY_BEANS)"
+    const/4 p0, 0x4
 
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    return p0
+.end method
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+.method public final l()Ljava/lang/String;
+    .locals 0
 
-    move-result-object p2
+    const-string p0, "null"
 
-    invoke-virtual {p1, p0, p2}, LT6/d;->h(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    return-object p0
+.end method
 
-    throw v1
+.method public final u()Li7/m;
+    .locals 0
+
+    sget-object p0, Li7/m;->e:Li7/m;
+
+    return-object p0
 .end method

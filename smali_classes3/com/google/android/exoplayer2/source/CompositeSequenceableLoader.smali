@@ -43,7 +43,7 @@
 
     if-nez v8, :cond_1
 
-    goto :goto_2
+    return v3
 
     :cond_1
     move-object/from16 v8, p0
@@ -104,7 +104,6 @@
 
     if-nez v12, :cond_0
 
-    :goto_2
     return v3
 .end method
 
@@ -150,7 +149,7 @@
 
     if-nez p0, :cond_2
 
-    move-wide v4, v6
+    return-wide v6
 
     :cond_2
     return-wide v4
@@ -198,7 +197,7 @@
 
     if-nez p0, :cond_2
 
-    move-wide v4, v6
+    return-wide v6
 
     :cond_2
     return-wide v4

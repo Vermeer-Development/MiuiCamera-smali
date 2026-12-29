@@ -81,21 +81,20 @@
 
     if-eq p1, p3, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/ui/RotateLayout;->b:Landroid/view/View;
 
     invoke-virtual {p0, p2, p2, p5, p4}, Landroid/view/View;->layout(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/android/camera/ui/RotateLayout;->b:Landroid/view/View;
 
     invoke-virtual {p0, p2, p2, p4, p5}, Landroid/view/View;->layout(IIII)V
 
-    :goto_0
     return-void
 .end method
 

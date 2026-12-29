@@ -81,25 +81,21 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    move v0, v1
-
-    :goto_0
-    return v0
+    return v1
 
     :cond_2
     and-int/lit8 p0, p1, 0x1
 
     if-eqz p0, :cond_3
 
-    goto :goto_1
+    return v0
 
     :cond_3
-    move v0, v1
+    return v1
 
     :cond_4
-    :goto_1
     return v0
 .end method

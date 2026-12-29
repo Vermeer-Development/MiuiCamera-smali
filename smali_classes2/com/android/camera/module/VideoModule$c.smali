@@ -69,7 +69,7 @@
 
     iget-object v0, p0, Lcom/android/camera/module/VideoModule$c;->a:Lcom/android/camera/module/VideoModule;
 
-    invoke-static {v0}, Lcom/android/camera/module/VideoModule;->Mj(Lcom/android/camera/module/VideoModule;)V
+    invoke-static {v0}, Lcom/android/camera/module/VideoModule;->Nj(Lcom/android/camera/module/VideoModule;)V
 
     iget-object v0, p0, Lcom/android/camera/module/VideoModule$c;->a:Lcom/android/camera/module/VideoModule;
 
@@ -77,19 +77,19 @@
 
     iget-object p0, p0, Lcom/android/camera/module/VideoModule$c;->a:Lcom/android/camera/module/VideoModule;
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    const v1, 0x7f1411fc
+    const v1, 0x7f14138d
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-interface {p0, v0}, Lcom/android/camera/module/N;->s7(Ljava/lang/String;)V
+    invoke-interface {p0, v0}, Lcom/android/camera/module/I;->s7(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -109,13 +109,13 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Qj(Lcom/android/camera/module/VideoModule;)V
+    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Rj(Lcom/android/camera/module/VideoModule;)V
 
     return-void
 .end method
 
 .method public final c(Landroid/media/Image;)V
-    .locals 25
+    .locals 26
 
     invoke-virtual/range {p1 .. p1}, Landroid/media/Image;->getWidth()I
 
@@ -135,7 +135,7 @@
 
     const-string v7, ",height="
 
-    invoke-static {v2, v3, v6, v7}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, v6, v7}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -151,7 +151,7 @@
 
     new-array v5, v5, [B
 
-    sget-object v6, LC9/e;->a:Ljava/lang/String;
+    sget-object v6, LD9/e;->a:Ljava/lang/String;
 
     const/4 v6, 0x0
 
@@ -199,15 +199,17 @@
     move/from16 v18, v17
 
     :goto_0
-    array-length v1, v8
+    const/16 v19, 0x2
 
-    if-ge v15, v1, :cond_d
+    array-length v0, v8
 
-    aget-object v1, v8, v15
+    if-ge v15, v0, :cond_d
 
-    invoke-virtual {v1}, Landroid/media/Image$Plane;->getPixelStride()I
+    aget-object v0, v8, v15
 
-    move-result v1
+    invoke-virtual {v0}, Landroid/media/Image$Plane;->getPixelStride()I
+
+    move-result v0
 
     aget-object v20, v8, v15
 
@@ -217,9 +219,11 @@
 
     aget-object v21, v8, v15
 
+    const/16 v22, 0x1
+
     invoke-virtual/range {v21 .. v21}, Landroid/media/Image$Plane;->getBuffer()Ljava/nio/ByteBuffer;
 
-    move-result-object v0
+    move-result-object v1
 
     const-string v7, "malloc_buffer"
 
@@ -228,454 +232,408 @@
     new-instance v8, Ljava/lang/StringBuilder;
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_2
 
-    move-object/from16 v22, v4
+    move-object/from16 v23, v12
 
-    :try_start_1
-    const-string v4, "==="
+    const-string v12, "==="
 
-    invoke-virtual {v8, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/nio/Buffer;->capacity()I
+    invoke-virtual {v1}, Ljava/nio/Buffer;->capacity()I
 
-    move-result v4
+    move-result v12
 
-    invoke-virtual {v8, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v12}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v4
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+    move-result-object v8
 
-    move/from16 v23, v2
+    move-object/from16 v24, v14
 
-    const/4 v8, 0x0
+    const/4 v12, 0x0
 
-    :try_start_2
-    new-array v2, v8, [Ljava/lang/Object;
+    new-array v14, v12, [Ljava/lang/Object;
 
-    invoke-static {v7, v4, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v7, v8, v14}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {v0}, Ljava/nio/Buffer;->capacity()I
+    invoke-virtual {v1}, Ljava/nio/Buffer;->capacity()I
 
-    move-result v2
+    move-result v7
 
-    if-lt v2, v11, :cond_0
+    if-lt v7, v11, :cond_0
 
-    invoke-virtual {v0}, Ljava/nio/Buffer;->capacity()I
+    invoke-virtual {v1}, Ljava/nio/Buffer;->capacity()I
 
-    move-result v2
+    move-result v7
 
-    new-array v2, v2, [B
+    new-array v7, v7, [B
 
-    const-string v4, "malloc1"
+    const-string v8, "malloc1"
 
-    new-instance v7, Ljava/lang/StringBuilder;
+    new-instance v12, Ljava/lang/StringBuilder;
 
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v12}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v8, "1==="
+    const-string v14, "1==="
 
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v12, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/nio/Buffer;->capacity()I
+    invoke-virtual {v1}, Ljava/nio/Buffer;->capacity()I
 
-    move-result v8
+    move-result v14
 
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v12, v14}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v12
 
-    move-object/from16 v24, v2
+    move-object/from16 v25, v7
 
-    const/4 v8, 0x0
+    const/4 v14, 0x0
 
-    new-array v2, v8, [Ljava/lang/Object;
+    new-array v7, v14, [Ljava/lang/Object;
 
-    invoke-static {v4, v7, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v12, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :goto_1
-    move-object/from16 v2, v24
+    move-object/from16 v7, v25
 
-    const/4 v8, 0x0
+    const/4 v14, 0x0
 
     goto :goto_2
 
     :catch_0
     move-exception v0
 
-    goto/16 :goto_d
+    goto/16 :goto_c
 
     :cond_0
-    invoke-virtual {v0}, Ljava/nio/Buffer;->capacity()I
+    invoke-virtual {v1}, Ljava/nio/Buffer;->capacity()I
 
-    move-result v2
+    move-result v7
 
-    const/4 v4, 0x2
+    div-int/lit8 v8, v11, 0x2
 
-    div-int/lit8 v7, v11, 0x2
+    add-int/lit8 v8, v8, -0x1
 
-    const/4 v4, 0x1
+    if-lt v7, v8, :cond_1
 
-    sub-int/2addr v7, v4
+    invoke-virtual {v1}, Ljava/nio/Buffer;->capacity()I
 
-    if-lt v2, v7, :cond_1
+    move-result v7
 
-    invoke-virtual {v0}, Ljava/nio/Buffer;->capacity()I
+    new-array v7, v7, [B
 
-    move-result v2
+    const-string v8, "malloc2"
 
-    new-array v2, v2, [B
+    new-instance v12, Ljava/lang/StringBuilder;
 
-    const-string v4, "malloc2"
+    invoke-direct {v12}, Ljava/lang/StringBuilder;-><init>()V
 
-    new-instance v7, Ljava/lang/StringBuilder;
+    const-string v14, "2==="
 
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {v12, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v8, "2==="
+    invoke-virtual {v1}, Ljava/nio/Buffer;->capacity()I
 
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result v14
 
-    invoke-virtual {v0}, Ljava/nio/Buffer;->capacity()I
+    invoke-virtual {v12, v14}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    move-result v8
+    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    move-result-object v12
 
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-object/from16 v25, v7
 
-    move-result-object v7
+    const/4 v14, 0x0
 
-    move-object/from16 v24, v2
+    new-array v7, v14, [Ljava/lang/Object;
 
-    const/4 v8, 0x0
-
-    new-array v2, v8, [Ljava/lang/Object;
-
-    invoke-static {v4, v7, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v12, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     goto :goto_1
 
     :cond_1
-    invoke-virtual {v0}, Ljava/nio/Buffer;->capacity()I
+    invoke-virtual {v1}, Ljava/nio/Buffer;->capacity()I
 
-    move-result v2
+    move-result v7
 
-    new-array v2, v2, [B
+    new-array v7, v7, [B
 
-    const-string v4, "malloc3"
+    const-string v8, "malloc3"
 
-    new-instance v7, Ljava/lang/StringBuilder;
+    new-instance v12, Ljava/lang/StringBuilder;
 
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v12}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v8, "3==="
+    const-string v14, "3==="
 
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v12, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/nio/Buffer;->capacity()I
+    invoke-virtual {v1}, Ljava/nio/Buffer;->capacity()I
 
-    move-result v8
+    move-result v14
 
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v12, v14}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v12
 
-    move-object/from16 v24, v2
+    move-object/from16 v25, v7
 
-    const/4 v8, 0x0
+    const/4 v14, 0x0
 
-    new-array v2, v8, [Ljava/lang/Object;
+    new-array v7, v14, [Ljava/lang/Object;
 
-    invoke-static {v4, v7, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v12, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    move-object/from16 v2, v24
+    move-object/from16 v7, v25
 
     :goto_2
-    invoke-virtual {v0, v2}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+    invoke-virtual {v1, v7}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
 
-    if-nez v15, :cond_4
+    if-nez v15, :cond_3
 
-    move v0, v8
+    move v0, v14
 
-    move v1, v0
+    move v12, v0
 
-    move/from16 v4, v16
+    move/from16 v1, v16
 
     :goto_3
-    if-ge v0, v10, :cond_2
+    if-ge v12, v10, :cond_2
 
-    invoke-static {v2, v1, v6, v4, v9}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {v7, v0, v6, v1, v9}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    add-int v1, v1, v20
+    add-int v0, v0, v20
 
-    add-int/2addr v4, v9
+    add-int/2addr v1, v9
 
-    const/4 v7, 0x1
-
-    add-int/2addr v0, v7
+    add-int/lit8 v12, v12, 0x1
 
     goto :goto_3
 
     :cond_2
-    move/from16 v16, v4
+    move/from16 v16, v1
 
-    :cond_3
-    move/from16 v24, v10
-
-    const/4 v0, 0x1
+    move/from16 v1, v22
 
     goto/16 :goto_a
 
-    :cond_4
-    const/4 v7, 0x1
+    :cond_3
+    move/from16 v1, v22
 
-    if-ne v15, v7, :cond_9
+    if-ne v15, v1, :cond_7
 
-    move v0, v8
+    move v8, v14
 
-    move v4, v0
+    move v12, v8
 
     :goto_4
-    const/16 v19, 0x2
+    div-int/lit8 v14, v10, 0x2
 
-    div-int/lit8 v8, v10, 0x2
+    if-ge v12, v14, :cond_c
 
-    if-ge v0, v8, :cond_8
+    move/from16 v22, v1
 
-    const/4 v8, 0x0
+    const/4 v14, 0x0
 
     :goto_5
-    div-int/lit8 v7, v9, 0x2
+    div-int/lit8 v1, v9, 0x2
 
-    if-ge v8, v7, :cond_5
+    if-ge v14, v1, :cond_4
 
-    const/4 v7, 0x1
+    add-int/lit8 v1, v17, 0x1
 
-    add-int/lit8 v19, v17, 0x1
+    aget-byte v25, v7, v8
 
-    aget-byte v24, v2, v4
+    aput-byte v25, v23, v17
 
-    aput-byte v24, v12, v17
+    add-int/2addr v8, v0
 
-    add-int/2addr v4, v1
+    add-int/lit8 v14, v14, 0x1
 
-    add-int/2addr v8, v7
-
-    move/from16 v17, v19
-
-    const/16 v19, 0x2
+    move/from16 v17, v1
 
     goto :goto_5
 
-    :cond_5
-    const/4 v7, 0x1
+    :cond_4
+    move/from16 v1, v19
 
-    const/4 v8, 0x2
+    if-ne v0, v1, :cond_5
 
-    if-ne v1, v8, :cond_6
+    sub-int v14, v20, v9
 
-    sub-int v19, v20, v9
+    add-int/2addr v14, v8
 
-    add-int v19, v19, v4
+    move v8, v14
 
-    move/from16 v4, v19
+    move/from16 v14, v22
 
     goto :goto_6
 
+    :cond_5
+    move/from16 v14, v22
+
+    if-ne v0, v14, :cond_6
+
+    div-int/lit8 v22, v9, 0x2
+
+    sub-int v1, v20, v22
+
+    add-int/2addr v1, v8
+
+    move v8, v1
+
     :cond_6
-    if-ne v1, v7, :cond_7
-
-    div-int/lit8 v19, v9, 0x2
-
-    sub-int v8, v20, v19
-
-    add-int/2addr v8, v4
-
-    move v4, v8
-
-    :cond_7
     :goto_6
-    add-int/2addr v0, v7
+    add-int/2addr v12, v14
+
+    move v1, v14
+
+    const/16 v19, 0x2
 
     goto :goto_4
 
-    :cond_8
-    move v0, v7
+    :cond_7
+    move/from16 v1, v19
 
-    move/from16 v24, v10
-
-    goto :goto_a
-
-    :cond_9
-    const/4 v0, 0x2
-
-    if-ne v15, v0, :cond_3
-
-    const/4 v4, 0x0
+    if-ne v15, v1, :cond_b
 
     const/4 v8, 0x0
 
+    const/4 v12, 0x0
+
     :goto_7
-    div-int/lit8 v7, v10, 0x2
+    div-int/lit8 v14, v10, 0x2
 
-    if-ge v8, v7, :cond_3
+    if-ge v12, v14, :cond_b
 
-    move/from16 v24, v10
+    move/from16 v19, v1
 
-    const/4 v7, 0x0
+    const/4 v14, 0x0
 
     :goto_8
-    div-int/lit8 v10, v9, 0x2
+    div-int/lit8 v1, v9, 0x2
 
-    if-ge v7, v10, :cond_a
+    if-ge v14, v1, :cond_8
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
-    add-int/lit8 v10, v18, 0x1
+    add-int/lit8 v22, v18, 0x1
 
-    aget-byte v19, v2, v4
+    aget-byte v25, v7, v8
 
-    aput-byte v19, v14, v18
+    aput-byte v25, v24, v18
 
-    add-int/2addr v4, v1
+    add-int/2addr v8, v0
 
-    add-int/2addr v7, v0
+    add-int/2addr v14, v1
 
-    move/from16 v18, v10
+    move/from16 v18, v22
 
-    const/4 v0, 0x2
+    const/16 v19, 0x2
 
     goto :goto_8
 
-    :cond_a
-    const/4 v0, 0x1
+    :cond_8
+    const/4 v1, 0x1
 
-    const/4 v7, 0x2
+    const/4 v14, 0x2
 
-    if-ne v1, v7, :cond_b
+    if-ne v0, v14, :cond_9
 
-    sub-int v10, v20, v9
+    sub-int v19, v20, v9
 
-    add-int/2addr v10, v4
+    add-int v19, v19, v8
 
-    move v4, v10
+    move/from16 v8, v19
 
     goto :goto_9
 
-    :cond_b
-    if-ne v1, v0, :cond_c
+    :cond_9
+    if-ne v0, v1, :cond_a
 
-    div-int/lit8 v10, v9, 0x2
+    div-int/lit8 v22, v9, 0x2
 
-    sub-int v7, v20, v10
+    sub-int v14, v20, v22
 
-    add-int/2addr v7, v4
+    add-int/2addr v14, v8
 
-    move v4, v7
+    move v8, v14
 
-    :cond_c
+    :cond_a
     :goto_9
-    add-int/2addr v8, v0
+    add-int/2addr v12, v1
 
-    move/from16 v10, v24
-
-    const/4 v0, 0x2
+    const/4 v1, 0x2
 
     goto :goto_7
 
+    :cond_b
+    const/4 v1, 0x1
+
+    :cond_c
     :goto_a
-    add-int/2addr v15, v0
+    add-int/2addr v15, v1
 
     move-object/from16 v8, v21
 
-    move-object/from16 v4, v22
+    move-object/from16 v12, v23
 
-    move/from16 v2, v23
-
-    move/from16 v10, v24
+    move-object/from16 v14, v24
 
     const/4 v7, 0x0
 
     goto/16 :goto_0
 
-    :catch_1
-    move-exception v0
-
-    move/from16 v23, v2
-
-    goto :goto_d
-
-    :catch_2
-    move-exception v0
-
-    move/from16 v23, v2
-
-    move-object/from16 v22, v4
-
-    goto :goto_d
-
     :cond_d
-    move/from16 v23, v2
+    move-object/from16 v23, v12
 
-    move-object/from16 v22, v4
+    move-object/from16 v24, v14
 
     const/4 v7, 0x0
 
     :goto_b
     if-ge v7, v13, :cond_e
 
-    const/4 v0, 0x1
+    const/16 v22, 0x1
 
     add-int/lit8 v1, v16, 0x1
 
-    aget-byte v2, v14, v7
+    aget-byte v0, v24, v7
 
-    aput-byte v2, v6, v16
+    aput-byte v0, v6, v16
 
-    const/4 v2, 0x2
+    const/16 v19, 0x2
 
     add-int/lit8 v16, v16, 0x2
 
-    aget-byte v4, v12, v7
+    aget-byte v0, v23, v7
 
-    aput-byte v4, v6, v1
-    :try_end_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
+    aput-byte v0, v6, v1
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    add-int/2addr v7, v0
+    add-int/lit8 v7, v7, 0x1
 
     goto :goto_b
 
-    :cond_e
     :goto_c
-    move/from16 v1, v23
-
-    goto :goto_e
-
-    :goto_d
     const-string v1, "ImageUtil"
 
     invoke-static {v1, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    goto :goto_c
-
-    :goto_e
-    invoke-static {v6, v5, v1, v3}, Lcom/xiaomi/libyuv/YuvUtils;->NV21ToRGBA([B[BII)I
+    :cond_e
+    invoke-static {v6, v5, v2, v3}, Lcom/xiaomi/libyuv/YuvUtils;->NV21ToRGBA([B[BII)I
 
     invoke-virtual/range {p1 .. p1}, Landroid/media/Image;->close()V
 
-    move-object/from16 v2, v22
-
-    invoke-static {v2, v5, v1, v3}, Lcom/android/camera/module/VideoModule;->Oj(Lcom/android/camera/module/VideoModule;[BII)V
+    invoke-static {v4, v5, v2, v3}, Lcom/android/camera/module/VideoModule;->Pj(Lcom/android/camera/module/VideoModule;[BII)V
 
     return-void
 .end method
@@ -691,7 +649,7 @@
 
     const-string v1, "onRecorderError what = "
 
-    invoke-static {p1, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -720,33 +678,38 @@
     :cond_0
     const/4 v0, 0x1
 
-    if-eq p1, v0, :cond_1
+    if-eq p1, v0, :cond_2
 
     const/16 v0, 0x64
 
-    if-ne p1, v0, :cond_3
+    if-ne p1, v0, :cond_1
+
+    goto :goto_0
 
     :cond_1
+    return-void
+
+    :cond_2
+    :goto_0
     iget-object p1, p0, Lcom/android/camera/module/VideoModule$c;->a:Lcom/android/camera/module/VideoModule;
 
-    iget-object p1, p1, Lcom/android/camera/module/VideoBase;->mRecordRuntimeInfo:Lcom/android/camera/module/video/s;
+    iget-object p1, p1, Lcom/android/camera/module/VideoBase;->mRecordRuntimeInfo:Lcom/android/camera/module/video/t;
 
-    iget-boolean p1, p1, Lcom/android/camera/module/video/s;->f:Z
+    iget-boolean p1, p1, Lcom/android/camera/module/video/t;->f:Z
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_3
 
     iget-object p1, p0, Lcom/android/camera/module/VideoModule$c;->a:Lcom/android/camera/module/VideoModule;
 
     invoke-virtual {p1, v2}, Lcom/android/camera/module/VideoModule;->stopVideoRecording(Z)Z
 
-    :cond_2
+    :cond_3
     iget-object p0, p0, Lcom/android/camera/module/VideoModule$c;->a:Lcom/android/camera/module/VideoModule;
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {p0}, Lcom/android/camera/module/N;->vd()V
+    invoke-interface {p0}, Lcom/android/camera/module/I;->yd()V
 
-    :cond_3
     return-void
 .end method
 
@@ -765,7 +728,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/module/VideoModule;->updateRecordingTime()V
 
-    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Pj(Lcom/android/camera/module/VideoModule;)V
+    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Qj(Lcom/android/camera/module/VideoModule;)V
 
     return-void
 .end method
@@ -818,7 +781,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Lj(Lcom/android/camera/module/VideoModule;)Z
+    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Mj(Lcom/android/camera/module/VideoModule;)Z
 
     move-result v0
 
@@ -849,9 +812,9 @@
 
     iget-object v2, p0, Lcom/android/camera/module/VideoBase;->mUserRecordSetting:Lcom/android/camera/module/video/A;
 
-    iget-object v2, v2, Lcom/android/camera/module/video/A;->i:Lp4/a;
+    iget-object v2, v2, Lcom/android/camera/module/video/A;->i:Lr4/a;
 
-    iget-object v2, v2, Lp4/a;->a:Landroid/net/Uri;
+    iget-object v2, v2, Lr4/a;->a:Landroid/net/Uri;
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -882,9 +845,9 @@
 
     move-result-wide v0
 
-    iget-object v2, p0, Lcom/android/camera/module/VideoBase;->mRecordRuntimeInfo:Lcom/android/camera/module/video/s;
+    iget-object v2, p0, Lcom/android/camera/module/VideoBase;->mRecordRuntimeInfo:Lcom/android/camera/module/video/t;
 
-    iget-wide v2, v2, Lcom/android/camera/module/video/s;->c:J
+    iget-wide v2, v2, Lcom/android/camera/module/video/t;->c:J
 
     sub-long/2addr v0, v2
 

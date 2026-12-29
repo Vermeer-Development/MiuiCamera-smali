@@ -45,11 +45,9 @@
 .end method
 
 .method private static create(Landroid/content/Context;IZZLjava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)Lcom/iqiyi/android/qigsaw/core/splitload/SplitLoadManager;
-    .locals 9
+    .locals 8
 
-    new-instance v8, Lcom/iqiyi/android/qigsaw/core/splitload/SplitLoadManagerImpl;
-
-    move-object v0, v8
+    new-instance v0, Lcom/iqiyi/android/qigsaw/core/splitload/SplitLoadManagerImpl;
 
     move-object v1, p0
 
@@ -67,7 +65,7 @@
 
     invoke-direct/range {v0 .. v7}, Lcom/iqiyi/android/qigsaw/core/splitload/SplitLoadManagerImpl;-><init>(Landroid/content/Context;IZZLjava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public static getInstance()Lcom/iqiyi/android/qigsaw/core/splitload/SplitLoadManager;
@@ -112,12 +110,11 @@
 
     const/4 v0, 0x1
 
-    goto :goto_0
+    return v0
 
     :cond_0
     const/4 v0, 0x0
 
-    :goto_0
     return v0
 .end method
 

@@ -39,18 +39,18 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->Wc(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;
+    invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->Zc(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;
 
     move-result-object v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->Wc(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;
+    invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->Zc(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;
 
     move-result-object v0
 
@@ -64,7 +64,7 @@
 
     iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v2}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->Wc(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;
+    invoke-static {v2}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->Zc(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;
 
     move-result-object v2
 
@@ -74,6 +74,7 @@
 
     if-nez v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -81,33 +82,33 @@
 
     iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    new-instance v3, LIi/c;
+    new-instance v3, LMi/c;
 
     iget-object v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v4}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->xd(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Landroidx/fragment/app/FragmentActivity;
+    invoke-static {v4}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->yd(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Landroidx/fragment/app/FragmentActivity;
 
     move-result-object v4
 
-    invoke-direct {v3, v4}, LIi/c;-><init>(Landroid/content/Context;)V
+    invoke-direct {v3, v4}, LMi/c;-><init>(Landroid/content/Context;)V
 
-    invoke-static {v2, v3}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->vd(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;LIi/c;)V
+    invoke-static {v2, v3}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->id(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;LMi/c;)V
 
     iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v2}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->ic(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)LIi/c;
+    invoke-static {v2}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->mc(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)LMi/c;
 
     move-result-object v2
 
     const/16 v3, 0xa
 
-    invoke-virtual {v2, v3}, LIi/a;->b(I)V
+    invoke-virtual {v2, v3}, LMi/a;->b(I)V
 
     new-instance v2, Lcom/android/camera/ui/AdaptiveTextView;
 
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v3}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->Hd(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Landroid/content/Context;
+    invoke-static {v3}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->Ad(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Landroid/content/Context;
 
     move-result-object v3
 
@@ -117,7 +118,7 @@
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setGravity(I)V
 
-    const v3, 0x7f140736
+    const v3, 0x7f140792
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(I)V
 
@@ -139,7 +140,7 @@
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->fe(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Landroid/content/res/Resources;
+    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->je(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Landroid/content/res/Resources;
 
     move-result-object v1
 
@@ -167,7 +168,7 @@
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->Hd(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Landroid/content/Context;
+    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->Ad(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Landroid/content/Context;
 
     move-result-object v1
 
@@ -185,7 +186,7 @@
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->Hd(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Landroid/content/Context;
+    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->Ad(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)Landroid/content/Context;
 
     move-result-object v1
 
@@ -203,25 +204,25 @@
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->ic(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)LIi/c;
+    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->mc(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)LMi/c;
 
     move-result-object v1
 
-    invoke-virtual {v1, v2}, LIi/a;->setContentView(Landroid/view/View;)V
+    invoke-virtual {v1, v2}, LMi/a;->setContentView(Landroid/view/View;)V
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->ic(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)LIi/c;
+    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->mc(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)LMi/c;
 
     move-result-object v1
 
     const/16 v2, 0xbb8
 
-    iput v2, v1, LIi/c;->g:I
+    iput v2, v1, LMi/c;->g:I
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->ic(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)LIi/c;
+    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->mc(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)LMi/c;
 
     move-result-object v1
 
@@ -229,7 +230,7 @@
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->ic(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)LIi/c;
+    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->mc(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;)LMi/c;
 
     move-result-object v1
 
@@ -237,7 +238,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar$3;->this$0:Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
 
-    invoke-static {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->oe(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;Landroid/view/View;)V
+    invoke-static {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->se(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;Landroid/view/View;)V
 
     return-void
 .end method

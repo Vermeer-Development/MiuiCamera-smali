@@ -9,20 +9,20 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Z
+.field public final synthetic b:I
 
 .field public final synthetic c:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;ZI)V
+.method public synthetic constructor <init>(Ljava/lang/Object;II)V
     .locals 0
 
     iput p3, p0, LY5/e;->a:I
 
     iput-object p1, p0, LY5/e;->c:Ljava/lang/Object;
 
-    iput-boolean p2, p0, LY5/e;->b:Z
+    iput p2, p0, LY5/e;->b:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -32,467 +32,302 @@
 
 # virtual methods
 .method public final run()V
-    .locals 14
+    .locals 6
+
+    iget v0, p0, LY5/e;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    iget v0, p0, LY5/e;->b:I
+
+    const/16 v1, 0xcc
+
+    iget-object p0, p0, LY5/e;->c:Ljava/lang/Object;
+
+    check-cast p0, Lwd/d;
+
+    if-ne v0, v1, :cond_0
 
     const/4 v0, 0x1
 
-    const/4 v1, 0x3
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    iget-boolean v2, p0, LY5/e;->b:Z
+    move-result-object v0
 
-    iget-object v3, p0, LY5/e;->c:Ljava/lang/Object;
+    iget-object p0, p0, Lwd/d;->s:Lid/s;
 
-    const/4 v4, 0x0
+    invoke-virtual {p0, v0}, Lid/s;->a(Ljava/lang/Integer;)Lcom/xiaomi/mimoji/common/bean/MimojiItem;
 
-    const/4 v5, 0x2
+    move-result-object p0
 
-    iget p0, p0, LY5/e;->a:I
+    check-cast p0, Lcom/xiaomi/mimoji/common/bean/AvatarItem;
 
-    packed-switch p0, :pswitch_data_0
+    sget-object v0, LWd/c;->h:LWd/c;
 
-    check-cast v3, Lcom/android/camera/fragment/FragmentMainContent;
+    invoke-virtual {v0, p0}, LWd/c;->e(Lcom/xiaomi/mimoji/common/bean/AvatarItem;)Lcom/faceunity/core/avatar/model/Avatar;
 
-    iget-object p0, v3, Lcom/android/camera/fragment/FragmentMainContent;->t:Landroid/widget/ImageView;
+    move-result-object p0
 
-    if-eqz p0, :cond_1
+    iput-object p0, v0, LWd/c;->d:Lcom/faceunity/core/avatar/model/Avatar;
 
-    if-eqz v2, :cond_0
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, Lf3/e;
+
+    const/16 v1, 0xc
+
+    invoke-direct {v0, v1}, Lf3/e;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     goto :goto_0
 
     :cond_0
-    const/16 v4, 0x8
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     :goto_0
-    invoke-virtual {p0, v4}, Landroid/widget/ImageView;->setVisibility(I)V
-
-    :cond_1
     return-void
 
     :pswitch_0
-    check-cast v3, LY5/j;
+    iget-object v0, p0, LY5/e;->c:Ljava/lang/Object;
 
-    iget-object p0, v3, LY5/j;->q:Lcom/android/camera/ui/GLTextureView;
+    check-cast v0, Lcom/android/camera/module/pano/PanoramaModule$e;
 
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    iget-object v1, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->e:Lcom/android/camera/module/pano/PanoramaModule;
 
-    move-result-object p0
+    invoke-static {v1}, Lcom/android/camera/module/pano/PanoramaModule;->access$200(Lcom/android/camera/module/pano/PanoramaModule;)Lu3/g;
 
-    const/4 v6, 0x0
+    move-result-object v2
 
-    const-string v7, "ZoomMap"
+    invoke-interface {v2}, Lu3/g;->isPaused()Z
 
-    if-nez p0, :cond_6
+    move-result v2
 
-    const-string p0, "addPipWindowTextureViewIfNeeded"
+    if-nez v2, :cond_7
 
-    new-array v8, v4, [Ljava/lang/Object;
+    invoke-static {v1}, Lcom/android/camera/module/pano/PanoramaModule;->wf(Lcom/android/camera/module/pano/PanoramaModule;)Z
 
-    invoke-static {v7, p0, v8}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    move-result v2
 
-    iget-object p0, v3, LY5/j;->q:Lcom/android/camera/ui/GLTextureView;
+    if-eqz v2, :cond_1
 
-    invoke-virtual {p0, v6}, Landroid/view/View;->setTranslationX(F)V
+    goto/16 :goto_2
 
-    iget-object p0, v3, LY5/j;->q:Lcom/android/camera/ui/GLTextureView;
+    :cond_1
+    iget-object v0, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->c:Lcom/android/camera/panorama/PositionDetector;
 
-    invoke-virtual {p0, v6}, Landroid/view/View;->setTranslationY(F)V
+    invoke-virtual {v0}, Lcom/android/camera/panorama/PositionDetector;->getFrameRect()Landroid/graphics/RectF;
 
-    iget-object p0, v3, LY5/j;->v:LY5/c;
+    move-result-object v0
 
-    invoke-virtual {p0}, LY5/c;->b()Landroid/graphics/Rect;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    move-result-object p0
+    const-string/jumbo v3, "updateAttachPosition: frameRect = "
 
-    invoke-static {}, LF9/d;->b()Ljava/lang/ref/WeakReference;
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move-result-object v6
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    if-eqz v6, :cond_5
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v6}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    move-result-object v2
 
-    move-result-object v8
+    const-string v3, "PanoramaModule"
 
-    if-nez v8, :cond_2
+    invoke-static {v3, v2}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v2, Landroid/graphics/Point;
+
+    invoke-direct {v2}, Landroid/graphics/Point;-><init>()V
+
+    invoke-static {v1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)I
+
+    move-result v4
+
+    const/4 v5, 0x3
+
+    if-ne v4, v5, :cond_2
+
+    iget v4, v0, Landroid/graphics/RectF;->right:F
+
+    float-to-int v4, v4
+
+    iput v4, v2, Landroid/graphics/Point;->x:I
+
+    invoke-virtual {v0}, Landroid/graphics/RectF;->centerY()F
+
+    move-result v0
+
+    float-to-int v0, v0
+
+    iput v0, v2, Landroid/graphics/Point;->y:I
 
     goto :goto_1
 
     :cond_2
-    invoke-virtual {v6}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    invoke-static {v1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)I
 
-    move-result-object v6
+    move-result v4
 
-    check-cast v6, Landroid/app/Activity;
+    const/4 v5, 0x4
 
-    sget v8, LNa/c;->camera_app_root:I
+    if-ne v4, v5, :cond_3
 
-    invoke-virtual {v6, v8}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+    iget v4, v0, Landroid/graphics/RectF;->left:F
 
-    move-result-object v6
+    float-to-int v4, v4
 
-    check-cast v6, Lcom/android/camera/ui/CameraRootView;
+    iput v4, v2, Landroid/graphics/Point;->x:I
 
-    if-nez v6, :cond_3
+    invoke-virtual {v0}, Landroid/graphics/RectF;->centerY()F
 
-    const-string p0, "addPipWindowTextureViewIfNeeded rootView is null"
+    move-result v0
 
-    new-array v6, v4, [Ljava/lang/Object;
+    float-to-int v0, v0
 
-    invoke-static {v7, p0, v6}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    iput v0, v2, Landroid/graphics/Point;->y:I
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_3
-    sget v8, LNa/c;->zoom_map_content:I
+    invoke-static {v1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)I
 
-    invoke-virtual {v6, v8}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    move-result v4
 
-    move-result-object v6
+    const/4 v5, 0x5
 
-    check-cast v6, Landroid/widget/FrameLayout;
+    if-ne v4, v5, :cond_4
 
-    if-eqz v6, :cond_4
+    invoke-virtual {v0}, Landroid/graphics/RectF;->centerX()F
 
-    new-instance v8, Landroid/widget/FrameLayout$LayoutParams;
+    move-result v4
 
-    invoke-virtual {p0}, Landroid/graphics/Rect;->width()I
+    float-to-int v4, v4
 
-    move-result v9
+    iput v4, v2, Landroid/graphics/Point;->x:I
 
-    invoke-virtual {p0}, Landroid/graphics/Rect;->height()I
+    iget v0, v0, Landroid/graphics/RectF;->top:F
 
-    move-result v10
+    float-to-int v0, v0
 
-    invoke-direct {v8, v9, v10}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+    iput v0, v2, Landroid/graphics/Point;->y:I
 
-    iget v9, p0, Landroid/graphics/Rect;->left:I
-
-    iget p0, p0, Landroid/graphics/Rect;->top:I
-
-    invoke-virtual {v8, v9, p0, v4, v4}, Landroid/view/ViewGroup$MarginLayoutParams;->setMargins(IIII)V
-
-    iget-object p0, v3, LY5/j;->q:Lcom/android/camera/ui/GLTextureView;
-
-    invoke-virtual {v6, p0, v4, v8}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
+    goto :goto_1
 
     :cond_4
-    invoke-virtual {v3}, LY5/j;->f()V
+    invoke-static {v1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)I
 
-    goto :goto_2
+    move-result v4
+
+    const/4 v5, 0x6
+
+    if-ne v4, v5, :cond_5
+
+    invoke-virtual {v0}, Landroid/graphics/RectF;->centerX()F
+
+    move-result v4
+
+    float-to-int v4, v4
+
+    iput v4, v2, Landroid/graphics/Point;->x:I
+
+    iget v0, v0, Landroid/graphics/RectF;->bottom:F
+
+    float-to-int v0, v0
+
+    iput v0, v2, Landroid/graphics/Point;->y:I
 
     :cond_5
     :goto_1
-    const-string p0, "addPipWindowTextureViewIfNeeded -> activityBase is null, then return."
+    invoke-static {v1}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
-    new-array v6, v4, [Ljava/lang/Object;
+    move-result-object v0
 
-    invoke-static {v7, p0, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    if-nez v0, :cond_6
+
+    const/4 p0, 0x0
+
+    new-array p0, p0, [Ljava/lang/Object;
+
+    const-string/jumbo v0, "updateAttachPosition: mPreviewImage is null in UiUpdateRunnable"
+
+    invoke-static {v3, v0, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    goto :goto_2
 
     :cond_6
-    :goto_2
-    const-string p0, "alpha"
+    invoke-static {v1}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
-    const-string v6, "scaleY"
+    move-result-object v0
 
-    const-wide/16 v8, 0xc8
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getWidth()I
 
-    const-string v10, "scaleX"
+    move-result v0
 
-    const/4 v11, 0x0
+    invoke-static {v1}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
-    if-eqz v2, :cond_8
+    move-result-object v1
 
-    new-instance v2, LUb/h;
+    invoke-virtual {v1}, Landroid/graphics/Bitmap;->getHeight()I
 
-    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+    move-result v1
 
-    const-string v12, "key_zoom_map"
+    invoke-static {}, LX3/I0;->impl()Ljava/util/Optional;
 
-    iput-object v12, v2, LUb/h;->a:Ljava/lang/String;
+    move-result-object v3
 
-    new-instance v12, LUb/f;
+    new-instance v4, Lcom/android/camera/module/pano/d;
 
-    invoke-direct {v12}, Ljava/lang/Object;-><init>()V
+    iget p0, p0, LY5/e;->b:I
 
-    new-instance v13, Ljava/util/LinkedHashMap;
+    invoke-direct {v4, v2, v0, v1, p0}, Lcom/android/camera/module/pano/d;-><init>(Landroid/graphics/Point;III)V
 
-    invoke-direct {v13}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v13, v12, LUb/f;->a:Ljava/util/LinkedHashMap;
-
-    new-instance v13, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v13}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v13, v12, LUb/f;->b:Ljava/util/LinkedHashMap;
-
-    new-instance v13, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v13}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v13, v12, LUb/f;->e:Ljava/util/LinkedHashMap;
-
-    iput-object v12, v2, LUb/h;->b:LUb/f;
-
-    const-string v12, "attr_operate_state"
-
-    const-string/jumbo v13, "value_zoom_map_show_window"
-
-    invoke-virtual {v2, v13, v12}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual {v2}, LUb/h;->d()V
-
-    iget-object v2, v3, LY5/j;->q:Lcom/android/camera/ui/GLTextureView;
-
-    invoke-virtual {v2}, Lcom/android/camera/ui/GLTextureView;->d()V
-
-    new-array v2, v4, [Ljava/lang/Object;
-
-    const-string v12, "animatorInMapView"
-
-    invoke-static {v7, v12, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v2, v3, LY5/j;->x:Landroid/animation/AnimatorSet;
-
-    if-eqz v2, :cond_7
-
-    invoke-virtual {v2}, Landroid/animation/AnimatorSet;->end()V
-
-    iput-object v11, v3, LY5/j;->x:Landroid/animation/AnimatorSet;
+    invoke-virtual {v3, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_7
-    iget-object v2, v3, LY5/j;->q:Lcom/android/camera/ui/GLTextureView;
-
-    new-array v7, v5, [F
-
-    fill-array-data v7, :array_0
-
-    invoke-static {v2, v10, v7}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v8, v9}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
-
-    move-result-object v2
-
-    new-instance v7, Lij/g;
-
-    invoke-direct {v7}, Ljava/lang/Object;-><init>()V
-
-    invoke-virtual {v2, v7}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    iget-object v7, v3, LY5/j;->q:Lcom/android/camera/ui/GLTextureView;
-
-    new-array v10, v5, [F
-
-    fill-array-data v10, :array_1
-
-    invoke-static {v7, v6, v10}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
-
-    move-result-object v6
-
-    invoke-virtual {v6, v8, v9}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
-
-    move-result-object v6
-
-    new-instance v7, Lij/g;
-
-    invoke-direct {v7}, Ljava/lang/Object;-><init>()V
-
-    invoke-virtual {v6, v7}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    iget-object v7, v3, LY5/j;->q:Lcom/android/camera/ui/GLTextureView;
-
-    new-array v10, v5, [F
-
-    fill-array-data v10, :array_2
-
-    invoke-static {v7, p0, v10}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
-
-    move-result-object p0
-
-    invoke-virtual {p0, v8, v9}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
-
-    move-result-object p0
-
-    new-instance v7, Lij/g;
-
-    invoke-direct {v7}, Ljava/lang/Object;-><init>()V
-
-    invoke-virtual {p0, v7}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    new-instance v7, Landroid/animation/AnimatorSet;
-
-    invoke-direct {v7}, Landroid/animation/AnimatorSet;-><init>()V
-
-    new-array v1, v1, [Landroid/animation/Animator;
-
-    aput-object v2, v1, v4
-
-    aput-object v6, v1, v0
-
-    aput-object p0, v1, v5
-
-    invoke-virtual {v7, v1}, Landroid/animation/AnimatorSet;->playTogether([Landroid/animation/Animator;)V
-
-    new-instance p0, LY5/h;
-
-    invoke-direct {p0, v3, v4}, LY5/h;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v7, p0}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    invoke-virtual {v7}, Landroid/animation/AnimatorSet;->start()V
-
-    iput-object v7, v3, LY5/j;->x:Landroid/animation/AnimatorSet;
-
-    goto :goto_3
-
-    :cond_8
-    new-array v2, v4, [Ljava/lang/Object;
-
-    const-string v12, "animatorOutMapView"
-
-    invoke-static {v7, v12, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v2, v3, LY5/j;->x:Landroid/animation/AnimatorSet;
-
-    if-eqz v2, :cond_9
-
-    invoke-virtual {v2}, Landroid/animation/AnimatorSet;->end()V
-
-    iput-object v11, v3, LY5/j;->x:Landroid/animation/AnimatorSet;
-
-    :cond_9
-    iget-object v2, v3, LY5/j;->q:Lcom/android/camera/ui/GLTextureView;
-
-    new-array v7, v5, [F
-
-    fill-array-data v7, :array_3
-
-    invoke-static {v2, v10, v7}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v8, v9}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
-
-    move-result-object v2
-
-    new-instance v7, Lij/g;
-
-    invoke-direct {v7}, Ljava/lang/Object;-><init>()V
-
-    invoke-virtual {v2, v7}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    iget-object v7, v3, LY5/j;->q:Lcom/android/camera/ui/GLTextureView;
-
-    new-array v10, v5, [F
-
-    fill-array-data v10, :array_4
-
-    invoke-static {v7, v6, v10}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
-
-    move-result-object v6
-
-    invoke-virtual {v6, v8, v9}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
-
-    move-result-object v6
-
-    new-instance v7, Lij/g;
-
-    invoke-direct {v7}, Ljava/lang/Object;-><init>()V
-
-    invoke-virtual {v6, v7}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    iget-object v7, v3, LY5/j;->q:Lcom/android/camera/ui/GLTextureView;
-
-    new-array v8, v5, [F
-
-    fill-array-data v8, :array_5
-
-    invoke-static {v7, p0, v8}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
-
-    move-result-object p0
-
-    const-wide/16 v7, 0x64
-
-    invoke-virtual {p0, v7, v8}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
-
-    move-result-object p0
-
-    new-instance v7, Lij/g;
-
-    invoke-direct {v7}, Ljava/lang/Object;-><init>()V
-
-    invoke-virtual {p0, v7}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    new-instance v7, Landroid/animation/AnimatorSet;
-
-    invoke-direct {v7}, Landroid/animation/AnimatorSet;-><init>()V
-
-    new-array v1, v1, [Landroid/animation/Animator;
-
-    aput-object v2, v1, v4
-
-    aput-object v6, v1, v0
-
-    aput-object p0, v1, v5
-
-    invoke-virtual {v7, v1}, Landroid/animation/AnimatorSet;->playTogether([Landroid/animation/Animator;)V
-
-    new-instance p0, LY5/i;
-
-    invoke-direct {p0, v3, v4}, LY5/i;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v7, p0}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    invoke-virtual {v7}, Landroid/animation/AnimatorSet;->start()V
-
-    iput-object v7, v3, LY5/j;->x:Landroid/animation/AnimatorSet;
-
-    :goto_3
+    :goto_2
     return-void
 
-    nop
+    :pswitch_1
+    iget v0, p0, LY5/e;->b:I
+
+    iget-object p0, p0, LY5/e;->c:Ljava/lang/Object;
+
+    check-cast p0, LY5/f;
+
+    invoke-virtual {p0, v0}, LY5/f;->o7(I)V
+
+    invoke-static {}, LY3/a;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, LA2/e;
+
+    const/16 v2, 0x13
+
+    invoke-direct {v1, v2}, LA2/e;-><init>(I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    invoke-static {}, LX3/U;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, LC3/C;
+
+    const/16 v2, 0xb
+
+    invoke-direct {v1, p0, v2}, LC3/C;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
 
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
-
-    :array_0
-    .array-data 4
-        0x3f4ccccd    # 0.8f
-        0x3f800000    # 1.0f
-    .end array-data
-
-    :array_1
-    .array-data 4
-        0x3f4ccccd    # 0.8f
-        0x3f800000    # 1.0f
-    .end array-data
-
-    :array_2
-    .array-data 4
-        0x0
-        0x3f800000    # 1.0f
-    .end array-data
-
-    :array_3
-    .array-data 4
-        0x3f800000    # 1.0f
-        0x3f4ccccd    # 0.8f
-    .end array-data
-
-    :array_4
-    .array-data 4
-        0x3f800000    # 1.0f
-        0x3f4ccccd    # 0.8f
-    .end array-data
-
-    :array_5
-    .array-data 4
-        0x3f800000    # 1.0f
-        0x0
-    .end array-data
 .end method

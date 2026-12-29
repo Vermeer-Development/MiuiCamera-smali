@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lu3/c$a;
+.implements Lw3/c$a;
 
 
 # annotations
@@ -34,7 +34,19 @@
 
 
 # virtual methods
-.method public final a(Lu3/e;Z)V
+.method public final c(Landroid/net/Uri;Ljava/lang/String;Landroid/content/ContentValues;)V
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    iget-object p0, p0, Lcom/android/camera/module/AmbilightModule$a;->a:Lcom/android/camera/module/AmbilightModule;
+
+    invoke-virtual {p0, p1, p2, p3}, Lcom/android/camera/module/AmbilightModule;->addSaveTask(Landroid/net/Uri;Ljava/lang/String;Landroid/content/ContentValues;)V
+
+    return-void
+.end method
+
+.method public final d(Lw3/e;Z)V
     .locals 2
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -67,23 +79,10 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/module/AmbilightModule;->executeSaveTask(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/module/AmbilightModule;->executeRelease()V
-
-    :goto_0
-    return-void
-.end method
-
-.method public final d(Landroid/net/Uri;Ljava/lang/String;Landroid/content/ContentValues;)V
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    iget-object p0, p0, Lcom/android/camera/module/AmbilightModule$a;->a:Lcom/android/camera/module/AmbilightModule;
-
-    invoke-virtual {p0, p1, p2, p3}, Lcom/android/camera/module/AmbilightModule;->addSaveTask(Landroid/net/Uri;Ljava/lang/String;Landroid/content/ContentValues;)V
 
     return-void
 .end method

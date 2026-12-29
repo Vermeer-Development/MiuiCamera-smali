@@ -58,14 +58,11 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/text/cea/CeaSubtitle;->cues:Ljava/util/List;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
-    move-result-object p0
-
-    :goto_0
     return-object p0
 .end method
 
@@ -108,11 +105,10 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method

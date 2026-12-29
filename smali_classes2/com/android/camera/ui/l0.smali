@@ -55,19 +55,19 @@
 
     invoke-virtual {p1, p0, v0}, Lcom/android/camera/ui/SlideSwitchButton;->d(IZ)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    iget v1, v0, Le0/o;->s:I
+    iget v1, v0, Lg0/s;->s:I
 
-    invoke-virtual {v0, v1}, Le0/o;->B(I)I
+    invoke-virtual {v0, v1}, Lg0/s;->B(I)I
 
     move-result v0
 

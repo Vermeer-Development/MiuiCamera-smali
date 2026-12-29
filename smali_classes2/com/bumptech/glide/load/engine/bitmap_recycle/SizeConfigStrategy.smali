@@ -183,7 +183,7 @@
 
     invoke-interface {v0, p1}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
@@ -198,7 +198,6 @@
 
     invoke-interface {v0, p1, p0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :goto_0
     return-void
 
     :cond_1
@@ -316,9 +315,9 @@
 
     invoke-virtual {p0, p1, v4}, Lcom/bumptech/glide/load/engine/bitmap_recycle/SizeConfigStrategy$KeyPool;->get(ILandroid/graphics/Bitmap$Config;)Lcom/bumptech/glide/load/engine/bitmap_recycle/SizeConfigStrategy$Key;
 
-    move-result-object v0
+    move-result-object p0
 
-    goto :goto_2
+    return-object p0
 
     :cond_2
     add-int/lit8 v3, v3, 0x1
@@ -326,7 +325,6 @@
     goto :goto_0
 
     :cond_3
-    :goto_2
     return-object v0
 .end method
 
@@ -650,7 +648,7 @@
 
     const-string v0, "SizeConfigStrategy{groupedMap="
 
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 

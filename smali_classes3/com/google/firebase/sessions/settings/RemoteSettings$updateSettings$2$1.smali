@@ -1,14 +1,14 @@
 .class final Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/google/firebase/sessions/settings/RemoteSettings;->updateSettings(Lof/e;)Ljava/lang/Object;
+    value = Lcom/google/firebase/sessions/settings/RemoteSettings;->updateSettings(Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,12 +18,12 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/p<",
+        "Ltf/i;",
+        "LCf/p<",
         "Lorg/json/JSONObject;",
-        "Lof/e<",
+        "Lrf/e<",
         "-",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;",
         "Ljava/lang/Object;",
         ">;"
@@ -37,7 +37,7 @@
     d2 = {
         "Lorg/json/JSONObject;",
         "it",
-        "Lkf/A;",
+        "Lnf/x;",
         "<anonymous>",
         "(Lorg/json/JSONObject;)V"
     }
@@ -49,7 +49,7 @@
     }
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "com.google.firebase.sessions.settings.RemoteSettings$updateSettings$2$1"
     f = "RemoteSettings.kt"
     l = {
@@ -68,13 +68,13 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/firebase/sessions/settings/RemoteSettings;Lof/e;)V
+.method public constructor <init>(Lcom/google/firebase/sessions/settings/RemoteSettings;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/sessions/settings/RemoteSettings;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;",
             ">;)V"
@@ -85,23 +85,23 @@
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p2}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, p1, p2}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lof/e;)Lof/e;
+.method public final create(Ljava/lang/Object;Lrf/e;)Lrf/e;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lof/e<",
+            "Lrf/e<",
             "*>;)",
-            "Lof/e<",
-            "Lkf/A;",
+            "Lrf/e<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -110,7 +110,7 @@
 
     iget-object p0, p0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;->this$0:Lcom/google/firebase/sessions/settings/RemoteSettings;
 
-    invoke-direct {v0, p0, p2}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;-><init>(Lcom/google/firebase/sessions/settings/RemoteSettings;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;-><init>(Lcom/google/firebase/sessions/settings/RemoteSettings;Lrf/e;)V
 
     iput-object p1, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;->L$0:Ljava/lang/Object;
 
@@ -123,37 +123,37 @@
     .line 1
     check-cast p1, Lorg/json/JSONObject;
 
-    check-cast p2, Lof/e;
+    check-cast p2, Lrf/e;
 
-    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;->invoke(Lorg/json/JSONObject;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;->invoke(Lorg/json/JSONObject;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final invoke(Lorg/json/JSONObject;Lof/e;)Ljava/lang/Object;
+.method public final invoke(Lorg/json/JSONObject;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lorg/json/JSONObject;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 2
-    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;->create(Ljava/lang/Object;Lof/e;)Lof/e;
+    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;->create(Ljava/lang/Object;Lrf/e;)Lrf/e;
 
     move-result-object p0
 
     check-cast p0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -169,13 +169,13 @@
 
     const-string v0, "cache_duration"
 
-    const-string/jumbo v2, "session_timeout_seconds"
+    const-string v2, "session_timeout_seconds"
 
-    const-string/jumbo v3, "sampling_rate"
+    const-string v3, "sampling_rate"
 
-    const-string/jumbo v4, "sessions_enabled"
+    const-string v4, "sessions_enabled"
 
-    sget-object v5, Lpf/a;->a:Lpf/a;
+    sget-object v5, Lsf/a;->a:Lsf/a;
 
     iget v6, v1, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;->label:I
 
@@ -185,9 +185,9 @@
 
     if-ne v6, v7, :cond_0
 
-    invoke-static/range {p1 .. p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static/range {p1 .. p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    goto/16 :goto_8
 
     :cond_0
     new-instance v0, Ljava/lang/IllegalStateException;
@@ -199,7 +199,7 @@
     throw v0
 
     :cond_1
-    invoke-static/range {p1 .. p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static/range {p1 .. p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object v6, v1, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;->L$0:Ljava/lang/Object;
 
@@ -256,25 +256,24 @@
     :try_end_0
     .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    goto :goto_1
 
     :catch_0
     move-exception v0
 
-    move-object v4, v0
-
-    move-object v0, v11
-
-    move-object v2, v0
+    move-object v2, v11
 
     move-object v3, v2
 
-    goto/16 :goto_4
+    :goto_0
+    move-object v4, v3
+
+    goto :goto_5
 
     :cond_2
     move-object v4, v11
 
-    :goto_0
+    :goto_1
     :try_start_1
     invoke-virtual {v6, v3}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
@@ -290,7 +289,7 @@
     :try_end_1
     .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_1
+    goto :goto_2
 
     :catch_1
     move-exception v0
@@ -301,16 +300,12 @@
 
     move-object v11, v4
 
-    move-object v4, v0
-
-    move-object v0, v3
-
-    goto :goto_4
+    goto :goto_0
 
     :cond_3
     move-object v3, v11
 
-    :goto_1
+    :goto_2
     :try_start_2
     invoke-virtual {v6, v2}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
@@ -326,7 +321,7 @@
     :try_end_2
     .catch Lorg/json/JSONException; {:try_start_2 .. :try_end_2} :catch_2
 
-    goto :goto_2
+    goto :goto_3
 
     :catch_2
     move-exception v0
@@ -335,16 +330,14 @@
 
     move-object v11, v4
 
-    move-object v4, v0
+    move-object v4, v2
 
-    move-object v0, v2
-
-    goto :goto_4
+    goto :goto_5
 
     :cond_4
     move-object v2, v11
 
-    :goto_2
+    :goto_3
     :try_start_3
     invoke-virtual {v6, v0}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
@@ -360,24 +353,22 @@
 
     move-object v11, v0
 
-    goto :goto_3
+    goto :goto_4
 
     :catch_3
     move-exception v0
 
-    move-object/from16 v18, v4
+    move-object/from16 v18, v11
 
-    move-object v4, v0
+    move-object v11, v4
 
-    move-object v0, v11
+    move-object/from16 v4, v18
 
-    move-object/from16 v11, v18
-
-    goto :goto_4
+    goto :goto_5
 
     :cond_5
-    :goto_3
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    :goto_4
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_3
     .catch Lorg/json/JSONException; {:try_start_3 .. :try_end_3} :catch_3
 
@@ -387,18 +378,18 @@
 
     move-object v13, v4
 
-    goto :goto_5
+    goto :goto_6
 
-    :goto_4
+    :goto_5
     const-string v6, "Error parsing the configs remotely fetched: "
 
-    invoke-static {v9, v6, v4}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {v9, v6, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    move-result v4
+    move-result v0
 
     new-instance v6, Ljava/lang/Integer;
 
-    invoke-direct {v6, v4}, Ljava/lang/Integer;-><init>(I)V
+    invoke-direct {v6, v0}, Ljava/lang/Integer;-><init>(I)V
 
     move-object v15, v2
 
@@ -406,9 +397,9 @@
 
     move-object v13, v11
 
-    move-object v11, v0
+    move-object v11, v4
 
-    goto :goto_5
+    goto :goto_6
 
     :cond_6
     move-object v13, v11
@@ -417,7 +408,7 @@
 
     move-object v15, v14
 
-    :goto_5
+    :goto_6
     iget-object v0, v1, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;->this$0:Lcom/google/firebase/sessions/settings/RemoteSettings;
 
     invoke-static {v0}, Lcom/google/firebase/sessions/settings/RemoteSettings;->access$getSettingsCache$p(Lcom/google/firebase/sessions/settings/RemoteSettings;)Lcom/google/firebase/sessions/settings/SettingsCache;
@@ -430,7 +421,7 @@
 
     move-result v2
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_7
     invoke-static {}, Lcom/google/firebase/sessions/settings/RemoteSettings;->access$getCompanion$p()Lcom/google/firebase/sessions/settings/RemoteSettings$Companion;
@@ -441,7 +432,7 @@
 
     move-result v2
 
-    :goto_6
+    :goto_7
     iget-object v3, v1, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;->this$0:Lcom/google/firebase/sessions/settings/RemoteSettings;
 
     invoke-static {v3}, Lcom/google/firebase/sessions/settings/RemoteSettings;->access$getTimeProvider$p(Lcom/google/firebase/sessions/settings/RemoteSettings;)Lcom/google/firebase/sessions/TimeProvider;
@@ -456,27 +447,25 @@
 
     move-result-wide v3
 
-    new-instance v6, Lcom/google/firebase/sessions/settings/SessionConfigs;
+    new-instance v12, Lcom/google/firebase/sessions/settings/SessionConfigs;
 
-    new-instance v8, Ljava/lang/Integer;
+    new-instance v6, Ljava/lang/Integer;
 
-    invoke-direct {v8, v2}, Ljava/lang/Integer;-><init>(I)V
+    invoke-direct {v6, v2}, Ljava/lang/Integer;-><init>(I)V
 
     new-instance v2, Ljava/lang/Long;
 
     invoke-direct {v2, v3, v4}, Ljava/lang/Long;-><init>(J)V
 
-    move-object v12, v6
-
-    move-object/from16 v16, v8
-
     move-object/from16 v17, v2
+
+    move-object/from16 v16, v6
 
     invoke-direct/range {v12 .. v17}, Lcom/google/firebase/sessions/settings/SessionConfigs;-><init>(Ljava/lang/Boolean;Ljava/lang/Double;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Long;)V
 
     iput v7, v1, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;->label:I
 
-    invoke-interface {v0, v6, v1}, Lcom/google/firebase/sessions/settings/SettingsCache;->updateConfigs(Lcom/google/firebase/sessions/settings/SessionConfigs;Lof/e;)Ljava/lang/Object;
+    invoke-interface {v0, v12, v1}, Lcom/google/firebase/sessions/settings/SettingsCache;->updateConfigs(Lcom/google/firebase/sessions/settings/SessionConfigs;Lrf/e;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -485,8 +474,8 @@
     return-object v5
 
     :cond_8
-    :goto_7
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    :goto_8
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method

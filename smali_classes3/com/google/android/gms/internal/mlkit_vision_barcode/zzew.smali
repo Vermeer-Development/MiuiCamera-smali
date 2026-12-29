@@ -8,9 +8,6 @@
 
 # instance fields
 .field private volatile zzc:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzer;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods
@@ -49,8 +46,6 @@
 
 .method public final zzf()Ljava/lang/String;
     .locals 2
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzew;->zzc:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzer;
 
@@ -64,7 +59,7 @@
 
     const-string v1, "]"
 
-    invoke-static {v0, p0, v1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

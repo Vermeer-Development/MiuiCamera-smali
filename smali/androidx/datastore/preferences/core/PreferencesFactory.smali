@@ -46,7 +46,7 @@
         }
     .end annotation
 
-    const-string v0, "pairs"
+    const-string/jumbo v0, "pairs"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -90,7 +90,7 @@
         }
     .end annotation
 
-    const-string v0, "pairs"
+    const-string/jumbo v0, "pairs"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -18,7 +18,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -31,7 +31,6 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -163,7 +162,7 @@
 
     invoke-static {v0, v1, p1, p2}, Lcom/xiaomi/milab/filtersdk/CandySDK;->processBitmap(JLandroid/graphics/Bitmap;[F)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     instance-of p0, p1, Landroid/hardware/HardwareBuffer;
@@ -174,7 +173,7 @@
 
     invoke-static {v0, v1, p1, p2}, Lcom/xiaomi/milab/filtersdk/CandySDK;->processHardwareBuffer(JLandroid/hardware/HardwareBuffer;[F)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const-string p0, "CandySDK"
@@ -183,7 +182,6 @@
 
     invoke-static {p0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -201,17 +199,17 @@
     return-void
 
     :cond_0
+    move-object v4, p1
+
     move v2, p2
 
     move v3, p3
 
-    move-object v4, p1
-
-    move-object v5, p6
-
     move v6, p4
 
     move v7, p5
+
+    move-object v5, p6
 
     invoke-static/range {v0 .. v7}, Lcom/xiaomi/milab/filtersdk/CandySDK;->processTexture(JII[F[FII)V
 

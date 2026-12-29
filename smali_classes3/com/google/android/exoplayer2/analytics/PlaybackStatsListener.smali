@@ -164,7 +164,7 @@
     move v5, v4
 
     :goto_0
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$Events;->size()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$Events;->size()I
 
     move-result v6
 
@@ -265,7 +265,7 @@
 
     add-long/2addr v6, v4
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
+    new-instance v8, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
     iget-wide v9, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->realtimeMs:J
 
@@ -275,53 +275,49 @@
 
     new-instance v13, Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-object v4, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->mediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v1, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->mediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-object v5, v4, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
+    iget-object v4, v1, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
-    iget-wide v14, v4, Lcom/google/android/exoplayer2/source/MediaPeriodId;->windowSequenceNumber:J
+    iget-wide v14, v1, Lcom/google/android/exoplayer2/source/MediaPeriodId;->windowSequenceNumber:J
 
-    iget v4, v4, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adGroupIndex:I
+    iget v1, v1, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adGroupIndex:I
 
-    invoke-direct {v13, v5, v14, v15, v4}, Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;-><init>(Ljava/lang/Object;JI)V
+    invoke-direct {v13, v4, v14, v15, v1}, Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;-><init>(Ljava/lang/Object;JI)V
 
     invoke-static {v6, v7}, Lcom/google/android/exoplayer2/util/Util;->usToMs(J)J
 
     move-result-wide v14
 
-    iget-object v4, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    iget-object v1, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
-    iget v5, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->currentWindowIndex:I
+    iget v4, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->currentWindowIndex:I
 
-    iget-object v6, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->currentMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v5, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->currentMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-wide v7, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->currentPlaybackPositionMs:J
+    iget-wide v6, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->currentPlaybackPositionMs:J
 
-    iget-wide v2, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->totalBufferedDurationMs:J
+    move/from16 v17, v4
 
-    move-wide/from16 v19, v7
+    iget-wide v3, v3, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->totalBufferedDurationMs:J
 
-    move-object v8, v1
+    move-object/from16 v16, v1
 
-    move-object/from16 v16, v4
+    move-wide/from16 v21, v3
 
-    move/from16 v17, v5
+    move-object/from16 v18, v5
 
-    move-object/from16 v18, v6
-
-    move-wide/from16 v21, v2
+    move-wide/from16 v19, v6
 
     invoke-direct/range {v8 .. v22}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;-><init>(JLcom/google/android/exoplayer2/Timeline;ILcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JLcom/google/android/exoplayer2/Timeline;ILcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJ)V
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->sessionManager:Lcom/google/android/exoplayer2/analytics/PlaybackSessionManager;
 
-    move-object/from16 v2, p2
-
-    invoke-interface {v0, v1, v2}, Lcom/google/android/exoplayer2/analytics/PlaybackSessionManager;->belongsToSession(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;)Z
+    invoke-interface {v0, v8, v2}, Lcom/google/android/exoplayer2/analytics/PlaybackSessionManager;->belongsToSession(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;)Z
 
     move-result v5
 
-    move-object v3, v1
+    move-object v3, v8
 
     :cond_5
     invoke-static {v5}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
@@ -358,12 +354,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -519,17 +514,16 @@
     :goto_0
     if-nez p0, :cond_1
 
-    goto :goto_1
+    return-object v1
 
     :cond_1
     const/4 v0, 0x0
 
     invoke-virtual {p0, v0}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->build(Z)Lcom/google/android/exoplayer2/analytics/PlaybackStats;
 
-    move-result-object v1
+    move-result-object p0
 
-    :goto_1
-    return-object v1
+    return-object p0
 .end method
 
 .method public onAdPlaybackStarted(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;Ljava/lang/String;)V
@@ -573,7 +567,7 @@
 
     const/4 v0, 0x2
 
-    if-eq p1, v0, :cond_1
+    if-eq p1, v0, :cond_2
 
     if-nez p1, :cond_0
 
@@ -582,22 +576,21 @@
     :cond_0
     const/4 v0, 0x1
 
-    if-ne p1, v0, :cond_2
+    if-ne p1, v0, :cond_1
 
     iget-object p1, p2, Lcom/google/android/exoplayer2/source/MediaLoadData;->trackFormat:Lcom/google/android/exoplayer2/Format;
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->audioFormat:Lcom/google/android/exoplayer2/Format;
 
-    goto :goto_1
-
     :cond_1
+    return-void
+
+    :cond_2
     :goto_0
     iget-object p1, p2, Lcom/google/android/exoplayer2/source/MediaLoadData;->trackFormat:Lcom/google/android/exoplayer2/Format;
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->videoFormat:Lcom/google/android/exoplayer2/Format;
 
-    :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -618,19 +611,19 @@
 .end method
 
 .method public onEvents(Lcom/google/android/exoplayer2/Player;Lcom/google/android/exoplayer2/analytics/AnalyticsListener$Events;)V
-    .locals 29
+    .locals 27
 
     move-object/from16 v0, p0
 
     move-object/from16 v1, p2
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$Events;->size()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$Events;->size()I
 
     move-result v2
 
     if-nez v2, :cond_0
 
-    return-void
+    goto/16 :goto_c
 
     :cond_0
     invoke-direct {v0, v1}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->maybeAddSessions(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$Events;)V
@@ -804,110 +797,108 @@
 
     iget-object v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->nonFatalException:Ljava/lang/Exception;
 
-    move-object/from16 v19, v8
-
     goto :goto_6
 
     :cond_6
-    const/16 v19, 0x0
+    const/4 v8, 0x0
 
     :goto_6
+    const-wide/16 v19, 0x0
+
+    move-object/from16 v26, v2
+
+    move-wide/from16 v21, v3
+
     if-eqz v11, :cond_7
 
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->bandwidthTimeMs:J
-
-    move-wide/from16 v22, v8
+    iget-wide v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->bandwidthTimeMs:J
 
     goto :goto_7
 
     :cond_7
-    const-wide/16 v22, 0x0
+    move-wide/from16 v2, v19
 
     :goto_7
+    move-wide/from16 v23, v2
+
     if-eqz v11, :cond_8
 
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->bandwidthBytes:J
+    iget-wide v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->bandwidthBytes:J
 
-    move-wide/from16 v24, v8
+    move-wide/from16 v19, v2
+
+    :cond_8
+    if-eqz v12, :cond_9
+
+    iget-object v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->videoFormat:Lcom/google/android/exoplayer2/Format;
 
     goto :goto_8
 
-    :cond_8
-    const-wide/16 v24, 0x0
+    :cond_9
+    const/4 v2, 0x0
 
     :goto_8
-    if-eqz v12, :cond_9
+    if-eqz v12, :cond_a
 
-    iget-object v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->videoFormat:Lcom/google/android/exoplayer2/Format;
-
-    move-object/from16 v26, v8
+    iget-object v3, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->audioFormat:Lcom/google/android/exoplayer2/Format;
 
     goto :goto_9
 
-    :cond_9
-    const/16 v26, 0x0
+    :cond_a
+    const/4 v3, 0x0
 
     :goto_9
-    if-eqz v12, :cond_a
-
-    iget-object v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->audioFormat:Lcom/google/android/exoplayer2/Format;
-
-    move-object/from16 v27, v8
-
-    goto :goto_a
-
-    :cond_a
-    const/16 v27, 0x0
-
-    :goto_a
     if-eqz v14, :cond_b
 
-    iget-object v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->videoSize:Lcom/google/android/exoplayer2/video/VideoSize;
+    iget-object v4, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->videoSize:Lcom/google/android/exoplayer2/video/VideoSize;
 
-    move-object/from16 v28, v8
+    move-object/from16 v25, v4
+
+    :goto_a
+    move-object/from16 v18, v8
+
+    move-object v9, v10
+
+    move/from16 v14, v17
+
+    move-wide/from16 v11, v21
+
+    move-object/from16 v8, p1
+
+    move v10, v5
+
+    move-object/from16 v17, v6
+
+    move-wide/from16 v21, v19
+
+    move-wide/from16 v19, v23
+
+    move-object/from16 v23, v2
+
+    move-object/from16 v24, v3
 
     goto :goto_b
 
     :cond_b
-    const/16 v28, 0x0
+    const/16 v25, 0x0
+
+    goto :goto_a
 
     :goto_b
-    move-object/from16 v8, p1
-
-    move-object v9, v10
-
-    move v10, v5
-
-    move-wide v11, v3
-
-    move/from16 v14, v17
-
-    move-object/from16 v17, v6
-
-    move-object/from16 v18, v19
-
-    move-wide/from16 v19, v22
-
-    move-wide/from16 v21, v24
-
-    move-object/from16 v23, v26
-
-    move-object/from16 v24, v27
-
-    move-object/from16 v25, v28
-
     invoke-virtual/range {v7 .. v25}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->onEvents(Lcom/google/android/exoplayer2/Player;Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ZJZIZZLcom/google/android/exoplayer2/PlaybackException;Ljava/lang/Exception;JJLcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/video/VideoSize;)V
+
+    move-object/from16 v2, v26
 
     goto/16 :goto_0
 
     :cond_c
-    const/4 v3, 0x0
+    const/4 v2, 0x0
 
-    iput-object v3, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->videoFormat:Lcom/google/android/exoplayer2/Format;
+    iput-object v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->videoFormat:Lcom/google/android/exoplayer2/Format;
 
-    iput-object v3, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->audioFormat:Lcom/google/android/exoplayer2/Format;
+    iput-object v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->audioFormat:Lcom/google/android/exoplayer2/Format;
 
-    iput-object v3, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->discontinuityFromSession:Ljava/lang/String;
+    iput-object v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener;->discontinuityFromSession:Ljava/lang/String;
 
     const/16 v2, 0x404
 
@@ -926,6 +917,7 @@
     invoke-interface {v0, v1}, Lcom/google/android/exoplayer2/analytics/PlaybackSessionManager;->finishAllSessions(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;)V
 
     :cond_d
+    :goto_c
     return-void
 .end method
 

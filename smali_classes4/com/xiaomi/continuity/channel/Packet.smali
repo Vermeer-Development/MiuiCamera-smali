@@ -228,14 +228,14 @@
 
     const-string v3, "Packet"
 
-    invoke-static {v3, v0, v2}, Lzc/a;->c(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v3, v0, v2}, LBc/a;->c(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :try_start_0
-    invoke-static {p0}, LAc/a;->b(Landroid/net/Uri;)Ljava/lang/String;
+    invoke-static {p0}, LCc/a;->b(Landroid/net/Uri;)Ljava/lang/String;
 
     move-result-object v8
 
-    invoke-static {p0}, LAc/a;->c(Landroid/net/Uri;)Ljava/lang/String;
+    invoke-static {p0}, LCc/a;->c(Landroid/net/Uri;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -270,28 +270,30 @@
     return-object p0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 
-    .line 2
     :cond_0
-    invoke-static {}, LAc/a;->a()Landroid/content/Context;
+    move-object v9, p1
 
-    move-result-object v0
+    .line 2
+    invoke-static {}, LCc/a;->a()Landroid/content/Context;
+
+    move-result-object p1
 
     .line 3
-    invoke-virtual {v0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+    invoke-virtual {p1}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-virtual {v0, p0}, Landroid/content/ContentResolver;->openInputStream(Landroid/net/Uri;)Ljava/io/InputStream;
+    invoke-virtual {p1, p0}, Landroid/content/ContentResolver;->openInputStream(Landroid/net/Uri;)Ljava/io/InputStream;
 
     move-result-object v4
 
     const-wide/16 v5, -0x1
-
-    move-object v9, p1
 
     .line 4
     invoke-static/range {v4 .. v9}, Lcom/xiaomi/continuity/channel/NPacket;->fromInputStream(Ljava/io/InputStream;JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/xiaomi/continuity/channel/NPacket;
@@ -324,7 +326,7 @@
     const/4 v0, 0x0
 
     .line 5
-    invoke-static {v3, v0, p0, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v3, v0, p0, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-object v0
 .end method

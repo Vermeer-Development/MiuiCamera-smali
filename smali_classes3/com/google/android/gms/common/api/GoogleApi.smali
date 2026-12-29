@@ -49,9 +49,6 @@
 .field private final zah:I
 
 .field private final zai:Lcom/google/android/gms/common/api/GoogleApiClient;
-    .annotation runtime Lorg/checkerframework/checker/initialization/qual/NotOnlyInitialized;
-    .end annotation
-.end field
 
 .field private final zaj:Lcom/google/android/gms/common/api/internal/StatusExceptionMapper;
 
@@ -92,11 +89,11 @@
         }
     .end annotation
 
+    move-object v2, p1
+
     move-object v0, p0
 
     move-object v1, p1
-
-    move-object v2, p1
 
     move-object v3, p2
 
@@ -494,15 +491,15 @@
 .end method
 
 .method private final zae(ILcom/google/android/gms/common/api/internal/TaskApiCall;)Lcom/google/android/gms/tasks/Task;
-    .locals 7
+    .locals 6
     .param p2    # Lcom/google/android/gms/common/api/internal/TaskApiCall;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
 
-    new-instance v6, Lcom/google/android/gms/tasks/TaskCompletionSource;
+    new-instance v4, Lcom/google/android/gms/tasks/TaskCompletionSource;
 
-    invoke-direct {v6}, Lcom/google/android/gms/tasks/TaskCompletionSource;-><init>()V
+    invoke-direct {v4}, Lcom/google/android/gms/tasks/TaskCompletionSource;-><init>()V
 
     iget-object v5, p0, Lcom/google/android/gms/common/api/GoogleApi;->zaj:Lcom/google/android/gms/common/api/internal/StatusExceptionMapper;
 
@@ -514,11 +511,9 @@
 
     move-object v3, p2
 
-    move-object v4, v6
-
     invoke-virtual/range {v0 .. v5}, Lcom/google/android/gms/common/api/internal/GoogleApiManager;->zav(Lcom/google/android/gms/common/api/GoogleApi;ILcom/google/android/gms/common/api/internal/TaskApiCall;Lcom/google/android/gms/tasks/TaskCompletionSource;Lcom/google/android/gms/common/api/internal/StatusExceptionMapper;)V
 
-    invoke-virtual {v6}, Lcom/google/android/gms/tasks/TaskCompletionSource;->getTask()Lcom/google/android/gms/tasks/Task;
+    invoke-virtual {v4}, Lcom/google/android/gms/tasks/TaskCompletionSource;->getTask()Lcom/google/android/gms/tasks/Task;
 
     move-result-object p0
 
@@ -607,9 +602,7 @@
 
     if-nez v1, :cond_2
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object v1
+    sget-object v1, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     goto :goto_1
 
@@ -621,9 +614,7 @@
     goto :goto_1
 
     :cond_3
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object v1
+    sget-object v1, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     :goto_1
     invoke-virtual {v0, v1}, Lcom/google/android/gms/common/internal/ClientSettings$Builder;->zaa(Ljava/util/Collection;)Lcom/google/android/gms/common/internal/ClientSettings$Builder;
@@ -1312,11 +1303,11 @@
 
     iget-object v2, p0, Lcom/google/android/gms/common/api/GoogleApi;->zab:Landroid/content/Context;
 
+    move-object v7, p2
+
     move-object v3, p1
 
     move-object v6, p2
-
-    move-object v7, p2
 
     invoke-virtual/range {v1 .. v7}, Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;->buildClient(Landroid/content/Context;Landroid/os/Looper;Lcom/google/android/gms/common/internal/ClientSettings;Ljava/lang/Object;Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)Lcom/google/android/gms/common/api/Api$Client;
 

@@ -160,12 +160,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -243,13 +242,10 @@
 
     if-gez p0, :cond_1
 
-    goto :goto_1
+    return-wide v0
 
     :cond_1
-    move-wide v0, p2
-
-    :goto_1
-    return-wide v0
+    return-wide p2
 .end method
 
 .method private static maybeBuildDisplayHelper(Landroid/content/Context;)Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper$DisplayHelper;
@@ -284,7 +280,9 @@
 
     invoke-static {p0}, Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper$DisplayHelperV16;->maybeBuildNewInstance(Landroid/content/Context;)Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper$DisplayHelper;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v0
@@ -339,7 +337,7 @@
 
     iput-wide v0, p0, Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper;->vsyncOffsetNs:J
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string p1, "VideoFrameReleaseHelper"
@@ -354,7 +352,6 @@
 
     iput-wide v0, p0, Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper;->vsyncOffsetNs:J
 
-    :goto_0
     return-void
 .end method
 
@@ -365,7 +362,7 @@
 
     const/16 v1, 0x1e
 
-    if-lt v0, v1, :cond_6
+    if-lt v0, v1, :cond_7
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper;->surface:Landroid/view/Surface;
 
@@ -400,18 +397,18 @@
 
     if-nez v3, :cond_2
 
-    return-void
+    goto :goto_3
 
     :cond_2
     const/high16 v3, -0x40800000    # -1.0f
 
     cmpl-float v4, v0, v3
 
-    if-eqz v4, :cond_4
+    if-eqz v4, :cond_5
 
     cmpl-float v2, v2, v3
 
-    if-eqz v2, :cond_4
+    if-eqz v2, :cond_5
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper;->frameRateEstimator:Lcom/google/android/exoplayer2/video/FixedFrameRateEstimator;
 
@@ -451,23 +448,26 @@
 
     cmpl-float v1, v2, v1
 
-    if-ltz v1, :cond_6
+    if-ltz v1, :cond_4
 
     goto :goto_2
 
     :cond_4
-    if-eqz v4, :cond_5
+    return-void
+
+    :cond_5
+    if-eqz v4, :cond_6
 
     goto :goto_2
 
-    :cond_5
+    :cond_6
     iget-object v2, p0, Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper;->frameRateEstimator:Lcom/google/android/exoplayer2/video/FixedFrameRateEstimator;
 
     invoke-virtual {v2}, Lcom/google/android/exoplayer2/video/FixedFrameRateEstimator;->getFramesWithoutSyncCount()I
 
     move-result v2
 
-    if-lt v2, v1, :cond_6
+    if-lt v2, v1, :cond_7
 
     :goto_2
     iput v0, p0, Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper;->surfaceMediaFrameRate:F
@@ -476,7 +476,7 @@
 
     invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper;->updateSurfacePlaybackFrameRate(Z)V
 
-    :cond_6
+    :cond_7
     :goto_3
     return-void
 .end method
@@ -533,7 +533,7 @@
 
     if-nez p1, :cond_2
 
-    return-void
+    goto :goto_1
 
     :cond_2
     iput v1, p0, Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper;->surfacePlaybackFrameRate:F
@@ -636,7 +636,7 @@
 
     if-nez p1, :cond_3
 
-    return-wide v4
+    goto :goto_1
 
     :cond_3
     iget-wide v8, p0, Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper;->vsyncDurationNs:J
@@ -732,7 +732,7 @@
 .end method
 
 .method public onStarted()V
-    .locals 2
+    .locals 3
 
     const/4 v0, 0x1
 
@@ -756,9 +756,11 @@
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper;->displayHelper:Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper$DisplayHelper;
 
-    new-instance v1, LL2/h;
+    new-instance v1, LAc/g;
 
-    invoke-direct {v1, p0}, LL2/h;-><init>(Ljava/lang/Object;)V
+    const/4 v2, 0x7
+
+    invoke-direct {v1, p0, v2}, LAc/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper$DisplayHelper;->register(Lcom/google/android/exoplayer2/video/VideoFrameReleaseHelper$DisplayHelper$Listener;)V
 

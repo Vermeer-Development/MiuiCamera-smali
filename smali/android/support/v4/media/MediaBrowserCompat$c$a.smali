@@ -207,7 +207,7 @@
 
     move-result-object v2
 
-    invoke-static {v2, v1}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->b(Landroid/os/Parcelable;Landroid/support/v4/media/session/b;)Landroid/support/v4/media/session/MediaSessionCompat$Token;
+    invoke-static {v2, v1}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a(Landroid/os/Parcelable;Landroid/support/v4/media/session/b;)Landroid/support/v4/media/session/MediaSessionCompat$Token;
 
     move-result-object v1
 

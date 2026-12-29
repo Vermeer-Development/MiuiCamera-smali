@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LYh/e;
+.implements Lci/e;
 
 
 # annotations

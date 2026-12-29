@@ -208,9 +208,9 @@
 
     :cond_3
     :goto_1
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    monitor-exit v0
 
     return p0
 
@@ -368,7 +368,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_0
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
@@ -412,7 +412,7 @@
 
     monitor-exit v1
 
-    goto :goto_0
+    return-void
 
     :catchall_1
     move-exception p0
@@ -426,7 +426,7 @@
     :catchall_2
     move-exception v1
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_0
     move-exception v1
@@ -451,7 +451,6 @@
 
     monitor-exit v1
 
-    :goto_0
     return-void
 
     :catchall_3
@@ -463,7 +462,7 @@
 
     throw p0
 
-    :goto_1
+    :goto_0
     iget-object v2, p0, Lcom/google/android/exoplayer2/util/RunnableFutureTask;->cancelLock:Ljava/lang/Object;
 
     monitor-enter v2
@@ -493,7 +492,7 @@
 
     throw p0
 
-    :goto_2
+    :goto_1
     :try_start_7
     monitor-exit v0
     :try_end_7

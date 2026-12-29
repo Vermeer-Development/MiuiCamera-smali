@@ -59,6 +59,26 @@
     return-void
 .end method
 
+.method public static synthetic a(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/common/graph/UndirectedGraphConnections;->lambda$incidentEdgeIterator$0(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static synthetic lambda$incidentEdgeIterator$0(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/common/graph/EndpointPair;->unordered(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method public static of(Lcom/google/common/graph/ElementOrder;)Lcom/google/common/graph/UndirectedGraphConnections;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
@@ -75,7 +95,7 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/google/common/graph/UndirectedGraphConnections$2;->$SwitchMap$com$google$common$graph$ElementOrder$Type:[I
+    sget-object v0, Lcom/google/common/graph/UndirectedGraphConnections$1;->$SwitchMap$com$google$common$graph$ElementOrder$Type:[I
 
     invoke-virtual {p0}, Lcom/google/common/graph/ElementOrder;->type()Lcom/google/common/graph/ElementOrder$Type;
 
@@ -180,9 +200,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     iget-object p0, p0, Lcom/google/common/graph/UndirectedGraphConnections;->adjacentNodeValues:Ljava/util/Map;
 
     invoke-interface {p0, p1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
@@ -216,7 +233,7 @@
 .end method
 
 .method public incidentEdgeIterator(Ljava/lang/Object;)Ljava/util/Iterator;
-    .locals 2
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TN;)",
@@ -226,21 +243,21 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lcom/google/common/graph/UndirectedGraphConnections;->adjacentNodeValues:Ljava/util/Map;
+    iget-object p0, p0, Lcom/google/common/graph/UndirectedGraphConnections;->adjacentNodeValues:Ljava/util/Map;
 
-    invoke-interface {v0}, Ljava/util/Map;->keySet()Ljava/util/Set;
+    invoke-interface {p0}, Ljava/util/Map;->keySet()Ljava/util/Set;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
-    move-result-object v0
+    move-result-object p0
 
-    new-instance v1, Lcom/google/common/graph/UndirectedGraphConnections$1;
+    new-instance v0, Lcom/google/common/graph/o;
 
-    invoke-direct {v1, p0, p1}, Lcom/google/common/graph/UndirectedGraphConnections$1;-><init>(Lcom/google/common/graph/UndirectedGraphConnections;Ljava/lang/Object;)V
+    invoke-direct {v0, p1}, Lcom/google/common/graph/o;-><init>(Ljava/lang/Object;)V
 
-    invoke-static {v0, v1}, Lcom/google/common/collect/Iterators;->transform(Ljava/util/Iterator;Lcom/google/common/base/Function;)Ljava/util/Iterator;
+    invoke-static {p0, v0}, Lcom/google/common/collect/Iterators;->transform(Ljava/util/Iterator;Lcom/google/common/base/Function;)Ljava/util/Iterator;
 
     move-result-object p0
 
@@ -285,9 +302,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     iget-object p0, p0, Lcom/google/common/graph/UndirectedGraphConnections;->adjacentNodeValues:Ljava/util/Map;
 
     invoke-interface {p0, p1}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
@@ -320,9 +334,6 @@
         value = {
             "(TN;)TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     iget-object p0, p0, Lcom/google/common/graph/UndirectedGraphConnections;->adjacentNodeValues:Ljava/util/Map;

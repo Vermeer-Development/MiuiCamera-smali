@@ -169,25 +169,22 @@
 
     if-eqz p1, :cond_2
 
-    goto :goto_2
+    return-object v1
 
     :cond_2
-    move-object v1, p0
-
-    goto :goto_2
+    return-object p0
 
     :cond_3
     if-nez p2, :cond_4
 
-    goto :goto_2
+    return-object v1
 
     :cond_4
     invoke-virtual {p2}, Lorg/apache/poi/hslf/record/CString;->getText()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p0
 
-    :goto_2
-    return-object v1
+    return-object p0
 .end method
 
 .method private isVisible(II)Z
@@ -195,7 +192,7 @@
 
     iget-boolean v0, p0, Lorg/apache/poi/hslf/model/HeadersFooters;->_ppt2007:Z
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     iget-object p1, p0, Lorg/apache/poi/hslf/model/HeadersFooters;->_sheet:Lorg/apache/poi/hslf/model/Sheet;
 
@@ -219,19 +216,22 @@
 
     move-result-object p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
 
     invoke-virtual {p0}, Lorg/apache/poi/hslf/model/TextShape;->getText()Ljava/lang/String;
 
     move-result-object p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_1
+    return v0
+
+    :cond_2
     iget-object p0, p0, Lorg/apache/poi/hslf/model/HeadersFooters;->_container:Lorg/apache/poi/hslf/record/HeadersFootersContainer;
 
     invoke-virtual {p0}, Lorg/apache/poi/hslf/record/HeadersFootersContainer;->getHeadersFootersAtom()Lorg/apache/poi/hslf/record/HeadersFootersAtom;
@@ -240,11 +240,9 @@
 
     invoke-virtual {p0, p1}, Lorg/apache/poi/hslf/record/HeadersFootersAtom;->getFlag(I)Z
 
-    move-result v0
+    move-result p0
 
-    :cond_2
-    :goto_1
-    return v0
+    return p0
 .end method
 
 

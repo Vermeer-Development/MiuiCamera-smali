@@ -123,11 +123,11 @@
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v7
+    move-result-wide v5
 
     if-eqz v0, :cond_0
 
-    invoke-static {v0, p1, p2, v7, v8}, Lcom/google/android/exoplayer2/offline/DownloadManager;->mergeRequest(Lcom/google/android/exoplayer2/offline/Download;Lcom/google/android/exoplayer2/offline/DownloadRequest;IJ)Lcom/google/android/exoplayer2/offline/Download;
+    invoke-static {v0, p1, p2, v5, v6}, Lcom/google/android/exoplayer2/offline/DownloadManager;->mergeRequest(Lcom/google/android/exoplayer2/offline/Download;Lcom/google/android/exoplayer2/offline/DownloadRequest;IJ)Lcom/google/android/exoplayer2/offline/Download;
 
     move-result-object p1
 
@@ -136,7 +136,7 @@
     goto :goto_2
 
     :cond_0
-    new-instance v0, Lcom/google/android/exoplayer2/offline/Download;
+    new-instance v2, Lcom/google/android/exoplayer2/offline/Download;
 
     if-eqz p2, :cond_1
 
@@ -155,17 +155,15 @@
 
     const/4 v12, 0x0
 
-    move-object v2, v0
+    move-wide v7, v5
 
     move-object v3, p1
-
-    move-wide v5, v7
 
     move v11, p2
 
     invoke-direct/range {v2 .. v12}, Lcom/google/android/exoplayer2/offline/Download;-><init>(Lcom/google/android/exoplayer2/offline/DownloadRequest;IJJJII)V
 
-    invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->putDownload(Lcom/google/android/exoplayer2/offline/Download;)Lcom/google/android/exoplayer2/offline/Download;
+    invoke-direct {p0, v2}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->putDownload(Lcom/google/android/exoplayer2/offline/Download;)Lcom/google/android/exoplayer2/offline/Download;
 
     :goto_2
     invoke-direct {p0}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->syncTasks()V
@@ -186,12 +184,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -210,9 +207,9 @@
 .end method
 
 .method private static copyDownloadWithState(Lcom/google/android/exoplayer2/offline/Download;II)Lcom/google/android/exoplayer2/offline/Download;
-    .locals 13
+    .locals 12
 
-    new-instance v12, Lcom/google/android/exoplayer2/offline/Download;
+    new-instance v0, Lcom/google/android/exoplayer2/offline/Download;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
@@ -228,15 +225,13 @@
 
     iget-object v11, p0, Lcom/google/android/exoplayer2/offline/Download;->progress:Lcom/google/android/exoplayer2/offline/DownloadProgress;
 
-    move-object v0, v12
-
     move v2, p1
 
     move v9, p2
 
     invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/offline/Download;-><init>(Lcom/google/android/exoplayer2/offline/DownloadRequest;IJJJIILcom/google/android/exoplayer2/offline/DownloadProgress;)V
 
-    return-object v12
+    return-object v0
 .end method
 
 .method private getDownload(Ljava/lang/String;Z)Lcom/google/android/exoplayer2/offline/Download;
@@ -456,68 +451,64 @@
 .end method
 
 .method private onContentLengthChanged(Lcom/google/android/exoplayer2/offline/DownloadManager$Task;J)V
-    .locals 14
-
-    move-object v0, p0
+    .locals 13
 
     invoke-static {p1}, Lcom/google/android/exoplayer2/offline/DownloadManager$Task;->access$200(Lcom/google/android/exoplayer2/offline/DownloadManager$Task;)Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
-    move-result-object v1
+    move-result-object p1
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/offline/DownloadRequest;->id:Ljava/lang/String;
+    iget-object p1, p1, Lcom/google/android/exoplayer2/offline/DownloadRequest;->id:Ljava/lang/String;
 
-    const/4 v2, 0x0
+    const/4 v0, 0x0
 
-    invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->getDownload(Ljava/lang/String;Z)Lcom/google/android/exoplayer2/offline/Download;
+    invoke-direct {p0, p1, v0}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->getDownload(Ljava/lang/String;Z)Lcom/google/android/exoplayer2/offline/Download;
 
-    move-result-object v1
+    move-result-object p1
 
-    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p1}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object p1
 
-    check-cast v1, Lcom/google/android/exoplayer2/offline/Download;
+    check-cast p1, Lcom/google/android/exoplayer2/offline/Download;
 
-    iget-wide v2, v1, Lcom/google/android/exoplayer2/offline/Download;->contentLength:J
+    iget-wide v0, p1, Lcom/google/android/exoplayer2/offline/Download;->contentLength:J
 
-    cmp-long v2, p2, v2
+    cmp-long v0, p2, v0
 
-    if-eqz v2, :cond_1
+    if-eqz v0, :cond_1
 
-    const-wide/16 v2, -0x1
+    const-wide/16 v0, -0x1
 
-    cmp-long v2, p2, v2
+    cmp-long v0, p2, v0
 
-    if-nez v2, :cond_0
+    if-nez v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    new-instance v13, Lcom/google/android/exoplayer2/offline/Download;
+    new-instance v1, Lcom/google/android/exoplayer2/offline/Download;
 
-    iget-object v2, v1, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
+    iget-object v2, p1, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
-    iget v3, v1, Lcom/google/android/exoplayer2/offline/Download;->state:I
+    iget v3, p1, Lcom/google/android/exoplayer2/offline/Download;->state:I
 
-    iget-wide v4, v1, Lcom/google/android/exoplayer2/offline/Download;->startTimeMs:J
+    iget-wide v4, p1, Lcom/google/android/exoplayer2/offline/Download;->startTimeMs:J
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v6
 
-    iget v10, v1, Lcom/google/android/exoplayer2/offline/Download;->stopReason:I
+    iget v10, p1, Lcom/google/android/exoplayer2/offline/Download;->stopReason:I
 
-    iget v11, v1, Lcom/google/android/exoplayer2/offline/Download;->failureReason:I
+    iget v11, p1, Lcom/google/android/exoplayer2/offline/Download;->failureReason:I
 
-    iget-object v12, v1, Lcom/google/android/exoplayer2/offline/Download;->progress:Lcom/google/android/exoplayer2/offline/DownloadProgress;
+    iget-object v12, p1, Lcom/google/android/exoplayer2/offline/Download;->progress:Lcom/google/android/exoplayer2/offline/DownloadProgress;
 
-    move-object v1, v13
-
-    move-wide/from16 v8, p2
+    move-wide v8, p2
 
     invoke-direct/range {v1 .. v12}, Lcom/google/android/exoplayer2/offline/Download;-><init>(Lcom/google/android/exoplayer2/offline/DownloadRequest;IJJJIILcom/google/android/exoplayer2/offline/DownloadProgress;)V
 
-    invoke-direct {p0, v13}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->putDownload(Lcom/google/android/exoplayer2/offline/Download;)Lcom/google/android/exoplayer2/offline/Download;
+    invoke-direct {p0, v1}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->putDownload(Lcom/google/android/exoplayer2/offline/Download;)Lcom/google/android/exoplayer2/offline/Download;
 
     :cond_1
     :goto_0
@@ -537,25 +528,20 @@
 
     move-object/from16 v2, p2
 
-    new-instance v15, Lcom/google/android/exoplayer2/offline/Download;
+    new-instance v3, Lcom/google/android/exoplayer2/offline/Download;
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
     if-nez v2, :cond_0
 
-    const/4 v3, 0x3
-
-    :goto_0
-    move v5, v3
-
-    goto :goto_1
-
-    :cond_0
-    const/4 v3, 0x4
+    const/4 v5, 0x3
 
     goto :goto_0
 
-    :goto_1
+    :cond_0
+    const/4 v5, 0x4
+
+    :goto_0
     iget-wide v6, v0, Lcom/google/android/exoplayer2/offline/Download;->startTimeMs:J
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -566,70 +552,62 @@
 
     iget v12, v0, Lcom/google/android/exoplayer2/offline/Download;->stopReason:I
 
-    const/4 v14, 0x0
+    const/4 v15, 0x0
 
     if-nez v2, :cond_1
 
-    move v13, v14
+    move v13, v15
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_1
-    const/4 v3, 0x1
+    const/4 v13, 0x1
 
-    move v13, v3
-
-    :goto_2
-    iget-object v0, v0, Lcom/google/android/exoplayer2/offline/Download;->progress:Lcom/google/android/exoplayer2/offline/DownloadProgress;
-
-    move-object v3, v15
-
-    move-object v14, v0
+    :goto_1
+    iget-object v14, v0, Lcom/google/android/exoplayer2/offline/Download;->progress:Lcom/google/android/exoplayer2/offline/DownloadProgress;
 
     invoke-direct/range {v3 .. v14}, Lcom/google/android/exoplayer2/offline/Download;-><init>(Lcom/google/android/exoplayer2/offline/DownloadRequest;IJJJIILcom/google/android/exoplayer2/offline/DownloadProgress;)V
 
     iget-object v0, v1, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->downloads:Ljava/util/ArrayList;
 
-    iget-object v3, v15, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
+    iget-object v4, v3, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
-    iget-object v3, v3, Lcom/google/android/exoplayer2/offline/DownloadRequest;->id:Ljava/lang/String;
+    iget-object v4, v4, Lcom/google/android/exoplayer2/offline/DownloadRequest;->id:Ljava/lang/String;
 
-    invoke-direct {v1, v3}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->getDownloadIndex(Ljava/lang/String;)I
+    invoke-direct {v1, v4}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->getDownloadIndex(Ljava/lang/String;)I
 
-    move-result v3
+    move-result v4
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
+    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
     :try_start_0
     iget-object v0, v1, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->downloadIndex:Lcom/google/android/exoplayer2/offline/WritableDownloadIndex;
 
-    invoke-interface {v0, v15}, Lcom/google/android/exoplayer2/offline/WritableDownloadIndex;->putDownload(Lcom/google/android/exoplayer2/offline/Download;)V
+    invoke-interface {v0, v3}, Lcom/google/android/exoplayer2/offline/WritableDownloadIndex;->putDownload(Lcom/google/android/exoplayer2/offline/Download;)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    goto :goto_2
 
     :catch_0
     move-exception v0
 
-    const-string v3, "DownloadManager"
+    const-string v4, "DownloadManager"
 
-    const-string v4, "Failed to update index."
+    const-string v5, "Failed to update index."
 
-    invoke-static {v3, v4, v0}, Lcom/google/android/exoplayer2/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v4, v5, v0}, Lcom/google/android/exoplayer2/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_3
+    :goto_2
     new-instance v0, Lcom/google/android/exoplayer2/offline/DownloadManager$DownloadUpdate;
 
-    new-instance v3, Ljava/util/ArrayList;
+    new-instance v4, Ljava/util/ArrayList;
 
-    iget-object v4, v1, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->downloads:Ljava/util/ArrayList;
+    iget-object v5, v1, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->downloads:Ljava/util/ArrayList;
 
-    invoke-direct {v3, v4}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    invoke-direct {v4, v5}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    const/4 v4, 0x0
-
-    invoke-direct {v0, v15, v4, v3, v2}, Lcom/google/android/exoplayer2/offline/DownloadManager$DownloadUpdate;-><init>(Lcom/google/android/exoplayer2/offline/Download;ZLjava/util/List;Ljava/lang/Exception;)V
+    invoke-direct {v0, v3, v15, v4, v2}, Lcom/google/android/exoplayer2/offline/DownloadManager$DownloadUpdate;-><init>(Lcom/google/android/exoplayer2/offline/Download;ZLjava/util/List;Ljava/lang/Exception;)V
 
     iget-object v1, v1, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->mainHandler:Landroid/os/Handler;
 
@@ -666,7 +644,7 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->syncTasks()V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object v0, p1, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
@@ -724,7 +702,6 @@
 
     invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
 
-    :goto_1
     return-void
 .end method
 
@@ -1412,78 +1389,85 @@
 .end method
 
 .method private setStopReason(Lcom/google/android/exoplayer2/offline/Download;I)V
-    .locals 14
+    .locals 13
 
-    move-object v0, p0
+    move v9, p2
 
-    move-object v1, p1
+    const/4 v1, 0x1
 
-    move/from16 v10, p2
-
-    const/4 v2, 0x1
-
-    if-nez v10, :cond_0
+    if-nez v9, :cond_0
 
     .line 11
-    iget v3, v1, Lcom/google/android/exoplayer2/offline/Download;->state:I
+    iget v2, p1, Lcom/google/android/exoplayer2/offline/Download;->state:I
 
-    if-ne v3, v2, :cond_3
+    if-ne v2, v1, :cond_3
 
-    const/4 v2, 0x0
+    const/4 v1, 0x0
 
     .line 12
-    invoke-direct {p0, p1, v2, v2}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->putDownloadWithState(Lcom/google/android/exoplayer2/offline/Download;II)Lcom/google/android/exoplayer2/offline/Download;
+    invoke-direct {p0, p1, v1, v1}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->putDownloadWithState(Lcom/google/android/exoplayer2/offline/Download;II)Lcom/google/android/exoplayer2/offline/Download;
 
-    goto :goto_0
+    return-void
 
     .line 13
     :cond_0
-    iget v3, v1, Lcom/google/android/exoplayer2/offline/Download;->stopReason:I
+    iget v2, p1, Lcom/google/android/exoplayer2/offline/Download;->stopReason:I
 
-    if-eq v10, v3, :cond_3
+    if-eq v9, v2, :cond_3
 
     .line 14
-    iget v3, v1, Lcom/google/android/exoplayer2/offline/Download;->state:I
+    iget v2, p1, Lcom/google/android/exoplayer2/offline/Download;->state:I
 
-    if-eqz v3, :cond_1
+    if-eqz v2, :cond_1
 
-    const/4 v4, 0x2
+    const/4 v3, 0x2
 
-    if-ne v3, v4, :cond_2
+    if-ne v2, v3, :cond_2
 
     :cond_1
-    move v3, v2
+    move v2, v1
 
     .line 15
     :cond_2
-    new-instance v13, Lcom/google/android/exoplayer2/offline/Download;
+    new-instance v1, Lcom/google/android/exoplayer2/offline/Download;
 
-    iget-object v2, v1, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
+    move-object v3, v1
 
-    iget-wide v4, v1, Lcom/google/android/exoplayer2/offline/Download;->startTimeMs:J
+    iget-object v1, p1, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
+
+    move-object v5, v3
+
+    iget-wide v3, p1, Lcom/google/android/exoplayer2/offline/Download;->startTimeMs:J
+
+    move-object v7, v5
 
     .line 16
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v6
+    move-result-wide v5
 
-    iget-wide v8, v1, Lcom/google/android/exoplayer2/offline/Download;->contentLength:J
+    move-object v10, v7
 
-    const/4 v11, 0x0
+    iget-wide v7, p1, Lcom/google/android/exoplayer2/offline/Download;->contentLength:J
 
-    iget-object v12, v1, Lcom/google/android/exoplayer2/offline/Download;->progress:Lcom/google/android/exoplayer2/offline/DownloadProgress;
+    move-object v11, v10
 
-    move-object v1, v13
+    const/4 v10, 0x0
 
-    move/from16 v10, p2
+    iget-object v0, p1, Lcom/google/android/exoplayer2/offline/Download;->progress:Lcom/google/android/exoplayer2/offline/DownloadProgress;
 
-    invoke-direct/range {v1 .. v12}, Lcom/google/android/exoplayer2/offline/Download;-><init>(Lcom/google/android/exoplayer2/offline/DownloadRequest;IJJJIILcom/google/android/exoplayer2/offline/DownloadProgress;)V
+    move-object v12, v11
+
+    move-object v11, v0
+
+    move-object v0, v12
+
+    invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/offline/Download;-><init>(Lcom/google/android/exoplayer2/offline/DownloadRequest;IJJJIILcom/google/android/exoplayer2/offline/DownloadProgress;)V
 
     .line 17
-    invoke-direct {p0, v13}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->putDownload(Lcom/google/android/exoplayer2/offline/Download;)Lcom/google/android/exoplayer2/offline/Download;
+    invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->putDownload(Lcom/google/android/exoplayer2/offline/Download;)Lcom/google/android/exoplayer2/offline/Download;
 
     :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -1605,20 +1589,25 @@
 
     move-result v0
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     iget v0, p0, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->maxParallelDownloads:I
 
-    if-lt p3, v0, :cond_1
+    if-lt p3, v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     const/4 p3, 0x0
 
     invoke-direct {p0, p2, p3, p3}, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->putDownloadWithState(Lcom/google/android/exoplayer2/offline/Download;II)Lcom/google/android/exoplayer2/offline/Download;
 
     invoke-virtual {p1, p3}, Lcom/google/android/exoplayer2/offline/DownloadManager$Task;->cancel(Z)V
 
-    :cond_1
     return-void
 .end method
 
@@ -1680,7 +1669,7 @@
 
     move-result-object v3
 
-    new-instance p2, Lcom/google/android/exoplayer2/offline/DownloadManager$Task;
+    new-instance v1, Lcom/google/android/exoplayer2/offline/DownloadManager$Task;
 
     iget-object v2, p1, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
@@ -1692,38 +1681,36 @@
 
     const/4 v5, 0x0
 
-    move-object v1, p2
-
     move-object v7, p0
 
     invoke-direct/range {v1 .. v8}, Lcom/google/android/exoplayer2/offline/DownloadManager$Task;-><init>(Lcom/google/android/exoplayer2/offline/DownloadRequest;Lcom/google/android/exoplayer2/offline/Downloader;Lcom/google/android/exoplayer2/offline/DownloadProgress;ZILcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;Lcom/google/android/exoplayer2/offline/DownloadManager$1;)V
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->activeTasks:Ljava/util/HashMap;
+    iget-object p0, v7, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->activeTasks:Ljava/util/HashMap;
 
     iget-object p1, p1, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
     iget-object p1, p1, Lcom/google/android/exoplayer2/offline/DownloadRequest;->id:Ljava/lang/String;
 
-    invoke-virtual {v0, p1, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget p1, p0, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->activeDownloadTaskCount:I
+    iget p0, v7, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->activeDownloadTaskCount:I
 
-    add-int/lit8 v0, p1, 0x1
+    add-int/lit8 p1, p0, 0x1
 
-    iput v0, p0, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->activeDownloadTaskCount:I
+    iput p1, v7, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->activeDownloadTaskCount:I
 
-    if-nez p1, :cond_2
+    if-nez p0, :cond_2
 
-    const/16 p1, 0xb
+    const/16 p0, 0xb
 
-    const-wide/16 v0, 0x1388
+    const-wide/16 p1, 0x1388
 
-    invoke-virtual {p0, p1, v0, v1}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
+    invoke-virtual {v7, p0, p1, p2}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
     :cond_2
-    invoke-virtual {p2}, Ljava/lang/Thread;->start()V
+    invoke-virtual {v1}, Ljava/lang/Thread;->start()V
 
-    return-object p2
+    return-object v1
 
     :cond_3
     :goto_0
@@ -1763,7 +1750,7 @@
 
     move-result-object v3
 
-    new-instance p1, Lcom/google/android/exoplayer2/offline/DownloadManager$Task;
+    new-instance v1, Lcom/google/android/exoplayer2/offline/DownloadManager$Task;
 
     iget-object v2, p2, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
@@ -1775,21 +1762,19 @@
 
     const/4 v5, 0x1
 
-    move-object v1, p1
-
     move-object v7, p0
 
     invoke-direct/range {v1 .. v8}, Lcom/google/android/exoplayer2/offline/DownloadManager$Task;-><init>(Lcom/google/android/exoplayer2/offline/DownloadRequest;Lcom/google/android/exoplayer2/offline/Downloader;Lcom/google/android/exoplayer2/offline/DownloadProgress;ZILcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;Lcom/google/android/exoplayer2/offline/DownloadManager$1;)V
 
-    iget-object p0, p0, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->activeTasks:Ljava/util/HashMap;
+    iget-object p0, v7, Lcom/google/android/exoplayer2/offline/DownloadManager$InternalHandler;->activeTasks:Ljava/util/HashMap;
 
-    iget-object p2, p2, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
+    iget-object p1, p2, Lcom/google/android/exoplayer2/offline/Download;->request:Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
-    iget-object p2, p2, Lcom/google/android/exoplayer2/offline/DownloadRequest;->id:Ljava/lang/String;
+    iget-object p1, p1, Lcom/google/android/exoplayer2/offline/DownloadRequest;->id:Ljava/lang/String;
 
-    invoke-virtual {p0, p2, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {p1}, Ljava/lang/Thread;->start()V
+    invoke-virtual {v1}, Ljava/lang/Thread;->start()V
 
     return-void
 .end method

@@ -173,12 +173,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -240,7 +239,7 @@
 
     const-string v0, "    "
 
-    invoke-static {p1, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -902,9 +901,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 
@@ -981,7 +978,7 @@
 
     if-eqz v1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object v1, p0, Landroidx/fragment/app/FragmentStore;->mActive:Ljava/util/HashMap;
@@ -1040,6 +1037,7 @@
     invoke-static {p1, p0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_3
+    :goto_1
     return-void
 .end method
 
@@ -1073,7 +1071,7 @@
 
     if-eq v1, p1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget-object p0, p0, Landroidx/fragment/app/FragmentStore;->mActive:Ljava/util/HashMap;
@@ -1090,7 +1088,7 @@
 
     if-nez p0, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     const/4 p0, 0x2
@@ -1118,6 +1116,7 @@
     invoke-static {p1, p0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_3
+    :goto_0
     return-void
 .end method
 
@@ -1367,7 +1366,7 @@
 
     const-string v1, ")"
 
-    invoke-static {p1, v0, v1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1537,9 +1536,9 @@
 
     if-eqz v1, :cond_0
 
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    monitor-exit v0
 
     return-object p0
 

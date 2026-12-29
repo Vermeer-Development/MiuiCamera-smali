@@ -371,7 +371,7 @@
 
 # virtual methods
 .method public final a(ILandroid/graphics/Rect;)V
-    .locals 10
+    .locals 9
 
     iget-object v0, p0, Lcom/android/camera/ui/EquipStreetBgView;->n:Landroid/graphics/Rect;
 
@@ -462,13 +462,15 @@
     :cond_0
     iget-object p2, p0, Lcom/android/camera/ui/EquipStreetBgView;->b:Landroid/graphics/Paint;
 
-    new-instance v8, Landroid/graphics/LinearGradient;
+    new-instance v0, Landroid/graphics/LinearGradient;
 
-    int-to-float p1, p1
+    int-to-float v5, p1
+
+    move v4, v5
 
     iget-object v5, p0, Lcom/android/camera/ui/EquipStreetBgView;->t:[I
 
-    sget-object v9, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
+    sget-object v8, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
 
     const/4 v3, 0x0
 
@@ -478,77 +480,71 @@
 
     const/4 v2, 0x0
 
-    move-object v0, v8
-
-    move v4, p1
-
-    move-object v7, v9
+    move-object v7, v8
 
     invoke-direct/range {v0 .. v7}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    invoke-virtual {p2, v8}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    move v5, v4
 
-    iget-object p2, p0, Lcom/android/camera/ui/EquipStreetBgView;->a:Landroid/graphics/Paint;
+    invoke-virtual {p2, v0}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    new-instance v8, Landroid/graphics/LinearGradient;
+    iget-object p1, p0, Lcom/android/camera/ui/EquipStreetBgView;->a:Landroid/graphics/Paint;
 
-    iget-object v5, p0, Lcom/android/camera/ui/EquipStreetBgView;->r:[I
+    new-instance v1, Landroid/graphics/LinearGradient;
 
-    iget-object v6, p0, Lcom/android/camera/ui/EquipStreetBgView;->q:[F
+    iget-object v6, p0, Lcom/android/camera/ui/EquipStreetBgView;->r:[I
 
-    move-object v0, v8
+    iget-object v7, p0, Lcom/android/camera/ui/EquipStreetBgView;->q:[F
 
-    invoke-direct/range {v0 .. v7}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
+    const/4 v4, 0x0
 
-    invoke-virtual {p2, v8}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-direct/range {v1 .. v8}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    iget-object p2, p0, Lcom/android/camera/ui/EquipStreetBgView;->f:Landroid/graphics/Paint;
+    invoke-virtual {p1, v1}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    new-instance v8, Landroid/graphics/LinearGradient;
+    iget-object p1, p0, Lcom/android/camera/ui/EquipStreetBgView;->f:Landroid/graphics/Paint;
 
-    iget-object v5, p0, Lcom/android/camera/ui/EquipStreetBgView;->s:[I
+    new-instance v1, Landroid/graphics/LinearGradient;
 
-    iget-object v6, p0, Lcom/android/camera/ui/EquipStreetBgView;->q:[F
+    iget-object v6, p0, Lcom/android/camera/ui/EquipStreetBgView;->s:[I
 
-    move-object v0, v8
+    iget-object v7, p0, Lcom/android/camera/ui/EquipStreetBgView;->q:[F
 
-    invoke-direct/range {v0 .. v7}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
+    invoke-direct/range {v1 .. v8}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    invoke-virtual {p2, v8}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-virtual {p1, v1}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    iget-object p2, p0, Lcom/android/camera/ui/EquipStreetBgView;->c:Landroid/graphics/Paint;
+    iget-object p1, p0, Lcom/android/camera/ui/EquipStreetBgView;->c:Landroid/graphics/Paint;
 
-    new-instance v8, Landroid/graphics/LinearGradient;
+    new-instance v1, Landroid/graphics/LinearGradient;
 
-    const v0, -0x66f8f8f9
+    const p2, -0x66f8f8f9
 
-    const v1, -0x66b2b2b3
+    const v0, -0x66b2b2b3
 
     const v2, -0x66f6f6f7
 
-    filled-new-array {v2, v1, v1, v0}, [I
+    filled-new-array {v2, v0, v0, p2}, [I
 
-    move-result-object v5
+    move-result-object v6
 
-    const/4 v0, 0x4
+    const/4 p2, 0x4
 
-    new-array v6, v0, [F
+    new-array v7, p2, [F
 
-    fill-array-data v6, :array_0
+    fill-array-data v7, :array_0
 
     const/4 v2, 0x0
 
-    const/4 v1, 0x0
+    invoke-direct/range {v1 .. v8}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    move-object v0, v8
-
-    invoke-direct/range {v0 .. v7}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
-
-    invoke-virtual {p2, v8}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-virtual {p1, v1}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     return-void
+
+    nop
 
     :array_0
     .array-data 4
@@ -560,11 +556,11 @@
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 19
+    .locals 17
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
@@ -574,13 +570,13 @@
 
     sub-float v4, v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
     int-to-float v6, v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
@@ -594,43 +590,47 @@
 
     invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
-    int-to-float v7, v1
+    int-to-float v13, v1
 
-    iget-object v8, v0, Lcom/android/camera/ui/EquipStreetBgView;->b:Landroid/graphics/Paint;
+    iget-object v14, v0, Lcom/android/camera/ui/EquipStreetBgView;->b:Landroid/graphics/Paint;
 
-    const/4 v4, 0x0
+    const/4 v10, 0x0
 
-    iget v6, v0, Lcom/android/camera/ui/EquipStreetBgView;->j:F
+    const/4 v11, 0x0
 
-    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    iget v12, v0, Lcom/android/camera/ui/EquipStreetBgView;->j:F
+
+    move-object/from16 v9, p1
+
+    invoke-virtual/range {v9 .. v14}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
     int-to-float v1, v1
 
-    sub-float v6, v1, v2
+    sub-float v12, v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
-    int-to-float v7, v1
+    int-to-float v13, v1
 
-    iget-object v8, v0, Lcom/android/camera/ui/EquipStreetBgView;->f:Landroid/graphics/Paint;
+    iget-object v14, v0, Lcom/android/camera/ui/EquipStreetBgView;->f:Landroid/graphics/Paint;
 
-    iget v4, v0, Lcom/android/camera/ui/EquipStreetBgView;->j:F
+    iget v10, v0, Lcom/android/camera/ui/EquipStreetBgView;->j:F
 
-    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v9 .. v14}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
@@ -644,9 +644,9 @@
 
     div-float v5, v3, v4
 
-    sub-float v7, v1, v5
+    sub-float v10, v1, v5
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
@@ -656,25 +656,21 @@
 
     div-float v5, v3, v4
 
-    sub-float v9, v1, v5
+    sub-float v12, v1, v5
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
-    int-to-float v10, v1
+    int-to-float v13, v1
 
-    iget-object v1, v0, Lcom/android/camera/ui/EquipStreetBgView;->e:Landroid/graphics/Paint;
+    iget-object v14, v0, Lcom/android/camera/ui/EquipStreetBgView;->e:Landroid/graphics/Paint;
 
-    const/4 v8, 0x0
+    invoke-virtual/range {v9 .. v14}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    move-object/from16 v6, p1
+    move-object v1, v14
 
-    move-object v11, v1
-
-    invoke-virtual/range {v6 .. v11}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v5
 
@@ -686,9 +682,9 @@
 
     div-float v6, v3, v4
 
-    sub-float v8, v5, v6
+    sub-float v10, v5, v6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v5
 
@@ -700,73 +696,67 @@
 
     div-float v2, v3, v4
 
-    sub-float v10, v5, v2
+    sub-float v12, v5, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v2
 
-    int-to-float v11, v2
+    int-to-float v13, v2
 
-    iget-object v12, v0, Lcom/android/camera/ui/EquipStreetBgView;->c:Landroid/graphics/Paint;
+    iget-object v14, v0, Lcom/android/camera/ui/EquipStreetBgView;->c:Landroid/graphics/Paint;
 
-    const/4 v9, 0x0
-
-    move-object/from16 v7, p1
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v9 .. v14}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     div-float v2, v3, v4
 
     iget v5, v0, Lcom/android/camera/ui/EquipStreetBgView;->j:F
 
-    add-float v7, v2, v5
+    add-float v10, v2, v5
 
     div-float v2, v3, v4
 
-    add-float v9, v2, v5
+    add-float v12, v2, v5
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v2
 
-    int-to-float v10, v2
+    int-to-float v13, v2
 
-    iget-object v11, v0, Lcom/android/camera/ui/EquipStreetBgView;->d:Landroid/graphics/Paint;
+    iget-object v14, v0, Lcom/android/camera/ui/EquipStreetBgView;->d:Landroid/graphics/Paint;
 
-    const/4 v8, 0x0
-
-    move-object/from16 v6, p1
-
-    invoke-virtual/range {v6 .. v11}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v9 .. v14}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     iget-object v2, v0, Lcom/android/camera/ui/EquipStreetBgView;->o:Landroid/graphics/Rect;
 
     iget v5, v2, Landroid/graphics/Rect;->left:I
 
-    int-to-float v7, v5
+    int-to-float v10, v5
 
     iget v5, v2, Landroid/graphics/Rect;->top:I
 
-    int-to-float v8, v5
+    int-to-float v11, v5
 
     iget v5, v2, Landroid/graphics/Rect;->right:I
 
-    int-to-float v9, v5
+    int-to-float v12, v5
 
     iget v2, v2, Landroid/graphics/Rect;->bottom:I
 
-    int-to-float v10, v2
+    int-to-float v13, v2
 
     const/high16 v2, 0x40400000    # 3.0f
 
-    mul-float v11, v3, v2
+    mul-float v14, v3, v2
 
-    mul-float v12, v3, v2
+    mul-float v15, v3, v2
 
-    iget-object v13, v0, Lcom/android/camera/ui/EquipStreetBgView;->g:Landroid/graphics/Paint;
+    iget-object v5, v0, Lcom/android/camera/ui/EquipStreetBgView;->g:Landroid/graphics/Paint;
 
-    invoke-virtual/range {v6 .. v13}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+    move-object/from16 v16, v5
+
+    invoke-virtual/range {v9 .. v16}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
 
@@ -774,9 +764,7 @@
 
     iget-object v6, v0, Lcom/android/camera/ui/EquipStreetBgView;->h:Landroid/graphics/Paint;
 
-    move-object/from16 v7, p1
-
-    invoke-virtual {v7, v5, v6}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    invoke-virtual {v9, v5, v6}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
     iget-object v5, v0, Lcom/android/camera/ui/EquipStreetBgView;->o:Landroid/graphics/Rect;
 
@@ -784,25 +772,25 @@
 
     int-to-float v6, v6
 
-    div-float v8, v3, v4
+    div-float v7, v3, v4
 
-    add-float v12, v8, v6
+    add-float v10, v7, v6
 
     iget v6, v5, Landroid/graphics/Rect;->top:I
 
     int-to-float v6, v6
 
-    div-float v8, v3, v4
+    div-float v7, v3, v4
 
-    add-float v13, v8, v6
+    add-float v11, v7, v6
 
     iget v6, v5, Landroid/graphics/Rect;->right:I
 
     int-to-float v6, v6
 
-    div-float v8, v3, v4
+    div-float v7, v3, v4
 
-    sub-float v14, v6, v8
+    sub-float v12, v6, v7
 
     iget v5, v5, Landroid/graphics/Rect;->bottom:I
 
@@ -810,57 +798,55 @@
 
     div-float v6, v3, v4
 
-    sub-float v15, v5, v6
+    sub-float v13, v5, v6
 
-    mul-float v16, v3, v2
+    mul-float v14, v3, v2
 
-    mul-float v17, v3, v2
+    mul-float v15, v3, v2
 
-    move-object/from16 v11, p1
+    move-object/from16 v16, v1
 
-    move-object/from16 v18, v1
-
-    invoke-virtual/range {v11 .. v18}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v9 .. v16}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
     iget-object v0, v0, Lcom/android/camera/ui/EquipStreetBgView;->n:Landroid/graphics/Rect;
 
-    iget v5, v0, Landroid/graphics/Rect;->left:I
+    iget v1, v0, Landroid/graphics/Rect;->left:I
 
-    int-to-float v5, v5
+    int-to-float v1, v1
 
-    div-float v6, v3, v4
+    div-float v5, v3, v4
 
-    add-float v12, v6, v5
+    add-float v10, v5, v1
 
-    iget v5, v0, Landroid/graphics/Rect;->top:I
+    iget v1, v0, Landroid/graphics/Rect;->top:I
 
-    int-to-float v5, v5
+    int-to-float v1, v1
 
-    div-float v6, v3, v4
+    div-float v5, v3, v4
 
-    add-float v13, v6, v5
+    add-float v11, v5, v1
 
-    iget v5, v0, Landroid/graphics/Rect;->right:I
+    iget v1, v0, Landroid/graphics/Rect;->right:I
 
-    int-to-float v5, v5
+    int-to-float v1, v1
 
-    div-float v6, v3, v4
+    div-float v5, v3, v4
 
-    sub-float v14, v5, v6
+    sub-float v12, v1, v5
 
     iget v0, v0, Landroid/graphics/Rect;->bottom:I
 
     int-to-float v0, v0
 
-    div-float v4, v3, v4
+    div-float v1, v3, v4
 
-    sub-float v15, v0, v4
+    sub-float v13, v0, v1
 
-    mul-float v16, v3, v2
+    mul-float v14, v3, v2
 
-    mul-float v17, v3, v2
+    mul-float v15, v3, v2
 
-    invoke-virtual/range {v11 .. v18}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v9 .. v16}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
     return-void
 .end method
@@ -1018,7 +1004,7 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/EquipStreetBgView;->t:[I
 
-    goto :goto_2
+    return-void
 
     :pswitch_5
     new-array p1, v0, [I
@@ -1033,7 +1019,7 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/EquipStreetBgView;->t:[I
 
-    goto :goto_2
+    return-void
 
     :pswitch_6
     new-array p1, v0, [I
@@ -1048,7 +1034,7 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/EquipStreetBgView;->t:[I
 
-    goto :goto_2
+    return-void
 
     :pswitch_7
     new-array p1, v0, [I
@@ -1063,7 +1049,7 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/EquipStreetBgView;->t:[I
 
-    goto :goto_2
+    return-void
 
     :pswitch_8
     new-array p1, v0, [I
@@ -1078,7 +1064,7 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/EquipStreetBgView;->t:[I
 
-    goto :goto_2
+    return-void
 
     :pswitch_9
     new-array p1, v0, [I
@@ -1093,7 +1079,7 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/EquipStreetBgView;->t:[I
 
-    goto :goto_2
+    return-void
 
     :pswitch_a
     new-array p1, v0, [I
@@ -1108,7 +1094,7 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/EquipStreetBgView;->t:[I
 
-    goto :goto_2
+    return-void
 
     :pswitch_b
     new-array p1, v0, [I
@@ -1123,7 +1109,6 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/EquipStreetBgView;->t:[I
 
-    :goto_2
     return-void
 
     :pswitch_data_0

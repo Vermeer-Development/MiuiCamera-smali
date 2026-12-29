@@ -24,7 +24,7 @@
 
 # direct methods
 .method public constructor <init>()V
-    .locals 4
+    .locals 5
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "DiscouragedPrivateApi",
@@ -46,12 +46,16 @@
 
     invoke-static {}, Landroidx/appcompat/widget/SearchView$PreQAutoCompleteTextViewReflector;->preApi29Check()V
 
+    const/4 v1, 0x0
+
     const/4 v2, 0x1
 
     :try_start_0
     const-string v3, "doBeforeTextChanged"
 
-    invoke-virtual {v0, v3, v1}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v4, v1, [Ljava/lang/Class;
+
+    invoke-virtual {v0, v3, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v3
 
@@ -64,6 +68,8 @@
     :catch_0
     :try_start_1
     const-string v3, "doAfterTextChanged"
+
+    new-array v1, v1, [Ljava/lang/Class;
 
     invoke-virtual {v0, v3, v1}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
@@ -125,6 +131,8 @@
     const/4 v0, 0x0
 
     :try_start_0
+    new-array v0, v0, [Ljava/lang/Object;
+
     invoke-virtual {p0, p1, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
@@ -146,6 +154,8 @@
     const/4 v0, 0x0
 
     :try_start_0
+    new-array v0, v0, [Ljava/lang/Object;
+
     invoke-virtual {p0, p1, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0

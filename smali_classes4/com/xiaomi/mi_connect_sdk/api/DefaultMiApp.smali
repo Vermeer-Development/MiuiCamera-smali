@@ -226,7 +226,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p1
@@ -243,7 +243,6 @@
 
     invoke-interface {p0, p1}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onServiceError(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -335,18 +334,17 @@
 
     invoke-interface {p0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->deviceInfoIDM()[B
 
-    move-result-object v1
+    move-result-object p0
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     move-exception p0
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_0
     return-object v1
 .end method
 
@@ -408,7 +406,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p1
@@ -425,7 +423,6 @@
 
     invoke-interface {p0, p1}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onServiceError(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -483,18 +480,17 @@
 
     invoke-interface {p0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->getIdHash()[B
 
-    move-result-object v1
+    move-result-object p0
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     move-exception p0
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_0
     return-object v1
 .end method
 
@@ -722,7 +718,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p1
@@ -739,7 +735,6 @@
 
     invoke-interface {p0, p1}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onServiceError(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -801,7 +796,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p1
@@ -818,7 +813,6 @@
 
     invoke-interface {p0, p1}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onServiceError(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -884,7 +878,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p1
@@ -901,7 +895,6 @@
 
     invoke-interface {p0, p1}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onServiceError(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -965,7 +958,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->serviceAvailable()Z
@@ -1045,10 +1038,12 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
 
@@ -1147,7 +1142,9 @@
     return-wide p0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     const-string p1, ""
 
@@ -1169,10 +1166,10 @@
 
     if-eqz v2, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->serviceAvailable()Z
+    invoke-virtual {v0}, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->serviceAvailable()Z
 
     move-result v2
 
@@ -1190,12 +1187,12 @@
 
     invoke-interface {v1, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->bindService()V
+    invoke-virtual {v0}, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->bindService()V
 
     return-void
 
     :cond_1
-    invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->isVersionSatisfied()Z
+    invoke-virtual {v0}, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->isVersionSatisfied()Z
 
     move-result v2
 
@@ -1243,48 +1240,48 @@
 
     iget v5, v0, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp;->mAppId:I
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getCommData()[B
+    invoke-virtual {v1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getCommData()[B
 
     move-result-object v6
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getDiscType()I
+    invoke-virtual {v1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getDiscType()I
 
     move-result v7
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getAppCommType()I
+    invoke-virtual {v1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getAppCommType()I
 
     move-result v8
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getAppCommDataType()I
+    invoke-virtual {v1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getAppCommDataType()I
 
     move-result v9
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getDiscAppIds()[I
+    invoke-virtual {v1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getDiscAppIds()[I
 
     move-result-object v10
 
     invoke-interface/range {v4 .. v10}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startDiscoveryV2(I[BIII[I)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object v11, v0, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->mService:Lcom/xiaomi/mi_connect_service/IMiConnect;
 
     iget v12, v0, Lcom/xiaomi/mi_connect_sdk/api/DefaultMiApp;->mAppId:I
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getCommData()[B
+    invoke-virtual {v1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getCommData()[B
 
     move-result-object v13
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getDiscType()I
+    invoke-virtual {v1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getDiscType()I
 
     move-result v14
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getAppCommType()I
+    invoke-virtual {v1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getAppCommType()I
 
     move-result v15
 
-    invoke-virtual/range {p1 .. p1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getAppCommDataType()I
+    invoke-virtual {v1}, Lcom/xiaomi/mi_connect_sdk/api/AppConfig;->getAppCommDataType()I
 
     move-result v16
 
@@ -1292,7 +1289,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     iget-object v0, v0, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->mMiAppCallback:Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;
@@ -1391,7 +1388,7 @@
 
     invoke-interface {p0, v0}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onServiceError(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->mMiAppCallback:Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;
@@ -1406,7 +1403,6 @@
 
     invoke-interface {v0, p0, v1}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onAdvertingResult(II)V
 
-    :goto_0
     return-void
 
     :cond_1
@@ -1438,7 +1434,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
     iget-object p0, p0, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->mMiAppCallback:Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;
@@ -1451,7 +1447,6 @@
 
     invoke-interface {p0, v0}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onServiceError(I)V
 
-    :goto_1
     return-void
 .end method
 
@@ -1509,7 +1504,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -1518,7 +1513,6 @@
 
     invoke-static {v1, p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -1551,7 +1545,7 @@
 
     invoke-interface {p0, v0}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onServiceError(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/xiaomi/mi_connect_sdk/api/BinderBase;->mMiAppCallback:Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;
@@ -1566,7 +1560,6 @@
 
     invoke-interface {v0, p0, v1}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onDiscoveryResult(II)V
 
-    :goto_0
     return-void
 
     :cond_1
@@ -1598,7 +1591,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception v0
@@ -1615,7 +1608,6 @@
 
     invoke-interface {p0, v0}, Lcom/xiaomi/mi_connect_sdk/api/MiAppCallback;->onServiceError(I)V
 
-    :goto_1
     return-void
 .end method
 
@@ -1713,10 +1705,12 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return p0
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
@@ -1740,6 +1734,5 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method

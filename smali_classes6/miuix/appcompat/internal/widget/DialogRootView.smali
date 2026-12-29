@@ -223,95 +223,97 @@
 .end method
 
 .method public final onLayout(ZIIII)V
-    .locals 16
-
-    move-object/from16 v9, p0
+    .locals 9
 
     invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
 
-    iget-boolean v0, v9, Lmiuix/appcompat/internal/widget/DialogRootView;->a:Z
+    iget-boolean p1, p0, Lmiuix/appcompat/internal/widget/DialogRootView;->a:Z
 
-    if-eqz v0, :cond_2
+    if-eqz p1, :cond_2
 
-    const/4 v0, 0x0
+    const/4 p1, 0x0
 
-    iput-boolean v0, v9, Lmiuix/appcompat/internal/widget/DialogRootView;->b:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/widget/DialogRootView;->b:Z
 
-    iput-boolean v0, v9, Lmiuix/appcompat/internal/widget/DialogRootView;->a:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/widget/DialogRootView;->a:Z
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+    invoke-static {v0}, Lmiuix/autodensity/g;->c(Landroid/content/Context;)Lmiuix/autodensity/a;
+
+    move-result-object v6
+
+    if-eqz v6, :cond_0
+
+    iget-object v0, v6, Lmiuix/autodensity/a;->a:Landroid/content/res/Configuration;
+
+    invoke-virtual {v0, p1}, Landroid/content/res/Configuration;->setTo(Landroid/content/res/Configuration;)V
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v1
-
-    invoke-static {v1}, Lmiuix/autodensity/g;->c(Landroid/content/Context;)Lmiuix/autodensity/a;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_0
-
-    iget-object v1, v2, Lmiuix/autodensity/a;->a:Landroid/content/res/Configuration;
-
-    invoke-virtual {v1, v0}, Landroid/content/res/Configuration;->setTo(Landroid/content/res/Configuration;)V
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v1
-
-    invoke-static {v1, v0}, Lmiuix/autodensity/AutoDensityConfig;->updateDensityOverrideConfiguration(Landroid/content/Context;Landroid/content/res/Configuration;)Landroid/content/res/Configuration;
+    invoke-static {v0, p1}, Lmiuix/autodensity/AutoDensityConfig;->updateDensityOverrideConfiguration(Landroid/content/Context;Landroid/content/res/Configuration;)Landroid/content/res/Configuration;
 
     :cond_0
-    iget v3, v0, Landroid/content/res/Configuration;->screenWidthDp:I
+    iget v7, p1, Landroid/content/res/Configuration;->screenWidthDp:I
 
-    iget v4, v0, Landroid/content/res/Configuration;->screenHeightDp:I
+    iget p1, p1, Landroid/content/res/Configuration;->screenHeightDp:I
 
-    iget-object v10, v9, Lmiuix/appcompat/internal/widget/DialogRootView;->c:Lmiuix/appcompat/internal/widget/DialogRootView$c;
+    iget-object v0, p0, Lmiuix/appcompat/internal/widget/DialogRootView;->c:Lmiuix/appcompat/internal/widget/DialogRootView$c;
 
-    if-eqz v10, :cond_1
+    if-eqz v0, :cond_1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v0}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
 
-    move-result-object v11
+    move-result-object v1
 
-    move/from16 v12, p2
+    move v2, p2
 
-    move/from16 v13, p3
+    move v3, p3
 
-    move/from16 v14, p4
+    move v4, p4
 
-    move/from16 v15, p5
+    move v5, p5
 
-    invoke-interface/range {v10 .. v15}, Lmiuix/appcompat/internal/widget/DialogRootView$c;->onConfigurationChanged(Landroid/content/res/Configuration;IIII)V
+    invoke-interface/range {v0 .. v5}, Lmiuix/appcompat/internal/widget/DialogRootView$c;->onConfigurationChanged(Landroid/content/res/Configuration;IIII)V
 
     :cond_1
-    new-instance v10, Lmiuix/appcompat/internal/widget/DialogRootView$b;
+    new-instance v0, Lmiuix/appcompat/internal/widget/DialogRootView$b;
 
-    move-object v0, v10
+    move-object v1, p0
 
-    move-object/from16 v1, p0
+    move v4, p1
 
-    move/from16 v5, p2
+    move v5, p2
 
-    move/from16 v6, p3
+    move v8, p5
 
-    move/from16 v7, p4
+    move-object v2, v6
 
-    move/from16 v8, p5
+    move v3, v7
+
+    move v6, p3
+
+    move v7, p4
 
     invoke-direct/range {v0 .. v8}, Lmiuix/appcompat/internal/widget/DialogRootView$b;-><init>(Lmiuix/appcompat/internal/widget/DialogRootView;Lmiuix/autodensity/a;IIIIII)V
 
-    invoke-virtual {v9, v10}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {p0, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     :cond_2
     return-void

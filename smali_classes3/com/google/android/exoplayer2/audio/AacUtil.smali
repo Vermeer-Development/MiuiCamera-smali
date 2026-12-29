@@ -198,7 +198,7 @@
 
     const-string v2, ", "
 
-    invoke-static {p0, p1, v1, v2}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -268,7 +268,9 @@
 
     move-result p0
 
-    add-int/lit8 v0, p0, 0x20
+    add-int/lit8 p0, p0, 0x20
+
+    return p0
 
     :cond_0
     return v0
@@ -298,7 +300,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/16 p0, 0xd
@@ -309,7 +311,6 @@
 
     aget p0, p0, v0
 
-    :goto_0
     return p0
 
     :cond_1
@@ -351,7 +352,7 @@
     const-string v4, "mp4a.40."
 
     .line 6
-    invoke-static {v0, v4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v4
 

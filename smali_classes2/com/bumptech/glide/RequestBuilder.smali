@@ -326,7 +326,7 @@
 .end method
 
 .method private buildRequestRecursive(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILcom/bumptech/glide/request/BaseRequestOptions;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
-    .locals 14
+    .locals 2
     .param p3    # Lcom/bumptech/glide/request/RequestListener;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -356,137 +356,95 @@
         }
     .end annotation
 
-    move-object v11, p0
-
-    iget-object v0, v11, Lcom/bumptech/glide/RequestBuilder;->errorBuilder:Lcom/bumptech/glide/RequestBuilder;
+    iget-object v0, p0, Lcom/bumptech/glide/RequestBuilder;->errorBuilder:Lcom/bumptech/glide/RequestBuilder;
 
     if-eqz v0, :cond_0
 
     new-instance v0, Lcom/bumptech/glide/request/ErrorRequestCoordinator;
 
-    move-object v12, p1
+    invoke-direct {v0, p1, p4}, Lcom/bumptech/glide/request/ErrorRequestCoordinator;-><init>(Ljava/lang/Object;Lcom/bumptech/glide/request/RequestCoordinator;)V
 
-    move-object/from16 v1, p4
-
-    invoke-direct {v0, p1, v1}, Lcom/bumptech/glide/request/ErrorRequestCoordinator;-><init>(Ljava/lang/Object;Lcom/bumptech/glide/request/RequestCoordinator;)V
-
-    move-object v4, v0
-
-    move-object v13, v4
+    move-object p4, v0
 
     goto :goto_0
 
     :cond_0
-    move-object v12, p1
-
-    move-object/from16 v1, p4
-
     const/4 v0, 0x0
 
-    move-object v13, v0
-
-    move-object v4, v1
-
     :goto_0
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move-object/from16 v2, p2
-
-    move-object/from16 v3, p3
-
-    move-object/from16 v5, p5
-
-    move-object/from16 v6, p6
-
-    move/from16 v7, p7
-
-    move/from16 v8, p8
-
-    move-object/from16 v9, p9
-
-    move-object/from16 v10, p10
-
-    invoke-direct/range {v0 .. v10}, Lcom/bumptech/glide/RequestBuilder;->buildThumbnailRequestRecursive(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILcom/bumptech/glide/request/BaseRequestOptions;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
-
-    move-result-object v0
-
-    if-nez v13, :cond_1
-
-    return-object v0
-
-    :cond_1
-    iget-object v1, v11, Lcom/bumptech/glide/RequestBuilder;->errorBuilder:Lcom/bumptech/glide/RequestBuilder;
-
-    invoke-virtual {v1}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideWidth()I
-
-    move-result v1
-
-    iget-object v2, v11, Lcom/bumptech/glide/RequestBuilder;->errorBuilder:Lcom/bumptech/glide/RequestBuilder;
-
-    invoke-virtual {v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideHeight()I
-
-    move-result v2
-
-    invoke-static/range {p7 .. p8}, Lcom/bumptech/glide/util/Util;->isValidDimensions(II)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_2
-
-    iget-object v3, v11, Lcom/bumptech/glide/RequestBuilder;->errorBuilder:Lcom/bumptech/glide/RequestBuilder;
-
-    invoke-virtual {v3}, Lcom/bumptech/glide/request/BaseRequestOptions;->isValidOverride()Z
-
-    move-result v3
-
-    if-nez v3, :cond_2
-
-    invoke-virtual/range {p9 .. p9}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideWidth()I
-
-    move-result v1
-
-    invoke-virtual/range {p9 .. p9}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideHeight()I
-
-    move-result v2
-
-    :cond_2
-    move v8, v1
-
-    move v9, v2
-
-    iget-object v1, v11, Lcom/bumptech/glide/RequestBuilder;->errorBuilder:Lcom/bumptech/glide/RequestBuilder;
-
-    iget-object v6, v1, Lcom/bumptech/glide/RequestBuilder;->transitionOptions:Lcom/bumptech/glide/TransitionOptions;
-
-    invoke-virtual {v1}, Lcom/bumptech/glide/request/BaseRequestOptions;->getPriority()Lcom/bumptech/glide/Priority;
-
-    move-result-object v7
-
-    iget-object v10, v11, Lcom/bumptech/glide/RequestBuilder;->errorBuilder:Lcom/bumptech/glide/RequestBuilder;
-
-    move-object v2, p1
-
-    move-object/from16 v3, p2
-
-    move-object/from16 v4, p3
-
-    move-object v5, v13
-
-    move-object/from16 v11, p10
-
-    invoke-direct/range {v1 .. v11}, Lcom/bumptech/glide/RequestBuilder;->buildRequestRecursive(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILcom/bumptech/glide/request/BaseRequestOptions;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
+    invoke-direct/range {p0 .. p10}, Lcom/bumptech/glide/RequestBuilder;->buildThumbnailRequestRecursive(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILcom/bumptech/glide/request/BaseRequestOptions;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
 
     move-result-object v1
 
-    invoke-virtual {v13, v0, v1}, Lcom/bumptech/glide/request/ErrorRequestCoordinator;->setRequests(Lcom/bumptech/glide/request/Request;Lcom/bumptech/glide/request/Request;)V
+    if-nez v0, :cond_1
 
-    return-object v13
+    return-object v1
+
+    :cond_1
+    iget-object p4, p0, Lcom/bumptech/glide/RequestBuilder;->errorBuilder:Lcom/bumptech/glide/RequestBuilder;
+
+    invoke-virtual {p4}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideWidth()I
+
+    move-result p4
+
+    iget-object p5, p0, Lcom/bumptech/glide/RequestBuilder;->errorBuilder:Lcom/bumptech/glide/RequestBuilder;
+
+    invoke-virtual {p5}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideHeight()I
+
+    move-result p5
+
+    invoke-static {p7, p8}, Lcom/bumptech/glide/util/Util;->isValidDimensions(II)Z
+
+    move-result p6
+
+    if-eqz p6, :cond_2
+
+    iget-object p6, p0, Lcom/bumptech/glide/RequestBuilder;->errorBuilder:Lcom/bumptech/glide/RequestBuilder;
+
+    invoke-virtual {p6}, Lcom/bumptech/glide/request/BaseRequestOptions;->isValidOverride()Z
+
+    move-result p6
+
+    if-nez p6, :cond_2
+
+    invoke-virtual {p9}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideWidth()I
+
+    move-result p4
+
+    invoke-virtual {p9}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideHeight()I
+
+    move-result p5
+
+    :cond_2
+    move p7, p4
+
+    move p8, p5
+
+    move-object p4, p0
+
+    iget-object p0, p4, Lcom/bumptech/glide/RequestBuilder;->errorBuilder:Lcom/bumptech/glide/RequestBuilder;
+
+    iget-object p5, p0, Lcom/bumptech/glide/RequestBuilder;->transitionOptions:Lcom/bumptech/glide/TransitionOptions;
+
+    invoke-virtual {p0}, Lcom/bumptech/glide/request/BaseRequestOptions;->getPriority()Lcom/bumptech/glide/Priority;
+
+    move-result-object p6
+
+    iget-object p9, p4, Lcom/bumptech/glide/RequestBuilder;->errorBuilder:Lcom/bumptech/glide/RequestBuilder;
+
+    move-object p4, v0
+
+    invoke-direct/range {p0 .. p10}, Lcom/bumptech/glide/RequestBuilder;->buildRequestRecursive(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILcom/bumptech/glide/request/BaseRequestOptions;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
+
+    move-result-object p0
+
+    invoke-virtual {p4, v1, p0}, Lcom/bumptech/glide/request/ErrorRequestCoordinator;->setRequests(Lcom/bumptech/glide/request/Request;Lcom/bumptech/glide/request/Request;)V
+
+    return-object p4
 .end method
 
 .method private buildThumbnailRequestRecursive(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILcom/bumptech/glide/request/BaseRequestOptions;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
-    .locals 18
+    .locals 16
     .param p4    # Lcom/bumptech/glide/request/RequestCoordinator;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -512,165 +470,161 @@
         }
     .end annotation
 
-    move-object/from16 v11, p0
+    move-object/from16 v0, p0
 
-    move-object/from16 v12, p1
+    move-object/from16 v1, p1
 
     move-object/from16 v5, p4
 
-    move-object/from16 v13, p6
+    move-object/from16 v7, p6
 
-    iget-object v0, v11, Lcom/bumptech/glide/RequestBuilder;->thumbnailBuilder:Lcom/bumptech/glide/RequestBuilder;
+    iget-object v2, v0, Lcom/bumptech/glide/RequestBuilder;->thumbnailBuilder:Lcom/bumptech/glide/RequestBuilder;
 
-    if-eqz v0, :cond_4
+    if-eqz v2, :cond_4
 
-    iget-boolean v1, v11, Lcom/bumptech/glide/RequestBuilder;->isThumbnailBuilt:Z
+    iget-boolean v3, v0, Lcom/bumptech/glide/RequestBuilder;->isThumbnailBuilt:Z
 
-    if-nez v1, :cond_3
+    if-nez v3, :cond_3
 
-    iget-object v1, v0, Lcom/bumptech/glide/RequestBuilder;->transitionOptions:Lcom/bumptech/glide/TransitionOptions;
+    iget-object v3, v2, Lcom/bumptech/glide/RequestBuilder;->transitionOptions:Lcom/bumptech/glide/TransitionOptions;
 
-    iget-boolean v2, v0, Lcom/bumptech/glide/RequestBuilder;->isDefaultTransitionOptionsSet:Z
+    iget-boolean v4, v2, Lcom/bumptech/glide/RequestBuilder;->isDefaultTransitionOptionsSet:Z
 
-    if-eqz v2, :cond_0
+    if-eqz v4, :cond_0
 
-    move-object/from16 v14, p5
+    move-object/from16 v11, p5
 
     goto :goto_0
 
     :cond_0
-    move-object v14, v1
+    move-object v11, v3
 
     :goto_0
-    invoke-virtual {v0}, Lcom/bumptech/glide/request/BaseRequestOptions;->isPrioritySet()Z
+    invoke-virtual {v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->isPrioritySet()Z
 
-    move-result v0
+    move-result v2
 
-    if-eqz v0, :cond_1
+    if-eqz v2, :cond_1
 
-    iget-object v0, v11, Lcom/bumptech/glide/RequestBuilder;->thumbnailBuilder:Lcom/bumptech/glide/RequestBuilder;
+    iget-object v2, v0, Lcom/bumptech/glide/RequestBuilder;->thumbnailBuilder:Lcom/bumptech/glide/RequestBuilder;
 
-    invoke-virtual {v0}, Lcom/bumptech/glide/request/BaseRequestOptions;->getPriority()Lcom/bumptech/glide/Priority;
+    invoke-virtual {v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->getPriority()Lcom/bumptech/glide/Priority;
 
-    move-result-object v0
+    move-result-object v2
 
     :goto_1
-    move-object v15, v0
+    move-object v12, v2
 
     goto :goto_2
 
     :cond_1
-    invoke-direct {v11, v13}, Lcom/bumptech/glide/RequestBuilder;->getThumbnailPriority(Lcom/bumptech/glide/Priority;)Lcom/bumptech/glide/Priority;
+    invoke-direct {v0, v7}, Lcom/bumptech/glide/RequestBuilder;->getThumbnailPriority(Lcom/bumptech/glide/Priority;)Lcom/bumptech/glide/Priority;
 
-    move-result-object v0
+    move-result-object v2
 
     goto :goto_1
 
     :goto_2
-    iget-object v0, v11, Lcom/bumptech/glide/RequestBuilder;->thumbnailBuilder:Lcom/bumptech/glide/RequestBuilder;
+    iget-object v2, v0, Lcom/bumptech/glide/RequestBuilder;->thumbnailBuilder:Lcom/bumptech/glide/RequestBuilder;
 
-    invoke-virtual {v0}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideWidth()I
+    invoke-virtual {v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideWidth()I
 
-    move-result v0
+    move-result v2
 
-    iget-object v1, v11, Lcom/bumptech/glide/RequestBuilder;->thumbnailBuilder:Lcom/bumptech/glide/RequestBuilder;
+    iget-object v3, v0, Lcom/bumptech/glide/RequestBuilder;->thumbnailBuilder:Lcom/bumptech/glide/RequestBuilder;
 
-    invoke-virtual {v1}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideHeight()I
+    invoke-virtual {v3}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideHeight()I
 
-    move-result v1
+    move-result v3
 
     invoke-static/range {p7 .. p8}, Lcom/bumptech/glide/util/Util;->isValidDimensions(II)Z
 
-    move-result v2
+    move-result v4
 
-    if-eqz v2, :cond_2
+    if-eqz v4, :cond_2
 
-    iget-object v2, v11, Lcom/bumptech/glide/RequestBuilder;->thumbnailBuilder:Lcom/bumptech/glide/RequestBuilder;
+    iget-object v4, v0, Lcom/bumptech/glide/RequestBuilder;->thumbnailBuilder:Lcom/bumptech/glide/RequestBuilder;
 
-    invoke-virtual {v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->isValidOverride()Z
+    invoke-virtual {v4}, Lcom/bumptech/glide/request/BaseRequestOptions;->isValidOverride()Z
 
-    move-result v2
+    move-result v4
 
-    if-nez v2, :cond_2
+    if-nez v4, :cond_2
 
     invoke-virtual/range {p9 .. p9}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideWidth()I
 
-    move-result v0
+    move-result v2
 
     invoke-virtual/range {p9 .. p9}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOverrideHeight()I
 
-    move-result v1
+    move-result v3
 
     :cond_2
-    move/from16 v16, v0
+    move v13, v2
 
-    move/from16 v17, v1
+    move v14, v3
 
-    new-instance v10, Lcom/bumptech/glide/request/ThumbnailRequestCoordinator;
+    new-instance v4, Lcom/bumptech/glide/request/ThumbnailRequestCoordinator;
 
-    invoke-direct {v10, v12, v5}, Lcom/bumptech/glide/request/ThumbnailRequestCoordinator;-><init>(Ljava/lang/Object;Lcom/bumptech/glide/request/RequestCoordinator;)V
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
+    invoke-direct {v4, v1, v5}, Lcom/bumptech/glide/request/ThumbnailRequestCoordinator;-><init>(Ljava/lang/Object;Lcom/bumptech/glide/request/RequestCoordinator;)V
 
     move-object/from16 v2, p2
 
     move-object/from16 v3, p3
 
-    move-object/from16 v4, p9
-
-    move-object v5, v10
-
     move-object/from16 v6, p5
-
-    move-object/from16 v7, p6
 
     move/from16 v8, p7
 
     move/from16 v9, p8
 
-    move-object v13, v10
-
     move-object/from16 v10, p10
+
+    move-object v5, v4
+
+    move-object/from16 v4, p9
 
     invoke-direct/range {v0 .. v10}, Lcom/bumptech/glide/RequestBuilder;->obtainRequest(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/BaseRequestOptions;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILjava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
 
-    move-result-object v10
+    move-result-object v15
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
-    iput-boolean v0, v11, Lcom/bumptech/glide/RequestBuilder;->isThumbnailBuilt:Z
+    iput-boolean v1, v0, Lcom/bumptech/glide/RequestBuilder;->isThumbnailBuilt:Z
 
-    iget-object v9, v11, Lcom/bumptech/glide/RequestBuilder;->thumbnailBuilder:Lcom/bumptech/glide/RequestBuilder;
+    move-object v1, v0
 
-    move-object v0, v9
+    iget-object v0, v1, Lcom/bumptech/glide/RequestBuilder;->thumbnailBuilder:Lcom/bumptech/glide/RequestBuilder;
 
-    move-object v4, v13
+    move-object v9, v0
 
-    move-object v5, v14
+    move-object v4, v5
 
-    move-object v6, v15
+    move-object v5, v11
 
-    move/from16 v7, v16
+    move-object v6, v12
 
-    move/from16 v8, v17
+    move v7, v13
 
-    move-object v12, v10
+    move v8, v14
 
-    move-object/from16 v10, p10
+    move-object v11, v1
+
+    move-object/from16 v1, p1
 
     invoke-direct/range {v0 .. v10}, Lcom/bumptech/glide/RequestBuilder;->buildRequestRecursive(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILcom/bumptech/glide/request/BaseRequestOptions;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
 
     move-result-object v0
 
+    move-object v5, v4
+
     const/4 v1, 0x0
 
     iput-boolean v1, v11, Lcom/bumptech/glide/RequestBuilder;->isThumbnailBuilt:Z
 
-    invoke-virtual {v13, v12, v0}, Lcom/bumptech/glide/request/ThumbnailRequestCoordinator;->setRequests(Lcom/bumptech/glide/request/Request;Lcom/bumptech/glide/request/Request;)V
+    invoke-virtual {v5, v15, v0}, Lcom/bumptech/glide/request/ThumbnailRequestCoordinator;->setRequests(Lcom/bumptech/glide/request/Request;Lcom/bumptech/glide/request/Request;)V
 
-    return-object v13
+    return-object v5
 
     :cond_3
     new-instance v0, Ljava/lang/IllegalStateException;
@@ -682,25 +636,19 @@
     throw v0
 
     :cond_4
+    move-object v11, v0
+
     iget-object v0, v11, Lcom/bumptech/glide/RequestBuilder;->thumbSizeMultiplier:Ljava/lang/Float;
 
     if-eqz v0, :cond_5
 
-    new-instance v14, Lcom/bumptech/glide/request/ThumbnailRequestCoordinator;
+    new-instance v0, Lcom/bumptech/glide/request/ThumbnailRequestCoordinator;
 
-    invoke-direct {v14, v12, v5}, Lcom/bumptech/glide/request/ThumbnailRequestCoordinator;-><init>(Ljava/lang/Object;Lcom/bumptech/glide/request/RequestCoordinator;)V
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
+    invoke-direct {v0, v1, v5}, Lcom/bumptech/glide/request/ThumbnailRequestCoordinator;-><init>(Ljava/lang/Object;Lcom/bumptech/glide/request/RequestCoordinator;)V
 
     move-object/from16 v2, p2
 
     move-object/from16 v3, p3
-
-    move-object/from16 v4, p9
-
-    move-object v5, v14
 
     move-object/from16 v6, p5
 
@@ -710,54 +658,52 @@
 
     move/from16 v9, p8
 
+    move-object/from16 v4, p9
+
     move-object/from16 v10, p10
+
+    move-object v5, v0
+
+    move-object v0, v11
 
     invoke-direct/range {v0 .. v10}, Lcom/bumptech/glide/RequestBuilder;->obtainRequest(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/BaseRequestOptions;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILjava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
 
-    move-result-object v15
+    move-result-object v11
 
     invoke-virtual/range {p9 .. p9}, Lcom/bumptech/glide/request/BaseRequestOptions;->clone()Lcom/bumptech/glide/request/BaseRequestOptions;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget-object v1, v11, Lcom/bumptech/glide/RequestBuilder;->thumbSizeMultiplier:Ljava/lang/Float;
+    iget-object v2, v0, Lcom/bumptech/glide/RequestBuilder;->thumbSizeMultiplier:Ljava/lang/Float;
 
-    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
+    invoke-virtual {v2}, Ljava/lang/Float;->floatValue()F
 
-    move-result v1
+    move-result v2
 
-    invoke-virtual {v0, v1}, Lcom/bumptech/glide/request/BaseRequestOptions;->sizeMultiplier(F)Lcom/bumptech/glide/request/BaseRequestOptions;
+    invoke-virtual {v1, v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->sizeMultiplier(F)Lcom/bumptech/glide/request/BaseRequestOptions;
 
     move-result-object v4
 
-    invoke-direct {v11, v13}, Lcom/bumptech/glide/RequestBuilder;->getThumbnailPriority(Lcom/bumptech/glide/Priority;)Lcom/bumptech/glide/Priority;
+    invoke-direct {v0, v7}, Lcom/bumptech/glide/RequestBuilder;->getThumbnailPriority(Lcom/bumptech/glide/Priority;)Lcom/bumptech/glide/Priority;
 
     move-result-object v7
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    invoke-direct/range {v0 .. v10}, Lcom/bumptech/glide/RequestBuilder;->obtainRequest(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/BaseRequestOptions;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILjava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
-
-    move-result-object v0
-
-    invoke-virtual {v14, v15, v0}, Lcom/bumptech/glide/request/ThumbnailRequestCoordinator;->setRequests(Lcom/bumptech/glide/request/Request;Lcom/bumptech/glide/request/Request;)V
-
-    return-object v14
-
-    :cond_5
-    move-object/from16 v0, p0
 
     move-object/from16 v1, p1
 
     move-object/from16 v2, p2
 
+    invoke-direct/range {v0 .. v10}, Lcom/bumptech/glide/RequestBuilder;->obtainRequest(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/BaseRequestOptions;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILjava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
+
+    move-result-object v0
+
+    invoke-virtual {v5, v11, v0}, Lcom/bumptech/glide/request/ThumbnailRequestCoordinator;->setRequests(Lcom/bumptech/glide/request/Request;Lcom/bumptech/glide/request/Request;)V
+
+    return-object v5
+
+    :cond_5
+    move-object/from16 v2, p2
+
     move-object/from16 v3, p3
-
-    move-object/from16 v4, p9
-
-    move-object/from16 v5, p4
 
     move-object/from16 v6, p5
 
@@ -767,7 +713,11 @@
 
     move/from16 v9, p8
 
+    move-object/from16 v4, p9
+
     move-object/from16 v10, p10
+
+    move-object v0, v11
 
     invoke-direct/range {v0 .. v10}, Lcom/bumptech/glide/RequestBuilder;->obtainRequest(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/BaseRequestOptions;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILjava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
 
@@ -1022,12 +972,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1060,7 +1009,7 @@
 .end method
 
 .method private obtainRequest(Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Lcom/bumptech/glide/request/BaseRequestOptions;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/TransitionOptions;Lcom/bumptech/glide/Priority;IILjava/util/concurrent/Executor;)Lcom/bumptech/glide/request/Request;
-    .locals 16
+    .locals 17
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1088,43 +1037,39 @@
 
     iget-object v2, v0, Lcom/bumptech/glide/RequestBuilder;->glideContext:Lcom/bumptech/glide/GlideContext;
 
-    iget-object v3, v0, Lcom/bumptech/glide/RequestBuilder;->model:Ljava/lang/Object;
+    iget-object v4, v0, Lcom/bumptech/glide/RequestBuilder;->model:Ljava/lang/Object;
 
-    iget-object v4, v0, Lcom/bumptech/glide/RequestBuilder;->transcodeClass:Ljava/lang/Class;
+    iget-object v5, v0, Lcom/bumptech/glide/RequestBuilder;->transcodeClass:Ljava/lang/Class;
 
-    iget-object v11, v0, Lcom/bumptech/glide/RequestBuilder;->requestListeners:Ljava/util/List;
+    iget-object v12, v0, Lcom/bumptech/glide/RequestBuilder;->requestListeners:Ljava/util/List;
 
     invoke-virtual {v2}, Lcom/bumptech/glide/GlideContext;->getEngine()Lcom/bumptech/glide/load/engine/Engine;
 
-    move-result-object v13
+    move-result-object v14
 
     invoke-virtual/range {p6 .. p6}, Lcom/bumptech/glide/TransitionOptions;->getTransitionFactory()Lcom/bumptech/glide/request/transition/TransitionFactory;
 
-    move-result-object v14
+    move-result-object v15
 
-    move-object v0, v1
+    move-object/from16 v3, p1
 
-    move-object v1, v2
+    move-object/from16 v10, p2
 
-    move-object/from16 v2, p1
+    move-object/from16 v11, p3
 
-    move-object/from16 v5, p4
+    move-object/from16 v6, p4
 
-    move/from16 v6, p8
+    move-object/from16 v13, p5
 
-    move/from16 v7, p9
+    move-object/from16 v9, p7
 
-    move-object/from16 v8, p7
+    move/from16 v7, p8
 
-    move-object/from16 v9, p2
+    move/from16 v8, p9
 
-    move-object/from16 v10, p3
+    move-object/from16 v16, p10
 
-    move-object/from16 v12, p5
-
-    move-object/from16 v15, p10
-
-    invoke-static/range {v0 .. v15}, Lcom/bumptech/glide/request/SingleRequest;->obtain(Landroid/content/Context;Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Lcom/bumptech/glide/request/BaseRequestOptions;IILcom/bumptech/glide/Priority;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Ljava/util/List;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/load/engine/Engine;Lcom/bumptech/glide/request/transition/TransitionFactory;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/request/SingleRequest;
+    invoke-static/range {v1 .. v16}, Lcom/bumptech/glide/request/SingleRequest;->obtain(Landroid/content/Context;Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Lcom/bumptech/glide/request/BaseRequestOptions;IILcom/bumptech/glide/Priority;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Ljava/util/List;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/load/engine/Engine;Lcom/bumptech/glide/request/transition/TransitionFactory;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/request/SingleRequest;
 
     move-result-object v0
 
@@ -2366,7 +2311,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string/jumbo p1, "sizeMultiplier must be between 0 and 1"
+    const-string p1, "sizeMultiplier must be between 0 and 1"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 

@@ -1,126 +1,291 @@
-.class public final Lh7/a;
-.super Ljava/lang/Object;
+.class public Lh7/a;
+.super Lh7/q;
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:LT6/c$a;
-
-.field public final b:Lb7/j;
-
-.field public c:LT6/n;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "LT6/n<",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public d:Lj7/t;
-
-
-# direct methods
-.method public constructor <init>(LT6/c$a;Lb7/j;LT6/n;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p2, p0, Lh7/a;->b:Lb7/j;
-
-    iput-object p1, p0, Lh7/a;->a:LT6/c$a;
-
-    iput-object p3, p0, Lh7/a;->c:LT6/n;
-
-    instance-of p1, p3, Lj7/t;
-
-    if-eqz p1, :cond_0
-
-    check-cast p3, Lj7/t;
-
-    iput-object p3, p0, Lh7/a;->d:Lj7/t;
-
-    :cond_0
-    return-void
-.end method
-
-
 # virtual methods
-.method public final a(Ljava/lang/Object;LJ6/f;LT6/C;)V
-    .locals 2
+.method public b(LL6/i;LV6/g;)Ljava/lang/Object;
+    .locals 0
     .annotation system Ldalvik/annotation/Throws;
         value = {
-            Ljava/lang/Exception;
+            Ljava/io/IOException;
         }
     .end annotation
 
-    iget-object v0, p0, Lh7/a;->b:Lb7/j;
-
-    invoke-virtual {v0, p1}, Lb7/j;->k(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    if-nez p1, :cond_0
-
-    return-void
-
-    :cond_0
-    instance-of v1, p1, Ljava/util/Map;
-
-    if-eqz v1, :cond_2
-
-    iget-object v0, p0, Lh7/a;->d:Lj7/t;
-
-    if-eqz v0, :cond_1
-
-    check-cast p1, Ljava/util/Map;
-
-    invoke-virtual {v0, p1, p2, p3}, Lj7/t;->s(Ljava/util/Map;LJ6/f;LT6/C;)V
-
-    return-void
-
-    :cond_1
-    iget-object p0, p0, Lh7/a;->c:LT6/n;
-
-    invoke-virtual {p0, p1, p2, p3}, LT6/n;->f(Ljava/lang/Object;LJ6/f;LT6/C;)V
-
-    return-void
-
-    :cond_2
-    invoke-virtual {v0}, Lb7/b;->d()Ljava/lang/String;
+    invoke-virtual {p0, p1, p2}, Lh7/a;->o(LL6/i;LV6/g;)Ljava/lang/Object;
 
     move-result-object p0
 
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    return-object p0
+.end method
 
-    move-result-object p1
+.method public final c(LL6/i;LV6/g;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-virtual {p0, p1, p2}, Lh7/a;->o(LL6/i;LV6/g;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public d(LL6/i;LV6/g;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-virtual {p0, p1, p2}, Lh7/a;->o(LL6/i;LV6/g;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final e(LL6/i;LV6/g;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-virtual {p0, p1, p2}, Lh7/a;->o(LL6/i;LV6/g;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public f(LV6/c;)Lg7/d;
+    .locals 1
+
+    iget-object v0, p0, Lh7/q;->c:LV6/c;
+
+    if-ne p1, v0, :cond_0
+
+    return-object p0
+
+    :cond_0
+    new-instance v0, Lh7/a;
+
+    invoke-direct {v0, p0, p1}, Lh7/q;-><init>(Lh7/q;LV6/c;)V
+
+    return-object v0
+.end method
+
+.method public j()LK6/E$a;
+    .locals 0
+
+    sget-object p0, LK6/E$a;->c:LK6/E$a;
+
+    return-object p0
+.end method
+
+.method public final o(LL6/i;LV6/g;)Ljava/lang/Object;
+    .locals 6
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    invoke-virtual {p1}, LL6/i;->b()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p1}, LL6/i;->H()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0, p1, p2, v0}, Lh7/q;->l(LL6/i;LV6/g;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p1}, LL6/i;->T()Z
+
+    move-result v0
+
+    invoke-virtual {p1}, LL6/i;->T()Z
+
+    move-result v1
+
+    iget-object v2, p0, Lh7/q;->b:LV6/i;
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    if-nez v1, :cond_2
+
+    iget-object v1, p0, Lh7/q;->d:LV6/i;
+
+    if-eqz v1, :cond_1
+
+    iget-object v1, p0, Lh7/q;->a:Lg7/e;
+
+    invoke-interface {v1}, Lg7/e;->b()Ljava/lang/String;
+
+    move-result-object v1
+
+    goto :goto_0
+
+    :cond_1
+    sget-object p0, LL6/l;->l:LL6/l;
+
+    iget-object p1, v2, LV6/i;->a:Ljava/lang/Class;
 
     invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
 
     move-result-object p1
 
-    new-instance p2, Ljava/lang/StringBuilder;
+    const-string v0, "need JSON Array to contain As.WRAPPER_ARRAY type information for class "
 
-    const-string v0, "Value returned by \'any-getter\' "
+    invoke-virtual {v0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    move-result-object p1
 
-    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-array v0, v4, [Ljava/lang/Object;
 
-    const-string p0, "() not java.util.Map but "
+    invoke-virtual {p2, p0, p1, v0}, LV6/g;->U(LL6/l;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    throw v3
 
-    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :cond_2
+    invoke-virtual {p1}, LL6/i;->Y()LL6/l;
 
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v1
+
+    sget-object v5, LL6/l;->p:LL6/l;
+
+    if-ne v1, v5, :cond_7
+
+    invoke-virtual {p1}, LL6/i;->C()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p1}, LL6/i;->Y()LL6/l;
+
+    :goto_0
+    invoke-virtual {p0, p2, v1}, Lh7/q;->n(LV6/g;Ljava/lang/String;)LV6/j;
+
+    move-result-object v2
+
+    iget-boolean v5, p0, Lh7/q;->f:Z
+
+    if-eqz v5, :cond_3
+
+    instance-of v5, p0, Lh7/e;
+
+    if-nez v5, :cond_3
+
+    sget-object v5, LL6/l;->j:LL6/l;
+
+    invoke-virtual {p1, v5}, LL6/i;->P(LL6/l;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_3
+
+    invoke-virtual {p2, p1}, LV6/g;->j(LL6/i;)Ln7/C;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ln7/C;->H()V
+
+    iget-object p0, p0, Lh7/q;->e:Ljava/lang/String;
+
+    invoke-virtual {v5, p0}, Ln7/C;->o(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v1}, Ln7/C;->L(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, LL6/i;->c()V
+
+    invoke-virtual {v5, p1}, Ln7/C;->X(LL6/i;)Ln7/C$a;
 
     move-result-object p0
 
-    invoke-virtual {p3, p0}, LT6/C;->i(Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p0, p1}, LU6/k;->e0(Ln7/C$a;LL6/i;)LU6/k;
 
-    const/4 p0, 0x0
+    move-result-object p1
 
-    throw p0
+    invoke-virtual {p1}, LU6/k;->Y()LL6/l;
+
+    :cond_3
+    if-eqz v0, :cond_4
+
+    invoke-virtual {p1}, LL6/i;->e()LL6/l;
+
+    move-result-object p0
+
+    sget-object v1, LL6/l;->m:LL6/l;
+
+    if-ne p0, v1, :cond_4
+
+    invoke-virtual {v2, p2}, LV6/j;->b(LV6/g;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_4
+    invoke-virtual {v2, p1, p2}, LV6/j;->e(LL6/i;LV6/g;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-eqz v0, :cond_6
+
+    invoke-virtual {p1}, LL6/i;->Y()LL6/l;
+
+    move-result-object p1
+
+    sget-object v0, LL6/l;->m:LL6/l;
+
+    if-ne p1, v0, :cond_5
+
+    goto :goto_1
+
+    :cond_5
+    const-string p0, "expected closing END_ARRAY after type information and deserialized value"
+
+    new-array p1, v4, [Ljava/lang/Object;
+
+    invoke-virtual {p2, v0, p0, p1}, LV6/g;->U(LL6/l;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    throw v3
+
+    :cond_6
+    :goto_1
+    return-object p0
+
+    :cond_7
+    iget-object p0, v2, LV6/i;->a:Ljava/lang/Class;
+
+    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object p0
+
+    filled-new-array {p0}, [Ljava/lang/Object;
+
+    move-result-object p0
+
+    const-string p1, "need JSON String that contains type id (for subtype of %s)"
+
+    invoke-virtual {p2, v5, p1, p0}, LV6/g;->U(LL6/l;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    throw v3
 .end method

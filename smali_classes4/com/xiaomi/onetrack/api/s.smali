@@ -63,11 +63,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
     const/4 v2, 0x0
 
@@ -92,9 +87,11 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, " "
@@ -103,8 +100,7 @@
 
     const-string v1, "BaseOneTrackImp"
 
-    invoke-static {p0, v0, v1}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, v0, v1}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
-    :goto_2
     return-void
 .end method

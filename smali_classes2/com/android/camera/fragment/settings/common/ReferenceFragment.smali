@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public final Ug()V
+.method public final fh()V
     .locals 1
 
     iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
@@ -24,14 +24,14 @@
     return-void
 .end method
 
-.method public final Wc()V
+.method public final id()V
     .locals 4
 
     const-string v0, "pref_camera_referenceline_function_key"
 
     const/4 v1, -0x1
 
-    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->jb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
+    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
 
     move-result-object v0
 
@@ -61,17 +61,17 @@
 
     const-string v1, "pref_camera_center_mark_key"
 
-    const v3, 0x7f1403b3
+    const v3, 0x7f1403be
 
-    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->r4()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->t4()Z
 
     move-result v1
 
@@ -79,9 +79,9 @@
 
     const-string v1, "pref_camera_gradienter_key"
 
-    const v3, 0x7f140c45
+    const v3, 0x7f140d24
 
-    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Jb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->mc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZI)Landroidx/preference/CheckBoxPreference;
 
     :cond_0
     return-void
@@ -130,10 +130,10 @@
     return p0
 .end method
 
-.method public final sf()I
+.method public final uf()I
     .locals 0
 
-    const p0, 0x7f140cf5
+    const p0, 0x7f140ddd
 
     return p0
 .end method

@@ -1,275 +1,578 @@
 .class public final LC1/a;
-.super Lc1/a;
+.super Le1/c;
 .source "SourceFile"
 
 
-# instance fields
-.field public final synthetic c:I
-
-
-# direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
-
-    iput p1, p0, LC1/a;->c:I
-
-    const/4 p1, 0x0
-
-    invoke-direct {p0, p1}, Lc1/a;-><init>(I)V
-
-    return-void
-.end method
-
-.method private final O(Ls3/j;)V
-    .locals 0
-
-    return-void
-.end method
-
-
 # virtual methods
-.method public C(LZ5/d;)Z
-    .locals 4
+.method public final c()Ljava/util/ArrayList;
+    .locals 3
 
-    iget v0, p0, LC1/a;->c:I
+    new-instance p0, Ljava/util/ArrayList;
 
-    packed-switch v0, :pswitch_data_0
+    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-super {p0, p1}, Lc1/a;->C(LZ5/d;)Z
-
-    move-result p0
-
-    return p0
-
-    :pswitch_0
-    const/4 p0, 0x0
-
-    if-eqz p1, :cond_3
-
-    iget-object v0, p1, LZ5/d;->l4:Ljava/lang/Boolean;
-
-    const/4 v1, 0x1
-
-    if-nez v0, :cond_2
-
-    sget-object v0, Ln6/h;->p3:Ln6/K;
-
-    sget-boolean v2, LG7/c;->j:Z
-
-    if-eqz v2, :cond_1
-
-    invoke-virtual {v0}, Ln6/K;->b()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {p1, v2}, LZ5/d;->B0(Ljava/lang/String;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    const v2, 0xbabe
-
-    iget-object v3, p1, LZ5/d;->d:Landroid/hardware/camera2/CameraCharacteristics;
-
-    invoke-static {v3, v0, v2}, Ln6/L;->g(Landroid/hardware/camera2/CameraCharacteristics;Ln6/K;I)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    check-cast v0, Ljava/lang/Integer;
+    const-class v1, Ld0/W;
 
-    if-eqz v0, :cond_0
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+    move-result-object v0
+
+    check-cast v0, Ld0/W;
+
+    invoke-virtual {v0}, Ld0/W;->o()Z
 
     move-result v0
 
-    and-int/lit8 v0, v0, 0x4
-
     if-eqz v0, :cond_0
 
-    move v0, v1
+    sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->INSTANCE:Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;
 
-    goto :goto_0
-
-    :cond_0
-    move v0, p0
-
-    :goto_0
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getRatioItemBuilder()Lt2/e$a;
 
     move-result-object v0
 
-    iput-object v0, p1, LZ5/d;->l4:Ljava/lang/Boolean;
+    invoke-static {v0, v0, p0}, LC/H;->m(Lt2/e$a;Lt2/e$a;Ljava/util/ArrayList;)V
 
-    goto :goto_1
+    :cond_0
+    sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->INSTANCE:Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;
+
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getWatermarkItemBuilder()Lt2/e$a;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v2, Lt2/e;
+
+    invoke-direct {v2, v1}, Lt2/e;-><init>(Lt2/e$a;)V
+
+    invoke-virtual {p0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationNewTopMenu()Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenuInterface;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenuInterface;->isSettingEntranceInMenu()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getSettingItemBuilder()Lt2/e$a;
+
+    move-result-object v0
+
+    invoke-static {v0, v0, p0}, LC/H;->m(Lt2/e$a;Lt2/e$a;Ljava/util/ArrayList;)V
 
     :cond_1
-    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    iput-object v0, p1, LZ5/d;->l4:Ljava/lang/Boolean;
-
-    :cond_2
-    :goto_1
-    iget-object p1, p1, LZ5/d;->l4:Ljava/lang/Boolean;
-
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_3
-
-    move p0, v1
-
-    :cond_3
-    return p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method
 
-.method public J(Ls3/j;)V
+.method public final d()Le1/j;
     .locals 1
 
-    iget v0, p0, LC1/a;->c:I
+    iget-object v0, p0, Le1/c;->h:Le1/j;
 
-    packed-switch v0, :pswitch_data_0
+    if-nez v0, :cond_0
 
-    invoke-super {p0, p1}, Lc1/a;->J(Ls3/j;)V
+    new-instance v0, LC1/a$a;
 
-    :pswitch_0
-    return-void
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    nop
+    iput-object v0, p0, Le1/c;->h:Le1/j;
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    :cond_0
+    iget-object p0, p0, Le1/c;->h:Le1/j;
+
+    return-object p0
+.end method
+
+.method public final f()Ljava/util/List;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Lr2/a;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    const/4 v1, 0x6
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lg0/s;->I()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v1
+
+    const-class v2, Lh0/D;
+
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lh0/D;
+
+    iget-boolean v1, v1, Lh0/D;->f:Z
+
+    if-eqz v1, :cond_0
+
+    sget-boolean v1, LI7/c;->i:Z
+
+    sget-object v1, LI7/c$b;->a:LI7/c;
+
+    invoke-virtual {v1}, LI7/c;->k1()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    iget-object v1, p0, Le1/c;->f:Lr2/i;
+
+    invoke-virtual {v1}, Lr2/i;->a()Lr2/c;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_0
+    sget-boolean v1, LI7/c;->i:Z
+
+    sget-object v1, LI7/c$b;->a:LI7/c;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, LI7/d;->d()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    sget-boolean v1, Lu0/d;->o:Z
+
+    :cond_1
+    invoke-static {}, LZ3/e;->a()LZ3/e;
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v1
+
+    const-class v2, Lh0/g0;
+
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lh0/g0;
+
+    invoke-virtual {v1}, Lh0/g0;->Q()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lg0/s;->O()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    iget-object p0, p0, Le1/c;->f:Lr2/i;
+
+    const/4 v1, 0x3
+
+    invoke-virtual {p0, v1}, Lr2/i;->d(I)Lr2/g;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_2
+    return-object v0
 .end method
 
 .method public final getModuleId()I
     .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
 
-    iget p0, p0, LC1/a;->c:I
-
-    packed-switch p0, :pswitch_data_0
-
-    const/16 p0, 0xba
+    const/16 p0, 0xad
 
     return p0
-
-    :pswitch_0
-    const/16 p0, 0xa6
-
-    return p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method
 
-.method public h(Lc1/q;)I
-    .locals 1
+.method public final h()Ljava/util/ArrayList;
+    .locals 7
 
-    iget v0, p0, LC1/a;->c:I
+    new-instance v0, Ljava/util/ArrayList;
 
-    packed-switch v0, :pswitch_data_0
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-super {p0, p1}, Lc1/a;->h(Lc1/q;)I
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    move-result p0
+    move-result-object v1
 
-    return p0
+    invoke-virtual {p0}, LC1/a;->d()Le1/j;
 
-    :pswitch_0
-    const p0, 0x8008
+    move-result-object v2
 
-    return p0
+    invoke-static {}, Lu0/b;->U()Z
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    move-result v3
 
-.method public j(Ls3/j;)V
-    .locals 1
+    const/4 v4, 0x0
 
-    iget v0, p0, LC1/a;->c:I
+    const/4 v5, 0x1
 
-    packed-switch v0, :pswitch_data_0
+    if-eqz v3, :cond_0
 
-    invoke-super {p0, p1}, Lc1/d;->j(Ls3/j;)V
+    invoke-interface {v2}, Le1/j;->b()Z
 
-    return-void
+    move-result v3
 
-    :pswitch_0
-    invoke-super {p0, p1}, Lc1/d;->j(Ls3/j;)V
+    if-eqz v3, :cond_0
 
-    invoke-virtual {p0, p1}, Lc1/d;->t(Ls3/j;)V
+    move v3, v5
 
-    return-void
+    goto :goto_0
 
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
+    :cond_0
+    move v3, v4
 
-.method public m()Ljava/lang/String;
-    .locals 1
+    :goto_0
+    if-eqz v3, :cond_1
 
-    iget v0, p0, LC1/a;->c:I
+    iget-object v6, p0, Le1/c;->d:Lt2/d;
 
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {v6}, Lt2/d;->b()Lt2/e;
 
-    invoke-super {p0}, Lc1/d;->m()Ljava/lang/String;
+    move-result-object v6
+
+    invoke-virtual {v0, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_1
+    invoke-static {}, Lu0/b;->U()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_2
+
+    iget-object v6, p0, Le1/c;->c:Le1/n;
+
+    iget-boolean v6, v6, Le1/n;->e:Z
+
+    if-nez v6, :cond_2
+
+    invoke-interface {v2}, Le1/j;->f()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
+
+    move-result-object v2
+
+    const-class v6, Ld0/A;
+
+    invoke-virtual {v2, v6}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ld0/A;
+
+    invoke-virtual {v2}, Ld0/A;->h()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    move v4, v5
+
+    :cond_2
+    if-eqz v4, :cond_3
+
+    iget-object v2, p0, Le1/c;->d:Lt2/d;
+
+    invoke-virtual {v2}, Lt2/d;->a()Lt2/e;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_3
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
+
+    move-result-object v2
+
+    const-class v5, Ld0/E;
+
+    invoke-virtual {v2, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ld0/E;
+
+    invoke-virtual {v2}, Ld0/E;->I()Z
+
+    move-result v2
+
+    if-nez v3, :cond_4
+
+    if-eqz v4, :cond_5
+
+    :cond_4
+    if-eqz v2, :cond_5
+
+    iget-object p0, p0, Le1/c;->d:Lt2/d;
+
+    invoke-virtual {p0}, Lt2/d;->c()Lt2/e;
 
     move-result-object p0
 
-    return-object p0
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :pswitch_0
-    const-string p0, "DocModuleDevice"
+    :cond_5
+    if-eqz v2, :cond_6
 
-    return-object p0
+    sget-object p0, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->INSTANCE:Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;
 
-    nop
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getFlashItemBuilder()Lt2/e$a;
 
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
+    move-result-object p0
+
+    const v2, 0x800003
+
+    iput v2, p0, Lt2/e$a;->b:I
+
+    invoke-static {p0, v0}, LC/S1;->l(Lt2/e$a;Ljava/util/ArrayList;)V
+
+    :cond_6
+    sget-object p0, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->INSTANCE:Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;
+
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getMenuIndicatorItemBuilder()Lt2/e$a;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v3, Lt2/e;
+
+    invoke-direct {v3, v2}, Lt2/e;-><init>(Lt2/e$a;)V
+
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    const-class v2, Ld0/x;
+
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ld0/x;
+
+    invoke-virtual {v1}, Lcom/android/camera/data/data/c;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_7
+
+    sget-boolean v1, LI7/c;->i:Z
+
+    sget-object v1, LI7/c$b;->a:LI7/c;
+
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->R3()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_7
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lg0/s;->I()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_7
+
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getCvTypeItemBuilder()Lt2/e$a;
+
+    move-result-object p0
+
+    invoke-static {p0, p0, v0}, LC/H;->m(Lt2/e$a;Lt2/e$a;Ljava/util/ArrayList;)V
+
+    :cond_7
+    return-object v0
 .end method
 
-.method public r(Ls3/j;)V
-    .locals 1
+.method public final i()LX1/g;
+    .locals 8
 
-    iget v0, p0, LC1/a;->c:I
+    const/4 v0, 0x1
 
-    packed-switch v0, :pswitch_data_0
+    sget-boolean v1, LI7/c;->i:Z
 
-    invoke-super {p0, p1}, Lc1/a;->r(Ls3/j;)V
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    return-void
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    :pswitch_0
-    invoke-super {p0, p1}, Lc1/a;->r(Ls3/j;)V
+    invoke-static {}, LI7/c;->E()Z
 
-    invoke-virtual {p0, p1}, Lc1/a;->I(Ls3/j;)V
+    move-result v2
 
-    return-void
+    const/4 v3, 0x0
 
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
+    if-eqz v2, :cond_0
+
+    invoke-static {}, Lu0/i;->b()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    const/16 v1, 0xcb
+
+    goto :goto_1
+
+    :cond_0
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->o8()Z
+
+    move-result v2
+
+    const/16 v4, 0xc1
+
+    if-eqz v2, :cond_2
+
+    new-instance v1, LX1/t$a;
+
+    invoke-direct {v1}, LX1/t$a;-><init>()V
+
+    iput-boolean v0, v1, LX1/t$a;->d:Z
+
+    iput-boolean v0, v1, LX1/t$a;->c:Z
+
+    invoke-virtual {v1}, LX1/t$a;->a()LX1/t;
+
+    move-result-object v3
+
+    :cond_1
+    :goto_0
+    move v1, v4
+
+    goto :goto_1
+
+    :cond_2
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->v7()Z
+
+    move-result v2
+
+    if-nez v2, :cond_1
+
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->w7()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    const/16 v1, 0xc0
+
+    :goto_1
+    new-instance v2, LX1/g;
+
+    iget-object v4, p0, Le1/c;->g:LX1/c;
+
+    invoke-interface {v4}, LX1/c;->f()LX1/b;
+
+    move-result-object v4
+
+    iget-object v5, p0, Le1/c;->g:LX1/c;
+
+    invoke-interface {v5}, LX1/c;->a()LX1/b;
+
+    move-result-object v5
+
+    iget-object v6, p0, Le1/c;->g:LX1/c;
+
+    invoke-interface {v6, v1}, LX1/c;->b(I)LX1/b;
+
+    move-result-object v1
+
+    iget-object v6, p0, Le1/c;->g:LX1/c;
+
+    invoke-virtual {p0}, LC1/a;->d()Le1/j;
+
+    move-result-object p0
+
+    invoke-interface {v6, p0}, LX1/c;->c(Le1/j;)LX1/b;
+
+    move-result-object p0
+
+    const/4 v6, 0x5
+
+    new-array v6, v6, [LX1/b;
+
+    const/4 v7, 0x0
+
+    aput-object v4, v6, v7
+
+    aput-object v5, v6, v0
+
+    const/4 v0, 0x2
+
+    aput-object v1, v6, v0
+
+    const/4 v0, 0x3
+
+    aput-object v3, v6, v0
+
+    const/4 v0, 0x4
+
+    aput-object p0, v6, v0
+
+    invoke-direct {v2, v6}, LX1/g;-><init>([LX1/b;)V
+
+    return-object v2
+.end method
+
+.method public final n(LX1/e;)LX1/c;
+    .locals 0
+
+    new-instance p0, LC1/b;
+
+    invoke-direct {p0, p1}, LX1/d;-><init>(LX1/e;)V
+
+    return-object p0
 .end method

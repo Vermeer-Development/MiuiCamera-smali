@@ -28,7 +28,7 @@
         "bundleData",
         "",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "setBackgroundBundle",
         "(Lcom/faceunity/core/entity/FUBundleData;Z)V",
         "Lcom/faceunity/core/entity/FUColorRGBData;",
@@ -82,7 +82,7 @@
         "Lkotlin/Function0;",
         "unit",
         "reentrantLock$lib_core_release",
-        "(Lzf/a;)V",
+        "(LCf/a;)V",
         "reentrantLock",
         "Lcom/faceunity/core/avatar/scene/Camera;",
         "camera",
@@ -601,7 +601,7 @@
 .end method
 
 .method public final buildFUASceneData$lib_core_release()Lcom/faceunity/core/avatar/entity/FUASceneData;
-    .locals 10
+    .locals 9
 
     new-instance v7, Ljava/util/LinkedHashMap;
 
@@ -633,7 +633,7 @@
 
     const-string v2, "_bindItemListJsonToScene"
 
-    invoke-static {p0, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -661,7 +661,7 @@
 
     const-string v2, "_enableBackgroundColor"
 
-    invoke-static {p0, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -677,7 +677,7 @@
 
     const-string v2, "_setBackgroundColor"
 
-    invoke-static {p0, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -709,7 +709,7 @@
 
     const-string v2, "_enableShadow"
 
-    invoke-static {p0, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -734,7 +734,7 @@
 
     const-string v2, "_setInstanceShadowPCFLevel"
 
-    invoke-static {p0, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -759,7 +759,7 @@
 
     const-string v2, "_enableLowQualityLighting"
 
-    invoke-static {p0, v1, v2}, LA3/h2;->g(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v1, v2}, LC3/A2;->d(Lcom/faceunity/core/avatar/model/Scene;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -831,7 +831,7 @@
 
     invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->setHasLoaded$lib_core_release(Z)V
 
-    new-instance v9, Lcom/faceunity/core/avatar/entity/FUASceneData;
+    new-instance v0, Lcom/faceunity/core/avatar/entity/FUASceneData;
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getMSceneId$lib_core_release()J
 
@@ -839,11 +839,9 @@
 
     iget-object v3, p0, Lcom/faceunity/core/avatar/model/Scene;->avatarConfigBundle:Lcom/faceunity/core/entity/FUBundleData;
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/avatar/entity/FUASceneData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public final clone()Lcom/faceunity/core/avatar/model/Scene;
@@ -1241,13 +1239,13 @@
     return-object p0
 .end method
 
-.method public final reentrantLock$lib_core_release(Lzf/a;)V
+.method public final reentrantLock$lib_core_release(LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -1261,7 +1259,7 @@
     invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
 
     :try_start_0
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1324,7 +1322,7 @@
 
     invoke-direct {v0, p0, v3}, Lcom/faceunity/core/avatar/model/Scene$removeAllAvatar$1;-><init>(Lcom/faceunity/core/avatar/model/Scene;Ljava/util/ArrayList;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/model/Scene;->reentrantLock$lib_core_release(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/model/Scene;->reentrantLock$lib_core_release(LCf/a;)V
 
     .line 5
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getHasLoaded$lib_core_release()Z
@@ -1456,10 +1454,10 @@
 .end method
 
 .method public final replaceAvatar(Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/listener/OnExecuteListener;Z)V
-    .locals 12
+    .locals 15
 
     .line 3
-    invoke-static {p1, p2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static/range {p1 .. p2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -1468,91 +1466,83 @@
     if-eqz v0, :cond_1
 
     .line 4
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string v2, "replaceAvatar failed  oldAvatar == newAvatar   oldAvatar:"
+    const-string v0, "replaceAvatar failed  oldAvatar == newAvatar   oldAvatar:"
 
-    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMAvatarId$lib_core_release()J
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/avatar/base/BaseAvatarAttribute;->getMAvatarId$lib_core_release()J
 
-    move-result-wide v1
+    move-result-wide v0
 
-    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v1
 
     :cond_0
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    const-string v1, "KIT_Scene"
+    const-string v0, "KIT_Scene"
 
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->w(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->w(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 
     .line 5
     :cond_1
-    new-instance v0, Lkotlin/jvm/internal/C;
+    new-instance v5, Lkotlin/jvm/internal/C;
 
-    invoke-direct {v0}, Lkotlin/jvm/internal/C;-><init>()V
+    invoke-direct {v5}, Lkotlin/jvm/internal/C;-><init>()V
 
-    iput-object v1, v0, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
+    iput-object v1, v5, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
 
     .line 6
-    new-instance v2, Lkotlin/jvm/internal/C;
+    new-instance v7, Lkotlin/jvm/internal/C;
 
-    invoke-direct {v2}, Lkotlin/jvm/internal/C;-><init>()V
+    invoke-direct {v7}, Lkotlin/jvm/internal/C;-><init>()V
 
-    iput-object v1, v2, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
+    iput-object v1, v7, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
 
     .line 7
-    new-instance v9, Lcom/faceunity/core/avatar/model/Scene$replaceAvatar$1;
-
-    move-object v3, v9
-
-    move-object v4, p0
-
-    move-object v5, p1
-
-    move-object v6, v0
-
-    move-object v7, p2
-
-    move-object v8, v2
-
-    invoke-direct/range {v3 .. v8}, Lcom/faceunity/core/avatar/model/Scene$replaceAvatar$1;-><init>(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/avatar/model/Avatar;Lkotlin/jvm/internal/C;Lcom/faceunity/core/avatar/model/Avatar;Lkotlin/jvm/internal/C;)V
+    new-instance v2, Lcom/faceunity/core/avatar/model/Scene$replaceAvatar$1;
 
     move-object v3, p0
 
-    invoke-virtual {p0, v9}, Lcom/faceunity/core/avatar/model/Scene;->reentrantLock$lib_core_release(Lzf/a;)V
+    move-object/from16 v4, p1
+
+    move-object/from16 v6, p2
+
+    invoke-direct/range {v2 .. v7}, Lcom/faceunity/core/avatar/model/Scene$replaceAvatar$1;-><init>(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/avatar/model/Avatar;Lkotlin/jvm/internal/C;Lcom/faceunity/core/avatar/model/Avatar;Lkotlin/jvm/internal/C;)V
+
+    invoke-virtual {p0, v2}, Lcom/faceunity/core/avatar/model/Scene;->reentrantLock$lib_core_release(LCf/a;)V
 
     .line 8
-    iget-object v4, v0, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
+    iget-object v0, v5, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
 
-    check-cast v4, Lcom/faceunity/core/avatar/model/Avatar;
+    check-cast v0, Lcom/faceunity/core/avatar/model/Avatar;
 
-    iget-object v5, v2, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
+    iget-object v2, v7, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
 
-    check-cast v5, Lcom/faceunity/core/avatar/model/Avatar;
+    check-cast v2, Lcom/faceunity/core/avatar/model/Avatar;
 
-    invoke-static {v4, v5}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v4
+    move-result v0
 
-    if-nez v4, :cond_5
+    if-nez v0, :cond_5
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getHasLoaded$lib_core_release()Z
 
-    move-result v4
+    move-result v0
 
-    if-nez v4, :cond_2
+    if-nez v0, :cond_2
 
     goto :goto_1
 
@@ -1560,48 +1550,48 @@
     :cond_2
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
 
-    move-result-object v5
+    move-result-object v8
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getMSceneId$lib_core_release()J
 
-    move-result-wide v6
+    move-result-wide v9
 
-    iget-object v0, v0, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
+    iget-object p0, v5, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
 
-    check-cast v0, Lcom/faceunity/core/avatar/model/Avatar;
+    check-cast p0, Lcom/faceunity/core/avatar/model/Avatar;
 
-    if-eqz v0, :cond_3
+    if-eqz p0, :cond_3
 
-    invoke-virtual {v0}, Lcom/faceunity/core/avatar/model/Avatar;->buildFUAAvatarData$lib_core_release()Lcom/faceunity/core/avatar/entity/FUAAvatarData;
+    invoke-virtual {p0}, Lcom/faceunity/core/avatar/model/Avatar;->buildFUAAvatarData$lib_core_release()Lcom/faceunity/core/avatar/entity/FUAAvatarData;
 
-    move-result-object v0
+    move-result-object p0
 
-    move-object v8, v0
+    move-object v11, p0
 
     goto :goto_0
 
     :cond_3
-    move-object v8, v1
+    move-object v11, v1
 
     :goto_0
-    iget-object v0, v2, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
+    iget-object p0, v7, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
 
-    check-cast v0, Lcom/faceunity/core/avatar/model/Avatar;
+    check-cast p0, Lcom/faceunity/core/avatar/model/Avatar;
 
-    if-eqz v0, :cond_4
+    if-eqz p0, :cond_4
 
-    invoke-virtual {v0}, Lcom/faceunity/core/avatar/model/Avatar;->buildFUAAvatarData$lib_core_release()Lcom/faceunity/core/avatar/entity/FUAAvatarData;
+    invoke-virtual {p0}, Lcom/faceunity/core/avatar/model/Avatar;->buildFUAAvatarData$lib_core_release()Lcom/faceunity/core/avatar/entity/FUAAvatarData;
 
     move-result-object v1
 
     :cond_4
-    move-object v9, v1
+    move-object/from16 v13, p3
 
-    move-object v10, p3
+    move/from16 v14, p4
 
-    move/from16 v11, p4
+    move-object v12, v1
 
-    invoke-virtual/range {v5 .. v11}, Lcom/faceunity/core/avatar/control/AvatarController;->replaceAvatar$lib_core_release(JLcom/faceunity/core/avatar/entity/FUAAvatarData;Lcom/faceunity/core/avatar/entity/FUAAvatarData;Lcom/faceunity/core/listener/OnExecuteListener;Z)V
+    invoke-virtual/range {v8 .. v14}, Lcom/faceunity/core/avatar/control/AvatarController;->replaceAvatar$lib_core_release(JLcom/faceunity/core/avatar/entity/FUAAvatarData;Lcom/faceunity/core/avatar/entity/FUAAvatarData;Lcom/faceunity/core/listener/OnExecuteListener;Z)V
 
     :cond_5
     :goto_1
@@ -1691,7 +1681,7 @@
 
     invoke-virtual {v0, v1, v2, p1, p2}, Lcom/faceunity/core/avatar/control/AvatarController;->loadSceneItemBundle(JLcom/faceunity/core/entity/FUBundleData;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     if-eqz v3, :cond_3
@@ -1728,12 +1718,16 @@
 
     invoke-virtual/range {v0 .. v5}, Lcom/faceunity/core/avatar/control/AvatarController;->replaceSceneItemBundle(JLcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/entity/FUBundleData;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
+    move-object v4, p1
+
+    move v5, p2
+
     if-eqz v3, :cond_4
 
-    if-nez p1, :cond_4
+    if-nez v4, :cond_4
 
     .line 13
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
@@ -1744,10 +1738,9 @@
 
     move-result-wide v0
 
-    invoke-virtual {p1, v0, v1, v3, p2}, Lcom/faceunity/core/avatar/control/AvatarController;->removeSceneItemBundle(JLcom/faceunity/core/entity/FUBundleData;Z)V
+    invoke-virtual {p1, v0, v1, v3, v5}, Lcom/faceunity/core/avatar/control/AvatarController;->removeSceneItemBundle(JLcom/faceunity/core/entity/FUBundleData;Z)V
 
     :cond_4
-    :goto_0
     return-void
 .end method
 
@@ -1985,7 +1978,7 @@
 
     invoke-virtual {v0, v1, v2, p1, p2}, Lcom/faceunity/core/avatar/control/AvatarController;->loadSceneItemBundle(JLcom/faceunity/core/entity/FUBundleData;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     if-eqz v3, :cond_3
@@ -2022,12 +2015,16 @@
 
     invoke-virtual/range {v0 .. v5}, Lcom/faceunity/core/avatar/control/AvatarController;->replaceSceneItemBundle(JLcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/entity/FUBundleData;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
+    move-object v4, p1
+
+    move v5, p2
+
     if-eqz v3, :cond_4
 
-    if-nez p1, :cond_4
+    if-nez v4, :cond_4
 
     .line 13
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
@@ -2038,10 +2035,9 @@
 
     move-result-wide v0
 
-    invoke-virtual {p1, v0, v1, v3, p2}, Lcom/faceunity/core/avatar/control/AvatarController;->removeSceneItemBundle(JLcom/faceunity/core/entity/FUBundleData;Z)V
+    invoke-virtual {p1, v0, v1, v3, v5}, Lcom/faceunity/core/avatar/control/AvatarController;->removeSceneItemBundle(JLcom/faceunity/core/entity/FUBundleData;Z)V
 
     :cond_4
-    :goto_0
     return-void
 .end method
 
@@ -2068,14 +2064,14 @@
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_0
 
     .line 3
     iget-object v4, p0, Lcom/faceunity/core/avatar/model/Scene;->mLightingBundle:Lcom/faceunity/core/entity/FUBundleData;
 
-    if-nez v4, :cond_0
+    if-nez v4, :cond_1
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     .line 4
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
@@ -2088,12 +2084,15 @@
 
     invoke-virtual {v0, v1, v2, p1, p2}, Lcom/faceunity/core/avatar/control/AvatarController;->loadSceneItemBundle(JLcom/faceunity/core/entity/FUBundleData;Z)V
 
+    :cond_0
+    move-object v5, p1
+
     goto :goto_0
 
-    :cond_0
-    if-eqz v4, :cond_1
+    :cond_1
+    if-eqz v4, :cond_2
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_2
 
     .line 5
     invoke-virtual {v4}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
@@ -2108,7 +2107,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_2
 
     .line 6
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
@@ -2127,26 +2126,30 @@
 
     goto :goto_0
 
-    :cond_1
-    if-eqz v4, :cond_2
+    :cond_2
+    move-object v5, p1
 
-    if-nez p1, :cond_2
+    move v6, p2
+
+    if-eqz v4, :cond_3
+
+    if-nez v5, :cond_3
 
     .line 7
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
 
-    move-result-object v0
+    move-result-object p1
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/base/BaseSceneAttribute;->getMSceneId$lib_core_release()J
 
-    move-result-wide v1
+    move-result-wide v0
 
-    invoke-virtual {v0, v1, v2, v4, p2}, Lcom/faceunity/core/avatar/control/AvatarController;->removeSceneItemBundle(JLcom/faceunity/core/entity/FUBundleData;Z)V
+    invoke-virtual {p1, v0, v1, v4, v6}, Lcom/faceunity/core/avatar/control/AvatarController;->removeSceneItemBundle(JLcom/faceunity/core/entity/FUBundleData;Z)V
 
     .line 8
-    :cond_2
+    :cond_3
     :goto_0
-    iput-object p1, p0, Lcom/faceunity/core/avatar/model/Scene;->mLightingBundle:Lcom/faceunity/core/entity/FUBundleData;
+    iput-object v5, p0, Lcom/faceunity/core/avatar/model/Scene;->mLightingBundle:Lcom/faceunity/core/entity/FUBundleData;
 
     return-void
 .end method

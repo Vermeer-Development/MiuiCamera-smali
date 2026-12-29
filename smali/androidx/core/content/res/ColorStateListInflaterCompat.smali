@@ -479,7 +479,7 @@
     invoke-virtual {v9}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 25
-    invoke-interface/range {p2 .. p2}, Landroid/util/AttributeSet;->getAttributeCount()I
+    invoke-interface {v1}, Landroid/util/AttributeSet;->getAttributeCount()I
 
     move-result v9
 
@@ -633,13 +633,12 @@
 
     if-gt p0, p1, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method private static modulateColorAlpha(IFF)I
@@ -755,7 +754,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
@@ -764,6 +763,5 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method

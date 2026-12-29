@@ -51,9 +51,9 @@
 .end method
 
 .method public static createFromParcel(Landroid/os/Parcel;)Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand$ComponentSplice;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand$ComponentSplice;
+    new-instance v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand$ComponentSplice;
 
     invoke-virtual {p0}, Landroid/os/Parcel;->readInt()I
 
@@ -67,11 +67,9 @@
 
     move-result-wide v4
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand$ComponentSplice;-><init>(IJJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 

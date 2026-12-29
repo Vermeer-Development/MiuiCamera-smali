@@ -159,12 +159,12 @@
     if-nez p1, :cond_2
 
     :cond_1
-    sget-object p1, Llf/v;->a:Llf/v;
+    sget-object p1, Lof/w;->a:Lof/w;
 
     :cond_2
     check-cast p1, Ljava/lang/Iterable;
 
-    invoke-static {p1}, Llf/t;->N(Ljava/lang/Iterable;)Ljava/util/ArrayList;
+    invoke-static {p1}, Lof/u;->P(Ljava/lang/Iterable;)Ljava/util/ArrayList;
 
     move-result-object p1
 
@@ -205,7 +205,7 @@
 
     const/16 p1, 0xa
 
-    invoke-static {v1, p1}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v1, p1}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result p1
 
@@ -308,15 +308,17 @@
 
     if-nez v1, :cond_2
 
-    new-instance v1, Lcom/google/firebase/sessions/ProcessDetails;
+    new-instance p1, Lcom/google/firebase/sessions/ProcessDetails;
 
     invoke-direct {p0}, Lcom/google/firebase/sessions/ProcessDetailsProvider;->getProcessName()Ljava/lang/String;
 
     move-result-object p0
 
-    const/4 p1, 0x0
+    const/4 v1, 0x0
 
-    invoke-direct {v1, p0, v0, p1, p1}, Lcom/google/firebase/sessions/ProcessDetails;-><init>(Ljava/lang/String;IIZ)V
+    invoke-direct {p1, p0, v0, v1, v1}, Lcom/google/firebase/sessions/ProcessDetails;-><init>(Ljava/lang/String;IIZ)V
+
+    return-object p1
 
     :cond_2
     return-object v1

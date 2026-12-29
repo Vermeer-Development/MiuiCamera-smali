@@ -46,9 +46,6 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K:",
@@ -78,9 +75,6 @@
 
 .method public static from(Lcom/google/common/base/Function;)Lcom/google/common/cache/CacheLoader;
     .locals 1
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K:",
@@ -105,9 +99,6 @@
 
 .method public static from(Lcom/google/common/base/Supplier;)Lcom/google/common/cache/CacheLoader;
     .locals 1
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<V:",

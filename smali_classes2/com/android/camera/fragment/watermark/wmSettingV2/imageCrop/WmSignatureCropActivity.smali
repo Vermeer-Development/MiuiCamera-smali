@@ -42,9 +42,9 @@
 
     invoke-direct {p0}, Lmiuix/appcompat/app/AppCompatActivity;-><init>()V
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
@@ -64,7 +64,7 @@
 
     invoke-virtual {p0, p1}, Lmiuix/appcompat/app/AppCompatActivity;->setContentView(I)V
 
-    invoke-static {p0}, LX9/b;->a(Lmiuix/appcompat/app/AppCompatActivity;)Z
+    invoke-static {p0}, LZ9/b;->a(Lmiuix/appcompat/app/AppCompatActivity;)Z
 
     move-result p1
 
@@ -79,7 +79,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {p1}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result p1
 
@@ -104,7 +104,7 @@
 
     move-result-object v1
 
-    invoke-static {p0, v0, p1, v1}, Ljc/z;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
+    invoke-static {p0, v0, p1, v1}, Llc/y;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -120,7 +120,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->G()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
 
     move-result-object v1
 
@@ -130,15 +130,15 @@
     move-object v1, v0
 
     :goto_0
-    sget-object v2, Lx9/H;->a:Lx9/H;
+    sget-object v2, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v2}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v2}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v2
 
     if-eqz v2, :cond_1
 
-    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->G()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
 
     move-result-object v0
 

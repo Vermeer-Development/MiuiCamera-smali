@@ -11,16 +11,16 @@
 
 .field public final synthetic b:I
 
-.field public final synthetic c:Ljava/lang/Object;
+.field public final synthetic c:Lcom/android/camera/fragment/BaseFragment;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;II)V
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/BaseFragment;II)V
     .locals 0
 
     iput p3, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/a;->a:I
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/a;->c:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/a;->c:Lcom/android/camera/fragment/BaseFragment;
 
     iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/a;->b:I
 
@@ -32,38 +32,60 @@
 
 # virtual methods
 .method public final accept(Ljava/lang/Object;)V
-    .locals 1
+    .locals 3
 
     iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/a;->a:I
 
     packed-switch v0, :pswitch_data_0
 
-    check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
+    check-cast p1, LX3/d0;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/a;->c:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/a;->c:Lcom/android/camera/fragment/BaseFragment;
 
-    check-cast v0, Landroid/view/View;
+    check-cast v0, Lcom/android/camera/ui/lut/FragmentLut;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v0, Lq3/t;
+
+    invoke-direct {v0}, Lq3/t;-><init>()V
+
+    const/16 v1, 0xf5
 
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/a;->b:I
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;->Xi(Landroid/view/View;ILandroid/widget/FrameLayout$LayoutParams;)V
+    const/4 v2, 0x7
+
+    invoke-virtual {v0, v2, v1, p0}, Lq3/t;->c(III)Lq3/r;
+
+    move-result-object p0
+
+    const/16 v1, 0xe2
+
+    invoke-virtual {p0, v1}, Lq3/r;->g(I)Lq3/r;
+
+    new-instance p0, Lq3/B;
+
+    invoke-direct {p0}, Lq3/B;-><init>()V
+
+    iput-object p0, v0, Lq3/t;->c:Lq3/h;
+
+    invoke-interface {p1, v0}, LX3/d0;->Qa(Lq3/t;)V
 
     return-void
 
     :pswitch_0
-    check-cast p1, LV3/O0;
+    check-cast p1, LX3/O0;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/a;->c:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/a;->c:Lcom/android/camera/fragment/BaseFragment;
 
     check-cast v0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;
 
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/a;->b:I
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;->Ui(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;ILV3/O0;)V
+    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;->vi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;ILX3/O0;)V
 
     return-void
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x0

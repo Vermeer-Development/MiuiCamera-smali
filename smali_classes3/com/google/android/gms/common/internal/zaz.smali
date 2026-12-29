@@ -82,7 +82,7 @@
 
     const-string v2, " and color "
 
-    invoke-static {p1, p2, v1, v2}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -100,7 +100,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "com.google.android.gms.common.internal.ISignInButtonCreator"
@@ -115,13 +115,12 @@
 
     check-cast p0, Lcom/google/android/gms/common/internal/zam;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     new-instance p0, Lcom/google/android/gms/common/internal/zam;
 
     invoke-direct {p0, p1}, Lcom/google/android/gms/common/internal/zam;-><init>(Landroid/os/IBinder;)V
 
-    :goto_0
     return-object p0
 .end method

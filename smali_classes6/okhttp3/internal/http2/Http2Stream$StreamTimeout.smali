@@ -22,7 +22,7 @@
         "Lokio/AsyncTimeout;",
         "<init>",
         "(Lokhttp3/internal/http2/Http2Stream;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "timedOut",
         "()V",
         "Ljava/io/IOException;",
@@ -55,7 +55,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -99,7 +99,7 @@
 
     new-instance p0, Ljava/net/SocketTimeoutException;
 
-    const-string/jumbo v0, "timeout"
+    const-string v0, "timeout"
 
     invoke-direct {p0, v0}, Ljava/net/SocketTimeoutException;-><init>(Ljava/lang/String;)V
 

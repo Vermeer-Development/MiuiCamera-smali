@@ -73,180 +73,160 @@
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Ljava/util/concurrent/locks/Lock;Landroid/os/Looper;Lcom/google/android/gms/common/internal/ClientSettings;Lcom/google/android/gms/common/GoogleApiAvailability;Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;Ljava/util/Map;Ljava/util/List;Ljava/util/List;Ljava/util/Map;IILjava/util/ArrayList;)V
-    .locals 6
-
-    move-object v0, p0
-
-    move-object v1, p3
-
-    move/from16 v2, p11
+    .locals 3
 
     invoke-direct {p0}, Lcom/google/android/gms/common/api/GoogleApiClient;-><init>()V
 
-    const/4 v3, 0x0
+    const/4 v0, 0x0
 
-    iput-object v3, v0, Lcom/google/android/gms/common/api/internal/zabe;->zal:Lcom/google/android/gms/common/api/internal/zaca;
+    iput-object v0, p0, Lcom/google/android/gms/common/api/internal/zabe;->zal:Lcom/google/android/gms/common/api/internal/zaca;
 
-    new-instance v4, Ljava/util/LinkedList;
+    new-instance v1, Ljava/util/LinkedList;
 
-    invoke-direct {v4}, Ljava/util/LinkedList;-><init>()V
+    invoke-direct {v1}, Ljava/util/LinkedList;-><init>()V
 
-    iput-object v4, v0, Lcom/google/android/gms/common/api/internal/zabe;->zaa:Ljava/util/Queue;
+    iput-object v1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zaa:Ljava/util/Queue;
 
-    const/4 v4, 0x1
+    const/4 v1, 0x1
 
     invoke-static {}, Lcom/google/android/gms/common/util/ClientLibraryUtils;->isPackageSide()Z
 
-    move-result v5
+    move-result v2
 
-    if-eq v4, v5, :cond_0
+    if-eq v1, v2, :cond_0
 
-    const-wide/32 v4, 0x1d4c0
+    const-wide/32 v1, 0x1d4c0
 
     goto :goto_0
 
     :cond_0
-    const-wide/16 v4, 0x2710
+    const-wide/16 v1, 0x2710
 
     :goto_0
-    iput-wide v4, v0, Lcom/google/android/gms/common/api/internal/zabe;->zaq:J
+    iput-wide v1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zaq:J
 
-    const-wide/16 v4, 0x1388
+    const-wide/16 v1, 0x1388
 
-    iput-wide v4, v0, Lcom/google/android/gms/common/api/internal/zabe;->zar:J
+    iput-wide v1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zar:J
 
-    new-instance v4, Ljava/util/HashSet;
+    new-instance v1, Ljava/util/HashSet;
 
-    invoke-direct {v4}, Ljava/util/HashSet;-><init>()V
+    invoke-direct {v1}, Ljava/util/HashSet;-><init>()V
 
-    iput-object v4, v0, Lcom/google/android/gms/common/api/internal/zabe;->zad:Ljava/util/Set;
+    iput-object v1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zad:Ljava/util/Set;
 
-    new-instance v4, Lcom/google/android/gms/common/api/internal/ListenerHolders;
+    new-instance v1, Lcom/google/android/gms/common/api/internal/ListenerHolders;
 
-    invoke-direct {v4}, Lcom/google/android/gms/common/api/internal/ListenerHolders;-><init>()V
+    invoke-direct {v1}, Lcom/google/android/gms/common/api/internal/ListenerHolders;-><init>()V
 
-    iput-object v4, v0, Lcom/google/android/gms/common/api/internal/zabe;->zau:Lcom/google/android/gms/common/api/internal/ListenerHolders;
+    iput-object v1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zau:Lcom/google/android/gms/common/api/internal/ListenerHolders;
 
-    iput-object v3, v0, Lcom/google/android/gms/common/api/internal/zabe;->zaw:Ljava/lang/Integer;
+    iput-object v0, p0, Lcom/google/android/gms/common/api/internal/zabe;->zaw:Ljava/lang/Integer;
 
-    iput-object v3, v0, Lcom/google/android/gms/common/api/internal/zabe;->zah:Ljava/util/Set;
+    iput-object v0, p0, Lcom/google/android/gms/common/api/internal/zabe;->zah:Ljava/util/Set;
 
-    new-instance v3, Lcom/google/android/gms/common/api/internal/zaay;
+    new-instance v0, Lcom/google/android/gms/common/api/internal/zaay;
 
-    invoke-direct {v3, p0}, Lcom/google/android/gms/common/api/internal/zaay;-><init>(Lcom/google/android/gms/common/api/internal/zabe;)V
+    invoke-direct {v0, p0}, Lcom/google/android/gms/common/api/internal/zaay;-><init>(Lcom/google/android/gms/common/api/internal/zabe;)V
 
-    iput-object v3, v0, Lcom/google/android/gms/common/api/internal/zabe;->zax:Lcom/google/android/gms/common/internal/zaj;
+    iput-object v0, p0, Lcom/google/android/gms/common/api/internal/zabe;->zax:Lcom/google/android/gms/common/internal/zaj;
 
-    move-object v4, p1
+    iput-object p1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zan:Landroid/content/Context;
 
-    iput-object v4, v0, Lcom/google/android/gms/common/api/internal/zabe;->zan:Landroid/content/Context;
+    iput-object p2, p0, Lcom/google/android/gms/common/api/internal/zabe;->zaj:Ljava/util/concurrent/locks/Lock;
 
-    move-object v4, p2
+    new-instance p1, Lcom/google/android/gms/common/internal/zak;
 
-    iput-object v4, v0, Lcom/google/android/gms/common/api/internal/zabe;->zaj:Ljava/util/concurrent/locks/Lock;
+    invoke-direct {p1, p3, v0}, Lcom/google/android/gms/common/internal/zak;-><init>(Landroid/os/Looper;Lcom/google/android/gms/common/internal/zaj;)V
 
-    new-instance v4, Lcom/google/android/gms/common/internal/zak;
+    iput-object p1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zak:Lcom/google/android/gms/common/internal/zak;
 
-    invoke-direct {v4, p3, v3}, Lcom/google/android/gms/common/internal/zak;-><init>(Landroid/os/Looper;Lcom/google/android/gms/common/internal/zaj;)V
+    iput-object p3, p0, Lcom/google/android/gms/common/api/internal/zabe;->zao:Landroid/os/Looper;
 
-    iput-object v4, v0, Lcom/google/android/gms/common/api/internal/zabe;->zak:Lcom/google/android/gms/common/internal/zak;
+    new-instance p1, Lcom/google/android/gms/common/api/internal/zabc;
 
-    iput-object v1, v0, Lcom/google/android/gms/common/api/internal/zabe;->zao:Landroid/os/Looper;
+    invoke-direct {p1, p0, p3}, Lcom/google/android/gms/common/api/internal/zabc;-><init>(Lcom/google/android/gms/common/api/internal/zabe;Landroid/os/Looper;)V
 
-    new-instance v3, Lcom/google/android/gms/common/api/internal/zabc;
+    iput-object p1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zas:Lcom/google/android/gms/common/api/internal/zabc;
 
-    invoke-direct {v3, p0, p3}, Lcom/google/android/gms/common/api/internal/zabc;-><init>(Lcom/google/android/gms/common/api/internal/zabe;Landroid/os/Looper;)V
+    iput-object p5, p0, Lcom/google/android/gms/common/api/internal/zabe;->zat:Lcom/google/android/gms/common/GoogleApiAvailability;
 
-    iput-object v3, v0, Lcom/google/android/gms/common/api/internal/zabe;->zas:Lcom/google/android/gms/common/api/internal/zabc;
+    iput p11, p0, Lcom/google/android/gms/common/api/internal/zabe;->zam:I
 
-    move-object v1, p5
+    if-ltz p11, :cond_1
 
-    iput-object v1, v0, Lcom/google/android/gms/common/api/internal/zabe;->zat:Lcom/google/android/gms/common/GoogleApiAvailability;
+    invoke-static {p12}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    iput v2, v0, Lcom/google/android/gms/common/api/internal/zabe;->zam:I
+    move-result-object p1
 
-    if-ltz v2, :cond_1
-
-    invoke-static/range {p12 .. p12}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    iput-object v1, v0, Lcom/google/android/gms/common/api/internal/zabe;->zaw:Ljava/lang/Integer;
+    iput-object p1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zaw:Ljava/lang/Integer;
 
     :cond_1
-    move-object v1, p7
+    iput-object p7, p0, Lcom/google/android/gms/common/api/internal/zabe;->zaf:Ljava/util/Map;
 
-    iput-object v1, v0, Lcom/google/android/gms/common/api/internal/zabe;->zaf:Ljava/util/Map;
+    iput-object p10, p0, Lcom/google/android/gms/common/api/internal/zabe;->zac:Ljava/util/Map;
 
-    move-object/from16 v1, p10
+    move-object/from16 p1, p13
 
-    iput-object v1, v0, Lcom/google/android/gms/common/api/internal/zabe;->zac:Ljava/util/Map;
+    iput-object p1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zav:Ljava/util/ArrayList;
 
-    move-object/from16 v1, p13
+    new-instance p1, Lcom/google/android/gms/common/api/internal/zadc;
 
-    iput-object v1, v0, Lcom/google/android/gms/common/api/internal/zabe;->zav:Ljava/util/ArrayList;
+    invoke-direct {p1}, Lcom/google/android/gms/common/api/internal/zadc;-><init>()V
 
-    new-instance v1, Lcom/google/android/gms/common/api/internal/zadc;
-
-    invoke-direct {v1}, Lcom/google/android/gms/common/api/internal/zadc;-><init>()V
-
-    iput-object v1, v0, Lcom/google/android/gms/common/api/internal/zabe;->zai:Lcom/google/android/gms/common/api/internal/zadc;
+    iput-object p1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zai:Lcom/google/android/gms/common/api/internal/zadc;
 
     invoke-interface {p8}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
-    move-result-object v1
+    move-result-object p1
 
     :goto_1
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v2
+    move-result p2
 
-    if-eqz v2, :cond_2
+    if-eqz p2, :cond_2
 
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object p2
 
-    check-cast v2, Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;
+    check-cast p2, Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;
 
-    iget-object v3, v0, Lcom/google/android/gms/common/api/internal/zabe;->zak:Lcom/google/android/gms/common/internal/zak;
+    iget-object p3, p0, Lcom/google/android/gms/common/api/internal/zabe;->zak:Lcom/google/android/gms/common/internal/zak;
 
-    invoke-virtual {v3, v2}, Lcom/google/android/gms/common/internal/zak;->zaf(Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;)V
+    invoke-virtual {p3, p2}, Lcom/google/android/gms/common/internal/zak;->zaf(Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;)V
 
     goto :goto_1
 
     :cond_2
     invoke-interface {p9}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
-    move-result-object v1
+    move-result-object p1
 
     :goto_2
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v2
+    move-result p2
 
-    if-eqz v2, :cond_3
+    if-eqz p2, :cond_3
 
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object p2
 
-    check-cast v2, Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;
+    check-cast p2, Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;
 
-    iget-object v3, v0, Lcom/google/android/gms/common/api/internal/zabe;->zak:Lcom/google/android/gms/common/internal/zak;
+    iget-object p3, p0, Lcom/google/android/gms/common/api/internal/zabe;->zak:Lcom/google/android/gms/common/internal/zak;
 
-    invoke-virtual {v3, v2}, Lcom/google/android/gms/common/internal/zak;->zag(Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)V
+    invoke-virtual {p3, p2}, Lcom/google/android/gms/common/internal/zak;->zag(Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)V
 
     goto :goto_2
 
     :cond_3
-    move-object v2, p4
+    iput-object p4, p0, Lcom/google/android/gms/common/api/internal/zabe;->zae:Lcom/google/android/gms/common/internal/ClientSettings;
 
-    iput-object v2, v0, Lcom/google/android/gms/common/api/internal/zabe;->zae:Lcom/google/android/gms/common/internal/ClientSettings;
-
-    move-object v1, p6
-
-    iput-object v1, v0, Lcom/google/android/gms/common/api/internal/zabe;->zag:Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;
+    iput-object p6, p0, Lcom/google/android/gms/common/api/internal/zabe;->zag:Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;
 
     return-void
 .end method
@@ -524,16 +504,19 @@
 
     const/4 v2, 0x1
 
-    if-eq p1, v2, :cond_4
+    if-eq p1, v2, :cond_5
 
     const/4 v1, 0x2
 
-    if-eq p1, v1, :cond_3
+    if-eq p1, v1, :cond_4
+
+    :cond_3
+    move-object v2, p0
 
     goto :goto_2
 
-    :cond_3
-    if-eqz v0, :cond_5
+    :cond_4
+    if-eqz v0, :cond_3
 
     iget-object v2, p0, Lcom/google/android/gms/common/api/internal/zabe;->zan:Landroid/content/Context;
 
@@ -557,48 +540,47 @@
 
     invoke-static/range {v2 .. v11}, Lcom/google/android/gms/common/api/internal/zaaa;->zag(Landroid/content/Context;Lcom/google/android/gms/common/api/internal/zabe;Ljava/util/concurrent/locks/Lock;Landroid/os/Looper;Lcom/google/android/gms/common/GoogleApiAvailabilityLight;Ljava/util/Map;Lcom/google/android/gms/common/internal/ClientSettings;Ljava/util/Map;Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;Ljava/util/ArrayList;)Lcom/google/android/gms/common/api/internal/zaaa;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zal:Lcom/google/android/gms/common/api/internal/zaca;
+    move-object v2, v3
+
+    iput-object p0, v2, Lcom/google/android/gms/common/api/internal/zabe;->zal:Lcom/google/android/gms/common/api/internal/zaca;
 
     return-void
 
-    :cond_4
+    :cond_5
+    move-object v2, p0
+
     if-eqz v0, :cond_7
 
     if-nez v1, :cond_6
 
-    :cond_5
     :goto_2
-    iget-object v1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zan:Landroid/content/Context;
+    iget-object v1, v2, Lcom/google/android/gms/common/api/internal/zabe;->zan:Landroid/content/Context;
 
-    iget-object v3, p0, Lcom/google/android/gms/common/api/internal/zabe;->zaj:Ljava/util/concurrent/locks/Lock;
+    iget-object v3, v2, Lcom/google/android/gms/common/api/internal/zabe;->zaj:Ljava/util/concurrent/locks/Lock;
 
-    iget-object v4, p0, Lcom/google/android/gms/common/api/internal/zabe;->zao:Landroid/os/Looper;
+    iget-object v4, v2, Lcom/google/android/gms/common/api/internal/zabe;->zao:Landroid/os/Looper;
 
-    iget-object v5, p0, Lcom/google/android/gms/common/api/internal/zabe;->zat:Lcom/google/android/gms/common/GoogleApiAvailability;
+    iget-object v5, v2, Lcom/google/android/gms/common/api/internal/zabe;->zat:Lcom/google/android/gms/common/GoogleApiAvailability;
 
-    iget-object v6, p0, Lcom/google/android/gms/common/api/internal/zabe;->zac:Ljava/util/Map;
+    iget-object v6, v2, Lcom/google/android/gms/common/api/internal/zabe;->zac:Ljava/util/Map;
 
-    iget-object v7, p0, Lcom/google/android/gms/common/api/internal/zabe;->zae:Lcom/google/android/gms/common/internal/ClientSettings;
+    iget-object v7, v2, Lcom/google/android/gms/common/api/internal/zabe;->zae:Lcom/google/android/gms/common/internal/ClientSettings;
 
-    iget-object v8, p0, Lcom/google/android/gms/common/api/internal/zabe;->zaf:Ljava/util/Map;
+    iget-object v8, v2, Lcom/google/android/gms/common/api/internal/zabe;->zaf:Ljava/util/Map;
 
-    iget-object v9, p0, Lcom/google/android/gms/common/api/internal/zabe;->zag:Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;
+    iget-object v9, v2, Lcom/google/android/gms/common/api/internal/zabe;->zag:Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;
 
-    iget-object v10, p0, Lcom/google/android/gms/common/api/internal/zabe;->zav:Ljava/util/ArrayList;
+    iget-object v10, v2, Lcom/google/android/gms/common/api/internal/zabe;->zav:Ljava/util/ArrayList;
 
-    new-instance p1, Lcom/google/android/gms/common/api/internal/zabi;
+    new-instance v0, Lcom/google/android/gms/common/api/internal/zabi;
 
-    move-object v0, p1
-
-    move-object v2, p0
-
-    move-object v11, p0
+    move-object v11, v2
 
     invoke-direct/range {v0 .. v11}, Lcom/google/android/gms/common/api/internal/zabi;-><init>(Landroid/content/Context;Lcom/google/android/gms/common/api/internal/zabe;Ljava/util/concurrent/locks/Lock;Landroid/os/Looper;Lcom/google/android/gms/common/GoogleApiAvailabilityLight;Ljava/util/Map;Lcom/google/android/gms/common/internal/ClientSettings;Ljava/util/Map;Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;Ljava/util/ArrayList;Lcom/google/android/gms/common/api/internal/zabz;)V
 
-    iput-object p1, p0, Lcom/google/android/gms/common/api/internal/zabe;->zal:Lcom/google/android/gms/common/api/internal/zaca;
+    iput-object v0, v2, Lcom/google/android/gms/common/api/internal/zabe;->zal:Lcom/google/android/gms/common/api/internal/zaca;
 
     return-void
 
@@ -621,17 +603,19 @@
     throw p0
 
     :cond_8
-    new-instance v0, Ljava/lang/IllegalStateException;
+    move-object v2, p0
 
-    iget-object p0, p0, Lcom/google/android/gms/common/api/internal/zabe;->zaw:Ljava/lang/Integer;
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+    iget-object v0, v2, Lcom/google/android/gms/common/api/internal/zabe;->zaw:Ljava/lang/Integer;
 
-    move-result p0
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
 
-    invoke-static {p0}, Lcom/google/android/gms/common/api/internal/zabe;->zag(I)Ljava/lang/String;
+    move-result v0
 
-    move-result-object p0
+    invoke-static {v0}, Lcom/google/android/gms/common/api/internal/zabe;->zag(I)Ljava/lang/String;
+
+    move-result-object v0
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -649,15 +633,15 @@
 
     invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object p1
 
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 .end method
 
 .method private final zam(Lcom/google/android/gms/common/api/GoogleApiClient;Lcom/google/android/gms/common/api/internal/StatusPendingResult;Z)V
@@ -1083,7 +1067,7 @@
 
     invoke-direct {p0, p0, v0, v1}, Lcom/google/android/gms/common/api/internal/zabe;->zam(Lcom/google/android/gms/common/api/GoogleApiClient;Lcom/google/android/gms/common/api/internal/StatusPendingResult;Z)V
 
-    goto :goto_1
+    return-object v0
 
     :cond_2
     new-instance v1, Ljava/util/concurrent/atomic/AtomicReference;
@@ -1124,7 +1108,6 @@
 
     invoke-virtual {p0}, Lcom/google/android/gms/common/api/GoogleApiClient;->connect()V
 
-    :goto_1
     return-object v0
 .end method
 

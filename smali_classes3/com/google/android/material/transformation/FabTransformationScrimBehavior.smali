@@ -186,9 +186,9 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p1, Ljava/util/ArrayList;
+    new-instance v4, Ljava/util/ArrayList;
 
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
 
     new-instance v5, Ljava/util/ArrayList;
 
@@ -202,23 +202,21 @@
 
     move v3, p4
 
-    move-object v4, p1
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/material/transformation/FabTransformationScrimBehavior;->createScrimAnimation(Landroid/view/View;ZZLjava/util/List;Ljava/util/List;)V
 
-    new-instance p4, Landroid/animation/AnimatorSet;
+    new-instance p0, Landroid/animation/AnimatorSet;
 
-    invoke-direct {p4}, Landroid/animation/AnimatorSet;-><init>()V
+    invoke-direct {p0}, Landroid/animation/AnimatorSet;-><init>()V
 
-    invoke-static {p4, p1}, Lcom/google/android/material/animation/AnimatorSetCompat;->playTogether(Landroid/animation/AnimatorSet;Ljava/util/List;)V
+    invoke-static {p0, v4}, Lcom/google/android/material/animation/AnimatorSetCompat;->playTogether(Landroid/animation/AnimatorSet;Ljava/util/List;)V
 
     new-instance p1, Lcom/google/android/material/transformation/FabTransformationScrimBehavior$1;
 
-    invoke-direct {p1, p0, p3, p2}, Lcom/google/android/material/transformation/FabTransformationScrimBehavior$1;-><init>(Lcom/google/android/material/transformation/FabTransformationScrimBehavior;ZLandroid/view/View;)V
+    invoke-direct {p1, v0, v2, v1}, Lcom/google/android/material/transformation/FabTransformationScrimBehavior$1;-><init>(Lcom/google/android/material/transformation/FabTransformationScrimBehavior;ZLandroid/view/View;)V
 
-    invoke-virtual {p4, p1}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {p0, p1}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    return-object p4
+    return-object p0
 .end method
 
 .method public onTouchEvent(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/view/MotionEvent;)Z

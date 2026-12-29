@@ -37,7 +37,7 @@
 
     const/4 v3, 0x2
 
-    invoke-direct/range {p0 .. p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const/4 v4, 0x1
 
@@ -216,89 +216,85 @@
 .end method
 
 .method private renderQuad(II)V
-    .locals 16
+    .locals 10
 
-    move-object/from16 v0, p0
+    iget-object v0, p0, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;->shader:Lcom/miui/extravideo/watermark/gles/ShaderProgram;
 
-    iget-object v1, v0, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;->shader:Lcom/miui/extravideo/watermark/gles/ShaderProgram;
+    const-string v1, "uResolution"
 
-    const-string v2, "uResolution"
+    invoke-virtual {v0, v1}, Lcom/miui/extravideo/watermark/gles/ShaderProgram;->getAttributeLocation(Ljava/lang/String;)I
 
-    invoke-virtual {v1, v2}, Lcom/miui/extravideo/watermark/gles/ShaderProgram;->getAttributeLocation(Ljava/lang/String;)I
+    move-result v0
 
-    move-result v1
+    iget v1, p0, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;->mWidth:I
 
-    iget v2, v0, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;->mWidth:I
+    int-to-float v1, v1
 
-    int-to-float v2, v2
+    const/high16 v2, 0x3f000000    # 0.5f
 
-    const/high16 v3, 0x3f000000    # 0.5f
+    div-float v1, v2, v1
 
-    div-float v2, v3, v2
+    iget v3, p0, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;->mHeight:I
 
-    iget v4, v0, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;->mHeight:I
+    int-to-float v3, v3
 
-    int-to-float v4, v4
+    div-float/2addr v2, v3
 
-    div-float/2addr v3, v4
-
-    invoke-static {v1, v2, v3}, Landroid/opengl/GLES20;->glUniform2f(IFF)V
-
-    const/4 v8, 0x0
-
-    iget-object v9, v0, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;->fullQuadVertices:Ljava/nio/FloatBuffer;
-
-    const/4 v5, 0x2
-
-    const/16 v6, 0x1406
+    invoke-static {v0, v1, v2}, Landroid/opengl/GLES20;->glUniform2f(IFF)V
 
     const/4 v7, 0x0
 
-    move/from16 v4, p1
+    iget-object v8, p0, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;->fullQuadVertices:Ljava/nio/FloatBuffer;
+
+    const/4 v4, 0x2
+
+    const/16 v5, 0x1406
+
+    const/4 v6, 0x0
+
+    move v3, p1
+
+    invoke-static/range {v3 .. v8}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
+
+    invoke-static {v3}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
+
+    const/4 v8, 0x0
+
+    iget-object v9, p0, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;->fullQuadTexcoord:Ljava/nio/ByteBuffer;
+
+    const/4 v5, 0x2
+
+    const/16 v6, 0x1400
+
+    move v4, p2
 
     invoke-static/range {v4 .. v9}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
 
-    invoke-static/range {p1 .. p1}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
+    invoke-static {v4}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
 
-    const/4 v14, 0x0
+    const/16 p0, 0xbe2
 
-    iget-object v15, v0, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;->fullQuadTexcoord:Ljava/nio/ByteBuffer;
+    invoke-static {p0}, Landroid/opengl/GLES20;->glEnable(I)V
 
-    const/4 v11, 0x2
+    const/16 p1, 0x302
 
-    const/16 v12, 0x1400
+    const/16 p2, 0x303
 
-    const/4 v13, 0x0
+    invoke-static {p1, p2}, Landroid/opengl/GLES20;->glBlendFunc(II)V
 
-    move/from16 v10, p2
+    const/4 p1, 0x0
 
-    invoke-static/range {v10 .. v15}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
+    const/4 p2, 0x4
 
-    invoke-static/range {p2 .. p2}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
+    const/4 v0, 0x5
 
-    const/16 v0, 0xbe2
+    invoke-static {v0, p1, p2}, Landroid/opengl/GLES20;->glDrawArrays(III)V
 
-    invoke-static {v0}, Landroid/opengl/GLES20;->glEnable(I)V
+    invoke-static {v3}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
 
-    const/16 v1, 0x302
+    invoke-static {v4}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
 
-    const/16 v2, 0x303
-
-    invoke-static {v1, v2}, Landroid/opengl/GLES20;->glBlendFunc(II)V
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x4
-
-    const/4 v3, 0x5
-
-    invoke-static {v3, v1, v2}, Landroid/opengl/GLES20;->glDrawArrays(III)V
-
-    invoke-static/range {p1 .. p1}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
-
-    invoke-static/range {p2 .. p2}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
-
-    invoke-static {v0}, Landroid/opengl/GLES20;->glDisable(I)V
+    invoke-static {p0}, Landroid/opengl/GLES20;->glDisable(I)V
 
     return-void
 .end method

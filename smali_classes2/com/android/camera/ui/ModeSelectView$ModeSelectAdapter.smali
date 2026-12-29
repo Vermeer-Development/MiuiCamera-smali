@@ -108,10 +108,10 @@
 
     if-eq v0, v1, :cond_0
 
-    goto/16 :goto_6
+    return-void
 
     :cond_0
-    invoke-static {}, LV3/B0;->isVerType()Z
+    invoke-static {}, LX3/B0;->isVerType()Z
 
     move-result v0
 
@@ -265,7 +265,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lr5/c;->k(Landroid/content/Context;)I
+    invoke-static {p0}, Lt5/c;->k(Landroid/content/Context;)I
 
     move-result p0
 
@@ -299,7 +299,7 @@
 
     invoke-virtual {p0, p2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    goto/16 :goto_6
+    return-void
 
     :cond_5
     iget-object p0, p1, Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;->a:Lcom/android/camera/ui/StrokeAdaptiveTextView;
@@ -318,7 +318,7 @@
 
     const-string v4, "isItemSelected fail, pos is "
 
-    invoke-static {p2, v4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -486,7 +486,6 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    :goto_6
     return-void
 .end method
 
@@ -527,7 +526,7 @@
 
     invoke-direct {p1, v2, p0}, Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;-><init>(Lcom/android/camera/ui/ModeSelectView;Landroid/view/View;)V
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     invoke-virtual {v2}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -546,11 +545,11 @@
 
     check-cast p1, Landroid/widget/FrameLayout;
 
-    new-instance p2, LK2/j;
+    new-instance p2, LP2/a;
 
-    const/4 v0, 0x2
+    const/4 v0, 0x4
 
-    invoke-direct {p2, p0, v0}, LK2/j;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LP2/a;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -558,8 +557,5 @@
 
     invoke-direct {p0, v2, p1}, Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;-><init>(Lcom/android/camera/ui/ModeSelectView;Landroid/view/View;)V
 
-    move-object p1, p0
-
-    :goto_0
-    return-object p1
+    return-object p0
 .end method

@@ -12,10 +12,10 @@
 
 
 # static fields
-.field private static final DEFAULT_FAILURE_LISTENER:Lm/n;
+.field private static final DEFAULT_FAILURE_LISTENER:Lo/n;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lm/n<",
+            "Lo/n<",
             "Ljava/lang/Throwable;",
             ">;"
         }
@@ -39,31 +39,31 @@
 
 .field private cacheComposition:Z
 
-.field private composition:Lm/d;
+.field private composition:Lo/d;
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 .end field
 
-.field private compositionTask:Lm/r;
+.field private compositionTask:Lo/r;
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lm/r<",
-            "Lm/d;",
+            "Lo/r<",
+            "Lo/d;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private failureListener:Lm/n;
+.field private failureListener:Lo/n;
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lm/n<",
+            "Lo/n<",
             "Ljava/lang/Throwable;",
             ">;"
         }
@@ -77,38 +77,38 @@
 
 .field private isInitialized:Z
 
-.field private final loadedListener:Lm/n;
+.field private final loadedListener:Lo/n;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lm/n<",
-            "Lm/d;",
+            "Lo/n<",
+            "Lo/d;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final lottieDrawable:Lm/j;
+.field private final lottieDrawable:Lo/j;
 
 .field private lottieOnCompositionLoadedListeners:Ljava/util/Set;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Set<",
-            "Lm/o;",
+            "Lo/o;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private renderMode:Lm/u;
+.field private renderMode:Lo/u;
 
 .field private wasAnimatingWhenDetached:Z
 
 .field private wasAnimatingWhenNotShown:Z
 
-.field private final wrappedFailureListener:Lm/n;
+.field private final wrappedFailureListener:Lo/n;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lm/n<",
+            "Lo/n<",
             "Ljava/lang/Throwable;",
             ">;"
         }
@@ -124,7 +124,7 @@
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    sput-object v0, Lcom/airbnb/lottie/LottieAnimationView;->DEFAULT_FAILURE_LISTENER:Lm/n;
+    sput-object v0, Lcom/airbnb/lottie/LottieAnimationView;->DEFAULT_FAILURE_LISTENER:Lo/n;
 
     return-void
 .end method
@@ -140,14 +140,14 @@
 
     invoke-direct {p1, p0}, Lcom/airbnb/lottie/LottieAnimationView$b;-><init>(Lcom/airbnb/lottie/LottieAnimationView;)V
 
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->loadedListener:Lm/n;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->loadedListener:Lo/n;
 
     .line 3
     new-instance p1, Lcom/airbnb/lottie/LottieAnimationView$c;
 
     invoke-direct {p1, p0}, Lcom/airbnb/lottie/LottieAnimationView$c;-><init>(Lcom/airbnb/lottie/LottieAnimationView;)V
 
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->wrappedFailureListener:Lm/n;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->wrappedFailureListener:Lo/n;
 
     const/4 p1, 0x0
 
@@ -155,11 +155,11 @@
     iput p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->fallbackResource:I
 
     .line 5
-    new-instance v0, Lm/j;
+    new-instance v0, Lo/j;
 
-    invoke-direct {v0}, Lm/j;-><init>()V
+    invoke-direct {v0}, Lo/j;-><init>()V
 
-    iput-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iput-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     .line 6
     iput-boolean p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->wasAnimatingWhenNotShown:Z
@@ -176,9 +176,9 @@
     iput-boolean v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->cacheComposition:Z
 
     .line 10
-    sget-object v0, Lm/u;->a:Lm/u;
+    sget-object v0, Lo/u;->a:Lo/u;
 
-    iput-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->renderMode:Lm/u;
+    iput-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->renderMode:Lo/u;
 
     .line 11
     new-instance v0, Ljava/util/HashSet;
@@ -209,14 +209,14 @@
 
     invoke-direct {p1, p0}, Lcom/airbnb/lottie/LottieAnimationView$b;-><init>(Lcom/airbnb/lottie/LottieAnimationView;)V
 
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->loadedListener:Lm/n;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->loadedListener:Lo/n;
 
     .line 16
     new-instance p1, Lcom/airbnb/lottie/LottieAnimationView$c;
 
     invoke-direct {p1, p0}, Lcom/airbnb/lottie/LottieAnimationView$c;-><init>(Lcom/airbnb/lottie/LottieAnimationView;)V
 
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->wrappedFailureListener:Lm/n;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->wrappedFailureListener:Lo/n;
 
     const/4 p1, 0x0
 
@@ -224,11 +224,11 @@
     iput p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->fallbackResource:I
 
     .line 18
-    new-instance v0, Lm/j;
+    new-instance v0, Lo/j;
 
-    invoke-direct {v0}, Lm/j;-><init>()V
+    invoke-direct {v0}, Lo/j;-><init>()V
 
-    iput-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iput-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     .line 19
     iput-boolean p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->wasAnimatingWhenNotShown:Z
@@ -245,9 +245,9 @@
     iput-boolean v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->cacheComposition:Z
 
     .line 23
-    sget-object v0, Lm/u;->a:Lm/u;
+    sget-object v0, Lo/u;->a:Lo/u;
 
-    iput-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->renderMode:Lm/u;
+    iput-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->renderMode:Lo/u;
 
     .line 24
     new-instance v0, Ljava/util/HashSet;
@@ -276,14 +276,14 @@
 
     invoke-direct {p1, p0}, Lcom/airbnb/lottie/LottieAnimationView$b;-><init>(Lcom/airbnb/lottie/LottieAnimationView;)V
 
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->loadedListener:Lm/n;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->loadedListener:Lo/n;
 
     .line 29
     new-instance p1, Lcom/airbnb/lottie/LottieAnimationView$c;
 
     invoke-direct {p1, p0}, Lcom/airbnb/lottie/LottieAnimationView$c;-><init>(Lcom/airbnb/lottie/LottieAnimationView;)V
 
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->wrappedFailureListener:Lm/n;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->wrappedFailureListener:Lo/n;
 
     const/4 p1, 0x0
 
@@ -291,11 +291,11 @@
     iput p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->fallbackResource:I
 
     .line 31
-    new-instance p3, Lm/j;
+    new-instance p3, Lo/j;
 
-    invoke-direct {p3}, Lm/j;-><init>()V
+    invoke-direct {p3}, Lo/j;-><init>()V
 
-    iput-object p3, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iput-object p3, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     .line 32
     iput-boolean p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->wasAnimatingWhenNotShown:Z
@@ -312,9 +312,9 @@
     iput-boolean p3, p0, Lcom/airbnb/lottie/LottieAnimationView;->cacheComposition:Z
 
     .line 36
-    sget-object p3, Lm/u;->a:Lm/u;
+    sget-object p3, Lo/u;->a:Lo/u;
 
-    iput-object p3, p0, Lcom/airbnb/lottie/LottieAnimationView;->renderMode:Lm/u;
+    iput-object p3, p0, Lcom/airbnb/lottie/LottieAnimationView;->renderMode:Lo/u;
 
     .line 37
     new-instance p3, Ljava/util/HashSet;
@@ -340,18 +340,18 @@
     return p0
 .end method
 
-.method public static synthetic access$100(Lcom/airbnb/lottie/LottieAnimationView;)Lm/n;
+.method public static synthetic access$100(Lcom/airbnb/lottie/LottieAnimationView;)Lo/n;
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->failureListener:Lm/n;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->failureListener:Lo/n;
 
     return-object p0
 .end method
 
-.method public static synthetic access$200()Lm/n;
+.method public static synthetic access$200()Lo/n;
     .locals 1
 
-    sget-object v0, Lcom/airbnb/lottie/LottieAnimationView;->DEFAULT_FAILURE_LISTENER:Lm/n;
+    sget-object v0, Lcom/airbnb/lottie/LottieAnimationView;->DEFAULT_FAILURE_LISTENER:Lo/n;
 
     return-object v0
 .end method
@@ -359,16 +359,16 @@
 .method private cancelLoaderTask()V
     .locals 3
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->compositionTask:Lm/r;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->compositionTask:Lo/r;
 
     if-eqz v0, :cond_0
 
-    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->loadedListener:Lm/n;
+    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->loadedListener:Lo/n;
 
     monitor-enter v0
 
     :try_start_0
-    iget-object v2, v0, Lm/r;->a:Ljava/util/LinkedHashSet;
+    iget-object v2, v0, Lo/r;->a:Ljava/util/LinkedHashSet;
 
     invoke-interface {v2, v1}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
     :try_end_0
@@ -376,14 +376,14 @@
 
     monitor-exit v0
 
-    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->compositionTask:Lm/r;
+    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->compositionTask:Lo/r;
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->wrappedFailureListener:Lm/n;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->wrappedFailureListener:Lo/n;
 
     monitor-enter v1
 
     :try_start_1
-    iget-object v0, v1, Lm/r;->b:Ljava/util/LinkedHashSet;
+    iget-object v0, v1, Lo/r;->b:Ljava/util/LinkedHashSet;
 
     invoke-interface {v0, p0}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
     :try_end_1
@@ -391,7 +391,7 @@
 
     monitor-exit v1
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -414,7 +414,6 @@
     throw p0
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -423,11 +422,11 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->composition:Lm/d;
+    iput-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->composition:Lo/d;
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0}, Lm/j;->c()V
+    invoke-virtual {p0}, Lo/j;->c()V
 
     return-void
 .end method
@@ -435,7 +434,7 @@
 .method private enableOrDisableHardwareLayer()V
     .locals 4
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->renderMode:Lm/u;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->renderMode:Lo/u;
 
     invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
 
@@ -455,11 +454,11 @@
     goto :goto_1
 
     :cond_0
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->composition:Lm/d;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->composition:Lo/d;
 
     if-eqz v0, :cond_1
 
-    iget v0, v0, Lm/d;->n:I
+    iget v0, v0, Lo/d;->n:I
 
     const/4 v3, 0x4
 
@@ -494,7 +493,7 @@
 
     move-result-object v0
 
-    sget-object v1, Lm/t;->LottieAnimationView:[I
+    sget-object v1, Lo/t;->LottieAnimationView:[I
 
     invoke-virtual {v0, p1, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -510,7 +509,7 @@
 
     if-nez v0, :cond_5
 
-    sget v0, Lm/t;->LottieAnimationView_lottie_cacheComposition:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_cacheComposition:I
 
     invoke-virtual {p1, v0, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -518,19 +517,19 @@
 
     iput-boolean v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->cacheComposition:Z
 
-    sget v0, Lm/t;->LottieAnimationView_lottie_rawRes:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_rawRes:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     move-result v3
 
-    sget v4, Lm/t;->LottieAnimationView_lottie_fileName:I
+    sget v4, Lo/t;->LottieAnimationView_lottie_fileName:I
 
     invoke-virtual {p1, v4}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     move-result v5
 
-    sget v6, Lm/t;->LottieAnimationView_lottie_url:I
+    sget v6, Lo/t;->LottieAnimationView_lottie_url:I
 
     invoke-virtual {p1, v6}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -591,7 +590,7 @@
 
     :cond_4
     :goto_1
-    sget v0, Lm/t;->LottieAnimationView_lottie_fallbackRes:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_fallbackRes:I
 
     invoke-virtual {p1, v0, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
@@ -600,7 +599,7 @@
     invoke-virtual {p0, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setFallbackResource(I)V
 
     :cond_5
-    sget v0, Lm/t;->LottieAnimationView_lottie_autoPlay:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_autoPlay:I
 
     invoke-virtual {p1, v0, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -613,7 +612,7 @@
     iput-boolean v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->autoPlay:Z
 
     :cond_6
-    sget v0, Lm/t;->LottieAnimationView_lottie_loop:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_loop:I
 
     invoke-virtual {p1, v0, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -623,12 +622,12 @@
 
     if-eqz v0, :cond_7
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {v0, v3}, Lm/j;->t(I)V
+    invoke-virtual {v0, v3}, Lo/j;->t(I)V
 
     :cond_7
-    sget v0, Lm/t;->LottieAnimationView_lottie_repeatMode:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_repeatMode:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -643,7 +642,7 @@
     invoke-virtual {p0, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setRepeatMode(I)V
 
     :cond_8
-    sget v0, Lm/t;->LottieAnimationView_lottie_repeatCount:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_repeatCount:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -658,7 +657,7 @@
     invoke-virtual {p0, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setRepeatCount(I)V
 
     :cond_9
-    sget v0, Lm/t;->LottieAnimationView_lottie_speed:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_speed:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -675,7 +674,7 @@
     invoke-virtual {p0, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setSpeed(F)V
 
     :cond_a
-    sget v0, Lm/t;->LottieAnimationView_lottie_imageAssetsFolder:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_imageAssetsFolder:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
@@ -683,7 +682,7 @@
 
     invoke-virtual {p0, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setImageAssetsFolder(Ljava/lang/String;)V
 
-    sget v0, Lm/t;->LottieAnimationView_lottie_progress:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_progress:I
 
     const/4 v3, 0x0
 
@@ -693,7 +692,7 @@
 
     invoke-virtual {p0, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setProgress(F)V
 
-    sget v0, Lm/t;->LottieAnimationView_lottie_enableMergePathsForKitKatAndAbove:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_enableMergePathsForKitKatAndAbove:I
 
     invoke-virtual {p1, v0, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -701,7 +700,7 @@
 
     invoke-virtual {p0, v0}, Lcom/airbnb/lottie/LottieAnimationView;->enableMergePathsForKitKatAndAbove(Z)V
 
-    sget v0, Lm/t;->LottieAnimationView_lottie_colorFilter:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_colorFilter:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -709,7 +708,7 @@
 
     if-eqz v5, :cond_b
 
-    new-instance v5, Lm/v;
+    new-instance v5, Lo/v;
 
     invoke-virtual {p1, v0, v2}, Landroid/content/res/TypedArray;->getColor(II)I
 
@@ -719,7 +718,7 @@
 
     invoke-direct {v5, v0, v6}, Landroid/graphics/PorterDuffColorFilter;-><init>(ILandroid/graphics/PorterDuff$Mode;)V
 
-    new-instance v0, Lr/e;
+    new-instance v0, Lt/e;
 
     const-string v6, "**"
 
@@ -727,18 +726,18 @@
 
     move-result-object v6
 
-    invoke-direct {v0, v6}, Lr/e;-><init>([Ljava/lang/String;)V
+    invoke-direct {v0, v6}, Lt/e;-><init>([Ljava/lang/String;)V
 
-    new-instance v6, Lz/c;
+    new-instance v6, LB/c;
 
-    invoke-direct {v6, v5}, Lz/c;-><init>(Landroid/graphics/PorterDuffColorFilter;)V
+    invoke-direct {v6, v5}, LB/c;-><init>(Landroid/graphics/PorterDuffColorFilter;)V
 
-    sget-object v5, Lm/p;->y:Landroid/graphics/ColorFilter;
+    sget-object v5, Lo/p;->y:Landroid/graphics/ColorFilter;
 
-    invoke-virtual {p0, v0, v5, v6}, Lcom/airbnb/lottie/LottieAnimationView;->addValueCallback(Lr/e;Ljava/lang/Object;Lz/c;)V
+    invoke-virtual {p0, v0, v5, v6}, Lcom/airbnb/lottie/LottieAnimationView;->addValueCallback(Lt/e;Ljava/lang/Object;LB/c;)V
 
     :cond_b
-    sget v0, Lm/t;->LottieAnimationView_lottie_scale:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_scale:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -746,16 +745,16 @@
 
     if-eqz v5, :cond_c
 
-    iget-object v5, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v5, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     invoke-virtual {p1, v0, v4}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
     move-result v0
 
-    invoke-virtual {v5, v0}, Lm/j;->u(F)V
+    invoke-virtual {v5, v0}, Lo/j;->u(F)V
 
     :cond_c
-    sget v0, Lm/t;->LottieAnimationView_lottie_renderMode:I
+    sget v0, Lo/t;->LottieAnimationView_lottie_renderMode:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -767,7 +766,7 @@
 
     move-result v0
 
-    invoke-static {}, Lm/u;->values()[Lm/u;
+    invoke-static {}, Lo/u;->values()[Lo/u;
 
     move-result-object v5
 
@@ -778,13 +777,13 @@
     move v0, v2
 
     :cond_d
-    invoke-static {}, Lm/u;->values()[Lm/u;
+    invoke-static {}, Lo/u;->values()[Lo/u;
 
     move-result-object v5
 
     aget-object v0, v5, v0
 
-    invoke-virtual {p0, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setRenderMode(Lm/u;)V
+    invoke-virtual {p0, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setRenderMode(Lo/u;)V
 
     :cond_e
     invoke-virtual {p0}, Landroid/widget/ImageView;->getScaleType()Landroid/widget/ImageView$ScaleType;
@@ -793,24 +792,24 @@
 
     if-eqz v0, :cond_f
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     invoke-virtual {p0}, Landroid/widget/ImageView;->getScaleType()Landroid/widget/ImageView$ScaleType;
 
     move-result-object v5
 
-    iput-object v5, v0, Lm/j;->i:Landroid/widget/ImageView$ScaleType;
+    iput-object v5, v0, Lo/j;->i:Landroid/widget/ImageView$ScaleType;
 
     :cond_f
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
-    iget-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    sget-object v5, Ly/g;->a:Landroid/graphics/PathMeasure;
+    sget-object v5, LA/h;->a:Landroid/graphics/PathMeasure;
 
     invoke-virtual {v0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
@@ -831,7 +830,7 @@
     :cond_10
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iput-boolean v2, p1, Lm/j;->e:Z
+    iput-boolean v2, p1, Lo/j;->e:Z
 
     invoke-direct {p0}, Lcom/airbnb/lottie/LottieAnimationView;->enableOrDisableHardwareLayer()V
 
@@ -840,13 +839,13 @@
     return-void
 .end method
 
-.method private setCompositionTask(Lm/r;)V
+.method private setCompositionTask(Lo/r;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lm/r<",
-            "Lm/d;",
+            "Lo/r<",
+            "Lo/d;",
             ">;)V"
         }
     .end annotation
@@ -855,15 +854,15 @@
 
     invoke-direct {p0}, Lcom/airbnb/lottie/LottieAnimationView;->cancelLoaderTask()V
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->loadedListener:Lm/n;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->loadedListener:Lo/n;
 
-    invoke-virtual {p1, v0}, Lm/r;->b(Lm/n;)V
+    invoke-virtual {p1, v0}, Lo/r;->b(Lo/n;)V
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->wrappedFailureListener:Lm/n;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->wrappedFailureListener:Lo/n;
 
-    invoke-virtual {p1, v0}, Lm/r;->a(Lm/n;)V
+    invoke-virtual {p1, v0}, Lo/r;->a(Lo/n;)V
 
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->compositionTask:Lm/r;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->compositionTask:Lo/r;
 
     return-void
 .end method
@@ -873,11 +872,11 @@
 .method public addAnimatorListener(Landroid/animation/Animator$AnimatorListener;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    invoke-virtual {p0, p1}, Ly/a;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {p0, p1}, LA/a;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
     return-void
 .end method
@@ -885,27 +884,27 @@
 .method public addAnimatorUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    invoke-virtual {p0, p1}, Ly/a;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {p0, p1}, LA/a;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     return-void
 .end method
 
-.method public addLottieOnCompositionLoadedListener(Lm/o;)Z
+.method public addLottieOnCompositionLoadedListener(Lo/o;)Z
     .locals 1
-    .param p1    # Lm/o;
+    .param p1    # Lo/o;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->composition:Lm/d;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->composition:Lo/d;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {p1}, Lm/o;->a()V
+    invoke-interface {p1}, Lo/o;->a()V
 
     :cond_0
     iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieOnCompositionLoadedListeners:Ljava/util/Set;
@@ -917,50 +916,50 @@
     return p0
 .end method
 
-.method public addValueCallback(Lr/e;Ljava/lang/Object;Lz/c;)V
+.method public addValueCallback(Lt/e;Ljava/lang/Object;LB/c;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lr/e;",
+            "Lt/e;",
             "TT;",
-            "Lz/c<",
+            "LB/c<",
             "TT;>;)V"
         }
     .end annotation
 
     .line 1
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1, p2, p3}, Lm/j;->a(Lr/e;Ljava/lang/Object;Lz/c;)V
+    invoke-virtual {p0, p1, p2, p3}, Lo/j;->a(Lt/e;Ljava/lang/Object;LB/c;)V
 
     return-void
 .end method
 
-.method public addValueCallback(Lr/e;Ljava/lang/Object;Lz/e;)V
+.method public addValueCallback(Lt/e;Ljava/lang/Object;LB/e;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lr/e;",
+            "Lt/e;",
             "TT;",
-            "Lz/e<",
+            "LB/e<",
             "TT;>;)V"
         }
     .end annotation
 
     .line 2
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     new-instance v0, Lcom/airbnb/lottie/LottieAnimationView$d;
 
-    invoke-direct {v0, p3}, Lcom/airbnb/lottie/LottieAnimationView$d;-><init>(Lz/e;)V
+    invoke-direct {v0, p3}, Lcom/airbnb/lottie/LottieAnimationView$d;-><init>(LB/e;)V
 
-    invoke-virtual {p0, p1, p2, v0}, Lm/j;->a(Lr/e;Ljava/lang/Object;Lz/c;)V
+    invoke-virtual {p0, p1, p2, v0}, Lo/j;->a(Lt/e;Ljava/lang/Object;LB/c;)V
 
     return-void
 .end method
@@ -1006,9 +1005,9 @@
 
     if-nez p1, :cond_0
 
-    sget-object p1, Lm/u;->b:Lm/u;
+    sget-object p1, Lo/u;->b:Lo/u;
 
-    invoke-virtual {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setRenderMode(Lm/u;)V
+    invoke-virtual {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setRenderMode(Lo/u;)V
 
     :cond_0
     iget p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->buildDrawingCacheDepth:I
@@ -1017,7 +1016,7 @@
 
     iput p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->buildDrawingCacheDepth:I
 
-    invoke-static {}, Lm/c;->a()V
+    invoke-static {}, Lo/c;->a()V
 
     return-void
 .end method
@@ -1031,15 +1030,15 @@
 
     iput-boolean v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->wasAnimatingWhenNotShown:Z
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object v1, v0, Lm/j;->g:Ljava/util/ArrayList;
+    iget-object v1, v0, Lo/j;->g:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
 
-    iget-object v0, v0, Lm/j;->c:Ly/d;
+    iget-object v0, v0, Lo/j;->c:LA/e;
 
-    invoke-virtual {v0}, Ly/d;->cancel()V
+    invoke-virtual {v0}, LA/e;->cancel()V
 
     invoke-direct {p0}, Lcom/airbnb/lottie/LottieAnimationView;->enableOrDisableHardwareLayer()V
 
@@ -1049,11 +1048,11 @@
 .method public disableExtraScaleModeInFitXY()V
     .locals 1
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lm/j;->r:Z
+    iput-boolean v0, p0, Lo/j;->r:Z
 
     return-void
 .end method
@@ -1061,34 +1060,34 @@
 .method public enableMergePathsForKitKatAndAbove(Z)V
     .locals 1
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-boolean v0, p0, Lm/j;->m:Z
+    iget-boolean v0, p0, Lo/j;->m:Z
 
     if-ne v0, p1, :cond_0
 
     goto :goto_0
 
     :cond_0
-    iput-boolean p1, p0, Lm/j;->m:Z
+    iput-boolean p1, p0, Lo/j;->m:Z
 
-    iget-object p1, p0, Lm/j;->b:Lm/d;
+    iget-object p1, p0, Lo/j;->b:Lo/d;
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p0}, Lm/j;->b()V
+    invoke-virtual {p0}, Lo/j;->b()V
 
     :cond_1
     :goto_0
     return-void
 .end method
 
-.method public getComposition()Lm/d;
+.method public getComposition()Lo/d;
     .locals 0
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->composition:Lm/d;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->composition:Lo/d;
 
     return-object p0
 .end method
@@ -1096,33 +1095,32 @@
 .method public getDuration()J
     .locals 2
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->composition:Lm/d;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->composition:Lo/d;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lm/d;->b()F
+    invoke-virtual {p0}, Lo/d;->b()F
 
     move-result p0
 
     float-to-long v0, p0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     const-wide/16 v0, 0x0
 
-    :goto_0
     return-wide v0
 .end method
 
 .method public getFrame()I
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    iget p0, p0, Ly/d;->f:F
+    iget p0, p0, LA/e;->f:F
 
     float-to-int p0, p0
 
@@ -1134,9 +1132,9 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->k:Ljava/lang/String;
+    iget-object p0, p0, Lo/j;->k:Ljava/lang/String;
 
     return-object p0
 .end method
@@ -1144,11 +1142,11 @@
 .method public getMaxFrame()F
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    invoke-virtual {p0}, Ly/d;->c()F
+    invoke-virtual {p0}, LA/e;->c()F
 
     move-result p0
 
@@ -1158,36 +1156,35 @@
 .method public getMinFrame()F
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    invoke-virtual {p0}, Ly/d;->e()F
+    invoke-virtual {p0}, LA/e;->d()F
 
     move-result p0
 
     return p0
 .end method
 
-.method public getPerformanceTracker()Lm/s;
+.method public getPerformanceTracker()Lo/s;
     .locals 0
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->b:Lm/d;
+    iget-object p0, p0, Lo/j;->b:Lo/d;
 
     if-eqz p0, :cond_0
 
-    iget-object p0, p0, Lm/d;->a:Lm/s;
+    iget-object p0, p0, Lo/d;->a:Lo/s;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1198,11 +1195,11 @@
         to = 1.0
     .end annotation
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    invoke-virtual {p0}, Ly/d;->a()F
+    invoke-virtual {p0}, LA/e;->b()F
 
     move-result p0
 
@@ -1212,9 +1209,9 @@
 .method public getRepeatCount()I
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->getRepeatCount()I
 
@@ -1226,9 +1223,9 @@
 .method public getRepeatMode()I
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->getRepeatMode()I
 
@@ -1240,9 +1237,9 @@
 .method public getScale()F
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget p0, p0, Lm/j;->d:F
+    iget p0, p0, Lo/j;->d:F
 
     return p0
 .end method
@@ -1250,11 +1247,11 @@
 .method public getSpeed()F
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    iget p0, p0, Ly/d;->c:F
+    iget p0, p0, LA/e;->c:F
 
     return p0
 .end method
@@ -1262,13 +1259,13 @@
 .method public hasMasks()Z
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->n:Lu/c;
+    iget-object p0, p0, Lo/j;->n:Lw/c;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lu/c;->p()Z
+    invoke-virtual {p0}, Lw/c;->p()Z
 
     move-result p0
 
@@ -1276,37 +1273,36 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public hasMatte()Z
     .locals 4
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->n:Lu/c;
+    iget-object p0, p0, Lo/j;->n:Lw/c;
 
     if-eqz p0, :cond_4
 
-    iget-object v0, p0, Lu/c;->A:Ljava/lang/Boolean;
+    iget-object v0, p0, Lw/c;->A:Ljava/lang/Boolean;
 
     const/4 v1, 0x1
 
     if-nez v0, :cond_3
 
-    iget-object v0, p0, Lu/b;->p:Lu/b;
+    iget-object v0, p0, Lw/b;->p:Lw/b;
 
     if-eqz v0, :cond_0
 
     sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
-    iput-object v0, p0, Lu/c;->A:Ljava/lang/Boolean;
+    iput-object v0, p0, Lw/c;->A:Ljava/lang/Boolean;
 
     :goto_0
     move p0, v1
@@ -1314,7 +1310,7 @@
     goto :goto_2
 
     :cond_0
-    iget-object v0, p0, Lu/c;->w:Ljava/util/ArrayList;
+    iget-object v0, p0, Lw/c;->w:Ljava/util/ArrayList;
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
@@ -1329,15 +1325,15 @@
 
     move-result-object v3
 
-    check-cast v3, Lu/b;
+    check-cast v3, Lw/b;
 
-    iget-object v3, v3, Lu/b;->p:Lu/b;
+    iget-object v3, v3, Lw/b;->p:Lw/b;
 
     if-eqz v3, :cond_1
 
     sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
-    iput-object v0, p0, Lu/c;->A:Ljava/lang/Boolean;
+    iput-object v0, p0, Lw/c;->A:Ljava/lang/Boolean;
 
     goto :goto_0
 
@@ -1349,10 +1345,10 @@
     :cond_2
     sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    iput-object v0, p0, Lu/c;->A:Ljava/lang/Boolean;
+    iput-object v0, p0, Lw/c;->A:Ljava/lang/Boolean;
 
     :cond_3
-    iget-object p0, p0, Lu/c;->A:Ljava/lang/Boolean;
+    iget-object p0, p0, Lw/c;->A:Ljava/lang/Boolean;
 
     invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
 
@@ -1361,13 +1357,12 @@
     :goto_2
     if-eqz p0, :cond_4
 
-    goto :goto_3
+    return v1
 
     :cond_4
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_3
-    return v1
+    return p0
 .end method
 
 .method public invalidateDrawable(Landroid/graphics/drawable/Drawable;)V
@@ -1381,47 +1376,45 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     if-ne v0, v1, :cond_0
 
     invoke-super {p0, v1}, Landroid/view/View;->invalidateDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroid/view/View;->invalidateDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_0
     return-void
 .end method
 
 .method public isAnimating()Z
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
     if-nez p0, :cond_0
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    iget-boolean p0, p0, Ly/d;->k:Z
+    iget-boolean p0, p0, LA/e;->k:Z
 
-    :goto_0
     return p0
 .end method
 
 .method public isMergePathsEnabledForKitKatAndAbove()Z
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-boolean p0, p0, Lm/j;->m:Z
+    iget-boolean p0, p0, Lo/j;->m:Z
 
     return p0
 .end method
@@ -1431,7 +1424,7 @@
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     if-eqz p1, :cond_0
 
@@ -1443,7 +1436,7 @@
     const/4 p1, 0x0
 
     :goto_0
-    invoke-virtual {p0, p1}, Lm/j;->t(I)V
+    invoke-virtual {p0, p1}, Lo/j;->t(I)V
 
     return-void
 .end method
@@ -1550,11 +1543,11 @@
     invoke-virtual {p0}, Lcom/airbnb/lottie/LottieAnimationView;->playAnimation()V
 
     :cond_3
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     iget-object v1, p1, Lcom/airbnb/lottie/LottieAnimationView$SavedState;->e:Ljava/lang/String;
 
-    iput-object v1, v0, Lm/j;->k:Ljava/lang/String;
+    iput-object v1, v0, Lo/j;->k:Ljava/lang/String;
 
     iget v0, p1, Lcom/airbnb/lottie/LottieAnimationView$SavedState;->f:I
 
@@ -1586,19 +1579,19 @@
 
     iput v0, v1, Lcom/airbnb/lottie/LottieAnimationView$SavedState;->b:I
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object v0, v0, Lm/j;->c:Ly/d;
+    iget-object v0, v0, Lo/j;->c:LA/e;
 
-    invoke-virtual {v0}, Ly/d;->a()F
+    invoke-virtual {v0}, LA/e;->b()F
 
     move-result v0
 
     iput v0, v1, Lcom/airbnb/lottie/LottieAnimationView$SavedState;->c:F
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object v0, v0, Lm/j;->c:Ly/d;
+    iget-object v0, v0, Lo/j;->c:LA/e;
 
     const/4 v2, 0x0
 
@@ -1609,7 +1602,7 @@
     goto :goto_0
 
     :cond_0
-    iget-boolean v0, v0, Ly/d;->k:Z
+    iget-boolean v0, v0, LA/e;->k:Z
 
     :goto_0
     if-nez v0, :cond_1
@@ -1630,13 +1623,13 @@
     :cond_2
     iput-boolean v2, v1, Lcom/airbnb/lottie/LottieAnimationView$SavedState;->d:Z
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object v2, v0, Lm/j;->k:Ljava/lang/String;
+    iget-object v2, v0, Lo/j;->k:Ljava/lang/String;
 
     iput-object v2, v1, Lcom/airbnb/lottie/LottieAnimationView$SavedState;->e:Ljava/lang/String;
 
-    iget-object v0, v0, Lm/j;->c:Ly/d;
+    iget-object v0, v0, Lo/j;->c:LA/e;
 
     invoke-virtual {v0}, Landroid/animation/ValueAnimator;->getRepeatMode()I
 
@@ -1644,9 +1637,9 @@
 
     iput v0, v1, Lcom/airbnb/lottie/LottieAnimationView$SavedState;->f:I
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->getRepeatCount()I
 
@@ -1668,7 +1661,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->isShown()Z
@@ -1687,7 +1680,7 @@
 
     iput-boolean p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->wasAnimatingWhenNotShown:Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Lcom/airbnb/lottie/LottieAnimationView;->isAnimating()Z
@@ -1720,17 +1713,17 @@
 
     iput-boolean v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->wasAnimatingWhenNotShown:Z
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object v1, v0, Lm/j;->g:Ljava/util/ArrayList;
+    iget-object v1, v0, Lo/j;->g:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
 
     const/4 v1, 0x1
 
-    iget-object v0, v0, Lm/j;->c:Ly/d;
+    iget-object v0, v0, Lo/j;->c:LA/e;
 
-    invoke-virtual {v0, v1}, Ly/d;->g(Z)V
+    invoke-virtual {v0, v1}, LA/e;->g(Z)V
 
     invoke-direct {p0}, Lcom/airbnb/lottie/LottieAnimationView;->enableOrDisableHardwareLayer()V
 
@@ -1748,31 +1741,30 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {v0}, Lm/j;->f()V
+    invoke-virtual {v0}, Lo/j;->f()V
 
     invoke-direct {p0}, Lcom/airbnb/lottie/LottieAnimationView;->enableOrDisableHardwareLayer()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x1
 
     iput-boolean v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->wasAnimatingWhenNotShown:Z
 
-    :goto_0
     return-void
 .end method
 
 .method public removeAllAnimatorListeners()V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    invoke-virtual {p0}, Ly/a;->removeAllListeners()V
+    invoke-virtual {p0}, LA/a;->removeAllListeners()V
 
     return-void
 .end method
@@ -1790,15 +1782,15 @@
 .method public removeAllUpdateListeners()V
     .locals 1
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object v0, p0, Lm/j;->c:Ly/d;
+    iget-object v0, p0, Lo/j;->c:LA/e;
 
-    invoke-virtual {v0}, Ly/a;->removeAllUpdateListeners()V
+    invoke-virtual {v0}, LA/a;->removeAllUpdateListeners()V
 
-    iget-object p0, p0, Lm/j;->h:Lm/j$h;
+    iget-object p0, p0, Lo/j;->h:Lo/j$h;
 
-    invoke-virtual {v0, p0}, Ly/a;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {v0, p0}, LA/a;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     return-void
 .end method
@@ -1806,18 +1798,18 @@
 .method public removeAnimatorListener(Landroid/animation/Animator$AnimatorListener;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    invoke-virtual {p0, p1}, Ly/a;->removeListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {p0, p1}, LA/a;->removeListener(Landroid/animation/Animator$AnimatorListener;)V
 
     return-void
 .end method
 
-.method public removeLottieOnCompositionLoadedListener(Lm/o;)Z
+.method public removeLottieOnCompositionLoadedListener(Lo/o;)Z
     .locals 0
-    .param p1    # Lm/o;
+    .param p1    # Lo/o;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
@@ -1834,31 +1826,31 @@
 .method public removeUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    invoke-virtual {p0, p1}, Ly/a;->removeUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {p0, p1}, LA/a;->removeUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     return-void
 .end method
 
-.method public resolveKeyPath(Lr/e;)Ljava/util/List;
+.method public resolveKeyPath(Lt/e;)Ljava/util/List;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lr/e;",
+            "Lt/e;",
             ")",
             "Ljava/util/List<",
-            "Lr/e;",
+            "Lt/e;",
             ">;"
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1}, Lm/j;->g(Lr/e;)Ljava/util/List;
+    invoke-virtual {p0, p1}, Lo/j;->g(Lt/e;)Ljava/util/List;
 
     move-result-object p0
 
@@ -1876,35 +1868,34 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {v0}, Lm/j;->h()V
+    invoke-virtual {v0}, Lo/j;->h()V
 
     invoke-direct {p0}, Lcom/airbnb/lottie/LottieAnimationView;->enableOrDisableHardwareLayer()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x1
 
     iput-boolean v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->wasAnimatingWhenNotShown:Z
 
-    :goto_0
     return-void
 .end method
 
 .method public reverseAnimationSpeed()V
     .locals 1
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    iget v0, p0, Ly/d;->c:F
+    iget v0, p0, LA/e;->c:F
 
     neg-float v0, v0
 
-    iput v0, p0, Ly/d;->c:F
+    iput v0, p0, LA/e;->c:F
 
     return-void
 .end method
@@ -1935,7 +1926,7 @@
     move-result-object v0
 
     .line 7
-    invoke-static {v0, p1}, Lm/e;->f(Landroid/content/Context;I)Ljava/lang/String;
+    invoke-static {v0, p1}, Lo/e;->f(Landroid/content/Context;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1950,11 +1941,11 @@
     move-result-object v0
 
     .line 10
-    new-instance v3, Lm/h;
+    new-instance v3, Lo/h;
 
-    invoke-direct {v3, v2, v0, p1}, Lm/h;-><init>(Ljava/lang/ref/WeakReference;Landroid/content/Context;I)V
+    invoke-direct {v3, v2, v0, p1}, Lo/h;-><init>(Ljava/lang/ref/WeakReference;Landroid/content/Context;I)V
 
-    invoke-static {v1, v3}, Lm/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lm/r;
+    invoke-static {v1, v3}, Lo/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lo/r;
 
     move-result-object p1
 
@@ -1966,7 +1957,7 @@
 
     move-result-object v1
 
-    sget-object v2, Lm/e;->a:Ljava/util/HashMap;
+    sget-object v2, Lo/e;->a:Ljava/util/HashMap;
 
     .line 12
     new-instance v2, Ljava/lang/ref/WeakReference;
@@ -1979,17 +1970,17 @@
     move-result-object v1
 
     .line 14
-    new-instance v3, Lm/h;
+    new-instance v3, Lo/h;
 
-    invoke-direct {v3, v2, v1, p1}, Lm/h;-><init>(Ljava/lang/ref/WeakReference;Landroid/content/Context;I)V
+    invoke-direct {v3, v2, v1, p1}, Lo/h;-><init>(Ljava/lang/ref/WeakReference;Landroid/content/Context;I)V
 
-    invoke-static {v0, v3}, Lm/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lm/r;
+    invoke-static {v0, v3}, Lo/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lo/r;
 
     move-result-object p1
 
     .line 15
     :goto_0
-    invoke-direct {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Lm/r;)V
+    invoke-direct {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Lo/r;)V
 
     return-void
 .end method
@@ -2002,16 +1993,16 @@
     .end param
 
     .line 1
-    new-instance v0, Lm/i;
+    new-instance v0, Lo/i;
 
-    invoke-direct {v0, p1, p2}, Lm/i;-><init>(Ljava/io/InputStream;Ljava/lang/String;)V
+    invoke-direct {v0, p1, p2}, Lo/i;-><init>(Ljava/io/InputStream;Ljava/lang/String;)V
 
-    invoke-static {p2, v0}, Lm/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lm/r;
+    invoke-static {p2, v0}, Lo/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lo/r;
 
     move-result-object p1
 
     .line 2
-    invoke-direct {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Lm/r;)V
+    invoke-direct {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Lo/r;)V
 
     return-void
 .end method
@@ -2037,13 +2028,13 @@
 
     move-result-object v0
 
-    sget-object v1, Lm/e;->a:Ljava/util/HashMap;
+    sget-object v1, Lo/e;->a:Ljava/util/HashMap;
 
     .line 20
     const-string v1, "asset_"
 
     .line 21
-    invoke-static {v1, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2053,11 +2044,11 @@
     move-result-object v0
 
     .line 23
-    new-instance v2, Lm/g;
+    new-instance v2, Lo/g;
 
-    invoke-direct {v2, v0, p1, v1}, Lm/g;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v2, v0, p1, v1}, Lo/g;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {v1, v2}, Lm/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lm/r;
+    invoke-static {v1, v2}, Lo/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lo/r;
 
     move-result-object p1
 
@@ -2069,7 +2060,7 @@
 
     move-result-object v0
 
-    sget-object v1, Lm/e;->a:Ljava/util/HashMap;
+    sget-object v1, Lo/e;->a:Ljava/util/HashMap;
 
     .line 25
     invoke-virtual {v0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
@@ -2077,19 +2068,19 @@
     move-result-object v0
 
     .line 26
-    new-instance v1, Lm/g;
+    new-instance v1, Lo/g;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, v0, p1, v2}, Lm/g;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, p1, v2}, Lo/g;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {v2, v1}, Lm/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lm/r;
+    invoke-static {v2, v1}, Lo/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lo/r;
 
     move-result-object p1
 
     .line 27
     :goto_0
-    invoke-direct {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Lm/r;)V
+    invoke-direct {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Lo/r;)V
 
     return-void
 .end method
@@ -2139,19 +2130,19 @@
 
     move-result-object v0
 
-    sget-object v1, Lm/e;->a:Ljava/util/HashMap;
+    sget-object v1, Lo/e;->a:Ljava/util/HashMap;
 
     const-string/jumbo v1, "url_"
 
-    invoke-static {v1, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    new-instance v2, Lm/f;
+    new-instance v2, Lo/f;
 
-    invoke-direct {v2, v0, p1}, Lm/f;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-direct {v2, v0, p1}, Lo/f;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
-    invoke-static {v1, v2}, Lm/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lm/r;
+    invoke-static {v1, v2}, Lo/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lo/r;
 
     move-result-object p1
 
@@ -2162,18 +2153,18 @@
 
     move-result-object v0
 
-    new-instance v1, Lm/f;
+    new-instance v1, Lo/f;
 
-    invoke-direct {v1, v0, p1}, Lm/f;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-direct {v1, v0, p1}, Lo/f;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
     const/4 p1, 0x0
 
-    invoke-static {p1, v1}, Lm/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lm/r;
+    invoke-static {p1, v1}, Lo/e;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;)Lo/r;
 
     move-result-object p1
 
     :goto_0
-    invoke-direct {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Lm/r;)V
+    invoke-direct {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setCompositionTask(Lo/r;)V
 
     return-void
 .end method
@@ -2181,9 +2172,9 @@
 .method public setApplyingOpacityToLayersEnabled(Z)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iput-boolean p1, p0, Lm/j;->q:Z
+    iput-boolean p1, p0, Lo/j;->q:Z
 
     return-void
 .end method
@@ -2196,22 +2187,22 @@
     return-void
 .end method
 
-.method public setComposition(Lm/d;)V
+.method public setComposition(Lo/d;)V
     .locals 2
-    .param p1    # Lm/d;
+    .param p1    # Lo/d;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     invoke-virtual {v0, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->composition:Lm/d;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->composition:Lo/d;
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {v0, p1}, Lm/j;->i(Lm/d;)Z
+    invoke-virtual {v0, p1}, Lo/j;->i(Lo/d;)Z
 
     move-result p1
 
@@ -2221,20 +2212,20 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v1, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     if-ne v0, v1, :cond_0
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 p1, 0x0
 
     invoke-virtual {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    iget-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     invoke-virtual {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
@@ -2263,32 +2254,33 @@
 
     move-result-object p1
 
-    check-cast p1, Lm/o;
+    check-cast p1, Lo/o;
 
-    invoke-interface {p1}, Lm/o;->a()V
+    invoke-interface {p1}, Lo/o;->a()V
 
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 
-.method public setFailureListener(Lm/n;)V
+.method public setFailureListener(Lo/n;)V
     .locals 0
-    .param p1    # Lm/n;
+    .param p1    # Lo/n;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lm/n<",
+            "Lo/n<",
             "Ljava/lang/Throwable;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->failureListener:Lm/n;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->failureListener:Lo/n;
 
     return-void
 .end method
@@ -2305,12 +2297,12 @@
     return-void
 .end method
 
-.method public setFontAssetDelegate(Lm/a;)V
+.method public setFontAssetDelegate(Lo/a;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->l:Lq/a;
+    iget-object p0, p0, Lo/j;->l:Ls/a;
 
     return-void
 .end method
@@ -2318,19 +2310,19 @@
 .method public setFrame(I)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1}, Lm/j;->j(I)V
+    invoke-virtual {p0, p1}, Lo/j;->j(I)V
 
     return-void
 .end method
 
-.method public setImageAssetDelegate(Lm/b;)V
+.method public setImageAssetDelegate(Lo/b;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->j:Lq/b;
+    iget-object p0, p0, Lo/j;->j:Ls/b;
 
     return-void
 .end method
@@ -2338,9 +2330,9 @@
 .method public setImageAssetsFolder(Ljava/lang/String;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iput-object p1, p0, Lm/j;->k:Ljava/lang/String;
+    iput-object p1, p0, Lo/j;->k:Ljava/lang/String;
 
     return-void
 .end method
@@ -2379,9 +2371,9 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1}, Lm/j;->k(I)V
+    invoke-virtual {p0, p1}, Lo/j;->k(I)V
 
     return-void
 .end method
@@ -2390,9 +2382,9 @@
     .locals 0
 
     .line 2
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1}, Lm/j;->l(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Lo/j;->l(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -2406,36 +2398,35 @@
         .end annotation
     .end param
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object v0, p0, Lm/j;->b:Lm/d;
+    iget-object v0, p0, Lo/j;->b:Lo/d;
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lm/j;->g:Ljava/util/ArrayList;
+    iget-object v0, p0, Lo/j;->g:Ljava/util/ArrayList;
 
-    new-instance v1, Lm/l;
+    new-instance v1, Lo/l;
 
-    invoke-direct {v1, p0, p1}, Lm/l;-><init>(Lm/j;F)V
+    invoke-direct {v1, p0, p1}, Lo/l;-><init>(Lo/j;F)V
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget v1, v0, Lm/d;->k:F
+    iget v1, v0, Lo/d;->k:F
 
-    iget v0, v0, Lm/d;->l:F
+    iget v0, v0, Lo/d;->l:F
 
-    invoke-static {v1, v0, p1}, Ly/f;->d(FFF)F
+    invoke-static {v1, v0, p1}, LA/g;->d(FFF)F
 
     move-result p1
 
     float-to-int p1, p1
 
-    invoke-virtual {p0, p1}, Lm/j;->k(I)V
+    invoke-virtual {p0, p1}, Lo/j;->k(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2443,9 +2434,9 @@
     .locals 0
 
     .line 3
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1, p2}, Lm/j;->m(II)V
+    invoke-virtual {p0, p1, p2}, Lo/j;->m(II)V
 
     return-void
 .end method
@@ -2454,9 +2445,9 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1}, Lm/j;->n(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Lo/j;->n(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -2465,9 +2456,9 @@
     .locals 0
 
     .line 2
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1, p2, p3}, Lm/j;->o(Ljava/lang/String;Ljava/lang/String;Z)V
+    invoke-virtual {p0, p1, p2, p3}, Lo/j;->o(Ljava/lang/String;Ljava/lang/String;Z)V
 
     return-void
 .end method
@@ -2487,9 +2478,9 @@
         .end annotation
     .end param
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1, p2}, Lm/j;->p(FF)V
+    invoke-virtual {p0, p1, p2}, Lo/j;->p(FF)V
 
     return-void
 .end method
@@ -2498,9 +2489,9 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1}, Lm/j;->q(I)V
+    invoke-virtual {p0, p1}, Lo/j;->q(I)V
 
     return-void
 .end method
@@ -2509,9 +2500,9 @@
     .locals 0
 
     .line 2
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1}, Lm/j;->r(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Lo/j;->r(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -2519,53 +2510,52 @@
 .method public setMinProgress(F)V
     .locals 2
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object v0, p0, Lm/j;->b:Lm/d;
+    iget-object v0, p0, Lo/j;->b:Lo/d;
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lm/j;->g:Ljava/util/ArrayList;
+    iget-object v0, p0, Lo/j;->g:Ljava/util/ArrayList;
 
-    new-instance v1, Lm/k;
+    new-instance v1, Lo/k;
 
-    invoke-direct {v1, p0, p1}, Lm/k;-><init>(Lm/j;F)V
+    invoke-direct {v1, p0, p1}, Lo/k;-><init>(Lo/j;F)V
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget v1, v0, Lm/d;->k:F
+    iget v1, v0, Lo/d;->k:F
 
-    iget v0, v0, Lm/d;->l:F
+    iget v0, v0, Lo/d;->l:F
 
-    invoke-static {v1, v0, p1}, Ly/f;->d(FFF)F
+    invoke-static {v1, v0, p1}, LA/g;->d(FFF)F
 
     move-result p1
 
     float-to-int p1, p1
 
-    invoke-virtual {p0, p1}, Lm/j;->q(I)V
+    invoke-virtual {p0, p1}, Lo/j;->q(I)V
 
-    :goto_0
     return-void
 .end method
 
 .method public setPerformanceTrackingEnabled(Z)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iput-boolean p1, p0, Lm/j;->p:Z
+    iput-boolean p1, p0, Lo/j;->p:Z
 
-    iget-object p0, p0, Lm/j;->b:Lm/d;
+    iget-object p0, p0, Lo/j;->b:Lo/d;
 
     if-eqz p0, :cond_0
 
-    iget-object p0, p0, Lm/d;->a:Lm/s;
+    iget-object p0, p0, Lo/d;->a:Lo/s;
 
-    iput-boolean p1, p0, Lm/s;->a:Z
+    iput-boolean p1, p0, Lo/s;->a:Z
 
     :cond_0
     return-void
@@ -2580,17 +2570,17 @@
         .end annotation
     .end param
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1}, Lm/j;->s(F)V
+    invoke-virtual {p0, p1}, Lo/j;->s(F)V
 
     return-void
 .end method
 
-.method public setRenderMode(Lm/u;)V
+.method public setRenderMode(Lo/u;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->renderMode:Lm/u;
+    iput-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->renderMode:Lo/u;
 
     invoke-direct {p0}, Lcom/airbnb/lottie/LottieAnimationView;->enableOrDisableHardwareLayer()V
 
@@ -2600,9 +2590,9 @@
 .method public setRepeatCount(I)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0, p1}, Lm/j;->t(I)V
+    invoke-virtual {p0, p1}, Lo/j;->t(I)V
 
     return-void
 .end method
@@ -2610,11 +2600,11 @@
 .method public setRepeatMode(I)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    invoke-virtual {p0, p1}, Ly/d;->setRepeatMode(I)V
+    invoke-virtual {p0, p1}, LA/e;->setRepeatMode(I)V
 
     return-void
 .end method
@@ -2622,9 +2612,9 @@
 .method public setSafeMode(Z)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iput-boolean p1, p0, Lm/j;->f:Z
+    iput-boolean p1, p0, Lo/j;->f:Z
 
     return-void
 .end method
@@ -2632,15 +2622,15 @@
 .method public setScale(F)V
     .locals 1
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {v0, p1}, Lm/j;->u(F)V
+    invoke-virtual {v0, p1}, Lo/j;->u(F)V
 
     invoke-virtual {p0}, Landroid/widget/ImageView;->getDrawable()Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
-    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object v0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     if-ne p1, v0, :cond_0
 
@@ -2648,7 +2638,7 @@
 
     invoke-virtual {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    iget-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p1, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     invoke-virtual {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
@@ -2661,11 +2651,11 @@
 
     invoke-super {p0, p1}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     if-eqz p0, :cond_0
 
-    iput-object p1, p0, Lm/j;->i:Landroid/widget/ImageView$ScaleType;
+    iput-object p1, p0, Lo/j;->i:Landroid/widget/ImageView$ScaleType;
 
     :cond_0
     return-void
@@ -2674,19 +2664,19 @@
 .method public setSpeed(F)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    iput p1, p0, Ly/d;->c:F
+    iput p1, p0, LA/e;->c:F
 
     return-void
 .end method
 
-.method public setTextDelegate(Lm/w;)V
+.method public setTextDelegate(Lo/w;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -2702,9 +2692,9 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lm/j;
+    iget-object p0, p0, Lcom/airbnb/lottie/LottieAnimationView;->lottieDrawable:Lo/j;
 
-    invoke-virtual {p0}, Lm/j;->e()Lq/b;
+    invoke-virtual {p0}, Lo/j;->e()Ls/b;
 
     move-result-object v0
 
@@ -2714,12 +2704,12 @@
 
     const-string p0, "Cannot update bitmap. Most likely the drawable is not added to a View which prevents Lottie from getting a Context."
 
-    invoke-static {p0}, Ly/c;->b(Ljava/lang/String;)V
+    invoke-static {p0}, LA/d;->b(Ljava/lang/String;)V
 
-    goto :goto_1
+    return-object v1
 
     :cond_0
-    iget-object v2, v0, Lq/b;->c:Ljava/util/HashMap;
+    iget-object v2, v0, Ls/b;->c:Ljava/util/HashMap;
 
     if-nez p2, :cond_1
 
@@ -2727,13 +2717,11 @@
 
     move-result-object p1
 
-    check-cast p1, Lm/m;
+    check-cast p1, Lo/m;
 
-    iget-object p2, p1, Lm/m;->d:Landroid/graphics/Bitmap;
+    iget-object p2, p1, Lo/m;->d:Landroid/graphics/Bitmap;
 
-    iput-object v1, p1, Lm/m;->d:Landroid/graphics/Bitmap;
-
-    move-object v1, p2
+    iput-object v1, p1, Lo/m;->d:Landroid/graphics/Bitmap;
 
     goto :goto_0
 
@@ -2742,15 +2730,16 @@
 
     move-result-object v1
 
-    check-cast v1, Lm/m;
+    check-cast v1, Lo/m;
 
-    iget-object v1, v1, Lm/m;->d:Landroid/graphics/Bitmap;
+    iget-object v1, v1, Lo/m;->d:Landroid/graphics/Bitmap;
 
-    invoke-virtual {v0, p2, p1}, Lq/b;->a(Landroid/graphics/Bitmap;Ljava/lang/String;)V
+    invoke-virtual {v0, p2, p1}, Ls/b;->a(Landroid/graphics/Bitmap;Ljava/lang/String;)V
+
+    move-object p2, v1
 
     :goto_0
-    invoke-virtual {p0}, Lm/j;->invalidateSelf()V
+    invoke-virtual {p0}, Lo/j;->invalidateSelf()V
 
-    :goto_1
-    return-object v1
+    return-object p2
 .end method

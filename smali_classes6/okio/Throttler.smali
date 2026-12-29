@@ -22,7 +22,7 @@
         "bytesPerSecond",
         "waitByteCount",
         "maxByteCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "(JJJ)V",
         "byteCount",
         "take$okio",
@@ -147,11 +147,11 @@
     iget-wide p5, p0, Lokio/Throttler;->maxByteCount:J
 
     :cond_1
-    move-wide v5, p5
-
     move-object v0, p0
 
     move-wide v1, p1
+
+    move-wide v5, p5
 
     invoke-virtual/range {v0 .. v6}, Lokio/Throttler;->bytesPerSecond(JJJ)V
 
@@ -373,7 +373,7 @@
     invoke-interface {p0}, Ljava/util/concurrent/locks/Condition;->signalAll()V
 
     .line 9
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -440,7 +440,7 @@
 .method public final sink(Lokio/Sink;)Lokio/Sink;
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -454,7 +454,7 @@
 .method public final source(Lokio/Source;)Lokio/Source;
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -101,7 +101,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
     invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
@@ -190,7 +190,7 @@
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     add-int/2addr v0, v1
@@ -223,7 +223,7 @@
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object v0, p0, Lcom/google/android/material/shape/InterpolateOnScrollPositionChangeHelper;->materialShapeDrawable:Lcom/google/android/material/shape/MaterialShapeDrawable;

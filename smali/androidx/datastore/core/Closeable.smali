@@ -11,7 +11,7 @@
     d2 = {
         "Landroidx/datastore/core/Closeable;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "datastore-core_release"

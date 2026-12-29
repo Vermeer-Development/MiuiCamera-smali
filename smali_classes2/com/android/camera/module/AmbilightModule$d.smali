@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/module/AmbilightModule$d;
-.super LP/c;
+.super LR/c;
 .source "SourceFile"
 
 

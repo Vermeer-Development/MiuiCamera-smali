@@ -41,7 +41,7 @@
 
     const-string v2, "sttextcapstyped233type"
 
-    invoke-static {v0, v1, v2}, LA/O;->g(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;)Lorg/apache/xmlbeans/SchemaComponent;
+    invoke-static {v0, v1, v2}, LC/s2;->h(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;)Lorg/apache/xmlbeans/SchemaComponent;
 
     move-result-object v0
 

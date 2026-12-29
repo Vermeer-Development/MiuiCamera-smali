@@ -129,7 +129,7 @@
         "writeTimeoutMillis",
         "-deprecated_pingIntervalMillis",
         "pingIntervalMillis",
-        "Lkf/A;",
+        "Lnf/x;",
         "verifyClientState",
         "Lokhttp3/Dispatcher;",
         "Lokhttp3/ConnectionPool;",
@@ -865,7 +865,7 @@
     :cond_2
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo v0, "x509TrustManager == null"
+    const-string v0, "x509TrustManager == null"
 
     invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
@@ -883,7 +883,7 @@
     :cond_4
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo v0, "sslSocketFactory == null"
+    const-string v0, "sslSocketFactory == null"
 
     invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
@@ -1456,7 +1456,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lokhttp3/internal/ws/RealWebSocket;
+    new-instance v1, Lokhttp3/internal/ws/RealWebSocket;
 
     sget-object v2, Lokhttp3/internal/concurrent/TaskRunner;->INSTANCE:Lokhttp3/internal/concurrent/TaskRunner;
 
@@ -1464,15 +1464,13 @@
 
     invoke-direct {v5}, Ljava/util/Random;-><init>()V
 
-    iget v1, p0, Lokhttp3/OkHttpClient;->pingIntervalMillis:I
+    iget v0, p0, Lokhttp3/OkHttpClient;->pingIntervalMillis:I
 
-    int-to-long v6, v1
+    int-to-long v6, v0
 
     const/4 v8, 0x0
 
     iget-wide v9, p0, Lokhttp3/OkHttpClient;->minWebSocketMessageToCompress:J
-
-    move-object v1, v0
 
     move-object v3, p1
 
@@ -1480,9 +1478,9 @@
 
     invoke-direct/range {v1 .. v10}, Lokhttp3/internal/ws/RealWebSocket;-><init>(Lokhttp3/internal/concurrent/TaskRunner;Lokhttp3/Request;Lokhttp3/WebSocketListener;Ljava/util/Random;JLokhttp3/internal/ws/WebSocketExtensions;J)V
 
-    invoke-virtual {v0, p0}, Lokhttp3/internal/ws/RealWebSocket;->connect(Lokhttp3/OkHttpClient;)V
+    invoke-virtual {v1, p0}, Lokhttp3/internal/ws/RealWebSocket;->connect(Lokhttp3/OkHttpClient;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public final pingIntervalMillis()I

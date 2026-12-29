@@ -39,33 +39,29 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 14
+    .locals 8
 
-    new-instance v6, Lcom/bumptech/glide/load/engine/LoadPath;
+    new-instance v0, Lcom/bumptech/glide/load/engine/LoadPath;
 
-    new-instance v0, Lcom/bumptech/glide/load/engine/DecodePath;
+    new-instance v1, Lcom/bumptech/glide/load/engine/DecodePath;
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+    sget-object v5, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
-    move-result-object v11
+    new-instance v6, Lcom/bumptech/glide/load/resource/transcode/UnitTranscoder;
 
-    new-instance v12, Lcom/bumptech/glide/load/resource/transcode/UnitTranscoder;
+    invoke-direct {v6}, Lcom/bumptech/glide/load/resource/transcode/UnitTranscoder;-><init>()V
 
-    invoke-direct {v12}, Lcom/bumptech/glide/load/resource/transcode/UnitTranscoder;-><init>()V
+    const/4 v7, 0x0
 
-    const/4 v13, 0x0
+    const-class v2, Ljava/lang/Object;
 
-    const-class v8, Ljava/lang/Object;
+    const-class v3, Ljava/lang/Object;
 
-    const-class v9, Ljava/lang/Object;
+    const-class v4, Ljava/lang/Object;
 
-    const-class v10, Ljava/lang/Object;
+    invoke-direct/range {v1 .. v7}, Lcom/bumptech/glide/load/engine/DecodePath;-><init>(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/Class;Ljava/util/List;Lcom/bumptech/glide/load/resource/transcode/ResourceTranscoder;Landroidx/core/util/Pools$Pool;)V
 
-    move-object v7, v0
-
-    invoke-direct/range {v7 .. v13}, Lcom/bumptech/glide/load/engine/DecodePath;-><init>(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/Class;Ljava/util/List;Lcom/bumptech/glide/load/resource/transcode/ResourceTranscoder;Landroidx/core/util/Pools$Pool;)V
-
-    invoke-static {v0}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v1}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v4
 
@@ -77,11 +73,9 @@
 
     const-class v3, Ljava/lang/Object;
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/bumptech/glide/load/engine/LoadPath;-><init>(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/Class;Ljava/util/List;Landroidx/core/util/Pools$Pool;)V
 
-    sput-object v6, Lcom/bumptech/glide/provider/LoadPathCache;->NO_PATHS_SIGNAL:Lcom/bumptech/glide/load/engine/LoadPath;
+    sput-object v0, Lcom/bumptech/glide/provider/LoadPathCache;->NO_PATHS_SIGNAL:Lcom/bumptech/glide/load/engine/LoadPath;
 
     return-void
 .end method
@@ -181,7 +175,7 @@
     :try_start_0
     iget-object p3, p0, Lcom/bumptech/glide/provider/LoadPathCache;->cache:Landroidx/collection/ArrayMap;
 
-    invoke-virtual {p3, p1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p3, p1}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p3
 

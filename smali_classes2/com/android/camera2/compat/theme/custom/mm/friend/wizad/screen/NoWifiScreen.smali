@@ -92,7 +92,7 @@
 
     invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    const v1, 0x7f140727
+    const v1, 0x7f140783
 
     invoke-virtual {p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->setAlertDialogTitle(I)V
 
@@ -120,7 +120,7 @@
 
     move-result-object v0
 
-    const v2, 0x7f14059e
+    const v2, 0x7f1405e7
 
     invoke-virtual {v0, v2}, Landroid/widget/TextView;->setText(I)V
 
@@ -128,23 +128,23 @@
 
     move-result-object v0
 
-    new-instance v1, LN2/a;
+    new-instance v1, LM2/d;
 
-    const/4 v2, 0x7
+    const/4 v2, 0x4
 
-    invoke-direct {v1, p0, v2}, LN2/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LM2/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string v0, "key_multi_link_click"
 
-    iput-object v0, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object v0, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v0, LUb/f;
+    new-instance v0, LWb/f;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -152,29 +152,29 @@
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v0, p0, LUb/h;->b:LUb/f;
+    iput-object v0, p0, LWb/h;->b:LWb/f;
 
     const-string v0, "attr_feature_name"
 
     const-string/jumbo v1, "tips_network_not_connected"
 
-    invoke-virtual {p0, v1, v0}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v1, v0}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     return-void
 .end method
@@ -198,16 +198,16 @@
 
     check-cast p0, Landroid/widget/TextView;
 
-    sget-boolean v0, LG7/c;->m:Z
+    sget-boolean v0, LI7/d;->m:Z
 
     if-eqz v0, :cond_0
 
-    const v0, 0x7f140719
+    const v0, 0x7f140775
 
     goto :goto_0
 
     :cond_0
-    const v0, 0x7f14071a
+    const v0, 0x7f140776
 
     :goto_0
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->setText(I)V

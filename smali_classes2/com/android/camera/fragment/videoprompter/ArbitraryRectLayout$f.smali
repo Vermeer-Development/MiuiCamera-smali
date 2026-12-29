@@ -1,112 +1,200 @@
-.class public final enum Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
-.super Ljava/lang/Enum;
+.class public final Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+.super Lmiuix/animation/listener/TransitionListener;
 .source "SourceFile"
 
 
 # annotations
-.annotation system Ldalvik/annotation/EnclosingClass;
-    value = Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->getZoomInTransitionListener()Lmiuix/animation/listener/TransitionListener;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x4019
-    name = "f"
-.end annotation
-
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Enum<",
-        "Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;",
-        ">;"
-    }
+    accessFlags = 0x1
+    name = null
 .end annotation
 
 
-# static fields
-.field public static final enum a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+# instance fields
+.field public final synthetic a:Ljava/lang/String;
 
-.field public static final enum b:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+.field public final synthetic b:Ljava/lang/String;
 
-.field public static final enum c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+.field public final synthetic c:Z
 
-.field public static final synthetic d:[Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+.field public final synthetic d:Landroid/graphics/RectF;
+
+.field public final synthetic e:Z
+
+.field public final synthetic f:Landroid/graphics/RectF;
+
+.field public final synthetic g:Z
+
+.field public final synthetic h:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;Ljava/lang/String;Ljava/lang/String;ZLandroid/graphics/RectF;ZLandroid/graphics/RectF;Z)V
+    .locals 0
 
-    new-instance v0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iput-object p1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->h:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
-    const-string v1, "STATE_IDLE"
+    iput-object p2, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->a:Ljava/lang/String;
 
-    const/4 v2, 0x0
+    iput-object p3, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->b:Ljava/lang/String;
 
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput-boolean p4, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->c:Z
 
-    sput-object v0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iput-object p5, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->d:Landroid/graphics/RectF;
 
-    new-instance v1, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iput-boolean p6, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->e:Z
 
-    const-string v2, "STATE_DRAGGING"
+    iput-object p7, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->f:Landroid/graphics/RectF;
 
-    const/4 v3, 0x1
+    iput-boolean p8, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->g:Z
 
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v1, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->b:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
-
-    new-instance v2, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
-
-    const-string v3, "STATE_ZOOMING"
-
-    const/4 v4, 0x2
-
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v2, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
-
-    filled-new-array {v0, v1, v2}, [Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
-
-    move-result-object v0
-
-    sput-object v0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->d:[Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    invoke-direct {p0}, Lmiuix/animation/listener/TransitionListener;-><init>()V
 
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 0
 
-    const/4 p0, 0x0
+# virtual methods
+.method public final onUpdate(Ljava/lang/Object;Ljava/util/Collection;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Ljava/util/Collection<",
+            "Lmiuix/animation/listener/UpdateInfo;",
+            ">;)V"
+        }
+    .end annotation
 
-    throw p0
-.end method
+    invoke-super {p0, p1, p2}, Lmiuix/animation/listener/TransitionListener;->onUpdate(Ljava/lang/Object;Ljava/util/Collection;)V
 
-.method public static valueOf(Ljava/lang/String;)Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
-    .locals 1
+    if-eqz p2, :cond_5
 
-    const-class v0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->a:Ljava/lang/String;
 
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    invoke-static {p2, p1}, Lmiuix/animation/listener/UpdateInfo;->findByName(Ljava/util/Collection;Ljava/lang/String;)Lmiuix/animation/listener/UpdateInfo;
 
-    move-result-object p0
+    move-result-object p1
 
-    check-cast p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    if-nez p1, :cond_0
 
-    return-object p0
-.end method
+    goto :goto_2
 
-.method public static values()[Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
-    .locals 1
+    :cond_0
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->b:Ljava/lang/String;
 
-    sget-object v0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->d:[Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    invoke-static {p2, v0}, Lmiuix/animation/listener/UpdateInfo;->findByName(Ljava/util/Collection;Ljava/lang/String;)Lmiuix/animation/listener/UpdateInfo;
 
-    invoke-virtual {v0}, [Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->clone()Ljava/lang/Object;
+    move-result-object p2
 
-    move-result-object v0
+    if-nez p2, :cond_1
 
-    check-cast v0, [Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    goto :goto_2
 
-    return-object v0
+    :cond_1
+    invoke-virtual {p1}, Lmiuix/animation/listener/UpdateInfo;->getFloatValue()F
+
+    move-result p1
+
+    invoke-virtual {p2}, Lmiuix/animation/listener/UpdateInfo;->getFloatValue()F
+
+    move-result p2
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->d:Landroid/graphics/RectF;
+
+    iget-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->c:Z
+
+    if-eqz v1, :cond_2
+
+    iget v1, v0, Landroid/graphics/RectF;->right:F
+
+    sub-float/2addr v1, p2
+
+    iput v1, v0, Landroid/graphics/RectF;->left:F
+
+    goto :goto_0
+
+    :cond_2
+    iget v1, v0, Landroid/graphics/RectF;->left:F
+
+    add-float/2addr v1, p2
+
+    iput v1, v0, Landroid/graphics/RectF;->right:F
+
+    :goto_0
+    iget-boolean p2, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->e:Z
+
+    if-eqz p2, :cond_3
+
+    iget p2, v0, Landroid/graphics/RectF;->bottom:F
+
+    sub-float/2addr p2, p1
+
+    iput p2, v0, Landroid/graphics/RectF;->top:F
+
+    goto :goto_1
+
+    :cond_3
+    iget p2, v0, Landroid/graphics/RectF;->top:F
+
+    add-float/2addr p2, p1
+
+    iput p2, v0, Landroid/graphics/RectF;->bottom:F
+
+    :goto_1
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->f:Landroid/graphics/RectF;
+
+    invoke-virtual {p1, v0}, Landroid/graphics/RectF;->set(Landroid/graphics/RectF;)V
+
+    iget-object p2, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->h:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
+
+    iget-boolean p0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->g:Z
+
+    if-eqz p0, :cond_4
+
+    invoke-static {p1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->l(Landroid/graphics/RectF;)V
+
+    :cond_4
+    iget-object p0, p2, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->e:Landroid/view/ViewGroup$MarginLayoutParams;
+
+    iget v0, p1, Landroid/graphics/RectF;->left:F
+
+    invoke-static {v0}, Ljava/lang/Math;->round(F)I
+
+    move-result v0
+
+    iget v1, p1, Landroid/graphics/RectF;->right:F
+
+    invoke-static {v1}, Ljava/lang/Math;->round(F)I
+
+    move-result v1
+
+    invoke-virtual {p2, v0, v1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->j(II)I
+
+    move-result v0
+
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
+
+    iget-object p0, p2, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->e:Landroid/view/ViewGroup$MarginLayoutParams;
+
+    iget p1, p1, Landroid/graphics/RectF;->top:F
+
+    invoke-static {p1}, Ljava/lang/Math;->round(F)I
+
+    move-result p1
+
+    iput p1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+
+    iget-object p0, p2, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->e:Landroid/view/ViewGroup$MarginLayoutParams;
+
+    invoke-virtual {p2, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    :cond_5
+    :goto_2
+    return-void
 .end method

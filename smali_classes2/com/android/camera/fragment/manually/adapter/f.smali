@@ -37,15 +37,15 @@
 
 .field public c:I
 
-.field public final d:Li2/k;
+.field public final d:Lk2/o;
 
-.field public final e:Lb0/X0;
+.field public final e:Ld0/V0;
 
 .field public final f:I
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lb0/X0;ILi2/k;)V
+.method public constructor <init>(Landroid/content/Context;Ld0/V0;ILk2/o;)V
     .locals 1
 
     invoke-direct {p0}, Lcom/android/camera/fragment/manually/adapter/b;-><init>()V
@@ -60,33 +60,33 @@
 
     iput v0, p0, Lcom/android/camera/fragment/manually/adapter/f;->c:I
 
-    sget-object v0, Lb0/X0;->g:Ljava/util/List;
+    sget-object v0, Ld0/V0;->g:Ljava/util/List;
 
     iput-object v0, p0, Lcom/android/camera/fragment/manually/adapter/f;->b:Ljava/util/List;
 
-    sget-object v0, Lb0/X0;->i:Ljava/util/HashMap;
+    sget-object v0, Ld0/V0;->i:Ljava/util/HashMap;
 
     iput-object v0, p0, Lcom/android/camera/fragment/manually/adapter/f;->a:Ljava/util/HashMap;
 
-    iput-object p2, p0, Lcom/android/camera/fragment/manually/adapter/f;->e:Lb0/X0;
+    iput-object p2, p0, Lcom/android/camera/fragment/manually/adapter/f;->e:Ld0/V0;
 
     iput p3, p0, Lcom/android/camera/fragment/manually/adapter/f;->f:I
 
-    iput-object p4, p0, Lcom/android/camera/fragment/manually/adapter/f;->d:Li2/k;
+    iput-object p4, p0, Lcom/android/camera/fragment/manually/adapter/f;->d:Lk2/o;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/c$a;->initStyle(Landroid/content/Context;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ui/b$a;->initStyle(Landroid/content/Context;)V
 
-    iget-object p1, p0, Lcom/android/camera/ui/c$a;->mTextPaint:Landroid/graphics/Paint;
+    iget-object p1, p0, Lcom/android/camera/ui/b$a;->mTextPaint:Landroid/graphics/Paint;
 
     sget-object p2, Landroid/graphics/Paint$Align;->CENTER:Landroid/graphics/Paint$Align;
 
     invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    iget-object p1, p1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p1, p1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->F0()I
+    invoke-virtual {p1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->F0()I
 
     move-result p1
 
@@ -94,29 +94,29 @@
 
     if-ne p1, p2, :cond_0
 
-    new-instance p1, Ls5/d;
+    new-instance p1, Lu5/d;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     const/4 p2, 0x0
 
-    iput-object p2, p1, Ls5/d;->a:Ljava/lang/String;
+    iput-object p2, p1, Lu5/d;->a:Ljava/lang/String;
 
     const/4 p3, 0x0
 
-    iput p3, p1, Ls5/d;->b:I
+    iput p3, p1, Lu5/d;->b:I
 
-    iput-object p2, p1, Ls5/d;->c:Ljava/lang/String;
+    iput-object p2, p1, Lu5/d;->c:Ljava/lang/String;
 
     const/4 p3, 0x2
 
-    iput p3, p1, Ls5/d;->d:I
+    iput p3, p1, Lu5/d;->d:I
 
-    iput-object p2, p1, Ls5/d;->f:Lcom/android/camera/ui/c$a$b;
+    iput-object p2, p1, Lu5/d;->f:Lcom/android/camera/ui/b$a$b;
 
-    iput p3, p1, Ls5/d;->e:I
+    iput p3, p1, Lu5/d;->e:I
 
-    invoke-virtual {p0, p1, p2, p2}, Lcom/android/camera/ui/c$a;->initDataList(Ls5/d;Ljava/util/List;Ljava/lang/String;)V
+    invoke-virtual {p0, p1, p2, p2}, Lcom/android/camera/ui/b$a;->initDataList(Lu5/d;Ljava/util/List;Ljava/lang/String;)V
 
     :cond_0
     return-void
@@ -143,10 +143,10 @@
 
     if-ne v0, p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-virtual {p0, v0, p1}, Lcom/android/camera/ui/c$a;->performValueChangedVibrator(II)V
+    invoke-virtual {p0, v0, p1}, Lcom/android/camera/ui/b$a;->performValueChangedVibrator(II)V
 
     iput p1, p0, Lcom/android/camera/fragment/manually/adapter/f;->c:I
 
@@ -160,25 +160,25 @@
 
     move-result p1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/manually/adapter/f;->e:Lb0/X0;
+    iget-object v0, p0, Lcom/android/camera/fragment/manually/adapter/f;->e:Ld0/V0;
 
     iget v1, p0, Lcom/android/camera/fragment/manually/adapter/f;->f:I
 
-    invoke-virtual {v0, v1}, Lb0/X0;->h(I)I
+    invoke-virtual {v0, v1}, Ld0/V0;->h(I)I
 
     move-result v2
 
     if-eq p1, v2, :cond_2
 
-    invoke-virtual {v0, v1, p1}, Lb0/X0;->k(II)V
+    invoke-virtual {v0, v1, p1}, Ld0/V0;->k(II)V
 
     invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-virtual {v0, v1, v3}, Lb0/X0;->d(ILjava/lang/String;)V
+    invoke-virtual {v0, v1, v3}, Ld0/V0;->d(ILjava/lang/String;)V
 
-    iget-object v4, p0, Lcom/android/camera/fragment/manually/adapter/f;->d:Li2/k;
+    iget-object v4, p0, Lcom/android/camera/fragment/manually/adapter/f;->d:Lk2/o;
 
     if-eqz v4, :cond_1
 
@@ -194,27 +194,28 @@
 
     const/4 v10, 0x1
 
-    iget-object v5, p0, Lcom/android/camera/fragment/manually/adapter/f;->e:Lb0/X0;
+    iget-object v5, p0, Lcom/android/camera/fragment/manually/adapter/f;->e:Ld0/V0;
 
     const/4 v8, 0x1
 
-    invoke-interface/range {v4 .. v10}, Li2/k;->onManuallyDataChanged(Lcom/android/camera/data/data/c;Ljava/lang/String;Ljava/lang/String;ZII)V
+    invoke-interface/range {v4 .. v10}, Lk2/o;->onManuallyDataChanged(Lcom/android/camera/data/data/c;Ljava/lang/String;Ljava/lang/String;ZII)V
 
     :cond_1
     invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera/ui/c$a;->mCurrentValue:Ljava/lang/String;
+    iput-object p1, p0, Lcom/android/camera/ui/b$a;->mCurrentValue:Ljava/lang/String;
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
 .method public final draw(ILandroid/graphics/Canvas;ZIFI)V
     .locals 0
 
-    invoke-super/range {p0 .. p6}, Lcom/android/camera/ui/c$a;->draw(ILandroid/graphics/Canvas;ZIFI)V
+    invoke-super/range {p0 .. p6}, Lcom/android/camera/ui/b$a;->draw(ILandroid/graphics/Canvas;ZIFI)V
 
     if-eqz p3, :cond_0
 
@@ -224,9 +225,9 @@
 
     move-result-object p5
 
-    invoke-virtual {p0, p2, p4, p5}, Lcom/android/camera/ui/c$a;->drawText(Landroid/graphics/Canvas;ZLjava/lang/String;)V
+    invoke-virtual {p0, p2, p4, p5}, Lcom/android/camera/ui/b$a;->drawText(Landroid/graphics/Canvas;ZLjava/lang/String;)V
 
-    iget p4, p0, Lcom/android/camera/ui/c$a;->mLineSelectWidth:F
+    iget p4, p0, Lcom/android/camera/ui/b$a;->mLineSelectWidth:F
 
     goto :goto_0
 
@@ -243,17 +244,17 @@
 
     move-result-object p5
 
-    invoke-virtual {p0, p2, p4, p5}, Lcom/android/camera/ui/c$a;->drawText(Landroid/graphics/Canvas;ZLjava/lang/String;)V
+    invoke-virtual {p0, p2, p4, p5}, Lcom/android/camera/ui/b$a;->drawText(Landroid/graphics/Canvas;ZLjava/lang/String;)V
 
-    iget p4, p0, Lcom/android/camera/ui/c$a;->mLineStopPointWidth:F
+    iget p4, p0, Lcom/android/camera/ui/b$a;->mLineStopPointWidth:F
 
     goto :goto_0
 
     :cond_1
-    iget p4, p0, Lcom/android/camera/ui/c$a;->mLineWidth:F
+    iget p4, p0, Lcom/android/camera/ui/b$a;->mLineWidth:F
 
     :goto_0
-    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/android/camera/ui/c$a;->drawLine(ILandroid/graphics/Canvas;ZF)V
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/android/camera/ui/b$a;->drawLine(ILandroid/graphics/Canvas;ZF)V
 
     return-void
 .end method
@@ -261,13 +262,13 @@
 .method public e(IZ)Ljava/lang/String;
     .locals 3
 
-    invoke-virtual {p0}, Lcom/android/camera/ui/c$a;->needSample()Z
+    invoke-virtual {p0}, Lcom/android/camera/ui/b$a;->needSample()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    iget v0, p0, Lcom/android/camera/ui/c$a;->mSampleInterval:I
+    iget v0, p0, Lcom/android/camera/ui/b$a;->mSampleInterval:I
 
     mul-int/2addr v0, p1
 
@@ -289,11 +290,11 @@
 
     move-result v0
 
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_2
 
-    iget-object p1, p0, Lcom/android/camera/ui/c$a;->mCurrentValue:Ljava/lang/String;
+    iget-object p1, p0, Lcom/android/camera/ui/b$a;->mCurrentValue:Ljava/lang/String;
 
-    if-nez p1, :cond_3
+    if-nez p1, :cond_1
 
     iget-object p0, p0, Lcom/android/camera/fragment/manually/adapter/f;->b:Ljava/util/List;
 
@@ -303,18 +304,21 @@
 
     invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
-    if-nez p2, :cond_2
+    return-object p1
+
+    :cond_2
+    if-nez p2, :cond_3
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/manually/adapter/f;->isStopPoint(I)Z
 
     move-result p1
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_3
 
     iget-object p0, p0, Lcom/android/camera/fragment/manually/adapter/f;->a:Ljava/util/HashMap;
 
@@ -328,16 +332,14 @@
 
     invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
-    goto :goto_1
-
-    :cond_2
-    const/4 p1, 0x0
+    return-object p0
 
     :cond_3
-    :goto_1
-    return-object p1
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
 .method public getCount()I
@@ -347,13 +349,13 @@
 
     move-result v0
 
-    invoke-virtual {p0}, Lcom/android/camera/ui/c$a;->needSample()Z
+    invoke-virtual {p0}, Lcom/android/camera/ui/b$a;->needSample()Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    iget p0, p0, Lcom/android/camera/ui/c$a;->mSampleInterval:I
+    iget p0, p0, Lcom/android/camera/ui/b$a;->mSampleInterval:I
 
     add-int/2addr v0, p0
 
@@ -380,13 +382,13 @@
 .method public isStopPoint(I)Z
     .locals 1
 
-    invoke-virtual {p0}, Lcom/android/camera/ui/c$a;->needSample()Z
+    invoke-virtual {p0}, Lcom/android/camera/ui/b$a;->needSample()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    iget v0, p0, Lcom/android/camera/ui/c$a;->mSampleInterval:I
+    iget v0, p0, Lcom/android/camera/ui/b$a;->mSampleInterval:I
 
     mul-int/2addr p1, v0
 
@@ -552,7 +554,7 @@
         type = 0x0
     .end annotation
 
-    iget-object v0, p0, Lcom/android/camera/ui/c$a;->mCurrentValue:Ljava/lang/String;
+    iget-object v0, p0, Lcom/android/camera/ui/b$a;->mCurrentValue:Ljava/lang/String;
 
     const/4 v1, 0x1
 
@@ -566,7 +568,7 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera/ui/c$a;->mCurrentValue:Ljava/lang/String;
+    iput-object v0, p0, Lcom/android/camera/ui/b$a;->mCurrentValue:Ljava/lang/String;
 
     goto :goto_0
 
@@ -606,7 +608,7 @@
 
     move-result p1
 
-    iget-object p2, p0, Lcom/android/camera/ui/c$a;->mCurrentValue:Ljava/lang/String;
+    iget-object p2, p0, Lcom/android/camera/ui/b$a;->mCurrentValue:Ljava/lang/String;
 
     if-nez p2, :cond_0
 
@@ -620,7 +622,7 @@
 
     move-result-object p2
 
-    iput-object p2, p0, Lcom/android/camera/ui/c$a;->mCurrentValue:Ljava/lang/String;
+    iput-object p2, p0, Lcom/android/camera/ui/b$a;->mCurrentValue:Ljava/lang/String;
 
     goto :goto_0
 

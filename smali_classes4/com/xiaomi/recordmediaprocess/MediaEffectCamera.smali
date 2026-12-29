@@ -97,7 +97,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     iget-wide v0, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
@@ -139,7 +139,7 @@
 
     iget-wide p3, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
-    invoke-static {p3, p4, p1, p2}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {p3, p4, p1, p2}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     return-void
 .end method
@@ -157,7 +157,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     iget-wide v0, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
@@ -209,7 +209,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     iget-wide v4, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
@@ -237,7 +237,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     iget-wide v0, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
@@ -325,7 +325,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     iget-wide v0, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
@@ -341,7 +341,7 @@
 
     const-string v1, "SetOrientation MediaFilterCamera: "
 
-    invoke-static {p1, v1, v0}, LVa/a;->l(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v1, v0}, LC/P;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     iget-wide v0, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
@@ -372,9 +372,9 @@
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-object/from16 v3, p2
+    move-object/from16 v7, p2
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -388,8 +388,6 @@
     const-wide/16 v14, 0x3a98
 
     move/from16 v6, p1
-
-    move-object/from16 v7, p2
 
     move-object/from16 v8, p3
 
@@ -428,13 +426,13 @@
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-object/from16 v3, p1
+    move-object/from16 v7, p1
+
+    invoke-virtual {v2, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "record_video_max_duration:"
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v4, "record_video_max_duration:"
-
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-wide/from16 v14, p7
 
@@ -452,8 +450,6 @@
     const/4 v6, 0x0
 
     const-string v8, ""
-
-    move-object/from16 v7, p1
 
     move-object/from16 v9, p2
 
@@ -481,7 +477,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     iget-wide v0, p0, Lcom/xiaomi/recordmediaprocess/MediaEffectCamera;->mMediaFilterCamera:J
 

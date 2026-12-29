@@ -113,7 +113,7 @@
 
     invoke-virtual {p0, v0, v1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    new-instance v0, Lij/e;
+    new-instance v0, Lmj/e;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -123,14 +123,13 @@
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x1
 
     iput-boolean p1, p0, Lcom/android/camera/fragment/BaseViewPagerFragment;->isHeightChange:Z
 
-    :goto_0
     return-void
 
     :array_0
@@ -165,7 +164,7 @@
 
     invoke-virtual {p0, v0, v1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    new-instance v0, Lij/g;
+    new-instance v0, Lmj/g;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -175,14 +174,13 @@
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x1
 
     iput-boolean p1, p0, Lcom/android/camera/fragment/BaseViewPagerFragment;->isHeightChange:Z
 
-    :goto_0
     return-void
 
     :array_0
@@ -192,32 +190,32 @@
     .end array-data
 .end method
 
-.method public constructConfigItem()LT/a;
+.method public constructConfigItem()LV/a;
     .locals 2
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LT/a$a;
+    new-instance p0, LV/a$a;
 
-    invoke-direct {p0}, LT/a$a;-><init>()V
+    invoke-direct {p0}, LV/a$a;-><init>()V
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, LT/a$a;->a:Z
+    iput-boolean v0, p0, LV/a$a;->a:Z
 
-    iput-boolean v0, p0, LT/a$a;->b:Z
+    iput-boolean v0, p0, LV/a$a;->b:Z
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, LT/a$a;->c:Z
+    iput-boolean v0, p0, LV/a$a;->c:Z
 
     const/4 v1, 0x4
 
-    iput v1, p0, LT/a$a;->e:I
+    iput v1, p0, LV/a$a;->e:I
 
-    iput v0, p0, LT/a$a;->d:I
+    iput v0, p0, LV/a$a;->d:I
 
-    invoke-virtual {p0}, LT/a$a;->a()LT/a;
+    invoke-virtual {p0}, LV/a$a;->a()LV/a;
 
     move-result-object p0
 
@@ -406,7 +404,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/BaseViewPagerFragment;->onViewCreatedAndVisibleToUser(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseViewPagerFragment;->beforeViewVisibleToUser()V
@@ -414,7 +412,6 @@
     invoke-virtual {p0, v0}, Lcom/android/camera/fragment/BaseViewPagerFragment;->onViewCreatedAndVisibleToUser(Z)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -469,7 +466,7 @@
 
     const-string v2, ", class "
 
-    invoke-static {v1, v2, p1}, LA/Q;->m(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/StringBuilder;
+    invoke-static {v1, v2, p1}, LB2/m;->k(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -574,7 +571,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseViewPagerFragment;->getListView()Landroid/view/View;
 
@@ -582,7 +579,7 @@
 
     instance-of v0, v0, Landroid/view/ViewGroup;
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -610,16 +607,15 @@
 
     invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->setLayoutAnimation(Landroid/view/animation/LayoutAnimationController;)V
 
-    goto :goto_1
-
     :cond_1
+    return-void
+
+    :cond_2
     const/4 v0, 0x1
 
     iput-boolean v0, p0, Lcom/android/camera/fragment/BaseViewPagerFragment;->isNeedSlide:Z
 
     iput-boolean p1, p0, Lcom/android/camera/fragment/BaseViewPagerFragment;->toRightSlide:Z
 
-    :cond_2
-    :goto_1
     return-void
 .end method

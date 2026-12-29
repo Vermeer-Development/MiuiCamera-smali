@@ -42,14 +42,13 @@
 
     if-eqz p1, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {}, Lcom/google/common/base/CharMatcher;->none()Lcom/google/common/base/CharMatcher;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -62,12 +61,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -94,15 +92,14 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     invoke-super {p0, p1}, Lcom/google/common/base/CharMatcher;->or(Lcom/google/common/base/CharMatcher;)Lcom/google/common/base/CharMatcher;
 
-    move-result-object p1
+    move-result-object p0
 
-    :goto_0
-    return-object p1
+    return-object p0
 .end method
 
 .method public replaceFrom(Ljava/lang/CharSequence;C)Ljava/lang/String;
@@ -126,6 +123,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     iget-char p0, p0, Lcom/google/common/base/CharMatcher$Is;->match:C
 
     invoke-virtual {p1, p0}, Ljava/util/BitSet;->set(I)V
@@ -134,7 +134,13 @@
 .end method
 
 .method public toString()Ljava/lang/String;
-    .locals 3
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "CharMatcher.is(\'"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     iget-char p0, p0, Lcom/google/common/base/CharMatcher$Is;->match:C
 
@@ -142,17 +148,13 @@
 
     move-result-object p0
 
-    const/16 v0, 0x12
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v0, p0}, LA/S;->d(ILjava/lang/String;)I
+    const-string p0, "\')"
 
-    move-result v0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v1, "CharMatcher.is(\'"
-
-    const-string v2, "\')"
-
-    invoke-static {v0, v1, p0, v2}, LA/H2;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

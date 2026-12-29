@@ -436,7 +436,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-boolean v0, p1, Landroidx/recyclerview/widget/RecyclerView;->mDataSetHasChangedAfterLayout:Z
@@ -496,23 +496,20 @@
 
     goto :goto_0
 
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_2
     invoke-static {}, Landroidx/core/os/TraceCompat;->endSection()V
 
-    goto :goto_2
+    return-void
 
-    :goto_1
+    :catchall_0
+    move-exception p0
+
     invoke-static {}, Landroidx/core/os/TraceCompat;->endSection()V
 
     throw p0
 
     :cond_3
-    :goto_2
+    :goto_1
     return-void
 .end method
 
@@ -747,11 +744,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    iput-wide v0, p0, Landroidx/recyclerview/widget/GapWorker;->mPostTimeNs:J
-
-    invoke-static {}, Landroidx/core/os/TraceCompat;->endSection()V
-
-    return-void
+    goto :goto_0
 
     :goto_3
     iput-wide v0, p0, Landroidx/recyclerview/widget/GapWorker;->mPostTimeNs:J

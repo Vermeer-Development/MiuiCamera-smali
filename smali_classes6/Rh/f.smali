@@ -1,33 +1,29 @@
-.class public final synthetic LRh/f;
-.super Ljava/lang/Object;
+.class public final LRh/f;
+.super Landroidx/core/view/AccessibilityDelegateCompat;
 .source "SourceFile"
 
 
-# direct methods
-.method public static bridge synthetic a(LRh/d$b;)Landroid/window/OnBackInvokedDispatcher;
+# virtual methods
+.method public final onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;)V
     .locals 0
+    .param p1    # Landroid/view/View;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
 
-    invoke-virtual {p0}, Landroid/widget/FrameLayout;->findOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;
+    invoke-super {p0, p1, p2}, Landroidx/core/view/AccessibilityDelegateCompat;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;)V
+
+    const-class p0, Landroid/widget/Button;
+
+    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
 
     move-result-object p0
 
-    return-object p0
-.end method
-
-.method public static synthetic b()V
-    .locals 1
-
-    new-instance v0, Landroid/media/ImageReader$Builder;
-
-    return-void
-.end method
-
-.method public static bridge synthetic c(Landroid/graphics/RuntimeShader;[F)V
-    .locals 1
-
-    const-string/jumbo v0, "uTrackPosition"
-
-    invoke-virtual {p0, v0, p1}, Landroid/graphics/RuntimeShader;->setFloatUniform(Ljava/lang/String;[F)V
+    invoke-virtual {p2, p0}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setClassName(Ljava/lang/CharSequence;)V
 
     return-void
 .end method

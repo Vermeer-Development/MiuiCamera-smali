@@ -47,7 +47,7 @@
         }
     .end annotation
 
-    sget-object p1, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->B0:Lmiuix/animation/property/IntValueProperty;
+    sget-object p1, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A0:Lmiuix/animation/property/IntValueProperty;
 
     invoke-static {p2, p1}, Lmiuix/animation/listener/UpdateInfo;->findBy(Ljava/util/Collection;Lmiuix/animation/property/FloatProperty;)Lmiuix/animation/listener/UpdateInfo;
 
@@ -78,7 +78,7 @@
 
     iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r:I
 
-    iget p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     if-eqz p1, :cond_1
 

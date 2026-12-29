@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ld0/k;
+.implements Lf0/k;
 
 
 # annotations

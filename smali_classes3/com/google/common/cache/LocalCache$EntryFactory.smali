@@ -78,7 +78,7 @@
 .end method
 
 .method static constructor <clinit>()V
-    .locals 16
+    .locals 17
 
     new-instance v0, Lcom/google/common/cache/LocalCache$EntryFactory$1;
 
@@ -154,9 +154,11 @@
 
     const-string v15, "WEAK_ACCESS_WRITE"
 
-    const/4 v14, 0x7
+    move/from16 v16, v2
 
-    invoke-direct {v13, v15, v14}, Lcom/google/common/cache/LocalCache$EntryFactory$8;-><init>(Ljava/lang/String;I)V
+    const/4 v2, 0x7
+
+    invoke-direct {v13, v15, v2}, Lcom/google/common/cache/LocalCache$EntryFactory$8;-><init>(Ljava/lang/String;I)V
 
     sput-object v13, Lcom/google/common/cache/LocalCache$EntryFactory;->WEAK_ACCESS_WRITE:Lcom/google/common/cache/LocalCache$EntryFactory;
 
@@ -170,7 +172,7 @@
 
     new-array v15, v15, [Lcom/google/common/cache/LocalCache$EntryFactory;
 
-    aput-object v0, v15, v2
+    aput-object v0, v15, v16
 
     aput-object v1, v15, v4
 
@@ -182,11 +184,9 @@
 
     aput-object v9, v15, v12
 
-    const/4 v0, 0x6
+    aput-object v11, v15, v14
 
-    aput-object v11, v15, v0
-
-    aput-object v13, v15, v14
+    aput-object v13, v15, v2
 
     sput-object v15, Lcom/google/common/cache/LocalCache$EntryFactory;->factories:[Lcom/google/common/cache/LocalCache$EntryFactory;
 
@@ -318,8 +318,8 @@
     return-void
 .end method
 
-.method public copyEntry(Lcom/google/common/cache/LocalCache$Segment;Lcom/google/common/cache/ReferenceEntry;Lcom/google/common/cache/ReferenceEntry;)Lcom/google/common/cache/ReferenceEntry;
-    .locals 1
+.method public copyEntry(Lcom/google/common/cache/LocalCache$Segment;Lcom/google/common/cache/ReferenceEntry;Lcom/google/common/cache/ReferenceEntry;Ljava/lang/Object;)Lcom/google/common/cache/ReferenceEntry;
+    .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K:",
@@ -332,21 +332,17 @@
             "Lcom/google/common/cache/ReferenceEntry<",
             "TK;TV;>;",
             "Lcom/google/common/cache/ReferenceEntry<",
-            "TK;TV;>;)",
+            "TK;TV;>;TK;)",
             "Lcom/google/common/cache/ReferenceEntry<",
             "TK;TV;>;"
         }
     .end annotation
 
-    invoke-interface {p2}, Lcom/google/common/cache/ReferenceEntry;->getKey()Ljava/lang/Object;
-
-    move-result-object v0
-
     invoke-interface {p2}, Lcom/google/common/cache/ReferenceEntry;->getHash()I
 
     move-result p2
 
-    invoke-virtual {p0, p1, v0, p2, p3}, Lcom/google/common/cache/LocalCache$EntryFactory;->newEntry(Lcom/google/common/cache/LocalCache$Segment;Ljava/lang/Object;ILcom/google/common/cache/ReferenceEntry;)Lcom/google/common/cache/ReferenceEntry;
+    invoke-virtual {p0, p1, p4, p2, p3}, Lcom/google/common/cache/LocalCache$EntryFactory;->newEntry(Lcom/google/common/cache/LocalCache$Segment;Ljava/lang/Object;ILcom/google/common/cache/ReferenceEntry;)Lcom/google/common/cache/ReferenceEntry;
 
     move-result-object p0
 
@@ -393,10 +389,6 @@
 .end method
 
 .method public abstract newEntry(Lcom/google/common/cache/LocalCache$Segment;Ljava/lang/Object;ILcom/google/common/cache/ReferenceEntry;)Lcom/google/common/cache/ReferenceEntry;
-    .param p4    # Lcom/google/common/cache/ReferenceEntry;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K:",

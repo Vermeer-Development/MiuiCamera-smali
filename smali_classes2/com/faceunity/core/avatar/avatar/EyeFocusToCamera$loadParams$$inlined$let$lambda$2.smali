@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
@@ -19,8 +19,8 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
-        "Lkf/A;",
+        "LCf/a<",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -30,7 +30,7 @@
         "\u0000\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0004\u0010\u0004\u001a\u00020\u0000H\n\u00a2\u0006\u0004\u0008\u0001\u0010\u0002\u00a8\u0006\u0003"
     }
     d2 = {
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "()V",
         "com/faceunity/core/avatar/avatar/EyeFocusToCamera$loadParams$2$1",
@@ -78,7 +78,7 @@
     .line 1
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/avatar/EyeFocusToCamera$loadParams$$inlined$let$lambda$2;->invoke()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

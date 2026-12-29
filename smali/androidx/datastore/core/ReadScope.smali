@@ -26,7 +26,7 @@
         "T",
         "Landroidx/datastore/core/Closeable;",
         "readData",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "datastore-core_release"
     }
     k = 0x1
@@ -40,11 +40,11 @@
 
 
 # virtual methods
-.method public abstract readData(Lof/e;)Ljava/lang/Object;
+.method public abstract readData(Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }

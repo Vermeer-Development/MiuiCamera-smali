@@ -170,9 +170,7 @@
     check-cast v8, Lcom/bumptech/glide/load/PreferredColorSpace;
 
     .line 8
-    new-instance p4, Lcom/bumptech/glide/load/resource/ImageDecoderResourceDecoder$1;
-
-    move-object v1, p4
+    new-instance v1, Lcom/bumptech/glide/load/resource/ImageDecoderResourceDecoder$1;
 
     move-object v2, p0
 
@@ -182,7 +180,7 @@
 
     invoke-direct/range {v1 .. v8}, Lcom/bumptech/glide/load/resource/ImageDecoderResourceDecoder$1;-><init>(Lcom/bumptech/glide/load/resource/ImageDecoderResourceDecoder;IIZLcom/bumptech/glide/load/DecodeFormat;Lcom/bumptech/glide/load/resource/bitmap/DownsampleStrategy;Lcom/bumptech/glide/load/PreferredColorSpace;)V
 
-    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/bumptech/glide/load/resource/ImageDecoderResourceDecoder;->decode(Landroid/graphics/ImageDecoder$Source;IILandroid/graphics/ImageDecoder$OnHeaderDecodedListener;)Lcom/bumptech/glide/load/engine/Resource;
+    invoke-virtual {v2, p1, v3, v4, v1}, Lcom/bumptech/glide/load/resource/ImageDecoderResourceDecoder;->decode(Landroid/graphics/ImageDecoder$Source;IILandroid/graphics/ImageDecoder$OnHeaderDecodedListener;)Lcom/bumptech/glide/load/engine/Resource;
 
     move-result-object p0
 

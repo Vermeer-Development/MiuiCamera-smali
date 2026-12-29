@@ -34,17 +34,17 @@
         "sessionDataStore",
         "Lcom/google/firebase/sessions/ProcessDataManager;",
         "processDataManager",
-        "Lof/h;",
+        "Lrf/g;",
         "backgroundDispatcher",
         "<init>",
-        "(Lcom/google/firebase/sessions/settings/SessionsSettings;Lcom/google/firebase/sessions/SessionGenerator;Lcom/google/firebase/sessions/SessionFirelogPublisher;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;Lcom/google/firebase/sessions/ProcessDataManager;Lof/h;)V",
+        "(Lcom/google/firebase/sessions/settings/SessionsSettings;Lcom/google/firebase/sessions/SessionGenerator;Lcom/google/firebase/sessions/SessionFirelogPublisher;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;Lcom/google/firebase/sessions/ProcessDataManager;Lrf/g;)V",
         "",
         "sessionId",
         "Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;",
         "type",
-        "Lkf/A;",
+        "Lnf/x;",
         "notifySubscribers",
-        "(Ljava/lang/String;Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/String;Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;Lrf/e;)Ljava/lang/Object;",
         "sessionData",
         "",
         "isSessionExpired",
@@ -60,7 +60,7 @@
         "Lcom/google/firebase/sessions/TimeProvider;",
         "Landroidx/datastore/core/DataStore;",
         "Lcom/google/firebase/sessions/ProcessDataManager;",
-        "Lof/h;",
+        "Lrf/g;",
         "localSessionData",
         "Lcom/google/firebase/sessions/SessionData;",
         "getLocalSessionData$com_google_firebase_firebase_sessions",
@@ -93,7 +93,7 @@
 
 
 # instance fields
-.field private final backgroundDispatcher:Lof/h;
+.field private final backgroundDispatcher:Lrf/g;
 
 .field private isInForeground:Z
 
@@ -125,9 +125,9 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/firebase/sessions/settings/SessionsSettings;Lcom/google/firebase/sessions/SessionGenerator;Lcom/google/firebase/sessions/SessionFirelogPublisher;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;Lcom/google/firebase/sessions/ProcessDataManager;Lof/h;)V
+.method public constructor <init>(Lcom/google/firebase/sessions/settings/SessionsSettings;Lcom/google/firebase/sessions/SessionGenerator;Lcom/google/firebase/sessions/SessionFirelogPublisher;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;Lcom/google/firebase/sessions/ProcessDataManager;Lrf/g;)V
     .locals 1
-    .param p7    # Lof/h;
+    .param p7    # Lrf/g;
         .annotation runtime Lcom/google/firebase/annotations/concurrent/Background;
         .end annotation
     .end param
@@ -142,20 +142,20 @@
             "Lcom/google/firebase/sessions/SessionData;",
             ">;",
             "Lcom/google/firebase/sessions/ProcessDataManager;",
-            "Lof/h;",
+            "Lrf/g;",
             ")V"
         }
     .end annotation
 
-    const-string/jumbo v0, "sessionsSettings"
+    const-string v0, "sessionsSettings"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sessionGenerator"
+    const-string v0, "sessionGenerator"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sessionFirelogPublisher"
+    const-string v0, "sessionFirelogPublisher"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -163,7 +163,7 @@
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sessionDataStore"
+    const-string v0, "sessionDataStore"
 
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -189,7 +189,7 @@
 
     iput-object p6, p0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;->processDataManager:Lcom/google/firebase/sessions/ProcessDataManager;
 
-    iput-object p7, p0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;->backgroundDispatcher:Lof/h;
+    iput-object p7, p0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;->backgroundDispatcher:Lrf/g;
 
     sget-object p1, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;->GENERAL:Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;
 
@@ -199,7 +199,7 @@
 
     iput-object p1, p0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;->previousSessionId:Ljava/lang/String;
 
-    invoke-static {p7}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {p7}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object p1
 
@@ -207,11 +207,11 @@
 
     const/4 p3, 0x0
 
-    invoke-direct {p2, p0, p3}, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$1;-><init>(Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;Lof/e;)V
+    invoke-direct {p2, p0, p3}, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$1;-><init>(Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;Lrf/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {p1, p3, p3, p2, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {p1, p3, p3, p2, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     return-void
 .end method
@@ -286,10 +286,10 @@
     return p0
 .end method
 
-.method public static final synthetic access$notifySubscribers(Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;Ljava/lang/String;Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;Lof/e;)Ljava/lang/Object;
+.method public static final synthetic access$notifySubscribers(Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;Ljava/lang/String;Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;Lrf/e;)Ljava/lang/Object;
     .locals 0
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;->notifySubscribers(Ljava/lang/String;Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;Lof/e;)Ljava/lang/Object;
+    invoke-direct {p0, p1, p2, p3}, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;->notifySubscribers(Ljava/lang/String;Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -435,7 +435,7 @@
 
     move-result-wide v6
 
-    invoke-static {v4, v5, v6, v7}, LRg/a;->b(JJ)I
+    invoke-static {v4, v5, v6, v7}, LUg/a;->d(JJ)I
 
     move-result p0
 
@@ -501,16 +501,16 @@
     return v3
 .end method
 
-.method private final notifySubscribers(Ljava/lang/String;Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;Lof/e;)Ljava/lang/Object;
+.method private final notifySubscribers(Ljava/lang/String;Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;Lrf/e;)Ljava/lang/Object;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
             "Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -541,12 +541,12 @@
     :cond_0
     new-instance v0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$notifySubscribers$1;
 
-    invoke-direct {v0, p0, p3}, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$notifySubscribers$1;-><init>(Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;Lof/e;)V
+    invoke-direct {v0, p0, p3}, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$notifySubscribers$1;-><init>(Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;Lrf/e;)V
 
     :goto_0
     iget-object p3, v0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$notifySubscribers$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$notifySubscribers$1;->label:I
 
@@ -568,7 +568,7 @@
 
     check-cast p1, Ljava/lang/String;
 
-    invoke-static {p3}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p3}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
@@ -582,7 +582,7 @@
     throw p0
 
     :cond_2
-    invoke-static {p3}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p3}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iput-object p2, p0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;->previousNotificationType:Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;
 
@@ -594,7 +594,7 @@
 
     if-eqz p3, :cond_3
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 
@@ -609,7 +609,7 @@
 
     iput v3, v0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$notifySubscribers$1;->label:I
 
-    invoke-virtual {p0, v0}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;->getRegisteredSubscribers$com_google_firebase_firebase_sessions(Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;->getRegisteredSubscribers$com_google_firebase_firebase_sessions(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p3
 
@@ -689,7 +689,7 @@
     goto :goto_3
 
     :cond_5
-    new-instance p0, Lkf/h;
+    new-instance p0, LCb/B;
 
     invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
@@ -724,7 +724,7 @@
     goto :goto_2
 
     :cond_7
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -771,9 +771,9 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    iget-object v0, p0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;->backgroundDispatcher:Lof/h;
+    iget-object v0, p0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;->backgroundDispatcher:Lrf/g;
 
-    invoke-static {v0}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {v0}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object v0
 
@@ -781,11 +781,11 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$appBackground$1;-><init>(Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;Lof/e;)V
+    invoke-direct {v1, p0, v2}, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$appBackground$1;-><init>(Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;Lrf/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {v0, v2, v2, v1, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v0, v2, v2, v1, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     return-void
 .end method
@@ -838,18 +838,24 @@
 
     move-result v1
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_2
 
     invoke-direct {p0, v0}, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;->isMyProcessStale(Lcom/google/firebase/sessions/SessionData;)Z
 
     move-result v1
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    iget-object v1, p0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;->backgroundDispatcher:Lof/h;
+    return-void
 
-    invoke-static {v1}, LSg/F;->a(Lof/h;)LXg/c;
+    :cond_2
+    :goto_0
+    iget-object v1, p0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;->backgroundDispatcher:Lrf/g;
+
+    invoke-static {v1}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object v1
 
@@ -857,13 +863,12 @@
 
     const/4 v3, 0x0
 
-    invoke-direct {v2, p0, v0, v3}, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$appForeground$1;-><init>(Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;Lcom/google/firebase/sessions/SessionData;Lof/e;)V
+    invoke-direct {v2, p0, v0, v3}, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$appForeground$1;-><init>(Lcom/google/firebase/sessions/SharedSessionRepositoryImpl;Lcom/google/firebase/sessions/SessionData;Lrf/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {v1, v3, v3, v2, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v1, v3, v3, v2, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
-    :cond_2
     return-void
 .end method
 

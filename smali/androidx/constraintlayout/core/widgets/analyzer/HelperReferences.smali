@@ -140,7 +140,7 @@
 
     invoke-direct {p0, v0}, Landroidx/constraintlayout/core/widgets/analyzer/HelperReferences;->addDependency(Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;)V
 
-    goto/16 :goto_8
+    return-void
 
     :cond_3
     iget-object v1, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->start:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
@@ -207,7 +207,7 @@
 
     invoke-direct {p0, v0}, Landroidx/constraintlayout/core/widgets/analyzer/HelperReferences;->addDependency(Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;)V
 
-    goto/16 :goto_8
+    return-void
 
     :cond_6
     iget-object v1, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->start:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
@@ -274,7 +274,7 @@
 
     invoke-direct {p0, v0}, Landroidx/constraintlayout/core/widgets/analyzer/HelperReferences;->addDependency(Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;)V
 
-    goto :goto_8
+    return-void
 
     :cond_9
     iget-object v1, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->start:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
@@ -378,7 +378,7 @@
 
     invoke-virtual {v0, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setY(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -391,7 +391,6 @@
     invoke-virtual {v0, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setX(I)V
 
     :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -504,7 +503,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->resolve(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_5
     :goto_1
@@ -518,6 +517,5 @@
 
     invoke-virtual {p0, p1}, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->resolve(I)V
 
-    :goto_2
     return-void
 .end method

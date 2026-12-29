@@ -30,11 +30,11 @@
 .method public final run()V
     .locals 1
 
-    iget-object v0, p0, Lcom/google/firebase/crashlytics/internal/send/a;->b:Ljava/util/concurrent/CountDownLatch;
+    iget-object v0, p0, Lcom/google/firebase/crashlytics/internal/send/a;->a:Lcom/google/firebase/crashlytics/internal/send/ReportQueue;
 
-    iget-object p0, p0, Lcom/google/firebase/crashlytics/internal/send/a;->a:Lcom/google/firebase/crashlytics/internal/send/ReportQueue;
+    iget-object p0, p0, Lcom/google/firebase/crashlytics/internal/send/a;->b:Ljava/util/concurrent/CountDownLatch;
 
-    invoke-static {p0, v0}, Lcom/google/firebase/crashlytics/internal/send/ReportQueue;->b(Lcom/google/firebase/crashlytics/internal/send/ReportQueue;Ljava/util/concurrent/CountDownLatch;)V
+    invoke-static {v0, p0}, Lcom/google/firebase/crashlytics/internal/send/ReportQueue;->b(Lcom/google/firebase/crashlytics/internal/send/ReportQueue;Ljava/util/concurrent/CountDownLatch;)V
 
     return-void
 .end method

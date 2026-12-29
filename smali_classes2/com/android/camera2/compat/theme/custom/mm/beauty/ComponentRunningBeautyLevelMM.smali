@@ -14,17 +14,17 @@
 
 
 # direct methods
-.method public constructor <init>(Lea/a;)V
+.method public constructor <init>(Lga/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<D:",
-            "Lea/a;",
+            "Lga/a;",
             ">(TD;)V"
         }
     .end annotation
 
-    invoke-direct {p0, p1}, Lcom/android/camera/data/data/c;-><init>(Lea/a;)V
+    invoke-direct {p0, p1}, Lcom/android/camera/data/data/c;-><init>(Lga/a;)V
 
     return-void
 .end method
@@ -237,7 +237,7 @@
     .end packed-switch
 .end method
 
-.method public static final getComponentValueJudgeSelect(ILandroid/util/Range;IILjava/lang/String;)Landroid/util/Pair;
+.method public static final getComponentValueJudgeSelectFromAgent(ILandroid/util/Range;IILjava/lang/String;)Landroid/util/Pair;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -759,7 +759,7 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    const p0, 0x7f140ba3
+    const p0, 0x7f140c81
 
     return p0
 .end method
@@ -799,7 +799,7 @@
     return-object p0
 .end method
 
-.method public reInit(LZ5/d;)V
+.method public reInit(Lb6/c;)V
     .locals 0
 
     return-void

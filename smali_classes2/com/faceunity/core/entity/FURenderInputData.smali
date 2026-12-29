@@ -98,7 +98,7 @@
 
     iput p2, p0, Lcom/faceunity/core/entity/FURenderInputData;->height:I
 
-    new-instance p1, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
+    new-instance v0, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
 
     const/16 v10, 0x1ff
 
@@ -122,11 +122,9 @@
 
     const/4 v9, 0x0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v11}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;-><init>(Lcom/faceunity/core/enumeration/FUExternalInputEnum;IILcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    iput-object p1, p0, Lcom/faceunity/core/entity/FURenderInputData;->renderConfig:Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
+    iput-object v0, p0, Lcom/faceunity/core/entity/FURenderInputData;->renderConfig:Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
 
     return-void
 .end method
@@ -497,7 +495,7 @@
 
     const-string v1, ")"
 
-    invoke-static {v0, v1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

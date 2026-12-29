@@ -20,7 +20,7 @@
     d2 = {
         "Lcom/faceunity/core/camera/scheduler/CustomFpsScheduler$CustomFpsSchedulerListener;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "onRotationTime",
         "()V",
         "lib_core_release"

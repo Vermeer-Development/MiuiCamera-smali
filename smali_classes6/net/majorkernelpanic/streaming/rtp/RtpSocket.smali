@@ -445,7 +445,7 @@
 .method private updateHdrExtData()V
     .locals 6
 
-    const-string/jumbo v0, "updateHeaderExtension:"
+    const-string v0, "updateHeaderExtension:"
 
     iget-object v1, p0, Lnet/majorkernelpanic/streaming/rtp/RtpSocket;->mHdrExtDataLock:Ljava/lang/Object;
 
@@ -476,7 +476,7 @@
 
     const-string p0, "RtpSocket"
 
-    const-string/jumbo v0, "updateHeaderExtension: hdr ext data length must <= 7 bytes"
+    const-string v0, "updateHeaderExtension: hdr ext data length must <= 7 bytes"
 
     new-array v2, v4, [Ljava/lang/Object;
 
@@ -1058,11 +1058,11 @@
     :goto_3
     new-instance v3, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v4, "socket run: "
+    const-string v4, "socket run: "
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v1, v3}, LA/T;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v3}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1221,11 +1221,13 @@
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, Lnet/majorkernelpanic/streaming/rtp/RtpSocket;->mReport:Lnet/majorkernelpanic/streaming/rtcp/SenderReport;
+    move-object v2, p0
 
-    iget p0, p0, Lnet/majorkernelpanic/streaming/rtp/RtpSocket;->mSsrc:I
+    iget-object p0, v2, Lnet/majorkernelpanic/streaming/rtp/RtpSocket;->mReport:Lnet/majorkernelpanic/streaming/rtcp/SenderReport;
 
-    invoke-virtual {p1, p0}, Lnet/majorkernelpanic/streaming/rtcp/SenderReport;->setSSRC(I)V
+    iget p1, v2, Lnet/majorkernelpanic/streaming/rtp/RtpSocket;->mSsrc:I
+
+    invoke-virtual {p0, p1}, Lnet/majorkernelpanic/streaming/rtcp/SenderReport;->setSSRC(I)V
 
     return-void
 .end method

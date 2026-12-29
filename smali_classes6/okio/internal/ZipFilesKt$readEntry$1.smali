@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
@@ -19,10 +19,10 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/p<",
+        "LCf/p<",
         "Ljava/lang/Integer;",
         "Ljava/lang/Long;",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -36,7 +36,7 @@
         "headerId",
         "",
         "dataSize",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "(IJ)V",
         "<anonymous>"
@@ -107,7 +107,7 @@
 
     invoke-virtual {p0, p1, v0, v1}, Lokio/internal/ZipFilesKt$readEntry$1;->invoke(IJ)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -199,7 +199,7 @@
     :cond_2
     iput-wide v2, p1, Lkotlin/jvm/internal/B;->a:J
 
-    goto :goto_1
+    return-void
 
     .line 8
     :cond_3
@@ -222,6 +222,5 @@
     throw p0
 
     :cond_5
-    :goto_1
     return-void
 .end method

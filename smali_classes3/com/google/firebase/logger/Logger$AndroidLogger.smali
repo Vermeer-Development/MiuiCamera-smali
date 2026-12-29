@@ -154,17 +154,17 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     invoke-static {p0, p2}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_2
-    new-instance p0, Lkf/h;
+    new-instance p0, LCb/B;
 
     invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
@@ -181,14 +181,14 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_4
     invoke-static {p0, p2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_5
     invoke-virtual {p0}, Lcom/google/firebase/logger/Logger;->getTag()Ljava/lang/String;
@@ -201,14 +201,14 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_6
     invoke-static {p0, p2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_7
     invoke-virtual {p0}, Lcom/google/firebase/logger/Logger;->getTag()Ljava/lang/String;
@@ -221,14 +221,14 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_8
     invoke-static {p0, p2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_9
     invoke-virtual {p0}, Lcom/google/firebase/logger/Logger;->getTag()Ljava/lang/String;
@@ -241,13 +241,12 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_a
     invoke-static {p0, p2}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
     move-result p0
 
-    :goto_1
     return p0
 .end method

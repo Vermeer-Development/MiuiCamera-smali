@@ -364,13 +364,11 @@
 
     move-result v8
 
-    new-instance v0, Lcom/google/android/exoplayer2/extractor/ConstantBitrateSeekMap;
+    new-instance v3, Lcom/google/android/exoplayer2/extractor/ConstantBitrateSeekMap;
 
     iget-wide v6, p0, Lcom/google/android/exoplayer2/extractor/ts/AdtsExtractor;->firstFramePosition:J
 
     iget v9, p0, Lcom/google/android/exoplayer2/extractor/ts/AdtsExtractor;->averageFrameSize:I
-
-    move-object v3, v0
 
     move-wide v4, p1
 
@@ -378,7 +376,7 @@
 
     invoke-direct/range {v3 .. v10}, Lcom/google/android/exoplayer2/extractor/ConstantBitrateSeekMap;-><init>(JJIIZ)V
 
-    return-object v0
+    return-object v3
 .end method
 
 .method private static synthetic lambda$static$0()[Lcom/google/android/exoplayer2/extractor/Extractor;
@@ -401,17 +399,12 @@
 
 .method private maybeOutputSeekMap(JZ)V
     .locals 7
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "extractorOutput"
-        }
-    .end annotation
 
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/extractor/ts/AdtsExtractor;->hasOutputSeekMap:Z
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget v0, p0, Lcom/google/android/exoplayer2/extractor/ts/AdtsExtractor;->flags:I
@@ -452,6 +445,7 @@
 
     if-nez p3, :cond_2
 
+    :goto_1
     return-void
 
     :cond_2
@@ -484,7 +478,7 @@
 
     invoke-interface {p3, p1}, Lcom/google/android/exoplayer2/extractor/ExtractorOutput;->seekMap(Lcom/google/android/exoplayer2/extractor/SeekMap;)V
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_4
     iget-object p1, p0, Lcom/google/android/exoplayer2/extractor/ts/AdtsExtractor;->extractorOutput:Lcom/google/android/exoplayer2/extractor/ExtractorOutput;
@@ -495,7 +489,7 @@
 
     invoke-interface {p1, p2}, Lcom/google/android/exoplayer2/extractor/ExtractorOutput;->seekMap(Lcom/google/android/exoplayer2/extractor/SeekMap;)V
 
-    :goto_1
+    :goto_2
     iput-boolean v1, p0, Lcom/google/android/exoplayer2/extractor/ts/AdtsExtractor;->hasOutputSeekMap:Z
 
     return-void

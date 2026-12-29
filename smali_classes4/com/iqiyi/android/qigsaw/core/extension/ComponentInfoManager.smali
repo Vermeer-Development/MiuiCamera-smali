@@ -46,7 +46,7 @@
 
     const-string v0, "_ACTIVITIES"
 
-    invoke-static {p0, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -95,7 +95,7 @@
 
     const-string v0, "_APPLICATION"
 
-    invoke-static {p0, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -135,7 +135,7 @@
 
     const-string v0, "_RECEIVERS"
 
-    invoke-static {p0, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -184,7 +184,7 @@
 
     const-string v0, "_SERVICES"
 
-    invoke-static {p0, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

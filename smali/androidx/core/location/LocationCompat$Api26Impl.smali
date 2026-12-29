@@ -137,14 +137,6 @@
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :goto_0
     new-instance v0, Ljava/lang/IllegalAccessError;
 
     invoke-direct {v0}, Ljava/lang/IllegalAccessError;-><init>()V
@@ -153,7 +145,9 @@
 
     throw v0
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     new-instance v0, Ljava/lang/NoSuchFieldError;
 
     invoke-direct {v0}, Ljava/lang/NoSuchFieldError;-><init>()V
@@ -201,14 +195,6 @@
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :goto_0
     new-instance v0, Ljava/lang/IllegalAccessError;
 
     invoke-direct {v0}, Ljava/lang/IllegalAccessError;-><init>()V
@@ -217,7 +203,9 @@
 
     throw v0
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     new-instance v0, Ljava/lang/NoSuchFieldError;
 
     invoke-direct {v0}, Ljava/lang/NoSuchFieldError;-><init>()V

@@ -318,9 +318,9 @@
 
     invoke-static/range {p0 .. p28}, Lcom/xiaomi/inceptionmediaprocess/MediaProcess;->mediaconvertJni(Ljava/lang/String;JLjava/lang/String;Ljava/lang/String;FLjava/lang/String;FFFFZ[Lcom/xiaomi/inceptionmediaprocess/PngShowInfo;DIJJFLjava/lang/String;JJFFLcom/xiaomi/inceptionmediaprocess/MediaProcess$Callback;)I
 
-    move-result v0
+    move-result p0
 
-    return v0
+    return p0
 .end method
 
 .method private static native mediaconvertJni(Ljava/lang/String;JLjava/lang/String;Ljava/lang/String;FLjava/lang/String;FFFFZ[Lcom/xiaomi/inceptionmediaprocess/PngShowInfo;DIJJFLjava/lang/String;JJFFLcom/xiaomi/inceptionmediaprocess/MediaProcess$Callback;)I

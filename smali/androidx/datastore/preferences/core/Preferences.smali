@@ -102,7 +102,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Llf/E;->z(Ljava/util/Map;)Ljava/util/LinkedHashMap;
+    invoke-static {p0}, Lof/G;->L(Ljava/util/Map;)Ljava/util/LinkedHashMap;
 
     move-result-object p0
 
@@ -122,7 +122,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Llf/E;->z(Ljava/util/Map;)Ljava/util/LinkedHashMap;
+    invoke-static {p0}, Lof/G;->L(Ljava/util/Map;)Ljava/util/LinkedHashMap;
 
     move-result-object p0
 

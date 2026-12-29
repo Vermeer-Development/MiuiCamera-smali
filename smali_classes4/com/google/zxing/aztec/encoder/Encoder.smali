@@ -436,7 +436,7 @@
 .end method
 
 .method public static encode([BIILjava/nio/charset/Charset;)Lcom/google/zxing/aztec/encoder/AztecCode;
-    .locals 19
+    .locals 20
 
     move/from16 v0, p2
 
@@ -492,7 +492,7 @@
 
     .line 10
     :goto_0
-    invoke-static/range {p2 .. p2}, Ljava/lang/Math;->abs(I)I
+    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
 
     move-result v9
 
@@ -574,7 +574,7 @@
     const-string v3, " for layers"
 
     .line 22
-    invoke-static {v2, v0, v3}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2, v3}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -624,9 +624,9 @@
 
     :cond_8
     :goto_4
-    move v6, v8
+    move/from16 v18, v8
 
-    goto/16 :goto_12
+    goto/16 :goto_13
 
     :cond_9
     if-eqz v0, :cond_a
@@ -649,11 +649,11 @@
 
     move-result-object v10
 
-    move-object/from16 v18, v10
+    move-object/from16 v19, v10
 
     move v10, v0
 
-    move-object/from16 v0, v18
+    move-object/from16 v0, v19
 
     .line 28
     :cond_b
@@ -846,6 +846,8 @@
 
     add-int v17, v14, v16
 
+    move/from16 v18, v8
+
     add-int v8, v17, v7
 
     .line 42
@@ -859,6 +861,8 @@
 
     add-int v17, v8, v7
 
+    move/from16 p0, v10
+
     .line 43
     aget v10, v3, v17
 
@@ -868,7 +872,12 @@
 
     invoke-virtual {v11, v10, v8}, Lcom/google/zxing/common/BitMatrix;->set(II)V
 
+    goto :goto_e
+
     :cond_13
+    move/from16 p0, v10
+
+    :goto_e
     mul-int/lit8 v8, v15, 0x2
 
     add-int/2addr v8, v14
@@ -891,113 +900,117 @@
     .line 45
     aget v10, v3, v10
 
-    move/from16 p2, v1
+    move-object/from16 v17, v3
 
-    const/4 v1, 0x1
+    const/4 v3, 0x1
 
-    invoke-static {v5, v1, v8, v7}, LE5/a;->b(IIII)I
+    invoke-static {v5, v3, v8, v7}, LC/H;->b(IIII)I
 
-    move-result v1
+    move-result v3
 
-    aget v1, v3, v1
+    aget v3, v17, v3
 
-    invoke-virtual {v11, v10, v1}, Lcom/google/zxing/common/BitMatrix;->set(II)V
+    invoke-virtual {v11, v10, v3}, Lcom/google/zxing/common/BitMatrix;->set(II)V
 
-    goto :goto_e
+    goto :goto_f
 
     :cond_14
-    move/from16 p2, v1
+    move-object/from16 v17, v3
 
-    :goto_e
-    mul-int/lit8 v1, v15, 0x4
+    :goto_f
+    mul-int/lit8 v3, v15, 0x4
 
-    add-int/2addr v1, v14
+    add-int/2addr v3, v14
 
-    add-int v1, v1, v16
+    add-int v3, v3, v16
 
-    add-int/2addr v1, v7
+    add-int/2addr v3, v7
 
     .line 46
-    invoke-virtual {v0, v1}, Lcom/google/zxing/common/BitArray;->get(I)Z
+    invoke-virtual {v0, v3}, Lcom/google/zxing/common/BitArray;->get(I)Z
 
-    move-result v1
+    move-result v3
 
-    if-eqz v1, :cond_15
+    if-eqz v3, :cond_15
 
-    add-int/lit8 v1, v5, -0x1
+    add-int/lit8 v3, v5, -0x1
 
     mul-int/lit8 v8, v12, 0x2
 
-    sub-int/2addr v1, v8
+    sub-int/2addr v3, v8
 
-    sub-int v8, v1, v7
+    sub-int v8, v3, v7
 
     .line 47
-    aget v8, v3, v8
+    aget v8, v17, v8
 
-    sub-int/2addr v1, v6
+    sub-int/2addr v3, v6
 
-    aget v1, v3, v1
+    aget v3, v17, v3
 
-    invoke-virtual {v11, v8, v1}, Lcom/google/zxing/common/BitMatrix;->set(II)V
+    invoke-virtual {v11, v8, v3}, Lcom/google/zxing/common/BitMatrix;->set(II)V
 
     :cond_15
-    mul-int/lit8 v1, v15, 0x6
+    mul-int/lit8 v3, v15, 0x6
 
-    add-int/2addr v1, v14
+    add-int/2addr v3, v14
 
-    add-int v1, v1, v16
+    add-int v3, v3, v16
 
-    add-int/2addr v1, v7
+    add-int/2addr v3, v7
 
     .line 48
-    invoke-virtual {v0, v1}, Lcom/google/zxing/common/BitArray;->get(I)Z
+    invoke-virtual {v0, v3}, Lcom/google/zxing/common/BitArray;->get(I)Z
 
-    move-result v1
+    move-result v3
 
-    if-eqz v1, :cond_16
+    if-eqz v3, :cond_16
 
-    add-int/lit8 v1, v5, -0x1
+    add-int/lit8 v3, v5, -0x1
 
     mul-int/lit8 v8, v12, 0x2
 
-    sub-int/2addr v1, v8
+    sub-int/2addr v3, v8
 
-    sub-int/2addr v1, v6
+    sub-int/2addr v3, v6
 
     .line 49
-    aget v1, v3, v1
+    aget v3, v17, v3
 
     add-int/2addr v8, v7
 
-    aget v8, v3, v8
+    aget v8, v17, v8
 
-    invoke-virtual {v11, v1, v8}, Lcom/google/zxing/common/BitMatrix;->set(II)V
+    invoke-virtual {v11, v3, v8}, Lcom/google/zxing/common/BitMatrix;->set(II)V
 
     :cond_16
     add-int/lit8 v7, v7, 0x1
 
-    move/from16 v1, p2
+    move/from16 v10, p0
 
-    const/4 v8, 0x1
+    move-object/from16 v3, v17
 
-    const/4 v10, 0x2
+    move/from16 v8, v18
 
     goto :goto_d
 
     :cond_17
-    move/from16 p2, v1
+    move-object/from16 v17, v3
+
+    move/from16 v18, v8
+
+    move/from16 p0, v10
 
     add-int/lit8 v6, v6, 0x1
-
-    const/4 v8, 0x1
-
-    const/4 v10, 0x2
 
     goto/16 :goto_c
 
     :cond_18
-    move/from16 p2, v1
+    move-object/from16 v17, v3
+
+    move/from16 v18, v8
+
+    move/from16 p0, v10
 
     mul-int/lit8 v15, v15, 0x8
 
@@ -1007,14 +1020,12 @@
 
     const/4 v6, 0x4
 
-    const/4 v8, 0x1
-
-    const/4 v10, 0x2
-
     goto/16 :goto_a
 
     :cond_19
-    move/from16 p2, v1
+    move/from16 v18, v8
+
+    move/from16 p0, v10
 
     .line 50
     invoke-static {v11, v4, v13, v2}, Lcom/google/zxing/aztec/encoder/Encoder;->drawModeMessage(Lcom/google/zxing/common/BitMatrix;ZILcom/google/zxing/common/BitArray;)V
@@ -1024,71 +1035,67 @@
     .line 51
     div-int/lit8 v0, v13, 0x2
 
-    const/4 v1, 0x5
+    const/4 v2, 0x5
 
-    invoke-static {v11, v0, v1}, Lcom/google/zxing/aztec/encoder/Encoder;->drawBullsEye(Lcom/google/zxing/common/BitMatrix;II)V
+    invoke-static {v11, v0, v2}, Lcom/google/zxing/aztec/encoder/Encoder;->drawBullsEye(Lcom/google/zxing/common/BitMatrix;II)V
 
-    goto :goto_11
+    goto :goto_12
 
     .line 52
     :cond_1a
     div-int/lit8 v0, v13, 0x2
 
-    const/4 v1, 0x7
+    const/4 v2, 0x7
 
-    invoke-static {v11, v0, v1}, Lcom/google/zxing/aztec/encoder/Encoder;->drawBullsEye(Lcom/google/zxing/common/BitMatrix;II)V
+    invoke-static {v11, v0, v2}, Lcom/google/zxing/aztec/encoder/Encoder;->drawBullsEye(Lcom/google/zxing/common/BitMatrix;II)V
 
-    const/4 v1, 0x0
-
-    const/4 v2, 0x2
+    const/4 v2, 0x0
 
     const/4 v7, 0x0
 
     .line 53
-    :goto_f
+    :goto_10
     div-int/lit8 v3, v5, 0x2
 
-    const/4 v6, 0x1
-
-    sub-int/2addr v3, v6
+    add-int/lit8 v3, v3, -0x1
 
     if-ge v7, v3, :cond_1c
 
     and-int/lit8 v3, v0, 0x1
 
-    :goto_10
+    :goto_11
     if-ge v3, v13, :cond_1b
 
-    sub-int v8, v0, v1
+    sub-int v6, v0, v2
 
     .line 54
-    invoke-virtual {v11, v8, v3}, Lcom/google/zxing/common/BitMatrix;->set(II)V
+    invoke-virtual {v11, v6, v3}, Lcom/google/zxing/common/BitMatrix;->set(II)V
 
-    add-int v10, v0, v1
+    add-int v8, v0, v2
 
     .line 55
-    invoke-virtual {v11, v10, v3}, Lcom/google/zxing/common/BitMatrix;->set(II)V
+    invoke-virtual {v11, v8, v3}, Lcom/google/zxing/common/BitMatrix;->set(II)V
 
     .line 56
-    invoke-virtual {v11, v3, v8}, Lcom/google/zxing/common/BitMatrix;->set(II)V
+    invoke-virtual {v11, v3, v6}, Lcom/google/zxing/common/BitMatrix;->set(II)V
 
     .line 57
-    invoke-virtual {v11, v3, v10}, Lcom/google/zxing/common/BitMatrix;->set(II)V
+    invoke-virtual {v11, v3, v8}, Lcom/google/zxing/common/BitMatrix;->set(II)V
 
     add-int/lit8 v3, v3, 0x2
 
-    goto :goto_10
+    goto :goto_11
 
     :cond_1b
     add-int/lit8 v7, v7, 0xf
 
-    add-int/lit8 v1, v1, 0x10
+    add-int/lit8 v2, v2, 0x10
 
-    goto :goto_f
+    goto :goto_10
 
     .line 58
     :cond_1c
-    :goto_11
+    :goto_12
     new-instance v0, Lcom/google/zxing/aztec/encoder/AztecCode;
 
     invoke-direct {v0}, Lcom/google/zxing/aztec/encoder/AztecCode;-><init>()V
@@ -1102,8 +1109,6 @@
     .line 61
     invoke-virtual {v0, v9}, Lcom/google/zxing/aztec/encoder/AztecCode;->setLayers(I)V
 
-    move/from16 v1, p2
-
     .line 62
     invoke-virtual {v0, v1}, Lcom/google/zxing/aztec/encoder/AztecCode;->setCodeWords(I)V
 
@@ -1112,10 +1117,10 @@
 
     return-object v0
 
-    :goto_12
+    :goto_13
     add-int/lit8 v9, v9, 0x1
 
-    move v8, v6
+    move/from16 v8, v18
 
     const/16 v3, 0xb
 
@@ -1217,7 +1222,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     add-int/lit8 p1, p1, -0x1
@@ -1238,7 +1243,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1274,7 +1278,7 @@
 
     const-string v1, "Unsupported word size "
 
-    invoke-static {p0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

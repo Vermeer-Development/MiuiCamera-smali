@@ -36,22 +36,22 @@
 
 .field public final d:Lcom/bumptech/glide/request/RequestOptions;
 
-.field public final e:LA3/g2;
+.field public final e:LAc/q;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LA3/g2;"
+            "LAc/q;"
         }
     .end annotation
 .end field
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;LA3/g2;Ljava/util/ArrayList;)V
+.method public constructor <init>(Landroid/content/Context;LAc/q;Ljava/util/ArrayList;)V
     .locals 1
 
     invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;-><init>()V
 
-    sget-object v0, LEd/a;->a:[Ljava/lang/String;
+    sget-object v0, LGd/a;->a:[Ljava/lang/String;
 
     const/16 v0, 0xc
 
@@ -61,7 +61,7 @@
 
     iput-object p3, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/EmoticonAdapter;->b:Ljava/util/ArrayList;
 
-    iput-object p2, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/EmoticonAdapter;->e:LA3/g2;
+    iput-object p2, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/EmoticonAdapter;->e:LAc/q;
 
     new-instance p2, Ljava/lang/ref/WeakReference;
 
@@ -132,14 +132,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -156,7 +155,7 @@
 
     move-result v0
 
-    sget-object v1, LEd/a;->c:[I
+    sget-object v1, LGd/a;->c:[I
 
     iget-object v2, p1, Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/EmoticonAdapter$a;->a:Landroid/widget/ImageView;
 
@@ -182,7 +181,7 @@
 
     move-result-object v1
 
-    const v3, 0x7f140102
+    const v3, 0x7f140105
 
     invoke-virtual {v1, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -196,7 +195,7 @@
 
     move-result-object v3
 
-    const v4, 0x7f140103
+    const v4, 0x7f140106
 
     invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 

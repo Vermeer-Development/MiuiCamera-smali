@@ -257,13 +257,12 @@
     :cond_0
     sget-object p0, Landroidx/window/layout/FoldingFeature$OcclusionType;->FULL:Landroidx/window/layout/FoldingFeature$OcclusionType;
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     :goto_0
     sget-object p0, Landroidx/window/layout/FoldingFeature$OcclusionType;->NONE:Landroidx/window/layout/FoldingFeature$OcclusionType;
 
-    :goto_1
     return-object p0
 .end method
 
@@ -286,12 +285,11 @@
 
     sget-object p0, Landroidx/window/layout/FoldingFeature$Orientation;->HORIZONTAL:Landroidx/window/layout/FoldingFeature$Orientation;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Landroidx/window/layout/FoldingFeature$Orientation;->VERTICAL:Landroidx/window/layout/FoldingFeature$Orientation;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -364,7 +362,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return v2
 
     :cond_0
     iget-object v0, p0, Landroidx/window/layout/HardwareFoldingFeature;->type:Landroidx/window/layout/HardwareFoldingFeature$Type;
@@ -391,13 +389,12 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
+    return v2
 
     :cond_1
-    const/4 v2, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v2
+    return p0
 .end method
 
 .method public toString()Ljava/lang/String;

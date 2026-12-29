@@ -1,0 +1,71 @@
+.class public final Ljg/m$x;
+.super Lkotlin/jvm/internal/n;
+.source "SourceFile"
+
+# interfaces
+.implements LCf/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Ljg/m;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/n;",
+        "LCf/l<",
+        "Ljg/u$a$a;",
+        "Lnf/x;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, Ljg/m$x;->a:Ljava/lang/String;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    check-cast p1, Ljg/u$a$a;
+
+    const-string v0, "$this$function"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    sget-object v0, Ljg/m;->c:Ljg/h;
+
+    filled-new-array {v0}, [Ljg/h;
+
+    move-result-object v0
+
+    iget-object p0, p0, Ljg/m$x;->a:Ljava/lang/String;
+
+    invoke-virtual {p1, p0, v0}, Ljg/u$a$a;->b(Ljava/lang/String;[Ljg/h;)V
+
+    sget-object p0, Lnf/x;->a:Lnf/x;
+
+    return-object p0
+.end method

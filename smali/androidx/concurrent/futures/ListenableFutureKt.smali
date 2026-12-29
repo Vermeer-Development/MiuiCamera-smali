@@ -12,7 +12,7 @@
         "T",
         "Lcom/google/common/util/concurrent/ListenableFuture;",
         "await",
-        "(Lcom/google/common/util/concurrent/ListenableFuture;Lof/e;)Ljava/lang/Object;",
+        "(Lcom/google/common/util/concurrent/ListenableFuture;Lrf/e;)Ljava/lang/Object;",
         "Ljava/util/concurrent/ExecutionException;",
         "",
         "nonNullCause",
@@ -39,7 +39,7 @@
     return-object p0
 .end method
 
-.method public static final await(Lcom/google/common/util/concurrent/ListenableFuture;Lof/e;)Ljava/lang/Object;
+.method public static final await(Lcom/google/common/util/concurrent/ListenableFuture;Lrf/e;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -48,7 +48,7 @@
             ">(",
             "Lcom/google/common/util/concurrent/ListenableFuture<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -69,25 +69,20 @@
 
     return-object p0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_0
-    new-instance v0, LSg/k;
+    new-instance v0, LVg/j;
 
-    invoke-static {p1}, LF2/a;->u(Lof/e;)Lof/e;
+    invoke-static {p1}, LC/r2;->n(Lrf/e;)Lrf/e;
 
     move-result-object p1
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, v1, p1}, LSg/k;-><init>(ILof/e;)V
+    invoke-direct {v0, v1, p1}, LVg/j;-><init>(ILrf/e;)V
 
     new-instance p1, Landroidx/concurrent/futures/ToContinuation;
 
-    invoke-direct {p1, p0, v0}, Landroidx/concurrent/futures/ToContinuation;-><init>(Lcom/google/common/util/concurrent/ListenableFuture;LSg/i;)V
+    invoke-direct {p1, p0, v0}, Landroidx/concurrent/futures/ToContinuation;-><init>(Lcom/google/common/util/concurrent/ListenableFuture;LVg/h;)V
 
     sget-object v1, Landroidx/concurrent/futures/DirectExecutor;->INSTANCE:Landroidx/concurrent/futures/DirectExecutor;
 
@@ -97,17 +92,19 @@
 
     invoke-direct {p1, p0}, Landroidx/concurrent/futures/ListenableFutureKt$await$$inlined$suspendCancellableCoroutine$lambda$1;-><init>(Lcom/google/common/util/concurrent/ListenableFuture;)V
 
-    invoke-virtual {v0, p1}, LSg/k;->t(Lzf/l;)V
+    invoke-virtual {v0, p1}, LVg/j;->t(LCf/l;)V
 
-    invoke-virtual {v0}, LSg/k;->o()Ljava/lang/Object;
+    invoke-virtual {v0}, LVg/j;->q()Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     return-object p0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     invoke-static {p0}, Landroidx/concurrent/futures/ListenableFutureKt;->nonNullCause(Ljava/util/concurrent/ExecutionException;)Ljava/lang/Throwable;
 
     move-result-object p0

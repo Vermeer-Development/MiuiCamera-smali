@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
@@ -19,9 +19,9 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Ljava/io/IOException;",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -33,7 +33,7 @@
     d2 = {
         "Ljava/io/IOException;",
         "it",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "(Ljava/io/IOException;)V",
         "<anonymous>"
@@ -74,7 +74,7 @@
 
     invoke-virtual {p0, p1}, Lokhttp3/internal/cache/DiskLruCache$newJournalWriter$faultHidingSink$1;->invoke(Ljava/io/IOException;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

@@ -357,7 +357,7 @@
 
     if-nez p1, :cond_0
 
-    return p2
+    goto :goto_0
 
     :cond_0
     sget-object v0, Lcom/google/android/material/R$styleable;->TextAppearance:[I
@@ -380,6 +380,7 @@
 
     if-nez v1, :cond_1
 
+    :goto_0
     return p2
 
     :cond_1
@@ -458,12 +459,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -492,11 +492,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

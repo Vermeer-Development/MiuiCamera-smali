@@ -164,9 +164,9 @@
 
     move-result-object p0
     :try_end_0
-    .catch Ljava/lang/StackOverflowError; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/OutOfMemoryError; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Lcom/google/gson/JsonParseException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/StackOverflowError; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/OutOfMemoryError; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/google/gson/JsonParseException; {:try_start_0 .. :try_end_0} :catch_2
 
     return-object p0
 
@@ -183,10 +183,7 @@
     :catch_2
     move-exception p0
 
-    goto :goto_2
-
     .line 4
-    :goto_0
     invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
     move-result-object v0
@@ -203,7 +200,7 @@
     throw p0
 
     .line 5
-    :goto_1
+    :goto_0
     new-instance v1, Lcom/google/gson/JsonParseException;
 
     invoke-direct {v1, v0, p0}, Lcom/google/gson/JsonParseException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
@@ -211,7 +208,7 @@
     throw v1
 
     .line 6
-    :goto_2
+    :goto_1
     new-instance v1, Lcom/google/gson/JsonParseException;
 
     invoke-direct {v1, v0, p0}, Lcom/google/gson/JsonParseException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V

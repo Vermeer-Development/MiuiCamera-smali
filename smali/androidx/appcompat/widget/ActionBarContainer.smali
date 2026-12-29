@@ -211,13 +211,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -377,13 +376,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -640,7 +638,7 @@
 
     if-nez p1, :cond_1
 
-    return-void
+    goto :goto_2
 
     :cond_1
     invoke-static {p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
@@ -731,6 +729,7 @@
     invoke-virtual {p0, p2, p1}, Landroid/view/View;->setMeasuredDimension(II)V
 
     :cond_5
+    :goto_2
     return-void
 .end method
 
@@ -1179,11 +1178,10 @@
     :cond_3
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_4
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

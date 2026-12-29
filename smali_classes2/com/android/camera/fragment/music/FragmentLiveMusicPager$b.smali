@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->X9(Ls2/g;)V
+    value = Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Ga(Lu2/g;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -45,15 +45,15 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Ls2/g;
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Lu2/g;
 
     if-eqz v0, :cond_1
 
-    iput-boolean v1, v0, Ls2/g;->j:Z
+    iput-boolean v1, v0, Lu2/g;->j:Z
 
     const/4 v1, 0x0
 
-    iput-boolean v1, v0, Ls2/g;->k:Z
+    iput-boolean v1, v0, Lu2/g;->k:Z
 
     iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->o:Lcom/android/camera/fragment/music/MusicAdapter;
 
@@ -66,11 +66,11 @@
 
     invoke-virtual {v0, v1}, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->r(Z)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Jb()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->mc()V
 
     :cond_1
     :goto_0
-    iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Ls2/i;
+    iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Lu2/j;
 
     invoke-virtual {p1}, Landroid/media/MediaPlayer;->getDuration()I
 
@@ -80,7 +80,7 @@
 
     move-result-wide v0
 
-    iput-wide v0, p0, Ls2/i;->a:J
+    iput-wide v0, p0, Lu2/j;->a:J
 
     invoke-virtual {p1}, Landroid/media/MediaPlayer;->start()V
 

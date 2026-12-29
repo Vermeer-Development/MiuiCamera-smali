@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LTc/e$a;
+.implements LVc/e$a;
 
 
 # annotations
@@ -37,9 +37,9 @@
 .method public final a(Ljava/util/Stack;Ljava/lang/String;)V
     .locals 5
 
-    const/4 v0, 0x0
-
     iget-object p0, p0, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule$a;->a:Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;
+
+    const/4 v0, 0x0
 
     if-eqz p1, :cond_0
 
@@ -49,11 +49,11 @@
 
     if-lez v1, :cond_0
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->J9(Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;)LTc/c;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->V9(Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;)LVc/c;
 
     move-result-object v1
 
-    invoke-interface {v1}, LV3/m0;->getTotalRecordingTime()J
+    invoke-interface {v1}, LX3/m0;->getTotalRecordingTime()J
 
     move-result-wide v1
 
@@ -73,7 +73,7 @@
     :goto_0
     if-nez v1, :cond_1
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->v9(Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->H9(Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -83,19 +83,19 @@
 
     invoke-static {p1, p2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->Qa(Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;)V
+    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->ab(Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;)V
 
     goto :goto_1
 
     :cond_1
-    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->ib(Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;)V
+    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->Jb(Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;)V
 
-    invoke-static {p0, p1, p2}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->Ha(Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;Ljava/util/Stack;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->Na(Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;Ljava/util/Stack;Ljava/lang/String;)V
 
     :goto_1
     if-nez v1, :cond_2
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->bb(Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;)V
+    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->hb(Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;)V
 
     :cond_2
     return-void

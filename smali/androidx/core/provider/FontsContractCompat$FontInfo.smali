@@ -75,7 +75,7 @@
 .end method
 
 .method public static create(Landroid/net/Uri;IIZI)Landroidx/core/provider/FontsContractCompat$FontInfo;
-    .locals 7
+    .locals 6
     .param p0    # Landroid/net/Uri;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -92,9 +92,7 @@
         .end annotation
     .end param
 
-    new-instance v6, Landroidx/core/provider/FontsContractCompat$FontInfo;
-
-    move-object v0, v6
+    new-instance v0, Landroidx/core/provider/FontsContractCompat$FontInfo;
 
     move-object v1, p0
 
@@ -108,7 +106,7 @@
 
     invoke-direct/range {v0 .. v5}, Landroidx/core/provider/FontsContractCompat$FontInfo;-><init>(Landroid/net/Uri;IIZI)V
 
-    return-object v6
+    return-object v0
 .end method
 
 

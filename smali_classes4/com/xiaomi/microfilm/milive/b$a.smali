@@ -18,34 +18,34 @@
 .method public abstract a()V
 .end method
 
-.method public abstract b(Lp4/a;)V
+.method public abstract b(Lcom/xiaomi/microfilm/milive/FragmentLiveReview$b;)V
 .end method
 
-.method public abstract c(Lcom/xiaomi/microfilm/milive/FragmentLiveReview$b;)V
+.method public abstract c()V
 .end method
 
-.method public abstract d()V
+.method public abstract d(Ljava/lang/String;)V
 .end method
 
-.method public abstract e(Ljava/lang/String;)V
+.method public abstract e()V
 .end method
 
-.method public abstract f()V
-.end method
-
-.method public g()V
+.method public f()V
     .locals 0
 
     return-void
 .end method
 
-.method public abstract h(Landroid/graphics/SurfaceTexture;)V
+.method public abstract g(Landroid/graphics/SurfaceTexture;)V
 .end method
 
-.method public abstract i(IIIILjava/util/ArrayList;Ljava/lang/String;ILandroid/graphics/SurfaceTexture;)V
+.method public abstract h(IIIILjava/util/ArrayList;Ljava/lang/String;ILandroid/graphics/SurfaceTexture;)V
 .end method
 
-.method public abstract j()V
+.method public abstract i()V
+.end method
+
+.method public abstract j(Lr4/a;)V
 .end method
 
 .method public k()V

@@ -12,7 +12,7 @@
 # instance fields
 .field private mConvertedVertex:[F
 
-.field protected mFilter:LW0/B;
+.field protected mFilter:LY0/B;
 
 .field private mRenderRect:Landroid/graphics/Rect;
 
@@ -52,10 +52,10 @@
     .end array-data
 .end method
 
-.method public constructor <init>(Lp6/g;ILW0/B;Landroid/content/Context;)V
+.method public constructor <init>(Lr6/g;ILY0/B;Landroid/content/Context;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera/effect/renders/r;-><init>(Lp6/g;I)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera/effect/renders/r;-><init>(Lr6/g;I)V
 
     new-instance p1, Landroid/graphics/Rect;
 
@@ -69,7 +69,7 @@
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mConvertedVertex:[F
 
-    iput-object p3, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LW0/B;
+    iput-object p3, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LY0/B;
 
     invoke-virtual {p0, p4}, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->initFilter(Landroid/content/Context;)V
 
@@ -100,19 +100,19 @@
 .method private updateVertexData(Landroid/graphics/Rect;)V
     .locals 9
 
-    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    check-cast v0, Lp6/a;
+    check-cast v0, Lr6/a;
 
-    iget-object v0, v0, Lp6/a;->c:LP0/f;
+    iget-object v0, v0, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {v0}, LP0/f;->d()V
+    invoke-virtual {v0}, LR0/g;->d()V
 
-    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    check-cast v0, Lp6/a;
+    check-cast v0, Lr6/a;
 
-    iget-object v0, v0, Lp6/a;->c:LP0/f;
+    iget-object v0, v0, Lr6/a;->c:LR0/g;
 
     iget v1, p1, Landroid/graphics/Rect;->left:I
 
@@ -122,13 +122,13 @@
 
     int-to-float v2, v2
 
-    invoke-virtual {v0, v1, v2}, LP0/f;->g(FF)V
+    invoke-virtual {v0, v1, v2}, LR0/g;->g(FF)V
 
-    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    check-cast v0, Lp6/a;
+    check-cast v0, Lr6/a;
 
-    iget-object v0, v0, Lp6/a;->c:LP0/f;
+    iget-object v0, v0, Lr6/a;->c:LR0/g;
 
     invoke-virtual {p1}, Landroid/graphics/Rect;->width()I
 
@@ -142,17 +142,17 @@
 
     int-to-float p1, p1
 
-    invoke-virtual {v0, v1, p1}, LP0/f;->f(FF)V
+    invoke-virtual {v0, v1, p1}, LR0/g;->f(FF)V
 
     iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mConvertedVertex:[F
 
-    iget-object p1, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object p1, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    check-cast p1, Lp6/a;
+    check-cast p1, Lr6/a;
 
-    iget-object p1, p1, Lp6/a;->c:LP0/f;
+    iget-object p1, p1, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {p1}, LP0/f;->a()[F
+    invoke-virtual {p1}, LR0/g;->a()[F
 
     move-result-object v4
 
@@ -210,13 +210,13 @@
 
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mConvertedVertex:[F
 
-    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    check-cast v0, Lp6/a;
+    check-cast v0, Lr6/a;
 
-    iget-object v0, v0, Lp6/a;->c:LP0/f;
+    iget-object v0, v0, Lr6/a;->c:LR0/g;
 
-    iget-object v5, v0, LP0/f;->e:[F
+    iget-object v5, v0, LR0/g;->e:[F
 
     sget-object v7, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->VERTICES:[F
 
@@ -264,13 +264,13 @@
 
     invoke-virtual {v0, p1}, Ljava/nio/FloatBuffer;->position(I)Ljava/nio/Buffer;
 
-    iget-object p0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object p0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    check-cast p0, Lp6/a;
+    check-cast p0, Lr6/a;
 
-    iget-object p0, p0, Lp6/a;->c:LP0/f;
+    iget-object p0, p0, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {p0}, LP0/f;->c()V
+    invoke-virtual {p0}, LR0/g;->c()V
 
     return-void
 .end method
@@ -311,10 +311,10 @@
     return-void
 .end method
 
-.method public draw(LQ0/b;)Z
+.method public draw(LS0/b;)Z
     .locals 4
 
-    iget v0, p1, LQ0/b;->a:I
+    iget v0, p1, LS0/b;->a:I
 
     invoke-virtual {p0, v0}, Lcom/android/camera/effect/renders/r;->isAttriSupported(I)Z
 
@@ -332,7 +332,7 @@
 
     invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget p1, p1, LQ0/b;->a:I
+    iget p1, p1, LS0/b;->a:I
 
     invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -347,7 +347,7 @@
     return v2
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LW0/B;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LY0/B;
 
     if-nez v0, :cond_1
 
@@ -360,7 +360,7 @@
     return v2
 
     :cond_1
-    iget v0, p1, LQ0/b;->a:I
+    iget v0, p1, LS0/b;->a:I
 
     const/4 v3, 0x5
 
@@ -376,7 +376,7 @@
 
     invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget p1, p1, LQ0/b;->a:I
+    iget p1, p1, LS0/b;->a:I
 
     invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -391,28 +391,28 @@
     goto :goto_0
 
     :cond_2
-    check-cast p1, LQ0/g;
+    check-cast p1, LS0/g;
 
-    iget v0, p1, LQ0/g;->c:I
+    iget v0, p1, LS0/g;->c:I
 
-    iget-object p1, p1, LQ0/g;->b:Landroid/graphics/Rect;
+    iget-object p1, p1, LS0/g;->b:Landroid/graphics/Rect;
 
-    sget-object v1, LA9/c;->a:Landroid/content/Context;
+    sget-object v1, LB9/c;->a:Landroid/content/Context;
 
     invoke-virtual {p0, v0, p1, v1}, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->drawTexture(ILandroid/graphics/Rect;Landroid/content/Context;)V
 
     goto :goto_0
 
     :cond_3
-    check-cast p1, LQ0/c;
+    check-cast p1, LS0/c;
 
-    iget-object v0, p1, LQ0/c;->c:Lp6/b;
+    iget-object v0, p1, LS0/c;->c:Lr6/b;
 
-    iget-object p1, p1, LQ0/n;->b:Landroid/graphics/Rect;
+    iget-object p1, p1, LS0/n;->b:Landroid/graphics/Rect;
 
-    sget-object v1, LA9/c;->a:Landroid/content/Context;
+    sget-object v1, LB9/c;->a:Landroid/content/Context;
 
-    invoke-virtual {p0, v0, p1, v1}, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->drawTexture(Lp6/b;Landroid/graphics/Rect;Landroid/content/Context;)V
+    invoke-virtual {p0, v0, p1, v1}, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->drawTexture(Lr6/b;Landroid/graphics/Rect;Landroid/content/Context;)V
 
     :goto_0
     const/4 p0, 0x1
@@ -458,15 +458,15 @@
     if-eqz v0, :cond_1
 
     .line 17
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LW0/B;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LY0/B;
 
-    invoke-virtual {p0, p1, p2, v0, p3}, LW0/B;->b(ILjava/nio/FloatBuffer;Ljava/nio/FloatBuffer;Landroid/content/Context;)V
+    invoke-virtual {p0, p1, p2, v0, p3}, LY0/B;->b(ILjava/nio/FloatBuffer;Ljava/nio/FloatBuffer;Landroid/content/Context;)V
 
     :cond_1
     return-void
 .end method
 
-.method public drawTexture(Lp6/b;Landroid/graphics/Rect;Landroid/content/Context;)V
+.method public drawTexture(Lr6/b;Landroid/graphics/Rect;Landroid/content/Context;)V
     .locals 1
 
     .line 1
@@ -479,27 +479,27 @@
 
     .line 3
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    invoke-virtual {p1, v0}, Lp6/b;->f(Lp6/g;)Z
+    invoke-virtual {p1, v0}, Lr6/b;->f(Lr6/g;)Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     const v0, 0x84c0
 
     .line 4
-    invoke-virtual {p0, p1, v0}, Lcom/android/camera/effect/renders/r;->bindTexture(Lp6/b;I)Z
+    invoke-virtual {p0, p1, v0}, Lcom/android/camera/effect/renders/r;->bindTexture(Lr6/b;I)Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     const/4 v0, 0x0
@@ -523,9 +523,9 @@
     if-eqz p2, :cond_3
 
     .line 9
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LW0/B;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LY0/B;
 
-    invoke-virtual {p1}, Lp6/b;->b()I
+    invoke-virtual {p1}, Lr6/b;->b()I
 
     move-result p1
 
@@ -533,9 +533,10 @@
 
     iget-object p0, p0, Lcom/android/camera/effect/renders/r;->mTexCoorBuffer:Ljava/nio/FloatBuffer;
 
-    invoke-virtual {p2, p1, v0, p0, p3}, LW0/B;->b(ILjava/nio/FloatBuffer;Ljava/nio/FloatBuffer;Landroid/content/Context;)V
+    invoke-virtual {p2, p1, v0, p0, p3}, LY0/B;->b(ILjava/nio/FloatBuffer;Ljava/nio/FloatBuffer;Landroid/content/Context;)V
 
     :cond_3
+    :goto_0
     return-void
 .end method
 
@@ -550,15 +551,15 @@
 .method public initFilter(Landroid/content/Context;)V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LW0/B;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LY0/B;
 
     if-eqz v0, :cond_0
 
-    iget-boolean v1, v0, LW0/B;->h:Z
+    iget-boolean v1, v0, LY0/B;->h:Z
 
     if-nez v1, :cond_0
 
-    invoke-virtual {v0, p1}, LW0/B;->a(Landroid/content/Context;)V
+    invoke-virtual {v0, p1}, LY0/B;->a(Landroid/content/Context;)V
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -657,29 +658,29 @@
 .method public releaseFilter()V
     .locals 3
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LW0/B;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LY0/B;
 
     if-eqz p0, :cond_0
 
-    iget-boolean v0, p0, LW0/B;->h:Z
+    iget-boolean v0, p0, LY0/B;->h:Z
 
     if-eqz v0, :cond_0
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, LW0/B;->h:Z
+    iput-boolean v0, p0, LY0/B;->h:Z
 
-    iget v1, p0, LW0/B;->d:I
+    iget v1, p0, LY0/B;->d:I
 
     const-string v2, "GPUImageFilter"
 
     invoke-static {v1, v2}, Lcom/xiaomi/gl/MIGL;->glDeleteProgram(ILjava/lang/String;)V
 
-    iput v0, p0, LW0/B;->d:I
+    iput v0, p0, LY0/B;->d:I
 
-    check-cast p0, LW0/b;
+    check-cast p0, LY0/b;
 
-    iget v0, p0, LW0/b;->p:I
+    iget v0, p0, LY0/b;->p:I
 
     const-string v1, "ColorLookupFilter"
 
@@ -687,7 +688,7 @@
 
     const/4 v0, -0x1
 
-    iput v0, p0, LW0/b;->p:I
+    iput v0, p0, LY0/b;->p:I
 
     :cond_0
     return-void
@@ -702,7 +703,7 @@
 
     invoke-virtual {p1}, Landroid/graphics/Rect;->setEmpty()V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LW0/B;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/CvStyleFilterRender;->mFilter:LY0/B;
 
     if-eqz p0, :cond_0
 

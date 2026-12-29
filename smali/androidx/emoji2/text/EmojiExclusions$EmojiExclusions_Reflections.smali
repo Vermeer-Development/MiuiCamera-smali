@@ -24,7 +24,7 @@
 .end method
 
 .method public static getExclusions()Ljava/util/Set;
-    .locals 3
+    .locals 4
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "BanUncheckedReflection"
@@ -53,19 +53,23 @@
 
     const/4 v2, 0x0
 
-    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v3, v2, [Ljava/lang/Class;
+
+    invoke-virtual {v0, v1, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v0
 
-    invoke-virtual {v0, v2, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v1, v2, [Ljava/lang/Object;
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v2, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     return-object v0
 
@@ -91,9 +95,7 @@
 
     if-nez v2, :cond_1
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -101,9 +103,7 @@
     return-object v0
 
     :catchall_0
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     return-object v0
 .end method

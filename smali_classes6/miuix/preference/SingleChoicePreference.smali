@@ -4,8 +4,8 @@
 
 # interfaces
 .implements Landroid/widget/Checkable;
-.implements LJi/b;
-.implements LJi/i;
+.implements LNi/b;
+.implements LNi/i;
 
 
 # instance fields
@@ -23,7 +23,7 @@
 
 .field public final l:I
 
-.field public m:LA/r0;
+.field public m:LC/N;
 
 .field public n:Landroid/widget/CompoundButton;
 
@@ -38,7 +38,7 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 4
 
-    sget v0, LJi/t;->singleChoicePreferenceStyle:I
+    sget v0, LNi/t;->singleChoicePreferenceStyle:I
 
     const/4 v1, 0x0
 
@@ -50,13 +50,13 @@
 
     iput-object p1, p0, Lmiuix/preference/SingleChoicePreference;->k:Landroid/content/Context;
 
-    sget-object v3, LJi/B;->ChoicePreference:[I
+    sget-object v3, LNi/B;->ChoicePreference:[I
 
     invoke-virtual {p1, p2, v3, v0, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
-    sget v0, LJi/B;->ChoicePreference_android_value:I
+    sget v0, LNi/B;->ChoicePreference_android_value:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
@@ -64,9 +64,9 @@
 
     iput-object v0, p0, Lmiuix/preference/SingleChoicePreference;->i:Ljava/lang/String;
 
-    sget v0, LJi/t;->preferenceCardStyleEnable:I
+    sget v0, LNi/t;->preferenceCardStyleEnable:I
 
-    invoke-static {v0, p1, v2}, Lni/d;->i(ILandroid/content/Context;I)I
+    invoke-static {v0, p1, v2}, Lri/d;->i(ILandroid/content/Context;I)I
 
     move-result p1
 
@@ -76,7 +76,7 @@
 
     if-eq p1, v0, :cond_0
 
-    invoke-static {}, LGg/s;->d()I
+    invoke-static {}, Llj/b;->f()I
 
     move-result v0
 
@@ -163,12 +163,11 @@
     :goto_0
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -185,7 +184,7 @@
 
     move-result-object v0
 
-    sget v1, LJi/v;->miuix_preference_item_margin_start:I
+    sget v1, LNi/v;->miuix_preference_item_margin_start:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -203,7 +202,7 @@
 
     check-cast v2, Landroid/graphics/drawable/LayerDrawable;
 
-    add-int/2addr p1, v0
+    add-int v4, v0, p1
 
     const/4 v7, 0x0
 
@@ -211,9 +210,7 @@
 
     const/4 v5, 0x0
 
-    move v4, p1
-
-    move v6, p1
+    move v6, v4
 
     invoke-virtual/range {v2 .. v7}, Landroid/graphics/drawable/LayerDrawable;->setLayerInset(IIIII)V
 
@@ -223,9 +220,9 @@
 
     move-result-object p0
 
-    instance-of v0, p0, Landroid/graphics/drawable/LayerDrawable;
+    instance-of p1, p0, Landroid/graphics/drawable/LayerDrawable;
 
-    if-eqz v0, :cond_0
+    if-eqz p1, :cond_0
 
     move-object v3, p0
 
@@ -233,13 +230,13 @@
 
     const/4 v8, 0x0
 
+    move v5, v4
+
     const/4 v4, 0x0
 
     const/4 v6, 0x0
 
-    move v5, p1
-
-    move v7, p1
+    move v7, v5
 
     invoke-virtual/range {v3 .. v8}, Landroid/graphics/drawable/LayerDrawable;->setLayerInset(IIIII)V
 
@@ -320,27 +317,27 @@
 
     move-result-object v1
 
-    sget v4, LCh/a$c;->isLightTheme:I
+    sget v4, LGh/a$c;->isLightTheme:I
 
-    invoke-static {v1, v4, v3}, Lni/d;->d(Landroid/content/Context;IZ)Z
+    invoke-static {v1, v4, v3}, Lri/d;->d(Landroid/content/Context;IZ)Z
 
     move-result v1
 
     if-eqz v1, :cond_1
 
-    sget v1, LJi/w;->miuix_preference_single_choice_foregorund_light:I
+    sget v1, LNi/w;->miuix_preference_single_choice_foregorund_light:I
 
     goto :goto_1
 
     :cond_1
-    sget v1, LJi/w;->miuix_preference_single_choice_foregorund_dark:I
+    sget v1, LNi/w;->miuix_preference_single_choice_foregorund_dark:I
 
     :goto_1
     invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v3
 
-    sget v4, LJi/w;->miuix_preference_single_choice_background:I
+    sget v4, LNi/w;->miuix_preference_single_choice_background:I
 
     invoke-virtual {v0}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
 
@@ -528,13 +525,13 @@
 
     invoke-virtual {v5}, Landroid/graphics/drawable/AnimatedVectorDrawable;->start()V
 
-    new-instance v4, LA/r0;
+    new-instance v4, LC/N;
 
     const/16 v6, 0x8
 
-    invoke-direct {v4, v5, v6}, LA/r0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v4, v5, v6}, LC/N;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v4, p0, Lmiuix/preference/SingleChoicePreference;->m:LA/r0;
+    iput-object v4, p0, Lmiuix/preference/SingleChoicePreference;->m:LC/N;
 
     invoke-virtual {v3, v4}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -570,9 +567,9 @@
     :cond_b
     iget-object p1, p0, Lmiuix/preference/SingleChoicePreference;->h:Landroid/view/View;
 
-    new-instance v2, LJi/D;
+    new-instance v2, LNi/D;
 
-    invoke-direct {v2, p0, v0, v1}, LJi/D;-><init>(Lmiuix/preference/SingleChoicePreference;Landroid/view/View;Landroid/view/View;)V
+    invoke-direct {v2, p0, v0, v1}, LNi/D;-><init>(Lmiuix/preference/SingleChoicePreference;Landroid/view/View;Landroid/view/View;)V
 
     invoke-static {p1, v2}, Landroidx/core/view/ViewCompat;->setAccessibilityDelegate(Landroid/view/View;Landroidx/core/view/AccessibilityDelegateCompat;)V
 
@@ -626,14 +623,14 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v2, p0, Lmiuix/preference/SingleChoicePreference;->m:LA/r0;
+    iget-object v2, p0, Lmiuix/preference/SingleChoicePreference;->m:LC/N;
 
     invoke-virtual {v0, v2}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     iput-object v1, p0, Lmiuix/preference/SingleChoicePreference;->n:Landroid/widget/CompoundButton;
 
     :cond_0
-    iput-object v1, p0, Lmiuix/preference/SingleChoicePreference;->m:LA/r0;
+    iput-object v1, p0, Lmiuix/preference/SingleChoicePreference;->m:LC/N;
 
     return-void
 .end method

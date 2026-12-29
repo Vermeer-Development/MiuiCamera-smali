@@ -3,42 +3,38 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/view/animation/Interpolator;
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;
+
+.field public final synthetic b:Lr2/a;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;Lr2/a;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LW1/e;->a:Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;
+
+    iput-object p2, p0, LW1/e;->b:Lr2/a;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final getInterpolation(F)F
-    .locals 2
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
 
-    const/high16 p0, 0x3f800000    # 1.0f
+    iget-object v0, p0, LW1/e;->a:Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;
 
-    cmpl-float v0, p1, p0
+    iget-object p0, p0, LW1/e;->b:Lr2/a;
 
-    if-nez v0, :cond_0
+    invoke-static {v0, p0, p1}, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->yd(Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;Lr2/a;Landroid/view/View;)V
 
-    goto :goto_0
-
-    :cond_0
-    const/high16 p0, -0x3ee00000    # -10.0f
-
-    mul-float/2addr p1, p0
-
-    float-to-double p0, p1
-
-    const-wide/high16 v0, 0x4000000000000000L    # 2.0
-
-    invoke-static {v0, v1, p0, p1}, Ljava/lang/Math;->pow(DD)D
-
-    move-result-wide p0
-
-    neg-double p0, p0
-
-    const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
-
-    add-double/2addr p0, v0
-
-    double-to-float p0, p0
-
-    :goto_0
-    return p0
+    return-void
 .end method

@@ -23,9 +23,9 @@
         "Landroidx/lifecycle/LiveData;",
         "getWorkInfoPojosLiveData",
         "(Landroidx/sqlite/db/SupportSQLiteQuery;)Landroidx/lifecycle/LiveData;",
-        "LVg/e;",
+        "LYg/f;",
         "getWorkInfoPojosFlow",
-        "(Landroidx/sqlite/db/SupportSQLiteQuery;)LVg/e;",
+        "(Landroidx/sqlite/db/SupportSQLiteQuery;)LYg/f;",
         "work-runtime_release"
     }
     k = 0x1
@@ -58,7 +58,7 @@
     .end annotation
 .end method
 
-.method public abstract getWorkInfoPojosFlow(Landroidx/sqlite/db/SupportSQLiteQuery;)LVg/e;
+.method public abstract getWorkInfoPojosFlow(Landroidx/sqlite/db/SupportSQLiteQuery;)LYg/f;
     .annotation build Landroidx/room/RawQuery;
         observedEntities = {
             Landroidx/work/impl/model/WorkSpec;
@@ -70,7 +70,7 @@
             "(",
             "Landroidx/sqlite/db/SupportSQLiteQuery;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Ljava/util/List<",
             "Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;",
             ">;>;"

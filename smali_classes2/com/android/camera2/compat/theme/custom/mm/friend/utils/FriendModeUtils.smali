@@ -19,7 +19,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -77,7 +77,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ljc/L;->a()V
+    invoke-static {}, Llc/L;->a()V
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
 
@@ -85,7 +85,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v0, p0, v1}, LA/g4;->d(Landroid/content/Context;Ljava/lang/String;Z)V
+    invoke-static {v0, p0, v1}, LC/E3;->e(Landroid/content/Context;Ljava/lang/String;Z)V
 
     :cond_0
     return-void

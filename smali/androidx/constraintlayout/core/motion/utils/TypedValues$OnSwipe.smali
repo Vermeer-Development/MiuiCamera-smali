@@ -92,7 +92,7 @@
 
     const-string v1, "bounceBoth"
 
-    const-string v2, "overshoot"
+    const-string/jumbo v2, "overshoot"
 
     const-string v3, "bounceStart"
 

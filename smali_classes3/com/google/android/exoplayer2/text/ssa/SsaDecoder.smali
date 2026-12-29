@@ -156,7 +156,7 @@
 
     invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/text/ssa/SsaDecoder;->parseHeader(Lcom/google/android/exoplayer2/util/ParsableByteArray;)V
 
-    goto :goto_0
+    return-void
 
     .line 11
     :cond_0
@@ -167,7 +167,6 @@
     .line 12
     iput-object p1, p0, Lcom/google/android/exoplayer2/text/ssa/SsaDecoder;->dialogueFormatFromInitializationData:Lcom/google/android/exoplayer2/text/ssa/SsaDialogueFormat;
 
-    :goto_0
     return-void
 .end method
 
@@ -1263,7 +1262,7 @@
 
     const-string v2, "SsaDecoder"
 
-    invoke-static {p0, v1, v2}, LA/Y;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v1, v2}, LB2/m;->m(ILjava/lang/String;Ljava/lang/String;)V
 
     return v0
 
@@ -1313,7 +1312,7 @@
 
     const-string v2, "SsaDecoder"
 
-    invoke-static {p0, v1, v2}, LA/Y;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v1, v2}, LB2/m;->m(ILjava/lang/String;Ljava/lang/String;)V
 
     return v0
 
@@ -1365,7 +1364,7 @@
 
     const-string v2, "SsaDecoder"
 
-    invoke-static {p0, v1, v2}, LA/Y;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v1, v2}, LB2/m;->m(ILjava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 

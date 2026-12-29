@@ -1,34 +1,142 @@
-.class public final synthetic Lcom/xiaomi/microfilm/dualcam/mode/b;
-.super Ljava/lang/Object;
+.class public final Lcom/xiaomi/microfilm/dualcam/mode/b;
+.super Le1/d;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;
+.field public final synthetic b:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lcom/xiaomi/microfilm/dualcam/mode/b;->b:I
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/dualcam/mode/b;->a:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;
+    invoke-direct {p0}, Le1/d;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
+.method public final a(Le1/o;)I
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/b;->a:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;
+    iget p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/b;->b:I
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;->Jj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;)V
+    packed-switch p0, :pswitch_data_0
+
+    const p0, 0x80f8
+
+    return p0
+
+    :pswitch_0
+    const p0, 0x800c
+
+    return p0
+
+    :pswitch_1
+    const p0, 0x8004
+
+    return p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final getModuleId()I
+    .locals 0
+
+    iget p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/b;->b:I
+
+    packed-switch p0, :pswitch_data_0
+
+    const/16 p0, 0xb9
+
+    return p0
+
+    :pswitch_0
+    const/16 p0, 0xb3
+
+    return p0
+
+    :pswitch_1
+    const/16 p0, 0xcc
+
+    return p0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public r(Lu3/k;)V
+    .locals 3
+
+    iget v0, p0, Lcom/xiaomi/microfilm/dualcam/mode/b;->b:I
+
+    packed-switch v0, :pswitch_data_0
+
+    invoke-super {p0, p1}, Le1/d;->r(Lu3/k;)V
 
     return-void
+
+    :pswitch_0
+    invoke-super {p0, p1}, Le1/d;->r(Lu3/k;)V
+
+    invoke-interface {p1}, Lu3/k;->C0()Lb6/F;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lb6/F;->a:Lb6/G;
+
+    iget-object v0, v0, Lb6/G;->z2:[I
+
+    if-eqz v0, :cond_0
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "updateMtkPipDevicesParam: "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v1, v0}, LC/F;->g(Ljava/lang/StringBuilder;[I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    new-array v2, v2, [Ljava/lang/Object;
+
+    iget-object p0, p0, Le1/d;->a:Ljava/lang/String;
+
+    invoke-static {p0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-interface {p1}, Lu3/k;->C0()Lb6/F;
+
+    move-result-object p0
+
+    iget-object p0, p0, Lb6/F;->b:Lb6/Z0;
+
+    sget-object p1, Lp6/j;->m:Lp6/K;
+
+    invoke-virtual {p0, p1, v0}, Lb6/Z0;->a(Lp6/K;Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

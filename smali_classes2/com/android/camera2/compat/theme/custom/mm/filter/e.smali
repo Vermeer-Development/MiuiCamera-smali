@@ -24,21 +24,11 @@
 
 # virtual methods
 .method public final onScrollChange(Landroid/view/View;IIII)V
-    .locals 6
+    .locals 0
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/e;->a:Lcom/android/camera2/compat/theme/custom/mm/filter/FragmentMasterFilterMM;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/e;->a:Lcom/android/camera2/compat/theme/custom/mm/filter/FragmentMasterFilterMM;
 
-    move-object v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move v5, p5
-
-    invoke-static/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/filter/FragmentMasterFilterMM;->Mi(Lcom/android/camera2/compat/theme/custom/mm/filter/FragmentMasterFilterMM;Landroid/view/View;IIII)V
+    invoke-static/range {p0 .. p5}, Lcom/android/camera2/compat/theme/custom/mm/filter/FragmentMasterFilterMM;->Ni(Lcom/android/camera2/compat/theme/custom/mm/filter/FragmentMasterFilterMM;Landroid/view/View;IIII)V
 
     return-void
 .end method

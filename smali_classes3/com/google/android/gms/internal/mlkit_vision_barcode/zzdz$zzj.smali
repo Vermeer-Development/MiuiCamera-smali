@@ -9,14 +9,8 @@
 
 # instance fields
 .field volatile next:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field volatile thread:Ljava/lang/Thread;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods

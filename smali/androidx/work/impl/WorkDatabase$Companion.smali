@@ -123,31 +123,29 @@
 
 # virtual methods
 .method public final create(Landroid/content/Context;Ljava/util/concurrent/Executor;Landroidx/work/Clock;Z)Landroidx/work/impl/WorkDatabase;
-    .locals 3
+    .locals 2
 
-    const/4 p0, 0x2
+    const/4 p0, 0x0
 
-    const/4 v0, 0x0
+    const/4 v0, 0x1
 
-    const/4 v1, 0x1
+    const-string v1, "context"
 
-    const-string v2, "context"
+    invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p1, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string/jumbo v1, "queryExecutor"
 
-    const-string/jumbo v2, "queryExecutor"
+    invoke-static {p2, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p2, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v1, "clock"
 
-    const-string v2, "clock"
+    invoke-static {p3, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p3, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-class v2, Landroidx/work/impl/WorkDatabase;
+    const-class v1, Landroidx/work/impl/WorkDatabase;
 
     if-eqz p4, :cond_0
 
-    invoke-static {p1, v2}, Landroidx/room/Room;->inMemoryDatabaseBuilder(Landroid/content/Context;Ljava/lang/Class;)Landroidx/room/RoomDatabase$Builder;
+    invoke-static {p1, v1}, Landroidx/room/Room;->inMemoryDatabaseBuilder(Landroid/content/Context;Ljava/lang/Class;)Landroidx/room/RoomDatabase$Builder;
 
     move-result-object p4
 
@@ -160,15 +158,15 @@
     :cond_0
     const-string p4, "androidx.work.workdb"
 
-    invoke-static {p1, v2, p4}, Landroidx/room/Room;->databaseBuilder(Landroid/content/Context;Ljava/lang/Class;Ljava/lang/String;)Landroidx/room/RoomDatabase$Builder;
+    invoke-static {p1, v1, p4}, Landroidx/room/Room;->databaseBuilder(Landroid/content/Context;Ljava/lang/Class;Ljava/lang/String;)Landroidx/room/RoomDatabase$Builder;
 
     move-result-object p4
 
-    new-instance v2, LEa/b;
+    new-instance v1, Landroidx/work/impl/e;
 
-    invoke-direct {v2, p1, p0}, LEa/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p1}, Landroidx/work/impl/e;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {p4, v2}, Landroidx/room/RoomDatabase$Builder;->openHelperFactory(Landroidx/sqlite/db/SupportSQLiteOpenHelper$Factory;)Landroidx/room/RoomDatabase$Builder;
+    invoke-virtual {p4, v1}, Landroidx/room/RoomDatabase$Builder;->openHelperFactory(Landroidx/sqlite/db/SupportSQLiteOpenHelper$Factory;)Landroidx/room/RoomDatabase$Builder;
 
     move-result-object p4
 
@@ -185,11 +183,11 @@
 
     move-result-object p2
 
-    new-array p3, v1, [Landroidx/room/migration/Migration;
+    new-array p3, v0, [Landroidx/room/migration/Migration;
 
     sget-object p4, Landroidx/work/impl/Migration_1_2;->INSTANCE:Landroidx/work/impl/Migration_1_2;
 
-    aput-object p4, p3, v0
+    aput-object p4, p3, p0
 
     invoke-virtual {p2, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
@@ -197,165 +195,167 @@
 
     new-instance p3, Landroidx/work/impl/RescheduleMigration;
 
-    const/4 p4, 0x3
+    const/4 p4, 0x2
 
-    invoke-direct {p3, p1, p0, p4}, Landroidx/work/impl/RescheduleMigration;-><init>(Landroid/content/Context;II)V
+    const/4 v1, 0x3
 
-    new-array p0, v1, [Landroidx/room/migration/Migration;
+    invoke-direct {p3, p1, p4, v1}, Landroidx/work/impl/RescheduleMigration;-><init>(Landroid/content/Context;II)V
 
-    aput-object p3, p0, v0
+    new-array p4, v0, [Landroidx/room/migration/Migration;
 
-    invoke-virtual {p2, p0}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p3, p4, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p4}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-array p2, v1, [Landroidx/room/migration/Migration;
+    move-result-object p2
 
-    sget-object p3, Landroidx/work/impl/Migration_3_4;->INSTANCE:Landroidx/work/impl/Migration_3_4;
+    new-array p3, v0, [Landroidx/room/migration/Migration;
 
-    aput-object p3, p2, v0
+    sget-object p4, Landroidx/work/impl/Migration_3_4;->INSTANCE:Landroidx/work/impl/Migration_3_4;
 
-    invoke-virtual {p0, p2}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p4, p3, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-array p2, v1, [Landroidx/room/migration/Migration;
+    move-result-object p2
 
-    sget-object p3, Landroidx/work/impl/Migration_4_5;->INSTANCE:Landroidx/work/impl/Migration_4_5;
+    new-array p3, v0, [Landroidx/room/migration/Migration;
 
-    aput-object p3, p2, v0
+    sget-object p4, Landroidx/work/impl/Migration_4_5;->INSTANCE:Landroidx/work/impl/Migration_4_5;
 
-    invoke-virtual {p0, p2}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p4, p3, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-instance p2, Landroidx/work/impl/RescheduleMigration;
+    move-result-object p2
 
-    const/4 p3, 0x5
+    new-instance p3, Landroidx/work/impl/RescheduleMigration;
 
-    const/4 p4, 0x6
+    const/4 p4, 0x5
 
-    invoke-direct {p2, p1, p3, p4}, Landroidx/work/impl/RescheduleMigration;-><init>(Landroid/content/Context;II)V
+    const/4 v1, 0x6
 
-    new-array p3, v1, [Landroidx/room/migration/Migration;
+    invoke-direct {p3, p1, p4, v1}, Landroidx/work/impl/RescheduleMigration;-><init>(Landroid/content/Context;II)V
 
-    aput-object p2, p3, v0
+    new-array p4, v0, [Landroidx/room/migration/Migration;
 
-    invoke-virtual {p0, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p3, p4, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p4}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-array p2, v1, [Landroidx/room/migration/Migration;
+    move-result-object p2
 
-    sget-object p3, Landroidx/work/impl/Migration_6_7;->INSTANCE:Landroidx/work/impl/Migration_6_7;
+    new-array p3, v0, [Landroidx/room/migration/Migration;
 
-    aput-object p3, p2, v0
+    sget-object p4, Landroidx/work/impl/Migration_6_7;->INSTANCE:Landroidx/work/impl/Migration_6_7;
 
-    invoke-virtual {p0, p2}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p4, p3, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-array p2, v1, [Landroidx/room/migration/Migration;
+    move-result-object p2
 
-    sget-object p3, Landroidx/work/impl/Migration_7_8;->INSTANCE:Landroidx/work/impl/Migration_7_8;
+    new-array p3, v0, [Landroidx/room/migration/Migration;
 
-    aput-object p3, p2, v0
+    sget-object p4, Landroidx/work/impl/Migration_7_8;->INSTANCE:Landroidx/work/impl/Migration_7_8;
 
-    invoke-virtual {p0, p2}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p4, p3, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-array p2, v1, [Landroidx/room/migration/Migration;
+    move-result-object p2
 
-    sget-object p3, Landroidx/work/impl/Migration_8_9;->INSTANCE:Landroidx/work/impl/Migration_8_9;
+    new-array p3, v0, [Landroidx/room/migration/Migration;
 
-    aput-object p3, p2, v0
+    sget-object p4, Landroidx/work/impl/Migration_8_9;->INSTANCE:Landroidx/work/impl/Migration_8_9;
 
-    invoke-virtual {p0, p2}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p4, p3, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-instance p2, Landroidx/work/impl/WorkMigration9To10;
+    move-result-object p2
 
-    invoke-direct {p2, p1}, Landroidx/work/impl/WorkMigration9To10;-><init>(Landroid/content/Context;)V
+    new-instance p3, Landroidx/work/impl/WorkMigration9To10;
 
-    new-array p3, v1, [Landroidx/room/migration/Migration;
+    invoke-direct {p3, p1}, Landroidx/work/impl/WorkMigration9To10;-><init>(Landroid/content/Context;)V
 
-    aput-object p2, p3, v0
+    new-array p4, v0, [Landroidx/room/migration/Migration;
 
-    invoke-virtual {p0, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p3, p4, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p4}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-instance p2, Landroidx/work/impl/RescheduleMigration;
+    move-result-object p2
 
-    const/16 p3, 0xa
+    new-instance p3, Landroidx/work/impl/RescheduleMigration;
 
-    const/16 p4, 0xb
+    const/16 p4, 0xa
 
-    invoke-direct {p2, p1, p3, p4}, Landroidx/work/impl/RescheduleMigration;-><init>(Landroid/content/Context;II)V
+    const/16 v1, 0xb
 
-    new-array p3, v1, [Landroidx/room/migration/Migration;
+    invoke-direct {p3, p1, p4, v1}, Landroidx/work/impl/RescheduleMigration;-><init>(Landroid/content/Context;II)V
 
-    aput-object p2, p3, v0
+    new-array p4, v0, [Landroidx/room/migration/Migration;
 
-    invoke-virtual {p0, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p3, p4, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p4}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-array p2, v1, [Landroidx/room/migration/Migration;
+    move-result-object p2
 
-    sget-object p3, Landroidx/work/impl/Migration_11_12;->INSTANCE:Landroidx/work/impl/Migration_11_12;
+    new-array p3, v0, [Landroidx/room/migration/Migration;
 
-    aput-object p3, p2, v0
+    sget-object p4, Landroidx/work/impl/Migration_11_12;->INSTANCE:Landroidx/work/impl/Migration_11_12;
 
-    invoke-virtual {p0, p2}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p4, p3, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-array p2, v1, [Landroidx/room/migration/Migration;
+    move-result-object p2
 
-    sget-object p3, Landroidx/work/impl/Migration_12_13;->INSTANCE:Landroidx/work/impl/Migration_12_13;
+    new-array p3, v0, [Landroidx/room/migration/Migration;
 
-    aput-object p3, p2, v0
+    sget-object p4, Landroidx/work/impl/Migration_12_13;->INSTANCE:Landroidx/work/impl/Migration_12_13;
 
-    invoke-virtual {p0, p2}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p4, p3, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-array p2, v1, [Landroidx/room/migration/Migration;
+    move-result-object p2
 
-    sget-object p3, Landroidx/work/impl/Migration_15_16;->INSTANCE:Landroidx/work/impl/Migration_15_16;
+    new-array p3, v0, [Landroidx/room/migration/Migration;
 
-    aput-object p3, p2, v0
+    sget-object p4, Landroidx/work/impl/Migration_15_16;->INSTANCE:Landroidx/work/impl/Migration_15_16;
 
-    invoke-virtual {p0, p2}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p4, p3, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-array p2, v1, [Landroidx/room/migration/Migration;
+    move-result-object p2
 
-    sget-object p3, Landroidx/work/impl/Migration_16_17;->INSTANCE:Landroidx/work/impl/Migration_16_17;
+    new-array p3, v0, [Landroidx/room/migration/Migration;
 
-    aput-object p3, p2, v0
+    sget-object p4, Landroidx/work/impl/Migration_16_17;->INSTANCE:Landroidx/work/impl/Migration_16_17;
 
-    invoke-virtual {p0, p2}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p4, p3, p0
 
-    move-result-object p0
+    invoke-virtual {p2, p3}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
-    new-instance p2, Landroidx/work/impl/RescheduleMigration;
+    move-result-object p2
 
-    const/16 p3, 0x15
+    new-instance p3, Landroidx/work/impl/RescheduleMigration;
 
-    const/16 p4, 0x16
+    const/16 p4, 0x15
 
-    invoke-direct {p2, p1, p3, p4}, Landroidx/work/impl/RescheduleMigration;-><init>(Landroid/content/Context;II)V
+    const/16 v1, 0x16
 
-    new-array p1, v1, [Landroidx/room/migration/Migration;
+    invoke-direct {p3, p1, p4, v1}, Landroidx/work/impl/RescheduleMigration;-><init>(Landroid/content/Context;II)V
 
-    aput-object p2, p1, v0
+    new-array p1, v0, [Landroidx/room/migration/Migration;
 
-    invoke-virtual {p0, p1}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
+    aput-object p3, p1, p0
+
+    invoke-virtual {p2, p1}, Landroidx/room/RoomDatabase$Builder;->addMigrations([Landroidx/room/migration/Migration;)Landroidx/room/RoomDatabase$Builder;
 
     move-result-object p0
 

@@ -22,9 +22,9 @@
 
 .field public g:Landroid/view/View;
 
-.field public h:Lad/o;
+.field public h:Lcd/s;
 
-.field public i:Lad/m;
+.field public i:Lcd/p;
 
 .field public j:Lmiuix/appcompat/app/AlertDialog;
 
@@ -38,7 +38,7 @@
     return-void
 .end method
 
-.method public static gj(Ljava/lang/String;)V
+.method public static hj(Ljava/lang/String;)V
     .locals 10
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -46,15 +46,15 @@
         type = 0x0
     .end annotation
 
-    new-instance v0, LUb/h;
+    new-instance v0, LWb/h;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const-string v1, "key_vlog2_click"
 
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v1, LUb/f;
+    new-instance v1, LWb/f;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -62,23 +62,23 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v1, v0, LUb/h;->b:LUb/f;
+    iput-object v1, v0, LWb/h;->b:LWb/f;
 
-    new-instance v1, Lac/a;
+    new-instance v3, Lcc/a;
 
     const/4 v8, 0x0
 
@@ -90,33 +90,31 @@
 
     const/4 v7, 0x0
 
-    move-object v3, v1
-
     move-object v4, p0
 
-    invoke-direct/range {v3 .. v9}, Lac/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct/range {v3 .. v9}, Lcc/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {v0, v3}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {v0}, LUb/h;->d()V
+    invoke-virtual {v0}, LWb/h;->d()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final ej(Lcom/xiaomi/microfilm/vlogpro/vp/a;)V
+.method public final fj(Lcom/xiaomi/microfilm/vlogpro/vp/a;)V
     .locals 7
 
     const-string v0, "workspace_continue"
 
-    invoke-static {v0}, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->gj(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->hj(Ljava/lang/String;)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->i:Lad/m;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->i:Lcd/p;
 
     iget-object v1, p1, Lcom/xiaomi/microfilm/vlogpro/vp/a;->b:Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, Lc4/e;->c(Ljava/lang/String;)Lcom/android/camera/resource/BaseResourceItem;
+    invoke-virtual {v0, v1}, Le4/e;->c(Ljava/lang/String;)Lcom/android/camera/resource/BaseResourceItem;
 
     move-result-object v0
 
@@ -146,7 +144,7 @@
 
     const-string v4, "raw_info"
 
-    invoke-static {v0, v3, v4}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v3, v4}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -159,7 +157,7 @@
 
     invoke-direct {v5, v0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v5}, Ljc/y;->m(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v5}, Llc/x;->m(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v0
     :try_end_0
@@ -176,7 +174,7 @@
 
     invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v5}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v5}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -216,7 +214,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v6, LX/g;->g:Ljava/lang/String;
+    sget-object v6, LZ/g;->g:Ljava/lang/String;
 
     invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -243,7 +241,7 @@
     :cond_1
     const-string v4, "createFromRawInfo resourceOutputFolder: "
 
-    invoke-static {v4, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -294,7 +292,7 @@
     :goto_3
     const-string v4, "createTempRecordedCache cache: "
 
-    invoke-static {v4, v3}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v4, v3}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v4
 
@@ -315,19 +313,19 @@
     invoke-virtual {v1, v2}, Ljava/util/TreeMap;->putAll(Ljava/util/Map;)V
 
     :cond_4
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v1
 
-    invoke-virtual {v1, v0}, Lea/b;->y(Ljava/lang/Object;)V
+    invoke-virtual {v1, v0}, Lga/b;->y(Ljava/lang/Object;)V
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object v0
 
     const-class v1, Lcom/android/camera/data/observeable/d;
 
-    invoke-virtual {v0, v1}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {v0, v1}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object v0
 
@@ -337,7 +335,7 @@
 
     iput-object p1, v0, Lcom/android/camera/data/observeable/d;->b:Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
@@ -347,34 +345,34 @@
 
     move-result p1
 
-    sget v0, LQ1/a;->a:I
+    sget v0, LS1/a;->a:I
 
-    invoke-static {p1, v0}, Ls0/e;->l(II)I
+    invoke-static {p1, v0}, Lu0/d;->l(II)I
 
     move-result p1
 
     invoke-virtual {p0, p1}, Landroid/app/Activity;->setRequestedOrientation(I)V
 
     :cond_5
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
     const/16 v0, 0xdb
 
-    invoke-virtual {p1, v0}, Le0/o;->Y(I)V
+    invoke-virtual {p1, v0}, Lg0/s;->Y(I)V
 
     invoke-virtual {p0}, Lmiuix/appcompat/app/AppCompatActivity;->finish()V
 
     return-void
 .end method
 
-.method public final fj()Z
+.method public final gj()Z
     .locals 2
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->h:Lad/o;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->h:Lcd/s;
 
-    invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlog/vv/r;->isEmpty()Z
+    invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlog/vv/n;->isEmpty()Z
 
     move-result v0
 
@@ -458,19 +456,19 @@
 
     invoke-virtual {p1, v0}, Landroid/content/Intent;->removeExtra(Ljava/lang/String;)V
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result p1
 
     if-eqz p1, :cond_1
 
-    invoke-static {p0}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p0}, Lu0/b;->I(Landroid/content/Context;)V
 
     :cond_1
     const p1, 0x7f0e016a
@@ -481,7 +479,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {p1}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result p1
 
@@ -503,7 +501,7 @@
     goto :goto_0
 
     :cond_3
-    const v1, 0x7f140809
+    const v1, 0x7f1408d3
 
     invoke-virtual {p1, v1}, Landroidx/appcompat/app/ActionBar;->setTitle(I)V
 
@@ -526,17 +524,17 @@
 
     iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->g:Landroid/view/View;
 
-    new-instance p1, Lad/o;
+    new-instance p1, Lcd/s;
 
-    invoke-direct {p1}, Lcom/xiaomi/microfilm/vlog/vv/r;-><init>()V
+    invoke-direct {p1}, Lcom/xiaomi/microfilm/vlog/vv/n;-><init>()V
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->h:Lad/o;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->h:Lcd/s;
 
     const/16 v1, 0xdb
 
-    invoke-virtual {p1, v1}, Lad/o;->restoreWorkspace(I)Z
+    invoke-virtual {p1, v1}, Lcd/s;->restoreWorkspace(I)Z
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->fj()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->gj()Z
 
     move-result p1
 
@@ -545,17 +543,17 @@
     goto/16 :goto_2
 
     :cond_4
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object p1
 
-    const-class v1, Lh0/h;
+    const-class v1, Lj0/g;
 
-    invoke-virtual {p1, v1}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {p1, v1}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object p1
 
-    check-cast p1, Lh0/h;
+    check-cast p1, Lj0/g;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -567,11 +565,11 @@
 
     move-result-object v1
 
-    iget-object v2, p1, Lh0/h;->a:Lad/m;
+    iget-object v2, p1, Lj0/g;->a:Lcd/p;
 
     if-eqz v2, :cond_5
 
-    iget-object v2, v2, Lad/m;->d:Ljava/lang/String;
+    iget-object v2, v2, Lcd/p;->d:Ljava/lang/String;
 
     invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -579,7 +577,7 @@
 
     if-eqz v1, :cond_5
 
-    iget-object p1, p1, Lh0/h;->a:Lad/m;
+    iget-object p1, p1, Lj0/g;->a:Lcd/p;
 
     goto :goto_1
 
@@ -587,7 +585,7 @@
     const/4 p1, 0x0
 
     :goto_1
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->i:Lad/m;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->i:Lcd/p;
 
     if-nez p1, :cond_6
 
@@ -596,9 +594,9 @@
     :cond_6
     new-instance p1, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceAdapter;
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->h:Lad/o;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->h:Lcd/s;
 
-    invoke-virtual {v1}, Lcom/xiaomi/microfilm/vlog/vv/r;->getList()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/xiaomi/microfilm/vlog/vv/n;->getList()Ljava/util/List;
 
     move-result-object v1
 

@@ -1,407 +1,455 @@
-.class public final LM6/a;
-.super Ljava/lang/Object;
+.class public abstract LM6/a;
+.super LL6/f;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LM6/a$a;
-    }
-.end annotation
-
-
 # static fields
-.field public static final a:[C
+.field public static final f:I
 
-.field public static final b:[C
 
-.field public static final c:[B
+# instance fields
+.field public b:LV6/t;
 
-.field public static final d:[B
+.field public c:I
 
-.field public static final e:[I
+.field public d:Z
 
-.field public static final f:[I
-
-.field public static final g:[I
-
-.field public static final h:[I
-
-.field public static final i:[I
-
-.field public static final j:[I
-
-.field public static final k:[I
+.field public e:LR6/f;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 15
+    .locals 2
 
-    const-string v0, "0123456789ABCDEF"
+    sget-object v0, LL6/f$a;->i:LL6/f$a;
 
-    invoke-virtual {v0}, Ljava/lang/String;->toCharArray()[C
+    iget v0, v0, LL6/f$a;->b:I
 
-    move-result-object v0
+    sget-object v1, LL6/f$a;->h:LL6/f$a;
 
-    sput-object v0, LM6/a;->a:[C
+    iget v1, v1, LL6/f$a;->b:I
 
-    const-string v1, "0123456789abcdef"
+    or-int/2addr v0, v1
 
-    invoke-virtual {v1}, Ljava/lang/String;->toCharArray()[C
+    sget-object v1, LL6/f$a;->k:LL6/f$a;
 
-    move-result-object v1
+    iget v1, v1, LL6/f$a;->b:I
 
-    sput-object v1, LM6/a;->b:[C
+    or-int/2addr v0, v1
 
-    array-length v0, v0
+    sput v0, LM6/a;->f:I
 
-    new-array v1, v0, [B
-
-    sput-object v1, LM6/a;->c:[B
-
-    new-array v1, v0, [B
-
-    sput-object v1, LM6/a;->d:[B
-
-    const/4 v1, 0x0
-
-    move v2, v1
-
-    :goto_0
-    if-ge v2, v0, :cond_0
-
-    sget-object v3, LM6/a;->c:[B
-
-    sget-object v4, LM6/a;->a:[C
-
-    aget-char v4, v4, v2
-
-    int-to-byte v4, v4
-
-    aput-byte v4, v3, v2
-
-    sget-object v3, LM6/a;->d:[B
-
-    sget-object v4, LM6/a;->b:[C
-
-    aget-char v4, v4, v2
-
-    int-to-byte v4, v4
-
-    aput-byte v4, v3, v2
-
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/16 v0, 0x100
-
-    new-array v2, v0, [I
-
-    move v3, v1
-
-    :goto_1
-    const/16 v4, 0x20
-
-    const/4 v5, -0x1
-
-    if-ge v3, v4, :cond_1
-
-    aput v5, v2, v3
-
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_1
-
-    :cond_1
-    const/16 v3, 0x22
-
-    const/4 v6, 0x1
-
-    aput v6, v2, v3
-
-    const/16 v7, 0x5c
-
-    aput v6, v2, v7
-
-    sput-object v2, LM6/a;->e:[I
-
-    array-length v8, v2
-
-    new-array v9, v8, [I
-
-    invoke-static {v2, v1, v9, v1, v8}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    const/16 v2, 0x80
-
-    move v8, v2
-
-    :goto_2
-    if-ge v8, v0, :cond_5
-
-    and-int/lit16 v10, v8, 0xe0
-
-    const/16 v11, 0xc0
-
-    if-ne v10, v11, :cond_2
-
-    const/4 v10, 0x2
-
-    goto :goto_3
-
-    :cond_2
-    and-int/lit16 v10, v8, 0xf0
-
-    const/16 v11, 0xe0
-
-    if-ne v10, v11, :cond_3
-
-    const/4 v10, 0x3
-
-    goto :goto_3
-
-    :cond_3
-    and-int/lit16 v10, v8, 0xf8
-
-    const/16 v11, 0xf0
-
-    if-ne v10, v11, :cond_4
-
-    const/4 v10, 0x4
-
-    goto :goto_3
-
-    :cond_4
-    move v10, v5
-
-    :goto_3
-    aput v10, v9, v8
-
-    add-int/lit8 v8, v8, 0x1
-
-    goto :goto_2
-
-    :cond_5
-    sput-object v9, LM6/a;->f:[I
-
-    new-array v8, v0, [I
-
-    invoke-static {v8, v5}, Ljava/util/Arrays;->fill([II)V
-
-    const/16 v9, 0x21
-
-    :goto_4
-    if-ge v9, v0, :cond_7
-
-    int-to-char v10, v9
-
-    invoke-static {v10}, Ljava/lang/Character;->isJavaIdentifierPart(C)Z
-
-    move-result v10
-
-    if-eqz v10, :cond_6
-
-    aput v1, v8, v9
-
-    :cond_6
-    add-int/lit8 v9, v9, 0x1
-
-    goto :goto_4
-
-    :cond_7
-    const/16 v9, 0x40
-
-    aput v1, v8, v9
-
-    const/16 v9, 0x23
-
-    aput v1, v8, v9
-
-    const/16 v10, 0x2a
-
-    aput v1, v8, v10
-
-    const/16 v11, 0x2d
-
-    aput v1, v8, v11
-
-    const/16 v11, 0x2b
-
-    aput v1, v8, v11
-
-    sput-object v8, LM6/a;->g:[I
-
-    new-array v11, v0, [I
-
-    invoke-static {v8, v1, v11, v1, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    invoke-static {v11, v2, v2, v1}, Ljava/util/Arrays;->fill([IIII)V
-
-    sput-object v11, LM6/a;->h:[I
-
-    new-array v8, v0, [I
-
-    sget-object v11, LM6/a;->f:[I
-
-    invoke-static {v11, v2, v8, v2, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    invoke-static {v8, v1, v4, v5}, Ljava/util/Arrays;->fill([IIII)V
-
-    const/16 v12, 0x9
-
-    aput v1, v8, v12
-
-    const/16 v13, 0xa
-
-    aput v13, v8, v13
-
-    const/16 v14, 0xd
-
-    aput v14, v8, v14
-
-    aput v10, v8, v10
-
-    sput-object v8, LM6/a;->i:[I
-
-    new-array v8, v0, [I
-
-    invoke-static {v11, v2, v8, v2, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    invoke-static {v8, v1, v4, v5}, Ljava/util/Arrays;->fill([IIII)V
-
-    aput v6, v8, v4
-
-    aput v6, v8, v12
-
-    aput v13, v8, v13
-
-    aput v14, v8, v14
-
-    const/16 v6, 0x2f
-
-    aput v6, v8, v6
-
-    aput v9, v8, v9
-
-    new-array v2, v2, [I
-
-    move v6, v1
-
-    :goto_5
-    if-ge v6, v4, :cond_8
-
-    aput v5, v2, v6
-
-    add-int/lit8 v6, v6, 0x1
-
-    goto :goto_5
-
-    :cond_8
-    aput v3, v2, v3
-
-    aput v7, v2, v7
-
-    const/16 v3, 0x8
-
-    const/16 v4, 0x62
-
-    aput v4, v2, v3
-
-    const/16 v3, 0x74
-
-    aput v3, v2, v12
-
-    const/16 v3, 0xc
-
-    const/16 v4, 0x66
-
-    aput v4, v2, v3
-
-    const/16 v3, 0x6e
-
-    aput v3, v2, v13
-
-    const/16 v3, 0x72
-
-    aput v3, v2, v14
-
-    sput-object v2, LM6/a;->j:[I
-
-    new-array v0, v0, [I
-
-    sput-object v0, LM6/a;->k:[I
-
-    invoke-static {v0, v5}, Ljava/util/Arrays;->fill([II)V
-
-    move v0, v1
-
-    :goto_6
-    if-ge v0, v13, :cond_9
-
-    sget-object v2, LM6/a;->k:[I
-
-    add-int/lit8 v3, v0, 0x30
-
-    aput v0, v2, v3
-
-    add-int/lit8 v0, v0, 0x1
-
-    goto :goto_6
-
-    :cond_9
-    :goto_7
-    const/4 v0, 0x6
-
-    if-ge v1, v0, :cond_a
-
-    sget-object v0, LM6/a;->k:[I
-
-    add-int/lit8 v2, v1, 0x61
-
-    add-int/lit8 v3, v1, 0xa
-
-    aput v3, v0, v2
-
-    add-int/lit8 v2, v1, 0x41
-
-    aput v3, v0, v2
-
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_7
-
-    :cond_a
     return-void
 .end method
 
-.method public static a(Z)[C
+
+# virtual methods
+.method public final C(LL6/o;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    const-string/jumbo v0, "write raw value"
+
+    invoke-virtual {p0, v0}, LM6/a;->P(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, LL6/f;->A(LL6/o;)V
+
+    return-void
+.end method
+
+.method public final D(Ljava/lang/String;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    const-string/jumbo v0, "write raw value"
+
+    invoke-virtual {p0, v0}, LM6/a;->P(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, LL6/f;->B(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final O(Ljava/math/BigDecimal;)Ljava/lang/String;
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    sget-object v0, LL6/f$a;->j:LL6/f$a;
+
+    iget v1, p0, LM6/a;->c:I
+
+    invoke-virtual {v0, v1}, LL6/f$a;->a(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p1}, Ljava/math/BigDecimal;->scale()I
+
+    move-result v0
+
+    const/16 v1, -0x270f
+
+    const/16 v2, 0x270f
+
+    if-lt v0, v1, :cond_0
+
+    if-gt v0, v2, :cond_0
+
+    invoke-virtual {p1}, Ljava/math/BigDecimal;->toPlainString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    filled-new-array {p1, v0, v1}, [Ljava/lang/Object;
+
+    move-result-object p1
+
+    const-string v0, "Attempt to write plain `java.math.BigDecimal` (see JsonGenerator.Feature.WRITE_BIGDECIMAL_AS_PLAIN) with illegal scale (%d): needs to be between [-%d, %d]"
+
+    invoke-static {v0, p1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, LL6/f;->a(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    throw p0
+
+    :cond_1
+    invoke-virtual {p1}, Ljava/math/BigDecimal;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public abstract P(Ljava/lang/String;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+.end method
+
+.method public final e()LR6/f;
     .locals 0
+
+    iget-object p0, p0, LM6/a;->e:LR6/f;
+
+    return-object p0
+.end method
+
+.method public final f(LL6/f$a;)Z
+    .locals 0
+
+    iget p0, p0, LM6/a;->c:I
+
+    iget p1, p1, LL6/f$a;->b:I
+
+    and-int/2addr p0, p1
 
     if-eqz p0, :cond_0
 
-    sget-object p0, LM6/a;->a:[C
+    const/4 p0, 0x1
 
-    invoke-virtual {p0}, [C->clone()Ljava/lang/Object;
-
-    move-result-object p0
-
-    :goto_0
-    check-cast p0, [C
-
-    goto :goto_1
+    return p0
 
     :cond_0
-    sget-object p0, LM6/a;->b:[C
+    const/4 p0, 0x0
 
-    invoke-virtual {p0}, [C->clone()Ljava/lang/Object;
+    return p0
+.end method
 
-    move-result-object p0
+.method public final g(Ljava/lang/Object;)V
+    .locals 0
 
-    goto :goto_0
+    iget-object p0, p0, LM6/a;->e:LR6/f;
 
-    :goto_1
-    return-object p0
+    if-eqz p0, :cond_0
+
+    iput-object p1, p0, LR6/f;->g:Ljava/lang/Object;
+
+    :cond_0
+    return-void
+.end method
+
+.method public final y(Ljava/lang/Object;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    if-nez p1, :cond_0
+
+    invoke-virtual {p0}, LL6/f;->p()V
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, LM6/a;->b:LV6/t;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0, p0, p1}, LV6/t;->a(LL6/f;Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_1
+    instance-of v0, p1, Ljava/lang/String;
+
+    if-eqz v0, :cond_2
+
+    check-cast p1, Ljava/lang/String;
+
+    invoke-virtual {p0, p1}, LL6/f;->L(Ljava/lang/String;)V
+
+    return-void
+
+    :cond_2
+    instance-of v0, p1, Ljava/lang/Number;
+
+    if-eqz v0, :cond_c
+
+    move-object v0, p1
+
+    check-cast v0, Ljava/lang/Number;
+
+    instance-of v1, v0, Ljava/lang/Integer;
+
+    if-eqz v1, :cond_3
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, LL6/f;->s(I)V
+
+    return-void
+
+    :cond_3
+    instance-of v1, v0, Ljava/lang/Long;
+
+    if-eqz v1, :cond_4
+
+    invoke-virtual {v0}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v0
+
+    invoke-virtual {p0, v0, v1}, LL6/f;->t(J)V
+
+    return-void
+
+    :cond_4
+    instance-of v1, v0, Ljava/lang/Double;
+
+    if-eqz v1, :cond_5
+
+    invoke-virtual {v0}, Ljava/lang/Number;->doubleValue()D
+
+    move-result-wide v0
+
+    invoke-virtual {p0, v0, v1}, LL6/f;->q(D)V
+
+    return-void
+
+    :cond_5
+    instance-of v1, v0, Ljava/lang/Float;
+
+    if-eqz v1, :cond_6
+
+    invoke-virtual {v0}, Ljava/lang/Number;->floatValue()F
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, LL6/f;->r(F)V
+
+    return-void
+
+    :cond_6
+    instance-of v1, v0, Ljava/lang/Short;
+
+    if-eqz v1, :cond_7
+
+    invoke-virtual {v0}, Ljava/lang/Number;->shortValue()S
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, LL6/f;->x(S)V
+
+    return-void
+
+    :cond_7
+    instance-of v1, v0, Ljava/lang/Byte;
+
+    if-eqz v1, :cond_8
+
+    invoke-virtual {v0}, Ljava/lang/Number;->byteValue()B
+
+    move-result p1
+
+    int-to-short p1, p1
+
+    invoke-virtual {p0, p1}, LL6/f;->x(S)V
+
+    return-void
+
+    :cond_8
+    instance-of v1, v0, Ljava/math/BigInteger;
+
+    if-eqz v1, :cond_9
+
+    check-cast v0, Ljava/math/BigInteger;
+
+    invoke-virtual {p0, v0}, LL6/f;->w(Ljava/math/BigInteger;)V
+
+    return-void
+
+    :cond_9
+    instance-of v1, v0, Ljava/math/BigDecimal;
+
+    if-eqz v1, :cond_a
+
+    check-cast v0, Ljava/math/BigDecimal;
+
+    invoke-virtual {p0, v0}, LL6/f;->v(Ljava/math/BigDecimal;)V
+
+    return-void
+
+    :cond_a
+    instance-of v1, v0, Ljava/util/concurrent/atomic/AtomicInteger;
+
+    if-eqz v1, :cond_b
+
+    check-cast v0, Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, LL6/f;->s(I)V
+
+    return-void
+
+    :cond_b
+    instance-of v1, v0, Ljava/util/concurrent/atomic/AtomicLong;
+
+    if-eqz v1, :cond_f
+
+    check-cast v0, Ljava/util/concurrent/atomic/AtomicLong;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
+
+    move-result-wide v0
+
+    invoke-virtual {p0, v0, v1}, LL6/f;->t(J)V
+
+    return-void
+
+    :cond_c
+    instance-of v0, p1, [B
+
+    if-eqz v0, :cond_d
+
+    check-cast p1, [B
+
+    sget-object v0, LL6/b;->a:LL6/a;
+
+    array-length v1, p1
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p0, v0, p1, v2, v1}, LL6/f;->i(LL6/a;[BII)V
+
+    return-void
+
+    :cond_d
+    instance-of v0, p1, Ljava/lang/Boolean;
+
+    if-eqz v0, :cond_e
+
+    check-cast p1, Ljava/lang/Boolean;
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, LL6/f;->j(Z)V
+
+    return-void
+
+    :cond_e
+    instance-of v0, p1, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    if-eqz v0, :cond_f
+
+    check-cast p1, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {p1}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, LL6/f;->j(Z)V
+
+    return-void
+
+    :cond_f
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "No ObjectCodec defined for the generator, can only serialize simple wrapper types (type passed "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, ")"
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
 .end method

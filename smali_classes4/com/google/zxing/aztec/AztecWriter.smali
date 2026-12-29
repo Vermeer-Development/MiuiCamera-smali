@@ -271,10 +271,6 @@
     :cond_2
     move-object v6, p0
 
-    move v7, v0
-
-    move v8, v1
-
     move-object v2, p1
 
     move-object v3, p2
@@ -282,6 +278,10 @@
     move v4, p3
 
     move v5, p4
+
+    move v7, v0
+
+    move v8, v1
 
     .line 8
     invoke-static/range {v2 .. v8}, Lcom/google/zxing/aztec/AztecWriter;->encode(Ljava/lang/String;Lcom/google/zxing/BarcodeFormat;IILjava/nio/charset/Charset;II)Lcom/google/zxing/common/BitMatrix;

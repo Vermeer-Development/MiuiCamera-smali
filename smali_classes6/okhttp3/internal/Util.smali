@@ -13,7 +13,7 @@
         "arrayLength",
         "offset",
         "count",
-        "Lkf/A;",
+        "Lnf/x;",
         "checkOffsetAndCount",
         "(JJJ)V",
         "",
@@ -116,9 +116,9 @@
         "Lkotlin/Function0;",
         "block",
         "ignoreIoExceptions",
-        "(Lzf/a;)V",
+        "(LCf/a;)V",
         "threadName",
-        "(Ljava/lang/String;Lzf/a;)V",
+        "(Ljava/lang/String;LCf/a;)V",
         "Lokio/Buffer;",
         "b",
         "(Lokio/Buffer;B)I",
@@ -183,7 +183,7 @@
         "Lkotlin/Function1;",
         "predicate",
         "filterList",
-        "(Ljava/lang/Iterable;Lzf/l;)Ljava/util/List;",
+        "(Ljava/lang/Iterable;LCf/l;)Ljava/util/List;",
         "",
         "EMPTY_BYTE_ARRAY",
         "[B",
@@ -201,9 +201,9 @@
         "Ljava/util/TimeZone;",
         "UTC",
         "Ljava/util/TimeZone;",
-        "LQg/f;",
+        "LTg/f;",
         "VERIFY_AS_IP_ADDRESS",
-        "LQg/f;",
+        "LTg/f;",
         "assertionsEnabled",
         "Z",
         "okHttpName",
@@ -234,7 +234,7 @@
 
 .field public static final UTC:Ljava/util/TimeZone;
 
-.field private static final VERIFY_AS_IP_ADDRESS:LQg/f;
+.field private static final VERIFY_AS_IP_ADDRESS:LTg/f;
 
 .field public static final assertionsEnabled:Z
 
@@ -345,13 +345,13 @@
 
     sput-object v1, Lokhttp3/internal/Util;->UTC:Ljava/util/TimeZone;
 
-    new-instance v1, LQg/f;
+    new-instance v1, LTg/f;
 
     const-string v2, "([0-9a-fA-F]*:[0-9a-fA-F:.]*)|([\\d.]+)"
 
-    invoke-direct {v1, v2}, LQg/f;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, LTg/f;-><init>(Ljava/lang/String;)V
 
-    sput-object v1, Lokhttp3/internal/Util;->VERIFY_AS_IP_ADDRESS:LQg/f;
+    sput-object v1, Lokhttp3/internal/Util;->VERIFY_AS_IP_ADDRESS:LTg/f;
 
     sput-boolean v0, Lokhttp3/internal/Util;->assertionsEnabled:Z
 
@@ -363,13 +363,13 @@
 
     const-string v2, "okhttp3."
 
-    invoke-static {v1, v2}, LQg/p;->W(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, LTg/p;->L(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     const-string v2, "Client"
 
-    invoke-static {v1, v2, v0}, LQg/l;->A(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v1, v2, v0}, LTg/l;->p(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v2
 
@@ -385,7 +385,7 @@
 
     move-result-object v1
 
-    const-string/jumbo v0, "substring(...)"
+    const-string v0, "substring(...)"
 
     invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -469,11 +469,11 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, LA/j0;
+    new-instance v0, LAc/e;
 
-    const/16 v1, 0x9
+    const/16 v1, 0xf
 
-    invoke-direct {v0, p0, v1}, LA/j0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LAc/e;-><init>(Ljava/lang/Object;I)V
 
     return-object v0
 .end method
@@ -623,9 +623,9 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object v0, Lokhttp3/internal/Util;->VERIFY_AS_IP_ADDRESS:LQg/f;
+    sget-object v0, Lokhttp3/internal/Util;->VERIFY_AS_IP_ADDRESS:LTg/f;
 
-    invoke-virtual {v0, p0}, LQg/f;->a(Ljava/lang/String;)Z
+    invoke-virtual {v0, p0}, LTg/f;->a(Ljava/lang/String;)Z
 
     move-result p0
 
@@ -683,12 +683,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -768,7 +767,7 @@
     :cond_3
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo p1, "unit == null"
+    const-string p1, "unit == null"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
@@ -883,13 +882,12 @@
     invoke-virtual {p0}, Ljava/net/Socket;->close()V
     :try_end_0
     .catch Ljava/lang/AssertionError; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
 
-    :catch_0
     return-void
 
-    :catch_1
+    :catch_0
     move-exception p0
 
     .line 4
@@ -905,6 +903,7 @@
 
     if-eqz v0, :cond_0
 
+    :catch_1
     return-void
 
     .line 5
@@ -925,7 +924,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "value"
+    const-string v0, "value"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1003,7 +1002,7 @@
 
     move-result v1
 
-    invoke-static {p1, v1}, LQg/p;->K(Ljava/lang/String;C)Z
+    invoke-static {p1, v1}, LTg/p;->z(Ljava/lang/String;C)Z
 
     move-result v1
 
@@ -1081,7 +1080,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "timeUnit"
+    const-string v0, "timeUnit"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1092,16 +1091,15 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return p0
 
     :catch_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public static final filterList(Ljava/lang/Iterable;Lzf/l;)Ljava/util/List;
+.method public static final filterList(Ljava/lang/Iterable;LCf/l;)Ljava/util/List;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1110,7 +1108,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+TT;>;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TT;",
             "Ljava/lang/Boolean;",
             ">;)",
@@ -1127,7 +1125,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object v0, Llf/v;->a:Llf/v;
+    sget-object v0, Lof/w;->a:Lof/w;
 
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -1145,7 +1143,7 @@
 
     move-result-object v1
 
-    invoke-interface {p1, v1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -1268,7 +1266,7 @@
 
     add-int/lit8 v2, v2, 0x1
 
-    invoke-static {p1}, LE2/w;->n([Ljava/lang/Object;)Lkotlin/jvm/internal/c;
+    invoke-static {p1}, LC/r2;->r([Ljava/lang/Object;)Lkotlin/jvm/internal/c;
 
     move-result-object v4
 
@@ -1321,24 +1319,23 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     invoke-static {p0, v0, v1}, Lokhttp3/internal/Util;->toLongOrDefault(Ljava/lang/String;J)J
 
     move-result-wide v0
 
-    :goto_0
     return-wide v0
 .end method
 
-.method public static final ignoreIoExceptions(Lzf/a;)V
+.method public static final ignoreIoExceptions(LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -1348,7 +1345,7 @@
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     :try_start_0
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1387,7 +1384,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Llf/n;->v([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p0}, Lof/o;->x([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p0
 
@@ -1395,7 +1392,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "unmodifiableList(listOf(*elements.clone()))"
+    const-string v0, "unmodifiableList(listOf(*elements.clone()))"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1419,7 +1416,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "value"
+    const-string v0, "value"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1442,7 +1439,7 @@
 
     if-nez v2, :cond_0
 
-    goto :goto_1
+    return v1
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
@@ -1450,10 +1447,9 @@
     goto :goto_0
 
     :cond_1
-    const/4 v1, -0x1
+    const/4 p0, -0x1
 
-    :goto_1
-    return v1
+    return p0
 .end method
 
 .method public static final indexOfControlOrNonAscii(Ljava/lang/String;)I
@@ -1866,7 +1862,7 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-static {v0, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, v1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     const/4 p0, 0x1
 
@@ -1879,11 +1875,11 @@
 
     :catch_0
     :try_start_1
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object v2, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-static {v0, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, v1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     invoke-interface {p0, p1}, Lokhttp3/internal/io/FileSystem;->delete(Ljava/io/File;)V
 
@@ -1900,7 +1896,7 @@
     :catchall_1
     move-exception p1
 
-    invoke-static {v0, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw p1
 .end method
@@ -1912,7 +1908,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1940,9 +1936,7 @@
     :try_start_2
     invoke-virtual {p0, v1}, Ljava/net/Socket;->setSoTimeout(I)V
 
-    move v0, p1
-
-    goto :goto_0
+    return p1
 
     :catchall_0
     move-exception p1
@@ -1958,7 +1952,6 @@
     const/4 v0, 0x0
 
     :catch_1
-    :goto_0
     return v0
 .end method
 
@@ -2006,13 +1999,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2053,7 +2045,7 @@
 
     sub-int/2addr p0, v0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/16 v0, 0x61
@@ -2066,7 +2058,7 @@
 
     add-int/lit8 p0, p0, -0x57
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/16 v0, 0x41
@@ -2079,12 +2071,11 @@
 
     add-int/lit8 p0, p0, -0x37
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -2113,14 +2104,13 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2148,17 +2138,17 @@
 
     const/4 v0, -0x1
 
-    if-eq p0, v0, :cond_6
+    if-eq p0, v0, :cond_7
 
-    if-eqz p0, :cond_5
+    if-eqz p0, :cond_6
 
     const/4 p1, 0x1
 
-    if-eq p0, p1, :cond_4
+    if-eq p0, p1, :cond_5
 
     const/4 p1, 0x2
 
-    if-eq p0, p1, :cond_3
+    if-eq p0, p1, :cond_4
 
     const/4 p1, 0x3
 
@@ -2170,11 +2160,11 @@
 
     if-ne p0, p1, :cond_1
 
-    sget-object p0, LQg/a;->a:LQg/a;
+    sget-object p0, LTg/a;->a:LTg/a;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-object p0, LQg/a;->d:Ljava/nio/charset/Charset;
+    sget-object p0, LTg/a;->d:Ljava/nio/charset/Charset;
 
     if-nez p0, :cond_0
 
@@ -2186,13 +2176,10 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sput-object p0, LQg/a;->d:Ljava/nio/charset/Charset;
+    sput-object p0, LTg/a;->d:Ljava/nio/charset/Charset;
 
     :cond_0
-    :goto_0
-    move-object p1, p0
-
-    goto :goto_1
+    return-object p0
 
     :cond_1
     new-instance p0, Ljava/lang/AssertionError;
@@ -2202,13 +2189,13 @@
     throw p0
 
     :cond_2
-    sget-object p0, LQg/a;->a:LQg/a;
+    sget-object p0, LTg/a;->a:LTg/a;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-object p0, LQg/a;->e:Ljava/nio/charset/Charset;
+    sget-object p0, LTg/a;->e:Ljava/nio/charset/Charset;
 
-    if-nez p0, :cond_0
+    if-nez p0, :cond_3
 
     const-string p0, "UTF-32BE"
 
@@ -2218,37 +2205,39 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sput-object p0, LQg/a;->e:Ljava/nio/charset/Charset;
-
-    goto :goto_0
+    sput-object p0, LTg/a;->e:Ljava/nio/charset/Charset;
 
     :cond_3
-    sget-object p1, Ljava/nio/charset/StandardCharsets;->UTF_16LE:Ljava/nio/charset/Charset;
-
-    const-string p0, "UTF_16LE"
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    goto :goto_1
+    return-object p0
 
     :cond_4
-    sget-object p1, Ljava/nio/charset/StandardCharsets;->UTF_16BE:Ljava/nio/charset/Charset;
+    sget-object p0, Ljava/nio/charset/StandardCharsets;->UTF_16LE:Ljava/nio/charset/Charset;
 
-    const-string p0, "UTF_16BE"
+    const-string p1, "UTF_16LE"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_5
-    sget-object p1, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+    sget-object p0, Ljava/nio/charset/StandardCharsets;->UTF_16BE:Ljava/nio/charset/Charset;
 
-    const-string p0, "UTF_8"
+    const-string p1, "UTF_16BE"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object p0
 
     :cond_6
-    :goto_1
+    sget-object p0, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+
+    const-string p1, "UTF_8"
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object p0
+
+    :cond_7
     return-object p1
 .end method
 
@@ -2458,7 +2447,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "timeUnit"
+    const-string v0, "timeUnit"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2547,10 +2536,12 @@
     :catchall_0
     move-exception p1
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_1
     cmp-long p1, v5, v3
+
+    const/4 p2, 0x1
 
     if-nez p1, :cond_2
 
@@ -2561,7 +2552,7 @@
 
     invoke-virtual {p0}, Lokio/Timeout;->clearDeadline()Lokio/Timeout;
 
-    goto :goto_2
+    return p2
 
     .line 9
     :cond_2
@@ -2573,12 +2564,9 @@
 
     invoke-virtual {p0, v0, v1}, Lokio/Timeout;->deadlineNanoTime(J)Lokio/Timeout;
 
+    return p2
+
     :goto_2
-    const/4 p0, 0x1
-
-    goto :goto_6
-
-    :goto_3
     cmp-long p2, v5, v3
 
     if-nez p2, :cond_3
@@ -2590,7 +2578,7 @@
 
     invoke-virtual {p0}, Lokio/Timeout;->clearDeadline()Lokio/Timeout;
 
-    goto :goto_4
+    goto :goto_3
 
     .line 11
     :cond_3
@@ -2602,7 +2590,7 @@
 
     invoke-virtual {p0, v0, v1}, Lokio/Timeout;->deadlineNanoTime(J)Lokio/Timeout;
 
-    :goto_4
+    :goto_3
     throw p1
 
     :catch_0
@@ -2617,7 +2605,7 @@
 
     invoke-virtual {p0}, Lokio/Timeout;->clearDeadline()Lokio/Timeout;
 
-    goto :goto_5
+    goto :goto_4
 
     .line 13
     :cond_4
@@ -2629,10 +2617,9 @@
 
     invoke-virtual {p0, v0, v1}, Lokio/Timeout;->deadlineNanoTime(J)Lokio/Timeout;
 
-    :goto_5
+    :goto_4
     const/4 p0, 0x0
 
-    :goto_6
     return p0
 .end method
 
@@ -2643,9 +2630,9 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lpj/a;
+    new-instance v0, Ltj/a;
 
-    invoke-direct {v0, p0, p1}, Lpj/a;-><init>(Ljava/lang/String;Z)V
+    invoke-direct {v0, p0, p1}, Ltj/a;-><init>(Ljava/lang/String;Z)V
 
     return-object v0
 .end method
@@ -2666,14 +2653,14 @@
     return-object v0
 .end method
 
-.method public static final threadName(Ljava/lang/String;Lzf/a;)V
+.method public static final threadName(Ljava/lang/String;LCf/a;)V
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -2697,7 +2684,7 @@
     invoke-virtual {v0, p0}, Ljava/lang/Thread;->setName(Ljava/lang/String;)V
 
     :try_start_0
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -2736,7 +2723,7 @@
 
     move-result v1
 
-    invoke-static {v0, v1}, LFf/e;->r(II)LFf/d;
+    invoke-static {v0, v1}, LIf/e;->I(II)LIf/d;
 
     move-result-object v0
 
@@ -2744,7 +2731,7 @@
 
     const/16 v2, 0xa
 
-    invoke-static {v0, v2}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v0, v2}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v2
 
@@ -2763,9 +2750,9 @@
 
     move-object v2, v0
 
-    check-cast v2, Llf/A;
+    check-cast v2, Lof/C;
 
-    invoke-virtual {v2}, Llf/A;->nextInt()I
+    invoke-virtual {v2}, Lof/C;->nextInt()I
 
     move-result v2
 
@@ -2862,7 +2849,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "toHexString(this)"
+    const-string v0, "toHexString(this)"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2877,7 +2864,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "toHexString(this)"
+    const-string p1, "toHexString(this)"
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2899,7 +2886,7 @@
 
     const-string v2, ":"
 
-    invoke-static {v0, v2, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {v0, v2, v1}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -2933,7 +2920,7 @@
     move-result-object v0
 
     :goto_0
-    if-nez p1, :cond_1
+    if-nez p1, :cond_2
 
     invoke-virtual {p0}, Lokhttp3/HttpUrl;->port()I
 
@@ -2949,9 +2936,15 @@
 
     move-result v1
 
-    if-eq p1, v1, :cond_2
+    if-eq p1, v1, :cond_1
+
+    goto :goto_1
 
     :cond_1
+    return-object v0
+
+    :cond_2
+    :goto_1
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
@@ -2970,10 +2963,9 @@
 
     invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    :cond_2
-    return-object v0
+    return-object p0
 .end method
 
 .method public static synthetic toHostHeader$default(Lokhttp3/HttpUrl;ZILjava/lang/Object;)Ljava/lang/String;
@@ -3013,7 +3005,7 @@
 
     check-cast p0, Ljava/util/Collection;
 
-    invoke-static {p0}, Llf/t;->o0(Ljava/util/Collection;)Ljava/util/ArrayList;
+    invoke-static {p0}, Lof/u;->q0(Ljava/util/Collection;)Ljava/util/ArrayList;
 
     move-result-object p0
 
@@ -3021,7 +3013,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "unmodifiableList(toMutableList())"
+    const-string v0, "unmodifiableList(toMutableList())"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -3054,9 +3046,9 @@
 
     if-eqz v0, :cond_0
 
-    sget-object p0, Llf/w;->a:Llf/w;
+    sget-object p0, Lof/x;->a:Lof/x;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Ljava/util/LinkedHashMap;
@@ -3067,11 +3059,10 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "{\n    Collections.unmodi\u2026(LinkedHashMap(this))\n  }"
+    const-string v0, "{\n    Collections.unmodi\u2026(LinkedHashMap(this))\n  }"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :goto_0
     return-object p0
 .end method
 
@@ -3085,9 +3076,11 @@
     :try_start_0
     invoke-static {p0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
-    move-result-wide p1
+    move-result-wide p0
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-wide p0
 
     :catch_0
     return-wide p1
@@ -3115,7 +3108,7 @@
     :goto_0
     if-nez p0, :cond_1
 
-    return p1
+    goto :goto_1
 
     :cond_1
     invoke-virtual {p0}, Ljava/lang/Long;->longValue()J
@@ -3132,7 +3125,7 @@
 
     const p0, 0x7fffffff
 
-    goto :goto_1
+    return p0
 
     :cond_2
     const-wide/16 v0, 0x0
@@ -3143,15 +3136,15 @@
 
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_3
     long-to-int p0, p0
 
-    :goto_1
     return p0
 
     :catch_0
+    :goto_1
     return p1
 .end method
 
@@ -3174,7 +3167,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "this as java.lang.String\u2026ing(startIndex, endIndex)"
+    const-string p1, "this as java.lang.String\u2026ing(startIndex, endIndex)"
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -3237,7 +3230,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "suppressed"
+    const-string v0, "suppressed"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -3271,7 +3264,7 @@
 
     check-cast v0, Ljava/lang/Exception;
 
-    invoke-static {p0, v0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p0, v0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     goto :goto_0
 

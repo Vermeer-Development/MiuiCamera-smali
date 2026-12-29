@@ -175,7 +175,7 @@
 .end method
 
 .method public static consumeCcData(JLcom/google/android/exoplayer2/util/ParsableByteArray;[Lcom/google/android/exoplayer2/extractor/TrackOutput;)V
-    .locals 11
+    .locals 10
 
     invoke-virtual {p2}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
@@ -191,26 +191,26 @@
 
     invoke-virtual {p2, v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->skipBytes(I)V
 
-    mul-int/lit8 v0, v0, 0x3
+    mul-int/lit8 v6, v0, 0x3
 
     invoke-virtual {p2}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
 
-    move-result v1
+    move-result v0
 
-    array-length v9, p3
+    array-length v1, p3
 
     const/4 v2, 0x0
 
-    move v10, v2
+    move v9, v2
 
     :goto_0
-    if-ge v10, v9, :cond_1
+    if-ge v9, v1, :cond_1
 
-    aget-object v2, p3, v10
+    aget-object v2, p3, v9
 
-    invoke-virtual {p2, v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
+    invoke-virtual {p2, v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->setPosition(I)V
 
-    invoke-interface {v2, p2, v0}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleData(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)V
+    invoke-interface {v2, p2, v6}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleData(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)V
 
     const-wide v3, -0x7fffffffffffffffL    # -4.9E-324
 
@@ -226,12 +226,17 @@
 
     move-wide v3, p0
 
-    move v6, v0
-
     invoke-interface/range {v2 .. v8}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleMetadata(JIIILcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;)V
 
+    goto :goto_1
+
     :cond_0
-    add-int/lit8 v10, v10, 0x1
+    move-wide v3, p0
+
+    :goto_1
+    add-int/lit8 v9, v9, 0x1
+
+    move-wide p0, v3
 
     goto :goto_0
 

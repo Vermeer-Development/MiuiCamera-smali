@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public final Ri()Z
+.method public final Si()Z
     .locals 0
 
     const/4 p0, 0x0
@@ -25,7 +25,7 @@
 .method public final getFilterValue()Ljava/lang/String;
     .locals 1
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Lb0/a;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->mComponentFilter:Ld0/a;
 
     const/16 v0, 0xe4
 
@@ -77,7 +77,7 @@
 
     const-string p2, "persistFilter: filter = "
 
-    invoke-static {p2, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -91,7 +91,7 @@
 
     move-result p0
 
-    invoke-static {p0}, Lcom/android/camera/data/data/j;->s1(I)V
+    invoke-static {p0}, Lcom/android/camera/data/data/j;->t1(I)V
 
     invoke-static {}, Lcom/android/camera/effect/EffectController;->p()Lcom/android/camera/effect/EffectController;
 
@@ -118,14 +118,14 @@
     goto :goto_0
 
     :cond_0
-    const-string/jumbo p0, "slide"
+    const-string p0, "slide"
 
     :goto_0
     const-string p2, "icon"
 
     const-string v0, "attr_filter_edit"
 
-    invoke-static {v0, p1, p0, p2}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p1, p0, p2}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -133,7 +133,7 @@
 .method public final trackFilterChanged(IZ)V
     .locals 1
 
-    invoke-static {p1}, Lc5/a;->c(I)Ljava/lang/String;
+    invoke-static {p1}, Le5/a;->c(I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -144,14 +144,14 @@
     goto :goto_0
 
     :cond_0
-    const-string/jumbo p1, "slide"
+    const-string p1, "slide"
 
     :goto_0
     const-string p2, "icon"
 
     const-string v0, "attr_filter_edit"
 
-    invoke-static {v0, p0, p1, p2}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, p1, p2}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method

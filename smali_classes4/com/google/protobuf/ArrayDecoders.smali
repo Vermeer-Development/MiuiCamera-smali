@@ -481,7 +481,7 @@
 
     invoke-virtual {v0, p0, p3}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_1
     new-instance p0, Lcom/google/protobuf/LongArrayList;
@@ -496,7 +496,7 @@
 
     invoke-virtual {v0, p2, p0}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_2
     new-instance p0, Lcom/google/protobuf/IntArrayList;
@@ -511,7 +511,7 @@
 
     invoke-virtual {v0, p2, p0}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_3
     new-instance p0, Lcom/google/protobuf/BooleanArrayList;
@@ -526,7 +526,7 @@
 
     invoke-virtual {v0, p2, p0}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_4
     new-instance p0, Lcom/google/protobuf/IntArrayList;
@@ -541,7 +541,7 @@
 
     invoke-virtual {v0, p2, p0}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_5
     new-instance p0, Lcom/google/protobuf/LongArrayList;
@@ -556,7 +556,7 @@
 
     invoke-virtual {v0, p2, p0}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_6
     new-instance p0, Lcom/google/protobuf/IntArrayList;
@@ -571,7 +571,7 @@
 
     invoke-virtual {v0, p2, p0}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_7
     new-instance p0, Lcom/google/protobuf/LongArrayList;
@@ -586,7 +586,7 @@
 
     invoke-virtual {v0, p2, p0}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_8
     new-instance p0, Lcom/google/protobuf/FloatArrayList;
@@ -601,7 +601,7 @@
 
     invoke-virtual {v0, p2, p0}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :pswitch_9
     new-instance p0, Lcom/google/protobuf/DoubleArrayList;
@@ -616,7 +616,7 @@
 
     invoke-virtual {v0, p2, p0}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_7
+    return p1
 
     :cond_2
     invoke-virtual {p5}, Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;->getLiteType()Lcom/google/protobuf/WireFormat$FieldType;
@@ -750,25 +750,37 @@
 
     move-result p2
 
-    iget-object v2, p7, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iget-object v2, v6, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
     goto/16 :goto_4
 
     :pswitch_c
-    invoke-static {p1, p2, p7}, Lcom/google/protobuf/ArrayDecoders;->decodeString([BILcom/google/protobuf/ArrayDecoders$Registers;)I
+    move-object v2, p1
+
+    move v3, p2
+
+    move-object v6, p7
+
+    invoke-static {v2, v3, v6}, Lcom/google/protobuf/ArrayDecoders;->decodeString([BILcom/google/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget-object v2, p7, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iget-object v2, v6, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
     goto/16 :goto_4
 
     :pswitch_d
-    invoke-static {p1, p2, p7}, Lcom/google/protobuf/ArrayDecoders;->decodeBytes([BILcom/google/protobuf/ArrayDecoders$Registers;)I
+    move-object v2, p1
+
+    move v3, p2
+
+    move-object v6, p7
+
+    invoke-static {v2, v3, v6}, Lcom/google/protobuf/ArrayDecoders;->decodeBytes([BILcom/google/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget-object v2, p7, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iget-object v2, v6, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
     goto/16 :goto_4
 
@@ -782,11 +794,17 @@
     throw p0
 
     :pswitch_f
-    invoke-static {p1, p2, p7}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint64([BILcom/google/protobuf/ArrayDecoders$Registers;)I
+    move-object v2, p1
+
+    move v3, p2
+
+    move-object v6, p7
+
+    invoke-static {v2, v3, v6}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint64([BILcom/google/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget-wide p0, p7, Lcom/google/protobuf/ArrayDecoders$Registers;->long1:J
+    iget-wide p0, v6, Lcom/google/protobuf/ArrayDecoders$Registers;->long1:J
 
     invoke-static {p0, p1}, Lcom/google/protobuf/CodedInputStream;->decodeZigZag64(J)J
 
@@ -796,14 +814,20 @@
 
     move-result-object v2
 
-    goto :goto_4
+    goto/16 :goto_4
 
     :pswitch_10
-    invoke-static {p1, p2, p7}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint32([BILcom/google/protobuf/ArrayDecoders$Registers;)I
+    move-object v2, p1
+
+    move v3, p2
+
+    move-object v6, p7
+
+    invoke-static {v2, v3, v6}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint32([BILcom/google/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget p0, p7, Lcom/google/protobuf/ArrayDecoders$Registers;->int1:I
+    iget p0, v6, Lcom/google/protobuf/ArrayDecoders$Registers;->int1:I
 
     invoke-static {p0}, Lcom/google/protobuf/CodedInputStream;->decodeZigZag32(I)I
 
@@ -813,14 +837,20 @@
 
     move-result-object v2
 
-    goto :goto_4
+    goto/16 :goto_4
 
     :pswitch_11
-    invoke-static {p1, p2, p7}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint64([BILcom/google/protobuf/ArrayDecoders$Registers;)I
+    move-object v2, p1
+
+    move v3, p2
+
+    move-object v6, p7
+
+    invoke-static {v2, v3, v6}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint64([BILcom/google/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget-wide p0, p7, Lcom/google/protobuf/ArrayDecoders$Registers;->long1:J
+    iget-wide p0, v6, Lcom/google/protobuf/ArrayDecoders$Registers;->long1:J
 
     const-wide/16 p3, 0x0
 
@@ -843,7 +873,11 @@
     goto :goto_4
 
     :pswitch_12
-    invoke-static {p1, p2}, Lcom/google/protobuf/ArrayDecoders;->decodeFixed32([BI)I
+    move-object v2, p1
+
+    move v3, p2
+
+    invoke-static {v2, v3}, Lcom/google/protobuf/ArrayDecoders;->decodeFixed32([BI)I
 
     move-result p0
 
@@ -852,12 +886,16 @@
     move-result-object v2
 
     :goto_2
-    add-int/lit8 p2, p2, 0x4
+    add-int/lit8 p2, v3, 0x4
 
     goto :goto_4
 
     :pswitch_13
-    invoke-static {p1, p2}, Lcom/google/protobuf/ArrayDecoders;->decodeFixed64([BI)J
+    move-object v2, p1
+
+    move v3, p2
+
+    invoke-static {v2, v3}, Lcom/google/protobuf/ArrayDecoders;->decodeFixed64([BI)J
 
     move-result-wide p0
 
@@ -866,16 +904,22 @@
     move-result-object v2
 
     :goto_3
-    add-int/lit8 p2, p2, 0x8
+    add-int/lit8 p2, v3, 0x8
 
     goto :goto_4
 
     :pswitch_14
-    invoke-static {p1, p2, p7}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint32([BILcom/google/protobuf/ArrayDecoders$Registers;)I
+    move-object v2, p1
+
+    move v3, p2
+
+    move-object v6, p7
+
+    invoke-static {v2, v3, v6}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint32([BILcom/google/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget p0, p7, Lcom/google/protobuf/ArrayDecoders$Registers;->int1:I
+    iget p0, v6, Lcom/google/protobuf/ArrayDecoders$Registers;->int1:I
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -884,11 +928,17 @@
     goto :goto_4
 
     :pswitch_15
-    invoke-static {p1, p2, p7}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint64([BILcom/google/protobuf/ArrayDecoders$Registers;)I
+    move-object v2, p1
+
+    move v3, p2
+
+    move-object v6, p7
+
+    invoke-static {v2, v3, v6}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint64([BILcom/google/protobuf/ArrayDecoders$Registers;)I
 
     move-result p2
 
-    iget-wide p0, p7, Lcom/google/protobuf/ArrayDecoders$Registers;->long1:J
+    iget-wide p0, v6, Lcom/google/protobuf/ArrayDecoders$Registers;->long1:J
 
     invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
@@ -897,7 +947,11 @@
     goto :goto_4
 
     :pswitch_16
-    invoke-static {p1, p2}, Lcom/google/protobuf/ArrayDecoders;->decodeFloat([BI)F
+    move-object v2, p1
+
+    move v3, p2
+
+    invoke-static {v2, v3}, Lcom/google/protobuf/ArrayDecoders;->decodeFloat([BI)F
 
     move-result p0
 
@@ -908,7 +962,11 @@
     goto :goto_2
 
     :pswitch_17
-    invoke-static {p1, p2}, Lcom/google/protobuf/ArrayDecoders;->decodeDouble([BI)D
+    move-object v2, p1
+
+    move v3, p2
+
+    invoke-static {v2, v3}, Lcom/google/protobuf/ArrayDecoders;->decodeDouble([BI)D
 
     move-result-wide p0
 
@@ -929,7 +987,7 @@
 
     invoke-virtual {v0, p0, v2}, Lcom/google/protobuf/FieldSet;->addRepeatedField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto :goto_6
+    return p2
 
     :cond_7
     sget-object p0, Lcom/google/protobuf/ArrayDecoders$1;->$SwitchMap$com$google$protobuf$WireFormat$FieldType:[I
@@ -973,11 +1031,7 @@
 
     invoke-virtual {v0, p0, v2}, Lcom/google/protobuf/FieldSet;->setField(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    :goto_6
-    move p1, p2
-
-    :goto_7
-    return p1
+    return p2
 
     nop
 
@@ -1023,7 +1077,7 @@
 .end method
 
 .method public static decodeExtensionOrUnknownField(I[BIILjava/lang/Object;Lcom/google/protobuf/MessageLite;Lcom/google/protobuf/UnknownFieldSchema;Lcom/google/protobuf/ArrayDecoders$Registers;)I
-    .locals 8
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I[BII",
@@ -1050,9 +1104,9 @@
 
     invoke-virtual {v1, p5, v0}, Lcom/google/protobuf/ExtensionRegistryLite;->findLiteExtensionByNumber(Lcom/google/protobuf/MessageLite;I)Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;
 
-    move-result-object v5
+    move-result-object p5
 
-    if-nez v5, :cond_0
+    if-nez p5, :cond_0
 
     invoke-static {p4}, Lcom/google/protobuf/MessageSchema;->getMutableUnknownFields(Ljava/lang/Object;)Lcom/google/protobuf/UnknownFieldSetLite;
 
@@ -1070,34 +1124,20 @@
 
     invoke-static/range {v0 .. v5}, Lcom/google/protobuf/ArrayDecoders;->decodeUnknownField(I[BIILcom/google/protobuf/UnknownFieldSetLite;Lcom/google/protobuf/ArrayDecoders$Registers;)I
 
-    move-result v0
+    move-result p0
 
-    return v0
+    return p0
 
     :cond_0
-    move-object v4, p4
+    check-cast p4, Lcom/google/protobuf/GeneratedMessageLite$ExtendableMessage;
 
-    check-cast v4, Lcom/google/protobuf/GeneratedMessageLite$ExtendableMessage;
+    invoke-virtual {p4}, Lcom/google/protobuf/GeneratedMessageLite$ExtendableMessage;->ensureExtensionsAreMutable()Lcom/google/protobuf/FieldSet;
 
-    invoke-virtual {v4}, Lcom/google/protobuf/GeneratedMessageLite$ExtendableMessage;->ensureExtensionsAreMutable()Lcom/google/protobuf/FieldSet;
+    invoke-static/range {p0 .. p7}, Lcom/google/protobuf/ArrayDecoders;->decodeExtension(I[BIILcom/google/protobuf/GeneratedMessageLite$ExtendableMessage;Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;Lcom/google/protobuf/UnknownFieldSchema;Lcom/google/protobuf/ArrayDecoders$Registers;)I
 
-    move v0, p0
+    move-result p0
 
-    move-object v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move-object v6, p6
-
-    move-object v7, p7
-
-    invoke-static/range {v0 .. v7}, Lcom/google/protobuf/ArrayDecoders;->decodeExtension(I[BIILcom/google/protobuf/GeneratedMessageLite$ExtendableMessage;Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;Lcom/google/protobuf/UnknownFieldSchema;Lcom/google/protobuf/ArrayDecoders$Registers;)I
-
-    move-result v0
-
-    return v0
+    return p0
 .end method
 
 .method public static decodeFixed32([BI)I
@@ -1420,22 +1460,20 @@
 .end method
 
 .method public static decodeGroupField(Lcom/google/protobuf/Schema;[BIIILcom/google/protobuf/ArrayDecoders$Registers;)I
-    .locals 8
+    .locals 7
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    check-cast p0, Lcom/google/protobuf/MessageSchema;
-
-    invoke-virtual {p0}, Lcom/google/protobuf/MessageSchema;->newInstance()Ljava/lang/Object;
-
-    move-result-object v7
-
     move-object v0, p0
 
-    move-object v1, v7
+    check-cast v0, Lcom/google/protobuf/MessageSchema;
+
+    invoke-virtual {v0}, Lcom/google/protobuf/MessageSchema;->newInstance()Ljava/lang/Object;
+
+    move-result-object v1
 
     move-object v2, p1
 
@@ -1449,13 +1487,13 @@
 
     invoke-virtual/range {v0 .. v6}, Lcom/google/protobuf/MessageSchema;->parseProto2Message(Ljava/lang/Object;[BIIILcom/google/protobuf/ArrayDecoders$Registers;)I
 
-    move-result p1
+    move-result p0
 
-    invoke-virtual {p0, v7}, Lcom/google/protobuf/MessageSchema;->makeImmutable(Ljava/lang/Object;)V
+    invoke-virtual {v0, v1}, Lcom/google/protobuf/MessageSchema;->makeImmutable(Ljava/lang/Object;)V
 
-    iput-object v7, p5, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iput-object v1, v6, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
-    return p1
+    return p0
 .end method
 
 .method public static decodeGroupList(Lcom/google/protobuf/Schema;I[BIILcom/google/protobuf/Internal$ProtobufList;Lcom/google/protobuf/ArrayDecoders$Registers;)I
@@ -1480,7 +1518,7 @@
 
     and-int/lit8 v0, p1, -0x8
 
-    or-int/lit8 v0, v0, 0x4
+    or-int/lit8 v5, v0, 0x4
 
     move-object v1, p0
 
@@ -1490,55 +1528,43 @@
 
     move v4, p4
 
-    move v5, v0
-
     move-object v6, p6
 
     invoke-static/range {v1 .. v6}, Lcom/google/protobuf/ArrayDecoders;->decodeGroupField(Lcom/google/protobuf/Schema;[BIIILcom/google/protobuf/ArrayDecoders$Registers;)I
 
-    move-result p3
+    move-result p0
 
-    iget-object v1, p6, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iget-object p2, v6, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
-    invoke-interface {p5, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {p5, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :goto_0
-    if-ge p3, p4, :cond_1
+    if-ge p0, v4, :cond_1
 
-    invoke-static {p2, p3, p6}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint32([BILcom/google/protobuf/ArrayDecoders$Registers;)I
+    invoke-static {v2, p0, v6}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint32([BILcom/google/protobuf/ArrayDecoders$Registers;)I
 
     move-result v3
 
-    iget v1, p6, Lcom/google/protobuf/ArrayDecoders$Registers;->int1:I
+    iget p2, v6, Lcom/google/protobuf/ArrayDecoders$Registers;->int1:I
 
-    if-eq p1, v1, :cond_0
+    if-eq p1, p2, :cond_0
 
     goto :goto_1
 
     :cond_0
-    move-object v1, p0
-
-    move-object v2, p2
-
-    move v4, p4
-
-    move v5, v0
-
-    move-object v6, p6
-
     invoke-static/range {v1 .. v6}, Lcom/google/protobuf/ArrayDecoders;->decodeGroupField(Lcom/google/protobuf/Schema;[BIIILcom/google/protobuf/ArrayDecoders$Registers;)I
 
-    move-result p3
+    move-result p0
 
-    iget-object v1, p6, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iget-object p2, v6, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
-    invoke-interface {p5, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {p5, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :cond_1
     :goto_1
-    return p3
+    return p0
 .end method
 
 .method public static decodeMessageField(Lcom/google/protobuf/Schema;[BIILcom/google/protobuf/ArrayDecoders$Registers;)I
@@ -1572,27 +1598,23 @@
 
     invoke-interface {p0}, Lcom/google/protobuf/Schema;->newInstance()Ljava/lang/Object;
 
-    move-result-object p3
+    move-result-object v1
 
-    add-int/2addr p2, v3
+    add-int v4, v3, p2
 
     move-object v0, p0
 
-    move-object v1, p3
-
     move-object v2, p1
-
-    move v4, p2
 
     move-object v5, p4
 
     invoke-interface/range {v0 .. v5}, Lcom/google/protobuf/Schema;->mergeFrom(Ljava/lang/Object;[BIILcom/google/protobuf/ArrayDecoders$Registers;)V
 
-    invoke-interface {p0, p3}, Lcom/google/protobuf/Schema;->makeImmutable(Ljava/lang/Object;)V
+    invoke-interface {v0, v1}, Lcom/google/protobuf/Schema;->makeImmutable(Ljava/lang/Object;)V
 
-    iput-object p3, p4, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
+    iput-object v1, v5, Lcom/google/protobuf/ArrayDecoders$Registers;->object1:Ljava/lang/Object;
 
-    return p2
+    return v4
 
     :cond_1
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->truncatedMessage()Lcom/google/protobuf/InvalidProtocolBufferException;
@@ -2612,7 +2634,7 @@
 .end method
 
 .method public static decodeUnknownField(I[BIILcom/google/protobuf/UnknownFieldSetLite;Lcom/google/protobuf/ArrayDecoders$Registers;)I
-    .locals 9
+    .locals 7
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/protobuf/InvalidProtocolBufferException;
@@ -2671,61 +2693,51 @@
     :cond_1
     invoke-static {}, Lcom/google/protobuf/UnknownFieldSetLite;->newInstance()Lcom/google/protobuf/UnknownFieldSetLite;
 
-    move-result-object v6
+    move-result-object v4
 
     and-int/lit8 v0, p0, -0x8
 
-    or-int/lit8 v7, v0, 0x4
+    or-int/lit8 v6, v0, 0x4
 
     const/4 v0, 0x0
 
     :goto_0
-    if-ge p2, p3, :cond_3
+    if-ge p2, p3, :cond_2
 
     invoke-static {p1, p2, p5}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint32([BILcom/google/protobuf/ArrayDecoders$Registers;)I
 
     move-result v2
 
-    iget p2, p5, Lcom/google/protobuf/ArrayDecoders$Registers;->int1:I
+    iget v0, p5, Lcom/google/protobuf/ArrayDecoders$Registers;->int1:I
 
-    if-ne p2, v7, :cond_2
-
-    move v0, p2
+    if-ne v0, v6, :cond_3
 
     move p2, v2
 
+    :cond_2
+    move v3, p3
+
     goto :goto_1
 
-    :cond_2
-    move v0, p2
-
+    :cond_3
     move-object v1, p1
 
     move v3, p3
-
-    move-object v4, v6
 
     move-object v5, p5
 
     invoke-static/range {v0 .. v5}, Lcom/google/protobuf/ArrayDecoders;->decodeUnknownField(I[BIILcom/google/protobuf/UnknownFieldSetLite;Lcom/google/protobuf/ArrayDecoders$Registers;)I
 
-    move-result v0
-
-    move v8, v0
-
-    move v0, p2
-
-    move p2, v8
+    move-result p2
 
     goto :goto_0
 
-    :cond_3
     :goto_1
-    if-gt p2, p3, :cond_4
+    if-gt p2, v3, :cond_4
 
-    if-ne v0, v7, :cond_4
+    if-ne v0, v6, :cond_4
 
-    invoke-virtual {p4, p0, v6}, Lcom/google/protobuf/UnknownFieldSetLite;->storeField(ILjava/lang/Object;)V
+    invoke-virtual {p4, p0, v4}, Lcom/google/protobuf/UnknownFieldSetLite;->storeField(ILjava/lang/Object;)V
 
     return p2
 
@@ -2737,39 +2749,43 @@
     throw p0
 
     :cond_5
-    invoke-static {p1, p2, p5}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint32([BILcom/google/protobuf/ArrayDecoders$Registers;)I
+    move-object v1, p1
 
-    move-result p2
+    move-object v5, p5
 
-    iget p3, p5, Lcom/google/protobuf/ArrayDecoders$Registers;->int1:I
+    invoke-static {v1, p2, v5}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint32([BILcom/google/protobuf/ArrayDecoders$Registers;)I
 
-    if-ltz p3, :cond_8
+    move-result p1
 
-    array-length p5, p1
+    iget p2, v5, Lcom/google/protobuf/ArrayDecoders$Registers;->int1:I
 
-    sub-int/2addr p5, p2
+    if-ltz p2, :cond_8
 
-    if-gt p3, p5, :cond_7
+    array-length p3, v1
 
-    if-nez p3, :cond_6
+    sub-int/2addr p3, p1
 
-    sget-object p1, Lcom/google/protobuf/ByteString;->EMPTY:Lcom/google/protobuf/ByteString;
+    if-gt p2, p3, :cond_7
 
-    invoke-virtual {p4, p0, p1}, Lcom/google/protobuf/UnknownFieldSetLite;->storeField(ILjava/lang/Object;)V
+    if-nez p2, :cond_6
+
+    sget-object p3, Lcom/google/protobuf/ByteString;->EMPTY:Lcom/google/protobuf/ByteString;
+
+    invoke-virtual {p4, p0, p3}, Lcom/google/protobuf/UnknownFieldSetLite;->storeField(ILjava/lang/Object;)V
 
     goto :goto_2
 
     :cond_6
-    invoke-static {p1, p2, p3}, Lcom/google/protobuf/ByteString;->copyFrom([BII)Lcom/google/protobuf/ByteString;
+    invoke-static {v1, p1, p2}, Lcom/google/protobuf/ByteString;->copyFrom([BII)Lcom/google/protobuf/ByteString;
 
-    move-result-object p1
+    move-result-object p3
 
-    invoke-virtual {p4, p0, p1}, Lcom/google/protobuf/UnknownFieldSetLite;->storeField(ILjava/lang/Object;)V
+    invoke-virtual {p4, p0, p3}, Lcom/google/protobuf/UnknownFieldSetLite;->storeField(ILjava/lang/Object;)V
 
     :goto_2
-    add-int/2addr p2, p3
+    add-int/2addr p1, p2
 
-    return p2
+    return p1
 
     :cond_7
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->truncatedMessage()Lcom/google/protobuf/InvalidProtocolBufferException;
@@ -2786,7 +2802,9 @@
     throw p0
 
     :cond_9
-    invoke-static {p1, p2}, Lcom/google/protobuf/ArrayDecoders;->decodeFixed64([BI)J
+    move-object v1, p1
+
+    invoke-static {v1, p2}, Lcom/google/protobuf/ArrayDecoders;->decodeFixed64([BI)J
 
     move-result-wide v0
 
@@ -2801,11 +2819,15 @@
     return p2
 
     :cond_a
-    invoke-static {p1, p2, p5}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint64([BILcom/google/protobuf/ArrayDecoders$Registers;)I
+    move-object v1, p1
+
+    move-object v5, p5
+
+    invoke-static {v1, p2, v5}, Lcom/google/protobuf/ArrayDecoders;->decodeVarint64([BILcom/google/protobuf/ArrayDecoders$Registers;)I
 
     move-result p1
 
-    iget-wide p2, p5, Lcom/google/protobuf/ArrayDecoders$Registers;->long1:J
+    iget-wide p2, v5, Lcom/google/protobuf/ArrayDecoders$Registers;->long1:J
 
     invoke-static {p2, p3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 

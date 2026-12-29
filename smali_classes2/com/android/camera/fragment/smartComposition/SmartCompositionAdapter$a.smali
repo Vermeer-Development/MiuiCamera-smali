@@ -143,7 +143,7 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     const-string v0, "ai"
@@ -200,7 +200,7 @@
 
     invoke-virtual {p1, p0}, Lcom/bumptech/glide/RequestBuilder;->into(Landroid/widget/ImageView;)Lcom/bumptech/glide/request/target/ViewTarget;
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-static {v2}, Lcom/android/camera/fragment/smartComposition/SmartCompositionAdapter;->k(Lcom/android/camera/fragment/smartComposition/SmartCompositionAdapter;)Landroid/content/Context;
@@ -241,6 +241,5 @@
 
     invoke-virtual {p1, p0}, Lcom/bumptech/glide/RequestBuilder;->into(Landroid/widget/ImageView;)Lcom/bumptech/glide/request/target/ViewTarget;
 
-    :goto_1
     return-void
 .end method

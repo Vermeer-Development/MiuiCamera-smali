@@ -41,7 +41,7 @@
 
     iget-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker$b;->a:Z
 
-    sget-object v1, Lmiuix/pickerwidget/widget/NumberPicker;->U0:Ljava/util/concurrent/atomic/AtomicInteger;
+    sget-object v1, Lmiuix/pickerwidget/widget/NumberPicker;->T0:Ljava/util/concurrent/atomic/AtomicInteger;
 
     iget-object v1, p0, Lmiuix/pickerwidget/widget/NumberPicker$b;->b:Lmiuix/pickerwidget/widget/NumberPicker;
 

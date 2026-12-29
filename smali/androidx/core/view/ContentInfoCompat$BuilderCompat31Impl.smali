@@ -40,7 +40,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p1, p2}, Landroidx/core/view/c;->c(Landroid/content/ClipData;I)Landroid/view/ContentInfo$Builder;
+    invoke-static {p1, p2}, Landroidx/appfunctions/n;->f(Landroid/content/ClipData;I)Landroid/view/ContentInfo$Builder;
 
     move-result-object p1
 
@@ -60,13 +60,13 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    invoke-static {}, Landroidx/core/view/e;->b()V
+    invoke-static {}, Landroidx/appsearch/platformstorage/v;->i()V
 
     invoke-virtual {p1}, Landroidx/core/view/ContentInfoCompat;->toContentInfo()Landroid/view/ContentInfo;
 
     move-result-object p1
 
-    invoke-static {p1}, Landroidx/core/view/d;->c(Landroid/view/ContentInfo;)Landroid/view/ContentInfo$Builder;
+    invoke-static {p1}, Landroidx/appsearch/platformstorage/converter/d;->h(Landroid/view/ContentInfo;)Landroid/view/ContentInfo$Builder;
 
     move-result-object p1
 
@@ -88,7 +88,7 @@
 
     iget-object p0, p0, Landroidx/core/view/ContentInfoCompat$BuilderCompat31Impl;->mPlatformBuilder:Landroid/view/ContentInfo$Builder;
 
-    invoke-static {p0}, LBh/b;->c(Landroid/view/ContentInfo$Builder;)Landroid/view/ContentInfo;
+    invoke-static {p0}, Landroidx/appsearch/platformstorage/i;->h(Landroid/view/ContentInfo$Builder;)Landroid/view/ContentInfo;
 
     move-result-object p0
 
@@ -108,7 +108,7 @@
 
     iget-object p0, p0, Landroidx/core/view/ContentInfoCompat$BuilderCompat31Impl;->mPlatformBuilder:Landroid/view/ContentInfo$Builder;
 
-    invoke-static {p0, p1}, Landroidx/core/view/b;->c(Landroid/view/ContentInfo$Builder;Landroid/content/ClipData;)V
+    invoke-static {p0, p1}, Landroidx/appfunctions/l;->n(Landroid/view/ContentInfo$Builder;Landroid/content/ClipData;)V
 
     return-void
 .end method
@@ -122,7 +122,7 @@
 
     iget-object p0, p0, Landroidx/core/view/ContentInfoCompat$BuilderCompat31Impl;->mPlatformBuilder:Landroid/view/ContentInfo$Builder;
 
-    invoke-static {p0, p1}, Landroidx/core/os/a;->e(Landroid/view/ContentInfo$Builder;Landroid/os/Bundle;)V
+    invoke-static {p0, p1}, Landroidx/appsearch/platformstorage/t;->j(Landroid/view/ContentInfo$Builder;Landroid/os/Bundle;)V
 
     return-void
 .end method
@@ -132,7 +132,7 @@
 
     iget-object p0, p0, Landroidx/core/view/ContentInfoCompat$BuilderCompat31Impl;->mPlatformBuilder:Landroid/view/ContentInfo$Builder;
 
-    invoke-static {p0, p1}, LBh/c;->d(Landroid/view/ContentInfo$Builder;I)V
+    invoke-static {p0, p1}, Landroidx/appfunctions/k;->n(Landroid/view/ContentInfo$Builder;I)V
 
     return-void
 .end method
@@ -146,7 +146,7 @@
 
     iget-object p0, p0, Landroidx/core/view/ContentInfoCompat$BuilderCompat31Impl;->mPlatformBuilder:Landroid/view/ContentInfo$Builder;
 
-    invoke-static {p0, p1}, Landroidx/core/location/t;->d(Landroid/view/ContentInfo$Builder;Landroid/net/Uri;)V
+    invoke-static {p0, p1}, Landroidx/appfunctions/m;->j(Landroid/view/ContentInfo$Builder;Landroid/net/Uri;)V
 
     return-void
 .end method
@@ -156,7 +156,7 @@
 
     iget-object p0, p0, Landroidx/core/view/ContentInfoCompat$BuilderCompat31Impl;->mPlatformBuilder:Landroid/view/ContentInfo$Builder;
 
-    invoke-static {p0, p1}, LBh/a;->e(Landroid/view/ContentInfo$Builder;I)V
+    invoke-static {p0, p1}, LFh/c;->m(Landroid/view/ContentInfo$Builder;I)V
 
     return-void
 .end method

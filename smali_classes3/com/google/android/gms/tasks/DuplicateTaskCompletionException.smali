@@ -74,7 +74,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v1, "result "
+    const-string v1, "result "
 
     invoke-virtual {v1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 

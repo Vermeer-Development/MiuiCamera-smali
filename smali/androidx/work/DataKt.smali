@@ -10,13 +10,13 @@
     }
     d2 = {
         "",
-        "Lkf/j;",
+        "Lnf/h;",
         "",
         "",
         "pairs",
         "Landroidx/work/Data;",
         "workDataOf",
-        "([Lkf/j;)Landroidx/work/Data;",
+        "([Lnf/h;)Landroidx/work/Data;",
         "T",
         "key",
         "",
@@ -63,12 +63,12 @@
     throw p0
 .end method
 
-.method public static final varargs workDataOf([Lkf/j;)Landroidx/work/Data;
+.method public static final varargs workDataOf([Lnf/h;)Landroidx/work/Data;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "([",
-            "Lkf/j<",
+            "Lnf/h<",
             "Ljava/lang/String;",
             "+",
             "Ljava/lang/Object;",
@@ -77,7 +77,7 @@
         }
     .end annotation
 
-    const-string v0, "pairs"
+    const-string/jumbo v0, "pairs"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -94,11 +94,11 @@
 
     aget-object v3, p0, v2
 
-    iget-object v4, v3, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v4, v3, Lnf/h;->a:Ljava/lang/Object;
 
     check-cast v4, Ljava/lang/String;
 
-    iget-object v3, v3, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v3, v3, Lnf/h;->b:Ljava/lang/Object;
 
     invoke-virtual {v0, v4, v3}, Landroidx/work/Data$Builder;->put(Ljava/lang/String;Ljava/lang/Object;)Landroidx/work/Data$Builder;
 

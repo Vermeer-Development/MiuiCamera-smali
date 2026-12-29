@@ -25,17 +25,11 @@
     invoke-direct {p0}, Ljava/util/AbstractMap;-><init>()V
 
     .line 2
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     iput-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgo;->zzc:Ljava/util/Map;
 
     .line 3
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object v0
-
     iput-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgo;->zzf:Ljava/util/Map;
 
     return-void
@@ -48,17 +42,11 @@
     invoke-direct {p0}, Ljava/util/AbstractMap;-><init>()V
 
     .line 5
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     iput-object p1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgo;->zzc:Ljava/util/Map;
 
     .line 6
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p1
-
     iput-object p1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgo;->zzf:Ljava/util/Map;
 
     return-void
@@ -699,9 +687,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     goto :goto_0
 
@@ -723,9 +709,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     goto :goto_1
 
@@ -766,11 +750,9 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
+    sget-object p0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
-    move-result-object p0
-
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgo;->zzc:Ljava/util/Map;
@@ -779,7 +761,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

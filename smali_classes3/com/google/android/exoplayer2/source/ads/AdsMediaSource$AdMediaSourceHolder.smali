@@ -122,7 +122,7 @@
 
     const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$AdMediaSourceHolder;->this$0:Lcom/google/android/exoplayer2/source/ads/AdsMediaSource;
@@ -141,7 +141,6 @@
 
     move-result-wide v0
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -220,12 +219,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

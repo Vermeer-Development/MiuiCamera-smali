@@ -3,8 +3,8 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/android/camera/fragment/beauty/r;
-.implements Li2/l;
+.implements Lcom/android/camera/fragment/beauty/n;
+.implements Lk2/p;
 
 
 # static fields
@@ -43,14 +43,14 @@
 .method public getButtonBgDrawable()I
     .locals 0
 
-    invoke-static {}, Lcom/android/camera/features/mode/capture/w;->a()I
+    invoke-static {}, Lcom/android/camera/features/mode/capture/E;->a()I
 
     move-result p0
 
     return p0
 .end method
 
-.method public getButtons()[Ls5/a;
+.method public getButtons()[Lu5/a;
     .locals 0
 
     const/4 p0, 0x0
@@ -97,7 +97,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
-    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/r;->getCurrentType()Ljava/lang/String;
+    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/n;->getCurrentType()Ljava/lang/String;
 
     move-result-object p0
 
@@ -109,9 +109,9 @@
 .method public isNeedChangeColor()Z
     .locals 0
 
-    sget-object p0, LY/a;->f:LY/a;
+    sget-object p0, La0/a;->f:La0/a;
 
-    invoke-virtual {p0}, LY/a;->l()Z
+    invoke-virtual {p0}, La0/a;->l()Z
 
     move-result p0
 
@@ -214,7 +214,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-eqz p3, :cond_1
@@ -224,30 +224,32 @@
     if-ne p0, p3, :cond_2
 
     :cond_1
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Loc/c;->b()V
+    invoke-virtual {p0}, Lqc/c;->b()V
 
     :cond_2
     if-eqz p3, :cond_3
 
     const/4 p0, 0x1
 
-    if-ne p0, p3, :cond_5
+    if-ne p0, p3, :cond_4
 
     :cond_3
-    invoke-static {}, LA/u3;->c()Z
+    invoke-static {}, LC/T2;->c()Z
 
     move-result p0
 
-    if-nez p0, :cond_4
-
-    return-void
+    if-nez p0, :cond_5
 
     :cond_4
-    invoke-static {}, LA/u3;->a()LA/u3;
+    :goto_0
+    return-void
+
+    :cond_5
+    invoke-static {}, LC/T2;->a()LC/T2;
 
     move-result-object p0
 
@@ -255,9 +257,8 @@
 
     const/high16 p2, 0x3f000000    # 0.5f
 
-    invoke-virtual {p0, p2, p1}, LA/u3;->i(FI)V
+    invoke-virtual {p0, p2, p1}, LC/T2;->i(FI)V
 
-    :cond_5
     return-void
 .end method
 
@@ -355,7 +356,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p2
 
@@ -376,9 +377,9 @@
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
-    sget-object p1, Lcom/android/camera/ui/c$b;->a:Lcom/android/camera/ui/c$b;
+    sget-object p1, Lcom/android/camera/ui/b$b;->a:Lcom/android/camera/ui/b$b;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/c$b;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/b$b;)V
 
     return-void
 .end method
@@ -402,7 +403,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p2
 
@@ -423,9 +424,9 @@
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
-    sget-object p1, Lcom/android/camera/ui/c$b;->a:Lcom/android/camera/ui/c$b;
+    sget-object p1, Lcom/android/camera/ui/b$b;->a:Lcom/android/camera/ui/b$b;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/c$b;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/b$b;)V
 
     return-void
 .end method
@@ -457,7 +458,7 @@
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p2
 

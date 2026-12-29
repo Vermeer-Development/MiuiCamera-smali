@@ -3,44 +3,34 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroidx/lifecycle/LifecycleEventObserver;
+.implements Landroid/view/View$OnUnhandledKeyEventListener;
 
 
 # instance fields
-.field public final synthetic a:Landroidx/core/view/MenuHostHelper;
-
-.field public final synthetic b:Landroidx/lifecycle/Lifecycle$State;
-
-.field public final synthetic c:Landroidx/core/view/MenuProvider;
+.field public final synthetic a:Landroidx/core/view/ViewCompat$OnUnhandledKeyEventListenerCompat;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/core/view/MenuHostHelper;Landroidx/lifecycle/Lifecycle$State;Landroidx/core/view/MenuProvider;)V
+.method public synthetic constructor <init>(Landroidx/core/view/ViewCompat$OnUnhandledKeyEventListenerCompat;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/core/view/o;->a:Landroidx/core/view/MenuHostHelper;
-
-    iput-object p2, p0, Landroidx/core/view/o;->b:Landroidx/lifecycle/Lifecycle$State;
-
-    iput-object p3, p0, Landroidx/core/view/o;->c:Landroidx/core/view/MenuProvider;
+    iput-object p1, p0, Landroidx/core/view/o;->a:Landroidx/core/view/ViewCompat$OnUnhandledKeyEventListenerCompat;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onStateChanged(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
-    .locals 2
+.method public final onUnhandledKeyEvent(Landroid/view/View;Landroid/view/KeyEvent;)Z
+    .locals 0
 
-    iget-object v0, p0, Landroidx/core/view/o;->c:Landroidx/core/view/MenuProvider;
+    iget-object p0, p0, Landroidx/core/view/o;->a:Landroidx/core/view/ViewCompat$OnUnhandledKeyEventListenerCompat;
 
-    iget-object v1, p0, Landroidx/core/view/o;->a:Landroidx/core/view/MenuHostHelper;
+    invoke-interface {p0, p1, p2}, Landroidx/core/view/ViewCompat$OnUnhandledKeyEventListenerCompat;->onUnhandledKeyEvent(Landroid/view/View;Landroid/view/KeyEvent;)Z
 
-    iget-object p0, p0, Landroidx/core/view/o;->b:Landroidx/lifecycle/Lifecycle$State;
+    move-result p0
 
-    invoke-static {v1, p0, v0, p1, p2}, Landroidx/core/view/MenuHostHelper;->a(Landroidx/core/view/MenuHostHelper;Landroidx/lifecycle/Lifecycle$State;Landroidx/core/view/MenuProvider;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
-
-    return-void
+    return p0
 .end method

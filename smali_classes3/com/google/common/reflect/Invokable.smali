@@ -8,9 +8,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation runtime Lcom/google/common/reflect/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -35,6 +32,10 @@
 .end annotation
 
 
+# static fields
+.field private static final ANNOTATED_TYPE_EXISTS:Z
+
+
 # instance fields
 .field private final accessibleObject:Ljava/lang/reflect/AccessibleObject;
 
@@ -42,6 +43,18 @@
 
 
 # direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    invoke-static {}, Lcom/google/common/reflect/Invokable;->initAnnotatedTypeExists()Z
+
+    move-result v0
+
+    sput-boolean v0, Lcom/google/common/reflect/Invokable;->ANNOTATED_TYPE_EXISTS:Z
+
+    return-void
+.end method
+
 .method public constructor <init>(Ljava/lang/reflect/AccessibleObject;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
@@ -111,14 +124,30 @@
     return-object v0
 .end method
 
+.method private static initAnnotatedTypeExists()Z
+    .locals 1
+
+    :try_start_0
+    const-string v0, "java.lang.reflect.AnnotatedType"
+
+    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    :try_end_0
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :catch_0
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
 
 # virtual methods
 .method public equals(Ljava/lang/Object;)Z
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/reflect/Invokable;
 
@@ -152,10 +181,32 @@
 
     if-eqz p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
+.end method
+
+.method public abstract getAnnotatedParameterTypes()[Ljava/lang/reflect/AnnotatedType;
+    .annotation build Lcom/google/common/reflect/IgnoreJRERequirement;
+    .end annotation
+.end method
+
+.method public abstract getAnnotatedReturnType()Ljava/lang/reflect/AnnotatedType;
+    .annotation build Lcom/google/common/annotations/Beta;
+    .end annotation
+
+    .annotation build Lcom/google/common/reflect/IgnoreJRERequirement;
+    .end annotation
+
+    .annotation build Lcom/google/errorprone/annotations/DoNotCall;
+        value = "fails under Android VMs; do not use from guava-android"
+    .end annotation
+
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
 .end method
 
 .method public final getAnnotation(Ljava/lang/Class;)Ljava/lang/annotation/Annotation;
@@ -168,9 +219,6 @@
             "Ljava/lang/Class<",
             "TA;>;)TA;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     iget-object p0, p0, Lcom/google/common/reflect/Invokable;->accessibleObject:Ljava/lang/reflect/AccessibleObject;
@@ -331,7 +379,10 @@
 .end method
 
 .method public final getParameters()Lcom/google/common/collect/ImmutableList;
-    .locals 7
+    .locals 11
+    .annotation build Lcom/google/common/reflect/IgnoreJRERequirement;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -349,37 +400,59 @@
 
     move-result-object v1
 
-    invoke-static {}, Lcom/google/common/collect/ImmutableList;->builder()Lcom/google/common/collect/ImmutableList$Builder;
+    sget-boolean v2, Lcom/google/common/reflect/Invokable;->ANNOTATED_TYPE_EXISTS:Z
+
+    if-eqz v2, :cond_0
+
+    invoke-virtual {p0}, Lcom/google/common/reflect/Invokable;->getAnnotatedParameterTypes()[Ljava/lang/reflect/AnnotatedType;
 
     move-result-object v2
-
-    const/4 v3, 0x0
-
-    :goto_0
-    array-length v4, v0
-
-    if-ge v3, v4, :cond_0
-
-    new-instance v4, Lcom/google/common/reflect/Parameter;
-
-    aget-object v5, v0, v3
-
-    invoke-static {v5}, Lcom/google/common/reflect/TypeToken;->of(Ljava/lang/reflect/Type;)Lcom/google/common/reflect/TypeToken;
-
-    move-result-object v5
-
-    aget-object v6, v1, v3
-
-    invoke-direct {v4, p0, v3, v5, v6}, Lcom/google/common/reflect/Parameter;-><init>(Lcom/google/common/reflect/Invokable;ILcom/google/common/reflect/TypeToken;[Ljava/lang/annotation/Annotation;)V
-
-    invoke-virtual {v2, v4}, Lcom/google/common/collect/ImmutableList$Builder;->add(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
-
-    add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v2}, Lcom/google/common/collect/ImmutableList$Builder;->build()Lcom/google/common/collect/ImmutableList;
+    array-length v2, v0
+
+    new-array v2, v2, [Ljava/lang/Object;
+
+    :goto_0
+    invoke-static {}, Lcom/google/common/collect/ImmutableList;->builder()Lcom/google/common/collect/ImmutableList$Builder;
+
+    move-result-object v3
+
+    const/4 v4, 0x0
+
+    move v7, v4
+
+    :goto_1
+    array-length v4, v0
+
+    if-ge v7, v4, :cond_1
+
+    new-instance v5, Lcom/google/common/reflect/Parameter;
+
+    aget-object v4, v0, v7
+
+    invoke-static {v4}, Lcom/google/common/reflect/TypeToken;->of(Ljava/lang/reflect/Type;)Lcom/google/common/reflect/TypeToken;
+
+    move-result-object v8
+
+    aget-object v9, v1, v7
+
+    aget-object v10, v2, v7
+
+    move-object v6, p0
+
+    invoke-direct/range {v5 .. v10}, Lcom/google/common/reflect/Parameter;-><init>(Lcom/google/common/reflect/Invokable;ILcom/google/common/reflect/TypeToken;[Ljava/lang/annotation/Annotation;Ljava/lang/Object;)V
+
+    invoke-virtual {v3, v5}, Lcom/google/common/collect/ImmutableList$Builder;->add(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
+
+    add-int/lit8 v7, v7, 0x1
+
+    goto :goto_1
+
+    :cond_1
+    invoke-virtual {v3}, Lcom/google/common/collect/ImmutableList$Builder;->build()Lcom/google/common/collect/ImmutableList;
 
     move-result-object p0
 
@@ -431,10 +504,6 @@
 
 .method public final varargs invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -453,9 +522,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-static {p2}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p2
@@ -470,18 +536,11 @@
 .end method
 
 .method public abstract invokeInternal(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/lang/reflect/InvocationTargetException;,
             Ljava/lang/IllegalAccessException;
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 
@@ -586,12 +645,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -709,7 +767,7 @@
 .end method
 
 .method public final returning(Lcom/google/common/reflect/TypeToken;)Lcom/google/common/reflect/Invokable;
-    .locals 4
+    .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R1:TR;>(",
@@ -737,41 +795,29 @@
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Invokable is known to return "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 4
     invoke-virtual {p0}, Lcom/google/common/reflect/Invokable;->getReturnType()Lcom/google/common/reflect/TypeToken;
 
     move-result-object p0
 
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p0, ", not "
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
-
-    move-result v1
-
-    add-int/lit8 v1, v1, 0x23
-
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
-
-    move-result v2
-
-    add-int/2addr v2, v1
-
-    const-string v1, "Invokable is known to return "
-
-    const-string v3, ", not "
-
-    .line 5
-    invoke-static {v1, p0, v3, v2, p1}, LA/T;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    .line 6
     invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     throw v0

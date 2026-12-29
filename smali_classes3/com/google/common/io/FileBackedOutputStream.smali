@@ -10,6 +10,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/io/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -25,9 +28,6 @@
     .annotation build Lcom/google/errorprone/annotations/concurrent/GuardedBy;
         value = "this"
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private final fileThreshold:I
@@ -36,19 +36,11 @@
     .annotation build Lcom/google/errorprone/annotations/concurrent/GuardedBy;
         value = "this"
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private out:Ljava/io/OutputStream;
     .annotation build Lcom/google/errorprone/annotations/concurrent/GuardedBy;
         value = "this"
-    .end annotation
-.end field
-
-.field private final parentDirectory:Ljava/io/File;
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -70,25 +62,25 @@
 .end method
 
 .method public constructor <init>(IZ)V
-    .locals 1
-
-    const/4 v0, 0x0
+    .locals 2
 
     .line 2
-    invoke-direct {p0, p1, p2, v0}, Lcom/google/common/io/FileBackedOutputStream;-><init>(IZLjava/io/File;)V
+    invoke-direct {p0}, Ljava/io/OutputStream;-><init>()V
 
-    return-void
-.end method
+    if-ltz p1, :cond_0
 
-.method private constructor <init>(IZLjava/io/File;)V
-    .locals 0
-    .param p3    # Ljava/io/File;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
 
     .line 3
-    invoke-direct {p0}, Ljava/io/OutputStream;-><init>()V
+    :goto_0
+    const-string v1, "fileThreshold must be non-negative, but was %s"
+
+    invoke-static {v0, v1, p1}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;I)V
 
     .line 4
     iput p1, p0, Lcom/google/common/io/FileBackedOutputStream;->fileThreshold:I
@@ -97,40 +89,36 @@
     iput-boolean p2, p0, Lcom/google/common/io/FileBackedOutputStream;->resetOnFinalize:Z
 
     .line 6
-    iput-object p3, p0, Lcom/google/common/io/FileBackedOutputStream;->parentDirectory:Ljava/io/File;
-
-    .line 7
     new-instance p1, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
 
-    const/4 p3, 0x0
+    const/4 v0, 0x0
 
-    invoke-direct {p1, p3}, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;-><init>(Lcom/google/common/io/FileBackedOutputStream$1;)V
+    invoke-direct {p1, v0}, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;-><init>(Lcom/google/common/io/FileBackedOutputStream$1;)V
 
     iput-object p1, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
 
-    .line 8
+    .line 7
     iput-object p1, p0, Lcom/google/common/io/FileBackedOutputStream;->out:Ljava/io/OutputStream;
 
-    if-eqz p2, :cond_0
+    if-eqz p2, :cond_1
 
-    .line 9
+    .line 8
     new-instance p1, Lcom/google/common/io/FileBackedOutputStream$1;
 
     invoke-direct {p1, p0}, Lcom/google/common/io/FileBackedOutputStream$1;-><init>(Lcom/google/common/io/FileBackedOutputStream;)V
 
     iput-object p1, p0, Lcom/google/common/io/FileBackedOutputStream;->source:Lcom/google/common/io/ByteSource;
 
-    goto :goto_0
+    return-void
 
-    .line 10
-    :cond_0
+    .line 9
+    :cond_1
     new-instance p1, Lcom/google/common/io/FileBackedOutputStream$2;
 
     invoke-direct {p1, p0}, Lcom/google/common/io/FileBackedOutputStream$2;-><init>(Lcom/google/common/io/FileBackedOutputStream;)V
 
     iput-object p1, p0, Lcom/google/common/io/FileBackedOutputStream;->source:Lcom/google/common/io/ByteSource;
 
-    :goto_0
     return-void
 .end method
 
@@ -221,7 +209,7 @@
 .end method
 
 .method private update(I)V
-    .locals 5
+    .locals 4
     .annotation build Lcom/google/errorprone/annotations/concurrent/GuardedBy;
         value = "this"
     .end annotation
@@ -246,13 +234,11 @@
 
     if-le v0, p1, :cond_1
 
-    const-string p1, "FileBackedOutputStream"
+    sget-object p1, Lcom/google/common/io/TempFileCreator;->INSTANCE:Lcom/google/common/io/TempFileCreator;
 
-    iget-object v0, p0, Lcom/google/common/io/FileBackedOutputStream;->parentDirectory:Ljava/io/File;
+    const-string v0, "FileBackedOutputStream"
 
-    const/4 v1, 0x0
-
-    invoke-static {p1, v1, v0}, Ljava/io/File;->createTempFile(Ljava/lang/String;Ljava/lang/String;Ljava/io/File;)Ljava/io/File;
+    invoke-virtual {p1, v0}, Lcom/google/common/io/TempFileCreator;->createTempFile(Ljava/lang/String;)Ljava/io/File;
 
     move-result-object p1
 
@@ -268,21 +254,21 @@
 
     invoke-direct {v0, p1}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
 
+    iget-object v1, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+
+    invoke-virtual {v1}, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;->getBuffer()[B
+
+    move-result-object v1
+
     iget-object v2, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
 
-    invoke-virtual {v2}, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;->getBuffer()[B
+    invoke-virtual {v2}, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;->getCount()I
 
-    move-result-object v2
+    move-result v2
 
-    iget-object v3, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+    const/4 v3, 0x0
 
-    invoke-virtual {v3}, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;->getCount()I
-
-    move-result v3
-
-    const/4 v4, 0x0
-
-    invoke-virtual {v0, v2, v4, v3}, Ljava/io/FileOutputStream;->write([BII)V
+    invoke-virtual {v0, v1, v3, v2}, Ljava/io/FileOutputStream;->write([BII)V
 
     invoke-virtual {v0}, Ljava/io/OutputStream;->flush()V
 
@@ -292,9 +278,11 @@
 
     iput-object p1, p0, Lcom/google/common/io/FileBackedOutputStream;->file:Ljava/io/File;
 
-    iput-object v1, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+    const/4 p1, 0x0
 
-    goto :goto_0
+    iput-object p1, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+
+    return-void
 
     :catch_0
     move-exception p0
@@ -304,7 +292,6 @@
     throw p0
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -387,9 +374,6 @@
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     monitor-enter p0
 
     :try_start_0
@@ -420,9 +404,13 @@
         }
     .end annotation
 
+    const-string v0, "Could not delete: "
+
+    const-string v1, "Could not delete: "
+
     monitor-enter p0
 
-    const/4 v0, 0x0
+    const/4 v2, 0x0
 
     :try_start_0
     invoke-virtual {p0}, Lcom/google/common/io/FileBackedOutputStream;->close()V
@@ -430,75 +418,61 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
     :try_start_1
-    iget-object v1, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+    iget-object v0, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
-    new-instance v1, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+    new-instance v0, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
 
-    invoke-direct {v1, v0}, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;-><init>(Lcom/google/common/io/FileBackedOutputStream$1;)V
+    invoke-direct {v0, v2}, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;-><init>(Lcom/google/common/io/FileBackedOutputStream$1;)V
 
-    iput-object v1, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+    iput-object v0, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
 
     goto :goto_0
 
     :catchall_0
     move-exception v0
 
-    goto/16 :goto_3
+    goto :goto_3
 
     :cond_0
-    invoke-virtual {v1}, Ljava/io/ByteArrayOutputStream;->reset()V
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->reset()V
 
     :goto_0
-    iget-object v1, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+    iget-object v0, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
 
-    iput-object v1, p0, Lcom/google/common/io/FileBackedOutputStream;->out:Ljava/io/OutputStream;
+    iput-object v0, p0, Lcom/google/common/io/FileBackedOutputStream;->out:Ljava/io/OutputStream;
 
-    iget-object v1, p0, Lcom/google/common/io/FileBackedOutputStream;->file:Ljava/io/File;
+    iget-object v0, p0, Lcom/google/common/io/FileBackedOutputStream;->file:Ljava/io/File;
 
-    if-eqz v1, :cond_2
+    if-eqz v0, :cond_2
 
-    iput-object v0, p0, Lcom/google/common/io/FileBackedOutputStream;->file:Ljava/io/File;
+    iput-object v2, p0, Lcom/google/common/io/FileBackedOutputStream;->file:Ljava/io/File;
 
-    invoke-virtual {v1}, Ljava/io/File;->delete()Z
+    invoke-virtual {v0}, Ljava/io/File;->delete()Z
 
-    move-result v0
+    move-result v2
 
-    if-eqz v0, :cond_1
+    if-eqz v2, :cond_1
 
     goto :goto_1
 
     :cond_1
-    new-instance v0, Ljava/io/IOException;
-
-    invoke-static {v1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/lang/String;->length()I
-
-    move-result v2
-
-    add-int/lit8 v2, v2, 0x12
+    new-instance v2, Ljava/io/IOException;
 
     new-instance v3, Ljava/lang/StringBuilder;
 
-    invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+    invoke-direct {v3, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v2, "Could not delete: "
-
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw v2
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -512,69 +486,55 @@
     move-exception v1
 
     :try_start_2
-    iget-object v2, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+    iget-object v3, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
 
-    if-nez v2, :cond_3
+    if-nez v3, :cond_3
 
-    new-instance v2, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+    new-instance v3, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
 
-    invoke-direct {v2, v0}, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;-><init>(Lcom/google/common/io/FileBackedOutputStream$1;)V
+    invoke-direct {v3, v2}, Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;-><init>(Lcom/google/common/io/FileBackedOutputStream$1;)V
 
-    iput-object v2, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+    iput-object v3, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
 
     goto :goto_2
 
     :cond_3
-    iget-object v2, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+    iget-object v3, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
 
-    invoke-virtual {v2}, Ljava/io/ByteArrayOutputStream;->reset()V
+    invoke-virtual {v3}, Ljava/io/ByteArrayOutputStream;->reset()V
 
     :goto_2
-    iget-object v2, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
+    iget-object v3, p0, Lcom/google/common/io/FileBackedOutputStream;->memory:Lcom/google/common/io/FileBackedOutputStream$MemoryOutput;
 
-    iput-object v2, p0, Lcom/google/common/io/FileBackedOutputStream;->out:Ljava/io/OutputStream;
+    iput-object v3, p0, Lcom/google/common/io/FileBackedOutputStream;->out:Ljava/io/OutputStream;
 
-    iget-object v2, p0, Lcom/google/common/io/FileBackedOutputStream;->file:Ljava/io/File;
+    iget-object v3, p0, Lcom/google/common/io/FileBackedOutputStream;->file:Ljava/io/File;
 
-    if-eqz v2, :cond_4
+    if-eqz v3, :cond_4
 
-    iput-object v0, p0, Lcom/google/common/io/FileBackedOutputStream;->file:Ljava/io/File;
+    iput-object v2, p0, Lcom/google/common/io/FileBackedOutputStream;->file:Ljava/io/File;
 
-    invoke-virtual {v2}, Ljava/io/File;->delete()Z
-
-    move-result v0
-
-    if-nez v0, :cond_4
-
-    new-instance v0, Ljava/io/IOException;
-
-    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/lang/String;->length()I
+    invoke-virtual {v3}, Ljava/io/File;->delete()Z
 
     move-result v2
 
-    add-int/lit8 v2, v2, 0x12
+    if-nez v2, :cond_4
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/io/IOException;
 
-    invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(I)V
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v2, "Could not delete: "
+    invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v0
 
-    move-result-object v1
+    invoke-direct {v1, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    throw v0
+    throw v1
 
     :cond_4
     throw v1

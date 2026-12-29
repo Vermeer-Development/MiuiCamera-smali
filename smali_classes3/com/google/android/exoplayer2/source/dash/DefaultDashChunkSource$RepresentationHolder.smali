@@ -86,21 +86,21 @@
 
     move-object/from16 v0, p0
 
-    move-wide/from16 v1, p1
+    iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->representation:Lcom/google/android/exoplayer2/source/dash/manifest/Representation;
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->representation:Lcom/google/android/exoplayer2/source/dash/manifest/Representation;
-
-    invoke-virtual {v3}, Lcom/google/android/exoplayer2/source/dash/manifest/Representation;->getIndex()Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/source/dash/manifest/Representation;->getIndex()Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;
 
     move-result-object v8
 
+    move-object v1, v8
+
     invoke-virtual/range {p3 .. p3}, Lcom/google/android/exoplayer2/source/dash/manifest/Representation;->getIndex()Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;
 
-    move-result-object v9
+    move-result-object v8
 
-    if-nez v8, :cond_0
+    if-nez v1, :cond_0
 
-    new-instance v9, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
+    new-instance v2, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->selectedBaseUrl:Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;
 
@@ -108,24 +108,26 @@
 
     iget-wide v6, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->segmentNumShift:J
 
-    move-object v0, v9
+    move-object/from16 v3, p3
+
+    move-object v8, v1
+
+    move-object v0, v2
 
     move-wide/from16 v1, p1
 
-    move-object/from16 v3, p3
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;-><init>(JLcom/google/android/exoplayer2/source/dash/manifest/Representation;Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;JLcom/google/android/exoplayer2/source/dash/DashSegmentIndex;)V
 
-    return-object v9
+    return-object v0
 
     :cond_0
-    invoke-interface {v8}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->isExplicit()Z
+    invoke-interface {v1}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->isExplicit()Z
 
-    move-result v3
+    move-result v2
 
-    if-nez v3, :cond_1
+    if-nez v2, :cond_1
 
-    new-instance v10, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
+    new-instance v1, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->selectedBaseUrl:Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;
 
@@ -133,30 +135,30 @@
 
     iget-wide v6, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->segmentNumShift:J
 
-    move-object v0, v10
+    move-object/from16 v3, p3
+
+    move-object v0, v1
 
     move-wide/from16 v1, p1
 
-    move-object/from16 v3, p3
-
-    move-object v8, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;-><init>(JLcom/google/android/exoplayer2/source/dash/manifest/Representation;Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;JLcom/google/android/exoplayer2/source/dash/DashSegmentIndex;)V
 
-    return-object v10
+    return-object v0
 
     :cond_1
-    invoke-interface {v8, v1, v2}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getSegmentCount(J)J
+    move-wide/from16 v2, p1
 
-    move-result-wide v3
+    invoke-interface {v1, v2, v3}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getSegmentCount(J)J
 
-    const-wide/16 v5, 0x0
+    move-result-wide v4
 
-    cmp-long v5, v3, v5
+    const-wide/16 v6, 0x0
 
-    if-nez v5, :cond_2
+    cmp-long v6, v4, v6
 
-    new-instance v10, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
+    if-nez v6, :cond_2
+
+    new-instance v1, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->selectedBaseUrl:Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;
 
@@ -164,116 +166,111 @@
 
     iget-wide v6, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->segmentNumShift:J
 
-    move-object v0, v10
+    move-object v0, v1
 
-    move-wide/from16 v1, p1
+    move-wide v1, v2
 
     move-object/from16 v3, p3
 
-    move-object v8, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;-><init>(JLcom/google/android/exoplayer2/source/dash/manifest/Representation;Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;JLcom/google/android/exoplayer2/source/dash/DashSegmentIndex;)V
 
-    return-object v10
+    return-object v0
 
     :cond_2
+    invoke-interface {v1}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getFirstSegmentNum()J
+
+    move-result-wide v6
+
+    invoke-interface {v1, v6, v7}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getTimeUs(J)J
+
+    move-result-wide v9
+
+    add-long/2addr v4, v6
+
+    const-wide/16 v11, 0x1
+
+    sub-long v11, v4, v11
+
+    invoke-interface {v1, v11, v12}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getTimeUs(J)J
+
+    move-result-wide v13
+
+    invoke-interface {v1, v11, v12, v2, v3}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getDurationUs(JJ)J
+
+    move-result-wide v11
+
+    add-long/2addr v11, v13
+
     invoke-interface {v8}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getFirstSegmentNum()J
 
-    move-result-wide v5
+    move-result-wide v13
 
-    invoke-interface {v8, v5, v6}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getTimeUs(J)J
+    move-wide v15, v4
 
-    move-result-wide v10
+    invoke-interface {v8, v13, v14}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getTimeUs(J)J
 
-    add-long/2addr v3, v5
+    move-result-wide v4
 
-    const-wide/16 v12, 0x1
+    move-wide/from16 v17, v6
 
-    sub-long v12, v3, v12
+    iget-wide v6, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->segmentNumShift:J
 
-    invoke-interface {v8, v12, v13}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getTimeUs(J)J
+    cmp-long v11, v11, v4
 
-    move-result-wide v14
+    if-nez v11, :cond_3
 
-    invoke-interface {v8, v12, v13, v1, v2}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getDurationUs(JJ)J
-
-    move-result-wide v12
-
-    add-long/2addr v12, v14
-
-    invoke-interface {v9}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getFirstSegmentNum()J
-
-    move-result-wide v14
-
-    move-object/from16 v16, v8
-
-    invoke-interface {v9, v14, v15}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getTimeUs(J)J
-
-    move-result-wide v7
-
-    move-wide/from16 v17, v5
-
-    iget-wide v5, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->segmentNumShift:J
-
-    cmp-long v12, v12, v7
-
-    if-nez v12, :cond_3
+    sub-long v4, v15, v13
 
     :goto_0
-    sub-long/2addr v3, v14
+    add-long/2addr v4, v6
 
-    add-long/2addr v3, v5
+    :goto_1
+    move-wide v6, v4
 
-    move-wide v6, v3
-
-    goto :goto_1
+    goto :goto_2
 
     :cond_3
-    if-ltz v12, :cond_5
+    if-ltz v11, :cond_5
 
-    cmp-long v3, v7, v10
+    cmp-long v11, v4, v9
 
-    if-gez v3, :cond_4
+    if-gez v11, :cond_4
 
-    invoke-interface {v9, v10, v11, v1, v2}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getSegmentNum(JJ)J
+    invoke-interface {v8, v9, v10, v2, v3}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getSegmentNum(JJ)J
 
-    move-result-wide v3
+    move-result-wide v4
 
-    sub-long v3, v3, v17
+    sub-long v4, v4, v17
 
-    sub-long/2addr v5, v3
-
-    move-wide v6, v5
+    sub-long v4, v6, v4
 
     goto :goto_1
 
     :cond_4
-    move-object/from16 v3, v16
+    invoke-interface {v1, v4, v5, v2, v3}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getSegmentNum(JJ)J
 
-    invoke-interface {v3, v7, v8, v1, v2}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getSegmentNum(JJ)J
+    move-result-wide v4
 
-    move-result-wide v3
+    sub-long/2addr v4, v13
 
     goto :goto_0
 
-    :goto_1
-    new-instance v10, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
+    :goto_2
+    new-instance v1, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->selectedBaseUrl:Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;
 
     iget-object v5, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->chunkExtractor:Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;
 
-    move-object v0, v10
+    move-object v0, v1
 
-    move-wide/from16 v1, p1
+    move-wide v1, v2
 
     move-object/from16 v3, p3
 
-    move-object v8, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;-><init>(JLcom/google/android/exoplayer2/source/dash/manifest/Representation;Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;JLcom/google/android/exoplayer2/source/dash/DashSegmentIndex;)V
 
-    return-object v10
+    return-object v0
 
     :cond_5
     new-instance v0, Lcom/google/android/exoplayer2/source/BehindLiveWindowException;
@@ -284,11 +281,11 @@
 .end method
 
 .method public copyWithNewSegmentIndex(Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;)Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
-    .locals 10
+    .locals 9
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
 
-    new-instance v9, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
+    new-instance v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
 
     iget-wide v1, p0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->periodDurationUs:J
 
@@ -300,21 +297,19 @@
 
     iget-wide v6, p0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->segmentNumShift:J
 
-    move-object v0, v9
-
     move-object v8, p1
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;-><init>(JLcom/google/android/exoplayer2/source/dash/manifest/Representation;Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;JLcom/google/android/exoplayer2/source/dash/DashSegmentIndex;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public copyWithNewSelectedBaseUrl(Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;)Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
-    .locals 10
+    .locals 9
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
 
-    new-instance v9, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
+    new-instance v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;
 
     iget-wide v1, p0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->periodDurationUs:J
 
@@ -326,13 +321,11 @@
 
     iget-object v8, p0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;->segmentIndex:Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;
 
-    move-object v0, v9
-
     move-object v4, p1
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$RepresentationHolder;-><init>(JLcom/google/android/exoplayer2/source/dash/manifest/Representation;Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;JLcom/google/android/exoplayer2/source/dash/DashSegmentIndex;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public getFirstAvailableSegmentNum(J)J
@@ -514,7 +507,9 @@
     goto :goto_0
 
     :cond_1
-    const/4 v1, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_2
     :goto_0

@@ -400,9 +400,13 @@
 
     const/4 v1, 0x0
 
-    invoke-virtual {p0, v0, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v2, v1, [Ljava/lang/Class;
+
+    invoke-virtual {p0, v0, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v0
+
+    new-array v1, v1, [Ljava/lang/Object;
 
     invoke-virtual {v0, v0, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -421,7 +425,7 @@
 
     const-string v2, "Failed to get default instance for "
 
-    invoke-static {p0, v2}, LA/O;->e(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v2}, LC/S1;->d(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -437,12 +441,11 @@
 
     const/16 p0, 0x4cf
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/16 p0, 0x4d5
 
-    :goto_0
     return p0
 .end method
 
@@ -557,13 +560,10 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
-    move v1, p0
-
-    :goto_0
-    return v1
+    return p0
 
     .line 5
     :cond_1
@@ -575,7 +575,7 @@
 
     if-le v0, v2, :cond_2
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_2
     invoke-virtual {p0}, Ljava/nio/Buffer;->capacity()I
@@ -583,7 +583,7 @@
     move-result v2
 
     .line 6
-    :goto_1
+    :goto_0
     new-array v0, v2, [B
 
     .line 7
@@ -600,7 +600,7 @@
     move-result p0
 
     .line 10
-    :goto_2
+    :goto_1
     invoke-virtual {v3}, Ljava/nio/Buffer;->remaining()I
 
     move-result v4
@@ -618,12 +618,12 @@
 
     move-result v4
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_3
     move v4, v2
 
-    :goto_3
+    :goto_2
     const/4 v5, 0x0
 
     .line 12
@@ -634,18 +634,15 @@
 
     move-result p0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_4
     if-nez p0, :cond_5
 
-    goto :goto_4
+    return v1
 
     :cond_5
-    move v1, p0
-
-    :goto_4
-    return v1
+    return p0
 .end method
 
 .method public static hashCodeByteBuffer(Ljava/util/List;)I

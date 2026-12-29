@@ -3,410 +3,229 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/content/SharedPreferences;
-
-
-# annotations
-.annotation build Landroid/annotation/SuppressLint;
-    value = {
-        "ExceptionNoMessage"
-    }
-.end annotation
-
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LO3/a$a;
-    }
-.end annotation
+.implements LO3/b;
 
 
 # static fields
-.field public static final a:LO3/a;
+.field public static final c:Landroid/content/Intent;
+
+.field public static final d:I
+
+.field public static final e:I
+
+.field public static final f:I
+
+
+# instance fields
+.field public final a:Landroid/app/Application;
+
+.field public volatile b:Z
 
 
 # direct methods
 .method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Landroid/content/Intent;
+
+    const-string v1, "com.android.traceur.AppReceiver"
+
+    invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    sput-object v0, LO3/a;->c:Landroid/content/Intent;
+
+    const-string v0, "max.file.size.mb"
+
+    const/16 v1, 0x1e
+
+    invoke-static {v0, v1}, Lkc/f;->e(Ljava/lang/String;I)I
+
+    move-result v0
+
+    sput v0, LO3/a;->d:I
+
+    const-string v0, "max.duration.min"
+
+    const/16 v1, 0x5a0
+
+    invoke-static {v0, v1}, Lkc/f;->e(Ljava/lang/String;I)I
+
+    move-result v0
+
+    sput v0, LO3/a;->e:I
+
+    sget v0, LN3/b;->b:I
+
+    const/4 v1, 0x2
+
+    if-ne v0, v1, :cond_0
+
+    const/16 v0, 0x32
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x3
+
+    :goto_0
+    const-string v1, "max.trace.count"
+
+    invoke-static {v1, v0}, Lkc/f;->e(Ljava/lang/String;I)I
+
+    move-result v0
+
+    sput v0, LO3/a;->f:I
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/app/Application;)V
     .locals 1
 
-    new-instance v0, LO3/a;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x0
 
-    sput-object v0, LO3/a;->a:LO3/a;
+    iput-boolean v0, p0, LO3/a;->b:Z
+
+    iput-object p1, p0, LO3/a;->a:Landroid/app/Application;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final contains(Ljava/lang/String;)Z
-    .locals 0
-
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->j0(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1}, Lea/a;->e(Ljava/lang/String;)Z
-
-    move-result p0
-
-    return p0
-
-    :cond_0
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->d1(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_1
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1}, Lea/a;->e(Ljava/lang/String;)Z
-
-    move-result p0
-
-    return p0
-
-    :cond_1
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1}, Lea/a;->e(Ljava/lang/String;)Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final edit()Landroid/content/SharedPreferences$Editor;
-    .locals 1
-
-    new-instance p0, LO3/a$a;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Lea/a;->f()Lea/a;
-
-    iput-object v0, p0, LO3/a$a;->a:Le0/o;
-
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Lea/a;->f()Lea/a;
-
-    iput-object v0, p0, LO3/a$a;->b:Lb0/a1;
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Lea/a;->f()Lea/a;
-
-    iput-object v0, p0, LO3/a$a;->c:Lf0/q0;
-
-    return-object p0
-.end method
-
-.method public final getAll()Ljava/util/Map;
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/Map<",
-            "Ljava/lang/String;",
-            "*>;"
-        }
-    .end annotation
-
-    const/4 p0, 0x0
-
-    return-object p0
-.end method
-
-.method public final getBoolean(Ljava/lang/String;Z)Z
-    .locals 0
-
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->j0(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->g(Ljava/lang/String;Z)Z
-
-    move-result p0
-
-    return p0
-
-    :cond_0
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->d1(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_1
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->g(Ljava/lang/String;Z)Z
-
-    move-result p0
-
-    return p0
-
-    :cond_1
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->g(Ljava/lang/String;Z)Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final getFloat(Ljava/lang/String;F)F
-    .locals 0
-
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->j0(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->h(Ljava/lang/String;F)F
-
-    move-result p0
-
-    return p0
-
-    :cond_0
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->d1(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_1
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->h(Ljava/lang/String;F)F
-
-    move-result p0
-
-    return p0
-
-    :cond_1
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->h(Ljava/lang/String;F)F
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final getInt(Ljava/lang/String;I)I
-    .locals 0
-
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->j0(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    invoke-static {}, LZ/a;->b()Lb0/a1;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->i(Ljava/lang/String;I)I
-
-    move-result p0
-
-    return p0
-
-    :cond_0
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->d1(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_1
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->i(Ljava/lang/String;I)I
-
-    move-result p0
-
-    return p0
-
-    :cond_1
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->i(Ljava/lang/String;I)I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final getLong(Ljava/lang/String;J)J
-    .locals 0
-
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->j0(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2, p3}, Lea/a;->j(Ljava/lang/String;J)J
-
-    move-result-wide p0
-
-    return-wide p0
-
-    :cond_0
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->d1(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_1
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2, p3}, Lea/a;->j(Ljava/lang/String;J)J
-
-    move-result-wide p0
-
-    return-wide p0
-
-    :cond_1
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2, p3}, Lea/a;->j(Ljava/lang/String;J)J
-
-    move-result-wide p0
-
-    return-wide p0
-.end method
-
-.method public final getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-    .locals 0
-
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->j0(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-
-    :cond_0
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->d1(Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_1
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-
-    :cond_1
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final getStringSet(Ljava/lang/String;Ljava/util/Set;)Ljava/util/Set;
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/String;",
-            "Ljava/util/Set<",
-            "Ljava/lang/String;",
-            ">;)",
-            "Ljava/util/Set<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    throw p0
-.end method
-
-.method public final registerOnSharedPreferenceChangeListener(Landroid/content/SharedPreferences$OnSharedPreferenceChangeListener;)V
+.method public final a(LN3/a;Z)V
     .locals 0
 
     return-void
 .end method
 
-.method public final unregisterOnSharedPreferenceChangeListener(Landroid/content/SharedPreferences$OnSharedPreferenceChangeListener;)V
-    .locals 0
+.method public final b()V
+    .locals 4
 
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, LO3/a;->b:Z
+
+    sget-object v1, LO3/a;->c:Landroid/content/Intent;
+
+    const-string v2, "com.android.traceur"
+
+    invoke-virtual {v1, v2}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
+
+    const-string v2, "ACTION"
+
+    const-string/jumbo v3, "traceutil_start"
+
+    invoke-virtual {v1, v2, v3}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    const-string v2, "TAGS"
+
+    const-string v3, "freq,sched,gfx,camera,input,hal,binder_driver,camera_memory"
+
+    invoke-virtual {v1, v2, v3}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    const-string v2, "SINGLE_CPU_BUFFER"
+
+    const/16 v3, 0x1000
+
+    invoke-virtual {v1, v2, v3}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
+
+    const-string v2, "MAX_FILE_SIZE_MB"
+
+    sget v3, LO3/a;->d:I
+
+    invoke-virtual {v1, v2, v3}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
+
+    const-string v2, "ATRACE_APPS"
+
+    const/4 v3, 0x1
+
+    invoke-virtual {v1, v2, v3}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
+
+    const-string v2, "LONG_TRACE"
+
+    invoke-virtual {v1, v2, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
+
+    const-string v0, "DURATION_MIN"
+
+    sget v2, LO3/a;->e:I
+
+    invoke-virtual {v1, v0, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
+
+    const-string v0, "INTENT_MAX_COUNT"
+
+    sget v2, LO3/a;->f:I
+
+    invoke-virtual {v1, v0, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
+
+    iget-object p0, p0, LO3/a;->a:Landroid/app/Application;
+
+    if-eqz p0, :cond_0
+
+    const-string v0, "android.permission.DUMP"
+
+    invoke-virtual {p0, v1, v0}, Landroid/content/Context;->sendBroadcast(Landroid/content/Intent;Ljava/lang/String;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final c(LN3/a;)V
+    .locals 3
+
+    iget-boolean v0, p0, LO3/a;->b:Z
+
+    if-nez v0, :cond_0
+
+    invoke-static {}, Lio/reactivex/schedulers/Schedulers;->computation()Lio/reactivex/Scheduler;
+
+    move-result-object v0
+
+    new-instance v1, LCb/x;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v1, v2, p0, p1}, LCb/x;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+
+    return-void
+
+    :cond_0
+    const-string p0, "AppTrace"
+
+    const-string p1, "already dump Perfetto Trace, ignore this action"
+
+    invoke-static {p0, p1}, Lcom/android/camera/log/LogP;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final d()V
+    .locals 3
+
+    sget-object v0, LO3/a;->c:Landroid/content/Intent;
+
+    const-string v1, "com.android.traceur"
+
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
+
+    const-string v1, "ACTION"
+
+    const-string/jumbo v2, "traceutil_stop"
+
+    invoke-virtual {v0, v1, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    iget-object p0, p0, LO3/a;->a:Landroid/app/Application;
+
+    if-eqz p0, :cond_0
+
+    const-string v1, "android.permission.DUMP"
+
+    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->sendBroadcast(Landroid/content/Intent;Ljava/lang/String;)V
+
+    :cond_0
     return-void
 .end method

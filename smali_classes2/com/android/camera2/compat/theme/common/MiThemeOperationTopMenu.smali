@@ -34,13 +34,13 @@
 .method public getBackgroundColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060a4e
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -56,11 +56,11 @@
 
     invoke-direct {p0, p1}, Landroid/graphics/Paint;-><init>(I)V
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const v1, 0x7f060050
 
-    invoke-virtual {v0, v1, p1}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, p1}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -88,7 +88,7 @@
 .method public getClickAnimation(Landroid/view/View;)V
     .locals 0
 
-    invoke-static {p1}, LM/i;->i(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->i(Landroid/view/View;)V
 
     return-void
 .end method
@@ -99,22 +99,22 @@
     return-void
 .end method
 
-.method public getConfigSelectColor(Landroid/content/Context;ZLcom/airbnb/lottie/LottieAnimationView;FLr2/a;Landroid/widget/TextView;Landroid/view/View;)V
+.method public getConfigSelectColor(Landroid/content/Context;ZLcom/airbnb/lottie/LottieAnimationView;FLt2/a;Landroid/widget/TextView;Landroid/view/View;)V
     .locals 0
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const p1, 0x7f060a4e
 
     const/4 p7, 0x1
 
-    invoke-virtual {p0, p1, p7}, LY/d;->a(IZ)I
+    invoke-virtual {p0, p1, p7}, La0/d;->a(IZ)I
 
     move-result p0
 
     invoke-virtual {p6, p0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    iget-boolean p0, p5, Lr2/a;->g:Z
+    iget-boolean p0, p5, Lt2/a;->g:Z
 
     if-eqz p0, :cond_0
 
@@ -122,15 +122,15 @@
 
     invoke-virtual {p3}, Lcom/airbnb/lottie/LottieAnimationView;->cancelAnimation()V
 
-    iget p0, p5, Lr2/a;->a:I
+    iget p0, p5, Lt2/a;->a:I
 
     invoke-virtual {p3, p0}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const p1, 0x7f06015a
 
-    invoke-virtual {p0, p1, p7}, LY/d;->a(IZ)I
+    invoke-virtual {p0, p1, p7}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -141,15 +141,15 @@
     :cond_0
     invoke-virtual {p3}, Lcom/airbnb/lottie/LottieAnimationView;->cancelAnimation()V
 
-    iget p0, p5, Lr2/a;->a:I
+    iget p0, p5, Lt2/a;->a:I
 
     invoke-virtual {p3, p0}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const p1, 0x7f060156
 
-    invoke-virtual {p0, p1, p7}, LY/d;->a(IZ)I
+    invoke-virtual {p0, p1, p7}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -165,7 +165,7 @@
 
     invoke-virtual {p3, p4}, Lcom/airbnb/lottie/LottieAnimationView;->setScale(F)V
 
-    iget p0, p5, Lr2/a;->b:I
+    iget p0, p5, Lt2/a;->b:I
 
     invoke-virtual {p3, p0}, Lcom/airbnb/lottie/LottieAnimationView;->setAnimation(I)V
 
@@ -173,11 +173,11 @@
 
     invoke-virtual {p3, p0}, Lcom/airbnb/lottie/LottieAnimationView;->setProgress(F)V
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p0}, LG7/b;->I()Z
+    invoke-virtual {p0}, LI7/c;->I()Z
 
     move-result p0
 
@@ -206,13 +206,13 @@
 .method public getDisableColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060a29
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -228,73 +228,71 @@
 .end method
 
 .method public getExtraMenuAnimator(ZLandroid/view/ViewGroup;Lcom/android/camera/ui/ShapeBackGroundView;IIIIILandroid/animation/Animator$AnimatorListener;)V
-    .locals 11
+    .locals 9
 
-    move-object v0, p2
-
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
     if-eqz p1, :cond_0
 
-    invoke-static {p2, v1}, Landroidx/core/view/ViewCompat;->setTranslationY(Landroid/view/View;F)V
+    invoke-static {p2, v0}, Landroidx/core/view/ViewCompat;->setTranslationY(Landroid/view/View;F)V
 
     goto :goto_0
 
     :cond_0
-    sub-int v2, p4, p5
+    sub-int p1, p4, p5
 
-    int-to-float v2, v2
+    int-to-float p1, p1
 
-    invoke-static {p2, v2}, Landroidx/core/view/ViewCompat;->setTranslationY(Landroid/view/View;F)V
+    invoke-static {p2, p1}, Landroidx/core/view/ViewCompat;->setTranslationY(Landroid/view/View;F)V
 
     :goto_0
     invoke-static {p2}, Landroidx/core/view/ViewCompat;->animate(Landroid/view/View;)Landroidx/core/view/ViewPropertyAnimatorCompat;
 
-    move-result-object v0
+    move-result-object p1
 
-    new-instance v2, Lij/g;
+    new-instance p2, Lmj/g;
 
-    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {v0, v2}, Landroidx/core/view/ViewPropertyAnimatorCompat;->setInterpolator(Landroid/view/animation/Interpolator;)Landroidx/core/view/ViewPropertyAnimatorCompat;
+    invoke-virtual {p1, p2}, Landroidx/core/view/ViewPropertyAnimatorCompat;->setInterpolator(Landroid/view/animation/Interpolator;)Landroidx/core/view/ViewPropertyAnimatorCompat;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-virtual {v0, v1}, Landroidx/core/view/ViewPropertyAnimatorCompat;->translationY(F)Landroidx/core/view/ViewPropertyAnimatorCompat;
+    invoke-virtual {p1, v0}, Landroidx/core/view/ViewPropertyAnimatorCompat;->translationY(F)Landroidx/core/view/ViewPropertyAnimatorCompat;
 
-    move-result-object v0
+    move-result-object p1
 
-    const-wide/16 v1, 0xc8
+    const-wide/16 v0, 0xc8
 
-    invoke-virtual {v0, v1, v2}, Landroidx/core/view/ViewPropertyAnimatorCompat;->setDuration(J)Landroidx/core/view/ViewPropertyAnimatorCompat;
+    invoke-virtual {p1, v0, v1}, Landroidx/core/view/ViewPropertyAnimatorCompat;->setDuration(J)Landroidx/core/view/ViewPropertyAnimatorCompat;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-virtual {v0}, Landroidx/core/view/ViewPropertyAnimatorCompat;->start()V
+    invoke-virtual {p1}, Landroidx/core/view/ViewPropertyAnimatorCompat;->start()V
 
     invoke-virtual {p3}, Lcom/android/camera/ui/ShapeBackGroundView;->getCurrentRadius()I
 
-    move-result v7
+    move-result v5
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationTopMenu;->getShapeBackGroundViewRadius()I
 
-    move-result v8
+    move-result v6
 
-    const/16 v9, 0xc8
+    const/16 v7, 0xc8
 
-    move-object v2, p3
+    move-object v0, p3
 
-    move/from16 v3, p6
+    move v3, p4
 
-    move/from16 v4, p7
+    move v4, p5
 
-    move v5, p4
+    move v1, p6
 
-    move/from16 v6, p5
+    move/from16 v2, p7
 
-    move-object/from16 v10, p9
+    move-object/from16 v8, p9
 
-    invoke-virtual/range {v2 .. v10}, Lcom/android/camera/ui/ShapeBackGroundView;->h(IIIIIIILandroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual/range {v0 .. v8}, Lcom/android/camera/ui/ShapeBackGroundView;->h(IIIIIIILandroid/animation/Animator$AnimatorListener;)V
 
     return-void
 .end method
@@ -312,7 +310,7 @@
 .method public getInterpolator()Landroid/animation/TimeInterpolator;
     .locals 0
 
-    new-instance p0, Lij/g;
+    new-instance p0, Lmj/g;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -354,13 +352,13 @@
 .method public getNormalColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f0603ee
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -394,13 +392,13 @@
 .method public getTextSelectColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f06015a
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -416,13 +414,13 @@
 .method public getTimerBurstBackgroundColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060a57
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -444,11 +442,11 @@
 
     invoke-virtual {p0, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const v1, 0x7f060a57
 
-    invoke-virtual {v0, v1, p1}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, p1}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -476,13 +474,13 @@
 .method public getTimerBurstPinCircleColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060a5f
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -492,13 +490,13 @@
 .method public getTimerBurstPinCircleOverColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060a63
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -516,13 +514,13 @@
 .method public getTimerBurstSeekBarInfinityColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060a59
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -542,13 +540,13 @@
 .method public getTimerBurstTextColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060a4e
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -564,7 +562,7 @@
 .end method
 
 .method public getTopMenuOpenAnimation(Ljava/util/List;IIILjava/util/List;)V
-    .locals 15
+    .locals 17
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -664,17 +662,19 @@
 
     mul-long v13, v8, v11
 
-    int-to-long v1, v0
+    move-wide/from16 p0, v11
 
-    mul-long/2addr v11, v1
+    int-to-long v11, v0
 
-    sub-long/2addr v13, v11
+    mul-long v15, v11, p0
 
-    const-wide/16 v11, 0x208
+    sub-long/2addr v13, v15
 
-    sub-long/2addr v11, v13
+    const-wide/16 v15, 0x208
 
-    invoke-virtual {v7, v11, v12}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
+    sub-long v1, v15, v13
+
+    invoke-virtual {v7, v1, v2}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
 
     invoke-virtual {v7, v13, v14}, Landroid/animation/ObjectAnimator;->setStartDelay(J)V
 
@@ -682,43 +682,43 @@
 
     invoke-virtual {v3, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    sget-object v6, Landroid/view/View;->ALPHA:Landroid/util/Property;
+    sget-object v1, Landroid/view/View;->ALPHA:Landroid/util/Property;
 
-    const/4 v7, 0x2
+    const/4 v2, 0x2
 
-    new-array v11, v7, [F
+    new-array v6, v2, [F
 
-    fill-array-data v11, :array_0
+    fill-array-data v6, :array_0
 
-    invoke-static {v5, v6, v11}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
+    invoke-static {v5, v1, v6}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Landroid/util/Property;[F)Landroid/animation/ObjectAnimator;
 
-    move-result-object v5
+    move-result-object v1
 
-    new-instance v6, Lij/g;
+    new-instance v5, Lmj/g;
 
-    invoke-direct {v6}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v5}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {v5, v6}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-virtual {v1, v5}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    const-wide/16 v11, 0x190
+    const-wide/16 v5, 0x190
 
-    invoke-virtual {v5, v11, v12}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
+    invoke-virtual {v1, v5, v6}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
 
-    const-wide/16 v11, 0x32
+    const-wide/16 v5, 0x32
 
-    mul-long/2addr v8, v11
+    mul-long/2addr v8, v5
 
-    mul-long/2addr v1, v11
+    mul-long/2addr v11, v5
 
-    sub-long/2addr v8, v1
+    sub-long/2addr v8, v11
 
-    invoke-virtual {v5, v8, v9}, Landroid/animation/ObjectAnimator;->setStartDelay(J)V
+    invoke-virtual {v1, v8, v9}, Landroid/animation/ObjectAnimator;->setStartDelay(J)V
 
-    invoke-virtual {v5}, Landroid/animation/ObjectAnimator;->start()V
+    invoke-virtual {v1}, Landroid/animation/ObjectAnimator;->start()V
 
-    invoke-virtual {v3, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    move v1, v7
+    move v1, v2
 
     const/4 v2, 0x1
 
@@ -769,13 +769,13 @@
 .end method
 
 .method public scaleExtraSubMenu(Landroid/view/View;Landroid/view/View;Z)V
-    .locals 11
+    .locals 12
 
     const-wide/16 v0, 0x12c
 
     if-eqz p3, :cond_0
 
-    new-instance p0, Landroid/view/animation/ScaleAnimation;
+    new-instance v2, Landroid/view/animation/ScaleAnimation;
 
     const/4 v9, 0x1
 
@@ -793,56 +793,51 @@
 
     const/high16 v8, 0x3f000000    # 0.5f
 
-    move-object v2, p0
-
     invoke-direct/range {v2 .. v10}, Landroid/view/animation/ScaleAnimation;-><init>(FFFFIFIF)V
 
-    invoke-virtual {p0, v0, v1}, Landroid/view/animation/Animation;->setDuration(J)V
+    invoke-virtual {v2, v0, v1}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    new-instance p2, Lij/g;
+    new-instance p0, Lmj/g;
 
-    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {p0, p2}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
+    invoke-virtual {v2, p0}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
 
-    invoke-virtual {p1, p0}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
+    invoke-virtual {p1, v2}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    new-instance p0, Landroid/view/animation/ScaleAnimation;
+    new-instance v3, Landroid/view/animation/ScaleAnimation;
 
-    const/4 v9, 0x1
+    const/4 v10, 0x1
 
-    const/high16 v10, 0x3f800000    # 1.0f
+    const/high16 v11, 0x3f800000    # 1.0f
 
-    const v3, 0x3f8851ec    # 1.065f
+    const v4, 0x3f8851ec    # 1.065f
 
-    const/high16 v4, 0x3f800000    # 1.0f
+    const/high16 v5, 0x3f800000    # 1.0f
 
-    const v5, 0x3f8851ec    # 1.065f
+    const v6, 0x3f8851ec    # 1.065f
 
-    const/high16 v6, 0x3f800000    # 1.0f
+    const/high16 v7, 0x3f800000    # 1.0f
 
-    const/4 v7, 0x1
+    const/4 v8, 0x1
 
-    const/high16 v8, 0x3f000000    # 0.5f
+    const/high16 v9, 0x3f000000    # 0.5f
 
-    move-object v2, p0
+    invoke-direct/range {v3 .. v11}, Landroid/view/animation/ScaleAnimation;-><init>(FFFFIFIF)V
 
-    invoke-direct/range {v2 .. v10}, Landroid/view/animation/ScaleAnimation;-><init>(FFFFIFIF)V
+    invoke-virtual {v3, v0, v1}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    invoke-virtual {p0, v0, v1}, Landroid/view/animation/Animation;->setDuration(J)V
+    new-instance p0, Lmj/g;
 
-    new-instance p1, Lij/g;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {v3, p0}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
 
-    invoke-virtual {p0, p1}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
+    invoke-virtual {p2, v3}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
 
-    invoke-virtual {p2, p0}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
-
-    :goto_0
     return-void
 .end method
 

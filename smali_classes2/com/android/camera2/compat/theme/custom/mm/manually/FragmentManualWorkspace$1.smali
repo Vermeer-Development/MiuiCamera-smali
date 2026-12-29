@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, LX/h;->values()[LX/h;
+    invoke-static {}, LZ/h;->values()[LZ/h;
 
     move-result-object v0
 

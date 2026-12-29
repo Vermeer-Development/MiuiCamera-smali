@@ -705,7 +705,7 @@
 
     invoke-virtual {v0, v1, p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->transitionToState(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Landroidx/constraintlayout/helper/widget/Carousel;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
@@ -716,7 +716,6 @@
 
     invoke-virtual {v0, v1, p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->transitionToState(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -727,14 +726,14 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_6
 
     :cond_0
     iget-object v1, p0, Landroidx/constraintlayout/helper/widget/Carousel;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
 
     if-nez v1, :cond_1
 
-    return-void
+    goto/16 :goto_6
 
     :cond_1
     invoke-interface {v0}, Landroidx/constraintlayout/helper/widget/Carousel$Adapter;->count()I
@@ -743,7 +742,7 @@
 
     if-nez v0, :cond_2
 
-    return-void
+    goto/16 :goto_6
 
     :cond_2
     iget-object v0, p0, Landroidx/constraintlayout/helper/widget/Carousel;->mList:Ljava/util/ArrayList;
@@ -948,11 +947,11 @@
 
     iget-object v0, p0, Landroidx/constraintlayout/helper/widget/Carousel;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
 
-    new-instance v3, LA3/L0;
+    new-instance v3, LC/d0;
 
-    const/16 v4, 0x8
+    const/4 v4, 0x7
 
-    invoke-direct {v3, p0, v4}, LA3/L0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p0, v4}, LC/d0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v3}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -982,6 +981,7 @@
 
     if-eqz v0, :cond_11
 
+    :goto_6
     return-void
 
     :cond_11
@@ -1001,7 +1001,7 @@
 
     invoke-direct {p0, v2, v1}, Landroidx/constraintlayout/helper/widget/Carousel;->enableTransition(IZ)Z
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_12
     iget v2, p0, Landroidx/constraintlayout/helper/widget/Carousel;->backwardTransition:I
@@ -1014,7 +1014,7 @@
 
     invoke-virtual {v2, v4}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setTransition(I)V
 
-    :goto_6
+    :goto_7
     iget v2, p0, Landroidx/constraintlayout/helper/widget/Carousel;->mIndex:I
 
     sub-int/2addr v0, v3
@@ -1025,7 +1025,7 @@
 
     invoke-direct {p0, v0, v1}, Landroidx/constraintlayout/helper/widget/Carousel;->enableTransition(IZ)Z
 
-    goto :goto_7
+    return-void
 
     :cond_13
     iget v0, p0, Landroidx/constraintlayout/helper/widget/Carousel;->forwardTransition:I
@@ -1038,7 +1038,6 @@
 
     invoke-virtual {v0, p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setTransition(I)V
 
-    :goto_7
     return-void
 
     :cond_14
@@ -1511,7 +1510,7 @@
 
     invoke-virtual {p1, p2, p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->transitionToState(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Landroidx/constraintlayout/helper/widget/Carousel;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
@@ -1522,6 +1521,5 @@
 
     invoke-virtual {p1, p2, p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->transitionToState(II)V
 
-    :goto_0
     return-void
 .end method

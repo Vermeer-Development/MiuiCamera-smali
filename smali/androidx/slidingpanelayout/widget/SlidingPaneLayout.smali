@@ -487,12 +487,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -527,7 +526,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
@@ -540,7 +539,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -881,97 +879,95 @@
 .end method
 
 .method public canScroll(Landroid/view/View;ZIII)Z
-    .locals 12
+    .locals 11
+
+    instance-of v0, p1, Landroid/view/ViewGroup;
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_1
 
     move-object v0, p1
 
-    instance-of v1, v0, Landroid/view/ViewGroup;
-
-    const/4 v2, 0x1
-
-    if-eqz v1, :cond_1
-
-    move-object v1, v0
-
-    check-cast v1, Landroid/view/ViewGroup;
+    check-cast v0, Landroid/view/ViewGroup;
 
     invoke-virtual {p1}, Landroid/view/View;->getScrollX()I
 
-    move-result v3
+    move-result v2
 
     invoke-virtual {p1}, Landroid/view/View;->getScrollY()I
 
+    move-result v3
+
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
+
     move-result v4
 
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
+    sub-int/2addr v4, v1
+
+    :goto_0
+    if-ltz v4, :cond_1
+
+    invoke-virtual {v0, v4}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v6
+
+    add-int v5, p4, v2
+
+    invoke-virtual {v6}, Landroid/view/View;->getLeft()I
+
+    move-result v7
+
+    if-lt v5, v7, :cond_0
+
+    invoke-virtual {v6}, Landroid/view/View;->getRight()I
+
+    move-result v7
+
+    if-ge v5, v7, :cond_0
+
+    add-int v7, p5, v3
+
+    invoke-virtual {v6}, Landroid/view/View;->getTop()I
+
+    move-result v8
+
+    if-lt v7, v8, :cond_0
+
+    invoke-virtual {v6}, Landroid/view/View;->getBottom()I
+
+    move-result v8
+
+    if-ge v7, v8, :cond_0
+
+    invoke-virtual {v6}, Landroid/view/View;->getLeft()I
+
+    move-result v8
+
+    sub-int v9, v5, v8
+
+    invoke-virtual {v6}, Landroid/view/View;->getTop()I
 
     move-result v5
 
-    sub-int/2addr v5, v2
+    sub-int v10, v7, v5
 
-    :goto_0
-    if-ltz v5, :cond_1
+    const/4 v7, 0x1
 
-    invoke-virtual {v1, v5}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    move-object v5, p0
 
-    move-result-object v7
+    move v8, p3
 
-    add-int v6, p4, v3
-
-    invoke-virtual {v7}, Landroid/view/View;->getLeft()I
-
-    move-result v8
-
-    if-lt v6, v8, :cond_0
-
-    invoke-virtual {v7}, Landroid/view/View;->getRight()I
-
-    move-result v8
-
-    if-ge v6, v8, :cond_0
-
-    add-int v8, p5, v4
-
-    invoke-virtual {v7}, Landroid/view/View;->getTop()I
-
-    move-result v9
-
-    if-lt v8, v9, :cond_0
-
-    invoke-virtual {v7}, Landroid/view/View;->getBottom()I
-
-    move-result v9
-
-    if-ge v8, v9, :cond_0
-
-    invoke-virtual {v7}, Landroid/view/View;->getLeft()I
-
-    move-result v9
-
-    sub-int v10, v6, v9
-
-    invoke-virtual {v7}, Landroid/view/View;->getTop()I
-
-    move-result v6
-
-    sub-int v11, v8, v6
-
-    const/4 v8, 0x1
-
-    move-object v6, p0
-
-    move v9, p3
-
-    invoke-virtual/range {v6 .. v11}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->canScroll(Landroid/view/View;ZIII)Z
+    invoke-virtual/range {v5 .. v10}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->canScroll(Landroid/view/View;ZIII)Z
 
     move-result v6
 
     if-eqz v6, :cond_0
 
-    return v2
+    return v1
 
     :cond_0
-    add-int/lit8 v5, v5, -0x1
+    add-int/lit8 v4, v4, -0x1
 
     goto :goto_0
 
@@ -980,33 +976,28 @@
 
     invoke-virtual {p0}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->isLayoutRtlSupport()Z
 
-    move-result v1
+    move-result p0
 
-    if-eqz v1, :cond_2
-
-    move v1, p3
+    if-eqz p0, :cond_2
 
     goto :goto_1
 
     :cond_2
-    move v1, p3
-
-    neg-int v1, v1
+    neg-int p3, p3
 
     :goto_1
-    invoke-virtual {p1, v1}, Landroid/view/View;->canScrollHorizontally(I)Z
+    invoke-virtual {p1, p3}, Landroid/view/View;->canScrollHorizontally(I)Z
 
-    move-result v0
+    move-result p0
 
-    if-eqz v0, :cond_3
+    if-eqz p0, :cond_3
 
-    goto :goto_2
+    return v1
 
     :cond_3
-    const/4 v2, 0x0
+    const/4 p0, 0x0
 
-    :goto_2
-    return v2
+    return p0
 .end method
 
 .method public canSlide()Z
@@ -1034,12 +1025,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1491,7 +1481,7 @@
 
     invoke-direct {p0, p1}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;-><init>(Landroid/view/ViewGroup$MarginLayoutParams;)V
 
-    goto :goto_0
+    return-object p0
 
     .line 3
     :cond_0
@@ -1499,7 +1489,6 @@
 
     invoke-direct {p0, p1}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1595,7 +1584,9 @@
 
     if-lez p0, :cond_1
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v0
@@ -1612,13 +1603,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public isOpen()Z
@@ -1641,13 +1631,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1927,7 +1916,7 @@
     goto :goto_2
 
     :cond_6
-    move v2, v3
+    return v3
 
     :cond_7
     :goto_2
@@ -1959,7 +1948,7 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->isLayoutRtlSupport()Z
+    invoke-virtual {v0}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->isLayoutRtlSupport()Z
 
     move-result v1
 
@@ -1967,37 +1956,37 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
 
     move-result v3
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
     move-result v3
 
     :goto_0
     if-eqz v1, :cond_1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
     move-result v4
 
     goto :goto_1
 
     :cond_1
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
 
     move-result v4
 
     :goto_1
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v5
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v6
 
@@ -2043,11 +2032,9 @@
 
     if-ne v12, v13, :cond_4
 
-    move v7, v9
+    const/high16 p1, 0x3f800000    # 1.0f
 
-    const/high16 v9, 0x3f800000    # 1.0f
-
-    goto/16 :goto_9
+    goto/16 :goto_a
 
     :cond_4
     invoke-virtual {v11}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
@@ -2082,63 +2069,66 @@
 
     iput v14, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mSlideRange:I
 
+    const/high16 p1, 0x3f800000    # 1.0f
+
     if-eqz v1, :cond_5
 
-    iget v7, v12, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+    iget v8, v12, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
 
     goto :goto_4
 
     :cond_5
-    iget v7, v12, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+    iget v8, v12, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
     :goto_4
-    add-int v16, v9, v7
+    add-int v16, v9, v8
 
     add-int v16, v16, v14
 
     div-int/lit8 v17, v13, 0x2
 
-    add-int v8, v17, v16
+    add-int v7, v17, v16
 
-    if-le v8, v15, :cond_6
+    if-le v7, v15, :cond_6
 
-    const/4 v8, 0x1
+    const/4 v7, 0x1
 
     goto :goto_5
 
     :cond_6
-    const/4 v8, 0x0
+    const/4 v7, 0x0
 
     :goto_5
-    iput-boolean v8, v12, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->dimWhenOffset:Z
+    iput-boolean v7, v12, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->dimWhenOffset:Z
 
-    int-to-float v8, v14
+    int-to-float v7, v14
 
     iget v12, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mSlideOffset:F
 
-    mul-float/2addr v8, v12
+    mul-float/2addr v7, v12
 
-    float-to-int v8, v8
+    float-to-int v7, v7
 
-    add-int/2addr v7, v8
+    add-int/2addr v8, v7
 
-    add-int/2addr v7, v9
+    add-int/2addr v8, v9
 
-    int-to-float v8, v8
+    int-to-float v7, v7
 
     int-to-float v9, v14
 
-    div-float/2addr v8, v9
+    div-float/2addr v7, v9
 
-    iput v8, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mSlideOffset:F
+    iput v7, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mSlideOffset:F
 
-    const/4 v8, 0x0
+    :goto_6
+    const/4 v7, 0x0
 
-    const/high16 v9, 0x3f800000    # 1.0f
-
-    goto :goto_6
+    goto :goto_7
 
     :cond_7
+    const/high16 p1, 0x3f800000    # 1.0f
+
     iget-boolean v7, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mCanSlide:Z
 
     if-eqz v7, :cond_8
@@ -2149,9 +2139,7 @@
 
     iget v8, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mSlideOffset:F
 
-    const/high16 v9, 0x3f800000    # 1.0f
-
-    sub-float v8, v9, v8
+    sub-float v8, p1, v8
 
     int-to-float v7, v7
 
@@ -2159,98 +2147,94 @@
 
     float-to-int v7, v8
 
-    move v8, v7
-
-    move v7, v3
-
-    goto :goto_6
-
-    :cond_8
-    const/high16 v9, 0x3f800000    # 1.0f
-
-    move v7, v3
-
-    const/4 v8, 0x0
-
-    :goto_6
-    if-eqz v1, :cond_9
-
-    sub-int v12, v2, v7
-
-    add-int/2addr v12, v8
-
-    sub-int v8, v12, v13
+    move v8, v3
 
     goto :goto_7
 
-    :cond_9
-    sub-int v8, v7, v8
+    :cond_8
+    move v8, v3
 
-    add-int v12, v8, v13
+    goto :goto_6
 
     :goto_7
-    invoke-virtual {v11}, Landroid/view/View;->getMeasuredHeight()I
+    if-eqz v1, :cond_9
 
-    move-result v13
+    sub-int v9, v2, v8
 
-    add-int/2addr v13, v5
+    add-int/2addr v9, v7
 
-    invoke-virtual {v11, v8, v5, v12, v13}, Landroid/view/View;->layout(IIII)V
-
-    iget-object v8, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mFoldingFeature:Landroidx/window/layout/FoldingFeature;
-
-    if-eqz v8, :cond_a
-
-    invoke-interface {v8}, Landroidx/window/layout/FoldingFeature;->getOrientation()Landroidx/window/layout/FoldingFeature$Orientation;
-
-    move-result-object v8
-
-    sget-object v12, Landroidx/window/layout/FoldingFeature$Orientation;->VERTICAL:Landroidx/window/layout/FoldingFeature$Orientation;
-
-    if-ne v8, v12, :cond_a
-
-    iget-object v8, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mFoldingFeature:Landroidx/window/layout/FoldingFeature;
-
-    invoke-interface {v8}, Landroidx/window/layout/FoldingFeature;->isSeparating()Z
-
-    move-result v8
-
-    if-eqz v8, :cond_a
-
-    iget-object v8, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mFoldingFeature:Landroidx/window/layout/FoldingFeature;
-
-    invoke-interface {v8}, Landroidx/window/layout/DisplayFeature;->getBounds()Landroid/graphics/Rect;
-
-    move-result-object v8
-
-    invoke-virtual {v8}, Landroid/graphics/Rect;->width()I
-
-    move-result v8
+    sub-int v7, v9, v13
 
     goto :goto_8
 
-    :cond_a
-    const/4 v8, 0x0
+    :cond_9
+    sub-int v7, v8, v7
+
+    add-int v9, v7, v13
 
     :goto_8
-    invoke-virtual {v11}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v11}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v11
+    move-result v12
 
-    invoke-static {v8}, Ljava/lang/Math;->abs(I)I
+    add-int/2addr v12, v5
 
-    move-result v8
+    invoke-virtual {v11, v7, v5, v9, v12}, Landroid/view/View;->layout(IIII)V
 
-    add-int/2addr v8, v11
+    iget-object v7, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mFoldingFeature:Landroidx/window/layout/FoldingFeature;
 
-    add-int/2addr v8, v3
+    if-eqz v7, :cond_a
 
-    move v3, v8
+    invoke-interface {v7}, Landroidx/window/layout/FoldingFeature;->getOrientation()Landroidx/window/layout/FoldingFeature$Orientation;
+
+    move-result-object v7
+
+    sget-object v9, Landroidx/window/layout/FoldingFeature$Orientation;->VERTICAL:Landroidx/window/layout/FoldingFeature$Orientation;
+
+    if-ne v7, v9, :cond_a
+
+    iget-object v7, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mFoldingFeature:Landroidx/window/layout/FoldingFeature;
+
+    invoke-interface {v7}, Landroidx/window/layout/FoldingFeature;->isSeparating()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_a
+
+    iget-object v7, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mFoldingFeature:Landroidx/window/layout/FoldingFeature;
+
+    invoke-interface {v7}, Landroidx/window/layout/DisplayFeature;->getBounds()Landroid/graphics/Rect;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Landroid/graphics/Rect;->width()I
+
+    move-result v7
+
+    goto :goto_9
+
+    :cond_a
+    const/4 v7, 0x0
 
     :goto_9
-    add-int/lit8 v10, v10, 0x1
+    invoke-virtual {v11}, Landroid/view/View;->getWidth()I
 
-    move v9, v7
+    move-result v9
+
+    invoke-static {v7}, Ljava/lang/Math;->abs(I)I
+
+    move-result v7
+
+    add-int/2addr v7, v9
+
+    add-int/2addr v7, v3
+
+    move v3, v7
+
+    move v9, v8
+
+    :goto_a
+    add-int/lit8 v10, v10, 0x1
 
     goto/16 :goto_3
 
@@ -2285,7 +2269,7 @@
 .end method
 
 .method public onMeasure(II)V
-    .locals 20
+    .locals 19
 
     move-object/from16 v0, p0
 
@@ -2299,11 +2283,11 @@
 
     move-result v3
 
-    invoke-static/range {p2 .. p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
+    invoke-static {v1}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
     move-result v4
 
-    invoke-static/range {p2 .. p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
+    invoke-static {v1}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
     move-result v5
 
@@ -2325,13 +2309,13 @@
     goto :goto_1
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v9
 
     sub-int/2addr v5, v9
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
 
     move-result v9
 
@@ -2340,13 +2324,13 @@
     goto :goto_0
 
     :cond_1
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v9
 
     sub-int/2addr v5, v9
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
 
     move-result v9
 
@@ -2357,13 +2341,13 @@
     move v5, v8
 
     :goto_1
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
     move-result v10
 
     sub-int v10, v3, v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
 
     move-result v11
 
@@ -2373,7 +2357,7 @@
 
     move-result v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v11
 
@@ -2383,7 +2367,7 @@
 
     const-string v12, "SlidingPaneLayout"
 
-    const-string v13, "onMeasure: More than two child views are not supported."
+    const-string/jumbo v13, "onMeasure: More than two child views are not supported."
 
     invoke-static {v12, v13}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
@@ -2396,7 +2380,9 @@
 
     move v14, v13
 
-    move/from16 v16, v10
+    move v12, v10
+
+    const/16 p1, 0x0
 
     const/4 v15, 0x0
 
@@ -2411,177 +2397,177 @@
 
     invoke-virtual {v7}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v17
+    move-result-object v16
 
-    move-object/from16 v12, v17
+    move-object/from16 v8, v16
 
-    check-cast v12, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;
+    check-cast v8, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;
 
-    move/from16 v17, v3
+    move/from16 v16, v10
 
     invoke-virtual {v7}, Landroid/view/View;->getVisibility()I
 
-    move-result v3
+    move-result v10
 
-    if-ne v3, v6, :cond_3
+    if-ne v10, v6, :cond_3
 
-    iput-boolean v8, v12, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->dimWhenOffset:Z
+    const/4 v6, 0x0
+
+    iput-boolean v6, v8, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->dimWhenOffset:Z
+
+    :goto_3
+    move/from16 v17, v13
 
     goto/16 :goto_8
 
     :cond_3
-    iget v3, v12, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->weight:F
+    iget v6, v8, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->weight:F
+
+    cmpl-float v10, v6, p1
+
+    if-lez v10, :cond_4
+
+    add-float/2addr v15, v6
+
+    iget v6, v8, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
+
+    if-nez v6, :cond_4
+
+    goto :goto_3
+
+    :cond_4
+    iget v6, v8, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+
+    iget v10, v8, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+
+    add-int/2addr v6, v10
+
+    sub-int v10, v16, v6
 
     const/4 v6, 0x0
 
-    cmpl-float v18, v3, v6
+    invoke-static {v10, v6}, Ljava/lang/Math;->max(II)I
 
-    if-lez v18, :cond_4
+    move-result v10
 
-    add-float/2addr v15, v3
+    iget v6, v8, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
 
-    iget v3, v12, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
+    move/from16 v17, v13
 
-    if-nez v3, :cond_4
+    const/4 v13, -0x2
 
-    goto/16 :goto_8
-
-    :cond_4
-    iget v3, v12, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    iget v6, v12, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    add-int/2addr v3, v6
-
-    sub-int v3, v10, v3
-
-    invoke-static {v3, v8}, Ljava/lang/Math;->max(II)I
-
-    move-result v3
-
-    iget v6, v12, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
-
-    const/4 v8, -0x2
-
-    if-ne v6, v8, :cond_6
+    if-ne v6, v13, :cond_6
 
     if-nez v2, :cond_5
 
     move v6, v2
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_5
     const/high16 v6, -0x80000000
 
-    :goto_3
-    invoke-static {v3, v6}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v3
-
-    goto :goto_4
-
-    :cond_6
-    const/4 v8, -0x1
-
-    if-ne v6, v8, :cond_7
-
-    invoke-static {v3, v2}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v3
-
-    goto :goto_4
-
-    :cond_7
-    const/high16 v3, 0x40000000    # 2.0f
-
-    invoke-static {v6, v3}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v6
-
-    move v3, v6
-
     :goto_4
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-static {v10, v6}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
     move-result v6
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
-
-    move-result v8
-
-    add-int/2addr v8, v6
-
-    iget v6, v12, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
-
-    invoke-static {v1, v8, v6}, Landroid/view/ViewGroup;->getChildMeasureSpec(III)I
-
-    move-result v6
-
-    invoke-virtual {v7, v3, v6}, Landroid/view/View;->measure(II)V
-
-    invoke-virtual {v7}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v3
-
-    invoke-virtual {v7}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v6
-
-    if-le v6, v5, :cond_8
-
-    const/high16 v8, -0x80000000
-
-    if-ne v4, v8, :cond_9
-
-    invoke-static {v6, v9}, Ljava/lang/Math;->min(II)I
-
-    move-result v5
-
-    :cond_8
-    :goto_5
-    move/from16 v8, v16
-
-    goto :goto_6
-
-    :cond_9
-    if-nez v4, :cond_8
-
-    move v5, v6
 
     goto :goto_5
 
-    :goto_6
-    sub-int v16, v8, v3
+    :cond_6
+    const/4 v13, -0x1
 
-    if-nez v13, :cond_a
+    if-ne v6, v13, :cond_7
+
+    invoke-static {v10, v2}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v6
+
+    goto :goto_5
+
+    :cond_7
+    const/high16 v10, 0x40000000    # 2.0f
+
+    invoke-static {v6, v10}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v6
+
+    :goto_5
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
+
+    move-result v10
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
+
+    move-result v13
+
+    add-int/2addr v13, v10
+
+    iget v10, v8, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+
+    invoke-static {v1, v13, v10}, Landroid/view/ViewGroup;->getChildMeasureSpec(III)I
+
+    move-result v10
+
+    invoke-virtual {v7, v6, v10}, Landroid/view/View;->measure(II)V
+
+    invoke-virtual {v7}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v6
+
+    invoke-virtual {v7}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v10
+
+    if-le v10, v5, :cond_9
+
+    const/high16 v13, -0x80000000
+
+    if-ne v4, v13, :cond_8
+
+    invoke-static {v10, v9}, Ljava/lang/Math;->min(II)I
+
+    move-result v5
+
+    goto :goto_6
+
+    :cond_8
+    if-nez v4, :cond_9
+
+    move v5, v10
+
+    :cond_9
+    :goto_6
+    sub-int/2addr v12, v6
+
+    if-nez v17, :cond_a
 
     goto :goto_8
 
     :cond_a
-    if-gez v16, :cond_b
+    if-gez v12, :cond_b
 
-    const/4 v3, 0x1
+    const/4 v6, 0x1
 
     goto :goto_7
 
     :cond_b
-    const/4 v3, 0x0
+    const/4 v6, 0x0
 
     :goto_7
-    iput-boolean v3, v12, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->slideable:Z
+    iput-boolean v6, v8, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->slideable:Z
 
-    or-int/2addr v14, v3
+    or-int/2addr v14, v6
 
-    if-eqz v3, :cond_c
+    if-eqz v6, :cond_c
 
     iput-object v7, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mSlideableView:Landroid/view/View;
 
     :cond_c
     :goto_8
-    add-int/lit8 v13, v13, 0x1
+    add-int/lit8 v13, v17, 0x1
 
-    move/from16 v3, v17
+    move/from16 v10, v16
 
     const/high16 v7, 0x40000000    # 2.0f
 
@@ -2590,17 +2576,13 @@
     goto/16 :goto_2
 
     :cond_d
-    move/from16 v17, v3
-
-    move/from16 v8, v16
+    move/from16 v16, v10
 
     if-nez v14, :cond_e
 
-    const/4 v2, 0x0
+    cmpl-float v2, v15, p1
 
-    cmpl-float v3, v15, v2
-
-    if-lez v3, :cond_15
+    if-lez v2, :cond_15
 
     :cond_e
     const/4 v2, 0x0
@@ -2610,168 +2592,157 @@
 
     invoke-virtual {v0, v2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v3
-
-    invoke-virtual {v3}, Landroid/view/View;->getVisibility()I
-
-    move-result v7
-
-    if-ne v7, v6, :cond_f
-
-    const/16 v16, 0x0
-
-    goto/16 :goto_d
-
-    :cond_f
-    invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
     move-result-object v7
 
-    check-cast v7, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;
+    invoke-virtual {v7}, Landroid/view/View;->getVisibility()I
 
-    iget v12, v7, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
+    move-result v8
 
-    if-nez v12, :cond_10
+    if-ne v8, v6, :cond_f
 
-    iget v12, v7, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->weight:F
+    goto/16 :goto_c
 
-    const/4 v13, 0x0
+    :cond_f
+    invoke-virtual {v7}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    cmpl-float v12, v12, v13
+    move-result-object v8
 
-    if-lez v12, :cond_10
+    check-cast v8, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;
 
-    const/4 v12, 0x0
+    iget v10, v8, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
+
+    if-nez v10, :cond_10
+
+    iget v10, v8, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->weight:F
+
+    cmpl-float v10, v10, p1
+
+    if-lez v10, :cond_10
+
+    const/4 v10, 0x0
 
     goto :goto_a
 
     :cond_10
-    invoke-virtual {v3}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual {v7}, Landroid/view/View;->getMeasuredWidth()I
 
-    move-result v12
+    move-result v10
 
     :goto_a
     if-eqz v14, :cond_11
 
-    iget v13, v7, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+    iget v13, v8, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
-    iget v7, v7, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+    iget v8, v8, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
 
-    add-int/2addr v13, v7
+    add-int/2addr v13, v8
 
-    sub-int v7, v10, v13
+    sub-int v8, v16, v13
 
     const/high16 v13, 0x40000000    # 2.0f
 
-    invoke-static {v7, v13}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-static {v8, v13}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    move-result v16
+    move-result v17
 
-    move/from16 v6, v16
+    move/from16 v6, v17
 
     const/4 v13, 0x0
-
-    const/16 v16, 0x0
 
     goto :goto_b
 
     :cond_11
-    iget v13, v7, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->weight:F
+    iget v13, v8, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->weight:F
 
-    const/16 v16, 0x0
-
-    cmpl-float v13, v13, v16
+    cmpl-float v13, v13, p1
 
     if-lez v13, :cond_12
 
     const/4 v13, 0x0
 
-    invoke-static {v13, v8}, Ljava/lang/Math;->max(II)I
+    invoke-static {v13, v12}, Ljava/lang/Math;->max(II)I
 
     move-result v6
 
-    iget v7, v7, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->weight:F
+    iget v8, v8, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->weight:F
 
     int-to-float v6, v6
 
-    mul-float/2addr v7, v6
+    mul-float/2addr v8, v6
 
-    div-float/2addr v7, v15
+    div-float/2addr v8, v15
 
-    float-to-int v6, v7
+    float-to-int v6, v8
 
-    add-int v7, v12, v6
+    add-int v8, v10, v6
 
     const/high16 v6, 0x40000000    # 2.0f
 
-    invoke-static {v7, v6}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-static {v8, v6}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    move-result v18
+    move-result v17
 
-    move/from16 v6, v18
+    move/from16 v6, v17
 
     goto :goto_b
 
     :cond_12
     const/4 v13, 0x0
 
-    move v7, v12
+    move v8, v10
 
     move v6, v13
 
     :goto_b
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
+
+    move-result v17
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
 
     move-result v18
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    add-int v13, v18, v17
 
-    move-result v19
-
-    add-int v13, v19, v18
-
-    invoke-static {v3, v1, v13}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->measureChildHeight(Landroid/view/View;II)I
+    invoke-static {v7, v1, v13}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->measureChildHeight(Landroid/view/View;II)I
 
     move-result v13
 
-    if-eq v12, v7, :cond_14
+    if-eq v10, v8, :cond_14
 
-    invoke-virtual {v3, v6, v13}, Landroid/view/View;->measure(II)V
+    invoke-virtual {v7, v6, v13}, Landroid/view/View;->measure(II)V
 
-    invoke-virtual {v3}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v7}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v3
+    move-result v6
 
-    if-le v3, v5, :cond_14
+    if-le v6, v5, :cond_14
 
-    const/high16 v6, -0x80000000
+    const/high16 v13, -0x80000000
 
-    if-ne v4, v6, :cond_13
+    if-ne v4, v13, :cond_13
 
-    invoke-static {v3, v9}, Ljava/lang/Math;->min(II)I
+    invoke-static {v6, v9}, Ljava/lang/Math;->min(II)I
 
-    move-result v3
+    move-result v5
 
-    :goto_c
-    move v5, v3
-
-    goto :goto_d
+    goto :goto_c
 
     :cond_13
     if-nez v4, :cond_14
 
-    goto :goto_c
+    move v5, v6
 
     :cond_14
-    :goto_d
+    :goto_c
     add-int/lit8 v2, v2, 0x1
 
     const/16 v6, 0x8
 
-    goto/16 :goto_9
+    goto :goto_9
 
     :cond_15
-    invoke-direct/range {p0 .. p0}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->splitViewPositions()Ljava/util/ArrayList;
+    invoke-direct {v0}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->splitViewPositions()Ljava/util/ArrayList;
 
     move-result-object v1
 
@@ -2781,7 +2752,7 @@
 
     const/4 v8, 0x0
 
-    :goto_e
+    :goto_d
     if-ge v8, v11, :cond_1a
 
     invoke-virtual {v0, v8}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
@@ -2790,48 +2761,48 @@
 
     invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
 
-    move-result v3
+    move-result v4
 
-    const/16 v4, 0x8
+    const/16 v6, 0x8
 
-    if-ne v3, v4, :cond_16
+    if-ne v4, v6, :cond_16
 
     const/high16 v12, 0x40000000    # 2.0f
 
     const/high16 v13, -0x80000000
 
-    goto :goto_10
+    goto :goto_f
 
     :cond_16
     invoke-virtual {v1, v8}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v4
 
-    check-cast v3, Landroid/graphics/Rect;
+    check-cast v4, Landroid/graphics/Rect;
 
     invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v6
+    move-result-object v7
 
-    check-cast v6, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;
+    check-cast v7, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;
 
-    iget v7, v6, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+    iget v9, v7, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
-    iget v9, v6, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+    iget v10, v7, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
 
-    add-int/2addr v7, v9
+    add-int/2addr v9, v10
 
     invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v9
+    move-result v10
 
-    const/high16 v12, 0x40000000    # 2.0f
+    const/high16 v13, 0x40000000    # 2.0f
 
-    invoke-static {v9, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-static {v10, v13}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    move-result v9
+    move-result v10
 
-    invoke-virtual {v3}, Landroid/graphics/Rect;->width()I
+    invoke-virtual {v4}, Landroid/graphics/Rect;->width()I
 
     move-result v12
 
@@ -2841,7 +2812,7 @@
 
     move-result v12
 
-    invoke-virtual {v2, v12, v9}, Landroid/view/View;->measure(II)V
+    invoke-virtual {v2, v12, v10}, Landroid/view/View;->measure(II)V
 
     invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidthAndState()I
 
@@ -2861,7 +2832,7 @@
 
     if-eqz v12, :cond_18
 
-    invoke-virtual {v3}, Landroid/graphics/Rect;->width()I
+    invoke-virtual {v4}, Landroid/graphics/Rect;->width()I
 
     move-result v12
 
@@ -2874,69 +2845,67 @@
     :cond_17
     const/high16 v12, 0x40000000    # 2.0f
 
-    goto :goto_f
+    goto :goto_e
 
     :cond_18
-    invoke-virtual {v3}, Landroid/graphics/Rect;->width()I
+    invoke-virtual {v4}, Landroid/graphics/Rect;->width()I
 
-    move-result v3
+    move-result v4
 
     const/high16 v12, 0x40000000    # 2.0f
 
-    invoke-static {v3, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-static {v4, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    move-result v3
+    move-result v4
 
-    invoke-virtual {v2, v3, v9}, Landroid/view/View;->measure(II)V
+    invoke-virtual {v2, v4, v10}, Landroid/view/View;->measure(II)V
 
-    goto :goto_10
+    goto :goto_f
 
-    :goto_f
-    sub-int v3, v10, v7
+    :goto_e
+    sub-int v4, v16, v9
 
-    invoke-static {v3, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-static {v4, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    move-result v3
+    move-result v4
 
-    invoke-virtual {v2, v3, v9}, Landroid/view/View;->measure(II)V
+    invoke-virtual {v2, v4, v10}, Landroid/view/View;->measure(II)V
 
     if-nez v8, :cond_19
 
-    :goto_10
-    const/4 v3, 0x1
+    :goto_f
+    const/4 v15, 0x1
 
-    goto :goto_11
+    goto :goto_10
 
     :cond_19
-    const/4 v3, 0x1
+    const/4 v15, 0x1
 
-    iput-boolean v3, v6, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->slideable:Z
+    iput-boolean v15, v7, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$LayoutParams;->slideable:Z
 
     iput-object v2, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mSlideableView:Landroid/view/View;
 
-    move v14, v3
+    move v14, v15
 
-    :goto_11
+    :goto_10
     add-int/lit8 v8, v8, 0x1
 
-    goto :goto_e
+    goto :goto_d
 
     :cond_1a
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v1
 
     add-int/2addr v1, v5
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
 
     move-result v2
 
     add-int/2addr v2, v1
 
-    move/from16 v1, v17
-
-    invoke-virtual {v0, v1, v2}, Landroid/view/View;->setMeasuredDimension(II)V
+    invoke-virtual {v0, v3, v2}, Landroid/view/View;->setMeasuredDimension(II)V
 
     iput-boolean v14, v0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mCanSlide:Z
 
@@ -3171,7 +3140,7 @@
 
     const/4 v1, 0x1
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     if-eq v0, v1, :cond_1
 
@@ -3184,7 +3153,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_2
 
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
 
@@ -3220,7 +3189,7 @@
 
     cmpg-float v2, v3, v2
 
-    if-gez v2, :cond_3
+    if-gez v2, :cond_2
 
     iget-object v2, p0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mDragHelper:Landroidx/customview/widget/ViewDragHelper;
 
@@ -3234,15 +3203,17 @@
 
     move-result p1
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     const/4 p1, 0x0
 
     invoke-direct {p0, p1}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->closePane(I)Z
 
-    goto :goto_0
-
     :cond_2
+    :goto_0
+    return v1
+
+    :cond_3
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
 
     move-result v0
@@ -3255,8 +3226,6 @@
 
     iput p1, p0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mInitialMotionY:F
 
-    :cond_3
-    :goto_0
     return v1
 .end method
 
@@ -3759,25 +3728,25 @@
 
     if-eqz v0, :cond_2
 
-    invoke-static/range {p1 .. p1}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->viewIsOpaque(Landroid/view/View;)Z
+    invoke-static {v0}, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->viewIsOpaque(Landroid/view/View;)Z
 
     move-result v7
 
     if-eqz v7, :cond_2
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getLeft()I
 
     move-result v7
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getRight()I
 
     move-result v8
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getTop()I
 
     move-result v9
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getBottom()I
+    invoke-virtual {v0}, Landroid/view/View;->getBottom()I
 
     move-result v10
 
@@ -3810,7 +3779,7 @@
 
     if-ne v14, v0, :cond_3
 
-    goto :goto_8
+    goto :goto_9
 
     :cond_3
     invoke-virtual {v14}, Landroid/view/View;->getVisibility()I
@@ -3823,7 +3792,7 @@
 
     move/from16 v16, v1
 
-    goto :goto_7
+    goto :goto_8
 
     :cond_4
     if-eqz v1, :cond_5
@@ -3852,18 +3821,21 @@
 
     move-result v15
 
-    move/from16 v16, v1
-
     if-eqz v1, :cond_6
 
     move v0, v2
 
-    goto :goto_5
+    :goto_5
+    move/from16 v16, v1
+
+    goto :goto_6
 
     :cond_6
     move v0, v3
 
-    :goto_5
+    goto :goto_5
+
+    :goto_6
     invoke-virtual {v14}, Landroid/view/View;->getRight()I
 
     move-result v1
@@ -3890,15 +3862,15 @@
 
     const/4 v0, 0x4
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_7
     const/4 v0, 0x0
 
-    :goto_6
+    :goto_7
     invoke-virtual {v14, v0}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_7
+    :goto_8
     add-int/lit8 v12, v12, 0x1
 
     move-object/from16 v0, p1
@@ -3908,6 +3880,6 @@
     goto :goto_3
 
     :cond_8
-    :goto_8
+    :goto_9
     return-void
 .end method

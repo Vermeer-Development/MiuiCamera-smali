@@ -475,12 +475,11 @@
 
     if-eq p0, p1, :cond_e
 
-    goto :goto_1
+    return v0
 
     :cond_e
-    move v0, v1
+    return v1
 
-    :goto_1
     :pswitch_1
     return v0
 
@@ -532,12 +531,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -669,7 +667,9 @@
 
     invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_4
     :goto_1
@@ -1158,7 +1158,9 @@
     :cond_7
     if-nez v0, :cond_8
 
-    const-string v0, "audio/mp4a-latm"
+    const-string p0, "audio/mp4a-latm"
+
+    return-object p0
 
     :cond_8
     return-object v0
@@ -2078,7 +2080,7 @@
 
     move-result v1
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_2
 
     const-string v1, "audio/webm"
 
@@ -2086,7 +2088,7 @@
 
     move-result v1
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_2
 
     const-string v1, "application/webm"
 
@@ -2094,7 +2096,7 @@
 
     move-result v1
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_2
 
     const-string/jumbo v1, "video/x-matroska"
 
@@ -2102,7 +2104,7 @@
 
     move-result v1
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_2
 
     const-string v1, "audio/x-matroska"
 
@@ -2110,7 +2112,7 @@
 
     move-result v1
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_2
 
     const-string v1, "application/x-matroska"
 
@@ -2118,13 +2120,18 @@
 
     move-result p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    const/4 v0, 0x1
+    return v0
 
     :cond_2
-    return v0
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
 .end method
 
 .method public static isText(Ljava/lang/String;)Z
@@ -2239,13 +2246,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 

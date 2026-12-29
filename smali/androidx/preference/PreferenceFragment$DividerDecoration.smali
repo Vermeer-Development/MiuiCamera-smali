@@ -106,10 +106,10 @@
 
     if-eqz p0, :cond_0
 
-    move v2, v1
+    return v1
 
     :cond_0
-    move p0, v2
+    return v2
 
     :cond_1
     return p0
@@ -172,7 +172,7 @@
 
     if-nez p3, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-virtual {p2}, Landroid/view/ViewGroup;->getChildCount()I
@@ -230,6 +230,7 @@
     goto :goto_0
 
     :cond_2
+    :goto_1
     return-void
 .end method
 

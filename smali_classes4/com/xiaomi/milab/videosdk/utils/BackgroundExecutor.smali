@@ -272,7 +272,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -296,14 +296,13 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     invoke-interface {p1, p0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 

@@ -42,7 +42,7 @@
         "writer",
         "",
         "args",
-        "Lkf/A;",
+        "Lnf/x;",
         "onDump",
         "(Ljava/lang/String;Ljava/io/FileDescriptor;Ljava/io/PrintWriter;[Ljava/lang/String;)V",
         "Landroidx/fragment/app/Fragment;",
@@ -346,7 +346,7 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "permissions"
+    const-string/jumbo p0, "permissions"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -368,7 +368,7 @@
 .method public onShouldShowRequestPermissionRationale(Ljava/lang/String;)Z
     .locals 0
 
-    const-string p0, "permission"
+    const-string/jumbo p0, "permission"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -439,31 +439,21 @@
 
     const-string v0, "fragment"
 
-    move-object v1, p1
-
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "intent"
+    const-string p1, "intent"
 
-    move-object v2, p2
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const/4 p1, -0x1
 
-    const/4 v0, -0x1
+    const-string v0, "Starting intent sender with a requestCode requires a FragmentActivity host"
 
-    const-string v1, "Starting intent sender with a requestCode requires a FragmentActivity host"
+    if-ne p3, p1, :cond_1
 
-    move v3, p3
+    iget-object v1, p0, Landroidx/fragment/app/FragmentHostCallback;->activity:Landroid/app/Activity;
 
-    if-ne v3, v0, :cond_1
-
-    move-object v0, p0
-
-    iget-object v0, v0, Landroidx/fragment/app/FragmentHostCallback;->activity:Landroid/app/Activity;
-
-    if-eqz v0, :cond_0
-
-    move-object v1, v0
+    if-eqz v1, :cond_0
 
     move-object v2, p2
 
@@ -484,18 +474,18 @@
     return-void
 
     :cond_0
-    new-instance v0, Ljava/lang/IllegalStateException;
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 
     :cond_1
-    new-instance v0, Ljava/lang/IllegalStateException;
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 .end method
 
 .method public onSupportInvalidateOptionsMenu()V

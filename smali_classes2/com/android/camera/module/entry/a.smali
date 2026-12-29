@@ -3,20 +3,20 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lc1/m;
+.implements Le1/k;
 
 
 # virtual methods
-.method public abstract getModeItem()Lo2/a;
+.method public abstract getModeItem()Lq2/a;
 .end method
 
-.method public abstract getModeUI()Lc1/n;
+.method public abstract getModeUI()Le1/l;
 .end method
 
-.method public abstract getModule()Lcom/android/camera/module/M;
+.method public abstract getModule()Lcom/android/camera/module/H;
 .end method
 
-.method public getModuleDevice()Lc1/o;
+.method public getModuleDevice()Le1/m;
     .locals 0
 
     const/4 p0, 0x0

@@ -126,7 +126,7 @@
 
     invoke-static/range {v0 .. v5}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
 
-    invoke-static {p1}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
+    invoke-static {v0}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
 
     const/16 p0, 0xbe2
 

@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtCompatible;
 .end annotation
 
@@ -177,9 +174,6 @@
 
 .method public static max(Ljava/lang/Comparable;Ljava/lang/Comparable;)Ljava/lang/Comparable;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T::",
@@ -195,13 +189,10 @@
 
     if-ltz v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    move-object p0, p1
-
-    :goto_0
-    return-object p0
+    return-object p1
 .end method
 
 .method public static max(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Comparator;)Ljava/lang/Object;
@@ -214,9 +205,6 @@
         .annotation runtime Lcom/google/common/collect/ParametricNullness;
         .end annotation
     .end param
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation runtime Lcom/google/common/collect/ParametricNullness;
     .end annotation
 
@@ -237,20 +225,14 @@
 
     if-ltz p2, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    move-object p0, p1
-
-    :goto_0
-    return-object p0
+    return-object p1
 .end method
 
 .method public static min(Ljava/lang/Comparable;Ljava/lang/Comparable;)Ljava/lang/Comparable;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T::",
@@ -266,13 +248,10 @@
 
     if-gtz v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    move-object p0, p1
-
-    :goto_0
-    return-object p0
+    return-object p1
 .end method
 
 .method public static min(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/Comparator;)Ljava/lang/Object;
@@ -285,9 +264,6 @@
         .annotation runtime Lcom/google/common/collect/ParametricNullness;
         .end annotation
     .end param
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation runtime Lcom/google/common/collect/ParametricNullness;
     .end annotation
 
@@ -308,11 +284,8 @@
 
     if-gtz p2, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    move-object p0, p1
-
-    :goto_0
-    return-object p0
+    return-object p1
 .end method

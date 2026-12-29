@@ -60,11 +60,10 @@
 
     iput v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdh;->zzb:I
 
-    goto :goto_0
+    return p1
 
     :cond_0
     iput v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdh;->zzc:I
 
-    :goto_0
     return p1
 .end method

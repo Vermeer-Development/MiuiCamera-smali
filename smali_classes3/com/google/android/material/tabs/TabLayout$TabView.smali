@@ -354,9 +354,9 @@
 
     move-result-object p0
 
-    move-object v1, p0
+    check-cast p0, Landroid/widget/FrameLayout;
 
-    check-cast v1, Landroid/widget/FrameLayout;
+    return-object p0
 
     :cond_1
     return-object v1
@@ -409,12 +409,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -536,7 +535,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-eqz p1, :cond_1
@@ -556,6 +555,7 @@
     iput-object p1, p0, Lcom/google/android/material/tabs/TabLayout$TabView;->badgeAnchorView:Landroid/view/View;
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -568,7 +568,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/4 v0, 0x1
@@ -588,6 +588,7 @@
     iput-object v0, p0, Lcom/google/android/material/tabs/TabLayout$TabView;->badgeAnchorView:Landroid/view/View;
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -609,7 +610,7 @@
 
     invoke-direct {p0}, Lcom/google/android/material/tabs/TabLayout$TabView;->tryRemoveBadgeFromAnchor()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object v0, p0, Lcom/google/android/material/tabs/TabLayout$TabView;->iconView:Landroid/widget/ImageView;
@@ -638,12 +639,12 @@
 
     invoke-direct {p0, v0}, Lcom/google/android/material/tabs/TabLayout$TabView;->tryAttachBadgeToAnchor(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-direct {p0, v1}, Lcom/google/android/material/tabs/TabLayout$TabView;->tryUpdateBadgeDrawableBounds(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object v0, p0, Lcom/google/android/material/tabs/TabLayout$TabView;->textView:Landroid/widget/TextView;
@@ -674,17 +675,16 @@
 
     invoke-direct {p0, v0}, Lcom/google/android/material/tabs/TabLayout$TabView;->tryAttachBadgeToAnchor(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     invoke-direct {p0, v1}, Lcom/google/android/material/tabs/TabLayout$TabView;->tryUpdateBadgeDrawableBounds(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     invoke-direct {p0}, Lcom/google/android/material/tabs/TabLayout$TabView;->tryRemoveBadgeFromAnchor()V
 
-    :goto_0
     return-void
 .end method
 
@@ -1439,7 +1439,7 @@
 
     iget-object v0, p0, Lcom/google/android/material/tabs/TabLayout$TabView;->textView:Landroid/widget/TextView;
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_7
 
     iget-object v0, p0, Lcom/google/android/material/tabs/TabLayout$TabView;->this$0:Lcom/google/android/material/tabs/TabLayout;
 
@@ -1502,9 +1502,9 @@
 
     if-nez v2, :cond_4
 
-    if-ltz v5, :cond_6
+    if-ltz v5, :cond_7
 
-    if-eq v1, v5, :cond_6
+    if-eq v1, v5, :cond_7
 
     :cond_4
     iget-object v5, p0, Lcom/google/android/material/tabs/TabLayout$TabView;->this$0:Lcom/google/android/material/tabs/TabLayout;
@@ -1513,11 +1513,11 @@
 
     const/4 v6, 0x0
 
-    if-ne v5, v3, :cond_5
+    if-ne v5, v3, :cond_6
 
-    if-lez v2, :cond_5
+    if-lez v2, :cond_6
 
-    if-ne v4, v3, :cond_5
+    if-ne v4, v3, :cond_6
 
     iget-object v2, p0, Lcom/google/android/material/tabs/TabLayout$TabView;->textView:Landroid/widget/TextView;
 
@@ -1525,7 +1525,7 @@
 
     move-result-object v2
 
-    if-eqz v2, :cond_6
+    if-eqz v2, :cond_5
 
     invoke-direct {p0, v2, v6, v0}, Lcom/google/android/material/tabs/TabLayout$TabView;->approximateLineWidth(Landroid/text/Layout;IF)F
 
@@ -1551,11 +1551,12 @@
 
     cmpl-float v2, v2, v3
 
-    if-lez v2, :cond_5
-
-    goto :goto_1
+    if-lez v2, :cond_6
 
     :cond_5
+    return-void
+
+    :cond_6
     iget-object v2, p0, Lcom/google/android/material/tabs/TabLayout$TabView;->textView:Landroid/widget/TextView;
 
     invoke-virtual {v2, v6, v0}, Landroid/widget/TextView;->setTextSize(IF)V
@@ -1566,8 +1567,7 @@
 
     invoke-super {p0, p1, p2}, Landroid/widget/LinearLayout;->onMeasure(II)V
 
-    :cond_6
-    :goto_1
+    :cond_7
     return-void
 .end method
 
@@ -1723,7 +1723,7 @@
 
     invoke-direct {p0, v0, v2, v1}, Lcom/google/android/material/tabs/TabLayout$TabView;->updateTextAndIcon(Landroid/widget/TextView;Landroid/widget/ImageView;Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -1733,7 +1733,6 @@
 
     invoke-direct {p0, v0, v1, v2}, Lcom/google/android/material/tabs/TabLayout$TabView;->updateTextAndIcon(Landroid/widget/TextView;Landroid/widget/ImageView;Z)V
 
-    :goto_1
     return-void
 .end method
 

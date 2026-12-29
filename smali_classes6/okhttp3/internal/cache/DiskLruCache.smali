@@ -38,7 +38,7 @@
         "taskRunner",
         "<init>",
         "(Lokhttp3/internal/io/FileSystem;Ljava/io/File;IIJLokhttp3/internal/concurrent/TaskRunner;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "initialize",
         "()V",
         "rebuildJournal$okhttp",
@@ -162,7 +162,7 @@
 
 .field public static final JOURNAL_FILE_TEMP:Ljava/lang/String;
 
-.field public static final LEGAL_KEY_PATTERN:LQg/f;
+.field public static final LEGAL_KEY_PATTERN:LTg/f;
 
 .field public static final MAGIC:Ljava/lang/String;
 
@@ -262,13 +262,13 @@
 
     sput-wide v0, Lokhttp3/internal/cache/DiskLruCache;->ANY_SEQUENCE_NUMBER:J
 
-    new-instance v0, LQg/f;
+    new-instance v0, LTg/f;
 
     const-string v1, "[a-z0-9_-]{1,120}"
 
-    invoke-direct {v0, v1}, LQg/f;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, LTg/f;-><init>(Ljava/lang/String;)V
 
-    sput-object v0, Lokhttp3/internal/cache/DiskLruCache;->LEGAL_KEY_PATTERN:LQg/f;
+    sput-object v0, Lokhttp3/internal/cache/DiskLruCache;->LEGAL_KEY_PATTERN:LTg/f;
 
     const-string v0, "CLEAN"
 
@@ -300,7 +300,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "taskRunner"
+    const-string v0, "taskRunner"
 
     invoke-static {p7, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -385,7 +385,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string/jumbo p1, "valueCount <= 0"
+    const-string p1, "valueCount <= 0"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -544,12 +544,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -575,7 +574,7 @@
 
     invoke-direct {v2, p0}, Lokhttp3/internal/cache/DiskLruCache$newJournalWriter$faultHidingSink$1;-><init>(Lokhttp3/internal/cache/DiskLruCache;)V
 
-    invoke-direct {v1, v0, v2}, Lokhttp3/internal/cache/FaultHidingSink;-><init>(Lokio/Sink;Lzf/l;)V
+    invoke-direct {v1, v0, v2}, Lokhttp3/internal/cache/FaultHidingSink;-><init>(Lokio/Sink;LCf/l;)V
 
     invoke-static {v1}, Lokio/Okio;->buffer(Lokio/Sink;)Lokio/BufferedSink;
 
@@ -720,7 +719,7 @@
 
     const-string v0, ", "
 
-    const-string/jumbo v1, "unexpected journal header: ["
+    const-string v1, "unexpected journal header: ["
 
     iget-object v2, p0, Lokhttp3/internal/cache/DiskLruCache;->fileSystem:Lokhttp3/internal/io/FileSystem;
 
@@ -859,13 +858,13 @@
     iput-object v0, p0, Lokhttp3/internal/cache/DiskLruCache;->journalWriter:Lokio/BufferedSink;
 
     :goto_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     const/4 p0, 0x0
 
-    invoke-static {v2, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v2, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     return-void
 
@@ -914,7 +913,7 @@
     :catchall_1
     move-exception v0
 
-    invoke-static {v2, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v2, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
 .end method
@@ -935,11 +934,11 @@
 
     const/4 v3, 0x6
 
-    invoke-static {p1, v1, v2, v2, v3}, LQg/p;->O(Ljava/lang/CharSequence;CIZI)I
+    invoke-static {p1, v1, v2, v3}, LTg/p;->D(Ljava/lang/CharSequence;CII)I
 
     move-result v3
 
-    const-string/jumbo v4, "unexpected journal line: "
+    const-string v4, "unexpected journal line: "
 
     const/4 v5, -0x1
 
@@ -949,11 +948,11 @@
 
     const/4 v7, 0x4
 
-    invoke-static {p1, v1, v6, v2, v7}, LQg/p;->O(Ljava/lang/CharSequence;CIZI)I
+    invoke-static {p1, v1, v6, v7}, LTg/p;->D(Ljava/lang/CharSequence;CII)I
 
     move-result v7
 
-    const-string/jumbo v8, "this as java.lang.String).substring(startIndex)"
+    const-string v8, "this as java.lang.String).substring(startIndex)"
 
     if-ne v7, v5, :cond_0
 
@@ -971,7 +970,7 @@
 
     if-ne v3, v10, :cond_1
 
-    invoke-static {p1, v9, v2}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, v9, v2}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v9
 
@@ -988,7 +987,7 @@
 
     move-result-object v6
 
-    const-string/jumbo v9, "this as java.lang.String\u2026ing(startIndex, endIndex)"
+    const-string v9, "this as java.lang.String\u2026ing(startIndex, endIndex)"
 
     invoke-static {v6, v9}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1022,7 +1021,7 @@
 
     if-ne v3, v10, :cond_3
 
-    invoke-static {p1, v6, v2}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, v6, v2}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v6
 
@@ -1040,7 +1039,7 @@
 
     aput-char v1, p1, v2
 
-    invoke-static {p0, p1}, LQg/p;->Z(Ljava/lang/CharSequence;[C)Ljava/util/List;
+    invoke-static {p0, p1}, LTg/p;->O(Ljava/lang/CharSequence;[C)Ljava/util/List;
 
     move-result-object p0
 
@@ -1052,7 +1051,7 @@
 
     invoke-virtual {v9, p0}, Lokhttp3/internal/cache/DiskLruCache$Entry;->setLengths$okhttp(Ljava/util/List;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     if-ne v7, v5, :cond_4
@@ -1065,7 +1064,7 @@
 
     if-ne v3, v1, :cond_4
 
-    invoke-static {p1, v0, v2}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, v0, v2}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -1077,7 +1076,7 @@
 
     invoke-virtual {v9, p1}, Lokhttp3/internal/cache/DiskLruCache$Entry;->setCurrentEditor$okhttp(Lokhttp3/internal/cache/DiskLruCache$Editor;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     if-ne v7, v5, :cond_5
@@ -1090,13 +1089,12 @@
 
     if-ne v3, v0, :cond_5
 
-    invoke-static {p1, p0, v2}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, p0, v2}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result p0
 
     if-eqz p0, :cond_5
 
-    :goto_0
     return-void
 
     :cond_5
@@ -1169,9 +1167,9 @@
 .method private final validateKey(Ljava/lang/String;)V
     .locals 1
 
-    sget-object p0, Lokhttp3/internal/cache/DiskLruCache;->LEGAL_KEY_PATTERN:LQg/f;
+    sget-object p0, Lokhttp3/internal/cache/DiskLruCache;->LEGAL_KEY_PATTERN:LTg/f;
 
-    invoke-virtual {p0, p1}, LQg/f;->a(Ljava/lang/String;)Z
+    invoke-virtual {p0, p1}, LTg/f;->a(Ljava/lang/String;)Z
 
     move-result p0
 
@@ -1184,7 +1182,7 @@
 
     const/16 v0, 0x22
 
-    invoke-static {v0, p0, p1}, LA/P;->b(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, p1}, LC/H;->f(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1416,7 +1414,9 @@
     return-void
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto/16 :goto_5
 
@@ -1805,7 +1805,9 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_3
 
@@ -2222,7 +2224,9 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_1
 
@@ -2732,14 +2736,14 @@
     goto :goto_1
 
     :cond_2
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     const/4 v1, 0x0
 
     :try_start_2
-    invoke-static {v0, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, v1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     iget-object v0, p0, Lokhttp3/internal/cache/DiskLruCache;->fileSystem:Lokhttp3/internal/io/FileSystem;
 
@@ -2810,7 +2814,7 @@
     move-exception v2
 
     :try_start_4
-    invoke-static {v0, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, v1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v2
 
@@ -3129,7 +3133,9 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_1
 

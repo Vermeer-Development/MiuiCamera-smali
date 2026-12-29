@@ -1,5 +1,5 @@
 .class public final Lcom/xiaomi/continuity/netbus/NetBusManager$a;
-.super Lyc/k;
+.super LAc/B;
 .source "SourceFile"
 
 
@@ -15,11 +15,11 @@
 
 
 # instance fields
-.field public final a:Lyc/h;
+.field public final a:LAc/y;
 
 
 # direct methods
-.method public constructor <init>(Lyc/h;)V
+.method public constructor <init>(LAc/y;)V
     .locals 1
 
     invoke-direct {p0}, Landroid/os/Binder;-><init>()V
@@ -28,7 +28,7 @@
 
     invoke-virtual {p0, p0, v0}, Landroid/os/Binder;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
 
-    iput-object p1, p0, Lcom/xiaomi/continuity/netbus/NetBusManager$a;->a:Lyc/h;
+    iput-object p1, p0, Lcom/xiaomi/continuity/netbus/NetBusManager$a;->a:LAc/y;
 
     return-void
 .end method

@@ -17,7 +17,7 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 6
 
-    sget v0, LT8/a;->cardViewStyle:I
+    sget v0, LV8/a;->cardViewStyle:I
 
     invoke-direct {p0, p1, p2, v0}, Landroidx/cardview/widget/CardView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
@@ -33,7 +33,7 @@
 
     iput-object v1, p0, Lcom/miui/support/cardview/CardView;->d:Landroid/graphics/Path;
 
-    sget-object v1, LT8/b;->CardView:[I
+    sget-object v1, LV8/b;->CardView:[I
 
     const/4 v2, 0x0
 
@@ -41,7 +41,7 @@
 
     move-result-object p2
 
-    sget v0, LT8/b;->CardView_outlineStyle:I
+    sget v0, LV8/b;->CardView_outlineStyle:I
 
     const/4 v1, -0x1
 
@@ -51,13 +51,13 @@
 
     if-eq v0, v1, :cond_1
 
-    sget-object v1, LT8/b;->OutlineProvider:[I
+    sget-object v1, LV8/b;->OutlineProvider:[I
 
     invoke-virtual {p1, v0, v1}, Landroid/content/Context;->obtainStyledAttributes(I[I)Landroid/content/res/TypedArray;
 
     move-result-object v1
 
-    sget v3, LT8/b;->OutlineProvider_android_name:I
+    sget v3, LV8/b;->OutlineProvider_android_name:I
 
     invoke-virtual {v1, v3}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
@@ -128,14 +128,16 @@
     throw p1
 
     :catch_1
-    const/4 p1, 0x0
-
     :try_start_2
+    new-array p1, v2, [Ljava/lang/Class;
+
     invoke-virtual {v3, p1}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-virtual {v0, p1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v0, v2, [Ljava/lang/Object;
+
+    invoke-virtual {p1, v0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -171,7 +173,7 @@
     invoke-virtual {v1}, Landroid/content/res/TypedArray;->recycle()V
 
     :cond_1
-    sget p1, LT8/b;->CardView_miuix_useSmooth:I
+    sget p1, LV8/b;->CardView_miuix_useSmooth:I
 
     const/4 v0, 0x1
 
@@ -179,13 +181,13 @@
 
     move-result p1
 
-    invoke-static {}, LZh/a;->k()Z
+    invoke-static {}, Ldi/a;->k()Z
 
     move-result v1
 
     if-nez v1, :cond_3
 
-    invoke-static {}, LZh/a;->i()Z
+    invoke-static {}, Ldi/a;->i()Z
 
     move-result v1
 
@@ -200,7 +202,7 @@
 
     :cond_3
     :goto_1
-    sget p1, LT8/b;->CardView_miuix_strokeWidth:I
+    sget p1, LV8/b;->CardView_miuix_strokeWidth:I
 
     invoke-virtual {p2, p1, v2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
@@ -208,7 +210,7 @@
 
     invoke-virtual {p0, p1}, Lcom/miui/support/cardview/CardView;->setStrokeWidth(I)V
 
-    sget p1, LT8/b;->CardView_miuix_strokeColor:I
+    sget p1, LV8/b;->CardView_miuix_strokeColor:I
 
     invoke-virtual {p2, p1, v2}, Landroid/content/res/TypedArray;->getColor(II)I
 
@@ -266,11 +268,11 @@
 
     move-result-object p1
 
-    invoke-static {v0, p0, v1, v2, p1}, LQi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
+    invoke-static {v0, p0, v1, v2, p1}, LUi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -295,7 +297,6 @@
 
     invoke-static {p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method
 

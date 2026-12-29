@@ -22,7 +22,7 @@
         "T",
         "",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "onChanged",
         "(Ljava/lang/Object;)V",
         "lifecycle-livedata-core_release"

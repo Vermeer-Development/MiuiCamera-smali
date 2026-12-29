@@ -48,10 +48,8 @@
         }
     .end annotation
 
-    .line 2
     invoke-direct {p0}, Lcom/google/common/collect/ForwardingMapEntry;-><init>()V
 
-    .line 3
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
@@ -63,13 +61,14 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Ljava/util/Map$Entry;Lcom/google/common/reflect/MutableTypeToInstanceMap$1;)V
-    .locals 0
+.method public static synthetic a(Ljava/util/Map$Entry;)Lcom/google/common/reflect/MutableTypeToInstanceMap$UnmodifiableEntry;
+    .locals 1
 
-    .line 1
-    invoke-direct {p0, p1}, Lcom/google/common/reflect/MutableTypeToInstanceMap$UnmodifiableEntry;-><init>(Ljava/util/Map$Entry;)V
+    new-instance v0, Lcom/google/common/reflect/MutableTypeToInstanceMap$UnmodifiableEntry;
 
-    return-void
+    invoke-direct {v0, p0}, Lcom/google/common/reflect/MutableTypeToInstanceMap$UnmodifiableEntry;-><init>(Ljava/util/Map$Entry;)V
+
+    return-object v0
 .end method
 
 .method public static synthetic access$000(Ljava/util/Iterator;)Ljava/util/Iterator;
@@ -101,9 +100,9 @@
     .end annotation
 
     .line 2
-    new-instance v0, Lcom/google/common/reflect/MutableTypeToInstanceMap$UnmodifiableEntry$2;
+    new-instance v0, Lcom/google/common/reflect/b;
 
-    invoke-direct {v0}, Lcom/google/common/reflect/MutableTypeToInstanceMap$UnmodifiableEntry$2;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     invoke-static {p0, v0}, Lcom/google/common/collect/Iterators;->transform(Ljava/util/Iterator;Lcom/google/common/base/Function;)Ljava/util/Iterator;
 
@@ -169,6 +168,13 @@
 
 .method public setValue(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
+    .param p1    # Ljava/lang/Object;
+        .annotation runtime Lcom/google/common/reflect/ParametricNullness;
+        .end annotation
+    .end param
+    .annotation runtime Lcom/google/common/reflect/ParametricNullness;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TV;)TV;"

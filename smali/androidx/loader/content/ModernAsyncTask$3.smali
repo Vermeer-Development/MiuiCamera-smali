@@ -52,12 +52,12 @@
 
     invoke-virtual {v2, v1}, Landroidx/loader/content/ModernAsyncTask;->postResultIfNotInvoked(Ljava/lang/Object;)V
     :try_end_0
-    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_2
     .catch Ljava/util/concurrent/ExecutionException; {:try_start_0 .. :try_end_0} :catch_0
-    .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_1
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_3
+    return-void
 
     :catchall_0
     move-exception p0
@@ -69,11 +69,6 @@
 
     goto :goto_1
 
-    :catch_1
-    move-exception p0
-
-    goto :goto_2
-
     :goto_0
     new-instance v1, Ljava/lang/RuntimeException;
 
@@ -81,14 +76,14 @@
 
     throw v1
 
-    :catch_2
+    :catch_1
     iget-object p0, p0, Landroidx/loader/content/ModernAsyncTask$3;->this$0:Landroidx/loader/content/ModernAsyncTask;
 
     const/4 v0, 0x0
 
     invoke-virtual {p0, v0}, Landroidx/loader/content/ModernAsyncTask;->postResultIfNotInvoked(Ljava/lang/Object;)V
 
-    goto :goto_3
+    goto :goto_2
 
     :goto_1
     new-instance v1, Ljava/lang/RuntimeException;
@@ -101,11 +96,13 @@
 
     throw v1
 
-    :goto_2
+    :catch_2
+    move-exception p0
+
     const-string v0, "AsyncTask"
 
     invoke-static {v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_3
+    :goto_2
     return-void
 .end method

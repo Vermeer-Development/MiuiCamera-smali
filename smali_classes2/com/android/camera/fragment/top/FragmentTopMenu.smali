@@ -5,8 +5,8 @@
 # interfaces
 .implements Landroid/view/View$OnClickListener;
 .implements Landroid/view/View$OnLongClickListener;
-.implements LV3/m1;
-.implements LV3/Y;
+.implements LX3/m1;
+.implements LX3/Y;
 .implements Lcom/android/camera/ui/SlideSwitchButton$b;
 .implements Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpandAdapterMM$ExpandListener;
 .implements Landroid/view/View$OnTouchListener;
@@ -27,9 +27,9 @@
 
 .field public E0:I
 
-.field public F0:I
+.field public F0:F
 
-.field public G0:F
+.field public G0:Landroid/widget/TextView;
 
 .field public H:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
 
@@ -39,49 +39,45 @@
 
 .field public J0:Landroid/widget/TextView;
 
-.field public K0:Landroid/widget/TextView;
+.field public K0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
 .field public L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
 .field public M:Landroid/widget/FrameLayout;
 
-.field public M0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+.field public M0:Landroid/view/View;
 
 .field public N0:Landroid/view/View;
 
-.field public O0:Landroid/view/View;
+.field public O0:Landroid/view/GestureDetector;
 
-.field public P0:Landroid/view/GestureDetector;
+.field public P0:Z
 
 .field public Q:Landroid/view/ViewGroup;
 
-.field public Q0:Z
+.field public Q0:Lcom/android/camera/fragment/top/MenuItemDecoration;
 
-.field public R0:Lcom/android/camera/fragment/top/MenuItemDecoration;
+.field public R0:Z
 
-.field public S0:Z
+.field public S0:Lcom/android/camera/fragment/top/MenuGridSnapHelper;
 
-.field public T0:Lcom/android/camera/fragment/top/MenuGridSnapHelper;
+.field public T0:I
 
 .field public U0:I
 
 .field public V0:I
 
-.field public W0:I
+.field public W0:LZ/h;
 
-.field public X0:LX/h;
+.field public X0:Landroid/view/View;
 
 .field public Y:Lcom/android/camera/ui/BlurBackgroundView;
 
-.field public Y0:Landroid/view/View;
+.field public final Y0:Lcom/android/camera/fragment/top/FragmentTopMenu$d;
 
 .field public Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-.field public final Z0:Lcom/android/camera/fragment/top/FragmentTopMenu$d;
-
-.field public a:Z
-
-.field public final a1:Landroidx/activity/result/ActivityResultLauncher;
+.field public final Z0:Landroidx/activity/result/ActivityResultLauncher;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Landroidx/activity/result/ActivityResultLauncher<",
@@ -91,11 +87,15 @@
     .end annotation
 .end field
 
+.field public a:Z
+
+.field public final a1:Lcom/android/camera/fragment/top/FragmentTopMenu$c;
+
 .field public b:Z
 
-.field public final b1:Lcom/android/camera/fragment/top/FragmentTopMenu$c;
-
 .field public c:Landroidx/recyclerview/widget/RecyclerView;
+
+.field public c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
 .field public d:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -109,7 +109,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -119,27 +119,27 @@
 
 .field public g:I
 
-.field public g0:Lcom/android/camera/fragment/top/ExtraAdapter;
+.field public g0:Landroid/animation/ValueAnimator;
 
-.field public h:Lcom/android/camera/fragment/top/a0;
+.field public h:Lcom/android/camera/fragment/top/W;
 
-.field public h0:Landroid/animation/ValueAnimator;
+.field public h0:Landroid/widget/LinearLayout;
 
 .field public i:Z
 
-.field public i0:Landroid/widget/LinearLayout;
+.field public i0:Landroid/widget/ImageView;
 
 .field public j:Z
 
-.field public j0:Landroid/widget/ImageView;
+.field public j0:Landroid/widget/TextView;
 
 .field public k:Z
 
-.field public k0:Landroid/widget/TextView;
+.field public k0:Lcom/android/camera/fragment/top/X;
 
 .field public l:Z
 
-.field public l0:Lcom/android/camera/fragment/top/b0;
+.field public l0:Z
 
 .field public m:Landroid/widget/LinearLayout;
 
@@ -155,7 +155,7 @@
 
 .field public p:Landroid/widget/ImageView;
 
-.field public p0:Z
+.field public p0:Landroidx/recyclerview/widget/RecyclerView;
 
 .field public q:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -167,25 +167,25 @@
 
 .field public s:Landroid/widget/TextView;
 
-.field public s0:Landroidx/recyclerview/widget/RecyclerView;
+.field public s0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
 
 .field public t:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
-.field public t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
+.field public t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;
 
 .field public u:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
-.field public u0:Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;
+.field public u0:Landroid/widget/LinearLayout;
 
-.field public v0:Landroid/widget/LinearLayout;
+.field public v0:Landroid/widget/ImageView;
 
 .field public w:Landroid/view/View;
 
-.field public w0:Landroid/widget/ImageView;
+.field public w0:Landroid/widget/TextView;
 
 .field public x:Landroid/view/View;
 
-.field public x0:Landroid/widget/TextView;
+.field public x0:I
 
 .field public y:Lcom/android/camera/fragment/top/ExtraAdapter;
 
@@ -196,7 +196,7 @@
 
 # direct methods
 .method public constructor <init>()V
-    .locals 2
+    .locals 1
 
     invoke-direct {p0}, Lcom/android/camera/fragment/BaseFragment;-><init>()V
 
@@ -206,52 +206,50 @@
 
     const/high16 v0, 0x3f800000    # 1.0f
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:F
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:F
 
     const/16 v0, 0xb0
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->T0:I
 
     new-instance v0, Lcom/android/camera/fragment/top/FragmentTopMenu$d;
 
     invoke-direct {v0, p0}, Lcom/android/camera/fragment/top/FragmentTopMenu$d;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z0:Lcom/android/camera/fragment/top/FragmentTopMenu$d;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y0:Lcom/android/camera/fragment/top/FragmentTopMenu$d;
 
-    new-instance v0, LA/j2;
+    new-instance v0, LAc/k;
 
-    const/4 v1, 0x3
+    invoke-direct {v0, p0}, LAc/k;-><init>(Ljava/lang/Object;)V
 
-    invoke-direct {v0, p0, v1}, LA/j2;-><init>(Ljava/lang/Object;I)V
-
-    invoke-static {p0, v0}, Ljc/b;->a(Landroidx/fragment/app/Fragment;Landroidx/activity/result/ActivityResultCallback;)Landroidx/activity/result/ActivityResultLauncher;
+    invoke-static {p0, v0}, Llc/b;->a(Landroidx/fragment/app/Fragment;Landroidx/activity/result/ActivityResultCallback;)Landroidx/activity/result/ActivityResultLauncher;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->a1:Landroidx/activity/result/ActivityResultLauncher;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z0:Landroidx/activity/result/ActivityResultLauncher;
 
     new-instance v0, Lcom/android/camera/fragment/top/FragmentTopMenu$c;
 
     invoke-direct {v0, p0}, Lcom/android/camera/fragment/top/FragmentTopMenu$c;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->b1:Lcom/android/camera/fragment/top/FragmentTopMenu$c;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->a1:Lcom/android/camera/fragment/top/FragmentTopMenu$c;
 
     return-void
 .end method
 
-.method public static synthetic Ce(Lcom/android/camera/fragment/top/FragmentTopMenu;Lr2/f$c;)Lr2/g;
+.method public static synthetic Ge(Lcom/android/camera/fragment/top/FragmentTopMenu;Lt2/e$c;)Lt2/f;
     .locals 0
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-interface {p1, p0}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {p1, p0}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic Fe(Lcom/android/camera/fragment/top/FragmentTopMenu;Lb0/C;)Ljava/lang/Boolean;
+.method public static synthetic Je(Lcom/android/camera/fragment/top/FragmentTopMenu;Ld0/B;)Ljava/lang/Boolean;
     .locals 0
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -273,16 +271,16 @@
     return-object p0
 .end method
 
-.method public static synthetic Pd(Lcom/android/camera/fragment/top/FragmentTopMenu;Lb0/x;)Ljava/lang/Boolean;
+.method public static synthetic Rd(Lcom/android/camera/fragment/top/FragmentTopMenu;Ld0/w;)Ljava/lang/Boolean;
     .locals 0
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {p1, p0}, Lb0/x;->getKey(I)Ljava/lang/String;
+    invoke-virtual {p1, p0}, Ld0/w;->getKey(I)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-virtual {p1, p0}, Lb0/x;->C(Ljava/lang/String;)Z
+    invoke-virtual {p1, p0}, Ld0/w;->C(Ljava/lang/String;)Z
 
     move-result p0
 
@@ -293,16 +291,76 @@
     return-object p0
 .end method
 
-.method public static Ug()Z
+.method public static Yi()V
+    .locals 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-static {}, Lcom/android/camera/data/data/w;->c()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, "s/"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {}, Lcom/android/camera/data/data/w;->d()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {}, Lcom/android/camera/data/data/z;->f0()Z
+
+    move-result v1
+
+    invoke-static {v1}, LH2/a;->j(Z)Ljava/lang/String;
+
+    move-result-object v1
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ","
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    const-string v2, "attr_timer_burst"
+
+    invoke-static {v2, v1, v0}, LI4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public static fh()Z
     .locals 1
 
-    invoke-static {}, Ls0/b;->T()Z
+    invoke-static {}, Lu0/b;->T()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, Ls0/b;->X()Z
+    invoke-static {}, Lu0/b;->X()Z
 
     move-result v0
 
@@ -313,17 +371,16 @@
     :cond_0
     const/4 v0, 0x0
 
-    goto :goto_1
+    return v0
 
     :cond_1
     :goto_0
     const/4 v0, 0x1
 
-    :goto_1
     return v0
 .end method
 
-.method public static synthetic Wc(Lcom/android/camera/fragment/top/FragmentTopMenu;Landroid/widget/FrameLayout$LayoutParams;IILandroid/animation/ValueAnimator;)V
+.method public static synthetic id(Lcom/android/camera/fragment/top/FragmentTopMenu;Landroid/widget/FrameLayout$LayoutParams;IILandroid/animation/ValueAnimator;)V
     .locals 2
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -344,17 +401,17 @@
 
     if-ne v0, v1, :cond_1
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     iput v0, p1, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
     if-le p2, p3, :cond_0
 
-    iget p3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget p3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     int-to-float v0, p3
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     sub-int/2addr v1, p3
 
@@ -373,11 +430,11 @@
     goto :goto_0
 
     :cond_0
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     int-to-float v0, p2
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v1, p2
 
@@ -410,7 +467,7 @@
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    iget p3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget p3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     sub-int/2addr p3, p2
 
@@ -424,72 +481,12 @@
     return-void
 .end method
 
-.method public static Xi()V
-    .locals 3
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-static {}, Lcom/android/camera/data/data/w;->c()I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v1, "s/"
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-static {}, Lcom/android/camera/data/data/w;->d()I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {}, Lcom/android/camera/data/data/A;->f0()Z
-
-    move-result v1
-
-    invoke-static {v1}, LK3/a;->g(Z)Ljava/lang/String;
-
-    move-result-object v1
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, ","
-
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    const-string v2, "attr_timer_burst"
-
-    invoke-static {v2, v1, v0}, LG4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public static fe(Lcom/android/camera/fragment/top/FragmentTopMenu;Lf0/I;Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;I)V
+.method public static je(Lcom/android/camera/fragment/top/FragmentTopMenu;Lh0/L;Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;I)V
     .locals 3
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {p1, p3}, Lf0/I;->j(I)Lcom/android/camera/data/data/d;
+    invoke-virtual {p1, p3}, Lh0/L;->j(I)Lcom/android/camera/data/data/d;
 
     move-result-object v1
 
@@ -505,7 +502,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p1, p3}, Lf0/I;->j(I)Lcom/android/camera/data/data/d;
+    invoke-virtual {p1, p3}, Lh0/L;->j(I)Lcom/android/camera/data/data/d;
 
     move-result-object p3
 
@@ -523,13 +520,13 @@
 
     check-cast p3, Lcom/android/camera/Camera;
 
-    invoke-virtual {p3}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {p3}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object p3
 
-    iget-object p3, p3, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object p3, p3, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
-    invoke-interface {p3}, Lcom/android/camera/module/M;->getUserEventMgr()Ls3/i;
+    invoke-interface {p3}, Lcom/android/camera/module/H;->getUserEventMgr()Lu3/j;
 
     move-result-object p3
 
@@ -539,11 +536,11 @@
 
     move-result-object v0
 
-    invoke-interface {p3, v0}, Ls3/i;->updatePreferenceInWorkThread([I)V
+    invoke-interface {p3, v0}, Lu3/j;->updatePreferenceInWorkThread([I)V
 
-    sget-object p3, LA/t2;->f:LA/t2;
+    sget-object p3, LC/a2;->f:LC/a2;
 
-    iget-boolean p3, p3, LA/t2;->d:Z
+    iget-boolean p3, p3, LC/a2;->d:Z
 
     if-eqz p3, :cond_1
 
@@ -555,11 +552,11 @@
 
     if-eqz p3, :cond_1
 
-    invoke-virtual {p1}, Lf0/I;->h()I
+    invoke-virtual {p1}, Lh0/L;->h()I
 
     move-result v0
 
-    invoke-virtual {p1, v0}, Lf0/I;->j(I)Lcom/android/camera/data/data/d;
+    invoke-virtual {p1, v0}, Lh0/L;->j(I)Lcom/android/camera/data/data/d;
 
     move-result-object p1
 
@@ -610,11 +607,11 @@
 
     invoke-virtual {p3, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    new-instance p1, LDb/f;
+    new-instance p1, LCb/x;
 
-    const/4 v0, 0x2
+    const/4 v0, 0x6
 
-    invoke-direct {p1, v0, p0, p3}, LDb/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p1, v0, p0, p3}, LCb/x;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const-wide/16 v0, 0x1f4
 
@@ -624,12 +621,12 @@
     return-void
 .end method
 
-.method public static me(Lcom/android/camera/fragment/top/FragmentTopMenu;Lf0/G;Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;I)V
+.method public static qe(Lcom/android/camera/fragment/top/FragmentTopMenu;Lh0/J;Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;I)V
     .locals 3
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {p1, p3}, Lf0/G;->j(I)Lcom/android/camera/data/data/d;
+    invoke-virtual {p1, p3}, Lh0/J;->j(I)Lcom/android/camera/data/data/d;
 
     move-result-object v1
 
@@ -645,7 +642,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p1, p3}, Lf0/G;->j(I)Lcom/android/camera/data/data/d;
+    invoke-virtual {p1, p3}, Lh0/J;->j(I)Lcom/android/camera/data/data/d;
 
     move-result-object v2
 
@@ -657,9 +654,9 @@
 
     invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_1
 
@@ -671,7 +668,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p1, p3}, Lf0/G;->j(I)Lcom/android/camera/data/data/d;
+    invoke-virtual {p1, p3}, Lh0/J;->j(I)Lcom/android/camera/data/data/d;
 
     move-result-object v1
 
@@ -693,7 +690,7 @@
 
     move-result-object p1
 
-    const p3, 0x7f14017f
+    const p3, 0x7f140183
 
     invoke-virtual {p1, p3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -704,7 +701,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p1, p3}, Lf0/G;->j(I)Lcom/android/camera/data/data/d;
+    invoke-virtual {p1, p3}, Lh0/J;->j(I)Lcom/android/camera/data/data/d;
 
     move-result-object p1
 
@@ -739,11 +736,11 @@
     invoke-virtual {v0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
     :goto_0
-    new-instance p1, LA/z;
+    new-instance p1, LM2/g;
 
-    const/16 p3, 0xb
+    const/4 p3, 0x6
 
-    invoke-direct {p1, p3, p0, v0}, LA/z;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p1, p3, p0, v0}, LM2/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const-wide/16 v0, 0x1f4
 
@@ -753,7 +750,7 @@
     return-void
 .end method
 
-.method public static synthetic oe(Lcom/android/camera/fragment/top/FragmentTopMenu;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicBoolean;ILandroid/animation/ValueAnimator;)V
+.method public static synthetic se(Lcom/android/camera/fragment/top/FragmentTopMenu;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicBoolean;ILandroid/animation/ValueAnimator;)V
     .locals 4
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -770,9 +767,9 @@
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "showFirstMenuAnimation: "
+    const-string v1, "showFirstMenuAnimation: "
 
-    invoke-static {p4, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p4}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -838,12 +835,12 @@
     move v2, v3
 
     :cond_2
-    iput-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->S0:Z
+    iput-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->R0:Z
 
     return-void
 .end method
 
-.method public static re(Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/Camera;)V
+.method public static ve(Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/Camera;)V
     .locals 3
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -854,21 +851,21 @@
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Z
+    iput-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LX3/g;
+    const-class v1, LZ3/g;
 
-    invoke-virtual {v0, v1}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {v0, v1}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
 
     move-result-object v0
 
-    check-cast v0, LX3/g;
+    check-cast v0, LZ3/g;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, LX3/g;->aa()V
+    invoke-interface {v0}, LZ3/g;->Y9()V
 
     :cond_0
     new-instance v0, Landroid/content/Intent;
@@ -913,7 +910,7 @@
     return-void
 .end method
 
-.method public static synthetic vd(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
+.method public static synthetic yd(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
     .locals 2
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -924,7 +921,7 @@
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Z
+    iput-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C:Lmiuix/appcompat/app/AlertDialog;
 
@@ -942,6 +939,51 @@
 
 
 # virtual methods
+.method public final Ae()V
+    .locals 3
+    .annotation build Landroidx/annotation/MainThread;
+    .end annotation
+
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "supportTimerBurst"
+        type = 0x0
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Th()V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    if-eqz v0, :cond_0
+
+    invoke-static {}, Lb0/a;->g()Lf0/j;
+
+    move-result-object v0
+
+    const-class v1, Lf0/d;
+
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lf0/d;
+
+    iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    const-string v2, "OFF"
+
+    invoke-virtual {v0, v1, v2}, Lf0/d;->setComponentValue(ILjava/lang/String;)V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->th()V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    :cond_0
+    return-void
+.end method
+
 .method public final B0(I)V
     .locals 0
 
@@ -950,40 +992,40 @@
     return-void
 .end method
 
-.method public final Cf()I
+.method public final Df()I
     .locals 7
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/s0;
+    const-class v1, Lh0/y0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/s0;
+    check-cast v0, Lh0/y0;
 
-    iget-object v1, v0, Lf0/s0;->b:Lf0/t0;
+    iget-object v1, v0, Lh0/y0;->b:Lh0/z0;
 
-    invoke-virtual {v1}, Lf0/t0;->e()Landroid/graphics/Rect;
+    invoke-virtual {v1}, Lh0/z0;->d()Landroid/graphics/Rect;
 
     move-result-object v1
 
     iget v1, v1, Landroid/graphics/Rect;->top:I
 
-    invoke-virtual {v0}, Lf0/s0;->b()I
+    invoke-virtual {v0}, Lh0/y0;->b()I
 
     move-result v0
 
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
     invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->P0:Z
 
     if-eqz v0, :cond_0
 
@@ -1021,7 +1063,7 @@
 
     move-result v1
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v2
 
@@ -1031,7 +1073,7 @@
 
     const/16 v0, 0xd
 
-    invoke-static {v0}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -1042,13 +1084,13 @@
     goto/16 :goto_5
 
     :cond_1
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
     move-result v2
 
     if-nez v2, :cond_9
 
-    invoke-static {}, Ls0/b;->V()Z
+    invoke-static {}, Lu0/b;->V()Z
 
     move-result v2
 
@@ -1063,11 +1105,11 @@
 
     if-ne v2, v4, :cond_3
 
-    sget-boolean v2, Ls0/e;->n:Z
+    sget-boolean v2, Lu0/d;->n:Z
 
     if-nez v2, :cond_3
 
-    sget v0, Ls0/e;->f:I
+    sget v0, Lu0/d;->f:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -1085,24 +1127,24 @@
     goto/16 :goto_5
 
     :cond_3
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v2
 
     if-eqz v2, :cond_4
 
-    sget v0, Ls0/e;->f:I
+    sget v0, Lu0/d;->f:I
 
     goto/16 :goto_5
 
     :cond_4
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result v2
 
     if-eqz v2, :cond_5
 
-    sget v0, Ls0/e;->f:I
+    sget v0, Lu0/d;->f:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -1117,19 +1159,19 @@
     goto :goto_1
 
     :cond_5
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v2
 
     if-eqz v2, :cond_8
 
-    sget-boolean v1, Ls0/e;->n:Z
+    sget-boolean v1, Lu0/d;->n:Z
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v2}, LG7/b;->M0()Z
+    invoke-virtual {v2}, LI7/c;->L0()Z
 
     move-result v2
 
@@ -1137,7 +1179,7 @@
 
     if-eqz v1, :cond_6
 
-    invoke-static {}, Ls0/e;->i()I
+    invoke-static {}, Lu0/d;->i()I
 
     move-result v1
 
@@ -1147,13 +1189,13 @@
     move v1, v3
 
     :goto_2
-    sget-boolean v2, Ls0/e;->n:Z
+    sget-boolean v2, Lu0/d;->n:Z
 
     if-eqz v2, :cond_7
 
     const/4 v1, 0x1
 
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -1166,7 +1208,7 @@
     goto :goto_5
 
     :cond_7
-    invoke-static {v3}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v3}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v2
 
@@ -1181,9 +1223,9 @@
     goto :goto_5
 
     :cond_8
-    sget v2, Ls0/e;->f:I
+    sget v2, Lu0/d;->f:I
 
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result v4
 
@@ -1193,13 +1235,13 @@
 
     add-int v0, v2, v1
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v1
 
@@ -1222,7 +1264,7 @@
 
     :cond_9
     :goto_4
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -1238,9 +1280,9 @@
 
     :cond_a
     :goto_5
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    invoke-static {}, Ls0/b;->N()Z
+    invoke-static {}, Lu0/b;->N()Z
 
     move-result v0
 
@@ -1250,9 +1292,9 @@
 
     if-eqz v0, :cond_b
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v0, v4
 
@@ -1260,7 +1302,7 @@
 
     int-to-float v5, v4
 
-    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:F
+    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:F
 
     sub-float/2addr v2, v6
 
@@ -1278,16 +1320,16 @@
 
     float-to-int v0, v2
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     add-int/2addr v0, v4
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     goto :goto_6
 
     :cond_b
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
@@ -1297,7 +1339,7 @@
 
     if-eqz v0, :cond_c
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -1311,26 +1353,26 @@
 
     add-int/2addr v1, v0
 
-    iput v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iput v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     sub-int/2addr v1, v0
 
-    iput v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     goto :goto_6
 
     :cond_c
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v0, v4
 
     int-to-float v4, v4
 
-    iget v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:F
+    iget v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:F
 
     sub-float/2addr v2, v5
 
@@ -1346,35 +1388,35 @@
 
     move-result v0
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     add-int/2addr v0, v1
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     goto :goto_6
 
     :cond_d
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 
     if-eqz v0, :cond_e
 
-    iput v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     goto :goto_6
 
     :cond_e
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v0, v1
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     :goto_6
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
@@ -1387,41 +1429,27 @@
 
     iget v0, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     if-eq v1, v0, :cond_f
 
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
     move-result v1
 
     if-nez v1, :cond_f
 
-    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    sub-int v3, v0, p0
+    sub-int/2addr v0, p0
+
+    return v0
 
     :cond_f
     return v3
 .end method
 
-.method public final D5(Lcom/android/camera/data/data/c;Landroid/view/View;I)V
-    .locals 1
-
-    invoke-virtual {p2}, Landroid/view/View;->getTag()Ljava/lang/Object;
-
-    move-result-object p2
-
-    check-cast p2, Lr2/f;
-
-    iget v0, p2, Lr2/f;->b:I
-
-    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Df(Lcom/android/camera/data/data/c;Lr2/f;II)V
-
-    return-void
-.end method
-
-.method public final Df(Lcom/android/camera/data/data/c;Lr2/f;II)V
+.method public final Ef(Lcom/android/camera/data/data/c;Lt2/e;II)V
     .locals 11
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -1433,15 +1461,15 @@
 
     if-nez v0, :cond_14
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
-
-    if-nez v0, :cond_14
-
     iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     if-nez v0, :cond_14
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
+
+    if-nez v0, :cond_14
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     if-nez v0, :cond_14
 
@@ -1452,7 +1480,7 @@
     goto/16 :goto_11
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ni()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi()Z
 
     move-result v0
 
@@ -1478,23 +1506,23 @@
     return-void
 
     :cond_2
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->P0:Z
 
     if-eqz v0, :cond_3
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
     rem-int v0, p4, v0
 
     goto :goto_0
 
     :cond_3
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
     div-int v0, p4, v0
 
     :goto_0
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
     rem-int v1, p4, v1
 
@@ -1504,9 +1532,9 @@
 
     iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     invoke-virtual {v3, v4, v5}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;->initWidthHeight(II)V
 
@@ -1518,7 +1546,7 @@
 
     check-cast v3, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->T()Z
+    invoke-static {}, Lu0/b;->T()Z
 
     move-result v4
 
@@ -1528,7 +1556,7 @@
 
     if-nez v4, :cond_a
 
-    invoke-static {}, Ls0/b;->X()Z
+    invoke-static {}, Lu0/b;->X()Z
 
     move-result v4
 
@@ -1541,7 +1569,7 @@
 
     invoke-virtual {v3, v6}, Landroid/widget/GridLayout;->setOrientation(I)V
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v3
 
@@ -1563,15 +1591,15 @@
 
     move-result v3
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
-    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
     rem-int v9, p4, v9
 
     sub-int/2addr v8, v9
 
-    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
     :goto_1
     mul-int/2addr v8, v9
@@ -1581,7 +1609,7 @@
     goto :goto_3
 
     :cond_5
-    invoke-static {}, Ls0/b;->y()Landroid/graphics/Rect;
+    invoke-static {}, Lu0/b;->y()Landroid/graphics/Rect;
 
     move-result-object v3
 
@@ -1598,18 +1626,18 @@
     goto :goto_2
 
     :cond_6
-    invoke-static {}, Ls0/b;->y()Landroid/graphics/Rect;
+    invoke-static {}, Lu0/b;->y()Landroid/graphics/Rect;
 
     move-result-object v3
 
     iget v3, v3, Landroid/graphics/Rect;->right:I
 
     :goto_2
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
     rem-int v8, p4, v8
 
-    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
     goto :goto_1
 
@@ -1618,7 +1646,7 @@
 
     iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
 
-    invoke-static {}, Ls0/b;->y()Landroid/graphics/Rect;
+    invoke-static {}, Lu0/b;->y()Landroid/graphics/Rect;
 
     move-result-object v8
 
@@ -1635,7 +1663,7 @@
     goto :goto_4
 
     :cond_7
-    invoke-static {}, Ls0/b;->y()Landroid/graphics/Rect;
+    invoke-static {}, Lu0/b;->y()Landroid/graphics/Rect;
 
     move-result-object v4
 
@@ -1695,15 +1723,15 @@
 
     if-eqz v3, :cond_9
 
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
     rem-int v4, p4, v4
 
     sub-int/2addr v3, v4
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
     :goto_5
     mul-int/2addr v3, v4
@@ -1711,11 +1739,11 @@
     goto :goto_6
 
     :cond_9
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
     rem-int v3, p4, v3
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
     goto :goto_5
 
@@ -1730,7 +1758,7 @@
 
     sub-int/2addr v4, v5
 
-    iget v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iget v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
 
     mul-int/2addr v4, v7
 
@@ -1739,9 +1767,9 @@
     :goto_7
     iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    iget v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iget v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
 
     invoke-virtual {v3, v4, v6, v7}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;->setTopExpendViewSize(III)V
 
@@ -1757,17 +1785,17 @@
 
     invoke-virtual {v4, v5}, Landroid/widget/GridLayout;->setOrientation(I)V
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
 
     mul-int/2addr v4, v0
 
     invoke-virtual {v2, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpandAdapterMM;->setAnchorViewY(I)V
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     iput v4, v3, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     iput v4, v3, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
@@ -1781,26 +1809,26 @@
 
     iget-object v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
 
-    iget v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iget v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
 
     invoke-virtual {v4, v6, v7, v8}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;->setTopExpendViewSize(III)V
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     iput v4, v3, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
     :goto_9
     iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
 
-    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ug()Z
+    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->fh()Z
 
     move-result v4
 
     invoke-virtual {v3, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;->setVerticalExpandView(Z)V
 
-    iget v3, p2, Lr2/f;->c:I
+    iget v3, p2, Lt2/e;->c:I
 
     invoke-virtual {v2, v3}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpandAdapterMM;->setConfigItem(I)V
 
@@ -1830,11 +1858,11 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
 
-    new-instance v3, LJ2/b;
+    new-instance v3, LN2/b;
 
-    const/4 v4, 0x2
+    const/4 v4, 0x1
 
-    invoke-direct {v3, p0, v4}, LJ2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p0, v4}, LN2/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v2, v3}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -1850,19 +1878,19 @@
 
     iput-object v3, v2, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mTopMenuRV:Landroidx/recyclerview/widget/RecyclerView;
 
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
     iput v3, v2, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->spacesItemWidth:I
 
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
 
     iput v3, v2, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->spacesItemHeight:I
 
     iput p4, v2, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mIndex:I
 
-    iput-object p2, v2, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mTopConfigItem:Lr2/f;
+    iput-object p2, v2, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->mTopConfigItem:Lt2/e;
 
-    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ug()Z
+    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->fh()Z
 
     move-result p2
 
@@ -1895,7 +1923,7 @@
 
     invoke-virtual {p4, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
     add-int/2addr v2, v3
 
@@ -1966,7 +1994,7 @@
 
     add-int v3, v0, v6
 
-    iget-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Z
+    iget-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->P0:Z
 
     if-eqz v4, :cond_f
 
@@ -1987,14 +2015,14 @@
 
     invoke-virtual {v2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
     add-int/2addr v3, v4
 
     goto :goto_e
 
     :cond_f
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
     mul-int/2addr v4, v3
 
@@ -2009,7 +2037,7 @@
 
     add-int/lit8 v7, v3, 0x1
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
     mul-int/2addr v7, v8
 
@@ -2041,36 +2069,36 @@
     invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->showExpendView()V
 
     :cond_12
-    iput p3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
+    iput p3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->T0:I
 
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo p2, "showExpendView"
+    const-string p2, "showExpendView"
 
     invoke-static {p1, p2}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->P0:Z
 
     if-eqz p1, :cond_13
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->R0:Lcom/android/camera/fragment/top/MenuItemDecoration;
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Lcom/android/camera/fragment/top/MenuItemDecoration;
 
     iput v0, p1, Lcom/android/camera/fragment/top/MenuItemDecoration;->h:I
 
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
     iput p2, p1, Lcom/android/camera/fragment/top/MenuItemDecoration;->a:I
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    goto :goto_11
+    return-void
 
     :cond_13
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ug()Z
+    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->fh()Z
 
     move-result p1
 
@@ -2080,7 +2108,7 @@
 
     iput v1, p0, Lcom/android/camera/ui/ShapeBackGroundView;->H:I
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/ShapeBackGroundView;->d0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/ShapeBackGroundView;->c0:Z
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
@@ -2089,7 +2117,7 @@
     return-void
 .end method
 
-.method public final Di()Z
+.method public final Ei()Z
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->e:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendAnimationComponentMM;
@@ -2104,27 +2132,42 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public final Ff(IZ)V
+.method public final G5(Lcom/android/camera/data/data/c;Landroid/view/View;I)V
+    .locals 1
+
+    invoke-virtual {p2}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Lt2/e;
+
+    iget v0, p2, Lt2/e;->b:I
+
+    invoke-virtual {p0, p1, p2, p3, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ef(Lcom/android/camera/data/data/c;Lt2/e;II)V
+
+    return-void
+.end method
+
+.method public final Gf(IZ)V
     .locals 7
 
-    const/16 v0, 0xb
+    const/4 v0, 0x2
 
     const/4 v1, 0x4
 
     iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    if-eqz v2, :cond_10
+    if-eqz v2, :cond_f
 
-    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Z
+    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
 
     if-eqz v2, :cond_0
 
@@ -2137,9 +2180,9 @@
 
     invoke-static {v2, v3}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/a0;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/W;
 
-    invoke-virtual {v2}, Lcom/android/camera/fragment/top/a0;->b()V
+    invoke-virtual {v2}, Lcom/android/camera/fragment/top/W;->b()V
 
     iget v2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -2160,15 +2203,15 @@
     goto :goto_0
 
     :pswitch_0
-    invoke-static {}, LV3/f1;->a()LV3/f1;
+    invoke-static {}, LX3/f1;->a()LX3/f1;
 
     move-result-object v2
 
     if-eqz v2, :cond_2
 
-    invoke-interface {v2, v5}, LV3/f1;->setMishotTopRightVisibility(Z)V
+    invoke-interface {v2, v5}, LX3/f1;->setMishotTopRightVisibility(Z)V
 
-    invoke-static {}, LV3/O0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/O0;->impl()Ljava/util/Optional;
 
     move-result-object v4
 
@@ -2178,16 +2221,16 @@
 
     if-eqz v4, :cond_2
 
-    invoke-interface {v2, v3}, LV3/f1;->setMishotLeftTipsVisibility(Z)V
+    invoke-interface {v2, v3}, LX3/f1;->setMishotLeftTipsVisibility(Z)V
 
     goto :goto_0
 
     :pswitch_1
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v2}, LG7/b;->D0()Z
+    invoke-virtual {v2}, LI7/c;->C0()Z
 
     move-result v2
 
@@ -2199,35 +2242,35 @@
 
     if-eqz v2, :cond_2
 
-    sget-object v2, Lga/a$c;->g:Lga/a$c;
+    sget-object v2, Lia/a$c;->g:Lia/a$c;
 
-    invoke-virtual {v2, v3}, Lga/a$c;->b(Z)V
+    invoke-virtual {v2, v3}, Lia/a$c;->b(Z)V
 
     goto :goto_0
 
     :pswitch_2
-    invoke-static {}, LS3/j;->impl()Ljava/util/Optional;
+    invoke-static {}, LU3/j;->impl()Ljava/util/Optional;
 
     move-result-object v2
 
-    new-instance v4, La2/c;
+    new-instance v4, Lcom/android/camera/features/mode/capture/h;
 
-    const/16 v6, 0xd
+    const/16 v6, 0xa
 
-    invoke-direct {v4, v6}, La2/c;-><init>(I)V
+    invoke-direct {v4, v6}, Lcom/android/camera/features/mode/capture/h;-><init>(I)V
 
     invoke-virtual {v2, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     goto :goto_0
 
     :cond_1
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object v2
 
-    new-instance v4, Lcom/android/camera/features/mode/cinematic/d;
+    new-instance v4, Lcom/android/camera/features/mode/cinematic/e;
 
-    invoke-direct {v4, v1}, Lcom/android/camera/features/mode/cinematic/d;-><init>(I)V
+    invoke-direct {v4, v1}, Lcom/android/camera/features/mode/cinematic/e;-><init>(I)V
 
     invoke-virtual {v2, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2235,29 +2278,29 @@
     :goto_0
     if-eq p1, v1, :cond_3
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class v1, Lf0/j;
+    const-class v1, Lh0/k;
 
-    invoke-virtual {p1, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/j;
+    check-cast p1, Lh0/k;
 
-    iget-boolean p1, p1, Lf0/j;->f0:Z
+    iget-boolean p1, p1, Lh0/k;->e0:Z
 
     if-eqz p1, :cond_3
 
-    invoke-static {}, LW3/a;->impl()Ljava/util/Optional;
+    invoke-static {}, LY3/a;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v1, LX1/i;
+    new-instance v1, Lcom/android/camera/fragment/top/o;
 
-    invoke-direct {v1, v0}, LX1/i;-><init>(I)V
+    invoke-direct {v1, v0}, Lcom/android/camera/fragment/top/o;-><init>(I)V
 
     invoke-virtual {p1, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2266,14 +2309,14 @@
 
     if-eqz p1, :cond_4
 
-    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ug()Z
+    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->fh()Z
 
     move-result v1
 
     invoke-virtual {p1, v3, v3, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendBaseAnimationComponent;->reverse(ZZZ)Z
 
     :cond_4
-    if-eqz p2, :cond_f
+    if-eqz p2, :cond_e
 
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -2311,14 +2354,14 @@
     invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
 
     :cond_8
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->v0:Landroid/widget/LinearLayout;
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u0:Landroid/widget/LinearLayout;
 
     if-eqz p1, :cond_9
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
 
     :cond_9
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->wf()V
 
     iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
 
@@ -2334,69 +2377,68 @@
     invoke-virtual {p1, p2}, Lcom/android/camera/ui/BlurBackgroundView;->setVisibility(I)V
 
     :cond_b
-    invoke-static {}, LV3/h1;->a()LV3/h1;
+    invoke-static {}, LX3/h1;->a()LX3/h1;
 
     move-result-object p1
 
     if-eqz p1, :cond_c
 
-    const/4 p2, 0x2
-
-    invoke-interface {p1, p2}, LV3/h1;->setMenuIndicatorState(I)V
+    invoke-interface {p1, v0}, LX3/h1;->setMenuIndicatorState(I)V
 
     :cond_c
     iput-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
     iget p2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p2, v3, v3, v3, v3}, LY/a;->n(IZZZZ)V
+    invoke-static {p2, v3, v3, v3, v3}, La0/a;->n(IZZZZ)V
 
     iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
 
     if-eqz p1, :cond_d
 
-    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Xi()V
+    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Yi()V
 
     :cond_d
-    iput-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iput-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     iput-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
 
-    iput-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iput-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
-    iput-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iput-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A:Z
 
-    if-eqz p1, :cond_e
+    if-eqz p1, :cond_f
 
     iput-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A:Z
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LW5/e;
+    new-instance p1, LR/d;
 
-    invoke-direct {p1, v0}, LW5/e;-><init>(I)V
+    const/16 p2, 0xb
+
+    invoke-direct {p1, p2}, LR/d;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :cond_e
     return-void
 
-    :cond_f
+    :cond_e
     const/4 p1, -0x1
 
-    invoke-virtual {p0, p1, v5, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->sf(IZZ)V
+    invoke-virtual {p0, p1, v5, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf(IZZ)V
 
     iput-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    :cond_10
+    :cond_f
     :goto_1
     return-void
 
@@ -2408,900 +2450,14 @@
     .end packed-switch
 .end method
 
-.method public final Kf(I)V
-    .locals 19
-
-    move-object/from16 v7, p0
-
-    move/from16 v0, p1
-
-    const/4 v8, 0x1
-
-    sget-object v9, LY/a;->f:LY/a;
-
-    invoke-virtual {v9}, LY/a;->m()Z
-
-    move-result v10
-
-    iget-object v1, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Landroid/widget/TextView;
-
-    sget-object v2, LY/d;->c:LY/d;
-
-    const v3, 0x7f0603ee
-
-    invoke-virtual {v2, v3, v10}, LY/d;->a(IZ)I
-
-    move-result v2
-
-    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
-
-    iget-object v1, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Lcom/android/camera/fragment/top/b0;
-
-    iget-object v1, v1, Lcom/android/camera/fragment/top/b0;->p:Landroid/widget/TextView;
-
-    sget-object v2, LY/d;->c:LY/d;
-
-    invoke-virtual {v2, v3, v10}, LY/d;->a(IZ)I
-
-    move-result v2
-
-    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
-
-    iget-object v1, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Lcom/android/camera/fragment/top/b0;
-
-    iget-object v1, v1, Lcom/android/camera/fragment/top/b0;->q:Landroid/widget/TextView;
-
-    sget-object v2, LY/d;->c:LY/d;
-
-    invoke-virtual {v2, v3, v10}, LY/d;->a(IZ)I
-
-    move-result v2
-
-    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
-
-    sget-object v1, LA/t2;->f:LA/t2;
-
-    iget-boolean v1, v1, LA/t2;->d:Z
-
-    if-eqz v1, :cond_0
-
-    iget-object v1, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->j0:Landroid/widget/ImageView;
-
-    new-instance v2, LA/f2;
-
-    const/16 v3, 0x10
-
-    invoke-direct {v2, v7, v3}, LA/f2;-><init>(Ljava/lang/Object;I)V
-
-    const-wide/16 v3, 0x64
-
-    invoke-virtual {v1, v2, v3, v4}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    :cond_0
-    const/16 v1, 0xdf
-
-    if-eq v0, v1, :cond_2
-
-    const/16 v1, 0xe1
-
-    if-eq v0, v1, :cond_1
-
-    goto/16 :goto_9
-
-    :cond_1
-    invoke-static {}, Lr2/d;->h()Ljava/util/ArrayList;
-
-    move-result-object v2
-
-    new-instance v8, Landroidx/recyclerview/widget/GridLayoutManager;
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    iget v1, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
-
-    invoke-direct {v8, v0, v1}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;I)V
-
-    new-instance v9, Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v1
-
-    const/4 v6, 0x0
-
-    move-object v0, v9
-
-    move-object/from16 v3, p0
-
-    move-object/from16 v4, p0
-
-    move-object/from16 v5, p0
-
-    invoke-direct/range {v0 .. v6}, Lcom/android/camera/fragment/top/ExtraAdapter;-><init>(Landroid/content/Context;Ljava/util/List;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
-
-    iput-object v9, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->g0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    iput-boolean v10, v9, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
-
-    new-instance v0, Lcom/android/camera/fragment/top/FragmentTopMenu$b;
-
-    invoke-direct {v0, v7}, Lcom/android/camera/fragment/top/FragmentTopMenu$b;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
-
-    invoke-virtual {v8, v0}, Landroidx/recyclerview/widget/GridLayoutManager;->setSpanSizeLookup(Landroidx/recyclerview/widget/GridLayoutManager$SpanSizeLookup;)V
-
-    iget-object v0, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Landroid/widget/TextView;
-
-    const v1, 0x7f140d17
-
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
-
-    iget-object v0, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v0, v8}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
-
-    iget-object v0, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
-
-    iget-object v1, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->g0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
-
-    goto/16 :goto_9
-
-    :cond_2
-    invoke-static {}, Ls0/b;->Z()Z
-
-    move-result v0
-
-    const/4 v10, 0x0
-
-    if-eqz v0, :cond_3
-
-    goto/16 :goto_0
-
-    :cond_3
-    new-instance v2, Ljava/util/ArrayList;
-
-    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
-
-    sget v0, Lcom/android/camera/module/O;->a:I
-
-    invoke-static {}, LF2/a;->y()Z
-
-    move-result v1
-
-    invoke-static {v1}, Ljava/lang/String;->valueOf(Z)Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v3, "getWaterExtraItemBuilder: currentValue > "
-
-    invoke-static {v3, v1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v3
-
-    new-array v4, v10, [Ljava/lang/Object;
-
-    const-string v5, "ExtraTopConfigUtils"
-
-    invoke-static {v5, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-static {}, LZ/a;->h()Ld0/j;
-
-    move-result-object v3
-
-    const-class v4, Ld0/h;
-
-    invoke-virtual {v3, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Ld0/h;
-
-    invoke-virtual {v3, v0, v1}, Lcom/android/camera/data/data/c;->setComponentValue(ILjava/lang/String;)V
-
-    new-instance v0, Lr2/f$a;
-
-    invoke-direct {v0}, Lr2/f$a;-><init>()V
-
-    const/16 v1, 0xb8
-
-    iput v1, v0, Lr2/f$a;->a:I
-
-    new-instance v1, LB2/a;
-
-    invoke-direct {v1, v3}, LB2/a;-><init>(Ljava/lang/Object;)V
-
-    iput-object v1, v0, Lr2/f$a;->d:Lr2/f$b;
-
-    new-instance v1, Lr2/f;
-
-    invoke-direct {v1, v0}, Lr2/f;-><init>(Lr2/f$a;)V
-
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    new-instance v11, Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v1
-
-    const/4 v6, 0x0
-
-    move-object v0, v11
-
-    move-object/from16 v3, p0
-
-    move-object/from16 v4, p0
-
-    move-object/from16 v5, p0
-
-    invoke-direct/range {v0 .. v6}, Lcom/android/camera/fragment/top/ExtraAdapter;-><init>(Landroid/content/Context;Ljava/util/List;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
-
-    iput-object v11, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->f0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    invoke-virtual {v9}, LY/a;->m()Z
-
-    move-result v0
-
-    iget-object v1, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->f0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    iput-boolean v0, v1, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
-
-    iget-object v0, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getItemAnimator()Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
-
-    move-result-object v0
-
-    check-cast v0, Landroidx/recyclerview/widget/SimpleItemAnimator;
-
-    invoke-virtual {v0, v10}, Landroidx/recyclerview/widget/SimpleItemAnimator;->setSupportsChangeAnimations(Z)V
-
-    iget-object v0, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
-
-    iget-object v1, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->f0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    const v1, 0x7f0c000a
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getInteger(I)I
-
-    move-result v0
-
-    new-instance v1, Landroidx/recyclerview/widget/GridLayoutManager;
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v2
-
-    invoke-direct {v1, v2, v0}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;I)V
-
-    new-instance v2, Lcom/android/camera/fragment/top/E;
-
-    invoke-direct {v2, v7, v0}, Lcom/android/camera/fragment/top/E;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
-
-    invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/GridLayoutManager;->setSpanSizeLookup(Landroidx/recyclerview/widget/GridLayoutManager$SpanSizeLookup;)V
-
-    iget-object v0, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
-
-    iget-object v0, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v0, v10}, Landroid/view/View;->setFocusable(Z)V
-
-    :goto_0
-    iget-object v0, v7, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v2, "initTopExtraMenu: zfkkkkkkkk > "
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-object v2, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
-
-    if-nez v2, :cond_4
-
-    move v2, v8
-
-    goto :goto_1
-
-    :cond_4
-    move v2, v10
-
-    :goto_1
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    new-array v2, v10, [Ljava/lang/Object;
-
-    invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v0, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/a0;
-
-    iget-object v1, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v2
-
-    iput-object v7, v0, Lcom/android/camera/fragment/top/a0;->a:Lcom/android/camera/fragment/top/FragmentTopMenu;
-
-    invoke-static {}, Ls0/b;->Z()Z
-
-    move-result v3
-
-    const-string v4, "WatermarkTopMenu"
-
-    if-eqz v3, :cond_7
-
-    new-instance v3, Landroidx/recyclerview/widget/GridLayoutManager;
-
-    const/4 v5, 0x2
-
-    invoke-direct {v3, v2, v5}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;I)V
-
-    new-instance v5, Ljava/util/ArrayList;
-
-    invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
-
-    new-instance v6, LF2/g;
-
-    const v8, 0x7f140e23
-
-    invoke-virtual {v2, v8}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
-    move-result-object v13
-
-    const v12, 0x7f080761
-
-    const-string/jumbo v14, "watermark_off"
-
-    const-string/jumbo v15, "watermark_off"
-
-    const/16 v16, 0x0
-
-    move-object v11, v6
-
-    invoke-direct/range {v11 .. v16}, LF2/g;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/cam/watermark/b;)V
-
-    invoke-virtual {v5, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    sget-object v6, Lx9/H;->a:Lx9/H;
-
-    sget-boolean v8, Lx9/H;->o:Z
-
-    if-eqz v8, :cond_5
-
-    invoke-virtual {v6}, Lx9/H;->r()V
-
-    :cond_5
-    invoke-virtual {v6}, Lx9/H;->h()Ljava/util/List;
-
-    move-result-object v8
-
-    new-instance v9, LA/m0;
-
-    const/16 v11, 0xa
-
-    invoke-direct {v9, v5, v11}, LA/m0;-><init>(Ljava/lang/Object;I)V
-
-    check-cast v8, Ljava/util/ArrayList;
-
-    invoke-virtual {v8, v9}, Ljava/util/ArrayList;->forEach(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LW9/s;->c()Z
-
-    move-result v8
-
-    if-nez v8, :cond_6
-
-    new-instance v8, Ljava/lang/StringBuilder;
-
-    const-string v9, "initWatermarkAdapterSimple: watermark "
-
-    invoke-direct {v8, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v6}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
-
-    move-result-object v6
-
-    invoke-virtual {v6}, Lcom/xiaomi/cam/watermark/b;->O()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v6, " is on, but not support, turn off it."
-
-    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    new-array v8, v10, [Ljava/lang/Object;
-
-    invoke-static {v4, v6, v8}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-static {v10}, Lx9/H;->b(Z)V
-
-    :cond_6
-    new-instance v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopSimpleAdapter;
-
-    invoke-direct {v4, v2, v5}, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopSimpleAdapter;-><init>(Landroid/content/Context;Ljava/util/ArrayList;)V
-
-    iput-object v4, v0, Lcom/android/camera/fragment/top/a0;->c:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopSimpleAdapter;
-
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
-
-    iget-object v0, v0, Lcom/android/camera/fragment/top/a0;->c:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopSimpleAdapter;
-
-    invoke-virtual {v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
-
-    goto/16 :goto_8
-
-    :cond_7
-    invoke-static {}, Lq3/b;->j()Lq3/b;
-
-    move-result-object v3
-
-    iget-object v3, v3, Lq3/b;->a:Lq3/a;
-
-    invoke-interface {v3}, Lq3/a;->b()Landroid/location/Location;
-
-    move-result-object v3
-
-    invoke-static {v3}, Lxa/a;->d(Landroid/location/Location;)Ljava/lang/String;
-
-    move-result-object v3
-
-    iput-object v3, v0, Lcom/android/camera/fragment/top/a0;->h:Ljava/lang/String;
-
-    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_8
-
-    sget-object v3, LH2/e$c;->a:LH2/e;
-
-    iget-object v3, v3, LH2/e;->e:Ljava/lang/String;
-
-    const-string v5, "getLatlngString(...)"
-
-    invoke-static {v3, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iput-object v3, v0, Lcom/android/camera/fragment/top/a0;->h:Ljava/lang/String;
-
-    const-string v3, "getLocationData->getLatlngStringCache"
-
-    new-array v5, v10, [Ljava/lang/Object;
-
-    invoke-static {v4, v3, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_8
-    const-string v3, "context"
-
-    invoke-static {v2, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/4 v3, 0x0
-
-    invoke-static {v2, v3}, Lb3/d;->d(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v3
-
-    iput-object v3, v0, Lcom/android/camera/fragment/top/a0;->i:Ljava/lang/String;
-
-    const-string v3, "complete_address"
-
-    invoke-static {v2, v3}, Lb3/d;->d(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v3
-
-    iput-object v3, v0, Lcom/android/camera/fragment/top/a0;->j:Ljava/lang/String;
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    const-string v5, "getLocationData->locationLatlng isEmpty->"
-
-    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-object v5, v0, Lcom/android/camera/fragment/top/a0;->h:Ljava/lang/String;
-
-    invoke-static {v5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v5
-
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string v5, ", locationAddress isEmpty->"
-
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v5, v0, Lcom/android/camera/fragment/top/a0;->i:Ljava/lang/String;
-
-    invoke-static {v5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v5
-
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string v5, ", locationCompleteAddress isEmpty->"
-
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v5, v0, Lcom/android/camera/fragment/top/a0;->j:Ljava/lang/String;
-
-    invoke-static {v5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v5
-
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    new-array v5, v10, [Ljava/lang/Object;
-
-    invoke-static {v4, v3, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    new-instance v3, Landroidx/recyclerview/widget/LinearLayoutManager;
-
-    invoke-direct {v3, v2, v10, v10}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;IZ)V
-
-    new-instance v4, Ljava/util/ArrayList;
-
-    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
-
-    sget-object v5, Lx9/H;->a:Lx9/H;
-
-    sget-boolean v6, Lx9/H;->o:Z
-
-    if-eqz v6, :cond_9
-
-    invoke-virtual {v5}, Lx9/H;->r()V
-
-    :cond_9
-    new-instance v6, Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    invoke-direct {v6, v8}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
-
-    invoke-static {}, LN3/d;->c()Z
-
-    move-result v11
-
-    if-eqz v11, :cond_a
-
-    invoke-static {v2}, Lq3/b;->h(Landroid/content/Context;)Z
-
-    move-result v11
-
-    if-eqz v11, :cond_a
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->Y()Z
-
-    move-result v11
-
-    if-eqz v11, :cond_a
-
-    move v11, v8
-
-    goto :goto_2
-
-    :cond_a
-    move v11, v10
-
-    :goto_2
-    iput-boolean v11, v0, Lcom/android/camera/fragment/top/a0;->k:Z
-
-    invoke-virtual {v5}, Lx9/H;->h()Ljava/util/List;
-
-    move-result-object v5
-
-    new-instance v11, Lcom/android/camera/fragment/top/V;
-
-    invoke-direct {v11, v0, v2, v6, v4}, Lcom/android/camera/fragment/top/V;-><init>(Lcom/android/camera/fragment/top/a0;Landroid/content/Context;Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/ArrayList;)V
-
-    check-cast v5, Ljava/util/ArrayList;
-
-    invoke-virtual {v5, v11}, Ljava/util/ArrayList;->forEach(Ljava/util/function/Consumer;)V
-
-    invoke-virtual {v6}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    move-result v5
-
-    invoke-virtual {v9}, LY/a;->m()Z
-
-    move-result v6
-
-    if-eqz v6, :cond_b
-
-    const v9, 0x7f080dcc
-
-    goto :goto_3
-
-    :cond_b
-    const v9, 0x7f080dcd
-
-    :goto_3
-    invoke-static {v2, v9}, Lb3/b;->b(Landroid/content/Context;I)Landroid/graphics/Bitmap;
-
-    move-result-object v9
-
-    if-nez v9, :cond_c
-
-    goto :goto_5
-
-    :cond_c
-    if-eqz v6, :cond_d
-
-    const v6, 0x7f060023
-
-    goto :goto_4
-
-    :cond_d
-    const v6, 0x7f060b11
-
-    :goto_4
-    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v11
-
-    const v12, 0x7f071663
-
-    invoke-virtual {v11, v12}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v11
-
-    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v12
-
-    const v13, 0x7f071662
-
-    invoke-virtual {v12, v13}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v12
-
-    invoke-virtual {v2, v6}, Landroid/content/Context;->getColor(I)I
-
-    move-result v6
-
-    invoke-static {v9, v11, v12, v6}, Lb3/b;->a(Landroid/graphics/Bitmap;III)Landroid/graphics/Bitmap;
-
-    move-result-object v14
-
-    const v6, 0x7f1400ca
-
-    invoke-virtual {v2, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
-    move-result-object v16
-
-    new-instance v6, LF2/g;
-
-    const/16 v17, 0x0
-
-    const/16 v18, 0x0
-
-    move-object v13, v6
-
-    move-object/from16 v15, v16
-
-    invoke-direct/range {v13 .. v18}, LF2/g;-><init>(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/cam/watermark/b;)V
-
-    invoke-virtual {v4, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    iput-boolean v8, v6, LF2/g;->b:Z
-
-    if-eqz v5, :cond_e
-
-    iput-boolean v8, v6, LF2/g;->a:Z
-
-    :cond_e
-    :goto_5
-    new-instance v5, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
-
-    invoke-direct {v5}, Landroidx/recyclerview/widget/RecyclerView$Adapter;-><init>()V
-
-    iput-object v0, v5, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->a:Lcom/android/camera/fragment/top/a0;
-
-    iput-object v4, v5, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->b:Ljava/util/ArrayList;
-
-    iput-object v2, v5, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
-
-    iput-object v1, v5, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->d:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-static {}, Lcom/android/camera/data/data/j;->X0()Z
-
-    move-result v4
-
-    if-eqz v4, :cond_f
-
-    sget-object v4, LH2/e$c;->a:LH2/e;
-
-    const-string v6, "WatermarkTopAdapter"
-
-    invoke-virtual {v4, v6, v5}, LH2/e;->e(Ljava/lang/String;LF2/b;)V
-
-    invoke-virtual {v4}, LH2/e;->d()V
-
-    :cond_f
-    iput-object v5, v0, Lcom/android/camera/fragment/top/a0;->b:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
-
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
-
-    iget-object v3, v0, Lcom/android/camera/fragment/top/a0;->b:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
-
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
-
-    iget-object v3, v0, Lcom/android/camera/fragment/top/a0;->b:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
-
-    move v4, v10
-
-    :goto_6
-    iget-object v5, v3, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->b:Ljava/util/ArrayList;
-
-    invoke-virtual {v5}, Ljava/util/ArrayList;->size()I
-
-    move-result v6
-
-    if-ge v4, v6, :cond_11
-
-    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, LF2/g;
-
-    iget-boolean v5, v5, LF2/g;->a:Z
-
-    if-eqz v5, :cond_10
-
-    move v10, v4
-
-    goto :goto_7
-
-    :cond_10
-    add-int/2addr v4, v8
-
-    goto :goto_6
-
-    :cond_11
-    :goto_7
-    invoke-virtual {v1, v10}, Landroidx/recyclerview/widget/RecyclerView;->scrollToPosition(I)V
-
-    new-instance v1, Lcom/android/camera/fragment/top/a0$a;
-
-    invoke-direct {v1, v0, v2}, Lcom/android/camera/fragment/top/a0$a;-><init>(Lcom/android/camera/fragment/top/a0;Landroid/content/Context;)V
-
-    iput-object v1, v0, Lcom/android/camera/fragment/top/a0;->n:Lcom/android/camera/fragment/top/a0$a;
-
-    iget-object v0, v0, Lcom/android/camera/fragment/top/a0;->m:Landroid/os/Handler;
-
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    :goto_8
-    iget-object v0, v7, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Landroid/widget/TextView;
-
-    const v1, 0x7f140ef7
-
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
-
-    sget-object v0, Lx9/H;->a:Lx9/H;
-
-    invoke-static {}, Lx9/H;->f()Z
-
-    move-result v0
-
-    invoke-virtual {v7, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Pi(Z)V
-
-    :goto_9
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->jj()V
-
-    return-void
-.end method
-
-.method public final Ki()V
-    .locals 2
-
-    invoke-static {}, Ls0/b;->V()Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    invoke-static {}, Ls0/b;->Q()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Cf()I
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
-
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
-
-    iput v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-virtual {v1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
-
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
-
-    sub-int/2addr v0, v1
-
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
-
-    invoke-virtual {v0, p0}, Lcom/android/camera/ui/ShapeBackGroundView;->setCurrentHeight(I)V
-
-    :cond_1
-    return-void
-.end method
-
-.method public Lg()Z
-    .locals 1
-
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Z
-
-    if-nez v0, :cond_0
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->ag()Z
-
-    move-result p0
-
-    if-nez p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
-.end method
-
-.method public final varargs M9([I)V
+.method public final varargs K9([I)V
     .locals 7
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
     if-eqz v0, :cond_3
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     if-eqz v0, :cond_3
 
@@ -3333,9 +2489,9 @@
 
     move-result-object v6
 
-    check-cast v6, Lr2/f;
+    check-cast v6, Lt2/e;
 
-    iget v6, v6, Lr2/f;->c:I
+    iget v6, v6, Lt2/e;->c:I
 
     if-ne v6, v3, :cond_0
 
@@ -3352,7 +2508,7 @@
     :goto_2
     if-ltz v5, :cond_2
 
-    iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     iget-object v3, v3, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
 
@@ -3362,7 +2518,7 @@
 
     if-ge v5, v3, :cond_2
 
-    iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {v3, v5}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(I)V
 
@@ -3375,16 +2531,846 @@
     return-void
 .end method
 
-.method public final Mi()V
+.method public final Lf(I)V
+    .locals 19
+
+    move-object/from16 v3, p0
+
+    move/from16 v0, p1
+
+    sget-object v7, La0/a;->f:La0/a;
+
+    invoke-virtual {v7}, La0/a;->m()Z
+
+    move-result v8
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->j0:Landroid/widget/TextView;
+
+    sget-object v2, La0/d;->c:La0/d;
+
+    const v4, 0x7f0603ee
+
+    invoke-virtual {v2, v4, v8}, La0/d;->a(IZ)I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Lcom/android/camera/fragment/top/X;
+
+    iget-object v1, v1, Lcom/android/camera/fragment/top/X;->p:Landroid/widget/TextView;
+
+    sget-object v2, La0/d;->c:La0/d;
+
+    invoke-virtual {v2, v4, v8}, La0/d;->a(IZ)I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Lcom/android/camera/fragment/top/X;
+
+    iget-object v1, v1, Lcom/android/camera/fragment/top/X;->q:Landroid/widget/TextView;
+
+    sget-object v2, La0/d;->c:La0/d;
+
+    invoke-virtual {v2, v4, v8}, La0/d;->a(IZ)I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    sget-object v1, LC/a2;->f:LC/a2;
+
+    iget-boolean v1, v1, LC/a2;->d:Z
+
+    if-eqz v1, :cond_0
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/ImageView;
+
+    new-instance v2, LC3/V1;
+
+    const/16 v4, 0xd
+
+    invoke-direct {v2, v3, v4}, LC3/V1;-><init>(Ljava/lang/Object;I)V
+
+    const-wide/16 v4, 0x64
+
+    invoke-virtual {v1, v2, v4, v5}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    :cond_0
+    const/16 v1, 0xdf
+
+    if-eq v0, v1, :cond_2
+
+    const/16 v1, 0xe1
+
+    if-eq v0, v1, :cond_1
+
+    goto/16 :goto_9
+
+    :cond_1
+    invoke-static {}, Lt2/c;->h()Ljava/util/ArrayList;
+
+    move-result-object v2
+
+    new-instance v7, Landroidx/recyclerview/widget/GridLayoutManager;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    iget v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
+
+    invoke-direct {v7, v0, v1}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;I)V
+
+    new-instance v0, Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const/4 v6, 0x0
+
+    move-object/from16 v4, p0
+
+    move-object/from16 v5, p0
+
+    invoke-direct/range {v0 .. v6}, Lcom/android/camera/fragment/top/ExtraAdapter;-><init>(Landroid/content/Context;Ljava/util/List;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
+
+    iput-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->f0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    iput-boolean v8, v0, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
+
+    new-instance v0, Lcom/android/camera/fragment/top/FragmentTopMenu$b;
+
+    invoke-direct {v0, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu$b;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
+
+    invoke-virtual {v7, v0}, Landroidx/recyclerview/widget/GridLayoutManager;->setSpanSizeLookup(Landroidx/recyclerview/widget/GridLayoutManager$SpanSizeLookup;)V
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->j0:Landroid/widget/TextView;
+
+    const v1, 0x7f140e01
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v0, v7}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Landroidx/recyclerview/widget/RecyclerView;
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->f0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+
+    goto/16 :goto_9
+
+    :cond_2
+    invoke-static {}, Lu0/b;->Z()Z
+
+    move-result v0
+
+    const/4 v8, 0x0
+
+    if-eqz v0, :cond_3
+
+    goto/16 :goto_0
+
+    :cond_3
+    new-instance v2, Ljava/util/ArrayList;
+
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    sget v0, Lcom/android/camera/module/J;->a:I
+
+    invoke-static {}, LH2/a;->l()Z
+
+    move-result v1
+
+    invoke-static {v1}, Ljava/lang/String;->valueOf(Z)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v4, "getWaterExtraItemBuilder: currentValue > "
+
+    invoke-static {v4, v1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    new-array v5, v8, [Ljava/lang/Object;
+
+    const-string v6, "ExtraTopConfigUtils"
+
+    invoke-static {v6, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-static {}, Lb0/a;->g()Lf0/j;
+
+    move-result-object v4
+
+    const-class v5, Lf0/h;
+
+    invoke-virtual {v4, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Lf0/h;
+
+    invoke-virtual {v4, v0, v1}, Lcom/android/camera/data/data/c;->setComponentValue(ILjava/lang/String;)V
+
+    new-instance v0, Lt2/e$a;
+
+    invoke-direct {v0}, Lt2/e$a;-><init>()V
+
+    const/16 v1, 0xb8
+
+    iput v1, v0, Lt2/e$a;->a:I
+
+    new-instance v1, LAc/x;
+
+    invoke-direct {v1, v4}, LAc/x;-><init>(Ljava/lang/Object;)V
+
+    iput-object v1, v0, Lt2/e$a;->d:Lt2/e$b;
+
+    new-instance v1, Lt2/e;
+
+    invoke-direct {v1, v0}, Lt2/e;-><init>(Lt2/e$a;)V
+
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v0, Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const/4 v6, 0x0
+
+    move-object/from16 v4, p0
+
+    move-object/from16 v5, p0
+
+    invoke-direct/range {v0 .. v6}, Lcom/android/camera/fragment/top/ExtraAdapter;-><init>(Landroid/content/Context;Ljava/util/List;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
+
+    iput-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->e0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    invoke-virtual {v7}, La0/a;->m()Z
+
+    move-result v0
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->e0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    iput-boolean v0, v1, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getItemAnimator()Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
+
+    move-result-object v0
+
+    check-cast v0, Landroidx/recyclerview/widget/SimpleItemAnimator;
+
+    invoke-virtual {v0, v8}, Landroidx/recyclerview/widget/SimpleItemAnimator;->setSupportsChangeAnimations(Z)V
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->e0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    const v1, 0x7f0c000a
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getInteger(I)I
+
+    move-result v0
+
+    new-instance v1, Landroidx/recyclerview/widget/GridLayoutManager;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2, v0}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;I)V
+
+    new-instance v2, Lcom/android/camera/fragment/top/B;
+
+    invoke-direct {v2, v3, v0}, Lcom/android/camera/fragment/top/B;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
+
+    invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/GridLayoutManager;->setSpanSizeLookup(Landroidx/recyclerview/widget/GridLayoutManager$SpanSizeLookup;)V
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v0, v8}, Landroid/view/View;->setFocusable(Z)V
+
+    :goto_0
+    iget-object v0, v3, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "initTopExtraMenu: zfkkkkkkkk > "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v2, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Landroidx/recyclerview/widget/RecyclerView;
+
+    const/4 v4, 0x1
+
+    if-nez v2, :cond_4
+
+    move v2, v4
+
+    goto :goto_1
+
+    :cond_4
+    move v2, v8
+
+    :goto_1
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    new-array v2, v8, [Ljava/lang/Object;
+
+    invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/W;
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    iput-object v3, v0, Lcom/android/camera/fragment/top/W;->a:Lcom/android/camera/fragment/top/FragmentTopMenu;
+
+    invoke-static {}, Lu0/b;->Z()Z
+
+    move-result v5
+
+    const-string v6, "WatermarkTopMenu"
+
+    if-eqz v5, :cond_7
+
+    new-instance v5, Landroidx/recyclerview/widget/GridLayoutManager;
+
+    const/4 v7, 0x2
+
+    invoke-direct {v5, v2, v7}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;I)V
+
+    new-instance v7, Ljava/util/ArrayList;
+
+    invoke-direct {v7}, Ljava/util/ArrayList;-><init>()V
+
+    new-instance v9, LH2/h;
+
+    const v10, 0x7f140f3b
+
+    invoke-virtual {v2, v10}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v11
+
+    const v10, 0x7f080762
+
+    const-string/jumbo v12, "watermark_off"
+
+    const-string/jumbo v13, "watermark_off"
+
+    const/4 v14, 0x0
+
+    invoke-direct/range {v9 .. v14}, LH2/h;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/cam/watermark/b;)V
+
+    invoke-virtual {v7, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    sget-object v9, Ly9/I;->m:Ly9/I;
+
+    iget-boolean v10, v9, Ly9/H;->l:Z
+
+    if-eqz v10, :cond_5
+
+    invoke-virtual {v9}, Ly9/H;->r()V
+
+    :cond_5
+    invoke-virtual {v9, v4}, Ly9/H;->h(Z)Ljava/util/List;
+
+    move-result-object v4
+
+    new-instance v10, LC/I1;
+
+    const/16 v11, 0xd
+
+    invoke-direct {v10, v7, v11}, LC/I1;-><init>(Ljava/lang/Object;I)V
+
+    check-cast v4, Ljava/util/ArrayList;
+
+    invoke-virtual {v4, v10}, Ljava/util/ArrayList;->forEach(Ljava/util/function/Consumer;)V
+
+    invoke-static {}, LY9/o;->c()Z
+
+    move-result v4
+
+    if-nez v4, :cond_6
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    const-string v10, "initWatermarkAdapterSimple: watermark "
+
+    invoke-direct {v4, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v9}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
+
+    move-result-object v10
+
+    invoke-virtual {v10}, Lcom/xiaomi/cam/watermark/b;->W()Ljava/lang/String;
+
+    move-result-object v10
+
+    invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v10, " is on, but not support, turn off it."
+
+    invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    new-array v10, v8, [Ljava/lang/Object;
+
+    invoke-static {v6, v4, v10}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {v9, v8}, Ly9/H;->b(Z)V
+
+    :cond_6
+    new-instance v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopSimpleAdapter;
+
+    invoke-direct {v4, v2, v7}, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopSimpleAdapter;-><init>(Landroid/content/Context;Ljava/util/ArrayList;)V
+
+    iput-object v4, v0, Lcom/android/camera/fragment/top/W;->c:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopSimpleAdapter;
+
+    invoke-virtual {v1, v5}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+
+    iget-object v0, v0, Lcom/android/camera/fragment/top/W;->c:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopSimpleAdapter;
+
+    invoke-virtual {v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+
+    goto/16 :goto_8
+
+    :cond_7
+    invoke-static {}, Ls3/b;->j()Ls3/b;
+
+    move-result-object v5
+
+    iget-object v5, v5, Ls3/b;->a:Ls3/a;
+
+    invoke-interface {v5}, Ls3/a;->b()Landroid/location/Location;
+
+    move-result-object v5
+
+    invoke-static {v5}, Lza/a;->d(Landroid/location/Location;)Ljava/lang/String;
+
+    move-result-object v5
+
+    iput-object v5, v0, Lcom/android/camera/fragment/top/W;->h:Ljava/lang/String;
+
+    invoke-static {v5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_8
+
+    sget-object v5, LJ2/d$c;->a:LJ2/d;
+
+    iget-object v5, v5, LJ2/d;->e:Ljava/lang/String;
+
+    const-string v9, "getLatlngString(...)"
+
+    invoke-static {v5, v9}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object v5, v0, Lcom/android/camera/fragment/top/W;->h:Ljava/lang/String;
+
+    const-string v5, "getLocationData->getLatlngStringCache"
+
+    new-array v9, v8, [Ljava/lang/Object;
+
+    invoke-static {v6, v5, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_8
+    const-string v5, "context"
+
+    invoke-static {v2, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v5, 0x0
+
+    invoke-static {v2, v5}, Ld3/e;->c(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    iput-object v5, v0, Lcom/android/camera/fragment/top/W;->i:Ljava/lang/String;
+
+    const-string v5, "complete_address"
+
+    invoke-static {v2, v5}, Ld3/e;->c(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    iput-object v5, v0, Lcom/android/camera/fragment/top/W;->j:Ljava/lang/String;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    const-string v9, "getLocationData->locationLatlng isEmpty->"
+
+    invoke-direct {v5, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v9, v0, Lcom/android/camera/fragment/top/W;->h:Ljava/lang/String;
+
+    invoke-static {v9}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v9
+
+    invoke-virtual {v5, v9}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v9, ", locationAddress isEmpty->"
+
+    invoke-virtual {v5, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v9, v0, Lcom/android/camera/fragment/top/W;->i:Ljava/lang/String;
+
+    invoke-static {v9}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v9
+
+    invoke-virtual {v5, v9}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v9, ", locationCompleteAddress isEmpty->"
+
+    invoke-virtual {v5, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v9, v0, Lcom/android/camera/fragment/top/W;->j:Ljava/lang/String;
+
+    invoke-static {v9}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v9
+
+    invoke-virtual {v5, v9}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    new-array v9, v8, [Ljava/lang/Object;
+
+    invoke-static {v6, v5, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance v5, Landroidx/recyclerview/widget/LinearLayoutManager;
+
+    invoke-direct {v5, v2, v8, v8}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;IZ)V
+
+    new-instance v6, Ljava/util/ArrayList;
+
+    invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
+
+    sget-object v9, Ly9/I;->m:Ly9/I;
+
+    iget-boolean v10, v9, Ly9/H;->l:Z
+
+    if-eqz v10, :cond_9
+
+    invoke-virtual {v9}, Ly9/H;->r()V
+
+    :cond_9
+    new-instance v10, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-direct {v10, v4}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
+
+    invoke-static {}, LP3/d;->c()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_a
+
+    invoke-static {v2}, Ls3/b;->h(Landroid/content/Context;)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_a
+
+    invoke-static {}, Lcom/android/camera/data/data/s;->Y()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_a
+
+    move v11, v4
+
+    goto :goto_2
+
+    :cond_a
+    move v11, v8
+
+    :goto_2
+    iput-boolean v11, v0, Lcom/android/camera/fragment/top/W;->k:Z
+
+    invoke-virtual {v9, v4}, Ly9/H;->h(Z)Ljava/util/List;
+
+    move-result-object v9
+
+    new-instance v11, Lcom/android/camera/fragment/top/Q;
+
+    invoke-direct {v11, v0, v2, v10, v6}, Lcom/android/camera/fragment/top/Q;-><init>(Lcom/android/camera/fragment/top/W;Landroid/content/Context;Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/ArrayList;)V
+
+    check-cast v9, Ljava/util/ArrayList;
+
+    invoke-virtual {v9, v11}, Ljava/util/ArrayList;->forEach(Ljava/util/function/Consumer;)V
+
+    invoke-virtual {v10}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+
+    move-result v9
+
+    invoke-virtual {v7}, La0/a;->m()Z
+
+    move-result v7
+
+    if-eqz v7, :cond_b
+
+    const v10, 0x7f080dd0
+
+    goto :goto_3
+
+    :cond_b
+    const v10, 0x7f080dd1
+
+    :goto_3
+    invoke-static {v2, v10}, Ld3/c;->b(Landroid/content/Context;I)Landroid/graphics/Bitmap;
+
+    move-result-object v10
+
+    if-nez v10, :cond_c
+
+    goto :goto_5
+
+    :cond_c
+    if-eqz v7, :cond_d
+
+    const v7, 0x7f060023
+
+    goto :goto_4
+
+    :cond_d
+    const v7, 0x7f060b11
+
+    :goto_4
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v11
+
+    const v12, 0x7f071663
+
+    invoke-virtual {v11, v12}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v11
+
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v12
+
+    const v13, 0x7f071662
+
+    invoke-virtual {v12, v13}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v12
+
+    invoke-virtual {v2, v7}, Landroid/content/Context;->getColor(I)I
+
+    move-result v7
+
+    invoke-static {v10, v11, v12, v7}, Ld3/c;->a(Landroid/graphics/Bitmap;III)Landroid/graphics/Bitmap;
+
+    move-result-object v14
+
+    const v7, 0x7f1400cc
+
+    invoke-virtual {v2, v7}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v15
+
+    new-instance v13, LH2/h;
+
+    const/16 v17, 0x0
+
+    const/16 v18, 0x0
+
+    move-object/from16 v16, v15
+
+    invoke-direct/range {v13 .. v18}, LH2/h;-><init>(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/cam/watermark/b;)V
+
+    invoke-virtual {v6, v13}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    iput-boolean v4, v13, LH2/h;->b:Z
+
+    if-eqz v9, :cond_e
+
+    iput-boolean v4, v13, LH2/h;->a:Z
+
+    :cond_e
+    :goto_5
+    new-instance v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
+
+    invoke-direct {v4}, Landroidx/recyclerview/widget/RecyclerView$Adapter;-><init>()V
+
+    iput-object v0, v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->a:Lcom/android/camera/fragment/top/W;
+
+    iput-object v6, v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->b:Ljava/util/ArrayList;
+
+    iput-object v2, v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
+
+    iput-object v1, v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->d:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-static {}, Lcom/android/camera/data/data/j;->X0()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_f
+
+    sget-object v6, LJ2/d$c;->a:LJ2/d;
+
+    const-string v7, "WatermarkTopAdapter"
+
+    invoke-virtual {v6, v7, v4}, LJ2/d;->e(Ljava/lang/String;LH2/b;)V
+
+    invoke-virtual {v6}, LJ2/d;->d()V
+
+    :cond_f
+    iput-object v4, v0, Lcom/android/camera/fragment/top/W;->b:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
+
+    invoke-virtual {v1, v5}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+
+    iget-object v4, v0, Lcom/android/camera/fragment/top/W;->b:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
+
+    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+
+    iget-object v4, v0, Lcom/android/camera/fragment/top/W;->b:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
+
+    move v5, v8
+
+    :goto_6
+    iget-object v6, v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->b:Ljava/util/ArrayList;
+
+    invoke-virtual {v6}, Ljava/util/ArrayList;->size()I
+
+    move-result v7
+
+    if-ge v5, v7, :cond_11
+
+    invoke-virtual {v6, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, LH2/h;
+
+    iget-boolean v6, v6, LH2/h;->a:Z
+
+    if-eqz v6, :cond_10
+
+    move v8, v5
+
+    goto :goto_7
+
+    :cond_10
+    add-int/lit8 v5, v5, 0x1
+
+    goto :goto_6
+
+    :cond_11
+    :goto_7
+    invoke-virtual {v1, v8}, Landroidx/recyclerview/widget/RecyclerView;->scrollToPosition(I)V
+
+    new-instance v1, Lcom/android/camera/fragment/top/W$a;
+
+    invoke-direct {v1, v0, v2}, Lcom/android/camera/fragment/top/W$a;-><init>(Lcom/android/camera/fragment/top/W;Landroid/content/Context;)V
+
+    iput-object v1, v0, Lcom/android/camera/fragment/top/W;->n:Lcom/android/camera/fragment/top/W$a;
+
+    iget-object v0, v0, Lcom/android/camera/fragment/top/W;->m:Landroid/os/Handler;
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    :goto_8
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->j0:Landroid/widget/TextView;
+
+    const v1, 0x7f14105f
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
+
+    sget-object v0, Ly9/I;->m:Ly9/I;
+
+    invoke-virtual {v0}, Ly9/H;->f()Z
+
+    move-result v0
+
+    invoke-virtual {v3, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Qi(Z)V
+
+    :goto_9
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->kj()V
+
+    return-void
+.end method
+
+.method public Lg()Z
+    .locals 1
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->P0:Z
+
+    if-nez v0, :cond_0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->ag()Z
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final Li()V
     .locals 2
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->V()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    invoke-static {}, Lu0/b;->Q()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Cf()I
+    goto :goto_0
+
+    :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Df()I
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
@@ -3394,7 +3380,7 @@
 
     check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     iput v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
@@ -3402,44 +3388,31 @@
 
     invoke-virtual {v1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v0, v1
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
-
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
-
-    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+    invoke-virtual {v1, v0}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     invoke-virtual {v0, p0}, Lcom/android/camera/ui/ShapeBackGroundView;->setCurrentHeight(I)V
 
-    :cond_0
     return-void
 .end method
 
-.method public final N3()V
+.method public final M3()V
     .locals 5
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     if-nez v0, :cond_0
 
@@ -3448,47 +3421,47 @@
     :cond_0
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iput-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v1
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Zi(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->aj(Z)V
 
     iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-virtual {v1, v0}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->wf()V
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v1, v2
 
-    iput v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    iget-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     const/16 v4, 0xdf
 
-    invoke-virtual {p0, v1, v2, v3, v4}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi(Landroid/view/View;Landroid/view/View;ZI)V
+    invoke-virtual {p0, v1, v2, v3, v4}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Pi(Landroid/view/View;Landroid/view/View;ZI)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ki()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Li()V
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     const/4 v2, 0x1
 
-    invoke-virtual {p0, v1, v0, v2}, Lcom/android/camera/fragment/top/FragmentTopMenu;->sf(IZZ)V
+    invoke-virtual {p0, v1, v0, v2}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf(IZZ)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
@@ -3502,322 +3475,321 @@
 .method public final Nf(Z)Z
     .locals 14
 
-    const/4 v0, 0x1
+    const/4 v0, 0x2
 
-    sget-boolean v1, LG7/b;->i:Z
+    const/4 v1, 0x1
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-boolean v2, LI7/c;->i:Z
 
-    invoke-virtual {v1}, LG7/b;->R0()V
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-virtual {v2}, LI7/c;->Q0()V
+
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
+
+    move-result-object v3
+
+    const-class v4, Ld0/w;
+
+    invoke-virtual {v3, v4}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object v3
+
+    new-instance v4, LC/c1;
+
+    invoke-direct {v4, p0, v0}, LC/c1;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v3, v4}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object v3
+
+    sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-virtual {v3, v4}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/Boolean;
+
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v2}, LI7/c;->Q0()V
+
+    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v2
 
-    const-class v3, Lb0/x;
-
-    invoke-virtual {v2, v3}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v2}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->b()Ljava/util/Optional;
 
     move-result-object v2
 
-    new-instance v3, Lc0/a;
+    new-instance v3, LC/b3;
 
-    invoke-direct {v3, p0, v0}, Lc0/a;-><init>(Ljava/lang/Object;I)V
+    const/16 v4, 0x9
+
+    invoke-direct {v3, v4}, LC/b3;-><init>(I)V
 
     invoke-virtual {v2, v3}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object v2
 
-    sget-object v3, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    const/4 v3, 0x0
 
     invoke-virtual {v2, v3}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
-    check-cast v2, Ljava/lang/Boolean;
+    check-cast v2, Ljava/util/List;
 
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f:Ljava/util/List;
 
-    invoke-virtual {v1}, LG7/b;->R0()V
+    iget-object v2, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    move-result-object v1
+    const-string v5, "initTopMenu: mSupportedExtraConfigs = "
 
-    invoke-virtual {v1}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->b()Ljava/util/Optional;
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move-result-object v1
+    iget-object v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f:Ljava/util/List;
 
-    new-instance v2, LA/l;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    const/16 v3, 0x12
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-direct {v2, v3}, LA/l;-><init>(I)V
+    move-result-object v4
 
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+    const/4 v5, 0x0
 
-    move-result-object v1
+    new-array v6, v5, [Ljava/lang/Object;
 
-    const/4 v2, 0x0
+    invoke-static {v2, v4, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f:Ljava/util/List;
 
-    move-result-object v1
+    if-nez v2, :cond_0
 
-    check-cast v1, Ljava/util/List;
-
-    iput-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f:Ljava/util/List;
-
-    iget-object v1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    const-string v4, "initTopMenu: mSupportedExtraConfigs = "
-
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-object v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f:Ljava/util/List;
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    const/4 v4, 0x0
-
-    new-array v5, v4, [Ljava/lang/Object;
-
-    invoke-static {v1, v3, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f:Ljava/util/List;
-
-    if-nez v1, :cond_0
-
-    return v4
+    goto :goto_1
 
     :cond_0
-    new-instance v1, Lcom/android/camera/fragment/top/ExtraAdapter;
+    new-instance v6, Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v6
+    move-result-object v7
 
-    iget-object v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f:Ljava/util/List;
+    iget-object v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f:Ljava/util/List;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
-    move-result v11
-
-    move-object v5, v1
-
-    move-object v8, p0
-
-    move-object v9, p0
+    move-result v12
 
     move-object v10, p0
 
-    invoke-direct/range {v5 .. v11}, Lcom/android/camera/fragment/top/ExtraAdapter;-><init>(Landroid/content/Context;Ljava/util/List;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
+    move-object v11, p0
 
-    iput-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    move-object v9, p0
 
-    sget-object v1, LY/a;->f:LY/a;
+    invoke-direct/range {v6 .. v12}, Lcom/android/camera/fragment/top/ExtraAdapter;-><init>(Landroid/content/Context;Ljava/util/List;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
 
-    invoke-virtual {v1}, LY/a;->m()Z
+    iput-object v6, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
-    move-result v1
+    sget-object p0, La0/a;->f:La0/a;
 
-    iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    invoke-virtual {p0}, La0/a;->m()Z
 
-    iput-boolean v1, v3, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
+    move-result p0
 
-    move v1, v4
+    iget-object v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
-    move v5, v1
+    iput-boolean p0, v2, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
+
+    move p0, v5
+
+    move v4, p0
 
     :goto_0
-    iget-object v6, v3, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
+    iget-object v6, v2, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
 
     invoke-interface {v6}, Ljava/util/List;->size()I
 
     move-result v6
 
-    const/4 v7, 0x2
+    if-ge p0, v6, :cond_2
 
-    if-ge v1, v6, :cond_2
-
-    invoke-virtual {v3, v1}, Lcom/android/camera/fragment/top/ExtraAdapter;->getItemViewType(I)I
+    invoke-virtual {v2, p0}, Lcom/android/camera/fragment/top/ExtraAdapter;->getItemViewType(I)I
 
     move-result v6
 
-    if-ne v7, v6, :cond_1
+    if-ne v0, v6, :cond_1
 
-    add-int/2addr v5, v0
+    add-int/2addr v4, v1
 
     :cond_1
-    add-int/2addr v1, v0
+    add-int/2addr p0, v1
 
     goto :goto_0
 
     :cond_2
-    if-nez v5, :cond_3
+    if-nez v4, :cond_3
 
-    return v4
+    :goto_1
+    return v5
 
     :cond_3
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q:Landroid/view/ViewGroup;
+    iget-object p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q:Landroid/view/ViewGroup;
 
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:F
+    iget v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:F
 
-    invoke-virtual {v1, v3}, Landroid/view/View;->setScaleY(F)V
+    invoke-virtual {p0, v2}, Landroid/view/View;->setScaleY(F)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q:Landroid/view/ViewGroup;
+    iget-object p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q:Landroid/view/ViewGroup;
 
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:F
+    iget v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:F
 
-    invoke-virtual {v1, v3}, Landroid/view/View;->setScaleX(F)V
+    invoke-virtual {p0, v2}, Landroid/view/View;->setScaleX(F)V
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
-    move-result v1
+    move-result p0
 
-    const v3, 0x7f071221
+    const v2, 0x7f071221
 
-    if-eqz v1, :cond_4
+    if-eqz p0, :cond_4
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
-    move-result-object p1
+    move-result-object p0
 
-    const v1, 0x7f0c0033
+    const p1, 0x7f0c0033
 
-    invoke-virtual {p1, v1}, Landroid/content/res/Resources;->getInteger(I)I
+    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getInteger(I)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iput p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
-    goto/16 :goto_4
+    goto/16 :goto_5
 
     :cond_4
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
-    move-result v1
+    move-result p0
 
-    if-eqz v1, :cond_6
+    if-eqz p0, :cond_6
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    const p1, 0x7f0c000c
+
+    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getInteger(I)I
+
+    move-result p0
+
+    iput p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+
+    iget-object p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/widget/FrameLayout$LayoutParams;
+
+    invoke-static {}, Lu0/b;->y()Landroid/graphics/Rect;
 
     move-result-object p1
 
-    const v1, 0x7f0c000c
+    if-nez p1, :cond_5
 
-    invoke-virtual {p1, v1}, Landroid/content/res/Resources;->getInteger(I)I
-
-    move-result p1
-
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
-
-    check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
-
-    invoke-static {}, Ls0/b;->y()Landroid/graphics/Rect;
-
-    move-result-object v1
-
-    if-nez v1, :cond_5
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v1
 
     const v6, 0x7f071204
 
-    invoke-virtual {v1, v6}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    invoke-virtual {p1, v6}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
-    move-result v1
-
-    goto :goto_1
-
-    :cond_5
-    invoke-static {}, Ls0/b;->y()Landroid/graphics/Rect;
-
-    move-result-object v1
-
-    iget v1, v1, Landroid/graphics/Rect;->right:I
-
-    :goto_1
-    iput v1, p1, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v1
-
-    const v6, 0x7f071220
-
-    invoke-virtual {v1, v6}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
-
-    move-result v1
-
-    iput v1, p1, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v1
-
-    invoke-virtual {v1, v3}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
-
-    move-result v1
-
-    iput v1, p1, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v1, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {p1, v4, v4, v4, v4}, Landroid/view/View;->setPadding(IIII)V
-
-    goto/16 :goto_4
-
-    :cond_6
-    invoke-static {}, Ls0/b;->Z()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_9
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    iget-object v1, v1, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
-
-    invoke-interface {v1}, Ljava/util/List;->size()I
-
-    move-result v1
-
-    const/4 v6, 0x5
-
-    if-ge v1, v6, :cond_7
-
-    move v1, v0
+    move-result p1
 
     goto :goto_2
 
-    :cond_7
-    move v1, v4
+    :cond_5
+    invoke-static {}, Lu0/b;->y()Landroid/graphics/Rect;
+
+    move-result-object p1
+
+    iget p1, p1, Landroid/graphics/Rect;->right:I
 
     :goto_2
-    if-eqz v1, :cond_8
+    iput p1, p0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    const v6, 0x7f071220
+
+    invoke-virtual {p1, v6}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+
+    move-result p1
+
+    iput p1, p0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+
+    move-result p1
+
+    iput p1, p0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {p1, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    iget-object p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {p0, v5, v5, v5, v5}, Landroid/view/View;->setPadding(IIII)V
+
+    goto/16 :goto_5
+
+    :cond_6
+    invoke-static {}, Lu0/b;->Z()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_9
+
+    iget-object p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    iget-object p0, p0, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
+
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    move-result p0
+
+    const/4 v6, 0x5
+
+    if-ge p0, v6, :cond_7
+
+    move p0, v1
+
+    goto :goto_3
+
+    :cond_7
+    move p0, v5
+
+    :goto_3
+    if-eqz p0, :cond_8
 
     if-nez p1, :cond_8
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
 
@@ -3827,22 +3799,22 @@
 
     move-result p1
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iput p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iput v1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
-    iget-object v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+    iget-object v6, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
     iput p1, v6, Lcom/android/camera/ui/ShapeBackGroundView;->y:I
 
-    iput v0, v6, Lcom/android/camera/ui/ShapeBackGroundView;->C:I
+    iput v1, v6, Lcom/android/camera/ui/ShapeBackGroundView;->C:I
 
     invoke-virtual {v6}, Landroid/view/View;->invalidate()V
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_8
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
 
@@ -3852,9 +3824,9 @@
 
     move-result p1
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iput p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
 
@@ -3864,134 +3836,134 @@
 
     move-result p1
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iput p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
-    :goto_3
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+    :goto_4
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {p1, v4, v4, v4, v4}, Landroid/view/View;->setPadding(IIII)V
+    invoke-virtual {p1, v5, v5, v5, v5}, Landroid/view/View;->setPadding(IIII)V
 
-    iget p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iget p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
-    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iget v6, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
     mul-int/2addr p1, v6
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iput p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+
+    goto :goto_6
+
+    :cond_9
+    invoke-static {}, Lu0/b;->V()Z
+
+    move-result p0
+
+    const p1, 0x7f0c000a
+
+    if-eqz p0, :cond_a
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getInteger(I)I
+
+    move-result p0
+
+    iput p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+
+    iget-object p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {p0, v5, v5, v5, v5}, Landroid/view/View;->setPadding(IIII)V
 
     goto :goto_5
 
-    :cond_9
-    invoke-static {}, Ls0/b;->V()Z
-
-    move-result p1
-
-    const v1, 0x7f0c000a
-
-    if-eqz p1, :cond_a
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p1
-
-    invoke-virtual {p1, v1}, Landroid/content/res/Resources;->getInteger(I)I
-
-    move-result p1
-
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {p1, v4, v4, v4, v4}, Landroid/view/View;->setPadding(IIII)V
-
-    goto :goto_4
-
     :cond_a
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
-    move-result p1
+    move-result p0
 
-    if-eqz p1, :cond_b
+    if-eqz p0, :cond_b
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {p1, v4, v4, v4, v4}, Landroid/view/View;->setPadding(IIII)V
+    invoke-virtual {p0, v5, v5, v5, v5}, Landroid/view/View;->setPadding(IIII)V
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p1, v1}, Landroid/content/res/Resources;->getInteger(I)I
+    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getInteger(I)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iput p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_b
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p1, v1}, Landroid/content/res/Resources;->getInteger(I)I
+    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getInteger(I)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
-
-    :goto_4
-    move v1, v4
+    iput p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
     :goto_5
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    move p0, v5
+
+    :goto_6
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     iget-object v6, p1, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
 
-    const/4 v8, -0x1
+    const/4 v7, -0x1
 
-    move v9, v4
+    move v8, v5
 
-    move v10, v9
+    move v10, v8
 
-    move v11, v8
+    move v11, v7
 
-    :goto_6
+    :goto_7
     invoke-interface {v6}, Ljava/util/List;->size()I
 
     move-result v12
 
-    if-ge v9, v12, :cond_f
+    if-ge v8, v12, :cond_f
 
-    invoke-virtual {p1, v9}, Lcom/android/camera/fragment/top/ExtraAdapter;->getItemViewType(I)I
+    invoke-virtual {p1, v8}, Lcom/android/camera/fragment/top/ExtraAdapter;->getItemViewType(I)I
 
     move-result v12
 
-    if-ne v12, v0, :cond_c
+    if-ne v12, v1, :cond_c
 
-    add-int/2addr v10, v0
+    add-int/2addr v10, v1
 
-    if-ne v11, v8, :cond_e
+    if-ne v11, v7, :cond_e
 
     invoke-interface {v6}, Ljava/util/List;->size()I
 
     move-result v12
 
-    sub-int/2addr v12, v0
+    sub-int/2addr v12, v1
 
-    if-ne v9, v12, :cond_e
+    if-ne v8, v12, :cond_e
 
     move v11, v10
 
-    goto :goto_7
+    goto :goto_8
 
     :cond_c
-    if-ne v11, v8, :cond_d
+    if-ne v11, v7, :cond_d
 
     move v11, v10
 
     :cond_d
-    sub-int v12, v9, v11
+    sub-int v12, v8, v11
 
     iget v13, p1, Lcom/android/camera/fragment/top/ExtraAdapter;->a:I
 
@@ -3999,20 +3971,20 @@
 
     if-nez v12, :cond_e
 
-    add-int/2addr v10, v0
+    add-int/2addr v10, v1
 
     :cond_e
-    :goto_7
-    add-int/2addr v9, v0
+    :goto_8
+    add-int/2addr v8, v1
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_f
     sub-int/2addr v10, v11
 
-    iput v10, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g:I
+    iput v10, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->g:I
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     iget-object p1, p1, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
 
@@ -4020,408 +3992,471 @@
 
     move-result p1
 
-    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iget v6, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
     mul-int/lit8 v6, v6, 0x4
 
     if-le p1, v6, :cond_10
 
-    move p1, v0
+    move p1, v1
 
-    goto :goto_8
+    goto :goto_9
 
     :cond_10
-    move p1, v4
+    move p1, v5
 
-    :goto_8
-    iput-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Z
+    :goto_9
+    iput-boolean p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->P0:Z
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->R0:Lcom/android/camera/fragment/top/MenuItemDecoration;
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Lcom/android/camera/fragment/top/MenuItemDecoration;
 
     if-nez p1, :cond_11
 
     new-instance p1, Lcom/android/camera/fragment/top/MenuItemDecoration;
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v6
 
     invoke-direct {p1, v6}, Lcom/android/camera/fragment/top/MenuItemDecoration;-><init>(Landroid/content/Context;)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->R0:Lcom/android/camera/fragment/top/MenuItemDecoration;
+    iput-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Lcom/android/camera/fragment/top/MenuItemDecoration;
 
     :cond_11
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Z
+    iget-boolean p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->P0:Z
 
     if-nez p1, :cond_13
 
-    if-eqz v1, :cond_12
-
-    goto :goto_9
-
-    :cond_12
-    new-instance p1, Landroidx/recyclerview/widget/GridLayoutManager;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v1
-
-    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
-
-    invoke-direct {p1, v1, v6}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;I)V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    iget-object v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->R0:Lcom/android/camera/fragment/top/MenuItemDecoration;
-
-    invoke-virtual {v1, v6}, Landroidx/recyclerview/widget/RecyclerView;->removeItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
+    if-eqz p0, :cond_12
 
     goto :goto_a
 
-    :cond_13
-    :goto_9
-    iget p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    :cond_12
+    new-instance p0, Landroidx/recyclerview/widget/GridLayoutManager;
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g:I
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    new-instance p1, Landroidx/recyclerview/widget/GridLayoutManager;
+    move-result-object p1
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    iget v6, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
-    move-result-object v6
+    invoke-direct {p0, p1, v6}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;I)V
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-direct {p1, v6, v8}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;I)V
+    iget-object v6, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Lcom/android/camera/fragment/top/MenuItemDecoration;
 
-    invoke-virtual {p1, v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->setOrientation(I)V
-
-    if-nez v1, :cond_14
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    iget-object v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->R0:Lcom/android/camera/fragment/top/MenuItemDecoration;
-
-    invoke-virtual {v1, v6}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
-
-    :cond_14
-    :goto_a
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    iget-boolean v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Z
-
-    xor-int/2addr v6, v0
-
-    invoke-virtual {v1, v6}, Lcom/android/camera/ui/ShapeBackGroundView;->setIsNeedDividingLine(Z)V
-
-    invoke-static {}, Ls0/b;->Y()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_15
-
-    sget v1, Ls0/e;->f:I
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v6
-
-    invoke-virtual {v6, v3}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
-
-    move-result v6
-
-    sub-int/2addr v1, v6
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v6
-
-    const v8, 0x7f07121f
-
-    invoke-virtual {v6, v8}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
-
-    move-result v6
-
-    sub-int/2addr v1, v6
+    invoke-virtual {p1, v6}, Landroidx/recyclerview/widget/RecyclerView;->removeItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
 
     goto :goto_b
 
-    :cond_15
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g:I
+    :cond_13
+    :goto_a
+    iget p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
-    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iput p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->g:I
 
-    mul-int/2addr v1, v6
+    new-instance p1, Landroidx/recyclerview/widget/GridLayoutManager;
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v6
+
+    iget v7, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+
+    invoke-direct {p1, v6, v7}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;I)V
+
+    invoke-virtual {p1, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->setOrientation(I)V
+
+    if-nez p0, :cond_14
+
+    iget-object p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    iget-object v6, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Lcom/android/camera/fragment/top/MenuItemDecoration;
+
+    invoke-virtual {p0, v6}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
+
+    :cond_14
+    move-object p0, p1
 
     :goto_b
-    iput v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Cf()I
+    iget-boolean v6, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->P0:Z
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->ej()V
+    xor-int/2addr v6, v1
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+    invoke-virtual {p1, v6}, Lcom/android/camera/ui/ShapeBackGroundView;->setIsNeedDividingLine(Z)V
 
-    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-static {}, Lu0/b;->Y()Z
 
-    move-result-object v1
+    move-result p1
 
-    check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
+    if-eqz p1, :cond_15
 
-    invoke-static {}, Ls0/b;->Y()Z
+    sget p1, Lu0/d;->f:I
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v6
+
+    invoke-virtual {v6, v2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+
+    move-result v6
+
+    sub-int/2addr p1, v6
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v6
+
+    const v7, 0x7f07121f
+
+    invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+
+    move-result v6
+
+    sub-int/2addr p1, v6
+
+    goto :goto_c
+
+    :cond_15
+    iget p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->g:I
+
+    iget v6, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+
+    mul-int/2addr p1, v6
+
+    :goto_c
+    iput p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+
+    invoke-virtual {v9}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Df()I
+
+    invoke-virtual {v9}, Lcom/android/camera/fragment/top/FragmentTopMenu;->fj()V
+
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
+
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v6
 
     if-eqz v6, :cond_16
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
-    invoke-virtual {v6, v3}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    invoke-virtual {v6, v2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
-    move-result v3
-
-    goto :goto_c
-
-    :cond_16
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
-
-    :goto_c
-    iput v3, v1, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
-
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
-
-    iput v3, v1, Landroid/widget/FrameLayout$LayoutParams;->height:I
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-static {}, Ls0/b;->Y()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_17
-
-    sget v3, Ls0/e;->g:I
+    move-result v2
 
     goto :goto_d
 
-    :cond_17
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    :cond_16
+    iget v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     :goto_d
-    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iput v2, p1, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    invoke-virtual {v1, v3, v6}, Lcom/android/camera/ui/ShapeBackGroundView;->e(II)V
+    iget v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+    iput v2, p1, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    invoke-virtual {v1, v3}, Lcom/android/camera/ui/ShapeBackGroundView;->setItemRowHeight(I)V
+    invoke-static {}, Lu0/b;->Y()Z
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+    move-result v2
 
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    if-eqz v2, :cond_17
 
-    invoke-virtual {v1, v3}, Lcom/android/camera/ui/ShapeBackGroundView;->setItemWidth(I)V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    const/16 v3, 0x11
-
-    invoke-virtual {v1, v3}, Lcom/android/camera/ui/ShapeBackGroundView;->setGravity(I)V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/view/ViewGroup$MarginLayoutParams;
-
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
-
-    iput v3, v1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
-
-    iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-virtual {v3, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
-
-    invoke-virtual {v1, v3}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
-
-    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
-
-    invoke-static {}, Ls0/b;->Y()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_18
-
-    sget v3, Ls0/e;->f:I
+    sget v2, Lu0/d;->g:I
 
     goto :goto_e
 
-    :cond_18
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    :cond_17
+    iget v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     :goto_e
-    iput v3, v1, Landroid/widget/FrameLayout$LayoutParams;->height:I
+    iget v6, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    invoke-virtual {p1, v2, v6}, Lcom/android/camera/ui/ShapeBackGroundView;->e(II)V
 
-    iput v3, v1, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
+    iget v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
 
-    invoke-virtual {v3, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {p1, v2}, Lcom/android/camera/ui/ShapeBackGroundView;->setItemRowHeight(I)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView;->getRecycledViewPool()Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;
+    iget v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
-    move-result-object v1
+    invoke-virtual {p1, v2}, Lcom/android/camera/ui/ShapeBackGroundView;->setItemWidth(I)V
 
-    invoke-virtual {v1, v7, v5}, Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;->setMaxRecycledViews(II)V
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+    const/16 v2, 0x11
 
-    invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
+    invoke-virtual {p1, v2}, Lcom/android/camera/ui/ShapeBackGroundView;->setGravity(I)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
-
-    new-instance v1, Lcom/android/camera/fragment/top/FragmentTopMenu$e;
-
-    invoke-direct {v1, p0}, Lcom/android/camera/fragment/top/FragmentTopMenu$e;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
-
-    invoke-virtual {p1, v1}, Landroidx/recyclerview/widget/GridLayoutManager;->setSpanSizeLookup(Landroidx/recyclerview/widget/GridLayoutManager$SpanSizeLookup;)V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v1, p1}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {p1, v4}, Landroid/view/View;->setFocusable(Z)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->T0:Lcom/android/camera/fragment/top/MenuGridSnapHelper;
-
-    if-nez p1, :cond_19
-
-    new-instance p1, Lcom/android/camera/fragment/top/MenuGridSnapHelper;
-
-    invoke-direct {p1}, Lcom/android/camera/fragment/top/MenuGridSnapHelper;-><init>()V
-
-    iput-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->T0:Lcom/android/camera/fragment/top/MenuGridSnapHelper;
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {p1, v1}, Lcom/android/camera/fragment/top/MenuGridSnapHelper;->attachToRecyclerView(Landroidx/recyclerview/widget/RecyclerView;)V
-
-    :cond_19
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Z
-
-    if-eqz p1, :cond_1a
-
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object p1
 
-    const-string v1, "pref_select_zoom_ratio_by_user_key"
+    check-cast p1, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-virtual {p1, v1, v0}, Lea/a;->g(Ljava/lang/String;Z)Z
+    iget v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    move-result p1
+    iput v2, p1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    if-eqz p1, :cond_1a
+    iget-object v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    invoke-static {v1, v4}, LA/N;->i(Ljava/lang/String;Z)V
+    invoke-virtual {v2, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iput-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->S0:Z
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    iget-object p1, p1, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
+    invoke-virtual {p1, v2}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
 
-    invoke-interface {p1}, Ljava/util/List;->size()I
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
 
-    move-result p1
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    sub-int/2addr p1, v0
+    move-result-object p1
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    div-int/2addr p1, v1
+    invoke-static {}, Lu0/b;->Y()Z
 
-    add-int/lit8 p1, p1, -0x3
+    move-result v2
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    if-eqz v2, :cond_18
 
-    mul-int/2addr p1, v1
+    sget v2, Lu0/d;->f:I
 
-    new-instance v1, Ljava/util/concurrent/atomic/AtomicInteger;
+    goto :goto_f
 
-    invoke-direct {v1}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
+    :cond_18
+    iget v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
-    new-instance v2, Ljava/util/concurrent/atomic/AtomicBoolean;
+    :goto_f
+    iput v2, p1, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    invoke-direct {v2, v4}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
+    iget v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    filled-new-array {v4, p1}, [I
+    iput v2, p1, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    move-result-object v3
+    iget-object v2, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
 
-    invoke-static {v3}, Landroid/animation/ValueAnimator;->ofInt([I)Landroid/animation/ValueAnimator;
+    invoke-virtual {v2, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    move-result-object v3
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v3, v0}, Landroid/animation/ValueAnimator;->setRepeatCount(I)V
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->getRecycledViewPool()Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;
 
-    invoke-virtual {v3, v0}, Landroid/animation/ValueAnimator;->setRepeatMode(I)V
+    move-result-object p1
 
-    const-wide/16 v4, 0x1f4
+    invoke-virtual {p1, v0, v4}, Landroidx/recyclerview/widget/RecyclerView$RecycledViewPool;->setMaxRecycledViews(II)V
 
-    invoke-virtual {v3, v4, v5}, Landroid/animation/ValueAnimator;->setStartDelay(J)V
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v4, Lij/g;
+    invoke-virtual {p1, v3}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
 
-    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v3, v4}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    iget-object v0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
-    new-instance v4, Lcom/android/camera/fragment/top/A;
+    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    invoke-direct {v4, p0, v1, v2, p1}, Lcom/android/camera/fragment/top/A;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicBoolean;I)V
+    new-instance p1, Lcom/android/camera/fragment/top/FragmentTopMenu$e;
 
-    invoke-virtual {v3, v4}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-direct {p1, v9}, Lcom/android/camera/fragment/top/FragmentTopMenu$e;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
+
+    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/GridLayoutManager;->setSpanSizeLookup(Landroidx/recyclerview/widget/GridLayoutManager$SpanSizeLookup;)V
+
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+
+    iget-object p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {p0, v5}, Landroid/view/View;->setFocusable(Z)V
+
+    iget-object p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->S0:Lcom/android/camera/fragment/top/MenuGridSnapHelper;
+
+    if-nez p0, :cond_19
+
+    new-instance p0, Lcom/android/camera/fragment/top/MenuGridSnapHelper;
+
+    invoke-direct {p0}, Lcom/android/camera/fragment/top/MenuGridSnapHelper;-><init>()V
+
+    iput-object p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->S0:Lcom/android/camera/fragment/top/MenuGridSnapHelper;
+
+    iget-object p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/top/MenuGridSnapHelper;->attachToRecyclerView(Landroidx/recyclerview/widget/RecyclerView;)V
+
+    :cond_19
+    iget-boolean p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->P0:Z
+
+    if-eqz p0, :cond_1a
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object p0
+
+    const-string p1, "pref_select_zoom_ratio_by_user_key"
+
+    invoke-virtual {p0, p1, v1}, Lga/a;->g(Ljava/lang/String;Z)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1a
+
+    invoke-static {p1, v5}, LC/G;->f(Ljava/lang/String;Z)V
+
+    iput-boolean v1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->R0:Z
+
+    iget-object p0, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    iget-object p0, p0, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
+
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    move-result p0
+
+    sub-int/2addr p0, v1
+
+    iget p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+
+    div-int/2addr p0, p1
+
+    add-int/lit8 p0, p0, -0x3
+
+    iget p1, v9, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+
+    mul-int/2addr p0, p1
+
+    new-instance p1, Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-direct {p1}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
+
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-direct {v0, v5}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
+
+    filled-new-array {v5, p0}, [I
+
+    move-result-object v2
+
+    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofInt([I)Landroid/animation/ValueAnimator;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v1}, Landroid/animation/ValueAnimator;->setRepeatCount(I)V
+
+    invoke-virtual {v2, v1}, Landroid/animation/ValueAnimator;->setRepeatMode(I)V
+
+    const-wide/16 v3, 0x1f4
+
+    invoke-virtual {v2, v3, v4}, Landroid/animation/ValueAnimator;->setStartDelay(J)V
+
+    new-instance v3, Lmj/g;
+
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+
+    invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    new-instance v3, Lcom/android/camera/fragment/top/y;
+
+    invoke-direct {v3, v9, p1, v0, p0}, Lcom/android/camera/fragment/top/y;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicBoolean;I)V
+
+    invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     const-wide/16 p0, 0x514
 
-    invoke-virtual {v3, p0, p1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    invoke-virtual {v2, p0, p1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
     move-result-object p0
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
     :cond_1a
-    return v0
+    return v1
 .end method
 
-.method public final Ni()Z
+.method public final Ni()V
+    .locals 2
+
+    invoke-static {}, Lu0/b;->P()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Df()I
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
+
+    iput v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
+
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+
+    sub-int/2addr v0, v1
+
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
+
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
+
+    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
+
+    invoke-virtual {v0, p0}, Lcom/android/camera/ui/ShapeBackGroundView;->setCurrentHeight(I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final Oi()Z
     .locals 4
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -4446,7 +4481,7 @@
 
     iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->a:Z
 
-    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ug()Z
+    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->fh()Z
 
     move-result v2
 
@@ -4462,7 +4497,7 @@
 
     if-eqz v1, :cond_1
 
-    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ug()Z
+    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->fh()Z
 
     move-result v2
 
@@ -4472,12 +4507,12 @@
 
     iput v3, v1, Lcom/android/camera/ui/ShapeBackGroundView;->H:I
 
-    iput-boolean v2, v1, Lcom/android/camera/ui/ShapeBackGroundView;->d0:Z
+    iput-boolean v2, v1, Lcom/android/camera/ui/ShapeBackGroundView;->c0:Z
 
     invoke-virtual {v1}, Landroid/view/View;->invalidate()V
 
     :cond_1
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->R0:Lcom/android/camera/fragment/top/MenuItemDecoration;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Lcom/android/camera/fragment/top/MenuItemDecoration;
 
     if-eqz v1, :cond_2
 
@@ -4486,7 +4521,7 @@
     iput v2, v1, Lcom/android/camera/fragment/top/MenuItemDecoration;->h:I
 
     :cond_2
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     if-eqz v1, :cond_3
 
@@ -4496,21 +4531,21 @@
 
     iput v2, v1, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
     :cond_3
     const/16 v1, 0xb0
 
-    iput v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
+    iput v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->T0:I
 
     :cond_4
     return v0
 .end method
 
-.method public final Oi(Landroid/view/View;Landroid/view/View;ZI)V
-    .locals 17
+.method public final Pi(Landroid/view/View;Landroid/view/View;ZI)V
+    .locals 16
 
     move-object/from16 v0, p0
 
@@ -4539,9 +4574,9 @@
 
     move-result-object v7
 
-    check-cast v7, Lr2/f;
+    check-cast v7, Lt2/e;
 
-    iget v7, v7, Lr2/f;->c:I
+    iget v7, v7, Lt2/e;->c:I
 
     if-ne v7, v2, :cond_0
 
@@ -4556,11 +4591,11 @@
     const/4 v6, -0x1
 
     :goto_1
-    iget v5, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iget v5, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
     rem-int v7, v6, v5
 
-    iget v8, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iget v8, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
     mul-int/2addr v7, v8
 
@@ -4586,7 +4621,7 @@
 
     add-float/2addr v6, v7
 
-    iget v5, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iget v5, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
 
     int-to-float v5, v5
 
@@ -4598,9 +4633,9 @@
 
     if-eqz p3, :cond_2
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->clearAnimation()V
+    invoke-virtual {v1}, Landroid/view/View;->clearAnimation()V
 
-    new-instance v0, Landroid/view/animation/ScaleAnimation;
+    new-instance v9, Landroid/view/animation/ScaleAnimation;
 
     const v10, 0x3e4ccccd    # 0.2f
 
@@ -4610,96 +4645,94 @@
 
     const/high16 v13, 0x3f800000    # 1.0f
 
-    move-object v9, v0
-
     invoke-direct/range {v9 .. v15}, Landroid/view/animation/ScaleAnimation;-><init>(FFFFFF)V
 
-    invoke-virtual {v0, v6, v7}, Landroid/view/animation/Animation;->setDuration(J)V
+    invoke-virtual {v9, v6, v7}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    new-instance v2, Landroid/view/animation/AlphaAnimation;
+    new-instance v0, Landroid/view/animation/AlphaAnimation;
 
-    invoke-direct {v2, v5, v8}, Landroid/view/animation/AlphaAnimation;-><init>(FF)V
+    invoke-direct {v0, v5, v8}, Landroid/view/animation/AlphaAnimation;-><init>(FF)V
 
-    const-wide/16 v5, 0xc8
+    const-wide/16 v2, 0xc8
 
-    invoke-virtual {v2, v5, v6}, Landroid/view/animation/Animation;->setDuration(J)V
+    invoke-virtual {v0, v2, v3}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    new-instance v3, Landroid/view/animation/AnimationSet;
+    new-instance v2, Landroid/view/animation/AnimationSet;
 
-    invoke-direct {v3, v4}, Landroid/view/animation/AnimationSet;-><init>(Z)V
+    invoke-direct {v2, v4}, Landroid/view/animation/AnimationSet;-><init>(Z)V
 
-    new-instance v4, Lij/g;
+    new-instance v3, Lmj/g;
 
-    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {v3, v4}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
+    invoke-virtual {v2, v3}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
 
-    invoke-virtual {v3, v2}, Landroid/view/animation/AnimationSet;->addAnimation(Landroid/view/animation/Animation;)V
+    invoke-virtual {v2, v0}, Landroid/view/animation/AnimationSet;->addAnimation(Landroid/view/animation/Animation;)V
 
-    invoke-virtual {v3, v0}, Landroid/view/animation/AnimationSet;->addAnimation(Landroid/view/animation/Animation;)V
+    invoke-virtual {v2, v9}, Landroid/view/animation/AnimationSet;->addAnimation(Landroid/view/animation/Animation;)V
 
-    invoke-virtual {v1, v3}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
+    invoke-virtual {v1, v2}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
 
     const/16 v0, 0x8
 
-    move-object/from16 v13, p2
+    move-object/from16 v9, p2
 
-    invoke-virtual {v13, v0}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v9, v0}, Landroid/view/View;->setVisibility(I)V
 
-    goto/16 :goto_4
+    return-void
 
     :cond_2
-    move-object/from16 v13, p2
+    move-object/from16 v9, p2
 
-    move v9, v3
+    move v10, v3
 
     :goto_2
-    iget-object v10, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v11, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
-    iget-object v10, v10, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
+    iget-object v11, v11, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
 
-    invoke-interface {v10}, Ljava/util/List;->size()I
+    invoke-interface {v11}, Ljava/util/List;->size()I
 
-    move-result v10
+    move-result v11
 
-    if-ge v9, v10, :cond_4
+    if-ge v10, v11, :cond_4
 
-    iget-object v10, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v11, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v10, v9}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v10
-
-    if-eqz v10, :cond_3
-
-    iget-object v10, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v10, v9}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v10
-
-    invoke-virtual {v10}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    invoke-virtual {v11, v10}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v11
 
-    check-cast v11, Lr2/f;
-
     if-eqz v11, :cond_3
 
-    iget v11, v11, Lr2/f;->c:I
+    iget-object v11, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    if-ne v11, v2, :cond_3
+    invoke-virtual {v11, v10}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v11
+
+    invoke-virtual {v11}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, Lt2/e;
+
+    if-eqz v12, :cond_3
+
+    iget v12, v12, Lt2/e;->c:I
+
+    if-ne v12, v2, :cond_3
 
     const v0, 0x7f0b0331
 
-    invoke-virtual {v10, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v11, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v0
 
     goto :goto_3
 
     :cond_3
-    add-int/2addr v9, v4
+    add-int/2addr v10, v4
 
     goto :goto_2
 
@@ -4707,9 +4740,9 @@
     iget-object v0, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
     :goto_3
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->clearAnimation()V
+    invoke-virtual {v1}, Landroid/view/View;->clearAnimation()V
 
-    new-instance v2, Landroid/view/animation/ScaleAnimation;
+    new-instance v9, Landroid/view/animation/ScaleAnimation;
 
     const/high16 v10, 0x3f800000    # 1.0f
 
@@ -4717,39 +4750,35 @@
 
     const/high16 v12, 0x3f800000    # 1.0f
 
-    const v16, 0x3e4ccccd    # 0.2f
-
-    move-object v9, v2
-
-    move/from16 v13, v16
+    const v13, 0x3e4ccccd    # 0.2f
 
     invoke-direct/range {v9 .. v15}, Landroid/view/animation/ScaleAnimation;-><init>(FFFFFF)V
 
-    invoke-virtual {v2, v6, v7}, Landroid/view/animation/Animation;->setDuration(J)V
+    invoke-virtual {v9, v6, v7}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    new-instance v6, Landroid/view/animation/AlphaAnimation;
+    new-instance v2, Landroid/view/animation/AlphaAnimation;
 
-    invoke-direct {v6, v8, v5}, Landroid/view/animation/AlphaAnimation;-><init>(FF)V
+    invoke-direct {v2, v8, v5}, Landroid/view/animation/AlphaAnimation;-><init>(FF)V
 
-    const-wide/16 v7, 0x64
+    const-wide/16 v5, 0x64
 
-    invoke-virtual {v6, v7, v8}, Landroid/view/animation/Animation;->setDuration(J)V
+    invoke-virtual {v2, v5, v6}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    new-instance v5, Landroid/view/animation/AnimationSet;
+    new-instance v7, Landroid/view/animation/AnimationSet;
 
-    invoke-direct {v5, v4}, Landroid/view/animation/AnimationSet;-><init>(Z)V
+    invoke-direct {v7, v4}, Landroid/view/animation/AnimationSet;-><init>(Z)V
 
-    new-instance v9, Lij/g;
+    new-instance v8, Lmj/g;
 
-    invoke-direct {v9}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v8}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {v5, v9}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
+    invoke-virtual {v7, v8}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
 
-    invoke-virtual {v5, v6}, Landroid/view/animation/AnimationSet;->addAnimation(Landroid/view/animation/Animation;)V
+    invoke-virtual {v7, v2}, Landroid/view/animation/AnimationSet;->addAnimation(Landroid/view/animation/Animation;)V
 
-    invoke-virtual {v5, v2}, Landroid/view/animation/AnimationSet;->addAnimation(Landroid/view/animation/Animation;)V
+    invoke-virtual {v7, v9}, Landroid/view/animation/AnimationSet;->addAnimation(Landroid/view/animation/Animation;)V
 
-    invoke-virtual {v1, v5}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
+    invoke-virtual {v1, v7}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
 
     new-instance v1, Lmiuix/animation/controller/AnimState;
 
@@ -4759,49 +4788,49 @@
 
     sget-object v2, Lmiuix/animation/property/ViewProperty;->ALPHA:Lmiuix/animation/property/ViewProperty;
 
-    const-wide/16 v5, 0x0
+    const-wide/16 v7, 0x0
 
-    invoke-virtual {v1, v2, v5, v6}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+    invoke-virtual {v1, v2, v7, v8}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
 
     move-result-object v1
 
-    const-string/jumbo v5, "toAlpha"
+    const-string/jumbo v7, "toAlpha"
 
-    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v8, 0x3ff0000000000000L    # 1.0
 
-    invoke-static {v5, v2, v9, v10}, LA/P;->h(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
+    invoke-static {v7, v2, v8, v9}, LM4/w;->j(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
 
     move-result-object v2
 
-    new-instance v5, Lmiuix/animation/controller/AnimState;
+    new-instance v7, Lmiuix/animation/controller/AnimState;
 
-    const-string v6, "fromScaleRV"
+    const-string v10, "fromScaleRV"
 
-    invoke-direct {v5, v6}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v7, v10}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
 
-    sget-object v6, Lmiuix/animation/property/ViewProperty;->SCALE_X:Lmiuix/animation/property/ViewProperty;
+    sget-object v10, Lmiuix/animation/property/ViewProperty;->SCALE_X:Lmiuix/animation/property/ViewProperty;
 
     const-wide v11, 0x3ff19999a0000000L    # 1.100000023841858
 
-    invoke-virtual {v5, v6, v11, v12}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+    invoke-virtual {v7, v10, v11, v12}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
 
-    move-result-object v5
+    move-result-object v7
 
     sget-object v13, Lmiuix/animation/property/ViewProperty;->SCALE_Y:Lmiuix/animation/property/ViewProperty;
 
-    invoke-virtual {v5, v13, v11, v12}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+    invoke-virtual {v7, v13, v11, v12}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
 
-    move-result-object v5
+    move-result-object v7
 
     const-string/jumbo v11, "toScaleRV"
 
-    invoke-static {v11, v6, v9, v10}, LA/P;->h(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
+    invoke-static {v11, v10, v8, v9}, LM4/w;->j(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
 
-    move-result-object v6
+    move-result-object v10
 
-    invoke-virtual {v6, v13, v9, v10}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+    invoke-virtual {v10, v13, v8, v9}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
 
-    move-result-object v6
+    move-result-object v8
 
     filled-new-array/range {p2 .. p2}, [Landroid/view/View;
 
@@ -4831,7 +4860,7 @@
 
     move-result-object v10
 
-    invoke-virtual {v10, v7, v8}, Lmiuix/animation/base/AnimConfig;->setDelay(J)Lmiuix/animation/base/AnimConfig;
+    invoke-virtual {v10, v5, v6}, Lmiuix/animation/base/AnimConfig;->setDelay(J)Lmiuix/animation/base/AnimConfig;
 
     move-result-object v10
 
@@ -4869,7 +4898,7 @@
 
     move-result-object v1
 
-    invoke-virtual {v1, v7, v8}, Lmiuix/animation/base/AnimConfig;->setDelay(J)Lmiuix/animation/base/AnimConfig;
+    invoke-virtual {v1, v5, v6}, Lmiuix/animation/base/AnimConfig;->setDelay(J)Lmiuix/animation/base/AnimConfig;
 
     move-result-object v1
 
@@ -4877,13 +4906,12 @@
 
     move-result-object v1
 
-    invoke-interface {v0, v5, v6, v1}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
+    invoke-interface {v0, v7, v8, v1}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    :goto_4
     return-void
 .end method
 
-.method public final Pi(Z)V
+.method public final Qi(Z)V
     .locals 4
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -4893,9 +4921,9 @@
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "setWatermarkEnable:"
+    const-string v1, "setWatermarkEnable:"
 
-    invoke-static {v1, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v1, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v1
 
@@ -4907,16 +4935,16 @@
 
     if-eqz p1, :cond_0
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/xiaomi/cam/watermark/b;->P()V
+    invoke-virtual {v0}, Lcom/xiaomi/cam/watermark/b;->Y()V
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
 
@@ -4934,12 +4962,12 @@
 
     invoke-direct {v0, v1, v2, v2}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;IZ)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-virtual {v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
     :cond_1
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Landroidx/recyclerview/widget/RecyclerView;
 
     new-instance v0, Lcom/android/camera/fragment/top/FragmentTopMenu$a;
 
@@ -4950,10 +4978,10 @@
     return-void
 .end method
 
-.method public final Qi()V
+.method public final Ri()V
     .locals 13
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
 
@@ -4971,22 +4999,22 @@
     goto :goto_2
 
     :cond_0
-    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     if-nez v1, :cond_4
 
-    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     if-eqz v1, :cond_1
 
     goto :goto_1
 
     :cond_1
-    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     if-eqz v1, :cond_2
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->v0:Landroid/widget/LinearLayout;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u0:Landroid/widget/LinearLayout;
 
     goto :goto_0
 
@@ -5004,7 +5032,7 @@
 
     :cond_4
     :goto_1
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5015,7 +5043,7 @@
     move-result v4
 
     :goto_2
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ni()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi()Z
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->isLandScape()Z
 
@@ -5025,11 +5053,11 @@
 
     if-eqz v5, :cond_5
 
-    iget-boolean v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     if-nez v5, :cond_5
 
-    iget-boolean v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     if-nez v5, :cond_5
 
@@ -5041,21 +5069,21 @@
     move v5, v3
 
     :goto_3
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result v7
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v8
 
     if-eqz v8, :cond_6
 
-    iput v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     invoke-virtual {v2, v0, v8}, Lcom/android/camera/ui/ShapeBackGroundView;->e(II)V
 
@@ -5071,7 +5099,7 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     invoke-virtual {v2, v8}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
 
@@ -5090,13 +5118,13 @@
 
     check-cast v8, Landroid/widget/FrameLayout$LayoutParams;
 
-    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     const v10, 0x7f07164d
 
     if-nez v9, :cond_9
 
-    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     if-eqz v9, :cond_7
 
@@ -5157,7 +5185,7 @@
     :goto_6
     iput v2, v8, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->isLandScape()Z
 
@@ -5181,7 +5209,7 @@
     :goto_7
     sub-int/2addr v8, v9
 
-    iput v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     iget-object v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
@@ -5202,27 +5230,27 @@
     goto :goto_9
 
     :cond_d
-    iget v10, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v10, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     :goto_9
     invoke-virtual {v8, v9, v10}, Lcom/android/camera/ui/ShapeBackGroundView;->e(II)V
 
     iget-object v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     invoke-virtual {v8, v9}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
 
     goto/16 :goto_10
 
     :cond_e
-    invoke-static {}, Ls0/b;->V()Z
+    invoke-static {}, Lu0/b;->V()Z
 
     move-result v2
 
     if-nez v2, :cond_10
 
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
     move-result v2
 
@@ -5231,15 +5259,15 @@
     goto :goto_a
 
     :cond_f
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     sub-int/2addr v8, v9
 
-    iput v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     move v12, v2
 
@@ -5251,13 +5279,13 @@
 
     :cond_10
     :goto_a
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v2, v8
 
-    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
@@ -5269,13 +5297,13 @@
 
     if-eqz v5, :cond_12
 
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
     move-result v8
 
     if-eqz v8, :cond_11
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5289,7 +5317,7 @@
 
     add-int/2addr v9, v8
 
-    iput v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iput v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5307,7 +5335,7 @@
     goto :goto_c
 
     :cond_11
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5321,7 +5349,7 @@
 
     add-int/2addr v9, v8
 
-    iput v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iput v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5338,41 +5366,41 @@
     :goto_c
     iget-object v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget v10, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v10, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     invoke-virtual {v8, v10, v10}, Lcom/android/camera/ui/ShapeBackGroundView;->e(II)V
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     iput v8, v2, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     invoke-virtual {v2, v8}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
 
     goto/16 :goto_f
 
     :cond_12
-    iget-boolean v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     if-nez v8, :cond_15
 
-    iget-boolean v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     if-eqz v8, :cond_13
 
     goto :goto_d
 
     :cond_13
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
     move-result v8
 
     if-eqz v8, :cond_14
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5386,7 +5414,7 @@
 
     add-int/2addr v9, v8
 
-    iput v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iput v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5398,12 +5426,12 @@
 
     move-result v8
 
-    iput v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     goto :goto_e
 
     :cond_14
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5417,7 +5445,7 @@
 
     add-int/2addr v9, v8
 
-    iput v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iput v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5429,19 +5457,19 @@
 
     move-result v8
 
-    iput v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     goto :goto_e
 
     :cond_15
     :goto_d
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
     move-result v8
 
     if-eqz v8, :cond_16
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5455,7 +5483,7 @@
 
     add-int/2addr v9, v8
 
-    iput v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iput v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5467,12 +5495,12 @@
 
     move-result v8
 
-    iput v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     goto :goto_e
 
     :cond_16
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5486,7 +5514,7 @@
 
     add-int/2addr v9, v8
 
-    iput v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iput v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -5498,22 +5526,22 @@
 
     move-result v8
 
-    iput v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     :goto_e
     iget-object v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
-    iget v10, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v10, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     invoke-virtual {v8, v9, v10}, Lcom/android/camera/ui/ShapeBackGroundView;->e(II)V
 
-    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v8, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     iput v8, v2, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     :goto_f
     move v2, v0
@@ -5531,11 +5559,11 @@
 
     if-eq v9, v10, :cond_19
 
-    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     if-nez v9, :cond_17
 
-    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     if-eqz v9, :cond_18
 
@@ -5543,7 +5571,7 @@
     if-eqz v7, :cond_19
 
     :cond_18
-    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     if-eqz v9, :cond_1a
 
@@ -5563,17 +5591,17 @@
 
     if-nez v5, :cond_1b
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     goto :goto_11
 
     :cond_1b
-    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     sub-int v0, v9, v0
 
     :goto_11
-    invoke-virtual {p0, v0, v3, v6}, Lcom/android/camera/fragment/top/FragmentTopMenu;->sf(IZZ)V
+    invoke-virtual {p0, v0, v3, v6}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf(IZZ)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M:Landroid/widget/FrameLayout;
 
@@ -5583,11 +5611,11 @@
 
     if-eqz v7, :cond_1c
 
-    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     if-nez v9, :cond_1d
 
-    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     if-eqz v9, :cond_1c
 
@@ -5644,9 +5672,9 @@
     goto :goto_16
 
     :cond_1f
-    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     sub-int v7, v6, v7
 
@@ -5666,14 +5694,14 @@
     goto :goto_13
 
     :cond_21
-    sget v0, Ls0/e;->g:I
+    sget v0, Lu0/d;->g:I
 
     :goto_13
     div-int/lit8 v0, v0, 0x2
 
-    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     :goto_14
     sub-int/2addr v6, v7
@@ -5711,17 +5739,17 @@
     goto :goto_15
 
     :cond_24
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     :goto_15
-    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     goto :goto_14
 
     :cond_25
-    sget v0, Ls0/e;->g:I
+    sget v0, Lu0/d;->g:I
 
     div-int/lit8 v0, v0, 0x2
 
@@ -5744,15 +5772,15 @@
 
     invoke-static {v1, v6}, Landroidx/core/view/ViewCompat;->setTranslationY(Landroid/view/View;F)V
 
+    iget-boolean v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+
+    if-nez v6, :cond_26
+
     iget-boolean v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     if-nez v6, :cond_26
 
-    iget-boolean v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
-
-    if-nez v6, :cond_26
-
-    iget-boolean v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     if-nez v6, :cond_26
 
@@ -5762,7 +5790,7 @@
 
     move-result-object v0
 
-    new-instance v6, Lij/g;
+    new-instance v6, Lmj/g;
 
     invoke-direct {v6}, Ljava/lang/Object;-><init>()V
 
@@ -5793,7 +5821,7 @@
 
     if-eqz v5, :cond_29
 
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result v5
 
@@ -5802,12 +5830,12 @@
     goto :goto_17
 
     :cond_27
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     :goto_17
     iput v2, v0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
 
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result v2
 
@@ -5816,7 +5844,7 @@
     goto :goto_18
 
     :cond_28
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     :goto_18
     iput v4, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
@@ -5824,13 +5852,13 @@
     goto :goto_19
 
     :cond_29
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     iput v2, v0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
 
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     sub-int/2addr v2, v4
 
@@ -5841,11 +5869,11 @@
 
     new-instance v4, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v5, "showOrRotateTopMenu: mTopMenuBackgroundTopMargin > "
+    const-string v5, "showOrRotateTopMenu: mTopMenuBackgroundTopMargin > "
 
     invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -5857,7 +5885,7 @@
 
     invoke-static {v2, v4, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     iput p0, v0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
@@ -5866,8 +5894,16 @@
     return-void
 .end method
 
-.method public final Ri(Landroid/view/View;)V
-    .locals 14
+.method public final Sg(Landroid/view/View;)V
+    .locals 0
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Si(Landroid/view/View;)V
+
+    return-void
+.end method
+
+.method public final Si(Landroid/view/View;)V
+    .locals 16
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -5878,576 +5914,582 @@
         }
     .end annotation
 
-    if-nez p1, :cond_0
+    move-object/from16 v3, p0
 
-    return-void
+    move-object/from16 v0, p1
+
+    if-nez v0, :cond_0
+
+    goto/16 :goto_8
 
     :cond_0
-    invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    instance-of v1, v0, Lr2/f;
+    instance-of v2, v1, Lt2/e;
 
-    if-nez v1, :cond_1
+    if-nez v2, :cond_1
 
-    return-void
+    goto/16 :goto_8
 
     :cond_1
-    check-cast v0, Lr2/f;
+    check-cast v1, Lt2/e;
 
-    iget v0, v0, Lr2/f;->c:I
+    iget v1, v1, Lt2/e;->c:I
 
-    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v2, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
-    const/16 v2, 0xdf
+    const/16 v4, 0xdf
 
-    if-eqz v1, :cond_2
+    if-eqz v2, :cond_2
 
-    if-eq v0, v2, :cond_2
+    if-eq v1, v4, :cond_2
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->N3()V
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->M3()V
 
     :cond_2
-    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
+    iget-boolean v2, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
 
-    const/16 v3, 0xaa
+    const/16 v5, 0xaa
 
-    if-eqz v1, :cond_3
+    if-eqz v2, :cond_3
 
-    if-eq v0, v3, :cond_3
+    if-eq v1, v5, :cond_3
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ti()V
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ui()V
 
     :cond_3
-    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iget-boolean v2, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
-    const/16 v4, 0x10a
+    const/16 v6, 0x10a
 
-    if-eqz v1, :cond_4
+    if-eqz v2, :cond_4
 
-    if-eq v0, v4, :cond_4
+    if-eq v1, v6, :cond_4
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Wi()V
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Xi()V
 
     :cond_4
-    const/4 v1, 0x0
+    const/4 v7, 0x0
 
-    const/4 v5, 0x1
+    const/4 v8, 0x1
 
-    const v6, 0x7f071382
+    const v2, 0x7f071382
 
-    const v7, 0x7f071380
+    const v9, 0x7f071380
 
-    const v8, 0x7f07137d
+    const v10, 0x7f07137d
 
-    const/high16 v9, 0x3f800000    # 1.0f
+    const/high16 v11, 0x3f800000    # 1.0f
 
-    const/high16 v10, 0x3f000000    # 0.5f
+    const/high16 v12, 0x3f000000    # 0.5f
 
-    const-wide/16 v11, 0x64
+    const-wide/16 v13, 0x64
 
-    const v13, 0x7f0603ee
+    const v15, 0x7f0603ee
 
-    if-eq v0, v3, :cond_18
+    if-eq v1, v5, :cond_17
 
-    if-eq v0, v2, :cond_e
+    if-eq v1, v4, :cond_e
 
-    const/16 v2, 0xe1
+    const/16 v4, 0xe1
 
-    if-eq v0, v2, :cond_d
+    if-eq v1, v4, :cond_d
 
-    if-eq v0, v4, :cond_a
+    if-eq v1, v6, :cond_a
 
-    const/16 p1, 0x209
+    const/16 v0, 0x209
 
-    if-eq v0, p1, :cond_9
+    if-eq v1, v0, :cond_9
 
-    const/16 p1, 0xd42
+    const/16 v0, 0xd42
 
-    if-eq v0, p1, :cond_5
+    if-eq v1, v0, :cond_5
 
-    goto/16 :goto_5
+    goto/16 :goto_3
 
     :cond_5
-    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+    iget-object v0, v3, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v0, "showFastMotionMenu"
+    const-string v1, "showFastMotionMenu"
 
-    invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->aj()V
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->bj()V
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {p1}, LY/a;->m()Z
-
-    move-result p1
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s:Landroid/widget/TextView;
-
-    sget-object v2, LY/d;->c:LY/d;
-
-    invoke-virtual {v2, v13, p1}, LY/d;->a(IZ)I
-
-    move-result v2
-
-    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setTextColor(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->r:Landroid/widget/TextView;
-
-    sget-object v2, LY/d;->c:LY/d;
-
-    invoke-virtual {v2, v13, p1}, LY/d;->a(IZ)I
-
-    move-result v2
-
-    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setTextColor(I)V
-
-    sget-object v0, LA/t2;->f:LA/t2;
-
-    iget-boolean v0, v0, LA/t2;->d:Z
-
-    if-eqz v0, :cond_6
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p:Landroid/widget/ImageView;
-
-    new-instance v2, LA/q0;
-
-    const/16 v3, 0xd
-
-    invoke-direct {v2, p0, v3}, LA/q0;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v2, v11, v12}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    :cond_6
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v0
-
-    const-class v2, Lf0/I;
-
-    invoke-virtual {v0, v2}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v3, LA/R1;
-
-    const/16 v4, 0xf
-
-    invoke-direct {v3, p0, v4}, LA/R1;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v0
-
-    const-class v3, Lf0/G;
-
-    invoke-virtual {v0, v3}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v4, LA/o;
-
-    const/16 v11, 0xb
-
-    invoke-direct {v4, p0, v11}, LA/o;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v2}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v2, LA/M0;
-
-    const/16 v4, 0xc
-
-    invoke-direct {v2, p0, v4}, LA/M0;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v3}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v2, LA/b2;
-
-    const/16 v3, 0xe
-
-    invoke-direct {v2, p0, v3}, LA/b2;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, Lcom/android/camera/data/data/l;->N()Z
+    invoke-virtual {v0}, La0/a;->m()Z
 
     move-result v0
 
-    if-nez v0, :cond_7
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->s:Landroid/widget/TextView;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x:Landroid/view/View;
+    sget-object v4, La0/d;->c:La0/d;
 
-    invoke-virtual {v0, v10}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {v4, v15, v0}, La0/d;->a(IZ)I
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->w:Landroid/view/View;
+    move-result v4
 
-    invoke-virtual {v0, v10}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {v1, v4}, Landroid/widget/TextView;->setTextColor(I)V
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->r:Landroid/widget/TextView;
+
+    sget-object v4, La0/d;->c:La0/d;
+
+    invoke-virtual {v4, v15, v0}, La0/d;->a(IZ)I
+
+    move-result v4
+
+    invoke-virtual {v1, v4}, Landroid/widget/TextView;->setTextColor(I)V
+
+    sget-object v1, LC/a2;->f:LC/a2;
+
+    iget-boolean v1, v1, LC/a2;->d:Z
+
+    if-eqz v1, :cond_6
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->p:Landroid/widget/ImageView;
+
+    new-instance v4, LC/w1;
+
+    const/16 v5, 0x13
+
+    invoke-direct {v4, v3, v5}, LC/w1;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v1, v4, v13, v14}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    :cond_6
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v1
+
+    const-class v4, Lh0/L;
+
+    invoke-virtual {v1, v4}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v5, LC3/C;
+
+    const/16 v6, 0xf
+
+    invoke-direct {v5, v3, v6}, LC3/C;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v1, v5}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v1
+
+    const-class v5, Lh0/J;
+
+    invoke-virtual {v1, v5}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v6, LC/z0;
+
+    const/16 v13, 0xc
+
+    invoke-direct {v6, v3, v13}, LC/z0;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v1, v6}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v4}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v4, LA2/c;
+
+    const/16 v6, 0xd
+
+    invoke-direct {v4, v3, v6}, LA2/c;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v1, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v5}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v4, LC3/F;
+
+    const/16 v5, 0xc
+
+    invoke-direct {v4, v3, v5}, LC3/F;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v1, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    invoke-static {}, Lcom/android/camera/data/data/k;->N()Z
+
+    move-result v1
+
+    if-nez v1, :cond_7
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->x:Landroid/view/View;
+
+    invoke-virtual {v1, v12}, Landroid/view/View;->setAlpha(F)V
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->w:Landroid/view/View;
+
+    invoke-virtual {v1, v12}, Landroid/view/View;->setAlpha(F)V
 
     goto :goto_0
 
     :cond_7
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x:Landroid/view/View;
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->x:Landroid/view/View;
 
-    invoke-virtual {v0, v9}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {v1, v11}, Landroid/view/View;->setAlpha(F)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->w:Landroid/view/View;
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->w:Landroid/view/View;
 
-    invoke-virtual {v0, v9}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {v1, v11}, Landroid/view/View;->setAlpha(F)V
 
     :goto_0
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x:Landroid/view/View;
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->x:Landroid/view/View;
 
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v10}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v4
+
+    iput v4, v1, Landroid/view/ViewGroup$LayoutParams;->height:I
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->w:Landroid/view/View;
+
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v1
+
+    invoke-static {}, Lu0/b;->L()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_8
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v2
 
-    invoke-virtual {v2, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v2
-
-    iput v2, v0, Landroid/view/ViewGroup$LayoutParams;->height:I
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->w:Landroid/view/View;
-
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v0
-
-    invoke-static {}, Ls0/b;->L()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_8
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v7}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v2, v9}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v2
 
     goto :goto_1
 
     :cond_8
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v2
+    move-result-object v4
 
-    invoke-virtual {v2, v6}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v4, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v2
 
     :goto_1
-    iput v2, v0, Landroid/view/ViewGroup$LayoutParams;->height:I
+    iput v2, v1, Landroid/view/ViewGroup$LayoutParams;->height:I
 
-    new-instance v8, Ljava/util/ArrayList;
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-direct {v8}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    new-instance v0, Lr2/f$a;
+    new-instance v1, Lt2/e$a;
 
-    invoke-direct {v0}, Lr2/f$a;-><init>()V
+    invoke-direct {v1}, Lt2/e$a;-><init>()V
 
-    const/16 v2, 0x10e
+    const/16 v4, 0x10e
 
-    iput v2, v0, Lr2/f$a;->a:I
+    iput v4, v1, Lt2/e$a;->a:I
 
-    new-instance v2, LA/Q;
+    new-instance v4, LC3/A2;
 
-    const/16 v3, 0x12
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v2, v3}, LA/Q;-><init>(I)V
+    iput-object v4, v1, Lt2/e$a;->d:Lt2/e$b;
 
-    iput-object v2, v0, Lr2/f$a;->d:Lr2/f$b;
+    new-instance v4, Lt2/e;
 
-    new-instance v2, Lr2/f;
+    invoke-direct {v4, v1}, Lt2/e;-><init>(Lt2/e$a;)V
 
-    invoke-direct {v2, v0}, Lr2/f;-><init>(Lr2/f$a;)V
+    invoke-virtual {v2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {v8, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move v1, v0
 
     new-instance v0, Lcom/android/camera/fragment/top/ExtraAdapter;
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    move v4, v1
 
-    move-result-object v7
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    const/4 v12, 0x0
+    move-result-object v1
 
-    move-object v6, v0
+    const/4 v6, 0x0
 
-    move-object v9, p0
+    move v5, v4
 
-    move-object v10, p0
+    move-object/from16 v4, p0
 
-    move-object v11, p0
+    move v9, v5
 
-    invoke-direct/range {v6 .. v12}, Lcom/android/camera/fragment/top/ExtraAdapter;-><init>(Landroid/content/Context;Ljava/util/List;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
+    move-object/from16 v5, p0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y:Lcom/android/camera/fragment/top/ExtraAdapter;
+    invoke-direct/range {v0 .. v6}, Lcom/android/camera/fragment/top/ExtraAdapter;-><init>(Landroid/content/Context;Ljava/util/List;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
 
-    iput-boolean p1, v0, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
+    iput-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->y:Lcom/android/camera/fragment/top/ExtraAdapter;
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q:Landroidx/recyclerview/widget/RecyclerView;
+    iput-boolean v9, v0, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
 
-    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->getItemAnimator()Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->q:Landroidx/recyclerview/widget/RecyclerView;
 
-    move-result-object p1
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getItemAnimator()Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
 
-    check-cast p1, Landroidx/recyclerview/widget/SimpleItemAnimator;
+    move-result-object v0
 
-    invoke-virtual {p1, v1}, Landroidx/recyclerview/widget/SimpleItemAnimator;->setSupportsChangeAnimations(Z)V
+    check-cast v0, Landroidx/recyclerview/widget/SimpleItemAnimator;
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q:Landroidx/recyclerview/widget/RecyclerView;
+    invoke-virtual {v0, v7}, Landroidx/recyclerview/widget/SimpleItemAnimator;->setSupportsChangeAnimations(Z)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->q:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->y:Lcom/android/camera/fragment/top/ExtraAdapter;
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q:Landroidx/recyclerview/widget/RecyclerView;
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    new-instance v0, Lcom/android/camera/fragment/top/H;
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->q:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    new-instance v1, Lcom/android/camera/fragment/top/E;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v2
 
-    invoke-direct {v0, v2}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, v2}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->q:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->setFocusable(Z)V
+    invoke-virtual {v0, v7}, Landroid/view/View;->setFocusable(Z)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->bj()V
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->cj()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Si()V
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ti()V
 
-    iput-boolean v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
+    iput-boolean v8, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
     return-void
 
     :cond_9
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p1
-
-    const-class v1, Lf0/W;
-
-    invoke-virtual {p1, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Lf0/W;
-
-    iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-virtual {p1, v1}, Lf0/S;->isSwitchOn(I)Z
-
-    move-result p1
-
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
-
-    move-result-object v1
-
-    new-instance v2, LA3/E;
-
-    const/4 v3, 0x4
-
-    invoke-direct {v2, p1, v3}, LA3/E;-><init>(ZI)V
-
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    goto/16 :goto_5
-
-    :cond_a
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
-
-    if-eqz v0, :cond_b
-
-    return-void
-
-    :cond_b
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string/jumbo v2, "showShootStyleMenu"
-
-    invoke-static {v0, v2}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:Landroid/widget/TextView;
-
-    sget-object v2, LY/d;->c:LY/d;
-
-    invoke-virtual {v2, v13, v5}, LY/d;->a(IZ)I
-
-    move-result v2
-
-    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setTextColor(I)V
-
-    new-instance v0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v2
-
-    iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->a1:Landroidx/activity/result/ActivityResultLauncher;
-
-    invoke-direct {v0, v2, v3}, Lcom/android/camera/shutterstyle/CustomShutterAdapter;-><init>(Landroid/content/Context;Landroidx/activity/result/ActivityResultLauncher;)V
-
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
-
-    new-instance v2, Lcom/android/camera/fragment/top/K;
-
-    invoke-direct {v2, p0}, Lcom/android/camera/fragment/top/K;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
-
-    iput-object v2, v0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->f:Lcom/android/camera/shutterstyle/CustomShutterAdapter$a;
-
-    iput-boolean v5, v0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->j:Z
-
-    new-instance v0, Landroidx/recyclerview/widget/LinearLayoutManager;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v2
-
-    invoke-direct {v0, v2, v1, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;IZ)V
-
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v2, v0}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
-
-    const v2, 0x7f080d7d
-
-    iput v2, v0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->i:I
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u0:Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;
-
-    if-eqz v0, :cond_c
-
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v2, v0}, Landroidx/recyclerview/widget/RecyclerView;->removeItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
-
-    :cond_c
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
+    const-class v2, Lh0/a0;
+
+    invoke-virtual {v0, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lh0/a0;
+
+    iget v2, v3, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-virtual {v0, v2}, Lh0/W;->isSwitchOn(I)Z
+
+    move-result v0
+
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
+
+    move-result-object v2
+
+    new-instance v4, LC3/I0;
+
+    const/4 v5, 0x3
+
+    invoke-direct {v4, v0, v5}, LC3/I0;-><init>(ZI)V
+
+    invoke-virtual {v2, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    goto/16 :goto_3
+
+    :cond_a
+    iget-boolean v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+
+    if-eqz v1, :cond_b
+
+    goto/16 :goto_8
+
+    :cond_b
+    iget-object v1, v3, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v2, "showShootStyleMenu"
+
+    invoke-static {v1, v2}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->w0:Landroid/widget/TextView;
+
+    sget-object v2, La0/d;->c:La0/d;
+
+    invoke-virtual {v2, v15, v8}, La0/d;->a(IZ)I
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    new-instance v1, Lcom/android/camera/shutterstyle/CustomShutterAdapter;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    iget-object v4, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z0:Landroidx/activity/result/ActivityResultLauncher;
+
+    invoke-direct {v1, v2, v4}, Lcom/android/camera/shutterstyle/CustomShutterAdapter;-><init>(Landroid/content/Context;Landroidx/activity/result/ActivityResultLauncher;)V
+
+    iput-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
+
+    new-instance v2, Lcom/android/camera/fragment/top/H;
+
+    invoke-direct {v2, v3}, Lcom/android/camera/fragment/top/H;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
+
+    iput-object v2, v1, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->f:Lcom/android/camera/shutterstyle/CustomShutterAdapter$a;
+
+    iput-boolean v8, v1, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->j:Z
+
+    new-instance v1, Landroidx/recyclerview/widget/LinearLayoutManager;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2, v7, v7}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;IZ)V
+
+    iget-object v2, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v2, v1}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
+
+    const v2, 0x7f080d81
+
+    iput v2, v1, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->i:I
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;
+
+    if-eqz v1, :cond_c
+
+    iget-object v2, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v2, v1}, Landroidx/recyclerview/widget/RecyclerView;->removeItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
+
+    :cond_c
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
     const v2, 0x7f07035d
+
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v1
+
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    const v4, 0x7f070350
+
+    invoke-virtual {v2, v4}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v2
+
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v5
+
+    const v6, 0x7f07034f
+
+    invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v5
+
+    new-instance v6, Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;
+
+    iget-boolean v9, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->a:Z
+
+    invoke-direct {v6}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;-><init>()V
+
+    iput v1, v6, Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;->a:I
+
+    iput v2, v6, Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;->c:I
+
+    iput v5, v6, Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;->d:I
+
+    iput-boolean v9, v6, Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;->e:Z
+
+    iput-object v6, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v1, v6}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
+
+    iget-object v2, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
+
+    invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v1, v7}, Landroid/view/View;->setFocusable(Z)V
+
+    iget v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v4}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v2
+
+    sub-int/2addr v1, v2
+
+    div-int/lit8 v1, v1, 0x2
+
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    const v2, 0x7f07034d
 
     invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v0
 
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v2
-
-    const v3, 0x7f070350
-
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v2
-
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v4
-
-    const v6, 0x7f07034f
-
-    invoke-virtual {v4, v6}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v4
-
-    new-instance v6, Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;
-
-    iget-boolean v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->a:Z
-
-    invoke-direct {v6}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;-><init>()V
-
-    iput v0, v6, Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;->a:I
-
-    iput v2, v6, Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;->c:I
-
-    iput v4, v6, Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;->d:I
-
-    iput-boolean v7, v6, Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;->e:Z
-
-    iput-object v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u0:Lcom/android/camera/shutterstyle/CustomShutterAdapter$SpacesItemDecoration;
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v0, v6}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Landroidx/recyclerview/widget/RecyclerView;
-
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
-
-    invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setFocusable(Z)V
-
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
-
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v2
-
-    sub-int/2addr v0, v2
-
     div-int/lit8 v0, v0, 0x2
 
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    sub-int/2addr v1, v0
 
-    move-result-object p1
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
 
-    const v2, 0x7f07034d
-
-    invoke-virtual {p1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result p1
-
-    div-int/lit8 p1, p1, 0x2
-
-    sub-int/2addr v0, p1
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
-
-    iget-object v2, p1, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->g:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, v0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->g:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
 
@@ -6455,706 +6497,995 @@
 
     check-cast v2, Landroidx/recyclerview/widget/LinearLayoutManager;
 
-    invoke-virtual {p1}, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->e()I
+    invoke-virtual {v0}, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->e()I
 
-    move-result v3
+    move-result v4
 
-    invoke-virtual {p1, v3, v1, v1}, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->f(IZZ)V
+    invoke-virtual {v0, v4, v7, v7}, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->f(IZZ)V
 
-    invoke-virtual {v2, v3, v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->scrollToPositionWithOffset(II)V
+    invoke-virtual {v2, v4, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->scrollToPositionWithOffset(II)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->fj()V
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->gj()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Wi()V
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Xi()V
 
-    iput-boolean v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
+    iput-boolean v8, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
-    move-result-object p0
+    move-result-object v0
 
-    new-instance p1, Lcom/android/camera/fragment/top/w;
+    new-instance v1, LX3/l1;
 
-    const/4 v0, 0x2
+    const/16 v2, 0x9
 
-    invoke-direct {p1, v0}, Lcom/android/camera/fragment/top/w;-><init>(I)V
+    const/4 v3, 0x0
 
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-direct {v1, v2, v3}, LX3/l1;-><init>(IB)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 
     :cond_d
-    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+    iget-object v0, v3, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "showShootStyleMenu: "
+    const-string v2, "showShootStyleMenu: "
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v2, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v3, v4}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Lf(I)V
+
+    iget-boolean v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
+
+    xor-int/2addr v0, v8
+
+    iput-boolean v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
+
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Wi()V
+
+    iput-boolean v8, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    iget-boolean v2, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
+
+    invoke-virtual {v3, v0, v1, v2, v4}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Pi(Landroid/view/View;Landroid/view/View;ZI)V
+
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+    new-instance v1, Lcom/android/camera/features/mode/cinematic/k;
 
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Kf(I)V
+    const/16 v2, 0x8
 
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/cinematic/k;-><init>(I)V
 
-    xor-int/2addr p1, v5
-
-    iput-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Vi()V
-
-    iput-boolean v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
-
-    invoke-virtual {p0, p1, v0, v1, v2}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi(Landroid/view/View;Landroid/view/View;ZI)V
-
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, LV1/I;
-
-    const/16 v0, 0xe
-
-    invoke-direct {p1, v0}, LV1/I;-><init>(I)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 
     :cond_e
-    iget-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v2, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
-    if-nez v3, :cond_14
+    if-nez v2, :cond_13
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_f
+    if-eqz v1, :cond_f
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    move-result-object v0
+    move-result-object v1
 
-    const-class v1, Lb0/n0;
+    const-class v2, Ld0/m0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Lb0/n0;
+    check-cast v1, Ld0/m0;
 
-    const/16 v1, 0xb8
+    const/16 v2, 0xb8
 
-    invoke-virtual {p0, v0, p1, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->D5(Lcom/android/camera/data/data/c;Landroid/view/View;I)V
+    invoke-virtual {v3, v1, v0, v2}, Lcom/android/camera/fragment/top/FragmentTopMenu;->G5(Lcom/android/camera/data/data/c;Landroid/view/View;I)V
 
-    goto :goto_2
+    return-void
 
     :cond_f
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
+    iget-boolean v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
 
-    if-eqz p1, :cond_11
+    if-eqz v0, :cond_10
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->H:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;
 
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
 
-    move-result p1
+    move-result v0
 
-    if-nez p1, :cond_10
-
-    goto :goto_3
+    if-nez v0, :cond_1e
 
     :cond_10
-    :goto_2
-    return-void
-
-    :cond_11
-    :goto_3
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Lcom/android/camera/fragment/top/b0;
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    new-array v0, v1, [Ljava/lang/Object;
-
-    const-string v3, "WatermarkViewController"
-
-    const-string v4, "initWatermarkSwitch: "
-
-    invoke-static {v3, v4, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object p1, p1, Lcom/android/camera/fragment/top/b0;->k:Landroidx/constraintlayout/widget/Group;
-
-    invoke-virtual {p1, v1}, Landroidx/constraintlayout/widget/Group;->setVisibility(I)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Lcom/android/camera/fragment/top/b0;
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    new-array p1, v1, [Ljava/lang/Object;
-
-    const-string v0, "initWatermarkStateV2: "
-
-    invoke-static {v3, v0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-static {}, LN3/d;->c()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_12
-
-    invoke-static {}, Lq3/b;->j()Lq3/b;
-
-    move-result-object p1
-
-    iget-boolean p1, p1, Lq3/b;->b:Z
-
-    if-eqz p1, :cond_12
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->Y()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_12
-
-    invoke-static {}, Lq3/b;->j()Lq3/b;
-
-    move-result-object p1
-
-    invoke-virtual {p1, v5}, Lq3/b;->e(Z)V
-
-    goto :goto_4
-
-    :cond_12
-    invoke-static {}, Lq3/b;->j()Lq3/b;
-
-    move-result-object p1
-
-    invoke-virtual {p1, v1}, Lq3/b;->e(Z)V
-
-    :goto_4
-    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string/jumbo v3, "showWatermarkMenu\uff1a "
-
-    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
-
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    new-array v1, v1, [Ljava/lang/Object;
-
-    invoke-static {p1, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-static {}, Ls0/b;->Z()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_13
-
-    invoke-virtual {p0, v5}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Nf(Z)Z
-
-    :cond_13
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Kf(I)V
-
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
-
-    xor-int/2addr p1, v5
-
-    iput-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Vi()V
-
-    iput-boolean v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
-
-    invoke-virtual {p0, p1, v0, v1, v2}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi(Landroid/view/View;Landroid/view/View;ZI)V
-
-    return-void
-
-    :cond_14
-    :goto_5
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
-
-    move-result-object p1
-
-    new-instance v1, LA3/j1;
-
-    const/4 v2, 0x2
-
-    invoke-direct {v1, v0, v2}, LA3/j1;-><init>(II)V
-
-    invoke-virtual {p1, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    if-eqz p1, :cond_15
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
-
-    move-result v0
-
-    iput v0, p1, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
-
-    :cond_15
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    if-eqz p1, :cond_16
-
-    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
-
-    :cond_16
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
-
-    if-eqz p0, :cond_17
-
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
-
-    :cond_17
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, Lcom/android/camera/fragment/top/e;
-
-    const/4 v0, 0x3
-
-    invoke-direct {p1, v0}, Lcom/android/camera/fragment/top/e;-><init>(I)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    return-void
-
-    :cond_18
-    invoke-static {}, LZ/a;->h()Ld0/j;
-
-    move-result-object p1
-
-    iget-boolean p1, p1, Ld0/j;->l:Z
-
-    if-nez p1, :cond_1f
-
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
-
-    if-eqz p1, :cond_19
-
-    goto/16 :goto_a
-
-    :cond_19
-    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string/jumbo v0, "showTopTimerBurstMenu"
-
-    invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->n4()V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->hj()V
-
-    iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    const/16 v0, 0xa7
-
-    if-ne p1, v0, :cond_1a
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H0:Landroid/widget/TextView;
-
-    const v0, 0x7f1410af
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    goto :goto_6
-
-    :cond_1a
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H0:Landroid/widget/TextView;
-
-    const v0, 0x7f1410b0
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    :goto_6
-    sget-object p1, LY/a;->f:LY/a;
-
-    invoke-virtual {p1}, LY/a;->m()Z
-
-    move-result p1
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H0:Landroid/widget/TextView;
-
-    sget-object v2, LY/d;->c:LY/d;
-
-    invoke-virtual {v2, v13, p1}, LY/d;->a(IZ)I
-
-    move-result v2
-
-    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setTextColor(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->I0:Landroid/widget/TextView;
-
-    sget-object v2, LY/d;->c:LY/d;
-
-    invoke-virtual {v2, v13, p1}, LY/d;->a(IZ)I
-
-    move-result v2
-
-    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setTextColor(I)V
-
-    sget-object v0, LA/t2;->f:LA/t2;
-
-    iget-boolean v0, v0, LA/t2;->d:Z
-
-    if-eqz v0, :cond_1b
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n:Landroid/widget/ImageView;
-
-    new-instance v2, LA/o1;
-
-    const/16 v3, 0x12
-
-    invoke-direct {v2, p0, v3}, LA/o1;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v2, v11, v12}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    :cond_1b
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->sh()V
-
-    invoke-static {}, Lcom/android/camera/data/data/w;->c()I
-
-    move-result v0
-
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->O0:Landroid/view/View;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v3
-
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v4
-
-    filled-new-array {v4}, [Ljava/lang/Object;
-
-    move-result-object v4
-
-    const v11, 0x7f12000c
-
-    invoke-virtual {v3, v11, v0, v4}, Landroid/content/res/Resources;->getQuantityString(II[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {v2, v0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
-
-    invoke-static {}, Lcom/android/camera/data/data/w;->d()I
-
-    move-result v0
-
-    div-int/lit8 v2, v0, 0xa
-
-    const v3, 0xccccccc
-
-    if-ne v2, v3, :cond_1c
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v3
-
-    const v4, 0x7f1410b1
-
-    invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v3
-
-    const v4, 0x7f1410b3
-
-    invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
-
-    goto :goto_7
-
-    :cond_1c
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v3
-
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v4
-
-    filled-new-array {v4}, [Ljava/lang/Object;
-
-    move-result-object v4
-
-    const v11, 0x7f12000b
-
-    invoke-virtual {v3, v11, v0, v4}, Landroid/content/res/Resources;->getQuantityString(II[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {v2, v0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
-
-    :goto_7
-    invoke-static {}, LZ/a;->h()Ld0/j;
-
-    move-result-object v0
-
-    const-class v2, Ld0/d;
-
-    invoke-virtual {v0, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ld0/d;
-
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object v2
-
-    iget v3, v2, Le0/o;->s:I
-
-    invoke-virtual {v2, v3}, Le0/o;->B(I)I
-
-    move-result v2
-
-    invoke-virtual {v0, v2}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    const-string v2, "OFF"
-
-    invoke-virtual {v0, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1d
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
-
-    invoke-virtual {v0, v10}, Landroid/view/View;->setAlpha(F)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->O0:Landroid/view/View;
-
-    invoke-virtual {v0, v10}, Landroid/view/View;->setAlpha(F)V
-
-    goto :goto_8
-
-    :cond_1d
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
-
-    invoke-virtual {v0, v9}, Landroid/view/View;->setAlpha(F)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->O0:Landroid/view/View;
-
-    invoke-virtual {v0, v9}, Landroid/view/View;->setAlpha(F)V
-
-    :goto_8
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
-
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v0
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v2
-
-    iput v2, v0, Landroid/view/ViewGroup$LayoutParams;->height:I
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->O0:Landroid/view/View;
-
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v0
-
-    invoke-static {}, Ls0/b;->L()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1e
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v7}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v2
-
-    goto :goto_9
-
-    :cond_1e
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v6}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v2
-
-    :goto_9
-    iput v2, v0, Landroid/view/ViewGroup$LayoutParams;->height:I
-
-    sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->INSTANCE:Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;
-
-    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getTimerBurstItemBuilder()Lr2/f$a;
-
-    move-result-object v0
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Lcom/android/camera/fragment/top/X;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v8, v0, Lr2/f$a;->g:Ljava/util/List;
+    new-array v1, v7, [Ljava/lang/Object;
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    const-string v2, "WatermarkViewController"
+
+    const-string v5, "initWatermarkSwitch: "
+
+    invoke-static {v2, v5, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v0, v0, Lcom/android/camera/fragment/top/X;->k:Landroidx/constraintlayout/widget/Group;
+
+    invoke-virtual {v0, v7}, Landroidx/constraintlayout/widget/Group;->setVisibility(I)V
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Lcom/android/camera/fragment/top/X;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-array v0, v7, [Ljava/lang/Object;
+
+    const-string v1, "initWatermarkStateV2: "
+
+    invoke-static {v2, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-static {}, LP3/d;->c()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_11
+
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
     move-result-object v0
 
-    const v2, 0x7f0c000d
+    iget-boolean v0, v0, Ls3/b;->b:Z
 
-    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getInteger(I)I
+    if-eqz v0, :cond_11
 
-    new-instance v0, Lcom/android/camera/fragment/top/ExtraAdapter;
+    invoke-static {}, Lcom/android/camera/data/data/s;->Y()Z
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    move-result v0
 
-    move-result-object v7
+    if-eqz v0, :cond_11
 
-    const/4 v12, 0x0
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
-    move-object v6, v0
+    move-result-object v0
 
-    move-object v9, p0
+    invoke-virtual {v0, v8}, Ls3/b;->f(Z)V
 
-    move-object v10, p0
+    goto :goto_2
 
-    move-object v11, p0
+    :cond_11
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
-    invoke-direct/range {v6 .. v12}, Lcom/android/camera/fragment/top/ExtraAdapter;-><init>(Landroid/content/Context;Ljava/util/List;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
+    move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->e0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    invoke-virtual {v0, v7}, Ls3/b;->f(Z)V
 
-    iput-boolean p1, v0, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
+    :goto_2
+    iget-object v0, v3, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d:Landroidx/recyclerview/widget/RecyclerView;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView;->getItemAnimator()Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
+    const-string v2, "showWatermarkMenu\uff1a "
 
-    move-result-object p1
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    check-cast p1, Landroidx/recyclerview/widget/SimpleItemAnimator;
+    iget-boolean v2, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
-    invoke-virtual {p1, v1}, Landroidx/recyclerview/widget/SimpleItemAnimator;->setSupportsChangeAnimations(Z)V
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d:Landroidx/recyclerview/widget/RecyclerView;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->e0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    move-result-object v1
 
-    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+    new-array v2, v7, [Ljava/lang/Object;
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d:Landroidx/recyclerview/widget/RecyclerView;
+    invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-instance v0, Lcom/android/camera/fragment/top/J;
+    invoke-static {}, Lu0/b;->Z()Z
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    move-result v0
+
+    if-eqz v0, :cond_12
+
+    invoke-virtual {v3, v8}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Nf(Z)Z
+
+    :cond_12
+    invoke-virtual {v3, v4}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Lf(I)V
+
+    iget-boolean v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+
+    xor-int/2addr v0, v8
+
+    iput-boolean v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Wi()V
+
+    iput-boolean v8, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    iget-boolean v2, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+
+    invoke-virtual {v3, v0, v1, v2, v4}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Pi(Landroid/view/View;Landroid/view/View;ZI)V
+
+    return-void
+
+    :cond_13
+    :goto_3
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v2, LE3/f;
+
+    const/4 v4, 0x4
+
+    invoke-direct {v2, v1, v4}, LE3/f;-><init>(II)V
+
+    invoke-virtual {v0, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    if-eqz v0, :cond_14
+
+    invoke-virtual {v3}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+
+    move-result v1
+
+    iput v1, v0, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    :cond_14
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->f0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    if-eqz v0, :cond_15
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    :cond_15
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
+
+    if-eqz v0, :cond_16
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    :cond_16
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/android/camera/features/mode/cinematic/i;
+
+    const/4 v2, 0x6
+
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+
+    :cond_17
+    invoke-static {}, Lb0/a;->g()Lf0/j;
+
+    move-result-object v0
+
+    iget-boolean v0, v0, Lf0/j;->l:Z
+
+    if-nez v0, :cond_1e
+
+    iget-boolean v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
+
+    if-eqz v0, :cond_18
+
+    goto/16 :goto_8
+
+    :cond_18
+    iget-object v0, v3, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v1, "showTopTimerBurstMenu"
+
+    invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->l4()V
+
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->ij()V
+
+    iget v0, v3, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    const/16 v1, 0xa7
+
+    if-ne v0, v1, :cond_19
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:Landroid/widget/TextView;
+
+    const v1, 0x7f141237
+
+    invoke-virtual {v3, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    goto :goto_4
+
+    :cond_19
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:Landroid/widget/TextView;
+
+    const v1, 0x7f141238
+
+    invoke-virtual {v3, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    :goto_4
+    sget-object v0, La0/a;->f:La0/a;
+
+    invoke-virtual {v0}, La0/a;->m()Z
+
+    move-result v0
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:Landroid/widget/TextView;
+
+    sget-object v4, La0/d;->c:La0/d;
+
+    invoke-virtual {v4, v15, v0}, La0/d;->a(IZ)I
+
+    move-result v4
+
+    invoke-virtual {v1, v4}, Landroid/widget/TextView;->setTextColor(I)V
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->H0:Landroid/widget/TextView;
+
+    sget-object v4, La0/d;->c:La0/d;
+
+    invoke-virtual {v4, v15, v0}, La0/d;->a(IZ)I
+
+    move-result v4
+
+    invoke-virtual {v1, v4}, Landroid/widget/TextView;->setTextColor(I)V
+
+    sget-object v1, LC/a2;->f:LC/a2;
+
+    iget-boolean v1, v1, LC/a2;->d:Z
+
+    if-eqz v1, :cond_1a
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->n:Landroid/widget/ImageView;
+
+    new-instance v4, LC3/L0;
+
+    const/16 v5, 0xf
+
+    invoke-direct {v4, v3, v5}, LC3/L0;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v1, v4, v13, v14}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    :cond_1a
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Th()V
+
+    invoke-static {}, Lcom/android/camera/data/data/w;->c()I
+
+    move-result v1
+
+    iget-object v4, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v5
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v6
+
+    filled-new-array {v6}, [Ljava/lang/Object;
+
+    move-result-object v6
+
+    const v13, 0x7f12000c
+
+    invoke-virtual {v5, v13, v1, v6}, Landroid/content/res/Resources;->getQuantityString(II[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v4, v1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    invoke-static {}, Lcom/android/camera/data/data/w;->d()I
+
+    move-result v1
+
+    div-int/lit8 v4, v1, 0xa
+
+    const v5, 0xccccccc
+
+    if-ne v4, v5, :cond_1b
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Landroid/view/View;
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v5
+
+    const v6, 0x7f141239
+
+    invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v5
+
+    const v6, 0x7f14123b
+
+    invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v4}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    goto :goto_5
+
+    :cond_1b
+    iget-object v4, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Landroid/view/View;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v5
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v6
+
+    filled-new-array {v6}, [Ljava/lang/Object;
+
+    move-result-object v6
+
+    const v13, 0x7f12000b
+
+    invoke-virtual {v5, v13, v1, v6}, Landroid/content/res/Resources;->getQuantityString(II[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v4, v1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    :goto_5
+    invoke-static {}, Lb0/a;->g()Lf0/j;
+
+    move-result-object v1
+
+    const-class v4, Lf0/d;
+
+    invoke-virtual {v1, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lf0/d;
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v4
+
+    iget v5, v4, Lg0/s;->s:I
+
+    invoke-virtual {v4, v5}, Lg0/s;->B(I)I
+
+    move-result v4
+
+    invoke-virtual {v1, v4}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v4, "OFF"
+
+    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1c
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Landroid/view/View;
+
+    invoke-virtual {v1, v12}, Landroid/view/View;->setAlpha(F)V
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
+
+    invoke-virtual {v1, v12}, Landroid/view/View;->setAlpha(F)V
+
+    goto :goto_6
+
+    :cond_1c
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Landroid/view/View;
+
+    invoke-virtual {v1, v11}, Landroid/view/View;->setAlpha(F)V
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
+
+    invoke-virtual {v1, v11}, Landroid/view/View;->setAlpha(F)V
+
+    :goto_6
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Landroid/view/View;
+
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v1
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v10}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v4
+
+    iput v4, v1, Landroid/view/ViewGroup$LayoutParams;->height:I
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
+
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v1
+
+    invoke-static {}, Lu0/b;->L()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1d
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v2
 
-    invoke-direct {v0, v2}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;)V
+    invoke-virtual {v2, v9}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    invoke-virtual {p1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+    move-result v2
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d:Landroidx/recyclerview/widget/RecyclerView;
+    goto :goto_7
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->setFocusable(Z)V
+    :cond_1d
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->ij()V
+    move-result-object v4
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ti()V
+    invoke-virtual {v4, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    iput-boolean v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
+    move-result v2
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    :goto_7
+    iput v2, v1, Landroid/view/ViewGroup$LayoutParams;->height:I
 
-    move-result-object p0
+    sget-object v1, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->INSTANCE:Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;
 
-    new-instance p1, Lcom/android/camera/fragment/top/w;
+    invoke-virtual {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getTimerBurstItemBuilder()Lt2/e$a;
 
-    const/4 v0, 0x1
+    move-result-object v1
 
-    invoke-direct {p1, v0}, Lcom/android/camera/fragment/top/w;-><init>(I)V
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    iget-object v2, v1, Lt2/e$a;->g:Ljava/util/List;
 
-    :cond_1f
-    :goto_a
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    const v4, 0x7f0c000d
+
+    invoke-virtual {v1, v4}, Landroid/content/res/Resources;->getInteger(I)I
+
+    move v1, v0
+
+    new-instance v0, Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    move v4, v1
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const/4 v6, 0x0
+
+    move v5, v4
+
+    move-object/from16 v4, p0
+
+    move v9, v5
+
+    move-object/from16 v5, p0
+
+    invoke-direct/range {v0 .. v6}, Lcom/android/camera/fragment/top/ExtraAdapter;-><init>(Landroid/content/Context;Ljava/util/List;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
+
+    iput-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    iput-boolean v9, v0, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->d:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getItemAnimator()Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;
+
+    move-result-object v0
+
+    check-cast v0, Landroidx/recyclerview/widget/SimpleItemAnimator;
+
+    invoke-virtual {v0, v7}, Landroidx/recyclerview/widget/SimpleItemAnimator;->setSupportsChangeAnimations(Z)V
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->d:Landroidx/recyclerview/widget/RecyclerView;
+
+    iget-object v1, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->d:Landroidx/recyclerview/widget/RecyclerView;
+
+    new-instance v1, Lcom/android/camera/fragment/top/G;
+
+    invoke-virtual {v3}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;)V
+
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+
+    iget-object v0, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->d:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v0, v7}, Landroid/view/View;->setFocusable(Z)V
+
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->jj()V
+
+    invoke-virtual {v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ui()V
+
+    iput-boolean v8, v3, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
+
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, LX3/l1;
+
+    const/16 v2, 0x8
+
+    const/4 v3, 0x0
+
+    invoke-direct {v1, v2, v3}, LX3/l1;-><init>(IB)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :cond_1e
+    :goto_8
     return-void
 .end method
 
-.method public final Si()V
+.method public final Tg(F)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
+
+    return-void
+.end method
+
+.method public final Th()V
+    .locals 29
+
+    move-object/from16 v0, p0
+
+    invoke-static {}, Lb0/a;->g()Lf0/j;
+
+    move-result-object v1
+
+    const-class v2, Lf0/d;
+
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lf0/d;
+
+    iget v2, v0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-virtual {v1, v2}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "ON"
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    iget-object v2, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+
+    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getContext()Landroid/content/Context;
+
+    move-result-object v3
+
+    sget v4, Lgc/b;->white_alpha_12:I
+
+    invoke-virtual {v3, v4}, Landroid/content/Context;->getColor(I)I
+
+    sget-object v6, LZ/i;->b:[I
+
+    invoke-static {}, Lcom/android/camera/data/data/w;->c()I
+
+    move-result v7
+
+    const-string v3, "pref_camera_timer_burst_interval"
+
+    invoke-static {v3}, Lcom/android/camera/data/data/z;->n(Ljava/lang/String;)F
+
+    move-result v9
+
+    new-instance v11, LAc/x;
+
+    invoke-direct {v11, v0}, LAc/x;-><init>(Ljava/lang/Object;)V
+
+    sget-object v3, La0/a;->f:La0/a;
+
+    invoke-virtual {v3}, La0/a;->m()Z
+
+    move-result v5
+
+    const v20, 0x7f150148
+
+    const v21, 0x7f150149
+
+    if-eqz v5, :cond_0
+
+    move/from16 v13, v21
+
+    goto :goto_0
+
+    :cond_0
+    move/from16 v13, v20
+
+    :goto_0
+    invoke-static {}, Ls6/a;->b()Landroid/graphics/Typeface;
+
+    move-result-object v14
+
+    const/4 v5, 0x0
+
+    const v8, 0x7f060b11
+
+    if-eqz v1, :cond_1
+
+    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
+
+    move-result v10
+
+    :goto_1
+    move v15, v10
+
+    goto :goto_2
+
+    :cond_1
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v10
+
+    invoke-virtual {v10, v8, v5}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+
+    move-result v10
+
+    goto :goto_1
+
+    :goto_2
+    new-instance v18, Lcom/android/camera/fragment/top/FragmentTopMenu$h;
+
+    invoke-direct/range {v18 .. v18}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, Lb0/a;->g()Lf0/j;
+
+    move-result-object v10
+
+    const-class v12, Lu4/c;
+
+    invoke-virtual {v10, v12}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v10
+
+    check-cast v10, Lr5/c;
+
+    const-string v8, "seekBarValueListener"
+
+    invoke-static {v10, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    move-object/from16 v17, v5
+
+    new-instance v5, Lr5/b;
+
+    const v19, 0x7f060b11
+
+    const/16 v16, 0x1
+
+    move-object/from16 v22, v17
+
+    const/16 v17, 0x0
+
+    move-object/from16 v23, v8
+
+    const/4 v8, 0x0
+
+    move/from16 v24, v19
+
+    move-object/from16 v19, v10
+
+    const/4 v10, 0x1
+
+    move-object/from16 v25, v12
+
+    const/4 v12, 0x0
+
+    move/from16 v26, v1
+
+    move-object/from16 v1, v22
+
+    move-object/from16 v28, v23
+
+    move-object/from16 v27, v25
+
+    move-object/from16 v22, v3
+
+    move/from16 v3, v24
+
+    invoke-direct/range {v5 .. v19}, Lr5/b;-><init>([IIIFILr5/d;ZILandroid/graphics/Typeface;IZZLH2/a;Lr5/c;)V
+
+    invoke-virtual {v2, v5}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setSeekBarConfig(Lr5/b;)V
+
+    invoke-static {}, Lcom/android/camera/data/data/w;->d()I
+
+    move-result v2
+
+    div-int/lit8 v7, v2, 0xa
+
+    iget-object v2, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+
+    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getContext()Landroid/content/Context;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v4}, Landroid/content/Context;->getColor(I)I
+
+    sget-object v6, LZ/i;->a:[I
+
+    const-string v4, "pref_camera_timer_burst_total_count"
+
+    invoke-static {v4}, Lcom/android/camera/data/data/z;->n(Ljava/lang/String;)F
+
+    move-result v9
+
+    new-instance v11, LC/G;
+
+    const/16 v4, 0x8
+
+    invoke-direct {v11, v4}, LC/G;-><init>(I)V
+
+    invoke-virtual/range {v22 .. v22}, La0/a;->m()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_2
+
+    move/from16 v13, v21
+
+    goto :goto_3
+
+    :cond_2
+    move/from16 v13, v20
+
+    :goto_3
+    invoke-static {}, Ls6/a;->b()Landroid/graphics/Typeface;
+
+    move-result-object v14
+
+    if-eqz v26, :cond_3
+
+    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
+
+    move-result v0
+
+    :goto_4
+    move v15, v0
+
+    goto :goto_5
+
+    :cond_3
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v3, v1}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+
+    move-result v0
+
+    goto :goto_4
+
+    :goto_5
+    new-instance v18, Lcom/android/camera/fragment/top/FragmentTopMenu$i;
+
+    invoke-direct/range {v18 .. v18}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {}, Lb0/a;->g()Lf0/j;
+
+    move-result-object v0
+
+    move-object/from16 v1, v27
+
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lr5/c;
+
+    move-object/from16 v1, v28
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v5, Lr5/b;
+
+    const/16 v16, 0x1
+
+    const/16 v17, 0x0
+
+    const/4 v8, 0x0
+
+    const/16 v10, 0xa
+
+    const/4 v12, 0x1
+
+    move-object/from16 v19, v0
+
+    invoke-direct/range {v5 .. v19}, Lr5/b;-><init>([IIIFILr5/d;ZILandroid/graphics/Typeface;IZZLH2/a;Lr5/c;)V
+
+    invoke-virtual {v2, v5}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setSeekBarConfig(Lr5/b;)V
+
+    return-void
+.end method
+
+.method public final Ti()V
     .locals 5
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -7192,11 +7523,11 @@
 
     invoke-virtual {v0, v3}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Qi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ri()V
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->m()Z
+    invoke-virtual {v0}, La0/a;->m()Z
 
     move-result v0
 
@@ -7206,11 +7537,11 @@
 
     move-result-object v1
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060ab7
 
-    invoke-virtual {v2, v3, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v0}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -7235,38 +7566,38 @@
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v0, v2
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ki()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Li()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Mi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ni()V
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    invoke-virtual {p0, v0, v3, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->sf(IZZ)V
+    invoke-virtual {p0, v0, v3, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf(IZZ)V
 
     :goto_0
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/C;
+    const-class v1, Ld0/B;
 
-    invoke-virtual {v0, v1}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, La2/t;
+    new-instance v1, LMa/k;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x2
 
-    invoke-direct {v1, p0, v2}, La2/t;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LMa/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -7340,32 +7671,26 @@
 
     const/16 v3, 0xd42
 
-    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi(Landroid/view/View;Landroid/view/View;ZI)V
+    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Pi(Landroid/view/View;Landroid/view/View;ZI)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/fragment/top/w;
+    new-instance v0, LX3/l1;
 
-    const/4 v1, 0x0
+    const/4 v1, 0x7
 
-    invoke-direct {v0, v1}, Lcom/android/camera/fragment/top/w;-><init>(I)V
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, LX3/l1;-><init>(IB)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 .end method
 
-.method public final Tg(Landroid/view/View;)V
-    .locals 0
-
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ri(Landroid/view/View;)V
-
-    return-void
-.end method
-
-.method public final Ti()V
+.method public final Ui()V
     .locals 5
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -7391,13 +7716,13 @@
 
     const/4 v4, 0x0
 
-    invoke-static {v0, v4, v4}, LG4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v0, v4, v4}, LI4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setEnabled(Z)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setEnabled(Z)V
 
@@ -7409,11 +7734,11 @@
 
     invoke-virtual {v0, v3}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Qi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ri()V
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->m()Z
+    invoke-virtual {v0}, La0/a;->m()Z
 
     move-result v0
 
@@ -7423,11 +7748,11 @@
 
     move-result-object v1
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060ab7
 
-    invoke-virtual {v2, v3, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v0}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -7436,11 +7761,11 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
     invoke-virtual {v0, v3}, Landroid/view/View;->setEnabled(Z)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
     invoke-virtual {v0, v3}, Landroid/view/View;->setEnabled(Z)V
 
@@ -7452,24 +7777,24 @@
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v0, v2
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ki()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Li()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Mi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ni()V
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    invoke-virtual {p0, v0, v3, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->sf(IZZ)V
+    invoke-virtual {p0, v0, v3, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf(IZZ)V
 
     :goto_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->nh()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->th()V
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m:Landroid/widget/LinearLayout;
 
@@ -7479,76 +7804,7 @@
 
     const/16 v3, 0xaa
 
-    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi(Landroid/view/View;Landroid/view/View;ZI)V
-
-    return-void
-.end method
-
-.method public final Ui()V
-    .locals 4
-
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
-
-    const/4 v1, 0x0
-
-    if-eqz v0, :cond_0
-
-    iput-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
-
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    const/16 v3, 0xdf
-
-    invoke-virtual {p0, v0, v2, v1, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi(Landroid/view/View;Landroid/view/View;ZI)V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Vi()V
-
-    goto :goto_0
-
-    :cond_0
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
-
-    if-eqz v0, :cond_1
-
-    iput-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Vi()V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
-
-    const/16 v3, 0xe1
-
-    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi(Landroid/view/View;Landroid/view/View;ZI)V
-
-    :cond_1
-    :goto_0
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
-
-    move-result v1
-
-    iput v1, v0, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
-
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
-
-    invoke-virtual {v0, v1, v2}, Lcom/android/camera/ui/ShapeBackGroundView;->e(II)V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->ej()V
+    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Pi(Landroid/view/View;Landroid/view/View;ZI)V
 
     return-void
 .end method
@@ -7556,17 +7812,7 @@
 .method public final V2(F)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
-
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
-
-    return-void
-.end method
-
-.method public final Vg(F)V
-    .locals 0
-
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->O0:Landroid/view/View;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Landroid/view/View;
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
@@ -7574,6 +7820,75 @@
 .end method
 
 .method public final Vi()V
+    .locals 4
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    iput-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
+
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    const/16 v3, 0xdf
+
+    invoke-virtual {p0, v0, v2, v1, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Pi(Landroid/view/View;Landroid/view/View;ZI)V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Wi()V
+
+    goto :goto_0
+
+    :cond_0
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
+
+    if-eqz v0, :cond_1
+
+    iput-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Wi()V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
+
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
+
+    const/16 v3, 0xe1
+
+    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Pi(Landroid/view/View;Landroid/view/View;ZI)V
+
+    :cond_1
+    :goto_0
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+
+    move-result v1
+
+    iput v1, v0, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
+
+    invoke-virtual {v0, v1, v2}, Lcom/android/camera/ui/ShapeBackGroundView;->e(II)V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->fj()V
+
+    return-void
+.end method
+
+.method public final Wi()V
     .locals 3
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -7584,7 +7899,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -7592,7 +7907,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -7602,13 +7917,13 @@
 
     invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     const/4 v1, 0x0
 
     if-nez v0, :cond_1
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     if-eqz v0, :cond_0
 
@@ -7617,35 +7932,35 @@
     :cond_0
     invoke-virtual {p0, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Nf(Z)Z
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Zi(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->aj(Z)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->wf()V
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v0, v2
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ki()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Li()V
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     const/4 v2, 0x1
 
-    invoke-virtual {p0, v0, v1, v2}, Lcom/android/camera/fragment/top/FragmentTopMenu;->sf(IZZ)V
+    invoke-virtual {p0, v0, v1, v2}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf(IZZ)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     :goto_0
@@ -7655,17 +7970,17 @@
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Qi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ri()V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j0:Landroid/widget/ImageView;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/ImageView;
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    iget-boolean v0, v0, LY/a;->b:Z
+    iget-boolean v0, v0, La0/a;->b:Z
 
     if-eqz v0, :cond_2
 
@@ -7679,18 +7994,17 @@
     :goto_1
     invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setColorFilter(I)V
 
-    :goto_2
     return-void
 .end method
 
-.method public final Wi()V
+.method public final Xi()V
     .locals 4
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     xor-int/lit8 v1, v0, 0x1
 
-    iput-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iput-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     const/16 v1, 0x8
 
@@ -7702,11 +8016,11 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->v0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u0:Landroid/widget/LinearLayout;
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Qi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ri()V
 
     goto :goto_0
 
@@ -7715,11 +8029,11 @@
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->v0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u0:Landroid/widget/LinearLayout;
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
 
     if-eqz v0, :cond_1
 
@@ -7728,44 +8042,42 @@
     iput-object v1, v0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->f:Lcom/android/camera/shutterstyle/CustomShutterAdapter$a;
 
     :cond_1
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Zi(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->aj(Z)V
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v0, v1
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     const/4 v1, 0x1
 
-    invoke-virtual {p0, v0, v2, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->sf(IZZ)V
+    invoke-virtual {p0, v0, v2, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf(IZZ)V
 
     :goto_0
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->v0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u0:Landroid/widget/LinearLayout;
 
     iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     const/16 v3, 0x10a
 
-    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi(Landroid/view/View;Landroid/view/View;ZI)V
+    invoke-virtual {p0, v0, v1, v2, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Pi(Landroid/view/View;Landroid/view/View;ZI)V
 
     return-void
 .end method
 
-.method public final Yi(Z)V
+.method public final Zi(Z)V
     .locals 1
 
-    sget-object v0, LWh/d;->a:Ljava/lang/Boolean;
-
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-static {}, Lai/d;->a()Z
 
     move-result v0
 
@@ -7775,7 +8087,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LWh/i;->c(Landroid/content/Context;)Z
+    invoke-static {v0}, Lai/i;->c(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -7811,426 +8123,10 @@
     return-void
 .end method
 
-.method public final Z5(ILjava/lang/String;Ljava/lang/String;)V
-    .locals 5
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "NotifyDataSetChanged"
-        }
-    .end annotation
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/AbstractFragment;->isEnableClick()Z
-
-    move-result v1
-
-    if-nez v1, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
-
-    move-result-object v1
-
-    new-instance v2, LA3/f;
-
-    invoke-direct {v2, p1, p2, v0}, LA3/f;-><init>(ILjava/lang/String;I)V
-
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    const/16 v1, 0xb8
-
-    const/4 v2, 0x0
-
-    if-ne p1, v1, :cond_6
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/a0;
-
-    if-eqz v1, :cond_6
-
-    const-string/jumbo p1, "true"
-
-    invoke-virtual {p2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    iget-object p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/a0;
-
-    iget-object p2, p2, Lcom/android/camera/fragment/top/a0;->b:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
-
-    if-eqz p2, :cond_5
-
-    if-eqz p1, :cond_4
-
-    invoke-static {}, LW9/s;->c()Z
-
-    move-result v1
-
-    if-nez v1, :cond_4
-
-    const/4 v1, 0x0
-
-    :goto_0
-    iget-object v3, p2, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->b:Ljava/util/ArrayList;
-
-    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
-
-    move-result v4
-
-    if-ge v1, v4, :cond_4
-
-    invoke-virtual {v3, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, LF2/g;
-
-    invoke-virtual {p2, v1}, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->f(I)V
-
-    iget-object v4, v4, LF2/g;->f:Lcom/xiaomi/cam/watermark/b;
-
-    if-eqz v4, :cond_3
-
-    invoke-virtual {v4}, Lcom/xiaomi/cam/watermark/b;->G()Ljava/lang/String;
-
-    invoke-static {v4}, LW9/s;->d(Lcom/xiaomi/cam/watermark/b;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_3
-
-    sget-object v0, Lx9/H;->a:Lx9/H;
-
-    invoke-virtual {v3, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, LF2/g;
-
-    iget-object v0, v0, LF2/g;->h:Ljava/lang/String;
-
-    invoke-static {v0}, Lx9/H;->q(Ljava/lang/String;)V
-
-    invoke-virtual {p2, v1}, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->f(I)V
-
-    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
-
-    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
-
-    move-result v0
-
-    if-ne v0, v1, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    iget-object v0, p2, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->d:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
-
-    move-result-object v3
-
-    check-cast v3, Landroidx/recyclerview/widget/LinearLayoutManager;
-
-    if-nez v3, :cond_2
-
-    goto :goto_1
-
-    :cond_2
-    new-instance v4, Landroidx/recyclerview/widget/LinearSmoothScroller;
-
-    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    invoke-direct {v4, v0}, Landroidx/recyclerview/widget/LinearSmoothScroller;-><init>(Landroid/content/Context;)V
-
-    invoke-virtual {v4, v1}, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller;->setTargetPosition(I)V
-
-    invoke-virtual {v3, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->startSmoothScroll(Landroidx/recyclerview/widget/RecyclerView$SmoothScroller;)V
-
-    goto :goto_1
-
-    :cond_3
-    add-int/2addr v1, v0
-
-    goto :goto_0
-
-    :cond_4
-    :goto_1
-    invoke-static {}, LS3/b;->impl()Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v1, LX1/i;
-
-    const/4 v3, 0x6
-
-    invoke-direct {v1, v3}, LX1/i;-><init>(I)V
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    sget-object v0, LY/a;->f:LY/a;
-
-    invoke-virtual {v0}, LY/a;->m()Z
-
-    move-result v0
-
-    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
-
-    new-instance v1, LF2/d;
-
-    invoke-direct {v1, p2, v2, v0}, LF2/d;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;Landroidx/recyclerview/widget/RecyclerView;Z)V
-
-    iget-object p2, p2, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->b:Ljava/util/ArrayList;
-
-    invoke-virtual {p2, v1}, Ljava/util/ArrayList;->forEach(Ljava/util/function/Consumer;)V
-
-    :cond_5
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Pi(Z)V
-
-    goto/16 :goto_7
-
-    :cond_6
-    const/16 v0, 0xf8
-
-    const v1, 0x7f060b11
-
-    const-string v3, "ON"
-
-    if-ne p1, v0, :cond_9
-
-    invoke-virtual {v3, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    iget-object p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
-
-    if-eqz p1, :cond_7
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result v0
-
-    goto :goto_2
-
-    :cond_7
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v1, v2}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
-
-    move-result v0
-
-    :goto_2
-    invoke-virtual {p2, v0, p1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
-
-    iget-object p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
-
-    invoke-virtual {p2}, Landroid/view/View;->invalidate()V
-
-    iget-object p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
-
-    if-eqz p1, :cond_8
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result v0
-
-    goto :goto_3
-
-    :cond_8
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v1, v2}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
-
-    move-result v0
-
-    :goto_3
-    invoke-virtual {p2, v0, p1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
-
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
-
-    goto :goto_7
-
-    :cond_9
-    const/16 v0, 0x10e
-
-    if-ne p1, v0, :cond_e
-
-    invoke-virtual {v3, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
-
-    if-eqz p1, :cond_a
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result v4
-
-    goto :goto_4
-
-    :cond_a
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v4
-
-    invoke-virtual {v4, v1, v2}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
-
-    move-result v4
-
-    :goto_4
-    invoke-virtual {v0, v4, p1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
-
-    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
-
-    if-eqz p1, :cond_b
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result v1
-
-    goto :goto_5
-
-    :cond_b
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v4
-
-    invoke-virtual {v4, v1, v2}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
-
-    move-result v1
-
-    :goto_5
-    invoke-virtual {v0, v1, p1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
-
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x:Landroid/view/View;
-
-    invoke-virtual {v3, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    const/high16 v1, 0x3f000000    # 0.5f
-
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    if-eqz v0, :cond_c
-
-    move v0, v2
-
-    goto :goto_6
-
-    :cond_c
-    move v0, v1
-
-    :goto_6
-    invoke-virtual {p1, v0}, Landroid/view/View;->setAlpha(F)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->w:Landroid/view/View;
-
-    invoke-virtual {v3, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_d
-
-    move v1, v2
-
-    :cond_d
-    invoke-virtual {p1, v1}, Landroid/view/View;->setAlpha(F)V
-
-    :cond_e
-    :goto_7
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    if-eqz p1, :cond_f
-
-    iget-boolean p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
-
-    if-eqz p2, :cond_f
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
-
-    move-result p2
-
-    iput p2, p1, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
-
-    :cond_f
-    invoke-static {}, Lcom/android/camera/data/data/A;->N()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_10
-
-    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p3}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->e(Ljava/lang/String;)V
-
-    :cond_10
-    return-void
-.end method
-
-.method public final Zi(Z)V
-    .locals 1
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportLaptopMode"
-        type = 0x0
-    .end annotation
-
-    if-nez p1, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Cf()I
-
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object p1
-
-    check-cast p1, Landroid/view/ViewGroup$MarginLayoutParams;
-
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
-
-    iput v0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
-
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-virtual {p0, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    return-void
-.end method
-
 .method public final ag()Z
     .locals 1
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     if-nez v0, :cond_1
 
@@ -8238,11 +8134,11 @@
 
     if-nez v0, :cond_1
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     if-nez v0, :cond_1
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     if-nez v0, :cond_1
 
@@ -8255,17 +8151,50 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
-.method public final aj()V
+.method public final aj(Z)V
+    .locals 1
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportLaptopMode"
+        type = 0x0
+    .end annotation
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Df()I
+
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
+
+    iput v0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    return-void
+.end method
+
+.method public final bj()V
     .locals 5
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -8273,7 +8202,7 @@
         type = 0x0
     .end annotation
 
-    invoke-static {}, Ls0/b;->L()Z
+    invoke-static {}, Lu0/b;->L()Z
 
     move-result v0
 
@@ -8321,11 +8250,11 @@
 
     move-result v2
 
-    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o:Landroid/widget/LinearLayout;
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v3
 
@@ -8338,13 +8267,13 @@
     :cond_1
     invoke-virtual {v2, v4, v0, v4, v4}, Landroid/view/View;->setPadding(IIII)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->cj()V
-
     invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->dj()V
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->ej()V
 
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
+
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     sub-int/2addr v0, v2
 
@@ -8354,12 +8283,12 @@
 
     iput v0, v1, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     return-void
 .end method
 
-.method public final bj()V
+.method public final cj()V
     .locals 5
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -8367,7 +8296,7 @@
         type = 0x0
     .end annotation
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->aj()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->bj()V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
 
@@ -8381,31 +8310,31 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    sget-object v1, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
-    invoke-virtual {v1}, LY/a;->m()Z
+    invoke-virtual {v1}, La0/a;->m()Z
 
     move-result v1
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f0603ee
 
-    invoke-virtual {v2, v3, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v1}, La0/d;->a(IZ)I
 
     move-result v1
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    sget v1, Ls0/e;->g:I
+    sget v1, Lu0/d;->g:I
 
-    invoke-static {}, Ls0/b;->v()I
+    invoke-static {}, Lu0/b;->v()I
 
     move-result v2
 
     sub-int/2addr v1, v2
 
-    invoke-static {}, Ls0/b;->u()I
+    invoke-static {}, Lu0/b;->u()I
 
     move-result v2
 
@@ -8451,7 +8380,7 @@
 
     move-result-object p0
 
-    const v4, 0x7f140cfd
+    const v4, 0x7f140de6
 
     invoke-virtual {p0, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -8471,15 +8400,15 @@
 
     if-lez p0, :cond_0
 
-    new-instance p0, LA3/P;
+    new-instance p0, LC/k1;
 
-    const/16 v1, 0xf
+    const/16 v1, 0xd
 
-    invoke-direct {p0, v0, v1}, LA3/P;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p0, v0, v1}, LC/k1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x2
@@ -8492,82 +8421,13 @@
 
     invoke-virtual {v0, p0}, Landroid/widget/TextView;->setSelected(Z)V
 
-    :goto_0
     return-void
 .end method
 
-.method public final cj()V
-    .locals 4
-
-    invoke-static {}, Ls0/b;->Q()Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    invoke-static {}, Ls0/b;->V()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
-
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v2
-
-    const v3, 0x7f071433
-
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v2
-
-    add-int/2addr v2, v1
-
-    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
-
-    invoke-virtual {v1, v3, v2}, Lcom/android/camera/ui/ShapeBackGroundView;->e(II)V
-
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
-
-    iput v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-virtual {v1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
-
-    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
-
-    sub-int/2addr v1, p0
-
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
-
-    :cond_1
-    return-void
-.end method
-
-.method public final configFragmentData(LT/b;)V
+.method public final configFragmentData(LV/b;)V
     .locals 2
 
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/4 p0, 0x0
 
@@ -8575,33 +8435,33 @@
 
     const/4 v1, 0x6
 
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
 
     const/4 v0, 0x2
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/4 v0, 0x4
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/4 v0, 0x7
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/16 v0, 0x15
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 
@@ -8615,13 +8475,13 @@
 
     const/4 v1, 0x1
 
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
 
     const/16 v0, 0xb
 
     new-array p0, p0, [I
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     :cond_0
     return-void
@@ -8652,27 +8512,145 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     const/4 p1, 0x6
 
     goto :goto_0
-
-    :goto_1
-    return p0
 .end method
 
 .method public final dj()V
     .locals 4
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->Q()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    invoke-static {}, Lu0/b;->V()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Cf()I
+    goto :goto_0
+
+    :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    const v3, 0x7f071433
+
+    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v2
+
+    add-int/2addr v2, v1
+
+    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
+
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+
+    invoke-virtual {v1, v3, v2}, Lcom/android/camera/ui/ShapeBackGroundView;->e(II)V
+
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
+
+    iput v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
+
+    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+
+    sub-int/2addr v1, p0
+
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
+
+    return-void
+.end method
+
+.method public final eb([Ljava/lang/String;[I)V
+    .locals 2
+
+    invoke-static {p1, p2}, LP3/d;->i([Ljava/lang/String;[I)Z
+
+    move-result p1
+
+    iget-object p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Lcom/android/camera/fragment/top/X;
+
+    iget-object p2, p2, Lcom/android/camera/fragment/top/X;->g:Landroid/widget/CheckBox;
+
+    invoke-virtual {p2, p1}, Landroid/widget/CompoundButton;->setChecked(Z)V
+
+    iget-object p2, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "onPermissionsResult: is location granted = "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p2, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Lga/a;->f()Lga/a;
+
+    const-string v0, "pref_cv_watermark_location"
+
+    invoke-virtual {p2, v0, p1}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
+
+    invoke-virtual {p2}, Lga/a;->b()V
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+
+    return-void
+.end method
+
+.method public final ej()V
+    .locals 4
+
+    invoke-static {}, Lu0/b;->P()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Df()I
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
@@ -8682,7 +8660,7 @@
 
     check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -8696,15 +8674,15 @@
 
     add-int/2addr v2, v1
 
-    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     invoke-virtual {v1, v3, v2}, Lcom/android/camera/ui/ShapeBackGroundView;->e(II)V
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     iput v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
@@ -8714,9 +8692,9 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v1, p0
 
@@ -8726,7 +8704,7 @@
     return-void
 .end method
 
-.method public final ej()V
+.method public final fj()V
     .locals 4
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -8742,23 +8720,23 @@
 
     check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
 
     const/4 v2, 0x0
 
     invoke-virtual {v0, v1, v2, v2, v2}, Landroid/view/ViewGroup$MarginLayoutParams;->setMargins(IIII)V
 
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
     move-result v1
 
     if-nez v1, :cond_4
 
-    invoke-static {}, Ls0/b;->T()Z
+    invoke-static {}, Lu0/b;->T()Z
 
     move-result v1
 
@@ -8767,7 +8745,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Ls0/b;->X()Z
+    invoke-static {}, Lu0/b;->X()Z
 
     move-result v1
 
@@ -8777,14 +8755,14 @@
 
     iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
 
     invoke-virtual {v0, v2, v2, v1, v2}, Landroid/view/ViewGroup$MarginLayoutParams;->setMargins(IIII)V
 
     goto :goto_1
 
     :cond_1
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v1
 
@@ -8794,7 +8772,7 @@
 
     iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    sget v1, Ls0/e;->g:I
+    sget v1, Lu0/d;->g:I
 
     iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
@@ -8821,7 +8799,7 @@
 
     move-result v1
 
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v1, v2
 
@@ -8848,139 +8826,390 @@
     return-void
 .end method
 
-.method public final fb([Ljava/lang/String;[I)V
-    .locals 2
+.method public final g6(ILjava/lang/String;Ljava/lang/String;)V
+    .locals 5
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "NotifyDataSetChanged"
+        }
+    .end annotation
 
-    invoke-static {p1, p2}, LN3/d;->i([Ljava/lang/String;[I)Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/AbstractFragment;->isEnableClick()Z
 
-    move-result p1
+    move-result v0
 
-    iget-object p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Lcom/android/camera/fragment/top/b0;
+    if-nez v0, :cond_0
 
-    iget-object p2, p2, Lcom/android/camera/fragment/top/b0;->g:Landroid/widget/CheckBox;
+    goto/16 :goto_8
 
-    invoke-virtual {p2, p1}, Landroid/widget/CompoundButton;->setChecked(Z)V
-
-    iget-object p2, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "onPermissionsResult: is location granted = "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :cond_0
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    invoke-static {p2, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+    new-instance v1, LCb/u;
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    const/4 v2, 0x1
 
-    move-result-object p2
+    invoke-direct {v1, p1, p2, v2}, LCb/u;-><init>(ILjava/lang/String;I)V
 
-    invoke-virtual {p2}, Lea/a;->f()Lea/a;
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    const-string v0, "pref_cv_watermark_location"
+    const/16 v0, 0xb8
 
-    invoke-virtual {p2, v0, p1}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    const/4 v1, 0x0
 
-    invoke-virtual {p2}, Lea/a;->b()V
+    if-ne p1, v0, :cond_6
 
-    const/4 p1, 0x0
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/W;
 
-    iput-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Z
+    if-eqz v0, :cond_6
 
-    return-void
-.end method
+    const-string/jumbo p1, "true"
 
-.method public final fj()V
-    .locals 3
+    invoke-virtual {p2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
+    move-result p1
+
+    iget-object p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/W;
+
+    iget-object p2, p2, Lcom/android/camera/fragment/top/W;->b:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
+
+    if-eqz p2, :cond_5
+
+    if-eqz p1, :cond_4
+
+    invoke-static {}, LY9/o;->c()Z
+
+    move-result v0
+
+    if-nez v0, :cond_4
+
+    const/4 v0, 0x0
+
+    :goto_0
+    iget-object v2, p2, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->b:Ljava/util/ArrayList;
+
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    move-result v3
+
+    if-ge v0, v3, :cond_4
+
+    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, LH2/h;
+
+    invoke-virtual {p2, v0}, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->f(I)V
+
+    iget-object v3, v3, LH2/h;->f:Lcom/xiaomi/cam/watermark/b;
+
+    if-eqz v3, :cond_3
+
+    invoke-virtual {v3}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
+
+    invoke-static {v3}, LY9/o;->d(Lcom/xiaomi/cam/watermark/b;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_3
+
+    sget-object v3, Ly9/I;->m:Ly9/I;
+
+    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, LH2/h;
+
+    iget-object v4, v4, LH2/h;->h:Ljava/lang/String;
+
+    invoke-virtual {v3, v4}, Ly9/H;->q(Ljava/lang/String;)V
+
+    invoke-virtual {p2, v0}, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->f(I)V
+
+    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    if-ne v2, v0, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    iget-object v2, p2, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->d:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+
+    move-result-object v3
+
+    check-cast v3, Landroidx/recyclerview/widget/LinearLayoutManager;
+
+    if-nez v3, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    new-instance v4, Landroidx/recyclerview/widget/LinearSmoothScroller;
+
+    invoke-virtual {v2}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    invoke-direct {v4, v2}, Landroidx/recyclerview/widget/LinearSmoothScroller;-><init>(Landroid/content/Context;)V
+
+    invoke-virtual {v4, v0}, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller;->setTargetPosition(I)V
+
+    invoke-virtual {v3, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->startSmoothScroll(Landroidx/recyclerview/widget/RecyclerView$SmoothScroller;)V
+
+    goto :goto_1
+
+    :cond_3
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    :cond_4
+    :goto_1
+    invoke-static {}, LU3/b;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v2, LC/C0;
+
+    const/16 v3, 0x1b
+
+    invoke-direct {v2, v3}, LC/C0;-><init>(I)V
+
+    invoke-virtual {v0, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    sget-object v0, La0/a;->f:La0/a;
+
+    invoke-virtual {v0}, La0/a;->m()Z
+
+    move-result v0
+
+    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    new-instance v2, LH2/d;
+
+    invoke-direct {v2, p2, v1, v0}, LH2/d;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;Landroidx/recyclerview/widget/RecyclerView;Z)V
+
+    iget-object p2, p2, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->b:Ljava/util/ArrayList;
+
+    invoke-virtual {p2, v2}, Ljava/util/ArrayList;->forEach(Ljava/util/function/Consumer;)V
+
+    :cond_5
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Qi(Z)V
+
+    goto/16 :goto_7
+
+    :cond_6
+    const/16 v0, 0xf8
+
+    const v2, 0x7f060b11
+
+    const-string v3, "ON"
+
+    if-ne p1, v0, :cond_9
+
+    invoke-virtual {v3, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    iget-object p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+
+    if-eqz p1, :cond_7
+
+    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
+
+    move-result v0
+
+    goto :goto_2
+
+    :cond_7
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
-    const v1, 0x7f07034e
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v0, v2, v1}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
 
     move-result v0
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    :goto_2
+    invoke-virtual {p2, v0, p1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
 
-    invoke-static {}, Ls0/b;->P()Z
+    iget-object p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+
+    invoke-virtual {p2}, Landroid/view/View;->invalidate()V
+
+    iget-object p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+
+    if-eqz p1, :cond_8
+
+    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
 
     move-result v0
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Zi(Z)V
+    goto :goto_3
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->v0:Landroid/widget/LinearLayout;
-
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
-
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
-
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
-
-    sub-int/2addr v1, v2
-
-    const/4 v2, -0x1
-
-    iput v2, v0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
-
-    iput v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
-
-    iput v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    :cond_8
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
-    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
+    invoke-virtual {v0, v2, v1}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
 
-    const/4 v1, -0x2
+    move-result v0
 
-    iput v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+    :goto_3
+    invoke-virtual {p2, v0, p1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
-    invoke-virtual {v1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+    goto :goto_7
 
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    :cond_9
+    const/16 v0, 0x10e
 
-    move-result-object v0
+    if-ne p1, v0, :cond_e
 
-    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
+    invoke-virtual {v3, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    move-result p1
 
-    iput v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+    if-eqz p1, :cond_a
 
-    invoke-virtual {v1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+    move-result v4
 
-    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    goto :goto_4
 
-    invoke-virtual {v0, p0}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
+    :cond_a
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
+    move-result-object v4
+
+    invoke-virtual {v4, v2, v1}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+
+    move-result v4
+
+    :goto_4
+    invoke-virtual {v0, v4, p1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+
+    if-eqz p1, :cond_b
+
+    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
+
+    move-result v1
+
+    goto :goto_5
+
+    :cond_b
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v2, v1}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+
+    move-result v1
+
+    :goto_5
+    invoke-virtual {v0, v1, p1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+
+    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x:Landroid/view/View;
+
+    invoke-virtual {v3, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    const/high16 v1, 0x3f000000    # 0.5f
+
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    if-eqz v0, :cond_c
+
+    move v0, v2
+
+    goto :goto_6
+
+    :cond_c
+    move v0, v1
+
+    :goto_6
+    invoke-virtual {p1, v0}, Landroid/view/View;->setAlpha(F)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->w:Landroid/view/View;
+
+    invoke-virtual {v3, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_d
+
+    move v1, v2
+
+    :cond_d
+    invoke-virtual {p1, v1}, Landroid/view/View;->setAlpha(F)V
+
+    :cond_e
+    :goto_7
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    if-eqz p1, :cond_f
+
+    iget-boolean p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
+
+    if-eqz p2, :cond_f
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+
+    move-result p2
+
+    iput p2, p1, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
+
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
+
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    :cond_f
+    invoke-static {}, Lcom/android/camera/data/data/z;->N()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_10
+
+    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+
+    move-result-object p0
+
+    invoke-virtual {p0, p3}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->e(Ljava/lang/String;)V
+
+    :cond_10
+    :goto_8
     return-void
 .end method
 
-.method public final getFeatureUIAnimator(ZI)Lo3/n;
+.method public final getFeatureUIAnimator(ZI)Lq3/o;
     .locals 2
 
     const/16 p0, 0x15
@@ -8998,48 +9227,48 @@
 
     if-eqz p1, :cond_1
 
-    new-instance p1, Lo3/n$b;
+    new-instance p1, Lq3/o$b;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    iput p2, p1, Lo3/n$b;->c:F
+    iput p2, p1, Lq3/o$b;->c:F
 
-    iput p0, p1, Lo3/n$b;->d:F
+    iput p0, p1, Lq3/o$b;->d:F
 
     const/16 p0, 0x8
 
-    iput p0, p1, Lo3/n$b;->f:I
+    iput p0, p1, Lq3/o$b;->f:I
 
     const-wide/16 v0, 0x32
 
-    iput-wide v0, p1, Lo3/n$b;->e:J
+    iput-wide v0, p1, Lq3/o$b;->e:J
 
-    new-instance p0, Lo3/n;
+    new-instance p0, Lq3/o;
 
-    invoke-direct {p0, p1}, Lo3/n;-><init>(Lo3/n$b;)V
+    invoke-direct {p0, p1}, Lq3/o;-><init>(Lq3/o$b;)V
 
     return-object p0
 
     :cond_1
-    new-instance p1, Lo3/n$b;
+    new-instance p1, Lq3/o$b;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     const-wide/16 v0, 0x12c
 
-    iput-wide v0, p1, Lo3/n$b;->e:J
+    iput-wide v0, p1, Lq3/o$b;->e:J
 
-    iput p0, p1, Lo3/n$b;->c:F
+    iput p0, p1, Lq3/o$b;->c:F
 
-    iput p2, p1, Lo3/n$b;->d:F
+    iput p2, p1, Lq3/o$b;->d:F
 
     const/4 p0, 0x0
 
-    iput p0, p1, Lo3/n$b;->f:I
+    iput p0, p1, Lq3/o$b;->f:I
 
-    new-instance p0, Lo3/n;
+    new-instance p0, Lq3/o;
 
-    invoke-direct {p0, p1}, Lo3/n;-><init>(Lo3/n$b;)V
+    invoke-direct {p0, p1}, Lq3/o;-><init>(Lq3/o$b;)V
 
     return-object p0
 .end method
@@ -9052,316 +9281,91 @@
     return p0
 .end method
 
-.method public final gh(Landroid/view/View;)V
-    .locals 8
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "NotifyDataSetChanged"
-        }
-    .end annotation
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
-
-    move-result-object v1
-
-    instance-of v2, v1, Lr2/f;
-
-    if-nez v2, :cond_0
-
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string/jumbo v2, "top menu click exception:"
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    new-instance v2, Ljava/lang/RuntimeException;
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    const-string v4, "invalid tag: "
-
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+.method public final gj()V
+    .locals 3
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
-    move-result-object p0
+    move-result-object v0
 
-    invoke-virtual {p1}, Landroid/view/View;->getId()I
+    const v1, 0x7f07034e
 
-    move-result p1
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getResourceEntryName(I)Ljava/lang/String;
+    move-result v0
 
-    move-result-object p0
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {}, Lu0/b;->P()Z
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result v0
 
-    move-result-object p0
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->aj(Z)V
 
-    invoke-direct {v2, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u0:Landroid/widget/LinearLayout;
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {v0, p0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    return-void
-
-    :cond_0
-    check-cast v1, Lr2/f;
-
-    iget-object v2, v1, Lr2/f;->j:Landroid/view/View$OnClickListener;
-
-    if-eqz v2, :cond_1
-
-    invoke-interface {v2, p1}, Landroid/view/View$OnClickListener;->onClick(Landroid/view/View;)V
-
-    :cond_1
-    sget-boolean v2, LG7/b;->i:Z
-
-    sget-object v2, LG7/b$b;->a:LG7/b;
-
-    invoke-virtual {v2}, LG7/b;->R0()V
-
-    iget-object v3, v1, Lr2/f;->j:Landroid/view/View$OnClickListener;
-
-    if-nez v3, :cond_2
-
-    iget-object v3, v1, Lr2/f;->i:Landroid/view/View$OnClickListener;
-
-    if-eqz v3, :cond_2
-
-    invoke-interface {v3, p1}, Landroid/view/View$OnClickListener;->onClick(Landroid/view/View;)V
-
-    :cond_2
-    iget-boolean v3, v1, Lr2/f;->d:Z
-
-    if-nez v3, :cond_3
-
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string p1, "onClick: isEnable = false"
-
-    invoke-static {p0, p1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    return-void
-
-    :cond_3
-    iget-object v3, v1, Lr2/f;->g:Lr2/f$c;
-
-    invoke-static {v3}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
-
-    move-result-object v3
-
-    new-instance v4, LL0/G;
-
-    invoke-direct {v4, p0, v0}, LL0/G;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v3, v4}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
-
-    move-result-object v3
-
-    new-instance v4, LA3/I0;
-
-    const/16 v5, 0xc
-
-    invoke-direct {v4, v5}, LA3/I0;-><init>(I)V
-
-    invoke-virtual {v3, v4}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
-
-    move-result-object v3
-
-    sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    invoke-virtual {v3, v4}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Ljava/lang/Boolean;
-
-    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_4
-
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string p1, "onClick: resource isDisable=true"
-
-    invoke-static {p0, p1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    return-void
-
-    :cond_4
-    iget v1, v1, Lr2/f;->c:I
-
-    iget-object v3, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v4, "onClick: itemType = "
-
-    invoke-static {v1, v4, v3}, LB3/d;->d(ILjava/lang/String;Ljava/lang/String;)V
-
-    sget-object v3, LA/t2;->f:LA/t2;
-
-    iget-boolean v3, v3, LA/t2;->d:Z
-
-    if-eqz v3, :cond_a
-
-    invoke-static {}, Lcom/android/camera/data/data/A;->N()Z
-
-    move-result v3
-
-    const/16 v4, 0xd1
-
-    const/16 v5, 0x106
-
-    const/4 v6, -0x1
-
-    if-eq v1, v4, :cond_6
-
-    if-eq v1, v5, :cond_5
-
-    const/4 v0, 0x0
-
-    move v7, v0
-
-    move v4, v6
-
-    goto :goto_0
-
-    :cond_5
-    const v4, 0x7f141011
-
-    move v7, v3
-
-    goto :goto_0
-
-    :cond_6
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object v4
-
-    const-class v7, Lb0/h0;
-
-    invoke-virtual {v4, v7}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Lb0/h0;
-
-    iget v4, v4, Lb0/h0;->d:I
-
-    invoke-static {}, Lcom/android/camera/data/data/l;->a0()Z
-
-    move-result v7
-
-    :goto_0
-    invoke-virtual {v2}, LG7/b;->L0()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_9
-
-    if-eq v1, v5, :cond_7
-
-    if-eqz v3, :cond_9
-
-    if-eqz v0, :cond_9
-
-    :cond_7
-    if-eq v4, v6, :cond_a
-
-    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v0
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    invoke-virtual {p0, v4}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
-    move-result-object v3
+    sub-int/2addr v1, v2
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/4 v2, -0x1
 
-    const-string v3, ","
+    iput v2, v0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    if-eqz v7, :cond_8
+    iput v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    const v3, 0x7f140055
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
 
-    goto :goto_1
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    :cond_8
-    const v3, 0x7f1400d2
+    move-result-object v0
 
-    :goto_1
-    invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    move-result-object v3
+    const/4 v1, -0x2
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
 
-    move-result-object v2
+    invoke-virtual {v1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    invoke-virtual {v0, v2}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->e(Ljava/lang/String;)V
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    goto :goto_2
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    :cond_9
-    new-instance v0, LN2/e;
+    move-result-object v0
 
-    const/4 v2, 0x5
+    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-direct {v0, v2, p0, p1}, LN2/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    const-wide/16 v2, 0x1f4
+    iput v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-virtual {p1, v0, v2, v3}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    :cond_a
-    :goto_2
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+    invoke-virtual {v1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    sget-object v2, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    move-result-object v1
-
-    filled-new-array {v1}, [Ljava/lang/Object;
-
-    move-result-object v1
-
-    const-string/jumbo v3, "top menu onClickByTopMenu, ConfigItem=0x%x"
-
-    invoke-static {v2, v3, v1}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ri(Landroid/view/View;)V
+    invoke-virtual {v0, p0}, Lcom/android/camera/ui/ShapeBackGroundView;->setTopVerticalOffset(I)V
 
     return-void
 .end method
 
-.method public final gj()V
+.method public final hj()V
     .locals 8
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -9369,9 +9373,9 @@
         }
     .end annotation
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->m()Z
+    invoke-virtual {v0}, La0/a;->m()Z
 
     move-result v1
 
@@ -9397,7 +9401,7 @@
     invoke-virtual {v2}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;->updateTheme()V
 
     :cond_1
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     if-eqz v2, :cond_2
 
@@ -9407,7 +9411,7 @@
 
     iput v4, v2, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     iput-boolean v1, v2, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
 
@@ -9418,7 +9422,7 @@
     invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
     :cond_2
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->e0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     const/4 v4, -0x1
 
@@ -9426,9 +9430,9 @@
 
     if-eqz v2, :cond_4
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j0:Landroid/widget/ImageView;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/ImageView;
 
-    iget-boolean v6, v0, LY/a;->b:Z
+    iget-boolean v6, v0, La0/a;->b:Z
 
     if-eqz v6, :cond_3
 
@@ -9442,7 +9446,7 @@
     :goto_0
     invoke-virtual {v2, v6}, Landroid/widget/ImageView;->setColorFilter(I)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->e0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     iput-boolean v1, v2, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
 
@@ -9457,29 +9461,29 @@
 
     if-eqz v2, :cond_7
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->ij()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->jj()V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->e0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     iput-boolean v1, v2, Lcom/android/camera/fragment/top/ExtraAdapter;->k:Z
 
     invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H0:Landroid/widget/TextView;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:Landroid/widget/TextView;
 
-    sget-object v4, LY/d;->c:LY/d;
+    sget-object v4, La0/d;->c:La0/d;
 
-    invoke-virtual {v4, v7, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v4, v7, v1}, La0/d;->a(IZ)I
 
     move-result v4
 
     invoke-virtual {v2, v4}, Landroid/widget/TextView;->setTextColor(I)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->I0:Landroid/widget/TextView;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H0:Landroid/widget/TextView;
 
-    sget-object v4, LY/d;->c:LY/d;
+    sget-object v4, La0/d;->c:La0/d;
 
-    invoke-virtual {v4, v7, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v4, v7, v1}, La0/d;->a(IZ)I
 
     move-result v4
 
@@ -9491,15 +9495,15 @@
 
     move-result-object v2
 
-    sget-object v4, LY/d;->c:LY/d;
+    sget-object v4, La0/d;->c:La0/d;
 
-    invoke-virtual {v4, v6, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v4, v6, v1}, La0/d;->a(IZ)I
 
     move-result v4
 
     invoke-virtual {v2, v4}, Landroid/graphics/drawable/Drawable;->setTint(I)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
     const v4, 0x7f150148
 
@@ -9519,21 +9523,21 @@
 
     move-result v7
 
-    iput v6, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iput v6, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
-    iput v7, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t0:I
+    iput v7, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s0:I
 
     invoke-virtual {v2}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->e()V
 
     iget-object v6, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->A:Landroid/graphics/Paint;
 
-    iget v7, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t0:I
+    iget v7, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s0:I
 
     invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setColor(I)V
 
     invoke-virtual {v2}, Landroid/view/View;->invalidate()V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
     if-eqz v1, :cond_6
 
@@ -9544,15 +9548,15 @@
 
     move-result v1
 
-    iput v4, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iput v4, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
-    iput v1, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t0:I
+    iput v1, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s0:I
 
     invoke-virtual {v2}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->e()V
 
     iget-object v1, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->A:Landroid/graphics/Paint;
 
-    iget v4, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t0:I
+    iget v4, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s0:I
 
     invoke-virtual {v1, v4}, Landroid/graphics/Paint;->setColor(I)V
 
@@ -9561,46 +9565,46 @@
     goto/16 :goto_3
 
     :cond_7
-    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     if-nez v2, :cond_a
 
-    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     if-eqz v2, :cond_8
 
     goto :goto_2
 
     :cond_8
-    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iget-boolean v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     if-eqz v2, :cond_9
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:Landroid/widget/TextView;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->w0:Landroid/widget/TextView;
 
-    sget-object v4, LY/d;->c:LY/d;
+    sget-object v4, La0/d;->c:La0/d;
 
-    invoke-virtual {v4, v7, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v4, v7, v1}, La0/d;->a(IZ)I
 
     move-result v4
 
     invoke-virtual {v2, v4}, Landroid/widget/TextView;->setTextColor(I)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->w0:Landroid/widget/ImageView;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->v0:Landroid/widget/ImageView;
 
     invoke-virtual {v2}, Landroid/widget/ImageView;->getDrawable()Landroid/graphics/drawable/Drawable;
 
     move-result-object v2
 
-    sget-object v4, LY/d;->c:LY/d;
+    sget-object v4, La0/d;->c:La0/d;
 
-    invoke-virtual {v4, v6, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v4, v6, v1}, La0/d;->a(IZ)I
 
     move-result v1
 
     invoke-virtual {v2, v1}, Landroid/graphics/drawable/Drawable;->setTint(I)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
 
     invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
@@ -9611,7 +9615,7 @@
 
     if-eqz v2, :cond_d
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->bj()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->cj()V
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y:Lcom/android/camera/fragment/top/ExtraAdapter;
 
@@ -9621,9 +9625,9 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s:Landroid/widget/TextView;
 
-    sget-object v4, LY/d;->c:LY/d;
+    sget-object v4, La0/d;->c:La0/d;
 
-    invoke-virtual {v4, v7, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v4, v7, v1}, La0/d;->a(IZ)I
 
     move-result v4
 
@@ -9631,9 +9635,9 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->r:Landroid/widget/TextView;
 
-    sget-object v4, LY/d;->c:LY/d;
+    sget-object v4, La0/d;->c:La0/d;
 
-    invoke-virtual {v4, v7, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v4, v7, v1}, La0/d;->a(IZ)I
 
     move-result v4
 
@@ -9645,9 +9649,9 @@
 
     move-result-object v2
 
-    sget-object v4, LY/d;->c:LY/d;
+    sget-object v4, La0/d;->c:La0/d;
 
-    invoke-virtual {v4, v6, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v4, v6, v1}, La0/d;->a(IZ)I
 
     move-result v1
 
@@ -9657,19 +9661,19 @@
 
     :cond_a
     :goto_2
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Landroid/widget/TextView;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j0:Landroid/widget/TextView;
 
-    sget-object v6, LY/d;->c:LY/d;
+    sget-object v6, La0/d;->c:La0/d;
 
-    invoke-virtual {v6, v7, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v6, v7, v1}, La0/d;->a(IZ)I
 
     move-result v6
 
     invoke-virtual {v2, v6}, Landroid/widget/TextView;->setTextColor(I)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j0:Landroid/widget/ImageView;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/ImageView;
 
-    iget-boolean v6, v0, LY/a;->b:Z
+    iget-boolean v6, v0, La0/a;->b:Z
 
     if-eqz v6, :cond_b
 
@@ -9678,26 +9682,26 @@
     :cond_b
     invoke-virtual {v2, v4}, Landroid/widget/ImageView;->setColorFilter(I)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/a0;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/W;
 
-    iget-object v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Landroidx/recyclerview/widget/RecyclerView;
 
-    iget-object v5, v2, Lcom/android/camera/fragment/top/a0;->b:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
+    iget-object v5, v2, Lcom/android/camera/fragment/top/W;->b:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
 
     if-eqz v5, :cond_c
 
     invoke-virtual {v5}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    new-instance v6, LF2/d;
+    new-instance v6, LH2/d;
 
-    invoke-direct {v6, v5, v4, v1}, LF2/d;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;Landroidx/recyclerview/widget/RecyclerView;Z)V
+    invoke-direct {v6, v5, v4, v1}, LH2/d;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;Landroidx/recyclerview/widget/RecyclerView;Z)V
 
     iget-object v1, v5, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v1, v6}, Ljava/util/ArrayList;->forEach(Ljava/util/function/Consumer;)V
 
     :cond_c
-    iget-object v1, v2, Lcom/android/camera/fragment/top/a0;->c:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopSimpleAdapter;
+    iget-object v1, v2, Lcom/android/camera/fragment/top/W;->c:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopSimpleAdapter;
 
     if-eqz v1, :cond_d
 
@@ -9705,19 +9709,19 @@
 
     :cond_d
     :goto_3
-    iget-boolean v0, v0, LY/a;->b:Z
+    iget-boolean v0, v0, La0/a;->b:Z
 
     xor-int/2addr v0, v3
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Yi(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Zi(Z)V
 
     return-void
 .end method
 
-.method public final hj()V
+.method public final ij()V
     .locals 5
 
-    invoke-static {}, Ls0/b;->L()Z
+    invoke-static {}, Lu0/b;->L()Z
 
     move-result v0
 
@@ -9765,11 +9769,11 @@
 
     move-result v2
 
-    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m:Landroid/widget/LinearLayout;
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v3
 
@@ -9782,9 +9786,9 @@
     :cond_1
     invoke-virtual {v2, v4, v0, v4, v4}, Landroid/view/View;->setPadding(IIII)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->cj()V
-
     invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->dj()V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->ej()V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -9794,9 +9798,9 @@
 
     invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     sub-int/2addr v0, v2
 
@@ -9806,150 +9810,13 @@
 
     iput v0, v1, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    return-void
-.end method
-
-.method public final ij()V
-    .locals 5
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "supportTimerBurst"
-        type = 0x0
-    .end annotation
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->hj()V
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
-
-    move-result-object v0
-
-    const v1, 0x7f0b045b
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/widget/TextView;
-
-    sget-object v1, LY/a;->f:LY/a;
-
-    invoke-virtual {v1}, LY/a;->m()Z
-
-    move-result v1
-
-    sget-object v2, LY/d;->c:LY/d;
-
-    const v3, 0x7f0603ee
-
-    invoke-virtual {v2, v3, v1}, LY/d;->a(IZ)I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
-
-    sget v1, Ls0/e;->g:I
-
-    invoke-static {}, Ls0/b;->v()I
-
-    move-result v2
-
-    sub-int/2addr v1, v2
-
-    invoke-static {}, Ls0/b;->u()I
-
-    move-result v2
-
-    sub-int/2addr v1, v2
-
-    int-to-float v1, v1
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v2
-
-    const v3, 0x7f07138a
-
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimension(I)F
-
-    move-result v2
-
-    const/high16 v3, 0x40000000    # 2.0f
-
-    mul-float/2addr v2, v3
-
-    sub-float/2addr v1, v2
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v2
-
-    const v4, 0x7f07137b
-
-    invoke-virtual {v2, v4}, Landroid/content/res/Resources;->getDimension(I)F
-
-    move-result v2
-
-    mul-float/2addr v2, v3
-
-    sub-float/2addr v1, v2
-
-    invoke-virtual {v0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
-
-    move-result-object v2
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object p0
-
-    const v4, 0x7f1410ae
-
-    invoke-virtual {p0, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v2, p0}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
-
-    move-result p0
-
-    const/high16 v2, 0x42fa0000    # 125.0f
-
-    add-float/2addr p0, v2
-
-    mul-float/2addr v1, v3
-
-    cmpl-float p0, p0, v1
-
-    if-lez p0, :cond_0
-
-    new-instance p0, LG1/c;
-
-    const/16 v1, 0x17
-
-    invoke-direct {p0, v0, v1}, LG1/c;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x2
-
-    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setMaxLines(I)V
-
-    const/4 p0, 0x0
-
-    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setSingleLine(Z)V
-
-    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setSelected(Z)V
-
-    :goto_0
     return-void
 .end method
 
 .method public final initView(Landroid/view/View;)V
-    .locals 5
+    .locals 4
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -9966,7 +9833,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -10008,25 +9875,23 @@
 
     move-result-object v1
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z0:Lcom/android/camera/fragment/top/FragmentTopMenu$d;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y0:Lcom/android/camera/fragment/top/FragmentTopMenu$d;
 
     invoke-direct {v0, v1, v2}, Landroid/view/GestureDetector;-><init>(Landroid/content/Context;Landroid/view/GestureDetector$OnGestureListener;)V
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->P0:Landroid/view/GestureDetector;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->O0:Landroid/view/GestureDetector;
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v1, LFh/h;
+    new-instance v1, Lcom/android/camera/fragment/top/s;
 
-    const/4 v2, 0x1
-
-    invoke-direct {v1, p0, v2}, LFh/h;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0}, Lcom/android/camera/fragment/top/s;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->b1:Lcom/android/camera/fragment/top/FragmentTopMenu$c;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->a1:Lcom/android/camera/fragment/top/FragmentTopMenu$c;
 
     invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->addOnScrollListener(Landroidx/recyclerview/widget/RecyclerView$OnScrollListener;)V
 
@@ -10050,17 +9915,17 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    iget-boolean v1, v0, LY/a;->b:Z
+    iget-boolean v1, v0, La0/a;->b:Z
 
     xor-int/lit8 v1, v1, 0x1
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Yi(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Zi(Z)V
 
     iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    invoke-virtual {v0}, LY/a;->m()Z
+    invoke-virtual {v0}, La0/a;->m()Z
 
     move-result v0
 
@@ -10074,7 +9939,7 @@
 
     check-cast v0, Landroid/widget/LinearLayout;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->v0:Landroid/widget/LinearLayout;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u0:Landroid/widget/LinearLayout;
 
     const v0, 0x7f0b07c2
 
@@ -10084,7 +9949,7 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:Landroid/widget/TextView;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->w0:Landroid/widget/TextView;
 
     const v0, 0x7f0b07bf
 
@@ -10094,11 +9959,11 @@
 
     check-cast v0, Landroid/widget/ImageView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->w0:Landroid/widget/ImageView;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->v0:Landroid/widget/ImageView;
 
-    invoke-static {v0}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->n(Landroid/view/View;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->w0:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->v0:Landroid/widget/ImageView;
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -10110,13 +9975,11 @@
 
     check-cast v0, Landroidx/recyclerview/widget/RecyclerView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Landroidx/recyclerview/widget/RecyclerView;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v1, LFh/h;
+    new-instance v1, Lcom/android/camera/fragment/top/s;
 
-    const/4 v2, 0x1
-
-    invoke-direct {v1, p0, v2}, LFh/h;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0}, Lcom/android/camera/fragment/top/s;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
@@ -10154,7 +10017,7 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H0:Landroid/widget/TextView;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:Landroid/widget/TextView;
 
     const v0, 0x7f0b0933
 
@@ -10164,7 +10027,7 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->I0:Landroid/widget/TextView;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->H0:Landroid/widget/TextView;
 
     const v0, 0x7f0b0934
 
@@ -10174,7 +10037,7 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->J0:Landroid/widget/TextView;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->I0:Landroid/widget/TextView;
 
     const v0, 0x7f0b0935
 
@@ -10184,7 +10047,7 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Landroid/widget/TextView;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->J0:Landroid/widget/TextView;
 
     const v0, 0x7f0b01f0
 
@@ -10194,7 +10057,7 @@
 
     check-cast v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
     const v0, 0x7f0b01ee
 
@@ -10204,7 +10067,7 @@
 
     check-cast v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
     const/4 v2, 0x0
 
@@ -10216,7 +10079,7 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Landroid/view/View;
 
     const v0, 0x7f0b04da
 
@@ -10224,7 +10087,7 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->O0:Landroid/view/View;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->N0:Landroid/view/View;
 
     const v0, 0x7f0b01c6
 
@@ -10236,11 +10099,9 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v3, LFh/h;
+    new-instance v3, Lcom/android/camera/fragment/top/s;
 
-    const/4 v4, 0x1
-
-    invoke-direct {v3, p0, v4}, LFh/h;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p0}, Lcom/android/camera/fragment/top/s;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
 
     invoke-virtual {v0, v3}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
@@ -10260,13 +10121,13 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->e:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendAnimationComponentMM;
 
-    invoke-static {}, Ls0/b;->T()Z
+    invoke-static {}, Lu0/b;->T()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, Ls0/b;->X()Z
+    invoke-static {}, Lu0/b;->X()Z
 
     move-result v0
 
@@ -10283,7 +10144,7 @@
 
     check-cast v0, Landroid/widget/LinearLayout;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     goto :goto_1
 
@@ -10297,10 +10158,10 @@
 
     check-cast v0, Landroid/widget/LinearLayout;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     :goto_1
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     const v3, 0x7f0b00ae
 
@@ -10310,15 +10171,15 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Landroid/widget/TextView;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j0:Landroid/widget/TextView;
 
-    new-instance v0, Lcom/android/camera/fragment/top/a0;
+    new-instance v0, Lcom/android/camera/fragment/top/W;
 
-    invoke-direct {v0}, Lcom/android/camera/fragment/top/a0;-><init>()V
+    invoke-direct {v0}, Lcom/android/camera/fragment/top/W;-><init>()V
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/a0;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/W;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     const v3, 0x7f0b01c8
 
@@ -10328,9 +10189,9 @@
 
     check-cast v0, Landroidx/recyclerview/widget/RecyclerView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Landroidx/recyclerview/widget/RecyclerView;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     const v3, 0x7f0b01c7
 
@@ -10340,9 +10201,9 @@
 
     check-cast v0, Landroidx/recyclerview/widget/RecyclerView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->r0:Landroidx/recyclerview/widget/RecyclerView;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     const v3, 0x7f0b045c
 
@@ -10352,21 +10213,21 @@
 
     check-cast v0, Landroid/widget/ImageView;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j0:Landroid/widget/ImageView;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/ImageView;
 
-    invoke-static {v0}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->n(Landroid/view/View;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j0:Landroid/widget/ImageView;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/ImageView;
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    new-instance v0, Lcom/android/camera/fragment/top/b0;
+    new-instance v0, Lcom/android/camera/fragment/top/X;
 
-    iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
-    invoke-direct {v0, p0, v3}, Lcom/android/camera/fragment/top/b0;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Landroid/view/View;)V
+    invoke-direct {v0, p0, v3}, Lcom/android/camera/fragment/top/X;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Landroid/view/View;)V
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Lcom/android/camera/fragment/top/b0;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Lcom/android/camera/fragment/top/X;
 
     const v0, 0x7f0b0471
 
@@ -10460,11 +10321,9 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v0, LFh/h;
+    new-instance v0, Lcom/android/camera/fragment/top/s;
 
-    const/4 v2, 0x1
-
-    invoke-direct {v0, p0, v2}, LFh/h;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0}, Lcom/android/camera/fragment/top/s;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
@@ -10486,9 +10345,145 @@
 .end method
 
 .method public final jj()V
+    .locals 5
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "supportTimerBurst"
+        type = 0x0
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->ij()V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
+
+    move-result-object v0
+
+    const v1, 0x7f0b045b
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/TextView;
+
+    sget-object v1, La0/a;->f:La0/a;
+
+    invoke-virtual {v1}, La0/a;->m()Z
+
+    move-result v1
+
+    sget-object v2, La0/d;->c:La0/d;
+
+    const v3, 0x7f0603ee
+
+    invoke-virtual {v2, v3, v1}, La0/d;->a(IZ)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
+
+    sget v1, Lu0/d;->g:I
+
+    invoke-static {}, Lu0/b;->v()I
+
+    move-result v2
+
+    sub-int/2addr v1, v2
+
+    invoke-static {}, Lu0/b;->u()I
+
+    move-result v2
+
+    sub-int/2addr v1, v2
+
+    int-to-float v1, v1
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    const v3, 0x7f07138a
+
+    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimension(I)F
+
+    move-result v2
+
+    const/high16 v3, 0x40000000    # 2.0f
+
+    mul-float/2addr v2, v3
+
+    sub-float/2addr v1, v2
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    const v4, 0x7f07137b
+
+    invoke-virtual {v2, v4}, Landroid/content/res/Resources;->getDimension(I)F
+
+    move-result v2
+
+    mul-float/2addr v2, v3
+
+    sub-float/2addr v1, v2
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
+
+    move-result-object v2
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    const v4, 0x7f141236    # 1.968203E38f
+
+    invoke-virtual {p0, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v2, p0}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result p0
+
+    const/high16 v2, 0x42fa0000    # 125.0f
+
+    add-float/2addr p0, v2
+
+    mul-float/2addr v1, v3
+
+    cmpl-float p0, p0, v1
+
+    if-lez p0, :cond_0
+
+    new-instance p0, LC/g1;
+
+    const/16 v1, 0x12
+
+    invoke-direct {p0, v0, v1}, LC/g1;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+
+    :cond_0
+    const/4 p0, 0x2
+
+    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setMaxLines(I)V
+
+    const/4 p0, 0x0
+
+    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setSingleLine(Z)V
+
+    invoke-virtual {v0, p0}, Landroid/widget/TextView;->setSelected(Z)V
+
+    return-void
+.end method
+
+.method public final kj()V
     .locals 6
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
@@ -10568,17 +10563,17 @@
 
     add-int/2addr v2, v1
 
-    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v1
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Zi(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->aj(Z)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->cj()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->dj()V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
@@ -10586,7 +10581,7 @@
 
     check-cast v1, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result v2
 
@@ -10594,7 +10589,7 @@
 
     if-eqz v2, :cond_0
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     invoke-virtual {v2, v3, v3, v3, v3}, Landroid/view/View;->setPadding(IIII)V
 
@@ -10622,13 +10617,13 @@
 
     iput v2, v0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     sub-int/2addr v3, v2
 
     iput v3, v0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    iput v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -10657,7 +10652,7 @@
     goto :goto_0
 
     :cond_0
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -10680,97 +10675,97 @@
     iput v2, v1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
     :goto_0
-    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     invoke-virtual {v2, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->q0:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
     return-void
 .end method
 
-.method public final n4()V
+.method public final l4()V
     .locals 4
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Landroid/widget/TextView;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->J0:Landroid/widget/TextView;
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->J0:Landroid/widget/TextView;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->I0:Landroid/widget/TextView;
 
     if-nez v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v0
 
-    const-class v1, Ls4/d;
+    const-class v1, Lu4/c;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Ls4/d;
+    check-cast v0, Lu4/c;
 
-    invoke-virtual {v0}, Ls4/d;->c()Z
+    invoke-virtual {v0}, Lu4/c;->c()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->m()Z
+    invoke-virtual {v0}, La0/a;->m()Z
 
     move-result v0
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->J0:Landroid/widget/TextView;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->I0:Landroid/widget/TextView;
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060a69
 
-    invoke-virtual {v2, v3, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v0}, La0/d;->a(IZ)I
 
     move-result v2
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Landroid/widget/TextView;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->J0:Landroid/widget/TextView;
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
-    invoke-virtual {v2, v3, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v0}, La0/d;->a(IZ)I
 
     move-result v0
 
     invoke-virtual {v1, v0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->J0:Landroid/widget/TextView;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->I0:Landroid/widget/TextView;
 
     const/4 v1, 0x0
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Landroid/widget/TextView;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->J0:Landroid/widget/TextView;
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->J0:Landroid/widget/TextView;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->I0:Landroid/widget/TextView;
 
     const/16 v1, 0x8
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Landroid/widget/TextView;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->J0:Landroid/widget/TextView;
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
@@ -10779,90 +10774,12 @@
     return-void
 .end method
 
-.method public final nh()V
-    .locals 5
-
-    invoke-static {}, LZ/a;->h()Ld0/j;
-
-    move-result-object v0
-
-    const-class v1, Ld0/d;
-
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ld0/d;
-
-    iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-virtual {v0, v1}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    const-string v1, "ON"
-
-    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
-
-    const/4 v2, 0x0
-
-    const v3, 0x7f060b11
-
-    if-eqz v0, :cond_0
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result v4
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v4
-
-    invoke-virtual {v4, v3, v2}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
-
-    move-result v4
-
-    :goto_0
-    invoke-virtual {v1, v4, v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
-
-    if-eqz v0, :cond_1
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result p0
-
-    goto :goto_1
-
-    :cond_1
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p0
-
-    invoke-virtual {p0, v3, v2}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
-
-    move-result p0
-
-    :goto_1
-    invoke-virtual {v1, p0, v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
-
-    return-void
-.end method
-
 .method public final notifyAfterFrameAvailable(I)V
     .locals 0
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->notifyAfterFrameAvailable(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Cf()I
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Df()I
 
     return-void
 .end method
@@ -10876,13 +10793,13 @@
 
     if-ne p1, p2, :cond_1
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
-    iget-boolean p1, p1, LY/a;->b:Z
+    iget-boolean p1, p1, La0/a;->b:Z
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->gj()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->hj()V
 
     :cond_0
     return-void
@@ -10929,52 +10846,52 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->notifyLayoutChange()V
 
-    invoke-static {}, Ls0/e;->s()Z
+    invoke-static {}, Lu0/d;->s()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->r0()V
+    invoke-virtual {v0}, LI7/c;->q0()V
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    instance-of v0, v0, L껚껖껔꺗껔껐꺗껝껜껏껐껚껜꺗껁껐께껖껔껐꺗껺껖껔껔껖껗껿껖껕껝;
+    instance-of v0, v0, L䨱䨽䨿䩼䨿䨻䩼䨶䨷䨤䨻䨱䨷䩼䨪䨻䨳䨽䨿䨻䩼䨑䨽䨿䨿䨽䨼䨔䨽䨾䨶;
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LW5/d;
+    new-instance v1, Lcom/android/camera/features/mode/capture/d;
 
-    const/16 v2, 0xe
+    const/16 v2, 0x9
 
-    invoke-direct {v1, v2}, LW5/d;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/capture/d;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_0
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v0
 
@@ -10996,7 +10913,328 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->gj()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->hj()V
+
+    return-void
+.end method
+
+.method public final oh(Landroid/view/View;)V
+    .locals 9
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "NotifyDataSetChanged"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
+
+    move-result-object v1
+
+    instance-of v2, v1, Lt2/e;
+
+    if-nez v2, :cond_0
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string/jumbo v2, "top menu click exception:"
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    new-instance v2, Ljava/lang/RuntimeException;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "invalid tag: "
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    invoke-virtual {p1}, Landroid/view/View;->getId()I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getResourceEntryName(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v2, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v0, p0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_0
+    check-cast v1, Lt2/e;
+
+    iget-object v2, v1, Lt2/e;->j:Landroid/view/View$OnClickListener;
+
+    if-eqz v2, :cond_1
+
+    invoke-interface {v2, p1}, Landroid/view/View$OnClickListener;->onClick(Landroid/view/View;)V
+
+    :cond_1
+    sget-boolean v2, LI7/c;->i:Z
+
+    sget-object v2, LI7/c$b;->a:LI7/c;
+
+    invoke-virtual {v2}, LI7/c;->Q0()V
+
+    iget-object v3, v1, Lt2/e;->j:Landroid/view/View$OnClickListener;
+
+    if-nez v3, :cond_2
+
+    iget-object v3, v1, Lt2/e;->i:Landroid/view/View$OnClickListener;
+
+    if-eqz v3, :cond_2
+
+    invoke-interface {v3, p1}, Landroid/view/View$OnClickListener;->onClick(Landroid/view/View;)V
+
+    :cond_2
+    iget-boolean v3, v1, Lt2/e;->d:Z
+
+    if-nez v3, :cond_3
+
+    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string p1, "onClick: isEnable = false"
+
+    invoke-static {p0, p1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_3
+    iget-object v3, v1, Lt2/e;->g:Lt2/e$c;
+
+    invoke-static {v3}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
+
+    move-result-object v3
+
+    new-instance v4, Lcom/android/camera/fragment/top/x;
+
+    invoke-direct {v4, p0, v0}, Lcom/android/camera/fragment/top/x;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v3, v4}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object v3
+
+    new-instance v4, LC/B;
+
+    const/16 v5, 0x8
+
+    invoke-direct {v4, v5}, LC/B;-><init>(I)V
+
+    invoke-virtual {v3, v4}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object v3
+
+    sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-virtual {v3, v4}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/Boolean;
+
+    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_4
+
+    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string p1, "onClick: resource isDisable=true"
+
+    invoke-static {p0, p1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_4
+    iget v1, v1, Lt2/e;->c:I
+
+    iget-object v3, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v4, "onClick: itemType = "
+
+    invoke-static {v1, v4, v3}, LAc/N;->j(ILjava/lang/String;Ljava/lang/String;)V
+
+    sget-object v3, LC/a2;->f:LC/a2;
+
+    iget-boolean v3, v3, LC/a2;->d:Z
+
+    if-eqz v3, :cond_a
+
+    invoke-static {}, Lcom/android/camera/data/data/z;->N()Z
+
+    move-result v3
+
+    const/16 v4, 0xd1
+
+    const/16 v5, 0x106
+
+    const/4 v6, -0x1
+
+    const/4 v7, 0x1
+
+    if-eq v1, v4, :cond_6
+
+    if-eq v1, v5, :cond_5
+
+    move v4, v0
+
+    move v7, v6
+
+    goto :goto_0
+
+    :cond_5
+    const v0, 0x7f141198
+
+    move v4, v7
+
+    move v7, v0
+
+    move v0, v4
+
+    move v4, v3
+
+    goto :goto_0
+
+    :cond_6
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
+
+    move-result-object v0
+
+    const-class v4, Ld0/f0;
+
+    invoke-virtual {v0, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ld0/f0;
+
+    iget v0, v0, Ld0/f0;->d:I
+
+    invoke-static {}, Lcom/android/camera/data/data/k;->a0()Z
+
+    move-result v4
+
+    move v8, v7
+
+    move v7, v0
+
+    move v0, v8
+
+    :goto_0
+    invoke-virtual {v2}, LI7/c;->K0()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_9
+
+    if-eq v1, v5, :cond_7
+
+    if-eqz v3, :cond_9
+
+    if-eqz v0, :cond_9
+
+    :cond_7
+    if-eq v7, v6, :cond_a
+
+    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+
+    move-result-object v0
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {p0, v7}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, ","
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    if-eqz v4, :cond_8
+
+    const v3, 0x7f140057
+
+    goto :goto_1
+
+    :cond_8
+    const v3, 0x7f1400d4
+
+    :goto_1
+    invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->e(Ljava/lang/String;)V
+
+    goto :goto_2
+
+    :cond_9
+    new-instance v0, LC3/K0;
+
+    const/4 v2, 0x5
+
+    invoke-direct {v0, v2, p0, p1}, LC3/K0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    const-wide/16 v2, 0x1f4
+
+    invoke-virtual {p1, v0, v2, v3}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    :cond_a
+    :goto_2
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    sget-object v2, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    filled-new-array {v1}, [Ljava/lang/Object;
+
+    move-result-object v1
+
+    const-string/jumbo v3, "top menu onClickByTopMenu, ConfigItem=0x%x"
+
+    invoke-static {v2, v3, v1}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Si(Landroid/view/View;)V
 
     return-void
 .end method
@@ -11010,21 +11248,21 @@
 
     invoke-super {p0, p1}, Lcom/android/camera/fragment/BaseFragment;->onAttach(Landroid/content/Context;)V
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LV1/I;
+    new-instance p1, Lcom/android/camera/features/mode/cinematic/k;
 
-    const/16 v0, 0xd
+    const/4 v0, 0x7
 
-    invoke-direct {p1, v0}, LV1/I;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/android/camera/features/mode/cinematic/k;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -11058,18 +11296,18 @@
     if-ne p1, v2, :cond_1
 
     :cond_0
-    iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Z
+    iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
 
     :cond_1
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isHidden()Z
 
     move-result v6
 
-    if-nez v6, :cond_20
+    if-nez v6, :cond_1f
 
-    iget-boolean v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Z
+    iget-boolean v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
 
-    if-nez v6, :cond_20
+    if-nez v6, :cond_1f
 
     invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->isInModeChanging()Z
 
@@ -11079,11 +11317,11 @@
 
     iget-boolean v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    if-eqz v6, :cond_20
+    if-eqz v6, :cond_1f
 
-    iget-boolean v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Z
+    iget-boolean v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
 
-    if-nez v6, :cond_20
+    if-nez v6, :cond_1f
 
     iget-object v6, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->e:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendAnimationComponentMM;
 
@@ -11093,7 +11331,7 @@
 
     if-eqz v6, :cond_2
 
-    goto/16 :goto_6
+    goto/16 :goto_7
 
     :cond_2
     const/4 v6, 0x2
@@ -11120,7 +11358,7 @@
     move v8, v3
 
     :goto_1
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ni()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi()Z
 
     move-result v9
 
@@ -11128,7 +11366,7 @@
 
     if-eqz v8, :cond_5
 
-    return v3
+    goto/16 :goto_5
 
     :cond_5
     if-eq p1, v2, :cond_7
@@ -11177,7 +11415,7 @@
     if-nez v8, :cond_c
 
     :cond_9
-    iget-object v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
+    iget-object v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     if-eqz v9, :cond_a
 
@@ -11190,7 +11428,7 @@
     if-nez v8, :cond_c
 
     :cond_a
-    iget-object v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->v0:Landroid/widget/LinearLayout;
+    iget-object v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u0:Landroid/widget/LinearLayout;
 
     if-eqz v9, :cond_b
 
@@ -11205,96 +11443,93 @@
     :cond_b
     iget-object v9, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o:Landroid/widget/LinearLayout;
 
-    if-eqz v9, :cond_20
+    if-eqz v9, :cond_1f
 
     invoke-virtual {v9}, Landroid/view/View;->getVisibility()I
 
     move-result v9
 
-    if-nez v9, :cond_20
+    if-nez v9, :cond_1f
 
-    if-eqz v8, :cond_20
+    if-eqz v8, :cond_1f
 
     :cond_c
-    if-eq p1, v3, :cond_15
+    if-eq p1, v3, :cond_14
 
-    if-eq p1, v6, :cond_13
+    if-eq p1, v6, :cond_12
 
-    if-eq p1, v5, :cond_11
+    if-eq p1, v5, :cond_10
 
-    if-eq p1, v0, :cond_f
+    if-eq p1, v0, :cond_e
 
-    if-eq p1, v1, :cond_13
+    if-eq p1, v1, :cond_12
 
-    if-eq p1, v7, :cond_e
+    if-eq p1, v7, :cond_1f
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
     if-nez v0, :cond_d
 
-    return v4
+    goto/16 :goto_7
 
     :cond_d
     const/4 v0, 0x5
 
-    invoke-virtual {p0, v0, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ff(IZ)V
+    invoke-virtual {p0, v0, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Gf(IZ)V
 
     goto/16 :goto_4
 
     :cond_e
-    return v4
-
-    :cond_f
     iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    if-nez v1, :cond_10
+    if-nez v1, :cond_f
 
-    return v4
+    goto/16 :goto_7
+
+    :cond_f
+    invoke-virtual {p0, v0, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Gf(IZ)V
+
+    goto/16 :goto_4
 
     :cond_10
-    invoke-virtual {p0, v0, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ff(IZ)V
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    goto/16 :goto_4
+    if-nez v0, :cond_11
+
+    goto/16 :goto_7
 
     :cond_11
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
-
-    if-nez v0, :cond_12
-
-    return v4
-
-    :cond_12
-    invoke-virtual {p0, v5, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ff(IZ)V
+    invoke-virtual {p0, v5, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Gf(IZ)V
 
     goto/16 :goto_4
 
-    :cond_13
+    :cond_12
     iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    if-nez v0, :cond_14
+    if-nez v0, :cond_13
 
-    return v4
+    goto/16 :goto_7
 
-    :cond_14
-    invoke-virtual {p0, v1, v4}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ff(IZ)V
+    :cond_13
+    invoke-virtual {p0, v1, v4}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Gf(IZ)V
 
     goto :goto_4
 
-    :cond_15
+    :cond_14
     iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    if-nez v0, :cond_16
+    if-nez v0, :cond_15
 
-    return v4
+    goto/16 :goto_7
 
-    :cond_16
+    :cond_15
     iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
 
-    if-eqz v0, :cond_17
+    if-eqz v0, :cond_16
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ti()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ui()V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
@@ -11302,40 +11537,40 @@
 
     iput v0, p1, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
     return v3
+
+    :cond_16
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+
+    if-nez v0, :cond_1e
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
+
+    if-eqz v0, :cond_17
+
+    goto/16 :goto_6
 
     :cond_17
     iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
-    if-nez v0, :cond_1f
-
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
-
     if-eqz v0, :cond_18
 
-    goto/16 :goto_5
-
-    :cond_18
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
-
-    if-eqz v0, :cond_19
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Wi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Xi()V
 
     return v3
 
-    :cond_19
+    :cond_18
     iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A:Z
 
-    if-eqz v0, :cond_1a
+    if-eqz v0, :cond_19
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Si()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ti()V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
@@ -11343,28 +11578,28 @@
 
     iput v0, p1, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
     return v3
 
-    :cond_1a
+    :cond_19
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     const/16 v1, 0xa4
 
-    if-ne v0, v1, :cond_1b
+    if-ne v0, v1, :cond_1a
 
-    invoke-static {}, LV3/u;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/u;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/j;
+    new-instance v1, LC/X0;
 
-    const/16 v6, 0xb
+    const/16 v6, 0xc
 
-    invoke-direct {v1, v6}, LA3/j;-><init>(I)V
+    invoke-direct {v1, v6}, LC/X0;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -11382,17 +11617,17 @@
 
     move-result v0
 
-    if-eqz v0, :cond_1b
+    if-eqz v0, :cond_1a
 
-    return v4
+    goto/16 :goto_7
 
-    :cond_1b
-    invoke-virtual {p0, v3, v4}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ff(IZ)V
+    :cond_1a
+    invoke-virtual {p0, v3, v4}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Gf(IZ)V
 
     :goto_4
     iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    invoke-static {}, LV3/o;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
@@ -11400,32 +11635,32 @@
 
     move-result v1
 
-    if-eqz v1, :cond_1c
+    if-eqz v1, :cond_1b
 
     invoke-virtual {v0}, Ljava/util/Optional;->get()Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, LV3/o;
+    check-cast v1, LX3/o;
 
-    invoke-interface {v1}, LV3/o;->Rf()Z
+    invoke-interface {v1}, LX3/o;->Rf()Z
 
     invoke-virtual {v0}, Ljava/util/Optional;->get()Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, LV3/o;
+    check-cast v0, LX3/o;
 
-    invoke-interface {v0}, LV3/o;->Dh()V
+    invoke-interface {v0}, LX3/o;->Eh()V
 
-    :cond_1c
-    sget-object v0, LY/a;->f:LY/a;
+    :cond_1b
+    sget-object v0, La0/a;->f:La0/a;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v1, v4, v4, v4, v4}, LY/a;->n(IZZZZ)V
+    invoke-static {v1, v4, v4, v4, v4}, La0/a;->n(IZZZZ)V
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -11445,40 +11680,40 @@
 
     invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/m1;->le()V
+    invoke-static {}, LX3/m1;->pe()V
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    if-nez v0, :cond_1e
+    if-nez v0, :cond_1d
 
-    if-eq p1, v5, :cond_1e
+    if-eq p1, v5, :cond_1d
 
-    invoke-static {}, LV3/i1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/i1;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA3/k;
+    new-instance v0, LC3/c;
 
-    const/4 v1, 0x7
+    const/4 v1, 0x2
 
-    invoke-direct {v0, v4, v1}, LA3/k;-><init>(ZI)V
+    invoke-direct {v0, v4, v1}, LC3/c;-><init>(ZI)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
 
-    if-eqz p1, :cond_1d
+    if-eqz p1, :cond_1c
 
-    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Xi()V
+    invoke-static {}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Yi()V
 
-    :cond_1d
+    :cond_1c
     iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
-
-    iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
-    iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
+
+    iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -11492,9 +11727,9 @@
 
     invoke-virtual {p1, v2}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->wf()V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->v0:Landroid/widget/LinearLayout;
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->u0:Landroid/widget/LinearLayout;
 
     invoke-virtual {p1, v2}, Landroid/view/View;->setVisibility(I)V
 
@@ -11504,35 +11739,34 @@
 
     iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A:Z
 
-    if-eqz p1, :cond_1e
+    if-eqz p1, :cond_1d
 
     iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A:Z
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/features/mode/cinematic/h;
+    new-instance p1, LXe/b;
 
-    const/4 v0, 0x6
+    const/16 v0, 0xf
 
-    const/4 v1, 0x0
-
-    invoke-direct {p1, v0, v1}, Lcom/android/camera/features/mode/cinematic/h;-><init>(IB)V
+    invoke-direct {p1, v0}, LXe/b;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
+    :cond_1d
+    :goto_5
+    return v3
+
     :cond_1e
+    :goto_6
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Vi()V
+
     return v3
 
     :cond_1f
-    :goto_5
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ui()V
-
-    return v3
-
-    :cond_20
-    :goto_6
+    :goto_7
     return v4
 .end method
 
@@ -11554,13 +11788,13 @@
 
     move-result v0
 
-    if-eqz v0, :cond_b
+    if-eqz v0, :cond_7
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->S0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->R0:Z
 
     if-eqz v0, :cond_0
 
-    goto/16 :goto_1
+    goto/16 :goto_0
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->getId()I
@@ -11569,7 +11803,7 @@
 
     sparse-switch v0, :sswitch_data_0
 
-    invoke-static {}, LV3/E0;->a()LV3/E0;
+    invoke-static {}, LX3/E0;->a()LX3/E0;
 
     move-result-object v0
 
@@ -11577,13 +11811,13 @@
 
     if-eqz v0, :cond_1
 
-    invoke-interface {v0}, LV3/E0;->isExpanded()Z
+    invoke-interface {v0}, LX3/E0;->isExpanded()Z
 
     move-result v2
 
     if-eqz v2, :cond_1
 
-    invoke-interface {v0, v1}, LV3/E0;->Bh(Z)Z
+    invoke-interface {v0, v1}, LX3/E0;->Ch(Z)Z
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -11594,13 +11828,13 @@
     return-void
 
     :cond_1
-    invoke-static {}, LV3/A0;->a()LV3/A0;
+    invoke-static {}, LX3/A0;->a()LX3/A0;
 
     move-result-object v2
 
     if-eqz v0, :cond_2
 
-    invoke-interface {v2}, LV3/A0;->I1()Z
+    invoke-interface {v2}, LX3/A0;->I1()Z
 
     move-result v0
 
@@ -11615,7 +11849,7 @@
     return-void
 
     :cond_2
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result v0
 
@@ -11632,7 +11866,7 @@
     :cond_3
     iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_7
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -11670,20 +11904,20 @@
 
     iput-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->b:Z
 
-    iput-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y0:Landroid/view/View;
+    iput-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->X0:Landroid/view/View;
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-virtual {p0, v4}, Landroidx/recyclerview/widget/RecyclerView;->smoothScrollToPosition(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     if-ge v2, v3, :cond_5
 
     iput-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->b:Z
 
-    iput-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y0:Landroid/view/View;
+    iput-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->X0:Landroid/view/View;
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -11699,23 +11933,21 @@
 
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->smoothScrollToPosition(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->b:Z
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y0:Landroid/view/View;
+    iput-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->X0:Landroid/view/View;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->gh(Landroid/view/View;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->oh(Landroid/view/View;)V
 
-    :cond_6
-    :goto_0
     return-void
 
     :sswitch_0
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     if-eqz p1, :cond_7
 
@@ -11725,9 +11957,9 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Wi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Xi()V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
@@ -11735,23 +11967,22 @@
 
     iput v0, p1, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    :cond_7
     return-void
 
     :sswitch_1
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
-
-    if-nez p1, :cond_8
-
     iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
-    if-eqz p1, :cond_9
+    if-nez p1, :cond_6
 
-    :cond_8
+    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
+
+    if-eqz p1, :cond_7
+
+    :cond_6
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -11760,7 +11991,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -11768,7 +11999,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -11778,15 +12009,14 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ui()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Vi()V
 
-    :cond_9
     return-void
 
     :sswitch_2
     iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
 
-    if-eqz p1, :cond_a
+    if-eqz p1, :cond_7
 
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -11794,9 +12024,9 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ti()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ui()V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
@@ -11804,17 +12034,16 @@
 
     iput v0, p1, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    :cond_a
     return-void
 
     :sswitch_3
     iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A:Z
 
-    if-eqz p1, :cond_b
+    if-eqz p1, :cond_7
 
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -11822,9 +12051,9 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Si()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ti()V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
@@ -11832,12 +12061,12 @@
 
     iput v0, p1, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    :cond_b
-    :goto_1
+    :cond_7
+    :goto_0
     return-void
 
     nop
@@ -11872,36 +12101,36 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/AbstractFragment;->onDestroyView()V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Lcom/android/camera/fragment/top/b0;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Lcom/android/camera/fragment/top/X;
 
     if-eqz v0, :cond_0
 
     const/4 v1, 0x0
 
-    iput-object v1, v0, Lcom/android/camera/fragment/top/b0;->i:Landroid/widget/FrameLayout;
+    iput-object v1, v0, Lcom/android/camera/fragment/top/X;->i:Landroid/widget/FrameLayout;
 
-    iput-object v1, v0, Lcom/android/camera/fragment/top/b0;->m:Landroid/widget/FrameLayout;
+    iput-object v1, v0, Lcom/android/camera/fragment/top/X;->m:Landroid/widget/FrameLayout;
 
-    iput-object v1, v0, Lcom/android/camera/fragment/top/b0;->l:Landroid/widget/FrameLayout;
+    iput-object v1, v0, Lcom/android/camera/fragment/top/X;->l:Landroid/widget/FrameLayout;
 
-    iput-object v1, v0, Lcom/android/camera/fragment/top/b0;->h:Landroid/widget/FrameLayout;
+    iput-object v1, v0, Lcom/android/camera/fragment/top/X;->h:Landroid/widget/FrameLayout;
 
-    iput-object v1, v0, Lcom/android/camera/fragment/top/b0;->e:Landroid/widget/CheckBox;
+    iput-object v1, v0, Lcom/android/camera/fragment/top/X;->e:Landroid/widget/CheckBox;
 
-    iput-object v1, v0, Lcom/android/camera/fragment/top/b0;->g:Landroid/widget/CheckBox;
+    iput-object v1, v0, Lcom/android/camera/fragment/top/X;->g:Landroid/widget/CheckBox;
 
-    iput-object v1, v0, Lcom/android/camera/fragment/top/b0;->f:Landroid/widget/CheckBox;
+    iput-object v1, v0, Lcom/android/camera/fragment/top/X;->f:Landroid/widget/CheckBox;
 
-    iput-object v1, v0, Lcom/android/camera/fragment/top/b0;->d:Landroid/widget/CheckBox;
+    iput-object v1, v0, Lcom/android/camera/fragment/top/X;->d:Landroid/widget/CheckBox;
 
-    iput-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Lcom/android/camera/fragment/top/b0;
+    iput-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->k0:Lcom/android/camera/fragment/top/X;
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/a0;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/W;
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/a0;->b()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/W;->b()V
 
     :cond_1
     return-void
@@ -11912,27 +12141,27 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->onDetach()V
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, La2/c;
+    new-instance v0, Lcom/android/camera/features/mode/capture/h;
 
-    const/16 v1, 0xe
+    const/16 v1, 0xb
 
-    invoke-direct {v0, v1}, La2/c;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/capture/h;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LX1/i;
+    new-instance v0, Lcom/android/camera/fragment/top/o;
 
-    const/16 v1, 0xc
+    const/4 v1, 0x3
 
-    invoke-direct {v0, v1}, LX1/i;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/fragment/top/o;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -11942,33 +12171,33 @@
 .method public final onExclusionCallback(Z)V
     .locals 2
 
-    invoke-static {}, LV3/H;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/H;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/D;
+    new-instance v0, LB2/j;
 
-    const/16 v1, 0x19
+    const/16 v1, 0x15
 
-    invoke-direct {v0, v1}, LA/D;-><init>(I)V
+    invoke-direct {v0, v1}, LB2/j;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->X0:LX/h;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:LZ/h;
 
-    sget-object p1, LX/h;->a:LX/h;
+    sget-object p1, LZ/h;->a:LZ/h;
 
     if-eq p0, p1, :cond_0
 
-    invoke-static {}, LV3/d1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/p1;
+    new-instance p1, LC/s;
 
-    const/16 v0, 0xb
+    const/16 v0, 0x14
 
-    invoke-direct {p1, v0}, LA/p1;-><init>(I)V
+    invoke-direct {p1, v0}, LC/s;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -11988,15 +12217,15 @@
 
     if-nez p0, :cond_0
 
-    invoke-static {}, La4/d;->impl()Ljava/util/Optional;
+    invoke-static {}, Lc4/d;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/features/mode/cinematic/d;
+    new-instance p1, Lcom/android/camera/features/mode/cinematic/e;
 
     const/4 v0, 0x5
 
-    invoke-direct {p1, v0}, Lcom/android/camera/features/mode/cinematic/d;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/android/camera/features/mode/cinematic/e;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -12022,21 +12251,21 @@
 
     move/from16 v4, p4
 
-    const/4 v8, 0x5
+    const/4 v6, 0x2
 
-    const/16 v9, 0xc
+    const/4 v7, 0x5
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x3
 
     const/4 v10, 0x1
 
-    const/4 v11, 0x3
+    invoke-virtual {v0}, Lcom/android/camera/fragment/AbstractFragment;->isEnableClick()Z
 
-    const/4 v12, 0x0
+    move-result v11
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/fragment/AbstractFragment;->isEnableClick()Z
-
-    move-result v13
-
-    if-nez v13, :cond_0
+    if-nez v11, :cond_0
 
     iget-object v0, v0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -12047,9 +12276,9 @@
     return-void
 
     :cond_0
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    move-result-object v13
+    move-result-object v11
 
     if-eqz v2, :cond_1
 
@@ -12057,11 +12286,11 @@
 
     invoke-virtual/range {p2 .. p3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v14
+    move-result v12
 
-    if-eqz v14, :cond_1
+    if-eqz v12, :cond_1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ni()Z
+    invoke-virtual {v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi()Z
 
     iget-object v0, v0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -12072,11 +12301,11 @@
     return-void
 
     :cond_1
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
-    move-result v14
+    move-result v12
 
-    if-eqz v14, :cond_2
+    if-eqz v12, :cond_2
 
     iget-object v0, v0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -12087,47 +12316,47 @@
     return-void
 
     :cond_2
-    iget-object v14, v0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+    iget-object v12, v0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    new-instance v15, Ljava/lang/StringBuilder;
+    new-instance v13, Ljava/lang/StringBuilder;
 
-    const-string v5, "expandValueChange configItem \uff1a"
+    const-string v14, "expandValueChange configItem \uff1a"
 
-    invoke-direct {v15, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v13, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v15, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v5, " oldValue\uff1a"
+    const-string v14, " oldValue\uff1a"
 
-    invoke-virtual {v15, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v15, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v5, " newValue: "
+    const-string v14, " newValue: "
 
-    invoke-virtual {v15, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v15, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v15}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v13}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v13
 
-    invoke-static {v14, v5}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v12, v13}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual/range {p1 .. p1}, Lcom/android/camera/data/data/c;->getDisplayTitleString()I
+    invoke-virtual {v1}, Lcom/android/camera/data/data/c;->getDisplayTitleString()I
 
-    move-result v5
+    move-result v12
 
-    const-string v14, "panel_menu"
+    const-string v13, "panel_menu"
 
-    const-string v15, "classic"
+    const-string v14, "classic"
 
-    const/4 v6, 0x0
+    const/4 v15, 0x0
 
-    const-string v7, "click"
+    const-string v5, "click"
 
-    sparse-switch v5, :sswitch_data_0
+    sparse-switch v12, :sswitch_data_0
 
     if-eqz v3, :cond_3
 
@@ -12142,36 +12371,38 @@
     invoke-virtual {v1, v2, v3}, Lcom/android/camera/data/data/c;->setComponentValue(ILjava/lang/String;)V
 
     :cond_3
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, Lcom/android/camera/fragment/top/x;
+    new-instance v2, LC3/H0;
 
-    invoke-direct {v2, v4, v3}, Lcom/android/camera/fragment/top/x;-><init>(ILjava/lang/String;)V
+    invoke-direct {v2, v4, v3}, LC3/H0;-><init>(ILjava/lang/String;)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LA/Q0;
+    new-instance v2, LC/J0;
 
-    invoke-direct {v2, v4, v11}, LA/Q0;-><init>(II)V
+    const/4 v3, 0x4
+
+    invoke-direct {v2, v4, v3}, LC/J0;-><init>(II)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto/16 :goto_4
+    goto/16 :goto_5
 
     :sswitch_0
     const-string/jumbo v1, "watermark_off"
 
     if-nez v3, :cond_4
 
-    sget-object v2, Lx9/H;->a:Lx9/H;
+    sget-object v2, Ly9/I;->m:Ly9/I;
 
-    invoke-static {v12}, Lx9/H;->b(Z)V
+    invoke-virtual {v2, v8}, Ly9/H;->b(Z)V
 
     goto :goto_0
 
@@ -12182,25 +12413,25 @@
 
     xor-int/lit8 v4, v2, 0x1
 
-    sget-object v5, Lx9/H;->a:Lx9/H;
+    sget-object v5, Ly9/I;->m:Ly9/I;
 
-    invoke-static {v4}, Lx9/H;->b(Z)V
+    invoke-virtual {v5, v4}, Ly9/H;->b(Z)V
 
     if-nez v2, :cond_5
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
-    iget-object v2, v2, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v2, v2, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->x2()Z
+    invoke-virtual {v2}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->y2()Z
 
     move-result v2
 
     if-eqz v2, :cond_5
 
-    invoke-static {v12}, Lcom/android/camera/data/data/l;->u0(Z)V
+    invoke-static {v8}, Lcom/android/camera/data/data/k;->u0(Z)V
 
     :cond_5
     :goto_0
@@ -12214,11 +12445,11 @@
 
     if-eqz v4, :cond_6
 
-    sget-object v4, Lx9/H;->a:Lx9/H;
+    sget-object v4, Ly9/I;->m:Ly9/I;
 
-    const-string v4, "1"
+    const-string v6, "1"
 
-    invoke-static {v4}, Lx9/H;->q(Ljava/lang/String;)V
+    invoke-virtual {v4, v6}, Ly9/H;->q(Ljava/lang/String;)V
 
     goto :goto_1
 
@@ -12229,11 +12460,11 @@
 
     if-eqz v4, :cond_7
 
-    sget-object v4, Lx9/H;->a:Lx9/H;
+    sget-object v4, Ly9/I;->m:Ly9/I;
 
-    const-string v4, "6"
+    const-string v6, "6"
 
-    invoke-static {v4}, Lx9/H;->q(Ljava/lang/String;)V
+    invoke-virtual {v4, v6}, Ly9/H;->q(Ljava/lang/String;)V
 
     :cond_7
     :goto_1
@@ -12243,50 +12474,46 @@
 
     if-eqz v4, :cond_8
 
-    goto/16 :goto_4
+    goto/16 :goto_5
 
     :cond_8
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v4
 
-    invoke-virtual {v4}, Lea/a;->f()Lea/a;
+    invoke-virtual {v4}, Lga/a;->f()Lga/a;
 
-    const-string v7, "pref_camera_watermark_type_key"
+    const-string v6, "pref_camera_watermark_type_key"
 
-    invoke-virtual {v4, v7, v3}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {v4, v6, v3}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
-    invoke-virtual {v4}, Lea/a;->b()V
+    invoke-virtual {v4}, Lga/a;->b()V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v4
 
-    new-instance v7, Lcom/android/camera/features/mode/capture/i;
+    new-instance v6, Lcom/android/camera/fragment/q;
 
-    const/16 v8, 0x9
+    invoke-direct {v6, v7}, Lcom/android/camera/fragment/q;-><init>(I)V
 
-    invoke-direct {v7, v8}, Lcom/android/camera/features/mode/capture/i;-><init>(I)V
+    invoke-virtual {v4, v6}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-virtual {v4, v7}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    sget-object v4, Lc5/a;->a:Ljava/lang/String;
+    sget-object v4, Le5/a;->a:Ljava/lang/String;
 
     const-string v4, "name"
 
     invoke-static {v3, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual/range {p3 .. p3}, Ljava/lang/String;->hashCode()I
+    invoke-virtual {v3}, Ljava/lang/String;->hashCode()I
 
     move-result v4
 
-    const-string v7, "none"
-
-    const-string v8, "lecia"
+    const-string v6, "lecia"
 
     sparse-switch v4, :sswitch_data_1
 
-    goto/16 :goto_2
+    goto :goto_2
 
     :sswitch_1
     const-string/jumbo v1, "watermark_punch_in"
@@ -12300,9 +12527,9 @@
     goto :goto_2
 
     :cond_9
-    const-string v7, "punch_in"
+    const-string v6, "punch_in"
 
-    goto :goto_2
+    goto :goto_3
 
     :sswitch_2
     const-string/jumbo v1, "watermark_leica_100th"
@@ -12316,9 +12543,9 @@
     goto :goto_2
 
     :cond_a
-    const-string v7, "lecia_100th"
+    const-string v6, "lecia_100th"
 
-    goto :goto_2
+    goto :goto_3
 
     :sswitch_3
     invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -12330,9 +12557,9 @@
     goto :goto_2
 
     :cond_b
-    const-string v7, "regular"
+    const-string v6, "regular"
 
-    goto :goto_2
+    goto :goto_3
 
     :sswitch_4
     const-string/jumbo v1, "watermark_film"
@@ -12346,9 +12573,9 @@
     goto :goto_2
 
     :cond_c
-    const-string v7, "film"
+    const-string v6, "film"
 
-    goto :goto_2
+    goto :goto_3
 
     :sswitch_5
     const-string/jumbo v1, "watermark_westcoast3_snow_white"
@@ -12362,21 +12589,16 @@
     goto :goto_2
 
     :cond_d
-    const-string/jumbo v7, "snow_white"
+    const-string v6, "snow_white"
 
-    goto :goto_2
+    goto :goto_3
 
     :sswitch_6
     invoke-virtual {v3, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
 
-    if-nez v1, :cond_e
-
-    goto :goto_2
-
-    :cond_e
-    move-object v7, v8
+    if-nez v1, :cond_f
 
     goto :goto_2
 
@@ -12387,14 +12609,12 @@
 
     move-result v1
 
-    if-nez v1, :cond_e
+    if-nez v1, :cond_f
 
     goto :goto_2
 
     :sswitch_8
     invoke-virtual {v3, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
 
     goto :goto_2
 
@@ -12405,69 +12625,73 @@
 
     move-result v1
 
-    if-nez v1, :cond_f
-
-    goto :goto_2
-
-    :cond_f
-    const-string v7, "evil_queen"
+    if-nez v1, :cond_e
 
     :goto_2
+    const-string v6, "none"
+
+    goto :goto_3
+
+    :cond_e
+    const-string v6, "evil_queen"
+
+    :cond_f
+    :goto_3
     const-string v1, "attr_watermark"
 
-    invoke-static {v1, v7, v6, v14}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v6, v15, v13}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    goto/16 :goto_4
+    goto/16 :goto_5
 
     :sswitch_a
     iget v2, v0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     invoke-virtual {v1, v2, v3}, Lcom/android/camera/data/data/c;->setComponentValue(ILjava/lang/String;)V
 
-    sget-object v1, LS3/g$a;->a:LS3/g;
+    sget-object v1, LU3/g$a;->a:LU3/g;
 
-    const-class v2, LV3/m0;
+    const-class v2, LX3/m0;
 
-    invoke-virtual {v1, v2}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {v1, v2}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
 
     move-result-object v1
 
-    check-cast v1, LV3/m0;
+    check-cast v1, LX3/m0;
 
     if-eqz v1, :cond_10
 
-    invoke-static/range {p3 .. p3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v2
 
     int-to-long v2, v2
 
-    invoke-interface {v1, v2, v3}, LV3/m0;->setMaxDuration(J)V
+    invoke-interface {v1, v2, v3}, LX3/m0;->setMaxDuration(J)V
 
     :cond_10
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, La2/c;
+    new-instance v2, Lcom/android/camera/features/mode/capture/h;
 
-    invoke-direct {v2, v9}, La2/c;-><init>(I)V
+    const/16 v3, 0x9
+
+    invoke-direct {v2, v3}, Lcom/android/camera/features/mode/capture/h;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LX1/i;
+    new-instance v2, Lcom/android/camera/fragment/top/o;
 
-    const/16 v3, 0xa
-
-    invoke-direct {v2, v3}, LX1/i;-><init>(I)V
+    invoke-direct {v2, v10}, Lcom/android/camera/fragment/top/o;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto/16 :goto_4
+    goto/16 :goto_5
 
     :sswitch_b
     iget v2, v0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -12478,29 +12702,29 @@
 
     const-string v2, "attr_video_quality"
 
-    invoke-static {v2, v1, v7, v14}, LG4/a;->h(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v1, v5, v13}, LI4/a;->h(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
-
-    move-result-object v1
-
-    new-instance v2, Lcom/android/camera/fragment/top/t;
-
-    invoke-direct {v2, v4, v3, v12}, Lcom/android/camera/fragment/top/t;-><init>(ILjava/lang/String;I)V
-
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LA/p0;
+    new-instance v2, LC3/F1;
 
-    invoke-direct {v2, v4, v8}, LA/p0;-><init>(II)V
+    invoke-direct {v2, v4, v3, v6}, LC3/F1;-><init>(ILjava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto/16 :goto_4
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v2, LC/n0;
+
+    invoke-direct {v2, v4, v9}, LC/n0;-><init>(II)V
+
+    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    goto/16 :goto_5
 
     :sswitch_c
     iget v2, v0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -12511,136 +12735,134 @@
 
     const-string v2, "attr_video_fps"
 
-    invoke-static {v2, v1, v7, v14}, LG4/a;->h(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v1, v5, v13}, LI4/a;->h(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
-
-    move-result-object v1
-
-    new-instance v2, Lcom/android/camera/fragment/top/v;
-
-    invoke-direct {v2, v4, v3}, Lcom/android/camera/fragment/top/v;-><init>(ILjava/lang/String;)V
-
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LP1/a;
+    new-instance v2, Lcom/android/camera/fragment/top/u;
 
-    const/4 v3, 0x4
-
-    invoke-direct {v2, v4, v3}, LP1/a;-><init>(II)V
+    invoke-direct {v2, v4, v3, v8}, Lcom/android/camera/fragment/top/u;-><init>(ILjava/lang/String;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto/16 :goto_4
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v2, LC3/n1;
+
+    invoke-direct {v2, v4, v9}, LC3/n1;-><init>(II)V
+
+    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    goto/16 :goto_5
 
     :sswitch_d
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v4, Lcom/android/camera/fragment/top/q;
+    new-instance v4, LC3/n;
 
-    invoke-direct {v4, v2, v3}, Lcom/android/camera/fragment/top/q;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v4, v2, v3}, LC3/n;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {v1, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LA/E;
+    new-instance v2, Lcom/android/camera/fragment/top/n;
 
-    const/16 v3, 0x1d
-
-    invoke-direct {v2, v3}, LA/E;-><init>(I)V
+    invoke-direct {v2, v10}, Lcom/android/camera/fragment/top/n;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto/16 :goto_4
+    goto/16 :goto_5
 
     :sswitch_e
     const-string v1, "attr_hdr"
 
-    invoke-static {v1, v3, v6, v14}, LG4/a;->h(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v3, v15, v13}, LI4/a;->h(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, Lcom/android/camera/features/mode/cinematic/h;
+    new-instance v2, LXe/b;
 
-    invoke-direct {v2, v8, v12}, Lcom/android/camera/features/mode/cinematic/h;-><init>(IB)V
+    const/16 v4, 0xe
+
+    invoke-direct {v2, v4}, LXe/b;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    const-class v1, Lb0/F;
+    const-class v1, Ld0/E;
 
-    invoke-virtual {v13, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v11, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lb0/F;
+    check-cast v1, Ld0/E;
 
     iget v2, v0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {v1, v2, v3}, Lb0/F;->E(ILjava/lang/String;)Z
+    invoke-virtual {v1, v2, v3}, Ld0/E;->E(ILjava/lang/String;)Z
 
     move-result v1
 
     if-eqz v1, :cond_11
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LV1/G;
+    new-instance v2, Lb2/e;
 
-    const/16 v4, 0xd
+    const/16 v4, 0xb
 
-    invoke-direct {v2, v4}, LV1/G;-><init>(I)V
+    invoke-direct {v2, v4}, Lb2/e;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_11
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, Lcom/android/camera/fragment/top/q;
+    new-instance v2, LC3/n;
 
-    invoke-direct {v2, v3, v10}, Lcom/android/camera/fragment/top/q;-><init>(Ljava/lang/String;I)V
+    const/4 v4, 0x6
+
+    invoke-direct {v2, v3, v4}, LC3/n;-><init>(Ljava/lang/String;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, Lcom/android/camera/features/mode/capture/j;
+    new-instance v2, LC3/e1;
 
-    const/4 v4, 0x2
-
-    invoke-direct {v2, v3, v4}, Lcom/android/camera/features/mode/capture/j;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v7}, LC3/e1;-><init>(Ljava/lang/String;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, Lcom/android/camera/features/mode/capture/o;
+    new-instance v2, Lc2/h;
 
-    const/4 v3, 0x4
+    const/16 v3, 0x8
 
-    invoke-direct {v2, v3}, Lcom/android/camera/features/mode/capture/o;-><init>(I)V
+    invoke-direct {v2, v3}, Lc2/h;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto/16 :goto_4
+    goto/16 :goto_5
 
     :sswitch_f
     invoke-virtual/range {p2 .. p3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -12649,112 +12871,114 @@
 
     if-nez v1, :cond_12
 
-    sget-object v1, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
     iget v4, v0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v4, v12, v12, v12, v12}, LY/a;->n(IZZZZ)V
+    invoke-static {v4, v8, v8, v8, v8}, La0/a;->n(IZZZZ)V
 
     :cond_12
-    invoke-static/range {p3 .. p3}, Lc5/a;->e(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3}, Le5/a;->e(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     const-string v4, "attr_flash_mode"
 
-    invoke-static {v4, v1, v6, v14}, LG4/a;->h(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v4, v1, v15, v13}, LI4/a;->h(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    const-class v1, Lb0/H;
+    const-class v1, Ld0/G;
 
-    invoke-virtual {v13, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v11, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lb0/H;
+    check-cast v1, Ld0/G;
 
     iget v4, v0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {v1, v4, v2, v3}, Lb0/H;->s(ILjava/lang/String;Ljava/lang/String;)Z
+    invoke-virtual {v1, v4, v2, v3}, Ld0/G;->s(ILjava/lang/String;Ljava/lang/String;)Z
 
     move-result v1
 
     if-eqz v1, :cond_13
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object v4
 
-    new-instance v5, LV1/G;
+    new-instance v5, Lb2/e;
 
-    invoke-direct {v5, v9}, LV1/G;-><init>(I)V
+    const/16 v6, 0xa
+
+    invoke-direct {v5, v6}, Lb2/e;-><init>(I)V
 
     invoke-virtual {v4, v5}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_13
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v4
 
-    new-instance v5, Lcom/android/camera/fragment/top/u;
+    new-instance v5, Lcom/android/camera/fragment/top/t;
 
-    invoke-direct {v5, v2, v3, v1}, Lcom/android/camera/fragment/top/u;-><init>(Ljava/lang/String;Ljava/lang/String;Z)V
+    invoke-direct {v5, v2, v8, v3, v1}, Lcom/android/camera/fragment/top/t;-><init>(Ljava/lang/Object;ILjava/lang/Object;Z)V
 
     invoke-virtual {v4, v5}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LA3/y1;
+    new-instance v2, LC3/H;
 
-    invoke-direct {v2, v3, v11}, LA3/y1;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v9}, LC3/H;-><init>(Ljava/lang/String;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto/16 :goto_4
+    goto/16 :goto_5
 
     :sswitch_10
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    const-class v4, Lf0/C;
+    const-class v4, Lh0/E;
 
-    invoke-virtual {v1, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Lf0/C;
-
-    iput-object v2, v1, Lf0/C;->a:Ljava/lang/String;
-
-    const-string/jumbo v1, "super_eis_pro"
-
-    invoke-static {v1, v7, v3}, LG4/a;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
-
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-virtual {v1, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    new-instance v2, Lcom/android/camera/fragment/top/s;
+    check-cast v1, Lh0/E;
 
-    invoke-direct {v2, v3, v12}, Lcom/android/camera/fragment/top/s;-><init>(Ljava/lang/String;I)V
+    iput-object v2, v1, Lh0/E;->a:Ljava/lang/String;
+
+    const-string v1, "super_eis_pro"
+
+    invoke-static {v1, v5, v3}, LI4/a;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v2, LC3/P;
+
+    invoke-direct {v2, v3, v6}, LC3/P;-><init>(Ljava/lang/String;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, Lcom/android/camera/features/mode/cinematic/d;
+    new-instance v2, Lcom/android/camera/features/mode/cinematic/e;
 
-    invoke-direct {v2, v11}, Lcom/android/camera/features/mode/cinematic/d;-><init>(I)V
+    invoke-direct {v2, v9}, Lcom/android/camera/features/mode/cinematic/e;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_4
+    goto :goto_5
 
     :sswitch_11
     iget v2, v0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -12765,44 +12989,46 @@
 
     const-string v2, "auto_exposure"
 
-    invoke-static {v1, v2, v3}, LG4/a;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v1, v2, v3}, LI4/a;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
-
-    move-result-object v1
-
-    new-instance v2, Lcom/android/camera/fragment/top/r;
-
-    invoke-direct {v2, v3, v10}, Lcom/android/camera/fragment/top/r;-><init>(Ljava/lang/String;I)V
-
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LV1/A;
+    new-instance v2, LC3/g;
 
-    const/16 v3, 0xd
+    const/4 v4, 0x6
 
-    invoke-direct {v2, v3}, LV1/A;-><init>(I)V
+    invoke-direct {v2, v3, v4}, LC3/g;-><init>(Ljava/lang/String;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_4
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
+
+    move-result-object v1
+
+    new-instance v2, LX1/D;
+
+    const/16 v3, 0xf
+
+    invoke-direct {v2, v3}, LX1/D;-><init>(I)V
+
+    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    goto :goto_5
 
     :sswitch_12
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v4, LA3/Z0;
+    new-instance v4, LC3/f0;
 
-    invoke-direct {v4, v3, v2}, LA3/Z0;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v4, v3, v2}, LC3/f0;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {v1, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_4
+    goto :goto_5
 
     :sswitch_13
     iget v2, v0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -12819,24 +13045,24 @@
 
     if-eqz v2, :cond_14
 
-    const-string/jumbo v15, "vivid"
+    const-string/jumbo v14, "vivid"
 
     :cond_14
     const-string v2, "attr_color_type"
 
-    invoke-static {v1, v2, v15}, LG4/a;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v1, v2, v14}, LI4/a;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, Lcom/android/camera/fragment/top/r;
+    new-instance v2, LC3/g;
 
-    invoke-direct {v2, v3, v12}, Lcom/android/camera/fragment/top/r;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v7}, LC3/g;-><init>(Ljava/lang/String;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_4
+    goto :goto_5
 
     :sswitch_14
     const-string v1, "female"
@@ -12847,30 +13073,28 @@
 
     if-eqz v1, :cond_15
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_15
-    const-string/jumbo v15, "texture"
+    const-string/jumbo v14, "texture"
 
-    :goto_3
+    :goto_4
     const-string v1, "attr_beauty_type"
 
-    invoke-static {v1, v7, v15}, LG4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v1, v5, v14}, LI4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LA3/G;
+    new-instance v2, LC3/M0;
 
-    const/4 v4, 0x2
-
-    invoke-direct {v2, v3, v4}, LA3/G;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v10}, LC3/M0;-><init>(Ljava/lang/String;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :goto_4
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ni()Z
+    :goto_5
+    invoke-virtual {v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi()Z
 
     return-void
 
@@ -12878,18 +13102,18 @@
 
     :sswitch_data_0
     .sparse-switch
-        0x7f1402b3 -> :sswitch_14
-        0x7f140566 -> :sswitch_13
-        0x7f1409d6 -> :sswitch_12
-        0x7f140b97 -> :sswitch_11
-        0x7f140bdd -> :sswitch_10
-        0x7f140c36 -> :sswitch_f
-        0x7f140c55 -> :sswitch_e
-        0x7f140cbd -> :sswitch_d
-        0x7f140d5c -> :sswitch_c
-        0x7f140d5e -> :sswitch_b
-        0x7f140e0d -> :sswitch_a
-        0x7f140ef0 -> :sswitch_0
+        0x7f1402b9 -> :sswitch_14
+        0x7f1405af -> :sswitch_13
+        0x7f140aa3 -> :sswitch_12
+        0x7f140c75 -> :sswitch_11
+        0x7f140cbc -> :sswitch_10
+        0x7f140d15 -> :sswitch_f
+        0x7f140d34 -> :sswitch_e
+        0x7f140da2 -> :sswitch_d
+        0x7f140e59 -> :sswitch_c
+        0x7f140e5b -> :sswitch_b
+        0x7f140f23 -> :sswitch_a
+        0x7f141058 -> :sswitch_0
     .end sparse-switch
 
     :sswitch_data_1
@@ -12909,27 +13133,27 @@
 .method public final onFlashClick(Landroid/view/View;)V
     .locals 5
 
-    invoke-static {}, LZ/a;->i()Lha/a;
+    invoke-static {}, Lb0/a;->h()Lja/a;
 
     move-result-object v0
 
-    check-cast v0, Lj0/a$a;
+    check-cast v0, Ll0/a$a;
 
-    invoke-virtual {v0}, Lj0/a$a;->a()Lb0/a1;
-
-    move-result-object v0
-
-    const-class v1, Lb0/F;
-
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0}, Ll0/a$a;->a()Ld0/X0;
 
     move-result-object v0
 
-    check-cast v0, Lb0/F;
+    const-class v1, Ld0/E;
+
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ld0/E;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {v0, v1}, Lb0/F;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ld0/E;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -12951,13 +13175,13 @@
 
     move-result-object p0
 
-    const v0, 0x7f14020f
+    const v0, 0x7f140215
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {p1, p0, v2}, LA/g4;->d(Landroid/content/Context;Ljava/lang/String;Z)V
+    invoke-static {p1, p0, v2}, LC/E3;->e(Landroid/content/Context;Ljava/lang/String;Z)V
 
     return-void
 
@@ -12968,7 +13192,7 @@
 
     if-nez v1, :cond_4
 
-    invoke-virtual {v0}, Lb0/F;->getItems()Ljava/util/List;
+    invoke-virtual {v0}, Ld0/E;->getItems()Ljava/util/List;
 
     move-result-object v1
 
@@ -12989,9 +13213,9 @@
 
     const-string v4, "flash_out_button"
 
-    invoke-static {v3, v1, v4}, LG4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {v3, v1, v4}, LI4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
 
-    invoke-virtual {v0}, Lb0/F;->disableUpdate()Z
+    invoke-virtual {v0}, Ld0/E;->disableUpdate()Z
 
     move-result v1
 
@@ -12999,12 +13223,12 @@
 
     const/16 v1, 0xc1
 
-    invoke-virtual {p0, v0, p1, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->D5(Lcom/android/camera/data/data/c;Landroid/view/View;I)V
+    invoke-virtual {p0, v0, p1, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->G5(Lcom/android/camera/data/data/c;Landroid/view/View;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    invoke-virtual {v0}, Lb0/F;->getDisableReasonString()I
+    invoke-virtual {v0}, Ld0/E;->getDisableReasonString()I
 
     move-result p1
 
@@ -13014,7 +13238,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, p1, v2}, LA/g4;->c(Landroid/content/Context;IZ)V
+    invoke-static {v0, p1, v2}, LC/E3;->c(Landroid/content/Context;IZ)V
 
     :cond_3
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -13033,11 +13257,11 @@
 .method public final onLongClick(Landroid/view/View;)Z
     .locals 0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Le0/o;->O()Z
+    invoke-virtual {p1}, Lg0/s;->O()Z
 
     move-result p1
 
@@ -13062,7 +13286,7 @@
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onPause()V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
 
     if-eqz p0, :cond_0
 
@@ -13080,26 +13304,26 @@
     return-void
 .end method
 
-.method public final onShot(LX/h;)V
+.method public final onShot(LZ/h;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->onShot(LX/h;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->onShot(LZ/h;)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->X0:LX/h;
+    iput-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:LZ/h;
 
-    sget-object p0, LX/h;->a:LX/h;
+    sget-object p0, LZ/h;->a:LZ/h;
 
     if-ne p1, p0, :cond_0
 
-    invoke-static {}, La4/d;->impl()Ljava/util/Optional;
+    invoke-static {}, Lc4/d;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LV1/A;
+    new-instance p1, LX1/D;
 
-    const/16 v0, 0xe
+    const/16 v0, 0x10
 
-    invoke-direct {p1, v0}, LV1/A;-><init>(I)V
+    invoke-direct {p1, v0}, LX1/D;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -13110,7 +13334,7 @@
 .method public final onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
     .locals 0
 
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->S0:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->R0:Z
 
     if-eqz p1, :cond_0
 
@@ -13119,7 +13343,7 @@
     return p0
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->P0:Landroid/view/GestureDetector;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->O0:Landroid/view/GestureDetector;
 
     invoke-virtual {p0, p2}, Landroid/view/GestureDetector;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
@@ -13149,7 +13373,7 @@
 
     if-eq p3, p1, :cond_0
 
-    iput-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Z
+    iput-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
 
     :cond_0
     const/16 v2, 0x40
@@ -13185,7 +13409,7 @@
     :cond_3
     if-ne p3, v2, :cond_6
 
-    iget-object p3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     iget-object v2, p3, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
 
@@ -13197,7 +13421,7 @@
 
     invoke-virtual {p3, v1, v2, v3}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemRangeChanged(IILjava/lang/Object;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Cf()I
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Df()I
 
     move-result p3
 
@@ -13209,13 +13433,13 @@
 
     if-eqz p2, :cond_6
 
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr p2, v2
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     iget-object p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -13225,7 +13449,7 @@
 
     check-cast p2, Landroid/widget/FrameLayout$LayoutParams;
 
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     iput v2, p2, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
@@ -13245,15 +13469,15 @@
 
     check-cast p2, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
-    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:I
+    iget v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
 
     sub-int/2addr v2, v3
 
     iput v2, p2, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iput v2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
     :cond_4
     iget-object p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
@@ -13282,15 +13506,15 @@
 
     invoke-virtual {p1, v2, v3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    new-instance p2, Lij/g;
+    new-instance p2, Lmj/g;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
     invoke-virtual {p1, p2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    new-instance p2, Lcom/android/camera/fragment/top/z;
+    new-instance p2, Lcom/android/camera/fragment/top/w;
 
-    invoke-direct {p2, p0, v1}, Lcom/android/camera/fragment/top/z;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v1}, Lcom/android/camera/fragment/top/w;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
@@ -13306,7 +13530,7 @@
 
     check-cast p1, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     iput p2, p1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
@@ -13315,9 +13539,9 @@
     invoke-virtual {p2, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
     :cond_5
-    iget p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    invoke-virtual {p0, p1, v1, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->sf(IZZ)V
+    invoke-virtual {p0, p1, v1, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf(IZZ)V
 
     :cond_6
     return-void
@@ -13358,7 +13582,7 @@
     invoke-virtual {v0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpendViewMM;->provideRotateItem(Ljava/util/List;I)V
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     if-eqz v0, :cond_4
 
@@ -13369,7 +13593,7 @@
     move v0, p2
 
     :goto_0
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     iget-object v1, v1, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
 
@@ -13447,7 +13671,7 @@
     goto :goto_0
 
     :cond_4
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Qi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ri()V
 
     return-void
 .end method
@@ -13474,7 +13698,7 @@
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     if-eqz v0, :cond_2
 
@@ -13484,7 +13708,7 @@
 
     iput v1, v0, Lcom/android/camera/fragment/top/ExtraAdapter;->h:I
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     iget-object v1, v0, Lcom/android/camera/fragment/top/ExtraAdapter;->b:Ljava/util/List;
 
@@ -13512,18 +13736,18 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->e0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     if-eqz v0, :cond_0
 
     invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->n4()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->l4()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->sh()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Th()V
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->s0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
 
     if-eqz v0, :cond_1
 
@@ -13540,24 +13764,24 @@
 
     if-nez v0, :cond_2
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ni()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi()Z
 
     :cond_2
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
-    const-class v0, LV3/m1;
+    const-class v0, LX3/m1;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -13573,7 +13797,7 @@
 
     if-eqz v0, :cond_2
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->d0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
     if-eqz p0, :cond_2
 
@@ -13608,932 +13832,33 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result p0
 
     if-nez p0, :cond_2
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
     :goto_1
     return v1
 .end method
 
-.method public final sf(IZZ)V
-    .locals 17
-
-    move-object/from16 v0, p0
-
-    move/from16 v7, p1
-
-    move/from16 v1, p3
-
-    const/4 v2, 0x3
-
-    const/4 v3, 0x1
-
-    const/4 v4, 0x0
-
-    const/4 v8, 0x2
-
-    iget-object v5, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v5}, Landroid/view/View;->getVisibility()I
-
-    move-result v5
-
-    if-eqz v5, :cond_0
-
-    if-nez v1, :cond_0
-
-    iget-boolean v5, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
-
-    if-nez v5, :cond_0
-
-    iget-boolean v5, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
-
-    if-nez v5, :cond_0
-
-    iget-boolean v5, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
-
-    if-nez v5, :cond_0
-
-    iget-boolean v5, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A:Z
-
-    if-nez v5, :cond_0
-
-    return-void
-
-    :cond_0
-    new-instance v9, Lcom/android/camera/fragment/top/FragmentTopMenu$f;
-
-    invoke-direct {v9, v0, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu$f;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Z)V
-
-    iget-object v5, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M:Landroid/widget/FrameLayout;
-
-    iget-object v6, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    new-array v10, v8, [Landroid/widget/FrameLayout;
-
-    aput-object v5, v10, v4
-
-    aput-object v6, v10, v3
-
-    invoke-static {v10}, Lmiuix/animation/Folme;->clean([Ljava/lang/Object;)V
-
-    const-string/jumbo v10, "toAlpha"
-
-    const-string v11, "fromAlpha"
-
-    const-string/jumbo v12, "toScale"
-
-    const v13, 0x7f071427
-
-    const-string v14, "fromScale"
-
-    const-wide/16 v5, 0x0
-
-    move-object/from16 v16, v9
-
-    const-wide/high16 v8, 0x3ff0000000000000L    # 1.0
-
-    if-eqz v1, :cond_7
-
-    if-eqz p2, :cond_3
-
-    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    iget v7, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
-
-    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
-
-    move-result-object v16
-
-    invoke-interface/range {v16 .. v16}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationNewTopMenu()Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenuInterface;
-
-    move-result-object v15
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v3
-
-    invoke-interface {v15, v3}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenuInterface;->getMenuBgRadius(Landroid/content/Context;)I
-
-    move-result v3
-
-    iget-object v15, v1, Lcom/android/camera/ui/ShapeBackGroundView;->p:Landroid/animation/ValueAnimator;
-
-    if-eqz v15, :cond_1
-
-    invoke-virtual {v15}, Landroid/animation/ValueAnimator;->cancel()V
-
-    :cond_1
-    iput v7, v1, Lcom/android/camera/ui/ShapeBackGroundView;->d:I
-
-    iput v3, v1, Lcom/android/camera/ui/ShapeBackGroundView;->b:I
-
-    iget-object v3, v1, Lcom/android/camera/ui/ShapeBackGroundView;->e:Landroid/graphics/Paint;
-
-    const/16 v7, 0xcc
-
-    invoke-virtual {v3, v7}, Landroid/graphics/Paint;->setAlpha(I)V
-
-    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
-
-    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M:Landroid/widget/FrameLayout;
-
-    invoke-virtual {v1, v4}, Landroid/view/View;->setVisibility(I)V
-
-    new-instance v1, Lmiuix/animation/controller/AnimState;
-
-    invoke-direct {v1, v14}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
-
-    sget-object v3, Lmiuix/animation/property/ViewProperty;->TRANSLATION_Y:Lmiuix/animation/property/ViewProperty;
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v7
-
-    invoke-virtual {v7, v13}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v7
-
-    neg-int v7, v7
-
-    int-to-double v13, v7
-
-    invoke-virtual {v1, v3, v13, v14}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
-
-    move-result-object v1
-
-    sget-object v7, Lmiuix/animation/property/ViewProperty;->SCALE_X:Lmiuix/animation/property/ViewProperty;
-
-    iget v13, v0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    const/16 v14, 0xe5
-
-    if-ne v13, v14, :cond_2
-
-    move-wide v13, v8
-
-    goto :goto_0
-
-    :cond_2
-    const-wide v13, 0x3fecccccc0000000L    # 0.8999999761581421
-
-    :goto_0
-    invoke-virtual {v1, v7, v13, v14}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
-
-    move-result-object v1
-
-    invoke-static {v12, v3, v5, v6}, LA/P;->h(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
-
-    move-result-object v3
-
-    invoke-virtual {v3, v7, v8, v9}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
-
-    move-result-object v3
-
-    new-instance v7, Lmiuix/animation/controller/AnimState;
-
-    invoke-direct {v7, v11}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
-
-    sget-object v11, Lmiuix/animation/property/ViewProperty;->ALPHA:Lmiuix/animation/property/ViewProperty;
-
-    invoke-virtual {v7, v11, v5, v6}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
-
-    move-result-object v5
-
-    invoke-static {v10, v11, v8, v9}, LA/P;->h(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
-
-    move-result-object v6
-
-    iget-object v7, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M:Landroid/widget/FrameLayout;
-
-    iget-object v8, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    iget-object v0, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
-
-    new-array v2, v2, [Landroid/view/View;
-
-    aput-object v7, v2, v4
-
-    const/4 v7, 0x1
-
-    aput-object v8, v2, v7
-
-    const/4 v7, 0x2
-
-    aput-object v0, v2, v7
-
-    invoke-static {v2}, Lmiuix/animation/Folme;->useAt([Landroid/view/View;)Lmiuix/animation/IFolme;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Lmiuix/animation/IFolme;->state()Lmiuix/animation/IStateStyle;
-
-    move-result-object v0
-
-    new-instance v2, Lmiuix/animation/base/AnimConfig;
-
-    invoke-direct {v2}, Lmiuix/animation/base/AnimConfig;-><init>()V
-
-    new-array v7, v7, [F
-
-    fill-array-data v7, :array_0
-
-    const/4 v8, -0x2
-
-    invoke-virtual {v2, v8, v7}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v2
-
-    filled-new-array {v2}, [Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v2
-
-    invoke-interface {v0, v1, v3, v2}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
-
-    move-result-object v0
-
-    new-instance v1, Lmiuix/animation/base/AnimConfig;
-
-    invoke-direct {v1}, Lmiuix/animation/base/AnimConfig;-><init>()V
-
-    const/4 v2, 0x1
-
-    new-array v2, v2, [F
-
-    const/high16 v3, 0x43960000    # 300.0f
-
-    aput v3, v2, v4
-
-    const/4 v3, 0x6
-
-    invoke-virtual {v1, v3, v2}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v1
-
-    filled-new-array {v1}, [Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v1
-
-    invoke-interface {v0, v5, v6, v1}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
-
-    goto/16 :goto_4
-
-    :cond_3
-    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-virtual {v1}, Lcom/android/camera/ui/ShapeBackGroundView;->getTopVerticalOffset()I
-
-    move-result v8
-
-    invoke-static {}, Ls0/b;->Q()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_4
-
-    :goto_1
-    move v9, v4
-
-    goto :goto_2
-
-    :cond_4
-    const/16 v4, 0x12c
-
-    goto :goto_1
-
-    :goto_2
-    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Lg()Z
-
-    move-result v2
-
-    invoke-virtual {v1, v2}, Lcom/android/camera/ui/ShapeBackGroundView;->setIsNeedDividingLine(Z)V
-
-    iget-object v10, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
-
-    move-result-object v1
-
-    invoke-interface {v1}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationNewTopMenu()Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenuInterface;
-
-    move-result-object v1
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v2
-
-    invoke-interface {v1, v2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenuInterface;->getMenuBgRadius(Landroid/content/Context;)I
-
-    move-result v1
-
-    iget v6, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
-
-    invoke-virtual {v10}, Lcom/android/camera/ui/ShapeBackGroundView;->a()V
-
-    iget v2, v10, Lcom/android/camera/ui/ShapeBackGroundView;->t:I
-
-    if-ne v2, v7, :cond_5
-
-    invoke-virtual {v10}, Landroid/view/View;->invalidate()V
-
-    move-object/from16 v11, v16
-
-    goto :goto_3
-
-    :cond_5
-    iget v5, v10, Lcom/android/camera/ui/ShapeBackGroundView;->d:I
-
-    iput v1, v10, Lcom/android/camera/ui/ShapeBackGroundView;->b:I
-
-    const/4 v1, 0x2
-
-    new-array v2, v1, [F
-
-    fill-array-data v2, :array_1
-
-    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    move-result-object v1
-
-    iput-object v1, v10, Lcom/android/camera/ui/ShapeBackGroundView;->p:Landroid/animation/ValueAnimator;
-
-    int-to-long v2, v9
-
-    invoke-virtual {v1, v2, v3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    iget-object v1, v10, Lcom/android/camera/ui/ShapeBackGroundView;->p:Landroid/animation/ValueAnimator;
-
-    invoke-static {v1}, LA/c0;->j(Landroid/animation/ValueAnimator;)V
-
-    iget-object v1, v10, Lcom/android/camera/ui/ShapeBackGroundView;->p:Landroid/animation/ValueAnimator;
-
-    move-object/from16 v11, v16
-
-    invoke-virtual {v1, v11}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    iget-object v12, v10, Lcom/android/camera/ui/ShapeBackGroundView;->p:Landroid/animation/ValueAnimator;
-
-    new-instance v13, Lcom/android/camera/ui/j0;
-
-    move-object v1, v13
-
-    move-object v2, v10
-
-    move v3, v8
-
-    move/from16 v4, p1
-
-    invoke-direct/range {v1 .. v6}, Lcom/android/camera/ui/j0;-><init>(Lcom/android/camera/ui/ShapeBackGroundView;IIII)V
-
-    invoke-virtual {v12, v13}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    iget-object v1, v10, Lcom/android/camera/ui/ShapeBackGroundView;->p:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->start()V
-
-    :goto_3
-    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/animation/ValueAnimator;
-
-    if-eqz v1, :cond_6
-
-    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->isRunning()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_6
-
-    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->cancel()V
-
-    const/4 v1, 0x0
-
-    iput-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/animation/ValueAnimator;
-
-    :cond_6
-    const/4 v1, 0x2
-
-    new-array v1, v1, [F
-
-    fill-array-data v1, :array_2
-
-    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    move-result-object v1
-
-    iput-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/animation/ValueAnimator;
-
-    int-to-long v2, v9
-
-    invoke-virtual {v1, v2, v3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/animation/ValueAnimator;
-
-    invoke-static {v1}, LA/c0;->j(Landroid/animation/ValueAnimator;)V
-
-    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v1, v11}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
-
-    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
-
-    iget-object v2, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/animation/ValueAnimator;
-
-    new-instance v3, Lcom/android/camera/fragment/top/y;
-
-    invoke-direct {v3, v0, v1, v8, v7}, Lcom/android/camera/fragment/top/y;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Landroid/widget/FrameLayout$LayoutParams;II)V
-
-    invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    iget-object v0, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
-
-    goto/16 :goto_4
-
-    :cond_7
-    new-instance v1, Lmiuix/animation/controller/AnimState;
-
-    invoke-direct {v1, v14}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
-
-    sget-object v3, Lmiuix/animation/property/ViewProperty;->TRANSLATION_Y:Lmiuix/animation/property/ViewProperty;
-
-    invoke-virtual {v1, v3, v5, v6}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
-
-    move-result-object v1
-
-    sget-object v7, Lmiuix/animation/property/ViewProperty;->SCALE_X:Lmiuix/animation/property/ViewProperty;
-
-    invoke-virtual {v1, v7, v8, v9}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
-
-    move-result-object v1
-
-    new-instance v14, Lmiuix/animation/controller/AnimState;
-
-    invoke-direct {v14, v12}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v12
-
-    invoke-virtual {v12, v13}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v12
-
-    neg-int v12, v12
-
-    int-to-double v12, v12
-
-    invoke-virtual {v14, v3, v12, v13}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
-
-    move-result-object v3
-
-    const-wide v12, 0x3feccccccccccccdL    # 0.9
-
-    invoke-virtual {v3, v7, v12, v13}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
-
-    move-result-object v3
-
-    new-instance v7, Lmiuix/animation/controller/AnimState;
-
-    invoke-direct {v7, v11}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
-
-    sget-object v11, Lmiuix/animation/property/ViewProperty;->ALPHA:Lmiuix/animation/property/ViewProperty;
-
-    invoke-virtual {v7, v11, v8, v9}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
-
-    move-result-object v7
-
-    invoke-static {v10, v11, v5, v6}, LA/P;->h(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
-
-    move-result-object v5
-
-    iget-object v6, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M:Landroid/widget/FrameLayout;
-
-    iget-object v8, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
-
-    iget-object v9, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
-
-    new-array v2, v2, [Landroid/view/View;
-
-    aput-object v6, v2, v4
-
-    const/4 v6, 0x1
-
-    aput-object v8, v2, v6
-
-    const/4 v6, 0x2
-
-    aput-object v9, v2, v6
-
-    invoke-static {v2}, Lmiuix/animation/Folme;->useAt([Landroid/view/View;)Lmiuix/animation/IFolme;
-
-    move-result-object v2
-
-    invoke-interface {v2}, Lmiuix/animation/IFolme;->state()Lmiuix/animation/IStateStyle;
-
-    move-result-object v2
-
-    new-instance v8, Lmiuix/animation/base/AnimConfig;
-
-    invoke-direct {v8}, Lmiuix/animation/base/AnimConfig;-><init>()V
-
-    new-array v6, v6, [F
-
-    fill-array-data v6, :array_3
-
-    const/4 v9, -0x2
-
-    invoke-virtual {v8, v9, v6}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v6
-
-    filled-new-array {v6}, [Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v6
-
-    invoke-interface {v2, v1, v3, v6}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
-
-    move-result-object v1
-
-    new-instance v2, Lmiuix/animation/base/AnimConfig;
-
-    invoke-direct {v2}, Lmiuix/animation/base/AnimConfig;-><init>()V
-
-    const/4 v3, 0x1
-
-    new-array v6, v3, [F
-
-    const/high16 v8, 0x43480000    # 200.0f
-
-    aput v8, v6, v4
-
-    const/4 v8, 0x6
-
-    invoke-virtual {v2, v8, v6}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v2
-
-    new-instance v6, Lcom/android/camera/fragment/top/FragmentTopMenu$g;
-
-    invoke-direct {v6, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu$g;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
-
-    new-array v0, v3, [Lmiuix/animation/listener/TransitionListener;
-
-    aput-object v6, v0, v4
-
-    invoke-virtual {v2, v0}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v0
-
-    filled-new-array {v0}, [Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v0
-
-    invoke-interface {v1, v7, v5, v0}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
-
-    :goto_4
-    return-void
-
-    nop
-
-    :array_0
-    .array-data 4
-        0x3f666666    # 0.9f
-        0x3e99999a    # 0.3f
-    .end array-data
-
-    :array_1
-    .array-data 4
-        0x0
-        0x3f800000    # 1.0f
-    .end array-data
-
-    :array_2
-    .array-data 4
-        0x0
-        0x3f800000    # 1.0f
-    .end array-data
-
-    :array_3
-    .array-data 4
-        0x3f666666    # 0.9f
-        0x3e99999a    # 0.3f
-    .end array-data
-.end method
-
-.method public final sh()V
-    .locals 30
-
-    move-object/from16 v0, p0
-
-    invoke-static {}, LZ/a;->h()Ld0/j;
-
-    move-result-object v1
-
-    const-class v2, Ld0/d;
-
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ld0/d;
-
-    iget v2, v0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-virtual {v1, v2}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v2, "ON"
-
-    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    iget-object v2, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
-
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getContext()Landroid/content/Context;
-
-    move-result-object v3
-
-    sget v4, Lec/b;->white_alpha_12:I
-
-    invoke-virtual {v3, v4}, Landroid/content/Context;->getColor(I)I
-
-    sget-object v6, LX/i;->b:[I
-
-    invoke-static {}, Lcom/android/camera/data/data/w;->c()I
-
-    move-result v7
-
-    const-string v3, "pref_camera_timer_burst_interval"
-
-    invoke-static {v3}, Lcom/android/camera/data/data/A;->n(Ljava/lang/String;)F
-
-    move-result v9
-
-    new-instance v11, LL2/h;
-
-    invoke-direct {v11, v0}, LL2/h;-><init>(Ljava/lang/Object;)V
-
-    sget-object v3, LY/a;->f:LY/a;
-
-    invoke-virtual {v3}, LY/a;->m()Z
-
-    move-result v5
-
-    const v20, 0x7f150148
-
-    const v21, 0x7f150149
-
-    if-eqz v5, :cond_0
-
-    move/from16 v13, v21
-
-    goto :goto_0
-
-    :cond_0
-    move/from16 v13, v20
-
-    :goto_0
-    invoke-static {}, Lq6/a;->b()Landroid/graphics/Typeface;
-
-    move-result-object v14
-
-    const/4 v15, 0x0
-
-    const v12, 0x7f060b11
-
-    if-eqz v1, :cond_1
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result v5
-
-    :goto_1
-    move/from16 v16, v5
-
-    goto :goto_2
-
-    :cond_1
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v5
-
-    invoke-virtual {v5, v12, v15}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
-
-    move-result v5
-
-    goto :goto_1
-
-    :goto_2
-    new-instance v18, Lcom/android/camera/fragment/top/FragmentTopMenu$h;
-
-    invoke-direct/range {v18 .. v18}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {}, LZ/a;->h()Ld0/j;
-
-    move-result-object v5
-
-    const-class v10, Ls4/d;
-
-    invoke-virtual {v5, v10}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v5
-
-    move-object v8, v5
-
-    check-cast v8, Lp5/c;
-
-    const-string v5, "seekBarValueListener"
-
-    invoke-static {v8, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    new-instance v12, Lp5/b;
-
-    const/16 v19, 0x1
-
-    const/16 v22, 0x0
-
-    const/16 v23, 0x0
-
-    const/16 v24, 0x1
-
-    const/16 v25, 0x0
-
-    move-object/from16 v26, v5
-
-    move-object v5, v12
-
-    move-object/from16 v27, v8
-
-    move/from16 v8, v23
-
-    move-object/from16 v28, v10
-
-    move/from16 v10, v24
-
-    move-object/from16 v29, v12
-
-    move/from16 v12, v25
-
-    move/from16 v15, v16
-
-    move/from16 v16, v19
-
-    move/from16 v17, v22
-
-    move-object/from16 v19, v27
-
-    invoke-direct/range {v5 .. v19}, Lp5/b;-><init>([IIIFILp5/d;ZILandroid/graphics/Typeface;IZZLF7/a;Lp5/c;)V
-
-    move-object/from16 v5, v29
-
-    invoke-virtual {v2, v5}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setSeekBarConfig(Lp5/b;)V
-
-    invoke-static {}, Lcom/android/camera/data/data/w;->d()I
-
-    move-result v2
-
-    div-int/lit8 v7, v2, 0xa
-
-    iget-object v2, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
-
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getContext()Landroid/content/Context;
-
-    move-result-object v5
-
-    invoke-virtual {v5, v4}, Landroid/content/Context;->getColor(I)I
-
-    sget-object v6, LX/i;->a:[I
-
-    const-string v4, "pref_camera_timer_burst_total_count"
-
-    invoke-static {v4}, Lcom/android/camera/data/data/A;->n(Ljava/lang/String;)F
-
-    move-result v9
-
-    new-instance v11, Landroidx/appcompat/app/h;
-
-    const/16 v4, 0x8
-
-    invoke-direct {v11, v4}, Landroidx/appcompat/app/h;-><init>(I)V
-
-    invoke-virtual {v3}, LY/a;->m()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_2
-
-    move/from16 v13, v21
-
-    goto :goto_3
-
-    :cond_2
-    move/from16 v13, v20
-
-    :goto_3
-    invoke-static {}, Lq6/a;->b()Landroid/graphics/Typeface;
-
-    move-result-object v14
-
-    if-eqz v1, :cond_3
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result v0
-
-    :goto_4
-    move v15, v0
-
-    goto :goto_5
-
-    :cond_3
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    const v3, 0x7f060b11
-
-    invoke-virtual {v0, v3, v1}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
-
-    move-result v0
-
-    goto :goto_4
-
-    :goto_5
-    new-instance v18, Lcom/android/camera/fragment/top/FragmentTopMenu$i;
-
-    invoke-direct/range {v18 .. v18}, Ljava/lang/Object;-><init>()V
-
-    invoke-static {}, LZ/a;->h()Ld0/j;
-
-    move-result-object v0
-
-    move-object/from16 v1, v28
-
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lp5/c;
-
-    move-object/from16 v1, v26
-
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    new-instance v1, Lp5/b;
-
-    const/16 v16, 0x1
-
-    const/16 v17, 0x0
-
-    const/4 v8, 0x0
-
-    const/16 v10, 0xa
-
-    const/4 v12, 0x1
-
-    move-object v5, v1
-
-    move-object/from16 v19, v0
-
-    invoke-direct/range {v5 .. v19}, Lp5/b;-><init>([IIIFILp5/d;ZILandroid/graphics/Typeface;IZZLF7/a;Lp5/c;)V
-
-    invoke-virtual {v2, v1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setSeekBarConfig(Lp5/b;)V
-
-    return-void
-.end method
-
 .method public final show()V
-    .locals 14
+    .locals 15
 
-    const/4 v0, -0x1
+    const/4 v0, 0x3
 
-    const/16 v1, 0xa
+    const/4 v1, -0x1
 
-    const/4 v2, 0x4
+    const/4 v2, 0x2
 
-    const/4 v3, 0x1
+    const/4 v3, 0x0
 
-    const/4 v4, 0x0
+    const/4 v4, 0x1
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
 
@@ -14578,7 +13903,7 @@
     return-void
 
     :cond_2
-    invoke-virtual {p0, v4}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Nf(Z)Z
+    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Nf(Z)Z
 
     move-result v5
 
@@ -14590,9 +13915,9 @@
 
     invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/m1;->le()V
+    invoke-static {}, LX3/m1;->pe()V
 
-    iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
+    iput-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
     return-void
 
@@ -14607,96 +13932,98 @@
 
     if-eq v5, v6, :cond_7
 
-    const/16 v1, 0xba
+    const/16 v6, 0xba
 
-    if-eq v5, v1, :cond_4
+    if-eq v5, v6, :cond_4
 
     packed-switch v5, :pswitch_data_0
 
     goto/16 :goto_1
 
     :pswitch_0
-    invoke-static {}, LV3/f1;->a()LV3/f1;
+    invoke-static {}, LX3/f1;->a()LX3/f1;
 
-    move-result-object v1
+    move-result-object v5
 
-    if-eqz v1, :cond_8
+    if-eqz v5, :cond_8
 
-    invoke-interface {v1, v4}, LV3/f1;->setMishotTopRightVisibility(Z)V
+    invoke-interface {v5, v3}, LX3/f1;->setMishotTopRightVisibility(Z)V
 
-    invoke-interface {v1, v3}, LV3/f1;->setMishotLeftTipsVisibility(Z)V
+    invoke-interface {v5, v4}, LX3/f1;->setMishotLeftTipsVisibility(Z)V
 
     goto/16 :goto_1
 
     :pswitch_1
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v5, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v1}, LG7/b;->D0()Z
+    invoke-virtual {v5}, LI7/c;->C0()Z
 
-    move-result v1
+    move-result v5
 
-    if-eqz v1, :cond_8
+    if-eqz v5, :cond_8
 
     invoke-static {}, Lcom/android/camera/data/data/s;->S()Z
 
-    move-result v1
+    move-result v5
 
-    if-eqz v1, :cond_8
+    if-eqz v5, :cond_8
 
-    sget-object v1, Lga/a$c;->g:Lga/a$c;
+    sget-object v5, Lia/a$c;->g:Lia/a$c;
 
-    invoke-virtual {v1}, Lga/a$c;->a()V
+    invoke-virtual {v5}, Lia/a$c;->a()V
 
     goto/16 :goto_1
 
     :pswitch_2
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
-    move-result v1
+    move-result v5
 
-    if-nez v1, :cond_8
+    if-nez v5, :cond_8
 
-    invoke-static {}, LS3/j;->impl()Ljava/util/Optional;
+    invoke-static {}, LU3/j;->impl()Ljava/util/Optional;
 
-    move-result-object v1
+    move-result-object v5
 
-    new-instance v5, Lcom/android/camera/fragment/top/e;
+    new-instance v6, Lcom/android/camera/features/mode/cinematic/i;
 
-    invoke-direct {v5, v2}, Lcom/android/camera/fragment/top/e;-><init>(I)V
+    const/4 v7, 0x7
 
-    invoke-virtual {v1, v5}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-direct {v6, v7}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
+
+    invoke-virtual {v5, v6}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     goto :goto_1
 
     :cond_4
-    sget-object v1, LS3/g$a;->a:LS3/g;
+    sget-object v5, LU3/g$a;->a:LU3/g;
 
-    const-class v2, Lwb/b;
+    const-class v6, Lyb/b;
 
-    invoke-virtual {v1, v2}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v5, v6}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
-    move-result-object v1
+    move-result-object v5
 
-    new-instance v2, LW5/d;
+    new-instance v6, Lcom/android/camera/features/mode/capture/d;
 
-    const/16 v5, 0xd
+    const/16 v7, 0x8
 
-    invoke-direct {v2, v5}, LW5/d;-><init>(I)V
+    invoke-direct {v6, v7}, Lcom/android/camera/features/mode/capture/d;-><init>(I)V
 
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-virtual {v5, v6}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     goto :goto_1
 
     :cond_5
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v5
 
-    new-instance v6, LA/K0;
+    new-instance v6, LC3/k;
 
     const/16 v7, 0xe
 
-    invoke-direct {v6, v7}, LA/K0;-><init>(I)V
+    invoke-direct {v6, v7}, LC3/k;-><init>(I)V
 
     invoke-virtual {v5, v6}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -14716,314 +14043,314 @@
 
     if-eqz v5, :cond_6
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v5
 
-    new-instance v6, Lcom/android/camera/fragment/J;
+    new-instance v6, LYa/h;
 
-    invoke-direct {v6, v2}, Lcom/android/camera/fragment/J;-><init>(I)V
+    const/16 v7, 0xd
+
+    invoke-direct {v6, v7}, LYa/h;-><init>(I)V
 
     invoke-virtual {v5, v6}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     goto :goto_0
 
     :cond_6
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
-    move-result-object v2
+    move-result-object v5
 
-    new-instance v5, LA/w;
+    new-instance v7, LC3/u0;
 
-    const/16 v7, 0xf
+    const/16 v8, 0x9
 
-    invoke-direct {v5, v7}, LA/w;-><init>(I)V
+    invoke-direct {v7, v8}, LC3/u0;-><init>(I)V
 
-    invoke-virtual {v2, v5}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+    invoke-virtual {v5, v7}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
-    move-result-object v2
+    move-result-object v5
 
-    invoke-virtual {v2, v6}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v6}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v5
 
-    check-cast v2, Ljava/lang/Boolean;
+    check-cast v5, Ljava/lang/Boolean;
 
-    invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual {v5}, Ljava/lang/Boolean;->booleanValue()Z
 
-    move-result v2
+    move-result v5
 
-    if-eqz v2, :cond_7
+    if-eqz v5, :cond_7
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
-    move-result-object v2
+    move-result-object v5
 
-    new-instance v5, Lcom/android/camera/features/mode/capture/i;
+    new-instance v6, Lcom/android/camera/fragment/q;
 
-    invoke-direct {v5, v1}, Lcom/android/camera/features/mode/capture/i;-><init>(I)V
+    const/4 v7, 0x6
 
-    invoke-virtual {v2, v5}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-direct {v6, v7}, Lcom/android/camera/fragment/q;-><init>(I)V
+
+    invoke-virtual {v5, v6}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_7
     :goto_0
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
-    move-result-object v2
+    move-result-object v5
 
-    new-instance v5, LW5/e;
+    new-instance v6, LR/d;
 
-    invoke-direct {v5, v1}, LW5/e;-><init>(I)V
+    const/16 v7, 0xa
 
-    invoke-virtual {v2, v5}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-direct {v6, v7}, LR/d;-><init>(I)V
+
+    invoke-virtual {v5, v6}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_8
     :goto_1
-    sget-object v1, LS3/g$a;->a:LS3/g;
+    sget-object v5, LU3/g$a;->a:LU3/g;
 
-    const-class v2, LV3/k1;
+    const-class v6, LX3/k1;
 
-    invoke-virtual {v1, v2}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {v5, v6}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
 
-    move-result-object v1
+    move-result-object v5
 
-    check-cast v1, LV3/k1;
+    check-cast v5, LX3/k1;
 
-    if-eqz v1, :cond_9
+    if-eqz v5, :cond_9
 
-    invoke-interface {v1}, LV3/k1;->M7()V
+    invoke-interface {v5}, LX3/k1;->L7()V
 
     :cond_9
-    invoke-static {}, LV3/h1;->a()LV3/h1;
+    invoke-static {}, LX3/h1;->a()LX3/h1;
 
-    move-result-object v1
+    move-result-object v5
 
-    if-eqz v1, :cond_a
+    if-eqz v5, :cond_a
 
-    invoke-interface {v1}, LV3/h1;->isMenuIndicatorExpanding()Z
+    invoke-interface {v5}, LX3/h1;->isMenuIndicatorExpanding()Z
 
-    move-result v2
+    move-result v6
 
-    if-nez v2, :cond_a
+    if-nez v6, :cond_a
 
-    invoke-interface {v1}, LV3/h1;->expandMenuIndicator()V
+    invoke-interface {v5}, LX3/h1;->expandMenuIndicator()V
 
     :cond_a
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    invoke-virtual {p0, v1, v3, v3}, Lcom/android/camera/fragment/top/FragmentTopMenu;->sf(IZZ)V
+    invoke-virtual {p0, v5, v4, v4}, Lcom/android/camera/fragment/top/FragmentTopMenu;->uf(IZZ)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v1, v4}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v5, v3}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
+    iget-object v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
 
-    invoke-virtual {v1, v4}, Lcom/android/camera/ui/BlurBackgroundView;->setVisibility(I)V
+    invoke-virtual {v5, v3}, Lcom/android/camera/ui/BlurBackgroundView;->setVisibility(I)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+    iget-object v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    invoke-virtual {v1, v4}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v5, v3}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-static {}, LV3/i1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/i1;->impl()Ljava/util/Optional;
 
-    move-result-object v1
+    move-result-object v5
 
-    new-instance v2, LA3/k;
+    new-instance v6, LC3/c;
 
-    const/4 v5, 0x7
+    invoke-direct {v6, v4, v2}, LC3/c;-><init>(ZI)V
 
-    invoke-direct {v2, v3, v5}, LA3/k;-><init>(ZI)V
+    invoke-virtual {v5, v6}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    iput-boolean v4, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
-    iput-boolean v3, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    move-result-object v5
 
-    move-result-object v1
+    const-string v6, "pref_expand_top_menu_extra"
 
-    const-string v2, "pref_expand_top_menu_extra"
+    invoke-virtual {v5, v6, v3}, Lga/a;->g(Ljava/lang/String;Z)Z
 
-    invoke-virtual {v1, v2, v4}, Lea/a;->g(Ljava/lang/String;Z)Z
+    move-result v5
 
-    move-result v1
-
-    if-eqz v1, :cond_13
+    if-eqz v5, :cond_13
 
     invoke-static {}, Lcom/android/camera/data/data/s;->c()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v5
 
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const/16 v5, 0xb0
+    const/16 v7, 0xb0
 
-    const/4 v6, 0x0
+    const/4 v8, 0x0
 
-    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+    invoke-virtual {v5}, Ljava/lang/String;->hashCode()I
 
-    move-result v7
+    move-result v9
 
-    sparse-switch v7, :sswitch_data_0
+    sparse-switch v9, :sswitch_data_0
 
     :goto_2
-    move v1, v0
+    move v2, v1
 
     goto :goto_3
 
     :sswitch_0
-    const-string v7, "attr_picture_ration"
+    const-string v2, "attr_picture_ration"
 
-    invoke-virtual {v1, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v1
+    move-result v2
 
-    if-nez v1, :cond_b
+    if-nez v2, :cond_b
 
     goto :goto_2
 
     :cond_b
-    const/4 v1, 0x3
+    move v2, v0
 
     goto :goto_3
 
     :sswitch_1
-    const-string v7, "attr_super_eis"
+    const-string v9, "attr_super_eis"
 
-    invoke-virtual {v1, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v1
+    move-result v5
 
-    if-nez v1, :cond_c
+    if-nez v5, :cond_e
+
+    goto :goto_2
+
+    :sswitch_2
+    const-string v2, "attr_auto_exposure"
+
+    invoke-virtual {v5, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_c
 
     goto :goto_2
 
     :cond_c
-    const/4 v1, 0x2
-
-    goto :goto_3
-
-    :sswitch_2
-    const-string v7, "attr_auto_exposure"
-
-    invoke-virtual {v1, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_d
-
-    goto :goto_2
-
-    :cond_d
-    move v1, v3
+    move v2, v4
 
     goto :goto_3
 
     :sswitch_3
-    const-string v7, "attr_format"
+    const-string v2, "attr_format"
 
-    invoke-virtual {v1, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v1
+    move-result v2
 
-    if-nez v1, :cond_e
+    if-nez v2, :cond_d
 
     goto :goto_2
 
+    :cond_d
+    move v2, v3
+
     :cond_e
-    move v1, v4
-
     :goto_3
-    packed-switch v1, :pswitch_data_1
+    packed-switch v2, :pswitch_data_1
 
-    move v12, v5
+    move v13, v7
 
-    move-object v10, v6
+    move-object v11, v8
 
     goto :goto_5
 
     :pswitch_3
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    move-result-object v1
+    move-result-object v2
 
-    const-class v7, Lb0/Y;
+    const-class v5, Ld0/W;
 
-    invoke-virtual {v1, v7}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v2, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v2
 
-    check-cast v1, Lcom/android/camera/data/data/c;
+    check-cast v2, Lcom/android/camera/data/data/c;
 
-    const/16 v7, 0xd2
+    const/16 v5, 0xd2
 
     :goto_4
-    move-object v10, v1
+    move-object v11, v2
 
-    move v12, v7
+    move v13, v5
 
     goto :goto_5
 
     :pswitch_4
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    move-result-object v1
+    move-result-object v2
 
-    const-class v7, Lf0/C;
+    const-class v5, Lh0/E;
 
-    invoke-virtual {v1, v7}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v2, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v2
 
-    check-cast v1, Lcom/android/camera/data/data/c;
+    check-cast v2, Lcom/android/camera/data/data/c;
 
-    const/16 v7, 0xa5
+    const/16 v5, 0xa5
 
     goto :goto_4
 
     :pswitch_5
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    move-result-object v1
+    move-result-object v2
 
-    const-class v7, Lb0/M;
+    const-class v5, Ld0/L;
 
-    invoke-virtual {v1, v7}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v2, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v2
 
-    check-cast v1, Lcom/android/camera/data/data/c;
+    check-cast v2, Lcom/android/camera/data/data/c;
 
-    const/16 v7, 0xd6
+    const/16 v5, 0xd6
 
     goto :goto_4
 
     :pswitch_6
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    move-result-object v1
+    move-result-object v2
 
-    const-class v7, Lb0/Z;
+    const-class v5, Ld0/X;
 
-    invoke-virtual {v1, v7}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v2, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v2
 
-    check-cast v1, Lcom/android/camera/data/data/c;
+    check-cast v2, Lcom/android/camera/data/data/c;
 
-    const/16 v7, 0xed
+    const/16 v5, 0xed
 
     goto :goto_4
 
     :goto_5
-    if-eqz v10, :cond_11
+    if-eqz v11, :cond_11
 
-    if-eq v12, v5, :cond_11
+    if-eq v13, v7, :cond_11
 
-    move v5, v0
+    move v5, v1
 
-    move v1, v4
+    move v2, v3
 
     :goto_6
     iget-object v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f:Ljava/util/List;
@@ -15032,96 +14359,100 @@
 
     move-result v7
 
-    if-ge v1, v7, :cond_10
+    if-ge v2, v7, :cond_10
 
     iget-object v7, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f:Ljava/util/List;
 
-    invoke-interface {v7, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v7, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v7
 
-    check-cast v7, Lr2/f;
+    check-cast v7, Lt2/e;
 
-    iget v7, v7, Lr2/f;->c:I
+    iget v7, v7, Lt2/e;->c:I
 
-    if-ne v7, v12, :cond_f
+    if-ne v7, v13, :cond_f
 
     iget-object v5, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->f:Ljava/util/List;
 
-    invoke-interface {v5, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v5, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v5
 
-    check-cast v5, Lr2/f;
+    check-cast v5, Lt2/e;
 
-    move-object v6, v5
+    move-object v8, v5
 
-    move v5, v1
+    move v5, v2
 
     :cond_f
-    add-int/2addr v1, v3
+    add-int/2addr v2, v4
 
     goto :goto_6
 
     :cond_10
-    move v13, v5
+    move v14, v5
 
     :goto_7
-    move-object v11, v6
+    move-object v12, v8
 
     goto :goto_8
 
     :cond_11
-    move v13, v0
+    move v14, v1
 
     goto :goto_7
 
     :goto_8
-    if-eqz v11, :cond_12
+    if-eqz v12, :cond_12
 
-    if-eq v13, v0, :cond_12
+    if-eq v14, v1, :cond_12
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v1, Lcom/android/camera/fragment/top/B;
+    new-instance v9, LEb/l;
 
-    move-object v8, v1
+    move-object v10, p0
 
-    move-object v9, p0
+    invoke-direct/range {v9 .. v14}, LEb/l;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/data/data/c;Lt2/e;II)V
 
-    invoke-direct/range {v8 .. v13}, Lcom/android/camera/fragment/top/B;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/data/data/c;Lr2/f;II)V
+    invoke-virtual {v1, v9}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    goto :goto_9
 
     :cond_12
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    move-object v10, p0
 
-    move-result-object v0
+    :goto_9
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    invoke-virtual {v0, v2, v4}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    move-result-object p0
+
+    invoke-virtual {p0, v6, v3}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
+
+    goto :goto_a
 
     :cond_13
-    invoke-static {}, LV3/o;->impl()Ljava/util/Optional;
+    move-object v10, p0
 
-    move-result-object v0
+    :goto_a
+    invoke-static {}, LX3/o;->impl()Ljava/util/Optional;
 
-    new-instance v1, LA/Q1;
+    move-result-object p0
 
-    const/16 v2, 0x18
+    new-instance v1, LR/d;
 
-    invoke-direct {v1, v2, v4}, LA/Q1;-><init>(IB)V
+    invoke-direct {v1, v0}, LR/d;-><init>(I)V
 
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-virtual {p0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+    iget-object p0, v10, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
     const-string v0, "config showTopMenu"
 
     invoke-static {p0, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0xa2
@@ -15147,183 +14478,704 @@
     .end packed-switch
 .end method
 
-.method public final td()I
-    .locals 0
+.method public final th()V
+    .locals 5
 
-    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
-
-    return p0
-.end method
-
-.method public final uf()V
-    .locals 2
-
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i0:Landroid/widget/LinearLayout;
-
-    if-eqz v0, :cond_0
-
-    const/16 v1, 0x8
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    :cond_0
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/a0;
-
-    if-eqz p0, :cond_1
-
-    iget-object p0, p0, Lcom/android/camera/fragment/top/a0;->b:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
-
-    if-eqz p0, :cond_1
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->e()V
-
-    :cond_1
-    return-void
-.end method
-
-.method public final ui()V
-    .locals 6
-
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const/4 v1, 0x0
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    const-string v3, "requestLocationPermission: "
-
-    invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->p0:Z
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v0
 
-    check-cast v0, Lcom/android/camera/Camera;
+    const-class v1, Lf0/d;
 
-    new-instance v2, LJj/m;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    const/4 v3, 0x2
+    move-result-object v0
 
-    invoke-direct {v2, p0, v3}, LJj/m;-><init>(Ljava/lang/Object;I)V
+    check-cast v0, Lf0/d;
 
-    sget-object p0, LN3/d;->b:Ljava/util/ArrayList;
+    iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {p0}, LN3/d;->f(Ljava/util/ArrayList;)Ljava/util/ArrayList;
+    invoke-virtual {v0, v1}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object v0
 
-    invoke-static {p0}, LN3/d;->e(Ljava/util/ArrayList;)Ljava/util/ArrayList;
+    const-string v1, "ON"
 
-    move-result-object p0
+    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    invoke-virtual {p0}, Ljava/util/ArrayList;->isEmpty()Z
+    move-result v0
 
-    move-result v3
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->K0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
-    if-nez v3, :cond_2
+    const/4 v2, 0x0
 
-    invoke-static {}, LN3/d;->k()Z
+    const v3, 0x7f060b11
 
-    move-result v3
+    if-eqz v0, :cond_0
 
-    if-eqz v3, :cond_1
-
-    move v3, v1
-
-    :goto_0
-    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
 
     move-result v4
-
-    if-ge v3, v4, :cond_1
-
-    invoke-virtual {p0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Ljava/lang/String;
-
-    invoke-static {v4}, LN3/d;->g(Ljava/lang/String;)I
-
-    move-result v4
-
-    const/4 v5, -0x1
-
-    if-ne v4, v5, :cond_0
-
-    const-string p0, "pref_camera_recordlocation_key"
-
-    invoke-virtual {v2, p0}, LJj/m;->E6(Ljava/lang/String;)V
-
-    goto :goto_1
-
-    :cond_0
-    add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
+    :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v3, v2}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+
+    move-result v4
+
+    :goto_0
+    invoke-virtual {v1, v4, v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
+
+    iget-object v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->L0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+
+    if-eqz v0, :cond_1
+
+    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
+
+    move-result p0
+
+    goto :goto_1
+
     :cond_1
-    new-array v1, v1, [Ljava/lang/Object;
-
-    const-string v2, "PermissionManager"
-
-    const-string v3, "requestCameraPermissions(), user check"
-
-    invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-static {}, LL3/n;->g()LL3/n;
-
-    move-result-object v1
-
-    sget-object v2, LL3/a;->d0:LL3/a;
-
-    sget-object v3, LL3/a;->f0:LL3/a;
-
-    sget-object v4, LL3/a;->e0:LL3/a;
-
-    filled-new-array {v2, v3, v4}, [LL3/a;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, LL3/n;->b([LL3/a;)V
-
-    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
-
-    move-result v1
-
-    new-array v1, v1, [Ljava/lang/String;
-
-    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object p0
 
-    check-cast p0, [Ljava/lang/String;
+    invoke-virtual {p0, v3, v2}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
 
-    const/16 v1, 0x65
+    move-result p0
 
-    invoke-virtual {v0, p0, v1}, Landroid/app/Activity;->requestPermissions([Ljava/lang/String;I)V
-
-    :cond_2
     :goto_1
+    invoke-virtual {v1, p0, v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
+
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final uf(IZZ)V
+    .locals 19
+
+    move-object/from16 v0, p0
+
+    move/from16 v1, p3
+
+    const/4 v2, 0x3
+
+    const/4 v3, 0x1
+
+    const/4 v5, 0x0
+
+    const/4 v7, 0x2
+
+    iget-object v6, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v6}, Landroid/view/View;->getVisibility()I
+
+    move-result v6
+
+    if-eqz v6, :cond_0
+
+    if-nez v1, :cond_0
+
+    iget-boolean v6, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
+
+    if-nez v6, :cond_0
+
+    iget-boolean v6, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+
+    if-nez v6, :cond_0
+
+    iget-boolean v6, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+
+    if-nez v6, :cond_0
+
+    iget-boolean v6, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A:Z
+
+    if-nez v6, :cond_0
+
+    return-void
+
+    :cond_0
+    new-instance v8, Lcom/android/camera/fragment/top/FragmentTopMenu$f;
+
+    invoke-direct {v8, v0, v1}, Lcom/android/camera/fragment/top/FragmentTopMenu$f;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Z)V
+
+    iget-object v6, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M:Landroid/widget/FrameLayout;
+
+    iget-object v9, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    new-array v10, v7, [Landroid/widget/FrameLayout;
+
+    aput-object v6, v10, v5
+
+    aput-object v9, v10, v3
+
+    invoke-static {v10}, Lmiuix/animation/Folme;->clean([Ljava/lang/Object;)V
+
+    const-string/jumbo v10, "toAlpha"
+
+    const-string v11, "fromAlpha"
+
+    const-string/jumbo v12, "toScale"
+
+    const v13, 0x7f071427
+
+    const-string v14, "fromScale"
+
+    move v15, v3
+
+    const-wide/16 v3, 0x0
+
+    move/from16 v16, v7
+
+    const-wide/high16 v6, 0x3ff0000000000000L    # 1.0
+
+    if-eqz v1, :cond_7
+
+    if-eqz p2, :cond_3
+
+    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    iget v8, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
+
+    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
+
+    move-result-object v17
+
+    move/from16 v18, v15
+
+    invoke-interface/range {v17 .. v17}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationNewTopMenu()Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenuInterface;
+
+    move-result-object v15
+
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v9
+
+    invoke-interface {v15, v9}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenuInterface;->getMenuBgRadius(Landroid/content/Context;)I
+
+    move-result v9
+
+    iget-object v15, v1, Lcom/android/camera/ui/ShapeBackGroundView;->p:Landroid/animation/ValueAnimator;
+
+    if-eqz v15, :cond_1
+
+    invoke-virtual {v15}, Landroid/animation/ValueAnimator;->cancel()V
+
+    :cond_1
+    iput v8, v1, Lcom/android/camera/ui/ShapeBackGroundView;->d:I
+
+    iput v9, v1, Lcom/android/camera/ui/ShapeBackGroundView;->b:I
+
+    iget-object v8, v1, Lcom/android/camera/ui/ShapeBackGroundView;->e:Landroid/graphics/Paint;
+
+    const/16 v9, 0xcc
+
+    invoke-virtual {v8, v9}, Landroid/graphics/Paint;->setAlpha(I)V
+
+    invoke-virtual {v1}, Landroid/view/View;->invalidate()V
+
+    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v1, v5}, Landroid/view/View;->setVisibility(I)V
+
+    new-instance v1, Lmiuix/animation/controller/AnimState;
+
+    invoke-direct {v1, v14}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
+
+    sget-object v8, Lmiuix/animation/property/ViewProperty;->TRANSLATION_Y:Lmiuix/animation/property/ViewProperty;
+
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v9
+
+    invoke-virtual {v9, v13}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v9
+
+    neg-int v9, v9
+
+    int-to-double v13, v9
+
+    invoke-virtual {v1, v8, v13, v14}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+
+    move-result-object v1
+
+    sget-object v9, Lmiuix/animation/property/ViewProperty;->SCALE_X:Lmiuix/animation/property/ViewProperty;
+
+    iget v13, v0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    const/16 v14, 0xe5
+
+    if-ne v13, v14, :cond_2
+
+    move-wide v13, v6
+
+    goto :goto_0
+
+    :cond_2
+    const-wide v13, 0x3fecccccc0000000L    # 0.8999999761581421
+
+    :goto_0
+    invoke-virtual {v1, v9, v13, v14}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+
+    move-result-object v1
+
+    invoke-static {v12, v8, v3, v4}, LM4/w;->j(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
+
+    move-result-object v8
+
+    invoke-virtual {v8, v9, v6, v7}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+
+    move-result-object v8
+
+    new-instance v9, Lmiuix/animation/controller/AnimState;
+
+    invoke-direct {v9, v11}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
+
+    sget-object v11, Lmiuix/animation/property/ViewProperty;->ALPHA:Lmiuix/animation/property/ViewProperty;
+
+    invoke-virtual {v9, v11, v3, v4}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+
+    move-result-object v3
+
+    invoke-static {v10, v11, v6, v7}, LM4/w;->j(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
+
+    move-result-object v4
+
+    iget-object v6, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M:Landroid/widget/FrameLayout;
+
+    iget-object v7, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    iget-object v0, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
+
+    new-array v2, v2, [Landroid/view/View;
+
+    aput-object v6, v2, v5
+
+    aput-object v7, v2, v18
+
+    aput-object v0, v2, v16
+
+    invoke-static {v2}, Lmiuix/animation/Folme;->useAt([Landroid/view/View;)Lmiuix/animation/IFolme;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lmiuix/animation/IFolme;->state()Lmiuix/animation/IStateStyle;
+
+    move-result-object v0
+
+    new-instance v2, Lmiuix/animation/base/AnimConfig;
+
+    invoke-direct {v2}, Lmiuix/animation/base/AnimConfig;-><init>()V
+
+    move/from16 v6, v16
+
+    new-array v6, v6, [F
+
+    fill-array-data v6, :array_0
+
+    const/4 v7, -0x2
+
+    invoke-virtual {v2, v7, v6}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v2
+
+    filled-new-array {v2}, [Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v2
+
+    invoke-interface {v0, v1, v8, v2}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
+
+    move-result-object v0
+
+    new-instance v1, Lmiuix/animation/base/AnimConfig;
+
+    invoke-direct {v1}, Lmiuix/animation/base/AnimConfig;-><init>()V
+
+    move/from16 v15, v18
+
+    new-array v2, v15, [F
+
+    const/high16 v6, 0x43960000    # 300.0f
+
+    aput v6, v2, v5
+
+    const/4 v5, 0x6
+
+    invoke-virtual {v1, v5, v2}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v1
+
+    filled-new-array {v1}, [Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v1
+
+    invoke-interface {v0, v3, v4, v1}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
+
+    return-void
+
+    :cond_3
+    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    invoke-virtual {v1}, Lcom/android/camera/ui/ShapeBackGroundView;->getTopVerticalOffset()I
+
+    move-result v3
+
+    invoke-static {}, Lu0/b;->Q()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_4
+
+    :goto_1
+    move v7, v5
+
+    goto :goto_2
+
+    :cond_4
+    const/16 v5, 0x12c
+
+    goto :goto_1
+
+    :goto_2
+    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    invoke-virtual {v0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Lg()Z
+
+    move-result v2
+
+    invoke-virtual {v1, v2}, Lcom/android/camera/ui/ShapeBackGroundView;->setIsNeedDividingLine(Z)V
+
+    iget-object v2, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationNewTopMenu()Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenuInterface;
+
+    move-result-object v1
+
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v4
+
+    invoke-interface {v1, v4}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenuInterface;->getMenuBgRadius(Landroid/content/Context;)I
+
+    move-result v1
+
+    iget v6, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
+
+    invoke-virtual {v2}, Lcom/android/camera/ui/ShapeBackGroundView;->a()V
+
+    iget v4, v2, Lcom/android/camera/ui/ShapeBackGroundView;->t:I
+
+    move/from16 v5, p1
+
+    if-ne v4, v5, :cond_5
+
+    invoke-virtual {v2}, Landroid/view/View;->invalidate()V
+
+    move v4, v5
+
+    goto :goto_3
+
+    :cond_5
+    iget v5, v2, Lcom/android/camera/ui/ShapeBackGroundView;->d:I
+
+    iput v1, v2, Lcom/android/camera/ui/ShapeBackGroundView;->b:I
+
+    const/4 v1, 0x2
+
+    new-array v4, v1, [F
+
+    fill-array-data v4, :array_1
+
+    invoke-static {v4}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    iput-object v1, v2, Lcom/android/camera/ui/ShapeBackGroundView;->p:Landroid/animation/ValueAnimator;
+
+    int-to-long v9, v7
+
+    invoke-virtual {v1, v9, v10}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    iget-object v1, v2, Lcom/android/camera/ui/ShapeBackGroundView;->p:Landroid/animation/ValueAnimator;
+
+    invoke-static {v1}, LC/P;->l(Landroid/animation/ValueAnimator;)V
+
+    iget-object v1, v2, Lcom/android/camera/ui/ShapeBackGroundView;->p:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v1, v8}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    iget-object v9, v2, Lcom/android/camera/ui/ShapeBackGroundView;->p:Landroid/animation/ValueAnimator;
+
+    new-instance v1, Lcom/android/camera/ui/j0;
+
+    move/from16 v4, p1
+
+    invoke-direct/range {v1 .. v6}, Lcom/android/camera/ui/j0;-><init>(Lcom/android/camera/ui/ShapeBackGroundView;IIII)V
+
+    invoke-virtual {v9, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    iget-object v1, v2, Lcom/android/camera/ui/ShapeBackGroundView;->p:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->start()V
+
+    :goto_3
+    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g0:Landroid/animation/ValueAnimator;
+
+    if-eqz v1, :cond_6
+
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->isRunning()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_6
+
+    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g0:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->cancel()V
+
+    const/4 v1, 0x0
+
+    iput-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g0:Landroid/animation/ValueAnimator;
+
+    :cond_6
+    const/4 v1, 0x2
+
+    new-array v1, v1, [F
+
+    fill-array-data v1, :array_2
+
+    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g0:Landroid/animation/ValueAnimator;
+
+    int-to-long v5, v7
+
+    invoke-virtual {v1, v5, v6}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g0:Landroid/animation/ValueAnimator;
+
+    invoke-static {v1}, LC/P;->l(Landroid/animation/ValueAnimator;)V
+
+    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g0:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v1, v8}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    iget-object v1, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
+
+    iget-object v2, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g0:Landroid/animation/ValueAnimator;
+
+    new-instance v5, Lcom/android/camera/fragment/top/v;
+
+    invoke-direct {v5, v0, v1, v3, v4}, Lcom/android/camera/fragment/top/v;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Landroid/widget/FrameLayout$LayoutParams;II)V
+
+    invoke-virtual {v2, v5}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    iget-object v0, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->g0:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
+
+    return-void
+
+    :cond_7
+    new-instance v1, Lmiuix/animation/controller/AnimState;
+
+    invoke-direct {v1, v14}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
+
+    sget-object v8, Lmiuix/animation/property/ViewProperty;->TRANSLATION_Y:Lmiuix/animation/property/ViewProperty;
+
+    invoke-virtual {v1, v8, v3, v4}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+
+    move-result-object v1
+
+    sget-object v9, Lmiuix/animation/property/ViewProperty;->SCALE_X:Lmiuix/animation/property/ViewProperty;
+
+    invoke-virtual {v1, v9, v6, v7}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+
+    move-result-object v1
+
+    new-instance v14, Lmiuix/animation/controller/AnimState;
+
+    invoke-direct {v14, v12}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
+
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v12
+
+    invoke-virtual {v12, v13}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v12
+
+    neg-int v12, v12
+
+    int-to-double v12, v12
+
+    invoke-virtual {v14, v8, v12, v13}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+
+    move-result-object v8
+
+    const-wide v12, 0x3feccccccccccccdL    # 0.9
+
+    invoke-virtual {v8, v9, v12, v13}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+
+    move-result-object v8
+
+    new-instance v9, Lmiuix/animation/controller/AnimState;
+
+    invoke-direct {v9, v11}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
+
+    sget-object v11, Lmiuix/animation/property/ViewProperty;->ALPHA:Lmiuix/animation/property/ViewProperty;
+
+    invoke-virtual {v9, v11, v6, v7}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+
+    move-result-object v6
+
+    invoke-static {v10, v11, v3, v4}, LM4/w;->j(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
+
+    move-result-object v3
+
+    iget-object v4, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->M:Landroid/widget/FrameLayout;
+
+    iget-object v7, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
+
+    iget-object v9, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
+
+    new-array v2, v2, [Landroid/view/View;
+
+    aput-object v4, v2, v5
+
+    const/4 v15, 0x1
+
+    aput-object v7, v2, v15
+
+    const/4 v4, 0x2
+
+    aput-object v9, v2, v4
+
+    invoke-static {v2}, Lmiuix/animation/Folme;->useAt([Landroid/view/View;)Lmiuix/animation/IFolme;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Lmiuix/animation/IFolme;->state()Lmiuix/animation/IStateStyle;
+
+    move-result-object v2
+
+    new-instance v7, Lmiuix/animation/base/AnimConfig;
+
+    invoke-direct {v7}, Lmiuix/animation/base/AnimConfig;-><init>()V
+
+    new-array v4, v4, [F
+
+    fill-array-data v4, :array_3
+
+    const/4 v9, -0x2
+
+    invoke-virtual {v7, v9, v4}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v4
+
+    filled-new-array {v4}, [Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v4
+
+    invoke-interface {v2, v1, v8, v4}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
+
+    move-result-object v1
+
+    new-instance v2, Lmiuix/animation/base/AnimConfig;
+
+    invoke-direct {v2}, Lmiuix/animation/base/AnimConfig;-><init>()V
+
+    const/4 v15, 0x1
+
+    new-array v4, v15, [F
+
+    const/high16 v7, 0x43480000    # 200.0f
+
+    aput v7, v4, v5
+
+    const/4 v7, 0x6
+
+    invoke-virtual {v2, v7, v4}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v2
+
+    new-instance v4, Lcom/android/camera/fragment/top/FragmentTopMenu$g;
+
+    invoke-direct {v4, v0}, Lcom/android/camera/fragment/top/FragmentTopMenu$g;-><init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
+
+    new-array v0, v15, [Lmiuix/animation/listener/TransitionListener;
+
+    aput-object v4, v0, v5
+
+    invoke-virtual {v2, v0}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v0
+
+    filled-new-array {v0}, [Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v0
+
+    invoke-interface {v1, v6, v3, v0}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
+
+    return-void
+
+    nop
+
+    :array_0
+    .array-data 4
+        0x3f666666    # 0.9f
+        0x3e99999a    # 0.3f
+    .end array-data
+
+    :array_1
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+
+    :array_2
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+
+    :array_3
+    .array-data 4
+        0x3f666666    # 0.9f
+        0x3e99999a    # 0.3f
+    .end array-data
+.end method
+
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
-    const-class v0, LV3/m1;
+    const-class v0, LX3/m1;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -15337,11 +15189,11 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->R0:Lcom/android/camera/fragment/top/MenuItemDecoration;
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Lcom/android/camera/fragment/top/MenuItemDecoration;
 
     if-eqz p1, :cond_0
 
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->W0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
 
     iput p2, p1, Lcom/android/camera/fragment/top/MenuItemDecoration;->a:I
 
@@ -15356,7 +15208,7 @@
 
     move-result p1
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
     iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -15374,7 +15226,7 @@
 
     move-result p1
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
     :cond_1
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
@@ -15387,7 +15239,7 @@
 
     move-result p1
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -15399,23 +15251,23 @@
 
     move-result p1
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
     const/4 p1, 0x0
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
+    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
 
     const/high16 p2, 0x3f800000    # 1.0f
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:F
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:F
 
-    invoke-static {}, Ls0/b;->O()Z
+    invoke-static {}, Lu0/b;->O()Z
 
     move-result v0
 
     if-nez v0, :cond_8
 
-    invoke-static {}, Ls0/b;->K()Z
+    invoke-static {}, Lu0/b;->K()Z
 
     move-result v0
 
@@ -15424,7 +15276,7 @@
     goto/16 :goto_0
 
     :cond_2
-    invoke-static {}, Ls0/b;->M()Z
+    invoke-static {}, Lu0/b;->M()Z
 
     move-result v0
 
@@ -15432,12 +15284,12 @@
 
     const p2, 0x3f570a3d    # 0.84f
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:F
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:F
 
     goto/16 :goto_1
 
     :cond_3
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
@@ -15445,20 +15297,20 @@
 
     const p2, 0x3f547ae1    # 0.83f
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:F
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:F
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
+    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
 
     goto/16 :goto_1
 
     :cond_4
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 
     if-eqz v0, :cond_5
 
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
 
     int-to-float p2, p2
 
@@ -15468,9 +15320,9 @@
 
     float-to-int p2, p2
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
 
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
     int-to-float p2, p2
 
@@ -15478,9 +15330,9 @@
 
     float-to-int p2, p2
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
-    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
+    iput p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -15492,12 +15344,12 @@
 
     move-result p2
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
     goto/16 :goto_1
 
     :cond_5
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result v0
 
@@ -15505,9 +15357,9 @@
 
     const p2, 0x3f666666    # 0.9f
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:F
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:F
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
 
     int-to-float v0, v0
 
@@ -15515,9 +15367,9 @@
 
     float-to-int v0, v0
 
-    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
+    iput v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
     int-to-float v0, v0
 
@@ -15525,7 +15377,7 @@
 
     float-to-int p2, v0
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -15537,12 +15389,12 @@
 
     move-result p2
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
 
     goto :goto_1
 
     :cond_6
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
     move-result v0
 
@@ -15552,9 +15404,9 @@
 
     if-eqz v0, :cond_7
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:F
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:F
 
-    invoke-static {v2}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v2}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -15586,20 +15438,20 @@
 
     move-result p2
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
 
     goto :goto_1
 
     :cond_7
-    invoke-static {}, Ls0/b;->V()Z
+    invoke-static {}, Lu0/b;->V()Z
 
     move-result v0
 
     if-eqz v0, :cond_9
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:F
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:F
 
-    invoke-static {v2}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v2}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -15621,7 +15473,7 @@
 
     move-result p2
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v1
 
@@ -15637,17 +15489,17 @@
     :goto_0
     const p2, 0x3f6147ae    # 0.88f
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->G0:F
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->F0:F
 
     :cond_9
     :goto_1
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->V0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->U0:I
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->E0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->D0:I
 
     mul-int/2addr p2, v0
 
-    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iput p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     iget-boolean p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->i:Z
 
@@ -15661,38 +15513,38 @@
 
     if-nez p2, :cond_a
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ni()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Oi()Z
 
     :cond_a
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Nf(Z)Z
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Qi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ri()V
 
     iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->j:Z
 
     if-eqz p1, :cond_b
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->ij()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->jj()V
 
     goto :goto_3
 
     :cond_b
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
 
     if-nez p1, :cond_10
 
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->m0:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->l0:Z
 
     if-eqz p1, :cond_c
 
     goto :goto_2
 
     :cond_c
-    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->n0:Z
 
     if-eqz p1, :cond_d
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->fj()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->gj()V
 
     goto :goto_3
 
@@ -15701,14 +15553,14 @@
 
     if-eqz p1, :cond_e
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->bj()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->cj()V
 
     goto :goto_3
 
     :cond_e
     iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Z:Lcom/android/camera/ui/ShapeBackGroundView;
 
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
@@ -15749,7 +15601,7 @@
 
     :cond_10
     :goto_2
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->jj()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->kj()V
 
     :cond_11
     :goto_3
@@ -15791,7 +15643,7 @@
 
     move-result v0
 
-    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     sub-int/2addr v0, v1
 
@@ -15811,9 +15663,9 @@
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setPivotX(F)V
 
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->C0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->B0:I
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     add-int/2addr p2, v0
 
@@ -15833,11 +15685,11 @@
 
     check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->A0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
@@ -15847,7 +15699,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
 
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     int-to-float p2, p2
 
@@ -15859,7 +15711,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y:Lcom/android/camera/ui/BlurBackgroundView;
 
-    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->z0:I
+    iget p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
 
     int-to-float p2, p2
 
@@ -15877,47 +15729,164 @@
     return-void
 .end method
 
-.method public final we()V
-    .locals 3
-    .annotation build Landroidx/annotation/MainThread;
-    .end annotation
+.method public final vi()V
+    .locals 6
 
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "supportTimerBurst"
-        type = 0x0
-    .end annotation
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->sh()V
+    const/4 v1, 0x0
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->e0:Lcom/android/camera/fragment/top/ExtraAdapter;
+    new-array v2, v1, [Ljava/lang/Object;
+
+    const-string v3, "requestLocationPermission: "
+
+    invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->o0:Z
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/android/camera/Camera;
+
+    new-instance v2, LM8/b;
+
+    invoke-direct {v2, p0}, LM8/b;-><init>(Ljava/lang/Object;)V
+
+    sget-object p0, LP3/d;->b:Ljava/util/ArrayList;
+
+    invoke-static {p0}, LP3/d;->f(Ljava/util/ArrayList;)Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    invoke-static {p0}, LP3/d;->e(Ljava/util/ArrayList;)Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v3
+
+    if-nez v3, :cond_2
+
+    invoke-static {}, LP3/d;->k()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    move v3, v1
+
+    :goto_0
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    move-result v4
+
+    if-ge v3, v4, :cond_1
+
+    invoke-virtual {p0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/String;
+
+    invoke-static {v4}, LP3/d;->g(Ljava/lang/String;)I
+
+    move-result v4
+
+    const/4 v5, -0x1
+
+    if-ne v4, v5, :cond_0
+
+    const-string p0, "pref_camera_recordlocation_key"
+
+    invoke-virtual {v2, p0}, LM8/b;->M6(Ljava/lang/String;)V
+
+    return-void
+
+    :cond_0
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const-string v2, "PermissionManager"
+
+    const-string v3, "requestCameraPermissions(), user check"
+
+    invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-static {}, LN3/m;->g()LN3/m;
+
+    move-result-object v1
+
+    sget-object v2, LN3/a;->c0:LN3/a;
+
+    sget-object v3, LN3/a;->e0:LN3/a;
+
+    sget-object v4, LN3/a;->d0:LN3/a;
+
+    filled-new-array {v2, v3, v4}, [LN3/a;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, LN3/m;->b([LN3/a;)V
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    move-result v1
+
+    new-array v1, v1, [Ljava/lang/String;
+
+    invoke-virtual {p0, v1}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, [Ljava/lang/String;
+
+    const/16 v1, 0x65
+
+    invoke-virtual {v0, p0, v1}, Landroid/app/Activity;->requestPermissions([Ljava/lang/String;I)V
+
+    :cond_2
+    return-void
+.end method
+
+.method public final wd()I
+    .locals 0
+
+    iget p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->T0:I
+
+    return p0
+.end method
+
+.method public final wf()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h0:Landroid/widget/LinearLayout;
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    const/16 v1, 0x8
 
-    move-result-object v0
-
-    const-class v1, Ld0/d;
-
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ld0/d;
-
-    iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    const-string v2, "OFF"
-
-    invoke-virtual {v0, v1, v2}, Ld0/d;->setComponentValue(ILjava/lang/String;)V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->nh()V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->e0:Lcom/android/camera/fragment/top/ExtraAdapter;
-
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
     :cond_0
+    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->h:Lcom/android/camera/fragment/top/W;
+
+    if-eqz p0, :cond_1
+
+    iget-object p0, p0, Lcom/android/camera/fragment/top/W;->b:Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->e()V
+
+    :cond_1
     return-void
 .end method

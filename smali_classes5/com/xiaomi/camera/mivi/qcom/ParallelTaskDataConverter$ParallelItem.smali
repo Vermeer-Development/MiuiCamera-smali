@@ -17,7 +17,7 @@
 # instance fields
 .field private data:[B
 
-.field private xmpMeta:Lh/d;
+.field private xmpMeta:Lj/d;
 
 .field private xmpMetadata:Ljava/lang/String;
 
@@ -49,10 +49,10 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic b(Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;)Lh/d;
+.method public static bridge synthetic b(Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;)Lj/d;
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;->xmpMeta:Lh/d;
+    iget-object p0, p0, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;->xmpMeta:Lj/d;
 
     return-object p0
 .end method
@@ -73,10 +73,10 @@
     return-void
 .end method
 
-.method public static bridge synthetic e(Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;Li/m;)V
+.method public static bridge synthetic e(Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;Lk/k;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;->xmpMeta:Lh/d;
+    iput-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;->xmpMeta:Lj/d;
 
     return-void
 .end method

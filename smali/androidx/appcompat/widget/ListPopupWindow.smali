@@ -785,13 +785,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -950,13 +949,12 @@
 
     invoke-direct {v0, p0}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public getHeight()I
@@ -1166,12 +1164,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1695,12 +1692,11 @@
 
     iput v1, p0, Landroidx/appcompat/widget/ListPopupWindow;->mDropDownWidth:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p1}, Landroidx/appcompat/widget/ListPopupWindow;->setWidth(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2042,7 +2038,7 @@
 
     if-nez v2, :cond_0
 
-    return-void
+    goto/16 :goto_b
 
     :cond_0
     iget v2, p0, Landroidx/appcompat/widget/ListPopupWindow;->mDropDownWidth:I
@@ -2184,7 +2180,7 @@
     :goto_7
     invoke-virtual/range {v7 .. v12}, Landroid/widget/PopupWindow;->update(Landroid/view/View;IIII)V
 
-    goto/16 :goto_b
+    return-void
 
     :cond_c
     iget v1, p0, Landroidx/appcompat/widget/ListPopupWindow;->mDropDownWidth:I

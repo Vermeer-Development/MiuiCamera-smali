@@ -68,12 +68,11 @@
 
     invoke-virtual {v0}, Landroid/net/wifi/WifiManager$WifiLock;->acquire()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {v0}, Landroid/net/wifi/WifiManager$WifiLock;->release()V
 
-    :goto_0
     return-void
 .end method
 

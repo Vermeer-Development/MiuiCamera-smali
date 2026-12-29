@@ -71,7 +71,9 @@
 
     if-eqz p0, :cond_4
 
-    or-int/lit8 v0, v0, 0x10
+    or-int/lit8 p0, v0, 0x10
+
+    return p0
 
     :cond_4
     return v0

@@ -417,17 +417,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public static bisectToLimit(DD)[D
-    .locals 20
+    .locals 19
 
     invoke-static/range {p0 .. p3}, Lcom/google/android/material/color/utilities/HctSolver;->bisectToSegment(DD)[[D
 
@@ -450,7 +449,7 @@
     :goto_0
     const/4 v7, 0x3
 
-    if-ge v6, v7, :cond_4
+    if-ge v6, v7, :cond_5
 
     aget-wide v7, v2, v6
 
@@ -458,7 +457,7 @@
 
     cmpl-double v11, v7, v9
 
-    if-eqz v11, :cond_3
+    if-eqz v11, :cond_4
 
     cmpg-double v9, v7, v9
 
@@ -504,93 +503,94 @@
     move-result v8
 
     :goto_1
-    move v15, v1
+    move v13, v1
 
-    move v13, v7
+    move-wide/from16 v17, v3
 
-    move v14, v8
+    move v3, v7
+
+    move v4, v8
+
+    move-wide/from16 v7, v17
 
     :goto_2
-    const/16 v7, 0x8
+    const/16 v9, 0x8
 
-    if-ge v15, v7, :cond_3
+    if-ge v13, v9, :cond_3
 
-    sub-int v7, v14, v13
+    sub-int v9, v4, v3
 
-    invoke-static {v7}, Ljava/lang/Math;->abs(I)I
+    invoke-static {v9}, Ljava/lang/Math;->abs(I)I
 
-    move-result v7
+    move-result v9
 
-    if-gt v7, v5, :cond_1
+    if-gt v9, v5, :cond_1
 
     goto :goto_4
 
     :cond_1
-    add-int v7, v13, v14
+    add-int v9, v3, v4
 
-    int-to-double v7, v7
+    int-to-double v9, v9
 
-    const-wide/high16 v9, 0x4000000000000000L    # 2.0
+    const-wide/high16 v11, 0x4000000000000000L    # 2.0
 
-    div-double/2addr v7, v9
+    div-double/2addr v9, v11
 
-    invoke-static {v7, v8}, Ljava/lang/Math;->floor(D)D
+    invoke-static {v9, v10}, Ljava/lang/Math;->floor(D)D
 
-    move-result-wide v7
+    move-result-wide v9
 
-    double-to-int v11, v7
+    double-to-int v14, v9
 
-    sget-object v7, Lcom/google/android/material/color/utilities/HctSolver;->CRITICAL_PLANES:[D
+    sget-object v9, Lcom/google/android/material/color/utilities/HctSolver;->CRITICAL_PLANES:[D
 
-    aget-wide v7, v7, v11
+    aget-wide v9, v9, v14
 
-    invoke-static {v2, v7, v8, v0, v6}, Lcom/google/android/material/color/utilities/HctSolver;->setCoordinate([DD[DI)[D
+    invoke-static {v2, v9, v10, v0, v6}, Lcom/google/android/material/color/utilities/HctSolver;->setCoordinate([DD[DI)[D
 
-    move-result-object v16
+    move-result-object v15
 
-    invoke-static/range {v16 .. v16}, Lcom/google/android/material/color/utilities/HctSolver;->hueOf([D)D
+    invoke-static {v15}, Lcom/google/android/material/color/utilities/HctSolver;->hueOf([D)D
 
-    move-result-wide v17
-
-    move-wide v7, v3
+    move-result-wide v11
 
     move-wide/from16 v9, p2
 
-    move/from16 v19, v11
-
-    move-wide/from16 v11, v17
-
     invoke-static/range {v7 .. v12}, Lcom/google/android/material/color/utilities/HctSolver;->areInCyclicOrder(DDD)Z
 
-    move-result v7
+    move-result v16
 
-    if-eqz v7, :cond_2
+    if-eqz v16, :cond_2
 
-    move-object/from16 v0, v16
+    move v4, v14
 
-    move/from16 v14, v19
+    move-object v0, v15
 
     goto :goto_3
 
     :cond_2
-    move-object/from16 v2, v16
+    move-wide v7, v11
 
-    move-wide/from16 v3, v17
+    move v3, v14
 
-    move/from16 v13, v19
+    move-object v2, v15
 
     :goto_3
-    add-int/lit8 v15, v15, 0x1
+    add-int/lit8 v13, v13, 0x1
 
     goto :goto_2
 
     :cond_3
     :goto_4
+    move-wide v3, v7
+
+    :cond_4
     add-int/lit8 v6, v6, 0x1
 
     goto :goto_0
 
-    :cond_4
+    :cond_5
     invoke-static {v2, v0}, Lcom/google/android/material/color/utilities/HctSolver;->midpoint([D[D)[D
 
     move-result-object v0
@@ -599,7 +599,7 @@
 .end method
 
 .method public static bisectToSegment(DD)[[D
-    .locals 22
+    .locals 19
 
     const/4 v0, 0x3
 
@@ -627,95 +627,106 @@
 
     move v7, v6
 
-    move-wide v15, v2
+    move-wide v9, v2
 
-    move-wide/from16 v17, v15
+    move-wide v13, v9
 
     move v8, v4
 
     :goto_0
-    const/16 v9, 0xc
+    const/16 v11, 0xc
 
-    if-ge v6, v9, :cond_5
+    if-ge v6, v11, :cond_5
 
-    move-wide/from16 v13, p0
+    move-wide/from16 v11, p0
 
-    invoke-static {v13, v14, v6}, Lcom/google/android/material/color/utilities/HctSolver;->nthVertex(DI)[D
+    invoke-static {v11, v12, v6}, Lcom/google/android/material/color/utilities/HctSolver;->nthVertex(DI)[D
 
-    move-result-object v19
+    move-result-object v15
 
-    aget-wide v9, v19, v1
+    aget-wide v16, v15, v1
 
-    cmpg-double v9, v9, v2
+    cmpg-double v16, v16, v2
 
-    if-gez v9, :cond_0
+    if-gez v16, :cond_0
 
-    goto :goto_1
+    move-wide/from16 v17, v13
+
+    goto :goto_2
 
     :cond_0
-    invoke-static/range {v19 .. v19}, Lcom/google/android/material/color/utilities/HctSolver;->hueOf([D)D
+    invoke-static {v15}, Lcom/google/android/material/color/utilities/HctSolver;->hueOf([D)D
 
-    move-result-wide v20
+    move-result-wide v11
 
     if-nez v7, :cond_1
 
     move v7, v4
 
-    move-object/from16 v0, v19
+    move-wide v9, v11
+
+    move-wide v13, v9
+
+    move-object v0, v15
 
     move-object v5, v0
 
-    move-wide/from16 v15, v20
-
-    move-wide/from16 v17, v15
-
-    goto :goto_1
+    goto :goto_4
 
     :cond_1
-    if-nez v8, :cond_2
-
-    move-wide v9, v15
-
-    move-wide/from16 v11, v20
-
-    move-wide/from16 v13, v17
+    if-nez v8, :cond_3
 
     invoke-static/range {v9 .. v14}, Lcom/google/android/material/color/utilities/HctSolver;->areInCyclicOrder(DDD)Z
 
-    move-result v9
+    move-result v16
 
-    if-eqz v9, :cond_4
+    move-wide/from16 v17, v13
 
-    :cond_2
-    move-wide v9, v15
+    move-wide v13, v11
 
+    if-eqz v16, :cond_2
+
+    :goto_1
     move-wide/from16 v11, p2
 
-    move-wide/from16 v13, v20
+    goto :goto_3
 
+    :cond_2
+    :goto_2
+    move-wide/from16 v13, v17
+
+    goto :goto_4
+
+    :cond_3
+    move-wide/from16 v17, v13
+
+    move-wide v13, v11
+
+    goto :goto_1
+
+    :goto_3
     invoke-static/range {v9 .. v14}, Lcom/google/android/material/color/utilities/HctSolver;->areInCyclicOrder(DDD)Z
 
     move-result v8
 
-    if-eqz v8, :cond_3
+    if-eqz v8, :cond_4
 
     move v8, v1
 
-    move-object/from16 v5, v19
+    move-object v5, v15
 
-    move-wide/from16 v17, v20
-
-    goto :goto_1
-
-    :cond_3
-    move v8, v1
-
-    move-object/from16 v0, v19
-
-    move-wide/from16 v15, v20
+    goto :goto_4
 
     :cond_4
-    :goto_1
+    move v8, v1
+
+    move-wide v9, v13
+
+    move-object v0, v15
+
+    goto :goto_2
+
+    :goto_4
     add-int/lit8 v6, v6, 0x1
 
     goto :goto_0
@@ -795,390 +806,395 @@
 .end method
 
 .method public static findResultByJ(DDD)I
-    .locals 38
-
-    const/4 v0, 0x2
-
-    const/4 v1, 0x1
+    .locals 36
 
     invoke-static/range {p4 .. p5}, Ljava/lang/Math;->sqrt(D)D
 
     move-result-wide v2
 
-    const-wide/high16 v12, 0x4026000000000000L    # 11.0
+    const-wide/high16 v6, 0x4026000000000000L    # 11.0
 
-    mul-double/2addr v2, v12
+    mul-double/2addr v2, v6
 
-    sget-object v14, Lcom/google/android/material/color/utilities/ViewingConditions;->DEFAULT:Lcom/google/android/material/color/utilities/ViewingConditions;
+    sget-object v12, Lcom/google/android/material/color/utilities/ViewingConditions;->DEFAULT:Lcom/google/android/material/color/utilities/ViewingConditions;
 
-    invoke-virtual {v14}, Lcom/google/android/material/color/utilities/ViewingConditions;->getN()D
-
-    move-result-wide v4
-
-    const-wide v6, 0x3fd28f5c28f5c28fL    # 0.29
-
-    invoke-static {v6, v7, v4, v5}, Ljava/lang/Math;->pow(DD)D
+    invoke-virtual {v12}, Lcom/google/android/material/color/utilities/ViewingConditions;->getN()D
 
     move-result-wide v4
 
-    const-wide v6, 0x3ffa3d70a3d70a3dL    # 1.64
+    const-wide v8, 0x3fd28f5c28f5c28fL    # 0.29
 
-    sub-double/2addr v6, v4
+    invoke-static {v8, v9, v4, v5}, Ljava/lang/Math;->pow(DD)D
+
+    move-result-wide v4
+
+    const-wide v8, 0x3ffa3d70a3d70a3dL    # 1.64
+
+    sub-double/2addr v8, v4
 
     const-wide v4, 0x3fe75c28f5c28f5cL    # 0.73
 
-    invoke-static {v6, v7, v4, v5}, Ljava/lang/Math;->pow(DD)D
+    invoke-static {v8, v9, v4, v5}, Ljava/lang/Math;->pow(DD)D
 
     move-result-wide v4
 
-    const-wide/high16 v15, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
 
-    div-double v17, v15, v4
+    div-double v15, v13, v4
 
-    const-wide/high16 v19, 0x4000000000000000L    # 2.0
+    const-wide/high16 v17, 0x4000000000000000L    # 2.0
 
-    add-double v4, p0, v19
+    add-double v4, p0, v17
 
     invoke-static {v4, v5}, Ljava/lang/Math;->cos(D)D
 
     move-result-wide v4
 
-    const-wide v6, 0x400e666666666666L    # 3.8
+    const-wide v8, 0x400e666666666666L    # 3.8
 
-    add-double/2addr v4, v6
+    add-double/2addr v4, v8
 
-    const-wide/high16 v6, 0x3fd0000000000000L    # 0.25
+    const-wide/high16 v8, 0x3fd0000000000000L    # 0.25
 
-    mul-double/2addr v4, v6
+    mul-double/2addr v4, v8
 
-    const-wide v6, 0x40ae0c4ec4ec4ec5L    # 3846.153846153846
+    const-wide v8, 0x40ae0c4ec4ec4ec5L    # 3846.153846153846
 
-    mul-double/2addr v4, v6
+    mul-double/2addr v4, v8
 
-    invoke-virtual {v14}, Lcom/google/android/material/color/utilities/ViewingConditions;->getNc()D
-
-    move-result-wide v6
-
-    mul-double/2addr v6, v4
-
-    invoke-virtual {v14}, Lcom/google/android/material/color/utilities/ViewingConditions;->getNcb()D
-
-    move-result-wide v4
-
-    mul-double v21, v4, v6
-
-    invoke-static/range {p0 .. p1}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v23
-
-    invoke-static/range {p0 .. p1}, Ljava/lang/Math;->cos(D)D
-
-    move-result-wide v25
-
-    const/16 v27, 0x0
-
-    move/from16 v10, v27
-
-    :goto_0
-    const/4 v4, 0x5
-
-    if-ge v10, v4, :cond_7
-
-    const-wide/high16 v4, 0x4059000000000000L    # 100.0
-
-    div-double v4, v2, v4
-
-    const-wide/16 v28, 0x0
-
-    cmpl-double v6, p2, v28
-
-    if-eqz v6, :cond_1
-
-    cmpl-double v6, v2, v28
-
-    if-nez v6, :cond_0
-
-    goto :goto_1
-
-    :cond_0
-    invoke-static {v4, v5}, Ljava/lang/Math;->sqrt(D)D
-
-    move-result-wide v6
-
-    div-double v6, p2, v6
-
-    goto :goto_2
-
-    :cond_1
-    :goto_1
-    move-wide/from16 v6, v28
-
-    :goto_2
-    mul-double v6, v6, v17
-
-    const-wide v8, 0x3ff1c71c71c71c72L    # 1.1111111111111112
-
-    invoke-static {v6, v7, v8, v9}, Ljava/lang/Math;->pow(DD)D
-
-    move-result-wide v30
-
-    invoke-virtual {v14}, Lcom/google/android/material/color/utilities/ViewingConditions;->getAw()D
-
-    move-result-wide v6
-
-    invoke-virtual {v14}, Lcom/google/android/material/color/utilities/ViewingConditions;->getC()D
+    invoke-virtual {v12}, Lcom/google/android/material/color/utilities/ViewingConditions;->getNc()D
 
     move-result-wide v8
 
-    div-double v8, v15, v8
+    mul-double/2addr v8, v4
 
-    invoke-virtual {v14}, Lcom/google/android/material/color/utilities/ViewingConditions;->getZ()D
+    invoke-virtual {v12}, Lcom/google/android/material/color/utilities/ViewingConditions;->getNcb()D
+
+    move-result-wide v4
+
+    mul-double v19, v4, v8
+
+    invoke-static/range {p0 .. p1}, Ljava/lang/Math;->sin(D)D
+
+    move-result-wide v21
+
+    invoke-static/range {p0 .. p1}, Ljava/lang/Math;->cos(D)D
+
+    move-result-wide v8
+
+    const/16 v23, 0x0
+
+    move/from16 v4, v23
+
+    :goto_0
+    const/4 v5, 0x5
+
+    if-ge v4, v5, :cond_7
+
+    const-wide/high16 v10, 0x4059000000000000L    # 100.0
+
+    div-double v10, v2, v10
+
+    const-wide/16 v24, 0x0
+
+    cmpl-double v5, p2, v24
+
+    if-eqz v5, :cond_1
+
+    cmpl-double v5, v2, v24
+
+    if-nez v5, :cond_0
+
+    goto :goto_2
+
+    :cond_0
+    invoke-static {v10, v11}, Ljava/lang/Math;->sqrt(D)D
+
+    move-result-wide v26
+
+    div-double v26, p2, v26
+
+    :goto_1
+    const/16 v28, 0x2
+
+    const/16 v29, 0x1
+
+    goto :goto_3
+
+    :cond_1
+    :goto_2
+    move-wide/from16 v26, v24
+
+    goto :goto_1
+
+    :goto_3
+    mul-double v0, v26, v15
+
+    const-wide v6, 0x3ff1c71c71c71c72L    # 1.1111111111111112
+
+    invoke-static {v0, v1, v6, v7}, Ljava/lang/Math;->pow(DD)D
+
+    move-result-wide v0
+
+    invoke-virtual {v12}, Lcom/google/android/material/color/utilities/ViewingConditions;->getAw()D
+
+    move-result-wide v5
+
+    invoke-virtual {v12}, Lcom/google/android/material/color/utilities/ViewingConditions;->getC()D
+
+    move-result-wide v30
+
+    div-double v30, v13, v30
+
+    invoke-virtual {v12}, Lcom/google/android/material/color/utilities/ViewingConditions;->getZ()D
 
     move-result-wide v32
 
-    div-double v8, v8, v32
+    div-double v13, v30, v32
 
-    invoke-static {v4, v5, v8, v9}, Ljava/lang/Math;->pow(DD)D
+    invoke-static {v10, v11, v13, v14}, Ljava/lang/Math;->pow(DD)D
 
-    move-result-wide v4
+    move-result-wide v10
 
-    mul-double/2addr v4, v6
+    mul-double/2addr v10, v5
 
-    invoke-virtual {v14}, Lcom/google/android/material/color/utilities/ViewingConditions;->getNbb()D
+    invoke-virtual {v12}, Lcom/google/android/material/color/utilities/ViewingConditions;->getNbb()D
 
-    move-result-wide v6
+    move-result-wide v5
 
-    div-double v32, v4, v6
+    div-double v13, v10, v5
 
-    const-wide v4, 0x3fd3851eb851eb85L    # 0.305
+    const-wide v5, 0x3fd3851eb851eb85L    # 0.305
 
-    add-double v4, v32, v4
+    add-double/2addr v5, v13
 
-    const-wide/high16 v6, 0x4037000000000000L    # 23.0
+    const-wide/high16 v10, 0x4037000000000000L    # 23.0
 
-    mul-double/2addr v4, v6
+    mul-double/2addr v5, v10
 
-    mul-double v34, v4, v30
+    mul-double v30, v5, v0
 
-    mul-double v36, v21, v6
+    mul-double v10, v10, v19
 
-    move-wide/from16 v4, v30
+    move-wide v6, v0
 
-    move-wide v6, v12
+    move v0, v4
 
-    move-wide/from16 v8, v25
+    move-wide v4, v6
 
-    move v12, v10
+    const-wide/high16 v6, 0x4026000000000000L    # 11.0
 
-    move-wide/from16 v10, v36
+    invoke-static/range {v4 .. v11}, LM4/w;->b(DDDD)D
 
-    invoke-static/range {v4 .. v11}, LA/O;->b(DDDD)D
+    move-result-wide v10
 
-    move-result-wide v4
+    move-wide/from16 v26, v6
 
     const-wide/high16 v6, 0x405b000000000000L    # 108.0
 
-    mul-double v30, v30, v6
+    mul-double/2addr v4, v6
 
-    mul-double v30, v30, v23
+    mul-double v4, v4, v21
 
-    add-double v30, v30, v4
+    add-double/2addr v4, v10
 
-    div-double v34, v34, v30
+    div-double v30, v30, v4
 
-    mul-double v4, v34, v25
+    mul-double v4, v30, v8
 
-    mul-double v34, v34, v23
+    mul-double v30, v30, v21
 
     const-wide v6, 0x407cc00000000000L    # 460.0
 
-    mul-double v32, v32, v6
+    mul-double/2addr v13, v6
 
     const-wide v6, 0x407c300000000000L    # 451.0
 
     mul-double/2addr v6, v4
 
-    add-double v6, v6, v32
+    add-double/2addr v6, v13
 
-    const-wide/high16 v8, 0x4072000000000000L    # 288.0
+    const-wide/high16 v10, 0x4072000000000000L    # 288.0
 
-    mul-double v8, v8, v34
+    mul-double v10, v10, v30
 
-    add-double/2addr v8, v6
+    add-double/2addr v10, v6
 
     const-wide v6, 0x4095ec0000000000L    # 1403.0
 
-    div-double/2addr v8, v6
-
-    const-wide v10, 0x408bd80000000000L    # 891.0
-
-    mul-double/2addr v10, v4
-
-    sub-double v10, v32, v10
-
-    const-wide v30, 0x4070500000000000L    # 261.0
-
-    mul-double v30, v30, v34
-
-    sub-double v10, v10, v30
-
     div-double/2addr v10, v6
 
-    const-wide v30, 0x406b800000000000L    # 220.0
+    const-wide v32, 0x408bd80000000000L    # 891.0
 
-    mul-double v4, v4, v30
+    mul-double v32, v32, v4
 
-    sub-double v32, v32, v4
+    sub-double v32, v13, v32
 
-    const-wide v4, 0x40b89c0000000000L    # 6300.0
+    const-wide v34, 0x4070500000000000L    # 261.0
 
-    mul-double v34, v34, v4
+    mul-double v34, v34, v30
 
     sub-double v32, v32, v34
 
     div-double v32, v32, v6
 
-    invoke-static {v8, v9}, Lcom/google/android/material/color/utilities/HctSolver;->inverseChromaticAdaptation(D)D
+    const-wide v34, 0x406b800000000000L    # 220.0
 
-    move-result-wide v4
+    mul-double v4, v4, v34
+
+    sub-double/2addr v13, v4
+
+    const-wide v4, 0x40b89c0000000000L    # 6300.0
+
+    mul-double v30, v30, v4
+
+    sub-double v13, v13, v30
+
+    div-double/2addr v13, v6
 
     invoke-static {v10, v11}, Lcom/google/android/material/color/utilities/HctSolver;->inverseChromaticAdaptation(D)D
 
-    move-result-wide v6
+    move-result-wide v4
 
     invoke-static/range {v32 .. v33}, Lcom/google/android/material/color/utilities/HctSolver;->inverseChromaticAdaptation(D)D
 
-    move-result-wide v8
+    move-result-wide v6
 
-    const/4 v10, 0x3
+    invoke-static {v13, v14}, Lcom/google/android/material/color/utilities/HctSolver;->inverseChromaticAdaptation(D)D
 
-    new-array v10, v10, [D
+    move-result-wide v10
 
-    aput-wide v4, v10, v27
+    const/4 v1, 0x3
 
-    aput-wide v6, v10, v1
+    new-array v1, v1, [D
 
-    aput-wide v8, v10, v0
+    aput-wide v4, v1, v23
+
+    aput-wide v6, v1, v29
+
+    aput-wide v10, v1, v28
 
     sget-object v4, Lcom/google/android/material/color/utilities/HctSolver;->LINRGB_FROM_SCALED_DISCOUNT:[[D
 
-    invoke-static {v10, v4}, Lcom/google/android/material/color/utilities/MathUtils;->matrixMultiply([D[[D)[D
+    invoke-static {v1, v4}, Lcom/google/android/material/color/utilities/MathUtils;->matrixMultiply([D[[D)[D
 
-    move-result-object v4
+    move-result-object v1
 
-    aget-wide v5, v4, v27
+    aget-wide v4, v1, v23
 
-    cmpg-double v7, v5, v28
+    cmpg-double v6, v4, v24
 
-    if-ltz v7, :cond_7
+    if-ltz v6, :cond_7
 
-    aget-wide v7, v4, v1
+    aget-wide v6, v1, v29
 
-    cmpg-double v9, v7, v28
+    cmpg-double v10, v6, v24
 
-    if-ltz v9, :cond_7
+    if-ltz v10, :cond_7
 
-    aget-wide v9, v4, v0
+    aget-wide v10, v1, v28
 
-    cmpg-double v11, v9, v28
+    cmpg-double v13, v10, v24
 
-    if-gez v11, :cond_2
+    if-gez v13, :cond_2
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_2
-    sget-object v11, Lcom/google/android/material/color/utilities/HctSolver;->Y_FROM_LINRGB:[D
+    sget-object v13, Lcom/google/android/material/color/utilities/HctSolver;->Y_FROM_LINRGB:[D
 
-    aget-wide v30, v11, v27
+    aget-wide v30, v13, v23
 
-    aget-wide v32, v11, v1
+    aget-wide v32, v13, v29
 
-    aget-wide v34, v11, v0
+    aget-wide v13, v13, v28
 
-    mul-double v30, v30, v5
+    mul-double v30, v30, v4
 
-    mul-double v32, v32, v7
+    mul-double v32, v32, v6
 
     add-double v32, v32, v30
 
-    mul-double v34, v34, v9
+    mul-double/2addr v13, v10
 
-    add-double v34, v34, v32
+    add-double v13, v13, v32
 
-    cmpg-double v5, v34, v28
+    cmpg-double v4, v13, v24
 
-    if-gtz v5, :cond_3
+    if-gtz v4, :cond_3
 
-    return v27
+    return v23
 
     :cond_3
-    const/4 v5, 0x4
+    const/4 v4, 0x4
 
-    if-eq v12, v5, :cond_5
+    if-eq v0, v4, :cond_5
 
-    sub-double v5, v34, p4
+    sub-double v4, v13, p4
 
-    invoke-static {v5, v6}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v4, v5}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v7
+    move-result-wide v6
 
-    const-wide v9, 0x3f60624dd2f1a9fcL    # 0.002
+    const-wide v10, 0x3f60624dd2f1a9fcL    # 0.002
 
-    cmpg-double v7, v7, v9
+    cmpg-double v6, v6, v10
 
-    if-gez v7, :cond_4
+    if-gez v6, :cond_4
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_4
-    mul-double/2addr v5, v2
+    mul-double/2addr v4, v2
 
-    mul-double v34, v34, v19
+    mul-double v13, v13, v17
 
-    div-double v5, v5, v34
+    div-double/2addr v4, v13
 
-    sub-double/2addr v2, v5
+    sub-double/2addr v2, v4
 
-    add-int/lit8 v10, v12, 0x1
+    add-int/lit8 v4, v0, 0x1
 
-    const-wide/high16 v12, 0x4026000000000000L    # 11.0
+    move-wide/from16 v6, v26
+
+    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
 
     goto/16 :goto_0
 
     :cond_5
-    :goto_3
-    aget-wide v2, v4, v27
+    :goto_4
+    aget-wide v2, v1, v23
 
-    const-wide v5, 0x405900a3d70a3d71L    # 100.01
+    const-wide v4, 0x405900a3d70a3d71L    # 100.01
 
-    cmpl-double v2, v2, v5
+    cmpl-double v0, v2, v4
 
-    if-gtz v2, :cond_7
+    if-gtz v0, :cond_7
 
-    aget-wide v1, v4, v1
+    aget-wide v2, v1, v29
 
-    cmpl-double v1, v1, v5
+    cmpl-double v0, v2, v4
 
-    if-gtz v1, :cond_7
+    if-gtz v0, :cond_7
 
-    aget-wide v0, v4, v0
+    aget-wide v2, v1, v28
 
-    cmpl-double v0, v0, v5
+    cmpl-double v0, v2, v4
 
     if-lez v0, :cond_6
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_6
-    invoke-static {v4}, Lcom/google/android/material/color/utilities/ColorUtils;->argbFromLinrgb([D)I
+    invoke-static {v1}, Lcom/google/android/material/color/utilities/ColorUtils;->argbFromLinrgb([D)I
 
     move-result v0
 
     return v0
 
     :cond_7
-    :goto_4
-    return v27
+    :goto_5
+    return v23
 .end method
 
 .method public static hueOf([D)D
@@ -1316,12 +1332,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1330,57 +1345,55 @@
 
     const/4 v0, 0x0
 
-    aget-wide v7, p0, v0
+    aget-wide v3, p0, v0
 
     aget-wide v1, p3, v0
 
-    move-wide v3, v7
+    move-wide v7, v3
 
     move-wide/from16 v5, p1
 
-    invoke-static/range {v1 .. v8}, LA/N;->a(DDDD)D
+    invoke-static/range {v1 .. v8}, LAc/u;->a(DDDD)D
 
     move-result-wide v1
 
-    const/4 v3, 0x1
+    const/4 v11, 0x1
 
-    aget-wide v10, p0, v3
+    aget-wide v5, p0, v11
 
-    aget-wide v4, p3, v3
+    aget-wide v3, p3, v11
 
-    move-wide v6, v10
+    move-wide v9, v5
 
-    move-wide/from16 v8, p1
+    move-wide/from16 v7, p1
 
-    invoke-static/range {v4 .. v11}, LA/N;->a(DDDD)D
+    invoke-static/range {v3 .. v10}, LAc/u;->a(DDDD)D
 
-    move-result-wide v4
+    move-result-wide v12
 
-    const/4 v6, 0x2
+    const/4 v14, 0x2
 
-    aget-wide v13, p0, v6
+    aget-wide v5, p0, v14
 
-    aget-wide v7, p3, v6
+    aget-wide v3, p3, v14
 
-    move-wide v9, v13
+    move-wide v9, v5
 
-    move-wide/from16 v11, p1
+    invoke-static/range {v3 .. v10}, LAc/u;->a(DDDD)D
 
-    invoke-static/range {v7 .. v14}, LA/N;->a(DDDD)D
+    move-result-wide v3
 
-    move-result-wide v7
+    const/4 p0, 0x3
 
-    const/4 v9, 0x3
+    new-array p0, p0, [D
 
-    new-array v9, v9, [D
+    aput-wide v1, p0, v0
 
-    aput-wide v1, v9, v0
+    aput-wide v12, p0, v11
 
-    aput-wide v4, v9, v3
+    aput-wide v3, p0, v14
 
-    aput-wide v7, v9, v6
-
-    return-object v9
+    return-object p0
 .end method
 
 .method public static midpoint([D[D)[D
@@ -1688,28 +1701,24 @@
 
     const-wide v0, 0x400921fb54442d18L    # Math.PI
 
-    mul-double/2addr p0, v0
+    mul-double v2, p0, v0
 
     invoke-static {p4, p5}, Lcom/google/android/material/color/utilities/ColorUtils;->yFromLstar(D)D
 
-    move-result-wide p4
-
-    move-wide v2, p0
+    move-result-wide v6
 
     move-wide v4, p2
 
-    move-wide v6, p4
-
     invoke-static/range {v2 .. v7}, Lcom/google/android/material/color/utilities/HctSolver;->findResultByJ(DDD)I
 
-    move-result p2
+    move-result p0
 
-    if-eqz p2, :cond_1
+    if-eqz p0, :cond_1
 
-    return p2
+    return p0
 
     :cond_1
-    invoke-static {p4, p5, p0, p1}, Lcom/google/android/material/color/utilities/HctSolver;->bisectToLimit(DD)[D
+    invoke-static {v6, v7, v2, v3}, Lcom/google/android/material/color/utilities/HctSolver;->bisectToLimit(DD)[D
 
     move-result-object p0
 

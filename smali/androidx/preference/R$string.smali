@@ -15,19 +15,19 @@
 
 
 # static fields
-.field public static final copy:I = 0x7f14052c
+.field public static final copy:I = 0x7f140575
 
-.field public static final expand_button_title:I = 0x7f140675
+.field public static final expand_button_title:I = 0x7f1406cb
 
-.field public static final not_set:I = 0x7f140a7e
+.field public static final not_set:I = 0x7f140b55
 
-.field public static final preference_copied:I = 0x7f140f53
+.field public static final preference_copied:I = 0x7f1410c5
 
-.field public static final summary_collapsed_preference_list:I = 0x7f14103c
+.field public static final summary_collapsed_preference_list:I = 0x7f1411c3
 
-.field public static final v7_preference_off:I = 0x7f141196
+.field public static final v7_preference_off:I = 0x7f141326
 
-.field public static final v7_preference_on:I = 0x7f141197
+.field public static final v7_preference_on:I = 0x7f141327
 
 
 # direct methods

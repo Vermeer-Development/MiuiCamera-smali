@@ -66,7 +66,7 @@
     :try_end_0
     .catch Ljava/lang/UnsatisfiedLinkError; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -77,19 +77,18 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    invoke-static {}, LV3/F0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/F0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LX1/i;
+    new-instance v1, LYa/h;
 
     const/16 v2, 0x17
 
-    invoke-direct {v1, v2}, LX1/i;-><init>(I)V
+    invoke-direct {v1, v2}, LYa/h;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -107,10 +106,10 @@
     return-void
 .end method
 
-.method public static synthetic a(LV3/F0;)V
+.method public static synthetic a(LX3/F0;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera/panorama/MorphoSensorFusion;->lambda$static$0(LV3/F0;)V
+    invoke-static {p0}, Lcom/android/camera/panorama/MorphoSensorFusion;->lambda$static$0(LX3/F0;)V
 
     return-void
 .end method
@@ -142,12 +141,12 @@
 .method private native initialize(J)I
 .end method
 
-.method private static synthetic lambda$static$0(LV3/F0;)V
+.method private static synthetic lambda$static$0(LX3/F0;)V
     .locals 1
 
     const-string v0, "panorama"
 
-    invoke-interface {p0, v0}, LV3/F0;->vg(Ljava/lang/String;)V
+    invoke-interface {p0, v0}, LX3/F0;->vg(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -201,12 +200,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -237,13 +235,12 @@
     .line 4
     iput-wide v2, p0, Lcom/android/camera/panorama/MorphoSensorFusion;->mNative:J
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const v0, -0x7ffffffe
+    const p0, -0x7ffffffe
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public initialize()I
@@ -263,12 +260,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -291,12 +287,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -317,12 +312,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -343,12 +337,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -369,12 +362,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -397,12 +389,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -423,12 +414,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -449,12 +439,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -475,12 +464,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -503,11 +491,10 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method

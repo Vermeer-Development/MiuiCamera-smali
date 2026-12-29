@@ -32,7 +32,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/cv/a;->a:Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->Df(Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;Ljava/lang/String;Lcom/android/camera/data/data/c;)V
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;->Ef(Lcom/android/camera2/compat/theme/custom/cv/FragmentManualPictureStyleLegacy;Ljava/lang/String;Lcom/android/camera/data/data/c;)V
 
     return-void
 .end method

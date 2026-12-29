@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/util/LruCacheKt;->lruCache$default(ILzf/p;Lzf/l;Lzf/r;ILjava/lang/Object;)Landroid/util/LruCache;
+    value = Landroidx/core/util/LruCacheKt;->lruCache$default(ILCf/p;LCf/l;LCf/r;ILjava/lang/Object;)Landroid/util/LruCache;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

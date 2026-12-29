@@ -21,12 +21,12 @@
         "",
         "Landroidx/datastore/core/DataMigration;",
         "produceMigrations",
-        "LSg/E;",
+        "LVg/E;",
         "scope",
-        "LCf/b;",
+        "LFf/b;",
         "Landroidx/datastore/core/DataStore;",
         "dataStore",
-        "(Ljava/lang/String;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;)LCf/b;",
+        "(Ljava/lang/String;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;)LFf/b;",
         "datastore_release"
     }
     k = 0x2
@@ -40,7 +40,7 @@
 
 
 # direct methods
-.method public static final dataStore(Ljava/lang/String;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;)LCf/b;
+.method public static final dataStore(Ljava/lang/String;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;)LFf/b;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -52,7 +52,7 @@
             "TT;>;",
             "Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler<",
             "TT;>;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/content/Context;",
             "+",
@@ -60,9 +60,9 @@
             "+",
             "Landroidx/datastore/core/DataMigration<",
             "TT;>;>;>;",
-            "LSg/E;",
+            "LVg/E;",
             ")",
-            "LCf/b<",
+            "LFf/b<",
             "Landroid/content/Context;",
             "Landroidx/datastore/core/DataStore<",
             "TT;>;>;"
@@ -85,13 +85,11 @@
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Landroidx/datastore/DataStoreSingletonDelegate;
+    new-instance v1, Landroidx/datastore/DataStoreSingletonDelegate;
 
     new-instance v3, Landroidx/datastore/OkioSerializerWrapper;
 
     invoke-direct {v3, p1}, Landroidx/datastore/OkioSerializerWrapper;-><init>(Landroidx/datastore/core/Serializer;)V
-
-    move-object v1, v0
 
     move-object v2, p0
 
@@ -101,12 +99,12 @@
 
     move-object v6, p4
 
-    invoke-direct/range {v1 .. v6}, Landroidx/datastore/DataStoreSingletonDelegate;-><init>(Ljava/lang/String;Landroidx/datastore/core/okio/OkioSerializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;)V
+    invoke-direct/range {v1 .. v6}, Landroidx/datastore/DataStoreSingletonDelegate;-><init>(Ljava/lang/String;Landroidx/datastore/core/okio/OkioSerializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;)V
 
-    return-object v0
+    return-object v1
 .end method
 
-.method public static dataStore$default(Ljava/lang/String;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;ILjava/lang/Object;)LCf/b;
+.method public static dataStore$default(Ljava/lang/String;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;ILjava/lang/Object;)LFf/b;
     .locals 0
 
     and-int/lit8 p6, p5, 0x4
@@ -127,24 +125,24 @@
 
     if-eqz p5, :cond_2
 
-    sget-object p4, LSg/V;->a:LZg/c;
+    sget-object p4, LVg/T;->a:Ldh/c;
 
-    sget-object p4, LZg/b;->a:LZg/b;
+    sget-object p4, Ldh/b;->a:Ldh/b;
 
-    invoke-static {}, LF0/j;->b()LSg/D0;
+    invoke-static {}, Lpc/e;->a()LVg/B0;
 
     move-result-object p5
 
-    invoke-virtual {p4, p5}, Lof/a;->plus(Lof/h;)Lof/h;
+    invoke-virtual {p4, p5}, Lrf/a;->plus(Lrf/g;)Lrf/g;
 
     move-result-object p4
 
-    invoke-static {p4}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {p4}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object p4
 
     :cond_2
-    invoke-static {p0, p1, p2, p3, p4}, Landroidx/datastore/DataStoreDelegateKt;->dataStore(Ljava/lang/String;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;)LCf/b;
+    invoke-static {p0, p1, p2, p3, p4}, Landroidx/datastore/DataStoreDelegateKt;->dataStore(Ljava/lang/String;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;)LFf/b;
 
     move-result-object p0
 

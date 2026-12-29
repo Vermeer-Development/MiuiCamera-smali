@@ -3,253 +3,477 @@
 .source "SourceFile"
 
 
-# annotations
-.annotation runtime Ljava/lang/Deprecated;
-.end annotation
-
-
 # static fields
-.field public static final a:Lmiuix/theme/token/MaterialDayNightToken;
-    .annotation runtime Ljava/lang/Deprecated;
-    .end annotation
-.end field
+.field public static final abc_ab_share_pack_mtrl_alpha:I = 0x7f080087
 
+.field public static final abc_action_bar_item_background_material:I = 0x7f080088
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 11
+.field public static final abc_btn_borderless_material:I = 0x7f080089
 
-    new-instance v0, Lmiuix/theme/token/MaterialToken;
+.field public static final abc_btn_check_material:I = 0x7f08008a
 
-    const/16 v1, 0xa
+.field public static final abc_btn_check_material_anim:I = 0x7f08008b
 
-    invoke-direct {v0, v1}, Lmiuix/theme/token/MaterialToken;-><init>(I)V
+.field public static final abc_btn_check_to_on_mtrl_000:I = 0x7f08008c
 
-    const-string v2, "blur-extraheavy"
+.field public static final abc_btn_check_to_on_mtrl_015:I = 0x7f08008d
 
-    iput-object v2, v0, Lmiuix/theme/token/MaterialToken;->b:Ljava/lang/String;
+.field public static final abc_btn_colored_material:I = 0x7f08008e
 
-    const-string v3, "light"
+.field public static final abc_btn_default_mtrl_shape:I = 0x7f08008f
 
-    iput-object v3, v0, Lmiuix/theme/token/MaterialToken;->c:Ljava/lang/String;
+.field public static final abc_btn_radio_material:I = 0x7f080090
 
-    sget-object v4, Lfj/e;->o:Lfj/e;
+.field public static final abc_btn_radio_material_anim:I = 0x7f080091
 
-    const/4 v5, 0x1
+.field public static final abc_btn_radio_to_on_mtrl_000:I = 0x7f080092
 
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->d:I
+.field public static final abc_btn_radio_to_on_mtrl_015:I = 0x7f080093
 
-    iget-object v6, v4, Lfj/e;->a:[I
+.field public static final abc_btn_switch_to_on_mtrl_00001:I = 0x7f080094
 
-    iput-object v6, v0, Lmiuix/theme/token/MaterialToken;->e:[I
+.field public static final abc_btn_switch_to_on_mtrl_00012:I = 0x7f080095
 
-    iget-object v6, v4, Lfj/e;->b:[I
+.field public static final abc_cab_background_internal_bg:I = 0x7f080096
 
-    iput-object v6, v0, Lmiuix/theme/token/MaterialToken;->f:[I
+.field public static final abc_cab_background_top_material:I = 0x7f080097
 
-    const/4 v6, 0x0
+.field public static final abc_cab_background_top_mtrl_alpha:I = 0x7f080098
 
-    iput-object v6, v0, Lmiuix/theme/token/MaterialToken;->g:[F
+.field public static final abc_control_background_material:I = 0x7f080099
 
-    iget-object v7, v4, Lfj/e;->c:[I
+.field public static final abc_dialog_material_background:I = 0x7f08009a
 
-    const/4 v8, 0x0
+.field public static final abc_edit_text_material:I = 0x7f08009b
 
-    if-eqz v7, :cond_0
+.field public static final abc_ic_ab_back_material:I = 0x7f08009c
 
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->h:I
+.field public static final abc_ic_arrow_drop_right_black_24dp:I = 0x7f08009d
 
-    iput-object v7, v0, Lmiuix/theme/token/MaterialToken;->i:[I
+.field public static final abc_ic_clear_material:I = 0x7f08009e
 
-    iget-object v4, v4, Lfj/e;->d:[I
+.field public static final abc_ic_commit_search_api_mtrl_alpha:I = 0x7f08009f
 
-    iput-object v4, v0, Lmiuix/theme/token/MaterialToken;->j:[I
+.field public static final abc_ic_go_search_api_material:I = 0x7f0800a0
 
-    iput-object v6, v0, Lmiuix/theme/token/MaterialToken;->k:[F
+.field public static final abc_ic_menu_copy_mtrl_am_alpha:I = 0x7f0800a1
 
-    goto :goto_0
+.field public static final abc_ic_menu_cut_mtrl_alpha:I = 0x7f0800a2
 
-    :cond_0
-    iput v8, v0, Lmiuix/theme/token/MaterialToken;->h:I
+.field public static final abc_ic_menu_overflow_material:I = 0x7f0800a3
 
-    :goto_0
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->l:I
+.field public static final abc_ic_menu_paste_mtrl_am_alpha:I = 0x7f0800a4
 
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->m:I
+.field public static final abc_ic_menu_selectall_mtrl_alpha:I = 0x7f0800a5
 
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->n:I
+.field public static final abc_ic_menu_share_mtrl_alpha:I = 0x7f0800a6
 
-    iput v8, v0, Lmiuix/theme/token/MaterialToken;->o:I
+.field public static final abc_ic_search_api_material:I = 0x7f0800a7
 
-    const/16 v4, 0x42
+.field public static final abc_ic_voice_search_api_material:I = 0x7f0800a8
 
-    iput v4, v0, Lmiuix/theme/token/MaterialToken;->p:I
+.field public static final abc_item_background_holo_dark:I = 0x7f0800a9
 
-    new-instance v7, Lmiuix/theme/token/MaterialToken;
+.field public static final abc_item_background_holo_light:I = 0x7f0800aa
 
-    invoke-direct {v7, v1}, Lmiuix/theme/token/MaterialToken;-><init>(I)V
+.field public static final abc_list_divider_material:I = 0x7f0800ab
 
-    iput-object v2, v7, Lmiuix/theme/token/MaterialToken;->b:Ljava/lang/String;
+.field public static final abc_list_divider_mtrl_alpha:I = 0x7f0800ac
 
-    const-string v2, "dark"
+.field public static final abc_list_focused_holo:I = 0x7f0800ad
 
-    iput-object v2, v7, Lmiuix/theme/token/MaterialToken;->c:Ljava/lang/String;
+.field public static final abc_list_longpressed_holo:I = 0x7f0800ae
 
-    sget-object v9, Lfj/e;->p:Lfj/e;
+.field public static final abc_list_pressed_holo_dark:I = 0x7f0800af
 
-    iput v5, v7, Lmiuix/theme/token/MaterialToken;->d:I
+.field public static final abc_list_pressed_holo_light:I = 0x7f0800b0
 
-    iget-object v10, v9, Lfj/e;->a:[I
+.field public static final abc_list_selector_background_transition_holo_dark:I = 0x7f0800b1
 
-    iput-object v10, v7, Lmiuix/theme/token/MaterialToken;->e:[I
+.field public static final abc_list_selector_background_transition_holo_light:I = 0x7f0800b2
 
-    iget-object v10, v9, Lfj/e;->b:[I
+.field public static final abc_list_selector_disabled_holo_dark:I = 0x7f0800b3
 
-    iput-object v10, v7, Lmiuix/theme/token/MaterialToken;->f:[I
+.field public static final abc_list_selector_disabled_holo_light:I = 0x7f0800b4
 
-    iput-object v6, v7, Lmiuix/theme/token/MaterialToken;->g:[F
+.field public static final abc_list_selector_holo_dark:I = 0x7f0800b5
 
-    iget-object v10, v9, Lfj/e;->c:[I
+.field public static final abc_list_selector_holo_light:I = 0x7f0800b6
 
-    if-eqz v10, :cond_1
+.field public static final abc_menu_hardkey_panel_mtrl_mult:I = 0x7f0800b7
 
-    iput v5, v7, Lmiuix/theme/token/MaterialToken;->h:I
+.field public static final abc_popup_background_mtrl_mult:I = 0x7f0800b8
 
-    iput-object v10, v7, Lmiuix/theme/token/MaterialToken;->i:[I
+.field public static final abc_ratingbar_indicator_material:I = 0x7f0800b9
 
-    iget-object v9, v9, Lfj/e;->d:[I
+.field public static final abc_ratingbar_material:I = 0x7f0800ba
 
-    iput-object v9, v7, Lmiuix/theme/token/MaterialToken;->j:[I
+.field public static final abc_ratingbar_small_material:I = 0x7f0800bb
 
-    iput-object v6, v7, Lmiuix/theme/token/MaterialToken;->k:[F
+.field public static final abc_scrubber_control_off_mtrl_alpha:I = 0x7f0800bc
 
-    goto :goto_1
+.field public static final abc_scrubber_control_to_pressed_mtrl_000:I = 0x7f0800bd
 
-    :cond_1
-    iput v8, v7, Lmiuix/theme/token/MaterialToken;->h:I
+.field public static final abc_scrubber_control_to_pressed_mtrl_005:I = 0x7f0800be
 
-    :goto_1
-    iput v5, v7, Lmiuix/theme/token/MaterialToken;->l:I
+.field public static final abc_scrubber_primary_mtrl_alpha:I = 0x7f0800bf
 
-    iput v5, v7, Lmiuix/theme/token/MaterialToken;->m:I
+.field public static final abc_scrubber_track_mtrl_alpha:I = 0x7f0800c0
 
-    iput v5, v7, Lmiuix/theme/token/MaterialToken;->n:I
+.field public static final abc_seekbar_thumb_material:I = 0x7f0800c1
 
-    iput v8, v7, Lmiuix/theme/token/MaterialToken;->o:I
+.field public static final abc_seekbar_tick_mark_material:I = 0x7f0800c2
 
-    iput v4, v7, Lmiuix/theme/token/MaterialToken;->p:I
+.field public static final abc_seekbar_track_material:I = 0x7f0800c3
 
-    new-instance v9, Lmiuix/theme/token/MaterialDayNightToken;
+.field public static final abc_spinner_mtrl_am_alpha:I = 0x7f0800c4
 
-    invoke-direct {v9, v0, v7}, Lmiuix/theme/token/MaterialDayNightToken;-><init>(Lmiuix/theme/token/MaterialToken;Lmiuix/theme/token/MaterialToken;)V
+.field public static final abc_spinner_textfield_background_material:I = 0x7f0800c5
 
-    sput-object v9, Lgj/a;->a:Lmiuix/theme/token/MaterialDayNightToken;
+.field public static final abc_star_black_48dp:I = 0x7f0800c6
 
-    new-instance v0, Lmiuix/theme/token/MaterialToken;
+.field public static final abc_star_half_black_48dp:I = 0x7f0800c7
 
-    invoke-direct {v0, v1}, Lmiuix/theme/token/MaterialToken;-><init>(I)V
+.field public static final abc_switch_thumb_material:I = 0x7f0800c8
 
-    const-string v7, "blur-heavy"
+.field public static final abc_switch_track_mtrl_alpha:I = 0x7f0800c9
 
-    iput-object v7, v0, Lmiuix/theme/token/MaterialToken;->b:Ljava/lang/String;
+.field public static final abc_tab_indicator_material:I = 0x7f0800ca
 
-    iput-object v3, v0, Lmiuix/theme/token/MaterialToken;->c:Ljava/lang/String;
+.field public static final abc_tab_indicator_mtrl_alpha:I = 0x7f0800cb
 
-    sget-object v3, Lfj/e;->q:Lfj/e;
+.field public static final abc_text_cursor_material:I = 0x7f0800cc
 
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->d:I
+.field public static final abc_text_select_handle_left_mtrl:I = 0x7f0800cd
 
-    iget-object v9, v3, Lfj/e;->a:[I
+.field public static final abc_text_select_handle_middle_mtrl:I = 0x7f0800ce
 
-    iput-object v9, v0, Lmiuix/theme/token/MaterialToken;->e:[I
+.field public static final abc_text_select_handle_right_mtrl:I = 0x7f0800cf
 
-    iget-object v9, v3, Lfj/e;->b:[I
+.field public static final abc_textfield_activated_mtrl_alpha:I = 0x7f0800d0
 
-    iput-object v9, v0, Lmiuix/theme/token/MaterialToken;->f:[I
+.field public static final abc_textfield_default_mtrl_alpha:I = 0x7f0800d1
 
-    iput-object v6, v0, Lmiuix/theme/token/MaterialToken;->g:[F
+.field public static final abc_textfield_search_activated_mtrl_alpha:I = 0x7f0800d2
 
-    iget-object v9, v3, Lfj/e;->c:[I
+.field public static final abc_textfield_search_default_mtrl_alpha:I = 0x7f0800d3
 
-    if-eqz v9, :cond_2
+.field public static final abc_textfield_search_material:I = 0x7f0800d4
 
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->h:I
+.field public static final abc_vector_test:I = 0x7f0800d5
 
-    iput-object v9, v0, Lmiuix/theme/token/MaterialToken;->i:[I
+.field public static final btn_checkbox_checked_mtrl:I = 0x7f080185
 
-    iget-object v3, v3, Lfj/e;->d:[I
+.field public static final btn_checkbox_checked_to_unchecked_mtrl_animation:I = 0x7f080186
 
-    iput-object v3, v0, Lmiuix/theme/token/MaterialToken;->j:[I
+.field public static final btn_checkbox_unchecked_mtrl:I = 0x7f080187
 
-    iput-object v6, v0, Lmiuix/theme/token/MaterialToken;->k:[F
+.field public static final btn_checkbox_unchecked_to_checked_mtrl_animation:I = 0x7f080188
 
-    goto :goto_2
+.field public static final btn_radio_off_mtrl:I = 0x7f08018a
 
-    :cond_2
-    iput v8, v0, Lmiuix/theme/token/MaterialToken;->h:I
+.field public static final btn_radio_off_to_on_mtrl_animation:I = 0x7f08018b
 
-    :goto_2
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->l:I
+.field public static final btn_radio_on_mtrl:I = 0x7f08018c
 
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->m:I
+.field public static final btn_radio_on_to_off_mtrl_animation:I = 0x7f08018d
 
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->n:I
+.field public static final miuix_action_icon_add_secret_dark:I = 0x7f0808fa
 
-    iput v8, v0, Lmiuix/theme/token/MaterialToken;->o:I
+.field public static final miuix_action_icon_add_secret_light:I = 0x7f0808fb
 
-    iput v4, v0, Lmiuix/theme/token/MaterialToken;->p:I
+.field public static final miuix_action_icon_back_dark:I = 0x7f0808fc
 
-    new-instance v0, Lmiuix/theme/token/MaterialToken;
+.field public static final miuix_action_icon_back_light:I = 0x7f0808fd
 
-    invoke-direct {v0, v1}, Lmiuix/theme/token/MaterialToken;-><init>(I)V
+.field public static final miuix_action_icon_blocklist_dark:I = 0x7f0808fe
 
-    iput-object v7, v0, Lmiuix/theme/token/MaterialToken;->b:Ljava/lang/String;
+.field public static final miuix_action_icon_blocklist_light:I = 0x7f0808ff
 
-    iput-object v2, v0, Lmiuix/theme/token/MaterialToken;->c:Ljava/lang/String;
+.field public static final miuix_action_icon_cancel_dark:I = 0x7f080900
 
-    sget-object v1, Lfj/e;->r:Lfj/e;
+.field public static final miuix_action_icon_cancel_light:I = 0x7f080901
 
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->d:I
+.field public static final miuix_action_icon_confirm_dark:I = 0x7f080902
 
-    iget-object v2, v1, Lfj/e;->a:[I
+.field public static final miuix_action_icon_confirm_light:I = 0x7f080903
 
-    iput-object v2, v0, Lmiuix/theme/token/MaterialToken;->e:[I
+.field public static final miuix_action_icon_copy_dark:I = 0x7f080904
 
-    iget-object v2, v1, Lfj/e;->b:[I
+.field public static final miuix_action_icon_copy_light:I = 0x7f080905
 
-    iput-object v2, v0, Lmiuix/theme/token/MaterialToken;->f:[I
+.field public static final miuix_action_icon_cut_dark:I = 0x7f080906
 
-    iput-object v6, v0, Lmiuix/theme/token/MaterialToken;->g:[F
+.field public static final miuix_action_icon_cut_light:I = 0x7f080907
 
-    iget-object v2, v1, Lfj/e;->c:[I
+.field public static final miuix_action_icon_delete_dark:I = 0x7f080908
 
-    if-eqz v2, :cond_3
+.field public static final miuix_action_icon_delete_light:I = 0x7f080909
 
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->h:I
+.field public static final miuix_action_icon_deselect_all_dark:I = 0x7f08090a
 
-    iput-object v2, v0, Lmiuix/theme/token/MaterialToken;->i:[I
+.field public static final miuix_action_icon_deselect_all_light:I = 0x7f08090b
 
-    iget-object v1, v1, Lfj/e;->d:[I
+.field public static final miuix_action_icon_discard_dark:I = 0x7f08090c
 
-    iput-object v1, v0, Lmiuix/theme/token/MaterialToken;->j:[I
+.field public static final miuix_action_icon_discard_light:I = 0x7f08090d
 
-    iput-object v6, v0, Lmiuix/theme/token/MaterialToken;->k:[F
+.field public static final miuix_action_icon_edit_dark:I = 0x7f08090e
 
-    goto :goto_3
+.field public static final miuix_action_icon_edit_light:I = 0x7f08090f
 
-    :cond_3
-    iput v8, v0, Lmiuix/theme/token/MaterialToken;->h:I
+.field public static final miuix_action_icon_edit_message_dark:I = 0x7f080910
 
-    :goto_3
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->l:I
+.field public static final miuix_action_icon_edit_message_light:I = 0x7f080911
 
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->m:I
+.field public static final miuix_action_icon_favorite_dark:I = 0x7f080912
 
-    iput v5, v0, Lmiuix/theme/token/MaterialToken;->n:I
+.field public static final miuix_action_icon_favorite_disable_dark:I = 0x7f080913
 
-    iput v8, v0, Lmiuix/theme/token/MaterialToken;->o:I
+.field public static final miuix_action_icon_favorite_disable_light:I = 0x7f080914
 
-    iput v4, v0, Lmiuix/theme/token/MaterialToken;->p:I
+.field public static final miuix_action_icon_favorite_light:I = 0x7f080915
 
-    return-void
-.end method
+.field public static final miuix_action_icon_favorite_normal_dark:I = 0x7f080916
+
+.field public static final miuix_action_icon_favorite_normal_light:I = 0x7f080917
+
+.field public static final miuix_action_icon_immersion_close_dark:I = 0x7f080918
+
+.field public static final miuix_action_icon_immersion_close_light:I = 0x7f080919
+
+.field public static final miuix_action_icon_immersion_confirm_dark:I = 0x7f08091a
+
+.field public static final miuix_action_icon_immersion_confirm_light:I = 0x7f08091b
+
+.field public static final miuix_action_icon_immersion_delete_dark:I = 0x7f08091c
+
+.field public static final miuix_action_icon_immersion_delete_light:I = 0x7f08091d
+
+.field public static final miuix_action_icon_immersion_done_dark:I = 0x7f08091e
+
+.field public static final miuix_action_icon_immersion_done_light:I = 0x7f08091f
+
+.field public static final miuix_action_icon_immersion_more_dark:I = 0x7f080920
+
+.field public static final miuix_action_icon_immersion_more_light:I = 0x7f080921
+
+.field public static final miuix_action_icon_info_dark:I = 0x7f080922
+
+.field public static final miuix_action_icon_info_light:I = 0x7f080923
+
+.field public static final miuix_action_icon_more_dark:I = 0x7f080924
+
+.field public static final miuix_action_icon_more_light:I = 0x7f080925
+
+.field public static final miuix_action_icon_move_dark:I = 0x7f080926
+
+.field public static final miuix_action_icon_move_light:I = 0x7f080927
+
+.field public static final miuix_action_icon_navigator_switch_dark:I = 0x7f080928
+
+.field public static final miuix_action_icon_navigator_switch_light:I = 0x7f080929
+
+.field public static final miuix_action_icon_new_dark:I = 0x7f08092a
+
+.field public static final miuix_action_icon_new_light:I = 0x7f08092b
+
+.field public static final miuix_action_icon_order_dark:I = 0x7f08092c
+
+.field public static final miuix_action_icon_order_light:I = 0x7f08092d
+
+.field public static final miuix_action_icon_paste_dark:I = 0x7f08092e
+
+.field public static final miuix_action_icon_paste_light:I = 0x7f08092f
+
+.field public static final miuix_action_icon_pause_dark:I = 0x7f080930
+
+.field public static final miuix_action_icon_pause_light:I = 0x7f080931
+
+.field public static final miuix_action_icon_personal_dark:I = 0x7f080932
+
+.field public static final miuix_action_icon_personal_light:I = 0x7f080933
+
+.field public static final miuix_action_icon_play_dark:I = 0x7f080934
+
+.field public static final miuix_action_icon_play_light:I = 0x7f080935
+
+.field public static final miuix_action_icon_redo_dark:I = 0x7f080936
+
+.field public static final miuix_action_icon_redo_light:I = 0x7f080937
+
+.field public static final miuix_action_icon_refresh_dark:I = 0x7f080938
+
+.field public static final miuix_action_icon_refresh_light:I = 0x7f080939
+
+.field public static final miuix_action_icon_remove_blocklist_dark:I = 0x7f08093a
+
+.field public static final miuix_action_icon_remove_blocklist_light:I = 0x7f08093b
+
+.field public static final miuix_action_icon_remove_secret_dark:I = 0x7f08093c
+
+.field public static final miuix_action_icon_remove_secret_light:I = 0x7f08093d
+
+.field public static final miuix_action_icon_rename_dark:I = 0x7f08093e
+
+.field public static final miuix_action_icon_rename_light:I = 0x7f08093f
+
+.field public static final miuix_action_icon_restore_dark:I = 0x7f080940
+
+.field public static final miuix_action_icon_restore_light:I = 0x7f080941
+
+.field public static final miuix_action_icon_save_dark:I = 0x7f080942
+
+.field public static final miuix_action_icon_save_light:I = 0x7f080943
+
+.field public static final miuix_action_icon_scan_dark:I = 0x7f080944
+
+.field public static final miuix_action_icon_scan_light:I = 0x7f080945
+
+.field public static final miuix_action_icon_search_dark:I = 0x7f080946
+
+.field public static final miuix_action_icon_search_light:I = 0x7f080947
+
+.field public static final miuix_action_icon_select_all_dark:I = 0x7f080948
+
+.field public static final miuix_action_icon_select_all_light:I = 0x7f080949
+
+.field public static final miuix_action_icon_send_dark:I = 0x7f08094a
+
+.field public static final miuix_action_icon_send_light:I = 0x7f08094b
+
+.field public static final miuix_action_icon_settings_dark:I = 0x7f08094c
+
+.field public static final miuix_action_icon_settings_light:I = 0x7f08094d
+
+.field public static final miuix_action_icon_share_dark:I = 0x7f08094e
+
+.field public static final miuix_action_icon_share_light:I = 0x7f08094f
+
+.field public static final miuix_action_icon_stick_dark:I = 0x7f080950
+
+.field public static final miuix_action_icon_stick_light:I = 0x7f080951
+
+.field public static final miuix_action_icon_undo_dark:I = 0x7f080952
+
+.field public static final miuix_action_icon_undo_light:I = 0x7f080953
+
+.field public static final miuix_action_icon_unfavorite_dark:I = 0x7f080954
+
+.field public static final miuix_action_icon_unfavorite_disable_dark:I = 0x7f080955
+
+.field public static final miuix_action_icon_unfavorite_disable_light:I = 0x7f080956
+
+.field public static final miuix_action_icon_unfavorite_light:I = 0x7f080957
+
+.field public static final miuix_action_icon_unfavorite_normal_dark:I = 0x7f080958
+
+.field public static final miuix_action_icon_unfavorite_normal_light:I = 0x7f080959
+
+.field public static final miuix_action_icon_unstick_dark:I = 0x7f08095a
+
+.field public static final miuix_action_icon_unstick_light:I = 0x7f08095b
+
+.field public static final miuix_action_icon_update_dark:I = 0x7f08095c
+
+.field public static final miuix_action_icon_update_light:I = 0x7f08095d
+
+.field public static final miuix_appcompat_number_picker_bg:I = 0x7f080bae
+
+.field public static final miuix_appcompat_number_picker_bg_dark:I = 0x7f080baf
+
+.field public static final miuix_appcompat_number_picker_bg_normal:I = 0x7f080bb0
+
+.field public static final miuix_appcompat_number_picker_bg_normal_dark:I = 0x7f080bb1
+
+.field public static final miuix_appcompat_number_picker_big_bg:I = 0x7f080bb2
+
+.field public static final miuix_appcompat_number_picker_big_bg_dark:I = 0x7f080bb3
+
+.field public static final miuix_appcompat_number_picker_big_bg_normal:I = 0x7f080bb4
+
+.field public static final miuix_appcompat_number_picker_big_bg_normal_dark:I = 0x7f080bb5
+
+.field public static final miuix_appcompat_sliding_btn_bar_off_dark:I = 0x7f080be7
+
+.field public static final miuix_appcompat_sliding_btn_bar_off_light:I = 0x7f080be8
+
+.field public static final miuix_appcompat_sliding_btn_bar_on_dark:I = 0x7f080be9
+
+.field public static final miuix_appcompat_sliding_btn_bar_on_light:I = 0x7f080bea
+
+.field public static final miuix_appcompat_sliding_btn_bg_dark:I = 0x7f080beb
+
+.field public static final miuix_appcompat_sliding_btn_bg_light:I = 0x7f080bec
+
+.field public static final miuix_appcompat_sliding_btn_frame_dark:I = 0x7f080bed
+
+.field public static final miuix_appcompat_sliding_btn_frame_light:I = 0x7f080bee
+
+.field public static final miuix_appcompat_sliding_btn_slider_off_dark:I = 0x7f080bef
+
+.field public static final miuix_appcompat_sliding_btn_slider_off_disable_dark:I = 0x7f080bf0
+
+.field public static final miuix_appcompat_sliding_btn_slider_off_disable_light:I = 0x7f080bf1
+
+.field public static final miuix_appcompat_sliding_btn_slider_off_light:I = 0x7f080bf2
+
+.field public static final miuix_appcompat_sliding_btn_slider_off_normal_dark:I = 0x7f080bf3
+
+.field public static final miuix_appcompat_sliding_btn_slider_off_normal_light:I = 0x7f080bf4
+
+.field public static final miuix_appcompat_sliding_btn_slider_off_pressed_dark:I = 0x7f080bf5
+
+.field public static final miuix_appcompat_sliding_btn_slider_off_pressed_light:I = 0x7f080bf6
+
+.field public static final miuix_appcompat_sliding_btn_slider_on_dark:I = 0x7f080bf7
+
+.field public static final miuix_appcompat_sliding_btn_slider_on_disable_dark:I = 0x7f080bf8
+
+.field public static final miuix_appcompat_sliding_btn_slider_on_disable_light:I = 0x7f080bf9
+
+.field public static final miuix_appcompat_sliding_btn_slider_on_light:I = 0x7f080bfa
+
+.field public static final miuix_appcompat_sliding_btn_slider_on_normal_dark:I = 0x7f080bfb
+
+.field public static final miuix_appcompat_sliding_btn_slider_on_normal_light:I = 0x7f080bfc
+
+.field public static final miuix_appcompat_sliding_btn_slider_on_pressed_dark:I = 0x7f080bfd
+
+.field public static final miuix_appcompat_sliding_btn_slider_on_pressed_light:I = 0x7f080bfe
+
+.field public static final miuix_appcompat_sliding_btn_slider_shadow:I = 0x7f080bff
+
+.field public static final miuix_appcompat_sliding_btn_slider_stroke_light:I = 0x7f080c00
+
+.field public static final miuix_stretchable_widget_state_collapse:I = 0x7f080c78
+
+.field public static final miuix_stretchable_widget_state_expand:I = 0x7f080c79
+
+.field public static final notification_action_background:I = 0x7f080cdb
+
+.field public static final notification_bg:I = 0x7f080cdc
+
+.field public static final notification_bg_low:I = 0x7f080cdd
+
+.field public static final notification_bg_low_normal:I = 0x7f080cde
+
+.field public static final notification_bg_low_pressed:I = 0x7f080cdf
+
+.field public static final notification_bg_normal:I = 0x7f080ce0
+
+.field public static final notification_bg_normal_pressed:I = 0x7f080ce1
+
+.field public static final notification_icon_background:I = 0x7f080ce2
+
+.field public static final notification_template_icon_bg:I = 0x7f080ce4
+
+.field public static final notification_template_icon_low_bg:I = 0x7f080ce5
+
+.field public static final notification_tile_bg:I = 0x7f080ce6
+
+.field public static final notify_panel_notification_icon_bg:I = 0x7f080ce7
+
+.field public static final tooltip_frame_dark:I = 0x7f080d7b
+
+.field public static final tooltip_frame_light:I = 0x7f080d7c

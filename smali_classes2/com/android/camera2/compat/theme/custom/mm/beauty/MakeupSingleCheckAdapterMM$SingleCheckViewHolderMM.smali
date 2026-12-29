@@ -48,7 +48,7 @@
 
     move-result-object v0
 
-    instance-of v0, v0, Lcom/android/camera/data/data/B;
+    instance-of v0, v0, Lcom/android/camera/data/data/A;
 
     if-eqz v0, :cond_0
 
@@ -56,9 +56,9 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/android/camera/data/data/B;
+    check-cast v0, Lcom/android/camera/data/data/A;
 
-    iget-boolean v0, v0, Lcom/android/camera/data/data/B;->g:Z
+    iget-boolean v0, v0, Lcom/android/camera/data/data/A;->g:Z
 
     goto :goto_0
 
@@ -88,10 +88,10 @@
     return-void
 .end method
 
-.method public setDataToView(Lcom/android/camera/data/data/B;I)V
+.method public setDataToView(Lcom/android/camera/data/data/A;I)V
     .locals 9
 
-    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->setDataToView(Lcom/android/camera/data/data/B;I)V
+    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->setDataToView(Lcom/android/camera/data/data/A;I)V
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
@@ -123,90 +123,90 @@
     :goto_0
     const/4 v7, 0x0
 
+    move-object v5, p0
+
     move-object v3, p1
 
     move v4, p2
 
-    move-object v5, p0
+    invoke-interface/range {v1 .. v7}, Lcom/android/camera2/compat/theme/common/MiThemeOperationPopUpNewStyleInterface;->setDataView(Landroid/content/Context;Lcom/android/camera/data/data/A;ILcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;ZZ)V
 
-    invoke-interface/range {v1 .. v7}, Lcom/android/camera2/compat/theme/common/MiThemeOperationPopUpNewStyleInterface;->setDataView(Landroid/content/Context;Lcom/android/camera/data/data/B;ILcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;ZZ)V
+    iget-boolean p0, v3, Lcom/android/camera/data/data/A;->g:Z
 
-    iget-boolean p2, p1, Lcom/android/camera/data/data/B;->g:Z
+    if-eqz p0, :cond_1
 
-    if-eqz p2, :cond_1
+    iget-object p0, v5, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->mBeautyProcessRing:Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;
 
-    iget-object p2, p0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->mBeautyProcessRing:Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;
+    const/high16 p1, 0x3f000000    # 0.5f
 
-    const/high16 v0, 0x3f000000    # 0.5f
-
-    invoke-virtual {p2, v0}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
     goto :goto_1
 
     :cond_1
-    iget-object p2, p0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->mBeautyProcessRing:Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;
+    iget-object p0, v5, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->mBeautyProcessRing:Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;
 
-    const/high16 v0, 0x3f800000    # 1.0f
+    const/high16 p1, 0x3f800000    # 1.0f
 
-    invoke-virtual {p2, v0}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
     :goto_1
-    invoke-static {}, Lcom/android/camera/data/data/l;->Q()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->Q()Z
 
-    move-result p2
+    move-result p0
 
-    if-nez p2, :cond_2
+    if-nez p0, :cond_2
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    move-result-object p2
+    move-result-object p0
 
-    const-class v0, Lf0/b0;
+    const-class p1, Lh0/g0;
 
-    invoke-virtual {p2, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object p2
+    move-result-object p0
 
-    check-cast p2, Lf0/b0;
+    check-cast p0, Lh0/g0;
 
-    iget-object p2, p2, Lf0/b0;->h:Lc6/b;
+    iget-object p0, p0, Lh0/g0;->h:Le6/b;
 
-    iget-object v0, p1, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object p1, v3, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
-    invoke-static {v0, p2}, Lcom/android/camera/data/data/j;->w(Ljava/lang/String;Lc6/b;)I
+    invoke-static {p1, p0}, Lcom/android/camera/data/data/j;->w(Ljava/lang/String;Le6/b;)I
 
-    move-result p2
+    move-result p0
 
-    int-to-float p2, p2
+    int-to-float p0, p0
 
-    const/high16 v0, 0x42c80000    # 100.0f
+    const/high16 p1, 0x42c80000    # 100.0f
 
-    div-float/2addr p2, v0
+    div-float/2addr p0, p1
 
-    mul-float/2addr p2, v0
+    mul-float/2addr p0, p1
 
-    float-to-int v8, p2
+    float-to-int v8, p0
 
     :cond_2
-    iget-object p2, p0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->mBeautyProcessRing:Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;
+    iget-object p0, v5, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->mBeautyProcessRing:Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;
 
-    iget-object v0, p1, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object p1, v3, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
-    invoke-virtual {p2, v0}, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->setItemTag(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->setItemTag(Ljava/lang/String;)V
 
-    iget-object p2, p0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->mBeautyProcessRing:Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;
+    iget-object p0, v5, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->mBeautyProcessRing:Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;
 
-    invoke-virtual {p2, v8}, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->onProcessChanged(I)V
+    invoke-virtual {p0, v8}, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->onProcessChanged(I)V
 
-    invoke-static {}, LV3/r0;->a()LV3/r0;
+    invoke-static {}, LX3/r0;->a()LX3/r0;
 
-    move-result-object p2
+    move-result-object p0
 
-    iget-object p1, p1, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object p1, v3, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->mBeautyProcessRing:Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;
+    iget-object p2, v5, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter$SingleCheckViewHolder;->mBeautyProcessRing:Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;
 
-    invoke-interface {p2, p1, p0}, LV3/r0;->Uc(Ljava/lang/String;LA/B3;)V
+    invoke-interface {p0, p1, p2}, LX3/r0;->Da(Ljava/lang/String;LC/a3;)V
 
     return-void
 .end method

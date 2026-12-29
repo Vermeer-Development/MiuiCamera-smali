@@ -140,7 +140,7 @@
 
     move-object/from16 v3, p5
 
-    invoke-direct/range {p0 .. p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     new-instance v4, Ljava/util/ArrayList;
 
@@ -176,7 +176,7 @@
 
     iput-object v6, v0, Lcom/bumptech/glide/Glide;->defaultRequestOptionsFactory:Lcom/bumptech/glide/Glide$RequestOptionsFactory;
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v4
 
@@ -206,7 +206,7 @@
 
     invoke-direct {v8, v2, v7, v1, v3}, Lcom/bumptech/glide/load/resource/gif/ByteBufferGifDecoder;-><init>(Landroid/content/Context;Ljava/util/List;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;)V
 
-    invoke-static/range {p4 .. p4}, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder;->parcel(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)Lcom/bumptech/glide/load/ResourceDecoder;
+    invoke-static {v1}, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder;->parcel(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)Lcom/bumptech/glide/load/ResourceDecoder;
 
     move-result-object v10
 
@@ -330,22 +330,24 @@
 
     move-result v0
 
-    const-class v3, Landroid/os/ParcelFileDescriptor;
+    move/from16 v20, v0
 
-    if-eqz v0, :cond_1
+    const-class v0, Landroid/os/ParcelFileDescriptor;
 
-    new-instance v0, Lcom/bumptech/glide/load/resource/bitmap/ParcelFileDescriptorBitmapDecoder;
+    if-eqz v20, :cond_1
 
-    invoke-direct {v0, v11}, Lcom/bumptech/glide/load/resource/bitmap/ParcelFileDescriptorBitmapDecoder;-><init>(Lcom/bumptech/glide/load/resource/bitmap/Downsampler;)V
+    new-instance v3, Lcom/bumptech/glide/load/resource/bitmap/ParcelFileDescriptorBitmapDecoder;
 
-    invoke-virtual {v5, v9, v3, v14, v0}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
+    invoke-direct {v3, v11}, Lcom/bumptech/glide/load/resource/bitmap/ParcelFileDescriptorBitmapDecoder;-><init>(Lcom/bumptech/glide/load/resource/bitmap/Downsampler;)V
+
+    invoke-virtual {v5, v9, v0, v14, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
 
     :cond_1
-    invoke-virtual {v5, v9, v3, v14, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v5, v9, v0, v14, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v3
 
-    invoke-static/range {p4 .. p4}, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder;->asset(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)Lcom/bumptech/glide/load/ResourceDecoder;
+    invoke-static {v1}, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder;->asset(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)Lcom/bumptech/glide/load/ResourceDecoder;
 
     move-result-object v11
 
@@ -353,29 +355,29 @@
 
     const-class v5, Landroid/content/res/AssetFileDescriptor;
 
-    invoke-virtual {v0, v9, v5, v14, v11}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v3, v9, v5, v14, v11}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v3
 
     invoke-static {}, Lcom/bumptech/glide/load/model/UnitModelLoader$Factory;->getInstance()Lcom/bumptech/glide/load/model/UnitModelLoader$Factory;
 
     move-result-object v11
 
-    invoke-virtual {v0, v14, v14, v11}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v3, v14, v14, v11}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v3
 
     new-instance v11, Lcom/bumptech/glide/load/resource/bitmap/UnitBitmapDecoder;
 
     invoke-direct {v11}, Lcom/bumptech/glide/load/resource/bitmap/UnitBitmapDecoder;-><init>()V
 
-    invoke-virtual {v0, v9, v14, v14, v11}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v3, v9, v14, v14, v11}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v3
 
-    invoke-virtual {v0, v14, v2}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceEncoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v3, v14, v2}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceEncoder;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v3
 
     new-instance v11, Lcom/bumptech/glide/load/resource/bitmap/BitmapDrawableDecoder;
 
@@ -387,105 +389,103 @@
 
     const-class v5, Landroid/graphics/drawable/BitmapDrawable;
 
-    invoke-virtual {v0, v13, v6, v5, v11}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v3, v13, v6, v5, v11}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v3
 
     new-instance v11, Lcom/bumptech/glide/load/resource/bitmap/BitmapDrawableDecoder;
 
     invoke-direct {v11, v4, v12}, Lcom/bumptech/glide/load/resource/bitmap/BitmapDrawableDecoder;-><init>(Landroid/content/res/Resources;Lcom/bumptech/glide/load/ResourceDecoder;)V
 
-    invoke-virtual {v0, v13, v15, v5, v11}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v3, v13, v15, v5, v11}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v3
 
     new-instance v11, Lcom/bumptech/glide/load/resource/bitmap/BitmapDrawableDecoder;
 
     invoke-direct {v11, v4, v10}, Lcom/bumptech/glide/load/resource/bitmap/BitmapDrawableDecoder;-><init>(Landroid/content/res/Resources;Lcom/bumptech/glide/load/ResourceDecoder;)V
 
-    invoke-virtual {v0, v13, v3, v5, v11}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v3, v13, v0, v5, v11}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v3
 
     new-instance v10, Lcom/bumptech/glide/load/resource/bitmap/BitmapDrawableEncoder;
 
     invoke-direct {v10, v1, v2}, Lcom/bumptech/glide/load/resource/bitmap/BitmapDrawableEncoder;-><init>(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;Lcom/bumptech/glide/load/ResourceEncoder;)V
 
-    invoke-virtual {v0, v5, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceEncoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v3, v5, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceEncoder;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
-    new-instance v2, Lcom/bumptech/glide/load/resource/gif/StreamGifDecoder;
+    new-instance v3, Lcom/bumptech/glide/load/resource/gif/StreamGifDecoder;
 
-    move-object v10, v3
+    move-object/from16 v10, p5
 
-    move-object/from16 v3, p5
-
-    invoke-direct {v2, v7, v8, v3}, Lcom/bumptech/glide/load/resource/gif/StreamGifDecoder;-><init>(Ljava/util/List;Lcom/bumptech/glide/load/ResourceDecoder;Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;)V
+    invoke-direct {v3, v7, v8, v10}, Lcom/bumptech/glide/load/resource/gif/StreamGifDecoder;-><init>(Ljava/util/List;Lcom/bumptech/glide/load/ResourceDecoder;Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;)V
 
     const-string v7, "Gif"
 
     const-class v11, Lcom/bumptech/glide/load/resource/gif/GifDrawable;
 
-    invoke-virtual {v0, v7, v15, v11, v2}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v7, v6, v11, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
-
-    move-result-object v0
-
-    new-instance v2, Lcom/bumptech/glide/load/resource/gif/GifDrawableEncoder;
-
-    invoke-direct {v2}, Lcom/bumptech/glide/load/resource/gif/GifDrawableEncoder;-><init>()V
-
-    invoke-virtual {v0, v11, v2}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceEncoder;)Lcom/bumptech/glide/Registry;
-
-    move-result-object v0
-
-    invoke-static {}, Lcom/bumptech/glide/load/model/UnitModelLoader$Factory;->getInstance()Lcom/bumptech/glide/load/model/UnitModelLoader$Factory;
+    invoke-virtual {v2, v7, v15, v11, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
 
     move-result-object v2
 
+    invoke-virtual {v2, v7, v6, v11, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
+
+    move-result-object v2
+
+    new-instance v3, Lcom/bumptech/glide/load/resource/gif/GifDrawableEncoder;
+
+    invoke-direct {v3}, Lcom/bumptech/glide/load/resource/gif/GifDrawableEncoder;-><init>()V
+
+    invoke-virtual {v2, v11, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceEncoder;)Lcom/bumptech/glide/Registry;
+
+    move-result-object v2
+
+    invoke-static {}, Lcom/bumptech/glide/load/model/UnitModelLoader$Factory;->getInstance()Lcom/bumptech/glide/load/model/UnitModelLoader$Factory;
+
+    move-result-object v3
+
     const-class v7, Lcom/bumptech/glide/gifdecoder/GifDecoder;
 
-    invoke-virtual {v0, v7, v7, v2}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v7, v7, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
-    new-instance v2, Lcom/bumptech/glide/load/resource/gif/GifFrameResourceDecoder;
+    new-instance v3, Lcom/bumptech/glide/load/resource/gif/GifFrameResourceDecoder;
 
-    invoke-direct {v2, v1}, Lcom/bumptech/glide/load/resource/gif/GifFrameResourceDecoder;-><init>(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)V
+    invoke-direct {v3, v1}, Lcom/bumptech/glide/load/resource/gif/GifFrameResourceDecoder;-><init>(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)V
 
-    invoke-virtual {v0, v9, v7, v14, v2}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v9, v7, v14, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
-    const-class v2, Landroid/net/Uri;
+    const-class v3, Landroid/net/Uri;
 
     const-class v7, Landroid/graphics/drawable/Drawable;
 
     move-object/from16 v8, v19
 
-    invoke-virtual {v0, v2, v7, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v3, v7, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
     new-instance v9, Lcom/bumptech/glide/load/resource/bitmap/ResourceBitmapDecoder;
 
     invoke-direct {v9, v8, v1}, Lcom/bumptech/glide/load/resource/bitmap/ResourceBitmapDecoder;-><init>(Lcom/bumptech/glide/load/resource/drawable/ResourceDrawableDecoder;Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)V
 
-    invoke-virtual {v0, v2, v14, v9}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v3, v14, v9}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
     new-instance v8, Lcom/bumptech/glide/load/resource/bytes/ByteBufferRewinder$Factory;
 
     invoke-direct {v8}, Lcom/bumptech/glide/load/resource/bytes/ByteBufferRewinder$Factory;-><init>()V
 
-    invoke-virtual {v0, v8}, Lcom/bumptech/glide/Registry;->register(Lcom/bumptech/glide/load/data/DataRewinder$Factory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v8}, Lcom/bumptech/glide/Registry;->register(Lcom/bumptech/glide/load/data/DataRewinder$Factory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
     new-instance v8, Lcom/bumptech/glide/load/model/ByteBufferFileLoader$Factory;
 
@@ -493,61 +493,61 @@
 
     const-class v9, Ljava/io/File;
 
-    invoke-virtual {v0, v9, v6, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v9, v6, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
     new-instance v8, Lcom/bumptech/glide/load/model/FileLoader$StreamFactory;
 
     invoke-direct {v8}, Lcom/bumptech/glide/load/model/FileLoader$StreamFactory;-><init>()V
 
-    invoke-virtual {v0, v9, v15, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v9, v15, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
     new-instance v8, Lcom/bumptech/glide/load/resource/file/FileDecoder;
 
     invoke-direct {v8}, Lcom/bumptech/glide/load/resource/file/FileDecoder;-><init>()V
 
-    invoke-virtual {v0, v9, v9, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v9, v9, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/ResourceDecoder;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
     new-instance v8, Lcom/bumptech/glide/load/model/FileLoader$FileDescriptorFactory;
 
     invoke-direct {v8}, Lcom/bumptech/glide/load/model/FileLoader$FileDescriptorFactory;-><init>()V
 
-    invoke-virtual {v0, v9, v10, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v9, v0, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
     invoke-static {}, Lcom/bumptech/glide/load/model/UnitModelLoader$Factory;->getInstance()Lcom/bumptech/glide/load/model/UnitModelLoader$Factory;
 
     move-result-object v8
 
-    invoke-virtual {v0, v9, v9, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v9, v9, v8}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
     new-instance v8, Lcom/bumptech/glide/load/data/InputStreamRewinder$Factory;
 
-    invoke-direct {v8, v3}, Lcom/bumptech/glide/load/data/InputStreamRewinder$Factory;-><init>(Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;)V
+    invoke-direct {v8, v10}, Lcom/bumptech/glide/load/data/InputStreamRewinder$Factory;-><init>(Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;)V
 
-    invoke-virtual {v0, v8}, Lcom/bumptech/glide/Registry;->register(Lcom/bumptech/glide/load/data/DataRewinder$Factory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v8}, Lcom/bumptech/glide/Registry;->register(Lcom/bumptech/glide/load/data/DataRewinder$Factory;)Lcom/bumptech/glide/Registry;
 
     invoke-static {}, Lcom/bumptech/glide/load/data/ParcelFileDescriptorRewinder;->isSupported()Z
 
-    move-result v0
+    move-result v2
 
-    if-eqz v0, :cond_2
+    if-eqz v2, :cond_2
 
-    new-instance v0, Lcom/bumptech/glide/load/data/ParcelFileDescriptorRewinder$Factory;
+    new-instance v2, Lcom/bumptech/glide/load/data/ParcelFileDescriptorRewinder$Factory;
 
-    invoke-direct {v0}, Lcom/bumptech/glide/load/data/ParcelFileDescriptorRewinder$Factory;-><init>()V
+    invoke-direct {v2}, Lcom/bumptech/glide/load/data/ParcelFileDescriptorRewinder$Factory;-><init>()V
 
     move-object/from16 v8, v20
 
-    invoke-virtual {v8, v0}, Lcom/bumptech/glide/Registry;->register(Lcom/bumptech/glide/load/data/DataRewinder$Factory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v8, v2}, Lcom/bumptech/glide/Registry;->register(Lcom/bumptech/glide/load/data/DataRewinder$Factory;)Lcom/bumptech/glide/Registry;
 
     goto :goto_1
 
@@ -555,17 +555,17 @@
     move-object/from16 v8, v20
 
     :goto_1
-    sget-object v0, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+    sget-object v2, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
     move-object/from16 v12, v18
 
-    invoke-virtual {v8, v0, v15, v12}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v8, v2, v15, v12}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
     move-result-object v13
 
-    move-object/from16 v3, v17
+    move-object/from16 v10, v17
 
-    invoke-virtual {v13, v0, v10, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v13, v2, v0, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
     move-result-object v13
 
@@ -577,157 +577,157 @@
 
     move-result-object v12
 
-    invoke-virtual {v12, v11, v10, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v12, v11, v0, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v3
+    move-result-object v10
 
     move-object/from16 v12, v16
 
-    invoke-virtual {v3, v11, v2, v12}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v10, v11, v3, v12}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v3
+    move-result-object v10
 
     move-object/from16 v13, p3
 
     move-object/from16 v1, v21
 
-    invoke-virtual {v3, v0, v1, v13}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v10, v2, v1, v13}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v3
+    move-result-object v10
 
-    invoke-virtual {v3, v11, v1, v13}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v10, v11, v1, v13}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v3
+    move-result-object v10
 
-    invoke-virtual {v3, v0, v2, v12}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v10, v2, v3, v12}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
-    new-instance v3, Lcom/bumptech/glide/load/model/DataUrlLoader$StreamFactory;
+    new-instance v10, Lcom/bumptech/glide/load/model/DataUrlLoader$StreamFactory;
 
-    invoke-direct {v3}, Lcom/bumptech/glide/load/model/DataUrlLoader$StreamFactory;-><init>()V
+    invoke-direct {v10}, Lcom/bumptech/glide/load/model/DataUrlLoader$StreamFactory;-><init>()V
 
     const-class v11, Ljava/lang/String;
 
-    invoke-virtual {v0, v11, v15, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v11, v15, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
-    new-instance v3, Lcom/bumptech/glide/load/model/DataUrlLoader$StreamFactory;
+    new-instance v10, Lcom/bumptech/glide/load/model/DataUrlLoader$StreamFactory;
 
-    invoke-direct {v3}, Lcom/bumptech/glide/load/model/DataUrlLoader$StreamFactory;-><init>()V
+    invoke-direct {v10}, Lcom/bumptech/glide/load/model/DataUrlLoader$StreamFactory;-><init>()V
 
-    invoke-virtual {v0, v2, v15, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v3, v15, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
-    new-instance v3, Lcom/bumptech/glide/load/model/StringLoader$StreamFactory;
+    new-instance v10, Lcom/bumptech/glide/load/model/StringLoader$StreamFactory;
 
-    invoke-direct {v3}, Lcom/bumptech/glide/load/model/StringLoader$StreamFactory;-><init>()V
+    invoke-direct {v10}, Lcom/bumptech/glide/load/model/StringLoader$StreamFactory;-><init>()V
 
-    invoke-virtual {v0, v11, v15, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v11, v15, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
-    new-instance v3, Lcom/bumptech/glide/load/model/StringLoader$FileDescriptorFactory;
+    new-instance v10, Lcom/bumptech/glide/load/model/StringLoader$FileDescriptorFactory;
 
-    invoke-direct {v3}, Lcom/bumptech/glide/load/model/StringLoader$FileDescriptorFactory;-><init>()V
+    invoke-direct {v10}, Lcom/bumptech/glide/load/model/StringLoader$FileDescriptorFactory;-><init>()V
 
-    invoke-virtual {v0, v11, v10, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v11, v0, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
-    new-instance v3, Lcom/bumptech/glide/load/model/StringLoader$AssetFileDescriptorFactory;
+    new-instance v10, Lcom/bumptech/glide/load/model/StringLoader$AssetFileDescriptorFactory;
 
-    invoke-direct {v3}, Lcom/bumptech/glide/load/model/StringLoader$AssetFileDescriptorFactory;-><init>()V
+    invoke-direct {v10}, Lcom/bumptech/glide/load/model/StringLoader$AssetFileDescriptorFactory;-><init>()V
 
-    invoke-virtual {v0, v11, v1, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v11, v1, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
-    new-instance v3, Lcom/bumptech/glide/load/model/stream/HttpUriLoader$Factory;
+    new-instance v10, Lcom/bumptech/glide/load/model/stream/HttpUriLoader$Factory;
 
-    invoke-direct {v3}, Lcom/bumptech/glide/load/model/stream/HttpUriLoader$Factory;-><init>()V
+    invoke-direct {v10}, Lcom/bumptech/glide/load/model/stream/HttpUriLoader$Factory;-><init>()V
 
-    invoke-virtual {v0, v2, v15, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v3, v15, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
-    new-instance v3, Lcom/bumptech/glide/load/model/AssetUriLoader$StreamFactory;
-
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
-
-    move-result-object v11
-
-    invoke-direct {v3, v11}, Lcom/bumptech/glide/load/model/AssetUriLoader$StreamFactory;-><init>(Landroid/content/res/AssetManager;)V
-
-    invoke-virtual {v0, v2, v15, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
-
-    move-result-object v0
-
-    new-instance v3, Lcom/bumptech/glide/load/model/AssetUriLoader$FileDescriptorFactory;
+    new-instance v10, Lcom/bumptech/glide/load/model/AssetUriLoader$StreamFactory;
 
     invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
 
     move-result-object v11
 
-    invoke-direct {v3, v11}, Lcom/bumptech/glide/load/model/AssetUriLoader$FileDescriptorFactory;-><init>(Landroid/content/res/AssetManager;)V
+    invoke-direct {v10, v11}, Lcom/bumptech/glide/load/model/AssetUriLoader$StreamFactory;-><init>(Landroid/content/res/AssetManager;)V
 
-    invoke-virtual {v0, v2, v10, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v3, v15, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
-    new-instance v3, Lcom/bumptech/glide/load/model/stream/MediaStoreImageThumbLoader$Factory;
+    new-instance v10, Lcom/bumptech/glide/load/model/AssetUriLoader$FileDescriptorFactory;
+
+    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+
+    move-result-object v11
+
+    invoke-direct {v10, v11}, Lcom/bumptech/glide/load/model/AssetUriLoader$FileDescriptorFactory;-><init>(Landroid/content/res/AssetManager;)V
+
+    invoke-virtual {v2, v3, v0, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+
+    move-result-object v2
+
+    new-instance v10, Lcom/bumptech/glide/load/model/stream/MediaStoreImageThumbLoader$Factory;
 
     move-object/from16 v11, p1
 
-    invoke-direct {v3, v11}, Lcom/bumptech/glide/load/model/stream/MediaStoreImageThumbLoader$Factory;-><init>(Landroid/content/Context;)V
+    invoke-direct {v10, v11}, Lcom/bumptech/glide/load/model/stream/MediaStoreImageThumbLoader$Factory;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {v0, v2, v15, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v3, v15, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
-    new-instance v3, Lcom/bumptech/glide/load/model/stream/MediaStoreVideoThumbLoader$Factory;
+    new-instance v10, Lcom/bumptech/glide/load/model/stream/MediaStoreVideoThumbLoader$Factory;
 
-    invoke-direct {v3, v11}, Lcom/bumptech/glide/load/model/stream/MediaStoreVideoThumbLoader$Factory;-><init>(Landroid/content/Context;)V
+    invoke-direct {v10, v11}, Lcom/bumptech/glide/load/model/stream/MediaStoreVideoThumbLoader$Factory;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {v0, v2, v15, v3}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v3, v15, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    new-instance v0, Lcom/bumptech/glide/load/model/stream/QMediaStoreUriLoader$InputStreamFactory;
+    new-instance v2, Lcom/bumptech/glide/load/model/stream/QMediaStoreUriLoader$InputStreamFactory;
 
-    invoke-direct {v0, v11}, Lcom/bumptech/glide/load/model/stream/QMediaStoreUriLoader$InputStreamFactory;-><init>(Landroid/content/Context;)V
+    invoke-direct {v2, v11}, Lcom/bumptech/glide/load/model/stream/QMediaStoreUriLoader$InputStreamFactory;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {v8, v2, v15, v0}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v8, v3, v15, v2}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    new-instance v0, Lcom/bumptech/glide/load/model/stream/QMediaStoreUriLoader$FileDescriptorFactory;
+    new-instance v2, Lcom/bumptech/glide/load/model/stream/QMediaStoreUriLoader$FileDescriptorFactory;
 
-    invoke-direct {v0, v11}, Lcom/bumptech/glide/load/model/stream/QMediaStoreUriLoader$FileDescriptorFactory;-><init>(Landroid/content/Context;)V
+    invoke-direct {v2, v11}, Lcom/bumptech/glide/load/model/stream/QMediaStoreUriLoader$FileDescriptorFactory;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {v8, v2, v10, v0}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v8, v3, v0, v2}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    new-instance v0, Lcom/bumptech/glide/load/model/UriLoader$StreamFactory;
+    new-instance v2, Lcom/bumptech/glide/load/model/UriLoader$StreamFactory;
 
-    move-object/from16 v3, p13
+    move-object/from16 v10, p13
 
-    invoke-direct {v0, v3}, Lcom/bumptech/glide/load/model/UriLoader$StreamFactory;-><init>(Landroid/content/ContentResolver;)V
+    invoke-direct {v2, v10}, Lcom/bumptech/glide/load/model/UriLoader$StreamFactory;-><init>(Landroid/content/ContentResolver;)V
 
-    invoke-virtual {v8, v2, v15, v0}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v8, v3, v15, v2}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
-    move-result-object v0
+    move-result-object v2
 
     new-instance v12, Lcom/bumptech/glide/load/model/UriLoader$FileDescriptorFactory;
 
-    invoke-direct {v12, v3}, Lcom/bumptech/glide/load/model/UriLoader$FileDescriptorFactory;-><init>(Landroid/content/ContentResolver;)V
+    invoke-direct {v12, v10}, Lcom/bumptech/glide/load/model/UriLoader$FileDescriptorFactory;-><init>(Landroid/content/ContentResolver;)V
 
-    invoke-virtual {v0, v2, v10, v12}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v2, v3, v0, v12}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
     move-result-object v0
 
-    new-instance v10, Lcom/bumptech/glide/load/model/UriLoader$AssetFileDescriptorFactory;
+    new-instance v2, Lcom/bumptech/glide/load/model/UriLoader$AssetFileDescriptorFactory;
 
-    invoke-direct {v10, v3}, Lcom/bumptech/glide/load/model/UriLoader$AssetFileDescriptorFactory;-><init>(Landroid/content/ContentResolver;)V
+    invoke-direct {v2, v10}, Lcom/bumptech/glide/load/model/UriLoader$AssetFileDescriptorFactory;-><init>(Landroid/content/ContentResolver;)V
 
-    invoke-virtual {v0, v2, v1, v10}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v0, v3, v1, v2}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
     move-result-object v0
 
@@ -735,7 +735,7 @@
 
     invoke-direct {v1}, Lcom/bumptech/glide/load/model/UrlUriLoader$StreamFactory;-><init>()V
 
-    invoke-virtual {v0, v2, v15, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v0, v3, v15, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
     move-result-object v0
 
@@ -743,9 +743,9 @@
 
     invoke-direct {v1}, Lcom/bumptech/glide/load/model/stream/UrlLoader$StreamFactory;-><init>()V
 
-    const-class v3, Ljava/net/URL;
+    const-class v2, Ljava/net/URL;
 
-    invoke-virtual {v0, v3, v15, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v0, v2, v15, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
     move-result-object v0
 
@@ -753,7 +753,7 @@
 
     invoke-direct {v1, v11}, Lcom/bumptech/glide/load/model/MediaStoreFileLoader$Factory;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {v0, v2, v9, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v0, v3, v9, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
     move-result-object v0
 
@@ -761,9 +761,9 @@
 
     invoke-direct {v1}, Lcom/bumptech/glide/load/model/stream/HttpGlideUrlLoader$Factory;-><init>()V
 
-    const-class v3, Lcom/bumptech/glide/load/model/GlideUrl;
+    const-class v2, Lcom/bumptech/glide/load/model/GlideUrl;
 
-    invoke-virtual {v0, v3, v15, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v0, v2, v15, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
     move-result-object v0
 
@@ -771,9 +771,9 @@
 
     invoke-direct {v1}, Lcom/bumptech/glide/load/model/ByteArrayLoader$ByteBufferFactory;-><init>()V
 
-    const-class v3, [B
+    const-class v2, [B
 
-    invoke-virtual {v0, v3, v6, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v0, v2, v6, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
     move-result-object v0
 
@@ -781,7 +781,7 @@
 
     invoke-direct {v1}, Lcom/bumptech/glide/load/model/ByteArrayLoader$StreamFactory;-><init>()V
 
-    invoke-virtual {v0, v3, v15, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v0, v2, v15, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
     move-result-object v0
 
@@ -789,7 +789,7 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v2, v2, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v0, v3, v3, v1}, Lcom/bumptech/glide/Registry;->append(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/model/ModelLoaderFactory;)Lcom/bumptech/glide/Registry;
 
     move-result-object v0
 
@@ -819,27 +819,27 @@
 
     move-object/from16 v1, p6
 
-    invoke-virtual {v0, v14, v3, v1}, Lcom/bumptech/glide/Registry;->register(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/resource/transcode/ResourceTranscoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v0, v14, v2, v1}, Lcom/bumptech/glide/Registry;->register(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/resource/transcode/ResourceTranscoder;)Lcom/bumptech/glide/Registry;
 
     move-result-object v0
 
-    new-instance v2, Lcom/bumptech/glide/load/resource/transcode/DrawableBytesTranscoder;
+    new-instance v3, Lcom/bumptech/glide/load/resource/transcode/DrawableBytesTranscoder;
 
     move-object/from16 v9, p4
 
     move-object/from16 v10, p7
 
-    invoke-direct {v2, v9, v1, v10}, Lcom/bumptech/glide/load/resource/transcode/DrawableBytesTranscoder;-><init>(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;Lcom/bumptech/glide/load/resource/transcode/ResourceTranscoder;Lcom/bumptech/glide/load/resource/transcode/ResourceTranscoder;)V
+    invoke-direct {v3, v9, v1, v10}, Lcom/bumptech/glide/load/resource/transcode/DrawableBytesTranscoder;-><init>(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;Lcom/bumptech/glide/load/resource/transcode/ResourceTranscoder;Lcom/bumptech/glide/load/resource/transcode/ResourceTranscoder;)V
 
-    invoke-virtual {v0, v7, v3, v2}, Lcom/bumptech/glide/Registry;->register(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/resource/transcode/ResourceTranscoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v0, v7, v2, v3}, Lcom/bumptech/glide/Registry;->register(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/resource/transcode/ResourceTranscoder;)Lcom/bumptech/glide/Registry;
 
     move-result-object v0
 
     move-object/from16 v1, v17
 
-    invoke-virtual {v0, v1, v3, v10}, Lcom/bumptech/glide/Registry;->register(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/resource/transcode/ResourceTranscoder;)Lcom/bumptech/glide/Registry;
+    invoke-virtual {v0, v1, v2, v10}, Lcom/bumptech/glide/Registry;->register(Ljava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/load/resource/transcode/ResourceTranscoder;)Lcom/bumptech/glide/Registry;
 
-    invoke-static/range {p4 .. p4}, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder;->byteBuffer(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)Lcom/bumptech/glide/load/ResourceDecoder;
+    invoke-static {v9}, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder;->byteBuffer(Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;)Lcom/bumptech/glide/load/ResourceDecoder;
 
     move-result-object v0
 
@@ -855,33 +855,31 @@
 
     invoke-direct {v5}, Lcom/bumptech/glide/request/target/ImageViewTargetFactory;-><init>()V
 
-    new-instance v0, Lcom/bumptech/glide/GlideContext;
+    new-instance v1, Lcom/bumptech/glide/GlideContext;
 
-    move-object v1, v0
-
-    move-object/from16 v2, p1
+    move-object/from16 v9, p2
 
     move-object/from16 v3, p5
-
-    move-object v4, v8
 
     move-object/from16 v6, p9
 
     move-object/from16 v7, p10
 
-    move-object/from16 v8, p11
-
-    move-object/from16 v9, p2
-
     move/from16 v10, p12
+
+    move-object v4, v8
+
+    move-object v2, v11
 
     move/from16 v11, p8
 
+    move-object/from16 v8, p11
+
     invoke-direct/range {v1 .. v11}, Lcom/bumptech/glide/GlideContext;-><init>(Landroid/content/Context;Lcom/bumptech/glide/load/engine/bitmap_recycle/ArrayPool;Lcom/bumptech/glide/Registry;Lcom/bumptech/glide/request/target/ImageViewTargetFactory;Lcom/bumptech/glide/Glide$RequestOptionsFactory;Ljava/util/Map;Ljava/util/List;Lcom/bumptech/glide/load/engine/Engine;ZI)V
 
-    move-object/from16 v1, p0
+    move-object/from16 v0, p0
 
-    iput-object v0, v1, Lcom/bumptech/glide/Glide;->glideContext:Lcom/bumptech/glide/GlideContext;
+    iput-object v1, v0, Lcom/bumptech/glide/Glide;->glideContext:Lcom/bumptech/glide/GlideContext;
 
     return-void
 .end method
@@ -1027,47 +1025,35 @@
     .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_5
+    return-object p0
 
     :catch_0
     move-exception p0
+
+    invoke-static {p0}, Lcom/bumptech/glide/Glide;->throwIncorrectGlideModule(Ljava/lang/Exception;)V
 
     goto :goto_0
 
     :catch_1
     move-exception p0
 
-    goto :goto_1
+    invoke-static {p0}, Lcom/bumptech/glide/Glide;->throwIncorrectGlideModule(Ljava/lang/Exception;)V
+
+    goto :goto_0
 
     :catch_2
     move-exception p0
 
-    goto :goto_2
+    invoke-static {p0}, Lcom/bumptech/glide/Glide;->throwIncorrectGlideModule(Ljava/lang/Exception;)V
+
+    goto :goto_0
 
     :catch_3
     move-exception p0
 
-    goto :goto_3
-
-    :goto_0
     invoke-static {p0}, Lcom/bumptech/glide/Glide;->throwIncorrectGlideModule(Ljava/lang/Exception;)V
 
-    goto :goto_4
-
-    :goto_1
-    invoke-static {p0}, Lcom/bumptech/glide/Glide;->throwIncorrectGlideModule(Ljava/lang/Exception;)V
-
-    goto :goto_4
-
-    :goto_2
-    invoke-static {p0}, Lcom/bumptech/glide/Glide;->throwIncorrectGlideModule(Ljava/lang/Exception;)V
-
-    goto :goto_4
-
-    :goto_3
-    invoke-static {p0}, Lcom/bumptech/glide/Glide;->throwIncorrectGlideModule(Ljava/lang/Exception;)V
-
-    goto :goto_4
+    goto :goto_0
 
     :catch_4
     const/4 p0, 0x5
@@ -1085,10 +1071,9 @@
     invoke-static {v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_0
-    :goto_4
+    :goto_0
     const/4 p0, 0x0
 
-    :goto_5
     return-object p0
 .end method
 
@@ -1362,9 +1347,7 @@
     move-result-object p0
 
     .line 3
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     if-eqz p2, :cond_0
 
@@ -2144,9 +2127,9 @@
 
     if-eqz v1, :cond_0
 
-    monitor-exit v0
-
     const/4 p0, 0x1
+
+    monitor-exit v0
 
     return p0
 

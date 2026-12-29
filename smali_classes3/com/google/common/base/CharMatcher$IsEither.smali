@@ -51,19 +51,21 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
 .method public setBits(Ljava/util/BitSet;)V
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     iget-char v0, p0, Lcom/google/common/base/CharMatcher$IsEither;->match1:C
@@ -78,13 +80,21 @@
 .end method
 
 .method public toString()Ljava/lang/String;
-    .locals 4
+    .locals 2
 
-    iget-char v0, p0, Lcom/google/common/base/CharMatcher$IsEither;->match1:C
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    invoke-static {v0}, Lcom/google/common/base/CharMatcher;->access$100(C)Ljava/lang/String;
+    const-string v1, "CharMatcher.anyOf(\""
 
-    move-result-object v0
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-char v1, p0, Lcom/google/common/base/CharMatcher$IsEither;->match1:C
+
+    invoke-static {v1}, Lcom/google/common/base/CharMatcher;->access$100(C)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     iget-char p0, p0, Lcom/google/common/base/CharMatcher$IsEither;->match2:C
 
@@ -92,21 +102,13 @@
 
     move-result-object p0
 
-    const/16 v1, 0x15
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v1, v0}, LA/S;->d(ILjava/lang/String;)I
+    const-string p0, "\")"
 
-    move-result v1
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v1, p0}, LA/S;->d(ILjava/lang/String;)I
-
-    move-result v1
-
-    const-string v2, "CharMatcher.anyOf(\""
-
-    const-string v3, "\")"
-
-    invoke-static {v2, v0, p0, v1, v3}, LA/T;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

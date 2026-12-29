@@ -36,7 +36,7 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    sget p1, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->e0:I
+    sget p1, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->d0:I
 
     iget-object p0, p0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton$d;->a:Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
 
@@ -72,7 +72,7 @@
 .method public final onAnimationEnd(Landroid/animation/Animator;)V
     .locals 0
 
-    sget p1, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->e0:I
+    sget p1, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->d0:I
 
     iget-object p0, p0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton$d;->a:Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
 

@@ -317,7 +317,7 @@
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
-    goto :goto_0
+    return-object v2
 
     :catch_0
     move-exception p0
@@ -329,7 +329,6 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-object v2
 
     .line 9
@@ -353,21 +352,21 @@
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    goto :goto_1
+    goto :goto_0
 
     :catchall_0
     move-exception v1
 
-    goto :goto_3
+    goto :goto_2
 
     :catch_1
     move-exception v1
 
-    goto :goto_2
+    goto :goto_1
 
     .line 11
     :cond_1
-    :goto_1
+    :goto_0
     :try_start_3
     iget-object p0, p0, Lcom/xiaomi/onetrack/util/oaid/helpers/k;->c:Landroid/content/ServiceConnection;
 
@@ -375,7 +374,7 @@
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_2
 
-    goto :goto_5
+    goto :goto_4
 
     :catch_2
     move-exception p0
@@ -387,10 +386,10 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_5
+    goto :goto_4
 
     .line 13
-    :goto_2
+    :goto_1
     :try_start_4
     invoke-virtual {v1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
@@ -408,9 +407,9 @@
     :try_end_5
     .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_2
 
-    goto :goto_5
+    goto :goto_4
 
-    :goto_3
+    :goto_2
     :try_start_6
     iget-object p0, p0, Lcom/xiaomi/onetrack/util/oaid/helpers/k;->c:Landroid/content/ServiceConnection;
 
@@ -418,7 +417,7 @@
     :try_end_6
     .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_3
 
-    goto :goto_4
+    goto :goto_3
 
     :catch_3
     move-exception p0
@@ -431,10 +430,10 @@
     invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 16
-    :goto_4
+    :goto_3
     throw v1
 
     :cond_2
-    :goto_5
+    :goto_4
     return-object v2
 .end method

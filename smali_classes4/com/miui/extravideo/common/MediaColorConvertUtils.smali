@@ -39,16 +39,19 @@
 
     invoke-static/range {v1 .. v9}, Lcom/miui/extravideo/common/ColorConverterJNI;->convertYuv420spToYvu420sp(II[B[BIIIIZ)I
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget p3, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->videoWidth:I
+    move-object v3, p0
 
-    iget p2, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->videoHeight:I
+    move-object v4, p1
 
-    invoke-static {p3, p2, p0, p1}, Lcom/miui/extravideo/common/ColorConverterJNI;->convertYuv420pToYvu420sp(II[B[B)I
+    iget p0, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->videoWidth:I
 
-    :goto_0
+    iget p1, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->videoHeight:I
+
+    invoke-static {p0, p1, v3, v4}, Lcom/miui/extravideo/common/ColorConverterJNI;->convertYuv420pToYvu420sp(II[B[B)I
+
     return-void
 .end method
 

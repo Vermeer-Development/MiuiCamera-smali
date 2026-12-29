@@ -27,7 +27,7 @@
 
     invoke-virtual {p0, p1}, Lmiuix/appcompat/app/AppCompatActivity;->setContentView(I)V
 
-    invoke-static {p0}, Lr5/c;->f(Landroid/app/Activity;)Z
+    invoke-static {p0}, Lt5/c;->f(Landroid/app/Activity;)Z
 
     move-result p1
 
@@ -36,17 +36,17 @@
     return-void
 
     :cond_0
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result p1
 
     if-eqz p1, :cond_1
 
-    invoke-static {p0}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p0}, Lu0/b;->I(Landroid/content/Context;)V
 
     :cond_1
     invoke-virtual {p0}, Landroid/app/Activity;->getVolumeControlStream()I
@@ -63,7 +63,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {p1}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result p1
 
@@ -82,11 +82,11 @@
 
     if-eqz p1, :cond_3
 
-    const v0, 0x7f1407cc
+    const v0, 0x7f140896
 
     invoke-virtual {p1, v0}, Landroidx/appcompat/app/ActionBar;->setTitle(I)V
 
-    const v0, 0x7f1407df
+    const v0, 0x7f1408a9
 
     invoke-virtual {p0, v0}, Lcom/android/camera/fragment/music/LiveMusicActivity;->getString(I)Ljava/lang/String;
 
@@ -110,11 +110,11 @@
 
     const v3, 0x7f0b0477
 
-    invoke-static {v0, v3, v1, v2}, Ljc/z;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
+    invoke-static {v0, v3, v1, v2}, Llc/y;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
 
-    new-instance v0, Ls2/f;
+    new-instance v0, Lu2/f;
 
-    invoke-direct {v0, v1}, Ls2/f;-><init>(Lcom/android/camera/fragment/music/FragmentLiveMusicLocal;)V
+    invoke-direct {v0, v1}, Lu2/f;-><init>(Lcom/android/camera/fragment/music/FragmentLiveMusicLocal;)V
 
     invoke-virtual {p1, v0}, Lmiuix/appcompat/app/ActionBar;->a(Lmiuix/appcompat/app/e;)V
 
@@ -141,11 +141,11 @@
 
     invoke-super {p0}, Landroidx/fragment/app/FragmentActivity;->onPause()V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Le0/o;->V()V
+    invoke-virtual {p0}, Lg0/s;->V()V
 
     return-void
 .end method

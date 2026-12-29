@@ -126,7 +126,9 @@
 
     if-eq v0, p0, :cond_1
 
-    or-int/lit16 v1, v1, 0x800
+    or-int/lit16 p0, v1, 0x800
+
+    return p0
 
     :cond_1
     return v1
@@ -370,7 +372,7 @@
     .line 2
     invoke-interface {p1}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator$ItemAnimatorFinishedListener;->onAnimationsFinished()V
 
-    goto :goto_0
+    return v0
 
     .line 3
     :cond_0
@@ -379,7 +381,6 @@
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_1
-    :goto_0
     return v0
 .end method
 

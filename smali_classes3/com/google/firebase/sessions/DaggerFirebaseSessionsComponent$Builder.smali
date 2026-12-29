@@ -20,9 +20,9 @@
 # instance fields
 .field private appContext:Landroid/content/Context;
 
-.field private backgroundDispatcher:Lof/h;
+.field private backgroundDispatcher:Lrf/g;
 
-.field private blockingDispatcher:Lof/h;
+.field private blockingDispatcher:Lrf/g;
 
 .field private firebaseApp:Lcom/google/firebase/FirebaseApp;
 
@@ -86,7 +86,7 @@
     return-object p0
 .end method
 
-.method public backgroundDispatcher(Lof/h;)Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;
+.method public backgroundDispatcher(Lrf/g;)Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;
     .locals 0
 
     .line 2
@@ -94,25 +94,25 @@
 
     move-result-object p1
 
-    check-cast p1, Lof/h;
+    check-cast p1, Lrf/g;
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->backgroundDispatcher:Lof/h;
+    iput-object p1, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->backgroundDispatcher:Lrf/g;
 
     return-object p0
 .end method
 
-.method public bridge synthetic backgroundDispatcher(Lof/h;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;
+.method public bridge synthetic backgroundDispatcher(Lrf/g;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->backgroundDispatcher(Lof/h;)Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;
+    invoke-virtual {p0, p1}, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->backgroundDispatcher(Lrf/g;)Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public blockingDispatcher(Lof/h;)Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;
+.method public blockingDispatcher(Lrf/g;)Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;
     .locals 0
 
     .line 2
@@ -120,18 +120,18 @@
 
     move-result-object p1
 
-    check-cast p1, Lof/h;
+    check-cast p1, Lrf/g;
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->blockingDispatcher:Lof/h;
+    iput-object p1, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->blockingDispatcher:Lrf/g;
 
     return-object p0
 .end method
 
-.method public bridge synthetic blockingDispatcher(Lof/h;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;
+.method public bridge synthetic blockingDispatcher(Lrf/g;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->blockingDispatcher(Lof/h;)Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;
+    invoke-virtual {p0, p1}, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->blockingDispatcher(Lrf/g;)Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;
 
     move-result-object p0
 
@@ -147,13 +147,13 @@
 
     invoke-static {v0, v1}, Lcom/google/firebase/sessions/dagger/internal/Preconditions;->checkBuilderRequirement(Ljava/lang/Object;Ljava/lang/Class;)V
 
-    iget-object v0, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->backgroundDispatcher:Lof/h;
+    iget-object v0, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->backgroundDispatcher:Lrf/g;
 
-    const-class v1, Lof/h;
+    const-class v1, Lrf/g;
 
     invoke-static {v0, v1}, Lcom/google/firebase/sessions/dagger/internal/Preconditions;->checkBuilderRequirement(Ljava/lang/Object;Ljava/lang/Class;)V
 
-    iget-object v0, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->blockingDispatcher:Lof/h;
+    iget-object v0, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->blockingDispatcher:Lrf/g;
 
     invoke-static {v0, v1}, Lcom/google/firebase/sessions/dagger/internal/Preconditions;->checkBuilderRequirement(Ljava/lang/Object;Ljava/lang/Class;)V
 
@@ -175,13 +175,13 @@
 
     invoke-static {v0, v1}, Lcom/google/firebase/sessions/dagger/internal/Preconditions;->checkBuilderRequirement(Ljava/lang/Object;Ljava/lang/Class;)V
 
-    new-instance v0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$FirebaseSessionsComponentImpl;
+    new-instance v2, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$FirebaseSessionsComponentImpl;
 
     iget-object v3, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->appContext:Landroid/content/Context;
 
-    iget-object v4, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->backgroundDispatcher:Lof/h;
+    iget-object v4, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->backgroundDispatcher:Lrf/g;
 
-    iget-object v5, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->blockingDispatcher:Lof/h;
+    iget-object v5, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->blockingDispatcher:Lrf/g;
 
     iget-object v6, p0, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;->firebaseApp:Lcom/google/firebase/FirebaseApp;
 
@@ -191,11 +191,9 @@
 
     const/4 v9, 0x0
 
-    move-object v2, v0
+    invoke-direct/range {v2 .. v9}, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$FirebaseSessionsComponentImpl;-><init>(Landroid/content/Context;Lrf/g;Lrf/g;Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/installations/FirebaseInstallationsApi;Lcom/google/firebase/inject/Provider;Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$1;)V
 
-    invoke-direct/range {v2 .. v9}, Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$FirebaseSessionsComponentImpl;-><init>(Landroid/content/Context;Lof/h;Lof/h;Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/installations/FirebaseInstallationsApi;Lcom/google/firebase/inject/Provider;Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$1;)V
-
-    return-object v0
+    return-object v2
 .end method
 
 .method public firebaseApp(Lcom/google/firebase/FirebaseApp;)Lcom/google/firebase/sessions/DaggerFirebaseSessionsComponent$Builder;

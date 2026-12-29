@@ -3,22 +3,22 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Consumer;
+.implements Ljava/util/function/Predicate;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:LZ5/H;
+.field public final synthetic b:F
 
 
 # direct methods
-.method public synthetic constructor <init>(LZ5/H;I)V
+.method public synthetic constructor <init>(FI)V
     .locals 0
 
     iput p2, p0, LZ5/q;->a:I
 
-    iput-object p1, p0, LZ5/q;->b:LZ5/H;
+    iput p1, p0, LZ5/q;->b:F
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -27,197 +27,48 @@
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 2
+.method public final test(Ljava/lang/Object;)Z
+    .locals 1
 
-    iget-object v0, p0, LZ5/q;->b:LZ5/H;
+    iget v0, p0, LZ5/q;->a:I
 
-    iget p0, p0, LZ5/q;->a:I
+    packed-switch v0, :pswitch_data_0
 
-    check-cast p1, LZ5/a;
+    iget p0, p0, LZ5/q;->b:F
 
-    packed-switch p0, :pswitch_data_0
+    check-cast p1, Ljava/lang/Float;
 
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/adapter/HorizontalManuallyDualLensSliderDrawAdapter;->d(FLjava/lang/Float;)Z
 
-    move-result-object p0
+    move-result p0
 
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
+    return p0
 
-    move-result-object p1
+    :pswitch_0
+    check-cast p1, Ljava/lang/Float;
 
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
-    sget-object v1, LZ5/L;->a:[Landroid/hardware/camera2/params/MeteringRectangle;
+    move-result p1
+
+    iget p0, p0, LZ5/q;->b:F
+
+    cmpl-float p0, p1, p0
 
     if-nez p0, :cond_0
+
+    const/4 p0, 0x1
 
     goto :goto_0
 
     :cond_0
-    if-eqz p1, :cond_1
+    const/4 p0, 0x0
 
-    sget-object v1, Ln6/l;->o4:Ln6/K;
-
-    invoke-virtual {v1}, Ln6/K;->b()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {p1, v1}, LZ5/d;->B0(Ljava/lang/String;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_1
-
-    invoke-static {}, Lcom/android/camera2/compat/MiCameraCompat;->instance()Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
-
-    move-result-object p1
-
-    iget-object v0, v0, LZ5/I;->x3:[F
-
-    invoke-virtual {p1, p0, v0}, Lcom/android/camera2/compat/MiCameraCompatBaseImpl;->applyRotationMatrix(Landroid/hardware/camera2/CaptureRequest$Builder;[F)V
-
-    :cond_1
     :goto_0
-    return-void
-
-    :pswitch_0
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
-
-    move-result-object p0
-
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
-
-    move-result-object p1
-
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
-
-    sget-object v1, LZ5/L;->a:[Landroid/hardware/camera2/params/MeteringRectangle;
-
-    if-eqz p0, :cond_3
-
-    if-nez v0, :cond_2
-
-    goto :goto_1
-
-    :cond_2
-    if-eqz p1, :cond_3
-
-    sget-object v1, Ln6/l;->x2:Ln6/K;
-
-    invoke-virtual {v1}, Ln6/K;->b()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {p1, v1}, LZ5/d;->B0(Ljava/lang/String;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_3
-
-    iget p1, v0, LZ5/I;->n2:I
-
-    invoke-static {}, Lcom/android/camera2/compat/MiCameraCompat;->instance()Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p0, p1}, Lcom/android/camera2/compat/MiCameraCompatBaseImpl;->applyThermalLevel(Landroid/hardware/camera2/CaptureRequest$Builder;I)V
-
-    :cond_3
-    :goto_1
-    return-void
-
-    :pswitch_1
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
-
-    move-result-object p0
-
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
-
-    move-result-object p1
-
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
-
-    invoke-static {p1, v0, p0}, LZ5/L;->w0(LZ5/d;LZ5/I;Landroid/hardware/camera2/CaptureRequest$Builder;)V
-
-    return-void
-
-    :pswitch_2
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
-
-    move-result-object p0
-
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
-
-    move-result-object p1
-
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
-
-    invoke-static {p1, v0, p0}, LZ5/L;->F(LZ5/d;LZ5/I;Landroid/hardware/camera2/CaptureRequest$Builder;)V
-
-    return-void
-
-    :pswitch_3
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
-
-    move-result-object p0
-
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
-
-    move-result-object p1
-
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
-
-    invoke-static {p1, v0, p0}, LZ5/L;->p(LZ5/d;LZ5/I;Landroid/hardware/camera2/CaptureRequest$Builder;)V
-
-    return-void
-
-    :pswitch_4
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
-
-    move-result-object p0
-
-    iget-object p1, v0, LZ5/H;->a:LZ5/I;
-
-    sget-object v0, LZ5/L;->a:[Landroid/hardware/camera2/params/MeteringRectangle;
-
-    if-eqz p0, :cond_5
-
-    if-nez p1, :cond_4
-
-    goto :goto_2
-
-    :cond_4
-    iget-object v0, p1, LZ5/I;->l2:[Lo6/i$a;
-
-    if-eqz v0, :cond_5
-
-    invoke-static {}, Lcom/android/camera2/compat/MiCameraCompat;->instance()Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
-
-    move-result-object v0
-
-    iget-object p1, p1, LZ5/I;->l2:[Lo6/i$a;
-
-    invoke-virtual {v0, p0, p1}, Lcom/android/camera2/compat/MiCameraCompatBaseImpl;->applyOnTripodModeStatus(Landroid/hardware/camera2/CaptureRequest$Builder;[Lo6/i$a;)V
-
-    :cond_5
-    :goto_2
-    return-void
+    return p0
 
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

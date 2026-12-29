@@ -264,7 +264,7 @@
 
     const-string p2, " is negative."
 
-    invoke-static {p1, p3, p2}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p1, p2}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -716,7 +716,7 @@
 
     const-string v2, " sections."
 
-    invoke-static {v1, v0, v2}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 

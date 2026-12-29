@@ -190,7 +190,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_3
 
     invoke-virtual {p0, v0}, Lcom/google/protobuf/FieldSet$Builder;->getFieldAllowBuilders(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;)Ljava/lang/Object;
 
@@ -220,7 +220,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_6
+    if-eqz p1, :cond_2
 
     invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -235,19 +235,22 @@
     goto :goto_0
 
     :cond_2
+    return-void
+
+    :cond_3
     invoke-interface {v0}, Lcom/google/protobuf/FieldSet$FieldDescriptorLite;->getLiteJavaType()Lcom/google/protobuf/WireFormat$JavaType;
 
     move-result-object v1
 
     sget-object v2, Lcom/google/protobuf/WireFormat$JavaType;->MESSAGE:Lcom/google/protobuf/WireFormat$JavaType;
 
-    if-ne v1, v2, :cond_5
+    if-ne v1, v2, :cond_6
 
     invoke-virtual {p0, v0}, Lcom/google/protobuf/FieldSet$Builder;->getFieldAllowBuilders(Lcom/google/protobuf/FieldSet$FieldDescriptorLite;)Ljava/lang/Object;
 
     move-result-object v1
 
-    if-nez v1, :cond_3
+    if-nez v1, :cond_4
 
     iget-object p0, p0, Lcom/google/protobuf/FieldSet$Builder;->fields:Lcom/google/protobuf/SmallSortedMap;
 
@@ -257,12 +260,12 @@
 
     invoke-virtual {p0, v0, p1}, Lcom/google/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_1
+    return-void
 
-    :cond_3
+    :cond_4
     instance-of v2, v1, Lcom/google/protobuf/MessageLite$Builder;
 
-    if-eqz v2, :cond_4
+    if-eqz v2, :cond_5
 
     check-cast v1, Lcom/google/protobuf/MessageLite$Builder;
 
@@ -270,9 +273,9 @@
 
     invoke-interface {v0, v1, p1}, Lcom/google/protobuf/FieldSet$FieldDescriptorLite;->internalMergeFrom(Lcom/google/protobuf/MessageLite$Builder;Lcom/google/protobuf/MessageLite;)Lcom/google/protobuf/MessageLite$Builder;
 
-    goto :goto_1
+    return-void
 
-    :cond_4
+    :cond_5
     check-cast v1, Lcom/google/protobuf/MessageLite;
 
     invoke-interface {v1}, Lcom/google/protobuf/MessageLite;->toBuilder()Lcom/google/protobuf/MessageLite$Builder;
@@ -293,9 +296,9 @@
 
     invoke-virtual {p0, v0, p1}, Lcom/google/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_1
+    return-void
 
-    :cond_5
+    :cond_6
     iget-object p0, p0, Lcom/google/protobuf/FieldSet$Builder;->fields:Lcom/google/protobuf/SmallSortedMap;
 
     invoke-static {p1}, Lcom/google/protobuf/FieldSet;->access$700(Ljava/lang/Object;)Ljava/lang/Object;
@@ -304,8 +307,6 @@
 
     invoke-virtual {p0, v0, p1}, Lcom/google/protobuf/SmallSortedMap;->put(Ljava/lang/Comparable;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :cond_6
-    :goto_1
     return-void
 .end method
 
@@ -831,12 +832,11 @@
 
     invoke-virtual {v0}, Lcom/google/protobuf/SmallSortedMap;->makeImmutable()V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     invoke-static {v0}, Lcom/google/protobuf/FieldSet$Builder;->replaceBuilders(Lcom/google/protobuf/SmallSortedMap;)V
 
-    :goto_0
     return-object v0
 
     :cond_1
@@ -850,14 +850,13 @@
 
     if-eqz v0, :cond_2
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     invoke-static {p0}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -1050,12 +1049,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 
     :cond_1

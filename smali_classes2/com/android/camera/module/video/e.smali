@@ -9,7 +9,7 @@
 # instance fields
 .field public final synthetic a:Lcom/android/camera/module/video/g;
 
-.field public final synthetic b:LUe/c;
+.field public final synthetic b:LWe/c;
 
 .field public final synthetic c:I
 
@@ -21,14 +21,14 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/module/video/g;LUe/c;ILandroid/content/Context;IF)V
+.method public synthetic constructor <init>(Lcom/android/camera/module/video/g;LWe/c;ILandroid/content/Context;IF)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lcom/android/camera/module/video/e;->a:Lcom/android/camera/module/video/g;
 
-    iput-object p2, p0, Lcom/android/camera/module/video/e;->b:LUe/c;
+    iput-object p2, p0, Lcom/android/camera/module/video/e;->b:LWe/c;
 
     iput p3, p0, Lcom/android/camera/module/video/e;->c:I
 
@@ -46,15 +46,15 @@
 .method public final accept(Ljava/lang/Object;)V
     .locals 6
 
-    iget-object v0, p0, Lcom/android/camera/module/video/e;->b:LUe/c;
+    iget-object v0, p0, Lcom/android/camera/module/video/e;->b:LWe/c;
 
-    check-cast p1, LV3/f1;
+    check-cast p1, LX3/f1;
 
     iget-object v1, p0, Lcom/android/camera/module/video/e;->a:Lcom/android/camera/module/video/g;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-interface {p1}, LV3/f1;->getMishotTopSurface()Landroid/graphics/SurfaceTexture;
+    invoke-interface {p1}, LX3/f1;->getMishotTopSurface()Landroid/graphics/SurfaceTexture;
 
     move-result-object p1
 
@@ -66,25 +66,25 @@
 
     if-eqz p1, :cond_1
 
-    iget-object v2, v1, Lcom/android/camera/module/video/g;->b:LUe/f;
+    iget-object v2, v1, Lcom/android/camera/module/video/g;->b:LWe/f;
 
     const/4 v4, 0x0
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v2}, LUe/f;->d()Z
+    invoke-virtual {v2}, LWe/f;->d()Z
 
-    iput-object v4, v1, Lcom/android/camera/module/video/g;->b:LUe/f;
+    iput-object v4, v1, Lcom/android/camera/module/video/g;->b:LWe/f;
 
     :cond_0
     :try_start_0
-    new-instance v2, LUe/f;
+    new-instance v2, LWe/f;
 
     sget-object v5, Lcom/android/camera/module/video/g;->d:[I
 
-    invoke-direct {v2, v0, p1, v5}, LUe/f;-><init>(LUe/c;Landroid/graphics/SurfaceTexture;[I)V
+    invoke-direct {v2, v0, p1, v5}, LWe/f;-><init>(LWe/c;Landroid/graphics/SurfaceTexture;[I)V
 
-    iput-object v2, v1, Lcom/android/camera/module/video/g;->b:LUe/f;
+    iput-object v2, v1, Lcom/android/camera/module/video/g;->b:LWe/f;
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -93,20 +93,21 @@
     goto :goto_0
 
     :catch_0
-    iput-object v4, v1, Lcom/android/camera/module/video/g;->b:LUe/f;
+    iput-object v4, v1, Lcom/android/camera/module/video/g;->b:LWe/f;
 
     goto :goto_1
 
     :cond_1
     :goto_0
-    iget-object p1, v1, Lcom/android/camera/module/video/g;->b:LUe/f;
+    iget-object p1, v1, Lcom/android/camera/module/video/g;->b:LWe/f;
 
     if-nez p1, :cond_2
 
-    goto :goto_1
+    :goto_1
+    return-void
 
     :cond_2
-    invoke-virtual {p1}, LUe/f;->g()Z
+    invoke-virtual {p1}, LWe/f;->g()Z
 
     iget p1, p0, Lcom/android/camera/module/video/e;->c:I
 
@@ -188,10 +189,9 @@
 
     invoke-static {}, Landroid/opengl/GLES20;->glFlush()V
 
-    iget-object p0, v1, Lcom/android/camera/module/video/g;->b:LUe/f;
+    iget-object p0, v1, Lcom/android/camera/module/video/g;->b:LWe/f;
 
-    invoke-virtual {p0}, LUe/f;->h()Z
+    invoke-virtual {p0}, LWe/f;->h()Z
 
-    :goto_1
     return-void
 .end method

@@ -24,7 +24,7 @@
         "()V",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "db",
-        "Lkf/A;",
+        "Lnf/x;",
         "onPostMigrate",
         "(Landroidx/sqlite/db/SupportSQLiteDatabase;)V",
         "work-runtime_release"

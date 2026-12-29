@@ -60,7 +60,7 @@
 
     if-nez p0, :cond_0
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     :cond_0
     iget-object p0, v0, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->a:Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM;

@@ -34,9 +34,6 @@
         getter = "getErrorMessage"
         id = 0x2
     .end annotation
-
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
 .end field
 
 .field private final zzc:I
@@ -159,8 +156,6 @@
 
 .method public final zza()Ljava/lang/String;
     .locals 0
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
 
     iget-object p0, p0, Lcom/google/android/gms/common/zzq;->zzb:Ljava/lang/String;
 

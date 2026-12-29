@@ -122,49 +122,49 @@
     .line 7
     invoke-static/range {v2 .. v7}, Lcom/google/android/material/internal/ThemeEnforcement;->obtainStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
-    move-result-object p2
+    move-result-object p1
 
     .line 8
-    sget p3, Lcom/google/android/material/R$styleable;->CircularProgressIndicator_indicatorSize:I
+    sget p2, Lcom/google/android/material/R$styleable;->CircularProgressIndicator_indicatorSize:I
 
     .line 9
-    invoke-static {p1, p2, p3, v0}, Lcom/google/android/material/resources/MaterialResources;->getDimensionPixelSize(Landroid/content/Context;Landroid/content/res/TypedArray;II)I
+    invoke-static {v2, p1, p2, v0}, Lcom/google/android/material/resources/MaterialResources;->getDimensionPixelSize(Landroid/content/Context;Landroid/content/res/TypedArray;II)I
 
-    move-result p3
+    move-result p2
 
-    iget p4, p0, Lcom/google/android/material/progressindicator/BaseProgressIndicatorSpec;->trackThickness:I
+    iget p3, p0, Lcom/google/android/material/progressindicator/BaseProgressIndicatorSpec;->trackThickness:I
 
-    mul-int/lit8 p4, p4, 0x2
+    mul-int/lit8 p3, p3, 0x2
 
     .line 10
-    invoke-static {p3, p4}, Ljava/lang/Math;->max(II)I
+    invoke-static {p2, p3}, Ljava/lang/Math;->max(II)I
 
-    move-result p3
+    move-result p2
 
-    iput p3, p0, Lcom/google/android/material/progressindicator/CircularProgressIndicatorSpec;->indicatorSize:I
+    iput p2, p0, Lcom/google/android/material/progressindicator/CircularProgressIndicatorSpec;->indicatorSize:I
 
     .line 11
-    sget p3, Lcom/google/android/material/R$styleable;->CircularProgressIndicator_indicatorInset:I
+    sget p2, Lcom/google/android/material/R$styleable;->CircularProgressIndicator_indicatorInset:I
 
     .line 12
-    invoke-static {p1, p2, p3, v1}, Lcom/google/android/material/resources/MaterialResources;->getDimensionPixelSize(Landroid/content/Context;Landroid/content/res/TypedArray;II)I
+    invoke-static {v2, p1, p2, v1}, Lcom/google/android/material/resources/MaterialResources;->getDimensionPixelSize(Landroid/content/Context;Landroid/content/res/TypedArray;II)I
 
-    move-result p1
+    move-result p2
 
-    iput p1, p0, Lcom/google/android/material/progressindicator/CircularProgressIndicatorSpec;->indicatorInset:I
+    iput p2, p0, Lcom/google/android/material/progressindicator/CircularProgressIndicatorSpec;->indicatorInset:I
 
     .line 13
-    sget p1, Lcom/google/android/material/R$styleable;->CircularProgressIndicator_indicatorDirectionCircular:I
+    sget p2, Lcom/google/android/material/R$styleable;->CircularProgressIndicator_indicatorDirectionCircular:I
 
     .line 14
-    invoke-virtual {p2, p1, v8}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p1, p2, v8}, Landroid/content/res/TypedArray;->getInt(II)I
 
-    move-result p1
+    move-result p2
 
-    iput p1, p0, Lcom/google/android/material/progressindicator/CircularProgressIndicatorSpec;->indicatorDirection:I
+    iput p2, p0, Lcom/google/android/material/progressindicator/CircularProgressIndicatorSpec;->indicatorDirection:I
 
     .line 15
-    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 16
     invoke-virtual {p0}, Lcom/google/android/material/progressindicator/BaseProgressIndicatorSpec;->validateSpec()V

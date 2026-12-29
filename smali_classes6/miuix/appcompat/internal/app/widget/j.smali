@@ -7,13 +7,13 @@
 .method public abstract a(Lmiuix/view/a;)V
 .end method
 
-.method public abstract c(Z)V
+.method public abstract c(LQh/b;)V
 .end method
 
-.method public abstract e()V
+.method public abstract d(Z)V
 .end method
 
-.method public abstract g(LMh/b;)V
+.method public abstract f()V
 .end method
 
 .method public abstract getViewHeight()I

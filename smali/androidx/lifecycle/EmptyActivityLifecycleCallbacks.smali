@@ -20,7 +20,7 @@
         "activity",
         "Landroid/os/Bundle;",
         "savedInstanceState",
-        "Lkf/A;",
+        "Lnf/x;",
         "onActivityCreated",
         "(Landroid/app/Activity;Landroid/os/Bundle;)V",
         "onActivityStarted",
@@ -101,7 +101,7 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "outState"
+    const-string/jumbo p0, "outState"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

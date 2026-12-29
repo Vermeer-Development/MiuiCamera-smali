@@ -218,15 +218,7 @@
 
     invoke-virtual {v1, v0, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    goto :goto_0
-
-    :catch_0
-    move-exception v0
-
-    goto :goto_1
-
     :cond_0
-    :goto_0
     invoke-virtual {v1}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object v0
@@ -235,7 +227,9 @@
 
     return-object v0
 
-    :goto_1
+    :catch_0
+    move-exception v0
+
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "getDefaultAttributes exception:"
@@ -312,7 +306,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object v0
 
     :catch_0
     move-exception v1
@@ -338,6 +332,5 @@
     invoke-static {v2, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
-    :goto_0
     return-object v0
 .end method

@@ -70,7 +70,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     iget-object v0, p0, Lcom/xiaomi/onetrack/h/d/c;->c:Ljava/lang/String;
 
@@ -78,7 +78,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
 
     const-string v0, "su"
 
@@ -88,9 +88,15 @@
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-static {}, Lcom/xiaomi/onetrack/h/b/b;->a()Lcom/xiaomi/onetrack/h/b/b;
 
     move-result-object v0
@@ -107,6 +113,5 @@
 
     invoke-virtual {v0, v1, v2, v3, p0}, Lcom/xiaomi/onetrack/h/b/b;->a(Ljava/lang/String;ILjava/lang/String;I)V
 
-    :cond_1
     return-void
 .end method

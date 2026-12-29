@@ -15,10 +15,10 @@
         "delegate",
         "Lkotlin/Function1;",
         "Ljava/io/IOException;",
-        "Lkf/A;",
+        "Lnf/x;",
         "onException",
         "<init>",
-        "(Lokio/Sink;Lzf/l;)V",
+        "(Lokio/Sink;LCf/l;)V",
         "Lokio/Buffer;",
         "source",
         "",
@@ -28,9 +28,9 @@
         "flush",
         "()V",
         "close",
-        "Lzf/l;",
+        "LCf/l;",
         "getOnException",
-        "()Lzf/l;",
+        "()LCf/l;",
         "",
         "hasErrors",
         "Z",
@@ -49,12 +49,12 @@
 # instance fields
 .field private hasErrors:Z
 
-.field private final onException:Lzf/l;
+.field private final onException:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Ljava/io/IOException;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -62,16 +62,16 @@
 
 
 # direct methods
-.method public constructor <init>(Lokio/Sink;Lzf/l;)V
+.method public constructor <init>(Lokio/Sink;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lokio/Sink;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/io/IOException;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -86,7 +86,7 @@
 
     invoke-direct {p0, p1}, Lokio/ForwardingSink;-><init>(Lokio/Sink;)V
 
-    iput-object p2, p0, Lokhttp3/internal/cache/FaultHidingSink;->onException:Lzf/l;
+    iput-object p2, p0, Lokhttp3/internal/cache/FaultHidingSink;->onException:LCf/l;
 
     return-void
 .end method
@@ -100,7 +100,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     :try_start_0
@@ -108,7 +108,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -117,9 +117,9 @@
 
     iput-boolean v1, p0, Lokhttp3/internal/cache/FaultHidingSink;->hasErrors:Z
 
-    iget-object p0, p0, Lokhttp3/internal/cache/FaultHidingSink;->onException:Lzf/l;
+    iget-object p0, p0, Lokhttp3/internal/cache/FaultHidingSink;->onException:LCf/l;
 
-    invoke-interface {p0, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     :goto_0
     return-void
@@ -132,7 +132,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     :try_start_0
@@ -140,7 +140,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -149,27 +149,27 @@
 
     iput-boolean v1, p0, Lokhttp3/internal/cache/FaultHidingSink;->hasErrors:Z
 
-    iget-object p0, p0, Lokhttp3/internal/cache/FaultHidingSink;->onException:Lzf/l;
+    iget-object p0, p0, Lokhttp3/internal/cache/FaultHidingSink;->onException:LCf/l;
 
-    invoke-interface {p0, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     :goto_0
     return-void
 .end method
 
-.method public final getOnException()Lzf/l;
+.method public final getOnException()LCf/l;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lzf/l<",
+            "LCf/l<",
             "Ljava/io/IOException;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 
-    iget-object p0, p0, Lokhttp3/internal/cache/FaultHidingSink;->onException:Lzf/l;
+    iget-object p0, p0, Lokhttp3/internal/cache/FaultHidingSink;->onException:LCf/l;
 
     return-object p0
 .end method
@@ -177,7 +177,7 @@
 .method public write(Lokio/Buffer;J)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -195,7 +195,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p1
@@ -204,10 +204,9 @@
 
     iput-boolean p2, p0, Lokhttp3/internal/cache/FaultHidingSink;->hasErrors:Z
 
-    iget-object p0, p0, Lokhttp3/internal/cache/FaultHidingSink;->onException:Lzf/l;
+    iget-object p0, p0, Lokhttp3/internal/cache/FaultHidingSink;->onException:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    :goto_0
     return-void
 .end method

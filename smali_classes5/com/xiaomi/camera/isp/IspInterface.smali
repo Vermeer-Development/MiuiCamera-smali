@@ -78,7 +78,7 @@
 .end method
 
 .method private constructor <init>(Ljava/util/ArrayList;Landroid/view/Surface;Landroid/view/Surface;Landroid/view/Surface;ILandroid/os/Parcelable;Landroid/os/Handler;)V
-    .locals 10
+    .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -95,97 +95,81 @@
         }
     .end annotation
 
-    move-object v8, p0
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     new-instance v0, Ljava/lang/Object;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v0, v8, Lcom/xiaomi/camera/isp/IspInterface;->mContextLock:Ljava/lang/Object;
+    iput-object v0, p0, Lcom/xiaomi/camera/isp/IspInterface;->mContextLock:Ljava/lang/Object;
 
-    sget-object v9, Lcom/xiaomi/camera/isp/IspInterface;->TAG:Ljava/lang/String;
+    sget-object v0, Lcom/xiaomi/camera/isp/IspInterface;->TAG:Ljava/lang/String;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v1, "ctor: E "
+    const-string v2, "ctor: E "
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v9, v0}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    move-object v0, p1
-
-    iput-object v0, v8, Lcom/xiaomi/camera/isp/IspInterface;->mInputStreamList:Ljava/util/ArrayList;
-
-    move-object v0, p2
-
-    iput-object v0, v8, Lcom/xiaomi/camera/isp/IspInterface;->mPicOutputSurface:Landroid/view/Surface;
-
-    move-object v0, p3
-
-    iput-object v0, v8, Lcom/xiaomi/camera/isp/IspInterface;->mYuvOutputSurface:Landroid/view/Surface;
-
-    move-object v0, p4
-
-    iput-object v0, v8, Lcom/xiaomi/camera/isp/IspInterface;->mTuningOutputSurface:Landroid/view/Surface;
-
-    move-object/from16 v0, p6
-
-    iput-object v0, v8, Lcom/xiaomi/camera/isp/IspInterface;->mSettings:Landroid/os/Parcelable;
-
-    move-object/from16 v0, p7
-
-    iput-object v0, v8, Lcom/xiaomi/camera/isp/IspInterface;->mEventHandler:Landroid/os/Handler;
-
-    new-instance v1, Ljava/lang/ref/WeakReference;
-
-    invoke-direct {v1, p0}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
-
-    iget-object v2, v8, Lcom/xiaomi/camera/isp/IspInterface;->mInputStreamList:Ljava/util/ArrayList;
-
-    iget-object v3, v8, Lcom/xiaomi/camera/isp/IspInterface;->mPicOutputSurface:Landroid/view/Surface;
-
-    iget-object v4, v8, Lcom/xiaomi/camera/isp/IspInterface;->mYuvOutputSurface:Landroid/view/Surface;
-
-    iget-object v5, v8, Lcom/xiaomi/camera/isp/IspInterface;->mTuningOutputSurface:Landroid/view/Surface;
-
-    iget-object v7, v8, Lcom/xiaomi/camera/isp/IspInterface;->mSettings:Landroid/os/Parcelable;
-
-    move-object v0, p0
-
-    move v6, p5
-
-    invoke-direct/range {v0 .. v7}, Lcom/xiaomi/camera/isp/IspInterface;->nativeCreate(Ljava/lang/Object;Ljava/util/ArrayList;Landroid/view/Surface;Landroid/view/Surface;Landroid/view/Surface;ILandroid/os/Parcelable;)V
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "ctor: X "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
 
-    move-result v1
+    move-result v2
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-static {v9, v0}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v0, v1}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    iput-object p1, p0, Lcom/xiaomi/camera/isp/IspInterface;->mInputStreamList:Ljava/util/ArrayList;
+
+    iput-object p2, p0, Lcom/xiaomi/camera/isp/IspInterface;->mPicOutputSurface:Landroid/view/Surface;
+
+    iput-object p3, p0, Lcom/xiaomi/camera/isp/IspInterface;->mYuvOutputSurface:Landroid/view/Surface;
+
+    iput-object p4, p0, Lcom/xiaomi/camera/isp/IspInterface;->mTuningOutputSurface:Landroid/view/Surface;
+
+    iput-object p6, p0, Lcom/xiaomi/camera/isp/IspInterface;->mSettings:Landroid/os/Parcelable;
+
+    iput-object p7, p0, Lcom/xiaomi/camera/isp/IspInterface;->mEventHandler:Landroid/os/Handler;
+
+    new-instance p1, Ljava/lang/ref/WeakReference;
+
+    invoke-direct {p1, p0}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    iget-object p2, p0, Lcom/xiaomi/camera/isp/IspInterface;->mInputStreamList:Ljava/util/ArrayList;
+
+    iget-object p3, p0, Lcom/xiaomi/camera/isp/IspInterface;->mPicOutputSurface:Landroid/view/Surface;
+
+    iget-object p4, p0, Lcom/xiaomi/camera/isp/IspInterface;->mYuvOutputSurface:Landroid/view/Surface;
+
+    move p6, p5
+
+    iget-object p5, p0, Lcom/xiaomi/camera/isp/IspInterface;->mTuningOutputSurface:Landroid/view/Surface;
+
+    iget-object p7, p0, Lcom/xiaomi/camera/isp/IspInterface;->mSettings:Landroid/os/Parcelable;
+
+    invoke-direct/range {p0 .. p7}, Lcom/xiaomi/camera/isp/IspInterface;->nativeCreate(Ljava/lang/Object;Ljava/util/ArrayList;Landroid/view/Surface;Landroid/view/Surface;Landroid/view/Surface;ILandroid/os/Parcelable;)V
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string p2, "ctor: X "
+
+    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result p0
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v0, p0}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     return-void
 .end method
@@ -239,9 +223,7 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v0, Lcom/xiaomi/camera/isp/IspInterface;
-
-    move-object v1, v0
+    new-instance v1, Lcom/xiaomi/camera/isp/IspInterface;
 
     move-object v2, p0
 
@@ -259,7 +241,7 @@
 
     invoke-direct/range {v1 .. v8}, Lcom/xiaomi/camera/isp/IspInterface;-><init>(Ljava/util/ArrayList;Landroid/view/Surface;Landroid/view/Surface;Landroid/view/Surface;ILandroid/os/Parcelable;Landroid/os/Handler;)V
 
-    return-object v0
+    return-object v1
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -574,13 +556,13 @@
 
     const-string v1, " format="
 
-    invoke-static {p1, p2, p0, v0, v1}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, p0, v0, v1}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
     const-string p1, "]"
 
-    invoke-static {p0, p1, p3}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p0, p1, p3}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

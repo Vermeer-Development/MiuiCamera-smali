@@ -86,7 +86,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_0
     new-array v2, v0, [I
@@ -122,11 +122,10 @@
     goto :goto_0
 
     :cond_2
-    invoke-static {v3}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v3}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
     :array_0
@@ -190,7 +189,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_0
     new-array v2, v1, [I
@@ -226,11 +225,10 @@
     goto :goto_0
 
     :cond_2
-    invoke-static {v3}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v3}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
     :array_0

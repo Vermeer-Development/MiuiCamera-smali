@@ -85,7 +85,7 @@
 
     add-int v3, p1, v0
 
-    new-instance p1, Landroidx/emoji2/text/flatbuffer/FlexBuffers$Reference;
+    new-instance v1, Landroidx/emoji2/text/flatbuffer/FlexBuffers$Reference;
 
     iget-object v2, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffers$Object;->bb:Landroidx/emoji2/text/flatbuffer/ReadBuf;
 
@@ -95,11 +95,9 @@
 
     iget v6, p0, Landroidx/emoji2/text/flatbuffer/FlexBuffers$TypedVector;->elemType:I
 
-    move-object v1, p1
-
     invoke-direct/range {v1 .. v6}, Landroidx/emoji2/text/flatbuffer/FlexBuffers$Reference;-><init>(Landroidx/emoji2/text/flatbuffer/ReadBuf;IIII)V
 
-    return-object p1
+    return-object v1
 .end method
 
 .method public getElemType()I
@@ -119,11 +117,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

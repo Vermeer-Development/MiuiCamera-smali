@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement;->executeSqliteStatementWithRefCount(Lzf/l;)Ljava/lang/Object;
+    value = Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement;->executeSqliteStatementWithRefCount(LCf/l;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "TT;>;"
     }
@@ -48,10 +48,10 @@
 
 
 # instance fields
-.field final synthetic $block:Lzf/l;
+.field final synthetic $block:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroidx/sqlite/db/SupportSQLiteStatement;",
             "TT;>;"
         }
@@ -62,13 +62,13 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement;Lzf/l;)V
+.method public constructor <init>(Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement;LCf/l;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/sqlite/db/SupportSQLiteStatement;",
             "+TT;>;)V"
@@ -77,7 +77,7 @@
 
     iput-object p1, p0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement$executeSqliteStatementWithRefCount$1;->this$0:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement;
 
-    iput-object p2, p0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement$executeSqliteStatementWithRefCount$1;->$block:Lzf/l;
+    iput-object p2, p0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement$executeSqliteStatementWithRefCount$1;->$block:LCf/l;
 
     const/4 p1, 0x1
 
@@ -119,9 +119,9 @@
     invoke-static {v0, p1}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement;->access$doBinds(Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement;Landroidx/sqlite/db/SupportSQLiteStatement;)V
 
     .line 4
-    iget-object p0, p0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement$executeSqliteStatementWithRefCount$1;->$block:Lzf/l;
+    iget-object p0, p0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSqliteStatement$executeSqliteStatementWithRefCount$1;->$block:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 

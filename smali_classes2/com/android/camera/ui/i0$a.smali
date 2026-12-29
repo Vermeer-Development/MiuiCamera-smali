@@ -35,7 +35,7 @@
 
 # virtual methods
 .method public final run()V
-    .locals 9
+    .locals 5
 
     const/4 v0, 0x0
 
@@ -43,25 +43,21 @@
 
     iget-object v1, p0, Lcom/android/camera/ui/i0;->b:Lcom/android/camera/ui/RotateLayout;
 
-    new-instance v8, Lkc/a;
+    new-instance v2, Lmc/a;
 
-    const/4 v2, 0x1
+    const/4 v3, 0x1
 
-    new-array v6, v2, [Landroid/view/View;
+    new-array v3, v3, [Landroid/view/View;
 
-    aput-object v1, v6, v0
+    aput-object v1, v3, v0
 
-    const/4 v5, 0x0
+    const/4 v1, 0x7
 
-    const/4 v7, 0x7
+    const/4 v4, 0x0
 
-    const-wide/16 v3, 0x0
+    invoke-direct {v2, v4, v3, v1}, Lmc/a;-><init>(Lmj/j;[Landroid/view/View;I)V
 
-    move-object v2, v8
-
-    invoke-direct/range {v2 .. v7}, Lkc/a;-><init>(JLij/j;[Landroid/view/View;I)V
-
-    invoke-static {v8, v0}, Lkc/d;->c(Lkc/a;Z)Landroid/animation/ValueAnimator;
+    invoke-static {v2, v0}, Lmc/b;->d(Lmc/a;Z)Landroid/animation/ValueAnimator;
 
     iget-object v0, p0, Lcom/android/camera/ui/i0;->a:Landroid/view/ViewGroup;
 
@@ -69,11 +65,9 @@
 
     invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
-    const/4 v0, 0x0
+    iput-object v4, p0, Lcom/android/camera/ui/i0;->b:Lcom/android/camera/ui/RotateLayout;
 
-    iput-object v0, p0, Lcom/android/camera/ui/i0;->b:Lcom/android/camera/ui/RotateLayout;
-
-    sput-object v0, Lcom/android/camera/ui/i0;->e:Lcom/android/camera/ui/i0;
+    sput-object v4, Lcom/android/camera/ui/i0;->e:Lcom/android/camera/ui/i0;
 
     return-void
 .end method

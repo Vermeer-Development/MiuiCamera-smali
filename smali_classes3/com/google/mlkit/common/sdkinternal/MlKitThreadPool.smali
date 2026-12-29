@@ -44,9 +44,9 @@
 
     invoke-virtual {v1}, Ljava/lang/Runtime;->availableProcessors()I
 
-    move-result v4
+    move-result v3
 
-    new-instance v1, Ljava/util/concurrent/ThreadPoolExecutor;
+    new-instance v2, Ljava/util/concurrent/ThreadPoolExecutor;
 
     sget-object v7, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
 
@@ -60,17 +60,15 @@
 
     const-wide/16 v5, 0x3c
 
-    move-object v2, v1
-
-    move v3, v4
+    move v4, v3
 
     invoke-direct/range {v2 .. v9}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/ThreadFactory;)V
 
-    iput-object v1, p0, Lcom/google/mlkit/common/sdkinternal/MlKitThreadPool;->zzb:Ljava/util/concurrent/ThreadPoolExecutor;
+    iput-object v2, p0, Lcom/google/mlkit/common/sdkinternal/MlKitThreadPool;->zzb:Ljava/util/concurrent/ThreadPoolExecutor;
 
     const/4 p0, 0x1
 
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/ThreadPoolExecutor;->allowCoreThreadTimeOut(Z)V
+    invoke-virtual {v2, p0}, Ljava/util/concurrent/ThreadPoolExecutor;->allowCoreThreadTimeOut(Z)V
 
     return-void
 .end method

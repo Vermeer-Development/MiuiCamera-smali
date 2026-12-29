@@ -1033,20 +1033,12 @@
     .catch Lorg/apache/xmlbeans/XmlException; {:try_start_1 .. :try_end_1} :catch_2
     .catch Lorg/apache/poi/openxml4j/exceptions/OpenXML4JException; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_9
+    goto :goto_7
 
     :catch_1
     move-exception p0
 
-    goto :goto_7
-
-    :catch_2
-    move-exception p0
-
-    goto :goto_8
-
     .line 33
-    :goto_7
     new-instance v0, Ljava/io/IOException;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -1057,8 +1049,10 @@
 
     throw v0
 
+    :catch_2
+    move-exception p0
+
     .line 34
-    :goto_8
     new-instance v0, Ljava/io/IOException;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -1070,7 +1064,7 @@
     throw v0
 
     :catch_3
-    :goto_9
+    :goto_7
     add-int/lit8 v4, v4, 0x1
 
     goto :goto_6

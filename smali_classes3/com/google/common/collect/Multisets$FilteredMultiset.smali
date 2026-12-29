@@ -116,11 +116,7 @@
 .end method
 
 .method public count(Ljava/lang/Object;)I
-    .locals 2
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
+    .locals 1
 
     iget-object v0, p0, Lcom/google/common/collect/Multisets$FilteredMultiset;->unfiltered:Lcom/google/common/collect/Multiset;
 
@@ -128,9 +124,7 @@
 
     move-result v0
 
-    const/4 v1, 0x0
-
-    if-lez v0, :cond_1
+    if-lez v0, :cond_0
 
     iget-object p0, p0, Lcom/google/common/collect/Multisets$FilteredMultiset;->predicate:Lcom/google/common/base/Predicate;
 
@@ -140,16 +134,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
-
-    :cond_0
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_1
-    return v1
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public createElementSet()Ljava/util/Set;
@@ -283,10 +273,6 @@
 
 .method public remove(Ljava/lang/Object;I)I
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const-string v0, "occurrences"
 
@@ -313,11 +299,10 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

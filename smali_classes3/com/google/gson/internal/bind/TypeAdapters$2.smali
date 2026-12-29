@@ -130,7 +130,7 @@
     const-string p1, "Error: Expecting: bitset number value (1, 0), Found: "
 
     .line 10
-    invoke-static {p1, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

@@ -26,7 +26,7 @@
         "",
         "key",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "putValue",
         "(Landroid/os/PersistableBundle;Ljava/lang/String;Ljava/lang/Object;)V",
         "core-ktx_release"
@@ -89,7 +89,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/os/PersistableBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
     instance-of v0, p2, Ljava/lang/Boolean;
@@ -104,7 +104,7 @@
 
     invoke-static {p0, p1, p2}, Landroidx/core/os/PersistableBundleApi22ImplKt;->putBoolean(Landroid/os/PersistableBundle;Ljava/lang/String;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_1
     instance-of v0, p2, Ljava/lang/Double;
@@ -119,7 +119,7 @@
 
     invoke-virtual {p0, p1, v0, v1}, Landroid/os/PersistableBundle;->putDouble(Ljava/lang/String;D)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_2
     instance-of v0, p2, Ljava/lang/Integer;
@@ -134,7 +134,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/os/PersistableBundle;->putInt(Ljava/lang/String;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     instance-of v0, p2, Ljava/lang/Long;
@@ -149,7 +149,7 @@
 
     invoke-virtual {p0, p1, v0, v1}, Landroid/os/PersistableBundle;->putLong(Ljava/lang/String;J)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     instance-of v0, p2, Ljava/lang/String;
@@ -160,7 +160,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/os/PersistableBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     instance-of v0, p2, [Z
@@ -171,7 +171,7 @@
 
     invoke-static {p0, p1, p2}, Landroidx/core/os/PersistableBundleApi22ImplKt;->putBooleanArray(Landroid/os/PersistableBundle;Ljava/lang/String;[Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_6
     instance-of v0, p2, [D
@@ -182,7 +182,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/os/PersistableBundle;->putDoubleArray(Ljava/lang/String;[D)V
 
-    goto :goto_0
+    return-void
 
     :cond_7
     instance-of v0, p2, [I
@@ -193,7 +193,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/os/PersistableBundle;->putIntArray(Ljava/lang/String;[I)V
 
-    goto :goto_0
+    return-void
 
     :cond_8
     instance-of v0, p2, [J
@@ -204,7 +204,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/os/PersistableBundle;->putLongArray(Ljava/lang/String;[J)V
 
-    goto :goto_0
+    return-void
 
     :cond_9
     instance-of v0, p2, [Ljava/lang/Object;
@@ -237,7 +237,6 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/os/PersistableBundle;->putStringArray(Ljava/lang/String;[Ljava/lang/String;)V
 
-    :goto_0
     return-void
 
     :cond_a

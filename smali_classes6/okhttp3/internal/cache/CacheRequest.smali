@@ -14,7 +14,7 @@
         "Lokio/Sink;",
         "body",
         "()Lokio/Sink;",
-        "Lkf/A;",
+        "Lnf/x;",
         "abort",
         "()V",
         "okhttp"

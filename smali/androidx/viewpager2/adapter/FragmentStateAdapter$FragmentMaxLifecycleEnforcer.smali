@@ -181,7 +181,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     iget-object v0, p0, Landroidx/viewpager2/adapter/FragmentStateAdapter$FragmentMaxLifecycleEnforcer;->mViewPager:Landroidx/viewpager2/widget/ViewPager2;
@@ -192,7 +192,7 @@
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto/16 :goto_4
 
     :cond_1
     iget-object v0, p0, Landroidx/viewpager2/adapter/FragmentStateAdapter$FragmentMaxLifecycleEnforcer;->this$0:Landroidx/viewpager2/adapter/FragmentStateAdapter;
@@ -230,7 +230,7 @@
 
     if-lt v0, v1, :cond_3
 
-    return-void
+    goto/16 :goto_4
 
     :cond_3
     iget-object v1, p0, Landroidx/viewpager2/adapter/FragmentStateAdapter$FragmentMaxLifecycleEnforcer;->this$0:Landroidx/viewpager2/adapter/FragmentStateAdapter;
@@ -247,7 +247,7 @@
 
     if-nez p1, :cond_4
 
-    return-void
+    goto/16 :goto_4
 
     :cond_4
     iget-object p1, p0, Landroidx/viewpager2/adapter/FragmentStateAdapter$FragmentMaxLifecycleEnforcer;->this$0:Landroidx/viewpager2/adapter/FragmentStateAdapter;

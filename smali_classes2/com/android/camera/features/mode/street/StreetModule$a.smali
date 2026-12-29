@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/features/mode/street/StreetModule$a;
-.super Lv3/e;
+.super Lx3/f;
 .source "SourceFile"
 
 
@@ -24,7 +24,7 @@
 
     iput-object p1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-direct {p0, p2}, Lv3/e;-><init>(Lcom/android/camera/module/Camera2Module;)V
+    invoke-direct {p0, p2}, Lx3/f;-><init>(Lcom/android/camera/module/Camera2Module;)V
 
     return-void
 .end method
@@ -34,17 +34,17 @@
 .method public final checkDragBurstEnable(FFZ)Z
     .locals 0
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class p2, Lf0/n;
+    const-class p2, Lh0/o;
 
-    invoke-virtual {p1, p2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/n;
+    check-cast p1, Lh0/o;
 
     iget-object p0, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
@@ -52,7 +52,7 @@
 
     move-result p2
 
-    invoke-virtual {p1, p2}, Lf0/n;->isSwitchOn(I)Z
+    invoke-virtual {p1, p2}, Lh0/o;->isSwitchOn(I)Z
 
     move-result p1
 
@@ -63,11 +63,11 @@
     return p2
 
     :cond_0
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    iget-boolean p1, p1, Lf0/q0;->I:Z
+    iget-boolean p1, p1, Lh0/w0;->I:Z
 
     if-eqz p1, :cond_1
 
@@ -98,13 +98,13 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/features/mode/street/StreetModule;->access$1202(Lcom/android/camera/features/mode/street/StreetModule;Z)Z
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    iget-object p1, p1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p1, p1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->k7()Z
+    invoke-virtual {p1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->m7()Z
 
     move-result p1
 
@@ -121,13 +121,13 @@
     :cond_0
     iget-object p1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-static {p1}, Lcom/android/camera/features/mode/street/StreetModule;->access$1500(Lcom/android/camera/features/mode/street/StreetModule;)LV3/d1;
+    invoke-static {p1}, Lcom/android/camera/features/mode/street/StreetModule;->access$1500(Lcom/android/camera/features/mode/street/StreetModule;)LX3/d1;
 
     move-result-object p1
 
     const/16 v1, 0x8c
 
-    invoke-interface {p1, v1}, LV3/d1;->S8(I)I
+    invoke-interface {p1, v1}, LX3/d1;->O8(I)I
 
     move-result p1
 
@@ -145,11 +145,11 @@
     :goto_0
     iget-object v3, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-virtual {v3}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lv3/g;
+    invoke-virtual {v3}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lx3/i;
 
     move-result-object v3
 
-    iget-wide v3, v3, Lv3/g;->z:J
+    iget-wide v3, v3, Lx3/i;->z:J
 
     const-wide/16 v5, 0x0
 
@@ -167,7 +167,7 @@
 
     if-nez v3, :cond_5
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->S()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->S()Z
 
     move-result v3
 
@@ -188,11 +188,11 @@
     :cond_2
     iget-object v3, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-static {v3}, Lcom/android/camera/features/mode/street/StreetModule;->access$1600(Lcom/android/camera/features/mode/street/StreetModule;)LA/v3;
+    invoke-static {v3}, Lcom/android/camera/features/mode/street/StreetModule;->access$1600(Lcom/android/camera/features/mode/street/StreetModule;)LC/U2;
 
     move-result-object v3
 
-    invoke-virtual {v3}, LA/v3;->a()Z
+    invoke-virtual {v3}, LC/U2;->a()Z
 
     move-result v3
 
@@ -200,11 +200,11 @@
 
     iget-object v3, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-static {v3}, Lcom/android/camera/features/mode/street/StreetModule;->access$1700(Lcom/android/camera/features/mode/street/StreetModule;)Lv3/b;
+    invoke-static {v3}, Lcom/android/camera/features/mode/street/StreetModule;->access$1700(Lcom/android/camera/features/mode/street/StreetModule;)Lx3/b;
 
     move-result-object v3
 
-    iget-boolean v3, v3, Lv3/b;->c:Z
+    iget-boolean v3, v3, Lx3/b;->c:Z
 
     if-nez v3, :cond_5
 
@@ -219,9 +219,9 @@
 
     iget-object v3, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    iget-object v7, v3, Lcom/android/camera/module/Camera2Module;->mMultiCap:Lv3/r;
+    iget-object v7, v3, Lcom/android/camera/module/Camera2Module;->mMultiCap:Lx3/t;
 
-    iget-boolean v7, v7, Lv3/r;->d:Z
+    iget-boolean v7, v7, Lx3/t;->d:Z
 
     if-nez v7, :cond_5
 
@@ -229,7 +229,7 @@
 
     move-result v3
 
-    invoke-static {v3}, Ls4/i;->s(I)Z
+    invoke-static {v3}, Lu4/i;->s(I)Z
 
     move-result v3
 
@@ -253,13 +253,13 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-virtual {p1}, Lcom/android/camera/module/BaseModule;->getAppStateMgr()Ls3/b;
+    invoke-virtual {p1}, Lcom/android/camera/module/BaseModule;->getAppStateMgr()Lu3/b;
 
     move-result-object p1
 
-    check-cast p1, Ls3/a;
+    check-cast p1, Lu3/a;
 
-    iget-boolean p1, p1, Ls3/a;->i:Z
+    iget-boolean p1, p1, Lu3/a;->i:Z
 
     if-nez p1, :cond_5
 
@@ -273,7 +273,7 @@
 
     const-string v3, "onShutterButtonFocus: "
 
-    invoke-static {p2, v3}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p2
 
@@ -283,7 +283,7 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-virtual {p1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lv3/g;
+    invoke-virtual {p1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lx3/i;
 
     move-result-object p1
 
@@ -291,23 +291,23 @@
 
     move-result-wide v7
 
-    iput-wide v7, p1, Lv3/g;->z:J
+    iput-wide v7, p1, Lx3/i;->z:J
 
     iget-object p1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    new-instance p2, LG9/a;
+    new-instance p2, LH9/a;
 
-    invoke-virtual {p1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lv3/g;
+    invoke-virtual {p1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lx3/i;
 
     move-result-object v3
 
-    iget-wide v7, v3, Lv3/g;->z:J
+    iget-wide v7, v3, Lx3/i;->z:J
 
-    invoke-direct {p2, v7, v8}, LG9/a;-><init>(J)V
+    invoke-direct {p2, v7, v8}, LH9/a;-><init>(J)V
 
-    iput-object p2, p1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LG9/a;
+    iput-object p2, p1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LH9/a;
 
-    invoke-virtual {p0, v1}, Lv3/e;->onShutterButtonClick(I)Z
+    invoke-virtual {p0, v1}, Lx3/f;->onShutterButtonClick(I)Z
 
     move-result p1
 
@@ -338,15 +338,15 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-virtual {p1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lv3/g;
+    invoke-virtual {p1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lx3/i;
 
     move-result-object p1
 
-    iput-wide v5, p1, Lv3/g;->z:J
+    iput-wide v5, p1, Lx3/i;->z:J
 
     iget-object p1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    iput-object v4, p1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LG9/a;
+    iput-object v4, p1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LH9/a;
 
     :cond_5
     :goto_1
@@ -362,11 +362,11 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-virtual {p1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lv3/g;
+    invoke-virtual {p1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lx3/i;
 
     move-result-object p1
 
-    iget-wide p1, p1, Lv3/g;->z:J
+    iget-wide p1, p1, Lx3/i;->z:J
 
     cmp-long p1, p1, v5
 
@@ -384,21 +384,21 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    iget-object p2, p1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LG9/a;
+    iget-object p2, p1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LH9/a;
 
-    invoke-virtual {p1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lv3/g;
+    invoke-virtual {p1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lx3/i;
 
     move-result-object p1
 
-    iget-wide v0, p1, Lv3/g;->z:J
+    iget-wide v0, p1, Lx3/i;->z:J
 
-    invoke-virtual {p2, v0, v1}, LG9/a;->d(J)V
+    invoke-virtual {p2, v0, v1}, LH9/a;->d(J)V
 
     iget-object p1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    iget-object p1, p1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LG9/a;
+    iget-object p1, p1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LH9/a;
 
-    invoke-virtual {p1}, LG9/a;->b()I
+    invoke-virtual {p1}, LH9/a;->b()I
 
     move-result p1
 
@@ -406,25 +406,25 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-virtual {p1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lv3/g;
+    invoke-virtual {p1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lx3/i;
 
     move-result-object p1
 
-    iput-wide v5, p1, Lv3/g;->z:J
+    iput-wide v5, p1, Lx3/i;->z:J
 
     iget-object p0, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    iput-object v4, p0, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LG9/a;
+    iput-object v4, p0, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LH9/a;
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/street/StreetModule;->access$1400(Lcom/android/camera/features/mode/street/StreetModule;)Ls3/j;
-
-    move-result-object p0
-
-    invoke-interface {p0}, Ls3/j;->v0()LZ5/a;
+    invoke-static {p0}, Lcom/android/camera/features/mode/street/StreetModule;->access$1400(Lcom/android/camera/features/mode/street/StreetModule;)Lu3/k;
 
     move-result-object p0
 
-    invoke-virtual {p0, v4}, LZ5/a;->w0(LG9/a;)V
+    invoke-interface {p0}, Lu3/k;->v0()Lb6/a;
+
+    move-result-object p0
+
+    invoke-virtual {p0, v4}, Lb6/a;->w0(LH9/a;)V
 
     :cond_6
     return-void
@@ -435,9 +435,9 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    invoke-virtual {p0}, Lv3/e;->l()V
+    invoke-virtual {p0}, Lx3/f;->l()V
 
-    invoke-static {}, LV3/d1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d1;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
@@ -445,17 +445,17 @@
 
     move-result v1
 
-    const/4 v2, 0x0
+    iget-object v2, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    iget-object v3, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
+    const/4 v3, 0x0
 
     if-nez v1, :cond_0
 
-    iget-object p0, v3, Lcom/android/camera/features/mode/street/StreetModule;->TAG:Ljava/lang/String;
+    iget-object p0, v2, Lcom/android/camera/features/mode/street/StreetModule;->TAG:Ljava/lang/String;
 
     const-string p1, "TimeBurstProtocol is null."
 
-    new-array v0, v2, [Ljava/lang/Object;
+    new-array v0, v3, [Ljava/lang/Object;
 
     invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -466,28 +466,28 @@
 
     move-result-object v0
 
-    check-cast v0, LV3/d1;
+    check-cast v0, LX3/d1;
 
-    invoke-interface {v0}, LV3/d1;->isShooting()Z
+    invoke-interface {v0}, LX3/d1;->isShooting()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    iget-object p0, v3, Lcom/android/camera/features/mode/street/StreetModule;->TAG:Ljava/lang/String;
+    iget-object p0, v2, Lcom/android/camera/features/mode/street/StreetModule;->TAG:Ljava/lang/String;
 
     const-string p1, "ignore longClickCancel isInTimerBurstShotting"
 
-    new-array v0, v2, [Ljava/lang/Object;
+    new-array v0, v3, [Ljava/lang/Object;
 
     invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
 
     :cond_1
-    iput-boolean v2, v3, Lcom/android/camera/module/Camera2Module;->mIsShutterLongClickRecording:Z
+    iput-boolean v3, v2, Lcom/android/camera/module/Camera2Module;->mIsShutterLongClickRecording:Z
 
-    invoke-static {v3}, Lcom/android/camera/features/mode/street/StreetModule;->access$400(Lcom/android/camera/features/mode/street/StreetModule;)Landroid/os/Handler;
+    invoke-static {v2}, Lcom/android/camera/features/mode/street/StreetModule;->access$400(Lcom/android/camera/features/mode/street/StreetModule;)Landroid/os/Handler;
 
     move-result-object v0
 
@@ -497,7 +497,7 @@
 
     if-eqz v0, :cond_2
 
-    invoke-static {v3}, Lcom/android/camera/features/mode/street/StreetModule;->access$500(Lcom/android/camera/features/mode/street/StreetModule;)Landroid/os/Handler;
+    invoke-static {v2}, Lcom/android/camera/features/mode/street/StreetModule;->access$500(Lcom/android/camera/features/mode/street/StreetModule;)Landroid/os/Handler;
 
     move-result-object v0
 
@@ -508,123 +508,122 @@
     if-nez v0, :cond_3
 
     :cond_2
-    iget-boolean v0, v3, Lcom/android/camera/module/BaseModule;->mInStartingFocusRecording:Z
+    iget-boolean v0, v2, Lcom/android/camera/module/BaseModule;->mInStartingFocusRecording:Z
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_6
 
     :cond_3
-    iput-boolean v2, v3, Lcom/android/camera/module/BaseModule;->mInStartingFocusRecording:Z
+    iput-boolean v3, v2, Lcom/android/camera/module/BaseModule;->mInStartingFocusRecording:Z
 
-    invoke-static {v3}, Lcom/android/camera/features/mode/street/StreetModule;->access$600(Lcom/android/camera/features/mode/street/StreetModule;)Ls3/j;
-
-    move-result-object p0
-
-    invoke-interface {p0}, Ls3/j;->Y()LF3/t;
+    invoke-static {v2}, Lcom/android/camera/features/mode/street/StreetModule;->access$600(Lcom/android/camera/features/mode/street/StreetModule;)Lu3/k;
 
     move-result-object p0
 
-    invoke-interface {p0}, LF3/t;->Q0()V
+    invoke-interface {p0}, Lu3/k;->Z()LH3/r;
 
-    invoke-static {v3}, Lcom/android/camera/features/mode/street/StreetModule;->access$700(Lcom/android/camera/features/mode/street/StreetModule;)Landroid/os/Handler;
+    move-result-object p0
+
+    invoke-interface {p0}, LH3/r;->R0()V
+
+    invoke-static {v2}, Lcom/android/camera/features/mode/street/StreetModule;->access$700(Lcom/android/camera/features/mode/street/StreetModule;)Landroid/os/Handler;
 
     move-result-object p0
 
     if-eqz p0, :cond_4
 
-    invoke-static {v3}, Lcom/android/camera/features/mode/street/StreetModule;->access$800(Lcom/android/camera/features/mode/street/StreetModule;)Landroid/os/Handler;
+    invoke-static {v2}, Lcom/android/camera/features/mode/street/StreetModule;->access$800(Lcom/android/camera/features/mode/street/StreetModule;)Landroid/os/Handler;
 
     move-result-object p0
 
     invoke-virtual {p0, v4}, Landroid/os/Handler;->removeMessages(I)V
 
     :cond_4
-    invoke-static {}, LV3/P0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/P0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/p;
+    new-instance p1, LA2/d;
 
-    const/16 v0, 0x1b
+    const/16 v0, 0x1a
 
-    invoke-direct {p1, v0}, LA/p;-><init>(I)V
+    invoke-direct {p1, v0}, LA2/d;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    iget-object p0, v3, Lcom/android/camera/features/mode/street/StreetModule;->TAG:Ljava/lang/String;
+    iget-object p0, v2, Lcom/android/camera/features/mode/street/StreetModule;->TAG:Ljava/lang/String;
 
     const-string p1, "onShutterButtonLongClickCancel, remove start recording task"
 
     invoke-static {p0, p1}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v3, v1}, Lcom/android/camera/module/BaseModule;->enableCameraControls(Z)V
+    invoke-virtual {v2, v1}, Lcom/android/camera/module/BaseModule;->enableCameraControls(Z)V
 
-    invoke-static {v3}, Lcom/android/camera/features/mode/street/StreetModule;->access$900(Lcom/android/camera/features/mode/street/StreetModule;)Ls3/j;
+    invoke-static {v2}, Lcom/android/camera/features/mode/street/StreetModule;->access$900(Lcom/android/camera/features/mode/street/StreetModule;)Lu3/k;
 
     move-result-object p0
 
-    invoke-interface {p0}, Ls3/j;->S()Z
+    invoke-interface {p0}, Lu3/k;->S()Z
 
     move-result p0
 
     if-eqz p0, :cond_5
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    iget-object p0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->p4()Z
+    invoke-virtual {p0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->r4()Z
 
     move-result p0
 
-    if-eqz p0, :cond_6
+    if-eqz p0, :cond_8
 
     :cond_5
-    invoke-virtual {v3}, Lcom/android/camera/features/mode/street/StreetModule;->getZoomManager()LV5/a;
+    invoke-virtual {v2}, Lcom/android/camera/features/mode/street/StreetModule;->getZoomManager()LX5/a;
 
     move-result-object p0
 
-    invoke-interface {p0, v2}, LV5/a;->P2(Z)V
+    invoke-interface {p0, v3}, LX5/a;->P2(Z)V
 
-    :cond_6
     return-void
 
+    :cond_6
+    iget-object v0, v2, Lcom/android/camera/module/Camera2Module;->mMultiCap:Lx3/t;
+
+    invoke-virtual {v0}, Lx3/t;->c()V
+
+    invoke-static {v2}, Lcom/android/camera/features/mode/street/StreetModule;->access$1000(Lcom/android/camera/features/mode/street/StreetModule;)Lu3/k;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_7
+
+    invoke-static {v2}, Lcom/android/camera/features/mode/street/StreetModule;->access$1100(Lcom/android/camera/features/mode/street/StreetModule;)Lu3/k;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lu3/k;->C0()Lb6/F;
+
+    move-result-object v0
+
+    iget-object v0, v0, Lb6/F;->a:Lb6/G;
+
+    iput-boolean v1, v0, Lb6/G;->Y1:Z
+
     :cond_7
-    iget-object v0, v3, Lcom/android/camera/module/Camera2Module;->mMultiCap:Lv3/r;
-
-    invoke-virtual {v0}, Lv3/r;->c()V
-
-    invoke-static {v3}, Lcom/android/camera/features/mode/street/StreetModule;->access$1000(Lcom/android/camera/features/mode/street/StreetModule;)Ls3/j;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_8
-
-    invoke-static {v3}, Lcom/android/camera/features/mode/street/StreetModule;->access$1100(Lcom/android/camera/features/mode/street/StreetModule;)Ls3/j;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Ls3/j;->C0()LZ5/H;
-
-    move-result-object v0
-
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
-
-    iput-boolean v1, v0, LZ5/I;->Y1:Z
-
-    :cond_8
-    if-eqz p1, :cond_9
+    if-eqz p1, :cond_8
 
     const/16 p1, 0xa
 
-    invoke-virtual {p0, p1}, Lv3/e;->onShutterButtonClick(I)Z
+    invoke-virtual {p0, p1}, Lx3/f;->onShutterButtonClick(I)Z
 
-    :cond_9
+    :cond_8
     return-void
 .end method
 
@@ -635,23 +634,23 @@
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lv3/e;->d:Z
+    iput-boolean v0, p0, Lx3/f;->d:Z
 
     iget-object v1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-static {v1}, Lcom/android/camera/features/mode/street/StreetModule;->access$000(Lcom/android/camera/features/mode/street/StreetModule;)Ls3/j;
+    invoke-static {v1}, Lcom/android/camera/features/mode/street/StreetModule;->access$000(Lcom/android/camera/features/mode/street/StreetModule;)Lu3/k;
 
     move-result-object v1
 
-    invoke-interface {v1, v0}, Ls3/j;->g0(Z)V
+    invoke-interface {v1, v0}, Lu3/k;->h0(Z)V
 
     iget-object v1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-virtual {v1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lv3/g;
+    invoke-virtual {v1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lx3/i;
 
     move-result-object v1
 
-    iget-wide v1, v1, Lv3/g;->z:J
+    iget-wide v1, v1, Lx3/i;->z:J
 
     const-wide/16 v3, 0x0
 
@@ -673,21 +672,21 @@
 
     iget-object v1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    iget-object v5, v1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LG9/a;
+    iget-object v5, v1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LH9/a;
 
-    invoke-virtual {v1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lv3/g;
+    invoke-virtual {v1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lx3/i;
 
     move-result-object v1
 
-    iget-wide v6, v1, Lv3/g;->z:J
+    iget-wide v6, v1, Lx3/i;->z:J
 
-    invoke-virtual {v5, v6, v7}, LG9/a;->c(J)V
+    invoke-virtual {v5, v6, v7}, LH9/a;->c(J)V
 
     iget-object v1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    iget-object v1, v1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LG9/a;
+    iget-object v1, v1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LH9/a;
 
-    invoke-virtual {v1}, LG9/a;->b()I
+    invoke-virtual {v1}, LH9/a;->b()I
 
     move-result v1
 
@@ -705,29 +704,29 @@
 
     iget-object v1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-virtual {v1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lv3/g;
+    invoke-virtual {v1}, Lcom/xiaomi/camera/module/PhotoBase;->getImageModuleState()Lx3/i;
 
     move-result-object v1
 
-    iput-wide v3, v1, Lv3/g;->z:J
+    iput-wide v3, v1, Lx3/i;->z:J
 
     iget-object v1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
     const/4 v3, 0x0
 
-    iput-object v3, v1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LG9/a;
+    iput-object v3, v1, Lcom/android/camera/module/Camera2Module;->mCaptureButtonStatus:LH9/a;
 
-    invoke-static {v1}, Lcom/android/camera/features/mode/street/StreetModule;->access$100(Lcom/android/camera/features/mode/street/StreetModule;)Ls3/j;
-
-    move-result-object v1
-
-    invoke-interface {v1}, Ls3/j;->v0()LZ5/a;
+    invoke-static {v1}, Lcom/android/camera/features/mode/street/StreetModule;->access$100(Lcom/android/camera/features/mode/street/StreetModule;)Lu3/k;
 
     move-result-object v1
 
-    invoke-virtual {v1, v3}, LZ5/a;->w0(LG9/a;)V
+    invoke-interface {v1}, Lu3/k;->v0()Lb6/a;
 
-    iput-boolean v2, p0, Lv3/e;->d:Z
+    move-result-object v1
+
+    invoke-virtual {v1, v3}, Lb6/a;->w0(LH9/a;)V
+
+    iput-boolean v2, p0, Lx3/f;->d:Z
 
     goto :goto_0
 
@@ -792,11 +791,11 @@
     :goto_1
     iget-object v1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-static {v1}, Lcom/android/camera/features/mode/street/StreetModule;->access$200(Lcom/android/camera/features/mode/street/StreetModule;)Ls3/j;
+    invoke-static {v1}, Lcom/android/camera/features/mode/street/StreetModule;->access$200(Lcom/android/camera/features/mode/street/StreetModule;)Lu3/k;
 
     move-result-object v1
 
-    invoke-interface {v1}, Ls3/j;->q0()I
+    invoke-interface {v1}, Lu3/k;->q0()I
 
     move-result v1
 
@@ -833,11 +832,11 @@
 
     iget-object v0, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    iget-object v0, v0, Lcom/android/camera/module/Camera2Module;->mMultiCap:Lv3/r;
+    iget-object v0, v0, Lcom/android/camera/module/Camera2Module;->mMultiCap:Lx3/t;
 
-    iput-boolean v2, v0, Lv3/r;->c:Z
+    iput-boolean v2, v0, Lx3/t;->c:Z
 
-    invoke-static {}, LV3/P0;->a()LV3/P0;
+    invoke-static {}, LX3/P0;->a()LX3/P0;
 
     move-result-object v0
 
@@ -845,28 +844,28 @@
 
     iget-object v1, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-interface {v0, v1}, LV3/P0;->Ng(Lcom/android/camera/module/M;)V
+    invoke-interface {v0, v1}, LX3/P0;->Ng(Lcom/android/camera/module/H;)V
 
     :cond_4
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object v0
 
     const-string v1, "algo_prepare_capture"
 
-    invoke-virtual {v0, v1}, LL3/n;->m(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, LN3/m;->m(Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/android/camera/features/mode/street/StreetModule$a;->f:Lcom/android/camera/features/mode/street/StreetModule;
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/street/StreetModule;->access$300(Lcom/android/camera/features/mode/street/StreetModule;)Ls3/j;
+    invoke-static {p0}, Lcom/android/camera/features/mode/street/StreetModule;->access$300(Lcom/android/camera/features/mode/street/StreetModule;)Lu3/k;
 
     move-result-object p0
 
-    invoke-interface {p0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {p0}, Lu3/k;->Z()LH3/r;
 
     move-result-object p0
 
-    invoke-interface {p0}, LF3/t;->K0()V
+    invoke-interface {p0}, LH3/r;->K0()V
 
     return v2
 .end method

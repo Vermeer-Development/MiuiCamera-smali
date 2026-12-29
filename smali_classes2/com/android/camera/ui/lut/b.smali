@@ -57,7 +57,7 @@
 
     const-string v0, "/"
 
-    invoke-static {p1, p2, v0}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -97,7 +97,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/y;->k([Ljava/lang/String;)V
+    invoke-static {p1}, Llc/x;->k([Ljava/lang/String;)V
 
     :cond_2
     :goto_0
@@ -183,13 +183,13 @@
 
     sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraSetupScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v1, Lm3/k;
+    new-instance v1, LC/V;
 
-    const/4 v2, 0x1
+    const/16 v2, 0x18
 
-    invoke-direct {v1, p0, v2}, Lm3/k;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/V;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_0
     return-void
@@ -227,7 +227,7 @@
 
     if-nez v0, :cond_2
 
-    return-void
+    goto :goto_1
 
     :cond_2
     array-length v0, p1
@@ -316,15 +316,7 @@
 
     iput v4, v3, Lcom/android/camera/ui/lut/b$a;->b:I
 
-    goto :goto_1
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_3
-
     :cond_3
-    :goto_1
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
@@ -336,6 +328,7 @@
 
     if-nez v0, :cond_5
 
+    :goto_1
     return-void
 
     :cond_5
@@ -422,7 +415,9 @@
     :cond_7
     return-void
 
-    :goto_3
+    :catch_0
+    move-exception p0
+
     const-string p1, "VideoLogLutWorkspaceIte"
 
     invoke-static {p1, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)V

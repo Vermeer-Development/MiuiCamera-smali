@@ -610,7 +610,9 @@
 
     add-int/2addr p1, p0
 
-    add-int/2addr v3, p1
+    add-int/2addr p1, v3
+
+    return p1
 
     :cond_4
     return v3
@@ -742,14 +744,13 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-super {p0}, Landroid/widget/Spinner;->getPrompt()Ljava/lang/CharSequence;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -772,12 +773,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -800,12 +800,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1116,12 +1115,11 @@
 
     invoke-interface {p0, p1}, Landroidx/appcompat/widget/AppCompatSpinner$SpinnerPopup;->setHorizontalOffset(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroid/widget/Spinner;->setDropDownHorizontalOffset(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1134,12 +1132,11 @@
 
     invoke-interface {v0, p1}, Landroidx/appcompat/widget/AppCompatSpinner$SpinnerPopup;->setVerticalOffset(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroid/widget/Spinner;->setDropDownVerticalOffset(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1152,12 +1149,11 @@
 
     iput p1, p0, Landroidx/appcompat/widget/AppCompatSpinner;->mDropDownWidth:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroid/widget/Spinner;->setDropDownWidth(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1170,12 +1166,11 @@
 
     invoke-interface {v0, p1}, Landroidx/appcompat/widget/AppCompatSpinner$SpinnerPopup;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroid/widget/Spinner;->setPopupBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1208,12 +1203,11 @@
 
     invoke-interface {v0, p1}, Landroidx/appcompat/widget/AppCompatSpinner$SpinnerPopup;->setPromptText(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroid/widget/Spinner;->setPrompt(Ljava/lang/CharSequence;)V
 
-    :goto_0
     return-void
 .end method
 

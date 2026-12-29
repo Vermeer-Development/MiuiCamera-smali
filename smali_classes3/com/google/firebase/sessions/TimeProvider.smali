@@ -11,7 +11,7 @@
     d2 = {
         "Lcom/google/firebase/sessions/TimeProvider;",
         "",
-        "LRg/a;",
+        "LUg/a;",
         "elapsedRealtime-UwyO8pc",
         "()J",
         "elapsedRealtime",

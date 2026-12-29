@@ -73,7 +73,7 @@
 .end method
 
 .method public call()Ljava/util/List;
-    .locals 65
+    .locals 64
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -127,7 +127,7 @@
     move-result v5
 
     .line 5
-    const-string v6, "output"
+    const-string/jumbo v6, "output"
 
     invoke-static {v1, v6}, Landroidx/room/util/CursorUtil;->getColumnIndex(Landroid/database/Cursor;Ljava/lang/String;)I
 
@@ -183,7 +183,7 @@
     move-result v13
 
     .line 13
-    const-string v14, "period_count"
+    const-string/jumbo v14, "period_count"
 
     invoke-static {v1, v14}, Landroidx/room/util/CursorUtil;->getColumnIndex(Landroid/database/Cursor;Ljava/lang/String;)I
 
@@ -341,7 +341,7 @@
     :catchall_0
     move-exception v0
 
-    goto/16 :goto_2a
+    goto/16 :goto_20
 
     :cond_0
     move/from16 v28, v14
@@ -508,7 +508,7 @@
     :goto_8
     if-ne v10, v14, :cond_9
 
-    const/16 v41, 0x0
+    const/16 v29, 0x0
 
     goto :goto_9
 
@@ -518,12 +518,10 @@
 
     move-result v29
 
-    move/from16 v41, v29
-
     :goto_9
     if-ne v11, v14, :cond_a
 
-    const/16 v42, 0x0
+    const/16 v41, 0x0
 
     goto :goto_a
 
@@ -531,19 +529,17 @@
     :cond_a
     invoke-interface {v1, v11}, Landroid/database/Cursor;->getInt(I)I
 
-    move-result v29
+    move-result v41
 
     .line 50
-    invoke-static/range {v29 .. v29}, Landroidx/work/impl/model/WorkTypeConverters;->intToBackoffPolicy(I)Landroidx/work/BackoffPolicy;
+    invoke-static/range {v41 .. v41}, Landroidx/work/impl/model/WorkTypeConverters;->intToBackoffPolicy(I)Landroidx/work/BackoffPolicy;
 
-    move-result-object v29
-
-    move-object/from16 v42, v29
+    move-result-object v41
 
     :goto_a
     if-ne v12, v14, :cond_b
 
-    move-wide/from16 v43, v33
+    move-wide/from16 v42, v33
 
     goto :goto_b
 
@@ -551,36 +547,36 @@
     :cond_b
     invoke-interface {v1, v12}, Landroid/database/Cursor;->getLong(I)J
 
-    move-result-wide v43
+    move-result-wide v42
 
     :goto_b
     if-ne v13, v14, :cond_c
 
+    move-wide/from16 v44, v33
+
+    :goto_c
     move/from16 v15, v28
 
-    move-wide/from16 v45, v33
-
-    goto :goto_c
+    goto :goto_d
 
     .line 52
     :cond_c
     invoke-interface {v1, v13}, Landroid/database/Cursor;->getLong(I)J
 
-    move-result-wide v45
+    move-result-wide v44
 
-    move/from16 v15, v28
-
-    :goto_c
-    if-ne v15, v14, :cond_d
-
-    const/16 v28, 0x0
+    goto :goto_c
 
     :goto_d
-    move/from16 v64, v27
+    if-ne v15, v14, :cond_d
+
+    move/from16 v46, v27
 
     move/from16 v27, v5
 
-    move/from16 v5, v64
+    move/from16 v5, v46
+
+    const/16 v46, 0x0
 
     goto :goto_e
 
@@ -590,45 +586,53 @@
 
     move-result v28
 
-    goto :goto_d
+    move/from16 v46, v27
+
+    move/from16 v27, v5
+
+    move/from16 v5, v46
+
+    move/from16 v46, v28
 
     :goto_e
     if-ne v5, v14, :cond_e
 
-    const/16 v47, 0x0
-
-    :goto_f
-    move/from16 v64, v26
+    move/from16 v47, v26
 
     move/from16 v26, v5
 
-    move/from16 v5, v64
+    move/from16 v5, v47
 
-    goto :goto_10
+    const/16 v47, 0x0
+
+    goto :goto_f
 
     .line 54
     :cond_e
     invoke-interface {v1, v5}, Landroid/database/Cursor;->getInt(I)I
 
-    move-result v29
+    move-result v28
 
-    move/from16 v47, v29
+    move/from16 v47, v26
 
-    goto :goto_f
+    move/from16 v26, v5
 
-    :goto_10
+    move/from16 v5, v47
+
+    move/from16 v47, v28
+
+    :goto_f
     if-ne v5, v14, :cond_f
 
-    move-wide/from16 v48, v33
-
-    :goto_11
-    move/from16 v64, v16
+    move/from16 v48, v16
 
     move/from16 v16, v5
 
-    move/from16 v5, v64
+    move/from16 v5, v48
 
-    goto :goto_12
+    move-wide/from16 v48, v33
+
+    goto :goto_10
 
     .line 55
     :cond_f
@@ -636,239 +640,263 @@
 
     move-result-wide v48
 
-    goto :goto_11
+    move/from16 v63, v16
 
-    :goto_12
+    move/from16 v16, v5
+
+    move/from16 v5, v63
+
+    :goto_10
     if-ne v5, v14, :cond_10
 
-    const/16 v50, 0x0
-
-    :goto_13
-    move/from16 v64, v17
+    move/from16 v50, v17
 
     move/from16 v17, v5
 
-    move/from16 v5, v64
+    move/from16 v5, v50
 
-    goto :goto_14
+    const/16 v50, 0x0
+
+    goto :goto_11
 
     .line 56
     :cond_10
     invoke-interface {v1, v5}, Landroid/database/Cursor;->getInt(I)I
 
-    move-result v29
+    move-result v28
 
-    move/from16 v50, v29
+    move/from16 v50, v17
 
-    goto :goto_13
+    move/from16 v17, v5
 
-    :goto_14
+    move/from16 v5, v50
+
+    move/from16 v50, v28
+
+    :goto_11
     if-ne v5, v14, :cond_11
 
-    const/16 v53, 0x0
-
-    :goto_15
-    move/from16 v64, v18
+    move/from16 v53, v18
 
     move/from16 v18, v5
 
-    move/from16 v5, v64
+    move/from16 v5, v53
 
-    goto :goto_16
+    const/16 v53, 0x0
+
+    goto :goto_12
 
     .line 57
     :cond_11
     invoke-interface {v1, v5}, Landroid/database/Cursor;->getInt(I)I
 
-    move-result v29
+    move-result v28
 
     .line 58
-    invoke-static/range {v29 .. v29}, Landroidx/work/impl/model/WorkTypeConverters;->intToNetworkType(I)Landroidx/work/NetworkType;
+    invoke-static/range {v28 .. v28}, Landroidx/work/impl/model/WorkTypeConverters;->intToNetworkType(I)Landroidx/work/NetworkType;
 
-    move-result-object v29
+    move-result-object v28
 
-    move-object/from16 v53, v29
+    move/from16 v53, v18
 
-    goto :goto_15
+    move/from16 v18, v5
 
-    :goto_16
+    move/from16 v5, v53
+
+    move-object/from16 v53, v28
+
+    :goto_12
     if-ne v5, v14, :cond_12
 
-    const/16 v52, 0x0
-
-    :goto_17
-    move/from16 v64, v19
+    move/from16 v52, v19
 
     move/from16 v19, v5
 
-    move/from16 v5, v64
+    move/from16 v5, v52
 
-    goto :goto_18
+    const/16 v52, 0x0
+
+    goto :goto_13
 
     .line 59
     :cond_12
     invoke-interface {v1, v5}, Landroid/database/Cursor;->getBlob(I)[B
 
-    move-result-object v29
+    move-result-object v28
 
     .line 60
-    invoke-static/range {v29 .. v29}, Landroidx/work/impl/model/WorkTypeConverters;->toNetworkRequest$work_runtime_release([B)Landroidx/work/impl/utils/NetworkRequestCompat;
+    invoke-static/range {v28 .. v28}, Landroidx/work/impl/model/WorkTypeConverters;->toNetworkRequest$work_runtime_release([B)Landroidx/work/impl/utils/NetworkRequestCompat;
 
-    move-result-object v29
+    move-result-object v28
 
-    move-object/from16 v52, v29
+    move/from16 v52, v19
 
-    goto :goto_17
+    move/from16 v19, v5
 
-    :goto_18
+    move/from16 v5, v52
+
+    move-object/from16 v52, v28
+
+    :goto_13
     if-ne v5, v14, :cond_13
 
-    const/16 v54, 0x0
-
-    :goto_19
-    move/from16 v64, v20
+    move/from16 v54, v20
 
     move/from16 v20, v5
 
-    move/from16 v5, v64
+    move/from16 v5, v54
 
-    goto :goto_1b
+    const/16 v54, 0x0
+
+    goto :goto_15
 
     .line 61
     :cond_13
     invoke-interface {v1, v5}, Landroid/database/Cursor;->getInt(I)I
 
-    move-result v29
+    move-result v28
 
-    if-eqz v29, :cond_14
+    if-eqz v28, :cond_14
 
-    const/16 v29, 0x1
+    const/16 v28, 0x1
 
-    goto :goto_1a
+    goto :goto_14
 
     :cond_14
-    const/16 v29, 0x0
+    const/16 v28, 0x0
 
-    :goto_1a
-    move/from16 v54, v29
+    :goto_14
+    move/from16 v54, v20
 
-    goto :goto_19
+    move/from16 v20, v5
 
-    :goto_1b
+    move/from16 v5, v54
+
+    move/from16 v54, v28
+
+    :goto_15
     if-ne v5, v14, :cond_15
 
-    const/16 v55, 0x0
-
-    :goto_1c
-    move/from16 v64, v21
+    move/from16 v55, v21
 
     move/from16 v21, v5
 
-    move/from16 v5, v64
+    move/from16 v5, v55
 
-    goto :goto_1e
+    const/16 v55, 0x0
+
+    goto :goto_17
 
     .line 62
     :cond_15
     invoke-interface {v1, v5}, Landroid/database/Cursor;->getInt(I)I
 
-    move-result v29
+    move-result v28
 
-    if-eqz v29, :cond_16
+    if-eqz v28, :cond_16
 
-    const/16 v29, 0x1
+    const/16 v28, 0x1
 
-    goto :goto_1d
+    goto :goto_16
 
     :cond_16
-    const/16 v29, 0x0
+    const/16 v28, 0x0
 
-    :goto_1d
-    move/from16 v55, v29
+    :goto_16
+    move/from16 v55, v21
 
-    goto :goto_1c
+    move/from16 v21, v5
 
-    :goto_1e
+    move/from16 v5, v55
+
+    move/from16 v55, v28
+
+    :goto_17
     if-ne v5, v14, :cond_17
 
-    const/16 v56, 0x0
-
-    :goto_1f
-    move/from16 v64, v22
+    move/from16 v56, v22
 
     move/from16 v22, v5
 
-    move/from16 v5, v64
+    move/from16 v5, v56
 
-    goto :goto_21
+    const/16 v56, 0x0
+
+    goto :goto_19
 
     .line 63
     :cond_17
     invoke-interface {v1, v5}, Landroid/database/Cursor;->getInt(I)I
 
-    move-result v29
+    move-result v28
 
-    if-eqz v29, :cond_18
+    if-eqz v28, :cond_18
 
-    const/16 v29, 0x1
+    const/16 v28, 0x1
 
-    goto :goto_20
+    goto :goto_18
 
     :cond_18
-    const/16 v29, 0x0
+    const/16 v28, 0x0
 
-    :goto_20
-    move/from16 v56, v29
+    :goto_18
+    move/from16 v56, v22
 
-    goto :goto_1f
+    move/from16 v22, v5
 
-    :goto_21
+    move/from16 v5, v56
+
+    move/from16 v56, v28
+
+    :goto_19
     if-ne v5, v14, :cond_19
 
-    const/16 v57, 0x0
-
-    :goto_22
-    move/from16 v64, v23
+    move/from16 v57, v23
 
     move/from16 v23, v5
 
-    move/from16 v5, v64
+    move/from16 v5, v57
 
-    goto :goto_24
+    const/16 v57, 0x0
+
+    goto :goto_1b
 
     .line 64
     :cond_19
     invoke-interface {v1, v5}, Landroid/database/Cursor;->getInt(I)I
 
-    move-result v29
+    move-result v28
 
-    if-eqz v29, :cond_1a
+    if-eqz v28, :cond_1a
 
-    const/16 v29, 0x1
+    const/16 v28, 0x1
 
-    goto :goto_23
+    goto :goto_1a
 
     :cond_1a
-    const/16 v29, 0x0
+    const/16 v28, 0x0
 
-    :goto_23
-    move/from16 v57, v29
+    :goto_1a
+    move/from16 v57, v23
 
-    goto :goto_22
+    move/from16 v23, v5
 
-    :goto_24
+    move/from16 v5, v57
+
+    move/from16 v57, v28
+
+    :goto_1b
     if-ne v5, v14, :cond_1b
 
-    move-wide/from16 v58, v33
-
-    :goto_25
-    move/from16 v64, v24
+    move/from16 v58, v24
 
     move/from16 v24, v5
 
-    move/from16 v5, v64
+    move/from16 v5, v58
 
-    goto :goto_26
+    move-wide/from16 v58, v33
+
+    goto :goto_1c
 
     .line 65
     :cond_1b
@@ -876,21 +904,25 @@
 
     move-result-wide v58
 
-    goto :goto_25
+    move/from16 v63, v24
 
-    :goto_26
+    move/from16 v24, v5
+
+    move/from16 v5, v63
+
+    :goto_1c
     if-ne v5, v14, :cond_1c
 
-    :goto_27
-    move-wide/from16 v60, v33
-
-    move/from16 v64, v25
+    :goto_1d
+    move/from16 v60, v25
 
     move/from16 v25, v5
 
-    move/from16 v5, v64
+    move/from16 v5, v60
 
-    goto :goto_28
+    move-wide/from16 v60, v33
+
+    goto :goto_1e
 
     .line 66
     :cond_1c
@@ -898,33 +930,31 @@
 
     move-result-wide v33
 
-    goto :goto_27
+    goto :goto_1d
 
-    :goto_28
+    :goto_1e
     if-ne v5, v14, :cond_1d
 
     const/16 v62, 0x0
 
-    goto :goto_29
+    goto :goto_1f
 
     .line 67
     :cond_1d
     invoke-interface {v1, v5}, Landroid/database/Cursor;->getBlob(I)[B
 
-    move-result-object v29
+    move-result-object v28
 
     .line 68
-    invoke-static/range {v29 .. v29}, Landroidx/work/impl/model/WorkTypeConverters;->byteArrayToSetOfTriggers([B)Ljava/util/Set;
+    invoke-static/range {v28 .. v28}, Landroidx/work/impl/model/WorkTypeConverters;->byteArrayToSetOfTriggers([B)Ljava/util/Set;
 
-    move-result-object v29
+    move-result-object v28
 
-    move-object/from16 v62, v29
+    move-object/from16 v62, v28
 
     .line 69
-    :goto_29
-    new-instance v63, Landroidx/work/Constraints;
-
-    move-object/from16 v51, v63
+    :goto_1f
+    new-instance v51, Landroidx/work/Constraints;
 
     invoke-direct/range {v51 .. v62}, Landroidx/work/Constraints;-><init>(Landroidx/work/impl/utils/NetworkRequestCompat;Landroidx/work/NetworkType;ZZZZJJLjava/util/Set;)V
 
@@ -938,28 +968,23 @@
 
     move-result-object v14
 
-    move-object/from16 v51, v14
+    check-cast v14, Ljava/util/ArrayList;
 
-    check-cast v51, Ljava/util/ArrayList;
+    move-object/from16 v53, v4
 
     .line 72
     invoke-interface {v1, v2}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
 
-    move-result-object v14
+    move-result-object v4
 
     .line 73
-    invoke-virtual {v3, v14}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v3, v4}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v14
+    move-result-object v4
 
-    move-object/from16 v52, v14
+    move-object/from16 v52, v4
 
     check-cast v52, Ljava/util/ArrayList;
-
-    .line 74
-    new-instance v14, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;
-
-    move-object/from16 v29, v14
 
     move-wide/from16 v33, v35
 
@@ -967,30 +992,25 @@
 
     move-wide/from16 v37, v39
 
-    move-object/from16 v39, v63
+    move/from16 v40, v29
 
-    move/from16 v40, v41
+    .line 74
+    new-instance v29, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;
 
-    move-object/from16 v41, v42
+    move-object/from16 v39, v51
 
-    move-wide/from16 v42, v43
-
-    move-wide/from16 v44, v45
-
-    move/from16 v46, v28
+    move-object/from16 v51, v14
 
     invoke-direct/range {v29 .. v52}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;-><init>(Ljava/lang/String;Landroidx/work/WorkInfo$State;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJIIJILjava/util/List;Ljava/util/List;)V
 
+    move-object/from16 v4, v29
+
     .line 75
-    invoke-virtual {v0, v14}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    move/from16 v28, v15
-
-    const/4 v14, -0x1
-
-    move/from16 v64, v25
+    move/from16 v4, v25
 
     move/from16 v25, v5
 
@@ -1016,7 +1036,13 @@
 
     move/from16 v23, v24
 
-    move/from16 v24, v64
+    move/from16 v24, v4
+
+    move/from16 v28, v15
+
+    move-object/from16 v4, v53
+
+    const/4 v14, -0x1
 
     goto/16 :goto_2
 
@@ -1026,7 +1052,7 @@
 
     return-object v0
 
-    :goto_2a
+    :goto_20
     invoke-interface {v1}, Landroid/database/Cursor;->close()V
 
     .line 77

@@ -28,7 +28,7 @@
 
     iget-object p0, p0, Lcom/google/android/material/datepicker/c;->a:[Landroid/widget/EditText;
 
-    invoke-static {p0, p1, p2}, Lcom/google/android/material/datepicker/DateSelector;->e([Landroid/widget/EditText;Landroid/view/View;Z)V
+    invoke-static {p0, p1, p2}, Lcom/google/android/material/datepicker/DateSelector;->d([Landroid/widget/EditText;Landroid/view/View;Z)V
 
     return-void
 .end method

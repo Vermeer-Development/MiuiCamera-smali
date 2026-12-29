@@ -31,14 +31,8 @@
 .field private transient lastEntry:I
 
 .field private transient predecessor:[I
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private transient successor:[I
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods
@@ -227,12 +221,11 @@
 
     iput p1, p0, Lcom/google/common/collect/CompactLinkedHashSet;->lastEntry:I
 
-    goto :goto_1
+    return-void
 
     :cond_1
     invoke-direct {p0, p2, p1}, Lcom/google/common/collect/CompactLinkedHashSet;->setPredecessor(II)V
 
-    :goto_1
     return-void
 .end method
 
@@ -261,7 +254,7 @@
 
     if-lt p1, p0, :cond_0
 
-    move p1, p2
+    return p2
 
     :cond_0
     return p1

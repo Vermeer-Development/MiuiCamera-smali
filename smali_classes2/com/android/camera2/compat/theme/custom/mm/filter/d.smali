@@ -42,7 +42,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/d;->c:Ljava/lang/String;
 
-    invoke-static {v0, v1, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->nh(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;ILjava/lang/String;Lcom/android/camera/data/data/d;)V
+    invoke-static {v0, v1, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->th(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;ILjava/lang/String;Lcom/android/camera/data/data/d;)V
 
     return-void
 .end method

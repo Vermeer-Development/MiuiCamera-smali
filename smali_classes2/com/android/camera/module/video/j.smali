@@ -3,108 +3,54 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/android/camera/module/VideoBase$e;
-.implements Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;
-.implements Lcom/google/android/exoplayer2/util/ListenerSet$Event;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Lcom/android/camera/module/video/FastMotionModule;
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic b:J
 
-.field public final synthetic c:Ljava/lang/Object;
+.field public final synthetic c:Ljava/lang/String;
+
+.field public final synthetic d:Lcom/android/camera/module/video/A;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;)V
+.method public synthetic constructor <init>(Lcom/android/camera/module/video/FastMotionModule;JLjava/lang/String;Lcom/android/camera/module/video/A;)V
     .locals 0
 
-    iput p1, p0, Lcom/android/camera/module/video/j;->a:I
-
-    iput-object p2, p0, Lcom/android/camera/module/video/j;->b:Ljava/lang/Object;
-
-    iput-object p3, p0, Lcom/android/camera/module/video/j;->c:Ljava/lang/Object;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera/module/video/j;->a:Lcom/android/camera/module/video/FastMotionModule;
+
+    iput-wide p2, p0, Lcom/android/camera/module/video/j;->b:J
+
+    iput-object p4, p0, Lcom/android/camera/module/video/j;->c:Ljava/lang/String;
+
+    iput-object p5, p0, Lcom/android/camera/module/video/j;->d:Lcom/android/camera/module/video/A;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a(Ljava/util/List;)V
-    .locals 1
+.method public final accept(Ljava/lang/Object;)V
+    .locals 6
 
-    iget-object v0, p0, Lcom/android/camera/module/video/j;->b:Ljava/lang/Object;
+    move-object v5, p1
 
-    check-cast v0, Lcom/android/camera/module/video/FastMotionModule;
+    check-cast v5, LX3/f1;
 
-    iget-object p0, p0, Lcom/android/camera/module/video/j;->c:Ljava/lang/Object;
+    iget-object v0, p0, Lcom/android/camera/module/video/j;->a:Lcom/android/camera/module/video/FastMotionModule;
 
-    check-cast p0, Lcom/android/camera/module/VideoBase$e;
+    iget-wide v1, p0, Lcom/android/camera/module/video/j;->b:J
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera/module/video/FastMotionModule;->Xj(Lcom/android/camera/module/video/FastMotionModule;Lcom/android/camera/module/VideoBase$e;Ljava/util/List;)V
+    iget-object v3, p0, Lcom/android/camera/module/video/j;->c:Ljava/lang/String;
 
-    return-void
-.end method
+    iget-object v4, p0, Lcom/android/camera/module/video/j;->d:Lcom/android/camera/module/video/A;
 
-.method public execute()Ljava/lang/Object;
-    .locals 1
-
-    iget-object v0, p0, Lcom/android/camera/module/video/j;->c:Ljava/lang/Object;
-
-    check-cast v0, Ljava/util/HashMap;
-
-    iget-object p0, p0, Lcom/android/camera/module/video/j;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;
-
-    invoke-static {p0, v0}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->h(Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;Ljava/util/HashMap;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public invoke(Ljava/lang/Object;)V
-    .locals 1
-
-    iget v0, p0, Lcom/android/camera/module/video/j;->a:I
-
-    check-cast p1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;
-
-    packed-switch v0, :pswitch_data_0
-
-    iget-object v0, p0, Lcom/android/camera/module/video/j;->b:Ljava/lang/Object;
-
-    check-cast v0, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
-
-    iget-object p0, p0, Lcom/android/camera/module/video/j;->c:Ljava/lang/Object;
-
-    check-cast p0, Ljava/util/List;
-
-    invoke-static {v0, p0, p1}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->g0(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/util/List;Lcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
+    invoke-static/range {v0 .. v5}, Lcom/android/camera/module/video/FastMotionModule;->Vj(Lcom/android/camera/module/video/FastMotionModule;JLjava/lang/String;Lcom/android/camera/module/video/A;LX3/f1;)V
 
     return-void
-
-    :pswitch_0
-    iget-object v0, p0, Lcom/android/camera/module/video/j;->b:Ljava/lang/Object;
-
-    check-cast v0, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
-
-    iget-object p0, p0, Lcom/android/camera/module/video/j;->c:Ljava/lang/Object;
-
-    check-cast p0, Lcom/google/android/exoplayer2/MediaMetadata;
-
-    invoke-static {v0, p0, p1}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->b0(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/MediaMetadata;Lcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_0
-    .end packed-switch
 .end method

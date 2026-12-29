@@ -105,17 +105,17 @@
 
     check-cast v3, Landroidx/room/AmbiguousColumnResolver$Match;
 
-    invoke-virtual {v3}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LFf/d;
+    invoke-virtual {v3}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LIf/d;
 
     move-result-object v5
 
-    iget v5, v5, LFf/b;->b:I
+    iget v5, v5, LIf/b;->b:I
 
-    invoke-virtual {v3}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LFf/d;
+    invoke-virtual {v3}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LIf/d;
 
     move-result-object v6
 
-    iget v6, v6, LFf/b;->a:I
+    iget v6, v6, LIf/b;->a:I
 
     sub-int/2addr v5, v6
 
@@ -152,11 +152,11 @@
 
     check-cast v3, Landroidx/room/AmbiguousColumnResolver$Match;
 
-    invoke-virtual {v3}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LFf/d;
+    invoke-virtual {v3}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LIf/d;
 
     move-result-object v3
 
-    iget v3, v3, LFf/b;->a:I
+    iget v3, v3, LIf/b;->a:I
 
     :cond_1
     :goto_1
@@ -172,11 +172,11 @@
 
     check-cast v5, Landroidx/room/AmbiguousColumnResolver$Match;
 
-    invoke-virtual {v5}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LFf/d;
+    invoke-virtual {v5}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LIf/d;
 
     move-result-object v5
 
-    iget v5, v5, LFf/b;->a:I
+    iget v5, v5, LIf/b;->a:I
 
     if-le v3, v5, :cond_1
 
@@ -201,11 +201,11 @@
 
     check-cast v5, Landroidx/room/AmbiguousColumnResolver$Match;
 
-    invoke-virtual {v5}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LFf/d;
+    invoke-virtual {v5}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LIf/d;
 
     move-result-object v5
 
-    iget v5, v5, LFf/b;->b:I
+    iget v5, v5, LIf/b;->b:I
 
     :cond_3
     :goto_2
@@ -221,11 +221,11 @@
 
     check-cast v6, Landroidx/room/AmbiguousColumnResolver$Match;
 
-    invoke-virtual {v6}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LFf/d;
+    invoke-virtual {v6}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LIf/d;
 
     move-result-object v6
 
-    iget v6, v6, LFf/b;->b:I
+    iget v6, v6, LIf/b;->b:I
 
     if-ge v5, v6, :cond_3
 
@@ -234,9 +234,9 @@
     goto :goto_2
 
     :cond_4
-    new-instance v0, LFf/d;
+    new-instance v0, LIf/d;
 
-    invoke-direct {v0, v3, v5, v4}, LFf/b;-><init>(III)V
+    invoke-direct {v0, v3, v5, v4}, LIf/b;-><init>(III)V
 
     instance-of v3, v0, Ljava/util/Collection;
 
@@ -255,7 +255,7 @@
     goto :goto_4
 
     :cond_5
-    invoke-virtual {v0}, LFf/b;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v0}, LIf/b;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
@@ -265,17 +265,17 @@
     :goto_3
     move-object v5, v0
 
-    check-cast v5, LFf/c;
+    check-cast v5, LIf/c;
 
-    iget-boolean v5, v5, LFf/c;->c:Z
+    iget-boolean v5, v5, LIf/c;->c:Z
 
     if-eqz v5, :cond_a
 
     move-object v5, v0
 
-    check-cast v5, Llf/A;
+    check-cast v5, Lof/C;
 
-    invoke-virtual {v5}, Llf/A;->nextInt()I
+    invoke-virtual {v5}, Lof/C;->nextInt()I
 
     move-result v5
 
@@ -298,15 +298,15 @@
 
     check-cast v8, Landroidx/room/AmbiguousColumnResolver$Match;
 
-    invoke-virtual {v8}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LFf/d;
+    invoke-virtual {v8}, Landroidx/room/AmbiguousColumnResolver$Match;->getResultRange()LIf/d;
 
     move-result-object v8
 
-    iget v9, v8, LFf/b;->a:I
+    iget v9, v8, LIf/b;->a:I
 
     if-gt v9, v5, :cond_8
 
-    iget v8, v8, LFf/b;->b:I
+    iget v8, v8, LIf/b;->b:I
 
     if-gt v5, v8, :cond_8
 

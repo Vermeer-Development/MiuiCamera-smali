@@ -55,13 +55,13 @@
 
     iput-object p1, p0, Landroidx/recyclerview/widget/SpringItemTouchHelper;->mTmpPosition:[F
 
-    invoke-static {}, LZh/a;->k()Z
+    invoke-static {}, Ldi/a;->k()Z
 
     move-result p1
 
     if-nez p1, :cond_0
 
-    invoke-static {}, LZh/a;->i()Z
+    invoke-static {}, Ldi/a;->i()Z
 
     move-result p1
 
@@ -117,12 +117,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -144,18 +143,18 @@
 .end method
 
 .method private super_select_overwrite()V
-    .locals 15
+    .locals 13
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "VisibleForTests"
         }
     .end annotation
 
-    const-class v1, Landroidx/recyclerview/widget/ItemTouchHelper;
+    const-class v0, Landroidx/recyclerview/widget/ItemTouchHelper;
 
     const-string v2, "mDragScrollStartTimeInMs"
 
-    invoke-static {v1, v2}, LQi/b;->a(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
+    invoke-static {v0, v2}, LUi/b;->a(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
 
     move-result-object v2
 
@@ -170,21 +169,21 @@
     :try_end_0
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_2
 
-    const/4 v11, 0x0
+    const/4 v10, 0x0
 
-    const/4 v12, 0x1
+    const/4 v11, 0x1
 
-    invoke-virtual {p0, v11, v12}, Landroidx/recyclerview/widget/ItemTouchHelper;->endRecoverAnimation(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Z)V
+    invoke-virtual {p0, v10, v11}, Landroidx/recyclerview/widget/ItemTouchHelper;->endRecoverAnimation(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Z)V
 
     const-string v2, "mActionState"
 
-    invoke-static {v1, v2}, LQi/b;->a(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
+    invoke-static {v0, v2}, LUi/b;->a(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
 
     move-result-object v2
 
-    const/4 v13, 0x0
+    const/4 v12, 0x0
 
-    invoke-static {v13}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v12}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v3
 
@@ -193,80 +192,78 @@
     :try_end_1
     .catch Ljava/lang/IllegalAccessException; {:try_start_1 .. :try_end_1} :catch_1
 
-    iget-object v10, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mSelected:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    iget-object v2, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mSelected:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    iget-object v2, v10, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object v3, v2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-virtual {v2}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_0
-
-    invoke-direct {p0}, Landroidx/recyclerview/widget/SpringItemTouchHelper;->releaseVelocityTracker()V
-
-    const-string v2, "getSelectedDxDy"
-
-    const-class v3, [F
-
-    filled-new-array {v3}, [Ljava/lang/Class;
+    invoke-virtual {v3}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v3
 
+    if-eqz v3, :cond_0
+
+    invoke-direct {p0}, Landroidx/recyclerview/widget/SpringItemTouchHelper;->releaseVelocityTracker()V
+
+    const-string v3, "getSelectedDxDy"
+
+    const-class v4, [F
+
+    filled-new-array {v4}, [Ljava/lang/Class;
+
+    move-result-object v4
+
     :try_start_2
-    invoke-virtual {v1, v2, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v0, v3, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1, v12}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    invoke-virtual {v0, v11}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
     :try_end_2
     .catch Ljava/lang/NoSuchMethodException; {:try_start_2 .. :try_end_2} :catch_0
 
-    iget-object v2, p0, Landroidx/recyclerview/widget/SpringItemTouchHelper;->mTmpPosition:[F
+    iget-object v3, p0, Landroidx/recyclerview/widget/SpringItemTouchHelper;->mTmpPosition:[F
 
-    filled-new-array {v2}, [Ljava/lang/Object;
+    filled-new-array {v3}, [Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-static {p0, v1, v2}, LQi/b;->c(Ljava/lang/Object;Ljava/lang/reflect/Method;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p0, v0, v3}, LUi/b;->c(Ljava/lang/Object;Ljava/lang/reflect/Method;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object v1, p0, Landroidx/recyclerview/widget/SpringItemTouchHelper;->mTmpPosition:[F
+    iget-object v0, p0, Landroidx/recyclerview/widget/SpringItemTouchHelper;->mTmpPosition:[F
 
-    aget v6, v1, v13
+    aget v5, v0, v12
 
-    aget v7, v1, v12
+    aget v6, v0, v11
 
-    new-instance v14, Landroidx/recyclerview/widget/SpringItemTouchHelper$1;
+    new-instance v0, Landroidx/recyclerview/widget/SpringItemTouchHelper$1;
 
-    const/16 v4, 0x8
+    const/16 v3, 0x8
 
-    const/4 v5, 0x2
+    const/4 v4, 0x2
+
+    const/4 v7, 0x0
 
     const/4 v8, 0x0
 
-    const/4 v9, 0x0
+    move-object v9, v2
 
-    move-object v1, v14
+    move-object v1, p0
 
-    move-object v2, p0
+    invoke-direct/range {v0 .. v9}, Landroidx/recyclerview/widget/SpringItemTouchHelper$1;-><init>(Landroidx/recyclerview/widget/SpringItemTouchHelper;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIFFFFLandroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
-    move-object v3, v10
+    iget-object v2, v0, Landroidx/recyclerview/widget/ItemTouchHelper$RecoverAnimation;->mValueAnimator:Landroid/animation/ValueAnimator;
 
-    invoke-direct/range {v1 .. v10}, Landroidx/recyclerview/widget/SpringItemTouchHelper$1;-><init>(Landroidx/recyclerview/widget/SpringItemTouchHelper;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIFFFFLandroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+    sget-object v3, Landroidx/recyclerview/widget/SpringItemTouchHelper;->INTERPOLATOR:Landroid/animation/TimeInterpolator;
 
-    iget-object v1, v14, Landroidx/recyclerview/widget/ItemTouchHelper$RecoverAnimation;->mValueAnimator:Landroid/animation/ValueAnimator;
+    invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    sget-object v2, Landroidx/recyclerview/widget/SpringItemTouchHelper;->INTERPOLATOR:Landroid/animation/TimeInterpolator;
+    iget-object v2, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mRecoverAnimations:Ljava/util/List;
 
-    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-interface {v2, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    iget-object v1, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mRecoverAnimations:Ljava/util/List;
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/ItemTouchHelper$RecoverAnimation;->start()V
 
-    invoke-interface {v1, v14}, Ljava/util/List;->add(Ljava/lang/Object;)Z
-
-    invoke-virtual {v14}, Landroidx/recyclerview/widget/ItemTouchHelper$RecoverAnimation;->start()V
-
-    move v1, v12
+    move v0, v11
 
     goto :goto_0
 
@@ -280,20 +277,20 @@
     throw v1
 
     :cond_0
-    iget-object v1, v10, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object v0, v2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-virtual {p0, v1}, Landroidx/recyclerview/widget/ItemTouchHelper;->removeChildDrawingOrderCallbackIfNecessary(Landroid/view/View;)V
+    invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/ItemTouchHelper;->removeChildDrawingOrderCallbackIfNecessary(Landroid/view/View;)V
 
-    iget-object v1, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mCallback:Landroidx/recyclerview/widget/ItemTouchHelper$Callback;
+    iget-object v0, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mCallback:Landroidx/recyclerview/widget/ItemTouchHelper$Callback;
 
-    iget-object v2, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v3, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v1, v2, v10}, Landroidx/recyclerview/widget/ItemTouchHelper$Callback;->clearView(Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+    invoke-virtual {v0, v3, v2}, Landroidx/recyclerview/widget/ItemTouchHelper$Callback;->clearView(Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
-    move v1, v13
+    move v0, v12
 
     :goto_0
-    iput-object v11, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mSelected:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    iput-object v10, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mSelected:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
     iget-object v2, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -310,28 +307,28 @@
     goto :goto_1
 
     :cond_1
-    move v12, v13
+    move v11, v12
 
     :goto_1
-    invoke-interface {v2, v12}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
+    invoke-interface {v2, v11}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
 
     :cond_2
-    if-nez v1, :cond_3
+    if-nez v0, :cond_3
 
-    iget-object v1, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v0, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->requestSimpleAnimationsInNextLayout()V
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->requestSimpleAnimationsInNextLayout()V
 
     :cond_3
-    iget-object v1, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mCallback:Landroidx/recyclerview/widget/ItemTouchHelper$Callback;
+    iget-object v0, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mCallback:Landroidx/recyclerview/widget/ItemTouchHelper$Callback;
 
     iget-object v2, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mSelected:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    invoke-virtual {v1, v2, v13}, Landroidx/recyclerview/widget/ItemTouchHelper$Callback;->onSelectedChanged(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
+    invoke-virtual {v0, v2, v12}, Landroidx/recyclerview/widget/ItemTouchHelper$Callback;->onSelectedChanged(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
 
     iget-object v0, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -342,24 +339,20 @@
     :catch_1
     move-exception v0
 
-    move-object v1, v0
+    new-instance v1, Ljava/lang/RuntimeException;
 
-    new-instance v0, Ljava/lang/RuntimeException;
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
 
-    invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
-
-    throw v0
+    throw v1
 
     :catch_2
     move-exception v0
 
-    move-object v1, v0
+    new-instance v1, Ljava/lang/RuntimeException;
 
-    new-instance v0, Ljava/lang/RuntimeException;
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
 
-    invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
-
-    throw v0
+    throw v1
 .end method
 
 
@@ -563,11 +556,10 @@
 
     invoke-direct {p0}, Landroidx/recyclerview/widget/SpringItemTouchHelper;->super_select_overwrite()V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-super {p0, p1, p2}, Landroidx/recyclerview/widget/ItemTouchHelper;->select(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
 
-    :goto_1
     return-void
 .end method

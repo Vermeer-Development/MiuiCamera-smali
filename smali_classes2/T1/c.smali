@@ -3,46 +3,52 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Consumer;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:Z
 
-.field public final synthetic b:Z
+.field public final synthetic b:I
+
+.field public final synthetic c:J
 
 
 # direct methods
-.method public synthetic constructor <init>(ZZ)V
+.method public synthetic constructor <init>(IZJ)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-boolean p1, p0, LT1/c;->a:Z
+    iput-boolean p2, p0, LT1/c;->a:Z
 
-    iput-boolean p2, p0, LT1/c;->b:Z
+    iput p1, p0, LT1/c;->b:I
+
+    iput-wide p3, p0, LT1/c;->c:J
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 3
+.method public final run()V
+    .locals 5
 
-    check-cast p1, LV3/o;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
-    const/4 v0, 0x0
+    move-result-object v0
 
-    new-array v0, v0, [Ljava/lang/Object;
+    new-instance v1, LT1/d;
 
-    const/16 v1, 0x28
+    iget v2, p0, LT1/c;->b:I
 
-    iget-boolean v2, p0, LT1/c;->a:Z
+    iget-wide v3, p0, LT1/c;->c:J
 
-    iget-boolean p0, p0, LT1/c;->b:Z
+    iget-boolean p0, p0, LT1/c;->a:Z
 
-    invoke-interface {p1, v1, v2, p0, v0}, LV3/o;->V5(IZZ[Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, v3, v4}, LT1/d;-><init>(IZJ)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 .end method

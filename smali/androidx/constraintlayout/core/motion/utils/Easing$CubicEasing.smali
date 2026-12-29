@@ -155,7 +155,7 @@
 .end method
 
 .method private getDiffX(D)D
-    .locals 17
+    .locals 19
 
     move-object/from16 v0, p0
 
@@ -179,27 +179,27 @@
 
     mul-double v13, v3, p1
 
-    iget-wide v3, v0, Landroidx/constraintlayout/core/motion/utils/Easing$CubicEasing;->x2:D
+    iget-wide v9, v0, Landroidx/constraintlayout/core/motion/utils/Easing$CubicEasing;->x2:D
 
-    move-wide v9, v3
+    invoke-static/range {v9 .. v16}, LAc/u;->a(DDDD)D
 
-    invoke-static/range {v9 .. v16}, LA/N;->a(DDDD)D
-
-    move-result-wide v7
+    move-result-wide v3
 
     mul-double v5, v5, p1
 
     mul-double v5, v5, p1
+
+    move-wide/from16 v17, v5
+
+    move-wide v6, v3
+
+    move-wide/from16 v4, v17
 
     move-wide v0, v1
 
-    move-wide v2, v3
+    move-wide v2, v9
 
-    move-wide v4, v5
-
-    move-wide v6, v7
-
-    invoke-static/range {v0 .. v7}, LA/N;->a(DDDD)D
+    invoke-static/range {v0 .. v7}, LAc/u;->a(DDDD)D
 
     move-result-wide v0
 
@@ -207,7 +207,7 @@
 .end method
 
 .method private getDiffY(D)D
-    .locals 17
+    .locals 19
 
     move-object/from16 v0, p0
 
@@ -231,27 +231,27 @@
 
     mul-double v13, v3, p1
 
-    iget-wide v3, v0, Landroidx/constraintlayout/core/motion/utils/Easing$CubicEasing;->y2:D
+    iget-wide v9, v0, Landroidx/constraintlayout/core/motion/utils/Easing$CubicEasing;->y2:D
 
-    move-wide v9, v3
+    invoke-static/range {v9 .. v16}, LAc/u;->a(DDDD)D
 
-    invoke-static/range {v9 .. v16}, LA/N;->a(DDDD)D
-
-    move-result-wide v7
+    move-result-wide v3
 
     mul-double v5, v5, p1
 
     mul-double v5, v5, p1
+
+    move-wide/from16 v17, v5
+
+    move-wide v6, v3
+
+    move-wide/from16 v4, v17
 
     move-wide v0, v1
 
-    move-wide v2, v3
+    move-wide v2, v9
 
-    move-wide v4, v5
-
-    move-wide v6, v7
-
-    invoke-static/range {v0 .. v7}, LA/N;->a(DDDD)D
+    invoke-static/range {v0 .. v7}, LAc/u;->a(DDDD)D
 
     move-result-wide v0
 

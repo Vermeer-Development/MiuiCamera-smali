@@ -52,25 +52,25 @@
 
     const/4 v2, 0x0
 
-    invoke-static {v1, v2, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
+    invoke-static {v1, v2, v2}, LIg/u;->F(Landroid/view/View;ZZ)Z
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v3, LA/c2;
+    new-instance v3, LH1/b;
 
-    const/16 v4, 0x1b
+    const/16 v4, 0x16
 
-    invoke-direct {v3, p0, v4}, LA/c2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p0, v4}, LH1/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    iget-object p0, v0, Lcom/xiaomi/mimoji/gif/FragmentGifEdit;->e:Ltd/f;
+    iget-object p0, v0, Lcom/xiaomi/mimoji/gif/FragmentGifEdit;->e:Lvd/f;
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0, v2}, Ltd/f;->k(Z)V
+    invoke-virtual {p0, v2}, Lvd/f;->k(Z)V
 
     :cond_1
     return-void

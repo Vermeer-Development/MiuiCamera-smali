@@ -121,21 +121,21 @@
 
     move-result-object p0
     :try_end_0
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_4
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_3
-    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Lcom/google/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_4
+    .catch Lcom/google/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_3
 
     return-object p0
 
     :catch_0
-    move-exception p0
+    move-exception v0
 
     goto :goto_0
 
     :catch_1
-    move-exception p0
+    move-exception v0
 
     goto :goto_1
 
@@ -145,16 +145,8 @@
     goto :goto_2
 
     :catch_3
-    move-exception v0
+    move-exception p0
 
-    goto :goto_3
-
-    :catch_4
-    move-exception v0
-
-    goto :goto_4
-
-    :goto_0
     new-instance v0, Ljava/lang/RuntimeException;
 
     const-string v1, "Unable to understand proto buffer"
@@ -163,7 +155,9 @@
 
     throw v0
 
-    :goto_1
+    :catch_4
+    move-exception p0
+
     new-instance v0, Ljava/lang/RuntimeException;
 
     const-string v1, "Unable to call parsePartialFrom"
@@ -172,7 +166,7 @@
 
     throw v0
 
-    :goto_2
+    :goto_0
     new-instance v1, Ljava/lang/RuntimeException;
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -193,7 +187,7 @@
 
     throw v1
 
-    :goto_3
+    :goto_1
     new-instance v1, Ljava/lang/RuntimeException;
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -214,7 +208,7 @@
 
     throw v1
 
-    :goto_4
+    :goto_2
     new-instance v1, Ljava/lang/RuntimeException;
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -256,17 +250,16 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     iget-object p0, p0, Lcom/google/protobuf/GeneratedMessageLite$SerializedForm;->messageClassName:Ljava/lang/String;
 
     invoke-static {p0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
-    move-result-object v0
+    move-result-object p0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 
@@ -316,35 +309,27 @@
 
     move-result-object p0
     :try_end_0
-    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_3
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_4
-    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Lcom/google/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_3
+    .catch Lcom/google/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_2
 
     return-object p0
 
     :catch_0
-    move-exception p0
+    move-exception v0
 
     goto :goto_0
 
     :catch_1
-    move-exception p0
+    move-exception v0
 
     goto :goto_1
 
     :catch_2
-    move-exception v0
+    move-exception p0
 
-    goto :goto_2
-
-    :catch_3
-    move-exception v0
-
-    goto :goto_3
-
-    :goto_0
     new-instance v0, Ljava/lang/RuntimeException;
 
     const-string v1, "Unable to understand proto buffer"
@@ -353,7 +338,9 @@
 
     throw v0
 
-    :goto_1
+    :catch_3
+    move-exception p0
+
     new-instance v0, Ljava/lang/RuntimeException;
 
     const-string v1, "Unable to call parsePartialFrom"
@@ -362,7 +349,7 @@
 
     throw v0
 
-    :goto_2
+    :goto_0
     new-instance v1, Ljava/lang/RuntimeException;
 
     new-instance v2, Ljava/lang/StringBuilder;
@@ -390,7 +377,7 @@
 
     return-object p0
 
-    :goto_3
+    :goto_1
     new-instance v1, Ljava/lang/RuntimeException;
 
     new-instance v2, Ljava/lang/StringBuilder;

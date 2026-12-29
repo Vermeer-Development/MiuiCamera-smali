@@ -96,7 +96,7 @@
 
     invoke-direct {v1, p0}, Landroidx/work/Worker$getForegroundInfoAsync$1;-><init>(Landroidx/work/Worker;)V
 
-    invoke-static {v0, v1}, Landroidx/work/WorkerKt;->access$future(Ljava/util/concurrent/Executor;Lzf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {v0, v1}, Landroidx/work/WorkerKt;->access$future(Ljava/util/concurrent/Executor;LCf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 
@@ -126,7 +126,7 @@
 
     invoke-direct {v1, p0}, Landroidx/work/Worker$startWork$1;-><init>(Landroidx/work/Worker;)V
 
-    invoke-static {v0, v1}, Landroidx/work/WorkerKt;->access$future(Ljava/util/concurrent/Executor;Lzf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {v0, v1}, Landroidx/work/WorkerKt;->access$future(Ljava/util/concurrent/Executor;LCf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 

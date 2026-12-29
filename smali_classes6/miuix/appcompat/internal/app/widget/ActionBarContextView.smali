@@ -22,75 +22,73 @@
 
 
 # static fields
-.field public static final synthetic U0:I
+.field public static final synthetic T0:I
 
 
 # instance fields
-.field public A0:Z
+.field public final A0:Landroid/os/Handler;
 
-.field public final B0:Landroid/os/Handler;
+.field public final B0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$a;
 
-.field public final C0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$a;
+.field public final C0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$b;
 
-.field public final D0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$b;
+.field public final D0:I
 
-.field public final E0:I
+.field public E0:Landroid/widget/TextView;
 
-.field public F0:Landroid/widget/TextView;
+.field public final F0:Lmiuix/appcompat/internal/app/widget/a$b;
 
 .field public final G0:Lmiuix/appcompat/internal/app/widget/a$b;
 
-.field public final H0:Lmiuix/appcompat/internal/app/widget/a$b;
+.field public H0:Landroid/widget/LinearLayout;
 
-.field public I0:Landroid/widget/LinearLayout;
+.field public final I0:Landroid/widget/FrameLayout;
 
-.field public final J0:Landroid/widget/FrameLayout;
+.field public J0:I
 
 .field public K0:I
 
 .field public L0:I
 
-.field public M0:I
+.field public M0:Lmiuix/animation/base/AnimConfig;
 
-.field public N0:Lmiuix/animation/base/AnimConfig;
+.field public N0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;
 
-.field public O0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;
+.field public O0:Z
 
 .field public P0:Z
 
 .field public Q0:Z
 
-.field public R0:Z
+.field public final R0:Landroid/widget/Scroller;
 
-.field public final S0:Landroid/widget/Scroller;
+.field public final S0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$d;
 
-.field public final T0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$d;
+.field public e0:Ljava/lang/CharSequence;
 
-.field public f0:Ljava/lang/CharSequence;
+.field public f0:Landroid/widget/LinearLayout;
 
-.field public g0:Landroid/widget/LinearLayout;
+.field public g0:Landroid/widget/Button;
 
 .field public h0:Landroid/widget/Button;
 
-.field public i0:Landroid/widget/Button;
+.field public i0:Landroid/widget/TextView;
 
-.field public j0:Landroid/widget/TextView;
+.field public final j0:I
 
-.field public final k0:I
+.field public final k0:Landroid/graphics/drawable/Drawable;
 
 .field public final l0:Landroid/graphics/drawable/Drawable;
 
-.field public final m0:Landroid/graphics/drawable/Drawable;
+.field public m0:Z
 
 .field public n0:Z
 
-.field public o0:Z
+.field public final o0:LSh/a;
 
-.field public final p0:LOh/a;
+.field public final p0:LSh/a;
 
-.field public final q0:LOh/a;
-
-.field public r0:Ljava/lang/ref/WeakReference;
+.field public q0:Ljava/lang/ref/WeakReference;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ref/WeakReference<",
@@ -100,17 +98,19 @@
     .end annotation
 .end field
 
-.field public s0:Lmiuix/animation/physics/SpringAnimation;
+.field public r0:Lmiuix/animation/physics/SpringAnimation;
 
-.field public t0:Z
+.field public s0:Z
+
+.field public t0:I
 
 .field public u0:I
 
-.field public v0:I
+.field public v0:Ljava/util/ArrayList;
 
-.field public w0:Ljava/util/ArrayList;
+.field public w0:F
 
-.field public x0:F
+.field public x0:Z
 
 .field public y0:Z
 
@@ -127,11 +127,11 @@
 
     const/4 v1, 0x1
 
-    iput-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->o0:Z
+    iput-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->n0:Z
 
     const/4 v2, 0x0
 
-    iput-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->A0:Z
+    iput-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->z0:Z
 
     new-instance v3, Landroid/os/Handler;
 
@@ -141,19 +141,25 @@
 
     invoke-direct {v3, v4}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    iput-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->B0:Landroid/os/Handler;
+    iput-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->A0:Landroid/os/Handler;
 
     new-instance v3, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$a;
 
     invoke-direct {v3, p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$a;-><init>(Lmiuix/appcompat/internal/app/widget/ActionBarContextView;)V
 
-    iput-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->C0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$a;
+    iput-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->B0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$a;
 
     new-instance v3, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$b;
 
     invoke-direct {v3, p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$b;-><init>(Lmiuix/appcompat/internal/app/widget/ActionBarContextView;)V
 
-    iput-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->D0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$b;
+    iput-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->C0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$b;
+
+    new-instance v3, Lmiuix/appcompat/internal/app/widget/a$b;
+
+    invoke-direct {v3}, Lmiuix/appcompat/internal/app/widget/a$b;-><init>()V
+
+    iput-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->F0:Lmiuix/appcompat/internal/app/widget/a$b;
 
     new-instance v3, Lmiuix/appcompat/internal/app/widget/a$b;
 
@@ -161,35 +167,29 @@
 
     iput-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->G0:Lmiuix/appcompat/internal/app/widget/a$b;
 
-    new-instance v3, Lmiuix/appcompat/internal/app/widget/a$b;
-
-    invoke-direct {v3}, Lmiuix/appcompat/internal/app/widget/a$b;-><init>()V
-
-    iput-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->H0:Lmiuix/appcompat/internal/app/widget/a$b;
+    iput-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->P0:Z
 
     iput-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->Q0:Z
-
-    iput-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->R0:Z
 
     new-instance v4, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$d;
 
     invoke-direct {v4, p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$d;-><init>(Lmiuix/appcompat/internal/app/widget/ActionBarContextView;)V
 
-    iput-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->T0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$d;
+    iput-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->S0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$d;
 
     new-instance v4, Landroid/widget/Scroller;
 
     invoke-direct {v4, p1}, Landroid/widget/Scroller;-><init>(Landroid/content/Context;)V
 
-    iput-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->S0:Landroid/widget/Scroller;
+    iput-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->R0:Landroid/widget/Scroller;
 
     new-instance v4, Landroid/widget/FrameLayout;
 
     invoke-direct {v4, p1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
-    iput-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->J0:Landroid/widget/FrameLayout;
+    iput-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/FrameLayout;
 
-    sget v5, LCh/a$h;->action_bar_movable_container:I
+    sget v5, LGh/a$h;->action_bar_movable_container:I
 
     invoke-virtual {v4, v5}, Landroid/view/View;->setId(I)V
 
@@ -197,7 +197,7 @@
 
     move-result-object v5
 
-    sget v6, LCh/a$f;->miuix_appcompat_action_bar_title_horizontal_padding:I
+    sget v6, LGh/a$f;->miuix_appcompat_action_bar_title_horizontal_padding:I
 
     invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -207,7 +207,7 @@
 
     move-result-object v7
 
-    sget v8, LCh/a$f;->miuix_appcompat_action_bar_title_top_padding:I
+    sget v8, LGh/a$f;->miuix_appcompat_action_bar_title_top_padding:I
 
     invoke-virtual {v7, v8}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -225,7 +225,7 @@
 
     move-result-object v8
 
-    sget v9, LCh/a$f;->miuix_appcompat_action_bar_title_bottom_padding:I
+    sget v9, LGh/a$f;->miuix_appcompat_action_bar_title_bottom_padding:I
 
     invoke-virtual {v8, v9}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -237,47 +237,13 @@
 
     invoke-virtual {v3, v4}, Lmiuix/appcompat/internal/app/widget/a$b;->b(Landroid/view/View;)V
 
-    sget-object v3, LCh/a$m;->ActionMode:[I
+    sget-object v3, LGh/a$m;->ActionMode:[I
 
     invoke-virtual {p1, p2, v3, v0, v2}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
-    sget v0, LCh/a$m;->ActionMode_android_background:I
-
-    invoke-virtual {p2, v0}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->m0:Landroid/graphics/drawable/Drawable;
-
-    invoke-virtual {p0, v0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
-
-    sget v0, LCh/a$m;->ActionMode_android_titleTextStyle:I
-
-    invoke-virtual {p2, v0, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
-
-    move-result v0
-
-    iput v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->k0:I
-
-    sget v0, LCh/a$m;->ActionMode_expandTitleTextStyle:I
-
-    invoke-virtual {p2, v0, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
-
-    move-result v0
-
-    iput v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->E0:I
-
-    sget v0, LCh/a$m;->ActionMode_android_minHeight:I
-
-    invoke-virtual {p2, v0, v2}, Landroid/content/res/TypedArray;->getLayoutDimension(II)I
-
-    move-result v0
-
-    iput v0, p0, Lmiuix/appcompat/internal/app/widget/a;->o:I
-
-    sget v0, LCh/a$m;->ActionMode_android_backgroundSplit:I
+    sget v0, LGh/a$m;->ActionMode_android_background:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -285,7 +251,41 @@
 
     iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->l0:Landroid/graphics/drawable/Drawable;
 
-    new-instance v0, LOh/a;
+    invoke-virtual {p0, v0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    sget v0, LGh/a$m;->ActionMode_android_titleTextStyle:I
+
+    invoke-virtual {p2, v0, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v0
+
+    iput v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->j0:I
+
+    sget v0, LGh/a$m;->ActionMode_expandTitleTextStyle:I
+
+    invoke-virtual {p2, v0, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v0
+
+    iput v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->D0:I
+
+    sget v0, LGh/a$m;->ActionMode_android_minHeight:I
+
+    invoke-virtual {p2, v0, v2}, Landroid/content/res/TypedArray;->getLayoutDimension(II)I
+
+    move-result v0
+
+    iput v0, p0, Lmiuix/appcompat/internal/app/widget/a;->o:I
+
+    sget v0, LGh/a$m;->ActionMode_android_backgroundSplit:I
+
+    invoke-virtual {p2, v0}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->k0:Landroid/graphics/drawable/Drawable;
+
+    new-instance v0, LSh/a;
 
     const/high16 v2, 0x1040000
 
@@ -295,13 +295,13 @@
 
     const v3, 0x1020019
 
-    invoke-direct {v0, p1, v3, v2}, LOh/a;-><init>(Landroid/content/Context;ILjava/lang/CharSequence;)V
+    invoke-direct {v0, p1, v3, v2}, LSh/a;-><init>(Landroid/content/Context;ILjava/lang/CharSequence;)V
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->p0:LOh/a;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->o0:LSh/a;
 
-    new-instance v0, LOh/a;
+    new-instance v0, LSh/a;
 
-    sget v2, LCh/a$k;->miuix_appcompat_action_mode_select_all:I
+    sget v2, LGh/a$k;->miuix_appcompat_action_mode_select_all:I
 
     invoke-virtual {p1, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -309,17 +309,17 @@
 
     const v3, 0x102001a
 
-    invoke-direct {v0, p1, v3, v2}, LOh/a;-><init>(Landroid/content/Context;ILjava/lang/CharSequence;)V
+    invoke-direct {v0, p1, v3, v2}, LSh/a;-><init>(Landroid/content/Context;ILjava/lang/CharSequence;)V
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->q0:LOh/a;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->p0:LSh/a;
 
-    sget p1, LCh/a$m;->ActionMode_actionModeAnim:I
+    sget p1, LGh/a$m;->ActionMode_actionModeAnim:I
 
     invoke-virtual {p2, p1, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result p1
 
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->o0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->n0:Z
 
     invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
@@ -333,11 +333,11 @@
 
     invoke-direct {p0, v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->setSplitAnimating(Z)V
 
-    iput-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->z0:Z
+    iput-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->y0:Z
 
-    iget-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->y0:Z
+    iget-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->x0:Z
 
-    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w0:Ljava/util/ArrayList;
+    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:Ljava/util/ArrayList;
 
     if-nez v2, :cond_0
 
@@ -361,13 +361,13 @@
 
     check-cast v3, Lmiuix/view/a;
 
-    invoke-interface {v3, v1}, Lmiuix/view/a;->f(Z)V
+    invoke-interface {v3, v1}, Lmiuix/view/a;->g(Z)V
 
     goto :goto_0
 
     :cond_1
     :goto_1
-    iget v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->u0:I
+    iget v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->t0:I
 
     const/4 v2, 0x2
 
@@ -376,13 +376,13 @@
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h()V
 
     :cond_2
-    iput v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->u0:I
+    iput v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->t0:I
 
     const/4 v1, 0x0
 
-    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s0:Lmiuix/animation/physics/SpringAnimation;
+    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Lmiuix/animation/physics/SpringAnimation;
 
-    iget-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->y0:Z
+    iget-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->x0:Z
 
     const/16 v2, 0x8
 
@@ -406,7 +406,7 @@
 
     if-eqz v1, :cond_5
 
-    iget-boolean v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->y0:Z
+    iget-boolean v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->x0:Z
 
     if-eqz v3, :cond_4
 
@@ -453,7 +453,7 @@
 .method public final a(Lmiuix/view/a;)V
     .locals 1
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:Ljava/util/ArrayList;
 
     if-nez v0, :cond_0
 
@@ -461,106 +461,20 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:Ljava/util/ArrayList;
 
     :cond_0
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w0:Ljava/util/ArrayList;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:Ljava/util/ArrayList;
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     return-void
 .end method
 
-.method public final c(Z)V
-    .locals 2
-
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s0:Lmiuix/animation/physics/SpringAnimation;
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {v0}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
-
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s0:Lmiuix/animation/physics/SpringAnimation;
-
-    :cond_0
-    invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w()V
-
-    const/4 v0, 0x0
-
-    invoke-direct {p0, v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->setSplitAnimating(Z)V
-
-    iget-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->o0:Z
-
-    invoke-direct {p0, v1}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->setSplitAnimating(Z)V
-
-    if-eqz p1, :cond_2
-
-    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->o0:Z
-
-    const/4 v1, 0x1
-
-    if-eqz p1, :cond_1
-
-    invoke-virtual {p0, v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->setVisibility(I)V
-
-    iput-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->t0:Z
-
-    goto :goto_0
-
-    :cond_1
-    invoke-virtual {p0, v1}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->t(Z)V
-
-    goto :goto_0
-
-    :cond_2
-    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->o0:Z
-
-    if-eqz p1, :cond_3
-
-    invoke-virtual {p0, v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->u(Z)V
-
-    goto :goto_0
-
-    :cond_3
-    invoke-virtual {p0, v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->t(Z)V
-
-    :goto_0
-    return-void
-.end method
-
-.method public final e()V
-    .locals 1
-
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s0:Lmiuix/animation/physics/SpringAnimation;
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {v0}, Lmiuix/animation/physics/SpringAnimation;->skipToEnd()V
-
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s0:Lmiuix/animation/physics/SpringAnimation;
-
-    :cond_0
-    invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w()V
-
-    const/4 v0, 0x0
-
-    invoke-direct {p0, v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->setSplitAnimating(Z)V
-
-    const/4 v0, 0x2
-
-    iput v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->u0:I
-
-    return-void
-.end method
-
-.method public final g(LMh/b;)V
+.method public final c(LQh/b;)V
     .locals 6
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Ljava/lang/ref/WeakReference;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->q0:Ljava/lang/ref/WeakReference;
 
     const/4 v1, 0x0
 
@@ -568,13 +482,13 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s0:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Lmiuix/animation/physics/SpringAnimation;
 
     if-eqz v0, :cond_0
 
     invoke-virtual {v0}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
-    iput-object v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s0:Lmiuix/animation/physics/SpringAnimation;
+    iput-object v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Lmiuix/animation/physics/SpringAnimation;
 
     :cond_0
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w()V
@@ -586,7 +500,7 @@
     :cond_1
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s()V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->j0:Landroid/widget/TextView;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/TextView;
 
     invoke-virtual {v0}, Landroid/widget/TextView;->getEllipsize()Landroid/text/TextUtils$TruncateAt;
 
@@ -596,7 +510,7 @@
 
     if-ne v0, v3, :cond_2
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->j0:Landroid/widget/TextView;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/TextView;
 
     invoke-virtual {v0}, Landroid/view/View;->requestFocus()Z
 
@@ -605,9 +519,9 @@
 
     invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Ljava/lang/ref/WeakReference;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->q0:Ljava/lang/ref/WeakReference;
 
-    invoke-virtual {p1}, LMh/b;->getMenu()Landroid/view/Menu;
+    invoke-virtual {p1}, LQh/b;->getMenu()Landroid/view/Menu;
 
     move-result-object p1
 
@@ -639,9 +553,9 @@
 
     check-cast v0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
 
-    sget v4, LCh/a$j;->miuix_appcompat_responsive_action_menu_layout:I
+    sget v4, LGh/a$j;->miuix_appcompat_responsive_action_menu_layout:I
 
-    sget v5, LCh/a$j;->miuix_appcompat_action_mode_menu_item_layout:I
+    sget v5, LGh/a$j;->miuix_appcompat_action_mode_menu_item_layout:I
 
     invoke-direct {v1, v3, v0, v4, v5}, Lmiuix/appcompat/internal/view/menu/action/a;-><init>(Landroid/content/Context;Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;II)V
 
@@ -653,7 +567,7 @@
 
     iput-boolean v0, v1, Lmiuix/appcompat/internal/view/menu/action/a;->k:Z
 
-    sget v0, LCh/a$c;->actionModeOverflowButtonStyle:I
+    sget v0, LGh/a$c;->actionModeOverflowButtonStyle:I
 
     iput v0, v1, Lmiuix/appcompat/internal/view/menu/action/a;->p:I
 
@@ -698,12 +612,11 @@
 
     invoke-virtual {p0, p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_1
+    return-void
 
     :cond_5
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->q()V
 
-    :goto_1
     return-void
 
     :cond_6
@@ -731,6 +644,91 @@
     invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
     throw p0
+.end method
+
+.method public final d(Z)V
+    .locals 2
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Lmiuix/animation/physics/SpringAnimation;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Lmiuix/animation/physics/SpringAnimation;
+
+    :cond_0
+    invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w()V
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->setSplitAnimating(Z)V
+
+    iget-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->n0:Z
+
+    invoke-direct {p0, v1}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->setSplitAnimating(Z)V
+
+    if-eqz p1, :cond_2
+
+    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->n0:Z
+
+    const/4 v1, 0x1
+
+    if-eqz p1, :cond_1
+
+    invoke-virtual {p0, v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->setVisibility(I)V
+
+    iput-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s0:Z
+
+    return-void
+
+    :cond_1
+    invoke-virtual {p0, v1}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->t(Z)V
+
+    return-void
+
+    :cond_2
+    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->n0:Z
+
+    if-eqz p1, :cond_3
+
+    invoke-virtual {p0, v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->u(Z)V
+
+    return-void
+
+    :cond_3
+    invoke-virtual {p0, v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->t(Z)V
+
+    return-void
+.end method
+
+.method public final f()V
+    .locals 1
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Lmiuix/animation/physics/SpringAnimation;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lmiuix/animation/physics/SpringAnimation;->skipToEnd()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Lmiuix/animation/physics/SpringAnimation;
+
+    :cond_0
+    invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w()V
+
+    const/4 v0, 0x0
+
+    invoke-direct {p0, v0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->setSplitAnimating(Z)V
+
+    const/4 v0, 0x2
+
+    iput v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->t0:I
+
+    return-void
 .end method
 
 .method public final generateDefaultLayoutParams()Landroid/view/ViewGroup$LayoutParams;
@@ -792,12 +790,12 @@
 .method public getAnimationProgress()F
     .locals 0
 
-    iget p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->x0:F
+    iget p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w0:F
 
     return p0
 .end method
 
-.method public getCollapseTitle()LKh/a;
+.method public getCollapseTitle()LOh/a;
     .locals 0
 
     const/4 p0, 0x0
@@ -808,7 +806,7 @@
 .method public getCollapsedHeight()I
     .locals 0
 
-    iget p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->L0:I
+    iget p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
 
     return p0
 .end method
@@ -823,7 +821,7 @@
     return p0
 .end method
 
-.method public getExpandTitle()LKh/b;
+.method public getExpandTitle()LOh/b;
     .locals 0
 
     const/4 p0, 0x0
@@ -834,7 +832,7 @@
 .method public getExpandedHeight()I
     .locals 0
 
-    iget p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->M0:I
+    iget p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->L0:I
 
     return p0
 .end method
@@ -852,7 +850,7 @@
 .method public getTitle()Ljava/lang/CharSequence;
     .locals 0
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Ljava/lang/CharSequence;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->e0:Ljava/lang/CharSequence;
 
     return-object p0
 .end method
@@ -872,7 +870,7 @@
 
     invoke-virtual {p0}, Landroid/view/ViewGroup;->removeAllViews()V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:Ljava/util/ArrayList;
 
     const/4 v1, 0x0
 
@@ -880,7 +878,7 @@
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
 
-    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w0:Ljava/util/ArrayList;
+    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:Ljava/util/ArrayList;
 
     :cond_0
     iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/a;->i:Lmiuix/appcompat/internal/app/widget/ActionBarContainer;
@@ -913,7 +911,7 @@
     :cond_2
     iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
 
-    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Ljava/lang/ref/WeakReference;
+    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->q0:Ljava/lang/ref/WeakReference;
 
     return-void
 .end method
@@ -929,9 +927,9 @@
 
     if-ne p1, v2, :cond_0
 
-    iput v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
+    iput v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->J0:I
 
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->S0:Landroid/widget/Scroller;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->R0:Landroid/widget/Scroller;
 
     invoke-virtual {p1}, Landroid/widget/Scroller;->isFinished()Z
 
@@ -942,7 +940,7 @@
     invoke-virtual {p1, v0}, Landroid/widget/Scroller;->forceFinished(Z)V
 
     :cond_0
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->H0:Lmiuix/appcompat/internal/app/widget/a$b;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->G0:Lmiuix/appcompat/internal/app/widget/a$b;
 
     if-ne p2, v2, :cond_1
 
@@ -951,7 +949,7 @@
     invoke-virtual {p1, v1}, Lmiuix/appcompat/internal/app/widget/a$b;->h(I)V
 
     :cond_1
-    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->G0:Lmiuix/appcompat/internal/app/widget/a$b;
+    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->F0:Lmiuix/appcompat/internal/app/widget/a$b;
 
     const/high16 v3, 0x3f800000    # 1.0f
 
@@ -959,7 +957,7 @@
 
     if-ne p2, v0, :cond_4
 
-    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->J0:Landroid/widget/FrameLayout;
+    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/FrameLayout;
 
     invoke-virtual {v5}, Landroid/view/View;->getAlpha()F
 
@@ -986,7 +984,7 @@
     invoke-virtual {p1, v1}, Lmiuix/appcompat/internal/app/widget/a$b;->h(I)V
 
     :cond_4
-    if-nez p2, :cond_6
+    if-nez p2, :cond_7
 
     if-eqz v2, :cond_5
 
@@ -997,7 +995,7 @@
     invoke-virtual {v2}, Lmiuix/appcompat/internal/app/widget/a$b;->e()V
 
     :cond_5
-    if-eqz p1, :cond_7
+    if-eqz p1, :cond_6
 
     invoke-virtual {p1, v4, v1, v0}, Lmiuix/appcompat/internal/app/widget/a$b;->g(FIZ)V
 
@@ -1005,21 +1003,20 @@
 
     invoke-virtual {p1, p0}, Lmiuix/appcompat/internal/app/widget/a$b;->h(I)V
 
-    goto :goto_0
-
     :cond_6
+    return-void
+
+    :cond_7
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
     move-result p1
 
-    iget p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->L0:I
+    iget p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
 
     sub-int/2addr p1, p2
 
-    iput p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
+    iput p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->J0:I
 
-    :cond_7
-    :goto_0
     return-void
 .end method
 
@@ -1034,7 +1031,7 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Ljava/lang/ref/WeakReference;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->q0:Ljava/lang/ref/WeakReference;
 
     if-eqz v0, :cond_0
 
@@ -1051,7 +1048,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lmiuix/appcompat/internal/view/menu/action/a;->s()Z
+    invoke-virtual {p0}, Lmiuix/appcompat/internal/view/menu/action/a;->r()Z
 
     move-result p0
 
@@ -1059,12 +1056,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1077,7 +1073,7 @@
 
     move-result-object p1
 
-    sget-object v0, LCh/a$m;->ActionMode:[I
+    sget-object v0, LGh/a$m;->ActionMode:[I
 
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->getActionBarStyle()I
 
@@ -1091,7 +1087,7 @@
 
     move-result-object p1
 
-    sget v0, LCh/a$m;->ActionMode_android_minHeight:I
+    sget v0, LGh/a$m;->ActionMode_android_minHeight:I
 
     invoke-virtual {p1, v0, v3}, Landroid/content/res/TypedArray;->getLayoutDimension(II)I
 
@@ -1105,19 +1101,19 @@
 
     move-result-object p1
 
-    sget v0, LCh/a$f;->miuix_appcompat_action_bar_title_horizontal_padding:I
+    sget v0, LGh/a$f;->miuix_appcompat_action_bar_title_horizontal_padding:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
     move-result p1
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->J0:Landroid/widget/FrameLayout;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/FrameLayout;
 
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object v1
 
-    sget v2, LCh/a$f;->miuix_appcompat_action_bar_title_top_padding:I
+    sget v2, LGh/a$f;->miuix_appcompat_action_bar_title_top_padding:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -1127,7 +1123,7 @@
 
     move-result-object v2
 
-    sget v3, LCh/a$f;->miuix_appcompat_action_bar_title_bottom_padding:I
+    sget v3, LGh/a$f;->miuix_appcompat_action_bar_title_bottom_padding:I
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -1139,9 +1135,9 @@
 
     move-result-object p1
 
-    sget v0, LCh/a$c;->actionBarPaddingStart:I
+    sget v0, LGh/a$c;->actionBarPaddingStart:I
 
-    invoke-static {p1, v0}, Lni/d;->f(Landroid/content/Context;I)I
+    invoke-static {p1, v0}, Lri/d;->f(Landroid/content/Context;I)I
 
     move-result p1
 
@@ -1149,9 +1145,9 @@
 
     move-result-object v0
 
-    sget v1, LCh/a$c;->actionBarPaddingEnd:I
+    sget v1, LGh/a$c;->actionBarPaddingEnd:I
 
-    invoke-static {v0, v1}, Lni/d;->f(Landroid/content/Context;I)I
+    invoke-static {v0, v1}, Lri/d;->f(Landroid/content/Context;I)I
 
     move-result v0
 
@@ -1165,11 +1161,11 @@
 
     invoke-virtual {p0, p1, v1, v0, v2}, Landroid/view/View;->setPaddingRelative(IIII)V
 
-    iget p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->k0:I
+    iget p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->j0:I
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->j0:Landroid/widget/TextView;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/TextView;
 
     if-eqz v0, :cond_0
 
@@ -1217,353 +1213,340 @@
 .end method
 
 .method public final onLayout(ZIIII)V
-    .locals 18
+    .locals 17
 
-    move-object/from16 v6, p0
+    move-object/from16 v0, p0
 
-    move/from16 v7, p2
+    move/from16 v6, p2
 
-    move/from16 v8, p4
+    move/from16 v7, p4
 
-    sub-int v9, v8, v7
+    sub-int v8, v7, v6
 
-    int-to-float v0, v9
+    int-to-float v1, v8
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-virtual {v1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
-    move-result-object v1
+    move-result-object v2
 
-    iget v1, v1, Landroid/util/DisplayMetrics;->density:F
+    iget v2, v2, Landroid/util/DisplayMetrics;->density:F
 
-    div-float/2addr v0, v1
+    div-float/2addr v1, v2
 
-    float-to-int v10, v0
+    float-to-int v9, v1
 
-    iget v0, v6, Lmiuix/appcompat/internal/app/widget/a;->r:I
+    iget v1, v0, Lmiuix/appcompat/internal/app/widget/a;->r:I
 
-    iget-object v11, v6, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->J0:Landroid/widget/FrameLayout;
+    iget-object v10, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/FrameLayout;
 
-    const/4 v12, 0x0
+    const/4 v11, 0x0
 
-    const/4 v13, 0x1
+    const/4 v12, 0x1
 
-    const/4 v14, 0x2
+    const/4 v13, 0x2
 
-    if-ne v0, v14, :cond_0
+    if-ne v1, v13, :cond_0
 
-    iget v0, v6, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
+    iget v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->J0:I
 
     :goto_0
-    move v15, v0
+    move v14, v1
 
     goto :goto_1
 
     :cond_0
-    if-ne v0, v13, :cond_1
+    if-ne v1, v12, :cond_1
 
-    invoke-virtual {v11}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v10}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v0
+    move-result v1
 
     goto :goto_0
 
     :cond_1
-    move v15, v12
+    move v14, v11
 
     :goto_1
-    sub-int v5, p5, p3
+    sub-int v15, p5, p3
 
-    sub-int v16, v5, v15
+    sub-int v16, v15, v14
 
-    sub-int v0, p5, v15
+    sub-int v1, p5, v14
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
 
     move-result v2
 
-    iget-object v1, v6, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/LinearLayout;
+    iget-object v3, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->H0:Landroid/widget/LinearLayout;
 
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v1
-
-    sub-int v0, v0, p3
-
-    sub-int/2addr v0, v1
-
-    div-int/lit8 v3, v0, 0x2
-
-    iget-object v0, v6, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/LinearLayout;
-
-    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
-
-    move-result v0
-
-    const/16 v1, 0x8
-
-    if-eq v0, v1, :cond_2
-
-    iget-object v1, v6, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/LinearLayout;
-
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v0
-
-    add-int v4, v0, v2
-
-    iget-object v0, v6, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/LinearLayout;
-
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v0
-
-    add-int v17, v0, v3
-
-    move-object/from16 v0, p0
-
-    move v14, v5
-
-    move/from16 v5, v17
-
-    invoke-static/range {v0 .. v5}, Lni/h;->e(Landroid/view/ViewGroup;Landroid/view/View;IIII)V
-
-    goto :goto_2
-
-    :cond_2
-    move v14, v5
-
-    :goto_2
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingEnd()I
-
-    move-result v0
-
-    sub-int/2addr v9, v0
-
-    iget-object v0, v6, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
-
-    if-eqz v0, :cond_3
-
-    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object v0
-
-    if-ne v0, v6, :cond_3
-
-    iget-object v0, v6, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
-
-    invoke-virtual {v6, v9, v0}, Lmiuix/appcompat/internal/app/widget/a;->l(ILandroid/view/View;)V
-
-    :cond_3
-    iget-boolean v0, v6, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->t0:Z
-
-    if-eqz v0, :cond_4
-
-    iput v13, v6, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->u0:I
-
-    invoke-virtual {v6, v13}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->u(Z)V
-
-    iput-boolean v12, v6, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->t0:Z
-
-    goto :goto_3
-
-    :cond_4
-    iget-object v0, v6, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
-
-    if-eqz v0, :cond_5
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Landroid/view/ViewParent;->getParent()Landroid/view/ViewParent;
-
-    move-result-object v0
-
-    check-cast v0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
-
-    iget-boolean v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->l0:Z
-
-    if-nez v1, :cond_5
-
-    iget-object v1, v6, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
-
-    invoke-virtual {v1}, Lmiuix/appcompat/internal/view/menu/action/b;->getCollapsedHeight()I
-
-    move-result v1
-
-    invoke-virtual {v0, v1, v13}, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->k(II)V
-
-    :cond_5
-    :goto_3
-    if-eqz v11, :cond_7
-
-    invoke-virtual {v11}, Landroid/view/View;->getVisibility()I
-
-    move-result v0
-
-    if-nez v0, :cond_7
-
-    iget v0, v6, Lmiuix/appcompat/internal/app/widget/a;->r:I
-
-    if-eqz v0, :cond_7
-
-    invoke-virtual {v11}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v0
-
-    sub-int v5, v14, v0
-
-    invoke-virtual {v11, v7, v5, v8, v14}, Landroid/view/View;->layout(IIII)V
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getLayoutDirection()I
-
-    move-result v0
-
-    if-ne v0, v13, :cond_6
-
-    invoke-virtual {v11}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v0
-
-    sub-int v0, v8, v0
-
-    goto :goto_4
-
-    :cond_6
-    move v0, v7
-
-    :goto_4
-    new-instance v1, Landroid/graphics/Rect;
-
-    invoke-direct {v1}, Landroid/graphics/Rect;-><init>()V
-
-    invoke-virtual {v11}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v2
-
-    sub-int v5, v14, v16
-
-    sub-int/2addr v2, v5
-
-    invoke-virtual {v11}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual {v3}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v3
 
-    add-int/2addr v3, v0
+    sub-int v1, v1, p3
 
-    invoke-virtual {v11}, Landroid/view/View;->getMeasuredHeight()I
+    sub-int/2addr v1, v3
 
-    move-result v4
+    div-int/lit8 v3, v1, 0x2
 
-    invoke-virtual {v1, v0, v2, v3, v4}, Landroid/graphics/Rect;->set(IIII)V
+    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->H0:Landroid/widget/LinearLayout;
 
-    invoke-virtual {v11, v1}, Landroid/view/View;->setClipBounds(Landroid/graphics/Rect;)V
-
-    :cond_7
-    invoke-virtual {v11}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v0
-
-    sub-int/2addr v0, v15
-
-    int-to-float v0, v0
-
-    invoke-virtual {v11}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
 
     move-result v1
 
-    int-to-float v1, v1
+    const/16 v4, 0x8
 
-    div-float/2addr v0, v1
+    if-eq v1, v4, :cond_2
 
-    const/high16 v1, 0x3f800000    # 1.0f
+    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->H0:Landroid/widget/LinearLayout;
 
-    invoke-static {v1, v0}, Ljava/lang/Math;->min(FF)F
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
-    move-result v0
+    move-result v4
 
-    const/high16 v2, 0x40400000    # 3.0f
+    add-int/2addr v4, v2
 
-    mul-float/2addr v2, v0
+    iget-object v5, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->H0:Landroid/widget/LinearLayout;
 
-    invoke-static {v1, v2}, Ljava/lang/Math;->min(FF)F
+    invoke-virtual {v5}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v5
+
+    add-int/2addr v5, v3
+
+    invoke-static/range {v0 .. v5}, Lri/h;->e(Landroid/view/ViewGroup;Landroid/view/View;IIII)V
+
+    :cond_2
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingEnd()I
+
+    move-result v1
+
+    sub-int/2addr v8, v1
+
+    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
+
+    if-eqz v1, :cond_3
+
+    invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v1
+
+    if-ne v1, v0, :cond_3
+
+    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
+
+    invoke-virtual {v0, v8, v1}, Lmiuix/appcompat/internal/app/widget/a;->l(ILandroid/view/View;)V
+
+    :cond_3
+    iget-boolean v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s0:Z
+
+    if-eqz v1, :cond_4
+
+    iput v12, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->t0:I
+
+    invoke-virtual {v0, v12}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->u(Z)V
+
+    iput-boolean v11, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s0:Z
+
+    goto :goto_2
+
+    :cond_4
+    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
+
+    if-eqz v1, :cond_5
+
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Landroid/view/ViewParent;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v1
+
+    check-cast v1, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+
+    iget-boolean v2, v1, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->k0:Z
+
+    if-nez v2, :cond_5
+
+    iget-object v2, v0, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
+
+    invoke-virtual {v2}, Lmiuix/appcompat/internal/view/menu/action/b;->getCollapsedHeight()I
 
     move-result v2
 
-    sub-float v2, v1, v2
+    invoke-virtual {v1, v2, v12}, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->k(II)V
 
-    iget v3, v6, Lmiuix/appcompat/internal/app/widget/a;->r:I
+    :cond_5
+    :goto_2
+    if-eqz v10, :cond_7
 
-    iget-object v4, v6, Lmiuix/appcompat/internal/app/widget/a;->a:Lmiuix/animation/base/AnimConfig;
+    invoke-virtual {v10}, Landroid/view/View;->getVisibility()I
 
-    iget-object v5, v6, Lmiuix/appcompat/internal/app/widget/a;->b:Lmiuix/animation/base/AnimConfig;
+    move-result v1
 
-    iget-object v7, v6, Lmiuix/appcompat/internal/app/widget/a;->f:Lmiuix/animation/base/AnimConfig;
+    if-nez v1, :cond_7
 
-    iget-object v8, v6, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->H0:Lmiuix/appcompat/internal/app/widget/a$b;
+    iget v1, v0, Lmiuix/appcompat/internal/app/widget/a;->r:I
 
-    iget-object v9, v6, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->G0:Lmiuix/appcompat/internal/app/widget/a$b;
+    if-eqz v1, :cond_7
 
-    const/16 v11, 0x14
+    invoke-virtual {v10}, Landroid/view/View;->getMeasuredHeight()I
 
-    const/4 v14, 0x0
+    move-result v1
 
-    const/4 v15, 0x2
+    sub-int v1, v15, v1
 
-    if-ne v3, v15, :cond_9
+    invoke-virtual {v10, v6, v1, v7, v15}, Landroid/view/View;->layout(IIII)V
 
-    cmpl-float v3, v2, v14
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutDirection()I
 
-    if-lez v3, :cond_8
+    move-result v1
 
-    invoke-virtual {v9, v14, v11, v5}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
+    if-ne v1, v12, :cond_6
+
+    invoke-virtual {v10}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v1
+
+    sub-int v1, v7, v1
+
+    goto :goto_3
+
+    :cond_6
+    move v1, v6
+
+    :goto_3
+    new-instance v2, Landroid/graphics/Rect;
+
+    invoke-direct {v2}, Landroid/graphics/Rect;-><init>()V
+
+    invoke-virtual {v10}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v3
+
+    sub-int v15, v15, v16
+
+    sub-int/2addr v3, v15
+
+    invoke-virtual {v10}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v4
+
+    add-int/2addr v4, v1
+
+    invoke-virtual {v10}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v5
+
+    invoke-virtual {v2, v1, v3, v4, v5}, Landroid/graphics/Rect;->set(IIII)V
+
+    invoke-virtual {v10, v2}, Landroid/view/View;->setClipBounds(Landroid/graphics/Rect;)V
+
+    :cond_7
+    invoke-virtual {v10}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v1
+
+    sub-int/2addr v1, v14
+
+    int-to-float v1, v1
+
+    invoke-virtual {v10}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    div-float/2addr v1, v2
+
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    invoke-static {v2, v1}, Ljava/lang/Math;->min(FF)F
+
+    move-result v1
+
+    const/high16 v3, 0x40400000    # 3.0f
+
+    mul-float/2addr v3, v1
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->min(FF)F
+
+    move-result v3
+
+    sub-float v3, v2, v3
+
+    iget v4, v0, Lmiuix/appcompat/internal/app/widget/a;->r:I
+
+    iget-object v5, v0, Lmiuix/appcompat/internal/app/widget/a;->a:Lmiuix/animation/base/AnimConfig;
+
+    iget-object v6, v0, Lmiuix/appcompat/internal/app/widget/a;->b:Lmiuix/animation/base/AnimConfig;
+
+    iget-object v7, v0, Lmiuix/appcompat/internal/app/widget/a;->f:Lmiuix/animation/base/AnimConfig;
+
+    iget-object v8, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->G0:Lmiuix/appcompat/internal/app/widget/a$b;
+
+    iget-object v10, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->F0:Lmiuix/appcompat/internal/app/widget/a$b;
+
+    const/16 v14, 0x14
+
+    const/4 v15, 0x0
+
+    if-ne v4, v13, :cond_9
+
+    cmpl-float v4, v3, v15
+
+    if-lez v4, :cond_8
+
+    invoke-virtual {v10, v15, v14, v6}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
+
+    goto :goto_4
+
+    :cond_8
+    invoke-virtual {v10, v2, v11, v5}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
+
+    :goto_4
+    invoke-virtual {v8, v3, v11, v7}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
 
     goto :goto_5
 
-    :cond_8
-    invoke-virtual {v9, v1, v12, v4}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
-
-    :goto_5
-    invoke-virtual {v8, v2, v12, v7}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
-
-    goto :goto_6
-
     :cond_9
-    if-ne v3, v13, :cond_a
+    if-ne v4, v12, :cond_a
 
-    invoke-virtual {v9, v14, v11, v5}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
+    invoke-virtual {v10, v15, v14, v6}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
 
-    invoke-virtual {v8, v1, v12, v7}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
+    invoke-virtual {v8, v2, v11, v7}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_a
-    if-nez v3, :cond_b
+    if-nez v4, :cond_b
 
-    invoke-virtual {v9, v1, v12, v4}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
+    invoke-virtual {v10, v2, v11, v5}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
 
-    invoke-virtual {v8, v14, v12, v7}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
+    invoke-virtual {v8, v15, v11, v7}, Lmiuix/appcompat/internal/app/widget/a$b;->a(FILmiuix/animation/base/AnimConfig;)V
 
     :cond_b
-    :goto_6
-    iput v0, v6, Lmiuix/appcompat/internal/app/widget/a;->C:F
+    :goto_5
+    iput v1, v0, Lmiuix/appcompat/internal/app/widget/a;->C:F
 
-    const/16 v0, 0x280
+    const/16 v1, 0x280
 
-    if-le v10, v0, :cond_c
+    if-le v9, v1, :cond_c
 
-    move v12, v13
+    move v11, v12
 
     :cond_c
-    iput-boolean v12, v6, Lmiuix/appcompat/internal/app/widget/a;->d0:Z
+    iput-boolean v11, v0, Lmiuix/appcompat/internal/app/widget/a;->c0:Z
 
     return-void
 .end method
@@ -1649,7 +1632,7 @@
     move v3, v4
 
     :goto_1
-    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/LinearLayout;
+    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->H0:Landroid/widget/LinearLayout;
 
     invoke-virtual {v5}, Landroid/view/View;->getVisibility()I
 
@@ -1667,11 +1650,11 @@
 
     move-result v1
 
-    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/LinearLayout;
+    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->H0:Landroid/widget/LinearLayout;
 
     invoke-virtual {v5, v1, p2}, Landroid/view/View;->measure(II)V
 
-    iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/LinearLayout;
+    iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->H0:Landroid/widget/LinearLayout;
 
     invoke-virtual {p2}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -1681,7 +1664,7 @@
 
     move-result v3
 
-    iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->j0:Landroid/widget/TextView;
+    iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/TextView;
 
     if-eqz p2, :cond_7
 
@@ -1689,7 +1672,7 @@
 
     move-result-object v1
 
-    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Ljava/lang/CharSequence;
+    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->e0:Ljava/lang/CharSequence;
 
     invoke-interface {v5}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
 
@@ -1699,7 +1682,7 @@
 
     move-result v1
 
-    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->j0:Landroid/widget/TextView;
+    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/TextView;
 
     invoke-virtual {v5}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -1735,15 +1718,15 @@
 
     move-result-object v5
 
-    invoke-static {v5}, LMh/a;->a(Landroid/content/Context;)LMh/a;
+    invoke-static {v5}, LQh/a;->a(Landroid/content/Context;)LQh/a;
 
     move-result-object v5
 
-    sget v8, LCh/a$c;->actionBarTitleEnableEllipsis:I
+    sget v8, LGh/a$c;->actionBarTitleEnableEllipsis:I
 
-    iget-object v5, v5, LMh/a;->a:Landroid/content/Context;
+    iget-object v5, v5, LQh/a;->a:Landroid/content/Context;
 
-    invoke-static {v5, v8, v4}, Lni/d;->d(Landroid/content/Context;IZ)Z
+    invoke-static {v5, v8, v4}, Lri/d;->d(Landroid/content/Context;IZ)Z
 
     move-result v5
 
@@ -1767,7 +1750,7 @@
     invoke-virtual {p2, v1}, Landroid/view/View;->setVisibility(I)V
 
     :cond_7
-    iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->J0:Landroid/widget/FrameLayout;
+    iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/FrameLayout;
 
     invoke-virtual {p2}, Landroid/view/View;->getVisibility()I
 
@@ -1796,27 +1779,27 @@
 
     move-result v0
 
-    iget v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:I
+    iget v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->u0:I
 
     add-int v4, v0, v1
 
     :cond_9
-    iput v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->L0:I
+    iput v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
 
     goto :goto_4
 
     :cond_a
     if-lt v3, v0, :cond_b
 
-    iget v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:I
+    iget v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->u0:I
 
     add-int/2addr v0, v1
 
-    iput v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->L0:I
+    iput v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
 
     :cond_b
     :goto_4
-    iget v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->L0:I
+    iget v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
 
     invoke-virtual {p2}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -1824,7 +1807,7 @@
 
     add-int/2addr p2, v0
 
-    iput p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->M0:I
+    iput p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->L0:I
 
     iget v0, p0, Lmiuix/appcompat/internal/app/widget/a;->r:I
 
@@ -1832,29 +1815,28 @@
 
     if-ne v0, v1, :cond_c
 
-    iget p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->L0:I
+    iget p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
 
-    iget v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
+    iget v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->J0:I
 
     add-int/2addr p2, v0
 
     invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    goto :goto_5
+    return-void
 
     :cond_c
     if-ne v0, v6, :cond_d
 
     invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    goto :goto_5
+    return-void
 
     :cond_d
-    iget p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->L0:I
+    iget p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->K0:I
 
     invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    :goto_5
     return-void
 .end method
 
@@ -1877,20 +1859,20 @@
 
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s()V
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/Button;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
 
     const/4 v2, 0x0
 
     invoke-virtual {p0, v1, v0, v2}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r(Landroid/widget/Button;Ljava/lang/CharSequence;I)V
 
-    iget-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->q0:LOh/a;
+    iget-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->p0:LSh/a;
 
     if-nez v3, :cond_0
 
     goto :goto_0
 
     :cond_0
-    iput-object v0, v3, LOh/a;->b:Ljava/lang/CharSequence;
+    iput-object v0, v3, LSh/a;->b:Ljava/lang/CharSequence;
 
     :goto_0
     if-eqz v1, :cond_1
@@ -1902,11 +1884,11 @@
 
     if-eqz v0, :cond_2
 
-    new-instance v0, Lhd/d;
+    new-instance v0, LC3/V1;
 
-    const/4 v1, 0x4
+    const/16 v1, 0x18
 
-    invoke-direct {v0, p0, v1}, Lhd/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC3/V1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -1957,7 +1939,7 @@
 
     iput-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$SavedState;->a:Ljava/lang/CharSequence;
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/Button;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
 
     if-eqz v1, :cond_1
 
@@ -1976,12 +1958,11 @@
 
     iput v2, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$SavedState;->d:I
 
-    goto :goto_1
+    return-object v0
 
     :cond_2
     iput p0, v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$SavedState;->d:I
 
-    :goto_1
     return-object v0
 .end method
 
@@ -2123,7 +2104,7 @@
 
     iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
 
-    iget-boolean v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->A0:Z
+    iget-boolean v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->z0:Z
 
     iput-boolean v3, v0, Lmiuix/appcompat/internal/view/menu/action/b;->d:Z
 
@@ -2170,7 +2151,7 @@
 
     const/high16 v4, 0x41800000    # 16.0f
 
-    invoke-static {v2, v4}, LWh/k;->c(Landroid/content/Context;F)I
+    invoke-static {v2, v4}, Lai/k;->c(Landroid/content/Context;F)I
 
     move-result v2
 
@@ -2193,7 +2174,7 @@
 
     iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
 
-    invoke-static {v1, v2}, Lni/h;->f(ILandroid/view/View;)V
+    invoke-static {v1, v2}, Lri/h;->f(ILandroid/view/View;)V
 
     goto :goto_4
 
@@ -2202,7 +2183,7 @@
 
     iget v2, v2, Landroid/graphics/Rect;->bottom:I
 
-    invoke-static {v2, v1}, Lni/h;->f(ILandroid/view/View;)V
+    invoke-static {v2, v1}, Lri/h;->f(ILandroid/view/View;)V
 
     :cond_8
     :goto_4
@@ -2291,7 +2272,7 @@
 
     move-result-object p0
 
-    sget p2, LCh/a$f;->miuix_appcompat_action_mode_title_button_height:I
+    sget p2, LGh/a$f;->miuix_appcompat_action_mode_title_button_height:I
 
     invoke-virtual {p0, p2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -2299,21 +2280,20 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/TextView;->setMaxHeight(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     const p0, 0x7fffffff
 
     invoke-virtual {p1, p0}, Landroid/widget/TextView;->setMaxHeight(I)V
 
-    :goto_1
     return-void
 .end method
 
 .method public final s()V
     .locals 9
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Landroid/widget/LinearLayout;
 
     const/4 v1, 0x1
 
@@ -2331,7 +2311,7 @@
 
     move-result-object v0
 
-    sget v4, LCh/a$j;->miuix_appcompat_action_mode_title_item:I
+    sget v4, LGh/a$j;->miuix_appcompat_action_mode_title_item:I
 
     invoke-virtual {v0, v4, p0, v3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
@@ -2339,7 +2319,7 @@
 
     check-cast v0, Landroid/widget/LinearLayout;
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/LinearLayout;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Landroid/widget/LinearLayout;
 
     const v4, 0x1020019
 
@@ -2349,9 +2329,9 @@
 
     check-cast v0, Landroid/widget/Button;
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/Button;
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Landroid/widget/LinearLayout;
 
     const v4, 0x102001a
 
@@ -2361,11 +2341,11 @@
 
     check-cast v0, Landroid/widget/Button;
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/Button;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/Button;
 
-    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->D0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$b;
+    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->C0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$b;
 
     const/high16 v5, 0x42700000    # 60.0f
 
@@ -2375,7 +2355,7 @@
 
     invoke-virtual {v0, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/Button;
 
     new-array v7, v1, [Landroid/view/View;
 
@@ -2401,13 +2381,13 @@
 
     move-result-object v0
 
-    iget-object v7, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
+    iget-object v7, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/Button;
 
     new-array v8, v3, [Lmiuix/animation/base/AnimConfig;
 
     invoke-interface {v0, v7, v8}, Lmiuix/animation/ITouchStyle;->handleTouchOf(Landroid/view/View;[Lmiuix/animation/base/AnimConfig;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/Button;
 
     new-array v7, v1, [Landroid/view/View;
 
@@ -2423,7 +2403,7 @@
 
     invoke-interface {v0, v5}, Lmiuix/animation/IHoverStyle;->setFeedbackRadius(F)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/Button;
 
     new-array v7, v1, [Landroid/view/View;
 
@@ -2443,20 +2423,20 @@
 
     move-result-object v0
 
-    iget-object v7, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
+    iget-object v7, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/Button;
 
     new-array v8, v3, [Lmiuix/animation/base/AnimConfig;
 
     invoke-interface {v0, v7, v8}, Lmiuix/animation/IHoverStyle;->handleHoverOf(Landroid/view/View;[Lmiuix/animation/base/AnimConfig;)V
 
     :cond_0
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/Button;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
 
     if-eqz v0, :cond_1
 
     invoke-virtual {v0, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/Button;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
 
     new-array v4, v1, [Landroid/view/View;
 
@@ -2482,13 +2462,13 @@
 
     move-result-object v0
 
-    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/Button;
+    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
 
     new-array v6, v3, [Lmiuix/animation/base/AnimConfig;
 
     invoke-interface {v0, v4, v6}, Lmiuix/animation/ITouchStyle;->handleTouchOf(Landroid/view/View;[Lmiuix/animation/base/AnimConfig;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/Button;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
 
     new-array v4, v1, [Landroid/view/View;
 
@@ -2504,7 +2484,7 @@
 
     invoke-interface {v0, v5}, Lmiuix/animation/IHoverStyle;->setFeedbackRadius(F)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/Button;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
 
     new-array v4, v1, [Landroid/view/View;
 
@@ -2524,14 +2504,14 @@
 
     move-result-object v0
 
-    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/Button;
+    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->h0:Landroid/widget/Button;
 
     new-array v5, v3, [Lmiuix/animation/base/AnimConfig;
 
     invoke-interface {v0, v4, v5}, Lmiuix/animation/IHoverStyle;->handleHoverOf(Landroid/view/View;[Lmiuix/animation/base/AnimConfig;)V
 
     :cond_1
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Landroid/widget/LinearLayout;
 
     const v4, 0x1020016
 
@@ -2541,9 +2521,9 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->j0:Landroid/widget/TextView;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/TextView;
 
-    iget v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->k0:I
+    iget v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->j0:I
 
     if-eqz v4, :cond_2
 
@@ -2562,9 +2542,9 @@
 
     invoke-direct {v0, v4}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->F0:Landroid/widget/TextView;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->E0:Landroid/widget/TextView;
 
-    iget v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->E0:I
+    iget v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->D0:I
 
     if-eqz v4, :cond_3
 
@@ -2574,46 +2554,46 @@
 
     invoke-virtual {v0, v5, v4}, Landroid/widget/TextView;->setTextAppearance(Landroid/content/Context;I)V
 
-    invoke-static {}, LGg/s;->d()I
+    invoke-static {}, Llj/b;->f()I
 
     move-result v0
 
     if-gt v0, v1, :cond_3
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->F0:Landroid/widget/TextView;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->E0:Landroid/widget/TextView;
 
-    invoke-static {v0}, LEg/n;->i(Landroid/widget/TextView;)V
+    invoke-static {v0}, Llc/c;->d(Landroid/widget/TextView;)V
 
     :cond_3
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->j0:Landroid/widget/TextView;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/TextView;
 
-    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Ljava/lang/CharSequence;
-
-    invoke-virtual {v0, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->F0:Landroid/widget/TextView;
-
-    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Ljava/lang/CharSequence;
+    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->e0:Ljava/lang/CharSequence;
 
     invoke-virtual {v0, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->E0:Landroid/widget/TextView;
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/LinearLayout;
+    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->e0:Ljava/lang/CharSequence;
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->j0:Landroid/widget/TextView;
+    invoke-virtual {v0, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->G0:Lmiuix/appcompat/internal/app/widget/a$b;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Landroid/widget/LinearLayout;
+
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->H0:Landroid/widget/LinearLayout;
+
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->i0:Landroid/widget/TextView;
+
+    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->F0:Lmiuix/appcompat/internal/app/widget/a$b;
 
     invoke-virtual {v4, v0}, Lmiuix/appcompat/internal/app/widget/a$b;->b(Landroid/view/View;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Ljava/lang/CharSequence;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->e0:Ljava/lang/CharSequence;
 
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v0
 
-    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/LinearLayout;
+    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Landroid/widget/LinearLayout;
 
     const/16 v6, 0x8
 
@@ -2629,7 +2609,7 @@
     :goto_0
     invoke-virtual {v5, v7}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->F0:Landroid/widget/TextView;
+    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->E0:Landroid/widget/TextView;
 
     if-nez v0, :cond_5
 
@@ -2638,7 +2618,7 @@
     :cond_5
     invoke-virtual {v5, v6}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Landroid/widget/LinearLayout;
 
     invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
@@ -2646,28 +2626,28 @@
 
     if-nez v0, :cond_6
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->g0:Landroid/widget/LinearLayout;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Landroid/widget/LinearLayout;
 
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
     :cond_6
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->F0:Landroid/widget/TextView;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->E0:Landroid/widget/TextView;
 
     invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v0
 
-    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->J0:Landroid/widget/FrameLayout;
+    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->I0:Landroid/widget/FrameLayout;
 
     if-nez v0, :cond_7
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->F0:Landroid/widget/TextView;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->E0:Landroid/widget/TextView;
 
-    sget v6, LCh/a$h;->action_context_bar_expand_title:I
+    sget v6, LGh/a$h;->action_context_bar_expand_title:I
 
     invoke-virtual {v0, v6}, Landroid/view/View;->setId(I)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->F0:Landroid/widget/TextView;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->E0:Landroid/widget/TextView;
 
     invoke-virtual {v5, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
@@ -2683,7 +2663,7 @@
     :cond_8
     iget v0, p0, Lmiuix/appcompat/internal/app/widget/a;->r:I
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->H0:Lmiuix/appcompat/internal/app/widget/a$b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->G0:Lmiuix/appcompat/internal/app/widget/a$b;
 
     const/4 v5, 0x0
 
@@ -2693,7 +2673,7 @@
 
     invoke-virtual {p0, v5, v3, v3}, Lmiuix/appcompat/internal/app/widget/a$b;->g(FIZ)V
 
-    goto :goto_1
+    return-void
 
     :cond_9
     if-ne v0, v1, :cond_a
@@ -2705,7 +2685,6 @@
     invoke-virtual {p0, v2, v3, v3}, Lmiuix/appcompat/internal/app/widget/a$b;->g(FIZ)V
 
     :cond_a
-    :goto_1
     return-void
 .end method
 
@@ -2718,7 +2697,7 @@
 .method public setActionModeAnim(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->o0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->n0:Z
 
     return-void
 .end method
@@ -2726,11 +2705,11 @@
 .method public setAnimationProgress(F)V
     .locals 2
 
-    iput p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->x0:F
+    iput p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w0:F
 
-    iget-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->y0:Z
+    iget-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->x0:Z
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w0:Ljava/util/ArrayList;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:Ljava/util/ArrayList;
 
     if-nez p0, :cond_0
 
@@ -2774,7 +2753,7 @@
 .method public setContentInset(I)V
     .locals 0
 
-    iput p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:I
+    iput p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->u0:I
 
     return-void
 .end method
@@ -2882,7 +2861,7 @@
 
     iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    iget-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/a;->d0:Z
+    iget-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/a;->c0:Z
 
     if-eqz v1, :cond_2
 
@@ -2906,7 +2885,7 @@
 
     iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
 
-    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->l0:Landroid/graphics/drawable/Drawable;
+    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->k0:Landroid/graphics/drawable/Drawable;
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
@@ -2982,7 +2961,7 @@
 .method public setTitle(Ljava/lang/CharSequence;)V
     .locals 0
 
-    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->f0:Ljava/lang/CharSequence;
+    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->e0:Ljava/lang/CharSequence;
 
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s()V
 
@@ -3000,14 +2979,14 @@
 .method public setTitleOptional(Z)V
     .locals 1
 
-    iget-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->n0:Z
+    iget-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->m0:Z
 
     if-eq p1, v0, :cond_0
 
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
     :cond_0
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->n0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->m0:Z
 
     return-void
 .end method
@@ -3107,250 +3086,236 @@
 .end method
 
 .method public final u(Z)V
-    .locals 17
-
-    move-object/from16 v8, p0
-
-    move/from16 v2, p1
+    .locals 14
 
     const/4 v0, 0x2
 
-    const/4 v1, 0x6
+    const/4 v3, 0x7
 
-    const/4 v9, 0x1
+    const/4 v8, 0x1
 
-    const/4 v10, 0x0
+    const/4 v9, 0x0
 
-    iget-boolean v3, v8, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->y0:Z
+    iget-boolean v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->x0:Z
 
-    if-ne v2, v3, :cond_0
+    if-ne p1, v4, :cond_0
 
-    iget-object v3, v8, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s0:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Lmiuix/animation/physics/SpringAnimation;
 
-    if-eqz v3, :cond_0
+    if-eqz v4, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
-    iput-boolean v2, v8, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->y0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->x0:Z
 
-    iput-boolean v10, v8, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->z0:Z
+    iput-boolean v9, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->y0:Z
 
-    const/high16 v3, 0x3f800000    # 1.0f
+    const/high16 v4, 0x3f800000    # 1.0f
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
-    if-eqz v2, :cond_1
+    if-eqz p1, :cond_1
 
-    move/from16 v16, v4
+    move v13, v5
 
-    move v4, v3
+    move v5, v4
 
-    move/from16 v3, v16
+    move v4, v13
 
     :cond_1
-    if-eqz v2, :cond_2
+    if-eqz p1, :cond_2
 
-    const v5, 0x43a1228f
+    const v6, 0x43a1228f
 
     goto :goto_0
 
     :cond_2
-    const v5, 0x4476bd71
+    const v6, 0x4476bd71
 
     :goto_0
-    new-instance v6, Lmiuix/animation/physics/SpringAnimation;
+    new-instance v7, Lmiuix/animation/physics/SpringAnimation;
 
-    sget-object v7, Lmiuix/animation/property/ViewProperty;->ALPHA:Lmiuix/animation/property/ViewProperty;
+    sget-object v10, Lmiuix/animation/property/ViewProperty;->ALPHA:Lmiuix/animation/property/ViewProperty;
 
-    invoke-direct {v6, v8, v7, v4}, Lmiuix/animation/physics/SpringAnimation;-><init>(Ljava/lang/Object;Lmiuix/animation/property/FloatProperty;F)V
+    invoke-direct {v7, p0, v10, v5}, Lmiuix/animation/physics/SpringAnimation;-><init>(Ljava/lang/Object;Lmiuix/animation/property/FloatProperty;F)V
 
-    invoke-virtual {v6, v3}, Lmiuix/animation/physics/DynamicAnimation;->setStartValue(F)Lmiuix/animation/physics/DynamicAnimation;
+    invoke-virtual {v7, v4}, Lmiuix/animation/physics/DynamicAnimation;->setStartValue(F)Lmiuix/animation/physics/DynamicAnimation;
 
-    invoke-virtual {v6}, Lmiuix/animation/physics/SpringAnimation;->getSpring()Lmiuix/animation/physics/SpringForce;
+    invoke-virtual {v7}, Lmiuix/animation/physics/SpringAnimation;->getSpring()Lmiuix/animation/physics/SpringForce;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {v4, v5}, Lmiuix/animation/physics/SpringForce;->setStiffness(F)Lmiuix/animation/physics/SpringForce;
+    invoke-virtual {v5, v6}, Lmiuix/animation/physics/SpringForce;->setStiffness(F)Lmiuix/animation/physics/SpringForce;
 
-    invoke-virtual {v6}, Lmiuix/animation/physics/SpringAnimation;->getSpring()Lmiuix/animation/physics/SpringForce;
+    invoke-virtual {v7}, Lmiuix/animation/physics/SpringAnimation;->getSpring()Lmiuix/animation/physics/SpringForce;
 
-    move-result-object v4
+    move-result-object v5
 
-    const v5, 0x3f666666    # 0.9f
+    const v6, 0x3f666666    # 0.9f
 
-    invoke-virtual {v4, v5}, Lmiuix/animation/physics/SpringForce;->setDampingRatio(F)Lmiuix/animation/physics/SpringForce;
+    invoke-virtual {v5, v6}, Lmiuix/animation/physics/SpringForce;->setDampingRatio(F)Lmiuix/animation/physics/SpringForce;
 
-    const/high16 v4, 0x3b800000    # 0.00390625f
+    const/high16 v5, 0x3b800000    # 0.00390625f
 
-    invoke-virtual {v6, v4}, Lmiuix/animation/physics/DynamicAnimation;->setMinimumVisibleChange(F)Lmiuix/animation/physics/DynamicAnimation;
+    invoke-virtual {v7, v5}, Lmiuix/animation/physics/DynamicAnimation;->setMinimumVisibleChange(F)Lmiuix/animation/physics/DynamicAnimation;
 
-    if-eqz v2, :cond_3
+    if-eqz p1, :cond_3
 
-    const-wide/16 v4, 0x32
+    const-wide/16 v5, 0x32
 
     goto :goto_1
 
     :cond_3
-    const-wide/16 v4, 0x0
+    const-wide/16 v5, 0x0
 
     :goto_1
-    invoke-virtual {v6, v4, v5}, Lmiuix/animation/physics/DynamicAnimation;->setStartDelay(J)V
+    invoke-virtual {v7, v5, v6}, Lmiuix/animation/physics/DynamicAnimation;->setStartDelay(J)V
 
-    invoke-virtual {v8, v3}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {p0, v4}, Landroid/view/View;->setAlpha(F)V
 
-    iput-object v6, v8, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->s0:Lmiuix/animation/physics/SpringAnimation;
+    iput-object v7, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->r0:Lmiuix/animation/physics/SpringAnimation;
 
-    iget-boolean v3, v8, Lmiuix/appcompat/internal/app/widget/a;->j:Z
+    iget-boolean v4, p0, Lmiuix/appcompat/internal/app/widget/a;->j:Z
 
-    if-nez v3, :cond_4
+    if-nez v4, :cond_4
 
     new-instance v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;
 
-    new-instance v2, LEa/b;
+    new-instance v2, LAc/f;
 
-    invoke-direct {v2, v8, v1}, LEa/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v3}, LAc/f;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v0, v9, v2}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;-><init>(ILmiuix/appcompat/internal/app/widget/ActionBarContextView$e$a;)V
+    invoke-direct {v0, v8, v2}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;-><init>(ILmiuix/appcompat/internal/app/widget/ActionBarContextView$e$a;)V
 
     new-instance v1, Lmiuix/appcompat/internal/app/widget/b;
 
     invoke-direct {v1, v0}, Lmiuix/appcompat/internal/app/widget/b;-><init>(Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;)V
 
-    invoke-virtual {v6, v1}, Lmiuix/animation/physics/DynamicAnimation;->addEndListener(Lmiuix/animation/physics/DynamicAnimation$OnAnimationEndListener;)Lmiuix/animation/physics/DynamicAnimation;
+    invoke-virtual {v7, v1}, Lmiuix/animation/physics/DynamicAnimation;->addEndListener(Lmiuix/animation/physics/DynamicAnimation$OnAnimationEndListener;)Lmiuix/animation/physics/DynamicAnimation;
 
-    invoke-virtual {v6}, Lmiuix/animation/physics/SpringAnimation;->start()V
+    invoke-virtual {v7}, Lmiuix/animation/physics/SpringAnimation;->start()V
 
     return-void
 
     :cond_4
-    new-instance v7, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;
+    new-instance v4, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;
 
-    new-instance v3, LEa/b;
+    new-instance v5, LAc/f;
 
-    invoke-direct {v3, v8, v1}, LEa/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v5, p0, v3}, LAc/f;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v7, v0, v3}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;-><init>(ILmiuix/appcompat/internal/app/widget/ActionBarContextView$e$a;)V
+    invoke-direct {v4, v0, v5}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;-><init>(ILmiuix/appcompat/internal/app/widget/ActionBarContextView$e$a;)V
 
-    new-instance v1, Lmiuix/appcompat/internal/app/widget/c;
+    new-instance v3, Lmiuix/appcompat/internal/app/widget/c;
 
-    invoke-direct {v1, v7}, Lmiuix/appcompat/internal/app/widget/c;-><init>(Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;)V
+    invoke-direct {v3, v4}, Lmiuix/appcompat/internal/app/widget/c;-><init>(Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;)V
 
-    invoke-virtual {v6, v1}, Lmiuix/animation/physics/DynamicAnimation;->addEndListener(Lmiuix/animation/physics/DynamicAnimation$OnAnimationEndListener;)Lmiuix/animation/physics/DynamicAnimation;
+    invoke-virtual {v7, v3}, Lmiuix/animation/physics/DynamicAnimation;->addEndListener(Lmiuix/animation/physics/DynamicAnimation$OnAnimationEndListener;)Lmiuix/animation/physics/DynamicAnimation;
 
-    invoke-virtual {v6}, Lmiuix/animation/physics/SpringAnimation;->start()V
+    invoke-virtual {v7}, Lmiuix/animation/physics/SpringAnimation;->start()V
 
-    iget-object v11, v8, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
+    iget-object v10, p0, Lmiuix/appcompat/internal/app/widget/a;->g:Lmiuix/appcompat/internal/view/menu/action/b;
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
-    move-result-object v1
+    move-result-object v3
 
-    invoke-interface {v1}, Landroid/view/ViewParent;->getParent()Landroid/view/ViewParent;
+    invoke-interface {v3}, Landroid/view/ViewParent;->getParent()Landroid/view/ViewParent;
 
-    move-result-object v1
+    move-result-object v3
 
-    move-object v12, v1
+    check-cast v3, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
 
-    check-cast v12, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+    if-nez v10, :cond_5
 
-    if-nez v11, :cond_5
-
-    move v4, v10
+    move v5, v9
 
     goto :goto_2
 
     :cond_5
-    invoke-virtual {v11}, Lmiuix/appcompat/internal/view/menu/action/b;->getCollapsedHeight()I
+    invoke-virtual {v10}, Lmiuix/appcompat/internal/view/menu/action/b;->getCollapsedHeight()I
 
-    move-result v1
-
-    move v4, v1
+    move-result v5
 
     :goto_2
-    if-eqz v2, :cond_6
+    if-eqz p1, :cond_6
 
-    move v13, v4
+    move-object v7, v4
 
-    move v14, v10
+    move v4, v5
+
+    move v6, v4
+
+    move v5, v9
 
     goto :goto_3
 
     :cond_6
-    move v14, v4
+    move-object v7, v4
 
-    move v13, v10
+    move v4, v5
+
+    move v6, v9
 
     :goto_3
-    if-eqz v11, :cond_9
+    if-eqz v10, :cond_9
 
-    iget-object v1, v8, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->N0:Lmiuix/animation/base/AnimConfig;
+    iget-object v11, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->M0:Lmiuix/animation/base/AnimConfig;
 
-    if-nez v1, :cond_7
+    if-nez v11, :cond_7
 
-    new-instance v1, Lmiuix/animation/base/AnimConfig;
+    new-instance v11, Lmiuix/animation/base/AnimConfig;
 
-    invoke-direct {v1}, Lmiuix/animation/base/AnimConfig;-><init>()V
+    invoke-direct {v11}, Lmiuix/animation/base/AnimConfig;-><init>()V
 
     new-array v0, v0, [F
 
     fill-array-data v0, :array_0
 
-    const/4 v3, -0x2
+    const/4 v12, -0x2
 
-    invoke-virtual {v1, v3, v0}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
+    invoke-virtual {v11, v12, v0}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
 
     move-result-object v0
 
-    iput-object v0, v8, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->N0:Lmiuix/animation/base/AnimConfig;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->M0:Lmiuix/animation/base/AnimConfig;
 
     :cond_7
-    iget-object v0, v8, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->O0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->N0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;
 
     if-eqz v0, :cond_8
 
-    iget-object v1, v8, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->N0:Lmiuix/animation/base/AnimConfig;
+    iget-object v11, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->M0:Lmiuix/animation/base/AnimConfig;
 
-    new-array v3, v9, [Lmiuix/animation/listener/TransitionListener;
+    new-array v12, v8, [Lmiuix/animation/listener/TransitionListener;
 
-    aput-object v0, v3, v10
+    aput-object v0, v12, v9
 
-    invoke-virtual {v1, v3}, Lmiuix/animation/base/AnimConfig;->removeListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
+    invoke-virtual {v11, v12}, Lmiuix/animation/base/AnimConfig;->removeListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
 
     :cond_8
-    iget-object v15, v8, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->N0:Lmiuix/animation/base/AnimConfig;
+    iget-object v11, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->M0:Lmiuix/animation/base/AnimConfig;
 
-    new-instance v6, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;
+    new-instance v0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;
 
-    move-object v0, v6
+    move-object v1, p0
 
-    move-object/from16 v1, p0
-
-    move/from16 v2, p1
-
-    move-object v3, v12
-
-    move v5, v14
-
-    move-object v10, v6
-
-    move v6, v13
+    move v2, p1
 
     invoke-direct/range {v0 .. v7}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;-><init>(Lmiuix/appcompat/internal/app/widget/ActionBarContextView;ZLmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;IIILmiuix/appcompat/internal/app/widget/ActionBarContextView$e;)V
 
-    iput-object v10, v8, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->O0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->N0:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;
 
-    new-array v0, v9, [Lmiuix/animation/listener/TransitionListener;
+    new-array v2, v8, [Lmiuix/animation/listener/TransitionListener;
 
-    const/4 v1, 0x0
+    aput-object v0, v2, v9
 
-    aput-object v10, v0, v1
+    invoke-virtual {v11, v2}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
 
-    invoke-virtual {v15, v0}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
+    new-array v0, v8, [Landroid/view/View;
 
-    new-array v0, v9, [Landroid/view/View;
-
-    aput-object v11, v0, v1
+    aput-object v10, v0, v9
 
     invoke-static {v0}, Lmiuix/animation/Folme;->useAt([Landroid/view/View;)Lmiuix/animation/IFolme;
 
@@ -3362,33 +3327,34 @@
 
     sget-object v2, Lmiuix/animation/property/ViewProperty;->TRANSLATION_Y:Lmiuix/animation/property/ViewProperty;
 
-    invoke-static {v13}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v3
+    move-result-object v4
 
-    filled-new-array {v2, v3}, [Ljava/lang/Object;
+    filled-new-array {v2, v4}, [Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v4
 
-    invoke-interface {v0, v3}, Lmiuix/animation/FolmeStyle;->setTo([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+    invoke-interface {v0, v4}, Lmiuix/animation/FolmeStyle;->setTo([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
     move-result-object v0
 
-    invoke-static {v14}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v3
+    move-result-object v4
 
-    iget-object v4, v8, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->N0:Lmiuix/animation/base/AnimConfig;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->M0:Lmiuix/animation/base/AnimConfig;
 
-    filled-new-array {v2, v3, v4}, [Ljava/lang/Object;
+    filled-new-array {v2, v4, v1}, [Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-interface {v0, v2}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+    invoke-interface {v0, v1}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    invoke-virtual {v12, v1, v9}, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->k(II)V
+    invoke-virtual {v3, v9, v8}, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->k(II)V
 
     :cond_9
+    :goto_4
     return-void
 
     :array_0
@@ -3401,7 +3367,7 @@
 .method public final v(Z)V
     .locals 3
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:Ljava/util/ArrayList;
 
     if-nez v0, :cond_0
 
@@ -3425,7 +3391,7 @@
 
     check-cast v1, Lmiuix/view/a;
 
-    invoke-interface {v1, p1}, Lmiuix/view/a;->f(Z)V
+    invoke-interface {v1, p1}, Lmiuix/view/a;->g(Z)V
 
     goto :goto_0
 
@@ -3475,7 +3441,7 @@
 
     if-eqz v1, :cond_1
 
-    iget-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->y0:Z
+    iget-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->x0:Z
 
     if-eqz v2, :cond_0
 
@@ -3526,7 +3492,7 @@
 .method public final x(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->A0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->z0:Z
 
     if-eqz p1, :cond_0
 
@@ -3546,10 +3512,10 @@
 
     invoke-virtual {p0, p1}, Lmiuix/appcompat/internal/app/widget/ActionBarContainer;->p(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->m0:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->l0:Landroid/graphics/drawable/Drawable;
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
@@ -3566,6 +3532,5 @@
     invoke-virtual {p0, p1}, Lmiuix/appcompat/internal/app/widget/ActionBarContainer;->p(Z)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

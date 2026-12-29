@@ -75,7 +75,7 @@
 
     invoke-virtual {p2, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-static {p2}, LM/i;->e(Landroid/view/View;)V
+    invoke-static {p2}, LO/h;->e(Landroid/view/View;)V
 
     return-void
 .end method
@@ -150,9 +150,9 @@
 
     move-result-object v5
 
-    check-cast v5, Lcom/android/camera/data/data/B;
+    check-cast v5, Lcom/android/camera/data/data/A;
 
-    iget v5, v5, Lcom/android/camera/data/data/B;->b:I
+    iget v5, v5, Lcom/android/camera/data/data/A;->b:I
 
     invoke-virtual {v4, v5}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -191,9 +191,9 @@
 
     move-result-object v4
 
-    check-cast v4, Lcom/android/camera/data/data/B;
+    check-cast v4, Lcom/android/camera/data/data/A;
 
-    iget v4, v4, Lcom/android/camera/data/data/B;->b:I
+    iget v4, v4, Lcom/android/camera/data/data/A;->b:I
 
     invoke-virtual {v3, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -201,13 +201,13 @@
 
     const-string v4, ", "
 
-    invoke-static {v3, v4}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v4}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v4
 
     iget-object v5, v0, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter;->d:Landroidx/fragment/app/FragmentActivity;
 
-    const v6, 0x7f140102
+    const v6, 0x7f140105
 
     invoke-virtual {v5, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -260,14 +260,14 @@
     return-void
 .end method
 
-.method public final setDataToView(Lcom/android/camera/data/data/B;I)V
+.method public final setDataToView(Lcom/android/camera/data/data/A;I)V
     .locals 6
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$b;->b:Landroid/view/View;
 
     invoke-virtual {v0, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->W()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->W()Z
 
     move-result v0
 
@@ -275,22 +275,22 @@
 
     if-eqz v0, :cond_0
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     iget-object v2, p0, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$b;->b:Landroid/view/View;
 
-    const v3, 0x7f0808b5
+    const v3, 0x7f0808b9
 
     const v4, 0x7f06005f
 
-    invoke-virtual {v0, v2, v3, v4, v1}, LY/d;->c(Landroid/view/View;IIZ)V
+    invoke-virtual {v0, v2, v3, v4, v1}, La0/d;->c(Landroid/view/View;IIZ)V
 
     goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$b;->b:Landroid/view/View;
 
-    const v2, 0x7f0808b2
+    const v2, 0x7f0808b6
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -299,7 +299,7 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$b;->b:Landroid/view/View;
 
-    iget v3, p1, Lcom/android/camera/data/data/B;->b:I
+    iget v3, p1, Lcom/android/camera/data/data/A;->b:I
 
     iget v4, v0, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter;->a:I
 
@@ -317,7 +317,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$b;->d:Landroid/widget/TextView;
 
-    iget v1, p1, Lcom/android/camera/data/data/B;->b:I
+    iget v1, p1, Lcom/android/camera/data/data/A;->b:I
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
 
@@ -345,7 +345,7 @@
 
     move-result-object v1
 
-    iget p1, p1, Lcom/android/camera/data/data/B;->e:I
+    iget p1, p1, Lcom/android/camera/data/data/A;->e:I
 
     iget-object v2, p0, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$b;->b:Landroid/view/View;
 

@@ -20,9 +20,9 @@
 
 .field public static Q:F
 
-.field public static d0:F
+.field public static c0:F
 
-.field public static e0:F
+.field public static d0:F
 
 
 # instance fields
@@ -471,7 +471,7 @@
 
     iget-object v3, v0, Lcom/android/camera/ui/GradienterDrawer;->x:Lcom/android/camera/ui/GradienterDrawer$a;
 
-    if-eq v2, v3, :cond_1d
+    if-eq v2, v3, :cond_1e
 
     iput-object v2, v0, Lcom/android/camera/ui/GradienterDrawer;->x:Lcom/android/camera/ui/GradienterDrawer$a;
 
@@ -483,7 +483,7 @@
 
     check-cast v1, Landroid/widget/LinearLayout$LayoutParams;
 
-    invoke-direct/range {p0 .. p0}, Lcom/android/camera/ui/GradienterDrawer;->getUiStyle()I
+    invoke-direct {v0}, Lcom/android/camera/ui/GradienterDrawer;->getUiStyle()I
 
     move-result v2
 
@@ -632,7 +632,7 @@
     :cond_a
     iget v2, v0, Lcom/android/camera/ui/GradienterDrawer;->i:I
 
-    invoke-static {v2, v3, v12, v7}, LFa/b;->b(IIII)I
+    invoke-static {v2, v3, v12, v7}, LC/g2;->c(IIII)I
 
     move-result v2
 
@@ -746,7 +746,7 @@
     :cond_e
     iget v2, v0, Lcom/android/camera/ui/GradienterDrawer;->i:I
 
-    invoke-static {v2, v3, v12, v4}, LFa/b;->b(IIII)I
+    invoke-static {v2, v3, v12, v4}, LC/g2;->c(IIII)I
 
     move-result v2
 
@@ -861,7 +861,7 @@
 
     iget v4, v0, Lcom/android/camera/ui/GradienterDrawer;->i:I
 
-    invoke-static {v4, v2, v12, v3}, LFa/b;->b(IIII)I
+    invoke-static {v4, v2, v12, v3}, LC/g2;->c(IIII)I
 
     move-result v2
 
@@ -989,7 +989,7 @@
 
     iget v9, v0, Lcom/android/camera/ui/GradienterDrawer;->i:I
 
-    invoke-static {v9, v2, v12, v3}, LFa/b;->b(IIII)I
+    invoke-static {v9, v2, v12, v3}, LC/g2;->c(IIII)I
 
     move-result v2
 
@@ -1046,7 +1046,7 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    goto/16 :goto_12
+    return-void
 
     :cond_17
     iget-boolean v2, v0, Lcom/android/camera/ui/GradienterDrawer;->j:Z
@@ -1066,7 +1066,7 @@
     :cond_18
     iget-boolean v2, v0, Lcom/android/camera/ui/GradienterDrawer;->j:Z
 
-    if-nez v2, :cond_1e
+    if-nez v2, :cond_1d
 
     :cond_19
     iget-object v2, v0, Lcom/android/camera/ui/GradienterDrawer;->d:Landroid/view/View;
@@ -1246,17 +1246,16 @@
 
     invoke-virtual {v0, v3}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_12
-
     :cond_1d
+    return-void
+
+    :cond_1e
     iget-object v0, v0, Lcom/android/camera/ui/GradienterDrawer;->c:Landroid/view/View;
 
     neg-float v1, v1
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setRotation(F)V
 
-    :cond_1e
-    :goto_12
     return-void
 .end method
 
@@ -1267,7 +1266,7 @@
 
     invoke-super/range {p0 .. p1}, Landroid/view/View;->dispatchDraw(Landroid/graphics/Canvas;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
@@ -1275,7 +1274,7 @@
 
     iput v1, v0, Lcom/android/camera/ui/GradienterDrawer;->q:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
@@ -1285,9 +1284,9 @@
 
     const/4 v1, 0x0
 
-    sput v1, Lcom/android/camera/ui/GradienterDrawer;->e0:F
-
     sput v1, Lcom/android/camera/ui/GradienterDrawer;->d0:F
+
+    sput v1, Lcom/android/camera/ui/GradienterDrawer;->c0:F
 
     invoke-static {}, Lcom/android/camera/effect/EffectController;->p()Lcom/android/camera/effect/EffectController;
 
@@ -1305,7 +1304,7 @@
 
     aget v6, v2, v5
 
-    sget v7, Lcom/android/camera/ui/GradienterDrawer;->d0:F
+    sget v7, Lcom/android/camera/ui/GradienterDrawer;->c0:F
 
     sub-float/2addr v6, v7
 
@@ -1325,11 +1324,11 @@
 
     aget v6, v2, v5
 
-    sget v10, Lcom/android/camera/ui/GradienterDrawer;->d0:F
+    sget v10, Lcom/android/camera/ui/GradienterDrawer;->c0:F
 
     sub-float v10, v6, v10
 
-    sput v6, Lcom/android/camera/ui/GradienterDrawer;->d0:F
+    sput v6, Lcom/android/camera/ui/GradienterDrawer;->c0:F
 
     iput-boolean v7, v0, Lcom/android/camera/ui/GradienterDrawer;->o:Z
 
@@ -1341,7 +1340,7 @@
     :goto_0
     aget v6, v2, v7
 
-    sget v11, Lcom/android/camera/ui/GradienterDrawer;->e0:F
+    sget v11, Lcom/android/camera/ui/GradienterDrawer;->d0:F
 
     sub-float/2addr v6, v11
 
@@ -1357,11 +1356,11 @@
 
     aget v2, v2, v7
 
-    sget v6, Lcom/android/camera/ui/GradienterDrawer;->e0:F
+    sget v6, Lcom/android/camera/ui/GradienterDrawer;->d0:F
 
     sub-float v6, v2, v6
 
-    sput v2, Lcom/android/camera/ui/GradienterDrawer;->e0:F
+    sput v2, Lcom/android/camera/ui/GradienterDrawer;->d0:F
 
     iput-boolean v7, v0, Lcom/android/camera/ui/GradienterDrawer;->p:Z
 
@@ -1405,7 +1404,7 @@
     iput-boolean v5, v0, Lcom/android/camera/ui/GradienterDrawer;->o:Z
 
     :cond_3
-    sget v2, Lcom/android/camera/ui/GradienterDrawer;->d0:F
+    sget v2, Lcom/android/camera/ui/GradienterDrawer;->c0:F
 
     invoke-static {v2}, Ljava/lang/Math;->abs(F)F
 
@@ -1417,7 +1416,7 @@
 
     if-gtz v2, :cond_4
 
-    sget v2, Lcom/android/camera/ui/GradienterDrawer;->e0:F
+    sget v2, Lcom/android/camera/ui/GradienterDrawer;->d0:F
 
     invoke-static {v2}, Ljava/lang/Math;->abs(F)F
 
@@ -1427,7 +1426,7 @@
 
     if-gtz v2, :cond_4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v2
 
@@ -1435,7 +1434,7 @@
 
     iput v2, v0, Lcom/android/camera/ui/GradienterDrawer;->q:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v2
 
@@ -1446,7 +1445,7 @@
     :cond_4
     iget v2, v0, Lcom/android/camera/ui/GradienterDrawer;->q:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v3
 
@@ -1466,7 +1465,7 @@
 
     float-to-int v3, v3
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v6
 
@@ -1501,7 +1500,7 @@
 
     iget v2, v0, Lcom/android/camera/ui/GradienterDrawer;->r:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v3
 
@@ -1519,7 +1518,7 @@
 
     float-to-int v3, v3
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v6
 
@@ -1552,13 +1551,13 @@
     :goto_3
     iput v3, v0, Lcom/android/camera/ui/GradienterDrawer;->r:I
 
-    sget v2, Lcom/android/camera/ui/GradienterDrawer;->d0:F
+    sget v2, Lcom/android/camera/ui/GradienterDrawer;->c0:F
 
     cmpl-float v2, v2, v1
 
     if-eqz v2, :cond_19
 
-    sget v2, Lcom/android/camera/ui/GradienterDrawer;->e0:F
+    sget v2, Lcom/android/camera/ui/GradienterDrawer;->d0:F
 
     cmpl-float v1, v2, v1
 
@@ -1575,7 +1574,7 @@
 
     if-gtz v1, :cond_12
 
-    sget v1, Lcom/android/camera/ui/GradienterDrawer;->d0:F
+    sget v1, Lcom/android/camera/ui/GradienterDrawer;->c0:F
 
     invoke-static {v1}, Ljava/lang/Math;->abs(F)F
 
@@ -1591,9 +1590,9 @@
 
     invoke-static {v2, v1}, Lcom/android/camera/ui/GradienterDrawer;->a(ILandroid/view/View;)V
 
-    sget v1, Lcom/android/camera/ui/GradienterDrawer;->d0:F
+    sget v1, Lcom/android/camera/ui/GradienterDrawer;->c0:F
 
-    sget v2, Lcom/android/camera/ui/GradienterDrawer;->e0:F
+    sget v2, Lcom/android/camera/ui/GradienterDrawer;->d0:F
 
     invoke-static {v1}, Ljava/lang/Math;->abs(F)F
 
@@ -1659,7 +1658,7 @@
 
     iget v2, v0, Lcom/android/camera/ui/GradienterDrawer;->r:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v3
 
@@ -1667,7 +1666,7 @@
 
     if-ne v1, v3, :cond_e
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v3
 
@@ -1683,11 +1682,11 @@
 
     if-nez v3, :cond_d
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Loc/c;->n()V
+    invoke-virtual {v3}, Lqc/c;->l()V
 
     :cond_d
     iput-boolean v5, v0, Lcom/android/camera/ui/GradienterDrawer;->s:Z
@@ -1695,7 +1694,7 @@
     goto :goto_7
 
     :cond_e
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v3
 
@@ -1703,7 +1702,7 @@
 
     if-ne v1, v3, :cond_f
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v3
 
@@ -1716,11 +1715,11 @@
 
     :cond_10
     :goto_7
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v3
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v4
 
@@ -1734,101 +1733,101 @@
 
     const/high16 v6, 0x3f000000    # 0.5f
 
-    mul-float/2addr v3, v6
+    mul-float v9, v3, v6
 
-    sget v8, Lcom/android/camera/ui/GradienterDrawer;->C:F
+    sget v3, Lcom/android/camera/ui/GradienterDrawer;->C:F
 
-    div-float/2addr v8, v7
+    div-float/2addr v3, v7
 
-    sub-float v10, v3, v8
+    sub-float v11, v9, v3
 
     int-to-float v4, v4
 
-    mul-float/2addr v4, v6
+    mul-float v12, v4, v6
 
-    add-float v12, v8, v3
+    add-float v13, v3, v9
+
+    sget v3, Lcom/android/camera/ui/GradienterDrawer;->M:F
+
+    add-float v14, v12, v3
+
+    iget-object v15, v0, Lcom/android/camera/ui/GradienterDrawer;->l:Landroid/graphics/Paint;
+
+    move-object/from16 v10, p1
+
+    invoke-virtual/range {v10 .. v15}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    move v4, v12
+
+    sget v3, Lcom/android/camera/ui/GradienterDrawer;->C:F
+
+    div-float/2addr v3, v7
+
+    sub-float v10, v4, v3
 
     sget v6, Lcom/android/camera/ui/GradienterDrawer;->M:F
 
-    add-float v13, v4, v6
+    add-float v11, v9, v6
 
-    iget-object v14, v0, Lcom/android/camera/ui/GradienterDrawer;->l:Landroid/graphics/Paint;
-
-    move-object/from16 v9, p1
-
-    move v11, v4
-
-    invoke-virtual/range {v9 .. v14}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    sget v6, Lcom/android/camera/ui/GradienterDrawer;->C:F
-
-    div-float/2addr v6, v7
-
-    sub-float v10, v4, v6
-
-    sget v8, Lcom/android/camera/ui/GradienterDrawer;->M:F
-
-    add-float v11, v3, v8
-
-    add-float v12, v6, v4
+    add-float v12, v3, v4
 
     iget-object v13, v0, Lcom/android/camera/ui/GradienterDrawer;->l:Landroid/graphics/Paint;
 
     move-object/from16 v8, p1
 
-    move v9, v3
-
     invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    sget v6, Lcom/android/camera/ui/GradienterDrawer;->C:F
+    sget v3, Lcom/android/camera/ui/GradienterDrawer;->C:F
 
-    div-float/2addr v6, v7
+    div-float/2addr v3, v7
 
-    sub-float v9, v3, v6
+    sub-float v17, v9, v3
 
-    sget v8, Lcom/android/camera/ui/GradienterDrawer;->M:F
+    sget v6, Lcom/android/camera/ui/GradienterDrawer;->M:F
 
-    div-float v10, v8, v7
+    div-float v8, v6, v7
 
-    sub-float v10, v4, v10
+    sub-float v18, v4, v8
 
-    add-float v11, v6, v3
+    add-float v19, v3, v9
 
-    const/high16 v6, 0x3fc00000    # 1.5f
+    const/high16 v3, 0x3fc00000    # 1.5f
 
-    mul-float/2addr v8, v6
+    mul-float/2addr v6, v3
 
-    add-float v12, v8, v4
+    add-float v20, v6, v4
 
-    iget-object v13, v0, Lcom/android/camera/ui/GradienterDrawer;->n:Landroid/graphics/Paint;
+    iget-object v6, v0, Lcom/android/camera/ui/GradienterDrawer;->n:Landroid/graphics/Paint;
 
-    move-object/from16 v8, p1
+    move-object/from16 v16, p1
 
-    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v21, v6
 
-    sget v8, Lcom/android/camera/ui/GradienterDrawer;->M:F
+    invoke-virtual/range {v16 .. v21}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    div-float v9, v8, v7
+    sget v6, Lcom/android/camera/ui/GradienterDrawer;->M:F
 
-    sub-float v11, v3, v9
+    div-float v8, v6, v7
 
-    sget v9, Lcom/android/camera/ui/GradienterDrawer;->C:F
+    sub-float v17, v9, v8
 
-    div-float/2addr v9, v7
+    sget v8, Lcom/android/camera/ui/GradienterDrawer;->C:F
 
-    sub-float v12, v4, v9
+    div-float/2addr v8, v7
 
-    mul-float/2addr v8, v6
+    sub-float v18, v4, v8
 
-    add-float v13, v8, v3
+    mul-float/2addr v6, v3
 
-    add-float v14, v9, v4
+    add-float v19, v6, v9
 
-    iget-object v15, v0, Lcom/android/camera/ui/GradienterDrawer;->n:Landroid/graphics/Paint;
+    add-float v20, v8, v4
 
-    move-object/from16 v10, p1
+    iget-object v3, v0, Lcom/android/camera/ui/GradienterDrawer;->n:Landroid/graphics/Paint;
 
-    invoke-virtual/range {v10 .. v15}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v21, v3
+
+    invoke-virtual/range {v16 .. v21}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_11
     int-to-float v1, v1
@@ -1837,39 +1836,41 @@
 
     div-float/2addr v3, v7
 
-    sub-float v9, v1, v3
+    sub-float v17, v1, v3
 
     int-to-float v2, v2
 
-    add-float v11, v3, v1
+    add-float v19, v3, v1
 
     sget v3, Lcom/android/camera/ui/GradienterDrawer;->Q:F
 
-    add-float v12, v2, v3
+    add-float v20, v2, v3
 
-    iget-object v13, v0, Lcom/android/camera/ui/GradienterDrawer;->m:Landroid/graphics/Paint;
+    iget-object v3, v0, Lcom/android/camera/ui/GradienterDrawer;->m:Landroid/graphics/Paint;
 
-    move-object/from16 v8, p1
+    move-object/from16 v16, p1
 
-    move v10, v2
+    move/from16 v18, v2
 
-    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v21, v3
 
-    sget v3, Lcom/android/camera/ui/GradienterDrawer;->C:F
+    invoke-virtual/range {v16 .. v21}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    div-float/2addr v3, v7
+    sget v2, Lcom/android/camera/ui/GradienterDrawer;->C:F
 
-    sub-float v18, v2, v3
+    div-float/2addr v2, v7
+
+    move/from16 v3, v18
+
+    sub-float v18, v3, v2
 
     sget v4, Lcom/android/camera/ui/GradienterDrawer;->Q:F
 
     add-float v19, v1, v4
 
-    add-float v20, v3, v2
+    add-float v20, v2, v3
 
     iget-object v2, v0, Lcom/android/camera/ui/GradienterDrawer;->m:Landroid/graphics/Paint;
-
-    move-object/from16 v16, p1
 
     move/from16 v17, v1
 
@@ -1893,7 +1894,7 @@
     iput-boolean v7, v0, Lcom/android/camera/ui/GradienterDrawer;->t:Z
 
     :cond_13
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GradienterDrawer;->b()V
+    invoke-virtual {v0}, Lcom/android/camera/ui/GradienterDrawer;->b()V
 
     :cond_14
     :goto_8
@@ -1934,15 +1935,15 @@
     goto :goto_9
 
     :cond_15
-    invoke-virtual {v1}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v1}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v1
 
-    iget-object v1, v1, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object v1, v1, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
     if-eqz v1, :cond_16
 
-    invoke-interface {v1}, Lcom/android/camera/module/M;->isRecording()Z
+    invoke-interface {v1}, Lcom/android/camera/module/H;->isRecording()Z
 
     move-result v5
 
@@ -1961,14 +1962,14 @@
 
     if-ne v1, v2, :cond_18
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->postInvalidateOnAnimation()V
 
-    goto :goto_b
+    return-void
 
     :cond_18
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->postInvalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->postInvalidate()V
 
-    goto :goto_b
+    return-void
 
     :cond_19
     :goto_a
@@ -1982,14 +1983,13 @@
 
     if-ne v1, v2, :cond_1a
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->postInvalidateOnAnimation()V
 
-    goto :goto_b
+    return-void
 
     :cond_1a
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->postInvalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->postInvalidate()V
 
-    :goto_b
     return-void
 .end method
 

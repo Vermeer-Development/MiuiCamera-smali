@@ -76,7 +76,7 @@
 
     iget-boolean v3, v0, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->r:Z
 
-    invoke-static {v0, v1, v2, v3}, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->lj(Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;IIZ)V
+    invoke-static {v0, v1, v2, v3}, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->nj(Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;IIZ)V
 
     goto :goto_0
 
@@ -103,7 +103,7 @@
 
     iget-boolean v3, v0, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->r:Z
 
-    invoke-static {v0, v1, v2, v3}, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->lj(Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;IIZ)V
+    invoke-static {v0, v1, v2, v3}, Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;->nj(Lcom/android/camera/fragment/manually/FragmentManualWorkspaceManagement;IIZ)V
 
     :cond_2
     :goto_0

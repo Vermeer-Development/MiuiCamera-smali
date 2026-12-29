@@ -2,41 +2,47 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LIe/a$a;,
-        LIe/a$b;
-    }
-.end annotation
+# interfaces
+.implements LHe/c;
 
 
-# instance fields
-.field public final a:LIe/b;
-    .annotation system Ldalvik/annotation/Signature;
+# virtual methods
+.method public final a(LEe/f;)Lcom/xiaomi/okdownload/core/connection/a$a;
+    .locals 1
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
         value = {
-            "LIe/b<",
-            "LIe/a$b;",
-            ">;"
+            Ljava/io/IOException;
         }
     .end annotation
-.end field
 
-.field public b:LHe/a;
+    invoke-static {}, Lye/b;->a()Lye/b;
 
+    move-result-object p0
 
-# direct methods
-.method public constructor <init>()V
-    .locals 1
+    iget-object p0, p0, Lye/b;->g:LEe/g;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iget-object v0, p1, LEe/f;->b:Lye/a;
 
-    new-instance v0, LIe/b;
+    invoke-virtual {p0, v0}, LEe/g;->c(Lye/a;)V
 
-    invoke-direct {v0, p0}, LIe/b;-><init>(LIe/a;)V
+    invoke-static {}, Lye/b;->a()Lye/b;
 
-    iput-object v0, p0, LIe/a;->a:LIe/b;
+    move-result-object p0
 
-    return-void
+    iget-object p0, p0, Lye/b;->g:LEe/g;
+
+    invoke-virtual {p0}, LEe/g;->b()V
+
+    invoke-virtual {p1}, LEe/f;->b()Lcom/xiaomi/okdownload/core/connection/a;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Lcom/xiaomi/okdownload/core/connection/a;->execute()Lcom/xiaomi/okdownload/core/connection/a$a;
+
+    move-result-object p0
+
+    return-object p0
 .end method

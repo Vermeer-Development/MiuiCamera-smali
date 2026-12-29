@@ -31,7 +31,7 @@
         "encode",
         "(Lcom/google/firebase/sessions/SessionEvent;)[B",
         "sessionEvent",
-        "Lkf/A;",
+        "Lnf/x;",
         "log",
         "(Lcom/google/firebase/sessions/SessionEvent;)V",
         "Lcom/google/firebase/inject/Provider;",
@@ -154,7 +154,7 @@
 
     invoke-static {v0, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    sget-object p1, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object p1, LTg/a;->b:Ljava/nio/charset/Charset;
 
     invoke-virtual {p0, p1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
 
@@ -172,7 +172,7 @@
 .method public log(Lcom/google/firebase/sessions/SessionEvent;)V
     .locals 4
 
-    const-string/jumbo v0, "sessionEvent"
+    const-string v0, "sessionEvent"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -190,9 +190,11 @@
 
     move-result-object v1
 
-    new-instance v2, LA/Y1;
+    new-instance v2, LAc/e;
 
-    invoke-direct {v2, p0}, LA/Y1;-><init>(Ljava/lang/Object;)V
+    const/16 v3, 0xa
+
+    invoke-direct {v2, p0, v3}, LAc/e;-><init>(Ljava/lang/Object;I)V
 
     const-string p0, "FIREBASE_APPQUALITY_SESSION"
 

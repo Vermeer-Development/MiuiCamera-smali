@@ -126,7 +126,7 @@
 .end method
 
 .method public static findLowestCostArrangement(FFFF[IF[IF[I)Lcom/google/android/material/carousel/Arrangement;
-    .locals 25
+    .locals 22
 
     move-object/from16 v0, p4
 
@@ -140,110 +140,120 @@
 
     const/4 v5, 0x1
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
+
+    move v7, v6
 
     :goto_0
     if-ge v7, v3, :cond_5
 
-    aget v19, v2, v7
+    aget v17, v2, v7
 
-    array-length v15, v1
+    array-length v8, v1
 
-    const/4 v14, 0x0
+    move v9, v6
 
     :goto_1
-    if-ge v14, v15, :cond_4
+    if-ge v9, v8, :cond_4
 
-    aget v20, v1, v14
+    aget v15, v1, v9
 
-    array-length v13, v0
+    array-length v10, v0
 
-    const/4 v12, 0x0
+    move v11, v6
 
     :goto_2
-    if-ge v12, v13, :cond_3
+    if-ge v11, v10, :cond_3
 
-    aget v16, v0, v12
+    aget v13, v0, v11
 
-    new-instance v11, Lcom/google/android/material/carousel/Arrangement;
+    move v12, v8
 
-    move-object v8, v11
+    new-instance v8, Lcom/google/android/material/carousel/Arrangement;
+
+    move v14, v9
 
     move v9, v5
 
-    move/from16 v10, p1
+    move v5, v14
 
-    move-object v6, v11
-
-    move/from16 v11, p2
-
-    move/from16 v21, v12
-
-    move/from16 v12, p3
-
-    move/from16 v22, v13
-
-    move/from16 v13, v16
-
-    move/from16 v23, v14
+    move/from16 v18, p0
 
     move/from16 v14, p5
 
-    move/from16 v24, v15
-
-    move/from16 v15, v20
-
     move/from16 v16, p7
 
-    move/from16 v17, v19
+    move/from16 v20, v10
 
-    move/from16 v18, p0
+    move/from16 v21, v11
+
+    move/from16 v19, v12
+
+    move/from16 v10, p1
+
+    move/from16 v11, p2
+
+    move/from16 v12, p3
 
     invoke-direct/range {v8 .. v18}, Lcom/google/android/material/carousel/Arrangement;-><init>(IFFFIFIFIF)V
 
     if-eqz v4, :cond_0
 
-    iget v8, v6, Lcom/google/android/material/carousel/Arrangement;->cost:F
+    iget v10, v8, Lcom/google/android/material/carousel/Arrangement;->cost:F
 
-    iget v9, v4, Lcom/google/android/material/carousel/Arrangement;->cost:F
+    iget v11, v4, Lcom/google/android/material/carousel/Arrangement;->cost:F
 
-    cmpg-float v8, v8, v9
+    cmpg-float v10, v10, v11
 
-    if-gez v8, :cond_2
+    if-gez v10, :cond_2
 
     :cond_0
-    iget v4, v6, Lcom/google/android/material/carousel/Arrangement;->cost:F
+    iget v4, v8, Lcom/google/android/material/carousel/Arrangement;->cost:F
 
-    const/4 v8, 0x0
+    const/4 v10, 0x0
 
-    cmpl-float v4, v4, v8
+    cmpl-float v4, v4, v10
 
     if-nez v4, :cond_1
 
-    return-object v6
+    return-object v8
 
     :cond_1
-    move-object v4, v6
+    move-object v4, v8
 
     :cond_2
-    add-int/lit8 v5, v5, 0x1
+    add-int/lit8 v8, v9, 0x1
 
-    add-int/lit8 v12, v21, 0x1
+    add-int/lit8 v11, v21, 0x1
 
-    move/from16 v13, v22
+    move v9, v5
 
-    move/from16 v14, v23
+    move v5, v8
 
-    move/from16 v15, v24
+    move/from16 v8, v19
+
+    move/from16 v10, v20
 
     goto :goto_2
 
     :cond_3
-    move/from16 v23, v14
+    move/from16 v19, v9
 
-    move/from16 v24, v15
+    move v9, v5
 
-    add-int/lit8 v14, v23, 0x1
+    move/from16 v5, v19
+
+    move/from16 v19, v8
+
+    add-int/lit8 v5, v5, 0x1
+
+    move v8, v9
+
+    move v9, v5
+
+    move v5, v8
+
+    move/from16 v8, v19
 
     goto :goto_1
 
@@ -344,109 +354,108 @@
 
     invoke-direct/range {v3 .. v8}, Lcom/google/android/material/carousel/Arrangement;->calculateLargeSize(FIFII)F
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
+    iput p0, v3, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
 
-    iget p2, p0, Lcom/google/android/material/carousel/Arrangement;->smallSize:F
+    iget p1, v3, Lcom/google/android/material/carousel/Arrangement;->smallSize:F
 
-    add-float/2addr p2, p1
+    add-float/2addr p1, p0
 
-    const/high16 p3, 0x40000000    # 2.0f
+    const/high16 p2, 0x40000000    # 2.0f
 
-    div-float/2addr p2, p3
+    div-float/2addr p1, p2
 
-    iput p2, p0, Lcom/google/android/material/carousel/Arrangement;->mediumSize:F
+    iput p1, v3, Lcom/google/android/material/carousel/Arrangement;->mediumSize:F
 
-    iget p3, p0, Lcom/google/android/material/carousel/Arrangement;->mediumCount:I
+    iget p2, v3, Lcom/google/android/material/carousel/Arrangement;->mediumCount:I
 
-    if-lez p3, :cond_4
+    if-lez p2, :cond_4
 
-    cmpl-float v0, p1, p4
+    cmpl-float p3, p0, p4
 
-    if-eqz v0, :cond_4
+    if-eqz p3, :cond_4
 
-    sub-float/2addr p4, p1
+    sub-float/2addr p4, p0
 
-    iget p1, p0, Lcom/google/android/material/carousel/Arrangement;->largeCount:I
+    iget p0, v3, Lcom/google/android/material/carousel/Arrangement;->largeCount:I
 
-    int-to-float p1, p1
+    int-to-float p0, p0
 
-    mul-float/2addr p4, p1
+    mul-float/2addr p4, p0
 
-    const p1, 0x3dcccccd    # 0.1f
+    const p0, 0x3dcccccd    # 0.1f
 
-    mul-float/2addr p2, p1
+    mul-float/2addr p1, p0
 
-    int-to-float p1, p3
+    int-to-float p0, p2
 
-    mul-float/2addr p2, p1
+    mul-float/2addr p1, p0
 
     invoke-static {p4}, Ljava/lang/Math;->abs(F)F
 
-    move-result p1
+    move-result p0
 
-    invoke-static {p1, p2}, Ljava/lang/Math;->min(FF)F
+    invoke-static {p0, p1}, Ljava/lang/Math;->min(FF)F
 
-    move-result p1
+    move-result p0
 
-    cmpl-float p2, p4, v2
+    cmpl-float p1, p4, v2
 
-    if-lez p2, :cond_3
+    if-lez p1, :cond_3
 
-    iget p2, p0, Lcom/google/android/material/carousel/Arrangement;->mediumSize:F
+    iget p1, v3, Lcom/google/android/material/carousel/Arrangement;->mediumSize:F
 
-    iget p3, p0, Lcom/google/android/material/carousel/Arrangement;->mediumCount:I
+    iget p2, v3, Lcom/google/android/material/carousel/Arrangement;->mediumCount:I
 
-    int-to-float p3, p3
+    int-to-float p2, p2
 
-    div-float p3, p1, p3
+    div-float p2, p0, p2
 
-    sub-float/2addr p2, p3
+    sub-float/2addr p1, p2
 
-    iput p2, p0, Lcom/google/android/material/carousel/Arrangement;->mediumSize:F
+    iput p1, v3, Lcom/google/android/material/carousel/Arrangement;->mediumSize:F
 
-    iget p2, p0, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
+    iget p1, v3, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
 
-    iget p3, p0, Lcom/google/android/material/carousel/Arrangement;->largeCount:I
+    iget p2, v3, Lcom/google/android/material/carousel/Arrangement;->largeCount:I
 
-    int-to-float p3, p3
+    int-to-float p2, p2
 
-    div-float/2addr p1, p3
+    div-float/2addr p0, p2
 
-    add-float/2addr p1, p2
+    add-float/2addr p0, p1
 
-    iput p1, p0, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
+    iput p0, v3, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
 
-    goto :goto_2
+    return-void
 
     :cond_3
-    iget p2, p0, Lcom/google/android/material/carousel/Arrangement;->mediumSize:F
+    iget p1, v3, Lcom/google/android/material/carousel/Arrangement;->mediumSize:F
 
-    iget p3, p0, Lcom/google/android/material/carousel/Arrangement;->mediumCount:I
+    iget p2, v3, Lcom/google/android/material/carousel/Arrangement;->mediumCount:I
 
-    int-to-float p3, p3
+    int-to-float p2, p2
 
-    div-float p3, p1, p3
+    div-float p2, p0, p2
 
-    add-float/2addr p3, p2
+    add-float/2addr p2, p1
 
-    iput p3, p0, Lcom/google/android/material/carousel/Arrangement;->mediumSize:F
+    iput p2, v3, Lcom/google/android/material/carousel/Arrangement;->mediumSize:F
 
-    iget p2, p0, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
+    iget p1, v3, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
 
-    iget p3, p0, Lcom/google/android/material/carousel/Arrangement;->largeCount:I
+    iget p2, v3, Lcom/google/android/material/carousel/Arrangement;->largeCount:I
 
-    int-to-float p3, p3
+    int-to-float p2, p2
 
-    div-float/2addr p1, p3
+    div-float/2addr p0, p2
 
-    sub-float/2addr p2, p1
+    sub-float/2addr p1, p0
 
-    iput p2, p0, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
+    iput p1, v3, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
 
     :cond_4
-    :goto_2
     return-void
 .end method
 
@@ -517,7 +526,7 @@
 
     if-lez p0, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -537,7 +546,7 @@
 
     if-lez p0, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1
@@ -635,7 +644,7 @@
 
     const-string v1, "]"
 
-    invoke-static {v0, v1, p0}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p0
 

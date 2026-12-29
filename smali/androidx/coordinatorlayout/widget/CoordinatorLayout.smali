@@ -326,7 +326,10 @@
 
     move-result-object v1
 
-    goto :goto_0
+    :goto_0
+    move-object v6, v1
+
+    goto :goto_1
 
     :cond_0
     sget-object v1, Landroidx/coordinatorlayout/R$styleable;->CoordinatorLayout:[I
@@ -336,7 +339,9 @@
 
     move-result-object v1
 
-    :goto_0
+    goto :goto_0
+
+    :goto_1
     if-nez p3, :cond_1
 
     .line 14
@@ -352,118 +357,114 @@
 
     move-object v5, p2
 
-    move-object v6, v1
-
     invoke-virtual/range {v2 .. v8}, Landroid/view/View;->saveAttributeDataForStyleable(Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
-    goto :goto_1
+    goto :goto_2
 
-    .line 15
     :cond_1
-    sget-object v4, Landroidx/coordinatorlayout/R$styleable;->CoordinatorLayout:[I
-
-    const/4 v8, 0x0
-
     move-object v2, p0
 
     move-object v3, p1
 
     move-object v5, p2
 
-    move-object v6, v1
+    .line 15
+    sget-object v4, Landroidx/coordinatorlayout/R$styleable;->CoordinatorLayout:[I
+
+    const/4 v8, 0x0
 
     move v7, p3
 
     invoke-virtual/range {v2 .. v8}, Landroid/view/View;->saveAttributeDataForStyleable(Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
     .line 16
-    :goto_1
-    sget p2, Landroidx/coordinatorlayout/R$styleable;->CoordinatorLayout_keylines:I
+    :goto_2
+    sget p0, Landroidx/coordinatorlayout/R$styleable;->CoordinatorLayout_keylines:I
 
-    invoke-virtual {v1, p2, v0}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    invoke-virtual {v6, p0, v0}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
-    move-result p2
+    move-result p0
 
-    if-eqz p2, :cond_2
+    if-eqz p0, :cond_2
 
     .line 17
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v3}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
 
     .line 18
-    invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getIntArray(I)[I
+    invoke-virtual {p1, p0}, Landroid/content/res/Resources;->getIntArray(I)[I
 
-    move-result-object p2
+    move-result-object p0
 
-    iput-object p2, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mKeylines:[I
+    iput-object p0, v2, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mKeylines:[I
 
     .line 19
     invoke-virtual {p1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
-    move-result-object p1
+    move-result-object p0
 
-    iget p1, p1, Landroid/util/DisplayMetrics;->density:F
+    iget p0, p0, Landroid/util/DisplayMetrics;->density:F
 
     .line 20
-    iget-object p2, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mKeylines:[I
+    iget-object p1, v2, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mKeylines:[I
 
-    array-length p2, p2
+    array-length p1, p1
 
-    :goto_2
-    if-ge v0, p2, :cond_2
+    :goto_3
+    if-ge v0, p1, :cond_2
 
     .line 21
-    iget-object p3, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mKeylines:[I
+    iget-object p2, v2, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mKeylines:[I
 
-    aget v2, p3, v0
+    aget p3, p2, v0
 
-    int-to-float v2, v2
+    int-to-float p3, p3
 
-    mul-float/2addr v2, p1
+    mul-float/2addr p3, p0
 
-    float-to-int v2, v2
+    float-to-int p3, p3
 
-    aput v2, p3, v0
+    aput p3, p2, v0
 
     add-int/lit8 v0, v0, 0x1
 
-    goto :goto_2
+    goto :goto_3
 
     .line 22
     :cond_2
-    sget p1, Landroidx/coordinatorlayout/R$styleable;->CoordinatorLayout_statusBarBackground:I
+    sget p0, Landroidx/coordinatorlayout/R$styleable;->CoordinatorLayout_statusBarBackground:I
 
-    invoke-virtual {v1, p1}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v6, p0}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mStatusBarBackground:Landroid/graphics/drawable/Drawable;
+    iput-object p0, v2, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mStatusBarBackground:Landroid/graphics/drawable/Drawable;
 
     .line 23
-    invoke-virtual {v1}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {v6}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 24
-    invoke-direct {p0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->setupForInsets()V
+    invoke-direct {v2}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->setupForInsets()V
 
     .line 25
-    new-instance p1, Landroidx/coordinatorlayout/widget/CoordinatorLayout$HierarchyChangeListener;
+    new-instance p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout$HierarchyChangeListener;
 
-    invoke-direct {p1, p0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$HierarchyChangeListener;-><init>(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)V
+    invoke-direct {p0, v2}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$HierarchyChangeListener;-><init>(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)V
 
-    invoke-super {p0, p1}, Landroid/view/ViewGroup;->setOnHierarchyChangeListener(Landroid/view/ViewGroup$OnHierarchyChangeListener;)V
+    invoke-super {v2, p0}, Landroid/view/ViewGroup;->setOnHierarchyChangeListener(Landroid/view/ViewGroup$OnHierarchyChangeListener;)V
 
     .line 26
-    invoke-static {p0}, Landroidx/core/view/ViewCompat;->getImportantForAccessibility(Landroid/view/View;)I
+    invoke-static {v2}, Landroidx/core/view/ViewCompat;->getImportantForAccessibility(Landroid/view/View;)I
 
-    move-result p1
+    move-result p0
 
-    if-nez p1, :cond_3
+    if-nez p0, :cond_3
 
-    const/4 p1, 0x1
+    const/4 p0, 0x1
 
     .line 27
-    invoke-static {p0, p1}, Landroidx/core/view/ViewCompat;->setImportantForAccessibility(Landroid/view/View;I)V
+    invoke-static {v2, p0}, Landroidx/core/view/ViewCompat;->setImportantForAccessibility(Landroid/view/View;I)V
 
     :cond_3
     return-void
@@ -641,7 +642,7 @@
 
     if-eqz v2, :cond_1
 
-    goto :goto_1
+    return-object p1
 
     :cond_1
     add-int/lit8 v1, v1, 0x1
@@ -649,7 +650,6 @@
     goto :goto_0
 
     :cond_2
-    :goto_1
     return-object p1
 .end method
 
@@ -925,7 +925,7 @@
 .end method
 
 .method private layoutChild(Landroid/view/View;I)V
-    .locals 8
+    .locals 7
 
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
@@ -935,7 +935,7 @@
 
     invoke-static {}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->acquireTempRect()Landroid/graphics/Rect;
 
-    move-result-object v7
+    move-result-object v4
 
     invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
 
@@ -959,29 +959,29 @@
 
     invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
 
-    move-result v4
+    move-result v5
 
-    sub-int/2addr v3, v4
+    sub-int/2addr v3, v5
 
-    iget v4, v0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+    iget v5, v0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
 
-    sub-int/2addr v3, v4
+    sub-int/2addr v3, v5
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
-    move-result v4
+    move-result v5
 
     invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
-    move-result v5
+    move-result v6
 
-    sub-int/2addr v4, v5
+    sub-int/2addr v5, v6
 
-    iget v5, v0, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    iget v6, v0, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    sub-int/2addr v4, v5
+    sub-int/2addr v5, v6
 
-    invoke-virtual {v7, v1, v2, v3, v4}, Landroid/graphics/Rect;->set(IIII)V
+    invoke-virtual {v4, v1, v2, v3, v5}, Landroid/graphics/Rect;->set(IIII)V
 
     iget-object v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
 
@@ -999,7 +999,7 @@
 
     if-nez v1, :cond_0
 
-    iget v1, v7, Landroid/graphics/Rect;->left:I
+    iget v1, v4, Landroid/graphics/Rect;->left:I
 
     iget-object v2, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
 
@@ -1009,9 +1009,9 @@
 
     add-int/2addr v2, v1
 
-    iput v2, v7, Landroid/graphics/Rect;->left:I
+    iput v2, v4, Landroid/graphics/Rect;->left:I
 
-    iget v1, v7, Landroid/graphics/Rect;->top:I
+    iget v1, v4, Landroid/graphics/Rect;->top:I
 
     iget-object v2, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
 
@@ -1021,9 +1021,9 @@
 
     add-int/2addr v2, v1
 
-    iput v2, v7, Landroid/graphics/Rect;->top:I
+    iput v2, v4, Landroid/graphics/Rect;->top:I
 
-    iget v1, v7, Landroid/graphics/Rect;->right:I
+    iget v1, v4, Landroid/graphics/Rect;->right:I
 
     iget-object v2, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
 
@@ -1033,9 +1033,9 @@
 
     sub-int/2addr v1, v2
 
-    iput v1, v7, Landroid/graphics/Rect;->right:I
+    iput v1, v4, Landroid/graphics/Rect;->right:I
 
-    iget v1, v7, Landroid/graphics/Rect;->bottom:I
+    iget v1, v4, Landroid/graphics/Rect;->bottom:I
 
     iget-object p0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
 
@@ -1045,16 +1045,16 @@
 
     sub-int/2addr v1, p0
 
-    iput v1, v7, Landroid/graphics/Rect;->bottom:I
+    iput v1, v4, Landroid/graphics/Rect;->bottom:I
 
     :cond_0
     invoke-static {}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->acquireTempRect()Landroid/graphics/Rect;
 
-    move-result-object p0
+    move-result-object v5
 
-    iget v0, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->gravity:I
+    iget p0, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->gravity:I
 
-    invoke-static {v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->resolveGravity(I)I
+    invoke-static {p0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->resolveGravity(I)I
 
     move-result v1
 
@@ -1066,27 +1066,23 @@
 
     move-result v3
 
-    move-object v4, v7
-
-    move-object v5, p0
-
     move v6, p2
 
     invoke-static/range {v1 .. v6}, Landroidx/core/view/GravityCompat;->apply(IIILandroid/graphics/Rect;Landroid/graphics/Rect;I)V
 
-    iget p2, p0, Landroid/graphics/Rect;->left:I
+    iget p0, v5, Landroid/graphics/Rect;->left:I
 
-    iget v0, p0, Landroid/graphics/Rect;->top:I
+    iget p2, v5, Landroid/graphics/Rect;->top:I
 
-    iget v1, p0, Landroid/graphics/Rect;->right:I
+    iget v0, v5, Landroid/graphics/Rect;->right:I
 
-    iget v2, p0, Landroid/graphics/Rect;->bottom:I
+    iget v1, v5, Landroid/graphics/Rect;->bottom:I
 
-    invoke-virtual {p1, p2, v0, v1, v2}, Landroid/view/View;->layout(IIII)V
+    invoke-virtual {p1, p0, p2, v0, v1}, Landroid/view/View;->layout(IIII)V
 
-    invoke-static {v7}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->releaseTempRect(Landroid/graphics/Rect;)V
+    invoke-static {v4}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->releaseTempRect(Landroid/graphics/Rect;)V
 
-    invoke-static {p0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->releaseTempRect(Landroid/graphics/Rect;)V
+    invoke-static {v5}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->releaseTempRect(Landroid/graphics/Rect;)V
 
     return-void
 .end method
@@ -1301,7 +1297,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->getWidth()I
@@ -1733,7 +1729,7 @@
 
     const-string v0, "Could not inflate Behavior subclass "
 
-    invoke-static {v0, p2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -1751,7 +1747,7 @@
 
     move/from16 v2, p2
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getActionMasked()I
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getActionMasked()I
 
     move-result v3
 
@@ -1807,7 +1803,7 @@
 
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
-    move-result-wide v17
+    move-result-wide v15
 
     const/16 v21, 0x0
 
@@ -1817,7 +1813,7 @@
 
     const/16 v20, 0x0
 
-    move-wide/from16 v15, v17
+    move-wide/from16 v17, v15
 
     invoke-static/range {v15 .. v22}, Landroid/view/MotionEvent;->obtain(JJIFFI)Landroid/view/MotionEvent;
 
@@ -2058,7 +2054,7 @@
 
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
-    move-result-wide v7
+    move-result-wide v5
 
     const/4 v11, 0x0
 
@@ -2068,7 +2064,7 @@
 
     const/4 v10, 0x0
 
-    move-wide v5, v7
+    move-wide v7, v5
 
     invoke-static/range {v5 .. v12}, Landroid/view/MotionEvent;->obtain(JJIFFI)Landroid/view/MotionEvent;
 
@@ -2241,14 +2237,13 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 v0, 0x0
 
     invoke-static {p0, v0}, Landroidx/core/view/ViewCompat;->setOnApplyWindowInsetsListener(Landroid/view/View;Landroidx/core/view/OnApplyWindowInsetsListener;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2303,12 +2298,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2494,160 +2488,171 @@
 .end method
 
 .method public drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z
-    .locals 8
+    .locals 16
 
-    invoke-virtual {p2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    move-object/from16 v0, p0
 
-    move-result-object v0
+    move-object/from16 v1, p2
 
-    check-cast v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    iget-object v1, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->mBehavior:Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
+    move-result-object v2
 
-    if-eqz v1, :cond_2
+    check-cast v2, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
 
-    invoke-virtual {v1, p0, p2}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;->getScrimOpacity(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;)F
+    iget-object v3, v2, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->mBehavior:Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
 
-    move-result v1
+    if-eqz v3, :cond_2
 
-    const/4 v2, 0x0
+    invoke-virtual {v3, v0, v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;->getScrimOpacity(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;)F
 
-    cmpl-float v2, v1, v2
+    move-result v3
 
-    if-lez v2, :cond_2
+    const/4 v4, 0x0
 
-    iget-object v2, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mScrimPaint:Landroid/graphics/Paint;
+    cmpl-float v4, v3, v4
 
-    if-nez v2, :cond_0
+    if-lez v4, :cond_2
 
-    new-instance v2, Landroid/graphics/Paint;
+    iget-object v4, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mScrimPaint:Landroid/graphics/Paint;
 
-    invoke-direct {v2}, Landroid/graphics/Paint;-><init>()V
+    if-nez v4, :cond_0
 
-    iput-object v2, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mScrimPaint:Landroid/graphics/Paint;
+    new-instance v4, Landroid/graphics/Paint;
+
+    invoke-direct {v4}, Landroid/graphics/Paint;-><init>()V
+
+    iput-object v4, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mScrimPaint:Landroid/graphics/Paint;
 
     :cond_0
-    iget-object v2, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mScrimPaint:Landroid/graphics/Paint;
+    iget-object v4, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mScrimPaint:Landroid/graphics/Paint;
 
-    iget-object v0, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->mBehavior:Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
+    iget-object v2, v2, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->mBehavior:Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
 
-    invoke-virtual {v0, p0, p2}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;->getScrimColor(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;)I
+    invoke-virtual {v2, v0, v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;->getScrimColor(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;)I
 
-    move-result v0
+    move-result v2
 
-    invoke-virtual {v2, v0}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v4, v2}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mScrimPaint:Landroid/graphics/Paint;
+    iget-object v2, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mScrimPaint:Landroid/graphics/Paint;
 
-    const/high16 v2, 0x437f0000    # 255.0f
+    const/high16 v4, 0x437f0000    # 255.0f
 
-    mul-float/2addr v1, v2
+    mul-float/2addr v3, v4
 
-    invoke-static {v1}, Ljava/lang/Math;->round(F)I
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
 
-    move-result v1
+    move-result v3
 
-    const/4 v2, 0x0
+    const/4 v4, 0x0
 
-    const/16 v3, 0xff
+    const/16 v5, 0xff
 
-    invoke-static {v1, v2, v3}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->clamp(III)I
+    invoke-static {v3, v4, v5}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->clamp(III)I
 
-    move-result v1
+    move-result v3
 
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setAlpha(I)V
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setAlpha(I)V
 
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    move-result v0
+    move-result v2
 
-    invoke-virtual {p2}, Landroid/view/View;->isOpaque()Z
+    invoke-virtual {v1}, Landroid/view/View;->isOpaque()Z
 
-    move-result v1
+    move-result v3
 
-    if-eqz v1, :cond_1
+    if-eqz v3, :cond_1
 
-    invoke-virtual {p2}, Landroid/view/View;->getLeft()I
+    invoke-virtual {v1}, Landroid/view/View;->getLeft()I
 
-    move-result v1
+    move-result v3
 
-    int-to-float v3, v1
+    int-to-float v5, v3
 
-    invoke-virtual {p2}, Landroid/view/View;->getTop()I
+    invoke-virtual {v1}, Landroid/view/View;->getTop()I
 
-    move-result v1
+    move-result v3
 
-    int-to-float v4, v1
+    int-to-float v6, v3
 
-    invoke-virtual {p2}, Landroid/view/View;->getRight()I
+    invoke-virtual {v1}, Landroid/view/View;->getRight()I
 
-    move-result v1
+    move-result v3
 
-    int-to-float v5, v1
+    int-to-float v7, v3
 
-    invoke-virtual {p2}, Landroid/view/View;->getBottom()I
+    invoke-virtual {v1}, Landroid/view/View;->getBottom()I
 
-    move-result v1
+    move-result v3
 
-    int-to-float v6, v1
+    int-to-float v8, v3
 
-    sget-object v7, Landroid/graphics/Region$Op;->DIFFERENCE:Landroid/graphics/Region$Op;
+    sget-object v9, Landroid/graphics/Region$Op;->DIFFERENCE:Landroid/graphics/Region$Op;
 
-    move-object v2, p1
+    move-object/from16 v4, p1
 
-    invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->clipRect(FFFFLandroid/graphics/Region$Op;)Z
+    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->clipRect(FFFFLandroid/graphics/Region$Op;)Z
 
     :cond_1
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
-    move-result v1
+    move-result v3
 
-    int-to-float v3, v1
+    int-to-float v11, v3
 
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
-    move-result v1
+    move-result v3
 
-    int-to-float v4, v1
+    int-to-float v12, v3
 
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
-    move-result v1
+    move-result v3
 
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
 
-    move-result v2
+    move-result v4
 
-    sub-int/2addr v1, v2
+    sub-int/2addr v3, v4
 
-    int-to-float v5, v1
+    int-to-float v13, v3
 
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
-    move-result v1
+    move-result v3
 
-    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
 
-    move-result v2
+    move-result v4
 
-    sub-int/2addr v1, v2
+    sub-int/2addr v3, v4
 
-    int-to-float v6, v1
+    int-to-float v14, v3
 
-    iget-object v7, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mScrimPaint:Landroid/graphics/Paint;
+    iget-object v15, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mScrimPaint:Landroid/graphics/Paint;
 
-    move-object v2, p1
+    move-object/from16 v10, p1
 
-    invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v10 .. v15}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    move-object v4, v10
+
+    invoke-virtual {v4, v2}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
+    goto :goto_0
 
     :cond_2
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/view/ViewGroup;->drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z
+    move-object/from16 v4, p1
 
-    move-result p0
+    :goto_0
+    invoke-super/range {p0 .. p4}, Landroid/view/ViewGroup;->drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z
 
-    return p0
+    move-result v0
+
+    return v0
 .end method
 
 .method public drawableStateChanged()V
@@ -2730,13 +2735,12 @@
 
     invoke-virtual {p0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->addPreDrawListener()V
 
-    goto :goto_2
+    return-void
 
     :cond_2
     invoke-virtual {p0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->removePreDrawListener()V
 
     :cond_3
-    :goto_2
     return-void
 .end method
 
@@ -2859,14 +2863,14 @@
 
     if-ne v0, v1, :cond_0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     if-eqz p2, :cond_1
 
     invoke-virtual {p0, p1, p3}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getDescendantRect(Landroid/view/View;Landroid/graphics/Rect;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p1}, Landroid/view/View;->getLeft()I
@@ -2887,11 +2891,10 @@
 
     invoke-virtual {p3, p0, p2, v0, p1}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_0
     return-void
 
     :cond_2
-    :goto_1
+    :goto_0
     invoke-virtual {p3}, Landroid/graphics/Rect;->setEmpty()V
 
     return-void
@@ -3015,21 +3018,23 @@
 .end method
 
 .method public getDesiredAnchoredChildRect(Landroid/view/View;ILandroid/graphics/Rect;Landroid/graphics/Rect;)V
-    .locals 11
+    .locals 9
 
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v0
 
-    check-cast v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
+    move-object v6, v0
+
+    check-cast v6, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
 
     invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
 
-    move-result v9
+    move-result v7
 
     invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v10
+    move-result v8
 
     move-object v1, p0
 
@@ -3041,15 +3046,9 @@
 
     move-object v5, p4
 
-    move-object v6, v0
-
-    move v7, v9
-
-    move v8, v10
-
     invoke-direct/range {v1 .. v8}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getDesiredAnchoredChildRectWithoutConstraints(Landroid/view/View;ILandroid/graphics/Rect;Landroid/graphics/Rect;Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;II)V
 
-    invoke-direct {p0, v0, p4, v9, v10}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->constrainChildRect(Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;Landroid/graphics/Rect;II)V
+    invoke-direct {v1, v6, v5, v7, v8}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->constrainChildRect(Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;Landroid/graphics/Rect;II)V
 
     return-void
 .end method
@@ -3135,7 +3134,7 @@
 
     iput-boolean v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->mBehaviorResolved:Z
 
-    goto :goto_2
+    return-object p0
 
     :cond_1
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -3144,20 +3143,18 @@
 
     const/4 v0, 0x0
 
-    move-object v3, v0
-
     :goto_0
     if-eqz p1, :cond_2
 
-    const-class v3, Landroidx/coordinatorlayout/widget/CoordinatorLayout$DefaultBehavior;
+    const-class v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout$DefaultBehavior;
 
-    invoke-virtual {p1, v3}, Ljava/lang/Class;->getAnnotation(Ljava/lang/Class;)Ljava/lang/annotation/Annotation;
+    invoke-virtual {p1, v0}, Ljava/lang/Class;->getAnnotation(Ljava/lang/Class;)Ljava/lang/annotation/Annotation;
 
-    move-result-object v3
+    move-result-object v0
 
-    check-cast v3, Landroidx/coordinatorlayout/widget/CoordinatorLayout$DefaultBehavior;
+    check-cast v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout$DefaultBehavior;
 
-    if-nez v3, :cond_2
+    if-nez v0, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Class;->getSuperclass()Ljava/lang/Class;
 
@@ -3166,18 +3163,24 @@
     goto :goto_0
 
     :cond_2
-    if-eqz v3, :cond_3
+    if-eqz v0, :cond_3
 
     :try_start_0
-    invoke-interface {v3}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$DefaultBehavior;->value()Ljava/lang/Class;
+    invoke-interface {v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$DefaultBehavior;->value()Ljava/lang/Class;
 
     move-result-object p1
 
-    invoke-virtual {p1, v0}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    const/4 v3, 0x0
+
+    new-array v4, v3, [Ljava/lang/Class;
+
+    invoke-virtual {p1, v4}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object p1
 
-    invoke-virtual {p1, v0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v3, v3, [Ljava/lang/Object;
+
+    invoke-virtual {p1, v3}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -3192,27 +3195,27 @@
     :catch_0
     move-exception p1
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
     const-string v4, "Default behavior class "
 
-    invoke-direct {v0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-interface {v3}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$DefaultBehavior;->value()Ljava/lang/Class;
+    invoke-interface {v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$DefaultBehavior;->value()Ljava/lang/Class;
 
-    move-result-object v3
+    move-result-object v0
 
-    invoke-virtual {v3}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v0
 
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v3, " could not be instantiated. Did you forget a default constructor?"
+    const-string v0, " could not be instantiated. Did you forget a default constructor?"
 
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
@@ -3223,7 +3226,6 @@
     iput-boolean v1, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->mBehaviorResolved:Z
 
     :cond_4
-    :goto_2
     return-object p0
 .end method
 
@@ -3318,139 +3320,114 @@
 .end method
 
 .method public offsetChildToAnchor(Landroid/view/View;I)V
-    .locals 16
+    .locals 10
 
-    move-object/from16 v8, p0
-
-    move-object/from16 v9, p1
-
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v0
 
-    move-object v10, v0
+    move-object v6, v0
 
-    check-cast v10, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
+    check-cast v6, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
 
-    iget-object v0, v10, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->mAnchorView:Landroid/view/View;
+    iget-object v0, v6, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->mAnchorView:Landroid/view/View;
 
     if-eqz v0, :cond_5
 
     invoke-static {}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->acquireTempRect()Landroid/graphics/Rect;
 
-    move-result-object v11
+    move-result-object v4
 
     invoke-static {}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->acquireTempRect()Landroid/graphics/Rect;
-
-    move-result-object v12
-
-    invoke-static {}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->acquireTempRect()Landroid/graphics/Rect;
-
-    move-result-object v13
-
-    iget-object v0, v10, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->mAnchorView:Landroid/view/View;
-
-    invoke-virtual {v8, v0, v11}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getDescendantRect(Landroid/view/View;Landroid/graphics/Rect;)V
-
-    const/4 v14, 0x0
-
-    invoke-virtual {v8, v9, v14, v12}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getChildRect(Landroid/view/View;ZLandroid/graphics/Rect;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v15
-
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v7
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    move/from16 v2, p2
-
-    move-object v3, v11
-
-    move-object v4, v13
-
-    move-object v5, v10
-
-    move v6, v15
-
-    move/from16 p2, v7
-
-    invoke-direct/range {v0 .. v7}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getDesiredAnchoredChildRectWithoutConstraints(Landroid/view/View;ILandroid/graphics/Rect;Landroid/graphics/Rect;Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;II)V
-
-    iget v0, v13, Landroid/graphics/Rect;->left:I
-
-    iget v1, v12, Landroid/graphics/Rect;->left:I
-
-    if-ne v0, v1, :cond_1
-
-    iget v0, v13, Landroid/graphics/Rect;->top:I
-
-    iget v1, v12, Landroid/graphics/Rect;->top:I
-
-    if-eq v0, v1, :cond_0
-
-    goto :goto_1
-
-    :cond_0
-    :goto_0
-    move/from16 v0, p2
-
-    goto :goto_2
-
-    :cond_1
-    :goto_1
-    const/4 v14, 0x1
-
-    goto :goto_0
-
-    :goto_2
-    invoke-direct {v8, v10, v13, v15, v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->constrainChildRect(Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;Landroid/graphics/Rect;II)V
-
-    iget v0, v13, Landroid/graphics/Rect;->left:I
-
-    iget v1, v12, Landroid/graphics/Rect;->left:I
-
-    sub-int/2addr v0, v1
-
-    iget v1, v13, Landroid/graphics/Rect;->top:I
-
-    iget v2, v12, Landroid/graphics/Rect;->top:I
-
-    sub-int/2addr v1, v2
-
-    if-eqz v0, :cond_2
-
-    invoke-static {v9, v0}, Landroidx/core/view/ViewCompat;->offsetLeftAndRight(Landroid/view/View;I)V
-
-    :cond_2
-    if-eqz v1, :cond_3
-
-    invoke-static {v9, v1}, Landroidx/core/view/ViewCompat;->offsetTopAndBottom(Landroid/view/View;I)V
-
-    :cond_3
-    if-eqz v14, :cond_4
-
-    invoke-virtual {v10}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
 
     move-result-object v0
 
-    if-eqz v0, :cond_4
+    invoke-static {}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->acquireTempRect()Landroid/graphics/Rect;
 
-    iget-object v1, v10, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->mAnchorView:Landroid/view/View;
+    move-result-object v5
 
-    invoke-virtual {v0, v8, v9, v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;->onDependentViewChanged(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/view/View;)Z
+    iget-object v1, v6, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->mAnchorView:Landroid/view/View;
+
+    invoke-virtual {p0, v1, v4}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getDescendantRect(Landroid/view/View;Landroid/graphics/Rect;)V
+
+    const/4 v9, 0x0
+
+    invoke-virtual {p0, p1, v9, v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getChildRect(Landroid/view/View;ZLandroid/graphics/Rect;)V
+
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v7
+
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v8
+
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move v3, p2
+
+    invoke-direct/range {v1 .. v8}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getDesiredAnchoredChildRectWithoutConstraints(Landroid/view/View;ILandroid/graphics/Rect;Landroid/graphics/Rect;Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;II)V
+
+    iget p0, v5, Landroid/graphics/Rect;->left:I
+
+    iget p1, v0, Landroid/graphics/Rect;->left:I
+
+    if-ne p0, p1, :cond_0
+
+    iget p0, v5, Landroid/graphics/Rect;->top:I
+
+    iget p1, v0, Landroid/graphics/Rect;->top:I
+
+    if-eq p0, p1, :cond_1
+
+    :cond_0
+    const/4 v9, 0x1
+
+    :cond_1
+    invoke-direct {v1, v6, v5, v7, v8}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->constrainChildRect(Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;Landroid/graphics/Rect;II)V
+
+    iget p0, v5, Landroid/graphics/Rect;->left:I
+
+    iget p1, v0, Landroid/graphics/Rect;->left:I
+
+    sub-int/2addr p0, p1
+
+    iget p1, v5, Landroid/graphics/Rect;->top:I
+
+    iget p2, v0, Landroid/graphics/Rect;->top:I
+
+    sub-int/2addr p1, p2
+
+    if-eqz p0, :cond_2
+
+    invoke-static {v2, p0}, Landroidx/core/view/ViewCompat;->offsetLeftAndRight(Landroid/view/View;I)V
+
+    :cond_2
+    if-eqz p1, :cond_3
+
+    invoke-static {v2, p1}, Landroidx/core/view/ViewCompat;->offsetTopAndBottom(Landroid/view/View;I)V
+
+    :cond_3
+    if-eqz v9, :cond_4
+
+    invoke-virtual {v6}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_4
+
+    iget-object p1, v6, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->mAnchorView:Landroid/view/View;
+
+    invoke-virtual {p0, v1, v2, p1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;->onDependentViewChanged(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/view/View;)Z
 
     :cond_4
-    invoke-static {v11}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->releaseTempRect(Landroid/graphics/Rect;)V
+    invoke-static {v4}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->releaseTempRect(Landroid/graphics/Rect;)V
 
-    invoke-static {v12}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->releaseTempRect(Landroid/graphics/Rect;)V
+    invoke-static {v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->releaseTempRect(Landroid/graphics/Rect;)V
 
-    invoke-static {v13}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->releaseTempRect(Landroid/graphics/Rect;)V
+    invoke-static {v5}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->releaseTempRect(Landroid/graphics/Rect;)V
 
     :cond_5
     return-void
@@ -3516,7 +3493,7 @@
 
     move/from16 v1, p1
 
-    invoke-static/range {p0 .. p0}, Landroidx/core/view/ViewCompat;->getLayoutDirection(Landroid/view/View;)I
+    invoke-static {v0}, Landroidx/core/view/ViewCompat;->getLayoutDirection(Landroid/view/View;)I
 
     move-result v2
 
@@ -3632,7 +3609,7 @@
     :cond_3
     iget v13, v4, Landroid/graphics/Rect;->bottom:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v14
 
@@ -3675,7 +3652,7 @@
     :cond_5
     iget v12, v4, Landroid/graphics/Rect;->right:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v13
 
@@ -3924,16 +3901,21 @@
 
     move-result p1
 
-    if-eq v0, v1, :cond_1
+    if-eq v0, v1, :cond_2
 
     const/4 v2, 0x3
 
-    if-ne v0, v2, :cond_2
+    if-ne v0, v2, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    invoke-direct {p0, v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->resetTouchBehaviors(Z)V
+    return p1
 
     :cond_2
+    :goto_0
+    invoke-direct {p0, v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->resetTouchBehaviors(Z)V
+
     return p1
 .end method
 
@@ -4030,7 +4012,7 @@
 
     invoke-direct {p0, p1, v1, p2}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->layoutChildWithAnchor(Landroid/view/View;Landroid/view/View;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget v0, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->keyline:I
@@ -4039,12 +4021,11 @@
 
     invoke-direct {p0, p1, v0, p2}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->layoutChildWithKeyline(Landroid/view/View;II)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0, p1, p2}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->layoutChild(Landroid/view/View;I)V
 
-    :goto_0
     return-void
 
     :cond_2
@@ -4058,462 +4039,490 @@
 .end method
 
 .method public onMeasure(II)V
-    .locals 30
+    .locals 26
 
-    move-object/from16 v7, p0
+    move-object/from16 v0, p0
 
-    invoke-direct/range {p0 .. p0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->prepareChildren()V
+    invoke-direct {v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->prepareChildren()V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->ensurePreDrawListener()V
+    invoke-virtual {v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->ensurePreDrawListener()V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
-    move-result v8
+    move-result v7
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v0
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
-
-    move-result v9
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v1
 
-    invoke-static/range {p0 .. p0}, Landroidx/core/view/ViewCompat;->getLayoutDirection(Landroid/view/View;)I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
 
-    move-result v10
+    move-result v8
 
-    const/4 v2, 0x1
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
 
-    if-ne v10, v2, :cond_0
+    move-result v2
 
-    move v12, v2
+    invoke-static {v0}, Landroidx/core/view/ViewCompat;->getLayoutDirection(Landroid/view/View;)I
+
+    move-result v9
+
+    const/4 v3, 0x1
+
+    if-ne v9, v3, :cond_0
+
+    move v11, v3
 
     goto :goto_0
 
     :cond_0
-    const/4 v12, 0x0
+    const/4 v11, 0x0
 
     :goto_0
     invoke-static/range {p1 .. p1}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
-    move-result v13
+    move-result v12
 
     invoke-static/range {p1 .. p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
-    move-result v14
+    move-result v13
 
     invoke-static/range {p2 .. p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
-    move-result v15
+    move-result v14
 
     invoke-static/range {p2 .. p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
-    move-result v16
+    move-result v15
 
-    add-int v17, v8, v9
+    add-int v16, v7, v8
 
-    add-int v18, v0, v1
+    add-int v17, v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getSuggestedMinimumWidth()I
-
-    move-result v0
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getSuggestedMinimumHeight()I
+    invoke-virtual {v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getSuggestedMinimumWidth()I
 
     move-result v1
 
-    iget-object v3, v7, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
+    invoke-virtual {v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getSuggestedMinimumHeight()I
 
-    if-eqz v3, :cond_1
+    move-result v2
 
-    invoke-static/range {p0 .. p0}, Landroidx/core/view/ViewCompat;->getFitsSystemWindows(Landroid/view/View;)Z
+    iget-object v4, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
 
-    move-result v3
+    if-eqz v4, :cond_1
 
-    if-eqz v3, :cond_1
+    invoke-static {v0}, Landroidx/core/view/ViewCompat;->getFitsSystemWindows(Landroid/view/View;)Z
 
-    move/from16 v19, v2
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    move/from16 v18, v3
 
     goto :goto_1
 
     :cond_1
-    const/16 v19, 0x0
+    const/16 v18, 0x0
 
     :goto_1
-    iget-object v2, v7, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mDependencySortedChildren:Ljava/util/List;
+    iget-object v3, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mDependencySortedChildren:Ljava/util/List;
 
-    invoke-interface {v2}, Ljava/util/List;->size()I
+    invoke-interface {v3}, Ljava/util/List;->size()I
 
-    move-result v6
+    move-result v3
 
-    move v5, v0
+    const/4 v4, 0x0
 
-    move v4, v1
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
+    const/4 v5, 0x0
 
     :goto_2
-    if-ge v3, v6, :cond_d
+    if-ge v4, v3, :cond_d
 
-    iget-object v0, v7, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mDependencySortedChildren:Ljava/util/List;
+    iget-object v6, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mDependencySortedChildren:Ljava/util/List;
 
-    invoke-interface {v0, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v6, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v6
 
-    move-object/from16 v20, v0
+    check-cast v6, Landroid/view/View;
 
-    check-cast v20, Landroid/view/View;
+    invoke-virtual {v6}, Landroid/view/View;->getVisibility()I
 
-    invoke-virtual/range {v20 .. v20}, Landroid/view/View;->getVisibility()I
+    move-result v10
 
-    move-result v0
+    move/from16 v20, v1
 
     const/16 v1, 0x8
 
-    if-ne v0, v1, :cond_2
+    if-ne v10, v1, :cond_2
 
-    move/from16 v22, v3
+    move/from16 v23, v3
 
-    move/from16 v29, v6
+    move/from16 v21, v4
 
-    move/from16 v28, v8
+    move/from16 v22, v8
 
-    goto/16 :goto_8
+    move/from16 v24, v9
+
+    move/from16 v1, v20
+
+    const/16 v19, 0x0
+
+    move/from16 v20, v7
+
+    goto/16 :goto_a
 
     :cond_2
-    invoke-virtual/range {v20 .. v20}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v6}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v0
+    move-result-object v1
 
-    move-object v1, v0
+    move-object v10, v1
 
-    check-cast v1, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
+    check-cast v10, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
 
-    iget v0, v1, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->keyline:I
+    iget v1, v10, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->keyline:I
 
-    if-ltz v0, :cond_9
+    if-ltz v1, :cond_9
 
-    if-eqz v13, :cond_9
+    if-eqz v12, :cond_9
 
-    invoke-direct {v7, v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getKeyline(I)I
+    invoke-direct {v0, v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->getKeyline(I)I
 
-    move-result v0
+    move-result v1
 
-    iget v11, v1, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->gravity:I
+    move/from16 v21, v1
 
-    invoke-static {v11}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->resolveKeylineGravity(I)I
+    iget v1, v10, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->gravity:I
 
-    move-result v11
+    invoke-static {v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->resolveKeylineGravity(I)I
 
-    invoke-static {v11, v10}, Landroidx/core/view/GravityCompat;->getAbsoluteGravity(II)I
+    move-result v1
 
-    move-result v11
+    invoke-static {v1, v9}, Landroidx/core/view/GravityCompat;->getAbsoluteGravity(II)I
 
-    and-int/lit8 v11, v11, 0x7
+    move-result v1
+
+    and-int/lit8 v1, v1, 0x7
 
     move/from16 v22, v2
 
     const/4 v2, 0x3
 
-    if-ne v11, v2, :cond_3
+    if-ne v1, v2, :cond_3
 
-    if-eqz v12, :cond_4
+    if-eqz v11, :cond_4
 
     :cond_3
     const/4 v2, 0x5
 
-    if-ne v11, v2, :cond_5
+    if-ne v1, v2, :cond_5
 
-    if-eqz v12, :cond_5
+    if-eqz v11, :cond_5
 
     :cond_4
-    sub-int v2, v14, v9
+    sub-int v1, v13, v8
 
-    sub-int/2addr v2, v0
+    sub-int v1, v1, v21
 
-    const/4 v0, 0x0
+    const/4 v2, 0x0
 
-    invoke-static {v0, v2}, Ljava/lang/Math;->max(II)I
+    invoke-static {v2, v1}, Ljava/lang/Math;->max(II)I
 
-    move-result v2
+    move-result v1
 
-    move v11, v0
+    :goto_3
+    move/from16 v25, v4
 
-    move/from16 v21, v2
+    move v4, v1
 
-    goto :goto_5
+    move/from16 v1, v25
+
+    goto :goto_6
 
     :cond_5
-    if-ne v11, v2, :cond_6
+    if-ne v1, v2, :cond_6
 
-    if-eqz v12, :cond_7
+    if-eqz v11, :cond_7
 
     :cond_6
     const/4 v2, 0x3
 
-    if-ne v11, v2, :cond_8
+    if-ne v1, v2, :cond_8
 
-    if-eqz v12, :cond_8
+    if-eqz v11, :cond_8
 
     :cond_7
-    sub-int/2addr v0, v8
+    sub-int v1, v21, v7
 
-    const/4 v11, 0x0
+    const/4 v2, 0x0
 
-    invoke-static {v11, v0}, Ljava/lang/Math;->max(II)I
+    invoke-static {v2, v1}, Ljava/lang/Math;->max(II)I
 
-    move-result v0
+    move-result v1
 
-    move/from16 v21, v0
-
-    goto :goto_5
+    goto :goto_3
 
     :cond_8
-    :goto_3
-    const/4 v11, 0x0
+    :goto_4
+    const/4 v2, 0x0
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_9
     move/from16 v22, v2
 
-    goto :goto_3
-
-    :goto_4
-    move/from16 v21, v11
+    goto :goto_4
 
     :goto_5
-    if-eqz v19, :cond_a
+    move v1, v4
 
-    invoke-static/range {v20 .. v20}, Landroidx/core/view/ViewCompat;->getFitsSystemWindows(Landroid/view/View;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_a
-
-    iget-object v0, v7, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
-
-    invoke-virtual {v0}, Landroidx/core/view/WindowInsetsCompat;->getSystemWindowInsetLeft()I
-
-    move-result v0
-
-    iget-object v2, v7, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
-
-    invoke-virtual {v2}, Landroidx/core/view/WindowInsetsCompat;->getSystemWindowInsetRight()I
-
-    move-result v2
-
-    add-int/2addr v2, v0
-
-    iget-object v0, v7, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
-
-    invoke-virtual {v0}, Landroidx/core/view/WindowInsetsCompat;->getSystemWindowInsetTop()I
-
-    move-result v0
-
-    iget-object v11, v7, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
-
-    invoke-virtual {v11}, Landroidx/core/view/WindowInsetsCompat;->getSystemWindowInsetBottom()I
-
-    move-result v11
-
-    add-int/2addr v11, v0
-
-    sub-int v0, v14, v2
-
-    invoke-static {v0, v13}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v0
-
-    sub-int v2, v16, v11
-
-    invoke-static {v2, v15}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v2
-
-    move v11, v0
-
-    move/from16 v23, v2
-
-    goto :goto_6
-
-    :cond_a
-    move/from16 v11, p1
-
-    move/from16 v23, p2
+    move v4, v2
 
     :goto_6
-    invoke-virtual {v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
+    if-eqz v18, :cond_a
+
+    invoke-static {v6}, Landroidx/core/view/ViewCompat;->getFitsSystemWindows(Landroid/view/View;)Z
+
+    move-result v19
+
+    if-nez v19, :cond_a
+
+    iget-object v2, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
+
+    invoke-virtual {v2}, Landroidx/core/view/WindowInsetsCompat;->getSystemWindowInsetLeft()I
+
+    move-result v2
+
+    move/from16 v21, v1
+
+    iget-object v1, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
+
+    invoke-virtual {v1}, Landroidx/core/view/WindowInsetsCompat;->getSystemWindowInsetRight()I
+
+    move-result v1
+
+    add-int/2addr v1, v2
+
+    iget-object v2, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
+
+    invoke-virtual {v2}, Landroidx/core/view/WindowInsetsCompat;->getSystemWindowInsetTop()I
+
+    move-result v2
+
+    move/from16 v23, v1
+
+    iget-object v1, v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mLastInsets:Landroidx/core/view/WindowInsetsCompat;
+
+    invoke-virtual {v1}, Landroidx/core/view/WindowInsetsCompat;->getSystemWindowInsetBottom()I
+
+    move-result v1
+
+    add-int/2addr v1, v2
+
+    sub-int v2, v13, v23
+
+    invoke-static {v2, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v2
+
+    sub-int v1, v15, v1
+
+    invoke-static {v1, v14}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v1
+
+    goto :goto_7
+
+    :cond_a
+    move/from16 v21, v1
+
+    move/from16 v2, p1
+
+    move/from16 v1, p2
+
+    :goto_7
+    invoke-virtual {v10}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
 
     move-result-object v0
 
-    if-eqz v0, :cond_b
+    if-eqz v0, :cond_c
 
-    const/16 v24, 0x0
+    move/from16 v23, v3
 
-    move-object v2, v1
+    move v3, v2
 
-    move-object/from16 v1, p0
+    move-object v2, v6
 
-    move-object/from16 v26, v2
+    const/4 v6, 0x0
 
-    move/from16 v25, v22
+    move/from16 v19, v20
 
-    move-object/from16 v2, v20
+    move/from16 v20, v7
 
-    move/from16 v22, v3
+    move/from16 v7, v19
 
-    move v3, v11
+    const/16 v19, 0x0
 
-    move/from16 v27, v4
+    move/from16 v24, v9
 
-    move/from16 v4, v21
+    move/from16 v9, v22
 
-    move/from16 v28, v8
+    move/from16 v22, v8
 
     move v8, v5
 
-    move/from16 v5, v23
+    move v5, v1
 
-    move/from16 v29, v6
-
-    move/from16 v6, v24
+    move-object/from16 v1, p0
 
     invoke-virtual/range {v0 .. v6}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;->onMeasureChild(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;IIII)Z
 
     move-result v0
 
-    if-nez v0, :cond_c
+    move v1, v3
 
-    goto :goto_7
+    move v3, v4
+
+    move v4, v5
+
+    if-nez v0, :cond_b
+
+    goto :goto_8
 
     :cond_b
-    move-object/from16 v26, v1
-
-    move/from16 v27, v4
-
-    move/from16 v29, v6
-
-    move/from16 v28, v8
-
-    move/from16 v25, v22
-
-    move/from16 v22, v3
-
-    move v8, v5
-
-    :goto_7
-    const/4 v5, 0x0
-
     move-object/from16 v0, p0
 
-    move-object/from16 v1, v20
-
-    move v2, v11
-
-    move/from16 v3, v21
-
-    move/from16 v4, v23
-
-    invoke-virtual/range {v0 .. v5}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->onMeasureChild(Landroid/view/View;IIII)V
+    goto :goto_9
 
     :cond_c
-    invoke-virtual/range {v20 .. v20}, Landroid/view/View;->getMeasuredWidth()I
+    move/from16 v19, v20
 
-    move-result v0
+    move/from16 v20, v7
 
-    add-int v0, v0, v17
+    move/from16 v7, v19
 
-    move-object/from16 v1, v26
+    move/from16 v23, v3
 
-    iget v2, v1, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+    move v3, v4
 
-    add-int/2addr v0, v2
+    move/from16 v24, v9
 
-    iget v2, v1, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+    move/from16 v9, v22
 
-    add-int/2addr v0, v2
-
-    invoke-static {v8, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    invoke-virtual/range {v20 .. v20}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v2
-
-    add-int v2, v2, v18
-
-    iget v3, v1, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
-
-    add-int/2addr v2, v3
-
-    iget v1, v1, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
-
-    add-int/2addr v2, v1
-
-    move/from16 v1, v27
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
-
-    move-result v1
-
-    invoke-virtual/range {v20 .. v20}, Landroid/view/View;->getMeasuredState()I
-
-    move-result v2
-
-    move/from16 v11, v25
-
-    invoke-static {v11, v2}, Landroid/view/View;->combineMeasuredStates(II)I
-
-    move-result v2
-
-    move v5, v0
+    const/16 v19, 0x0
 
     move v4, v1
 
+    move v1, v2
+
+    move-object v2, v6
+
+    move/from16 v22, v8
+
+    move v8, v5
+
     :goto_8
-    add-int/lit8 v3, v22, 0x1
+    const/4 v5, 0x0
 
-    move/from16 v8, v28
+    move-object v0, v2
 
-    move/from16 v6, v29
+    move v2, v1
+
+    move-object v1, v0
+
+    move-object/from16 v0, p0
+
+    invoke-virtual/range {v0 .. v5}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->onMeasureChild(Landroid/view/View;IIII)V
+
+    move-object v2, v1
+
+    :goto_9
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v1
+
+    add-int v1, v1, v16
+
+    iget v3, v10, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+
+    add-int/2addr v1, v3
+
+    iget v3, v10, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+
+    add-int/2addr v1, v3
+
+    invoke-static {v7, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v3
+
+    add-int v3, v3, v17
+
+    iget v4, v10, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+
+    add-int/2addr v3, v4
+
+    iget v4, v10, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+
+    add-int/2addr v3, v4
+
+    invoke-static {v9, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v3
+
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredState()I
+
+    move-result v2
+
+    invoke-static {v8, v2}, Landroid/view/View;->combineMeasuredStates(II)I
+
+    move-result v5
+
+    move v2, v3
+
+    :goto_a
+    add-int/lit8 v4, v21, 0x1
+
+    move/from16 v7, v20
+
+    move/from16 v8, v22
+
+    move/from16 v3, v23
+
+    move/from16 v9, v24
 
     goto/16 :goto_2
 
     :cond_d
-    move v11, v2
+    move v7, v1
 
-    move v1, v4
+    move v9, v2
 
     move v8, v5
 
-    const/high16 v0, -0x1000000
+    const/high16 v1, -0x1000000
 
-    and-int/2addr v0, v11
+    and-int/2addr v1, v8
 
     move/from16 v2, p1
 
-    invoke-static {v8, v2, v0}, Landroid/view/View;->resolveSizeAndState(III)I
-
-    move-result v0
-
-    shl-int/lit8 v2, v11, 0x10
-
-    move/from16 v3, p2
-
-    invoke-static {v1, v3, v2}, Landroid/view/View;->resolveSizeAndState(III)I
+    invoke-static {v7, v2, v1}, Landroid/view/View;->resolveSizeAndState(III)I
 
     move-result v1
 
-    invoke-virtual {v7, v0, v1}, Landroid/view/View;->setMeasuredDimension(II)V
+    shl-int/lit8 v2, v8, 0x10
+
+    move/from16 v3, p2
+
+    invoke-static {v9, v3, v2}, Landroid/view/View;->resolveSizeAndState(III)I
+
+    move-result v2
+
+    invoke-virtual {v0, v1, v2}, Landroid/view/View;->setMeasuredDimension(II)V
 
     return-void
 .end method
@@ -4552,11 +4561,23 @@
 
     const/16 v5, 0x8
 
-    if-ne v4, v5, :cond_0
-
-    goto :goto_1
+    if-ne v4, v5, :cond_1
 
     :cond_0
+    :goto_1
+    move-object v5, p0
+
+    move-object v7, p1
+
+    move v8, p2
+
+    move v9, p3
+
+    move v10, p4
+
+    goto :goto_2
+
+    :cond_1
     invoke-virtual {v6}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v4
@@ -4567,16 +4588,16 @@
 
     move-result v5
 
-    if-nez v5, :cond_1
+    if-nez v5, :cond_2
 
     goto :goto_1
 
-    :cond_1
+    :cond_2
     invoke-virtual {v4}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
 
     move-result-object v4
 
-    if-eqz v4, :cond_2
+    if-eqz v4, :cond_0
 
     move-object v5, p0
 
@@ -4590,22 +4611,33 @@
 
     invoke-virtual/range {v4 .. v10}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;->onNestedFling(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/view/View;FFZ)Z
 
-    move-result v4
+    move-result p0
 
-    or-int/2addr v3, v4
+    or-int/2addr v3, p0
 
-    :cond_2
-    :goto_1
+    :goto_2
     add-int/lit8 v2, v2, 0x1
+
+    move-object p0, v5
+
+    move-object p1, v7
+
+    move p2, v8
+
+    move p3, v9
+
+    move p4, v10
 
     goto :goto_0
 
     :cond_3
+    move-object v5, p0
+
     if-eqz v3, :cond_4
 
-    const/4 p1, 0x1
+    const/4 p0, 0x1
 
-    invoke-virtual {p0, p1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->onChildViewsChanged(I)V
+    invoke-virtual {v5, p0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->onChildViewsChanged(I)V
 
     :cond_4
     return v3
@@ -4637,11 +4669,21 @@
 
     const/16 v5, 0x8
 
-    if-ne v4, v5, :cond_0
-
-    goto :goto_1
+    if-ne v4, v5, :cond_1
 
     :cond_0
+    :goto_1
+    move-object v5, p0
+
+    move-object v7, p1
+
+    move v8, p2
+
+    move v9, p3
+
+    goto :goto_2
+
+    :cond_1
     invoke-virtual {v6}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v4
@@ -4652,16 +4694,16 @@
 
     move-result v5
 
-    if-nez v5, :cond_1
+    if-nez v5, :cond_2
 
     goto :goto_1
 
-    :cond_1
+    :cond_2
     invoke-virtual {v4}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
 
     move-result-object v4
 
-    if-eqz v4, :cond_2
+    if-eqz v4, :cond_0
 
     move-object v5, p0
 
@@ -4673,13 +4715,20 @@
 
     invoke-virtual/range {v4 .. v9}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;->onNestedPreFling(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/view/View;FF)Z
 
-    move-result v4
+    move-result p0
 
-    or-int/2addr v3, v4
+    or-int/2addr v3, p0
 
-    :cond_2
-    :goto_1
+    :goto_2
     add-int/lit8 v2, v2, 0x1
+
+    move-object p0, v5
+
+    move-object p1, v7
+
+    move p2, v8
+
+    move p3, v9
 
     goto :goto_0
 
@@ -4709,45 +4758,41 @@
 .end method
 
 .method public onNestedPreScroll(Landroid/view/View;II[II)V
-    .locals 16
-
-    move-object/from16 v8, p0
+    .locals 14
 
     .line 2
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result v9
+    move-result v8
 
-    const/4 v10, 0x0
+    const/4 v9, 0x0
 
-    move v0, v10
+    move v0, v9
 
-    move v11, v0
+    move v10, v0
+
+    move v11, v10
 
     move v12, v11
 
-    move v13, v12
-
     :goto_0
-    const/4 v14, 0x1
+    const/4 v13, 0x1
 
-    if-ge v11, v9, :cond_5
+    if-ge v10, v8, :cond_5
 
     .line 3
-    invoke-virtual {v8, v11}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p0, v10}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v2
 
     .line 4
     invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
 
-    move-result v1
+    move-result v3
 
-    const/16 v3, 0x8
+    const/16 v4, 0x8
 
-    if-ne v1, v3, :cond_0
-
-    move/from16 v15, p5
+    if-ne v3, v4, :cond_0
 
     goto :goto_5
 
@@ -4755,73 +4800,71 @@
     :cond_0
     invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v1
+    move-result-object v3
 
-    check-cast v1, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
+    check-cast v3, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
 
-    move/from16 v15, p5
+    move/from16 v7, p5
 
     .line 6
-    invoke-virtual {v1, v15}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->isNestedScrollAccepted(I)Z
+    invoke-virtual {v3, v7}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->isNestedScrollAccepted(I)Z
 
-    move-result v3
+    move-result v4
 
-    if-nez v3, :cond_1
+    if-nez v4, :cond_1
 
     goto :goto_5
 
     .line 7
     :cond_1
-    invoke-virtual {v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
+    invoke-virtual {v3}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
 
-    move-result-object v1
+    move-result-object v3
 
-    if-eqz v1, :cond_4
+    if-eqz v3, :cond_4
 
     .line 8
-    iget-object v6, v8, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
+    iget-object v6, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
 
-    aput v10, v6, v10
+    aput v9, v6, v9
 
     .line 9
-    aput v10, v6, v14
+    aput v9, v6, v13
 
-    move-object v0, v1
-
-    move-object/from16 v1, p0
-
-    move-object/from16 v3, p1
+    move-object v1, p0
 
     move/from16 v4, p2
 
     move/from16 v5, p3
 
-    move/from16 v7, p5
+    move-object v0, v3
+
+    move-object v3, p1
 
     .line 10
     invoke-virtual/range {v0 .. v7}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;->onNestedPreScroll(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/view/View;II[II)V
 
     .line 11
-    iget-object v0, v8, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
 
     if-lez p2, :cond_2
 
-    aget v0, v0, v10
+    aget v0, v0, v9
 
-    invoke-static {v12, v0}, Ljava/lang/Math;->max(II)I
+    invoke-static {v11, v0}, Ljava/lang/Math;->max(II)I
 
     move-result v0
 
     :goto_1
-    move v12, v0
+    move v11, v0
 
     goto :goto_2
 
     :cond_2
-    aget v0, v0, v10
+    aget v0, v0, v9
 
     .line 12
-    invoke-static {v12, v0}, Ljava/lang/Math;->min(II)I
+    invoke-static {v11, v0}, Ljava/lang/Math;->min(II)I
 
     move-result v0
 
@@ -4829,51 +4872,51 @@
 
     .line 13
     :goto_2
-    iget-object v0, v8, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
+    iget-object v0, p0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
 
     if-lez p3, :cond_3
 
-    aget v0, v0, v14
+    aget v0, v0, v13
 
-    invoke-static {v13, v0}, Ljava/lang/Math;->max(II)I
+    invoke-static {v12, v0}, Ljava/lang/Math;->max(II)I
 
     move-result v0
 
     :goto_3
-    move v13, v0
+    move v12, v0
 
     goto :goto_4
 
     :cond_3
-    aget v0, v0, v14
+    aget v0, v0, v13
 
     .line 14
-    invoke-static {v13, v0}, Ljava/lang/Math;->min(II)I
+    invoke-static {v12, v0}, Ljava/lang/Math;->min(II)I
 
     move-result v0
 
     goto :goto_3
 
     :goto_4
-    move v0, v14
+    move v0, v13
 
     :cond_4
     :goto_5
-    add-int/lit8 v11, v11, 0x1
+    add-int/lit8 v10, v10, 0x1
 
     goto :goto_0
 
     .line 15
     :cond_5
-    aput v12, p4, v10
+    aput v11, p4, v9
 
     .line 16
-    aput v13, p4, v14
+    aput v12, p4, v13
 
     if-eqz v0, :cond_6
 
     .line 17
-    invoke-virtual {v8, v14}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->onChildViewsChanged(I)V
+    invoke-virtual {p0, v13}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->onChildViewsChanged(I)V
 
     :cond_6
     return-void
@@ -4928,7 +4971,7 @@
 .end method
 
 .method public onNestedScroll(Landroid/view/View;IIIII[I)V
-    .locals 17
+    .locals 16
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -4938,41 +4981,41 @@
         .end annotation
     .end param
 
-    move-object/from16 v10, p0
+    move-object/from16 v1, p0
 
     .line 3
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result v11
+    move-result v10
 
-    const/4 v12, 0x0
+    const/4 v11, 0x0
 
-    move v0, v12
+    move v0, v11
 
-    move v13, v0
+    move v12, v0
+
+    move v13, v12
 
     move v14, v13
 
-    move v15, v14
-
     :goto_0
-    const/4 v9, 0x1
+    const/4 v15, 0x1
 
-    if-ge v13, v11, :cond_5
+    if-ge v12, v10, :cond_5
 
     .line 4
-    invoke-virtual {v10, v13}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {v1, v12}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v2
 
     .line 5
     invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
 
-    move-result v1
+    move-result v3
 
-    const/16 v3, 0x8
+    const/16 v4, 0x8
 
-    if-ne v1, v3, :cond_0
+    if-ne v3, v4, :cond_0
 
     goto :goto_5
 
@@ -4980,42 +5023,36 @@
     :cond_0
     invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v1
+    move-result-object v3
 
-    check-cast v1, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
+    check-cast v3, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
 
     move/from16 v8, p6
 
     .line 7
-    invoke-virtual {v1, v8}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->isNestedScrollAccepted(I)Z
+    invoke-virtual {v3, v8}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->isNestedScrollAccepted(I)Z
 
-    move-result v3
+    move-result v4
 
-    if-nez v3, :cond_1
+    if-nez v4, :cond_1
 
     goto :goto_5
 
     .line 8
     :cond_1
-    invoke-virtual {v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
+    invoke-virtual {v3}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
 
-    move-result-object v1
+    move-result-object v3
 
-    if-eqz v1, :cond_4
+    if-eqz v3, :cond_4
 
     .line 9
-    iget-object v7, v10, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
+    iget-object v9, v1, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
 
-    aput v12, v7, v12
+    aput v11, v9, v11
 
     .line 10
-    aput v12, v7, v9
-
-    move-object v0, v1
-
-    move-object/from16 v1, p0
-
-    move-object/from16 v3, p1
+    aput v11, v9, v15
 
     move/from16 v4, p2
 
@@ -5023,106 +5060,96 @@
 
     move/from16 v6, p4
 
-    move-object/from16 v16, v7
-
     move/from16 v7, p5
 
-    move/from16 v8, p6
+    move-object v0, v3
 
-    move-object/from16 v9, v16
+    move-object/from16 v3, p1
 
     .line 11
     invoke-virtual/range {v0 .. v9}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;->onNestedScroll(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/view/View;IIIII[I)V
 
     .line 12
-    iget-object v0, v10, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
+    iget-object v0, v1, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
 
     if-lez p4, :cond_2
 
-    aget v0, v0, v12
+    aget v0, v0, v11
 
-    invoke-static {v14, v0}, Ljava/lang/Math;->max(II)I
+    invoke-static {v13, v0}, Ljava/lang/Math;->max(II)I
 
     move-result v0
 
     :goto_1
-    move v14, v0
+    move v13, v0
 
     goto :goto_2
 
     :cond_2
-    aget v0, v0, v12
+    aget v0, v0, v11
 
     .line 13
-    invoke-static {v14, v0}, Ljava/lang/Math;->min(II)I
+    invoke-static {v13, v0}, Ljava/lang/Math;->min(II)I
 
     move-result v0
 
     goto :goto_1
 
+    .line 14
     :goto_2
+    iget-object v0, v1, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
+
     if-lez p5, :cond_3
 
-    .line 14
-    iget-object v0, v10, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
+    aget v0, v0, v15
 
-    const/4 v1, 0x1
-
-    aget v0, v0, v1
-
-    invoke-static {v15, v0}, Ljava/lang/Math;->max(II)I
+    invoke-static {v14, v0}, Ljava/lang/Math;->max(II)I
 
     move-result v0
 
     :goto_3
-    move v15, v0
+    move v14, v0
 
     goto :goto_4
 
     :cond_3
-    const/4 v1, 0x1
-
-    iget-object v0, v10, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->mBehaviorConsumed:[I
-
-    aget v0, v0, v1
+    aget v0, v0, v15
 
     .line 15
-    invoke-static {v15, v0}, Ljava/lang/Math;->min(II)I
+    invoke-static {v14, v0}, Ljava/lang/Math;->min(II)I
 
     move-result v0
 
     goto :goto_3
 
     :goto_4
-    move v0, v1
+    move v0, v15
 
     :cond_4
     :goto_5
-    add-int/lit8 v13, v13, 0x1
+    add-int/lit8 v12, v12, 0x1
 
     goto :goto_0
 
-    :cond_5
-    move v1, v9
-
     .line 16
-    aget v2, p7, v12
+    :cond_5
+    aget v2, p7, v11
+
+    add-int/2addr v2, v13
+
+    aput v2, p7, v11
+
+    .line 17
+    aget v2, p7, v15
 
     add-int/2addr v2, v14
 
-    aput v2, p7, v12
-
-    .line 17
-    aget v2, p7, v1
-
-    add-int/2addr v2, v15
-
-    aput v2, p7, v1
+    aput v2, p7, v15
 
     if-eqz v0, :cond_6
 
     .line 18
-    invoke-virtual {v10, v1}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->onChildViewsChanged(I)V
+    invoke-virtual {v1, v15}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->onChildViewsChanged(I)V
 
     :cond_6
     return-void
@@ -5177,17 +5204,28 @@
 
     move-result v3
 
-    if-nez v3, :cond_0
+    if-nez v3, :cond_1
+
+    :cond_0
+    move-object v3, p0
+
+    move-object v5, p1
+
+    move-object v6, p2
+
+    move v7, p3
+
+    move v8, p4
 
     goto :goto_1
 
     .line 8
-    :cond_0
+    :cond_1
     invoke-virtual {v2}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
 
     move-result-object v2
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_0
 
     move-object v3, p0
 
@@ -5202,9 +5240,18 @@
     .line 9
     invoke-virtual/range {v2 .. v8}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;->onNestedScrollAccepted(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/view/View;Landroid/view/View;II)V
 
-    :cond_1
     :goto_1
     add-int/lit8 v1, v1, 0x1
+
+    move-object p0, v3
+
+    move-object p1, v5
+
+    move-object p2, v6
+
+    move p3, v7
+
+    move p4, v8
 
     goto :goto_0
 
@@ -5365,28 +5412,24 @@
 .end method
 
 .method public onStartNestedScroll(Landroid/view/View;Landroid/view/View;II)Z
-    .locals 14
-
-    move/from16 v7, p4
+    .locals 12
 
     .line 2
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result v8
+    move-result v7
 
-    const/4 v9, 0x0
+    const/4 v8, 0x0
+
+    move v9, v8
 
     move v10, v9
 
-    move v11, v10
-
     :goto_0
-    if-ge v10, v8, :cond_2
-
-    move-object v12, p0
+    if-ge v9, v7, :cond_2
 
     .line 3
-    invoke-virtual {p0, v10}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p0, v9}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object v2
 
@@ -5399,6 +5442,8 @@
 
     if-ne v0, v1, :cond_0
 
+    move/from16 v6, p4
+
     goto :goto_1
 
     .line 5
@@ -5407,12 +5452,12 @@
 
     move-result-object v0
 
-    move-object v13, v0
+    move-object v11, v0
 
-    check-cast v13, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
+    check-cast v11, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;
 
     .line 6
-    invoke-virtual {v13}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
+    invoke-virtual {v11}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->getBehavior()Landroidx/coordinatorlayout/widget/CoordinatorLayout$Behavior;
 
     move-result-object v0
 
@@ -5422,9 +5467,9 @@
 
     move-object v3, p1
 
-    move-object/from16 v4, p2
+    move-object v4, p2
 
-    move/from16 v5, p3
+    move v5, p3
 
     move/from16 v6, p4
 
@@ -5433,24 +5478,26 @@
 
     move-result v0
 
-    or-int/2addr v11, v0
+    or-int/2addr v10, v0
 
     .line 8
-    invoke-virtual {v13, v7, v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->setNestedScrollAccepted(IZ)V
+    invoke-virtual {v11, v6, v0}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->setNestedScrollAccepted(IZ)V
 
     goto :goto_1
 
-    .line 9
     :cond_1
-    invoke-virtual {v13, v7, v9}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->setNestedScrollAccepted(IZ)V
+    move/from16 v6, p4
+
+    .line 9
+    invoke-virtual {v11, v6, v8}, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->setNestedScrollAccepted(IZ)V
 
     :goto_1
-    add-int/lit8 v10, v10, 0x1
+    add-int/lit8 v9, v9, 0x1
 
     goto :goto_0
 
     :cond_2
-    return v11
+    return v10
 .end method
 
 .method public onStopNestedScroll(Landroid/view/View;)V
@@ -5542,7 +5589,7 @@
 
     move-object/from16 v1, p1
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getActionMasked()I
+    invoke-virtual {v1}, Landroid/view/MotionEvent;->getActionMasked()I
 
     move-result v2
 
@@ -5611,7 +5658,7 @@
 
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
-    move-result-wide v11
+    move-result-wide v9
 
     const/4 v15, 0x0
 
@@ -5621,7 +5668,7 @@
 
     const/4 v14, 0x0
 
-    move-wide v9, v11
+    move-wide v11, v9
 
     invoke-static/range {v9 .. v16}, Landroid/view/MotionEvent;->obtain(JJIFFI)Landroid/view/MotionEvent;
 
@@ -5636,16 +5683,21 @@
     invoke-virtual {v8}, Landroid/view/MotionEvent;->recycle()V
 
     :cond_4
-    if-eq v2, v4, :cond_5
+    if-eq v2, v4, :cond_6
 
     const/4 v1, 0x3
 
-    if-ne v2, v1, :cond_6
+    if-ne v2, v1, :cond_5
+
+    goto :goto_3
 
     :cond_5
-    invoke-direct {v0, v5}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->resetTouchBehaviors(Z)V
+    return v6
 
     :cond_6
+    :goto_3
+    invoke-direct {v0, v5}, Landroidx/coordinatorlayout/widget/CoordinatorLayout;->resetTouchBehaviors(Z)V
+
     return v6
 .end method
 
@@ -6002,12 +6054,11 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method

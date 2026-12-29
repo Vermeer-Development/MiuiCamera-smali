@@ -1,451 +1,516 @@
-.class public final synthetic LMi/a;
-.super Ljava/lang/Object;
+.class public LMi/a;
+.super Landroid/widget/PopupWindow;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final b:Landroid/content/Context;
 
-.field public final synthetic c:Ljava/lang/Object;
+.field public final c:I
+
+.field public d:Z
+
+.field public e:I
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 5
 
-    iput p1, p0, LMi/a;->a:I
+    const/4 v0, 0x0
 
-    iput-object p2, p0, LMi/a;->b:Ljava/lang/Object;
+    const/4 v1, 0x0
 
-    iput-object p3, p0, LMi/a;->c:Ljava/lang/Object;
+    invoke-direct {p0, p1, v0, v1, v1}, Landroid/widget/PopupWindow;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x2
+
+    iput v2, p0, LMi/a;->e:I
+
+    iput-object p1, p0, LMi/a;->b:Landroid/content/Context;
+
+    const/4 v2, 0x1
+
+    iput-boolean v2, p0, LMi/a;->d:Z
+
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v3
+
+    sget v4, LIi/c;->miuix_appcompat_arrow_popup_window_list_max_height:I
+
+    invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+
+    move-result v3
+
+    iput v3, p0, LMi/a;->c:I
+
+    invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    move-result-object p1
+
+    sget v3, LIi/f;->miuix_appcompat_arrow_popup_view:I
+
+    invoke-virtual {p1, v3, v0, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    iput-object p1, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    invoke-super {p0, p1}, Landroid/widget/PopupWindow;->setContentView(Landroid/view/View;)V
+
+    const/4 p1, -0x1
+
+    invoke-super {p0, p1}, Landroid/widget/PopupWindow;->setWidth(I)V
+
+    invoke-super {p0, p1}, Landroid/widget/PopupWindow;->setHeight(I)V
+
+    const/4 p1, 0x3
+
+    invoke-virtual {p0, p1}, Landroid/widget/PopupWindow;->setSoftInputMode(I)V
+
+    iget-object p1, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    invoke-virtual {p1, p0}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->setArrowPopupWindow(LMi/a;)V
+
+    iget-object p1, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    invoke-super {p0, p1}, Landroid/widget/PopupWindow;->setTouchInterceptor(Landroid/view/View$OnTouchListener;)V
+
+    iget-object p1, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    iget-object v3, p1, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->b:Landroidx/appcompat/widget/AppCompatImageView;
+
+    new-instance v4, LLi/a;
+
+    invoke-direct {v4, p1}, LLi/a;-><init>(Lmiuix/popupwidget/internal/widget/ArrowPopupView;)V
+
+    invoke-virtual {v3, v4}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
+
+    iget v4, p1, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->h0:I
+
+    int-to-float v4, v4
+
+    invoke-virtual {v3, v4}, Landroid/view/View;->setElevation(F)V
+
+    iget-object v3, p1, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->d:Lmiuix/popupwidget/internal/widget/ArrowPopupContentWrapper;
+
+    new-instance v4, LLi/b;
+
+    invoke-direct {v4, p1}, LLi/b;-><init>(Lmiuix/popupwidget/internal/widget/ArrowPopupView;)V
+
+    invoke-virtual {v3, v4}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
+
+    iget p1, p1, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->h0:I
+
+    int-to-float p1, p1
+
+    invoke-virtual {v3, p1}, Landroid/view/View;->setElevation(F)V
+
+    move-object p1, p0
+
+    check-cast p1, LMi/c;
+
+    const/16 v3, 0x1388
+
+    iput v3, p1, LMi/c;->g:I
+
+    invoke-virtual {p1, v2}, Landroid/widget/PopupWindow;->setFocusable(Z)V
+
+    iget-object v3, p1, LMi/a;->b:Landroid/content/Context;
+
+    invoke-static {v3}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    move-result-object v3
+
+    sget v4, LIi/f;->miuix_appcompat_guide_popup_content_view:I
+
+    invoke-virtual {v3, v4, v0, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/LinearLayout;
+
+    iput-object v0, p1, LMi/c;->f:Landroid/widget/LinearLayout;
+
+    invoke-virtual {p1, v0}, LMi/a;->setContentView(Landroid/view/View;)V
+
+    iget-object v0, p1, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget-object v0, p1, LMi/c;->f:Landroid/widget/LinearLayout;
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->setImportantForAccessibility(I)V
+
+    iget-object v0, p1, LMi/c;->f:Landroid/widget/LinearLayout;
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->setFocusableInTouchMode(Z)V
+
+    iget-object v0, p1, LMi/c;->f:Landroid/widget/LinearLayout;
+
+    new-instance v1, LMi/b;
+
+    invoke-direct {v1, p1}, LMi/b;-><init>(LMi/c;)V
+
+    invoke-static {v0, v1}, Landroidx/core/view/ViewCompat;->setAccessibilityDelegate(Landroid/view/View;Landroidx/core/view/AccessibilityDelegateCompat;)V
+
+    invoke-virtual {p0}, Landroid/widget/PopupWindow;->update()V
+
+    iget-object p1, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    iget p0, p0, LMi/a;->e:I
+
+    invoke-virtual {p1, p0}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->setLayoutRtlMode(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
+.method public final a()V
     .locals 11
 
-    const/4 v0, 0x0
+    iget-object p0, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
 
-    iget v1, p0, LMi/a;->a:I
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    packed-switch v1, :pswitch_data_0
+    iget-object v0, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->M:Landroid/view/animation/AnimationSet;
 
-    new-instance v1, Landroid/app/DownloadManager$Request;
+    if-eqz v0, :cond_0
 
-    iget-object v2, p0, LMi/a;->b:Ljava/lang/Object;
-
-    check-cast v2, Ljava/lang/String;
-
-    invoke-static {v2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
-
-    move-result-object v3
-
-    invoke-direct {v1, v3}, Landroid/app/DownloadManager$Request;-><init>(Landroid/net/Uri;)V
-
-    invoke-static {v2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Landroid/net/Uri;->getLastPathSegment()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_0
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v2
-
-    invoke-static {v2, v3}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
-
-    move-result-object v2
+    invoke-virtual {v0}, Landroid/view/animation/Animation;->cancel()V
 
     :cond_0
-    invoke-virtual {v1, v2}, Landroid/app/DownloadManager$Request;->setTitle(Ljava/lang/CharSequence;)Landroid/app/DownloadManager$Request;
+    new-instance v0, Landroid/view/animation/AnimationSet;
 
-    move-result-object v3
+    const/4 v1, 0x1
 
-    const/4 v4, 0x1
+    invoke-direct {v0, v1}, Landroid/view/animation/AnimationSet;-><init>(Z)V
 
-    invoke-virtual {v3, v4}, Landroid/app/DownloadManager$Request;->setNotificationVisibility(I)Landroid/app/DownloadManager$Request;
+    iput-object v0, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->M:Landroid/view/animation/AnimationSet;
 
-    move-result-object v3
+    const/4 v0, 0x2
 
-    sget-object v4, Landroid/os/Environment;->DIRECTORY_DOWNLOADS:Ljava/lang/String;
+    new-array v0, v0, [F
 
-    invoke-virtual {v3, v4, v2}, Landroid/app/DownloadManager$Request;->setDestinationInExternalPublicDir(Ljava/lang/String;Ljava/lang/String;)Landroid/app/DownloadManager$Request;
+    invoke-virtual {p0, v0}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->b([F)V
 
-    const-string/jumbo v2, "\ua494\ua49f\ua487\ua49e\ua49c\ua49f\ua491\ua494"
+    new-instance v2, Landroid/view/animation/ScaleAnimation;
 
-    const v3, -0x3265b10
+    const/4 v3, 0x0
 
-    invoke-static {v3, v2}, LHh/c;->o(ILjava/lang/String;)Ljava/lang/String;
+    aget v8, v0, v3
 
-    move-result-object v2
+    aget v10, v0, v1
 
-    iget-object p0, p0, LMi/a;->c:Ljava/lang/Object;
+    const/high16 v5, 0x3f800000    # 1.0f
 
-    check-cast p0, Landroid/content/Context;
+    const/4 v9, 0x0
 
-    invoke-virtual {p0, v2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    const/high16 v3, 0x3f800000    # 1.0f
 
-    move-result-object p0
+    const v4, 0x3f19999a    # 0.6f
 
-    check-cast p0, Landroid/app/DownloadManager;
+    const v6, 0x3f19999a    # 0.6f
 
-    const-string/jumbo v2, "\ua4b4\ua495\ua483\ua493\ua482\ua499\ua480\ua484\ua499\ua49f\ua49e\ua4a5\ua484\ua499\ua49c"
+    const/4 v7, 0x0
 
-    if-nez p0, :cond_1
+    invoke-direct/range {v2 .. v10}, Landroid/view/animation/ScaleAnimation;-><init>(FFFFIFIF)V
 
-    invoke-static {v3, v2}, LHh/c;->o(ILjava/lang/String;)Ljava/lang/String;
+    new-instance v0, Landroid/view/animation/AlphaAnimation;
 
-    move-result-object p0
+    const/high16 v1, 0x3f800000    # 1.0f
 
-    const-string/jumbo v1, "\ua4b4\ua49f\ua487\ua49e\ua49c\ua49f\ua491\ua494\ua4bd\ua491\ua49e\ua491\ua497\ua495\ua482\ua4d0\ua483\ua495\ua482\ua486\ua499\ua493\ua495\ua4d0\ua485\ua49e\ua491\ua486\ua491\ua499\ua49c\ua491\ua492\ua49c\ua495"
+    const/4 v3, 0x0
 
-    invoke-static {v3, v1}, LHh/c;->o(ILjava/lang/String;)Ljava/lang/String;
+    invoke-direct {v0, v1, v3}, Landroid/view/animation/AlphaAnimation;-><init>(FF)V
 
-    move-result-object v1
+    const-wide/16 v3, 0x96
 
-    new-array v0, v0, [Ljava/lang/Object;
+    invoke-virtual {v2, v3, v4}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v3, v4}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    goto :goto_0
+    iget-object v1, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->M:Landroid/view/animation/AnimationSet;
+
+    invoke-virtual {v1, v2}, Landroid/view/animation/AnimationSet;->addAnimation(Landroid/view/animation/Animation;)V
+
+    iget-boolean v1, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->q0:Z
+
+    if-eqz v1, :cond_1
+
+    iget-object v1, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->M:Landroid/view/animation/AnimationSet;
+
+    invoke-virtual {v1, v0}, Landroid/view/animation/AnimationSet;->addAnimation(Landroid/view/animation/Animation;)V
 
     :cond_1
-    invoke-static {v3, v2}, LHh/c;->o(ILjava/lang/String;)Ljava/lang/String;
+    iget-object v0, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->M:Landroid/view/animation/AnimationSet;
 
-    move-result-object v2
+    iget-object v1, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->k0:Lmiuix/popupwidget/internal/widget/ArrowPopupView$b;
 
-    const-string/jumbo v4, "\ua4b4\ua49f\ua487\ua49e\ua49c\ua49f\ua491\ua494\ua4bd\ua491\ua49e\ua491\ua497\ua495\ua482\ua4d0\ua495\ua49e\ua481\ua485\ua495\ua485\ua495\ua4d0\ua482\ua495\ua481\ua485\ua495\ua483\ua484\ua4de\ua4de\ua4de"
+    invoke-virtual {v0, v1}, Landroid/view/animation/Animation;->setAnimationListener(Landroid/view/animation/Animation$AnimationListener;)V
 
-    invoke-static {v3, v4}, LHh/c;->o(ILjava/lang/String;)Ljava/lang/String;
+    iget-object v0, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->M:Landroid/view/animation/AnimationSet;
 
-    move-result-object v3
+    new-instance v1, Landroid/view/animation/AccelerateInterpolator;
 
-    new-array v0, v0, [Ljava/lang/Object;
+    const/high16 v2, 0x40000000    # 2.0f
 
-    invoke-static {v2, v3, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-direct {v1, v2}, Landroid/view/animation/AccelerateInterpolator;-><init>(F)V
 
-    invoke-virtual {p0, v1}, Landroid/app/DownloadManager;->enqueue(Landroid/app/DownloadManager$Request;)J
+    invoke-virtual {v0, v1}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
 
-    :goto_0
-    return-void
+    iget-object v0, p0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->M:Landroid/view/animation/AnimationSet;
 
-    :pswitch_0
-    iget-object v0, p0, LMi/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Lmiuix/appcompat/app/Fragment;
-
-    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->isAdded()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_2
-
-    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v1
-
-    iget v0, v0, Lmiuix/appcompat/app/Fragment;->d:I
-
-    iget-object p0, p0, LMi/a;->c:Ljava/lang/Object;
-
-    check-cast p0, Landroid/view/View;
-
-    invoke-static {v1, p0, v0}, LLh/e;->a(Landroid/content/res/Resources;Landroid/view/View;I)V
-
-    :cond_2
-    return-void
-
-    :pswitch_1
-    iget-object v1, p0, LMi/a;->b:Ljava/lang/Object;
-
-    check-cast v1, Ljc/I;
-
-    iget-object p0, p0, LMi/a;->c:Ljava/lang/Object;
-
-    check-cast p0, Ljc/I$b;
-
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    const-string v2, "SDKInitHelper"
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    const-string v4, "processEvent: task started "
-
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    invoke-static {v2, v3, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v0, v1, Ljc/I;->b:Ljc/I$a;
-
-    sget-object v2, Ljc/I$b;->a:Ljc/I$b;
-
-    if-ne p0, v2, :cond_3
-
-    invoke-interface {v0}, Ljc/I$a;->a()V
-
-    goto :goto_1
-
-    :cond_3
-    invoke-interface {v0}, Ljc/I$a;->b()V
-
-    :goto_1
-    monitor-enter v1
-
-    :try_start_0
-    iget-object p0, v1, Ljc/I;->a:Ljava/util/LinkedList;
-
-    invoke-virtual {p0}, Ljava/util/LinkedList;->poll()Ljava/lang/Object;
-
-    invoke-virtual {v1}, Ljc/I;->b()V
-
-    monitor-exit v1
+    invoke-virtual {p0, v0}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
 
     return-void
+.end method
 
-    :catchall_0
-    move-exception p0
+.method public final b(I)V
+    .locals 0
 
-    monitor-exit v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    iget-object p0, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
 
-    throw p0
-
-    :pswitch_2
-    iget-object v0, p0, LMi/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Lcom/google/android/exoplayer2/util/NetworkTypeObserver;
-
-    iget-object p0, p0, LMi/a;->c:Ljava/lang/Object;
-
-    check-cast p0, Lcom/google/android/exoplayer2/util/NetworkTypeObserver$Listener;
-
-    invoke-static {v0, p0}, Lcom/google/android/exoplayer2/util/NetworkTypeObserver;->a(Lcom/google/android/exoplayer2/util/NetworkTypeObserver;Lcom/google/android/exoplayer2/util/NetworkTypeObserver$Listener;)V
+    invoke-virtual {p0, p1}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->setArrowMode(I)V
 
     return-void
+.end method
 
-    :pswitch_3
-    iget-object v0, p0, LMi/a;->b:Ljava/lang/Object;
+.method public final c(I)V
+    .locals 2
 
-    check-cast v0, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;
+    if-nez p1, :cond_0
 
-    iget-object p0, p0, LMi/a;->c:Ljava/lang/Object;
+    iget-object v0, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
 
-    check-cast p0, Landroid/view/View;
-
-    invoke-static {v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;->T6(Lcom/android/camera2/compat/theme/custom/mm/top/MainTopBar;Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_4
-    iget-object v0, p0, LMi/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Lcom/android/camera/module/VideoBase;
-
-    iget-object p0, p0, LMi/a;->c:Ljava/lang/Object;
-
-    check-cast p0, LV3/f0;
-
-    invoke-static {v0, p0}, Lcom/android/camera/module/VideoBase;->i8(Lcom/android/camera/module/VideoBase;LV3/f0;)V
-
-    return-void
-
-    :pswitch_5
-    iget-object v0, p0, LMi/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Lcom/android/camera/module/Camera2Module;
-
-    iget-object p0, p0, LMi/a;->c:Ljava/lang/Object;
-
-    check-cast p0, LZ5/a;
-
-    invoke-static {p0, v0}, Lcom/android/camera/module/Camera2Module;->Nb(LZ5/a;Lcom/android/camera/module/Camera2Module;)V
-
-    return-void
-
-    :pswitch_6
-    iget-object v0, p0, LMi/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Lcom/android/camera/fragment/top/FragmentTopConfig;
-
-    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->isAdded()Z
+    invoke-virtual {v0}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->getContentFrameWrapperBottomPadding()I
 
     move-result v0
 
-    if-eqz v0, :cond_4
+    iget-object v1, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
 
-    const/16 v0, 0x80
-
-    iget-object p0, p0, LMi/a;->c:Ljava/lang/Object;
-
-    check-cast p0, Landroid/widget/ImageView;
-
-    invoke-virtual {p0, v0}, Landroid/view/View;->sendAccessibilityEvent(I)V
-
-    :cond_4
-    return-void
-
-    :pswitch_7
-    iget-object v0, p0, LMi/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Landroidx/lifecycle/DispatchQueue;
-
-    iget-object p0, p0, LMi/a;->c:Ljava/lang/Object;
-
-    check-cast p0, Ljava/lang/Runnable;
-
-    invoke-static {v0, p0}, Landroidx/lifecycle/DispatchQueue;->a(Landroidx/lifecycle/DispatchQueue;Ljava/lang/Runnable;)V
-
-    return-void
-
-    :pswitch_8
-    sget-object v0, Lmiuix/recyclerview/card/CardDefaultItemAnimator;->l:Landroid/animation/TimeInterpolator;
-
-    iget-object v0, p0, LMi/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Lmiuix/recyclerview/card/CardDefaultItemAnimator;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    iget-object p0, p0, LMi/a;->c:Ljava/lang/Object;
-
-    check-cast p0, Ljava/util/ArrayList;
-
-    invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    move-result-object v8
-
-    :goto_2
-    invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
+    invoke-virtual {v1}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->getContentFrameWrapperTopPadding()I
 
     move-result v1
 
-    if-eqz v1, :cond_7
+    add-int/2addr v1, v0
 
-    invoke-interface {v8}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    sub-int/2addr p1, v1
 
-    move-result-object v1
+    :cond_0
+    iget-object v0, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
 
-    check-cast v1, Lmiuix/recyclerview/card/CardDefaultItemAnimator$b;
+    iget-object v0, v0, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->f:Landroidx/appcompat/widget/AppCompatTextView;
 
-    iget-object v3, v1, Lmiuix/recyclerview/card/CardDefaultItemAnimator$b;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    invoke-virtual {v0}, Landroidx/appcompat/widget/AppCompatTextView;->getText()Ljava/lang/CharSequence;
 
-    iget-object v5, v3, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    move-result-object v0
 
-    iget v2, v1, Lmiuix/recyclerview/card/CardDefaultItemAnimator$b;->d:I
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    iget v4, v1, Lmiuix/recyclerview/card/CardDefaultItemAnimator$b;->b:I
+    move-result v0
 
-    sub-int v4, v2, v4
+    if-nez v0, :cond_1
 
-    iget v2, v1, Lmiuix/recyclerview/card/CardDefaultItemAnimator$b;->e:I
+    iget-object v0, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
 
-    iget v1, v1, Lmiuix/recyclerview/card/CardDefaultItemAnimator$b;->c:I
+    invoke-virtual {v0}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->getTitleHeight()I
 
-    sub-int v6, v2, v1
+    move-result v0
+
+    sub-int/2addr p1, v0
+
+    :cond_1
+    iget-object v0, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    invoke-virtual {v0}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->getContentView()Landroid/view/View;
+
+    move-result-object v0
+
+    instance-of v1, v0, Landroid/widget/ListView;
+
+    if-eqz v1, :cond_2
+
+    iget p0, p0, LMi/a;->c:I
+
+    if-le p1, p0, :cond_2
+
+    move p1, p0
+
+    :cond_2
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object p0
+
+    iput p1, p0, Landroid/view/ViewGroup$LayoutParams;->height:I
+
+    invoke-virtual {v0, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    :cond_3
+    return-void
+.end method
+
+.method public d(ILandroid/view/View;I)V
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public final getContentView()Landroid/view/View;
+    .locals 0
+
+    iget-object p0, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    invoke-virtual {p0}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->getContentView()Landroid/view/View;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final getHeight()I
+    .locals 0
+
+    iget-object p0, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    invoke-virtual {p0}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->getContentView()Landroid/view/View;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result p0
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final getWidth()I
+    .locals 0
+
+    iget-object p0, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    invoke-virtual {p0}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->getContentView()Landroid/view/View;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
+
+    move-result p0
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final setContentView(Landroid/view/View;)V
+    .locals 0
+
+    iget-object p0, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    invoke-virtual {p0, p1}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->setContentView(Landroid/view/View;)V
+
+    return-void
+.end method
+
+.method public final setHeight(I)V
+    .locals 0
+
+    invoke-virtual {p0, p1}, LMi/a;->c(I)V
+
+    return-void
+.end method
+
+.method public final setTouchInterceptor(Landroid/view/View$OnTouchListener;)V
+    .locals 0
+
+    iget-object p0, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    invoke-virtual {p0, p1}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->setTouchInterceptor(Landroid/view/View$OnTouchListener;)V
+
+    return-void
+.end method
+
+.method public final setWidth(I)V
+    .locals 1
+
+    iget-object p0, p0, LMi/a;->a:Lmiuix/popupwidget/internal/widget/ArrowPopupView;
+
+    invoke-virtual {p0}, Lmiuix/popupwidget/internal/widget/ArrowPopupView;->getContentView()Landroid/view/View;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    iput p1, v0, Landroid/view/ViewGroup$LayoutParams;->width:I
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final showAsDropDown(Landroid/view/View;II)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p2, p1, p3}, LMi/a;->d(ILandroid/view/View;I)V
+
+    return-void
+.end method
+
+.method public final showAsDropDown(Landroid/view/View;III)V
+    .locals 0
+
+    .line 2
+    invoke-virtual {p0, p2, p1, p3}, LMi/a;->d(ILandroid/view/View;I)V
+
+    return-void
+.end method
+
+.method public final update(IIIIZ)V
+    .locals 6
+
+    const/4 v3, -0x2
+
+    const/4 v4, -0x2
 
     const/4 v1, 0x0
 
-    if-eqz v4, :cond_5
+    const/4 v2, 0x0
 
-    invoke-virtual {v5}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+    move-object v0, p0
 
-    move-result-object v2
+    move v5, p5
 
-    invoke-virtual {v2, v1}, Landroid/view/ViewPropertyAnimator;->translationX(F)Landroid/view/ViewPropertyAnimator;
+    invoke-super/range {v0 .. v5}, Landroid/widget/PopupWindow;->update(IIIIZ)V
 
-    :cond_5
-    if-eqz v6, :cond_6
-
-    invoke-virtual {v5}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v1}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
-
-    :cond_6
-    invoke-virtual {v5}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
-    move-result-object v7
-
-    iget-object v1, v0, Lmiuix/recyclerview/card/CardDefaultItemAnimator;->i:Ljava/util/ArrayList;
-
-    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    sget-object v1, Lmiuix/recyclerview/card/CardDefaultItemAnimator;->m:Lmiuix/animation/utils/EaseManager$SpringInterpolator;
-
-    invoke-virtual {v7, v1}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
-
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->getMoveDuration()J
-
-    move-result-wide v1
-
-    invoke-virtual {v7, v1, v2}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
-
-    move-result-object v9
-
-    new-instance v10, LMi/d;
-
-    move-object v1, v10
-
-    move-object v2, v0
-
-    invoke-direct/range {v1 .. v7}, LMi/d;-><init>(Lmiuix/recyclerview/card/CardDefaultItemAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILandroid/view/View;ILandroid/view/ViewPropertyAnimator;)V
-
-    invoke-virtual {v9, v10}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroid/view/ViewPropertyAnimator;->start()V
-
-    goto :goto_2
-
-    :cond_7
-    invoke-virtual {p0}, Ljava/util/ArrayList;->clear()V
-
-    iget-object v0, v0, Lmiuix/recyclerview/card/CardDefaultItemAnimator;->f:Ljava/util/ArrayList;
-
-    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p4}, LMi/a;->c(I)V
 
     return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

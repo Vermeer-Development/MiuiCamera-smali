@@ -51,13 +51,13 @@
 
     invoke-virtual {v1, p0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
-    iget-boolean p0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->v0:Z
+    iget-boolean p0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->u0:Z
 
     if-eqz p0, :cond_0
 
-    iput-boolean v0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->v0:Z
+    iput-boolean v0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->u0:Z
 
-    iget p0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->u0:I
+    iget p0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->t0:I
 
     invoke-virtual {v1}, Landroid/view/View;->getRight()I
 
@@ -70,17 +70,17 @@
     invoke-virtual {v1, v0, p0, v2, v3}, Landroid/view/View;->invalidate(IIII)V
 
     :cond_0
-    iget-boolean p0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->w0:Z
+    iget-boolean p0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->v0:Z
 
     if-eqz p0, :cond_1
 
-    iput-boolean v0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->w0:Z
+    iput-boolean v0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->v0:Z
 
     invoke-virtual {v1}, Landroid/view/View;->getRight()I
 
     move-result p0
 
-    iget v2, v1, Lmiuix/pickerwidget/widget/NumberPicker;->t0:I
+    iget v2, v1, Lmiuix/pickerwidget/widget/NumberPicker;->s0:I
 
     invoke-virtual {v1, v0, v0, p0, v2}, Landroid/view/View;->invalidate(IIII)V
 
@@ -89,35 +89,35 @@
 .end method
 
 .method public final run()V
-    .locals 5
+    .locals 7
 
     iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker$h;->b:I
 
-    const/4 v1, 0x2
+    iget-object v1, p0, Lmiuix/pickerwidget/widget/NumberPicker$h;->c:Lmiuix/pickerwidget/widget/NumberPicker;
 
-    const/4 v2, 0x0
+    const/4 v2, 0x2
 
-    const/4 v3, 0x1
+    const/4 v3, 0x0
 
-    iget-object v4, p0, Lmiuix/pickerwidget/widget/NumberPicker$h;->c:Lmiuix/pickerwidget/widget/NumberPicker;
+    const/4 v4, 0x1
 
-    if-eq v0, v3, :cond_5
+    if-eq v0, v4, :cond_5
 
-    if-eq v0, v1, :cond_0
+    if-eq v0, v2, :cond_0
 
     goto :goto_0
 
     :cond_0
     iget v0, p0, Lmiuix/pickerwidget/widget/NumberPicker$h;->a:I
 
-    if-eq v0, v3, :cond_3
+    if-eq v0, v4, :cond_3
 
-    if-eq v0, v1, :cond_1
+    if-eq v0, v2, :cond_1
 
     goto :goto_0
 
     :cond_1
-    iget-boolean v0, v4, Lmiuix/pickerwidget/widget/NumberPicker;->w0:Z
+    iget-boolean v0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->v0:Z
 
     if-nez v0, :cond_2
 
@@ -125,31 +125,31 @@
 
     move-result v0
 
-    int-to-long v0, v0
+    int-to-long v5, v0
 
-    invoke-virtual {v4, p0, v0, v1}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+    invoke-virtual {v1, p0, v5, v6}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
     :cond_2
-    iget-boolean p0, v4, Lmiuix/pickerwidget/widget/NumberPicker;->w0:Z
+    iget-boolean p0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->v0:Z
 
-    xor-int/2addr p0, v3
+    xor-int/2addr p0, v4
 
     int-to-byte p0, p0
 
-    iput-boolean p0, v4, Lmiuix/pickerwidget/widget/NumberPicker;->w0:Z
+    iput-boolean p0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->v0:Z
 
-    invoke-virtual {v4}, Landroid/view/View;->getRight()I
+    invoke-virtual {v1}, Landroid/view/View;->getRight()I
 
     move-result p0
 
-    iget v0, v4, Lmiuix/pickerwidget/widget/NumberPicker;->t0:I
+    iget v0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->s0:I
 
-    invoke-virtual {v4, v2, v2, p0, v0}, Landroid/view/View;->invalidate(IIII)V
+    invoke-virtual {v1, v3, v3, p0, v0}, Landroid/view/View;->invalidate(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
-    iget-boolean v0, v4, Lmiuix/pickerwidget/widget/NumberPicker;->v0:Z
+    iget-boolean v0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->u0:Z
 
     if-nez v0, :cond_4
 
@@ -157,70 +157,70 @@
 
     move-result v0
 
-    int-to-long v0, v0
+    int-to-long v5, v0
 
-    invoke-virtual {v4, p0, v0, v1}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+    invoke-virtual {v1, p0, v5, v6}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
     :cond_4
-    iget-boolean p0, v4, Lmiuix/pickerwidget/widget/NumberPicker;->v0:Z
+    iget-boolean p0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->u0:Z
 
-    xor-int/2addr p0, v3
+    xor-int/2addr p0, v4
 
     int-to-byte p0, p0
 
-    iput-boolean p0, v4, Lmiuix/pickerwidget/widget/NumberPicker;->v0:Z
+    iput-boolean p0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->u0:Z
 
-    iget p0, v4, Lmiuix/pickerwidget/widget/NumberPicker;->u0:I
+    iget p0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->t0:I
 
-    invoke-virtual {v4}, Landroid/view/View;->getRight()I
+    invoke-virtual {v1}, Landroid/view/View;->getRight()I
 
     move-result v0
 
-    invoke-virtual {v4}, Landroid/view/View;->getBottom()I
+    invoke-virtual {v1}, Landroid/view/View;->getBottom()I
 
-    move-result v1
+    move-result v2
 
-    invoke-virtual {v4, v2, p0, v0, v1}, Landroid/view/View;->invalidate(IIII)V
+    invoke-virtual {v1, v3, p0, v0, v2}, Landroid/view/View;->invalidate(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     iget p0, p0, Lmiuix/pickerwidget/widget/NumberPicker$h;->a:I
 
-    if-eq p0, v3, :cond_7
+    if-eq p0, v4, :cond_7
 
-    if-eq p0, v1, :cond_6
+    if-eq p0, v2, :cond_6
 
-    goto :goto_0
+    :goto_0
+    return-void
 
     :cond_6
-    iput-boolean v3, v4, Lmiuix/pickerwidget/widget/NumberPicker;->w0:Z
+    iput-boolean v4, v1, Lmiuix/pickerwidget/widget/NumberPicker;->v0:Z
 
-    invoke-virtual {v4}, Landroid/view/View;->getRight()I
+    invoke-virtual {v1}, Landroid/view/View;->getRight()I
 
     move-result p0
 
-    iget v0, v4, Lmiuix/pickerwidget/widget/NumberPicker;->t0:I
+    iget v0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->s0:I
 
-    invoke-virtual {v4, v2, v2, p0, v0}, Landroid/view/View;->invalidate(IIII)V
+    invoke-virtual {v1, v3, v3, p0, v0}, Landroid/view/View;->invalidate(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_7
-    iput-boolean v3, v4, Lmiuix/pickerwidget/widget/NumberPicker;->v0:Z
+    iput-boolean v4, v1, Lmiuix/pickerwidget/widget/NumberPicker;->u0:Z
 
-    iget p0, v4, Lmiuix/pickerwidget/widget/NumberPicker;->u0:I
+    iget p0, v1, Lmiuix/pickerwidget/widget/NumberPicker;->t0:I
 
-    invoke-virtual {v4}, Landroid/view/View;->getRight()I
+    invoke-virtual {v1}, Landroid/view/View;->getRight()I
 
     move-result v0
 
-    invoke-virtual {v4}, Landroid/view/View;->getBottom()I
+    invoke-virtual {v1}, Landroid/view/View;->getBottom()I
 
-    move-result v1
+    move-result v2
 
-    invoke-virtual {v4, v2, p0, v0, v1}, Landroid/view/View;->invalidate(IIII)V
+    invoke-virtual {v1, v3, p0, v0, v2}, Landroid/view/View;->invalidate(IIII)V
 
-    :goto_0
     return-void
 .end method

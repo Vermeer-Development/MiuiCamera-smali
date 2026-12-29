@@ -92,14 +92,13 @@
 
     aget-byte p0, v0, p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-static {p0}, Ljava/lang/Character;->getDirectionality(C)B
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -410,9 +409,9 @@
 
     invoke-direct {p0}, Landroidx/core/text/BidiFormatter$DirectionalityEstimator;->skipTagBackward()B
 
-    move-result v0
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/16 v2, 0x3b
@@ -421,10 +420,11 @@
 
     invoke-direct {p0}, Landroidx/core/text/BidiFormatter$DirectionalityEstimator;->skipEntityBackward()B
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_2
-    :goto_0
     return v0
 .end method
 
@@ -496,9 +496,9 @@
 
     invoke-direct {p0}, Landroidx/core/text/BidiFormatter$DirectionalityEstimator;->skipTagForward()B
 
-    move-result v0
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/16 v2, 0x26
@@ -507,10 +507,11 @@
 
     invoke-direct {p0}, Landroidx/core/text/BidiFormatter$DirectionalityEstimator;->skipEntityForward()B
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_2
-    :goto_0
     return v0
 .end method
 

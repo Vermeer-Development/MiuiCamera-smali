@@ -17,18 +17,18 @@
     d2 = {
         "Lcom/google/firebase/sessions/settings/SettingsProvider;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "updateSettings",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "",
         "isSettingsStale",
         "()Z",
         "getSessionEnabled",
         "()Ljava/lang/Boolean;",
         "sessionEnabled",
-        "LRg/a;",
+        "LUg/a;",
         "getSessionRestartTimeout-FghU774",
-        "()LRg/a;",
+        "()LUg/a;",
         "sessionRestartTimeout",
         "",
         "getSamplingRate",
@@ -53,19 +53,19 @@
 .method public abstract getSessionEnabled()Ljava/lang/Boolean;
 .end method
 
-.method public abstract getSessionRestartTimeout-FghU774()LRg/a;
+.method public abstract getSessionRestartTimeout-FghU774()LUg/a;
 .end method
 
 .method public abstract isSettingsStale()Z
 .end method
 
-.method public abstract updateSettings(Lof/e;)Ljava/lang/Object;
+.method public abstract updateSettings(Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }

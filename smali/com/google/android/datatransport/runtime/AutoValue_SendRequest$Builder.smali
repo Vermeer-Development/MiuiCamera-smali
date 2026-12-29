@@ -72,7 +72,7 @@
 
     const-string v1, " transportName"
 
-    invoke-static {v0, v1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -83,7 +83,7 @@
 
     const-string v1, " event"
 
-    invoke-static {v0, v1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -94,7 +94,7 @@
 
     const-string v1, " transformer"
 
-    invoke-static {v0, v1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -105,7 +105,7 @@
 
     const-string v1, " encoding"
 
-    invoke-static {v0, v1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -116,7 +116,7 @@
 
     if-eqz v1, :cond_5
 
-    new-instance v0, Lcom/google/android/datatransport/runtime/AutoValue_SendRequest;
+    new-instance v2, Lcom/google/android/datatransport/runtime/AutoValue_SendRequest;
 
     iget-object v3, p0, Lcom/google/android/datatransport/runtime/AutoValue_SendRequest$Builder;->transportContext:Lcom/google/android/datatransport/runtime/TransportContext;
 
@@ -130,11 +130,9 @@
 
     const/4 v8, 0x0
 
-    move-object v2, v0
-
     invoke-direct/range {v2 .. v8}, Lcom/google/android/datatransport/runtime/AutoValue_SendRequest;-><init>(Lcom/google/android/datatransport/runtime/TransportContext;Ljava/lang/String;Lcom/google/android/datatransport/Event;Lcom/google/android/datatransport/Transformer;Lcom/google/android/datatransport/Encoding;Lcom/google/android/datatransport/runtime/AutoValue_SendRequest$1;)V
 
-    return-object v0
+    return-object v2
 
     :cond_5
     new-instance p0, Ljava/lang/IllegalStateException;

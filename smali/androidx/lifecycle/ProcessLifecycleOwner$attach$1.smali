@@ -24,7 +24,7 @@
         "activity",
         "Landroid/os/Bundle;",
         "savedInstanceState",
-        "Lkf/A;",
+        "Lnf/x;",
         "onActivityPreCreated",
         "(Landroid/app/Activity;Landroid/os/Bundle;)V",
         "onActivityCreated",

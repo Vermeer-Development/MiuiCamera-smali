@@ -32,7 +32,7 @@
         "(I)V",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "db",
-        "Lkf/A;",
+        "Lnf/x;",
         "dropAllTables",
         "(Landroidx/sqlite/db/SupportSQLiteDatabase;)V",
         "createAllTables",

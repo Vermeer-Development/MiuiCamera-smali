@@ -28,10 +28,6 @@
 
 .method public final contains(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Ljava/util/Map$Entry;
 
@@ -65,10 +61,6 @@
 
 .method public final remove(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Ljava/util/Map$Entry;
 

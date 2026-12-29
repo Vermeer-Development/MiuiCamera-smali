@@ -145,7 +145,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/material/shape/ShapePath;->getCurrentShadowAngle()F
@@ -166,6 +166,7 @@
 
     if-lez v1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -476,14 +477,12 @@
 .end method
 
 .method public cubicToPoint(FFFFFF)V
-    .locals 8
+    .locals 7
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x15
     .end annotation
 
-    new-instance v7, Lcom/google/android/material/shape/ShapePath$PathCubicOperation;
-
-    move-object v0, v7
+    new-instance v0, Lcom/google/android/material/shape/ShapePath$PathCubicOperation;
 
     move v1, p1
 
@@ -501,15 +500,15 @@
 
     iget-object p1, p0, Lcom/google/android/material/shape/ShapePath;->operations:Ljava/util/List;
 
-    invoke-interface {p1, v7}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     const/4 p1, 0x1
 
     iput-boolean p1, p0, Lcom/google/android/material/shape/ShapePath;->containsIncompatibleShadowOp:Z
 
-    invoke-direct {p0, p5}, Lcom/google/android/material/shape/ShapePath;->setEndX(F)V
+    invoke-direct {p0, v5}, Lcom/google/android/material/shape/ShapePath;->setEndX(F)V
 
-    invoke-direct {p0, p6}, Lcom/google/android/material/shape/ShapePath;->setEndY(F)V
+    invoke-direct {p0, v6}, Lcom/google/android/material/shape/ShapePath;->setEndY(F)V
 
     return-void
 .end method

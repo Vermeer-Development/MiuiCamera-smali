@@ -82,13 +82,10 @@
 
     if-ne p0, p1, :cond_5
 
-    goto :goto_0
+    return v0
 
     :cond_5
-    move v0, v1
-
-    :goto_0
-    return v0
+    return v1
 .end method
 
 .method public final hashCode()I
@@ -152,7 +149,7 @@
 
     const/16 v1, 0x7d
 
-    invoke-static {v0, p0, v1}, LA/S;->i(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 

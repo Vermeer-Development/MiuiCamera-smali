@@ -28,7 +28,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/o;->a:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;->Mj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;)V
+    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;->Nj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;)V
 
     return-void
 .end method

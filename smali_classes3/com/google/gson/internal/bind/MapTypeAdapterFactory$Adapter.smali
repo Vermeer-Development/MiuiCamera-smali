@@ -301,7 +301,7 @@
     new-instance p0, Lcom/google/gson/JsonSyntaxException;
 
     .line 15
-    invoke-static {v0, v3}, LA/Q;->j(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v3}, LAc/N;->e(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -314,7 +314,7 @@
     :cond_2
     invoke-virtual {p1}, Lcom/google/gson/stream/JsonReader;->endArray()V
 
-    goto :goto_2
+    return-object v1
 
     .line 18
     :cond_3
@@ -361,7 +361,7 @@
     new-instance p0, Lcom/google/gson/JsonSyntaxException;
 
     .line 25
-    invoke-static {v0, v3}, LA/Q;->j(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v3}, LAc/N;->e(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -374,7 +374,6 @@
     :cond_5
     invoke-virtual {p1}, Lcom/google/gson/stream/JsonReader;->endObject()V
 
-    :goto_2
     return-object v1
 .end method
 
@@ -620,7 +619,7 @@
     :cond_6
     invoke-virtual {p1}, Lcom/google/gson/stream/JsonWriter;->endArray()Lcom/google/gson/stream/JsonWriter;
 
-    goto :goto_6
+    return-void
 
     .line 23
     :cond_7
@@ -665,6 +664,5 @@
     :cond_8
     invoke-virtual {p1}, Lcom/google/gson/stream/JsonWriter;->endObject()Lcom/google/gson/stream/JsonWriter;
 
-    :goto_6
     return-void
 .end method

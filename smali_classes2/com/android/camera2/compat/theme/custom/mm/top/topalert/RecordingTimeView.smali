@@ -58,16 +58,16 @@
     invoke-direct {p0, p1, p2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 3
-    sget-boolean p2, LG7/b;->i:Z
+    sget-boolean p2, LI7/c;->i:Z
 
     .line 4
-    sget-object p2, LG7/b$b;->a:LG7/b;
+    sget-object p2, LI7/c$b;->a:LI7/c;
 
     .line 5
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 6
-    sget-boolean v0, Lt6/b;->j:Z
+    sget-boolean v0, Lv6/b;->j:Z
 
     if-eqz v0, :cond_0
 
@@ -75,7 +75,7 @@
 
     .line 7
     :cond_0
-    iget-object p2, p2, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p2, p2, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -149,7 +149,7 @@
 
     move-result-object v3
 
-    const v4, 0x7f08060f
+    const v4, 0x7f080610
 
     const/4 v5, 0x0
 
@@ -187,19 +187,19 @@
     move-result-object p0
 
     .line 18
-    invoke-static {p1, p0}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     .line 19
-    invoke-static {p2, p0}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {p2, p0}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     .line 20
-    invoke-static {v0, p0}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v0, p0}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     .line 21
-    invoke-static {v1, p0}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v1, p0}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     .line 22
-    invoke-static {v2, p0}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v2, p0}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -235,9 +235,9 @@
 .method private setTimeContentDescription(Landroid/widget/TextView;Ljava/lang/String;)V
     .locals 1
 
-    sget-object p0, LA/t2;->f:LA/t2;
+    sget-object p0, LC/a2;->f:LC/a2;
 
-    iget-boolean p0, p0, LA/t2;->d:Z
+    iget-boolean p0, p0, LC/a2;->d:Z
 
     if-eqz p0, :cond_0
 
@@ -354,22 +354,21 @@
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/topalert/RecordingTimeView;->videoRecordTimeStyle()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/topalert/RecordingTimeView;->timerBurstTimeStyle()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/topalert/RecordingTimeView;->miLiveMasterTimeStyle()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/topalert/RecordingTimeView;->fastmotionTimeStyle()V
 
-    :goto_0
     return-void
 .end method
 
@@ -382,7 +381,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topalert/RecordingTimeView;->mAlertRecordingText:Landroid/widget/TextView;
@@ -408,5 +407,6 @@
     invoke-virtual {p0, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method

@@ -7,7 +7,7 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
+.annotation runtime Lcom/google/common/reflect/ElementTypesAreNonnullByDefault;
 .end annotation
 
 .annotation runtime Lcom/google/errorprone/annotations/DoNotMock;
@@ -36,9 +36,6 @@
             "TT;>;)TT;"
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 .end method
 
 .method public abstract getInstance(Ljava/lang/Class;)Ljava/lang/Object;
@@ -49,14 +46,11 @@
             "TT;>;)TT;"
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 .end method
 
 .method public abstract putInstance(Lcom/google/common/reflect/TypeToken;Ljava/lang/Object;)Ljava/lang/Object;
     .param p2    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
+        .annotation runtime Lcom/google/common/reflect/ParametricNullness;
         .end annotation
     .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
@@ -69,14 +63,11 @@
             "TT;>;TT;)TT;"
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 .end method
 
 .method public abstract putInstance(Ljava/lang/Class;Ljava/lang/Object;)Ljava/lang/Object;
     .param p2    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
+        .annotation runtime Lcom/google/common/reflect/ParametricNullness;
         .end annotation
     .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
@@ -88,8 +79,5 @@
             "Ljava/lang/Class<",
             "TT;>;TT;)TT;"
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
     .end annotation
 .end method

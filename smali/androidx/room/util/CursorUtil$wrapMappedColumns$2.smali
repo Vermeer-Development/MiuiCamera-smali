@@ -83,7 +83,7 @@
 
     const/4 v7, 0x1
 
-    invoke-static {v5, p1, v7}, LQg/l;->B(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v5, p1, v7}, LTg/l;->q(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v5
 

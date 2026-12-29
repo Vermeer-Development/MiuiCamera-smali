@@ -23,7 +23,7 @@
 .method static constructor <clinit>()V
     .locals 7
 
-    const-string/jumbo v0, "sys.haptic.version"
+    const-string v0, "sys.haptic.version"
 
     const-string v1, "1.0"
 
@@ -292,7 +292,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-static {p1, p0}, Lmiuix/view/HapticCompat;->performHapticFeedback(Landroid/view/View;I)Z
@@ -314,6 +314,7 @@
 
     if-nez p0, :cond_2
 
+    :goto_0
     return-void
 
     :cond_2
@@ -395,7 +396,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lwh/a;->a(Ljava/lang/String;)V
+    invoke-static {v0}, LAh/a;->a(Ljava/lang/String;)V
 
     invoke-virtual {p0, p1}, Landroid/view/View;->performHapticFeedback(I)Z
 
@@ -493,13 +494,12 @@
 
     invoke-interface {p0, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     .line 3
     :cond_0
     invoke-static {p0, p1}, Lmiuix/view/HapticCompat;->performHapticFeedback(Landroid/view/View;I)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -530,7 +530,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 6
     :cond_0
@@ -555,6 +555,7 @@
 
     if-nez p1, :cond_2
 
+    :goto_0
     return-void
 
     .line 9

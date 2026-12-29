@@ -64,7 +64,7 @@
 
 .field private mWorkDatabase:Landroidx/work/impl/WorkDatabase;
 
-.field private final mWorkManagerScope:LSg/E;
+.field private final mWorkManagerScope:LVg/E;
 
 .field private mWorkTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
 
@@ -188,11 +188,11 @@
 
     iput-object p5, p0, Landroidx/work/impl/WorkManagerImpl;->mSchedulers:Ljava/util/List;
 
-    invoke-static {p3}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManagerScope(Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)LSg/E;
+    invoke-static {p3}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManagerScope(Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)LVg/E;
 
     move-result-object p6
 
-    iput-object p6, p0, Landroidx/work/impl/WorkManagerImpl;->mWorkManagerScope:LSg/E;
+    iput-object p6, p0, Landroidx/work/impl/WorkManagerImpl;->mWorkManagerScope:LVg/E;
 
     new-instance p7, Landroidx/work/impl/utils/PreferenceUtils;
 
@@ -222,7 +222,7 @@
 
     iget-object p0, p0, Landroidx/work/impl/WorkManagerImpl;->mContext:Landroid/content/Context;
 
-    invoke-static {p6, p0, p2, p4}, Landroidx/work/impl/UnfinishedWorkListenerKt;->maybeLaunchUnfinishedWorkListener(LSg/E;Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/WorkDatabase;)V
+    invoke-static {p6, p0, p2, p4}, Landroidx/work/impl/UnfinishedWorkListenerKt;->maybeLaunchUnfinishedWorkListener(LVg/E;Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/WorkDatabase;)V
 
     return-void
 
@@ -236,10 +236,10 @@
     throw p0
 .end method
 
-.method public static synthetic a(Landroidx/work/impl/WorkManagerImpl;)Lkf/A;
+.method public static synthetic a(Landroidx/work/impl/WorkManagerImpl;)Lnf/x;
     .locals 0
 
-    invoke-direct {p0}, Landroidx/work/impl/WorkManagerImpl;->lambda$rescheduleEligibleWork$0()Lkf/A;
+    invoke-direct {p0}, Landroidx/work/impl/WorkManagerImpl;->lambda$rescheduleEligibleWork$0()Lnf/x;
 
     move-result-object p0
 
@@ -484,16 +484,15 @@
 
     const/4 v0, 0x1
 
-    goto :goto_0
+    return v0
 
     :cond_0
     const/4 v0, 0x0
 
-    :goto_0
     return v0
 .end method
 
-.method private synthetic lambda$rescheduleEligibleWork$0()Lkf/A;
+.method private synthetic lambda$rescheduleEligibleWork$0()Lnf/x;
     .locals 2
 
     invoke-virtual {p0}, Landroidx/work/impl/WorkManagerImpl;->getApplicationContext()Landroid/content/Context;
@@ -526,7 +525,7 @@
 
     invoke-static {v0, v1, p0}, Landroidx/work/impl/Schedulers;->schedule(Landroidx/work/Configuration;Landroidx/work/impl/WorkDatabase;Ljava/util/List;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -602,7 +601,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -617,7 +616,6 @@
 
     invoke-virtual {v0, v1, v2, p0}, Landroidx/work/Logger;->debug(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1042,15 +1040,15 @@
 
     invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v1, LAd/h;
+    new-instance v1, LCd/e;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x3
 
-    invoke-direct {v1, v0, v2}, LAd/h;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, v2}, LCd/e;-><init>(Ljava/lang/Object;I)V
 
     const-string v0, "getLastCancelAllTimeMillis"
 
-    invoke-static {p0, v0, v1}, Landroidx/work/ListenableFutureKt;->executeAsync(Ljava/util/concurrent/Executor;Ljava/lang/String;Lzf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {p0, v0, v1}, Landroidx/work/ListenableFutureKt;->executeAsync(Ljava/util/concurrent/Executor;Ljava/lang/String;LCf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 
@@ -1278,7 +1276,7 @@
     return-object p0
 .end method
 
-.method public getWorkInfoByIdFlow(Ljava/util/UUID;)LVg/e;
+.method public getWorkInfoByIdFlow(Ljava/util/UUID;)LYg/f;
     .locals 0
     .param p1    # Ljava/util/UUID;
         .annotation build Landroidx/annotation/NonNull;
@@ -1292,7 +1290,7 @@
             "(",
             "Ljava/util/UUID;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Landroidx/work/WorkInfo;",
             ">;"
         }
@@ -1306,7 +1304,7 @@
 
     move-result-object p0
 
-    invoke-static {p0, p1}, Landroidx/work/impl/model/WorkSpecDaoKt;->getWorkStatusPojoFlowDataForIds(Landroidx/work/impl/model/WorkSpecDao;Ljava/util/UUID;)LVg/e;
+    invoke-static {p0, p1}, Landroidx/work/impl/model/WorkSpecDaoKt;->getWorkStatusPojoFlowDataForIds(Landroidx/work/impl/model/WorkSpecDao;Ljava/util/UUID;)LYg/f;
 
     move-result-object p0
 
@@ -1468,7 +1466,7 @@
     return-object p0
 .end method
 
-.method public getWorkInfosByTagFlow(Ljava/lang/String;)LVg/e;
+.method public getWorkInfosByTagFlow(Ljava/lang/String;)LYg/f;
     .locals 1
     .param p1    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
@@ -1482,7 +1480,7 @@
             "(",
             "Ljava/lang/String;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Ljava/util/List<",
             "Landroidx/work/WorkInfo;",
             ">;>;"
@@ -1497,11 +1495,11 @@
 
     iget-object p0, p0, Landroidx/work/impl/WorkManagerImpl;->mWorkTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
 
-    invoke-interface {p0}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LSg/B;
+    invoke-interface {p0}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LVg/B;
 
     move-result-object p0
 
-    invoke-static {v0, p0, p1}, Landroidx/work/impl/model/WorkSpecDaoKt;->getWorkStatusPojoFlowForTag(Landroidx/work/impl/model/WorkSpecDao;LSg/B;Ljava/lang/String;)LVg/e;
+    invoke-static {v0, p0, p1}, Landroidx/work/impl/model/WorkSpecDaoKt;->getWorkStatusPojoFlowForTag(Landroidx/work/impl/model/WorkSpecDao;LVg/B;Ljava/lang/String;)LYg/f;
 
     move-result-object p0
 
@@ -1550,7 +1548,7 @@
     return-object p0
 .end method
 
-.method public getWorkInfosFlow(Landroidx/work/WorkQuery;)LVg/e;
+.method public getWorkInfosFlow(Landroidx/work/WorkQuery;)LYg/f;
     .locals 1
     .param p1    # Landroidx/work/WorkQuery;
         .annotation build Landroidx/annotation/NonNull;
@@ -1564,7 +1562,7 @@
             "(",
             "Landroidx/work/WorkQuery;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Ljava/util/List<",
             "Landroidx/work/WorkInfo;",
             ">;>;"
@@ -1579,7 +1577,7 @@
 
     iget-object p0, p0, Landroidx/work/impl/WorkManagerImpl;->mWorkTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
 
-    invoke-interface {p0}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LSg/B;
+    invoke-interface {p0}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LVg/B;
 
     move-result-object p0
 
@@ -1587,7 +1585,7 @@
 
     move-result-object p1
 
-    invoke-static {v0, p0, p1}, Landroidx/work/impl/model/RawWorkInfoDaoKt;->getWorkInfoPojosFlow(Landroidx/work/impl/model/RawWorkInfoDao;LSg/B;Landroidx/sqlite/db/SupportSQLiteQuery;)LVg/e;
+    invoke-static {v0, p0, p1}, Landroidx/work/impl/model/RawWorkInfoDaoKt;->getWorkInfoPojosFlow(Landroidx/work/impl/model/RawWorkInfoDao;LVg/B;Landroidx/sqlite/db/SupportSQLiteQuery;)LYg/f;
 
     move-result-object p0
 
@@ -1626,7 +1624,7 @@
     return-object p0
 .end method
 
-.method public getWorkInfosForUniqueWorkFlow(Ljava/lang/String;)LVg/e;
+.method public getWorkInfosForUniqueWorkFlow(Ljava/lang/String;)LYg/f;
     .locals 1
     .param p1    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
@@ -1640,7 +1638,7 @@
             "(",
             "Ljava/lang/String;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Ljava/util/List<",
             "Landroidx/work/WorkInfo;",
             ">;>;"
@@ -1655,11 +1653,11 @@
 
     iget-object p0, p0, Landroidx/work/impl/WorkManagerImpl;->mWorkTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
 
-    invoke-interface {p0}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LSg/B;
+    invoke-interface {p0}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LVg/B;
 
     move-result-object p0
 
-    invoke-static {v0, p0, p1}, Landroidx/work/impl/model/WorkSpecDaoKt;->getWorkStatusPojoFlowForName(Landroidx/work/impl/model/WorkSpecDao;LSg/B;Ljava/lang/String;)LVg/e;
+    invoke-static {v0, p0, p1}, Landroidx/work/impl/model/WorkSpecDaoKt;->getWorkStatusPojoFlowForName(Landroidx/work/impl/model/WorkSpecDao;LVg/B;Ljava/lang/String;)LYg/f;
 
     move-result-object p0
 
@@ -1754,12 +1752,12 @@
     return-object p0
 .end method
 
-.method public getWorkManagerScope()LSg/E;
+.method public getWorkManagerScope()LVg/E;
     .locals 0
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    iget-object p0, p0, Landroidx/work/impl/WorkManagerImpl;->mWorkManagerScope:LSg/E;
+    iget-object p0, p0, Landroidx/work/impl/WorkManagerImpl;->mWorkManagerScope:LVg/E;
 
     return-object p0
 .end method
@@ -1857,15 +1855,15 @@
 
     move-result-object v0
 
-    new-instance v1, LMd/a;
+    new-instance v1, LE9/f;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2}, LMd/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LE9/f;-><init>(Ljava/lang/Object;I)V
 
     const-string p0, "ReschedulingWork"
 
-    invoke-static {v0, p0, v1}, Landroidx/work/TracerKt;->traced(Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;)Ljava/lang/Object;
+    invoke-static {v0, p0, v1}, Landroidx/work/TracerKt;->traced(Landroidx/work/Tracer;Ljava/lang/String;LCf/a;)Ljava/lang/Object;
 
     return-void
 .end method

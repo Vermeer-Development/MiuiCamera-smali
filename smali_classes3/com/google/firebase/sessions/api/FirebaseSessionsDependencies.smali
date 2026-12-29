@@ -21,7 +21,7 @@
         "()V",
         "Lcom/google/firebase/sessions/api/SessionSubscriber$Name;",
         "subscriberName",
-        "Lkf/A;",
+        "Lnf/x;",
         "addDependency",
         "(Lcom/google/firebase/sessions/api/SessionSubscriber$Name;)V",
         "Lcom/google/firebase/sessions/api/SessionSubscriber;",
@@ -33,7 +33,7 @@
         "(Lcom/google/firebase/sessions/api/SessionSubscriber$Name;)Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;",
         "",
         "getRegisteredSubscribers$com_google_firebase_firebase_sessions",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "getRegisteredSubscribers",
         "getSubscriber$com_google_firebase_firebase_sessions",
         "(Lcom/google/firebase/sessions/api/SessionSubscriber$Name;)Lcom/google/firebase/sessions/api/SessionSubscriber;",
@@ -147,17 +147,17 @@
 
     new-instance v1, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;
 
-    new-instance v3, Lbh/c;
+    new-instance v3, Lfh/c;
 
     const/4 v4, 0x1
 
-    invoke-direct {v3, v4}, Lbh/c;-><init>(Z)V
+    invoke-direct {v3, v4}, Lfh/c;-><init>(Z)V
 
     const/4 v4, 0x2
 
     const/4 v5, 0x0
 
-    invoke-direct {v1, v3, v5, v4, v5}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;-><init>(Lbh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct {v1, v3, v5, v4, v5}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;-><init>(Lfh/a;Lcom/google/firebase/sessions/api/SessionSubscriber;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     invoke-interface {v0, p0, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -289,25 +289,25 @@
 
     invoke-static {v4, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    invoke-virtual {v1}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->getMutex()Lbh/a;
+    invoke-virtual {v1}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->getMutex()Lfh/a;
 
     move-result-object p0
 
     const/4 v0, 0x0
 
-    invoke-interface {p0, v0}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p0, v0}, Lfh/a;->c(Ljava/lang/Object;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final getRegisteredSubscribers$com_google_firebase_firebase_sessions(Lof/e;)Ljava/lang/Object;
+.method public final getRegisteredSubscribers$com_google_firebase_firebase_sessions(Lrf/e;)Ljava/lang/Object;
     .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Ljava/util/Map<",
             "Lcom/google/firebase/sessions/api/SessionSubscriber$Name;",
@@ -343,12 +343,12 @@
     :cond_0
     new-instance v0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$getRegisteredSubscribers$1;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$getRegisteredSubscribers$1;-><init>(Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;Lof/e;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$getRegisteredSubscribers$1;-><init>(Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;Lrf/e;)V
 
     :goto_0
     iget-object p0, v0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$getRegisteredSubscribers$1;->result:Ljava/lang/Object;
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     iget v1, v0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$getRegisteredSubscribers$1;->label:I
 
@@ -366,7 +366,7 @@
 
     iget-object v4, v0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$getRegisteredSubscribers$1;->L$3:Ljava/lang/Object;
 
-    check-cast v4, Lbh/a;
+    check-cast v4, Lfh/a;
 
     iget-object v5, v0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$getRegisteredSubscribers$1;->L$2:Ljava/lang/Object;
 
@@ -380,7 +380,7 @@
 
     check-cast v7, Ljava/util/Map;
 
-    invoke-static {p0}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p0}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_2
 
@@ -394,7 +394,7 @@
     throw p0
 
     :cond_2
-    invoke-static {p0}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p0}, Lnf/j;->b(Ljava/lang/Object;)V
 
     sget-object p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;->dependencies:Ljava/util/Map;
 
@@ -408,7 +408,7 @@
 
     move-result v3
 
-    invoke-static {v3}, Llf/D;->o(I)I
+    invoke-static {v3}, Lof/F;->z(I)I
 
     move-result v3
 
@@ -457,7 +457,7 @@
 
     check-cast p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;
 
-    invoke-virtual {p0}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->getMutex()Lbh/a;
+    invoke-virtual {p0}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$Dependency;->getMutex()Lfh/a;
 
     move-result-object v4
 
@@ -475,7 +475,7 @@
 
     iput v2, v0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$getRegisteredSubscribers$1;->label:I
 
-    invoke-interface {v4, v0}, Lbh/a;->b(Lqf/c;)Ljava/lang/Object;
+    invoke-interface {v4, v0}, Lfh/a;->b(Ltf/c;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -498,7 +498,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-interface {v4, p0}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {v4, p0}, Lfh/a;->c(Ljava/lang/Object;)V
 
     invoke-interface {v3, v1, v5}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -509,7 +509,7 @@
     :catchall_0
     move-exception p1
 
-    invoke-interface {v4, p0}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {v4, p0}, Lfh/a;->c(Ljava/lang/Object;)V
 
     throw p1
 

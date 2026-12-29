@@ -30,7 +30,7 @@
         "opcode",
         "Lokio/ByteString;",
         "payload",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeControlFrame",
         "(ILokio/ByteString;)V",
         "writePing",
@@ -108,7 +108,7 @@
 .method public constructor <init>(ZLokio/BufferedSink;Ljava/util/Random;ZZJ)V
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -307,12 +307,11 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lokhttp3/internal/ws/MessageDeflater;->close()V
 
-    :goto_0
     return-void
 .end method
 

@@ -382,11 +382,13 @@
 
     invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    iget-boolean v1, p0, Landroidx/viewpager/widget/PagerTabStrip;->mDrawFullUnderline:Z
+    move-object v1, v8
 
-    if-eqz v1, :cond_0
+    iget-boolean p1, p0, Landroidx/viewpager/widget/PagerTabStrip;->mDrawFullUnderline:Z
 
-    iget-object v1, p0, Landroidx/viewpager/widget/PagerTabStrip;->mTabPaint:Landroid/graphics/Paint;
+    if-eqz p1, :cond_0
+
+    iget-object p1, p0, Landroidx/viewpager/widget/PagerTabStrip;->mTabPaint:Landroid/graphics/Paint;
 
     iget v2, p0, Landroidx/viewpager/widget/PagerTabStrip;->mIndicatorColor:I
 
@@ -396,35 +398,33 @@
 
     or-int/2addr v2, v3
 
-    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {p1, v2}, Landroid/graphics/Paint;->setColor(I)V
 
     invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
 
-    move-result v1
+    move-result p1
 
-    int-to-float v2, v1
+    int-to-float v2, p1
 
-    iget v1, p0, Landroidx/viewpager/widget/PagerTabStrip;->mFullUnderlineHeight:I
+    iget p1, p0, Landroidx/viewpager/widget/PagerTabStrip;->mFullUnderlineHeight:I
 
-    sub-int/2addr v0, v1
+    sub-int/2addr v0, p1
 
     int-to-float v3, v0
 
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
-    move-result v0
+    move-result p1
 
     invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
 
-    move-result v1
+    move-result v0
 
-    sub-int/2addr v0, v1
+    sub-int/2addr p1, v0
 
-    int-to-float v4, v0
+    int-to-float v4, p1
 
     iget-object v6, p0, Landroidx/viewpager/widget/PagerTabStrip;->mTabPaint:Landroid/graphics/Paint;
-
-    move-object v1, p1
 
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 

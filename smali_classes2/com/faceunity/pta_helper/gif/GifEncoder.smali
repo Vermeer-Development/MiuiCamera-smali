@@ -132,7 +132,7 @@
 
     const-string v3, ") actual:("
 
-    invoke-static {p2, p0, v1, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p0, v1, v2, v3}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -140,7 +140,7 @@
 
     const-string v1, ")"
 
-    invoke-static {p0, v0, p2, p1, v1}, LA3/h2;->h(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, p2, p1, v1}, LC/S1;->f(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -199,11 +199,11 @@
 
     invoke-direct/range {v4 .. v9}, Lcom/faceunity/pta_helper/gif/GifEncoder;->nativeInit(IILjava/lang/String;II)J
 
-    move-result-wide p1
+    move-result-wide p0
 
-    iput-wide p1, p0, Lcom/faceunity/pta_helper/gif/GifEncoder;->instance:J
+    iput-wide p0, v4, Lcom/faceunity/pta_helper/gif/GifEncoder;->instance:J
 
-    cmp-long p0, v2, p1
+    cmp-long p0, v2, p0
 
     if-eqz p0, :cond_1
 

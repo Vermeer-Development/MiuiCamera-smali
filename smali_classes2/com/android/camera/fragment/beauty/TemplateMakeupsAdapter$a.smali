@@ -16,7 +16,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lcom/android/camera/fragment/beauty/BaseImageTextAdapter<",
-        "Lcom/android/camera/data/data/B;",
+        "Lcom/android/camera/data/data/A;",
         ">.BaseImageTextViewHolder;"
     }
 .end annotation
@@ -48,7 +48,7 @@
 
     move-result-object v0
 
-    instance-of v0, v0, Lcom/android/camera/data/data/B;
+    instance-of v0, v0, Lcom/android/camera/data/data/A;
 
     if-eqz v0, :cond_0
 
@@ -58,9 +58,9 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/android/camera/data/data/B;
+    check-cast p0, Lcom/android/camera/data/data/A;
 
-    iget-boolean p0, p0, Lcom/android/camera/data/data/B;->g:Z
+    iget-boolean p0, p0, Lcom/android/camera/data/data/A;->g:Z
 
     xor-int/lit8 p0, p0, 0x1
 
@@ -77,13 +77,13 @@
 .method public final setData(Ljava/lang/Object;I)V
     .locals 5
 
-    check-cast p1, Lcom/android/camera/data/data/B;
+    check-cast p1, Lcom/android/camera/data/data/A;
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/TemplateMakeupsAdapter$a;->a:Lcom/android/camera/fragment/beauty/TemplateMakeupsAdapter;
 
     iget-object v1, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    iget v2, p1, Lcom/android/camera/data/data/B;->b:I
+    iget v2, p1, Lcom/android/camera/data/data/A;->b:I
 
     iget v3, v0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mSelectedIndex:I
 
@@ -103,13 +103,13 @@
 
     iget-object p2, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
 
-    iget v0, p1, Lcom/android/camera/data/data/B;->a:I
+    iget v0, p1, Lcom/android/camera/data/data/A;->a:I
 
     invoke-virtual {p2, v0}, Landroid/widget/ImageView;->setImageResource(I)V
 
     const-string p2, "bo"
 
-    invoke-static {p2}, Lt6/b;->d(Ljava/lang/String;)Z
+    invoke-static {p2}, Lv6/b;->d(Ljava/lang/String;)Z
 
     move-result p2
 
@@ -123,7 +123,7 @@
 
     move-result-object v0
 
-    iget v1, p1, Lcom/android/camera/data/data/B;->b:I
+    iget v1, p1, Lcom/android/camera/data/data/A;->b:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -142,7 +142,7 @@
 
     move-result-object v0
 
-    iget v1, p1, Lcom/android/camera/data/data/B;->b:I
+    iget v1, p1, Lcom/android/camera/data/data/A;->b:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -151,7 +151,7 @@
     invoke-virtual {p2, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     :goto_1
-    iget-object p2, p1, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object p2, p1, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
     const-string v0, "0"
 
@@ -161,7 +161,7 @@
 
     if-nez p2, :cond_3
 
-    iget-object p2, p1, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object p2, p1, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
     const-string v0, "pref_beautify_makeups_none"
 
@@ -182,30 +182,30 @@
 
     :cond_3
     :goto_2
-    sget-object p2, LY/a;->f:LY/a;
+    sget-object p2, La0/a;->f:La0/a;
 
-    invoke-virtual {p2}, LY/a;->h()Z
+    invoke-virtual {p2}, La0/a;->h()Z
 
     move-result p2
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const v1, 0x7f060ab5
 
-    invoke-virtual {v0, v1, p2}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, p2}, La0/d;->a(IZ)I
 
     move-result p2
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
 
-    invoke-static {p2, v4}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {p2, v4}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object p2
 
     invoke-virtual {v0, p2}, Landroid/widget/ImageView;->setColorFilter(Landroid/graphics/ColorFilter;)V
 
     :goto_3
-    iget-boolean p1, p1, Lcom/android/camera/data/data/B;->g:Z
+    iget-boolean p1, p1, Lcom/android/camera/data/data/A;->g:Z
 
     if-eqz p1, :cond_4
 
@@ -223,7 +223,7 @@
 
     invoke-virtual {p0, p2}, Landroid/view/View;->setAlpha(F)V
 
-    goto :goto_4
+    return-void
 
     :cond_4
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
@@ -251,6 +251,5 @@
     invoke-virtual {p0, p2}, Landroid/view/View;->setAlpha(F)V
 
     :cond_5
-    :goto_4
     return-void
 .end method

@@ -37,7 +37,7 @@
     :cond_0
     invoke-virtual {p2, p4, p4, p0, p4}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-nez p3, :cond_2
@@ -47,7 +47,6 @@
     :cond_2
     invoke-virtual {p2, p0, p4, p4, p4}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_0
     return-void
 .end method
 
@@ -65,7 +64,7 @@
     :cond_0
     invoke-virtual {p2, p4, p5, p0, p4}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-nez p3, :cond_2
@@ -75,7 +74,6 @@
     :cond_2
     invoke-virtual {p2, p0, p5, p4, p4}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_0
     return-void
 .end method
 
@@ -110,7 +108,7 @@
     :goto_0
     invoke-virtual {p2, p4, p0, p5, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     if-nez p3, :cond_2
@@ -125,14 +123,13 @@
     :goto_1
     invoke-virtual {p2, p5, p0, p4, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_2
     return-void
 .end method
 
 .method public correctionSelectView(Landroid/view/View;Z)V
     .locals 0
 
-    invoke-static {p1, p2}, Lr5/c;->g(Landroid/view/View;Z)V
+    invoke-static {p1, p2}, Lt5/c;->g(Landroid/view/View;Z)V
 
     return-void
 .end method
@@ -218,7 +215,7 @@
 .method public getDownLoadImageResource()I
     .locals 0
 
-    const p0, 0x7f0806c0
+    const p0, 0x7f0806c1
 
     return p0
 .end method
@@ -262,7 +259,7 @@
             "(",
             "Landroid/content/Context;",
             "Ljava/util/List<",
-            "Lcom/android/camera/data/data/B;",
+            "Lcom/android/camera/data/data/A;",
             ">;II)",
             "Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;"
         }
@@ -282,13 +279,13 @@
 .method public getNormalRoundViewColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060933
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 

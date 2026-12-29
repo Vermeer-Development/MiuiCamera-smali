@@ -63,7 +63,7 @@
 
     iput p3, p1, Landroid/graphics/Rect;->right:I
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CineSpaceItemDecoration;->mSpace:I
@@ -73,6 +73,5 @@
     iput p3, p1, Landroid/graphics/Rect;->left:I
 
     :cond_2
-    :goto_1
     return-void
 .end method

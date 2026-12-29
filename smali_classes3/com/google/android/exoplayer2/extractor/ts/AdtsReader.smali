@@ -190,13 +190,6 @@
 
 .method private assertTracksCreated()V
     .locals 1
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "output",
-            "currentOutput",
-            "id3Output"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/ts/AdtsReader;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
@@ -454,13 +447,10 @@
 
     if-ne p0, v0, :cond_9
 
-    goto :goto_0
+    return v1
 
     :cond_9
-    move v1, v2
-
-    :goto_0
-    return v1
+    return v2
 
     :cond_a
     const/16 p0, 0x49
@@ -499,13 +489,10 @@
 
     if-ne p0, p1, :cond_f
 
-    goto :goto_1
+    return v1
 
     :cond_f
-    move v1, v2
-
-    :goto_1
-    return v1
+    return v2
 .end method
 
 .method private continueRead(Lcom/google/android/exoplayer2/util/ParsableByteArray;[BI)Z
@@ -537,12 +524,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -731,12 +717,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -745,12 +730,6 @@
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/ParserException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output"
         }
     .end annotation
 
@@ -946,11 +925,6 @@
 
 .method private parseId3Header()V
     .locals 9
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "id3Output"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/ts/AdtsReader;->id3Output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
@@ -989,11 +963,6 @@
 
 .method private readSample(Lcom/google/android/exoplayer2/util/ParsableByteArray;)V
     .locals 7
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "currentOutput"
-        }
-    .end annotation
 
     invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
 
@@ -1353,7 +1322,7 @@
 
     invoke-interface {p1, p0}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->format(Lcom/google/android/exoplayer2/Format;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p1, Lcom/google/android/exoplayer2/extractor/DummyTrackOutput;
@@ -1362,7 +1331,6 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/extractor/ts/AdtsReader;->id3Output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
-    :goto_0
     return-void
 .end method
 

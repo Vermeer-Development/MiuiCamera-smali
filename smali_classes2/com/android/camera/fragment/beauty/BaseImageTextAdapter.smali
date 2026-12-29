@@ -46,7 +46,7 @@
 
 .field public mOnItemSelectListener:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;
 
-.field protected mPanelItemStyle:Lcom/android/camera/fragment/beauty/x;
+.field protected mPanelItemStyle:Lcom/android/camera/fragment/beauty/v;
 
 .field protected mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -92,11 +92,11 @@
 
     move-result-object p1
 
-    invoke-interface {p1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationPopUpNewStyleInterface;->getPanelItemStyle()Lcom/android/camera/fragment/beauty/x;
+    invoke-interface {p1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationPopUpNewStyleInterface;->getPanelItemStyle()Lcom/android/camera/fragment/beauty/v;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/x;
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/v;
 
     return-void
 .end method
@@ -188,7 +188,7 @@
 
     const-string p0, "bo"
 
-    invoke-static {p0}, Lt6/b;->d(Ljava/lang/String;)Z
+    invoke-static {p0}, Lv6/b;->d(Ljava/lang/String;)Z
 
     move-result p0
 
@@ -236,14 +236,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -330,12 +329,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -450,7 +448,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p0
@@ -637,7 +635,7 @@
     :goto_4
     if-eq v1, p1, :cond_6
 
-    move v2, v3
+    return v3
 
     :cond_6
     return v2
@@ -662,7 +660,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f1407a2
+    const v1, 0x7f14086c
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -702,16 +700,16 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
-    if-eqz p3, :cond_2
+    if-eqz p3, :cond_3
 
     .line 6
     const-string p0, ", "
 
     .line 7
-    invoke-static {p2, p0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -720,7 +718,7 @@
 
     move-result-object p2
 
-    const p3, 0x7f140102
+    const p3, 0x7f140105
 
     invoke-virtual {p2, p3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -736,18 +734,18 @@
     invoke-virtual {p1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
     .line 10
-    sget-object p0, LA/t2;->f:LA/t2;
+    sget-object p0, LC/a2;->f:LC/a2;
 
-    iget-boolean p0, p0, LA/t2;->d:Z
+    iget-boolean p0, p0, LC/a2;->d:Z
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_2
 
     .line 11
-    new-instance p0, LA/h0;
+    new-instance p0, LX1/j;
 
-    const/16 p2, 0xc
+    const/4 p2, 0x1
 
-    invoke-direct {p0, p1, p2}, LA/h0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p0, p1, p2}, LX1/j;-><init>(Landroid/view/View;I)V
 
     if-eqz p4, :cond_1
 
@@ -761,14 +759,14 @@
     :goto_0
     invoke-virtual {p1, p0, p2, p3}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_1
+    :cond_2
+    :goto_1
+    return-void
 
     .line 12
-    :cond_2
+    :cond_3
     invoke-virtual {p1, p2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :cond_3
-    :goto_1
     return-void
 .end method
 

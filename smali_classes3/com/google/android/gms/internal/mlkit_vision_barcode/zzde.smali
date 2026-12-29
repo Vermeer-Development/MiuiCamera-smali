@@ -5,19 +5,10 @@
 
 # instance fields
 .field private transient zza:Ljava/util/Set;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private transient zzb:Ljava/util/Set;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private transient zzc:Ljava/util/Collection;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods

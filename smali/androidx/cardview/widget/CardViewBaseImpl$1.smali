@@ -35,117 +35,65 @@
 
 # virtual methods
 .method public drawRoundRect(Landroid/graphics/Canvas;Landroid/graphics/RectF;FLandroid/graphics/Paint;)V
-    .locals 16
+    .locals 14
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v7, p1
-
-    move-object/from16 v8, p2
+    move-object/from16 v6, p2
 
     const/high16 v1, 0x40000000    # 2.0f
 
     mul-float v1, v1, p3
 
-    invoke-virtual/range {p2 .. p2}, Landroid/graphics/RectF;->width()F
+    invoke-virtual {v6}, Landroid/graphics/RectF;->width()F
 
     move-result v2
 
     sub-float/2addr v2, v1
 
-    const/high16 v9, 0x3f800000    # 1.0f
+    const/high16 v7, 0x3f800000    # 1.0f
 
-    sub-float v10, v2, v9
+    sub-float v8, v2, v7
 
-    invoke-virtual/range {p2 .. p2}, Landroid/graphics/RectF;->height()F
+    invoke-virtual {v6}, Landroid/graphics/RectF;->height()F
 
     move-result v2
 
     sub-float/2addr v2, v1
 
-    sub-float v11, v2, v9
+    sub-float v9, v2, v7
 
-    cmpl-float v1, p3, v9
+    cmpl-float v1, p3, v7
 
     if-ltz v1, :cond_0
 
     const/high16 v1, 0x3f000000    # 0.5f
 
-    add-float v12, p3, v1
+    add-float v10, p3, v1
 
-    iget-object v1, v0, Landroidx/cardview/widget/CardViewBaseImpl$1;->this$0:Landroidx/cardview/widget/CardViewBaseImpl;
+    iget-object v1, p0, Landroidx/cardview/widget/CardViewBaseImpl$1;->this$0:Landroidx/cardview/widget/CardViewBaseImpl;
 
     iget-object v1, v1, Landroidx/cardview/widget/CardViewBaseImpl;->mCornerRect:Landroid/graphics/RectF;
 
-    neg-float v2, v12
+    neg-float v2, v10
 
-    invoke-virtual {v1, v2, v2, v12, v12}, Landroid/graphics/RectF;->set(FFFF)V
+    invoke-virtual {v1, v2, v2, v10, v10}, Landroid/graphics/RectF;->set(FFFF)V
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    move-result v13
+    move-result v11
 
-    iget v1, v8, Landroid/graphics/RectF;->left:F
+    iget v1, v6, Landroid/graphics/RectF;->left:F
 
-    add-float/2addr v1, v12
+    add-float/2addr v1, v10
 
-    iget v2, v8, Landroid/graphics/RectF;->top:F
+    iget v2, v6, Landroid/graphics/RectF;->top:F
 
-    add-float/2addr v2, v12
+    add-float/2addr v2, v10
 
-    invoke-virtual {v7, v1, v2}, Landroid/graphics/Canvas;->translate(FF)V
+    invoke-virtual {p1, v1, v2}, Landroid/graphics/Canvas;->translate(FF)V
 
-    iget-object v1, v0, Landroidx/cardview/widget/CardViewBaseImpl$1;->this$0:Landroidx/cardview/widget/CardViewBaseImpl;
+    iget-object v1, p0, Landroidx/cardview/widget/CardViewBaseImpl$1;->this$0:Landroidx/cardview/widget/CardViewBaseImpl;
 
-    iget-object v2, v1, Landroidx/cardview/widget/CardViewBaseImpl;->mCornerRect:Landroid/graphics/RectF;
-
-    const/high16 v4, 0x42b40000    # 90.0f
-
-    const/4 v5, 0x1
-
-    const/high16 v3, 0x43340000    # 180.0f
-
-    move-object/from16 v1, p1
-
-    move-object/from16 v6, p4
-
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
-
-    const/4 v14, 0x0
-
-    invoke-virtual {v7, v10, v14}, Landroid/graphics/Canvas;->translate(FF)V
-
-    const/high16 v15, 0x42b40000    # 90.0f
-
-    invoke-virtual {v7, v15}, Landroid/graphics/Canvas;->rotate(F)V
-
-    iget-object v1, v0, Landroidx/cardview/widget/CardViewBaseImpl$1;->this$0:Landroidx/cardview/widget/CardViewBaseImpl;
-
-    iget-object v2, v1, Landroidx/cardview/widget/CardViewBaseImpl;->mCornerRect:Landroid/graphics/RectF;
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
-
-    invoke-virtual {v7, v11, v14}, Landroid/graphics/Canvas;->translate(FF)V
-
-    invoke-virtual {v7, v15}, Landroid/graphics/Canvas;->rotate(F)V
-
-    iget-object v1, v0, Landroidx/cardview/widget/CardViewBaseImpl$1;->this$0:Landroidx/cardview/widget/CardViewBaseImpl;
-
-    iget-object v2, v1, Landroidx/cardview/widget/CardViewBaseImpl;->mCornerRect:Landroid/graphics/RectF;
-
-    move-object/from16 v1, p1
-
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
-
-    invoke-virtual {v7, v10, v14}, Landroid/graphics/Canvas;->translate(FF)V
-
-    invoke-virtual {v7, v15}, Landroid/graphics/Canvas;->rotate(F)V
-
-    iget-object v0, v0, Landroidx/cardview/widget/CardViewBaseImpl$1;->this$0:Landroidx/cardview/widget/CardViewBaseImpl;
-
-    iget-object v1, v0, Landroidx/cardview/widget/CardViewBaseImpl;->mCornerRect:Landroid/graphics/RectF;
+    iget-object v1, v1, Landroidx/cardview/widget/CardViewBaseImpl;->mCornerRect:Landroid/graphics/RectF;
 
     const/high16 v3, 0x42b40000    # 90.0f
 
@@ -153,68 +101,98 @@
 
     const/high16 v2, 0x43340000    # 180.0f
 
-    move-object/from16 v0, p1
+    move-object v0, p1
 
     move-object/from16 v5, p4
 
     invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
-    invoke-virtual {v7, v13}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    const/4 v12, 0x0
 
-    iget v0, v8, Landroid/graphics/RectF;->left:F
+    invoke-virtual {p1, v8, v12}, Landroid/graphics/Canvas;->translate(FF)V
 
-    add-float/2addr v0, v12
+    const/high16 v13, 0x42b40000    # 90.0f
 
-    sub-float v1, v0, v9
+    invoke-virtual {p1, v13}, Landroid/graphics/Canvas;->rotate(F)V
 
-    iget v2, v8, Landroid/graphics/RectF;->top:F
+    iget-object v1, p0, Landroidx/cardview/widget/CardViewBaseImpl$1;->this$0:Landroidx/cardview/widget/CardViewBaseImpl;
 
-    iget v0, v8, Landroid/graphics/RectF;->right:F
+    iget-object v1, v1, Landroidx/cardview/widget/CardViewBaseImpl;->mCornerRect:Landroid/graphics/RectF;
 
-    sub-float/2addr v0, v12
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
-    add-float v3, v0, v9
+    invoke-virtual {p1, v9, v12}, Landroid/graphics/Canvas;->translate(FF)V
 
-    add-float v4, v2, v12
+    invoke-virtual {p1, v13}, Landroid/graphics/Canvas;->rotate(F)V
 
-    move-object/from16 v0, p1
+    iget-object v1, p0, Landroidx/cardview/widget/CardViewBaseImpl$1;->this$0:Landroidx/cardview/widget/CardViewBaseImpl;
+
+    iget-object v1, v1, Landroidx/cardview/widget/CardViewBaseImpl;->mCornerRect:Landroid/graphics/RectF;
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
+
+    invoke-virtual {p1, v8, v12}, Landroid/graphics/Canvas;->translate(FF)V
+
+    invoke-virtual {p1, v13}, Landroid/graphics/Canvas;->rotate(F)V
+
+    iget-object p0, p0, Landroidx/cardview/widget/CardViewBaseImpl$1;->this$0:Landroidx/cardview/widget/CardViewBaseImpl;
+
+    iget-object v1, p0, Landroidx/cardview/widget/CardViewBaseImpl;->mCornerRect:Landroid/graphics/RectF;
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
+
+    invoke-virtual {p1, v11}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
+    iget p0, v6, Landroid/graphics/RectF;->left:F
+
+    add-float/2addr p0, v10
+
+    sub-float v1, p0, v7
+
+    iget v2, v6, Landroid/graphics/RectF;->top:F
+
+    iget p0, v6, Landroid/graphics/RectF;->right:F
+
+    sub-float/2addr p0, v10
+
+    add-float v3, p0, v7
+
+    add-float v4, v2, v10
 
     invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    iget v0, v8, Landroid/graphics/RectF;->left:F
+    iget p0, v6, Landroid/graphics/RectF;->left:F
 
-    add-float/2addr v0, v12
+    add-float/2addr p0, v10
 
-    sub-float v1, v0, v9
+    sub-float v1, p0, v7
 
-    iget v4, v8, Landroid/graphics/RectF;->bottom:F
+    iget v4, v6, Landroid/graphics/RectF;->bottom:F
 
-    sub-float v2, v4, v12
+    sub-float v2, v4, v10
 
-    iget v0, v8, Landroid/graphics/RectF;->right:F
+    iget p0, v6, Landroid/graphics/RectF;->right:F
 
-    sub-float/2addr v0, v12
+    sub-float/2addr p0, v10
 
-    add-float v3, v0, v9
-
-    move-object/from16 v0, p1
+    add-float v3, p0, v7
 
     invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_0
-    iget v1, v8, Landroid/graphics/RectF;->left:F
+    iget v1, v6, Landroid/graphics/RectF;->left:F
 
-    iget v0, v8, Landroid/graphics/RectF;->top:F
+    iget p0, v6, Landroid/graphics/RectF;->top:F
 
-    add-float v2, v0, p3
+    add-float v2, p0, p3
 
-    iget v3, v8, Landroid/graphics/RectF;->right:F
+    iget v3, v6, Landroid/graphics/RectF;->right:F
 
-    iget v0, v8, Landroid/graphics/RectF;->bottom:F
+    iget p0, v6, Landroid/graphics/RectF;->bottom:F
 
-    sub-float v4, v0, p3
+    sub-float v4, p0, p3
 
-    move-object/from16 v0, p1
+    move-object v0, p1
 
     move-object/from16 v5, p4
 

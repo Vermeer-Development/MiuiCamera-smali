@@ -116,7 +116,7 @@
 
     const-string v0, "cp"
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -219,47 +219,47 @@
     return-object p0
 
     :pswitch_14
-    const-string/jumbo p0, "windows-1258"
+    const-string p0, "windows-1258"
 
     return-object p0
 
     :pswitch_15
-    const-string/jumbo p0, "windows-1257"
+    const-string p0, "windows-1257"
 
     return-object p0
 
     :pswitch_16
-    const-string/jumbo p0, "windows-1256"
+    const-string p0, "windows-1256"
 
     return-object p0
 
     :pswitch_17
-    const-string/jumbo p0, "windows-1255"
+    const-string p0, "windows-1255"
 
     return-object p0
 
     :pswitch_18
-    const-string/jumbo p0, "windows-1254"
+    const-string p0, "windows-1254"
 
     return-object p0
 
     :pswitch_19
-    const-string/jumbo p0, "windows-1253"
+    const-string p0, "windows-1253"
 
     return-object p0
 
     :pswitch_1a
-    const-string/jumbo p0, "windows-1252"
+    const-string p0, "windows-1252"
 
     return-object p0
 
     :pswitch_1b
-    const-string/jumbo p0, "windows-1251"
+    const-string p0, "windows-1251"
 
     return-object p0
 
     :pswitch_1c
-    const-string/jumbo p0, "windows-1250"
+    const-string p0, "windows-1250"
 
     return-object p0
 
@@ -370,13 +370,15 @@
 
     const-string v1, "Codepage number may not be "
 
-    invoke-static {p0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
     invoke-direct {v0, p0}, Ljava/io/UnsupportedEncodingException;-><init>(Ljava/lang/String;)V
 
     throw v0
+
+    nop
 
     :sswitch_data_0
     .sparse-switch

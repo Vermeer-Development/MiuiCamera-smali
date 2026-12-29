@@ -1,120 +1,108 @@
-.class public final LA8/a;
-.super Ljava/lang/Object;
+.class public LA8/a;
+.super Ly8/a;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LA8/a$c;,
-        LA8/a$b;,
-        LA8/a$d;
-    }
-.end annotation
-
-
 # instance fields
-.field public final a:Landroid/view/LayoutInflater;
-
-.field public final b:Landroid/os/Handler;
-
-.field public final c:LA8/a$c;
+.field public final e:Ljava/nio/ByteOrder;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 1
-    .param p1    # Landroid/content/Context;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
+.method public constructor <init>(Ly8/a;Ljava/nio/ByteOrder;)V
+    .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1}, Lr8/b$d;-><init>(Lr8/b$d;)V
 
-    new-instance v0, LA8/a$a;
-
-    invoke-direct {v0, p0}, LA8/a$a;-><init>(LA8/a;)V
-
-    invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
-
-    move-result-object p1
-
-    iput-object p1, p0, LA8/a;->a:Landroid/view/LayoutInflater;
-
-    new-instance p1, Landroid/os/Handler;
-
-    invoke-direct {p1, v0}, Landroid/os/Handler;-><init>(Landroid/os/Handler$Callback;)V
-
-    iput-object p1, p0, LA8/a;->b:Landroid/os/Handler;
-
-    sget-object p1, LA8/a$c;->c:LA8/a$c;
-
-    iput-object p1, p0, LA8/a;->c:LA8/a$c;
+    iput-object p2, p0, LA8/a;->e:Ljava/nio/ByteOrder;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(ILandroid/view/ViewGroup;LA8/a$d;)V
-    .locals 2
-    .param p1    # I
-        .annotation build Landroidx/annotation/LayoutRes;
-        .end annotation
-    .end param
-    .param p2    # Landroid/view/ViewGroup;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
-    .param p3    # LA8/a$d;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .annotation build Landroidx/annotation/UiThread;
-    .end annotation
+.method public final o()I
+    .locals 4
 
-    iget-object v0, p0, LA8/a;->c:LA8/a$c;
+    iget-object v0, p0, Lr8/b$d;->d:[B
 
-    iget-object v1, v0, LA8/a$c;->b:Landroidx/core/util/Pools$SynchronizedPool;
+    const/4 v1, 0x0
 
-    invoke-virtual {v1}, Landroidx/core/util/Pools$SynchronizedPool;->acquire()Ljava/lang/Object;
+    if-eqz v0, :cond_3
 
-    move-result-object v1
+    array-length v2, v0
 
-    check-cast v1, LA8/a$b;
+    const/4 v3, 0x1
 
-    if-nez v1, :cond_0
+    if-ge v2, v3, :cond_0
 
-    new-instance v1, LA8/a$b;
-
-    invoke-direct {v1}, LA8/a$b;-><init>()V
+    goto :goto_2
 
     :cond_0
-    iput-object p0, v1, LA8/a$b;->a:LA8/a;
+    aget-byte v2, v0, v1
 
-    iput p1, v1, LA8/a$b;->c:I
+    aget-byte v0, v0, v3
 
-    iput-object p2, v1, LA8/a$b;->b:Landroid/view/ViewGroup;
+    sget-object v3, Ljava/nio/ByteOrder;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
 
-    iput-object p3, v1, LA8/a$b;->e:LA8/a$d;
+    iget-object p0, p0, LA8/a;->e:Ljava/nio/ByteOrder;
 
-    :try_start_0
-    iget-object p0, v0, LA8/a$c;->a:Ljava/util/concurrent/ArrayBlockingQueue;
+    if-ne p0, v3, :cond_1
 
-    invoke-virtual {p0, v1}, Ljava/util/concurrent/ArrayBlockingQueue;->put(Ljava/lang/Object;)V
-    :try_end_0
-    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+    and-int/lit16 p0, v0, 0xff
 
-    return-void
+    shl-int/lit8 p0, p0, 0x8
 
-    :catch_0
-    move-exception p0
+    and-int/lit16 v1, v2, 0xff
 
-    new-instance p1, Ljava/lang/RuntimeException;
+    :goto_0
+    or-int/2addr p0, v1
 
-    const-string p2, "Failed to enqueue async inflate request"
+    int-to-short v1, p0
 
-    invoke-direct {p1, p2, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+    goto :goto_1
 
-    throw p1
+    :cond_1
+    sget-object v3, Ljava/nio/ByteOrder;->BIG_ENDIAN:Ljava/nio/ByteOrder;
+
+    if-ne p0, v3, :cond_2
+
+    and-int/lit16 p0, v2, 0xff
+
+    shl-int/lit8 p0, p0, 0x8
+
+    and-int/lit16 v1, v0, 0xff
+
+    goto :goto_0
+
+    :cond_2
+    :goto_1
+    invoke-static {v2}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+
+    move-result-object p0
+
+    invoke-static {v0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+
+    move-result-object v0
+
+    invoke-static {v1}, Ljava/lang/Short;->valueOf(S)Ljava/lang/Short;
+
+    move-result-object v2
+
+    filled-new-array {p0, v0, v2}, [Ljava/lang/Object;
+
+    move-result-object p0
+
+    const-string v0, "bytesToShort %x %x, %x"
+
+    invoke-static {v0, p0}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v0, "ExifBufferUtil"
+
+    invoke-static {v0, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_3
+    :goto_2
+    return v1
 .end method

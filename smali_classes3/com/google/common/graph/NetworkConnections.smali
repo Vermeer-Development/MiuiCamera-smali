@@ -113,9 +113,6 @@
             "(TE;Z)TN;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end method
 
 .method public abstract removeOutEdge(Ljava/lang/Object;)Ljava/lang/Object;

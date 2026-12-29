@@ -17,7 +17,7 @@
         "take",
         "()Lokio/Segment;",
         "segment",
-        "Lkf/A;",
+        "Lnf/x;",
         "recycle",
         "(Lokio/Segment;)V",
         "Ljava/util/concurrent/atomic/AtomicReference;",
@@ -71,7 +71,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 8
+    .locals 7
 
     new-instance v0, Lokio/SegmentPool;
 
@@ -83,11 +83,11 @@
 
     sput v0, Lokio/SegmentPool;->MAX_SIZE:I
 
-    new-instance v0, Lokio/Segment;
+    new-instance v1, Lokio/Segment;
 
-    const/4 v7, 0x0
+    const/4 v0, 0x0
 
-    new-array v2, v7, [B
+    new-array v2, v0, [B
 
     const/4 v5, 0x0
 
@@ -97,47 +97,45 @@
 
     const/4 v4, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v6}, Lokio/Segment;-><init>([BIIZZ)V
 
-    sput-object v0, Lokio/SegmentPool;->LOCK:Lokio/Segment;
+    sput-object v1, Lokio/SegmentPool;->LOCK:Lokio/Segment;
 
     invoke-static {}, Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v0}, Ljava/lang/Runtime;->availableProcessors()I
+    invoke-virtual {v1}, Ljava/lang/Runtime;->availableProcessors()I
 
-    move-result v0
+    move-result v1
 
-    mul-int/lit8 v0, v0, 0x2
+    mul-int/lit8 v1, v1, 0x2
 
-    add-int/lit8 v0, v0, -0x1
+    add-int/lit8 v1, v1, -0x1
 
-    invoke-static {v0}, Ljava/lang/Integer;->highestOneBit(I)I
+    invoke-static {v1}, Ljava/lang/Integer;->highestOneBit(I)I
 
-    move-result v0
+    move-result v1
 
-    sput v0, Lokio/SegmentPool;->HASH_BUCKET_COUNT:I
+    sput v1, Lokio/SegmentPool;->HASH_BUCKET_COUNT:I
 
-    new-array v1, v0, [Ljava/util/concurrent/atomic/AtomicReference;
+    new-array v2, v1, [Ljava/util/concurrent/atomic/AtomicReference;
 
     :goto_0
-    if-ge v7, v0, :cond_0
+    if-ge v0, v1, :cond_0
 
-    new-instance v2, Ljava/util/concurrent/atomic/AtomicReference;
+    new-instance v3, Ljava/util/concurrent/atomic/AtomicReference;
 
-    invoke-direct {v2}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
+    invoke-direct {v3}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
 
-    aput-object v2, v1, v7
+    aput-object v3, v2, v0
 
-    add-int/lit8 v7, v7, 0x1
+    add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
     :cond_0
-    sput-object v1, Lokio/SegmentPool;->hashBuckets:[Ljava/util/concurrent/atomic/AtomicReference;
+    sput-object v2, Lokio/SegmentPool;->hashBuckets:[Ljava/util/concurrent/atomic/AtomicReference;
 
     return-void
 .end method
@@ -207,7 +205,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     sget-object v0, Lokio/SegmentPool;->INSTANCE:Lokio/SegmentPool;
@@ -226,6 +224,7 @@
 
     if-ne v2, v1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -235,12 +234,12 @@
 
     iget v3, v2, Lokio/Segment;->limit:I
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_2
     move v3, v1
 
-    :goto_0
+    :goto_1
     sget v4, Lokio/SegmentPool;->MAX_SIZE:I
 
     if-lt v3, v4, :cond_3

@@ -27,19 +27,19 @@
         "Ljava/lang/Runnable;",
         "Lcom/google/common/util/concurrent/ListenableFuture;",
         "futureToObserve",
-        "LSg/i;",
+        "LVg/h;",
         "continuation",
         "<init>",
-        "(Lcom/google/common/util/concurrent/ListenableFuture;LSg/i;)V",
-        "Lkf/A;",
+        "(Lcom/google/common/util/concurrent/ListenableFuture;LVg/h;)V",
+        "Lnf/x;",
         "run",
         "()V",
         "Lcom/google/common/util/concurrent/ListenableFuture;",
         "getFutureToObserve",
         "()Lcom/google/common/util/concurrent/ListenableFuture;",
-        "LSg/i;",
+        "LVg/h;",
         "getContinuation",
-        "()LSg/i;",
+        "()LVg/h;",
         "concurrent-futures-ktx"
     }
     k = 0x1
@@ -52,10 +52,10 @@
 
 
 # instance fields
-.field private final continuation:LSg/i;
+.field private final continuation:LVg/h;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LSg/i<",
+            "LVg/h<",
             "TT;>;"
         }
     .end annotation
@@ -72,14 +72,14 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/common/util/concurrent/ListenableFuture;LSg/i;)V
+.method public constructor <init>(Lcom/google/common/util/concurrent/ListenableFuture;LVg/h;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/common/util/concurrent/ListenableFuture<",
             "TT;>;",
-            "LSg/i<",
+            "LVg/h<",
             "-TT;>;)V"
         }
     .end annotation
@@ -96,24 +96,24 @@
 
     iput-object p1, p0, Landroidx/concurrent/futures/ToContinuation;->futureToObserve:Lcom/google/common/util/concurrent/ListenableFuture;
 
-    iput-object p2, p0, Landroidx/concurrent/futures/ToContinuation;->continuation:LSg/i;
+    iput-object p2, p0, Landroidx/concurrent/futures/ToContinuation;->continuation:LVg/h;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final getContinuation()LSg/i;
+.method public final getContinuation()LVg/h;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LSg/i<",
+            "LVg/h<",
             "TT;>;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/concurrent/futures/ToContinuation;->continuation:LSg/i;
+    iget-object p0, p0, Landroidx/concurrent/futures/ToContinuation;->continuation:LVg/h;
 
     return-object p0
 .end method
@@ -144,17 +144,17 @@
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Landroidx/concurrent/futures/ToContinuation;->continuation:LSg/i;
+    iget-object p0, p0, Landroidx/concurrent/futures/ToContinuation;->continuation:LVg/h;
 
     const/4 v0, 0x0
 
-    invoke-interface {p0, v0}, LSg/i;->s(Ljava/lang/Throwable;)Z
+    invoke-interface {p0, v0}, LVg/h;->o(Ljava/lang/Throwable;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     :try_start_0
-    iget-object v0, p0, Landroidx/concurrent/futures/ToContinuation;->continuation:LSg/i;
+    iget-object v0, p0, Landroidx/concurrent/futures/ToContinuation;->continuation:LVg/h;
 
     iget-object v1, p0, Landroidx/concurrent/futures/ToContinuation;->futureToObserve:Lcom/google/common/util/concurrent/ListenableFuture;
 
@@ -162,27 +162,26 @@
 
     move-result-object v1
 
-    invoke-interface {v0, v1}, Lof/e;->resumeWith(Ljava/lang/Object;)V
+    invoke-interface {v0, v1}, Lrf/e;->resumeWith(Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/util/concurrent/ExecutionException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
 
-    iget-object p0, p0, Landroidx/concurrent/futures/ToContinuation;->continuation:LSg/i;
+    iget-object p0, p0, Landroidx/concurrent/futures/ToContinuation;->continuation:LVg/h;
 
     invoke-static {v0}, Landroidx/concurrent/futures/ListenableFutureKt;->access$nonNullCause(Ljava/util/concurrent/ExecutionException;)Ljava/lang/Throwable;
 
     move-result-object v0
 
-    invoke-static {v0}, Lkf/l;->a(Ljava/lang/Throwable;)Lkf/k$a;
+    invoke-static {v0}, Lnf/j;->a(Ljava/lang/Throwable;)Lnf/i$a;
 
     move-result-object v0
 
-    invoke-interface {p0, v0}, Lof/e;->resumeWith(Ljava/lang/Object;)V
+    invoke-interface {p0, v0}, Lrf/e;->resumeWith(Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method

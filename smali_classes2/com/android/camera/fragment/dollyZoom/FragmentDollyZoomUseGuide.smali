@@ -15,12 +15,12 @@
 
 # virtual methods
 .method public final fillList(Ljava/util/List;)V
-    .locals 21
+    .locals 17
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/List<",
-            "LW1/b;",
+            "LY1/b;",
             ">;)V"
         }
     .end annotation
@@ -30,15 +30,15 @@
     move-object/from16 v1, p1
 
     :try_start_0
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v2
 
-    sget-boolean v3, LG7/b;->i:Z
+    sget-boolean v3, LI7/c;->i:Z
 
-    sget-object v3, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v3}, LG7/b;->s1()Z
+    invoke-virtual {v3}, LI7/c;->s1()Z
 
     move-result v3
 
@@ -63,11 +63,6 @@
     const-string v3, "dollyzoom/dolly_zoom_mode_use_guide_cv.mp4"
 
     goto :goto_0
-
-    :catch_0
-    move-exception v0
-
-    goto/16 :goto_4
 
     :cond_0
     const-string v3, "dollyzoom/dolly_zoom_mode_use_guide.mp4"
@@ -96,210 +91,208 @@
     goto :goto_1
 
     :goto_3
-    new-instance v12, LW1/i;
+    new-instance v4, LY1/j;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v4
-
-    invoke-virtual {v4}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object v4
-
-    invoke-virtual {v4}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
-
-    move-result-object v4
-
-    invoke-virtual {v4, v3}, Landroid/content/res/AssetManager;->openFd(Ljava/lang/String;)Landroid/content/res/AssetFileDescriptor;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v5
 
-    iget-object v6, v0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lv5/b;
+    invoke-virtual {v5}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
-    const v3, 0x7f14044a
+    move-result-object v5
+
+    invoke-virtual {v5}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v3}, Landroid/content/res/AssetManager;->openFd(Ljava/lang/String;)Landroid/content/res/AssetFileDescriptor;
+
+    move-result-object v5
+
+    iget-object v6, v0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lx5/b;
+
+    const v3, 0x7f140491
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object v3
 
-    const/4 v4, 0x1
+    const/4 v8, 0x1
 
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v4
-
-    filled-new-array {v4}, [Ljava/lang/Object;
-
-    move-result-object v4
-
-    invoke-static {v3, v4}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v8
 
-    const v3, 0x7f1405d7
+    filled-new-array {v8}, [Ljava/lang/Object;
+
+    move-result-object v8
+
+    invoke-static {v3, v8}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const v3, 0x7f140626
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object v9
 
-    const v3, 0x7f1405cd
+    const v3, 0x7f14061c
+
+    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v10
+
+    const v3, 0x7f14061e
+
+    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v11
+
+    const v3, 0x7f14061f
+
+    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v12
+
+    const v3, 0x7f140620
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object v13
 
-    const v3, 0x7f1405cf
+    const v3, 0x7f140621
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object v14
 
-    const v3, 0x7f1405d0
+    const v3, 0x7f140622
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object v15
 
-    const v3, 0x7f1405d1
-
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v16
-
-    const v3, 0x7f1405d2
-
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v17
-
-    const v3, 0x7f1405d3
-
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v18
-
-    filled-new-array/range {v13 .. v18}, [Ljava/lang/String;
+    filled-new-array/range {v10 .. v15}, [Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-static {v3}, LF2/a;->e([Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3}, LVg/I;->d([Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v10
 
     const/4 v11, 0x0
 
-    move-object v4, v12
+    invoke-direct/range {v4 .. v11}, LY1/j;-><init>(Landroid/content/res/AssetFileDescriptor;Lx5/b;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
-    invoke-direct/range {v4 .. v11}, LW1/i;-><init>(Landroid/content/res/AssetFileDescriptor;Lv5/b;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+    invoke-interface {v1, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-interface {v1, v12}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    new-instance v5, LY1/j;
 
-    new-instance v3, LW1/i;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    move-result-object v3
 
-    move-result-object v4
+    invoke-virtual {v3}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
-    invoke-virtual {v4}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    move-result-object v3
 
-    move-result-object v4
+    invoke-virtual {v3}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
 
-    invoke-virtual {v4}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
+    move-result-object v3
 
-    move-result-object v4
+    const-string v4, "dollyzoom/dolly_zoom_mode_samples.mp4"
 
-    const-string v5, "dollyzoom/dolly_zoom_mode_samples.mp4"
-
-    invoke-virtual {v4, v5}, Landroid/content/res/AssetManager;->openFd(Ljava/lang/String;)Landroid/content/res/AssetFileDescriptor;
-
-    move-result-object v14
-
-    iget-object v15, v0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lv5/b;
-
-    const v0, 0x7f14044c
-
-    invoke-virtual {v2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    const/4 v4, 0x2
-
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v4
-
-    filled-new-array {v4}, [Ljava/lang/Object;
-
-    move-result-object v4
-
-    invoke-static {v0, v4}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v17
-
-    const v0, 0x7f1405d8
-
-    invoke-virtual {v2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v18
-
-    const v0, 0x7f1405d4
-
-    invoke-virtual {v2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v4
-
-    const v0, 0x7f1405d5
-
-    invoke-virtual {v2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v5
-
-    const v0, 0x7f1405d6
-
-    invoke-virtual {v2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+    invoke-virtual {v3, v4}, Landroid/content/res/AssetManager;->openFd(Ljava/lang/String;)Landroid/content/res/AssetFileDescriptor;
 
     move-result-object v6
 
-    const v0, 0x7f1405ce
+    iget-object v7, v0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lx5/b;
+
+    const v0, 0x7f140493
 
     invoke-virtual {v2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v0
 
-    const-string v8, ""
+    const/4 v3, 0x2
 
-    const-string v9, ""
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    filled-new-array/range {v4 .. v9}, [Ljava/lang/String;
+    move-result-object v3
+
+    filled-new-array {v3}, [Ljava/lang/Object;
+
+    move-result-object v3
+
+    invoke-static {v0, v3}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v9
+
+    const v0, 0x7f140627
+
+    invoke-virtual {v2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v10
+
+    const v0, 0x7f140623
+
+    invoke-virtual {v2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v11
+
+    const v0, 0x7f140624
+
+    invoke-virtual {v2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v12
+
+    const v0, 0x7f140625
+
+    invoke-virtual {v2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v13
+
+    const v0, 0x7f14061d
+
+    invoke-virtual {v2, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v14
+
+    const-string v15, ""
+
+    const-string v16, ""
+
+    filled-new-array/range {v11 .. v16}, [Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0}, LF2/a;->e([Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, LVg/I;->d([Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v19
+    move-result-object v11
 
-    const/16 v20, 0x1
+    const/4 v12, 0x1
 
-    const v16, 0x7f080244
+    const v8, 0x7f080244
 
-    move-object v13, v3
+    invoke-direct/range {v5 .. v12}, LY1/j;-><init>(Landroid/content/res/AssetFileDescriptor;Lx5/b;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
-    invoke-direct/range {v13 .. v20}, LW1/i;-><init>(Landroid/content/res/AssetFileDescriptor;Lv5/b;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
-
-    invoke-interface {v1, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v1, v5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_5
+    return-void
 
-    :goto_4
+    :catch_0
+    move-exception v0
+
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "openFd failed "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v1}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v1}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -311,7 +304,6 @@
 
     invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_5
     return-void
 .end method
 
@@ -326,15 +318,15 @@
 .method public final onBackEvent(I)Z
     .locals 1
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/y1;
+    new-instance p1, LC3/e;
 
-    const/16 v0, 0x10
+    const/16 v0, 0x18
 
-    invoke-direct {p1, v0}, LA/y1;-><init>(I)V
+    invoke-direct {p1, v0}, LC3/e;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

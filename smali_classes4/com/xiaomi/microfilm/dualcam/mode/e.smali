@@ -3,22 +3,22 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Consumer;
+.implements Lio/reactivex/functions/Action;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;I)V
+.method public synthetic constructor <init>(Ljava/lang/Object;I)V
     .locals 0
 
     iput p2, p0, Lcom/xiaomi/microfilm/dualcam/mode/e;->a:I
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/dualcam/mode/e;->b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/dualcam/mode/e;->b:Ljava/lang/Object;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -27,32 +27,44 @@
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 1
+.method public final run()V
+    .locals 3
 
     iget v0, p0, Lcom/xiaomi/microfilm/dualcam/mode/e;->a:I
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/e;->b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/e;->b:Ljava/lang/Object;
 
     packed-switch v0, :pswitch_data_0
 
-    check-cast p1, LV3/d;
+    check-cast p0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;
 
-    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Cf(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LV3/d;)V
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, Lgd/a;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, LP0/f;
+
+    const/16 v2, 0x1c
+
+    invoke-direct {v1, p0, v2}, LP0/f;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 
     :pswitch_0
-    check-cast p1, LV3/C0;
+    check-cast p0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;
 
-    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->jj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LV3/C0;)V
+    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;->Lj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoRecordModule;)V
 
     return-void
 
     :pswitch_1
-    check-cast p1, LZ5/a;
+    check-cast p0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
 
-    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Aj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LZ5/a;)V
+    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Yi(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;)V
 
     return-void
 

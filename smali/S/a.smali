@@ -1,40 +1,35 @@
-.class public final synthetic LS/a;
+.class public interface abstract LS/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LQ1/d$d;
-
-
-# instance fields
-.field public final synthetic a:LS/b;
-
-
-# direct methods
-.method public synthetic constructor <init>(LS/b;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LS/a;->a:LS/b;
-
-    return-void
-.end method
+.implements LU3/a;
 
 
 # virtual methods
-.method public final onFoldStateChange(IIZ)V
-    .locals 0
+.method public abstract Gb(Lcom/android/camera/ui/h0;)V
+.end method
 
-    iget-object p0, p0, LS/a;->a:LS/b;
+.method public abstract Og(Lcom/android/camera/module/BaseModule;)V
+.end method
 
-    iget-object p0, p0, LS/b;->b:Lcom/xiaomi/camera/utils/lifecycle/FreshLiveData;
+.method public abstract clear()V
+.end method
 
-    new-instance p2, LS/c$b;
+.method public abstract g7(Lcom/android/camera/module/BaseModule;)Lu4/i;
+.end method
 
-    invoke-direct {p2, p1}, LS/c$b;-><init>(I)V
+.method public abstract gf(Lcom/android/camera/module/BaseModule;)Z
+.end method
 
-    invoke-virtual {p0, p2}, Lcom/xiaomi/camera/utils/lifecycle/FreshLiveData;->setValue(Ljava/lang/Object;)V
+.method public abstract r2(Lcom/android/camera/module/BaseModule;)Z
+.end method
 
-    return-void
+.method public abstract r5()V
+.end method
+
+.method public abstract u7(Lcom/android/camera/module/BaseModule;)V
+.end method
+
+.method public abstract ya(Lcom/android/camera/module/BaseModule;)Lu3/e;
 .end method

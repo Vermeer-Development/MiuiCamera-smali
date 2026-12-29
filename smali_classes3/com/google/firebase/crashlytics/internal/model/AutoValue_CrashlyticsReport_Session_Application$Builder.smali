@@ -110,7 +110,7 @@
 
 # virtual methods
 .method public build()Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Application;
-    .locals 10
+    .locals 9
 
     iget-object v1, p0, Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_Session_Application$Builder;->identifier:Ljava/lang/String;
 
@@ -123,7 +123,7 @@
     goto :goto_0
 
     :cond_0
-    new-instance v9, Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_Session_Application;
+    new-instance v0, Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_Session_Application;
 
     iget-object v3, p0, Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_Session_Application$Builder;->displayVersion:Ljava/lang/String;
 
@@ -137,11 +137,9 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_Session_Application;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Application$Organization;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_Session_Application$1;)V
 
-    return-object v9
+    return-object v0
 
     :cond_1
     :goto_0
@@ -171,7 +169,7 @@
 
     const-string v1, "Missing required properties:"
 
-    invoke-static {v1, v0}, LVa/a;->i(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v0}, LIg/v0;->l(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 

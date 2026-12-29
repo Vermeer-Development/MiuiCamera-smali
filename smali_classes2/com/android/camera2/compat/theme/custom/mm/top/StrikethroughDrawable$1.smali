@@ -93,11 +93,11 @@
 
     invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v1, LA/B2;
+    new-instance v1, LC/V;
 
-    const/16 v2, 0x14
+    const/16 v2, 0xf
 
-    invoke-direct {v1, v0, v2}, LA/B2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, v2}, LC/V;-><init>(Ljava/lang/Object;I)V
 
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable$1;->val$delay:I
 
@@ -105,13 +105,12 @@
 
     invoke-virtual {p1, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/IStrikethrough$IStrikethroughCallable;->onShowEnd()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

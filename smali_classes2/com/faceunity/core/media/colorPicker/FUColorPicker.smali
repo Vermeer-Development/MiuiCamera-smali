@@ -24,7 +24,7 @@
         "anchorY",
         "Lcom/faceunity/core/media/colorPicker/FUColorPicker$OnColorReadCallback;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "readRgba",
         "(IILcom/faceunity/core/media/colorPicker/FUColorPicker$OnColorReadCallback;)V",
         "OnColorReadCallback",
@@ -63,7 +63,7 @@
 
     invoke-static {p0}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
 
-    move-result-object p0
+    move-result-object v7
 
     const/16 v5, 0x1908
 
@@ -77,13 +77,11 @@
 
     move v2, p2
 
-    move-object v7, p0
-
     invoke-static/range {v1 .. v7}, Landroid/opengl/GLES20;->glReadPixels(IIIIIILjava/nio/Buffer;)V
 
-    invoke-virtual {p0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
+    invoke-virtual {v7}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    invoke-virtual {p0, v0}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
+    invoke-virtual {v7, v0}, Ljava/nio/ByteBuffer;->get([B)Ljava/nio/ByteBuffer;
 
     const/4 p0, 0x0
 

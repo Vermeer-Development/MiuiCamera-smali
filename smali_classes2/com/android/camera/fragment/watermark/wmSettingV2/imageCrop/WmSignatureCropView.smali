@@ -505,9 +505,9 @@
 
     iget p1, p1, Landroid/graphics/BitmapFactory$Options;->outWidth:I
 
-    sget v3, Ls0/e;->k:I
+    sget v3, Lu0/d;->k:I
 
-    sget v4, Ls0/e;->j:I
+    sget v4, Lu0/d;->j:I
 
     div-int/2addr p1, v4
 
@@ -523,16 +523,16 @@
 
     double-to-int v0, v2
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :try_start_2
-    invoke-static {p0, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, v1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_1
+    return v0
 
     :catch_0
     move-exception p0
@@ -551,7 +551,7 @@
     move-exception v1
 
     :try_start_4
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v1
     :try_end_4
@@ -564,7 +564,7 @@
 
     const-string p1, "getInSampleSize exception: "
 
-    invoke-static {p1, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -576,7 +576,6 @@
 
     invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return v0
 .end method
 
@@ -616,7 +615,7 @@
 
     const-string v6, ".webp"
 
-    invoke-static {v3, v4, v5, v6}, LE5/a;->f(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v4, v5, v6}, LAc/d0;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -652,7 +651,7 @@
 
     move-result-object p0
 
-    invoke-static {}, LK2/n;->b()Landroid/graphics/Bitmap$CompressFormat;
+    invoke-static {}, LM2/l;->e()Landroid/graphics/Bitmap$CompressFormat;
 
     move-result-object v3
 
@@ -663,16 +662,11 @@
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :try_start_2
-    invoke-static {v1, v2}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {v1}, Ljava/io/Closeable;->close()V
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_1
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
+    return-object v0
 
     :catchall_0
     move-exception p0
@@ -686,19 +680,21 @@
     move-exception v3
 
     :try_start_4
-    invoke-static {v1, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v1, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v3
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
+    :catch_0
+    move-exception p0
+
+    goto :goto_1
+
     :cond_1
+    return-object v0
+
     :goto_1
-    move-object v2, v0
-
-    goto :goto_3
-
-    :goto_2
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v3, "Failed to save image: "
@@ -715,47 +711,46 @@
 
     invoke-static {v1, v0, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_3
     return-object v2
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
     .locals 10
 
-    const-string v1, "canvas"
+    const-string v2, "canvas"
 
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
+    invoke-super/range {p0 .. p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
-    iget-boolean v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->m:Z
+    iget-boolean v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->m:Z
 
     iget-object v8, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->c:Landroid/graphics/RectF;
 
-    if-eqz v1, :cond_0
+    if-eqz v2, :cond_0
 
     invoke-direct {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->getImageDisplayRect()Landroid/graphics/RectF;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-virtual {v8, v1}, Landroid/graphics/RectF;->set(Landroid/graphics/RectF;)V
+    invoke-virtual {v8, v2}, Landroid/graphics/RectF;->set(Landroid/graphics/RectF;)V
 
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
-    iput-boolean v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->m:Z
+    iput-boolean v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->m:Z
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
-    move-result v1
+    move-result v2
 
-    int-to-float v4, v1
+    int-to-float v4, v2
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
-    move-result v1
+    move-result v2
 
-    int-to-float v5, v1
+    int-to-float v5, v2
 
     const/4 v2, 0x0
 
@@ -789,17 +784,17 @@
 
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->d:Landroid/graphics/Paint;
+    iget-object v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->d:Landroid/graphics/Paint;
 
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {p1, v8, v1}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+    invoke-virtual {p1, v8, v2}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->e:Landroid/graphics/Paint;
+    iget-object v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->e:Landroid/graphics/Paint;
 
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {p1, v8, v1}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+    invoke-virtual {p1, v8, v2}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
 
     iget v2, v8, Landroid/graphics/RectF;->left:F
 
@@ -809,11 +804,11 @@
 
     sub-float v3, v5, v7
 
-    const/16 v1, 0xa
+    const/16 v4, 0xa
 
-    int-to-float v1, v1
+    int-to-float v4, v4
 
-    mul-float v9, v7, v1
+    mul-float v9, v7, v4
 
     add-float v4, v9, v2
 
@@ -927,23 +922,19 @@
 
     sub-float v3, v2, v9
 
-    add-float v4, v1, v7
-
-    add-float v5, v2, v7
-
-    iget-object v6, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->f:Landroid/graphics/Paint;
-
-    invoke-static {v6}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
-
-    move-object v0, p1
+    move v4, v2
 
     move v2, v3
 
-    move v3, v4
+    add-float v3, v1, v7
 
-    move v4, v5
+    add-float/2addr v4, v7
 
-    move-object v5, v6
+    iget-object v5, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->f:Landroid/graphics/Paint;
+
+    invoke-static {v5}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    move-object v0, p1
 
     invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
@@ -951,7 +942,7 @@
 .end method
 
 .method public final onTouchEvent(Landroid/view/MotionEvent;)Z
-    .locals 16
+    .locals 20
 
     move-object/from16 v0, p0
 
@@ -979,15 +970,15 @@
 
     invoke-static {v11, v10}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
+    invoke-virtual {v11}, Landroid/view/MotionEvent;->getX()F
 
     move-result v10
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
+    invoke-virtual {v11}, Landroid/view/MotionEvent;->getY()F
 
     move-result v12
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
+    invoke-virtual {v11}, Landroid/view/MotionEvent;->getAction()I
 
     move-result v13
 
@@ -1012,7 +1003,7 @@
 
     if-ne v1, v9, :cond_5
 
-    invoke-direct/range {p0 .. p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->getImageDisplayRect()Landroid/graphics/RectF;
+    invoke-direct {v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->getImageDisplayRect()Landroid/graphics/RectF;
 
     move-result-object v1
 
@@ -1307,14 +1298,14 @@
 
     iput v1, v14, Landroid/graphics/RectF;->bottom:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
     return v9
 
     :cond_5
     if-ne v1, v2, :cond_a
 
-    invoke-direct/range {p0 .. p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->getImageDisplayRect()Landroid/graphics/RectF;
+    invoke-direct {v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->getImageDisplayRect()Landroid/graphics/RectF;
 
     move-result-object v1
 
@@ -1529,7 +1520,7 @@
 
     iput v1, v14, Landroid/graphics/RectF;->bottom:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
     goto :goto_2
 
@@ -1544,7 +1535,7 @@
 
     sub-float v2, v12, v2
 
-    invoke-direct/range {p0 .. p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->getImageDisplayRect()Landroid/graphics/RectF;
+    invoke-direct {v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->getImageDisplayRect()Landroid/graphics/RectF;
 
     move-result-object v3
 
@@ -1622,7 +1613,7 @@
 
     iput v12, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->o:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
     return v9
 
@@ -1646,97 +1637,99 @@
 
     iget v13, v14, Landroid/graphics/RectF;->top:F
 
-    iget v15, v14, Landroid/graphics/RectF;->right:F
+    move/from16 v16, v3
 
-    iget v7, v14, Landroid/graphics/RectF;->bottom:F
+    iget v3, v14, Landroid/graphics/RectF;->right:F
 
-    new-array v6, v1, [F
+    move/from16 v17, v4
 
-    aput v11, v6, v3
+    iget v4, v14, Landroid/graphics/RectF;->bottom:F
 
-    aput v13, v6, v9
+    move/from16 v18, v5
 
-    aput v15, v6, v8
+    new-array v5, v1, [F
 
-    aput v13, v6, v2
+    aput v11, v5, v16
 
-    aput v15, v6, v4
+    aput v13, v5, v9
 
-    aput v7, v6, v5
+    aput v3, v5, v8
 
-    const/4 v13, 0x6
+    aput v13, v5, v2
 
-    aput v11, v6, v13
+    aput v3, v5, v17
 
-    const/4 v11, 0x7
+    aput v4, v5, v18
 
-    aput v7, v6, v11
+    aput v11, v5, v6
 
-    move v7, v3
+    aput v4, v5, v7
+
+    move/from16 v3, v16
 
     :goto_3
-    if-ge v7, v1, :cond_13
+    if-ge v3, v1, :cond_13
 
-    aget v15, v6, v7
+    aget v4, v5, v3
 
-    sub-float v15, v10, v15
+    sub-float v4, v10, v4
 
-    float-to-double v4, v15
+    float-to-double v6, v4
 
-    invoke-static {v4, v5}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v6, v7}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v4
+    move-result-wide v6
 
-    iget v15, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->i:F
+    iget v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->i:F
 
-    float-to-double v1, v15
+    move/from16 v19, v12
 
-    cmpg-double v4, v4, v1
+    float-to-double v11, v4
+
+    cmpg-double v4, v6, v11
 
     if-gez v4, :cond_12
 
-    add-int/lit8 v4, v7, 0x1
+    add-int/lit8 v4, v3, 0x1
 
-    aget v4, v6, v4
+    aget v4, v5, v4
 
-    sub-float v4, v12, v4
+    sub-float v4, v19, v4
 
-    float-to-double v4, v4
+    float-to-double v6, v4
 
-    invoke-static {v4, v5}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v6, v7}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v4
+    move-result-wide v6
 
-    cmpg-double v1, v4, v1
+    cmpg-double v4, v6, v11
 
-    if-gez v1, :cond_12
+    if-gez v4, :cond_12
 
-    div-int/lit8 v1, v7, 0x2
+    div-int/2addr v3, v8
 
     goto :goto_4
 
     :cond_12
-    add-int/2addr v7, v8
+    add-int/2addr v3, v8
 
-    const/16 v1, 0x8
+    move/from16 v12, v19
 
-    const/4 v2, 0x3
+    const/4 v6, 0x6
 
-    const/4 v4, 0x4
-
-    const/4 v5, 0x5
+    const/4 v7, 0x7
 
     goto :goto_3
 
     :cond_13
-    const/4 v1, -0x1
+    move/from16 v19, v12
+
+    move v3, v15
 
     :goto_4
-    iput v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->k:I
+    iput v3, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->k:I
 
-    const/4 v2, -0x1
-
-    if-eq v1, v2, :cond_14
+    if-eq v3, v15, :cond_14
 
     iput v9, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->p:I
 
@@ -1747,33 +1740,33 @@
 
     sub-float v1, v10, v1
 
-    float-to-double v1, v1
+    float-to-double v3, v1
 
-    invoke-static {v1, v2}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v3, v4}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v1
+    move-result-wide v3
 
-    iget v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->j:F
+    iget v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->j:F
 
-    float-to-double v4, v4
+    float-to-double v5, v1
 
-    cmpg-double v1, v1, v4
+    cmpg-double v1, v3, v5
 
     if-gez v1, :cond_15
 
     iget v1, v14, Landroid/graphics/RectF;->top:F
 
-    cmpl-float v1, v12, v1
+    cmpl-float v1, v19, v1
 
     if-lez v1, :cond_15
 
     iget v1, v14, Landroid/graphics/RectF;->bottom:F
 
-    cmpg-float v1, v12, v1
+    cmpg-float v1, v19, v1
 
     if-gez v1, :cond_15
 
-    const/4 v4, 0x4
+    move/from16 v4, v17
 
     goto :goto_5
 
@@ -1782,44 +1775,44 @@
 
     sub-float v1, v10, v1
 
-    float-to-double v1, v1
+    float-to-double v3, v1
 
-    invoke-static {v1, v2}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v3, v4}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v1
+    move-result-wide v3
 
-    cmpg-double v1, v1, v4
+    cmpg-double v1, v3, v5
 
     if-gez v1, :cond_16
 
     iget v1, v14, Landroid/graphics/RectF;->top:F
 
-    cmpl-float v1, v12, v1
+    cmpl-float v1, v19, v1
 
     if-lez v1, :cond_16
 
     iget v1, v14, Landroid/graphics/RectF;->bottom:F
 
-    cmpg-float v1, v12, v1
+    cmpg-float v1, v19, v1
 
     if-gez v1, :cond_16
 
-    move v4, v13
+    const/4 v4, 0x6
 
     goto :goto_5
 
     :cond_16
     iget v1, v14, Landroid/graphics/RectF;->top:F
 
-    sub-float v1, v12, v1
+    sub-float v12, v19, v1
 
-    float-to-double v1, v1
+    float-to-double v3, v12
 
-    invoke-static {v1, v2}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v3, v4}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v1
+    move-result-wide v3
 
-    cmpg-double v1, v1, v4
+    cmpg-double v1, v3, v5
 
     if-gez v1, :cond_17
 
@@ -1835,22 +1828,22 @@
 
     if-gez v1, :cond_17
 
-    const/4 v4, 0x5
+    move/from16 v4, v18
 
     goto :goto_5
 
     :cond_17
     iget v1, v14, Landroid/graphics/RectF;->bottom:F
 
-    sub-float v1, v12, v1
+    sub-float v12, v19, v1
 
-    float-to-double v1, v1
+    float-to-double v3, v12
 
-    invoke-static {v1, v2}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v3, v4}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v1
+    move-result-wide v3
 
-    cmpg-double v1, v1, v4
+    cmpg-double v1, v3, v5
 
     if-gez v1, :cond_18
 
@@ -1866,45 +1859,45 @@
 
     if-gez v1, :cond_18
 
-    move v4, v11
+    const/4 v4, 0x7
 
     goto :goto_5
 
     :cond_18
-    const/4 v4, -0x1
+    move v4, v15
 
     :goto_5
     iput v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->l:I
 
-    const/4 v1, -0x1
+    if-eq v4, v15, :cond_19
 
-    if-eq v4, v1, :cond_19
-
-    const/4 v1, 0x3
-
-    iput v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->p:I
+    iput v2, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->p:I
 
     iput v10, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->n:F
 
-    iput v12, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->o:F
+    move/from16 v1, v19
+
+    iput v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->o:F
 
     return v9
 
     :cond_19
-    invoke-virtual {v14, v10, v12}, Landroid/graphics/RectF;->contains(FF)Z
+    move/from16 v1, v19
 
-    move-result v1
+    invoke-virtual {v14, v10, v1}, Landroid/graphics/RectF;->contains(FF)Z
 
-    if-eqz v1, :cond_1a
+    move-result v2
+
+    if-eqz v2, :cond_1a
 
     iput v8, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->p:I
 
     iput v10, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->n:F
 
-    iput v12, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->o:F
+    iput v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmSignatureCropView;->o:F
 
     return v9
 
     :cond_1a
-    return v3
+    return v16
 .end method

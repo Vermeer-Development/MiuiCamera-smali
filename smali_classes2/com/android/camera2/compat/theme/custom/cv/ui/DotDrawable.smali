@@ -107,9 +107,9 @@
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/ui/DotDrawable;->mValueAnimator:Landroid/animation/ValueAnimator;
 
-    new-instance v0, Ld6/a;
+    new-instance v0, Lf6/a;
 
-    invoke-direct {v0, p0}, Ld6/a;-><init>(Lcom/android/camera2/compat/theme/custom/cv/ui/DotDrawable;)V
+    invoke-direct {v0, p0}, Lf6/a;-><init>(Lcom/android/camera2/compat/theme/custom/cv/ui/DotDrawable;)V
 
     invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 

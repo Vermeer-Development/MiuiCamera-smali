@@ -136,7 +136,7 @@
 
     new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string v1, "onReceive: "
+    const-string/jumbo v1, "onReceive: "
 
     invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

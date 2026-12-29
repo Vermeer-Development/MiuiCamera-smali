@@ -3,7 +3,18 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lf5/a;
+.implements Lh5/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/android/camera/preferences/tintcolor/TintColorSelectorPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
 
 
 # instance fields
@@ -30,7 +41,7 @@
 .method public final a(I)V
     .locals 4
 
-    invoke-static {p1}, LP3/a;->a(I)Ljava/lang/String;
+    invoke-static {p1}, LR3/a;->a(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -58,14 +69,14 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1, p0, v0}, Lcom/android/camera/fragment/settings/common/TintColorFragment;->ui(ILjava/lang/String;)V
+    invoke-virtual {v1, p0, v0}, Lcom/android/camera/fragment/settings/common/TintColorFragment;->vi(ILjava/lang/String;)V
 
     :cond_0
     const-string p0, "group "
 
     const-string v0, " picked"
 
-    invoke-static {p0, p1, v0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, v0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -83,7 +94,7 @@
 .method public final b(II)V
     .locals 3
 
-    invoke-static {p1}, LP3/a;->a(I)Ljava/lang/String;
+    invoke-static {p1}, LR3/a;->a(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -109,7 +120,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1, p0, v0}, Lcom/android/camera/fragment/settings/common/TintColorFragment;->ui(ILjava/lang/String;)V
+    invoke-virtual {v1, p0, v0}, Lcom/android/camera/fragment/settings/common/TintColorFragment;->vi(ILjava/lang/String;)V
 
     :cond_0
     const-string p0, "group "
@@ -118,7 +129,7 @@
 
     const-string v2, " picked, name: "
 
-    invoke-static {p1, p2, p0, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, p0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 

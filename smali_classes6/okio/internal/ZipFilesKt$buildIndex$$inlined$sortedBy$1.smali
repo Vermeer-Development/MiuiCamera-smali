@@ -80,7 +80,7 @@
 
     move-result-object p1
 
-    invoke-static {p0, p1}, LFg/y;->e(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+    invoke-static {p0, p1}, LIg/H;->b(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
 
     move-result p0
 

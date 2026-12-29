@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
-.implements Led/g;
+.implements Lgd/i;
 
 
 # annotations
@@ -64,14 +64,14 @@
 
 
 # virtual methods
-.method public final Pd(Landroid/widget/Button;)V
+.method public final Rd(Landroid/widget/Button;)V
     .locals 3
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
-    const v1, 0x7f080d44
+    const v1, 0x7f080d48
 
     const/4 v2, 0x0
 
@@ -96,68 +96,6 @@
     return-void
 .end method
 
-.method public final Wc(I)V
-    .locals 1
-
-    if-eqz p1, :cond_2
-
-    const/4 v0, 0x1
-
-    if-eq p1, v0, :cond_1
-
-    const/4 v0, 0x2
-
-    if-eq p1, v0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->c:Landroid/widget/Button;
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->Pd(Landroid/widget/Button;)V
-
-    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->b:Landroid/widget/Button;
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->fe(Landroid/widget/Button;)V
-
-    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->d:Landroid/widget/Button;
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->fe(Landroid/widget/Button;)V
-
-    goto :goto_0
-
-    :cond_1
-    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->d:Landroid/widget/Button;
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->Pd(Landroid/widget/Button;)V
-
-    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->b:Landroid/widget/Button;
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->fe(Landroid/widget/Button;)V
-
-    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->c:Landroid/widget/Button;
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->fe(Landroid/widget/Button;)V
-
-    goto :goto_0
-
-    :cond_2
-    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->b:Landroid/widget/Button;
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->Pd(Landroid/widget/Button;)V
-
-    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->c:Landroid/widget/Button;
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->fe(Landroid/widget/Button;)V
-
-    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->d:Landroid/widget/Button;
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->fe(Landroid/widget/Button;)V
-
-    :goto_0
-    return-void
-.end method
-
 .method public final dismiss(II)Z
     .locals 2
 
@@ -167,7 +105,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, LM/j;->a([I)Landroid/view/animation/AnimationSet;
+    invoke-static {p1}, LO/i;->a([I)Landroid/view/animation/AnimationSet;
 
     move-result-object p1
 
@@ -190,60 +128,6 @@
     const/4 p0, 0x0
 
     return p0
-.end method
-
-.method public final fe(Landroid/widget/Button;)V
-    .locals 3
-
-    invoke-static {}, Ls0/b;->L()Z
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    const v2, 0x7f080d46
-
-    invoke-static {v0, v2, v1}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
-
-    move-result-object v0
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    const v2, 0x7f080d45
-
-    invoke-static {v0, v2, v1}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
-
-    move-result-object v0
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
-
-    :goto_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p0
-
-    const v0, 0x7f0609fd
-
-    invoke-virtual {p0, v0, v1}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
-
-    move-result p0
-
-    invoke-virtual {p1, p0}, Landroid/widget/TextView;->setTextColor(I)V
-
-    return-void
 .end method
 
 .method public final getFragmentId()I
@@ -270,6 +154,67 @@
     const-string p0, "FragmentMusicPopup"
 
     return-object p0
+.end method
+
+.method public final id(I)V
+    .locals 1
+
+    if-eqz p1, :cond_2
+
+    const/4 v0, 0x1
+
+    if-eq p1, v0, :cond_1
+
+    const/4 v0, 0x2
+
+    if-eq p1, v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->c:Landroid/widget/Button;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->Rd(Landroid/widget/Button;)V
+
+    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->b:Landroid/widget/Button;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->je(Landroid/widget/Button;)V
+
+    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->d:Landroid/widget/Button;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->je(Landroid/widget/Button;)V
+
+    return-void
+
+    :cond_1
+    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->d:Landroid/widget/Button;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->Rd(Landroid/widget/Button;)V
+
+    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->b:Landroid/widget/Button;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->je(Landroid/widget/Button;)V
+
+    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->c:Landroid/widget/Button;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->je(Landroid/widget/Button;)V
+
+    return-void
+
+    :cond_2
+    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->b:Landroid/widget/Button;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->Rd(Landroid/widget/Button;)V
+
+    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->c:Landroid/widget/Button;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->je(Landroid/widget/Button;)V
+
+    iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->d:Landroid/widget/Button;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->je(Landroid/widget/Button;)V
+
+    return-void
 .end method
 
 .method public final initView(Landroid/view/View;)V
@@ -355,13 +300,13 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    new-instance p1, Ldd/r;
+    new-instance p1, Lfd/r;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    invoke-direct {p1, v0}, Ldd/r;-><init>(Landroid/content/Context;)V
+    invoke-direct {p1, v0}, Lfd/r;-><init>(Landroid/content/Context;)V
 
     new-instance v0, Ljava/util/ArrayList;
 
@@ -373,7 +318,7 @@
 
     new-instance v2, Lcom/xiaomi/milive/music/FragmentMusicRecommend;
 
-    invoke-direct {v2, p1}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;-><init>(Ldd/r;)V
+    invoke-direct {v2, p1}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;-><init>(Lfd/r;)V
 
     new-instance v3, Ljava/util/ArrayList;
 
@@ -387,7 +332,7 @@
 
     new-instance v2, Lcom/xiaomi/milive/music/FragmentMusicFavorite;
 
-    invoke-direct {v2, p1}, Lcom/xiaomi/milive/music/FragmentMusicFavorite;-><init>(Ldd/r;)V
+    invoke-direct {v2, p1}, Lcom/xiaomi/milive/music/FragmentMusicFavorite;-><init>(Lfd/r;)V
 
     invoke-virtual {v2, v1}, Lcom/android/camera/fragment/AbstractFragment;->setContainerType(I)V
 
@@ -395,7 +340,7 @@
 
     new-instance v2, Lcom/xiaomi/milive/music/FragmentMusicLocal;
 
-    invoke-direct {v2, p1}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;-><init>(Ldd/r;)V
+    invoke-direct {v2, p1}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;-><init>(Lfd/r;)V
 
     invoke-virtual {v2, v1}, Lcom/android/camera/fragment/AbstractFragment;->setContainerType(I)V
 
@@ -417,13 +362,13 @@
 
     invoke-virtual {v0, p1}, Landroidx/viewpager2/widget/ViewPager2;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    sget p1, Ldd/p;->b:I
+    sget p1, Lfd/q;->b:I
 
     iget-object v0, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->e:Landroidx/viewpager2/widget/ViewPager2;
 
     invoke-virtual {v0, p1}, Landroidx/viewpager2/widget/ViewPager2;->setCurrentItem(I)V
 
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->Wc(I)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->id(I)V
 
     iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->e:Landroidx/viewpager2/widget/ViewPager2;
 
@@ -433,15 +378,15 @@
 
     invoke-virtual {p1, v0}, Landroidx/viewpager2/widget/ViewPager2;->registerOnPageChangeCallback(Landroidx/viewpager2/widget/ViewPager2$OnPageChangeCallback;)V
 
-    invoke-static {}, Led/h;->impl()Ljava/util/Optional;
+    invoke-static {}, Lgd/j;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/C3;
+    new-instance v0, LC/B;
 
     const/4 v1, 0x3
 
-    invoke-direct {v0, v1}, LA/C3;-><init>(I)V
+    invoke-direct {v0, v1}, LC/B;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -470,13 +415,13 @@
     goto :goto_1
 
     :cond_0
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object p1
 
     const-class v0, Lcom/xiaomi/milive/data/LiveMasterProcessing;
 
-    invoke-virtual {p1, v0}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {p1, v0}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object p1
 
@@ -550,17 +495,15 @@
     :goto_0
     iget-object v0, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->i:Landroid/widget/CheckBox;
 
-    new-instance v1, LPe/c;
+    new-instance v1, Lfd/f;
 
-    const/4 v2, 0x1
-
-    invoke-direct {v1, p0, p1, v2}, LPe/c;-><init>(Ljava/lang/Object;ZI)V
+    invoke-direct {v1, p0, p1}, Lfd/f;-><init>(Lcom/xiaomi/milive/music/FragmentMusicPopup;Z)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->i:Landroid/widget/CheckBox;
 
-    new-instance v0, Ldd/g;
+    new-instance v0, Lfd/g;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -569,9 +512,11 @@
     :goto_1
     iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->g:Landroid/view/View;
 
-    new-instance v0, Ldd/f;
+    new-instance v0, Lcom/android/camera/ui/l;
 
-    invoke-direct {v0, p0}, Ldd/f;-><init>(Lcom/xiaomi/milive/music/FragmentMusicPopup;)V
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p0, v1}, Lcom/android/camera/ui/l;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
@@ -605,13 +550,66 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
+.end method
+
+.method public final je(Landroid/widget/Button;)V
+    .locals 3
+
+    invoke-static {}, Lu0/b;->L()Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    const v2, 0x7f080d4a
+
+    invoke-static {v0, v2, v1}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    const v2, 0x7f080d49
+
+    invoke-static {v0, v2, v1}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+
+    :goto_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    const v0, 0x7f0609fd
+
+    invoke-virtual {p0, v0, v1}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+
+    move-result p0
+
+    invoke-virtual {p1, p0}, Landroid/widget/TextView;->setTextColor(I)V
+
+    return-void
 .end method
 
 .method public final onClick(Landroid/view/View;)V
@@ -638,7 +636,7 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->e:Landroidx/viewpager2/widget/ViewPager2;
@@ -647,7 +645,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/viewpager2/widget/ViewPager2;->setCurrentItem(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->e:Landroidx/viewpager2/widget/ViewPager2;
@@ -656,7 +654,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/viewpager2/widget/ViewPager2;->setCurrentItem(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p0, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->e:Landroidx/viewpager2/widget/ViewPager2;
@@ -665,7 +663,6 @@
 
     invoke-virtual {p0, p1}, Landroidx/viewpager2/widget/ViewPager2;->setCurrentItem(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -674,7 +671,7 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/AbstractFragment;->onDestroyView()V
 
-    invoke-virtual {p0}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->vd()V
+    invoke-virtual {p0}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->yd()V
 
     return-void
 .end method
@@ -696,22 +693,28 @@
 
     if-ne p3, p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->vd()V
+    invoke-virtual {p0}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->yd()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->o:Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Landroidx/fragment/app/Fragment;->isAdded()Z
 
     move-result p1
 
-    if-nez p1, :cond_2
+    if-nez p1, :cond_1
+
+    goto :goto_0
 
     :cond_1
+    return-void
+
+    :cond_2
+    :goto_0
     new-instance p1, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;
 
     invoke-direct {p1}, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;-><init>()V
@@ -740,14 +743,12 @@
 
     const v0, 0x7f0b0605
 
-    invoke-static {p1, v0, p2, p3}, Ljc/z;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
+    invoke-static {p1, v0, p2, p3}, Llc/y;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->o:Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/AbstractFragment;->registerProtocol()V
 
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -762,7 +763,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LM/j;->a([I)Landroid/view/animation/AnimationSet;
+    invoke-static {p0}, LO/i;->a([I)Landroid/view/animation/AnimationSet;
 
     move-result-object p0
 
@@ -784,7 +785,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LM/j;->a([I)Landroid/view/animation/AnimationSet;
+    invoke-static {p0}, LO/i;->a([I)Landroid/view/animation/AnimationSet;
 
     move-result-object p0
 
@@ -795,12 +796,12 @@
     return-object p0
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 3
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -812,11 +813,11 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    const-class v0, Led/g;
+    const-class v0, Lgd/i;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -841,7 +842,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LM/j;->a([I)Landroid/view/animation/AnimationSet;
+    invoke-static {v0}, LO/i;->a([I)Landroid/view/animation/AnimationSet;
 
     move-result-object v0
 
@@ -864,12 +865,12 @@
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 3
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -881,11 +882,11 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    const-class v0, Led/g;
+    const-class v0, Lgd/i;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -899,7 +900,7 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-static {}, Ls0/b;->L()Z
+    invoke-static {}, Lu0/b;->L()Z
 
     move-result p2
 
@@ -935,7 +936,7 @@
     invoke-virtual {p1, p2}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
     :goto_0
-    invoke-static {}, Ls0/e;->i()I
+    invoke-static {}, Lu0/d;->i()I
 
     move-result p2
 
@@ -949,12 +950,12 @@
 
     move-result p1
 
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->Wc(I)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/music/FragmentMusicPopup;->id(I)V
 
     return-void
 .end method
 
-.method public final vd()V
+.method public final yd()V
     .locals 5
 
     iget-object v0, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->e:Landroidx/viewpager2/widget/ViewPager2;
@@ -1042,7 +1043,7 @@
 
     move-result-object v1
 
-    invoke-static {v0, v1}, Ljc/z;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
+    invoke-static {v0, v1}, Llc/y;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
 
     iget-object p0, p0, Lcom/xiaomi/milive/music/FragmentMusicPopup;->o:Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;
 

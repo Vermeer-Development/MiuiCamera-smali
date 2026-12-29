@@ -17,7 +17,7 @@
 
 
 # instance fields
-.field protected mEglCore:LUe/c;
+.field protected mEglCore:LWe/c;
 
 .field protected mSupportRealtimeEffect:Z
 
@@ -35,7 +35,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Lcom/android/camera/data/data/c;ZLUe/c;)V
+.method public constructor <init>(Landroid/content/Context;Lcom/android/camera/data/data/c;ZLWe/c;)V
     .locals 0
 
     .line 3
@@ -45,7 +45,7 @@
     iput-boolean p3, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;->mSupportRealtimeEffect:Z
 
     .line 5
-    iput-object p4, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;->mEglCore:LUe/c;
+    iput-object p4, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;->mEglCore:LWe/c;
 
     return-void
 .end method
@@ -102,9 +102,9 @@
 
     new-instance v0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$EffectRealtimeItemHolderCV;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;->mEglCore:LUe/c;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;->mEglCore:LWe/c;
 
-    invoke-direct {v0, p0, p1, v1}, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$EffectRealtimeItemHolderCV;-><init>(Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;Landroid/view/View;LUe/c;)V
+    invoke-direct {v0, p0, p1, v1}, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$EffectRealtimeItemHolderCV;-><init>(Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;Landroid/view/View;LWe/c;)V
 
     goto :goto_0
 
@@ -118,7 +118,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-static {p1}, LM/i;->e(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->e(Landroid/view/View;)V
 
     return-object v0
 .end method
@@ -150,9 +150,9 @@
 
     new-instance p1, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$EffectRealtimeItemHolderCV;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;->mEglCore:LUe/c;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;->mEglCore:LWe/c;
 
-    invoke-direct {p1, p0, v0, v1}, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$EffectRealtimeItemHolderCV;-><init>(Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;Landroid/view/View;LUe/c;)V
+    invoke-direct {p1, p0, v0, v1}, Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter$EffectRealtimeItemHolderCV;-><init>(Lcom/android/camera2/compat/theme/custom/cv/RealtimeEffectItemAdapter;Landroid/view/View;LWe/c;)V
 
     return-object p1
 

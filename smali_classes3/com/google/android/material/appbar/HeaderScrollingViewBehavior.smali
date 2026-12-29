@@ -117,7 +117,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     invoke-virtual {p0, p1}, Lcom/google/android/material/appbar/HeaderScrollingViewBehavior;->getOverlapRatioForOffset(Landroid/view/View;)F
@@ -134,10 +134,9 @@
 
     invoke-static {p1, v1, p0}, Landroidx/core/math/MathUtils;->clamp(III)I
 
-    move-result v1
+    move-result p0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method public getOverlapRatioForOffset(Landroid/view/View;)F
@@ -298,11 +297,11 @@
     iput p1, v5, Landroid/graphics/Rect;->right:I
 
     :cond_0
-    iget-object p1, p0, Lcom/google/android/material/appbar/HeaderScrollingViewBehavior;->tempRect2:Landroid/graphics/Rect;
+    iget-object v6, p0, Lcom/google/android/material/appbar/HeaderScrollingViewBehavior;->tempRect2:Landroid/graphics/Rect;
 
-    iget v1, v1, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->gravity:I
+    iget p1, v1, Landroidx/coordinatorlayout/widget/CoordinatorLayout$LayoutParams;->gravity:I
 
-    invoke-static {v1}, Lcom/google/android/material/appbar/HeaderScrollingViewBehavior;->resolveGravity(I)I
+    invoke-static {p1}, Lcom/google/android/material/appbar/HeaderScrollingViewBehavior;->resolveGravity(I)I
 
     move-result v2
 
@@ -314,31 +313,29 @@
 
     move-result v4
 
-    move-object v6, p1
-
     move v7, p3
 
     invoke-static/range {v2 .. v7}, Landroidx/core/view/GravityCompat;->apply(IIILandroid/graphics/Rect;Landroid/graphics/Rect;I)V
 
     invoke-virtual {p0, v0}, Lcom/google/android/material/appbar/HeaderScrollingViewBehavior;->getOverlapPixelsForOffset(Landroid/view/View;)I
 
-    move-result p3
+    move-result p1
 
-    iget v1, p1, Landroid/graphics/Rect;->left:I
+    iget p3, v6, Landroid/graphics/Rect;->left:I
 
-    iget v2, p1, Landroid/graphics/Rect;->top:I
+    iget v1, v6, Landroid/graphics/Rect;->top:I
 
-    sub-int/2addr v2, p3
+    sub-int/2addr v1, p1
 
-    iget v3, p1, Landroid/graphics/Rect;->right:I
+    iget v2, v6, Landroid/graphics/Rect;->right:I
 
-    iget v4, p1, Landroid/graphics/Rect;->bottom:I
+    iget v3, v6, Landroid/graphics/Rect;->bottom:I
 
-    sub-int/2addr v4, p3
+    sub-int/2addr v3, p1
 
-    invoke-virtual {p2, v1, v2, v3, v4}, Landroid/view/View;->layout(IIII)V
+    invoke-virtual {p2, p3, v1, v2, v3}, Landroid/view/View;->layout(IIII)V
 
-    iget p1, p1, Landroid/graphics/Rect;->top:I
+    iget p1, v6, Landroid/graphics/Rect;->top:I
 
     invoke-virtual {v0}, Landroid/view/View;->getBottom()I
 
@@ -348,16 +345,17 @@
 
     iput p1, p0, Lcom/google/android/material/appbar/HeaderScrollingViewBehavior;->verticalLayoutGap:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    invoke-super {p0, p1, p2, p3}, Lcom/google/android/material/appbar/ViewOffsetBehavior;->layoutChild(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;I)V
+    move v7, p3
+
+    invoke-super {p0, p1, p2, v7}, Lcom/google/android/material/appbar/ViewOffsetBehavior;->layoutChild(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;I)V
 
     const/4 p1, 0x0
 
     iput p1, p0, Lcom/google/android/material/appbar/HeaderScrollingViewBehavior;->verticalLayoutGap:I
 
-    :goto_0
     return-void
 .end method
 

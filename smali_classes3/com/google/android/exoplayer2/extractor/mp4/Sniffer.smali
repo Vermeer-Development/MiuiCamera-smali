@@ -48,8 +48,8 @@
         0x33677336
         0x33676536
         0x33676736
-        0x4d345620    # 1.89096448E8f
-        0x4d344120    # 1.89010432E8f
+        0x4d345620    # 1.8909645E8f
+        0x4d344120    # 1.8901043E8f
         0x66347620
         0x6b646469
         0x4d345650
@@ -147,7 +147,7 @@
 
     move-object/from16 v0, p0
 
-    invoke-interface/range {p0 .. p0}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getLength()J
+    invoke-interface {v0}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getLength()J
 
     move-result-wide v1
 
@@ -187,7 +187,7 @@
     :goto_1
     const/4 v11, 0x1
 
-    if-ge v9, v6, :cond_2
+    if-ge v9, v6, :cond_11
 
     const/16 v12, 0x8
 
@@ -201,16 +201,11 @@
 
     move-result v13
 
-    if-nez v13, :cond_3
+    if-nez v13, :cond_2
+
+    goto/16 :goto_7
 
     :cond_2
-    move v5, v8
-
-    move v8, v11
-
-    goto/16 :goto_9
-
-    :cond_3
     invoke-virtual {v7}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt()J
 
     move-result-wide v13
@@ -223,7 +218,7 @@
 
     cmp-long v16, v13, v16
 
-    if-nez v16, :cond_4
+    if-nez v16, :cond_3
 
     invoke-virtual {v7}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
@@ -239,28 +234,32 @@
 
     move-result-wide v16
 
+    move v4, v8
+
+    move/from16 v18, v9
+
     move v3, v13
 
     move-wide/from16 v13, v16
 
     goto :goto_2
 
-    :cond_4
+    :cond_3
     const-wide/16 v16, 0x0
 
     cmp-long v16, v13, v16
 
-    if-nez v16, :cond_5
+    if-nez v16, :cond_4
 
-    invoke-interface/range {p0 .. p0}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getLength()J
+    invoke-interface {v0}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getLength()J
 
     move-result-wide v16
 
     cmp-long v18, v16, v3
 
-    if-eqz v18, :cond_5
+    if-eqz v18, :cond_4
 
-    invoke-interface/range {p0 .. p0}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPeekPosition()J
+    invoke-interface {v0}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPeekPosition()J
 
     move-result-wide v13
 
@@ -270,210 +269,203 @@
 
     add-long v13, v16, v13
 
-    :cond_5
+    :cond_4
+    move v4, v8
+
+    move/from16 v18, v9
+
     move v3, v12
 
     :goto_2
-    int-to-long v11, v3
+    int-to-long v8, v3
 
-    cmp-long v19, v13, v11
+    cmp-long v19, v13, v8
 
-    if-gez v19, :cond_6
+    if-gez v19, :cond_5
 
-    return v8
+    return v4
 
-    :cond_6
-    add-int/2addr v9, v3
+    :cond_5
+    add-int v3, v18, v3
 
-    const v3, 0x6d6f6f76
+    move/from16 v18, v4
 
-    if-ne v15, v3, :cond_8
+    const v4, 0x6d6f6f76
 
-    long-to-int v3, v13
+    if-ne v15, v4, :cond_7
 
-    add-int/2addr v6, v3
+    long-to-int v4, v13
 
-    if-eqz v5, :cond_7
+    add-int/2addr v6, v4
 
-    int-to-long v3, v6
+    if-eqz v5, :cond_6
 
-    cmp-long v3, v3, v1
+    int-to-long v8, v6
 
-    if-lez v3, :cond_7
+    cmp-long v4, v8, v1
+
+    if-lez v4, :cond_6
 
     long-to-int v6, v1
 
-    :cond_7
-    :goto_3
+    :cond_6
+    move v9, v3
+
+    move/from16 v8, v18
+
     const-wide/16 v3, -0x1
 
     goto :goto_1
 
-    :cond_8
-    const v3, 0x6d6f6f66
+    :cond_7
+    const v4, 0x6d6f6f66
 
-    if-eq v15, v3, :cond_9
+    if-eq v15, v4, :cond_10
 
-    const v3, 0x6d766578
+    const v4, 0x6d766578
 
-    if-ne v15, v3, :cond_a
-
-    :cond_9
-    move v5, v8
-
-    const/4 v8, 0x1
-
-    goto :goto_8
-
-    :cond_a
-    move v3, v5
-
-    int-to-long v4, v9
-
-    add-long/2addr v4, v13
-
-    sub-long/2addr v4, v11
-
-    move/from16 v20, v9
-
-    int-to-long v8, v6
-
-    cmp-long v4, v4, v8
-
-    if-ltz v4, :cond_b
-
-    const/4 v5, 0x0
-
-    const/4 v8, 0x1
-
-    goto :goto_9
-
-    :cond_b
-    sub-long/2addr v13, v11
-
-    long-to-int v4, v13
-
-    add-int v9, v20, v4
-
-    const v5, 0x66747970
-
-    if-ne v15, v5, :cond_11
-
-    const/16 v5, 0x8
-
-    if-ge v4, v5, :cond_c
-
-    const/4 v5, 0x0
-
-    return v5
-
-    :cond_c
-    const/4 v5, 0x0
-
-    invoke-virtual {v7, v4}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->reset(I)V
-
-    invoke-virtual {v7}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
-
-    move-result-object v8
-
-    invoke-interface {v0, v8, v5, v4}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->peekFully([BII)V
-
-    div-int/lit8 v4, v4, 0x4
-
-    const/4 v5, 0x0
-
-    :goto_4
-    if-ge v5, v4, :cond_f
-
-    const/4 v8, 0x1
-
-    if-ne v5, v8, :cond_d
-
-    const/4 v11, 0x4
-
-    invoke-virtual {v7, v11}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->skipBytes(I)V
-
-    move/from16 v12, p2
-
-    goto :goto_5
-
-    :cond_d
-    invoke-virtual {v7}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readInt()I
-
-    move-result v11
-
-    move/from16 v12, p2
-
-    invoke-static {v11, v12}, Lcom/google/android/exoplayer2/extractor/mp4/Sniffer;->isCompatibleBrand(IZ)Z
-
-    move-result v11
-
-    if-eqz v11, :cond_e
-
-    move v10, v8
+    if-ne v15, v4, :cond_8
 
     goto :goto_6
 
-    :cond_e
-    :goto_5
-    add-int/lit8 v5, v5, 0x1
+    :cond_8
+    int-to-long v11, v3
 
-    goto :goto_4
+    add-long/2addr v11, v13
 
-    :cond_f
-    move/from16 v12, p2
+    sub-long/2addr v11, v8
 
-    :goto_6
-    if-nez v10, :cond_10
+    move/from16 v20, v5
 
-    const/4 v5, 0x0
+    int-to-long v4, v6
 
-    return v5
+    cmp-long v4, v11, v4
 
-    :cond_10
-    const/4 v5, 0x0
+    if-ltz v4, :cond_9
 
     goto :goto_7
 
-    :cond_11
-    move/from16 v12, p2
+    :cond_9
+    sub-long/2addr v13, v8
 
-    const/4 v5, 0x0
+    long-to-int v5, v13
 
-    if-eqz v4, :cond_12
+    add-int v9, v3, v5
 
-    invoke-interface {v0, v4}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->advancePeekPosition(I)V
+    const v3, 0x66747970
 
-    :cond_12
-    :goto_7
-    move v8, v5
+    if-ne v15, v3, :cond_e
 
-    move v5, v3
+    const/16 v4, 0x8
+
+    if-ge v5, v4, :cond_a
+
+    return v18
+
+    :cond_a
+    invoke-virtual {v7, v5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->reset(I)V
+
+    invoke-virtual {v7}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+
+    move-result-object v3
+
+    move/from16 v4, v18
+
+    invoke-interface {v0, v3, v4, v5}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->peekFully([BII)V
+
+    div-int/lit8 v5, v5, 0x4
+
+    const/4 v3, 0x0
+
+    :goto_3
+    if-ge v3, v5, :cond_d
+
+    const/4 v8, 0x1
+
+    if-ne v3, v8, :cond_b
+
+    const/4 v8, 0x4
+
+    invoke-virtual {v7, v8}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->skipBytes(I)V
+
+    move/from16 v11, p2
+
+    goto :goto_4
+
+    :cond_b
+    invoke-virtual {v7}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readInt()I
+
+    move-result v8
+
+    move/from16 v11, p2
+
+    invoke-static {v8, v11}, Lcom/google/android/exoplayer2/extractor/mp4/Sniffer;->isCompatibleBrand(IZ)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_c
+
+    const/4 v10, 0x1
+
+    goto :goto_5
+
+    :cond_c
+    :goto_4
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_3
 
+    :cond_d
+    move/from16 v11, p2
+
+    :goto_5
+    if-nez v10, :cond_f
+
+    const/4 v4, 0x0
+
+    return v4
+
+    :cond_e
+    move/from16 v11, p2
+
+    if-eqz v5, :cond_f
+
+    invoke-interface {v0, v5}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->advancePeekPosition(I)V
+
+    :cond_f
+    move/from16 v5, v20
+
+    const-wide/16 v3, -0x1
+
+    const/4 v8, 0x0
+
+    goto/16 :goto_1
+
+    :cond_10
+    :goto_6
+    const/4 v0, 0x1
+
+    goto :goto_8
+
+    :cond_11
+    :goto_7
+    const/4 v0, 0x0
+
     :goto_8
-    move v0, v8
-
-    goto :goto_a
-
-    :goto_9
-    move v0, v5
-
-    :goto_a
-    if-eqz v10, :cond_13
+    if-eqz v10, :cond_12
 
     move/from16 v1, p1
 
-    if-ne v1, v0, :cond_13
+    if-ne v1, v0, :cond_12
 
-    goto :goto_b
+    const/16 v19, 0x1
 
-    :cond_13
-    move v8, v5
+    return v19
 
-    :goto_b
-    return v8
+    :cond_12
+    const/4 v4, 0x0
+
+    return v4
 .end method
 
 .method public static sniffUnfragmented(Lcom/google/android/exoplayer2/extractor/ExtractorInput;)Z

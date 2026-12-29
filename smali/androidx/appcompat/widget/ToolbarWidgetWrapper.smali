@@ -447,12 +447,11 @@
 
     const/16 p0, 0xf
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/16 p0, 0xb
 
-    :goto_0
     return p0
 .end method
 
@@ -547,7 +546,7 @@
 
     invoke-virtual {v0, p0}, Landroidx/appcompat/widget/Toolbar;->setNavigationContentDescription(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Landroidx/appcompat/widget/ToolbarWidgetWrapper;->mToolbar:Landroidx/appcompat/widget/Toolbar;
@@ -557,7 +556,6 @@
     invoke-virtual {v0, p0}, Landroidx/appcompat/widget/Toolbar;->setNavigationContentDescription(Ljava/lang/CharSequence;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -584,7 +582,7 @@
     :goto_0
     invoke-virtual {v0, v1}, Landroidx/appcompat/widget/Toolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object p0, p0, Landroidx/appcompat/widget/ToolbarWidgetWrapper;->mToolbar:Landroidx/appcompat/widget/Toolbar;
@@ -593,7 +591,6 @@
 
     invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -727,12 +724,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -747,12 +743,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -841,12 +836,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -871,12 +865,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -889,12 +882,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1069,7 +1061,7 @@
 
     if-ne p1, v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iput p1, p0, Landroidx/appcompat/widget/ToolbarWidgetWrapper;->mDefaultNavigationContentDescription:I
@@ -1091,6 +1083,7 @@
     invoke-virtual {p0, p1}, Landroidx/appcompat/widget/ToolbarWidgetWrapper;->setNavigationContentDescription(I)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -1192,7 +1185,7 @@
 
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    goto :goto_1
+    return-void
 
     :cond_5
     iget-object p0, p0, Landroidx/appcompat/widget/ToolbarWidgetWrapper;->mToolbar:Landroidx/appcompat/widget/Toolbar;
@@ -1200,7 +1193,6 @@
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
     :cond_6
-    :goto_1
     return-void
 .end method
 
@@ -1607,14 +1599,14 @@
 
     iput p1, p0, Landroidx/appcompat/app/ActionBar$LayoutParams;->gravity:I
 
-    goto :goto_1
+    return-void
 
     :cond_3
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
     const-string v0, "Invalid navigation mode "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1632,7 +1624,6 @@
     invoke-virtual {p1, p0, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;I)V
 
     :cond_5
-    :goto_1
     return-void
 .end method
 

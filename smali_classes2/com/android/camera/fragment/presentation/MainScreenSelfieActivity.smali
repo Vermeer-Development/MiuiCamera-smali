@@ -33,7 +33,7 @@
 
 
 # virtual methods
-.method public final gj()Ljava/lang/String;
+.method public final hj()Ljava/lang/String;
     .locals 0
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
@@ -56,7 +56,7 @@
 
     invoke-static {v3, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->L()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->L()Z
 
     move-result v1
 
@@ -87,7 +87,7 @@
 
     if-eqz v1, :cond_1
 
-    invoke-static {}, Lt6/d;->a()I
+    invoke-static {}, Lv6/d;->a()I
 
     move-result v0
 
@@ -132,13 +132,13 @@
 
     invoke-virtual {p0, v0}, Lmiuix/appcompat/app/AppCompatActivity;->setContentView(I)V
 
-    invoke-static {p0}, Lr5/c;->f(Landroid/app/Activity;)Z
+    invoke-static {p0}, Lt5/c;->f(Landroid/app/Activity;)Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    return-void
+    goto/16 :goto_2
 
     :cond_1
     invoke-virtual {p1}, Lcom/android/camera/guide/DualScreenManager$b;->a()Lcom/android/camera/guide/DualScreenManager;
@@ -170,7 +170,7 @@
     invoke-direct {v0, v1, v1}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
     :cond_2
-    invoke-static {}, Ls0/b;->y()Landroid/graphics/Rect;
+    invoke-static {}, Lu0/b;->y()Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -189,7 +189,7 @@
     goto :goto_0
 
     :cond_3
-    invoke-static {}, Ls0/b;->y()Landroid/graphics/Rect;
+    invoke-static {}, Lu0/b;->y()Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -217,7 +217,7 @@
 
     move-result-object v4
 
-    invoke-static {v2, v3, v0, v4}, Ljc/z;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
+    invoke-static {v2, v3, v0, v4}, Llc/y;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
 
     invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
 
@@ -252,7 +252,7 @@
 
     move-result-object v4
 
-    invoke-static {v1, v2, v0, v4}, Ljc/z;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
+    invoke-static {v1, v2, v0, v4}, Llc/y;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
 
     :goto_1
     invoke-static {p0}, Lmiuix/appcompat/app/u;->a(Landroid/app/Activity;)V
@@ -265,7 +265,7 @@
 
     invoke-virtual {v0, v1}, Landroid/view/Window;->addFlags(I)V
 
-    sget-object v0, LF9/d;->c:Ljava/util/Stack;
+    sget-object v0, LG9/d;->c:Ljava/util/Stack;
 
     new-instance v1, Ljava/lang/ref/WeakReference;
 
@@ -306,18 +306,18 @@
 
     move-result-object v0
 
-    invoke-static {p1, v0, p0}, Lmiuix/appcompat/internal/app/widget/f;->a(Landroid/app/KeyguardManager;Ljava/util/concurrent/Executor;Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;)V
+    invoke-static {p1, v0, p0}, Landroidx/appsearch/platformstorage/converter/o;->b(Landroid/app/KeyguardManager;Ljava/util/concurrent/Executor;Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :catch_0
     move-exception p0
 
     const-string/jumbo p1, "the exception is : "
 
-    invoke-static {p0, p1}, LA/Q;->i(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LB2/m;->f(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -335,19 +335,17 @@
 .method public final onDestroy()V
     .locals 4
 
-    sget-object v0, LF9/d;->c:Ljava/util/Stack;
+    sget-object v0, LG9/d;->c:Ljava/util/Stack;
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/M0;
+    new-instance v1, LG9/a;
 
-    const/4 v2, 0x3
+    invoke-direct {v1, p0}, LG9/a;-><init>(Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;)V
 
-    invoke-direct {v1, p0, v2}, Lcom/android/camera2/compat/theme/custom/mm/top/M0;-><init>(Landroid/view/KeyEvent$Callback;I)V
-
-    new-instance v2, LF9/a;
+    new-instance v2, LG9/b;
 
     const/4 v3, 0x0
 
-    invoke-direct {v2, v1, v3}, LF9/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v1, v3}, LG9/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v2}, Ljava/util/Collection;->removeIf(Ljava/util/function/Predicate;)Z
 
@@ -359,7 +357,7 @@
 
     :cond_0
     :try_start_0
-    invoke-static {v0, p0}, Landroidx/appcompat/app/e;->b(Landroid/app/KeyguardManager;Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;)V
+    invoke-static {v0, p0}, LBi/b;->c(Landroid/app/KeyguardManager;Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;)V
 
     const/4 v0, 0x0
 
@@ -374,7 +372,7 @@
 
     const-string/jumbo v1, "the exception is : "
 
-    invoke-static {v0, v1}, LA/Q;->i(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LB2/m;->f(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -475,7 +473,7 @@
     return p0
 
     :cond_2
-    invoke-static {}, LF9/d;->b()Ljava/lang/ref/WeakReference;
+    invoke-static {}, LG9/d;->b()Ljava/lang/ref/WeakReference;
 
     move-result-object v0
 
@@ -575,7 +573,7 @@
     return p0
 
     :cond_2
-    invoke-static {}, LF9/d;->b()Ljava/lang/ref/WeakReference;
+    invoke-static {}, LG9/d;->b()Ljava/lang/ref/WeakReference;
 
     move-result-object v0
 
@@ -616,7 +614,7 @@
 
     const-string/jumbo v0, "the keyguardLockedStateChanged : "
 
-    invoke-static {v0, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v0
 
@@ -638,7 +636,7 @@
 
     invoke-virtual {p1}, Lcom/android/camera/guide/DualScreenManager$b;->a()Lcom/android/camera/guide/DualScreenManager;
 
-    invoke-static {}, Lt6/d;->a()I
+    invoke-static {}, Lv6/d;->a()I
 
     move-result p1
 
@@ -731,7 +729,7 @@
     goto :goto_1
 
     :cond_1
-    invoke-static {}, Lt6/g;->d()Z
+    invoke-static {}, Lv6/g;->c()Z
 
     move-result v2
 
@@ -795,7 +793,7 @@
 
     invoke-virtual {v1}, Lcom/android/camera/guide/DualScreenManager$b;->a()Lcom/android/camera/guide/DualScreenManager;
 
-    invoke-static {}, Lt6/d;->a()I
+    invoke-static {}, Lv6/d;->a()I
 
     move-result p0
 
@@ -869,7 +867,7 @@
 
     iput-boolean v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;->k:Z
 
-    invoke-static {}, Lt6/g;->d()Z
+    invoke-static {}, Lv6/g;->c()Z
 
     move-result v1
 
@@ -919,7 +917,7 @@
     return-void
 
     :cond_1
-    invoke-static {}, Lcom/android/camera/data/data/l;->L()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->L()Z
 
     move-result v1
 
@@ -1033,7 +1031,7 @@
 
     if-eqz v1, :cond_8
 
-    invoke-static {}, Lt6/d;->a()I
+    invoke-static {}, Lv6/d;->a()I
 
     move-result v0
 
@@ -1059,7 +1057,7 @@
 
     invoke-super {p0}, Landroid/app/Activity;->onUserInteraction()V
 
-    invoke-static {}, LF9/d;->b()Ljava/lang/ref/WeakReference;
+    invoke-static {}, LG9/d;->b()Ljava/lang/ref/WeakReference;
 
     move-result-object p0
 

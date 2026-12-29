@@ -3,24 +3,24 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lye/g;
+.implements LAe/g;
 
 
 # instance fields
-.field public final a:Lye/e;
+.field public final a:LAe/e;
 
-.field public final b:Lye/f;
+.field public final b:LAe/f;
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;)V
-    .locals 21
+    .locals 18
 
     move-object/from16 v0, p0
 
-    invoke-direct/range {p0 .. p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v1, Lye/e;
+    new-instance v1, LAe/e;
 
     invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
@@ -34,9 +34,9 @@
 
     invoke-direct {v1, v2, v3, v4, v5}, Landroid/database/sqlite/SQLiteOpenHelper;-><init>(Landroid/content/Context;Ljava/lang/String;Landroid/database/sqlite/SQLiteDatabase$CursorFactory;I)V
 
-    iput-object v1, v0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:Lye/e;
+    iput-object v1, v0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:LAe/e;
 
-    new-instance v2, Lye/f;
+    new-instance v2, LAe/f;
 
     invoke-virtual {v1}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
 
@@ -67,9 +67,9 @@
 
     if-eqz v7, :cond_0
 
-    new-instance v7, Lye/d;
+    new-instance v7, LAe/d;
 
-    invoke-direct {v7, v6}, Lye/d;-><init>(Landroid/database/Cursor;)V
+    invoke-direct {v7, v6}, LAe/d;-><init>(Landroid/database/Cursor;)V
 
     invoke-virtual {v3, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -102,9 +102,9 @@
 
     if-eqz v7, :cond_1
 
-    new-instance v7, Lye/b;
+    new-instance v7, LAe/b;
 
-    invoke-direct {v7, v1}, Lye/b;-><init>(Landroid/database/Cursor;)V
+    invoke-direct {v7, v1}, LAe/b;-><init>(Landroid/database/Cursor;)V
 
     invoke-virtual {v5, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
     :try_end_2
@@ -141,37 +141,35 @@
 
     move-result-object v6
 
-    check-cast v6, Lye/d;
+    check-cast v6, LAe/d;
 
     invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v13, Lye/c;
+    new-instance v7, LAe/c;
 
     new-instance v10, Ljava/io/File;
 
-    iget-object v7, v6, Lye/d;->d:Ljava/lang/String;
+    iget-object v8, v6, LAe/d;->d:Ljava/lang/String;
 
-    invoke-direct {v10, v7}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+    invoke-direct {v10, v8}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    iget v8, v6, Lye/d;->a:I
+    iget v8, v6, LAe/d;->a:I
 
-    iget-object v9, v6, Lye/d;->b:Ljava/lang/String;
+    iget-object v9, v6, LAe/d;->b:Ljava/lang/String;
 
-    iget-object v11, v6, Lye/d;->e:Ljava/lang/String;
+    iget-object v11, v6, LAe/d;->e:Ljava/lang/String;
 
-    iget-boolean v12, v6, Lye/d;->f:Z
+    iget-boolean v12, v6, LAe/d;->f:Z
 
-    move-object v7, v13
+    invoke-direct/range {v7 .. v12}, LAe/c;-><init>(ILjava/lang/String;Ljava/io/File;Ljava/lang/String;Z)V
 
-    invoke-direct/range {v7 .. v12}, Lye/c;-><init>(ILjava/lang/String;Ljava/io/File;Ljava/lang/String;Z)V
+    iget-object v8, v6, LAe/d;->c:Ljava/lang/String;
 
-    iget-object v7, v6, Lye/d;->c:Ljava/lang/String;
+    iput-object v8, v7, LAe/c;->c:Ljava/lang/String;
 
-    iput-object v7, v13, Lye/c;->c:Ljava/lang/String;
+    iget-boolean v6, v6, LAe/d;->g:Z
 
-    iget-boolean v6, v6, Lye/d;->g:Z
-
-    iput-boolean v6, v13, Lye/c;->i:Z
+    iput-boolean v6, v7, LAe/c;->i:Z
 
     invoke-virtual {v5}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -181,55 +179,49 @@
     :goto_4
     invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v7
+    move-result v8
 
-    iget v8, v13, Lye/c;->a:I
+    iget v9, v7, LAe/c;->a:I
 
-    if-eqz v7, :cond_3
+    if-eqz v8, :cond_3
 
     invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v7
+    move-result-object v8
 
-    check-cast v7, Lye/b;
+    check-cast v8, LAe/b;
 
-    iget v9, v7, Lye/b;->a:I
+    iget v10, v8, LAe/b;->a:I
 
-    if-ne v9, v8, :cond_2
+    if-ne v10, v9, :cond_2
 
-    new-instance v8, Lye/a;
+    new-instance v11, LAe/a;
 
-    iget-wide v9, v7, Lye/b;->c:J
+    iget-wide v14, v8, LAe/b;->c:J
 
-    iget-wide v11, v7, Lye/b;->d:J
+    iget-wide v9, v8, LAe/b;->d:J
 
-    iget-wide v14, v7, Lye/b;->b:J
+    iget-wide v12, v8, LAe/b;->b:J
 
-    move-wide v15, v14
+    move-wide/from16 v16, v9
 
-    move-object v14, v8
+    invoke-direct/range {v11 .. v17}, LAe/a;-><init>(JJJ)V
 
-    move-wide/from16 v17, v9
+    iget-object v8, v7, LAe/c;->g:Ljava/util/ArrayList;
 
-    move-wide/from16 v19, v11
-
-    invoke-direct/range {v14 .. v20}, Lye/a;-><init>(JJJ)V
-
-    iget-object v7, v13, Lye/c;->g:Ljava/util/ArrayList;
-
-    invoke-virtual {v7, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v8, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     invoke-interface {v6}, Ljava/util/Iterator;->remove()V
 
     goto :goto_4
 
     :cond_3
-    invoke-virtual {v1, v8, v13}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+    invoke-virtual {v1, v9, v7}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
     goto :goto_3
 
     :cond_4
-    iget-object v3, v0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:Lye/e;
+    iget-object v3, v0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:LAe/e;
 
     invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -288,7 +280,7 @@
     :cond_5
     invoke-interface {v3}, Landroid/database/Cursor;->close()V
 
-    iget-object v3, v0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:Lye/e;
+    iget-object v3, v0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:LAe/e;
 
     invoke-virtual {v3}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
 
@@ -346,9 +338,9 @@
     :cond_6
     invoke-interface {v4}, Landroid/database/Cursor;->close()V
 
-    invoke-direct {v2, v1, v5, v6}, Lye/f;-><init>(Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;)V
+    invoke-direct {v2, v1, v5, v6}, LAe/f;-><init>(Landroid/util/SparseArray;Ljava/util/ArrayList;Ljava/util/HashMap;)V
 
-    iput-object v2, v0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
+    iput-object v2, v0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
 
     return-void
 
@@ -392,9 +384,25 @@
 
 
 # virtual methods
-.method public final a(Lwe/a;)Lye/c;
+.method public final a(Lye/a;)I
+    .locals 0
+    .param p1    # Lye/a;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
+
+    invoke-virtual {p0, p1}, LAe/f;->a(Lye/a;)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final b(Lye/a;)LAe/c;
     .locals 1
-    .param p1    # Lwe/a;
+    .param p1    # Lye/a;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
@@ -407,20 +415,20 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
+    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
 
-    invoke-virtual {v0, p1}, Lye/f;->a(Lwe/a;)Lye/c;
+    invoke-virtual {v0, p1}, LAe/f;->b(Lye/a;)LAe/c;
 
     move-result-object p1
 
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:Lye/e;
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:LAe/e;
 
-    invoke-virtual {p0, p1}, Lye/e;->a(Lye/c;)V
+    invoke-virtual {p0, p1}, LAe/e;->a(LAe/c;)V
 
     return-object p1
 .end method
 
-.method public final b()Z
+.method public final c()Z
     .locals 0
 
     const/4 p0, 0x0
@@ -428,291 +436,33 @@
     return p0
 .end method
 
-.method public final c(I)Z
-    .locals 0
-
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
-
-    invoke-virtual {p0, p1}, Lye/f;->c(I)Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public createRemitSelf()Lye/g;
+.method public createRemitSelf()LAe/g;
     .locals 1
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v0, Lye/i;
+    new-instance v0, LAe/i;
 
-    invoke-direct {v0, p0}, Lye/i;-><init>(Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;)V
+    invoke-direct {v0, p0}, LAe/i;-><init>(Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;)V
 
     return-object v0
 .end method
 
-.method public final d(I)V
+.method public final d(I)Z
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    return-void
-.end method
-
-.method public final e(Lwe/a;)I
-    .locals 0
-    .param p1    # Lwe/a;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
-
-    invoke-virtual {p0, p1}, Lye/f;->e(Lwe/a;)I
+    invoke-virtual {p0, p1}, LAe/f;->d(I)Z
 
     move-result p0
 
     return p0
 .end method
 
-.method public final f(ILze/a;Ljava/io/IOException;)V
-    .locals 1
-    .param p2    # Lze/a;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p3    # Ljava/io/IOException;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
-
-    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
-
-    invoke-virtual {v0, p1, p2, p3}, Lye/f;->f(ILze/a;Ljava/io/IOException;)V
-
-    sget-object p3, Lze/a;->a:Lze/a;
-
-    if-ne p2, p3, :cond_0
-
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:Lye/e;
-
-    invoke-virtual {p0, p1}, Lye/e;->b(I)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final g(Lwe/a;Lye/c;)Lye/c;
-    .locals 0
-    .param p1    # Lwe/a;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p2    # Lye/c;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .annotation build Landroidx/annotation/Nullable;
-    .end annotation
-
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
-
-    invoke-virtual {p0, p1, p2}, Lye/f;->g(Lwe/a;Lye/c;)Lye/c;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final get(I)Lye/c;
-    .locals 0
-    .annotation build Landroidx/annotation/Nullable;
-    .end annotation
-
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
-
-    invoke-virtual {p0, p1}, Lye/f;->get(I)Lye/c;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final h(I)Z
-    .locals 2
-
-    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
-
-    invoke-virtual {v0, p1}, Lye/f;->h(I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:Lye/e;
-
-    invoke-virtual {p0}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
-
-    move-result-object p0
-
-    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    filled-new-array {p1}, [Ljava/lang/String;
-
-    move-result-object p1
-
-    const-string v0, "taskFileDirty"
-
-    const-string v1, "id = ?"
-
-    invoke-virtual {p0, v0, v1, p1}, Landroid/database/sqlite/SQLiteDatabase;->delete(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)I
-
-    const/4 p0, 0x1
-
-    return p0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final i(Lye/c;IJ)V
-    .locals 1
-    .param p1    # Lye/c;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
-
-    invoke-virtual {v0, p1, p2, p3, p4}, Lye/f;->i(Lye/c;IJ)V
-
-    invoke-virtual {p1, p2}, Lye/c;->b(I)Lye/a;
-
-    move-result-object p3
-
-    iget-object p3, p3, Lye/a;->c:Ljava/util/concurrent/atomic/AtomicLong;
-
-    invoke-virtual {p3}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
-
-    move-result-wide p3
-
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:Lye/e;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    new-instance v0, Landroid/content/ContentValues;
-
-    invoke-direct {v0}, Landroid/content/ContentValues;-><init>()V
-
-    invoke-static {p3, p4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object p3
-
-    const-string p4, "current_offset"
-
-    invoke-virtual {v0, p4, p3}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Long;)V
-
-    invoke-virtual {p0}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
-
-    move-result-object p0
-
-    iget p1, p1, Lye/c;->a:I
-
-    invoke-static {p1}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {p2}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
-
-    move-result-object p2
-
-    filled-new-array {p1, p2}, [Ljava/lang/String;
-
-    move-result-object p1
-
-    const-string p2, "block"
-
-    const-string p3, "breakpoint_id = ? AND block_index = ?"
-
-    invoke-virtual {p0, p2, v0, p3, p1}, Landroid/database/sqlite/SQLiteDatabase;->update(Ljava/lang/String;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
-
-    return-void
-.end method
-
-.method public final j(Ljava/lang/String;)Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/Nullable;
-    .end annotation
-
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
-
-    invoke-virtual {p0, p1}, Lye/f;->j(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final k(I)Z
-    .locals 3
-
-    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
-
-    invoke-virtual {v0, p1}, Lye/f;->k(I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:Lye/e;
-
-    invoke-virtual {p0}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
-
-    move-result-object p0
-
-    new-instance v0, Landroid/content/ContentValues;
-
-    const/4 v1, 0x1
-
-    invoke-direct {v0, v1}, Landroid/content/ContentValues;-><init>(I)V
-
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p1
-
-    const-string v2, "id"
-
-    invoke-virtual {v0, v2, p1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
-
-    const-string p1, "taskFileDirty"
-
-    const/4 v2, 0x0
-
-    invoke-virtual {p0, p1, v2, v0}, Landroid/database/sqlite/SQLiteDatabase;->insert(Ljava/lang/String;Ljava/lang/String;Landroid/content/ContentValues;)J
-
-    return v1
-
-    :cond_0
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final l(Lye/c;)Z
+.method public final e(LAe/c;)Z
     .locals 7
-    .param p1    # Lye/c;
+    .param p1    # LAe/c;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
@@ -722,13 +472,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
+    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
 
-    invoke-virtual {v0, p1}, Lye/f;->l(Lye/c;)Z
+    invoke-virtual {v0, p1}, LAe/f;->e(LAe/c;)Z
 
     move-result v0
 
-    iget-object v1, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:Lye/e;
+    iget-object v1, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:LAe/e;
 
     invoke-virtual {v1}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
 
@@ -745,7 +495,7 @@
 
     const-string v5, "SELECT id FROM breakpoint WHERE id = ? LIMIT 1"
 
-    iget v6, p1, Lye/c;->a:I
+    iget v6, p1, LAe/c;->a:I
 
     invoke-static {v6}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
 
@@ -779,11 +529,11 @@
 
     :cond_0
     :try_start_2
-    iget v5, p1, Lye/c;->a:I
+    iget v5, p1, LAe/c;->a:I
 
-    invoke-virtual {v1, v5}, Lye/e;->b(I)V
+    invoke-virtual {v1, v5}, LAe/e;->b(I)V
 
-    invoke-virtual {v1, p1}, Lye/e;->a(Lye/c;)V
+    invoke-virtual {v1, p1}, LAe/e;->a(LAe/c;)V
 
     invoke-virtual {v2}, Landroid/database/sqlite/SQLiteDatabase;->setTransactionSuccessful()V
     :try_end_2
@@ -792,21 +542,21 @@
     goto :goto_0
 
     :goto_1
-    iget-object v1, p1, Lye/c;->f:LCe/g$a;
+    iget-object v1, p1, LAe/c;->f:LEe/g$a;
 
-    iget-object v1, v1, LCe/g$a;->a:Ljava/lang/String;
+    iget-object v1, v1, LEe/g$a;->a:Ljava/lang/String;
 
-    invoke-virtual {p1}, Lye/c;->toString()Ljava/lang/String;
+    invoke-virtual {p1}, LAe/c;->toString()Ljava/lang/String;
 
-    iget-boolean v2, p1, Lye/c;->h:Z
+    iget-boolean v2, p1, LAe/c;->h:Z
 
     if-eqz v2, :cond_4
 
     if-eqz v1, :cond_4
 
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:Lye/e;
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:LAe/e;
 
-    iget-object p1, p1, Lye/c;->b:Ljava/lang/String;
+    iget-object p1, p1, LAe/c;->b:Ljava/lang/String;
 
     invoke-virtual {p0}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
 
@@ -895,7 +645,7 @@
 
     monitor-exit v4
 
-    goto :goto_5
+    return v0
 
     :catchall_1
     move-exception p0
@@ -921,7 +671,6 @@
     throw p0
 
     :cond_4
-    :goto_5
     return v0
 
     :catchall_3
@@ -929,12 +678,12 @@
 
     move-object v3, v4
 
-    goto :goto_6
+    goto :goto_5
 
     :catchall_4
     move-exception p0
 
-    :goto_6
+    :goto_5
     if-eqz v3, :cond_5
 
     invoke-interface {v3}, Landroid/database/Cursor;->close()V
@@ -945,16 +694,258 @@
     throw p0
 .end method
 
+.method public final f(I)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return-void
+.end method
+
+.method public final g(Lye/a;LAe/c;)LAe/c;
+    .locals 0
+    .param p1    # Lye/a;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # LAe/c;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
+
+    invoke-virtual {p0, p1, p2}, LAe/f;->g(Lye/a;LAe/c;)LAe/c;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final get(I)LAe/c;
+    .locals 0
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
+
+    invoke-virtual {p0, p1}, LAe/f;->get(I)LAe/c;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final h(I)Z
+    .locals 2
+
+    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
+
+    invoke-virtual {v0, p1}, LAe/f;->h(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:LAe/e;
+
+    invoke-virtual {p0}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
+
+    move-result-object p0
+
+    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    filled-new-array {p1}, [Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "taskFileDirty"
+
+    const-string v1, "id = ?"
+
+    invoke-virtual {p0, v0, v1, p1}, Landroid/database/sqlite/SQLiteDatabase;->delete(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)I
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final i(Ljava/lang/String;)Ljava/lang/String;
+    .locals 0
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
+
+    invoke-virtual {p0, p1}, LAe/f;->i(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final j(LAe/c;IJ)V
+    .locals 1
+    .param p1    # LAe/c;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
+
+    invoke-virtual {v0, p1, p2, p3, p4}, LAe/f;->j(LAe/c;IJ)V
+
+    invoke-virtual {p1, p2}, LAe/c;->b(I)LAe/a;
+
+    move-result-object p3
+
+    iget-object p3, p3, LAe/a;->c:Ljava/util/concurrent/atomic/AtomicLong;
+
+    invoke-virtual {p3}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
+
+    move-result-wide p3
+
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:LAe/e;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v0, Landroid/content/ContentValues;
+
+    invoke-direct {v0}, Landroid/content/ContentValues;-><init>()V
+
+    invoke-static {p3, p4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object p3
+
+    const-string p4, "current_offset"
+
+    invoke-virtual {v0, p4, p3}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Long;)V
+
+    invoke-virtual {p0}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
+
+    move-result-object p0
+
+    iget p1, p1, LAe/c;->a:I
+
+    invoke-static {p1}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p2}, Ljava/lang/Integer;->toString(I)Ljava/lang/String;
+
+    move-result-object p2
+
+    filled-new-array {p1, p2}, [Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string p2, "block"
+
+    const-string p3, "breakpoint_id = ? AND block_index = ?"
+
+    invoke-virtual {p0, p2, v0, p3, p1}, Landroid/database/sqlite/SQLiteDatabase;->update(Ljava/lang/String;Landroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/String;)I
+
+    return-void
+.end method
+
+.method public final k(I)Z
+    .locals 3
+
+    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
+
+    invoke-virtual {v0, p1}, LAe/f;->k(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:LAe/e;
+
+    invoke-virtual {p0}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
+
+    move-result-object p0
+
+    new-instance v0, Landroid/content/ContentValues;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Landroid/content/ContentValues;-><init>(I)V
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    const-string v2, "id"
+
+    invoke-virtual {v0, v2, p1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+
+    const-string p1, "taskFileDirty"
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p0, p1, v2, v0}, Landroid/database/sqlite/SQLiteDatabase;->insert(Ljava/lang/String;Ljava/lang/String;Landroid/content/ContentValues;)J
+
+    return v1
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final l(ILBe/a;Ljava/io/IOException;)V
+    .locals 1
+    .param p2    # LBe/a;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p3    # Ljava/io/IOException;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
+
+    invoke-virtual {v0, p1, p2, p3}, LAe/f;->l(ILBe/a;Ljava/io/IOException;)V
+
+    sget-object p3, LBe/a;->a:LBe/a;
+
+    if-ne p2, p3, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:LAe/e;
+
+    invoke-virtual {p0, p1}, LAe/e;->b(I)V
+
+    :cond_0
+    return-void
+.end method
+
 .method public final remove(I)V
     .locals 1
 
-    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:Lye/f;
+    iget-object v0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->b:LAe/f;
 
-    invoke-virtual {v0, p1}, Lye/f;->remove(I)V
+    invoke-virtual {v0, p1}, LAe/f;->remove(I)V
 
-    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:Lye/e;
+    iget-object p0, p0, Lcom/xiaomi/okdownload/core/breakpoint/BreakpointStoreOnSQLite;->a:LAe/e;
 
-    invoke-virtual {p0, p1}, Lye/e;->b(I)V
+    invoke-virtual {p0, p1}, LAe/e;->b(I)V
 
     return-void
 .end method

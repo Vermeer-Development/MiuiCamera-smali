@@ -50,20 +50,14 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
-    :goto_0
     invoke-static {}, Landroidx/core/os/TraceCompat;->endSection()V
 
     return-void
 
-    :goto_1
+    :catchall_0
+    move-exception p0
+
     invoke-static {}, Landroidx/core/os/TraceCompat;->endSection()V
 
     throw p0

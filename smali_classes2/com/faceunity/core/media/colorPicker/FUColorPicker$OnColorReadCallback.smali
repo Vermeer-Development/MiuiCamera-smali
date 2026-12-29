@@ -25,7 +25,7 @@
         "g",
         "b",
         "a",
-        "Lkf/A;",
+        "Lnf/x;",
         "onReadRgba",
         "(IIII)V",
         "lib_core_release"

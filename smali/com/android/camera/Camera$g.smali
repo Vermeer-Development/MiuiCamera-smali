@@ -50,7 +50,7 @@
 
     iget-object p0, p0, Lcom/android/camera/Camera$g;->a:Lcom/android/camera/Camera;
 
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->t4()Z
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->s4()Z
 
     move-result p1
 
@@ -60,13 +60,13 @@
 
     new-array p1, p1, [Ljava/lang/Object;
 
-    const-string p2, "on receive screen off when goto gallery"
+    const-string/jumbo p2, "on receive screen off when goto gallery"
 
-    iget-object v0, p0, Lcom/android/camera/Camera;->W0:Ljava/lang/String;
+    iget-object v0, p0, Lcom/android/camera/Camera;->V0:Ljava/lang/String;
 
     invoke-static {v0, p2, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Ls0/j;->c()Z
+    invoke-static {}, Lu0/i;->c()Z
 
     move-result p1
 
@@ -82,24 +82,24 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->d()LX9/d;
+    invoke-virtual {p1}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->d()LZ9/d;
 
     move-result-object p1
 
-    iget-object p2, p1, LX9/d;->a:LX9/c;
+    iget-object p2, p1, LZ9/d;->a:LZ9/c;
 
-    iput-object p2, p1, LX9/d;->b:LX9/c;
+    iput-object p2, p1, LZ9/d;->b:LZ9/c;
 
-    sget-object p2, LX9/c;->a:LX9/c;
+    sget-object p2, LZ9/c;->a:LZ9/c;
 
-    iput-object p2, p1, LX9/d;->a:LX9/c;
+    iput-object p2, p1, LZ9/d;->a:LZ9/c;
 
     iget-object p0, p0, Lcom/android/camera/ActivityBase;->y:Ljava/util/ArrayList;
 
@@ -108,5 +108,6 @@
     invoke-virtual {p0}, Ljava/util/ArrayList;->clear()V
 
     :cond_1
+    :goto_0
     return-void
 .end method

@@ -58,17 +58,17 @@
 .method static constructor <clinit>()V
     .locals 7
 
-    const-string v5, "percentX"
+    const-string/jumbo v5, "percentX"
 
-    const-string v6, "percentY"
+    const-string/jumbo v6, "percentY"
 
     const-string/jumbo v0, "transitionEasing"
 
     const-string v1, "drawPath"
 
-    const-string v2, "percentWidth"
+    const-string/jumbo v2, "percentWidth"
 
-    const-string v3, "percentHeight"
+    const-string/jumbo v3, "percentHeight"
 
     const-string/jumbo v4, "sizePercent"
 
@@ -100,7 +100,7 @@
     goto :goto_1
 
     :sswitch_0
-    const-string v1, "percentY"
+    const-string/jumbo v1, "percentY"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -116,7 +116,7 @@
     goto :goto_1
 
     :sswitch_1
-    const-string v1, "percentX"
+    const-string/jumbo v1, "percentX"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -164,7 +164,7 @@
     goto :goto_1
 
     :sswitch_4
-    const-string v1, "percentHeight"
+    const-string/jumbo v1, "percentHeight"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -180,7 +180,7 @@
     goto :goto_1
 
     :sswitch_5
-    const-string v1, "percentWidth"
+    const-string/jumbo v1, "percentWidth"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

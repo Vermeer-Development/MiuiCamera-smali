@@ -15,7 +15,27 @@
 
 
 # virtual methods
-.method public I8(II)Z
+.method public abstract N3(Z)V
+.end method
+
+.method public abstract P(IZ)V
+.end method
+
+.method public V6()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public W7(LC/T0;)V
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    return-void
+.end method
+
+.method public X5()Z
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -25,22 +45,24 @@
     return p0
 .end method
 
-.method public L6()V
+.method public e8()V
     .locals 0
 
     return-void
 .end method
 
-.method public abstract O3(Z)V
+.method public abstract h4(Z)V
 .end method
 
-.method public abstract Q(IZ)V
+.method public k8(LC/w1;)V
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    return-void
 .end method
 
-.method public abstract U3(Z)V
-.end method
-
-.method public U5()Z
+.method public q9(II)Z
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -48,26 +70,4 @@
     const/4 p0, 0x0
 
     return p0
-.end method
-
-.method public a8()V
-    .locals 0
-
-    return-void
-.end method
-
-.method public f0(LA/Y2;)V
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    return-void
-.end method
-
-.method public i7(LA/d4;)V
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    return-void
 .end method

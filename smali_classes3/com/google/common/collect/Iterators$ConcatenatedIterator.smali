@@ -48,9 +48,6 @@
             "+TT;>;>;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private toRemove:Ljava/util/Iterator;
@@ -59,9 +56,6 @@
             "Ljava/util/Iterator<",
             "+TT;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -73,9 +67,6 @@
             "Ljava/util/Iterator<",
             "+TT;>;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -122,9 +113,6 @@
             "Ljava/util/Iterator<",
             "+TT;>;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     :goto_0

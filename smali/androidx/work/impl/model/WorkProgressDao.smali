@@ -22,7 +22,7 @@
         "",
         "Landroidx/work/impl/model/WorkProgress;",
         "progress",
-        "Lkf/A;",
+        "Lnf/x;",
         "insert",
         "(Landroidx/work/impl/model/WorkProgress;)V",
         "",

@@ -67,8 +67,6 @@
 
     check-cast v2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     iget-object v4, v2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
     invoke-virtual {v4}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
@@ -93,9 +91,9 @@
 
     move-result-object v6
 
-    new-instance v7, Lcom/android/camera/fragment/j;
+    new-instance v7, Lcom/android/camera/fragment/l;
 
-    invoke-direct {v7, v4, v5, v2, v3}, Lcom/android/camera/fragment/j;-><init>(Landroid/view/View;Landroid/view/ViewPropertyAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Lcom/android/camera/fragment/DefaultItemAnimator;)V
+    invoke-direct {v7, v4, v5, v2, v3}, Lcom/android/camera/fragment/l;-><init>(Landroid/view/View;Landroid/view/ViewPropertyAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Lcom/android/camera/fragment/DefaultItemAnimator;)V
 
     invoke-virtual {v6, v7}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 

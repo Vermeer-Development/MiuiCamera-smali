@@ -81,19 +81,19 @@
 
     invoke-direct/range {v0 .. v6}, Lcom/google/android/gms/common/internal/GmsClient;-><init>(Landroid/content/Context;Landroid/os/Looper;ILcom/google/android/gms/common/internal/ClientSettings;Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)V
 
-    const/4 p1, 0x1
+    const/4 p0, 0x1
 
-    iput-boolean p1, p0, Lcom/google/android/gms/signin/internal/SignInClientImpl;->zab:Z
+    iput-boolean p0, v0, Lcom/google/android/gms/signin/internal/SignInClientImpl;->zab:Z
 
-    iput-object p4, p0, Lcom/google/android/gms/signin/internal/SignInClientImpl;->zac:Lcom/google/android/gms/common/internal/ClientSettings;
+    iput-object v4, v0, Lcom/google/android/gms/signin/internal/SignInClientImpl;->zac:Lcom/google/android/gms/common/internal/ClientSettings;
 
-    iput-object p5, p0, Lcom/google/android/gms/signin/internal/SignInClientImpl;->zad:Landroid/os/Bundle;
+    iput-object p5, v0, Lcom/google/android/gms/signin/internal/SignInClientImpl;->zad:Landroid/os/Bundle;
 
-    invoke-virtual {p4}, Lcom/google/android/gms/common/internal/ClientSettings;->zab()Ljava/lang/Integer;
+    invoke-virtual {v4}, Lcom/google/android/gms/common/internal/ClientSettings;->zab()Ljava/lang/Integer;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Lcom/google/android/gms/signin/internal/SignInClientImpl;->zae:Ljava/lang/Integer;
+    iput-object p0, v0, Lcom/google/android/gms/signin/internal/SignInClientImpl;->zae:Ljava/lang/Integer;
 
     return-void
 .end method
@@ -195,7 +195,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "com.google.android.gms.signin.internal.ISignInService"
@@ -210,14 +210,13 @@
 
     check-cast p0, Lcom/google/android/gms/signin/internal/zaf;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     new-instance p0, Lcom/google/android/gms/signin/internal/zaf;
 
     invoke-direct {p0, p1}, Lcom/google/android/gms/signin/internal/zaf;-><init>(Landroid/os/IBinder;)V
 
-    :goto_0
     return-object p0
 .end method
 

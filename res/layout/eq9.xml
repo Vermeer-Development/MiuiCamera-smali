@@ -1,12 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/color_point_group" android:layout_width="fill_parent" android:layout_height="wrap_content">
-        <com.airbnb.lottie.LottieAnimationView android:id="@id/print_start_white_point" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:ac2="false" app:ac9="true" app:aca="@raw/print_point_white" />
-        <com.airbnb.lottie.LottieAnimationView android:id="@id/print_yellow_point" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:ac2="false" app:ac9="true" app:aca="@raw/print_point_yellow" />
-        <com.airbnb.lottie.LottieAnimationView android:id="@id/print_red_point" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:ac2="false" app:ac9="true" app:aca="@raw/print_point_red" />
-        <com.airbnb.lottie.LottieAnimationView android:id="@id/print_blue_point" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:ac2="false" app:ac9="true" app:aca="@raw/print_point_blue" />
-        <com.airbnb.lottie.LottieAnimationView android:id="@id/print_end_white_point" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" app:ac2="false" app:ac9="true" app:aca="@raw/print_point_white" />
-    </LinearLayout>
-    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/print_done_point" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:ac2="false" app:ac9="false" app:aca="@raw/print_point_done" />
+<FrameLayout android:id="@id/on_screen_rotation_hint" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/on_screen_tips_root" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textSize="@dimen/b_3" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/on_screen_tips" android:background="@drawable/toast_top_recommend_tip_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/b_1" android:paddingEnd="@dimen/b9z" />
+    </FrameLayout>
 </FrameLayout>

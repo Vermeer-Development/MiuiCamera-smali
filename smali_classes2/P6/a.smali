@@ -1,828 +1,1418 @@
-.class public final LP6/a;
+.class public abstract LP6/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:LM6/c;
-
-.field public final b:Ljava/io/InputStream;
-
-.field public final c:[B
-
-.field public d:I
-
-.field public e:I
-
-.field public final f:Z
-
-.field public g:Z
-
-.field public h:I
+# static fields
+.field public static final a:[B
 
 
 # direct methods
-.method public constructor <init>(LM6/c;Ljava/io/InputStream;)V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 4
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/16 v0, 0x80
 
-    const/4 v0, 0x1
+    new-array v0, v0, [B
 
-    iput-boolean v0, p0, LP6/a;->g:Z
+    sput-object v0, LP6/a;->a:[B
 
-    iput-object p1, p0, LP6/a;->a:LM6/c;
+    const/4 v0, 0x0
 
-    iput-object p2, p0, LP6/a;->b:Ljava/io/InputStream;
+    :goto_0
+    sget-object v1, LP6/a;->a:[B
 
-    iget-object p2, p1, LM6/c;->f:[B
+    array-length v2, v1
 
-    invoke-static {p2}, LM6/c;->a(Ljava/lang/Object;)V
+    if-ge v0, v2, :cond_0
 
-    iget-object p2, p1, LM6/c;->e:LS6/a;
+    const/4 v2, -0x1
 
-    const/4 v1, 0x0
+    aput-byte v2, v1, v0
 
-    invoke-virtual {p2, v1}, LS6/a;->a(I)[B
+    add-int/lit8 v0, v0, 0x1
 
-    move-result-object p2
+    int-to-char v0, v0
 
-    iput-object p2, p1, LM6/c;->f:[B
+    goto :goto_0
 
-    iput-object p2, p0, LP6/a;->c:[B
+    :cond_0
+    const/16 v0, 0x30
 
-    iput v1, p0, LP6/a;->d:I
+    :goto_1
+    const/16 v1, 0x39
 
-    iput v1, p0, LP6/a;->e:I
+    if-gt v0, v1, :cond_1
 
-    iput-boolean v0, p0, LP6/a;->f:Z
+    sget-object v1, LP6/a;->a:[B
 
+    add-int/lit8 v2, v0, -0x30
+
+    int-to-byte v2, v2
+
+    aput-byte v2, v1, v0
+
+    add-int/lit8 v0, v0, 0x1
+
+    int-to-char v0, v0
+
+    goto :goto_1
+
+    :cond_1
+    const/16 v0, 0x41
+
+    :goto_2
+    const/16 v1, 0x46
+
+    if-gt v0, v1, :cond_2
+
+    sget-object v1, LP6/a;->a:[B
+
+    add-int/lit8 v2, v0, -0x37
+
+    int-to-byte v2, v2
+
+    aput-byte v2, v1, v0
+
+    add-int/lit8 v0, v0, 0x1
+
+    int-to-char v0, v0
+
+    goto :goto_2
+
+    :cond_2
+    const/16 v0, 0x61
+
+    :goto_3
+    const/16 v1, 0x66
+
+    if-gt v0, v1, :cond_3
+
+    sget-object v1, LP6/a;->a:[B
+
+    add-int/lit8 v2, v0, -0x57
+
+    int-to-byte v2, v2
+
+    aput-byte v2, v1, v0
+
+    add-int/lit8 v0, v0, 0x1
+
+    int-to-char v0, v0
+
+    goto :goto_3
+
+    :cond_3
+    const/16 v0, 0x2e
+
+    move v1, v0
+
+    :goto_4
+    if-gt v1, v0, :cond_4
+
+    sget-object v2, LP6/a;->a:[B
+
+    const/4 v3, -0x4
+
+    aput-byte v3, v2, v1
+
+    add-int/lit8 v1, v1, 0x1
+
+    int-to-char v1, v1
+
+    goto :goto_4
+
+    :cond_4
     return-void
 .end method
 
-.method public static c(Ljava/lang/String;)V
-    .locals 3
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public static a(C)Z
+    .locals 1
 
-    new-instance v0, Ljava/io/CharConversionException;
+    const/16 v0, 0x30
 
-    const-string v1, "Unsupported UCS-4 endianness ("
+    if-gt v0, p0, :cond_0
 
-    const-string v2, ") detected"
+    const/16 v0, 0x39
 
-    invoke-static {v1, p0, v2}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    if-gt p0, v0, :cond_0
 
-    move-result-object p0
+    const/4 p0, 0x1
 
-    invoke-direct {v0, p0}, Ljava/io/CharConversionException;-><init>(Ljava/lang/String;)V
+    return p0
 
-    throw v0
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public static f(IILjava/lang/String;)I
+    .locals 2
+
+    :goto_0
+    if-ge p0, p1, :cond_1
+
+    invoke-virtual {p2, p0}, Ljava/lang/String;->charAt(I)C
+
+    move-result v0
+
+    const/16 v1, 0x20
+
+    if-le v0, v1, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    add-int/lit8 p0, p0, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    :goto_1
+    return p0
 .end method
 
 
 # virtual methods
-.method public final a(ILJ6/m;LQ6/a;LQ6/b;I)LK6/b;
-    .locals 29
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public abstract b()J
+.end method
 
-    move-object/from16 v0, p0
+.method public abstract c()J
+.end method
 
-    move-object/from16 v2, p3
+.method public final d(ILjava/lang/String;)J
+    .locals 37
 
-    move-object/from16 v1, p4
+    move/from16 v2, p1
 
-    move/from16 v3, p5
+    move-object/from16 v1, p2
 
-    iget v4, v0, LP6/a;->d:I
+    invoke-virtual {v1}, Ljava/lang/String;->length()I
 
-    const/4 v5, 0x4
+    move-result v0
 
-    invoke-virtual {v0, v5}, LP6/a;->b(I)Z
+    if-le v2, v0, :cond_0
 
-    move-result v6
-
-    const/16 v8, 0x10
-
-    const/16 v11, 0x8
-
-    const/4 v12, 0x2
-
-    const/4 v13, 0x1
-
-    const-string v14, "Internal error"
-
-    iget-object v15, v0, LP6/a;->c:[B
-
-    if-eqz v6, :cond_c
-
-    iget v6, v0, LP6/a;->d:I
-
-    aget-byte v16, v15, v6
-
-    shl-int/lit8 v16, v16, 0x18
-
-    add-int/lit8 v17, v6, 0x1
-
-    aget-byte v10, v15, v17
-
-    and-int/lit16 v10, v10, 0xff
-
-    shl-int/2addr v10, v8
-
-    or-int v10, v16, v10
-
-    add-int/lit8 v8, v6, 0x2
-
-    aget-byte v7, v15, v8
-
-    and-int/lit16 v7, v7, 0xff
-
-    shl-int/2addr v7, v11
-
-    or-int/2addr v7, v10
-
-    add-int/lit8 v10, v6, 0x3
-
-    aget-byte v11, v15, v10
-
-    and-int/lit16 v11, v11, 0xff
-
-    or-int/2addr v7, v11
-
-    const/high16 v11, -0x1010000
-
-    const-string v19, "3412"
-
-    if-eq v7, v11, :cond_b
-
-    const/high16 v11, -0x20000
-
-    if-eq v7, v11, :cond_a
-
-    const v11, 0xfeff
-
-    if-eq v7, v11, :cond_9
-
-    const-string v6, "2143"
-
-    const v5, 0xfffe
-
-    if-eq v7, v5, :cond_8
-
-    ushr-int/lit8 v9, v7, 0x10
-
-    if-ne v9, v11, :cond_0
-
-    iput v8, v0, LP6/a;->d:I
-
-    iput v12, v0, LP6/a;->h:I
-
-    iput-boolean v13, v0, LP6/a;->g:Z
-
-    goto/16 :goto_4
+    goto/16 :goto_2d
 
     :cond_0
-    if-ne v9, v5, :cond_1
+    const/4 v0, 0x0
 
-    iput v8, v0, LP6/a;->d:I
+    invoke-static {v0, v2, v1}, LP6/a;->f(IILjava/lang/String;)I
 
-    iput v12, v0, LP6/a;->h:I
+    move-result v3
 
-    const/4 v5, 0x0
+    if-ne v3, v2, :cond_1
 
-    iput-boolean v5, v0, LP6/a;->g:Z
-
-    goto/16 :goto_4
+    goto/16 :goto_2d
 
     :cond_1
-    ushr-int/lit8 v5, v7, 0x8
+    invoke-virtual {v1, v3}, Ljava/lang/String;->charAt(I)C
 
-    const v8, 0xefbbbf
+    move-result v4
 
-    if-ne v5, v8, :cond_2
+    const/16 v6, 0x2d
 
-    iput v10, v0, LP6/a;->d:I
+    move v7, v3
 
-    iput v13, v0, LP6/a;->h:I
+    if-ne v4, v6, :cond_2
 
-    iput-boolean v13, v0, LP6/a;->g:Z
+    const/4 v3, 0x1
 
-    goto/16 :goto_4
+    goto :goto_0
 
     :cond_2
-    shr-int/lit8 v5, v7, 0x8
-
-    if-nez v5, :cond_3
-
-    iput-boolean v13, v0, LP6/a;->g:Z
+    move v3, v0
 
     :goto_0
-    const/4 v5, 0x4
+    const/16 v8, 0x2b
+
+    if-nez v3, :cond_4
+
+    if-ne v4, v8, :cond_3
 
     goto :goto_1
 
     :cond_3
-    const v5, 0xffffff
+    move/from16 v36, v7
 
-    and-int/2addr v5, v7
+    move v7, v4
 
-    if-nez v5, :cond_4
+    move/from16 v4, v36
 
-    const/4 v5, 0x0
-
-    iput-boolean v5, v0, LP6/a;->g:Z
-
-    goto :goto_0
-
-    :goto_1
-    iput v5, v0, LP6/a;->h:I
-
-    goto/16 :goto_4
+    goto :goto_3
 
     :cond_4
-    const v5, -0xff0001
+    :goto_1
+    add-int/lit8 v4, v7, 0x1
 
-    and-int/2addr v5, v7
+    if-ge v4, v2, :cond_5
 
-    if-eqz v5, :cond_7
+    invoke-virtual {v1, v4}, Ljava/lang/String;->charAt(I)C
 
-    const v5, -0xff01
-
-    and-int/2addr v5, v7
-
-    if-eqz v5, :cond_6
-
-    const v5, 0xff00
-
-    and-int/2addr v5, v9
-
-    if-nez v5, :cond_5
-
-    iput-boolean v13, v0, LP6/a;->g:Z
+    move-result v7
 
     goto :goto_2
 
     :cond_5
-    and-int/lit16 v5, v9, 0xff
-
-    if-nez v5, :cond_12
-
-    const/4 v5, 0x0
-
-    iput-boolean v5, v0, LP6/a;->g:Z
+    move v7, v0
 
     :goto_2
-    iput v12, v0, LP6/a;->h:I
+    if-nez v7, :cond_6
 
-    goto :goto_4
+    goto/16 :goto_2d
 
     :cond_6
-    invoke-static {v6}, LP6/a;->c(Ljava/lang/String;)V
+    :goto_3
+    const/16 v9, 0x49
 
-    const/4 v0, 0x0
+    const/16 v10, 0x66
 
-    throw v0
+    if-lt v7, v9, :cond_9
+
+    const/16 v0, 0x4e
+
+    if-ne v7, v0, :cond_7
+
+    add-int/lit8 v3, v4, 0x2
+
+    if-ge v3, v2, :cond_41
+
+    add-int/lit8 v5, v4, 0x1
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    const/16 v6, 0x61
+
+    if-ne v5, v6, :cond_41
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->charAt(I)C
+
+    move-result v3
+
+    if-ne v3, v0, :cond_41
+
+    add-int/lit8 v4, v4, 0x3
+
+    invoke-static {v4, v2, v1}, LP6/a;->f(IILjava/lang/String;)I
+
+    move-result v0
+
+    if-ne v0, v2, :cond_41
+
+    invoke-virtual/range {p0 .. p0}, LP6/a;->b()J
+
+    move-result-wide v0
+
+    return-wide v0
 
     :cond_7
-    const/4 v0, 0x0
+    add-int/lit8 v0, v4, 0x7
 
-    invoke-static/range {v19 .. v19}, LP6/a;->c(Ljava/lang/String;)V
+    if-ge v0, v2, :cond_41
 
-    throw v0
+    invoke-virtual {v1, v4}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    if-ne v5, v9, :cond_41
+
+    add-int/lit8 v5, v4, 0x1
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    const/16 v6, 0x6e
+
+    if-ne v5, v6, :cond_41
+
+    add-int/lit8 v5, v4, 0x2
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    if-ne v5, v10, :cond_41
+
+    add-int/lit8 v5, v4, 0x3
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    const/16 v7, 0x69
+
+    if-ne v5, v7, :cond_41
+
+    add-int/lit8 v5, v4, 0x4
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    if-ne v5, v6, :cond_41
+
+    add-int/lit8 v5, v4, 0x5
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    if-ne v5, v7, :cond_41
+
+    add-int/lit8 v5, v4, 0x6
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    const/16 v6, 0x74
+
+    if-ne v5, v6, :cond_41
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->charAt(I)C
+
+    move-result v0
+
+    const/16 v5, 0x79
+
+    if-ne v0, v5, :cond_41
+
+    add-int/lit8 v4, v4, 0x8
+
+    invoke-static {v4, v2, v1}, LP6/a;->f(IILjava/lang/String;)I
+
+    move-result v0
+
+    if-ne v0, v2, :cond_41
+
+    if-eqz v3, :cond_8
+
+    invoke-virtual/range {p0 .. p0}, LP6/a;->c()J
+
+    move-result-wide v0
+
+    return-wide v0
 
     :cond_8
-    const/4 v0, 0x0
+    invoke-virtual/range {p0 .. p0}, LP6/a;->e()J
 
-    invoke-static {v6}, LP6/a;->c(Ljava/lang/String;)V
+    move-result-wide v0
 
-    throw v0
+    return-wide v0
 
     :cond_9
-    iput-boolean v13, v0, LP6/a;->g:Z
+    const/16 v9, 0x30
 
-    const/4 v5, 0x4
+    if-ne v7, v9, :cond_a
 
-    add-int/2addr v6, v5
-
-    iput v6, v0, LP6/a;->d:I
-
-    iput v5, v0, LP6/a;->h:I
+    const/4 v7, 0x1
 
     goto :goto_4
 
     :cond_a
-    add-int/2addr v6, v5
-
-    iput v6, v0, LP6/a;->d:I
-
-    iput v5, v0, LP6/a;->h:I
-
-    const/4 v5, 0x0
-
-    iput-boolean v5, v0, LP6/a;->g:Z
-
-    goto :goto_4
-
-    :cond_b
-    invoke-static/range {v19 .. v19}, LP6/a;->c(Ljava/lang/String;)V
-
-    const/4 v0, 0x0
-
-    throw v0
-
-    :cond_c
-    invoke-virtual {v0, v12}, LP6/a;->b(I)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_12
-
-    iget v5, v0, LP6/a;->d:I
-
-    aget-byte v6, v15, v5
-
-    and-int/lit16 v6, v6, 0xff
-
-    const/16 v7, 0x8
-
-    shl-int/2addr v6, v7
-
-    add-int/2addr v5, v13
-
-    aget-byte v5, v15, v5
-
-    and-int/lit16 v5, v5, 0xff
-
-    or-int/2addr v5, v6
-
-    const v6, 0xff00
-
-    and-int/2addr v6, v5
-
-    if-nez v6, :cond_d
-
-    iput-boolean v13, v0, LP6/a;->g:Z
-
-    goto :goto_3
-
-    :cond_d
-    and-int/lit16 v5, v5, 0xff
-
-    if-nez v5, :cond_12
-
-    const/4 v5, 0x0
-
-    iput-boolean v5, v0, LP6/a;->g:Z
-
-    :goto_3
-    iput v12, v0, LP6/a;->h:I
+    move v7, v0
 
     :goto_4
-    iget v5, v0, LP6/a;->h:I
+    const/16 v17, 0x1
 
-    if-eq v5, v13, :cond_12
+    const/16 v5, 0x400
 
-    if-eq v5, v12, :cond_10
+    const/16 v18, -0x1
 
-    const/4 v6, 0x4
+    const-wide/16 v19, 0x0
 
-    if-ne v5, v6, :cond_f
+    if-eqz v7, :cond_28
 
-    iget-boolean v5, v0, LP6/a;->g:Z
+    move/from16 v21, v9
 
-    if-eqz v5, :cond_e
+    add-int/lit8 v9, v4, 0x1
 
-    move v5, v6
+    if-ge v9, v2, :cond_b
 
-    goto :goto_5
+    invoke-virtual {v1, v9}, Ljava/lang/String;->charAt(I)C
 
-    :cond_e
-    const/4 v5, 0x5
+    move-result v22
 
-    goto :goto_5
-
-    :cond_f
-    new-instance v0, Ljava/lang/RuntimeException;
-
-    invoke-direct {v0, v14}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_10
-    iget-boolean v5, v0, LP6/a;->g:Z
-
-    if-eqz v5, :cond_11
-
-    move v5, v12
+    move/from16 v11, v22
 
     goto :goto_5
 
-    :cond_11
-    const/4 v5, 0x3
-
-    goto :goto_5
-
-    :cond_12
-    move v5, v13
+    :cond_b
+    const/4 v11, 0x0
 
     :goto_5
-    iget-object v7, v0, LP6/a;->a:LM6/c;
+    const/16 v12, 0x78
 
-    iput v5, v7, LM6/c;->c:I
+    if-eq v11, v12, :cond_d
 
-    iget v6, v0, LP6/a;->d:I
+    const/16 v12, 0x58
 
-    sub-int v27, v6, v4
-
-    if-ne v5, v13, :cond_13
-
-    invoke-static {v12, v3}, LA/Y;->a(II)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_13
-
-    new-instance v23, LQ6/a;
-
-    iget-object v1, v2, LQ6/a;->b:Ljava/util/concurrent/atomic/AtomicReference;
-
-    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
-
-    move-result-object v1
-
-    move-object v4, v1
-
-    check-cast v4, LQ6/a$a;
-
-    invoke-static {v13, v3}, LA/Y;->a(II)Z
-
-    move-result v5
-
-    const/4 v1, 0x3
-
-    invoke-static {v1, v3}, LA/Y;->a(II)Z
-
-    move-result v6
-
-    iget v3, v2, LQ6/a;->c:I
-
-    move-object/from16 v1, v23
-
-    move-object/from16 v2, p3
-
-    invoke-direct/range {v1 .. v6}, LQ6/a;-><init>(LQ6/a;ILQ6/a$a;ZZ)V
-
-    new-instance v1, LP6/h;
-
-    iget v2, v0, LP6/a;->d:I
-
-    iget v3, v0, LP6/a;->e:I
-
-    iget-object v4, v0, LP6/a;->b:Ljava/io/InputStream;
-
-    iget-object v5, v0, LP6/a;->c:[B
-
-    iget-object v6, v0, LP6/a;->a:LM6/c;
-
-    iget-boolean v0, v0, LP6/a;->f:Z
-
-    move-object/from16 v18, v1
-
-    move-object/from16 v19, v6
-
-    move/from16 v20, p1
-
-    move-object/from16 v21, v4
-
-    move-object/from16 v22, p2
-
-    move-object/from16 v24, v5
-
-    move/from16 v25, v2
-
-    move/from16 v26, v3
-
-    move/from16 v28, v0
-
-    invoke-direct/range {v18 .. v28}, LP6/h;-><init>(LM6/c;ILjava/io/InputStream;LJ6/m;LQ6/a;[BIIIZ)V
-
-    return-object v1
-
-    :cond_13
-    new-instance v2, LP6/g;
-
-    iget v4, v7, LM6/c;->c:I
-
-    const/4 v5, 0x1
-
-    if-eq v4, v5, :cond_16
-
-    const/4 v5, 0x2
-
-    const/16 v6, 0x10
-
-    if-eq v4, v5, :cond_14
-
-    const/4 v5, 0x3
-
-    if-eq v4, v5, :cond_14
-
-    const/4 v5, 0x4
-
-    const/16 v6, 0x20
-
-    if-eq v4, v5, :cond_14
-
-    const/4 v5, 0x5
-
-    if-ne v4, v5, :cond_15
-
-    :cond_14
-    :goto_6
-    const/16 v5, 0x8
-
-    goto :goto_7
-
-    :cond_15
-    const/4 v0, 0x0
-
-    throw v0
-
-    :cond_16
-    const/16 v6, 0x8
+    if-ne v11, v12, :cond_c
 
     goto :goto_6
 
+    :cond_c
+    move v4, v9
+
+    goto/16 :goto_19
+
+    :cond_d
+    :goto_6
+    add-int/lit8 v4, v4, 0x2
+
+    move v7, v4
+
+    move/from16 v9, v18
+
+    move-wide/from16 v11, v19
+
+    const/16 v24, 0x0
+
+    const/16 v25, 0x0
+
     :goto_7
-    if-eq v6, v5, :cond_1b
+    sget-object v26, LP6/a;->a:[B
 
-    const/16 v5, 0x10
+    const/16 v27, 0x4
 
-    if-eq v6, v5, :cond_1b
+    const/16 v13, 0x7f
 
-    const/16 v4, 0x20
+    if-ge v7, v2, :cond_11
 
-    if-ne v6, v4, :cond_1a
+    invoke-virtual {v1, v7}, Ljava/lang/String;->charAt(I)C
 
-    new-instance v4, LM6/k;
+    move-result v14
 
-    iget v5, v0, LP6/a;->d:I
+    if-le v14, v13, :cond_e
 
-    iget v6, v0, LP6/a;->e:I
-
-    iget v8, v7, LM6/c;->c:I
-
-    const/4 v9, 0x0
-
-    const/4 v10, 0x1
-
-    if-eq v8, v10, :cond_17
-
-    const/4 v11, 0x2
-
-    if-eq v8, v11, :cond_19
-
-    const/4 v11, 0x3
-
-    if-eq v8, v11, :cond_17
-
-    const/4 v11, 0x4
-
-    if-eq v8, v11, :cond_19
-
-    const/4 v10, 0x5
-
-    if-ne v8, v10, :cond_18
-
-    :cond_17
-    move/from16 v24, v9
+    move/from16 v13, v18
 
     goto :goto_8
 
-    :cond_18
-    const/4 v0, 0x0
+    :cond_e
+    aget-byte v24, v26, v14
 
-    throw v0
-
-    :cond_19
-    move/from16 v24, v10
+    move/from16 v13, v24
 
     :goto_8
-    iget-object v8, v0, LP6/a;->b:Ljava/io/InputStream;
+    if-ltz v13, :cond_f
 
-    iget-object v0, v0, LP6/a;->c:[B
+    shl-long v11, v11, v27
 
-    move-object/from16 v18, v4
+    move-wide/from16 v26, v11
 
-    move-object/from16 v19, v7
+    int-to-long v10, v13
 
-    move-object/from16 v20, v8
+    or-long v11, v26, v10
 
-    move-object/from16 v21, v0
+    goto :goto_a
 
-    move/from16 v22, v5
+    :cond_f
+    const/4 v10, -0x4
 
-    move/from16 v23, v6
+    if-ne v13, v10, :cond_12
 
-    invoke-direct/range {v18 .. v24}, LM6/k;-><init>(LM6/c;Ljava/io/InputStream;[BIIZ)V
+    if-ltz v9, :cond_10
 
-    move-object v9, v4
-
-    goto :goto_b
-
-    :cond_1a
-    new-instance v0, Ljava/lang/RuntimeException;
-
-    invoke-direct {v0, v14}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_1b
-    iget-object v10, v0, LP6/a;->b:Ljava/io/InputStream;
-
-    if-nez v10, :cond_1c
-
-    new-instance v10, Ljava/io/ByteArrayInputStream;
-
-    iget v5, v0, LP6/a;->d:I
-
-    iget v0, v0, LP6/a;->e:I
-
-    invoke-direct {v10, v15, v5, v0}, Ljava/io/ByteArrayInputStream;-><init>([BII)V
+    move/from16 v9, v17
 
     goto :goto_9
 
-    :cond_1c
-    iget v5, v0, LP6/a;->d:I
+    :cond_10
+    const/4 v9, 0x0
 
-    iget v6, v0, LP6/a;->e:I
-
-    if-ge v5, v6, :cond_1d
-
-    new-instance v5, LM6/f;
-
-    iget v12, v0, LP6/a;->d:I
-
-    iget v13, v0, LP6/a;->e:I
-
-    iget-object v9, v0, LP6/a;->a:LM6/c;
-
-    iget-object v11, v0, LP6/a;->c:[B
-
-    move-object v8, v5
-
-    invoke-direct/range {v8 .. v13}, LM6/f;-><init>(LM6/c;Ljava/io/InputStream;[BII)V
-
-    move-object v10, v5
-
-    :cond_1d
     :goto_9
-    new-instance v0, Ljava/io/InputStreamReader;
+    or-int v25, v25, v9
 
-    const/4 v5, 0x1
-
-    if-eq v4, v5, :cond_22
-
-    const/4 v5, 0x2
-
-    if-eq v4, v5, :cond_21
-
-    const/4 v5, 0x3
-
-    if-eq v4, v5, :cond_20
-
-    const/4 v5, 0x4
-
-    if-eq v4, v5, :cond_1f
-
-    const/4 v5, 0x5
-
-    if-ne v4, v5, :cond_1e
-
-    const-string v4, "UTF-32LE"
-
-    goto :goto_a
-
-    :cond_1e
-    const/4 v0, 0x0
-
-    throw v0
-
-    :cond_1f
-    const-string v4, "UTF-32BE"
-
-    goto :goto_a
-
-    :cond_20
-    const-string v4, "UTF-16LE"
-
-    goto :goto_a
-
-    :cond_21
-    const-string v4, "UTF-16BE"
-
-    goto :goto_a
-
-    :cond_22
-    const-string v4, "UTF-8"
+    move v9, v7
 
     :goto_a
-    invoke-direct {v0, v10, v4}, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;Ljava/lang/String;)V
+    add-int/lit8 v7, v7, 0x1
 
-    move-object v9, v0
+    move/from16 v24, v14
+
+    const/16 v10, 0x66
+
+    goto :goto_7
+
+    :cond_11
+    move/from16 v14, v24
+
+    :cond_12
+    if-gez v9, :cond_13
+
+    sub-int v9, v7, v4
+
+    move v10, v9
+
+    const/4 v13, 0x0
+
+    move v9, v7
+
+    goto :goto_b
+
+    :cond_13
+    sub-int v10, v7, v4
+
+    add-int/lit8 v10, v10, -0x1
+
+    sub-int v13, v9, v7
+
+    add-int/lit8 v13, v13, 0x1
+
+    invoke-static {v13, v5}, Ljava/lang/Math;->min(II)I
+
+    move-result v13
+
+    mul-int/lit8 v13, v13, 0x4
 
     :goto_b
-    new-instance v11, LQ6/b;
+    const/16 v15, 0x70
 
-    iget-object v0, v1, LQ6/b;->b:Ljava/util/concurrent/atomic/AtomicReference;
+    if-eq v14, v15, :cond_15
 
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+    const/16 v15, 0x50
 
-    move-result-object v0
+    if-ne v14, v15, :cond_14
 
-    check-cast v0, LQ6/b$b;
+    goto :goto_c
 
-    iget v4, v1, LQ6/b;->c:I
+    :cond_14
+    const/4 v15, 0x0
 
-    invoke-direct {v11, v1, v3, v4, v0}, LQ6/b;-><init>(LQ6/b;IILQ6/b$b;)V
+    goto :goto_d
 
-    move-object v6, v2
+    :cond_15
+    :goto_c
+    move/from16 v15, v17
 
-    move/from16 v8, p1
+    :goto_d
+    if-eqz v15, :cond_1f
 
-    move-object/from16 v10, p2
+    add-int/lit8 v14, v7, 0x1
 
-    invoke-direct/range {v6 .. v11}, LP6/g;-><init>(LM6/c;ILjava/io/Reader;LJ6/m;LQ6/b;)V
+    if-ge v14, v2, :cond_16
 
-    return-object v2
+    invoke-virtual {v1, v14}, Ljava/lang/String;->charAt(I)C
+
+    move-result v31
+
+    move/from16 v0, v31
+
+    goto :goto_e
+
+    :cond_16
+    const/4 v0, 0x0
+
+    :goto_e
+    if-ne v0, v6, :cond_17
+
+    move/from16 v6, v17
+
+    goto :goto_f
+
+    :cond_17
+    const/4 v6, 0x0
+
+    :goto_f
+    if-nez v6, :cond_18
+
+    if-ne v0, v8, :cond_1a
+
+    :cond_18
+    add-int/lit8 v14, v7, 0x2
+
+    if-ge v14, v2, :cond_19
+
+    invoke-virtual {v1, v14}, Ljava/lang/String;->charAt(I)C
+
+    move-result v0
+
+    goto :goto_10
+
+    :cond_19
+    const/4 v0, 0x0
+
+    :cond_1a
+    :goto_10
+    invoke-static {v0}, LP6/a;->a(C)Z
+
+    move-result v8
+
+    xor-int/lit8 v8, v8, 0x1
+
+    or-int v8, v25, v8
+
+    move/from16 v25, v0
+
+    const/4 v0, 0x0
+
+    :cond_1b
+    if-ge v0, v5, :cond_1c
+
+    mul-int/lit8 v0, v0, 0xa
+
+    add-int v0, v0, v25
+
+    add-int/lit8 v0, v0, -0x30
+
+    :cond_1c
+    add-int/lit8 v14, v14, 0x1
+
+    if-ge v14, v2, :cond_1d
+
+    invoke-virtual {v1, v14}, Ljava/lang/String;->charAt(I)C
+
+    move-result v25
+
+    goto :goto_11
+
+    :cond_1d
+    const/16 v25, 0x0
+
+    :goto_11
+    invoke-static/range {v25 .. v25}, LP6/a;->a(C)Z
+
+    move-result v32
+
+    if-nez v32, :cond_1b
+
+    if-eqz v6, :cond_1e
+
+    neg-int v0, v0
+
+    :cond_1e
+    add-int/2addr v13, v0
+
+    move/from16 v5, v25
+
+    move/from16 v25, v8
+
+    :goto_12
+    move v6, v13
+
+    goto :goto_13
+
+    :cond_1f
+    move v5, v14
+
+    const/4 v0, 0x0
+
+    move v14, v7
+
+    goto :goto_12
+
+    :goto_13
+    if-ge v14, v2, :cond_21
+
+    const/16 v8, 0x64
+
+    if-eq v5, v8, :cond_20
+
+    const/16 v8, 0x44
+
+    if-eq v5, v8, :cond_20
+
+    const/16 v8, 0x66
+
+    if-eq v5, v8, :cond_20
+
+    const/16 v8, 0x46
+
+    if-ne v5, v8, :cond_21
+
+    :cond_20
+    add-int/lit8 v14, v14, 0x1
+
+    :cond_21
+    invoke-static {v14, v2, v1}, LP6/a;->f(IILjava/lang/String;)I
+
+    move-result v5
+
+    if-nez v25, :cond_41
+
+    if-lt v5, v2, :cond_41
+
+    if-eqz v10, :cond_41
+
+    if-nez v15, :cond_22
+
+    goto/16 :goto_2d
+
+    :cond_22
+    const/16 v8, 0x10
+
+    if-le v10, v8, :cond_27
+
+    move-wide/from16 v10, v19
+
+    const/4 v5, 0x0
+
+    :goto_14
+    if-ge v4, v7, :cond_25
+
+    invoke-virtual {v1, v4}, Ljava/lang/String;->charAt(I)C
+
+    move-result v8
+
+    const/16 v12, 0x7f
+
+    if-le v8, v12, :cond_23
+
+    move/from16 v8, v18
+
+    goto :goto_15
+
+    :cond_23
+    aget-byte v8, v26, v8
+
+    :goto_15
+    if-ltz v8, :cond_24
+
+    const-wide v13, 0xde0b6b3a7640000L
+
+    invoke-static {v10, v11, v13, v14}, Ljava/lang/Long;->compareUnsigned(JJ)I
+
+    move-result v15
+
+    if-gez v15, :cond_25
+
+    shl-long v10, v10, v27
+
+    int-to-long v13, v8
+
+    or-long/2addr v10, v13
+
+    goto :goto_16
+
+    :cond_24
+    add-int/lit8 v5, v5, 0x1
+
+    :goto_16
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_14
+
+    :cond_25
+    if-ge v4, v7, :cond_26
+
+    move/from16 v16, v17
+
+    goto :goto_17
+
+    :cond_26
+    const/16 v16, 0x0
+
+    :goto_17
+    move-wide v11, v10
+
+    move/from16 v7, v16
+
+    move/from16 v16, v5
+
+    move v5, v4
+
+    goto :goto_18
+
+    :cond_27
+    const/4 v7, 0x0
+
+    const/16 v16, 0x0
+
+    :goto_18
+    sub-int/2addr v9, v5
+
+    add-int v9, v9, v16
+
+    add-int v8, v9, v0
+
+    move-object/from16 v0, p0
+
+    move-wide v4, v11
+
+    invoke-virtual/range {v0 .. v8}, LP6/a;->h(Ljava/lang/String;IZJIZI)J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :cond_28
+    move/from16 v21, v9
+
+    :goto_19
+    move v0, v4
+
+    move/from16 v11, v18
+
+    move-wide/from16 v9, v19
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    :goto_1a
+    const/16 v14, 0x2e
+
+    const-wide/16 v25, 0x30
+
+    const-wide/16 v32, 0xa
+
+    if-ge v0, v2, :cond_2e
+
+    invoke-virtual {v1, v0}, Ljava/lang/String;->charAt(I)C
+
+    move-result v12
+
+    invoke-static {v12}, LP6/a;->a(C)Z
+
+    move-result v15
+
+    if-eqz v15, :cond_29
+
+    mul-long v9, v9, v32
+
+    int-to-long v14, v12
+
+    add-long/2addr v9, v14
+
+    sub-long v9, v9, v25
+
+    const/16 v28, 0x10
+
+    goto/16 :goto_1f
+
+    :cond_29
+    if-ne v12, v14, :cond_2e
+
+    if-ltz v11, :cond_2a
+
+    move/from16 v11, v17
+
+    goto :goto_1b
+
+    :cond_2a
+    const/4 v11, 0x0
+
+    :goto_1b
+    or-int/2addr v13, v11
+
+    move v11, v0
+
+    :goto_1c
+    add-int/lit8 v14, v2, -0x8
+
+    if-ge v11, v14, :cond_2d
+
+    add-int/lit8 v14, v11, 0x1
+
+    invoke-virtual {v1, v14}, Ljava/lang/String;->charAt(I)C
+
+    move-result v14
+
+    int-to-long v14, v14
+
+    add-int/lit8 v5, v11, 0x2
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    move-wide/from16 v25, v9
+
+    int-to-long v8, v5
+
+    const/16 v28, 0x10
+
+    shl-long v8, v8, v28
+
+    or-long/2addr v8, v14
+
+    add-int/lit8 v5, v11, 0x3
+
+    invoke-virtual {v1, v5}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    int-to-long v14, v5
+
+    const/16 v5, 0x20
+
+    shl-long/2addr v14, v5
+
+    or-long/2addr v8, v14
+
+    add-int/lit8 v10, v11, 0x4
+
+    invoke-virtual {v1, v10}, Ljava/lang/String;->charAt(I)C
+
+    move-result v10
+
+    int-to-long v14, v10
+
+    shl-long v14, v14, v21
+
+    or-long/2addr v8, v14
+
+    add-int/lit8 v10, v11, 0x5
+
+    invoke-virtual {v1, v10}, Ljava/lang/String;->charAt(I)C
+
+    move-result v10
+
+    int-to-long v14, v10
+
+    add-int/lit8 v10, v11, 0x6
+
+    invoke-virtual {v1, v10}, Ljava/lang/String;->charAt(I)C
+
+    move-result v10
+
+    move/from16 v32, v5
+
+    int-to-long v5, v10
+
+    const/16 v28, 0x10
+
+    shl-long v5, v5, v28
+
+    or-long/2addr v5, v14
+
+    add-int/lit8 v10, v11, 0x7
+
+    invoke-virtual {v1, v10}, Ljava/lang/String;->charAt(I)C
+
+    move-result v10
+
+    int-to-long v14, v10
+
+    shl-long v14, v14, v32
+
+    or-long/2addr v5, v14
+
+    add-int/lit8 v10, v11, 0x8
+
+    invoke-virtual {v1, v10}, Ljava/lang/String;->charAt(I)C
+
+    move-result v14
+
+    int-to-long v14, v14
+
+    shl-long v14, v14, v21
+
+    or-long/2addr v5, v14
+
+    const-wide v14, 0x30003000300030L
+
+    sub-long v32, v8, v14
+
+    sub-long v14, v5, v14
+
+    const-wide v34, 0x46004600460046L    # 2.447700077935472E-307
+
+    add-long v8, v8, v34
+
+    or-long v8, v8, v32
+
+    add-long v5, v5, v34
+
+    or-long/2addr v5, v14
+
+    or-long/2addr v5, v8
+
+    const-wide v8, -0x7f007f007f0080L
+
+    and-long/2addr v5, v8
+
+    cmp-long v5, v5, v19
+
+    if-eqz v5, :cond_2b
+
+    move/from16 v5, v18
+
+    goto :goto_1d
+
+    :cond_2b
+    const-wide v5, 0x3e80064000a0001L
+
+    mul-long/2addr v14, v5
+
+    ushr-long v8, v14, v21
+
+    long-to-int v8, v8
+
+    mul-long v32, v32, v5
+
+    ushr-long v5, v32, v21
+
+    long-to-int v5, v5
+
+    mul-int/lit16 v5, v5, 0x2710
+
+    add-int/2addr v5, v8
+
+    :goto_1d
+    if-gez v5, :cond_2c
+
+    goto :goto_1e
+
+    :cond_2c
+    const-wide/32 v8, 0x5f5e100
+
+    mul-long v8, v8, v25
+
+    int-to-long v5, v5
+
+    add-long/2addr v5, v8
+
+    move v11, v10
+
+    const/16 v8, 0x2b
+
+    move-wide v9, v5
+
+    const/16 v5, 0x400
+
+    const/16 v6, 0x2d
+
+    goto/16 :goto_1c
+
+    :cond_2d
+    move-wide/from16 v25, v9
+
+    const/16 v28, 0x10
+
+    :goto_1e
+    move v9, v11
+
+    move v11, v0
+
+    move v0, v9
+
+    move-wide/from16 v9, v25
+
+    :goto_1f
+    add-int/lit8 v0, v0, 0x1
+
+    const/16 v5, 0x400
+
+    const/16 v6, 0x2d
+
+    const/16 v8, 0x2b
+
+    goto/16 :goto_1a
+
+    :cond_2e
+    if-gez v11, :cond_2f
+
+    sub-int v5, v0, v4
+
+    move v11, v0
+
+    const/4 v6, 0x0
+
+    goto :goto_20
+
+    :cond_2f
+    sub-int v5, v0, v4
+
+    add-int/lit8 v5, v5, -0x1
+
+    sub-int v6, v11, v0
+
+    add-int/lit8 v6, v6, 0x1
+
+    :goto_20
+    const/16 v8, 0x65
+
+    if-eq v12, v8, :cond_31
+
+    const/16 v8, 0x45
+
+    if-ne v12, v8, :cond_30
+
+    goto :goto_21
+
+    :cond_30
+    move v8, v0
+
+    move/from16 v27, v3
+
+    const/4 v3, 0x0
+
+    goto :goto_28
+
+    :cond_31
+    :goto_21
+    add-int/lit8 v8, v0, 0x1
+
+    if-ge v8, v2, :cond_32
+
+    invoke-virtual {v1, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v12
+
+    :goto_22
+    const/16 v15, 0x2d
+
+    goto :goto_23
+
+    :cond_32
+    const/4 v12, 0x0
+
+    goto :goto_22
+
+    :goto_23
+    if-ne v12, v15, :cond_33
+
+    move/from16 v15, v17
+
+    goto :goto_24
+
+    :cond_33
+    const/4 v15, 0x0
+
+    :goto_24
+    if-nez v15, :cond_34
+
+    const/16 v14, 0x2b
+
+    if-ne v12, v14, :cond_36
+
+    :cond_34
+    add-int/lit8 v8, v0, 0x2
+
+    if-ge v8, v2, :cond_35
+
+    invoke-virtual {v1, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v12
+
+    goto :goto_25
+
+    :cond_35
+    const/4 v12, 0x0
+
+    :cond_36
+    :goto_25
+    invoke-static {v12}, LP6/a;->a(C)Z
+
+    move-result v14
+
+    xor-int/lit8 v14, v14, 0x1
+
+    or-int/2addr v13, v14
+
+    move/from16 v27, v3
+
+    const/4 v3, 0x0
+
+    const/16 v14, 0x400
+
+    :goto_26
+    if-ge v3, v14, :cond_37
+
+    mul-int/lit8 v3, v3, 0xa
+
+    add-int/2addr v3, v12
+
+    add-int/lit8 v3, v3, -0x30
+
+    :cond_37
+    add-int/lit8 v8, v8, 0x1
+
+    if-ge v8, v2, :cond_38
+
+    invoke-virtual {v1, v8}, Ljava/lang/String;->charAt(I)C
+
+    move-result v12
+
+    goto :goto_27
+
+    :cond_38
+    const/4 v12, 0x0
+
+    :goto_27
+    invoke-static {v12}, LP6/a;->a(C)Z
+
+    move-result v28
+
+    if-nez v28, :cond_42
+
+    if-eqz v15, :cond_39
+
+    neg-int v3, v3
+
+    :cond_39
+    add-int/2addr v6, v3
+
+    :goto_28
+    if-ge v8, v2, :cond_3b
+
+    const/16 v14, 0x64
+
+    if-eq v12, v14, :cond_3a
+
+    const/16 v14, 0x44
+
+    if-eq v12, v14, :cond_3a
+
+    const/16 v14, 0x66
+
+    if-eq v12, v14, :cond_3a
+
+    const/16 v14, 0x46
+
+    if-ne v12, v14, :cond_3b
+
+    :cond_3a
+    add-int/lit8 v8, v8, 0x1
+
+    :cond_3b
+    invoke-static {v8, v2, v1}, LP6/a;->f(IILjava/lang/String;)I
+
+    move-result v8
+
+    if-nez v13, :cond_41
+
+    if-lt v8, v2, :cond_41
+
+    if-nez v7, :cond_3c
+
+    if-nez v5, :cond_3c
+
+    goto :goto_2d
+
+    :cond_3c
+    const/16 v7, 0x13
+
+    if-le v5, v7, :cond_40
+
+    move-wide/from16 v7, v19
+
+    const/4 v5, 0x0
+
+    :goto_29
+    if-ge v4, v0, :cond_3e
+
+    invoke-virtual {v1, v4}, Ljava/lang/String;->charAt(I)C
+
+    move-result v9
+
+    const/16 v10, 0x2e
+
+    if-ne v9, v10, :cond_3d
+
+    add-int/lit8 v5, v5, 0x1
+
+    const-wide v12, 0xde0b6b3a7640000L
+
+    goto :goto_2a
+
+    :cond_3d
+    const-wide v12, 0xde0b6b3a7640000L
+
+    invoke-static {v7, v8, v12, v13}, Ljava/lang/Long;->compareUnsigned(JJ)I
+
+    move-result v14
+
+    if-gez v14, :cond_3e
+
+    mul-long v7, v7, v32
+
+    int-to-long v14, v9
+
+    add-long/2addr v7, v14
+
+    sub-long v7, v7, v25
+
+    :goto_2a
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_29
+
+    :cond_3e
+    if-ge v4, v0, :cond_3f
+
+    move/from16 v0, v17
+
+    goto :goto_2b
+
+    :cond_3f
+    const/4 v0, 0x0
+
+    :goto_2b
+    sub-int/2addr v11, v4
+
+    add-int/2addr v11, v5
+
+    add-int/2addr v3, v11
+
+    move-wide v4, v7
+
+    move v7, v0
+
+    move v8, v3
+
+    move/from16 v3, v27
+
+    move-object/from16 v0, p0
+
+    goto :goto_2c
+
+    :cond_40
+    move-wide v4, v9
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    move-object/from16 v0, p0
+
+    move/from16 v3, v27
+
+    :goto_2c
+    invoke-virtual/range {v0 .. v8}, LP6/a;->g(Ljava/lang/String;IZJIZI)J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :cond_41
+    :goto_2d
+    const-wide/16 v0, -0x1
+
+    return-wide v0
+
+    :cond_42
+    const/16 v18, 0x2e
+
+    const-wide v22, 0xde0b6b3a7640000L
+
+    const/16 v24, 0x44
+
+    const/16 v29, 0x46
+
+    const/16 v30, 0x66
+
+    const/16 v31, 0x64
+
+    move/from16 v2, p1
+
+    move-object/from16 v1, p2
+
+    goto/16 :goto_26
 .end method
 
-.method public final b(I)Z
-    .locals 6
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public abstract e()J
+.end method
 
-    iget v0, p0, LP6/a;->e:I
+.method public abstract g(Ljava/lang/String;IZJIZI)J
+.end method
 
-    iget v1, p0, LP6/a;->d:I
-
-    sub-int/2addr v0, v1
-
-    :goto_0
-    const/4 v1, 0x1
-
-    if-ge v0, p1, :cond_2
-
-    iget-object v2, p0, LP6/a;->b:Ljava/io/InputStream;
-
-    if-nez v2, :cond_0
-
-    const/4 v2, -0x1
-
-    goto :goto_1
-
-    :cond_0
-    iget v3, p0, LP6/a;->e:I
-
-    iget-object v4, p0, LP6/a;->c:[B
-
-    array-length v5, v4
-
-    sub-int/2addr v5, v3
-
-    invoke-virtual {v2, v4, v3, v5}, Ljava/io/InputStream;->read([BII)I
-
-    move-result v2
-
-    :goto_1
-    if-ge v2, v1, :cond_1
-
-    const/4 p0, 0x0
-
-    return p0
-
-    :cond_1
-    iget v1, p0, LP6/a;->e:I
-
-    add-int/2addr v1, v2
-
-    iput v1, p0, LP6/a;->e:I
-
-    add-int/2addr v0, v2
-
-    goto :goto_0
-
-    :cond_2
-    return v1
+.method public abstract h(Ljava/lang/String;IZJIZI)J
 .end method

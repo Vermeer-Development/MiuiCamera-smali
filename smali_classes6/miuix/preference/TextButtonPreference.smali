@@ -11,13 +11,13 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 3
 
-    sget v0, LJi/t;->textButtonPreferenceStyle:I
+    sget v0, LNi/t;->textButtonPreferenceStyle:I
 
-    sget v1, LJi/A;->Miuix_Preference_TextButtonPreference:I
+    sget v1, LNi/A;->Miuix_Preference_TextButtonPreference:I
 
     invoke-direct {p0, p1, p2, v0, v1}, Lmiuix/preference/BasePreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
-    sget-object v2, LJi/B;->TextButtonPreference:[I
+    sget-object v2, LNi/B;->TextButtonPreference:[I
 
     invoke-virtual {p1, p2, v2, v0, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
@@ -31,7 +31,7 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v1, v2}, Lni/d;->d(Landroid/content/Context;IZ)Z
+    invoke-static {v0, v1, v2}, Lri/d;->d(Landroid/content/Context;IZ)Z
 
     move-result v0
 
@@ -41,7 +41,7 @@
 
     move-result-object p1
 
-    sget v0, LJi/u;->miuix_color_blue_light_primary_default:I
+    sget v0, LNi/u;->miuix_color_blue_light_primary_default:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -54,14 +54,14 @@
 
     move-result-object p1
 
-    sget v0, LJi/u;->miuix_color_blue_dark_primary_default:I
+    sget v0, LNi/u;->miuix_color_blue_dark_primary_default:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getColor(I)I
 
     move-result p1
 
     :goto_0
-    sget v0, LJi/B;->TextButtonPreference_android_textColor:I
+    sget v0, LNi/B;->TextButtonPreference_android_textColor:I
 
     invoke-virtual {p2, v0, p1}, Landroid/content/res/TypedArray;->getInt(II)I
 

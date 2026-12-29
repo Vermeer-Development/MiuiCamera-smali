@@ -65,7 +65,7 @@
 .end method
 
 .method public static declared-synchronized findDecodersForMimeType(Ljava/lang/String;)[Lnet/majorkernelpanic/streaming/hw/CodecManager$Codec;
-    .locals 16
+    .locals 17
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "NewApi"
@@ -251,9 +251,9 @@
     goto :goto_0
 
     :cond_7
-    const/4 v1, 0x0
+    const/4 v11, 0x0
 
-    new-array v0, v1, [Lnet/majorkernelpanic/streaming/hw/CodecManager$Codec;
+    new-array v0, v11, [Lnet/majorkernelpanic/streaming/hw/CodecManager$Codec;
 
     invoke-virtual {v3, v0}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
@@ -286,22 +286,22 @@
 
     sget-object v0, Lnet/majorkernelpanic/streaming/hw/CodecManager;->sDecoders:[Lnet/majorkernelpanic/streaming/hw/CodecManager$Codec;
 
-    const/4 v1, 0x0
+    const/16 v16, 0x0
 
-    aget-object v3, v0, v1
+    aget-object v1, v0, v16
 
-    aget-object v4, v0, v11
+    aget-object v3, v0, v11
 
-    aput-object v4, v0, v1
+    aput-object v3, v0, v16
 
-    aput-object v3, v0, v11
+    aput-object v1, v0, v11
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     goto :goto_9
 
     :cond_8
-    const/4 v1, 0x0
+    const/16 v16, 0x0
 
     :goto_9
     add-int/lit8 v11, v11, 0x1
@@ -509,9 +509,9 @@
     goto :goto_0
 
     :cond_7
-    const/4 v1, 0x0
+    const/4 v11, 0x0
 
-    new-array v0, v1, [Lnet/majorkernelpanic/streaming/hw/CodecManager$Codec;
+    new-array v0, v11, [Lnet/majorkernelpanic/streaming/hw/CodecManager$Codec;
 
     invoke-virtual {v3, v0}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 

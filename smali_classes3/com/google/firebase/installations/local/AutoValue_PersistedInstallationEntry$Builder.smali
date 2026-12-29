@@ -132,7 +132,7 @@
     goto :goto_0
 
     :cond_0
-    new-instance v0, Lcom/google/firebase/installations/local/AutoValue_PersistedInstallationEntry;
+    new-instance v1, Lcom/google/firebase/installations/local/AutoValue_PersistedInstallationEntry;
 
     iget-object v2, p0, Lcom/google/firebase/installations/local/AutoValue_PersistedInstallationEntry$Builder;->firebaseInstallationId:Ljava/lang/String;
 
@@ -150,11 +150,9 @@
 
     const/4 v11, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v11}, Lcom/google/firebase/installations/local/AutoValue_PersistedInstallationEntry;-><init>(Ljava/lang/String;Lcom/google/firebase/installations/local/PersistedInstallation$RegistrationStatus;Ljava/lang/String;Ljava/lang/String;JJLjava/lang/String;Lcom/google/firebase/installations/local/AutoValue_PersistedInstallationEntry$1;)V
 
-    return-object v0
+    return-object v1
 
     :cond_1
     :goto_0
@@ -197,7 +195,7 @@
 
     const-string v1, "Missing required properties:"
 
-    invoke-static {v1, v0}, LVa/a;->i(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v0}, LIg/v0;->l(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 

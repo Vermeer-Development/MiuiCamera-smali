@@ -14,7 +14,7 @@
         "Landroidx/core/util/Consumer;",
         "Landroidx/core/app/MultiWindowModeChangedInfo;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "addOnMultiWindowModeChangedListener",
         "(Landroidx/core/util/Consumer;)V",
         "removeOnMultiWindowModeChangedListener",

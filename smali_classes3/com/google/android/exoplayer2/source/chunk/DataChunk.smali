@@ -47,19 +47,15 @@
 
     if-nez p7, :cond_0
 
-    sget-object v0, Lcom/google/android/exoplayer2/util/Util;->EMPTY_BYTE_ARRAY:[B
-
-    move-object v1, p0
+    sget-object p1, Lcom/google/android/exoplayer2/util/Util;->EMPTY_BYTE_ARRAY:[B
 
     goto :goto_0
 
     :cond_0
-    move-object v1, p0
-
-    move-object/from16 v0, p7
+    move-object/from16 p1, p7
 
     :goto_0
-    iput-object v0, v1, Lcom/google/android/exoplayer2/source/chunk/DataChunk;->data:[B
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/chunk/DataChunk;->data:[B
 
     return-void
 .end method

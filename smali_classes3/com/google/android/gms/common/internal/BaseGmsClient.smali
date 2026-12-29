@@ -201,9 +201,9 @@
 
     sput-object v0, Lcom/google/android/gms/common/internal/BaseGmsClient;->zze:[Lcom/google/android/gms/common/Feature;
 
-    const-string/jumbo v0, "service_esmobile"
+    const-string v0, "service_esmobile"
 
-    const-string/jumbo v1, "service_googleme"
+    const-string v1, "service_googleme"
 
     filled-new-array {v0, v1}, [Ljava/lang/String;
 
@@ -707,12 +707,12 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     invoke-direct {p0, p2, p3}, Lcom/google/android/gms/common/internal/BaseGmsClient;->zzp(ILandroid/os/IInterface;)V
@@ -721,10 +721,9 @@
 
     const/4 p0, 0x1
 
-    :goto_0
     return p0
 
-    :goto_1
+    :goto_0
     monitor-exit v0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -741,7 +740,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getServiceDescriptor()Ljava/lang/String;
@@ -754,7 +753,7 @@
 
     if-eqz v0, :cond_1
 
-    goto :goto_0
+    return v1
 
     :cond_1
     invoke-virtual {p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getLocalStartServiceAction()Ljava/lang/String;
@@ -767,7 +766,7 @@
 
     if-eqz v0, :cond_2
 
-    goto :goto_0
+    return v1
 
     :cond_2
     :try_start_0
@@ -779,15 +778,16 @@
     :try_end_0
     .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :catch_0
-    :goto_0
     return v1
 .end method
 
 .method private final zzp(ILandroid/os/IInterface;)V
-    .locals 21
+    .locals 17
     .param p2    # Landroid/os/IInterface;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -862,7 +862,7 @@
     goto/16 :goto_4
 
     :cond_3
-    invoke-static/range {p2 .. p2}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v2}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {v0, v2}, Lcom/google/android/gms/common/internal/BaseGmsClient;->onConnectedLocked(Landroid/os/IInterface;)V
 
@@ -926,7 +926,7 @@
 
     move-result-object v12
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->zze()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->zze()Ljava/lang/String;
 
     move-result-object v15
 
@@ -961,23 +961,23 @@
 
     if-ne v2, v9, :cond_6
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getLocalStartServiceAction()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getLocalStartServiceAction()Ljava/lang/String;
 
     move-result-object v2
 
     if-eqz v2, :cond_6
 
-    new-instance v2, Lcom/google/android/gms/common/internal/zzv;
+    new-instance v9, Lcom/google/android/gms/common/internal/zzv;
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getContext()Landroid/content/Context;
 
-    move-result-object v4
+    move-result-object v2
 
-    invoke-virtual {v4}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+    invoke-virtual {v2}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
     move-result-object v10
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getLocalStartServiceAction()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getLocalStartServiceAction()Ljava/lang/String;
 
     move-result-object v11
 
@@ -987,45 +987,41 @@
 
     const/4 v12, 0x1
 
-    move-object v9, v2
-
     invoke-direct/range {v9 .. v14}, Lcom/google/android/gms/common/internal/zzv;-><init>(Ljava/lang/String;Ljava/lang/String;ZIZ)V
 
     goto :goto_2
 
     :cond_6
-    new-instance v2, Lcom/google/android/gms/common/internal/zzv;
+    new-instance v9, Lcom/google/android/gms/common/internal/zzv;
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getStartServicePackage()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getStartServicePackage()Ljava/lang/String;
 
-    move-result-object v16
+    move-result-object v10
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getStartServiceAction()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getStartServiceAction()Ljava/lang/String;
 
-    move-result-object v17
+    move-result-object v11
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getUseDynamicLookup()Z
+    invoke-virtual {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getUseDynamicLookup()Z
 
-    move-result v20
+    move-result v14
 
-    const/16 v18, 0x0
+    const/4 v12, 0x0
 
-    const/16 v19, 0x1081
+    const/16 v13, 0x1081
 
-    move-object v15, v2
-
-    invoke-direct/range {v15 .. v20}, Lcom/google/android/gms/common/internal/zzv;-><init>(Ljava/lang/String;Ljava/lang/String;ZIZ)V
+    invoke-direct/range {v9 .. v14}, Lcom/google/android/gms/common/internal/zzv;-><init>(Ljava/lang/String;Ljava/lang/String;ZIZ)V
 
     :goto_2
-    iput-object v2, v0, Lcom/google/android/gms/common/internal/BaseGmsClient;->zza:Lcom/google/android/gms/common/internal/zzv;
+    iput-object v9, v0, Lcom/google/android/gms/common/internal/BaseGmsClient;->zza:Lcom/google/android/gms/common/internal/zzv;
 
-    invoke-virtual {v2}, Lcom/google/android/gms/common/internal/zzv;->zzc()Z
+    invoke-virtual {v9}, Lcom/google/android/gms/common/internal/zzv;->zzc()Z
 
     move-result v2
 
     if-eqz v2, :cond_8
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getMinApkVersion()I
+    invoke-virtual {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getMinApkVersion()I
 
     move-result v2
 
@@ -1076,7 +1072,7 @@
 
     move-result-object v6
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->zze()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->zze()Ljava/lang/String;
 
     move-result-object v7
 
@@ -1086,7 +1082,7 @@
 
     move-result v9
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getBindServiceExecutor()Ljava/util/concurrent/Executor;
+    invoke-virtual {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getBindServiceExecutor()Ljava/util/concurrent/Executor;
 
     move-result-object v10
 
@@ -1167,7 +1163,7 @@
 
     move-result-object v11
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->zze()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->zze()Ljava/lang/String;
 
     move-result-object v14
 
@@ -2043,7 +2039,7 @@
 .end method
 
 .method public getRemoteService(Lcom/google/android/gms/common/internal/IAccountAccessor;Ljava/util/Set;)V
-    .locals 21
+    .locals 18
     .param p1    # Lcom/google/android/gms/common/internal/IAccountAccessor;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -2072,13 +2068,13 @@
 
     move-object/from16 v0, p2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getGetServiceRequestExtraArgs()Landroid/os/Bundle;
+    invoke-virtual {v1}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getGetServiceRequestExtraArgs()Landroid/os/Bundle;
 
     move-result-object v2
 
-    new-instance v15, Lcom/google/android/gms/common/internal/GetServiceRequest;
+    new-instance v3, Lcom/google/android/gms/common/internal/GetServiceRequest;
 
-    iget-object v14, v1, Lcom/google/android/gms/common/internal/BaseGmsClient;->zzA:Ljava/lang/String;
+    iget-object v4, v1, Lcom/google/android/gms/common/internal/BaseGmsClient;->zzA:Ljava/lang/String;
 
     sget v6, Lcom/google/android/gms/common/GoogleApiAvailabilityLight;->GOOGLE_PLAY_SERVICES_VERSION_CODE:I
 
@@ -2090,11 +2086,13 @@
 
     iget v5, v1, Lcom/google/android/gms/common/internal/BaseGmsClient;->zzy:I
 
-    sget-object v13, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzb:[Lcom/google/android/gms/common/Feature;
+    sget-object v12, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzb:[Lcom/google/android/gms/common/Feature;
+
+    const/4 v15, 0x0
 
     const/16 v16, 0x0
 
-    const/16 v17, 0x0
+    move-object/from16 v17, v4
 
     const/4 v4, 0x6
 
@@ -2104,37 +2102,21 @@
 
     const/4 v11, 0x0
 
-    const/16 v18, 0x1
+    const/4 v14, 0x1
 
-    move-object v3, v15
-
-    move-object v12, v13
-
-    move-object/from16 v19, v14
-
-    move/from16 v14, v18
-
-    move-object/from16 v20, v15
-
-    move/from16 v15, v16
-
-    move/from16 v16, v17
-
-    move-object/from16 v17, v19
+    move-object v13, v12
 
     invoke-direct/range {v3 .. v17}, Lcom/google/android/gms/common/internal/GetServiceRequest;-><init>(IIILjava/lang/String;Landroid/os/IBinder;[Lcom/google/android/gms/common/api/Scope;Landroid/os/Bundle;Landroid/accounts/Account;[Lcom/google/android/gms/common/Feature;[Lcom/google/android/gms/common/Feature;ZIZLjava/lang/String;)V
 
-    iget-object v3, v1, Lcom/google/android/gms/common/internal/BaseGmsClient;->zzl:Landroid/content/Context;
+    iget-object v4, v1, Lcom/google/android/gms/common/internal/BaseGmsClient;->zzl:Landroid/content/Context;
 
-    invoke-virtual {v3}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+    invoke-virtual {v4}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    move-object/from16 v4, v20
+    iput-object v4, v3, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzf:Ljava/lang/String;
 
-    iput-object v3, v4, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzf:Ljava/lang/String;
-
-    iput-object v2, v4, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzi:Landroid/os/Bundle;
+    iput-object v2, v3, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzi:Landroid/os/Bundle;
 
     if-eqz v0, :cond_0
 
@@ -2148,16 +2130,16 @@
 
     check-cast v0, [Lcom/google/android/gms/common/api/Scope;
 
-    iput-object v0, v4, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzh:[Lcom/google/android/gms/common/api/Scope;
+    iput-object v0, v3, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzh:[Lcom/google/android/gms/common/api/Scope;
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->requiresSignIn()Z
+    invoke-virtual {v1}, Lcom/google/android/gms/common/internal/BaseGmsClient;->requiresSignIn()Z
 
     move-result v0
 
     if-eqz v0, :cond_2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getAccount()Landroid/accounts/Account;
+    invoke-virtual {v1}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getAccount()Landroid/accounts/Account;
 
     move-result-object v0
 
@@ -2167,12 +2149,12 @@
 
     const-string v2, "<<default account>>"
 
-    const-string v3, "com.google"
+    const-string v4, "com.google"
 
-    invoke-direct {v0, v2, v3}, Landroid/accounts/Account;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v4}, Landroid/accounts/Account;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
-    iput-object v0, v4, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzj:Landroid/accounts/Account;
+    iput-object v0, v3, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzj:Landroid/accounts/Account;
 
     if-eqz p1, :cond_3
 
@@ -2180,36 +2162,36 @@
 
     move-result-object v0
 
-    iput-object v0, v4, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzg:Landroid/os/IBinder;
+    iput-object v0, v3, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzg:Landroid/os/IBinder;
 
     goto :goto_0
 
     :cond_2
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->requiresAccount()Z
+    invoke-virtual {v1}, Lcom/google/android/gms/common/internal/BaseGmsClient;->requiresAccount()Z
 
     move-result v0
 
     if-eqz v0, :cond_3
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getAccount()Landroid/accounts/Account;
+    invoke-virtual {v1}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getAccount()Landroid/accounts/Account;
 
     move-result-object v0
 
-    iput-object v0, v4, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzj:Landroid/accounts/Account;
+    iput-object v0, v3, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzj:Landroid/accounts/Account;
 
     :cond_3
     :goto_0
     sget-object v0, Lcom/google/android/gms/common/internal/BaseGmsClient;->zze:[Lcom/google/android/gms/common/Feature;
 
-    iput-object v0, v4, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzk:[Lcom/google/android/gms/common/Feature;
+    iput-object v0, v3, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzk:[Lcom/google/android/gms/common/Feature;
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getApiFeatures()[Lcom/google/android/gms/common/Feature;
+    invoke-virtual {v1}, Lcom/google/android/gms/common/internal/BaseGmsClient;->getApiFeatures()[Lcom/google/android/gms/common/Feature;
 
     move-result-object v0
 
-    iput-object v0, v4, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzl:[Lcom/google/android/gms/common/Feature;
+    iput-object v0, v3, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzl:[Lcom/google/android/gms/common/Feature;
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/internal/BaseGmsClient;->usesClientTelemetry()Z
+    invoke-virtual {v1}, Lcom/google/android/gms/common/internal/BaseGmsClient;->usesClientTelemetry()Z
 
     move-result v0
 
@@ -2217,7 +2199,7 @@
 
     const/4 v0, 0x1
 
-    iput-boolean v0, v4, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzo:Z
+    iput-boolean v0, v3, Lcom/google/android/gms/common/internal/GetServiceRequest;->zzo:Z
 
     :cond_4
     :try_start_0
@@ -2225,8 +2207,8 @@
 
     monitor-enter v2
     :try_end_0
-    .catch Landroid/os/DeadObjectException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Landroid/os/DeadObjectException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_2
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -2235,7 +2217,7 @@
 
     if-eqz v0, :cond_5
 
-    new-instance v3, Lcom/google/android/gms/common/internal/zzd;
+    new-instance v4, Lcom/google/android/gms/common/internal/zzd;
 
     iget-object v5, v1, Lcom/google/android/gms/common/internal/BaseGmsClient;->zzd:Ljava/util/concurrent/atomic/AtomicInteger;
 
@@ -2243,9 +2225,9 @@
 
     move-result v5
 
-    invoke-direct {v3, v1, v5}, Lcom/google/android/gms/common/internal/zzd;-><init>(Lcom/google/android/gms/common/internal/BaseGmsClient;I)V
+    invoke-direct {v4, v1, v5}, Lcom/google/android/gms/common/internal/zzd;-><init>(Lcom/google/android/gms/common/internal/BaseGmsClient;I)V
 
-    invoke-interface {v0, v3, v4}, Lcom/google/android/gms/common/internal/IGmsServiceBroker;->getService(Lcom/google/android/gms/common/internal/IGmsCallbacks;Lcom/google/android/gms/common/internal/GetServiceRequest;)V
+    invoke-interface {v0, v4, v3}, Lcom/google/android/gms/common/internal/IGmsServiceBroker;->getService(Lcom/google/android/gms/common/internal/IGmsCallbacks;Lcom/google/android/gms/common/internal/GetServiceRequest;)V
 
     goto :goto_1
 
@@ -2274,8 +2256,8 @@
     :try_start_2
     throw v0
     :try_end_2
-    .catch Landroid/os/DeadObjectException; {:try_start_2 .. :try_end_2} :catch_2
-    .catch Ljava/lang/SecurityException; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Landroid/os/DeadObjectException; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Ljava/lang/SecurityException; {:try_start_2 .. :try_end_2} :catch_2
     .catch Landroid/os/RemoteException; {:try_start_2 .. :try_end_2} :catch_0
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
 
@@ -2288,11 +2270,6 @@
     move-exception v0
 
     goto :goto_4
-
-    :catch_2
-    move-exception v0
-
-    goto :goto_5
 
     :goto_3
     const-string v2, "GmsClient"
@@ -2315,10 +2292,12 @@
 
     return-void
 
-    :goto_4
+    :catch_2
+    move-exception v0
+
     throw v0
 
-    :goto_5
+    :goto_4
     const-string v2, "GmsClient"
 
     const-string v3, "IGmsServiceBroker.getService failed"
@@ -2349,9 +2328,7 @@
         }
     .end annotation
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     return-object p0
 .end method

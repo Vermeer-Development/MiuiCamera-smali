@@ -31,7 +31,7 @@
         "<init>",
         "(Landroid/app/Activity;Ljava/util/concurrent/Executor;Landroidx/core/util/Consumer;)V",
         "splitInfoList",
-        "Lkf/A;",
+        "Lnf/x;",
         "accept",
         "(Ljava/util/List;)V",
         "Landroid/app/Activity;",
@@ -215,11 +215,11 @@
 
     iget-object p1, p0, Landroidx/window/embedding/ExtensionEmbeddingBackend$SplitListenerWrapper;->executor:Ljava/util/concurrent/Executor;
 
-    new-instance v1, LG2/d;
+    new-instance v1, LCb/a;
 
     const/4 v2, 0x3
 
-    invoke-direct {v1, v2, p0, v0}, LG2/d;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, v0}, LCb/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {p1, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 

@@ -88,7 +88,7 @@
 
     iput-boolean p2, p0, Lcom/google/android/exoplayer2/extractor/ts/H263Reader$SampleReader;->lookingForVopCodingType:Z
 
-    goto :goto_1
+    return-void
 
     :cond_1
     sub-int/2addr p3, p2
@@ -98,7 +98,6 @@
     iput p3, p0, Lcom/google/android/exoplayer2/extractor/ts/H263Reader$SampleReader;->vopBytesRead:I
 
     :cond_2
-    :goto_1
     return-void
 .end method
 

@@ -90,9 +90,9 @@
 
     invoke-virtual {p2, p0, p1}, Landroidx/appcompat/widget/ScrollingTabContainerView;->createTabView(Landroidx/appcompat/app/ActionBar$Tab;Z)Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;
 
-    move-result-object p2
+    move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     move-object p3, p2
@@ -107,6 +107,5 @@
 
     invoke-virtual {p3, p0}, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->bindTab(Landroidx/appcompat/app/ActionBar$Tab;)V
 
-    :goto_0
     return-object p2
 .end method

@@ -216,14 +216,13 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setOnHoverListener(Landroid/view/View$OnHoverListener;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     new-instance v0, Landroidx/appcompat/widget/TooltipCompatHandler;
 
     invoke-direct {v0, p0, p1}, Landroidx/appcompat/widget/TooltipCompatHandler;-><init>(Landroid/view/View;Ljava/lang/CharSequence;)V
 
-    :goto_0
     return-void
 .end method
 

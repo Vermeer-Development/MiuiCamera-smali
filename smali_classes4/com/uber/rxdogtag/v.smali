@@ -26,13 +26,13 @@
 .method public final apply(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
-    check-cast p1, Lio/reactivex/Maybe;
+    check-cast p1, Lio/reactivex/Flowable;
 
-    check-cast p2, Lio/reactivex/MaybeObserver;
+    check-cast p2, LKj/c;
 
     iget-object p0, p0, Lcom/uber/rxdogtag/v;->a:Lcom/uber/rxdogtag/RxDogTag$Configuration;
 
-    invoke-static {p0, p1, p2}, Lcom/uber/rxdogtag/RxDogTag;->g(Lcom/uber/rxdogtag/RxDogTag$Configuration;Lio/reactivex/Maybe;Lio/reactivex/MaybeObserver;)Lio/reactivex/MaybeObserver;
+    invoke-static {p0, p1, p2}, Lcom/uber/rxdogtag/RxDogTag;->e(Lcom/uber/rxdogtag/RxDogTag$Configuration;Lio/reactivex/Flowable;LKj/c;)LKj/c;
 
     move-result-object p0
 

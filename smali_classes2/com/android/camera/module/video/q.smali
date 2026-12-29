@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LQ1/d$d;
+.implements LS1/d$d;
 
 
 # instance fields

@@ -30,44 +30,17 @@
 
     packed-switch p0, :pswitch_data_0
 
-    check-cast p1, Ljava/lang/Integer;
+    check-cast p1, Ljava/io/File;
 
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    check-cast p2, Ljava/io/File;
 
-    move-result p0
-
-    check-cast p2, Ljava/lang/Integer;
-
-    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
-
-    move-result p1
-
-    invoke-static {p0, p1}, Ljava/lang/Integer;->compare(II)I
+    invoke-static {p1, p2}, Lcom/xiaomi/milive/data/LiveWorkspaceItem;->b(Ljava/io/File;Ljava/io/File;)I
 
     move-result p0
 
     return p0
 
     :pswitch_0
-    check-cast p1, Landroid/util/Size;
-
-    check-cast p2, Landroid/util/Size;
-
-    invoke-virtual {p2}, Landroid/util/Size;->getWidth()I
-
-    move-result p0
-
-    invoke-virtual {p1}, Landroid/util/Size;->getWidth()I
-
-    move-result p1
-
-    invoke-static {p0, p1}, Ljava/lang/Integer;->compare(II)I
-
-    move-result p0
-
-    return p0
-
-    :pswitch_1
     check-cast p1, Ljava/lang/Double;
 
     check-cast p2, Ljava/lang/Double;
@@ -78,9 +51,10 @@
 
     return p0
 
+    nop
+
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

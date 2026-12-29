@@ -28,7 +28,7 @@
         "",
         "Landroidx/window/embedding/SplitInfo;",
         "splitInfo",
-        "Lkf/A;",
+        "Lnf/x;",
         "onSplitInfoChanged",
         "(Ljava/util/List;)V",
         "lastInfo",

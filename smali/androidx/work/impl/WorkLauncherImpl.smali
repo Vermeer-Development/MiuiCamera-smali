@@ -24,7 +24,7 @@
         "workSpecId",
         "Landroidx/work/WorkerParameters$RuntimeExtras;",
         "runtimeExtras",
-        "Lkf/A;",
+        "Lnf/x;",
         "startWork",
         "(Landroidx/work/impl/StartStopToken;Landroidx/work/WorkerParameters$RuntimeExtras;)V",
         "",
@@ -113,7 +113,7 @@
 .end method
 
 .method public startWork(Landroidx/work/impl/StartStopToken;Landroidx/work/WorkerParameters$RuntimeExtras;)V
-    .locals 3
+    .locals 2
 
     const-string/jumbo v0, "workSpecId"
 
@@ -121,11 +121,9 @@
 
     iget-object v0, p0, Landroidx/work/impl/WorkLauncherImpl;->workTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
 
-    new-instance v1, LJj/h;
+    new-instance v1, Landroidx/work/impl/f;
 
-    const/4 v2, 0x1
-
-    invoke-direct {v1, v2, p0, p1, p2}, LJj/h;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, p0, p1, p2}, Landroidx/work/impl/f;-><init>(Landroidx/work/impl/WorkLauncherImpl;Landroidx/work/impl/StartStopToken;Landroidx/work/WorkerParameters$RuntimeExtras;)V
 
     invoke-interface {v0, v1}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->executeOnTaskThread(Ljava/lang/Runnable;)V
 

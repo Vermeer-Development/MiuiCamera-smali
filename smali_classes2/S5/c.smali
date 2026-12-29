@@ -1,37 +1,33 @@
 .class public final LS5/c;
-.super LS5/e;
+.super LIg/k;
 .source "SourceFile"
 
 
-# virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
+# instance fields
+.field public a:I
 
-    new-instance v0, Ljava/lang/StringBuilder;
+.field public b:I
 
-    const-string v1, "WmLayerColorEffect(color=0, name=\'"
+.field public c:I
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+.field public d:I
 
-    iget-object v1, p0, LS5/e;->a:Ljava/lang/String;
+.field public e:I
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+.field public f:I
 
-    const-string v1, "\', rect="
+.field public g:I
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+.field public h:I
 
-    iget-object p0, p0, LS5/e;->b:Landroid/graphics/Rect;
+.field public i:I
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+.field public j:I
 
-    const-string p0, ")"
+.field public k:I
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+.field public l:I
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+.field public m:Ljava/nio/FloatBuffer;
 
-    move-result-object p0
-
-    return-object p0
-.end method
+.field public n:Ljava/nio/FloatBuffer;

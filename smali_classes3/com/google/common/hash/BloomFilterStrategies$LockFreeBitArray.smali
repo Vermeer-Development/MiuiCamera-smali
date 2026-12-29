@@ -227,12 +227,20 @@
     return-object v0
 .end method
 
+.method public dataLength()I
+    .locals 0
+
+    iget-object p0, p0, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->data:Ljava/util/concurrent/atomic/AtomicLongArray;
+
+    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicLongArray;->length()I
+
+    move-result p0
+
+    return p0
+.end method
+
 .method public equals(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;
 
@@ -295,12 +303,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -321,7 +328,7 @@
 .end method
 
 .method public putAll(Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;)V
-    .locals 13
+    .locals 5
 
     iget-object v0, p0, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->data:Ljava/util/concurrent/atomic/AtomicLongArray;
 
@@ -370,7 +377,7 @@
 
     move-result v0
 
-    if-ge v2, v0, :cond_3
+    if-ge v2, v0, :cond_1
 
     iget-object v0, p1, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->data:Ljava/util/concurrent/atomic/AtomicLongArray;
 
@@ -378,59 +385,67 @@
 
     move-result-wide v0
 
-    :cond_1
-    iget-object v3, p0, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->data:Ljava/util/concurrent/atomic/AtomicLongArray;
+    invoke-virtual {p0, v2, v0, v1}, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->putData(IJ)V
 
-    invoke-virtual {v3, v2}, Ljava/util/concurrent/atomic/AtomicLongArray;->get(I)J
-
-    move-result-wide v3
-
-    or-long v11, v3, v0
-
-    cmp-long v5, v3, v11
-
-    if-nez v5, :cond_2
-
-    goto :goto_2
-
-    :cond_2
-    iget-object v5, p0, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->data:Ljava/util/concurrent/atomic/AtomicLongArray;
-
-    move v6, v2
-
-    move-wide v7, v3
-
-    move-wide v9, v11
-
-    invoke-virtual/range {v5 .. v10}, Ljava/util/concurrent/atomic/AtomicLongArray;->compareAndSet(IJJ)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_1
-
-    invoke-static {v11, v12}, Ljava/lang/Long;->bitCount(J)I
-
-    move-result v0
-
-    invoke-static {v3, v4}, Ljava/lang/Long;->bitCount(J)I
-
-    move-result v1
-
-    sub-int/2addr v0, v1
-
-    iget-object v1, p0, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->bitCount:Lcom/google/common/hash/LongAddable;
-
-    int-to-long v3, v0
-
-    invoke-interface {v1, v3, v4}, Lcom/google/common/hash/LongAddable;->add(J)V
-
-    :goto_2
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_1
 
-    :cond_3
+    :cond_1
     return-void
+.end method
+
+.method public putData(IJ)V
+    .locals 7
+
+    :goto_0
+    iget-object v0, p0, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->data:Ljava/util/concurrent/atomic/AtomicLongArray;
+
+    invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicLongArray;->get(I)J
+
+    move-result-wide v3
+
+    or-long v5, v3, p2
+
+    cmp-long v0, v3, v5
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v1, p0, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->data:Ljava/util/concurrent/atomic/AtomicLongArray;
+
+    move v2, p1
+
+    invoke-virtual/range {v1 .. v6}, Ljava/util/concurrent/atomic/AtomicLongArray;->compareAndSet(IJJ)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    invoke-static {v5, v6}, Ljava/lang/Long;->bitCount(J)I
+
+    move-result p1
+
+    invoke-static {v3, v4}, Ljava/lang/Long;->bitCount(J)I
+
+    move-result p2
+
+    sub-int/2addr p1, p2
+
+    iget-object p0, p0, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->bitCount:Lcom/google/common/hash/LongAddable;
+
+    int-to-long p1, p1
+
+    invoke-interface {p0, p1, p2}, Lcom/google/common/hash/LongAddable;->add(J)V
+
+    return-void
+
+    :cond_1
+    move p1, v2
+
+    goto :goto_0
 .end method
 
 .method public set(J)Z
@@ -451,7 +466,7 @@
 
     ushr-long v2, p1, v0
 
-    long-to-int v0, v2
+    long-to-int v5, v2
 
     const-wide/16 v2, 0x1
 
@@ -460,30 +475,28 @@
     shl-long p1, v2, p1
 
     :cond_1
-    iget-object v2, p0, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->data:Ljava/util/concurrent/atomic/AtomicLongArray;
+    iget-object v0, p0, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->data:Ljava/util/concurrent/atomic/AtomicLongArray;
 
-    invoke-virtual {v2, v0}, Ljava/util/concurrent/atomic/AtomicLongArray;->get(I)J
+    invoke-virtual {v0, v5}, Ljava/util/concurrent/atomic/AtomicLongArray;->get(I)J
 
     move-result-wide v6
 
     or-long v8, v6, p1
 
-    cmp-long v2, v6, v8
+    cmp-long v0, v6, v8
 
-    if-nez v2, :cond_2
+    if-nez v0, :cond_2
 
     return v1
 
     :cond_2
     iget-object v4, p0, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->data:Ljava/util/concurrent/atomic/AtomicLongArray;
 
-    move v5, v0
-
     invoke-virtual/range {v4 .. v9}, Ljava/util/concurrent/atomic/AtomicLongArray;->compareAndSet(IJJ)Z
 
-    move-result v2
+    move-result v0
 
-    if-eqz v2, :cond_1
+    if-eqz v0, :cond_1
 
     iget-object p0, p0, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;->bitCount:Lcom/google/common/hash/LongAddable;
 

@@ -343,207 +343,205 @@
 
     const-wide/high16 v13, 0x4014000000000000L    # 5.0
 
-    float-to-double v1, v0
+    move v2, v3
 
-    mul-double/2addr v1, v13
+    move/from16 v17, v4
 
-    invoke-static {v1, v2}, Ljava/lang/Math;->cbrt(D)D
+    float-to-double v3, v0
 
-    move-result-wide v0
+    mul-double/2addr v3, v13
 
-    double-to-float v0, v0
+    invoke-static {v3, v4}, Ljava/lang/Math;->cbrt(D)D
+
+    move-result-wide v3
+
+    double-to-float v0, v3
 
     mul-float/2addr v11, v0
 
-    add-float v0, v11, v12
+    add-float/2addr v11, v12
 
     invoke-static/range {p2 .. p2}, Landroidx/core/content/res/CamUtils;->yFromLStar(F)F
 
-    move-result v1
+    move-result v0
 
-    aget v2, p0, v7
+    aget v3, p0, v7
 
-    div-float v12, v1, v2
+    div-float v12, v0, v3
 
-    float-to-double v1, v12
+    float-to-double v3, v12
 
-    invoke-static {v1, v2}, Ljava/lang/Math;->sqrt(D)D
+    invoke-static {v3, v4}, Ljava/lang/Math;->sqrt(D)D
 
     move-result-wide v13
 
-    double-to-float v11, v13
+    double-to-float v0, v13
 
     const v13, 0x3fbd70a4    # 1.48f
 
-    add-float v21, v11, v13
+    add-float v21, v0, v13
 
     const-wide v13, 0x3fc999999999999aL    # 0.2
 
-    invoke-static {v1, v2, v13, v14}, Ljava/lang/Math;->pow(DD)D
+    invoke-static {v3, v4, v13, v14}, Ljava/lang/Math;->pow(DD)D
+
+    move-result-wide v3
+
+    double-to-float v0, v3
+
+    const v3, 0x3f39999a    # 0.725f
+
+    div-float v14, v3, v0
+
+    aget v0, v8, v2
+
+    mul-float/2addr v0, v11
+
+    mul-float/2addr v0, v5
+
+    float-to-double v3, v0
+
+    const-wide/high16 v18, 0x4059000000000000L    # 100.0
+
+    div-double v3, v3, v18
+
+    move v5, v6
+
+    move v0, v7
+
+    const-wide v6, 0x3fdae147ae147ae1L    # 0.42
+
+    invoke-static {v3, v4, v6, v7}, Ljava/lang/Math;->pow(DD)D
+
+    move-result-wide v3
+
+    double-to-float v3, v3
+
+    aget v4, v8, v0
+
+    mul-float/2addr v4, v11
+
+    mul-float/2addr v4, v9
+
+    move/from16 p3, v2
+
+    move v9, v3
+
+    float-to-double v2, v4
+
+    div-double v2, v2, v18
+
+    invoke-static {v2, v3, v6, v7}, Ljava/lang/Math;->pow(DD)D
+
+    move-result-wide v2
+
+    double-to-float v2, v2
+
+    aget v3, v8, v5
+
+    mul-float/2addr v3, v11
+
+    mul-float/2addr v3, v10
+
+    float-to-double v3, v3
+
+    div-double v3, v3, v18
+
+    invoke-static {v3, v4, v6, v7}, Ljava/lang/Math;->pow(DD)D
+
+    move-result-wide v3
+
+    double-to-float v3, v3
+
+    new-array v4, v1, [F
+
+    aput v9, v4, p3
+
+    aput v2, v4, v0
+
+    aput v3, v4, v5
+
+    aget v2, v4, p3
+
+    const/high16 v3, 0x43c80000    # 400.0f
+
+    mul-float v6, v2, v3
+
+    const v7, 0x41d90a3d    # 27.13f
+
+    add-float/2addr v2, v7
+
+    div-float/2addr v6, v2
+
+    aget v2, v4, v0
+
+    mul-float v9, v2, v3
+
+    add-float/2addr v2, v7
+
+    div-float/2addr v9, v2
+
+    aget v2, v4, v5
+
+    mul-float/2addr v3, v2
+
+    add-float/2addr v2, v7
+
+    div-float/2addr v3, v2
+
+    new-array v1, v1, [F
+
+    aput v6, v1, p3
+
+    aput v9, v1, v0
+
+    aput v3, v1, v5
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    aget v3, v1, p3
+
+    mul-float/2addr v3, v2
+
+    aget v0, v1, v0
+
+    add-float/2addr v3, v0
+
+    const v0, 0x3d4ccccd    # 0.05f
+
+    aget v1, v1, v5
+
+    mul-float/2addr v1, v0
+
+    add-float/2addr v1, v3
+
+    mul-float v13, v1, v14
+
+    new-instance v0, Landroidx/core/content/res/ViewingConditions;
+
+    float-to-double v1, v11
+
+    const-wide/high16 v3, 0x3fd0000000000000L    # 0.25
+
+    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->pow(DD)D
 
     move-result-wide v1
 
     double-to-float v1, v1
 
-    const v2, 0x3f39999a    # 0.725f
+    move v15, v14
 
-    div-float v1, v2, v1
-
-    aget v2, v8, v3
-
-    mul-float/2addr v2, v0
-
-    mul-float/2addr v2, v5
-
-    float-to-double v13, v2
-
-    const-wide/high16 v17, 0x4059000000000000L    # 100.0
-
-    div-double v13, v13, v17
-
-    move/from16 p3, v4
-
-    const-wide v3, 0x3fdae147ae147ae1L    # 0.42
-
-    invoke-static {v13, v14, v3, v4}, Ljava/lang/Math;->pow(DD)D
-
-    move-result-wide v13
-
-    double-to-float v5, v13
-
-    aget v11, v8, v7
-
-    mul-float/2addr v11, v0
-
-    mul-float/2addr v11, v9
-
-    float-to-double v13, v11
-
-    div-double v13, v13, v17
-
-    invoke-static {v13, v14, v3, v4}, Ljava/lang/Math;->pow(DD)D
-
-    move-result-wide v13
-
-    double-to-float v9, v13
-
-    aget v11, v8, v6
-
-    mul-float/2addr v11, v0
-
-    mul-float/2addr v11, v10
-
-    float-to-double v10, v11
-
-    div-double v10, v10, v17
-
-    invoke-static {v10, v11, v3, v4}, Ljava/lang/Math;->pow(DD)D
-
-    move-result-wide v3
-
-    double-to-float v3, v3
-
-    const/4 v4, 0x3
-
-    new-array v10, v4, [F
-
-    const/4 v2, 0x0
-
-    aput v5, v10, v2
-
-    aput v9, v10, v7
-
-    aput v3, v10, v6
-
-    aget v3, v10, v2
-
-    const/high16 v4, 0x43c80000    # 400.0f
-
-    mul-float v5, v3, v4
-
-    const v9, 0x41d90a3d    # 27.13f
-
-    add-float/2addr v3, v9
-
-    div-float/2addr v5, v3
-
-    aget v3, v10, v7
-
-    mul-float v11, v3, v4
-
-    add-float/2addr v3, v9
-
-    div-float/2addr v11, v3
-
-    aget v3, v10, v6
-
-    mul-float/2addr v4, v3
-
-    add-float/2addr v3, v9
-
-    div-float/2addr v4, v3
-
-    const/4 v3, 0x3
-
-    new-array v3, v3, [F
-
-    const/4 v2, 0x0
-
-    aput v5, v3, v2
-
-    aput v11, v3, v7
-
-    aput v4, v3, v6
-
-    const/high16 v4, 0x40000000    # 2.0f
-
-    aget v2, v3, v2
-
-    mul-float/2addr v2, v4
-
-    aget v4, v3, v7
-
-    add-float/2addr v2, v4
-
-    const v4, 0x3d4ccccd    # 0.05f
-
-    aget v3, v3, v6
-
-    mul-float/2addr v3, v4
-
-    add-float/2addr v3, v2
-
-    mul-float v13, v3, v1
-
-    new-instance v2, Landroidx/core/content/res/ViewingConditions;
-
-    float-to-double v3, v0
-
-    const-wide/high16 v5, 0x3fd0000000000000L    # 0.25
-
-    invoke-static {v3, v4, v5, v6}, Ljava/lang/Math;->pow(DD)D
-
-    move-result-wide v3
-
-    double-to-float v3, v3
-
-    move-object v11, v2
-
-    move v14, v1
-
-    move v15, v1
-
-    move/from16 v17, p3
+    move/from16 v20, v1
 
     move-object/from16 v18, v8
 
-    move/from16 v19, v0
+    move/from16 v19, v11
 
-    move/from16 v20, v3
+    move-object v11, v0
 
     invoke-direct/range {v11 .. v21}, Landroidx/core/content/res/ViewingConditions;-><init>(FFFFFF[FFFF)V
 
-    return-object v2
+    return-object v11
 .end method
 
 

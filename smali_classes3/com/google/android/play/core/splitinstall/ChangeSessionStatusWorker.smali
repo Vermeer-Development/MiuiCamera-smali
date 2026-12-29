@@ -67,7 +67,7 @@
 
     invoke-virtual {v2, p0}, Lcom/google/android/play/core/listener/StateUpdateListenerRegister;->notifyListeners(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/play/core/splitinstall/ChangeSessionStatusWorker;->changer:Lcom/google/android/play/core/splitinstall/SplitSessionStatusChanger;
@@ -84,6 +84,5 @@
 
     invoke-virtual {v1, p0}, Lcom/google/android/play/core/listener/StateUpdateListenerRegister;->notifyListeners(Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method

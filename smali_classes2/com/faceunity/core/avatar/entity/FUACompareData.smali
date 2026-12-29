@@ -64,7 +64,7 @@
         "sceneUnbindAnimationMap",
         "getSceneUnbindAnimationMap",
         "Lkotlin/Function0;",
-        "Lkf/A;",
+        "Lnf/x;",
         "sceneParamsMap",
         "getSceneParamsMap",
         "scenePriorityParamsMap",
@@ -186,8 +186,8 @@
             "Ljava/lang/Long;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;>;"
         }
     .end annotation
@@ -200,8 +200,8 @@
             "Ljava/lang/Long;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;>;"
         }
     .end annotation
@@ -356,8 +356,8 @@
             "Ljava/lang/Long;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;>;"
         }
     .end annotation
@@ -370,8 +370,8 @@
             "Ljava/lang/Long;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;>;"
         }
     .end annotation
@@ -765,8 +765,8 @@
             "Ljava/lang/Long;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;>;"
         }
     .end annotation
@@ -785,8 +785,8 @@
             "Ljava/lang/Long;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;>;"
         }
     .end annotation
@@ -1025,8 +1025,8 @@
             "Ljava/lang/Long;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;>;"
         }
     .end annotation
@@ -1045,8 +1045,8 @@
             "Ljava/lang/Long;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;>;"
         }
     .end annotation

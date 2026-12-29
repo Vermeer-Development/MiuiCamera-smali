@@ -58,7 +58,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop$onCreate$1;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->X9()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/imageCrop/WmFragmentIconCrop;->Ga()V
 
     return-void
 .end method

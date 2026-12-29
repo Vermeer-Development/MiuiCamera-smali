@@ -123,9 +123,9 @@
 
 # virtual methods
 .method public crop(IIII)Lcom/google/zxing/LuminanceSource;
-    .locals 10
+    .locals 9
 
-    new-instance v9, Lcom/google/zxing/PlanarYUVLuminanceSource;
+    new-instance v0, Lcom/google/zxing/PlanarYUVLuminanceSource;
 
     iget-object v1, p0, Lcom/google/zxing/PlanarYUVLuminanceSource;->yuvData:[B
 
@@ -133,9 +133,9 @@
 
     iget v3, p0, Lcom/google/zxing/PlanarYUVLuminanceSource;->dataHeight:I
 
-    iget v0, p0, Lcom/google/zxing/PlanarYUVLuminanceSource;->left:I
+    iget v4, p0, Lcom/google/zxing/PlanarYUVLuminanceSource;->left:I
 
-    add-int v4, v0, p1
+    add-int/2addr v4, p1
 
     iget p0, p0, Lcom/google/zxing/PlanarYUVLuminanceSource;->top:I
 
@@ -143,15 +143,13 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     move v6, p3
 
     move v7, p4
 
     invoke-direct/range {v0 .. v8}, Lcom/google/zxing/PlanarYUVLuminanceSource;-><init>([BIIIIIIZ)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public getMatrix()[B
@@ -272,7 +270,7 @@
 
     const-string p2, "Requested row is outside the image: "
 
-    invoke-static {p1, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

@@ -39,9 +39,6 @@
             "*>;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private transient nullsLast:Lcom/google/common/collect/Ordering;
@@ -51,9 +48,6 @@
             "Ljava/lang/Comparable<",
             "*>;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 

@@ -20,7 +20,7 @@
     d2 = {
         "okhttp3/internal/connection/RealConnection$newWebSocketStreams$1",
         "Lokhttp3/internal/ws/RealWebSocket$Streams;",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "okhttp"

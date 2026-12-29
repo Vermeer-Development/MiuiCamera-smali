@@ -148,7 +148,9 @@
 
     invoke-interface {p0, p1, p2, p3}, Lcom/google/android/material/internal/ViewUtils$OnApplyWindowInsetsListener;->onApplyWindowInsets(Landroid/view/View;Landroidx/core/view/WindowInsetsCompat;Lcom/google/android/material/internal/ViewUtils$RelativePadding;)Landroidx/core/view/WindowInsetsCompat;
 
-    move-result-object p2
+    move-result-object p0
+
+    return-object p0
 
     :cond_5
     return-object p2

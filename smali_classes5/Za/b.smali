@@ -1,102 +1,90 @@
 .class public final LZa/b;
-.super Ljava/lang/Object;
+.super LZa/a;
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:Ljava/lang/Object;
+# virtual methods
+.method public final n()LYa/e;
+    .locals 0
 
-.field public volatile b:Z
+    const/4 p0, 0x0
 
-.field public final c:Ljava/util/concurrent/ExecutorService;
+    return-object p0
+.end method
 
-.field public d:Landroid/os/Looper;
+.method public final o(IZJ)LZa/l;
+    .locals 7
 
+    const-wide/16 v0, 0x0
 
-# direct methods
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 3
+    cmp-long v2, p3, v0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v3, 0x0
 
-    new-instance v0, Ljava/lang/Object;
+    const-string v4, "CircularAudioEncoderV2"
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    if-nez v2, :cond_0
 
-    iput-object v0, p0, LZa/b;->a:Ljava/lang/Object;
+    iget-wide v5, p0, LZa/c;->p:J
 
-    const/4 v0, 0x0
+    cmp-long v0, v5, v0
 
-    iput-boolean v0, p0, LZa/b;->b:Z
+    if-gtz v0, :cond_0
 
-    new-instance v0, LA/l3;
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtimeNanos()J
 
-    const/4 v1, 0x5
+    move-result-wide v0
 
-    const-string v2, "BackgroundWorker"
+    const-wide/16 v5, 0x3e8
 
-    invoke-direct {v0, v2, v1}, LA/l3;-><init>(Ljava/lang/String;I)V
+    div-long/2addr v0, v5
 
-    invoke-static {v0}, Ljava/util/concurrent/Executors;->newSingleThreadExecutor(Ljava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
+    iput-wide v0, p0, LZa/c;->p:J
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "mCurrentPresentationTimeUs = 0\uff0cuse SystemClock mCurrentPresentationTimeUs = "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-wide v1, p0, LZa/c;->p:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    iput-object v0, p0, LZa/b;->c:Ljava/util/concurrent/ExecutorService;
+    new-array v1, v3, [Ljava/lang/Object;
 
-    new-instance v1, LZa/b$a;
-
-    invoke-direct {v1, p0, p1}, LZa/b$a;-><init>(LZa/b;Ljava/lang/String;)V
-
-    invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()V
-    .locals 2
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    iget-object v0, p0, LZa/b;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :catch_0
-    :goto_0
-    :try_start_0
-    iget-boolean v1, p0, LZa/b;->b:Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    if-nez v1, :cond_0
-
-    :try_start_1
-    iget-object v1, p0, LZa/b;->a:Ljava/lang/Object;
-
-    invoke-virtual {v1}, Ljava/lang/Object;->wait()V
-    :try_end_1
-    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
+    invoke-static {v4, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_0
-    :try_start_2
-    monitor-exit v0
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    return-void
+    const-string v1, "Audio.snapshot filterId = "
 
-    :goto_1
-    monitor-exit v0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    throw p0
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", snapshotTimeUs: "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p3, p4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-array v1, v3, [Ljava/lang/Object;
+
+    invoke-static {v4, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-super {p0, p1, p2, p3, p4}, LZa/c;->o(IZJ)LZa/l;
+
+    move-result-object p0
+
+    return-object p0
 .end method

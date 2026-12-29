@@ -7,10 +7,10 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
+.annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
-.annotation build Lcom/google/common/annotations/GwtIncompatible;
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
 .end annotation
 
 .annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
@@ -38,22 +38,7 @@
     return-void
 .end method
 
-.method public static synthetic access$000(Ljava/lang/Exception;Z)Ljava/lang/Exception;
-    .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/Exception;
-        }
-    .end annotation
-
-    invoke-static {p0, p1}, Lcom/google/common/util/concurrent/SimpleTimeLimiter;->throwCause(Ljava/lang/Exception;Z)Ljava/lang/Exception;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static synthetic access$100(Lcom/google/common/util/concurrent/SimpleTimeLimiter;Ljava/util/concurrent/Callable;JLjava/util/concurrent/TimeUnit;Z)Ljava/lang/Object;
+.method public static synthetic access$000(Lcom/google/common/util/concurrent/SimpleTimeLimiter;Ljava/util/concurrent/Callable;JLjava/util/concurrent/TimeUnit;Z)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -68,8 +53,26 @@
     return-object p0
 .end method
 
+.method public static synthetic access$100(Ljava/lang/Exception;Z)Ljava/lang/Exception;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+
+    invoke-static {p0, p1}, Lcom/google/common/util/concurrent/SimpleTimeLimiter;->throwCause(Ljava/lang/Exception;Z)Ljava/lang/Exception;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method private callWithTimeout(Ljava/util/concurrent/Callable;JLjava/util/concurrent/TimeUnit;Z)Ljava/lang/Object;
     .locals 0
+    .annotation runtime Lcom/google/common/util/concurrent/ParametricNullness;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -448,6 +451,9 @@
 # virtual methods
 .method public callUninterruptiblyWithTimeout(Ljava/util/concurrent/Callable;JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
     .locals 1
+    .annotation runtime Lcom/google/common/util/concurrent/ParametricNullness;
+    .end annotation
+
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -519,6 +525,9 @@
 
 .method public callWithTimeout(Ljava/util/concurrent/Callable;JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
     .locals 1
+    .annotation runtime Lcom/google/common/util/concurrent/ParametricNullness;
+    .end annotation
+
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -640,9 +649,7 @@
     move-result-object v8
 
     .line 7
-    new-instance v0, Lcom/google/common/util/concurrent/SimpleTimeLimiter$1;
-
-    move-object v2, v0
+    new-instance v2, Lcom/google/common/util/concurrent/SimpleTimeLimiter$1;
 
     move-object v3, p0
 
@@ -655,7 +662,7 @@
     invoke-direct/range {v2 .. v8}, Lcom/google/common/util/concurrent/SimpleTimeLimiter$1;-><init>(Lcom/google/common/util/concurrent/SimpleTimeLimiter;Ljava/lang/Object;JLjava/util/concurrent/TimeUnit;Ljava/util/Set;)V
 
     .line 8
-    invoke-static {p2, v0}, Lcom/google/common/util/concurrent/SimpleTimeLimiter;->newProxy(Ljava/lang/Class;Ljava/lang/reflect/InvocationHandler;)Ljava/lang/Object;
+    invoke-static {p2, v2}, Lcom/google/common/util/concurrent/SimpleTimeLimiter;->newProxy(Ljava/lang/Class;Ljava/lang/reflect/InvocationHandler;)Ljava/lang/Object;
 
     move-result-object p0
 

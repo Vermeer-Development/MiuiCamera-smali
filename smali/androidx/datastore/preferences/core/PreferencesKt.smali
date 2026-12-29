@@ -13,12 +13,12 @@
         "Landroidx/datastore/preferences/core/Preferences;",
         "Lkotlin/Function2;",
         "Landroidx/datastore/preferences/core/MutablePreferences;",
-        "Lof/e;",
-        "Lkf/A;",
+        "Lrf/e;",
+        "Lnf/x;",
         "",
         "transform",
         "edit",
-        "(Landroidx/datastore/core/DataStore;Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/datastore/core/DataStore;LCf/p;Lrf/e;)Ljava/lang/Object;",
         "datastore-preferences-core"
     }
     k = 0x2
@@ -32,7 +32,7 @@
 
 
 # direct methods
-.method public static final edit(Landroidx/datastore/core/DataStore;Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public static final edit(Landroidx/datastore/core/DataStore;LCf/p;Lrf/e;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -40,17 +40,17 @@
             "Landroidx/datastore/core/DataStore<",
             "Landroidx/datastore/preferences/core/Preferences;",
             ">;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Landroidx/datastore/preferences/core/MutablePreferences;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/preferences/core/Preferences;",
             ">;)",
@@ -62,9 +62,9 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, v1}, Landroidx/datastore/preferences/core/PreferencesKt$edit$2;-><init>(Lzf/p;Lof/e;)V
+    invoke-direct {v0, p1, v1}, Landroidx/datastore/preferences/core/PreferencesKt$edit$2;-><init>(LCf/p;Lrf/e;)V
 
-    invoke-interface {p0, v0, p2}, Landroidx/datastore/core/DataStore;->updateData(Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, v0, p2}, Landroidx/datastore/core/DataStore;->updateData(LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

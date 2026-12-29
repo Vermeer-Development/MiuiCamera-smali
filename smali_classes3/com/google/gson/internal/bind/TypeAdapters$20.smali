@@ -88,15 +88,14 @@
 
     if-eqz p1, :cond_1
 
-    goto :goto_0
+    return-object v1
 
     :cond_1
-    new-instance v1, Ljava/net/URL;
+    new-instance p1, Ljava/net/URL;
 
-    invoke-direct {v1, p0}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p0}, Ljava/net/URL;-><init>(Ljava/lang/String;)V
 
-    :goto_0
-    return-object v1
+    return-object p1
 .end method
 
 .method public bridge synthetic write(Lcom/google/gson/stream/JsonWriter;Ljava/lang/Object;)V

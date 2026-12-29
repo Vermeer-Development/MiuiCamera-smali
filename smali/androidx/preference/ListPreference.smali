@@ -259,12 +259,11 @@
 
     aget-object p0, p0, v0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -310,7 +309,7 @@
 
     if-nez p0, :cond_1
 
-    return-object v1
+    goto :goto_0
 
     :cond_1
     if-nez v0, :cond_2
@@ -332,6 +331,7 @@
 
     if-eqz v0, :cond_3
 
+    :goto_0
     return-object v1
 
     :cond_3
@@ -539,7 +539,7 @@
 
     iput-object p1, p0, Landroidx/preference/ListPreference;->mSummary:Ljava/lang/String;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {p1}, Ljava/lang/CharSequence;->toString()Ljava/lang/String;
@@ -548,7 +548,6 @@
 
     iput-object p1, p0, Landroidx/preference/ListPreference;->mSummary:Ljava/lang/String;
 
-    :goto_0
     return-void
 .end method
 

@@ -1,167 +1,249 @@
 .class public final Lcom/xiaomi/microfilm/vlog/vv/t;
-.super Lc4/e;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Comparable;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lc4/e<",
-        "Lcom/xiaomi/microfilm/vlog/vv/VVItem;",
+        "Ljava/lang/Object;",
+        "Ljava/lang/Comparable<",
+        "Lcom/xiaomi/microfilm/vlog/vv/t;",
         ">;"
     }
 .end annotation
 
 
 # instance fields
-.field public d:Ljava/lang/String;
+.field public a:Ljava/lang/String;
+
+.field public b:Ljava/lang/String;
+
+.field public c:J
+
+.field public d:Ljava/util/ArrayList;
+
+.field public e:Ljava/util/ArrayList;
+
+.field public f:Ljava/lang/String;
+
+.field public g:Ljava/lang/String;
+
+.field public h:Ljava/lang/String;
+
+.field public i:Ljava/lang/String;
+
+.field public transient j:Z
 
 
 # direct methods
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lc4/e;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final d(Lorg/json/JSONObject;)Lorg/json/JSONArray;
-    .locals 0
-
-    const-string p0, "data"
-
-    invoke-virtual {p1, p0}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final e(Ljava/lang/String;)Ljava/lang/String;
+.method public final a(I)Ljava/lang/String;
     .locals 1
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/t;->d:Ljava/util/ArrayList;
 
-    move-result-object p0
+    if-eqz v0, :cond_0
 
-    const-string v0, ""
-
-    invoke-virtual {p0, p1, v0}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final f(Lorg/json/JSONObject;)V
-    .locals 1
-
-    const-string v0, "version"
-
-    invoke-virtual {p1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lc4/e;->a:Ljava/lang/String;
-
-    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/util/Locale;->getCountry()Ljava/lang/String;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/t;->d:Ljava/lang/String;
-
-    return-void
-.end method
-
-.method public final g(Lorg/json/JSONObject;I)Lcom/android/camera/resource/BaseResourceItem;
-    .locals 0
-
-    new-instance p0, Lcom/xiaomi/microfilm/vlog/vv/VVItem;
-
-    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/vv/VVItem;-><init>()V
-
-    invoke-virtual {p0, p1, p2}, Lcom/xiaomi/microfilm/vlog/vv/VVItem;->parseSummaryData(Lorg/json/JSONObject;I)V
-
-    iget-boolean p1, p0, Lcom/xiaomi/microfilm/vlog/vv/VVItem;->o:Z
-
-    if-nez p1, :cond_0
-
-    const/4 p0, 0x0
-
-    :cond_0
-    return-object p0
-.end method
-
-.method public final h(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    iput-boolean v0, p0, Lc4/e;->c:Z
-
-    invoke-static {}, LZ/a;->h()Ld0/j;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Lea/a;->f()Lea/a;
-
-    invoke-virtual {p0, p1, p2}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
-
-    invoke-virtual {p0}, Lea/a;->b()V
-
-    return-void
-.end method
-
-.method public final i()Z
-    .locals 2
-
-    iget-object p0, p0, Lc4/e;->b:Ljava/util/ArrayList;
-
-    invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    move-result-object p0
-
-    :cond_0
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-le v0, p1, :cond_0
 
-    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    if-ltz p1, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/t;->d:Ljava/util/ArrayList;
+
+    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/String;
+
+    return-object p0
+
+    :cond_0
+    const-string p0, ""
+
+    return-object p0
+.end method
+
+.method public final b()V
+    .locals 2
+
+    new-instance v0, Ljava/io/File;
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/t;->f:Ljava/lang/String;
+
+    invoke-direct {v0, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ljava/io/File;->exists()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraSetupScheduler:Lio/reactivex/Scheduler;
+
+    new-instance v1, Lcom/xiaomi/microfilm/vlog/vv/t$a;
+
+    invoke-direct {v1, p0}, Lcom/xiaomi/microfilm/vlog/vv/t$a;-><init>(Lcom/xiaomi/microfilm/vlog/vv/t;)V
+
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+
+    :cond_0
+    return-void
+.end method
+
+.method public final bridge synthetic compareTo(Ljava/lang/Object;)I
+    .locals 0
+
+    check-cast p1, Lcom/xiaomi/microfilm/vlog/vv/t;
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final d()V
+    .locals 7
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/t;->d:Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    check-cast v0, Lcom/xiaomi/microfilm/vlog/vv/VVItem;
-
-    invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlog/vv/VVItem;->isCloudItem()Z
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v1
 
-    if-eqz v1, :cond_0
+    if-eqz v1, :cond_2
 
-    invoke-virtual {v0}, Lcom/android/camera/resource/BaseResourceItem;->getCurrentState()I
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result v0
+    move-result-object v1
 
-    const/4 v1, 0x5
+    check-cast v1, Ljava/lang/String;
 
-    if-eq v0, v1, :cond_0
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlog/vv/t;->e:Ljava/util/ArrayList;
 
-    const/4 p0, 0x0
+    if-eqz v2, :cond_1
+
+    invoke-virtual {v2}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :cond_0
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_1
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Ljava/lang/String;
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
 
     goto :goto_0
 
     :cond_1
-    const/4 p0, 0x1
+    new-instance v2, Ljava/io/File;
 
-    :goto_0
-    return p0
+    invoke-direct {v2, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v2}, Lyf/j;->u(Ljava/io/File;)Z
+
+    goto :goto_0
+
+    :cond_2
+    new-instance v0, Ljava/io/File;
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/t;->f:Ljava/lang/String;
+
+    invoke-direct {v0, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ljava/io/File;->listFiles()[Ljava/io/File;
+
+    move-result-object v0
+
+    array-length v1, v0
+
+    const/4 v2, 0x0
+
+    :goto_1
+    if-ge v2, v1, :cond_4
+
+    aget-object v3, v0, v2
+
+    invoke-virtual {v3}, Ljava/io/File;->getName()Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v5, "d_"
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_3
+
+    const/4 v5, 0x2
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object v4
+
+    new-instance v5, Ljava/io/File;
+
+    iget-object v6, p0, Lcom/xiaomi/microfilm/vlog/vv/t;->f:Ljava/lang/String;
+
+    invoke-direct {v5, v6, v4}, Ljava/io/File;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v3, v5}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
+
+    :cond_3
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_1
+
+    :cond_4
+    new-instance v0, Ljava/io/File;
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/t;->h:Ljava/lang/String;
+
+    invoke-direct {v0, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ljava/io/File;->exists()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_5
+
+    invoke-virtual {v0}, Ljava/io/File;->delete()Z
+
+    :cond_5
+    return-void
 .end method

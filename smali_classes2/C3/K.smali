@@ -1,119 +1,68 @@
-.class public final LC3/K;
-.super LB3/q;
+.class public final synthetic LC3/K;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/lang/Runnable;
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "LB3/q<",
-        "Ljava/lang/Float;",
-        "Lcom/android/camera/module/BaseModule;",
-        ">;"
-    }
-.end annotation
+
+# instance fields
+.field public final synthetic a:I
 
 
 # direct methods
-.method public constructor <init>()V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
-    invoke-direct {p0}, LB3/i;-><init>()V
+    iput p1, p0, LC3/K;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 1
+.method public final run()V
+    .locals 2
 
-    const/4 v0, 0x0
+    iget p0, p0, LC3/K;->a:I
 
-    invoke-virtual {p0, v0}, LB3/q;->u(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Float;
-
-    if-eqz v0, :cond_0
-
-    iget-object p0, p0, LB3/i;->a:Lcom/android/camera/module/BaseModule;
-
-    invoke-virtual {p0, v0}, Lcom/android/camera/module/BaseModule;->setFocusDistance(Ljava/lang/Float;)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final b()V
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    return-void
-.end method
-
-.method public final c()Z
-    .locals 0
-
-    const/4 p0, 0x1
-
-    return p0
-.end method
-
-.method public final d()I
-    .locals 0
-
-    const/16 p0, 0x1e
-
-    return p0
-.end method
-
-.method public final f()Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    const-string p0, "FocusDistance"
-
-    return-object p0
-.end method
-
-.method public final g()Z
-    .locals 0
-
-    const/4 p0, 0x1
-
-    return p0
-.end method
-
-.method public final h()Z
-    .locals 0
+    packed-switch p0, :pswitch_data_0
 
     const/4 p0, 0x0
 
-    return p0
-.end method
+    new-array p0, p0, [Ljava/lang/Object;
 
-.method public final t()Landroid/hardware/camera2/CaptureResult$Key;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
+    sget-object v0, Lcom/android/camera/litegallery/GalleryContainerManager;->s:Ljava/lang/String;
 
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Landroid/hardware/camera2/CaptureResult$Key<",
-            "Ljava/lang/Float;",
-            ">;"
-        }
-    .end annotation
+    const-string v1, "showDeleteDialog onClick negative"
 
-    sget-object p0, Landroid/hardware/camera2/CaptureResult;->LENS_FOCUS_DISTANCE:Landroid/hardware/camera2/CaptureResult$Key;
+    invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    return-object p0
+    return-void
+
+    :pswitch_0
+    const-string p0, "ConfigChangeImpl"
+
+    const-string v0, "onClick trackManuallyResetDialogCancel"
+
+    invoke-static {p0, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    const/16 v0, 0xa7
+
+    const-string v1, "reset_params_click"
+
+    invoke-static {v0, p0, v1}, LI4/a;->e(ILjava/lang/Object;Ljava/lang/String;)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,9 +1,9 @@
 .class final Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
@@ -18,12 +18,12 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/p<",
-        "LSg/E;",
-        "Lof/e<",
+        "Ltf/i;",
+        "LCf/p<",
+        "LVg/E;",
+        "Lrf/e<",
         "-",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;",
         "Ljava/lang/Object;",
         ">;"
@@ -35,10 +35,10 @@
         "\u0000\u000c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\u008a@\u00a2\u0006\u0004\u0008\u0002\u0010\u0003"
     }
     d2 = {
-        "LSg/E;",
-        "Lkf/A;",
+        "LVg/E;",
+        "Lnf/x;",
         "<anonymous>",
-        "(LSg/E;)V"
+        "(LVg/E;)V"
     }
     k = 0x3
     mv = {
@@ -48,7 +48,7 @@
     }
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.lifecycle.LifecycleCoroutineScopeImpl$register$1"
     f = "Lifecycle.kt"
     l = {}
@@ -65,13 +65,13 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/LifecycleCoroutineScopeImpl;Lof/e;)V
+.method public constructor <init>(Landroidx/lifecycle/LifecycleCoroutineScopeImpl;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/lifecycle/LifecycleCoroutineScopeImpl;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;",
             ">;)V"
@@ -82,23 +82,23 @@
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p2}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, p1, p2}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lof/e;)Lof/e;
+.method public final create(Ljava/lang/Object;Lrf/e;)Lrf/e;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lof/e<",
+            "Lrf/e<",
             "*>;)",
-            "Lof/e<",
-            "Lkf/A;",
+            "Lrf/e<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -107,35 +107,35 @@
 
     iget-object p0, p0, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;->this$0:Landroidx/lifecycle/LifecycleCoroutineScopeImpl;
 
-    invoke-direct {v0, p0, p2}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;-><init>(Landroidx/lifecycle/LifecycleCoroutineScopeImpl;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;-><init>(Landroidx/lifecycle/LifecycleCoroutineScopeImpl;Lrf/e;)V
 
     iput-object p1, v0, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;->L$0:Ljava/lang/Object;
 
     return-object v0
 .end method
 
-.method public final invoke(LSg/E;Lof/e;)Ljava/lang/Object;
+.method public final invoke(LVg/E;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LSg/E;",
-            "Lof/e<",
+            "LVg/E;",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;->create(Ljava/lang/Object;Lof/e;)Lof/e;
+    invoke-virtual {p0, p1, p2}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;->create(Ljava/lang/Object;Lrf/e;)Lrf/e;
 
     move-result-object p0
 
     check-cast p0, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -148,11 +148,11 @@
     .locals 0
 
     .line 2
-    check-cast p1, LSg/E;
+    check-cast p1, LVg/E;
 
-    check-cast p2, Lof/e;
+    check-cast p2, Lrf/e;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;->invoke(LSg/E;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;->invoke(LVg/E;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -162,17 +162,17 @@
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 2
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v0, p0, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;->label:I
 
     if-nez v0, :cond_1
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object p1, p0, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;->L$0:Ljava/lang/Object;
 
-    check-cast p1, LSg/E;
+    check-cast p1, LVg/E;
 
     iget-object v0, p0, Landroidx/lifecycle/LifecycleCoroutineScopeImpl$register$1;->this$0:Landroidx/lifecycle/LifecycleCoroutineScopeImpl;
 
@@ -205,14 +205,14 @@
     goto :goto_0
 
     :cond_0
-    invoke-interface {p1}, LSg/E;->getCoroutineContext()Lof/h;
+    invoke-interface {p1}, LVg/E;->getCoroutineContext()Lrf/g;
 
     move-result-object p0
 
-    invoke-static {p0}, LSg/l;->b(Lof/h;)V
+    invoke-static {p0}, Lca/A;->e(Lrf/g;)V
 
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 

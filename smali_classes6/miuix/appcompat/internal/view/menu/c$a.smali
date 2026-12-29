@@ -233,11 +233,11 @@
 
     move-result-object v2
 
-    sget v3, LCh/a$c;->isLightTheme:I
+    sget v3, LGh/a$c;->isLightTheme:I
 
     const/4 v4, 0x1
 
-    invoke-static {v2, v3, v4}, Lni/d;->d(Landroid/content/Context;IZ)Z
+    invoke-static {v2, v3, v4}, Lri/d;->d(Landroid/content/Context;IZ)Z
 
     move-result v2
 

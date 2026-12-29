@@ -23,7 +23,7 @@
         "",
         "",
         "tables",
-        "Lkf/A;",
+        "Lnf/x;",
         "onInvalidated",
         "(Ljava/util/Set;)V",
         "room-ktx_release"
@@ -39,10 +39,10 @@
 
 
 # instance fields
-.field final synthetic $$this$callbackFlow:LUg/x;
+.field final synthetic $$this$callbackFlow:LXg/v;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LUg/x<",
+            "LXg/v<",
             "Ljava/util/Set<",
             "Ljava/lang/String;",
             ">;>;"
@@ -54,14 +54,14 @@
 
 
 # direct methods
-.method public constructor <init>([Ljava/lang/String;Ljava/util/concurrent/atomic/AtomicBoolean;LUg/x;)V
+.method public constructor <init>([Ljava/lang/String;Ljava/util/concurrent/atomic/AtomicBoolean;LXg/v;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "([",
             "Ljava/lang/String;",
             "Ljava/util/concurrent/atomic/AtomicBoolean;",
-            "LUg/x<",
+            "LXg/v<",
             "-",
             "Ljava/util/Set<",
             "Ljava/lang/String;",
@@ -71,7 +71,7 @@
 
     iput-object p2, p0, Landroidx/room/RoomDatabaseKt$invalidationTrackerFlow$1$observer$1;->$ignoreInvalidation:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    iput-object p3, p0, Landroidx/room/RoomDatabaseKt$invalidationTrackerFlow$1$observer$1;->$$this$callbackFlow:LUg/x;
+    iput-object p3, p0, Landroidx/room/RoomDatabaseKt$invalidationTrackerFlow$1$observer$1;->$$this$callbackFlow:LXg/v;
 
     invoke-direct {p0, p1}, Landroidx/room/InvalidationTracker$Observer;-><init>([Ljava/lang/String;)V
 
@@ -102,9 +102,9 @@
     return-void
 
     :cond_0
-    iget-object p0, p0, Landroidx/room/RoomDatabaseKt$invalidationTrackerFlow$1$observer$1;->$$this$callbackFlow:LUg/x;
+    iget-object p0, p0, Landroidx/room/RoomDatabaseKt$invalidationTrackerFlow$1$observer$1;->$$this$callbackFlow:LXg/v;
 
-    invoke-interface {p0, p1}, LUg/A;->u(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LXg/y;->p(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

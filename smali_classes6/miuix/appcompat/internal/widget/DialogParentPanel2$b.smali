@@ -25,7 +25,7 @@
 
 .field public e:I
 
-.field public f:LHh/f;
+.field public f:LLh/e;
 
 .field public g:Landroid/util/TypedValue;
 
@@ -67,13 +67,13 @@
     goto/16 :goto_0
 
     :cond_0
-    sget-object v1, LCh/a$m;->Window:[I
+    sget-object v1, LGh/a$m;->Window:[I
 
     invoke-virtual {p1, p2, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
-    sget v1, LCh/a$m;->Window_windowFixedWidthMinor:I
+    sget v1, LGh/a$m;->Window_windowFixedWidthMinor:I
 
     invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -90,7 +90,7 @@
     invoke-virtual {p2, v1, v2}, Landroid/content/res/TypedArray;->getValue(ILandroid/util/TypedValue;)Z
 
     :cond_1
-    sget v1, LCh/a$m;->Window_windowFixedHeightMajor:I
+    sget v1, LGh/a$m;->Window_windowFixedHeightMajor:I
 
     invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -107,7 +107,7 @@
     invoke-virtual {p2, v1, v2}, Landroid/content/res/TypedArray;->getValue(ILandroid/util/TypedValue;)Z
 
     :cond_2
-    sget v1, LCh/a$m;->Window_windowFixedWidthMajor:I
+    sget v1, LGh/a$m;->Window_windowFixedWidthMajor:I
 
     invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -124,7 +124,7 @@
     invoke-virtual {p2, v1, v2}, Landroid/content/res/TypedArray;->getValue(ILandroid/util/TypedValue;)Z
 
     :cond_3
-    sget v1, LCh/a$m;->Window_windowFixedHeightMinor:I
+    sget v1, LGh/a$m;->Window_windowFixedHeightMinor:I
 
     invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -141,7 +141,7 @@
     invoke-virtual {p2, v1, v2}, Landroid/content/res/TypedArray;->getValue(ILandroid/util/TypedValue;)Z
 
     :cond_4
-    sget v1, LCh/a$m;->Window_windowMaxWidthMinor:I
+    sget v1, LGh/a$m;->Window_windowMaxWidthMinor:I
 
     invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -158,7 +158,7 @@
     invoke-virtual {p2, v1, v2}, Landroid/content/res/TypedArray;->getValue(ILandroid/util/TypedValue;)Z
 
     :cond_5
-    sget v1, LCh/a$m;->Window_windowMaxWidthMajor:I
+    sget v1, LGh/a$m;->Window_windowMaxWidthMajor:I
 
     invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -175,7 +175,7 @@
     invoke-virtual {p2, v1, v2}, Landroid/content/res/TypedArray;->getValue(ILandroid/util/TypedValue;)Z
 
     :cond_6
-    sget v1, LCh/a$m;->Window_windowMaxHeightMajor:I
+    sget v1, LGh/a$m;->Window_windowMaxHeightMajor:I
 
     invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -192,7 +192,7 @@
     invoke-virtual {p2, v1, v2}, Landroid/content/res/TypedArray;->getValue(ILandroid/util/TypedValue;)Z
 
     :cond_7
-    sget v1, LCh/a$m;->Window_windowMaxHeightMinor:I
+    sget v1, LGh/a$m;->Window_windowMaxHeightMinor:I
 
     invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -209,7 +209,7 @@
     invoke-virtual {p2, v1, v2}, Landroid/content/res/TypedArray;->getValue(ILandroid/util/TypedValue;)Z
 
     :cond_8
-    sget v1, LCh/a$m;->Window_windowFullHeightMajor:I
+    sget v1, LGh/a$m;->Window_windowFullHeightMajor:I
 
     invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -227,7 +227,7 @@
     invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
     :goto_0
-    invoke-static {p1, v0}, LWh/o;->b(Landroid/content/Context;Landroid/graphics/Point;)V
+    invoke-static {p1, v0}, Lai/o;->b(Landroid/content/Context;Landroid/graphics/Point;)V
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -249,7 +249,7 @@
 
     iput p2, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->c:I
 
-    invoke-static {p1}, LWh/a;->f(Landroid/content/Context;)Z
+    invoke-static {p1}, Lai/a;->f(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -287,7 +287,7 @@
     move v0, v1
 
     :goto_1
-    iget-object v3, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->f:LHh/f;
+    iget-object v3, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->f:LLh/e;
 
     iget-object v4, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->b:Landroid/graphics/Point;
 
@@ -301,7 +301,7 @@
 
     if-nez v7, :cond_2
 
-    invoke-static {v6}, LWh/o;->e(Landroid/content/Context;)Z
+    invoke-static {v6}, Lai/o;->e(Landroid/content/Context;)Z
 
     move-result v5
 
@@ -346,7 +346,7 @@
 
     move-result p1
 
-    iget-object p2, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->f:LHh/f;
+    iget-object p2, p0, Lmiuix/appcompat/internal/widget/DialogParentPanel2$b;->f:LLh/e;
 
     iget v5, v4, Landroid/graphics/Point;->x:I
 
@@ -356,7 +356,7 @@
 
     if-nez v7, :cond_7
 
-    invoke-static {v6}, LWh/o;->e(Landroid/content/Context;)Z
+    invoke-static {v6}, Lai/o;->e(Landroid/content/Context;)Z
 
     move-result v1
 
@@ -434,7 +434,7 @@
     :goto_0
     float-to-int p0, p0
 
-    goto :goto_3
+    return p0
 
     :cond_0
     const/4 v1, 0x6
@@ -467,6 +467,5 @@
     :cond_2
     const/4 p0, 0x0
 
-    :goto_3
     return p0
 .end method

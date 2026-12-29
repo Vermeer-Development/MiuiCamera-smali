@@ -36,11 +36,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LA/l2;
+    new-instance v0, LC/g2;
 
-    const/4 v1, 0x7
+    const/16 v1, 0xd
 
-    invoke-direct {v0, v1}, LA/l2;-><init>(I)V
+    invoke-direct {v0, v1}, LC/g2;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/Rating;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -109,7 +109,7 @@
 
     const-string v1, "Unknown RatingType: "
 
-    invoke-static {v0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 

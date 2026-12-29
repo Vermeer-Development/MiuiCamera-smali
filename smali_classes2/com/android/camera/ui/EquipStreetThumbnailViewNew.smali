@@ -349,12 +349,11 @@
 
     invoke-virtual {p1, v2}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -463,11 +462,10 @@
 
     invoke-virtual {p2}, Landroid/graphics/Path;->close()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1, p2}, Landroid/view/View;->onMeasure(II)V
 
-    :goto_0
     return-void
 .end method

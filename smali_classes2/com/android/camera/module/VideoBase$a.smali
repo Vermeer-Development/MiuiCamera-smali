@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LA/v3$a;
+.implements LC/U2$a;
 
 
 # annotations
@@ -41,7 +41,7 @@
 
     iget-object p0, p0, Lcom/android/camera/module/VideoBase$a;->a:Lcom/android/camera/module/VideoBase;
 
-    invoke-static {p0}, Lcom/android/camera/module/VideoBase;->Wc(Lcom/android/camera/module/VideoBase;)V
+    invoke-static {p0}, Lcom/android/camera/module/VideoBase;->Zc(Lcom/android/camera/module/VideoBase;)V
 
     return-void
 .end method

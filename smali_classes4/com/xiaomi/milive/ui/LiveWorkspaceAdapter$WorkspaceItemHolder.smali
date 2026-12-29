@@ -121,7 +121,7 @@
 
     aput-object p2, p0, p1
 
-    invoke-static {p0}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {p0}, LO/h;->m([Landroid/view/View;)V
 
     return-void
 .end method
@@ -152,52 +152,52 @@
 
     move-result p1
 
-    const v1, 0x7f0b04c2
+    iget-object v1, p0, Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter$WorkspaceItemHolder;->g:Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter;
 
-    iget-object v2, p0, Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter$WorkspaceItemHolder;->g:Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter;
+    const v2, 0x7f0b04c2
 
-    if-eq p1, v1, :cond_1
+    if-eq p1, v2, :cond_1
 
-    const v1, 0x7f0b04c5
+    const v2, 0x7f0b04c5
 
-    if-eq p1, v1, :cond_0
+    if-eq p1, v2, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string p1, "workspace_menu"
 
     invoke-static {p1}, Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter;->e(Ljava/lang/String;)V
 
-    new-instance p1, LRh/m;
+    new-instance p1, LVh/m;
 
-    iget-object v1, v2, Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter;->a:Landroid/app/Activity;
+    iget-object v2, v1, Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter;->a:Landroid/app/Activity;
 
     const v3, 0x7f15019d
 
     iget-object v4, p0, Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter$WorkspaceItemHolder;->c:Landroidx/cardview/widget/CardView;
 
-    invoke-direct {p1, v1, v4, v3}, LRh/m;-><init>(Landroid/content/Context;Landroid/view/View;I)V
+    invoke-direct {p1, v2, v4, v3}, LVh/m;-><init>(Landroid/content/Context;Landroid/view/View;I)V
 
-    new-instance v1, Landroidx/appcompat/view/SupportMenuInflater;
+    new-instance v2, Landroidx/appcompat/view/SupportMenuInflater;
 
-    iget-object v3, p1, LRh/m;->a:Landroid/content/Context;
+    iget-object v3, p1, LVh/m;->a:Landroid/content/Context;
 
-    invoke-direct {v1, v3}, Landroidx/appcompat/view/SupportMenuInflater;-><init>(Landroid/content/Context;)V
+    invoke-direct {v2, v3}, Landroidx/appcompat/view/SupportMenuInflater;-><init>(Landroid/content/Context;)V
 
-    iget-object v3, p1, LRh/m;->b:Lmiuix/appcompat/internal/view/menu/d;
+    iget-object v3, p1, LVh/m;->b:Lmiuix/appcompat/internal/view/menu/d;
 
     const/high16 v4, 0x7f100000
 
-    invoke-virtual {v1, v4, v3}, Landroidx/appcompat/view/SupportMenuInflater;->inflate(ILandroid/view/Menu;)V
+    invoke-virtual {v2, v4, v3}, Landroidx/appcompat/view/SupportMenuInflater;->inflate(ILandroid/view/Menu;)V
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/s;
+    new-instance v2, Lhd/n;
 
-    invoke-direct {v1, p0, v0}, Lcom/google/android/exoplayer2/analytics/s;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v0}, Lhd/n;-><init>(Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter$WorkspaceItemHolder;I)V
 
-    iput-object v1, p1, LRh/m;->e:LRh/m$b;
+    iput-object v2, p1, LVh/m;->e:LVh/m$b;
 
-    iget-object p0, v2, Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter;->a:Landroid/app/Activity;
+    iget-object p0, v1, Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter;->a:Landroid/app/Activity;
 
     invoke-virtual {p0}, Landroid/view/ContextThemeWrapper;->getResources()Landroid/content/res/Resources;
 
@@ -211,14 +211,14 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0, p0}, LRh/m;->b(II)V
+    invoke-virtual {p1, v0, p0}, LVh/m;->b(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    iget-object p0, v2, Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter;->h:Lcom/xiaomi/microfilm/milive/b$c;
+    iget-object p0, v1, Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter;->h:Lcom/xiaomi/microfilm/milive/b$c;
 
-    iget-object p1, v2, Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter;->b:Ljava/util/List;
+    iget-object p1, v1, Lcom/xiaomi/milive/ui/LiveWorkspaceAdapter;->b:Ljava/util/List;
 
     invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -228,8 +228,7 @@
 
     check-cast p0, Lcom/xiaomi/milive/ui/LiveWorkspaceActivity;
 
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/ui/LiveWorkspaceActivity;->ej(Lcom/xiaomi/milive/data/LiveWorkspaceItem;)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/ui/LiveWorkspaceActivity;->fj(Lcom/xiaomi/milive/data/LiveWorkspaceItem;)V
 
-    :goto_0
     return-void
 .end method

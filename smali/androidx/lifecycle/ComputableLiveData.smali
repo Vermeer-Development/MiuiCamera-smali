@@ -31,7 +31,7 @@
         "executor",
         "<init>",
         "(Ljava/util/concurrent/Executor;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "invalidate",
         "()V",
         "compute",
@@ -156,20 +156,20 @@
     iput-object p1, p0, Landroidx/lifecycle/ComputableLiveData;->computing:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 8
-    new-instance p1, LA/Y2;
+    new-instance p1, LC/e0;
 
-    const/16 v0, 0xb
+    const/16 v0, 0xd
 
-    invoke-direct {p1, p0, v0}, LA/Y2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v0}, LC/e0;-><init>(Ljava/lang/Object;I)V
 
     iput-object p1, p0, Landroidx/lifecycle/ComputableLiveData;->refreshRunnable:Ljava/lang/Runnable;
 
     .line 9
-    new-instance p1, LA/d4;
+    new-instance p1, LC/r1;
 
     const/16 v0, 0xa
 
-    invoke-direct {p1, p0, v0}, LA/d4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v0}, LC/r1;-><init>(Ljava/lang/Object;I)V
 
     iput-object p1, p0, Landroidx/lifecycle/ComputableLiveData;->invalidationRunnable:Ljava/lang/Runnable;
 

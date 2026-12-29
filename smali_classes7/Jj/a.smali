@@ -1,125 +1,269 @@
 .class public final LJj/a;
-.super LJj/f$a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LJj/a$c;,
-        LJj/a$a;,
-        LJj/a$f;,
-        LJj/a$e;,
-        LJj/a$b;,
-        LJj/a$d;
-    }
-.end annotation
+# static fields
+.field public static final a:Ljava/util/HashMap;
 
 
-# instance fields
-.field public a:Z
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
 
+    new-instance v0, Ljava/util/HashMap;
 
-# virtual methods
-.method public final a(Ljava/lang/reflect/Type;[Ljava/lang/annotation/Annotation;)LJj/f;
-    .locals 0
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
-    const-class p0, Lokhttp3/RequestBody;
+    sput-object v0, LJj/a;->a:Ljava/util/HashMap;
 
-    invoke-static {p1}, LJj/D;->e(Ljava/lang/reflect/Type;)Ljava/lang/Class;
+    const-class v1, Ljava/lang/Void;
 
-    move-result-object p1
+    sget-object v2, Ljava/lang/Void;->TYPE:Ljava/lang/Class;
 
-    invoke-virtual {p0, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result p0
+    const-class v1, Ljava/lang/Byte;
 
-    if-eqz p0, :cond_0
+    sget-object v2, Ljava/lang/Byte;->TYPE:Ljava/lang/Class;
 
-    sget-object p0, LJj/a$b;->a:LJj/a$b;
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-class v1, Ljava/lang/Short;
+
+    sget-object v2, Ljava/lang/Short;->TYPE:Ljava/lang/Class;
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-class v1, Ljava/lang/Character;
+
+    sget-object v2, Ljava/lang/Character;->TYPE:Ljava/lang/Class;
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-class v1, Ljava/lang/Integer;
+
+    sget-object v2, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-class v1, Ljava/lang/Long;
+
+    sget-object v2, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-class v1, Ljava/lang/Float;
+
+    sget-object v2, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    const-class v1, Ljava/lang/Double;
+
+    sget-object v2, Ljava/lang/Double;->TYPE:Ljava/lang/Class;
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public static a(Ljava/lang/String;)[B
+    .locals 1
+
+    :try_start_0
+    const-string v0, "iso8859-1"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/io/UnsupportedEncodingException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-object p0
 
-    :cond_0
+    :catch_0
     const/4 p0, 0x0
 
     return-object p0
 .end method
 
-.method public final b(Ljava/lang/reflect/Type;[Ljava/lang/annotation/Annotation;LJj/z;)LJj/f;
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/reflect/Type;",
-            "[",
-            "Ljava/lang/annotation/Annotation;",
-            "LJj/z;",
-            ")",
-            "LJj/f<",
-            "Lokhttp3/ResponseBody;",
-            "*>;"
-        }
-    .end annotation
+.method public static b(Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
+    :try_start_0
+    invoke-virtual {p0}, Ljava/lang/Class;->getDeclaredMethods()[Ljava/lang/reflect/Method;
 
-    const-class p3, Lokhttp3/ResponseBody;
+    move-result-object v0
 
-    if-ne p1, p3, :cond_1
+    array-length v1, v0
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    const-class p0, LNj/w;
+    const/4 v2, 0x0
 
-    invoke-static {p2, p0}, LJj/D;->h([Ljava/lang/annotation/Annotation;Ljava/lang/Class;)Z
+    :goto_0
+    const-string v3, "probe"
 
-    move-result p0
+    if-ge v2, v1, :cond_1
 
-    if-eqz p0, :cond_0
+    :try_start_1
+    aget-object v4, v0, v2
 
-    sget-object p0, LJj/a$c;->a:LJj/a$c;
+    invoke-virtual {v4}, Ljava/lang/reflect/Method;->getName()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    const/4 p0, 0x0
+
+    invoke-virtual {v4, p0, p1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    :cond_0
-    sget-object p0, LJj/a$a;->a:LJj/a$a;
-
-    :goto_0
-    return-object p0
-
     :cond_1
-    const-class p2, Ljava/lang/Void;
+    new-instance p1, Ljava/lang/NoSuchMethodException;
 
-    if-ne p1, p2, :cond_2
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    sget-object p0, LJj/a$f;->a:LJj/a$f;
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    return-object p0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    :cond_2
-    iget-boolean p2, p0, LJj/a;->a:Z
+    const-string p0, "."
 
-    if-eqz p2, :cond_3
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {p1, p0}, Ljava/lang/NoSuchMethodException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
+
+    :catch_0
+    move-exception p0
+
+    new-instance p1, Ljava/lang/RuntimeException;
+
+    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw p1
+.end method
+
+.method public static c(Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Ljava/lang/Class<",
+            "TT;>;[",
+            "Ljava/lang/Object;",
+            ")TT;"
+        }
+    .end annotation
 
     :try_start_0
-    const-class p2, Lkf/A;
+    array-length v0, p1
 
-    if-ne p1, p2, :cond_3
+    new-array v0, v0, [Ljava/lang/Class;
 
-    sget-object p0, LJj/a$e;->a:LJj/a$e;
+    const/4 v1, 0x0
+
+    :goto_0
+    array-length v2, p1
+
+    if-ge v1, v2, :cond_1
+
+    aget-object v2, p1, v1
+
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v2
+
+    sget-object v3, LJj/a;->a:Ljava/util/HashMap;
+
+    invoke-virtual {v3, v2}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_0
+
+    invoke-virtual {v3, v2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Class;
+
+    aput-object v2, v0, v1
+
+    goto :goto_1
+
+    :cond_0
+    aput-object v2, v0, v1
+
+    :goto_1
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {p0, v0}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+
+    move-result-object p0
+
+    invoke-virtual {p0, p1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
     :try_end_0
-    .catch Ljava/lang/NoClassDefFoundError; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     return-object p0
 
     :catch_0
-    const/4 p1, 0x0
+    move-exception p0
 
-    iput-boolean p1, p0, LJj/a;->a:Z
+    new-instance p1, Ljava/lang/RuntimeException;
 
-    :cond_3
+    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    throw p1
+.end method
+
+.method public static d([B)Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    new-instance v0, Ljava/lang/String;
+
+    const-string v1, "iso8859-1"
+
+    invoke-direct {v0, p0, v1}, Ljava/lang/String;-><init>([BLjava/lang/String;)V
+    :try_end_0
+    .catch Ljava/io/UnsupportedEncodingException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object v0
+
+    :catch_0
     const/4 p0, 0x0
 
     return-object p0

@@ -6,7 +6,7 @@
 # static fields
 .field public static final Z:[Ljava/lang/CharSequence;
 
-.field public static final d0:[Ljava/lang/CharSequence;
+.field public static final c0:[Ljava/lang/CharSequence;
 
 
 # instance fields
@@ -45,15 +45,15 @@
 
     new-array v0, v4, [Ljava/lang/CharSequence;
 
-    const-string/jumbo v1, "shutter_burst"
+    const-string v1, "shutter_burst"
 
     aput-object v1, v0, v2
 
-    const-string/jumbo v1, "shutter_record"
+    const-string v1, "shutter_record"
 
     aput-object v1, v0, v3
 
-    sput-object v0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->d0:[Ljava/lang/CharSequence;
+    sput-object v0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->c0:[Ljava/lang/CharSequence;
 
     return-void
 .end method
@@ -68,7 +68,7 @@
 
 
 # virtual methods
-.method public final Ug()V
+.method public final fh()V
     .locals 2
 
     iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
@@ -104,181 +104,183 @@
     return-void
 .end method
 
-.method public final Wc()V
-    .locals 13
+.method public final id()V
+    .locals 11
 
-    const/4 v0, 0x1
+    const/4 v8, 0x1
 
-    const/4 v1, 0x2
+    const/4 v9, 0x2
 
-    const/4 v2, 0x0
+    const/4 v10, 0x0
 
-    const-string v3, "pref_camera_volume_function_shutter_category_key"
+    const-string v1, "pref_camera_volume_function_shutter_category_key"
 
-    const/4 v4, -0x1
+    const/4 v2, -0x1
 
-    invoke-virtual {p0, v4, v3}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->jb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
+    invoke-virtual {p0, v2, v1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
 
-    move-result-object v3
+    move-result-object v1
 
-    iput-object v3, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Q:Landroidx/preference/PreferenceCategory;
+    iput-object v1, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Q:Landroidx/preference/PreferenceCategory;
 
-    iget-object v4, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
+    iget-object v2, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
-    invoke-virtual {v4, v3}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
+    invoke-virtual {v2, v1}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
 
-    iget-object v3, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Q:Landroidx/preference/PreferenceCategory;
+    iget-object v1, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Q:Landroidx/preference/PreferenceCategory;
 
-    new-instance v4, Lmiuix/preference/SingleChoicePreference;
+    new-instance v2, Lmiuix/preference/SingleChoicePreference;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/FragmentActivity;
 
-    move-result-object v5
+    move-result-object v3
 
-    const/4 v6, 0x0
+    const/4 v4, 0x0
 
-    invoke-direct {v4, v5, v6}, Lmiuix/preference/SingleChoicePreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-direct {v2, v3, v4}, Lmiuix/preference/SingleChoicePreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    const-string v5, "pref_camera_volume_function_shutter_category_shutter_key"
+    const-string v3, "pref_camera_volume_function_shutter_category_shutter_key"
 
-    invoke-virtual {v4, v5}, Landroidx/preference/Preference;->setKey(Ljava/lang/String;)V
+    invoke-virtual {v2, v3}, Landroidx/preference/Preference;->setKey(Ljava/lang/String;)V
 
-    const v5, 0x7f140d67
+    const v3, 0x7f140e64
 
-    invoke-virtual {v4, v5}, Landroidx/preference/Preference;->setTitle(I)V
+    invoke-virtual {v2, v3}, Landroidx/preference/Preference;->setTitle(I)V
 
-    invoke-virtual {v4, v2}, Landroidx/preference/Preference;->setPersistent(Z)V
+    invoke-virtual {v2, v10}, Landroidx/preference/Preference;->setPersistent(Z)V
 
-    invoke-virtual {v3, v4}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
+    invoke-virtual {v1, v2}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
 
-    const v3, 0x7f140d65
+    const v1, 0x7f140e62
 
-    invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/16 v2, 0xf
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    filled-new-array {v2}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    const v3, 0x7f140e63
+
+    invoke-virtual {p0, v3, v2}, Landroidx/fragment/app/Fragment;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v2
+
+    new-array v6, v9, [Ljava/lang/CharSequence;
+
+    aput-object v1, v6, v10
+
+    aput-object v2, v6, v8
+
+    iget-object v1, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Q:Landroidx/preference/PreferenceCategory;
+
+    const v2, 0x7f140e6b
+
+    invoke-virtual {p0, v2}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     move-result-object v3
 
-    const/16 v4, 0xf
+    sget-object v7, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->c0:[Ljava/lang/CharSequence;
 
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    const v4, 0x7f140e61
 
-    move-result-object v4
+    const v5, 0x7f140e6f
 
-    filled-new-array {v4}, [Ljava/lang/Object;
+    const-string v2, "pref_camera_volume_function_shutter_category_long_press_key"
 
-    move-result-object v4
+    move-object v0, p0
 
-    const v5, 0x7f140d66
+    invoke-virtual/range {v0 .. v7}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->qe(Landroidx/preference/PreferenceCategory;Ljava/lang/String;Ljava/lang/String;II[Ljava/lang/CharSequence;[Ljava/lang/CharSequence;)V
 
-    invoke-virtual {p0, v5, v4}, Landroidx/fragment/app/Fragment;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+    iget-object v1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lw2/e;
 
-    move-result-object v4
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-array v11, v1, [Ljava/lang/CharSequence;
+    invoke-static {v10}, Lcom/android/camera/data/data/s;->z(Z)Ljava/lang/String;
 
-    aput-object v3, v11, v2
+    move-result-object v1
 
-    aput-object v4, v11, v0
+    const-string v2, "shutter"
 
-    iget-object v6, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Q:Landroidx/preference/PreferenceCategory;
+    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    const v3, 0x7f140d6e
+    move-result v1
 
-    invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    if-nez v1, :cond_0
 
-    move-result-object v8
+    iget-object v1, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Q:Landroidx/preference/PreferenceCategory;
 
-    sget-object v12, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->d0:[Ljava/lang/CharSequence;
+    const-string v2, "pref_camera_volume_function_shutter_category_long_press_key"
 
-    const v9, 0x7f140d64
+    invoke-virtual {v1, v2}, Landroidx/preference/PreferenceGroup;->findPreference(Ljava/lang/CharSequence;)Landroidx/preference/Preference;
 
-    const v10, 0x7f140d72
+    move-result-object v1
 
-    const-string v7, "pref_camera_volume_function_shutter_category_long_press_key"
+    if-eqz v1, :cond_0
 
-    move-object v5, p0
-
-    invoke-virtual/range {v5 .. v12}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->me(Landroidx/preference/PreferenceCategory;Ljava/lang/String;Ljava/lang/String;II[Ljava/lang/CharSequence;[Ljava/lang/CharSequence;)V
-
-    iget-object v3, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lu2/f;
-
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {v2}, Lcom/android/camera/data/data/s;->z(Z)Ljava/lang/String;
-
-    move-result-object v3
-
-    const-string/jumbo v4, "shutter"
-
-    invoke-virtual {v3, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v3
-
-    if-nez v3, :cond_0
-
-    iget-object v3, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Q:Landroidx/preference/PreferenceCategory;
-
-    const-string v4, "pref_camera_volume_function_shutter_category_long_press_key"
-
-    invoke-virtual {v3, v4}, Landroidx/preference/PreferenceGroup;->findPreference(Ljava/lang/CharSequence;)Landroidx/preference/Preference;
-
-    move-result-object v3
-
-    if-eqz v3, :cond_0
-
-    invoke-virtual {v3, v2}, Landroidx/preference/Preference;->setVisible(Z)V
+    invoke-virtual {v1, v10}, Landroidx/preference/Preference;->setVisible(Z)V
 
     :cond_0
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    filled-new-array {v1}, [Ljava/lang/Object;
+
+    move-result-object v1
+
+    const v2, 0x7f140e66
+
+    invoke-virtual {p0, v2, v1}, Landroidx/fragment/app/Fragment;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    const v2, 0x7f140e68
+
+    invoke-virtual {p0, v2}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    const v3, 0x7f140e67
+
+    invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     move-result-object v3
 
-    filled-new-array {v3}, [Ljava/lang/Object;
+    const/4 v4, 0x3
 
-    move-result-object v3
+    new-array v4, v4, [Ljava/lang/CharSequence;
 
-    const v4, 0x7f140d69
+    aput-object v1, v4, v10
 
-    invoke-virtual {p0, v4, v3}, Landroidx/fragment/app/Fragment;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+    aput-object v2, v4, v8
 
-    move-result-object v3
+    aput-object v3, v4, v9
 
-    const v4, 0x7f140d6b
+    iget-object v1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
-    invoke-virtual {p0, v4}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    move-object v3, v4
 
-    move-result-object v4
+    sget-object v4, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Z:[Ljava/lang/CharSequence;
 
-    const v5, 0x7f140d6a
+    const/4 v5, 0x0
 
-    invoke-virtual {p0, v5}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    const-string v2, "pref_camera_volume_function_not_shutter_category_key"
 
-    move-result-object v5
+    move-object v0, p0
 
-    const/4 v6, 0x3
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->se(Landroidx/preference/PreferenceGroup;Ljava/lang/String;[Ljava/lang/CharSequence;[Ljava/lang/CharSequence;Z)Lmiuix/preference/SingleChoicePreferenceCategory;
 
-    new-array v10, v6, [Ljava/lang/CharSequence;
+    move-result-object v1
 
-    aput-object v3, v10, v2
-
-    aput-object v4, v10, v0
-
-    aput-object v5, v10, v1
-
-    iget-object v8, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
-
-    sget-object v11, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Z:[Ljava/lang/CharSequence;
-
-    const/4 v12, 0x0
-
-    const-string v9, "pref_camera_volume_function_not_shutter_category_key"
-
-    move-object v7, p0
-
-    invoke-virtual/range {v7 .. v12}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->oe(Landroidx/preference/PreferenceGroup;Ljava/lang/String;[Ljava/lang/CharSequence;[Ljava/lang/CharSequence;Z)Lmiuix/preference/SingleChoicePreferenceCategory;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Y:Lmiuix/preference/SingleChoicePreferenceCategory;
+    iput-object v1, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Y:Lmiuix/preference/SingleChoicePreferenceCategory;
 
     return-void
 .end method
@@ -321,7 +323,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p2, p1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->sh(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, p2, p1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Th(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 p0, 0x1
 
@@ -361,19 +363,19 @@
 
     if-eqz v1, :cond_0
 
-    iget-object p1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lu2/f;
+    iget-object p1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lw2/e;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string/jumbo p1, "shutter"
+    const-string p1, "shutter"
 
-    invoke-static {p1}, Lu2/f;->f(Ljava/lang/String;)V
+    invoke-static {p1}, Lcom/android/camera/data/data/s;->E0(Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Y:Lmiuix/preference/SingleChoicePreferenceCategory;
 
     const/4 p1, 0x0
 
-    invoke-virtual {p0, p1}, Lmiuix/preference/SingleChoicePreferenceCategory;->i(Landroidx/preference/Preference;)V
+    invoke-virtual {p0, p1}, Lmiuix/preference/SingleChoicePreferenceCategory;->h(Landroidx/preference/Preference;)V
 
     if-eqz v0, :cond_2
 
@@ -381,9 +383,9 @@
 
     iget-object p0, v0, Lmiuix/preference/DropDownPreference;->h:Ljava/lang/String;
 
-    invoke-static {p0, v2}, LG4/a;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v2}, LI4/a;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    goto :goto_0
+    return v3
 
     :cond_0
     const-string v1, "pref_camera_volume_function_not_shutter_category_key"
@@ -394,7 +396,7 @@
 
     if-eqz p1, :cond_2
 
-    iget-object p1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lu2/f;
+    iget-object p1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lw2/e;
 
     iget-object v1, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Y:Lmiuix/preference/SingleChoicePreferenceCategory;
 
@@ -402,7 +404,7 @@
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v1}, Lu2/f;->f(Ljava/lang/String;)V
+    invoke-static {v1}, Lcom/android/camera/data/data/s;->E0(Ljava/lang/String;)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Q:Landroidx/preference/PreferenceCategory;
 
@@ -431,10 +433,9 @@
 
     iget-object p0, p0, Lmiuix/preference/SingleChoicePreferenceCategory;->d:Ljava/lang/String;
 
-    invoke-static {p0, v2}, LG4/a;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v2}, LI4/a;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     :cond_2
-    :goto_0
     return v3
 .end method
 
@@ -462,7 +463,7 @@
 
     check-cast v0, Lmiuix/preference/SingleChoicePreference;
 
-    iget-object v2, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lu2/f;
+    iget-object v2, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lw2/e;
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -470,7 +471,7 @@
 
     move-result-object v2
 
-    const-string/jumbo v3, "shutter"
+    const-string v3, "shutter"
 
     invoke-virtual {v3, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -478,9 +479,9 @@
 
     invoke-virtual {v0, v2}, Landroidx/preference/TwoStatePreference;->setChecked(Z)V
 
-    const v0, 0x7f140d73
+    const v0, 0x7f140e71
 
-    const v2, 0x7f140d75
+    const v2, 0x7f140e74
 
     const/4 v3, -0x1
 
@@ -521,7 +522,7 @@
 
     invoke-virtual {v4, v1}, Landroidx/preference/Preference;->setPersistent(Z)V
 
-    iget-object v5, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lu2/f;
+    iget-object v5, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lw2/e;
 
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -539,7 +540,7 @@
 
     iget-object v5, p0, Lcom/android/camera/fragment/settings/common/VolumeFunctionFragment;->Y:Lmiuix/preference/SingleChoicePreferenceCategory;
 
-    invoke-virtual {v5, v4}, Lmiuix/preference/SingleChoicePreferenceCategory;->i(Landroidx/preference/Preference;)V
+    invoke-virtual {v5, v4}, Lmiuix/preference/SingleChoicePreferenceCategory;->h(Landroidx/preference/Preference;)V
 
     :cond_1
     aget v5, v0, v2
@@ -558,10 +559,10 @@
     return-void
 .end method
 
-.method public final sf()I
+.method public final uf()I
     .locals 0
 
-    const p0, 0x7f140d74
+    const p0, 0x7f140e73
 
     return p0
 .end method

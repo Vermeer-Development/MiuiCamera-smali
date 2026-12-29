@@ -1,161 +1,97 @@
-.class public final synthetic LZ5/v;
-.super Ljava/lang/Object;
+.class public final LZ5/v;
+.super LZ5/p;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/util/function/Consumer;
-
-
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:LZ5/H;
-
-
-# direct methods
-.method public synthetic constructor <init>(LZ5/H;I)V
-    .locals 0
-
-    iput p2, p0, LZ5/v;->a:I
-
-    iput-object p1, p0, LZ5/v;->b:LZ5/H;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 4
+.method public final d5()Landroid/util/Range;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Landroid/util/Range<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
 
-    iget-object v0, p0, LZ5/v;->b:LZ5/H;
+    iget-object p0, p0, LY5/f;->b:Ljava/lang/ref/WeakReference;
 
-    iget p0, p0, LZ5/v;->a:I
-
-    check-cast p1, LZ5/a;
-
-    packed-switch p0, :pswitch_data_0
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
-
-    move-result-object p0
-
-    iget-object p1, v0, LZ5/H;->a:LZ5/I;
-
-    invoke-static {p0, p1}, LZ5/L;->p0(Landroid/hardware/camera2/CaptureRequest$Builder;LZ5/I;)V
-
-    return-void
-
-    :pswitch_0
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
+    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     move-result-object p0
 
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
+    check-cast p0, Lcom/android/camera/module/H;
 
-    move-result-object p1
-
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
-
-    invoke-static {p1, v0, p0}, LZ5/L;->L0(LZ5/d;LZ5/I;Landroid/hardware/camera2/CaptureRequest$Builder;)V
-
-    return-void
-
-    :pswitch_1
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
+    invoke-interface {p0}, Lcom/android/camera/module/H;->getCameraManager()Lu3/k;
 
     move-result-object p0
 
-    iget-object p1, v0, LZ5/H;->a:LZ5/I;
-
-    invoke-static {p0, p1}, LZ5/L;->o(Landroid/hardware/camera2/CaptureRequest$Builder;LZ5/I;)V
-
-    return-void
-
-    :pswitch_2
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
+    invoke-interface {p0}, Lu3/k;->getCapabilities()Lb6/c;
 
     move-result-object p0
 
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
+    const/high16 v0, 0x41200000    # 10.0f
 
-    move-result-object p1
+    invoke-static {p0}, Lb6/d;->x(Lb6/c;)F
 
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
+    move-result p0
 
-    sget-object v1, LZ5/L;->a:[Landroid/hardware/camera2/params/MeteringRectangle;
+    invoke-static {v0, p0}, Ljava/lang/Math;->max(FF)F
 
-    const/4 v1, 0x0
+    move-result p0
 
-    const-string v2, "CaptureRequestBuilder"
+    invoke-static {}, Lu0/b;->Z()Z
 
-    if-eqz p0, :cond_1
+    move-result v0
 
-    if-nez p1, :cond_0
+    if-eqz v0, :cond_0
 
-    goto :goto_0
+    const/high16 p0, 0x40000000    # 2.0f
 
     :cond_0
-    invoke-static {p1}, LZ5/e;->O1(LZ5/d;)Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    move-result p1
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    if-eqz p1, :cond_2
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    new-instance p1, Ljava/lang/StringBuilder;
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->M5()Z
 
-    const-string v3, "applyFaceAEStrategyFlag: "
+    move-result v0
 
-    invoke-direct {p1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-eqz v0, :cond_1
 
-    iget v3, v0, LZ5/I;->j3:I
+    new-instance v0, Landroid/util/Range;
 
-    invoke-virtual {p1, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    sget v1, Lkc/g;->a:F
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    move-result-object p1
+    move-result-object v1
 
-    new-array v1, v1, [Ljava/lang/Object;
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    invoke-static {v2, p1, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    move-result-object p0
 
-    invoke-static {}, Lcom/android/camera2/compat/MiCameraCompat;->instance()Lcom/android/camera2/compat/MiCameraCompatBaseImpl;
+    invoke-direct {v0, v1, p0}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
 
-    move-result-object p1
-
-    iget v0, v0, LZ5/I;->j3:I
-
-    invoke-virtual {p1, p0, v0}, Lcom/android/camera2/compat/MiCameraCompatBaseImpl;->applyFaceAEStrategyFlag(Landroid/hardware/camera2/CaptureRequest$Builder;I)V
-
-    goto :goto_1
+    return-object v0
 
     :cond_1
-    :goto_0
-    const-string p0, " applyFaceAEStrategyFlag something is null"
+    new-instance v0, Landroid/util/Range;
 
-    new-array p1, v1, [Ljava/lang/Object;
+    const/high16 v1, 0x3f800000    # 1.0f
 
-    invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    :cond_2
-    :goto_1
-    return-void
+    move-result-object v1
 
-    nop
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    move-result-object p0
+
+    invoke-direct {v0, v1, p0}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
+
+    return-object v0
 .end method

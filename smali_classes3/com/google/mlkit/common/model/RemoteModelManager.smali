@@ -257,7 +257,7 @@
 
     const-string v0, "\' doesn\'t have a corresponding modelmanager registered."
 
-    invoke-static {p2, p1, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

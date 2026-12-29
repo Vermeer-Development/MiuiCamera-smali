@@ -74,13 +74,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     :goto_0
     iget-object p0, p0, Lcom/google/gson/internal/bind/TypeAdapters$32;->val$typeAdapter:Lcom/google/gson/TypeAdapter;
 
-    :goto_1
     return-object p0
 .end method
 
@@ -97,13 +96,13 @@
 
     const-string v2, "+"
 
-    invoke-static {v1, v0, v2}, LA/P;->k(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {v1, v0, v2}, LAc/u;->f(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     iget-object v1, p0, Lcom/google/gson/internal/bind/TypeAdapters$32;->val$sub:Ljava/lang/Class;
 
     const-string v2, ",adapter="
 
-    invoke-static {v1, v0, v2}, LA/P;->k(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {v1, v0, v2}, LAc/u;->f(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/google/gson/internal/bind/TypeAdapters$32;->val$typeAdapter:Lcom/google/gson/TypeAdapter;
 

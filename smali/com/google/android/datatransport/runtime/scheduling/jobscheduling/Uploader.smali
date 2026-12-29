@@ -319,7 +319,7 @@
 .end method
 
 .method private synthetic lambda$upload$1(Lcom/google/android/datatransport/runtime/TransportContext;ILjava/lang/Runnable;)V
-    .locals 4
+    .locals 3
 
     :try_start_0
     iget-object v0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
@@ -328,11 +328,9 @@
 
     invoke-static {v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v2, LA/m3;
+    new-instance v2, LAc/i;
 
-    const/4 v3, 0x6
-
-    invoke-direct {v2, v1, v3}, LA/m3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v1}, LAc/i;-><init>(Ljava/lang/Object;)V
 
     invoke-interface {v0, v2}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
 
@@ -355,7 +353,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_0
     invoke-virtual {p0, p1, p2}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->logAndUpdateState(Lcom/google/android/datatransport/runtime/TransportContext;I)Lcom/google/android/datatransport/runtime/backends/BackendResponse;
@@ -366,7 +364,7 @@
     :goto_0
     invoke-interface {p3}, Ljava/lang/Runnable;->run()V
 
-    goto :goto_1
+    return-void
 
     :catch_0
     :try_start_1
@@ -378,12 +376,11 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    goto :goto_0
+    invoke-interface {p3}, Ljava/lang/Runnable;->run()V
 
-    :goto_1
     return-void
 
-    :goto_2
+    :goto_1
     invoke-interface {p3}, Ljava/lang/Runnable;->run()V
 
     throw p0
@@ -402,11 +399,11 @@
 
     invoke-static {v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v2, LA/q3;
+    new-instance v2, LAc/m;
 
-    const/4 v3, 0x3
+    const/16 v3, 0x9
 
-    invoke-direct {v2, v1, v3}, LA/q3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v1, v3}, LAc/m;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v2}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
 
@@ -500,12 +497,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -536,17 +532,14 @@
 
     move-result-object v3
 
-    :cond_0
-    :goto_0
     move-wide v8, v1
 
-    :cond_1
-    :goto_1
+    :goto_0
     iget-object v1, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
 
-    new-instance v2, LHb/s;
+    new-instance v2, LAc/P;
 
-    invoke-direct {v2, p0, p1}, LHb/s;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, p0, p1}, LAc/P;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {v1, v2}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
 
@@ -562,9 +555,9 @@
 
     iget-object v1, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
 
-    new-instance v2, LHb/t;
+    new-instance v2, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/d;
 
-    invoke-direct {v2, p0, p1}, LHb/t;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, p0, p1}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/d;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {v1, v2}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
 
@@ -582,12 +575,12 @@
 
     move-result v1
 
-    if-nez v1, :cond_2
+    if-nez v1, :cond_0
 
     return-object v3
 
-    :cond_2
-    if-nez v0, :cond_3
+    :cond_0
+    if-nez v0, :cond_1
 
     const-string v1, "Uploader"
 
@@ -599,12 +592,12 @@
 
     move-result-object v1
 
-    :goto_2
+    :goto_1
     move-object v3, v1
 
-    goto :goto_4
+    goto :goto_3
 
-    :cond_3
+    :cond_1
     new-instance v1, Ljava/util/ArrayList;
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
@@ -613,12 +606,12 @@
 
     move-result-object v2
 
-    :goto_3
+    :goto_2
     invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v3
 
-    if-eqz v3, :cond_4
+    if-eqz v3, :cond_2
 
     invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -632,14 +625,14 @@
 
     invoke-virtual {v1, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_3
+    goto :goto_2
 
-    :cond_4
+    :cond_2
     invoke-virtual {p1}, Lcom/google/android/datatransport/runtime/TransportContext;->shouldUploadClientHealthMetrics()Z
 
     move-result v2
 
-    if-eqz v2, :cond_5
+    if-eqz v2, :cond_3
 
     invoke-virtual {p0, v0}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->createMetricsEvent(Lcom/google/android/datatransport/runtime/backends/TransportBackend;)Lcom/google/android/datatransport/runtime/EventInternal;
 
@@ -647,7 +640,7 @@
 
     invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :cond_5
+    :cond_3
     invoke-static {}, Lcom/google/android/datatransport/runtime/backends/BackendRequest;->builder()Lcom/google/android/datatransport/runtime/backends/BackendRequest$Builder;
 
     move-result-object v2
@@ -672,9 +665,9 @@
 
     move-result-object v1
 
-    goto :goto_2
+    goto :goto_1
 
-    :goto_4
+    :goto_3
     invoke-virtual {v3}, Lcom/google/android/datatransport/runtime/backends/BackendResponse;->getStatus()Lcom/google/android/datatransport/runtime/backends/BackendResponse$Status;
 
     move-result-object v1
@@ -683,167 +676,180 @@
 
     const/4 v10, 0x1
 
-    if-ne v1, v2, :cond_6
+    if-ne v1, v2, :cond_4
 
     iget-object v0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
 
-    new-instance v1, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/d;
-
-    move-object v4, v1
+    new-instance v4, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/e;
 
     move-object v5, p0
 
     move-object v7, p1
 
-    invoke-direct/range {v4 .. v9}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/d;-><init>(Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;Ljava/lang/Iterable;Lcom/google/android/datatransport/runtime/TransportContext;J)V
+    invoke-direct/range {v4 .. v9}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/e;-><init>(Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;Ljava/lang/Iterable;Lcom/google/android/datatransport/runtime/TransportContext;J)V
 
-    invoke-interface {v0, v1}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
+    invoke-interface {v0, v4}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
 
-    iget-object p0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->workScheduler:Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/WorkScheduler;
+    iget-object p0, v5, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->workScheduler:Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/WorkScheduler;
 
     add-int/2addr p2, v10
 
-    invoke-interface {p0, p1, p2, v10}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/WorkScheduler;->schedule(Lcom/google/android/datatransport/runtime/TransportContext;IZ)V
+    invoke-interface {p0, v7, p2, v10}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/WorkScheduler;->schedule(Lcom/google/android/datatransport/runtime/TransportContext;IZ)V
 
     return-object v3
 
-    :cond_6
-    iget-object v1, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
+    :cond_4
+    move-object v5, p0
 
-    new-instance v2, LFd/b;
+    move-object v7, p1
 
-    invoke-direct {v2, p0, v6}, LFd/b;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    iget-object p0, v5, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
 
-    invoke-interface {v1, v2}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
+    new-instance p1, Lad/c;
+
+    invoke-direct {p1, v5, v6}, Lad/c;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-interface {p0, p1}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
 
     invoke-virtual {v3}, Lcom/google/android/datatransport/runtime/backends/BackendResponse;->getStatus()Lcom/google/android/datatransport/runtime/backends/BackendResponse$Status;
 
-    move-result-object v1
+    move-result-object p0
 
-    sget-object v2, Lcom/google/android/datatransport/runtime/backends/BackendResponse$Status;->OK:Lcom/google/android/datatransport/runtime/backends/BackendResponse$Status;
+    sget-object p1, Lcom/google/android/datatransport/runtime/backends/BackendResponse$Status;->OK:Lcom/google/android/datatransport/runtime/backends/BackendResponse$Status;
 
-    if-ne v1, v2, :cond_7
+    if-ne p0, p1, :cond_6
 
     invoke-virtual {v3}, Lcom/google/android/datatransport/runtime/backends/BackendResponse;->getNextRequestWaitMillis()J
 
-    move-result-wide v1
+    move-result-wide p0
 
-    invoke-static {v8, v9, v1, v2}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v8, v9, p0, p1}, Ljava/lang/Math;->max(JJ)J
 
-    move-result-wide v1
+    move-result-wide p0
 
-    invoke-virtual {p1}, Lcom/google/android/datatransport/runtime/TransportContext;->shouldUploadClientHealthMetrics()Z
+    invoke-virtual {v7}, Lcom/google/android/datatransport/runtime/TransportContext;->shouldUploadClientHealthMetrics()Z
 
-    move-result v4
+    move-result v1
 
-    if-eqz v4, :cond_0
+    if-eqz v1, :cond_5
 
-    iget-object v4, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
+    iget-object v1, v5, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
 
-    new-instance v5, LA/j2;
+    new-instance v2, LAc/r;
 
-    const/4 v6, 0x4
+    invoke-direct {v2, v5}, LAc/r;-><init>(Ljava/lang/Object;)V
 
-    invoke-direct {v5, p0, v6}, LA/j2;-><init>(Ljava/lang/Object;I)V
+    invoke-interface {v1, v2}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
 
-    invoke-interface {v4, v5}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
+    :cond_5
+    move-wide v8, p0
 
-    goto/16 :goto_0
+    goto :goto_5
 
-    :cond_7
+    :cond_6
     invoke-virtual {v3}, Lcom/google/android/datatransport/runtime/backends/BackendResponse;->getStatus()Lcom/google/android/datatransport/runtime/backends/BackendResponse$Status;
 
-    move-result-object v1
+    move-result-object p0
 
-    sget-object v2, Lcom/google/android/datatransport/runtime/backends/BackendResponse$Status;->INVALID_PAYLOAD:Lcom/google/android/datatransport/runtime/backends/BackendResponse$Status;
+    sget-object p1, Lcom/google/android/datatransport/runtime/backends/BackendResponse$Status;->INVALID_PAYLOAD:Lcom/google/android/datatransport/runtime/backends/BackendResponse$Status;
 
-    if-ne v1, v2, :cond_1
+    if-ne p0, p1, :cond_9
 
-    new-instance v1, Ljava/util/HashMap;
+    new-instance p0, Ljava/util/HashMap;
 
-    invoke-direct {v1}, Ljava/util/HashMap;-><init>()V
+    invoke-direct {p0}, Ljava/util/HashMap;-><init>()V
 
     invoke-interface {v6}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object v2
+    move-result-object p1
 
-    :goto_5
-    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+    :goto_4
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v4
+    move-result v1
 
-    if-eqz v4, :cond_9
+    if-eqz v1, :cond_8
 
-    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v1
 
-    check-cast v4, Lcom/google/android/datatransport/runtime/scheduling/persistence/PersistedEvent;
+    check-cast v1, Lcom/google/android/datatransport/runtime/scheduling/persistence/PersistedEvent;
 
-    invoke-virtual {v4}, Lcom/google/android/datatransport/runtime/scheduling/persistence/PersistedEvent;->getEvent()Lcom/google/android/datatransport/runtime/EventInternal;
+    invoke-virtual {v1}, Lcom/google/android/datatransport/runtime/scheduling/persistence/PersistedEvent;->getEvent()Lcom/google/android/datatransport/runtime/EventInternal;
 
-    move-result-object v4
+    move-result-object v1
 
-    invoke-virtual {v4}, Lcom/google/android/datatransport/runtime/EventInternal;->getTransportName()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/google/android/datatransport/runtime/EventInternal;->getTransportName()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v1
 
-    invoke-virtual {v1, v4}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+    invoke-virtual {p0, v1}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v2
 
-    if-nez v5, :cond_8
+    if-nez v2, :cond_7
 
     invoke-static {v10}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v5
+    move-result-object v2
 
-    invoke-virtual {v1, v4, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_5
+    goto :goto_4
+
+    :cond_7
+    invoke-virtual {p0, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Integer;
+
+    invoke-virtual {v2}, Ljava/lang/Integer;->intValue()I
+
+    move-result v2
+
+    add-int/2addr v2, v10
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-virtual {p0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_4
 
     :cond_8
-    invoke-virtual {v1, v4}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object p1, v5, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
 
-    move-result-object v5
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/filter/b;
 
-    check-cast v5, Ljava/lang/Integer;
+    const/4 v2, 0x1
 
-    invoke-virtual {v5}, Ljava/lang/Integer;->intValue()I
+    invoke-direct {v1, v2, v5, p0}, Lcom/android/camera2/compat/theme/custom/mm/filter/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    move-result v5
-
-    add-int/2addr v5, v10
-
-    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v5
-
-    invoke-virtual {v1, v4, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    goto :goto_5
+    invoke-interface {p1, v1}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
 
     :cond_9
-    iget-object v2, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
+    :goto_5
+    move-object p0, v5
 
-    new-instance v4, Lcom/android/camera/module/video/j;
+    move-object p1, v7
 
-    const/4 v5, 0x1
-
-    invoke-direct {v4, v5, p0, v1}, Lcom/android/camera/module/video/j;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
-    invoke-interface {v2, v4}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
-
-    goto/16 :goto_1
+    goto/16 :goto_0
 
     :cond_a
-    iget-object p2, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
+    move-object v5, p0
 
-    new-instance v0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/a;
+    move-object v7, p1
 
-    invoke-direct {v0, p0, p1, v8, v9}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/a;-><init>(Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;Lcom/google/android/datatransport/runtime/TransportContext;J)V
+    iget-object p0, v5, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->guard:Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;
 
-    invoke-interface {p2, v0}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
+    new-instance p1, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/a;
+
+    invoke-direct {p1, v5, v7, v8, v9}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/a;-><init>(Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;Lcom/google/android/datatransport/runtime/TransportContext;J)V
+
+    invoke-interface {p0, p1}, Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard;->runCriticalSection(Lcom/google/android/datatransport/runtime/synchronization/SynchronizationGuard$CriticalSection;)Ljava/lang/Object;
 
     return-object v3
 .end method

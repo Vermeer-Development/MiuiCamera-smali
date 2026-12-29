@@ -332,7 +332,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;ILandroid/util/AttributeSet;)V
-    .locals 22
+    .locals 20
     .param p2    # Landroid/util/AttributeSet;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -500,15 +500,15 @@
 
     move v15, v12
 
+    move v2, v13
+
     move v11, v6
 
     move v12, v9
 
-    move v6, v13
+    move v13, v10
 
     move v9, v3
-
-    move v13, v10
 
     move v10, v4
 
@@ -529,9 +529,9 @@
 
     move v15, v14
 
-    move v6, v8
+    move v2, v8
 
-    move v9, v6
+    move v9, v2
 
     move v10, v9
 
@@ -543,9 +543,9 @@
     :goto_0
     invoke-static/range {p1 .. p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-virtual {v2, v1, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
+    invoke-virtual {v3, v1, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
 
     const/high16 v1, 0x40000
 
@@ -553,202 +553,202 @@
     invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->setDescendantFocusability(I)V
 
     .line 38
-    new-instance v4, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;
+    new-instance v1, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;
 
     const/4 v3, 0x0
 
-    invoke-direct {v4, v0, v3}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;-><init>(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$1;)V
+    invoke-direct {v1, v0, v3}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;-><init>(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$1;)V
 
-    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->componentListener:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;
+    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->componentListener:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$ComponentListener;
 
     .line 39
-    new-instance v1, Ljava/util/concurrent/CopyOnWriteArrayList;
+    new-instance v4, Ljava/util/concurrent/CopyOnWriteArrayList;
 
-    invoke-direct {v1}, Ljava/util/concurrent/CopyOnWriteArrayList;-><init>()V
+    invoke-direct {v4}, Ljava/util/concurrent/CopyOnWriteArrayList;-><init>()V
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->visibilityListeners:Ljava/util/concurrent/CopyOnWriteArrayList;
+    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->visibilityListeners:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     .line 40
-    new-instance v1, Lcom/google/android/exoplayer2/Timeline$Period;
+    new-instance v4, Lcom/google/android/exoplayer2/Timeline$Period;
 
-    invoke-direct {v1}, Lcom/google/android/exoplayer2/Timeline$Period;-><init>()V
+    invoke-direct {v4}, Lcom/google/android/exoplayer2/Timeline$Period;-><init>()V
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->period:Lcom/google/android/exoplayer2/Timeline$Period;
+    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
     .line 41
-    new-instance v1, Lcom/google/android/exoplayer2/Timeline$Window;
+    new-instance v4, Lcom/google/android/exoplayer2/Timeline$Window;
 
-    invoke-direct {v1}, Lcom/google/android/exoplayer2/Timeline$Window;-><init>()V
+    invoke-direct {v4}, Lcom/google/android/exoplayer2/Timeline$Window;-><init>()V
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->window:Lcom/google/android/exoplayer2/Timeline$Window;
+    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->window:Lcom/google/android/exoplayer2/Timeline$Window;
 
     .line 42
-    new-instance v1, Ljava/lang/StringBuilder;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->formatBuilder:Ljava/lang/StringBuilder;
+    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->formatBuilder:Ljava/lang/StringBuilder;
 
     .line 43
-    new-instance v2, Ljava/util/Formatter;
+    new-instance v6, Ljava/util/Formatter;
 
     invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
 
     move-result-object v3
 
-    invoke-direct {v2, v1, v3}, Ljava/util/Formatter;-><init>(Ljava/lang/Appendable;Ljava/util/Locale;)V
+    invoke-direct {v6, v4, v3}, Ljava/util/Formatter;-><init>(Ljava/lang/Appendable;Ljava/util/Locale;)V
 
-    iput-object v2, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->formatter:Ljava/util/Formatter;
+    iput-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->formatter:Ljava/util/Formatter;
 
     .line 44
-    new-array v1, v7, [J
+    new-array v3, v7, [J
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
 
     .line 45
-    new-array v1, v7, [Z
+    new-array v3, v7, [Z
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
 
     .line 46
-    new-array v1, v7, [J
+    new-array v3, v7, [J
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->extraAdGroupTimesMs:[J
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->extraAdGroupTimesMs:[J
 
     .line 47
-    new-array v1, v7, [Z
+    new-array v3, v7, [Z
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->extraPlayedAdGroups:[Z
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->extraPlayedAdGroups:[Z
 
     .line 48
-    new-instance v1, LA3/k2;
+    new-instance v3, LC/a1;
 
-    const/16 v2, 0x15
+    const/16 v4, 0x11
 
-    invoke-direct {v1, v0, v2}, LA3/k2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, v0, v4}, LC/a1;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->updateProgressAction:Ljava/lang/Runnable;
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->updateProgressAction:Ljava/lang/Runnable;
 
     .line 49
-    sget v1, Lcom/google/android/exoplayer2/ui/R$id;->exo_duration:I
+    sget v3, Lcom/google/android/exoplayer2/ui/R$id;->exo_duration:I
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v3
 
-    check-cast v1, Landroid/widget/TextView;
+    check-cast v3, Landroid/widget/TextView;
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->durationView:Landroid/widget/TextView;
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->durationView:Landroid/widget/TextView;
 
     .line 50
-    sget v1, Lcom/google/android/exoplayer2/ui/R$id;->exo_position:I
+    sget v3, Lcom/google/android/exoplayer2/ui/R$id;->exo_position:I
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v3
 
-    check-cast v1, Landroid/widget/TextView;
+    check-cast v3, Landroid/widget/TextView;
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->positionView:Landroid/widget/TextView;
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->positionView:Landroid/widget/TextView;
 
     .line 51
-    sget v1, Lcom/google/android/exoplayer2/ui/R$id;->exo_subtitle:I
+    sget v3, Lcom/google/android/exoplayer2/ui/R$id;->exo_subtitle:I
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v3
 
-    check-cast v1, Landroid/widget/ImageView;
+    check-cast v3, Landroid/widget/ImageView;
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->subtitleButton:Landroid/widget/ImageView;
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->subtitleButton:Landroid/widget/ImageView;
 
-    if-eqz v1, :cond_1
+    if-eqz v3, :cond_1
 
     .line 52
-    invoke-virtual {v1, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v3, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 53
     :cond_1
-    sget v1, Lcom/google/android/exoplayer2/ui/R$id;->exo_fullscreen:I
+    sget v3, Lcom/google/android/exoplayer2/ui/R$id;->exo_fullscreen:I
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v3
 
-    check-cast v1, Landroid/widget/ImageView;
+    check-cast v3, Landroid/widget/ImageView;
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->fullScreenButton:Landroid/widget/ImageView;
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->fullScreenButton:Landroid/widget/ImageView;
 
     .line 54
-    new-instance v2, LJ2/b;
+    new-instance v4, LZ1/j;
 
-    const/4 v3, 0x5
+    const/4 v6, 0x1
 
-    invoke-direct {v2, v0, v3}, LJ2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v4, v0, v6}, LZ1/j;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v1, v2}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->initializeFullScreenButton(Landroid/view/View;Landroid/view/View$OnClickListener;)V
+    invoke-static {v3, v4}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->initializeFullScreenButton(Landroid/view/View;Landroid/view/View$OnClickListener;)V
 
     .line 55
-    sget v1, Lcom/google/android/exoplayer2/ui/R$id;->exo_minimal_fullscreen:I
+    sget v3, Lcom/google/android/exoplayer2/ui/R$id;->exo_minimal_fullscreen:I
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v3
 
-    check-cast v1, Landroid/widget/ImageView;
+    check-cast v3, Landroid/widget/ImageView;
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->minimalFullScreenButton:Landroid/widget/ImageView;
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->minimalFullScreenButton:Landroid/widget/ImageView;
 
     .line 56
-    new-instance v2, LJ2/b;
+    new-instance v4, LZ1/j;
 
-    invoke-direct {v2, v0, v3}, LJ2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v4, v0, v6}, LZ1/j;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v1, v2}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->initializeFullScreenButton(Landroid/view/View;Landroid/view/View$OnClickListener;)V
+    invoke-static {v3, v4}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->initializeFullScreenButton(Landroid/view/View;Landroid/view/View$OnClickListener;)V
 
     .line 57
-    sget v1, Lcom/google/android/exoplayer2/ui/R$id;->exo_settings:I
+    sget v3, Lcom/google/android/exoplayer2/ui/R$id;->exo_settings:I
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v3
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsButton:Landroid/view/View;
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsButton:Landroid/view/View;
 
-    if-eqz v1, :cond_2
+    if-eqz v3, :cond_2
 
     .line 58
-    invoke-virtual {v1, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v3, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 59
     :cond_2
-    sget v1, Lcom/google/android/exoplayer2/ui/R$id;->exo_playback_speed:I
+    sget v3, Lcom/google/android/exoplayer2/ui/R$id;->exo_playback_speed:I
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v3
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playbackSpeedButton:Landroid/view/View;
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playbackSpeedButton:Landroid/view/View;
 
-    if-eqz v1, :cond_3
+    if-eqz v3, :cond_3
 
     .line 60
-    invoke-virtual {v1, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v3, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 61
     :cond_3
-    sget v1, Lcom/google/android/exoplayer2/ui/R$id;->exo_audio_track:I
+    sget v3, Lcom/google/android/exoplayer2/ui/R$id;->exo_audio_track:I
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v3
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->audioTrackButton:Landroid/view/View;
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->audioTrackButton:Landroid/view/View;
 
-    if-eqz v1, :cond_4
+    if-eqz v3, :cond_4
 
     .line 62
-    invoke-virtual {v1, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v3, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 63
     :cond_4
@@ -756,84 +756,78 @@
 
     invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v4
 
-    check-cast v1, Lcom/google/android/exoplayer2/ui/TimeBar;
+    check-cast v4, Lcom/google/android/exoplayer2/ui/TimeBar;
 
     .line 64
-    sget v2, Lcom/google/android/exoplayer2/ui/R$id;->exo_progress_placeholder:I
+    sget v6, Lcom/google/android/exoplayer2/ui/R$id;->exo_progress_placeholder:I
 
-    invoke-virtual {v0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v0, v6}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v2
+    move-result-object v6
 
-    if-eqz v1, :cond_5
+    if-eqz v4, :cond_5
 
     .line 65
-    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->timeBar:Lcom/google/android/exoplayer2/ui/TimeBar;
+    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->timeBar:Lcom/google/android/exoplayer2/ui/TimeBar;
 
-    move-object/from16 v20, v4
+    move-object v7, v1
 
-    move/from16 v21, v6
-
-    const/4 v8, 0x0
+    move/from16 v19, v2
 
     goto :goto_1
 
     :cond_5
-    if-eqz v2, :cond_6
+    if-eqz v6, :cond_6
+
+    move-object v4, v1
 
     .line 66
     new-instance v1, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;
 
-    sget v16, Lcom/google/android/exoplayer2/ui/R$style;->ExoStyledControls_TimeBar:I
+    move-object/from16 v16, v6
 
-    const/16 v17, 0x0
+    sget v6, Lcom/google/android/exoplayer2/ui/R$style;->ExoStyledControls_TimeBar:I
 
-    const/16 v18, 0x0
+    move/from16 v17, v3
 
-    move-object/from16 p3, v1
+    const/4 v3, 0x0
 
-    move-object/from16 v19, v2
+    move-object/from16 v18, v4
+
+    const/4 v4, 0x0
+
+    move/from16 v19, v2
+
+    move-object/from16 p3, v16
+
+    move/from16 v8, v17
+
+    move-object/from16 v7, v18
 
     move-object/from16 v2, p1
-
-    move v7, v3
-
-    const/4 v8, 0x0
-
-    move-object/from16 v3, v17
-
-    move-object/from16 v20, v4
-
-    move/from16 v4, v18
-
-    move-object/from16 v5, p4
-
-    move/from16 v21, v6
-
-    move/from16 v6, v16
 
     invoke-direct/range {v1 .. v6}, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;ILandroid/util/AttributeSet;I)V
 
     .line 67
-    invoke-virtual {v1, v7}, Landroid/view/View;->setId(I)V
+    invoke-virtual {v1, v8}, Landroid/view/View;->setId(I)V
 
     .line 68
-    invoke-virtual/range {v19 .. v19}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual/range {p3 .. p3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v2
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 69
-    invoke-virtual/range {v19 .. v19}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual/range {p3 .. p3}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v2
 
     check-cast v2, Landroid/view/ViewGroup;
 
-    move-object/from16 v3, v19
+    move-object/from16 v3, p3
 
     .line 70
     invoke-virtual {v2, v3}, Landroid/view/ViewGroup;->indexOfChild(Landroid/view/View;)I
@@ -852,25 +846,23 @@
     goto :goto_1
 
     :cond_6
-    move-object/from16 v20, v4
+    move-object v7, v1
 
-    move/from16 v21, v6
+    move/from16 v19, v2
 
-    const/4 v8, 0x0
+    const/4 v1, 0x0
 
     .line 74
-    iput-object v8, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->timeBar:Lcom/google/android/exoplayer2/ui/TimeBar;
+    iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->timeBar:Lcom/google/android/exoplayer2/ui/TimeBar;
 
     .line 75
     :goto_1
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->timeBar:Lcom/google/android/exoplayer2/ui/TimeBar;
 
-    move-object/from16 v2, v20
-
     if-eqz v1, :cond_7
 
     .line 76
-    invoke-interface {v1, v2}, Lcom/google/android/exoplayer2/ui/TimeBar;->addListener(Lcom/google/android/exoplayer2/ui/TimeBar$OnScrubListener;)V
+    invoke-interface {v1, v7}, Lcom/google/android/exoplayer2/ui/TimeBar;->addListener(Lcom/google/android/exoplayer2/ui/TimeBar$OnScrubListener;)V
 
     .line 77
     :cond_7
@@ -885,7 +877,7 @@
     if-eqz v1, :cond_8
 
     .line 78
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v1, v7}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 79
     :cond_8
@@ -900,7 +892,7 @@
     if-eqz v1, :cond_9
 
     .line 80
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v1, v7}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 81
     :cond_9
@@ -915,108 +907,108 @@
     if-eqz v1, :cond_a
 
     .line 82
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v1, v7}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 83
     :cond_a
     sget v1, Lcom/google/android/exoplayer2/ui/R$font;->roboto_medium_numbers:I
 
-    move-object/from16 v3, p1
+    move-object/from16 v2, p1
 
-    invoke-static {v3, v1}, Landroidx/core/content/res/ResourcesCompat;->getFont(Landroid/content/Context;I)Landroid/graphics/Typeface;
+    invoke-static {v2, v1}, Landroidx/core/content/res/ResourcesCompat;->getFont(Landroid/content/Context;I)Landroid/graphics/Typeface;
 
     move-result-object v1
 
     .line 84
-    sget v4, Lcom/google/android/exoplayer2/ui/R$id;->exo_rew:I
+    sget v3, Lcom/google/android/exoplayer2/ui/R$id;->exo_rew:I
+
+    invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    if-nez v3, :cond_b
+
+    .line 85
+    sget v4, Lcom/google/android/exoplayer2/ui/R$id;->exo_rew_with_amount:I
 
     invoke-virtual {v0, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v4
 
-    if-nez v4, :cond_b
-
-    .line 85
-    sget v5, Lcom/google/android/exoplayer2/ui/R$id;->exo_rew_with_amount:I
-
-    invoke-virtual {v0, v5}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v5
-
-    check-cast v5, Landroid/widget/TextView;
+    check-cast v4, Landroid/widget/TextView;
 
     goto :goto_2
 
     :cond_b
-    move-object v5, v8
+    const/4 v4, 0x0
 
     :goto_2
-    iput-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->rewindButtonTextView:Landroid/widget/TextView;
+    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->rewindButtonTextView:Landroid/widget/TextView;
 
-    if-eqz v5, :cond_c
+    if-eqz v4, :cond_c
 
     .line 86
-    invoke-virtual {v5, v1}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+    invoke-virtual {v4, v1}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
     :cond_c
-    if-nez v4, :cond_d
+    if-nez v3, :cond_d
 
-    move-object v4, v5
+    move-object v3, v4
 
     .line 87
     :cond_d
-    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->rewindButton:Landroid/view/View;
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->rewindButton:Landroid/view/View;
 
-    if-eqz v4, :cond_e
+    if-eqz v3, :cond_e
 
     .line 88
-    invoke-virtual {v4, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v3, v7}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 89
     :cond_e
-    sget v4, Lcom/google/android/exoplayer2/ui/R$id;->exo_ffwd:I
+    sget v3, Lcom/google/android/exoplayer2/ui/R$id;->exo_ffwd:I
+
+    invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    if-nez v3, :cond_f
+
+    .line 90
+    sget v4, Lcom/google/android/exoplayer2/ui/R$id;->exo_ffwd_with_amount:I
 
     invoke-virtual {v0, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v4
 
-    if-nez v4, :cond_f
-
-    .line 90
-    sget v5, Lcom/google/android/exoplayer2/ui/R$id;->exo_ffwd_with_amount:I
-
-    invoke-virtual {v0, v5}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v5
-
-    check-cast v5, Landroid/widget/TextView;
+    check-cast v4, Landroid/widget/TextView;
 
     goto :goto_3
 
     :cond_f
-    move-object v5, v8
+    const/4 v4, 0x0
 
     :goto_3
-    iput-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->fastForwardButtonTextView:Landroid/widget/TextView;
+    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->fastForwardButtonTextView:Landroid/widget/TextView;
 
-    if-eqz v5, :cond_10
+    if-eqz v4, :cond_10
 
     .line 91
-    invoke-virtual {v5, v1}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+    invoke-virtual {v4, v1}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
     :cond_10
-    if-nez v4, :cond_11
+    if-nez v3, :cond_11
 
-    move-object v4, v5
+    move-object v3, v4
 
     .line 92
     :cond_11
-    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->fastForwardButton:Landroid/view/View;
+    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->fastForwardButton:Landroid/view/View;
 
-    if-eqz v4, :cond_12
+    if-eqz v3, :cond_12
 
     .line 93
-    invoke-virtual {v4, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v3, v7}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 94
     :cond_12
@@ -1033,113 +1025,113 @@
     if-eqz v1, :cond_13
 
     .line 95
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v1, v7}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 96
     :cond_13
-    sget v5, Lcom/google/android/exoplayer2/ui/R$id;->exo_shuffle:I
+    sget v4, Lcom/google/android/exoplayer2/ui/R$id;->exo_shuffle:I
+
+    invoke-virtual {v0, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v4
+
+    check-cast v4, Landroid/widget/ImageView;
+
+    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->shuffleButton:Landroid/widget/ImageView;
+
+    if-eqz v4, :cond_14
+
+    .line 97
+    invoke-virtual {v4, v7}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    .line 98
+    :cond_14
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v5
+
+    iput-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->resources:Landroid/content/res/Resources;
+
+    .line 99
+    sget v6, Lcom/google/android/exoplayer2/ui/R$integer;->exo_media_button_opacity_percentage_enabled:I
+
+    .line 100
+    invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getInteger(I)I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    const/high16 v6, 0x42c80000    # 100.0f
+
+    div-float/2addr v5, v6
+
+    iput v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->buttonAlphaEnabled:F
+
+    .line 101
+    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->resources:Landroid/content/res/Resources;
+
+    sget v8, Lcom/google/android/exoplayer2/ui/R$integer;->exo_media_button_opacity_percentage_disabled:I
+
+    .line 102
+    invoke-virtual {v5, v8}, Landroid/content/res/Resources;->getInteger(I)I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    div-float/2addr v5, v6
+
+    iput v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->buttonAlphaDisabled:F
+
+    .line 103
+    sget v5, Lcom/google/android/exoplayer2/ui/R$id;->exo_vr:I
 
     invoke-virtual {v0, v5}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v5
 
-    check-cast v5, Landroid/widget/ImageView;
+    iput-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->vrButton:Landroid/view/View;
 
-    iput-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->shuffleButton:Landroid/widget/ImageView;
+    if-eqz v5, :cond_15
 
-    if-eqz v5, :cond_14
-
-    .line 97
-    invoke-virtual {v5, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    .line 98
-    :cond_14
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v6
-
-    iput-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->resources:Landroid/content/res/Resources;
-
-    .line 99
-    sget v7, Lcom/google/android/exoplayer2/ui/R$integer;->exo_media_button_opacity_percentage_enabled:I
-
-    .line 100
-    invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getInteger(I)I
-
-    move-result v6
-
-    int-to-float v6, v6
-
-    const/high16 v7, 0x42c80000    # 100.0f
-
-    div-float/2addr v6, v7
-
-    iput v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->buttonAlphaEnabled:F
-
-    .line 101
-    iget-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->resources:Landroid/content/res/Resources;
-
-    sget v8, Lcom/google/android/exoplayer2/ui/R$integer;->exo_media_button_opacity_percentage_disabled:I
-
-    .line 102
-    invoke-virtual {v6, v8}, Landroid/content/res/Resources;->getInteger(I)I
-
-    move-result v6
-
-    int-to-float v6, v6
-
-    div-float/2addr v6, v7
-
-    iput v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->buttonAlphaDisabled:F
-
-    .line 103
-    sget v6, Lcom/google/android/exoplayer2/ui/R$id;->exo_vr:I
-
-    invoke-virtual {v0, v6}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v6
-
-    iput-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->vrButton:Landroid/view/View;
-
-    if-eqz v6, :cond_15
-
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
     .line 104
-    invoke-direct {v0, v7, v6}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->updateButton(ZLandroid/view/View;)V
+    invoke-direct {v0, v6, v5}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->updateButton(ZLandroid/view/View;)V
 
     .line 105
     :cond_15
-    new-instance v7, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
+    new-instance v6, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
 
-    invoke-direct {v7, v0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;-><init>(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;)V
+    invoke-direct {v6, v0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;-><init>(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;)V
 
-    iput-object v7, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->controlViewLayoutManager:Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
+    iput-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->controlViewLayoutManager:Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
 
-    move/from16 v8, v21
+    move/from16 v8, v19
 
     .line 106
-    invoke-virtual {v7, v8}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->setAnimationEnabled(Z)V
+    invoke-virtual {v6, v8}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->setAnimationEnabled(Z)V
 
     .line 107
-    iget-object v7, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->resources:Landroid/content/res/Resources;
+    iget-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->resources:Landroid/content/res/Resources;
 
     sget v8, Lcom/google/android/exoplayer2/ui/R$string;->exo_controls_playback_speed:I
 
     .line 108
-    invoke-virtual {v7, v8}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+    invoke-virtual {v6, v8}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v6
 
     .line 109
     iget-object v8, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->resources:Landroid/content/res/Resources;
 
-    sget v3, Lcom/google/android/exoplayer2/ui/R$drawable;->exo_styled_controls_speed:I
+    sget v2, Lcom/google/android/exoplayer2/ui/R$drawable;->exo_styled_controls_speed:I
 
     .line 110
-    invoke-virtual {v8, v3}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v8, v2}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v3
+    move-result-object v2
 
     .line 111
     iget-object v8, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->resources:Landroid/content/res/Resources;
@@ -1153,37 +1145,37 @@
 
     move-result-object v1
 
-    filled-new-array {v7, v1}, [Ljava/lang/String;
+    filled-new-array {v6, v1}, [Ljava/lang/String;
 
     move-result-object v1
 
     .line 113
-    iget-object v7, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->resources:Landroid/content/res/Resources;
+    iget-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->resources:Landroid/content/res/Resources;
 
     sget v8, Lcom/google/android/exoplayer2/ui/R$drawable;->exo_styled_controls_audiotrack:I
 
     .line 114
-    invoke-virtual {v7, v8}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v6, v8}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v7
+    move-result-object v6
 
-    filled-new-array {v3, v7}, [Landroid/graphics/drawable/Drawable;
+    filled-new-array {v2, v6}, [Landroid/graphics/drawable/Drawable;
 
-    move-result-object v3
+    move-result-object v2
 
     .line 115
-    new-instance v7, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$SettingsAdapter;
+    new-instance v6, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$SettingsAdapter;
 
-    invoke-direct {v7, v0, v1, v3}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$SettingsAdapter;-><init>(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;[Ljava/lang/String;[Landroid/graphics/drawable/Drawable;)V
+    invoke-direct {v6, v0, v1, v2}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$SettingsAdapter;-><init>(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;[Ljava/lang/String;[Landroid/graphics/drawable/Drawable;)V
 
-    iput-object v7, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsAdapter:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$SettingsAdapter;
+    iput-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsAdapter:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$SettingsAdapter;
 
     .line 116
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->resources:Landroid/content/res/Resources;
 
-    sget v3, Lcom/google/android/exoplayer2/ui/R$dimen;->exo_settings_offset:I
+    sget v2, Lcom/google/android/exoplayer2/ui/R$dimen;->exo_settings_offset:I
 
-    invoke-virtual {v1, v3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v1
 
@@ -1194,12 +1186,12 @@
 
     move-result-object v1
 
-    sget v3, Lcom/google/android/exoplayer2/ui/R$layout;->exo_styled_settings_list:I
+    sget v2, Lcom/google/android/exoplayer2/ui/R$layout;->exo_styled_settings_list:I
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
     .line 118
-    invoke-virtual {v1, v3, v7}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
+    invoke-virtual {v1, v2, v6}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
 
     move-result-object v1
 
@@ -1208,72 +1200,72 @@
     iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsView:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 119
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsAdapter:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$SettingsAdapter;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsAdapter:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$SettingsAdapter;
 
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+    invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
     .line 120
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsView:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v3, Landroidx/recyclerview/widget/LinearLayoutManager;
+    new-instance v2, Landroidx/recyclerview/widget/LinearLayoutManager;
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v7
+    move-result-object v6
 
-    invoke-direct {v3, v7}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;)V
+    invoke-direct {v2, v6}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+    invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
     .line 121
     new-instance v1, Landroid/widget/PopupWindow;
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsView:Landroidx/recyclerview/widget/RecyclerView;
 
-    const/4 v7, -0x2
+    const/4 v6, -0x2
 
     const/4 v8, 0x1
 
-    invoke-direct {v1, v3, v7, v7, v8}, Landroid/widget/PopupWindow;-><init>(Landroid/view/View;IIZ)V
+    invoke-direct {v1, v2, v6, v6, v8}, Landroid/widget/PopupWindow;-><init>(Landroid/view/View;IIZ)V
 
     iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsWindow:Landroid/widget/PopupWindow;
 
     .line 122
-    sget v3, Lcom/google/android/exoplayer2/util/Util;->SDK_INT:I
+    sget v2, Lcom/google/android/exoplayer2/util/Util;->SDK_INT:I
 
-    const/16 v7, 0x17
+    const/16 v6, 0x17
 
-    if-ge v3, v7, :cond_16
+    if-ge v2, v6, :cond_16
 
     .line 123
-    new-instance v3, Landroid/graphics/drawable/ColorDrawable;
+    new-instance v2, Landroid/graphics/drawable/ColorDrawable;
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
-    invoke-direct {v3, v7}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
+    invoke-direct {v2, v6}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
 
-    invoke-virtual {v1, v3}, Landroid/widget/PopupWindow;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v1, v2}, Landroid/widget/PopupWindow;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
     goto :goto_4
 
     :cond_16
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
     .line 124
     :goto_4
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsWindow:Landroid/widget/PopupWindow;
 
-    invoke-virtual {v1, v2}, Landroid/widget/PopupWindow;->setOnDismissListener(Landroid/widget/PopupWindow$OnDismissListener;)V
+    invoke-virtual {v1, v7}, Landroid/widget/PopupWindow;->setOnDismissListener(Landroid/widget/PopupWindow$OnDismissListener;)V
 
-    const/4 v1, 0x1
+    const/4 v8, 0x1
 
     .line 125
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->needToHideBars:Z
+    iput-boolean v8, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->needToHideBars:Z
 
     .line 126
     new-instance v1, Lcom/google/android/exoplayer2/ui/DefaultTrackNameProvider;
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object v2
 
@@ -1348,16 +1340,16 @@
 
     iget-object v2, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->resources:Landroid/content/res/Resources;
 
-    sget v3, Lcom/google/android/exoplayer2/ui/R$array;->exo_controls_playback_speeds:I
+    sget v7, Lcom/google/android/exoplayer2/ui/R$array;->exo_controls_playback_speeds:I
 
     .line 136
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+    invoke-virtual {v2, v7}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
 
     move-result-object v2
 
-    sget-object v3, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->PLAYBACK_SPEEDS:[F
+    sget-object v7, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->PLAYBACK_SPEEDS:[F
 
-    invoke-direct {v1, v0, v2, v3}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$PlaybackSpeedAdapter;-><init>(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;[Ljava/lang/String;[F)V
+    invoke-direct {v1, v0, v2, v7}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$PlaybackSpeedAdapter;-><init>(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;[Ljava/lang/String;[F)V
 
     iput-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playbackSpeedAdapter:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$PlaybackSpeedAdapter;
 
@@ -1534,14 +1526,14 @@
     .line 159
     iget-object v2, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->controlViewLayoutManager:Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
 
-    const/4 v3, 0x1
+    const/4 v8, 0x1
 
-    invoke-virtual {v2, v1, v3}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->setShowButton(Landroid/view/View;Z)V
+    invoke-virtual {v2, v1, v8}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->setShowButton(Landroid/view/View;Z)V
 
     .line 160
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->controlViewLayoutManager:Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
 
-    invoke-virtual {v1, v4, v10}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->setShowButton(Landroid/view/View;Z)V
+    invoke-virtual {v1, v3, v10}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->setShowButton(Landroid/view/View;Z)V
 
     .line 161
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->controlViewLayoutManager:Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
@@ -1567,7 +1559,7 @@
     .line 164
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->controlViewLayoutManager:Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
 
-    invoke-virtual {v1, v5, v13}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->setShowButton(Landroid/view/View;Z)V
+    invoke-virtual {v1, v4, v13}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->setShowButton(Landroid/view/View;Z)V
 
     .line 165
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->controlViewLayoutManager:Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
@@ -1579,7 +1571,7 @@
     .line 166
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->controlViewLayoutManager:Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
 
-    invoke-virtual {v1, v6, v15}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->setShowButton(Landroid/view/View;Z)V
+    invoke-virtual {v1, v5, v15}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->setShowButton(Landroid/view/View;Z)V
 
     .line 167
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->controlViewLayoutManager:Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
@@ -1588,16 +1580,19 @@
 
     if-eqz v2, :cond_17
 
+    move v7, v8
+
+    :goto_5
     move-object/from16 v2, p3
 
-    move v7, v3
+    goto :goto_6
+
+    :cond_17
+    move v7, v6
 
     goto :goto_5
 
-    :cond_17
-    move-object/from16 v2, p3
-
-    :goto_5
+    :goto_6
     invoke-virtual {v1, v2, v7}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->setShowButton(Landroid/view/View;Z)V
 
     .line 168
@@ -2081,13 +2076,12 @@
     :cond_0
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->dispatchPause(Lcom/google/android/exoplayer2/Player;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->dispatchPlay(Lcom/google/android/exoplayer2/Player;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -2346,7 +2340,7 @@
 
     invoke-virtual {v1, p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TextTrackSelectionAdapter;->init(Ljava/util/List;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->textTrackSelectionAdapter:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TextTrackSelectionAdapter;
@@ -2424,13 +2418,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2441,7 +2434,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-boolean p1, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->isFullScreen:Z
@@ -2469,6 +2462,7 @@
     invoke-interface {p1, p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$OnFullScreenModeChangedListener;->onFullScreenModeChanged(Z)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -2549,7 +2543,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->displaySettingsWindow(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x1
@@ -2560,14 +2554,13 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->displaySettingsWindow(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->settingsWindow:Landroid/widget/PopupWindow;
 
     invoke-virtual {p0}, Landroid/widget/PopupWindow;->dismiss()V
 
-    :goto_0
     return-void
 .end method
 
@@ -2704,13 +2697,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method private updateButton(ZLandroid/view/View;)V
@@ -2824,7 +2816,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p2, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->fullScreenEnterDrawable:Landroid/graphics/drawable/Drawable;
@@ -2835,7 +2827,6 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2857,14 +2848,13 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/16 p1, 0x8
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3021,7 +3011,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playPauseButton:Landroid/view/View;
@@ -3256,7 +3246,7 @@
 
     invoke-virtual {p0, v2, v0, v1}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_3
+    return-void
 
     :cond_8
     const/4 v0, 0x4
@@ -3357,7 +3347,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     iget-object v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->repeatToggleButton:Landroid/widget/ImageView;
@@ -3372,7 +3362,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     iget-object v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->repeatToggleButton:Landroid/widget/ImageView;
@@ -3548,7 +3538,7 @@
 
     invoke-direct {p0, v2, v0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->updateButton(ZLandroid/view/View;)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     if-nez v1, :cond_2
@@ -3569,7 +3559,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_2
+    return-void
 
     :cond_2
     const/4 v0, 0x1
@@ -3633,6 +3623,8 @@
     :cond_0
     iget-boolean v2, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->showMultiWindowTimeBar:Z
 
+    const/4 v3, 0x0
+
     const/4 v4, 0x1
 
     if-eqz v2, :cond_1
@@ -3654,7 +3646,7 @@
     goto :goto_0
 
     :cond_1
-    const/4 v2, 0x0
+    move v2, v3
 
     :goto_0
     iput-boolean v2, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->multiWindowTimeBar:Z
@@ -3681,7 +3673,7 @@
 
     if-eqz v7, :cond_2
 
-    const/4 v8, 0x0
+    move v8, v3
 
     goto :goto_1
 
@@ -3703,9 +3695,9 @@
     move v7, v1
 
     :goto_2
-    move-wide v9, v5
+    move v11, v3
 
-    const/4 v11, 0x0
+    move-wide v9, v5
 
     :goto_3
     if-gt v8, v7, :cond_d
@@ -3739,7 +3731,7 @@
 
     invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
-    goto/16 :goto_8
+    goto/16 :goto_9
 
     :cond_5
     iget v12, v12, Lcom/google/android/exoplayer2/Timeline$Window;->firstPeriodIndex:I
@@ -3784,155 +3776,168 @@
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    iget-wide v3, v4, Lcom/google/android/exoplayer2/Timeline$Period;->durationUs:J
+    move-wide/from16 v19, v5
 
-    cmp-long v17, v3, v15
+    iget-wide v5, v4, Lcom/google/android/exoplayer2/Timeline$Period;->durationUs:J
 
-    if-nez v17, :cond_6
+    cmp-long v4, v5, v15
 
-    goto :goto_7
+    if-nez v4, :cond_6
+
+    goto :goto_8
 
     :cond_6
-    move-wide/from16 v17, v3
-
-    :cond_7
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->period:Lcom/google/android/exoplayer2/Timeline$Period;
-
-    invoke-virtual {v3}, Lcom/google/android/exoplayer2/Timeline$Period;->getPositionInWindowUs()J
-
-    move-result-wide v3
-
-    add-long v3, v3, v17
-
-    cmp-long v17, v3, v5
-
-    if-ltz v17, :cond_a
-
-    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
-
-    array-length v6, v5
-
-    if-ne v11, v6, :cond_9
-
-    array-length v6, v5
-
-    if-nez v6, :cond_8
-
-    const/4 v6, 0x1
+    move-wide/from16 v17, v5
 
     goto :goto_6
 
-    :cond_8
-    array-length v6, v5
-
-    mul-int/lit8 v6, v6, 0x2
+    :cond_7
+    move-wide/from16 v19, v5
 
     :goto_6
-    invoke-static {v5, v6}, Ljava/util/Arrays;->copyOf([JI)[J
-
-    move-result-object v5
-
-    iput-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
-
-    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
-
-    invoke-static {v5, v6}, Ljava/util/Arrays;->copyOf([ZI)[Z
-
-    move-result-object v5
-
-    iput-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
-
-    :cond_9
-    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
-
-    add-long/2addr v3, v9
-
-    invoke-static {v3, v4}, Lcom/google/android/exoplayer2/util/Util;->usToMs(J)J
-
-    move-result-wide v3
-
-    aput-wide v3, v5, v11
-
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
-
     iget-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    invoke-virtual {v4, v13}, Lcom/google/android/exoplayer2/Timeline$Period;->hasPlayedAdGroup(I)Z
+    invoke-virtual {v4}, Lcom/google/android/exoplayer2/Timeline$Period;->getPositionInWindowUs()J
 
-    move-result v4
+    move-result-wide v4
 
-    aput-boolean v4, v3, v11
+    add-long v4, v4, v17
+
+    cmp-long v6, v4, v19
+
+    if-ltz v6, :cond_a
+
+    iget-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
+
+    array-length v15, v6
+
+    if-ne v11, v15, :cond_9
+
+    array-length v15, v6
+
+    if-nez v15, :cond_8
+
+    const/4 v15, 0x1
+
+    goto :goto_7
+
+    :cond_8
+    array-length v15, v6
+
+    mul-int/lit8 v15, v15, 0x2
+
+    :goto_7
+    invoke-static {v6, v15}, Ljava/util/Arrays;->copyOf([JI)[J
+
+    move-result-object v6
+
+    iput-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
+
+    iget-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
+
+    invoke-static {v6, v15}, Ljava/util/Arrays;->copyOf([ZI)[Z
+
+    move-result-object v6
+
+    iput-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
+
+    :cond_9
+    iget-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
+
+    add-long/2addr v4, v9
+
+    invoke-static {v4, v5}, Lcom/google/android/exoplayer2/util/Util;->usToMs(J)J
+
+    move-result-wide v4
+
+    aput-wide v4, v6, v11
+
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
+
+    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->period:Lcom/google/android/exoplayer2/Timeline$Period;
+
+    invoke-virtual {v5, v13}, Lcom/google/android/exoplayer2/Timeline$Period;->hasPlayedAdGroup(I)Z
+
+    move-result v5
+
+    aput-boolean v5, v4, v11
 
     add-int/lit8 v11, v11, 0x1
 
     :cond_a
-    :goto_7
+    :goto_8
     add-int/lit8 v13, v13, 0x1
+
+    move-wide/from16 v5, v19
 
     const/4 v4, 0x1
 
-    const-wide/16 v5, 0x0
+    const-wide v15, -0x7fffffffffffffffL    # -4.9E-324
 
     goto :goto_5
 
     :cond_b
+    move-wide/from16 v19, v5
+
     add-int/lit8 v12, v12, 0x1
 
     const/4 v4, 0x1
 
-    const-wide/16 v5, 0x0
+    const-wide v15, -0x7fffffffffffffffL    # -4.9E-324
 
-    goto :goto_4
+    goto/16 :goto_4
 
     :cond_c
-    iget-wide v3, v13, Lcom/google/android/exoplayer2/Timeline$Window;->durationUs:J
+    move-wide/from16 v19, v5
 
-    add-long/2addr v9, v3
+    iget-wide v4, v13, Lcom/google/android/exoplayer2/Timeline$Window;->durationUs:J
+
+    add-long/2addr v9, v4
 
     add-int/lit8 v8, v8, 0x1
 
-    const/4 v4, 0x1
+    move-wide/from16 v5, v19
 
-    const-wide/16 v5, 0x0
+    const/4 v4, 0x1
 
     goto/16 :goto_3
 
     :cond_d
-    :goto_8
+    :goto_9
     move-wide v5, v9
 
-    goto :goto_9
+    goto :goto_a
 
     :cond_e
-    const-wide/16 v5, 0x0
+    move-wide/from16 v19, v5
 
-    const/4 v11, 0x0
+    move v11, v3
 
-    :goto_9
+    :goto_a
     invoke-static {v5, v6}, Lcom/google/android/exoplayer2/util/Util;->usToMs(J)J
 
     move-result-wide v1
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->durationView:Landroid/widget/TextView;
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->durationView:Landroid/widget/TextView;
 
-    if-eqz v3, :cond_f
+    if-eqz v4, :cond_f
 
-    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->formatBuilder:Ljava/lang/StringBuilder;
+    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->formatBuilder:Ljava/lang/StringBuilder;
 
-    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->formatter:Ljava/util/Formatter;
+    iget-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->formatter:Ljava/util/Formatter;
 
-    invoke-static {v4, v5, v1, v2}, Lcom/google/android/exoplayer2/util/Util;->getStringForTime(Ljava/lang/StringBuilder;Ljava/util/Formatter;J)Ljava/lang/String;
+    invoke-static {v5, v6, v1, v2}, Lcom/google/android/exoplayer2/util/Util;->getStringForTime(Ljava/lang/StringBuilder;Ljava/util/Formatter;J)Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {v3, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     :cond_f
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->timeBar:Lcom/google/android/exoplayer2/ui/TimeBar;
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->timeBar:Lcom/google/android/exoplayer2/ui/TimeBar;
 
-    if-eqz v3, :cond_11
+    if-eqz v4, :cond_11
 
-    invoke-interface {v3, v1, v2}, Lcom/google/android/exoplayer2/ui/TimeBar;->setDuration(J)V
+    invoke-interface {v4, v1, v2}, Lcom/google/android/exoplayer2/ui/TimeBar;->setDuration(J)V
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->extraAdGroupTimesMs:[J
 
@@ -3940,40 +3945,38 @@
 
     add-int v2, v11, v1
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
-
-    array-length v4, v3
-
-    if-le v2, v4, :cond_10
-
-    invoke-static {v3, v2}, Ljava/util/Arrays;->copyOf([JI)[J
-
-    move-result-object v3
-
-    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
-
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
-
-    invoke-static {v3, v2}, Ljava/util/Arrays;->copyOf([ZI)[Z
-
-    move-result-object v3
-
-    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
-
-    :cond_10
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->extraAdGroupTimesMs:[J
-
     iget-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
 
-    const/4 v5, 0x0
+    array-length v5, v4
 
-    invoke-static {v3, v5, v4, v11, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    if-le v2, v5, :cond_10
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->extraPlayedAdGroups:[Z
+    invoke-static {v4, v2}, Ljava/util/Arrays;->copyOf([JI)[J
+
+    move-result-object v4
+
+    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
 
-    invoke-static {v3, v5, v4, v11, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {v4, v2}, Ljava/util/Arrays;->copyOf([ZI)[Z
+
+    move-result-object v4
+
+    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
+
+    :cond_10
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->extraAdGroupTimesMs:[J
+
+    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->adGroupTimesMs:[J
+
+    invoke-static {v4, v3, v5, v11, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->extraPlayedAdGroups:[Z
+
+    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->playedAdGroups:[Z
+
+    invoke-static {v4, v3, v5, v11, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->timeBar:Lcom/google/android/exoplayer2/ui/TimeBar;
 
@@ -3984,7 +3987,7 @@
     invoke-interface {v1, v3, v4, v2}, Lcom/google/android/exoplayer2/ui/TimeBar;->setAdGroupTimesMs([J[ZI)V
 
     :cond_11
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->updateProgress()V
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->updateProgress()V
 
     return-void
 .end method
@@ -4053,13 +4056,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -4307,12 +4309,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -4404,23 +4405,13 @@
 .end method
 
 .method public onLayout(ZIIII)V
-    .locals 6
+    .locals 0
 
     invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->controlViewLayoutManager:Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->controlViewLayoutManager:Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;
 
-    move v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move v5, p5
-
-    invoke-virtual/range {v0 .. v5}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->onLayout(ZIIII)V
+    invoke-virtual/range {p0 .. p5}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlViewLayoutManager;->onLayout(ZIIII)V
 
     return-void
 .end method

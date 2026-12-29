@@ -158,7 +158,7 @@
 .method private init(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 4
 
-    invoke-static {p0}, Landroidx/core/view/L;->a(Lcom/android/camera/ui/AdaptiveTextView;)I
+    invoke-static {p0}, LC/u3;->a(Lcom/android/camera/ui/AdaptiveTextView;)I
 
     move-result v0
 
@@ -169,13 +169,13 @@
     return-void
 
     :cond_0
-    sget-object v0, Lec/i;->AdaptiveTextView:[I
+    sget-object v0, Lgc/i;->AdaptiveTextView:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, Lec/i;->AdaptiveTextView_maxFontScale:I
+    sget p2, Lgc/i;->AdaptiveTextView_maxFontScale:I
 
     const v0, 0x3fb33333    # 1.4f
 
@@ -183,7 +183,7 @@
 
     move-result p2
 
-    sget v0, Lec/i;->AdaptiveTextView_minFontScale:I
+    sget v0, Lgc/i;->AdaptiveTextView_minFontScale:I
 
     const v1, 0x3f5c28f6    # 0.86f
 
@@ -191,7 +191,7 @@
 
     move-result v0
 
-    sget v1, Lec/i;->AdaptiveTextView_focusTrueForever:I
+    sget v1, Lgc/i;->AdaptiveTextView_focusTrueForever:I
 
     const/4 v2, 0x1
 
@@ -275,7 +275,7 @@
 
     const-string v2, " mRealFontScale="
 
-    invoke-static {p1, p2, v1, v0, v2}, LA/T;->m(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v0, v2}, LJ1/d;->h(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -390,9 +390,9 @@
 
     check-cast v1, Landroid/text/SpannableStringBuilder;
 
-    new-instance v4, Lcom/android/camera/ui/r;
+    new-instance v4, Lcom/android/camera/ui/q;
 
-    invoke-direct {v4, v0}, Lcom/android/camera/ui/r;-><init>(I)V
+    invoke-direct {v4, v0}, Lcom/android/camera/ui/q;-><init>(I)V
 
     invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
 
@@ -407,9 +407,9 @@
 
     invoke-direct {v1, p1}, Landroid/text/SpannableStringBuilder;-><init>(Ljava/lang/CharSequence;)V
 
-    new-instance v4, Lcom/android/camera/ui/r;
+    new-instance v4, Lcom/android/camera/ui/q;
 
-    invoke-direct {v4, v0}, Lcom/android/camera/ui/r;-><init>(I)V
+    invoke-direct {v4, v0}, Lcom/android/camera/ui/q;-><init>(I)V
 
     invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
 
@@ -462,7 +462,7 @@
 
     invoke-virtual {p0, p3, p2}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget p2, p0, Lcom/android/camera/ui/AdaptiveTextView;->mMaxFontScale:F
@@ -486,6 +486,5 @@
     invoke-virtual {p0, p3, p2}, Landroid/widget/TextView;->setTextSize(IF)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

@@ -43,124 +43,120 @@
 .method public constructor <init>(Landroid/content/Context;)V
     .locals 9
 
+    const/4 v0, 0x1
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    iput-boolean v0, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->f:Z
+    iput-boolean v1, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->f:Z
 
-    new-instance v1, Ljava/util/ArrayList;
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v1, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->g:Ljava/util/ArrayList;
+    iput-object v2, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->g:Ljava/util/ArrayList;
 
     invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object v2
 
-    iput-object v1, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->b:Landroid/content/Context;
+    iput-object v2, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->b:Landroid/content/Context;
 
-    new-instance v4, Landroid/content/Intent;
+    new-instance v5, Landroid/content/Intent;
 
-    invoke-direct {v4}, Landroid/content/Intent;-><init>()V
+    invoke-direct {v5}, Landroid/content/Intent;-><init>()V
 
-    sget-boolean v2, Lyc/t;->a:Z
+    sget-boolean v3, LAc/e0;->a:Z
 
-    const-string v2, "com.xiaomi.mi_connect_service"
+    const-string v3, "com.xiaomi.mi_connect_service"
 
-    const-string v3, "com.xiaomi.continuity.netbus.service.NetBusService"
+    const-string v4, "com.xiaomi.continuity.netbus.service.NetBusService"
 
-    invoke-virtual {v4, v2, v3}, Landroid/content/Intent;->setClassName(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+    invoke-virtual {v5, v3, v4}, Landroid/content/Intent;->setClassName(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 
-    new-instance v8, Lcom/xiaomi/continuity/netbus/d;
+    new-instance v3, Lcom/xiaomi/continuity/netbus/d;
 
-    new-instance v6, LA/y3;
+    new-instance v7, LAc/N;
 
-    const/16 v2, 0x12
+    invoke-direct {v7, v1}, LAc/N;-><init>(I)V
 
-    invoke-direct {v6, v2}, LA/y3;-><init>(I)V
+    new-instance v8, LAc/X;
 
-    new-instance v7, Lyc/s;
+    invoke-direct {v8, p0}, LAc/X;-><init>(Lcom/xiaomi/continuity/netbus/NetBusManager;)V
 
-    invoke-direct {v7, p0}, Lyc/s;-><init>(Lcom/xiaomi/continuity/netbus/NetBusManager;)V
+    const-string v6, "NetBusManager"
 
-    const-string v5, "NetBusManager"
+    move-object v4, p1
 
-    move-object v2, v8
+    invoke-direct/range {v3 .. v8}, Lcom/xiaomi/continuity/netbus/d;-><init>(Landroid/content/Context;Landroid/content/Intent;Ljava/lang/String;Lcom/xiaomi/continuity/netbus/d$b;LAc/t;)V
 
-    move-object v3, p1
+    iput-object v3, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->a:Lcom/xiaomi/continuity/netbus/d;
 
-    invoke-direct/range {v2 .. v7}, Lcom/xiaomi/continuity/netbus/d;-><init>(Landroid/content/Context;Landroid/content/Intent;Ljava/lang/String;Lcom/xiaomi/continuity/netbus/d$b;Lyc/f;)V
+    new-instance p1, Landroid/os/Binder;
 
-    iput-object v8, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->a:Lcom/xiaomi/continuity/netbus/d;
+    invoke-direct {p1}, Landroid/os/Binder;-><init>()V
 
-    new-instance v2, Landroid/os/Binder;
+    iput-object p1, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->c:Landroid/os/Binder;
 
-    invoke-direct {v2}, Landroid/os/Binder;-><init>()V
-
-    iput-object v2, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->c:Landroid/os/Binder;
-
-    invoke-virtual {v1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    move-result-object v1
-
-    iput-object v1, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->d:Ljava/lang/String;
-
-    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+    invoke-virtual {v2}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
     move-result-object p1
 
-    sget-boolean v1, Lyc/t;->a:Z
+    iput-object p1, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->d:Ljava/lang/String;
 
-    const/4 v2, 0x1
+    invoke-virtual {v4}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
-    if-eqz v1, :cond_1
+    move-result-object p1
 
-    const-string v1, "com.xiaomi.continuity.sample"
+    sget-boolean v2, LAc/e0;->a:Z
 
-    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    if-eqz v2, :cond_1
 
-    move-result v1
+    const-string v2, "com.xiaomi.continuity.sample"
 
-    if-nez v1, :cond_0
+    invoke-virtual {p1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    const-string v1, "com.lyra.l1manual"
+    move-result v2
 
-    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    if-nez v2, :cond_0
 
-    move-result v1
+    const-string v2, "com.lyra.l1manual"
 
-    if-nez v1, :cond_0
+    invoke-virtual {p1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    const-string v1, "com.lyra.l1automatic"
+    move-result v2
 
-    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    if-nez v2, :cond_0
+
+    const-string v2, "com.lyra.l1automatic"
+
+    invoke-virtual {p1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p1
 
     if-eqz p1, :cond_1
 
     :cond_0
-    move p1, v2
+    move p1, v0
 
     goto :goto_0
 
     :cond_1
-    move p1, v0
+    move p1, v1
 
     :goto_0
-    const-string v1, "sdk versionCode:4000280, versionName:4.0.280.10.0305162, isTestEnv:"
+    const-string v2, "sdk versionCode:4000280, versionName:4.0.280.10.0305162, isTestEnv:"
 
-    invoke-static {v1, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v2, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p1
 
-    new-array v0, v0, [Ljava/lang/Object;
+    new-array v2, v1, [Ljava/lang/Object;
 
-    const-string v1, "NetBusManager"
+    const-string v4, "NetBusManager"
 
-    invoke-static {v1, p1, v0}, Lzc/a;->c(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v4, p1, v2}, LBc/a;->c(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     monitor-enter p0
 
@@ -172,12 +168,14 @@
     :goto_1
     monitor-exit p0
 
-    goto :goto_2
+    return-void
 
     :catchall_0
-    move-exception p1
+    move-exception v0
 
-    goto :goto_3
+    move-object p1, v0
+
+    goto :goto_2
 
     :cond_2
     iget-boolean p1, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->f:Z
@@ -187,32 +185,27 @@
     goto :goto_1
 
     :cond_3
-    iput-boolean v2, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->f:Z
+    iput-boolean v0, p0, Lcom/xiaomi/continuity/netbus/NetBusManager;->f:Z
 
     new-instance p1, Lcom/xiaomi/continuity/netbus/NetBusManager$2;
 
     invoke-direct {p1, p0}, Lcom/xiaomi/continuity/netbus/NetBusManager$2;-><init>(Lcom/xiaomi/continuity/netbus/NetBusManager;)V
 
-    new-instance v0, LA/z1;
+    new-instance v2, LAc/e;
 
-    const/16 v1, 0x9
+    invoke-direct {v2, p1, v0}, LAc/e;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v0, p1, v1}, LA/z1;-><init>(Ljava/lang/Object;I)V
+    new-instance p1, LAc/d0;
 
-    new-instance p1, LA/Y;
+    invoke-direct {p1, v1}, LAc/d0;-><init>(I)V
 
-    const/16 v1, 0xf
-
-    invoke-direct {p1, v1}, LA/Y;-><init>(I)V
-
-    invoke-virtual {v8, v0, p1}, Lcom/xiaomi/continuity/netbus/d;->c(Lcom/xiaomi/continuity/netbus/d$e;Lcom/xiaomi/continuity/netbus/d$d;)V
+    invoke-virtual {v3, v2, p1}, Lcom/xiaomi/continuity/netbus/d;->c(Lcom/xiaomi/continuity/netbus/d$e;Lcom/xiaomi/continuity/netbus/d$d;)V
 
     monitor-exit p0
 
-    :goto_2
     return-void
 
-    :goto_3
+    :goto_2
     monitor-exit p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -220,7 +213,7 @@
     throw p1
 .end method
 
-.method public static b(Ljava/lang/Exception;Lyc/c;)V
+.method public static b(Ljava/lang/Exception;LAc/c;)V
     .locals 3
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -233,7 +226,7 @@
 
     const-string v2, "NetBusManager"
 
-    invoke-static {v2, p0, v0, v1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, p0, v0, v1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
@@ -241,21 +234,21 @@
 
     const/4 v0, -0x1
 
-    invoke-virtual {p1, v0, p0}, Lyc/c;->b(ILjava/lang/String;)V
+    invoke-virtual {p1, v0, p0}, LAc/c;->b(ILjava/lang/String;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lyc/c;)Landroid/os/ResultReceiver;
+.method public final a(LAc/c;)Landroid/os/ResultReceiver;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lyc/c<",
+            "LAc/c<",
             "TT;>;)",
             "Landroid/os/ResultReceiver;"
         }
@@ -279,7 +272,7 @@
 
     new-instance v1, Lcom/xiaomi/continuity/netbus/NetBusManager$1;
 
-    invoke-direct {v1, p0, v0, p1}, Lcom/xiaomi/continuity/netbus/NetBusManager$1;-><init>(Lcom/xiaomi/continuity/netbus/NetBusManager;Ljava/lang/String;Lyc/c;)V
+    invoke-direct {v1, p0, v0, p1}, Lcom/xiaomi/continuity/netbus/NetBusManager$1;-><init>(Lcom/xiaomi/continuity/netbus/NetBusManager;Ljava/lang/String;LAc/c;)V
 
     return-object v1
 .end method

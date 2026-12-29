@@ -128,9 +128,7 @@
 .method public clear()V
     .locals 1
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     iput-object v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TrackSelectionAdapter;->tracks:Ljava/util/List;
 
@@ -150,7 +148,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TrackSelectionAdapter;->tracks:Ljava/util/List;
@@ -161,7 +159,6 @@
 
     add-int/lit8 p0, p0, 0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -207,7 +204,7 @@
     .line 3
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$TrackSelectionAdapter;->onBindViewHolderAtZeroPosition(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$SubSettingViewHolder;)V
 
-    goto :goto_2
+    return-void
 
     .line 4
     :cond_1
@@ -288,7 +285,6 @@
 
     invoke-virtual {p1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    :goto_2
     return-void
 .end method
 

@@ -78,31 +78,27 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance p0, LSg/k;
+    new-instance p0, LVg/j;
 
-    invoke-static {p4}, LF2/a;->u(Lof/e;)Lof/e;
+    invoke-static {p4}, LC/r2;->n(Lrf/e;)Lrf/e;
 
     move-result-object p4
 
-    invoke-direct {p0, v1, p4}, LSg/k;-><init>(ILof/e;)V
+    invoke-direct {p0, v1, p4}, LVg/j;-><init>(ILrf/e;)V
 
-    invoke-virtual {p0}, LSg/k;->q()V
+    invoke-virtual {p0}, LVg/j;->r()V
 
-    new-instance p4, LLa/i;
+    new-instance p4, LY2/d;
 
-    invoke-direct {p4, p1, p0}, LLa/i;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p4, v0, p1, p0}, LY2/d;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    sget-object v2, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/mark/a;->a:LV2/a;
-
-    const-string/jumbo v2, "url"
-
-    invoke-static {p2, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    sget-object v2, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/mark/a;->a:LX2/a;
 
     const-string v2, "fullFilePath"
 
     invoke-static {p3, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p1, p1, LZ2/b;->b:Ljava/lang/String;
+    iget-object p1, p1, Lb3/b;->b:Ljava/lang/String;
 
     filled-new-array {p1}, [Ljava/lang/Object;
 
@@ -122,11 +118,11 @@
 
     const/4 v2, 0x6
 
-    invoke-static {p3, p1, v0, v2}, LQg/p;->a0(Ljava/lang/CharSequence;[Ljava/lang/String;II)Ljava/util/List;
+    invoke-static {p3, p1, v2}, LTg/p;->P(Ljava/lang/CharSequence;[Ljava/lang/String;I)Ljava/util/List;
 
     move-result-object p1
 
-    invoke-static {p1}, Llf/t;->X(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {p1}, Lof/u;->Z(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -142,7 +138,7 @@
 
     const-string v2, ".mtz"
 
-    invoke-static {p3, v2, p1}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v2, p1}, LTg/l;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -166,26 +162,26 @@
 
     invoke-static {p3, v0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p4, p2}, LLa/i;->a(Ljava/lang/String;)V
+    invoke-virtual {p4, p2}, LY2/d;->a(Ljava/lang/String;)V
 
     goto :goto_0
 
     :cond_0
-    sget-object p1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/mark/a;->a:LV2/a;
+    sget-object p1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/mark/a;->a:LX2/a;
 
-    invoke-interface {p1, p2}, LV2/a;->a(Ljava/lang/String;)LJ8/e;
+    invoke-interface {p1, p2}, LX2/a;->a(Ljava/lang/String;)LL8/e;
 
     move-result-object p1
 
-    new-instance v2, LV2/d;
+    new-instance v2, LX2/c;
 
-    invoke-direct {v2, p3, v0}, LV2/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p3, v0}, LX2/c;-><init>(Ljava/lang/String;I)V
 
-    iget-object p1, p1, LJ8/e;->a:Lio/reactivex/Observable;
+    iget-object p1, p1, LL8/e;->a:Lio/reactivex/Observable;
 
-    new-instance v3, LJ8/c;
+    new-instance v3, LL8/c;
 
-    invoke-direct {v3, v2, v0}, LJ8/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, v2, v0}, LL8/c;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v3}, Lio/reactivex/Observable;->flatMap(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
 
@@ -227,29 +223,27 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, LO1/r;
+    new-instance v0, LQ1/j;
 
-    invoke-direct {v0, v1}, LO1/r;-><init>(I)V
+    invoke-direct {v0, v1}, LQ1/j;-><init>(I)V
 
-    new-instance v0, LV2/e;
+    new-instance v2, LD3/b;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v2, v0}, LD3/b;-><init>(LQ1/j;)V
 
-    new-instance v2, LUd/a;
+    new-instance v0, LX2/d;
 
-    invoke-direct {v2, v1, p4, p2}, LUd/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, p4, p2}, LX2/d;-><init>(LY2/d;Ljava/lang/String;)V
 
-    new-instance v1, LV2/f;
+    new-instance v3, LX2/e;
 
-    invoke-direct {v1, p3, p4, p2}, LV2/f;-><init>(Ljava/lang/String;LLa/i;Ljava/lang/String;)V
+    invoke-direct {v3, p3, p4, p2}, LX2/e;-><init>(Ljava/lang/String;LY2/d;Ljava/lang/String;)V
 
-    new-instance p2, LA/a1;
+    new-instance p2, LD3/c;
 
-    const/4 p3, 0x2
+    invoke-direct {p2, v0, v1}, LD3/c;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {p2, v2, p3}, LA/a1;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {p1, v0, p2, v1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;)Lio/reactivex/disposables/Disposable;
+    invoke-virtual {p1, v2, p2, v3}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;)Lio/reactivex/disposables/Disposable;
 
     move-result-object p1
 
@@ -258,11 +252,11 @@
     invoke-static {p1, p2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     :goto_0
-    invoke-virtual {p0}, LSg/k;->o()Ljava/lang/Object;
+    invoke-virtual {p0}, LVg/j;->q()Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     return-object p0
 .end method
@@ -270,7 +264,7 @@
 
 # virtual methods
 .method public final b(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;)V
-    .locals 9
+    .locals 8
 
     const-string/jumbo v0, "textStyle"
 
@@ -282,13 +276,13 @@
 
     iget-object v5, v4, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/MarketTextStyle;->l:Ljava/lang/String;
 
-    invoke-virtual {v4}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/MarketTextStyle;->b()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/MarketTextStyle;->a()Ljava/lang/String;
 
     move-result-object v0
 
     const-string v1, ".mtz"
 
-    invoke-static {v0, v1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -305,27 +299,25 @@
     return-void
 
     :cond_0
-    invoke-static {p0}, Landroidx/lifecycle/ViewModelKt;->getViewModelScope(Landroidx/lifecycle/ViewModel;)LSg/E;
+    invoke-static {p0}, Landroidx/lifecycle/ViewModelKt;->getViewModelScope(Landroidx/lifecycle/ViewModel;)LVg/E;
 
     move-result-object v0
 
-    new-instance v8, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel$a;
+    new-instance v1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel$a;
 
     const/4 v7, 0x0
 
-    move-object v1, v8
+    move-object v3, p0
 
     move-object v2, p1
 
-    move-object v3, p0
-
-    invoke-direct/range {v1 .. v7}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel$a;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel;Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/MarketTextStyle;Ljava/lang/String;Ljava/lang/String;Lof/e;)V
+    invoke-direct/range {v1 .. v7}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel$a;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel;Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/MarketTextStyle;Ljava/lang/String;Ljava/lang/String;Lrf/e;)V
 
     const/4 p0, 0x3
 
     const/4 p1, 0x0
 
-    invoke-static {v0, p1, p1, v8, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v0, p1, p1, v1, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     return-void
 .end method

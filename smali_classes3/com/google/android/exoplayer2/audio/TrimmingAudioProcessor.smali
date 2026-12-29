@@ -100,12 +100,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -138,7 +137,9 @@
     goto :goto_0
 
     :cond_0
-    sget-object p1, Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;->NOT_SET:Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;
+    sget-object p0, Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;->NOT_SET:Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;
+
+    return-object p0
 
     :cond_1
     :goto_0
@@ -246,7 +247,7 @@
 
     if-nez v2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget v3, p0, Lcom/google/android/exoplayer2/audio/TrimmingAudioProcessor;->pendingTrimStartBytes:I
@@ -283,6 +284,7 @@
 
     if-lez v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1

@@ -38,7 +38,7 @@
         "",
         "Lokhttp3/Protocol;",
         "protocols",
-        "Lkf/A;",
+        "Lnf/x;",
         "configureTlsExtensions",
         "(Ljavax/net/ssl/SSLSocket;Ljava/lang/String;Ljava/util/List;)V",
         "afterHandshake",
@@ -211,7 +211,7 @@
 .method public afterHandshake(Ljavax/net/ssl/SSLSocket;)V
     .locals 0
 
-    const-string/jumbo p0, "sslSocket"
+    const-string p0, "sslSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -221,7 +221,7 @@
 .method public buildCertificateChainCleaner(Ljavax/net/ssl/X509TrustManager;)Lokhttp3/internal/tls/CertificateChainCleaner;
     .locals 1
 
-    const-string/jumbo v0, "trustManager"
+    const-string v0, "trustManager"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -239,7 +239,7 @@
 .method public buildTrustRootIndex(Ljavax/net/ssl/X509TrustManager;)Lokhttp3/internal/tls/TrustRootIndex;
     .locals 1
 
-    const-string/jumbo p0, "trustManager"
+    const-string p0, "trustManager"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -249,7 +249,7 @@
 
     move-result-object p1
 
-    const-string/jumbo v0, "trustManager.acceptedIssuers"
+    const-string v0, "trustManager.acceptedIssuers"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -279,7 +279,7 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "sslSocket"
+    const-string p0, "sslSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -298,7 +298,7 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "socket"
+    const-string p0, "socket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -322,7 +322,7 @@
 .method public getSelectedProtocol(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
     .locals 0
 
-    const-string/jumbo p0, "sslSocket"
+    const-string p0, "sslSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -352,12 +352,11 @@
 
     invoke-direct {p0, p1}, Ljava/lang/Throwable;-><init>(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -443,7 +442,7 @@
 .method public newSslSocketFactory(Ljavax/net/ssl/X509TrustManager;)Ljavax/net/ssl/SSLSocketFactory;
     .locals 2
 
-    const-string/jumbo v0, "trustManager"
+    const-string v0, "trustManager"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -547,7 +546,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "toString(this)"
+    const-string v0, "toString(this)"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -585,14 +584,14 @@
 .method public trustManager(Ljavax/net/ssl/SSLSocketFactory;)Ljavax/net/ssl/X509TrustManager;
     .locals 2
 
-    const-string/jumbo p0, "sslSocketFactory"
+    const-string p0, "sslSocketFactory"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
     :try_start_0
-    const-string/jumbo v0, "sun.security.ssl.SSLContextImpl"
+    const-string v0, "sun.security.ssl.SSLContextImpl"
 
     invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
@@ -611,7 +610,7 @@
     :cond_0
     const-class v0, Ljavax/net/ssl/X509TrustManager;
 
-    const-string/jumbo v1, "trustManager"
+    const-string v1, "trustManager"
 
     invoke-static {p1, v0, v1}, Lokhttp3/internal/Util;->readFieldOrNull(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
@@ -622,9 +621,7 @@
     .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    move-object p0, p1
-
-    goto :goto_0
+    return-object p1
 
     :catch_0
     move-exception p1

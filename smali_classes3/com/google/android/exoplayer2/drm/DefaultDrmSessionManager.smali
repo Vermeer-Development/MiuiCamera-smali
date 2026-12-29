@@ -384,34 +384,27 @@
     .line 6
     new-instance v2, Lcom/google/android/exoplayer2/drm/ExoMediaDrm$AppManagedProvider;
 
-    move-object v0, p2
-
     invoke-direct {v2, p2}, Lcom/google/android/exoplayer2/drm/ExoMediaDrm$AppManagedProvider;-><init>(Lcom/google/android/exoplayer2/drm/ExoMediaDrm;)V
 
     if-nez p4, :cond_0
 
     .line 7
-    new-instance v0, Ljava/util/HashMap;
+    new-instance p4, Ljava/util/HashMap;
 
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-
-    move-object v4, v0
-
-    goto :goto_0
+    invoke-direct {p4}, Ljava/util/HashMap;-><init>()V
 
     :cond_0
     move-object v4, p4
 
-    :goto_0
-    const/4 v0, 0x0
+    const/4 p2, 0x0
 
-    new-array v6, v0, [I
+    new-array v6, p2, [I
 
     new-instance v8, Lcom/google/android/exoplayer2/upstream/DefaultLoadErrorHandlingPolicy;
 
-    move/from16 v0, p6
+    move/from16 p2, p6
 
-    invoke-direct {v8, v0}, Lcom/google/android/exoplayer2/upstream/DefaultLoadErrorHandlingPolicy;-><init>(I)V
+    invoke-direct {v8, p2}, Lcom/google/android/exoplayer2/upstream/DefaultLoadErrorHandlingPolicy;-><init>(I)V
 
     const-wide/32 v9, 0x493e0
 
@@ -693,29 +686,28 @@
     .line 20
     invoke-direct {p0, p1, v0, p2, p4}, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->createAndAcquireSessionWithRetry(Ljava/util/List;ZLcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;Z)Lcom/google/android/exoplayer2/drm/DefaultDrmSession;
 
-    move-result-object v1
+    move-result-object p1
 
     .line 21
-    iget-boolean p1, p0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->multiSession:Z
+    iget-boolean p2, p0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->multiSession:Z
 
-    if-nez p1, :cond_7
+    if-nez p2, :cond_7
 
     .line 22
-    iput-object v1, p0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->noMultiSessionDrmSession:Lcom/google/android/exoplayer2/drm/DefaultDrmSession;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->noMultiSessionDrmSession:Lcom/google/android/exoplayer2/drm/DefaultDrmSession;
 
     .line 23
     :cond_7
     iget-object p0, p0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->sessions:Ljava/util/List;
 
-    invoke-interface {p0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {p0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-object p1
 
     .line 24
     :cond_8
     invoke-virtual {v1, p2}, Lcom/google/android/exoplayer2/drm/DefaultDrmSession;->acquire(Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;)V
 
-    :goto_1
     return-object v1
 .end method
 
@@ -728,13 +720,13 @@
 
     const/4 v1, 0x1
 
-    if-ne v0, v1, :cond_0
+    if-ne v0, v1, :cond_1
 
     sget v0, Lcom/google/android/exoplayer2/util/Util;->SDK_INT:I
 
     const/16 v2, 0x13
 
-    if-lt v0, v2, :cond_1
+    if-lt v0, v2, :cond_0
 
     invoke-interface {p0}, Lcom/google/android/exoplayer2/drm/DrmSession;->getError()Lcom/google/android/exoplayer2/drm/DrmSession$DrmSessionException;
 
@@ -752,16 +744,15 @@
 
     instance-of p0, p0, Landroid/media/ResourceBusyException;
 
-    if-eqz p0, :cond_0
-
-    goto :goto_0
+    if-eqz p0, :cond_1
 
     :cond_0
-    const/4 v1, 0x0
+    return v1
 
     :cond_1
-    :goto_0
-    return v1
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method private canAcquireSession(Lcom/google/android/exoplayer2/drm/DrmInitData;)Z
@@ -843,7 +834,7 @@
 
     if-eqz p1, :cond_3
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_3
     const-string p1, "cbcs"
@@ -860,13 +851,10 @@
 
     if-lt p0, p1, :cond_4
 
-    goto :goto_1
+    return v1
 
     :cond_4
-    move v1, v2
-
-    :goto_1
-    return v1
+    return v2
 
     :cond_5
     const-string p1, "cbc1"
@@ -885,17 +873,17 @@
 
     if-eqz p0, :cond_6
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_6
     return v1
 
     :cond_7
-    :goto_2
+    :goto_1
     return v2
 
     :cond_8
-    :goto_3
+    :goto_2
     return v1
 .end method
 
@@ -931,7 +919,7 @@
 
     or-int v9, v1, p2
 
-    new-instance v1, Lcom/google/android/exoplayer2/drm/DefaultDrmSession;
+    new-instance v2, Lcom/google/android/exoplayer2/drm/DefaultDrmSession;
 
     iget-object v3, v0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->uuid:Ljava/util/UUID;
 
@@ -949,29 +937,27 @@
 
     iget-object v13, v0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->callback:Lcom/google/android/exoplayer2/drm/MediaDrmCallback;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->playbackLooper:Landroid/os/Looper;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->playbackLooper:Landroid/os/Looper;
 
-    invoke-static {v2}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v1
 
-    move-object v14, v2
+    move-object v14, v1
 
     check-cast v14, Landroid/os/Looper;
 
     iget-object v15, v0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->playerId:Lcom/google/android/exoplayer2/analytics/PlayerId;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->playerId:Lcom/google/android/exoplayer2/analytics/PlayerId;
 
-    invoke-static {v2}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v1
 
-    move-object/from16 v16, v2
+    move-object/from16 v16, v1
 
     check-cast v16, Lcom/google/android/exoplayer2/analytics/PlayerId;
-
-    move-object v2, v1
 
     move-object/from16 v7, p1
 
@@ -979,24 +965,24 @@
 
     invoke-direct/range {v2 .. v16}, Lcom/google/android/exoplayer2/drm/DefaultDrmSession;-><init>(Ljava/util/UUID;Lcom/google/android/exoplayer2/drm/ExoMediaDrm;Lcom/google/android/exoplayer2/drm/DefaultDrmSession$ProvisioningManager;Lcom/google/android/exoplayer2/drm/DefaultDrmSession$ReferenceCountListener;Ljava/util/List;IZZ[BLjava/util/HashMap;Lcom/google/android/exoplayer2/drm/MediaDrmCallback;Landroid/os/Looper;Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;Lcom/google/android/exoplayer2/analytics/PlayerId;)V
 
-    move-object/from16 v2, p3
+    move-object/from16 v1, p3
 
-    invoke-virtual {v1, v2}, Lcom/google/android/exoplayer2/drm/DefaultDrmSession;->acquire(Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;)V
+    invoke-virtual {v2, v1}, Lcom/google/android/exoplayer2/drm/DefaultDrmSession;->acquire(Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;)V
 
-    iget-wide v2, v0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->sessionKeepaliveMs:J
+    iget-wide v0, v0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->sessionKeepaliveMs:J
 
-    const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
+    const-wide v3, -0x7fffffffffffffffL    # -4.9E-324
 
-    cmp-long v0, v2, v4
+    cmp-long v0, v0, v3
 
     if-eqz v0, :cond_0
 
     const/4 v0, 0x0
 
-    invoke-virtual {v1, v0}, Lcom/google/android/exoplayer2/drm/DefaultDrmSession;->acquire(Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;)V
+    invoke-virtual {v2, v0}, Lcom/google/android/exoplayer2/drm/DefaultDrmSession;->acquire(Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;)V
 
     :cond_0
-    return-object v1
+    return-object v2
 .end method
 
 .method private createAndAcquireSessionWithRetry(Ljava/util/List;ZLcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;Z)Lcom/google/android/exoplayer2/drm/DefaultDrmSession;
@@ -1081,7 +1067,9 @@
 
     invoke-direct {p0, p1, p2, p3}, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->createAndAcquireSession(Ljava/util/List;ZLcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;)Lcom/google/android/exoplayer2/drm/DefaultDrmSession;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_2
     return-object v0
@@ -1161,12 +1149,6 @@
 
 .method private declared-synchronized initPlaybackLooper(Landroid/os/Looper;)V
     .locals 1
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "this.playbackLooper",
-            "this.playbackHandler"
-        }
-    .end annotation
 
     monitor-enter p0
 
@@ -1545,10 +1527,9 @@
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 
     :cond_1
     invoke-direct {p0, v1}, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->canAcquireSession(Lcom/google/android/exoplayer2/drm/DrmInitData;)Z
@@ -1557,13 +1538,13 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_1
+    :goto_0
+    return v0
 
     :cond_2
-    const/4 v0, 0x1
+    const/4 p0, 0x1
 
-    :goto_1
-    return v0
+    return p0
 .end method
 
 .method public preacquireSession(Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;Lcom/google/android/exoplayer2/Format;)Lcom/google/android/exoplayer2/drm/DrmSessionManager$DrmSessionReference;
@@ -1611,7 +1592,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->exoMediaDrm:Lcom/google/android/exoplayer2/drm/ExoMediaDrm;
@@ -1636,7 +1617,7 @@
 
     invoke-interface {v0, v2}, Lcom/google/android/exoplayer2/drm/ExoMediaDrm;->setOnEventListener(Lcom/google/android/exoplayer2/drm/ExoMediaDrm$OnEventListener;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-wide v2, p0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;->sessionKeepaliveMs:J

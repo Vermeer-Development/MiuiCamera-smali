@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/lifecycle/WithLifecycleStateKt;->suspendWithStateAtLeastUnchecked(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;ZLSg/B;Lzf/a;Lof/e;)Ljava/lang/Object;
+    value = Landroidx/lifecycle/WithLifecycleStateKt;->suspendWithStateAtLeastUnchecked(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;ZLVg/B;LCf/a;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,9 +19,9 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Ljava/lang/Throwable;",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -34,7 +34,7 @@
         "R",
         "",
         "it",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "(Ljava/lang/Throwable;)V",
         "<anonymous>"
@@ -49,7 +49,7 @@
 
 
 # instance fields
-.field final synthetic $lifecycleDispatcher:LSg/B;
+.field final synthetic $lifecycleDispatcher:LVg/B;
 
 .field final synthetic $observer:Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1;
 
@@ -57,10 +57,10 @@
 
 
 # direct methods
-.method public constructor <init>(LSg/B;Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1;)V
+.method public constructor <init>(LVg/B;Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$2;->$lifecycleDispatcher:LSg/B;
+    iput-object p1, p0, Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$2;->$lifecycleDispatcher:LVg/B;
 
     iput-object p2, p0, Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$2;->$this_suspendWithStateAtLeastUnchecked:Landroidx/lifecycle/Lifecycle;
 
@@ -83,7 +83,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$2;->invoke(Ljava/lang/Throwable;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -92,18 +92,18 @@
     .locals 3
 
     .line 2
-    iget-object p1, p0, Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$2;->$lifecycleDispatcher:LSg/B;
+    iget-object p1, p0, Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$2;->$lifecycleDispatcher:LVg/B;
 
-    sget-object v0, Lof/i;->a:Lof/i;
+    sget-object v0, Lrf/h;->a:Lrf/h;
 
-    invoke-virtual {p1, v0}, LSg/B;->isDispatchNeeded(Lof/h;)Z
+    invoke-virtual {p1, v0}, LVg/B;->isDispatchNeeded(Lrf/g;)Z
 
     move-result p1
 
     if-eqz p1, :cond_0
 
     .line 3
-    iget-object p1, p0, Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$2;->$lifecycleDispatcher:LSg/B;
+    iget-object p1, p0, Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$2;->$lifecycleDispatcher:LVg/B;
 
     new-instance v1, Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$2$1;
 
@@ -113,9 +113,9 @@
 
     invoke-direct {v1, v2, p0}, Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$2$1;-><init>(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/WithLifecycleStateKt$suspendWithStateAtLeastUnchecked$2$observer$1;)V
 
-    invoke-virtual {p1, v0, v1}, LSg/B;->dispatch(Lof/h;Ljava/lang/Runnable;)V
+    invoke-virtual {p1, v0, v1}, LVg/B;->dispatch(Lrf/g;Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
@@ -125,6 +125,5 @@
 
     invoke-virtual {p1, p0}, Landroidx/lifecycle/Lifecycle;->removeObserver(Landroidx/lifecycle/LifecycleObserver;)V
 
-    :goto_0
     return-void
 .end method

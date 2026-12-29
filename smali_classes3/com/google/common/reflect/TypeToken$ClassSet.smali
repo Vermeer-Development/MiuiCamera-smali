@@ -34,9 +34,6 @@
             "-TT;>;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field final synthetic this$0:Lcom/google/common/reflect/TypeToken;

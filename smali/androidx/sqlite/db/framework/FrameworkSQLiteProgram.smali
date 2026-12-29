@@ -20,7 +20,7 @@
         "(Landroid/database/sqlite/SQLiteProgram;)V",
         "",
         "index",
-        "Lkf/A;",
+        "Lnf/x;",
         "bindNull",
         "(I)V",
         "",

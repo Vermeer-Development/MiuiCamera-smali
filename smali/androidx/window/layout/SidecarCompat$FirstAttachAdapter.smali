@@ -31,7 +31,7 @@
         "(Landroidx/window/layout/SidecarCompat;Landroid/app/Activity;)V",
         "Landroid/view/View;",
         "view",
-        "Lkf/A;",
+        "Lnf/x;",
         "onViewAttachedToWindow",
         "(Landroid/view/View;)V",
         "onViewDetachedFromWindow",
@@ -118,11 +118,12 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-nez v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1

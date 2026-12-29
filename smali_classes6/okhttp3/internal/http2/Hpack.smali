@@ -85,7 +85,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 66
+    .locals 64
 
     new-instance v0, Lokhttp3/internal/http2/Hpack;
 
@@ -93,525 +93,595 @@
 
     sput-object v0, Lokhttp3/internal/http2/Hpack;->INSTANCE:Lokhttp3/internal/http2/Hpack;
 
+    new-instance v1, Lokhttp3/internal/http2/Header;
+
+    sget-object v2, Lokhttp3/internal/http2/Header;->TARGET_AUTHORITY:Lokio/ByteString;
+
+    const-string v3, ""
+
+    invoke-direct {v1, v2, v3}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+
     new-instance v2, Lokhttp3/internal/http2/Header;
-
-    move-object v1, v2
-
-    sget-object v3, Lokhttp3/internal/http2/Header;->TARGET_AUTHORITY:Lokio/ByteString;
-
-    const-string v15, ""
-
-    invoke-direct {v2, v3, v15}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
-
-    new-instance v3, Lokhttp3/internal/http2/Header;
-
-    move-object v2, v3
 
     sget-object v4, Lokhttp3/internal/http2/Header;->TARGET_METHOD:Lokio/ByteString;
 
     const-string v5, "GET"
 
-    invoke-direct {v3, v4, v5}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+    invoke-direct {v2, v4, v5}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
 
     new-instance v5, Lokhttp3/internal/http2/Header;
-
-    move-object v3, v5
 
     const-string v6, "POST"
 
     invoke-direct {v5, v4, v6}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
 
-    new-instance v5, Lokhttp3/internal/http2/Header;
-
-    move-object v4, v5
+    new-instance v4, Lokhttp3/internal/http2/Header;
 
     sget-object v6, Lokhttp3/internal/http2/Header;->TARGET_PATH:Lokio/ByteString;
 
     const-string v7, "/"
 
-    invoke-direct {v5, v6, v7}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+    invoke-direct {v4, v6, v7}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
 
-    new-instance v7, Lokhttp3/internal/http2/Header;
+    move-object v7, v5
 
-    move-object v5, v7
+    new-instance v5, Lokhttp3/internal/http2/Header;
 
     const-string v8, "/index.html"
 
-    invoke-direct {v7, v6, v8}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+    invoke-direct {v5, v6, v8}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
 
-    new-instance v7, Lokhttp3/internal/http2/Header;
-
-    move-object v6, v7
+    new-instance v6, Lokhttp3/internal/http2/Header;
 
     sget-object v8, Lokhttp3/internal/http2/Header;->TARGET_SCHEME:Lokio/ByteString;
 
     const-string v9, "http"
 
-    invoke-direct {v7, v8, v9}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+    invoke-direct {v6, v8, v9}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
 
-    new-instance v9, Lokhttp3/internal/http2/Header;
+    move-object v9, v7
 
-    move-object v7, v9
+    new-instance v7, Lokhttp3/internal/http2/Header;
 
     const-string v10, "https"
 
-    invoke-direct {v9, v8, v10}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+    invoke-direct {v7, v8, v10}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+
+    new-instance v8, Lokhttp3/internal/http2/Header;
+
+    sget-object v10, Lokhttp3/internal/http2/Header;->RESPONSE_STATUS:Lokio/ByteString;
+
+    const-string v11, "200"
+
+    invoke-direct {v8, v10, v11}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+
+    move-object v11, v9
 
     new-instance v9, Lokhttp3/internal/http2/Header;
 
-    move-object v8, v9
+    const-string v12, "204"
 
-    sget-object v14, Lokhttp3/internal/http2/Header;->RESPONSE_STATUS:Lokio/ByteString;
-
-    const-string v10, "200"
-
-    invoke-direct {v9, v14, v10}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
-
-    new-instance v10, Lokhttp3/internal/http2/Header;
-
-    move-object v9, v10
-
-    const-string v11, "204"
-
-    invoke-direct {v10, v14, v11}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
-
-    new-instance v11, Lokhttp3/internal/http2/Header;
-
-    move-object v10, v11
-
-    const-string v12, "206"
-
-    invoke-direct {v11, v14, v12}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+    invoke-direct {v9, v10, v12}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
 
     new-instance v12, Lokhttp3/internal/http2/Header;
 
-    move-object v11, v12
+    const-string v13, "206"
 
-    const-string v13, "304"
+    invoke-direct {v12, v10, v13}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
 
-    invoke-direct {v12, v14, v13}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+    move-object v13, v11
 
-    new-instance v13, Lokhttp3/internal/http2/Header;
+    new-instance v11, Lokhttp3/internal/http2/Header;
 
-    move-object v12, v13
+    const-string v14, "304"
 
-    move-object/from16 v16, v15
+    invoke-direct {v11, v10, v14}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+
+    move-object v14, v12
+
+    new-instance v12, Lokhttp3/internal/http2/Header;
 
     const-string v15, "400"
 
-    invoke-direct {v13, v14, v15}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+    invoke-direct {v12, v10, v15}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
 
-    new-instance v15, Lokhttp3/internal/http2/Header;
+    move-object v15, v13
 
-    move-object v13, v15
+    new-instance v13, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v62, v0
 
     const-string v0, "404"
 
-    invoke-direct {v15, v14, v0}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
+    invoke-direct {v13, v10, v0}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
 
-    new-instance v0, Lokhttp3/internal/http2/Header;
+    move-object v0, v14
 
-    move-object v15, v14
-
-    move-object v14, v0
-
-    move-object/from16 v63, v1
-
-    const-string v1, "500"
-
-    invoke-direct {v0, v15, v1}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v1, v16
-
-    move-object v15, v0
-
-    move-object/from16 v64, v2
-
-    const-string v2, "accept-charset"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
+    new-instance v14, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v16, v0
 
-    const-string v2, "accept-encoding"
+    const-string v0, "500"
 
-    move-object/from16 v65, v3
+    invoke-direct {v14, v10, v0}, Lokhttp3/internal/http2/Header;-><init>(Lokio/ByteString;Ljava/lang/String;)V
 
-    const-string v3, "gzip, deflate"
+    move-object v0, v15
 
-    invoke-direct {v0, v2, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    new-instance v15, Lokhttp3/internal/http2/Header;
 
-    new-instance v0, Lokhttp3/internal/http2/Header;
+    const-string v10, "accept-charset"
+
+    invoke-direct {v15, v10, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v10, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v17, v0
 
-    const-string v2, "accept-language"
+    const-string v0, "accept-encoding"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    move-object/from16 v18, v1
 
-    new-instance v0, Lokhttp3/internal/http2/Header;
+    const-string v1, "gzip, deflate"
 
-    move-object/from16 v18, v0
-
-    const-string v2, "accept-ranges"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v10, v0, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    const-string v1, "accept-language"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v19, v0
 
-    const-string v2, "accept"
+    const-string v0, "accept-ranges"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v20, v0
-
-    const-string v2, "access-control-allow-origin"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v20, v1
+
+    const-string v1, "accept"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v21, v0
 
-    const-string v2, "age"
+    const-string v0, "access-control-allow-origin"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v22, v0
-
-    const-string v2, "allow"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v22, v1
+
+    const-string v1, "age"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v23, v0
 
-    const-string v2, "authorization"
+    const-string v0, "allow"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v24, v0
-
-    const-string v2, "cache-control"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v24, v1
+
+    const-string v1, "authorization"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v25, v0
 
-    const-string v2, "content-disposition"
+    const-string v0, "cache-control"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v26, v0
-
-    const-string v2, "content-encoding"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v26, v1
+
+    const-string v1, "content-disposition"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v27, v0
 
-    const-string v2, "content-language"
+    const-string v0, "content-encoding"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v28, v0
-
-    const-string v2, "content-length"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v28, v1
+
+    const-string v1, "content-language"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v29, v0
 
-    const-string v2, "content-location"
+    const-string v0, "content-length"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v30, v0
-
-    const-string v2, "content-range"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v30, v1
+
+    const-string v1, "content-location"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v31, v0
 
-    const-string v2, "content-type"
+    const-string v0, "content-range"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v32, v0
-
-    const-string v2, "cookie"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v32, v1
+
+    const-string v1, "content-type"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v33, v0
 
-    const-string v2, "date"
+    const-string v0, "cookie"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v34, v0
-
-    const-string v2, "etag"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v34, v1
+
+    const-string v1, "date"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v35, v0
 
-    const-string v2, "expect"
+    const-string v0, "etag"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v36, v0
-
-    const-string v2, "expires"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v36, v1
+
+    const-string v1, "expect"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v37, v0
 
-    const-string v2, "from"
+    const-string v0, "expires"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v38, v0
-
-    const-string v2, "host"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v38, v1
+
+    const-string v1, "from"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v39, v0
 
-    const-string v2, "if-match"
+    const-string v0, "host"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v40, v0
-
-    const-string v2, "if-modified-since"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v40, v1
+
+    const-string v1, "if-match"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v41, v0
 
-    const-string v2, "if-none-match"
+    const-string v0, "if-modified-since"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v42, v0
-
-    const-string v2, "if-range"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v42, v1
+
+    const-string v1, "if-none-match"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v43, v0
 
-    const-string v2, "if-unmodified-since"
+    const-string v0, "if-range"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v44, v0
-
-    const-string v2, "last-modified"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v44, v1
+
+    const-string v1, "if-unmodified-since"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v45, v0
 
-    const-string v2, "link"
+    const-string v0, "last-modified"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v46, v0
-
-    const-string v2, "location"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v46, v1
+
+    const-string v1, "link"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v47, v0
 
-    const-string v2, "max-forwards"
+    const-string v0, "location"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v48, v0
-
-    const-string v2, "proxy-authenticate"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v48, v1
+
+    const-string v1, "max-forwards"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v49, v0
 
-    const-string v2, "proxy-authorization"
+    const-string v0, "proxy-authenticate"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v50, v0
-
-    const-string v2, "range"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v50, v1
+
+    const-string v1, "proxy-authorization"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v51, v0
 
-    const-string v2, "referer"
+    const-string v0, "range"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v52, v0
-
-    const-string v2, "refresh"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v52, v1
+
+    const-string v1, "referer"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v53, v0
 
-    const-string v2, "retry-after"
+    const-string v0, "refresh"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v54, v0
-
-    const-string v2, "server"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v54, v1
+
+    const-string v1, "retry-after"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v55, v0
 
-    const-string v2, "set-cookie"
+    const-string v0, "server"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v56, v0
-
-    const-string/jumbo v2, "strict-transport-security"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v56, v1
+
+    const-string v1, "set-cookie"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v57, v0
 
-    const-string/jumbo v2, "transfer-encoding"
+    const-string v0, "strict-transport-security"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v58, v0
-
-    const-string/jumbo v2, "user-agent"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v58, v1
+
+    const-string v1, "transfer-encoding"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v59, v0
 
-    const-string/jumbo v2, "vary"
+    const-string v0, "user-agent"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Lokhttp3/internal/http2/Header;
-
-    move-object/from16 v60, v0
-
-    const-string/jumbo v2, "via"
-
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Lokhttp3/internal/http2/Header;
+
+    move-object/from16 v60, v1
+
+    const-string v1, "vary"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lokhttp3/internal/http2/Header;
 
     move-object/from16 v61, v0
 
-    const-string/jumbo v2, "www-authenticate"
+    const-string v0, "via"
 
-    invoke-direct {v0, v2, v1}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    move-object/from16 v1, v63
+    new-instance v0, Lokhttp3/internal/http2/Header;
 
-    move-object/from16 v2, v64
+    move-object/from16 v63, v1
 
-    move-object/from16 v3, v65
+    const-string v1, "www-authenticate"
+
+    invoke-direct {v0, v1, v3}, Lokhttp3/internal/http2/Header;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v10
+
+    move-object v10, v1
+
+    move-object/from16 v3, v17
+
+    move-object/from16 v1, v18
+
+    move-object/from16 v17, v19
+
+    move-object/from16 v18, v20
+
+    move-object/from16 v19, v21
+
+    move-object/from16 v20, v22
+
+    move-object/from16 v21, v23
+
+    move-object/from16 v22, v24
+
+    move-object/from16 v23, v25
+
+    move-object/from16 v24, v26
+
+    move-object/from16 v25, v27
+
+    move-object/from16 v26, v28
+
+    move-object/from16 v27, v29
+
+    move-object/from16 v28, v30
+
+    move-object/from16 v29, v31
+
+    move-object/from16 v30, v32
+
+    move-object/from16 v31, v33
+
+    move-object/from16 v32, v34
+
+    move-object/from16 v33, v35
+
+    move-object/from16 v34, v36
+
+    move-object/from16 v35, v37
+
+    move-object/from16 v36, v38
+
+    move-object/from16 v37, v39
+
+    move-object/from16 v38, v40
+
+    move-object/from16 v39, v41
+
+    move-object/from16 v40, v42
+
+    move-object/from16 v41, v43
+
+    move-object/from16 v42, v44
+
+    move-object/from16 v43, v45
+
+    move-object/from16 v44, v46
+
+    move-object/from16 v45, v47
+
+    move-object/from16 v46, v48
+
+    move-object/from16 v47, v49
+
+    move-object/from16 v48, v50
+
+    move-object/from16 v49, v51
+
+    move-object/from16 v50, v52
+
+    move-object/from16 v51, v53
+
+    move-object/from16 v52, v54
+
+    move-object/from16 v53, v55
+
+    move-object/from16 v54, v56
+
+    move-object/from16 v55, v57
+
+    move-object/from16 v56, v58
+
+    move-object/from16 v57, v59
+
+    move-object/from16 v58, v60
+
+    move-object/from16 v59, v61
+
+    move-object/from16 v60, v63
+
+    move-object/from16 v61, v0
 
     filled-new-array/range {v1 .. v61}, [Lokhttp3/internal/http2/Header;
 
@@ -697,7 +767,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "unmodifiableMap(result)"
+    const-string v0, "unmodifiableMap(result)"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 

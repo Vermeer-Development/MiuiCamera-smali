@@ -1,270 +1,55 @@
 .class public final LZe/d;
-.super LZe/a;
+.super LRe/i;
 .source "SourceFile"
 
 
 # virtual methods
-.method public final d()V
-    .locals 2
+.method public final toString()Ljava/lang/String;
+    .locals 6
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
 
-    const/16 v0, 0x15
+    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    invoke-static {v0}, Lcom/xiaomi/gl/ShaderManager;->a(I)I
+    iget-object v0, p0, LRe/i;->c:LSe/b;
 
-    move-result v0
-
-    iput v0, p0, LZe/a;->a:I
-
-    if-eqz v0, :cond_0
-
-    invoke-static {v0}, Landroid/opengl/GLES20;->glUseProgram(I)V
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "uMVPMatrix"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
+    invoke-virtual {v0}, LSe/b;->a()I
 
     move-result v0
 
-    iput v0, p0, LZe/a;->b:I
+    iget-object v1, p0, LRe/i;->d:LSe/b;
 
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "uSTMatrix"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->c:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "sTexture"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->d:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "aPosition"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetAttribLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->e:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "aTexCoord"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetAttribLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->f:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "width"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->g:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "height"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->h:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "radius"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->i:I
-
-    iget v0, p0, LZe/a;->a:I
-
-    const-string v1, "scale"
-
-    invoke-static {v0, v1}, Landroid/opengl/GLES20;->glGetUniformLocation(ILjava/lang/String;)I
-
-    move-result v0
-
-    iput v0, p0, LZe/a;->j:I
-
-    return-void
-
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    const-class v0, LZe/d;
-
-    const-string v1, "BlurProgram: mProgram = 0"
-
-    invoke-static {v0, v1}, LA/Q;->h(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public final f(LPe/h;FIIII)V
-    .locals 15
-
-    move-object v0, p0
-
-    move-object/from16 v1, p1
-
-    move/from16 v2, p3
-
-    move/from16 v3, p4
-
-    move/from16 v4, p5
-
-    invoke-virtual {p0, v2, v3, v4}, LZe/a;->a(III)V
-
-    invoke-virtual {p0, v1, v2, v3}, LZe/a;->b(LPe/h;II)V
-
-    iget v2, v0, LZe/a;->e:I
-
-    invoke-static {v2}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
-
-    iget v2, v0, LZe/a;->f:I
-
-    invoke-static {v2}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
-
-    iget v3, v0, LZe/a;->e:I
-
-    iget-object v8, v0, LZe/a;->q:Ljava/nio/FloatBuffer;
-
-    const/4 v4, 0x2
-
-    const/16 v7, 0x8
-
-    const/16 v5, 0x1406
-
-    const/4 v6, 0x0
-
-    invoke-static/range {v3 .. v8}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
-
-    iget v9, v0, LZe/a;->f:I
-
-    iget-object v14, v0, LZe/a;->r:Ljava/nio/FloatBuffer;
-
-    const/4 v10, 0x2
-
-    const/16 v13, 0x8
-
-    const/16 v11, 0x1406
-
-    const/4 v12, 0x0
-
-    invoke-static/range {v9 .. v14}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
-
-    const v2, 0x84c0
-
-    invoke-static {v2}, Landroid/opengl/GLES20;->glActiveTexture(I)V
-
-    const/16 v2, 0xde1
-
-    move/from16 v3, p6
-
-    invoke-static {v2, v3}, Landroid/opengl/GLES20;->glBindTexture(II)V
-
-    iget v2, v0, LZe/a;->d:I
-
-    const/4 v3, 0x0
-
-    invoke-static {v2, v3}, Landroid/opengl/GLES20;->glUniform1i(II)V
-
-    iget v2, v0, LZe/a;->b:I
-
-    iget-object v4, v1, LPe/h;->j:LUe/h;
-
-    invoke-virtual {v4}, LUe/h;->a()[F
-
-    move-result-object v4
-
-    const/4 v5, 0x1
-
-    invoke-static {v2, v5, v3, v4, v3}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
-
-    iget v2, v0, LZe/a;->c:I
-
-    iget-object v4, v1, LPe/h;->j:LUe/h;
-
-    iget-object v4, v4, LUe/h;->e:[F
-
-    invoke-static {v2, v5, v3, v4, v3}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
-
-    iget v2, v0, LZe/a;->j:I
-
-    move/from16 v4, p2
-
-    invoke-static {v2, v4}, Landroid/opengl/GLES20;->glUniform1f(IF)V
-
-    iget v2, v0, LZe/a;->g:I
-
-    iget-object v1, v1, LPe/h;->f:Landroid/graphics/Rect;
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
-
-    move-result v4
-
-    int-to-float v4, v4
-
-    invoke-static {v2, v4}, Landroid/opengl/GLES20;->glUniform1f(IF)V
-
-    iget v2, v0, LZe/a;->h:I
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
+    invoke-virtual {v1}, LSe/b;->a()I
 
     move-result v1
 
-    int-to-float v1, v1
+    iget-object p0, p0, LRe/i;->f:Landroid/graphics/Rect;
 
-    invoke-static {v2, v1}, Landroid/opengl/GLES20;->glUniform1f(IF)V
+    invoke-virtual {p0}, Landroid/graphics/Rect;->width()I
 
-    iget v1, v0, LZe/a;->i:I
+    move-result v2
 
-    const/high16 v2, 0x40000000    # 2.0f
+    invoke-virtual {p0}, Landroid/graphics/Rect;->height()I
 
-    invoke-static {v1, v2}, Landroid/opengl/GLES20;->glUniform1f(IF)V
+    move-result p0
 
-    const/4 v1, 0x5
+    const-string v3, "RenderParams: fboIn("
 
-    const/4 v2, 0x4
+    const-string v4, ") fboOut("
 
-    invoke-static {v1, v3, v2}, Landroid/opengl/GLES20;->glDrawArrays(III)V
+    const-string v5, ") width("
 
-    iget v1, v0, LZe/a;->e:I
+    invoke-static {v0, v1, v3, v4, v5}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v1}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
+    move-result-object v0
 
-    iget v0, v0, LZe/a;->f:I
+    const-string v1, ") height("
 
-    invoke-static {v0}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
+    const-string v3, ")"
 
-    invoke-static {v3}, Lcom/xiaomi/gl/MIGL;->glBindFramebuffer(I)V
+    invoke-static {v0, v2, v1, p0, v3}, LC/S1;->f(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
-    return-void
+    move-result-object p0
+
+    return-object p0
 .end method

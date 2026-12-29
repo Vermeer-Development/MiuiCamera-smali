@@ -219,7 +219,7 @@
     return-object p0
 
     :cond_0
-    new-instance p0, Lcom/xiaomi/continuity/channel/f;
+    new-instance p0, Lcom/xiaomi/continuity/channel/g;
 
     .line 1
     const-string p1, "response Package is null!"

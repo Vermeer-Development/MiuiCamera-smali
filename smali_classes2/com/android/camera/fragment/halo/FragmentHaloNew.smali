@@ -23,9 +23,9 @@
 .method public final K1()V
     .locals 4
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    iget-boolean v0, v0, LY/a;->b:Z
+    iget-boolean v0, v0, La0/a;->b:Z
 
     const/4 v1, 0x0
 
@@ -34,11 +34,11 @@
     goto :goto_0
 
     :cond_0
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->M0()Z
+    invoke-virtual {v0}, LI7/c;->L0()Z
 
     move-result v0
 
@@ -47,7 +47,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {}, Ls0/e;->s()Z
+    invoke-static {}, Lu0/d;->s()Z
 
     move-result v0
 
@@ -64,13 +64,13 @@
 
     const/high16 v3, 0x3f800000    # 1.0f
 
-    invoke-virtual {p0, v0, v2, v3, v1}, Lcom/android/camera/fragment/halo/FragmentHaloNew;->Pd(Landroid/graphics/Rect;Lk3/g;FI)V
+    invoke-virtual {p0, v0, v2, v3, v1}, Lcom/android/camera/fragment/halo/FragmentHaloNew;->Rd(Landroid/graphics/Rect;Lm3/g;FI)V
 
     :cond_2
     return-void
 .end method
 
-.method public final Pd(Landroid/graphics/Rect;Lk3/g;FI)V
+.method public final Rd(Landroid/graphics/Rect;Lm3/g;FI)V
     .locals 16
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -87,7 +87,7 @@
 
     if-nez v4, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
     iget-object v4, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
@@ -114,14 +114,14 @@
     :cond_2
     if-eqz p2, :cond_3
 
-    invoke-interface/range {p2 .. p2}, Lk3/g;->Q()Lk3/k;
+    invoke-interface/range {p2 .. p2}, Lm3/g;->R()Lm3/k;
 
     move-result-object v4
 
     goto :goto_0
 
     :cond_3
-    sget-object v4, Lk3/k;->a:Lk3/k;
+    sget-object v4, Lm3/k;->a:Lm3/k;
 
     :goto_0
     iget-object v5, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
@@ -146,7 +146,7 @@
 
     if-ne v3, v5, :cond_4
 
-    invoke-virtual/range {p0 .. p1}, Lcom/android/camera/fragment/halo/FragmentHaloNew;->vd(Landroid/graphics/Rect;)V
+    invoke-virtual/range {p0 .. p1}, Lcom/android/camera/fragment/halo/FragmentHaloNew;->yd(Landroid/graphics/Rect;)V
 
     :cond_4
     iget-object v6, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
@@ -165,17 +165,17 @@
 
     iput v7, v6, Landroid/graphics/Rect;->right:I
 
-    sget v7, Ls0/e;->f:I
+    sget v7, Lu0/d;->f:I
 
     iput v7, v6, Landroid/graphics/Rect;->bottom:I
 
-    sget-boolean v6, LG7/b;->i:Z
+    sget-boolean v6, LI7/c;->i:Z
 
-    sget-object v6, LG7/b$b;->a:LG7/b;
+    sget-object v6, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result v6
 
@@ -183,23 +183,23 @@
 
     if-eqz v6, :cond_1b
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v6
 
-    sget-object v8, Lk3/k;->f:Lk3/k;
+    sget-object v8, Lm3/k;->f:Lm3/k;
 
-    sget-object v9, Lk3/k;->e:Lk3/k;
+    sget-object v9, Lm3/k;->e:Lm3/k;
 
-    sget-object v10, Lk3/k;->c:Lk3/k;
+    sget-object v10, Lm3/k;->c:Lm3/k;
 
     const/high16 v11, 0x40000000    # 2.0f
 
     if-eqz v6, :cond_8
 
-    sget v6, Ls0/e;->g:I
+    sget v6, Lu0/d;->g:I
 
-    sget v12, Ls0/e;->f:I
+    sget v12, Lu0/d;->f:I
 
     if-ne v4, v10, :cond_6
 
@@ -274,7 +274,7 @@
 
     int-to-float v5, v5
 
-    invoke-static {v5, v4, v2, v4}, LA/y3;->a(FFFF)F
+    invoke-static {v5, v4, v2, v4}, LA2/l;->c(FFFF)F
 
     move-result v2
 
@@ -287,21 +287,21 @@
     goto/16 :goto_2
 
     :cond_8
-    invoke-static {}, Ls0/b;->M()Z
+    invoke-static {}, Lu0/b;->M()Z
 
     move-result v6
 
-    sget-object v12, Lk3/k;->g:Lk3/k;
+    sget-object v12, Lm3/k;->g:Lm3/k;
 
-    sget-object v13, Lk3/k;->h:Lk3/k;
+    sget-object v13, Lm3/k;->h:Lm3/k;
 
     const/4 v14, 0x4
 
     if-eqz v6, :cond_d
 
-    sget v5, Ls0/e;->g:I
+    sget v5, Lu0/d;->g:I
 
-    sget v6, Ls0/e;->f:I
+    sget v6, Lu0/d;->f:I
 
     if-ne v4, v13, :cond_a
 
@@ -439,7 +439,7 @@
 
     int-to-float v8, v8
 
-    invoke-static {v8, v6, v2, v6}, LA/y3;->a(FFFF)F
+    invoke-static {v8, v6, v2, v6}, LA2/l;->c(FFFF)F
 
     move-result v6
 
@@ -470,15 +470,15 @@
     goto/16 :goto_2
 
     :cond_d
-    invoke-static {}, Ls0/b;->O()Z
+    invoke-static {}, Lu0/b;->O()Z
 
     move-result v6
 
     if-eqz v6, :cond_10
 
-    sget v6, Ls0/e;->g:I
+    sget v6, Lu0/d;->g:I
 
-    sget v8, Ls0/e;->f:I
+    sget v8, Lu0/d;->f:I
 
     if-ne v4, v12, :cond_e
 
@@ -517,7 +517,7 @@
 
     if-ne v3, v5, :cond_f
 
-    invoke-virtual/range {p0 .. p1}, Lcom/android/camera/fragment/halo/FragmentHaloNew;->vd(Landroid/graphics/Rect;)V
+    invoke-virtual/range {p0 .. p1}, Lcom/android/camera/fragment/halo/FragmentHaloNew;->yd(Landroid/graphics/Rect;)V
 
     iget-object v5, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
 
@@ -563,15 +563,15 @@
     goto/16 :goto_2
 
     :cond_10
-    invoke-static {}, Ls0/b;->K()Z
+    invoke-static {}, Lu0/b;->K()Z
 
     move-result v6
 
-    sget-object v12, Lk3/k;->d:Lk3/k;
+    sget-object v12, Lm3/k;->d:Lm3/k;
 
     if-eqz v6, :cond_14
 
-    sget v6, Ls0/e;->g:I
+    sget v6, Lu0/d;->g:I
 
     if-ne v4, v12, :cond_11
 
@@ -610,7 +610,7 @@
 
     if-ne v3, v5, :cond_12
 
-    invoke-virtual/range {p0 .. p1}, Lcom/android/camera/fragment/halo/FragmentHaloNew;->vd(Landroid/graphics/Rect;)V
+    invoke-virtual/range {p0 .. p1}, Lcom/android/camera/fragment/halo/FragmentHaloNew;->yd(Landroid/graphics/Rect;)V
 
     iget-object v3, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
 
@@ -669,25 +669,25 @@
     goto/16 :goto_2
 
     :cond_14
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v5
 
     if-eqz v5, :cond_22
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v5
 
-    iget-boolean v5, v5, Ld0/j;->n:Z
+    iget-boolean v5, v5, Lf0/j;->n:Z
 
     const/4 v6, 0x0
 
     if-eqz v5, :cond_17
 
-    sget v5, Ls0/e;->g:I
+    sget v5, Lu0/d;->g:I
 
-    sget v8, Ls0/e;->f:I
+    sget v8, Lu0/d;->f:I
 
     iget-object v9, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
 
@@ -709,60 +709,67 @@
 
     int-to-float v10, v10
 
-    int-to-float v7, v8
+    move/from16 p2, v11
 
-    div-float/2addr v7, v11
+    int-to-float v11, v8
 
-    sub-float/2addr v7, v10
+    div-float v11, v11, p2
 
-    mul-float/2addr v7, v2
+    sub-float/2addr v11, v10
 
-    add-float/2addr v7, v10
+    mul-float/2addr v11, v2
 
-    float-to-int v7, v7
+    add-float/2addr v11, v10
 
-    iput v7, v9, Landroid/graphics/Rect;->top:I
+    float-to-int v10, v11
+
+    iput v10, v9, Landroid/graphics/Rect;->top:I
+
+    goto :goto_1
 
     :cond_15
+    move/from16 p2, v11
+
+    :goto_1
     if-ne v4, v13, :cond_16
 
-    iget v7, v1, Landroid/graphics/Rect;->left:I
+    iget v10, v1, Landroid/graphics/Rect;->left:I
 
-    int-to-float v7, v7
+    int-to-float v10, v10
 
-    invoke-static {v6, v7, v2, v7}, LA/y3;->a(FFFF)F
+    invoke-static {v6, v10, v2, v10}, LA2/l;->c(FFFF)F
 
-    move-result v7
+    move-result v10
 
-    float-to-int v7, v7
+    float-to-int v10, v10
 
-    iput v7, v9, Landroid/graphics/Rect;->left:I
+    iput v10, v9, Landroid/graphics/Rect;->left:I
 
-    iget-object v7, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
+    iget-object v10, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
 
-    iget v7, v7, Landroid/graphics/Rect;->bottom:I
+    iget v10, v10, Landroid/graphics/Rect;->bottom:I
 
-    int-to-float v7, v7
+    int-to-float v10, v10
 
     int-to-float v8, v8
 
-    div-float/2addr v8, v11
+    div-float v8, v8, p2
 
-    sub-float/2addr v8, v7
+    sub-float/2addr v8, v10
 
     mul-float/2addr v8, v2
 
-    add-float/2addr v8, v7
+    add-float/2addr v8, v10
 
-    float-to-int v7, v8
+    float-to-int v8, v8
 
-    iput v7, v9, Landroid/graphics/Rect;->top:I
+    iput v8, v9, Landroid/graphics/Rect;->top:I
 
     if-ne v3, v14, :cond_16
 
     iget v3, v1, Landroid/graphics/Rect;->right:I
 
-    int-to-float v7, v3
+    int-to-float v8, v3
 
     sub-int/2addr v5, v3
 
@@ -770,7 +777,7 @@
 
     mul-float/2addr v3, v2
 
-    add-float/2addr v3, v7
+    add-float/2addr v3, v8
 
     float-to-int v3, v3
 
@@ -783,7 +790,7 @@
 
     int-to-float v3, v3
 
-    invoke-static {v6, v3, v2, v3}, LA/y3;->a(FFFF)F
+    invoke-static {v6, v3, v2, v3}, LA2/l;->c(FFFF)F
 
     move-result v2
 
@@ -796,67 +803,65 @@
     goto/16 :goto_2
 
     :cond_17
-    sget v5, Ls0/e;->g:I
+    sget v5, Lu0/d;->g:I
 
-    sget v7, Ls0/e;->f:I
+    sget v8, Lu0/d;->f:I
 
-    iget-object v8, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
+    iget-object v11, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
 
-    const/4 v11, 0x0
+    iput v7, v11, Landroid/graphics/Rect;->left:I
 
-    iput v11, v8, Landroid/graphics/Rect;->left:I
+    div-int/lit8 v15, v8, 0x2
 
-    div-int/lit8 v15, v7, 0x2
+    iput v15, v11, Landroid/graphics/Rect;->top:I
 
-    iput v15, v8, Landroid/graphics/Rect;->top:I
+    iput v5, v11, Landroid/graphics/Rect;->right:I
 
-    iput v5, v8, Landroid/graphics/Rect;->right:I
-
-    iput v7, v8, Landroid/graphics/Rect;->bottom:I
+    iput v8, v11, Landroid/graphics/Rect;->bottom:I
 
     if-ne v4, v9, :cond_18
 
-    iget-object v7, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
+    iget-object v8, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
 
-    iput v11, v7, Landroid/graphics/Rect;->top:I
+    iput v7, v8, Landroid/graphics/Rect;->top:I
 
-    iput v15, v7, Landroid/graphics/Rect;->bottom:I
+    iput v15, v8, Landroid/graphics/Rect;->bottom:I
 
     :cond_18
     if-ne v4, v10, :cond_19
 
-    iget-object v7, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
+    iget-object v8, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
 
-    iget v7, v7, Landroid/graphics/Rect;->bottom:I
+    iget v8, v8, Landroid/graphics/Rect;->bottom:I
 
-    iput v7, v8, Landroid/graphics/Rect;->top:I
+    iput v8, v11, Landroid/graphics/Rect;->top:I
 
     :cond_19
     if-ne v4, v13, :cond_1a
 
-    iget v7, v1, Landroid/graphics/Rect;->left:I
+    iget v8, v1, Landroid/graphics/Rect;->left:I
 
-    int-to-float v7, v7
+    int-to-float v8, v8
 
-    invoke-static {v6, v7, v2, v7}, LA/y3;->a(FFFF)F
+    invoke-static {v6, v8, v2, v8}, LA2/l;->c(FFFF)F
 
-    move-result v7
+    move-result v8
 
-    float-to-int v7, v7
+    float-to-int v8, v8
 
-    iput v7, v8, Landroid/graphics/Rect;->left:I
+    iput v8, v11, Landroid/graphics/Rect;->left:I
 
-    iget-object v7, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
+    iget-object v8, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
 
-    iget v7, v7, Landroid/graphics/Rect;->bottom:I
+    iget v8, v8, Landroid/graphics/Rect;->bottom:I
 
-    iput v7, v8, Landroid/graphics/Rect;->top:I
+    iput v8, v11, Landroid/graphics/Rect;->top:I
 
     if-ne v3, v14, :cond_1a
 
     iget v3, v1, Landroid/graphics/Rect;->right:I
 
-    int-to-float v7, v3
+    int-to-float v8, v3
 
     sub-int/2addr v5, v3
 
@@ -864,11 +869,11 @@
 
     mul-float/2addr v3, v2
 
-    add-float/2addr v3, v7
+    add-float/2addr v3, v8
 
     float-to-int v3, v3
 
-    iput v3, v8, Landroid/graphics/Rect;->right:I
+    iput v3, v11, Landroid/graphics/Rect;->right:I
 
     :cond_1a
     if-ne v4, v12, :cond_22
@@ -877,79 +882,72 @@
 
     int-to-float v3, v3
 
-    invoke-static {v6, v3, v2, v3}, LA/y3;->a(FFFF)F
+    invoke-static {v6, v3, v2, v3}, LA2/l;->c(FFFF)F
 
     move-result v2
 
     float-to-int v2, v2
 
-    iput v2, v8, Landroid/graphics/Rect;->left:I
+    iput v2, v11, Landroid/graphics/Rect;->left:I
 
-    iput v15, v8, Landroid/graphics/Rect;->top:I
+    iput v15, v11, Landroid/graphics/Rect;->top:I
 
     goto/16 :goto_2
 
     :cond_1b
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v3
 
     if-eqz v3, :cond_22
 
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result v3
 
-    sget-object v5, Lk3/k;->j:Lk3/k;
+    sget-object v5, Lm3/k;->j:Lm3/k;
 
-    sget-object v6, Lk3/k;->b:Lk3/k;
+    sget-object v6, Lm3/k;->b:Lm3/k;
 
-    sget-object v7, Lk3/k;->i:Lk3/k;
+    sget-object v8, Lm3/k;->i:Lm3/k;
 
     if-eqz v3, :cond_1e
 
-    sget v3, Ls0/e;->g:I
+    sget v3, Lu0/d;->g:I
 
-    iget-object v8, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
+    iget-object v9, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
 
-    sget v9, Ls0/e;->f:I
+    sget v10, Lu0/d;->f:I
 
-    iput v9, v8, Landroid/graphics/Rect;->bottom:I
+    iput v10, v9, Landroid/graphics/Rect;->bottom:I
 
     if-ne v4, v6, :cond_1c
 
     iget-object v6, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
 
-    const/4 v9, 0x0
-
-    iput v9, v6, Landroid/graphics/Rect;->left:I
+    iput v7, v6, Landroid/graphics/Rect;->left:I
 
     iput v3, v6, Landroid/graphics/Rect;->right:I
 
-    iput v9, v8, Landroid/graphics/Rect;->left:I
+    iput v7, v9, Landroid/graphics/Rect;->left:I
 
-    iput v3, v8, Landroid/graphics/Rect;->right:I
-
-    goto :goto_1
+    iput v3, v9, Landroid/graphics/Rect;->right:I
 
     :cond_1c
-    const/4 v9, 0x0
+    if-ne v4, v8, :cond_1d
 
-    :goto_1
-    if-ne v4, v7, :cond_1d
-
-    iput v9, v8, Landroid/graphics/Rect;->left:I
+    iput v7, v9, Landroid/graphics/Rect;->left:I
 
     iget v6, v1, Landroid/graphics/Rect;->bottom:I
 
-    iput v6, v8, Landroid/graphics/Rect;->top:I
+    iput v6, v9, Landroid/graphics/Rect;->top:I
 
-    iput v3, v8, Landroid/graphics/Rect;->right:I
+    iput v3, v9, Landroid/graphics/Rect;->right:I
 
     :cond_1d
     if-ne v4, v5, :cond_22
 
-    iput v9, v8, Landroid/graphics/Rect;->left:I
+    iput v7, v9, Landroid/graphics/Rect;->left:I
 
     iget v4, v1, Landroid/graphics/Rect;->top:I
 
@@ -967,38 +965,36 @@
 
     float-to-int v2, v4
 
-    iput v2, v8, Landroid/graphics/Rect;->top:I
+    iput v2, v9, Landroid/graphics/Rect;->top:I
 
-    iput v3, v8, Landroid/graphics/Rect;->right:I
+    iput v3, v9, Landroid/graphics/Rect;->right:I
 
     goto :goto_2
 
     :cond_1e
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
     move-result v3
 
     if-eqz v3, :cond_20
 
-    sget v3, Ls0/e;->g:I
+    sget v3, Lu0/d;->g:I
 
-    sget v6, Ls0/e;->f:I
+    sget v6, Lu0/d;->f:I
 
-    iget-object v8, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
+    iget-object v9, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
 
-    const/4 v9, 0x0
+    iput v7, v9, Landroid/graphics/Rect;->left:I
 
-    iput v9, v8, Landroid/graphics/Rect;->left:I
+    iget v10, v1, Landroid/graphics/Rect;->bottom:I
 
-    iget v9, v1, Landroid/graphics/Rect;->bottom:I
+    iput v10, v9, Landroid/graphics/Rect;->top:I
 
-    iput v9, v8, Landroid/graphics/Rect;->top:I
+    iput v3, v9, Landroid/graphics/Rect;->right:I
 
-    iput v3, v8, Landroid/graphics/Rect;->right:I
+    iput v6, v9, Landroid/graphics/Rect;->bottom:I
 
-    iput v6, v8, Landroid/graphics/Rect;->bottom:I
-
-    if-ne v4, v7, :cond_1f
+    if-ne v4, v8, :cond_1f
 
     iget-object v3, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
 
@@ -1044,29 +1040,27 @@
     goto :goto_2
 
     :cond_20
-    invoke-static {}, Ls0/b;->V()Z
+    invoke-static {}, Lu0/b;->V()Z
 
     move-result v3
 
     if-eqz v3, :cond_22
 
-    sget v3, Ls0/e;->g:I
+    sget v3, Lu0/d;->g:I
 
-    sget v5, Ls0/e;->f:I
+    sget v5, Lu0/d;->f:I
 
-    iget-object v8, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
+    iget-object v9, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->f:Landroid/graphics/Rect;
 
-    const/4 v9, 0x0
+    iput v7, v9, Landroid/graphics/Rect;->left:I
 
-    iput v9, v8, Landroid/graphics/Rect;->left:I
+    iget v10, v1, Landroid/graphics/Rect;->top:I
 
-    iget v9, v1, Landroid/graphics/Rect;->top:I
+    iput v10, v9, Landroid/graphics/Rect;->top:I
 
-    iput v9, v8, Landroid/graphics/Rect;->top:I
+    iput v3, v9, Landroid/graphics/Rect;->right:I
 
-    iput v3, v8, Landroid/graphics/Rect;->right:I
-
-    iput v5, v8, Landroid/graphics/Rect;->bottom:I
+    iput v5, v9, Landroid/graphics/Rect;->bottom:I
 
     if-ne v4, v6, :cond_21
 
@@ -1086,10 +1080,10 @@
 
     float-to-int v3, v3
 
-    iput v3, v8, Landroid/graphics/Rect;->top:I
+    iput v3, v9, Landroid/graphics/Rect;->top:I
 
     :cond_21
-    if-ne v4, v7, :cond_22
+    if-ne v4, v8, :cond_22
 
     iget v3, v1, Landroid/graphics/Rect;->bottom:I
 
@@ -1107,13 +1101,13 @@
 
     float-to-int v2, v3
 
-    iput v2, v8, Landroid/graphics/Rect;->top:I
+    iput v2, v9, Landroid/graphics/Rect;->top:I
 
     :cond_22
     :goto_2
-    sget-object v2, LY/a;->f:LY/a;
+    sget-object v2, La0/a;->f:La0/a;
 
-    iget-boolean v2, v2, LY/a;->b:Z
+    iget-boolean v2, v2, La0/a;->b:Z
 
     if-eqz v2, :cond_29
 
@@ -1123,11 +1117,11 @@
 
     iget-object v0, v0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
 
-    iget-boolean v4, v2, Lcom/android/camera/ui/FlashHaloView;->g0:Z
+    iget-boolean v4, v2, Lcom/android/camera/ui/FlashHaloView;->f0:Z
 
     if-eqz v4, :cond_29
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v4
 
@@ -1136,11 +1130,11 @@
     goto/16 :goto_3
 
     :cond_23
-    iput-object v3, v2, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Rect;
+    iput-object v3, v2, Lcom/android/camera/ui/FlashHaloView;->i0:Landroid/graphics/Rect;
 
-    iput-object v1, v2, Lcom/android/camera/ui/FlashHaloView;->h0:Landroid/graphics/Rect;
+    iput-object v1, v2, Lcom/android/camera/ui/FlashHaloView;->g0:Landroid/graphics/Rect;
 
-    iput-object v0, v2, Lcom/android/camera/ui/FlashHaloView;->i0:Landroid/graphics/Rect;
+    iput-object v0, v2, Lcom/android/camera/ui/FlashHaloView;->h0:Landroid/graphics/Rect;
 
     iget v4, v0, Landroid/graphics/Rect;->left:I
 
@@ -1212,7 +1206,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, v2, Lcom/android/camera/ui/FlashHaloView;->i0:Landroid/graphics/Rect;
+    iget-object v1, v2, Lcom/android/camera/ui/FlashHaloView;->h0:Landroid/graphics/Rect;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -1220,21 +1214,19 @@
 
     move-result-object v0
 
-    const/4 v1, 0x0
-
-    new-array v1, v1, [Ljava/lang/Object;
+    new-array v1, v7, [Ljava/lang/Object;
 
     const-string v3, "FlashHaloView"
 
     invoke-static {v3, v0, v1}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, v2, Lcom/android/camera/ui/FlashHaloView;->k0:Landroid/graphics/Path;
+    iget-object v0, v2, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Path;
 
     invoke-virtual {v0}, Landroid/graphics/Path;->reset()V
 
-    iget-object v3, v2, Lcom/android/camera/ui/FlashHaloView;->k0:Landroid/graphics/Path;
+    iget-object v3, v2, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Path;
 
-    iget-object v0, v2, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Rect;
+    iget-object v0, v2, Lcom/android/camera/ui/FlashHaloView;->i0:Landroid/graphics/Rect;
 
     iget v1, v0, Landroid/graphics/Rect;->left:I
 
@@ -1252,68 +1244,64 @@
 
     int-to-float v7, v0
 
-    sget-object v0, Landroid/graphics/Path$Direction;->CCW:Landroid/graphics/Path$Direction;
+    sget-object v13, Landroid/graphics/Path$Direction;->CCW:Landroid/graphics/Path$Direction;
 
-    move-object v8, v0
+    move-object v8, v13
 
     invoke-virtual/range {v3 .. v8}, Landroid/graphics/Path;->addRect(FFFFLandroid/graphics/Path$Direction;)V
 
-    iget-object v1, v2, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Rect;
+    iget-object v0, v2, Lcom/android/camera/ui/FlashHaloView;->i0:Landroid/graphics/Rect;
 
-    iget-object v3, v2, Lcom/android/camera/ui/FlashHaloView;->i0:Landroid/graphics/Rect;
+    iget-object v1, v2, Lcom/android/camera/ui/FlashHaloView;->h0:Landroid/graphics/Rect;
 
-    invoke-virtual {v1, v3}, Landroid/graphics/Rect;->contains(Landroid/graphics/Rect;)Z
+    invoke-virtual {v0, v1}, Landroid/graphics/Rect;->contains(Landroid/graphics/Rect;)Z
 
-    move-result v1
+    move-result v0
 
-    if-nez v1, :cond_28
+    if-nez v0, :cond_28
 
-    iget-object v8, v2, Lcom/android/camera/ui/FlashHaloView;->k0:Landroid/graphics/Path;
+    iget-object v8, v2, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Path;
 
-    iget-object v1, v2, Lcom/android/camera/ui/FlashHaloView;->i0:Landroid/graphics/Rect;
+    iget-object v0, v2, Lcom/android/camera/ui/FlashHaloView;->h0:Landroid/graphics/Rect;
 
-    iget v3, v1, Landroid/graphics/Rect;->left:I
+    iget v1, v0, Landroid/graphics/Rect;->left:I
 
-    int-to-float v9, v3
+    int-to-float v9, v1
 
-    iget v3, v1, Landroid/graphics/Rect;->top:I
+    iget v1, v0, Landroid/graphics/Rect;->top:I
 
-    int-to-float v10, v3
+    int-to-float v10, v1
 
-    iget v3, v1, Landroid/graphics/Rect;->right:I
+    iget v1, v0, Landroid/graphics/Rect;->right:I
 
-    int-to-float v11, v3
+    int-to-float v11, v1
 
-    iget v1, v1, Landroid/graphics/Rect;->bottom:I
+    iget v0, v0, Landroid/graphics/Rect;->bottom:I
 
-    int-to-float v12, v1
-
-    move-object v13, v0
+    int-to-float v12, v0
 
     invoke-virtual/range {v8 .. v13}, Landroid/graphics/Path;->addRect(FFFFLandroid/graphics/Path$Direction;)V
 
     :cond_28
-    iget-object v8, v2, Lcom/android/camera/ui/FlashHaloView;->k0:Landroid/graphics/Path;
+    iget-object v8, v2, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Path;
 
-    iget-object v1, v2, Lcom/android/camera/ui/FlashHaloView;->h0:Landroid/graphics/Rect;
+    iget-object v0, v2, Lcom/android/camera/ui/FlashHaloView;->g0:Landroid/graphics/Rect;
 
-    iget v3, v1, Landroid/graphics/Rect;->left:I
+    iget v1, v0, Landroid/graphics/Rect;->left:I
 
-    int-to-float v9, v3
+    int-to-float v9, v1
 
-    iget v3, v1, Landroid/graphics/Rect;->top:I
+    iget v1, v0, Landroid/graphics/Rect;->top:I
 
-    int-to-float v10, v3
+    int-to-float v10, v1
 
-    iget v3, v1, Landroid/graphics/Rect;->right:I
+    iget v1, v0, Landroid/graphics/Rect;->right:I
 
-    int-to-float v11, v3
+    int-to-float v11, v1
 
-    iget v1, v1, Landroid/graphics/Rect;->bottom:I
+    iget v0, v0, Landroid/graphics/Rect;->bottom:I
 
-    int-to-float v12, v1
-
-    move-object v13, v0
+    int-to-float v12, v0
 
     invoke-virtual/range {v8 .. v13}, Landroid/graphics/Path;->addRect(FFFFLandroid/graphics/Path$Direction;)V
 
@@ -1324,7 +1312,7 @@
     return-void
 .end method
 
-.method public final Vd()V
+.method public final Yd()V
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->a:Lcom/android/camera/ui/FlashHaloView;
@@ -1338,9 +1326,9 @@
 
     move-result-object v0
 
-    sget-object v1, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
-    iget-boolean v2, v1, LY/a;->a:Z
+    iget-boolean v2, v1, La0/a;->a:Z
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
@@ -1348,11 +1336,11 @@
 
     check-cast v3, Lcom/android/camera/ActivityBase;
 
-    iget-object v3, v3, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object v3, v3, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
     invoke-virtual {v0, v2, v3}, Lcom/android/camera/effect/EffectController;->U(ZLcom/android/camera/ui/h0;)V
 
-    iget-boolean v0, v1, LY/a;->b:Z
+    iget-boolean v0, v1, La0/a;->b:Z
 
     const/4 v1, 0x1
 
@@ -1366,11 +1354,11 @@
     goto :goto_1
 
     :cond_1
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->M0()Z
+    invoke-virtual {v0}, LI7/c;->L0()Z
 
     move-result v0
 
@@ -1379,7 +1367,7 @@
     goto :goto_0
 
     :cond_2
-    invoke-static {}, Ls0/e;->s()Z
+    invoke-static {}, Lu0/d;->s()Z
 
     move-result v0
 
@@ -1435,7 +1423,7 @@
     return-void
 .end method
 
-.method public final notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+.method public final notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
     .locals 1
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -1443,30 +1431,30 @@
         type = 0x0
     .end annotation
 
-    invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/halo/FragmentHaloBase;->notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+    invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/halo/FragmentHaloBase;->notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p4
-
-    const-class v0, Lf0/s0;
-
-    invoke-virtual {p4, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p4
 
-    check-cast p4, Lf0/s0;
+    const-class v0, Lh0/y0;
 
-    invoke-virtual {p4}, Lf0/s0;->b()I
+    invoke-virtual {p4, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p4
+
+    check-cast p4, Lh0/y0;
+
+    invoke-virtual {p4}, Lh0/y0;->b()I
 
     move-result p4
 
-    invoke-virtual {p0, p2, p1, p3, p4}, Lcom/android/camera/fragment/halo/FragmentHaloNew;->Pd(Landroid/graphics/Rect;Lk3/g;FI)V
+    invoke-virtual {p0, p2, p1, p3, p4}, Lcom/android/camera/fragment/halo/FragmentHaloNew;->Rd(Landroid/graphics/Rect;Lm3/g;FI)V
 
     return-void
 .end method
 
-.method public final vd(Landroid/graphics/Rect;)V
+.method public final yd(Landroid/graphics/Rect;)V
     .locals 5
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -1555,7 +1543,7 @@
 
     iput p1, p0, Landroid/graphics/Rect;->bottom:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/fragment/halo/FragmentHaloNew;->e:Landroid/graphics/Rect;
@@ -1602,6 +1590,5 @@
 
     iput p1, p0, Landroid/graphics/Rect;->bottom:I
 
-    :goto_0
     return-void
 .end method

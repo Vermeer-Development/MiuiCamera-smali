@@ -3,21 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements LS3/a;
+.implements LU3/a;
 
 
 # virtual methods
-.method public abstract F()V
+.method public abstract C5(B)Z
 .end method
 
-.method public abstract Zc()V
-.end method
-
-.method public abstract onOrientationChanged(III)V
-.end method
-
-.method public reset()V
-    .locals 0
-
-    return-void
+.method public abstract F0()V
 .end method

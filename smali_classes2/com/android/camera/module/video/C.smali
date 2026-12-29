@@ -17,7 +17,7 @@
 
     const/16 v1, 0x7d0
 
-    invoke-static {v0, v1}, Lic/f;->e(Ljava/lang/String;I)I
+    invoke-static {v0, v1}, Lkc/f;->e(Ljava/lang/String;I)I
 
     move-result v0
 
@@ -77,7 +77,7 @@
 
     move-result-object p2
 
-    const p3, 0x7f1411cc
+    const p3, 0x7f14135c
 
     invoke-virtual {p2, p3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -89,7 +89,9 @@
 
     invoke-virtual {p1, p0}, Ljava/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object p1
@@ -145,7 +147,7 @@
 
     invoke-direct {v0, p2}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0}, Ljc/y;->h(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v0}, Llc/x;->h(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -201,7 +203,7 @@
 
     const-string/jumbo v0, "x"
 
-    invoke-static {p2, p0, p1, v0}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0, p1, v0}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -209,13 +211,13 @@
 
     invoke-virtual {v2, p1, p0}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, Lq3/b;->j()Lq3/b;
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
     move-result-object p0
 
-    iget-object p0, p0, Lq3/b;->a:Lq3/a;
+    iget-object p0, p0, Ls3/b;->a:Ls3/a;
 
-    invoke-interface {p0}, Lq3/a;->c()Landroid/location/Location;
+    invoke-interface {p0}, Ls3/a;->c()Landroid/location/Location;
 
     move-result-object p0
 
@@ -271,7 +273,7 @@
 
     invoke-virtual {v2, p1, p0}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Boolean;)V
 
-    sget-boolean p0, Lt6/b;->j:Z
+    sget-boolean p0, Lv6/b;->j:Z
 
     if-eqz p0, :cond_2
 
@@ -316,13 +318,13 @@
 
     sget-object v7, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    invoke-static {v1, v6}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
     move-object/from16 v7, p3
 
-    invoke-static {v7, v1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v7, v1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -334,15 +336,15 @@
     move-object v1, v7
 
     :goto_0
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v7
 
-    invoke-virtual {v7}, LF3/f;->R()LZ5/d;
+    invoke-virtual {v7}, LH3/f;->R()Lb6/c;
 
     move-result-object v7
 
-    invoke-static {v7}, LZ5/e;->E3(LZ5/d;)Z
+    invoke-static {v7}, Lb6/d;->y3(Lb6/c;)Z
 
     move-result v8
 
@@ -356,14 +358,14 @@
 
     const-string v7, "_HDR10"
 
-    invoke-static {v1, v7}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v7}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     goto :goto_1
 
     :cond_1
-    invoke-static {v7}, LZ5/e;->G3(LZ5/d;)Z
+    invoke-static {v7}, Lb6/d;->A3(Lb6/c;)Z
 
     move-result v8
 
@@ -377,14 +379,14 @@
 
     const-string v7, "_HDR10PLUS"
 
-    invoke-static {v1, v7}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v7}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     goto :goto_1
 
     :cond_2
-    invoke-static {v7}, LZ5/e;->H3(LZ5/d;)Z
+    invoke-static {v7}, Lb6/d;->B3(Lb6/c;)Z
 
     move-result v7
 
@@ -398,18 +400,18 @@
 
     const-string v7, "_HLG"
 
-    invoke-static {v1, v7}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v7}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     goto :goto_1
 
     :cond_3
-    sget-object v7, LG7/b$b;->a:LG7/b;
+    sget-object v7, LI7/c$b;->a:LI7/c;
 
-    iget-object v7, v7, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v7, v7, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v7}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->q6()Z
+    invoke-virtual {v7}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->s6()Z
 
     move-result v7
 
@@ -423,7 +425,7 @@
 
     const-string v7, "_DOLBY"
 
-    invoke-static {v1, v7}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v7}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -434,23 +436,23 @@
 
     const-string v7, "_8K"
 
-    invoke-static {v1, v7}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v7}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     :cond_5
     :goto_1
-    invoke-static/range {p4 .. p4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v7
 
     if-nez v7, :cond_a
 
-    invoke-virtual/range {p4 .. p4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const/4 v7, -0x1
 
-    invoke-virtual/range {p4 .. p4}, Ljava/lang/String;->hashCode()I
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
 
     move-result v8
 
@@ -459,7 +461,7 @@
     goto :goto_2
 
     :sswitch_0
-    const-string/jumbo v8, "slow_motion_480_direct"
+    const-string v8, "slow_motion_480_direct"
 
     invoke-virtual {v2, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -475,7 +477,7 @@
     goto :goto_2
 
     :sswitch_1
-    const-string/jumbo v8, "slow_motion_240"
+    const-string v8, "slow_motion_240"
 
     invoke-virtual {v2, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -491,7 +493,7 @@
     goto :goto_2
 
     :sswitch_2
-    const-string/jumbo v8, "slow_motion_120"
+    const-string v8, "slow_motion_120"
 
     invoke-virtual {v2, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -507,7 +509,7 @@
     goto :goto_2
 
     :sswitch_3
-    const-string/jumbo v8, "slow_motion_960_direct"
+    const-string v8, "slow_motion_960_direct"
 
     invoke-virtual {v2, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -528,7 +530,7 @@
     :pswitch_0
     const-string v7, "_HSR_480"
 
-    invoke-static {v1, v7}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v7}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -537,7 +539,7 @@
     :pswitch_1
     const-string v7, "_HSR_240"
 
-    invoke-static {v1, v7}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v7}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -546,7 +548,7 @@
     :pswitch_2
     const-string v7, "_HSR_120"
 
-    invoke-static {v1, v7}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v7}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -555,7 +557,7 @@
     :pswitch_3
     const-string v7, "_HSR_960"
 
-    invoke-static {v1, v7}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v7}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -569,13 +571,13 @@
 
     move-result-object v8
 
-    invoke-static/range {p4 .. p4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v9
 
     if-nez v9, :cond_c
 
-    const-string/jumbo v9, "slow_motion_3840"
+    const-string v9, "slow_motion_3840"
 
     invoke-virtual {v2, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -583,7 +585,7 @@
 
     if-nez v9, :cond_b
 
-    const-string/jumbo v9, "slow_motion_1920"
+    const-string v9, "slow_motion_1920"
 
     invoke-virtual {v2, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -591,7 +593,7 @@
 
     if-nez v9, :cond_b
 
-    const-string/jumbo v9, "slow_motion_960"
+    const-string v9, "slow_motion_960"
 
     invoke-virtual {v2, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -599,7 +601,7 @@
 
     if-nez v9, :cond_b
 
-    const-string/jumbo v9, "slow_motion_480"
+    const-string v9, "slow_motion_480"
 
     invoke-virtual {v2, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -608,23 +610,23 @@
     if-eqz v2, :cond_c
 
     :cond_b
-    sget-object v2, Ll4/A;->a:Ljava/lang/String;
+    sget-object v2, Ln4/C;->a:Ljava/lang/String;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v9, Ll4/A;->f:Ljava/lang/String;
+    sget-object v9, Ln4/C;->f:Ljava/lang/String;
 
     const-string v10, "/.temp"
 
-    invoke-static {v2, v9, v10}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v9, v10}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
     new-instance v9, Ljava/io/File;
 
-    invoke-static {v2}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v10
 
@@ -632,37 +634,37 @@
 
     const-string v12, ".nomedia"
 
-    invoke-static {v10, v11, v12}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v10, v11, v12}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v10
 
     invoke-direct {v9, v10}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v9}, Ljc/y;->l(Ljava/io/File;)V
+    invoke-static {v9}, Llc/x;->l(Ljava/io/File;)V
 
     goto :goto_4
 
     :cond_c
     if-eqz v3, :cond_d
 
-    sget-object v2, Ll4/A;->f:Ljava/lang/String;
+    sget-object v2, Ln4/C;->f:Ljava/lang/String;
 
     goto :goto_4
 
     :cond_d
     new-instance v2, Ljava/io/File;
 
-    sget-object v9, Ll4/A;->a:Ljava/lang/String;
+    sget-object v9, Ln4/C;->a:Ljava/lang/String;
 
     new-instance v9, Ljava/lang/StringBuilder;
 
     invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v10, Ll4/A;->a:Ljava/lang/String;
+    sget-object v10, Ln4/C;->a:Ljava/lang/String;
 
     const-string v11, "/DCIM/Camera"
 
-    invoke-static {v9, v10, v11}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v9, v10, v11}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v9
 
@@ -683,7 +685,7 @@
     goto :goto_4
 
     :cond_e
-    sget-object v2, Ll4/A;->f:Ljava/lang/String;
+    sget-object v2, Ln4/C;->f:Ljava/lang/String;
 
     :goto_4
     move v9, v5
@@ -691,7 +693,7 @@
     :cond_f
     add-int/2addr v9, v4
 
-    invoke-static {v1, v8}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v8}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v10
 
@@ -711,7 +713,7 @@
 
     move-result-object v11
 
-    invoke-static {v11}, LFa/b;->i(Ljava/lang/String;)Z
+    invoke-static {v11}, LC/F;->k(Ljava/lang/String;)Z
 
     move-result v12
 
@@ -721,7 +723,7 @@
 
     const-string v14, "add a suffix caz dup title for exists path: "
 
-    invoke-static {v14, v11}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v14, v11}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v14
 
@@ -830,13 +832,13 @@
 
     invoke-virtual {v2, v1, v0}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, Lq3/b;->j()Lq3/b;
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
     move-result-object v0
 
-    iget-object v0, v0, Lq3/b;->a:Lq3/a;
+    iget-object v0, v0, Ls3/b;->a:Ls3/a;
 
-    invoke-interface {v0}, Lq3/a;->c()Landroid/location/Location;
+    invoke-interface {v0}, Ls3/a;->c()Landroid/location/Location;
 
     move-result-object v0
 
@@ -949,7 +951,7 @@
 
     invoke-direct {v1, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v1}, Ljc/y;->h(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v1}, Llc/x;->h(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -971,13 +973,13 @@
 
     invoke-virtual {v0, v1, p0}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, Lq3/b;->j()Lq3/b;
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
     move-result-object p0
 
-    iget-object p0, p0, Lq3/b;->a:Lq3/a;
+    iget-object p0, p0, Ls3/b;->a:Ls3/a;
 
-    invoke-interface {p0}, Lq3/a;->c()Landroid/location/Location;
+    invoke-interface {p0}, Ls3/a;->c()Landroid/location/Location;
 
     move-result-object p0
 
@@ -1065,7 +1067,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Ll4/A;->c(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Ln4/C;->c(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1075,7 +1077,7 @@
 .method public static i(I)I
     .locals 2
 
-    invoke-static {p0}, LF3/f;->h0(I)Z
+    invoke-static {p0}, LH3/f;->h0(I)Z
 
     move-result p0
 
@@ -1089,13 +1091,13 @@
     const-string p0, "pref_camera_hsr_value_key"
 
     :goto_0
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, p0, v1}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, p0, v1}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1134,7 +1136,7 @@
 .method public static j(IJ)J
     .locals 8
 
-    invoke-static {}, Ll4/A;->h()J
+    invoke-static {}, Ln4/C;->h()J
 
     move-result-wide v0
 
@@ -1144,7 +1146,7 @@
 
     const-string v2, "getRecorderMaxFileSize init maxFileSize: "
 
-    invoke-static {v0, v1, v2}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -1166,7 +1168,7 @@
 
     const-string v0, "getRecorderMaxFileSize debugSize: "
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1183,13 +1185,13 @@
 
     if-lez p0, :cond_1
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    iget-object p0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->i3()Z
+    invoke-virtual {p0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->k3()Z
 
     move-result p0
 
@@ -1215,7 +1217,7 @@
 
     const-string p0, "getRecorderMaxFileSize VIDEO_MIN_SINGLE_FILE_SIZE: "
 
-    invoke-static {v6, v7, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v7, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1239,7 +1241,7 @@
 
     const-string p0, "getRecorderMaxFileSize intentSize: "
 
-    invoke-static {p1, p2, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1247,13 +1249,10 @@
 
     invoke-static {v5, p0, v0}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_2
+    return-wide p1
 
     :cond_3
-    move-wide p1, v0
-
-    :goto_2
-    return-wide p1
+    return-wide v0
 .end method
 
 .method public static k(JID)J
@@ -1290,30 +1289,30 @@
 .method public static l()Ljava/lang/Boolean;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera/module/O;->m()Z
+    invoke-static {}, Lcom/android/camera/module/J;->m()Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
-    invoke-static {}, Lcom/android/camera/module/O;->h()Z
+    invoke-static {}, Lcom/android/camera/module/J;->h()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->o0()Z
+    invoke-virtual {v0}, LI7/c;->n0()Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
     :cond_0
-    invoke-static {}, Lcom/android/camera/module/O;->g()Z
+    invoke-static {}, Lcom/android/camera/module/J;->g()Z
 
     move-result v0
 

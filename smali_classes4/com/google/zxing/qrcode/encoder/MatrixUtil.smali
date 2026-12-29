@@ -89,323 +89,335 @@
 
     sput-object v2, Lcom/google/zxing/qrcode/encoder/MatrixUtil;->POSITION_ADJUSTMENT_PATTERN:[[I
 
-    new-array v2, v1, [I
+    new-array v10, v1, [I
 
-    move-object v10, v2
+    fill-array-data v10, :array_7
 
-    fill-array-data v2, :array_7
+    new-array v11, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v11, :array_8
 
-    move-object v11, v2
+    new-array v12, v1, [I
 
-    fill-array-data v2, :array_8
+    fill-array-data v12, :array_9
 
-    new-array v2, v1, [I
+    new-array v13, v1, [I
 
-    move-object v12, v2
+    fill-array-data v13, :array_a
 
-    fill-array-data v2, :array_9
+    new-array v14, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v14, :array_b
 
-    move-object v13, v2
+    new-array v15, v1, [I
 
-    fill-array-data v2, :array_a
-
-    new-array v2, v1, [I
-
-    move-object v14, v2
-
-    fill-array-data v2, :array_b
+    fill-array-data v15, :array_c
 
     new-array v2, v1, [I
-
-    move-object v15, v2
-
-    fill-array-data v2, :array_c
-
-    new-array v2, v1, [I
-
-    move-object/from16 v16, v2
 
     fill-array-data v2, :array_d
 
-    new-array v2, v1, [I
+    new-array v3, v1, [I
 
-    move-object/from16 v17, v2
+    fill-array-data v3, :array_e
 
-    fill-array-data v2, :array_e
+    new-array v4, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v4, :array_f
 
-    move-object/from16 v18, v2
+    new-array v5, v1, [I
 
-    fill-array-data v2, :array_f
+    fill-array-data v5, :array_10
 
-    new-array v2, v1, [I
+    new-array v6, v1, [I
 
-    move-object/from16 v19, v2
+    fill-array-data v6, :array_11
 
-    fill-array-data v2, :array_10
+    new-array v7, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v7, :array_12
 
-    move-object/from16 v20, v2
+    new-array v8, v1, [I
 
-    fill-array-data v2, :array_11
+    fill-array-data v8, :array_13
 
-    new-array v2, v1, [I
+    new-array v0, v1, [I
 
-    move-object/from16 v21, v2
+    fill-array-data v0, :array_14
 
-    fill-array-data v2, :array_12
+    new-array v9, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v9, :array_15
 
-    move-object/from16 v22, v2
+    move-object/from16 v23, v0
 
-    fill-array-data v2, :array_13
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_16
 
-    move-object/from16 v23, v2
+    move-object/from16 v25, v0
 
-    fill-array-data v2, :array_14
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_17
 
-    move-object/from16 v24, v2
+    move-object/from16 v26, v0
 
-    fill-array-data v2, :array_15
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_18
 
-    move-object/from16 v25, v2
+    move-object/from16 v27, v0
 
-    fill-array-data v2, :array_16
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_19
 
-    move-object/from16 v26, v2
+    move-object/from16 v28, v0
 
-    fill-array-data v2, :array_17
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_1a
 
-    move-object/from16 v27, v2
+    move-object/from16 v29, v0
 
-    fill-array-data v2, :array_18
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_1b
 
-    move-object/from16 v28, v2
+    move-object/from16 v30, v0
 
-    fill-array-data v2, :array_19
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_1c
 
-    move-object/from16 v29, v2
+    move-object/from16 v31, v0
 
-    fill-array-data v2, :array_1a
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_1d
 
-    move-object/from16 v30, v2
+    move-object/from16 v32, v0
 
-    fill-array-data v2, :array_1b
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_1e
 
-    move-object/from16 v31, v2
+    move-object/from16 v33, v0
 
-    fill-array-data v2, :array_1c
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_1f
 
-    move-object/from16 v32, v2
+    move-object/from16 v34, v0
 
-    fill-array-data v2, :array_1d
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_20
 
-    move-object/from16 v33, v2
+    move-object/from16 v35, v0
 
-    fill-array-data v2, :array_1e
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_21
 
-    move-object/from16 v34, v2
+    move-object/from16 v36, v0
 
-    fill-array-data v2, :array_1f
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_22
 
-    move-object/from16 v35, v2
+    move-object/from16 v37, v0
 
-    fill-array-data v2, :array_20
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_23
 
-    move-object/from16 v36, v2
+    move-object/from16 v38, v0
 
-    fill-array-data v2, :array_21
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_24
 
-    move-object/from16 v37, v2
+    move-object/from16 v39, v0
 
-    fill-array-data v2, :array_22
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_25
 
-    move-object/from16 v38, v2
+    move-object/from16 v40, v0
 
-    fill-array-data v2, :array_23
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_26
 
-    move-object/from16 v39, v2
+    move-object/from16 v41, v0
 
-    fill-array-data v2, :array_24
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_27
 
-    move-object/from16 v40, v2
+    move-object/from16 v42, v0
 
-    fill-array-data v2, :array_25
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_28
 
-    move-object/from16 v41, v2
+    move-object/from16 v43, v0
 
-    fill-array-data v2, :array_26
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_29
 
-    move-object/from16 v42, v2
+    move-object/from16 v44, v0
 
-    fill-array-data v2, :array_27
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_2a
 
-    move-object/from16 v43, v2
+    move-object/from16 v45, v0
 
-    fill-array-data v2, :array_28
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_2b
 
-    move-object/from16 v44, v2
+    move-object/from16 v46, v0
 
-    fill-array-data v2, :array_29
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_2c
 
-    move-object/from16 v45, v2
+    move-object/from16 v47, v0
 
-    fill-array-data v2, :array_2a
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_2d
 
-    move-object/from16 v46, v2
+    move-object/from16 v48, v0
 
-    fill-array-data v2, :array_2b
+    new-array v0, v1, [I
 
-    new-array v2, v1, [I
+    fill-array-data v0, :array_2e
 
-    move-object/from16 v47, v2
+    move-object/from16 v49, v0
 
-    fill-array-data v2, :array_2c
+    move-object/from16 v16, v2
 
-    new-array v2, v1, [I
+    move-object/from16 v17, v3
 
-    move-object/from16 v48, v2
+    move-object/from16 v18, v4
 
-    fill-array-data v2, :array_2d
+    move-object/from16 v19, v5
 
-    new-array v2, v1, [I
+    move-object/from16 v20, v6
 
-    move-object/from16 v49, v2
+    move-object/from16 v21, v7
 
-    fill-array-data v2, :array_2e
+    move-object/from16 v22, v8
+
+    move-object/from16 v24, v9
 
     filled-new-array/range {v10 .. v49}, [[I
 
-    move-result-object v2
+    move-result-object v0
 
-    sput-object v2, Lcom/google/zxing/qrcode/encoder/MatrixUtil;->POSITION_ADJUSTMENT_PATTERN_COORDINATE_TABLE:[[I
+    sput-object v0, Lcom/google/zxing/qrcode/encoder/MatrixUtil;->POSITION_ADJUSTMENT_PATTERN_COORDINATE_TABLE:[[I
 
-    const/16 v2, 0x8
+    const/16 v0, 0x8
 
-    filled-new-array {v2, v9}, [I
-
-    move-result-object v10
-
-    filled-new-array {v2, v0}, [I
-
-    move-result-object v11
-
-    const/4 v3, 0x2
-
-    filled-new-array {v2, v3}, [I
-
-    move-result-object v12
-
-    const/4 v4, 0x3
-
-    filled-new-array {v2, v4}, [I
-
-    move-result-object v13
-
-    const/4 v5, 0x4
-
-    filled-new-array {v2, v5}, [I
-
-    move-result-object v14
-
-    const/4 v6, 0x5
-
-    filled-new-array {v2, v6}, [I
-
-    move-result-object v15
-
-    filled-new-array {v2, v1}, [I
-
-    move-result-object v16
-
-    filled-new-array {v2, v2}, [I
-
-    move-result-object v17
-
-    filled-new-array {v1, v2}, [I
-
-    move-result-object v18
-
-    filled-new-array {v6, v2}, [I
-
-    move-result-object v19
-
-    filled-new-array {v5, v2}, [I
-
-    move-result-object v20
-
-    filled-new-array {v4, v2}, [I
-
-    move-result-object v21
-
-    filled-new-array {v3, v2}, [I
-
-    move-result-object v22
+    const/4 v2, 0x0
 
     filled-new-array {v0, v2}, [I
 
-    move-result-object v23
+    move-result-object v3
 
-    filled-new-array {v9, v2}, [I
+    const/4 v2, 0x1
 
-    move-result-object v24
+    filled-new-array {v0, v2}, [I
 
-    filled-new-array/range {v10 .. v24}, [[I
+    move-result-object v4
+
+    const/4 v2, 0x2
+
+    filled-new-array {v0, v2}, [I
+
+    move-result-object v5
+
+    const/4 v6, 0x3
+
+    filled-new-array {v0, v6}, [I
+
+    move-result-object v7
+
+    const/4 v8, 0x4
+
+    move-object v9, v7
+
+    filled-new-array {v0, v8}, [I
+
+    move-result-object v7
+
+    const/4 v10, 0x5
+
+    filled-new-array {v0, v10}, [I
+
+    move-result-object v11
+
+    move-object v12, v9
+
+    filled-new-array {v0, v1}, [I
+
+    move-result-object v9
+
+    filled-new-array {v0, v0}, [I
+
+    move-result-object v13
+
+    filled-new-array {v1, v0}, [I
+
+    move-result-object v1
+
+    filled-new-array {v10, v0}, [I
+
+    move-result-object v10
+
+    filled-new-array {v8, v0}, [I
+
+    move-result-object v8
+
+    filled-new-array {v6, v0}, [I
+
+    move-result-object v14
+
+    filled-new-array {v2, v0}, [I
+
+    move-result-object v15
+
+    const/4 v2, 0x1
+
+    filled-new-array {v2, v0}, [I
+
+    move-result-object v16
+
+    const/4 v2, 0x0
+
+    filled-new-array {v2, v0}, [I
+
+    move-result-object v17
+
+    move-object v6, v12
+
+    move-object v12, v10
+
+    move-object v10, v13
+
+    move-object v13, v8
+
+    move-object v8, v11
+
+    move-object v11, v1
+
+    filled-new-array/range {v3 .. v17}, [[I
 
     move-result-object v0
 
@@ -1655,12 +1667,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1828,7 +1839,7 @@
 
     if-ge v0, v1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/zxing/qrcode/decoder/Version;->getVersionNumber()I
@@ -1892,6 +1903,7 @@
     goto :goto_0
 
     :cond_3
+    :goto_2
     return-void
 .end method
 
@@ -1911,7 +1923,7 @@
 
     if-ge v0, v1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     new-instance v0, Lcom/google/zxing/common/BitArray;
@@ -1974,5 +1986,6 @@
     goto :goto_0
 
     :cond_2
+    :goto_2
     return-void
 .end method

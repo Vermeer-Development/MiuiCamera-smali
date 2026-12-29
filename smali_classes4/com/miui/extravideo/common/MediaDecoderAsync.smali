@@ -196,7 +196,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :catch_0
     move-exception p1
@@ -213,7 +213,6 @@
     iput-object p1, p0, Lcom/miui/extravideo/common/MediaDecoderAsync;->mInitException:Ljava/lang/Exception;
 
     :cond_1
-    :goto_2
     return-void
 .end method
 
@@ -399,7 +398,7 @@
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/miui/extravideo/common/MediaDecoderAsync;->mListener:Lcom/miui/extravideo/common/MediaDecoderAsync$DecodeUpdateListener;
@@ -409,6 +408,5 @@
     invoke-interface {p0, v0}, Lcom/miui/extravideo/common/MediaDecoderAsync$DecodeUpdateListener;->onDecodeStop(Z)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

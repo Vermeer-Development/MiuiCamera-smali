@@ -40,6 +40,9 @@
 .field private static final serialVersionUID:J
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
 .end field
 
 
@@ -56,9 +59,6 @@
             "Lcom/google/common/collect/ImmutableListMultimap<",
             "TV;TK;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -173,9 +173,6 @@
 
 .method public static copyOf(Ljava/lang/Iterable;)Lcom/google/common/collect/ImmutableListMultimap;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K:",
@@ -316,7 +313,7 @@
     :cond_3
     new-instance p0, Lcom/google/common/collect/ImmutableListMultimap;
 
-    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->build()Lcom/google/common/collect/ImmutableMap;
+    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->buildOrThrow()Lcom/google/common/collect/ImmutableMap;
 
     move-result-object p1
 
@@ -587,6 +584,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;,
@@ -660,11 +660,9 @@
     :cond_1
     new-instance p0, Ljava/io/InvalidObjectException;
 
-    const/16 p1, 0x1f
+    const-string p1, "Invalid value count "
 
-    const-string v0, "Invalid value count "
-
-    invoke-static {p1, v6, v0}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v6}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -674,7 +672,7 @@
 
     :cond_2
     :try_start_0
-    invoke-virtual {v1}, Lcom/google/common/collect/ImmutableMap$Builder;->build()Lcom/google/common/collect/ImmutableMap;
+    invoke-virtual {v1}, Lcom/google/common/collect/ImmutableMap$Builder;->buildOrThrow()Lcom/google/common/collect/ImmutableMap;
 
     move-result-object p1
     :try_end_0
@@ -712,11 +710,9 @@
     :cond_3
     new-instance p0, Ljava/io/InvalidObjectException;
 
-    const/16 p1, 0x1d
+    const-string p1, "Invalid key count "
 
-    const-string v1, "Invalid key count "
-
-    invoke-static {p1, v0, v1}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -728,6 +724,9 @@
 .method private writeObject(Ljava/io/ObjectOutputStream;)V
     .locals 0
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Throws;
@@ -847,10 +846,6 @@
 
 .method public bridge synthetic removeAll(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableCollection;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -871,10 +866,6 @@
 
 .method public final removeAll(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -905,10 +896,6 @@
 
 .method public bridge synthetic removeAll(Ljava/lang/Object;)Ljava/util/Collection;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -929,10 +916,6 @@
 
 .method public bridge synthetic removeAll(Ljava/lang/Object;)Ljava/util/List;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 

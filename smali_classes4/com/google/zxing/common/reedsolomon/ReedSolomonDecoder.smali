@@ -205,7 +205,7 @@
 .end method
 
 .method private runEuclideanAlgorithm(Lcom/google/zxing/common/reedsolomon/GenericGFPoly;Lcom/google/zxing/common/reedsolomon/GenericGFPoly;I)[Lcom/google/zxing/common/reedsolomon/GenericGFPoly;
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/zxing/common/reedsolomon/ReedSolomonException;
@@ -248,11 +248,11 @@
 
     move-object p1, v7
 
-    move-object v8, v1
+    move-object v7, v1
 
     move-object v1, v0
 
-    move-object v0, v8
+    move-object v0, v7
 
     invoke-virtual {p1}, Lcom/google/zxing/common/reedsolomon/GenericGFPoly;->getDegree()I
 

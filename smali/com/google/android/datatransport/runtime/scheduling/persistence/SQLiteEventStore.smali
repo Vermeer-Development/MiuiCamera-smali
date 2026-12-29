@@ -36,10 +36,10 @@
 
 .field private final monotonicClock:Lcom/google/android/datatransport/runtime/time/Clock;
 
-.field private final packageName:Ljf/a;
+.field private final packageName:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Ljava/lang/String;",
             ">;"
         }
@@ -66,7 +66,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/scheduling/persistence/EventStoreConfig;Lcom/google/android/datatransport/runtime/scheduling/persistence/SchemaManager;Ljf/a;)V
+.method public constructor <init>(Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/scheduling/persistence/EventStoreConfig;Lcom/google/android/datatransport/runtime/scheduling/persistence/SchemaManager;Lmf/a;)V
     .locals 0
     .param p1    # Lcom/google/android/datatransport/runtime/time/Clock;
         .annotation build Lcom/google/android/datatransport/runtime/time/WallTime;
@@ -83,7 +83,7 @@
             "Lcom/google/android/datatransport/runtime/time/Clock;",
             "Lcom/google/android/datatransport/runtime/scheduling/persistence/EventStoreConfig;",
             "Lcom/google/android/datatransport/runtime/scheduling/persistence/SchemaManager;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Ljava/lang/String;",
             ">;)V"
         }
@@ -99,7 +99,7 @@
 
     iput-object p3, p0, Lcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore;->config:Lcom/google/android/datatransport/runtime/scheduling/persistence/EventStoreConfig;
 
-    iput-object p5, p0, Lcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore;->packageName:Ljf/a;
+    iput-object p5, p0, Lcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore;->packageName:Lmf/a;
 
     return-void
 .end method
@@ -636,12 +636,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1353,9 +1352,9 @@
 
     move-result-object p1
 
-    iget-object p0, p0, Lcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore;->packageName:Ljf/a;
+    iget-object p0, p0, Lcom/google/android/datatransport/runtime/scheduling/persistence/SQLiteEventStore;->packageName:Lmf/a;
 
-    invoke-interface {p0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {p0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1787,7 +1786,7 @@
 
     move-result-object v0
 
-    const-string v1, "payload_encoding"
+    const-string/jumbo v1, "payload_encoding"
 
     invoke-virtual {v5, v1, v0}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -1825,7 +1824,7 @@
     new-array v0, v3, [B
 
     :goto_1
-    const-string v1, "payload"
+    const-string/jumbo v1, "payload"
 
     invoke-virtual {v5, v1, v0}, Landroid/content/ContentValues;->put(Ljava/lang/String;[B)V
 
@@ -2242,7 +2241,7 @@
 
     const-string v2, " WHERE log_source = ? AND reason = ?"
 
-    invoke-static {p2, p3, v0, v2}, LE5/a;->f(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, v0, v2}, LAc/d0;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -2422,9 +2421,9 @@
 
     const-string/jumbo v5, "uptime_ms"
 
-    const-string v6, "payload_encoding"
+    const-string/jumbo v6, "payload_encoding"
 
-    const-string v7, "payload"
+    const-string/jumbo v7, "payload"
 
     const-string v8, "code"
 

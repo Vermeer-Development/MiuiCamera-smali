@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
+        "LCf/a<",
         "Ljava/lang/Boolean;",
         ">;"
     }
@@ -65,7 +65,7 @@
 
 # virtual methods
 .method public final invoke()Ljava/lang/Boolean;
-    .locals 4
+    .locals 5
 
     .line 2
     sget-object v0, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->INSTANCE:Landroidx/window/layout/SafeWindowLayoutComponentProvider;
@@ -76,12 +76,14 @@
 
     move-result-object v1
 
+    const/4 v2, 0x0
+
     .line 3
-    const-string v2, "getWindowLayoutComponent"
+    new-array v3, v2, [Ljava/lang/Class;
 
-    const/4 v3, 0x0
+    const-string v4, "getWindowLayoutComponent"
 
-    invoke-virtual {v1, v2, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v1, v4, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v1
 
@@ -93,20 +95,20 @@
     move-result-object p0
 
     .line 5
-    const-string v2, "getWindowLayoutComponentMethod"
+    const-string v3, "getWindowLayoutComponentMethod"
 
-    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-static {v0, v1}, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->access$isPublic(Landroidx/window/layout/SafeWindowLayoutComponentProvider;Ljava/lang/reflect/Method;)Z
 
-    move-result v2
+    move-result v3
 
-    if-eqz v2, :cond_0
+    if-eqz v3, :cond_0
 
     .line 6
-    const-string/jumbo v2, "windowLayoutComponentClass"
+    const-string/jumbo v3, "windowLayoutComponentClass"
 
-    invoke-static {p0, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-static {v0, v1, p0}, Landroidx/window/layout/SafeWindowLayoutComponentProvider;->access$doesReturn(Landroidx/window/layout/SafeWindowLayoutComponentProvider;Ljava/lang/reflect/Method;Ljava/lang/Class;)Z
 
@@ -114,15 +116,10 @@
 
     if-eqz p0, :cond_0
 
-    const/4 p0, 0x1
-
-    goto :goto_0
+    const/4 v2, 0x1
 
     :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p0
 

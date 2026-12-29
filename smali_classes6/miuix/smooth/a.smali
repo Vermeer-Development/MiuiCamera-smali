@@ -251,9 +251,9 @@
 .method public static constructor <clinit>()V
     .locals 7
 
-    const v0, 0x7f0406b4
+    const v0, 0x7f0406b6
 
-    const v1, 0x7f04072d
+    const v1, 0x7f04072f
 
     filled-new-array {v0, v1}, [I
 
@@ -263,7 +263,7 @@
 
     const v0, 0x7f040098
 
-    const v1, 0x7f04045f
+    const v1, 0x7f040461
 
     const v2, 0x10101a5
 
@@ -309,11 +309,11 @@
 
     sput-object v2, Lmiuix/smooth/a;->GradientColorItem:[I
 
-    const v2, 0x7f040540
+    const v2, 0x7f040542
 
-    const v3, 0x7f040562
+    const v3, 0x7f040564
 
-    const v4, 0x7f040843
+    const v4, 0x7f040845
 
     filled-new-array {v2, v3, v4}, [I
 
@@ -327,11 +327,11 @@
 
     sput-object v0, Lmiuix/smooth/a;->MiuixInsets:[I
 
-    const v0, 0x7f0404c4
+    const v0, 0x7f0404c6
 
-    const v5, 0x7f0405b0
+    const v5, 0x7f0405b2
 
-    const v6, 0x7f0405e1
+    const v6, 0x7f0405e3
 
     filled-new-array {v0, v5, v6}, [I
 
@@ -353,13 +353,13 @@
 
     sput-object v0, Lmiuix/smooth/a;->MiuixManifestUsesSdk:[I
 
-    const v0, 0x7f0405a6
+    const v0, 0x7f0405a8
 
-    const v2, 0x7f0405a8
+    const v2, 0x7f0405aa
 
     const v3, 0x1010354
 
-    const v4, 0x7f0405a3
+    const v4, 0x7f0405a5
 
     const/16 v5, 0x9
 
@@ -369,7 +369,7 @@
 
     sput-object v5, Lmiuix/smooth/a;->MiuixSmoothContainerDrawable:[I
 
-    const v5, 0x7f0405a2
+    const v5, 0x7f0405a4
 
     new-array v6, v1, [I
 
@@ -397,9 +397,9 @@
 
     sput-object v0, Lmiuix/smooth/a;->MiuixSmoothGradientDrawable:[I
 
-    const v0, 0x7f040302
+    const v0, 0x7f040304
 
-    const v1, 0x7f0403d4
+    const v1, 0x7f0403d6
 
     const v2, 0x10100d0
 
@@ -415,13 +415,13 @@
 
     :array_0
     .array-data 4
-        0x7f040395
-        0x7f040396
         0x7f040397
         0x7f040398
         0x7f040399
         0x7f04039a
         0x7f04039b
+        0x7f04039c
+        0x7f04039d
     .end array-data
 
     :array_1
@@ -431,11 +431,11 @@
         0x101053f
         0x101056f
         0x1010570
-        0x7f040393
-        0x7f04039c
-        0x7f04039d
+        0x7f040395
         0x7f04039e
-        0x7f040934
+        0x7f04039f
+        0x7f0403a0
+        0x7f040936
     .end array-data
 
     :array_2
@@ -456,13 +456,13 @@
 
     :array_3
     .array-data 4
-        0x7f040593
-        0x7f040594
         0x7f040595
         0x7f040596
         0x7f040597
         0x7f040598
         0x7f040599
+        0x7f04059a
+        0x7f04059b
     .end array-data
 
     :array_4
@@ -473,9 +473,9 @@
         0x10101ab
         0x10101ac
         0x1010354
-        0x7f0405a3
-        0x7f0405a6
+        0x7f0405a5
         0x7f0405a8
+        0x7f0405aa
     .end array-data
 
     :array_5
@@ -486,10 +486,10 @@
         0x10101ab
         0x10101ac
         0x1010354
-        0x7f0405a2
-        0x7f0405a3
-        0x7f0405a6
+        0x7f0405a4
+        0x7f0405a5
         0x7f0405a8
+        0x7f0405aa
     .end array-data
 
     :array_6
@@ -500,8 +500,8 @@
         0x10101ab
         0x10101ac
         0x1010354
-        0x7f0405a3
-        0x7f0405a6
+        0x7f0405a5
+        0x7f0405a8
     .end array-data
 
     :array_7
@@ -512,9 +512,9 @@
         0x10101ab
         0x10101ac
         0x1010354
-        0x7f0405a2
-        0x7f0405a3
-        0x7f0405a6
+        0x7f0405a4
+        0x7f0405a5
         0x7f0405a8
+        0x7f0405aa
     .end array-data
 .end method

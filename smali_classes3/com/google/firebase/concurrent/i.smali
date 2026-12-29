@@ -42,11 +42,11 @@
 .method public final addCompleter(Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;)Ljava/util/concurrent/ScheduledFuture;
     .locals 8
 
+    iget-object v0, p0, Lcom/google/firebase/concurrent/i;->a:Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;
+
     iget-object v1, p0, Lcom/google/firebase/concurrent/i;->b:Ljava/lang/Runnable;
 
     iget-wide v2, p0, Lcom/google/firebase/concurrent/i;->c:J
-
-    iget-object v0, p0, Lcom/google/firebase/concurrent/i;->a:Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;
 
     iget-wide v4, p0, Lcom/google/firebase/concurrent/i;->d:J
 

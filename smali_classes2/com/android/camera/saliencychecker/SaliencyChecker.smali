@@ -39,7 +39,7 @@
     :try_end_0
     .catch Ljava/lang/UnsatisfiedLinkError; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -68,7 +68,6 @@
 
     invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -218,13 +217,13 @@
 
     move-result-object v2
 
-    new-instance v4, LA/u2;
+    new-instance v4, LA2/i;
 
-    const/16 v5, 0xa
+    const/4 v5, 0x7
 
-    invoke-direct {v4, v5, p0, v1}, LA/u2;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v4, v5, p0, v1}, LA2/i;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-static {v2, v4}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v2, v4}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_0
     const-string p0, "destroy X"
@@ -259,7 +258,7 @@
     :goto_0
     const-string v1, "hasInit: "
 
-    invoke-static {v1, p0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v1, p0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v1
 
@@ -337,7 +336,7 @@
     :goto_0
     invoke-virtual {p0}, Lcom/android/camera/saliencychecker/SaliencyChecker;->destroy()V
 
-    const-string/jumbo v0, "size changed, reinit"
+    const-string v0, "size changed, reinit"
 
     new-array v4, v2, [Ljava/lang/Object;
 
@@ -469,7 +468,7 @@
     :goto_0
     const-string p1, "process X: "
 
-    invoke-static {p1, p0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p1, p0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p1
 

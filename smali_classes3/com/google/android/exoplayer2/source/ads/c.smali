@@ -34,13 +34,13 @@
 .method public final run()V
     .locals 2
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ads/c;->c:Ljava/io/IOException;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ads/c;->a:Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$AdPrepareListener;
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/source/ads/c;->a:Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$AdPrepareListener;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/source/ads/c;->b:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    iget-object p0, p0, Lcom/google/android/exoplayer2/source/ads/c;->b:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/source/ads/c;->c:Ljava/io/IOException;
 
-    invoke-static {v1, p0, v0}, Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$AdPrepareListener;->b(Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$AdPrepareListener;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Ljava/io/IOException;)V
+    invoke-static {v0, v1, p0}, Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$AdPrepareListener;->b(Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$AdPrepareListener;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Ljava/io/IOException;)V
 
     return-void
 .end method

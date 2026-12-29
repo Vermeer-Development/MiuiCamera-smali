@@ -50,37 +50,37 @@
 
     check-cast p1, Landroid/widget/TextView;
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->a0()Z
+    invoke-static {}, LI7/c;->a0()Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    const v1, 0x7f140e8d
+    const v1, 0x7f140fec
 
     goto :goto_0
 
     :cond_0
-    const v1, 0x7f140e8a
+    const v1, 0x7f140fe9
 
     :goto_0
     invoke-virtual {p1, v1}, Landroid/widget/TextView;->setText(I)V
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-static {v0}, LM/i;->i(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->i(Landroid/view/View;)V
 
     return-void
 .end method
 
 .method public final onClick(Landroid/view/View;)V
-    .locals 1
+    .locals 2
 
     invoke-virtual {p1}, Landroid/view/View;->getId()I
 
@@ -90,7 +90,7 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p1, Landroid/content/Intent;
@@ -105,15 +105,17 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {v0}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    const/4 v0, 0x1
+    const-string v0, "StartActivityWhenLocked"
 
-    invoke-static {p1, v0}, Ljc/f;->w(Landroid/content/Intent;Z)V
+    const/4 v1, 0x1
+
+    invoke-virtual {p1, v0, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
 
     :cond_1
     invoke-virtual {p0, p1}, Landroid/app/Activity;->startActivity(Landroid/content/Intent;)V
@@ -126,8 +128,7 @@
 
     const-string p1, "attr_video_surround_sound_demo"
 
-    invoke-static {p0, p1}, LG4/a;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, p1}, LI4/a;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method

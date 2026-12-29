@@ -47,9 +47,9 @@
 
     const/4 v0, 0x2
 
-    sget-object v1, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
-    invoke-virtual {v1}, LY/a;->h()Z
+    invoke-virtual {v1}, La0/a;->h()Z
 
     move-result v1
 
@@ -65,20 +65,20 @@
 
     iput p1, p0, Lcom/android/camera/ui/SlideMaskView;->f:I
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
     if-eqz p3, :cond_0
 
     move v4, v5
 
     :cond_0
-    invoke-virtual {p1, v4, v1}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v4, v1}, La0/d;->a(IZ)I
 
     move-result p1
 
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
-    invoke-virtual {p2, v3, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v3, v2}, La0/d;->a(IZ)I
 
     move-result p2
 
@@ -94,11 +94,11 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/SlideMaskView;->d:[F
 
-    new-instance p1, Landroid/graphics/LinearGradient;
+    new-instance v0, Landroid/graphics/LinearGradient;
 
-    iget p2, p0, Lcom/android/camera/ui/SlideMaskView;->f:I
+    iget p1, p0, Lcom/android/camera/ui/SlideMaskView;->f:I
 
-    int-to-float v3, p2
+    int-to-float v3, p1
 
     iget-object v5, p0, Lcom/android/camera/ui/SlideMaskView;->c:[I
 
@@ -112,11 +112,9 @@
 
     const/4 v1, 0x0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v7}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    iput-object p1, p0, Lcom/android/camera/ui/SlideMaskView;->a:Landroid/graphics/LinearGradient;
+    iput-object v0, p0, Lcom/android/camera/ui/SlideMaskView;->a:Landroid/graphics/LinearGradient;
 
     goto :goto_0
 
@@ -129,20 +127,20 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/SlideMaskView;->d:[F
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
-    invoke-virtual {p1, v3, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v3, v2}, La0/d;->a(IZ)I
 
     move-result p1
 
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
     if-eqz p3, :cond_2
 
     move v4, v5
 
     :cond_2
-    invoke-virtual {p2, v4, v1}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v4, v1}, La0/d;->a(IZ)I
 
     move-result p2
 
@@ -152,11 +150,11 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/SlideMaskView;->c:[I
 
-    new-instance p1, Landroid/graphics/LinearGradient;
+    new-instance v0, Landroid/graphics/LinearGradient;
 
-    iget p2, p0, Lcom/android/camera/ui/SlideMaskView;->e:I
+    iget p1, p0, Lcom/android/camera/ui/SlideMaskView;->e:I
 
-    int-to-float v4, p2
+    int-to-float v4, p1
 
     iget-object v5, p0, Lcom/android/camera/ui/SlideMaskView;->c:[I
 
@@ -170,11 +168,9 @@
 
     const/4 v1, 0x0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v7}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    iput-object p1, p0, Lcom/android/camera/ui/SlideMaskView;->a:Landroid/graphics/LinearGradient;
+    iput-object v0, p0, Lcom/android/camera/ui/SlideMaskView;->a:Landroid/graphics/LinearGradient;
 
     :goto_0
     invoke-virtual {p0}, Landroid/view/View;->postInvalidate()V

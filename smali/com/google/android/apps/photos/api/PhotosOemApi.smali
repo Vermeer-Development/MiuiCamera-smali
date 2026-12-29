@@ -31,7 +31,7 @@
 .method public static getAuthority(Landroid/content/Context;)Ljava/lang/String;
     .locals 1
 
-    const v0, 0x7f140f6e
+    const v0, 0x7f1410e1
 
     invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -275,7 +275,9 @@
     return-object p1
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     invoke-interface {p0}, Landroid/database/Cursor;->close()V
 
@@ -283,14 +285,14 @@
 
     :cond_1
     :goto_0
+    const/4 p1, 0x0
+
     if-eqz p0, :cond_2
 
     invoke-interface {p0}, Landroid/database/Cursor;->close()V
 
     :cond_2
-    const/4 p0, 0x0
-
-    return-object p0
+    return-object p1
 .end method
 
 .method public static getSpecialTypeIdFromQueryDataUri(Landroid/net/Uri;)Ljava/lang/String;

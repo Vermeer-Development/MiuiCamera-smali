@@ -22,7 +22,7 @@
         "Ljava/lang/Thread;",
         "<init>",
         "()V",
-        "Lkf/A;",
+        "Lnf/x;",
         "run",
         "okio"
     }
@@ -109,7 +109,7 @@
 
     :cond_1
     :try_start_3
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 

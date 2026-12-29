@@ -32,7 +32,7 @@
         "source",
         "",
         "byteCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "write",
         "(Lokio/Buffer;J)V",
         "flush",
@@ -72,7 +72,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -160,7 +160,7 @@
 .method public write(Lokio/Buffer;J)V
     .locals 7
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -184,7 +184,7 @@
 
     move-result-object p0
 
-    invoke-interface {p0, p1, p2, p3}, Lokio/Sink;->write(Lokio/Buffer;J)V
+    invoke-interface {p0, p1, v5, v6}, Lokio/Sink;->write(Lokio/Buffer;J)V
 
     return-void
 

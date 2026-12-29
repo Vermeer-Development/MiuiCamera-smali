@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation runtime Lcom/google/common/hash/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -310,11 +307,7 @@
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 4
-    invoke-static {p2}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
-
-    move-result-object p0
-
-    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+    invoke-static {v0, p2}, Ljava/util/Collections;->addAll(Ljava/util/Collection;[Ljava/lang/Object;)Z
 
     .line 5
     new-instance p0, Lcom/google/common/hash/Hashing$ConcatenatedHashFunction;
@@ -337,7 +330,7 @@
 .end method
 
 .method public static concatenating(Ljava/lang/Iterable;)Lcom/google/common/hash/HashFunction;
-    .locals 4
+    .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -381,32 +374,24 @@
 
     .line 10
     :cond_0
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
 
     move-result p0
 
-    const/4 v1, 0x0
+    xor-int/lit8 p0, p0, 0x1
 
-    if-lez p0, :cond_1
-
-    const/4 p0, 0x1
-
-    goto :goto_1
-
-    :cond_1
-    move p0, v1
-
-    :goto_1
-    const-string v2, "number of hash functions (%s) must be > 0"
+    const-string v1, "number of hash functions (%s) must be > 0"
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
-    move-result v3
+    move-result v2
 
-    invoke-static {p0, v2, v3}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;I)V
+    invoke-static {p0, v1, v2}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;I)V
 
     .line 11
     new-instance p0, Lcom/google/common/hash/Hashing$ConcatenatedHashFunction;
+
+    const/4 v1, 0x0
 
     new-array v1, v1, [Lcom/google/common/hash/HashFunction;
 
@@ -511,6 +496,14 @@
     .locals 1
 
     sget-object v0, Lcom/google/common/hash/FarmHashFingerprint64;->FARMHASH_FINGERPRINT_64:Lcom/google/common/hash/HashFunction;
+
+    return-object v0
+.end method
+
+.method public static fingerprint2011()Lcom/google/common/hash/HashFunction;
+    .locals 1
+
+    sget-object v0, Lcom/google/common/hash/Fingerprint2011;->FINGERPRINT_2011:Lcom/google/common/hash/HashFunction;
 
     return-object v0
 .end method
@@ -752,29 +745,37 @@
 .end method
 
 .method private static hmacToString(Ljava/lang/String;Ljava/security/Key;)Ljava/lang/String;
-    .locals 4
+    .locals 2
+
+    const-string v0, "Hashing."
+
+    const-string v1, "(Key[algorithm="
+
+    invoke-static {v0, p0, v1}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
 
     invoke-interface {p1}, Ljava/security/Key;->getAlgorithm()Ljava/lang/String;
 
     move-result-object v0
 
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", format="
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     invoke-interface {p1}, Ljava/security/Key;->getFormat()Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v1, "Hashing."
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v2, "(Key[algorithm="
+    const-string p1, "])"
 
-    const-string v3, ", format="
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v1, p0, v2, v0, v3}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p0
-
-    const-string v0, "])"
-
-    invoke-static {p0, p1, v0}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
@@ -903,16 +904,14 @@
 .end method
 
 .method public static sipHash24(JJ)Lcom/google/common/hash/HashFunction;
-    .locals 8
+    .locals 7
 
     .line 2
-    new-instance v7, Lcom/google/common/hash/SipHashFunction;
+    new-instance v0, Lcom/google/common/hash/SipHashFunction;
 
     const/4 v1, 0x2
 
     const/4 v2, 0x4
-
-    move-object v0, v7
 
     move-wide v3, p0
 
@@ -920,5 +919,5 @@
 
     invoke-direct/range {v0 .. v6}, Lcom/google/common/hash/SipHashFunction;-><init>(IIJJ)V
 
-    return-object v7
+    return-object v0
 .end method

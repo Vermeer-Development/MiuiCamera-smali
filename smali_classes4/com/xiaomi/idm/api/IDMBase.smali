@@ -30,7 +30,7 @@
         "serviceId",
         "connectionId",
         "(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
-        "Lkf/A;",
+        "Lnf/x;",
         "unbindService",
         "()V",
         "Landroid/content/Intent;",
@@ -574,7 +574,7 @@
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->unbindService(Landroid/content/ServiceConnection;)V
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -584,12 +584,12 @@
     move-exception v0
 
     :try_start_2
-    invoke-static {v0}, Lkf/l;->a(Ljava/lang/Throwable;)Lkf/k$a;
+    invoke-static {v0}, Lnf/j;->a(Ljava/lang/Throwable;)Lnf/i$a;
 
     move-result-object v0
 
     :goto_0
-    invoke-static {v0}, Lkf/k;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
+    invoke-static {v0}, Lnf/i;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
 
     move-result-object v0
 
@@ -625,7 +625,7 @@
     iput-boolean v1, p0, Lcom/xiaomi/idm/api/IDMBase;->mShouldUnbind:Z
 
     :cond_1
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
@@ -701,7 +701,7 @@
 
     const-string p1, " not recognized"
 
-    invoke-static {p0, p3, p1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p0, p1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -713,27 +713,26 @@
 
     invoke-static {p2, p0, p1}, Lcom/xiaomi/idm/util/LogUtil;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-virtual {p2, p0}, Lcom/xiaomi/idm/internal/Connection;->setAdvancedDirectChannelConnected(Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-virtual {p2, p0}, Lcom/xiaomi/idm/internal/Connection;->setAdvanceChannelConnected(Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     invoke-virtual {p2, p0}, Lcom/xiaomi/idm/internal/Connection;->setBasicChannelConnected(Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_5
     invoke-virtual {p2, p0}, Lcom/xiaomi/idm/internal/Connection;->setAutoChannelConnected(Z)V
 
-    :goto_1
     return-void
 .end method
 
@@ -879,12 +878,11 @@
 
     invoke-direct {p0}, Lcom/xiaomi/mi_connect_service/IMiConnect$Default;-><init>()V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    :goto_0
     return-object p0
 .end method
 
@@ -917,16 +915,16 @@
 
     if-nez p0, :cond_1
 
-    goto :goto_0
+    return-object v2
 
     :cond_1
     invoke-interface {p0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->getIdHash()[B
 
-    move-result-object v2
+    move-result-object p0
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     move-exception p0
@@ -937,7 +935,6 @@
 
     invoke-static {v1, v0, p0}, Lcom/xiaomi/idm/util/LogUtil;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-object v2
 .end method
 
@@ -1024,7 +1021,7 @@
 
     iput-boolean v0, p0, Lcom/xiaomi/idm/api/IDMBase;->mShouldUnbind:Z
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -1034,12 +1031,12 @@
     move-exception v0
 
     :try_start_2
-    invoke-static {v0}, Lkf/l;->a(Ljava/lang/Throwable;)Lkf/k$a;
+    invoke-static {v0}, Lnf/j;->a(Ljava/lang/Throwable;)Lnf/i$a;
 
     move-result-object v0
 
     :goto_1
-    invoke-static {v0}, Lkf/k;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
+    invoke-static {v0}, Lnf/i;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
 
     move-result-object v0
 
@@ -1068,16 +1065,16 @@
 
     iget-object v0, p0, Lcom/xiaomi/idm/api/IDMBase;->handler:Landroid/os/Handler;
 
-    new-instance v1, LA/k;
+    new-instance v1, LC/h;
 
     const/16 v2, 0x1b
 
-    invoke-direct {v1, p0, v2}, LA/k;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/h;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :cond_2
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
@@ -1143,7 +1140,7 @@
 
     const-string v3, " not recognized"
 
-    invoke-static {v2, p3, v3}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v2, v3}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p3
 
@@ -1209,7 +1206,7 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     invoke-interface {p0}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
@@ -1218,15 +1215,14 @@
 
     if-nez p0, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
     invoke-interface {p0}, Landroid/os/IBinder;->pingBinder()Z
 
-    move-result v0
+    move-result p0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public final tryDoOnLooper(Landroid/os/Looper;Ljava/lang/Runnable;)V
@@ -1279,16 +1275,16 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/xiaomi/idm/api/IDMBase;->handler:Landroid/os/Handler;
 
-    new-instance v1, Lcom/xiaomi/idm/api/a;
+    new-instance v1, LB2/d;
 
-    const/4 v2, 0x0
+    const/16 v2, 0x18
 
-    invoke-direct {v1, v0, v2}, Lcom/xiaomi/idm/api/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, v2}, LB2/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1298,6 +1294,5 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method

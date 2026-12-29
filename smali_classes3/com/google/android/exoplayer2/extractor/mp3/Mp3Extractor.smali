@@ -99,11 +99,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/extractor/mp3/Mp3Extractor;->FACTORY:Lcom/google/android/exoplayer2/extractor/ExtractorsFactory;
 
-    new-instance v0, LA/H2;
+    new-instance v0, LC/F;
 
     const/16 v1, 0x9
 
-    invoke-direct {v0, v1}, LA/H2;-><init>(I)V
+    invoke-direct {v0, v1}, LC/F;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/extractor/mp3/Mp3Extractor;->REQUIRED_ID3_FRAME_PREDICATE:Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder$FramePredicate;
 
@@ -211,12 +211,6 @@
 
 .method private assertInitialized()V
     .locals 1
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "extractorOutput",
-            "realTrackOutput"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/mp3/Mp3Extractor;->realTrackOutput:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
@@ -320,15 +314,15 @@
     goto :goto_0
 
     :goto_1
-    new-instance v0, Lcom/google/android/exoplayer2/extractor/mp3/IndexSeeker;
+    new-instance v4, Lcom/google/android/exoplayer2/extractor/mp3/IndexSeeker;
 
     invoke-interface {p1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPosition()J
 
     move-result-wide v7
 
-    move-object v4, v0
-
     invoke-direct/range {v4 .. v10}, Lcom/google/android/exoplayer2/extractor/mp3/IndexSeeker;-><init>(JJJ)V
+
+    move-object v0, v4
 
     goto :goto_2
 
@@ -350,39 +344,44 @@
     :goto_2
     const/4 v1, 0x1
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_7
 
     invoke-interface {v0}, Lcom/google/android/exoplayer2/extractor/SeekMap;->isSeekable()Z
 
     move-result v2
 
-    if-nez v2, :cond_8
+    if-nez v2, :cond_6
 
     iget v2, p0, Lcom/google/android/exoplayer2/extractor/mp3/Mp3Extractor;->flags:I
 
     and-int/2addr v2, v1
 
-    if-eqz v2, :cond_8
+    if-eqz v2, :cond_6
+
+    goto :goto_3
 
     :cond_6
+    return-object v0
+
+    :cond_7
+    :goto_3
     iget v0, p0, Lcom/google/android/exoplayer2/extractor/mp3/Mp3Extractor;->flags:I
 
     and-int/lit8 v0, v0, 0x2
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_8
 
-    goto :goto_3
-
-    :cond_7
-    const/4 v1, 0x0
-
-    :goto_3
-    invoke-direct {p0, p1, v1}, Lcom/google/android/exoplayer2/extractor/mp3/Mp3Extractor;->getConstantBitrateSeeker(Lcom/google/android/exoplayer2/extractor/ExtractorInput;Z)Lcom/google/android/exoplayer2/extractor/mp3/Seeker;
-
-    move-result-object v0
+    goto :goto_4
 
     :cond_8
-    return-object v0
+    const/4 v1, 0x0
+
+    :goto_4
+    invoke-direct {p0, p1, v1}, Lcom/google/android/exoplayer2/extractor/mp3/Mp3Extractor;->getConstantBitrateSeeker(Lcom/google/android/exoplayer2/extractor/ExtractorInput;Z)Lcom/google/android/exoplayer2/extractor/mp3/Seeker;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 .method private computeTimeUs(J)J
@@ -441,7 +440,7 @@
 
     invoke-virtual {v0, v1}, Lcom/google/android/exoplayer2/audio/MpegAudioUtil$Header;->setForHeaderData(I)Z
 
-    new-instance v0, Lcom/google/android/exoplayer2/extractor/mp3/ConstantBitrateSeeker;
+    new-instance v2, Lcom/google/android/exoplayer2/extractor/mp3/ConstantBitrateSeeker;
 
     invoke-interface {p1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getLength()J
 
@@ -453,13 +452,11 @@
 
     iget-object v7, p0, Lcom/google/android/exoplayer2/extractor/mp3/Mp3Extractor;->synchronizedHeader:Lcom/google/android/exoplayer2/audio/MpegAudioUtil$Header;
 
-    move-object v2, v0
-
     move v8, p2
 
     invoke-direct/range {v2 .. v8}, Lcom/google/android/exoplayer2/extractor/mp3/ConstantBitrateSeeker;-><init>(JJLcom/google/android/exoplayer2/audio/MpegAudioUtil$Header;Z)V
 
-    return-object v0
+    return-object v2
 .end method
 
 .method private static getId3TlenUs(Lcom/google/android/exoplayer2/metadata/Metadata;)J
@@ -599,12 +596,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -665,12 +661,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -832,14 +827,14 @@
 
     invoke-interface {p1, p0}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->skipFully(I)V
 
-    goto :goto_3
+    return-object v0
 
     :cond_4
     invoke-interface {p1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->resetPeekPosition()V
 
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    goto :goto_3
+    return-object p0
 
     :cond_5
     :goto_2
@@ -921,7 +916,6 @@
     return-object p0
 
     :cond_7
-    :goto_3
     return-object v0
 .end method
 
@@ -994,13 +988,6 @@
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "extractorOutput",
-            "realTrackOutput"
         }
     .end annotation
 
@@ -1161,13 +1148,6 @@
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "realTrackOutput",
-            "seeker"
         }
     .end annotation
 

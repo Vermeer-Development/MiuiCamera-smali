@@ -1,11 +1,11 @@
 .class public final Lcom/android/camera/features/mode/polaroid/PolaroidModule$a;
-.super Lv3/e;
+.super Lx3/f;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/features/mode/polaroid/PolaroidModule;->genCameraAction()Lv3/e;
+    value = Lcom/android/camera/features/mode/polaroid/PolaroidModule;->genCameraAction()Lx3/f;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
 .method public final onReviewCancelClicked()V
     .locals 2
 
-    iget-object p0, p0, Lv3/e;->a:Ljava/lang/ref/WeakReference;
+    iget-object p0, p0, Lx3/f;->a:Ljava/lang/ref/WeakReference;
 
     invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
@@ -43,11 +43,11 @@
 
     iput-boolean v1, p0, Lcom/android/camera/module/Camera2Module;->mKeepCoverView:Z
 
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getUserEventMgr()Ls3/i;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getUserEventMgr()Lu3/j;
 
     move-result-object v1
 
-    invoke-interface {v1, v0}, Ls3/i;->enableCameraControls(Z)V
+    invoke-interface {v1, v0}, Lu3/j;->enableCameraControls(Z)V
 
     invoke-virtual {p0}, Lcom/android/camera/module/Camera2Module;->restartPreview()V
 

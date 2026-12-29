@@ -114,7 +114,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, LWh/a;->i(Landroid/content/Context;)V
+    invoke-static {v1}, Lai/a;->i(Landroid/content/Context;)V
 
     :cond_2
     iget-object v3, v0, Lmiuix/appcompat/internal/widget/DialogRootView;->c:Lmiuix/appcompat/internal/widget/DialogRootView$c;

@@ -81,7 +81,7 @@
 
     invoke-interface {p0, p1}, Lcom/google/android/exoplayer2/util/SntpClient$InitializationCallback;->onInitializationFailed(Ljava/io/IOException;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/util/SntpClient$NtpTimeCallback;->callback:Lcom/google/android/exoplayer2/util/SntpClient$InitializationCallback;
@@ -89,7 +89,6 @@
     invoke-interface {p0}, Lcom/google/android/exoplayer2/util/SntpClient$InitializationCallback;->onInitialized()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

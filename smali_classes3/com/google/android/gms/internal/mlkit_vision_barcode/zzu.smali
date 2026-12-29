@@ -154,7 +154,7 @@
 .end method
 
 .method public constructor <init>(ILjava/lang/String;Ljava/lang/String;I[Landroid/graphics/Point;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzq;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzr;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzt;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzs;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzo;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzk;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;[BZD)V
-    .locals 3
+    .locals 0
     .param p1    # I
         .annotation build Lcom/google/android/gms/common/internal/safeparcel/SafeParcelable$Param;
             id = 0x2
@@ -243,78 +243,46 @@
     .annotation build Lcom/google/android/gms/common/internal/safeparcel/SafeParcelable$Constructor;
     .end annotation
 
-    move-object v0, p0
-
     .line 2
     invoke-direct {p0}, Lcom/google/android/gms/common/internal/safeparcel/AbstractSafeParcelable;-><init>()V
 
-    move v1, p1
+    iput p1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zza:I
 
-    iput v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zza:I
+    iput-object p2, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzb:Ljava/lang/String;
 
-    move-object v1, p2
+    iput-object p15, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzo:[B
 
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzb:Ljava/lang/String;
+    iput-object p3, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzc:Ljava/lang/String;
 
-    move-object/from16 v1, p15
+    iput p4, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzd:I
 
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzo:[B
+    iput-object p5, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zze:[Landroid/graphics/Point;
 
-    move-object v1, p3
+    move/from16 p1, p16
 
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzc:Ljava/lang/String;
+    iput-boolean p1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzp:Z
 
-    move v1, p4
+    move-wide/from16 p1, p17
 
-    iput v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzd:I
+    iput-wide p1, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzq:D
 
-    move-object v1, p5
+    iput-object p6, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;
 
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zze:[Landroid/graphics/Point;
+    iput-object p7, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzg:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzq;
 
-    move/from16 v1, p16
+    iput-object p8, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzh:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzr;
 
-    iput-boolean v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzp:Z
+    iput-object p9, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzi:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzt;
 
-    move-wide/from16 v1, p17
+    iput-object p10, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzj:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzs;
 
-    iput-wide v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzq:D
+    iput-object p11, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzk:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzo;
 
-    move-object v1, p6
+    iput-object p12, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzl:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzk;
 
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;
+    iput-object p13, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzm:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;
 
-    move-object v1, p7
-
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzg:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzq;
-
-    move-object v1, p8
-
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzh:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzr;
-
-    move-object v1, p9
-
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzi:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzt;
-
-    move-object v1, p10
-
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzj:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzs;
-
-    move-object v1, p11
-
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzk:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzo;
-
-    move-object v1, p12
-
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzl:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzk;
-
-    move-object/from16 v1, p13
-
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzm:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;
-
-    move-object/from16 v1, p14
-
-    iput-object v1, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzn:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;
+    iput-object p14, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzu;->zzn:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzm;
 
     return-void
 .end method

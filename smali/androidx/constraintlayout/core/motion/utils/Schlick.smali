@@ -75,84 +75,79 @@
 .end method
 
 .method private dfunc(D)D
-    .locals 14
+    .locals 12
 
-    move-object v0, p0
+    iget-wide v0, p0, Landroidx/constraintlayout/core/motion/utils/Schlick;->mT:D
 
-    iget-wide v8, v0, Landroidx/constraintlayout/core/motion/utils/Schlick;->mT:D
+    cmpg-double v2, p1, v0
 
-    cmpg-double v1, p1, v8
+    if-gez v2, :cond_0
 
-    if-gez v1, :cond_0
+    iget-wide v4, p0, Landroidx/constraintlayout/core/motion/utils/Schlick;->mS:D
 
-    iget-wide v10, v0, Landroidx/constraintlayout/core/motion/utils/Schlick;->mS:D
+    mul-double v2, v4, v0
 
-    mul-double v0, v10, v8
-
-    mul-double v12, v0, v8
-
-    move-wide v0, v8
-
-    move-wide v2, p1
-
-    move-wide v4, v10
+    mul-double v8, v2, v0
 
     move-wide v6, p1
 
-    invoke-static/range {v0 .. v7}, LA/N;->a(DDDD)D
+    move-wide v2, p1
 
-    move-result-wide v0
+    invoke-static/range {v0 .. v7}, LAc/u;->a(DDDD)D
 
-    sub-double/2addr v8, p1
+    move-result-wide p0
 
-    mul-double/2addr v8, v10
+    sub-double/2addr v0, v2
 
-    add-double/2addr v8, p1
+    mul-double/2addr v0, v4
 
-    mul-double/2addr v8, v0
+    add-double/2addr v0, v2
 
-    div-double/2addr v12, v8
+    mul-double/2addr v0, p0
 
-    return-wide v12
+    :goto_0
+    div-double/2addr v8, v0
+
+    return-wide v8
 
     :cond_0
-    iget-wide v0, v0, Landroidx/constraintlayout/core/motion/utils/Schlick;->mS:D
+    move-wide v2, p1
 
-    const-wide/high16 v2, 0x3ff0000000000000L    # 1.0
+    iget-wide p0, p0, Landroidx/constraintlayout/core/motion/utils/Schlick;->mS:D
 
-    sub-double v4, v8, v2
+    const-wide/high16 v4, 0x3ff0000000000000L    # 1.0
 
-    mul-double/2addr v4, v0
+    sub-double v6, v0, v4
 
-    sub-double v6, v8, v2
+    mul-double/2addr v6, p0
 
-    mul-double/2addr v6, v4
+    sub-double v8, v0, v4
 
-    neg-double v4, v0
+    mul-double/2addr v8, v6
 
-    sub-double v10, v8, p1
+    neg-double v6, p0
 
-    mul-double/2addr v10, v4
+    sub-double v10, v0, v2
 
-    sub-double/2addr v10, p1
+    mul-double/2addr v10, v6
 
-    add-double/2addr v10, v2
+    sub-double/2addr v10, v2
 
-    neg-double v0, v0
+    add-double/2addr v10, v4
 
-    sub-double/2addr v8, p1
+    neg-double p0, p0
 
-    mul-double/2addr v8, v0
+    sub-double/2addr v0, v2
 
-    sub-double/2addr v8, p1
+    mul-double/2addr v0, p0
 
-    add-double/2addr v8, v2
+    sub-double/2addr v0, v2
 
-    mul-double/2addr v8, v10
+    add-double/2addr v0, v4
 
-    div-double/2addr v6, v8
+    mul-double/2addr v0, v10
 
-    return-wide v6
+    goto :goto_0
 .end method
 
 .method private func(D)D

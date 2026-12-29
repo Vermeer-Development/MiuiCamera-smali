@@ -67,12 +67,11 @@
     .line 1
     const-string p0, "YVU420_SEMIPLANAR"
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "YUV420_SEMIPLANAR"
 
-    :goto_0
     return-object p0
 .end method
 
@@ -131,12 +130,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 6
     :cond_0
     const-string p0, "YUV420_PLANAR"
 
-    :goto_0
     return-object p0
 .end method

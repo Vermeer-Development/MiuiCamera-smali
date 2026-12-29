@@ -149,6 +149,9 @@
 
 .method public readEntries(Ljava/io/ObjectInputStream;)V
     .locals 3
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;,
@@ -179,6 +182,9 @@
 
 .method public readMapMaker(Ljava/io/ObjectInputStream;)Lcom/google/common/collect/MapMaker;
     .locals 1
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;

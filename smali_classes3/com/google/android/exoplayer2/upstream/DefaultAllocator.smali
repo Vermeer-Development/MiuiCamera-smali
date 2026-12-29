@@ -91,7 +91,7 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/upstream/DefaultAllocator;->availableAllocations:[Lcom/google/android/exoplayer2/upstream/Allocation;
 
-    if-lez p3, :cond_2
+    if-lez p3, :cond_3
 
     mul-int p1, p3, p2
 
@@ -101,7 +101,7 @@
     iput-object p1, p0, Lcom/google/android/exoplayer2/upstream/DefaultAllocator;->initialAllocationBlock:[B
 
     :goto_2
-    if-ge v0, p3, :cond_3
+    if-ge v0, p3, :cond_2
 
     mul-int p1, v0, p2
 
@@ -121,12 +121,14 @@
     goto :goto_2
 
     :cond_2
+    return-void
+
+    :cond_3
     const/4 p1, 0x0
 
     .line 11
     iput-object p1, p0, Lcom/google/android/exoplayer2/upstream/DefaultAllocator;->initialAllocationBlock:[B
 
-    :cond_3
     return-void
 .end method
 

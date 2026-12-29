@@ -74,12 +74,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -100,15 +99,16 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-static {p2}, Laf/x;->b(Landroid/view/View;)Landroid/window/OnBackInvokedDispatcher;
+    invoke-static {p2}, Landroidx/activity/k;->b(Landroid/view/View;)Landroid/window/OnBackInvokedDispatcher;
 
     move-result-object p2
 
     if-nez p2, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -122,13 +122,13 @@
 
     const p0, 0xf4240
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
-    invoke-static {p2, p0, p1}, Laf/y;->c(Landroid/window/OnBackInvokedDispatcher;ILandroid/window/OnBackInvokedCallback;)V
+    :goto_1
+    invoke-static {p2, p0, p1}, Landroidx/appsearch/platformstorage/converter/n;->d(Landroid/window/OnBackInvokedDispatcher;ILandroid/window/OnBackInvokedCallback;)V
 
     return-void
 .end method
@@ -142,7 +142,7 @@
     .annotation build Landroidx/annotation/DoNotInline;
     .end annotation
 
-    invoke-static {p1}, Laf/x;->b(Landroid/view/View;)Landroid/window/OnBackInvokedDispatcher;
+    invoke-static {p1}, Landroidx/activity/k;->b(Landroid/view/View;)Landroid/window/OnBackInvokedDispatcher;
 
     move-result-object p1
 
@@ -153,7 +153,7 @@
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/motion/MaterialBackOrchestrator$Api33BackCallbackDelegate;->onBackInvokedCallback:Landroid/window/OnBackInvokedCallback;
 
-    invoke-static {p1, v0}, Landroidx/appcompat/app/c;->a(Landroid/window/OnBackInvokedDispatcher;Landroid/window/OnBackInvokedCallback;)V
+    invoke-static {p1, v0}, Landroidx/appcompat/app/d;->a(Landroid/window/OnBackInvokedDispatcher;Landroid/window/OnBackInvokedCallback;)V
 
     const/4 p1, 0x0
 

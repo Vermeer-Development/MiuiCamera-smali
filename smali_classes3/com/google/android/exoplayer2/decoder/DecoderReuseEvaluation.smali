@@ -135,7 +135,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -145,7 +145,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;
@@ -192,16 +192,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 
@@ -226,7 +220,7 @@
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;->decoderName:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 

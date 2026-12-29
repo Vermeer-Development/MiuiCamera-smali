@@ -50,7 +50,7 @@
 
     sget-object v1, Lmiuix/pickerwidget/widget/NumberPicker$j;->a:Lmiuix/pickerwidget/widget/NumberPicker$j$a;
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_3
 
     if-eq p0, v0, :cond_1
 
@@ -73,17 +73,17 @@
 
     move-result p0
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_2
 
     invoke-virtual {p1}, Ljava/util/concurrent/CopyOnWriteArraySet;->isEmpty()Z
 
     move-result p0
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_2
 
     iget-object p0, v1, Lmiuix/pickerwidget/widget/NumberPicker$j$a;->b:Landroid/media/SoundPool;
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_2
 
     invoke-virtual {p0}, Landroid/media/SoundPool;->release()V
 
@@ -91,7 +91,7 @@
 
     iput-object p0, v1, Lmiuix/pickerwidget/widget/NumberPicker$j$a;->b:Landroid/media/SoundPool;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -102,7 +102,7 @@
 
     iget-object v2, v1, Lmiuix/pickerwidget/widget/NumberPicker$j$a;->b:Landroid/media/SoundPool;
 
-    if-eqz v2, :cond_4
+    if-eqz v2, :cond_2
 
     iget-wide v3, v1, Lmiuix/pickerwidget/widget/NumberPicker$j$a;->d:J
 
@@ -112,7 +112,7 @@
 
     cmp-long v0, v3, v5
 
-    if-lez v0, :cond_4
+    if-lez v0, :cond_2
 
     iget v3, v1, Lmiuix/pickerwidget/widget/NumberPicker$j$a;->c:I
 
@@ -130,9 +130,11 @@
 
     iput-wide p0, v1, Lmiuix/pickerwidget/widget/NumberPicker$j$a;->d:J
 
-    goto :goto_0
-
     :cond_2
+    :goto_0
+    return-void
+
+    :cond_3
     iget-object p0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
     check-cast p0, Landroid/content/Context;
@@ -141,7 +143,7 @@
 
     iget-object v2, v1, Lmiuix/pickerwidget/widget/NumberPicker$j$a;->b:Landroid/media/SoundPool;
 
-    if-nez v2, :cond_3
+    if-nez v2, :cond_4
 
     new-instance v2, Landroid/media/SoundPool;
 
@@ -151,7 +153,7 @@
 
     iput-object v2, v1, Lmiuix/pickerwidget/widget/NumberPicker$j$a;->b:Landroid/media/SoundPool;
 
-    sget v3, Lzi/g;->number_picker_value_change:I
+    sget v3, LDi/g;->number_picker_value_change:I
 
     invoke-virtual {v2, p0, v3, v0}, Landroid/media/SoundPool;->load(Landroid/content/Context;II)I
 
@@ -159,7 +161,7 @@
 
     iput p0, v1, Lmiuix/pickerwidget/widget/NumberPicker$j$a;->c:I
 
-    :cond_3
+    :cond_4
     iget-object p0, v1, Lmiuix/pickerwidget/widget/NumberPicker$j$a;->a:Ljava/util/concurrent/CopyOnWriteArraySet;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -168,7 +170,5 @@
 
     invoke-virtual {p0, p1}, Ljava/util/concurrent/CopyOnWriteArraySet;->add(Ljava/lang/Object;)Z
 
-    :cond_4
-    :goto_0
     return-void
 .end method

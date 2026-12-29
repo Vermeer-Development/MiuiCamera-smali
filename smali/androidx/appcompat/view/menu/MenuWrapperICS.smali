@@ -111,69 +111,70 @@
 .end method
 
 .method public addIntentOptions(IIILandroid/content/ComponentName;[Landroid/content/Intent;Landroid/content/Intent;I[Landroid/view/MenuItem;)I
-    .locals 12
+    .locals 11
 
-    move-object v0, p0
+    move-object/from16 v0, p8
 
-    move-object/from16 v1, p8
+    if-eqz v0, :cond_0
 
-    if-eqz v1, :cond_0
+    array-length v1, v0
 
-    array-length v2, v1
-
-    new-array v2, v2, [Landroid/view/MenuItem;
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v2, 0x0
+    new-array v1, v1, [Landroid/view/MenuItem;
 
     :goto_0
-    iget-object v3, v0, Landroidx/appcompat/view/menu/MenuWrapperICS;->mWrappedObject:Landroidx/core/internal/view/SupportMenu;
-
-    move v4, p1
-
-    move v5, p2
-
-    move v6, p3
-
-    move-object/from16 v7, p4
-
-    move-object/from16 v8, p5
-
-    move-object/from16 v9, p6
-
-    move/from16 v10, p7
-
-    move-object v11, v2
-
-    invoke-interface/range {v3 .. v11}, Landroid/view/Menu;->addIntentOptions(IIILandroid/content/ComponentName;[Landroid/content/Intent;Landroid/content/Intent;I[Landroid/view/MenuItem;)I
-
-    move-result v3
-
-    if-eqz v2, :cond_1
-
-    array-length v4, v2
-
-    const/4 v5, 0x0
-
-    :goto_1
-    if-ge v5, v4, :cond_1
-
-    aget-object v6, v2, v5
-
-    invoke-virtual {p0, v6}, Landroidx/appcompat/view/menu/BaseMenuWrapper;->getMenuItemWrapper(Landroid/view/MenuItem;)Landroid/view/MenuItem;
-
-    move-result-object v6
-
-    aput-object v6, v1, v5
-
-    add-int/lit8 v5, v5, 0x1
+    move-object v10, v1
 
     goto :goto_1
 
+    :cond_0
+    const/4 v1, 0x0
+
+    goto :goto_0
+
+    :goto_1
+    iget-object v2, p0, Landroidx/appcompat/view/menu/MenuWrapperICS;->mWrappedObject:Landroidx/core/internal/view/SupportMenu;
+
+    move v3, p1
+
+    move v4, p2
+
+    move v5, p3
+
+    move-object v6, p4
+
+    move-object/from16 v7, p5
+
+    move-object/from16 v8, p6
+
+    move/from16 v9, p7
+
+    invoke-interface/range {v2 .. v10}, Landroid/view/Menu;->addIntentOptions(IIILandroid/content/ComponentName;[Landroid/content/Intent;Landroid/content/Intent;I[Landroid/view/MenuItem;)I
+
+    move-result p1
+
+    if-eqz v10, :cond_1
+
+    array-length p2, v10
+
+    const/4 p3, 0x0
+
+    :goto_2
+    if-ge p3, p2, :cond_1
+
+    aget-object p4, v10, p3
+
+    invoke-virtual {p0, p4}, Landroidx/appcompat/view/menu/BaseMenuWrapper;->getMenuItemWrapper(Landroid/view/MenuItem;)Landroid/view/MenuItem;
+
+    move-result-object p4
+
+    aput-object p4, v0, p3
+
+    add-int/lit8 p3, p3, 0x1
+
+    goto :goto_2
+
     :cond_1
-    return v3
+    return p1
 .end method
 
 .method public addSubMenu(I)Landroid/view/SubMenu;

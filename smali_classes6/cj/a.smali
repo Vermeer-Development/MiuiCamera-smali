@@ -3,477 +3,839 @@
 .source "SourceFile"
 
 
-# static fields
-.field public static final abc_ab_share_pack_mtrl_alpha:I = 0x7f080087
+# instance fields
+.field public a:I
 
-.field public static final abc_action_bar_item_background_material:I = 0x7f080088
+.field public b:I
 
-.field public static final abc_btn_borderless_material:I = 0x7f080089
+.field public c:[F
 
-.field public static final abc_btn_check_material:I = 0x7f08008a
+.field public d:F
 
-.field public static final abc_btn_check_material_anim:I = 0x7f08008b
+.field public final e:Landroid/graphics/RectF;
 
-.field public static final abc_btn_check_to_on_mtrl_000:I = 0x7f08008c
+.field public final f:Landroid/graphics/Paint;
 
-.field public static final abc_btn_check_to_on_mtrl_015:I = 0x7f08008d
+.field public final g:Landroid/graphics/Paint;
 
-.field public static final abc_btn_colored_material:I = 0x7f08008e
+.field public h:Landroid/graphics/Path;
 
-.field public static final abc_btn_default_mtrl_shape:I = 0x7f08008f
+.field public i:Landroid/graphics/Path;
 
-.field public static final abc_btn_radio_material:I = 0x7f080090
+.field public final j:Lmiuix/smooth/d;
 
-.field public static final abc_btn_radio_material_anim:I = 0x7f080091
 
-.field public static final abc_btn_radio_to_on_mtrl_000:I = 0x7f080092
+# direct methods
+.method public constructor <init>()V
+    .locals 2
 
-.field public static final abc_btn_radio_to_on_mtrl_015:I = 0x7f080093
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.field public static final abc_btn_switch_to_on_mtrl_00001:I = 0x7f080094
+    const/4 v0, 0x0
 
-.field public static final abc_btn_switch_to_on_mtrl_00012:I = 0x7f080095
+    iput v0, p0, Lcj/a;->a:I
 
-.field public static final abc_cab_background_internal_bg:I = 0x7f080096
+    iput v0, p0, Lcj/a;->b:I
 
-.field public static final abc_cab_background_top_material:I = 0x7f080097
+    new-instance v0, Landroid/graphics/Paint;
 
-.field public static final abc_cab_background_top_mtrl_alpha:I = 0x7f080098
+    const/4 v1, 0x1
 
-.field public static final abc_control_background_material:I = 0x7f080099
+    invoke-direct {v0, v1}, Landroid/graphics/Paint;-><init>(I)V
 
-.field public static final abc_dialog_material_background:I = 0x7f08009a
+    iput-object v0, p0, Lcj/a;->g:Landroid/graphics/Paint;
 
-.field public static final abc_edit_text_material:I = 0x7f08009b
+    new-instance v0, Landroid/graphics/Paint;
 
-.field public static final abc_ic_ab_back_material:I = 0x7f08009c
+    invoke-direct {v0, v1}, Landroid/graphics/Paint;-><init>(I)V
 
-.field public static final abc_ic_arrow_drop_right_black_24dp:I = 0x7f08009d
+    iput-object v0, p0, Lcj/a;->f:Landroid/graphics/Paint;
 
-.field public static final abc_ic_clear_material:I = 0x7f08009e
+    sget-object v1, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
-.field public static final abc_ic_commit_search_api_mtrl_alpha:I = 0x7f08009f
+    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-.field public static final abc_ic_go_search_api_material:I = 0x7f0800a0
+    new-instance v0, Landroid/graphics/Path;
 
-.field public static final abc_ic_menu_copy_mtrl_am_alpha:I = 0x7f0800a1
+    invoke-direct {v0}, Landroid/graphics/Path;-><init>()V
 
-.field public static final abc_ic_menu_cut_mtrl_alpha:I = 0x7f0800a2
+    iput-object v0, p0, Lcj/a;->h:Landroid/graphics/Path;
 
-.field public static final abc_ic_menu_overflow_material:I = 0x7f0800a3
+    new-instance v0, Landroid/graphics/Path;
 
-.field public static final abc_ic_menu_paste_mtrl_am_alpha:I = 0x7f0800a4
+    invoke-direct {v0}, Landroid/graphics/Path;-><init>()V
 
-.field public static final abc_ic_menu_selectall_mtrl_alpha:I = 0x7f0800a5
+    iput-object v0, p0, Lcj/a;->i:Landroid/graphics/Path;
 
-.field public static final abc_ic_menu_share_mtrl_alpha:I = 0x7f0800a6
+    new-instance v0, Lmiuix/smooth/d;
 
-.field public static final abc_ic_search_api_material:I = 0x7f0800a7
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-.field public static final abc_ic_voice_search_api_material:I = 0x7f0800a8
+    iput-object v0, p0, Lcj/a;->j:Lmiuix/smooth/d;
 
-.field public static final abc_item_background_holo_dark:I = 0x7f0800a9
+    new-instance v0, Landroid/graphics/RectF;
 
-.field public static final abc_item_background_holo_light:I = 0x7f0800aa
+    invoke-direct {v0}, Landroid/graphics/RectF;-><init>()V
 
-.field public static final abc_list_divider_material:I = 0x7f0800ab
+    iput-object v0, p0, Lcj/a;->e:Landroid/graphics/RectF;
 
-.field public static final abc_list_divider_mtrl_alpha:I = 0x7f0800ac
+    return-void
+.end method
 
-.field public static final abc_list_focused_holo:I = 0x7f0800ad
 
-.field public static final abc_list_longpressed_holo:I = 0x7f0800ae
+# virtual methods
+.method public final a(Landroid/graphics/Path;Landroid/graphics/RectF;[FFFF)Landroid/graphics/Path;
+    .locals 19
 
-.field public static final abc_list_pressed_holo_dark:I = 0x7f0800af
+    move-object/from16 v0, p2
 
-.field public static final abc_list_pressed_holo_light:I = 0x7f0800b0
+    move-object/from16 v1, p3
 
-.field public static final abc_list_selector_background_transition_holo_dark:I = 0x7f0800b1
+    move/from16 v2, p5
 
-.field public static final abc_list_selector_background_transition_holo_light:I = 0x7f0800b2
+    move/from16 v3, p6
 
-.field public static final abc_list_selector_disabled_holo_dark:I = 0x7f0800b3
+    const/4 v4, 0x3
 
-.field public static final abc_list_selector_disabled_holo_light:I = 0x7f0800b4
+    const/4 v5, 0x2
 
-.field public static final abc_list_selector_holo_dark:I = 0x7f0800b5
+    const/4 v6, 0x1
 
-.field public static final abc_list_selector_holo_light:I = 0x7f0800b6
+    const/4 v7, 0x0
 
-.field public static final abc_menu_hardkey_panel_mtrl_mult:I = 0x7f0800b7
+    move-object/from16 v8, p0
 
-.field public static final abc_popup_background_mtrl_mult:I = 0x7f0800b8
+    iget-object v8, v8, Lcj/a;->j:Lmiuix/smooth/d;
 
-.field public static final abc_ratingbar_indicator_material:I = 0x7f0800b9
+    if-nez v1, :cond_0
 
-.field public static final abc_ratingbar_material:I = 0x7f0800ba
+    const/16 v1, 0x8
 
-.field public static final abc_ratingbar_small_material:I = 0x7f0800bb
+    new-array v1, v1, [F
 
-.field public static final abc_scrubber_control_off_mtrl_alpha:I = 0x7f0800bc
+    aput p4, v1, v7
 
-.field public static final abc_scrubber_control_to_pressed_mtrl_000:I = 0x7f0800bd
+    aput p4, v1, v6
 
-.field public static final abc_scrubber_control_to_pressed_mtrl_005:I = 0x7f0800be
+    aput p4, v1, v5
 
-.field public static final abc_scrubber_primary_mtrl_alpha:I = 0x7f0800bf
+    aput p4, v1, v4
 
-.field public static final abc_scrubber_track_mtrl_alpha:I = 0x7f0800c0
+    const/4 v9, 0x4
 
-.field public static final abc_seekbar_thumb_material:I = 0x7f0800c1
+    aput p4, v1, v9
 
-.field public static final abc_seekbar_tick_mark_material:I = 0x7f0800c2
+    const/4 v9, 0x5
 
-.field public static final abc_seekbar_track_material:I = 0x7f0800c3
+    aput p4, v1, v9
 
-.field public static final abc_spinner_mtrl_am_alpha:I = 0x7f0800c4
+    const/4 v9, 0x6
 
-.field public static final abc_spinner_textfield_background_material:I = 0x7f0800c5
+    aput p4, v1, v9
 
-.field public static final abc_star_black_48dp:I = 0x7f0800c6
+    const/4 v9, 0x7
 
-.field public static final abc_star_half_black_48dp:I = 0x7f0800c7
+    aput p4, v1, v9
 
-.field public static final abc_switch_thumb_material:I = 0x7f0800c8
+    invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-.field public static final abc_switch_track_mtrl_alpha:I = 0x7f0800c9
+    invoke-static {v0, v1, v2, v3}, Lmiuix/smooth/d;->a(Landroid/graphics/RectF;[FFF)Lmiuix/smooth/d$b;
 
-.field public static final abc_tab_indicator_material:I = 0x7f0800ca
+    move-result-object v0
 
-.field public static final abc_tab_indicator_mtrl_alpha:I = 0x7f0800cb
+    goto :goto_0
 
-.field public static final abc_text_cursor_material:I = 0x7f0800cc
+    :cond_0
+    invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-.field public static final abc_text_select_handle_left_mtrl:I = 0x7f0800cd
+    invoke-static {v0, v1, v2, v3}, Lmiuix/smooth/d;->a(Landroid/graphics/RectF;[FFF)Lmiuix/smooth/d$b;
 
-.field public static final abc_text_select_handle_middle_mtrl:I = 0x7f0800ce
+    move-result-object v0
 
-.field public static final abc_text_select_handle_right_mtrl:I = 0x7f0800cf
+    :goto_0
+    invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-.field public static final abc_textfield_activated_mtrl_alpha:I = 0x7f0800d0
+    if-nez p1, :cond_1
 
-.field public static final abc_textfield_default_mtrl_alpha:I = 0x7f0800d1
+    new-instance v1, Landroid/graphics/Path;
 
-.field public static final abc_textfield_search_activated_mtrl_alpha:I = 0x7f0800d2
+    invoke-direct {v1}, Landroid/graphics/Path;-><init>()V
 
-.field public static final abc_textfield_search_default_mtrl_alpha:I = 0x7f0800d3
+    goto :goto_1
 
-.field public static final abc_textfield_search_material:I = 0x7f0800d4
+    :cond_1
+    move-object/from16 v1, p1
 
-.field public static final abc_vector_test:I = 0x7f0800d5
+    :goto_1
+    invoke-virtual {v1}, Landroid/graphics/Path;->reset()V
 
-.field public static final btn_checkbox_checked_mtrl:I = 0x7f080185
+    if-nez v0, :cond_2
 
-.field public static final btn_checkbox_checked_to_unchecked_mtrl_animation:I = 0x7f080186
+    return-object v1
 
-.field public static final btn_checkbox_unchecked_mtrl:I = 0x7f080187
+    :cond_2
+    iget-object v2, v0, Lmiuix/smooth/d$b;->d:Lmiuix/smooth/d$a;
 
-.field public static final btn_checkbox_unchecked_to_checked_mtrl_animation:I = 0x7f080188
+    const/4 v3, 0x0
 
-.field public static final btn_radio_off_mtrl:I = 0x7f08018a
+    if-eqz v2, :cond_14
 
-.field public static final btn_radio_off_to_on_mtrl_animation:I = 0x7f08018b
+    iget-object v8, v0, Lmiuix/smooth/d$b;->e:Lmiuix/smooth/d$a;
 
-.field public static final btn_radio_on_mtrl:I = 0x7f08018c
+    if-eqz v8, :cond_14
 
-.field public static final btn_radio_on_to_off_mtrl_animation:I = 0x7f08018d
+    iget-object v8, v0, Lmiuix/smooth/d$b;->f:Lmiuix/smooth/d$a;
 
-.field public static final miuix_action_icon_add_secret_dark:I = 0x7f0808f6
+    if-eqz v8, :cond_14
 
-.field public static final miuix_action_icon_add_secret_light:I = 0x7f0808f7
+    iget-object v8, v0, Lmiuix/smooth/d$b;->g:Lmiuix/smooth/d$a;
 
-.field public static final miuix_action_icon_back_dark:I = 0x7f0808f8
+    if-nez v8, :cond_3
 
-.field public static final miuix_action_icon_back_light:I = 0x7f0808f9
+    goto/16 :goto_6
 
-.field public static final miuix_action_icon_blocklist_dark:I = 0x7f0808fa
+    :cond_3
+    iget v8, v2, Lmiuix/smooth/d$a;->g:F
 
-.field public static final miuix_action_icon_blocklist_light:I = 0x7f0808fb
+    cmpl-float v9, v8, v3
 
-.field public static final miuix_action_icon_cancel_dark:I = 0x7f0808fc
+    const-wide v10, 0x4066800000000000L    # 180.0
 
-.field public static final miuix_action_icon_cancel_light:I = 0x7f0808fd
+    const-wide v12, 0x400921fb54442d18L    # Math.PI
 
-.field public static final miuix_action_icon_confirm_dark:I = 0x7f0808fe
+    if-eqz v9, :cond_4
 
-.field public static final miuix_action_icon_confirm_light:I = 0x7f0808ff
+    iget-object v9, v2, Lmiuix/smooth/d$a;->a:Landroid/graphics/RectF;
 
-.field public static final miuix_action_icon_copy_dark:I = 0x7f080900
+    iget-wide v14, v2, Lmiuix/smooth/d$a;->f:D
 
-.field public static final miuix_action_icon_copy_light:I = 0x7f080901
+    add-double/2addr v14, v12
 
-.field public static final miuix_action_icon_cut_dark:I = 0x7f080902
+    mul-double/2addr v14, v10
 
-.field public static final miuix_action_icon_cut_light:I = 0x7f080903
+    div-double/2addr v14, v12
 
-.field public static final miuix_action_icon_delete_dark:I = 0x7f080904
+    double-to-float v2, v14
 
-.field public static final miuix_action_icon_delete_light:I = 0x7f080905
+    invoke-virtual {v1, v9, v2, v8}, Landroid/graphics/Path;->arcTo(Landroid/graphics/RectF;FF)V
 
-.field public static final miuix_action_icon_deselect_all_dark:I = 0x7f080906
+    goto :goto_2
 
-.field public static final miuix_action_icon_deselect_all_light:I = 0x7f080907
+    :cond_4
+    iget-object v2, v2, Lmiuix/smooth/d$a;->h:[Landroid/graphics/PointF;
 
-.field public static final miuix_action_icon_discard_dark:I = 0x7f080908
+    aget-object v2, v2, v7
 
-.field public static final miuix_action_icon_discard_light:I = 0x7f080909
+    iget v8, v2, Landroid/graphics/PointF;->x:F
 
-.field public static final miuix_action_icon_edit_dark:I = 0x7f08090a
+    iget v2, v2, Landroid/graphics/PointF;->y:F
 
-.field public static final miuix_action_icon_edit_light:I = 0x7f08090b
+    invoke-virtual {v1, v8, v2}, Landroid/graphics/Path;->moveTo(FF)V
 
-.field public static final miuix_action_icon_edit_message_dark:I = 0x7f08090c
+    :goto_2
+    iget-object v2, v0, Lmiuix/smooth/d$b;->d:Lmiuix/smooth/d$a;
 
-.field public static final miuix_action_icon_edit_message_light:I = 0x7f08090d
+    iget-wide v8, v2, Lmiuix/smooth/d$a;->c:D
 
-.field public static final miuix_action_icon_favorite_dark:I = 0x7f08090e
+    const-wide/16 v14, 0x0
 
-.field public static final miuix_action_icon_favorite_disable_dark:I = 0x7f08090f
+    cmpl-double v8, v8, v14
 
-.field public static final miuix_action_icon_favorite_disable_light:I = 0x7f080910
+    if-eqz v8, :cond_5
 
-.field public static final miuix_action_icon_favorite_light:I = 0x7f080911
+    iget-object v2, v2, Lmiuix/smooth/d$a;->h:[Landroid/graphics/PointF;
 
-.field public static final miuix_action_icon_favorite_normal_dark:I = 0x7f080912
+    aget-object v8, v2, v6
 
-.field public static final miuix_action_icon_favorite_normal_light:I = 0x7f080913
+    iget v9, v8, Landroid/graphics/PointF;->x:F
 
-.field public static final miuix_action_icon_immersion_close_dark:I = 0x7f080914
+    iget v8, v8, Landroid/graphics/PointF;->y:F
 
-.field public static final miuix_action_icon_immersion_close_light:I = 0x7f080915
+    move/from16 v16, v4
 
-.field public static final miuix_action_icon_immersion_confirm_dark:I = 0x7f080916
+    aget-object v4, v2, v5
 
-.field public static final miuix_action_icon_immersion_confirm_light:I = 0x7f080917
+    move/from16 v17, v5
 
-.field public static final miuix_action_icon_immersion_delete_dark:I = 0x7f080918
+    iget v5, v4, Landroid/graphics/PointF;->x:F
 
-.field public static final miuix_action_icon_immersion_delete_light:I = 0x7f080919
+    iget v4, v4, Landroid/graphics/PointF;->y:F
 
-.field public static final miuix_action_icon_immersion_done_dark:I = 0x7f08091a
+    aget-object v2, v2, v16
 
-.field public static final miuix_action_icon_immersion_done_light:I = 0x7f08091b
+    move/from16 v18, v6
 
-.field public static final miuix_action_icon_immersion_more_dark:I = 0x7f08091c
+    iget v6, v2, Landroid/graphics/PointF;->x:F
 
-.field public static final miuix_action_icon_immersion_more_light:I = 0x7f08091d
+    iget v2, v2, Landroid/graphics/PointF;->y:F
 
-.field public static final miuix_action_icon_info_dark:I = 0x7f08091e
+    move-object/from16 p0, v1
 
-.field public static final miuix_action_icon_info_light:I = 0x7f08091f
+    move/from16 p6, v2
 
-.field public static final miuix_action_icon_more_dark:I = 0x7f080920
+    move/from16 p4, v4
 
-.field public static final miuix_action_icon_more_light:I = 0x7f080921
+    move/from16 p3, v5
 
-.field public static final miuix_action_icon_move_dark:I = 0x7f080922
+    move/from16 p5, v6
 
-.field public static final miuix_action_icon_move_light:I = 0x7f080923
+    move/from16 p2, v8
 
-.field public static final miuix_action_icon_navigator_switch_dark:I = 0x7f080924
+    move/from16 p1, v9
 
-.field public static final miuix_action_icon_navigator_switch_light:I = 0x7f080925
+    invoke-virtual/range {p0 .. p6}, Landroid/graphics/Path;->cubicTo(FFFFFF)V
 
-.field public static final miuix_action_icon_new_dark:I = 0x7f080926
+    goto :goto_3
 
-.field public static final miuix_action_icon_new_light:I = 0x7f080927
+    :cond_5
+    move/from16 v16, v4
 
-.field public static final miuix_action_icon_order_dark:I = 0x7f080928
+    move/from16 v17, v5
 
-.field public static final miuix_action_icon_order_light:I = 0x7f080929
+    move/from16 v18, v6
 
-.field public static final miuix_action_icon_paste_dark:I = 0x7f08092a
+    :goto_3
+    iget-object v2, v0, Lmiuix/smooth/d$b;->d:Lmiuix/smooth/d$a;
 
-.field public static final miuix_action_icon_paste_light:I = 0x7f08092b
+    iget v2, v2, Lmiuix/smooth/d$a;->b:F
 
-.field public static final miuix_action_icon_pause_dark:I = 0x7f08092c
+    iget-object v4, v0, Lmiuix/smooth/d$b;->e:Lmiuix/smooth/d$a;
 
-.field public static final miuix_action_icon_pause_light:I = 0x7f08092d
+    iget v4, v4, Lmiuix/smooth/d$a;->b:F
 
-.field public static final miuix_action_icon_personal_dark:I = 0x7f08092e
+    iget v5, v0, Lmiuix/smooth/d$b;->a:F
 
-.field public static final miuix_action_icon_personal_light:I = 0x7f08092f
+    iget-wide v8, v0, Lmiuix/smooth/d$b;->c:D
 
-.field public static final miuix_action_icon_play_dark:I = 0x7f080930
+    invoke-static {v5, v2, v4, v8, v9}, Lmiuix/smooth/d;->c(FFFD)Z
 
-.field public static final miuix_action_icon_play_light:I = 0x7f080931
+    move-result v2
 
-.field public static final miuix_action_icon_redo_dark:I = 0x7f080932
+    if-nez v2, :cond_6
 
-.field public static final miuix_action_icon_redo_light:I = 0x7f080933
+    iget-object v2, v0, Lmiuix/smooth/d$b;->e:Lmiuix/smooth/d$a;
 
-.field public static final miuix_action_icon_refresh_dark:I = 0x7f080934
+    iget-object v2, v2, Lmiuix/smooth/d$a;->h:[Landroid/graphics/PointF;
 
-.field public static final miuix_action_icon_refresh_light:I = 0x7f080935
+    aget-object v2, v2, v7
 
-.field public static final miuix_action_icon_remove_blocklist_dark:I = 0x7f080936
+    iget v4, v2, Landroid/graphics/PointF;->x:F
 
-.field public static final miuix_action_icon_remove_blocklist_light:I = 0x7f080937
+    iget v2, v2, Landroid/graphics/PointF;->y:F
 
-.field public static final miuix_action_icon_remove_secret_dark:I = 0x7f080938
+    invoke-virtual {v1, v4, v2}, Landroid/graphics/Path;->lineTo(FF)V
 
-.field public static final miuix_action_icon_remove_secret_light:I = 0x7f080939
+    :cond_6
+    iget-object v2, v0, Lmiuix/smooth/d$b;->e:Lmiuix/smooth/d$a;
 
-.field public static final miuix_action_icon_rename_dark:I = 0x7f08093a
+    iget-wide v4, v2, Lmiuix/smooth/d$a;->c:D
 
-.field public static final miuix_action_icon_rename_light:I = 0x7f08093b
+    cmpl-double v4, v4, v14
 
-.field public static final miuix_action_icon_restore_dark:I = 0x7f08093c
+    if-eqz v4, :cond_7
 
-.field public static final miuix_action_icon_restore_light:I = 0x7f08093d
+    iget-object v2, v2, Lmiuix/smooth/d$a;->h:[Landroid/graphics/PointF;
 
-.field public static final miuix_action_icon_save_dark:I = 0x7f08093e
+    aget-object v4, v2, v18
 
-.field public static final miuix_action_icon_save_light:I = 0x7f08093f
+    iget v5, v4, Landroid/graphics/PointF;->x:F
 
-.field public static final miuix_action_icon_scan_dark:I = 0x7f080940
+    iget v4, v4, Landroid/graphics/PointF;->y:F
 
-.field public static final miuix_action_icon_scan_light:I = 0x7f080941
+    aget-object v6, v2, v17
 
-.field public static final miuix_action_icon_search_dark:I = 0x7f080942
+    iget v8, v6, Landroid/graphics/PointF;->x:F
 
-.field public static final miuix_action_icon_search_light:I = 0x7f080943
+    iget v6, v6, Landroid/graphics/PointF;->y:F
 
-.field public static final miuix_action_icon_select_all_dark:I = 0x7f080944
+    aget-object v2, v2, v16
 
-.field public static final miuix_action_icon_select_all_light:I = 0x7f080945
+    iget v9, v2, Landroid/graphics/PointF;->x:F
 
-.field public static final miuix_action_icon_send_dark:I = 0x7f080946
+    iget v2, v2, Landroid/graphics/PointF;->y:F
 
-.field public static final miuix_action_icon_send_light:I = 0x7f080947
+    move-object/from16 p0, v1
 
-.field public static final miuix_action_icon_settings_dark:I = 0x7f080948
+    move/from16 p6, v2
 
-.field public static final miuix_action_icon_settings_light:I = 0x7f080949
+    move/from16 p2, v4
 
-.field public static final miuix_action_icon_share_dark:I = 0x7f08094a
+    move/from16 p1, v5
 
-.field public static final miuix_action_icon_share_light:I = 0x7f08094b
+    move/from16 p4, v6
 
-.field public static final miuix_action_icon_stick_dark:I = 0x7f08094c
+    move/from16 p3, v8
 
-.field public static final miuix_action_icon_stick_light:I = 0x7f08094d
+    move/from16 p5, v9
 
-.field public static final miuix_action_icon_undo_dark:I = 0x7f08094e
+    invoke-virtual/range {p0 .. p6}, Landroid/graphics/Path;->cubicTo(FFFFFF)V
 
-.field public static final miuix_action_icon_undo_light:I = 0x7f08094f
+    :cond_7
+    iget-object v2, v0, Lmiuix/smooth/d$b;->e:Lmiuix/smooth/d$a;
 
-.field public static final miuix_action_icon_unfavorite_dark:I = 0x7f080950
+    iget v4, v2, Lmiuix/smooth/d$a;->g:F
 
-.field public static final miuix_action_icon_unfavorite_disable_dark:I = 0x7f080951
+    cmpl-float v5, v4, v3
 
-.field public static final miuix_action_icon_unfavorite_disable_light:I = 0x7f080952
+    if-eqz v5, :cond_8
 
-.field public static final miuix_action_icon_unfavorite_light:I = 0x7f080953
+    iget-object v5, v2, Lmiuix/smooth/d$a;->a:Landroid/graphics/RectF;
 
-.field public static final miuix_action_icon_unfavorite_normal_dark:I = 0x7f080954
+    move v6, v7
 
-.field public static final miuix_action_icon_unfavorite_normal_light:I = 0x7f080955
+    const-wide p0, 0x4012d97c7f3321d2L    # 4.71238898038469
 
-.field public static final miuix_action_icon_unstick_dark:I = 0x7f080956
+    iget-wide v7, v2, Lmiuix/smooth/d$a;->e:D
 
-.field public static final miuix_action_icon_unstick_light:I = 0x7f080957
+    add-double v7, v7, p0
 
-.field public static final miuix_action_icon_update_dark:I = 0x7f080958
+    mul-double/2addr v7, v10
 
-.field public static final miuix_action_icon_update_light:I = 0x7f080959
+    div-double/2addr v7, v12
 
-.field public static final miuix_appcompat_number_picker_bg:I = 0x7f080baa
+    double-to-float v2, v7
 
-.field public static final miuix_appcompat_number_picker_bg_dark:I = 0x7f080bab
+    invoke-virtual {v1, v5, v2, v4}, Landroid/graphics/Path;->arcTo(Landroid/graphics/RectF;FF)V
 
-.field public static final miuix_appcompat_number_picker_bg_normal:I = 0x7f080bac
+    goto :goto_4
 
-.field public static final miuix_appcompat_number_picker_bg_normal_dark:I = 0x7f080bad
+    :cond_8
+    move v6, v7
 
-.field public static final miuix_appcompat_number_picker_big_bg:I = 0x7f080bae
+    :goto_4
+    iget-object v2, v0, Lmiuix/smooth/d$b;->e:Lmiuix/smooth/d$a;
 
-.field public static final miuix_appcompat_number_picker_big_bg_dark:I = 0x7f080baf
+    iget-wide v4, v2, Lmiuix/smooth/d$a;->d:D
 
-.field public static final miuix_appcompat_number_picker_big_bg_normal:I = 0x7f080bb0
+    cmpl-double v4, v4, v14
 
-.field public static final miuix_appcompat_number_picker_big_bg_normal_dark:I = 0x7f080bb1
+    if-eqz v4, :cond_9
 
-.field public static final miuix_appcompat_sliding_btn_bar_off_dark:I = 0x7f080be3
+    iget-object v2, v2, Lmiuix/smooth/d$a;->i:[Landroid/graphics/PointF;
 
-.field public static final miuix_appcompat_sliding_btn_bar_off_light:I = 0x7f080be4
+    aget-object v4, v2, v18
 
-.field public static final miuix_appcompat_sliding_btn_bar_on_dark:I = 0x7f080be5
+    iget v5, v4, Landroid/graphics/PointF;->x:F
 
-.field public static final miuix_appcompat_sliding_btn_bar_on_light:I = 0x7f080be6
+    iget v4, v4, Landroid/graphics/PointF;->y:F
 
-.field public static final miuix_appcompat_sliding_btn_bg_dark:I = 0x7f080be7
+    aget-object v7, v2, v17
 
-.field public static final miuix_appcompat_sliding_btn_bg_light:I = 0x7f080be8
+    iget v8, v7, Landroid/graphics/PointF;->x:F
 
-.field public static final miuix_appcompat_sliding_btn_frame_dark:I = 0x7f080be9
+    iget v7, v7, Landroid/graphics/PointF;->y:F
 
-.field public static final miuix_appcompat_sliding_btn_frame_light:I = 0x7f080bea
+    aget-object v2, v2, v16
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_dark:I = 0x7f080beb
+    iget v9, v2, Landroid/graphics/PointF;->x:F
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_disable_dark:I = 0x7f080bec
+    iget v2, v2, Landroid/graphics/PointF;->y:F
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_disable_light:I = 0x7f080bed
+    move-object/from16 p0, v1
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_light:I = 0x7f080bee
+    move/from16 p6, v2
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_normal_dark:I = 0x7f080bef
+    move/from16 p2, v4
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_normal_light:I = 0x7f080bf0
+    move/from16 p1, v5
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_pressed_dark:I = 0x7f080bf1
+    move/from16 p4, v7
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_pressed_light:I = 0x7f080bf2
+    move/from16 p3, v8
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_dark:I = 0x7f080bf3
+    move/from16 p5, v9
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_disable_dark:I = 0x7f080bf4
+    invoke-virtual/range {p0 .. p6}, Landroid/graphics/Path;->cubicTo(FFFFFF)V
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_disable_light:I = 0x7f080bf5
+    :cond_9
+    iget-object v2, v0, Lmiuix/smooth/d$b;->e:Lmiuix/smooth/d$a;
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_light:I = 0x7f080bf6
+    iget v2, v2, Lmiuix/smooth/d$a;->b:F
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_normal_dark:I = 0x7f080bf7
+    iget-object v4, v0, Lmiuix/smooth/d$b;->f:Lmiuix/smooth/d$a;
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_normal_light:I = 0x7f080bf8
+    iget v4, v4, Lmiuix/smooth/d$a;->b:F
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_pressed_dark:I = 0x7f080bf9
+    iget v5, v0, Lmiuix/smooth/d$b;->b:F
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_pressed_light:I = 0x7f080bfa
+    iget-wide v7, v0, Lmiuix/smooth/d$b;->c:D
 
-.field public static final miuix_appcompat_sliding_btn_slider_shadow:I = 0x7f080bfb
+    invoke-static {v5, v2, v4, v7, v8}, Lmiuix/smooth/d;->b(FFFD)Z
 
-.field public static final miuix_appcompat_sliding_btn_slider_stroke_light:I = 0x7f080bfc
+    move-result v2
 
-.field public static final miuix_stretchable_widget_state_collapse:I = 0x7f080c74
+    if-nez v2, :cond_a
 
-.field public static final miuix_stretchable_widget_state_expand:I = 0x7f080c75
+    iget-object v2, v0, Lmiuix/smooth/d$b;->f:Lmiuix/smooth/d$a;
 
-.field public static final notification_action_background:I = 0x7f080cd7
+    iget-object v2, v2, Lmiuix/smooth/d$a;->i:[Landroid/graphics/PointF;
 
-.field public static final notification_bg:I = 0x7f080cd8
+    aget-object v2, v2, v6
 
-.field public static final notification_bg_low:I = 0x7f080cd9
+    iget v4, v2, Landroid/graphics/PointF;->x:F
 
-.field public static final notification_bg_low_normal:I = 0x7f080cda
+    iget v2, v2, Landroid/graphics/PointF;->y:F
 
-.field public static final notification_bg_low_pressed:I = 0x7f080cdb
+    invoke-virtual {v1, v4, v2}, Landroid/graphics/Path;->lineTo(FF)V
 
-.field public static final notification_bg_normal:I = 0x7f080cdc
+    :cond_a
+    iget-object v2, v0, Lmiuix/smooth/d$b;->f:Lmiuix/smooth/d$a;
 
-.field public static final notification_bg_normal_pressed:I = 0x7f080cdd
+    iget-wide v4, v2, Lmiuix/smooth/d$a;->d:D
 
-.field public static final notification_icon_background:I = 0x7f080cde
+    cmpl-double v4, v4, v14
 
-.field public static final notification_template_icon_bg:I = 0x7f080ce0
+    if-eqz v4, :cond_b
 
-.field public static final notification_template_icon_low_bg:I = 0x7f080ce1
+    iget-object v2, v2, Lmiuix/smooth/d$a;->i:[Landroid/graphics/PointF;
 
-.field public static final notification_tile_bg:I = 0x7f080ce2
+    aget-object v4, v2, v18
 
-.field public static final notify_panel_notification_icon_bg:I = 0x7f080ce3
+    iget v5, v4, Landroid/graphics/PointF;->x:F
 
-.field public static final tooltip_frame_dark:I = 0x7f080d77
+    iget v4, v4, Landroid/graphics/PointF;->y:F
 
-.field public static final tooltip_frame_light:I = 0x7f080d78
+    aget-object v7, v2, v17
+
+    iget v8, v7, Landroid/graphics/PointF;->x:F
+
+    iget v7, v7, Landroid/graphics/PointF;->y:F
+
+    aget-object v2, v2, v16
+
+    iget v9, v2, Landroid/graphics/PointF;->x:F
+
+    iget v2, v2, Landroid/graphics/PointF;->y:F
+
+    move-object/from16 p0, v1
+
+    move/from16 p6, v2
+
+    move/from16 p2, v4
+
+    move/from16 p1, v5
+
+    move/from16 p4, v7
+
+    move/from16 p3, v8
+
+    move/from16 p5, v9
+
+    invoke-virtual/range {p0 .. p6}, Landroid/graphics/Path;->cubicTo(FFFFFF)V
+
+    :cond_b
+    iget-object v2, v0, Lmiuix/smooth/d$b;->f:Lmiuix/smooth/d$a;
+
+    iget v4, v2, Lmiuix/smooth/d$a;->g:F
+
+    cmpl-float v5, v4, v3
+
+    if-eqz v5, :cond_c
+
+    iget-object v5, v2, Lmiuix/smooth/d$a;->a:Landroid/graphics/RectF;
+
+    iget-wide v7, v2, Lmiuix/smooth/d$a;->f:D
+
+    mul-double/2addr v7, v10
+
+    div-double/2addr v7, v12
+
+    double-to-float v2, v7
+
+    invoke-virtual {v1, v5, v2, v4}, Landroid/graphics/Path;->arcTo(Landroid/graphics/RectF;FF)V
+
+    :cond_c
+    iget-object v2, v0, Lmiuix/smooth/d$b;->f:Lmiuix/smooth/d$a;
+
+    iget-wide v4, v2, Lmiuix/smooth/d$a;->c:D
+
+    cmpl-double v4, v4, v14
+
+    if-eqz v4, :cond_d
+
+    iget-object v2, v2, Lmiuix/smooth/d$a;->h:[Landroid/graphics/PointF;
+
+    aget-object v4, v2, v18
+
+    iget v5, v4, Landroid/graphics/PointF;->x:F
+
+    iget v4, v4, Landroid/graphics/PointF;->y:F
+
+    aget-object v7, v2, v17
+
+    iget v8, v7, Landroid/graphics/PointF;->x:F
+
+    iget v7, v7, Landroid/graphics/PointF;->y:F
+
+    aget-object v2, v2, v16
+
+    iget v9, v2, Landroid/graphics/PointF;->x:F
+
+    iget v2, v2, Landroid/graphics/PointF;->y:F
+
+    move-object/from16 p0, v1
+
+    move/from16 p6, v2
+
+    move/from16 p2, v4
+
+    move/from16 p1, v5
+
+    move/from16 p4, v7
+
+    move/from16 p3, v8
+
+    move/from16 p5, v9
+
+    invoke-virtual/range {p0 .. p6}, Landroid/graphics/Path;->cubicTo(FFFFFF)V
+
+    :cond_d
+    iget-object v2, v0, Lmiuix/smooth/d$b;->f:Lmiuix/smooth/d$a;
+
+    iget v2, v2, Lmiuix/smooth/d$a;->b:F
+
+    iget-object v4, v0, Lmiuix/smooth/d$b;->g:Lmiuix/smooth/d$a;
+
+    iget v4, v4, Lmiuix/smooth/d$a;->b:F
+
+    iget v5, v0, Lmiuix/smooth/d$b;->a:F
+
+    iget-wide v7, v0, Lmiuix/smooth/d$b;->c:D
+
+    invoke-static {v5, v2, v4, v7, v8}, Lmiuix/smooth/d;->c(FFFD)Z
+
+    move-result v2
+
+    if-nez v2, :cond_e
+
+    iget-object v2, v0, Lmiuix/smooth/d$b;->g:Lmiuix/smooth/d$a;
+
+    iget-object v2, v2, Lmiuix/smooth/d$a;->h:[Landroid/graphics/PointF;
+
+    aget-object v2, v2, v6
+
+    iget v4, v2, Landroid/graphics/PointF;->x:F
+
+    iget v2, v2, Landroid/graphics/PointF;->y:F
+
+    invoke-virtual {v1, v4, v2}, Landroid/graphics/Path;->lineTo(FF)V
+
+    :cond_e
+    iget-object v2, v0, Lmiuix/smooth/d$b;->g:Lmiuix/smooth/d$a;
+
+    iget-wide v4, v2, Lmiuix/smooth/d$a;->c:D
+
+    cmpl-double v4, v4, v14
+
+    if-eqz v4, :cond_f
+
+    iget-object v2, v2, Lmiuix/smooth/d$a;->h:[Landroid/graphics/PointF;
+
+    aget-object v4, v2, v18
+
+    iget v5, v4, Landroid/graphics/PointF;->x:F
+
+    iget v4, v4, Landroid/graphics/PointF;->y:F
+
+    aget-object v7, v2, v17
+
+    iget v8, v7, Landroid/graphics/PointF;->x:F
+
+    iget v7, v7, Landroid/graphics/PointF;->y:F
+
+    aget-object v2, v2, v16
+
+    iget v9, v2, Landroid/graphics/PointF;->x:F
+
+    iget v2, v2, Landroid/graphics/PointF;->y:F
+
+    move-object/from16 p0, v1
+
+    move/from16 p6, v2
+
+    move/from16 p2, v4
+
+    move/from16 p1, v5
+
+    move/from16 p4, v7
+
+    move/from16 p3, v8
+
+    move/from16 p5, v9
+
+    invoke-virtual/range {p0 .. p6}, Landroid/graphics/Path;->cubicTo(FFFFFF)V
+
+    :cond_f
+    iget-object v2, v0, Lmiuix/smooth/d$b;->g:Lmiuix/smooth/d$a;
+
+    iget v4, v2, Lmiuix/smooth/d$a;->g:F
+
+    cmpl-float v3, v4, v3
+
+    if-eqz v3, :cond_10
+
+    iget-object v3, v2, Lmiuix/smooth/d$a;->a:Landroid/graphics/RectF;
+
+    move v5, v6
+
+    const-wide p0, 0x3ff921fb54442d18L    # 1.5707963267948966
+
+    iget-wide v6, v2, Lmiuix/smooth/d$a;->e:D
+
+    add-double v6, v6, p0
+
+    mul-double/2addr v6, v10
+
+    div-double/2addr v6, v12
+
+    double-to-float v2, v6
+
+    invoke-virtual {v1, v3, v2, v4}, Landroid/graphics/Path;->arcTo(Landroid/graphics/RectF;FF)V
+
+    goto :goto_5
+
+    :cond_10
+    move v5, v6
+
+    :goto_5
+    iget-object v2, v0, Lmiuix/smooth/d$b;->g:Lmiuix/smooth/d$a;
+
+    iget-wide v3, v2, Lmiuix/smooth/d$a;->d:D
+
+    cmpl-double v3, v3, v14
+
+    if-eqz v3, :cond_11
+
+    iget-object v2, v2, Lmiuix/smooth/d$a;->i:[Landroid/graphics/PointF;
+
+    aget-object v3, v2, v18
+
+    iget v4, v3, Landroid/graphics/PointF;->x:F
+
+    iget v3, v3, Landroid/graphics/PointF;->y:F
+
+    aget-object v6, v2, v17
+
+    iget v7, v6, Landroid/graphics/PointF;->x:F
+
+    iget v6, v6, Landroid/graphics/PointF;->y:F
+
+    aget-object v2, v2, v16
+
+    iget v8, v2, Landroid/graphics/PointF;->x:F
+
+    iget v2, v2, Landroid/graphics/PointF;->y:F
+
+    move-object/from16 p0, v1
+
+    move/from16 p6, v2
+
+    move/from16 p2, v3
+
+    move/from16 p1, v4
+
+    move/from16 p4, v6
+
+    move/from16 p3, v7
+
+    move/from16 p5, v8
+
+    invoke-virtual/range {p0 .. p6}, Landroid/graphics/Path;->cubicTo(FFFFFF)V
+
+    :cond_11
+    iget-object v2, v0, Lmiuix/smooth/d$b;->g:Lmiuix/smooth/d$a;
+
+    iget v2, v2, Lmiuix/smooth/d$a;->b:F
+
+    iget-object v3, v0, Lmiuix/smooth/d$b;->d:Lmiuix/smooth/d$a;
+
+    iget v3, v3, Lmiuix/smooth/d$a;->b:F
+
+    iget v4, v0, Lmiuix/smooth/d$b;->b:F
+
+    iget-wide v6, v0, Lmiuix/smooth/d$b;->c:D
+
+    invoke-static {v4, v2, v3, v6, v7}, Lmiuix/smooth/d;->b(FFFD)Z
+
+    move-result v2
+
+    if-nez v2, :cond_12
+
+    iget-object v2, v0, Lmiuix/smooth/d$b;->d:Lmiuix/smooth/d$a;
+
+    iget-object v2, v2, Lmiuix/smooth/d$a;->i:[Landroid/graphics/PointF;
+
+    aget-object v2, v2, v5
+
+    iget v3, v2, Landroid/graphics/PointF;->x:F
+
+    iget v2, v2, Landroid/graphics/PointF;->y:F
+
+    invoke-virtual {v1, v3, v2}, Landroid/graphics/Path;->lineTo(FF)V
+
+    :cond_12
+    iget-object v0, v0, Lmiuix/smooth/d$b;->d:Lmiuix/smooth/d$a;
+
+    iget-wide v2, v0, Lmiuix/smooth/d$a;->d:D
+
+    cmpl-double v2, v2, v14
+
+    if-eqz v2, :cond_13
+
+    iget-object v0, v0, Lmiuix/smooth/d$a;->i:[Landroid/graphics/PointF;
+
+    aget-object v2, v0, v18
+
+    iget v3, v2, Landroid/graphics/PointF;->x:F
+
+    iget v2, v2, Landroid/graphics/PointF;->y:F
+
+    aget-object v4, v0, v17
+
+    iget v5, v4, Landroid/graphics/PointF;->x:F
+
+    iget v4, v4, Landroid/graphics/PointF;->y:F
+
+    aget-object v0, v0, v16
+
+    iget v6, v0, Landroid/graphics/PointF;->x:F
+
+    iget v0, v0, Landroid/graphics/PointF;->y:F
+
+    move/from16 p6, v0
+
+    move-object/from16 p0, v1
+
+    move/from16 p2, v2
+
+    move/from16 p1, v3
+
+    move/from16 p4, v4
+
+    move/from16 p3, v5
+
+    move/from16 p5, v6
+
+    invoke-virtual/range {p0 .. p6}, Landroid/graphics/Path;->cubicTo(FFFFFF)V
+
+    :cond_13
+    invoke-virtual {v1}, Landroid/graphics/Path;->close()V
+
+    return-object v1
+
+    :cond_14
+    :goto_6
+    new-instance v2, Landroid/graphics/RectF;
+
+    iget v4, v0, Lmiuix/smooth/d$b;->a:F
+
+    iget v0, v0, Lmiuix/smooth/d$b;->b:F
+
+    invoke-direct {v2, v3, v3, v4, v0}, Landroid/graphics/RectF;-><init>(FFFF)V
+
+    sget-object v0, Landroid/graphics/Path$Direction;->CCW:Landroid/graphics/Path$Direction;
+
+    invoke-virtual {v1, v2, v0}, Landroid/graphics/Path;->addRect(Landroid/graphics/RectF;Landroid/graphics/Path$Direction;)V
+
+    return-object v1
+.end method

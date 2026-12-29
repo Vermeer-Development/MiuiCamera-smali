@@ -111,12 +111,12 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 7
+    .locals 6
 
     .line 3
-    sget v6, Lcom/google/android/material/card/MaterialCardView;->DEF_STYLE_RES:I
+    sget v4, Lcom/google/android/material/card/MaterialCardView;->DEF_STYLE_RES:I
 
-    invoke-static {p1, p2, p3, v6}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {p1, p2, p3, v4}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     move-result-object p1
 
@@ -149,36 +149,34 @@
 
     move v3, p3
 
-    move v4, v6
-
     .line 9
     invoke-static/range {v0 .. v5}, Lcom/google/android/material/internal/ThemeEnforcement;->obtainStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
     .line 10
-    new-instance v0, Lcom/google/android/material/card/MaterialCardViewHelper;
+    new-instance p2, Lcom/google/android/material/card/MaterialCardViewHelper;
 
-    invoke-direct {v0, p0, p2, p3, v6}, Lcom/google/android/material/card/MaterialCardViewHelper;-><init>(Lcom/google/android/material/card/MaterialCardView;Landroid/util/AttributeSet;II)V
+    invoke-direct {p2, p0, v1, v3, v4}, Lcom/google/android/material/card/MaterialCardViewHelper;-><init>(Lcom/google/android/material/card/MaterialCardView;Landroid/util/AttributeSet;II)V
 
-    iput-object v0, p0, Lcom/google/android/material/card/MaterialCardView;->cardViewHelper:Lcom/google/android/material/card/MaterialCardViewHelper;
+    iput-object p2, p0, Lcom/google/android/material/card/MaterialCardView;->cardViewHelper:Lcom/google/android/material/card/MaterialCardViewHelper;
 
     .line 11
     invoke-super {p0}, Landroidx/cardview/widget/CardView;->getCardBackgroundColor()Landroid/content/res/ColorStateList;
 
-    move-result-object p2
+    move-result-object p3
 
-    invoke-virtual {v0, p2}, Lcom/google/android/material/card/MaterialCardViewHelper;->setCardBackgroundColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p2, p3}, Lcom/google/android/material/card/MaterialCardViewHelper;->setCardBackgroundColor(Landroid/content/res/ColorStateList;)V
 
     .line 12
     invoke-super {p0}, Landroidx/cardview/widget/CardView;->getContentPaddingLeft()I
 
-    move-result p2
+    move-result p3
 
     .line 13
     invoke-super {p0}, Landroidx/cardview/widget/CardView;->getContentPaddingTop()I
 
-    move-result p3
+    move-result v0
 
     .line 14
     invoke-super {p0}, Landroidx/cardview/widget/CardView;->getContentPaddingRight()I
@@ -191,10 +189,10 @@
     move-result p0
 
     .line 16
-    invoke-virtual {v0, p2, p3, v1, p0}, Lcom/google/android/material/card/MaterialCardViewHelper;->setUserContentPadding(IIII)V
+    invoke-virtual {p2, p3, v0, v1, p0}, Lcom/google/android/material/card/MaterialCardViewHelper;->setUserContentPadding(IIII)V
 
     .line 17
-    invoke-virtual {v0, p1}, Lcom/google/android/material/card/MaterialCardViewHelper;->loadFromAttributes(Landroid/content/res/TypedArray;)V
+    invoke-virtual {p2, p1}, Lcom/google/android/material/card/MaterialCardViewHelper;->loadFromAttributes(Landroid/content/res/TypedArray;)V
 
     .line 18
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
@@ -524,12 +522,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

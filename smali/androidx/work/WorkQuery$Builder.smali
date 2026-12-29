@@ -295,7 +295,7 @@
 
     check-cast p1, Ljava/lang/Iterable;
 
-    invoke-static {v0, p1}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v0, p1}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     return-object p0
 .end method
@@ -323,7 +323,7 @@
 
     check-cast p1, Ljava/lang/Iterable;
 
-    invoke-static {v0, p1}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v0, p1}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     return-object p0
 .end method
@@ -350,7 +350,7 @@
 
     check-cast p1, Ljava/lang/Iterable;
 
-    invoke-static {v0, p1}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v0, p1}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     return-object p0
 .end method
@@ -377,7 +377,7 @@
 
     check-cast p1, Ljava/lang/Iterable;
 
-    invoke-static {v0, p1}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v0, p1}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     return-object p0
 .end method

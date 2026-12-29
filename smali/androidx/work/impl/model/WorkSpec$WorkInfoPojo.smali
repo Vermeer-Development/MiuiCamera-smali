@@ -253,7 +253,7 @@
 
 # direct methods
 .method public constructor <init>(Ljava/lang/String;Landroidx/work/WorkInfo$State;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJIIJILjava/util/List;Ljava/util/List;)V
-    .locals 9
+    .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -274,123 +274,107 @@
         }
     .end annotation
 
-    move-object v0, p0
+    move-object/from16 v0, p12
 
-    move-object v1, p1
+    move-object/from16 v1, p22
 
-    move-object v2, p2
+    move-object/from16 v2, p23
 
-    move-object v3, p3
+    const-string v3, "id"
 
-    move-object/from16 v4, p10
+    invoke-static {p1, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v5, p12
+    const-string/jumbo v3, "state"
 
-    move-object/from16 v6, p22
+    invoke-static {p2, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object/from16 v7, p23
+    const-string/jumbo v3, "output"
 
-    const-string v8, "id"
+    invoke-static {p3, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p1, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v3, "constraints"
 
-    const-string/jumbo v8, "state"
+    invoke-static {p10, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p2, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v3, "backoffPolicy"
 
-    const-string v8, "output"
+    invoke-static {v0, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p3, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string/jumbo v3, "tags"
 
-    const-string v8, "constraints"
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v4, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string/jumbo v3, "progress"
 
-    const-string v8, "backoffPolicy"
-
-    invoke-static {v5, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string/jumbo v8, "tags"
-
-    invoke-static {v6, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string/jumbo v8, "progress"
-
-    invoke-static {v7, v8}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->id:Ljava/lang/String;
+    iput-object p1, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->id:Ljava/lang/String;
 
     .line 3
-    iput-object v2, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->state:Landroidx/work/WorkInfo$State;
+    iput-object p2, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->state:Landroidx/work/WorkInfo$State;
 
     .line 4
-    iput-object v3, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->output:Landroidx/work/Data;
-
-    move-wide v1, p4
+    iput-object p3, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->output:Landroidx/work/Data;
 
     .line 5
-    iput-wide v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->initialDelay:J
-
-    move-wide v1, p6
+    iput-wide p4, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->initialDelay:J
 
     .line 6
-    iput-wide v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->intervalDuration:J
-
-    move-wide/from16 v1, p8
+    iput-wide p6, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->intervalDuration:J
 
     .line 7
-    iput-wide v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->flexDuration:J
+    iput-wide p8, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->flexDuration:J
 
     .line 8
-    iput-object v4, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->constraints:Landroidx/work/Constraints;
+    iput-object p10, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->constraints:Landroidx/work/Constraints;
 
-    move/from16 v1, p11
+    move p1, p11
 
     .line 9
-    iput v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->runAttemptCount:I
+    iput p1, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->runAttemptCount:I
 
     .line 10
-    iput-object v5, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->backoffPolicy:Landroidx/work/BackoffPolicy;
+    iput-object v0, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->backoffPolicy:Landroidx/work/BackoffPolicy;
 
-    move-wide/from16 v1, p13
+    move-wide/from16 p1, p13
 
     .line 11
-    iput-wide v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->backoffDelayDuration:J
+    iput-wide p1, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->backoffDelayDuration:J
 
-    move-wide/from16 v1, p15
+    move-wide/from16 p1, p15
 
     .line 12
-    iput-wide v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->lastEnqueueTime:J
+    iput-wide p1, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->lastEnqueueTime:J
 
-    move/from16 v1, p17
+    move/from16 p1, p17
 
     .line 13
-    iput v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->periodCount:I
+    iput p1, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->periodCount:I
 
-    move/from16 v1, p18
+    move/from16 p1, p18
 
     .line 14
-    iput v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->generation:I
+    iput p1, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->generation:I
 
-    move-wide/from16 v1, p19
+    move-wide/from16 p1, p19
 
     .line 15
-    iput-wide v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->nextScheduleTimeOverride:J
+    iput-wide p1, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->nextScheduleTimeOverride:J
 
-    move/from16 v1, p21
+    move/from16 p1, p21
 
     .line 16
-    iput v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->stopReason:I
+    iput p1, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->stopReason:I
 
     .line 17
-    iput-object v6, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->tags:Ljava/util/List;
+    iput-object v1, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->tags:Ljava/util/List;
 
     .line 18
-    iput-object v7, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->progress:Ljava/util/List;
+    iput-object v2, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->progress:Ljava/util/List;
 
     return-void
 .end method
@@ -487,11 +471,6 @@
 
     move/from16 v21, v0
 
-    goto :goto_6
-
-    :cond_6
-    move/from16 v21, p17
-
     :goto_6
     move-object/from16 v4, p0
 
@@ -515,7 +494,15 @@
 
     move-object/from16 v27, p23
 
+    goto :goto_7
+
+    :cond_6
+    move/from16 v21, p17
+
+    goto :goto_6
+
     .line 20
+    :goto_7
     invoke-direct/range {v4 .. v27}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;-><init>(Ljava/lang/String;Landroidx/work/WorkInfo$State;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJIIJILjava/util/List;Ljava/util/List;)V
 
     return-void
@@ -534,7 +521,7 @@
 
     sget-object v3, Landroidx/work/impl/model/WorkSpec;->Companion:Landroidx/work/impl/model/WorkSpec$Companion;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->isBackedOff()Z
+    invoke-virtual {v0}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->isBackedOff()Z
 
     move-result v4
 
@@ -548,7 +535,7 @@
 
     iget v11, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->periodCount:I
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->isPeriodic()Z
+    invoke-virtual {v0}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->isPeriodic()Z
 
     move-result v12
 
@@ -570,12 +557,11 @@
 
     move-result-wide v0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     const-wide v0, 0x7fffffffffffffffL
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -706,88 +692,90 @@
     move-wide/from16 v14, p13
 
     :goto_9
-    move-wide/from16 p13, v14
+    move-object/from16 p1, v2
 
-    and-int/lit16 v14, v1, 0x400
+    and-int/lit16 v2, v1, 0x400
 
-    if-eqz v14, :cond_a
+    move-object/from16 p2, v3
 
-    iget-wide v14, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->lastEnqueueTime:J
+    if-eqz v2, :cond_a
+
+    iget-wide v2, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->lastEnqueueTime:J
 
     goto :goto_a
 
     :cond_a
-    move-wide/from16 v14, p15
+    move-wide/from16 v2, p15
 
     :goto_a
-    move-wide/from16 p15, v14
+    move-wide/from16 p3, v2
 
-    and-int/lit16 v14, v1, 0x800
+    and-int/lit16 v2, v1, 0x800
 
-    if-eqz v14, :cond_b
+    if-eqz v2, :cond_b
 
-    iget v14, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->periodCount:I
+    iget v2, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->periodCount:I
 
     goto :goto_b
 
     :cond_b
-    move/from16 v14, p17
+    move/from16 v2, p17
 
     :goto_b
-    and-int/lit16 v15, v1, 0x1000
+    and-int/lit16 v3, v1, 0x1000
 
-    if-eqz v15, :cond_c
+    if-eqz v3, :cond_c
 
-    iget v15, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->generation:I
+    iget v3, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->generation:I
 
     goto :goto_c
 
     :cond_c
-    move/from16 v15, p18
+    move/from16 v3, p18
 
     :goto_c
-    move/from16 p18, v15
+    move/from16 p5, v2
 
-    and-int/lit16 v15, v1, 0x2000
+    and-int/lit16 v2, v1, 0x2000
 
-    move/from16 p17, v14
+    move/from16 p6, v3
 
-    if-eqz v15, :cond_d
+    if-eqz v2, :cond_d
 
-    iget-wide v14, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->nextScheduleTimeOverride:J
+    iget-wide v2, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->nextScheduleTimeOverride:J
 
     goto :goto_d
 
     :cond_d
-    move-wide/from16 v14, p19
+    move-wide/from16 v2, p19
 
     :goto_d
-    move-wide/from16 p19, v14
+    move-wide/from16 p7, v2
 
-    and-int/lit16 v14, v1, 0x4000
+    and-int/lit16 v2, v1, 0x4000
 
-    if-eqz v14, :cond_e
+    if-eqz v2, :cond_e
 
-    iget v14, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->stopReason:I
+    iget v2, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->stopReason:I
 
     goto :goto_e
 
     :cond_e
-    move/from16 v14, p21
+    move/from16 v2, p21
 
     :goto_e
-    const v15, 0x8000
+    const v3, 0x8000
 
-    and-int/2addr v15, v1
+    and-int/2addr v3, v1
 
-    if-eqz v15, :cond_f
+    if-eqz v3, :cond_f
 
-    iget-object v15, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->tags:Ljava/util/List;
+    iget-object v3, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->tags:Ljava/util/List;
 
     goto :goto_f
 
     :cond_f
-    move-object/from16 v15, p22
+    move-object/from16 v3, p22
 
     :goto_f
     const/high16 v16, 0x10000
@@ -798,37 +786,52 @@
 
     iget-object v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->progress:Ljava/util/List;
 
-    goto :goto_10
-
-    :cond_10
-    move-object/from16 v1, p23
+    move-object/from16 p24, v1
 
     :goto_10
-    move-object/from16 p1, v2
+    move-wide/from16 p16, p3
 
-    move-object/from16 p2, v3
+    move/from16 p18, p5
 
-    move-object/from16 p3, v4
+    move/from16 p19, p6
 
-    move-wide/from16 p4, v5
+    move-wide/from16 p20, p7
 
-    move-wide/from16 p6, v7
+    move/from16 p22, v2
 
-    move-wide/from16 p8, v9
+    move-object/from16 p23, v3
 
-    move-object/from16 p10, v11
+    move-object/from16 p4, v4
 
-    move/from16 p11, v12
+    move-wide/from16 p5, v5
 
-    move-object/from16 p12, v13
+    move-wide/from16 p7, v7
 
-    move/from16 p21, v14
+    move-wide/from16 p9, v9
 
-    move-object/from16 p22, v15
+    move-object/from16 p11, v11
 
-    move-object/from16 p23, v1
+    move/from16 p12, v12
 
-    invoke-virtual/range {p0 .. p23}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->copy(Ljava/lang/String;Landroidx/work/WorkInfo$State;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJIIJILjava/util/List;Ljava/util/List;)Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;
+    move-object/from16 p13, v13
+
+    move-wide/from16 p14, v14
+
+    move-object/from16 p3, p2
+
+    move-object/from16 p2, p1
+
+    move-object/from16 p1, v0
+
+    goto :goto_11
+
+    :cond_10
+    move-object/from16 p24, p23
+
+    goto :goto_10
+
+    :goto_11
+    invoke-virtual/range {p1 .. p24}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->copy(Ljava/lang/String;Landroidx/work/WorkInfo$State;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJIIJILjava/util/List;Ljava/util/List;)Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;
 
     move-result-object v0
 
@@ -852,13 +855,12 @@
 
     invoke-direct {v2, v0, v1, v3, v4}, Landroidx/work/WorkInfo$PeriodicityInfo;-><init>(JJ)V
 
-    goto :goto_0
+    return-object v2
 
     :cond_0
-    const/4 v2, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v2
+    return-object p0
 .end method
 
 
@@ -1038,69 +1040,35 @@
         }
     .end annotation
 
-    move-object/from16 v1, p1
-
-    move-object/from16 v2, p2
-
-    move-object/from16 v3, p3
-
-    move-wide/from16 v4, p4
-
-    move-wide/from16 v6, p6
-
-    move-wide/from16 v8, p8
-
-    move-object/from16 v10, p10
-
-    move/from16 v11, p11
-
-    move-object/from16 v12, p12
-
-    move-wide/from16 v13, p13
-
-    move-wide/from16 v15, p15
-
-    move/from16 v17, p17
-
-    move/from16 v18, p18
-
-    move-wide/from16 v19, p19
-
-    move/from16 v21, p21
-
-    move-object/from16 v22, p22
-
-    move-object/from16 v23, p23
-
     const-string v0, "id"
 
-    move-object/from16 p0, v1
+    move-object/from16 v2, p1
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string/jumbo v0, "state"
 
-    move-object/from16 v1, p2
+    move-object/from16 v3, p2
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "output"
+    const-string/jumbo v0, "output"
 
-    move-object/from16 v1, p3
+    move-object/from16 v4, p3
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "constraints"
 
-    move-object/from16 v1, p10
+    move-object/from16 v11, p10
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v11, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "backoffPolicy"
 
-    move-object/from16 v1, p12
+    move-object/from16 v13, p12
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v13, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string/jumbo v0, "tags"
 
@@ -1110,19 +1078,39 @@
 
     const-string/jumbo v0, "progress"
 
-    move-object/from16 v1, p23
+    move-object/from16 v5, p23
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v24, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;
+    new-instance v1, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;
 
-    move-object/from16 v0, v24
+    move-wide/from16 v7, p6
 
-    move-object/from16 v1, p0
+    move-wide/from16 v9, p8
 
-    invoke-direct/range {v0 .. v23}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;-><init>(Ljava/lang/String;Landroidx/work/WorkInfo$State;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJIIJILjava/util/List;Ljava/util/List;)V
+    move/from16 v12, p11
 
-    return-object v24
+    move-wide/from16 v14, p13
+
+    move-wide/from16 v16, p15
+
+    move/from16 v18, p17
+
+    move/from16 v19, p18
+
+    move-wide/from16 v20, p19
+
+    move/from16 v22, p21
+
+    move-object/from16 v23, p22
+
+    move-object/from16 v24, v5
+
+    move-wide/from16 v5, p4
+
+    invoke-direct/range {v1 .. v24}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;-><init>(Ljava/lang/String;Landroidx/work/WorkInfo$State;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJIIJILjava/util/List;Ljava/util/List;)V
+
+    return-object v1
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
@@ -1521,19 +1509,19 @@
 
     iget-wide v2, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->initialDelay:J
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/appcompat/app/h;->e(IIJ)I
+    invoke-static {v0, v1, v2, v3}, LIg/v0;->e(IIJ)I
 
     move-result v0
 
     iget-wide v2, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->intervalDuration:J
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/appcompat/app/h;->e(IIJ)I
+    invoke-static {v0, v1, v2, v3}, LIg/v0;->e(IIJ)I
 
     move-result v0
 
     iget-wide v2, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->flexDuration:J
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/appcompat/app/h;->e(IIJ)I
+    invoke-static {v0, v1, v2, v3}, LIg/v0;->e(IIJ)I
 
     move-result v0
 
@@ -1549,7 +1537,7 @@
 
     iget v0, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->runAttemptCount:I
 
-    invoke-static {v0, v2, v1}, LA3/h2;->d(III)I
+    invoke-static {v0, v2, v1}, LAc/N;->a(III)I
 
     move-result v0
 
@@ -1565,49 +1553,45 @@
 
     iget-wide v3, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->backoffDelayDuration:J
 
-    invoke-static {v2, v1, v3, v4}, Landroidx/appcompat/app/h;->e(IIJ)I
+    invoke-static {v2, v1, v3, v4}, LIg/v0;->e(IIJ)I
 
     move-result v0
 
     iget-wide v2, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->lastEnqueueTime:J
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/appcompat/app/h;->e(IIJ)I
+    invoke-static {v0, v1, v2, v3}, LIg/v0;->e(IIJ)I
 
     move-result v0
 
     iget v2, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->periodCount:I
 
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
 
     move-result v0
 
     iget v2, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->generation:I
 
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
 
     move-result v0
 
     iget-wide v2, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->nextScheduleTimeOverride:J
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/appcompat/app/h;->e(IIJ)I
+    invoke-static {v0, v1, v2, v3}, LIg/v0;->e(IIJ)I
 
     move-result v0
 
     iget v2, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->stopReason:I
 
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
 
     move-result v0
 
     iget-object v2, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->tags:Ljava/util/List;
 
-    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+    invoke-static {v0, v1, v2}, LC/X2;->a(IILjava/util/List;)I
 
-    move-result v2
-
-    add-int/2addr v2, v0
-
-    mul-int/2addr v2, v1
+    move-result v0
 
     iget-object p0, p0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->progress:Ljava/util/List;
 
@@ -1615,7 +1599,7 @@
 
     move-result p0
 
-    add-int/2addr p0, v2
+    add-int/2addr p0, v0
 
     return p0
 .end method
@@ -1635,12 +1619,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1657,12 +1640,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1890,27 +1872,27 @@
     goto :goto_0
 
     :goto_1
-    new-instance v1, Landroidx/work/WorkInfo;
+    new-instance v2, Landroidx/work/WorkInfo;
 
-    iget-object v2, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->id:Ljava/lang/String;
+    iget-object v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->id:Ljava/lang/String;
 
-    invoke-static {v2}, Ljava/util/UUID;->fromString(Ljava/lang/String;)Ljava/util/UUID;
+    invoke-static {v1}, Ljava/util/UUID;->fromString(Ljava/lang/String;)Ljava/util/UUID;
 
     move-result-object v3
 
-    const-string v2, "fromString(id)"
+    const-string v1, "fromString(id)"
 
-    invoke-static {v3, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     iget-object v4, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->state:Landroidx/work/WorkInfo$State;
 
     new-instance v5, Ljava/util/HashSet;
 
-    iget-object v2, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->tags:Ljava/util/List;
+    iget-object v1, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->tags:Ljava/util/List;
 
-    check-cast v2, Ljava/util/Collection;
+    check-cast v1, Ljava/util/Collection;
 
-    invoke-direct {v5, v2}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+    invoke-direct {v5, v1}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
 
     iget-object v6, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->output:Landroidx/work/Data;
 
@@ -1922,21 +1904,19 @@
 
     iget-wide v11, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->initialDelay:J
 
-    invoke-direct/range {p0 .. p0}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->getPeriodicityOrNull()Landroidx/work/WorkInfo$PeriodicityInfo;
+    invoke-direct {v0}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->getPeriodicityOrNull()Landroidx/work/WorkInfo$PeriodicityInfo;
 
     move-result-object v13
 
-    invoke-direct/range {p0 .. p0}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->calculateNextRunTimeMillis()J
+    invoke-direct {v0}, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->calculateNextRunTimeMillis()J
 
     move-result-wide v14
 
     iget v0, v0, Landroidx/work/impl/model/WorkSpec$WorkInfoPojo;->stopReason:I
 
-    move-object v2, v1
-
     move/from16 v16, v0
 
     invoke-direct/range {v2 .. v16}, Landroidx/work/WorkInfo;-><init>(Ljava/util/UUID;Landroidx/work/WorkInfo$State;Ljava/util/Set;Landroidx/work/Data;Landroidx/work/Data;IILandroidx/work/Constraints;JLandroidx/work/WorkInfo$PeriodicityInfo;JI)V
 
-    return-object v1
+    return-object v2
 .end method

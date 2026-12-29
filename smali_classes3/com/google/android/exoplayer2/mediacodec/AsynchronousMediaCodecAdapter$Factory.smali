@@ -175,43 +175,39 @@
     .line 4
     invoke-static {v1}, Landroid/media/MediaCodec;->createByCodecName(Ljava/lang/String;)Landroid/media/MediaCodec;
 
-    move-result-object v0
+    move-result-object v4
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_2
 
     .line 5
     :try_start_1
-    new-instance v1, Lcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter;
+    new-instance v3, Lcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter;
 
-    iget-object v3, p0, Lcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter$Factory;->callbackThreadSupplier:Lcom/google/common/base/Supplier;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter$Factory;->callbackThreadSupplier:Lcom/google/common/base/Supplier;
 
     .line 6
-    invoke-interface {v3}, Lcom/google/common/base/Supplier;->get()Ljava/lang/Object;
+    invoke-interface {v0}, Lcom/google/common/base/Supplier;->get()Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v0
 
-    move-object v5, v3
+    move-object v5, v0
 
     check-cast v5, Landroid/os/HandlerThread;
 
-    iget-object v3, p0, Lcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter$Factory;->queueingThreadSupplier:Lcom/google/common/base/Supplier;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter$Factory;->queueingThreadSupplier:Lcom/google/common/base/Supplier;
 
     .line 7
-    invoke-interface {v3}, Lcom/google/common/base/Supplier;->get()Ljava/lang/Object;
+    invoke-interface {v0}, Lcom/google/common/base/Supplier;->get()Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v0
 
-    move-object v6, v3
+    move-object v6, v0
 
     check-cast v6, Landroid/os/HandlerThread;
 
     iget-boolean v7, p0, Lcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter$Factory;->synchronizeCodecInteractionsWithQueueing:Z
 
     const/4 v8, 0x0
-
-    move-object v3, v1
-
-    move-object v4, v0
 
     invoke-direct/range {v3 .. v8}, Lcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter;-><init>(Landroid/media/MediaCodec;Landroid/os/HandlerThread;Landroid/os/HandlerThread;ZLcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter$1;)V
     :try_end_1
@@ -224,42 +220,48 @@
     .line 9
     iget-object p0, p1, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;->mediaFormat:Landroid/media/MediaFormat;
 
-    iget-object v2, p1, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;->surface:Landroid/view/Surface;
+    iget-object v0, p1, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;->surface:Landroid/view/Surface;
 
-    iget-object v3, p1, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;->crypto:Landroid/media/MediaCrypto;
+    iget-object v1, p1, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;->crypto:Landroid/media/MediaCrypto;
 
     iget p1, p1, Lcom/google/android/exoplayer2/mediacodec/MediaCodecAdapter$Configuration;->flags:I
 
-    invoke-static {v1, p0, v2, v3, p1}, Lcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter;->access$100(Lcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter;Landroid/media/MediaFormat;Landroid/view/Surface;Landroid/media/MediaCrypto;I)V
+    invoke-static {v3, p0, v0, v1, p1}, Lcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter;->access$100(Lcom/google/android/exoplayer2/mediacodec/AsynchronousMediaCodecAdapter;Landroid/media/MediaFormat;Landroid/view/Surface;Landroid/media/MediaCrypto;I)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
-    return-object v1
+    return-object v3
 
     :catch_0
-    move-exception p0
+    move-exception v0
 
-    move-object v2, v1
+    move-object p0, v0
+
+    move-object v2, v3
 
     goto :goto_0
 
     :catch_1
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 
     :catch_2
-    move-exception p0
+    move-exception v0
 
-    move-object v0, v2
+    move-object p0, v0
+
+    move-object v4, v2
 
     :goto_0
     if-nez v2, :cond_0
 
-    if-eqz v0, :cond_1
+    if-eqz v4, :cond_1
 
     .line 10
-    invoke-virtual {v0}, Landroid/media/MediaCodec;->release()V
+    invoke-virtual {v4}, Landroid/media/MediaCodec;->release()V
 
     goto :goto_1
 

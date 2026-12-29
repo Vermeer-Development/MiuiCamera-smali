@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
@@ -19,8 +19,8 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
-        "Lkf/A;",
+        "LCf/a<",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -31,7 +31,7 @@
     }
     d2 = {
         "T",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "()V",
         "<anonymous>"
@@ -97,7 +97,7 @@
     .line 1
     invoke-virtual {p0}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1$2;->invoke()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -106,15 +106,15 @@
     .locals 5
 
     .line 2
-    sget-object v0, LSg/h0;->a:LSg/h0;
+    sget-object v0, LVg/f0;->a:LVg/f0;
 
-    sget-object v1, LSg/V;->a:LZg/c;
+    sget-object v1, LVg/T;->a:Ldh/c;
 
     .line 3
-    sget-object v1, LXg/o;->a:LTg/f;
+    sget-object v1, Lbh/o;->a:LWg/f;
 
     .line 4
-    invoke-virtual {v1}, LTg/f;->k()LTg/f;
+    invoke-virtual {v1}, LWg/f;->h()LWg/f;
 
     move-result-object v1
 
@@ -126,11 +126,11 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v2, v3, p0, v4}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1$2$1;-><init>(Landroidx/lifecycle/LiveData;Landroidx/lifecycle/Observer;Lof/e;)V
+    invoke-direct {v2, v3, p0, v4}, Landroidx/lifecycle/FlowLiveDataConversions$asFlow$1$2$1;-><init>(Landroidx/lifecycle/LiveData;Landroidx/lifecycle/Observer;Lrf/e;)V
 
     const/4 p0, 0x2
 
-    invoke-static {v0, v1, v4, v2, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v0, v1, v4, v2, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     return-void
 .end method

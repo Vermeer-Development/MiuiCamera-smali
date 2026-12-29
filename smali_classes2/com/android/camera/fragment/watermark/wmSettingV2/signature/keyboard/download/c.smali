@@ -24,7 +24,7 @@
 
 
 # virtual methods
-.method public final a(LX2/k;Lokhttp3/Response;)Z
+.method public final a(LZ2/i;Lokhttp3/Response;)Z
     .locals 5
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/c;->a:Ljava/lang/String;
@@ -39,7 +39,7 @@
 
     const-string v2, "beforeDownload in "
 
-    invoke-static {v2, v1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -105,7 +105,7 @@
 
     move-result v0
 
-    const-string/jumbo v4, "shadowFile"
+    const-string v4, "shadowFile"
 
     if-eqz v0, :cond_8
 
@@ -113,7 +113,7 @@
 
     if-eqz v0, :cond_7
 
-    invoke-static {v0, p1, p2}, LF2/a;->J(Ljava/io/File;LX2/k;Lokhttp3/Response;)Z
+    invoke-static {v0, p1, p2}, LHg/m;->h(Ljava/io/File;LZ2/i;Lokhttp3/Response;)Z
 
     move-result p1
 
@@ -172,7 +172,7 @@
 
     invoke-static {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/b;->b(Ljava/io/File;)V
 
-    goto :goto_1
+    return v2
 
     :cond_4
     invoke-static {v4}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
@@ -211,7 +211,6 @@
 
     invoke-static {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/b;->b(Ljava/io/File;)V
 
-    :goto_1
     return v2
 
     :cond_9

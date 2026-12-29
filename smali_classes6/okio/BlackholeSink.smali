@@ -20,7 +20,7 @@
         "source",
         "",
         "byteCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "write",
         "(Lokio/Buffer;J)V",
         "flush",
@@ -74,7 +74,7 @@
 .method public write(Lokio/Buffer;J)V
     .locals 0
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

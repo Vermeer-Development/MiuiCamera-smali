@@ -63,3 +63,37 @@
 
     return-object p0
 .end method
+
+
+# virtual methods
+.method public asMap()Lcom/google/common/collect/ImmutableMap;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lcom/google/common/collect/ImmutableMap<",
+            "Ljava/lang/Object;",
+            "Ljava/util/Collection<",
+            "Ljava/lang/Object;",
+            ">;>;"
+        }
+    .end annotation
+
+    .line 2
+    invoke-super {p0}, Lcom/google/common/collect/ImmutableMultimap;->asMap()Lcom/google/common/collect/ImmutableMap;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public bridge synthetic asMap()Ljava/util/Map;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Lcom/google/common/collect/EmptyImmutableSetMultimap;->asMap()Lcom/google/common/collect/ImmutableMap;
+
+    move-result-object p0
+
+    return-object p0
+.end method

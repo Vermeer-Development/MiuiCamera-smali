@@ -103,9 +103,7 @@
 
     move-result-object v1
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v3
+    sget-object v3, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     invoke-static {v0, v1, v3}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCueParser;->parseCueText(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Landroid/text/SpannedString;
 
@@ -138,14 +136,13 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_5
     invoke-static {v1}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCueParser;->newCueForText(Ljava/lang/CharSequence;)Lcom/google/android/exoplayer2/text/Cue;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 

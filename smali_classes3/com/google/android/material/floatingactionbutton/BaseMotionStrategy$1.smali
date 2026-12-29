@@ -215,13 +215,12 @@
 
     invoke-virtual {p1, p0}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->silentlyUpdateTextColor(Landroid/content/res/ColorStateList;)V
 
-    goto :goto_0
+    return-void
 
     .line 13
     :cond_0
     invoke-virtual {p1, p0}, Lcom/google/android/material/floatingactionbutton/ExtendedFloatingActionButton;->silentlyUpdateTextColor(Landroid/content/res/ColorStateList;)V
 
-    :goto_0
     return-void
 .end method
 

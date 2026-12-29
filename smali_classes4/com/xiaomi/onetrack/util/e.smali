@@ -133,7 +133,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 10
     :cond_0
@@ -167,29 +167,30 @@
 
     invoke-virtual/range {v0 .. v5}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;Ljava/lang/String;Landroid/os/Handler;I)Landroid/content/Intent;
 
-    goto :goto_1
+    return-void
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
+    :cond_1
+    move-object v0, p1
 
     .line 14
-    :cond_1
     iget-object p0, p0, Lcom/xiaomi/onetrack/util/e;->l:Landroid/content/BroadcastReceiver;
 
-    const-string v0, "com.xiaomi.onetrack.permissions.DEBUG_MODE"
+    const-string p1, "com.xiaomi.onetrack.permissions.DEBUG_MODE"
 
     const/4 v1, 0x0
 
-    invoke-virtual {p1, p0, v2, v0, v1}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;Ljava/lang/String;Landroid/os/Handler;)Landroid/content/Intent;
+    invoke-virtual {v0, p0, v2, p1, v1}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;Ljava/lang/String;Landroid/os/Handler;)Landroid/content/Intent;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 15
-    :goto_0
     sget-object p1, Lcom/xiaomi/onetrack/util/e;->a:Ljava/lang/String;
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -206,7 +207,7 @@
 
     invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_1
+    :goto_0
     return-void
 .end method
 
@@ -358,11 +359,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     .line 14
     :cond_0
     invoke-virtual {v4, v5, v1}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
@@ -378,10 +374,12 @@
     :try_end_1
     .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_0
 
-    goto :goto_2
+    return-void
+
+    :catch_0
+    move-exception p0
 
     .line 17
-    :goto_1
     sget-object p1, Lcom/xiaomi/onetrack/util/e;->a:Ljava/lang/String;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -390,7 +388,6 @@
 
     invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_2
     return-void
 .end method
 

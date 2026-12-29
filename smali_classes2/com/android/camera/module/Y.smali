@@ -3,26 +3,22 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lio/reactivex/functions/Consumer;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/Object;
-
-.field public final synthetic c:Ljava/lang/Object;
+.field public final synthetic b:Lcom/android/camera/module/VideoModule;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;)V
+.method public synthetic constructor <init>(Lcom/android/camera/module/VideoModule;I)V
     .locals 0
 
-    iput p1, p0, Lcom/android/camera/module/Y;->a:I
+    iput p2, p0, Lcom/android/camera/module/Y;->a:I
 
-    iput-object p2, p0, Lcom/android/camera/module/Y;->b:Ljava/lang/Object;
-
-    iput-object p3, p0, Lcom/android/camera/module/Y;->c:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/android/camera/module/Y;->b:Lcom/android/camera/module/VideoModule;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -31,54 +27,21 @@
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
+.method public final run()V
     .locals 1
 
     iget v0, p0, Lcom/android/camera/module/Y;->a:I
 
+    iget-object p0, p0, Lcom/android/camera/module/Y;->b:Lcom/android/camera/module/VideoModule;
+
     packed-switch v0, :pswitch_data_0
 
-    check-cast p1, Ljava/lang/Throwable;
-
-    iget-object v0, p0, Lcom/android/camera/module/Y;->b:Ljava/lang/Object;
-
-    check-cast v0, Lgd/i;
-
-    iget-object p0, p0, Lcom/android/camera/module/Y;->c:Ljava/lang/Object;
-
-    check-cast p0, Lcom/xiaomi/mimoji/common/bean/AvatarItem;
-
-    invoke-virtual {v0, p0, p1}, Lgd/i;->c(Lcom/xiaomi/mimoji/common/bean/AvatarItem;Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Ej(Lcom/android/camera/module/VideoModule;)V
 
     return-void
 
     :pswitch_0
-    check-cast p1, Lcom/android/camera/data/observeable/RxData$c;
-
-    iget-object v0, p0, Lcom/android/camera/module/Y;->b:Ljava/lang/Object;
-
-    check-cast v0, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;
-
-    iget-object p0, p0, Lcom/android/camera/module/Y;->c:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;
-
-    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;->Ff(Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;Lcom/android/camera/data/observeable/RxData$c;)V
-
-    return-void
-
-    :pswitch_1
-    check-cast p1, Ljava/lang/Boolean;
-
-    iget-object v0, p0, Lcom/android/camera/module/Y;->b:Ljava/lang/Object;
-
-    check-cast v0, Lcom/android/camera/module/VideoModule;
-
-    iget-object p0, p0, Lcom/android/camera/module/Y;->c:Ljava/lang/Object;
-
-    check-cast p0, LZ5/a;
-
-    invoke-static {v0, p0, p1}, Lcom/android/camera/module/VideoModule;->Ij(Lcom/android/camera/module/VideoModule;LZ5/a;Ljava/lang/Boolean;)V
+    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Rd(Lcom/android/camera/module/VideoModule;)V
 
     return-void
 
@@ -86,7 +49,6 @@
 
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

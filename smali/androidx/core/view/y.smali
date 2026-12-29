@@ -2,35 +2,52 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/view/View$OnUnhandledKeyEventListener;
-
-
-# instance fields
-.field public final synthetic a:Landroidx/core/view/ViewCompat$OnUnhandledKeyEventListenerCompat;
-
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/core/view/ViewCompat$OnUnhandledKeyEventListenerCompat;)V
+.method public static bridge synthetic a(Ljava/lang/Object;)Landroid/app/ApplicationExitInfo;
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    check-cast p0, Landroid/app/ApplicationExitInfo;
 
-    iput-object p1, p0, Landroidx/core/view/y;->a:Landroidx/core/view/ViewCompat$OnUnhandledKeyEventListenerCompat;
+    return-object p0
+.end method
+
+.method public static bridge synthetic b(Landroid/view/WindowInsetsAnimationController;)Landroid/graphics/Insets;
+    .locals 0
+
+    invoke-interface {p0}, Landroid/view/WindowInsetsAnimationController;->getCurrentInsets()Landroid/graphics/Insets;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic c(Landroid/app/Activity;)Landroid/view/Display;
+    .locals 0
+
+    invoke-virtual {p0}, Landroid/app/Activity;->getDisplay()Landroid/view/Display;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic d(Landroid/view/Window;)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0}, Landroid/view/Window;->setDecorFitsSystemWindows(Z)V
 
     return-void
 .end method
 
+.method public static bridge synthetic e(Landroid/view/WindowInsetsController;)V
+    .locals 1
 
-# virtual methods
-.method public final onUnhandledKeyEvent(Landroid/view/View;Landroid/view/KeyEvent;)Z
-    .locals 0
+    const/4 v0, 0x0
 
-    iget-object p0, p0, Landroidx/core/view/y;->a:Landroidx/core/view/ViewCompat$OnUnhandledKeyEventListenerCompat;
+    invoke-interface {p0, v0, v0}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
 
-    invoke-interface {p0, p1, p2}, Landroidx/core/view/ViewCompat$OnUnhandledKeyEventListenerCompat;->onUnhandledKeyEvent(Landroid/view/View;Landroid/view/KeyEvent;)Z
-
-    move-result p0
-
-    return p0
+    return-void
 .end method

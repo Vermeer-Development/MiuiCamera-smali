@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public mEffectName:Lcom/android/camera/fragment/O;
+.field public mEffectName:Lcom/android/camera/fragment/J;
 
 .field protected mIvFilterTypeIcon:Landroid/widget/ImageView;
 
@@ -44,11 +44,11 @@
 
     move-result-object p1
 
-    invoke-interface {p1, p2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationPopUpNewStyleInterface;->initEffectNameItemView(Landroid/view/View;)Lcom/android/camera/fragment/O;
+    invoke-interface {p1, p2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationPopUpNewStyleInterface;->initEffectNameItemView(Landroid/view/View;)Lcom/android/camera/fragment/J;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mEffectName:Lcom/android/camera/fragment/O;
+    iput-object p1, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mEffectName:Lcom/android/camera/fragment/J;
 
     const p1, 0x7f0b0367
 
@@ -117,11 +117,13 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->this$0:Lcom/android/camera/fragment/BaseFilterItemAdapter;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/BaseFilterItemAdapter;->h(Lcom/android/camera/fragment/BaseFilterItemAdapter;)Lcom/android/camera/fragment/beauty/x;
+    invoke-static {p0}, Lcom/android/camera/fragment/BaseFilterItemAdapter;->h(Lcom/android/camera/fragment/BaseFilterItemAdapter;)Lcom/android/camera/fragment/beauty/v;
 
     move-result-object p0
 
-    iget p0, p0, Lcom/android/camera/fragment/beauty/x;->a:I
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const p0, 0x7f0711c2
 
     invoke-virtual {v0, p0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -167,7 +169,7 @@
 .method private setCloudFilterIcon(Lcom/android/camera/data/data/d;)V
     .locals 2
 
-    iget-object p1, p1, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object p1, p1, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast p1, Lcom/android/camera/data/data/b;
 
@@ -264,7 +266,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mIvFilterTypeIcon:Landroid/widget/ImageView;
@@ -285,11 +287,11 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mIvFilterTypeIcon:Landroid/widget/ImageView;
 
-    const p1, 0x7f0806e4
+    const p1, 0x7f0806e5
 
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p1, p1, Lcom/android/camera/data/data/d;->y:Ljava/lang/String;
@@ -304,16 +306,15 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mIvFilterTypeIcon:Landroid/widget/ImageView;
 
-    const p1, 0x7f0806cb
+    const p1, 0x7f0806cc
 
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
 
     :cond_2
-    :goto_0
     return-void
 
     :cond_3
-    :goto_1
+    :goto_0
     iget-object p0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mIvFilterTypeIcon:Landroid/widget/ImageView;
 
     const/16 p1, 0x8
@@ -330,7 +331,7 @@
 
     iget-object v0, p2, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-static {v0}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {v0}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result v0
 
@@ -342,7 +343,7 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p2, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object v0, p2, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast v0, Lcom/android/camera/data/data/b;
 
@@ -366,9 +367,9 @@
     invoke-virtual {v4, v2}, Landroid/view/View;->setVisibility(I)V
 
     :goto_0
-    iget-object v2, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mEffectName:Lcom/android/camera/fragment/O;
+    iget-object v2, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mEffectName:Lcom/android/camera/fragment/J;
 
-    invoke-interface {v2}, Lcom/android/camera/fragment/O;->d()Lcom/android/camera/ui/AdaptiveTextView;
+    invoke-interface {v2}, Lcom/android/camera/fragment/J;->d()Lcom/android/camera/ui/AdaptiveTextView;
 
     move-result-object v2
 
@@ -376,9 +377,9 @@
 
     iget-object v2, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    iget-object v4, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mEffectName:Lcom/android/camera/fragment/O;
+    iget-object v4, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mEffectName:Lcom/android/camera/fragment/J;
 
-    invoke-interface {v4}, Lcom/android/camera/fragment/O;->d()Lcom/android/camera/ui/AdaptiveTextView;
+    invoke-interface {v4}, Lcom/android/camera/fragment/J;->d()Lcom/android/camera/ui/AdaptiveTextView;
 
     move-result-object v4
 
@@ -399,9 +400,9 @@
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mEffectName:Lcom/android/camera/fragment/O;
+    iget-object v0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mEffectName:Lcom/android/camera/fragment/J;
 
-    invoke-interface {v0, p2}, Lcom/android/camera/fragment/O;->f(Lcom/android/camera/data/data/d;)V
+    invoke-interface {v0, p2}, Lcom/android/camera/fragment/J;->f(Lcom/android/camera/data/data/d;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->this$0:Lcom/android/camera/fragment/BaseFilterItemAdapter;
 
@@ -433,7 +434,7 @@
     :goto_2
     iget-object v0, p2, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-static {v0}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {v0}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result v0
 
@@ -472,21 +473,21 @@
 
     move-result p1
 
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
     const v0, 0x7f060ab5
 
-    invoke-virtual {p2, v0, p1}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v0, p1}, La0/d;->a(IZ)I
 
     move-result p2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mEffectName:Lcom/android/camera/fragment/O;
+    iget-object v0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mEffectName:Lcom/android/camera/fragment/J;
 
-    invoke-interface {v0, p2, p1, v3}, Lcom/android/camera/fragment/O;->e(IZZ)V
+    invoke-interface {v0, p2, p1, v3}, Lcom/android/camera/fragment/J;->e(IZZ)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectItemHolder;->mStateImage:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-static {p2, v1}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {p2, v1}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v0
 
@@ -500,7 +501,7 @@
 
     move-result-object p1
 
-    const v0, 0x7f080dba
+    const v0, 0x7f080dbe
 
     const/4 v2, 0x0
 
@@ -510,7 +511,7 @@
 
     if-eqz p1, :cond_6
 
-    invoke-static {p2, v1}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {p2, v1}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object p2
 

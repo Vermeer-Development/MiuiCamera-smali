@@ -493,12 +493,12 @@
 
     invoke-static {}, Landroid/os/StrictMode;->allowThreadDiskReads()Landroid/os/StrictMode$ThreadPolicy;
 
-    move-result-object v0
+    move-result-object v1
 
     :try_start_0
-    sget-object v1, Lcom/google/android/gms/common/zzn;->zzg:Landroid/content/Context;
+    sget-object v0, Lcom/google/android/gms/common/zzn;->zzg:Landroid/content/Context;
 
-    invoke-static {v1}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v0}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -509,11 +509,11 @@
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :try_start_2
-    new-instance v1, Lcom/google/android/gms/common/zzo;
+    new-instance v2, Lcom/google/android/gms/common/zzo;
 
-    sget-object v2, Lcom/google/android/gms/common/zzn;->zzg:Landroid/content/Context;
+    sget-object v0, Lcom/google/android/gms/common/zzn;->zzg:Landroid/content/Context;
 
-    invoke-static {v2}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
+    invoke-static {v0}, Lcom/google/android/gms/dynamic/ObjectWrapper;->wrap(Ljava/lang/Object;)Lcom/google/android/gms/dynamic/IObjectWrapper;
 
     move-result-object v6
 
@@ -522,8 +522,6 @@
     const/4 v8, 0x1
 
     const/4 v5, 0x0
-
-    move-object v2, v1
 
     move-object v3, p0
 
@@ -538,26 +536,30 @@
     :try_start_3
     sget-object p0, Lcom/google/android/gms/common/zzn;->zze:Lcom/google/android/gms/common/internal/zzag;
 
-    invoke-interface {p0, v1}, Lcom/google/android/gms/common/internal/zzag;->zze(Lcom/google/android/gms/common/zzo;)Lcom/google/android/gms/common/zzq;
+    invoke-interface {p0, v2}, Lcom/google/android/gms/common/internal/zzag;->zze(Lcom/google/android/gms/common/zzo;)Lcom/google/android/gms/common/zzq;
 
     move-result-object p0
 
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_4
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_2
 
     :cond_0
     sget-object p0, Lcom/google/android/gms/common/zzn;->zze:Lcom/google/android/gms/common/internal/zzag;
 
-    invoke-interface {p0, v1}, Lcom/google/android/gms/common/internal/zzag;->zzf(Lcom/google/android/gms/common/zzo;)Lcom/google/android/gms/common/zzq;
+    invoke-interface {p0, v2}, Lcom/google/android/gms/common/internal/zzag;->zzf(Lcom/google/android/gms/common/zzo;)Lcom/google/android/gms/common/zzq;
 
     move-result-object p0
     :try_end_3
@@ -638,7 +640,9 @@
     goto :goto_3
 
     :catch_1
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     invoke-static {p3, p2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
@@ -663,12 +667,12 @@
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
     :goto_3
-    invoke-static {v0}, Landroid/os/StrictMode;->setThreadPolicy(Landroid/os/StrictMode$ThreadPolicy;)V
+    invoke-static {v1}, Landroid/os/StrictMode;->setThreadPolicy(Landroid/os/StrictMode$ThreadPolicy;)V
 
     return-object p0
 
     :goto_4
-    invoke-static {v0}, Landroid/os/StrictMode;->setThreadPolicy(Landroid/os/StrictMode$ThreadPolicy;)V
+    invoke-static {v1}, Landroid/os/StrictMode;->setThreadPolicy(Landroid/os/StrictMode$ThreadPolicy;)V
 
     throw p0
 .end method

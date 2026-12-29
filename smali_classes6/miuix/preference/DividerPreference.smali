@@ -15,9 +15,9 @@
         .end annotation
     .end param
 
-    sget v0, LJi/t;->dividerPreferenceStyle:I
+    sget v0, LNi/t;->dividerPreferenceStyle:I
 
-    sget v1, LJi/A;->Miuix_Preference_DividerPreference:I
+    sget v1, LNi/A;->Miuix_Preference_DividerPreference:I
 
     invoke-direct {p0, p1, p2, v0, v1}, Lmiuix/preference/BasePreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
@@ -25,13 +25,13 @@
 
     move-result-object p1
 
-    sget-object v0, LJi/B;->BasePreference:[I
+    sget-object v0, LNi/B;->BasePreference:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, LJi/B;->BasePreference_clickable:I
+    sget p2, LNi/B;->BasePreference_clickable:I
 
     const/4 v0, 0x0
 
@@ -41,7 +41,7 @@
 
     iput-boolean p2, p0, Lmiuix/preference/BasePreference;->a:Z
 
-    sget p2, LJi/B;->BasePreference_cardEnable:I
+    sget p2, LNi/B;->BasePreference_cardEnable:I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -49,7 +49,7 @@
 
     iput-boolean p2, p0, Lmiuix/preference/BasePreference;->c:Z
 
-    sget p2, LJi/B;->BasePreference_touchAnimationEnable:I
+    sget p2, LNi/B;->BasePreference_touchAnimationEnable:I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -79,7 +79,7 @@
 
     move-result-object p0
 
-    sget v0, LJi/t;->preferenceCardStyleEnable:I
+    sget v0, LNi/t;->preferenceCardStyleEnable:I
 
     filled-new-array {v0}, [I
 
@@ -101,7 +101,7 @@
 
     if-eq v2, v3, :cond_0
 
-    invoke-static {}, LGg/s;->d()I
+    invoke-static {}, Llj/b;->f()I
 
     move-result v3
 

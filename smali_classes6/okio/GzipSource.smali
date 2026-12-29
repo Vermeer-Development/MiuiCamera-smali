@@ -17,7 +17,7 @@
         "source",
         "<init>",
         "(Lokio/Source;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "consumeHeader",
         "()V",
         "consumeTrailer",
@@ -84,7 +84,7 @@
 .method public constructor <init>(Lokio/Source;)V
     .locals 2
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -159,187 +159,177 @@
 .end method
 
 .method private final consumeHeader()V
-    .locals 17
+    .locals 16
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    move-object/from16 v6, p0
+    move-object/from16 v0, p0
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    const-wide/16 v1, 0xa
+    const-wide/16 v2, 0xa
 
-    invoke-virtual {v0, v1, v2}, Lokio/RealBufferedSource;->require(J)V
+    invoke-virtual {v1, v2, v3}, Lokio/RealBufferedSource;->require(J)V
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    iget-object v0, v0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+    iget-object v1, v1, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
-    const-wide/16 v1, 0x3
+    const-wide/16 v2, 0x3
 
-    invoke-virtual {v0, v1, v2}, Lokio/Buffer;->getByte(J)B
+    invoke-virtual {v1, v2, v3}, Lokio/Buffer;->getByte(J)B
 
-    move-result v7
+    move-result v6
 
-    shr-int/lit8 v0, v7, 0x1
+    shr-int/lit8 v1, v6, 0x1
 
-    const/4 v8, 0x1
+    const/4 v7, 0x1
 
-    and-int/2addr v0, v8
+    and-int/2addr v1, v7
 
-    const/4 v9, 0x0
+    const/4 v8, 0x0
 
-    if-ne v0, v8, :cond_0
+    if-ne v1, v7, :cond_0
 
-    move v10, v8
+    move v9, v7
 
     goto :goto_0
 
     :cond_0
-    move v10, v9
+    move v9, v8
 
     :goto_0
-    if-eqz v10, :cond_1
+    if-eqz v9, :cond_1
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    iget-object v1, v0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+    iget-object v1, v1, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
     const-wide/16 v2, 0x0
 
     const-wide/16 v4, 0xa
 
-    move-object/from16 v0, p0
-
     invoke-direct/range {v0 .. v5}, Lokio/GzipSource;->updateCrc(Lokio/Buffer;JJ)V
 
     :cond_1
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    invoke-virtual {v0}, Lokio/RealBufferedSource;->readShort()S
+    invoke-virtual {v1}, Lokio/RealBufferedSource;->readShort()S
 
-    move-result v0
+    move-result v1
 
-    const-string v1, "ID1ID2"
+    const-string v2, "ID1ID2"
 
-    const/16 v2, 0x1f8b
+    const/16 v3, 0x1f8b
 
-    invoke-direct {v6, v1, v2, v0}, Lokio/GzipSource;->checkEqual(Ljava/lang/String;II)V
+    invoke-direct {v0, v2, v3, v1}, Lokio/GzipSource;->checkEqual(Ljava/lang/String;II)V
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    const-wide/16 v1, 0x8
+    const-wide/16 v2, 0x8
 
-    invoke-virtual {v0, v1, v2}, Lokio/RealBufferedSource;->skip(J)V
+    invoke-virtual {v1, v2, v3}, Lokio/RealBufferedSource;->skip(J)V
 
-    shr-int/lit8 v0, v7, 0x2
+    shr-int/lit8 v1, v6, 0x2
 
-    and-int/2addr v0, v8
+    and-int/2addr v1, v7
 
-    if-ne v0, v8, :cond_4
+    if-ne v1, v7, :cond_4
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    const-wide/16 v1, 0x2
+    const-wide/16 v2, 0x2
 
-    invoke-virtual {v0, v1, v2}, Lokio/RealBufferedSource;->require(J)V
+    invoke-virtual {v1, v2, v3}, Lokio/RealBufferedSource;->require(J)V
 
-    if-eqz v10, :cond_2
+    if-eqz v9, :cond_2
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    iget-object v1, v0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+    iget-object v1, v1, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
     const-wide/16 v2, 0x0
 
     const-wide/16 v4, 0x2
 
-    move-object/from16 v0, p0
-
     invoke-direct/range {v0 .. v5}, Lokio/GzipSource;->updateCrc(Lokio/Buffer;JJ)V
 
     :cond_2
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    iget-object v0, v0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+    iget-object v1, v1, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
-    invoke-virtual {v0}, Lokio/Buffer;->readShortLe()S
+    invoke-virtual {v1}, Lokio/Buffer;->readShortLe()S
 
-    move-result v0
+    move-result v1
 
-    const v1, 0xffff
+    const v2, 0xffff
 
-    and-int/2addr v0, v1
+    and-int/2addr v1, v2
 
-    int-to-long v11, v0
+    int-to-long v4, v1
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    invoke-virtual {v0, v11, v12}, Lokio/RealBufferedSource;->require(J)V
+    invoke-virtual {v1, v4, v5}, Lokio/RealBufferedSource;->require(J)V
 
-    if-eqz v10, :cond_3
+    if-eqz v9, :cond_3
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    iget-object v1, v0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+    iget-object v1, v1, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
     const-wide/16 v2, 0x0
-
-    move-object/from16 v0, p0
-
-    move-wide v4, v11
 
     invoke-direct/range {v0 .. v5}, Lokio/GzipSource;->updateCrc(Lokio/Buffer;JJ)V
 
     :cond_3
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    invoke-virtual {v0, v11, v12}, Lokio/RealBufferedSource;->skip(J)V
+    invoke-virtual {v1, v4, v5}, Lokio/RealBufferedSource;->skip(J)V
 
     :cond_4
-    shr-int/lit8 v0, v7, 0x3
+    shr-int/lit8 v1, v6, 0x3
 
-    and-int/2addr v0, v8
+    and-int/2addr v1, v7
 
-    const-wide/16 v11, -0x1
+    const-wide/16 v10, -0x1
 
-    const-wide/16 v13, 0x1
+    const-wide/16 v12, 0x1
 
-    if-ne v0, v8, :cond_7
+    if-ne v1, v7, :cond_7
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    invoke-virtual {v0, v9}, Lokio/RealBufferedSource;->indexOf(B)J
+    invoke-virtual {v1, v8}, Lokio/RealBufferedSource;->indexOf(B)J
 
-    move-result-wide v15
+    move-result-wide v14
 
-    cmp-long v0, v15, v11
+    cmp-long v1, v14, v10
 
-    if-eqz v0, :cond_6
+    if-eqz v1, :cond_6
 
-    if-eqz v10, :cond_5
+    if-eqz v9, :cond_5
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    iget-object v1, v0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+    iget-object v1, v1, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
     const-wide/16 v2, 0x0
 
-    add-long v4, v15, v13
-
-    move-object/from16 v0, p0
+    add-long v4, v14, v12
 
     invoke-direct/range {v0 .. v5}, Lokio/GzipSource;->updateCrc(Lokio/Buffer;JJ)V
 
     :cond_5
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    add-long v1, v15, v13
+    add-long/2addr v14, v12
 
-    invoke-virtual {v0, v1, v2}, Lokio/RealBufferedSource;->skip(J)V
+    invoke-virtual {v1, v14, v15}, Lokio/RealBufferedSource;->skip(J)V
 
     goto :goto_1
 
@@ -352,42 +342,40 @@
 
     :cond_7
     :goto_1
-    shr-int/lit8 v0, v7, 0x4
+    shr-int/lit8 v1, v6, 0x4
 
-    and-int/2addr v0, v8
+    and-int/2addr v1, v7
 
-    if-ne v0, v8, :cond_a
+    if-ne v1, v7, :cond_a
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    invoke-virtual {v0, v9}, Lokio/RealBufferedSource;->indexOf(B)J
+    invoke-virtual {v1, v8}, Lokio/RealBufferedSource;->indexOf(B)J
 
-    move-result-wide v7
+    move-result-wide v6
 
-    cmp-long v0, v7, v11
+    cmp-long v1, v6, v10
 
-    if-eqz v0, :cond_9
+    if-eqz v1, :cond_9
 
-    if-eqz v10, :cond_8
+    if-eqz v9, :cond_8
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    iget-object v1, v0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+    iget-object v1, v1, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
     const-wide/16 v2, 0x0
 
-    add-long v4, v7, v13
-
-    move-object/from16 v0, p0
+    add-long v4, v6, v12
 
     invoke-direct/range {v0 .. v5}, Lokio/GzipSource;->updateCrc(Lokio/Buffer;JJ)V
 
     :cond_8
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    add-long/2addr v7, v13
+    add-long/2addr v6, v12
 
-    invoke-virtual {v0, v7, v8}, Lokio/RealBufferedSource;->skip(J)V
+    invoke-virtual {v1, v6, v7}, Lokio/RealBufferedSource;->skip(J)V
 
     goto :goto_2
 
@@ -400,29 +388,29 @@
 
     :cond_a
     :goto_2
-    if-eqz v10, :cond_b
+    if-eqz v9, :cond_b
 
-    iget-object v0, v6, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iget-object v1, v0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
-    invoke-virtual {v0}, Lokio/RealBufferedSource;->readShortLe()S
+    invoke-virtual {v1}, Lokio/RealBufferedSource;->readShortLe()S
 
-    move-result v0
+    move-result v1
 
-    iget-object v1, v6, Lokio/GzipSource;->crc:Ljava/util/zip/CRC32;
+    iget-object v2, v0, Lokio/GzipSource;->crc:Ljava/util/zip/CRC32;
 
-    invoke-virtual {v1}, Ljava/util/zip/CRC32;->getValue()J
+    invoke-virtual {v2}, Ljava/util/zip/CRC32;->getValue()J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    long-to-int v1, v1
+    long-to-int v2, v2
 
-    int-to-short v1, v1
+    int-to-short v2, v2
 
-    const-string v2, "FHCRC"
+    const-string v3, "FHCRC"
 
-    invoke-direct {v6, v2, v0, v1}, Lokio/GzipSource;->checkEqual(Ljava/lang/String;II)V
+    invoke-direct {v0, v3, v1, v2}, Lokio/GzipSource;->checkEqual(Ljava/lang/String;II)V
 
-    iget-object v0, v6, Lokio/GzipSource;->crc:Ljava/util/zip/CRC32;
+    iget-object v0, v0, Lokio/GzipSource;->crc:Ljava/util/zip/CRC32;
 
     invoke-virtual {v0}, Ljava/util/zip/CRC32;->reset()V
 
@@ -584,7 +572,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -626,37 +614,42 @@
 
     invoke-virtual {v0, p1, p2, p3}, Lokio/InflaterSource;->read(Lokio/Buffer;J)J
 
-    move-result-wide p2
+    move-result-wide v9
 
-    cmp-long v0, p2, v3
+    cmp-long p2, v9, v3
 
-    if-eqz v0, :cond_2
+    if-eqz p2, :cond_2
 
     move-object v5, p0
 
     move-object v6, p1
 
-    move-wide v9, p2
-
     invoke-direct/range {v5 .. v10}, Lokio/GzipSource;->updateCrc(Lokio/Buffer;JJ)V
 
-    return-wide p2
+    return-wide v9
 
     :cond_2
-    iput-byte v2, p0, Lokio/GzipSource;->section:B
+    move-object v5, p0
+
+    iput-byte v2, v5, Lokio/GzipSource;->section:B
+
+    goto :goto_0
 
     :cond_3
-    iget-byte p1, p0, Lokio/GzipSource;->section:B
+    move-object v5, p0
 
-    if-ne p1, v2, :cond_5
+    :goto_0
+    iget-byte p0, v5, Lokio/GzipSource;->section:B
 
-    invoke-direct {p0}, Lokio/GzipSource;->consumeTrailer()V
+    if-ne p0, v2, :cond_5
 
-    const/4 p1, 0x3
+    invoke-direct {v5}, Lokio/GzipSource;->consumeTrailer()V
 
-    iput-byte p1, p0, Lokio/GzipSource;->section:B
+    const/4 p0, 0x3
 
-    iget-object p0, p0, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
+    iput-byte p0, v5, Lokio/GzipSource;->section:B
+
+    iget-object p0, v5, Lokio/GzipSource;->source:Lokio/RealBufferedSource;
 
     invoke-virtual {p0}, Lokio/RealBufferedSource;->exhausted()Z
 
@@ -664,7 +657,7 @@
 
     if-eqz p0, :cond_4
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_4
     new-instance p0, Ljava/io/IOException;
@@ -676,13 +669,13 @@
     throw p0
 
     :cond_5
-    :goto_0
+    :goto_1
     return-wide v3
 
     :cond_6
     const-string p0, "byteCount < 0: "
 
-    invoke-static {p2, p3, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

@@ -36,10 +36,6 @@
 # direct methods
 .method public constructor <init>(Ljava/util/Set;Ljava/lang/Object;)V
     .locals 1
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -103,10 +99,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-ne p1, p0, :cond_0
 

@@ -43,7 +43,7 @@
 .method public static synthetic access$000(Ljava/util/Collection;)Ljava/util/Collection;
     .locals 0
 
-    invoke-static {p0}, Lcom/google/common/collect/Multimaps;->unmodifiableValueCollection(Ljava/util/Collection;)Ljava/util/Collection;
+    invoke-static {p0}, Lcom/google/common/collect/Multimaps;->unmodifiableEntries(Ljava/util/Collection;)Ljava/util/Collection;
 
     move-result-object p0
 
@@ -53,7 +53,7 @@
 .method public static synthetic access$100(Ljava/util/Collection;)Ljava/util/Collection;
     .locals 0
 
-    invoke-static {p0}, Lcom/google/common/collect/Multimaps;->unmodifiableEntries(Ljava/util/Collection;)Ljava/util/Collection;
+    invoke-static {p0}, Lcom/google/common/collect/Multimaps;->unmodifiableValueCollection(Ljava/util/Collection;)Ljava/util/Collection;
 
     move-result-object p0
 
@@ -62,9 +62,6 @@
 
 .method public static asMap(Lcom/google/common/collect/ListMultimap;)Ljava/util/Map;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K:",
@@ -91,9 +88,6 @@
 
 .method public static asMap(Lcom/google/common/collect/Multimap;)Ljava/util/Map;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K:",
@@ -120,9 +114,6 @@
 
 .method public static asMap(Lcom/google/common/collect/SetMultimap;)Ljava/util/Map;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K:",
@@ -149,9 +140,6 @@
 
 .method public static asMap(Lcom/google/common/collect/SortedSetMultimap;)Ljava/util/Map;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K:",
@@ -178,10 +166,6 @@
 
 .method public static equalsImpl(Lcom/google/common/collect/Multimap;Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -275,7 +259,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 6
     :cond_1
@@ -289,10 +273,7 @@
 
     invoke-direct {v0, p0, p1}, Lcom/google/common/collect/FilteredEntryMultimap;-><init>(Lcom/google/common/collect/Multimap;Lcom/google/common/base/Predicate;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public static filterEntries(Lcom/google/common/collect/SetMultimap;Lcom/google/common/base/Predicate;)Lcom/google/common/collect/SetMultimap;
@@ -330,7 +311,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 10
     :cond_0
@@ -344,10 +325,7 @@
 
     invoke-direct {v0, p0, p1}, Lcom/google/common/collect/FilteredEntrySetMultimap;-><init>(Lcom/google/common/collect/SetMultimap;Lcom/google/common/base/Predicate;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method private static filterFiltered(Lcom/google/common/collect/FilteredMultimap;Lcom/google/common/base/Predicate;)Lcom/google/common/collect/Multimap;
@@ -1330,7 +1308,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     .line 2
     :cond_0
@@ -1341,7 +1319,6 @@
     return-object v0
 
     :cond_1
-    :goto_0
     return-object p0
 .end method
 
@@ -1399,7 +1376,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     .line 2
     :cond_0
@@ -1410,7 +1387,6 @@
     return-object v0
 
     :cond_1
-    :goto_0
     return-object p0
 .end method
 
@@ -1468,7 +1444,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     .line 2
     :cond_0
@@ -1479,7 +1455,6 @@
     return-object v0
 
     :cond_1
-    :goto_0
     return-object p0
 .end method
 

@@ -223,7 +223,7 @@
 
     iput v0, p0, Landroidx/appcompat/widget/Toolbar$InspectionCompanion;->mNavigationIconId:I
 
-    const-string v0, "popupTheme"
+    const-string/jumbo v0, "popupTheme"
 
     sget v1, Landroidx/appcompat/R$attr;->popupTheme:I
 

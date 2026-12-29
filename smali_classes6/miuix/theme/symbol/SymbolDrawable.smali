@@ -12,20 +12,20 @@
 # instance fields
 .field private autoMirroredCompat:Z
 
-.field private backgroundBrush:Lej/b;
+.field private backgroundBrush:Lij/b;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lej/b<",
+            "Lij/b<",
             "Landroid/graphics/Paint;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private backgroundContourBrush:Lej/b;
+.field private backgroundContourBrush:Lij/b;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lej/b<",
+            "Lij/b<",
             "Landroid/graphics/Paint;",
             ">;"
         }
@@ -36,10 +36,10 @@
 
 .field private compatAlpha:I
 
-.field private contourBrush:Lej/b;
+.field private contourBrush:Lij/b;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lej/b<",
+            "Lij/b<",
             "Landroid/graphics/Paint;",
             ">;"
         }
@@ -62,10 +62,10 @@
 
 .field private fontPath:Ljava/lang/String;
 
-.field private iconBrush:Lej/b;
+.field private iconBrush:Lij/b;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lej/b<",
+            "Lij/b<",
             "Landroid/text/TextPaint;",
             ">;"
         }
@@ -171,7 +171,7 @@
     invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
 
     .line 2
-    new-instance v0, Lej/b;
+    new-instance v0, Lij/b;
 
     new-instance v1, Landroid/text/TextPaint;
 
@@ -179,42 +179,42 @@
 
     invoke-direct {v1, v2}, Landroid/text/TextPaint;-><init>(I)V
 
-    invoke-direct {v0, v1}, Lej/b;-><init>(Landroid/graphics/Paint;)V
+    invoke-direct {v0, v1}, Lij/b;-><init>(Landroid/graphics/Paint;)V
 
-    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
     .line 3
-    new-instance v0, Lej/b;
+    new-instance v0, Lij/b;
 
     new-instance v1, Landroid/graphics/Paint;
 
     invoke-direct {v1, v2}, Landroid/graphics/Paint;-><init>(I)V
 
-    invoke-direct {v0, v1}, Lej/b;-><init>(Landroid/graphics/Paint;)V
+    invoke-direct {v0, v1}, Lij/b;-><init>(Landroid/graphics/Paint;)V
 
-    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourBrush:Lej/b;
+    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourBrush:Lij/b;
 
     .line 4
-    new-instance v0, Lej/b;
+    new-instance v0, Lij/b;
 
     new-instance v1, Landroid/graphics/Paint;
 
     invoke-direct {v1, v2}, Landroid/graphics/Paint;-><init>(I)V
 
-    invoke-direct {v0, v1}, Lej/b;-><init>(Landroid/graphics/Paint;)V
+    invoke-direct {v0, v1}, Lij/b;-><init>(Landroid/graphics/Paint;)V
 
-    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundBrush:Lej/b;
+    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundBrush:Lij/b;
 
     .line 5
-    new-instance v0, Lej/b;
+    new-instance v0, Lij/b;
 
     new-instance v1, Landroid/graphics/Paint;
 
     invoke-direct {v1, v2}, Landroid/graphics/Paint;-><init>(I)V
 
-    invoke-direct {v0, v1}, Lej/b;-><init>(Landroid/graphics/Paint;)V
+    invoke-direct {v0, v1}, Lij/b;-><init>(Landroid/graphics/Paint;)V
 
-    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->contourBrush:Lej/b;
+    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->contourBrush:Lij/b;
 
     .line 6
     new-instance v0, Landroid/graphics/Rect;
@@ -358,6 +358,8 @@
 
     move-result-object v2
 
+    move v6, p4
+
     move-object v0, p0
 
     move-object v3, p2
@@ -365,8 +367,6 @@
     move-object v4, p3
 
     move v5, p4
-
-    move v6, p4
 
     move v7, p5
 
@@ -392,7 +392,7 @@
     invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
 
     .line 37
-    new-instance v0, Lej/b;
+    new-instance v0, Lij/b;
 
     new-instance v1, Landroid/text/TextPaint;
 
@@ -400,42 +400,42 @@
 
     invoke-direct {v1, v2}, Landroid/text/TextPaint;-><init>(I)V
 
-    invoke-direct {v0, v1}, Lej/b;-><init>(Landroid/graphics/Paint;)V
+    invoke-direct {v0, v1}, Lij/b;-><init>(Landroid/graphics/Paint;)V
 
-    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
     .line 38
-    new-instance v0, Lej/b;
+    new-instance v0, Lij/b;
 
     new-instance v1, Landroid/graphics/Paint;
 
     invoke-direct {v1, v2}, Landroid/graphics/Paint;-><init>(I)V
 
-    invoke-direct {v0, v1}, Lej/b;-><init>(Landroid/graphics/Paint;)V
+    invoke-direct {v0, v1}, Lij/b;-><init>(Landroid/graphics/Paint;)V
 
-    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourBrush:Lej/b;
+    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourBrush:Lij/b;
 
     .line 39
-    new-instance v0, Lej/b;
+    new-instance v0, Lij/b;
 
     new-instance v1, Landroid/graphics/Paint;
 
     invoke-direct {v1, v2}, Landroid/graphics/Paint;-><init>(I)V
 
-    invoke-direct {v0, v1}, Lej/b;-><init>(Landroid/graphics/Paint;)V
+    invoke-direct {v0, v1}, Lij/b;-><init>(Landroid/graphics/Paint;)V
 
-    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundBrush:Lej/b;
+    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundBrush:Lij/b;
 
     .line 40
-    new-instance v0, Lej/b;
+    new-instance v0, Lij/b;
 
     new-instance v1, Landroid/graphics/Paint;
 
     invoke-direct {v1, v2}, Landroid/graphics/Paint;-><init>(I)V
 
-    invoke-direct {v0, v1}, Lej/b;-><init>(Landroid/graphics/Paint;)V
+    invoke-direct {v0, v1}, Lij/b;-><init>(Landroid/graphics/Paint;)V
 
-    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->contourBrush:Lej/b;
+    iput-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->contourBrush:Lij/b;
 
     .line 41
     new-instance v0, Landroid/graphics/Rect;
@@ -603,7 +603,7 @@
 
     if-eqz p3, :cond_0
 
-    sget-object v2, Ldj/b;->SymbolDrawable:[I
+    sget-object v2, Lhj/b;->SymbolDrawable:[I
 
     invoke-virtual {p3, p2, v2, v1, v1}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
@@ -612,14 +612,14 @@
     goto :goto_0
 
     :cond_0
-    sget-object p3, Ldj/b;->SymbolDrawable:[I
+    sget-object p3, Lhj/b;->SymbolDrawable:[I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/Resources;->obtainAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
     :goto_0
-    sget p3, Ldj/b;->SymbolDrawable_symbolTintColor:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolTintColor:I
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
@@ -627,7 +627,7 @@
 
     iput-object p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->tint:Landroid/content/res/ColorStateList;
 
-    sget p3, Ldj/b;->SymbolDrawable_android_fontFamily:I
+    sget p3, Lhj/b;->SymbolDrawable_android_fontFamily:I
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
@@ -635,7 +635,7 @@
 
     iput-object p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->fontPath:Ljava/lang/String;
 
-    sget p3, Ldj/b;->SymbolDrawable_symbolShadowColor:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolShadowColor:I
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
@@ -643,7 +643,7 @@
 
     iput-object p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->shadowColor:Landroid/content/res/ColorStateList;
 
-    sget p3, Ldj/b;->SymbolDrawable_symbolShadowDx:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolShadowDx:I
 
     const/4 v2, 0x0
 
@@ -653,7 +653,7 @@
 
     iput p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->shadowDx:F
 
-    sget p3, Ldj/b;->SymbolDrawable_symbolShadowDy:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolShadowDy:I
 
     invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
@@ -661,7 +661,7 @@
 
     iput p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->shadowDy:F
 
-    sget p3, Ldj/b;->SymbolDrawable_symbolShadowRadius:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolShadowRadius:I
 
     invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
@@ -669,7 +669,7 @@
 
     iput p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->shadowRadius:F
 
-    sget p3, Ldj/b;->SymbolDrawable_symbolNormalAlpha:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolNormalAlpha:I
 
     const/high16 v3, 0x3f800000    # 1.0f
 
@@ -679,7 +679,7 @@
 
     iput p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->normalAlpha:F
 
-    sget p3, Ldj/b;->SymbolDrawable_symbolPressedAlpha:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolPressedAlpha:I
 
     invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -687,7 +687,7 @@
 
     iput p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->pressedAlpha:F
 
-    sget p3, Ldj/b;->SymbolDrawable_symbolDisabledAlpha:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolDisabledAlpha:I
 
     invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -695,7 +695,7 @@
 
     iput p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->disabledAlpha:F
 
-    sget p3, Ldj/b;->SymbolDrawable_symbolIconWidth:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolIconWidth:I
 
     invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
@@ -703,7 +703,7 @@
 
     iput p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconWidth:I
 
-    sget p3, Ldj/b;->SymbolDrawable_symbolIconHeight:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolIconHeight:I
 
     invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
@@ -711,7 +711,7 @@
 
     iput p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconHeight:I
 
-    sget p3, Ldj/b;->SymbolDrawable_symbolIconSize:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolIconSize:I
 
     invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
@@ -719,7 +719,7 @@
 
     iput p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconSize:I
 
-    sget p3, Ldj/b;->SymbolDrawable_symbolAutoMirroredCompat:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolAutoMirroredCompat:I
 
     invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -727,7 +727,7 @@
 
     iput-boolean p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->autoMirroredCompat:Z
 
-    sget p3, Ldj/b;->SymbolDrawable_symbolText:I
+    sget p3, Lhj/b;->SymbolDrawable_symbolText:I
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -752,7 +752,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lej/a;->a(Landroid/content/res/Configuration;)I
+    invoke-static {v1}, Lij/a;->a(Landroid/content/res/Configuration;)I
 
     move-result v1
 
@@ -944,17 +944,17 @@
 .method private initBrushes(Landroid/graphics/Typeface;)V
     .locals 1
 
-    iget-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object v0, v0, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v0, v0, Lij/b;->a:Landroid/graphics/Paint;
 
     check-cast v0, Landroid/text/TextPaint;
 
     invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
 
-    iget-object p1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object p1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object p1, p1, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object p1, p1, Lij/b;->a:Landroid/graphics/Paint;
 
     check-cast p1, Landroid/text/TextPaint;
 
@@ -962,9 +962,9 @@
 
     invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    iget-object p1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object p1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object p1, p1, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object p1, p1, Lij/b;->a:Landroid/graphics/Paint;
 
     check-cast p1, Landroid/text/TextPaint;
 
@@ -972,9 +972,9 @@
 
     invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
 
-    iget-object p1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object p1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object p1, p1, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object p1, p1, Lij/b;->a:Landroid/graphics/Paint;
 
     check-cast p1, Landroid/text/TextPaint;
 
@@ -984,17 +984,17 @@
 
     invoke-direct {p0}, Lmiuix/theme/symbol/SymbolDrawable;->updateShadow()V
 
-    iget-object p1, p0, Lmiuix/theme/symbol/SymbolDrawable;->contourBrush:Lej/b;
+    iget-object p1, p0, Lmiuix/theme/symbol/SymbolDrawable;->contourBrush:Lij/b;
 
-    iget-object p1, p1, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object p1, p1, Lij/b;->a:Landroid/graphics/Paint;
 
     sget-object v0, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
     invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    iget-object p0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourBrush:Lej/b;
+    iget-object p0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourBrush:Lij/b;
 
-    iget-object p0, p0, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object p0, p0, Lij/b;->a:Landroid/graphics/Paint;
 
     invoke-virtual {p0, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
@@ -1016,13 +1016,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private offsetIcon(Landroid/graphics/Rect;)V
@@ -1040,7 +1039,7 @@
 
     invoke-virtual {p1, v0, p0}, Landroid/graphics/Point;->set(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroid/graphics/Rect;->width()I
@@ -1093,7 +1092,6 @@
 
     invoke-virtual {v1, v0, p1}, Landroid/graphics/Point;->set(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1225,9 +1223,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object p0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object p0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object p0, p0, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object p0, p0, Lij/b;->a:Landroid/graphics/Paint;
 
     check-cast p0, Landroid/text/TextPaint;
 
@@ -1254,20 +1252,20 @@
 
     if-nez v0, :cond_1
 
-    iget-object p0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object p0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object p0, p0, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object p0, p0, Lij/b;->a:Landroid/graphics/Paint;
 
     check-cast p0, Landroid/text/TextPaint;
 
     invoke-virtual {p0}, Landroid/graphics/Paint;->clearShadowLayer()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object v1, v1, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v1, v1, Lij/b;->a:Landroid/graphics/Paint;
 
     check-cast v1, Landroid/text/TextPaint;
 
@@ -1279,7 +1277,6 @@
 
     invoke-virtual {v1, v2, v3, p0, v0}, Landroid/graphics/Paint;->setShadowLayer(FFFI)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1307,17 +1304,17 @@
     goto :goto_0
 
     :goto_1
-    iget-object v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object v2, v2, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v2, v2, Lij/b;->a:Landroid/graphics/Paint;
 
     check-cast v2, Landroid/text/TextPaint;
 
     invoke-virtual {v2, v1}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object v1, v1, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v1, v1, Lij/b;->a:Landroid/graphics/Paint;
 
     check-cast v1, Landroid/text/TextPaint;
 
@@ -1376,299 +1373,295 @@
 .end method
 
 .method public copy(Lmiuix/theme/symbol/SymbolDrawable;Landroid/content/res/Resources;Landroid/content/res/Resources$Theme;Landroid/graphics/Typeface;IIIILjava/lang/String;ZIIZZZFFIIIIIFFFLandroid/content/res/ColorStateList;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;Landroid/graphics/ColorFilter;)Lmiuix/theme/symbol/SymbolDrawable;
-    .locals 11
-
-    move-object v0, p0
+    .locals 9
 
     if-eqz p1, :cond_0
-
-    move-object v10, p1
 
     goto :goto_0
 
     :cond_0
-    new-instance v10, Lmiuix/theme/symbol/SymbolDrawable;
+    new-instance v0, Lmiuix/theme/symbol/SymbolDrawable;
 
-    move-object v1, v10
+    move-object v1, p2
 
-    move-object v2, p2
+    move-object v2, p3
 
-    move-object v3, p3
+    move-object v4, p4
 
-    move-object/from16 v4, p9
+    move v5, p5
 
-    move-object v5, p4
+    move v6, p6
 
-    move/from16 v6, p5
+    move/from16 v7, p7
 
-    move/from16 v7, p6
+    move-object/from16 v3, p9
 
-    move/from16 v8, p7
+    move-object/from16 v8, p27
 
-    move-object/from16 v9, p27
+    invoke-direct/range {v0 .. v8}, Lmiuix/theme/symbol/SymbolDrawable;-><init>(Landroid/content/res/Resources;Landroid/content/res/Resources$Theme;Ljava/lang/String;Landroid/graphics/Typeface;IIILandroid/content/res/ColorStateList;)V
 
-    invoke-direct/range {v1 .. v9}, Lmiuix/theme/symbol/SymbolDrawable;-><init>(Landroid/content/res/Resources;Landroid/content/res/Resources$Theme;Ljava/lang/String;Landroid/graphics/Typeface;IIILandroid/content/res/ColorStateList;)V
+    move-object p1, v0
 
     :goto_0
     if-eqz p8, :cond_1
 
-    move/from16 v1, p8
+    move/from16 p2, p8
 
     goto :goto_1
 
     :cond_1
-    iget v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->compatAlpha:I
+    iget p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->compatAlpha:I
 
     :goto_1
-    iput v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->compatAlpha:I
+    iput p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->compatAlpha:I
 
     if-eqz p9, :cond_2
 
-    move-object/from16 v1, p9
+    move-object/from16 p2, p9
 
     goto :goto_2
 
     :cond_2
-    iget-object v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->iconText:Ljava/lang/String;
+    iget-object p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconText:Ljava/lang/String;
 
     :goto_2
-    iput-object v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->iconText:Ljava/lang/String;
+    iput-object p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->iconText:Ljava/lang/String;
 
-    move/from16 v1, p10
+    move/from16 p2, p10
 
-    iput-boolean v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->autoMirroredCompat:Z
+    iput-boolean p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->autoMirroredCompat:Z
 
-    const/4 v1, -0x1
+    const/4 p2, -0x1
 
-    move/from16 v2, p11
+    move/from16 p3, p11
 
-    if-eq v2, v1, :cond_3
+    if-eq p3, p2, :cond_3
 
     goto :goto_3
 
     :cond_3
-    iget v2, v0, Lmiuix/theme/symbol/SymbolDrawable;->sizeXPx:I
+    iget p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->sizeXPx:I
 
     :goto_3
-    iput v2, v10, Lmiuix/theme/symbol/SymbolDrawable;->sizeXPx:I
+    iput p3, p1, Lmiuix/theme/symbol/SymbolDrawable;->sizeXPx:I
 
-    move/from16 v2, p12
+    move/from16 p3, p12
 
-    if-eq v2, v1, :cond_4
+    if-eq p3, p2, :cond_4
+
+    move p2, p3
 
     goto :goto_4
 
     :cond_4
-    iget v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->sizeYPx:I
-
-    move v2, v1
+    iget p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->sizeYPx:I
 
     :goto_4
-    iput v2, v10, Lmiuix/theme/symbol/SymbolDrawable;->sizeYPx:I
+    iput p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->sizeYPx:I
 
-    move/from16 v1, p13
+    move/from16 p2, p13
 
-    iput-boolean v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->respectFontBounds:Z
+    iput-boolean p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->respectFontBounds:Z
 
-    move/from16 v1, p14
+    move/from16 p2, p14
 
-    iput-boolean v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->drawContour:Z
+    iput-boolean p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->drawContour:Z
 
-    move/from16 v1, p15
+    move/from16 p2, p15
 
-    iput-boolean v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->drawBackgroundContour:Z
+    iput-boolean p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->drawBackgroundContour:Z
 
-    const/high16 v1, -0x40800000    # -1.0f
+    const/high16 p2, -0x40800000    # -1.0f
 
-    cmpl-float v2, p16, v1
+    cmpl-float p3, p16, p2
 
-    if-eqz v2, :cond_5
+    if-eqz p3, :cond_5
 
-    move/from16 v2, p16
+    move/from16 p3, p16
 
     goto :goto_5
 
     :cond_5
-    iget v2, v0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRxPx:F
+    iget p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRxPx:F
 
     :goto_5
-    iput v2, v10, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRxPx:F
+    iput p3, p1, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRxPx:F
 
-    cmpl-float v1, p17, v1
+    cmpl-float p2, p17, p2
 
-    if-eqz v1, :cond_6
+    if-eqz p2, :cond_6
 
-    move/from16 v1, p17
+    move/from16 p2, p17
 
     goto :goto_6
 
     :cond_6
-    iget v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRyPx:F
+    iget p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRyPx:F
 
     :goto_6
-    iput v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRyPx:F
+    iput p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRyPx:F
 
     if-eqz p18, :cond_7
 
-    move/from16 v1, p18
+    move/from16 p2, p18
 
     goto :goto_7
 
     :cond_7
-    iget v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->paddingPx:I
+    iget p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->paddingPx:I
 
     :goto_7
-    iput v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->paddingPx:I
+    iput p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->paddingPx:I
 
     if-eqz p19, :cond_8
 
-    move/from16 v1, p19
+    move/from16 p2, p19
 
     goto :goto_8
 
     :cond_8
-    iget v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->contourWidthPx:I
+    iget p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->contourWidthPx:I
 
     :goto_8
-    iput v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->contourWidthPx:I
+    iput p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->contourWidthPx:I
 
     if-eqz p20, :cond_9
 
-    move/from16 v1, p20
+    move/from16 p2, p20
 
     goto :goto_9
 
     :cond_9
-    iget v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourWidthPx:I
+    iget p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourWidthPx:I
 
     :goto_9
-    iput v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourWidthPx:I
+    iput p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourWidthPx:I
 
     if-eqz p21, :cond_a
 
-    move/from16 v1, p21
+    move/from16 p2, p21
 
     goto :goto_a
 
     :cond_a
-    iget v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->iconOffsetXPx:I
+    iget p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconOffsetXPx:I
 
     :goto_a
-    iput v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->iconOffsetXPx:I
+    iput p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->iconOffsetXPx:I
 
     if-eqz p22, :cond_b
 
-    move/from16 v1, p22
+    move/from16 p2, p22
 
     goto :goto_b
 
     :cond_b
-    iget v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->iconOffsetYPx:I
+    iget p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconOffsetYPx:I
 
     :goto_b
-    iput v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->iconOffsetYPx:I
+    iput p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->iconOffsetYPx:I
 
-    const/4 v1, 0x0
+    const/4 p2, 0x0
 
-    cmpl-float v2, p23, v1
+    cmpl-float p3, p23, p2
 
-    if-eqz v2, :cond_c
+    if-eqz p3, :cond_c
 
-    move/from16 v2, p23
+    move/from16 p3, p23
 
     goto :goto_c
 
     :cond_c
-    iget v2, v0, Lmiuix/theme/symbol/SymbolDrawable;->shadowRadius:F
+    iget p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->shadowRadius:F
 
     :goto_c
-    iput v2, v10, Lmiuix/theme/symbol/SymbolDrawable;->shadowRadius:F
+    iput p3, p1, Lmiuix/theme/symbol/SymbolDrawable;->shadowRadius:F
 
-    cmpl-float v2, p24, v1
+    cmpl-float p3, p24, p2
 
-    if-eqz v2, :cond_d
+    if-eqz p3, :cond_d
 
-    move/from16 v2, p24
+    move/from16 p3, p24
 
     goto :goto_d
 
     :cond_d
-    iget v2, v0, Lmiuix/theme/symbol/SymbolDrawable;->shadowDx:F
+    iget p3, p0, Lmiuix/theme/symbol/SymbolDrawable;->shadowDx:F
 
     :goto_d
-    iput v2, v10, Lmiuix/theme/symbol/SymbolDrawable;->shadowDx:F
+    iput p3, p1, Lmiuix/theme/symbol/SymbolDrawable;->shadowDx:F
 
-    cmpl-float v1, p25, v1
+    cmpl-float p2, p25, p2
 
-    if-eqz v1, :cond_e
+    if-eqz p2, :cond_e
 
-    move/from16 v1, p25
+    move/from16 p2, p25
 
     goto :goto_e
 
     :cond_e
-    iget v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->shadowDy:F
+    iget p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->shadowDy:F
 
     :goto_e
-    iput v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->shadowDy:F
+    iput p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->shadowDy:F
 
     if-eqz p26, :cond_f
 
-    move-object/from16 v1, p26
+    move-object/from16 p2, p26
 
     goto :goto_f
 
     :cond_f
-    iget-object v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->shadowColor:Landroid/content/res/ColorStateList;
+    iget-object p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->shadowColor:Landroid/content/res/ColorStateList;
 
     :goto_f
-    iput-object v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->shadowColor:Landroid/content/res/ColorStateList;
+    iput-object p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->shadowColor:Landroid/content/res/ColorStateList;
 
     if-eqz p27, :cond_10
 
-    move-object/from16 v1, p27
+    move-object/from16 p2, p27
 
     goto :goto_10
 
     :cond_10
-    iget-object v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->tint:Landroid/content/res/ColorStateList;
+    iget-object p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->tint:Landroid/content/res/ColorStateList;
 
     :goto_10
-    iput-object v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->tint:Landroid/content/res/ColorStateList;
+    iput-object p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->tint:Landroid/content/res/ColorStateList;
 
     if-eqz p28, :cond_11
 
-    move-object/from16 v1, p28
+    move-object/from16 p2, p28
 
     goto :goto_11
 
     :cond_11
-    iget-object v1, v0, Lmiuix/theme/symbol/SymbolDrawable;->tintPorterMode:Landroid/graphics/PorterDuff$Mode;
+    iget-object p2, p0, Lmiuix/theme/symbol/SymbolDrawable;->tintPorterMode:Landroid/graphics/PorterDuff$Mode;
 
     :goto_11
-    iput-object v1, v10, Lmiuix/theme/symbol/SymbolDrawable;->tintPorterMode:Landroid/graphics/PorterDuff$Mode;
+    iput-object p2, p1, Lmiuix/theme/symbol/SymbolDrawable;->tintPorterMode:Landroid/graphics/PorterDuff$Mode;
 
     if-eqz p29, :cond_12
 
-    move-object/from16 v0, p29
+    move-object/from16 p0, p29
 
     goto :goto_12
 
     :cond_12
-    iget-object v0, v0, Lmiuix/theme/symbol/SymbolDrawable;->iconColorFilter:Landroid/graphics/ColorFilter;
+    iget-object p0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconColorFilter:Landroid/graphics/ColorFilter;
 
     :goto_12
-    iput-object v0, v10, Lmiuix/theme/symbol/SymbolDrawable;->iconColorFilter:Landroid/graphics/ColorFilter;
+    iput-object p0, p1, Lmiuix/theme/symbol/SymbolDrawable;->iconColorFilter:Landroid/graphics/ColorFilter;
 
-    return-object v10
+    return-object p1
 .end method
 
 .method public draw(Landroid/graphics/Canvas;)V
     .locals 11
 
-    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconText:Ljava/lang/String;
+    iget-object v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconText:Ljava/lang/String;
 
-    if-nez v1, :cond_0
+    if-nez v2, :cond_0
 
     return-void
 
@@ -1685,68 +1678,111 @@
 
     invoke-direct {p0}, Lmiuix/theme/symbol/SymbolDrawable;->needMirroring()Z
 
-    move-result v1
+    move-result v2
 
     const/high16 v9, 0x3f800000    # 1.0f
 
     const/high16 v10, -0x40800000    # -1.0f
 
-    if-eqz v1, :cond_1
+    if-eqz v2, :cond_1
 
-    iget v1, v8, Landroid/graphics/Rect;->right:I
+    iget v2, v8, Landroid/graphics/Rect;->right:I
 
-    iget v2, v8, Landroid/graphics/Rect;->left:I
+    iget v3, v8, Landroid/graphics/Rect;->left:I
 
-    sub-int/2addr v1, v2
-
-    int-to-float v1, v1
-
-    iget v2, v8, Landroid/graphics/Rect;->top:I
+    sub-int/2addr v2, v3
 
     int-to-float v2, v2
 
-    invoke-virtual {p1, v1, v2}, Landroid/graphics/Canvas;->translate(FF)V
+    iget v3, v8, Landroid/graphics/Rect;->top:I
+
+    int-to-float v3, v3
+
+    invoke-virtual {p1, v2, v3}, Landroid/graphics/Canvas;->translate(FF)V
 
     invoke-virtual {p1, v10, v9}, Landroid/graphics/Canvas;->scale(FF)V
 
     goto :goto_0
 
     :cond_1
-    iget v1, v8, Landroid/graphics/Rect;->left:I
-
-    int-to-float v1, v1
-
-    iget v2, v8, Landroid/graphics/Rect;->top:I
+    iget v2, v8, Landroid/graphics/Rect;->left:I
 
     int-to-float v2, v2
 
-    invoke-virtual {p1, v1, v2}, Landroid/graphics/Canvas;->translate(FF)V
+    iget v3, v8, Landroid/graphics/Rect;->top:I
+
+    int-to-float v3, v3
+
+    invoke-virtual {p1, v2, v3}, Landroid/graphics/Canvas;->translate(FF)V
 
     :goto_0
-    iget v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRyPx:F
+    iget v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRyPx:F
 
-    cmpl-float v1, v1, v10
+    cmpl-float v2, v2, v10
 
-    if-lez v1, :cond_3
+    if-lez v2, :cond_3
 
-    iget v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRxPx:F
+    iget v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRxPx:F
 
-    cmpl-float v1, v1, v10
+    cmpl-float v2, v2, v10
 
-    if-lez v1, :cond_3
+    if-lez v2, :cond_3
 
-    iget-boolean v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->drawBackgroundContour:Z
+    iget-boolean v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->drawBackgroundContour:Z
 
-    if-eqz v1, :cond_2
+    if-eqz v2, :cond_2
 
-    iget v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourWidthPx:I
+    iget v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourWidthPx:I
 
-    int-to-float v1, v1
+    int-to-float v2, v2
 
-    const/high16 v2, 0x40000000    # 2.0f
+    const/high16 v3, 0x40000000    # 2.0f
 
-    div-float/2addr v1, v2
+    div-float/2addr v2, v3
 
+    new-instance v3, Landroid/graphics/RectF;
+
+    invoke-virtual {v8}, Landroid/graphics/Rect;->width()I
+
+    move-result v4
+
+    int-to-float v4, v4
+
+    sub-float/2addr v4, v2
+
+    invoke-virtual {v8}, Landroid/graphics/Rect;->height()I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    sub-float/2addr v5, v2
+
+    invoke-direct {v3, v2, v2, v4, v5}, Landroid/graphics/RectF;-><init>(FFFF)V
+
+    iget v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRxPx:F
+
+    iget v4, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRyPx:F
+
+    iget-object v5, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundBrush:Lij/b;
+
+    iget-object v5, v5, Lij/b;->a:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v3, v2, v4, v5}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+
+    iget v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRxPx:F
+
+    iget v4, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRyPx:F
+
+    iget-object v5, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourBrush:Lij/b;
+
+    iget-object v5, v5, Lij/b;->a:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, v3, v2, v4, v5}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+
+    goto :goto_1
+
+    :cond_2
     new-instance v2, Landroid/graphics/RectF;
 
     invoke-virtual {v8}, Landroid/graphics/Rect;->width()I
@@ -1755,119 +1791,76 @@
 
     int-to-float v3, v3
 
-    sub-float/2addr v3, v1
-
     invoke-virtual {v8}, Landroid/graphics/Rect;->height()I
 
     move-result v4
 
     int-to-float v4, v4
 
-    sub-float/2addr v4, v1
+    const/4 v5, 0x0
 
-    invoke-direct {v2, v1, v1, v3, v4}, Landroid/graphics/RectF;-><init>(FFFF)V
+    invoke-direct {v2, v5, v5, v3, v4}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    iget v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRxPx:F
+    iget v3, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRxPx:F
 
-    iget v3, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRyPx:F
+    iget v4, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRyPx:F
 
-    iget-object v4, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundBrush:Lej/b;
+    iget-object v5, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundBrush:Lij/b;
 
-    iget-object v4, v4, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v5, v5, Lij/b;->a:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, v2, v1, v3, v4}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
-
-    iget v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRxPx:F
-
-    iget v3, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRyPx:F
-
-    iget-object v4, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourBrush:Lej/b;
-
-    iget-object v4, v4, Lej/b;->a:Landroid/graphics/Paint;
-
-    invoke-virtual {p1, v2, v1, v3, v4}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
-
-    goto :goto_1
-
-    :cond_2
-    new-instance v1, Landroid/graphics/RectF;
-
-    invoke-virtual {v8}, Landroid/graphics/Rect;->width()I
-
-    move-result v2
-
-    int-to-float v2, v2
-
-    invoke-virtual {v8}, Landroid/graphics/Rect;->height()I
-
-    move-result v3
-
-    int-to-float v3, v3
-
-    const/4 v4, 0x0
-
-    invoke-direct {v1, v4, v4, v2, v3}, Landroid/graphics/RectF;-><init>(FFFF)V
-
-    iget v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRxPx:F
-
-    iget v3, p0, Lmiuix/theme/symbol/SymbolDrawable;->roundedCornerRyPx:F
-
-    iget-object v4, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundBrush:Lej/b;
-
-    iget-object v4, v4, Lej/b;->a:Landroid/graphics/Paint;
-
-    invoke-virtual {p1, v1, v2, v3, v4}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
 
     :cond_3
     :goto_1
-    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconColorFilter:Landroid/graphics/ColorFilter;
+    iget-object v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconColorFilter:Landroid/graphics/ColorFilter;
 
-    if-eqz v1, :cond_4
+    if-eqz v2, :cond_4
 
-    iget-object v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object v3, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object v2, v2, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v3, v3, Lij/b;->a:Landroid/graphics/Paint;
 
-    check-cast v2, Landroid/text/TextPaint;
+    check-cast v3, Landroid/text/TextPaint;
 
-    invoke-virtual {v2, v1}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
+    invoke-virtual {v3, v2}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
 
     goto :goto_2
 
     :cond_4
-    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object v1, v1, Lej/b;->a:Landroid/graphics/Paint;
-
-    check-cast v1, Landroid/text/TextPaint;
-
-    const/4 v2, 0x0
-
-    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
-
-    iget v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->effectiveIconColor:I
-
-    if-eqz v1, :cond_5
-
-    iget-object v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
-
-    iget-object v2, v2, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v2, v2, Lij/b;->a:Landroid/graphics/Paint;
 
     check-cast v2, Landroid/text/TextPaint;
 
-    iget v3, p0, Lmiuix/theme/symbol/SymbolDrawable;->compatAlpha:I
+    const/4 v3, 0x0
 
-    invoke-direct {p0, v1, v3}, Lmiuix/theme/symbol/SymbolDrawable;->updateColorWithAlpha(II)I
+    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
 
-    move-result v1
+    iget v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->effectiveIconColor:I
 
-    invoke-virtual {v2, v1}, Landroid/graphics/Paint;->setColor(I)V
+    if-eqz v2, :cond_5
+
+    iget-object v3, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
+
+    iget-object v3, v3, Lij/b;->a:Landroid/graphics/Paint;
+
+    check-cast v3, Landroid/text/TextPaint;
+
+    iget v4, p0, Lmiuix/theme/symbol/SymbolDrawable;->compatAlpha:I
+
+    invoke-direct {p0, v2, v4}, Lmiuix/theme/symbol/SymbolDrawable;->updateColorWithAlpha(II)I
+
+    move-result v2
+
+    invoke-virtual {v3, v2}, Landroid/graphics/Paint;->setColor(I)V
 
     :cond_5
     :goto_2
-    iget-boolean v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->respectFontBounds:Z
+    iget-boolean v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->respectFontBounds:Z
 
-    if-eqz v1, :cond_6
+    if-eqz v2, :cond_6
 
     iget-object v2, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconText:Ljava/lang/String;
 
@@ -1875,27 +1868,27 @@
 
     move-result v4
 
-    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->textBoundOffset:Landroid/graphics/Point;
+    iget-object v3, p0, Lmiuix/theme/symbol/SymbolDrawable;->textBoundOffset:Landroid/graphics/Point;
 
-    iget v3, v1, Landroid/graphics/Point;->x:I
+    iget v5, v3, Landroid/graphics/Point;->x:I
 
-    int-to-float v5, v3
+    int-to-float v5, v5
 
-    iget-object v3, p0, Lmiuix/theme/symbol/SymbolDrawable;->textBound:Landroid/graphics/Rect;
+    iget-object v6, p0, Lmiuix/theme/symbol/SymbolDrawable;->textBound:Landroid/graphics/Rect;
 
-    iget v3, v3, Landroid/graphics/Rect;->top:I
+    iget v6, v6, Landroid/graphics/Rect;->top:I
 
-    neg-int v3, v3
+    neg-int v6, v6
 
-    iget v1, v1, Landroid/graphics/Point;->y:I
+    iget v3, v3, Landroid/graphics/Point;->y:I
 
-    add-int/2addr v3, v1
+    add-int/2addr v6, v3
 
-    int-to-float v6, v3
+    int-to-float v6, v6
 
-    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object v3, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object v7, v1, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v7, v3, Lij/b;->a:Landroid/graphics/Paint;
 
     const/4 v3, 0x0
 
@@ -1932,9 +1925,9 @@
 
     int-to-float v6, v1
 
-    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object v7, v1, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v7, v1, Lij/b;->a:Landroid/graphics/Paint;
 
     const/4 v3, 0x0
 
@@ -1951,25 +1944,25 @@
 
     iget v0, v8, Landroid/graphics/Rect;->right:I
 
-    iget v1, v8, Landroid/graphics/Rect;->left:I
+    iget v2, v8, Landroid/graphics/Rect;->left:I
 
-    sub-int/2addr v0, v1
+    sub-int/2addr v0, v2
 
     neg-int v0, v0
 
     int-to-float v0, v0
 
-    iget v1, v8, Landroid/graphics/Rect;->top:I
+    iget v2, v8, Landroid/graphics/Rect;->top:I
 
-    neg-int v1, v1
+    neg-int v2, v2
 
-    int-to-float v1, v1
+    int-to-float v2, v2
 
-    invoke-virtual {p1, v0, v1}, Landroid/graphics/Canvas;->translate(FF)V
+    invoke-virtual {p1, v0, v2}, Landroid/graphics/Canvas;->translate(FF)V
 
     invoke-virtual {p1, v9, v10}, Landroid/graphics/Canvas;->scale(FF)V
 
-    goto :goto_4
+    return-void
 
     :cond_7
     iget v0, v8, Landroid/graphics/Rect;->left:I
@@ -1978,15 +1971,14 @@
 
     int-to-float v0, v0
 
-    iget v1, v8, Landroid/graphics/Rect;->top:I
+    iget v2, v8, Landroid/graphics/Rect;->top:I
 
-    neg-int v1, v1
+    neg-int v2, v2
 
-    int-to-float v1, v1
+    int-to-float v2, v2
 
-    invoke-virtual {p1, v0, v1}, Landroid/graphics/Canvas;->translate(FF)V
+    invoke-virtual {p1, v0, v2}, Landroid/graphics/Canvas;->translate(FF)V
 
-    :goto_4
     return-void
 .end method
 
@@ -2105,15 +2097,15 @@
 .method public onStateChange([I)Z
     .locals 4
 
-    iget-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    invoke-virtual {v0, p1}, Lej/b;->a([I)Z
+    invoke-virtual {v0, p1}, Lij/b;->a([I)Z
 
     move-result v0
 
-    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->contourBrush:Lej/b;
+    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->contourBrush:Lij/b;
 
-    invoke-virtual {v1, p1}, Lej/b;->a([I)Z
+    invoke-virtual {v1, p1}, Lij/b;->a([I)Z
 
     move-result v1
 
@@ -2137,9 +2129,9 @@
     move v0, v3
 
     :goto_1
-    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundBrush:Lej/b;
+    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundBrush:Lij/b;
 
-    invoke-virtual {v1, p1}, Lej/b;->a([I)Z
+    invoke-virtual {v1, p1}, Lij/b;->a([I)Z
 
     move-result v1
 
@@ -2159,9 +2151,9 @@
     move v0, v3
 
     :goto_3
-    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourBrush:Lej/b;
+    iget-object v1, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourBrush:Lij/b;
 
-    invoke-virtual {v1, p1}, Lej/b;->a([I)Z
+    invoke-virtual {v1, p1}, Lij/b;->a([I)Z
 
     move-result v1
 
@@ -2227,9 +2219,9 @@
         .end annotation
     .end param
 
-    iget-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lej/b;
+    iget-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->iconBrush:Lij/b;
 
-    iget-object v0, v0, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v0, v0, Lij/b;->a:Landroid/graphics/Paint;
 
     invoke-virtual {v0}, Landroid/graphics/Paint;->getAlpha()I
 
@@ -2240,9 +2232,9 @@
     invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setAlpha(I)V
 
     :cond_0
-    iget-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->contourBrush:Lej/b;
+    iget-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->contourBrush:Lij/b;
 
-    iget-object v0, v0, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v0, v0, Lij/b;->a:Landroid/graphics/Paint;
 
     invoke-virtual {v0}, Landroid/graphics/Paint;->getAlpha()I
 
@@ -2253,9 +2245,9 @@
     invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setAlpha(I)V
 
     :cond_1
-    iget-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundBrush:Lej/b;
+    iget-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundBrush:Lij/b;
 
-    iget-object v0, v0, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v0, v0, Lij/b;->a:Landroid/graphics/Paint;
 
     invoke-virtual {v0}, Landroid/graphics/Paint;->getAlpha()I
 
@@ -2266,9 +2258,9 @@
     invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setAlpha(I)V
 
     :cond_2
-    iget-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourBrush:Lej/b;
+    iget-object v0, p0, Lmiuix/theme/symbol/SymbolDrawable;->backgroundContourBrush:Lij/b;
 
-    iget-object v0, v0, Lej/b;->a:Landroid/graphics/Paint;
+    iget-object v0, v0, Lij/b;->a:Landroid/graphics/Paint;
 
     invoke-virtual {v0}, Landroid/graphics/Paint;->getAlpha()I
 

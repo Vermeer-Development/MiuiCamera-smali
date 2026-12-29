@@ -10,7 +10,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -40,7 +40,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -58,7 +58,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -70,15 +70,15 @@
     return-object p0
 .end method
 
-.method public getCinemasterModeTopConfigItems(IILc1/p;)Ljava/util/List;
+.method public getCinemasterModeTopConfigItems(IILe1/n;)Ljava/util/List;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(II",
-            "Lc1/p;",
+            "Le1/n;",
             ")",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -99,7 +99,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -117,7 +117,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -135,7 +135,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -153,7 +153,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -171,7 +171,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -192,7 +192,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -210,7 +210,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -243,7 +243,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -261,7 +261,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -290,7 +290,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -308,7 +308,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -329,7 +329,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -347,7 +347,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -365,7 +365,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -386,7 +386,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -404,7 +404,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -422,7 +422,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -443,7 +443,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -464,7 +464,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -488,7 +488,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -500,15 +500,15 @@
     return-object p0
 .end method
 
-.method public getProVideoModeTopConfigItems(IILc1/p;)Ljava/util/List;
+.method public getProVideoModeTopConfigItems(IILe1/n;)Ljava/util/List;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(II",
-            "Lc1/p;",
+            "Le1/n;",
             ")",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -537,7 +537,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -555,7 +555,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -573,7 +573,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -591,7 +591,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -615,7 +615,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -654,15 +654,15 @@
 .method public abstract getVibrator(Landroid/content/Context;)V
 .end method
 
-.method public getVideoModeTopConfigItems(IILc1/p;)Ljava/util/List;
+.method public getVideoModeTopConfigItems(IILe1/n;)Ljava/util/List;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(II",
-            "Lc1/p;",
+            "Le1/n;",
             ")",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -689,7 +689,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
@@ -707,7 +707,7 @@
         value = {
             "(II)",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation

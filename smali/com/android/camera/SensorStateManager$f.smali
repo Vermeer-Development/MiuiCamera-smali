@@ -53,18 +53,19 @@
 
     iget-boolean v0, p0, Lcom/android/camera/SensorStateManager;->w:Z
 
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_1
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/SensorStateManager;->b()Lcom/android/camera/SensorStateManager$p;
 
     move-result-object v0
 
-    if-nez v0, :cond_1
-
-    return-void
+    if-nez v0, :cond_2
 
     :cond_1
+    return-void
+
+    :cond_2
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "OrientationSensorEvent sensor.type="
@@ -85,7 +86,7 @@
 
     iget-object v2, p1, Landroid/hardware/SensorEvent;->values:[F
 
-    invoke-static {v1, v2}, LA/P;->g(Ljava/lang/StringBuilder;[F)Ljava/lang/String;
+    invoke-static {v1, v2}, LL8/f;->c(Ljava/lang/StringBuilder;[F)Ljava/lang/String;
 
     move-result-object v1
 
@@ -111,7 +112,7 @@
 
     const/4 v5, 0x1
 
-    if-ne v1, v2, :cond_4
+    if-ne v1, v2, :cond_5
 
     iget-object p1, p1, Landroid/hardware/SensorEvent;->values:[F
 
@@ -121,32 +122,19 @@
 
     cmpl-float v2, v1, v3
 
-    if-nez v2, :cond_2
+    if-nez v2, :cond_3
 
     cmpl-float v2, p1, v3
 
-    if-eqz v2, :cond_3
-
-    :cond_2
-    invoke-interface {v0, v1, p1}, Lcom/android/camera/SensorStateManager$p;->d(FF)V
+    if-eqz v2, :cond_4
 
     :cond_3
+    invoke-interface {v0, v1, p1}, Lcom/android/camera/SensorStateManager$p;->d(FF)V
+
+    :cond_4
     invoke-static {p0, v1, p1}, Lcom/android/camera/SensorStateManager;->a(Lcom/android/camera/SensorStateManager;FF)V
 
     return-void
-
-    :cond_4
-    iget-object v1, p1, Landroid/hardware/SensorEvent;->sensor:Landroid/hardware/Sensor;
-
-    invoke-virtual {v1}, Landroid/hardware/Sensor;->getType()I
-
-    move-result v1
-
-    if-ne v1, v5, :cond_5
-
-    iget-object v1, p1, Landroid/hardware/SensorEvent;->values:[F
-
-    iput-object v1, p0, Lcom/android/camera/SensorStateManager;->Y:[F
 
     :cond_5
     iget-object v1, p1, Landroid/hardware/SensorEvent;->sensor:Landroid/hardware/Sensor;
@@ -155,13 +143,26 @@
 
     move-result v1
 
-    if-ne v1, v4, :cond_6
+    if-ne v1, v5, :cond_6
+
+    iget-object v1, p1, Landroid/hardware/SensorEvent;->values:[F
+
+    iput-object v1, p0, Lcom/android/camera/SensorStateManager;->Y:[F
+
+    :cond_6
+    iget-object v1, p1, Landroid/hardware/SensorEvent;->sensor:Landroid/hardware/Sensor;
+
+    invoke-virtual {v1}, Landroid/hardware/Sensor;->getType()I
+
+    move-result v1
+
+    if-ne v1, v4, :cond_7
 
     iget-object v1, p1, Landroid/hardware/SensorEvent;->values:[F
 
     iput-object v1, p0, Lcom/android/camera/SensorStateManager;->Z:[F
 
-    :cond_6
+    :cond_7
     new-array v1, v2, [F
 
     const/16 v2, 0x9
@@ -206,31 +207,30 @@
 
     cmpl-float v7, v6, v3
 
-    if-nez v7, :cond_7
+    if-nez v7, :cond_8
 
     cmpl-float v3, v2, v3
 
-    if-eqz v3, :cond_8
-
-    :cond_7
-    invoke-interface {v0, v6, v2}, Lcom/android/camera/SensorStateManager$p;->d(FF)V
+    if-eqz v3, :cond_9
 
     :cond_8
+    invoke-interface {v0, v6, v2}, Lcom/android/camera/SensorStateManager$p;->d(FF)V
+
+    :cond_9
     invoke-interface {v0}, Lcom/android/camera/SensorStateManager$p;->g()Z
 
     move-result v2
 
-    if-eqz v2, :cond_9
+    if-eqz v2, :cond_a
 
     invoke-interface {v0, p1}, Lcom/android/camera/SensorStateManager$p;->onSensorChanged(Landroid/hardware/SensorEvent;)V
 
-    :cond_9
+    :cond_a
     aget p1, v1, v5
 
     aget v0, v1, v4
 
     invoke-static {p0, p1, v0}, Lcom/android/camera/SensorStateManager;->a(Lcom/android/camera/SensorStateManager;FF)V
 
-    :cond_a
     return-void
 .end method

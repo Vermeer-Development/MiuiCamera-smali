@@ -62,13 +62,12 @@
 
     invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$1;->this$0:Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;
 
     invoke-static {p0}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->e(Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;)V
 
-    :goto_0
     return-void
 .end method

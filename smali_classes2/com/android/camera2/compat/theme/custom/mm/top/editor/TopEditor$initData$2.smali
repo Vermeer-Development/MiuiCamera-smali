@@ -56,164 +56,164 @@
     return-void
 .end method
 
-.method public static synthetic a()Lkf/A;
+.method public static synthetic a()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeInserted$lambda$4$lambda$2()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeInserted$lambda$4$lambda$2()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static synthetic b()Lkf/A;
+.method public static synthetic b()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeInserted$lambda$4$lambda$0()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeInserted$lambda$4$lambda$0()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static synthetic c()Lkf/A;
+.method public static synthetic c()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeMoved$lambda$10$lambda$5()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeMoved$lambda$10$lambda$5()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static synthetic d()Lkf/A;
+.method public static synthetic d()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeMoved$lambda$10$lambda$8()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeMoved$lambda$10$lambda$8()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static synthetic e()Lkf/A;
+.method public static synthetic e()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeMoved$lambda$10$lambda$7()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeMoved$lambda$10$lambda$7()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static synthetic f()Lkf/A;
+.method public static synthetic f()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeInserted$lambda$4$lambda$1()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeInserted$lambda$4$lambda$1()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static synthetic g()Lkf/A;
+.method public static synthetic g()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeMoved$lambda$10$lambda$6()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeMoved$lambda$10$lambda$6()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static synthetic h()Lkf/A;
+.method public static synthetic h()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeInserted$lambda$4$lambda$3()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeInserted$lambda$4$lambda$3()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static synthetic i()Lkf/A;
+.method public static synthetic i()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeMoved$lambda$10$lambda$9()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$initData$2;->onItemRangeMoved$lambda$10$lambda$9()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method private static final onItemRangeInserted$lambda$4$lambda$0()Lkf/A;
+.method private static final onItemRangeInserted$lambda$4$lambda$0()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final onItemRangeInserted$lambda$4$lambda$1()Lkf/A;
+.method private static final onItemRangeInserted$lambda$4$lambda$1()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final onItemRangeInserted$lambda$4$lambda$2()Lkf/A;
+.method private static final onItemRangeInserted$lambda$4$lambda$2()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final onItemRangeInserted$lambda$4$lambda$3()Lkf/A;
+.method private static final onItemRangeInserted$lambda$4$lambda$3()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final onItemRangeMoved$lambda$10$lambda$5()Lkf/A;
+.method private static final onItemRangeMoved$lambda$10$lambda$5()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final onItemRangeMoved$lambda$10$lambda$6()Lkf/A;
+.method private static final onItemRangeMoved$lambda$10$lambda$6()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final onItemRangeMoved$lambda$10$lambda$7()Lkf/A;
+.method private static final onItemRangeMoved$lambda$10$lambda$7()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final onItemRangeMoved$lambda$10$lambda$8()Lkf/A;
+.method private static final onItemRangeMoved$lambda$10$lambda$8()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final onItemRangeMoved$lambda$10$lambda$9()Lkf/A;
+.method private static final onItemRangeMoved$lambda$10$lambda$9()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
@@ -229,7 +229,7 @@
 
     const-string v0, ", itemCount = "
 
-    invoke-static {p1, p2, p0, v0}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0, v0}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -253,7 +253,7 @@
 
     const-string v1, ", itemCount = "
 
-    invoke-static {p1, p2, v0, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -315,45 +315,44 @@
 
     invoke-static {p2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    new-instance p1, LK4/u;
+    new-instance p1, LM4/l;
 
-    const/4 v0, 0x5
+    const/4 v0, 0x6
 
-    invoke-direct {p1, v0}, LK4/u;-><init>(I)V
+    invoke-direct {p1, v0}, LM4/l;-><init>(I)V
 
-    invoke-static {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
-    new-instance p1, LK4/v;
+    new-instance p1, LM4/m;
 
-    const/4 v0, 0x3
+    const/4 v0, 0x4
 
-    invoke-direct {p1, v0}, LK4/v;-><init>(I)V
+    invoke-direct {p1, v0}, LM4/m;-><init>(I)V
 
-    invoke-static {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$hideFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$hideFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    new-instance p1, LF1/g;
+    new-instance p1, LM4/n;
 
-    const/4 v0, 0x5
+    const/4 v0, 0x6
 
-    invoke-direct {p1, v0}, LF1/g;-><init>(I)V
+    invoke-direct {p1, v0}, LM4/n;-><init>(I)V
 
-    invoke-static {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$hideStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$hideStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
-    new-instance p1, LD9/b;
+    new-instance p1, LM4/o;
 
     const/4 v0, 0x4
 
-    invoke-direct {p1, v0}, LD9/b;-><init>(I)V
+    invoke-direct {p1, v0}, LM4/o;-><init>(I)V
 
-    invoke-static {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -368,7 +367,7 @@
 
     const-string v2, ", itemCount = "
 
-    invoke-static {p1, p2, v0, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -436,42 +435,42 @@
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    new-instance p1, LK4/p;
+    new-instance p1, LE9/b;
 
     const/4 v1, 0x5
 
-    invoke-direct {p1, v1}, LK4/p;-><init>(I)V
+    invoke-direct {p1, v1}, LE9/b;-><init>(I)V
 
-    invoke-static {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
-    new-instance p1, LK4/q;
+    new-instance p1, LE9/c;
 
-    const/4 v1, 0x6
+    const/4 v1, 0x7
 
-    invoke-direct {p1, v1}, LK4/q;-><init>(I)V
+    invoke-direct {p1, v1}, LE9/c;-><init>(I)V
 
-    invoke-static {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$hideFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$hideFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
     goto :goto_0
 
     :cond_0
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    new-instance p1, LK4/r;
+    new-instance p1, LE9/d;
 
-    const/4 v1, 0x5
+    const/4 v1, 0x7
 
-    invoke-direct {p1, v1}, LK4/r;-><init>(I)V
+    invoke-direct {p1, v1}, LE9/d;-><init>(I)V
 
-    invoke-static {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$hideStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$hideStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
-    new-instance p1, LK4/s;
+    new-instance p1, LE9/e;
 
-    const/4 v1, 0x4
+    const/4 v1, 0x6
 
-    invoke-direct {p1, v1}, LK4/s;-><init>(I)V
+    invoke-direct {p1, v1}, LE9/e;-><init>(I)V
 
-    invoke-static {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
     :cond_1
     :goto_0
@@ -495,13 +494,13 @@
 
     invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    new-instance p2, LK4/t;
+    new-instance p2, LM4/k;
 
-    const/4 p3, 0x6
+    const/4 p3, 0x5
 
-    invoke-direct {p2, p3}, LK4/t;-><init>(I)V
+    invoke-direct {p2, p3}, LM4/k;-><init>(I)V
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->access$showFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
 
     :cond_2
     return-void

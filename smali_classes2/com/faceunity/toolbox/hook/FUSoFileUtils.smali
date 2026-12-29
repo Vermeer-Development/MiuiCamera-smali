@@ -17,7 +17,7 @@
         "context",
         "",
         "dirPath",
-        "Lkf/A;",
+        "Lnf/x;",
         "addCustomSoFiles",
         "(Landroid/content/Context;Ljava/lang/String;)V",
         "",
@@ -212,7 +212,7 @@
 
     .line 11
     :cond_1
-    new-instance p0, Lkf/p;
+    new-instance p0, Lnf/n;
 
     const-string v1, "null cannot be cast to non-null type dalvik.system.PathClassLoader"
 
@@ -392,11 +392,6 @@
 
     if-eqz v3, :cond_0
 
-    return-void
-
-    :catch_0
-    move-exception p0
-
     goto :goto_0
 
     :cond_1
@@ -416,10 +411,10 @@
 
     invoke-direct {p0, p1, p2, v0, v2}, Lcom/faceunity/toolbox/hook/FUSoFileUtils;->setField(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
-    new-instance p0, Lkf/p;
+    new-instance p0, Lnf/n;
 
     const-string p1, "null cannot be cast to non-null type kotlin.collections.List<java.io.File>"
 
@@ -429,10 +424,12 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_1
+    :goto_0
     return-void
 .end method
 
@@ -554,7 +551,7 @@
     return v0
 
     :cond_1
-    new-instance p0, Lkf/p;
+    new-instance p0, Lnf/n;
 
     const-string p1, "null cannot be cast to non-null type kotlin.Array<kotlin.Any?>"
 
@@ -680,7 +677,7 @@
     return v0
 
     :cond_1
-    new-instance p0, Lkf/p;
+    new-instance p0, Lnf/n;
 
     const-string p1, "null cannot be cast to non-null type kotlin.Array<kotlin.Any?>"
 

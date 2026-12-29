@@ -27,7 +27,7 @@
         "(Landroid/content/Context;Landroid/util/AttributeSet;I)V",
         "Lcom/faceunity/core/weight/ScaleGLTextureView$OnTouchListener;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "setOnTouchListener",
         "(Lcom/faceunity/core/weight/ScaleGLTextureView$OnTouchListener;)V",
         "Landroid/view/MotionEvent;",

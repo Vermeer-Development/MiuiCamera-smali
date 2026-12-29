@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Ljava/io/Closeable;
-.implements LSg/E;
+.implements LVg/E;
 
 
 # annotations
@@ -15,18 +15,18 @@
     d2 = {
         "Landroidx/lifecycle/CloseableCoroutineScope;",
         "Ljava/io/Closeable;",
-        "LSg/E;",
-        "Lof/h;",
+        "LVg/E;",
+        "Lrf/g;",
         "context",
         "<init>",
-        "(Lof/h;)V",
-        "Lkf/A;",
+        "(Lrf/g;)V",
+        "Lnf/x;",
         "close",
         "()V",
         "coroutineContext",
-        "Lof/h;",
+        "Lrf/g;",
         "getCoroutineContext",
-        "()Lof/h;",
+        "()Lrf/g;",
         "lifecycle-viewmodel-ktx_release"
     }
     k = 0x1
@@ -40,16 +40,16 @@
 
 
 # instance fields
-.field private final coroutineContext:Lof/h;
+.field private final coroutineContext:Lrf/g;
 
 
 # direct methods
-.method public constructor <init>(Lof/h;)V
+.method public constructor <init>(Lrf/g;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/lifecycle/CloseableCoroutineScope;->coroutineContext:Lof/h;
+    iput-object p1, p0, Landroidx/lifecycle/CloseableCoroutineScope;->coroutineContext:Lrf/g;
 
     return-void
 .end method
@@ -59,19 +59,19 @@
 .method public close()V
     .locals 0
 
-    invoke-virtual {p0}, Landroidx/lifecycle/CloseableCoroutineScope;->getCoroutineContext()Lof/h;
+    invoke-virtual {p0}, Landroidx/lifecycle/CloseableCoroutineScope;->getCoroutineContext()Lrf/g;
 
     move-result-object p0
 
-    invoke-static {p0}, LSg/l;->b(Lof/h;)V
+    invoke-static {p0}, Lca/A;->e(Lrf/g;)V
 
     return-void
 .end method
 
-.method public getCoroutineContext()Lof/h;
+.method public getCoroutineContext()Lrf/g;
     .locals 0
 
-    iget-object p0, p0, Landroidx/lifecycle/CloseableCoroutineScope;->coroutineContext:Lof/h;
+    iget-object p0, p0, Landroidx/lifecycle/CloseableCoroutineScope;->coroutineContext:Lrf/g;
 
     return-object p0
 .end method

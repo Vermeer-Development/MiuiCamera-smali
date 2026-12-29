@@ -143,7 +143,7 @@
 .end method
 
 .method private fromImage(Landroid/media/Image;)V
-    .locals 20
+    .locals 21
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -214,10 +214,14 @@
 
     invoke-virtual {v9, v8}, Ljava/nio/ByteBuffer;->put(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
 
+    move-object/from16 v13, p0
+
     move-wide/from16 v16, v0
 
     :cond_0
-    move-object/from16 v19, v3
+    move-object/from16 v19, v2
+
+    move-object/from16 v20, v3
 
     const/4 v0, 0x0
 
@@ -254,14 +258,14 @@
 
     move-wide/from16 v16, v0
 
-    const/4 v13, 0x0
+    const/4 v0, 0x0
 
     :goto_1
     invoke-virtual {v14}, Landroid/util/Size;->getHeight()I
 
-    move-result v0
+    move-result v1
 
-    if-ge v13, v0, :cond_0
+    if-ge v0, v1, :cond_0
 
     invoke-virtual {v8, v11}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
@@ -269,85 +273,87 @@
 
     invoke-virtual {v14}, Landroid/util/Size;->getHeight()I
 
-    move-result v0
+    move-result v1
 
-    add-int/lit8 v0, v0, -0x1
+    add-int/lit8 v1, v1, -0x1
 
-    if-ne v13, v0, :cond_4
+    if-ne v0, v1, :cond_4
 
     invoke-virtual {v8}, Ljava/nio/Buffer;->remaining()I
 
-    move-result v0
+    move-result v1
 
-    const-string v1, "].remain="
+    move/from16 v18, v0
 
-    if-le v15, v0, :cond_2
+    const-string v0, "].remain="
+
+    if-le v15, v1, :cond_2
 
     sget-object v15, Lcom/xiaomi/camera/imagecodec/MiImage;->TAG:Ljava/lang/String;
 
-    sget-object v18, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+    sget-object v19, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    move-object/from16 v18, v14
+    move-object/from16 v19, v2
 
-    new-instance v14, Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    move-object/from16 v19, v3
+    move-object/from16 v20, v3
 
     const-string v3, "srcPlane["
 
-    invoke-direct {v14, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v14, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v14, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v14, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v14}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-static {v15, v3}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v15, v2}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    move v15, v0
+    move v15, v1
 
     goto :goto_2
 
     :cond_2
-    move-object/from16 v19, v3
+    move-object/from16 v19, v2
 
-    move-object/from16 v18, v14
+    move-object/from16 v20, v3
 
     :goto_2
     invoke-virtual {v9}, Ljava/nio/Buffer;->remaining()I
 
-    move-result v0
+    move-result v1
 
-    if-le v15, v0, :cond_3
+    if-le v15, v1, :cond_3
 
-    sget-object v3, Lcom/xiaomi/camera/imagecodec/MiImage;->TAG:Ljava/lang/String;
+    sget-object v2, Lcom/xiaomi/camera/imagecodec/MiImage;->TAG:Ljava/lang/String;
 
-    sget-object v14, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+    sget-object v3, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    new-instance v14, Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
     const-string v15, "dstPlane["
 
-    invoke-direct {v14, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v14, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v14, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v14, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v14}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-static {v3, v1}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v2, v0}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    move v15, v0
+    move v15, v1
 
     :cond_3
     :goto_3
@@ -356,9 +362,11 @@
     goto :goto_4
 
     :cond_4
-    move-object/from16 v19, v3
+    move/from16 v18, v0
 
-    move-object/from16 v18, v14
+    move-object/from16 v19, v2
+
+    move-object/from16 v20, v3
 
     goto :goto_3
 
@@ -371,11 +379,13 @@
 
     add-int/2addr v12, v7
 
-    add-int/lit8 v13, v13, 0x1
+    add-int/lit8 v1, v18, 0x1
 
-    move-object/from16 v14, v18
+    move v0, v1
 
-    move-object/from16 v3, v19
+    move-object/from16 v2, v19
+
+    move-object/from16 v3, v20
 
     goto :goto_1
 
@@ -388,22 +398,26 @@
 
     move-wide/from16 v0, v16
 
-    move-object/from16 v3, v19
+    move-object/from16 v2, v19
+
+    move-object/from16 v3, v20
 
     goto/16 :goto_0
 
     :cond_5
-    move-object/from16 v19, v3
+    move-object/from16 v19, v2
+
+    move-object/from16 v20, v3
 
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v3, "source plane image pixel stride "
+    const-string v2, "source plane image pixel stride "
 
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    aget-object v2, v2, v5
+    aget-object v2, v19, v5
 
     invoke-virtual {v2}, Landroid/media/Image$Plane;->getPixelStride()I
 
@@ -415,7 +429,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    aget-object v2, v19, v5
+    aget-object v2, v20, v5
 
     invoke-virtual {v2}, Lcom/xiaomi/camera/imagecodec/MiImage$Plane;->getPixelStride()I
 
@@ -717,7 +731,7 @@
 .end method
 
 .method public toImage(Landroid/media/Image;)V
-    .locals 20
+    .locals 21
 
     invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/camera/imagecodec/MiImage;->getFormat()I
 
@@ -828,10 +842,14 @@
 
     invoke-virtual {v8, v7}, Ljava/nio/ByteBuffer;->put(Ljava/nio/ByteBuffer;)Ljava/nio/ByteBuffer;
 
+    move-object/from16 v12, p0
+
     move-wide/from16 v16, v0
 
     :cond_0
-    move-object/from16 v19, v3
+    move-object/from16 v19, v2
+
+    move-object/from16 v20, v3
 
     goto/16 :goto_5
 
@@ -864,28 +882,20 @@
 
     new-array v14, v15, [B
 
-    move/from16 p1, v10
-
     move-wide/from16 v16, v0
 
-    move v10, v15
-
-    const/4 v12, 0x0
-
-    move v15, v11
-
-    move/from16 v11, p1
+    const/4 v1, 0x0
 
     :goto_1
     invoke-virtual {v13}, Landroid/util/Size;->getHeight()I
 
     move-result v0
 
-    if-ge v12, v0, :cond_0
+    if-ge v1, v0, :cond_0
 
-    invoke-virtual {v7, v11}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+    invoke-virtual {v7, v10}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
-    invoke-virtual {v8, v15}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+    invoke-virtual {v8, v11}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
     invoke-virtual {v13}, Landroid/util/Size;->getHeight()I
 
@@ -893,81 +903,83 @@
 
     add-int/lit8 v0, v0, -0x1
 
-    if-ne v12, v0, :cond_4
+    if-ne v1, v0, :cond_4
 
     invoke-virtual {v7}, Ljava/nio/Buffer;->remaining()I
 
     move-result v0
 
+    move/from16 v18, v1
+
     const-string v1, "].remain="
 
-    if-le v10, v0, :cond_2
+    if-le v15, v0, :cond_2
 
-    sget-object v10, Lcom/xiaomi/camera/imagecodec/MiImage;->TAG:Ljava/lang/String;
+    sget-object v15, Lcom/xiaomi/camera/imagecodec/MiImage;->TAG:Ljava/lang/String;
 
-    sget-object v18, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+    sget-object v19, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    move-object/from16 v18, v13
+    move-object/from16 v19, v2
 
-    new-instance v13, Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    move-object/from16 v19, v3
+    move-object/from16 v20, v3
 
     const-string v3, "srcPlane["
 
-    invoke-direct {v13, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v13, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v13, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v13, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v13}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-static {v10, v3}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v15, v2}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    move v10, v0
+    move v15, v0
 
     goto :goto_2
 
     :cond_2
-    move-object/from16 v19, v3
+    move-object/from16 v19, v2
 
-    move-object/from16 v18, v13
+    move-object/from16 v20, v3
 
     :goto_2
     invoke-virtual {v8}, Ljava/nio/Buffer;->remaining()I
 
     move-result v0
 
-    if-le v10, v0, :cond_3
+    if-le v15, v0, :cond_3
 
-    sget-object v3, Lcom/xiaomi/camera/imagecodec/MiImage;->TAG:Ljava/lang/String;
+    sget-object v2, Lcom/xiaomi/camera/imagecodec/MiImage;->TAG:Ljava/lang/String;
 
-    sget-object v10, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+    sget-object v3, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    new-instance v10, Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    const-string v13, "dstPlane["
+    const-string v15, "dstPlane["
 
-    invoke-direct {v10, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v10, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v10, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v10, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-static {v3, v1}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v2, v1}, Lcom/xiaomi/engine/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    move v10, v0
+    move v15, v0
 
     :cond_3
     :goto_3
@@ -976,26 +988,28 @@
     goto :goto_4
 
     :cond_4
-    move-object/from16 v19, v3
+    move/from16 v18, v1
 
-    move-object/from16 v18, v13
+    move-object/from16 v19, v2
+
+    move-object/from16 v20, v3
 
     goto :goto_3
 
     :goto_4
-    invoke-virtual {v7, v14, v0, v10}, Ljava/nio/ByteBuffer;->get([BII)Ljava/nio/ByteBuffer;
+    invoke-virtual {v7, v14, v0, v15}, Ljava/nio/ByteBuffer;->get([BII)Ljava/nio/ByteBuffer;
 
-    invoke-virtual {v8, v14, v0, v10}, Ljava/nio/ByteBuffer;->put([BII)Ljava/nio/ByteBuffer;
+    invoke-virtual {v8, v14, v0, v15}, Ljava/nio/ByteBuffer;->put([BII)Ljava/nio/ByteBuffer;
 
-    add-int/2addr v11, v5
+    add-int/2addr v10, v5
 
-    add-int/2addr v15, v6
+    add-int/2addr v11, v6
 
-    add-int/lit8 v12, v12, 0x1
+    add-int/lit8 v1, v18, 0x1
 
-    move-object/from16 v13, v18
+    move-object/from16 v2, v19
 
-    move-object/from16 v3, v19
+    move-object/from16 v3, v20
 
     goto :goto_1
 
@@ -1008,22 +1022,26 @@
 
     move-wide/from16 v0, v16
 
-    move-object/from16 v3, v19
+    move-object/from16 v2, v19
+
+    move-object/from16 v3, v20
 
     goto/16 :goto_0
 
     :cond_5
-    move-object/from16 v19, v3
+    move-object/from16 v19, v2
+
+    move-object/from16 v20, v3
 
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v3, "source plane image pixel stride "
+    const-string v2, "source plane image pixel stride "
 
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    aget-object v2, v2, v4
+    aget-object v2, v19, v4
 
     invoke-virtual {v2}, Lcom/xiaomi/camera/imagecodec/MiImage$Plane;->getPixelStride()I
 
@@ -1035,7 +1053,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    aget-object v2, v19, v4
+    aget-object v2, v20, v4
 
     invoke-virtual {v2}, Landroid/media/Image$Plane;->getPixelStride()I
 

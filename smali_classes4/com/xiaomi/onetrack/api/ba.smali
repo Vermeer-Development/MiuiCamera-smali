@@ -144,10 +144,12 @@
 
     invoke-static/range {v1 .. v7}, Lcom/xiaomi/onetrack/f/d;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
 
-    goto :goto_0
+    return-void
+
+    :cond_2
+    move-object v5, p1
 
     .line 40
-    :cond_2
     invoke-static {}, Lcom/xiaomi/onetrack/f/a;->e()Ljava/lang/String;
 
     move-result-object v4
@@ -156,11 +158,8 @@
 
     move-result-object v6
 
-    move-object v5, p1
-
     invoke-static/range {v1 .. v7}, Lcom/xiaomi/onetrack/f/d;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -268,7 +267,7 @@
     invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 94
-    invoke-static {p1, p2, p0}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p1, p2, p0}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_2
     return-void
@@ -297,7 +296,7 @@
     .line 41
     const-string v4, "eventConfig: "
 
-    invoke-static/range {p1 .. p1}, Lcom/xiaomi/onetrack/b/m;->b(Ljava/lang/String;)Z
+    invoke-static {v1}, Lcom/xiaomi/onetrack/b/m;->b(Ljava/lang/String;)Z
 
     move-result v5
 
@@ -329,7 +328,7 @@
 
     .line 44
     :cond_0
-    invoke-static/range {p1 .. p1}, Lcom/xiaomi/onetrack/b/m;->c(Ljava/lang/String;)Z
+    invoke-static {v1}, Lcom/xiaomi/onetrack/b/m;->c(Ljava/lang/String;)Z
 
     move-result v5
 
@@ -346,7 +345,7 @@
 
     .line 46
     :cond_1
-    invoke-static/range {p1 .. p1}, Lcom/xiaomi/onetrack/b/m;->a(Ljava/lang/String;)Z
+    invoke-static {v1}, Lcom/xiaomi/onetrack/b/m;->a(Ljava/lang/String;)Z
 
     move-result v5
 
@@ -603,7 +602,7 @@
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 69
-    invoke-static {v0, v1, v7}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {v0, v1, v7}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return v6
 .end method
@@ -623,7 +622,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return p0
 
     .line 101
     :catchall_0
@@ -633,7 +632,6 @@
 
     invoke-static {p1, v0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return p0
 .end method
 
@@ -772,6 +770,9 @@
 
     goto :goto_1
 
+    :cond_3
+    return v7
+
     :catch_1
     move-exception p1
 
@@ -780,7 +781,7 @@
     const-string v2, "_exception: "
 
     .line 114
-    invoke-static {v0, p2, v2}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p2, v2}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
@@ -797,147 +798,144 @@
 
     invoke-static {p0, p1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    move v7, v1
-
-    :cond_3
-    return v7
+    return v1
 .end method
 
 .method private a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;)Z
-    .locals 12
+    .locals 9
 
     .line 74
-    const-string v0, "disable_log"
+    const-string v2, "disable_log"
 
-    const/4 v1, 0x0
+    const/4 v4, 0x0
 
-    invoke-static {p1, p3, v0, v1}, Lcom/xiaomi/onetrack/b/m;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, p3, v2, v4}, Lcom/xiaomi/onetrack/b/m;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;Z)Z
 
-    move-result v0
+    move-result v2
 
-    const-string v2, "sa"
+    const-string v5, "sa"
 
-    const-string v3, "PubSubTrackLocalImp"
+    const-string v6, "PubSubTrackLocalImp"
 
-    const/4 v4, 0x1
+    const/4 v7, 0x1
 
-    if-eqz v0, :cond_0
+    if-eqz v2, :cond_0
 
     .line 75
-    const-string p1, " This event disabled tracking data , skip it."
+    const-string v1, " This event disabled tracking data , skip it."
 
-    invoke-static {v3, p1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v6, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 76
-    iget-object p1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
 
-    invoke-virtual {p1}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object v1
 
-    const-string p2, "r1"
+    const-string v2, "r1"
 
-    invoke-static {p1, p3, v2, p2, v4}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-static {v1, p3, v5, v2, v7}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 77
-    iget-object v6, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
 
-    iget-object v7, p0, Lcom/xiaomi/onetrack/api/ba;->f:Lcom/xiaomi/onetrack/util/x;
+    iget-object v2, p0, Lcom/xiaomi/onetrack/api/ba;->f:Lcom/xiaomi/onetrack/util/x;
 
-    const-string v9, "sa"
+    const-string v4, "sa"
 
-    const-string v10, "r1"
+    const-string v5, "r1"
 
-    move-object v5, p0
+    move-object v0, p0
 
-    move-object v8, p3
+    move-object v3, p3
 
-    invoke-static/range {v5 .. v10}, Lcom/xiaomi/onetrack/api/c;->a(Lcom/xiaomi/onetrack/api/ao;Lcom/xiaomi/onetrack/Configuration;Lcom/xiaomi/onetrack/util/x;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/onetrack/api/c;->a(Lcom/xiaomi/onetrack/api/ao;Lcom/xiaomi/onetrack/Configuration;Lcom/xiaomi/onetrack/util/x;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    return v4
+    return v7
 
     .line 78
     :cond_0
     invoke-direct {p0, p1, p3}, Lcom/xiaomi/onetrack/api/ba;->a(Lorg/json/JSONObject;Ljava/lang/String;)Z
 
-    move-result v0
+    move-result v2
 
-    const-string v5, "r2"
+    const-string v8, "r2"
 
-    if-nez v0, :cond_1
+    if-nez v2, :cond_1
 
     .line 79
-    const-string p1, "This event should not upload by Cycle , skip it."
+    const-string v1, "This event should not upload by Cycle , skip it."
 
-    invoke-static {v3, p1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v6, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 80
-    iget-object p1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
 
-    invoke-virtual {p1}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object v1
 
-    invoke-static {p1, p3, v2, v5, v4}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-static {v1, p3, v5, v8, v7}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 81
-    iget-object v7, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
 
-    iget-object v8, p0, Lcom/xiaomi/onetrack/api/ba;->f:Lcom/xiaomi/onetrack/util/x;
+    iget-object v2, p0, Lcom/xiaomi/onetrack/api/ba;->f:Lcom/xiaomi/onetrack/util/x;
 
-    const-string v10, "sa"
+    const-string v4, "sa"
 
-    const-string v11, "r5"
+    const-string v5, "r5"
 
-    move-object v6, p0
+    move-object v0, p0
 
-    move-object v9, p3
+    move-object v3, p3
 
-    invoke-static/range {v6 .. v11}, Lcom/xiaomi/onetrack/api/c;->a(Lcom/xiaomi/onetrack/api/ao;Lcom/xiaomi/onetrack/Configuration;Lcom/xiaomi/onetrack/util/x;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/onetrack/api/c;->a(Lcom/xiaomi/onetrack/api/ao;Lcom/xiaomi/onetrack/Configuration;Lcom/xiaomi/onetrack/util/x;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    return v4
+    return v7
 
     .line 82
     :cond_1
-    invoke-direct {p0, p1, p2, p3}, Lcom/xiaomi/onetrack/api/ba;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;)Z
+    invoke-direct/range {p0 .. p3}, Lcom/xiaomi/onetrack/api/ba;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;)Z
 
-    move-result p1
+    move-result v1
 
-    if-nez p1, :cond_2
+    if-nez v1, :cond_2
 
     .line 83
-    const-string p1, " This event should not upload by sampling , skip it."
+    const-string v1, " This event should not upload by sampling , skip it."
 
-    invoke-static {v3, p1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v6, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 84
-    iget-object p1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
 
-    invoke-virtual {p1}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object v1
 
-    invoke-static {p1, p3, v2, v5, v4}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-static {v1, p3, v5, v8, v7}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 85
-    iget-object v7, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
 
-    iget-object v8, p0, Lcom/xiaomi/onetrack/api/ba;->f:Lcom/xiaomi/onetrack/util/x;
+    iget-object v2, p0, Lcom/xiaomi/onetrack/api/ba;->f:Lcom/xiaomi/onetrack/util/x;
 
-    const-string v10, "sa"
+    const-string v4, "sa"
 
-    const-string v11, "r2"
+    const-string v5, "r2"
 
-    move-object v6, p0
+    move-object v0, p0
 
-    move-object v9, p3
+    move-object v3, p3
 
-    invoke-static/range {v6 .. v11}, Lcom/xiaomi/onetrack/api/c;->a(Lcom/xiaomi/onetrack/api/ao;Lcom/xiaomi/onetrack/Configuration;Lcom/xiaomi/onetrack/util/x;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/onetrack/api/c;->a(Lcom/xiaomi/onetrack/api/ao;Lcom/xiaomi/onetrack/Configuration;Lcom/xiaomi/onetrack/util/x;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    return v4
+    return v7
 
     :cond_2
-    return v1
+    return v4
 .end method
 
 .method private b(Ljava/lang/String;Ljava/lang/String;)Z
@@ -1017,7 +1015,7 @@
     const-string p2, "PubSubTrackLocalImp"
 
     .line 32
-    invoke-static {p0, p1, p2}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_1
     :goto_0
@@ -1027,22 +1025,16 @@
 .method private b(Ljava/lang/String;Ljava/lang/String;Lorg/json/JSONObject;Lorg/json/JSONObject;)Z
     .locals 13
 
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move-object v4, p2
-
     move-object/from16 v2, p4
 
     .line 1
-    const-string v3, ""
+    const-string v4, ""
 
-    const-string v7, "PubSubTrackLocalImp"
+    const-string v6, "PubSubTrackLocalImp"
 
     const-string v5, "bannedParamsForApp: "
 
-    const-string v6, "tip: "
+    const-string v7, "tip: "
 
     const/4 v8, 0x1
 
@@ -1058,13 +1050,13 @@
     .line 2
     const-string v10, "needIds"
 
-    invoke-static {v9, p2, v10, v3}, Lcom/xiaomi/onetrack/b/m;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v9, p2, v10, v4}, Lcom/xiaomi/onetrack/b/m;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v10
 
     if-nez v2, :cond_0
 
-    move-object v11, v3
+    move-object v11, v4
 
     goto :goto_0
 
@@ -1080,52 +1072,52 @@
     :goto_0
     new-instance v12, Ljava/lang/StringBuilder;
 
-    invoke-direct {v12, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v12, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v12, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v6, ", needIds: "
+    const-string v7, ", needIds: "
 
-    invoke-virtual {v12, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v12, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v12, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v7
 
-    invoke-static {v7, v6}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v6, v7}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 5
     invoke-direct {p0, v11, v10}, Lcom/xiaomi/onetrack/api/ba;->c(Ljava/lang/String;Ljava/lang/String;)Z
 
-    move-result v6
+    move-result v7
 
-    if-eqz v6, :cond_3
+    if-eqz v7, :cond_3
 
     .line 6
-    const-string v6, "disable_log"
+    const-string v7, "disable_log"
 
     const/4 v10, 0x0
 
-    invoke-static {v9, p2, v6, v10}, Lcom/xiaomi/onetrack/b/m;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v9, p2, v7, v10}, Lcom/xiaomi/onetrack/b/m;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;Z)Z
 
-    move-result v6
+    move-result v7
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     const-string v11, "sa"
 
-    if-eqz v6, :cond_1
+    if-eqz v7, :cond_1
 
     .line 7
     :try_start_1
     const-string v1, " This event disabled tracking data , skip it."
 
-    invoke-static {v7, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v6, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 8
-    iget-object v1, v0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
 
     invoke-virtual {v1}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
 
@@ -1136,19 +1128,19 @@
     invoke-static {v1, p2, v11, v2, v8}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 9
-    iget-object v2, v0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
 
-    iget-object v3, v0, Lcom/xiaomi/onetrack/api/ba;->f:Lcom/xiaomi/onetrack/util/x;
+    iget-object v2, p0, Lcom/xiaomi/onetrack/api/ba;->f:Lcom/xiaomi/onetrack/util/x;
 
-    const-string v5, "sa"
+    const-string v4, "sa"
 
-    const-string v6, "r1"
+    const-string v5, "r1"
 
-    move-object v1, p0
+    move-object v0, p0
 
-    move-object v4, p2
+    move-object v3, p2
 
-    invoke-static/range {v1 .. v6}, Lcom/xiaomi/onetrack/api/c;->a(Lcom/xiaomi/onetrack/api/ao;Lcom/xiaomi/onetrack/Configuration;Lcom/xiaomi/onetrack/util/x;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/onetrack/api/c;->a(Lcom/xiaomi/onetrack/api/ao;Lcom/xiaomi/onetrack/Configuration;Lcom/xiaomi/onetrack/util/x;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     return v10
 
@@ -1161,17 +1153,17 @@
     :cond_1
     invoke-direct {p0, v9, p1, p2}, Lcom/xiaomi/onetrack/api/ba;->b(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;)Z
 
-    move-result v6
+    move-result v7
 
-    if-nez v6, :cond_2
+    if-nez v7, :cond_2
 
     .line 11
     const-string v1, " This event should not upload by sampling , skip it."
 
-    invoke-static {v7, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v6, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 12
-    iget-object v1, v0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
 
     invoke-virtual {v1}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
 
@@ -1182,63 +1174,63 @@
     invoke-static {v1, p2, v11, v2, v8}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 13
-    iget-object v2, v0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
+    iget-object v1, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
 
-    iget-object v3, v0, Lcom/xiaomi/onetrack/api/ba;->f:Lcom/xiaomi/onetrack/util/x;
+    iget-object v2, p0, Lcom/xiaomi/onetrack/api/ba;->f:Lcom/xiaomi/onetrack/util/x;
 
-    const-string v5, "sa"
+    const-string v4, "sa"
 
-    const-string v6, "r2"
+    const-string v5, "r2"
 
-    move-object v1, p0
+    move-object v0, p0
 
-    move-object v4, p2
+    move-object v3, p2
 
-    invoke-static/range {v1 .. v6}, Lcom/xiaomi/onetrack/api/c;->a(Lcom/xiaomi/onetrack/api/ao;Lcom/xiaomi/onetrack/Configuration;Lcom/xiaomi/onetrack/util/x;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static/range {v0 .. v5}, Lcom/xiaomi/onetrack/api/c;->a(Lcom/xiaomi/onetrack/api/ao;Lcom/xiaomi/onetrack/Configuration;Lcom/xiaomi/onetrack/util/x;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     return v10
 
     .line 14
     :cond_2
-    const-string v6, "bannedParams"
+    const-string v7, "bannedParams"
 
-    invoke-static {v9, p2, v6, v3}, Lcom/xiaomi/onetrack/b/m;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v9, p2, v7, v4}, Lcom/xiaomi/onetrack/b/m;->a(Lorg/json/JSONObject;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
     .line 15
     :cond_3
     invoke-static {}, Lcom/xiaomi/onetrack/b/h;->a()Lcom/xiaomi/onetrack/b/h;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-virtual {v4, p1}, Lcom/xiaomi/onetrack/b/h;->b(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v3, p1}, Lcom/xiaomi/onetrack/b/h;->b(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     .line 16
-    new-instance v4, Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v5, ", bannedParamsForEvent: "
 
-    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-static {v7, v4}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v6, v3}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 17
-    const-string v4, ","
+    const-string v3, ","
 
-    invoke-static {v1, v3, v4}, Lcom/xiaomi/onetrack/util/ab;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Set;
+    invoke-static {v1, v4, v3}, Lcom/xiaomi/onetrack/util/ab;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/util/Set;
 
     move-result-object v1
 
@@ -1263,7 +1255,7 @@
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 21
-    invoke-static {v0, v1, v7}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {v0, v1, v6}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return v8
 .end method
@@ -1447,7 +1439,7 @@
 
     const-string p2, "PubSubTrackLocalImp"
 
-    invoke-static {p0, p1, p2}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_2
     return v1
@@ -1477,65 +1469,65 @@
     .locals 11
 
     .line 1
-    const-string v0, "PubSubTrackLocalImp"
+    const-string v1, "PubSubTrackLocalImp"
 
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
     .line 2
     :try_start_0
-    new-instance v2, Lorg/json/JSONObject;
+    new-instance v3, Lorg/json/JSONObject;
 
-    invoke-direct {v2, p2}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, p2}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
     :try_end_0
     .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_2
 
     .line 3
     :try_start_1
-    const-string v3, "H"
+    const-string v0, "H"
 
-    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+    invoke-virtual {v3, v0}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
-    move-result-object v3
+    move-result-object v4
     :try_end_1
     .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 4
     :try_start_2
-    const-string v4, "B"
+    const-string v0, "B"
 
-    invoke-virtual {v2, v4}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+    invoke-virtual {v3, v0}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
-    move-result-object v1
+    move-result-object v2
     :try_end_2
     .catch Lorg/json/JSONException; {:try_start_2 .. :try_end_2} :catch_0
 
     :goto_0
-    move-object v9, v1
+    move-object v9, v2
 
-    move-object v7, v2
+    move-object v7, v3
 
-    move-object v8, v3
+    move-object v8, v4
 
     goto :goto_2
 
     :catch_0
-    move-exception v4
+    move-exception v0
 
     goto :goto_1
 
     :catch_1
-    move-exception v4
+    move-exception v0
 
-    move-object v3, v1
+    move-object v4, v2
 
     goto :goto_1
 
     :catch_2
-    move-exception v4
-
-    move-object v2, v1
+    move-exception v0
 
     move-object v3, v2
+
+    move-object v4, v3
 
     .line 5
     :goto_1
@@ -1545,17 +1537,17 @@
 
     invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v4}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v0
 
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v0
 
-    invoke-static {v0, v4}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1566,22 +1558,22 @@
     move-result v10
 
     .line 7
-    iget-object v1, p0, Lcom/xiaomi/onetrack/api/ba;->f:Lcom/xiaomi/onetrack/util/x;
+    iget-object v0, p0, Lcom/xiaomi/onetrack/api/ba;->f:Lcom/xiaomi/onetrack/util/x;
 
-    if-eqz v1, :cond_0
+    if-eqz v0, :cond_0
 
-    invoke-virtual {v1, p1}, Lcom/xiaomi/onetrack/util/x;->a(Ljava/lang/String;)Z
+    invoke-virtual {v0, p1}, Lcom/xiaomi/onetrack/util/x;->a(Ljava/lang/String;)Z
 
-    move-result v1
+    move-result v0
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
     if-nez v10, :cond_0
 
     .line 8
     const-string p0, "The privacy policy is not permitted, and the event is not basic or recommend event or custom dau event, skip it."
 
-    invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 
@@ -1589,9 +1581,9 @@
     :cond_0
     invoke-virtual {p0, p1, p2, v10}, Lcom/xiaomi/onetrack/api/ba;->a(Ljava/lang/String;Ljava/lang/String;Z)Z
 
-    move-result v1
+    move-result v0
 
-    if-nez v1, :cond_1
+    if-nez v0, :cond_1
 
     .line 10
     iget-object p2, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
@@ -1625,55 +1617,59 @@
 
     return-void
 
-    .line 12
     :cond_1
+    move-object v3, p0
+
+    move-object v6, p1
+
+    .line 12
     invoke-static {}, Lcom/xiaomi/onetrack/c/j;->b()Z
 
-    move-result v1
+    move-result p0
 
-    if-nez v1, :cond_2
+    if-nez p0, :cond_2
 
     .line 13
     const-string p0, "track network is unaccessable, cta"
 
-    invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 14
-    invoke-static {p1, p2}, Lcom/xiaomi/onetrack/c/j;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v6, p2}, Lcom/xiaomi/onetrack/c/j;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 
     .line 15
     :cond_2
-    invoke-static {p0}, Lcom/xiaomi/onetrack/c/j;->a(Lcom/xiaomi/onetrack/api/ao;)V
+    invoke-static {v3}, Lcom/xiaomi/onetrack/c/j;->a(Lcom/xiaomi/onetrack/api/ao;)V
 
     .line 16
-    sget-boolean v1, Lcom/xiaomi/onetrack/util/r;->a:Z
+    sget-boolean p0, Lcom/xiaomi/onetrack/util/r;->a:Z
 
-    if-eqz v1, :cond_3
+    if-eqz p0, :cond_3
 
-    const-string v1, "onetrack_bug_report"
+    const-string p0, "onetrack_bug_report"
 
-    invoke-virtual {p1, v1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    invoke-virtual {v6, p0}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
-    move-result v1
+    move-result p0
 
-    if-nez v1, :cond_3
+    if-nez p0, :cond_3
 
     .line 17
-    new-instance v1, Ljava/lang/StringBuilder;
+    new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string v2, "track data:"
+    const-string p1, "track data:"
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object p2
+    move-result-object p0
 
-    invoke-static {v0, p2}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
     if-eqz v10, :cond_4
@@ -1681,33 +1677,31 @@
     .line 18
     invoke-static {}, Lcom/xiaomi/onetrack/b/a;->a()Lcom/xiaomi/onetrack/b/a;
 
-    move-result-object p2
+    move-result-object p0
 
-    iget-object v0, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
+    iget-object p1, v3, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
 
-    invoke-virtual {v0}, Lcom/xiaomi/onetrack/Configuration;->getAdEventAppId()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/xiaomi/onetrack/Configuration;->getAdEventAppId()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-virtual {p2, v0}, Lcom/xiaomi/onetrack/b/a;->b(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/onetrack/b/a;->b(Ljava/lang/String;)V
 
     .line 19
     :cond_4
     invoke-static {}, Lcom/xiaomi/onetrack/b/a;->a()Lcom/xiaomi/onetrack/b/a;
 
-    move-result-object p2
+    move-result-object p0
 
-    iget-object v0, p0, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
+    iget-object p1, v3, Lcom/xiaomi/onetrack/api/ba;->e:Lcom/xiaomi/onetrack/Configuration;
 
-    invoke-virtual {v0}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-virtual {p2, v0}, Lcom/xiaomi/onetrack/b/a;->b(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/onetrack/b/a;->b(Ljava/lang/String;)V
 
-    move-object v5, p0
-
-    move-object v6, p1
+    move-object v5, v3
 
     .line 20
     invoke-direct/range {v5 .. v10}, Lcom/xiaomi/onetrack/api/ba;->a(Ljava/lang/String;Lorg/json/JSONObject;Lorg/json/JSONObject;Lorg/json/JSONObject;Z)V

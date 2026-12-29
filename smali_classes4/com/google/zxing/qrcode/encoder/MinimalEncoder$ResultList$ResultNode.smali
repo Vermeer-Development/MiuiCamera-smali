@@ -141,7 +141,7 @@
 
     invoke-virtual {p1, p0, v0}, Lcom/google/zxing/common/BitArray;->appendBits(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget v0, p0, Lcom/google/zxing/qrcode/encoder/MinimalEncoder$ResultList$ResultNode;->characterLength:I
@@ -185,7 +185,6 @@
     invoke-static {v0, v1, p1, p0}, Lcom/google/zxing/qrcode/encoder/Encoder;->appendBytes(Ljava/lang/String;Lcom/google/zxing/qrcode/decoder/Mode;Lcom/google/zxing/common/BitArray;Ljava/nio/charset/Charset;)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -232,12 +231,11 @@
 
     array-length p0, p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Lcom/google/zxing/qrcode/encoder/MinimalEncoder$ResultList$ResultNode;->characterLength:I
 
-    :goto_0
     return p0
 .end method
 
@@ -264,7 +262,7 @@
 
     const/4 v2, 0x1
 
-    if-eq v1, v2, :cond_6
+    if-eq v1, v2, :cond_7
 
     const/4 v3, 0x0
 
@@ -284,12 +282,12 @@
 
     if-eq v1, p0, :cond_0
 
-    goto :goto_2
+    return v0
 
     :cond_0
-    add-int/lit8 v0, p1, 0xc
+    add-int/lit8 p1, p1, 0xc
 
-    goto :goto_2
+    return p1
 
     :cond_1
     invoke-direct {p0}, Lcom/google/zxing/qrcode/encoder/MinimalEncoder$ResultList$ResultNode;->getCharacterCountIndicator()I
@@ -299,9 +297,9 @@
     mul-int/lit8 p0, p0, 0x8
 
     :goto_0
-    add-int/2addr v0, p0
+    add-int/2addr p0, v0
 
-    goto :goto_2
+    return p0
 
     :cond_2
     iget p0, p0, Lcom/google/zxing/qrcode/encoder/MinimalEncoder$ResultList$ResultNode;->characterLength:I
@@ -310,7 +308,7 @@
 
     const/16 v1, 0xa
 
-    invoke-static {p0, p1, v1, v0}, LA/S;->c(IIII)I
+    invoke-static {p0, p1, v1, v0}, LM4/w;->c(IIII)I
 
     move-result p1
 
@@ -329,9 +327,9 @@
 
     :cond_4
     :goto_1
-    add-int v0, p1, v3
+    add-int/2addr p1, v3
 
-    goto :goto_2
+    return p1
 
     :cond_5
     iget p0, p0, Lcom/google/zxing/qrcode/encoder/MinimalEncoder$ResultList$ResultNode;->characterLength:I
@@ -340,27 +338,27 @@
 
     const/16 v1, 0xb
 
-    invoke-static {p0, p1, v1, v0}, LA/S;->c(IIII)I
+    invoke-static {p0, p1, v1, v0}, LM4/w;->c(IIII)I
 
     move-result p1
 
     rem-int/2addr p0, v4
 
-    if-ne p0, v2, :cond_4
+    if-ne p0, v2, :cond_6
 
     const/4 v3, 0x6
 
-    goto :goto_1
-
     :cond_6
+    add-int/2addr p1, v3
+
+    return p1
+
+    :cond_7
     iget p0, p0, Lcom/google/zxing/qrcode/encoder/MinimalEncoder$ResultList$ResultNode;->characterLength:I
 
     mul-int/lit8 p0, p0, 0xd
 
     goto :goto_0
-
-    :goto_2
-    return v0
 .end method
 
 .method private makePrintable(Ljava/lang/String;)Ljava/lang/String;

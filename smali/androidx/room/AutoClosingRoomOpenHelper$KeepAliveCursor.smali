@@ -33,7 +33,7 @@
         "Landroid/database/CharArrayBuffer;",
         "kotlin.jvm.PlatformType",
         "p1",
-        "Lkf/A;",
+        "Lnf/x;",
         "copyStringToBuffer",
         "(ILandroid/database/CharArrayBuffer;)V",
         "deactivate",

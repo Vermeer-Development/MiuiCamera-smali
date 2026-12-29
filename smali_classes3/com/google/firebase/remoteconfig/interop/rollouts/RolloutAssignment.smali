@@ -121,7 +121,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v1, "rolloutId"
+    const-string v1, "rolloutId"
 
     .line 2
     invoke-virtual {p0, v1}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;

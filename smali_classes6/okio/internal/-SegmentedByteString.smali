@@ -22,13 +22,13 @@
         "(Lokio/SegmentedByteString;I)I",
         "Lkotlin/Function3;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "action",
         "forEachSegment",
-        "(Lokio/SegmentedByteString;Lzf/q;)V",
+        "(Lokio/SegmentedByteString;LCf/q;)V",
         "beginIndex",
         "endIndex",
-        "(Lokio/SegmentedByteString;IILzf/q;)V",
+        "(Lokio/SegmentedByteString;IILCf/q;)V",
         "Lokio/ByteString;",
         "commonSubstring",
         "(Lokio/SegmentedByteString;II)Lokio/ByteString;",
@@ -121,7 +121,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "target"
+    const-string v0, "target"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -133,17 +133,19 @@
 
     int-to-long v3, p1
 
-    int-to-long v9, p4
-
-    move-wide v5, v9
+    int-to-long v5, p4
 
     invoke-static/range {v1 .. v6}, Lokio/-SegmentedByteString;->checkOffsetAndCount(JJJ)V
 
     array-length v0, p2
 
-    int-to-long v5, v0
+    int-to-long v0, v0
 
     int-to-long v7, p3
+
+    move-wide v9, v5
+
+    move-wide v5, v0
 
     invoke-static/range {v5 .. v10}, Lokio/-SegmentedByteString;->checkOffsetAndCount(JJJ)V
 
@@ -214,7 +216,7 @@
 
     add-int v4, v1, v2
 
-    invoke-static {v3, p2, p3, v1, v4}, LFg/C;->d([B[BIII)V
+    invoke-static {v3, p2, p3, v1, v4}, LIg/u;->l([B[BIII)V
 
     add-int/2addr p3, v2
 
@@ -239,7 +241,7 @@
 
     if-ne p1, p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     instance-of v1, p1, Lokio/ByteString;
@@ -270,13 +272,10 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public static final commonGetSize(Lokio/SegmentedByteString;)I
@@ -784,7 +783,7 @@
 
     add-int/lit8 v3, p2, 0x1
 
-    invoke-static {v1, v3, v2}, LFg/C;->g(II[Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-static {v1, v3, v2}, LIg/u;->r(II[Ljava/lang/Object;)[Ljava/lang/Object;
 
     move-result-object v2
 
@@ -883,7 +882,7 @@
     :cond_4
     const-string p0, " < beginIndex="
 
-    invoke-static {p2, p1, v1, p0}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, v1, p0}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -900,7 +899,7 @@
     :cond_5
     const-string p1, " > length("
 
-    invoke-static {p2, v1, p1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, v1, p1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -933,7 +932,7 @@
 
     const-string p2, " < 0"
 
-    invoke-static {p0, p1, p2}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, p2}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1000,7 +999,7 @@
 
     add-int v8, v5, v3
 
-    invoke-static {v7, v0, v4, v5, v8}, LFg/C;->d([B[BIII)V
+    invoke-static {v7, v0, v4, v5, v8}, LIg/u;->l([B[BIII)V
 
     add-int/2addr v4, v3
 
@@ -1090,7 +1089,7 @@
 
     aget-object v6, v2, v1
 
-    new-instance v2, Lokio/Segment;
+    new-instance v5, Lokio/Segment;
 
     add-int v8, v7, v3
 
@@ -1098,30 +1097,28 @@
 
     const/4 v10, 0x0
 
-    move-object v5, v2
-
     invoke-direct/range {v5 .. v10}, Lokio/Segment;-><init>([BIIZZ)V
 
-    iget-object v4, p1, Lokio/Buffer;->head:Lokio/Segment;
+    iget-object v2, p1, Lokio/Buffer;->head:Lokio/Segment;
 
-    if-nez v4, :cond_1
+    if-nez v2, :cond_1
 
-    iput-object v2, v2, Lokio/Segment;->prev:Lokio/Segment;
+    iput-object v5, v5, Lokio/Segment;->prev:Lokio/Segment;
 
-    iput-object v2, v2, Lokio/Segment;->next:Lokio/Segment;
+    iput-object v5, v5, Lokio/Segment;->next:Lokio/Segment;
 
-    iput-object v2, p1, Lokio/Buffer;->head:Lokio/Segment;
+    iput-object v5, p1, Lokio/Buffer;->head:Lokio/Segment;
 
     goto :goto_2
 
     :cond_1
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget-object v4, v4, Lokio/Segment;->prev:Lokio/Segment;
+    iget-object v2, v2, Lokio/Segment;->prev:Lokio/Segment;
 
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v4, v2}, Lokio/Segment;->push(Lokio/Segment;)Lokio/Segment;
+    invoke-virtual {v2, v5}, Lokio/Segment;->push(Lokio/Segment;)Lokio/Segment;
 
     :goto_2
     add-int/2addr p2, v3
@@ -1144,19 +1141,19 @@
     return-void
 .end method
 
-.method private static final forEachSegment(Lokio/SegmentedByteString;IILzf/q;)V
+.method private static final forEachSegment(Lokio/SegmentedByteString;IILCf/q;)V
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lokio/SegmentedByteString;",
             "II",
-            "Lzf/q<",
+            "LCf/q<",
             "-[B-",
             "Ljava/lang/Integer;",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -1238,7 +1235,7 @@
 
     move-result-object v4
 
-    invoke-interface {p3, v3, v1, v4}, Lzf/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, v3, v1, v4}, LCf/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     add-int/2addr p1, v2
 
@@ -1250,18 +1247,18 @@
     return-void
 .end method
 
-.method public static final forEachSegment(Lokio/SegmentedByteString;Lzf/q;)V
+.method public static final forEachSegment(Lokio/SegmentedByteString;LCf/q;)V
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lokio/SegmentedByteString;",
-            "Lzf/q<",
+            "LCf/q<",
             "-[B-",
             "Ljava/lang/Integer;",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -1321,7 +1318,7 @@
 
     move-result-object v2
 
-    invoke-interface {p1, v5, v3, v2}, Lzf/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v5, v3, v2}, LCf/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     add-int/lit8 v1, v1, 0x1
 
@@ -1360,11 +1357,10 @@
 
     if-ltz p0, :cond_0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     not-int p0, p0
 
-    :goto_0
     return p0
 .end method

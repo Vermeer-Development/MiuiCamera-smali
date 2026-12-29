@@ -78,12 +78,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -102,9 +101,9 @@
 
     iget-object v3, v1, Lmiuix/appcompat/internal/view/menu/d;->a:Landroid/content/Context;
 
-    sget v4, LCh/a$j;->miuix_appcompat_dialog_list_menu_item_layout:I
+    sget v4, LGh/a$j;->miuix_appcompat_dialog_list_menu_item_layout:I
 
-    sget v5, LCh/a$j;->miuix_appcompat_expanded_menu_layout:I
+    sget v5, LGh/a$j;->miuix_appcompat_expanded_menu_layout:I
 
     invoke-direct {v2, v5, v4}, Lmiuix/appcompat/internal/view/menu/c;-><init>(II)V
 
@@ -210,7 +209,7 @@
 
     if-eqz p1, :cond_3
 
-    sget v1, LCh/a$k;->miuix_appcompat_show_dialog_description:I
+    sget v1, LGh/a$k;->miuix_appcompat_show_dialog_description:I
 
     invoke-virtual {p1, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 

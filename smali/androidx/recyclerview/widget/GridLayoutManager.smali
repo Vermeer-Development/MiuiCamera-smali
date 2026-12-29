@@ -794,14 +794,14 @@
 
     move-result v1
 
-    if-eqz p4, :cond_1
+    if-eqz p4, :cond_2
 
     :goto_1
-    if-lez v1, :cond_3
+    if-lez v1, :cond_1
 
     iget p4, p3, Landroidx/recyclerview/widget/LinearLayoutManager$AnchorInfo;->mPosition:I
 
-    if-lez p4, :cond_3
+    if-lez p4, :cond_1
 
     add-int/lit8 p4, p4, -0x1
 
@@ -814,6 +814,9 @@
     goto :goto_1
 
     :cond_1
+    return-void
+
+    :cond_2
     invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView$State;->getItemCount()I
 
     move-result p4
@@ -823,7 +826,7 @@
     iget v0, p3, Landroidx/recyclerview/widget/LinearLayoutManager$AnchorInfo;->mPosition:I
 
     :goto_2
-    if-ge v0, p4, :cond_2
+    if-ge v0, p4, :cond_3
 
     add-int/lit8 v2, v0, 0x1
 
@@ -831,7 +834,7 @@
 
     move-result v3
 
-    if-le v3, v1, :cond_2
+    if-le v3, v1, :cond_3
 
     move v0, v2
 
@@ -839,10 +842,9 @@
 
     goto :goto_2
 
-    :cond_2
+    :cond_3
     iput v0, p3, Landroidx/recyclerview/widget/LinearLayoutManager$AnchorInfo;->mPosition:I
 
-    :cond_3
     return-void
 .end method
 
@@ -851,22 +853,27 @@
 
     iget-object v0, p0, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     array-length v0, v0
 
     iget v1, p0, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
 
-    if-eq v0, v1, :cond_1
+    if-eq v0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iget v0, p0, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
 
     new-array v0, v0, [Landroid/view/View;
 
     iput-object v0, p0, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
 
-    :cond_1
     return-void
 .end method
 
@@ -902,7 +909,7 @@
 
     const-string p1, "GridLayoutManager"
 
-    invoke-static {p3, p0, p1}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p3, p0, p1}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
@@ -963,7 +970,7 @@
 
     const-string p1, "GridLayoutManager"
 
-    invoke-static {p3, p0, p1}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p3, p0, p1}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
@@ -1022,7 +1029,7 @@
 
     const-string p1, "GridLayoutManager"
 
-    invoke-static {p3, p0, p1}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p3, p0, p1}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, 0x1
 
@@ -1542,13 +1549,10 @@
     :cond_6
     if-eqz v4, :cond_7
 
-    goto :goto_4
+    return-object v4
 
     :cond_7
-    move-object v4, v5
-
-    :goto_4
-    return-object v4
+    return-object v5
 .end method
 
 .method public generateDefaultLayoutParams()Landroidx/recyclerview/widget/RecyclerView$LayoutParams;
@@ -1767,100 +1771,100 @@
 .method public layoutChunk(Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;Landroidx/recyclerview/widget/LinearLayoutManager$LayoutChunkResult;)V
     .locals 17
 
-    move-object/from16 v6, p0
+    move-object/from16 v0, p0
 
-    move-object/from16 v0, p1
+    move-object/from16 v1, p1
 
-    move-object/from16 v1, p2
+    move-object/from16 v2, p2
 
-    move-object/from16 v2, p3
+    move-object/from16 v3, p3
 
-    move-object/from16 v7, p4
+    move-object/from16 v6, p4
 
-    iget-object v3, v6, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+    iget-object v4, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    invoke-virtual {v3}, Landroidx/recyclerview/widget/OrientationHelper;->getModeInOther()I
+    invoke-virtual {v4}, Landroidx/recyclerview/widget/OrientationHelper;->getModeInOther()I
 
-    move-result v3
+    move-result v4
 
-    const/4 v8, 0x1
+    const/4 v7, 0x1
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
-    const/high16 v5, 0x40000000    # 2.0f
+    const/high16 v8, 0x40000000    # 2.0f
 
-    if-eq v3, v5, :cond_0
+    if-eq v4, v8, :cond_0
 
-    move v9, v8
+    move v9, v7
 
     goto :goto_0
 
     :cond_0
-    move v9, v4
+    move v9, v5
 
     :goto_0
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
 
     move-result v10
 
     if-lez v10, :cond_1
 
-    iget-object v10, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mCachedBorders:[I
+    iget-object v10, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mCachedBorders:[I
 
-    iget v11, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
+    iget v11, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
 
     aget v10, v10, v11
 
     goto :goto_1
 
     :cond_1
-    move v10, v4
+    move v10, v5
 
     :goto_1
     if-eqz v9, :cond_2
 
-    invoke-direct/range {p0 .. p0}, Landroidx/recyclerview/widget/GridLayoutManager;->updateMeasurements()V
+    invoke-direct {v0}, Landroidx/recyclerview/widget/GridLayoutManager;->updateMeasurements()V
 
     :cond_2
-    iget v11, v2, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mItemDirection:I
+    iget v11, v3, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mItemDirection:I
 
-    if-ne v11, v8, :cond_3
+    if-ne v11, v7, :cond_3
 
-    move v11, v8
+    move v11, v7
 
     goto :goto_2
 
     :cond_3
-    move v11, v4
+    move v11, v5
 
     :goto_2
-    iget v12, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
+    iget v12, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
 
     if-nez v11, :cond_4
 
-    iget v12, v2, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mCurrentPosition:I
+    iget v12, v3, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mCurrentPosition:I
 
-    invoke-direct {v6, v0, v1, v12}, Landroidx/recyclerview/widget/GridLayoutManager;->getSpanIndex(Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;I)I
+    invoke-direct {v0, v1, v2, v12}, Landroidx/recyclerview/widget/GridLayoutManager;->getSpanIndex(Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;I)I
 
     move-result v12
 
-    iget v13, v2, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mCurrentPosition:I
+    iget v13, v3, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mCurrentPosition:I
 
-    invoke-direct {v6, v0, v1, v13}, Landroidx/recyclerview/widget/GridLayoutManager;->getSpanSize(Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;I)I
+    invoke-direct {v0, v1, v2, v13}, Landroidx/recyclerview/widget/GridLayoutManager;->getSpanSize(Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;I)I
 
     move-result v13
 
     add-int/2addr v12, v13
 
     :cond_4
-    move v13, v4
+    move v13, v5
 
     :goto_3
-    iget v14, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
+    iget v14, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
 
     if-ge v13, v14, :cond_8
 
-    invoke-virtual {v2, v1}, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->hasMore(Landroidx/recyclerview/widget/RecyclerView$State;)Z
+    invoke-virtual {v3, v2}, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->hasMore(Landroidx/recyclerview/widget/RecyclerView$State;)Z
 
     move-result v14
 
@@ -1868,15 +1872,15 @@
 
     if-lez v12, :cond_8
 
-    iget v14, v2, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mCurrentPosition:I
+    iget v14, v3, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mCurrentPosition:I
 
-    invoke-direct {v6, v0, v1, v14}, Landroidx/recyclerview/widget/GridLayoutManager;->getSpanSize(Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;I)I
+    invoke-direct {v0, v1, v2, v14}, Landroidx/recyclerview/widget/GridLayoutManager;->getSpanSize(Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;I)I
 
     move-result v15
 
-    iget v5, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
+    iget v8, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
 
-    if-gt v15, v5, :cond_7
+    if-gt v15, v8, :cond_7
 
     sub-int/2addr v12, v15
 
@@ -1885,115 +1889,115 @@
     goto :goto_4
 
     :cond_5
-    invoke-virtual {v2, v0}, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->next(Landroidx/recyclerview/widget/RecyclerView$Recycler;)Landroid/view/View;
+    invoke-virtual {v3, v1}, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->next(Landroidx/recyclerview/widget/RecyclerView$Recycler;)Landroid/view/View;
 
-    move-result-object v5
+    move-result-object v8
 
-    if-nez v5, :cond_6
+    if-nez v8, :cond_6
 
     goto :goto_4
 
     :cond_6
-    iget-object v14, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
+    iget-object v14, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
 
-    aput-object v5, v14, v13
+    aput-object v8, v14, v13
 
     add-int/lit8 v13, v13, 0x1
 
-    const/high16 v5, 0x40000000    # 2.0f
+    const/high16 v8, 0x40000000    # 2.0f
 
     goto :goto_3
 
     :cond_7
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    new-instance v1, Ljava/lang/IllegalArgumentException;
 
-    const-string v1, "Item at position "
+    const-string v2, "Item at position "
 
-    const-string v2, " requires "
+    const-string v3, " requires "
 
-    const-string v3, " spans but GridLayoutManager has only "
+    const-string v4, " spans but GridLayoutManager has only "
 
-    invoke-static {v14, v15, v1, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v14, v15, v2, v3, v4}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v1
+    move-result-object v2
 
-    iget v2, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
+    iget v0, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
 
     const-string v3, " spans."
 
-    invoke-static {v1, v3, v2}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v2, v3, v0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw v1
 
     :cond_8
     :goto_4
     if-nez v13, :cond_9
 
-    iput-boolean v8, v7, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutChunkResult;->mFinished:Z
+    iput-boolean v7, v6, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutChunkResult;->mFinished:Z
 
     return-void
 
     :cond_9
-    invoke-direct {v6, v0, v1, v13, v11}, Landroidx/recyclerview/widget/GridLayoutManager;->assignSpans(Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;IZ)V
+    invoke-direct {v0, v1, v2, v13, v11}, Landroidx/recyclerview/widget/GridLayoutManager;->assignSpans(Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;IZ)V
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    move v1, v4
+    move v2, v5
 
-    move v5, v1
+    move v8, v2
 
     :goto_5
-    if-ge v1, v13, :cond_f
+    if-ge v2, v13, :cond_f
 
-    iget-object v12, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
+    iget-object v12, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
 
-    aget-object v12, v12, v1
+    aget-object v12, v12, v2
 
-    iget-object v14, v2, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mScrapList:Ljava/util/List;
+    iget-object v14, v3, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mScrapList:Ljava/util/List;
 
     if-nez v14, :cond_b
 
     if-eqz v11, :cond_a
 
-    invoke-virtual {v6, v12}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addView(Landroid/view/View;)V
+    invoke-virtual {v0, v12}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addView(Landroid/view/View;)V
 
     goto :goto_6
 
     :cond_a
-    invoke-virtual {v6, v12, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addView(Landroid/view/View;I)V
+    invoke-virtual {v0, v12, v5}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addView(Landroid/view/View;I)V
 
     goto :goto_6
 
     :cond_b
     if-eqz v11, :cond_c
 
-    invoke-virtual {v6, v12}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addDisappearingView(Landroid/view/View;)V
+    invoke-virtual {v0, v12}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addDisappearingView(Landroid/view/View;)V
 
     goto :goto_6
 
     :cond_c
-    invoke-virtual {v6, v12, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addDisappearingView(Landroid/view/View;I)V
+    invoke-virtual {v0, v12, v5}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->addDisappearingView(Landroid/view/View;I)V
 
     :goto_6
-    iget-object v14, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mDecorInsets:Landroid/graphics/Rect;
+    iget-object v14, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mDecorInsets:Landroid/graphics/Rect;
 
-    invoke-virtual {v6, v12, v14}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->calculateItemDecorationsForChild(Landroid/view/View;Landroid/graphics/Rect;)V
+    invoke-virtual {v0, v12, v14}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->calculateItemDecorationsForChild(Landroid/view/View;Landroid/graphics/Rect;)V
 
-    invoke-direct {v6, v12, v3, v4}, Landroidx/recyclerview/widget/GridLayoutManager;->measureChild(Landroid/view/View;IZ)V
+    invoke-direct {v0, v12, v4, v5}, Landroidx/recyclerview/widget/GridLayoutManager;->measureChild(Landroid/view/View;IZ)V
 
-    iget-object v14, v6, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+    iget-object v14, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
     invoke-virtual {v14, v12}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurement(Landroid/view/View;)I
 
     move-result v14
 
-    if-le v14, v5, :cond_d
+    if-le v14, v8, :cond_d
 
-    move v5, v14
+    move v8, v14
 
     :cond_d
     invoke-virtual {v12}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
@@ -2002,7 +2006,7 @@
 
     check-cast v14, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;
 
-    iget-object v15, v6, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+    iget-object v15, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
     invoke-virtual {v15, v12}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurementInOther(Landroid/view/View;)I
 
@@ -2020,77 +2024,77 @@
 
     div-float/2addr v12, v14
 
-    cmpl-float v14, v12, v0
+    cmpl-float v14, v12, v1
 
     if-lez v14, :cond_e
 
-    move v0, v12
+    move v1, v12
 
     :cond_e
-    add-int/lit8 v1, v1, 0x1
+    add-int/lit8 v2, v2, 0x1
 
     goto :goto_5
 
     :cond_f
     if-eqz v9, :cond_11
 
-    invoke-direct {v6, v0, v10}, Landroidx/recyclerview/widget/GridLayoutManager;->guessMeasurement(FI)V
+    invoke-direct {v0, v1, v10}, Landroidx/recyclerview/widget/GridLayoutManager;->guessMeasurement(FI)V
 
-    move v0, v4
+    move v1, v5
 
-    move v5, v0
+    move v8, v1
 
     :goto_7
-    if-ge v0, v13, :cond_11
+    if-ge v1, v13, :cond_11
 
-    iget-object v1, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
+    iget-object v2, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
 
-    aget-object v1, v1, v0
+    aget-object v2, v2, v1
 
-    const/high16 v3, 0x40000000    # 2.0f
+    const/high16 v4, 0x40000000    # 2.0f
 
-    invoke-direct {v6, v1, v3, v8}, Landroidx/recyclerview/widget/GridLayoutManager;->measureChild(Landroid/view/View;IZ)V
+    invoke-direct {v0, v2, v4, v7}, Landroidx/recyclerview/widget/GridLayoutManager;->measureChild(Landroid/view/View;IZ)V
 
-    iget-object v3, v6, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+    iget-object v4, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    invoke-virtual {v3, v1}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurement(Landroid/view/View;)I
+    invoke-virtual {v4, v2}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurement(Landroid/view/View;)I
 
-    move-result v1
+    move-result v2
 
-    if-le v1, v5, :cond_10
+    if-le v2, v8, :cond_10
 
-    move v5, v1
+    move v8, v2
 
     :cond_10
-    add-int/lit8 v0, v0, 0x1
+    add-int/lit8 v1, v1, 0x1
 
     goto :goto_7
 
     :cond_11
-    move v0, v4
+    move v1, v5
 
     :goto_8
-    if-ge v0, v13, :cond_14
+    if-ge v1, v13, :cond_14
 
-    iget-object v1, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
+    iget-object v2, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
 
-    aget-object v1, v1, v0
+    aget-object v2, v2, v1
 
-    iget-object v3, v6, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+    iget-object v4, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    invoke-virtual {v3, v1}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurement(Landroid/view/View;)I
+    invoke-virtual {v4, v2}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurement(Landroid/view/View;)I
 
-    move-result v3
+    move-result v4
 
-    if-eq v3, v5, :cond_13
+    if-eq v4, v8, :cond_13
 
-    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v3
+    move-result-object v4
 
-    check-cast v3, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;
+    check-cast v4, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;
 
-    iget-object v9, v3, Landroidx/recyclerview/widget/RecyclerView$LayoutParams;->mDecorInsets:Landroid/graphics/Rect;
+    iget-object v9, v4, Landroidx/recyclerview/widget/RecyclerView$LayoutParams;->mDecorInsets:Landroid/graphics/Rect;
 
     iget v10, v9, Landroid/graphics/Rect;->top:I
 
@@ -2098,11 +2102,11 @@
 
     add-int/2addr v10, v11
 
-    iget v11, v3, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+    iget v11, v4, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
     add-int/2addr v10, v11
 
-    iget v11, v3, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    iget v11, v4, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
     add-int/2addr v10, v11
 
@@ -2112,35 +2116,35 @@
 
     add-int/2addr v11, v9
 
-    iget v9, v3, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+    iget v9, v4, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
     add-int/2addr v11, v9
 
-    iget v9, v3, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+    iget v9, v4, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
 
     add-int/2addr v11, v9
 
-    iget v9, v3, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanIndex:I
+    iget v9, v4, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanIndex:I
 
-    iget v12, v3, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanSize:I
+    iget v12, v4, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanSize:I
 
-    invoke-virtual {v6, v9, v12}, Landroidx/recyclerview/widget/GridLayoutManager;->getSpaceForSpanRange(II)I
+    invoke-virtual {v0, v9, v12}, Landroidx/recyclerview/widget/GridLayoutManager;->getSpaceForSpanRange(II)I
 
     move-result v9
 
-    iget v12, v6, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientation:I
+    iget v12, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientation:I
 
-    if-ne v12, v8, :cond_12
+    if-ne v12, v7, :cond_12
 
-    iget v3, v3, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
+    iget v4, v4, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
 
     const/high16 v12, 0x40000000    # 2.0f
 
-    invoke-static {v9, v12, v11, v3, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildMeasureSpec(IIIIZ)I
+    invoke-static {v9, v12, v11, v4, v5}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildMeasureSpec(IIIIZ)I
 
-    move-result v3
+    move-result v4
 
-    sub-int v9, v5, v10
+    sub-int v9, v8, v10
 
     invoke-static {v9, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
@@ -2151,22 +2155,22 @@
     :cond_12
     const/high16 v12, 0x40000000    # 2.0f
 
-    sub-int v11, v5, v11
+    sub-int v11, v8, v11
 
     invoke-static {v11, v12}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
     move-result v11
 
-    iget v3, v3, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
+    iget v4, v4, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {v9, v12, v10, v3, v4}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildMeasureSpec(IIIIZ)I
+    invoke-static {v9, v12, v10, v4, v5}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildMeasureSpec(IIIIZ)I
 
     move-result v9
 
-    move v3, v11
+    move v4, v11
 
     :goto_9
-    invoke-direct {v6, v1, v3, v9, v8}, Landroidx/recyclerview/widget/GridLayoutManager;->measureChildWithDecorationsAndMargin(Landroid/view/View;IIZ)V
+    invoke-direct {v0, v2, v4, v9, v7}, Landroidx/recyclerview/widget/GridLayoutManager;->measureChildWithDecorationsAndMargin(Landroid/view/View;IIZ)V
 
     goto :goto_a
 
@@ -2174,246 +2178,232 @@
     const/high16 v12, 0x40000000    # 2.0f
 
     :goto_a
-    add-int/lit8 v0, v0, 0x1
+    add-int/lit8 v1, v1, 0x1
 
     goto :goto_8
 
     :cond_14
-    iput v5, v7, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutChunkResult;->mConsumed:I
+    iput v8, v6, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutChunkResult;->mConsumed:I
 
-    iget v0, v6, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientation:I
+    iget v1, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientation:I
 
-    const/4 v1, -0x1
+    const/4 v2, -0x1
 
-    if-ne v0, v8, :cond_16
+    if-ne v1, v7, :cond_16
 
-    iget v0, v2, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mLayoutDirection:I
+    iget v1, v3, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mLayoutDirection:I
 
-    if-ne v0, v1, :cond_15
+    if-ne v1, v2, :cond_15
 
-    iget v0, v2, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mOffset:I
+    iget v1, v3, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mOffset:I
 
-    sub-int v1, v0, v5
+    sub-int v2, v1, v8
 
     :goto_b
-    move v3, v1
+    move v4, v2
 
-    move v1, v4
+    move v2, v5
 
-    move v2, v1
+    move v3, v2
 
     goto :goto_d
 
     :cond_15
-    iget v1, v2, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mOffset:I
+    iget v2, v3, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mOffset:I
 
-    add-int v0, v1, v5
+    add-int v1, v2, v8
 
     goto :goto_b
 
     :cond_16
-    iget v0, v2, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mLayoutDirection:I
+    iget v1, v3, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mLayoutDirection:I
 
-    if-ne v0, v1, :cond_17
+    if-ne v1, v2, :cond_17
 
-    iget v0, v2, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mOffset:I
+    iget v1, v3, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mOffset:I
 
-    sub-int v1, v0, v5
+    sub-int v2, v1, v8
 
     :goto_c
+    move v3, v2
+
+    move v4, v5
+
     move v2, v1
 
-    move v3, v4
-
-    move v1, v0
-
-    move v0, v3
+    move v1, v4
 
     goto :goto_d
 
     :cond_17
-    iget v1, v2, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mOffset:I
+    iget v2, v3, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mOffset:I
 
-    add-int v0, v1, v5
+    add-int v1, v2, v8
 
     goto :goto_c
 
     :goto_d
-    move v9, v4
+    move v8, v5
 
     :goto_e
-    if-ge v9, v13, :cond_1c
+    if-ge v8, v13, :cond_1c
 
-    iget-object v4, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
+    iget-object v5, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
 
-    aget-object v10, v4, v9
+    aget-object v5, v5, v8
 
-    invoke-virtual {v10}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v5}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v4
+    move-result-object v9
 
-    move-object v11, v4
+    check-cast v9, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;
 
-    check-cast v11, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;
+    iget v10, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientation:I
 
-    iget v4, v6, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientation:I
+    if-ne v10, v7, :cond_19
 
-    if-ne v4, v8, :cond_19
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/LinearLayoutManager;->isLayoutRTL()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_18
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingLeft()I
-
-    move-result v1
-
-    iget-object v2, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mCachedBorders:[I
-
-    iget v4, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
-
-    iget v5, v11, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanIndex:I
-
-    sub-int/2addr v4, v5
-
-    aget v2, v2, v4
-
-    add-int/2addr v1, v2
-
-    iget-object v2, v6, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
-
-    invoke-virtual {v2, v10}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurementInOther(Landroid/view/View;)I
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->isLayoutRTL()Z
 
     move-result v2
 
-    sub-int v2, v1, v2
+    if-eqz v2, :cond_18
 
-    move v12, v0
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingLeft()I
 
-    move v14, v1
+    move-result v2
 
-    move v15, v2
+    iget-object v3, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mCachedBorders:[I
+
+    iget v10, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mSpanCount:I
+
+    iget v11, v9, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanIndex:I
+
+    sub-int/2addr v10, v11
+
+    aget v3, v3, v10
+
+    add-int/2addr v2, v3
+
+    iget-object v3, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+
+    invoke-virtual {v3, v5}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurementInOther(Landroid/view/View;)I
+
+    move-result v3
+
+    sub-int v3, v2, v3
 
     :goto_f
-    move/from16 v16, v3
+    move-object/from16 v16, v5
+
+    move v5, v1
+
+    move-object/from16 v1, v16
+
+    move/from16 v16, v4
+
+    move v4, v2
+
+    move v2, v3
+
+    move/from16 v3, v16
 
     goto :goto_10
 
     :cond_18
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingLeft()I
-
-    move-result v1
-
-    iget-object v2, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mCachedBorders:[I
-
-    iget v4, v11, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanIndex:I
-
-    aget v2, v2, v4
-
-    add-int/2addr v1, v2
-
-    iget-object v2, v6, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
-
-    invoke-virtual {v2, v10}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurementInOther(Landroid/view/View;)I
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingLeft()I
 
     move-result v2
 
-    add-int/2addr v2, v1
+    iget-object v3, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mCachedBorders:[I
 
-    move v12, v0
+    iget v10, v9, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanIndex:I
 
-    move v15, v1
+    aget v3, v3, v10
 
-    move v14, v2
+    add-int/2addr v3, v2
+
+    iget-object v2, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
+
+    invoke-virtual {v2, v5}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurementInOther(Landroid/view/View;)I
+
+    move-result v2
+
+    add-int/2addr v2, v3
 
     goto :goto_f
 
     :cond_19
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingTop()I
-
-    move-result v0
-
-    iget-object v3, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mCachedBorders:[I
-
-    iget v4, v11, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanIndex:I
-
-    aget v3, v3, v4
-
-    add-int/2addr v0, v3
-
-    iget-object v3, v6, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
-
-    invoke-virtual {v3, v10}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurementInOther(Landroid/view/View;)I
-
-    move-result v3
-
-    add-int/2addr v3, v0
-
-    move/from16 v16, v0
-
-    move v14, v1
-
-    move v15, v2
-
-    move v12, v3
-
-    :goto_10
-    move-object/from16 v0, p0
-
-    move-object v1, v10
-
-    move v2, v15
-
-    move/from16 v3, v16
-
-    move v4, v14
-
-    move v5, v12
-
-    invoke-virtual/range {v0 .. v5}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->layoutDecoratedWithMargins(Landroid/view/View;IIII)V
-
-    invoke-virtual {v11}, Landroidx/recyclerview/widget/RecyclerView$LayoutParams;->isItemRemoved()Z
-
-    move-result v0
-
-    if-nez v0, :cond_1a
-
-    invoke-virtual {v11}, Landroidx/recyclerview/widget/RecyclerView$LayoutParams;->isItemChanged()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1b
-
-    :cond_1a
-    iput-boolean v8, v7, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutChunkResult;->mIgnoreConsumed:Z
-
-    :cond_1b
-    iget-boolean v0, v7, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutChunkResult;->mFocusable:Z
-
-    invoke-virtual {v10}, Landroid/view/View;->hasFocusable()Z
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingTop()I
 
     move-result v1
 
-    or-int/2addr v0, v1
+    iget-object v4, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mCachedBorders:[I
 
-    iput-boolean v0, v7, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutChunkResult;->mFocusable:Z
+    iget v10, v9, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanIndex:I
 
-    add-int/lit8 v9, v9, 0x1
+    aget v4, v4, v10
 
-    move v0, v12
+    add-int/2addr v4, v1
 
-    move v1, v14
+    iget-object v1, v0, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
 
-    move v2, v15
+    invoke-virtual {v1, v5}, Landroidx/recyclerview/widget/OrientationHelper;->getDecoratedMeasurementInOther(Landroid/view/View;)I
 
-    move/from16 v3, v16
+    move-result v1
+
+    add-int/2addr v1, v4
+
+    goto :goto_f
+
+    :goto_10
+    invoke-virtual/range {v0 .. v5}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->layoutDecoratedWithMargins(Landroid/view/View;IIII)V
+
+    move/from16 v16, v5
+
+    move-object v5, v1
+
+    move/from16 v1, v16
+
+    move/from16 v16, v3
+
+    move v3, v2
+
+    move v2, v4
+
+    move/from16 v4, v16
+
+    invoke-virtual {v9}, Landroidx/recyclerview/widget/RecyclerView$LayoutParams;->isItemRemoved()Z
+
+    move-result v10
+
+    if-nez v10, :cond_1a
+
+    invoke-virtual {v9}, Landroidx/recyclerview/widget/RecyclerView$LayoutParams;->isItemChanged()Z
+
+    move-result v9
+
+    if-eqz v9, :cond_1b
+
+    :cond_1a
+    iput-boolean v7, v6, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutChunkResult;->mIgnoreConsumed:Z
+
+    :cond_1b
+    iget-boolean v9, v6, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutChunkResult;->mFocusable:Z
+
+    invoke-virtual {v5}, Landroid/view/View;->hasFocusable()Z
+
+    move-result v5
+
+    or-int/2addr v5, v9
+
+    iput-boolean v5, v6, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutChunkResult;->mFocusable:Z
+
+    add-int/lit8 v8, v8, 0x1
 
     goto/16 :goto_e
 
     :cond_1c
-    iget-object v0, v6, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
+    iget-object v0, v0, Landroidx/recyclerview/widget/GridLayoutManager;->mSet:[Landroid/view/View;
 
     const/4 v1, 0x0
 
@@ -2514,7 +2504,7 @@
 
     if-eq v7, v10, :cond_3
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
 
     move-result v7
 
@@ -2527,7 +2517,7 @@
     goto :goto_1
 
     :cond_3
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getChildCount()I
 
     move-result v7
 
@@ -2542,7 +2532,7 @@
 
     if-ne v13, v9, :cond_4
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/LinearLayoutManager;->isLayoutRTL()Z
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/LinearLayoutManager;->isLayoutRTL()Z
 
     move-result v13
 
@@ -2587,9 +2577,11 @@
 
     :cond_5
     :goto_4
-    move-object/from16 v21, v7
+    move-object/from16 v21, v4
 
-    goto/16 :goto_c
+    move-object/from16 v19, v7
+
+    goto/16 :goto_d
 
     :cond_6
     invoke-virtual {v1}, Landroid/view/View;->hasFocusable()Z
@@ -2607,19 +2599,19 @@
     :cond_7
     move-object/from16 v18, v3
 
-    move-object/from16 v21, v7
+    move-object/from16 v21, v4
 
     :cond_8
-    move/from16 v19, v8
+    move-object/from16 v19, v7
 
-    move/from16 v20, v10
+    move/from16 v20, v8
 
     :cond_9
-    move/from16 v7, v16
+    move/from16 v4, v16
 
-    move/from16 v8, v17
+    move/from16 v7, v17
 
-    goto/16 :goto_a
+    goto/16 :goto_b
 
     :cond_a
     invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
@@ -2667,16 +2659,16 @@
     if-nez v7, :cond_e
 
     :cond_d
-    move-object/from16 v21, v7
+    move-object/from16 v21, v4
 
     :goto_5
-    move/from16 v19, v8
+    move-object/from16 v19, v7
 
-    move/from16 v20, v10
+    move/from16 v20, v8
 
-    move/from16 v7, v16
+    move/from16 v4, v16
 
-    move/from16 v8, v17
+    move/from16 v7, v17
 
     goto :goto_9
 
@@ -2689,9 +2681,9 @@
 
     move-result v20
 
-    move-object/from16 v21, v7
+    move-object/from16 v21, v4
 
-    sub-int v7, v20, v19
+    sub-int v4, v20, v19
 
     invoke-virtual {v1}, Landroid/view/View;->hasFocusable()Z
 
@@ -2699,76 +2691,76 @@
 
     if-eqz v19, :cond_11
 
-    if-le v7, v8, :cond_f
+    if-le v4, v8, :cond_f
 
     :goto_6
     goto :goto_5
 
     :cond_f
-    if-ne v7, v8, :cond_8
+    if-ne v4, v8, :cond_8
 
     if-le v2, v15, :cond_10
 
-    const/4 v7, 0x1
+    const/4 v4, 0x1
 
     goto :goto_7
 
     :cond_10
-    const/4 v7, 0x0
+    const/4 v4, 0x0
 
     :goto_7
-    if-ne v13, v7, :cond_8
+    if-ne v13, v4, :cond_8
 
     goto :goto_6
 
     :cond_11
-    if-nez v4, :cond_8
+    if-nez v21, :cond_8
 
-    move/from16 v19, v8
+    move-object/from16 v19, v7
 
-    move/from16 v20, v10
+    move/from16 v20, v8
 
-    const/4 v8, 0x0
+    const/4 v7, 0x0
 
-    const/4 v10, 0x1
+    const/4 v8, 0x1
 
-    invoke-virtual {v0, v1, v8, v10}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->isViewPartiallyVisible(Landroid/view/View;ZZ)Z
+    invoke-virtual {v0, v1, v7, v8}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->isViewPartiallyVisible(Landroid/view/View;ZZ)Z
 
     move-result v22
 
     if-eqz v22, :cond_9
 
-    move/from16 v8, v17
+    move/from16 v7, v17
 
-    if-le v7, v8, :cond_12
+    if-le v4, v7, :cond_12
 
-    move/from16 v7, v16
+    move/from16 v4, v16
 
     goto :goto_9
 
     :cond_12
-    if-ne v7, v8, :cond_15
+    if-ne v4, v7, :cond_15
 
-    move/from16 v7, v16
+    move/from16 v4, v16
 
-    if-le v2, v7, :cond_13
+    if-le v2, v4, :cond_13
 
     goto :goto_8
 
     :cond_13
-    const/4 v10, 0x0
+    const/4 v8, 0x0
 
     :goto_8
-    if-ne v13, v10, :cond_16
+    if-ne v13, v8, :cond_16
 
     :goto_9
     invoke-virtual {v1}, Landroid/view/View;->hasFocusable()Z
 
-    move-result v10
+    move-result v8
 
-    if-eqz v10, :cond_14
+    if-eqz v8, :cond_14
 
-    iget v4, v9, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanIndex:I
+    iget v8, v9, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanIndex:I
 
     invoke-static {v3, v5}, Ljava/lang/Math;->min(II)I
 
@@ -2780,22 +2772,22 @@
 
     sub-int v2, v3, v2
 
-    move v15, v4
+    move/from16 v16, v4
 
-    move/from16 v16, v7
+    move/from16 v17, v7
 
-    move/from16 v17, v8
+    move v15, v8
 
-    move-object/from16 v7, v21
+    move-object/from16 v7, v19
 
     move-object v4, v1
 
     move v8, v2
 
-    goto :goto_b
+    goto :goto_c
 
     :cond_14
-    iget v7, v9, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanIndex:I
+    iget v4, v9, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->mSpanIndex:I
 
     invoke-static {v3, v5}, Ljava/lang/Math;->min(II)I
 
@@ -2807,28 +2799,31 @@
 
     sub-int v17, v3, v2
 
-    move/from16 v16, v7
-
-    move/from16 v8, v19
-
     move-object v7, v1
 
-    goto :goto_b
+    move/from16 v16, v4
+
+    :goto_a
+    move/from16 v8, v20
+
+    move-object/from16 v4, v21
+
+    goto :goto_c
 
     :cond_15
-    move/from16 v7, v16
+    move/from16 v4, v16
 
     :cond_16
-    :goto_a
-    move/from16 v16, v7
-
-    move/from16 v17, v8
-
-    move/from16 v8, v19
-
-    move-object/from16 v7, v21
-
     :goto_b
+    move/from16 v16, v4
+
+    move/from16 v17, v7
+
+    move-object/from16 v7, v19
+
+    goto :goto_a
+
+    :goto_c
     add-int/2addr v11, v12
 
     move-object/from16 v1, p3
@@ -2837,22 +2832,17 @@
 
     move-object/from16 v3, v18
 
-    move/from16 v10, v20
-
     const/4 v9, 0x1
 
     goto/16 :goto_3
 
-    :goto_c
-    if-eqz v4, :cond_17
+    :goto_d
+    if-eqz v21, :cond_17
 
-    goto :goto_d
+    return-object v21
 
     :cond_17
-    move-object/from16 v4, v21
-
-    :goto_d
-    return-object v4
+    return-object v19
 .end method
 
 .method public onInitializeAccessibilityNodeInfoForItem(Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;)V
@@ -2879,11 +2869,13 @@
 
     invoke-direct {p0, p1, p2, p3}, Landroidx/recyclerview/widget/GridLayoutManager;->getSpanGroupIndex(Landroidx/recyclerview/widget/RecyclerView$Recycler;Landroidx/recyclerview/widget/RecyclerView$State;I)I
 
-    move-result p1
+    move-result v1
 
     iget p0, p0, Landroidx/recyclerview/widget/LinearLayoutManager;->mOrientation:I
 
     if-nez p0, :cond_1
+
+    move v3, v1
 
     invoke-virtual {v0}, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->getSpanIndex()I
 
@@ -2899,20 +2891,20 @@
 
     const/4 v4, 0x1
 
-    move v3, p1
-
     invoke-static/range {v1 .. v6}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$CollectionItemInfoCompat;->obtain(IIIIZZ)Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$CollectionItemInfoCompat;
 
     move-result-object p0
 
     invoke-virtual {p4, p0}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setCollectionItemInfo(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
+    move v3, v1
+
     invoke-virtual {v0}, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->getSpanIndex()I
 
-    move-result v3
+    move-result p0
 
     invoke-virtual {v0}, Landroidx/recyclerview/widget/GridLayoutManager$LayoutParams;->getSpanSize()I
 
@@ -2924,7 +2916,7 @@
 
     const/4 v2, 0x1
 
-    move v1, p1
+    move v3, p0
 
     invoke-static/range {v1 .. v6}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$CollectionItemInfoCompat;->obtain(IIIIZZ)Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$CollectionItemInfoCompat;
 
@@ -2932,7 +2924,6 @@
 
     invoke-virtual {p4, p0}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setCollectionItemInfo(Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3205,7 +3196,7 @@
 
     const-string v0, "Span count should be at least 1. Provided "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -3264,11 +3255,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

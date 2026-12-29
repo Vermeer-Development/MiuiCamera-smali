@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<animated-selector android:height="@dimen/d64" android:width="@dimen/d64"
+<animated-selector android:height="@dimen/d68" android:width="@dimen/d68"
   xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
     <item android:state_pressed="true" android:id="@id/pressed" android:drawable="@drawable/mtrl_switch_thumb_pressed" />
     <item android:state_checked="true" android:id="@id/pj" android:drawable="@drawable/mtrl_switch_thumb_checked" />
-    <item android:id="@id/with_icon" android:drawable="@drawable/mtrl_switch_thumb_checked" app:awl="true" />
+    <item android:id="@id/with_icon" android:drawable="@drawable/mtrl_switch_thumb_checked" app:awn="true" />
     <item android:id="@id/unchecked" android:drawable="@drawable/mtrl_switch_thumb_unchecked" />
     <transition android:drawable="@drawable/mtrl_switch_thumb_pressed_checked" android:toId="@id/pj" android:fromId="@id/pressed" />
     <transition android:drawable="@drawable/mtrl_switch_thumb_pressed_checked" android:toId="@id/with_icon" android:fromId="@id/pressed" />

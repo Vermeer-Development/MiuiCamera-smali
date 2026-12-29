@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements LCf/l;
 
 
 # instance fields
@@ -11,14 +11,18 @@
 
 .field public final synthetic b:Ljava/lang/Object;
 
+.field public final synthetic c:Ljava/lang/Object;
+
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera/fragment/w;->a:I
+    iput p1, p0, Lcom/android/camera/fragment/w;->a:I
 
-    iput-object p1, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
+    iput-object p2, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
+
+    iput-object p3, p0, Lcom/android/camera/fragment/w;->c:Ljava/lang/Object;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -27,133 +31,83 @@
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 1
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     iget v0, p0, Lcom/android/camera/fragment/w;->a:I
 
     packed-switch v0, :pswitch_data_0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
+    check-cast p1, Landroid/media/MediaMetadataRetriever;
 
-    check-cast p0, Lk1/b;
+    const-string v0, "$this$config"
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    iget-object v0, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
 
-    move-result-object p0
+    check-cast v0, Landroid/app/Application;
 
-    new-instance p1, Ld1/a;
+    iget-object p0, p0, Lcom/android/camera/fragment/w;->c:Ljava/lang/Object;
 
-    const/16 v0, 0x8
+    check-cast p0, Landroid/net/Uri;
 
-    invoke-direct {p1, v0}, Ld1/a;-><init>(I)V
+    invoke-virtual {p1, v0, p0}, Landroid/media/MediaMetadataRetriever;->setDataSource(Landroid/content/Context;Landroid/net/Uri;)V
 
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
-    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    const-string p1, "M_fastMotion_"
-
-    const-string v0, "VALUE_FN_manual_adjust"
-
-    invoke-static {p1, v0, p0}, LG4/a;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
-
-    return-void
+    return-object p0
 
     :pswitch_0
-    iget-object p0, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
+    check-cast p1, LX3/s0;
 
-    check-cast p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentCosmeticMirror;
+    const-string v0, "it"
 
-    invoke-virtual {p0}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentCosmeticMirror;->Ff()V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    return-void
+    const v0, 0x7f141103
 
-    :pswitch_1
-    iget-object p0, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
+    const-string v1, "0"
 
-    check-cast p0, Lcom/xiaomi/mimoji/common/module/d;
+    invoke-interface {p1, v1, v0}, Lk2/m;->refreshFragment(Ljava/lang/String;I)V
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v0, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
 
-    invoke-static {}, LV3/B;->a()LV3/B;
+    check-cast v0, Lcom/android/camera/data/data/c;
 
-    move-result-object p0
+    invoke-virtual {v0}, Lcom/android/camera/data/data/c;->getDisplayTitleString()I
+
+    move-result v0
+
+    invoke-interface {p1, v1, v0}, Lk2/m;->refreshFragment(Ljava/lang/String;I)V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/w;->c:Ljava/lang/Object;
+
+    check-cast p0, Lkotlin/jvm/internal/z;
+
+    iget-boolean p0, p0, Lkotlin/jvm/internal/z;->a:Z
 
     if-eqz p0, :cond_0
 
-    const/4 p1, 0x1
+    const-class p0, Ld0/C0;
 
-    invoke-interface {p0, p1}, LV3/B;->i3(I)Z
+    invoke-static {p0}, LQ1/w;->b(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ld0/C0;
+
+    sget p0, Lba/f;->pref_camera_manually_exposure_value_abbr:I
+
+    invoke-interface {p1, v1, p0}, Lk2/m;->refreshFragment(Ljava/lang/String;I)V
 
     :cond_0
-    return-void
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
-    :pswitch_2
-    iget-object p0, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;
-
-    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;->Gj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_3
-    iget-object p0, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
-
-    check-cast p0, Lb0/Z;
-
-    invoke-static {p1, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->o(Landroid/view/View;Lb0/Z;)V
-
-    return-void
-
-    :pswitch_4
-    iget-object p0, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
-
-    check-cast p0, Lf0/n;
-
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->B(Lf0/n;Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_5
-    iget-object p0, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;
-
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;->Ha(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardFragment;Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_6
-    iget-object p0, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera/fragment/top/FragmentTopAlert;
-
-    invoke-static {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Ri(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/view/View;)V
-
-    return-void
-
-    :pswitch_7
-    iget-object p0, p0, Lcom/android/camera/fragment/w;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera/fragment/FragmentFilter;
-
-    invoke-static {p0}, Lcom/android/camera/fragment/FragmentFilter;->Ki(Lcom/android/camera/fragment/FragmentFilter;)V
-
-    return-void
+    return-object p0
 
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

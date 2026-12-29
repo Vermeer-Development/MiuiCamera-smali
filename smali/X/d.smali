@@ -1,41 +1,41 @@
 .class public final LX/d;
-.super Ljava/lang/Object;
+.super Lmj/g;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:I
-
-.field public static final b:I
+# instance fields
+.field public final synthetic a:LX/b;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(LX/b;)V
+    .locals 0
 
-    const-string v0, "camera_vlog_test_time"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/16 v1, 0xfa0
-
-    invoke-static {v0, v1}, Lic/f;->e(Ljava/lang/String;I)I
-
-    move-result v0
-
-    sput v0, LX/d;->a:I
-
-    sget-boolean v0, LG7/c;->i:Z
-
-    if-eqz v0, :cond_0
-
-    const/16 v0, 0x1900
-
-    goto :goto_0
-
-    :cond_0
-    const/16 v0, 0xc80
-
-    :goto_0
-    sput v0, LX/d;->b:I
+    iput-object p1, p0, LX/d;->a:LX/b;
 
     return-void
+.end method
+
+
+# virtual methods
+.method public final getInterpolation(F)F
+    .locals 1
+
+    invoke-super {p0, p1}, Lmj/g;->getInterpolation(F)F
+
+    move-result p1
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    sub-float/2addr v0, p1
+
+    iget-object p0, p0, LX/d;->a:LX/b;
+
+    iput v0, p0, LX/b;->j:F
+
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+
+    return p1
 .end method

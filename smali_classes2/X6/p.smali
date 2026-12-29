@@ -3,54 +3,42 @@
 .source "SourceFile"
 
 # interfaces
-.implements LW6/r;
 .implements Ljava/io/Serializable;
 
 
+# static fields
+.field public static final b:I
+
+
 # instance fields
-.field public final a:LT6/j;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "LT6/j<",
-            "*>;"
-        }
-    .end annotation
-.end field
+.field public final a:[LX6/b;
 
 
 # direct methods
-.method public constructor <init>(LT6/j;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "LT6/j<",
-            "*>;)V"
-        }
-    .end annotation
+.method static constructor <clinit>()V
+    .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, LX6/d;->values()[LX6/d;
 
-    iput-object p1, p0, LX6/p;->a:LT6/j;
+    move-result-object v0
+
+    array-length v0, v0
+
+    sput v0, LX6/p;->b:I
 
     return-void
 .end method
 
+.method public constructor <init>()V
+    .locals 1
 
-# virtual methods
-.method public final a(LT6/g;)Ljava/lang/Object;
-    .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            LT6/k;
-        }
-    .end annotation
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iget-object p0, p0, LX6/p;->a:LT6/j;
+    sget v0, LX6/p;->b:I
 
-    invoke-virtual {p0, p1}, LT6/j;->j(LT6/g;)Ljava/lang/Object;
+    new-array v0, v0, [LX6/b;
 
-    move-result-object p0
+    iput-object v0, p0, LX6/p;->a:[LX6/b;
 
-    return-object p0
+    return-void
 .end method

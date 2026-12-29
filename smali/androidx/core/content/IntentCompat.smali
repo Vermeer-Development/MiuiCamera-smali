@@ -73,7 +73,7 @@
 
     const/4 v2, 0x0
 
-    const-string v3, "package"
+    const-string/jumbo v3, "package"
 
     if-lt v0, v1, :cond_0
 
@@ -314,12 +314,11 @@
 
     if-eqz p1, :cond_1
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -375,12 +374,11 @@
 
     if-eqz p1, :cond_1
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 

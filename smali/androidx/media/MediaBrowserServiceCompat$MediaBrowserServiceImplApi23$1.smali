@@ -69,7 +69,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/media/MediaBrowserServiceCompat$ResultWrapper;->sendResult(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     .line 3
     :cond_0
@@ -87,7 +87,6 @@
 
     invoke-virtual {p0, v0}, Landroidx/media/MediaBrowserServiceCompat$ResultWrapper;->sendResult(Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 

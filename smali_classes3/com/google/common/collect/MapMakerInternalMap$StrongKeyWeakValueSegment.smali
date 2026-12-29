@@ -42,7 +42,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/common/collect/MapMakerInternalMap;II)V
+.method public constructor <init>(Lcom/google/common/collect/MapMakerInternalMap;I)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -52,11 +52,11 @@
             "Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueEntry<",
             "TK;TV;>;",
             "Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueSegment<",
-            "TK;TV;>;>;II)V"
+            "TK;TV;>;>;I)V"
         }
     .end annotation
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/google/common/collect/MapMakerInternalMap$Segment;-><init>(Lcom/google/common/collect/MapMakerInternalMap;II)V
+    invoke-direct {p0, p1, p2}, Lcom/google/common/collect/MapMakerInternalMap$Segment;-><init>(Lcom/google/common/collect/MapMakerInternalMap;I)V
 
     new-instance p1, Ljava/lang/ref/ReferenceQueue;
 
@@ -67,7 +67,7 @@
     return-void
 .end method
 
-.method public static synthetic access$100(Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueSegment;)Ljava/lang/ref/ReferenceQueue;
+.method public static synthetic access$500(Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueSegment;)Ljava/lang/ref/ReferenceQueue;
     .locals 0
 
     iget-object p0, p0, Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueSegment;->queueForValues:Ljava/lang/ref/ReferenceQueue;
@@ -236,11 +236,11 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueEntry;->access$600(Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueEntry;)Lcom/google/common/collect/MapMakerInternalMap$WeakValueReference;
+    invoke-static {p0}, Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueEntry;->access$400(Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueEntry;)Lcom/google/common/collect/MapMakerInternalMap$WeakValueReference;
 
     move-result-object p1
 
-    invoke-static {p0, p2}, Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueEntry;->access$602(Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueEntry;Lcom/google/common/collect/MapMakerInternalMap$WeakValueReference;)Lcom/google/common/collect/MapMakerInternalMap$WeakValueReference;
+    invoke-static {p0, p2}, Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueEntry;->access$402(Lcom/google/common/collect/MapMakerInternalMap$StrongKeyWeakValueEntry;Lcom/google/common/collect/MapMakerInternalMap$WeakValueReference;)Lcom/google/common/collect/MapMakerInternalMap$WeakValueReference;
 
     invoke-interface {p1}, Lcom/google/common/collect/MapMakerInternalMap$WeakValueReference;->clear()V
 

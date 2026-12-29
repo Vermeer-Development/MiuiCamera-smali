@@ -205,7 +205,9 @@
 
     if-eqz p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1
@@ -300,17 +302,15 @@
 .end method
 
 .method public final expandActionView()Z
-    .locals 2
+    .locals 1
 
     invoke-virtual {p0}, Lmiuix/appcompat/view/menu/MenuItemImpl;->b()Z
 
     move-result v0
 
-    const/4 v1, 0x0
-
     if-nez v0, :cond_0
 
-    return v1
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lmiuix/appcompat/view/menu/MenuItemImpl;->B:Landroid/view/MenuItem$OnActionExpandListener;
@@ -323,13 +323,16 @@
 
     if-eqz v0, :cond_1
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_1
-    return v1
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_2
-    :goto_0
+    :goto_1
     iget-object v0, p0, Lmiuix/appcompat/view/menu/MenuItemImpl;->n:Lmiuix/appcompat/view/menu/MenuBuilder;
 
     invoke-virtual {v0, p0}, Lmiuix/appcompat/view/menu/MenuBuilder;->e(Lmiuix/appcompat/view/menu/MenuItemImpl;)Z
@@ -598,13 +601,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public final isChecked()Z
@@ -620,12 +622,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -640,12 +641,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -680,7 +680,7 @@
 
     if-eqz p0, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -692,7 +692,7 @@
 
     if-nez p0, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1
@@ -711,12 +711,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -727,7 +726,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     iget p0, p0, Lmiuix/appcompat/view/menu/MenuItemImpl;->x:I
 
@@ -735,13 +734,18 @@
 
     and-int/2addr p0, v0
 
-    if-ne p0, v0, :cond_1
+    if-ne p0, v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    return v0
 
     :cond_1
-    return v0
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public final setActionProvider(Landroid/view/ActionProvider;)Landroid/view/MenuItem;
@@ -1444,11 +1448,10 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method

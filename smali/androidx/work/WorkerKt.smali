@@ -15,7 +15,7 @@
         "block",
         "Lcom/google/common/util/concurrent/ListenableFuture;",
         "future",
-        "(Ljava/util/concurrent/Executor;Lzf/a;)Lcom/google/common/util/concurrent/ListenableFuture;",
+        "(Ljava/util/concurrent/Executor;LCf/a;)Lcom/google/common/util/concurrent/ListenableFuture;",
         "work-runtime_release"
     }
     k = 0x2
@@ -29,18 +29,18 @@
 
 
 # direct methods
-.method public static synthetic a(Ljava/util/concurrent/atomic/AtomicBoolean;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;Lzf/a;)V
+.method public static synthetic a(Ljava/util/concurrent/atomic/AtomicBoolean;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;LCf/a;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Landroidx/work/WorkerKt;->future$lambda$2$lambda$1(Ljava/util/concurrent/atomic/AtomicBoolean;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;Lzf/a;)V
+    invoke-static {p0, p1, p2}, Landroidx/work/WorkerKt;->future$lambda$2$lambda$1(Ljava/util/concurrent/atomic/AtomicBoolean;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;LCf/a;)V
 
     return-void
 .end method
 
-.method public static final synthetic access$future(Ljava/util/concurrent/Executor;Lzf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
+.method public static final synthetic access$future(Ljava/util/concurrent/Executor;LCf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
     .locals 0
 
-    invoke-static {p0, p1}, Landroidx/work/WorkerKt;->future(Ljava/util/concurrent/Executor;Lzf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {p0, p1}, Landroidx/work/WorkerKt;->future(Ljava/util/concurrent/Executor;LCf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 
@@ -55,36 +55,34 @@
     return-void
 .end method
 
-.method public static synthetic c(Ljava/util/concurrent/Executor;Lzf/a;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Lkf/A;
+.method public static synthetic c(Ljava/util/concurrent/Executor;LCf/a;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Lnf/x;
     .locals 0
 
-    invoke-static {p0, p1, p2}, Landroidx/work/WorkerKt;->future$lambda$2(Ljava/util/concurrent/Executor;Lzf/a;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Lkf/A;
+    invoke-static {p0, p1, p2}, Landroidx/work/WorkerKt;->future$lambda$2(Ljava/util/concurrent/Executor;LCf/a;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static final future(Ljava/util/concurrent/Executor;Lzf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
-    .locals 2
+.method private static final future(Ljava/util/concurrent/Executor;LCf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
             "Ljava/util/concurrent/Executor;",
-            "Lzf/a<",
+            "LCf/a<",
             "+TT;>;)",
             "Lcom/google/common/util/concurrent/ListenableFuture<",
             "TT;>;"
         }
     .end annotation
 
-    new-instance v0, Landroidx/work/d;
+    new-instance v0, LAc/G;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1, p0, p1}, Landroidx/work/d;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, p0, p1}, LAc/G;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-static {v0}, Landroidx/concurrent/futures/CallbackToFutureAdapter;->getFuture(Landroidx/concurrent/futures/CallbackToFutureAdapter$Resolver;)Lcom/google/common/util/concurrent/ListenableFuture;
 
@@ -97,7 +95,7 @@
     return-object p0
 .end method
 
-.method private static final future$lambda$2(Ljava/util/concurrent/Executor;Lzf/a;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Lkf/A;
+.method private static final future$lambda$2(Ljava/util/concurrent/Executor;LCf/a;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)Lnf/x;
     .locals 3
 
     const-string v0, "it"
@@ -110,25 +108,25 @@
 
     invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
 
-    new-instance v1, LA3/L0;
+    new-instance v1, LC/k1;
 
-    const/16 v2, 0xb
+    const/16 v2, 0xa
 
-    invoke-direct {v1, v0, v2}, LA3/L0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, v2}, LC/k1;-><init>(Ljava/lang/Object;I)V
 
     sget-object v2, Landroidx/work/DirectExecutor;->INSTANCE:Landroidx/work/DirectExecutor;
 
     invoke-virtual {p2, v1, v2}, Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;->addCancellationListener(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
 
-    new-instance v1, LAb/B;
+    new-instance v1, Landroidx/work/c;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x0
 
-    invoke-direct {v1, v2, v0, p2, p1}, LAb/B;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p2, p1}, Landroidx/work/c;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {p0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -143,7 +141,7 @@
     return-void
 .end method
 
-.method private static final future$lambda$2$lambda$1(Ljava/util/concurrent/atomic/AtomicBoolean;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;Lzf/a;)V
+.method private static final future$lambda$2$lambda$1(Ljava/util/concurrent/atomic/AtomicBoolean;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;LCf/a;)V
     .locals 0
 
     invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
@@ -152,11 +150,11 @@
 
     if-eqz p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     :try_start_0
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -164,7 +162,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0

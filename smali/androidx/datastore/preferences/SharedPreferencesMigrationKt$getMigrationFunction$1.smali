@@ -1,14 +1,14 @@
 .class final Landroidx/datastore/preferences/SharedPreferencesMigrationKt$getMigrationFunction$1;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/q;
+.implements LCf/q;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/datastore/preferences/SharedPreferencesMigrationKt;->getMigrationFunction()Lzf/q;
+    value = Landroidx/datastore/preferences/SharedPreferencesMigrationKt;->getMigrationFunction()LCf/q;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,11 +18,11 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/q<",
+        "Ltf/i;",
+        "LCf/q<",
         "Landroidx/datastore/migrations/SharedPreferencesView;",
         "Landroidx/datastore/preferences/core/Preferences;",
-        "Lof/e<",
+        "Lrf/e<",
         "-",
         "Landroidx/datastore/preferences/core/Preferences;",
         ">;",
@@ -51,7 +51,7 @@
     xi = 0x30
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.datastore.preferences.SharedPreferencesMigrationKt$getMigrationFunction$1"
     f = "SharedPreferencesMigration.android.kt"
     l = {}
@@ -68,12 +68,12 @@
 
 
 # direct methods
-.method public constructor <init>(Lof/e;)V
+.method public constructor <init>(Lrf/e;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/preferences/SharedPreferencesMigrationKt$getMigrationFunction$1;",
             ">;)V"
@@ -82,21 +82,21 @@
 
     const/4 v0, 0x3
 
-    invoke-direct {p0, v0, p1}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, v0, p1}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Landroidx/datastore/migrations/SharedPreferencesView;Landroidx/datastore/preferences/core/Preferences;Lof/e;)Ljava/lang/Object;
+.method public final invoke(Landroidx/datastore/migrations/SharedPreferencesView;Landroidx/datastore/preferences/core/Preferences;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/datastore/migrations/SharedPreferencesView;",
             "Landroidx/datastore/preferences/core/Preferences;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/preferences/core/Preferences;",
             ">;)",
@@ -107,13 +107,13 @@
     .line 1
     new-instance p0, Landroidx/datastore/preferences/SharedPreferencesMigrationKt$getMigrationFunction$1;
 
-    invoke-direct {p0, p3}, Landroidx/datastore/preferences/SharedPreferencesMigrationKt$getMigrationFunction$1;-><init>(Lof/e;)V
+    invoke-direct {p0, p3}, Landroidx/datastore/preferences/SharedPreferencesMigrationKt$getMigrationFunction$1;-><init>(Lrf/e;)V
 
     iput-object p1, p0, Landroidx/datastore/preferences/SharedPreferencesMigrationKt$getMigrationFunction$1;->L$0:Ljava/lang/Object;
 
     iput-object p2, p0, Landroidx/datastore/preferences/SharedPreferencesMigrationKt$getMigrationFunction$1;->L$1:Ljava/lang/Object;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/SharedPreferencesMigrationKt$getMigrationFunction$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -130,9 +130,9 @@
 
     check-cast p2, Landroidx/datastore/preferences/core/Preferences;
 
-    check-cast p3, Lof/e;
+    check-cast p3, Lrf/e;
 
-    invoke-virtual {p0, p1, p2, p3}, Landroidx/datastore/preferences/SharedPreferencesMigrationKt$getMigrationFunction$1;->invoke(Landroidx/datastore/migrations/SharedPreferencesView;Landroidx/datastore/preferences/core/Preferences;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2, p3}, Landroidx/datastore/preferences/SharedPreferencesMigrationKt$getMigrationFunction$1;->invoke(Landroidx/datastore/migrations/SharedPreferencesView;Landroidx/datastore/preferences/core/Preferences;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -142,13 +142,13 @@
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 4
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v0, p0, Landroidx/datastore/preferences/SharedPreferencesMigrationKt$getMigrationFunction$1;->label:I
 
     if-nez v0, :cond_a
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object p1, p0, Landroidx/datastore/preferences/SharedPreferencesMigrationKt$getMigrationFunction$1;->L$0:Ljava/lang/Object;
 
@@ -170,7 +170,7 @@
 
     const/16 v2, 0xa
 
-    invoke-static {v0, v2}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v0, v2}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v2
 

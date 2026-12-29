@@ -63,7 +63,7 @@
 .method public constructor <init>(Landroidx/fragment/app/SpecialEffectsController$Operation;ZZ)V
     .locals 2
 
-    const-string v0, "operation"
+    const-string/jumbo v0, "operation"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -356,7 +356,7 @@
     :goto_0
     if-nez v0, :cond_2
 
-    move-object v0, v1
+    return-object v1
 
     :cond_2
     return-object v0
@@ -387,12 +387,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

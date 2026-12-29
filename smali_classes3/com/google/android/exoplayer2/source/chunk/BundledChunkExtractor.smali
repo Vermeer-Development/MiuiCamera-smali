@@ -56,11 +56,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LA/c0;
+    new-instance v0, LC/T1;
 
-    const/16 v1, 0x12
+    const/16 v1, 0x10
 
-    invoke-direct {v0, v1}, LA/c0;-><init>(I)V
+    invoke-direct {v0, v1}, LC/T1;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/source/chunk/BundledChunkExtractor;->FACTORY:Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor$Factory;
 
@@ -149,19 +149,19 @@
     goto :goto_0
 
     :goto_1
-    new-instance p2, Lcom/google/android/exoplayer2/extractor/mp4/FragmentedMp4Extractor;
+    new-instance v0, Lcom/google/android/exoplayer2/extractor/mp4/FragmentedMp4Extractor;
 
     const/4 v2, 0x0
 
     const/4 v3, 0x0
-
-    move-object v0, p2
 
     move-object v4, p3
 
     move-object v5, p4
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/extractor/mp4/FragmentedMp4Extractor;-><init>(ILcom/google/android/exoplayer2/util/TimestampAdjuster;Lcom/google/android/exoplayer2/extractor/mp4/Track;Ljava/util/List;Lcom/google/android/exoplayer2/extractor/TrackOutput;)V
+
+    move-object p2, v0
 
     :goto_2
     new-instance p3, Lcom/google/android/exoplayer2/source/chunk/BundledChunkExtractor;
@@ -236,12 +236,11 @@
 
     check-cast p0, Lcom/google/android/exoplayer2/extractor/ChunkIndex;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -291,7 +290,7 @@
 
     iput-boolean p1, p0, Lcom/google/android/exoplayer2/source/chunk/BundledChunkExtractor;->extractorInitialized:Z
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object v0, p0, Lcom/google/android/exoplayer2/source/chunk/BundledChunkExtractor;->extractor:Lcom/google/android/exoplayer2/extractor/Extractor;
@@ -331,7 +330,6 @@
     goto :goto_0
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
@@ -369,7 +367,7 @@
 
     if-nez p0, :cond_1
 
-    move p1, v0
+    return v0
 
     :cond_1
     return p1

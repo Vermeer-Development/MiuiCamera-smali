@@ -28,17 +28,17 @@
 
 .field public j:Landroid/media/MediaPlayer;
 
-.field public k:Ls2/g;
+.field public k:Lu2/g;
 
 .field public l:Z
 
 .field public final m:Lio/reactivex/disposables/CompositeDisposable;
 
-.field public n:Ls2/i;
+.field public n:Lu2/j;
 
 .field public o:Lcom/android/camera/fragment/music/MusicAdapter;
 
-.field public p:Ls2/g;
+.field public p:Lu2/g;
 
 .field public q:Landroid/media/AudioManager;
 
@@ -80,7 +80,240 @@
 
 
 # virtual methods
-.method public final Ha()V
+.method public final Ga(Lu2/g;)V
+    .locals 5
+
+    iget-object v0, p1, Lu2/g;->g:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    iget-boolean v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->l:Z
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->q:Landroid/media/AudioManager;
+
+    if-nez v1, :cond_1
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const-string v2, "audio"
+
+    invoke-virtual {v1, v2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/media/AudioManager;
+
+    iput-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->q:Landroid/media/AudioManager;
+
+    :cond_1
+    iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->q:Landroid/media/AudioManager;
+
+    iget-object v2, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->t:Lcom/android/camera/fragment/music/FragmentLiveMusicPager$a;
+
+    const/4 v3, 0x3
+
+    const/4 v4, 0x1
+
+    invoke-virtual {v1, v2, v3, v4}, Landroid/media/AudioManager;->requestAudioFocus(Landroid/media/AudioManager$OnAudioFocusChangeListener;II)I
+
+    iput-boolean v4, p1, Lu2/g;->k:Z
+
+    iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_2
+
+    iget-object v3, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Lu2/g;
+
+    if-eqz v3, :cond_2
+
+    invoke-virtual {v1}, Landroid/media/MediaPlayer;->stop()V
+
+    iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    invoke-virtual {v1}, Landroid/media/MediaPlayer;->reset()V
+
+    iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Lu2/g;
+
+    iput-boolean v2, v1, Lu2/g;->j:Z
+
+    :cond_2
+    iput-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Lu2/g;
+
+    :try_start_0
+    iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    invoke-virtual {v1, v0}, Landroid/media/MediaPlayer;->setDataSource(Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    invoke-virtual {v0}, Landroid/media/MediaPlayer;->prepareAsync()V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    new-instance v1, Lcom/android/camera/fragment/music/FragmentLiveMusicPager$b;
+
+    invoke-direct {v1, p0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager$b;-><init>(Lcom/android/camera/fragment/music/FragmentLiveMusicPager;)V
+
+    invoke-virtual {v0, v1}, Landroid/media/MediaPlayer;->setOnPreparedListener(Landroid/media/MediaPlayer$OnPreparedListener;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    new-instance v1, Lu2/b;
+
+    invoke-direct {v1, p0}, Lu2/b;-><init>(Lcom/android/camera/fragment/music/FragmentLiveMusicPager;)V
+
+    invoke-virtual {v0, v1}, Landroid/media/MediaPlayer;->setOnSeekCompleteListener(Landroid/media/MediaPlayer$OnSeekCompleteListener;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    new-instance v1, Lu2/c;
+
+    invoke-direct {v1, p0, p1}, Lu2/c;-><init>(Lcom/android/camera/fragment/music/FragmentLiveMusicPager;Lu2/g;)V
+
+    invoke-virtual {v0, v1}, Landroid/media/MediaPlayer;->setOnCompletionListener(Landroid/media/MediaPlayer$OnCompletionListener;)V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception p0
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v0, "mediaplayer play failed "
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p0, p1}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array p1, v2, [Ljava/lang/Object;
+
+    const-string v0, "FragmentLiveMusicPager"
+
+    invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_3
+    :goto_0
+    return-void
+.end method
+
+.method public final Jb(Lu2/g;)V
+    .locals 5
+
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Lu2/g;
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    invoke-virtual {v0}, Landroid/media/MediaPlayer;->isPlaying()Z
+
+    move-result v0
+
+    const-string v2, "FragmentLiveMusicPager"
+
+    if-eqz v0, :cond_1
+
+    const-string v0, "startPlayOrStopMusic: stop"
+
+    invoke-static {v2, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    invoke-virtual {v0}, Landroid/media/MediaPlayer;->pause()V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Lu2/j;
+
+    iget-wide v1, v0, Lu2/j;->a:J
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v1, v1, v3
+
+    if-eqz v1, :cond_0
+
+    iput-wide v3, v0, Lu2/j;->a:J
+
+    :cond_0
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->V9(Lu2/g;)V
+
+    return-void
+
+    :cond_1
+    const-string v0, "startPlayOrStopMusic: play"
+
+    invoke-static {v2, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Lu2/j;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    iput-wide v2, v0, Lu2/j;->a:J
+
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    invoke-virtual {v0}, Landroid/media/MediaPlayer;->start()V
+
+    if-eqz p1, :cond_3
+
+    iput-boolean v1, p1, Lu2/g;->j:Z
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p1, Lu2/g;->k:Z
+
+    iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->o:Lcom/android/camera/fragment/music/MusicAdapter;
+
+    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    return-void
+
+    :cond_2
+    iput-boolean v1, p1, Lu2/g;->k:Z
+
+    iget-object v0, p1, Lu2/g;->g:Ljava/lang/String;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Ga(Lu2/g;)V
+
+    :cond_3
+    return-void
+.end method
+
+.method public final Na()V
     .locals 3
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -127,7 +360,162 @@
     return-void
 .end method
 
-.method public final J9(Ls2/g;)V
+.method public final Nb(Lu2/g;I)V
+    .locals 6
+
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->e:Lcom/android/camera/fragment/music/FragmentLiveMusicCut;
+
+    iput p2, v0, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->o:I
+
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Lu2/g;
+
+    if-eqz v0, :cond_4
+
+    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_4
+
+    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    invoke-virtual {p1}, Landroid/media/MediaPlayer;->isPlaying()Z
+
+    move-result p1
+
+    const-wide/16 v0, 0x0
+
+    const/4 v2, 0x1
+
+    const-string v3, "FragmentLiveMusicPager"
+
+    const/4 v4, 0x0
+
+    if-eq p2, v2, :cond_3
+
+    const/4 v5, 0x2
+
+    if-eq p2, v5, :cond_1
+
+    const/4 v0, 0x3
+
+    if-eq p2, v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    if-eqz p1, :cond_5
+
+    const-string p1, "startPlayOrStopMusicByTime: pause"
+
+    new-array p2, v4, [Ljava/lang/Object;
+
+    invoke-static {v3, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Lu2/j;
+
+    invoke-virtual {p1}, Lu2/j;->a()V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    invoke-virtual {p1}, Landroid/media/MediaPlayer;->pause()V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->e:Lcom/android/camera/fragment/music/FragmentLiveMusicCut;
+
+    invoke-virtual {p0, v4}, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->r(Z)V
+
+    return-void
+
+    :cond_1
+    if-nez p1, :cond_5
+
+    const-string p1, "startPlayOrStopMusicByTime: play"
+
+    new-array p2, v4, [Ljava/lang/Object;
+
+    invoke-static {v3, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Lu2/j;
+
+    iget-wide v3, p1, Lu2/j;->f:J
+
+    cmp-long p2, v3, v0
+
+    if-nez p2, :cond_2
+
+    iget-wide p1, p1, Lu2/j;->c:J
+
+    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->hb(J)V
+
+    return-void
+
+    :cond_2
+    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    invoke-virtual {p1}, Landroid/media/MediaPlayer;->start()V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->mc()V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->e:Lcom/android/camera/fragment/music/FragmentLiveMusicCut;
+
+    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->r(Z)V
+
+    return-void
+
+    :cond_3
+    const-string p1, "startPlayOrStopMusicByTime: stop"
+
+    new-array p2, v4, [Ljava/lang/Object;
+
+    invoke-static {v3, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Lu2/j;
+
+    invoke-virtual {p1}, Lu2/j;->a()V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Lu2/j;
+
+    iput-wide v0, p1, Lu2/j;->f:J
+
+    iput-boolean v4, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->f:Z
+
+    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    invoke-virtual {p1}, Landroid/media/MediaPlayer;->stop()V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+
+    invoke-virtual {p1}, Landroid/media/MediaPlayer;->reset()V
+
+    const/4 p1, 0x0
+
+    iput-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Lu2/g;
+
+    iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->e:Lcom/android/camera/fragment/music/FragmentLiveMusicCut;
+
+    invoke-virtual {p0, v4}, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->r(Z)V
+
+    return-void
+
+    :cond_4
+    if-eqz p1, :cond_5
+
+    iget-object p2, p1, Lu2/g;->g:Ljava/lang/String;
+
+    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_5
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Ga(Lu2/g;)V
+
+    :cond_5
+    :goto_0
+    return-void
+.end method
+
+.method public final V9(Lu2/g;)V
     .locals 1
 
     iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->d:Landroid/widget/ImageView;
@@ -136,7 +524,7 @@
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p1, Ls2/g;->j:Z
+    iput-boolean v0, p1, Lu2/g;->j:Z
 
     iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->o:Lcom/android/camera/fragment/music/MusicAdapter;
 
@@ -146,61 +534,7 @@
     return-void
 .end method
 
-.method public final Jb()V
-    .locals 6
-
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Ls2/i;
-
-    new-instance v1, Ls2/e;
-
-    invoke-direct {v1, p0}, Ls2/e;-><init>(Lcom/android/camera/fragment/music/FragmentLiveMusicPager;)V
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    new-instance p0, Ljava/util/Timer;
-
-    invoke-direct {p0}, Ljava/util/Timer;-><init>()V
-
-    iput-object p0, v0, Ls2/i;->b:Ljava/util/Timer;
-
-    iget-wide v2, v0, Ls2/i;->f:J
-
-    iget-wide v4, v0, Ls2/i;->d:J
-
-    sub-long v2, v4, v2
-
-    invoke-virtual {p0, v1, v2, v3}, Ljava/util/Timer;->schedule(Ljava/util/TimerTask;J)V
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v1
-
-    iput-wide v1, v0, Ls2/i;->e:J
-
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    const-string/jumbo v1, "startTimer remainingTime="
-
-    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-wide v0, v0, Ls2/i;->f:J
-
-    invoke-static {v4, v5, v0, v1, p0}, LA/S;->f(JJLjava/lang/StringBuilder;)Ljava/lang/String;
-
-    move-result-object p0
-
-    const/4 v0, 0x0
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    const-string v1, "MusicOperation"
-
-    invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public final Qa(Ls2/g;)V
+.method public final ab(Lu2/g;)V
     .locals 7
 
     iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
@@ -223,7 +557,7 @@
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p1, Ls2/g;->j:Z
+    iput-boolean v0, p1, Lu2/g;->j:Z
 
     iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->o:Lcom/android/camera/fragment/music/MusicAdapter;
 
@@ -232,15 +566,15 @@
     invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
     :cond_0
-    iget-object v0, p1, Ls2/g;->g:Ljava/lang/String;
+    iget-object v0, p1, Lu2/g;->g:Ljava/lang/String;
 
-    invoke-static {v0}, LFa/b;->i(Ljava/lang/String;)Z
+    invoke-static {v0}, LC/F;->k(Ljava/lang/String;)Z
 
     move-result v0
 
     if-eqz v0, :cond_4
 
-    iget-wide v5, p1, Ls2/g;->e:J
+    iget-wide v5, p1, Lu2/g;->e:J
 
     const-wide/16 v0, 0x3a98
 
@@ -254,67 +588,72 @@
 
     move-object v2, p1
 
-    invoke-virtual/range {v1 .. v6}, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->q(Ls2/g;JJ)Ls2/g;
+    invoke-virtual/range {v1 .. v6}, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->q(Lu2/g;JJ)Lu2/g;
+
+    goto :goto_0
 
     :cond_1
-    iget-object v0, p1, Ls2/g;->g:Ljava/lang/String;
+    move-object v2, p1
 
-    sget-object v1, LS3/g$a;->a:LS3/g;
+    :goto_0
+    iget-object p1, v2, Lu2/g;->g:Ljava/lang/String;
 
-    const-class v2, LV3/j0;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    invoke-virtual {v1, v2}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    const-class v1, LX3/j0;
 
-    move-result-object v1
+    invoke-virtual {v0, v1}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
 
-    check-cast v1, LV3/j0;
+    move-result-object v0
 
-    if-eqz v1, :cond_2
+    check-cast v0, LX3/j0;
 
-    invoke-interface {v1, v0}, LV3/j0;->I9(Ljava/lang/String;)V
+    if-eqz v0, :cond_2
+
+    invoke-interface {v0, p1}, LX3/j0;->F9(Ljava/lang/String;)V
 
     :cond_2
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v1, v2, Lu2/g;->b:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "-"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, v2, Lu2/g;->a:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
     new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v3, "onMusicSelectedToUse: musicHint="
 
-    iget-object v2, p1, Ls2/g;->b:Ljava/lang/String;
+    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v2, "-"
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v2, p1, Ls2/g;->a:Ljava/lang/String;
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
 
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    const-string v3, "onMusicSelectedToUse: musicHint="
-
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
     const-string v3, "FragmentLiveMusicPager"
 
-    invoke-static {v3, v2}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-wide v2, p1, Ls2/g;->e:J
+    iget-wide v1, v2, Lu2/g;->e:J
 
-    invoke-static {v2, v3, v0, v1}, Lcom/android/camera/data/data/w;->e(JLjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2, p1, v0}, Lcom/android/camera/data/data/w;->e(JLjava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/h1;->a()LV3/h1;
+    invoke-static {}, LX3/h1;->a()LX3/h1;
 
     move-result-object p1
 
@@ -326,7 +665,7 @@
 
     move-result-object v0
 
-    invoke-interface {p1, v0}, LV3/h1;->updateConfigItem([I)V
+    invoke-interface {p1, v0}, LX3/h1;->updateConfigItem([I)V
 
     :cond_3
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
@@ -341,140 +680,7 @@
     return-void
 .end method
 
-.method public final X9(Ls2/g;)V
-    .locals 5
-
-    iget-object v0, p1, Ls2/g;->g:Ljava/lang/String;
-
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_3
-
-    iget-boolean v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->l:Z
-
-    if-eqz v1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->q:Landroid/media/AudioManager;
-
-    if-nez v1, :cond_1
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v1
-
-    const-string v2, "audio"
-
-    invoke-virtual {v1, v2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/media/AudioManager;
-
-    iput-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->q:Landroid/media/AudioManager;
-
-    :cond_1
-    iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->q:Landroid/media/AudioManager;
-
-    iget-object v2, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->t:Lcom/android/camera/fragment/music/FragmentLiveMusicPager$a;
-
-    const/4 v3, 0x3
-
-    const/4 v4, 0x1
-
-    invoke-virtual {v1, v2, v3, v4}, Landroid/media/AudioManager;->requestAudioFocus(Landroid/media/AudioManager$OnAudioFocusChangeListener;II)I
-
-    iput-boolean v4, p1, Ls2/g;->k:Z
-
-    iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    const/4 v2, 0x0
-
-    if-eqz v1, :cond_2
-
-    iget-object v3, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Ls2/g;
-
-    if-eqz v3, :cond_2
-
-    invoke-virtual {v1}, Landroid/media/MediaPlayer;->stop()V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    invoke-virtual {v1}, Landroid/media/MediaPlayer;->reset()V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Ls2/g;
-
-    iput-boolean v2, v1, Ls2/g;->j:Z
-
-    :cond_2
-    iput-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Ls2/g;
-
-    :try_start_0
-    iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    invoke-virtual {v1, v0}, Landroid/media/MediaPlayer;->setDataSource(Ljava/lang/String;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    invoke-virtual {v0}, Landroid/media/MediaPlayer;->prepareAsync()V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    new-instance v1, Lcom/android/camera/fragment/music/FragmentLiveMusicPager$b;
-
-    invoke-direct {v1, p0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager$b;-><init>(Lcom/android/camera/fragment/music/FragmentLiveMusicPager;)V
-
-    invoke-virtual {v0, v1}, Landroid/media/MediaPlayer;->setOnPreparedListener(Landroid/media/MediaPlayer$OnPreparedListener;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    new-instance v1, Ls2/b;
-
-    invoke-direct {v1, p0}, Ls2/b;-><init>(Lcom/android/camera/fragment/music/FragmentLiveMusicPager;)V
-
-    invoke-virtual {v0, v1}, Landroid/media/MediaPlayer;->setOnSeekCompleteListener(Landroid/media/MediaPlayer$OnSeekCompleteListener;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    new-instance v1, Ls2/c;
-
-    invoke-direct {v1, p0, p1}, Ls2/c;-><init>(Lcom/android/camera/fragment/music/FragmentLiveMusicPager;Ls2/g;)V
-
-    invoke-virtual {v0, v1}, Landroid/media/MediaPlayer;->setOnCompletionListener(Landroid/media/MediaPlayer$OnCompletionListener;)V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    const-string v0, "mediaplayer play failed "
-
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-static {p0, p1}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
-
-    move-result-object p0
-
-    new-array p1, v2, [Ljava/lang/Object;
-
-    const-string v0, "FragmentLiveMusicPager"
-
-    invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_3
-    :goto_0
-    return-void
-.end method
-
-.method public final bb(J)V
+.method public final hb(J)V
     .locals 3
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -509,13 +715,13 @@
 
     invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Ls2/i;
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Lu2/j;
 
-    iput-wide p1, v0, Ls2/i;->c:J
+    iput-wide p1, v0, Lu2/j;->c:J
 
     const-wide/16 v1, 0x0
 
-    iput-wide v1, v0, Ls2/i;->f:J
+    iput-wide v1, v0, Lu2/j;->f:J
 
     iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
 
@@ -532,261 +738,57 @@
     return-void
 .end method
 
-.method public final ib(Ls2/g;)V
-    .locals 5
+.method public final mc()V
+    .locals 6
 
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Ls2/g;
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Lu2/j;
 
-    const/4 v1, 0x1
+    new-instance v1, Lu2/d;
 
-    if-eqz v0, :cond_3
-
-    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_3
-
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    invoke-virtual {v0}, Landroid/media/MediaPlayer;->isPlaying()Z
-
-    move-result v0
-
-    const-string v2, "FragmentLiveMusicPager"
-
-    if-eqz v0, :cond_1
-
-    const-string/jumbo v0, "startPlayOrStopMusic: stop"
-
-    invoke-static {v2, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    invoke-virtual {v0}, Landroid/media/MediaPlayer;->pause()V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Ls2/i;
-
-    iget-wide v1, v0, Ls2/i;->a:J
-
-    const-wide/16 v3, 0x0
-
-    cmp-long v1, v1, v3
-
-    if-eqz v1, :cond_0
-
-    iput-wide v3, v0, Ls2/i;->a:J
-
-    :cond_0
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->J9(Ls2/g;)V
-
-    goto :goto_0
-
-    :cond_1
-    const-string/jumbo v0, "startPlayOrStopMusic: play"
-
-    invoke-static {v2, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Ls2/i;
+    invoke-direct {v1, p0}, Lu2/d;-><init>(Lcom/android/camera/fragment/music/FragmentLiveMusicPager;)V
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    new-instance p0, Ljava/util/Timer;
+
+    invoke-direct {p0}, Ljava/util/Timer;-><init>()V
+
+    iput-object p0, v0, Lu2/j;->b:Ljava/util/Timer;
+
+    iget-wide v2, v0, Lu2/j;->f:J
+
+    iget-wide v4, v0, Lu2/j;->d:J
+
+    sub-long v2, v4, v2
+
+    invoke-virtual {p0, v1, v2, v3}, Ljava/util/Timer;->schedule(Ljava/util/TimerTask;J)V
+
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v2
+    move-result-wide v1
 
-    iput-wide v2, v0, Ls2/i;->a:J
+    iput-wide v1, v0, Lu2/j;->e:J
 
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
+    new-instance p0, Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Landroid/media/MediaPlayer;->start()V
+    const-string v1, "startTimer remainingTime="
 
-    if-eqz p1, :cond_2
+    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iput-boolean v1, p1, Ls2/g;->j:Z
+    iget-wide v0, v0, Lu2/j;->f:J
+
+    invoke-static {v4, v5, v0, v1, p0}, LC/H;->h(JJLjava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object p0
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p1, Ls2/g;->k:Z
+    new-array v0, v0, [Ljava/lang/Object;
 
-    iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->o:Lcom/android/camera/fragment/music/MusicAdapter;
+    const-string v1, "MusicOperation"
 
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+    invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :cond_2
-    :goto_0
-    return-void
-
-    :cond_3
-    iput-boolean v1, p1, Ls2/g;->k:Z
-
-    iget-object v0, p1, Ls2/g;->g:Ljava/lang/String;
-
-    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_4
-
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->X9(Ls2/g;)V
-
-    :cond_4
-    return-void
-.end method
-
-.method public final jb(Ls2/g;I)V
-    .locals 6
-
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->e:Lcom/android/camera/fragment/music/FragmentLiveMusicCut;
-
-    iput p2, v0, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->o:I
-
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Ls2/g;
-
-    if-eqz v0, :cond_5
-
-    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_5
-
-    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    invoke-virtual {p1}, Landroid/media/MediaPlayer;->isPlaying()Z
-
-    move-result p1
-
-    const-wide/16 v0, 0x0
-
-    const/4 v2, 0x1
-
-    const-string v3, "FragmentLiveMusicPager"
-
-    const/4 v4, 0x0
-
-    if-eq p2, v2, :cond_3
-
-    const/4 v5, 0x2
-
-    if-eq p2, v5, :cond_1
-
-    const/4 v0, 0x3
-
-    if-eq p2, v0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    if-eqz p1, :cond_4
-
-    const-string/jumbo p1, "startPlayOrStopMusicByTime: pause"
-
-    new-array p2, v4, [Ljava/lang/Object;
-
-    invoke-static {v3, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Ls2/i;
-
-    invoke-virtual {p1}, Ls2/i;->a()V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    invoke-virtual {p1}, Landroid/media/MediaPlayer;->pause()V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->e:Lcom/android/camera/fragment/music/FragmentLiveMusicCut;
-
-    invoke-virtual {p0, v4}, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->r(Z)V
-
-    goto :goto_0
-
-    :cond_1
-    if-nez p1, :cond_4
-
-    const-string/jumbo p1, "startPlayOrStopMusicByTime: play"
-
-    new-array p2, v4, [Ljava/lang/Object;
-
-    invoke-static {v3, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Ls2/i;
-
-    iget-wide v3, p1, Ls2/i;->f:J
-
-    cmp-long p2, v3, v0
-
-    if-nez p2, :cond_2
-
-    iget-wide p1, p1, Ls2/i;->c:J
-
-    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->bb(J)V
-
-    goto :goto_0
-
-    :cond_2
-    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    invoke-virtual {p1}, Landroid/media/MediaPlayer;->start()V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Jb()V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->e:Lcom/android/camera/fragment/music/FragmentLiveMusicCut;
-
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->r(Z)V
-
-    goto :goto_0
-
-    :cond_3
-    const-string/jumbo p1, "startPlayOrStopMusicByTime: stop"
-
-    new-array p2, v4, [Ljava/lang/Object;
-
-    invoke-static {v3, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Ls2/i;
-
-    invoke-virtual {p1}, Ls2/i;->a()V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Ls2/i;
-
-    iput-wide v0, p1, Ls2/i;->f:J
-
-    iput-boolean v4, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->f:Z
-
-    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    invoke-virtual {p1}, Landroid/media/MediaPlayer;->stop()V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
-
-    invoke-virtual {p1}, Landroid/media/MediaPlayer;->reset()V
-
-    const/4 p1, 0x0
-
-    iput-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Ls2/g;
-
-    iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->e:Lcom/android/camera/fragment/music/FragmentLiveMusicCut;
-
-    invoke-virtual {p0, v4}, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->r(Z)V
-
-    :cond_4
-    :goto_0
-    return-void
-
-    :cond_5
-    if-eqz p1, :cond_6
-
-    iget-object p2, p1, Ls2/g;->g:Ljava/lang/String;
-
-    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result p2
-
-    if-nez p2, :cond_6
-
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->X9(Ls2/g;)V
-
-    :cond_6
     return-void
 .end method
 
@@ -807,7 +809,7 @@
 
     if-eq v0, v1, :cond_0
 
-    goto/16 :goto_2
+    return-void
 
     :cond_0
     const-string v0, "onClick: music_layout"
@@ -818,11 +820,11 @@
 
     move-result-object p1
 
-    check-cast p1, Ls2/g;
+    check-cast p1, Lu2/g;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Qa(Ls2/g;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->ab(Lu2/g;)V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_1
     const-string v0, "onClick: music_cut"
@@ -837,9 +839,9 @@
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Ls2/g;
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Lu2/g;
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->ib(Ls2/g;)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Jb(Lu2/g;)V
 
     :cond_2
     const/4 v0, 0x1
@@ -850,19 +852,19 @@
 
     move-result-object p1
 
-    check-cast p1, Ls2/g;
+    check-cast p1, Lu2/g;
 
     iget-object v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->e:Lcom/android/camera/fragment/music/FragmentLiveMusicCut;
 
-    iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Ls2/g;
+    iget-object p0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Lu2/g;
 
     const/4 v2, 0x0
 
     if-eqz p0, :cond_4
 
-    iget-wide v3, p0, Ls2/g;->c:J
+    iget-wide v3, p0, Lu2/g;->c:J
 
-    iget-wide v5, p1, Ls2/g;->c:J
+    iget-wide v5, p1, Lu2/g;->c:J
 
     cmp-long p0, v3, v5
 
@@ -883,7 +885,7 @@
 
     invoke-direct {p0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v3, p1, Ls2/g;->g:Ljava/lang/String;
+    iget-object v3, p1, Lu2/g;->g:Ljava/lang/String;
 
     invoke-virtual {p0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -899,9 +901,9 @@
 
     invoke-virtual {v1}, Lmiuix/appcompat/app/AlertDialog;->show()V
 
-    iput-object p1, v1, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->m:Ls2/g;
+    iput-object p1, v1, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->m:Lu2/g;
 
-    iget-wide p0, p1, Ls2/g;->e:J
+    iget-wide p0, p1, Lu2/g;->e:J
 
     iget-object v3, v1, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->g:Landroid/widget/LinearLayout;
 
@@ -979,20 +981,19 @@
 
     const-wide/16 v0, 0x0
 
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->bb(J)V
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->hb(J)V
 
-    goto :goto_2
+    return-void
 
     :cond_6
     iget-object p0, v1, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->p:Lcom/android/camera/fragment/music/FragmentLiveMusicPager;
 
-    iget-object p1, v1, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->m:Ls2/g;
+    iget-object p1, v1, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->m:Lu2/g;
 
     const/4 v0, 0x2
 
-    invoke-virtual {p0, p1, v0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->jb(Ls2/g;I)V
+    invoke-virtual {p0, p1, v0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Nb(Lu2/g;I)V
 
-    :goto_2
     return-void
 .end method
 
@@ -1010,13 +1011,13 @@
 
     invoke-super {p0, p1}, Landroidx/fragment/app/Fragment;->onConfigurationChanged(Landroid/content/res/Configuration;)V
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Ha()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Na()V
 
     :cond_0
     return-void
@@ -1071,21 +1072,21 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->i:Landroid/os/Handler;
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object p2
 
-    const-class p3, Ld0/a;
+    const-class p3, Lf0/a;
 
-    invoke-virtual {p2, p3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p2, p3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p2
 
-    check-cast p2, Ld0/a;
+    check-cast p2, Lf0/a;
 
     const/16 p3, 0xb7
 
-    invoke-virtual {p2, p3}, Ld0/a;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {p2, p3}, Lf0/a;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object p2
 
@@ -1121,15 +1122,15 @@
 
     iput-wide v1, p2, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->e:J
 
-    new-instance p3, Ldd/o;
+    new-instance p3, Lu2/i;
+
+    invoke-direct {p3}, Ljava/lang/Object;-><init>()V
 
     const/4 v1, 0x1
 
-    invoke-direct {p3, v1}, Ldd/o;-><init>(I)V
+    iput v1, p3, Lu2/i;->a:I
 
-    iput v1, p3, Ldd/o;->b:I
-
-    iput-object p3, p2, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->n:Ldd/o;
+    iput-object p3, p2, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->n:Lu2/i;
 
     iput-object p2, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->e:Lcom/android/camera/fragment/music/FragmentLiveMusicCut;
 
@@ -1171,13 +1172,13 @@
 
     invoke-virtual {p2, p3}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result p2
 
     if-eqz p2, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Ha()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Na()V
 
     :cond_0
     const p2, 0x7f0b0619
@@ -1208,15 +1209,15 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
 
-    new-instance p2, Ls2/i;
+    new-instance p2, Lu2/j;
 
     iget-wide v1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->g:J
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
-    iput-wide v1, p2, Ls2/i;->d:J
+    iput-wide v1, p2, Lu2/j;->d:J
 
-    iput-object p2, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Ls2/i;
+    iput-object p2, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->n:Lu2/j;
 
     iget-object p2, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->c:Landroid/widget/LinearLayout;
 
@@ -1232,11 +1233,9 @@
 
     invoke-virtual {p2, v0}, Landroid/view/View;->setVisibility(I)V
 
-    new-instance p2, LB3/a;
+    new-instance p2, LAc/i;
 
-    const/4 p3, 0x7
-
-    invoke-direct {p2, p0, p3}, LB3/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0}, LAc/i;-><init>(Ljava/lang/Object;)V
 
     invoke-static {p2}, Lio/reactivex/Observable;->create(Lio/reactivex/ObservableOnSubscribe;)Lio/reactivex/Observable;
 
@@ -1256,11 +1255,11 @@
 
     move-result-object p2
 
-    new-instance p3, LSc/c;
+    new-instance p3, LG2/f;
 
-    const/4 v0, 0x5
+    const/16 v0, 0xc
 
-    invoke-direct {p3, p0, v0}, LSc/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p3, p0, v0}, LG2/f;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, p3}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
@@ -1350,7 +1349,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/music/FragmentLiveMusicCut;->dismiss()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
@@ -1361,9 +1360,9 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->p:Ls2/g;
+    iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->p:Lu2/g;
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->J9(Ls2/g;)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->V9(Lu2/g;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->j:Landroid/media/MediaPlayer;
 
@@ -1375,10 +1374,9 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Ls2/g;
+    iput-object v0, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->k:Lu2/g;
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1402,9 +1400,9 @@
 
     move-result-object p1
 
-    check-cast p1, Ls2/g;
+    check-cast p1, Lu2/g;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->Qa(Ls2/g;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->ab(Lu2/g;)V
 
     :goto_0
     return v0
@@ -1433,9 +1431,9 @@
 
     invoke-virtual {p1}, Landroid/media/MediaPlayer;->pause()V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->p:Ls2/g;
+    iget-object p1, p0, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->p:Lu2/g;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->J9(Ls2/g;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/music/FragmentLiveMusicPager;->V9(Lu2/g;)V
 
     :cond_0
     return-void

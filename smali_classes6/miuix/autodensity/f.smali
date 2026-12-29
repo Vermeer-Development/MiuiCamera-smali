@@ -57,20 +57,20 @@
 .method public abstract isEnableProcessInActivity(Landroid/app/Activity;)Z
 .end method
 
-.method public onDensityChangedBeforeActivityConfigChanged(Landroid/app/Activity;Landroid/content/res/Configuration;LWh/n;)V
+.method public onDensityChangedBeforeActivityConfigChanged(Landroid/app/Activity;Landroid/content/res/Configuration;Lai/n;)V
     .locals 0
 
-    invoke-static {p2, p3}, LWh/a;->n(Landroid/content/res/Configuration;LWh/n;)V
+    invoke-static {p2, p3}, Lai/a;->n(Landroid/content/res/Configuration;Lai/n;)V
 
-    invoke-static {p1, p3}, LWh/a;->l(Landroid/content/Context;LWh/n;)V
+    invoke-static {p1, p3}, Lai/a;->l(Landroid/content/Context;Lai/n;)V
 
-    invoke-static {}, LWh/a;->h()V
+    invoke-static {}, Lai/a;->h()V
 
     const/4 p0, 0x1
 
-    iput-boolean p0, p3, LWh/n;->b:Z
+    iput-boolean p0, p3, Lai/n;->b:Z
 
-    iput-boolean p0, p3, LWh/n;->a:Z
+    iput-boolean p0, p3, Lai/n;->a:Z
 
     return-void
 .end method
@@ -223,7 +223,7 @@
 
     check-cast v1, Lmiuix/autodensity/f$a;
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v2
 
@@ -231,7 +231,7 @@
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v3, "unregisterCallback obj: "
+    const-string v3, "unregisterCallback obj: "
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -241,7 +241,7 @@
 
     move-result-object v2
 
-    invoke-static {v2}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v2}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_0
     if-eqz v1, :cond_3

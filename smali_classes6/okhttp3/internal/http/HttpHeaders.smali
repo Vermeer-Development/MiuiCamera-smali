@@ -19,7 +19,7 @@
         "Lokio/Buffer;",
         "",
         "result",
-        "Lkf/A;",
+        "Lnf/x;",
         "readChallengeHeader",
         "(Lokio/Buffer;Ljava/util/List;)V",
         "",
@@ -321,7 +321,7 @@
 
     if-nez v1, :cond_0
 
-    return-void
+    goto/16 :goto_5
 
     :cond_0
     invoke-static {p0}, Lokhttp3/internal/http/HttpHeaders;->skipCommasAndWhitespace(Lokio/Buffer;)Z
@@ -340,12 +340,12 @@
 
     if-nez p0, :cond_1
 
-    return-void
+    goto/16 :goto_5
 
     :cond_1
     new-instance p0, Lokhttp3/Challenge;
 
-    sget-object v0, Llf/w;->a:Llf/w;
+    sget-object v0, Lof/x;->a:Lof/x;
 
     invoke-direct {p0, v1, v0}, Lokhttp3/Challenge;-><init>(Ljava/lang/String;Ljava/util/Map;)V
 
@@ -379,7 +379,7 @@
 
     const-string v4, "="
 
-    invoke-static {v4, v5}, LQg/l;->E(Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v4, v5}, LTg/l;->t(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -391,7 +391,7 @@
 
     move-result-object v3
 
-    const-string/jumbo v4, "singletonMap<String, Str\u2026ek + \"=\".repeat(eqCount))"
+    const-string v4, "singletonMap<String, Str\u2026ek + \"=\".repeat(eqCount))"
 
     invoke-static {v3, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -446,14 +446,14 @@
 
     move-object v1, v3
 
-    goto :goto_1
+    goto/16 :goto_1
 
     :cond_7
     const/4 v5, 0x1
 
     if-le v6, v5, :cond_8
 
-    return-void
+    goto :goto_5
 
     :cond_8
     invoke-static {p0}, Lokhttp3/internal/http/HttpHeaders;->skipCommasAndWhitespace(Lokio/Buffer;)Z
@@ -462,7 +462,7 @@
 
     if-eqz v5, :cond_9
 
-    return-void
+    goto :goto_5
 
     :cond_9
     const/16 v5, 0x22
@@ -487,7 +487,7 @@
     :goto_4
     if-nez v5, :cond_b
 
-    return-void
+    goto :goto_5
 
     :cond_b
     invoke-interface {v2, v3, v5}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
@@ -498,7 +498,7 @@
 
     if-eqz v3, :cond_c
 
-    return-void
+    goto :goto_5
 
     :cond_c
     invoke-static {p0}, Lokhttp3/internal/http/HttpHeaders;->skipCommasAndWhitespace(Lokio/Buffer;)Z
@@ -513,6 +513,7 @@
 
     if-nez v3, :cond_d
 
+    :goto_5
     return-void
 
     :cond_d
@@ -639,12 +640,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -655,7 +655,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "url"
+    const-string v0, "url"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -667,7 +667,7 @@
 
     if-ne p0, v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     sget-object v0, Lokhttp3/Cookie;->Companion:Lokhttp3/Cookie$Companion;
@@ -682,6 +682,7 @@
 
     if-eqz v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -758,11 +759,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

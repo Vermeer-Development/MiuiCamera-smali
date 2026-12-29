@@ -109,7 +109,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-static {v0}, Landroidx/core/view/r;->d(Landroid/view/View;)Landroid/view/WindowInsetsController;
+    invoke-static {v0}, Landroidx/core/view/h;->e(Landroid/view/View;)Landroid/view/WindowInsetsController;
 
     move-result-object v0
 
@@ -127,11 +127,11 @@
 
     invoke-direct {v1, v2}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
 
-    new-instance v3, Landroidx/core/view/w;
+    new-instance v3, Landroidx/core/view/m;
 
-    invoke-direct {v3, v1}, Landroidx/core/view/w;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;)V
+    invoke-direct {v3, v1}, Landroidx/core/view/m;-><init>(Ljava/util/concurrent/atomic/AtomicBoolean;)V
 
-    invoke-static {v0, v3}, Landroidx/core/view/t;->d(Landroid/view/WindowInsetsController;Landroidx/core/view/w;)V
+    invoke-static {v0, v3}, LDh/g;->c(Landroid/view/WindowInsetsController;Landroidx/core/view/m;)V
 
     invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
@@ -164,20 +164,19 @@
     invoke-virtual {v1, p0, v2}, Landroid/view/inputmethod/InputMethodManager;->hideSoftInputFromWindow(Landroid/os/IBinder;I)Z
 
     :cond_2
-    invoke-static {v0, v3}, Landroidx/core/view/u;->e(Landroid/view/WindowInsetsController;Landroidx/core/view/w;)V
+    invoke-static {v0, v3}, Landroidx/core/view/k;->d(Landroid/view/WindowInsetsController;Landroidx/core/view/m;)V
 
-    invoke-static {}, LA/U3;->a()I
+    invoke-static {}, Landroidx/core/view/i;->a()I
 
     move-result p0
 
-    invoke-static {v0, p0}, Landroidx/core/view/v;->d(Landroid/view/WindowInsetsController;I)V
+    invoke-static {v0, p0}, Landroidx/core/view/l;->d(Landroid/view/WindowInsetsController;I)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-super {p0}, Landroidx/core/view/SoftwareKeyboardControllerCompat$Impl20;->hide()V
 
-    :goto_1
     return-void
 .end method
 
@@ -220,7 +219,7 @@
 
     if-eqz v0, :cond_2
 
-    invoke-static {v0}, Landroidx/core/view/r;->d(Landroid/view/View;)Landroid/view/WindowInsetsController;
+    invoke-static {v0}, Landroidx/core/view/h;->e(Landroid/view/View;)Landroid/view/WindowInsetsController;
 
     move-result-object v0
 
@@ -232,17 +231,16 @@
     :goto_0
     if-eqz v0, :cond_3
 
-    invoke-static {}, LA/U3;->a()I
+    invoke-static {}, Landroidx/core/view/i;->a()I
 
     move-result p0
 
-    invoke-static {v0, p0}, Landroidx/core/view/s;->c(Landroid/view/WindowInsetsController;I)V
+    invoke-static {v0, p0}, Landroidx/core/view/j;->c(Landroid/view/WindowInsetsController;I)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-super {p0}, Landroidx/core/view/SoftwareKeyboardControllerCompat$Impl20;->show()V
 
-    :goto_1
     return-void
 .end method

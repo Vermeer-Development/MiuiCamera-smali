@@ -32,7 +32,7 @@
         "()Landroid/os/Bundle;",
         "",
         "className",
-        "Lkf/A;",
+        "Lnf/x;",
         "add",
         "(Ljava/lang/String;)V",
         "",

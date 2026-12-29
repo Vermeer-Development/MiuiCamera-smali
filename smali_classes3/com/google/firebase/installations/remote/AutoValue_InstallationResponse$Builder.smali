@@ -92,9 +92,9 @@
 
 # virtual methods
 .method public build()Lcom/google/firebase/installations/remote/InstallationResponse;
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/google/firebase/installations/remote/AutoValue_InstallationResponse;
+    new-instance v0, Lcom/google/firebase/installations/remote/AutoValue_InstallationResponse;
 
     iget-object v1, p0, Lcom/google/firebase/installations/remote/AutoValue_InstallationResponse$Builder;->uri:Ljava/lang/String;
 
@@ -108,11 +108,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Lcom/google/firebase/installations/remote/AutoValue_InstallationResponse;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/installations/remote/TokenResult;Lcom/google/firebase/installations/remote/InstallationResponse$ResponseCode;Lcom/google/firebase/installations/remote/AutoValue_InstallationResponse$1;)V
 
-    return-object v7
+    return-object v0
 .end method
 
 .method public setAuthToken(Lcom/google/firebase/installations/remote/TokenResult;)Lcom/google/firebase/installations/remote/InstallationResponse$Builder;

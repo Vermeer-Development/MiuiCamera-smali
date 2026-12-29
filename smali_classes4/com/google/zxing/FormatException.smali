@@ -54,12 +54,11 @@
 
     invoke-direct {v0}, Lcom/google/zxing/FormatException;-><init>()V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     sget-object v0, Lcom/google/zxing/FormatException;->INSTANCE:Lcom/google/zxing/FormatException;
 
-    :goto_0
     return-object v0
 .end method
 
@@ -75,11 +74,10 @@
 
     invoke-direct {v0, p0}, Lcom/google/zxing/FormatException;-><init>(Ljava/lang/Throwable;)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    sget-object v0, Lcom/google/zxing/FormatException;->INSTANCE:Lcom/google/zxing/FormatException;
+    sget-object p0, Lcom/google/zxing/FormatException;->INSTANCE:Lcom/google/zxing/FormatException;
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method

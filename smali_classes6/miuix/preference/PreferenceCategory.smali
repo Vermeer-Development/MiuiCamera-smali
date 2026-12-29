@@ -11,7 +11,7 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 3
 
-    sget v0, LJi/t;->preferenceCategoryStyle:I
+    sget v0, LNi/t;->preferenceCategoryStyle:I
 
     const v1, 0x101008c
 
@@ -23,13 +23,13 @@
 
     invoke-direct {p0, p1, p2, v0, v1}, Landroidx/preference/PreferenceCategory;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
-    sget-object v2, LJi/B;->PreferenceCategory:[I
+    sget-object v2, LNi/B;->PreferenceCategory:[I
 
     invoke-virtual {p1, p2, v2, v0, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, LJi/B;->PreferenceCategory_needDividerLine:I
+    sget p2, LNi/B;->PreferenceCategory_needDividerLine:I
 
     const/4 v0, 0x1
 

@@ -68,7 +68,7 @@
 
     if-eq p0, v0, :cond_0
 
-    goto :goto_1
+    return-object v1
 
     :cond_0
     new-instance v0, Lcom/xiaomi/continuity/netbus/IpLinkAddress$Builder;
@@ -89,9 +89,9 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/continuity/netbus/IpLinkAddress$Builder;->build()Lcom/xiaomi/continuity/netbus/IpLinkAddress;
 
-    move-result-object v1
+    move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     new-instance v0, Lcom/xiaomi/continuity/netbus/P2pLinkAddress;
@@ -106,10 +106,7 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/continuity/netbus/P2pLinkAddress;->access$102(Lcom/xiaomi/continuity/netbus/P2pLinkAddress;Lcom/xiaomi/continuity/netbus/P2pLinkAddress$P2p;)Lcom/xiaomi/continuity/netbus/P2pLinkAddress$P2p;
 
-    :goto_0
-    move-object v1, v0
-
-    goto :goto_1
+    return-object v0
 
     :cond_2
     new-instance v0, Lcom/xiaomi/continuity/netbus/BtLinkAddress;
@@ -124,10 +121,7 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/continuity/netbus/BtLinkAddress;->access$102(Lcom/xiaomi/continuity/netbus/BtLinkAddress;Lcom/xiaomi/continuity/netbus/BtLinkAddress$Bt;)Lcom/xiaomi/continuity/netbus/BtLinkAddress$Bt;
 
-    goto :goto_0
-
-    :goto_1
-    return-object v1
+    return-object v0
 .end method
 
 .method public final newArray(I)[Ljava/lang/Object;

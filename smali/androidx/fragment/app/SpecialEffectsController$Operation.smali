@@ -41,7 +41,7 @@
         "()Ljava/lang/String;",
         "Landroid/view/ViewGroup;",
         "container",
-        "Lkf/A;",
+        "Lnf/x;",
         "cancel",
         "(Landroid/view/ViewGroup;)V",
         "",
@@ -247,7 +247,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x1
@@ -267,7 +267,7 @@
     .line 5
     invoke-virtual {p0}, Landroidx/fragment/app/SpecialEffectsController$Operation;->complete$fragment_release()V
 
-    goto :goto_1
+    return-void
 
     .line 6
     :cond_1
@@ -275,7 +275,7 @@
 
     check-cast p0, Ljava/lang/Iterable;
 
-    invoke-static {p0}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {p0}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object p0
 
@@ -351,7 +351,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x2
@@ -413,6 +413,7 @@
     goto :goto_0
 
     :cond_2
+    :goto_1
     return-void
 .end method
 
@@ -610,7 +611,7 @@
     :cond_1
     iput-object p1, p0, Landroidx/fragment/app/SpecialEffectsController$Operation;->finalState:Landroidx/fragment/app/SpecialEffectsController$Operation$State;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-static {v3}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
@@ -662,7 +663,7 @@
 
     iput-boolean v2, p0, Landroidx/fragment/app/SpecialEffectsController$Operation;->isAwaitingContainerChanges:Z
 
-    goto :goto_0
+    return-void
 
     :cond_4
     iget-object p1, p0, Landroidx/fragment/app/SpecialEffectsController$Operation;->finalState:Landroidx/fragment/app/SpecialEffectsController$Operation$State;
@@ -778,7 +779,7 @@
 
     const-string/jumbo v2, "} {finalState = "
 
-    invoke-static {v1, v0, v2}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v0, v2}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 

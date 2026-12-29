@@ -112,7 +112,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA3/E2;->e(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/X2;->c(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 

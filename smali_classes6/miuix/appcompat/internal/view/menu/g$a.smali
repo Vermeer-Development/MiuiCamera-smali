@@ -211,14 +211,14 @@
 
     move-result-object p2
 
-    invoke-static {p2}, Lni/b;->a(Landroid/view/View;)V
+    invoke-static {p2}, Lri/b;->a(Landroid/view/View;)V
 
     :cond_0
     invoke-virtual {p0}, Lmiuix/appcompat/internal/view/menu/g$a;->getCount()I
 
     move-result p3
 
-    invoke-static {p1, p2, p3}, Lni/e;->b(ILandroid/view/View;I)V
+    invoke-static {p1, p2, p3}, Lri/e;->b(ILandroid/view/View;I)V
 
     move-object p3, p2
 

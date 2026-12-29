@@ -14,7 +14,7 @@
 
 .field public e:Lcom/android/camera/fragment/softlight/LightingModeAdapter$LightingModeItemPadding;
 
-.field public f:Lf0/d0;
+.field public f:Lh0/i0;
 
 
 # direct methods
@@ -55,19 +55,19 @@
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/d0;
+    const-class v1, Lh0/i0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/d0;
+    check-cast v0, Lh0/i0;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentLightingMode;->f:Lf0/d0;
+    iput-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentLightingMode;->f:Lh0/i0;
 
     const v0, 0x7f0b05c2
 
@@ -79,7 +79,7 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentLightingMode;->a:Landroidx/recyclerview/widget/RecyclerView;
 
-    iget-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentLightingMode;->f:Lf0/d0;
+    iget-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentLightingMode;->f:Lh0/i0;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -87,9 +87,9 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, p1, Lf0/d0;->b:Ljava/util/ArrayList;
+    iput-object v0, p1, Lh0/i0;->b:Ljava/util/ArrayList;
 
-    iget-object v0, p1, Lf0/d0;->b:Ljava/util/ArrayList;
+    iget-object v0, p1, Lh0/i0;->b:Ljava/util/ArrayList;
 
     new-instance v2, Lcom/android/camera/data/data/d;
 
@@ -113,21 +113,21 @@
 
     iput-object v5, v2, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    sget v5, LZ9/c;->softlighting_mode_candle_mm:I
+    sget v5, Lba/c;->softlighting_mode_candle_mm:I
 
     iput v5, v2, Lcom/android/camera/data/data/d;->c:I
 
-    sget v5, LZ9/e;->softlighting_mode_candle_activity_mm:I
+    sget v5, Lba/e;->softlighting_mode_candle_activity_mm:I
 
     iput v5, v2, Lcom/android/camera/data/data/d;->d:I
 
-    sget v5, LZ9/f;->softlight_fragment_lighting_mode_candle:I
+    sget v5, Lba/f;->softlight_fragment_lighting_mode_candle:I
 
     iput v5, v2, Lcom/android/camera/data/data/d;->k:I
 
     invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, p1, Lf0/d0;->b:Ljava/util/ArrayList;
+    iget-object v0, p1, Lh0/i0;->b:Ljava/util/ArrayList;
 
     new-instance v2, Lcom/android/camera/data/data/d;
 
@@ -147,21 +147,21 @@
 
     iput-object v5, v2, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    sget v5, LZ9/c;->softlighting_mode_color_temp_mm:I
+    sget v5, Lba/c;->softlighting_mode_color_temp_mm:I
 
     iput v5, v2, Lcom/android/camera/data/data/d;->c:I
 
-    sget v5, LZ9/e;->softlighting_mode_color_temp_activity_mm:I
+    sget v5, Lba/e;->softlighting_mode_color_temp_activity_mm:I
 
     iput v5, v2, Lcom/android/camera/data/data/d;->d:I
 
-    sget v5, LZ9/f;->softlight_fragment_lighting_mode_color_temp:I
+    sget v5, Lba/f;->softlight_fragment_lighting_mode_color_temp:I
 
     iput v5, v2, Lcom/android/camera/data/data/d;->k:I
 
     invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, p1, Lf0/d0;->b:Ljava/util/ArrayList;
+    iget-object v0, p1, Lh0/i0;->b:Ljava/util/ArrayList;
 
     new-instance v2, Lcom/android/camera/data/data/d;
 
@@ -181,21 +181,21 @@
 
     iput-object v3, v2, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    sget v3, LZ9/c;->softlighting_mode_brightness_mm:I
+    sget v3, Lba/c;->softlighting_mode_brightness_mm:I
 
     iput v3, v2, Lcom/android/camera/data/data/d;->c:I
 
-    sget v3, LZ9/e;->softlighting_mode_brightness_activity_mm:I
+    sget v3, Lba/e;->softlighting_mode_brightness_activity_mm:I
 
     iput v3, v2, Lcom/android/camera/data/data/d;->d:I
 
-    sget v3, LZ9/f;->softlight_fragment_lighting_mode_brightness:I
+    sget v3, Lba/f;->softlight_fragment_lighting_mode_brightness:I
 
     iput v3, v2, Lcom/android/camera/data/data/d;->k:I
 
     invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object p1, p1, Lf0/d0;->b:Ljava/util/ArrayList;
+    iget-object p1, p1, Lh0/i0;->b:Ljava/util/ArrayList;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -215,9 +215,9 @@
 
     invoke-virtual {v2, v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->setOrientation(I)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/softlight/FragmentLightingMode;->f:Lf0/d0;
+    iget-object v2, p0, Lcom/android/camera/fragment/softlight/FragmentLightingMode;->f:Lh0/i0;
 
-    iget v2, v2, Lf0/d0;->f:I
+    iget v2, v2, Lh0/i0;->f:I
 
     new-instance v3, Lcom/android/camera/fragment/softlight/LightingModeAdapter;
 
@@ -237,17 +237,17 @@
 
     iput-object p1, v3, Lcom/android/camera/fragment/softlight/LightingModeAdapter;->a:Landroid/view/LayoutInflater;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    invoke-virtual {p1, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/d0;
+    check-cast p1, Lh0/i0;
 
-    iput-object p1, v3, Lcom/android/camera/fragment/softlight/LightingModeAdapter;->e:Lf0/d0;
+    iput-object p1, v3, Lcom/android/camera/fragment/softlight/LightingModeAdapter;->e:Lh0/i0;
 
     iput-object v3, p0, Lcom/android/camera/fragment/softlight/FragmentLightingMode;->b:Lcom/android/camera/fragment/softlight/LightingModeAdapter;
 
@@ -291,7 +291,7 @@
 
     iput v3, p1, Lcom/android/camera/fragment/softlight/LightingModeAdapter$LightingModeItemPadding;->a:I
 
-    invoke-static {v1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v1
 
@@ -391,9 +391,9 @@
 
     if-ltz v0, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/softlight/FragmentLightingMode;->f:Lf0/d0;
+    iget-object p0, p0, Lcom/android/camera/fragment/softlight/FragmentLightingMode;->f:Lh0/i0;
 
-    iget p0, p0, Lf0/d0;->f:I
+    iget p0, p0, Lh0/i0;->f:I
 
     const/4 v0, 0x0
 

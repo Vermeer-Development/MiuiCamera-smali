@@ -1,635 +1,464 @@
-.class public final enum LRe/d;
-.super Ljava/lang/Enum;
+.class public final synthetic LRe/d;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Enum<",
-        "LRe/d;",
-        ">;"
-    }
-.end annotation
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final enum A:LRe/d;
+# instance fields
+.field public final synthetic a:I
 
-.field public static final enum C:LRe/d;
+.field public final synthetic b:Z
 
-.field public static final enum H:LRe/d;
-
-.field public static final enum M:LRe/d;
-
-.field public static final enum Q:LRe/d;
-
-.field public static final enum Y:LRe/d;
-
-.field public static final enum Z:LRe/d;
-
-.field public static final enum a:LRe/d;
-
-.field public static final enum b:LRe/d;
-
-.field public static final enum c:LRe/d;
-
-.field public static final enum d:LRe/d;
-
-.field public static final enum d0:LRe/d;
-
-.field public static final enum e:LRe/d;
-
-.field public static final enum e0:LRe/d;
-
-.field public static final enum f:LRe/d;
-
-.field public static final enum f0:LRe/d;
-
-.field public static final enum g:LRe/d;
-
-.field public static final enum g0:LRe/d;
-
-.field public static final enum h:LRe/d;
-
-.field public static final synthetic h0:[LRe/d;
-
-.field public static final enum i:LRe/d;
-
-.field public static final enum j:LRe/d;
-
-.field public static final enum k:LRe/d;
-
-.field public static final enum l:LRe/d;
-
-.field public static final enum m:LRe/d;
-
-.field public static final enum n:LRe/d;
-
-.field public static final enum o:LRe/d;
-
-.field public static final enum p:LRe/d;
-
-.field public static final enum q:LRe/d;
-
-.field public static final enum r:LRe/d;
-
-.field public static final enum s:LRe/d;
-
-.field public static final enum t:LRe/d;
-
-.field public static final enum u:LRe/d;
-
-.field public static final enum w:LRe/d;
-
-.field public static final enum x:LRe/d;
-
-.field public static final enum y:LRe/d;
+.field public final synthetic c:Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 39
+.method public synthetic constructor <init>(Ljava/lang/Object;ZI)V
+    .locals 0
 
-    new-instance v0, LRe/d;
+    iput p3, p0, LRe/d;->a:I
 
-    const-string v1, "RENDERER_BLUR"
+    iput-object p1, p0, LRe/d;->c:Ljava/lang/Object;
 
-    const/4 v2, 0x0
+    iput-boolean p2, p0, LRe/d;->b:Z
 
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v0, LRe/d;->a:LRe/d;
-
-    new-instance v1, LRe/d;
-
-    const-string v2, "RENDERER_BLUR_X"
-
-    const/4 v3, 0x1
-
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v1, LRe/d;->b:LRe/d;
-
-    new-instance v2, LRe/d;
-
-    const-string v3, "RENDERER_BLUR_Y"
-
-    const/4 v4, 0x2
-
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v2, LRe/d;->c:LRe/d;
-
-    new-instance v3, LRe/d;
-
-    const-string v4, "RENDERER_COLOR"
-
-    const/4 v5, 0x3
-
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v3, LRe/d;->d:LRe/d;
-
-    new-instance v4, LRe/d;
-
-    const-string v5, "RENDERER_FILTER"
-
-    const/4 v6, 0x4
-
-    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v4, LRe/d;->e:LRe/d;
-
-    new-instance v5, LRe/d;
-
-    const-string v6, "RENDERER_FILTER_COVER"
-
-    const/4 v7, 0x5
-
-    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v5, LRe/d;->f:LRe/d;
-
-    new-instance v6, LRe/d;
-
-    const-string v7, "RENDERER_SOFT_FOCUS"
-
-    const/4 v8, 0x6
-
-    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v6, LRe/d;->g:LRe/d;
-
-    new-instance v7, LRe/d;
-
-    const-string v8, "RENDERER_BLACK_SOFT"
-
-    const/4 v9, 0x7
-
-    invoke-direct {v7, v8, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v7, LRe/d;->h:LRe/d;
-
-    new-instance v8, LRe/d;
-
-    const-string v9, "RENDERER_WHITE_SOFT"
-
-    const/16 v10, 0x8
-
-    invoke-direct {v8, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v8, LRe/d;->i:LRe/d;
-
-    new-instance v9, LRe/d;
-
-    const-string v10, "RENDERER_BEAUTY"
-
-    const/16 v11, 0x9
-
-    invoke-direct {v9, v10, v11}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    new-instance v10, LRe/d;
-
-    const-string v11, "RENDERER_TILT_CIRCLE"
-
-    const/16 v12, 0xa
-
-    invoke-direct {v10, v11, v12}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v10, LRe/d;->j:LRe/d;
-
-    new-instance v11, LRe/d;
-
-    const-string v12, "RENDERER_TILT_PARALLEL"
-
-    const/16 v13, 0xb
-
-    invoke-direct {v11, v12, v13}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v11, LRe/d;->k:LRe/d;
-
-    new-instance v12, LRe/d;
-
-    const-string v13, "RENDERER_KALEIDOSCOPE"
-
-    const/16 v14, 0xc
-
-    invoke-direct {v12, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v12, LRe/d;->l:LRe/d;
-
-    new-instance v13, LRe/d;
-
-    const-string v14, "RENDERER_COMPUTE"
-
-    const/16 v15, 0xd
-
-    invoke-direct {v13, v14, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v13, LRe/d;->m:LRe/d;
-
-    new-instance v14, LRe/d;
-
-    const-string v15, "RENDERER_CV_FILTER"
-
-    move-object/from16 v16, v13
-
-    const/16 v13, 0xe
-
-    invoke-direct {v14, v15, v13}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v14, LRe/d;->n:LRe/d;
-
-    new-instance v15, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_YUV"
-
-    move-object/from16 v17, v14
-
-    const/16 v14, 0xf
-
-    invoke-direct {v15, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v15, LRe/d;->o:LRe/d;
-
-    new-instance v14, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_WATERMARK"
-
-    move-object/from16 v18, v15
-
-    const/16 v15, 0x10
-
-    invoke-direct {v14, v13, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v14, LRe/d;->p:LRe/d;
-
-    new-instance v15, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_MERGE"
-
-    move-object/from16 v19, v14
-
-    const/16 v14, 0x11
-
-    invoke-direct {v15, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v15, LRe/d;->q:LRe/d;
-
-    new-instance v14, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_DYNAMIC"
-
-    move-object/from16 v20, v15
-
-    const/16 v15, 0x12
-
-    invoke-direct {v14, v13, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v14, LRe/d;->r:LRe/d;
-
-    new-instance v15, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_YUV_RGB"
-
-    move-object/from16 v21, v14
-
-    const/16 v14, 0x13
-
-    invoke-direct {v15, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v15, LRe/d;->s:LRe/d;
-
-    new-instance v14, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_RGB"
-
-    move-object/from16 v22, v15
-
-    const/16 v15, 0x14
-
-    invoke-direct {v14, v13, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v14, LRe/d;->t:LRe/d;
-
-    new-instance v15, LRe/d;
-
-    const-string v13, "RENDERER_TONE_FILTER"
-
-    move-object/from16 v23, v14
-
-    const/16 v14, 0x15
-
-    invoke-direct {v15, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v15, LRe/d;->u:LRe/d;
-
-    new-instance v14, LRe/d;
-
-    const-string v13, "RENDERER_VIBRANCE_FILTER"
-
-    move-object/from16 v24, v15
-
-    const/16 v15, 0x16
-
-    invoke-direct {v14, v13, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v14, LRe/d;->w:LRe/d;
-
-    new-instance v15, LRe/d;
-
-    const-string v13, "RENDERER_PORTRAIT_STYLE"
-
-    move-object/from16 v25, v14
-
-    const/16 v14, 0x17
-
-    invoke-direct {v15, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v15, LRe/d;->x:LRe/d;
-
-    new-instance v14, LRe/d;
-
-    const-string v13, "RENDERER_PREVIEW"
-
-    move-object/from16 v26, v15
-
-    const/16 v15, 0x18
-
-    invoke-direct {v14, v13, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v14, LRe/d;->y:LRe/d;
-
-    new-instance v15, LRe/d;
-
-    const-string v13, "RENDERER_SCREEN_SHOT"
-
-    move-object/from16 v27, v14
-
-    const/16 v14, 0x19
-
-    invoke-direct {v15, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v15, LRe/d;->A:LRe/d;
-
-    new-instance v14, LRe/d;
-
-    const-string v13, "RENDERER_ANIMATION"
-
-    move-object/from16 v28, v15
-
-    const/16 v15, 0x1a
-
-    invoke-direct {v14, v13, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v14, LRe/d;->C:LRe/d;
-
-    new-instance v15, LRe/d;
-
-    const-string v13, "RENDERER_RECORD"
-
-    move-object/from16 v29, v14
-
-    const/16 v14, 0x1b
-
-    invoke-direct {v15, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    new-instance v14, LRe/d;
-
-    const-string v13, "RENDERER_ZEBRA"
-
-    move-object/from16 v30, v15
-
-    const/16 v15, 0x1c
-
-    invoke-direct {v14, v13, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v14, LRe/d;->H:LRe/d;
-
-    new-instance v15, LRe/d;
-
-    const-string v13, "RENDERER_FOCUS_PEAK"
-
-    move-object/from16 v31, v14
-
-    const/16 v14, 0x1d
-
-    invoke-direct {v15, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v15, LRe/d;->M:LRe/d;
-
-    new-instance v14, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_YUV2RGB"
-
-    move-object/from16 v32, v15
-
-    const/16 v15, 0x1e
-
-    invoke-direct {v14, v13, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v14, LRe/d;->Q:LRe/d;
-
-    new-instance v15, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_YUV_FILL_RGB"
-
-    move-object/from16 v33, v14
-
-    const/16 v14, 0x1f
-
-    invoke-direct {v15, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v15, LRe/d;->Y:LRe/d;
-
-    new-instance v14, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_YUV4442RGB"
-
-    move-object/from16 v34, v15
-
-    const/16 v15, 0x20
-
-    invoke-direct {v14, v13, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v14, LRe/d;->Z:LRe/d;
-
-    new-instance v15, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_RGB2YUV"
-
-    move-object/from16 v35, v14
-
-    const/16 v14, 0x21
-
-    invoke-direct {v15, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v15, LRe/d;->d0:LRe/d;
-
-    new-instance v14, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_NORMAL"
-
-    move-object/from16 v36, v15
-
-    const/16 v15, 0x22
-
-    invoke-direct {v14, v13, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v14, LRe/d;->e0:LRe/d;
-
-    new-instance v15, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_SOFT_LIGHT_RING"
-
-    move-object/from16 v37, v14
-
-    const/16 v14, 0x23
-
-    invoke-direct {v15, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v15, LRe/d;->f0:LRe/d;
-
-    new-instance v14, LRe/d;
-
-    const-string v13, "RENDERER_TYPE_WATERMARK_BACKGROUND"
-
-    move-object/from16 v38, v15
-
-    const/16 v15, 0x24
-
-    invoke-direct {v14, v13, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v14, LRe/d;->g0:LRe/d;
-
-    move-object/from16 v13, v16
-
-    move-object/from16 v16, v19
-
-    move-object/from16 v19, v21
-
-    move-object/from16 v21, v23
-
-    move-object/from16 v23, v25
-
-    move-object/from16 v25, v27
-
-    move-object/from16 v27, v29
-
-    move-object/from16 v29, v31
-
-    move-object/from16 v31, v33
-
-    move-object/from16 v33, v35
-
-    move-object/from16 v35, v37
-
-    move-object/from16 v37, v14
-
-    move-object/from16 v14, v17
-
-    move-object/from16 v17, v20
-
-    move-object/from16 v20, v22
-
-    move-object/from16 v22, v24
-
-    move-object/from16 v24, v26
-
-    move-object/from16 v26, v28
-
-    move-object/from16 v28, v30
-
-    move-object/from16 v30, v32
-
-    move-object/from16 v32, v34
-
-    move-object/from16 v34, v36
-
-    move-object/from16 v36, v38
-
-    move-object/from16 v15, v18
-
-    move-object/from16 v18, v19
-
-    move-object/from16 v19, v20
-
-    move-object/from16 v20, v21
-
-    move-object/from16 v21, v22
-
-    move-object/from16 v22, v23
-
-    move-object/from16 v23, v24
-
-    move-object/from16 v24, v25
-
-    move-object/from16 v25, v26
-
-    move-object/from16 v26, v27
-
-    move-object/from16 v27, v28
-
-    move-object/from16 v28, v29
-
-    move-object/from16 v29, v30
-
-    move-object/from16 v30, v31
-
-    move-object/from16 v31, v32
-
-    move-object/from16 v32, v33
-
-    move-object/from16 v33, v34
-
-    move-object/from16 v34, v35
-
-    move-object/from16 v35, v36
-
-    move-object/from16 v36, v37
-
-    filled-new-array/range {v0 .. v36}, [LRe/d;
-
-    move-result-object v0
-
-    sput-object v0, LRe/d;->h0:[LRe/d;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 0
 
-    const/4 p0, 0x0
+# virtual methods
+.method public final run()V
+    .locals 9
 
-    throw p0
-.end method
+    const/4 v0, 0x1
 
-.method public static valueOf(Ljava/lang/String;)LRe/d;
-    .locals 1
+    const/4 v1, 0x0
 
-    const-class v0, LRe/d;
+    const/4 v2, 0x2
 
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    iget-boolean v3, p0, LRe/d;->b:Z
+
+    iget-object v4, p0, LRe/d;->c:Ljava/lang/Object;
+
+    iget p0, p0, LRe/d;->a:I
+
+    packed-switch p0, :pswitch_data_0
+
+    check-cast v4, Lvd/f;
+
+    const-wide/16 v0, 0x0
+
+    if-eqz v3, :cond_0
+
+    iget p0, v4, Lvd/f;->p:I
+
+    or-int/lit8 p0, p0, 0x8
+
+    iput p0, v4, Lvd/f;->p:I
+
+    sget-object p0, Lcom/xiaomi/Video2GifEditer/EffectType;->SetptsExtFilter:Lcom/xiaomi/Video2GifEditer/EffectType;
+
+    invoke-static {p0}, Lvd/f;->b(Lcom/xiaomi/Video2GifEditer/EffectType;)J
+
+    move-result-wide v5
+
+    iput-wide v5, v4, Lvd/f;->o:J
+
+    cmp-long p0, v5, v0
+
+    if-eqz p0, :cond_1
+
+    iget-wide v0, v4, Lvd/f;->l:J
+
+    invoke-virtual {v4, v5, v6, v0, v1}, Lvd/f;->a(JJ)V
+
+    goto :goto_0
+
+    :cond_0
+    iget p0, v4, Lvd/f;->p:I
+
+    and-int/lit8 p0, p0, -0x9
+
+    iput p0, v4, Lvd/f;->p:I
+
+    iget-wide v5, v4, Lvd/f;->o:J
+
+    cmp-long p0, v5, v0
+
+    if-eqz p0, :cond_1
+
+    iget-wide v7, v4, Lvd/f;->l:J
+
+    invoke-virtual {v4, v5, v6, v7, v8}, Lvd/f;->j(JJ)V
+
+    iput-wide v0, v4, Lvd/f;->o:J
+
+    :cond_1
+    :goto_0
+    iget-object p0, v4, Lvd/f;->y:Landroid/os/Handler;
+
+    new-instance v0, Lnb/c;
+
+    invoke-direct {v0, v4, v2}, Lnb/c;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p0, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    return-void
+
+    :pswitch_0
+    check-cast v4, Lcom/android/camera/fragment/lighting/FragmentLightView;
+
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, LX3/f1;->a()LX3/f1;
 
     move-result-object p0
 
-    check-cast p0, LRe/d;
+    iget v5, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->g:I
 
-    return-object p0
-.end method
+    const v6, 0x7f1409c3
 
-.method public static values()[LRe/d;
-    .locals 1
+    const/4 v7, -0x1
 
-    sget-object v0, LRe/d;->h0:[LRe/d;
+    packed-switch v5, :pswitch_data_1
 
-    invoke-virtual {v0}, [LRe/d;->clone()Ljava/lang/Object;
+    goto :goto_2
+
+    :pswitch_1
+    const/4 v5, 0x7
+
+    invoke-static {v5}, Lid/q;->d(I)I
+
+    move-result v5
+
+    if-eqz p0, :cond_5
+
+    if-eq v5, v7, :cond_5
+
+    if-eqz v3, :cond_5
+
+    invoke-interface {p0, v0, v5}, LX3/f1;->alertFaceDetect(ZI)V
+
+    goto :goto_2
+
+    :pswitch_2
+    iget-boolean v5, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->h:Z
+
+    iput-boolean v1, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->h:Z
+
+    if-nez v5, :cond_2
+
+    goto/16 :goto_6
+
+    :cond_2
+    iget v5, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->f:I
+
+    invoke-static {v5}, Lid/q;->d(I)I
+
+    move-result v5
+
+    iput v5, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->k:I
+
+    if-eqz p0, :cond_5
+
+    if-lez v5, :cond_5
+
+    invoke-interface {p0, v0, v5}, LX3/f1;->alertFaceDetect(ZI)V
+
+    goto :goto_2
+
+    :pswitch_3
+    iget-boolean v5, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->h:Z
+
+    iput-boolean v1, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->h:Z
+
+    if-nez v5, :cond_3
+
+    goto/16 :goto_6
+
+    :cond_3
+    iget v5, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->i:I
+
+    sget-object v8, Lid/q;->a:Ljava/lang/String;
+
+    packed-switch v5, :pswitch_data_2
+
+    :pswitch_4
+    goto :goto_1
+
+    :pswitch_5
+    const v7, 0x7f1409a1
+
+    goto :goto_1
+
+    :pswitch_6
+    const v7, 0x7f14099c
+
+    goto :goto_1
+
+    :pswitch_7
+    const v7, 0x7f14099d
+
+    goto :goto_1
+
+    :pswitch_8
+    move v7, v6
+
+    :goto_1
+    iput v7, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->j:I
+
+    if-eqz p0, :cond_5
+
+    if-lez v7, :cond_4
+
+    invoke-interface {p0, v0, v7}, LX3/f1;->alertFaceDetect(ZI)V
+
+    goto :goto_2
+
+    :cond_4
+    iget v5, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->k:I
+
+    if-lez v5, :cond_5
+
+    invoke-interface {p0, v0, v5}, LX3/f1;->alertFaceDetect(ZI)V
+
+    :cond_5
+    :goto_2
+    iget-boolean v5, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->e:Z
+
+    if-eqz v5, :cond_6
+
+    if-nez v3, :cond_6
+
+    move v3, v0
+
+    goto :goto_3
+
+    :cond_6
+    move v3, v1
+
+    :goto_3
+    if-eqz v3, :cond_7
+
+    iget-object v5, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
+
+    invoke-virtual {v5}, Lcom/android/camera/ui/LightingView;->getIsFocusingSuccess()Z
+
+    move-result v5
+
+    if-nez v5, :cond_8
+
+    iget-object v5, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
+
+    iget-object v5, v5, Lcom/android/camera/ui/LightingView;->c:Lm5/h;
+
+    iput v2, v5, Lm5/h;->p:I
+
+    goto :goto_4
+
+    :cond_7
+    iget-object v2, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
+
+    invoke-virtual {v2}, Lcom/android/camera/ui/LightingView;->getIsFocusingSuccess()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_8
+
+    iget-object v2, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->b:Lcom/android/camera/ui/LightingView;
+
+    invoke-virtual {v2}, Lcom/android/camera/ui/LightingView;->a()V
+
+    :cond_8
+    :goto_4
+    invoke-static {}, Lnd/f;->a()Lnd/f;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_c
+
+    if-eqz p0, :cond_c
+
+    invoke-interface {v2, v3}, Lnd/c;->Oe(Z)V
+
+    if-eqz v3, :cond_b
+
+    invoke-static {}, Lb0/a;->d()Lj0/a;
+
+    move-result-object v2
+
+    const-class v3, Lid/s;
+
+    invoke-virtual {v2, v3}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
+
+    move-result-object v2
+
+    check-cast v2, Lid/s;
+
+    iget v3, v2, Lid/s;->f:I
+
+    if-eqz v3, :cond_a
+
+    invoke-virtual {v2}, Lid/s;->c()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_9
+
+    goto :goto_5
+
+    :cond_9
+    move v0, v1
+
+    :cond_a
+    :goto_5
+    const v1, 0x7f1409a4
+
+    invoke-interface {p0, v0, v1}, LX3/f1;->alertFaceDetect(ZI)V
+
+    goto :goto_6
+
+    :cond_b
+    iget v1, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->k:I
+
+    if-gez v1, :cond_c
+
+    iget v1, v4, Lcom/android/camera/fragment/lighting/FragmentLightView;->j:I
+
+    if-gez v1, :cond_c
+
+    invoke-interface {p0, v0, v6}, LX3/f1;->alertFaceDetect(ZI)V
+
+    :cond_c
+    :goto_6
+    return-void
+
+    :pswitch_9
+    check-cast v4, Ldd/b;
+
+    iget-object p0, v4, Ldd/b;->u:Ljava/util/List;
+
+    if-nez p0, :cond_d
+
+    goto :goto_9
+
+    :cond_d
+    sget-object p0, Lkf/a$a;->a:Lkf/a;
+
+    iget-object p0, p0, Lkf/a;->e:Lcom/xiaomi/milab/videosdk/XmsTimeline;
+
+    invoke-virtual {p0}, Lcom/xiaomi/milab/videosdk/XmsTimeline;->stop()V
+
+    :goto_7
+    iget-object v2, v4, Ldd/b;->u:Ljava/util/List;
+
+    invoke-interface {v2}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    if-ge v1, v2, :cond_10
+
+    iget-object v2, v4, Ldd/b;->r:Lcom/xiaomi/milab/videosdk/XmsVideoTrack;
+
+    invoke-virtual {v2, v1}, Lcom/xiaomi/milab/videosdk/XmsVideoTrack;->getVideoClip(I)Lcom/xiaomi/milab/videosdk/XmsVideoClip;
+
+    move-result-object v2
+
+    if-nez v2, :cond_e
+
+    goto :goto_8
+
+    :cond_e
+    if-eqz v3, :cond_f
+
+    invoke-virtual {v2}, Lcom/xiaomi/milab/videosdk/XmsVideoClip;->removeAllEffect()V
+
+    goto :goto_8
+
+    :cond_f
+    const-string v5, "audio.mute"
+
+    const-string v6, ""
+
+    invoke-virtual {v2, v5, v6}, Lcom/xiaomi/milab/videosdk/XmsVideoClip;->appendAudioEffect(Ljava/lang/String;Ljava/lang/String;)Lcom/xiaomi/milab/videosdk/XmsAudioFilter;
+
+    :goto_8
+    add-int/2addr v1, v0
+
+    goto :goto_7
+
+    :cond_10
+    invoke-virtual {p0}, Lcom/xiaomi/milab/videosdk/XmsTimeline;->reconnect()V
+
+    :goto_9
+    return-void
+
+    :pswitch_a
+    check-cast v4, Lcom/android/camera/ui/TextureVideoView;
+
+    iput-boolean v3, v4, Lcom/android/camera/ui/TextureVideoView;->n:Z
+
+    return-void
+
+    :pswitch_b
+    check-cast v4, LRe/h;
+
+    iget-object p0, v4, LRe/h;->G:Ldf/s;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "setFixedSurfaceView:"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    check-cast v0, [LRe/d;
+    const-string v1, "PreviewRenderer"
 
-    return-object v0
+    invoke-static {v1, v0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    iput-boolean v3, p0, Ldf/s;->k:Z
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_0
+    .end packed-switch
+
+    :pswitch_data_1
+    .packed-switch 0xa0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+    .end packed-switch
+
+    :pswitch_data_2
+    .packed-switch 0x1
+        :pswitch_8
+        :pswitch_7
+        :pswitch_7
+        :pswitch_7
+        :pswitch_7
+        :pswitch_7
+        :pswitch_4
+        :pswitch_4
+        :pswitch_6
+        :pswitch_5
+    .end packed-switch
 .end method

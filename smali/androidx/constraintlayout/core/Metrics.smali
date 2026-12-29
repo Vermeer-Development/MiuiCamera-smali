@@ -267,7 +267,7 @@
 
     const-string p0, "\n"
 
-    invoke-static {v1, v2, p0, v0}, LA/Q;->g(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v2, p0, v0}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

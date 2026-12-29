@@ -204,14 +204,6 @@
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :goto_0
     new-instance p1, Ljava/lang/ArrayIndexOutOfBoundsException;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -222,7 +214,9 @@
 
     throw p1
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     throw p0
 .end method
 
@@ -484,14 +478,6 @@
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :goto_0
     new-instance p1, Ljava/lang/ArrayIndexOutOfBoundsException;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -502,7 +488,9 @@
 
     throw p1
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     throw p0
 .end method
 

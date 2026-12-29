@@ -363,12 +363,11 @@
 
     iget-object p0, p0, Lnet/majorkernelpanic/streaming/io/ArrayByteBufferPool;->directBuckets:[Lnet/majorkernelpanic/streaming/io/ArrayByteBufferPool$Bucket;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lnet/majorkernelpanic/streaming/io/ArrayByteBufferPool;->heapBuckets:[Lnet/majorkernelpanic/streaming/io/ArrayByteBufferPool$Bucket;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -623,7 +622,7 @@
 
     invoke-direct {p1, p0}, Lnet/majorkernelpanic/streaming/io/c;-><init>(Ljava/util/concurrent/atomic/AtomicLong;)V
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     iget-object p0, p0, Lnet/majorkernelpanic/streaming/io/ArrayByteBufferPool;->heapMemory:Ljava/util/concurrent/atomic/AtomicLong;
@@ -634,7 +633,6 @@
 
     invoke-direct {p1, p0}, Lnet/majorkernelpanic/streaming/io/c;-><init>(Ljava/util/concurrent/atomic/AtomicLong;)V
 
-    :goto_0
     return-object p1
 .end method
 
@@ -809,12 +807,11 @@
 
     iget-wide p0, p0, Lnet/majorkernelpanic/streaming/io/ArrayByteBufferPool;->maxDirectMemory:J
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     iget-wide p0, p0, Lnet/majorkernelpanic/streaming/io/ArrayByteBufferPool;->maxHeapMemory:J
 
-    :goto_0
     return-wide p0
 .end method
 
@@ -851,7 +848,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p1}, Ljava/nio/Buffer;->capacity()I
@@ -884,13 +881,13 @@
 
     const-string v3, ", direct: "
 
-    invoke-static {p0, v0, v1, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, v0, v1, v2, v3}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
     const-string v0, ") does not belong to this pool, discarding it"
 
-    invoke-static {p0, p1, v0}, LA/H2;->e(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LM4/w;->i(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -909,7 +906,7 @@
 
     if-le v0, v1, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     invoke-virtual {p1}, Ljava/nio/ByteBuffer;->isDirect()Z
@@ -953,15 +950,16 @@
     iput-wide v4, p0, Lnet/majorkernelpanic/streaming/io/ArrayByteBufferPool;->replacedCount:J
 
     :cond_3
-    new-instance p1, LA3/r0;
+    new-instance p1, LA2/g;
 
-    const/16 v0, 0x1a
+    const/16 v0, 0x1d
 
-    invoke-direct {p1, p0, v0}, LA3/r0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v0}, LA2/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-direct {p0, v1, p1}, Lnet/majorkernelpanic/streaming/io/ArrayByteBufferPool;->releaseExcessMemory(ZLjava/util/function/Consumer;)V
 
     :cond_4
+    :goto_0
     return-void
 .end method
 
@@ -978,7 +976,7 @@
 
     const-string v4, "directBufferCount: "
 
-    invoke-static {v2, v3, v1, v4}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v3, v1, v4}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -998,7 +996,7 @@
 
     const-string v6, "  heapBufferCount: "
 
-    invoke-static {v2, v1, v5, v6}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v5, v6}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1016,7 +1014,7 @@
 
     const-string v6, "     directMemory: "
 
-    invoke-static {v2, v1, v5, v6}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v5, v6}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1030,7 +1028,7 @@
 
     const-string v5, "MiB"
 
-    invoke-static {v1, v5, v4}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v1, v5, v4}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1038,7 +1036,7 @@
 
     const-string v6, "       heapMemory: "
 
-    invoke-static {v2, v1, v4, v6}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v4, v6}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1050,7 +1048,7 @@
 
     move-result v4
 
-    invoke-static {v1, v5, v4}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v1, v5, v4}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1058,7 +1056,7 @@
 
     const-string v6, "    acquiredBytes: "
 
-    invoke-static {v2, v1, v4, v6}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v4, v6}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1068,7 +1066,7 @@
 
     move-result v4
 
-    invoke-static {v1, v5, v4}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v1, v5, v4}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1076,7 +1074,7 @@
 
     const-string v6, "      reusedBytes: "
 
-    invoke-static {v2, v1, v4, v6}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v4, v6}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1086,7 +1084,7 @@
 
     move-result v4
 
-    invoke-static {v1, v5, v4}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v1, v5, v4}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1094,7 +1092,7 @@
 
     const-string v5, "    acquiredCount: "
 
-    invoke-static {v2, v1, v4, v5}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v4, v5}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1110,7 +1108,7 @@
 
     const-string v5, "      reusedCount: "
 
-    invoke-static {v2, v1, v4, v5}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v4, v5}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1126,7 +1124,7 @@
 
     const-string v5, "    releasedCount: "
 
-    invoke-static {v2, v1, v4, v5}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v4, v5}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1142,7 +1140,7 @@
 
     const-string v5, "    replacedCount: "
 
-    invoke-static {v2, v1, v4, v5}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v4, v5}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1158,7 +1156,7 @@
 
     const-string v5, " minAcquiredBytes: "
 
-    invoke-static {v2, v1, v4, v5}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v4, v5}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1174,7 +1172,7 @@
 
     const-string v5, " maxAcquiredBytes: "
 
-    invoke-static {v2, v1, v4, v5}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v4, v5}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1190,7 +1188,7 @@
 
     const-string v5, "       efficiency: "
 
-    invoke-static {v2, v1, v4, v5}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v4, v5}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 

@@ -42,7 +42,7 @@
         }
     .end annotation
 
-    sget-object v0, Landroid/support/v4/os/a;->a0:Ljava/lang/String;
+    sget-object v0, Landroid/support/v4/os/a;->W:Ljava/lang/String;
 
     const/4 v1, 0x1
 
@@ -99,7 +99,7 @@
 
     check-cast p0, Landroid/support/v4/os/ResultReceiver$b;
 
-    invoke-virtual {p0, p1, p2}, Landroid/support/v4/os/ResultReceiver$b;->Q(ILandroid/os/Bundle;)V
+    invoke-virtual {p0, p1, p2}, Landroid/support/v4/os/ResultReceiver$b;->L(ILandroid/os/Bundle;)V
 
     return v1
 .end method

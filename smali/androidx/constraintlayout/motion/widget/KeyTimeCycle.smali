@@ -1421,7 +1421,7 @@
 
     if-ne v0, v1, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     iget v0, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mAlpha:F
@@ -1685,7 +1685,7 @@
 
     const-string v2, "CUSTOM,"
 
-    invoke-static {v2, v1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1700,6 +1700,7 @@
     goto :goto_0
 
     :cond_d
+    :goto_1
     return-void
 .end method
 
@@ -1993,7 +1994,7 @@
     :goto_0
     packed-switch v1, :pswitch_data_0
 
-    goto/16 :goto_1
+    return-void
 
     :pswitch_0
     instance-of p1, p2, Ljava/lang/Integer;
@@ -2006,7 +2007,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mWaveShape:I
 
-    goto/16 :goto_1
+    return-void
 
     :cond_11
     iput v0, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mWaveShape:I
@@ -2017,7 +2018,7 @@
 
     iput-object p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mCustomWaveShape:Ljava/lang/String;
 
-    goto/16 :goto_1
+    return-void
 
     :pswitch_1
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toInt(Ljava/lang/Object;)I
@@ -2026,7 +2027,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mCurveFit:I
 
-    goto/16 :goto_1
+    return-void
 
     :pswitch_2
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2035,7 +2036,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mWavePeriod:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_3
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2044,7 +2045,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mWaveOffset:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_4
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2053,7 +2054,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mAlpha:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_5
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2062,7 +2063,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mTransitionPathRotate:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_6
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2071,7 +2072,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mElevation:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_7
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2080,7 +2081,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mRotation:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_8
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2089,7 +2090,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mScaleY:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_9
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2098,7 +2099,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mScaleX:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_a
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2107,7 +2108,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mTranslationZ:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_b
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2116,7 +2117,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mTranslationY:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_c
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2125,7 +2126,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mTranslationX:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_d
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2134,7 +2135,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mRotationY:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_e
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2143,7 +2144,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mRotationX:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_f
     invoke-virtual {p2}, Ljava/lang/Object;->toString()Ljava/lang/String;
@@ -2152,7 +2153,7 @@
 
     iput-object p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mTransitionEasing:Ljava/lang/String;
 
-    goto :goto_1
+    return-void
 
     :pswitch_10
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -2161,7 +2162,6 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;->mProgress:F
 
-    :goto_1
     return-void
 
     :sswitch_data_0

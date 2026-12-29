@@ -29,7 +29,7 @@
         "(Ljava/lang/Runnable;Landroidx/core/util/Consumer;)V",
         "(Ljava/lang/Runnable;)V",
         "shouldBeRegistered",
-        "Lkf/A;",
+        "Lnf/x;",
         "updateBackInvokedCallbackState",
         "(Z)V",
         "updateEnabledCallbacks",
@@ -63,9 +63,9 @@
         "dispatchOnBackCancelled",
         "Ljava/lang/Runnable;",
         "Landroidx/core/util/Consumer;",
-        "Llf/h;",
+        "Lof/h;",
         "onBackPressedCallbacks",
-        "Llf/h;",
+        "Lof/h;",
         "inProgressCallback",
         "Landroidx/activity/OnBackPressedCallback;",
         "Landroid/window/OnBackInvokedCallback;",
@@ -104,10 +104,10 @@
 
 .field private onBackInvokedCallback:Landroid/window/OnBackInvokedCallback;
 
-.field private final onBackPressedCallbacks:Llf/h;
+.field private final onBackPressedCallbacks:Lof/h;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Llf/h<",
+            "Lof/h<",
             "Landroidx/activity/OnBackPressedCallback;",
             ">;"
         }
@@ -188,11 +188,11 @@
     iput-object p2, p0, Landroidx/activity/OnBackPressedDispatcher;->onHasEnabledCallbacksChanged:Landroidx/core/util/Consumer;
 
     .line 5
-    new-instance p1, Llf/h;
+    new-instance p1, Lof/h;
 
-    invoke-direct {p1}, Llf/h;-><init>()V
+    invoke-direct {p1}, Lof/h;-><init>()V
 
-    iput-object p1, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Llf/h;
+    iput-object p1, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Lof/h;
 
     .line 6
     sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
@@ -224,7 +224,7 @@
 
     invoke-direct {v2, p0}, Landroidx/activity/OnBackPressedDispatcher$4;-><init>(Landroidx/activity/OnBackPressedDispatcher;)V
 
-    invoke-virtual {p1, p2, v0, v1, v2}, Landroidx/activity/OnBackPressedDispatcher$Api34Impl;->createOnBackAnimationCallback(Lzf/l;Lzf/l;Lzf/a;Lzf/a;)Landroid/window/OnBackInvokedCallback;
+    invoke-virtual {p1, p2, v0, v1, v2}, Landroidx/activity/OnBackPressedDispatcher$Api34Impl;->createOnBackAnimationCallback(LCf/l;LCf/l;LCf/a;LCf/a;)Landroid/window/OnBackInvokedCallback;
 
     move-result-object p1
 
@@ -238,7 +238,7 @@
 
     invoke-direct {p2, p0}, Landroidx/activity/OnBackPressedDispatcher$5;-><init>(Landroidx/activity/OnBackPressedDispatcher;)V
 
-    invoke-virtual {p1, p2}, Landroidx/activity/OnBackPressedDispatcher$Api33Impl;->createOnBackInvokedCallback(Lzf/a;)Landroid/window/OnBackInvokedCallback;
+    invoke-virtual {p1, p2}, Landroidx/activity/OnBackPressedDispatcher$Api33Impl;->createOnBackInvokedCallback(LCf/a;)Landroid/window/OnBackInvokedCallback;
 
     move-result-object p1
 
@@ -258,10 +258,10 @@
     return-object p0
 .end method
 
-.method public static final synthetic access$getOnBackPressedCallbacks$p(Landroidx/activity/OnBackPressedDispatcher;)Llf/h;
+.method public static final synthetic access$getOnBackPressedCallbacks$p(Landroidx/activity/OnBackPressedDispatcher;)Lof/h;
     .locals 0
 
-    iget-object p0, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Llf/h;
+    iget-object p0, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Lof/h;
 
     return-object p0
 .end method
@@ -317,7 +317,7 @@
 
     if-nez v0, :cond_2
 
-    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Llf/h;
+    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Lof/h;
 
     invoke-interface {v0}, Ljava/util/List;->size()I
 
@@ -378,7 +378,7 @@
 
     if-nez v0, :cond_2
 
-    iget-object p0, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Llf/h;
+    iget-object p0, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Lof/h;
 
     invoke-interface {p0}, Ljava/util/List;->size()I
 
@@ -431,7 +431,7 @@
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
 
-    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Llf/h;
+    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Lof/h;
 
     invoke-interface {v0}, Ljava/util/List;->size()I
 
@@ -517,7 +517,7 @@
 
     iput-boolean p1, p0, Landroidx/activity/OnBackPressedDispatcher;->backInvokedCallbackRegistered:Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-nez p1, :cond_1
@@ -533,7 +533,6 @@
     iput-boolean v2, p0, Landroidx/activity/OnBackPressedDispatcher;->backInvokedCallbackRegistered:Z
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -542,13 +541,13 @@
 
     iget-boolean v0, p0, Landroidx/activity/OnBackPressedDispatcher;->hasEnabledCallbacks:Z
 
-    iget-object v1, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Llf/h;
+    iget-object v1, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Lof/h;
 
     const/4 v2, 0x0
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Llf/h;->isEmpty()Z
+    invoke-virtual {v1}, Lof/h;->isEmpty()Z
 
     move-result v3
 
@@ -618,7 +617,7 @@
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
 
-    const-string v0, "onBackPressedCallback"
+    const-string/jumbo v0, "onBackPressedCallback"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -633,11 +632,11 @@
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
 
-    const-string v0, "owner"
+    const-string/jumbo v0, "owner"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "onBackPressedCallback"
+    const-string/jumbo v0, "onBackPressedCallback"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -674,7 +673,7 @@
 
     invoke-direct {p1, p0}, Landroidx/activity/OnBackPressedDispatcher$addCallback$1;-><init>(Ljava/lang/Object;)V
 
-    invoke-virtual {p2, p1}, Landroidx/activity/OnBackPressedCallback;->setEnabledChangedCallback$activity_release(Lzf/a;)V
+    invoke-virtual {p2, p1}, Landroidx/activity/OnBackPressedCallback;->setEnabledChangedCallback$activity_release(LCf/a;)V
 
     return-void
 .end method
@@ -684,13 +683,13 @@
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
 
-    const-string v0, "onBackPressedCallback"
+    const-string/jumbo v0, "onBackPressedCallback"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Llf/h;
+    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Lof/h;
 
-    invoke-virtual {v0, p1}, Llf/h;->addLast(Ljava/lang/Object;)V
+    invoke-virtual {v0, p1}, Lof/h;->addLast(Ljava/lang/Object;)V
 
     new-instance v0, Landroidx/activity/OnBackPressedDispatcher$OnBackPressedCancellable;
 
@@ -704,7 +703,7 @@
 
     invoke-direct {v1, p0}, Landroidx/activity/OnBackPressedDispatcher$addCancellableCallback$1;-><init>(Ljava/lang/Object;)V
 
-    invoke-virtual {p1, v1}, Landroidx/activity/OnBackPressedCallback;->setEnabledChangedCallback$activity_release(Lzf/a;)V
+    invoke-virtual {p1, v1}, Landroidx/activity/OnBackPressedCallback;->setEnabledChangedCallback$activity_release(LCf/a;)V
 
     return-object v0
 .end method
@@ -777,7 +776,7 @@
 
     if-nez v0, :cond_2
 
-    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Llf/h;
+    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcher;->onBackPressedCallbacks:Lof/h;
 
     invoke-interface {v0}, Ljava/util/List;->size()I
 

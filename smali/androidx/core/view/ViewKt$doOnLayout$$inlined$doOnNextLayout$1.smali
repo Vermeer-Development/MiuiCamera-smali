@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/view/ViewKt;->doOnLayout(Landroid/view/View;Lzf/l;)V
+    value = Landroidx/core/view/ViewKt;->doOnLayout(Landroid/view/View;LCf/l;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -34,7 +34,7 @@
         "oldTop",
         "oldRight",
         "oldBottom",
-        "Lkf/A;",
+        "Lnf/x;",
         "onLayoutChange",
         "(Landroid/view/View;IIIIIIII)V",
         "core-ktx_release"
@@ -50,14 +50,14 @@
 
 
 # instance fields
-.field final synthetic $action$inlined:Lzf/l;
+.field final synthetic $action$inlined:LCf/l;
 
 
 # direct methods
-.method public constructor <init>(Lzf/l;)V
+.method public constructor <init>(LCf/l;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/core/view/ViewKt$doOnLayout$$inlined$doOnNextLayout$1;->$action$inlined:Lzf/l;
+    iput-object p1, p0, Landroidx/core/view/ViewKt$doOnLayout$$inlined$doOnNextLayout$1;->$action$inlined:LCf/l;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -71,9 +71,9 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->removeOnLayoutChangeListener(Landroid/view/View$OnLayoutChangeListener;)V
 
-    iget-object p0, p0, Landroidx/core/view/ViewKt$doOnLayout$$inlined$doOnNextLayout$1;->$action$inlined:Lzf/l;
+    iget-object p0, p0, Landroidx/core/view/ViewKt$doOnLayout$$inlined$doOnNextLayout$1;->$action$inlined:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

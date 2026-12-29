@@ -221,9 +221,9 @@
 
     if-nez v2, :cond_8
 
-    sget v2, LCh/a$c;->actionBarTabBadgeIcon:I
+    sget v2, LGh/a$c;->actionBarTabBadgeIcon:I
 
-    invoke-static {v1, v2}, Lni/d;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v1, v2}, Lri/d;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v2
 
@@ -347,7 +347,7 @@
 
     move-result p1
 
-    invoke-static {v0, p1}, Lni/d;->c(Landroid/content/Context;I)I
+    invoke-static {v0, p1}, Lri/d;->c(Landroid/content/Context;I)I
 
     move-result p1
 

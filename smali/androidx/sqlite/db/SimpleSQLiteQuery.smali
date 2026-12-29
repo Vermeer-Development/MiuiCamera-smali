@@ -30,7 +30,7 @@
         "(Ljava/lang/String;)V",
         "Landroidx/sqlite/db/SupportSQLiteProgram;",
         "statement",
-        "Lkf/A;",
+        "Lnf/x;",
         "bindTo",
         "(Landroidx/sqlite/db/SupportSQLiteProgram;)V",
         "Ljava/lang/String;",
@@ -151,12 +151,11 @@
 
     array-length p0, p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

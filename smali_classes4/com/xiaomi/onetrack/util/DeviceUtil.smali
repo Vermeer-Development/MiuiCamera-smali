@@ -354,11 +354,6 @@
 
     return-object p0
 
-    :catchall_0
-    move-exception p0
-
-    goto :goto_0
-
     .line 4
     :cond_0
     invoke-virtual {p0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
@@ -393,8 +388,10 @@
 
     return-object p0
 
+    :catchall_0
+    move-exception p0
+
     .line 7
-    :goto_0
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "getandroid d throwable:"

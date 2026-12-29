@@ -42,7 +42,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowablePublishAlt;
 
-    invoke-interface {p0}, Lio/reactivex/internal/operators/flowable/FlowablePublishClassic;->publishSource()LHj/b;
+    invoke-interface {p0}, Lio/reactivex/internal/operators/flowable/FlowablePublishClassic;->publishSource()LKj/b;
 
     move-result-object v1
 
@@ -50,7 +50,7 @@
 
     move-result p0
 
-    invoke-direct {v0, v1, p0}, Lio/reactivex/internal/operators/flowable/FlowablePublishAlt;-><init>(LHj/b;I)V
+    invoke-direct {v0, v1, p0}, Lio/reactivex/internal/operators/flowable/FlowablePublishAlt;-><init>(LKj/b;I)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/flowables/ConnectableFlowable;)Lio/reactivex/flowables/ConnectableFlowable;
 
@@ -353,13 +353,11 @@
     invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 9
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableRefCount;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableRefCount;
 
     invoke-direct {p0}, Lio/reactivex/flowables/ConnectableFlowable;->onRefCount()Lio/reactivex/flowables/ConnectableFlowable;
 
     move-result-object v2
-
-    move-object v1, v0
 
     move v3, p1
 
@@ -371,7 +369,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/flowable/FlowableRefCount;-><init>(Lio/reactivex/flowables/ConnectableFlowable;IJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 

@@ -28,7 +28,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, LA/N;->i(Ljava/lang/String;Z)V
+    invoke-static {p0, v0}, LC/G;->f(Ljava/lang/String;Z)V
 
     return-void
 .end method
@@ -108,7 +108,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, LA/N;->i(Ljava/lang/String;Z)V
+    invoke-static {p0, v0}, LC/G;->f(Ljava/lang/String;Z)V
 
     return-void
 .end method

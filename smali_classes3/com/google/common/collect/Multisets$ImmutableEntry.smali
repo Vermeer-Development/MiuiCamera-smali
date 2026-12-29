@@ -109,9 +109,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     const/4 p0, 0x0
 
     return-object p0

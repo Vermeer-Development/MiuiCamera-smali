@@ -31,22 +31,22 @@
 
 
 # virtual methods
-.method public final a(ILNd/d;)V
+.method public final a(ILPd/d;)V
     .locals 2
-    .param p2    # LNd/d;
+    .param p2    # LPd/d;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
 
     iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;->a:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;
 
-    iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->r:LNd/d;
+    iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->r:LPd/d;
 
     if-eqz v0, :cond_0
 
-    iget-object v1, p2, LNd/d;->a:Ljava/lang/String;
+    iget-object v1, p2, LPd/d;->a:Ljava/lang/String;
 
-    iget-object v0, v0, LNd/d;->a:Ljava/lang/String;
+    iget-object v0, v0, LPd/d;->a:Ljava/lang/String;
 
     invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -63,7 +63,7 @@
 
     invoke-virtual {v0, v1}, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->setNeedShake(Z)V
 
-    iput-object p2, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->r:LNd/d;
+    iput-object p2, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->r:LPd/d;
 
     iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->j:Ljava/util/HashMap;
 
@@ -79,9 +79,9 @@
 
     invoke-virtual {v0, v1, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
+    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
 
-    invoke-virtual {p0, p2}, Lqe/l;->b(LNd/d;)V
+    invoke-virtual {p0, p2}, Lse/n;->b(LPd/d;)V
 
     return-void
 .end method

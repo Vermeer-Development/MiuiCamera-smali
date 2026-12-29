@@ -405,7 +405,7 @@
 
     move-object/from16 v1, p2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v2
 
@@ -492,7 +492,7 @@
 
     move-result-object v7
 
-    const-string v8, "percentX"
+    const-string/jumbo v8, "percentX"
 
     invoke-virtual {v5, v8, v7}, Landroidx/constraintlayout/motion/widget/KeyPosition;->setValue(Ljava/lang/String;Ljava/lang/Object;)V
 
@@ -500,7 +500,7 @@
 
     move-result-object v7
 
-    const-string v9, "percentY"
+    const-string/jumbo v9, "percentY"
 
     invoke-virtual {v5, v9, v7}, Landroidx/constraintlayout/motion/widget/KeyPosition;->setValue(Ljava/lang/String;Ljava/lang/Object;)V
 
@@ -622,141 +622,153 @@
     :goto_1
     iget v13, v0, Landroidx/constraintlayout/helper/widget/MotionEffect;->fadeMove:I
 
-    const/4 v14, -0x1
+    move/from16 v16, v6
+
+    const/4 v6, -0x1
 
     const/16 v17, 0x0
 
-    if-ne v13, v14, :cond_a
+    if-ne v13, v6, :cond_b
 
     const/4 v13, 0x4
 
-    new-array v14, v13, [I
+    new-array v6, v13, [I
 
-    move v13, v6
+    move/from16 v15, v16
+
+    const/16 v18, 0x3
+
+    const/16 v19, 0x2
 
     :goto_2
-    array-length v15, v2
+    array-length v14, v2
 
-    if-ge v13, v15, :cond_8
+    if-ge v15, v14, :cond_8
 
-    aget-object v15, v2, v13
+    aget-object v14, v2, v15
 
-    invoke-virtual {v1, v15}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v14}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v15
+    move-result-object v14
 
-    check-cast v15, Landroidx/constraintlayout/motion/widget/MotionController;
+    check-cast v14, Landroidx/constraintlayout/motion/widget/MotionController;
 
-    if-nez v15, :cond_3
+    if-nez v14, :cond_3
 
     goto :goto_3
 
     :cond_3
-    invoke-virtual {v15}, Landroidx/constraintlayout/motion/widget/MotionController;->getFinalX()F
+    invoke-virtual {v14}, Landroidx/constraintlayout/motion/widget/MotionController;->getFinalX()F
 
     move-result v20
 
-    invoke-virtual {v15}, Landroidx/constraintlayout/motion/widget/MotionController;->getStartX()F
+    invoke-virtual {v14}, Landroidx/constraintlayout/motion/widget/MotionController;->getStartX()F
 
     move-result v21
 
     sub-float v20, v20, v21
 
-    invoke-virtual {v15}, Landroidx/constraintlayout/motion/widget/MotionController;->getFinalY()F
+    invoke-virtual {v14}, Landroidx/constraintlayout/motion/widget/MotionController;->getFinalY()F
 
     move-result v21
 
-    invoke-virtual {v15}, Landroidx/constraintlayout/motion/widget/MotionController;->getStartY()F
+    invoke-virtual {v14}, Landroidx/constraintlayout/motion/widget/MotionController;->getStartY()F
 
-    move-result v15
+    move-result v14
 
-    sub-float v21, v21, v15
+    sub-float v21, v21, v14
 
-    cmpg-float v15, v21, v17
+    cmpg-float v14, v21, v17
 
-    if-gez v15, :cond_4
+    if-gez v14, :cond_4
 
-    aget v15, v14, v10
+    aget v14, v6, v10
 
-    add-int/2addr v15, v10
+    add-int/2addr v14, v10
 
-    aput v15, v14, v10
+    aput v14, v6, v10
 
     :cond_4
-    cmpl-float v15, v21, v17
+    cmpl-float v14, v21, v17
 
-    if-lez v15, :cond_5
+    if-lez v14, :cond_5
 
-    aget v15, v14, v6
+    aget v14, v6, v16
 
-    add-int/2addr v15, v10
+    add-int/2addr v14, v10
 
-    aput v15, v14, v6
+    aput v14, v6, v16
 
     :cond_5
-    cmpl-float v15, v20, v17
+    cmpl-float v14, v20, v17
 
-    if-lez v15, :cond_6
+    if-lez v14, :cond_6
 
-    const/4 v15, 0x3
+    aget v14, v6, v18
 
-    aget v19, v14, v15
+    add-int/2addr v14, v10
 
-    add-int/lit8 v19, v19, 0x1
-
-    aput v19, v14, v15
+    aput v14, v6, v18
 
     :cond_6
-    cmpg-float v15, v20, v17
+    cmpg-float v14, v20, v17
 
-    if-gez v15, :cond_7
+    if-gez v14, :cond_7
 
-    const/4 v15, 0x2
+    aget v14, v6, v19
 
-    aget v16, v14, v15
+    add-int/2addr v14, v10
 
-    add-int/lit8 v16, v16, 0x1
-
-    aput v16, v14, v15
+    aput v14, v6, v19
 
     :cond_7
     :goto_3
-    add-int/lit8 v13, v13, 0x1
+    add-int/lit8 v15, v15, 0x1
 
     goto :goto_2
 
     :cond_8
-    aget v13, v14, v6
+    aget v14, v6, v16
 
-    move v15, v13
+    move v15, v14
 
-    move v13, v6
+    move/from16 v14, v16
 
     :goto_4
-    const/4 v6, 0x4
+    if-ge v10, v13, :cond_a
 
-    if-ge v10, v6, :cond_a
+    aget v13, v6, v10
 
-    aget v6, v14, v10
+    if-ge v15, v13, :cond_9
 
-    if-ge v15, v6, :cond_9
+    move v14, v10
 
-    move v15, v6
-
-    move v13, v10
+    move v15, v13
 
     :cond_9
     add-int/lit8 v10, v10, 0x1
 
+    const/4 v13, 0x4
+
     goto :goto_4
 
     :cond_a
-    const/4 v6, 0x0
+    move v13, v14
+
+    goto :goto_5
+
+    :cond_b
+    const/16 v18, 0x3
+
+    const/16 v19, 0x2
 
     :goto_5
+    move/from16 v6, v16
+
+    :goto_6
     array-length v10, v2
 
-    if-ge v6, v10, :cond_16
+    if-ge v6, v10, :cond_17
 
     aget-object v10, v2, v6
 
@@ -766,17 +778,17 @@
 
     check-cast v10, Landroidx/constraintlayout/motion/widget/MotionController;
 
-    if-nez v10, :cond_c
+    if-nez v10, :cond_d
 
-    :cond_b
-    :goto_6
+    :cond_c
+    :goto_7
     move-object/from16 v1, p1
 
     const/4 v15, -0x1
 
-    goto/16 :goto_a
+    goto/16 :goto_b
 
-    :cond_c
+    :cond_d
     invoke-virtual {v10}, Landroidx/constraintlayout/motion/widget/MotionController;->getFinalX()F
 
     move-result v14
@@ -793,102 +805,102 @@
 
     invoke-virtual {v10}, Landroidx/constraintlayout/motion/widget/MotionController;->getStartY()F
 
-    move-result v18
+    move-result v16
 
-    sub-float v15, v15, v18
+    sub-float v15, v15, v16
 
-    if-nez v13, :cond_f
+    if-nez v13, :cond_10
 
     cmpl-float v15, v15, v17
 
-    if-lez v15, :cond_d
+    if-lez v15, :cond_e
 
     iget-boolean v15, v0, Landroidx/constraintlayout/helper/widget/MotionEffect;->motionEffectStrictMove:Z
 
-    if-eqz v15, :cond_e
+    if-eqz v15, :cond_f
 
     cmpl-float v14, v14, v17
 
-    if-nez v14, :cond_d
-
-    goto :goto_7
-
-    :cond_d
-    const/4 v1, 0x3
-
-    goto :goto_9
-
-    :cond_e
-    :goto_7
-    const/4 v1, 0x3
+    if-nez v14, :cond_e
 
     goto :goto_8
 
+    :cond_e
+    move/from16 v1, v18
+
+    goto :goto_a
+
     :cond_f
-    const/4 v1, 0x1
+    :goto_8
+    move/from16 v1, v18
 
-    if-ne v13, v1, :cond_10
-
-    cmpg-float v15, v15, v17
-
-    if-gez v15, :cond_d
-
-    iget-boolean v15, v0, Landroidx/constraintlayout/helper/widget/MotionEffect;->motionEffectStrictMove:Z
-
-    if-eqz v15, :cond_e
-
-    cmpl-float v14, v14, v17
-
-    if-nez v14, :cond_d
-
-    goto :goto_7
+    goto :goto_9
 
     :cond_10
-    const/4 v1, 0x2
+    const/4 v1, 0x1
 
     if-ne v13, v1, :cond_11
 
-    cmpg-float v14, v14, v17
+    cmpg-float v15, v15, v17
 
-    if-gez v14, :cond_d
+    if-gez v15, :cond_e
 
-    iget-boolean v14, v0, Landroidx/constraintlayout/helper/widget/MotionEffect;->motionEffectStrictMove:Z
+    iget-boolean v15, v0, Landroidx/constraintlayout/helper/widget/MotionEffect;->motionEffectStrictMove:Z
 
-    if-eqz v14, :cond_e
-
-    cmpl-float v14, v15, v17
-
-    if-nez v14, :cond_d
-
-    goto :goto_7
-
-    :cond_11
-    const/4 v1, 0x3
-
-    if-ne v13, v1, :cond_12
+    if-eqz v15, :cond_f
 
     cmpl-float v14, v14, v17
 
-    if-lez v14, :cond_12
+    if-nez v14, :cond_e
+
+    goto :goto_8
+
+    :cond_11
+    move/from16 v1, v19
+
+    if-ne v13, v1, :cond_12
+
+    cmpg-float v14, v14, v17
+
+    if-gez v14, :cond_e
 
     iget-boolean v14, v0, Landroidx/constraintlayout/helper/widget/MotionEffect;->motionEffectStrictMove:Z
 
-    if-eqz v14, :cond_b
+    if-eqz v14, :cond_f
 
     cmpl-float v14, v15, v17
 
-    if-nez v14, :cond_12
+    if-nez v14, :cond_e
 
-    :goto_8
-    goto :goto_6
+    goto :goto_8
 
     :cond_12
+    move/from16 v1, v18
+
+    if-ne v13, v1, :cond_13
+
+    cmpl-float v14, v14, v17
+
+    if-lez v14, :cond_13
+
+    iget-boolean v14, v0, Landroidx/constraintlayout/helper/widget/MotionEffect;->motionEffectStrictMove:Z
+
+    if-eqz v14, :cond_c
+
+    cmpl-float v14, v15, v17
+
+    if-nez v14, :cond_13
+
     :goto_9
+    goto :goto_7
+
+    :cond_13
+    :goto_a
     iget v14, v0, Landroidx/constraintlayout/helper/widget/MotionEffect;->viewTransitionId:I
 
     const/4 v15, -0x1
 
-    if-ne v14, v15, :cond_15
+    if-ne v14, v15, :cond_16
 
     invoke-virtual {v10, v3}, Landroidx/constraintlayout/motion/widget/MotionController;->addKey(Landroidx/constraintlayout/motion/widget/Key;)V
 
@@ -900,38 +912,42 @@
 
     iget v14, v0, Landroidx/constraintlayout/helper/widget/MotionEffect;->motionEffectTranslationX:I
 
-    if-lez v14, :cond_13
+    if-lez v14, :cond_14
 
     invoke-virtual {v10, v8}, Landroidx/constraintlayout/motion/widget/MotionController;->addKey(Landroidx/constraintlayout/motion/widget/Key;)V
 
     invoke-virtual {v10, v11}, Landroidx/constraintlayout/motion/widget/MotionController;->addKey(Landroidx/constraintlayout/motion/widget/Key;)V
 
-    :cond_13
+    :cond_14
     iget v14, v0, Landroidx/constraintlayout/helper/widget/MotionEffect;->motionEffectTranslationY:I
 
-    if-lez v14, :cond_14
+    if-lez v14, :cond_15
 
     invoke-virtual {v10, v9}, Landroidx/constraintlayout/motion/widget/MotionController;->addKey(Landroidx/constraintlayout/motion/widget/Key;)V
 
     invoke-virtual {v10, v12}, Landroidx/constraintlayout/motion/widget/MotionController;->addKey(Landroidx/constraintlayout/motion/widget/Key;)V
 
-    :cond_14
+    :cond_15
     move-object/from16 v1, p1
 
-    goto :goto_a
+    goto :goto_b
 
-    :cond_15
+    :cond_16
     move-object/from16 v1, p1
 
     invoke-virtual {v1, v14, v10}, Landroidx/constraintlayout/motion/widget/MotionLayout;->applyViewTransition(ILandroidx/constraintlayout/motion/widget/MotionController;)Z
 
-    :goto_a
+    :goto_b
     add-int/lit8 v6, v6, 0x1
 
     move-object/from16 v1, p2
 
-    goto/16 :goto_5
+    const/16 v18, 0x3
 
-    :cond_16
+    const/16 v19, 0x2
+
+    goto/16 :goto_6
+
+    :cond_17
     return-void
 .end method

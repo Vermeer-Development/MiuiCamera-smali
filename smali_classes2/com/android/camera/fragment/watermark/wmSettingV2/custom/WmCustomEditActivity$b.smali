@@ -67,7 +67,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object p2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->h:Ljava/lang/String;
@@ -78,9 +78,9 @@
 
     if-nez p2, :cond_1
 
-    sget-object p2, Lx9/H;->a:Lx9/H;
+    sget-object p2, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {p2}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {p2}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p2
 
@@ -94,20 +94,20 @@
 
     invoke-static {v0, p3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p2}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {p2}, Lcom/xiaomi/cam/watermark/b;->p()LJc/a;
 
     move-result-object p2
 
-    invoke-virtual {p2, p0, v0}, LHc/a;->y(Landroid/content/Context;Ljava/lang/String;)Z
+    invoke-virtual {p2, p0, v0}, LJc/a;->A(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result p2
 
     goto :goto_0
 
     :cond_1
-    sget-object p2, Lx9/H;->a:Lx9/H;
+    sget-object p2, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {p2}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {p2}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p2
 
@@ -127,11 +127,11 @@
 
     invoke-static {v1, p3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p2}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {p2}, Lcom/xiaomi/cam/watermark/b;->p()LJc/a;
 
     move-result-object p2
 
-    invoke-virtual {p2, p0, v0, v1}, LHc/a;->A(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Z
+    invoke-virtual {p2, p0, v0, v1}, LJc/a;->C(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result p2
 
@@ -183,5 +183,6 @@
     invoke-virtual {p0, p1}, Landroid/widget/EditText;->setSelection(I)V
 
     :cond_2
+    :goto_1
     return-void
 .end method

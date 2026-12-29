@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lb1/a;
+.implements Ld1/a;
 
 
 # annotations
@@ -88,7 +88,7 @@
 
 .field public final f:Landroidx/lifecycle/ViewModelLazy;
 
-.field public final g:Lkf/n;
+.field public final g:Lnf/l;
 
 .field public final h:Lcom/android/camera/base/activity/BaseActivity$b;
 
@@ -107,11 +107,11 @@
 
     iput-object v0, p0, Lcom/android/camera/base/activity/BaseActivity;->e:Lcom/android/camera/SensorStateManager;
 
-    new-instance v0, LD9/a;
+    new-instance v0, LCd/d;
 
     const/4 v1, 0x2
 
-    invoke-direct {v0, p0, v1}, LD9/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LCd/d;-><init>(Ljava/lang/Object;I)V
 
     new-instance v1, Landroidx/lifecycle/ViewModelLazy;
 
@@ -119,7 +119,7 @@
 
     const-class v3, Lcom/android/camera/base/activity/BaseActivityViewModel;
 
-    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LGf/d;
+    invoke-virtual {v2, v3}, Lkotlin/jvm/internal/E;->b(Ljava/lang/Class;)LJf/d;
 
     move-result-object v2
 
@@ -131,21 +131,21 @@
 
     invoke-direct {v4, p0}, Lcom/android/camera/base/activity/BaseActivity$d;-><init>(Lcom/android/camera/base/activity/BaseActivity;)V
 
-    invoke-direct {v1, v2, v3, v0, v4}, Landroidx/lifecycle/ViewModelLazy;-><init>(LGf/d;Lzf/a;Lzf/a;Lzf/a;)V
+    invoke-direct {v1, v2, v3, v0, v4}, Landroidx/lifecycle/ViewModelLazy;-><init>(LJf/d;LCf/a;LCf/a;LCf/a;)V
 
     iput-object v1, p0, Lcom/android/camera/base/activity/BaseActivity;->f:Landroidx/lifecycle/ViewModelLazy;
 
-    new-instance v0, LR/a;
+    new-instance v0, LCd/e;
 
-    const/4 v1, 0x0
+    const/4 v1, 0x1
 
-    invoke-direct {v0, p0, v1}, LR/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LCd/e;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera/base/activity/BaseActivity;->g:Lkf/n;
+    iput-object v0, p0, Lcom/android/camera/base/activity/BaseActivity;->g:Lnf/l;
 
     new-instance v0, Lcom/android/camera/base/activity/BaseActivity$b;
 
@@ -161,29 +161,29 @@
 
     move-result-object v0
 
-    new-instance v1, LR/b;
+    new-instance v1, LT/a;
 
-    invoke-direct {v1, p0}, LR/b;-><init>(Lcom/android/camera/base/activity/BaseActivity;)V
+    const/4 v2, 0x0
+
+    invoke-direct {v1, p0, v2}, LT/a;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroidx/lifecycle/Lifecycle;->addObserver(Landroidx/lifecycle/LifecycleObserver;)V
 
     return-void
 .end method
 
-.method public static final ej(Lcom/android/camera/base/activity/BaseActivity;Lqf/c;)Ljava/lang/Object;
+.method public static final fj(Lcom/android/camera/base/activity/BaseActivity;Ltf/c;)Ljava/lang/Object;
     .locals 5
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    instance-of v0, p1, LR/d;
+    instance-of v0, p1, LT/d;
 
     if-eqz v0, :cond_0
 
     move-object v0, p1
 
-    check-cast v0, LR/d;
+    check-cast v0, LT/d;
 
-    iget v1, v0, LR/d;->c:I
+    iget v1, v0, LT/d;->c:I
 
     const/high16 v2, -0x80000000
 
@@ -193,21 +193,21 @@
 
     sub-int/2addr v1, v2
 
-    iput v1, v0, LR/d;->c:I
+    iput v1, v0, LT/d;->c:I
 
     goto :goto_0
 
     :cond_0
-    new-instance v0, LR/d;
+    new-instance v0, LT/d;
 
-    invoke-direct {v0, p0, p1}, LR/d;-><init>(Lcom/android/camera/base/activity/BaseActivity;Lqf/c;)V
+    invoke-direct {v0, p0, p1}, LT/d;-><init>(Lcom/android/camera/base/activity/BaseActivity;Ltf/c;)V
 
     :goto_0
-    iget-object p1, v0, LR/d;->a:Ljava/lang/Object;
+    iget-object p1, v0, LT/d;->a:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
-    iget v2, v0, LR/d;->c:I
+    iget v2, v0, LT/d;->c:I
 
     const/4 v3, 0x1
 
@@ -219,9 +219,9 @@
 
     if-ne v2, v4, :cond_1
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -233,116 +233,80 @@
     throw p0
 
     :cond_2
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
     :cond_3
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/base/activity/BaseActivity;->fj()Lcom/android/camera/base/activity/BaseActivityViewModel;
+    invoke-virtual {p0}, Lcom/android/camera/base/activity/BaseActivity;->gj()Lcom/android/camera/base/activity/BaseActivityViewModel;
 
     move-result-object p1
 
-    iput v3, v0, LR/d;->c:I
+    iput v3, v0, LT/d;->c:I
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance p1, LR/h;
+    new-instance p1, LT/i;
 
     const/4 v2, 0x0
 
-    invoke-direct {p1, v4, v2}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p1, v4, v2}, Ltf/i;-><init>(ILrf/e;)V
 
-    new-instance v2, LVg/A;
+    new-instance v2, LYg/D;
 
-    invoke-direct {v2, p1}, LVg/A;-><init>(Lzf/p;)V
+    invoke-direct {v2, p1}, LYg/D;-><init>(LCf/p;)V
 
-    sget-object p1, LSg/V;->a:LZg/c;
+    sget-object p1, LVg/T;->a:Ldh/c;
 
-    sget-object p1, LZg/b;->a:LZg/b;
+    sget-object p1, Ldh/b;->a:Ldh/b;
 
-    invoke-static {v2, p1}, LHh/c;->m(LVg/e;LSg/B;)LVg/e;
+    invoke-static {v2, p1}, LC3/Y1;->q(LYg/f;LVg/B;)LYg/f;
 
     move-result-object p1
 
     if-ne p1, v1, :cond_4
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_4
     :goto_1
-    check-cast p1, LVg/e;
+    check-cast p1, LYg/f;
 
-    sget-object v2, LSg/V;->a:LZg/c;
+    sget-object v2, LVg/T;->a:Ldh/c;
 
-    sget-object v2, LZg/b;->a:LZg/b;
+    sget-object v2, Ldh/b;->a:Ldh/b;
 
-    invoke-static {p1, v2}, LHh/c;->m(LVg/e;LSg/B;)LVg/e;
+    invoke-static {p1, v2}, LC3/Y1;->q(LYg/f;LVg/B;)LYg/f;
 
     move-result-object p1
 
-    new-instance v2, LR/e;
+    new-instance v2, LT/e;
 
-    invoke-direct {v2, p0}, LR/e;-><init>(Lcom/android/camera/base/activity/BaseActivity;)V
+    invoke-direct {v2, p0}, LT/e;-><init>(Lcom/android/camera/base/activity/BaseActivity;)V
 
-    iput v4, v0, LR/d;->c:I
+    iput v4, v0, LT/d;->c:I
 
-    invoke-interface {p1, v2, v0}, LVg/e;->collect(LVg/f;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p1, v2, v0}, LYg/f;->collect(LYg/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     if-ne p0, v1, :cond_5
 
-    goto :goto_3
+    :goto_2
+    return-object v1
 
     :cond_5
-    :goto_2
-    sget-object v1, Lkf/A;->a:Lkf/A;
-
     :goto_3
-    return-object v1
+    sget-object p0, Lnf/x;->a:Lnf/x;
+
+    return-object p0
 .end method
 
 
 # virtual methods
-.method public Ce(I)V
-    .locals 2
-    .param p1    # I
-        .annotation build Landroidx/annotation/IntRange;
-            from = 0x0L
-            to = 0xffL
-        .end annotation
-    .end param
-
-    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
-
-    move-result-object v0
-
-    int-to-float p1, p1
-
-    const/high16 v1, 0x437f0000    # 255.0f
-
-    div-float/2addr p1, v1
-
-    iput p1, v0, Landroid/view/WindowManager$LayoutParams;->screenBrightness:F
-
-    iput p1, p0, Lcom/android/camera/base/activity/BaseActivity;->i:F
-
-    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    move-result-object p0
-
-    invoke-virtual {p0, v0}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
-
-    return-void
-.end method
-
-.method public E6(I)V
+.method public F6(I)V
     .locals 2
     .param p1    # I
         .annotation build Landroidx/annotation/IntRange;
@@ -378,12 +342,48 @@
     return-void
 .end method
 
-.method public final fj()Lcom/android/camera/base/activity/BaseActivityViewModel;
+.method public Ge(I)V
+    .locals 2
+    .param p1    # I
+        .annotation build Landroidx/annotation/IntRange;
+            from = 0x0L
+            to = 0xffL
+        .end annotation
+    .end param
+
+    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
+
+    move-result-object v0
+
+    int-to-float p1, p1
+
+    const/high16 v1, 0x437f0000    # 255.0f
+
+    div-float/2addr p1, v1
+
+    iput p1, v0, Landroid/view/WindowManager$LayoutParams;->screenBrightness:F
+
+    iput p1, p0, Lcom/android/camera/base/activity/BaseActivity;->i:F
+
+    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
+    move-result-object p0
+
+    invoke-virtual {p0, v0}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
+
+    return-void
+.end method
+
+.method public final gj()Lcom/android/camera/base/activity/BaseActivityViewModel;
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera/base/activity/BaseActivity;->f:Landroidx/lifecycle/ViewModelLazy;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -392,10 +392,10 @@
     return-object p0
 .end method
 
-.method public abstract gj()Ljava/lang/String;
+.method public abstract hj()Ljava/lang/String;
 .end method
 
-.method public final jc()I
+.method public final mc()I
     .locals 1
     .annotation build Landroidx/annotation/IntRange;
         from = 0x0L
@@ -416,7 +416,7 @@
 
     mul-float/2addr p0, v0
 
-    invoke-static {p0}, LBf/a;->w(F)I
+    invoke-static {p0}, Lpc/e;->h(F)I
 
     move-result p0
 
@@ -424,7 +424,7 @@
 
     if-le p0, v0, :cond_0
 
-    move p0, v0
+    return v0
 
     :cond_0
     return p0
@@ -439,20 +439,20 @@
 
     move-result-object p1
 
-    new-instance v0, LR/f;
+    new-instance v0, LT/f;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, LR/f;-><init>(Lcom/android/camera/base/activity/BaseActivity;Lof/e;)V
+    invoke-direct {v0, p0, v1}, LT/f;-><init>(Lcom/android/camera/base/activity/BaseActivity;Lrf/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {p1, v1, v1, v0, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {p1, v1, v1, v0, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     return-void
 .end method
 
-.method public final sf()V
+.method public final uf()V
     .locals 3
 
     iget v0, p0, Lcom/android/camera/base/activity/BaseActivity;->i:F
@@ -463,7 +463,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
@@ -488,6 +488,5 @@
 
     invoke-virtual {p0, v0}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
 
-    :goto_0
     return-void
 .end method

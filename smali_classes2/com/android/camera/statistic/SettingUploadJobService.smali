@@ -52,7 +52,7 @@
 
     invoke-direct {v4, p0, v5}, Landroid/content/ComponentName;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
-    sget-wide v5, Lt6/b;->Z:J
+    sget-wide v5, Lv6/b;->Z:J
 
     const-wide/16 v7, 0x0
 
@@ -72,7 +72,7 @@
     :goto_0
     const-string p0, "scheduleSettingUploadJob: minimumLatency = "
 
-    invoke-static {v5, v6, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v6, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -137,13 +137,13 @@
 
     sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraWorkScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v1, LA/E1;
+    new-instance v1, LA2/i;
 
-    const/16 v2, 0xa
+    const/16 v2, 0x8
 
-    invoke-direct {v1, v2, p0, p1}, LA/E1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LA2/i;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     const/4 p0, 0x1
 

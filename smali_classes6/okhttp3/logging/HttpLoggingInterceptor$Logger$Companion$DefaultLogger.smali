@@ -27,7 +27,7 @@
         "()V",
         "",
         "message",
-        "Lkf/A;",
+        "Lnf/x;",
         "log",
         "(Ljava/lang/String;)V",
         "okhttp-logging-interceptor"

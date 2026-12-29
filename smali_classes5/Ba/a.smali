@@ -4,4448 +4,3478 @@
 
 
 # static fields
-.field public static final Color_PrimaryBtn:I = 0x7f060000
+.field public static final abc_action_bar_content_inset_material:I = 0x7f070000
 
-.field public static final Color_PrimaryText:I = 0x7f060001
+.field public static final abc_action_bar_content_inset_with_nav:I = 0x7f070001
 
-.field public static final Color_SecondaryText:I = 0x7f060002
+.field public static final abc_action_bar_default_height_material:I = 0x7f070002
 
-.field public static final Color_Theme:I = 0x7f060003
+.field public static final abc_action_bar_default_padding_end_material:I = 0x7f070003
 
-.field public static final Color_ThirdText:I = 0x7f060004
+.field public static final abc_action_bar_default_padding_start_material:I = 0x7f070004
 
-.field public static final abc_background_cache_hint_selector_material_dark:I = 0x7f060005
+.field public static final abc_action_bar_elevation_material:I = 0x7f070005
 
-.field public static final abc_background_cache_hint_selector_material_light:I = 0x7f060006
+.field public static final abc_action_bar_icon_vertical_padding_material:I = 0x7f070006
 
-.field public static final abc_btn_colored_borderless_text_material:I = 0x7f060007
+.field public static final abc_action_bar_overflow_padding_end_material:I = 0x7f070007
 
-.field public static final abc_btn_colored_text_material:I = 0x7f060008
+.field public static final abc_action_bar_overflow_padding_start_material:I = 0x7f070008
 
-.field public static final abc_color_highlight_material:I = 0x7f060009
+.field public static final abc_action_bar_stacked_max_height:I = 0x7f070009
 
-.field public static final abc_decor_view_status_guard:I = 0x7f06000a
+.field public static final abc_action_bar_stacked_tab_max_width:I = 0x7f07000a
 
-.field public static final abc_decor_view_status_guard_light:I = 0x7f06000b
+.field public static final abc_action_bar_subtitle_bottom_margin_material:I = 0x7f07000b
 
-.field public static final abc_hint_foreground_material_dark:I = 0x7f06000c
+.field public static final abc_action_bar_subtitle_top_margin_material:I = 0x7f07000c
 
-.field public static final abc_hint_foreground_material_light:I = 0x7f06000d
+.field public static final abc_action_button_min_height_material:I = 0x7f07000d
 
-.field public static final abc_primary_text_disable_only_material_dark:I = 0x7f06000e
+.field public static final abc_action_button_min_width_material:I = 0x7f07000e
 
-.field public static final abc_primary_text_disable_only_material_light:I = 0x7f06000f
+.field public static final abc_action_button_min_width_overflow_material:I = 0x7f07000f
 
-.field public static final abc_primary_text_material_dark:I = 0x7f060010
+.field public static final abc_alert_dialog_button_bar_height:I = 0x7f070010
 
-.field public static final abc_primary_text_material_light:I = 0x7f060011
+.field public static final abc_alert_dialog_button_dimen:I = 0x7f070011
 
-.field public static final abc_search_url_text:I = 0x7f060012
+.field public static final abc_button_inset_horizontal_material:I = 0x7f070012
 
-.field public static final abc_search_url_text_normal:I = 0x7f060013
+.field public static final abc_button_inset_vertical_material:I = 0x7f070013
 
-.field public static final abc_search_url_text_pressed:I = 0x7f060014
+.field public static final abc_button_padding_horizontal_material:I = 0x7f070014
 
-.field public static final abc_search_url_text_selected:I = 0x7f060015
+.field public static final abc_button_padding_vertical_material:I = 0x7f070015
 
-.field public static final abc_secondary_text_material_dark:I = 0x7f060016
+.field public static final abc_cascading_menus_min_smallest_width:I = 0x7f070016
 
-.field public static final abc_secondary_text_material_light:I = 0x7f060017
+.field public static final abc_config_prefDialogWidth:I = 0x7f070017
 
-.field public static final abc_tint_btn_checkable:I = 0x7f060018
+.field public static final abc_control_corner_material:I = 0x7f070018
 
-.field public static final abc_tint_default:I = 0x7f060019
+.field public static final abc_control_inset_material:I = 0x7f070019
 
-.field public static final abc_tint_edittext:I = 0x7f06001a
+.field public static final abc_control_padding_material:I = 0x7f07001a
 
-.field public static final abc_tint_seek_thumb:I = 0x7f06001b
+.field public static final abc_dialog_corner_radius_material:I = 0x7f07001b
 
-.field public static final abc_tint_spinner:I = 0x7f06001c
+.field public static final abc_dialog_fixed_height_major:I = 0x7f07001c
 
-.field public static final abc_tint_switch_track:I = 0x7f06001d
+.field public static final abc_dialog_fixed_height_minor:I = 0x7f07001d
 
-.field public static final accent_material_dark:I = 0x7f06001e
+.field public static final abc_dialog_fixed_width_major:I = 0x7f07001e
 
-.field public static final accent_material_light:I = 0x7f06001f
+.field public static final abc_dialog_fixed_width_minor:I = 0x7f07001f
 
-.field public static final alpha12_black:I = 0x7f060023
+.field public static final abc_dialog_list_padding_bottom_no_buttons:I = 0x7f070020
 
-.field public static final alpha20_black:I = 0x7f060024
+.field public static final abc_dialog_list_padding_top_no_title:I = 0x7f070021
 
-.field public static final alpha24_black:I = 0x7f060025
+.field public static final abc_dialog_min_width_major:I = 0x7f070022
 
-.field public static final alpha30_black:I = 0x7f060027
+.field public static final abc_dialog_min_width_minor:I = 0x7f070023
 
-.field public static final alpha33_black:I = 0x7f060029
+.field public static final abc_dialog_padding_material:I = 0x7f070024
 
-.field public static final alpha5_black:I = 0x7f06002e
+.field public static final abc_dialog_padding_top_material:I = 0x7f070025
 
-.field public static final alpha60_black:I = 0x7f06002f
+.field public static final abc_dialog_title_divider_material:I = 0x7f070026
 
-.field public static final alpha70_black:I = 0x7f060032
+.field public static final abc_disabled_alpha_material_dark:I = 0x7f070027
 
-.field public static final alpha75_black:I = 0x7f060034
+.field public static final abc_disabled_alpha_material_light:I = 0x7f070028
 
-.field public static final alpha80_black:I = 0x7f060035
+.field public static final abc_dropdownitem_icon_width:I = 0x7f070029
 
-.field public static final alpha_a0_black:I = 0x7f060038
+.field public static final abc_dropdownitem_text_padding_left:I = 0x7f07002a
 
-.field public static final alpha_dc_black:I = 0x7f060039
+.field public static final abc_dropdownitem_text_padding_right:I = 0x7f07002b
 
-.field public static final androidx_core_ripple_material_light:I = 0x7f06003c
+.field public static final abc_edit_text_inset_bottom_material:I = 0x7f07002c
 
-.field public static final androidx_core_secondary_text_default_material_light:I = 0x7f06003d
+.field public static final abc_edit_text_inset_horizontal_material:I = 0x7f07002d
 
-.field public static final background_floating_material_dark:I = 0x7f06004c
+.field public static final abc_edit_text_inset_top_material:I = 0x7f07002e
 
-.field public static final background_floating_material_light:I = 0x7f06004d
+.field public static final abc_floating_window_z:I = 0x7f07002f
 
-.field public static final background_material_dark:I = 0x7f06004e
+.field public static final abc_list_item_height_large_material:I = 0x7f070030
 
-.field public static final background_material_light:I = 0x7f06004f
+.field public static final abc_list_item_height_material:I = 0x7f070031
 
-.field public static final background_normal_cv:I = 0x7f060051
+.field public static final abc_list_item_height_small_material:I = 0x7f070032
 
-.field public static final background_normal_cv_light:I = 0x7f060052
+.field public static final abc_list_item_padding_horizontal_material:I = 0x7f070033
 
-.field public static final beauty_mode_item_logo_color:I = 0x7f06005c
+.field public static final abc_panel_menu_list_width:I = 0x7f070034
 
-.field public static final black:I = 0x7f06008c
+.field public static final abc_progress_bar_height_material:I = 0x7f070035
 
-.field public static final bright_foreground_disabled_material_dark:I = 0x7f06009a
+.field public static final abc_search_view_preferred_height:I = 0x7f070036
 
-.field public static final bright_foreground_disabled_material_light:I = 0x7f06009b
+.field public static final abc_search_view_preferred_width:I = 0x7f070037
 
-.field public static final bright_foreground_inverse_material_dark:I = 0x7f06009c
+.field public static final abc_seekbar_track_background_height_material:I = 0x7f070038
 
-.field public static final bright_foreground_inverse_material_light:I = 0x7f06009d
+.field public static final abc_seekbar_track_progress_height_material:I = 0x7f070039
 
-.field public static final bright_foreground_material_dark:I = 0x7f06009e
+.field public static final abc_select_dialog_padding_start_material:I = 0x7f07003a
 
-.field public static final bright_foreground_material_light:I = 0x7f06009f
+.field public static final abc_star_big:I = 0x7f07003b
 
-.field public static final button_material_dark:I = 0x7f0600a5
+.field public static final abc_star_medium:I = 0x7f07003c
 
-.field public static final button_material_light:I = 0x7f0600a6
+.field public static final abc_star_small:I = 0x7f07003d
 
-.field public static final call_notification_answer_color:I = 0x7f0600a7
+.field public static final abc_switch_padding:I = 0x7f07003e
 
-.field public static final call_notification_decline_color:I = 0x7f0600a8
+.field public static final abc_text_size_body_1_material:I = 0x7f07003f
 
-.field public static final cardview_dark_background:I = 0x7f0600aa
+.field public static final abc_text_size_body_2_material:I = 0x7f070040
 
-.field public static final cardview_light_background:I = 0x7f0600ab
+.field public static final abc_text_size_button_material:I = 0x7f070041
 
-.field public static final cardview_shadow_end_color:I = 0x7f0600ac
+.field public static final abc_text_size_caption_material:I = 0x7f070042
 
-.field public static final cardview_shadow_start_color:I = 0x7f0600ad
+.field public static final abc_text_size_display_1_material:I = 0x7f070043
 
-.field public static final color_highlight:I = 0x7f0600bc
+.field public static final abc_text_size_display_2_material:I = 0x7f070044
 
-.field public static final common_color_f5a92d:I = 0x7f0600c9
+.field public static final abc_text_size_display_3_material:I = 0x7f070045
 
-.field public static final common_google_signin_btn_text_dark:I = 0x7f0600cd
+.field public static final abc_text_size_display_4_material:I = 0x7f070046
 
-.field public static final common_google_signin_btn_text_dark_default:I = 0x7f0600ce
+.field public static final abc_text_size_headline_material:I = 0x7f070047
 
-.field public static final common_google_signin_btn_text_dark_disabled:I = 0x7f0600cf
+.field public static final abc_text_size_large_material:I = 0x7f070048
 
-.field public static final common_google_signin_btn_text_dark_focused:I = 0x7f0600d0
+.field public static final abc_text_size_medium_material:I = 0x7f070049
 
-.field public static final common_google_signin_btn_text_dark_pressed:I = 0x7f0600d1
+.field public static final abc_text_size_menu_header_material:I = 0x7f07004a
 
-.field public static final common_google_signin_btn_text_light:I = 0x7f0600d2
+.field public static final abc_text_size_menu_material:I = 0x7f07004b
 
-.field public static final common_google_signin_btn_text_light_default:I = 0x7f0600d3
+.field public static final abc_text_size_small_material:I = 0x7f07004c
 
-.field public static final common_google_signin_btn_text_light_disabled:I = 0x7f0600d4
+.field public static final abc_text_size_subhead_material:I = 0x7f07004d
 
-.field public static final common_google_signin_btn_text_light_focused:I = 0x7f0600d5
+.field public static final abc_text_size_subtitle_material_toolbar:I = 0x7f07004e
 
-.field public static final common_google_signin_btn_text_light_pressed:I = 0x7f0600d6
+.field public static final abc_text_size_title_material:I = 0x7f07004f
 
-.field public static final common_google_signin_btn_tint:I = 0x7f0600d7
+.field public static final abc_text_size_title_material_toolbar:I = 0x7f070050
 
-.field public static final day_night_text_color:I = 0x7f0600de
+.field public static final action_bar_subtitle_bottom_margin:I = 0x7f070051
 
-.field public static final design_bottom_navigation_shadow_color:I = 0x7f0600e4
+.field public static final action_bar_subtitle_top_margin:I = 0x7f070052
 
-.field public static final design_box_stroke_color:I = 0x7f0600e5
+.field public static final action_button_drawable_padding:I = 0x7f070053
 
-.field public static final design_dark_default_color_background:I = 0x7f0600e6
+.field public static final ai_scene_hint_padding_end:I = 0x7f070067
 
-.field public static final design_dark_default_color_error:I = 0x7f0600e7
+.field public static final ai_scene_hint_padding_start:I = 0x7f070069
 
-.field public static final design_dark_default_color_on_background:I = 0x7f0600e8
+.field public static final ai_scene_hint_text_size:I = 0x7f07006b
 
-.field public static final design_dark_default_color_on_error:I = 0x7f0600e9
+.field public static final appcompat_dialog_background_inset:I = 0x7f0700cc
 
-.field public static final design_dark_default_color_on_primary:I = 0x7f0600ea
+.field public static final beauty_mode_item_logo_margin_top:I = 0x7f07014c
 
-.field public static final design_dark_default_color_on_secondary:I = 0x7f0600eb
+.field public static final beautycamera_makeup_icon_height_cv:I = 0x7f07018e
 
-.field public static final design_dark_default_color_on_surface:I = 0x7f0600ec
+.field public static final borderlayout_bg_corner_radius:I = 0x7f0701bf
 
-.field public static final design_dark_default_color_primary:I = 0x7f0600ed
+.field public static final borderlayout_bg_stroke_width:I = 0x7f0701c0
 
-.field public static final design_dark_default_color_primary_dark:I = 0x7f0600ee
+.field public static final bottom_action_top_margin_laptop:I = 0x7f0701c8
 
-.field public static final design_dark_default_color_primary_variant:I = 0x7f0600ef
+.field public static final bottom_picker_margin:I = 0x7f0701e1
 
-.field public static final design_dark_default_color_secondary:I = 0x7f0600f0
+.field public static final bottom_picker_width:I = 0x7f0701e3
 
-.field public static final design_dark_default_color_secondary_variant:I = 0x7f0600f1
+.field public static final bottom_picker_width_thin:I = 0x7f0701e5
 
-.field public static final design_dark_default_color_surface:I = 0x7f0600f2
+.field public static final bottom_privacy_logo_height:I = 0x7f0701f3
 
-.field public static final design_default_color_background:I = 0x7f0600f3
+.field public static final bottom_privacy_logo_margin_bottom:I = 0x7f0701f4
 
-.field public static final design_default_color_error:I = 0x7f0600f4
+.field public static final bottom_privacy_logo_total_height:I = 0x7f0701f5
 
-.field public static final design_default_color_on_background:I = 0x7f0600f5
+.field public static final bottom_privacy_logo_width:I = 0x7f0701f6
 
-.field public static final design_default_color_on_error:I = 0x7f0600f6
+.field public static final bottom_snap_width:I = 0x7f0701fd
 
-.field public static final design_default_color_on_primary:I = 0x7f0600f7
+.field public static final bottom_tip_icon_size:I = 0x7f070209
 
-.field public static final design_default_color_on_secondary:I = 0x7f0600f8
+.field public static final button_corner_radius:I = 0x7f070217
 
-.field public static final design_default_color_on_surface:I = 0x7f0600f9
+.field public static final button_margin_horizontals:I = 0x7f070219
 
-.field public static final design_default_color_primary:I = 0x7f0600fa
+.field public static final button_one_height:I = 0x7f07021c
 
-.field public static final design_default_color_primary_dark:I = 0x7f0600fb
+.field public static final button_two_height:I = 0x7f07021e
 
-.field public static final design_default_color_primary_variant:I = 0x7f0600fc
+.field public static final camera_seek_bar_default_text_size:I = 0x7f07021f
 
-.field public static final design_default_color_secondary:I = 0x7f0600fd
+.field public static final cardview_compat_inset_shadow:I = 0x7f070223
 
-.field public static final design_default_color_secondary_variant:I = 0x7f0600fe
+.field public static final cardview_default_elevation:I = 0x7f070224
 
-.field public static final design_default_color_surface:I = 0x7f0600ff
+.field public static final cardview_default_radius:I = 0x7f070225
 
-.field public static final design_error:I = 0x7f060100
+.field public static final circle_inner_radius:I = 0x7f0702a7
 
-.field public static final design_fab_shadow_end_color:I = 0x7f060101
+.field public static final circle_outer_radius:I = 0x7f0702a8
 
-.field public static final design_fab_shadow_mid_color:I = 0x7f060102
+.field public static final clock_face_margin_start:I = 0x7f0702ab
 
-.field public static final design_fab_shadow_start_color:I = 0x7f060103
+.field public static final compat_button_inset_horizontal_material:I = 0x7f0702f8
 
-.field public static final design_fab_stroke_end_inner_color:I = 0x7f060104
+.field public static final compat_button_inset_vertical_material:I = 0x7f0702f9
 
-.field public static final design_fab_stroke_end_outer_color:I = 0x7f060105
+.field public static final compat_button_padding_horizontal_material:I = 0x7f0702fa
 
-.field public static final design_fab_stroke_top_inner_color:I = 0x7f060106
+.field public static final compat_button_padding_vertical_material:I = 0x7f0702fb
 
-.field public static final design_fab_stroke_top_outer_color:I = 0x7f060107
+.field public static final compat_control_corner_material:I = 0x7f0702fc
 
-.field public static final design_icon_tint:I = 0x7f060108
+.field public static final compat_notification_large_icon_max_height:I = 0x7f07030e
 
-.field public static final design_snackbar_background_color:I = 0x7f060109
+.field public static final compat_notification_large_icon_max_width:I = 0x7f07030f
 
-.field public static final dialog_button_bg_pressed:I = 0x7f06010a
+.field public static final contact_photo_width:I = 0x7f070322
 
-.field public static final dim_foreground_disabled_material_dark:I = 0x7f06010c
+.field public static final custom_toast_image_margin_end:I = 0x7f07037c
 
-.field public static final dim_foreground_disabled_material_light:I = 0x7f06010d
+.field public static final custom_toast_image_width:I = 0x7f07037d
 
-.field public static final dim_foreground_material_dark:I = 0x7f06010e
+.field public static final custom_toast_text_size:I = 0x7f07037e
 
-.field public static final dim_foreground_material_light:I = 0x7f06010f
+.field public static final date_picker_checkbox_padding_end:I = 0x7f0703b2
 
-.field public static final double_slide_seek_bar_background_color:I = 0x7f060113
+.field public static final date_picker_checkbox_padding_start:I = 0x7f0703b3
 
-.field public static final error_color_material_dark:I = 0x7f060124
+.field public static final date_picker_layout_padding:I = 0x7f0703b4
 
-.field public static final error_color_material_light:I = 0x7f060125
+.field public static final date_picker_lunar_text_size:I = 0x7f0703b5
 
-.field public static final foreground_material_dark:I = 0x7f060132
+.field public static final def_drawer_elevation:I = 0x7f0703ba
 
-.field public static final foreground_material_light:I = 0x7f060133
+.field public static final design_appbar_elevation:I = 0x7f0703e0
 
-.field public static final grey_alpha_30:I = 0x7f060146
+.field public static final design_bottom_navigation_active_item_max_width:I = 0x7f0703e1
 
-.field public static final highlighted_text_material_dark:I = 0x7f06014e
+.field public static final design_bottom_navigation_active_item_min_width:I = 0x7f0703e2
 
-.field public static final highlighted_text_material_light:I = 0x7f06014f
+.field public static final design_bottom_navigation_active_text_size:I = 0x7f0703e3
 
-.field public static final m3_appbar_overlay_color:I = 0x7f06017d
+.field public static final design_bottom_navigation_elevation:I = 0x7f0703e4
 
-.field public static final m3_assist_chip_icon_tint_color:I = 0x7f06017e
+.field public static final design_bottom_navigation_height:I = 0x7f0703e5
 
-.field public static final m3_assist_chip_stroke_color:I = 0x7f06017f
+.field public static final design_bottom_navigation_icon_size:I = 0x7f0703e6
 
-.field public static final m3_bottom_sheet_drag_handle_color:I = 0x7f060180
+.field public static final design_bottom_navigation_item_max_width:I = 0x7f0703e7
 
-.field public static final m3_button_background_color_selector:I = 0x7f060181
+.field public static final design_bottom_navigation_item_min_width:I = 0x7f0703e8
 
-.field public static final m3_button_foreground_color_selector:I = 0x7f060182
+.field public static final design_bottom_navigation_label_padding:I = 0x7f0703e9
 
-.field public static final m3_button_outline_color_selector:I = 0x7f060183
+.field public static final design_bottom_navigation_margin:I = 0x7f0703ea
 
-.field public static final m3_button_ripple_color:I = 0x7f060184
+.field public static final design_bottom_navigation_shadow_height:I = 0x7f0703eb
 
-.field public static final m3_button_ripple_color_selector:I = 0x7f060185
+.field public static final design_bottom_navigation_text_size:I = 0x7f0703ec
 
-.field public static final m3_calendar_item_disabled_text:I = 0x7f060186
+.field public static final design_bottom_sheet_elevation:I = 0x7f0703ed
 
-.field public static final m3_calendar_item_stroke_color:I = 0x7f060187
+.field public static final design_bottom_sheet_modal_elevation:I = 0x7f0703ee
 
-.field public static final m3_card_foreground_color:I = 0x7f060188
+.field public static final design_bottom_sheet_peek_height_min:I = 0x7f0703ef
 
-.field public static final m3_card_ripple_color:I = 0x7f060189
+.field public static final design_fab_border_width:I = 0x7f0703f0
 
-.field public static final m3_card_stroke_color:I = 0x7f06018a
+.field public static final design_fab_elevation:I = 0x7f0703f1
 
-.field public static final m3_checkbox_button_icon_tint:I = 0x7f06018b
+.field public static final design_fab_image_size:I = 0x7f0703f2
 
-.field public static final m3_checkbox_button_tint:I = 0x7f06018c
+.field public static final design_fab_size_mini:I = 0x7f0703f3
 
-.field public static final m3_chip_assist_text_color:I = 0x7f06018d
+.field public static final design_fab_size_normal:I = 0x7f0703f4
 
-.field public static final m3_chip_background_color:I = 0x7f06018e
+.field public static final design_fab_translation_z_hovered_focused:I = 0x7f0703f5
 
-.field public static final m3_chip_ripple_color:I = 0x7f06018f
+.field public static final design_fab_translation_z_pressed:I = 0x7f0703f6
 
-.field public static final m3_chip_stroke_color:I = 0x7f060190
+.field public static final design_navigation_elevation:I = 0x7f0703f7
 
-.field public static final m3_chip_text_color:I = 0x7f060191
+.field public static final design_navigation_icon_padding:I = 0x7f0703f8
 
-.field public static final m3_dark_default_color_primary_text:I = 0x7f060192
+.field public static final design_navigation_icon_size:I = 0x7f0703f9
 
-.field public static final m3_dark_default_color_secondary_text:I = 0x7f060193
+.field public static final design_navigation_item_horizontal_padding:I = 0x7f0703fa
 
-.field public static final m3_dark_highlighted_text:I = 0x7f060194
+.field public static final design_navigation_item_icon_padding:I = 0x7f0703fb
 
-.field public static final m3_dark_hint_foreground:I = 0x7f060195
+.field public static final design_navigation_item_vertical_padding:I = 0x7f0703fc
 
-.field public static final m3_dark_primary_text_disable_only:I = 0x7f060196
+.field public static final design_navigation_max_width:I = 0x7f0703fd
 
-.field public static final m3_default_color_primary_text:I = 0x7f060197
+.field public static final design_navigation_padding_bottom:I = 0x7f0703fe
 
-.field public static final m3_default_color_secondary_text:I = 0x7f060198
+.field public static final design_navigation_separator_vertical_padding:I = 0x7f0703ff
 
-.field public static final m3_dynamic_dark_default_color_primary_text:I = 0x7f060199
+.field public static final design_snackbar_action_inline_max_width:I = 0x7f070400
 
-.field public static final m3_dynamic_dark_default_color_secondary_text:I = 0x7f06019a
+.field public static final design_snackbar_action_text_color_alpha:I = 0x7f070401
 
-.field public static final m3_dynamic_dark_highlighted_text:I = 0x7f06019b
+.field public static final design_snackbar_background_corner_radius:I = 0x7f070402
 
-.field public static final m3_dynamic_dark_hint_foreground:I = 0x7f06019c
+.field public static final design_snackbar_elevation:I = 0x7f070403
 
-.field public static final m3_dynamic_dark_primary_text_disable_only:I = 0x7f06019d
+.field public static final design_snackbar_extra_spacing_horizontal:I = 0x7f070404
 
-.field public static final m3_dynamic_default_color_primary_text:I = 0x7f06019e
+.field public static final design_snackbar_max_width:I = 0x7f070405
 
-.field public static final m3_dynamic_default_color_secondary_text:I = 0x7f06019f
+.field public static final design_snackbar_min_width:I = 0x7f070406
 
-.field public static final m3_dynamic_highlighted_text:I = 0x7f0601a0
+.field public static final design_snackbar_padding_horizontal:I = 0x7f070407
 
-.field public static final m3_dynamic_hint_foreground:I = 0x7f0601a1
+.field public static final design_snackbar_padding_vertical:I = 0x7f070408
 
-.field public static final m3_dynamic_primary_text_disable_only:I = 0x7f0601a2
+.field public static final design_snackbar_padding_vertical_2lines:I = 0x7f070409
 
-.field public static final m3_efab_ripple_color_selector:I = 0x7f0601a3
+.field public static final design_snackbar_text_size:I = 0x7f07040a
 
-.field public static final m3_elevated_chip_background_color:I = 0x7f0601a4
+.field public static final design_tab_max_width:I = 0x7f07040b
 
-.field public static final m3_fab_efab_background_color_selector:I = 0x7f0601a5
+.field public static final design_tab_scrollable_min_width:I = 0x7f07040c
 
-.field public static final m3_fab_efab_foreground_color_selector:I = 0x7f0601a6
+.field public static final design_tab_text_size:I = 0x7f07040d
 
-.field public static final m3_fab_ripple_color_selector:I = 0x7f0601a7
+.field public static final design_tab_text_size_2line:I = 0x7f07040e
 
-.field public static final m3_filled_icon_button_container_color_selector:I = 0x7f0601a8
+.field public static final design_textinput_caption_translate_y:I = 0x7f07040f
 
-.field public static final m3_highlighted_text:I = 0x7f0601a9
+.field public static final disabled_alpha_material_dark:I = 0x7f070445
 
-.field public static final m3_hint_foreground:I = 0x7f0601aa
+.field public static final disabled_alpha_material_light:I = 0x7f070446
 
-.field public static final m3_icon_button_icon_color_selector:I = 0x7f0601ab
+.field public static final double_slide_seek_bar_axis_touch_width:I = 0x7f070475
 
-.field public static final m3_navigation_bar_item_with_indicator_icon_tint:I = 0x7f0601ac
+.field public static final double_slide_seek_bar_axis_width:I = 0x7f070476
 
-.field public static final m3_navigation_bar_item_with_indicator_label_tint:I = 0x7f0601ad
+.field public static final double_slide_seek_bar_corner_ratio:I = 0x7f070477
 
-.field public static final m3_navigation_bar_ripple_color_selector:I = 0x7f0601ae
+.field public static final double_slide_seek_bar_inner_corner_ratio:I = 0x7f070478
 
-.field public static final m3_navigation_item_background_color:I = 0x7f0601af
+.field public static final double_slide_seek_bar_line_width:I = 0x7f070479
 
-.field public static final m3_navigation_item_icon_tint:I = 0x7f0601b0
+.field public static final double_slide_seek_bar_point_ratio:I = 0x7f07047a
 
-.field public static final m3_navigation_item_ripple_color:I = 0x7f0601b1
+.field public static final double_slide_seek_bar_selected_stroke_width:I = 0x7f07047b
 
-.field public static final m3_navigation_item_text_color:I = 0x7f0601b2
+.field public static final double_slide_seek_bar_text_margin:I = 0x7f07047c
 
-.field public static final m3_navigation_rail_item_with_indicator_icon_tint:I = 0x7f0601b3
+.field public static final double_slide_seek_bar_text_width:I = 0x7f07047d
 
-.field public static final m3_navigation_rail_item_with_indicator_label_tint:I = 0x7f0601b4
+.field public static final drop_down_menu_shadow_alpha:I = 0x7f070481
 
-.field public static final m3_navigation_rail_ripple_color_selector:I = 0x7f0601b5
+.field public static final dual_video_top_tip_height:I = 0x7f070487
 
-.field public static final m3_popupmenu_overlay_color:I = 0x7f0601b6
+.field public static final dual_video_top_tip_width:I = 0x7f070488
 
-.field public static final m3_primary_text_disable_only:I = 0x7f0601b7
+.field public static final edit_text_clear_icon_padding:I = 0x7f07049d
 
-.field public static final m3_radiobutton_button_tint:I = 0x7f0601b8
+.field public static final fake_landscape_screen_minor_size:I = 0x7f07054b
 
-.field public static final m3_radiobutton_ripple_tint:I = 0x7f0601b9
+.field public static final fastscroll_default_thickness:I = 0x7f070568
 
-.field public static final m3_ref_palette_black:I = 0x7f0601ba
+.field public static final fastscroll_margin:I = 0x7f070569
 
-.field public static final m3_ref_palette_dynamic_neutral0:I = 0x7f0601bb
+.field public static final fastscroll_minimum_range:I = 0x7f07056a
 
-.field public static final m3_ref_palette_dynamic_neutral10:I = 0x7f0601bc
+.field public static final focus_area_height:I = 0x7f0705c1
 
-.field public static final m3_ref_palette_dynamic_neutral100:I = 0x7f0601bd
+.field public static final focus_area_width:I = 0x7f0705c2
 
-.field public static final m3_ref_palette_dynamic_neutral12:I = 0x7f0601be
+.field public static final highlight_alpha_material_colored:I = 0x7f07066d
 
-.field public static final m3_ref_palette_dynamic_neutral17:I = 0x7f0601bf
+.field public static final highlight_alpha_material_dark:I = 0x7f07066e
 
-.field public static final m3_ref_palette_dynamic_neutral20:I = 0x7f0601c0
+.field public static final highlight_alpha_material_light:I = 0x7f07066f
 
-.field public static final m3_ref_palette_dynamic_neutral22:I = 0x7f0601c1
+.field public static final hint_alpha_material_dark:I = 0x7f070670
 
-.field public static final m3_ref_palette_dynamic_neutral24:I = 0x7f0601c2
+.field public static final hint_alpha_material_light:I = 0x7f070671
 
-.field public static final m3_ref_palette_dynamic_neutral30:I = 0x7f0601c3
+.field public static final hint_pressed_alpha_material_dark:I = 0x7f070673
 
-.field public static final m3_ref_palette_dynamic_neutral4:I = 0x7f0601c4
+.field public static final hint_pressed_alpha_material_light:I = 0x7f070674
 
-.field public static final m3_ref_palette_dynamic_neutral40:I = 0x7f0601c5
+.field public static final item_touch_helper_max_drag_scroll_per_frame:I = 0x7f0706c9
 
-.field public static final m3_ref_palette_dynamic_neutral50:I = 0x7f0601c6
+.field public static final item_touch_helper_swipe_escape_max_velocity:I = 0x7f0706ca
 
-.field public static final m3_ref_palette_dynamic_neutral6:I = 0x7f0601c7
+.field public static final item_touch_helper_swipe_escape_velocity:I = 0x7f0706cb
 
-.field public static final m3_ref_palette_dynamic_neutral60:I = 0x7f0601c8
+.field public static final laptop_bottom_end_marin:I = 0x7f0706d8
 
-.field public static final m3_ref_palette_dynamic_neutral70:I = 0x7f0601c9
+.field public static final laptop_gallery_margin_bottom:I = 0x7f0706ed
 
-.field public static final m3_ref_palette_dynamic_neutral80:I = 0x7f0601ca
+.field public static final laptop_gallery_margin_left:I = 0x7f0706ee
 
-.field public static final m3_ref_palette_dynamic_neutral87:I = 0x7f0601cb
+.field public static final laptop_gallery_margin_right:I = 0x7f0706ef
 
-.field public static final m3_ref_palette_dynamic_neutral90:I = 0x7f0601cc
+.field public static final laptop_margin_top:I = 0x7f0706f5
 
-.field public static final m3_ref_palette_dynamic_neutral92:I = 0x7f0601cd
+.field public static final laptop_top_bar_height:I = 0x7f070706
 
-.field public static final m3_ref_palette_dynamic_neutral94:I = 0x7f0601ce
+.field public static final laptop_top_bar_margin_bottom:I = 0x7f070707
 
-.field public static final m3_ref_palette_dynamic_neutral95:I = 0x7f0601cf
+.field public static final live_filter_item_corners_size:I = 0x7f070728
 
-.field public static final m3_ref_palette_dynamic_neutral96:I = 0x7f0601d0
+.field public static final live_filter_item_size:I = 0x7f07072c
 
-.field public static final m3_ref_palette_dynamic_neutral98:I = 0x7f0601d1
+.field public static final m3_alert_dialog_action_bottom_padding:I = 0x7f07079c
 
-.field public static final m3_ref_palette_dynamic_neutral99:I = 0x7f0601d2
+.field public static final m3_alert_dialog_action_top_padding:I = 0x7f07079d
 
-.field public static final m3_ref_palette_dynamic_neutral_variant0:I = 0x7f0601d3
+.field public static final m3_alert_dialog_corner_size:I = 0x7f07079e
 
-.field public static final m3_ref_palette_dynamic_neutral_variant10:I = 0x7f0601d4
+.field public static final m3_alert_dialog_elevation:I = 0x7f07079f
 
-.field public static final m3_ref_palette_dynamic_neutral_variant100:I = 0x7f0601d5
+.field public static final m3_alert_dialog_icon_margin:I = 0x7f0707a0
 
-.field public static final m3_ref_palette_dynamic_neutral_variant12:I = 0x7f0601d6
+.field public static final m3_alert_dialog_icon_size:I = 0x7f0707a1
 
-.field public static final m3_ref_palette_dynamic_neutral_variant17:I = 0x7f0601d7
+.field public static final m3_alert_dialog_title_bottom_margin:I = 0x7f0707a2
 
-.field public static final m3_ref_palette_dynamic_neutral_variant20:I = 0x7f0601d8
+.field public static final m3_appbar_expanded_title_margin_bottom:I = 0x7f0707a3
 
-.field public static final m3_ref_palette_dynamic_neutral_variant22:I = 0x7f0601d9
+.field public static final m3_appbar_expanded_title_margin_horizontal:I = 0x7f0707a4
 
-.field public static final m3_ref_palette_dynamic_neutral_variant24:I = 0x7f0601da
+.field public static final m3_appbar_scrim_height_trigger:I = 0x7f0707a5
 
-.field public static final m3_ref_palette_dynamic_neutral_variant30:I = 0x7f0601db
+.field public static final m3_appbar_scrim_height_trigger_large:I = 0x7f0707a6
 
-.field public static final m3_ref_palette_dynamic_neutral_variant4:I = 0x7f0601dc
+.field public static final m3_appbar_scrim_height_trigger_medium:I = 0x7f0707a7
 
-.field public static final m3_ref_palette_dynamic_neutral_variant40:I = 0x7f0601dd
+.field public static final m3_appbar_size_compact:I = 0x7f0707a8
 
-.field public static final m3_ref_palette_dynamic_neutral_variant50:I = 0x7f0601de
+.field public static final m3_appbar_size_large:I = 0x7f0707a9
 
-.field public static final m3_ref_palette_dynamic_neutral_variant6:I = 0x7f0601df
+.field public static final m3_appbar_size_medium:I = 0x7f0707aa
 
-.field public static final m3_ref_palette_dynamic_neutral_variant60:I = 0x7f0601e0
+.field public static final m3_back_progress_bottom_container_max_scale_x_distance:I = 0x7f0707ab
 
-.field public static final m3_ref_palette_dynamic_neutral_variant70:I = 0x7f0601e1
+.field public static final m3_back_progress_bottom_container_max_scale_y_distance:I = 0x7f0707ac
 
-.field public static final m3_ref_palette_dynamic_neutral_variant80:I = 0x7f0601e2
+.field public static final m3_back_progress_main_container_max_translation_y:I = 0x7f0707ad
 
-.field public static final m3_ref_palette_dynamic_neutral_variant87:I = 0x7f0601e3
+.field public static final m3_back_progress_main_container_min_edge_gap:I = 0x7f0707ae
 
-.field public static final m3_ref_palette_dynamic_neutral_variant90:I = 0x7f0601e4
+.field public static final m3_back_progress_side_container_max_scale_x_distance_grow:I = 0x7f0707af
 
-.field public static final m3_ref_palette_dynamic_neutral_variant92:I = 0x7f0601e5
+.field public static final m3_back_progress_side_container_max_scale_x_distance_shrink:I = 0x7f0707b0
 
-.field public static final m3_ref_palette_dynamic_neutral_variant94:I = 0x7f0601e6
+.field public static final m3_back_progress_side_container_max_scale_y_distance:I = 0x7f0707b1
 
-.field public static final m3_ref_palette_dynamic_neutral_variant95:I = 0x7f0601e7
+.field public static final m3_badge_horizontal_offset:I = 0x7f0707b2
 
-.field public static final m3_ref_palette_dynamic_neutral_variant96:I = 0x7f0601e8
+.field public static final m3_badge_offset:I = 0x7f0707b3
 
-.field public static final m3_ref_palette_dynamic_neutral_variant98:I = 0x7f0601e9
+.field public static final m3_badge_size:I = 0x7f0707b4
 
-.field public static final m3_ref_palette_dynamic_neutral_variant99:I = 0x7f0601ea
+.field public static final m3_badge_vertical_offset:I = 0x7f0707b5
 
-.field public static final m3_ref_palette_dynamic_primary0:I = 0x7f0601eb
+.field public static final m3_badge_with_text_horizontal_offset:I = 0x7f0707b6
 
-.field public static final m3_ref_palette_dynamic_primary10:I = 0x7f0601ec
+.field public static final m3_badge_with_text_offset:I = 0x7f0707b7
 
-.field public static final m3_ref_palette_dynamic_primary100:I = 0x7f0601ed
+.field public static final m3_badge_with_text_size:I = 0x7f0707b8
 
-.field public static final m3_ref_palette_dynamic_primary20:I = 0x7f0601ee
+.field public static final m3_badge_with_text_vertical_offset:I = 0x7f0707b9
 
-.field public static final m3_ref_palette_dynamic_primary30:I = 0x7f0601ef
+.field public static final m3_badge_with_text_vertical_padding:I = 0x7f0707ba
 
-.field public static final m3_ref_palette_dynamic_primary40:I = 0x7f0601f0
+.field public static final m3_bottom_nav_item_active_indicator_height:I = 0x7f0707bb
 
-.field public static final m3_ref_palette_dynamic_primary50:I = 0x7f0601f1
+.field public static final m3_bottom_nav_item_active_indicator_margin_horizontal:I = 0x7f0707bc
 
-.field public static final m3_ref_palette_dynamic_primary60:I = 0x7f0601f2
+.field public static final m3_bottom_nav_item_active_indicator_width:I = 0x7f0707bd
 
-.field public static final m3_ref_palette_dynamic_primary70:I = 0x7f0601f3
+.field public static final m3_bottom_nav_item_padding_bottom:I = 0x7f0707be
 
-.field public static final m3_ref_palette_dynamic_primary80:I = 0x7f0601f4
+.field public static final m3_bottom_nav_item_padding_top:I = 0x7f0707bf
 
-.field public static final m3_ref_palette_dynamic_primary90:I = 0x7f0601f5
+.field public static final m3_bottom_nav_min_height:I = 0x7f0707c0
 
-.field public static final m3_ref_palette_dynamic_primary95:I = 0x7f0601f6
+.field public static final m3_bottom_sheet_drag_handle_bottom_padding:I = 0x7f0707c1
 
-.field public static final m3_ref_palette_dynamic_primary99:I = 0x7f0601f7
+.field public static final m3_bottom_sheet_elevation:I = 0x7f0707c2
 
-.field public static final m3_ref_palette_dynamic_secondary0:I = 0x7f0601f8
+.field public static final m3_bottom_sheet_modal_elevation:I = 0x7f0707c3
 
-.field public static final m3_ref_palette_dynamic_secondary10:I = 0x7f0601f9
+.field public static final m3_bottomappbar_fab_cradle_margin:I = 0x7f0707c4
 
-.field public static final m3_ref_palette_dynamic_secondary100:I = 0x7f0601fa
+.field public static final m3_bottomappbar_fab_cradle_rounded_corner_radius:I = 0x7f0707c5
 
-.field public static final m3_ref_palette_dynamic_secondary20:I = 0x7f0601fb
+.field public static final m3_bottomappbar_fab_cradle_vertical_offset:I = 0x7f0707c6
 
-.field public static final m3_ref_palette_dynamic_secondary30:I = 0x7f0601fc
+.field public static final m3_bottomappbar_fab_end_margin:I = 0x7f0707c7
 
-.field public static final m3_ref_palette_dynamic_secondary40:I = 0x7f0601fd
+.field public static final m3_bottomappbar_height:I = 0x7f0707c8
 
-.field public static final m3_ref_palette_dynamic_secondary50:I = 0x7f0601fe
+.field public static final m3_bottomappbar_horizontal_padding:I = 0x7f0707c9
 
-.field public static final m3_ref_palette_dynamic_secondary60:I = 0x7f0601ff
+.field public static final m3_btn_dialog_btn_min_width:I = 0x7f0707ca
 
-.field public static final m3_ref_palette_dynamic_secondary70:I = 0x7f060200
+.field public static final m3_btn_dialog_btn_spacing:I = 0x7f0707cb
 
-.field public static final m3_ref_palette_dynamic_secondary80:I = 0x7f060201
+.field public static final m3_btn_disabled_elevation:I = 0x7f0707cc
 
-.field public static final m3_ref_palette_dynamic_secondary90:I = 0x7f060202
+.field public static final m3_btn_disabled_translation_z:I = 0x7f0707cd
 
-.field public static final m3_ref_palette_dynamic_secondary95:I = 0x7f060203
+.field public static final m3_btn_elevated_btn_elevation:I = 0x7f0707ce
 
-.field public static final m3_ref_palette_dynamic_secondary99:I = 0x7f060204
+.field public static final m3_btn_elevation:I = 0x7f0707cf
 
-.field public static final m3_ref_palette_dynamic_tertiary0:I = 0x7f060205
+.field public static final m3_btn_icon_btn_padding_left:I = 0x7f0707d0
 
-.field public static final m3_ref_palette_dynamic_tertiary10:I = 0x7f060206
+.field public static final m3_btn_icon_btn_padding_right:I = 0x7f0707d1
 
-.field public static final m3_ref_palette_dynamic_tertiary100:I = 0x7f060207
+.field public static final m3_btn_icon_only_default_padding:I = 0x7f0707d2
 
-.field public static final m3_ref_palette_dynamic_tertiary20:I = 0x7f060208
+.field public static final m3_btn_icon_only_default_size:I = 0x7f0707d3
 
-.field public static final m3_ref_palette_dynamic_tertiary30:I = 0x7f060209
+.field public static final m3_btn_icon_only_icon_padding:I = 0x7f0707d4
 
-.field public static final m3_ref_palette_dynamic_tertiary40:I = 0x7f06020a
+.field public static final m3_btn_icon_only_min_width:I = 0x7f0707d5
 
-.field public static final m3_ref_palette_dynamic_tertiary50:I = 0x7f06020b
+.field public static final m3_btn_inset:I = 0x7f0707d6
 
-.field public static final m3_ref_palette_dynamic_tertiary60:I = 0x7f06020c
+.field public static final m3_btn_max_width:I = 0x7f0707d7
 
-.field public static final m3_ref_palette_dynamic_tertiary70:I = 0x7f06020d
+.field public static final m3_btn_padding_bottom:I = 0x7f0707d8
 
-.field public static final m3_ref_palette_dynamic_tertiary80:I = 0x7f06020e
+.field public static final m3_btn_padding_left:I = 0x7f0707d9
 
-.field public static final m3_ref_palette_dynamic_tertiary90:I = 0x7f06020f
+.field public static final m3_btn_padding_right:I = 0x7f0707da
 
-.field public static final m3_ref_palette_dynamic_tertiary95:I = 0x7f060210
+.field public static final m3_btn_padding_top:I = 0x7f0707db
 
-.field public static final m3_ref_palette_dynamic_tertiary99:I = 0x7f060211
+.field public static final m3_btn_stroke_size:I = 0x7f0707dc
 
-.field public static final m3_ref_palette_error0:I = 0x7f060212
+.field public static final m3_btn_text_btn_icon_padding_left:I = 0x7f0707dd
 
-.field public static final m3_ref_palette_error10:I = 0x7f060213
+.field public static final m3_btn_text_btn_icon_padding_right:I = 0x7f0707de
 
-.field public static final m3_ref_palette_error100:I = 0x7f060214
+.field public static final m3_btn_text_btn_padding_left:I = 0x7f0707df
 
-.field public static final m3_ref_palette_error20:I = 0x7f060215
+.field public static final m3_btn_text_btn_padding_right:I = 0x7f0707e0
 
-.field public static final m3_ref_palette_error30:I = 0x7f060216
+.field public static final m3_btn_translation_z_base:I = 0x7f0707e1
 
-.field public static final m3_ref_palette_error40:I = 0x7f060217
+.field public static final m3_btn_translation_z_hovered:I = 0x7f0707e2
 
-.field public static final m3_ref_palette_error50:I = 0x7f060218
+.field public static final m3_card_disabled_z:I = 0x7f0707e3
 
-.field public static final m3_ref_palette_error60:I = 0x7f060219
+.field public static final m3_card_dragged_z:I = 0x7f0707e4
 
-.field public static final m3_ref_palette_error70:I = 0x7f06021a
+.field public static final m3_card_elevated_disabled_z:I = 0x7f0707e5
 
-.field public static final m3_ref_palette_error80:I = 0x7f06021b
+.field public static final m3_card_elevated_dragged_z:I = 0x7f0707e6
 
-.field public static final m3_ref_palette_error90:I = 0x7f06021c
+.field public static final m3_card_elevated_elevation:I = 0x7f0707e7
 
-.field public static final m3_ref_palette_error95:I = 0x7f06021d
+.field public static final m3_card_elevated_hovered_z:I = 0x7f0707e8
 
-.field public static final m3_ref_palette_error99:I = 0x7f06021e
+.field public static final m3_card_elevation:I = 0x7f0707e9
 
-.field public static final m3_ref_palette_neutral0:I = 0x7f06021f
+.field public static final m3_card_hovered_z:I = 0x7f0707ea
 
-.field public static final m3_ref_palette_neutral10:I = 0x7f060220
+.field public static final m3_card_stroke_width:I = 0x7f0707eb
 
-.field public static final m3_ref_palette_neutral100:I = 0x7f060221
+.field public static final m3_carousel_debug_keyline_width:I = 0x7f0707ec
 
-.field public static final m3_ref_palette_neutral12:I = 0x7f060222
+.field public static final m3_carousel_extra_small_item_size:I = 0x7f0707ed
 
-.field public static final m3_ref_palette_neutral17:I = 0x7f060223
+.field public static final m3_carousel_gone_size:I = 0x7f0707ee
 
-.field public static final m3_ref_palette_neutral20:I = 0x7f060224
+.field public static final m3_carousel_small_item_default_corner_size:I = 0x7f0707ef
 
-.field public static final m3_ref_palette_neutral22:I = 0x7f060225
+.field public static final m3_carousel_small_item_size_max:I = 0x7f0707f0
 
-.field public static final m3_ref_palette_neutral24:I = 0x7f060226
+.field public static final m3_carousel_small_item_size_min:I = 0x7f0707f1
 
-.field public static final m3_ref_palette_neutral30:I = 0x7f060227
+.field public static final m3_chip_checked_hovered_translation_z:I = 0x7f0707f2
 
-.field public static final m3_ref_palette_neutral4:I = 0x7f060228
+.field public static final m3_chip_corner_size:I = 0x7f0707f3
 
-.field public static final m3_ref_palette_neutral40:I = 0x7f060229
+.field public static final m3_chip_disabled_translation_z:I = 0x7f0707f4
 
-.field public static final m3_ref_palette_neutral50:I = 0x7f06022a
+.field public static final m3_chip_dragged_translation_z:I = 0x7f0707f5
 
-.field public static final m3_ref_palette_neutral6:I = 0x7f06022b
+.field public static final m3_chip_elevated_elevation:I = 0x7f0707f6
 
-.field public static final m3_ref_palette_neutral60:I = 0x7f06022c
+.field public static final m3_chip_hovered_translation_z:I = 0x7f0707f7
 
-.field public static final m3_ref_palette_neutral70:I = 0x7f06022d
+.field public static final m3_chip_icon_size:I = 0x7f0707f8
 
-.field public static final m3_ref_palette_neutral80:I = 0x7f06022e
+.field public static final m3_comp_assist_chip_container_height:I = 0x7f0707f9
 
-.field public static final m3_ref_palette_neutral87:I = 0x7f06022f
+.field public static final m3_comp_assist_chip_elevated_container_elevation:I = 0x7f0707fa
 
-.field public static final m3_ref_palette_neutral90:I = 0x7f060230
+.field public static final m3_comp_assist_chip_flat_container_elevation:I = 0x7f0707fb
 
-.field public static final m3_ref_palette_neutral92:I = 0x7f060231
+.field public static final m3_comp_assist_chip_flat_outline_width:I = 0x7f0707fc
 
-.field public static final m3_ref_palette_neutral94:I = 0x7f060232
+.field public static final m3_comp_assist_chip_with_icon_icon_size:I = 0x7f0707fd
 
-.field public static final m3_ref_palette_neutral95:I = 0x7f060233
+.field public static final m3_comp_badge_large_size:I = 0x7f0707fe
 
-.field public static final m3_ref_palette_neutral96:I = 0x7f060234
+.field public static final m3_comp_badge_size:I = 0x7f0707ff
 
-.field public static final m3_ref_palette_neutral98:I = 0x7f060235
+.field public static final m3_comp_bottom_app_bar_container_elevation:I = 0x7f070800
 
-.field public static final m3_ref_palette_neutral99:I = 0x7f060236
+.field public static final m3_comp_bottom_app_bar_container_height:I = 0x7f070801
 
-.field public static final m3_ref_palette_neutral_variant0:I = 0x7f060237
+.field public static final m3_comp_checkbox_selected_disabled_container_opacity:I = 0x7f070802
 
-.field public static final m3_ref_palette_neutral_variant10:I = 0x7f060238
+.field public static final m3_comp_date_picker_modal_date_today_container_outline_width:I = 0x7f070803
 
-.field public static final m3_ref_palette_neutral_variant100:I = 0x7f060239
+.field public static final m3_comp_date_picker_modal_header_container_height:I = 0x7f070804
 
-.field public static final m3_ref_palette_neutral_variant20:I = 0x7f06023a
+.field public static final m3_comp_date_picker_modal_range_selection_header_container_height:I = 0x7f070805
 
-.field public static final m3_ref_palette_neutral_variant30:I = 0x7f06023b
+.field public static final m3_comp_divider_thickness:I = 0x7f070806
 
-.field public static final m3_ref_palette_neutral_variant40:I = 0x7f06023c
+.field public static final m3_comp_elevated_button_container_elevation:I = 0x7f070807
 
-.field public static final m3_ref_palette_neutral_variant50:I = 0x7f06023d
+.field public static final m3_comp_elevated_button_disabled_container_elevation:I = 0x7f070808
 
-.field public static final m3_ref_palette_neutral_variant60:I = 0x7f06023e
+.field public static final m3_comp_elevated_card_container_elevation:I = 0x7f070809
 
-.field public static final m3_ref_palette_neutral_variant70:I = 0x7f06023f
+.field public static final m3_comp_elevated_card_icon_size:I = 0x7f07080a
 
-.field public static final m3_ref_palette_neutral_variant80:I = 0x7f060240
+.field public static final m3_comp_extended_fab_primary_container_elevation:I = 0x7f07080b
 
-.field public static final m3_ref_palette_neutral_variant90:I = 0x7f060241
+.field public static final m3_comp_extended_fab_primary_container_height:I = 0x7f07080c
 
-.field public static final m3_ref_palette_neutral_variant95:I = 0x7f060242
+.field public static final m3_comp_extended_fab_primary_focus_container_elevation:I = 0x7f07080d
 
-.field public static final m3_ref_palette_neutral_variant99:I = 0x7f060243
+.field public static final m3_comp_extended_fab_primary_focus_state_layer_opacity:I = 0x7f07080e
 
-.field public static final m3_ref_palette_primary0:I = 0x7f060244
+.field public static final m3_comp_extended_fab_primary_hover_container_elevation:I = 0x7f07080f
 
-.field public static final m3_ref_palette_primary10:I = 0x7f060245
+.field public static final m3_comp_extended_fab_primary_hover_state_layer_opacity:I = 0x7f070810
 
-.field public static final m3_ref_palette_primary100:I = 0x7f060246
+.field public static final m3_comp_extended_fab_primary_icon_size:I = 0x7f070811
 
-.field public static final m3_ref_palette_primary20:I = 0x7f060247
+.field public static final m3_comp_extended_fab_primary_pressed_container_elevation:I = 0x7f070812
 
-.field public static final m3_ref_palette_primary30:I = 0x7f060248
+.field public static final m3_comp_extended_fab_primary_pressed_state_layer_opacity:I = 0x7f070813
 
-.field public static final m3_ref_palette_primary40:I = 0x7f060249
+.field public static final m3_comp_fab_primary_container_elevation:I = 0x7f070814
 
-.field public static final m3_ref_palette_primary50:I = 0x7f06024a
+.field public static final m3_comp_fab_primary_container_height:I = 0x7f070815
 
-.field public static final m3_ref_palette_primary60:I = 0x7f06024b
+.field public static final m3_comp_fab_primary_focus_state_layer_opacity:I = 0x7f070816
 
-.field public static final m3_ref_palette_primary70:I = 0x7f06024c
+.field public static final m3_comp_fab_primary_hover_container_elevation:I = 0x7f070817
 
-.field public static final m3_ref_palette_primary80:I = 0x7f06024d
+.field public static final m3_comp_fab_primary_hover_state_layer_opacity:I = 0x7f070818
 
-.field public static final m3_ref_palette_primary90:I = 0x7f06024e
+.field public static final m3_comp_fab_primary_icon_size:I = 0x7f070819
 
-.field public static final m3_ref_palette_primary95:I = 0x7f06024f
+.field public static final m3_comp_fab_primary_large_container_height:I = 0x7f07081a
 
-.field public static final m3_ref_palette_primary99:I = 0x7f060250
+.field public static final m3_comp_fab_primary_large_icon_size:I = 0x7f07081b
 
-.field public static final m3_ref_palette_secondary0:I = 0x7f060251
+.field public static final m3_comp_fab_primary_pressed_container_elevation:I = 0x7f07081c
 
-.field public static final m3_ref_palette_secondary10:I = 0x7f060252
+.field public static final m3_comp_fab_primary_pressed_state_layer_opacity:I = 0x7f07081d
 
-.field public static final m3_ref_palette_secondary100:I = 0x7f060253
+.field public static final m3_comp_fab_primary_small_container_height:I = 0x7f07081e
 
-.field public static final m3_ref_palette_secondary20:I = 0x7f060254
+.field public static final m3_comp_fab_primary_small_icon_size:I = 0x7f07081f
 
-.field public static final m3_ref_palette_secondary30:I = 0x7f060255
+.field public static final m3_comp_filled_autocomplete_menu_container_elevation:I = 0x7f070820
 
-.field public static final m3_ref_palette_secondary40:I = 0x7f060256
+.field public static final m3_comp_filled_button_container_elevation:I = 0x7f070821
 
-.field public static final m3_ref_palette_secondary50:I = 0x7f060257
+.field public static final m3_comp_filled_button_with_icon_icon_size:I = 0x7f070822
 
-.field public static final m3_ref_palette_secondary60:I = 0x7f060258
+.field public static final m3_comp_filled_card_container_elevation:I = 0x7f070823
 
-.field public static final m3_ref_palette_secondary70:I = 0x7f060259
+.field public static final m3_comp_filled_card_dragged_state_layer_opacity:I = 0x7f070824
 
-.field public static final m3_ref_palette_secondary80:I = 0x7f06025a
+.field public static final m3_comp_filled_card_focus_state_layer_opacity:I = 0x7f070825
 
-.field public static final m3_ref_palette_secondary90:I = 0x7f06025b
+.field public static final m3_comp_filled_card_hover_state_layer_opacity:I = 0x7f070826
 
-.field public static final m3_ref_palette_secondary95:I = 0x7f06025c
+.field public static final m3_comp_filled_card_icon_size:I = 0x7f070827
 
-.field public static final m3_ref_palette_secondary99:I = 0x7f06025d
+.field public static final m3_comp_filled_card_pressed_state_layer_opacity:I = 0x7f070828
 
-.field public static final m3_ref_palette_tertiary0:I = 0x7f06025e
+.field public static final m3_comp_filled_text_field_disabled_active_indicator_opacity:I = 0x7f070829
 
-.field public static final m3_ref_palette_tertiary10:I = 0x7f06025f
+.field public static final m3_comp_filter_chip_container_height:I = 0x7f07082a
 
-.field public static final m3_ref_palette_tertiary100:I = 0x7f060260
+.field public static final m3_comp_filter_chip_elevated_container_elevation:I = 0x7f07082b
 
-.field public static final m3_ref_palette_tertiary20:I = 0x7f060261
+.field public static final m3_comp_filter_chip_flat_container_elevation:I = 0x7f07082c
 
-.field public static final m3_ref_palette_tertiary30:I = 0x7f060262
+.field public static final m3_comp_filter_chip_flat_unselected_outline_width:I = 0x7f07082d
 
-.field public static final m3_ref_palette_tertiary40:I = 0x7f060263
+.field public static final m3_comp_filter_chip_with_icon_icon_size:I = 0x7f07082e
 
-.field public static final m3_ref_palette_tertiary50:I = 0x7f060264
+.field public static final m3_comp_input_chip_container_elevation:I = 0x7f07082f
 
-.field public static final m3_ref_palette_tertiary60:I = 0x7f060265
+.field public static final m3_comp_input_chip_container_height:I = 0x7f070830
 
-.field public static final m3_ref_palette_tertiary70:I = 0x7f060266
+.field public static final m3_comp_input_chip_unselected_outline_width:I = 0x7f070831
 
-.field public static final m3_ref_palette_tertiary80:I = 0x7f060267
+.field public static final m3_comp_input_chip_with_avatar_avatar_size:I = 0x7f070832
 
-.field public static final m3_ref_palette_tertiary90:I = 0x7f060268
+.field public static final m3_comp_input_chip_with_leading_icon_leading_icon_size:I = 0x7f070833
 
-.field public static final m3_ref_palette_tertiary95:I = 0x7f060269
+.field public static final m3_comp_menu_container_elevation:I = 0x7f070834
 
-.field public static final m3_ref_palette_tertiary99:I = 0x7f06026a
+.field public static final m3_comp_navigation_bar_active_indicator_height:I = 0x7f070835
 
-.field public static final m3_ref_palette_white:I = 0x7f06026b
+.field public static final m3_comp_navigation_bar_active_indicator_width:I = 0x7f070836
 
-.field public static final m3_selection_control_ripple_color_selector:I = 0x7f06026c
+.field public static final m3_comp_navigation_bar_container_elevation:I = 0x7f070837
 
-.field public static final m3_simple_item_ripple_color:I = 0x7f06026d
+.field public static final m3_comp_navigation_bar_container_height:I = 0x7f070838
 
-.field public static final m3_slider_active_track_color:I = 0x7f06026e
+.field public static final m3_comp_navigation_bar_focus_state_layer_opacity:I = 0x7f070839
 
-.field public static final m3_slider_active_track_color_legacy:I = 0x7f06026f
+.field public static final m3_comp_navigation_bar_hover_state_layer_opacity:I = 0x7f07083a
 
-.field public static final m3_slider_halo_color_legacy:I = 0x7f060270
+.field public static final m3_comp_navigation_bar_icon_size:I = 0x7f07083b
 
-.field public static final m3_slider_inactive_track_color:I = 0x7f060271
+.field public static final m3_comp_navigation_bar_pressed_state_layer_opacity:I = 0x7f07083c
 
-.field public static final m3_slider_inactive_track_color_legacy:I = 0x7f060272
+.field public static final m3_comp_navigation_drawer_container_width:I = 0x7f07083d
 
-.field public static final m3_slider_thumb_color:I = 0x7f060273
+.field public static final m3_comp_navigation_drawer_focus_state_layer_opacity:I = 0x7f07083e
 
-.field public static final m3_slider_thumb_color_legacy:I = 0x7f060274
+.field public static final m3_comp_navigation_drawer_hover_state_layer_opacity:I = 0x7f07083f
 
-.field public static final m3_switch_thumb_tint:I = 0x7f060275
+.field public static final m3_comp_navigation_drawer_icon_size:I = 0x7f070840
 
-.field public static final m3_switch_track_tint:I = 0x7f060276
+.field public static final m3_comp_navigation_drawer_modal_container_elevation:I = 0x7f070841
 
-.field public static final m3_sys_color_dark_background:I = 0x7f060277
+.field public static final m3_comp_navigation_drawer_pressed_state_layer_opacity:I = 0x7f070842
 
-.field public static final m3_sys_color_dark_error:I = 0x7f060278
+.field public static final m3_comp_navigation_drawer_standard_container_elevation:I = 0x7f070843
 
-.field public static final m3_sys_color_dark_error_container:I = 0x7f060279
+.field public static final m3_comp_navigation_rail_active_indicator_height:I = 0x7f070844
 
-.field public static final m3_sys_color_dark_inverse_on_surface:I = 0x7f06027a
+.field public static final m3_comp_navigation_rail_active_indicator_width:I = 0x7f070845
 
-.field public static final m3_sys_color_dark_inverse_primary:I = 0x7f06027b
+.field public static final m3_comp_navigation_rail_container_elevation:I = 0x7f070846
 
-.field public static final m3_sys_color_dark_inverse_surface:I = 0x7f06027c
+.field public static final m3_comp_navigation_rail_container_width:I = 0x7f070847
 
-.field public static final m3_sys_color_dark_on_background:I = 0x7f06027d
+.field public static final m3_comp_navigation_rail_focus_state_layer_opacity:I = 0x7f070848
 
-.field public static final m3_sys_color_dark_on_error:I = 0x7f06027e
+.field public static final m3_comp_navigation_rail_hover_state_layer_opacity:I = 0x7f070849
 
-.field public static final m3_sys_color_dark_on_error_container:I = 0x7f06027f
+.field public static final m3_comp_navigation_rail_icon_size:I = 0x7f07084a
 
-.field public static final m3_sys_color_dark_on_primary:I = 0x7f060280
+.field public static final m3_comp_navigation_rail_pressed_state_layer_opacity:I = 0x7f07084b
 
-.field public static final m3_sys_color_dark_on_primary_container:I = 0x7f060281
+.field public static final m3_comp_outlined_autocomplete_menu_container_elevation:I = 0x7f07084c
 
-.field public static final m3_sys_color_dark_on_secondary:I = 0x7f060282
+.field public static final m3_comp_outlined_button_disabled_outline_opacity:I = 0x7f07084d
 
-.field public static final m3_sys_color_dark_on_secondary_container:I = 0x7f060283
+.field public static final m3_comp_outlined_button_outline_width:I = 0x7f07084e
 
-.field public static final m3_sys_color_dark_on_surface:I = 0x7f060284
+.field public static final m3_comp_outlined_card_container_elevation:I = 0x7f07084f
 
-.field public static final m3_sys_color_dark_on_surface_variant:I = 0x7f060285
+.field public static final m3_comp_outlined_card_disabled_outline_opacity:I = 0x7f070850
 
-.field public static final m3_sys_color_dark_on_tertiary:I = 0x7f060286
+.field public static final m3_comp_outlined_card_icon_size:I = 0x7f070851
 
-.field public static final m3_sys_color_dark_on_tertiary_container:I = 0x7f060287
+.field public static final m3_comp_outlined_card_outline_width:I = 0x7f070852
 
-.field public static final m3_sys_color_dark_outline:I = 0x7f060288
+.field public static final m3_comp_outlined_icon_button_unselected_outline_width:I = 0x7f070853
 
-.field public static final m3_sys_color_dark_outline_variant:I = 0x7f060289
+.field public static final m3_comp_outlined_text_field_disabled_input_text_opacity:I = 0x7f070854
 
-.field public static final m3_sys_color_dark_primary:I = 0x7f06028a
+.field public static final m3_comp_outlined_text_field_disabled_label_text_opacity:I = 0x7f070855
 
-.field public static final m3_sys_color_dark_primary_container:I = 0x7f06028b
+.field public static final m3_comp_outlined_text_field_disabled_supporting_text_opacity:I = 0x7f070856
 
-.field public static final m3_sys_color_dark_secondary:I = 0x7f06028c
+.field public static final m3_comp_outlined_text_field_focus_outline_width:I = 0x7f070857
 
-.field public static final m3_sys_color_dark_secondary_container:I = 0x7f06028d
+.field public static final m3_comp_outlined_text_field_outline_width:I = 0x7f070858
 
-.field public static final m3_sys_color_dark_surface:I = 0x7f06028e
+.field public static final m3_comp_primary_navigation_tab_active_focus_state_layer_opacity:I = 0x7f070859
 
-.field public static final m3_sys_color_dark_surface_bright:I = 0x7f06028f
+.field public static final m3_comp_primary_navigation_tab_active_hover_state_layer_opacity:I = 0x7f07085a
 
-.field public static final m3_sys_color_dark_surface_container:I = 0x7f060290
+.field public static final m3_comp_primary_navigation_tab_active_indicator_height:I = 0x7f07085b
 
-.field public static final m3_sys_color_dark_surface_container_high:I = 0x7f060291
+.field public static final m3_comp_primary_navigation_tab_active_pressed_state_layer_opacity:I = 0x7f07085c
 
-.field public static final m3_sys_color_dark_surface_container_highest:I = 0x7f060292
+.field public static final m3_comp_primary_navigation_tab_inactive_focus_state_layer_opacity:I = 0x7f07085d
 
-.field public static final m3_sys_color_dark_surface_container_low:I = 0x7f060293
+.field public static final m3_comp_primary_navigation_tab_inactive_hover_state_layer_opacity:I = 0x7f07085e
 
-.field public static final m3_sys_color_dark_surface_container_lowest:I = 0x7f060294
+.field public static final m3_comp_primary_navigation_tab_inactive_pressed_state_layer_opacity:I = 0x7f07085f
 
-.field public static final m3_sys_color_dark_surface_dim:I = 0x7f060295
+.field public static final m3_comp_primary_navigation_tab_with_icon_icon_size:I = 0x7f070860
 
-.field public static final m3_sys_color_dark_surface_variant:I = 0x7f060296
+.field public static final m3_comp_progress_indicator_active_indicator_track_space:I = 0x7f070861
 
-.field public static final m3_sys_color_dark_tertiary:I = 0x7f060297
+.field public static final m3_comp_progress_indicator_stop_indicator_size:I = 0x7f070862
 
-.field public static final m3_sys_color_dark_tertiary_container:I = 0x7f060298
+.field public static final m3_comp_progress_indicator_track_thickness:I = 0x7f070863
 
-.field public static final m3_sys_color_dynamic_dark_background:I = 0x7f060299
+.field public static final m3_comp_radio_button_disabled_selected_icon_opacity:I = 0x7f070864
 
-.field public static final m3_sys_color_dynamic_dark_error:I = 0x7f06029a
+.field public static final m3_comp_radio_button_disabled_unselected_icon_opacity:I = 0x7f070865
 
-.field public static final m3_sys_color_dynamic_dark_error_container:I = 0x7f06029b
+.field public static final m3_comp_radio_button_selected_focus_state_layer_opacity:I = 0x7f070866
 
-.field public static final m3_sys_color_dynamic_dark_inverse_on_surface:I = 0x7f06029c
+.field public static final m3_comp_radio_button_selected_hover_state_layer_opacity:I = 0x7f070867
 
-.field public static final m3_sys_color_dynamic_dark_inverse_primary:I = 0x7f06029d
+.field public static final m3_comp_radio_button_selected_pressed_state_layer_opacity:I = 0x7f070868
 
-.field public static final m3_sys_color_dynamic_dark_inverse_surface:I = 0x7f06029e
+.field public static final m3_comp_radio_button_unselected_focus_state_layer_opacity:I = 0x7f070869
 
-.field public static final m3_sys_color_dynamic_dark_on_background:I = 0x7f06029f
+.field public static final m3_comp_radio_button_unselected_hover_state_layer_opacity:I = 0x7f07086a
 
-.field public static final m3_sys_color_dynamic_dark_on_error:I = 0x7f0602a0
+.field public static final m3_comp_radio_button_unselected_pressed_state_layer_opacity:I = 0x7f07086b
 
-.field public static final m3_sys_color_dynamic_dark_on_error_container:I = 0x7f0602a1
+.field public static final m3_comp_scrim_container_opacity:I = 0x7f07086c
 
-.field public static final m3_sys_color_dynamic_dark_on_primary:I = 0x7f0602a2
+.field public static final m3_comp_search_bar_avatar_size:I = 0x7f07086d
 
-.field public static final m3_sys_color_dynamic_dark_on_primary_container:I = 0x7f0602a3
+.field public static final m3_comp_search_bar_container_elevation:I = 0x7f07086e
 
-.field public static final m3_sys_color_dynamic_dark_on_secondary:I = 0x7f0602a4
+.field public static final m3_comp_search_bar_container_height:I = 0x7f07086f
 
-.field public static final m3_sys_color_dynamic_dark_on_secondary_container:I = 0x7f0602a5
+.field public static final m3_comp_search_bar_hover_state_layer_opacity:I = 0x7f070870
 
-.field public static final m3_sys_color_dynamic_dark_on_surface:I = 0x7f0602a6
+.field public static final m3_comp_search_bar_pressed_state_layer_opacity:I = 0x7f070871
 
-.field public static final m3_sys_color_dynamic_dark_on_surface_variant:I = 0x7f0602a7
+.field public static final m3_comp_search_view_container_elevation:I = 0x7f070872
 
-.field public static final m3_sys_color_dynamic_dark_on_tertiary:I = 0x7f0602a8
+.field public static final m3_comp_search_view_docked_header_container_height:I = 0x7f070873
 
-.field public static final m3_sys_color_dynamic_dark_on_tertiary_container:I = 0x7f0602a9
+.field public static final m3_comp_search_view_full_screen_header_container_height:I = 0x7f070874
 
-.field public static final m3_sys_color_dynamic_dark_outline:I = 0x7f0602aa
+.field public static final m3_comp_secondary_navigation_tab_active_indicator_height:I = 0x7f070875
 
-.field public static final m3_sys_color_dynamic_dark_outline_variant:I = 0x7f0602ab
+.field public static final m3_comp_secondary_navigation_tab_focus_state_layer_opacity:I = 0x7f070876
 
-.field public static final m3_sys_color_dynamic_dark_primary:I = 0x7f0602ac
+.field public static final m3_comp_secondary_navigation_tab_hover_state_layer_opacity:I = 0x7f070877
 
-.field public static final m3_sys_color_dynamic_dark_primary_container:I = 0x7f0602ad
+.field public static final m3_comp_secondary_navigation_tab_pressed_state_layer_opacity:I = 0x7f070878
 
-.field public static final m3_sys_color_dynamic_dark_secondary:I = 0x7f0602ae
+.field public static final m3_comp_sheet_bottom_docked_drag_handle_height:I = 0x7f070879
 
-.field public static final m3_sys_color_dynamic_dark_secondary_container:I = 0x7f0602af
+.field public static final m3_comp_sheet_bottom_docked_drag_handle_width:I = 0x7f07087a
 
-.field public static final m3_sys_color_dynamic_dark_surface:I = 0x7f0602b0
+.field public static final m3_comp_sheet_bottom_docked_modal_container_elevation:I = 0x7f07087b
 
-.field public static final m3_sys_color_dynamic_dark_surface_bright:I = 0x7f0602b1
+.field public static final m3_comp_sheet_bottom_docked_standard_container_elevation:I = 0x7f07087c
 
-.field public static final m3_sys_color_dynamic_dark_surface_container:I = 0x7f0602b2
+.field public static final m3_comp_sheet_side_docked_container_width:I = 0x7f07087d
 
-.field public static final m3_sys_color_dynamic_dark_surface_container_high:I = 0x7f0602b3
+.field public static final m3_comp_sheet_side_docked_modal_container_elevation:I = 0x7f07087e
 
-.field public static final m3_sys_color_dynamic_dark_surface_container_highest:I = 0x7f0602b4
+.field public static final m3_comp_sheet_side_docked_standard_container_elevation:I = 0x7f07087f
 
-.field public static final m3_sys_color_dynamic_dark_surface_container_low:I = 0x7f0602b5
+.field public static final m3_comp_slider_active_handle_height:I = 0x7f070880
 
-.field public static final m3_sys_color_dynamic_dark_surface_container_lowest:I = 0x7f0602b6
+.field public static final m3_comp_slider_active_handle_leading_space:I = 0x7f070881
 
-.field public static final m3_sys_color_dynamic_dark_surface_dim:I = 0x7f0602b7
+.field public static final m3_comp_slider_active_handle_width:I = 0x7f070882
 
-.field public static final m3_sys_color_dynamic_dark_surface_variant:I = 0x7f0602b8
+.field public static final m3_comp_slider_disabled_active_track_opacity:I = 0x7f070883
 
-.field public static final m3_sys_color_dynamic_dark_tertiary:I = 0x7f0602b9
+.field public static final m3_comp_slider_disabled_handle_opacity:I = 0x7f070884
 
-.field public static final m3_sys_color_dynamic_dark_tertiary_container:I = 0x7f0602ba
+.field public static final m3_comp_slider_disabled_inactive_track_opacity:I = 0x7f070885
 
-.field public static final m3_sys_color_dynamic_light_background:I = 0x7f0602bb
+.field public static final m3_comp_slider_inactive_track_height:I = 0x7f070886
 
-.field public static final m3_sys_color_dynamic_light_error:I = 0x7f0602bc
+.field public static final m3_comp_slider_stop_indicator_size:I = 0x7f070887
 
-.field public static final m3_sys_color_dynamic_light_error_container:I = 0x7f0602bd
+.field public static final m3_comp_snackbar_container_elevation:I = 0x7f070888
 
-.field public static final m3_sys_color_dynamic_light_inverse_on_surface:I = 0x7f0602be
+.field public static final m3_comp_suggestion_chip_container_height:I = 0x7f070889
 
-.field public static final m3_sys_color_dynamic_light_inverse_primary:I = 0x7f0602bf
+.field public static final m3_comp_suggestion_chip_elevated_container_elevation:I = 0x7f07088a
 
-.field public static final m3_sys_color_dynamic_light_inverse_surface:I = 0x7f0602c0
+.field public static final m3_comp_suggestion_chip_flat_container_elevation:I = 0x7f07088b
 
-.field public static final m3_sys_color_dynamic_light_on_background:I = 0x7f0602c1
+.field public static final m3_comp_suggestion_chip_flat_outline_width:I = 0x7f07088c
 
-.field public static final m3_sys_color_dynamic_light_on_error:I = 0x7f0602c2
+.field public static final m3_comp_suggestion_chip_with_leading_icon_leading_icon_size:I = 0x7f07088d
 
-.field public static final m3_sys_color_dynamic_light_on_error_container:I = 0x7f0602c3
+.field public static final m3_comp_switch_disabled_selected_handle_opacity:I = 0x7f07088e
 
-.field public static final m3_sys_color_dynamic_light_on_primary:I = 0x7f0602c4
+.field public static final m3_comp_switch_disabled_selected_icon_opacity:I = 0x7f07088f
 
-.field public static final m3_sys_color_dynamic_light_on_primary_container:I = 0x7f0602c5
+.field public static final m3_comp_switch_disabled_track_opacity:I = 0x7f070890
 
-.field public static final m3_sys_color_dynamic_light_on_secondary:I = 0x7f0602c6
+.field public static final m3_comp_switch_disabled_unselected_handle_opacity:I = 0x7f070891
 
-.field public static final m3_sys_color_dynamic_light_on_secondary_container:I = 0x7f0602c7
+.field public static final m3_comp_switch_disabled_unselected_icon_opacity:I = 0x7f070892
 
-.field public static final m3_sys_color_dynamic_light_on_surface:I = 0x7f0602c8
+.field public static final m3_comp_switch_selected_focus_state_layer_opacity:I = 0x7f070893
 
-.field public static final m3_sys_color_dynamic_light_on_surface_variant:I = 0x7f0602c9
+.field public static final m3_comp_switch_selected_hover_state_layer_opacity:I = 0x7f070894
 
-.field public static final m3_sys_color_dynamic_light_on_tertiary:I = 0x7f0602ca
+.field public static final m3_comp_switch_selected_pressed_state_layer_opacity:I = 0x7f070895
 
-.field public static final m3_sys_color_dynamic_light_on_tertiary_container:I = 0x7f0602cb
+.field public static final m3_comp_switch_track_height:I = 0x7f070896
 
-.field public static final m3_sys_color_dynamic_light_outline:I = 0x7f0602cc
+.field public static final m3_comp_switch_track_width:I = 0x7f070897
 
-.field public static final m3_sys_color_dynamic_light_outline_variant:I = 0x7f0602cd
+.field public static final m3_comp_switch_unselected_focus_state_layer_opacity:I = 0x7f070898
 
-.field public static final m3_sys_color_dynamic_light_primary:I = 0x7f0602ce
+.field public static final m3_comp_switch_unselected_hover_state_layer_opacity:I = 0x7f070899
 
-.field public static final m3_sys_color_dynamic_light_primary_container:I = 0x7f0602cf
+.field public static final m3_comp_switch_unselected_pressed_state_layer_opacity:I = 0x7f07089a
 
-.field public static final m3_sys_color_dynamic_light_secondary:I = 0x7f0602d0
+.field public static final m3_comp_text_button_focus_state_layer_opacity:I = 0x7f07089b
 
-.field public static final m3_sys_color_dynamic_light_secondary_container:I = 0x7f0602d1
+.field public static final m3_comp_text_button_hover_state_layer_opacity:I = 0x7f07089c
 
-.field public static final m3_sys_color_dynamic_light_surface:I = 0x7f0602d2
+.field public static final m3_comp_text_button_pressed_state_layer_opacity:I = 0x7f07089d
 
-.field public static final m3_sys_color_dynamic_light_surface_bright:I = 0x7f0602d3
+.field public static final m3_comp_time_input_time_input_field_focus_outline_width:I = 0x7f07089e
 
-.field public static final m3_sys_color_dynamic_light_surface_container:I = 0x7f0602d4
+.field public static final m3_comp_time_picker_container_elevation:I = 0x7f07089f
 
-.field public static final m3_sys_color_dynamic_light_surface_container_high:I = 0x7f0602d5
+.field public static final m3_comp_time_picker_period_selector_focus_state_layer_opacity:I = 0x7f0708a0
 
-.field public static final m3_sys_color_dynamic_light_surface_container_highest:I = 0x7f0602d6
+.field public static final m3_comp_time_picker_period_selector_hover_state_layer_opacity:I = 0x7f0708a1
 
-.field public static final m3_sys_color_dynamic_light_surface_container_low:I = 0x7f0602d7
+.field public static final m3_comp_time_picker_period_selector_outline_width:I = 0x7f0708a2
 
-.field public static final m3_sys_color_dynamic_light_surface_container_lowest:I = 0x7f0602d8
+.field public static final m3_comp_time_picker_period_selector_pressed_state_layer_opacity:I = 0x7f0708a3
 
-.field public static final m3_sys_color_dynamic_light_surface_dim:I = 0x7f0602d9
+.field public static final m3_comp_time_picker_time_selector_focus_state_layer_opacity:I = 0x7f0708a4
 
-.field public static final m3_sys_color_dynamic_light_surface_variant:I = 0x7f0602da
+.field public static final m3_comp_time_picker_time_selector_hover_state_layer_opacity:I = 0x7f0708a5
 
-.field public static final m3_sys_color_dynamic_light_tertiary:I = 0x7f0602db
+.field public static final m3_comp_time_picker_time_selector_pressed_state_layer_opacity:I = 0x7f0708a6
 
-.field public static final m3_sys_color_dynamic_light_tertiary_container:I = 0x7f0602dc
+.field public static final m3_comp_top_app_bar_large_container_height:I = 0x7f0708a7
 
-.field public static final m3_sys_color_dynamic_on_primary_fixed:I = 0x7f0602dd
+.field public static final m3_comp_top_app_bar_medium_container_height:I = 0x7f0708a8
 
-.field public static final m3_sys_color_dynamic_on_primary_fixed_variant:I = 0x7f0602de
+.field public static final m3_comp_top_app_bar_small_container_elevation:I = 0x7f0708a9
 
-.field public static final m3_sys_color_dynamic_on_secondary_fixed:I = 0x7f0602df
+.field public static final m3_comp_top_app_bar_small_container_height:I = 0x7f0708aa
 
-.field public static final m3_sys_color_dynamic_on_secondary_fixed_variant:I = 0x7f0602e0
+.field public static final m3_comp_top_app_bar_small_on_scroll_container_elevation:I = 0x7f0708ab
 
-.field public static final m3_sys_color_dynamic_on_tertiary_fixed:I = 0x7f0602e1
+.field public static final m3_datepicker_elevation:I = 0x7f0708ac
 
-.field public static final m3_sys_color_dynamic_on_tertiary_fixed_variant:I = 0x7f0602e2
+.field public static final m3_divider_heavy_thickness:I = 0x7f0708ad
 
-.field public static final m3_sys_color_dynamic_primary_fixed:I = 0x7f0602e3
+.field public static final m3_extended_fab_bottom_padding:I = 0x7f0708ae
 
-.field public static final m3_sys_color_dynamic_primary_fixed_dim:I = 0x7f0602e4
+.field public static final m3_extended_fab_end_padding:I = 0x7f0708af
 
-.field public static final m3_sys_color_dynamic_secondary_fixed:I = 0x7f0602e5
+.field public static final m3_extended_fab_icon_padding:I = 0x7f0708b0
 
-.field public static final m3_sys_color_dynamic_secondary_fixed_dim:I = 0x7f0602e6
+.field public static final m3_extended_fab_min_height:I = 0x7f0708b1
 
-.field public static final m3_sys_color_dynamic_tertiary_fixed:I = 0x7f0602e7
+.field public static final m3_extended_fab_start_padding:I = 0x7f0708b2
 
-.field public static final m3_sys_color_dynamic_tertiary_fixed_dim:I = 0x7f0602e8
+.field public static final m3_extended_fab_top_padding:I = 0x7f0708b3
 
-.field public static final m3_sys_color_light_background:I = 0x7f0602e9
+.field public static final m3_fab_border_width:I = 0x7f0708b4
 
-.field public static final m3_sys_color_light_error:I = 0x7f0602ea
+.field public static final m3_fab_corner_size:I = 0x7f0708b5
 
-.field public static final m3_sys_color_light_error_container:I = 0x7f0602eb
+.field public static final m3_fab_translation_z_hovered_focused:I = 0x7f0708b6
 
-.field public static final m3_sys_color_light_inverse_on_surface:I = 0x7f0602ec
+.field public static final m3_fab_translation_z_pressed:I = 0x7f0708b7
 
-.field public static final m3_sys_color_light_inverse_primary:I = 0x7f0602ed
+.field public static final m3_large_fab_max_image_size:I = 0x7f0708b8
 
-.field public static final m3_sys_color_light_inverse_surface:I = 0x7f0602ee
+.field public static final m3_large_fab_size:I = 0x7f0708b9
 
-.field public static final m3_sys_color_light_on_background:I = 0x7f0602ef
+.field public static final m3_large_text_vertical_offset_adjustment:I = 0x7f0708ba
 
-.field public static final m3_sys_color_light_on_error:I = 0x7f0602f0
+.field public static final m3_menu_elevation:I = 0x7f0708bb
 
-.field public static final m3_sys_color_light_on_error_container:I = 0x7f0602f1
+.field public static final m3_nav_badge_with_text_vertical_offset:I = 0x7f0708bc
 
-.field public static final m3_sys_color_light_on_primary:I = 0x7f0602f2
+.field public static final m3_navigation_drawer_layout_corner_size:I = 0x7f0708bd
 
-.field public static final m3_sys_color_light_on_primary_container:I = 0x7f0602f3
+.field public static final m3_navigation_item_active_indicator_label_padding:I = 0x7f0708be
 
-.field public static final m3_sys_color_light_on_secondary:I = 0x7f0602f4
+.field public static final m3_navigation_item_horizontal_padding:I = 0x7f0708bf
 
-.field public static final m3_sys_color_light_on_secondary_container:I = 0x7f0602f5
+.field public static final m3_navigation_item_icon_padding:I = 0x7f0708c0
 
-.field public static final m3_sys_color_light_on_surface:I = 0x7f0602f6
+.field public static final m3_navigation_item_shape_inset_bottom:I = 0x7f0708c1
 
-.field public static final m3_sys_color_light_on_surface_variant:I = 0x7f0602f7
+.field public static final m3_navigation_item_shape_inset_end:I = 0x7f0708c2
 
-.field public static final m3_sys_color_light_on_tertiary:I = 0x7f0602f8
+.field public static final m3_navigation_item_shape_inset_start:I = 0x7f0708c3
 
-.field public static final m3_sys_color_light_on_tertiary_container:I = 0x7f0602f9
+.field public static final m3_navigation_item_shape_inset_top:I = 0x7f0708c4
 
-.field public static final m3_sys_color_light_outline:I = 0x7f0602fa
+.field public static final m3_navigation_item_vertical_padding:I = 0x7f0708c5
 
-.field public static final m3_sys_color_light_outline_variant:I = 0x7f0602fb
+.field public static final m3_navigation_menu_divider_horizontal_padding:I = 0x7f0708c6
 
-.field public static final m3_sys_color_light_primary:I = 0x7f0602fc
+.field public static final m3_navigation_menu_headline_horizontal_padding:I = 0x7f0708c7
 
-.field public static final m3_sys_color_light_primary_container:I = 0x7f0602fd
+.field public static final m3_navigation_rail_default_width:I = 0x7f0708c8
 
-.field public static final m3_sys_color_light_secondary:I = 0x7f0602fe
+.field public static final m3_navigation_rail_elevation:I = 0x7f0708c9
 
-.field public static final m3_sys_color_light_secondary_container:I = 0x7f0602ff
+.field public static final m3_navigation_rail_icon_size:I = 0x7f0708ca
 
-.field public static final m3_sys_color_light_surface:I = 0x7f060300
+.field public static final m3_navigation_rail_item_active_indicator_height:I = 0x7f0708cb
 
-.field public static final m3_sys_color_light_surface_bright:I = 0x7f060301
+.field public static final m3_navigation_rail_item_active_indicator_margin_horizontal:I = 0x7f0708cc
 
-.field public static final m3_sys_color_light_surface_container:I = 0x7f060302
+.field public static final m3_navigation_rail_item_active_indicator_width:I = 0x7f0708cd
 
-.field public static final m3_sys_color_light_surface_container_high:I = 0x7f060303
+.field public static final m3_navigation_rail_item_min_height:I = 0x7f0708ce
 
-.field public static final m3_sys_color_light_surface_container_highest:I = 0x7f060304
+.field public static final m3_navigation_rail_item_padding_bottom:I = 0x7f0708cf
 
-.field public static final m3_sys_color_light_surface_container_low:I = 0x7f060305
+.field public static final m3_navigation_rail_item_padding_bottom_with_large_font:I = 0x7f0708d0
 
-.field public static final m3_sys_color_light_surface_container_lowest:I = 0x7f060306
+.field public static final m3_navigation_rail_item_padding_top:I = 0x7f0708d1
 
-.field public static final m3_sys_color_light_surface_dim:I = 0x7f060307
+.field public static final m3_navigation_rail_item_padding_top_with_large_font:I = 0x7f0708d2
 
-.field public static final m3_sys_color_light_surface_variant:I = 0x7f060308
+.field public static final m3_navigation_rail_label_padding_horizontal:I = 0x7f0708d3
 
-.field public static final m3_sys_color_light_tertiary:I = 0x7f060309
+.field public static final m3_ripple_default_alpha:I = 0x7f0708d4
 
-.field public static final m3_sys_color_light_tertiary_container:I = 0x7f06030a
+.field public static final m3_ripple_focused_alpha:I = 0x7f0708d5
 
-.field public static final m3_sys_color_on_primary_fixed:I = 0x7f06030b
+.field public static final m3_ripple_hovered_alpha:I = 0x7f0708d6
 
-.field public static final m3_sys_color_on_primary_fixed_variant:I = 0x7f06030c
+.field public static final m3_ripple_pressed_alpha:I = 0x7f0708d7
 
-.field public static final m3_sys_color_on_secondary_fixed:I = 0x7f06030d
+.field public static final m3_ripple_selectable_pressed_alpha:I = 0x7f0708d8
 
-.field public static final m3_sys_color_on_secondary_fixed_variant:I = 0x7f06030e
+.field public static final m3_searchbar_elevation:I = 0x7f0708d9
 
-.field public static final m3_sys_color_on_tertiary_fixed:I = 0x7f06030f
+.field public static final m3_searchbar_height:I = 0x7f0708da
 
-.field public static final m3_sys_color_on_tertiary_fixed_variant:I = 0x7f060310
+.field public static final m3_searchbar_margin_horizontal:I = 0x7f0708db
 
-.field public static final m3_sys_color_primary_fixed:I = 0x7f060311
+.field public static final m3_searchbar_margin_vertical:I = 0x7f0708dc
 
-.field public static final m3_sys_color_primary_fixed_dim:I = 0x7f060312
+.field public static final m3_searchbar_outlined_stroke_width:I = 0x7f0708dd
 
-.field public static final m3_sys_color_secondary_fixed:I = 0x7f060313
+.field public static final m3_searchbar_padding_start:I = 0x7f0708de
 
-.field public static final m3_sys_color_secondary_fixed_dim:I = 0x7f060314
+.field public static final m3_searchbar_text_margin_start_no_navigation_icon:I = 0x7f0708df
 
-.field public static final m3_sys_color_tertiary_fixed:I = 0x7f060315
+.field public static final m3_searchbar_text_size:I = 0x7f0708e0
 
-.field public static final m3_sys_color_tertiary_fixed_dim:I = 0x7f060316
+.field public static final m3_searchview_divider_size:I = 0x7f0708e1
 
-.field public static final m3_tabs_icon_color:I = 0x7f060317
+.field public static final m3_searchview_elevation:I = 0x7f0708e2
 
-.field public static final m3_tabs_icon_color_secondary:I = 0x7f060318
+.field public static final m3_searchview_height:I = 0x7f0708e3
 
-.field public static final m3_tabs_ripple_color:I = 0x7f060319
+.field public static final m3_side_sheet_margin_detached:I = 0x7f0708e4
 
-.field public static final m3_tabs_ripple_color_secondary:I = 0x7f06031a
+.field public static final m3_side_sheet_modal_elevation:I = 0x7f0708e5
 
-.field public static final m3_tabs_text_color:I = 0x7f06031b
+.field public static final m3_side_sheet_standard_elevation:I = 0x7f0708e6
 
-.field public static final m3_tabs_text_color_secondary:I = 0x7f06031c
+.field public static final m3_side_sheet_width:I = 0x7f0708e7
 
-.field public static final m3_text_button_background_color_selector:I = 0x7f06031d
+.field public static final m3_simple_item_color_hovered_alpha:I = 0x7f0708e8
 
-.field public static final m3_text_button_foreground_color_selector:I = 0x7f06031e
+.field public static final m3_simple_item_color_selected_alpha:I = 0x7f0708e9
 
-.field public static final m3_text_button_ripple_color_selector:I = 0x7f06031f
+.field public static final m3_slider_thumb_elevation:I = 0x7f0708ea
 
-.field public static final m3_textfield_filled_background_color:I = 0x7f060320
+.field public static final m3_small_fab_max_image_size:I = 0x7f0708eb
 
-.field public static final m3_textfield_indicator_text_color:I = 0x7f060321
+.field public static final m3_small_fab_size:I = 0x7f0708ec
 
-.field public static final m3_textfield_input_text_color:I = 0x7f060322
+.field public static final m3_snackbar_action_text_color_alpha:I = 0x7f0708ed
 
-.field public static final m3_textfield_label_color:I = 0x7f060323
+.field public static final m3_snackbar_margin:I = 0x7f0708ee
 
-.field public static final m3_textfield_stroke_color:I = 0x7f060324
+.field public static final m3_sys_elevation_level0:I = 0x7f0708ef
 
-.field public static final m3_timepicker_button_background_color:I = 0x7f060325
+.field public static final m3_sys_elevation_level1:I = 0x7f0708f0
 
-.field public static final m3_timepicker_button_ripple_color:I = 0x7f060326
+.field public static final m3_sys_elevation_level2:I = 0x7f0708f1
 
-.field public static final m3_timepicker_button_text_color:I = 0x7f060327
+.field public static final m3_sys_elevation_level3:I = 0x7f0708f2
 
-.field public static final m3_timepicker_clock_text_color:I = 0x7f060328
+.field public static final m3_sys_elevation_level4:I = 0x7f0708f3
 
-.field public static final m3_timepicker_display_background_color:I = 0x7f060329
+.field public static final m3_sys_elevation_level5:I = 0x7f0708f4
 
-.field public static final m3_timepicker_display_ripple_color:I = 0x7f06032a
+.field public static final m3_sys_motion_easing_emphasized_accelerate_control_x1:I = 0x7f0708f5
 
-.field public static final m3_timepicker_display_text_color:I = 0x7f06032b
+.field public static final m3_sys_motion_easing_emphasized_accelerate_control_x2:I = 0x7f0708f6
 
-.field public static final m3_timepicker_secondary_text_button_ripple_color:I = 0x7f06032c
+.field public static final m3_sys_motion_easing_emphasized_accelerate_control_y1:I = 0x7f0708f7
 
-.field public static final m3_timepicker_secondary_text_button_text_color:I = 0x7f06032d
+.field public static final m3_sys_motion_easing_emphasized_accelerate_control_y2:I = 0x7f0708f8
 
-.field public static final m3_timepicker_time_input_stroke_color:I = 0x7f06032e
+.field public static final m3_sys_motion_easing_emphasized_decelerate_control_x1:I = 0x7f0708f9
 
-.field public static final m3_tonal_button_ripple_color_selector:I = 0x7f06032f
+.field public static final m3_sys_motion_easing_emphasized_decelerate_control_x2:I = 0x7f0708fa
 
-.field public static final material_blue_grey_800:I = 0x7f06034a
+.field public static final m3_sys_motion_easing_emphasized_decelerate_control_y1:I = 0x7f0708fb
 
-.field public static final material_blue_grey_900:I = 0x7f06034b
+.field public static final m3_sys_motion_easing_emphasized_decelerate_control_y2:I = 0x7f0708fc
 
-.field public static final material_blue_grey_950:I = 0x7f06034c
+.field public static final m3_sys_motion_easing_legacy_accelerate_control_x1:I = 0x7f0708fd
 
-.field public static final material_cursor_color:I = 0x7f06034d
+.field public static final m3_sys_motion_easing_legacy_accelerate_control_x2:I = 0x7f0708fe
 
-.field public static final material_deep_teal_200:I = 0x7f06034e
+.field public static final m3_sys_motion_easing_legacy_accelerate_control_y1:I = 0x7f0708ff
 
-.field public static final material_deep_teal_500:I = 0x7f06034f
+.field public static final m3_sys_motion_easing_legacy_accelerate_control_y2:I = 0x7f070900
 
-.field public static final material_divider_color:I = 0x7f060350
+.field public static final m3_sys_motion_easing_legacy_control_x1:I = 0x7f070901
 
-.field public static final material_dynamic_color_dark_error:I = 0x7f060351
+.field public static final m3_sys_motion_easing_legacy_control_x2:I = 0x7f070902
 
-.field public static final material_dynamic_color_dark_error_container:I = 0x7f060352
+.field public static final m3_sys_motion_easing_legacy_control_y1:I = 0x7f070903
 
-.field public static final material_dynamic_color_dark_on_error:I = 0x7f060353
+.field public static final m3_sys_motion_easing_legacy_control_y2:I = 0x7f070904
 
-.field public static final material_dynamic_color_dark_on_error_container:I = 0x7f060354
+.field public static final m3_sys_motion_easing_legacy_decelerate_control_x1:I = 0x7f070905
 
-.field public static final material_dynamic_color_light_error:I = 0x7f060355
+.field public static final m3_sys_motion_easing_legacy_decelerate_control_x2:I = 0x7f070906
 
-.field public static final material_dynamic_color_light_error_container:I = 0x7f060356
+.field public static final m3_sys_motion_easing_legacy_decelerate_control_y1:I = 0x7f070907
 
-.field public static final material_dynamic_color_light_on_error:I = 0x7f060357
+.field public static final m3_sys_motion_easing_legacy_decelerate_control_y2:I = 0x7f070908
 
-.field public static final material_dynamic_color_light_on_error_container:I = 0x7f060358
+.field public static final m3_sys_motion_easing_linear_control_x1:I = 0x7f070909
 
-.field public static final material_dynamic_neutral0:I = 0x7f060359
+.field public static final m3_sys_motion_easing_linear_control_x2:I = 0x7f07090a
 
-.field public static final material_dynamic_neutral10:I = 0x7f06035a
+.field public static final m3_sys_motion_easing_linear_control_y1:I = 0x7f07090b
 
-.field public static final material_dynamic_neutral100:I = 0x7f06035b
+.field public static final m3_sys_motion_easing_linear_control_y2:I = 0x7f07090c
 
-.field public static final material_dynamic_neutral20:I = 0x7f06035c
+.field public static final m3_sys_motion_easing_standard_accelerate_control_x1:I = 0x7f07090d
 
-.field public static final material_dynamic_neutral30:I = 0x7f06035d
+.field public static final m3_sys_motion_easing_standard_accelerate_control_x2:I = 0x7f07090e
 
-.field public static final material_dynamic_neutral40:I = 0x7f06035e
+.field public static final m3_sys_motion_easing_standard_accelerate_control_y1:I = 0x7f07090f
 
-.field public static final material_dynamic_neutral50:I = 0x7f06035f
+.field public static final m3_sys_motion_easing_standard_accelerate_control_y2:I = 0x7f070910
 
-.field public static final material_dynamic_neutral60:I = 0x7f060360
+.field public static final m3_sys_motion_easing_standard_control_x1:I = 0x7f070911
 
-.field public static final material_dynamic_neutral70:I = 0x7f060361
+.field public static final m3_sys_motion_easing_standard_control_x2:I = 0x7f070912
 
-.field public static final material_dynamic_neutral80:I = 0x7f060362
+.field public static final m3_sys_motion_easing_standard_control_y1:I = 0x7f070913
 
-.field public static final material_dynamic_neutral90:I = 0x7f060363
+.field public static final m3_sys_motion_easing_standard_control_y2:I = 0x7f070914
 
-.field public static final material_dynamic_neutral95:I = 0x7f060364
+.field public static final m3_sys_motion_easing_standard_decelerate_control_x1:I = 0x7f070915
 
-.field public static final material_dynamic_neutral99:I = 0x7f060365
+.field public static final m3_sys_motion_easing_standard_decelerate_control_x2:I = 0x7f070916
 
-.field public static final material_dynamic_neutral_variant0:I = 0x7f060366
+.field public static final m3_sys_motion_easing_standard_decelerate_control_y1:I = 0x7f070917
 
-.field public static final material_dynamic_neutral_variant10:I = 0x7f060367
+.field public static final m3_sys_motion_easing_standard_decelerate_control_y2:I = 0x7f070918
 
-.field public static final material_dynamic_neutral_variant100:I = 0x7f060368
+.field public static final m3_sys_state_dragged_state_layer_opacity:I = 0x7f070919
 
-.field public static final material_dynamic_neutral_variant20:I = 0x7f060369
+.field public static final m3_sys_state_focus_state_layer_opacity:I = 0x7f07091a
 
-.field public static final material_dynamic_neutral_variant30:I = 0x7f06036a
+.field public static final m3_sys_state_hover_state_layer_opacity:I = 0x7f07091b
 
-.field public static final material_dynamic_neutral_variant40:I = 0x7f06036b
+.field public static final m3_sys_state_pressed_state_layer_opacity:I = 0x7f07091c
 
-.field public static final material_dynamic_neutral_variant50:I = 0x7f06036c
+.field public static final m3_timepicker_display_stroke_width:I = 0x7f07091d
 
-.field public static final material_dynamic_neutral_variant60:I = 0x7f06036d
+.field public static final m3_timepicker_window_elevation:I = 0x7f07091e
 
-.field public static final material_dynamic_neutral_variant70:I = 0x7f06036e
+.field public static final m3_toolbar_text_size_title:I = 0x7f07091f
 
-.field public static final material_dynamic_neutral_variant80:I = 0x7f06036f
+.field public static final material_bottom_sheet_max_width:I = 0x7f070a31
 
-.field public static final material_dynamic_neutral_variant90:I = 0x7f060370
+.field public static final material_clock_display_height:I = 0x7f070a32
 
-.field public static final material_dynamic_neutral_variant95:I = 0x7f060371
+.field public static final material_clock_display_padding:I = 0x7f070a33
 
-.field public static final material_dynamic_neutral_variant99:I = 0x7f060372
+.field public static final material_clock_display_width:I = 0x7f070a34
 
-.field public static final material_dynamic_primary0:I = 0x7f060373
+.field public static final material_clock_face_margin_bottom:I = 0x7f070a35
 
-.field public static final material_dynamic_primary10:I = 0x7f060374
+.field public static final material_clock_face_margin_top:I = 0x7f070a36
 
-.field public static final material_dynamic_primary100:I = 0x7f060375
+.field public static final material_clock_hand_center_dot_radius:I = 0x7f070a37
 
-.field public static final material_dynamic_primary20:I = 0x7f060376
+.field public static final material_clock_hand_padding:I = 0x7f070a38
 
-.field public static final material_dynamic_primary30:I = 0x7f060377
+.field public static final material_clock_hand_stroke_width:I = 0x7f070a39
 
-.field public static final material_dynamic_primary40:I = 0x7f060378
+.field public static final material_clock_number_text_size:I = 0x7f070a3a
 
-.field public static final material_dynamic_primary50:I = 0x7f060379
+.field public static final material_clock_period_toggle_height:I = 0x7f070a3b
 
-.field public static final material_dynamic_primary60:I = 0x7f06037a
+.field public static final material_clock_period_toggle_horizontal_gap:I = 0x7f070a3c
 
-.field public static final material_dynamic_primary70:I = 0x7f06037b
+.field public static final material_clock_period_toggle_vertical_gap:I = 0x7f070a3d
 
-.field public static final material_dynamic_primary80:I = 0x7f06037c
+.field public static final material_clock_period_toggle_width:I = 0x7f070a3e
 
-.field public static final material_dynamic_primary90:I = 0x7f06037d
+.field public static final material_clock_size:I = 0x7f070a3f
 
-.field public static final material_dynamic_primary95:I = 0x7f06037e
+.field public static final material_cursor_inset:I = 0x7f070a40
 
-.field public static final material_dynamic_primary99:I = 0x7f06037f
+.field public static final material_cursor_width:I = 0x7f070a41
 
-.field public static final material_dynamic_secondary0:I = 0x7f060380
+.field public static final material_divider_thickness:I = 0x7f070a42
 
-.field public static final material_dynamic_secondary10:I = 0x7f060381
+.field public static final material_emphasis_disabled:I = 0x7f070a43
 
-.field public static final material_dynamic_secondary100:I = 0x7f060382
+.field public static final material_emphasis_disabled_background:I = 0x7f070a44
 
-.field public static final material_dynamic_secondary20:I = 0x7f060383
+.field public static final material_emphasis_high_type:I = 0x7f070a45
 
-.field public static final material_dynamic_secondary30:I = 0x7f060384
+.field public static final material_emphasis_medium:I = 0x7f070a46
 
-.field public static final material_dynamic_secondary40:I = 0x7f060385
+.field public static final material_filled_edittext_font_1_3_padding_bottom:I = 0x7f070a47
 
-.field public static final material_dynamic_secondary50:I = 0x7f060386
+.field public static final material_filled_edittext_font_1_3_padding_top:I = 0x7f070a48
 
-.field public static final material_dynamic_secondary60:I = 0x7f060387
+.field public static final material_filled_edittext_font_2_0_padding_bottom:I = 0x7f070a49
 
-.field public static final material_dynamic_secondary70:I = 0x7f060388
+.field public static final material_filled_edittext_font_2_0_padding_top:I = 0x7f070a4a
 
-.field public static final material_dynamic_secondary80:I = 0x7f060389
+.field public static final material_font_1_3_box_collapsed_padding_top:I = 0x7f070a4b
 
-.field public static final material_dynamic_secondary90:I = 0x7f06038a
+.field public static final material_font_2_0_box_collapsed_padding_top:I = 0x7f070a4c
 
-.field public static final material_dynamic_secondary95:I = 0x7f06038b
+.field public static final material_helper_text_default_padding_top:I = 0x7f070a4d
 
-.field public static final material_dynamic_secondary99:I = 0x7f06038c
+.field public static final material_helper_text_font_1_3_padding_horizontal:I = 0x7f070a4e
 
-.field public static final material_dynamic_tertiary0:I = 0x7f06038d
+.field public static final material_helper_text_font_1_3_padding_top:I = 0x7f070a4f
 
-.field public static final material_dynamic_tertiary10:I = 0x7f06038e
+.field public static final material_input_text_to_prefix_suffix_padding:I = 0x7f070a50
 
-.field public static final material_dynamic_tertiary100:I = 0x7f06038f
+.field public static final material_textinput_default_width:I = 0x7f070a51
 
-.field public static final material_dynamic_tertiary20:I = 0x7f060390
+.field public static final material_textinput_max_width:I = 0x7f070a52
 
-.field public static final material_dynamic_tertiary30:I = 0x7f060391
+.field public static final material_textinput_min_width:I = 0x7f070a53
 
-.field public static final material_dynamic_tertiary40:I = 0x7f060392
+.field public static final material_time_picker_minimum_screen_height:I = 0x7f070a54
 
-.field public static final material_dynamic_tertiary50:I = 0x7f060393
+.field public static final material_time_picker_minimum_screen_width:I = 0x7f070a55
 
-.field public static final material_dynamic_tertiary60:I = 0x7f060394
+.field public static final miuix_appcompat_action_bar_default_height:I = 0x7f070a9c
 
-.field public static final material_dynamic_tertiary70:I = 0x7f060395
+.field public static final miuix_appcompat_action_bar_floating_height:I = 0x7f070a9d
 
-.field public static final material_dynamic_tertiary80:I = 0x7f060396
+.field public static final miuix_appcompat_action_bar_horizontal_compact_padding_end:I = 0x7f070a9e
 
-.field public static final material_dynamic_tertiary90:I = 0x7f060397
+.field public static final miuix_appcompat_action_bar_horizontal_compact_padding_start:I = 0x7f070a9f
 
-.field public static final material_dynamic_tertiary95:I = 0x7f060398
+.field public static final miuix_appcompat_action_bar_horizontal_padding_end:I = 0x7f070aa0
 
-.field public static final material_dynamic_tertiary99:I = 0x7f060399
+.field public static final miuix_appcompat_action_bar_horizontal_padding_start:I = 0x7f070aa1
 
-.field public static final material_grey_100:I = 0x7f06039a
+.field public static final miuix_appcompat_action_bar_horizontal_traditional_padding_end:I = 0x7f070aa2
 
-.field public static final material_grey_300:I = 0x7f06039b
+.field public static final miuix_appcompat_action_bar_horizontal_traditional_padding_start:I = 0x7f070aa3
 
-.field public static final material_grey_50:I = 0x7f06039c
+.field public static final miuix_appcompat_action_bar_large_font_max_height:I = 0x7f070aa4
 
-.field public static final material_grey_600:I = 0x7f06039d
+.field public static final miuix_appcompat_action_bar_max_height:I = 0x7f070aa5
 
-.field public static final material_grey_800:I = 0x7f06039e
+.field public static final miuix_appcompat_action_bar_secondary_tab_vertical_padding:I = 0x7f070aa6
 
-.field public static final material_grey_850:I = 0x7f06039f
+.field public static final miuix_appcompat_action_bar_stacked_tab_max_width:I = 0x7f070aa7
 
-.field public static final material_grey_900:I = 0x7f0603a0
+.field public static final miuix_appcompat_action_bar_subtitle_bg_divider_height:I = 0x7f070aa8
 
-.field public static final material_harmonized_color_error:I = 0x7f0603a1
+.field public static final miuix_appcompat_action_bar_subtitle_bg_divider_width:I = 0x7f070aa9
 
-.field public static final material_harmonized_color_error_container:I = 0x7f0603a2
+.field public static final miuix_appcompat_action_bar_subtitle_bg_end_margin:I = 0x7f070aaa
 
-.field public static final material_harmonized_color_on_error:I = 0x7f0603a3
+.field public static final miuix_appcompat_action_bar_subtitle_bg_start_margin:I = 0x7f070aab
 
-.field public static final material_harmonized_color_on_error_container:I = 0x7f0603a4
+.field public static final miuix_appcompat_action_bar_subtitle_bottom_padding:I = 0x7f070aac
 
-.field public static final material_on_background_disabled:I = 0x7f0603a5
+.field public static final miuix_appcompat_action_bar_subtitle_collapse_padding_vertical:I = 0x7f070aad
 
-.field public static final material_on_background_emphasis_high_type:I = 0x7f0603a6
+.field public static final miuix_appcompat_action_bar_subtitle_start_margin:I = 0x7f070aae
 
-.field public static final material_on_background_emphasis_medium:I = 0x7f0603a7
+.field public static final miuix_appcompat_action_bar_tab_bg_height:I = 0x7f070aaf
 
-.field public static final material_on_primary_disabled:I = 0x7f0603a8
+.field public static final miuix_appcompat_action_bar_tab_bg_padding_horizontal:I = 0x7f070ab0
 
-.field public static final material_on_primary_emphasis_high_type:I = 0x7f0603a9
+.field public static final miuix_appcompat_action_bar_tab_expand_margin:I = 0x7f070ab1
 
-.field public static final material_on_primary_emphasis_medium:I = 0x7f0603aa
+.field public static final miuix_appcompat_action_bar_tab_expand_text_size:I = 0x7f070ab2
 
-.field public static final material_on_surface_disabled:I = 0x7f0603ab
+.field public static final miuix_appcompat_action_bar_tab_expand_text_size_1:I = 0x7f070ab3
 
-.field public static final material_on_surface_emphasis_high_type:I = 0x7f0603ac
+.field public static final miuix_appcompat_action_bar_tab_expand_text_size_2:I = 0x7f070ab4
 
-.field public static final material_on_surface_emphasis_medium:I = 0x7f0603ad
+.field public static final miuix_appcompat_action_bar_tab_secondary_collapse_text_size:I = 0x7f070ab5
 
-.field public static final material_on_surface_stroke:I = 0x7f0603ae
+.field public static final miuix_appcompat_action_bar_tab_secondary_expand_text_size:I = 0x7f070ab6
 
-.field public static final material_personalized__highlighted_text:I = 0x7f0603af
+.field public static final miuix_appcompat_action_bar_tab_secondary_margin:I = 0x7f070ab7
 
-.field public static final material_personalized__highlighted_text_inverse:I = 0x7f0603b0
+.field public static final miuix_appcompat_action_bar_tab_secondary_text_size:I = 0x7f070ab8
 
-.field public static final material_personalized_color_background:I = 0x7f0603b1
+.field public static final miuix_appcompat_action_bar_tab_text_size:I = 0x7f070ab9
 
-.field public static final material_personalized_color_control_activated:I = 0x7f0603b2
+.field public static final miuix_appcompat_action_bar_title_bottom_padding:I = 0x7f070aba
 
-.field public static final material_personalized_color_control_highlight:I = 0x7f0603b3
+.field public static final miuix_appcompat_action_bar_title_button_margin_horizontal:I = 0x7f070abb
 
-.field public static final material_personalized_color_control_normal:I = 0x7f0603b4
+.field public static final miuix_appcompat_action_bar_title_collapse_padding_vertical:I = 0x7f070abc
 
-.field public static final material_personalized_color_error:I = 0x7f0603b5
+.field public static final miuix_appcompat_action_bar_title_expand_item_padding_end:I = 0x7f070abd
 
-.field public static final material_personalized_color_error_container:I = 0x7f0603b6
+.field public static final miuix_appcompat_action_bar_title_horizontal_padding:I = 0x7f070abe
 
-.field public static final material_personalized_color_on_background:I = 0x7f0603b7
+.field public static final miuix_appcompat_action_bar_title_padding_gap:I = 0x7f070abf
 
-.field public static final material_personalized_color_on_error:I = 0x7f0603b8
+.field public static final miuix_appcompat_action_bar_title_tab_collapse_bottom_padding:I = 0x7f070ac0
 
-.field public static final material_personalized_color_on_error_container:I = 0x7f0603b9
+.field public static final miuix_appcompat_action_bar_title_tab_collapse_top_padding:I = 0x7f070ac1
 
-.field public static final material_personalized_color_on_primary:I = 0x7f0603ba
+.field public static final miuix_appcompat_action_bar_title_tab_horizontal_padding:I = 0x7f070ac2
 
-.field public static final material_personalized_color_on_primary_container:I = 0x7f0603bb
+.field public static final miuix_appcompat_action_bar_title_top_padding:I = 0x7f070ac3
 
-.field public static final material_personalized_color_on_secondary:I = 0x7f0603bc
+.field public static final miuix_appcompat_action_bar_title_view_padding_horizontal:I = 0x7f070ac4
 
-.field public static final material_personalized_color_on_secondary_container:I = 0x7f0603bd
+.field public static final miuix_appcompat_action_bar_up_view_margin_end:I = 0x7f070ac5
 
-.field public static final material_personalized_color_on_surface:I = 0x7f0603be
+.field public static final miuix_appcompat_action_bar_up_view_margin_start:I = 0x7f070ac6
 
-.field public static final material_personalized_color_on_surface_inverse:I = 0x7f0603bf
+.field public static final miuix_appcompat_action_button_bg_bottom_padding:I = 0x7f070ac7
 
-.field public static final material_personalized_color_on_surface_variant:I = 0x7f0603c0
+.field public static final miuix_appcompat_action_button_bg_top_padding:I = 0x7f070ac8
 
-.field public static final material_personalized_color_on_tertiary:I = 0x7f0603c1
+.field public static final miuix_appcompat_action_button_gap:I = 0x7f070ac9
 
-.field public static final material_personalized_color_on_tertiary_container:I = 0x7f0603c2
+.field public static final miuix_appcompat_action_button_gap_big_wide:I = 0x7f070aca
 
-.field public static final material_personalized_color_outline:I = 0x7f0603c3
+.field public static final miuix_appcompat_action_button_gap_normal_wide:I = 0x7f070acb
 
-.field public static final material_personalized_color_outline_variant:I = 0x7f0603c4
+.field public static final miuix_appcompat_action_button_gap_small_wide:I = 0x7f070acc
 
-.field public static final material_personalized_color_primary:I = 0x7f0603c5
+.field public static final miuix_appcompat_action_button_gap_tiny_wide:I = 0x7f070acd
 
-.field public static final material_personalized_color_primary_container:I = 0x7f0603c6
+.field public static final miuix_appcompat_action_button_height:I = 0x7f070ace
 
-.field public static final material_personalized_color_primary_inverse:I = 0x7f0603c7
+.field public static final miuix_appcompat_action_button_main_height:I = 0x7f070acf
 
-.field public static final material_personalized_color_primary_text:I = 0x7f0603c8
+.field public static final miuix_appcompat_action_button_main_width:I = 0x7f070ad0
 
-.field public static final material_personalized_color_primary_text_inverse:I = 0x7f0603c9
+.field public static final miuix_appcompat_action_button_max_width:I = 0x7f070ad1
 
-.field public static final material_personalized_color_secondary:I = 0x7f0603ca
+.field public static final miuix_appcompat_action_button_min_width:I = 0x7f070ad2
 
-.field public static final material_personalized_color_secondary_container:I = 0x7f0603cb
+.field public static final miuix_appcompat_action_button_width:I = 0x7f070ad3
 
-.field public static final material_personalized_color_secondary_text:I = 0x7f0603cc
+.field public static final miuix_appcompat_action_end_menu_button_gap:I = 0x7f070ad4
 
-.field public static final material_personalized_color_secondary_text_inverse:I = 0x7f0603cd
+.field public static final miuix_appcompat_action_end_menu_start_padding:I = 0x7f070ad5
 
-.field public static final material_personalized_color_surface:I = 0x7f0603ce
+.field public static final miuix_appcompat_action_menu_item_view_padding_horizontal:I = 0x7f070ad6
 
-.field public static final material_personalized_color_surface_bright:I = 0x7f0603cf
+.field public static final miuix_appcompat_action_mode_immersion_more_margin_right:I = 0x7f070ad7
 
-.field public static final material_personalized_color_surface_container:I = 0x7f0603d0
+.field public static final miuix_appcompat_action_mode_title_button_height:I = 0x7f070ad8
 
-.field public static final material_personalized_color_surface_container_high:I = 0x7f0603d1
+.field public static final miuix_appcompat_action_mode_title_button_size:I = 0x7f070ad9
 
-.field public static final material_personalized_color_surface_container_highest:I = 0x7f0603d2
+.field public static final miuix_appcompat_action_mode_title_button_width:I = 0x7f070ada
 
-.field public static final material_personalized_color_surface_container_low:I = 0x7f0603d3
+.field public static final miuix_appcompat_action_mode_title_margin_bottom:I = 0x7f070adb
 
-.field public static final material_personalized_color_surface_container_lowest:I = 0x7f0603d4
+.field public static final miuix_appcompat_action_sheet_alert_message_padding_bottom:I = 0x7f070adc
 
-.field public static final material_personalized_color_surface_dim:I = 0x7f0603d5
+.field public static final miuix_appcompat_action_sheet_alert_message_padding_top:I = 0x7f070add
 
-.field public static final material_personalized_color_surface_inverse:I = 0x7f0603d6
+.field public static final miuix_appcompat_action_sheet_arrow_content_panel_max_height:I = 0x7f070ade
 
-.field public static final material_personalized_color_surface_variant:I = 0x7f0603d7
+.field public static final miuix_appcompat_action_sheet_arrow_icon_link_offset:I = 0x7f070adf
 
-.field public static final material_personalized_color_tertiary:I = 0x7f0603d8
+.field public static final miuix_appcompat_action_sheet_arrow_icon_long_side:I = 0x7f070ae0
 
-.field public static final material_personalized_color_tertiary_container:I = 0x7f0603d9
+.field public static final miuix_appcompat_action_sheet_arrow_icon_short_side:I = 0x7f070ae1
 
-.field public static final material_personalized_color_text_hint_foreground_inverse:I = 0x7f0603da
+.field public static final miuix_appcompat_action_sheet_arrow_message_padding_bottom:I = 0x7f070ae2
 
-.field public static final material_personalized_color_text_primary_inverse:I = 0x7f0603db
+.field public static final miuix_appcompat_action_sheet_arrow_message_padding_top:I = 0x7f070ae3
 
-.field public static final material_personalized_color_text_primary_inverse_disable_only:I = 0x7f0603dc
+.field public static final miuix_appcompat_action_sheet_arrow_offset_to_point:I = 0x7f070ae4
 
-.field public static final material_personalized_color_text_secondary_and_tertiary_inverse:I = 0x7f0603dd
+.field public static final miuix_appcompat_action_sheet_cancel_button_bottom_margin:I = 0x7f070ae5
 
-.field public static final material_personalized_color_text_secondary_and_tertiary_inverse_disabled:I = 0x7f0603de
+.field public static final miuix_appcompat_action_sheet_cancel_button_horizontal_margin:I = 0x7f070ae6
 
-.field public static final material_personalized_hint_foreground:I = 0x7f0603df
+.field public static final miuix_appcompat_action_sheet_cancel_button_top_margin:I = 0x7f070ae7
 
-.field public static final material_personalized_hint_foreground_inverse:I = 0x7f0603e0
+.field public static final miuix_appcompat_action_sheet_content_alert_max_fixed_width:I = 0x7f070ae8
 
-.field public static final material_personalized_primary_inverse_text_disable_only:I = 0x7f0603e1
+.field public static final miuix_appcompat_action_sheet_content_arrow_fixed_width:I = 0x7f070ae9
 
-.field public static final material_personalized_primary_text_disable_only:I = 0x7f0603e2
+.field public static final miuix_appcompat_action_sheet_content_list_item_font_size:I = 0x7f070aea
 
-.field public static final material_slider_active_tick_marks_color:I = 0x7f0603e3
+.field public static final miuix_appcompat_action_sheet_content_list_item_horizontal_padding:I = 0x7f070aeb
 
-.field public static final material_slider_active_track_color:I = 0x7f0603e4
+.field public static final miuix_appcompat_action_sheet_content_list_item_min_height:I = 0x7f070aec
 
-.field public static final material_slider_halo_color:I = 0x7f0603e5
+.field public static final miuix_appcompat_action_sheet_content_list_item_safe_vertical_padding:I = 0x7f070aed
 
-.field public static final material_slider_inactive_tick_marks_color:I = 0x7f0603e6
+.field public static final miuix_appcompat_action_sheet_content_message_font_size:I = 0x7f070aee
 
-.field public static final material_slider_inactive_track_color:I = 0x7f0603e7
+.field public static final miuix_appcompat_action_sheet_content_message_horizontal_padding:I = 0x7f070aef
 
-.field public static final material_slider_thumb_color:I = 0x7f0603e8
+.field public static final miuix_appcompat_action_sheet_content_message_min_height:I = 0x7f070af0
 
-.field public static final material_timepicker_button_background:I = 0x7f0603e9
+.field public static final miuix_appcompat_action_sheet_content_message_vertical_padding:I = 0x7f070af1
 
-.field public static final material_timepicker_button_stroke:I = 0x7f0603ea
+.field public static final miuix_appcompat_action_sheet_content_panel_radius:I = 0x7f070af2
 
-.field public static final material_timepicker_clock_text_color:I = 0x7f0603eb
+.field public static final miuix_appcompat_action_sheet_content_separate_item_margin_top:I = 0x7f070af3
 
-.field public static final material_timepicker_clockface:I = 0x7f0603ec
+.field public static final miuix_appcompat_action_tab_badge_height:I = 0x7f070af4
 
-.field public static final material_timepicker_modebutton_tint:I = 0x7f0603ed
+.field public static final miuix_appcompat_action_tab_badge_width:I = 0x7f070af5
 
-.field public static final miuix_appcompat_accent_color_dark:I = 0x7f060400
+.field public static final miuix_appcompat_actionbar_progressbar_horizontal_padding:I = 0x7f070af6
 
-.field public static final miuix_appcompat_accent_color_light:I = 0x7f060401
+.field public static final miuix_appcompat_alert_dialog_title_min_height:I = 0x7f070af7
 
-.field public static final miuix_appcompat_accent_text:I = 0x7f060402
+.field public static final miuix_appcompat_alphabet_indexer_bg_corners:I = 0x7f070af8
 
-.field public static final miuix_appcompat_action_bar_overlay_mask_color_oled_dark:I = 0x7f060403
+.field public static final miuix_appcompat_alphabet_indexer_item_height:I = 0x7f070af9
 
-.field public static final miuix_appcompat_action_bar_overlay_mask_color_oled_light:I = 0x7f060404
+.field public static final miuix_appcompat_alphabet_indexer_item_margin:I = 0x7f070afa
 
-.field public static final miuix_appcompat_action_bar_search_mask_color_dark:I = 0x7f060405
+.field public static final miuix_appcompat_alphabet_indexer_margin_end:I = 0x7f070afb
 
-.field public static final miuix_appcompat_action_bar_search_mask_color_light:I = 0x7f060406
+.field public static final miuix_appcompat_alphabet_indexer_min_item_margin:I = 0x7f070afc
 
-.field public static final miuix_appcompat_action_bar_secondary_tab_color_disable_dark:I = 0x7f060407
+.field public static final miuix_appcompat_alphabet_indexer_min_width:I = 0x7f070afd
 
-.field public static final miuix_appcompat_action_bar_secondary_tab_color_disable_light:I = 0x7f060408
+.field public static final miuix_appcompat_alphabet_indexer_omit_item_height:I = 0x7f070afe
 
-.field public static final miuix_appcompat_action_bar_secondary_tab_color_normal_dark:I = 0x7f060409
+.field public static final miuix_appcompat_alphabet_indexer_overlay_offset:I = 0x7f070aff
 
-.field public static final miuix_appcompat_action_bar_secondary_tab_color_normal_light:I = 0x7f06040a
+.field public static final miuix_appcompat_alphabet_indexer_overlay_padding_top:I = 0x7f070b00
 
-.field public static final miuix_appcompat_action_bar_secondary_tab_color_pressed_dark:I = 0x7f06040b
+.field public static final miuix_appcompat_alphabet_indexer_overlay_text_size:I = 0x7f070b01
 
-.field public static final miuix_appcompat_action_bar_secondary_tab_color_pressed_light:I = 0x7f06040c
+.field public static final miuix_appcompat_alphabet_indexer_padding_vertical:I = 0x7f070b02
 
-.field public static final miuix_appcompat_action_bar_secondary_tab_color_selected_dark:I = 0x7f06040d
+.field public static final miuix_appcompat_alphabet_indexer_text_highlight_size:I = 0x7f070b03
 
-.field public static final miuix_appcompat_action_bar_secondary_tab_color_selected_light:I = 0x7f06040e
+.field public static final miuix_appcompat_alphabet_indexer_text_size:I = 0x7f070b04
 
-.field public static final miuix_appcompat_action_bar_secondary_tab_text_dark:I = 0x7f06040f
+.field public static final miuix_appcompat_alphabet_overlay_height:I = 0x7f070b05
 
-.field public static final miuix_appcompat_action_bar_secondary_tab_text_light:I = 0x7f060410
+.field public static final miuix_appcompat_alphabet_overlay_width:I = 0x7f070b06
 
-.field public static final miuix_appcompat_action_bar_subtitle_text_dark:I = 0x7f060411
+.field public static final miuix_appcompat_arrow_popup_arrow_height_horizontal:I = 0x7f070b07
 
-.field public static final miuix_appcompat_action_bar_subtitle_text_light:I = 0x7f060412
+.field public static final miuix_appcompat_arrow_popup_arrow_height_vertical:I = 0x7f070b08
 
-.field public static final miuix_appcompat_action_bar_tab_collapse_text_color_disable_dark:I = 0x7f060413
+.field public static final miuix_appcompat_arrow_popup_arrow_width_horizontal:I = 0x7f070b09
 
-.field public static final miuix_appcompat_action_bar_tab_collapse_text_color_disable_light:I = 0x7f060414
+.field public static final miuix_appcompat_arrow_popup_arrow_width_vertical:I = 0x7f070b0a
 
-.field public static final miuix_appcompat_action_bar_tab_collapse_text_color_normal_dark:I = 0x7f060415
+.field public static final miuix_appcompat_arrow_popup_triangle_bottom_w:I = 0x7f070b0b
 
-.field public static final miuix_appcompat_action_bar_tab_collapse_text_color_normal_light:I = 0x7f060416
+.field public static final miuix_appcompat_arrow_popup_triangle_corners:I = 0x7f070b0c
 
-.field public static final miuix_appcompat_action_bar_tab_collapse_text_color_pressed_dark:I = 0x7f060417
+.field public static final miuix_appcompat_arrow_popup_triangle_h:I = 0x7f070b0d
 
-.field public static final miuix_appcompat_action_bar_tab_collapse_text_color_pressed_light:I = 0x7f060418
+.field public static final miuix_appcompat_arrow_popup_triangle_middle_h:I = 0x7f070b0e
 
-.field public static final miuix_appcompat_action_bar_tab_collapse_text_color_selected_dark:I = 0x7f060419
+.field public static final miuix_appcompat_arrow_popup_triangle_middle_w:I = 0x7f070b0f
 
-.field public static final miuix_appcompat_action_bar_tab_collapse_text_color_selected_light:I = 0x7f06041a
+.field public static final miuix_appcompat_arrow_popup_triangle_padding:I = 0x7f070b10
 
-.field public static final miuix_appcompat_action_bar_tab_collapse_text_dark:I = 0x7f06041b
+.field public static final miuix_appcompat_arrow_popup_triangle_padding_adjust:I = 0x7f070b11
 
-.field public static final miuix_appcompat_action_bar_tab_collapse_text_light:I = 0x7f06041c
+.field public static final miuix_appcompat_arrow_popup_triangle_top_w:I = 0x7f070b12
 
-.field public static final miuix_appcompat_action_bar_tab_text_color_disable_dark:I = 0x7f06041d
+.field public static final miuix_appcompat_arrow_popup_view_min_height:I = 0x7f070b13
 
-.field public static final miuix_appcompat_action_bar_tab_text_color_disable_light:I = 0x7f06041e
+.field public static final miuix_appcompat_arrow_popup_view_paddingBottom:I = 0x7f070b14
 
-.field public static final miuix_appcompat_action_bar_tab_text_color_normal_dark:I = 0x7f06041f
+.field public static final miuix_appcompat_arrow_popup_view_paddingEnd:I = 0x7f070b15
 
-.field public static final miuix_appcompat_action_bar_tab_text_color_normal_light:I = 0x7f060420
+.field public static final miuix_appcompat_arrow_popup_view_paddingStart:I = 0x7f070b16
 
-.field public static final miuix_appcompat_action_bar_tab_text_color_pressed_dark:I = 0x7f060421
+.field public static final miuix_appcompat_arrow_popup_view_paddingTop:I = 0x7f070b17
 
-.field public static final miuix_appcompat_action_bar_tab_text_color_pressed_light:I = 0x7f060422
+.field public static final miuix_appcompat_arrow_popup_view_round_corners:I = 0x7f070b18
 
-.field public static final miuix_appcompat_action_bar_tab_text_color_selected_dark:I = 0x7f060423
+.field public static final miuix_appcompat_arrow_popup_window_elevation:I = 0x7f070b19
 
-.field public static final miuix_appcompat_action_bar_tab_text_color_selected_light:I = 0x7f060424
+.field public static final miuix_appcompat_arrow_popup_window_list_max_height:I = 0x7f070b1a
 
-.field public static final miuix_appcompat_action_bar_tab_text_dark:I = 0x7f060425
+.field public static final miuix_appcompat_arrow_popup_window_min_border:I = 0x7f070b1b
 
-.field public static final miuix_appcompat_action_bar_tab_text_light:I = 0x7f060426
+.field public static final miuix_appcompat_bottom_menu_height:I = 0x7f070b1c
 
-.field public static final miuix_appcompat_action_bar_title_settings_text_color_light:I = 0x7f060427
+.field public static final miuix_appcompat_bottom_menu_height_in_large_font:I = 0x7f070b1d
 
-.field public static final miuix_appcompat_action_bar_title_text_color_dark:I = 0x7f060428
+.field public static final miuix_appcompat_btn_inline_size:I = 0x7f070b1e
 
-.field public static final miuix_appcompat_action_bar_title_text_color_disabled_dark:I = 0x7f060429
+.field public static final miuix_appcompat_btn_radio_height:I = 0x7f070b1f
 
-.field public static final miuix_appcompat_action_bar_title_text_color_disabled_light:I = 0x7f06042a
+.field public static final miuix_appcompat_btn_radio_width:I = 0x7f070b20
 
-.field public static final miuix_appcompat_action_bar_title_text_color_light:I = 0x7f06042b
+.field public static final miuix_appcompat_button_background_corner_radius:I = 0x7f070b21
 
-.field public static final miuix_appcompat_action_bar_title_text_dark:I = 0x7f06042c
+.field public static final miuix_appcompat_button_bg_corner_radius:I = 0x7f070b22
 
-.field public static final miuix_appcompat_action_bar_title_text_light:I = 0x7f06042d
+.field public static final miuix_appcompat_button_content_safe_padding:I = 0x7f070b23
 
-.field public static final miuix_appcompat_action_button_color_normal_dark:I = 0x7f06042e
+.field public static final miuix_appcompat_button_content_safe_padding_vertical:I = 0x7f070b24
 
-.field public static final miuix_appcompat_action_button_main_color:I = 0x7f06042f
+.field public static final miuix_appcompat_button_height:I = 0x7f070b25
 
-.field public static final miuix_appcompat_action_button_text_color_disable_dark:I = 0x7f060430
+.field public static final miuix_appcompat_button_inline_content_safe_padding_horizontal:I = 0x7f070b26
 
-.field public static final miuix_appcompat_action_button_text_color_disable_light:I = 0x7f060431
+.field public static final miuix_appcompat_button_inline_content_safe_padding_vertical:I = 0x7f070b27
 
-.field public static final miuix_appcompat_action_button_text_color_normal_dark:I = 0x7f060432
+.field public static final miuix_appcompat_button_inline_min_height:I = 0x7f070b28
 
-.field public static final miuix_appcompat_action_button_text_color_normal_light:I = 0x7f060433
+.field public static final miuix_appcompat_button_inline_radius:I = 0x7f070b29
 
-.field public static final miuix_appcompat_action_button_text_color_pressed_dark:I = 0x7f060434
+.field public static final miuix_appcompat_button_max_width:I = 0x7f070b2a
 
-.field public static final miuix_appcompat_action_button_text_color_pressed_light:I = 0x7f060435
+.field public static final miuix_appcompat_button_right_widget_height:I = 0x7f070b2b
 
-.field public static final miuix_appcompat_action_button_text_color_selected_dark:I = 0x7f060436
+.field public static final miuix_appcompat_button_right_widget_width:I = 0x7f070b2c
 
-.field public static final miuix_appcompat_action_button_text_color_selected_light:I = 0x7f060437
+.field public static final miuix_appcompat_button_text_size:I = 0x7f070b2d
 
-.field public static final miuix_appcompat_action_button_text_dark:I = 0x7f060438
+.field public static final miuix_appcompat_button_tiny_content_safe_padding_horizontal:I = 0x7f070b2e
 
-.field public static final miuix_appcompat_action_button_text_light:I = 0x7f060439
+.field public static final miuix_appcompat_button_tiny_content_safe_padding_vertical:I = 0x7f070b2f
 
-.field public static final miuix_appcompat_action_mode_button_text:I = 0x7f06043a
+.field public static final miuix_appcompat_button_tiny_min_height:I = 0x7f070b30
 
-.field public static final miuix_appcompat_action_mode_button_text_color_disable_dark:I = 0x7f06043b
+.field public static final miuix_appcompat_button_tiny_radius:I = 0x7f070b31
 
-.field public static final miuix_appcompat_action_mode_button_text_color_disable_light:I = 0x7f06043c
+.field public static final miuix_appcompat_capsule_button_bg_corner_radius:I = 0x7f070b32
 
-.field public static final miuix_appcompat_action_mode_button_text_color_normal_dark:I = 0x7f06043d
+.field public static final miuix_appcompat_check_widget_height:I = 0x7f070b33
 
-.field public static final miuix_appcompat_action_mode_button_text_color_normal_light:I = 0x7f06043e
+.field public static final miuix_appcompat_check_widget_width:I = 0x7f070b34
 
-.field public static final miuix_appcompat_action_mode_button_text_color_pressed_dark:I = 0x7f06043f
+.field public static final miuix_appcompat_checked_text_view_addition_margin:I = 0x7f070b35
 
-.field public static final miuix_appcompat_action_mode_button_text_color_pressed_light:I = 0x7f060440
+.field public static final miuix_appcompat_clearable_edit_text_size:I = 0x7f070b36
 
-.field public static final miuix_appcompat_action_mode_button_text_color_selected_dark:I = 0x7f060441
+.field public static final miuix_appcompat_config_prefDialogWidth:I = 0x7f070b37
 
-.field public static final miuix_appcompat_action_mode_button_text_color_selected_light:I = 0x7f060442
+.field public static final miuix_appcompat_context_menu_separate_item_horizontal_padding:I = 0x7f070b38
 
-.field public static final miuix_appcompat_action_mode_button_text_dark:I = 0x7f060443
+.field public static final miuix_appcompat_context_menu_separate_item_margin_top:I = 0x7f070b39
 
-.field public static final miuix_appcompat_action_mode_button_text_light:I = 0x7f060444
+.field public static final miuix_appcompat_context_menu_window_margin_screen:I = 0x7f070b3a
 
-.field public static final miuix_appcompat_action_mode_title_button_text_dark:I = 0x7f060445
+.field public static final miuix_appcompat_context_menu_window_margin_statusbar:I = 0x7f070b3b
 
-.field public static final miuix_appcompat_action_mode_title_button_text_light:I = 0x7f060446
+.field public static final miuix_appcompat_date_picker_checkbox_padding_bottom:I = 0x7f070b3c
 
-.field public static final miuix_appcompat_action_mode_title_default_button_text_color_disable_dark:I = 0x7f060447
+.field public static final miuix_appcompat_date_picker_checkbox_padding_top:I = 0x7f070b3d
 
-.field public static final miuix_appcompat_action_mode_title_default_button_text_color_disable_light:I = 0x7f060448
+.field public static final miuix_appcompat_date_picker_dialog_margin_horizontal:I = 0x7f070b3e
 
-.field public static final miuix_appcompat_action_mode_title_default_button_text_color_normal_dark:I = 0x7f060449
+.field public static final miuix_appcompat_date_picker_dialog_padding_horizontal:I = 0x7f070b3f
 
-.field public static final miuix_appcompat_action_mode_title_default_button_text_color_normal_light:I = 0x7f06044a
+.field public static final miuix_appcompat_date_picker_lunar_text_size:I = 0x7f070b40
 
-.field public static final miuix_appcompat_action_mode_title_default_button_text_color_pressed_dark:I = 0x7f06044b
+.field public static final miuix_appcompat_date_picker_text_size:I = 0x7f070b41
 
-.field public static final miuix_appcompat_action_mode_title_default_button_text_color_pressed_light:I = 0x7f06044c
+.field public static final miuix_appcompat_dialog_bg_corner_radius:I = 0x7f070b42
 
-.field public static final miuix_appcompat_action_mode_title_default_button_text_dark:I = 0x7f06044d
+.field public static final miuix_appcompat_dialog_bg_corner_radius_bottom:I = 0x7f070b43
 
-.field public static final miuix_appcompat_action_mode_title_default_button_text_light:I = 0x7f06044e
+.field public static final miuix_appcompat_dialog_border_padding:I = 0x7f070b44
 
-.field public static final miuix_appcompat_action_mode_title_text_color_dark:I = 0x7f06044f
+.field public static final miuix_appcompat_dialog_btn_margin_horizontal:I = 0x7f070b45
 
-.field public static final miuix_appcompat_action_mode_title_text_color_light:I = 0x7f060450
+.field public static final miuix_appcompat_dialog_btn_margin_vertical:I = 0x7f070b46
 
-.field public static final miuix_appcompat_action_sheet_item_text_error_color_dark:I = 0x7f060451
+.field public static final miuix_appcompat_dialog_button_bar_bottom_padding:I = 0x7f070b47
 
-.field public static final miuix_appcompat_action_sheet_item_text_error_color_light:I = 0x7f060452
+.field public static final miuix_appcompat_dialog_button_horizontal_margin:I = 0x7f070b48
 
-.field public static final miuix_appcompat_action_sheet_item_text_error_disabled_color_dark:I = 0x7f060453
+.field public static final miuix_appcompat_dialog_button_panel_horizontal_margin:I = 0x7f070b49
 
-.field public static final miuix_appcompat_action_sheet_item_text_error_disabled_color_light:I = 0x7f060454
+.field public static final miuix_appcompat_dialog_button_vertical_margin:I = 0x7f070b4a
 
-.field public static final miuix_appcompat_action_sheet_item_text_primary_color_dark:I = 0x7f060455
+.field public static final miuix_appcompat_dialog_checkbox_horizontal_margin:I = 0x7f070b4b
 
-.field public static final miuix_appcompat_action_sheet_item_text_primary_color_light:I = 0x7f060456
+.field public static final miuix_appcompat_dialog_checkbox_horizontal_padding:I = 0x7f070b4c
 
-.field public static final miuix_appcompat_action_sheet_item_text_primary_disabled_color_dark:I = 0x7f060457
+.field public static final miuix_appcompat_dialog_checkbox_inner_padding:I = 0x7f070b4d
 
-.field public static final miuix_appcompat_action_sheet_item_text_primary_disabled_color_light:I = 0x7f060458
+.field public static final miuix_appcompat_dialog_checkbox_padding:I = 0x7f070b4e
 
-.field public static final miuix_appcompat_action_title_color_dark:I = 0x7f060459
+.field public static final miuix_appcompat_dialog_checkbox_text_size:I = 0x7f070b4f
 
-.field public static final miuix_appcompat_action_title_color_light:I = 0x7f06045a
+.field public static final miuix_appcompat_dialog_checkbox_vertical_margin:I = 0x7f070b50
 
-.field public static final miuix_appcompat_activated_text_dark:I = 0x7f06045b
+.field public static final miuix_appcompat_dialog_checkbox_vertical_padding:I = 0x7f070b51
 
-.field public static final miuix_appcompat_activated_text_light:I = 0x7f06045c
+.field public static final miuix_appcompat_dialog_comment_text_size:I = 0x7f070b52
 
-.field public static final miuix_appcompat_alphabet_indexer_activated_text_color:I = 0x7f06045d
+.field public static final miuix_appcompat_dialog_content_margin_bottom:I = 0x7f070b53
 
-.field public static final miuix_appcompat_alphabet_indexer_activated_text_color_dark:I = 0x7f06045e
+.field public static final miuix_appcompat_dialog_edit_text_border_radius:I = 0x7f070b54
 
-.field public static final miuix_appcompat_alphabet_indexer_bg_color_dark:I = 0x7f06045f
+.field public static final miuix_appcompat_dialog_edit_text_height:I = 0x7f070b55
 
-.field public static final miuix_appcompat_alphabet_indexer_bg_color_light:I = 0x7f060460
+.field public static final miuix_appcompat_dialog_edit_text_horizontal_padding:I = 0x7f070b56
 
-.field public static final miuix_appcompat_alphabet_indexer_highlight_text_color:I = 0x7f060461
+.field public static final miuix_appcompat_dialog_edit_text_radius:I = 0x7f070b57
 
-.field public static final miuix_appcompat_alphabet_indexer_highlight_text_color_dark:I = 0x7f060462
+.field public static final miuix_appcompat_dialog_edit_text_size:I = 0x7f070b58
 
-.field public static final miuix_appcompat_alphabet_indexer_overlay_bg_color_dark:I = 0x7f060463
+.field public static final miuix_appcompat_dialog_fixed_height_major:I = 0x7f070b59
 
-.field public static final miuix_appcompat_alphabet_indexer_overlay_bg_color_light:I = 0x7f060464
+.field public static final miuix_appcompat_dialog_fixed_height_major_small:I = 0x7f070b5a
 
-.field public static final miuix_appcompat_alphabet_indexer_overlay_dark:I = 0x7f060465
+.field public static final miuix_appcompat_dialog_fixed_height_minor:I = 0x7f070b5b
 
-.field public static final miuix_appcompat_alphabet_indexer_overlay_light:I = 0x7f060466
+.field public static final miuix_appcompat_dialog_fixed_height_minor_small:I = 0x7f070b5c
 
-.field public static final miuix_appcompat_alphabet_indexer_overlay_text_color:I = 0x7f060467
+.field public static final miuix_appcompat_dialog_fixed_width_major:I = 0x7f070b5d
 
-.field public static final miuix_appcompat_alphabet_indexer_overlay_text_color_dark:I = 0x7f060468
+.field public static final miuix_appcompat_dialog_fixed_width_major_small:I = 0x7f070b5e
 
-.field public static final miuix_appcompat_alphabet_indexer_text_color:I = 0x7f060469
+.field public static final miuix_appcompat_dialog_fixed_width_minor:I = 0x7f070b5f
 
-.field public static final miuix_appcompat_alphabet_indexer_text_color_dark:I = 0x7f06046a
+.field public static final miuix_appcompat_dialog_fixed_width_minor_small:I = 0x7f070b60
 
-.field public static final miuix_appcompat_alphabet_indexer_text_dark:I = 0x7f06046b
+.field public static final miuix_appcompat_dialog_freeform_bottom_height_phone_t:I = 0x7f070b61
 
-.field public static final miuix_appcompat_alphabet_indexer_text_light:I = 0x7f06046c
+.field public static final miuix_appcompat_dialog_freeform_bottom_height_tablet_t:I = 0x7f070b62
 
-.field public static final miuix_appcompat_arrow_popup_background_color:I = 0x7f06046d
+.field public static final miuix_appcompat_dialog_full_height_major:I = 0x7f070b63
 
-.field public static final miuix_appcompat_arrow_popup_triangle_color_dark:I = 0x7f06046e
+.field public static final miuix_appcompat_dialog_icon_drawable_height:I = 0x7f070b64
 
-.field public static final miuix_appcompat_arrow_popup_triangle_color_light:I = 0x7f06046f
+.field public static final miuix_appcompat_dialog_icon_drawable_height_small:I = 0x7f070b65
 
-.field public static final miuix_appcompat_arrow_popup_window_dim_color_dark:I = 0x7f060470
+.field public static final miuix_appcompat_dialog_icon_drawable_margin:I = 0x7f070b66
 
-.field public static final miuix_appcompat_arrow_popup_window_dim_color_light:I = 0x7f060471
+.field public static final miuix_appcompat_dialog_icon_drawable_width:I = 0x7f070b67
 
-.field public static final miuix_appcompat_arrow_right_disable_fill_color_dark:I = 0x7f060472
+.field public static final miuix_appcompat_dialog_icon_drawable_width_small:I = 0x7f070b68
 
-.field public static final miuix_appcompat_arrow_right_disable_fill_color_light:I = 0x7f060473
+.field public static final miuix_appcompat_dialog_ime_margin:I = 0x7f070b69
 
-.field public static final miuix_appcompat_arrow_right_fill_color_dark:I = 0x7f060474
+.field public static final miuix_appcompat_dialog_list_item_padding_end:I = 0x7f070b6a
 
-.field public static final miuix_appcompat_arrow_right_fill_color_light:I = 0x7f060475
+.field public static final miuix_appcompat_dialog_list_item_padding_start:I = 0x7f070b6b
 
-.field public static final miuix_appcompat_arrow_right_normal_fill_color_dark:I = 0x7f060476
+.field public static final miuix_appcompat_dialog_list_item_padding_vertical:I = 0x7f070b6c
 
-.field public static final miuix_appcompat_arrow_right_normal_fill_color_light:I = 0x7f060477
+.field public static final miuix_appcompat_dialog_list_padding_bottom_no_buttons:I = 0x7f070b6d
 
-.field public static final miuix_appcompat_arrow_right_pressed_fill_color_dark:I = 0x7f060478
+.field public static final miuix_appcompat_dialog_list_padding_top_no_title:I = 0x7f070b6e
 
-.field public static final miuix_appcompat_arrow_right_pressed_fill_color_light:I = 0x7f060479
+.field public static final miuix_appcompat_dialog_list_preferred_item_height:I = 0x7f070b6f
 
-.field public static final miuix_appcompat_background_dark:I = 0x7f06047a
+.field public static final miuix_appcompat_dialog_list_preferred_item_height_large:I = 0x7f070b70
 
-.field public static final miuix_appcompat_background_light:I = 0x7f06047b
+.field public static final miuix_appcompat_dialog_list_preferred_item_height_small:I = 0x7f070b71
 
-.field public static final miuix_appcompat_badge_drawable_color:I = 0x7f06047c
+.field public static final miuix_appcompat_dialog_list_view_margin_bottom:I = 0x7f070b72
 
-.field public static final miuix_appcompat_black:I = 0x7f06047d
+.field public static final miuix_appcompat_dialog_max_height_major:I = 0x7f070b73
 
-.field public static final miuix_appcompat_blank_page_button_text_color_dark:I = 0x7f06047e
+.field public static final miuix_appcompat_dialog_max_height_minor:I = 0x7f070b74
 
-.field public static final miuix_appcompat_blank_page_button_text_color_light:I = 0x7f06047f
+.field public static final miuix_appcompat_dialog_max_width:I = 0x7f070b75
 
-.field public static final miuix_appcompat_blank_page_text_color_dark:I = 0x7f060480
+.field public static final miuix_appcompat_dialog_max_width_land:I = 0x7f070b76
 
-.field public static final miuix_appcompat_blank_page_text_color_light:I = 0x7f060481
+.field public static final miuix_appcompat_dialog_max_width_major:I = 0x7f070b77
 
-.field public static final miuix_appcompat_blur_bg_mix_color_dark:I = 0x7f060482
+.field public static final miuix_appcompat_dialog_max_width_minor:I = 0x7f070b78
 
-.field public static final miuix_appcompat_blur_bg_mix_color_light:I = 0x7f060483
+.field public static final miuix_appcompat_dialog_message_bottom_padding:I = 0x7f070b79
 
-.field public static final miuix_appcompat_bottom_menu_bg_dark:I = 0x7f060484
+.field public static final miuix_appcompat_dialog_message_line_height:I = 0x7f070b7a
 
-.field public static final miuix_appcompat_bottom_menu_bg_light:I = 0x7f060485
+.field public static final miuix_appcompat_dialog_message_line_spacing_multiplier:I = 0x7f070b7b
 
-.field public static final miuix_appcompat_bright_foreground_dark:I = 0x7f060486
+.field public static final miuix_appcompat_dialog_message_text_size:I = 0x7f070b7c
 
-.field public static final miuix_appcompat_bright_foreground_dark_disabled:I = 0x7f060487
+.field public static final miuix_appcompat_dialog_message_vertical_padding:I = 0x7f070b7d
 
-.field public static final miuix_appcompat_bright_foreground_light:I = 0x7f060488
+.field public static final miuix_appcompat_dialog_min_width_major:I = 0x7f070b7e
 
-.field public static final miuix_appcompat_bright_foreground_light_disabled:I = 0x7f060489
+.field public static final miuix_appcompat_dialog_min_width_minor:I = 0x7f070b7f
 
-.field public static final miuix_appcompat_btn_bg_color_dark:I = 0x7f06048a
+.field public static final miuix_appcompat_dialog_panel_horizontal_padding:I = 0x7f070b80
 
-.field public static final miuix_appcompat_btn_bg_color_light:I = 0x7f06048b
+.field public static final miuix_appcompat_dialog_panel_horizontal_small_padding:I = 0x7f070b81
 
-.field public static final miuix_appcompat_btn_bg_primary_color_dark:I = 0x7f06048c
+.field public static final miuix_appcompat_dialog_panel_vertical_padding:I = 0x7f070b82
 
-.field public static final miuix_appcompat_btn_bg_primary_color_light:I = 0x7f06048d
+.field public static final miuix_appcompat_dialog_progress_horizontal_margin:I = 0x7f070b83
 
-.field public static final miuix_appcompat_btn_bg_warn_color_dark:I = 0x7f06048e
+.field public static final miuix_appcompat_dialog_progress_horizontal_padding:I = 0x7f070b84
 
-.field public static final miuix_appcompat_btn_bg_warn_color_light:I = 0x7f06048f
+.field public static final miuix_appcompat_dialog_progress_horizontal_width:I = 0x7f070b85
 
-.field public static final miuix_appcompat_button_bg_color_normal_dark:I = 0x7f060490
+.field public static final miuix_appcompat_dialog_progress_message_padding_vertical:I = 0x7f070b86
 
-.field public static final miuix_appcompat_button_bg_color_normal_light:I = 0x7f060491
+.field public static final miuix_appcompat_dialog_progress_message_text_size:I = 0x7f070b87
 
-.field public static final miuix_appcompat_button_bg_color_pressed_dark:I = 0x7f060492
+.field public static final miuix_appcompat_dialog_progress_percent_margin_top:I = 0x7f070b88
 
-.field public static final miuix_appcompat_button_bg_color_pressed_light:I = 0x7f060493
+.field public static final miuix_appcompat_dialog_progress_title_vertical_padding_bottom:I = 0x7f070b89
 
-.field public static final miuix_appcompat_button_bg_color_warn_disabled_dark:I = 0x7f060494
+.field public static final miuix_appcompat_dialog_progress_title_vertical_padding_top:I = 0x7f070b8a
 
-.field public static final miuix_appcompat_button_bg_color_warn_disabled_light:I = 0x7f060495
+.field public static final miuix_appcompat_dialog_progress_vertical_margin:I = 0x7f070b8b
 
-.field public static final miuix_appcompat_button_bg_color_warn_normal_dark:I = 0x7f060496
+.field public static final miuix_appcompat_dialog_progressbar_size:I = 0x7f070b8c
 
-.field public static final miuix_appcompat_button_bg_color_warn_normal_light:I = 0x7f060497
+.field public static final miuix_appcompat_dialog_title_bg_height:I = 0x7f070b8d
 
-.field public static final miuix_appcompat_button_bg_color_warn_pressed_dark:I = 0x7f060498
+.field public static final miuix_appcompat_dialog_title_horizontal_padding:I = 0x7f070b8e
 
-.field public static final miuix_appcompat_button_bg_color_warn_pressed_light:I = 0x7f060499
+.field public static final miuix_appcompat_dialog_title_text_size:I = 0x7f070b8f
 
-.field public static final miuix_appcompat_button_bg_primary_color_disabled_dark:I = 0x7f06049a
+.field public static final miuix_appcompat_dialog_title_vertical_margin_bottom:I = 0x7f070b90
 
-.field public static final miuix_appcompat_button_bg_primary_color_disabled_light:I = 0x7f06049b
+.field public static final miuix_appcompat_dialog_title_vertical_padding:I = 0x7f070b91
 
-.field public static final miuix_appcompat_button_bg_primary_color_normal_dark:I = 0x7f06049c
+.field public static final miuix_appcompat_dialog_width_margin:I = 0x7f070b92
 
-.field public static final miuix_appcompat_button_bg_primary_color_normal_light:I = 0x7f06049d
+.field public static final miuix_appcompat_dialog_width_small_margin:I = 0x7f070b93
 
-.field public static final miuix_appcompat_button_bg_primary_color_pressed_dark:I = 0x7f06049e
+.field public static final miuix_appcompat_drop_down_first_item_min_height:I = 0x7f070b94
 
-.field public static final miuix_appcompat_button_bg_primary_color_pressed_light:I = 0x7f06049f
+.field public static final miuix_appcompat_drop_down_horizontal_edge_margin:I = 0x7f070b95
 
-.field public static final miuix_appcompat_button_border_color_dark:I = 0x7f0604a0
+.field public static final miuix_appcompat_drop_down_item_icon_height:I = 0x7f070b96
 
-.field public static final miuix_appcompat_button_text_color_guide_dark:I = 0x7f0604a1
+.field public static final miuix_appcompat_drop_down_item_icon_width:I = 0x7f070b97
 
-.field public static final miuix_appcompat_button_text_color_guide_disabled_dark:I = 0x7f0604a2
+.field public static final miuix_appcompat_drop_down_item_min_height:I = 0x7f070b98
 
-.field public static final miuix_appcompat_button_text_color_guide_disabled_light:I = 0x7f0604a3
+.field public static final miuix_appcompat_drop_down_item_text_size:I = 0x7f070b99
 
-.field public static final miuix_appcompat_button_text_color_guide_light:I = 0x7f0604a4
+.field public static final miuix_appcompat_drop_down_last_item_min_height:I = 0x7f070b9a
 
-.field public static final miuix_appcompat_button_text_color_guide_normal_dark:I = 0x7f0604a5
+.field public static final miuix_appcompat_drop_down_menu_elevation:I = 0x7f070b9b
 
-.field public static final miuix_appcompat_button_text_color_guide_normal_light:I = 0x7f0604a6
+.field public static final miuix_appcompat_drop_down_menu_min_width:I = 0x7f070b9c
 
-.field public static final miuix_appcompat_button_text_color_negative_dark:I = 0x7f0604a7
+.field public static final miuix_appcompat_drop_down_menu_padding_large:I = 0x7f070b9d
 
-.field public static final miuix_appcompat_button_text_color_negative_light:I = 0x7f0604a8
+.field public static final miuix_appcompat_drop_down_menu_padding_single_item:I = 0x7f070b9e
 
-.field public static final miuix_appcompat_button_text_color_positive_disabled_dark:I = 0x7f0604a9
+.field public static final miuix_appcompat_drop_down_menu_padding_small:I = 0x7f070b9f
 
-.field public static final miuix_appcompat_button_text_color_positive_disabled_light:I = 0x7f0604aa
+.field public static final miuix_appcompat_drop_down_menu_radius:I = 0x7f070ba0
 
-.field public static final miuix_appcompat_button_text_color_positive_light:I = 0x7f0604ab
+.field public static final miuix_appcompat_dropdown_item_padding_horizontal:I = 0x7f070ba1
 
-.field public static final miuix_appcompat_button_text_color_positive_normal_dark:I = 0x7f0604ac
+.field public static final miuix_appcompat_edit_text_border_radius_size:I = 0x7f070ba2
 
-.field public static final miuix_appcompat_button_text_color_positive_normal_light:I = 0x7f0604ad
+.field public static final miuix_appcompat_edit_text_border_size:I = 0x7f070ba3
 
-.field public static final miuix_appcompat_button_text_color_warning_disabled_dark:I = 0x7f0604ae
+.field public static final miuix_appcompat_edit_text_border_stroke_width:I = 0x7f070ba4
 
-.field public static final miuix_appcompat_button_text_color_warning_disabled_light:I = 0x7f0604af
+.field public static final miuix_appcompat_edit_text_font_size:I = 0x7f070ba5
 
-.field public static final miuix_appcompat_button_text_color_warning_normal_dark:I = 0x7f0604b0
+.field public static final miuix_appcompat_edit_text_min_height:I = 0x7f070ba6
 
-.field public static final miuix_appcompat_button_text_color_warning_normal_light:I = 0x7f0604b1
+.field public static final miuix_appcompat_edit_text_padding_horizontal:I = 0x7f070ba7
 
-.field public static final miuix_appcompat_button_text_dark:I = 0x7f0604b2
+.field public static final miuix_appcompat_edit_text_padding_vertical:I = 0x7f070ba8
 
-.field public static final miuix_appcompat_button_text_light:I = 0x7f0604b3
+.field public static final miuix_appcompat_edit_text_radius_size:I = 0x7f070ba9
 
-.field public static final miuix_appcompat_checkable_btn_text_color_stable_dark:I = 0x7f0604b4
+.field public static final miuix_appcompat_edit_text_search_bg_height:I = 0x7f070baa
 
-.field public static final miuix_appcompat_checkable_btn_text_color_stable_light:I = 0x7f0604b5
+.field public static final miuix_appcompat_edit_text_search_bg_icon_padding_end:I = 0x7f070bab
 
-.field public static final miuix_appcompat_checkable_btn_text_dark:I = 0x7f0604b6
+.field public static final miuix_appcompat_edit_text_search_bg_icon_padding_start:I = 0x7f070bac
 
-.field public static final miuix_appcompat_checkable_btn_text_light:I = 0x7f0604b7
+.field public static final miuix_appcompat_edit_text_search_bg_padding_start:I = 0x7f070bad
 
-.field public static final miuix_appcompat_checkbox_btn_disable_background_color_dark:I = 0x7f0604b8
+.field public static final miuix_appcompat_edit_text_search_bg_radius:I = 0x7f070bae
 
-.field public static final miuix_appcompat_checkbox_btn_disable_background_color_light:I = 0x7f0604b9
+.field public static final miuix_appcompat_edit_text_search_clear_btn_height:I = 0x7f070baf
 
-.field public static final miuix_appcompat_checkbox_btn_stroke_color_dark:I = 0x7f0604ba
+.field public static final miuix_appcompat_edit_text_search_clear_btn_width:I = 0x7f070bb0
 
-.field public static final miuix_appcompat_checkbox_btn_stroke_color_light:I = 0x7f0604bb
+.field public static final miuix_appcompat_edit_text_search_icon_height:I = 0x7f070bb1
 
-.field public static final miuix_appcompat_checked_disabled_text_light:I = 0x7f0604bc
+.field public static final miuix_appcompat_edit_text_search_icon_width:I = 0x7f070bb2
 
-.field public static final miuix_appcompat_checked_text_dark:I = 0x7f0604bd
+.field public static final miuix_appcompat_expand_subtitle_text_size:I = 0x7f070bb3
 
-.field public static final miuix_appcompat_checked_text_light:I = 0x7f0604be
+.field public static final miuix_appcompat_expand_title_text_size:I = 0x7f070bb4
 
-.field public static final miuix_appcompat_coloured_btn_fg_color_dark:I = 0x7f0604bf
+.field public static final miuix_appcompat_filter_sort_arrow_view_height:I = 0x7f070bb5
 
-.field public static final miuix_appcompat_coloured_btn_fg_color_light:I = 0x7f0604c0
+.field public static final miuix_appcompat_filter_sort_arrow_view_width:I = 0x7f070bb6
 
-.field public static final miuix_appcompat_context_menu_item_bg_color_normal_dark:I = 0x7f0604c1
+.field public static final miuix_appcompat_filter_sort_padding_between_tabs:I = 0x7f070bb7
 
-.field public static final miuix_appcompat_context_menu_item_bg_color_normal_light:I = 0x7f0604c2
+.field public static final miuix_appcompat_filter_sort_tab_view2_corner:I = 0x7f070bb8
 
-.field public static final miuix_appcompat_context_menu_item_bg_color_pressed_dark:I = 0x7f0604c3
+.field public static final miuix_appcompat_filter_sort_tab_view2_min_height:I = 0x7f070bb9
 
-.field public static final miuix_appcompat_context_menu_item_bg_color_pressed_light:I = 0x7f0604c4
+.field public static final miuix_appcompat_filter_sort_tab_view2_padding_horizontal:I = 0x7f070bba
 
-.field public static final miuix_appcompat_context_menu_separate_item_bg_color_dark:I = 0x7f0604c5
+.field public static final miuix_appcompat_filter_sort_tab_view2_padding_vertical:I = 0x7f070bbb
 
-.field public static final miuix_appcompat_context_menu_separate_item_bg_color_light:I = 0x7f0604c6
+.field public static final miuix_appcompat_filter_sort_tab_view2_text_size:I = 0x7f070bbc
 
-.field public static final miuix_appcompat_danger_button_text_dark:I = 0x7f0604c7
+.field public static final miuix_appcompat_filter_sort_tab_view_corner:I = 0x7f070bbd
 
-.field public static final miuix_appcompat_danger_button_text_light:I = 0x7f0604c8
+.field public static final miuix_appcompat_filter_sort_tab_view_height:I = 0x7f070bbe
 
-.field public static final miuix_appcompat_date_picker_lunar_text_color:I = 0x7f0604c9
+.field public static final miuix_appcompat_filter_sort_tab_view_image_margin:I = 0x7f070bbf
 
-.field public static final miuix_appcompat_default_btn_fg_color_dark:I = 0x7f0604ca
+.field public static final miuix_appcompat_filter_sort_tab_view_text_size:I = 0x7f070bc0
 
-.field public static final miuix_appcompat_default_btn_fg_color_light:I = 0x7f0604cb
+.field public static final miuix_appcompat_filter_sort_view2_tab_gap:I = 0x7f070bc1
 
-.field public static final miuix_appcompat_default_ic_visible_fillcolor_dark:I = 0x7f0604cc
+.field public static final miuix_appcompat_filter_sort_view2_vertical_padding_bottom:I = 0x7f070bc2
 
-.field public static final miuix_appcompat_default_ic_visible_fillcolor_light:I = 0x7f0604cd
+.field public static final miuix_appcompat_filter_sort_view2_vertical_padding_top:I = 0x7f070bc3
 
-.field public static final miuix_appcompat_default_number_picker_highlight_color:I = 0x7f0604ce
+.field public static final miuix_appcompat_filter_sort_view_corner:I = 0x7f070bc4
 
-.field public static final miuix_appcompat_default_number_picker_highlight_color_dark:I = 0x7f0604cf
+.field public static final miuix_appcompat_filter_sort_view_padding:I = 0x7f070bc5
 
-.field public static final miuix_appcompat_default_number_picker_hint_color:I = 0x7f0604d0
+.field public static final miuix_appcompat_floating_action_button_main_margin_bottom:I = 0x7f070bc6
 
-.field public static final miuix_appcompat_default_number_picker_hint_color_dark:I = 0x7f0604d1
+.field public static final miuix_appcompat_floating_action_button_main_margin_bottom_no_navigationbar:I = 0x7f070bc7
 
-.field public static final miuix_appcompat_dialog_bg_color_dark:I = 0x7f0604d2
+.field public static final miuix_appcompat_floating_action_button_main_margin_bottom_with_navigationbar:I = 0x7f070bc8
 
-.field public static final miuix_appcompat_dialog_bg_color_light:I = 0x7f0604d3
+.field public static final miuix_appcompat_floating_action_button_main_margin_left:I = 0x7f070bc9
 
-.field public static final miuix_appcompat_dialog_button_divider_line_light:I = 0x7f0604d4
+.field public static final miuix_appcompat_floating_action_button_main_margin_right:I = 0x7f070bca
 
-.field public static final miuix_appcompat_dialog_default_bg_color_dark:I = 0x7f0604d5
+.field public static final miuix_appcompat_floating_action_button_main_margin_top:I = 0x7f070bcb
 
-.field public static final miuix_appcompat_dialog_default_bg_color_light:I = 0x7f0604d6
+.field public static final miuix_appcompat_floating_window_background_border_width:I = 0x7f070bcc
 
-.field public static final miuix_appcompat_dialog_default_button_bg_primary_color_disabled_dark:I = 0x7f0604d7
+.field public static final miuix_appcompat_floating_window_background_radius:I = 0x7f070bcd
 
-.field public static final miuix_appcompat_dialog_default_button_bg_primary_color_disabled_light:I = 0x7f0604d8
+.field public static final miuix_appcompat_floating_window_background_radius_0dp:I = 0x7f070bce
 
-.field public static final miuix_appcompat_dialog_default_button_bg_primary_color_normal_dark:I = 0x7f0604d9
+.field public static final miuix_appcompat_floating_window_drag_handle_height:I = 0x7f070bcf
 
-.field public static final miuix_appcompat_dialog_default_button_bg_primary_color_normal_light:I = 0x7f0604da
+.field public static final miuix_appcompat_floating_window_fixed_height_major:I = 0x7f070bd0
 
-.field public static final miuix_appcompat_dialog_default_button_disabled_text_dark:I = 0x7f0604db
+.field public static final miuix_appcompat_floating_window_fixed_height_major_0dp:I = 0x7f070bd1
 
-.field public static final miuix_appcompat_dialog_default_button_disabled_text_light:I = 0x7f0604dc
+.field public static final miuix_appcompat_floating_window_fixed_height_minor:I = 0x7f070bd2
 
-.field public static final miuix_appcompat_dialog_default_button_text_color_dark:I = 0x7f0604dd
+.field public static final miuix_appcompat_floating_window_fixed_width_major:I = 0x7f070bd3
 
-.field public static final miuix_appcompat_dialog_default_button_text_color_guide_disabled_dark:I = 0x7f0604de
+.field public static final miuix_appcompat_floating_window_fixed_width_major_0dp:I = 0x7f070bd4
 
-.field public static final miuix_appcompat_dialog_default_button_text_color_guide_disabled_light:I = 0x7f0604df
+.field public static final miuix_appcompat_floating_window_fixed_width_minor:I = 0x7f070bd5
 
-.field public static final miuix_appcompat_dialog_default_button_text_color_guide_normal_dark:I = 0x7f0604e0
+.field public static final miuix_appcompat_floating_window_round_corner_radius:I = 0x7f070bd6
 
-.field public static final miuix_appcompat_dialog_default_button_text_color_guide_normal_light:I = 0x7f0604e1
+.field public static final miuix_appcompat_floating_window_top_offset:I = 0x7f070bd7
 
-.field public static final miuix_appcompat_dialog_default_button_text_color_light:I = 0x7f0604e2
+.field public static final miuix_appcompat_group_buttons_divider_size:I = 0x7f070bd8
 
-.field public static final miuix_appcompat_dialog_default_checkbox_btn_on_background_color_dark:I = 0x7f0604e3
+.field public static final miuix_appcompat_group_buttons_margin_bottom:I = 0x7f070bd9
 
-.field public static final miuix_appcompat_dialog_default_checkbox_btn_on_background_color_light:I = 0x7f0604e4
+.field public static final miuix_appcompat_group_buttons_panel_padding_horizontal:I = 0x7f070bda
 
-.field public static final miuix_appcompat_dialog_default_checkbox_btn_on_foreground_color_dark:I = 0x7f0604e5
+.field public static final miuix_appcompat_group_buttons_panel_padding_vertical:I = 0x7f070bdb
 
-.field public static final miuix_appcompat_dialog_default_checkbox_btn_on_foreground_color_light:I = 0x7f0604e6
+.field public static final miuix_appcompat_guide_popup_horizontal_padding:I = 0x7f070bdc
 
-.field public static final miuix_appcompat_dialog_default_checkbox_text_color_dark:I = 0x7f0604e7
+.field public static final miuix_appcompat_guide_popup_line_length:I = 0x7f070bdd
 
-.field public static final miuix_appcompat_dialog_default_checkbox_text_color_light:I = 0x7f0604e8
+.field public static final miuix_appcompat_guide_popup_margin_horizontal:I = 0x7f070bde
 
-.field public static final miuix_appcompat_dialog_default_comment_text_color_dark:I = 0x7f0604e9
+.field public static final miuix_appcompat_guide_popup_start_point_radius:I = 0x7f070bdf
 
-.field public static final miuix_appcompat_dialog_default_comment_text_color_light:I = 0x7f0604ea
+.field public static final miuix_appcompat_guide_popup_text_radius:I = 0x7f070be0
 
-.field public static final miuix_appcompat_dialog_default_danger_button_text_color_dark:I = 0x7f0604eb
+.field public static final miuix_appcompat_guide_popup_text_size:I = 0x7f070be1
 
-.field public static final miuix_appcompat_dialog_default_danger_button_text_color_light:I = 0x7f0604ec
+.field public static final miuix_appcompat_guide_popup_vertical_padding:I = 0x7f070be2
 
-.field public static final miuix_appcompat_dialog_default_edit_text_bg_solid_dark:I = 0x7f0604ed
+.field public static final miuix_appcompat_guide_popup_window_min_height:I = 0x7f070be3
 
-.field public static final miuix_appcompat_dialog_default_edit_text_bg_solid_light:I = 0x7f0604ee
+.field public static final miuix_appcompat_guide_popup_window_min_width:I = 0x7f070be4
 
-.field public static final miuix_appcompat_dialog_default_edit_text_dialog_color_normal_dark:I = 0x7f0604ef
+.field public static final miuix_appcompat_guide_popup_window_padding:I = 0x7f070be5
 
-.field public static final miuix_appcompat_dialog_default_edit_text_dialog_color_normal_light:I = 0x7f0604f0
+.field public static final miuix_appcompat_hyper_menu_first_item_min_height:I = 0x7f070be6
 
-.field public static final miuix_appcompat_dialog_default_hint_edit_text_color_dark:I = 0x7f0604f1
+.field public static final miuix_appcompat_hyper_menu_item_min_height:I = 0x7f070be7
 
-.field public static final miuix_appcompat_dialog_default_hint_edit_text_color_light:I = 0x7f0604f2
+.field public static final miuix_appcompat_hyper_menu_last_item_min_height:I = 0x7f070be8
 
-.field public static final miuix_appcompat_dialog_default_list_item_bg_dialog_color_checked_dark:I = 0x7f0604f3
+.field public static final miuix_appcompat_hyper_progress_seekbar_height:I = 0x7f070be9
 
-.field public static final miuix_appcompat_dialog_default_list_item_bg_dialog_color_checked_light:I = 0x7f0604f4
+.field public static final miuix_appcompat_hyper_progress_seekbar_min_height:I = 0x7f070bea
 
-.field public static final miuix_appcompat_dialog_default_list_text_color_disabled_dark:I = 0x7f0604f5
+.field public static final miuix_appcompat_hyper_progress_seekbar_padding_offset:I = 0x7f070beb
 
-.field public static final miuix_appcompat_dialog_default_list_text_color_disabled_light:I = 0x7f0604f6
+.field public static final miuix_appcompat_hyper_progress_seekbar_shadow_clip_radius:I = 0x7f070bec
 
-.field public static final miuix_appcompat_dialog_default_list_text_color_normal_dark:I = 0x7f0604f7
+.field public static final miuix_appcompat_hyper_progress_seekbar_shadow_radius:I = 0x7f070bed
 
-.field public static final miuix_appcompat_dialog_default_list_text_color_normal_light:I = 0x7f0604f8
+.field public static final miuix_appcompat_ic_clear_height:I = 0x7f070bee
 
-.field public static final miuix_appcompat_dialog_default_list_text_color_pressed_dark:I = 0x7f0604f9
+.field public static final miuix_appcompat_ic_clear_width:I = 0x7f070bef
 
-.field public static final miuix_appcompat_dialog_default_list_text_color_pressed_light:I = 0x7f0604fa
+.field public static final miuix_appcompat_ic_visible_height:I = 0x7f070bf0
 
-.field public static final miuix_appcompat_dialog_default_message_text_color_dark:I = 0x7f0604fb
+.field public static final miuix_appcompat_ic_visible_width:I = 0x7f070bf1
 
-.field public static final miuix_appcompat_dialog_default_message_text_color_light:I = 0x7f0604fc
+.field public static final miuix_appcompat_immersion_menu_background_radius:I = 0x7f070bf2
 
-.field public static final miuix_appcompat_dialog_default_number_picker_highlight_region_bg_color_dark:I = 0x7f0604fd
+.field public static final miuix_appcompat_immersion_menu_icon_margin_end:I = 0x7f070bf3
 
-.field public static final miuix_appcompat_dialog_default_number_picker_highlight_region_bg_color_light:I = 0x7f0604fe
+.field public static final miuix_appcompat_large_text_size:I = 0x7f070bf4
 
-.field public static final miuix_appcompat_dialog_default_progress_percent_color:I = 0x7f0604ff
+.field public static final miuix_appcompat_list_dialog_item_text_size:I = 0x7f070bf5
 
-.field public static final miuix_appcompat_dialog_default_progress_percent_color_dark:I = 0x7f060500
+.field public static final miuix_appcompat_list_item_dialog_padding_horizontal:I = 0x7f070bf6
 
-.field public static final miuix_appcompat_dialog_default_progress_percent_color_light:I = 0x7f060501
+.field public static final miuix_appcompat_list_item_group_header_height:I = 0x7f070bf7
 
-.field public static final miuix_appcompat_dialog_default_singleChoice_checkbox_btn_on_background_color_dark:I = 0x7f060502
+.field public static final miuix_appcompat_list_menu_bg_header_height:I = 0x7f070bf8
 
-.field public static final miuix_appcompat_dialog_default_singleChoice_checkbox_btn_on_background_color_light:I = 0x7f060503
+.field public static final miuix_appcompat_list_menu_bg_header_radius:I = 0x7f070bf9
 
-.field public static final miuix_appcompat_dialog_default_singleChoice_checked_text_dark:I = 0x7f060504
+.field public static final miuix_appcompat_list_menu_dialog_maximum_height:I = 0x7f070bfa
 
-.field public static final miuix_appcompat_dialog_default_singleChoice_checked_text_light:I = 0x7f060505
+.field public static final miuix_appcompat_list_menu_dialog_maximum_width:I = 0x7f070bfb
 
-.field public static final miuix_appcompat_dialog_default_title_text_color_dark:I = 0x7f060506
+.field public static final miuix_appcompat_list_menu_dialog_minimum_height:I = 0x7f070bfc
 
-.field public static final miuix_appcompat_dialog_default_title_text_color_light:I = 0x7f060507
+.field public static final miuix_appcompat_list_menu_dialog_minimum_width:I = 0x7f070bfd
 
-.field public static final miuix_appcompat_dialog_list_text_dark:I = 0x7f060508
+.field public static final miuix_appcompat_list_menu_item_padding_large:I = 0x7f070bfe
 
-.field public static final miuix_appcompat_dialog_list_text_dark_single_choice:I = 0x7f060509
+.field public static final miuix_appcompat_list_menu_item_padding_small:I = 0x7f070bff
 
-.field public static final miuix_appcompat_dialog_list_text_light:I = 0x7f06050a
+.field public static final miuix_appcompat_list_menu_item_padding_vertical:I = 0x7f070c00
 
-.field public static final miuix_appcompat_dialog_list_text_light_single_choice:I = 0x7f06050b
+.field public static final miuix_appcompat_list_preferred_item_height:I = 0x7f070c01
 
-.field public static final miuix_appcompat_dialog_simple_list_title_color_dark:I = 0x7f06050c
+.field public static final miuix_appcompat_list_preferred_item_height_large:I = 0x7f070c02
 
-.field public static final miuix_appcompat_dialog_simple_list_title_color_light:I = 0x7f06050d
+.field public static final miuix_appcompat_list_preferred_item_height_small:I = 0x7f070c03
 
-.field public static final miuix_appcompat_dim_foreground_dark:I = 0x7f06050e
+.field public static final miuix_appcompat_list_preferred_item_padding_left:I = 0x7f070c04
 
-.field public static final miuix_appcompat_dim_foreground_dark_disabled:I = 0x7f06050f
+.field public static final miuix_appcompat_list_preferred_item_padding_right:I = 0x7f070c05
 
-.field public static final miuix_appcompat_dim_foreground_light:I = 0x7f060510
+.field public static final miuix_appcompat_list_preferred_item_width_small:I = 0x7f070c06
 
-.field public static final miuix_appcompat_dim_foreground_light_disabled:I = 0x7f060511
+.field public static final miuix_appcompat_menu_icon_height:I = 0x7f070c07
 
-.field public static final miuix_appcompat_disabled_text_dark:I = 0x7f060512
+.field public static final miuix_appcompat_menu_icon_padding_horizontal:I = 0x7f070c08
 
-.field public static final miuix_appcompat_disabled_text_light:I = 0x7f060513
+.field public static final miuix_appcompat_menu_icon_width:I = 0x7f070c09
 
-.field public static final miuix_appcompat_divider_line_dark:I = 0x7f060514
+.field public static final miuix_appcompat_menu_popup_extra_elevation:I = 0x7f070c0a
 
-.field public static final miuix_appcompat_divider_line_light:I = 0x7f060515
+.field public static final miuix_appcompat_menu_popup_horizontal_offset:I = 0x7f070c0b
 
-.field public static final miuix_appcompat_drop_down_menu_spot_shadow_color:I = 0x7f060516
+.field public static final miuix_appcompat_menu_popup_max_height:I = 0x7f070c0c
 
-.field public static final miuix_appcompat_dropdown_popup_background_color_dark:I = 0x7f060517
+.field public static final miuix_appcompat_menu_popup_vertical_offset:I = 0x7f070c0d
 
-.field public static final miuix_appcompat_dropdown_popup_background_color_light:I = 0x7f060518
+.field public static final miuix_appcompat_message_view_bg_height:I = 0x7f070c0e
 
-.field public static final miuix_appcompat_dropdown_popup_foreground_color_dark:I = 0x7f060519
+.field public static final miuix_appcompat_message_view_bg_radius:I = 0x7f070c0f
 
-.field public static final miuix_appcompat_dropdown_popup_foreground_color_light:I = 0x7f06051a
+.field public static final miuix_appcompat_message_view_icon_height:I = 0x7f070c10
 
-.field public static final miuix_appcompat_dropdown_popup_list_item_bg_checked_dark:I = 0x7f06051b
+.field public static final miuix_appcompat_message_view_icon_margin_horizontal:I = 0x7f070c11
 
-.field public static final miuix_appcompat_dropdown_popup_list_item_bg_checked_light:I = 0x7f06051c
+.field public static final miuix_appcompat_message_view_icon_width:I = 0x7f070c12
 
-.field public static final miuix_appcompat_dropdown_popup_list_item_bg_dark:I = 0x7f06051d
+.field public static final miuix_appcompat_message_view_margin_bottom:I = 0x7f070c13
 
-.field public static final miuix_appcompat_dropdown_popup_list_item_bg_hovered_dark:I = 0x7f06051e
+.field public static final miuix_appcompat_message_view_margin_end:I = 0x7f070c14
 
-.field public static final miuix_appcompat_dropdown_popup_list_item_bg_hovered_light:I = 0x7f06051f
+.field public static final miuix_appcompat_message_view_margin_start:I = 0x7f070c15
 
-.field public static final miuix_appcompat_dropdown_popup_list_item_bg_light:I = 0x7f060520
+.field public static final miuix_appcompat_message_view_margin_top:I = 0x7f070c16
 
-.field public static final miuix_appcompat_dropdown_popup_list_item_bg_normal_dark:I = 0x7f060521
+.field public static final miuix_appcompat_message_view_padding_end:I = 0x7f070c17
 
-.field public static final miuix_appcompat_dropdown_popup_list_item_bg_normal_light:I = 0x7f060522
+.field public static final miuix_appcompat_message_view_padding_start:I = 0x7f070c18
 
-.field public static final miuix_appcompat_dropdown_popup_list_item_bg_pressed_dark:I = 0x7f060523
+.field public static final miuix_appcompat_message_view_padding_vertical:I = 0x7f070c19
 
-.field public static final miuix_appcompat_dropdown_popup_list_item_bg_pressed_light:I = 0x7f060524
+.field public static final miuix_appcompat_message_view_text_margin_right:I = 0x7f070c1a
 
-.field public static final miuix_appcompat_dropdown_popup_list_item_fg_dark:I = 0x7f060525
+.field public static final miuix_appcompat_message_view_text_padding_start:I = 0x7f070c1b
 
-.field public static final miuix_appcompat_dropdown_popup_list_item_fg_light:I = 0x7f060526
+.field public static final miuix_appcompat_message_view_text_size:I = 0x7f070c1c
 
-.field public static final miuix_appcompat_dropdown_popup_list_text_color_checked_dark:I = 0x7f060527
+.field public static final miuix_appcompat_normal_text_size:I = 0x7f070c1d
 
-.field public static final miuix_appcompat_dropdown_popup_list_text_color_checked_light:I = 0x7f060528
+.field public static final miuix_appcompat_number_picker_bg_corners:I = 0x7f070c1e
 
-.field public static final miuix_appcompat_dropdown_popup_list_text_color_disabled_dark:I = 0x7f060529
+.field public static final miuix_appcompat_number_picker_bg_height:I = 0x7f070c1f
 
-.field public static final miuix_appcompat_dropdown_popup_list_text_color_disabled_light:I = 0x7f06052a
+.field public static final miuix_appcompat_number_picker_bg_width:I = 0x7f070c20
 
-.field public static final miuix_appcompat_dropdown_popup_list_text_color_normal_dark:I = 0x7f06052b
+.field public static final miuix_appcompat_number_picker_big_bg_width:I = 0x7f070c21
 
-.field public static final miuix_appcompat_dropdown_popup_list_text_color_normal_light:I = 0x7f06052c
+.field public static final miuix_appcompat_number_picker_highlight_region_height:I = 0x7f070c22
 
-.field public static final miuix_appcompat_dropdown_popup_list_text_color_pressed_dark:I = 0x7f06052d
+.field public static final miuix_appcompat_number_picker_label_margin_left:I = 0x7f070c23
 
-.field public static final miuix_appcompat_dropdown_popup_list_text_color_pressed_light:I = 0x7f06052e
+.field public static final miuix_appcompat_number_picker_label_margin_top:I = 0x7f070c24
 
-.field public static final miuix_appcompat_dropdown_popup_list_text_dark:I = 0x7f06052f
+.field public static final miuix_appcompat_number_picker_label_padding:I = 0x7f070c25
 
-.field public static final miuix_appcompat_dropdown_popup_list_text_light:I = 0x7f060530
+.field public static final miuix_appcompat_number_picker_label_text_size:I = 0x7f070c26
 
-.field public static final miuix_appcompat_edit_text_bg_color_dark:I = 0x7f060531
+.field public static final miuix_appcompat_number_picker_text_size_highlight_large:I = 0x7f070c27
 
-.field public static final miuix_appcompat_edit_text_bg_color_light:I = 0x7f060532
+.field public static final miuix_appcompat_number_picker_text_size_highlight_medium:I = 0x7f070c28
 
-.field public static final miuix_appcompat_edit_text_border_color_dark:I = 0x7f060533
+.field public static final miuix_appcompat_number_picker_text_size_highlight_normal:I = 0x7f070c29
 
-.field public static final miuix_appcompat_edit_text_border_color_error:I = 0x7f060534
+.field public static final miuix_appcompat_number_picker_text_size_hint_large:I = 0x7f070c2a
 
-.field public static final miuix_appcompat_edit_text_border_color_light:I = 0x7f060535
+.field public static final miuix_appcompat_number_picker_text_size_hint_medium:I = 0x7f070c2b
 
-.field public static final miuix_appcompat_edit_text_color_dark:I = 0x7f060536
+.field public static final miuix_appcompat_number_picker_text_size_hint_normal:I = 0x7f070c2c
 
-.field public static final miuix_appcompat_edit_text_color_light:I = 0x7f060537
+.field public static final miuix_appcompat_overflow_popup_menu_item_padding_horizontal:I = 0x7f070c2d
 
-.field public static final miuix_appcompat_edit_text_dialog_bg_stroke_dark:I = 0x7f060538
+.field public static final miuix_appcompat_page_indicator_bg_corner_radius:I = 0x7f070c2e
 
-.field public static final miuix_appcompat_edit_text_dialog_bg_stroke_light:I = 0x7f060539
+.field public static final miuix_appcompat_page_indicator_large_size__vertical_padding:I = 0x7f070c2f
 
-.field public static final miuix_appcompat_edit_text_dialog_color_disabled_dark:I = 0x7f06053a
+.field public static final miuix_appcompat_page_indicator_large_size_gap:I = 0x7f070c30
 
-.field public static final miuix_appcompat_edit_text_dialog_color_disabled_light:I = 0x7f06053b
+.field public static final miuix_appcompat_page_indicator_large_size_horizontal_padding:I = 0x7f070c31
 
-.field public static final miuix_appcompat_edit_text_dialog_dark:I = 0x7f06053c
+.field public static final miuix_appcompat_page_indicator_large_size_radius:I = 0x7f070c32
 
-.field public static final miuix_appcompat_edit_text_dialog_light:I = 0x7f06053d
+.field public static final miuix_appcompat_page_indicator_small_size__vertical_padding:I = 0x7f070c33
 
-.field public static final miuix_appcompat_edit_text_pure_bg_color_dark:I = 0x7f06053e
+.field public static final miuix_appcompat_page_indicator_small_size_gap:I = 0x7f070c34
 
-.field public static final miuix_appcompat_edit_text_pure_bg_color_light:I = 0x7f06053f
+.field public static final miuix_appcompat_page_indicator_small_size_horizontal_padding:I = 0x7f070c35
 
-.field public static final miuix_appcompat_edit_text_search_bg_color_dark:I = 0x7f060540
+.field public static final miuix_appcompat_page_indicator_small_size_radius:I = 0x7f070c36
 
-.field public static final miuix_appcompat_edit_text_search_bg_color_light:I = 0x7f060541
+.field public static final miuix_appcompat_pairing_dialog_checkbox_padding_horizontal:I = 0x7f070c37
 
-.field public static final miuix_appcompat_edit_text_search_bg_solid_dark:I = 0x7f060542
+.field public static final miuix_appcompat_pairing_dialog_closable_icon_height:I = 0x7f070c38
 
-.field public static final miuix_appcompat_edit_text_search_bg_solid_light:I = 0x7f060543
+.field public static final miuix_appcompat_pairing_dialog_closable_icon_width:I = 0x7f070c39
 
-.field public static final miuix_appcompat_edit_text_search_color_dark:I = 0x7f060544
+.field public static final miuix_appcompat_pairing_dialog_content_margin_top:I = 0x7f070c3a
 
-.field public static final miuix_appcompat_edit_text_search_color_light:I = 0x7f060545
+.field public static final miuix_appcompat_pairing_dialog_content_padding_horizontal:I = 0x7f070c3b
 
-.field public static final miuix_appcompat_edit_text_search_hint_color_dark:I = 0x7f060546
+.field public static final miuix_appcompat_pairing_dialog_corner_radius_threshold:I = 0x7f070c3c
 
-.field public static final miuix_appcompat_edit_text_search_hint_color_light:I = 0x7f060547
+.field public static final miuix_appcompat_pairing_dialog_feedback_message_padding_horizontal:I = 0x7f070c3d
 
-.field public static final miuix_appcompat_fab_color:I = 0x7f060548
+.field public static final miuix_appcompat_pairing_dialog_icon_position_margin_horizontal:I = 0x7f070c3e
 
-.field public static final miuix_appcompat_fab_color_dark:I = 0x7f060549
+.field public static final miuix_appcompat_pairing_dialog_icon_position_margin_top:I = 0x7f070c3f
 
-.field public static final miuix_appcompat_fab_color_light:I = 0x7f06054a
+.field public static final miuix_appcompat_pairing_dialog_label_image_margin_bottom:I = 0x7f070c40
 
-.field public static final miuix_appcompat_fab_shadow_color:I = 0x7f06054b
+.field public static final miuix_appcompat_pairing_dialog_message_margin_bottom:I = 0x7f070c41
 
-.field public static final miuix_appcompat_filter_sort_arrow_view2_color_activated_dark:I = 0x7f06054c
+.field public static final miuix_appcompat_pairing_dialog_message_padding_horizontal:I = 0x7f070c42
 
-.field public static final miuix_appcompat_filter_sort_arrow_view2_color_activated_light:I = 0x7f06054d
+.field public static final miuix_appcompat_pairing_dialog_panel_padding_bottom:I = 0x7f070c43
 
-.field public static final miuix_appcompat_filter_sort_arrow_view2_color_normal_dark:I = 0x7f06054e
+.field public static final miuix_appcompat_pairing_dialog_parent_panel_fixed_height:I = 0x7f070c44
 
-.field public static final miuix_appcompat_filter_sort_arrow_view2_color_normal_light:I = 0x7f06054f
+.field public static final miuix_appcompat_pairing_dialog_parent_panel_fixed_height_flip_tiny:I = 0x7f070c45
 
-.field public static final miuix_appcompat_filter_sort_arrow_view_color_dark:I = 0x7f060550
+.field public static final miuix_appcompat_pairing_dialog_parent_panel_fixed_height_large_font:I = 0x7f070c46
 
-.field public static final miuix_appcompat_filter_sort_arrow_view_color_light:I = 0x7f060551
+.field public static final miuix_appcompat_pairing_dialog_parent_panel_padding_bottom:I = 0x7f070c47
 
-.field public static final miuix_appcompat_filter_sort_arrow_view_color_selected_dark:I = 0x7f060552
+.field public static final miuix_appcompat_pairing_dialog_title_margin_bottom:I = 0x7f070c48
 
-.field public static final miuix_appcompat_filter_sort_arrow_view_color_selected_light:I = 0x7f060553
+.field public static final miuix_appcompat_pairing_dialog_title_padding_horizontal:I = 0x7f070c49
 
-.field public static final miuix_appcompat_filter_sort_hover_bg_color:I = 0x7f060554
+.field public static final miuix_appcompat_picker_horizontal_padding:I = 0x7f070c4a
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_bg_color_blur_normal_dark:I = 0x7f060555
+.field public static final miuix_appcompat_picker_vertical_padding_bottom:I = 0x7f070c4b
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_bg_color_blur_normal_light:I = 0x7f060556
+.field public static final miuix_appcompat_picker_vertical_padding_top:I = 0x7f070c4c
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_bg_color_blur_selected_dark:I = 0x7f060557
+.field public static final miuix_appcompat_popup_menu_item_min_height:I = 0x7f070c4d
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_bg_color_blur_selected_light:I = 0x7f060558
+.field public static final miuix_appcompat_popup_menu_item_min_width:I = 0x7f070c4e
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_bg_color_normal_dark:I = 0x7f060559
+.field public static final miuix_appcompat_popup_menu_item_padding_horizontal:I = 0x7f070c4f
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_bg_color_normal_dark_secondary:I = 0x7f06055a
+.field public static final miuix_appcompat_popup_menu_item_padding_left:I = 0x7f070c50
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_bg_color_normal_light:I = 0x7f06055b
+.field public static final miuix_appcompat_popup_menu_item_padding_right:I = 0x7f070c51
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_bg_color_normal_light_secondary:I = 0x7f06055c
+.field public static final miuix_appcompat_popup_menu_margin:I = 0x7f070c52
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_bg_color_selected_dark:I = 0x7f06055d
+.field public static final miuix_appcompat_popup_menu_max_height:I = 0x7f070c53
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_bg_color_selected_dark_secondary:I = 0x7f06055e
+.field public static final miuix_appcompat_popup_menu_max_width:I = 0x7f070c54
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_bg_color_selected_light:I = 0x7f06055f
+.field public static final miuix_appcompat_popup_menu_min_height:I = 0x7f070c55
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_bg_color_selected_light_secondary:I = 0x7f060560
+.field public static final miuix_appcompat_popup_menu_min_width:I = 0x7f070c56
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_blur_hovered_activated_dark:I = 0x7f060561
+.field public static final miuix_appcompat_progress_bar_height:I = 0x7f070c57
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_blur_hovered_activated_light:I = 0x7f060562
+.field public static final miuix_appcompat_progress_bar_line_height:I = 0x7f070c58
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_blur_hovered_dark:I = 0x7f060563
+.field public static final miuix_appcompat_progress_bar_line_radius:I = 0x7f070c59
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_blur_hovered_light:I = 0x7f060564
+.field public static final miuix_appcompat_progress_indeterminate_size:I = 0x7f070c5a
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_blur_pressed_dark:I = 0x7f060565
+.field public static final miuix_appcompat_progressbar_large_icon_text_margin:I = 0x7f070c5b
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_blur_pressed_light:I = 0x7f060566
+.field public static final miuix_appcompat_progressbar_large_text_bottom_padding:I = 0x7f070c5c
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_hovered_activated_dark:I = 0x7f060567
+.field public static final miuix_appcompat_progressbar_large_text_size:I = 0x7f070c5d
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_hovered_activated_dark_secondary:I = 0x7f060568
+.field public static final miuix_appcompat_progressbar_large_text_top_padding:I = 0x7f070c5e
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_hovered_activated_light:I = 0x7f060569
+.field public static final miuix_appcompat_progressbar_size:I = 0x7f070c5f
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_hovered_activated_light_secondary:I = 0x7f06056a
+.field public static final miuix_appcompat_progressbar_size_small:I = 0x7f070c60
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_hovered_dark:I = 0x7f06056b
+.field public static final miuix_appcompat_progressbar_small_icon_text_margin:I = 0x7f070c61
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_hovered_dark_secondary:I = 0x7f06056c
+.field public static final miuix_appcompat_progressbar_small_text_bottom_padding:I = 0x7f070c62
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_hovered_light:I = 0x7f06056d
+.field public static final miuix_appcompat_progressbar_small_text_size:I = 0x7f070c63
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_hovered_light_secondary:I = 0x7f06056e
+.field public static final miuix_appcompat_progressbar_small_text_top_padding:I = 0x7f070c64
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_pressed_dark:I = 0x7f06056f
+.field public static final miuix_appcompat_radio_button_drawable_padding:I = 0x7f070c65
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_pressed_dark_secondary:I = 0x7f060570
+.field public static final miuix_appcompat_radio_button_height:I = 0x7f070c66
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_pressed_light:I = 0x7f060571
+.field public static final miuix_appcompat_radio_button_width:I = 0x7f070c67
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_pressed_light_secondary:I = 0x7f060572
+.field public static final miuix_appcompat_ratingbar_icon_size_large:I = 0x7f070c68
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_fg_transparent:I = 0x7f060573
+.field public static final miuix_appcompat_ratingbar_icon_size_small:I = 0x7f070c69
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_text_activated_dark:I = 0x7f060574
+.field public static final miuix_appcompat_ratingbar_size:I = 0x7f070c6a
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_text_activated_light:I = 0x7f060575
+.field public static final miuix_appcompat_ratingbar_size_indicator:I = 0x7f070c6b
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_text_dark:I = 0x7f060576
+.field public static final miuix_appcompat_ratingbar_size_large:I = 0x7f070c6c
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_text_light:I = 0x7f060577
+.field public static final miuix_appcompat_ratingbar_size_small:I = 0x7f070c6d
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_text_normal_dark:I = 0x7f060578
+.field public static final miuix_appcompat_responsive_phone_action_menu_padding_end:I = 0x7f070c6e
 
-.field public static final miuix_appcompat_filter_sort_tab_view2_text_normal_light:I = 0x7f060579
+.field public static final miuix_appcompat_responsive_phone_action_menu_padding_start:I = 0x7f070c6f
 
-.field public static final miuix_appcompat_filter_sort_tab_view_background_normal_dark:I = 0x7f06057a
+.field public static final miuix_appcompat_round_corner_radius:I = 0x7f070c70
 
-.field public static final miuix_appcompat_filter_sort_tab_view_background_normal_light:I = 0x7f06057b
+.field public static final miuix_appcompat_scrollbar_thumb_vertical_padding:I = 0x7f070c71
 
-.field public static final miuix_appcompat_filter_sort_tab_view_background_pressed_dark:I = 0x7f06057c
+.field public static final miuix_appcompat_scrollbar_thumb_vertical_radius:I = 0x7f070c72
 
-.field public static final miuix_appcompat_filter_sort_tab_view_background_pressed_light:I = 0x7f06057d
+.field public static final miuix_appcompat_scrollbar_thumb_vertical_width:I = 0x7f070c73
 
-.field public static final miuix_appcompat_filter_sort_tab_view_bg_color_dark:I = 0x7f06057e
+.field public static final miuix_appcompat_search_action_mode_cancel_text_margin_end:I = 0x7f070c74
 
-.field public static final miuix_appcompat_filter_sort_tab_view_bg_color_light:I = 0x7f06057f
+.field public static final miuix_appcompat_search_action_mode_cancel_text_margin_start:I = 0x7f070c75
 
-.field public static final miuix_appcompat_filter_sort_tab_view_bg_dark:I = 0x7f060580
+.field public static final miuix_appcompat_search_action_mode_cancel_text_padding_horizontal:I = 0x7f070c76
 
-.field public static final miuix_appcompat_filter_sort_tab_view_bg_light:I = 0x7f060581
+.field public static final miuix_appcompat_search_action_mode_cancel_text_size:I = 0x7f070c77
 
-.field public static final miuix_appcompat_filter_sort_tab_view_text_dark:I = 0x7f060582
+.field public static final miuix_appcompat_search_action_mode_cancel_width:I = 0x7f070c78
 
-.field public static final miuix_appcompat_filter_sort_tab_view_text_disable_dark:I = 0x7f060583
+.field public static final miuix_appcompat_search_edit_padding_end:I = 0x7f070c79
 
-.field public static final miuix_appcompat_filter_sort_tab_view_text_disable_light:I = 0x7f060584
+.field public static final miuix_appcompat_search_edit_text_padding_vertical:I = 0x7f070c7a
 
-.field public static final miuix_appcompat_filter_sort_tab_view_text_light:I = 0x7f060585
+.field public static final miuix_appcompat_search_edit_text_size:I = 0x7f070c7b
 
-.field public static final miuix_appcompat_filter_sort_tab_view_text_normal:I = 0x7f060586
+.field public static final miuix_appcompat_search_mode_bg_padding:I = 0x7f070c7c
 
-.field public static final miuix_appcompat_filter_sort_tab_view_text_normal_dark:I = 0x7f060587
+.field public static final miuix_appcompat_search_mode_bg_padding_bottom:I = 0x7f070c7d
 
-.field public static final miuix_appcompat_filter_sort_tab_view_text_normal_light:I = 0x7f060588
+.field public static final miuix_appcompat_search_mode_bg_padding_top:I = 0x7f070c7e
 
-.field public static final miuix_appcompat_filter_sort_tab_view_text_pressed_dark:I = 0x7f060589
+.field public static final miuix_appcompat_search_mode_bg_radius:I = 0x7f070c7f
 
-.field public static final miuix_appcompat_filter_sort_tab_view_text_pressed_light:I = 0x7f06058a
+.field public static final miuix_appcompat_search_mode_bg_size:I = 0x7f070c80
 
-.field public static final miuix_appcompat_filter_sort_tab_view_text_selected:I = 0x7f06058b
+.field public static final miuix_appcompat_search_view_default_height:I = 0x7f070c81
 
-.field public static final miuix_appcompat_filter_sort_tab_view_text_selected_dark:I = 0x7f06058c
+.field public static final miuix_appcompat_searchbar_bg_height:I = 0x7f070c82
 
-.field public static final miuix_appcompat_filter_sort_tab_view_text_selected_light:I = 0x7f06058d
+.field public static final miuix_appcompat_secondary_text_size:I = 0x7f070c83
 
-.field public static final miuix_appcompat_filter_sort_view2_bg_color_dark:I = 0x7f06058e
+.field public static final miuix_appcompat_seekBar_thumb_radius:I = 0x7f070c84
 
-.field public static final miuix_appcompat_filter_sort_view2_bg_color_light:I = 0x7f06058f
+.field public static final miuix_appcompat_seekbar_height:I = 0x7f070c85
 
-.field public static final miuix_appcompat_filter_sort_view_bg_color_dark:I = 0x7f060590
+.field public static final miuix_appcompat_seekbar_icon_size:I = 0x7f070c86
 
-.field public static final miuix_appcompat_filter_sort_view_bg_color_light:I = 0x7f060591
+.field public static final miuix_appcompat_seekbar_progress_bg_radius:I = 0x7f070c87
 
-.field public static final miuix_appcompat_floating_action_bar_search_mask_color_dark:I = 0x7f060592
+.field public static final miuix_appcompat_seekbar_progress_custom_bg_radius:I = 0x7f070c88
 
-.field public static final miuix_appcompat_floating_action_bar_search_mask_color_light:I = 0x7f060593
+.field public static final miuix_appcompat_select_dialog_item_padding_horizontal:I = 0x7f070c89
 
-.field public static final miuix_appcompat_floating_action_bar_split_bg_color_dark:I = 0x7f060594
+.field public static final miuix_appcompat_sliding_button_frame_corner_radius:I = 0x7f070c8a
 
-.field public static final miuix_appcompat_floating_action_bar_split_bg_color_light:I = 0x7f060595
+.field public static final miuix_appcompat_sliding_button_frame_horizontal_padding:I = 0x7f070c8b
 
-.field public static final miuix_appcompat_floating_action_bar_split_bg_expanded_color_dark:I = 0x7f060596
+.field public static final miuix_appcompat_sliding_button_frame_vertical_padding:I = 0x7f070c8c
 
-.field public static final miuix_appcompat_floating_action_bar_split_bg_expanded_color_light:I = 0x7f060597
+.field public static final miuix_appcompat_sliding_button_height:I = 0x7f070c8d
 
-.field public static final miuix_appcompat_floating_action_mode_bg_color_dark:I = 0x7f060598
+.field public static final miuix_appcompat_sliding_button_mask_horizontal_padding:I = 0x7f070c8e
 
-.field public static final miuix_appcompat_floating_action_mode_bg_color_light:I = 0x7f060599
+.field public static final miuix_appcompat_sliding_button_mask_vertical_padding:I = 0x7f070c8f
 
-.field public static final miuix_appcompat_floating_list_menu_bg_color_dark:I = 0x7f06059a
+.field public static final miuix_appcompat_sliding_button_slider_horizontal_padding:I = 0x7f070c90
 
-.field public static final miuix_appcompat_floating_list_menu_bg_color_light:I = 0x7f06059b
+.field public static final miuix_appcompat_sliding_button_slider_max_offset:I = 0x7f070c91
 
-.field public static final miuix_appcompat_floating_primary_color_dark:I = 0x7f06059c
+.field public static final miuix_appcompat_sliding_button_slider_size:I = 0x7f070c92
 
-.field public static final miuix_appcompat_floating_primary_color_light:I = 0x7f06059d
+.field public static final miuix_appcompat_sliding_button_slider_vertical_padding:I = 0x7f070c93
 
-.field public static final miuix_appcompat_floating_suspend_menu_bg_dark:I = 0x7f06059e
+.field public static final miuix_appcompat_sliding_button_width:I = 0x7f070c94
 
-.field public static final miuix_appcompat_floating_window_bg_color_dark:I = 0x7f06059f
+.field public static final miuix_appcompat_small_fixed_text_size:I = 0x7f070c95
 
-.field public static final miuix_appcompat_floating_window_bg_color_light:I = 0x7f0605a0
+.field public static final miuix_appcompat_small_text_size:I = 0x7f070c96
 
-.field public static final miuix_appcompat_floating_window_border_color_dark:I = 0x7f0605a1
+.field public static final miuix_appcompat_spinner_bg_padding:I = 0x7f070c97
 
-.field public static final miuix_appcompat_floating_window_border_color_light:I = 0x7f0605a2
+.field public static final miuix_appcompat_spinner_double_line_summary_size:I = 0x7f070c98
 
-.field public static final miuix_appcompat_guide_popup_background_dark:I = 0x7f0605a3
+.field public static final miuix_appcompat_spinner_double_line_title_size:I = 0x7f070c99
 
-.field public static final miuix_appcompat_guide_popup_background_light:I = 0x7f0605a4
+.field public static final miuix_appcompat_spinner_dropdown_item_horizontal_padding:I = 0x7f070c9a
 
-.field public static final miuix_appcompat_guide_popup_background_paint_color_dark:I = 0x7f0605a5
+.field public static final miuix_appcompat_spinner_dropdown_item_icon_margin:I = 0x7f070c9b
 
-.field public static final miuix_appcompat_guide_popup_background_paint_color_light:I = 0x7f0605a6
+.field public static final miuix_appcompat_spinner_dropdown_item_padding_end:I = 0x7f070c9c
 
-.field public static final miuix_appcompat_guide_popup_item_text_dark:I = 0x7f0605a7
+.field public static final miuix_appcompat_spinner_dropdown_item_padding_start:I = 0x7f070c9d
 
-.field public static final miuix_appcompat_guide_popup_item_text_light:I = 0x7f0605a8
+.field public static final miuix_appcompat_spinner_dropdown_item_text_margin:I = 0x7f070c9e
 
-.field public static final miuix_appcompat_guide_popup_paint_dark:I = 0x7f0605a9
+.field public static final miuix_appcompat_spinner_dropdown_maximum_width:I = 0x7f070c9f
 
-.field public static final miuix_appcompat_guide_popup_paint_light:I = 0x7f0605aa
+.field public static final miuix_appcompat_spinner_dropdown_minimum_width:I = 0x7f070ca0
 
-.field public static final miuix_appcompat_guide_popup_text_dark:I = 0x7f0605ab
+.field public static final miuix_appcompat_spinner_dropdown_selector_padding:I = 0x7f070ca1
 
-.field public static final miuix_appcompat_guide_popup_text_light:I = 0x7f0605ac
+.field public static final miuix_appcompat_spinner_dropdown_selector_padding_bottom:I = 0x7f070ca2
 
-.field public static final miuix_appcompat_handle_and_cursor_color_dark:I = 0x7f0605ad
+.field public static final miuix_appcompat_spinner_dropdown_selector_padding_top:I = 0x7f070ca3
 
-.field public static final miuix_appcompat_handle_and_cursor_color_light:I = 0x7f0605ae
+.field public static final miuix_appcompat_spinner_icon_padding:I = 0x7f070ca4
 
-.field public static final miuix_appcompat_highlight_disabled_light:I = 0x7f0605af
+.field public static final miuix_appcompat_spinner_icon_padding_integrated:I = 0x7f070ca5
 
-.field public static final miuix_appcompat_highlight_normal_dark:I = 0x7f0605b0
+.field public static final miuix_appcompat_spinner_margin_screen_horizontal:I = 0x7f070ca6
 
-.field public static final miuix_appcompat_highlight_normal_light:I = 0x7f0605b1
+.field public static final miuix_appcompat_spinner_margin_screen_vertical:I = 0x7f070ca7
 
-.field public static final miuix_appcompat_highlight_pressed_light:I = 0x7f0605b2
+.field public static final miuix_appcompat_spinner_max_width:I = 0x7f070ca8
 
-.field public static final miuix_appcompat_highlighted_text_dark:I = 0x7f0605b3
+.field public static final miuix_appcompat_spinner_popup_item_bg_padding_vertical:I = 0x7f070ca9
 
-.field public static final miuix_appcompat_highlighted_text_light:I = 0x7f0605b4
+.field public static final miuix_appcompat_spinner_right_widget_height:I = 0x7f070caa
 
-.field public static final miuix_appcompat_hint_edit_text_color_dark:I = 0x7f0605b5
+.field public static final miuix_appcompat_spinner_right_widget_width:I = 0x7f070cab
 
-.field public static final miuix_appcompat_hint_edit_text_color_light:I = 0x7f0605b6
+.field public static final miuix_appcompat_spinner_round_corner_radius:I = 0x7f070cac
 
-.field public static final miuix_appcompat_hyper_progress_seekbar_background_disabled_color_dark:I = 0x7f0605b7
+.field public static final miuix_appcompat_spinner_text_max_width_integrated:I = 0x7f070cad
 
-.field public static final miuix_appcompat_hyper_progress_seekbar_background_disabled_color_light:I = 0x7f0605b8
+.field public static final miuix_appcompat_spinner_text_size:I = 0x7f070cae
 
-.field public static final miuix_appcompat_hyper_progress_seekbar_background_normal_color_dark:I = 0x7f0605b9
+.field public static final miuix_appcompat_spinner_text_size_integrated:I = 0x7f070caf
 
-.field public static final miuix_appcompat_hyper_progress_seekbar_background_normal_color_light:I = 0x7f0605ba
+.field public static final miuix_appcompat_split_action_bar_default_height:I = 0x7f070cb0
 
-.field public static final miuix_appcompat_hyper_progress_seekbar_foreground_color_dark:I = 0x7f0605bb
+.field public static final miuix_appcompat_state_edit_widget_padding:I = 0x7f070cb1
 
-.field public static final miuix_appcompat_hyper_progress_seekbar_foreground_color_light:I = 0x7f0605bc
+.field public static final miuix_appcompat_subtitle_text_size:I = 0x7f070cb2
 
-.field public static final miuix_appcompat_hyper_progress_seekbar_foreground_disabled_color_dark:I = 0x7f0605bd
+.field public static final miuix_appcompat_suspend_menu_bg_radius:I = 0x7f070cb3
 
-.field public static final miuix_appcompat_hyper_progress_seekbar_foreground_disabled_color_light:I = 0x7f0605be
+.field public static final miuix_appcompat_suspend_menu_bg_stroke_width:I = 0x7f070cb4
 
-.field public static final miuix_appcompat_hyper_progress_seekbar_foreground_normal_color_dark:I = 0x7f0605bf
+.field public static final miuix_appcompat_suspend_menu_mi_shadow_radius:I = 0x7f070cb5
 
-.field public static final miuix_appcompat_hyper_progress_seekbar_foreground_normal_color_light:I = 0x7f0605c0
+.field public static final miuix_appcompat_suspend_menu_mi_shadow_radius_offset_x:I = 0x7f070cb6
 
-.field public static final miuix_appcompat_hyper_progress_seekbar_shadow_default_color:I = 0x7f0605c1
+.field public static final miuix_appcompat_suspend_menu_mi_shadow_radius_offset_y:I = 0x7f070cb7
 
-.field public static final miuix_appcompat_icon_foreground_color_dark:I = 0x7f0605c2
+.field public static final miuix_appcompat_tiny_screen_external_content_portrait_width:I = 0x7f070cb8
 
-.field public static final miuix_appcompat_icon_foreground_color_light:I = 0x7f0605c3
+.field public static final miuix_appcompat_tips_view_height:I = 0x7f070cb9
 
-.field public static final miuix_appcompat_immersion_text_color_checked_dark:I = 0x7f0605c4
+.field public static final miuix_appcompat_tips_view_width:I = 0x7f070cba
 
-.field public static final miuix_appcompat_immersion_text_color_checked_light:I = 0x7f0605c5
+.field public static final miuix_appcompat_title_text_size:I = 0x7f070cbb
 
-.field public static final miuix_appcompat_immersion_text_color_disable_dark:I = 0x7f0605c6
+.field public static final miuix_appcompat_triangle_arrow_size:I = 0x7f070cbc
 
-.field public static final miuix_appcompat_immersion_text_color_disable_light:I = 0x7f0605c7
+.field public static final miuix_appcompat_two_state_extra_padding_horizontal_huge:I = 0x7f070cbd
 
-.field public static final miuix_appcompat_immersion_text_color_normal_dark:I = 0x7f0605c8
+.field public static final miuix_appcompat_two_state_extra_padding_horizontal_large:I = 0x7f070cbe
 
-.field public static final miuix_appcompat_immersion_text_color_normal_light:I = 0x7f0605c9
+.field public static final miuix_appcompat_two_state_extra_padding_horizontal_small:I = 0x7f070cbf
 
-.field public static final miuix_appcompat_immersion_text_color_pressed_dark:I = 0x7f0605ca
+.field public static final miuix_appcompat_window_dialog_radius:I = 0x7f070cc0
 
-.field public static final miuix_appcompat_immersion_text_color_pressed_light:I = 0x7f0605cb
+.field public static final miuix_appcompat_window_extra_padding_horizontal_huge:I = 0x7f070cc1
 
-.field public static final miuix_appcompat_immersion_text_dark:I = 0x7f0605cc
+.field public static final miuix_appcompat_window_extra_padding_horizontal_large:I = 0x7f070cc2
 
-.field public static final miuix_appcompat_immersion_text_light:I = 0x7f0605cd
+.field public static final miuix_appcompat_window_extra_padding_horizontal_small:I = 0x7f070cc3
 
-.field public static final miuix_appcompat_integrated_spinner_text_color_dark:I = 0x7f0605ce
+.field public static final miuix_default_card_drawable_radius:I = 0x7f070cc4
 
-.field public static final miuix_appcompat_integrated_spinner_text_color_disable_dark:I = 0x7f0605cf
+.field public static final miuix_default_card_no_shadow_offset:I = 0x7f070cc5
 
-.field public static final miuix_appcompat_integrated_spinner_text_color_disable_light:I = 0x7f0605d0
+.field public static final miuix_default_card_no_shadow_radius:I = 0x7f070cc6
 
-.field public static final miuix_appcompat_integrated_spinner_text_color_light:I = 0x7f0605d1
+.field public static final miuix_default_card_shadow_offset_dx:I = 0x7f070cc7
 
-.field public static final miuix_appcompat_integrated_spinner_text_color_normal_dark:I = 0x7f0605d2
+.field public static final miuix_default_card_shadow_offset_dy:I = 0x7f070cc8
 
-.field public static final miuix_appcompat_integrated_spinner_text_color_normal_light:I = 0x7f0605d3
+.field public static final miuix_default_card_shadow_radius:I = 0x7f070cc9
 
-.field public static final miuix_appcompat_item_foreground_color_dark:I = 0x7f0605d4
+.field public static final miuix_divider_height:I = 0x7f070cca
 
-.field public static final miuix_appcompat_item_foreground_color_light:I = 0x7f0605d5
+.field public static final miuix_floating_preference_checkable_item_bg_padding_end:I = 0x7f070ccb
 
-.field public static final miuix_appcompat_link_text_dark:I = 0x7f0605d6
+.field public static final miuix_floating_preference_checkable_item_mask_padding_end:I = 0x7f070ccc
 
-.field public static final miuix_appcompat_link_text_light:I = 0x7f0605d7
+.field public static final miuix_floating_preference_checkable_item_mask_padding_start:I = 0x7f070ccd
 
-.field public static final miuix_appcompat_list_item_bg_color_checked_dark:I = 0x7f0605d8
+.field public static final miuix_floating_preference_item_padding_end:I = 0x7f070cce
 
-.field public static final miuix_appcompat_list_item_bg_color_checked_light:I = 0x7f0605d9
+.field public static final miuix_floating_preference_item_padding_start:I = 0x7f070ccf
 
-.field public static final miuix_appcompat_list_item_bg_color_dark:I = 0x7f0605da
+.field public static final miuix_floating_preference_item_radio_two_state_bg_padding_end:I = 0x7f070cd0
 
-.field public static final miuix_appcompat_list_item_bg_color_light:I = 0x7f0605db
+.field public static final miuix_floating_preference_item_radio_two_state_bg_padding_start:I = 0x7f070cd1
 
-.field public static final miuix_appcompat_list_item_bg_color_pressed_dark:I = 0x7f0605dc
+.field public static final miuix_floating_preference_radio_set_item_padding_start:I = 0x7f070cd2
 
-.field public static final miuix_appcompat_list_item_bg_color_pressed_light:I = 0x7f0605dd
+.field public static final miuix_floating_preference_radio_set_radio_item_padding_start:I = 0x7f070cd3
 
-.field public static final miuix_appcompat_list_item_bg_dialog_color_checked_dark:I = 0x7f0605de
+.field public static final miuix_floating_preference_seekbar_icon_margin_start:I = 0x7f070cd4
 
-.field public static final miuix_appcompat_list_item_bg_dialog_color_checked_light:I = 0x7f0605df
+.field public static final miuix_floating_preference_seekbar_padding_end:I = 0x7f070cd5
 
-.field public static final miuix_appcompat_list_item_bg_dialog_color_dark:I = 0x7f0605e0
+.field public static final miuix_floating_preference_seekbar_padding_start:I = 0x7f070cd6
 
-.field public static final miuix_appcompat_list_item_bg_dialog_color_light:I = 0x7f0605e1
+.field public static final miuix_font_size_body1:I = 0x7f070cd7
 
-.field public static final miuix_appcompat_list_item_bg_dialog_color_normal_dark:I = 0x7f0605e2
+.field public static final miuix_font_size_body2:I = 0x7f070cd8
 
-.field public static final miuix_appcompat_list_item_bg_dialog_color_normal_light:I = 0x7f0605e3
+.field public static final miuix_font_size_button:I = 0x7f070cd9
 
-.field public static final miuix_appcompat_list_item_bg_multichoice_color_checked_dark:I = 0x7f0605e4
+.field public static final miuix_font_size_footnote1:I = 0x7f070cda
 
-.field public static final miuix_appcompat_list_item_bg_multichoice_color_checked_light:I = 0x7f0605e5
+.field public static final miuix_font_size_footnote2:I = 0x7f070cdb
 
-.field public static final miuix_appcompat_list_item_bg_multichoice_color_dark:I = 0x7f0605e6
+.field public static final miuix_font_size_footnote3:I = 0x7f070cdc
 
-.field public static final miuix_appcompat_list_item_bg_multichoice_color_light:I = 0x7f0605e7
+.field public static final miuix_font_size_headline1:I = 0x7f070cdd
 
-.field public static final miuix_appcompat_list_item_bg_multichoice_color_normal_dark:I = 0x7f0605e8
+.field public static final miuix_font_size_headline2:I = 0x7f070cde
 
-.field public static final miuix_appcompat_list_item_bg_multichoice_color_normal_light:I = 0x7f0605e9
+.field public static final miuix_font_size_subtitle:I = 0x7f070cdf
 
-.field public static final miuix_appcompat_list_item_floating_bg_color_dark:I = 0x7f0605ea
+.field public static final miuix_font_size_subtitle2:I = 0x7f070ce0
 
-.field public static final miuix_appcompat_list_item_floating_bg_color_light:I = 0x7f0605eb
+.field public static final miuix_font_size_subtitle3:I = 0x7f070ce1
 
-.field public static final miuix_appcompat_list_item_mask_floating_bg_color_dark:I = 0x7f0605ec
+.field public static final miuix_font_size_title1:I = 0x7f070ce2
 
-.field public static final miuix_appcompat_list_item_mask_floating_bg_color_light:I = 0x7f0605ed
+.field public static final miuix_font_size_title2:I = 0x7f070ce3
 
-.field public static final miuix_appcompat_list_item_multichoice_press_effect_fg_color_dark:I = 0x7f0605ee
+.field public static final miuix_font_size_title3:I = 0x7f070ce4
 
-.field public static final miuix_appcompat_list_item_multichoice_press_effect_fg_color_light:I = 0x7f0605ef
+.field public static final miuix_font_size_title4:I = 0x7f070ce5
 
-.field public static final miuix_appcompat_list_item_pressed_mask_dark:I = 0x7f0605f0
+.field public static final miuix_gallery_preference_layout_padding_bottom:I = 0x7f070ce6
 
-.field public static final miuix_appcompat_list_item_pressed_mask_light:I = 0x7f0605f1
+.field public static final miuix_gallery_preference_layout_padding_end:I = 0x7f070ce7
 
-.field public static final miuix_appcompat_list_menu_bg_color_dark:I = 0x7f0605f2
+.field public static final miuix_gallery_preference_layout_padding_start:I = 0x7f070ce8
 
-.field public static final miuix_appcompat_list_menu_bg_color_light:I = 0x7f0605f3
+.field public static final miuix_gallery_preference_layout_padding_top:I = 0x7f070ce9
 
-.field public static final miuix_appcompat_list_secondary_text_color_checked_dark:I = 0x7f0605f4
+.field public static final miuix_gallery_preference_layout_summary_margin_bottom:I = 0x7f070cea
 
-.field public static final miuix_appcompat_list_secondary_text_color_checked_light:I = 0x7f0605f5
+.field public static final miuix_gallery_preference_layout_summary_margin_top:I = 0x7f070ceb
 
-.field public static final miuix_appcompat_list_secondary_text_color_disable_dark:I = 0x7f0605f6
+.field public static final miuix_gallery_preference_layout_title_and_summary_horizontal_margin:I = 0x7f070cec
 
-.field public static final miuix_appcompat_list_secondary_text_color_disable_light:I = 0x7f0605f7
+.field public static final miuix_gallery_preference_layout_title_margin_top:I = 0x7f070ced
 
-.field public static final miuix_appcompat_list_secondary_text_color_normal_dark:I = 0x7f0605f8
+.field public static final miuix_gallery_preference_summary_text_size:I = 0x7f070cee
 
-.field public static final miuix_appcompat_list_secondary_text_color_normal_light:I = 0x7f0605f9
+.field public static final miuix_gallery_preference_title_text_size:I = 0x7f070cef
 
-.field public static final miuix_appcompat_list_secondary_text_color_pressed_dark:I = 0x7f0605fa
+.field public static final miuix_label_text_size_small:I = 0x7f070cf0
 
-.field public static final miuix_appcompat_list_secondary_text_color_pressed_light:I = 0x7f0605fb
+.field public static final miuix_picker_datetime_bottom_margin:I = 0x7f070cf2
 
-.field public static final miuix_appcompat_list_secondary_text_dark:I = 0x7f0605fc
+.field public static final miuix_picker_datetime_end_margin:I = 0x7f070cf3
 
-.field public static final miuix_appcompat_list_secondary_text_light:I = 0x7f0605fd
+.field public static final miuix_picker_datetime_start_padding:I = 0x7f070cf4
 
-.field public static final miuix_appcompat_list_text_color_checked_dark:I = 0x7f0605fe
+.field public static final miuix_picker_datetime_text_size:I = 0x7f070cf5
 
-.field public static final miuix_appcompat_list_text_color_checked_light:I = 0x7f0605ff
+.field public static final miuix_picker_datetime_top_margin:I = 0x7f070cf6
 
-.field public static final miuix_appcompat_list_text_color_disable_dark:I = 0x7f060600
+.field public static final miuix_picker_icon_end_margin:I = 0x7f070cf7
 
-.field public static final miuix_appcompat_list_text_color_disable_light:I = 0x7f060601
+.field public static final miuix_picker_lunar_start_margin:I = 0x7f070cf8
 
-.field public static final miuix_appcompat_list_text_color_normal_dark:I = 0x7f060602
+.field public static final miuix_picker_lunar_text_size:I = 0x7f070cf9
 
-.field public static final miuix_appcompat_list_text_color_normal_light:I = 0x7f060603
+.field public static final miuix_picker_start_text_size:I = 0x7f070cfa
 
-.field public static final miuix_appcompat_list_text_color_pressed_dark:I = 0x7f060604
+.field public static final miuix_picker_start_text_start_margin:I = 0x7f070cfb
 
-.field public static final miuix_appcompat_list_text_color_pressed_light:I = 0x7f060605
+.field public static final miuix_picker_start_text_top_margin:I = 0x7f070cfc
 
-.field public static final miuix_appcompat_list_text_dark:I = 0x7f060606
+.field public static final miuix_picker_state_icon_start_margin:I = 0x7f070cfd
 
-.field public static final miuix_appcompat_list_text_dark_dialog_single_choice:I = 0x7f060607
+.field public static final miuix_picker_state_icon_top_margin:I = 0x7f070cfe
 
-.field public static final miuix_appcompat_list_text_light:I = 0x7f060608
+.field public static final miuix_picker_switch_vertical_margin:I = 0x7f070cff
 
-.field public static final miuix_appcompat_list_text_light_dialog_single_choice:I = 0x7f060609
+.field public static final miuix_picker_view_start_margin:I = 0x7f070d00
 
-.field public static final miuix_appcompat_list_view_item_group_header_text_dark:I = 0x7f06060a
+.field public static final miuix_popup_dropdown_item_min_width:I = 0x7f070d01
 
-.field public static final miuix_appcompat_list_view_item_group_header_text_light:I = 0x7f06060b
+.field public static final miuix_popup_guide_text_view_max_width:I = 0x7f070d02
 
-.field public static final miuix_appcompat_menu_list_text_color_disabled_dark:I = 0x7f06060c
+.field public static final miuix_popup_window_background_radius:I = 0x7f070d03
 
-.field public static final miuix_appcompat_menu_list_text_color_disabled_light:I = 0x7f06060d
+.field public static final miuix_popup_window_elevation:I = 0x7f070d04
 
-.field public static final miuix_appcompat_menu_list_text_color_normal_dark:I = 0x7f06060e
+.field public static final miuix_popup_window_extra_elevation:I = 0x7f070d05
 
-.field public static final miuix_appcompat_menu_list_text_color_normal_light:I = 0x7f06060f
+.field public static final miuix_popup_window_max_height:I = 0x7f070d06
 
-.field public static final miuix_appcompat_menu_list_text_color_pressed_dark:I = 0x7f060610
+.field public static final miuix_popup_window_max_width:I = 0x7f070d07
 
-.field public static final miuix_appcompat_menu_list_text_color_pressed_light:I = 0x7f060611
+.field public static final miuix_popup_window_menu_item_icon_height:I = 0x7f070d08
 
-.field public static final miuix_appcompat_menu_list_text_dark:I = 0x7f060612
+.field public static final miuix_popup_window_menu_item_icon_width:I = 0x7f070d09
 
-.field public static final miuix_appcompat_menu_list_text_light:I = 0x7f060613
+.field public static final miuix_popup_window_menu_item_min_height:I = 0x7f070d0a
 
-.field public static final miuix_appcompat_message_view_default_bg_color_dark:I = 0x7f060614
+.field public static final miuix_popup_window_min_width:I = 0x7f070d0b
 
-.field public static final miuix_appcompat_message_view_default_bg_color_light:I = 0x7f060615
+.field public static final miuix_popup_window_safe_margin:I = 0x7f070d0c
 
-.field public static final miuix_appcompat_message_view_error_bg_color_dark:I = 0x7f060616
+.field public static final miuix_preference_app_icon_height:I = 0x7f070d0d
 
-.field public static final miuix_appcompat_message_view_error_bg_color_light:I = 0x7f060617
+.field public static final miuix_preference_app_icon_min_width:I = 0x7f070d0e
 
-.field public static final miuix_appcompat_message_view_guide_bg_color_dark:I = 0x7f060618
+.field public static final miuix_preference_app_icon_width:I = 0x7f070d0f
 
-.field public static final miuix_appcompat_message_view_guide_bg_color_light:I = 0x7f060619
+.field public static final miuix_preference_app_min_height:I = 0x7f070d10
 
-.field public static final miuix_appcompat_message_view_text_color_dark:I = 0x7f06061a
+.field public static final miuix_preference_avator_icon_height:I = 0x7f070d11
 
-.field public static final miuix_appcompat_message_view_text_color_default_dark:I = 0x7f06061b
+.field public static final miuix_preference_avator_icon_width:I = 0x7f070d12
 
-.field public static final miuix_appcompat_message_view_text_color_default_light:I = 0x7f06061c
+.field public static final miuix_preference_btn_radio_height:I = 0x7f070d13
 
-.field public static final miuix_appcompat_message_view_text_color_error_dark:I = 0x7f06061d
+.field public static final miuix_preference_btn_radio_width:I = 0x7f070d14
 
-.field public static final miuix_appcompat_message_view_text_color_error_light:I = 0x7f06061e
+.field public static final miuix_preference_card_group_margin_bottom:I = 0x7f070d15
 
-.field public static final miuix_appcompat_message_view_text_color_light:I = 0x7f06061f
+.field public static final miuix_preference_category_divider_gap_height:I = 0x7f070d16
 
-.field public static final miuix_appcompat_message_view_text_color_warning_dark:I = 0x7f060620
+.field public static final miuix_preference_category_divider_height:I = 0x7f070d17
 
-.field public static final miuix_appcompat_message_view_text_color_warning_light:I = 0x7f060621
+.field public static final miuix_preference_category_gap_height:I = 0x7f070d18
 
-.field public static final miuix_appcompat_message_view_warning_bg_color_dark:I = 0x7f060622
+.field public static final miuix_preference_category_height:I = 0x7f070d19
 
-.field public static final miuix_appcompat_message_view_warning_bg_color_light:I = 0x7f060623
+.field public static final miuix_preference_category_no_title_height:I = 0x7f070d1a
 
-.field public static final miuix_appcompat_navigation_bar_color:I = 0x7f060624
+.field public static final miuix_preference_category_padding_end:I = 0x7f070d1b
 
-.field public static final miuix_appcompat_normal_text_dark:I = 0x7f060625
+.field public static final miuix_preference_category_padding_start:I = 0x7f070d1c
 
-.field public static final miuix_appcompat_normal_text_light:I = 0x7f060626
+.field public static final miuix_preference_category_text_size:I = 0x7f070d1d
 
-.field public static final miuix_appcompat_number_picker_highlight_region_bg_color:I = 0x7f060627
+.field public static final miuix_preference_category_title_height:I = 0x7f070d1e
 
-.field public static final miuix_appcompat_number_picker_highlight_region_bg_color_dark:I = 0x7f060628
+.field public static final miuix_preference_category_vertical_padding:I = 0x7f070d1f
 
-.field public static final miuix_appcompat_number_picker_label_color:I = 0x7f060629
+.field public static final miuix_preference_checkable_item_bg_padding_end:I = 0x7f070d20
 
-.field public static final miuix_appcompat_number_picker_label_color_dark:I = 0x7f06062a
+.field public static final miuix_preference_checkable_item_mask_padding_bottom:I = 0x7f070d21
 
-.field public static final miuix_appcompat_page_indicator_selected_color_dark:I = 0x7f06062b
+.field public static final miuix_preference_checkable_item_mask_padding_end:I = 0x7f070d22
 
-.field public static final miuix_appcompat_page_indicator_selected_color_light:I = 0x7f06062c
+.field public static final miuix_preference_checkable_item_mask_padding_start:I = 0x7f070d23
 
-.field public static final miuix_appcompat_page_indicator_unselected_color_dark:I = 0x7f06062d
+.field public static final miuix_preference_checkable_item_mask_padding_top:I = 0x7f070d24
 
-.field public static final miuix_appcompat_page_indicator_unselected_color_light:I = 0x7f06062e
+.field public static final miuix_preference_checkable_item_mask_radius:I = 0x7f070d25
 
-.field public static final miuix_appcompat_popup_foreground_color_dark_selector:I = 0x7f06062f
+.field public static final miuix_preference_comment_margin_vertical_card:I = 0x7f070d26
 
-.field public static final miuix_appcompat_popup_foreground_color_light_selector:I = 0x7f060630
+.field public static final miuix_preference_comment_margin_vertical_traditional:I = 0x7f070d27
 
-.field public static final miuix_appcompat_pressed_text_dark:I = 0x7f060631
+.field public static final miuix_preference_commnet_line_height:I = 0x7f070d28
 
-.field public static final miuix_appcompat_pressed_text_light:I = 0x7f060632
+.field public static final miuix_preference_commnet_text_size:I = 0x7f070d29
 
-.field public static final miuix_appcompat_primary_color_dark:I = 0x7f060633
+.field public static final miuix_preference_connect_detail_height:I = 0x7f070d2a
 
-.field public static final miuix_appcompat_primary_color_light:I = 0x7f060634
+.field public static final miuix_preference_connect_detail_padding_horizontal:I = 0x7f070d2b
 
-.field public static final miuix_appcompat_progress_background_color_dark:I = 0x7f060635
+.field public static final miuix_preference_connect_detail_width:I = 0x7f070d2c
 
-.field public static final miuix_appcompat_progress_background_color_disabled_light:I = 0x7f060636
+.field public static final miuix_preference_connect_translation_height:I = 0x7f070d2d
 
-.field public static final miuix_appcompat_progress_background_color_light:I = 0x7f060637
+.field public static final miuix_preference_connect_translation_width:I = 0x7f070d2e
 
-.field public static final miuix_appcompat_progress_background_color_normal_light:I = 0x7f060638
+.field public static final miuix_preference_dialog_edittext_margin:I = 0x7f070d2f
 
-.field public static final miuix_appcompat_progress_background_dark:I = 0x7f060639
+.field public static final miuix_preference_dialog_edittext_margin_horizontal:I = 0x7f070d30
 
-.field public static final miuix_appcompat_progress_background_icon_dark:I = 0x7f06063a
+.field public static final miuix_preference_dialog_edittext_padding_top:I = 0x7f070d31
 
-.field public static final miuix_appcompat_progress_background_icon_light:I = 0x7f06063b
+.field public static final miuix_preference_high_light_radius:I = 0x7f070d32
 
-.field public static final miuix_appcompat_progress_background_light:I = 0x7f06063c
+.field public static final miuix_preference_horizontal_extra_padding:I = 0x7f070d33
 
-.field public static final miuix_appcompat_progress_disable_color_dark:I = 0x7f06063d
+.field public static final miuix_preference_icon_arrow_right_height:I = 0x7f070d34
 
-.field public static final miuix_appcompat_progress_disable_color_light:I = 0x7f06063e
+.field public static final miuix_preference_icon_arrow_right_width:I = 0x7f070d35
 
-.field public static final miuix_appcompat_progress_primary_color_dark:I = 0x7f06063f
+.field public static final miuix_preference_icon_height:I = 0x7f070d36
 
-.field public static final miuix_appcompat_progress_primary_color_light:I = 0x7f060640
+.field public static final miuix_preference_icon_max_height:I = 0x7f070d37
 
-.field public static final miuix_appcompat_progress_primary_colors_dark:I = 0x7f060641
+.field public static final miuix_preference_icon_max_width:I = 0x7f070d38
 
-.field public static final miuix_appcompat_progress_primary_colors_light:I = 0x7f060642
+.field public static final miuix_preference_icon_padding_end:I = 0x7f070d39
 
-.field public static final miuix_appcompat_progressbar_circle_color_dark:I = 0x7f060643
+.field public static final miuix_preference_icon_width:I = 0x7f070d3a
 
-.field public static final miuix_appcompat_progressbar_circle_color_light:I = 0x7f060644
+.field public static final miuix_preference_item_icon_margin_end:I = 0x7f070d3b
 
-.field public static final miuix_appcompat_progressbar_color_dark:I = 0x7f060645
+.field public static final miuix_preference_item_margin_end:I = 0x7f070d3c
 
-.field public static final miuix_appcompat_progressbar_color_light:I = 0x7f060646
+.field public static final miuix_preference_item_margin_start:I = 0x7f070d3d
 
-.field public static final miuix_appcompat_progressbar_text_color_dark:I = 0x7f060647
+.field public static final miuix_preference_item_min_height:I = 0x7f070d3e
 
-.field public static final miuix_appcompat_progressbar_text_color_light:I = 0x7f060648
+.field public static final miuix_preference_item_padding_bottom:I = 0x7f070d3f
 
-.field public static final miuix_appcompat_scrollbar_thumb_vertical_bg_dark:I = 0x7f060649
+.field public static final miuix_preference_item_padding_end:I = 0x7f070d40
 
-.field public static final miuix_appcompat_scrollbar_thumb_vertical_bg_light:I = 0x7f06064a
+.field public static final miuix_preference_item_padding_inner:I = 0x7f070d41
 
-.field public static final miuix_appcompat_search_action_mode_cancel_text_color_dark:I = 0x7f06064b
+.field public static final miuix_preference_item_padding_side_zero:I = 0x7f070d42
 
-.field public static final miuix_appcompat_search_action_mode_cancel_text_color_light:I = 0x7f06064c
+.field public static final miuix_preference_item_padding_start:I = 0x7f070d43
 
-.field public static final miuix_appcompat_search_action_mode_cancel_text_color_normal_dark:I = 0x7f06064d
+.field public static final miuix_preference_item_padding_top:I = 0x7f070d44
 
-.field public static final miuix_appcompat_search_action_mode_cancel_text_color_normal_light:I = 0x7f06064e
+.field public static final miuix_preference_item_radio_extra_padding_end_before_v24:I = 0x7f070d45
 
-.field public static final miuix_appcompat_search_action_mode_cancel_text_color_pressed_dark:I = 0x7f06064f
+.field public static final miuix_preference_item_radio_padding_bottom:I = 0x7f070d46
 
-.field public static final miuix_appcompat_search_action_mode_cancel_text_color_pressed_light:I = 0x7f060650
+.field public static final miuix_preference_item_radio_padding_end:I = 0x7f070d47
 
-.field public static final miuix_appcompat_search_blurview_fg_dark:I = 0x7f060651
+.field public static final miuix_preference_item_radio_padding_start:I = 0x7f070d48
 
-.field public static final miuix_appcompat_search_blurview_fg_light:I = 0x7f060652
+.field public static final miuix_preference_item_radio_padding_top:I = 0x7f070d49
 
-.field public static final miuix_appcompat_secondary_text_dark:I = 0x7f060653
+.field public static final miuix_preference_item_radio_two_state_bg_padding_end:I = 0x7f070d4a
 
-.field public static final miuix_appcompat_secondary_text_light:I = 0x7f060654
+.field public static final miuix_preference_item_radio_two_state_bg_padding_start:I = 0x7f070d4b
 
-.field public static final miuix_appcompat_seekbar_background_color_dark:I = 0x7f060655
+.field public static final miuix_preference_item_seekbar_icon_height:I = 0x7f070d4c
 
-.field public static final miuix_appcompat_seekbar_background_color_light:I = 0x7f060656
+.field public static final miuix_preference_item_seekbar_icon_margin_end:I = 0x7f070d4d
 
-.field public static final miuix_appcompat_seekbar_background_disabled_color:I = 0x7f060657
+.field public static final miuix_preference_item_seekbar_icon_margin_start:I = 0x7f070d4e
 
-.field public static final miuix_appcompat_seekbar_background_disabled_color_dark:I = 0x7f060658
+.field public static final miuix_preference_item_seekbar_icon_width:I = 0x7f070d4f
 
-.field public static final miuix_appcompat_seekbar_background_disabled_color_light:I = 0x7f060659
+.field public static final miuix_preference_item_seekbar_padding_top:I = 0x7f070d50
 
-.field public static final miuix_appcompat_seekbar_background_normal_color:I = 0x7f06065a
+.field public static final miuix_preference_item_seekbar_parent_padding_bottom:I = 0x7f070d51
 
-.field public static final miuix_appcompat_seekbar_background_normal_color_dark:I = 0x7f06065b
+.field public static final miuix_preference_item_seekbar_parent_padding_top:I = 0x7f070d52
 
-.field public static final miuix_appcompat_seekbar_background_normal_color_light:I = 0x7f06065c
+.field public static final miuix_preference_main_icon_margin_end:I = 0x7f070d53
 
-.field public static final miuix_appcompat_seekbar_progress_color:I = 0x7f06065d
+.field public static final miuix_preference_main_padding_end:I = 0x7f070d54
 
-.field public static final miuix_appcompat_seekbar_scale_primary_color:I = 0x7f06065e
+.field public static final miuix_preference_main_padding_start:I = 0x7f070d55
 
-.field public static final miuix_appcompat_seekbar_scale_secondary_color:I = 0x7f06065f
+.field public static final miuix_preference_navigation_item_content_padding_end:I = 0x7f070d56
 
-.field public static final miuix_appcompat_seekbar_scale_secondary_color_dark:I = 0x7f060660
+.field public static final miuix_preference_navigation_item_content_padding_start:I = 0x7f070d57
 
-.field public static final miuix_appcompat_seekbar_scale_secondary_color_light:I = 0x7f060661
+.field public static final miuix_preference_navigation_item_mask_padding_horizontal:I = 0x7f070d58
 
-.field public static final miuix_appcompat_seekbar_thumb_color:I = 0x7f060662
+.field public static final miuix_preference_navigation_item_mask_padding_vertical:I = 0x7f070d59
 
-.field public static final miuix_appcompat_seekbar_thumb_color_dark:I = 0x7f060663
+.field public static final miuix_preference_navigation_item_mask_radius:I = 0x7f070d5a
 
-.field public static final miuix_appcompat_seekbar_thumb_color_light:I = 0x7f060664
+.field public static final miuix_preference_navigation_item_min_height:I = 0x7f070d5b
 
-.field public static final miuix_appcompat_selected_text_dark:I = 0x7f060665
+.field public static final miuix_preference_navigation_item_padding_vertical:I = 0x7f070d5c
 
-.field public static final miuix_appcompat_selected_text_light:I = 0x7f060666
+.field public static final miuix_preference_navigation_text_max_width:I = 0x7f070d5d
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_disable_color_dark:I = 0x7f060667
+.field public static final miuix_preference_normal_text_size:I = 0x7f070d5e
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_disable_color_light:I = 0x7f060668
+.field public static final miuix_preference_radio_item_min_height:I = 0x7f070d5f
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_normal_color_dark:I = 0x7f060669
+.field public static final miuix_preference_radio_set_item_padding_start:I = 0x7f070d60
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_normal_color_light:I = 0x7f06066a
+.field public static final miuix_preference_radio_set_radio_item_padding_start:I = 0x7f070d61
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_pressed_color_dark:I = 0x7f06066b
+.field public static final miuix_preference_right_text_size:I = 0x7f070d62
 
-.field public static final miuix_appcompat_sliding_btn_slider_off_pressed_color_light:I = 0x7f06066c
+.field public static final miuix_preference_rv_bottom_padding:I = 0x7f070d63
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_disable_color_dark:I = 0x7f06066d
+.field public static final miuix_preference_rv_top_padding:I = 0x7f070d64
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_disable_color_light:I = 0x7f06066e
+.field public static final miuix_preference_secondary_text_size:I = 0x7f070d65
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_normal_color_dark:I = 0x7f06066f
+.field public static final miuix_preference_seekbar_padding_bottom:I = 0x7f070d66
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_normal_color_light:I = 0x7f060670
+.field public static final miuix_preference_seekbar_padding_end:I = 0x7f070d67
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_pressed_color_dark:I = 0x7f060671
+.field public static final miuix_preference_seekbar_padding_start:I = 0x7f070d68
 
-.field public static final miuix_appcompat_sliding_btn_slider_on_pressed_color_light:I = 0x7f060672
+.field public static final miuix_preference_seekbar_padding_top:I = 0x7f070d69
 
-.field public static final miuix_appcompat_sliding_button_bar_off_dark:I = 0x7f060673
+.field public static final miuix_preference_small_icon_height:I = 0x7f070d6a
 
-.field public static final miuix_appcompat_sliding_button_bar_off_disable_dark:I = 0x7f060674
+.field public static final miuix_preference_small_icon_width:I = 0x7f070d6b
 
-.field public static final miuix_appcompat_sliding_button_bar_off_disabled_color_light:I = 0x7f060675
+.field public static final miuix_preference_summary_margin_top:I = 0x7f070d6c
 
-.field public static final miuix_appcompat_sliding_button_bar_off_normal_color_light:I = 0x7f060676
+.field public static final miuix_preference_text_max_width:I = 0x7f070d6d
 
-.field public static final miuix_appcompat_sliding_button_bar_on_dark:I = 0x7f060677
+.field public static final miuix_preference_text_padding_bottom:I = 0x7f070d6e
 
-.field public static final miuix_appcompat_sliding_button_bar_on_light:I = 0x7f060678
+.field public static final miuix_preference_text_padding_top:I = 0x7f070d6f
 
-.field public static final miuix_appcompat_sliding_button_bg_border_color:I = 0x7f060679
+.field public static final miuix_preference_widget_layout_max_width:I = 0x7f070d70
 
-.field public static final miuix_appcompat_spinner_arrow_color_dark:I = 0x7f06067a
+.field public static final miuix_preference_widget_width:I = 0x7f070d71
 
-.field public static final miuix_appcompat_spinner_arrow_color_light:I = 0x7f06067b
+.field public static final miuix_recyclerview_card_group_margin_bottom:I = 0x7f070d72
 
-.field public static final miuix_appcompat_spinner_dropdown_selector_text_color:I = 0x7f06067c
+.field public static final miuix_recyclerview_card_group_margin_end:I = 0x7f070d73
 
-.field public static final miuix_appcompat_spinner_dropdown_selector_text_color_dark:I = 0x7f06067d
+.field public static final miuix_recyclerview_card_group_margin_start:I = 0x7f070d74
 
-.field public static final miuix_appcompat_spinner_edit_item_label:I = 0x7f06067e
+.field public static final miuix_recyclerview_card_group_margin_top:I = 0x7f070d75
 
-.field public static final miuix_appcompat_spinner_edit_item_label_normal:I = 0x7f06067f
+.field public static final miuix_recyclerview_card_group_padding_bottom:I = 0x7f070d76
 
-.field public static final miuix_appcompat_spinner_edit_item_label_pressed:I = 0x7f060680
+.field public static final miuix_recyclerview_card_group_padding_end:I = 0x7f070d77
 
-.field public static final miuix_appcompat_spinner_fg_color_dark:I = 0x7f060681
+.field public static final miuix_recyclerview_card_group_padding_start:I = 0x7f070d78
 
-.field public static final miuix_appcompat_spinner_fg_color_light:I = 0x7f060682
+.field public static final miuix_recyclerview_card_group_padding_top:I = 0x7f070d79
 
-.field public static final miuix_appcompat_spinner_item_checked_bg_color_dark:I = 0x7f060683
+.field public static final miuix_recyclerview_card_group_radius:I = 0x7f070d7a
 
-.field public static final miuix_appcompat_spinner_item_checked_bg_color_light:I = 0x7f060684
+.field public static final miuix_sbl_action_indeterminate_distance:I = 0x7f070d7b
 
-.field public static final miuix_appcompat_spinner_item_normal_bg_color_dark:I = 0x7f060685
+.field public static final miuix_sbl_action_indeterminate_distance_large_font:I = 0x7f070d7c
 
-.field public static final miuix_appcompat_spinner_item_normal_bg_color_light:I = 0x7f060686
+.field public static final miuix_sbl_action_simple_enter:I = 0x7f070d7d
 
-.field public static final miuix_appcompat_spinner_popup_checkable_item_bg_color_dark:I = 0x7f060687
+.field public static final miuix_sbl_action_simple_trigger:I = 0x7f070d7e
 
-.field public static final miuix_appcompat_spinner_popup_checkable_item_bg_color_light:I = 0x7f060688
+.field public static final miuix_sbl_action_upindeterminate_distance:I = 0x7f070d7f
 
-.field public static final miuix_appcompat_spinner_text_color_dark:I = 0x7f060689
+.field public static final miuix_sbl_indicator_locked_body_height:I = 0x7f070d80
 
-.field public static final miuix_appcompat_spinner_text_color_light:I = 0x7f06068a
+.field public static final miuix_sbl_indicator_locked_body_margintop:I = 0x7f070d81
 
-.field public static final miuix_appcompat_suspend_menu_bg_dark:I = 0x7f06068b
+.field public static final miuix_sbl_indicator_locked_body_width:I = 0x7f070d82
 
-.field public static final miuix_appcompat_suspend_menu_bg_light:I = 0x7f06068c
+.field public static final miuix_sbl_indicator_locked_header_height:I = 0x7f070d83
 
-.field public static final miuix_appcompat_suspend_menu_bg_secondary_dark:I = 0x7f06068d
+.field public static final miuix_sbl_indicator_locked_header_width:I = 0x7f070d84
 
-.field public static final miuix_appcompat_suspend_menu_bg_stroke_dark:I = 0x7f06068e
+.field public static final miuix_sbl_indicator_locked_labe_margintop:I = 0x7f070d85
 
-.field public static final miuix_appcompat_suspend_menu_bg_stroke_light:I = 0x7f06068f
+.field public static final miuix_sbl_indicator_locked_labe_textsize:I = 0x7f070d86
 
-.field public static final miuix_appcompat_suspend_menu_mi_shadow:I = 0x7f060690
+.field public static final miuix_sbl_indicator_locked_layout_padding_bottom:I = 0x7f070d87
 
-.field public static final miuix_appcompat_suspend_menu_stroke:I = 0x7f060691
+.field public static final miuix_sbl_tracking_progress_bg_height:I = 0x7f070d88
 
-.field public static final miuix_appcompat_svg_icon_color_blue_disable_dark:I = 0x7f060692
+.field public static final miuix_sbl_tracking_progress_bg_marginbottom:I = 0x7f070d89
 
-.field public static final miuix_appcompat_svg_icon_color_blue_disable_light:I = 0x7f060693
+.field public static final miuix_sbl_tracking_progress_bg_marginleft:I = 0x7f070d8a
 
-.field public static final miuix_appcompat_svg_icon_color_blue_normal_dark:I = 0x7f060694
+.field public static final miuix_sbl_tracking_progress_bg_marginright:I = 0x7f070d8b
 
-.field public static final miuix_appcompat_svg_icon_color_blue_normal_light:I = 0x7f060695
+.field public static final miuix_sbl_tracking_progress_bg_margintop:I = 0x7f070d8c
 
-.field public static final miuix_appcompat_svg_icon_color_blue_selected_dark:I = 0x7f060696
+.field public static final miuix_sbl_tracking_progress_bg_radius_width:I = 0x7f070d8d
 
-.field public static final miuix_appcompat_svg_icon_color_blue_selected_light:I = 0x7f060697
+.field public static final miuix_sbl_tracking_progress_bg_stroke_width:I = 0x7f070d8e
 
-.field public static final miuix_appcompat_svg_icon_color_disable_dark:I = 0x7f060698
+.field public static final miuix_sbl_tracking_progress_bg_width:I = 0x7f070d8f
 
-.field public static final miuix_appcompat_svg_icon_color_disable_light:I = 0x7f060699
+.field public static final miuix_sbl_tracking_progress_labe_marginbottom:I = 0x7f070d90
 
-.field public static final miuix_appcompat_svg_icon_color_normal_dark:I = 0x7f06069a
+.field public static final miuix_sbl_tracking_progress_labe_margintop:I = 0x7f070d91
 
-.field public static final miuix_appcompat_svg_icon_color_normal_light:I = 0x7f06069b
+.field public static final miuix_sbl_tracking_progress_labe_textsize:I = 0x7f070d92
 
-.field public static final miuix_appcompat_svg_icon_color_pressed_dark:I = 0x7f06069c
+.field public static final miuix_sbl_tracking_uo_progress_labe_margintleft:I = 0x7f070d93
 
-.field public static final miuix_appcompat_svg_icon_color_pressed_light:I = 0x7f06069d
+.field public static final miuix_sbl_tracking_up_progress_bg_marginbottom:I = 0x7f070d94
 
-.field public static final miuix_appcompat_svg_icon_color_red_disable_dark:I = 0x7f06069e
+.field public static final miuix_sbl_tracking_up_progress_bg_margintop:I = 0x7f070d95
 
-.field public static final miuix_appcompat_svg_icon_color_red_disable_light:I = 0x7f06069f
+.field public static final miuix_stretchable_state_icon_heigth:I = 0x7f070d96
 
-.field public static final miuix_appcompat_svg_icon_color_red_normal_dark:I = 0x7f0606a0
+.field public static final miuix_stretchable_state_icon_width:I = 0x7f070d97
 
-.field public static final miuix_appcompat_svg_icon_color_red_normal_light:I = 0x7f0606a1
+.field public static final miuix_stretchable_view_height:I = 0x7f070d98
 
-.field public static final miuix_appcompat_svg_icon_color_selected_dark:I = 0x7f0606a2
+.field public static final miuix_text_size_small:I = 0x7f070d99
 
-.field public static final miuix_appcompat_svg_icon_color_selected_light:I = 0x7f0606a3
+.field public static final miuix_theme_action_button_height:I = 0x7f070d9a
 
-.field public static final miuix_appcompat_text_color_primary_dark:I = 0x7f0606a4
+.field public static final miuix_theme_action_button_width:I = 0x7f070d9b
 
-.field public static final miuix_appcompat_text_color_primary_light:I = 0x7f0606a5
+.field public static final miuix_theme_container_margin_base_horizontal:I = 0x7f070d9c
 
-.field public static final miuix_appcompat_tint_color_dark:I = 0x7f0606a6
+.field public static final miuix_theme_container_margin_bottom:I = 0x7f070d9d
 
-.field public static final miuix_appcompat_tint_color_light:I = 0x7f0606a7
+.field public static final miuix_theme_container_margin_extra_large_horizontal:I = 0x7f070d9e
 
-.field public static final miuix_appcompat_transparent:I = 0x7f0606a8
+.field public static final miuix_theme_container_margin_extra_middle_horizontal:I = 0x7f070d9f
 
-.field public static final miuix_appcompat_white:I = 0x7f0606a9
+.field public static final miuix_theme_container_margin_extra_small_horizontal:I = 0x7f070da0
 
-.field public static final miuix_card_drawable_hovered_color_dark:I = 0x7f0606aa
+.field public static final miuix_theme_container_margin_top:I = 0x7f070da1
 
-.field public static final miuix_card_drawable_hovered_color_light:I = 0x7f0606ab
+.field public static final miuix_theme_content_margin_end:I = 0x7f070da2
 
-.field public static final miuix_card_drawable_pressed_color_dark:I = 0x7f0606ac
+.field public static final miuix_theme_content_margin_horizontal_common:I = 0x7f070da3
 
-.field public static final miuix_card_drawable_pressed_color_light:I = 0x7f0606ad
+.field public static final miuix_theme_content_margin_start:I = 0x7f070da4
 
-.field public static final miuix_color_apricotorange_dark_level1:I = 0x7f0606ae
+.field public static final miuix_theme_content_padding_bottom_common:I = 0x7f070da5
 
-.field public static final miuix_color_apricotorange_dark_level2:I = 0x7f0606af
+.field public static final miuix_theme_content_padding_end:I = 0x7f070da6
 
-.field public static final miuix_color_apricotorange_light_level1:I = 0x7f0606b0
+.field public static final miuix_theme_content_padding_horizontal_common:I = 0x7f070da7
 
-.field public static final miuix_color_apricotorange_light_level2:I = 0x7f0606b1
+.field public static final miuix_theme_content_padding_start:I = 0x7f070da8
 
-.field public static final miuix_color_black_level1:I = 0x7f0606b2
+.field public static final miuix_theme_content_padding_top_common:I = 0x7f070da9
 
-.field public static final miuix_color_black_level10:I = 0x7f0606b3
+.field public static final miuix_theme_content_total_margin_horizontal:I = 0x7f070daa
 
-.field public static final miuix_color_black_level1_1:I = 0x7f0606b4
+.field public static final miuix_theme_content_total_padding_horizontal:I = 0x7f070dab
 
-.field public static final miuix_color_black_level2:I = 0x7f0606b5
+.field public static final miuix_theme_icon_disabled_alpha_dark:I = 0x7f070dac
 
-.field public static final miuix_color_black_level3:I = 0x7f0606b6
+.field public static final miuix_theme_icon_disabled_alpha_light:I = 0x7f070dad
 
-.field public static final miuix_color_black_level3_1:I = 0x7f0606b7
+.field public static final miuix_theme_icon_normal_alpha_dark:I = 0x7f070dae
 
-.field public static final miuix_color_black_level4:I = 0x7f0606b8
+.field public static final miuix_theme_icon_normal_alpha_light:I = 0x7f070daf
 
-.field public static final miuix_color_black_level4_1:I = 0x7f0606b9
+.field public static final miuix_theme_icon_pressed_alpha_dark:I = 0x7f070db0
 
-.field public static final miuix_color_black_level5:I = 0x7f0606ba
+.field public static final miuix_theme_icon_pressed_alpha_light:I = 0x7f070db1
 
-.field public static final miuix_color_black_level6:I = 0x7f0606bb
+.field public static final miuix_theme_icon_size:I = 0x7f070db2
 
-.field public static final miuix_color_black_level6_1:I = 0x7f0606bc
+.field public static final miuix_theme_item_spacing_horizontal:I = 0x7f070db3
 
-.field public static final miuix_color_black_level6_2:I = 0x7f0606bd
+.field public static final miuix_theme_item_spacing_vertical:I = 0x7f070db4
 
-.field public static final miuix_color_black_level7:I = 0x7f0606be
+.field public static final miuix_theme_margin_base:I = 0x7f070db5
 
-.field public static final miuix_color_black_level8:I = 0x7f0606bf
+.field public static final miuix_theme_margin_bottom_common:I = 0x7f070db6
 
-.field public static final miuix_color_black_level9:I = 0x7f0606c0
+.field public static final miuix_theme_margin_horizontal_common:I = 0x7f070db7
 
-.field public static final miuix_color_black_solid_10:I = 0x7f0606c1
+.field public static final miuix_theme_margin_top_common:I = 0x7f070db8
 
-.field public static final miuix_color_black_solid_100:I = 0x7f0606c2
+.field public static final miuix_theme_padding_base:I = 0x7f070db9
 
-.field public static final miuix_color_black_solid_20:I = 0x7f0606c3
+.field public static final miuix_theme_padding_bottom_common:I = 0x7f070dba
 
-.field public static final miuix_color_black_solid_30:I = 0x7f0606c4
+.field public static final miuix_theme_padding_horizontal_common:I = 0x7f070dbb
 
-.field public static final miuix_color_black_solid_40:I = 0x7f0606c5
+.field public static final miuix_theme_padding_top_common:I = 0x7f070dbc
 
-.field public static final miuix_color_black_solid_45:I = 0x7f0606c6
+.field public static final miuix_theme_radius_big:I = 0x7f070dbd
 
-.field public static final miuix_color_black_solid_50:I = 0x7f0606c7
+.field public static final miuix_theme_radius_circle:I = 0x7f070dbe
 
-.field public static final miuix_color_black_solid_60:I = 0x7f0606c8
+.field public static final miuix_theme_radius_common:I = 0x7f070dbf
 
-.field public static final miuix_color_black_solid_65:I = 0x7f0606c9
+.field public static final miuix_theme_radius_demi_big:I = 0x7f070dc0
 
-.field public static final miuix_color_black_solid_70:I = 0x7f0606ca
+.field public static final miuix_theme_radius_medium:I = 0x7f070dc1
 
-.field public static final miuix_color_black_solid_75:I = 0x7f0606cb
+.field public static final miuix_theme_radius_micro:I = 0x7f070dc2
 
-.field public static final miuix_color_black_solid_80:I = 0x7f0606cc
+.field public static final miuix_theme_radius_small:I = 0x7f070dc3
 
-.field public static final miuix_color_black_solid_90:I = 0x7f0606cd
+.field public static final miuix_theme_radius_tiny:I = 0x7f070dc4
 
-.field public static final miuix_color_blue_dark_level1:I = 0x7f0606ce
+.field public static final miuix_theme_title_button_height:I = 0x7f070dc5
 
-.field public static final miuix_color_blue_dark_level2:I = 0x7f0606cf
+.field public static final miuix_theme_title_button_width:I = 0x7f070dc6
 
-.field public static final miuix_color_blue_dark_level3:I = 0x7f0606d0
+.field public static final mtrl_alert_dialog_background_inset_bottom:I = 0x7f070e8f
 
-.field public static final miuix_color_blue_dark_primary_default:I = 0x7f0606d1
+.field public static final mtrl_alert_dialog_background_inset_end:I = 0x7f070e90
 
-.field public static final miuix_color_blue_dark_primary_disable:I = 0x7f0606d2
+.field public static final mtrl_alert_dialog_background_inset_start:I = 0x7f070e91
 
-.field public static final miuix_color_blue_dark_primary_hover:I = 0x7f0606d3
+.field public static final mtrl_alert_dialog_background_inset_top:I = 0x7f070e92
 
-.field public static final miuix_color_blue_dark_primary_pressed:I = 0x7f0606d4
+.field public static final mtrl_alert_dialog_picker_background_inset:I = 0x7f070e93
 
-.field public static final miuix_color_blue_dark_secondary_default:I = 0x7f0606d5
+.field public static final mtrl_badge_horizontal_edge_offset:I = 0x7f070e94
 
-.field public static final miuix_color_blue_dark_secondary_disable:I = 0x7f0606d6
+.field public static final mtrl_badge_long_text_horizontal_padding:I = 0x7f070e95
 
-.field public static final miuix_color_blue_dark_secondary_hover:I = 0x7f0606d7
+.field public static final mtrl_badge_size:I = 0x7f070e96
 
-.field public static final miuix_color_blue_dark_secondary_pressed:I = 0x7f0606d8
+.field public static final mtrl_badge_text_horizontal_edge_offset:I = 0x7f070e97
 
-.field public static final miuix_color_blue_dark_solid_level1:I = 0x7f0606d9
+.field public static final mtrl_badge_text_size:I = 0x7f070e98
 
-.field public static final miuix_color_blue_dark_solid_level2:I = 0x7f0606da
+.field public static final mtrl_badge_toolbar_action_menu_item_horizontal_offset:I = 0x7f070e99
 
-.field public static final miuix_color_blue_dark_solid_level3:I = 0x7f0606db
+.field public static final mtrl_badge_toolbar_action_menu_item_vertical_offset:I = 0x7f070e9a
 
-.field public static final miuix_color_blue_light_level1:I = 0x7f0606dc
+.field public static final mtrl_badge_with_text_size:I = 0x7f070e9b
 
-.field public static final miuix_color_blue_light_level2:I = 0x7f0606dd
+.field public static final mtrl_bottomappbar_fabOffsetEndMode:I = 0x7f070e9c
 
-.field public static final miuix_color_blue_light_level3:I = 0x7f0606de
+.field public static final mtrl_bottomappbar_fab_bottom_margin:I = 0x7f070e9d
 
-.field public static final miuix_color_blue_light_primary_default:I = 0x7f0606df
+.field public static final mtrl_bottomappbar_fab_cradle_margin:I = 0x7f070e9e
 
-.field public static final miuix_color_blue_light_primary_disable:I = 0x7f0606e0
+.field public static final mtrl_bottomappbar_fab_cradle_rounded_corner_radius:I = 0x7f070e9f
 
-.field public static final miuix_color_blue_light_primary_hover:I = 0x7f0606e1
+.field public static final mtrl_bottomappbar_fab_cradle_vertical_offset:I = 0x7f070ea0
 
-.field public static final miuix_color_blue_light_primary_pressed:I = 0x7f0606e2
+.field public static final mtrl_bottomappbar_height:I = 0x7f070ea1
 
-.field public static final miuix_color_blue_light_secondary_default:I = 0x7f0606e3
+.field public static final mtrl_btn_corner_radius:I = 0x7f070ea2
 
-.field public static final miuix_color_blue_light_secondary_disable:I = 0x7f0606e4
+.field public static final mtrl_btn_dialog_btn_min_width:I = 0x7f070ea3
 
-.field public static final miuix_color_blue_light_secondary_hover:I = 0x7f0606e5
+.field public static final mtrl_btn_disabled_elevation:I = 0x7f070ea4
 
-.field public static final miuix_color_blue_light_secondary_pressed:I = 0x7f0606e6
+.field public static final mtrl_btn_disabled_z:I = 0x7f070ea5
 
-.field public static final miuix_color_blue_light_solid_level1:I = 0x7f0606e7
+.field public static final mtrl_btn_elevation:I = 0x7f070ea6
 
-.field public static final miuix_color_blue_light_solid_level2:I = 0x7f0606e8
+.field public static final mtrl_btn_focused_z:I = 0x7f070ea7
 
-.field public static final miuix_color_blue_light_solid_level3:I = 0x7f0606e9
+.field public static final mtrl_btn_hovered_z:I = 0x7f070ea8
 
-.field public static final miuix_color_blue_solid_10:I = 0x7f0606ea
+.field public static final mtrl_btn_icon_btn_padding_left:I = 0x7f070ea9
 
-.field public static final miuix_color_blue_solid_100:I = 0x7f0606eb
+.field public static final mtrl_btn_icon_padding:I = 0x7f070eaa
 
-.field public static final miuix_color_blue_solid_20:I = 0x7f0606ec
+.field public static final mtrl_btn_inset:I = 0x7f070eab
 
-.field public static final miuix_color_blue_solid_30:I = 0x7f0606ed
+.field public static final mtrl_btn_letter_spacing:I = 0x7f070eac
 
-.field public static final miuix_color_blue_solid_40:I = 0x7f0606ee
+.field public static final mtrl_btn_max_width:I = 0x7f070ead
 
-.field public static final miuix_color_blue_solid_50:I = 0x7f0606ef
+.field public static final mtrl_btn_padding_bottom:I = 0x7f070eae
 
-.field public static final miuix_color_blue_solid_60:I = 0x7f0606f0
+.field public static final mtrl_btn_padding_left:I = 0x7f070eaf
 
-.field public static final miuix_color_blue_solid_70:I = 0x7f0606f1
+.field public static final mtrl_btn_padding_right:I = 0x7f070eb0
 
-.field public static final miuix_color_blue_solid_80:I = 0x7f0606f2
+.field public static final mtrl_btn_padding_top:I = 0x7f070eb1
 
-.field public static final miuix_color_blue_solid_90:I = 0x7f0606f3
+.field public static final mtrl_btn_pressed_z:I = 0x7f070eb2
 
-.field public static final miuix_color_chartreuse_dark_level1:I = 0x7f0606f4
+.field public static final mtrl_btn_snackbar_margin_horizontal:I = 0x7f070eb3
 
-.field public static final miuix_color_chartreuse_light_level1:I = 0x7f0606f5
+.field public static final mtrl_btn_stroke_size:I = 0x7f070eb4
 
-.field public static final miuix_color_cyan_dark_level1:I = 0x7f0606f6
+.field public static final mtrl_btn_text_btn_icon_padding:I = 0x7f070eb5
 
-.field public static final miuix_color_cyan_light_level1:I = 0x7f0606f7
+.field public static final mtrl_btn_text_btn_padding_left:I = 0x7f070eb6
 
-.field public static final miuix_color_dark_hovered_mask:I = 0x7f0606f8
+.field public static final mtrl_btn_text_btn_padding_right:I = 0x7f070eb7
 
-.field public static final miuix_color_dark_pressed_mask:I = 0x7f0606f9
+.field public static final mtrl_btn_text_size:I = 0x7f070eb8
 
-.field public static final miuix_color_deep_orange_dark_level1:I = 0x7f0606fa
+.field public static final mtrl_btn_z:I = 0x7f070eb9
 
-.field public static final miuix_color_deep_orange_dark_level2:I = 0x7f0606fb
+.field public static final mtrl_calendar_action_confirm_button_min_width:I = 0x7f070eba
 
-.field public static final miuix_color_deep_orange_dark_level3:I = 0x7f0606fc
+.field public static final mtrl_calendar_action_height:I = 0x7f070ebb
 
-.field public static final miuix_color_deep_orange_dark_primary_default:I = 0x7f0606fd
+.field public static final mtrl_calendar_action_padding:I = 0x7f070ebc
 
-.field public static final miuix_color_deep_orange_dark_primary_disable:I = 0x7f0606fe
+.field public static final mtrl_calendar_bottom_padding:I = 0x7f070ebd
 
-.field public static final miuix_color_deep_orange_dark_primary_hover:I = 0x7f0606ff
+.field public static final mtrl_calendar_content_padding:I = 0x7f070ebe
 
-.field public static final miuix_color_deep_orange_dark_primary_pressed:I = 0x7f060700
+.field public static final mtrl_calendar_day_corner:I = 0x7f070ebf
 
-.field public static final miuix_color_deep_orange_dark_secondary_default:I = 0x7f060701
+.field public static final mtrl_calendar_day_height:I = 0x7f070ec0
 
-.field public static final miuix_color_deep_orange_dark_secondary_disable:I = 0x7f060702
+.field public static final mtrl_calendar_day_horizontal_padding:I = 0x7f070ec1
 
-.field public static final miuix_color_deep_orange_dark_secondary_hover:I = 0x7f060703
+.field public static final mtrl_calendar_day_today_stroke:I = 0x7f070ec2
 
-.field public static final miuix_color_deep_orange_dark_secondary_pressed:I = 0x7f060704
+.field public static final mtrl_calendar_day_vertical_padding:I = 0x7f070ec3
 
-.field public static final miuix_color_deep_orange_dark_solid_level1:I = 0x7f060705
+.field public static final mtrl_calendar_day_width:I = 0x7f070ec4
 
-.field public static final miuix_color_deep_orange_dark_solid_level2:I = 0x7f060706
+.field public static final mtrl_calendar_days_of_week_height:I = 0x7f070ec5
 
-.field public static final miuix_color_deep_orange_dark_solid_level3:I = 0x7f060707
+.field public static final mtrl_calendar_dialog_background_inset:I = 0x7f070ec6
 
-.field public static final miuix_color_deep_orange_light_level1:I = 0x7f060708
+.field public static final mtrl_calendar_header_content_padding:I = 0x7f070ec7
 
-.field public static final miuix_color_deep_orange_light_level2:I = 0x7f060709
+.field public static final mtrl_calendar_header_content_padding_fullscreen:I = 0x7f070ec8
 
-.field public static final miuix_color_deep_orange_light_level3:I = 0x7f06070a
+.field public static final mtrl_calendar_header_divider_thickness:I = 0x7f070ec9
 
-.field public static final miuix_color_deep_orange_light_primary_default:I = 0x7f06070b
+.field public static final mtrl_calendar_header_height:I = 0x7f070eca
 
-.field public static final miuix_color_deep_orange_light_primary_disable:I = 0x7f06070c
+.field public static final mtrl_calendar_header_height_fullscreen:I = 0x7f070ecb
 
-.field public static final miuix_color_deep_orange_light_primary_hover:I = 0x7f06070d
+.field public static final mtrl_calendar_header_selection_line_height:I = 0x7f070ecc
 
-.field public static final miuix_color_deep_orange_light_primary_pressed:I = 0x7f06070e
+.field public static final mtrl_calendar_header_text_padding:I = 0x7f070ecd
 
-.field public static final miuix_color_deep_orange_light_secondary_default:I = 0x7f06070f
+.field public static final mtrl_calendar_header_toggle_margin_bottom:I = 0x7f070ece
 
-.field public static final miuix_color_deep_orange_light_secondary_disable:I = 0x7f060710
+.field public static final mtrl_calendar_header_toggle_margin_top:I = 0x7f070ecf
 
-.field public static final miuix_color_deep_orange_light_secondary_hover:I = 0x7f060711
+.field public static final mtrl_calendar_landscape_header_width:I = 0x7f070ed0
 
-.field public static final miuix_color_deep_orange_light_secondary_pressed:I = 0x7f060712
+.field public static final mtrl_calendar_maximum_default_fullscreen_minor_axis:I = 0x7f070ed1
 
-.field public static final miuix_color_deep_orange_light_solid_level1:I = 0x7f060713
+.field public static final mtrl_calendar_month_horizontal_padding:I = 0x7f070ed2
 
-.field public static final miuix_color_deep_orange_light_solid_level2:I = 0x7f060714
+.field public static final mtrl_calendar_month_vertical_padding:I = 0x7f070ed3
 
-.field public static final miuix_color_deep_orange_light_solid_level3:I = 0x7f060715
+.field public static final mtrl_calendar_navigation_bottom_padding:I = 0x7f070ed4
 
-.field public static final miuix_color_deep_red_dark_level1:I = 0x7f060716
+.field public static final mtrl_calendar_navigation_height:I = 0x7f070ed5
 
-.field public static final miuix_color_deep_red_dark_level2:I = 0x7f060717
+.field public static final mtrl_calendar_navigation_top_padding:I = 0x7f070ed6
 
-.field public static final miuix_color_deep_red_dark_level3:I = 0x7f060718
+.field public static final mtrl_calendar_pre_l_text_clip_padding:I = 0x7f070ed7
 
-.field public static final miuix_color_deep_red_dark_primary_default:I = 0x7f060719
+.field public static final mtrl_calendar_selection_baseline_to_top_fullscreen:I = 0x7f070ed8
 
-.field public static final miuix_color_deep_red_dark_primary_disable:I = 0x7f06071a
+.field public static final mtrl_calendar_selection_text_baseline_to_bottom:I = 0x7f070ed9
 
-.field public static final miuix_color_deep_red_dark_primary_hover:I = 0x7f06071b
+.field public static final mtrl_calendar_selection_text_baseline_to_bottom_fullscreen:I = 0x7f070eda
 
-.field public static final miuix_color_deep_red_dark_primary_pressed:I = 0x7f06071c
+.field public static final mtrl_calendar_selection_text_baseline_to_top:I = 0x7f070edb
 
-.field public static final miuix_color_deep_red_dark_secondary_default:I = 0x7f06071d
+.field public static final mtrl_calendar_text_input_padding_top:I = 0x7f070edc
 
-.field public static final miuix_color_deep_red_dark_secondary_disable:I = 0x7f06071e
+.field public static final mtrl_calendar_title_baseline_to_top:I = 0x7f070edd
 
-.field public static final miuix_color_deep_red_dark_secondary_hover:I = 0x7f06071f
+.field public static final mtrl_calendar_title_baseline_to_top_fullscreen:I = 0x7f070ede
 
-.field public static final miuix_color_deep_red_dark_secondary_pressed:I = 0x7f060720
+.field public static final mtrl_calendar_year_corner:I = 0x7f070edf
 
-.field public static final miuix_color_deep_red_dark_solid_level1:I = 0x7f060721
+.field public static final mtrl_calendar_year_height:I = 0x7f070ee0
 
-.field public static final miuix_color_deep_red_dark_solid_level2:I = 0x7f060722
+.field public static final mtrl_calendar_year_horizontal_padding:I = 0x7f070ee1
 
-.field public static final miuix_color_deep_red_dark_solid_level3:I = 0x7f060723
+.field public static final mtrl_calendar_year_vertical_padding:I = 0x7f070ee2
 
-.field public static final miuix_color_deep_red_light_level1:I = 0x7f060724
+.field public static final mtrl_calendar_year_width:I = 0x7f070ee3
 
-.field public static final miuix_color_deep_red_light_level2:I = 0x7f060725
+.field public static final mtrl_card_checked_icon_margin:I = 0x7f070ee4
 
-.field public static final miuix_color_deep_red_light_level3:I = 0x7f060726
+.field public static final mtrl_card_checked_icon_size:I = 0x7f070ee5
 
-.field public static final miuix_color_deep_red_light_primary_default:I = 0x7f060727
+.field public static final mtrl_card_corner_radius:I = 0x7f070ee6
 
-.field public static final miuix_color_deep_red_light_primary_disable:I = 0x7f060728
+.field public static final mtrl_card_dragged_z:I = 0x7f070ee7
 
-.field public static final miuix_color_deep_red_light_primary_hover:I = 0x7f060729
+.field public static final mtrl_card_elevation:I = 0x7f070ee8
 
-.field public static final miuix_color_deep_red_light_primary_pressed:I = 0x7f06072a
+.field public static final mtrl_card_spacing:I = 0x7f070ee9
 
-.field public static final miuix_color_deep_red_light_secondary_default:I = 0x7f06072b
+.field public static final mtrl_chip_pressed_translation_z:I = 0x7f070eea
 
-.field public static final miuix_color_deep_red_light_secondary_disable:I = 0x7f06072c
+.field public static final mtrl_chip_text_size:I = 0x7f070eeb
 
-.field public static final miuix_color_deep_red_light_secondary_hover:I = 0x7f06072d
+.field public static final mtrl_exposed_dropdown_menu_popup_elevation:I = 0x7f070eec
 
-.field public static final miuix_color_deep_red_light_secondary_pressed:I = 0x7f06072e
+.field public static final mtrl_exposed_dropdown_menu_popup_vertical_offset:I = 0x7f070eed
 
-.field public static final miuix_color_deep_red_light_solid_level1:I = 0x7f06072f
+.field public static final mtrl_exposed_dropdown_menu_popup_vertical_padding:I = 0x7f070eee
 
-.field public static final miuix_color_deep_red_light_solid_level2:I = 0x7f060730
+.field public static final mtrl_extended_fab_bottom_padding:I = 0x7f070eef
 
-.field public static final miuix_color_deep_red_light_solid_level3:I = 0x7f060731
+.field public static final mtrl_extended_fab_disabled_elevation:I = 0x7f070ef0
 
-.field public static final miuix_color_deeporange_solid_10:I = 0x7f060732
+.field public static final mtrl_extended_fab_disabled_translation_z:I = 0x7f070ef1
 
-.field public static final miuix_color_deeporange_solid_100:I = 0x7f060733
+.field public static final mtrl_extended_fab_elevation:I = 0x7f070ef2
 
-.field public static final miuix_color_deeporange_solid_20:I = 0x7f060734
+.field public static final mtrl_extended_fab_end_padding:I = 0x7f070ef3
 
-.field public static final miuix_color_deeporange_solid_30:I = 0x7f060735
+.field public static final mtrl_extended_fab_end_padding_icon:I = 0x7f070ef4
 
-.field public static final miuix_color_deeporange_solid_40:I = 0x7f060736
+.field public static final mtrl_extended_fab_icon_size:I = 0x7f070ef5
 
-.field public static final miuix_color_deeporange_solid_50:I = 0x7f060737
+.field public static final mtrl_extended_fab_icon_text_spacing:I = 0x7f070ef6
 
-.field public static final miuix_color_deeporange_solid_60:I = 0x7f060738
+.field public static final mtrl_extended_fab_min_height:I = 0x7f070ef7
 
-.field public static final miuix_color_deeporange_solid_70:I = 0x7f060739
+.field public static final mtrl_extended_fab_min_width:I = 0x7f070ef8
 
-.field public static final miuix_color_deeporange_solid_80:I = 0x7f06073a
+.field public static final mtrl_extended_fab_start_padding:I = 0x7f070ef9
 
-.field public static final miuix_color_deeporange_solid_90:I = 0x7f06073b
+.field public static final mtrl_extended_fab_start_padding_icon:I = 0x7f070efa
 
-.field public static final miuix_color_fg_common_state_dark:I = 0x7f06073c
+.field public static final mtrl_extended_fab_top_padding:I = 0x7f070efb
 
-.field public static final miuix_color_fg_common_state_light:I = 0x7f06073d
+.field public static final mtrl_extended_fab_translation_z_base:I = 0x7f070efc
 
-.field public static final miuix_color_green_dark_level1:I = 0x7f06073e
+.field public static final mtrl_extended_fab_translation_z_hovered_focused:I = 0x7f070efd
 
-.field public static final miuix_color_green_dark_level2:I = 0x7f06073f
+.field public static final mtrl_extended_fab_translation_z_pressed:I = 0x7f070efe
 
-.field public static final miuix_color_green_dark_level3:I = 0x7f060740
+.field public static final mtrl_fab_elevation:I = 0x7f070eff
 
-.field public static final miuix_color_green_dark_primary_default:I = 0x7f060741
+.field public static final mtrl_fab_min_touch_target:I = 0x7f070f00
 
-.field public static final miuix_color_green_dark_primary_disable:I = 0x7f060742
+.field public static final mtrl_fab_translation_z_hovered_focused:I = 0x7f070f01
 
-.field public static final miuix_color_green_dark_primary_hover:I = 0x7f060743
+.field public static final mtrl_fab_translation_z_pressed:I = 0x7f070f02
 
-.field public static final miuix_color_green_dark_primary_pressed:I = 0x7f060744
+.field public static final mtrl_high_ripple_default_alpha:I = 0x7f070f03
 
-.field public static final miuix_color_green_dark_secondary_default:I = 0x7f060745
+.field public static final mtrl_high_ripple_focused_alpha:I = 0x7f070f04
 
-.field public static final miuix_color_green_dark_secondary_disable:I = 0x7f060746
+.field public static final mtrl_high_ripple_hovered_alpha:I = 0x7f070f05
 
-.field public static final miuix_color_green_dark_secondary_hover:I = 0x7f060747
+.field public static final mtrl_high_ripple_pressed_alpha:I = 0x7f070f06
 
-.field public static final miuix_color_green_dark_secondary_pressed:I = 0x7f060748
+.field public static final mtrl_low_ripple_default_alpha:I = 0x7f070f07
 
-.field public static final miuix_color_green_dark_solid_level1:I = 0x7f060749
+.field public static final mtrl_low_ripple_focused_alpha:I = 0x7f070f08
 
-.field public static final miuix_color_green_dark_solid_level2:I = 0x7f06074a
+.field public static final mtrl_low_ripple_hovered_alpha:I = 0x7f070f09
 
-.field public static final miuix_color_green_dark_solid_level3:I = 0x7f06074b
+.field public static final mtrl_low_ripple_pressed_alpha:I = 0x7f070f0a
 
-.field public static final miuix_color_green_light_level1:I = 0x7f06074c
+.field public static final mtrl_min_touch_target_size:I = 0x7f070f0b
 
-.field public static final miuix_color_green_light_level2:I = 0x7f06074d
+.field public static final mtrl_navigation_bar_item_default_icon_size:I = 0x7f070f0c
 
-.field public static final miuix_color_green_light_level3:I = 0x7f06074e
+.field public static final mtrl_navigation_bar_item_default_margin:I = 0x7f070f0d
 
-.field public static final miuix_color_green_light_primary_default:I = 0x7f06074f
+.field public static final mtrl_navigation_elevation:I = 0x7f070f0e
 
-.field public static final miuix_color_green_light_primary_disable:I = 0x7f060750
+.field public static final mtrl_navigation_item_horizontal_padding:I = 0x7f070f0f
 
-.field public static final miuix_color_green_light_primary_hover:I = 0x7f060751
+.field public static final mtrl_navigation_item_icon_padding:I = 0x7f070f10
 
-.field public static final miuix_color_green_light_primary_pressed:I = 0x7f060752
+.field public static final mtrl_navigation_item_icon_size:I = 0x7f070f11
 
-.field public static final miuix_color_green_light_secondary_default:I = 0x7f060753
+.field public static final mtrl_navigation_item_shape_horizontal_margin:I = 0x7f070f12
 
-.field public static final miuix_color_green_light_secondary_disable:I = 0x7f060754
+.field public static final mtrl_navigation_item_shape_vertical_margin:I = 0x7f070f13
 
-.field public static final miuix_color_green_light_secondary_hover:I = 0x7f060755
+.field public static final mtrl_navigation_rail_active_text_size:I = 0x7f070f14
 
-.field public static final miuix_color_green_light_secondary_pressed:I = 0x7f060756
+.field public static final mtrl_navigation_rail_compact_width:I = 0x7f070f15
 
-.field public static final miuix_color_green_light_solid_level1:I = 0x7f060757
+.field public static final mtrl_navigation_rail_default_width:I = 0x7f070f16
 
-.field public static final miuix_color_green_light_solid_level2:I = 0x7f060758
+.field public static final mtrl_navigation_rail_elevation:I = 0x7f070f17
 
-.field public static final miuix_color_green_light_solid_level3:I = 0x7f060759
+.field public static final mtrl_navigation_rail_icon_margin:I = 0x7f070f18
 
-.field public static final miuix_color_green_solid_10:I = 0x7f06075a
+.field public static final mtrl_navigation_rail_icon_size:I = 0x7f070f19
 
-.field public static final miuix_color_green_solid_100:I = 0x7f06075b
+.field public static final mtrl_navigation_rail_margin:I = 0x7f070f1a
 
-.field public static final miuix_color_green_solid_20:I = 0x7f06075c
+.field public static final mtrl_navigation_rail_text_bottom_margin:I = 0x7f070f1b
 
-.field public static final miuix_color_green_solid_30:I = 0x7f06075d
+.field public static final mtrl_navigation_rail_text_size:I = 0x7f070f1c
 
-.field public static final miuix_color_green_solid_40:I = 0x7f06075e
+.field public static final mtrl_progress_circular_inset:I = 0x7f070f1d
 
-.field public static final miuix_color_green_solid_50:I = 0x7f06075f
+.field public static final mtrl_progress_circular_inset_extra_small:I = 0x7f070f1e
 
-.field public static final miuix_color_green_solid_60:I = 0x7f060760
+.field public static final mtrl_progress_circular_inset_medium:I = 0x7f070f1f
 
-.field public static final miuix_color_green_solid_70:I = 0x7f060761
+.field public static final mtrl_progress_circular_inset_small:I = 0x7f070f20
 
-.field public static final miuix_color_green_solid_80:I = 0x7f060762
+.field public static final mtrl_progress_circular_radius:I = 0x7f070f21
 
-.field public static final miuix_color_green_solid_90:I = 0x7f060763
+.field public static final mtrl_progress_circular_size:I = 0x7f070f22
 
-.field public static final miuix_color_grey_dark_level1:I = 0x7f060764
+.field public static final mtrl_progress_circular_size_extra_small:I = 0x7f070f23
 
-.field public static final miuix_color_grey_dark_level2:I = 0x7f060765
+.field public static final mtrl_progress_circular_size_medium:I = 0x7f070f24
 
-.field public static final miuix_color_grey_dark_level3:I = 0x7f060766
+.field public static final mtrl_progress_circular_size_small:I = 0x7f070f25
 
-.field public static final miuix_color_grey_dark_primary_default:I = 0x7f060767
+.field public static final mtrl_progress_circular_track_thickness_extra_small:I = 0x7f070f26
 
-.field public static final miuix_color_grey_dark_primary_disable:I = 0x7f060768
+.field public static final mtrl_progress_circular_track_thickness_medium:I = 0x7f070f27
 
-.field public static final miuix_color_grey_dark_primary_hover:I = 0x7f060769
+.field public static final mtrl_progress_circular_track_thickness_small:I = 0x7f070f28
 
-.field public static final miuix_color_grey_dark_primary_pressed:I = 0x7f06076a
+.field public static final mtrl_progress_indicator_full_rounded_corner_radius:I = 0x7f070f29
 
-.field public static final miuix_color_grey_dark_secondary_default:I = 0x7f06076b
+.field public static final mtrl_progress_track_thickness:I = 0x7f070f2a
 
-.field public static final miuix_color_grey_dark_secondary_disable:I = 0x7f06076c
+.field public static final mtrl_shape_corner_size_large_component:I = 0x7f070f2b
 
-.field public static final miuix_color_grey_dark_secondary_hover:I = 0x7f06076d
+.field public static final mtrl_shape_corner_size_medium_component:I = 0x7f070f2c
 
-.field public static final miuix_color_grey_dark_secondary_pressed:I = 0x7f06076e
+.field public static final mtrl_shape_corner_size_small_component:I = 0x7f070f2d
 
-.field public static final miuix_color_grey_dark_solid_level1:I = 0x7f06076f
+.field public static final mtrl_slider_halo_radius:I = 0x7f070f2e
 
-.field public static final miuix_color_grey_dark_solid_level2:I = 0x7f060770
+.field public static final mtrl_slider_label_padding:I = 0x7f070f2f
 
-.field public static final miuix_color_grey_dark_solid_level3:I = 0x7f060771
+.field public static final mtrl_slider_label_radius:I = 0x7f070f30
 
-.field public static final miuix_color_grey_light_level1:I = 0x7f060772
+.field public static final mtrl_slider_label_square_side:I = 0x7f070f31
 
-.field public static final miuix_color_grey_light_level2:I = 0x7f060773
+.field public static final mtrl_slider_thumb_elevation:I = 0x7f070f32
 
-.field public static final miuix_color_grey_light_level3:I = 0x7f060774
+.field public static final mtrl_slider_thumb_radius:I = 0x7f070f33
 
-.field public static final miuix_color_grey_light_primary_default:I = 0x7f060775
+.field public static final mtrl_slider_tick_min_spacing:I = 0x7f070f34
 
-.field public static final miuix_color_grey_light_primary_disable:I = 0x7f060776
+.field public static final mtrl_slider_tick_radius:I = 0x7f070f35
 
-.field public static final miuix_color_grey_light_primary_hover:I = 0x7f060777
+.field public static final mtrl_slider_track_height:I = 0x7f070f36
 
-.field public static final miuix_color_grey_light_primary_pressed:I = 0x7f060778
+.field public static final mtrl_slider_track_side_padding:I = 0x7f070f37
 
-.field public static final miuix_color_grey_light_secondary_default:I = 0x7f060779
+.field public static final mtrl_slider_widget_height:I = 0x7f070f38
 
-.field public static final miuix_color_grey_light_secondary_disable:I = 0x7f06077a
+.field public static final mtrl_snackbar_action_text_color_alpha:I = 0x7f070f39
 
-.field public static final miuix_color_grey_light_secondary_hover:I = 0x7f06077b
+.field public static final mtrl_snackbar_background_corner_radius:I = 0x7f070f3a
 
-.field public static final miuix_color_grey_light_secondary_pressed:I = 0x7f06077c
+.field public static final mtrl_snackbar_background_overlay_color_alpha:I = 0x7f070f3b
 
-.field public static final miuix_color_grey_light_solid_level1:I = 0x7f06077d
+.field public static final mtrl_snackbar_margin:I = 0x7f070f3c
 
-.field public static final miuix_color_grey_light_solid_level2:I = 0x7f06077e
+.field public static final mtrl_snackbar_message_margin_horizontal:I = 0x7f070f3d
 
-.field public static final miuix_color_grey_light_solid_level3:I = 0x7f06077f
+.field public static final mtrl_snackbar_padding_horizontal:I = 0x7f070f3e
 
-.field public static final miuix_color_grey_solid_10:I = 0x7f060780
+.field public static final mtrl_switch_text_padding:I = 0x7f070f3f
 
-.field public static final miuix_color_grey_solid_100:I = 0x7f060781
+.field public static final mtrl_switch_thumb_elevation:I = 0x7f070f40
 
-.field public static final miuix_color_grey_solid_20:I = 0x7f060782
+.field public static final mtrl_switch_thumb_icon_size:I = 0x7f070f41
 
-.field public static final miuix_color_grey_solid_30:I = 0x7f060783
+.field public static final mtrl_switch_thumb_size:I = 0x7f070f42
 
-.field public static final miuix_color_grey_solid_40:I = 0x7f060784
+.field public static final mtrl_switch_track_height:I = 0x7f070f43
 
-.field public static final miuix_color_grey_solid_50:I = 0x7f060785
+.field public static final mtrl_switch_track_width:I = 0x7f070f44
 
-.field public static final miuix_color_grey_solid_60:I = 0x7f060786
+.field public static final mtrl_textinput_box_corner_radius_medium:I = 0x7f070f45
 
-.field public static final miuix_color_grey_solid_70:I = 0x7f060787
+.field public static final mtrl_textinput_box_corner_radius_small:I = 0x7f070f46
 
-.field public static final miuix_color_grey_solid_80:I = 0x7f060788
+.field public static final mtrl_textinput_box_label_cutout_padding:I = 0x7f070f47
 
-.field public static final miuix_color_grey_solid_90:I = 0x7f060789
+.field public static final mtrl_textinput_box_stroke_width_default:I = 0x7f070f48
 
-.field public static final miuix_color_lemonyellow_dark_level1:I = 0x7f06078a
+.field public static final mtrl_textinput_box_stroke_width_focused:I = 0x7f070f49
 
-.field public static final miuix_color_lemonyellow_light_level1:I = 0x7f06078b
+.field public static final mtrl_textinput_counter_margin_start:I = 0x7f070f4a
 
-.field public static final miuix_color_light_hovered_mask:I = 0x7f06078c
+.field public static final mtrl_textinput_end_icon_margin_start:I = 0x7f070f4b
 
-.field public static final miuix_color_light_pressed_mask:I = 0x7f06078d
+.field public static final mtrl_textinput_outline_box_expanded_padding:I = 0x7f070f4c
 
-.field public static final miuix_color_magenta_dark_level1:I = 0x7f06078e
+.field public static final mtrl_textinput_start_icon_margin_end:I = 0x7f070f4d
 
-.field public static final miuix_color_magenta_light_level1:I = 0x7f06078f
+.field public static final mtrl_toolbar_default_height:I = 0x7f070f4e
 
-.field public static final miuix_color_orange_dark_level1:I = 0x7f060790
+.field public static final mtrl_tooltip_arrowSize:I = 0x7f070f4f
 
-.field public static final miuix_color_orange_dark_level2:I = 0x7f060791
+.field public static final mtrl_tooltip_cornerSize:I = 0x7f070f50
 
-.field public static final miuix_color_orange_dark_level3:I = 0x7f060792
+.field public static final mtrl_tooltip_minHeight:I = 0x7f070f51
 
-.field public static final miuix_color_orange_dark_primary_default:I = 0x7f060793
+.field public static final mtrl_tooltip_minWidth:I = 0x7f070f52
 
-.field public static final miuix_color_orange_dark_primary_disable:I = 0x7f060794
+.field public static final mtrl_tooltip_padding:I = 0x7f070f53
 
-.field public static final miuix_color_orange_dark_primary_hover:I = 0x7f060795
+.field public static final mtrl_transition_shared_axis_slide_distance:I = 0x7f070f54
 
-.field public static final miuix_color_orange_dark_primary_pressed:I = 0x7f060796
+.field public static final notification_action_icon_size:I = 0x7f070f90
 
-.field public static final miuix_color_orange_dark_secondary_default:I = 0x7f060797
+.field public static final notification_action_text_size:I = 0x7f070f91
 
-.field public static final miuix_color_orange_dark_secondary_disable:I = 0x7f060798
+.field public static final notification_big_circle_margin:I = 0x7f070f92
 
-.field public static final miuix_color_orange_dark_secondary_hover:I = 0x7f060799
+.field public static final notification_content_margin_start:I = 0x7f070f93
 
-.field public static final miuix_color_orange_dark_secondary_pressed:I = 0x7f06079a
+.field public static final notification_large_icon_height:I = 0x7f070f94
 
-.field public static final miuix_color_orange_dark_solid_level1:I = 0x7f06079b
+.field public static final notification_large_icon_width:I = 0x7f070f95
 
-.field public static final miuix_color_orange_dark_solid_level2:I = 0x7f06079c
+.field public static final notification_main_column_padding_top:I = 0x7f070f96
 
-.field public static final miuix_color_orange_dark_solid_level3:I = 0x7f06079d
+.field public static final notification_media_narrow_margin:I = 0x7f070f97
 
-.field public static final miuix_color_orange_light_level1:I = 0x7f06079e
+.field public static final notification_right_icon_size:I = 0x7f070f98
 
-.field public static final miuix_color_orange_light_level2:I = 0x7f06079f
+.field public static final notification_right_side_padding_top:I = 0x7f070f99
 
-.field public static final miuix_color_orange_light_level3:I = 0x7f0607a0
+.field public static final notification_small_icon_background_padding:I = 0x7f070f9a
 
-.field public static final miuix_color_orange_light_primary_default:I = 0x7f0607a1
+.field public static final notification_small_icon_size_as_large:I = 0x7f070f9b
 
-.field public static final miuix_color_orange_light_primary_disable:I = 0x7f0607a2
+.field public static final notification_subtext_size:I = 0x7f070f9c
 
-.field public static final miuix_color_orange_light_primary_hover:I = 0x7f0607a3
+.field public static final notification_top_pad:I = 0x7f070f9d
 
-.field public static final miuix_color_orange_light_primary_pressed:I = 0x7f0607a4
+.field public static final notification_top_pad_large_text:I = 0x7f070f9e
 
-.field public static final miuix_color_orange_light_secondary_default:I = 0x7f0607a5
+.field public static final portrait_mode_check_group_margin_top:I = 0x7f071102
 
-.field public static final miuix_color_orange_light_secondary_disable:I = 0x7f0607a6
+.field public static final portrait_mode_hint_title_max_width:I = 0x7f071103
 
-.field public static final miuix_color_orange_light_secondary_hover:I = 0x7f0607a7
+.field public static final portrait_mode_item_image_height:I = 0x7f071104
 
-.field public static final miuix_color_orange_light_secondary_pressed:I = 0x7f0607a8
+.field public static final portrait_mode_item_image_padding:I = 0x7f071105
 
-.field public static final miuix_color_orange_light_solid_level1:I = 0x7f0607a9
+.field public static final portrait_mode_item_image_width:I = 0x7f071106
 
-.field public static final miuix_color_orange_light_solid_level2:I = 0x7f0607aa
+.field public static final portrait_mode_item_padding:I = 0x7f071107
 
-.field public static final miuix_color_orange_light_solid_level3:I = 0x7f0607ab
+.field public static final portrait_mode_item_title_margin_bottom:I = 0x7f071108
 
-.field public static final miuix_color_orange_solid_10:I = 0x7f0607ac
+.field public static final portrait_mode_item_title_margin_top:I = 0x7f071109
 
-.field public static final miuix_color_orange_solid_100:I = 0x7f0607ad
+.field public static final portrait_mode_item_title_margin_top2:I = 0x7f07110a
 
-.field public static final miuix_color_orange_solid_20:I = 0x7f0607ae
+.field public static final preference_custom_sound_item_lottie_size:I = 0x7f071116
 
-.field public static final miuix_color_orange_solid_30:I = 0x7f0607af
+.field public static final preference_dropdown_padding_start:I = 0x7f071117
 
-.field public static final miuix_color_orange_solid_40:I = 0x7f0607b0
+.field public static final preference_icon_minWidth:I = 0x7f071118
 
-.field public static final miuix_color_orange_solid_50:I = 0x7f0607b1
+.field public static final preference_seekbar_padding_horizontal:I = 0x7f071121
 
-.field public static final miuix_color_orange_solid_60:I = 0x7f0607b2
+.field public static final preference_seekbar_padding_vertical:I = 0x7f071122
 
-.field public static final miuix_color_orange_solid_70:I = 0x7f0607b3
+.field public static final preference_seekbar_value_minWidth:I = 0x7f071123
 
-.field public static final miuix_color_orange_solid_80:I = 0x7f0607b4
+.field public static final preferences_detail_width:I = 0x7f07113b
 
-.field public static final miuix_color_orange_solid_90:I = 0x7f0607b5
+.field public static final preferences_header_width:I = 0x7f07113c
 
-.field public static final miuix_color_pure_black:I = 0x7f0607b6
+.field public static final preview_edge_touch_slop:I = 0x7f071141
 
-.field public static final miuix_color_pure_white:I = 0x7f0607b7
+.field public static final preview_edge_touch_slop_small_screen:I = 0x7f071142
 
-.field public static final miuix_color_purple_dark_level1:I = 0x7f0607b8
+.field public static final seek_bar_timer_between_infinity_and_number_height_delta:I = 0x7f071227
 
-.field public static final miuix_color_purple_dark_level2:I = 0x7f0607b9
+.field public static final seek_bar_timer_circle_low_cv:I = 0x7f07122b
 
-.field public static final miuix_color_purple_dark_level3:I = 0x7f0607ba
+.field public static final seek_bar_timer_infinity_height:I = 0x7f07122d
 
-.field public static final miuix_color_purple_dark_primary_default:I = 0x7f0607bb
+.field public static final seek_bar_timer_infinity_width:I = 0x7f07122e
 
-.field public static final miuix_color_purple_dark_primary_disable:I = 0x7f0607bc
+.field public static final seek_bar_timer_inner_high_height:I = 0x7f07122f
 
-.field public static final miuix_color_purple_dark_primary_hover:I = 0x7f0607bd
+.field public static final seek_bar_timer_inner_low_height:I = 0x7f071231
 
-.field public static final miuix_color_purple_dark_primary_pressed:I = 0x7f0607be
+.field public static final seek_bar_timer_rl_seek_container_height:I = 0x7f071233
 
-.field public static final miuix_color_purple_dark_secondary_default:I = 0x7f0607bf
+.field public static final seek_bar_timer_rl_seek_scale:I = 0x7f071235
 
-.field public static final miuix_color_purple_dark_secondary_disable:I = 0x7f0607c0
+.field public static final slide_switch_button_back_ground:I = 0x7f0712a3
 
-.field public static final miuix_color_purple_dark_secondary_hover:I = 0x7f0607c1
+.field public static final sliding_button_border:I = 0x7f0712bf
 
-.field public static final miuix_color_purple_dark_secondary_pressed:I = 0x7f0607c2
+.field public static final softlight_capsule_switch_layout_height:I = 0x7f0712cc
 
-.field public static final miuix_color_purple_dark_solid_level1:I = 0x7f0607c3
+.field public static final softlight_capsule_switch_layout_top_margin:I = 0x7f0712ce
 
-.field public static final miuix_color_purple_dark_solid_level2:I = 0x7f0607c4
+.field public static final softlight_capsule_switch_layout_width:I = 0x7f0712cf
 
-.field public static final miuix_color_purple_dark_solid_level3:I = 0x7f0607c5
+.field public static final softlight_circle_button_bg_height:I = 0x7f0712d1
 
-.field public static final miuix_color_purple_light_level1:I = 0x7f0607c6
+.field public static final softlight_circle_button_text_margin_end:I = 0x7f0712d3
 
-.field public static final miuix_color_purple_light_level2:I = 0x7f0607c7
+.field public static final softlight_circle_button_text_margin_start:I = 0x7f0712d4
 
-.field public static final miuix_color_purple_light_level3:I = 0x7f0607c8
+.field public static final softlight_circle_button_text_maxlength:I = 0x7f0712d5
 
-.field public static final miuix_color_purple_light_primary_default:I = 0x7f0607c9
+.field public static final softlight_circle_button_text_minlength:I = 0x7f0712d6
 
-.field public static final miuix_color_purple_light_primary_disable:I = 0x7f0607ca
+.field public static final softlight_circle_button_text_size:I = 0x7f0712d7
 
-.field public static final miuix_color_purple_light_primary_hover:I = 0x7f0607cb
+.field public static final split_action_bar_overlay_height:I = 0x7f0712e3
 
-.field public static final miuix_color_purple_light_primary_pressed:I = 0x7f0607cc
+.field public static final subtitle_Sound_WaveView_height:I = 0x7f071326
 
-.field public static final miuix_color_purple_light_secondary_default:I = 0x7f0607cd
+.field public static final subtitle_Sound_WaveView_width:I = 0x7f071327
 
-.field public static final miuix_color_purple_light_secondary_disable:I = 0x7f0607ce
+.field public static final subtitle_cinematic_aspect_ratio_margin:I = 0x7f071328
 
-.field public static final miuix_color_purple_light_secondary_hover:I = 0x7f0607cf
+.field public static final subtitle_landscape_margin:I = 0x7f071329
 
-.field public static final miuix_color_purple_light_secondary_pressed:I = 0x7f0607d0
+.field public static final subtitle_layout_width:I = 0x7f07132a
 
-.field public static final miuix_color_purple_light_solid_level1:I = 0x7f0607d1
+.field public static final subtitle_sound_margin_distance:I = 0x7f07132b
 
-.field public static final miuix_color_purple_light_solid_level2:I = 0x7f0607d2
+.field public static final subtitle_text_margin_distance:I = 0x7f07132c
 
-.field public static final miuix_color_purple_light_solid_level3:I = 0x7f0607d3
+.field public static final subtitle_text_size:I = 0x7f07132d
 
-.field public static final miuix_color_purple_solid_10:I = 0x7f0607d4
+.field public static final subtitle_vertical_laptop_margin:I = 0x7f07132e
 
-.field public static final miuix_color_purple_solid_100:I = 0x7f0607d5
+.field public static final subtitle_vertical_margin:I = 0x7f07132f
 
-.field public static final miuix_color_purple_solid_20:I = 0x7f0607d6
+.field public static final subtitle_vertical_normal_margin:I = 0x7f071330
 
-.field public static final miuix_color_purple_solid_30:I = 0x7f0607d7
+.field public static final subtitle_view_width:I = 0x7f071331
 
-.field public static final miuix_color_purple_solid_40:I = 0x7f0607d8
+.field public static final timer_menu_csb_count_margin_hor:I = 0x7f071374
 
-.field public static final miuix_color_purple_solid_50:I = 0x7f0607d9
+.field public static final timer_menu_csb_slide_inner_radius:I = 0x7f071377
 
-.field public static final miuix_color_purple_solid_60:I = 0x7f0607da
+.field public static final timer_menu_csb_slide_margin_top:I = 0x7f071378
 
-.field public static final miuix_color_purple_solid_70:I = 0x7f0607db
+.field public static final toast_top_tip_corners_radius:I = 0x7f07139f
 
-.field public static final miuix_color_purple_solid_80:I = 0x7f0607dc
+.field public static final toast_top_tip_shape_height:I = 0x7f0713a2
 
-.field public static final miuix_color_purple_solid_90:I = 0x7f0607dd
+.field public static final toast_top_tip_shape_padding_left_right:I = 0x7f0713a4
 
-.field public static final miuix_color_red_dark_level1:I = 0x7f0607de
+.field public static final tooltip_corner_radius:I = 0x7f0713a6
 
-.field public static final miuix_color_red_dark_level2:I = 0x7f0607df
+.field public static final tooltip_horizontal_padding:I = 0x7f0713a7
 
-.field public static final miuix_color_red_dark_level3:I = 0x7f0607e0
+.field public static final tooltip_margin:I = 0x7f0713a8
 
-.field public static final miuix_color_red_dark_primary_default:I = 0x7f0607e1
+.field public static final tooltip_precise_anchor_extra_offset:I = 0x7f0713a9
 
-.field public static final miuix_color_red_dark_primary_disable:I = 0x7f0607e2
+.field public static final tooltip_precise_anchor_threshold:I = 0x7f0713aa
 
-.field public static final miuix_color_red_dark_primary_hover:I = 0x7f0607e3
+.field public static final tooltip_vertical_padding:I = 0x7f0713ab
 
-.field public static final miuix_color_red_dark_primary_pressed:I = 0x7f0607e4
+.field public static final tooltip_y_offset_non_touch:I = 0x7f0713ac
 
-.field public static final miuix_color_red_dark_secondary_default:I = 0x7f0607e5
+.field public static final tooltip_y_offset_touch:I = 0x7f0713ad
 
-.field public static final miuix_color_red_dark_secondary_disable:I = 0x7f0607e6
+.field public static final top_bar_item_size_mm:I = 0x7f0713c6
 
-.field public static final miuix_color_red_dark_secondary_hover:I = 0x7f0607e7
+.field public static final top_menu_item_height:I = 0x7f071422
 
-.field public static final miuix_color_red_dark_secondary_pressed:I = 0x7f0607e8
+.field public static final top_menu_item_imageview_size:I = 0x7f071427
 
-.field public static final miuix_color_red_dark_solid_level1:I = 0x7f0607e9
+.field public static final video_prompter_adjust_default_text_size:I = 0x7f0714ae
 
-.field public static final miuix_color_red_dark_solid_level2:I = 0x7f0607ea
+.field public static final word_photo_border_size:I = 0x7f07168b
 
-.field public static final miuix_color_red_dark_solid_level3:I = 0x7f0607eb
+.field public static final word_photo_size:I = 0x7f07168c
 
-.field public static final miuix_color_red_light_level1:I = 0x7f0607ec
+.field public static final zoom_ratio_dot_gap:I = 0x7f0716ad
 
-.field public static final miuix_color_red_light_level2:I = 0x7f0607ed
-
-.field public static final miuix_color_red_light_level3:I = 0x7f0607ee
-
-.field public static final miuix_color_red_light_primary_default:I = 0x7f0607ef
-
-.field public static final miuix_color_red_light_primary_disable:I = 0x7f0607f0
-
-.field public static final miuix_color_red_light_primary_hover:I = 0x7f0607f1
-
-.field public static final miuix_color_red_light_primary_pressed:I = 0x7f0607f2
-
-.field public static final miuix_color_red_light_secondary_default:I = 0x7f0607f3
-
-.field public static final miuix_color_red_light_secondary_disable:I = 0x7f0607f4
-
-.field public static final miuix_color_red_light_secondary_hover:I = 0x7f0607f5
-
-.field public static final miuix_color_red_light_secondary_pressed:I = 0x7f0607f6
-
-.field public static final miuix_color_red_light_solid_level1:I = 0x7f0607f7
-
-.field public static final miuix_color_red_light_solid_level2:I = 0x7f0607f8
-
-.field public static final miuix_color_red_light_solid_level3:I = 0x7f0607f9
-
-.field public static final miuix_color_red_solid_10:I = 0x7f0607fa
-
-.field public static final miuix_color_red_solid_100:I = 0x7f0607fb
-
-.field public static final miuix_color_red_solid_20:I = 0x7f0607fc
-
-.field public static final miuix_color_red_solid_30:I = 0x7f0607fd
-
-.field public static final miuix_color_red_solid_40:I = 0x7f0607fe
-
-.field public static final miuix_color_red_solid_50:I = 0x7f0607ff
-
-.field public static final miuix_color_red_solid_60:I = 0x7f060800
-
-.field public static final miuix_color_red_solid_70:I = 0x7f060801
-
-.field public static final miuix_color_red_solid_80:I = 0x7f060802
-
-.field public static final miuix_color_red_solid_90:I = 0x7f060803
-
-.field public static final miuix_color_skyblue_dark_level1:I = 0x7f060804
-
-.field public static final miuix_color_skyblue_light_level1:I = 0x7f060805
-
-.field public static final miuix_color_teal_solid_10:I = 0x7f060806
-
-.field public static final miuix_color_teal_solid_100:I = 0x7f060807
-
-.field public static final miuix_color_teal_solid_20:I = 0x7f060808
-
-.field public static final miuix_color_teal_solid_30:I = 0x7f060809
-
-.field public static final miuix_color_teal_solid_40:I = 0x7f06080a
-
-.field public static final miuix_color_teal_solid_50:I = 0x7f06080b
-
-.field public static final miuix_color_teal_solid_60:I = 0x7f06080c
-
-.field public static final miuix_color_teal_solid_70:I = 0x7f06080d
-
-.field public static final miuix_color_teal_solid_80:I = 0x7f06080e
-
-.field public static final miuix_color_teal_solid_90:I = 0x7f06080f
-
-.field public static final miuix_color_transparent:I = 0x7f060810
-
-.field public static final miuix_color_turquoise_dark_level1:I = 0x7f060811
-
-.field public static final miuix_color_turquoise_light_level1:I = 0x7f060812
-
-.field public static final miuix_color_violet_dark_level1:I = 0x7f060813
-
-.field public static final miuix_color_violet_light_level1:I = 0x7f060814
-
-.field public static final miuix_color_white_level1:I = 0x7f060815
-
-.field public static final miuix_color_white_level10:I = 0x7f060816
-
-.field public static final miuix_color_white_level1_1:I = 0x7f060817
-
-.field public static final miuix_color_white_level2:I = 0x7f060818
-
-.field public static final miuix_color_white_level3:I = 0x7f060819
-
-.field public static final miuix_color_white_level3_1:I = 0x7f06081a
-
-.field public static final miuix_color_white_level3_2:I = 0x7f06081b
-
-.field public static final miuix_color_white_level3_3:I = 0x7f06081c
-
-.field public static final miuix_color_white_level4:I = 0x7f06081d
-
-.field public static final miuix_color_white_level5:I = 0x7f06081e
-
-.field public static final miuix_color_white_level6:I = 0x7f06081f
-
-.field public static final miuix_color_white_level7:I = 0x7f060820
-
-.field public static final miuix_color_white_level8:I = 0x7f060821
-
-.field public static final miuix_color_white_level9:I = 0x7f060822
-
-.field public static final miuix_color_white_level9_1:I = 0x7f060823
-
-.field public static final miuix_color_white_solid_10:I = 0x7f060824
-
-.field public static final miuix_color_white_solid_100:I = 0x7f060825
-
-.field public static final miuix_color_white_solid_20:I = 0x7f060826
-
-.field public static final miuix_color_white_solid_25:I = 0x7f060827
-
-.field public static final miuix_color_white_solid_30:I = 0x7f060828
-
-.field public static final miuix_color_white_solid_40:I = 0x7f060829
-
-.field public static final miuix_color_white_solid_50:I = 0x7f06082a
-
-.field public static final miuix_color_white_solid_60:I = 0x7f06082b
-
-.field public static final miuix_color_white_solid_70:I = 0x7f06082c
-
-.field public static final miuix_color_white_solid_80:I = 0x7f06082d
-
-.field public static final miuix_color_white_solid_90:I = 0x7f06082e
-
-.field public static final miuix_color_yellow_dark_level1:I = 0x7f06082f
-
-.field public static final miuix_color_yellow_dark_level2:I = 0x7f060830
-
-.field public static final miuix_color_yellow_dark_level3:I = 0x7f060831
-
-.field public static final miuix_color_yellow_dark_primary_default:I = 0x7f060832
-
-.field public static final miuix_color_yellow_dark_primary_disable:I = 0x7f060833
-
-.field public static final miuix_color_yellow_dark_primary_hover:I = 0x7f060834
-
-.field public static final miuix_color_yellow_dark_primary_pressed:I = 0x7f060835
-
-.field public static final miuix_color_yellow_dark_secondary_default:I = 0x7f060836
-
-.field public static final miuix_color_yellow_dark_secondary_disable:I = 0x7f060837
-
-.field public static final miuix_color_yellow_dark_secondary_hover:I = 0x7f060838
-
-.field public static final miuix_color_yellow_dark_secondary_pressed:I = 0x7f060839
-
-.field public static final miuix_color_yellow_dark_solid_level1:I = 0x7f06083a
-
-.field public static final miuix_color_yellow_dark_solid_level2:I = 0x7f06083b
-
-.field public static final miuix_color_yellow_dark_solid_level3:I = 0x7f06083c
-
-.field public static final miuix_color_yellow_light_level1:I = 0x7f06083d
-
-.field public static final miuix_color_yellow_light_level2:I = 0x7f06083e
-
-.field public static final miuix_color_yellow_light_level3:I = 0x7f06083f
-
-.field public static final miuix_color_yellow_light_primary_default:I = 0x7f060840
-
-.field public static final miuix_color_yellow_light_primary_disable:I = 0x7f060841
-
-.field public static final miuix_color_yellow_light_primary_hover:I = 0x7f060842
-
-.field public static final miuix_color_yellow_light_primary_pressed:I = 0x7f060843
-
-.field public static final miuix_color_yellow_light_secondary_default:I = 0x7f060844
-
-.field public static final miuix_color_yellow_light_secondary_disable:I = 0x7f060845
-
-.field public static final miuix_color_yellow_light_secondary_hover:I = 0x7f060846
-
-.field public static final miuix_color_yellow_light_secondary_pressed:I = 0x7f060847
-
-.field public static final miuix_color_yellow_light_solid_level1:I = 0x7f060848
-
-.field public static final miuix_color_yellow_light_solid_level2:I = 0x7f060849
-
-.field public static final miuix_color_yellow_light_solid_level3:I = 0x7f06084a
-
-.field public static final miuix_color_yellow_solid_10:I = 0x7f06084b
-
-.field public static final miuix_color_yellow_solid_100:I = 0x7f06084c
-
-.field public static final miuix_color_yellow_solid_20:I = 0x7f06084d
-
-.field public static final miuix_color_yellow_solid_30:I = 0x7f06084e
-
-.field public static final miuix_color_yellow_solid_40:I = 0x7f06084f
-
-.field public static final miuix_color_yellow_solid_50:I = 0x7f060850
-
-.field public static final miuix_color_yellow_solid_60:I = 0x7f060851
-
-.field public static final miuix_color_yellow_solid_70:I = 0x7f060852
-
-.field public static final miuix_color_yellow_solid_80:I = 0x7f060853
-
-.field public static final miuix_color_yellow_solid_90:I = 0x7f060854
-
-.field public static final miuix_default_card_drawable_color_dark:I = 0x7f060858
-
-.field public static final miuix_default_card_drawable_color_light:I = 0x7f060859
-
-.field public static final miuix_default_card_drawable_color_tint_dark:I = 0x7f06085a
-
-.field public static final miuix_default_card_drawable_color_tint_light:I = 0x7f06085b
-
-.field public static final miuix_default_card_drawable_press_fg_color_dark:I = 0x7f06085c
-
-.field public static final miuix_default_card_drawable_press_fg_color_light:I = 0x7f06085d
-
-.field public static final miuix_default_card_fg_color_dark:I = 0x7f06085e
-
-.field public static final miuix_default_card_fg_color_light:I = 0x7f06085f
-
-.field public static final miuix_default_color_action_icon_tint_dark:I = 0x7f060860
-
-.field public static final miuix_default_color_action_icon_tint_light:I = 0x7f060861
-
-.field public static final miuix_default_color_caution_container_dark:I = 0x7f060862
-
-.field public static final miuix_default_color_caution_container_light:I = 0x7f060863
-
-.field public static final miuix_default_color_caution_dark:I = 0x7f060864
-
-.field public static final miuix_default_color_caution_light:I = 0x7f060865
-
-.field public static final miuix_default_color_container_list_dark:I = 0x7f060866
-
-.field public static final miuix_default_color_container_list_light:I = 0x7f060867
-
-.field public static final miuix_default_color_container_list_solid_dark:I = 0x7f060868
-
-.field public static final miuix_default_color_container_list_solid_light:I = 0x7f060869
-
-.field public static final miuix_default_color_container_notice_bar_dark:I = 0x7f06086a
-
-.field public static final miuix_default_color_container_notice_bar_light:I = 0x7f06086b
-
-.field public static final miuix_default_color_error_container_dark:I = 0x7f06086c
-
-.field public static final miuix_default_color_error_container_light:I = 0x7f06086d
-
-.field public static final miuix_default_color_error_dark:I = 0x7f06086e
-
-.field public static final miuix_default_color_error_light:I = 0x7f06086f
-
-.field public static final miuix_default_color_mask_dark:I = 0x7f060870
-
-.field public static final miuix_default_color_mask_light:I = 0x7f060871
-
-.field public static final miuix_default_color_mask_menu_dark:I = 0x7f060872
-
-.field public static final miuix_default_color_mask_menu_light:I = 0x7f060873
-
-.field public static final miuix_default_color_on_caution_dark:I = 0x7f060874
-
-.field public static final miuix_default_color_on_caution_light:I = 0x7f060875
-
-.field public static final miuix_default_color_on_error_dark:I = 0x7f060876
-
-.field public static final miuix_default_color_on_error_light:I = 0x7f060877
-
-.field public static final miuix_default_color_on_primary_dark:I = 0x7f060878
-
-.field public static final miuix_default_color_on_primary_light:I = 0x7f060879
-
-.field public static final miuix_default_color_on_secondary_dark:I = 0x7f06087a
-
-.field public static final miuix_default_color_on_secondary_light:I = 0x7f06087b
-
-.field public static final miuix_default_color_on_surface_dark:I = 0x7f06087c
-
-.field public static final miuix_default_color_on_surface_empty_state_dark:I = 0x7f06087d
-
-.field public static final miuix_default_color_on_surface_empty_state_light:I = 0x7f06087e
-
-.field public static final miuix_default_color_on_surface_light:I = 0x7f06087f
-
-.field public static final miuix_default_color_on_surface_octonary_dark:I = 0x7f060880
-
-.field public static final miuix_default_color_on_surface_octonary_light:I = 0x7f060881
-
-.field public static final miuix_default_color_on_surface_quaternary_dark:I = 0x7f060882
-
-.field public static final miuix_default_color_on_surface_quaternary_light:I = 0x7f060883
-
-.field public static final miuix_default_color_on_surface_secondary_dark:I = 0x7f060884
-
-.field public static final miuix_default_color_on_surface_secondary_light:I = 0x7f060885
-
-.field public static final miuix_default_color_on_surface_tertiary_dark:I = 0x7f060886
-
-.field public static final miuix_default_color_on_surface_tertiary_light:I = 0x7f060887
-
-.field public static final miuix_default_color_on_tertiary_dark:I = 0x7f060888
-
-.field public static final miuix_default_color_on_tertiary_light:I = 0x7f060889
-
-.field public static final miuix_default_color_outline_dark:I = 0x7f06088a
-
-.field public static final miuix_default_color_outline_light:I = 0x7f06088b
-
-.field public static final miuix_default_color_primary_dark:I = 0x7f06088c
-
-.field public static final miuix_default_color_primary_light:I = 0x7f06088d
-
-.field public static final miuix_default_color_secondary_dark:I = 0x7f06088e
-
-.field public static final miuix_default_color_secondary_light:I = 0x7f06088f
-
-.field public static final miuix_default_color_surface_container_dark:I = 0x7f060890
-
-.field public static final miuix_default_color_surface_container_high_dark:I = 0x7f060891
-
-.field public static final miuix_default_color_surface_container_high_light:I = 0x7f060892
-
-.field public static final miuix_default_color_surface_container_light:I = 0x7f060893
-
-.field public static final miuix_default_color_surface_container_list_dark:I = 0x7f060894
-
-.field public static final miuix_default_color_surface_container_list_light:I = 0x7f060895
-
-.field public static final miuix_default_color_surface_container_list_solid_dark:I = 0x7f060896
-
-.field public static final miuix_default_color_surface_container_list_solid_light:I = 0x7f060897
-
-.field public static final miuix_default_color_surface_container_low_dark:I = 0x7f060898
-
-.field public static final miuix_default_color_surface_container_low_light:I = 0x7f060899
-
-.field public static final miuix_default_color_surface_container_medium_dark:I = 0x7f06089a
-
-.field public static final miuix_default_color_surface_container_medium_light:I = 0x7f06089b
-
-.field public static final miuix_default_color_surface_dark:I = 0x7f06089c
-
-.field public static final miuix_default_color_surface_high_dark:I = 0x7f06089d
-
-.field public static final miuix_default_color_surface_high_light:I = 0x7f06089e
-
-.field public static final miuix_default_color_surface_highest_dark:I = 0x7f06089f
-
-.field public static final miuix_default_color_surface_highest_light:I = 0x7f0608a0
-
-.field public static final miuix_default_color_surface_light:I = 0x7f0608a1
-
-.field public static final miuix_default_color_surface_low_dark:I = 0x7f0608a2
-
-.field public static final miuix_default_color_surface_low_light:I = 0x7f0608a3
-
-.field public static final miuix_default_color_surface_medium_dark:I = 0x7f0608a4
-
-.field public static final miuix_default_color_surface_medium_light:I = 0x7f0608a5
-
-.field public static final miuix_default_color_surface_notice_bar_dark:I = 0x7f0608a6
-
-.field public static final miuix_default_color_surface_notice_bar_light:I = 0x7f0608a7
-
-.field public static final miuix_default_color_surface_popwindow_dark:I = 0x7f0608a8
-
-.field public static final miuix_default_color_surface_popwindow_light:I = 0x7f0608a9
-
-.field public static final miuix_default_color_tertiary_dark:I = 0x7f0608aa
-
-.field public static final miuix_default_color_tertiary_light:I = 0x7f0608ab
-
-.field public static final miuix_folme_color_blink_tint:I = 0x7f0608ac
-
-.field public static final miuix_folme_color_hover_tint:I = 0x7f0608ad
-
-.field public static final miuix_folme_color_hover_tint_dark:I = 0x7f0608ae
-
-.field public static final miuix_folme_color_hover_tint_light:I = 0x7f0608af
-
-.field public static final miuix_folme_color_touch_tint:I = 0x7f0608b0
-
-.field public static final miuix_folme_color_touch_tint_dark:I = 0x7f0608b1
-
-.field public static final miuix_folme_color_touch_tint_dark_p1:I = 0x7f0608b2
-
-.field public static final miuix_folme_color_touch_tint_dark_p2:I = 0x7f0608b3
-
-.field public static final miuix_folme_color_touch_tint_dark_p3:I = 0x7f0608b4
-
-.field public static final miuix_folme_color_touch_tint_light:I = 0x7f0608b5
-
-.field public static final miuix_folme_color_touch_tint_light_p1:I = 0x7f0608b6
-
-.field public static final miuix_folme_color_touch_tint_light_p2:I = 0x7f0608b7
-
-.field public static final miuix_folme_color_touch_tint_light_p3:I = 0x7f0608b8
-
-.field public static final miuix_navigator_filter_sort_tab_view2_tint_dark:I = 0x7f0608b9
-
-.field public static final miuix_navigator_filter_sort_tab_view2_tint_light:I = 0x7f0608ba
-
-.field public static final miuix_picker_datetime_text_color:I = 0x7f0608bb
-
-.field public static final miuix_picker_view_color:I = 0x7f0608bc
-
-.field public static final miuix_preference_arrow_right_disable_stroke_color:I = 0x7f0608bd
-
-.field public static final miuix_preference_arrow_right_normal_stroke_color:I = 0x7f0608be
-
-.field public static final miuix_preference_arrow_right_pressed_stroke_color:I = 0x7f0608bf
-
-.field public static final miuix_preference_arrow_right_stroke_color:I = 0x7f0608c0
-
-.field public static final miuix_preference_btn_radio_arrow_color_dark:I = 0x7f0608c1
-
-.field public static final miuix_preference_btn_radio_arrow_color_light:I = 0x7f0608c2
-
-.field public static final miuix_preference_card_group_background_color_dark:I = 0x7f0608c3
-
-.field public static final miuix_preference_card_group_background_color_light:I = 0x7f0608c4
-
-.field public static final miuix_preference_category_text_color_dark:I = 0x7f0608c5
-
-.field public static final miuix_preference_category_text_color_light:I = 0x7f0608c6
-
-.field public static final miuix_preference_checkable_item_fill_color_checked_dark:I = 0x7f0608c7
-
-.field public static final miuix_preference_checkable_item_fill_color_checked_light:I = 0x7f0608c8
-
-.field public static final miuix_preference_checkable_item_fill_color_normal_dark:I = 0x7f0608c9
-
-.field public static final miuix_preference_checkable_item_fill_color_normal_light:I = 0x7f0608ca
-
-.field public static final miuix_preference_checkable_item_two_state_color_pressed_checked_dark:I = 0x7f0608cb
-
-.field public static final miuix_preference_checkable_item_two_state_color_pressed_checked_light:I = 0x7f0608cc
-
-.field public static final miuix_preference_checkable_item_two_state_color_pressed_dark:I = 0x7f0608cd
-
-.field public static final miuix_preference_checkable_item_two_state_color_pressed_light:I = 0x7f0608ce
-
-.field public static final miuix_preference_comment_text_color_dark:I = 0x7f0608cf
-
-.field public static final miuix_preference_comment_text_color_light:I = 0x7f0608d0
-
-.field public static final miuix_preference_connect_bg_connected_color:I = 0x7f0608d1
-
-.field public static final miuix_preference_connect_bg_connected_color_dark:I = 0x7f0608d2
-
-.field public static final miuix_preference_connect_bg_connected_color_light:I = 0x7f0608d3
-
-.field public static final miuix_preference_connect_bg_disconnected_color:I = 0x7f0608d4
-
-.field public static final miuix_preference_connect_bg_disconnected_color_dark:I = 0x7f0608d5
-
-.field public static final miuix_preference_connect_bg_disconnected_color_light:I = 0x7f0608d6
-
-.field public static final miuix_preference_connect_icon_color:I = 0x7f0608d7
-
-.field public static final miuix_preference_connect_icon_connected_color:I = 0x7f0608d8
-
-.field public static final miuix_preference_connect_icon_disconnected_color:I = 0x7f0608d9
-
-.field public static final miuix_preference_connect_icon_disconnected_color_dark:I = 0x7f0608da
-
-.field public static final miuix_preference_connect_icon_disconnected_color_light:I = 0x7f0608db
-
-.field public static final miuix_preference_connect_summary_color:I = 0x7f0608dc
-
-.field public static final miuix_preference_connect_summary_connected_color:I = 0x7f0608dd
-
-.field public static final miuix_preference_connect_summary_disconnected_color:I = 0x7f0608de
-
-.field public static final miuix_preference_connect_summary_disconnected_color_dark:I = 0x7f0608df
-
-.field public static final miuix_preference_connect_summary_disconnected_color_light:I = 0x7f0608e0
-
-.field public static final miuix_preference_connect_title_color:I = 0x7f0608e1
-
-.field public static final miuix_preference_connect_title_connected_color:I = 0x7f0608e2
-
-.field public static final miuix_preference_connect_title_disconnected_color:I = 0x7f0608e3
-
-.field public static final miuix_preference_connect_title_disconnected_color_dark:I = 0x7f0608e4
-
-.field public static final miuix_preference_connect_title_disconnected_color_light:I = 0x7f0608e5
-
-.field public static final miuix_preference_divider_solid_color_dark:I = 0x7f0608e6
-
-.field public static final miuix_preference_divider_solid_color_light:I = 0x7f0608e7
-
-.field public static final miuix_preference_first_last_divider_line_dark:I = 0x7f0608e8
-
-.field public static final miuix_preference_first_last_divider_line_light:I = 0x7f0608e9
-
-.field public static final miuix_preference_item_tint_color_dark:I = 0x7f0608ea
-
-.field public static final miuix_preference_item_tint_color_light:I = 0x7f0608eb
-
-.field public static final miuix_preference_list_item_bg_color_dark:I = 0x7f0608ec
-
-.field public static final miuix_preference_list_item_bg_color_light:I = 0x7f0608ed
-
-.field public static final miuix_preference_list_item_bg_color_selected:I = 0x7f0608ee
-
-.field public static final miuix_preference_list_item_two_state_bg_color:I = 0x7f0608ef
-
-.field public static final miuix_preference_list_item_two_state_bg_color_pressed:I = 0x7f0608f0
-
-.field public static final miuix_preference_navigation_item_hovered_color_dark:I = 0x7f0608f1
-
-.field public static final miuix_preference_navigation_item_hovered_color_light:I = 0x7f0608f2
-
-.field public static final miuix_preference_navigation_item_pressed_color_dark:I = 0x7f0608f3
-
-.field public static final miuix_preference_navigation_item_pressed_color_light:I = 0x7f0608f4
-
-.field public static final miuix_preference_navigation_item_selected_color_dark:I = 0x7f0608f5
-
-.field public static final miuix_preference_navigation_item_selected_color_light:I = 0x7f0608f6
-
-.field public static final miuix_preference_primary_checkable_text_dark:I = 0x7f0608f7
-
-.field public static final miuix_preference_primary_checkable_text_light:I = 0x7f0608f8
-
-.field public static final miuix_preference_primary_text_color_dark:I = 0x7f0608f9
-
-.field public static final miuix_preference_primary_text_color_disable_dark:I = 0x7f0608fa
-
-.field public static final miuix_preference_primary_text_color_disable_light:I = 0x7f0608fb
-
-.field public static final miuix_preference_primary_text_color_light:I = 0x7f0608fc
-
-.field public static final miuix_preference_primary_text_dark:I = 0x7f0608fd
-
-.field public static final miuix_preference_primary_text_light:I = 0x7f0608fe
-
-.field public static final miuix_preference_right_text_color_dark:I = 0x7f0608ff
-
-.field public static final miuix_preference_right_text_color_disable_dark:I = 0x7f060900
-
-.field public static final miuix_preference_right_text_color_disable_light:I = 0x7f060901
-
-.field public static final miuix_preference_right_text_color_light:I = 0x7f060902
-
-.field public static final miuix_preference_right_text_color_normal_dark:I = 0x7f060903
-
-.field public static final miuix_preference_right_text_color_normal_light:I = 0x7f060904
-
-.field public static final miuix_preference_secondary_checkable_text_dark:I = 0x7f060905
-
-.field public static final miuix_preference_secondary_checkable_text_light:I = 0x7f060906
-
-.field public static final miuix_preference_secondary_text_color_checked_dark:I = 0x7f060907
-
-.field public static final miuix_preference_secondary_text_color_checked_light:I = 0x7f060908
-
-.field public static final miuix_preference_secondary_text_color_dark:I = 0x7f060909
-
-.field public static final miuix_preference_secondary_text_color_disable_dark:I = 0x7f06090a
-
-.field public static final miuix_preference_secondary_text_color_disable_light:I = 0x7f06090b
-
-.field public static final miuix_preference_secondary_text_color_light:I = 0x7f06090c
-
-.field public static final miuix_preference_secondary_text_dark:I = 0x7f06090d
-
-.field public static final miuix_preference_secondary_text_light:I = 0x7f06090e
-
-.field public static final miuix_preference_selectable_item_fill_color_selected_dark:I = 0x7f06090f
-
-.field public static final miuix_preference_selectable_item_fill_color_selected_light:I = 0x7f060910
-
-.field public static final miuix_recyclerview_card_group_background_dark:I = 0x7f060911
-
-.field public static final miuix_recyclerview_card_group_background_light:I = 0x7f060912
-
-.field public static final miuix_recyclerview_card_item_drag_background:I = 0x7f060913
-
-.field public static final miuix_recyclerview_card_item_drag_background_dark:I = 0x7f060914
-
-.field public static final miuix_recyclerview_card_item_drag_background_light:I = 0x7f060915
-
-.field public static final miuix_recyclerview_card_item_drag_shadow_background_dark:I = 0x7f060916
-
-.field public static final miuix_recyclerview_card_item_drag_shadow_background_light:I = 0x7f060917
-
-.field public static final miuix_recyclerview_card_item_hovered_mask_dark:I = 0x7f060918
-
-.field public static final miuix_recyclerview_card_item_hovered_mask_light:I = 0x7f060919
-
-.field public static final miuix_recyclerview_card_item_press_fg_color_dark:I = 0x7f06091a
-
-.field public static final miuix_recyclerview_card_item_press_fg_color_light:I = 0x7f06091b
-
-.field public static final miuix_recyclerview_card_item_pressed_mask_dark:I = 0x7f06091c
-
-.field public static final miuix_recyclerview_card_item_pressed_mask_light:I = 0x7f06091d
-
-.field public static final miuix_recyclerview_card_tint_color_dark:I = 0x7f06091e
-
-.field public static final miuix_recyclerview_card_tint_color_light:I = 0x7f06091f
-
-.field public static final miuix_recyclerview_card_transparent:I = 0x7f060920
-
-.field public static final miuix_sbl_black:I = 0x7f060921
-
-.field public static final miuix_sbl_loading_light:I = 0x7f060922
-
-.field public static final miuix_sbl_locked_blue:I = 0x7f060923
-
-.field public static final miuix_sbl_locked_gray:I = 0x7f060924
-
-.field public static final miuix_sbl_locked_text_blue:I = 0x7f060925
-
-.field public static final miuix_sbl_locked_text_gray:I = 0x7f060926
-
-.field public static final miuix_sbl_transparent:I = 0x7f060927
-
-.field public static final miuix_sbl_white:I = 0x7f060928
-
-.field public static final miuix_state_Image_color_dark:I = 0x7f060929
-
-.field public static final miuix_state_Image_color_light:I = 0x7f06092a
-
-.field public static final mtrl_btn_bg_color_selector:I = 0x7f06095f
-
-.field public static final mtrl_btn_ripple_color:I = 0x7f060960
-
-.field public static final mtrl_btn_stroke_color_selector:I = 0x7f060961
-
-.field public static final mtrl_btn_text_btn_bg_color_selector:I = 0x7f060962
-
-.field public static final mtrl_btn_text_btn_ripple_color:I = 0x7f060963
-
-.field public static final mtrl_btn_text_color_disabled:I = 0x7f060964
-
-.field public static final mtrl_btn_text_color_selector:I = 0x7f060965
-
-.field public static final mtrl_btn_transparent_bg_color:I = 0x7f060966
-
-.field public static final mtrl_calendar_item_stroke_color:I = 0x7f060967
-
-.field public static final mtrl_calendar_selected_range:I = 0x7f060968
-
-.field public static final mtrl_card_view_foreground:I = 0x7f060969
-
-.field public static final mtrl_card_view_ripple:I = 0x7f06096a
-
-.field public static final mtrl_chip_background_color:I = 0x7f06096b
-
-.field public static final mtrl_chip_close_icon_tint:I = 0x7f06096c
-
-.field public static final mtrl_chip_surface_color:I = 0x7f06096d
-
-.field public static final mtrl_chip_text_color:I = 0x7f06096e
-
-.field public static final mtrl_choice_chip_background_color:I = 0x7f06096f
-
-.field public static final mtrl_choice_chip_ripple_color:I = 0x7f060970
-
-.field public static final mtrl_choice_chip_text_color:I = 0x7f060971
-
-.field public static final mtrl_error:I = 0x7f060972
-
-.field public static final mtrl_fab_bg_color_selector:I = 0x7f060973
-
-.field public static final mtrl_fab_icon_text_color_selector:I = 0x7f060974
-
-.field public static final mtrl_fab_ripple_color:I = 0x7f060975
-
-.field public static final mtrl_filled_background_color:I = 0x7f060976
-
-.field public static final mtrl_filled_icon_tint:I = 0x7f060977
-
-.field public static final mtrl_filled_stroke_color:I = 0x7f060978
-
-.field public static final mtrl_indicator_text_color:I = 0x7f060979
-
-.field public static final mtrl_navigation_bar_colored_item_tint:I = 0x7f06097a
-
-.field public static final mtrl_navigation_bar_colored_ripple_color:I = 0x7f06097b
-
-.field public static final mtrl_navigation_bar_item_tint:I = 0x7f06097c
-
-.field public static final mtrl_navigation_bar_ripple_color:I = 0x7f06097d
-
-.field public static final mtrl_navigation_item_background_color:I = 0x7f06097e
-
-.field public static final mtrl_navigation_item_icon_tint:I = 0x7f06097f
-
-.field public static final mtrl_navigation_item_text_color:I = 0x7f060980
-
-.field public static final mtrl_on_primary_text_btn_text_color_selector:I = 0x7f060981
-
-.field public static final mtrl_on_surface_ripple_color:I = 0x7f060982
-
-.field public static final mtrl_outlined_icon_tint:I = 0x7f060983
-
-.field public static final mtrl_outlined_stroke_color:I = 0x7f060984
-
-.field public static final mtrl_popupmenu_overlay_color:I = 0x7f060985
-
-.field public static final mtrl_scrim_color:I = 0x7f060986
-
-.field public static final mtrl_switch_thumb_icon_tint:I = 0x7f060987
-
-.field public static final mtrl_switch_thumb_tint:I = 0x7f060988
-
-.field public static final mtrl_switch_track_decoration_tint:I = 0x7f060989
-
-.field public static final mtrl_switch_track_tint:I = 0x7f06098a
-
-.field public static final mtrl_tabs_colored_ripple_color:I = 0x7f06098b
-
-.field public static final mtrl_tabs_icon_color_selector:I = 0x7f06098c
-
-.field public static final mtrl_tabs_icon_color_selector_colored:I = 0x7f06098d
-
-.field public static final mtrl_tabs_legacy_text_color_selector:I = 0x7f06098e
-
-.field public static final mtrl_tabs_ripple_color:I = 0x7f06098f
-
-.field public static final mtrl_text_btn_text_color_selector:I = 0x7f060990
-
-.field public static final mtrl_textinput_default_box_stroke_color:I = 0x7f060991
-
-.field public static final mtrl_textinput_disabled_color:I = 0x7f060992
-
-.field public static final mtrl_textinput_filled_box_default_background_color:I = 0x7f060993
-
-.field public static final mtrl_textinput_focused_box_stroke_color:I = 0x7f060994
-
-.field public static final mtrl_textinput_hovered_box_stroke_color:I = 0x7f060995
-
-.field public static final notification_action_color_filter:I = 0x7f06099e
-
-.field public static final notification_icon_bg_color:I = 0x7f06099f
-
-.field public static final ocr_content_highlight_color:I = 0x7f0609a1
-
-.field public static final ocr_region_color:I = 0x7f0609a2
-
-.field public static final ocr_region_shadow_color:I = 0x7f0609a3
-
-.field public static final ocr_transition_background_color:I = 0x7f0609a4
-
-.field public static final popup_title_color:I = 0x7f0609bb
-
-.field public static final preference_fallback_accent_color:I = 0x7f0609c0
-
-.field public static final primary_blue_light:I = 0x7f0609df
-
-.field public static final primary_dark_material_dark:I = 0x7f0609e0
-
-.field public static final primary_dark_material_light:I = 0x7f0609e1
-
-.field public static final primary_material_dark:I = 0x7f0609e2
-
-.field public static final primary_material_light:I = 0x7f0609e3
-
-.field public static final primary_text_default_material_dark:I = 0x7f0609e5
-
-.field public static final primary_text_default_material_light:I = 0x7f0609e6
-
-.field public static final primary_text_disabled_material_dark:I = 0x7f0609e7
-
-.field public static final primary_text_disabled_material_light:I = 0x7f0609e8
-
-.field public static final recom_top_tip_bg_color:I = 0x7f0609ee
-
-.field public static final ripple_material_dark:I = 0x7f0609f9
-
-.field public static final ripple_material_light:I = 0x7f0609fa
-
-.field public static final secondary_text_default_material_dark:I = 0x7f060a01
-
-.field public static final secondary_text_default_material_light:I = 0x7f060a02
-
-.field public static final secondary_text_disabled_material_dark:I = 0x7f060a03
-
-.field public static final secondary_text_disabled_material_light:I = 0x7f060a04
-
-.field public static final semi_transparent_dark:I = 0x7f060a0a
-
-.field public static final switch_thumb_disabled_material_dark:I = 0x7f060a44
-
-.field public static final switch_thumb_disabled_material_light:I = 0x7f060a45
-
-.field public static final switch_thumb_material_dark:I = 0x7f060a46
-
-.field public static final switch_thumb_material_light:I = 0x7f060a47
-
-.field public static final switch_thumb_normal_material_dark:I = 0x7f060a48
-
-.field public static final switch_thumb_normal_material_light:I = 0x7f060a49
-
-.field public static final text_input_layout_error_dark:I = 0x7f060a4b
-
-.field public static final text_input_layout_error_light:I = 0x7f060a4c
-
-.field public static final timer_burst_infinity_config_cv:I = 0x7f060a5a
-
-.field public static final timer_burst_infinity_config_cv_light:I = 0x7f060a5b
-
-.field public static final timer_burst_infinity_config_selected_cv:I = 0x7f060a5d
-
-.field public static final timer_burst_infinity_config_selected_cv_light:I = 0x7f060a5e
-
-.field public static final timer_burst_pin_circle_cv:I = 0x7f060a60
-
-.field public static final timer_burst_pin_circle_cv_light:I = 0x7f060a61
-
-.field public static final timer_burst_pin_circle_over_cv:I = 0x7f060a64
-
-.field public static final timer_burst_text_current_cv:I = 0x7f060a65
-
-.field public static final timer_burst_text_current_cv_light:I = 0x7f060a66
-
-.field public static final timer_burst_text_normal_cv:I = 0x7f060a67
-
-.field public static final timer_burst_text_normal_cv_light:I = 0x7f060a68
-
-.field public static final tint_color_blue_depth1:I = 0x7f060a6b
-
-.field public static final tint_color_blue_depth2:I = 0x7f060a6c
-
-.field public static final tint_color_blue_depth3:I = 0x7f060a6d
-
-.field public static final tint_color_blue_depth4:I = 0x7f060a6e
-
-.field public static final tint_color_cyan_depth1:I = 0x7f060a6f
-
-.field public static final tint_color_cyan_depth2:I = 0x7f060a70
-
-.field public static final tint_color_cyan_depth3:I = 0x7f060a71
-
-.field public static final tint_color_cyan_depth4:I = 0x7f060a72
-
-.field public static final tint_color_green_depth1:I = 0x7f060a73
-
-.field public static final tint_color_green_depth2:I = 0x7f060a74
-
-.field public static final tint_color_green_depth3:I = 0x7f060a75
-
-.field public static final tint_color_green_depth4:I = 0x7f060a76
-
-.field public static final tint_color_lc_red:I = 0x7f060a77
-
-.field public static final tint_color_light_blue_depth1:I = 0x7f060a78
-
-.field public static final tint_color_light_blue_depth2:I = 0x7f060a79
-
-.field public static final tint_color_light_blue_depth3:I = 0x7f060a7a
-
-.field public static final tint_color_light_blue_depth4:I = 0x7f060a7b
-
-.field public static final tint_color_orange_depth1:I = 0x7f060a7c
-
-.field public static final tint_color_orange_depth2:I = 0x7f060a7d
-
-.field public static final tint_color_orange_depth3:I = 0x7f060a7e
-
-.field public static final tint_color_orange_depth4:I = 0x7f060a7f
-
-.field public static final tint_color_orange_red_depth1:I = 0x7f060a80
-
-.field public static final tint_color_orange_red_depth2:I = 0x7f060a81
-
-.field public static final tint_color_orange_red_depth3:I = 0x7f060a82
-
-.field public static final tint_color_orange_red_depth4:I = 0x7f060a83
-
-.field public static final tint_color_orange_yellow_depth1:I = 0x7f060a84
-
-.field public static final tint_color_orange_yellow_depth2:I = 0x7f060a85
-
-.field public static final tint_color_orange_yellow_depth3:I = 0x7f060a86
-
-.field public static final tint_color_orange_yellow_depth4:I = 0x7f060a87
-
-.field public static final tint_color_pink_depth1:I = 0x7f060a88
-
-.field public static final tint_color_pink_depth2:I = 0x7f060a89
-
-.field public static final tint_color_pink_depth3:I = 0x7f060a8a
-
-.field public static final tint_color_pink_depth4:I = 0x7f060a8b
-
-.field public static final tint_color_purple_depth1:I = 0x7f060a8c
-
-.field public static final tint_color_purple_depth2:I = 0x7f060a8d
-
-.field public static final tint_color_purple_depth3:I = 0x7f060a8e
-
-.field public static final tint_color_purple_depth4:I = 0x7f060a8f
-
-.field public static final tint_color_red_depth1:I = 0x7f060a90
-
-.field public static final tint_color_red_depth2:I = 0x7f060a91
-
-.field public static final tint_color_red_depth3:I = 0x7f060a92
-
-.field public static final tint_color_red_depth4:I = 0x7f060a93
-
-.field public static final tint_color_yellow_depth1:I = 0x7f060a94
-
-.field public static final tint_color_yellow_depth2:I = 0x7f060a95
-
-.field public static final tint_color_yellow_depth3:I = 0x7f060a96
-
-.field public static final tint_color_yellow_depth4:I = 0x7f060a97
-
-.field public static final tint_color_yellow_green_depth1:I = 0x7f060a98
-
-.field public static final tint_color_yellow_green_depth2:I = 0x7f060a99
-
-.field public static final tint_color_yellow_green_depth3:I = 0x7f060a9a
-
-.field public static final tint_color_yellow_green_depth4:I = 0x7f060a9b
-
-.field public static final tooltip_background_dark:I = 0x7f060aa2
-
-.field public static final tooltip_background_light:I = 0x7f060aa3
-
-.field public static final transparent:I = 0x7f060ac5
-
-.field public static final visual_check_borderlayout_bg_stroke_color:I = 0x7f060add
-
-.field public static final visual_check_text_color:I = 0x7f060ade
-
-.field public static final visual_check_text_color_red:I = 0x7f060adf
-
-.field public static final visual_check_textview_checked_text_color:I = 0x7f060ae0
-
-.field public static final visual_check_textview_checked_text_color_red:I = 0x7f060ae1
-
-.field public static final visual_check_textview_unchecked_text_color:I = 0x7f060ae2
-
-.field public static final westcoast_watermark_custom:I = 0x7f060b0d
-
-.field public static final white:I = 0x7f060b0e
-
-.field public static final white_alpha_10:I = 0x7f060b10
-
-.field public static final white_alpha_12:I = 0x7f060b11
-
-.field public static final white_alpha_20:I = 0x7f060b12
-
-.field public static final white_alpha_30:I = 0x7f060b14
-
-.field public static final white_alpha_40:I = 0x7f060b16
-
-.field public static final white_alpha_50:I = 0x7f060b18
-
-.field public static final white_alpha_60:I = 0x7f060b1a
-
-.field public static final white_alpha_70:I = 0x7f060b1b
-
-.field public static final white_alpha_75:I = 0x7f060b1c
-
-.field public static final white_alpha_80:I = 0x7f060b1d
-
-.field public static final word_photo_color:I = 0x7f060b25
-
-.field public static final word_photo_color_dark:I = 0x7f060b26
+.field public static final zoom_ratio_dot_text_width:I = 0x7f0716b0

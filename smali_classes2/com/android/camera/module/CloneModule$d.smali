@@ -116,9 +116,9 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/module/CloneModule;->jb(Lcom/android/camera/module/CloneModule;)V
+    invoke-static {p0}, Lcom/android/camera/module/CloneModule;->Nb(Lcom/android/camera/module/CloneModule;)V
 
-    invoke-static {p0, p1}, Lcom/android/camera/module/CloneModule;->bb(Lcom/android/camera/module/CloneModule;[B)V
+    invoke-static {p0, p1}, Lcom/android/camera/module/CloneModule;->hb(Lcom/android/camera/module/CloneModule;[B)V
 
     :cond_0
     return-void
@@ -157,9 +157,9 @@
 
     if-eqz p0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {v0}, Ls3/f;->D()Z
+    invoke-interface {v0}, Lu3/g;->D()Z
 
     move-result v0
 
@@ -239,7 +239,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {p0, p1}, Lcom/android/camera/module/CloneModule;->ib(Lcom/android/camera/module/CloneModule;I)V
+    invoke-static {p0, p1}, Lcom/android/camera/module/CloneModule;->Jb(Lcom/android/camera/module/CloneModule;I)V
 
     :cond_0
     return-void
@@ -248,13 +248,13 @@
 .method public final onThumbnailResult([BIII)V
     .locals 0
 
-    invoke-static {}, LV3/A;->a()LV3/A;
+    invoke-static {}, LX3/A;->a()LX3/A;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0, p1, p2, p3, p4}, LV3/A;->onThumbnailResult([BIII)V
+    invoke-interface {p0, p1, p2, p3, p4}, LX3/A;->onThumbnailResult([BIII)V
 
     :cond_0
     return-void
@@ -293,7 +293,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/module/CloneModule;->onVideoSaveFinish()V
 
-    invoke-static {p0}, Lcom/android/camera/module/CloneModule;->Qa(Lcom/android/camera/module/CloneModule;)V
+    invoke-static {p0}, Lcom/android/camera/module/CloneModule;->ab(Lcom/android/camera/module/CloneModule;)V
 
     :cond_0
     return-void
@@ -312,13 +312,13 @@
 
     if-eqz p0, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {p0}, Lcom/android/camera/module/N;->i8()Lo5/f;
+    invoke-interface {p0}, Lcom/android/camera/module/I;->e8()Lq5/f;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lo5/f;->requestRender()V
+    invoke-virtual {p0}, Lq5/f;->requestRender()V
 
     :cond_0
     return-void

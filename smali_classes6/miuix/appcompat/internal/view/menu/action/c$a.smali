@@ -38,13 +38,13 @@
 
     invoke-direct/range {v0 .. v5}, Lmiuix/appcompat/internal/view/menu/g;-><init>(Landroid/content/Context;Lmiuix/appcompat/internal/view/menu/d;Landroid/view/View;Landroid/view/View;Z)V
 
-    iget-object p1, p1, Lmiuix/appcompat/internal/view/menu/action/a;->x:Lmiuix/appcompat/internal/view/menu/action/a$f;
+    iget-object p0, p1, Lmiuix/appcompat/internal/view/menu/action/a;->x:Lmiuix/appcompat/internal/view/menu/action/a$f;
 
-    iput-object p1, p0, Lmiuix/appcompat/internal/view/menu/g;->j:Lmiuix/appcompat/internal/view/menu/h$a;
+    iput-object p0, v0, Lmiuix/appcompat/internal/view/menu/g;->j:Lmiuix/appcompat/internal/view/menu/h$a;
 
-    sget p1, LCh/a$j;->miuix_appcompat_overflow_popup_menu_item_layout:I
+    sget p0, LGh/a$j;->miuix_appcompat_overflow_popup_menu_item_layout:I
 
-    iput p1, p0, Lmiuix/appcompat/internal/view/menu/g;->k:I
+    iput p0, v0, Lmiuix/appcompat/internal/view/menu/g;->k:I
 
     return-void
 .end method

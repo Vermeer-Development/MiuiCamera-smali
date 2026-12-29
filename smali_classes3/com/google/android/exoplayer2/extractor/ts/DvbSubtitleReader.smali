@@ -116,7 +116,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget v0, p0, Lcom/google/android/exoplayer2/extractor/ts/DvbSubtitleReader;->bytesToCheck:I
@@ -133,7 +133,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
@@ -169,6 +169,7 @@
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/ts/DvbSubtitleReader;->sampleBytesWritten:I
 
     :cond_3
+    :goto_1
     return-void
 .end method
 

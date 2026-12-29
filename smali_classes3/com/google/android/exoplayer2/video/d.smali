@@ -32,15 +32,15 @@
 
 # virtual methods
 .method public final run()V
-    .locals 4
+    .locals 3
 
-    iget v0, p0, Lcom/google/android/exoplayer2/video/d;->c:I
+    iget-object v0, p0, Lcom/google/android/exoplayer2/video/d;->a:Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/video/d;->a:Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;
+    iget-wide v1, p0, Lcom/google/android/exoplayer2/video/d;->b:J
 
-    iget-wide v2, p0, Lcom/google/android/exoplayer2/video/d;->b:J
+    iget p0, p0, Lcom/google/android/exoplayer2/video/d;->c:I
 
-    invoke-static {v0, v2, v3, v1}, Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;->e(IJLcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;)V
+    invoke-static {p0, v1, v2, v0}, Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;->e(IJLcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;)V
 
     return-void
 .end method

@@ -35,7 +35,7 @@
         "Lcom/google/firebase/installations/FirebaseInstallationsApi;",
         "firebaseInstallationsApi",
         "getFirebaseInstallationsApi",
-        "LSg/B;",
+        "LVg/B;",
         "backgroundDispatcher",
         "getBackgroundDispatcher",
         "blockingDispatcher",
@@ -106,7 +106,7 @@
         value = {
             "()",
             "Lcom/google/firebase/components/Qualified<",
-            "LSg/B;",
+            "LVg/B;",
             ">;"
         }
     .end annotation
@@ -124,7 +124,7 @@
         value = {
             "()",
             "Lcom/google/firebase/components/Qualified<",
-            "LSg/B;",
+            "LVg/B;",
             ">;"
         }
     .end annotation

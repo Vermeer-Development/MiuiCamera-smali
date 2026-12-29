@@ -243,35 +243,35 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v7, Landroid/graphics/Path;
+    new-instance v0, Landroid/graphics/Path;
 
-    invoke-direct {v7}, Landroid/graphics/Path;-><init>()V
+    invoke-direct {v0}, Landroid/graphics/Path;-><init>()V
 
-    invoke-virtual {v7, p1, p2}, Landroid/graphics/Path;->moveTo(FF)V
+    invoke-virtual {v0, p1, p2}, Landroid/graphics/Path;->moveTo(FF)V
 
-    sub-float v0, p3, p1
+    sub-float v1, p3, p1
 
-    sub-float v1, p4, p2
-
-    mul-float v2, v0, v0
+    sub-float v2, p4, p2
 
     mul-float v3, v1, v1
 
-    add-float/2addr v3, v2
+    mul-float v4, v2, v2
 
-    add-float v2, p1, p3
+    add-float/2addr v4, v3
 
-    const/high16 v4, 0x40000000    # 2.0f
+    add-float v3, p1, p3
 
-    div-float/2addr v2, v4
+    const/high16 v5, 0x40000000    # 2.0f
 
-    add-float v5, p2, p4
+    div-float/2addr v3, v5
 
-    div-float/2addr v5, v4
+    add-float v6, p2, p4
 
-    const/high16 v6, 0x3e800000    # 0.25f
+    div-float/2addr v6, v5
 
-    mul-float/2addr v6, v3
+    const/high16 v7, 0x3e800000    # 0.25f
+
+    mul-float/2addr v7, v4
 
     cmpl-float v8, p2, p4
 
@@ -285,11 +285,11 @@
     const/4 v8, 0x0
 
     :goto_0
-    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
+    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
 
     move-result v9
 
-    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
+    invoke-static {v2}, Ljava/lang/Math;->abs(F)F
 
     move-result v10
 
@@ -297,144 +297,144 @@
 
     if-gez v9, :cond_2
 
-    mul-float/2addr v1, v4
+    mul-float/2addr v2, v5
 
-    div-float/2addr v3, v1
+    div-float/2addr v4, v2
 
-    invoke-static {v3}, Ljava/lang/Math;->abs(F)F
+    invoke-static {v4}, Ljava/lang/Math;->abs(F)F
 
-    move-result v0
+    move-result v1
 
     if-eqz v8, :cond_1
 
-    add-float/2addr v0, p4
+    add-float/2addr v1, p4
 
-    move v1, p3
+    move v2, p3
 
     goto :goto_1
 
     :cond_1
-    add-float/2addr v0, p2
+    add-float/2addr v1, p2
 
-    move v1, p1
+    move v2, p1
 
     :goto_1
-    iget v3, p0, Landroidx/transition/ArcMotion;->mMinimumVerticalTangent:F
+    iget v4, p0, Landroidx/transition/ArcMotion;->mMinimumVerticalTangent:F
 
     :goto_2
-    mul-float v8, v6, v3
+    mul-float v8, v7, v4
 
-    mul-float/2addr v8, v3
+    mul-float/2addr v8, v4
 
     goto :goto_4
 
     :cond_2
-    mul-float/2addr v0, v4
+    mul-float/2addr v1, v5
 
-    div-float/2addr v3, v0
+    div-float/2addr v4, v1
 
     if-eqz v8, :cond_3
 
-    add-float/2addr v3, p1
+    add-float/2addr v4, p1
 
-    move v0, p2
+    move v1, p2
 
-    move v1, v3
+    move v2, v4
 
     goto :goto_3
 
     :cond_3
-    sub-float v0, p3, v3
+    sub-float v1, p3, v4
 
-    move v1, v0
+    move v2, v1
 
-    move v0, p4
+    move v1, p4
 
     :goto_3
-    iget v3, p0, Landroidx/transition/ArcMotion;->mMinimumHorizontalTangent:F
+    iget v4, p0, Landroidx/transition/ArcMotion;->mMinimumHorizontalTangent:F
 
     goto :goto_2
 
     :goto_4
-    sub-float v3, v2, v1
+    sub-float v4, v3, v2
 
-    sub-float v9, v5, v0
+    sub-float v9, v6, v1
 
-    mul-float/2addr v3, v3
+    mul-float/2addr v4, v4
 
     mul-float/2addr v9, v9
 
-    add-float/2addr v9, v3
+    add-float/2addr v9, v4
 
     iget p0, p0, Landroidx/transition/ArcMotion;->mMaximumTangent:F
 
-    mul-float/2addr v6, p0
+    mul-float/2addr v7, p0
 
-    mul-float/2addr v6, p0
+    mul-float/2addr v7, p0
 
     cmpg-float p0, v9, v8
 
-    const/4 v3, 0x0
+    const/4 v4, 0x0
 
     if-gez p0, :cond_4
 
     goto :goto_5
 
     :cond_4
-    cmpl-float p0, v9, v6
+    cmpl-float p0, v9, v7
 
     if-lez p0, :cond_5
 
-    move v8, v6
+    move v8, v7
 
     goto :goto_5
 
     :cond_5
-    move v8, v3
+    move v8, v4
 
     :goto_5
-    cmpl-float p0, v8, v3
+    cmpl-float p0, v8, v4
 
     if-eqz p0, :cond_6
 
     div-float/2addr v8, v9
 
-    float-to-double v8, v8
+    float-to-double v7, v8
 
-    invoke-static {v8, v9}, Ljava/lang/Math;->sqrt(D)D
+    invoke-static {v7, v8}, Ljava/lang/Math;->sqrt(D)D
 
-    move-result-wide v8
+    move-result-wide v7
 
-    double-to-float p0, v8
+    double-to-float p0, v7
 
-    invoke-static {v1, v2, p0, v2}, LA/y3;->a(FFFF)F
+    invoke-static {v2, v3, p0, v3}, LA2/l;->c(FFFF)F
+
+    move-result v2
+
+    invoke-static {v1, v6, p0, v6}, LA2/l;->c(FFFF)F
 
     move-result v1
 
-    invoke-static {v0, v5, p0, v5}, LA/y3;->a(FFFF)F
-
-    move-result v0
-
     :cond_6
-    add-float/2addr p1, v1
+    add-float/2addr p1, v2
 
-    div-float p0, p1, v4
+    div-float/2addr p1, v5
 
-    add-float/2addr p2, v0
+    add-float/2addr p2, v1
 
-    div-float v2, p2, v4
+    div-float/2addr p2, v5
 
-    add-float/2addr v1, p3
+    add-float/2addr v2, p3
 
-    div-float v3, v1, v4
+    div-float v3, v2, v5
 
-    add-float/2addr v0, p4
+    add-float/2addr v1, p4
 
-    div-float v4, v0, v4
+    div-float v4, v1, v5
 
-    move-object v0, v7
+    move v1, p1
 
-    move v1, p0
+    move v2, p2
 
     move v5, p3
 
@@ -442,7 +442,7 @@
 
     invoke-virtual/range {v0 .. v6}, Landroid/graphics/Path;->cubicTo(FFFFFF)V
 
-    return-object v7
+    return-object v0
 .end method
 
 .method public setMaximumAngle(F)V

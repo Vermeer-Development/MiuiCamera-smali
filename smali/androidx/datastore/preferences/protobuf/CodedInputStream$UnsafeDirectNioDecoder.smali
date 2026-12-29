@@ -155,14 +155,13 @@
 
     iput-wide v0, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->limit:J
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
 
     iput v0, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->bufferSizeAfterLimit:I
 
-    :goto_0
     return-void
 .end method
 
@@ -198,12 +197,11 @@
 
     invoke-direct {p0}, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->skipRawVarintFastPath()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->skipRawVarintSlowPath()V
 
-    :goto_0
     return-void
 .end method
 
@@ -459,12 +457,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -539,12 +536,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -568,7 +564,7 @@
 .end method
 
 .method public readByteBuffer()Ljava/nio/ByteBuffer;
-    .locals 12
+    .locals 10
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -614,27 +610,23 @@
     return-object v0
 
     :cond_0
-    new-array v1, v0, [B
+    new-array v5, v0, [B
 
     iget-wide v3, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->pos:J
 
-    int-to-long v10, v0
+    int-to-long v8, v0
 
     const-wide/16 v6, 0x0
 
-    move-object v5, v1
-
-    move-wide v8, v10
-
     invoke-static/range {v3 .. v9}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->copyMemory(J[BJJ)V
 
-    iget-wide v2, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->pos:J
+    iget-wide v0, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->pos:J
 
-    add-long/2addr v2, v10
+    add-long/2addr v0, v8
 
-    iput-wide v2, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->pos:J
+    iput-wide v0, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->pos:J
 
-    invoke-static {v1}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
+    invoke-static {v5}, Ljava/nio/ByteBuffer;->wrap([B)Ljava/nio/ByteBuffer;
 
     move-result-object p0
 
@@ -665,7 +657,7 @@
 .end method
 
 .method public readBytes()Landroidx/datastore/preferences/protobuf/ByteString;
-    .locals 10
+    .locals 7
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -715,43 +707,41 @@
     return-object p0
 
     :cond_0
-    new-array v7, v0, [B
+    new-array v2, v0, [B
 
-    iget-wide v1, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->pos:J
+    move v3, v0
 
-    int-to-long v8, v0
+    iget-wide v0, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->pos:J
+
+    int-to-long v5, v3
 
     const-wide/16 v3, 0x0
-
-    move-wide v0, v1
-
-    move-object v2, v7
-
-    move-wide v5, v8
 
     invoke-static/range {v0 .. v6}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->copyMemory(J[BJJ)V
 
     iget-wide v0, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->pos:J
 
-    add-long/2addr v0, v8
+    add-long/2addr v0, v5
 
     iput-wide v0, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->pos:J
 
-    invoke-static {v7}, Landroidx/datastore/preferences/protobuf/ByteString;->wrap([B)Landroidx/datastore/preferences/protobuf/ByteString;
+    invoke-static {v2}, Landroidx/datastore/preferences/protobuf/ByteString;->wrap([B)Landroidx/datastore/preferences/protobuf/ByteString;
 
     move-result-object p0
 
     return-object p0
 
     :cond_1
-    if-nez v0, :cond_2
+    move v3, v0
+
+    if-nez v3, :cond_2
 
     sget-object p0, Landroidx/datastore/preferences/protobuf/ByteString;->EMPTY:Landroidx/datastore/preferences/protobuf/ByteString;
 
     return-object p0
 
     :cond_2
-    if-gez v0, :cond_3
+    if-gez v3, :cond_3
 
     invoke-static {}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->negativeSize()Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
@@ -2077,7 +2067,7 @@
 .end method
 
 .method public readString()Ljava/lang/String;
-    .locals 11
+    .locals 9
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -2096,29 +2086,25 @@
 
     if-gt v0, v1, :cond_0
 
-    new-array v1, v0, [B
+    new-array v4, v0, [B
 
     iget-wide v2, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->pos:J
 
-    int-to-long v9, v0
+    int-to-long v7, v0
 
     const-wide/16 v5, 0x0
-
-    move-object v4, v1
-
-    move-wide v7, v9
 
     invoke-static/range {v2 .. v8}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->copyMemory(J[BJJ)V
 
     new-instance v0, Ljava/lang/String;
 
-    sget-object v2, Landroidx/datastore/preferences/protobuf/Internal;->UTF_8:Ljava/nio/charset/Charset;
+    sget-object v1, Landroidx/datastore/preferences/protobuf/Internal;->UTF_8:Ljava/nio/charset/Charset;
 
-    invoke-direct {v0, v1, v2}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
+    invoke-direct {v0, v4, v1}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
 
     iget-wide v1, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->pos:J
 
-    add-long/2addr v1, v9
+    add-long/2addr v1, v7
 
     iput-wide v1, p0, Landroidx/datastore/preferences/protobuf/CodedInputStream$UnsafeDirectNioDecoder;->pos:J
 

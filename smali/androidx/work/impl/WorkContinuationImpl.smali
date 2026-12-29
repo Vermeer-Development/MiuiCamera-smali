@@ -354,10 +354,10 @@
     return-void
 .end method
 
-.method public static synthetic a(Landroidx/work/impl/WorkContinuationImpl;)Lkf/A;
+.method public static synthetic a(Landroidx/work/impl/WorkContinuationImpl;)Lnf/x;
     .locals 0
 
-    invoke-direct {p0}, Landroidx/work/impl/WorkContinuationImpl;->lambda$enqueue$0()Lkf/A;
+    invoke-direct {p0}, Landroidx/work/impl/WorkContinuationImpl;->lambda$enqueue$0()Lnf/x;
 
     move-result-object p0
 
@@ -486,12 +486,12 @@
     return p0
 .end method
 
-.method private synthetic lambda$enqueue$0()Lkf/A;
+.method private synthetic lambda$enqueue$0()Lnf/x;
     .locals 0
 
     invoke-static {p0}, Landroidx/work/impl/utils/EnqueueRunnable;->enqueue(Landroidx/work/impl/WorkContinuationImpl;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -638,7 +638,7 @@
     goto :goto_0
 
     :cond_0
-    new-instance p1, Landroidx/work/impl/WorkContinuationImpl;
+    new-instance v1, Landroidx/work/impl/WorkContinuationImpl;
 
     iget-object v2, p0, Landroidx/work/impl/WorkContinuationImpl;->mWorkManagerImpl:Landroidx/work/impl/WorkManagerImpl;
 
@@ -650,11 +650,9 @@
 
     const/4 v3, 0x0
 
-    move-object v1, p1
-
     invoke-direct/range {v1 .. v6}, Landroidx/work/impl/WorkContinuationImpl;-><init>(Landroidx/work/impl/WorkManagerImpl;Ljava/lang/String;Landroidx/work/ExistingWorkPolicy;Ljava/util/List;Ljava/util/List;)V
 
-    return-object p1
+    return-object v1
 .end method
 
 .method public enqueue()Landroidx/work/Operation;
@@ -706,13 +704,13 @@
 
     move-result-object v2
 
-    new-instance v3, LAd/e;
+    new-instance v3, LM4/t;
 
     const/4 v4, 0x2
 
-    invoke-direct {v3, p0, v4}, LAd/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p0, v4}, LM4/t;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/work/OperationKt;->launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;Lzf/a;)Landroidx/work/Operation;
+    invoke-static {v0, v1, v2, v3}, Landroidx/work/OperationKt;->launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;LCf/a;)Landroidx/work/Operation;
 
     move-result-object v0
 
@@ -994,7 +992,7 @@
     return-object p0
 
     :cond_0
-    new-instance v0, Landroidx/work/impl/WorkContinuationImpl;
+    new-instance v1, Landroidx/work/impl/WorkContinuationImpl;
 
     iget-object v2, p0, Landroidx/work/impl/WorkContinuationImpl;->mWorkManagerImpl:Landroidx/work/impl/WorkManagerImpl;
 
@@ -1006,11 +1004,9 @@
 
     move-result-object v6
 
-    move-object v1, v0
-
     move-object v5, p1
 
     invoke-direct/range {v1 .. v6}, Landroidx/work/impl/WorkContinuationImpl;-><init>(Landroidx/work/impl/WorkManagerImpl;Ljava/lang/String;Landroidx/work/ExistingWorkPolicy;Ljava/util/List;Ljava/util/List;)V
 
-    return-object v0
+    return-object v1
 .end method

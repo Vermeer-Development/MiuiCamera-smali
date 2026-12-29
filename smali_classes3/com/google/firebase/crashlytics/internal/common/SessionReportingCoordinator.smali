@@ -65,9 +65,7 @@
 .method private addLogsAndCustomKeysToEvent(Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event;Lcom/google/firebase/crashlytics/internal/metadata/LogFileManager;Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata;)Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event;
     .locals 1
 
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     invoke-direct {p0, p1, p2, p3, v0}, Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;->addLogsCustomKeysAndEventKeysToEvent(Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event;Lcom/google/firebase/crashlytics/internal/metadata/LogFileManager;Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata;Ljava/util/Map;)Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event;
 
@@ -288,7 +286,7 @@
     const/4 v0, 0x0
 
     :try_start_0
-    invoke-static {p0}, Landroidx/core/view/J;->c(Landroid/app/ApplicationExitInfo;)Ljava/io/InputStream;
+    invoke-static {p0}, Landroidx/core/view/v;->b(Landroid/app/ApplicationExitInfo;)Ljava/io/InputStream;
 
     move-result-object v1
 
@@ -315,7 +313,7 @@
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0}, LF0/i;->c(Landroid/app/ApplicationExitInfo;)Ljava/lang/String;
+    invoke-static {p0}, Landroidx/core/view/w;->e(Landroid/app/ApplicationExitInfo;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -339,7 +337,7 @@
 
     move-result-object v1
 
-    invoke-static {p0}, Landroidx/core/view/K;->a(Landroid/app/ApplicationExitInfo;)I
+    invoke-static {p0}, LM2/l;->c(Landroid/app/ApplicationExitInfo;)I
 
     move-result v2
 
@@ -347,7 +345,7 @@
 
     move-result-object v1
 
-    invoke-static {p0}, Landroidx/core/view/L;->c(Landroid/app/ApplicationExitInfo;)Ljava/lang/String;
+    invoke-static {p0}, Landroidx/core/view/x;->d(Landroid/app/ApplicationExitInfo;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -355,7 +353,7 @@
 
     move-result-object v1
 
-    invoke-static {p0}, Landroidx/core/view/r;->b(Landroid/app/ApplicationExitInfo;)I
+    invoke-static {p0}, LH0/i;->a(Landroid/app/ApplicationExitInfo;)I
 
     move-result v2
 
@@ -363,7 +361,7 @@
 
     move-result-object v1
 
-    invoke-static {p0}, LA/U3;->b(Landroid/app/ApplicationExitInfo;)J
+    invoke-static {p0}, Landroidx/core/view/z;->a(Landroid/app/ApplicationExitInfo;)J
 
     move-result-wide v2
 
@@ -371,7 +369,7 @@
 
     move-result-object v1
 
-    invoke-static {p0}, Landroidx/core/view/A;->a(Landroid/app/ApplicationExitInfo;)I
+    invoke-static {p0}, Landroidx/core/view/h;->b(Landroid/app/ApplicationExitInfo;)I
 
     move-result v2
 
@@ -379,7 +377,7 @@
 
     move-result-object v1
 
-    invoke-static {p0}, Landroidx/core/view/B;->c(Landroid/app/ApplicationExitInfo;)J
+    invoke-static {p0}, Landroidx/core/view/i;->b(Landroid/app/ApplicationExitInfo;)J
 
     move-result-wide v2
 
@@ -387,7 +385,7 @@
 
     move-result-object v1
 
-    invoke-static {p0}, Lcom/google/firebase/crashlytics/internal/common/i;->a(Landroid/app/ApplicationExitInfo;)J
+    invoke-static {p0}, Lcom/google/firebase/crashlytics/internal/common/h;->a(Landroid/app/ApplicationExitInfo;)J
 
     move-result-wide v2
 
@@ -521,13 +519,9 @@
 .end method
 
 .method public static create(Landroid/content/Context;Lcom/google/firebase/crashlytics/internal/common/IdManager;Lcom/google/firebase/crashlytics/internal/persistence/FileStore;Lcom/google/firebase/crashlytics/internal/common/AppData;Lcom/google/firebase/crashlytics/internal/metadata/LogFileManager;Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata;Lcom/google/firebase/crashlytics/internal/stacktrace/StackTraceTrimmingStrategy;Lcom/google/firebase/crashlytics/internal/settings/SettingsProvider;Lcom/google/firebase/crashlytics/internal/common/OnDemandCounter;Lcom/google/firebase/crashlytics/internal/common/CrashlyticsAppQualitySessionsSubscriber;Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers;)Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;
-    .locals 9
+    .locals 8
 
-    move-object/from16 v6, p7
-
-    new-instance v7, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsReportDataCapture;
-
-    move-object v0, v7
+    new-instance v0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsReportDataCapture;
 
     move-object v1, p0
 
@@ -537,43 +531,37 @@
 
     move-object v4, p6
 
-    move-object/from16 v5, p7
+    move-object v5, p7
 
     invoke-direct/range {v0 .. v5}, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsReportDataCapture;-><init>(Landroid/content/Context;Lcom/google/firebase/crashlytics/internal/common/IdManager;Lcom/google/firebase/crashlytics/internal/common/AppData;Lcom/google/firebase/crashlytics/internal/stacktrace/StackTraceTrimmingStrategy;Lcom/google/firebase/crashlytics/internal/settings/SettingsProvider;)V
 
     new-instance v2, Lcom/google/firebase/crashlytics/internal/persistence/CrashlyticsReportPersistence;
 
-    move-object v0, p2
+    move-object/from16 p3, p9
 
-    move-object/from16 v1, p9
+    invoke-direct {v2, p2, p7, p3}, Lcom/google/firebase/crashlytics/internal/persistence/CrashlyticsReportPersistence;-><init>(Lcom/google/firebase/crashlytics/internal/persistence/FileStore;Lcom/google/firebase/crashlytics/internal/settings/SettingsProvider;Lcom/google/firebase/crashlytics/internal/common/CrashlyticsAppQualitySessionsSubscriber;)V
 
-    invoke-direct {v2, p2, v6, v1}, Lcom/google/firebase/crashlytics/internal/persistence/CrashlyticsReportPersistence;-><init>(Lcom/google/firebase/crashlytics/internal/persistence/FileStore;Lcom/google/firebase/crashlytics/internal/settings/SettingsProvider;Lcom/google/firebase/crashlytics/internal/common/CrashlyticsAppQualitySessionsSubscriber;)V
+    move-object/from16 p2, p8
 
-    move-object v0, p0
-
-    move-object/from16 v1, p8
-
-    invoke-static {p0, v6, v1}, Lcom/google/firebase/crashlytics/internal/send/DataTransportCrashlyticsReportSender;->create(Landroid/content/Context;Lcom/google/firebase/crashlytics/internal/settings/SettingsProvider;Lcom/google/firebase/crashlytics/internal/common/OnDemandCounter;)Lcom/google/firebase/crashlytics/internal/send/DataTransportCrashlyticsReportSender;
+    invoke-static {p0, p7, p2}, Lcom/google/firebase/crashlytics/internal/send/DataTransportCrashlyticsReportSender;->create(Landroid/content/Context;Lcom/google/firebase/crashlytics/internal/settings/SettingsProvider;Lcom/google/firebase/crashlytics/internal/common/OnDemandCounter;)Lcom/google/firebase/crashlytics/internal/send/DataTransportCrashlyticsReportSender;
 
     move-result-object v3
 
-    new-instance v8, Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;
+    move-object v1, v0
 
-    move-object v0, v8
+    new-instance v0, Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;
 
-    move-object v1, v7
+    move-object v6, p1
 
     move-object v4, p4
 
     move-object v5, p5
 
-    move-object v6, p1
-
     move-object/from16 v7, p10
 
     invoke-direct/range {v0 .. v7}, Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;-><init>(Lcom/google/firebase/crashlytics/internal/common/CrashlyticsReportDataCapture;Lcom/google/firebase/crashlytics/internal/persistence/CrashlyticsReportPersistence;Lcom/google/firebase/crashlytics/internal/send/DataTransportCrashlyticsReportSender;Lcom/google/firebase/crashlytics/internal/metadata/LogFileManager;Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata;Lcom/google/firebase/crashlytics/internal/common/IdManager;Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers;)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method private ensureHasFid(Lcom/google/firebase/crashlytics/internal/common/CrashlyticsReportWithSessionId;)Lcom/google/firebase/crashlytics/internal/common/CrashlyticsReportWithSessionId;
@@ -650,7 +638,7 @@
 .end method
 
 .method private findRelevantApplicationExitInfo(Ljava/lang/String;Ljava/util/List;)Landroid/app/ApplicationExitInfo;
-    .locals 4
+    .locals 3
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -684,30 +672,28 @@
 
     move-result v0
 
-    const/4 v1, 0x0
-
     if-eqz v0, :cond_2
 
     invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v0
 
-    invoke-static {v0}, Landroidx/core/view/G;->b(Ljava/lang/Object;)Landroid/app/ApplicationExitInfo;
+    invoke-static {v0}, Landroidx/core/view/y;->a(Ljava/lang/Object;)Landroid/app/ApplicationExitInfo;
 
     move-result-object v0
 
-    invoke-static {v0}, LA/U3;->b(Landroid/app/ApplicationExitInfo;)J
+    invoke-static {v0}, Landroidx/core/view/z;->a(Landroid/app/ApplicationExitInfo;)J
 
-    move-result-wide v2
+    move-result-wide v1
 
-    cmp-long v2, v2, p0
+    cmp-long v1, v1, p0
 
-    if-gez v2, :cond_0
+    if-gez v1, :cond_0
 
-    return-object v1
+    goto :goto_1
 
     :cond_0
-    invoke-static {v0}, Landroidx/core/view/r;->b(Landroid/app/ApplicationExitInfo;)I
+    invoke-static {v0}, LH0/i;->a(Landroid/app/ApplicationExitInfo;)I
 
     move-result v1
 
@@ -721,7 +707,10 @@
     return-object v0
 
     :cond_2
-    return-object v1
+    :goto_1
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
 .method private static getSortedCustomAttributes(Ljava/util/Map;)Ljava/util/List;
@@ -810,11 +799,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/google/firebase/crashlytics/internal/common/k;
+    new-instance p0, LO0/a;
 
-    const/4 v1, 0x0
+    const/4 v1, 0x2
 
-    invoke-direct {p0, v1}, Lcom/google/firebase/crashlytics/internal/common/k;-><init>(I)V
+    invoke-direct {p0, v1}, LO0/a;-><init>(I)V
 
     invoke-static {v0, p0}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
 
@@ -1049,15 +1038,15 @@
 
     move-result-object p1
 
-    if-nez p5, :cond_0
+    if-nez v9, :cond_0
 
     iget-object p2, p0, Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;->crashlyticsWorkers:Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers;
 
     iget-object p2, p2, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers;->diskWrite:Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;
 
-    new-instance p3, Lcom/google/firebase/crashlytics/internal/common/j;
+    new-instance p3, Lcom/google/firebase/crashlytics/internal/common/i;
 
-    invoke-direct {p3, p0, p1, p4, v0}, Lcom/google/firebase/crashlytics/internal/common/j;-><init>(Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event;Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;Z)V
+    invoke-direct {p3, p0, p1, p4, v0}, Lcom/google/firebase/crashlytics/internal/common/i;-><init>(Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event;Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;Z)V
 
     invoke-virtual {p2, p3}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;->submit(Ljava/lang/Runnable;)Lcom/google/android/gms/tasks/Task;
 
@@ -1230,7 +1219,7 @@
 .end method
 
 .method public persistFatalEvent(Ljava/lang/Throwable;Ljava/lang/Thread;Ljava/lang/String;J)V
-    .locals 8
+    .locals 3
     .param p1    # Ljava/lang/Throwable;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -1262,21 +1251,17 @@
 
     invoke-virtual {v0, v1}, Lcom/google/firebase/crashlytics/internal/Logger;->v(Ljava/lang/String;)V
 
-    new-instance v6, Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;
+    move-wide v0, p4
 
-    invoke-direct {v6, p3, p4, p5}, Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;-><init>(Ljava/lang/String;J)V
+    new-instance p4, Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;
 
-    const-string v5, "crash"
+    invoke-direct {p4, p3, v0, v1}, Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;-><init>(Ljava/lang/String;J)V
 
-    const/4 v7, 0x1
+    const-string p3, "crash"
 
-    move-object v2, p0
+    const/4 p5, 0x1
 
-    move-object v3, p1
-
-    move-object v4, p2
-
-    invoke-direct/range {v2 .. v7}, Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;->persistEvent(Ljava/lang/Throwable;Ljava/lang/Thread;Ljava/lang/String;Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;Z)V
+    invoke-direct/range {p0 .. p5}, Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;->persistEvent(Ljava/lang/Throwable;Ljava/lang/Thread;Ljava/lang/String;Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;Z)V
 
     return-void
 .end method
@@ -1553,11 +1538,9 @@
 
     move-result-object v2
 
-    new-instance v3, LB3/a;
+    new-instance v3, LAc/k;
 
-    const/4 v4, 0x2
-
-    invoke-direct {v3, p0, v4}, LB3/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p0}, LAc/k;-><init>(Ljava/lang/Object;)V
 
     .line 9
     invoke-virtual {v2, p1, v3}, Lcom/google/android/gms/tasks/Task;->continueWith(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/Continuation;)Lcom/google/android/gms/tasks/Task;

@@ -3,8 +3,8 @@
 .source "SourceFile"
 
 # interfaces
+.implements Lcom/android/camera/data/data/l;
 .implements Lcom/android/camera/data/data/m;
-.implements Lcom/android/camera/data/data/n;
 
 
 # annotations
@@ -118,7 +118,7 @@
 
 
 # virtual methods
-.method public final bridge synthetic b(Ljava/lang/Object;)V
+.method public final bridge synthetic a(Ljava/lang/Object;)V
     .locals 0
 
     check-cast p1, Lcom/android/camera/data/data/x;
@@ -129,13 +129,13 @@
 .method public final clear(Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object p0
 
     const-class p1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;
 
-    invoke-virtual {p0, p1}, Lea/b;->s(Ljava/lang/Class;)V
+    invoke-virtual {p0, p1}, Lga/b;->s(Ljava/lang/Class;)V
 
     return-void
 .end method
@@ -200,7 +200,7 @@
 .end method
 
 .method public final onDecompressFinished(Ljava/lang/String;Z)V
-    .locals 18
+    .locals 21
 
     move-object/from16 v1, p0
 
@@ -210,7 +210,7 @@
 
     const-string v0, "pv/preview.mp4"
 
-    invoke-static {v2, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -218,7 +218,7 @@
 
     const-string v0, "info.json"
 
-    invoke-static {v2, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -235,7 +235,7 @@
 
     invoke-direct {v4, v5}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v4}, Ljc/y;->m(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v4}, Llc/x;->m(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -339,9 +339,9 @@
 
     if-ge v8, v9, :cond_6
 
-    new-instance v9, Lad/l;
+    new-instance v9, Lcd/o;
 
-    invoke-direct {v9}, Lad/l;-><init>()V
+    invoke-direct {v9}, Lcd/o;-><init>()V
 
     invoke-virtual {v0, v8}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
 
@@ -357,7 +357,7 @@
 
     move-result v11
 
-    iput v11, v9, Lad/l;->a:I
+    iput v11, v9, Lcd/o;->a:I
 
     const-string v11, "duration"
 
@@ -365,7 +365,7 @@
 
     move-result-wide v13
 
-    iput-wide v13, v9, Lad/l;->b:J
+    iput-wide v13, v9, Lcd/o;->b:J
 
     iget-object v11, v1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->j:Ljava/util/ArrayList;
 
@@ -374,6 +374,8 @@
     move-result-object v15
 
     invoke-virtual {v11, v15}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    move-wide v15, v5
 
     iget-wide v5, v1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->m:J
 
@@ -408,6 +410,8 @@
 
     move-result-object v14
 
+    move-wide/from16 v17, v15
+
     invoke-virtual {v14, v11}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
 
     move-result v15
@@ -416,7 +420,7 @@
 
     move-result-object v7
 
-    move-object/from16 v16, v0
+    move-object/from16 v19, v0
 
     if-eqz v15, :cond_0
 
@@ -426,7 +430,7 @@
 
     iget-object v2, v1, Lcom/android/camera/resource/BaseResourceItem;->baseArchivesFolder:Ljava/lang/String;
 
-    invoke-static {v0, v2, v7}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2, v7}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -435,17 +439,17 @@
 
     move-result-object v0
 
-    new-instance v2, Lad/l$a;
+    new-instance v2, Lcd/o$a;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
-    iput-boolean v15, v2, Lad/l$a;->a:Z
+    iput-boolean v15, v2, Lcd/o$a;->a:Z
 
-    iput-object v7, v2, Lad/l$a;->b:Ljava/lang/String;
+    iput-object v7, v2, Lcd/o$a;->b:Ljava/lang/String;
 
-    iput-object v0, v2, Lad/l$a;->c:Ljava/lang/String;
+    iput-object v0, v2, Lcd/o$a;->c:Ljava/lang/String;
 
-    iget-object v0, v9, Lad/l;->e:Ljava/util/ArrayList;
+    iget-object v0, v9, Lcd/o;->e:Ljava/util/ArrayList;
 
     invoke-virtual {v0, v13, v2}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
@@ -453,12 +457,16 @@
 
     move-object/from16 v2, p1
 
-    move-object/from16 v0, v16
+    move-wide/from16 v15, v17
+
+    move-object/from16 v0, v19
 
     goto :goto_1
 
     :cond_1
-    move-object/from16 v16, v0
+    move-object/from16 v19, v0
+
+    move-wide/from16 v17, v15
 
     const-string v0, "filterList"
 
@@ -501,41 +509,41 @@
 
     invoke-direct {v15}, Ljava/lang/StringBuilder;-><init>()V
 
-    move-object/from16 v17, v0
+    move-object/from16 v20, v0
 
     iget-object v0, v1, Lcom/android/camera/resource/BaseResourceItem;->baseArchivesFolder:Ljava/lang/String;
 
-    invoke-static {v15, v0, v14}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v15, v0, v14}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v14
 
     goto :goto_3
 
     :cond_2
-    move-object/from16 v17, v0
+    move-object/from16 v20, v0
 
     :goto_3
     invoke-virtual {v7, v5}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    new-instance v7, Lad/l$a;
+    new-instance v7, Lcd/o$a;
 
     invoke-direct {v7}, Ljava/lang/Object;-><init>()V
 
-    iput-boolean v13, v7, Lad/l$a;->a:Z
+    iput-boolean v13, v7, Lcd/o$a;->a:Z
 
-    iput-object v14, v7, Lad/l$a;->b:Ljava/lang/String;
+    iput-object v14, v7, Lcd/o$a;->b:Ljava/lang/String;
 
-    iput-object v0, v7, Lad/l$a;->c:Ljava/lang/String;
+    iput-object v0, v7, Lcd/o$a;->c:Ljava/lang/String;
 
-    iget-object v0, v9, Lad/l;->c:Ljava/util/ArrayList;
+    iget-object v0, v9, Lcd/o;->c:Ljava/util/ArrayList;
 
     invoke-virtual {v0, v2, v7}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
     add-int/lit8 v2, v2, 0x1
 
-    move-object/from16 v0, v17
+    move-object/from16 v0, v20
 
     goto :goto_2
 
@@ -583,7 +591,7 @@
 
     iget-object v15, v1, Lcom/android/camera/resource/BaseResourceItem;->baseArchivesFolder:Ljava/lang/String;
 
-    invoke-static {v14, v15, v13}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v14, v15, v13}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v13
 
@@ -592,17 +600,17 @@
 
     move-result-object v7
 
-    new-instance v14, Lad/l$a;
+    new-instance v14, Lcd/o$a;
 
     invoke-direct {v14}, Ljava/lang/Object;-><init>()V
 
-    iput-boolean v10, v14, Lad/l$a;->a:Z
+    iput-boolean v10, v14, Lcd/o$a;->a:Z
 
-    iput-object v13, v14, Lad/l$a;->b:Ljava/lang/String;
+    iput-object v13, v14, Lcd/o$a;->b:Ljava/lang/String;
 
-    iput-object v7, v14, Lad/l$a;->c:Ljava/lang/String;
+    iput-object v7, v14, Lcd/o$a;->c:Ljava/lang/String;
 
-    iget-object v7, v9, Lad/l;->d:Ljava/util/ArrayList;
+    iget-object v7, v9, Lcd/o;->d:Ljava/util/ArrayList;
 
     invoke-virtual {v7, v2, v14}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
@@ -619,13 +627,15 @@
 
     move-object/from16 v2, p1
 
-    move-object/from16 v0, v16
+    move-wide/from16 v5, v17
 
-    const-wide/16 v5, 0x0
+    move-object/from16 v0, v19
 
     goto/16 :goto_0
 
     :cond_6
+    move-wide/from16 v17, v5
+
     iget-object v0, v1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->k:Ljava/util/ArrayList;
 
     if-eqz v0, :cond_7
@@ -647,9 +657,7 @@
 
     iput-object v0, v1, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->k:Ljava/util/ArrayList;
 
-    const-wide/16 v4, 0x0
-
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static/range {v17 .. v18}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v2
 
@@ -811,7 +819,7 @@
 
     if-nez v0, :cond_0
 
-    sget-object v0, LG7/c;->a:Ljava/lang/String;
+    sget-object v0, LI7/d;->a:Ljava/lang/String;
 
     invoke-virtual {v0, p2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -836,7 +844,7 @@
 
     if-nez v0, :cond_1
 
-    sget-object v0, LG7/c;->a:Ljava/lang/String;
+    sget-object v0, LI7/d;->a:Ljava/lang/String;
 
     invoke-virtual {v0, p2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -951,7 +959,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPItem;->a:Ljava/lang/String;
 
-    goto :goto_2
+    return-void
 
     :cond_3
     :goto_1
@@ -960,7 +968,6 @@
     goto :goto_0
 
     :cond_4
-    :goto_2
     return-void
 .end method
 
@@ -993,12 +1000,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

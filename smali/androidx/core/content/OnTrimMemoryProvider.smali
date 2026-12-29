@@ -14,7 +14,7 @@
         "Landroidx/core/util/Consumer;",
         "",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "addOnTrimMemoryListener",
         "(Landroidx/core/util/Consumer;)V",
         "removeOnTrimMemoryListener",

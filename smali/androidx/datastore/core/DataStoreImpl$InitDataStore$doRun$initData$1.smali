@@ -1,14 +1,14 @@
 .class final Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/datastore/core/DataStoreImpl$InitDataStore;->doRun(Lof/e;)Ljava/lang/Object;
+    value = Landroidx/datastore/core/DataStoreImpl$InitDataStore;->doRun(Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,9 +18,9 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/l<",
-        "Lof/e<",
+        "Ltf/i;",
+        "LCf/l<",
+        "Lrf/e<",
         "-",
         "Landroidx/datastore/core/Data<",
         "TT;>;>;",
@@ -47,7 +47,7 @@
     xi = 0x30
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.datastore.core.DataStoreImpl$InitDataStore$doRun$initData$1"
     f = "DataStoreImpl.kt"
     l = {
@@ -95,7 +95,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/datastore/core/DataStoreImpl;Landroidx/datastore/core/DataStoreImpl$InitDataStore;Lof/e;)V
+.method public constructor <init>(Landroidx/datastore/core/DataStoreImpl;Landroidx/datastore/core/DataStoreImpl$InitDataStore;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -104,7 +104,7 @@
             "TT;>;",
             "Landroidx/datastore/core/DataStoreImpl<",
             "TT;>.InitDataStore;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;",
             ">;)V"
@@ -117,22 +117,22 @@
 
     const/4 p1, 0x1
 
-    invoke-direct {p0, p1, p3}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, p1, p3}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Lof/e;)Lof/e;
+.method public final create(Lrf/e;)Lrf/e;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "*>;)",
-            "Lof/e<",
-            "Lkf/A;",
+            "Lrf/e<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -143,7 +143,7 @@
 
     iget-object p0, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->this$1:Landroidx/datastore/core/DataStoreImpl$InitDataStore;
 
-    invoke-direct {v0, v1, p0, p1}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;-><init>(Landroidx/datastore/core/DataStoreImpl;Landroidx/datastore/core/DataStoreImpl$InitDataStore;Lof/e;)V
+    invoke-direct {v0, v1, p0, p1}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;-><init>(Landroidx/datastore/core/DataStoreImpl;Landroidx/datastore/core/DataStoreImpl$InitDataStore;Lrf/e;)V
 
     return-object v0
 .end method
@@ -152,21 +152,21 @@
     .locals 0
 
     .line 1
-    check-cast p1, Lof/e;
+    check-cast p1, Lrf/e;
 
-    invoke-virtual {p0, p1}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->invoke(Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->invoke(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final invoke(Lof/e;)Ljava/lang/Object;
+.method public final invoke(Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/core/Data<",
             "TT;>;>;)",
@@ -175,13 +175,13 @@
     .end annotation
 
     .line 2
-    invoke-virtual {p0, p1}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->create(Lof/e;)Lof/e;
+    invoke-virtual {p0, p1}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->create(Lrf/e;)Lrf/e;
 
     move-result-object p0
 
     check-cast p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -191,9 +191,9 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 12
+    .locals 11
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v1, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->label:I
 
@@ -221,9 +221,9 @@
 
     iget-object p0, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->L$0:Ljava/lang/Object;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    goto/16 :goto_5
+    goto/16 :goto_6
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -237,7 +237,7 @@
     :cond_1
     iget-object v1, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->L$2:Ljava/lang/Object;
 
-    check-cast v1, Lbh/a;
+    check-cast v1, Lfh/a;
 
     iget-object v3, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->L$1:Ljava/lang/Object;
 
@@ -247,7 +247,7 @@
 
     check-cast v4, Lkotlin/jvm/internal/z;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto/16 :goto_3
 
@@ -270,9 +270,9 @@
 
     iget-object v10, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->L$0:Ljava/lang/Object;
 
-    check-cast v10, Lbh/a;
+    check-cast v10, Lfh/a;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
@@ -291,16 +291,16 @@
 
     iget-object v9, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->L$0:Ljava/lang/Object;
 
-    check-cast v9, Lbh/a;
+    check-cast v9, Lfh/a;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_0
 
     :cond_4
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    invoke-static {}, Lbh/d;->a()Lbh/c;
+    invoke-static {}, Lfh/d;->a()Lfh/c;
 
     move-result-object v9
 
@@ -324,13 +324,13 @@
 
     iput v5, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->label:I
 
-    invoke-static {p1, v5, p0}, Landroidx/datastore/core/DataStoreImpl;->access$readDataOrHandleCorruption(Landroidx/datastore/core/DataStoreImpl;ZLof/e;)Ljava/lang/Object;
+    invoke-static {p1, v5, p0}, Landroidx/datastore/core/DataStoreImpl;->access$readDataOrHandleCorruption(Landroidx/datastore/core/DataStoreImpl;ZLrf/e;)Ljava/lang/Object;
 
     move-result-object p1
 
     if-ne p1, v0, :cond_5
 
-    return-object v0
+    goto/16 :goto_5
 
     :cond_5
     move-object v7, v1
@@ -348,7 +348,7 @@
 
     iget-object v1, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->this$0:Landroidx/datastore/core/DataStoreImpl;
 
-    invoke-direct {p1, v9, v8, v7, v1}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;-><init>(Lbh/a;Lkotlin/jvm/internal/z;Lkotlin/jvm/internal/C;Landroidx/datastore/core/DataStoreImpl;)V
+    invoke-direct {p1, v9, v8, v7, v1}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;-><init>(Lfh/a;Lkotlin/jvm/internal/z;Lkotlin/jvm/internal/C;Landroidx/datastore/core/DataStoreImpl;)V
 
     iget-object v1, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->this$1:Landroidx/datastore/core/DataStoreImpl$InitDataStore;
 
@@ -384,7 +384,7 @@
 
     move-result-object p1
 
-    check-cast p1, Lzf/p;
+    check-cast p1, LCf/p;
 
     iput-object v10, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->L$0:Ljava/lang/Object;
 
@@ -398,13 +398,13 @@
 
     iput v4, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->label:I
 
-    invoke-interface {p1, v7, p0}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v7, p0}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 
     if-ne p1, v0, :cond_6
 
-    return-object v0
+    goto :goto_5
 
     :cond_7
     move-object v7, v8
@@ -437,13 +437,13 @@
 
     iput v3, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->label:I
 
-    invoke-interface {v1, p0}, Lbh/a;->b(Lqf/c;)Ljava/lang/Object;
+    invoke-interface {v1, p0}, Lfh/a;->b(Ltf/c;)Ljava/lang/Object;
 
     move-result-object p1
 
     if-ne p1, v0, :cond_9
 
-    return-object v0
+    goto :goto_5
 
     :cond_9
     move-object v3, v7
@@ -452,11 +452,11 @@
     :try_start_0
     iput-boolean v5, v4, Lkotlin/jvm/internal/z;->a:Z
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-interface {v1, v6}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {v1, v6}, Lfh/a;->c(Ljava/lang/Object;)V
 
     iget-object p1, v3, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
 
@@ -488,24 +488,25 @@
 
     iput v2, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1;->label:I
 
-    invoke-interface {v3, p0}, Landroidx/datastore/core/InterProcessCoordinator;->getVersion(Lof/e;)Ljava/lang/Object;
+    invoke-interface {v3, p0}, Landroidx/datastore/core/InterProcessCoordinator;->getVersion(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     if-ne p0, v0, :cond_b
 
+    :goto_5
     return-object v0
 
     :cond_b
-    move v0, v1
-
-    move-object v11, p1
+    move-object v0, p1
 
     move-object p1, p0
 
-    move-object p0, v11
+    move-object p0, v0
 
-    :goto_5
+    move v0, v1
+
+    :goto_6
     check-cast p1, Ljava/lang/Number;
 
     invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
@@ -521,7 +522,7 @@
     :catchall_0
     move-exception p0
 
-    invoke-interface {v1, v6}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {v1, v6}, Lfh/a;->c(Ljava/lang/Object;)V
 
     throw p0
 .end method

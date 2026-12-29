@@ -278,11 +278,11 @@
 .end method
 
 .method private fire(Ljava/lang/String;Landroid/view/View;)V
-    .locals 6
+    .locals 7
 
     if-nez p1, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     const-string v0, "."
@@ -318,7 +318,7 @@
 
     if-nez v0, :cond_3
 
-    return-void
+    goto/16 :goto_1
 
     :cond_2
     move-object v0, v1
@@ -330,6 +330,8 @@
 
     const-string v4, "KeyTrigger"
 
+    const/4 v5, 0x0
+
     if-nez v0, :cond_4
 
     :try_start_0
@@ -337,13 +339,15 @@
 
     move-result-object v0
 
-    invoke-virtual {v0, p1, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v6, v5, [Ljava/lang/Class;
+
+    invoke-virtual {v0, p1, v6}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v0
 
-    iget-object v5, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mMethodHashMap:Ljava/util/HashMap;
+    iget-object v6, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mMethodHashMap:Ljava/util/HashMap;
 
-    invoke-virtual {v5, p1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v6, p1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -393,11 +397,13 @@
     :cond_4
     :goto_0
     :try_start_1
-    invoke-virtual {v0, p2, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array p1, v5, [Ljava/lang/Object;
+
+    invoke-virtual {v0, p2, p1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_1
+    return-void
 
     :catch_1
     new-instance p1, Ljava/lang/StringBuilder;
@@ -1195,7 +1201,7 @@
     goto/16 :goto_0
 
     :sswitch_1
-    const-string v1, "postLayout"
+    const-string/jumbo v1, "postLayout"
 
     invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -1355,7 +1361,7 @@
     goto :goto_0
 
     :sswitch_b
-    const-string v1, "positiveCross"
+    const-string/jumbo v1, "positiveCross"
 
     invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -1371,7 +1377,7 @@
     :goto_0
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_1
+    return-void
 
     :pswitch_0
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toInt(Ljava/lang/Object;)I
@@ -1380,7 +1386,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mTriggerReceiver:I
 
-    goto :goto_1
+    return-void
 
     :pswitch_1
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toBoolean(Ljava/lang/Object;)Z
@@ -1389,7 +1395,7 @@
 
     iput-boolean p1, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mPostLayout:Z
 
-    goto :goto_1
+    return-void
 
     :pswitch_2
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toInt(Ljava/lang/Object;)I
@@ -1398,7 +1404,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mViewTransitionOnCross:I
 
-    goto :goto_1
+    return-void
 
     :pswitch_3
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toFloat(Ljava/lang/Object;)F
@@ -1407,7 +1413,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mTriggerSlack:F
 
-    goto :goto_1
+    return-void
 
     :pswitch_4
     invoke-virtual {p2}, Ljava/lang/Object;->toString()Ljava/lang/String;
@@ -1416,7 +1422,7 @@
 
     iput-object p1, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mCross:Ljava/lang/String;
 
-    goto :goto_1
+    return-void
 
     :pswitch_5
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toInt(Ljava/lang/Object;)I
@@ -1425,14 +1431,14 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mViewTransitionOnNegativeCross:I
 
-    goto :goto_1
+    return-void
 
     :pswitch_6
     check-cast p2, Landroid/view/View;
 
     iput-object p2, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mTriggerCollisionView:Landroid/view/View;
 
-    goto :goto_1
+    return-void
 
     :pswitch_7
     invoke-virtual {p2}, Ljava/lang/Object;->toString()Ljava/lang/String;
@@ -1441,7 +1447,7 @@
 
     iput-object p1, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mNegativeCross:Ljava/lang/String;
 
-    goto :goto_1
+    return-void
 
     :pswitch_8
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toInt(Ljava/lang/Object;)I
@@ -1450,7 +1456,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mTriggerID:I
 
-    goto :goto_1
+    return-void
 
     :pswitch_9
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toInt(Ljava/lang/Object;)I
@@ -1459,7 +1465,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mTriggerCollisionId:I
 
-    goto :goto_1
+    return-void
 
     :pswitch_a
     invoke-virtual {p0, p2}, Landroidx/constraintlayout/motion/widget/Key;->toInt(Ljava/lang/Object;)I
@@ -1468,7 +1474,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mViewTransitionOnPositiveCross:I
 
-    goto :goto_1
+    return-void
 
     :pswitch_b
     invoke-virtual {p2}, Ljava/lang/Object;->toString()Ljava/lang/String;
@@ -1477,7 +1483,6 @@
 
     iput-object p1, p0, Landroidx/constraintlayout/motion/widget/KeyTrigger;->mPositiveCross:Ljava/lang/String;
 
-    :goto_1
     return-void
 
     :sswitch_data_0

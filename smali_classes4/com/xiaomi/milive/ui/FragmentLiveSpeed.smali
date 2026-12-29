@@ -51,12 +51,10 @@
     return-void
 .end method
 
-.method public static Df(Lcom/xiaomi/milive/ui/FragmentLiveSpeed;I)V
+.method public static Ef(Lcom/xiaomi/milive/ui/FragmentLiveSpeed;I)V
     .locals 3
 
     if-ltz p1, :cond_0
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     sget-object v0, Lcom/xiaomi/milive/ui/FragmentLiveSpeed;->g:Ljava/util/concurrent/CopyOnWriteArrayList;
 
@@ -103,38 +101,38 @@
 
     const-string v0, "onItemSelected position= "
 
-    invoke-static {p1, v0, p0}, LB3/d;->d(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, p0}, LAc/N;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     :goto_0
     invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lea/a;->f()Lea/a;
+    invoke-virtual {v0}, Lga/a;->f()Lga/a;
 
     const-string v1, "pref_live_speed_key"
 
-    invoke-virtual {v0, v1, p0}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {v0, v1, p0}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
-    invoke-virtual {v0}, Lea/a;->b()V
+    invoke-virtual {v0}, Lga/a;->b()V
 
-    sget-object p0, LS3/g$a;->a:LS3/g;
+    sget-object p0, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/m0;
+    const-class v0, LX3/m0;
 
-    invoke-virtual {p0, v0}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {p0, v0}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
 
     move-result-object p0
 
-    check-cast p0, LV3/m0;
+    check-cast p0, LX3/m0;
 
     if-eqz p0, :cond_1
 
-    invoke-interface {p0, p1}, LV3/m0;->setRecordSpeed(I)V
+    invoke-interface {p0, p1}, LX3/m0;->setRecordSpeed(I)V
 
     :cond_1
     return-void
@@ -142,7 +140,7 @@
 
 
 # virtual methods
-.method public final Ff()V
+.method public final Gf()V
     .locals 4
 
     invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
@@ -196,7 +194,7 @@
 
     move-result-object v1
 
-    const v3, 0x7f1407fb
+    const v3, 0x7f1408c5
 
     invoke-virtual {v1, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -210,7 +208,7 @@
 
     move-result-object v1
 
-    const v3, 0x7f1407ff
+    const v3, 0x7f1408c9
 
     invoke-virtual {v1, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -224,7 +222,7 @@
 
     move-result-object v1
 
-    const v3, 0x7f1407fe
+    const v3, 0x7f1408c8
 
     invoke-virtual {v1, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -238,7 +236,7 @@
 
     move-result-object v1
 
-    const v3, 0x7f1407fc
+    const v3, 0x7f1408c6
 
     invoke-virtual {v1, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -252,7 +250,7 @@
 
     move-result-object p0
 
-    const v1, 0x7f1407fa
+    const v1, 0x7f1408c4
 
     invoke-virtual {p0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -311,10 +309,10 @@
     return-void
 .end method
 
-.method public final configFragmentData(LT/b;)V
+.method public final configFragmentData(LV/b;)V
     .locals 2
 
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/4 p0, 0x0
 
@@ -322,19 +320,19 @@
 
     const/4 v1, 0x4
 
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
 
     const/4 v0, 0x6
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/4 v0, 0x2
 
     new-array p0, p0, [I
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
@@ -382,7 +380,7 @@
 .end method
 
 .method public final initView(Landroid/view/View;)V
-    .locals 4
+    .locals 5
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -392,7 +390,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveSpeed;->a:Landroid/view/View;
 
-    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveSpeed;->Ff()V
+    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveSpeed;->Gf()V
 
     iget-object p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveSpeed;->a:Landroid/view/View;
 
@@ -426,11 +424,13 @@
 
     sget-object v2, Lcom/xiaomi/milive/ui/FragmentLiveSpeed;->g:Ljava/util/concurrent/CopyOnWriteArrayList;
 
-    new-instance v3, LB2/a;
+    new-instance v3, LAc/p;
 
-    invoke-direct {v3, p0}, LB2/a;-><init>(Ljava/lang/Object;)V
+    const/16 v4, 0xb
 
-    invoke-direct {v0, v1, v2, p1, v3}, Lcom/xiaomi/milive/ui/FragmentLiveSpeed$SpeedItemAdapter;-><init>(Landroid/content/Context;Ljava/util/concurrent/CopyOnWriteArrayList;ILB2/a;)V
+    invoke-direct {v3, p0, v4}, LAc/p;-><init>(Ljava/lang/Object;I)V
+
+    invoke-direct {v0, v1, v2, p1, v3}, Lcom/xiaomi/milive/ui/FragmentLiveSpeed$SpeedItemAdapter;-><init>(Landroid/content/Context;Ljava/util/concurrent/CopyOnWriteArrayList;ILAc/p;)V
 
     iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveSpeed;->d:Lcom/xiaomi/milive/ui/FragmentLiveSpeed$SpeedItemAdapter;
 
@@ -446,7 +446,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveSpeed;->c:Lcom/xiaomi/milive/ui/FragmentLiveSpeed$a;
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
@@ -513,7 +513,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveSpeed;->Ff()V
+    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveSpeed;->Gf()V
 
     new-instance p0, Ljava/util/ArrayList;
 
@@ -557,9 +557,9 @@
 
     if-ne p1, p2, :cond_0
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
-    iget-boolean p1, p1, LY/a;->b:Z
+    iget-boolean p1, p1, La0/a;->b:Z
 
     if-eqz p1, :cond_0
 
@@ -621,15 +621,15 @@
 
     if-ne p3, p0, :cond_0
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/w;
+    new-instance p1, LC/f;
 
-    const/16 p2, 0x18
+    const/16 p2, 0x1d
 
-    invoke-direct {p1, p2}, LA/w;-><init>(I)V
+    invoke-direct {p1, p2}, LC/f;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -649,15 +649,15 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Ldd/d;
+    new-instance p1, Lcom/android/camera/features/mode/capture/o;
 
-    const/4 p2, 0x4
+    const/16 p2, 0x18
 
-    invoke-direct {p1, p2}, Ldd/d;-><init>(I)V
+    invoke-direct {p1, p2}, Lcom/android/camera/features/mode/capture/o;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -702,7 +702,7 @@
         .end annotation
     .end param
 
-    invoke-static {p1}, Lr5/c;->b(Landroid/view/View;)V
+    invoke-static {p1}, Lt5/c;->b(Landroid/view/View;)V
 
     iget-object p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveSpeed;->c:Lcom/xiaomi/milive/ui/FragmentLiveSpeed$a;
 
@@ -780,7 +780,7 @@
 
     check-cast v2, Landroid/widget/LinearLayout$LayoutParams;
 
-    sget-boolean v3, Ls0/e;->n:Z
+    sget-boolean v3, Lu0/d;->n:Z
 
     const/16 v4, 0x31
 
@@ -808,7 +808,7 @@
 
     iput v6, p1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result v3
 
@@ -839,13 +839,13 @@
 
     const/high16 v0, 0x3f800000    # 1.0f
 
-    invoke-static {v0, v6, p2, v6}, Ls0/b;->a0(FIIZ)Z
+    invoke-static {v0, v6, p2, v6}, Lu0/b;->a0(FIIZ)Z
 
     move-result p2
 
     if-eqz p2, :cond_1
 
-    invoke-static {v6}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v6}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -860,7 +860,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {v6}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v6}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -910,7 +910,7 @@
 
     iput v6, p1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result v1
 
@@ -941,7 +941,7 @@
 
     iput v0, p1, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    invoke-static {p2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 

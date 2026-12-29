@@ -175,7 +175,7 @@
 
     sput-object v0, Lmiuix/preference/flexible/PreferenceTemplate;->NORMAL_ALL_PARAMS:Landroid/util/SparseArray;
 
-    sget v1, Lai/a;->view_auxiliary:I
+    sget v1, Lei/a;->view_auxiliary:I
 
     const/4 v2, 0x1
 
@@ -189,7 +189,7 @@
 
     invoke-virtual {v0, v1, v5}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v5, Lai/a;->area_head2:I
+    sget v5, Lei/a;->area_head2:I
 
     const/16 v13, 0x8
 
@@ -215,7 +215,7 @@
 
     invoke-virtual {v0, v5, v6}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v6, Lai/a;->area_head:I
+    sget v6, Lei/a;->area_head:I
 
     const/16 v14, 0x10
 
@@ -237,7 +237,7 @@
 
     invoke-virtual {v0, v6, v7}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v7, Lai/a;->area_title:I
+    sget v7, Lei/a;->area_title:I
 
     const/16 v16, 0x0
 
@@ -257,7 +257,7 @@
 
     invoke-virtual {v0, v7, v8}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v8, Lai/a;->area_content:I
+    sget v8, Lei/a;->area_content:I
 
     const/16 v17, 0xe
 
@@ -279,7 +279,7 @@
 
     invoke-virtual {v0, v8, v9}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v9, Lai/a;->area_end:I
+    sget v9, Lei/a;->area_end:I
 
     const/16 v17, 0x0
 
@@ -301,7 +301,7 @@
 
     invoke-virtual {v0, v9, v10}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v10, Lai/a;->area_end2:I
+    sget v10, Lei/a;->area_end2:I
 
     const/16 v19, 0x0
 
@@ -319,7 +319,7 @@
 
     move-result-object v11
 
-    invoke-static {v0, v10, v11}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v10, v11}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -415,7 +415,7 @@
 
     move-result-object v11
 
-    invoke-static {v0, v10, v11}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v10, v11}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -505,7 +505,7 @@
 
     move-result-object v11
 
-    invoke-static {v0, v10, v11}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v10, v11}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -607,7 +607,7 @@
 
     move-result-object v13
 
-    invoke-static {v0, v10, v13}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v10, v13}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -701,7 +701,7 @@
 
     move-result-object v13
 
-    invoke-static {v0, v10, v13}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v10, v13}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -799,7 +799,7 @@
 
     move-result-object v13
 
-    invoke-static {v0, v10, v13}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v10, v13}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -897,7 +897,7 @@
 
     move-result-object v13
 
-    invoke-static {v0, v10, v13}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v10, v13}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -991,7 +991,7 @@
 
     move-result-object v13
 
-    invoke-static {v0, v10, v13}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v10, v13}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -1085,7 +1085,7 @@
 
     move-result-object v13
 
-    invoke-static {v0, v10, v13}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v10, v13}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -1181,7 +1181,7 @@
 
     move-result-object v13
 
-    invoke-static {v0, v10, v13}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v10, v13}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -1515,7 +1515,7 @@
 
     int-to-float p1, p1
 
-    invoke-static {p3, p1}, LWh/k;->q(Landroid/content/Context;F)I
+    invoke-static {p3, p1}, Lai/k;->q(Landroid/content/Context;F)I
 
     move-result p1
 
@@ -1836,7 +1836,7 @@
 
 
 # virtual methods
-.method public createLevelSupplier()Lci/a;
+.method public createLevelSupplier()Lgi/a;
     .locals 2
 
     new-instance v0, Lmiuix/preference/flexible/PreferenceTemplate$1;
@@ -2031,13 +2031,10 @@
     :goto_0
     if-nez p0, :cond_b
 
-    goto :goto_1
+    return-object p1
 
     :cond_b
-    move-object p1, p0
-
-    :goto_1
-    return-object p1
+    return-object p0
 .end method
 
 .method public onAddAuxiliaryViews(Landroid/view/ViewGroup;)V
@@ -2055,7 +2052,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setWillNotDraw(Z)V
 
-    sget p0, Lai/a;->view_auxiliary:I
+    sget p0, Lei/a;->view_auxiliary:I
 
     invoke-static {p0}, Lmiuix/flexible/template/AbstractMarkTemplate;->generateAuxiliaryLayoutParams(I)Lmiuix/flexible/view/HyperCellLayout$a;
 
@@ -2071,45 +2068,43 @@
 
     invoke-super {p0, p1}, Lmiuix/flexible/template/AbstractMarkTemplate;->onAttachedToWindow(Landroid/view/ViewGroup;)V
 
-    sget v0, Lai/a;->area_head:I
+    sget v0, Lei/a;->area_head:I
 
     invoke-virtual {p0, p1, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 
     move-result-object v3
 
-    sget v0, Lai/a;->area_title:I
+    sget v0, Lei/a;->area_title:I
 
     invoke-virtual {p0, p1, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 
     move-result-object v4
 
-    sget v0, Lai/a;->area_content:I
+    sget v0, Lei/a;->area_content:I
 
     invoke-virtual {p0, p1, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 
     move-result-object v5
 
-    sget v0, Lai/a;->area_end:I
+    sget v0, Lei/a;->area_end:I
 
     invoke-virtual {p0, p1, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 
     move-result-object v6
 
-    sget v0, Lai/a;->area_head2:I
+    sget v0, Lei/a;->area_head2:I
 
     invoke-virtual {p0, p1, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 
     move-result-object v7
 
-    sget v0, Lai/a;->area_end2:I
+    sget v0, Lei/a;->area_end2:I
 
     invoke-virtual {p0, p1, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 
     move-result-object v8
 
-    new-instance v0, Lmiuix/preference/flexible/a;
-
-    move-object v1, v0
+    new-instance v1, Lmiuix/preference/flexible/a;
 
     move-object v2, p0
 
@@ -2117,15 +2112,15 @@
 
     invoke-direct/range {v1 .. v9}, Lmiuix/preference/flexible/a;-><init>(Lmiuix/preference/flexible/PreferenceTemplate;Landroid/view/View;Landroid/view/View;Landroid/view/View;Landroid/view/View;Landroid/view/View;Landroid/view/View;Landroid/view/ViewGroup;)V
 
-    iput-object v0, p0, Lmiuix/preference/flexible/PreferenceTemplate;->mOnPreDrawListener:Landroid/view/ViewTreeObserver$OnPreDrawListener;
+    iput-object v1, v2, Lmiuix/preference/flexible/PreferenceTemplate;->mOnPreDrawListener:Landroid/view/ViewTreeObserver$OnPreDrawListener;
 
-    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+    invoke-virtual {v9}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
 
-    move-result-object p1
+    move-result-object p0
 
-    iget-object p0, p0, Lmiuix/preference/flexible/PreferenceTemplate;->mOnPreDrawListener:Landroid/view/ViewTreeObserver$OnPreDrawListener;
+    iget-object p1, v2, Lmiuix/preference/flexible/PreferenceTemplate;->mOnPreDrawListener:Landroid/view/ViewTreeObserver$OnPreDrawListener;
 
-    invoke-virtual {p1, p0}, Landroid/view/ViewTreeObserver;->addOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
+    invoke-virtual {p0, p1}, Landroid/view/ViewTreeObserver;->addOnPreDrawListener(Landroid/view/ViewTreeObserver$OnPreDrawListener;)V
 
     return-void
 .end method

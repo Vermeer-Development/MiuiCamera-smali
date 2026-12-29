@@ -273,12 +273,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -317,12 +316,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -343,12 +341,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -375,12 +372,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -433,7 +429,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lokio/Path;->volumeLetter()Ljava/lang/Character;
@@ -454,14 +450,13 @@
 
     sget-object p0, Lokio/ByteString;->EMPTY:Lokio/ByteString;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     invoke-virtual {p0}, Lokio/Path;->getBytes$okio()Lokio/ByteString;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1160,7 +1155,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v1, Lokio/Path;
@@ -1177,10 +1172,7 @@
 
     invoke-direct {v1, p0}, Lokio/Path;-><init>(Lokio/ByteString;)V
 
-    move-object p0, v1
-
-    :goto_0
-    return-object p0
+    return-object v1
 .end method
 
 .method public static final commonSegments(Lokio/Path;)Ljava/util/List;
@@ -1330,7 +1322,7 @@
 
     const/16 v1, 0xa
 
-    invoke-static {v0, v1}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v0, v1}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v1
 
@@ -1745,28 +1737,25 @@
 
     if-eq v0, v5, :cond_0
 
-    goto :goto_0
+    return-object v1
 
     :cond_0
     invoke-virtual {p0}, Lokio/Path;->getBytes$okio()Lokio/ByteString;
 
     move-result-object p0
 
-    sget-object v1, Lokio/internal/-Path;->BACKSLASH:Lokio/ByteString;
+    sget-object v0, Lokio/internal/-Path;->BACKSLASH:Lokio/ByteString;
 
-    invoke-static {p0, v1, v2, v3, v4}, Lokio/ByteString;->indexOf$default(Lokio/ByteString;Lokio/ByteString;IILjava/lang/Object;)I
+    invoke-static {p0, v0, v2, v3, v4}, Lokio/ByteString;->indexOf$default(Lokio/ByteString;Lokio/ByteString;IILjava/lang/Object;)I
 
     move-result p0
 
     if-eq p0, v5, :cond_1
 
-    goto :goto_0
+    return-object v0
 
     :cond_1
-    move-object v1, v4
-
-    :goto_0
-    return-object v1
+    return-object v4
 .end method
 
 .method private static final lastSegmentIsDotDot(Lokio/Path;)Z
@@ -1945,7 +1934,9 @@
 
     invoke-virtual {p0}, Lokio/ByteString;->size()I
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_2
     return v0
@@ -2094,7 +2085,9 @@
     if-ge p0, p1, :cond_4
 
     :goto_0
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_4
     return v0
@@ -2259,7 +2252,7 @@
 
     :cond_9
     :goto_5
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->exhausted()Z
+    invoke-virtual {v0}, Lokio/Buffer;->exhausted()Z
 
     move-result v12
 
@@ -2275,7 +2268,7 @@
 
     if-nez v14, :cond_a
 
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->readByteString()Lokio/ByteString;
+    invoke-virtual {v0}, Lokio/Buffer;->readByteString()Lokio/ByteString;
 
     move-result-object v12
 
@@ -2286,7 +2279,7 @@
 
     move-result-object v12
 
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->readByte()B
+    invoke-virtual {v0}, Lokio/Buffer;->readByte()B
 
     :goto_6
     sget-object v13, Lokio/internal/-Path;->DOT_DOT:Lokio/ByteString;
@@ -2316,7 +2309,7 @@
 
     if-nez v14, :cond_f
 
-    invoke-static {v8}, Llf/t;->X(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {v8}, Lof/u;->Z(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object v14
 
@@ -2347,7 +2340,7 @@
     goto :goto_5
 
     :cond_e
-    invoke-static {v8}, Llf/n;->u(Ljava/util/List;)I
+    invoke-static {v8}, Lof/o;->w(Ljava/util/List;)I
 
     move-result v12
 
@@ -2433,7 +2426,7 @@
 
     :cond_15
     :goto_9
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->readByte()B
+    invoke-virtual {v0}, Lokio/Buffer;->readByte()B
 
     move-result v5
 
@@ -2463,7 +2456,7 @@
     .line 10
     sget-object p0, Lokio/internal/-Path;->BACKSLASH:Lokio/ByteString;
 
-    goto :goto_0
+    return-object p0
 
     .line 11
     :cond_0
@@ -2472,7 +2465,7 @@
     const-string v1, "not a directory separator: "
 
     .line 12
-    invoke-static {p0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2485,7 +2478,6 @@
     :cond_1
     sget-object p0, Lokio/internal/-Path;->SLASH:Lokio/ByteString;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2503,7 +2495,7 @@
 
     sget-object p0, Lokio/internal/-Path;->SLASH:Lokio/ByteString;
 
-    goto :goto_0
+    return-object p0
 
     .line 2
     :cond_0
@@ -2517,7 +2509,6 @@
 
     sget-object p0, Lokio/internal/-Path;->BACKSLASH:Lokio/ByteString;
 
-    :goto_0
     return-object p0
 
     .line 3
@@ -2527,7 +2518,7 @@
     const-string v1, "not a directory separator: "
 
     .line 4
-    invoke-static {v1, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

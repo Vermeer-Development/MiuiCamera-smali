@@ -19,67 +19,66 @@
 
 # virtual methods
 .method public a(Landroid/content/Context;)Ljava/lang/String;
-    .locals 2
+    .locals 1
 
-    const-string p0, ""
+    const-string p0, "content://cn.nubia.identity/identity"
 
-    const-string v0, "content://cn.nubia.identity/identity"
+    invoke-static {p0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
-    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
-
-    move-result-object v0
+    move-result-object p0
 
     :try_start_0
     invoke-virtual {p1}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
     move-result-object p1
 
-    invoke-virtual {p1, v0}, Landroid/content/ContentResolver;->acquireContentProviderClient(Landroid/net/Uri;)Landroid/content/ContentProviderClient;
+    invoke-virtual {p1, p0}, Landroid/content/ContentResolver;->acquireContentProviderClient(Landroid/net/Uri;)Landroid/content/ContentProviderClient;
+
+    move-result-object p0
+
+    const-string p1, "getOAID"
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, p1, v0, v0}, Landroid/content/ContentProviderClient;->call(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
 
     move-result-object p1
 
-    const-string v0, "getOAID"
+    invoke-virtual {p0}, Landroid/content/ContentProviderClient;->close()V
 
-    const/4 v1, 0x0
+    const-string p0, "code"
 
-    invoke-virtual {p1, v0, v1, v1}, Landroid/content/ContentProviderClient;->call(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
+    const/4 v0, -0x1
 
-    move-result-object v0
+    invoke-virtual {p1, p0, v0}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
 
-    invoke-virtual {p1}, Landroid/content/ContentProviderClient;->close()V
+    move-result p0
 
-    const-string p1, "code"
+    if-nez p0, :cond_0
 
-    const/4 v1, -0x1
+    const-string p0, "id"
 
-    invoke-virtual {v0, p1, v1}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
-
-    move-result p1
-
-    if-nez p1, :cond_0
-
-    const-string p1, "id"
-
-    invoke-virtual {v0, p1}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p1, p0}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
-    move-exception p1
+    move-exception p0
 
-    const-string v0, "NubiaDeviceIDHelper"
+    const-string p1, "NubiaDeviceIDHelper"
 
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-static {v0, p1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
-    :goto_0
+    const-string p0, ""
+
     return-object p0
 .end method

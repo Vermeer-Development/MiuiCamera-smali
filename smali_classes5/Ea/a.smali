@@ -1,374 +1,430 @@
-.class public final synthetic LEa/a;
+.class public final LEa/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lio/reactivex/functions/Action;
+
+# static fields
+.field public static final f:Z
+
+.field public static final g:LEa/a;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final a:Lub/a;
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final b:Lia/a$a;
+
+.field public final c:Landroidx/lifecycle/MutableLiveData;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroidx/lifecycle/MutableLiveData<",
+            "Ljava/lang/Boolean;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public volatile d:Landroid/graphics/Point;
+
+.field public volatile e:Landroid/util/Size;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
-    iput p2, p0, LEa/a;->a:I
+    const-string v0, "camera.ocr.faketimeout"
 
-    iput-object p1, p0, LEa/a;->b:Ljava/lang/Object;
+    const/4 v1, 0x0
+
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    sput-boolean v0, LEa/a;->f:Z
+
+    new-instance v0, LEa/a;
+
+    invoke-direct {v0}, LEa/a;-><init>()V
+
+    sput-object v0, LEa/a;->g:LEa/a;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 2
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Lub/a;
+
+    invoke-direct {v0}, Lub/a;-><init>()V
+
+    iput-object v0, p0, LEa/a;->a:Lub/a;
+
+    new-instance v0, Lia/a$a;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    iput-object v0, p0, LEa/a;->b:Lia/a$a;
+
+    new-instance v0, Landroidx/lifecycle/MutableLiveData;
+
+    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-direct {v0, v1}, Landroidx/lifecycle/MutableLiveData;-><init>(Ljava/lang/Object;)V
+
+    iput-object v0, p0, LEa/a;->c:Landroidx/lifecycle/MutableLiveData;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 12
+.method public final a(Landroid/graphics/Rect;)Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;
+    .locals 3
 
-    iget v0, p0, LEa/a;->a:I
+    new-instance v0, Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;
 
-    packed-switch v0, :pswitch_data_0
+    invoke-direct {v0}, Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;-><init>()V
 
-    iget-object p0, p0, LEa/a;->b:Ljava/lang/Object;
+    iget-object p0, p0, LEa/a;->d:Landroid/graphics/Point;
 
-    check-cast p0, Lmiuix/appcompat/app/ProgressDialog;
+    if-eqz p0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment;->Xi(Lmiuix/appcompat/app/ProgressDialog;)V
+    iget v1, p0, Landroid/graphics/Point;->x:I
 
-    return-void
+    int-to-float v1, v1
 
-    :pswitch_0
-    iget-object p0, p0, LEa/a;->b:Ljava/lang/Object;
+    invoke-virtual {p1}, Landroid/graphics/Rect;->width()I
 
-    check-cast p0, LKa/q;
+    move-result v2
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    int-to-float v2, v2
 
-    invoke-static {}, LV3/o;->impl()Ljava/util/Optional;
+    div-float/2addr v1, v2
 
-    move-result-object p0
+    iput v1, v0, Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;->norm_x:F
 
-    new-instance v0, LKa/o;
+    iget p0, p0, Landroid/graphics/Point;->y:I
 
-    const/4 v1, 0x1
+    int-to-float p0, p0
 
-    invoke-direct {v0, v1}, LKa/o;-><init>(Z)V
+    invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
 
-    new-instance v1, LA/c2;
+    move-result p1
 
-    const/4 v2, 0x3
+    int-to-float p1, p1
 
-    invoke-direct {v1, v0, v2}, LA/c2;-><init>(Ljava/lang/Object;I)V
+    div-float/2addr p0, p1
 
-    invoke-virtual {p0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    iput p0, v0, Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;->norm_y:F
 
-    return-void
+    sget-object p0, Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusFlags;->FOCUS_TYPE_FORCE:Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusFlags;
 
-    :pswitch_1
-    iget-object p0, p0, LEa/a;->b:Ljava/lang/Object;
+    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
 
-    check-cast p0, LEa/g;
+    move-result p0
 
-    const/4 v0, 0x1
+    iput p0, v0, Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;->type:I
 
-    iput-boolean v0, p0, LEa/g;->m:Z
+    return-object v0
 
-    iget-object v1, p0, LEa/g;->p:Ljava/lang/String;
+    :cond_0
+    const/high16 p0, 0x3f000000    # 0.5f
 
-    const/4 v2, 0x0
+    iput p0, v0, Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;->norm_x:F
 
-    new-array v3, v2, [Ljava/lang/Object;
+    iput p0, v0, Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;->norm_y:F
 
-    const-string v4, "startDecode: init OCR engine"
+    sget-object p0, Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusFlags;->FOCUS_TYPE_AUTO:Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusFlags;
 
-    invoke-static {v1, v4, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
 
-    sget-object v1, LCa/b;->g:LCa/b;
+    move-result p0
 
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
+    iput p0, v0, Lcom/xiaomi/ocr/sdk_ocr/OCRData$FocusPoint;->type:I
 
-    move-result-object v3
+    return-object v0
+.end method
 
-    iget-object v4, v1, LCa/b;->a:Lsb/a;
-
-    const-string v5, "OCRManager"
-
-    const-string v6, "initEngine: "
+.method public final b()Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;
+    .locals 5
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    move-result-wide v7
+    move-result-wide v0
 
-    :try_start_0
-    const-string v9, "OCR_INIT"
+    iget-object p0, p0, LEa/a;->a:Lub/a;
 
-    invoke-static {v9}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+    iget-object p0, p0, Lub/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
 
-    invoke-virtual {v3}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object p0
 
-    invoke-virtual {v3}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+    check-cast p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;
 
-    move-result-object v3
+    if-nez p0, :cond_0
 
-    iget-object v9, v4, Lsb/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
-
-    invoke-virtual {v9}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
-
-    move-result-object v10
-
-    if-eqz v10, :cond_0
-
-    move v3, v0
+    const/4 p0, 0x0
 
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->getInstance()Lcom/xiaomi/ocr/sdk_ocr/OCREngine;
+    invoke-virtual {p0}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->getOCRRegionImage()Lcom/xiaomi/ocr/sdk_ocr/OCRData$RegionData;
 
-    move-result-object v10
+    move-result-object p0
 
-    const-string v11, "odm/etc/camera/ocr_aio"
-
-    invoke-virtual {v10, v3, v11}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->init(Ljava/lang/String;Ljava/lang/String;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_1
-
-    invoke-virtual {v9, v10}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
-    :try_end_0
-    .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    :cond_1
     :goto_0
-    invoke-static {}, Landroid/os/Trace;->endSection()V
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    if-eqz v3, :cond_3
+    const-string v3, "getOCRRegionData: cost time "
 
-    new-instance v6, Ljava/lang/StringBuilder;
-
-    const-string v9, "initEngine: cost time "
-
-    invoke-direct {v6, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    move-result-wide v9
+    move-result-wide v3
 
-    sub-long/2addr v9, v7
+    sub-long/2addr v3, v0
 
-    invoke-virtual {v6, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string v7, "ms"
+    const-string v0, "ms"
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    new-array v7, v2, [Ljava/lang/Object;
-
-    const-string v8, "initEngine: version "
-
-    invoke-static {v5, v6, v7, v8}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v6
-
-    iget-object v4, v4, Lsb/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
-
-    invoke-virtual {v4}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;
-
-    if-nez v4, :cond_2
-
-    const/4 v4, 0x0
-
-    goto :goto_1
-
-    :cond_2
-    invoke-virtual {v4}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->version()Ljava/lang/String;
-
-    move-result-object v4
-
-    :goto_1
-    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v4
-
-    new-array v6, v2, [Ljava/lang/Object;
-
-    invoke-static {v5, v4, v6}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    new-instance v4, LCa/a;
-
-    invoke-direct {v4, v1}, LCa/a;-><init>(Ljava/lang/Object;)V
-
-    iget-object v6, v1, LCa/b;->b:Lga/a$a;
-
-    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    sput-object v4, Lga/a;->d:LCa/a;
-
-    invoke-static {}, Lga/a;->a()Z
-
-    move-result v4
-
-    if-nez v4, :cond_3
-
-    invoke-virtual {v1, v0}, LCa/b;->f(Z)V
-
-    :cond_3
-    const-string v1, "initEngine: done"
-
-    new-array v4, v2, [Ljava/lang/Object;
-
-    invoke-static {v5, v1, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    goto :goto_2
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_4
-
-    :catch_0
-    move-exception v1
-
-    :try_start_1
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    new-array v3, v2, [Ljava/lang/Object;
-
-    invoke-static {v5, v1, v3}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    invoke-static {}, Landroid/os/Trace;->endSection()V
-
-    move v3, v2
-
-    :goto_2
-    if-nez v3, :cond_4
-
-    iget-object p0, p0, LEa/g;->p:Ljava/lang/String;
-
-    const-string v0, "startDecode: init OCR engine failed!"
-
-    new-array v1, v2, [Ljava/lang/Object;
-
-    invoke-static {p0, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    goto :goto_3
-
-    :cond_4
-    iget-boolean v1, p0, Lma/a;->e:Z
-
-    if-eqz v1, :cond_5
-
-    goto :goto_3
-
-    :cond_5
-    new-instance v1, LEa/b;
-
-    const/4 v3, 0x0
-
-    invoke-direct {v1, p0, v3}, LEa/b;-><init>(Ljava/lang/Object;I)V
-
-    sget-object v3, Lio/reactivex/BackpressureStrategy;->LATEST:Lio/reactivex/BackpressureStrategy;
-
-    invoke-static {v1, v3}, Lio/reactivex/Flowable;->create(Lio/reactivex/FlowableOnSubscribe;Lio/reactivex/BackpressureStrategy;)Lio/reactivex/Flowable;
-
-    move-result-object v1
-
-    sget-object v3, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraWorkScheduler:Lio/reactivex/Scheduler;
-
-    invoke-virtual {v1, v3, v2, v0}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;ZI)Lio/reactivex/Flowable;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    new-instance v1, LEa/c;
+    const/4 v1, 0x0
 
-    const/4 v3, 0x0
+    new-array v1, v1, [Ljava/lang/Object;
 
-    invoke-direct {v1, v3}, LEa/c;-><init>(I)V
+    const-string v2, "OCRManager"
 
-    new-instance v3, LEa/d;
+    invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    const/4 v4, 0x0
+    return-object p0
+.end method
 
-    invoke-direct {v3, v1, v4}, LEa/d;-><init>(Ljava/lang/Object;I)V
+.method public final c(Landroid/graphics/Point;)V
+    .locals 3
 
-    invoke-virtual {v0, v3}, Lio/reactivex/Flowable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
+    iget-object v0, p0, LEa/a;->d:Landroid/graphics/Point;
 
-    move-result-object v0
+    if-eq v0, p1, :cond_1
 
-    sget-object v1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
+    iput-object p1, p0, LEa/a;->d:Landroid/graphics/Point;
 
-    invoke-virtual {v0, v1}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+    new-instance p1, Ljava/lang/StringBuilder;
 
-    move-result-object v0
+    const-string v0, "setFocusPoint: mFocusPoint="
 
-    new-instance v1, LEa/e;
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const/4 v3, 0x0
+    iget-object v0, p0, LEa/a;->d:Landroid/graphics/Point;
 
-    invoke-direct {v1, p0, v3}, LEa/e;-><init>(Ljava/lang/Object;I)V
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    new-instance v3, LE2/e;
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    const/4 v4, 0x1
+    move-result-object p1
 
-    invoke-direct {v3, v1, v4}, LE2/e;-><init>(Ljava/lang/Object;I)V
+    const/4 v0, 0x0
 
-    invoke-virtual {v0, v3}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
+    new-array v1, v0, [Ljava/lang/Object;
 
-    iget-object p0, p0, LEa/g;->p:Ljava/lang/String;
+    const-string v2, "OCRManager"
 
-    const-string v0, "startDecode: done"
+    invoke-static {v2, p1, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-array v1, v2, [Ljava/lang/Object;
+    iget-object p0, p0, LEa/a;->d:Landroid/graphics/Point;
 
-    invoke-static {p0, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    if-eqz p0, :cond_0
 
-    :goto_3
+    sget-object p0, Lia/a$c;->r:Lia/a$c;
+
+    invoke-virtual {p0}, Lia/a$c;->a()V
+
     return-void
 
-    :goto_4
-    invoke-static {}, Landroid/os/Trace;->endSection()V
+    :cond_0
+    sget-object p0, Lia/a$c;->r:Lia/a$c;
 
-    throw p0
+    invoke-virtual {p0, v0}, Lia/a$c;->b(Z)V
 
-    nop
+    :cond_1
+    return-void
+.end method
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+.method public final d(II)V
+    .locals 1
+
+    iget-object v0, p0, LEa/a;->e:Landroid/util/Size;
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, LEa/a;->e:Landroid/util/Size;
+
+    invoke-virtual {v0}, Landroid/util/Size;->getWidth()I
+
+    move-result v0
+
+    if-ne v0, p1, :cond_1
+
+    iget-object v0, p0, LEa/a;->e:Landroid/util/Size;
+
+    invoke-virtual {v0}, Landroid/util/Size;->getHeight()I
+
+    move-result v0
+
+    if-eq v0, p2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
+    new-instance v0, Landroid/util/Size;
+
+    invoke-direct {v0, p1, p2}, Landroid/util/Size;-><init>(II)V
+
+    iput-object v0, p0, LEa/a;->e:Landroid/util/Size;
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string p2, "setFrameSize: mFrameSize="
+
+    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, LEa/a;->e:Landroid/util/Size;
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    new-array p1, p1, [Ljava/lang/Object;
+
+    const-string p2, "OCRManager"
+
+    invoke-static {p2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final e(Landroid/media/Image;Lcom/xiaomi/ocr/sdk_ocr/OCRData$RotateFlags;)V
+    .locals 2
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide v0
+
+    iget-object p0, p0, LEa/a;->a:Lub/a;
+
+    iget-object p0, p0, Lub/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;
+
+    if-nez p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p0, p1, p2}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->setOCRRegionDetectImage(Landroid/media/Image;Lcom/xiaomi/ocr/sdk_ocr/OCRData$RotateFlags;)V
+
+    :goto_0
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string p1, "setOCRRegionDetectionImage: cost time "
+
+    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide p1
+
+    sub-long/2addr p1, v0
+
+    invoke-virtual {p0, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, "ms"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    new-array p1, p1, [Ljava/lang/Object;
+
+    const-string p2, "OCRManager"
+
+    invoke-static {p2, p0, p1}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final f(Z)V
+    .locals 2
+
+    iget-object v0, p0, LEa/a;->a:Lub/a;
+
+    iget-object v1, v0, Lub/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;
+
+    if-nez v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v0}, Lub/a;->a()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    :goto_0
+    return-void
+
+    :cond_1
+    invoke-virtual {v1, p1}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->startOCRRegionDetect(Z)V
+
+    iget-object p0, p0, LEa/a;->c:Landroidx/lifecycle/MutableLiveData;
+
+    sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    invoke-virtual {p0, p1}, Landroidx/lifecycle/MutableLiveData;->postValue(Ljava/lang/Object;)V
+
+    const/4 p0, 0x0
+
+    new-array p0, p0, [Ljava/lang/Object;
+
+    const-string p1, "OCRManager"
+
+    const-string v0, "startRegionDetection: started"
+
+    invoke-static {p1, v0, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
 .end method

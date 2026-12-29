@@ -20,5 +20,5 @@
 
 
 # virtual methods
-.method public abstract updateView(Lr2/g;)V
+.method public abstract updateView(Lt2/f;)V
 .end method

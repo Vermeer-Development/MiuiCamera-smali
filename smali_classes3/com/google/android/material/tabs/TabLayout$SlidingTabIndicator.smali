@@ -299,7 +299,7 @@
 
     invoke-virtual {p1}, Landroid/animation/ValueAnimator;->start()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p1, p0, Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;->indicatorAnimator:Landroid/animation/ValueAnimator;
@@ -310,7 +310,6 @@
 
     invoke-virtual {p0, p2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    :goto_0
     return-void
 
     nop
@@ -556,12 +555,11 @@
 
     invoke-direct {p0, p3, p1, p2}, Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;->updateOrRecreateIndicatorAnimation(ZII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;->jumpIndicatorToIndicatorPosition()V
 
-    :goto_0
     return-void
 .end method
 
@@ -578,7 +576,7 @@
 
     if-eq v0, v1, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/tabs/TabLayout$SlidingTabIndicator;->this$0:Lcom/google/android/material/tabs/TabLayout;
@@ -635,7 +633,7 @@
     :cond_3
     if-gtz v5, :cond_4
 
-    return-void
+    goto :goto_3
 
     :cond_4
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -719,6 +717,7 @@
     invoke-super {p0, p1, p2}, Landroid/widget/LinearLayout;->onMeasure(II)V
 
     :cond_9
+    :goto_3
     return-void
 .end method
 

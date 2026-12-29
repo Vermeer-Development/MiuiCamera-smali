@@ -34,13 +34,13 @@
 .method public final onReceive(Landroid/content/Context;Landroid/content/Intent;)V
     .locals 6
 
-    invoke-static {}, LZ3/a;->h()Z
+    invoke-static {}, Lb4/a;->h()Z
 
     move-result p1
 
     if-nez p1, :cond_0
 
-    return-void
+    goto/16 :goto_2
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/module/video/i$a;->a:Lcom/android/camera/module/video/i;
@@ -60,31 +60,31 @@
     if-ne p1, v0, :cond_3
 
     :cond_1
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, p1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, p1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->s3()Z
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->u3()Z
 
     move-result v0
 
     if-eqz v0, :cond_3
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v3, Lb0/d;
+    const-class v3, Ld0/d;
 
-    invoke-virtual {v0, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/d;
+    check-cast v0, Ld0/d;
 
-    iget v3, v0, Lb0/d;->a:I
+    iget v3, v0, Ld0/d;->a:I
 
     const/4 v4, 0x3
 
@@ -100,13 +100,13 @@
     :goto_0
     if-ne v3, v2, :cond_4
 
-    iget-boolean v0, v0, Lb0/d;->d:Z
+    iget-boolean v0, v0, Ld0/d;->d:Z
 
     if-eqz v0, :cond_4
 
-    iget-object p1, p1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p1, p1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->X2()Z
+    invoke-virtual {p1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->Z2()Z
 
     move-result p1
 
@@ -133,7 +133,7 @@
 
     if-eqz p1, :cond_6
 
-    const-string/jumbo p1, "state"
+    const-string p1, "state"
 
     invoke-virtual {p2, p1}, Landroid/content/Intent;->hasExtra(Ljava/lang/String;)Z
 
@@ -175,13 +175,13 @@
 
     invoke-static {v5, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    iget-object p1, p1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p1, p1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->y3()Z
+    invoke-virtual {p1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->A3()Z
 
     move-result p1
 
@@ -193,7 +193,7 @@
 
     if-eqz p1, :cond_6
 
-    invoke-static {}, LG7/b;->a0()Z
+    invoke-static {}, LI7/c;->a0()Z
 
     move-result p1
 
@@ -203,7 +203,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/module/video/i;->b()V
 
-    goto :goto_2
+    return-void
 
     :cond_5
     invoke-virtual {p2, p1, v1}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
@@ -218,13 +218,13 @@
 
     invoke-static {v5, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    iget-object p1, p1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p1, p1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->y3()Z
+    invoke-virtual {p1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->A3()Z
 
     move-result p1
 
@@ -236,7 +236,7 @@
 
     if-eqz p1, :cond_6
 
-    invoke-static {}, LG7/b;->a0()Z
+    invoke-static {}, LI7/c;->a0()Z
 
     move-result p1
 

@@ -57,11 +57,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/Player$Commands;->EMPTY:Lcom/google/android/exoplayer2/Player$Commands;
 
-    new-instance v0, LA/S;
+    new-instance v0, LA2/l;
 
-    const/16 v1, 0xa
+    const/16 v1, 0xd
 
-    invoke-direct {v0, v1}, LA/S;-><init>(I)V
+    invoke-direct {v0, v1}, LA2/l;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/Player$Commands;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 

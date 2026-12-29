@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/faceunity/core/controller/prop/BasePropController;->release$lib_core_release(Lzf/a;)V
+    value = Lcom/faceunity/core/controller/prop/BasePropController;->release$lib_core_release(LCf/a;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -21,7 +21,7 @@
         "\u0000\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0004\u0010\u0004\u001a\u00020\u0000H\n\u00a2\u0006\u0004\u0008\u0001\u0010\u0002\u00a8\u0006\u0003"
     }
     d2 = {
-        "Lkf/A;",
+        "Lnf/x;",
         "run",
         "()V",
         "com/faceunity/core/controller/prop/BasePropController$release$1$1",

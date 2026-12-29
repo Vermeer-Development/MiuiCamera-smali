@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LVg/f;
+.implements LYg/g;
 .implements Lkotlin/jvm/internal/h;
 
 
@@ -61,15 +61,15 @@
 
 
 # virtual methods
-.method public final emit(Lcom/google/firebase/sessions/settings/SessionConfigs;Lof/e;)Ljava/lang/Object;
+.method public final emit(Lcom/google/firebase/sessions/settings/SessionConfigs;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -78,29 +78,29 @@
     .line 1
     iget-object p0, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$1$1;->$tmp0:Ljava/util/concurrent/atomic/AtomicReference;
 
-    invoke-static {p0, p1, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$1;->access$invokeSuspend$set(Ljava/util/concurrent/atomic/AtomicReference;Lcom/google/firebase/sessions/settings/SessionConfigs;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p1, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$1;->access$invokeSuspend$set(Ljava/util/concurrent/atomic/AtomicReference;Lcom/google/firebase/sessions/settings/SessionConfigs;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method public bridge synthetic emit(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public bridge synthetic emit(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .locals 0
 
     .line 2
     check-cast p1, Lcom/google/firebase/sessions/settings/SessionConfigs;
 
-    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$1$1;->emit(Lcom/google/firebase/sessions/settings/SessionConfigs;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$1$1;->emit(Lcom/google/firebase/sessions/settings/SessionConfigs;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -110,7 +110,7 @@
 .method public final equals(Ljava/lang/Object;)Z
     .locals 2
 
-    instance-of v0, p1, LVg/f;
+    instance-of v0, p1, LYg/g;
 
     const/4 v1, 0x0
 
@@ -120,30 +120,32 @@
 
     if-eqz v0, :cond_0
 
-    invoke-interface {p0}, Lkotlin/jvm/internal/h;->getFunctionDelegate()Lkf/a;
+    invoke-interface {p0}, Lkotlin/jvm/internal/h;->getFunctionDelegate()Lnf/a;
 
     move-result-object p0
 
     check-cast p1, Lkotlin/jvm/internal/h;
 
-    invoke-interface {p1}, Lkotlin/jvm/internal/h;->getFunctionDelegate()Lkf/a;
+    invoke-interface {p1}, Lkotlin/jvm/internal/h;->getFunctionDelegate()Lnf/a;
 
     move-result-object p1
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_0
     return v1
 .end method
 
-.method public final getFunctionDelegate()Lkf/a;
+.method public final getFunctionDelegate()Lnf/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lkf/a<",
+            "Lnf/a<",
             "*>;"
         }
     .end annotation
@@ -160,7 +162,7 @@
 .method public final hashCode()I
     .locals 0
 
-    invoke-interface {p0}, Lkotlin/jvm/internal/h;->getFunctionDelegate()Lkf/a;
+    invoke-interface {p0}, Lkotlin/jvm/internal/h;->getFunctionDelegate()Lnf/a;
 
     move-result-object p0
 

@@ -111,9 +111,6 @@
             "-TK;TV;>;"
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 .end field
 
 .field final entryFactory:Lcom/google/common/cache/LocalCache$EntryFactory;
@@ -128,9 +125,6 @@
             "Ljava/util/Map$Entry<",
             "TK;TV;>;>;"
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
     .end annotation
 .end field
 
@@ -159,9 +153,6 @@
             "Ljava/util/Set<",
             "TK;>;"
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
     .end annotation
 .end field
 
@@ -228,9 +219,6 @@
             "TV;>;"
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 .end field
 
 .field final weigher:Lcom/google/common/cache/Weigher;
@@ -276,10 +264,6 @@
 
 .method public constructor <init>(Lcom/google/common/cache/CacheBuilder;Lcom/google/common/cache/CacheLoader;)V
     .locals 11
-    .param p2    # Lcom/google/common/cache/CacheLoader;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -887,10 +871,6 @@
 
 .method public containsKey(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
 
     if-nez p1, :cond_0
 
@@ -916,10 +896,6 @@
 
 .method public containsValue(Ljava/lang/Object;)Z
     .locals 19
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
 
     move-object/from16 v0, p0
 
@@ -966,6 +942,8 @@
 
     move v15, v2
 
+    move/from16 v16, v15
+
     :goto_2
     invoke-virtual {v14}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->length()I
 
@@ -982,77 +960,67 @@
     :goto_3
     if-eqz v2, :cond_2
 
-    move-object/from16 v16, v5
+    move-object/from16 v17, v5
 
     invoke-virtual {v13, v2, v3, v4}, Lcom/google/common/cache/LocalCache$Segment;->getLiveValue(Lcom/google/common/cache/ReferenceEntry;J)Ljava/lang/Object;
 
     move-result-object v5
 
-    move-wide/from16 v17, v3
+    move-object/from16 v18, v2
 
     if-eqz v5, :cond_1
 
-    iget-object v3, v0, Lcom/google/common/cache/LocalCache;->valueEquivalence:Lcom/google/common/base/Equivalence;
+    iget-object v2, v0, Lcom/google/common/cache/LocalCache;->valueEquivalence:Lcom/google/common/base/Equivalence;
 
-    invoke-virtual {v3, v1, v5}, Lcom/google/common/base/Equivalence;->equivalent(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {v2, v1, v5}, Lcom/google/common/base/Equivalence;->equivalent(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v3
+    move-result v2
 
-    if-eqz v3, :cond_1
+    if-eqz v2, :cond_1
 
     const/4 v0, 0x1
 
     return v0
 
     :cond_1
-    invoke-interface {v2}, Lcom/google/common/cache/ReferenceEntry;->getNext()Lcom/google/common/cache/ReferenceEntry;
+    invoke-interface/range {v18 .. v18}, Lcom/google/common/cache/ReferenceEntry;->getNext()Lcom/google/common/cache/ReferenceEntry;
 
     move-result-object v2
 
-    move-object/from16 v5, v16
-
-    move-wide/from16 v3, v17
+    move-object/from16 v5, v17
 
     goto :goto_3
 
     :cond_2
-    move-wide/from16 v17, v3
-
-    move-object/from16 v16, v5
+    move-object/from16 v17, v5
 
     add-int/lit8 v15, v15, 0x1
 
     goto :goto_2
 
     :cond_3
-    move-wide/from16 v17, v3
-
-    move-object/from16 v16, v5
+    move-object/from16 v17, v5
 
     iget v2, v13, Lcom/google/common/cache/LocalCache$Segment;->modCount:I
 
-    int-to-long v2, v2
+    int-to-long v13, v2
 
-    add-long/2addr v10, v2
+    add-long/2addr v10, v13
 
     add-int/lit8 v12, v12, 0x1
 
-    move-wide/from16 v3, v17
-
-    const/4 v2, 0x0
+    move/from16 v2, v16
 
     goto :goto_1
 
     :cond_4
-    move-wide/from16 v17, v3
+    move/from16 v16, v2
 
-    move-object/from16 v16, v5
+    move-object/from16 v17, v5
 
     cmp-long v2, v10, v6
 
     if-nez v2, :cond_5
-
-    const/4 v0, 0x0
 
     goto :goto_4
 
@@ -1061,19 +1029,17 @@
 
     move-wide v6, v10
 
-    move-object/from16 v5, v16
+    move/from16 v2, v16
 
-    move-wide/from16 v3, v17
-
-    const/4 v2, 0x0
+    move-object/from16 v5, v17
 
     goto :goto_0
 
     :cond_6
-    move v0, v2
+    move/from16 v16, v2
 
     :goto_4
-    return v0
+    return v16
 .end method
 
 .method public copyEntry(Lcom/google/common/cache/ReferenceEntry;Lcom/google/common/cache/ReferenceEntry;)Lcom/google/common/cache/ReferenceEntry;
@@ -1109,7 +1075,7 @@
 .end method
 
 .method public createSegment(IJLcom/google/common/cache/AbstractCache$StatsCounter;)Lcom/google/common/cache/LocalCache$Segment;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(IJ",
@@ -1120,9 +1086,7 @@
         }
     .end annotation
 
-    new-instance v6, Lcom/google/common/cache/LocalCache$Segment;
-
-    move-object v0, v6
+    new-instance v0, Lcom/google/common/cache/LocalCache$Segment;
 
     move-object v1, p0
 
@@ -1134,7 +1098,7 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/common/cache/LocalCache$Segment;-><init>(Lcom/google/common/cache/LocalCache;IJLcom/google/common/cache/AbstractCache$StatsCounter;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public customWeigher()Z
@@ -1148,12 +1112,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1175,7 +1138,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/google/common/cache/LocalCache$EntrySet;
@@ -1184,7 +1147,6 @@
 
     iput-object v0, p0, Lcom/google/common/cache/LocalCache;->entrySet:Ljava/util/Set;
 
-    :goto_0
     return-object v0
 .end method
 
@@ -1201,12 +1163,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1230,13 +1191,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1253,12 +1213,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1275,30 +1234,25 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public get(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
             ")TV;"
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
     .end annotation
 
     if-nez p1, :cond_0
@@ -1327,6 +1281,9 @@
 
 .method public get(Ljava/lang/Object;Lcom/google/common/cache/CacheLoader;)Ljava/lang/Object;
     .locals 1
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;",
@@ -1444,9 +1401,13 @@
     if-nez p1, :cond_4
 
     :try_start_1
-    iget-object p1, p0, Lcom/google/common/cache/LocalCache;->defaultLoader:Lcom/google/common/cache/CacheLoader;
+    invoke-static {v1}, Ljava/util/Collections;->unmodifiableSet(Ljava/util/Set;)Ljava/util/Set;
 
-    invoke-virtual {p0, v1, p1}, Lcom/google/common/cache/LocalCache;->loadAll(Ljava/util/Set;Lcom/google/common/cache/CacheLoader;)Ljava/util/Map;
+    move-result-object p1
+
+    iget-object v4, p0, Lcom/google/common/cache/LocalCache;->defaultLoader:Lcom/google/common/cache/CacheLoader;
+
+    invoke-virtual {p0, p1, v4}, Lcom/google/common/cache/LocalCache;->loadAll(Ljava/util/Set;Lcom/google/common/cache/CacheLoader;)Ljava/util/Map;
 
     move-result-object p1
 
@@ -1483,27 +1444,17 @@
     :cond_3
     new-instance p1, Lcom/google/common/cache/CacheLoader$InvalidCacheLoadException;
 
-    invoke-static {v5}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    move-result-object v4
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v4}, Ljava/lang/String;->length()I
+    const-string v6, "loadAll failed to return a value for "
 
-    move-result v5
+    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    add-int/lit8 v5, v5, 0x25
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    new-instance v6, Ljava/lang/StringBuilder;
-
-    invoke-direct {v6, v5}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    const-string v5, "loadAll failed to return a value for "
-
-    invoke-virtual {v6, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v4
 
@@ -1584,7 +1535,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/google/common/collect/Maps;->newLinkedHashMap()Ljava/util/LinkedHashMap;
+    invoke-static {}, Lcom/google/common/collect/ImmutableMap;->builder()Lcom/google/common/collect/ImmutableMap$Builder;
 
     move-result-object v0
 
@@ -1618,7 +1569,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-interface {v0, v3, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v3, v4}, Lcom/google/common/collect/ImmutableMap$Builder;->put(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
 
     add-int/lit8 v1, v1, 0x1
 
@@ -1633,7 +1584,7 @@
 
     invoke-interface {p0, v2}, Lcom/google/common/cache/AbstractCache$StatsCounter;->recordMisses(I)V
 
-    invoke-static {v0}, Lcom/google/common/collect/ImmutableMap;->copyOf(Ljava/util/Map;)Lcom/google/common/collect/ImmutableMap;
+    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->buildKeepingLast()Lcom/google/common/collect/ImmutableMap;
 
     move-result-object p0
 
@@ -1642,10 +1593,6 @@
 
 .method public getEntry(Ljava/lang/Object;)Lcom/google/common/cache/ReferenceEntry;
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1688,9 +1635,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
-
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
@@ -1715,14 +1659,13 @@
 
     invoke-interface {p0, v0}, Lcom/google/common/cache/AbstractCache$StatsCounter;->recordMisses(I)V
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     iget-object p0, p0, Lcom/google/common/cache/LocalCache;->globalStatsCounter:Lcom/google/common/cache/AbstractCache$StatsCounter;
 
     invoke-interface {p0, v0}, Lcom/google/common/cache/AbstractCache$StatsCounter;->recordHits(I)V
 
-    :goto_0
     return-object p1
 .end method
 
@@ -1734,9 +1677,6 @@
             "Lcom/google/common/cache/ReferenceEntry<",
             "TK;TV;>;J)TV;"
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
     .end annotation
 
     invoke-interface {p1}, Lcom/google/common/cache/ReferenceEntry;->getKey()Ljava/lang/Object;
@@ -1777,14 +1717,6 @@
 
 .method public getOrDefault(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1793,16 +1725,13 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
-
     invoke-virtual {p0, p1}, Lcom/google/common/cache/LocalCache;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    move-object p2, p0
+    return-object p0
 
     :cond_0
     return-object p2
@@ -1833,10 +1762,6 @@
 
 .method public hash(Ljava/lang/Object;)I
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/common/cache/LocalCache;->keyEquivalence:Lcom/google/common/base/Equivalence;
 
@@ -1885,91 +1810,87 @@
 .end method
 
 .method public isEmpty()Z
-    .locals 9
+    .locals 10
 
     iget-object p0, p0, Lcom/google/common/cache/LocalCache;->segments:[Lcom/google/common/cache/LocalCache$Segment;
 
-    const-wide/16 v0, 0x0
+    array-length v0, p0
 
-    const/4 v2, 0x0
+    const-wide/16 v1, 0x0
 
-    move-wide v4, v0
+    const/4 v3, 0x0
 
-    move v3, v2
+    move-wide v5, v1
+
+    move v4, v3
 
     :goto_0
-    array-length v6, p0
+    if-ge v4, v0, :cond_1
 
-    if-ge v3, v6, :cond_1
+    aget-object v7, p0, v4
 
-    aget-object v6, p0, v3
+    iget v8, v7, Lcom/google/common/cache/LocalCache$Segment;->count:I
 
-    iget v6, v6, Lcom/google/common/cache/LocalCache$Segment;->count:I
+    if-eqz v8, :cond_0
 
-    if-eqz v6, :cond_0
-
-    return v2
+    return v3
 
     :cond_0
-    aget-object v6, p0, v3
-
-    iget v6, v6, Lcom/google/common/cache/LocalCache$Segment;->modCount:I
-
-    int-to-long v6, v6
-
-    add-long/2addr v4, v6
-
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_0
-
-    :cond_1
-    cmp-long v3, v4, v0
-
-    const/4 v6, 0x1
-
-    if-eqz v3, :cond_5
-
-    move v3, v2
-
-    :goto_1
-    array-length v7, p0
-
-    if-ge v3, v7, :cond_3
-
-    aget-object v7, p0, v3
-
-    iget v7, v7, Lcom/google/common/cache/LocalCache$Segment;->count:I
-
-    if-eqz v7, :cond_2
-
-    return v2
-
-    :cond_2
-    aget-object v7, p0, v3
-
     iget v7, v7, Lcom/google/common/cache/LocalCache$Segment;->modCount:I
 
     int-to-long v7, v7
 
-    sub-long/2addr v4, v7
+    add-long/2addr v5, v7
 
-    add-int/lit8 v3, v3, 0x1
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    cmp-long v0, v5, v1
+
+    const/4 v4, 0x1
+
+    if-eqz v0, :cond_5
+
+    array-length v0, p0
+
+    move v7, v3
+
+    :goto_1
+    if-ge v7, v0, :cond_3
+
+    aget-object v8, p0, v7
+
+    iget v9, v8, Lcom/google/common/cache/LocalCache$Segment;->count:I
+
+    if-eqz v9, :cond_2
+
+    return v3
+
+    :cond_2
+    iget v8, v8, Lcom/google/common/cache/LocalCache$Segment;->modCount:I
+
+    int-to-long v8, v8
+
+    sub-long/2addr v5, v8
+
+    add-int/lit8 v7, v7, 0x1
 
     goto :goto_1
 
     :cond_3
-    cmp-long p0, v4, v0
+    cmp-long p0, v5, v1
 
     if-nez p0, :cond_4
 
-    move v2, v6
+    return v4
 
     :cond_4
-    return v2
+    return v3
 
     :cond_5
-    return v6
+    return v4
 .end method
 
 .method public isExpired(Lcom/google/common/cache/ReferenceEntry;J)Z
@@ -2062,12 +1983,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2085,7 +2005,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/google/common/cache/LocalCache$KeySet;
@@ -2094,7 +2014,6 @@
 
     iput-object v0, p0, Lcom/google/common/cache/LocalCache;->keySet:Ljava/util/Set;
 
-    :goto_0
     return-object v0
 .end method
 
@@ -2116,9 +2035,6 @@
         value = {
             Ljava/util/concurrent/ExecutionException;
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
     .end annotation
 
     invoke-static {p2}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
@@ -2223,19 +2139,17 @@
 
     new-instance p0, Lcom/google/common/cache/CacheLoader$InvalidCacheLoadException;
 
-    invoke-static {p2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    new-instance p1, Ljava/lang/StringBuilder;
 
-    move-result-object p1
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    move-result p2
+    const-string p2, " returned null keys or values from loadAll"
 
-    add-int/lit8 p2, p2, 0x2a
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v0, " returned null keys or values from loadAll"
-
-    invoke-static {p2, p1, v0}, LB3/d;->a(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p1
 
@@ -2256,19 +2170,17 @@
 
     new-instance p0, Lcom/google/common/cache/CacheLoader$InvalidCacheLoadException;
 
-    invoke-static {p2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    new-instance p1, Ljava/lang/StringBuilder;
 
-    move-result-object p1
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    move-result p2
+    const-string p2, " returned null map from loadAll"
 
-    add-int/lit8 p2, p2, 0x1f
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v0, " returned null map from loadAll"
-
-    invoke-static {p2, p1, v0}, LB3/d;->a(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p1
 
@@ -2357,47 +2269,43 @@
 .end method
 
 .method public longSize()J
-    .locals 6
+    .locals 7
 
     iget-object p0, p0, Lcom/google/common/cache/LocalCache;->segments:[Lcom/google/common/cache/LocalCache$Segment;
 
-    const-wide/16 v0, 0x0
+    array-length v0, p0
 
-    const/4 v2, 0x0
+    const-wide/16 v1, 0x0
 
-    move v3, v2
+    const/4 v3, 0x0
+
+    move v4, v3
 
     :goto_0
-    array-length v4, p0
+    if-ge v4, v0, :cond_0
 
-    if-ge v3, v4, :cond_0
+    aget-object v5, p0, v4
 
-    aget-object v4, p0, v3
+    iget v5, v5, Lcom/google/common/cache/LocalCache$Segment;->count:I
 
-    iget v4, v4, Lcom/google/common/cache/LocalCache$Segment;->count:I
+    invoke-static {v3, v5}, Ljava/lang/Math;->max(II)I
 
-    invoke-static {v2, v4}, Ljava/lang/Math;->max(II)I
+    move-result v5
 
-    move-result v4
+    int-to-long v5, v5
 
-    int-to-long v4, v4
+    add-long/2addr v1, v5
 
-    add-long/2addr v0, v4
-
-    add-int/lit8 v3, v3, 0x1
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_0
 
     :cond_0
-    return-wide v0
+    return-wide v1
 .end method
 
 .method public newEntry(Ljava/lang/Object;ILcom/google/common/cache/ReferenceEntry;)Lcom/google/common/cache/ReferenceEntry;
     .locals 0
-    .param p3    # Lcom/google/common/cache/ReferenceEntry;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
     .end annotation
 
@@ -2529,6 +2437,9 @@
 
 .method public put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 2
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;TV;)TV;"
@@ -2716,13 +2627,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2746,13 +2656,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2798,21 +2707,19 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public remove(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -2847,14 +2754,8 @@
 
 .method public remove(Ljava/lang/Object;Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     if-eqz p1, :cond_1
 
@@ -2888,6 +2789,9 @@
 
 .method public replace(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;TV;)TV;"
@@ -2919,10 +2823,9 @@
 
 .method public replace(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Z
     .locals 1
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;TV;TV;)Z"
@@ -3018,13 +2921,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -3048,13 +2950,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -3069,12 +2970,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3089,12 +2989,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3118,13 +3017,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -3152,7 +3050,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/google/common/cache/LocalCache$Values;
@@ -3161,6 +3059,5 @@
 
     iput-object v0, p0, Lcom/google/common/cache/LocalCache;->values:Ljava/util/Collection;
 
-    :goto_0
     return-object v0
 .end method

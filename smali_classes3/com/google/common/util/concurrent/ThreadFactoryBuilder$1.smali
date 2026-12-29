@@ -63,6 +63,8 @@
 
     move-result-object p1
 
+    invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
     iget-object v0, p0, Lcom/google/common/util/concurrent/ThreadFactoryBuilder$1;->val$nameFormat:Ljava/lang/String;
 
     if-eqz v0, :cond_0

@@ -3,246 +3,493 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lio/reactivex/functions/BiFunction;
-
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Object;",
-        "Lio/reactivex/functions/BiFunction<",
-        "Ljava/util/List<",
-        "Lc4/d;",
-        ">;",
-        "Lc4/f;",
-        "Lcom/xiaomi/microfilm/vlog/vv/t;",
-        ">;"
-    }
-.end annotation
+.implements LD5/a;
+.implements Lcom/android/camera/ui/TextureVideoView$d;
 
 
 # instance fields
-.field public a:Ljava/lang/String;
+.field public a:Lcom/android/camera/ui/TextureVideoView;
+
+.field public b:Landroid/widget/ImageView;
+
+.field public c:Landroid/widget/ImageView;
+
+.field public final d:Lcom/xiaomi/microfilm/vlog/vv/t;
+
+.field public final e:Lcom/xiaomi/microfilm/vlog/vv/VVItem;
+
+.field public final f:Landroid/graphics/Rect;
+
+.field public g:Lcom/xiaomi/mediaprocess/MediaEffectGraph;
+
+.field public h:Lcom/xiaomi/mediaprocess/EffectMediaPlayer;
+
+.field public i:Z
+
+
+# direct methods
+.method public constructor <init>(Lcom/xiaomi/microfilm/vlog/vv/VVItem;Lcom/xiaomi/microfilm/vlog/vv/t;)V
+    .locals 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->f:Landroid/graphics/Rect;
+
+    iput-object p2, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->d:Lcom/xiaomi/microfilm/vlog/vv/t;
+
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->e:Lcom/xiaomi/microfilm/vlog/vv/VVItem;
+
+    if-nez p1, :cond_0
+
+    const/4 p1, 0x0
+
+    new-array v0, p1, [Ljava/lang/Object;
+
+    const-string v1, "VVWPI"
+
+    const-string v2, "createFromRawInfo"
+
+    invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object p2, p2, Lcom/xiaomi/microfilm/vlog/vv/t;->f:Ljava/lang/String;
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget-object p2, Ljava/io/File;->separator:Ljava/lang/String;
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p2, "raw_info"
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-static {p2}, Lcom/xiaomi/microfilm/vlog/vv/VVItem;->e(Ljava/lang/String;)Lcom/xiaomi/microfilm/vlog/vv/VVItem;
+
+    move-result-object p2
+
+    iput-object p2, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->e:Lcom/xiaomi/microfilm/vlog/vv/VVItem;
+
+    if-nez p2, :cond_0
+
+    const-string p0, "create failed"
+
+    new-array p1, p1, [Ljava/lang/Object;
+
+    invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+.end method
 
 
 # virtual methods
-.method public final apply(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 13
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/Exception;
-        }
+.method public final a(II)V
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    check-cast p1, Ljava/util/List;
+    return-void
+.end method
 
-    check-cast p2, Lc4/f;
+.method public final b()V
+    .locals 0
 
-    const-string v0, "data"
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/vv/u;->k()V
 
-    const-string v1, "VVListBiFunction"
+    return-void
+.end method
 
-    new-instance v2, Lcom/xiaomi/microfilm/vlog/vv/t;
+.method public final c(ILandroid/view/View;)V
+    .locals 0
 
-    invoke-direct {v2}, Lcom/xiaomi/microfilm/vlog/vv/t;-><init>()V
+    return-void
+.end method
+
+.method public final d(Landroid/view/Surface;)V
+    .locals 3
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->i:Z
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->i:Z
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->a:Lcom/android/camera/ui/TextureVideoView;
+
+    const/16 v1, 0x780
+
+    const/16 v2, 0x438
+
+    invoke-virtual {v0, v1, v2}, Lcom/android/camera/ui/TextureVideoView;->h(II)V
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/microfilm/vlog/vv/u;->j(Landroid/view/Surface;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final e()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final f(Landroid/view/View;)I
+    .locals 2
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->f:Landroid/graphics/Rect;
+
+    invoke-virtual {p1, p0}, Landroid/view/View;->getLocalVisibleRect(Landroid/graphics/Rect;)Z
+
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
+
+    move-result p1
+
+    iget v0, p0, Landroid/graphics/Rect;->top:I
+
+    const/16 v1, 0x64
+
+    if-lez v0, :cond_0
+
+    sub-int p0, p1, v0
+
+    mul-int/2addr p0, v1
+
+    div-int/2addr p0, p1
+
+    return p0
+
+    :cond_0
+    iget p0, p0, Landroid/graphics/Rect;->bottom:I
+
+    if-lez p0, :cond_1
+
+    if-ge p0, p1, :cond_1
+
+    mul-int/2addr p0, v1
+
+    div-int/2addr p0, p1
+
+    return p0
+
+    :cond_1
+    return v1
+.end method
+
+.method public final g(I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final h()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final i()Z
+    .locals 1
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->a:Lcom/android/camera/ui/TextureVideoView;
+
+    if-eqz v0, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->d:Lcom/xiaomi/microfilm/vlog/vv/t;
+
+    if-eqz p0, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/t;->d:Ljava/util/ArrayList;
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+
+    move-result p0
+
+    if-lez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final j(Landroid/view/Surface;)V
+    .locals 4
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->e:Lcom/xiaomi/microfilm/vlog/vv/VVItem;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->a:Lcom/android/camera/ui/TextureVideoView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const-string v2, "c++_shared"
+
+    invoke-static {v1, v2}, Lcom/google/android/play/core/splitinstall/SplitInstallHelper;->loadLibrary(Landroid/content/Context;Ljava/lang/String;)V
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->a:Lcom/android/camera/ui/TextureVideoView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const-string v2, "ffmpeg"
+
+    invoke-static {v1, v2}, Lcom/google/android/play/core/splitinstall/SplitInstallHelper;->loadLibrary(Landroid/content/Context;Ljava/lang/String;)V
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->a:Lcom/android/camera/ui/TextureVideoView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const-string v2, "vvmediaeditor"
+
+    invoke-static {v1, v2}, Lcom/google/android/play/core/splitinstall/SplitInstallHelper;->loadLibrary(Landroid/content/Context;Ljava/lang/String;)V
+
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->a:Lcom/android/camera/ui/TextureVideoView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object v2
+
+    const/16 v3, 0x7b
+
+    invoke-static {v1, v3, v2}, Lcom/xiaomi/vlog/SystemUtil;->Init(Landroid/content/Context;ILjava/lang/String;)V
+
+    iget-object v1, v0, Lcom/xiaomi/microfilm/vlog/vv/VVItem;->h:Ljava/lang/String;
+
+    new-instance v2, Ljava/util/ArrayList;
+
+    iget-object v3, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->d:Lcom/xiaomi/microfilm/vlog/vv/t;
+
+    iget-object v3, v3, Lcom/xiaomi/microfilm/vlog/vv/t;->d:Ljava/util/ArrayList;
+
+    invoke-direct {v2, v3}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
     const/4 v3, 0x0
 
-    :try_start_0
-    new-instance v4, Lorg/json/JSONObject;
+    new-array v3, v3, [Ljava/lang/String;
 
-    iget-object p2, p2, Lc4/f;->a:Ljava/lang/String;
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
-    invoke-direct {v4, p2}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
+    move-result-object v2
 
-    invoke-virtual {v2, v4}, Lcom/xiaomi/microfilm/vlog/vv/t;->f(Lorg/json/JSONObject;)V
+    check-cast v2, [Ljava/lang/String;
 
-    invoke-virtual {v4, v0}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+    new-instance v3, Lcom/xiaomi/mediaprocess/MediaEffectGraph;
 
-    move-result-object p2
+    invoke-direct {v3}, Lcom/xiaomi/mediaprocess/MediaEffectGraph;-><init>()V
 
-    const/4 v5, 0x0
+    iput-object v3, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->g:Lcom/xiaomi/mediaprocess/MediaEffectGraph;
 
-    move v6, v5
+    invoke-virtual {v3}, Lcom/xiaomi/mediaprocess/MediaEffectGraph;->c()V
 
-    :goto_0
-    invoke-virtual {p2}, Lorg/json/JSONArray;->length()I
+    iget-object v3, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->g:Lcom/xiaomi/mediaprocess/MediaEffectGraph;
 
-    move-result v7
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    if-ge v6, v7, :cond_3
+    invoke-static {}, Lcom/xiaomi/mediaprocess/MediaEffectGraph;->e()V
 
-    invoke-virtual {p2, v6}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
+    iget-object v3, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->g:Lcom/xiaomi/mediaprocess/MediaEffectGraph;
 
-    move-result-object v7
+    iget-object v0, v0, Lcom/android/camera/resource/BaseResourceItem;->baseArchivesFolder:Ljava/lang/String;
 
-    const-string v8, "placeholder"
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {v7, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, Lcom/xiaomi/mediaprocess/MediaEffectGraph;->b([Ljava/lang/String;Ljava/lang/String;)V
 
-    move-result-object v8
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->g:Lcom/xiaomi/mediaprocess/MediaEffectGraph;
 
-    invoke-static {v8}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-virtual {v0, v1}, Lcom/xiaomi/mediaprocess/MediaEffectGraph;->a(Ljava/lang/String;)V
 
-    move-result v8
+    new-instance v0, Lcom/xiaomi/mediaprocess/EffectMediaPlayer;
 
-    if-eqz v8, :cond_0
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->g:Lcom/xiaomi/mediaprocess/MediaEffectGraph;
 
-    goto :goto_1
+    invoke-direct {v0, v1}, Lcom/xiaomi/mediaprocess/EffectMediaPlayer;-><init>(Lcom/xiaomi/mediaprocess/MediaEffectGraph;)V
 
-    :cond_0
-    const-string v8, "id"
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->h:Lcom/xiaomi/mediaprocess/EffectMediaPlayer;
 
-    invoke-virtual {v7, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/xiaomi/mediaprocess/EffectMediaPlayer;->a()V
 
-    move-result-object v8
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->h:Lcom/xiaomi/mediaprocess/EffectMediaPlayer;
 
-    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+    new-instance v1, Lcom/xiaomi/microfilm/vlog/vv/u$a;
 
-    move-result-object v9
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
-    :cond_1
-    invoke-interface {v9}, Ljava/util/Iterator;->hasNext()Z
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result v10
+    invoke-static {v1}, Lcom/xiaomi/mediaprocess/EffectMediaPlayer;->g(Lcom/xiaomi/mediaprocess/EffectNotifier;)V
 
-    if-eqz v10, :cond_2
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->h:Lcom/xiaomi/mediaprocess/EffectMediaPlayer;
 
-    invoke-interface {v9}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v10
+    invoke-static {p1}, Lcom/xiaomi/mediaprocess/EffectMediaPlayer;->h(Landroid/view/Surface;)V
 
-    check-cast v10, Lc4/d;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->h:Lcom/xiaomi/mediaprocess/EffectMediaPlayer;
 
-    iget-object v11, v10, Lc4/d;->a:Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {v8, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-static {}, Lcom/xiaomi/mediaprocess/EffectMediaPlayer;->k()V
 
-    move-result v11
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->h:Lcom/xiaomi/mediaprocess/EffectMediaPlayer;
 
-    if-eqz v11, :cond_1
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string v8, "uri"
+    invoke-static {}, Lcom/xiaomi/mediaprocess/EffectMediaPlayer;->f()V
 
-    iget-wide v11, v10, Lc4/d;->c:J
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->h:Lcom/xiaomi/mediaprocess/EffectMediaPlayer;
 
-    invoke-static {v11, v12}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v9
+    invoke-static {}, Lcom/xiaomi/mediaprocess/EffectMediaPlayer;->e()V
 
-    invoke-virtual {v7, v8, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->h:Lcom/xiaomi/mediaprocess/EffectMediaPlayer;
 
-    const-string v8, "iconUrl"
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v9, v10, Lc4/d;->b:Ljava/lang/String;
+    invoke-static {}, Lcom/xiaomi/mediaprocess/EffectMediaPlayer;->i()V
 
-    invoke-virtual {v7, v8, v9}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+    return-void
+.end method
 
-    goto :goto_1
+.method public final k()V
+    .locals 3
 
-    :catchall_0
-    move-exception p0
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/vv/u;->i()Z
 
-    goto :goto_4
+    move-result v0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_3
-
-    :cond_2
-    :goto_1
-    add-int/lit8 v6, v6, 0x1
+    if-nez v0, :cond_0
 
     goto :goto_0
 
+    :cond_0
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->a:Lcom/android/camera/ui/TextureVideoView;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->a:Lcom/android/camera/ui/TextureVideoView;
+
+    const/4 v2, 0x2
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->setImportantForAccessibility(I)V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->c:Landroid/widget/ImageView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v0
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->c:Landroid/widget/ImageView;
+
+    invoke-virtual {v0, v2}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    :cond_1
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->b:Landroid/widget/ImageView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->b:Landroid/widget/ImageView;
+
+    invoke-virtual {v0, v2}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    :cond_2
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->h:Lcom/xiaomi/mediaprocess/EffectMediaPlayer;
+
+    if-eqz v0, :cond_3
+
+    invoke-static {}, Lcom/xiaomi/mediaprocess/EffectMediaPlayer;->j()V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->h:Lcom/xiaomi/mediaprocess/EffectMediaPlayer;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, Lcom/xiaomi/mediaprocess/EffectMediaPlayer;->b()V
+
+    iput-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->h:Lcom/xiaomi/mediaprocess/EffectMediaPlayer;
+
     :cond_3
-    invoke-virtual {v4, v0, p2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->g:Lcom/xiaomi/mediaprocess/MediaEffectGraph;
 
-    invoke-virtual {v4}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
+    if-eqz v0, :cond_4
 
-    move-result-object p1
+    invoke-virtual {v0}, Lcom/xiaomi/mediaprocess/MediaEffectGraph;->d()V
 
-    invoke-virtual {p1}, Ljava/lang/String;->getBytes()[B
-
-    move-result-object p2
-
-    array-length p2, p2
-
-    new-instance v0, Ljava/io/BufferedOutputStream;
-
-    new-instance v4, Ljava/io/FileOutputStream;
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->a:Ljava/lang/String;
-
-    invoke-direct {v4, p0}, Ljava/io/FileOutputStream;-><init>(Ljava/lang/String;)V
-
-    invoke-direct {v0, v4}, Ljava/io/BufferedOutputStream;-><init>(Ljava/io/OutputStream;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    :try_start_1
-    invoke-virtual {p1}, Ljava/lang/String;->getBytes()[B
-
-    move-result-object p0
-
-    invoke-virtual {v0, p0, v5, p2}, Ljava/io/BufferedOutputStream;->write([BII)V
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_2
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    :try_start_2
-    invoke-virtual {v0}, Ljava/io/OutputStream;->close()V
-    :try_end_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
-
-    goto :goto_2
-
-    :catch_1
-    move-exception p0
-
-    invoke-static {v1, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    :goto_2
-    return-object v2
-
-    :catchall_1
-    move-exception p0
-
-    move-object v3, v0
-
-    goto :goto_4
-
-    :catch_2
-    move-exception p0
-
-    move-object v3, v0
-
-    :goto_3
-    :try_start_3
-    invoke-static {v1, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    throw p0
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    :goto_4
-    if-eqz v3, :cond_4
-
-    :try_start_4
-    invoke-virtual {v3}, Ljava/io/OutputStream;->close()V
-    :try_end_4
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_3
-
-    goto :goto_5
-
-    :catch_3
-    move-exception p1
-
-    invoke-static {v1, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)V
+    iput-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/u;->g:Lcom/xiaomi/mediaprocess/MediaEffectGraph;
 
     :cond_4
-    :goto_5
-    throw p0
+    :goto_0
+    return-void
+.end method
+
+.method public final onError(II)V
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    return-void
+.end method
+
+.method public final onPrepared()V
+    .locals 0
+
+    return-void
 .end method

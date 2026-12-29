@@ -144,19 +144,17 @@
 
     if-eq v4, v3, :cond_1
 
-    new-instance v0, Lcom/google/android/exoplayer2/extractor/mp3/XingSeeker;
+    new-instance v13, Lcom/google/android/exoplayer2/extractor/mp3/XingSeeker;
 
-    iget v1, v2, Lcom/google/android/exoplayer2/audio/MpegAudioUtil$Header;->frameSize:I
-
-    move-object v13, v0
+    iget v0, v2, Lcom/google/android/exoplayer2/audio/MpegAudioUtil$Header;->frameSize:I
 
     move-wide/from16 v14, p2
 
-    move/from16 v16, v1
+    move/from16 v16, v0
 
     invoke-direct/range {v13 .. v18}, Lcom/google/android/exoplayer2/extractor/mp3/XingSeeker;-><init>(JIJ)V
 
-    return-object v0
+    return-object v13
 
     :cond_1
     invoke-virtual/range {p5 .. p5}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt()J
@@ -201,7 +199,7 @@
 
     const-string v7, ", "
 
-    invoke-static {v0, v1, v3, v7}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v3, v7}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -216,21 +214,19 @@
     invoke-static {v1, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
-    new-instance v0, Lcom/google/android/exoplayer2/extractor/mp3/XingSeeker;
+    new-instance v13, Lcom/google/android/exoplayer2/extractor/mp3/XingSeeker;
 
-    iget v1, v2, Lcom/google/android/exoplayer2/audio/MpegAudioUtil$Header;->frameSize:I
-
-    move-object v13, v0
+    iget v0, v2, Lcom/google/android/exoplayer2/audio/MpegAudioUtil$Header;->frameSize:I
 
     move-wide/from16 v14, p2
 
-    move/from16 v16, v1
+    move/from16 v16, v0
 
     move-object/from16 v21, v4
 
     invoke-direct/range {v13 .. v21}, Lcom/google/android/exoplayer2/extractor/mp3/XingSeeker;-><init>(JIJJ[J)V
 
-    return-object v0
+    return-object v13
 
     :cond_4
     :goto_1
@@ -278,7 +274,7 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/extractor/mp3/XingSeeker;->isSeekable()Z
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/extractor/mp3/XingSeeker;->isSeekable()Z
 
     move-result v1
 
@@ -359,33 +355,33 @@
 
     aget-wide v7, v6, v5
 
-    long-to-double v7, v7
+    long-to-double v14, v7
 
-    const/16 v9, 0x63
+    const/16 v7, 0x63
 
-    if-ne v5, v9, :cond_3
+    if-ne v5, v7, :cond_3
 
     move-wide v12, v10
 
     goto :goto_0
 
     :cond_3
-    add-int/lit8 v9, v5, 0x1
+    add-int/lit8 v7, v5, 0x1
 
-    aget-wide v12, v6, v9
+    aget-wide v6, v6, v7
 
-    long-to-double v12, v12
+    long-to-double v6, v6
+
+    move-wide v12, v6
 
     :goto_0
     int-to-double v5, v5
 
     sub-double v16, v3, v5
 
-    move-wide v14, v7
+    move-wide/from16 v18, v14
 
-    move-wide/from16 v18, v7
-
-    invoke-static/range {v12 .. v19}, LA/N;->a(DDDD)D
+    invoke-static/range {v12 .. v19}, LAc/u;->a(DDDD)D
 
     move-result-wide v7
 
@@ -557,11 +553,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

@@ -532,35 +532,34 @@
 
     invoke-static {p1, p0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :pswitch_0
     const/16 p0, 0x20
 
     invoke-virtual {p1, p0}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
 
-    goto :goto_1
+    return-void
 
     :pswitch_1
     const/16 p0, 0x26
 
     invoke-virtual {p1, p0}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
 
-    goto :goto_1
+    return-void
 
     :pswitch_2
     const/16 p0, 0x3c
 
     invoke-virtual {p1, p0}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
 
-    goto :goto_1
+    return-void
 
     :pswitch_3
     const/16 p0, 0x3e
 
     invoke-virtual {p1, p0}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
 
-    :goto_1
     return-void
 
     nop
@@ -648,7 +647,7 @@
 
     iget-object v3, v3, Lcom/google/android/exoplayer2/text/webvtt/WebvttCueParser$StartTag;->name:Ljava/lang/String;
 
-    const-string/jumbo v4, "rt"
+    const-string v4, "rt"
 
     invoke-virtual {v4, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -780,7 +779,7 @@
     goto/16 :goto_0
 
     :sswitch_0
-    const-string/jumbo v8, "ruby"
+    const-string v8, "ruby"
 
     invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -908,7 +907,7 @@
     :goto_0
     packed-switch v7, :pswitch_data_0
 
-    return-void
+    goto :goto_3
 
     :pswitch_0
     invoke-static {p3, p0, p1, p2, p4}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCueParser;->applyRubySpans(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Lcom/google/android/exoplayer2/text/webvtt/WebvttCueParser$StartTag;Ljava/util/List;Ljava/util/List;)V
@@ -975,7 +974,10 @@
     goto :goto_2
 
     :cond_8
+    :goto_3
     return-void
+
+    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -1007,7 +1009,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     invoke-virtual {p1}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;->getStyle()I
@@ -1183,6 +1185,7 @@
     invoke-virtual {p0, p1, p2, p3, v2}, Landroid/text/SpannableStringBuilder;->setSpan(Ljava/lang/Object;III)V
 
     :cond_a
+    :goto_1
     return-void
 .end method
 
@@ -1203,13 +1206,12 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    add-int/lit8 p0, p1, 0x1
+    add-int/lit8 p1, p1, 0x1
 
-    :goto_0
-    return p0
+    return p1
 .end method
 
 .method private static firstKnownRubyPosition(III)I
@@ -1418,7 +1420,7 @@
     goto/16 :goto_0
 
     :sswitch_0
-    const-string/jumbo v3, "ruby"
+    const-string v3, "ruby"
 
     invoke-virtual {p0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -1450,7 +1452,7 @@
     goto :goto_0
 
     :sswitch_2
-    const-string/jumbo v3, "rt"
+    const-string v3, "rt"
 
     invoke-virtual {p0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -2375,9 +2377,7 @@
 
     move-result-object p1
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v1
+    sget-object v1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     invoke-static {p0, p1, v1, v0, p2}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCueParser;->applySpansForTag(Ljava/lang/String;Lcom/google/android/exoplayer2/text/webvtt/WebvttCueParser$StartTag;Ljava/util/List;Landroid/text/SpannableStringBuilder;Ljava/util/List;)V
 
@@ -2564,7 +2564,7 @@
 
     iput v2, p1, Lcom/google/android/exoplayer2/text/webvtt/WebvttCueParser$WebvttCueInfoBuilder;->lineType:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {p0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
@@ -2579,7 +2579,6 @@
 
     iput p0, p1, Lcom/google/android/exoplayer2/text/webvtt/WebvttCueParser$WebvttCueInfoBuilder;->lineType:I
 
-    :goto_0
     return-void
 .end method
 
@@ -2830,7 +2829,7 @@
     goto :goto_0
 
     :sswitch_1
-    const-string/jumbo v6, "right"
+    const-string v6, "right"
 
     invoke-virtual {p0, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -2937,6 +2936,8 @@
     :pswitch_4
     return v4
 
+    nop
+
     :sswitch_data_0
     .sparse-switch
         -0x514d33ab -> :sswitch_5
@@ -2971,7 +2972,7 @@
 
     if-nez v0, :cond_1
 
-    const-string/jumbo v0, "rl"
+    const-string v0, "rl"
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

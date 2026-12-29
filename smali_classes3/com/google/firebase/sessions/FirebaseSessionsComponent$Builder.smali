@@ -26,9 +26,9 @@
         "Landroid/content/Context;",
         "appContext",
         "(Landroid/content/Context;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;",
-        "Lof/h;",
+        "Lrf/g;",
         "backgroundDispatcher",
-        "(Lof/h;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;",
+        "(Lrf/g;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;",
         "blockingDispatcher",
         "Lcom/google/firebase/FirebaseApp;",
         "firebaseApp",
@@ -61,8 +61,8 @@
     .end annotation
 .end method
 
-.method public abstract backgroundDispatcher(Lof/h;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;
-    .param p1    # Lof/h;
+.method public abstract backgroundDispatcher(Lrf/g;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;
+    .param p1    # Lrf/g;
         .annotation runtime Lcom/google/firebase/annotations/concurrent/Background;
         .end annotation
     .end param
@@ -70,8 +70,8 @@
     .end annotation
 .end method
 
-.method public abstract blockingDispatcher(Lof/h;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;
-    .param p1    # Lof/h;
+.method public abstract blockingDispatcher(Lrf/g;)Lcom/google/firebase/sessions/FirebaseSessionsComponent$Builder;
+    .param p1    # Lrf/g;
         .annotation runtime Lcom/google/firebase/annotations/concurrent/Blocking;
         .end annotation
     .end param

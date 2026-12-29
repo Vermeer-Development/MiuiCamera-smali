@@ -70,10 +70,6 @@
 .end method
 
 .method public abstract contains(Ljava/lang/Object;)Z
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 .end method
 
 .method public bridge synthetic iterator()Ljava/util/Iterator;
@@ -88,10 +84,6 @@
 
 .method public final remove(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
@@ -259,8 +251,6 @@
 
 .method public zze()[Ljava/lang/Object;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     const/4 p0, 0x0
 

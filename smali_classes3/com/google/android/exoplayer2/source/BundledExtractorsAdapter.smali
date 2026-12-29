@@ -61,12 +61,11 @@
 
     move-result-wide v0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     const-wide/16 v0, -0x1
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -93,19 +92,17 @@
         }
     .end annotation
 
-    new-instance v6, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;
+    new-instance v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;
 
-    move-object v0, v6
+    move-object v2, p1
 
-    move-object v1, p1
+    move-wide v3, p4
 
-    move-wide v2, p4
+    move-wide v5, p6
 
-    move-wide v4, p6
+    invoke-direct/range {v1 .. v6}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;-><init>(Lcom/google/android/exoplayer2/upstream/DataReader;JJ)V
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;-><init>(Lcom/google/android/exoplayer2/upstream/DataReader;JJ)V
-
-    iput-object v6, p0, Lcom/google/android/exoplayer2/source/BundledExtractorsAdapter;->extractorInput:Lcom/google/android/exoplayer2/extractor/ExtractorInput;
+    iput-object v1, p0, Lcom/google/android/exoplayer2/source/BundledExtractorsAdapter;->extractorInput:Lcom/google/android/exoplayer2/extractor/ExtractorInput;
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/source/BundledExtractorsAdapter;->extractor:Lcom/google/android/exoplayer2/extractor/Extractor;
 
@@ -122,13 +119,13 @@
 
     array-length p3, p1
 
-    const/4 p6, 0x0
+    const/4 p4, 0x0
 
-    const/4 p7, 0x1
+    const/4 p5, 0x1
 
-    if-ne p3, p7, :cond_1
+    if-ne p3, p5, :cond_1
 
-    aget-object p1, p1, p6
+    aget-object p1, p1, p4
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/source/BundledExtractorsAdapter;->extractor:Lcom/google/android/exoplayer2/extractor/Extractor;
 
@@ -137,64 +134,66 @@
     :cond_1
     array-length p3, p1
 
-    move v0, p6
+    move p6, p4
 
     :goto_0
-    if-ge v0, p3, :cond_7
+    if-ge p6, p3, :cond_7
 
-    aget-object v1, p1, v0
+    aget-object p7, p1, p6
 
     :try_start_0
-    invoke-interface {v1, v6}, Lcom/google/android/exoplayer2/extractor/Extractor;->sniff(Lcom/google/android/exoplayer2/extractor/ExtractorInput;)Z
+    invoke-interface {p7, v1}, Lcom/google/android/exoplayer2/extractor/Extractor;->sniff(Lcom/google/android/exoplayer2/extractor/ExtractorInput;)Z
 
-    move-result v2
+    move-result v0
 
-    if-eqz v2, :cond_2
+    if-eqz v0, :cond_2
 
-    iput-object v1, p0, Lcom/google/android/exoplayer2/source/BundledExtractorsAdapter;->extractor:Lcom/google/android/exoplayer2/extractor/Extractor;
+    iput-object p7, p0, Lcom/google/android/exoplayer2/source/BundledExtractorsAdapter;->extractor:Lcom/google/android/exoplayer2/extractor/Extractor;
     :try_end_0
     .catch Ljava/io/EOFException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-static {p7}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
+    invoke-static {p5}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
-    invoke-interface {v6}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->resetPeekPosition()V
+    invoke-interface {v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->resetPeekPosition()V
 
     goto :goto_5
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_3
 
     :cond_2
-    iget-object v1, p0, Lcom/google/android/exoplayer2/source/BundledExtractorsAdapter;->extractor:Lcom/google/android/exoplayer2/extractor/Extractor;
+    iget-object p7, p0, Lcom/google/android/exoplayer2/source/BundledExtractorsAdapter;->extractor:Lcom/google/android/exoplayer2/extractor/Extractor;
 
-    if-nez v1, :cond_4
+    if-nez p7, :cond_4
 
-    invoke-interface {v6}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPosition()J
+    invoke-interface {v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPosition()J
 
-    move-result-wide v1
+    move-result-wide v5
 
-    cmp-long v1, v1, p4
+    cmp-long p7, v5, v3
 
-    if-nez v1, :cond_3
+    if-nez p7, :cond_3
 
     goto :goto_1
 
     :cond_3
-    move v1, p6
+    move p7, p4
 
     goto :goto_2
 
     :cond_4
     :goto_1
-    move v1, p7
+    move p7, p5
 
     :goto_2
-    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
+    invoke-static {p7}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
-    invoke-interface {v6}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->resetPeekPosition()V
+    invoke-interface {v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->resetPeekPosition()V
 
     goto :goto_4
 
@@ -203,41 +202,41 @@
 
     if-nez p0, :cond_5
 
-    invoke-interface {v6}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPosition()J
+    invoke-interface {v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPosition()J
 
     move-result-wide p2
 
-    cmp-long p0, p2, p4
+    cmp-long p0, p2, v3
 
     if-nez p0, :cond_6
 
     :cond_5
-    move p6, p7
+    move p4, p5
 
     :cond_6
-    invoke-static {p6}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
+    invoke-static {p4}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
-    invoke-interface {v6}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->resetPeekPosition()V
+    invoke-interface {v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->resetPeekPosition()V
 
     throw p1
 
     :catch_0
-    iget-object v1, p0, Lcom/google/android/exoplayer2/source/BundledExtractorsAdapter;->extractor:Lcom/google/android/exoplayer2/extractor/Extractor;
+    iget-object p7, p0, Lcom/google/android/exoplayer2/source/BundledExtractorsAdapter;->extractor:Lcom/google/android/exoplayer2/extractor/Extractor;
 
-    if-nez v1, :cond_4
+    if-nez p7, :cond_4
 
-    invoke-interface {v6}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPosition()J
+    invoke-interface {v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPosition()J
 
-    move-result-wide v1
+    move-result-wide v5
 
-    cmp-long v1, v1, p4
+    cmp-long p7, v5, v3
 
-    if-nez v1, :cond_3
+    if-nez p7, :cond_3
 
     goto :goto_1
 
     :goto_4
-    add-int/lit8 v0, v0, 0x1
+    add-int/lit8 p6, p6, 0x1
 
     goto :goto_0
 
@@ -269,7 +268,7 @@
 
     const-string p4, ") could read the stream."
 
-    invoke-static {p3, p1, p4}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p1, p4}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

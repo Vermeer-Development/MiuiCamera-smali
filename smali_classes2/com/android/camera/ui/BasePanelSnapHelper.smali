@@ -434,7 +434,7 @@
 
     invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v0}, LVa/a;->j(Ljava/lang/StringBuilder;[I)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/F;->g(Ljava/lang/StringBuilder;[I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -667,13 +667,10 @@
     :goto_2
     if-lt v7, v0, :cond_c
 
-    goto :goto_3
+    return v4
 
     :cond_c
-    move v4, v7
-
-    :goto_3
-    return v4
+    return v7
 .end method
 
 .method public final getVerticalHelper(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)Landroidx/recyclerview/widget/OrientationHelper;

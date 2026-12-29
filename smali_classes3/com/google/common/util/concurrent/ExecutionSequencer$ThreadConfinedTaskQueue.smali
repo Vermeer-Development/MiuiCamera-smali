@@ -16,19 +16,10 @@
 
 # instance fields
 .field nextExecutor:Ljava/util/concurrent/Executor;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field nextTask:Ljava/lang/Runnable;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field thread:Ljava/lang/Thread;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods

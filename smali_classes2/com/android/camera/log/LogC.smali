@@ -19,7 +19,7 @@
 
     const-string v2, "C_"
 
-    invoke-static {v0, v1, v2}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -45,7 +45,7 @@
 
     sget-object v1, Lcom/android/camera/log/LogC;->CONTINUAL:Ljava/lang/String;
 
-    invoke-static {v0, v1, p0}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -84,7 +84,7 @@
 
     invoke-static {p0, p1}, Lcom/android/camera/log/LogC;->logv(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
@@ -95,6 +95,5 @@
 
     invoke-static {p0, p1}, Lcom/android/camera/log/LogC;->logv(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method

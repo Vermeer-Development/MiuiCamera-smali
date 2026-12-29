@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/r;
+.implements LCf/r;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/r<",
+        "LCf/r<",
         "Landroid/database/sqlite/SQLiteDatabase;",
         "Landroid/database/sqlite/SQLiteCursorDriver;",
         "Ljava/lang/String;",

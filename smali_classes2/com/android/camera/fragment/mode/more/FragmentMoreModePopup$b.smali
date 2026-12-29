@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->Ug(Z)V
+    value = Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->fh(Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -53,7 +53,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const-string v0, "mode_margin"
@@ -64,6 +64,7 @@
 
     if-nez p2, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1

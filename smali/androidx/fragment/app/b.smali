@@ -34,13 +34,13 @@
 .method public final run()V
     .locals 2
 
-    iget-object v0, p0, Landroidx/fragment/app/b;->c:Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionEffect;
+    iget-object v0, p0, Landroidx/fragment/app/b;->b:Landroidx/fragment/app/SpecialEffectsController$Operation;
 
-    iget-object v1, p0, Landroidx/fragment/app/b;->a:Landroidx/fragment/app/SpecialEffectsController$Operation;
+    iget-object v1, p0, Landroidx/fragment/app/b;->c:Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionEffect;
 
-    iget-object p0, p0, Landroidx/fragment/app/b;->b:Landroidx/fragment/app/SpecialEffectsController$Operation;
+    iget-object p0, p0, Landroidx/fragment/app/b;->a:Landroidx/fragment/app/SpecialEffectsController$Operation;
 
-    invoke-static {v1, p0, v0}, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionEffect;->a(Landroidx/fragment/app/SpecialEffectsController$Operation;Landroidx/fragment/app/SpecialEffectsController$Operation;Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionEffect;)V
+    invoke-static {p0, v0, v1}, Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionEffect;->a(Landroidx/fragment/app/SpecialEffectsController$Operation;Landroidx/fragment/app/SpecialEffectsController$Operation;Landroidx/fragment/app/DefaultSpecialEffectsController$TransitionEffect;)V
 
     return-void
 .end method

@@ -68,16 +68,18 @@
 
     const/4 v0, 0x0
 
+    move v1, v0
+
     :goto_0
     :try_start_0
-    iget-object v1, p0, Landroidx/core/app/PendingIntentCompat$GatedCallback;->mComplete:Ljava/util/concurrent/CountDownLatch;
+    iget-object v0, p0, Landroidx/core/app/PendingIntentCompat$GatedCallback;->mComplete:Ljava/util/concurrent/CountDownLatch;
 
-    invoke-virtual {v1}, Ljava/util/concurrent/CountDownLatch;->await()V
+    invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->await()V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -110,9 +112,27 @@
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
 
-    if-eqz v0, :cond_2
+    move-object p0, v0
+
+    goto :goto_1
+
+    :catch_0
+    move-object v2, p1
+
+    move-object v3, p2
+
+    move v4, p3
+
+    move-object v5, p4
+
+    move-object v6, p5
+
+    goto :goto_2
+
+    :goto_1
+    if-eqz v1, :cond_2
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
@@ -123,8 +143,18 @@
     :cond_2
     throw p0
 
-    :catch_0
-    const/4 v0, 0x1
+    :goto_2
+    const/4 v1, 0x1
+
+    move-object p1, v2
+
+    move-object p2, v3
+
+    move p3, v4
+
+    move-object p4, v5
+
+    move-object p5, v6
 
     goto :goto_0
 .end method
@@ -174,9 +204,9 @@
     return-object p0
 
     :cond_0
-    new-instance v0, Landroidx/core/app/c;
+    new-instance v0, Landroidx/core/app/b;
 
-    invoke-direct {v0, p0}, Landroidx/core/app/c;-><init>(Landroidx/core/app/PendingIntentCompat$GatedCallback;)V
+    invoke-direct {v0, p0}, Landroidx/core/app/b;-><init>(Landroidx/core/app/PendingIntentCompat$GatedCallback;)V
 
     return-object v0
 .end method

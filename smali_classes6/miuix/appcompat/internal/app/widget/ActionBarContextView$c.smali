@@ -52,7 +52,7 @@
 
     invoke-direct {p0}, Lmiuix/animation/listener/TransitionListener;-><init>()V
 
-    sget-object p1, LWh/j;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+    sget-object p1, Lai/j;->b:Ljava/util/concurrent/atomic/AtomicInteger;
 
     invoke-virtual {p1}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
 
@@ -70,15 +70,15 @@
 
     iget p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;->a:I
 
-    invoke-static {p1}, LWh/j;->a(I)V
+    invoke-static {p1}, Lai/j;->a(I)V
 
     iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;->h:Lmiuix/appcompat/internal/app/widget/ActionBarContextView;
 
-    iget-boolean v0, p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->z0:Z
+    iget-boolean v0, p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->y0:Z
 
     if-nez v0, :cond_2
 
-    iget-object v0, p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w0:Ljava/util/ArrayList;
+    iget-object v0, p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:Ljava/util/ArrayList;
 
     if-nez v0, :cond_0
 
@@ -104,7 +104,7 @@
 
     iget-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;->b:Z
 
-    invoke-interface {v1, v2}, Lmiuix/view/a;->d(Z)V
+    invoke-interface {v1, v2}, Lmiuix/view/a;->e(Z)V
 
     goto :goto_0
 
@@ -112,9 +112,9 @@
     :goto_1
     const/4 p0, 0x1
 
-    iput-boolean p0, p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->z0:Z
+    iput-boolean p0, p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->y0:Z
 
-    iput-boolean p0, p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->P0:Z
+    iput-boolean p0, p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->O0:Z
 
     :cond_2
     return-void
@@ -125,7 +125,7 @@
 
     iget p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;->a:I
 
-    invoke-static {p0}, LWh/j;->b(I)V
+    invoke-static {p0}, Lai/j;->b(I)V
 
     return-void
 .end method
@@ -137,7 +137,7 @@
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->P0:Z
+    iput-boolean v0, p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->O0:Z
 
     iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;->g:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;
 
@@ -151,12 +151,12 @@
 
     iget-object p1, p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;->b:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e$a;
 
-    invoke-interface {p1}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e$a;->a()V
+    invoke-interface {p1}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e$a;->b()V
 
     :cond_0
     iget p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;->a:I
 
-    invoke-static {p0}, LWh/j;->b(I)V
+    invoke-static {p0}, Lai/j;->b(I)V
 
     return-void
 .end method
@@ -185,7 +185,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     invoke-virtual {p1}, Lmiuix/animation/listener/UpdateInfo;->getFloatValue()F
@@ -230,7 +230,7 @@
     :goto_0
     iget-object p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$c;->h:Lmiuix/appcompat/internal/app/widget/ActionBarContextView;
 
-    iget-object p2, p2, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->w0:Ljava/util/ArrayList;
+    iget-object p2, p2, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->v0:Ljava/util/ArrayList;
 
     if-nez p2, :cond_2
 

@@ -34,7 +34,7 @@
 
     if-nez v0, :cond_0
 
-    const-string v0, "org.robolectric.Robolectric"
+    const-string/jumbo v0, "org.robolectric.Robolectric"
 
     invoke-static {v0}, Landroidx/datastore/preferences/protobuf/Android;->getClassForName(Ljava/lang/String;)Ljava/lang/Class;
 
@@ -127,12 +127,11 @@
     :cond_0
     const/4 v0, 0x0
 
-    goto :goto_1
+    return v0
 
     :cond_1
     :goto_0
     const/4 v0, 0x1
 
-    :goto_1
     return v0
 .end method

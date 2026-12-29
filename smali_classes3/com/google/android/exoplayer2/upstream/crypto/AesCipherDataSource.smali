@@ -100,7 +100,7 @@
 .end method
 
 .method public open(Lcom/google/android/exoplayer2/upstream/DataSpec;)J
-    .locals 9
+    .locals 10
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -113,25 +113,23 @@
 
     move-result-wide v0
 
-    new-instance v8, Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;
+    new-instance v2, Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;
 
     iget-object v4, p0, Lcom/google/android/exoplayer2/upstream/crypto/AesCipherDataSource;->secretKey:[B
 
     iget-object v5, p1, Lcom/google/android/exoplayer2/upstream/DataSpec;->key:Ljava/lang/String;
 
-    iget-wide v2, p1, Lcom/google/android/exoplayer2/upstream/DataSpec;->uriPositionOffset:J
+    iget-wide v6, p1, Lcom/google/android/exoplayer2/upstream/DataSpec;->uriPositionOffset:J
 
-    iget-wide v6, p1, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
+    iget-wide v8, p1, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    add-long/2addr v6, v2
+    add-long/2addr v6, v8
 
     const/4 v3, 0x2
 
-    move-object v2, v8
-
     invoke-direct/range {v2 .. v7}, Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;-><init>(I[BLjava/lang/String;J)V
 
-    iput-object v8, p0, Lcom/google/android/exoplayer2/upstream/crypto/AesCipherDataSource;->cipher:Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;
+    iput-object v2, p0, Lcom/google/android/exoplayer2/upstream/crypto/AesCipherDataSource;->cipher:Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;
 
     return-wide v0
 .end method

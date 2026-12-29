@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lq2/c;
+.implements Ls2/b;
 
 
 # annotations
@@ -63,13 +63,13 @@
 
     invoke-static {p0, v0}, Lcom/android/camera/log/LogK;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0, p1, p2}, LV3/B;->d1(ILjava/lang/String;)V
+    invoke-interface {p0, p1, p2}, LX3/B;->e1(ILjava/lang/String;)V
 
     :cond_0
     return-void
@@ -78,7 +78,7 @@
 .method public final s()Z
     .locals 0
 
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result p0
 

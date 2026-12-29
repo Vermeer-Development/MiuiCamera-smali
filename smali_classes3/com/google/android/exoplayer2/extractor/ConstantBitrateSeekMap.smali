@@ -86,7 +86,7 @@
     .line 9
     iput-wide p1, p0, Lcom/google/android/exoplayer2/extractor/ConstantBitrateSeekMap;->durationUs:J
 
-    goto :goto_0
+    return-void
 
     :cond_1
     sub-long p6, p1, p3
@@ -101,7 +101,6 @@
 
     iput-wide p1, p0, Lcom/google/android/exoplayer2/extractor/ConstantBitrateSeekMap;->durationUs:J
 
-    :goto_0
     return-void
 .end method
 
@@ -320,12 +319,11 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method

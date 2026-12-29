@@ -14,7 +14,7 @@
         "info",
         "",
         "tag",
-        "Lkf/A;",
+        "Lnf/x;",
         "safeAccept",
         "(Landroidx/core/util/Consumer;Landroidx/work/WorkerExceptionInfo;Ljava/lang/String;)V",
         "work-runtime_release"
@@ -61,7 +61,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -74,6 +74,5 @@
 
     invoke-virtual {p1, p2, v0, p0}, Landroidx/work/Logger;->error(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method

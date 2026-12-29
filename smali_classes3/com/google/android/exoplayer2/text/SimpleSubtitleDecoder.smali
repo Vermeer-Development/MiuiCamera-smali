@@ -187,7 +187,7 @@
     const/high16 p0, -0x80000000
 
     .line 5
-    invoke-virtual {p2, p0}, Lcom/google/android/exoplayer2/decoder/Buffer;->clearFlag(I)V
+    invoke-virtual {v2, p0}, Lcom/google/android/exoplayer2/decoder/Buffer;->clearFlag(I)V
     :try_end_0
     .catch Lcom/google/android/exoplayer2/text/SubtitleDecoderException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -196,7 +196,9 @@
     return-object p0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     return-object p0
 .end method

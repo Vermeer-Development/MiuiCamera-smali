@@ -19,14 +19,14 @@
         "Lkotlin/Function3;",
         "Landroid/graphics/ImageDecoder;",
         "Landroid/graphics/ImageDecoder$ImageInfo;",
-        "Lkf/A;",
+        "Lnf/x;",
         "action",
         "Landroid/graphics/Bitmap;",
         "decodeBitmap",
-        "(Landroid/graphics/ImageDecoder$Source;Lzf/q;)Landroid/graphics/Bitmap;",
+        "(Landroid/graphics/ImageDecoder$Source;LCf/q;)Landroid/graphics/Bitmap;",
         "Landroid/graphics/drawable/Drawable;",
         "decodeDrawable",
-        "(Landroid/graphics/ImageDecoder$Source;Lzf/q;)Landroid/graphics/drawable/Drawable;",
+        "(Landroid/graphics/ImageDecoder$Source;LCf/q;)Landroid/graphics/drawable/Drawable;",
         "core-ktx_release"
     }
     k = 0x2
@@ -40,7 +40,7 @@
 
 
 # direct methods
-.method public static final decodeBitmap(Landroid/graphics/ImageDecoder$Source;Lzf/q;)Landroid/graphics/Bitmap;
+.method public static final decodeBitmap(Landroid/graphics/ImageDecoder$Source;LCf/q;)Landroid/graphics/Bitmap;
     .locals 1
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x1c
@@ -50,14 +50,14 @@
         value = {
             "(",
             "Landroid/graphics/ImageDecoder$Source;",
-            "Lzf/q<",
+            "LCf/q<",
             "-",
             "Landroid/graphics/ImageDecoder;",
             "-",
             "Landroid/graphics/ImageDecoder$ImageInfo;",
             "-",
             "Landroid/graphics/ImageDecoder$Source;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/graphics/Bitmap;"
         }
@@ -65,7 +65,7 @@
 
     new-instance v0, Landroidx/core/graphics/ImageDecoderKt$decodeBitmap$1;
 
-    invoke-direct {v0, p1}, Landroidx/core/graphics/ImageDecoderKt$decodeBitmap$1;-><init>(Lzf/q;)V
+    invoke-direct {v0, p1}, Landroidx/core/graphics/ImageDecoderKt$decodeBitmap$1;-><init>(LCf/q;)V
 
     invoke-static {p0, v0}, Landroid/graphics/ImageDecoder;->decodeBitmap(Landroid/graphics/ImageDecoder$Source;Landroid/graphics/ImageDecoder$OnHeaderDecodedListener;)Landroid/graphics/Bitmap;
 
@@ -74,7 +74,7 @@
     return-object p0
 .end method
 
-.method public static final decodeDrawable(Landroid/graphics/ImageDecoder$Source;Lzf/q;)Landroid/graphics/drawable/Drawable;
+.method public static final decodeDrawable(Landroid/graphics/ImageDecoder$Source;LCf/q;)Landroid/graphics/drawable/Drawable;
     .locals 1
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x1c
@@ -84,14 +84,14 @@
         value = {
             "(",
             "Landroid/graphics/ImageDecoder$Source;",
-            "Lzf/q<",
+            "LCf/q<",
             "-",
             "Landroid/graphics/ImageDecoder;",
             "-",
             "Landroid/graphics/ImageDecoder$ImageInfo;",
             "-",
             "Landroid/graphics/ImageDecoder$Source;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/graphics/drawable/Drawable;"
         }
@@ -99,7 +99,7 @@
 
     new-instance v0, Landroidx/core/graphics/ImageDecoderKt$decodeDrawable$1;
 
-    invoke-direct {v0, p1}, Landroidx/core/graphics/ImageDecoderKt$decodeDrawable$1;-><init>(Lzf/q;)V
+    invoke-direct {v0, p1}, Landroidx/core/graphics/ImageDecoderKt$decodeDrawable$1;-><init>(LCf/q;)V
 
     invoke-static {p0, v0}, Landroid/graphics/ImageDecoder;->decodeDrawable(Landroid/graphics/ImageDecoder$Source;Landroid/graphics/ImageDecoder$OnHeaderDecodedListener;)Landroid/graphics/drawable/Drawable;
 

@@ -626,16 +626,15 @@
 
     invoke-interface {p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzfn;->zzad()Z
 
-    move-result v3
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     instance-of p0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzew;
 
     if-eqz p0, :cond_1
 
-    :goto_0
     return v3
 
     :cond_1
@@ -722,7 +721,7 @@
 
     move-result v1
 
-    invoke-static {v1, v1, v2}, LA/S;->b(III)I
+    invoke-static {v1, v1, v2}, LA2/l;->e(III)I
 
     move-result v1
 

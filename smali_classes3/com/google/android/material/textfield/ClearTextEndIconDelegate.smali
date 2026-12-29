@@ -170,7 +170,7 @@
 
     invoke-virtual {p0}, Landroid/animation/AnimatorSet;->end()V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     if-nez p1, :cond_2
@@ -190,7 +190,6 @@
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->end()V
 
     :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -490,12 +489,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

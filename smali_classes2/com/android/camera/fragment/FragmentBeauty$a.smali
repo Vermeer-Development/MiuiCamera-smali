@@ -50,7 +50,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/FragmentBeauty;->sh(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/FragmentBeauty;->Th(Ljava/lang/String;)V
 
     :cond_0
     return-void

@@ -274,7 +274,7 @@
     :catch_1
     const-string v1, "Invalid bitrate header: "
 
-    invoke-static {v1, v2, v3}, LA/N;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2, v3}, LC/s2;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     move v1, v5
 
@@ -458,16 +458,14 @@
     move v6, v2
 
     :catch_3
-    invoke-static {v0, p0, v3}, LA/N;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, v3}, LC/s2;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_7
 
     :goto_8
     if-eqz v1, :cond_8
 
-    new-instance p0, Lcom/google/android/exoplayer2/metadata/icy/IcyHeaders;
-
-    move-object v7, p0
+    new-instance v7, Lcom/google/android/exoplayer2/metadata/icy/IcyHeaders;
 
     invoke-direct/range {v7 .. v13}, Lcom/google/android/exoplayer2/metadata/icy/IcyHeaders;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ZI)V
 
@@ -501,7 +499,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -511,7 +509,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/metadata/icy/IcyHeaders;
@@ -564,16 +562,10 @@
 
     if-ne p0, p1, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 

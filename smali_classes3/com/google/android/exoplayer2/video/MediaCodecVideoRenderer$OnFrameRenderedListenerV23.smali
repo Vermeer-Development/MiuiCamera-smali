@@ -60,7 +60,7 @@
 
     if-eq p0, v1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const-wide v1, 0x7fffffffffffffffL
@@ -71,7 +71,7 @@
 
     invoke-static {v0}, Lcom/google/android/exoplayer2/video/MediaCodecVideoRenderer;->access$000(Lcom/google/android/exoplayer2/video/MediaCodecVideoRenderer;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     :try_start_0
@@ -79,7 +79,7 @@
     :try_end_0
     .catch Lcom/google/android/exoplayer2/ExoPlaybackException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p1
@@ -150,11 +150,10 @@
 
     invoke-virtual {p0, p1}, Landroid/os/Handler;->sendMessageAtFrontOfQueue(Landroid/os/Message;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p2, p3}, Lcom/google/android/exoplayer2/video/MediaCodecVideoRenderer$OnFrameRenderedListenerV23;->handleFrameRendered(J)V
 
-    :goto_0
     return-void
 .end method

@@ -42,7 +42,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/common/collect/MapMakerInternalMap;II)V
+.method public constructor <init>(Lcom/google/common/collect/MapMakerInternalMap;I)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -52,11 +52,11 @@
             "Lcom/google/common/collect/MapMakerInternalMap$WeakKeyStrongValueEntry<",
             "TK;TV;>;",
             "Lcom/google/common/collect/MapMakerInternalMap$WeakKeyStrongValueSegment<",
-            "TK;TV;>;>;II)V"
+            "TK;TV;>;>;I)V"
         }
     .end annotation
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/google/common/collect/MapMakerInternalMap$Segment;-><init>(Lcom/google/common/collect/MapMakerInternalMap;II)V
+    invoke-direct {p0, p1, p2}, Lcom/google/common/collect/MapMakerInternalMap$Segment;-><init>(Lcom/google/common/collect/MapMakerInternalMap;I)V
 
     new-instance p1, Ljava/lang/ref/ReferenceQueue;
 
@@ -67,7 +67,7 @@
     return-void
 .end method
 
-.method public static synthetic access$300(Lcom/google/common/collect/MapMakerInternalMap$WeakKeyStrongValueSegment;)Ljava/lang/ref/ReferenceQueue;
+.method public static synthetic access$1200(Lcom/google/common/collect/MapMakerInternalMap$WeakKeyStrongValueSegment;)Ljava/lang/ref/ReferenceQueue;
     .locals 0
 
     iget-object p0, p0, Lcom/google/common/collect/MapMakerInternalMap$WeakKeyStrongValueSegment;->queueForKeys:Ljava/lang/ref/ReferenceQueue;

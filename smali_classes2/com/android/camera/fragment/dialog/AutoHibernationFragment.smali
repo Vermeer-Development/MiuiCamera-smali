@@ -5,8 +5,8 @@
 # interfaces
 .implements Landroid/view/View$OnClickListener;
 .implements Landroid/content/DialogInterface$OnKeyListener;
-.implements LV3/Y;
-.implements LV3/g;
+.implements LX3/Y;
+.implements LX3/g;
 
 
 # annotations
@@ -134,7 +134,129 @@
     return-void
 .end method
 
-.method public final Ha(Ljava/lang/String;Ljava/lang/String;)V
+.method public Ga(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 2
+
+    iget v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->H:I
+
+    const/16 v1, 0xa2
+
+    if-eq v0, v1, :cond_2
+
+    const/16 v1, 0xa4
+
+    if-eq v0, v1, :cond_2
+
+    const/16 v1, 0xa9
+
+    if-eq v0, v1, :cond_0
+
+    const/16 p2, 0xb4
+
+    if-eq v0, p2, :cond_2
+
+    const/16 p2, 0xbb
+
+    if-eq v0, p2, :cond_2
+
+    const/16 p2, 0xbf
+
+    if-eq v0, p2, :cond_2
+
+    const/16 p2, 0xd6
+
+    if-eq v0, p2, :cond_2
+
+    const/16 p2, 0xe3
+
+    if-eq v0, p2, :cond_2
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->d:Landroid/widget/TextView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    :cond_1
+    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_3
+
+    iget-object p0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->e:Landroid/widget/TextView;
+
+    invoke-virtual {p0, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+
+    :cond_2
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p2
+
+    if-nez p2, :cond_3
+
+    iget-object p0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->h:Landroid/widget/TextView;
+
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    :cond_3
+    :goto_0
+    return-void
+.end method
+
+.method public final Kg()V
+    .locals 3
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const-string v1, "AutoHibernation"
+
+    const-string v2, "dismissAutoHibernation"
+
+    invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    sget-boolean v0, LI7/c;->i:Z
+
+    sget-object v0, LI7/c$b;->a:LI7/c;
+
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->f5()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {}, LX3/M0;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, LC/z;
+
+    const/16 v2, 0x1d
+
+    invoke-direct {v1, v2}, LC/z;-><init>(I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
+
+    return-void
+.end method
+
+.method public final Na(Ljava/lang/String;Ljava/lang/String;)V
     .locals 2
 
     iget v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->H:I
@@ -246,7 +368,7 @@
     invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
 
     :goto_1
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->Qa()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->ab()V
 
     return-void
 
@@ -258,30 +380,96 @@
     .end packed-switch
 .end method
 
-.method public final J9()V
-    .locals 3
+.method public final S2()V
+    .locals 4
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "supportProMode"
+        type = 0x0
+    .end annotation
 
-    invoke-static {}, LV3/h;->impl()Ljava/util/Optional;
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isResumed()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    new-instance v1, LA/I0;
+    const-class v1, Ld0/B0;
 
-    const/16 v2, 0x8
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    invoke-direct {v1, p0, v2}, LA/I0;-><init>(Ljava/lang/Object;I)V
+    move-result-object v0
+
+    check-cast v0, Ld0/B0;
+
+    const/16 v1, 0xa7
+
+    invoke-virtual {v0, v1}, Ld0/B0;->getComponentValue(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v0
+
+    const-wide/32 v2, 0xf4240
+
+    div-long/2addr v0, v2
+
+    iget-object p0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->b:Lcom/android/camera/ui/AutoHibernationView;
+
+    iget-object p0, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lj5/a;
+
+    if-eqz p0, :cond_0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    invoke-virtual {p0, v0, v1, v2, v3}, Lj5/a;->b(JFZ)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final V7(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->A:Ljava/lang/String;
+
+    iput-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->C:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public final V9()V
+    .locals 3
+
+    invoke-static {}, LX3/h;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, LH1/e;
+
+    const/4 v2, 0x3
+
+    invoke-direct {v1, p0, v2}, LH1/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/D;
+    new-instance v1, LA2/k;
 
-    const/16 v2, 0xa
+    const/4 v2, 0x7
 
-    invoke-direct {v1, p0, v2}, LA3/D;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LA2/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -293,81 +481,38 @@
 
     move-result-object p0
 
-    new-instance v0, LA/K0;
+    new-instance v0, LC/a0;
 
-    const/16 v1, 0x8
+    const/16 v1, 0xc
 
-    invoke-direct {v0, v1}, LA/K0;-><init>(I)V
+    invoke-direct {v0, v1}, LC/a0;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/u1;
+    new-instance v0, LC/p;
 
     const/16 v1, 0x9
 
-    invoke-direct {v0, v1}, LA/u1;-><init>(I)V
+    invoke-direct {v0, v1}, LC/p;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/v1;
+    new-instance v0, LA2/n;
 
-    const/16 v1, 0x1a
+    const/16 v1, 0x19
 
-    invoke-direct {v0, v1}, LA/v1;-><init>(I)V
+    invoke-direct {v0, v1}, LA2/n;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 .end method
 
-.method public final Kg()V
-    .locals 3
-
-    const/4 v0, 0x0
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    const-string v1, "AutoHibernation"
-
-    const-string v2, "dismissAutoHibernation"
-
-    invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    sget-boolean v0, LG7/b;->i:Z
-
-    sget-object v0, LG7/b$b;->a:LG7/b;
-
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
-
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->d5()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    invoke-static {}, LV3/M0;->impl()Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v1, LA/l0;
-
-    const/16 v2, 0x1d
-
-    invoke-direct {v1, v2}, LA/l0;-><init>(I)V
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
-
-    return-void
-.end method
-
-.method public final Qa()V
+.method public final ab()V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->o:Ljava/util/Calendar;
@@ -389,7 +534,7 @@
 
     move-result v0
 
-    invoke-static {}, Lt6/b;->b()Z
+    invoke-static {}, Lv6/b;->b()Z
 
     move-result v1
 
@@ -414,13 +559,13 @@
     const-string v0, ""
 
     :goto_0
-    invoke-static {}, Lt6/b;->b()Z
+    invoke-static {}, Lv6/b;->b()Z
 
     move-result v1
 
     if-eqz v1, :cond_2
 
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -449,7 +594,7 @@
     move-result-object v0
 
     :cond_2
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -475,152 +620,7 @@
     return-void
 .end method
 
-.method public final R2()V
-    .locals 4
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "supportProMode"
-        type = 0x0
-    .end annotation
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isResumed()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object v0
-
-    const-class v1, Lb0/C0;
-
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lb0/C0;
-
-    const/16 v1, 0xa7
-
-    invoke-virtual {v0, v1}, Lb0/C0;->getComponentValue(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
-
-    move-result-wide v0
-
-    const-wide/32 v2, 0xf4240
-
-    div-long/2addr v0, v2
-
-    iget-object p0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->b:Lcom/android/camera/ui/AutoHibernationView;
-
-    iget-object p0, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lh5/a;
-
-    if-eqz p0, :cond_0
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x1
-
-    invoke-virtual {p0, v0, v1, v2, v3}, Lh5/a;->b(JFZ)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final X7(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 0
-
-    iput-object p1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->A:Ljava/lang/String;
-
-    iput-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->C:Ljava/lang/String;
-
-    return-void
-.end method
-
-.method public X9(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 2
-
-    iget v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->H:I
-
-    const/16 v1, 0xa2
-
-    if-eq v0, v1, :cond_2
-
-    const/16 v1, 0xa4
-
-    if-eq v0, v1, :cond_2
-
-    const/16 v1, 0xa9
-
-    if-eq v0, v1, :cond_0
-
-    const/16 p2, 0xb4
-
-    if-eq v0, p2, :cond_2
-
-    const/16 p2, 0xbb
-
-    if-eq v0, p2, :cond_2
-
-    const/16 p2, 0xbf
-
-    if-eq v0, p2, :cond_2
-
-    const/16 p2, 0xd6
-
-    if-eq v0, p2, :cond_2
-
-    const/16 p2, 0xe3
-
-    if-eq v0, p2, :cond_2
-
-    goto :goto_0
-
-    :cond_0
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    iget-object v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->d:Landroid/widget/TextView;
-
-    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    :cond_1
-    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_3
-
-    iget-object p0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->e:Landroid/widget/TextView;
-
-    invoke-virtual {p0, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    goto :goto_0
-
-    :cond_2
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result p2
-
-    if-nez p2, :cond_3
-
-    iget-object p0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->h:Landroid/widget/TextView;
-
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    :cond_3
-    :goto_0
-    return-void
-.end method
-
-.method public final lg()V
+.method public final kg()V
     .locals 1
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isResumed()Z
@@ -648,17 +648,17 @@
 
     if-eqz p0, :cond_1
 
-    iget-object p0, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lh5/a;
+    iget-object p0, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lj5/a;
 
     if-eqz p0, :cond_1
 
     const/4 v0, 0x0
 
-    iput v0, p0, Lh5/a;->d:F
+    iput v0, p0, Lj5/a;->d:F
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lh5/a;->e:Z
+    iput-boolean v0, p0, Lj5/a;->e:Z
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -666,7 +666,7 @@
     return-void
 .end method
 
-.method public n3(Ljava/lang/String;Ljava/lang/String;)V
+.method public o3(Ljava/lang/String;Ljava/lang/String;)V
     .locals 1
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isResumed()Z
@@ -675,7 +675,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->Ha(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->Na(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     return-void
@@ -692,11 +692,11 @@
 
     move-result-object v0
 
-    new-instance v1, LA3/I0;
+    new-instance v1, LC/f;
 
-    const/4 v2, 0x7
+    const/16 v2, 0xb
 
-    invoke-direct {v1, v2}, LA3/I0;-><init>(I)V
+    invoke-direct {v1, v2}, LC/f;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -704,40 +704,37 @@
 
     invoke-super {p0, p1}, Landroidx/fragment/app/DialogFragment;->onActivityCreated(Landroid/os/Bundle;)V
 
-    new-instance p0, LA/E;
+    new-instance p0, LA2/a;
 
-    const/16 p1, 0x16
+    const/16 p1, 0x1b
 
-    invoke-direct {p0, p1}, LA/E;-><init>(I)V
+    invoke-direct {p0, p1}, LA2/a;-><init>(I)V
 
     invoke-virtual {v0, p0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, Ls0/e;->r()Z
+    invoke-static {}, Lu0/d;->r()Z
 
     move-result p0
 
     if-nez p0, :cond_0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p0}, LG7/b;->v()V
+    invoke-virtual {p0}, LI7/c;->v()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    new-instance p0, LA/Q1;
+    new-instance p0, LYa/h;
 
-    const/16 p1, 0x1b
+    const/4 p1, 0x1
 
-    const/4 v1, 0x0
-
-    invoke-direct {p0, p1, v1}, LA/Q1;-><init>(IB)V
+    invoke-direct {p0, p1}, LYa/h;-><init>(I)V
 
     invoke-virtual {v0, p0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -757,27 +754,27 @@
     goto :goto_0
 
     :cond_0
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    iget-object p1, p1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p1, p1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->d5()Z
+    invoke-virtual {p1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->f5()Z
 
     move-result p1
 
     if-eqz p1, :cond_1
 
-    invoke-static {}, LV3/M0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/M0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/l0;
+    new-instance v0, LC/z;
 
     const/16 v2, 0x1d
 
-    invoke-direct {v0, v2}, LA/l0;-><init>(I)V
+    invoke-direct {v0, v2}, LC/z;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -786,7 +783,7 @@
 
     iput-boolean p1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->t:Z
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->J9()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->V9()V
 
     invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
 
@@ -804,7 +801,7 @@
 
     invoke-super {p0, p1}, Landroidx/fragment/app/DialogFragment;->onCancel(Landroid/content/DialogInterface;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->J9()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->V9()V
 
     return-void
 .end method
@@ -816,7 +813,7 @@
 
     move-result p1
 
-    sget v0, LAa/d;->auto_hibernation_cover:I
+    sget v0, LCa/d;->auto_hibernation_cover:I
 
     if-ne p1, v0, :cond_0
 
@@ -841,21 +838,21 @@
 
     move-result-object p1
 
-    new-instance v0, LA3/I0;
+    new-instance v0, LC/f;
 
-    const/4 v1, 0x7
+    const/16 v1, 0xb
 
-    invoke-direct {v0, v1}, LA3/I0;-><init>(I)V
+    invoke-direct {v0, v1}, LC/f;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LV1/z;
+    new-instance v0, LX1/x;
 
-    const/4 v1, 0x2
+    const/4 v1, 0x4
 
-    invoke-direct {v0, v1}, LV1/z;-><init>(I)V
+    invoke-direct {v0, v1}, LX1/x;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -879,23 +876,21 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    const/4 p3, 0x1
+    const/4 p3, 0x0
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->v()V
+    invoke-virtual {v0}, LI7/c;->v()V
 
-    sget v0, LAa/e;->fragment_dialog_auto_hibernation:I
+    sget v0, LCa/e;->fragment_dialog_auto_hibernation:I
 
-    const/4 v1, 0x0
-
-    invoke-virtual {p1, v0, p2, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-virtual {p1, v0, p2, p3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 
-    sget p2, LAa/d;->auto_hibernation_cover:I
+    sget p2, LCa/d;->auto_hibernation_cover:I
 
     invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -903,7 +898,7 @@
 
     invoke-virtual {p2, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    sget p2, LAa/d;->auto_hibernation_content:I
+    sget p2, LCa/d;->auto_hibernation_content:I
 
     invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -913,7 +908,7 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->a:Landroid/widget/FrameLayout;
 
-    sget p2, LAa/d;->auto_hibernation_recording_view:I
+    sget p2, LCa/d;->auto_hibernation_recording_view:I
 
     invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -923,7 +918,7 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->b:Lcom/android/camera/ui/AutoHibernationView;
 
-    sget p2, LAa/d;->auto_hibernation_red_indicator:I
+    sget p2, LCa/d;->auto_hibernation_red_indicator:I
 
     invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -933,7 +928,7 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->c:Landroid/widget/ImageView;
 
-    sget p2, LAa/d;->auto_hibernation_fastmotion_first_time_text:I
+    sget p2, LCa/d;->auto_hibernation_fastmotion_first_time_text:I
 
     invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -943,7 +938,7 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->d:Landroid/widget/TextView;
 
-    sget p2, LAa/d;->auto_hibernation_fastmotion_second_time_text:I
+    sget p2, LCa/d;->auto_hibernation_fastmotion_second_time_text:I
 
     invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -953,7 +948,7 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->e:Landroid/widget/TextView;
 
-    sget p2, LAa/d;->auto_hibernation_others_time_content:I
+    sget p2, LCa/d;->auto_hibernation_others_time_content:I
 
     invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -961,7 +956,7 @@
 
     check-cast p2, Landroid/widget/LinearLayout;
 
-    sget v0, LAa/d;->auto_hibernation_top_hint:I
+    sget v0, LCa/d;->auto_hibernation_top_hint:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -971,7 +966,7 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->g:Landroid/widget/TextView;
 
-    sget v0, LAa/d;->auto_hibernation_others_time_first_text:I
+    sget v0, LCa/d;->auto_hibernation_others_time_first_text:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -981,7 +976,7 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->h:Landroid/widget/TextView;
 
-    sget v0, LAa/d;->auto_hibernation_others_time_second_text:I
+    sget v0, LCa/d;->auto_hibernation_others_time_second_text:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -991,7 +986,7 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->i:Landroid/widget/TextView;
 
-    sget v0, LAa/d;->auto_hibernation_others_time_infinity_image:I
+    sget v0, LCa/d;->auto_hibernation_others_time_infinity_image:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -1003,39 +998,39 @@
 
     const-string v0, "miclock-mono"
 
-    invoke-static {v0, v1}, Landroid/graphics/Typeface;->create(Ljava/lang/String;I)Landroid/graphics/Typeface;
+    invoke-static {v0, p3}, Landroid/graphics/Typeface;->create(Ljava/lang/String;I)Landroid/graphics/Typeface;
 
     move-result-object v0
 
-    iget-object v2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->h:Landroid/widget/TextView;
+    iget-object v1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->h:Landroid/widget/TextView;
 
-    invoke-virtual {v2, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->i:Landroid/widget/TextView;
+    iget-object v1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->i:Landroid/widget/TextView;
 
-    invoke-virtual {v2, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->d:Landroid/widget/TextView;
+    iget-object v1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->d:Landroid/widget/TextView;
 
-    invoke-virtual {v2, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->e:Landroid/widget/TextView;
+    iget-object v1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->e:Landroid/widget/TextView;
 
-    invoke-virtual {v2, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->h:Landroid/widget/TextView;
-
-    sget-object v2, Landroid/text/TextUtils$TruncateAt;->MARQUEE:Landroid/text/TextUtils$TruncateAt;
-
-    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+    invoke-virtual {v1, v0}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->h:Landroid/widget/TextView;
 
-    const/4 v2, -0x1
+    sget-object v1, Landroid/text/TextUtils$TruncateAt;->MARQUEE:Landroid/text/TextUtils$TruncateAt;
 
-    invoke-virtual {v0, v2}, Landroid/widget/TextView;->setMarqueeRepeatLimit(I)V
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
-    sget v0, LAa/d;->auto_hibernation_others_time_image:I
+    iget-object v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->h:Landroid/widget/TextView;
+
+    const/4 v1, -0x1
+
+    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setMarqueeRepeatLimit(I)V
+
+    sget v0, LCa/d;->auto_hibernation_others_time_image:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -1043,119 +1038,121 @@
 
     check-cast v0, Landroid/widget/ImageView;
 
-    sget v3, LAa/d;->auto_hibernation_system_time_text:I
+    sget v2, LCa/d;->auto_hibernation_system_time_text:I
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/widget/TextView;
+    check-cast v2, Landroid/widget/TextView;
 
-    iput-object v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->f:Landroid/widget/TextView;
+    iput-object v2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->f:Landroid/widget/TextView;
 
-    sget v3, LAa/d;->auto_hibernation_battery_view:I
+    sget v2, LCa/d;->auto_hibernation_battery_view:I
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Lcom/android/camera/ui/AutoHibernationBatteryView;
+    check-cast v2, Lcom/android/camera/ui/AutoHibernationBatteryView;
 
-    iput-object v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->u:Lcom/android/camera/ui/AutoHibernationBatteryView;
+    iput-object v2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->u:Lcom/android/camera/ui/AutoHibernationBatteryView;
 
-    sget v3, LAa/d;->auto_hibernation_layout:I
+    sget v2, LCa/d;->auto_hibernation_layout:I
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v3
+    move-result-object v2
 
-    sget v4, Ls0/e;->g:I
+    sget v3, Lu0/d;->g:I
 
-    sget v5, Ls0/e;->f:I
+    sget v4, Lu0/d;->f:I
 
-    invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v3
+    move-result-object v2
 
-    iget v6, v3, Landroid/view/ViewGroup$LayoutParams;->width:I
+    iget v5, v2, Landroid/view/ViewGroup$LayoutParams;->width:I
 
-    if-ne v6, v4, :cond_0
+    if-ne v5, v3, :cond_0
 
-    iget v6, v3, Landroid/view/ViewGroup$LayoutParams;->height:I
+    iget v5, v2, Landroid/view/ViewGroup$LayoutParams;->height:I
 
-    if-eq v6, v5, :cond_1
+    if-eq v5, v4, :cond_1
 
     :cond_0
-    iput v4, v3, Landroid/view/ViewGroup$LayoutParams;->width:I
+    iput v3, v2, Landroid/view/ViewGroup$LayoutParams;->width:I
 
-    iput v5, v3, Landroid/view/ViewGroup$LayoutParams;->height:I
+    iput v4, v2, Landroid/view/ViewGroup$LayoutParams;->height:I
 
     :cond_1
-    new-instance v3, Ljava/text/DateFormatSymbols;
+    new-instance v2, Ljava/text/DateFormatSymbols;
 
-    invoke-direct {v3}, Ljava/text/DateFormatSymbols;-><init>()V
+    invoke-direct {v2}, Ljava/text/DateFormatSymbols;-><init>()V
 
-    invoke-virtual {v3}, Ljava/text/DateFormatSymbols;->getWeekdays()[Ljava/lang/String;
-
-    move-result-object v4
-
-    iput-object v4, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->k:[Ljava/lang/String;
-
-    invoke-virtual {v3}, Ljava/text/DateFormatSymbols;->getShortWeekdays()[Ljava/lang/String;
-
-    move-result-object v4
-
-    iput-object v4, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->l:[Ljava/lang/String;
-
-    invoke-virtual {v3}, Ljava/text/DateFormatSymbols;->getAmPmStrings()[Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/text/DateFormatSymbols;->getWeekdays()[Ljava/lang/String;
 
     move-result-object v3
 
-    aget-object v4, v3, v1
+    iput-object v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->k:[Ljava/lang/String;
 
-    iput-object v4, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->m:Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/text/DateFormatSymbols;->getShortWeekdays()[Ljava/lang/String;
 
-    aget-object v3, v3, p3
+    move-result-object v3
 
-    iput-object v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->n:Ljava/lang/String;
+    iput-object v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->l:[Ljava/lang/String;
+
+    invoke-virtual {v2}, Ljava/text/DateFormatSymbols;->getAmPmStrings()[Ljava/lang/String;
+
+    move-result-object v2
+
+    aget-object v3, v2, p3
+
+    iput-object v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->m:Ljava/lang/String;
+
+    const/4 v3, 0x1
+
+    aget-object v2, v2, v3
+
+    iput-object v2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->n:Ljava/lang/String;
 
     invoke-static {}, Ljava/util/Calendar;->getInstance()Ljava/util/Calendar;
 
-    move-result-object v3
+    move-result-object v2
 
-    iput-object v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->o:Ljava/util/Calendar;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v3
-
-    if-eqz v3, :cond_8
+    iput-object v2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->o:Ljava/util/Calendar;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-static {v3}, Landroid/text/format/DateFormat;->is24HourFormat(Landroid/content/Context;)Z
+    if-eqz v2, :cond_8
 
-    move-result v3
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    if-eqz v3, :cond_2
+    move-result-object v2
 
-    const-string v3, "kk:mm"
+    invoke-static {v2}, Landroid/text/format/DateFormat;->is24HourFormat(Landroid/content/Context;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    const-string v2, "kk:mm"
 
     goto :goto_0
 
     :cond_2
-    const-string v3, "hh:mm"
+    const-string v2, "hh:mm"
 
     :goto_0
-    iput-object v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->q:Ljava/lang/String;
+    iput-object v2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->q:Ljava/lang/String;
 
-    iget-object v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->a:Landroid/widget/FrameLayout;
+    iget-object v2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->a:Landroid/widget/FrameLayout;
 
-    invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v3
+    move-result-object v2
 
     iget-object v4, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->b:Lcom/android/camera/ui/AutoHibernationView;
 
@@ -1195,13 +1192,13 @@
 
     move-result-object v0
 
-    sget v7, LAa/b;->auto_hibernation_content_fastmotion_width:I
+    sget v7, LCa/b;->auto_hibernation_content_fastmotion_width:I
 
     invoke-virtual {v0, v7}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v0
 
-    iput v0, v3, Landroid/view/ViewGroup$LayoutParams;->width:I
+    iput v0, v2, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -1215,7 +1212,7 @@
 
     move-result v0
 
-    iput v0, v3, Landroid/view/ViewGroup$LayoutParams;->height:I
+    iput v0, v2, Landroid/view/ViewGroup$LayoutParams;->height:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -1247,11 +1244,11 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->d:Landroid/widget/TextView;
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v0, p3}, Landroid/view/View;->setVisibility(I)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->e:Landroid/widget/TextView;
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v0, p3}, Landroid/view/View;->setVisibility(I)V
 
     invoke-virtual {p2, v9}, Landroid/view/View;->setVisibility(I)V
 
@@ -1263,7 +1260,7 @@
 
     move-result-object p2
 
-    sget v0, LAa/b;->auto_hibernation_fastmotion_system_time_text_margin_top:I
+    sget v0, LCa/b;->auto_hibernation_fastmotion_system_time_text_margin_top:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -1279,7 +1276,7 @@
 
     move-result-object p2
 
-    sget v0, LAa/b;->auto_hibernation_fastmotion_battery_view_margin_top:I
+    sget v0, LCa/b;->auto_hibernation_fastmotion_battery_view_margin_top:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -1297,13 +1294,13 @@
 
     move-result-object v0
 
-    sget v3, LAa/b;->auto_hibernation_fastmotion_system_time_text_size:I
+    sget v2, LCa/b;->auto_hibernation_fastmotion_system_time_text_size:I
 
-    invoke-virtual {v0, v3}, Landroid/content/res/Resources;->getDimension(I)F
+    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimension(I)F
 
     move-result v0
 
-    invoke-virtual {p2, v1, v0}, Landroid/widget/TextView;->setTextSize(IF)V
+    invoke-virtual {p2, p3, v0}, Landroid/widget/TextView;->setTextSize(IF)V
 
     goto/16 :goto_2
 
@@ -1316,13 +1313,13 @@
 
     move-result-object v7
 
-    sget v8, LAa/b;->auto_hibernation_content_others_width:I
+    sget v8, LCa/b;->auto_hibernation_content_others_width:I
 
     invoke-virtual {v7, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v7
 
-    iput v7, v3, Landroid/view/ViewGroup$LayoutParams;->width:I
+    iput v7, v2, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -1336,45 +1333,45 @@
 
     move-result v7
 
-    iput v7, v3, Landroid/view/ViewGroup$LayoutParams;->height:I
+    iput v7, v2, Landroid/view/ViewGroup$LayoutParams;->height:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v3}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v3, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v2, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    move-result v3
+    move-result v2
 
-    iput v3, v4, Landroid/view/ViewGroup$LayoutParams;->width:I
+    iput v2, v4, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v3}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v3, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v2, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    move-result v3
+    move-result v2
 
-    iput v3, v4, Landroid/view/ViewGroup$LayoutParams;->height:I
+    iput v2, v4, Landroid/view/ViewGroup$LayoutParams;->height:I
 
-    iget-object v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->d:Landroid/widget/TextView;
+    iget-object v2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->d:Landroid/widget/TextView;
 
-    invoke-virtual {v3, v9}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v2, v9}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->e:Landroid/widget/TextView;
+    iget-object v2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->e:Landroid/widget/TextView;
 
-    invoke-virtual {v3, v9}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v2, v9}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {p2, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p2, p3}, Landroid/view/View;->setVisibility(I)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -1384,9 +1381,9 @@
 
     move-result-object p2
 
-    sget v3, LAa/b;->auto_hibernation_others_system_time_text_margin_top:I
+    sget v2, LCa/b;->auto_hibernation_others_system_time_text_margin_top:I
 
-    invoke-virtual {p2, v3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {p2, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p2
 
@@ -1400,9 +1397,9 @@
 
     move-result-object p2
 
-    sget v3, LAa/b;->auto_hibernation_others_battery_view_margin_top:I
+    sget v2, LCa/b;->auto_hibernation_others_battery_view_margin_top:I
 
-    invoke-virtual {p2, v3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {p2, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p2
 
@@ -1412,87 +1409,87 @@
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v3}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v3
+    move-result-object v2
 
-    sget v4, LAa/b;->auto_hibernation_others_system_time_text_size:I
+    sget v4, LCa/b;->auto_hibernation_others_system_time_text_size:I
 
-    invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getDimension(I)F
+    invoke-virtual {v2, v4}, Landroid/content/res/Resources;->getDimension(I)F
 
-    move-result v3
+    move-result v2
 
-    invoke-virtual {p2, v1, v3}, Landroid/widget/TextView;->setTextSize(IF)V
+    invoke-virtual {p2, p3, v2}, Landroid/widget/TextView;->setTextSize(IF)V
 
     iget p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->H:I
 
-    const/16 v3, 0xb4
+    const/16 v2, 0xb4
 
     const/16 v4, 0x8
 
-    if-eq p2, v3, :cond_7
+    if-eq p2, v2, :cond_7
 
-    const/16 v3, 0xa2
+    const/16 v2, 0xa2
 
-    if-eq p2, v3, :cond_7
+    if-eq p2, v2, :cond_7
 
-    const/16 v3, 0xbb
+    const/16 v2, 0xbb
 
-    if-eq p2, v3, :cond_7
+    if-eq p2, v2, :cond_7
 
-    const/16 v3, 0xa4
+    const/16 v2, 0xa4
 
-    if-eq p2, v3, :cond_7
+    if-eq p2, v2, :cond_7
 
-    const/16 v3, 0xe3
+    const/16 v2, 0xe3
 
-    if-eq p2, v3, :cond_7
+    if-eq p2, v2, :cond_7
 
-    const/16 v3, 0xd6
+    const/16 v2, 0xd6
 
-    if-eq p2, v3, :cond_7
+    if-eq p2, v2, :cond_7
 
-    const/16 v3, 0xbf
+    const/16 v2, 0xbf
 
-    if-ne p2, v3, :cond_4
+    if-ne p2, v2, :cond_4
 
     goto :goto_1
 
     :cond_4
-    const/16 v3, 0xa3
+    const/16 v2, 0xa3
 
-    if-eq p2, v3, :cond_5
+    if-eq p2, v2, :cond_5
 
-    const/16 v3, 0xa7
+    const/16 v2, 0xa7
 
-    if-ne p2, v3, :cond_8
+    if-ne p2, v2, :cond_8
 
     :cond_5
     iget-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->h:Landroid/widget/TextView;
 
-    invoke-virtual {p2, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p2, p3}, Landroid/view/View;->setVisibility(I)V
 
     iget-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->h:Landroid/widget/TextView;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v3}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v3
+    move-result-object v2
 
-    sget v5, LAa/b;->auto_hibernation_others_time_text_max_size:I
+    sget v5, LCa/b;->auto_hibernation_others_time_text_max_size:I
 
-    invoke-virtual {v3, v5}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v2, v5}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    move-result v3
+    move-result v2
 
-    invoke-virtual {p2, v3}, Landroid/widget/TextView;->setMaxWidth(I)V
+    invoke-virtual {p2, v2}, Landroid/widget/TextView;->setMaxWidth(I)V
 
-    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+    invoke-virtual {v0, p3}, Landroid/widget/ImageView;->setVisibility(I)V
 
     iget-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->i:Landroid/widget/TextView;
 
@@ -1512,14 +1509,14 @@
 
     iget-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->j:Landroid/widget/ImageView;
 
-    invoke-virtual {p2, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+    invoke-virtual {p2, p3}, Landroid/widget/ImageView;->setVisibility(I)V
 
     goto :goto_2
 
     :cond_6
     iget-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->i:Landroid/widget/TextView;
 
-    invoke-virtual {p2, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p2, p3}, Landroid/view/View;->setVisibility(I)V
 
     goto :goto_2
 
@@ -1527,7 +1524,7 @@
     :goto_1
     iget-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->h:Landroid/widget/TextView;
 
-    invoke-virtual {p2, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p2, p3}, Landroid/view/View;->setVisibility(I)V
 
     invoke-virtual {v0, v4}, Landroid/widget/ImageView;->setVisibility(I)V
 
@@ -1563,25 +1560,25 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->r:Landroid/animation/ValueAnimator;
 
-    const-wide/16 v0, 0x3e8
+    const-wide/16 v4, 0x3e8
 
-    invoke-virtual {p2, v0, v1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    invoke-virtual {p2, v4, v5}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
     iget-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->r:Landroid/animation/ValueAnimator;
 
-    new-instance v0, LHa/b;
+    new-instance v0, LZ1/a;
 
-    invoke-direct {v0, p0, p3}, LHa/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, p3}, LZ1/a;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, v0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     iget-object p2, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->r:Landroid/animation/ValueAnimator;
 
-    invoke-virtual {p2, p3}, Landroid/animation/ValueAnimator;->setRepeatMode(I)V
+    invoke-virtual {p2, v3}, Landroid/animation/ValueAnimator;->setRepeatMode(I)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->r:Landroid/animation/ValueAnimator;
 
-    invoke-virtual {p0, v2}, Landroid/animation/ValueAnimator;->setRepeatCount(I)V
+    invoke-virtual {p0, v1}, Landroid/animation/ValueAnimator;->setRepeatCount(I)V
 
     return-object p1
 
@@ -1597,15 +1594,15 @@
 .method public final onDestroyView()V
     .locals 3
 
-    invoke-static {}, LV3/h;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/B;
+    new-instance v1, LC/I1;
 
-    const/16 v2, 0xd
+    const/16 v2, 0xb
 
-    invoke-direct {v1, p0, v2}, LA/B;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/I1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1686,409 +1683,405 @@
 .end method
 
 .method public final onResume()V
-    .locals 14
+    .locals 12
 
-    const/4 v0, 0x1
+    const/16 v0, 0x9
 
-    const/4 v1, 0x2
+    const/16 v1, 0xc
 
     const/4 v2, 0x0
+
+    const/4 v3, 0x1
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onResume()V
 
     invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->getDialog()Landroid/app/Dialog;
 
-    move-result-object v3
+    move-result-object v4
 
-    if-eqz v3, :cond_0
+    if-eqz v4, :cond_0
 
     invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->getDialog()Landroid/app/Dialog;
 
-    move-result-object v3
+    move-result-object v4
 
-    invoke-virtual {v3, p0}, Landroid/app/Dialog;->setOnKeyListener(Landroid/content/DialogInterface$OnKeyListener;)V
+    invoke-virtual {v4, p0}, Landroid/app/Dialog;->setOnKeyListener(Landroid/content/DialogInterface$OnKeyListener;)V
 
     :cond_0
-    iget-object v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->b:Lcom/android/camera/ui/AutoHibernationView;
+    iget-object v4, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->b:Lcom/android/camera/ui/AutoHibernationView;
 
-    const-string v4, "AutoHibernation"
+    const-string v5, "AutoHibernation"
 
-    if-eqz v3, :cond_4
+    if-eqz v4, :cond_4
 
-    iget v3, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->H:I
+    iget v4, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->H:I
 
-    const/16 v5, 0xa9
+    const/16 v6, 0xa9
 
-    if-eq v3, v5, :cond_1
+    if-eq v4, v6, :cond_1
 
-    const/16 v6, 0xbb
+    const/16 v7, 0xbb
 
-    if-ne v3, v6, :cond_4
+    if-ne v4, v7, :cond_4
 
     :cond_1
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    move-result-object v3
+    move-result-object v4
 
-    const-string v6, "camera_snap_paint_second_time_angle"
+    const-string v7, "camera_snap_paint_second_time_angle"
 
-    const/high16 v7, 0x43b40000    # 360.0f
+    const/high16 v8, 0x43b40000    # 360.0f
 
-    invoke-virtual {v3, v6, v7}, Lea/a;->h(Ljava/lang/String;F)F
+    invoke-virtual {v4, v7, v8}, Lga/a;->h(Ljava/lang/String;F)F
 
-    move-result v3
+    move-result v4
 
-    const-string/jumbo v6, "timeAngle "
+    const-string/jumbo v7, "timeAngle "
 
-    invoke-static {v6, v3}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v7, v4}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v7
 
-    new-array v8, v2, [Ljava/lang/Object;
+    new-array v9, v2, [Ljava/lang/Object;
 
-    invoke-static {v4, v6, v8}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, v7, v9}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget v6, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->H:I
+    iget v7, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->H:I
 
-    if-ne v6, v5, :cond_2
+    if-ne v7, v6, :cond_2
 
-    const/16 v5, 0x2710
+    const/16 v6, 0x2710
 
     goto :goto_0
 
     :cond_2
-    invoke-static {}, LV3/e;->impl()Ljava/util/Optional;
-
-    move-result-object v5
-
-    new-instance v6, LA/x;
-
-    const/16 v8, 0xa
-
-    invoke-direct {v6, v8}, LA/x;-><init>(I)V
-
-    invoke-virtual {v5, v6}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
-
-    move-result-object v5
-
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {}, LX3/e;->impl()Ljava/util/Optional;
 
     move-result-object v6
 
-    invoke-virtual {v5, v6}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    new-instance v7, LC/y0;
 
-    move-result-object v5
+    const/4 v9, 0x6
 
-    check-cast v5, Ljava/lang/Integer;
+    invoke-direct {v7, v9}, LC/y0;-><init>(I)V
 
-    invoke-virtual {v5}, Ljava/lang/Integer;->intValue()I
+    invoke-virtual {v6, v7}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
-    move-result v5
+    move-result-object v6
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v7
+
+    invoke-virtual {v6, v7}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Ljava/lang/Integer;
+
+    invoke-virtual {v6}, Ljava/lang/Integer;->intValue()I
+
+    move-result v6
 
     :goto_0
-    if-lez v5, :cond_4
+    if-lez v6, :cond_4
 
-    add-int/lit16 v6, v5, -0xc8
+    add-int/lit16 v7, v6, -0xc8
 
-    int-to-float v6, v6
+    int-to-float v7, v7
 
-    int-to-float v8, v5
+    int-to-float v9, v6
 
-    div-float/2addr v6, v8
+    div-float/2addr v7, v9
 
-    mul-float/2addr v6, v7
+    mul-float/2addr v7, v8
 
-    cmpl-float v6, v3, v6
+    cmpl-float v7, v4, v7
 
-    if-lez v6, :cond_3
+    if-lez v7, :cond_3
 
-    iget-object v1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->b:Lcom/android/camera/ui/AutoHibernationView;
+    iget-object v4, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->b:Lcom/android/camera/ui/AutoHibernationView;
 
-    int-to-long v5, v5
+    int-to-long v6, v6
 
-    iget-object v1, v1, Lcom/android/camera/ui/AutoHibernationView;->a:Lh5/a;
+    iget-object v4, v4, Lcom/android/camera/ui/AutoHibernationView;->a:Lj5/a;
 
-    if-eqz v1, :cond_4
+    if-eqz v4, :cond_4
 
-    const/4 v3, 0x0
+    const/4 v8, 0x0
 
-    invoke-virtual {v1, v5, v6, v3, v2}, Lh5/a;->b(JFZ)V
+    invoke-virtual {v4, v6, v7, v8, v2}, Lj5/a;->b(JFZ)V
 
     goto :goto_1
 
     :cond_3
-    iget-object v6, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->b:Lcom/android/camera/ui/AutoHibernationView;
+    iget-object v7, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->b:Lcom/android/camera/ui/AutoHibernationView;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    move-result-object v9
+    move-result-object v10
 
-    const-string v10, "camera_snap_paint_second_clockwise"
+    const-string v11, "camera_snap_paint_second_clockwise"
 
-    invoke-virtual {v9, v10, v2}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {v10, v11, v2}, Lga/a;->g(Ljava/lang/String;Z)Z
 
-    move-result v9
+    move-result v10
 
-    iget-object v6, v6, Lcom/android/camera/ui/AutoHibernationView;->a:Lh5/a;
+    iget-object v7, v7, Lcom/android/camera/ui/AutoHibernationView;->a:Lj5/a;
 
-    if-eqz v6, :cond_4
+    if-eqz v7, :cond_4
 
-    iput-boolean v9, v6, Lh5/a;->e:Z
+    iput-boolean v10, v7, Lj5/a;->e:Z
 
-    iput v3, v6, Lh5/a;->d:F
+    iput v4, v7, Lj5/a;->d:F
 
-    iput-boolean v2, v6, Lh5/a;->o:Z
+    iput-boolean v2, v7, Lj5/a;->o:Z
 
-    div-float v9, v3, v7
+    div-float v10, v4, v8
 
-    new-array v10, v1, [F
+    const/4 v11, 0x2
 
-    aput v9, v10, v2
+    new-array v11, v11, [F
 
-    const/high16 v9, 0x3f800000    # 1.0f
+    aput v10, v11, v2
 
-    aput v9, v10, v0
+    const/high16 v10, 0x3f800000    # 1.0f
 
-    invoke-static {v10}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+    aput v10, v11, v3
 
-    move-result-object v9
+    invoke-static {v11}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
-    iput-object v9, v6, Lh5/a;->h:Landroid/animation/ValueAnimator;
+    move-result-object v10
 
-    sub-float v3, v7, v3
+    iput-object v10, v7, Lj5/a;->h:Landroid/animation/ValueAnimator;
 
-    div-float/2addr v3, v7
+    sub-float v4, v8, v4
 
-    mul-float/2addr v3, v8
+    div-float/2addr v4, v8
 
-    float-to-long v7, v3
+    mul-float/2addr v4, v9
 
-    invoke-virtual {v9, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    float-to-long v8, v4
 
-    iget-object v3, v6, Lh5/a;->h:Landroid/animation/ValueAnimator;
+    invoke-virtual {v10, v8, v9}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    new-instance v7, Landroid/view/animation/LinearInterpolator;
+    iget-object v4, v7, Lj5/a;->h:Landroid/animation/ValueAnimator;
 
-    invoke-direct {v7}, Landroid/view/animation/LinearInterpolator;-><init>()V
+    new-instance v8, Landroid/view/animation/LinearInterpolator;
 
-    invoke-virtual {v3, v7}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-direct {v8}, Landroid/view/animation/LinearInterpolator;-><init>()V
 
-    iget-object v3, v6, Lh5/a;->h:Landroid/animation/ValueAnimator;
+    invoke-virtual {v4, v8}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    new-instance v7, Lcom/android/camera/ui/D;
+    iget-object v4, v7, Lj5/a;->h:Landroid/animation/ValueAnimator;
 
-    invoke-direct {v7, v6, v1}, Lcom/android/camera/ui/D;-><init>(Ljava/lang/Object;I)V
+    new-instance v8, LP0/a;
 
-    invoke-virtual {v3, v7}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-direct {v8, v7, v3}, LP0/a;-><init>(Ljava/lang/Object;I)V
 
-    iget-object v1, v6, Lh5/a;->h:Landroid/animation/ValueAnimator;
+    invoke-virtual {v4, v8}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    new-instance v3, Lh5/b;
+    iget-object v4, v7, Lj5/a;->h:Landroid/animation/ValueAnimator;
 
-    invoke-direct {v3, v6, v5}, Lh5/b;-><init>(Lh5/a;I)V
+    new-instance v8, Lj5/b;
 
-    invoke-virtual {v1, v3}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-direct {v8, v7, v6}, Lj5/b;-><init>(Lj5/a;I)V
 
-    iget-object v1, v6, Lh5/a;->h:Landroid/animation/ValueAnimator;
+    invoke-virtual {v4, v8}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->start()V
+    iget-object v4, v7, Lj5/a;->h:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v4}, Landroid/animation/ValueAnimator;->start()V
 
     :cond_4
     :goto_1
-    iget v1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->H:I
+    iget v4, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->H:I
 
-    const/16 v3, 0xa3
+    const/16 v6, 0xa3
 
-    const/16 v5, 0xa7
+    const/16 v7, 0xa7
 
-    if-eq v1, v3, :cond_5
+    if-eq v4, v6, :cond_5
 
-    if-ne v1, v5, :cond_6
+    if-ne v4, v7, :cond_6
 
     :cond_5
-    invoke-static {}, LT3/a;->impl()Ljava/util/Optional;
+    invoke-static {}, LV3/a;->impl()Ljava/util/Optional;
 
-    move-result-object v1
+    move-result-object v4
 
-    new-instance v3, LA3/x1;
+    new-instance v6, LC/r;
 
-    const/4 v6, 0x7
+    invoke-direct {v6, v1}, LC/r;-><init>(I)V
 
-    invoke-direct {v3, v6}, LA3/x1;-><init>(I)V
+    invoke-virtual {v4, v6}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
-    invoke-virtual {v1, v3}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+    move-result-object v4
 
-    move-result-object v1
+    const/4 v6, -0x1
 
-    const/4 v3, -0x1
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result-object v6
 
-    move-result-object v3
+    invoke-virtual {v4, v6}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v1, v3}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v4
 
-    move-result-object v1
+    check-cast v4, Ljava/lang/Integer;
 
-    check-cast v1, Ljava/lang/Integer;
+    invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
 
-    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+    move-result v4
 
-    move-result v1
+    invoke-static {v4}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    move-result-object v4
 
-    move-result-object v1
+    new-instance v6, Ljava/lang/StringBuilder;
 
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
     invoke-static {}, Lcom/android/camera/data/data/w;->d()I
 
-    move-result v6
+    move-result v8
 
-    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v6, ""
+    const-string v8, ""
 
-    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v6
 
-    invoke-virtual {p0, v1, v3}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->Ha(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v4, v6}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->Na(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_6
-    iget v1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->H:I
+    iget v4, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->H:I
 
-    if-ne v1, v5, :cond_8
+    if-ne v4, v7, :cond_8
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
-    move-result-object v1
+    move-result-object v4
 
-    invoke-static {v1}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
+    invoke-static {v4}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
 
-    move-result-object v1
+    move-result-object v4
 
-    new-instance v3, LA/K0;
+    new-instance v6, LC/a0;
 
-    const/16 v6, 0x8
+    invoke-direct {v6, v1}, LC/a0;-><init>(I)V
 
-    invoke-direct {v3, v6}, LA/K0;-><init>(I)V
-
-    invoke-virtual {v1, v3}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+    invoke-virtual {v4, v6}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v3, LA/u1;
+    new-instance v4, LC/p;
 
-    const/16 v6, 0x9
+    invoke-direct {v4, v0}, LC/p;-><init>(I)V
 
-    invoke-direct {v3, v6}, LA/u1;-><init>(I)V
-
-    invoke-virtual {v1, v3}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+    invoke-virtual {v1, v4}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v3, LA3/v0;
+    new-instance v4, LC3/d0;
 
-    const/4 v6, 0x5
+    invoke-direct {v4, v0}, LC3/d0;-><init>(I)V
 
-    invoke-direct {v3, v6}, LA3/v0;-><init>(I)V
+    invoke-virtual {v1, v4}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
-    invoke-virtual {v1, v3}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+    move-result-object v0
 
-    move-result-object v1
+    const-wide/16 v8, -0x1
 
-    const-wide/16 v6, -0x1
-
-    invoke-static {v6, v7}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v3
-
-    invoke-virtual {v1, v3}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v1
 
-    check-cast v1, Ljava/lang/Long;
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v1}, Ljava/lang/Long;->longValue()J
+    move-result-object v0
 
-    move-result-wide v6
+    check-cast v0, Ljava/lang/Long;
+
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    move-result-wide v0
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v8
 
-    sub-long/2addr v8, v6
+    sub-long/2addr v8, v0
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    move-result-object v1
+    move-result-object v0
 
-    const-class v3, Lb0/C0;
+    const-class v1, Ld0/B0;
 
-    invoke-virtual {v1, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Lb0/C0;
+    check-cast v0, Ld0/B0;
+
+    if-eqz v0, :cond_8
+
+    invoke-virtual {v0, v7}, Ld0/B0;->o(I)Z
+
+    move-result v1
 
     if-eqz v1, :cond_8
 
-    invoke-virtual {v1, v5}, Lb0/C0;->o(I)Z
+    invoke-virtual {v0, v7}, Ld0/B0;->getComponentValue(I)Ljava/lang/String;
 
-    move-result v3
+    move-result-object v0
 
-    if-eqz v3, :cond_8
+    invoke-static {v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
-    invoke-virtual {v1, v5}, Lb0/C0;->getComponentValue(I)Ljava/lang/String;
+    move-result-wide v0
 
-    move-result-object v1
+    const-wide/32 v6, 0xf4240
 
-    invoke-static {v1}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+    div-long/2addr v0, v6
 
-    move-result-wide v5
+    cmp-long v4, v8, v0
 
-    const-wide/32 v10, 0xf4240
+    if-gez v4, :cond_8
 
-    div-long/2addr v5, v10
+    sub-long v6, v0, v8
 
-    cmp-long v1, v8, v5
+    const-wide/16 v10, 0xc8
 
-    if-gez v1, :cond_8
+    cmp-long v4, v6, v10
 
-    sub-long v10, v5, v8
+    if-lez v4, :cond_8
 
-    const-wide/16 v12, 0xc8
+    iget-object v4, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->b:Lcom/android/camera/ui/AutoHibernationView;
 
-    cmp-long v1, v10, v12
+    long-to-float v10, v8
 
-    if-lez v1, :cond_8
+    long-to-float v11, v0
 
-    iget-object v1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->b:Lcom/android/camera/ui/AutoHibernationView;
+    div-float/2addr v10, v11
 
-    long-to-float v3, v8
+    iget-object v4, v4, Lcom/android/camera/ui/AutoHibernationView;->a:Lj5/a;
 
-    long-to-float v7, v5
+    if-eqz v4, :cond_7
 
-    div-float/2addr v3, v7
-
-    iget-object v1, v1, Lcom/android/camera/ui/AutoHibernationView;->a:Lh5/a;
-
-    if-eqz v1, :cond_7
-
-    invoke-virtual {v1, v10, v11, v3, v0}, Lh5/a;->b(JFZ)V
+    invoke-virtual {v4, v6, v7, v10, v3}, Lj5/a;->b(JFZ)V
 
     :cond_7
-    const-string v0, "etValue "
+    const-string v3, "etValue "
 
-    const-string v1, " diff "
+    const-string v4, " diff "
 
-    invoke-static {v5, v6, v0, v1}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v3, v4}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -2100,16 +2093,16 @@
 
     new-array v1, v2, [Ljava/lang/Object;
 
-    invoke-static {v4, v0, v1}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, v0, v1}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_8
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->Qa()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->ab()V
 
     iget-object v0, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->A:Ljava/lang/String;
 
     iget-object v1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->C:Ljava/lang/String;
 
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->X9(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->Ga(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -2127,15 +2120,15 @@
 
     invoke-super {p0, p1, p2}, Landroidx/fragment/app/Fragment;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-static {}, LV3/h;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance p2, LA/m0;
+    new-instance p2, LC/t0;
 
-    const/4 v0, 0x7
+    const/16 v0, 0x8
 
-    invoke-direct {p2, p0, v0}, LA/m0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LC/t0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2157,7 +2150,7 @@
 
     invoke-direct {p2, v0}, Landroid/content/IntentFilter;-><init>(Ljava/lang/String;)V
 
-    invoke-static {}, Lt6/a;->d()I
+    invoke-static {}, Lv6/a;->d()I
 
     move-result v0
 
@@ -2169,11 +2162,11 @@
 .method public final registerProtocol()V
     .locals 2
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/g;
+    const-class v1, LX3/g;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -2181,16 +2174,16 @@
 .method public final unRegisterProtocol()V
     .locals 2
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/g;
+    const-class v1, LX3/g;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final vh()V
+.method public final wh()V
     .locals 1
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isResumed()Z
@@ -2217,7 +2210,7 @@
     return-void
 .end method
 
-.method public x6(I)V
+.method public y6(I)V
     .locals 6
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isResumed()Z
@@ -2226,7 +2219,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_4
 
     :cond_0
     const/16 v0, 0x168
@@ -2247,7 +2240,7 @@
 
     if-ne v1, p1, :cond_2
 
-    return-void
+    goto :goto_4
 
     :cond_2
     const/4 v2, -0x1
@@ -2299,6 +2292,7 @@
 
     if-nez v1, :cond_7
 
+    :goto_4
     return-void
 
     :cond_7
@@ -2326,7 +2320,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Ls0/e;->f(Landroid/app/Activity;)I
+    invoke-static {v1}, Lu0/d;->f(Landroid/app/Activity;)I
 
     move-result v1
 
@@ -2370,22 +2364,22 @@
 
     if-ne p1, v0, :cond_a
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_a
     move v4, p1
 
-    :goto_4
+    :goto_5
     iget p1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->y:I
 
     if-nez p1, :cond_b
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_b
     move v0, p1
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_c
     if-nez p1, :cond_d
@@ -2397,17 +2391,17 @@
 
     if-ne v1, v0, :cond_e
 
-    goto :goto_5
+    goto :goto_6
 
     :cond_e
     move v4, v1
 
-    :goto_5
+    :goto_6
     move v0, v4
 
     move v4, p1
 
-    :goto_6
+    :goto_7
     filled-new-array {v4, v0}, [I
 
     move-result-object p1
@@ -2430,11 +2424,11 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/dialog/AutoHibernationFragment;->s:Landroid/animation/ValueAnimator;
 
-    new-instance v0, LX1/a;
+    new-instance v0, LZ1/b;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, LX1/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LZ1/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 

@@ -162,7 +162,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/loader/content/AsyncTaskLoader;->dispatchOnCancelled(Landroidx/loader/content/AsyncTaskLoader$LoadTask;Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroidx/loader/content/Loader;->isAbandoned()Z
@@ -173,7 +173,7 @@
 
     invoke-virtual {p0, p2}, Landroidx/loader/content/AsyncTaskLoader;->onCanceled(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Landroidx/loader/content/Loader;->commitContentChanged()V
@@ -190,7 +190,6 @@
 
     invoke-virtual {p0, p2}, Landroidx/loader/content/Loader;->deliverResult(Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -379,12 +378,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

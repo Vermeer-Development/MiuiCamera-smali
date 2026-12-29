@@ -31,7 +31,7 @@
         "",
         "Lokhttp3/Protocol;",
         "protocols",
-        "Lkf/A;",
+        "Lnf/x;",
         "configureTlsExtensions",
         "(Ljavax/net/ssl/SSLSocket;Ljava/lang/String;Ljava/util/List;)V",
         "getSelectedProtocol",
@@ -163,7 +163,7 @@
 
     aput-object v3, v4, v0
 
-    invoke-static {v4}, Llf/k;->E([Ljava/lang/Object;)Ljava/util/ArrayList;
+    invoke-static {v4}, Lof/l;->M([Ljava/lang/Object;)Ljava/util/ArrayList;
 
     move-result-object v0
 
@@ -220,7 +220,7 @@
 .method public buildCertificateChainCleaner(Ljavax/net/ssl/X509TrustManager;)Lokhttp3/internal/tls/CertificateChainCleaner;
     .locals 1
 
-    const-string/jumbo v0, "trustManager"
+    const-string v0, "trustManager"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -234,7 +234,9 @@
 
     invoke-super {p0, p1}, Lokhttp3/internal/platform/Platform;->buildCertificateChainCleaner(Ljavax/net/ssl/X509TrustManager;)Lokhttp3/internal/tls/CertificateChainCleaner;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object v0
@@ -254,7 +256,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sslSocket"
+    const-string v0, "sslSocket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -301,19 +303,18 @@
 
     if-nez v0, :cond_2
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-interface {v0, p1, p2, p3}, Lokhttp3/internal/platform/android/SocketAdapter;->configureTlsExtensions(Ljavax/net/ssl/SSLSocket;Ljava/lang/String;Ljava/util/List;)V
 
-    :goto_1
     return-void
 .end method
 
 .method public getSelectedProtocol(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
     .locals 3
 
-    const-string/jumbo v0, "sslSocket"
+    const-string v0, "sslSocket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -358,15 +359,14 @@
 
     if-nez v0, :cond_2
 
-    goto :goto_1
+    return-object v1
 
     :cond_2
     invoke-interface {v0, p1}, Lokhttp3/internal/platform/android/SocketAdapter;->getSelectedProtocol(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p0
 
-    :goto_1
-    return-object v1
+    return-object p0
 .end method
 
 .method public isCleartextTrafficPermitted(Ljava/lang/String;)Z
@@ -395,7 +395,7 @@
 .method public trustManager(Ljavax/net/ssl/SSLSocketFactory;)Ljavax/net/ssl/X509TrustManager;
     .locals 3
 
-    const-string/jumbo v0, "sslSocketFactory"
+    const-string v0, "sslSocketFactory"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -440,13 +440,12 @@
 
     if-nez v0, :cond_2
 
-    goto :goto_1
+    return-object v1
 
     :cond_2
     invoke-interface {v0, p1}, Lokhttp3/internal/platform/android/SocketAdapter;->trustManager(Ljavax/net/ssl/SSLSocketFactory;)Ljavax/net/ssl/X509TrustManager;
 
-    move-result-object v1
+    move-result-object p0
 
-    :goto_1
-    return-object v1
+    return-object p0
 .end method

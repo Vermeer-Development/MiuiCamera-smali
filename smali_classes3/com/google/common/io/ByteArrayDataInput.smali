@@ -10,6 +10,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/io/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -53,9 +56,6 @@
 
 .method public abstract readLine()Ljava/lang/String;
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 

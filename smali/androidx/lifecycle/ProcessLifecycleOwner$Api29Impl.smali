@@ -30,7 +30,7 @@
         "activity",
         "Landroid/app/Application$ActivityLifecycleCallbacks;",
         "callback",
-        "Lkf/A;",
+        "Lnf/x;",
         "registerActivityLifecycleCallbacks",
         "(Landroid/app/Activity;Landroid/app/Application$ActivityLifecycleCallbacks;)V",
         "lifecycle-process_release"

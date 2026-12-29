@@ -22,7 +22,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ref/WeakReference<",
-            "Lcom/android/camera/module/N;",
+            "Lcom/android/camera/module/I;",
             ">;"
         }
     .end annotation
@@ -30,7 +30,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/module/N;)V
+.method public constructor <init>(Lcom/android/camera/module/I;)V
     .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -55,11 +55,11 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/android/camera/module/N;
+    check-cast p0, Lcom/android/camera/module/I;
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0}, Lcom/android/camera/module/N;->ui()Lcom/android/camera/SensorStateManager;
+    invoke-interface {p0}, Lcom/android/camera/module/I;->vi()Lcom/android/camera/SensorStateManager;
 
     move-result-object p0
 

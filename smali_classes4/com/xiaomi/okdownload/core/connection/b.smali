@@ -148,7 +148,7 @@
     move v4, v3
 
     :goto_0
-    invoke-static {v2}, Lwe/c;->a(I)Z
+    invoke-static {v2}, Lye/c;->a(I)Z
 
     move-result v5
 
@@ -273,7 +273,7 @@
 
     const-string v1, " but can\'t find Location field"
 
-    invoke-static {v0, v2, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -286,7 +286,7 @@
 
     const-string v0, "Too many redirect requests: "
 
-    invoke-static {v4, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v4}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 

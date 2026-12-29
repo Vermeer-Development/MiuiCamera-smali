@@ -15,6 +15,72 @@
     }
 .end annotation
 
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000D\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0010\u0008\n\u0002\u0008\u0007\n\u0002\u0018\u0002\n\u0002\u0008\u0007\n\u0002\u0010\u000b\n\u0002\u0008\u0010\n\u0002\u0010%\n\u0002\u0008\u0002\n\u0002\u0010\u000e\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0008\u0016\u0018\u0000*\u0008\u0008\u0000\u0010\u0002*\u00020\u0001*\u0008\u0008\u0001\u0010\u0003*\u00020\u00012\u00020\u0001B\u0011\u0012\u0008\u0008\u0001\u0010\u0005\u001a\u00020\u0004\u00a2\u0006\u0004\u0008\u0006\u0010\u0007J\u001f\u0010\n\u001a\u00020\u00042\u0006\u0010\u0008\u001a\u00028\u00002\u0006\u0010\t\u001a\u00028\u0001H\u0002\u00a2\u0006\u0004\u0008\n\u0010\u000bJ\u0019\u0010\r\u001a\u00020\u000c2\u0008\u0008\u0001\u0010\u0005\u001a\u00020\u0004H\u0016\u00a2\u0006\u0004\u0008\r\u0010\u0007J\u001a\u0010\u000e\u001a\u0004\u0018\u00018\u00012\u0006\u0010\u0008\u001a\u00028\u0000H\u0086\u0002\u00a2\u0006\u0004\u0008\u000e\u0010\u000fJ\u001f\u0010\u0010\u001a\u0004\u0018\u00018\u00012\u0006\u0010\u0008\u001a\u00028\u00002\u0006\u0010\t\u001a\u00028\u0001\u00a2\u0006\u0004\u0008\u0010\u0010\u0011J\u0017\u0010\u0012\u001a\u00020\u000c2\u0006\u0010\u0005\u001a\u00020\u0004H\u0016\u00a2\u0006\u0004\u0008\u0012\u0010\u0007J\u0017\u0010\u0013\u001a\u0004\u0018\u00018\u00012\u0006\u0010\u0008\u001a\u00028\u0000\u00a2\u0006\u0004\u0008\u0013\u0010\u000fJ1\u0010\u0018\u001a\u00020\u000c2\u0006\u0010\u0015\u001a\u00020\u00142\u0006\u0010\u0008\u001a\u00028\u00002\u0006\u0010\u0016\u001a\u00028\u00012\u0008\u0010\u0017\u001a\u0004\u0018\u00018\u0001H\u0014\u00a2\u0006\u0004\u0008\u0018\u0010\u0019J\u0019\u0010\u001a\u001a\u0004\u0018\u00018\u00012\u0006\u0010\u0008\u001a\u00028\u0000H\u0014\u00a2\u0006\u0004\u0008\u001a\u0010\u000fJ\u001f\u0010\u001b\u001a\u00020\u00042\u0006\u0010\u0008\u001a\u00028\u00002\u0006\u0010\t\u001a\u00028\u0001H\u0014\u00a2\u0006\u0004\u0008\u001b\u0010\u000bJ\r\u0010\u001c\u001a\u00020\u000c\u00a2\u0006\u0004\u0008\u001c\u0010\u001dJ\r\u0010\u001e\u001a\u00020\u0004\u00a2\u0006\u0004\u0008\u001e\u0010\u001fJ\r\u0010\u0005\u001a\u00020\u0004\u00a2\u0006\u0004\u0008\u0005\u0010\u001fJ\r\u0010 \u001a\u00020\u0004\u00a2\u0006\u0004\u0008 \u0010\u001fJ\r\u0010!\u001a\u00020\u0004\u00a2\u0006\u0004\u0008!\u0010\u001fJ\r\u0010\"\u001a\u00020\u0004\u00a2\u0006\u0004\u0008\"\u0010\u001fJ\r\u0010#\u001a\u00020\u0004\u00a2\u0006\u0004\u0008#\u0010\u001fJ\r\u0010$\u001a\u00020\u0004\u00a2\u0006\u0004\u0008$\u0010\u001fJ\u0019\u0010&\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010%\u00a2\u0006\u0004\u0008&\u0010\'J\u000f\u0010)\u001a\u00020(H\u0016\u00a2\u0006\u0004\u0008)\u0010*R\u0016\u0010\u0005\u001a\u00020\u00048\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008\u0005\u0010+R \u0010-\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010,8\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u0008-\u0010.R\u0014\u00100\u001a\u00020/8\u0002X\u0082\u0004\u00a2\u0006\u0006\n\u0004\u00080\u00101R\u0016\u0010\u001e\u001a\u00020\u00048\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008\u001e\u0010+R\u0016\u0010#\u001a\u00020\u00048\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008#\u0010+R\u0016\u0010\"\u001a\u00020\u00048\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008\"\u0010+R\u0016\u0010$\u001a\u00020\u00048\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008$\u0010+R\u0016\u0010 \u001a\u00020\u00048\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008 \u0010+R\u0016\u0010!\u001a\u00020\u00048\u0002@\u0002X\u0082\u000e\u00a2\u0006\u0006\n\u0004\u0008!\u0010+\u00a8\u00062"
+    }
+    d2 = {
+        "Landroidx/collection/LruCache;",
+        "",
+        "K",
+        "V",
+        "",
+        "maxSize",
+        "<init>",
+        "(I)V",
+        "key",
+        "value",
+        "safeSizeOf",
+        "(Ljava/lang/Object;Ljava/lang/Object;)I",
+        "Lnf/x;",
+        "resize",
+        "get",
+        "(Ljava/lang/Object;)Ljava/lang/Object;",
+        "put",
+        "(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;",
+        "trimToSize",
+        "remove",
+        "",
+        "evicted",
+        "oldValue",
+        "newValue",
+        "entryRemoved",
+        "(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V",
+        "create",
+        "sizeOf",
+        "evictAll",
+        "()V",
+        "size",
+        "()I",
+        "hitCount",
+        "missCount",
+        "createCount",
+        "putCount",
+        "evictionCount",
+        "",
+        "snapshot",
+        "()Ljava/util/Map;",
+        "",
+        "toString",
+        "()Ljava/lang/String;",
+        "I",
+        "Landroidx/collection/internal/LruHashMap;",
+        "map",
+        "Landroidx/collection/internal/LruHashMap;",
+        "Landroidx/collection/internal/Lock;",
+        "lock",
+        "Landroidx/collection/internal/Lock;",
+        "collection"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
 
 # instance fields
 .field private createCount:I
@@ -23,10 +89,12 @@
 
 .field private hitCount:I
 
-.field private final map:Ljava/util/LinkedHashMap;
+.field private final lock:Landroidx/collection/internal/Lock;
+
+.field private final map:Landroidx/collection/internal/LruHashMap;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljava/util/LinkedHashMap<",
+            "Landroidx/collection/internal/LruHashMap<",
             "TK;TV;>;"
         }
     .end annotation
@@ -43,25 +111,35 @@
 
 # direct methods
 .method public constructor <init>(I)V
-    .locals 3
+    .locals 2
+    .param p1    # I
+        .annotation build Landroidx/annotation/IntRange;
+            from = 0x1L
+            to = 0x7fffffffffffffffL
+        .end annotation
+    .end param
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    if-lez p1, :cond_0
-
     iput p1, p0, Landroidx/collection/LruCache;->maxSize:I
 
-    new-instance p1, Ljava/util/LinkedHashMap;
+    if-lez p1, :cond_0
 
-    const/high16 v0, 0x3f400000    # 0.75f
+    new-instance p1, Landroidx/collection/internal/LruHashMap;
 
-    const/4 v1, 0x1
+    const/4 v0, 0x0
 
-    const/4 v2, 0x0
+    const/high16 v1, 0x3f400000    # 0.75f
 
-    invoke-direct {p1, v2, v0, v1}, Ljava/util/LinkedHashMap;-><init>(IFZ)V
+    invoke-direct {p1, v0, v1}, Landroidx/collection/internal/LruHashMap;-><init>(IF)V
 
-    iput-object p1, p0, Landroidx/collection/LruCache;->map:Ljava/util/LinkedHashMap;
+    iput-object p1, p0, Landroidx/collection/LruCache;->map:Landroidx/collection/internal/LruHashMap;
+
+    new-instance p1, Landroidx/collection/internal/Lock;
+
+    invoke-direct {p1}, Landroidx/collection/internal/Lock;-><init>()V
+
+    iput-object p1, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
 
     return-void
 
@@ -75,8 +153,8 @@
     throw p0
 .end method
 
-.method private safeSizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 2
+.method private final safeSizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;TV;)I"
@@ -92,97 +170,93 @@
     return p0
 
     :cond_0
-    new-instance p0, Ljava/lang/IllegalStateException;
+    new-instance p0, Ljava/lang/StringBuilder;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-string v0, "Negative size: "
 
-    const-string v1, "Negative size: "
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    const/16 p1, 0x3d
 
-    const-string p1, "="
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object p0
 
-    move-result-object p1
+    new-instance p1, Ljava/lang/IllegalStateException;
 
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    throw p0
+    move-result-object p0
+
+    invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
 .end method
 
 
 # virtual methods
 .method public create(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .annotation build Landroidx/annotation/Nullable;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;)TV;"
         }
     .end annotation
 
+    const-string p0, "key"
+
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
     const/4 p0, 0x0
 
     return-object p0
 .end method
 
-.method public final declared-synchronized createCount()I
+.method public final createCount()I
     .locals 1
 
-    monitor-enter p0
+    iget-object v0, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v0
 
     :try_start_0
-    iget v0, p0, Landroidx/collection/LruCache;->createCount:I
+    iget p0, p0, Landroidx/collection/LruCache;->createCount:I
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    monitor-exit p0
+    monitor-exit v0
 
-    return v0
+    return p0
 
     :catchall_0
-    move-exception v0
+    move-exception p0
 
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    monitor-exit v0
 
-    throw v0
+    throw p0
 .end method
 
 .method public entryRemoved(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
     .locals 0
-    .param p2    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p3    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p4    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(ZTK;TV;TV;)V"
         }
     .end annotation
+
+    const-string p0, "key"
+
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string/jumbo p0, "oldValue"
+
+    invoke-static {p3, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -197,84 +271,83 @@
     return-void
 .end method
 
-.method public final declared-synchronized evictionCount()I
+.method public final evictionCount()I
     .locals 1
 
-    monitor-enter p0
+    iget-object v0, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v0
 
     :try_start_0
-    iget v0, p0, Landroidx/collection/LruCache;->evictionCount:I
+    iget p0, p0, Landroidx/collection/LruCache;->evictionCount:I
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    monitor-exit p0
+    monitor-exit v0
 
-    return v0
+    return p0
 
     :catchall_0
-    move-exception v0
+    move-exception p0
 
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    monitor-exit v0
 
-    throw v0
+    throw p0
 .end method
 
 .method public final get(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 4
-    .param p1    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .annotation build Landroidx/annotation/Nullable;
-    .end annotation
-
+    .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;)TV;"
         }
     .end annotation
 
-    if-eqz p1, :cond_4
+    const-string v0, "key"
 
-    monitor-enter p0
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v0, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v0
 
     :try_start_0
-    iget-object v0, p0, Landroidx/collection/LruCache;->map:Ljava/util/LinkedHashMap;
+    iget-object v1, p0, Landroidx/collection/LruCache;->map:Landroidx/collection/internal/LruHashMap;
 
-    invoke-virtual {v0, p1}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, p1}, Landroidx/collection/internal/LruHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
     iget p1, p0, Landroidx/collection/LruCache;->hitCount:I
 
     add-int/lit8 p1, p1, 0x1
 
     iput p1, p0, Landroidx/collection/LruCache;->hitCount:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    monitor-exit p0
+    monitor-exit v0
 
-    return-object v0
+    return-object v1
 
     :catchall_0
-    move-exception p1
+    move-exception p0
 
     goto :goto_2
 
     :cond_0
-    iget v0, p0, Landroidx/collection/LruCache;->missCount:I
+    :try_start_1
+    iget v1, p0, Landroidx/collection/LruCache;->missCount:I
 
-    add-int/lit8 v0, v0, 0x1
+    add-int/lit8 v1, v1, 0x1
 
-    iput v0, p0, Landroidx/collection/LruCache;->missCount:I
+    iput v1, p0, Landroidx/collection/LruCache;->missCount:I
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    monitor-exit v0
 
     invoke-virtual {p0, p1}, Landroidx/collection/LruCache;->create(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -287,57 +360,61 @@
     return-object p0
 
     :cond_1
-    monitor-enter p0
+    iget-object v1, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
 
-    :try_start_1
-    iget v1, p0, Landroidx/collection/LruCache;->createCount:I
+    monitor-enter v1
 
-    add-int/lit8 v1, v1, 0x1
+    :try_start_2
+    iget v2, p0, Landroidx/collection/LruCache;->createCount:I
 
-    iput v1, p0, Landroidx/collection/LruCache;->createCount:I
+    add-int/lit8 v2, v2, 0x1
 
-    iget-object v1, p0, Landroidx/collection/LruCache;->map:Ljava/util/LinkedHashMap;
+    iput v2, p0, Landroidx/collection/LruCache;->createCount:I
 
-    invoke-virtual {v1, p1, v0}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object v2, p0, Landroidx/collection/LruCache;->map:Landroidx/collection/internal/LruHashMap;
 
-    move-result-object v1
+    invoke-virtual {v2, p1, v0}, Landroidx/collection/internal/LruHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    if-eqz v1, :cond_2
+    move-result-object v2
 
-    iget-object v2, p0, Landroidx/collection/LruCache;->map:Ljava/util/LinkedHashMap;
+    if-eqz v2, :cond_2
 
-    invoke-virtual {v2, p1, v1}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object v3, p0, Landroidx/collection/LruCache;->map:Landroidx/collection/internal/LruHashMap;
+
+    invoke-virtual {v3, p1, v2}, Landroidx/collection/internal/LruHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     goto :goto_0
 
     :catchall_1
-    move-exception p1
+    move-exception p0
 
     goto :goto_1
 
     :cond_2
-    iget v2, p0, Landroidx/collection/LruCache;->size:I
+    iget v3, p0, Landroidx/collection/LruCache;->size:I
 
     invoke-direct {p0, p1, v0}, Landroidx/collection/LruCache;->safeSizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
 
-    move-result v3
+    move-result v4
 
-    add-int/2addr v2, v3
+    add-int/2addr v3, v4
 
-    iput v2, p0, Landroidx/collection/LruCache;->size:I
+    iput v3, p0, Landroidx/collection/LruCache;->size:I
+
+    sget-object v3, Lnf/x;->a:Lnf/x;
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
     :goto_0
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    monitor-exit v1
 
-    if-eqz v1, :cond_3
+    if-eqz v2, :cond_3
 
-    const/4 v2, 0x0
+    const/4 v1, 0x0
 
-    invoke-virtual {p0, v2, p1, v0, v1}, Landroidx/collection/LruCache;->entryRemoved(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-virtual {p0, v1, p1, v0, v2}, Landroidx/collection/LruCache;->entryRemoved(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
-    return-object v1
+    return-object v2
 
     :cond_3
     iget p1, p0, Landroidx/collection/LruCache;->maxSize:I
@@ -347,401 +424,360 @@
     return-object v0
 
     :goto_1
-    :try_start_2
-    monitor-exit p0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+    monitor-exit v1
 
-    throw p1
+    throw p0
 
     :goto_2
-    :try_start_3
-    monitor-exit p0
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    throw p1
-
-    :cond_4
-    new-instance p0, Ljava/lang/NullPointerException;
-
-    const-string p1, "key == null"
-
-    invoke-direct {p0, p1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+    monitor-exit v0
 
     throw p0
 .end method
 
-.method public final declared-synchronized hitCount()I
+.method public final hitCount()I
     .locals 1
 
-    monitor-enter p0
+    iget-object v0, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v0
 
     :try_start_0
-    iget v0, p0, Landroidx/collection/LruCache;->hitCount:I
+    iget p0, p0, Landroidx/collection/LruCache;->hitCount:I
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    monitor-exit p0
+    monitor-exit v0
 
-    return v0
+    return p0
 
     :catchall_0
-    move-exception v0
+    move-exception p0
 
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    monitor-exit v0
 
-    throw v0
+    throw p0
 .end method
 
-.method public final declared-synchronized maxSize()I
+.method public final maxSize()I
     .locals 1
 
-    monitor-enter p0
+    iget-object v0, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v0
 
     :try_start_0
-    iget v0, p0, Landroidx/collection/LruCache;->maxSize:I
+    iget p0, p0, Landroidx/collection/LruCache;->maxSize:I
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    monitor-exit p0
+    monitor-exit v0
 
-    return v0
+    return p0
 
     :catchall_0
-    move-exception v0
+    move-exception p0
 
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    monitor-exit v0
 
-    throw v0
+    throw p0
 .end method
 
-.method public final declared-synchronized missCount()I
+.method public final missCount()I
     .locals 1
 
-    monitor-enter p0
+    iget-object v0, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v0
 
     :try_start_0
-    iget v0, p0, Landroidx/collection/LruCache;->missCount:I
+    iget p0, p0, Landroidx/collection/LruCache;->missCount:I
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    monitor-exit p0
+    monitor-exit v0
 
-    return v0
+    return p0
 
     :catchall_0
-    move-exception v0
+    move-exception p0
 
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    monitor-exit v0
 
-    throw v0
+    throw p0
 .end method
 
 .method public final put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p2    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .annotation build Landroidx/annotation/Nullable;
-    .end annotation
-
+    .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;TV;)TV;"
         }
     .end annotation
 
-    if-eqz p1, :cond_2
+    const-string v0, "key"
 
-    if-eqz p2, :cond_2
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    monitor-enter p0
+    const-string/jumbo v0, "value"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v0, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v0
 
     :try_start_0
-    iget v0, p0, Landroidx/collection/LruCache;->putCount:I
+    iget v1, p0, Landroidx/collection/LruCache;->putCount:I
 
-    add-int/lit8 v0, v0, 0x1
+    add-int/lit8 v1, v1, 0x1
 
-    iput v0, p0, Landroidx/collection/LruCache;->putCount:I
-
-    iget v0, p0, Landroidx/collection/LruCache;->size:I
-
-    invoke-direct {p0, p1, p2}, Landroidx/collection/LruCache;->safeSizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
-
-    move-result v1
-
-    add-int/2addr v0, v1
-
-    iput v0, p0, Landroidx/collection/LruCache;->size:I
-
-    iget-object v0, p0, Landroidx/collection/LruCache;->map:Ljava/util/LinkedHashMap;
-
-    invoke-virtual {v0, p1, p2}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_0
+    iput v1, p0, Landroidx/collection/LruCache;->putCount:I
 
     iget v1, p0, Landroidx/collection/LruCache;->size:I
 
-    invoke-direct {p0, p1, v0}, Landroidx/collection/LruCache;->safeSizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
+    invoke-direct {p0, p1, p2}, Landroidx/collection/LruCache;->safeSizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
 
     move-result v2
 
-    sub-int/2addr v1, v2
+    add-int/2addr v1, v2
 
     iput v1, p0, Landroidx/collection/LruCache;->size:I
+
+    iget-object v1, p0, Landroidx/collection/LruCache;->map:Landroidx/collection/internal/LruHashMap;
+
+    invoke-virtual {v1, p1, p2}, Landroidx/collection/internal/LruHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    iget v2, p0, Landroidx/collection/LruCache;->size:I
+
+    invoke-direct {p0, p1, v1}, Landroidx/collection/LruCache;->safeSizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
+
+    move-result v3
+
+    sub-int/2addr v2, v3
+
+    iput v2, p0, Landroidx/collection/LruCache;->size:I
 
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception p0
 
     goto :goto_1
 
     :cond_0
     :goto_0
-    monitor-exit p0
+    sget-object v2, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    if-eqz v0, :cond_1
+    monitor-exit v0
 
-    const/4 v1, 0x0
+    if-eqz v1, :cond_1
 
-    invoke-virtual {p0, v1, p1, v0, p2}, Landroidx/collection/LruCache;->entryRemoved(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0, p1, v1, p2}, Landroidx/collection/LruCache;->entryRemoved(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     :cond_1
     iget p1, p0, Landroidx/collection/LruCache;->maxSize:I
 
     invoke-virtual {p0, p1}, Landroidx/collection/LruCache;->trimToSize(I)V
 
-    return-object v0
+    return-object v1
 
     :goto_1
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    throw p1
-
-    :cond_2
-    new-instance p0, Ljava/lang/NullPointerException;
-
-    const-string p1, "key == null || value == null"
-
-    invoke-direct {p0, p1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+    monitor-exit v0
 
     throw p0
 .end method
 
-.method public final declared-synchronized putCount()I
+.method public final putCount()I
     .locals 1
 
-    monitor-enter p0
+    iget-object v0, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v0
 
     :try_start_0
-    iget v0, p0, Landroidx/collection/LruCache;->putCount:I
+    iget p0, p0, Landroidx/collection/LruCache;->putCount:I
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    monitor-exit p0
+    monitor-exit v0
 
-    return v0
+    return p0
 
     :catchall_0
-    move-exception v0
+    move-exception p0
 
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    monitor-exit v0
 
-    throw v0
+    throw p0
 .end method
 
 .method public final remove(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .annotation build Landroidx/annotation/Nullable;
-    .end annotation
-
+    .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;)TV;"
         }
     .end annotation
 
-    if-eqz p1, :cond_2
+    const-string v0, "key"
 
-    monitor-enter p0
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v0, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v0
 
     :try_start_0
-    iget-object v0, p0, Landroidx/collection/LruCache;->map:Ljava/util/LinkedHashMap;
+    iget-object v1, p0, Landroidx/collection/LruCache;->map:Landroidx/collection/internal/LruHashMap;
 
-    invoke-virtual {v0, p1}, Ljava/util/AbstractMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, p1}, Landroidx/collection/internal/LruHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
-    iget v1, p0, Landroidx/collection/LruCache;->size:I
+    iget v2, p0, Landroidx/collection/LruCache;->size:I
 
-    invoke-direct {p0, p1, v0}, Landroidx/collection/LruCache;->safeSizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
+    invoke-direct {p0, p1, v1}, Landroidx/collection/LruCache;->safeSizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
 
-    move-result v2
+    move-result v3
 
-    sub-int/2addr v1, v2
+    sub-int/2addr v2, v3
 
-    iput v1, p0, Landroidx/collection/LruCache;->size:I
+    iput v2, p0, Landroidx/collection/LruCache;->size:I
 
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception p0
 
     goto :goto_1
 
     :cond_0
     :goto_0
-    monitor-exit p0
+    sget-object v2, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    if-eqz v0, :cond_1
+    monitor-exit v0
 
-    const/4 v1, 0x0
+    if-eqz v1, :cond_1
+
+    const/4 v0, 0x0
 
     const/4 v2, 0x0
 
-    invoke-virtual {p0, v1, p1, v0, v2}, Landroidx/collection/LruCache;->entryRemoved(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-virtual {p0, v0, p1, v1, v2}, Landroidx/collection/LruCache;->entryRemoved(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     :cond_1
-    return-object v0
+    return-object v1
 
     :goto_1
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    throw p1
-
-    :cond_2
-    new-instance p0, Ljava/lang/NullPointerException;
-
-    const-string p1, "key == null"
-
-    invoke-direct {p0, p1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+    monitor-exit v0
 
     throw p0
 .end method
 
 .method public resize(I)V
-    .locals 0
+    .locals 2
+    .param p1    # I
+        .annotation build Landroidx/annotation/IntRange;
+            from = 0x1L
+            to = 0x7fffffffffffffffL
+        .end annotation
+    .end param
 
     if-lez p1, :cond_0
 
-    monitor-enter p0
+    iget-object v0, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v0
 
     :try_start_0
     iput p1, p0, Landroidx/collection/LruCache;->maxSize:I
 
-    monitor-exit p0
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit v0
 
     invoke-virtual {p0, p1}, Landroidx/collection/LruCache;->trimToSize(I)V
 
     return-void
 
     :catchall_0
-    move-exception p1
+    move-exception p0
 
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    monitor-exit v0
 
-    throw p1
+    throw p0
 
     :cond_0
-    new-instance p0, Ljava/lang/IllegalArgumentException;
+    const-string p0, "maxSize <= 0"
 
-    const-string p1, "maxSize <= 0"
+    new-instance p1, Ljava/lang/IllegalArgumentException;
 
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public final size()I
+    .locals 1
+
+    iget-object v0, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget p0, p0, Landroidx/collection/LruCache;->size:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit v0
+
+    return p0
+
+    :catchall_0
+    move-exception p0
+
+    monitor-exit v0
 
     throw p0
 .end method
 
-.method public final declared-synchronized size()I
-    .locals 1
-
-    monitor-enter p0
-
-    :try_start_0
-    iget v0, p0, Landroidx/collection/LruCache;->size:I
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    monitor-exit p0
-
-    return v0
-
-    :catchall_0
-    move-exception v0
-
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    throw v0
-.end method
-
 .method public sizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p2    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;TV;)I"
         }
     .end annotation
 
+    const-string p0, "key"
+
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string/jumbo p0, "value"
+
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
     const/4 p0, 0x1
 
     return p0
 .end method
 
-.method public final declared-synchronized snapshot()Ljava/util/Map;
-    .locals 2
+.method public final snapshot()Ljava/util/Map;
+    .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -750,261 +786,284 @@
         }
     .end annotation
 
-    monitor-enter p0
-
-    :try_start_0
     new-instance v0, Ljava/util/LinkedHashMap;
 
-    iget-object v1, p0, Landroidx/collection/LruCache;->map:Ljava/util/LinkedHashMap;
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    invoke-direct {v0, v1}, Ljava/util/LinkedHashMap;-><init>(Ljava/util/Map;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    iget-object v1, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
 
-    monitor-exit p0
-
-    return-object v0
-
-    :catchall_0
-    move-exception v0
-
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    throw v0
-.end method
-
-.method public final declared-synchronized toString()Ljava/lang/String;
-    .locals 6
-
-    const-string v0, "LruCache[maxSize="
-
-    monitor-enter p0
+    monitor-enter v1
 
     :try_start_0
-    iget v1, p0, Landroidx/collection/LruCache;->hitCount:I
+    iget-object p0, p0, Landroidx/collection/LruCache;->map:Landroidx/collection/internal/LruHashMap;
 
-    iget v2, p0, Landroidx/collection/LruCache;->missCount:I
+    invoke-virtual {p0}, Landroidx/collection/internal/LruHashMap;->getEntries()Ljava/util/Set;
 
-    add-int/2addr v2, v1
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
 
     if-eqz v2, :cond_0
 
-    mul-int/lit8 v1, v1, 0x64
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    div-int/2addr v1, v2
+    move-result-object v2
+
+    check-cast v2, Ljava/util/Map$Entry;
+
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v3
+
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-interface {v0, v3, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     goto :goto_0
 
     :catchall_0
-    move-exception v0
+    move-exception p0
 
     goto :goto_1
 
     :cond_0
-    const/4 v1, 0x0
-
-    :goto_0
-    sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
-
-    iget v2, p0, Landroidx/collection/LruCache;->maxSize:I
-
-    iget v3, p0, Landroidx/collection/LruCache;->hitCount:I
-
-    iget v4, p0, Landroidx/collection/LruCache;->missCount:I
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v0, ",hits="
-
-    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v0, ",misses="
-
-    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v0, ",hitRate="
-
-    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v0, "%]"
-
-    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    monitor-exit p0
+    monitor-exit v1
 
     return-object v0
 
     :goto_1
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    monitor-exit v1
 
-    throw v0
+    throw p0
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 4
+
+    const-string v0, "LruCache[maxSize="
+
+    iget-object v1, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v1
+
+    :try_start_0
+    iget v2, p0, Landroidx/collection/LruCache;->hitCount:I
+
+    iget v3, p0, Landroidx/collection/LruCache;->missCount:I
+
+    add-int/2addr v3, v2
+
+    if-eqz v3, :cond_0
+
+    mul-int/lit8 v2, v2, 0x64
+
+    div-int/2addr v2, v3
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_1
+
+    :cond_0
+    const/4 v2, 0x0
+
+    :goto_0
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v0, p0, Landroidx/collection/LruCache;->maxSize:I
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ",hits="
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v0, p0, Landroidx/collection/LruCache;->hitCount:I
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v0, ",misses="
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget p0, p0, Landroidx/collection/LruCache;->missCount:I
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, ",hitRate="
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p0, "%]"
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    monitor-exit v1
+
+    return-object p0
+
+    :goto_1
+    monitor-exit v1
+
+    throw p0
 .end method
 
 .method public trimToSize(I)V
-    .locals 4
+    .locals 5
 
     :goto_0
-    monitor-enter p0
+    iget-object v0, p0, Landroidx/collection/LruCache;->lock:Landroidx/collection/internal/Lock;
+
+    monitor-enter v0
 
     :try_start_0
-    iget v0, p0, Landroidx/collection/LruCache;->size:I
+    iget v1, p0, Landroidx/collection/LruCache;->size:I
 
-    if-ltz v0, :cond_3
+    if-ltz v1, :cond_4
 
-    iget-object v0, p0, Landroidx/collection/LruCache;->map:Ljava/util/LinkedHashMap;
+    iget-object v1, p0, Landroidx/collection/LruCache;->map:Landroidx/collection/internal/LruHashMap;
 
-    invoke-virtual {v0}, Ljava/util/AbstractMap;->isEmpty()Z
+    invoke-virtual {v1}, Landroidx/collection/internal/LruHashMap;->isEmpty()Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
-    iget v0, p0, Landroidx/collection/LruCache;->size:I
+    iget v1, p0, Landroidx/collection/LruCache;->size:I
 
-    if-nez v0, :cond_3
+    if-nez v1, :cond_4
 
     goto :goto_1
 
     :catchall_0
-    move-exception p1
+    move-exception p0
 
     goto :goto_3
 
     :cond_0
     :goto_1
-    iget v0, p0, Landroidx/collection/LruCache;->size:I
+    iget v1, p0, Landroidx/collection/LruCache;->size:I
 
-    if-le v0, p1, :cond_2
+    if-le v1, p1, :cond_3
 
-    iget-object v0, p0, Landroidx/collection/LruCache;->map:Ljava/util/LinkedHashMap;
+    iget-object v1, p0, Landroidx/collection/LruCache;->map:Landroidx/collection/internal/LruHashMap;
 
-    invoke-virtual {v0}, Ljava/util/AbstractMap;->isEmpty()Z
+    invoke-virtual {v1}, Landroidx/collection/internal/LruHashMap;->isEmpty()Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_1
+    if-eqz v1, :cond_1
 
     goto :goto_2
 
     :cond_1
-    iget-object v0, p0, Landroidx/collection/LruCache;->map:Ljava/util/LinkedHashMap;
+    iget-object v1, p0, Landroidx/collection/LruCache;->map:Landroidx/collection/internal/LruHashMap;
 
-    invoke-virtual {v0}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/util/Map$Entry;
-
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    invoke-virtual {v1}, Landroidx/collection/internal/LruHashMap;->getEntries()Ljava/util/Set;
 
     move-result-object v1
 
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    invoke-static {v1}, Lof/u;->S(Ljava/lang/Iterable;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget-object v2, p0, Landroidx/collection/LruCache;->map:Ljava/util/LinkedHashMap;
-
-    invoke-virtual {v2, v1}, Ljava/util/AbstractMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    iget v2, p0, Landroidx/collection/LruCache;->size:I
-
-    invoke-direct {p0, v1, v0}, Landroidx/collection/LruCache;->safeSizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
-
-    move-result v3
-
-    sub-int/2addr v2, v3
-
-    iput v2, p0, Landroidx/collection/LruCache;->size:I
-
-    iget v2, p0, Landroidx/collection/LruCache;->evictionCount:I
-
-    const/4 v3, 0x1
-
-    add-int/2addr v2, v3
-
-    iput v2, p0, Landroidx/collection/LruCache;->evictionCount:I
-
-    monitor-exit p0
+    check-cast v1, Ljava/util/Map$Entry;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    const/4 v2, 0x0
+    if-nez v1, :cond_2
 
-    invoke-virtual {p0, v3, v1, v0, v2}, Landroidx/collection/LruCache;->entryRemoved(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
-
-    goto :goto_0
-
-    :cond_2
-    :goto_2
-    :try_start_1
-    monitor-exit p0
+    monitor-exit v0
 
     return-void
 
-    :cond_3
-    new-instance p1, Ljava/lang/IllegalStateException;
+    :cond_2
+    :try_start_1
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    move-result-object v2
 
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v3, p0, Landroidx/collection/LruCache;->map:Landroidx/collection/internal/LruHashMap;
 
-    const-string v1, ".sizeOf() is reporting inconsistent results!"
+    invoke-virtual {v3, v2}, Landroidx/collection/internal/LruHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget v3, p0, Landroidx/collection/LruCache;->size:I
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-direct {p0, v2, v1}, Landroidx/collection/LruCache;->safeSizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
 
-    move-result-object v0
+    move-result v4
 
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    sub-int/2addr v3, v4
 
-    throw p1
+    iput v3, p0, Landroidx/collection/LruCache;->size:I
 
-    :goto_3
-    monitor-exit p0
+    iget v3, p0, Landroidx/collection/LruCache;->evictionCount:I
+
+    const/4 v4, 0x1
+
+    add-int/2addr v3, v4
+
+    iput v3, p0, Landroidx/collection/LruCache;->evictionCount:I
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
+    monitor-exit v0
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v4, v2, v1, v0}, Landroidx/collection/LruCache;->entryRemoved(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_3
+    :goto_2
+    monitor-exit v0
+
+    return-void
+
+    :cond_4
+    :try_start_2
+    const-string p0, "LruCache.sizeOf() is reporting inconsistent results!"
+
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
     throw p1
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    :goto_3
+    monitor-exit v0
+
+    throw p0
 .end method

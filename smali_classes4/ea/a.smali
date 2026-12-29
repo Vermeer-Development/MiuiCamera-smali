@@ -1,976 +1,254 @@
-.class public abstract Lea/a;
+.class public final Lea/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Lha/a$b;
-.implements Lha/a$a;
-
-
-# instance fields
-.field public final a:Ljava/lang/Object;
-
-.field public b:Landroidx/collection/SimpleArrayMap;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroidx/collection/SimpleArrayMap<",
-            "Ljava/lang/String;",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public c:Landroid/content/SharedPreferences;
-
-.field public d:Landroid/content/SharedPreferences$Editor;
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 1
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v0, Ljava/lang/Object;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    iput-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    new-instance v0, Landroidx/collection/SimpleArrayMap;
-
-    invoke-direct {v0}, Landroidx/collection/SimpleArrayMap;-><init>()V
-
-    iput-object v0, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
-
-    return-void
-.end method
+.implements Lea/b;
 
 
 # virtual methods
-.method public final b()V
-    .locals 2
-
-    invoke-interface {p0}, Lha/a$b;->isTransient()Z
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object p0, p0, Lea/a;->d:Landroid/content/SharedPreferences$Editor;
-
-    if-eqz p0, :cond_0
-
-    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    monitor-exit v0
-
-    return-void
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_0
-
-    :cond_0
-    new-instance p0, Ljava/lang/RuntimeException;
-
-    const-string v1, "Editor null!"
-
-    invoke-direct {p0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    :goto_0
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-
-    :cond_1
-    new-instance p0, Ljava/lang/RuntimeException;
-
-    const-string v0, "Transient data!"
-
-    invoke-direct {p0, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public final c()Lea/a;
-    .locals 2
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v1, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
-
-    invoke-virtual {v1}, Landroidx/collection/SimpleArrayMap;->clear()V
-
-    iget-object v1, p0, Lea/a;->d:Landroid/content/SharedPreferences$Editor;
-
-    if-eqz v1, :cond_0
-
-    invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->clear()Landroid/content/SharedPreferences$Editor;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_0
-    :goto_0
-    monitor-exit v0
-
-    return-object p0
-
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final d()Z
-    .locals 1
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object p0, p0, Lea/a;->d:Landroid/content/SharedPreferences$Editor;
-
-    if-eqz p0, :cond_0
-
-    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->commit()Z
-
-    move-result p0
-
-    monitor-exit v0
-
-    return p0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_0
-
-    :cond_0
-    monitor-exit v0
-
-    const/4 p0, 0x0
-
-    return p0
-
-    :goto_0
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final e(Ljava/lang/String;)Z
-    .locals 2
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object p0
-
-    invoke-interface {p0, p1}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
-
-    move-result p0
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    monitor-exit v0
-
-    return p0
-
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final f()Lea/a;
-    .locals 2
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    invoke-interface {p0}, Lha/a$b;->isTransient()Z
-
-    move-result v1
-
-    if-nez v1, :cond_0
-
-    iget-object v1, p0, Lea/a;->d:Landroid/content/SharedPreferences$Editor;
-
-    if-nez v1, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object v1
-
-    invoke-interface {v1}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
-    move-result-object v1
-
-    iput-object v1, p0, Lea/a;->d:Landroid/content/SharedPreferences$Editor;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_0
-    :goto_0
-    monitor-exit v0
-
-    return-object p0
-
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final g(Ljava/lang/String;Z)Z
-    .locals 3
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v1, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
-
-    invoke-virtual {v1, p1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Boolean;
-
-    if-nez v1, :cond_0
-
-    invoke-interface {p0}, Lha/a$b;->isTransient()Z
-
-    move-result v2
-
-    if-nez v2, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object p0
-
-    invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
-
-    move-result p0
-
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v1
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_2
-
-    :cond_0
-    :goto_0
-    if-nez v1, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result p2
-
-    :goto_1
-    monitor-exit v0
-
-    return p2
-
-    :goto_2
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final h(Ljava/lang/String;F)F
-    .locals 3
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v1, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
-
-    invoke-virtual {v1, p1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Float;
-
-    if-nez v1, :cond_0
-
-    invoke-interface {p0}, Lha/a$b;->isTransient()Z
-
-    move-result v2
-
-    if-nez v2, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object p0
-
-    invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences;->getFloat(Ljava/lang/String;F)F
-
-    move-result p0
-
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v1
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_2
-
-    :cond_0
-    :goto_0
-    if-nez v1, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
-
-    move-result p2
-
-    :goto_1
-    monitor-exit v0
-
-    return p2
-
-    :goto_2
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final i(Ljava/lang/String;I)I
-    .locals 3
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v1, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
-
-    invoke-virtual {v1, p1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Integer;
-
-    if-nez v1, :cond_0
-
-    invoke-interface {p0}, Lha/a$b;->isTransient()Z
-
-    move-result v2
-
-    if-nez v2, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object p0
-
-    invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
-
-    move-result p0
-
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_2
-
-    :cond_0
-    :goto_0
-    if-nez v1, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
-
-    move-result p2
-
-    :goto_1
-    monitor-exit v0
-
-    return p2
-
-    :goto_2
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final j(Ljava/lang/String;J)J
-    .locals 3
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v1, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
-
-    invoke-virtual {v1, p1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Long;
-
-    if-nez v1, :cond_0
-
-    invoke-interface {p0}, Lha/a$b;->isTransient()Z
-
-    move-result v2
-
-    if-nez v2, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object p0
-
-    invoke-interface {p0, p1, p2, p3}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
-
-    move-result-wide p0
-
-    invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v1
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_2
-
-    :cond_0
-    :goto_0
-    if-nez v1, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    invoke-virtual {v1}, Ljava/lang/Long;->longValue()J
-
-    move-result-wide p2
-
-    :goto_1
-    monitor-exit v0
-
-    return-wide p2
-
-    :goto_2
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final k()Landroid/content/SharedPreferences;
+.method public final a(Landroidx/fragment/app/FragmentActivity;Z)Landroid/content/Intent;
     .locals 5
 
-    iget-object v0, p0, Lea/a;->c:Landroid/content/SharedPreferences;
+    new-instance p0, Landroid/content/Intent;
 
-    if-eqz v0, :cond_0
+    const-string v0, "miui.intent.action.SYSTEM_PERMISSION_DECLARE_NEW"
 
-    return-object v0
+    invoke-direct {p0, v0}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    :cond_0
-    sget-object v0, Lt6/g;->a:Lt6/g;
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    sget-object v0, Lt6/g;->b:[LGf/k;
+    move-result-object v0
 
     const/4 v1, 0x0
 
-    aget-object v0, v0, v1
-
-    sget-object v2, Lt6/g;->c:Llc/a;
-
-    invoke-virtual {v2, v0}, Llc/a;->a(LGf/k;)Ljava/lang/Object;
+    invoke-virtual {v0, p0, v1}, Landroid/content/pm/PackageManager;->queryIntentActivities(Landroid/content/Intent;I)Ljava/util/List;
 
     move-result-object v0
 
-    check-cast v0, Landroid/os/UserManager;
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {v0}, Landroid/os/UserManager;->isUserUnlocked()Z
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
 
     move-result v0
+
+    if-eqz v0, :cond_0
+
+    new-instance p0, Landroid/content/Intent;
+
+    const-string v0, "miui.intent.action.SYSTEM_PERMISSION_DECLARE"
+
+    invoke-direct {p0, v0}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    :cond_0
+    sget v0, Lda/c;->camera_newcta_message:I
+
+    invoke-virtual {p1, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v2, "all_purpose"
+
+    invoke-virtual {p0, v2, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+
+    const-string v0, "mandatory_permission"
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p0, v0, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    sget v2, Lda/c;->camera_newcta_permission_camera:I
+
+    invoke-virtual {p1, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v2
+
+    invoke-direct {v0, v2}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    new-instance v2, Ljava/util/ArrayList;
+
+    sget v3, Lda/c;->camera_newcta_camera_message:I
+
+    invoke-virtual {p1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v3}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v3
+
+    invoke-direct {v2, v3}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    sget v3, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v4, 0x21
+
+    if-lt v3, v4, :cond_1
+
+    sget v3, Lda/c;->camera_newcta_permission_storage_visual:I
+
+    invoke-virtual {p1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    sget v3, Lda/c;->camera_newcta_permission_storage_aural:I
+
+    invoke-virtual {p1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    sget v3, Lda/c;->camera_newcta_storage_message_vdieo_image:I
+
+    invoke-virtual {p1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    sget v3, Lda/c;->camera_newcta_storage_message_audio:I
+
+    invoke-virtual {p1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :cond_1
-    move v0, v1
+    sget v3, Lda/c;->camera_newcta_permission_storage:I
+
+    invoke-virtual {p1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    sget v3, Lda/c;->camera_newcta_storage_message_1:I
+
+    invoke-virtual {p1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :goto_0
-    if-nez v0, :cond_2
+    sget v3, Lda/c;->camera_newcta_permission_microphone:I
 
-    new-array v2, v1, [Ljava/lang/Object;
+    invoke-virtual {p1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
-    const-string v3, "DataItemBase"
+    move-result-object v3
 
-    const-string v4, "getSharedPreferences: isUserUnlocked > false"
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v3, v4, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    sget v3, Lda/c;->camera_newcta_audio_message:I
 
-    :cond_2
-    iget-object v2, p0, Lea/a;->c:Landroid/content/SharedPreferences;
+    invoke-virtual {p1, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
-    if-nez v2, :cond_3
+    move-result-object p1
 
-    if-eqz v0, :cond_3
+    invoke-virtual {v2, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-interface {p0}, Lha/a$b;->isTransient()Z
+    new-array p1, v1, [Ljava/lang/String;
 
-    move-result v0
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
-    if-nez v0, :cond_3
+    move-result-object p1
 
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
+    check-cast p1, [Ljava/lang/String;
 
-    move-result-object v0
+    const-string v0, "runtime_perm"
 
-    invoke-interface {p0}, Lha/a$b;->a()Ljava/lang/String;
+    invoke-virtual {p0, v0, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;[Ljava/lang/String;)Landroid/content/Intent;
 
-    move-result-object v2
+    new-array p1, v1, [Ljava/lang/String;
 
-    invoke-virtual {v0, v2, v1}, Landroid/app/Application;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+    invoke-virtual {v2, p1}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object p1
 
-    iput-object v0, p0, Lea/a;->c:Landroid/content/SharedPreferences;
+    check-cast p1, [Ljava/lang/String;
 
-    :cond_3
-    iget-object p0, p0, Lea/a;->c:Landroid/content/SharedPreferences;
+    const-string v0, "runtime_perm_desc"
+
+    invoke-virtual {p0, v0, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;[Ljava/lang/String;)Landroid/content/Intent;
+
+    const-string p1, "show_locked"
+
+    invoke-virtual {p0, p1, p2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
+
+    const-string p1, "optional_perm_show"
+
+    invoke-virtual {p0, p1, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
+
+    const-string p1, "com.miui.securitycenter"
+
+    invoke-virtual {p0, p1}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
 
     return-object p0
 .end method
 
-.method public final l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-    .locals 3
+.method public final b()Z
+    .locals 2
 
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v1, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
-
-    invoke-virtual {v1, p1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/String;
-
-    if-nez v1, :cond_0
-
-    invoke-interface {p0}, Lha/a$b;->isTransient()Z
-
-    move-result v2
-
-    if-nez v2, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_0
-
-    invoke-virtual {p0}, Lea/a;->k()Landroid/content/SharedPreferences;
+    invoke-static {}, Lla/d;->a()Lla/a;
 
     move-result-object p0
 
-    invoke-interface {p0, p1, p2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    sget-boolean v0, LI7/c;->i:Z
 
-    move-result-object v1
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    goto :goto_0
+    invoke-virtual {v0}, LI7/c;->f0()Z
 
-    :catchall_0
-    move-exception p0
+    move-result v0
 
-    goto :goto_2
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
-    :cond_0
-    :goto_0
-    if-nez v1, :cond_1
+    move-result-object v0
 
-    goto :goto_1
+    const-string v1, "pref_camera_first_use_hint_shown_key"
 
-    :cond_1
-    move-object p2, v1
+    invoke-virtual {p0, v0, v1}, Lka/b;->a(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    :goto_1
-    monitor-exit v0
+    move-result-object p0
 
-    return-object p2
+    check-cast p0, Ljava/lang/Boolean;
 
-    :goto_2
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
 
-    throw p0
+    move-result p0
+
+    xor-int/lit8 p0, p0, 0x1
+
+    return p0
 .end method
 
-.method public final m(Ljava/lang/String;Z)Lea/a;
-    .locals 3
+.method public final c(I)V
+    .locals 1
 
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
+    const/4 p0, 0x1
 
-    monitor-enter v0
+    if-ne p1, p0, :cond_0
 
-    :try_start_0
-    iget-object v1, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
+    invoke-static {}, Lla/d;->a()Lla/a;
 
-    invoke-static {p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    move-result-object p0
 
-    move-result-object v2
+    sget-object p1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    invoke-virtual {v1, p1, v2}, Landroidx/collection/SimpleArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const-string v0, "pref_camera_first_use_hint_shown_key"
 
-    iget-object v1, p0, Lea/a;->d:Landroid/content/SharedPreferences$Editor;
-
-    if-eqz v1, :cond_0
-
-    invoke-interface {v1, p1, p2}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
+    invoke-virtual {p0, v0, p1}, Lka/b;->b(Ljava/lang/String;Ljava/lang/Object;)V
 
     :cond_0
-    :goto_0
-    monitor-exit v0
-
-    return-object p0
-
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final n(Ljava/lang/String;F)Lea/a;
-    .locals 3
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v1, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
-
-    invoke-static {p2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v2
-
-    invoke-virtual {v1, p1, v2}, Landroidx/collection/SimpleArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    iget-object v1, p0, Lea/a;->d:Landroid/content/SharedPreferences$Editor;
-
-    if-eqz v1, :cond_0
-
-    invoke-interface {v1, p1, p2}, Landroid/content/SharedPreferences$Editor;->putFloat(Ljava/lang/String;F)Landroid/content/SharedPreferences$Editor;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_0
-    :goto_0
-    monitor-exit v0
-
-    return-object p0
-
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final o(ILjava/lang/String;)Lea/a;
-    .locals 3
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v1, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
-
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    invoke-virtual {v1, p2, v2}, Landroidx/collection/SimpleArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    iget-object v1, p0, Lea/a;->d:Landroid/content/SharedPreferences$Editor;
-
-    if-eqz v1, :cond_0
-
-    invoke-interface {v1, p2, p1}, Landroid/content/SharedPreferences$Editor;->putInt(Ljava/lang/String;I)Landroid/content/SharedPreferences$Editor;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_0
-    :goto_0
-    monitor-exit v0
-
-    return-object p0
-
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final p(JLjava/lang/String;)Lea/a;
-    .locals 3
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v1, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
-
-    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v2
-
-    invoke-virtual {v1, p3, v2}, Landroidx/collection/SimpleArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    iget-object v1, p0, Lea/a;->d:Landroid/content/SharedPreferences$Editor;
-
-    if-eqz v1, :cond_0
-
-    invoke-interface {v1, p3, p1, p2}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_0
-    :goto_0
-    monitor-exit v0
-
-    return-object p0
-
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
-    .locals 2
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v1, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
-
-    invoke-virtual {v1, p1, p2}, Landroidx/collection/SimpleArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    iget-object v1, p0, Lea/a;->d:Landroid/content/SharedPreferences$Editor;
-
-    if-eqz v1, :cond_0
-
-    invoke-interface {v1, p1, p2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_0
-    :goto_0
-    monitor-exit v0
-
-    return-object p0
-
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-.end method
-
-.method public final r(Ljava/lang/String;)Lea/a;
-    .locals 2
-
-    iget-object v0, p0, Lea/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v1, p0, Lea/a;->b:Landroidx/collection/SimpleArrayMap;
-
-    invoke-virtual {v1, p1}, Landroidx/collection/SimpleArrayMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    iget-object v1, p0, Lea/a;->d:Landroid/content/SharedPreferences$Editor;
-
-    if-eqz v1, :cond_0
-
-    invoke-interface {v1, p1}, Landroid/content/SharedPreferences$Editor;->remove(Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_0
-    :goto_0
-    monitor-exit v0
-
-    return-object p0
-
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
+    return-void
 .end method

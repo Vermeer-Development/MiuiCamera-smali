@@ -36,7 +36,7 @@
         "(ILokio/BufferedSource;IZ)Z",
         "Lokhttp3/internal/http2/ErrorCode;",
         "errorCode",
-        "Lkf/A;",
+        "Lnf/x;",
         "onReset",
         "(ILokhttp3/internal/http2/ErrorCode;)V",
         "Companion",

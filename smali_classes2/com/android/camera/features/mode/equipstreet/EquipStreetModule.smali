@@ -20,40 +20,32 @@
     return-void
 .end method
 
-.method public static synthetic ij(LV3/d0;)Ljava/lang/Boolean;
+.method public static synthetic jj(LX3/d0;)Ljava/lang/Boolean;
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/equipstreet/EquipStreetModule;->lambda$onKeyDown$1(LV3/d0;)Ljava/lang/Boolean;
+    invoke-static {p0}, Lcom/android/camera/features/mode/equipstreet/EquipStreetModule;->lambda$onKeyDown$1(LX3/d0;)Ljava/lang/Boolean;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic jj(LV3/m1;)V
+.method public static synthetic kj(LX3/m1;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/equipstreet/EquipStreetModule;->lambda$onKeyDown$2(LV3/m1;)V
+    invoke-static {p0}, Lcom/android/camera/features/mode/equipstreet/EquipStreetModule;->lambda$onKeyDown$2(LX3/m1;)V
 
     return-void
 .end method
 
-.method public static synthetic kj(LV3/d0;)V
-    .locals 0
-
-    invoke-static {p0}, Lcom/android/camera/features/mode/equipstreet/EquipStreetModule;->lambda$onKeyDown$3(LV3/d0;)V
-
-    return-void
-.end method
-
-.method private static lambda$notifyUICreated$0(LV3/d0;)V
+.method private static lambda$notifyUICreated$0(LX3/d0;)V
     .locals 3
 
     const/16 v0, 0x8
 
     const/16 v1, 0xb4
 
-    invoke-interface {p0, v0, v1}, LV3/d0;->q6(II)Z
+    invoke-interface {p0, v0, v1}, LX3/d0;->r6(II)Z
 
     move-result v2
 
@@ -61,30 +53,30 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v1, v2}, LA/P;->i(III)Lo3/r;
+    invoke-static {v0, v1, v2}, LAc/N;->i(III)Lq3/t;
 
     move-result-object v0
 
-    new-instance v1, Lo3/y;
+    new-instance v1, Lq3/B;
 
-    invoke-direct {v1}, Lo3/y;-><init>()V
+    invoke-direct {v1}, Lq3/B;-><init>()V
 
-    iput-object v1, v0, Lo3/r;->c:Lo3/i;
+    iput-object v1, v0, Lq3/t;->c:Lq3/h;
 
-    invoke-interface {p0, v0}, LV3/d0;->W6(Lo3/r;)V
+    invoke-interface {p0, v0}, LX3/d0;->Qa(Lq3/t;)V
 
     :cond_0
     return-void
 .end method
 
-.method private static synthetic lambda$onKeyDown$1(LV3/d0;)Ljava/lang/Boolean;
+.method private static synthetic lambda$onKeyDown$1(LX3/d0;)Ljava/lang/Boolean;
     .locals 2
 
     const/16 v0, 0xd
 
     const/16 v1, 0xff
 
-    invoke-interface {p0, v0, v1}, LV3/d0;->q6(II)Z
+    invoke-interface {p0, v0, v1}, LX3/d0;->r6(II)Z
 
     move-result v0
 
@@ -92,7 +84,7 @@
 
     const/4 v0, 0x7
 
-    invoke-interface {p0, v0}, LV3/d0;->F9(I)Ljava/util/List;
+    invoke-interface {p0, v0}, LX3/d0;->C9(I)Ljava/util/List;
 
     move-result-object p0
 
@@ -121,45 +113,45 @@
     return-object p0
 .end method
 
-.method private static synthetic lambda$onKeyDown$2(LV3/m1;)V
+.method private static synthetic lambda$onKeyDown$2(LX3/m1;)V
     .locals 1
 
     const/16 v0, 0xa
 
-    invoke-interface {p0, v0}, LV3/m1;->B0(I)V
+    invoke-interface {p0, v0}, LX3/m1;->B0(I)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$onKeyDown$3(LV3/d0;)V
+.method private static synthetic lambda$onKeyDown$3(LX3/d0;)V
     .locals 3
 
     const/16 v0, 0xd
 
     const/16 v1, 0xff
 
-    invoke-interface {p0, v0, v1}, LV3/d0;->q6(II)Z
+    invoke-interface {p0, v0, v1}, LX3/d0;->r6(II)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LV3/m1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/m1;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/L0;
+    new-instance v1, LYa/h;
 
-    const/16 v2, 0x1b
+    const/4 v2, 0x6
 
-    invoke-direct {v1, v2}, LA/L0;-><init>(I)V
+    invoke-direct {v1, v2}, LYa/h;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_0
     const/4 v0, 0x7
 
-    invoke-interface {p0, v0}, LV3/d0;->F9(I)Ljava/util/List;
+    invoke-interface {p0, v0}, LX3/d0;->C9(I)Ljava/util/List;
 
     move-result-object v1
 
@@ -173,28 +165,36 @@
 
     const/4 v2, 0x4
 
-    invoke-interface {p0, v0, v1, v2}, LV3/d0;->ob(III)V
+    invoke-interface {p0, v0, v1, v2}, LX3/d0;->mb(III)V
 
     :cond_1
     return-void
 .end method
 
-.method public static synthetic lj(LV3/d0;)V
+.method public static synthetic lj(LX3/d0;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/equipstreet/EquipStreetModule;->lambda$notifyUICreated$0(LV3/d0;)V
+    invoke-static {p0}, Lcom/android/camera/features/mode/equipstreet/EquipStreetModule;->lambda$onKeyDown$3(LX3/d0;)V
+
+    return-void
+.end method
+
+.method public static synthetic mj(LX3/d0;)V
+    .locals 0
+
+    invoke-static {p0}, Lcom/android/camera/features/mode/equipstreet/EquipStreetModule;->lambda$notifyUICreated$0(LX3/d0;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public getColorSpaceDescriptionInner()LUe/a$j;
+.method public getColorSpaceDescriptionInner()LWe/a$j;
     .locals 0
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getTexP3DpyP3ColorSpaceDescription()LUe/a$j;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getTexP3DpyP3ColorSpaceDescription()LWe/a$j;
 
     move-result-object p0
 
@@ -217,21 +217,21 @@
     return p0
 .end method
 
-.method public getZoomManager()LV5/a;
+.method public getZoomManager()LX5/a;
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mZoomManager:LV5/a;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mZoomManager:LX5/a;
 
     if-nez v0, :cond_0
 
-    new-instance v0, LX5/j;
+    new-instance v0, LZ5/k;
 
-    invoke-direct {v0, p0}, LX5/o;-><init>(Lcom/android/camera/module/BaseModule;)V
+    invoke-direct {v0, p0}, LZ5/p;-><init>(Lcom/android/camera/module/BaseModule;)V
 
-    iput-object v0, p0, Lcom/android/camera/module/BaseModule;->mZoomManager:LV5/a;
+    iput-object v0, p0, Lcom/android/camera/module/BaseModule;->mZoomManager:LX5/a;
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mZoomManager:LV5/a;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mZoomManager:LX5/a;
 
     return-object p0
 .end method
@@ -292,33 +292,38 @@
     return p0
 .end method
 
-.method public notifyUICreated(Lo3/s;)V
+.method public notifyUICreated(Lq3/u;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/module/BaseModule;->notifyUICreated(Lo3/s;)V
+    invoke-super {p0, p1}, Lcom/android/camera/module/BaseModule;->notifyUICreated(Lq3/u;)V
 
-    sget-object p0, Lo3/s;->a:Lo3/s;
+    sget-object p0, Lq3/u;->a:Lq3/u;
 
-    if-eq p1, p0, :cond_0
+    if-eq p1, p0, :cond_1
 
-    sget-object p0, Lo3/s;->b:Lo3/s;
+    sget-object p0, Lq3/u;->b:Lq3/u;
 
-    if-ne p1, p0, :cond_1
+    if-ne p1, p0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    return-void
+
+    :cond_1
+    :goto_0
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA3/z;
+    new-instance p1, LR/b;
 
-    const/16 v0, 0x1c
+    const/16 v0, 0x8
 
-    invoke-direct {p1, v0}, LA3/z;-><init>(I)V
+    invoke-direct {p1, v0}, LR/b;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :cond_1
     return-void
 .end method
 
@@ -339,9 +344,9 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->K()Z
+    invoke-interface {v0}, Lu3/k;->K()Z
 
     move-result v0
 
@@ -356,15 +361,15 @@
 
     if-ne p1, v0, :cond_1
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/t;
+    new-instance v1, LC/f;
 
-    const/16 v2, 0xe
+    const/16 v2, 0x11
 
-    invoke-direct {v1, v2}, LA/t;-><init>(I)V
+    invoke-direct {v1, v2}, LC/f;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -390,15 +395,15 @@
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/u;
+    new-instance p1, Lcom/android/camera/features/mode/capture/o;
 
-    const/16 p2, 0x19
+    const/4 p2, 0x3
 
-    invoke-direct {p1, p2}, LA/u;-><init>(I)V
+    invoke-direct {p1, p2}, Lcom/android/camera/features/mode/capture/o;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -444,7 +449,7 @@
     return p0
 .end method
 
-.method public bridge synthetic updateColorSpace(LUe/a$j;)V
+.method public bridge synthetic updateColorSpace(LWe/a$j;)V
     .locals 0
 
     return-void

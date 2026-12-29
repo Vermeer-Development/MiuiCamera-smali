@@ -30,7 +30,7 @@
 .end method
 
 .method private static addDelayedShutdownHook(Ljava/lang/String;Ljava/util/concurrent/ExecutorService;JLjava/util/concurrent/TimeUnit;)V
-    .locals 9
+    .locals 8
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "ThreadPoolCreation"
@@ -44,9 +44,7 @@
 
     new-instance v1, Ljava/lang/Thread;
 
-    new-instance v8, Lcom/google/firebase/crashlytics/internal/common/ExecutorUtils$2;
-
-    move-object v2, v8
+    new-instance v2, Lcom/google/firebase/crashlytics/internal/common/ExecutorUtils$2;
 
     move-object v3, p0
 
@@ -58,15 +56,15 @@
 
     invoke-direct/range {v2 .. v7}, Lcom/google/firebase/crashlytics/internal/common/ExecutorUtils$2;-><init>(Ljava/lang/String;Ljava/util/concurrent/ExecutorService;JLjava/util/concurrent/TimeUnit;)V
 
-    const-string p1, "Crashlytics Shutdown Hook for "
+    const-string p0, "Crashlytics Shutdown Hook for "
 
     .line 3
-    invoke-static {p1, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v3}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
     .line 4
-    invoke-direct {v1, v8, p0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+    invoke-direct {v1, v2, p0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 5
     invoke-virtual {v0, v1}, Ljava/lang/Runtime;->addShutdownHook(Ljava/lang/Thread;)V
@@ -137,14 +135,14 @@
 .end method
 
 .method private static newSingleThreadExecutor(Ljava/util/concurrent/ThreadFactory;Ljava/util/concurrent/RejectedExecutionHandler;)Ljava/util/concurrent/ExecutorService;
-    .locals 10
+    .locals 9
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "ThreadPoolCreation"
         }
     .end annotation
 
-    new-instance v9, Ljava/util/concurrent/ThreadPoolExecutor;
+    new-instance v0, Ljava/util/concurrent/ThreadPoolExecutor;
 
     sget-object v5, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
@@ -158,15 +156,13 @@
 
     const-wide/16 v3, 0x0
 
-    move-object v0, v9
-
     move-object v7, p0
 
     move-object v8, p1
 
     invoke-direct/range {v0 .. v8}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/ThreadFactory;Ljava/util/concurrent/RejectedExecutionHandler;)V
 
-    invoke-static {v9}, Ljava/util/concurrent/Executors;->unconfigurableExecutorService(Ljava/util/concurrent/ExecutorService;)Ljava/util/concurrent/ExecutorService;
+    invoke-static {v0}, Ljava/util/concurrent/Executors;->unconfigurableExecutorService(Ljava/util/concurrent/ExecutorService;)Ljava/util/concurrent/ExecutorService;
 
     move-result-object p0
 

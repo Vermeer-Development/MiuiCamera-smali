@@ -69,11 +69,11 @@
 
     move-result-object p1
 
-    new-instance p2, LB3/d;
+    new-instance p2, LL0/a;
 
-    const/4 v0, 0x4
+    const/4 v0, 0x7
 
-    invoke-direct {p2, v0}, LB3/d;-><init>(I)V
+    invoke-direct {p2, v0}, LL0/a;-><init>(I)V
 
     invoke-virtual {p1, p0, p2}, Lio/reactivex/Observable;->zipWith(Lio/reactivex/ObservableSource;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Observable;
 
@@ -87,11 +87,11 @@
 
     move-result-object p0
 
-    new-instance p1, LR2/f;
+    new-instance p1, LU1/c;
 
-    const/4 p2, 0x1
+    const/4 p2, 0x2
 
-    invoke-direct {p1, p2}, LR2/f;-><init>(I)V
+    invoke-direct {p1, p2}, LU1/c;-><init>(I)V
 
     invoke-virtual {p0, p1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
@@ -190,7 +190,7 @@
 
     iput v11, v5, Landroid/graphics/Rect;->top:I
 
-    invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v7}, Landroid/view/View;->getWidth()I
 
     move-result v11
 
@@ -200,13 +200,13 @@
 
     aget v4, v4, v10
 
-    invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v7}, Landroid/view/View;->getHeight()I
 
     move-result v9
 
     add-int/2addr v9, v4
 
-    invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {v7}, Landroid/view/View;->getPaddingBottom()I
 
     move-result v4
 
@@ -288,7 +288,7 @@
 
     iput v2, v6, Landroid/graphics/Rect;->bottom:I
 
-    invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v7}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object v2
 
@@ -413,17 +413,15 @@
     move-result v0
 
     :cond_3
-    move v5, v0
-
-    move-object v0, p0
-
     move-object v1, p1
 
-    move-object/from16 v2, p2
-
-    move-object/from16 v3, p3
-
     move/from16 v6, p6
+
+    move v5, v0
+
+    move-object v2, v7
+
+    move-object v0, p0
 
     move/from16 v7, p7
 
@@ -459,7 +457,7 @@
 
     const-string v0, "---newPosition = "
 
-    invoke-static {p1, p2, p3, v0}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p3, v0}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p3
 
@@ -523,19 +521,19 @@
 
     :cond_2
     :goto_0
-    invoke-static {}, LZ/a;->k()Lg0/b;
+    invoke-static {}, Lb0/a;->j()Li0/b;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lea/a;->f()Lea/a;
+    invoke-virtual {v1}, Lga/a;->f()Lga/a;
 
     iget v2, p0, Lcom/android/camera/fragment/manually/adapter/ManualWorkspaceBatchAdapter;->f:I
 
     const-string v3, "pref_camera_manual_workspace_used_index_key"
 
-    invoke-virtual {v1, v2, v3}, Lea/a;->o(ILjava/lang/String;)Lea/a;
+    invoke-virtual {v1, v2, v3}, Lga/a;->o(ILjava/lang/String;)Lga/a;
 
-    invoke-virtual {v1}, Lea/a;->b()V
+    invoke-virtual {v1}, Lga/a;->b()V
 
     goto :goto_1
 
@@ -549,7 +547,7 @@
 
     const-string v3, ", mActiveItemIndex: "
 
-    invoke-static {p1, p2, v1, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v2, v3}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 

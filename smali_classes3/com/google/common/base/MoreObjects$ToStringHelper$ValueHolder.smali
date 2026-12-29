@@ -16,19 +16,10 @@
 
 # instance fields
 .field name:Ljava/lang/String;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field next:Lcom/google/common/base/MoreObjects$ToStringHelper$ValueHolder;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field value:Ljava/lang/Object;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods

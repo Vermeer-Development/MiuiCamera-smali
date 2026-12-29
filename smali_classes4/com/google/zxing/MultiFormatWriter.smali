@@ -105,6 +105,16 @@
     :goto_0
     move-object v0, p0
 
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move-object v5, p5
+
     goto :goto_1
 
     .line 5
@@ -203,18 +213,8 @@
 
     goto :goto_0
 
-    :goto_1
-    move-object v1, p1
-
-    move-object v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move-object v5, p5
-
     .line 17
+    :goto_1
     invoke-interface/range {v0 .. v5}, Lcom/google/zxing/Writer;->encode(Ljava/lang/String;Lcom/google/zxing/BarcodeFormat;IILjava/util/Map;)Lcom/google/zxing/common/BitMatrix;
 
     move-result-object p0

@@ -17,7 +17,7 @@
 
 
 # static fields
-.field public static final synthetic v0:I
+.field public static final synthetic u0:I
 
 
 # instance fields
@@ -37,6 +37,8 @@
 
 .field public c:I
 
+.field public c0:I
+
 .field public d:Ljava/lang/CharSequence;
 
 .field public d0:I
@@ -47,11 +49,7 @@
 
 .field public f:Z
 
-.field public f0:I
-
-.field public g:Z
-
-.field public g0:Ljava/util/List;
+.field public f0:Ljava/util/List;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
@@ -61,9 +59,9 @@
     .end annotation
 .end field
 
-.field public h:Landroid/graphics/Rect;
+.field public g:Z
 
-.field public h0:Ljava/util/List;
+.field public g0:Ljava/util/List;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
@@ -73,13 +71,17 @@
     .end annotation
 .end field
 
+.field public h:Landroid/graphics/Rect;
+
+.field public final h0:I
+
 .field public i:I
 
-.field public final i0:I
+.field public final i0:[Landroid/animation/ValueAnimator;
 
 .field public j:F
 
-.field public final j0:[Landroid/animation/ValueAnimator;
+.field public j0:Z
 
 .field public k:I
 
@@ -103,11 +105,11 @@
 
 .field public p:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$c;
 
-.field public p0:Z
+.field public p0:F
 
 .field public q:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$b;
 
-.field public q0:F
+.field public q0:I
 
 .field public r:I
 
@@ -115,15 +117,13 @@
 
 .field public s:Z
 
-.field public s0:I
+.field public s0:Z
 
 .field public final t:Landroid/os/Handler;
 
-.field public t0:Z
+.field public final t0:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;
 
 .field public u:[F
-
-.field public final u0:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;
 
 .field public w:I
 
@@ -180,33 +180,33 @@
 
     const/4 v1, -0x1
 
-    iput v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i0:I
+    iput v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->h0:I
 
     new-array v1, p2, [Landroid/animation/ValueAnimator;
 
-    iput-object v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:[Landroid/animation/ValueAnimator;
+    iput-object v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i0:[Landroid/animation/ValueAnimator;
+
+    iput-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
 
     iput-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l0:Z
 
-    iput-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->m0:Z
+    iput-boolean p2, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->m0:Z
 
     iput-boolean p2, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->n0:Z
 
-    iput-boolean p2, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->o0:Z
-
-    iput-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->p0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->o0:Z
 
     const/high16 p2, 0x41b80000    # 23.0f
 
-    iput p2, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->q0:F
+    iput p2, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->p0:F
 
-    iput-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->t0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->s0:Z
 
     new-instance p2, Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;
 
     invoke-direct {p2, p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;-><init>(Lcom/android/camera/ui/zoom/ZoomRatioToggleView;)V
 
-    iput-object p2, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->u0:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;
+    iput-object p2, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->t0:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->c(Landroid/content/Context;)V
 
@@ -271,7 +271,7 @@
 
     move-result-object v0
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v1
 
@@ -329,13 +329,13 @@
 
     if-eqz v3, :cond_0
 
-    sget-boolean v3, LG7/b;->i:Z
+    sget-boolean v3, LI7/c;->i:Z
 
-    sget-object v3, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v3
 
@@ -359,7 +359,7 @@
     :goto_1
     add-float/2addr p0, p1
 
-    goto :goto_2
+    return p0
 
     :cond_0
     if-eqz p0, :cond_1
@@ -388,9 +388,6 @@
     int-to-float p0, v0
 
     goto :goto_0
-
-    :goto_2
-    return p0
 .end method
 
 .method public final b(I)F
@@ -424,13 +421,13 @@
 
     if-eqz v3, :cond_0
 
-    sget-boolean v3, LG7/b;->i:Z
+    sget-boolean v3, LI7/c;->i:Z
 
-    sget-object v3, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v3
 
@@ -454,7 +451,7 @@
     :goto_1
     add-float/2addr p0, p1
 
-    goto :goto_2
+    return p0
 
     :cond_0
     if-eqz p0, :cond_1
@@ -483,9 +480,6 @@
     int-to-float p0, v0
 
     goto :goto_0
-
-    :goto_2
-    return p0
 .end method
 
 .method public final c(Landroid/content/Context;)V
@@ -499,7 +493,7 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setWillNotDraw(Z)V
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v1
 
@@ -525,7 +519,7 @@
 
     move-result-object v1
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v3
 
@@ -567,7 +561,7 @@
 
     iput v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->y:I
 
-    invoke-static {}, Ls0/b;->c()Z
+    invoke-static {}, Lu0/b;->c()Z
 
     move-result v1
 
@@ -627,17 +621,17 @@
 
     invoke-virtual {v1, v3}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    sget-object v1, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
-    invoke-virtual {v1}, LY/a;->i()Z
+    invoke-virtual {v1}, La0/a;->i()Z
 
     move-result v1
 
-    sget-object v4, LY/d;->c:LY/d;
+    sget-object v4, La0/d;->c:La0/d;
 
     const v5, 0x7f060b2e
 
-    invoke-virtual {v4, v5, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v4, v5, v1}, La0/d;->a(IZ)I
 
     move-result v4
 
@@ -655,11 +649,11 @@
 
     iget-object v3, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->M:Landroid/graphics/Paint;
 
-    sget-object v4, LY/d;->c:LY/d;
+    sget-object v4, La0/d;->c:La0/d;
 
     const v5, 0x7f060b31
 
-    invoke-virtual {v4, v5, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v4, v5, v1}, La0/d;->a(IZ)I
 
     move-result v1
 
@@ -671,7 +665,7 @@
 
     move-result v1
 
-    iput v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->r0:I
+    iput v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->q0:I
 
     new-instance v1, Landroid/graphics/Paint;
 
@@ -699,7 +693,7 @@
 
     move-result v1
 
-    iput v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->s0:I
+    iput v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->r0:I
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -727,7 +721,7 @@
 
     move-result v1
 
-    iput v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->d0:I
+    iput v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->c0:I
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -739,11 +733,11 @@
 
     move-result p1
 
-    iput p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->e0:I
+    iput p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->d0:I
 
     iget p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i:I
 
-    iget-object v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g0:Ljava/util/List;
+    iget-object v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->f0:Ljava/util/List;
 
     if-nez v1, :cond_3
 
@@ -763,10 +757,10 @@
     :goto_3
     if-nez p1, :cond_4
 
-    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->d0:I
+    iget v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->c0:I
 
     :cond_4
-    iput v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->f0:I
+    iput v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->e0:I
 
     new-instance p1, Landroid/animation/AnimatorSet;
 
@@ -774,7 +768,7 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->o:Landroid/animation/AnimatorSet;
 
-    new-instance v0, Lij/g;
+    new-instance v0, Lmj/g;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -792,7 +786,7 @@
 .method public final d(Z)V
     .locals 2
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
 
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
@@ -832,13 +826,13 @@
 .method public final e()Z
     .locals 4
 
-    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g0:Ljava/util/List;
+    iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->f0:Ljava/util/List;
 
     const/4 v1, 0x0
 
     if-nez v0, :cond_0
 
-    return v1
+    goto :goto_0
 
     :cond_0
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
@@ -847,7 +841,7 @@
 
     if-eqz v0, :cond_1
 
-    return v1
+    goto :goto_0
 
     :cond_1
     iget v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
@@ -864,9 +858,9 @@
 
     move-result-object v2
 
-    new-instance v3, Ls5/e;
+    new-instance v3, Lu5/e;
 
-    invoke-direct {v3, p0, v0}, Ls5/e;-><init>(Lcom/android/camera/ui/zoom/ZoomRatioToggleView;Ljava/util/List;)V
+    invoke-direct {v3, p0, v0}, Lu5/e;-><init>(Lcom/android/camera/ui/zoom/ZoomRatioToggleView;Ljava/util/List;)V
 
     invoke-interface {v2, v3}, Ljava/util/stream/Stream;->filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
 
@@ -878,7 +872,7 @@
 
     array-length v0, v0
 
-    iget-object p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g0:Ljava/util/List;
+    iget-object p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->f0:Ljava/util/List;
 
     invoke-interface {p0}, Ljava/util/List;->size()I
 
@@ -886,9 +880,12 @@
 
     if-ne v0, p0, :cond_2
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
+    :goto_0
     return v1
 .end method
 
@@ -909,11 +906,11 @@
 
     move-result-object v0
 
-    new-instance v1, Li2/h;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/k;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2}, Li2/h;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lcom/android/camera2/compat/theme/custom/mm/top/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Ljava/util/stream/IntStream;->filter(Ljava/util/function/IntPredicate;)Ljava/util/stream/IntStream;
 
@@ -979,15 +976,18 @@
     move p0, v0
 
     :goto_1
-    if-nez v2, :cond_2
+    if-nez v2, :cond_3
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_2
+
+    goto :goto_2
 
     :cond_2
-    move v0, v1
+    return v0
 
     :cond_3
-    return v0
+    :goto_2
+    return v1
 .end method
 
 .method public getItemSize()I
@@ -1011,7 +1011,7 @@
 
     iget v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
 
-    invoke-static {v0}, Lcom/android/camera/data/data/l;->g(I)Ljava/lang/String;
+    invoke-static {v0}, Lcom/android/camera/data/data/k;->g(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1023,7 +1023,7 @@
 
     if-eqz v1, :cond_0
 
-    sget v0, Lic/g;->a:F
+    sget v0, Lkc/g;->a:F
 
     goto :goto_0
 
@@ -1052,7 +1052,7 @@
 
     if-eqz v1, :cond_3
 
-    invoke-static {}, Lic/g;->d()F
+    invoke-static {}, Lkc/g;->d()F
 
     move-result v0
 
@@ -1062,11 +1062,11 @@
 
     if-eqz v1, :cond_5
 
-    iget-object v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->h0:Ljava/util/List;
+    iget-object v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g0:Ljava/util/List;
 
     const/4 v2, 0x1
 
-    invoke-static {v2, v1}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, v1}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -1095,7 +1095,7 @@
 
     if-eqz v1, :cond_4
 
-    sget-object v0, Lic/g;->c:Landroid/util/Range;
+    sget-object v0, Lkc/g;->c:Landroid/util/Range;
 
     invoke-virtual {v0}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
 
@@ -1118,7 +1118,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, Lic/g;->e()F
+    invoke-static {}, Lkc/g;->e()F
 
     move-result v0
 
@@ -1136,7 +1136,7 @@
 
     const-string v0, "getLensZoomIndex() index = "
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1152,7 +1152,7 @@
 .method public getPadZoomViewRightToScreenLeft()I
     .locals 4
 
-    sget-boolean v0, Ls0/e;->n:Z
+    sget-boolean v0, Lu0/d;->n:Z
 
     const/4 v1, 0x0
 
@@ -1166,23 +1166,23 @@
     move v0, v1
 
     :goto_0
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result v2
 
     if-eqz v2, :cond_1
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-boolean v2, LG7/c;->c:Z
+    sget-boolean v2, LI7/d;->c:Z
 
     if-eqz v2, :cond_1
 
@@ -1192,16 +1192,16 @@
 
     div-int/lit8 p0, p0, 0x2
 
-    goto :goto_3
+    return p0
 
     :cond_1
-    invoke-static {}, Ls0/b;->d()Z
+    invoke-static {}, Lu0/b;->d()Z
 
     move-result v2
 
     if-eqz v2, :cond_2
 
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -1213,10 +1213,9 @@
 
     div-int/lit8 p0, p0, 0x2
 
-    :goto_1
     add-int/2addr p0, v0
 
-    goto :goto_3
+    return p0
 
     :cond_2
     iget v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
@@ -1231,7 +1230,7 @@
 
     if-ne v1, v2, :cond_3
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_3
     iget v0, v0, Landroid/graphics/Rect;->left:I
@@ -1254,10 +1253,10 @@
 
     add-int/2addr p0, v1
 
-    goto :goto_3
+    return p0
 
     :cond_4
-    :goto_2
+    :goto_1
     iget v0, v0, Landroid/graphics/Rect;->left:I
 
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
@@ -1288,9 +1287,8 @@
 
     div-int/lit8 p0, p0, 0x2
 
-    goto :goto_1
+    add-int/2addr p0, v0
 
-    :goto_3
     return p0
 .end method
 
@@ -1313,7 +1311,7 @@
 
     move-result-object v0
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v1
 
@@ -1390,7 +1388,9 @@
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_0
     return v0
@@ -1427,7 +1427,7 @@
 
     iget-object v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->o:Landroid/animation/AnimatorSet;
 
-    iget-object p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:[Landroid/animation/ValueAnimator;
+    iget-object p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i0:[Landroid/animation/ValueAnimator;
 
     aget-object p0, p0, v0
 
@@ -1445,11 +1445,11 @@
 
     move-result-object p0
 
-    new-instance v0, Lfd/b;
+    new-instance v0, Lh2/c;
 
-    const/4 v1, 0x7
+    const/16 v1, 0x9
 
-    invoke-direct {v0, v1}, Lfd/b;-><init>(I)V
+    invoke-direct {v0, v1}, Lh2/c;-><init>(I)V
 
     invoke-interface {p0, v0}, Ljava/lang/Iterable;->forEach(Ljava/util/function/Consumer;)V
 
@@ -1464,25 +1464,25 @@
         type = 0x0
     .end annotation
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     iget v1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
 
-    invoke-virtual {v0, v1}, LG7/b;->Z0(I)Z
+    invoke-virtual {v0, v1}, LI7/c;->Y0(I)Z
 
     move-result v0
 
     if-eqz v0, :cond_2
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->Z()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->Z()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
@@ -1531,11 +1531,12 @@
     goto :goto_0
 
     :cond_2
+    :goto_2
     return-void
 .end method
 
 .method public final j(IZZ)V
-    .locals 16
+    .locals 17
 
     move-object/from16 v0, p0
 
@@ -1567,7 +1568,7 @@
 
     if-ne v4, v5, :cond_0
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->a0()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->a0()Z
 
     move-result v4
 
@@ -1590,19 +1591,19 @@
     move v4, v7
 
     :goto_1
-    iput-boolean v4, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
+    iput-boolean v4, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:Z
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v4
 
-    invoke-virtual {v4}, Le0/o;->K()Z
+    invoke-virtual {v4}, Lg0/s;->K()Z
 
     move-result v4
 
     if-eqz v4, :cond_3
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->V()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->V()Z
 
     move-result v5
 
@@ -1626,7 +1627,7 @@
 
     move-result v9
 
-    invoke-static {v4, v9}, LZ5/P;->d(ZZ)Z
+    invoke-static {v4, v9}, Lb6/N;->d(ZZ)Z
 
     move-result v4
 
@@ -1640,7 +1641,7 @@
 
     if-nez v4, :cond_5
 
-    invoke-static {}, LZ5/e;->z1()Z
+    invoke-static {}, Lb6/d;->x1()Z
 
     move-result v4
 
@@ -1680,7 +1681,7 @@
 
     const-string v10, "count = "
 
-    invoke-static {v5, v10}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v10, v5}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v10
 
@@ -1741,7 +1742,7 @@
 
     xor-int/lit8 v11, v10, 0x1
 
-    iput-boolean v11, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->p0:Z
+    iput-boolean v11, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->o0:Z
 
     iget-object v11, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->u:[F
 
@@ -1808,7 +1809,7 @@
 
     iget v11, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
 
-    invoke-static {v11, v10}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v11, v10}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v10
 
@@ -1818,7 +1819,7 @@
 
     iput-object v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->u:[F
 
-    iget-object v10, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:[Landroid/animation/ValueAnimator;
+    iget-object v10, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i0:[Landroid/animation/ValueAnimator;
 
     aget-object v11, v10, v8
 
@@ -1839,11 +1840,11 @@
     aput-object v11, v10, v8
 
     :cond_e
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->h()V
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->h()V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->removeAllViews()V
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->removeAllViews()V
 
-    iget v10, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i0:I
+    iget v10, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->h0:I
 
     int-to-float v10, v10
 
@@ -1857,11 +1858,11 @@
 
     new-instance v5, Lcom/android/camera/ui/zoom/ZoomTextImageView;
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v12
 
-    iget-boolean v13, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l0:Z
+    iget-boolean v13, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
 
     iget v14, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
 
@@ -1877,7 +1878,7 @@
     :goto_5
     invoke-direct {v5, v12, v13, v6}, Lcom/android/camera/ui/zoom/ZoomTextImageView;-><init>(Landroid/content/Context;ZZ)V
 
-    iput-boolean v7, v5, Lcom/android/camera/ui/zoom/ZoomTextImageView;->j0:Z
+    iput-boolean v7, v5, Lcom/android/camera/ui/zoom/ZoomTextImageView;->i0:Z
 
     invoke-virtual {v0, v5}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->o(Lcom/android/camera/ui/zoom/ZoomTextImageView;)V
 
@@ -1889,7 +1890,7 @@
 
     if-nez v4, :cond_12
 
-    iget-boolean v6, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
+    iget-boolean v6, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:Z
 
     if-eqz v6, :cond_10
 
@@ -1946,18 +1947,21 @@
 
     invoke-virtual {v5, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    goto :goto_c
+    :goto_8
+    move/from16 v16, v11
+
+    goto/16 :goto_d
 
     :cond_13
-    iget-boolean v12, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
+    iget-boolean v12, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:Z
 
     if-eqz v12, :cond_14
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getLensZoomIndex()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getLensZoomIndex()I
 
     move-result v12
 
-    goto :goto_8
+    goto :goto_9
 
     :cond_14
     iget v12, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
@@ -1970,103 +1974,107 @@
 
     move-result v12
 
-    :goto_8
+    :goto_9
     move v13, v8
 
-    :goto_9
+    :goto_a
     if-ge v13, v5, :cond_17
 
     new-instance v14, Lcom/android/camera/ui/zoom/ZoomTextImageView;
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v15
 
-    iget-boolean v9, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l0:Z
+    iget-boolean v9, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
 
-    iget v7, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
+    move/from16 v16, v11
 
-    if-ne v7, v6, :cond_15
+    iget v11, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
 
-    const/4 v7, 0x1
+    if-ne v11, v6, :cond_15
 
-    goto :goto_a
-
-    :cond_15
-    move v7, v8
-
-    :goto_a
-    invoke-direct {v14, v15, v9, v7}, Lcom/android/camera/ui/zoom/ZoomTextImageView;-><init>(Landroid/content/Context;ZZ)V
-
-    invoke-virtual {v14}, Landroid/view/View;->invalidate()V
-
-    const/4 v7, 0x3
-
-    iget v9, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
-
-    invoke-virtual {v14, v7, v9}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c(II)V
-
-    aget v7, v3, v13
-
-    invoke-virtual {v14, v7, v8}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d(FZ)V
-
-    if-ne v13, v12, :cond_16
-
-    const/4 v7, 0x1
+    move v11, v7
 
     goto :goto_b
 
-    :cond_16
-    move v7, v8
+    :cond_15
+    move v11, v8
 
     :goto_b
-    invoke-virtual {v14, v7, v8}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e(ZZ)V
+    invoke-direct {v14, v15, v9, v11}, Lcom/android/camera/ui/zoom/ZoomTextImageView;-><init>(Landroid/content/Context;ZZ)V
+
+    invoke-virtual {v14}, Landroid/view/View;->invalidate()V
+
+    const/4 v9, 0x3
+
+    iget v11, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
+
+    invoke-virtual {v14, v9, v11}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c(II)V
+
+    aget v9, v3, v13
+
+    invoke-virtual {v14, v9, v8}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d(FZ)V
+
+    if-ne v13, v12, :cond_16
+
+    move v9, v7
+
+    goto :goto_c
+
+    :cond_16
+    move v9, v8
+
+    :goto_c
+    invoke-virtual {v14, v9, v8}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e(ZZ)V
 
     invoke-static {v13}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v7
+    move-result-object v9
 
-    invoke-virtual {v14, v7}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+    invoke-virtual {v14, v9}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
     invoke-virtual {v14, v8}, Landroid/view/View;->setFocusable(Z)V
 
-    new-instance v7, Landroid/view/ViewGroup$LayoutParams;
+    new-instance v9, Landroid/view/ViewGroup$LayoutParams;
 
-    iget v9, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->x:I
+    iget v11, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->x:I
 
     iget v15, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->w:I
 
-    add-int/2addr v9, v15
+    add-int/2addr v11, v15
 
-    int-to-float v9, v9
+    int-to-float v11, v11
 
-    invoke-static {v9}, Ljava/lang/Math;->round(F)I
+    invoke-static {v11}, Ljava/lang/Math;->round(F)I
 
-    move-result v9
+    move-result v11
 
-    invoke-direct {v7, v9, v10}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
+    invoke-direct {v9, v11, v10}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
 
-    invoke-virtual {v0, v14, v7}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {v0, v14, v9}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     invoke-virtual {v14, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     add-int/lit8 v13, v13, 0x1
 
-    const/4 v7, 0x1
+    move/from16 v11, v16
 
     const/high16 v9, 0x3f800000    # 1.0f
 
-    goto :goto_9
+    goto :goto_a
 
     :cond_17
     move v8, v12
 
-    :goto_c
+    goto :goto_8
+
+    :goto_d
     iput v8, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i:I
 
     if-nez v4, :cond_18
 
-    iget-boolean v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
+    iget-boolean v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:Z
 
     if-eqz v3, :cond_19
 
@@ -2082,31 +2090,31 @@
     :cond_19
     iget v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j:F
 
-    cmpl-float v4, v3, v11
+    cmpl-float v4, v3, v16
 
     if-nez v4, :cond_1a
 
     const/high16 v9, 0x3f800000    # 1.0f
 
-    goto :goto_d
+    goto :goto_e
 
     :cond_1a
     move v9, v3
 
-    :goto_d
+    :goto_e
     iput v9, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j:F
 
     if-nez v1, :cond_1c
 
-    iget-boolean v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
+    iget-boolean v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:Z
 
     if-eqz v3, :cond_1b
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getLensZoomIndex()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getLensZoomIndex()I
 
     move-result v3
 
-    goto :goto_e
+    goto :goto_f
 
     :cond_1b
     iget v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
@@ -2117,13 +2125,11 @@
 
     move-result v3
 
-    :goto_e
+    :goto_f
     iput v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->c:I
 
     :cond_1c
-    const/4 v3, 0x1
-
-    invoke-virtual {v0, v1, v3, v2}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l(ZZZ)V
+    invoke-virtual {v0, v1, v7, v2}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l(ZZZ)V
 
     return-void
 .end method
@@ -2159,13 +2165,13 @@
 
     iput p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j:F
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->n0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->m0:Z
 
     if-nez v0, :cond_0
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->n0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->m0:Z
 
     iget v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
 
@@ -2178,11 +2184,11 @@
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "setZoomRatio(): a = "
+    const-string v1, "setZoomRatio(): a = "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p2}, LEg/n;->t(I)Ljava/lang/String;
+    invoke-static {p2}, LG2/v;->A(I)Ljava/lang/String;
 
     move-result-object p2
 
@@ -2229,7 +2235,7 @@
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo p1, "setZoomRatio() must be called on main ui thread."
+    const-string p1, "setZoomRatio() must be called on main ui thread."
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
@@ -2239,16 +2245,16 @@
 .method public final l(ZZZ)V
     .locals 4
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->t0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->s0:Z
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     const-string v0, "setSuppressed(): "
 
-    invoke-static {v0, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2268,7 +2274,7 @@
 
     const-string p0, "setSuppressed() ignored: "
 
-    invoke-static {p0, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2289,10 +2295,10 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_3
+    return-void
 
     :cond_2
-    iget-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
+    iget-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:Z
 
     if-eqz p1, :cond_3
 
@@ -2359,7 +2365,7 @@
 .end method
 
 .method public final m(ZIZZZI)V
-    .locals 17
+    .locals 19
 
     move-object/from16 v0, p0
 
@@ -2370,8 +2376,6 @@
     move/from16 v3, p5
 
     const/4 v5, 0x0
-
-    const/4 v6, 0x1
 
     invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
@@ -2409,7 +2413,7 @@
 
     if-ne v10, v1, :cond_0
 
-    move v10, v6
+    const/4 v10, 0x1
 
     goto :goto_0
 
@@ -2419,7 +2423,7 @@
     :goto_0
     if-nez v10, :cond_f
 
-    iget-object v11, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:[Landroid/animation/ValueAnimator;
+    iget-object v11, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i0:[Landroid/animation/ValueAnimator;
 
     aget-object v12, v11, v5
 
@@ -2448,9 +2452,9 @@
     aput-object v12, v11, v5
 
     :cond_1
-    const-string/jumbo v12, "showZoomChildView isLayoutChange :"
+    const-string v12, "showZoomChildView isLayoutChange :"
 
-    invoke-static {v12, v2}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v12, v2}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v12
 
@@ -2466,41 +2470,45 @@
 
     if-nez v2, :cond_5
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getViewWidth()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getViewWidth()I
 
     move-result v2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getViewHeight()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getViewHeight()I
 
     move-result v12
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getItemWidth()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getItemWidth()I
 
     move-result v13
 
     iget-boolean v14, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->a:Z
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v15
 
+    move/from16 v16, v5
+
     int-to-float v5, v15
 
-    const/high16 v16, 0x40000000    # 2.0f
+    const/high16 v17, 0x40000000    # 2.0f
 
-    div-float v5, v5, v16
+    div-float v5, v5, v17
 
-    iget-boolean v4, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->b:Z
+    const/16 v18, 0x1
+
+    iget-boolean v6, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->b:Z
 
     if-eqz v14, :cond_2
 
-    sget-boolean v14, LG7/b;->i:Z
+    sget-boolean v14, LI7/c;->i:Z
 
-    sget-object v14, LG7/b$b;->a:LG7/b;
+    sget-object v14, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v14}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v14
 
@@ -2508,39 +2516,39 @@
 
     int-to-float v2, v12
 
-    div-float v2, v2, v16
+    div-float v2, v2, v17
 
-    int-to-float v4, v13
+    int-to-float v6, v13
 
-    mul-float/2addr v5, v4
+    mul-float/2addr v5, v6
 
     sub-float/2addr v2, v5
 
-    iget v4, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i:I
+    iget v5, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i:I
 
-    mul-int/2addr v4, v13
-
-    int-to-float v4, v4
-
-    add-float/2addr v4, v2
-
-    mul-int v5, v1, v13
+    mul-int/2addr v5, v13
 
     int-to-float v5, v5
 
-    add-float/2addr v2, v5
+    add-float/2addr v5, v2
+
+    mul-int v6, v1, v13
+
+    int-to-float v6, v6
+
+    add-float/2addr v2, v6
 
     :goto_1
-    const/4 v5, 0x2
+    const/4 v4, 0x2
 
     goto :goto_5
 
     :cond_2
-    if-eqz v4, :cond_3
+    if-eqz v6, :cond_3
 
     int-to-float v12, v2
 
-    div-float v12, v12, v16
+    div-float v12, v12, v17
 
     int-to-float v14, v13
 
@@ -2550,28 +2558,28 @@
 
     add-int/lit8 v14, v15, -0x1
 
-    iget v6, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i:I
+    iget v4, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i:I
 
-    sub-int/2addr v14, v6
+    sub-int/2addr v14, v4
 
     mul-int/2addr v14, v13
 
-    int-to-float v6, v14
+    int-to-float v4, v14
 
-    add-float/2addr v12, v6
+    add-float/2addr v12, v4
 
     goto :goto_2
 
     :cond_3
-    int-to-float v6, v2
+    int-to-float v4, v2
 
-    div-float v6, v6, v16
+    div-float v4, v4, v17
 
     int-to-float v12, v13
 
     mul-float/2addr v12, v5
 
-    sub-float/2addr v6, v12
+    sub-float/2addr v4, v12
 
     iget v12, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i:I
 
@@ -2579,16 +2587,16 @@
 
     int-to-float v12, v12
 
-    add-float/2addr v6, v12
+    add-float/2addr v4, v12
 
-    move v12, v6
+    move v12, v4
 
     :goto_2
-    if-eqz v4, :cond_4
+    if-eqz v6, :cond_4
 
     int-to-float v2, v2
 
-    div-float v2, v2, v16
+    div-float v2, v2, v17
 
     int-to-float v4, v13
 
@@ -2596,9 +2604,7 @@
 
     sub-float/2addr v2, v5
 
-    const/4 v4, 0x1
-
-    sub-int/2addr v15, v4
+    add-int/lit8 v15, v15, -0x1
 
     sub-int/2addr v15, v1
 
@@ -2614,7 +2620,7 @@
     :cond_4
     int-to-float v2, v2
 
-    div-float v2, v2, v16
+    div-float v2, v2, v17
 
     int-to-float v4, v13
 
@@ -2629,38 +2635,34 @@
     goto :goto_3
 
     :goto_4
-    move v4, v12
+    move v5, v12
 
     goto :goto_1
 
     :goto_5
-    new-array v6, v5, [F
+    new-array v6, v4, [F
 
-    const/4 v5, 0x0
+    aput v5, v6, v16
 
-    aput v4, v6, v5
-
-    const/4 v4, 0x1
-
-    aput v2, v6, v4
+    aput v2, v6, v18
 
     invoke-static {v6}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
     move-result-object v4
 
-    aput-object v4, v11, v5
+    aput-object v4, v11, v16
 
-    new-instance v6, Ls5/g;
+    new-instance v5, Lu5/g;
 
-    invoke-direct {v6, v0, v2}, Ls5/g;-><init>(Lcom/android/camera/ui/zoom/ZoomRatioToggleView;F)V
+    invoke-direct {v5, v0, v2}, Lu5/g;-><init>(Lcom/android/camera/ui/zoom/ZoomRatioToggleView;F)V
 
-    invoke-virtual {v4, v6}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {v4, v5}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    aget-object v2, v11, v5
+    aget-object v2, v11, v16
 
-    new-instance v4, Ls5/h;
+    new-instance v4, Lu5/h;
 
-    invoke-direct {v4, v0}, Ls5/h;-><init>(Lcom/android/camera/ui/zoom/ZoomRatioToggleView;)V
+    invoke-direct {v4, v0}, Lu5/h;-><init>(Lcom/android/camera/ui/zoom/ZoomRatioToggleView;)V
 
     invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
@@ -2676,27 +2678,31 @@
 
     invoke-virtual {v2, v4}, Lmiuix/animation/utils/EaseManager$SpringInterpolator;->setResponse(F)Lmiuix/animation/utils/EaseManager$SpringInterpolator;
 
-    aget-object v4, v11, v5
+    aget-object v4, v11, v16
 
     invoke-virtual {v4, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    aget-object v2, v11, v5
+    aget-object v2, v11, v16
 
-    const-wide/16 v12, 0x384
+    const-wide/16 v4, 0x384
 
-    invoke-virtual {v2, v12, v13}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    invoke-virtual {v2, v4, v5}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    aget-object v2, v11, v5
+    aget-object v2, v11, v16
 
-    invoke-static {v2}, LBf/a;->s(Landroid/animation/ValueAnimator;)V
+    invoke-static {v2}, LA/b;->r(Landroid/animation/ValueAnimator;)V
 
-    aget-object v2, v11, v5
+    aget-object v2, v11, v16
 
     invoke-virtual {v2}, Landroid/animation/ValueAnimator;->start()V
 
     goto :goto_6
 
     :cond_5
+    move/from16 v16, v5
+
+    const/16 v18, 0x1
+
     invoke-virtual {v0, v1}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->a(I)F
 
     move-result v2
@@ -2710,29 +2716,29 @@
 
     move/from16 v2, p6
 
-    const/4 v4, 0x1
+    move/from16 v4, v18
 
     if-ne v2, v4, :cond_6
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Loc/c;->j()V
+    invoke-virtual {v2}, Lqc/c;->h()V
 
     :cond_6
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i()V
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i()V
 
-    iget-object v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g0:Ljava/util/List;
+    iget-object v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->f0:Ljava/util/List;
 
     if-nez v2, :cond_7
 
-    const/4 v2, 0x0
+    move/from16 v2, v16
 
     goto :goto_7
 
     :cond_7
-    invoke-static/range {p2 .. p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v4
 
@@ -2754,11 +2760,11 @@
     :cond_8
     iget v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i:I
 
-    iget-object v4, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g0:Ljava/util/List;
+    iget-object v4, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->f0:Ljava/util/List;
 
     if-nez v4, :cond_9
 
-    const/4 v2, 0x0
+    move/from16 v2, v16
 
     goto :goto_8
 
@@ -2781,19 +2787,19 @@
     if-eqz v2, :cond_e
 
     :cond_a
-    iget-object v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g0:Ljava/util/List;
+    iget-object v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->f0:Ljava/util/List;
 
     if-nez v2, :cond_b
 
-    const/4 v2, 0x0
+    move/from16 v2, v16
 
     :goto_9
-    const/4 v4, 0x1
+    const/16 v18, 0x1
 
     goto :goto_a
 
     :cond_b
-    invoke-static/range {p2 .. p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v4
 
@@ -2804,116 +2810,121 @@
     goto :goto_9
 
     :goto_a
-    xor-int/lit8 v5, v2, 0x1
+    xor-int/lit8 v4, v2, 0x1
 
-    new-instance v4, Landroid/animation/ValueAnimator;
+    new-instance v5, Landroid/animation/ValueAnimator;
 
-    invoke-direct {v4}, Landroid/animation/ValueAnimator;-><init>()V
+    invoke-direct {v5}, Landroid/animation/ValueAnimator;-><init>()V
 
     if-nez v2, :cond_c
 
-    const/4 v6, 0x0
+    move/from16 v6, v16
 
     goto :goto_b
 
     :cond_c
-    iget v6, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->d0:I
+    iget v6, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->c0:I
 
     :goto_b
     if-nez v2, :cond_d
 
-    iget v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->d0:I
+    iget v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->c0:I
 
     goto :goto_c
 
     :cond_d
-    const/4 v2, 0x0
+    move/from16 v2, v16
 
     :goto_c
     filled-new-array {v6, v2}, [I
 
     move-result-object v2
 
-    invoke-virtual {v4, v2}, Landroid/animation/ValueAnimator;->setIntValues([I)V
+    invoke-virtual {v5, v2}, Landroid/animation/ValueAnimator;->setIntValues([I)V
 
     const-wide/16 v11, 0xc8
 
-    invoke-virtual {v4, v11, v12}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    invoke-virtual {v5, v11, v12}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    new-instance v2, Lij/f;
+    new-instance v2, Lmj/f;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {v4, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-virtual {v5, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    new-instance v2, LX1/a;
+    new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/top/n;
 
     const/4 v6, 0x2
 
-    invoke-direct {v2, v0, v6}, LX1/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v6}, Lcom/android/camera2/compat/theme/custom/mm/top/n;-><init>(Ljava/lang/Object;I)V
 
-    invoke-virtual {v4, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {v5, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    new-instance v2, Ls5/f;
+    new-instance v2, Lu5/f;
 
-    invoke-direct {v2, v0, v5}, Ls5/f;-><init>(Lcom/android/camera/ui/zoom/ZoomRatioToggleView;Z)V
+    invoke-direct {v2, v0, v4}, Lu5/f;-><init>(Lcom/android/camera/ui/zoom/ZoomRatioToggleView;Z)V
 
-    invoke-virtual {v4, v2}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {v5, v2}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    invoke-virtual {v4}, Landroid/animation/ValueAnimator;->start()V
+    invoke-virtual {v5}, Landroid/animation/ValueAnimator;->start()V
 
     :cond_e
     iput v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i:I
 
+    goto :goto_d
+
     :cond_f
+    move/from16 v16, v5
+
+    :goto_d
     if-eqz v8, :cond_13
 
-    const/4 v1, 0x0
+    move/from16 v1, v16
 
     invoke-virtual {v8, v1, v1}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e(ZZ)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    const-class v2, Lf0/i0;
+    const-class v2, Lh0/n0;
 
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lf0/i0;
+    check-cast v1, Lh0/n0;
 
     if-eqz v1, :cond_10
 
-    iget-boolean v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
+    iget-boolean v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:Z
 
     if-nez v1, :cond_10
 
-    goto :goto_d
+    goto :goto_e
 
     :cond_10
     const/4 v10, 0x0
 
-    :goto_d
+    :goto_e
     if-nez v10, :cond_12
 
     iget-boolean v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g:Z
 
     if-eqz v1, :cond_11
 
-    goto :goto_e
+    goto :goto_f
 
     :cond_11
     const/4 v4, 0x0
 
-    goto :goto_f
+    goto :goto_10
 
     :cond_12
-    :goto_e
+    :goto_f
     const/4 v4, 0x1
 
-    :goto_f
+    :goto_10
     invoke-virtual {v8, v3, v4}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d(FZ)V
 
     invoke-virtual {v8}, Landroid/view/View;->invalidate()V
@@ -2925,23 +2936,23 @@
 
     move/from16 v1, p1
 
-    const/4 v2, 0x1
+    const/4 v4, 0x1
 
-    invoke-virtual {v7, v2, v1}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e(ZZ)V
+    invoke-virtual {v7, v4, v1}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->e(ZZ)V
 
     if-eqz p3, :cond_14
 
-    :goto_10
+    :goto_11
     const/4 v1, 0x0
 
-    goto :goto_11
+    goto :goto_12
 
     :cond_14
     iget v9, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j:F
 
-    goto :goto_10
+    goto :goto_11
 
-    :goto_11
+    :goto_12
     invoke-virtual {v7, v9, v1}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d(FZ)V
 
     if-eqz p3, :cond_17
@@ -2970,18 +2981,18 @@
 
     if-ne v4, v5, :cond_15
 
-    goto :goto_12
+    goto :goto_13
 
     :cond_15
     move v5, v1
 
-    goto :goto_13
+    goto :goto_14
 
     :cond_16
-    :goto_12
+    :goto_13
     const/16 v5, 0x11
 
-    :goto_13
+    :goto_14
     check-cast v2, Lcom/android/camera/fragment/dual/FragmentZoomToggle;
 
     invoke-virtual {v2, v3, v5}, Lcom/android/camera/fragment/dual/FragmentZoomToggle;->Nf(II)V
@@ -2994,7 +3005,7 @@
     invoke-virtual {v8}, Landroid/view/View;->invalidate()V
 
     :cond_18
-    iget-boolean v1, v7, Lcom/android/camera/ui/zoom/ZoomTextImageView;->k0:Z
+    iget-boolean v1, v7, Lcom/android/camera/ui/zoom/ZoomTextImageView;->j0:Z
 
     if-nez v1, :cond_1a
 
@@ -3006,14 +3017,14 @@
 
     if-eqz v2, :cond_19
 
-    goto :goto_14
+    goto :goto_15
 
     :cond_19
     iput-object v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->d:Ljava/lang/CharSequence;
 
     iget-object v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->t:Landroid/os/Handler;
 
-    iget-object v0, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->u0:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;
+    iget-object v0, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->t0:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;
 
     invoke-virtual {v1, v0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
@@ -3022,14 +3033,14 @@
     invoke-virtual {v1, v0, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
     :cond_1a
-    :goto_14
+    :goto_15
     return-void
 .end method
 
 .method public final n(IZ)V
     .locals 11
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:Z
 
     if-eqz v0, :cond_0
 
@@ -3067,7 +3078,7 @@
 
     check-cast p2, Lcom/android/camera/fragment/dual/FragmentZoomToggle;
 
-    invoke-virtual {p2, v0}, Lcom/android/camera/fragment/dual/FragmentZoomToggle;->uf(I)Z
+    invoke-virtual {p2, v0}, Lcom/android/camera/fragment/dual/FragmentZoomToggle;->wf(I)Z
 
     move-result p2
 
@@ -3134,7 +3145,7 @@
     move v1, v3
 
     :goto_2
-    iget-boolean v4, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k0:Z
+    iget-boolean v4, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j0:Z
 
     if-eqz v4, :cond_7
 
@@ -3171,7 +3182,7 @@
 
     if-eqz v4, :cond_7
 
-    iget-object v4, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->h0:Ljava/util/List;
+    iget-object v4, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g0:Ljava/util/List;
 
     invoke-interface {v4, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -3214,9 +3225,9 @@
 
     move-object v4, p0
 
-    move v9, p2
-
     move v10, p1
+
+    move v9, p2
 
     invoke-virtual/range {v4 .. v10}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->m(ZIZZZI)V
 
@@ -3240,7 +3251,7 @@
 
     const/4 v1, 0x2
 
-    iget-boolean v2, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->t0:Z
+    iget-boolean v2, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->s0:Z
 
     if-eqz v2, :cond_0
 
@@ -3257,11 +3268,11 @@
 
     if-ne v3, v4, :cond_3
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Le0/o;->K()Z
+    invoke-virtual {v3}, Lg0/s;->K()Z
 
     move-result v3
 
@@ -3269,7 +3280,7 @@
 
     move-result v5
 
-    invoke-static {v3, v5}, LZ5/P;->d(ZZ)Z
+    invoke-static {v3, v5}, Lb6/N;->d(ZZ)Z
 
     move-result v3
 
@@ -3279,19 +3290,19 @@
 
     move-result-object v3
 
-    sget-boolean v4, LG7/b;->i:Z
+    sget-boolean v4, LI7/c;->i:Z
 
-    sget-object v4, LG7/b$b;->a:LG7/b;
+    sget-object v4, LI7/c$b;->a:LI7/c;
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v5
 
-    invoke-virtual {v5}, Le0/o;->K()Z
+    invoke-virtual {v5}, Lg0/s;->K()Z
 
     move-result v5
 
-    invoke-virtual {v4, v5}, LG7/b;->e(Z)[I
+    invoke-virtual {v4, v5}, LI7/c;->e(Z)[I
 
     move-result-object v4
 
@@ -3376,7 +3387,7 @@
 
     invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v1, v6}, LA/P;->g(Ljava/lang/StringBuilder;[F)Ljava/lang/String;
+    invoke-static {v1, v6}, LL8/f;->c(Ljava/lang/StringBuilder;[F)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3395,7 +3406,7 @@
     :cond_3
     iget v2, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
 
-    invoke-static {v2}, Lcom/android/camera/module/O;->n(I)Z
+    invoke-static {v2}, Lcom/android/camera/module/J;->n(I)Z
 
     move-result v2
 
@@ -3428,11 +3439,11 @@
     if-ne v0, v1, :cond_7
 
     :cond_6
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Le0/o;->K()Z
+    invoke-virtual {v0}, Lg0/s;->K()Z
 
     move-result v0
 
@@ -3450,7 +3461,7 @@
 
     invoke-virtual {p1, v0, v1}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->c(II)V
 
-    iget p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->q0:F
+    iget p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->p0:F
 
     invoke-virtual {p1, p0}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->setBaseFocalLens(F)V
 
@@ -3462,155 +3473,155 @@
 
     const/4 v0, -0x1
 
-    const/4 v1, 0x2
-
-    const/4 v2, 0x1
+    const/4 v1, 0x1
 
     invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
 
-    move-result v3
+    move-result v2
 
-    if-nez v3, :cond_e
+    if-nez v2, :cond_e
 
-    invoke-static {}, La4/d;->impl()Ljava/util/Optional;
+    invoke-static {}, Lc4/d;->impl()Ljava/util/Optional;
 
-    move-result-object v3
+    move-result-object v2
 
-    new-instance v4, Lm3/t;
+    new-instance v3, Lm3/r;
 
-    invoke-direct {v4, v1}, Lm3/t;-><init>(I)V
+    const/4 v4, 0x6
 
-    invoke-virtual {v3, v4}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+    invoke-direct {v3, v4}, Lm3/r;-><init>(I)V
 
-    move-result-object v3
+    invoke-virtual {v2, v3}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
-    sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    move-result-object v2
 
-    invoke-virtual {v3, v4}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    sget-object v3, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    move-result-object v3
+    invoke-virtual {v2, v3}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
 
-    check-cast v3, Ljava/lang/Boolean;
+    move-result-object v2
 
-    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+    check-cast v2, Ljava/lang/Boolean;
 
-    move-result v3
+    invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
 
-    if-nez v3, :cond_0
+    move-result v2
 
-    return-void
+    if-nez v2, :cond_0
+
+    goto/16 :goto_4
 
     :cond_0
-    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
+    iget v2, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
 
-    invoke-static {v3, v2}, Lcom/android/camera/data/data/A;->t0(IZ)V
+    invoke-static {v2, v1}, Lcom/android/camera/data/data/z;->t0(IZ)V
 
     invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->indexOfChild(Landroid/view/View;)I
 
-    move-result v7
+    move-result v6
 
-    iget-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->o0:Z
+    iget-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->n0:Z
 
     if-nez p1, :cond_1
 
     iget p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i:I
 
-    if-ne v7, p1, :cond_1
+    if-ne v6, p1, :cond_1
 
-    return-void
+    goto/16 :goto_4
 
     :cond_1
-    invoke-static {}, LZ3/a;->h()Z
+    invoke-static {}, Lb4/a;->h()Z
 
-    move-result v10
+    move-result v9
 
-    if-eq v7, v0, :cond_e
+    if-eq v6, v0, :cond_e
 
     const-string p1, "clickChildAtIndex: "
 
-    const-string v3, "ZoomRatioToggleView"
+    const-string v2, "ZoomRatioToggleView"
 
-    invoke-static {v7, p1, v3}, LB3/d;->d(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v6, p1, v2}, LAc/N;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     iget p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->i:I
 
-    const/4 v5, 0x0
+    const/4 v4, 0x0
 
-    if-ne v7, p1, :cond_a
+    if-ne v6, p1, :cond_a
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p1
-
-    const-class v4, Lf0/i0;
-
-    invoke-virtual {p1, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    check-cast p1, Lf0/i0;
+    const-class v3, Lh0/n0;
 
-    invoke-virtual {p0, v7}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g(I)Z
+    invoke-virtual {p1, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result v4
+    move-result-object p1
 
-    if-eqz v4, :cond_9
+    check-cast p1, Lh0/n0;
 
-    iget-object v4, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->p:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$c;
+    invoke-virtual {p0, v6}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g(I)Z
 
-    if-eqz v4, :cond_9
+    move-result v3
 
-    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
+    if-eqz v3, :cond_9
 
-    invoke-virtual {p1, v4}, Lf0/i0;->isSupportMode(I)Z
+    iget-object v3, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->p:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$c;
 
-    move-result v4
+    if-eqz v3, :cond_9
 
-    if-eqz v4, :cond_8
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
 
-    iget-boolean v4, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->a:Z
+    invoke-virtual {p1, v3}, Lh0/n0;->isSupportMode(I)Z
 
-    if-eqz v4, :cond_2
+    move-result v3
+
+    if-eqz v3, :cond_8
+
+    iget-boolean v3, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->a:Z
+
+    if-eqz v3, :cond_2
 
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result v4
+    move-result v3
 
-    sub-int/2addr v4, v2
+    sub-int/2addr v3, v1
 
-    sub-int/2addr v4, v7
+    sub-int/2addr v3, v6
 
     goto :goto_0
 
     :cond_2
-    move v4, v7
+    move v3, v6
 
     :goto_0
-    invoke-virtual {p1, v4}, Lf0/i0;->n(I)Z
+    invoke-virtual {p1, v3}, Lh0/n0;->n(I)Z
 
-    move-result v4
+    move-result v3
 
-    if-eqz v4, :cond_e
+    if-eqz v3, :cond_e
 
-    invoke-virtual {p0, v7}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g(I)Z
+    invoke-virtual {p0, v6}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g(I)Z
 
-    move-result v4
+    move-result v3
 
-    if-eqz v4, :cond_e
+    if-eqz v3, :cond_e
 
-    iget v4, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
+    iget v3, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
 
-    invoke-virtual {p1, v4}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {p1, v3}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    iget v6, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
+    iget v5, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
 
-    invoke-virtual {p1}, Lf0/i0;->isEmpty()Z
+    invoke-virtual {p1}, Lh0/n0;->isEmpty()Z
 
-    move-result v8
+    move-result v7
 
-    if-eqz v8, :cond_3
+    if-eqz v7, :cond_3
 
     const/high16 v0, 0x3f800000    # 1.0f
 
@@ -3621,32 +3632,34 @@
     goto :goto_2
 
     :cond_3
-    invoke-virtual {p1}, Lf0/i0;->getItems()Ljava/util/List;
+    invoke-virtual {p1}, Lh0/n0;->getItems()Ljava/util/List;
 
-    move-result-object v8
+    move-result-object v7
 
-    invoke-interface {v8}, Ljava/util/List;->size()I
+    invoke-interface {v7}, Ljava/util/List;->size()I
 
-    move-result v9
+    move-result v8
 
-    if-ge v9, v1, :cond_4
+    const/4 v9, 0x2
 
-    invoke-virtual {p1, v6}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
+    if-ge v8, v9, :cond_4
+
+    invoke-virtual {p1, v5}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object v0
 
     goto :goto_2
 
     :cond_4
-    invoke-virtual {p1, v6}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {p1, v5}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v8
 
-    invoke-static {v1}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
+    invoke-static {v8}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
 
-    move-result v1
+    move-result v8
 
-    invoke-interface {v8}, Ljava/util/List;->size()I
+    invoke-interface {v7}, Ljava/util/List;->size()I
 
     move-result v9
 
@@ -3655,7 +3668,7 @@
     :goto_1
     if-ltz v10, :cond_7
 
-    invoke-interface {v8, v10}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v7, v10}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v11
 
@@ -3667,17 +3680,17 @@
 
     move-result v11
 
-    invoke-static {v1, v11}, Ljava/lang/Float;->compare(FF)I
+    invoke-static {v8, v11}, Ljava/lang/Float;->compare(FF)I
 
     move-result v11
 
     if-ltz v11, :cond_6
 
-    add-int/2addr v2, v10
+    add-int/2addr v1, v10
 
-    if-ge v2, v9, :cond_5
+    if-ge v1, v9, :cond_5
 
-    invoke-interface {v8, v10}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v7, v10}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -3685,17 +3698,17 @@
 
     iget v0, v0, Lcom/android/camera/data/data/d;->c:I
 
-    invoke-interface {v8, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v7, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v8
 
-    check-cast v1, Lcom/android/camera/data/data/d;
+    check-cast v8, Lcom/android/camera/data/data/d;
 
-    iget v1, v1, Lcom/android/camera/data/data/d;->c:I
+    iget v8, v8, Lcom/android/camera/data/data/d;->c:I
 
-    if-ne v0, v1, :cond_5
+    if-ne v0, v8, :cond_5
 
-    invoke-interface {v8, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v7, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -3706,15 +3719,15 @@
     goto :goto_2
 
     :cond_5
-    iget-object v0, p1, Lf0/i0;->i:Landroid/util/SparseArray;
+    iget-object v0, p1, Lh0/n0;->i:Landroid/util/SparseArray;
 
-    invoke-virtual {v0, v6}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
+    invoke-virtual {v0, v5}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, [I
 
-    invoke-interface {v8, v10}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v7, v10}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -3724,7 +3737,7 @@
 
     aget v0, v0, v1
 
-    invoke-interface {v8, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v7, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -3745,15 +3758,15 @@
     :goto_2
     const-string v1, "currentValue = "
 
-    const-string v2, " nextValue = "
+    const-string v5, " nextValue = "
 
-    invoke-static {v1, v4, v2, v0}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v3, v5, v0}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    new-array v2, v5, [Ljava/lang/Object;
+    new-array v3, v4, [Ljava/lang/Object;
 
-    invoke-static {v3, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     if-eqz v0, :cond_e
 
@@ -3769,25 +3782,25 @@
 
     check-cast p0, Lcom/android/camera/fragment/dual/FragmentZoomToggle;
 
-    invoke-virtual {p0, p1, v7}, Lcom/android/camera/fragment/dual/FragmentZoomToggle;->Lg(FI)V
+    invoke-virtual {p0, p1, v6}, Lcom/android/camera/fragment/dual/FragmentZoomToggle;->Lg(FI)V
 
-    goto/16 :goto_4
+    return-void
 
     :cond_8
     iget-object p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->p:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$c;
 
     check-cast p0, Lcom/android/camera/fragment/dual/FragmentZoomToggle;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dual/FragmentZoomToggle;->Mi()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dual/FragmentZoomToggle;->Ni()Z
 
-    goto/16 :goto_4
+    return-void
 
     :cond_9
     iget-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->s:Z
 
     if-eqz p1, :cond_e
 
-    invoke-virtual {p0, v7}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p0, v6}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
     move-result-object p1
 
@@ -3797,7 +3810,7 @@
 
     iget v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->j:F
 
-    invoke-virtual {p1, v0, v5}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d(FZ)V
+    invoke-virtual {p1, v0, v4}, Lcom/android/camera/ui/zoom/ZoomTextImageView;->d(FZ)V
 
     iget-object p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->p:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$c;
 
@@ -3815,26 +3828,26 @@
 
     check-cast p0, Lcom/android/camera/fragment/dual/FragmentZoomToggle;
 
-    invoke-virtual {p0, p1, v5}, Lcom/android/camera/fragment/dual/FragmentZoomToggle;->Nf(II)V
+    invoke-virtual {p0, p1, v4}, Lcom/android/camera/fragment/dual/FragmentZoomToggle;->Nf(II)V
 
-    goto :goto_4
+    return-void
 
     :cond_a
-    invoke-static {}, LV3/T0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/T0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/V1;
+    new-instance v0, LC/f;
 
-    const/16 v1, 0xa
+    const/16 v2, 0xc
 
-    invoke-direct {v0, v1}, LA/V1;-><init>(I)V
+    invoke-direct {v0, v2}, LC/f;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object p1
 
-    invoke-virtual {p1, v4}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, v3}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -3846,13 +3859,13 @@
 
     if-eqz p1, :cond_b
 
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object p1
 
     const-string v0, "sat_switch"
 
-    invoke-virtual {p1, v0}, LL3/n;->m(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, LN3/m;->m(Ljava/lang/String;)V
 
     :cond_b
     iget p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->k:I
@@ -3861,58 +3874,58 @@
 
     if-ne p1, v0, :cond_d
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    iget-object p1, p1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p1, p1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->L5()Z
+    invoke-virtual {p1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->N5()Z
 
     move-result p1
 
     if-eqz p1, :cond_d
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p1
 
     const-string v0, "pref_ultra_wide_bokeh_enabled"
 
-    invoke-virtual {p1, v0, v5}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {p1, v0, v4}, Lga/a;->g(Ljava/lang/String;Z)Z
 
-    move-result v1
+    move-result v2
 
-    if-eqz v1, :cond_c
+    if-eqz v2, :cond_c
 
-    invoke-virtual {p1}, Lea/a;->f()Lea/a;
+    invoke-virtual {p1}, Lga/a;->f()Lga/a;
 
-    invoke-virtual {p1, v0, v5}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    invoke-virtual {p1, v0, v4}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
 
-    invoke-virtual {p1}, Lea/a;->b()V
+    invoke-virtual {p1}, Lga/a;->b()V
 
     goto :goto_3
 
     :cond_c
-    invoke-virtual {p1}, Lea/a;->f()Lea/a;
+    invoke-virtual {p1}, Lga/a;->f()Lga/a;
 
-    invoke-virtual {p1, v0, v2}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    invoke-virtual {p1, v0, v1}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
 
-    invoke-virtual {p1}, Lea/a;->b()V
+    invoke-virtual {p1}, Lga/a;->b()V
 
     :cond_d
     :goto_3
-    const/4 v9, 0x0
+    const/4 v8, 0x0
 
-    const/4 v11, -0x1
+    const/4 v10, -0x1
 
-    const/4 v6, 0x1
+    const/4 v5, 0x1
 
-    const/4 v8, 0x1
+    const/4 v7, 0x1
 
-    move-object v5, p0
+    move-object v4, p0
 
-    invoke-virtual/range {v5 .. v11}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->m(ZIZZZI)V
+    invoke-virtual/range {v4 .. v10}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->m(ZIZZZI)V
 
     :cond_e
     :goto_4
@@ -3928,7 +3941,7 @@
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->u0:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;
+    iget-object p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->t0:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;
 
     if-eqz p0, :cond_0
 
@@ -3939,13 +3952,13 @@
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 29
+    .locals 33
 
     move-object/from16 v0, p0
 
     iget v11, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->c:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v5
 
@@ -3953,294 +3966,273 @@
 
     const/high16 v14, 0x40000000    # 2.0f
 
-    div-float/2addr v1, v14
+    div-float v23, v1, v14
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
-    move-result v8
+    move-result v21
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
-    move-result v13
+    move-result v22
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getZoomViewBgDelta()F
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getZoomViewBgDelta()F
+
+    move-result v24
+
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getItemWidth()I
+
+    move-result v1
+
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getItemSize()I
 
     move-result v2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getItemWidth()I
+    iget-boolean v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->a:Z
 
-    move-result v3
+    iget-boolean v4, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->b:Z
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getItemSize()I
+    int-to-float v2, v2
 
-    move-result v4
+    div-float v12, v2, v14
 
-    iget-boolean v6, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->a:Z
+    sget-object v6, La0/a;->f:La0/a;
 
-    iget-boolean v7, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->b:Z
+    invoke-virtual {v6}, La0/a;->i()Z
 
-    int-to-float v4, v4
+    move-result v6
 
-    div-float v12, v4, v14
+    invoke-static {}, Lu0/b;->c()Z
 
-    sget-object v9, LY/a;->f:LY/a;
+    move-result v7
 
-    invoke-virtual {v9}, LY/a;->i()Z
+    if-nez v7, :cond_1
 
-    move-result v9
+    invoke-static {}, Lu0/b;->U()Z
 
-    invoke-static {}, Ls0/b;->c()Z
+    move-result v7
 
-    move-result v10
-
-    if-nez v10, :cond_1
-
-    invoke-static {}, Ls0/b;->U()Z
-
-    move-result v10
-
-    if-eqz v10, :cond_0
+    if-eqz v7, :cond_0
 
     goto :goto_0
 
     :cond_0
-    const v10, 0x7f060b41
+    const v7, 0x7f060b41
 
     goto :goto_1
 
     :cond_1
     :goto_0
-    const v10, 0x7f0609b0
+    const v7, 0x7f0609b0
 
     :goto_1
-    sget-object v15, LY/d;->c:LY/d;
+    sget-object v8, La0/d;->c:La0/d;
 
-    invoke-virtual {v15, v10, v9}, LY/d;->a(IZ)I
+    invoke-virtual {v8, v7, v6}, La0/d;->a(IZ)I
 
-    move-result v10
+    move-result v7
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
-    move-result v15
+    move-result v8
 
-    if-nez v15, :cond_7
+    if-nez v8, :cond_5
 
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
-    move-result v15
+    move-result v8
 
-    if-eqz v15, :cond_2
+    if-eqz v8, :cond_2
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_2
-    sget-boolean v15, Ls0/e;->n:Z
+    sget-boolean v8, Lu0/d;->n:Z
 
-    if-nez v15, :cond_3
+    if-nez v8, :cond_6
 
-    if-nez v9, :cond_3
+    if-nez v6, :cond_6
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    move-result-object v15
+    move-result-object v8
 
-    const-class v14, Lf0/s0;
+    const-class v9, Lh0/y0;
 
-    invoke-virtual {v15, v14}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v8, v9}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v14
+    move-result-object v8
 
-    check-cast v14, Lf0/s0;
+    check-cast v8, Lh0/y0;
 
-    invoke-virtual {v14}, Lf0/s0;->b()I
+    invoke-virtual {v8}, Lh0/y0;->b()I
 
-    move-result v14
+    move-result v8
 
-    iget-boolean v15, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->a:Z
+    iget-boolean v9, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->a:Z
 
-    if-eqz v15, :cond_4
+    if-eqz v9, :cond_3
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getPadZoomViewRightToScreenLeft()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getPadZoomViewRightToScreenLeft()I
 
-    move-result v15
+    move-result v9
 
-    invoke-static {v14}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v8}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
-    move-result-object v14
+    move-result-object v8
 
-    iget v14, v14, Landroid/graphics/Rect;->left:I
+    iget v8, v8, Landroid/graphics/Rect;->left:I
 
-    if-ge v15, v14, :cond_3
+    if-ge v9, v8, :cond_6
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_3
-    move/from16 v16, v10
+    invoke-static {}, Lu0/b;->Y()Z
+
+    move-result v9
+
+    const/4 v10, 0x4
+
+    if-eqz v9, :cond_4
+
+    if-eq v8, v10, :cond_6
+
+    const/4 v9, 0x3
+
+    if-eq v8, v9, :cond_6
 
     goto :goto_2
 
     :cond_4
-    invoke-static {}, Ls0/b;->Y()Z
+    if-ne v8, v10, :cond_6
 
-    move-result v15
+    invoke-static {}, Lu0/b;->V()Z
 
-    move/from16 v16, v10
+    move-result v8
 
-    const/4 v10, 0x4
-
-    if-eqz v15, :cond_5
-
-    if-eq v14, v10, :cond_6
-
-    const/4 v10, 0x3
-
-    if-eq v14, v10, :cond_6
-
-    goto :goto_3
+    if-nez v8, :cond_6
 
     :cond_5
-    if-ne v14, v10, :cond_6
+    :goto_2
+    sget-object v7, La0/d;->c:La0/d;
 
-    invoke-static {}, Ls0/b;->V()Z
+    const v8, 0x7f060b42
 
-    move-result v10
+    invoke-virtual {v7, v8, v6}, La0/d;->a(IZ)I
 
-    if-nez v10, :cond_6
-
-    goto :goto_3
+    move-result v7
 
     :cond_6
-    :goto_2
-    move/from16 v10, v16
+    const/4 v6, 0x1
 
-    goto :goto_4
+    if-le v5, v6, :cond_7
 
-    :cond_7
-    :goto_3
-    sget-object v10, LY/d;->c:LY/d;
+    move v8, v6
 
-    const v14, 0x7f060b42
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getZoomSelectedViewPosition()F
 
-    invoke-virtual {v10, v14, v9}, LY/d;->a(IZ)I
-
-    move-result v10
-
-    :goto_4
-    const/4 v14, 0x1
-
-    if-le v5, v14, :cond_8
-
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->getZoomSelectedViewPosition()F
-
-    move-result v9
+    move-result v6
 
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    move-result v15
+    move-result v9
 
-    iget-object v14, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->H:Landroid/graphics/Paint;
+    iget-object v10, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->H:Landroid/graphics/Paint;
 
-    invoke-virtual {v14, v10}, Landroid/graphics/Paint;->setColor(I)V
-
-    iget-object v14, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l:Landroid/graphics/Paint;
-
-    invoke-virtual {v14, v10}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v10, v7}, Landroid/graphics/Paint;->setColor(I)V
 
     iget-object v10, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l:Landroid/graphics/Paint;
 
-    sget-object v14, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
+    invoke-virtual {v10, v7}, Landroid/graphics/Paint;->setColor(I)V
 
-    invoke-virtual {v10, v14}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    iget-object v7, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l:Landroid/graphics/Paint;
+
+    sget-object v10, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
+
+    invoke-virtual {v7, v10}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
-    move-result-object v10
+    move-result-object v7
 
-    invoke-interface {v10}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
+    invoke-interface {v7}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
 
-    move-result-object v10
+    move-result-object v15
 
-    int-to-float v14, v3
+    int-to-float v10, v1
 
-    iget v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->y:I
+    iget v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->y:I
 
-    int-to-float v3, v3
+    int-to-float v1, v1
 
-    move/from16 v27, v12
-
-    iget-object v12, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l:Landroid/graphics/Paint;
-
-    move/from16 v28, v11
-
-    move v11, v15
-
-    move-object v15, v10
+    iget-object v7, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l:Landroid/graphics/Paint;
 
     move-object/from16 v16, p1
 
-    move/from16 v17, v6
+    move/from16 v20, v1
 
-    move/from16 v18, v4
+    move/from16 v18, v2
 
-    move/from16 v19, v14
+    move/from16 v17, v3
 
-    move/from16 v20, v3
+    move-object/from16 v25, v7
 
-    move/from16 v21, v8
-
-    move/from16 v22, v13
-
-    move/from16 v23, v1
-
-    move/from16 v24, v2
-
-    move-object/from16 v25, v12
+    move/from16 v19, v10
 
     invoke-interface/range {v15 .. v25}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->drawZoomToggleTotalBackground(Landroid/graphics/Canvas;ZFFFIIFFLandroid/graphics/Paint;)V
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-interface {v3}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
+    invoke-interface {v1}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationZoom()Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;
 
     move-result-object v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v16
 
-    iget v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->y:I
+    iget v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->y:I
 
-    int-to-float v3, v3
+    int-to-float v1, v1
 
-    iget-object v10, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l:Landroid/graphics/Paint;
+    iget-object v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->l:Landroid/graphics/Paint;
+
+    move-object/from16 v26, v2
+
+    move/from16 v20, v19
+
+    move/from16 v25, v24
+
+    move/from16 v19, v18
+
+    move/from16 v24, v23
+
+    move/from16 v18, v17
+
+    move/from16 v23, v22
 
     move-object/from16 v17, p1
 
-    move/from16 v18, v6
+    move/from16 v22, v21
 
-    move/from16 v19, v4
-
-    move/from16 v20, v14
-
-    move/from16 v21, v3
-
-    move/from16 v22, v8
-
-    move/from16 v23, v13
-
-    move/from16 v24, v1
-
-    move/from16 v25, v2
-
-    move-object/from16 v26, v10
+    move/from16 v21, v1
 
     invoke-interface/range {v15 .. v26}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->drawZoomToggleTotalBackgroundStroke(Landroid/content/Context;Landroid/graphics/Canvas;ZFFFIIFFLandroid/graphics/Paint;)V
 
-    move-object/from16 v15, p1
+    move-object/from16 v2, v17
 
-    invoke-virtual {v15, v11}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    move/from16 v17, v18
+
+    move/from16 v19, v20
+
+    move/from16 v21, v22
+
+    move/from16 v22, v23
+
+    invoke-virtual {v2, v9}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
@@ -4250,45 +4242,31 @@
 
     move-result-object v1
 
-    iget v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->y:I
+    iget v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->y:I
 
-    int-to-float v10, v2
+    int-to-float v7, v3
 
-    iget-object v12, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->H:Landroid/graphics/Paint;
+    iget-object v13, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->H:Landroid/graphics/Paint;
 
-    move-object/from16 v2, p1
+    move v15, v8
 
-    move v3, v6
+    move/from16 v3, v17
 
-    move v4, v7
+    move/from16 v10, v19
 
-    move v6, v9
+    move/from16 v8, v21
 
-    move v7, v10
-
-    move v9, v13
-
-    move v10, v14
-
-    move/from16 v11, v28
-
-    move-object/from16 v16, v12
-
-    move/from16 v12, v27
-
-    move v15, v13
-
-    move-object/from16 v13, v16
+    move/from16 v9, v22
 
     invoke-interface/range {v1 .. v13}, Lcom/android/camera2/compat/theme/common/MiThemeOperationZoomInterface;->drawZoomToggleSelectBackground(Landroid/graphics/Canvas;ZZIFFIIFIFLandroid/graphics/Paint;)V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->e()Z
+    invoke-virtual {v0}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->e()Z
 
     move-result v1
 
-    if-eqz v1, :cond_8
+    if-eqz v1, :cond_7
 
-    iget-object v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g0:Ljava/util/List;
+    iget-object v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->f0:Ljava/util/List;
 
     const/4 v2, 0x0
 
@@ -4306,101 +4284,89 @@
 
     move-result v1
 
-    const/high16 v2, 0x40000000    # 2.0f
+    div-float v10, v19, v14
 
-    div-float/2addr v14, v2
+    add-float/2addr v1, v10
 
-    add-float/2addr v1, v14
+    iget-object v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->f0:Ljava/util/List;
 
-    iget-object v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g0:Ljava/util/List;
+    invoke-interface {v2, v15}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    const/4 v4, 0x1
+    move-result-object v2
 
-    invoke-interface {v3, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    check-cast v2, Ljava/lang/Integer;
 
-    move-result-object v3
+    invoke-virtual {v2}, Ljava/lang/Integer;->intValue()I
 
-    check-cast v3, Ljava/lang/Integer;
+    move-result v2
 
-    invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
+    invoke-virtual {v0, v2}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->b(I)F
 
-    move-result v3
+    move-result v2
 
-    invoke-virtual {v0, v3}, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->b(I)F
+    add-float/2addr v2, v10
 
-    move-result v3
+    add-float/2addr v2, v1
 
-    add-float/2addr v3, v14
+    div-float/2addr v2, v14
 
-    add-float/2addr v3, v1
+    iget v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->e0:I
 
-    div-float/2addr v3, v2
+    int-to-float v3, v1
 
-    iget v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->f0:I
-
-    int-to-float v4, v1
-
-    sub-float v4, v3, v4
+    sub-float v26, v2, v3
 
     int-to-float v1, v1
 
-    add-float/2addr v1, v3
+    add-float v28, v2, v1
 
-    int-to-float v3, v15
+    int-to-float v1, v9
 
-    div-float/2addr v3, v2
+    div-float/2addr v1, v14
 
-    iget v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->e0:I
+    iget v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->d0:I
 
-    int-to-float v5, v2
+    int-to-float v3, v2
 
-    sub-float v5, v3, v5
+    sub-float v27, v1, v3
 
-    int-to-float v6, v2
+    int-to-float v3, v2
 
-    add-float/2addr v3, v6
+    add-float v29, v1, v3
 
-    int-to-float v6, v2
-
-    int-to-float v2, v2
-
-    iget-object v7, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->Q:Landroid/graphics/Paint;
-
-    move-object/from16 v17, p1
-
-    move/from16 v18, v4
-
-    move/from16 v19, v5
-
-    move/from16 v20, v1
-
-    move/from16 v21, v3
-
-    move/from16 v22, v6
-
-    move/from16 v23, v2
-
-    move-object/from16 v24, v7
-
-    invoke-virtual/range {v17 .. v24}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
-
-    iget v2, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->e0:I
-
-    int-to-float v6, v2
+    int-to-float v1, v2
 
     int-to-float v2, v2
 
-    iget-object v7, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->M:Landroid/graphics/Paint;
+    iget-object v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->Q:Landroid/graphics/Paint;
 
-    move/from16 v22, v6
+    move-object/from16 v25, p1
 
-    move/from16 v23, v2
+    move/from16 v30, v1
 
-    move-object/from16 v24, v7
+    move/from16 v31, v2
 
-    invoke-virtual/range {v17 .. v24}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+    move-object/from16 v32, v3
 
-    :cond_8
+    invoke-virtual/range {v25 .. v32}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+
+    iget v1, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->d0:I
+
+    int-to-float v2, v1
+
+    int-to-float v1, v1
+
+    iget-object v3, v0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->M:Landroid/graphics/Paint;
+
+    move/from16 v31, v1
+
+    move/from16 v30, v2
+
+    move-object/from16 v32, v3
+
+    invoke-virtual/range {v25 .. v32}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+
+    :cond_7
     invoke-super/range {p0 .. p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
     return-void
@@ -4436,7 +4402,7 @@
 
     if-gtz p3, :cond_0
 
-    return-void
+    goto/16 :goto_a
 
     :cond_0
     const/4 p4, 0x5
@@ -4492,13 +4458,13 @@
 
     if-eqz p5, :cond_3
 
-    sget-boolean p5, LG7/b;->i:Z
+    sget-boolean p5, LI7/c;->i:Z
 
-    sget-object p5, LG7/b$b;->a:LG7/b;
+    sget-object p5, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result p5
 
@@ -4604,7 +4570,7 @@
 
     iget v5, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->m:I
 
-    invoke-static {v4, v5, p1, v3}, LFa/b;->b(IIII)I
+    invoke-static {v4, v5, p1, v3}, LC/g2;->c(IIII)I
 
     move-result v3
 
@@ -4694,7 +4660,7 @@
 
     iget v5, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->m:I
 
-    invoke-static {v4, v5, p1, v3}, LFa/b;->b(IIII)I
+    invoke-static {v4, v5, p1, v3}, LC/g2;->c(IIII)I
 
     move-result v3
 
@@ -4857,6 +4823,7 @@
     goto/16 :goto_2
 
     :cond_16
+    :goto_a
     return-void
 .end method
 
@@ -4896,13 +4863,13 @@
 
     if-eqz v6, :cond_0
 
-    sget-boolean v6, LG7/b;->i:Z
+    sget-boolean v6, LI7/c;->i:Z
 
-    sget-object v6, LG7/b$b;->a:LG7/b;
+    sget-object v6, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v6
 
@@ -5053,7 +5020,7 @@
 
     const-string p1, "onVisibilityChanged = "
 
-    invoke-static {p2, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -5126,7 +5093,7 @@
 
     move-result p1
 
-    iput p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->q0:F
+    iput p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->p0:F
 
     return-void
 .end method
@@ -5177,7 +5144,7 @@
 
     const-string p0, "setEnabled(): "
 
-    invoke-static {p0, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5203,7 +5170,7 @@
 .method public setIgnoreFreshSuppress(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->t0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->s0:Z
 
     return-void
 .end method
@@ -5219,7 +5186,7 @@
 .method public setIsSupportedPanelShow(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->o0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->n0:Z
 
     return-void
 .end method
@@ -5292,14 +5259,14 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iput-object p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->d:Ljava/lang/CharSequence;
 
     iget-object p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->t:Landroid/os/Handler;
 
-    iget-object p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->u0:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;
+    iget-object p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->t0:Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;
 
     invoke-virtual {p1, p0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
@@ -5307,7 +5274,6 @@
 
     invoke-virtual {p1, p0, v0, v1}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -5382,7 +5348,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "setVisibility(): "
+    const-string v1, "setVisibility(): "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -5444,11 +5410,11 @@
 
     check-cast p1, Landroid/app/Activity;
 
-    new-instance v0, Lhd/c;
+    new-instance v0, Ldd/c;
 
-    const/4 v1, 0x2
+    const/16 v1, 0x8
 
-    invoke-direct {v0, p0, v1}, Lhd/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Ldd/c;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
@@ -5489,7 +5455,43 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "setmDrawOpticalLineZoomToggleIndexes = "
+    const-string v1, "setmDrawOpticalLineZoomToggleIndexes = "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const-string v2, "ZoomRatioToggleView"
+
+    invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iput-object p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->f0:Ljava/util/List;
+
+    return-void
+.end method
+
+.method public setmDrawOpticalLineZoomToggleRatios(Ljava/util/List;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Ljava/lang/Float;",
+            ">;)V"
+        }
+    .end annotation
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "setmDrawOpticalLineZoomToggleRatios = "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -5508,42 +5510,6 @@
     invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     iput-object p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->g0:Ljava/util/List;
-
-    return-void
-.end method
-
-.method public setmDrawOpticalLineZoomToggleRatios(Ljava/util/List;)V
-    .locals 3
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/util/List<",
-            "Ljava/lang/Float;",
-            ">;)V"
-        }
-    .end annotation
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string/jumbo v1, "setmDrawOpticalLineZoomToggleRatios = "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    new-array v1, v1, [Ljava/lang/Object;
-
-    const-string v2, "ZoomRatioToggleView"
-
-    invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iput-object p1, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->h0:Ljava/util/List;
 
     return-void
 .end method

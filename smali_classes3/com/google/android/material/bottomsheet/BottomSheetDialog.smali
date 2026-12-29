@@ -364,15 +364,16 @@
 
     if-eqz p0, :cond_0
 
-    iget p1, p1, Landroid/util/TypedValue;->resourceId:I
+    iget p0, p1, Landroid/util/TypedValue;->resourceId:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    sget p1, Lcom/google/android/material/R$style;->Theme_Design_Light_BottomSheetDialog:I
+    sget p0, Lcom/google/android/material/R$style;->Theme_Design_Light_BottomSheetDialog:I
+
+    return p0
 
     :cond_1
-    :goto_0
     return p1
 .end method
 
@@ -420,12 +421,11 @@
 
     invoke-virtual {v0}, Lcom/google/android/material/motion/MaterialBackOrchestrator;->startListeningForBackCallbacks()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {v0}, Lcom/google/android/material/motion/MaterialBackOrchestrator;->stopListeningForBackCallbacks()V
 
-    :goto_0
     return-void
 .end method
 
@@ -557,13 +557,12 @@
     :cond_0
     invoke-virtual {v0, v2}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->setState(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
     invoke-super {p0}, Landroid/app/Dialog;->cancel()V
 
-    :goto_1
     return-void
 .end method
 

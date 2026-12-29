@@ -99,7 +99,7 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -107,12 +107,12 @@
 
     const-string v2, "MBServiceCompat"
 
-    if-eq v0, v1, :cond_1
+    if-eq v0, v1, :cond_0
 
     .line 3
     sget-boolean p1, Landroidx/media/MediaBrowserServiceCompat;->DEBUG:Z
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_2
 
     .line 4
     new-instance p1, Ljava/lang/StringBuilder;
@@ -141,18 +141,17 @@
 
     invoke-static {v2, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    :cond_0
     return-void
 
     .line 5
-    :cond_1
+    :cond_0
     invoke-virtual {p0}, Landroidx/media/MediaBrowserServiceCompat$Result;->getFlags()I
 
     move-result v0
 
     and-int/lit8 v0, v0, 0x1
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
     .line 6
     iget-object v0, p0, Landroidx/media/MediaBrowserServiceCompat$1;->this$0:Landroidx/media/MediaBrowserServiceCompat;
@@ -164,7 +163,7 @@
     move-result-object p1
 
     .line 7
-    :cond_2
+    :cond_1
     :try_start_0
     iget-object v0, p0, Landroidx/media/MediaBrowserServiceCompat$1;->val$connection:Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;
 
@@ -180,7 +179,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     .line 8
     :catch_0
@@ -210,6 +209,6 @@
 
     invoke-static {v2, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
+    :cond_2
     return-void
 .end method

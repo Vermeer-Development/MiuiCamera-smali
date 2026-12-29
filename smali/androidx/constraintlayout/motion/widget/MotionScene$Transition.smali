@@ -1081,16 +1081,16 @@
 
     const-string p0, " -> null"
 
-    invoke-static {v0, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     const-string v1, " -> "
 
-    invoke-static {v0, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -1110,7 +1110,6 @@
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -1239,12 +1238,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

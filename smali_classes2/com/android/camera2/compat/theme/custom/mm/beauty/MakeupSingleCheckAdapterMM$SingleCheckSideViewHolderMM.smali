@@ -78,20 +78,20 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
     if-eqz p1, :cond_1
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
     if-nez p1, :cond_2
 
     :cond_1
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p1
 
@@ -176,7 +176,7 @@
     return-void
 .end method
 
-.method public setDataToView(Lcom/android/camera/data/data/B;I)V
+.method public setDataToView(Lcom/android/camera/data/data/A;I)V
     .locals 0
 
     return-void
@@ -201,7 +201,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM$SingleCheckSideViewHolderMM;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
@@ -244,5 +244,6 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method

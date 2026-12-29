@@ -17,7 +17,7 @@
         "sink",
         "<init>",
         "(Lokio/Sink;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeFooter",
         "()V",
         "Lokio/Buffer;",
@@ -77,7 +77,7 @@
 .method public constructor <init>(Lokio/Sink;)V
     .locals 3
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -236,7 +236,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     :try_start_0
@@ -298,6 +298,7 @@
 
     if-nez v0, :cond_3
 
+    :goto_3
     return-void
 
     :cond_3
@@ -347,7 +348,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -373,7 +374,7 @@
     :cond_1
     const-string p0, "byteCount < 0: "
 
-    invoke-static {p2, p3, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

@@ -170,6 +170,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     invoke-static {p0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
@@ -210,6 +213,9 @@
 .method public static separatingWriter(Ljava/io/Writer;Ljava/lang/String;I)Ljava/io/Writer;
     .locals 0
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     invoke-static {p0, p1, p2}, Lcom/google/common/io/BaseEncoding;->separatingAppendable(Ljava/lang/Appendable;Ljava/lang/String;I)Ljava/lang/Appendable;
@@ -296,6 +302,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     new-instance v0, Lcom/google/common/io/BaseEncoding$2;
@@ -307,6 +316,9 @@
 
 .method public abstract decodingStream(Ljava/io/Reader;)Ljava/io/InputStream;
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 .end method
 
@@ -381,6 +393,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     new-instance v0, Lcom/google/common/io/BaseEncoding$1;
@@ -393,6 +408,12 @@
 .method public abstract encodingStream(Ljava/io/Writer;)Ljava/io/OutputStream;
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+.end method
+
+.method public abstract ignoreCase()Lcom/google/common/io/BaseEncoding;
 .end method
 
 .method public abstract lowerCase()Lcom/google/common/io/BaseEncoding;

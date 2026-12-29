@@ -409,13 +409,12 @@
 
     xor-int/2addr p0, p1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, -0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -444,13 +443,12 @@
 
     xor-int/2addr p0, p1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, -0x1
 
-    :goto_1
     return p0
 .end method
 

@@ -114,7 +114,9 @@
 
     invoke-interface {p0, p1}, Landroidx/appcompat/view/menu/MenuPresenter$Callback;->onOpenSubMenu(Landroidx/appcompat/view/menu/MenuBuilder;)Z
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_1
     return v1

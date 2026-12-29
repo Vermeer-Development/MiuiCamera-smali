@@ -19,10 +19,10 @@
         "",
         "Landroid/app/Activity;",
         "activity",
-        "LVg/e;",
+        "LYg/f;",
         "Landroidx/window/layout/WindowLayoutInfo;",
         "windowLayoutInfo",
-        "(Landroid/app/Activity;)LVg/e;",
+        "(Landroid/app/Activity;)LYg/f;",
         "Companion",
         "window_release"
     }
@@ -95,13 +95,13 @@
 
 
 # virtual methods
-.method public abstract windowLayoutInfo(Landroid/app/Activity;)LVg/e;
+.method public abstract windowLayoutInfo(Landroid/app/Activity;)LYg/f;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/app/Activity;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Landroidx/window/layout/WindowLayoutInfo;",
             ">;"
         }

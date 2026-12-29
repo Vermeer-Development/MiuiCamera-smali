@@ -47,7 +47,7 @@
 
     const-string v2, ">> run, onVideoPreparedMainThread"
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v1, p0, Lcom/android/camera/videoplayer/ui/a;->g:Ljava/lang/ref/WeakReference;
@@ -69,7 +69,7 @@
 
     const-string v0, "<< run, onVideoPreparedMainThread"
 
-    invoke-static {p0, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
     return-void

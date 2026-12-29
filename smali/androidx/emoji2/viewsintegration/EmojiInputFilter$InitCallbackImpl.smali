@@ -144,7 +144,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {v0}, Landroid/view/View;->isAttachedToWindow()Z
@@ -167,7 +167,7 @@
 
     if-ne p0, v1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     invoke-static {v1}, Landroid/text/Selection;->getSelectionStart(Ljava/lang/CharSequence;)I
@@ -189,5 +189,6 @@
     invoke-static {v1, p0, v2}, Landroidx/emoji2/viewsintegration/EmojiInputFilter;->updateSelection(Landroid/text/Spannable;II)V
 
     :cond_2
+    :goto_0
     return-void
 .end method

@@ -78,7 +78,7 @@
 
     const-string v0, "Invalid fade mode: "
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -96,12 +96,11 @@
 
     sget-object p0, Lcom/google/android/material/transition/FadeModeEvaluators;->OUT:Lcom/google/android/material/transition/FadeModeEvaluator;
 
-    goto :goto_0
+    return-object p0
 
     :cond_3
     sget-object p0, Lcom/google/android/material/transition/FadeModeEvaluators;->IN:Lcom/google/android/material/transition/FadeModeEvaluator;
 
-    :goto_0
     return-object p0
 
     :cond_4
@@ -109,11 +108,10 @@
 
     sget-object p0, Lcom/google/android/material/transition/FadeModeEvaluators;->IN:Lcom/google/android/material/transition/FadeModeEvaluator;
 
-    goto :goto_1
+    return-object p0
 
     :cond_5
     sget-object p0, Lcom/google/android/material/transition/FadeModeEvaluators;->OUT:Lcom/google/android/material/transition/FadeModeEvaluator;
 
-    :goto_1
     return-object p0
 .end method

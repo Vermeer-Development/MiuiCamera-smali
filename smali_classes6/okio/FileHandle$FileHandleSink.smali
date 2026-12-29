@@ -32,7 +32,7 @@
         "Lokio/Buffer;",
         "source",
         "byteCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "write",
         "(Lokio/Buffer;J)V",
         "flush",
@@ -147,7 +147,7 @@
     goto :goto_0
 
     :cond_1
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -250,7 +250,7 @@
 .method public write(Lokio/Buffer;J)V
     .locals 7
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -268,11 +268,11 @@
 
     invoke-static/range {v1 .. v6}, Lokio/FileHandle;->access$writeNoCloseCheck(Lokio/FileHandle;JLokio/Buffer;J)V
 
-    iget-wide v0, p0, Lokio/FileHandle$FileHandleSink;->position:J
+    iget-wide p1, p0, Lokio/FileHandle$FileHandleSink;->position:J
 
-    add-long/2addr v0, p2
+    add-long/2addr p1, v5
 
-    iput-wide v0, p0, Lokio/FileHandle$FileHandleSink;->position:J
+    iput-wide p1, p0, Lokio/FileHandle$FileHandleSink;->position:J
 
     return-void
 

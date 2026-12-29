@@ -211,10 +211,6 @@
 
 .method public final zzc(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;)V
     .locals 2
-    .param p2    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     sget-object p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzi;->zza:Lsun/misc/Unsafe;
 
@@ -239,10 +235,6 @@
 
 .method public final zze(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;)Z
     .locals 6
-    .param p2    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     sget-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzi;->zza:Lsun/misc/Unsafe;
 
@@ -263,10 +255,6 @@
 
 .method public final zzf(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;Ljava/lang/Object;Ljava/lang/Object;)Z
     .locals 6
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     sget-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzi;->zza:Lsun/misc/Unsafe;
 
@@ -287,14 +275,6 @@
 
 .method public final zzg(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;)Z
     .locals 6
-    .param p2    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p3    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     sget-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzi;->zza:Lsun/misc/Unsafe;
 

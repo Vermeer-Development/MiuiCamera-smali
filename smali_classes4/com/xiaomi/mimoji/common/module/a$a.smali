@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lc1/l;
+.implements Le1/j;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/xiaomi/mimoji/common/module/a;->c()Lc1/l;
+    value = Lcom/xiaomi/mimoji/common/module/a;->d()Le1/j;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

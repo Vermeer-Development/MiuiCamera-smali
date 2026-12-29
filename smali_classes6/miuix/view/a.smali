@@ -10,13 +10,13 @@
     return-void
 .end method
 
-.method public d(Z)V
+.method public e(Z)V
     .locals 0
 
     return-void
 .end method
 
-.method public f(Z)V
+.method public g(Z)V
     .locals 0
 
     return-void

@@ -1,299 +1,87 @@
-.class public final synthetic Lm3/s;
-.super Ljava/lang/Object;
+.class public final Lm3/s;
+.super Lm3/u;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/util/function/Supplier;
-
-
-# instance fields
-.field public final synthetic a:J
-
-
-# direct methods
-.method public synthetic constructor <init>(J)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-wide p1, p0, Lm3/s;->a:J
-
-    return-void
-.end method
 
 
 # virtual methods
-.method public final get()Ljava/lang/Object;
-    .locals 13
+.method public final R()Lm3/k;
+    .locals 0
 
-    sget-object v0, Lcom/android/camera/litegallery/b;->a:Ljava/lang/String;
+    sget-object p0, Lm3/k;->l:Lm3/k;
 
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    return-object p0
+.end method
 
-    move-result-wide v1
+.method public final o(Lm3/i;)V
+    .locals 4
 
-    new-instance v3, Landroid/util/LongSparseArray;
+    iget-object p1, p1, Lm3/i;->a:Lcom/android/camera/ActivityBase;
 
-    invoke-direct {v3}, Landroid/util/LongSparseArray;-><init>()V
+    invoke-static {p1}, LC/u3;->c(Lcom/android/camera/ActivityBase;)Landroid/view/Display;
 
-    const-string v4, "external"
+    move-result-object p1
 
-    invoke-static {v4}, Landroid/provider/MediaStore$Files;->getContentUri(Ljava/lang/String;)Landroid/net/Uri;
+    invoke-static {p1}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
 
-    sget v4, Landroid/os/Build$VERSION;->SDK_INT:I
+    move-result-object p1
 
-    const/16 v5, 0x1e
-
-    if-lt v4, v5, :cond_0
-
-    const-string v4, "is_favorite != -1 AND "
-
-    goto :goto_0
-
-    :cond_0
-    const-string v4, ""
-
-    :goto_0
-    const-string v5, "((("
-
-    invoke-virtual {v4, v5}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    const-string v5, "mime_type=\'image/jpeg\'"
-
-    invoke-static {v4, v5}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    const-string v5, " OR "
-
-    invoke-static {v4, v5}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    const-string v6, "mime_type=\'image/heic\'"
-
-    invoke-static {v4, v6}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-static {v4, v5}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    const-string v6, "mime_type=\'image/gif\'"
-
-    invoke-static {v4, v6}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-static {v4, v5}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    const-string v5, "mime_type=\'image/x-adobe-dng\'"
-
-    invoke-static {v4, v5}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    const-string v5, ") AND media_type = 1)"
-
-    invoke-static {v4, v5}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    const-string v5, " OR media_type = 3)"
-
-    invoke-static {v4, v5}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    const-string v5, " AND "
-
-    invoke-static {v4, v5}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v4
-
-    sget-object v5, Ll4/A;->a:Ljava/lang/String;
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
-
-    sget-object v6, Ll4/A;->b:Ljava/lang/String;
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    sget-object v6, Ljava/io/File;->separator:Ljava/lang/String;
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    sget-object v6, Landroid/os/Environment;->DIRECTORY_DCIM:Ljava/lang/String;
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-static {}, Ll4/A;->l()Z
-
-    move-result v6
-
-    const/4 v7, 0x0
-
-    const-string v8, ")"
-
-    const-string v9, "bucket_id IN ("
-
-    const-string v10, ","
-
-    if-eqz v6, :cond_1
-
-    invoke-static {v7, v5}, Ll4/A;->f(Landroid/content/Context;Ljava/lang/String;)J
-
-    move-result-wide v5
-
-    const-wide/16 v11, 0x0
-
-    cmp-long v5, v5, v11
-
-    if-lez v5, :cond_1
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    sget v6, Ll4/A;->j:I
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    sget v6, Ll4/A;->k:I
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    sget v6, Ll4/A;->l:I
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    sget v6, Ll4/A;->m:I
-
-    :goto_1
-    invoke-static {v5, v8, v6}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
-
-    move-result-object v5
-
-    goto :goto_2
-
-    :cond_1
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    sget v6, Ll4/A;->j:I
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    sget v6, Ll4/A;->l:I
-
-    goto :goto_1
-
-    :goto_2
-    const-string v6, " AND _size > 0"
-
-    invoke-static {v4, v5, v6}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    const-string v5, " AND datetaken >= "
-
-    invoke-static {v4, v5}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v4
-
-    iget-wide v5, p0, Lm3/s;->a:J
-
-    invoke-virtual {v4, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    new-instance v4, Landroid/os/Bundle;
-
-    invoke-direct {v4}, Landroid/os/Bundle;-><init>()V
-
-    const-string v8, "android:query-arg-sql-sort-order"
-
-    const-string v9, "datetaken DESC,_id DESC"
-
-    invoke-virtual {v4, v8, v9}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
-
-    const-string v8, "android:query-arg-sql-selection"
-
-    invoke-virtual {v4, v8, p0}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
-
-    :try_start_0
-    throw v7
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    :catch_0
-    move-exception p0
-
-    const-string v4, "getAllMatchId error: "
-
-    invoke-static {v0, v4, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    const-string v4, "getAllMatchId cost : "
-
-    invoke-direct {p0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v7
-
-    sub-long/2addr v7, v1
-
-    invoke-virtual {p0, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v1, ", dateTaken: "
-
-    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v1, ", size: "
-
-    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Landroid/util/LongSparseArray;->size()I
-
-    move-result v1
-
-    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
+    new-instance v0, Lm3/r;
 
     const/4 v1, 0x0
 
-    new-array v1, v1, [Ljava/lang/Object;
+    invoke-direct {v0, v1}, Lm3/r;-><init>(I)V
 
-    invoke-static {v0, p0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, v0}, Ljava/util/Optional;->flatMap(Ljava/util/function/Function;)Ljava/util/Optional;
 
-    return-object v3
+    move-result-object p1
+
+    new-instance v0, LA2/c;
+
+    const/16 v1, 0x1c
+
+    invoke-direct {v0, p0, v1}, LA2/c;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v0, "initSimpleLayout "
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v0, p0, Lm3/u;->q:Landroid/graphics/Rect;
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const-string v1, "ReversalSimpleLayout"
+
+    invoke-static {v1, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance p1, Landroid/graphics/Rect;
+
+    iget-object v0, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    iget v1, v0, Landroid/graphics/Rect;->left:I
+
+    iget v2, v0, Landroid/graphics/Rect;->top:I
+
+    iget-object v3, p0, Lm3/u;->q:Landroid/graphics/Rect;
+
+    iget v3, v3, Landroid/graphics/Rect;->left:I
+
+    iget v0, v0, Landroid/graphics/Rect;->bottom:I
+
+    invoke-direct {p1, v1, v2, v3, v0}, Landroid/graphics/Rect;-><init>(IIII)V
+
+    iput-object p1, p0, Lm3/u;->p:Landroid/graphics/Rect;
+
+    return-void
 .end method

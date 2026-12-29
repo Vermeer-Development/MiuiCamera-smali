@@ -237,13 +237,10 @@
 
     if-nez p0, :cond_7
 
-    goto :goto_0
+    return v0
 
     :cond_7
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public get(Ljava/lang/Object;)Landroidx/arch/core/internal/SafeIterableMap$Entry;

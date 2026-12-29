@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
+        "LCf/a<",
         "Ljava/util/List<",
         "+",
         "Ljava/security/cert/X509Certificate;",
@@ -151,7 +151,7 @@
 
     const/16 v1, 0xa
 
-    invoke-static {v0, v1}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v0, v1}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v1
 

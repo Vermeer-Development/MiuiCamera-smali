@@ -104,7 +104,7 @@
 
     const/4 v2, 0x6
 
-    invoke-static {p0, v0, p2, p2, v2}, LQg/p;->O(Ljava/lang/CharSequence;CIZI)I
+    invoke-static {p0, v0, p2, v2}, LTg/p;->D(Ljava/lang/CharSequence;CII)I
 
     move-result v0
 
@@ -137,7 +137,7 @@
 
     if-nez v0, :cond_2
 
-    invoke-static {p0, v1, p2, p2, v2}, LQg/p;->O(Ljava/lang/CharSequence;CIZI)I
+    invoke-static {p0, v1, p2, v2}, LTg/p;->D(Ljava/lang/CharSequence;CII)I
 
     move-result p2
 
@@ -215,7 +215,7 @@
 
     new-instance v1, Landroidx/window/embedding/ActivityFilter;
 
-    const-string v2, "packageName"
+    const-string/jumbo v2, "packageName"
 
     invoke-static {p1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -251,7 +251,7 @@
 
     new-instance p1, Landroidx/window/embedding/ActivityRule;
 
-    sget-object p2, Llf/x;->a:Llf/x;
+    sget-object p2, Lof/y;->a:Lof/y;
 
     invoke-direct {p1, p2, p0}, Landroidx/window/embedding/ActivityRule;-><init>(Ljava/util/Set;Z)V
 
@@ -299,7 +299,7 @@
 
     move-result-object p1
 
-    const-string v2, "packageName"
+    const-string/jumbo v2, "packageName"
 
     invoke-static {p1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -385,15 +385,13 @@
 
     move-result v5
 
-    new-instance p0, Landroidx/window/embedding/SplitPairRule;
+    new-instance v1, Landroidx/window/embedding/SplitPairRule;
 
-    sget-object v2, Llf/x;->a:Llf/x;
-
-    move-object v1, p0
+    sget-object v2, Lof/y;->a:Lof/y;
 
     invoke-direct/range {v1 .. v9}, Landroidx/window/embedding/SplitPairRule;-><init>(Ljava/util/Set;ZZZIIFI)V
 
-    return-object p0
+    return-object v1
 .end method
 
 .method private final parseSplitPlaceholderRule(Landroid/content/Context;Landroid/content/res/XmlResourceParser;)Landroidx/window/embedding/SplitPlaceholderRule;
@@ -457,7 +455,7 @@
 
     move-result-object p1
 
-    const-string p2, "packageName"
+    const-string/jumbo p2, "packageName"
 
     invoke-static {p1, p2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -465,15 +463,15 @@
 
     move-result-object p0
 
-    new-instance p1, Landroidx/window/embedding/SplitPlaceholderRule;
+    new-instance v3, Landroidx/window/embedding/SplitPlaceholderRule;
 
-    sget-object v4, Llf/x;->a:Llf/x;
+    sget-object v4, Lof/y;->a:Lof/y;
 
-    new-instance p2, Landroid/content/Intent;
+    new-instance p1, Landroid/content/Intent;
 
-    invoke-direct {p2}, Landroid/content/Intent;-><init>()V
+    invoke-direct {p1}, Landroid/content/Intent;-><init>()V
 
-    invoke-virtual {p2, p0}, Landroid/content/Intent;->setComponent(Landroid/content/ComponentName;)Landroid/content/Intent;
+    invoke-virtual {p1, p0}, Landroid/content/Intent;->setComponent(Landroid/content/ComponentName;)Landroid/content/Intent;
 
     move-result-object v5
 
@@ -481,11 +479,9 @@
 
     invoke-static {v5, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object v3, p1
-
     invoke-direct/range {v3 .. v9}, Landroidx/window/embedding/SplitPlaceholderRule;-><init>(Ljava/util/Set;Landroid/content/Intent;IIFI)V
 
-    return-object p1
+    return-object v3
 .end method
 
 .method private final parseSplitXml(Landroid/content/Context;I)Ljava/util/Set;

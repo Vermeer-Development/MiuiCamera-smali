@@ -496,11 +496,11 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "subAnimations"
+    const-string v0, "subAnimations"
 
     invoke-static {p10, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "subProps"
+    const-string v0, "subProps"
 
     invoke-static {p11, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -515,7 +515,7 @@
 .end method
 
 .method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;Ljava/util/ArrayList;Ljava/util/ArrayList;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 11
+    .locals 10
 
     move/from16 v0, p12
 
@@ -526,8 +526,6 @@
     .line 11
     sget-object v1, Lcom/faceunity/core/entity/FUBundleData;->Companion:Lcom/faceunity/core/entity/FUBundleData$Companion;
 
-    move-object v2, p1
-
     invoke-virtual {v1, p1}, Lcom/faceunity/core/entity/FUBundleData$Companion;->getFileName(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
@@ -535,113 +533,111 @@
     goto :goto_0
 
     :cond_0
-    move-object v2, p1
-
     move-object v1, p2
 
     :goto_0
-    and-int/lit8 v3, v0, 0x4
+    and-int/lit8 v2, v0, 0x4
 
-    if-eqz v3, :cond_1
+    if-eqz v2, :cond_1
 
     .line 12
-    sget-object v3, Lcom/faceunity/core/entity/FULogicNodeEnum;->DEFAULT:Lcom/faceunity/core/entity/FULogicNodeEnum;
+    sget-object v2, Lcom/faceunity/core/entity/FULogicNodeEnum;->DEFAULT:Lcom/faceunity/core/entity/FULogicNodeEnum;
 
-    invoke-virtual {v3}, Lcom/faceunity/core/entity/FULogicNodeEnum;->getNodeName()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/faceunity/core/entity/FULogicNodeEnum;->getNodeName()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
     goto :goto_1
 
     :cond_1
-    move-object v3, p3
+    move-object v2, p3
 
     :goto_1
-    and-int/lit8 v4, v0, 0x8
+    and-int/lit8 v3, v0, 0x8
 
-    const/4 v5, 0x1
+    const/4 v4, 0x1
 
-    if-eqz v4, :cond_2
+    if-eqz v3, :cond_2
 
-    move v4, v5
+    move v3, v4
 
     goto :goto_2
 
     :cond_2
-    move v4, p4
+    move v3, p4
 
     :goto_2
-    and-int/lit8 v6, v0, 0x10
+    and-int/lit8 v5, v0, 0x10
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
-    if-eqz v6, :cond_3
+    if-eqz v5, :cond_3
 
-    move-object v6, v7
+    move-object v5, v6
 
     goto :goto_3
 
     :cond_3
-    move-object/from16 v6, p5
+    move-object v5, p5
 
     :goto_3
-    and-int/lit8 v8, v0, 0x20
+    and-int/lit8 v7, v0, 0x20
 
-    if-eqz v8, :cond_4
+    if-eqz v7, :cond_4
 
     goto :goto_4
 
     :cond_4
-    move/from16 v5, p6
+    move/from16 v4, p6
 
     :goto_4
-    and-int/lit8 v8, v0, 0x40
+    and-int/lit8 v7, v0, 0x40
 
-    if-eqz v8, :cond_5
+    if-eqz v7, :cond_5
 
-    move-object v8, v7
+    move-object v7, v6
 
     goto :goto_5
 
     :cond_5
-    move-object/from16 v8, p7
+    move-object/from16 v7, p7
 
     :goto_5
-    and-int/lit16 v9, v0, 0x80
+    and-int/lit16 v8, v0, 0x80
 
-    if-eqz v9, :cond_6
+    if-eqz v8, :cond_6
 
-    move-object v9, v7
+    move-object v8, v6
 
     goto :goto_6
 
     :cond_6
-    move-object/from16 v9, p8
+    move-object/from16 v8, p8
 
     :goto_6
-    and-int/lit16 v10, v0, 0x100
+    and-int/lit16 v9, v0, 0x100
 
-    if-eqz v10, :cond_7
+    if-eqz v9, :cond_7
 
     goto :goto_7
 
     :cond_7
-    move-object/from16 v7, p9
+    move-object/from16 v6, p9
 
     :goto_7
-    and-int/lit16 v10, v0, 0x200
+    and-int/lit16 v9, v0, 0x200
 
-    if-eqz v10, :cond_8
+    if-eqz v9, :cond_8
 
     .line 13
-    new-instance v10, Ljava/util/ArrayList;
+    new-instance v9, Ljava/util/ArrayList;
 
-    invoke-direct {v10}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v9}, Ljava/util/ArrayList;-><init>()V
 
     goto :goto_8
 
     :cond_8
-    move-object/from16 v10, p10
+    move-object/from16 v9, p10
 
     :goto_8
     and-int/lit16 v0, v0, 0x400
@@ -653,10 +649,7 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    goto :goto_9
-
-    :cond_9
-    move-object/from16 v0, p11
+    move-object/from16 p13, v0
 
     :goto_9
     move-object p2, p0
@@ -665,24 +658,30 @@
 
     move-object p4, v1
 
-    move-object/from16 p5, v3
+    move-object p5, v2
 
-    move/from16 p6, v4
+    move/from16 p6, v3
 
-    move-object/from16 p7, v6
+    move/from16 p8, v4
 
-    move/from16 p8, v5
+    move-object/from16 p7, v5
 
-    move-object/from16 p9, v8
+    move-object/from16 p11, v6
 
-    move-object/from16 p10, v9
+    move-object/from16 p9, v7
 
-    move-object/from16 p11, v7
+    move-object/from16 p10, v8
 
-    move-object/from16 p12, v10
+    move-object/from16 p12, v9
 
-    move-object/from16 p13, v0
+    goto :goto_a
 
+    :cond_9
+    move-object/from16 p13, p11
+
+    goto :goto_9
+
+    :goto_a
     invoke-direct/range {p2 .. p13}, Lcom/faceunity/core/entity/FUGroupAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
 
     return-void
@@ -713,10 +712,10 @@
 .end method
 
 .method public clone()Lcom/faceunity/core/entity/FUGroupAnimationBundleData;
-    .locals 15
+    .locals 14
 
     .line 3
-    new-instance v14, Lcom/faceunity/core/entity/FUGroupAnimationBundleData;
+    new-instance v0, Lcom/faceunity/core/entity/FUGroupAnimationBundleData;
 
     invoke-virtual {p0}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
@@ -762,39 +761,37 @@
 
     const/4 v11, 0x0
 
-    move-object v0, v14
-
     invoke-direct/range {v0 .. v13}, Lcom/faceunity/core/entity/FUGroupAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;Ljava/util/ArrayList;Ljava/util/ArrayList;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     .line 4
-    iget-object v0, p0, Lcom/faceunity/core/entity/FUGroupAnimationBundleData;->subAnimations:Ljava/util/ArrayList;
+    iget-object v1, p0, Lcom/faceunity/core/entity/FUGroupAnimationBundleData;->subAnimations:Ljava/util/ArrayList;
 
     .line 5
-    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object v0
+    move-result-object v1
 
     :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v1
+    move-result v2
 
-    if-eqz v1, :cond_0
+    if-eqz v2, :cond_0
 
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v2
 
-    check-cast v1, Lcom/faceunity/core/entity/FUAnimationBundleData;
+    check-cast v2, Lcom/faceunity/core/entity/FUAnimationBundleData;
 
     .line 6
-    iget-object v2, v14, Lcom/faceunity/core/entity/FUGroupAnimationBundleData;->subAnimations:Ljava/util/ArrayList;
+    iget-object v3, v0, Lcom/faceunity/core/entity/FUGroupAnimationBundleData;->subAnimations:Ljava/util/ArrayList;
 
-    invoke-virtual {v1}, Lcom/faceunity/core/entity/FUAnimationBundleData;->clone()Lcom/faceunity/core/entity/FUAnimationBundleData;
+    invoke-virtual {v2}, Lcom/faceunity/core/entity/FUAnimationBundleData;->clone()Lcom/faceunity/core/entity/FUAnimationBundleData;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
@@ -810,29 +807,29 @@
     :goto_1
     invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_1
+    if-eqz v1, :cond_1
 
     invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Lcom/faceunity/core/entity/FUBundleData;
+    check-cast v1, Lcom/faceunity/core/entity/FUBundleData;
 
     .line 9
-    iget-object v1, v14, Lcom/faceunity/core/entity/FUGroupAnimationBundleData;->subProps:Ljava/util/ArrayList;
+    iget-object v2, v0, Lcom/faceunity/core/entity/FUGroupAnimationBundleData;->subProps:Ljava/util/ArrayList;
 
-    invoke-virtual {v0}, Lcom/faceunity/core/entity/FUBundleData;->clone()Lcom/faceunity/core/entity/FUBundleData;
+    invoke-virtual {v1}, Lcom/faceunity/core/entity/FUBundleData;->clone()Lcom/faceunity/core/entity/FUBundleData;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_1
 
     :cond_1
-    return-object v14
+    return-object v0
 .end method
 
 .method public final getSubAnimations()Ljava/util/ArrayList;

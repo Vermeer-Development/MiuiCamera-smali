@@ -50,10 +50,6 @@
 
 .method public final equals(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-eq p0, p1, :cond_1
 
@@ -121,10 +117,6 @@
 
 .method public final remove(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdc;->zzb:Ljava/util/Map;
 

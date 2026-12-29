@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LK2/m$a;
+.implements LM2/k$a;
 
 
 # annotations
@@ -39,11 +39,11 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment$a;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;->h0:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;->g0:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {v0, p1}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->h(Landroid/net/Uri;)Lmiuix/visual/check/VisualCheckBox;
+    invoke-virtual {v0, p1}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->g(Landroid/net/Uri;)Lmiuix/visual/check/VisualCheckBox;
 
     move-result-object p1
 
@@ -77,29 +77,27 @@
 
     move-result-object v1
 
-    new-instance v2, LL2/e;
+    new-instance v2, LN2/f;
 
-    invoke-direct {v2, v0}, LL2/e;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;)V
+    invoke-direct {v2, v0}, LN2/f;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;)V
 
     invoke-virtual {v1, v2}, Landroid/view/ViewTreeObserver;->addOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
     invoke-virtual {p1, v4}, Lmiuix/visual/check/VisualCheckBox;->setChecked(Z)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;->q0:Lcom/xiaomi/cam/watermark/b;
+    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingFragment;->p0:Lcom/xiaomi/cam/watermark/b;
 
-    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->C()LMc/a;
 
     move-result-object p0
 
-    iget-object p0, p0, LHc/a;->c:LKc/a;
-
-    invoke-virtual {p0}, LKc/a;->a()Ljava/lang/String;
+    invoke-virtual {p0}, LMc/a;->a()Ljava/lang/String;
 
     move-result-object p0
 
     const-string p1, "image_save"
 
-    invoke-static {p1, p0}, LG4/a;->j(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p0}, LI4/a;->j(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-void
 

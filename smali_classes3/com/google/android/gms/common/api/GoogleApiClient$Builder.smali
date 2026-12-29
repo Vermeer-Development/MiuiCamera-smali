@@ -570,7 +570,7 @@
 .end method
 
 .method public build()Lcom/google/android/gms/common/api/GoogleApiClient;
-    .locals 22
+    .locals 18
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
@@ -593,13 +593,13 @@
 
     invoke-static {v1, v3}, Lcom/google/android/gms/common/internal/Preconditions;->checkArgument(ZLjava/lang/Object;)V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zaa()Lcom/google/android/gms/common/internal/ClientSettings;
+    invoke-virtual {v0}, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zaa()Lcom/google/android/gms/common/internal/ClientSettings;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Lcom/google/android/gms/common/internal/ClientSettings;->zad()Ljava/util/Map;
 
     move-result-object v1
-
-    invoke-virtual {v1}, Lcom/google/android/gms/common/internal/ClientSettings;->zad()Ljava/util/Map;
-
-    move-result-object v3
 
     new-instance v11, Landroidx/collection/ArrayMap;
 
@@ -609,9 +609,9 @@
 
     invoke-direct {v14}, Landroidx/collection/ArrayMap;-><init>()V
 
-    new-instance v15, Ljava/util/ArrayList;
+    new-instance v3, Ljava/util/ArrayList;
 
-    invoke-direct {v15}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
     iget-object v4, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zaj:Ljava/util/Map;
 
@@ -627,9 +627,9 @@
 
     const/4 v4, 0x0
 
-    move-object/from16 v16, v4
+    move-object v15, v4
 
-    move/from16 v17, v13
+    move/from16 v16, v13
 
     :cond_0
     :goto_0
@@ -643,123 +643,117 @@
 
     move-result-object v4
 
-    move-object v10, v4
+    check-cast v4, Lcom/google/android/gms/common/api/Api;
 
-    check-cast v10, Lcom/google/android/gms/common/api/Api;
+    iget-object v5, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zaj:Ljava/util/Map;
 
-    iget-object v4, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zaj:Ljava/util/Map;
+    invoke-interface {v5, v4}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-interface {v4, v10}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v8
 
-    move-result-object v18
+    invoke-interface {v1, v4}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-interface {v3, v10}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v5
 
-    move-result-object v4
+    if-eqz v5, :cond_1
 
-    if-eqz v4, :cond_1
-
-    move v4, v2
+    move v5, v2
 
     goto :goto_1
 
     :cond_1
-    move v4, v13
+    move v5, v13
 
     :goto_1
-    invoke-static {v4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-static {v5}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-interface {v11, v10, v5}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v11, v4, v6}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     new-instance v9, Lcom/google/android/gms/common/api/internal/zat;
 
-    invoke-direct {v9, v10, v4}, Lcom/google/android/gms/common/api/internal/zat;-><init>(Lcom/google/android/gms/common/api/Api;Z)V
+    invoke-direct {v9, v4, v5}, Lcom/google/android/gms/common/api/internal/zat;-><init>(Lcom/google/android/gms/common/api/Api;Z)V
 
-    invoke-virtual {v15, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {v10}, Lcom/google/android/gms/common/api/Api;->zaa()Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;
-
-    move-result-object v4
-
-    invoke-static {v4}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v4
-
-    move-object/from16 v19, v4
-
-    check-cast v19, Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;
-
-    iget-object v5, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zai:Landroid/content/Context;
-
-    iget-object v6, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zan:Landroid/os/Looper;
-
-    move-object/from16 v4, v19
-
-    move-object v7, v1
-
-    move-object/from16 v8, v18
-
-    move-object/from16 v20, v9
-
-    move-object/from16 v21, v10
-
-    move-object/from16 v10, v20
-
-    invoke-virtual/range {v4 .. v10}, Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;->buildClient(Landroid/content/Context;Landroid/os/Looper;Lcom/google/android/gms/common/internal/ClientSettings;Ljava/lang/Object;Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)Lcom/google/android/gms/common/api/Api$Client;
-
-    move-result-object v4
-
-    invoke-virtual/range {v21 .. v21}, Lcom/google/android/gms/common/api/Api;->zab()Lcom/google/android/gms/common/api/Api$AnyClientKey;
+    invoke-virtual {v4}, Lcom/google/android/gms/common/api/Api;->zaa()Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;
 
     move-result-object v5
 
-    invoke-interface {v14, v5, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v5}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual/range {v19 .. v19}, Lcom/google/android/gms/common/api/Api$BaseClientBuilder;->getPriority()I
+    move-result-object v5
 
-    move-result v5
+    check-cast v5, Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;
 
-    if-ne v5, v2, :cond_3
+    move-object v6, v4
 
-    if-eqz v18, :cond_2
+    move-object v4, v5
 
-    move/from16 v17, v2
+    iget-object v5, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zai:Landroid/content/Context;
+
+    move-object v10, v6
+
+    iget-object v6, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zan:Landroid/os/Looper;
+
+    move-object/from16 v17, v10
+
+    move-object v10, v9
+
+    invoke-virtual/range {v4 .. v10}, Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;->buildClient(Landroid/content/Context;Landroid/os/Looper;Lcom/google/android/gms/common/internal/ClientSettings;Ljava/lang/Object;Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)Lcom/google/android/gms/common/api/Api$Client;
+
+    move-result-object v5
+
+    invoke-virtual/range {v17 .. v17}, Lcom/google/android/gms/common/api/Api;->zab()Lcom/google/android/gms/common/api/Api$AnyClientKey;
+
+    move-result-object v6
+
+    invoke-interface {v14, v6, v5}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v4}, Lcom/google/android/gms/common/api/Api$BaseClientBuilder;->getPriority()I
+
+    move-result v4
+
+    if-ne v4, v2, :cond_3
+
+    if-eqz v8, :cond_2
+
+    move/from16 v16, v2
 
     goto :goto_2
 
     :cond_2
-    move/from16 v17, v13
+    move/from16 v16, v13
 
     :cond_3
     :goto_2
-    invoke-interface {v4}, Lcom/google/android/gms/common/api/Api$Client;->providesSignIn()Z
+    invoke-interface {v5}, Lcom/google/android/gms/common/api/Api$Client;->providesSignIn()Z
 
     move-result v4
 
     if-eqz v4, :cond_0
 
-    if-nez v16, :cond_4
+    if-nez v15, :cond_4
 
-    move-object/from16 v16, v21
+    move-object/from16 v15, v17
 
     goto :goto_0
 
     :cond_4
     new-instance v0, Ljava/lang/IllegalStateException;
 
-    invoke-virtual/range {v21 .. v21}, Lcom/google/android/gms/common/api/Api;->zad()Ljava/lang/String;
+    invoke-virtual/range {v17 .. v17}, Lcom/google/android/gms/common/api/Api;->zad()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual/range {v16 .. v16}, Lcom/google/android/gms/common/api/Api;->zad()Ljava/lang/String;
+    invoke-virtual {v15}, Lcom/google/android/gms/common/api/Api;->zad()Ljava/lang/String;
 
     move-result-object v2
 
     const-string v3, " cannot be used with "
 
-    invoke-static {v1, v3, v2}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v3, v2}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -768,38 +762,38 @@
     throw v0
 
     :cond_5
-    if-eqz v16, :cond_8
+    if-eqz v15, :cond_8
 
-    if-nez v17, :cond_7
+    if-nez v16, :cond_7
 
-    iget-object v3, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zaa:Landroid/accounts/Account;
+    iget-object v1, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zaa:Landroid/accounts/Account;
 
-    if-nez v3, :cond_6
+    if-nez v1, :cond_6
 
     move v13, v2
 
     :cond_6
-    invoke-virtual/range {v16 .. v16}, Lcom/google/android/gms/common/api/Api;->zad()Ljava/lang/String;
+    invoke-virtual {v15}, Lcom/google/android/gms/common/api/Api;->zad()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v1
 
-    filled-new-array {v3}, [Ljava/lang/Object;
+    filled-new-array {v1}, [Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v1
 
     const-string v4, "Must not set an account in GoogleApiClient.Builder when using %s. Set account in GoogleSignInOptions.Builder instead"
 
-    invoke-static {v13, v4, v3}, Lcom/google/android/gms/common/internal/Preconditions;->checkState(ZLjava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v13, v4, v1}, Lcom/google/android/gms/common/internal/Preconditions;->checkState(ZLjava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v3, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zab:Ljava/util/Set;
+    iget-object v1, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zab:Ljava/util/Set;
 
     iget-object v4, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zac:Ljava/util/Set;
 
-    invoke-virtual {v3, v4}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v1, v4}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
-    move-result v3
+    move-result v1
 
-    invoke-virtual/range {v16 .. v16}, Lcom/google/android/gms/common/api/Api;->zad()Ljava/lang/String;
+    invoke-virtual {v15}, Lcom/google/android/gms/common/api/Api;->zad()Ljava/lang/String;
 
     move-result-object v4
 
@@ -809,14 +803,14 @@
 
     const-string v5, "Must not set scopes in GoogleApiClient.Builder when using %s. Set account in GoogleSignInOptions.Builder instead."
 
-    invoke-static {v3, v5, v4}, Lcom/google/android/gms/common/internal/Preconditions;->checkState(ZLjava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, v5, v4}, Lcom/google/android/gms/common/internal/Preconditions;->checkState(ZLjava/lang/String;[Ljava/lang/Object;)V
 
     goto :goto_3
 
     :cond_7
     new-instance v0, Ljava/lang/IllegalStateException;
 
-    invoke-virtual/range {v16 .. v16}, Lcom/google/android/gms/common/api/Api;->zad()Ljava/lang/String;
+    invoke-virtual {v15}, Lcom/google/android/gms/common/api/Api;->zad()Ljava/lang/String;
 
     move-result-object v1
 
@@ -824,7 +818,7 @@
 
     const-string v3, ", GamesOptions can only be specified within GoogleSignInOptions.Builder"
 
-    invoke-static {v2, v1, v3}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1, v3}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -836,19 +830,21 @@
     :goto_3
     invoke-interface {v14}, Ljava/util/Map;->values()Ljava/util/Collection;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-static {v3, v2}, Lcom/google/android/gms/common/api/internal/zabe;->zad(Ljava/lang/Iterable;Z)I
+    invoke-static {v1, v2}, Lcom/google/android/gms/common/api/internal/zabe;->zad(Ljava/lang/Iterable;Z)I
 
     move-result v16
 
     iget-object v5, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zai:Landroid/content/Context;
 
-    new-instance v2, Lcom/google/android/gms/common/api/internal/zabe;
+    new-instance v4, Lcom/google/android/gms/common/api/internal/zabe;
 
     new-instance v6, Ljava/util/concurrent/locks/ReentrantLock;
 
     invoke-direct {v6}, Ljava/util/concurrent/locks/ReentrantLock;-><init>()V
+
+    move-object v8, v7
 
     iget-object v7, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zan:Landroid/os/Looper;
 
@@ -860,17 +856,9 @@
 
     iget-object v13, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zar:Ljava/util/ArrayList;
 
-    iget v3, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zal:I
+    iget v15, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zal:I
 
-    move-object v4, v2
-
-    move-object v8, v1
-
-    move-object v1, v15
-
-    move v15, v3
-
-    move-object/from16 v17, v1
+    move-object/from16 v17, v3
 
     invoke-direct/range {v4 .. v17}, Lcom/google/android/gms/common/api/internal/zabe;-><init>(Landroid/content/Context;Ljava/util/concurrent/locks/Lock;Landroid/os/Looper;Lcom/google/android/gms/common/internal/ClientSettings;Lcom/google/android/gms/common/GoogleApiAvailability;Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;Ljava/util/Map;Ljava/util/List;Ljava/util/List;Ljava/util/Map;IILjava/util/ArrayList;)V
 
@@ -883,9 +871,9 @@
     :try_start_0
     invoke-static {}, Lcom/google/android/gms/common/api/GoogleApiClient;->zaq()Ljava/util/Set;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-interface {v3, v2}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+    invoke-interface {v2, v4}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
 
     monitor-exit v1
     :try_end_0
@@ -901,14 +889,14 @@
 
     move-result-object v1
 
-    iget v3, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zal:I
+    iget v2, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zal:I
 
     iget-object v0, v0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zam:Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;
 
-    invoke-virtual {v1, v3, v2, v0}, Lcom/google/android/gms/common/api/internal/zak;->zad(ILcom/google/android/gms/common/api/GoogleApiClient;Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)V
+    invoke-virtual {v1, v2, v4, v0}, Lcom/google/android/gms/common/api/internal/zak;->zad(ILcom/google/android/gms/common/api/GoogleApiClient;Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)V
 
     :cond_9
-    return-object v2
+    return-object v4
 
     :catchall_0
     move-exception v0
@@ -1125,7 +1113,7 @@
     :cond_0
     move-object v9, v0
 
-    new-instance v0, Lcom/google/android/gms/common/internal/ClientSettings;
+    new-instance v1, Lcom/google/android/gms/common/internal/ClientSettings;
 
     iget-object v2, p0, Lcom/google/android/gms/common/api/GoogleApiClient$Builder;->zaa:Landroid/accounts/Account;
 
@@ -1143,9 +1131,7 @@
 
     const/4 v10, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v10}, Lcom/google/android/gms/common/internal/ClientSettings;-><init>(Landroid/accounts/Account;Ljava/util/Set;Ljava/util/Map;ILandroid/view/View;Ljava/lang/String;Ljava/lang/String;Lcom/google/android/gms/signin/SignInOptions;Z)V
 
-    return-object v0
+    return-object v1
 .end method

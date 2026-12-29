@@ -77,7 +77,7 @@
 
     const-string p0, "Could not link program: "
 
-    invoke-static {v2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -95,13 +95,10 @@
 
     invoke-static {v2, v1}, Lcom/xiaomi/gl/MIGL;->glDeleteProgram(ILjava/lang/String;)V
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public static loadShader(ILjava/lang/String;)I
@@ -137,7 +134,7 @@
 
     const-string v2, ":"
 
-    invoke-static {p1, p0, v2}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v2}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -155,7 +152,7 @@
 
     invoke-static {v1, v0}, Lcom/xiaomi/gl/MIGL;->glDeleteShader(ILjava/lang/String;)V
 
-    move v1, v3
+    return v3
 
     :cond_0
     return v1

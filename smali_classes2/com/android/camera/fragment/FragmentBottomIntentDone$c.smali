@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/FragmentBottomIntentDone;->K(Landroid/graphics/Bitmap;)V
+    value = Lcom/android/camera/fragment/FragmentBottomIntentDone;->J(Landroid/graphics/Bitmap;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

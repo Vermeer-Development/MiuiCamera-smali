@@ -83,11 +83,11 @@
 .end method
 
 .method public static squareToQuadrilateral(FFFFFFFF)Lcom/google/zxing/common/PerspectiveTransform;
-    .locals 11
+    .locals 14
 
     sub-float v0, p0, p2
 
-    add-float/2addr v0, p4
+    add-float v0, v0, p4
 
     sub-float v0, v0, p6
 
@@ -107,31 +107,29 @@
 
     if-nez v2, :cond_0
 
-    new-instance v10, Lcom/google/zxing/common/PerspectiveTransform;
+    new-instance v3, Lcom/google/zxing/common/PerspectiveTransform;
 
-    sub-float v1, p2, p0
+    sub-float v4, p2, p0
 
-    sub-float v2, p4, p2
+    sub-float v5, p4, p2
 
-    sub-float v4, p3, p1
+    sub-float v7, p3, p1
 
-    sub-float v5, p5, p3
+    sub-float v8, p5, p3
 
-    const/4 v8, 0x0
+    const/4 v11, 0x0
 
-    const/high16 v9, 0x3f800000    # 1.0f
+    const/high16 v12, 0x3f800000    # 1.0f
 
-    const/4 v7, 0x0
+    const/4 v10, 0x0
 
-    move-object v0, v10
+    move v6, p0
 
-    move v3, p0
+    move v9, p1
 
-    move v6, p1
+    invoke-direct/range {v3 .. v12}, Lcom/google/zxing/common/PerspectiveTransform;-><init>(FFFFFFFFF)V
 
-    invoke-direct/range {v0 .. v9}, Lcom/google/zxing/common/PerspectiveTransform;-><init>(FFFFFFFFF)V
-
-    return-object v10
+    return-object v3
 
     :cond_0
     sub-float v2, p2, p4
@@ -154,7 +152,7 @@
 
     sub-float/2addr v5, v3
 
-    div-float v7, v5, v6
+    div-float v11, v5, v6
 
     mul-float/2addr v2, v1
 
@@ -162,75 +160,71 @@
 
     sub-float/2addr v2, v0
 
-    div-float v8, v2, v6
+    div-float v12, v2, v6
 
-    new-instance v10, Lcom/google/zxing/common/PerspectiveTransform;
+    new-instance v4, Lcom/google/zxing/common/PerspectiveTransform;
 
     sub-float v0, p2, p0
 
-    mul-float v1, v7, p2
+    mul-float v1, v11, p2
 
-    add-float/2addr v1, v0
+    add-float v5, v1, v0
 
     sub-float v0, p6, p0
 
-    mul-float v2, v8, p6
+    mul-float v1, v12, p6
 
-    add-float/2addr v2, v0
+    add-float v6, v1, v0
 
     sub-float v0, p3, p1
 
-    mul-float v3, v7, p3
+    mul-float v1, v11, p3
 
-    add-float v4, v3, v0
+    add-float v8, v1, v0
 
     sub-float v0, p7, p1
 
-    mul-float v3, v8, p7
+    mul-float v1, v12, p7
 
-    add-float v5, v3, v0
+    add-float v9, v1, v0
 
-    const/high16 v9, 0x3f800000    # 1.0f
+    const/high16 v13, 0x3f800000    # 1.0f
 
-    move-object v0, v10
+    move v7, p0
 
-    move v3, p0
+    move v10, p1
 
-    move v6, p1
+    invoke-direct/range {v4 .. v13}, Lcom/google/zxing/common/PerspectiveTransform;-><init>(FFFFFFFFF)V
 
-    invoke-direct/range {v0 .. v9}, Lcom/google/zxing/common/PerspectiveTransform;-><init>(FFFFFFFFF)V
-
-    return-object v10
+    return-object v4
 .end method
 
 
 # virtual methods
 .method public buildAdjoint()Lcom/google/zxing/common/PerspectiveTransform;
-    .locals 16
+    .locals 14
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/zxing/common/PerspectiveTransform;
 
-    new-instance v10, Lcom/google/zxing/common/PerspectiveTransform;
+    iget v1, p0, Lcom/google/zxing/common/PerspectiveTransform;->a22:F
 
-    iget v1, v0, Lcom/google/zxing/common/PerspectiveTransform;->a22:F
-
-    iget v2, v0, Lcom/google/zxing/common/PerspectiveTransform;->a33:F
+    iget v2, p0, Lcom/google/zxing/common/PerspectiveTransform;->a33:F
 
     mul-float v3, v1, v2
 
-    iget v4, v0, Lcom/google/zxing/common/PerspectiveTransform;->a23:F
+    iget v4, p0, Lcom/google/zxing/common/PerspectiveTransform;->a23:F
 
-    iget v5, v0, Lcom/google/zxing/common/PerspectiveTransform;->a32:F
+    iget v5, p0, Lcom/google/zxing/common/PerspectiveTransform;->a32:F
 
     mul-float v6, v4, v5
 
     sub-float/2addr v3, v6
 
-    iget v6, v0, Lcom/google/zxing/common/PerspectiveTransform;->a31:F
+    iget v6, p0, Lcom/google/zxing/common/PerspectiveTransform;->a31:F
 
     mul-float v7, v4, v6
 
-    iget v8, v0, Lcom/google/zxing/common/PerspectiveTransform;->a21:F
+    iget v8, p0, Lcom/google/zxing/common/PerspectiveTransform;->a21:F
 
     mul-float v9, v8, v2
 
@@ -238,73 +232,73 @@
 
     mul-float v9, v8, v5
 
-    mul-float v11, v1, v6
+    mul-float v10, v1, v6
 
-    sub-float/2addr v9, v11
+    sub-float/2addr v9, v10
 
-    iget v11, v0, Lcom/google/zxing/common/PerspectiveTransform;->a13:F
+    iget v10, p0, Lcom/google/zxing/common/PerspectiveTransform;->a13:F
 
-    mul-float v12, v11, v5
+    mul-float v11, v10, v5
 
-    iget v13, v0, Lcom/google/zxing/common/PerspectiveTransform;->a12:F
+    iget v12, p0, Lcom/google/zxing/common/PerspectiveTransform;->a12:F
 
-    mul-float v14, v13, v2
+    mul-float v13, v12, v2
 
-    sub-float/2addr v12, v14
+    sub-float/2addr v11, v13
 
-    iget v0, v0, Lcom/google/zxing/common/PerspectiveTransform;->a11:F
+    iget p0, p0, Lcom/google/zxing/common/PerspectiveTransform;->a11:F
 
-    mul-float/2addr v2, v0
+    mul-float/2addr v2, p0
 
-    mul-float v14, v11, v6
+    mul-float v13, v10, v6
 
-    sub-float v14, v2, v14
+    sub-float/2addr v2, v13
 
-    mul-float/2addr v6, v13
+    mul-float/2addr v6, v12
 
-    mul-float/2addr v5, v0
+    mul-float/2addr v5, p0
 
     sub-float/2addr v6, v5
 
-    mul-float v2, v13, v4
+    mul-float v5, v12, v4
 
-    mul-float v5, v11, v1
+    mul-float v13, v10, v1
 
-    sub-float v15, v2, v5
+    sub-float/2addr v5, v13
 
-    mul-float/2addr v11, v8
+    mul-float/2addr v10, v8
 
-    mul-float/2addr v4, v0
+    mul-float/2addr v4, p0
 
-    sub-float/2addr v11, v4
+    sub-float/2addr v10, v4
 
-    mul-float/2addr v0, v1
+    mul-float/2addr p0, v1
 
-    mul-float/2addr v13, v8
+    mul-float/2addr v12, v8
 
-    sub-float v13, v0, v13
+    sub-float/2addr p0, v12
 
-    move-object v0, v10
+    move v1, v5
 
-    move v1, v3
+    move v5, v2
 
     move v2, v7
 
+    move v7, v1
+
+    move v1, v3
+
     move v3, v9
 
-    move v4, v12
+    move v8, v10
 
-    move v5, v14
+    move v4, v11
 
-    move v7, v15
-
-    move v8, v11
-
-    move v9, v13
+    move v9, p0
 
     invoke-direct/range {v0 .. v9}, Lcom/google/zxing/common/PerspectiveTransform;-><init>(FFFFFFFFF)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public times(Lcom/google/zxing/common/PerspectiveTransform;)Lcom/google/zxing/common/PerspectiveTransform;
@@ -314,159 +308,149 @@
 
     move-object/from16 v1, p1
 
-    new-instance v10, Lcom/google/zxing/common/PerspectiveTransform;
+    new-instance v2, Lcom/google/zxing/common/PerspectiveTransform;
 
-    iget v2, v0, Lcom/google/zxing/common/PerspectiveTransform;->a11:F
+    iget v3, v0, Lcom/google/zxing/common/PerspectiveTransform;->a11:F
 
-    iget v3, v1, Lcom/google/zxing/common/PerspectiveTransform;->a11:F
+    iget v4, v1, Lcom/google/zxing/common/PerspectiveTransform;->a11:F
 
-    mul-float v4, v2, v3
+    mul-float v5, v3, v4
 
-    iget v5, v0, Lcom/google/zxing/common/PerspectiveTransform;->a21:F
+    iget v6, v0, Lcom/google/zxing/common/PerspectiveTransform;->a21:F
 
-    iget v6, v1, Lcom/google/zxing/common/PerspectiveTransform;->a12:F
+    iget v7, v1, Lcom/google/zxing/common/PerspectiveTransform;->a12:F
 
-    mul-float v7, v5, v6
+    mul-float v8, v6, v7
 
-    add-float/2addr v7, v4
+    add-float/2addr v8, v5
 
-    iget v4, v0, Lcom/google/zxing/common/PerspectiveTransform;->a31:F
+    iget v5, v0, Lcom/google/zxing/common/PerspectiveTransform;->a31:F
 
-    iget v8, v1, Lcom/google/zxing/common/PerspectiveTransform;->a13:F
+    iget v9, v1, Lcom/google/zxing/common/PerspectiveTransform;->a13:F
 
-    mul-float v9, v4, v8
+    mul-float v10, v5, v9
 
-    add-float/2addr v7, v9
+    add-float/2addr v10, v8
 
-    iget v9, v1, Lcom/google/zxing/common/PerspectiveTransform;->a21:F
+    iget v8, v1, Lcom/google/zxing/common/PerspectiveTransform;->a21:F
 
-    mul-float v11, v2, v9
+    mul-float v11, v3, v8
 
     iget v12, v1, Lcom/google/zxing/common/PerspectiveTransform;->a22:F
 
-    mul-float v13, v5, v12
+    mul-float v13, v6, v12
 
     add-float/2addr v13, v11
 
     iget v11, v1, Lcom/google/zxing/common/PerspectiveTransform;->a23:F
 
-    mul-float v14, v4, v11
+    mul-float v14, v5, v11
 
-    add-float/2addr v13, v14
+    add-float/2addr v14, v13
 
-    iget v14, v1, Lcom/google/zxing/common/PerspectiveTransform;->a31:F
+    iget v13, v1, Lcom/google/zxing/common/PerspectiveTransform;->a31:F
 
-    mul-float/2addr v2, v14
+    mul-float/2addr v3, v13
 
     iget v15, v1, Lcom/google/zxing/common/PerspectiveTransform;->a32:F
 
-    mul-float/2addr v5, v15
-
-    add-float/2addr v5, v2
-
-    iget v1, v1, Lcom/google/zxing/common/PerspectiveTransform;->a33:F
-
-    mul-float/2addr v4, v1
-
-    add-float/2addr v4, v5
-
-    iget v2, v0, Lcom/google/zxing/common/PerspectiveTransform;->a12:F
-
-    mul-float v5, v2, v3
-
-    move/from16 p1, v4
-
-    iget v4, v0, Lcom/google/zxing/common/PerspectiveTransform;->a22:F
-
-    mul-float v16, v4, v6
-
-    add-float v16, v16, v5
-
-    iget v5, v0, Lcom/google/zxing/common/PerspectiveTransform;->a32:F
-
-    mul-float v17, v5, v8
-
-    add-float v16, v17, v16
-
-    mul-float v17, v2, v9
-
-    mul-float v18, v4, v12
-
-    add-float v18, v18, v17
-
-    mul-float v17, v5, v11
-
-    add-float v17, v17, v18
-
-    mul-float/2addr v2, v14
-
-    mul-float/2addr v4, v15
-
-    add-float/2addr v4, v2
-
-    mul-float/2addr v5, v1
-
-    add-float v18, v5, v4
-
-    iget v2, v0, Lcom/google/zxing/common/PerspectiveTransform;->a13:F
-
-    mul-float/2addr v3, v2
-
-    iget v4, v0, Lcom/google/zxing/common/PerspectiveTransform;->a23:F
-
-    mul-float/2addr v6, v4
+    mul-float/2addr v6, v15
 
     add-float/2addr v6, v3
 
+    iget v1, v1, Lcom/google/zxing/common/PerspectiveTransform;->a33:F
+
+    mul-float/2addr v5, v1
+
+    add-float v3, v5, v6
+
+    iget v5, v0, Lcom/google/zxing/common/PerspectiveTransform;->a12:F
+
+    mul-float v6, v5, v4
+
+    move/from16 p1, v1
+
+    iget v1, v0, Lcom/google/zxing/common/PerspectiveTransform;->a22:F
+
+    mul-float v16, v1, v7
+
+    add-float v16, v16, v6
+
+    iget v6, v0, Lcom/google/zxing/common/PerspectiveTransform;->a32:F
+
+    mul-float v17, v6, v9
+
+    add-float v17, v17, v16
+
+    mul-float v16, v5, v8
+
+    mul-float v18, v1, v12
+
+    add-float v18, v18, v16
+
+    mul-float v16, v6, v11
+
+    add-float v16, v16, v18
+
+    mul-float/2addr v5, v13
+
+    mul-float/2addr v1, v15
+
+    add-float/2addr v1, v5
+
+    mul-float v6, v6, p1
+
+    add-float/2addr v6, v1
+
+    iget v1, v0, Lcom/google/zxing/common/PerspectiveTransform;->a13:F
+
+    mul-float/2addr v4, v1
+
+    iget v5, v0, Lcom/google/zxing/common/PerspectiveTransform;->a23:F
+
+    mul-float/2addr v7, v5
+
+    add-float/2addr v7, v4
+
     iget v0, v0, Lcom/google/zxing/common/PerspectiveTransform;->a33:F
 
-    mul-float/2addr v8, v0
+    mul-float/2addr v9, v0
 
-    add-float/2addr v8, v6
+    add-float/2addr v7, v9
 
-    mul-float/2addr v9, v2
+    mul-float/2addr v8, v1
 
-    mul-float/2addr v12, v4
+    mul-float/2addr v12, v5
 
-    add-float/2addr v12, v9
+    add-float/2addr v12, v8
 
     mul-float/2addr v11, v0
 
-    add-float v9, v11, v12
+    add-float v8, v11, v12
 
-    mul-float/2addr v2, v14
+    mul-float/2addr v1, v13
 
-    mul-float/2addr v4, v15
+    mul-float/2addr v5, v15
 
-    add-float/2addr v4, v2
+    add-float/2addr v5, v1
 
-    mul-float/2addr v0, v1
+    mul-float v0, v0, p1
 
-    add-float v11, v0, v4
+    add-float v9, v0, v5
 
-    move-object v0, v10
+    move-object v0, v2
 
-    move v1, v7
+    move v1, v10
 
-    move v2, v13
+    move v2, v14
 
-    move/from16 v3, p1
+    move/from16 v5, v16
 
-    move/from16 v4, v16
-
-    move/from16 v5, v17
-
-    move/from16 v6, v18
-
-    move v7, v8
-
-    move v8, v9
-
-    move v9, v11
+    move/from16 v4, v17
 
     invoke-direct/range {v0 .. v9}, Lcom/google/zxing/common/PerspectiveTransform;-><init>(FFFFFFFFF)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public transformPoints([F)V

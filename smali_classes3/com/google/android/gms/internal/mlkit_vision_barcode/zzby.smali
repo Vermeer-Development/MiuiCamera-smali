@@ -16,7 +16,7 @@
 
     const-string v1, " cannot be negative but was: "
 
-    invoke-static {p1, v1, p0}, LA/P2;->e(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p0, p1, v1}, LC/L;->c(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -45,7 +45,7 @@
 
     const-string v1, "=null"
 
-    invoke-static {v0, p0, v1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

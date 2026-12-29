@@ -86,12 +86,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1326,7 +1325,9 @@
 
     if-eqz p0, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0
@@ -1407,7 +1408,7 @@
     :cond_1
     invoke-direct {p0, v3}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->requirePosition(I)V
 
-    goto :goto_4
+    return-void
 
     :cond_2
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -1429,7 +1430,7 @@
 
     if-eqz p1, :cond_4
 
-    return-void
+    goto :goto_4
 
     :cond_4
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -1495,7 +1496,6 @@
     :cond_7
     invoke-direct {p0, v3}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->requirePosition(I)V
 
-    :goto_4
     return-void
 
     :cond_8
@@ -1522,6 +1522,7 @@
 
     if-eqz v0, :cond_a
 
+    :goto_4
     return-void
 
     :cond_a
@@ -1738,7 +1739,7 @@
     :goto_0
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge p1, v1, :cond_4
+    if-ge p1, v1, :cond_6
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readLittleEndian64_NoCheck()J
 
@@ -1772,7 +1773,7 @@
 
     if-eqz p1, :cond_2
 
-    return-void
+    goto :goto_2
 
     :cond_2
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -1796,9 +1797,9 @@
 
     move-result v0
 
-    if-eq v0, v2, :cond_6
+    if-eq v0, v2, :cond_5
 
-    if-ne v0, v1, :cond_5
+    if-ne v0, v1, :cond_4
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -1813,7 +1814,7 @@
     :goto_1
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge v0, v1, :cond_4
+    if-ge v0, v1, :cond_6
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readLittleEndian64_NoCheck()J
 
@@ -1832,16 +1833,13 @@
     goto :goto_1
 
     :cond_4
-    return-void
-
-    :cond_5
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
 
     move-result-object p0
 
     throw p0
 
-    :cond_6
+    :cond_5
     invoke-virtual {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readDouble()D
 
     move-result-wide v0
@@ -1858,6 +1856,8 @@
 
     if-eqz v0, :cond_7
 
+    :cond_6
+    :goto_2
     return-void
 
     :cond_7
@@ -1869,7 +1869,7 @@
 
     iget v2, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->tag:I
 
-    if-eq v1, v2, :cond_6
+    if-eq v1, v2, :cond_5
 
     iput v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
@@ -1943,7 +1943,7 @@
     :goto_0
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge p1, v1, :cond_4
+    if-ge p1, v1, :cond_6
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -1973,7 +1973,7 @@
 
     if-eqz p1, :cond_2
 
-    return-void
+    goto :goto_2
 
     :cond_2
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -1997,9 +1997,9 @@
 
     move-result v0
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_5
 
-    if-ne v0, v1, :cond_5
+    if-ne v0, v1, :cond_4
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -2012,7 +2012,7 @@
     :goto_1
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge v0, v1, :cond_4
+    if-ge v0, v1, :cond_6
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -2027,16 +2027,13 @@
     goto :goto_1
 
     :cond_4
-    return-void
-
-    :cond_5
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
 
     move-result-object p0
 
     throw p0
 
-    :cond_6
+    :cond_5
     invoke-virtual {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readEnum()I
 
     move-result v0
@@ -2053,6 +2050,8 @@
 
     if-eqz v0, :cond_7
 
+    :cond_6
+    :goto_2
     return-void
 
     :cond_7
@@ -2064,7 +2063,7 @@
 
     iget v2, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->tag:I
 
-    if-eq v1, v2, :cond_6
+    if-eq v1, v2, :cond_5
 
     iput v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
@@ -2140,7 +2139,7 @@
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto/16 :goto_2
 
     :cond_1
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -2216,7 +2215,7 @@
 
     if-eqz v0, :cond_6
 
-    return-void
+    goto :goto_2
 
     :cond_6
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -2269,6 +2268,7 @@
     goto :goto_1
 
     :cond_9
+    :goto_2
     return-void
 .end method
 
@@ -2343,7 +2343,7 @@
     :goto_0
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge p1, v1, :cond_4
+    if-ge p1, v1, :cond_6
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readLittleEndian64_NoCheck()J
 
@@ -2373,7 +2373,7 @@
 
     if-eqz p1, :cond_2
 
-    return-void
+    goto :goto_2
 
     :cond_2
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -2397,9 +2397,9 @@
 
     move-result v0
 
-    if-eq v0, v2, :cond_6
+    if-eq v0, v2, :cond_5
 
-    if-ne v0, v1, :cond_5
+    if-ne v0, v1, :cond_4
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -2414,7 +2414,7 @@
     :goto_1
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge v0, v1, :cond_4
+    if-ge v0, v1, :cond_6
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readLittleEndian64_NoCheck()J
 
@@ -2429,16 +2429,13 @@
     goto :goto_1
 
     :cond_4
-    return-void
-
-    :cond_5
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
 
     move-result-object p0
 
     throw p0
 
-    :cond_6
+    :cond_5
     invoke-virtual {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readFixed64()J
 
     move-result-wide v0
@@ -2455,6 +2452,8 @@
 
     if-eqz v0, :cond_7
 
+    :cond_6
+    :goto_2
     return-void
 
     :cond_7
@@ -2466,7 +2465,7 @@
 
     iget v2, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->tag:I
 
-    if-eq v1, v2, :cond_6
+    if-eq v1, v2, :cond_5
 
     iput v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
@@ -2546,7 +2545,7 @@
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto/16 :goto_2
 
     :cond_1
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -2626,7 +2625,7 @@
 
     if-eqz v0, :cond_6
 
-    return-void
+    goto :goto_2
 
     :cond_6
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -2683,6 +2682,7 @@
     goto :goto_1
 
     :cond_9
+    :goto_2
     return-void
 .end method
 
@@ -2965,7 +2965,7 @@
     :cond_0
     invoke-direct {p0, v1}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->requirePosition(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -2987,7 +2987,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_2
 
     :cond_3
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -3043,7 +3043,6 @@
     :cond_5
     invoke-direct {p0, v1}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->requirePosition(I)V
 
-    :goto_2
     return-void
 
     :cond_6
@@ -3070,6 +3069,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_2
     return-void
 
     :cond_8
@@ -3168,7 +3168,7 @@
     :cond_0
     invoke-direct {p0, v1}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->requirePosition(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -3190,7 +3190,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_2
 
     :cond_3
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -3246,7 +3246,6 @@
     :cond_5
     invoke-direct {p0, v1}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->requirePosition(I)V
 
-    :goto_2
     return-void
 
     :cond_6
@@ -3273,6 +3272,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_2
     return-void
 
     :cond_8
@@ -3695,7 +3695,7 @@
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto/16 :goto_2
 
     :cond_1
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -3771,7 +3771,7 @@
 
     if-eqz v0, :cond_6
 
-    return-void
+    goto :goto_2
 
     :cond_6
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -3824,6 +3824,7 @@
     goto :goto_1
 
     :cond_9
+    :goto_2
     return-void
 .end method
 
@@ -3898,7 +3899,7 @@
     :goto_0
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge p1, v1, :cond_4
+    if-ge p1, v1, :cond_6
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readLittleEndian64_NoCheck()J
 
@@ -3928,7 +3929,7 @@
 
     if-eqz p1, :cond_2
 
-    return-void
+    goto :goto_2
 
     :cond_2
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -3952,9 +3953,9 @@
 
     move-result v0
 
-    if-eq v0, v2, :cond_6
+    if-eq v0, v2, :cond_5
 
-    if-ne v0, v1, :cond_5
+    if-ne v0, v1, :cond_4
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -3969,7 +3970,7 @@
     :goto_1
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge v0, v1, :cond_4
+    if-ge v0, v1, :cond_6
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readLittleEndian64_NoCheck()J
 
@@ -3984,16 +3985,13 @@
     goto :goto_1
 
     :cond_4
-    return-void
-
-    :cond_5
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
 
     move-result-object p0
 
     throw p0
 
-    :cond_6
+    :cond_5
     invoke-virtual {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readSFixed64()J
 
     move-result-wide v0
@@ -4010,6 +4008,8 @@
 
     if-eqz v0, :cond_7
 
+    :cond_6
+    :goto_2
     return-void
 
     :cond_7
@@ -4021,7 +4021,7 @@
 
     iget v2, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->tag:I
 
-    if-eq v1, v2, :cond_6
+    if-eq v1, v2, :cond_5
 
     iput v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
@@ -4099,7 +4099,7 @@
     :goto_0
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge p1, v1, :cond_4
+    if-ge p1, v1, :cond_6
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -4133,7 +4133,7 @@
 
     if-eqz p1, :cond_2
 
-    return-void
+    goto :goto_2
 
     :cond_2
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -4157,9 +4157,9 @@
 
     move-result v0
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_5
 
-    if-ne v0, v1, :cond_5
+    if-ne v0, v1, :cond_4
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -4172,7 +4172,7 @@
     :goto_1
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge v0, v1, :cond_4
+    if-ge v0, v1, :cond_6
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -4191,16 +4191,13 @@
     goto :goto_1
 
     :cond_4
-    return-void
-
-    :cond_5
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
 
     move-result-object p0
 
     throw p0
 
-    :cond_6
+    :cond_5
     invoke-virtual {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readSInt32()I
 
     move-result v0
@@ -4217,6 +4214,8 @@
 
     if-eqz v0, :cond_7
 
+    :cond_6
+    :goto_2
     return-void
 
     :cond_7
@@ -4228,7 +4227,7 @@
 
     iget v2, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->tag:I
 
-    if-eq v1, v2, :cond_6
+    if-eq v1, v2, :cond_5
 
     iput v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
@@ -4306,7 +4305,7 @@
     :goto_0
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge p1, v1, :cond_4
+    if-ge p1, v1, :cond_6
 
     invoke-virtual {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint64()J
 
@@ -4340,7 +4339,7 @@
 
     if-eqz p1, :cond_2
 
-    return-void
+    goto :goto_2
 
     :cond_2
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -4364,9 +4363,9 @@
 
     move-result v0
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_5
 
-    if-ne v0, v1, :cond_5
+    if-ne v0, v1, :cond_4
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -4379,7 +4378,7 @@
     :goto_1
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge v0, v1, :cond_4
+    if-ge v0, v1, :cond_6
 
     invoke-virtual {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint64()J
 
@@ -4398,16 +4397,13 @@
     goto :goto_1
 
     :cond_4
-    return-void
-
-    :cond_5
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
 
     move-result-object p0
 
     throw p0
 
-    :cond_6
+    :cond_5
     invoke-virtual {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readSInt64()J
 
     move-result-wide v0
@@ -4424,6 +4420,8 @@
 
     if-eqz v0, :cond_7
 
+    :cond_6
+    :goto_2
     return-void
 
     :cond_7
@@ -4435,7 +4433,7 @@
 
     iget v2, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->tag:I
 
-    if-eq v1, v2, :cond_6
+    if-eq v1, v2, :cond_5
 
     iput v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
@@ -4602,7 +4600,7 @@
 
     if-eqz p1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -4632,6 +4630,7 @@
 
     if-eqz v0, :cond_3
 
+    :goto_0
     return-void
 
     :cond_3
@@ -4765,7 +4764,7 @@
     :goto_0
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge p1, v1, :cond_4
+    if-ge p1, v1, :cond_6
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -4795,7 +4794,7 @@
 
     if-eqz p1, :cond_2
 
-    return-void
+    goto :goto_2
 
     :cond_2
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -4819,9 +4818,9 @@
 
     move-result v0
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_5
 
-    if-ne v0, v1, :cond_5
+    if-ne v0, v1, :cond_4
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -4834,7 +4833,7 @@
     :goto_1
     iget v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
-    if-ge v0, v1, :cond_4
+    if-ge v0, v1, :cond_6
 
     invoke-direct {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readVarint32()I
 
@@ -4849,16 +4848,13 @@
     goto :goto_1
 
     :cond_4
-    return-void
-
-    :cond_5
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
 
     move-result-object p0
 
     throw p0
 
-    :cond_6
+    :cond_5
     invoke-virtual {p0}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->readUInt32()I
 
     move-result v0
@@ -4875,6 +4871,8 @@
 
     if-eqz v0, :cond_7
 
+    :cond_6
+    :goto_2
     return-void
 
     :cond_7
@@ -4886,7 +4884,7 @@
 
     iget v2, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->tag:I
 
-    if-eq v1, v2, :cond_6
+    if-eq v1, v2, :cond_5
 
     iput v0, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
 
@@ -4973,7 +4971,7 @@
     :cond_0
     invoke-direct {p0, v1}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->requirePosition(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -4995,7 +4993,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_2
 
     :cond_3
     iget p1, p0, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->pos:I
@@ -5051,7 +5049,6 @@
     :cond_5
     invoke-direct {p0, v1}, Lcom/google/protobuf/BinaryReader$SafeHeapReader;->requirePosition(I)V
 
-    :goto_2
     return-void
 
     :cond_6
@@ -5078,6 +5075,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_2
     return-void
 
     :cond_8

@@ -24,7 +24,7 @@
         "bitmap",
         "",
         "tag",
-        "Lkf/A;",
+        "Lnf/x;",
         "onRecordSuccess",
         "(Landroid/graphics/Bitmap;Ljava/lang/String;)V",
         "lib_core_release"

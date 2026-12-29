@@ -115,13 +115,11 @@
     :cond_5
     invoke-static {p1, p0}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->ensureAtEnd(Landroid/os/Parcel;I)V
 
-    new-instance p0, Lcom/google/android/gms/common/moduleinstall/ModuleInstallStatusUpdate;
-
-    move-object v2, p0
+    new-instance v2, Lcom/google/android/gms/common/moduleinstall/ModuleInstallStatusUpdate;
 
     invoke-direct/range {v2 .. v7}, Lcom/google/android/gms/common/moduleinstall/ModuleInstallStatusUpdate;-><init>(IILjava/lang/Long;Ljava/lang/Long;I)V
 
-    return-object p0
+    return-object v2
 .end method
 
 .method public final synthetic newArray(I)[Ljava/lang/Object;

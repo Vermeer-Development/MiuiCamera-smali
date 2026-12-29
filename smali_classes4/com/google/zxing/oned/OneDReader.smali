@@ -48,8 +48,6 @@
 
     invoke-direct {v3, v1}, Lcom/google/zxing/common/BitArray;-><init>(I)V
 
-    const/4 v4, 0x0
-
     const/4 v5, 0x1
 
     if-eqz v0, :cond_0
@@ -67,7 +65,7 @@
     goto :goto_0
 
     :cond_0
-    move v6, v4
+    const/4 v6, 0x0
 
     :goto_0
     if-eqz v6, :cond_1
@@ -98,7 +96,7 @@
     :goto_2
     div-int/lit8 v8, v2, 0x2
 
-    move v9, v4
+    const/4 v9, 0x0
 
     :goto_3
     if-ge v9, v6, :cond_7
@@ -134,7 +132,7 @@
     :try_end_0
     .catch Lcom/google/zxing/NotFoundException; {:try_start_0 .. :try_end_0} :catch_5
 
-    move v12, v4
+    const/4 v12, 0x0
 
     :goto_5
     const/4 v13, 0x2
@@ -165,16 +163,11 @@
 
     invoke-virtual {v14, v13}, Ljava/util/EnumMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-object/from16 v13, p0
-
     move-object v0, v14
-
-    goto :goto_6
 
     :cond_4
     move-object/from16 v13, p0
 
-    :goto_6
     :try_start_1
     invoke-virtual {v13, v11, v3, v0}, Lcom/google/zxing/oned/OneDReader;->decodeRow(ILcom/google/zxing/common/BitArray;Ljava/util/Map;)Lcom/google/zxing/Result;
 
@@ -188,29 +181,31 @@
 
     const/16 v16, 0xb4
 
+    const/16 v17, 0x0
+
     :try_start_2
     invoke-static/range {v16 .. v16}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-virtual {v14, v15, v5}, Lcom/google/zxing/Result;->putMetadata(Lcom/google/zxing/ResultMetadataType;Ljava/lang/Object;)V
+    invoke-virtual {v14, v15, v4}, Lcom/google/zxing/Result;->putMetadata(Lcom/google/zxing/ResultMetadataType;Ljava/lang/Object;)V
 
     invoke-virtual {v14}, Lcom/google/zxing/Result;->getResultPoints()[Lcom/google/zxing/ResultPoint;
 
-    move-result-object v5
+    move-result-object v4
 
-    if-eqz v5, :cond_5
+    if-eqz v4, :cond_5
 
     new-instance v15, Lcom/google/zxing/ResultPoint;
     :try_end_2
     .catch Lcom/google/zxing/ReaderException; {:try_start_2 .. :try_end_2} :catch_2
 
-    move-object/from16 v16, v0
+    move/from16 v16, v5
 
-    int-to-float v0, v1
+    int-to-float v5, v1
 
     :try_start_3
-    aget-object v18, v5, v4
+    aget-object v18, v4, v17
 
     invoke-virtual/range {v18 .. v18}, Lcom/google/zxing/ResultPoint;->getX()F
 
@@ -218,99 +213,100 @@
     :try_end_3
     .catch Lcom/google/zxing/ReaderException; {:try_start_3 .. :try_end_3} :catch_1
 
-    sub-float v18, v0, v18
+    sub-float v18, v5, v18
 
     const/high16 v19, 0x3f800000    # 1.0f
 
-    move/from16 v20, v1
+    move-object/from16 p2, v0
 
-    sub-float v1, v18, v19
+    sub-float v0, v18, v19
 
     :try_start_4
-    aget-object v18, v5, v4
-
-    invoke-virtual/range {v18 .. v18}, Lcom/google/zxing/ResultPoint;->getY()F
-
-    move-result v4
-
-    invoke-direct {v15, v1, v4}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
-
-    const/4 v1, 0x0
-
-    aput-object v15, v5, v1
-
-    new-instance v4, Lcom/google/zxing/ResultPoint;
+    aget-object v18, v4, v17
     :try_end_4
     .catch Lcom/google/zxing/ReaderException; {:try_start_4 .. :try_end_4} :catch_0
 
-    const/4 v15, 0x1
+    move/from16 v20, v1
 
     :try_start_5
-    aget-object v17, v5, v15
-
-    invoke-virtual/range {v17 .. v17}, Lcom/google/zxing/ResultPoint;->getX()F
-
-    move-result v17
-
-    sub-float v0, v0, v17
-
-    sub-float v0, v0, v19
-
-    aget-object v17, v5, v15
-
-    invoke-virtual/range {v17 .. v17}, Lcom/google/zxing/ResultPoint;->getY()F
+    invoke-virtual/range {v18 .. v18}, Lcom/google/zxing/ResultPoint;->getY()F
 
     move-result v1
 
-    invoke-direct {v4, v0, v1}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
+    invoke-direct {v15, v0, v1}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
 
-    aput-object v4, v5, v15
+    aput-object v15, v4, v17
+
+    new-instance v0, Lcom/google/zxing/ResultPoint;
+
+    aget-object v1, v4, v16
+
+    invoke-virtual {v1}, Lcom/google/zxing/ResultPoint;->getX()F
+
+    move-result v1
+
+    sub-float/2addr v5, v1
+
+    sub-float v5, v5, v19
+
+    aget-object v1, v4, v16
+
+    invoke-virtual {v1}, Lcom/google/zxing/ResultPoint;->getY()F
+
+    move-result v1
+
+    invoke-direct {v0, v5, v1}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
+
+    aput-object v0, v4, v16
     :try_end_5
     .catch Lcom/google/zxing/ReaderException; {:try_start_5 .. :try_end_5} :catch_4
 
-    goto :goto_9
-
-    :catch_0
-    :goto_7
-    const/4 v15, 0x1
-
-    goto :goto_a
-
-    :catch_1
-    :goto_8
-    move/from16 v20, v1
-
     goto :goto_7
 
+    :catch_0
+    :goto_6
+    move/from16 v20, v1
+
+    goto :goto_8
+
+    :catch_1
+    move-object/from16 p2, v0
+
+    goto :goto_6
+
     :catch_2
-    move-object/from16 v16, v0
+    move-object/from16 p2, v0
+
+    move/from16 v20, v1
+
+    move/from16 v16, v5
 
     goto :goto_8
 
     :catch_3
-    move-object/from16 v16, v0
+    move-object/from16 p2, v0
 
     move/from16 v20, v1
 
-    move v15, v5
+    move/from16 v16, v5
 
-    goto :goto_a
+    const/16 v17, 0x0
+
+    goto :goto_8
 
     :cond_5
-    :goto_9
+    :goto_7
     return-object v14
 
     :catch_4
-    :goto_a
+    :goto_8
     add-int/lit8 v12, v12, 0x1
 
-    move v5, v15
+    move-object/from16 v0, p2
 
-    move-object/from16 v0, v16
+    move/from16 v5, v16
 
     move/from16 v1, v20
-
-    const/4 v4, 0x0
 
     goto/16 :goto_5
 
@@ -320,15 +316,15 @@
 
     move/from16 v20, v1
 
-    move v15, v5
+    move/from16 v16, v5
+
+    const/16 v17, 0x0
 
     move v9, v10
 
-    move v5, v15
+    move/from16 v5, v16
 
     move/from16 v1, v20
-
-    const/4 v4, 0x0
 
     goto/16 :goto_3
 

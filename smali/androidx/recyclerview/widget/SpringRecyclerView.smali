@@ -44,7 +44,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "LZi/a;",
+            "Ldj/a;",
             ">;"
         }
     .end annotation
@@ -196,7 +196,7 @@
     iput-object p2, p0, Landroidx/recyclerview/widget/SpringRecyclerView;->mSpringHelper:Lmiuix/spring/view/SpringHelper;
 
     .line 9
-    sget-boolean p2, Lwi/a;->a:Z
+    sget-boolean p2, LAi/a;->a:Z
 
     iput-boolean p2, p0, Landroidx/recyclerview/widget/SpringRecyclerView;->mInGlobalRomMode:Z
 
@@ -241,7 +241,7 @@
     .line 16
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/SpringRecyclerView;->setSpringEnabled(Z)V
 
-    goto :goto_0
+    return-void
 
     .line 17
     :cond_0
@@ -249,7 +249,6 @@
 
     invoke-super {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->setEdgeEffectFactory(Landroidx/recyclerview/widget/RecyclerView$EdgeEffectFactory;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -414,18 +413,17 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 
 # virtual methods
-.method public addSpringStateListener(LZi/a;)V
+.method public addSpringStateListener(Ldj/a;)V
     .locals 0
 
     iget-object p0, p0, Landroidx/recyclerview/widget/SpringRecyclerView;->mSpringStateListeners:Ljava/util/List;
@@ -459,7 +457,7 @@
     :cond_0
     invoke-super {p0, p1}, Landroidx/recyclerview/widget/RecyclerView;->draw(Landroid/graphics/Canvas;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -481,7 +479,6 @@
 
     invoke-virtual {p1, v2}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    :goto_1
     return-void
 .end method
 
@@ -494,12 +491,11 @@
 
     iget p0, p0, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->mDragFlingVelocityX:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -512,12 +508,11 @@
 
     iget p0, p0, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->mDragFlingVelocityY:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -563,13 +558,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -606,7 +600,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/recyclerview/widget/SpringRecyclerView;->isOverScrolling()Z
@@ -637,6 +631,7 @@
     invoke-virtual {p0}, Lmiuix/spring/view/SpringHelper;->resetDistance()V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
@@ -650,7 +645,7 @@
     return p0
 .end method
 
-.method public removeSpringStateListener(LZi/a;)V
+.method public removeSpringStateListener(Ldj/a;)V
     .locals 0
 
     iget-object p0, p0, Landroidx/recyclerview/widget/SpringRecyclerView;->mSpringStateListeners:Ljava/util/List;

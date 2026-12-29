@@ -45,7 +45,7 @@
     .end annotation
 .end field
 
-.field public final e:Lyc/f;
+.field public final e:LAc/t;
 
 .field public final f:Lcom/xiaomi/continuity/netbus/d$c;
 
@@ -59,24 +59,24 @@
 
 .field public final h:Lcom/xiaomi/continuity/netbus/d$a;
 
-.field public final i:Lyc/u;
+.field public final i:LAc/f0;
 
 
 # direct methods
 .method public static constructor <clinit>()V
-    .locals 9
+    .locals 8
 
-    new-instance v8, Ljava/util/concurrent/ThreadPoolExecutor;
+    new-instance v0, Ljava/util/concurrent/ThreadPoolExecutor;
 
     sget-object v5, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
 
     new-instance v6, Ljava/util/concurrent/ArrayBlockingQueue;
 
-    const/16 v0, 0x100
+    const/16 v1, 0x100
 
-    const/4 v1, 0x1
+    const/4 v2, 0x1
 
-    invoke-direct {v6, v0, v1}, Ljava/util/concurrent/ArrayBlockingQueue;-><init>(IZ)V
+    invoke-direct {v6, v1, v2}, Ljava/util/concurrent/ArrayBlockingQueue;-><init>(IZ)V
 
     new-instance v7, Ljava/util/concurrent/ThreadPoolExecutor$DiscardOldestPolicy;
 
@@ -84,13 +84,11 @@
 
     const-wide/16 v3, 0xa
 
-    const/4 v2, 0x1
-
-    move-object v0, v8
+    const/4 v1, 0x1
 
     invoke-direct/range {v0 .. v7}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/RejectedExecutionHandler;)V
 
-    sput-object v8, Lcom/xiaomi/continuity/netbus/d;->j:Ljava/util/concurrent/ThreadPoolExecutor;
+    sput-object v0, Lcom/xiaomi/continuity/netbus/d;->j:Ljava/util/concurrent/ThreadPoolExecutor;
 
     const-wide/16 v0, 0x14
 
@@ -103,7 +101,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Landroid/content/Intent;Ljava/lang/String;Lcom/xiaomi/continuity/netbus/d$b;Lyc/f;)V
+.method public constructor <init>(Landroid/content/Context;Landroid/content/Intent;Ljava/lang/String;Lcom/xiaomi/continuity/netbus/d$b;LAc/t;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -113,18 +111,18 @@
             "Ljava/lang/String;",
             "Lcom/xiaomi/continuity/netbus/d$b<",
             "TT;>;",
-            "Lyc/f;",
+            "LAc/t;",
             ")V"
         }
     .end annotation
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Lyc/u;
+    new-instance v0, LAc/f0;
 
-    invoke-direct {v0, p0}, Lyc/u;-><init>(Lcom/xiaomi/continuity/netbus/d;)V
+    invoke-direct {v0, p0}, LAc/f0;-><init>(Lcom/xiaomi/continuity/netbus/d;)V
 
-    iput-object v0, p0, Lcom/xiaomi/continuity/netbus/d;->i:Lyc/u;
+    iput-object v0, p0, Lcom/xiaomi/continuity/netbus/d;->i:LAc/f0;
 
     invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -140,7 +138,7 @@
 
     iput-object p4, p0, Lcom/xiaomi/continuity/netbus/d;->d:Lcom/xiaomi/continuity/netbus/d$b;
 
-    iput-object p5, p0, Lcom/xiaomi/continuity/netbus/d;->e:Lyc/f;
+    iput-object p5, p0, Lcom/xiaomi/continuity/netbus/d;->e:LAc/t;
 
     new-instance p1, Lcom/xiaomi/continuity/netbus/d$c;
 
@@ -170,7 +168,7 @@
 
     iget-object v3, p0, Lcom/xiaomi/continuity/netbus/d;->c:Ljava/lang/String;
 
-    invoke-static {v3, v2, v1}, Lzc/a;->c(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v3, v2, v1}, LBc/a;->c(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Lcom/xiaomi/continuity/netbus/d;->d()Landroid/os/IInterface;
 
@@ -183,7 +181,7 @@
 
     move-result-object v1
 
-    iget-object v2, p0, Lcom/xiaomi/continuity/netbus/d;->i:Lyc/u;
+    iget-object v2, p0, Lcom/xiaomi/continuity/netbus/d;->i:LAc/f0;
 
     invoke-interface {v1, v2, v0}, Landroid/os/IBinder;->unlinkToDeath(Landroid/os/IBinder$DeathRecipient;I)Z
     :try_end_0
@@ -202,9 +200,9 @@
 
     invoke-virtual {p0, v0}, Lcom/xiaomi/continuity/netbus/d;->e(Landroid/os/IBinder;)V
 
-    iget-object p0, p0, Lcom/xiaomi/continuity/netbus/d;->e:Lyc/f;
+    iget-object p0, p0, Lcom/xiaomi/continuity/netbus/d;->e:LAc/t;
 
-    invoke-interface {p0}, Lyc/f;->binderDied()V
+    invoke-interface {p0}, LAc/t;->binderDied()V
 
     :cond_0
     return-void
@@ -221,7 +219,7 @@
 
     const-string v3, "binderService()"
 
-    invoke-static {v2, v3, v1}, Lzc/a;->a(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v3, v1}, LBc/a;->a(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     iget-object v1, p0, Lcom/xiaomi/continuity/netbus/d;->f:Lcom/xiaomi/continuity/netbus/d$c;
 
@@ -241,7 +239,7 @@
 
     iget-object v3, p0, Lcom/xiaomi/continuity/netbus/d;->h:Lcom/xiaomi/continuity/netbus/d$a;
 
-    sget-boolean v6, Lyc/t;->a:Z
+    sget-boolean v6, LAc/e0;->a:Z
 
     iget-object v6, p0, Lcom/xiaomi/continuity/netbus/d;->b:Landroid/content/Intent;
 
@@ -277,7 +275,7 @@
 
     move-result-object p0
 
-    invoke-static {v2, v3, p0}, Lzc/a;->a(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v3, p0}, LBc/a;->a(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -309,11 +307,11 @@
         }
     .end annotation
 
-    new-instance v0, LA/F;
+    new-instance v0, LAc/g0;
 
-    const/4 v1, 0x3
+    const/4 v1, 0x0
 
-    invoke-direct {v0, v1, p0, p2, p1}, LA/F;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p0, p2, p1}, LAc/g0;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     sget-object p0, Lcom/xiaomi/continuity/netbus/d;->j:Ljava/util/concurrent/ThreadPoolExecutor;
 
@@ -375,7 +373,7 @@
     if-eqz p1, :cond_0
 
     :try_start_0
-    iget-object v3, p0, Lcom/xiaomi/continuity/netbus/d;->i:Lyc/u;
+    iget-object v3, p0, Lcom/xiaomi/continuity/netbus/d;->i:LAc/f0;
 
     invoke-interface {p1, v3, v2}, Landroid/os/IBinder;->linkToDeath(Landroid/os/IBinder$DeathRecipient;I)V
 
@@ -394,7 +392,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_3
+    goto :goto_2
 
     :catch_0
     move-exception p1
@@ -414,7 +412,7 @@
 
     invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
 
-    goto :goto_2
+    return-void
 
     :goto_1
     :try_start_1
@@ -426,18 +424,19 @@
 
     iget-object v4, p0, Lcom/xiaomi/continuity/netbus/d;->c:Ljava/lang/String;
 
-    invoke-static {v4, p1, v3, v2}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v4, p1, v3, v2}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Lcom/xiaomi/continuity/netbus/d;->a()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    goto :goto_0
+    invoke-interface {v0}, Ljava/util/concurrent/locks/Condition;->signalAll()V
 
-    :goto_2
+    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+
     return-void
 
-    :goto_3
+    :goto_2
     invoke-interface {v0}, Ljava/util/concurrent/locks/Condition;->signalAll()V
 
     invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V

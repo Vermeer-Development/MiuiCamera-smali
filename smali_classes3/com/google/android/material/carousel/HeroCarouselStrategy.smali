@@ -51,7 +51,7 @@
 
 # virtual methods
 .method public onFirstChildMeasuredWithMargins(Lcom/google/android/material/carousel/Carousel;Landroid/view/View;)Lcom/google/android/material/carousel/KeylineState;
-    .locals 20
+    .locals 16
     .param p1    # Lcom/google/android/material/carousel/Carousel;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -127,244 +127,205 @@
 
     move-result v1
 
-    add-float/2addr v1, v2
+    add-float v6, v1, v2
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/material/carousel/CarouselStrategy;->getSmallItemSizeMax()F
 
-    move-result v4
+    move-result v1
 
-    add-float/2addr v4, v2
+    add-float/2addr v1, v2
 
-    invoke-static {v4, v1}, Ljava/lang/Math;->max(FF)F
+    invoke-static {v1, v6}, Ljava/lang/Math;->max(FF)F
 
-    move-result v13
+    move-result v7
 
-    add-float v4, v3, v2
+    add-float v1, v3, v2
 
-    int-to-float v0, v0
+    int-to-float v4, v0
 
-    invoke-static {v4, v0}, Ljava/lang/Math;->min(FF)F
+    invoke-static {v1, v4}, Ljava/lang/Math;->min(FF)F
 
-    move-result v14
+    move-result v11
 
-    const/high16 v4, 0x40400000    # 3.0f
+    const/high16 v0, 0x40400000    # 3.0f
 
-    div-float/2addr v3, v4
+    div-float/2addr v3, v0
 
     add-float/2addr v3, v2
 
-    add-float v4, v1, v2
+    add-float v0, v6, v2
 
-    add-float v5, v13, v2
+    add-float v1, v7, v2
 
-    invoke-static {v3, v4, v5}, Landroidx/core/math/MathUtils;->clamp(FFF)F
+    invoke-static {v3, v0, v1}, Landroidx/core/math/MathUtils;->clamp(FFF)F
 
-    move-result v3
+    move-result v5
 
-    add-float v4, v14, v3
+    add-float v0, v11, v5
 
-    const/high16 v5, 0x40000000    # 2.0f
+    const/high16 v1, 0x40000000    # 2.0f
 
-    div-float v15, v4, v5
+    div-float v9, v0, v1
 
-    sget-object v4, Lcom/google/android/material/carousel/HeroCarouselStrategy;->SMALL_COUNTS:[I
+    sget-object v0, Lcom/google/android/material/carousel/HeroCarouselStrategy;->SMALL_COUNTS:[I
 
-    mul-float/2addr v5, v1
+    mul-float/2addr v1, v6
 
-    cmpg-float v5, v0, v5
+    cmpg-float v1, v4, v1
 
-    const/16 v16, 0x0
+    const/4 v3, 0x0
 
-    const/4 v6, 0x1
+    const/4 v8, 0x1
 
-    if-gez v5, :cond_2
+    if-gez v1, :cond_2
 
-    new-array v5, v6, [I
+    new-array v1, v8, [I
 
-    aput v16, v5, v16
-
-    move-object/from16 v17, v5
+    aput v3, v1, v3
 
     goto :goto_0
 
     :cond_2
-    move-object/from16 v17, v4
+    move-object v1, v0
 
     :goto_0
-    invoke-static {v4}, Lcom/google/android/material/carousel/CarouselStrategyHelper;->maxValue([I)I
+    invoke-static {v0}, Lcom/google/android/material/carousel/CarouselStrategyHelper;->maxValue([I)I
 
-    move-result v4
+    move-result v0
 
-    int-to-float v4, v4
+    int-to-float v0, v0
 
-    mul-float/2addr v4, v13
+    mul-float/2addr v0, v7
 
-    sub-float v4, v0, v4
+    sub-float v0, v4, v0
 
-    div-float/2addr v4, v14
+    div-float/2addr v0, v11
 
-    float-to-double v4, v4
+    float-to-double v12, v0
 
-    invoke-static {v4, v5}, Ljava/lang/Math;->floor(D)D
+    invoke-static {v12, v13}, Ljava/lang/Math;->floor(D)D
 
-    move-result-wide v4
+    move-result-wide v12
 
-    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v14, 0x3ff0000000000000L    # 1.0
 
-    invoke-static {v7, v8, v4, v5}, Ljava/lang/Math;->max(DD)D
+    invoke-static {v14, v15, v12, v13}, Ljava/lang/Math;->max(DD)D
 
-    move-result-wide v4
+    move-result-wide v12
 
-    double-to-int v4, v4
+    double-to-int v0, v12
 
-    div-float v5, v0, v14
+    div-float v10, v4, v11
 
-    float-to-double v7, v5
+    float-to-double v12, v10
 
-    invoke-static {v7, v8}, Ljava/lang/Math;->ceil(D)D
+    invoke-static {v12, v13}, Ljava/lang/Math;->ceil(D)D
 
-    move-result-wide v7
+    move-result-wide v12
 
-    double-to-int v5, v7
+    double-to-int v10, v12
 
-    sub-int/2addr v5, v4
+    sub-int/2addr v10, v0
 
-    add-int/2addr v5, v6
+    add-int/2addr v10, v8
 
-    new-array v12, v5, [I
+    new-array v12, v10, [I
 
-    move/from16 v7, v16
+    move v13, v3
 
     :goto_1
-    if-ge v7, v5, :cond_3
+    if-ge v13, v10, :cond_3
 
-    add-int v8, v4, v7
+    add-int v14, v0, v13
 
-    aput v8, v12, v7
+    aput v14, v12, v13
 
-    add-int/lit8 v7, v7, 0x1
+    add-int/lit8 v13, v13, 0x1
 
     goto :goto_1
 
     :cond_3
     invoke-interface/range {p1 .. p1}, Lcom/google/android/material/carousel/Carousel;->getCarouselAlignment()I
 
-    move-result v4
+    move-result v0
 
-    if-ne v4, v6, :cond_4
+    if-ne v0, v8, :cond_4
 
-    move/from16 v18, v6
+    move v0, v8
 
     goto :goto_2
 
     :cond_4
-    move/from16 v18, v16
+    move v0, v3
 
     :goto_2
-    if-eqz v18, :cond_5
+    if-eqz v0, :cond_5
 
-    invoke-static/range {v17 .. v17}, Lcom/google/android/material/carousel/CarouselStrategy;->doubleCounts([I)[I
+    invoke-static {v1}, Lcom/google/android/material/carousel/CarouselStrategy;->doubleCounts([I)[I
 
-    move-result-object v4
-
-    move-object v8, v4
+    move-result-object v8
 
     goto :goto_3
 
     :cond_5
-    move-object/from16 v8, v17
+    move-object v8, v1
 
     :goto_3
-    if-eqz v18, :cond_6
-
-    sget-object v4, Lcom/google/android/material/carousel/HeroCarouselStrategy;->MEDIUM_COUNTS:[I
-
-    invoke-static {v4}, Lcom/google/android/material/carousel/CarouselStrategy;->doubleCounts([I)[I
-
-    move-result-object v4
-
-    :goto_4
-    move-object v10, v4
-
-    goto :goto_5
-
-    :cond_6
-    sget-object v4, Lcom/google/android/material/carousel/HeroCarouselStrategy;->MEDIUM_COUNTS:[I
-
-    goto :goto_4
-
-    :goto_5
-    move v4, v0
-
-    move v5, v3
-
-    move v6, v1
-
-    move v7, v13
-
-    move v9, v15
-
-    move v11, v14
-
-    move-object/from16 v19, v12
-
-    invoke-static/range {v4 .. v12}, Lcom/google/android/material/carousel/Arrangement;->findLowestCostArrangement(FFFF[IF[IF[I)Lcom/google/android/material/carousel/Arrangement;
-
-    move-result-object v4
-
-    invoke-virtual {v4}, Lcom/google/android/material/carousel/Arrangement;->getItemCount()I
-
-    move-result v5
-
-    move-object/from16 v6, p0
-
-    iput v5, v6, Lcom/google/android/material/carousel/HeroCarouselStrategy;->keylineCount:I
-
-    invoke-virtual {v4}, Lcom/google/android/material/carousel/Arrangement;->getItemCount()I
-
-    move-result v5
-
-    invoke-interface/range {p1 .. p1}, Lcom/google/android/material/carousel/Carousel;->getItemCount()I
-
-    move-result v6
-
-    if-le v5, v6, :cond_7
+    if-eqz v0, :cond_6
 
     sget-object v10, Lcom/google/android/material/carousel/HeroCarouselStrategy;->MEDIUM_COUNTS:[I
 
-    move v4, v0
+    invoke-static {v10}, Lcom/google/android/material/carousel/CarouselStrategy;->doubleCounts([I)[I
 
-    move v5, v3
+    move-result-object v10
 
-    move v6, v1
+    goto :goto_4
 
-    move v7, v13
+    :cond_6
+    sget-object v10, Lcom/google/android/material/carousel/HeroCarouselStrategy;->MEDIUM_COUNTS:[I
 
-    move-object/from16 v8, v17
+    :goto_4
+    invoke-static/range {v4 .. v12}, Lcom/google/android/material/carousel/Arrangement;->findLowestCostArrangement(FFFF[IF[IF[I)Lcom/google/android/material/carousel/Arrangement;
 
-    move v9, v15
+    move-result-object v8
 
-    move v11, v14
+    invoke-virtual {v8}, Lcom/google/android/material/carousel/Arrangement;->getItemCount()I
 
-    move-object/from16 v12, v19
+    move-result v10
+
+    move-object/from16 v13, p0
+
+    iput v10, v13, Lcom/google/android/material/carousel/HeroCarouselStrategy;->keylineCount:I
+
+    invoke-virtual {v8}, Lcom/google/android/material/carousel/Arrangement;->getItemCount()I
+
+    move-result v10
+
+    invoke-interface/range {p1 .. p1}, Lcom/google/android/material/carousel/Carousel;->getItemCount()I
+
+    move-result v13
+
+    if-le v10, v13, :cond_7
+
+    sget-object v10, Lcom/google/android/material/carousel/HeroCarouselStrategy;->MEDIUM_COUNTS:[I
+
+    move-object v8, v1
 
     invoke-static/range {v4 .. v12}, Lcom/google/android/material/carousel/Arrangement;->findLowestCostArrangement(FFFF[IF[IF[I)Lcom/google/android/material/carousel/Arrangement;
 
-    move-result-object v4
+    move-result-object v8
 
-    move/from16 v1, v16
-
-    goto :goto_6
+    goto :goto_5
 
     :cond_7
-    move/from16 v1, v18
+    move v3, v0
 
-    :goto_6
+    :goto_5
     invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v3
+    move-result-object v0
 
-    invoke-static {v3, v2, v0, v4, v1}, Lcom/google/android/material/carousel/CarouselStrategyHelper;->createKeylineState(Landroid/content/Context;FFLcom/google/android/material/carousel/Arrangement;I)Lcom/google/android/material/carousel/KeylineState;
+    invoke-static {v0, v2, v4, v8, v3}, Lcom/google/android/material/carousel/CarouselStrategyHelper;->createKeylineState(Landroid/content/Context;FFLcom/google/android/material/carousel/Arrangement;I)Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object v0
 
@@ -384,7 +345,7 @@
 
     const/4 v1, 0x1
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_2
 
     iget v0, p0, Lcom/google/android/material/carousel/HeroCarouselStrategy;->keylineCount:I
 
@@ -396,12 +357,12 @@
 
     iget v2, p0, Lcom/google/android/material/carousel/HeroCarouselStrategy;->keylineCount:I
 
-    if-ge v0, v2, :cond_2
+    if-ge v0, v2, :cond_1
 
     :cond_0
     iget v0, p0, Lcom/google/android/material/carousel/HeroCarouselStrategy;->keylineCount:I
 
-    if-lt p2, v0, :cond_1
+    if-lt p2, v0, :cond_2
 
     invoke-interface {p1}, Lcom/google/android/material/carousel/Carousel;->getItemCount()I
 
@@ -409,14 +370,13 @@
 
     iget p0, p0, Lcom/google/android/material/carousel/HeroCarouselStrategy;->keylineCount:I
 
-    if-ge p1, p0, :cond_1
-
-    goto :goto_0
+    if-ge p1, p0, :cond_2
 
     :cond_1
-    const/4 v1, 0x0
+    return v1
 
     :cond_2
-    :goto_0
-    return v1
+    const/4 p0, 0x0
+
+    return p0
 .end method

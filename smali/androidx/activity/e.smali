@@ -30,11 +30,11 @@
 .method public final onStateChanged(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
     .locals 1
 
-    iget-object v0, p0, Landroidx/activity/e;->a:Landroidx/activity/OnBackPressedDispatcher;
+    iget-object v0, p0, Landroidx/activity/e;->b:Landroidx/activity/ComponentActivity;
 
-    iget-object p0, p0, Landroidx/activity/e;->b:Landroidx/activity/ComponentActivity;
+    iget-object p0, p0, Landroidx/activity/e;->a:Landroidx/activity/OnBackPressedDispatcher;
 
-    invoke-static {v0, p0, p1, p2}, Landroidx/activity/ComponentActivity;->Ni(Landroidx/activity/OnBackPressedDispatcher;Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+    invoke-static {p0, v0, p1, p2}, Landroidx/activity/ComponentActivity;->Oi(Landroidx/activity/OnBackPressedDispatcher;Landroidx/activity/ComponentActivity;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
 
     return-void
 .end method

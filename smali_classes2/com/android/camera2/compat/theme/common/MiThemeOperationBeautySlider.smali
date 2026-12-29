@@ -47,7 +47,7 @@
     return-void
 .end method
 
-.method public createFilter(II)Lp2/g$a;
+.method public createFilter(II)Lr2/g$a;
     .locals 0
 
     const/4 p0, 0x0
@@ -87,7 +87,7 @@
     return-object p0
 .end method
 
-.method public getHorizontalZoomView(Landroid/content/Context;)Lcom/android/camera/ui/c;
+.method public getHorizontalZoomView(Landroid/content/Context;)Lcom/android/camera/ui/b;
     .locals 0
 
     const/4 p0, 0x0
@@ -116,9 +116,7 @@
         }
     .end annotation
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 .end method
@@ -179,7 +177,7 @@
     return p0
 .end method
 
-.method public getSliderAdapter(Landroid/content/Context;Ljava/lang/String;Li2/l;)Lcom/android/camera/fragment/manually/adapter/b;
+.method public getSliderAdapter(Landroid/content/Context;Ljava/lang/String;Lk2/p;)Lcom/android/camera/fragment/manually/adapter/b;
     .locals 0
 
     const/4 p0, 0x0
@@ -203,7 +201,7 @@
     return-object p0
 .end method
 
-.method public getVerticalZoomView(Landroid/content/Context;)Lcom/android/camera/ui/c;
+.method public getVerticalZoomView(Landroid/content/Context;)Lcom/android/camera/ui/b;
     .locals 0
 
     const/4 p0, 0x0
@@ -219,7 +217,7 @@
     return-object p0
 .end method
 
-.method public getZoomView(Landroid/content/Context;)Lcom/android/camera/ui/c;
+.method public getZoomView(Landroid/content/Context;)Lcom/android/camera/ui/b;
     .locals 0
 
     const/4 p0, 0x0
@@ -238,14 +236,12 @@
         }
     .end annotation
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 .end method
 
-.method public initSlideFNumberViewPro(Lcom/android/camera/fragment/manually/adapter/b;Lcom/android/camera/ui/c;)V
+.method public initSlideFNumberViewPro(Lcom/android/camera/fragment/manually/adapter/b;Lcom/android/camera/ui/b;)V
     .locals 0
 
     return-void
@@ -257,10 +253,10 @@
         value = {
             "(",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;)",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;"
         }
     .end annotation
@@ -276,10 +272,10 @@
         value = {
             "(",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;)",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;"
         }
     .end annotation

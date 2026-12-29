@@ -102,7 +102,7 @@
 
     invoke-virtual {v3, v8, v9}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
 
-    new-instance v4, Lij/g;
+    new-instance v4, Lmj/g;
 
     invoke-direct {v4}, Ljava/lang/Object;-><init>()V
 
@@ -152,7 +152,7 @@
 
     invoke-virtual {v3, v0, v1}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
 
-    new-instance p1, Lij/g;
+    new-instance p1, Lmj/g;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -179,7 +179,7 @@
 .end method
 
 .method public final b()V
-    .locals 3
+    .locals 4
 
     :try_start_0
     const-string v0, "android.animation.AnimatorSet"
@@ -192,7 +192,9 @@
 
     const/4 v2, 0x0
 
-    invoke-virtual {v0, v1, v2}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v3, v2, [Ljava/lang/Class;
+
+    invoke-virtual {v0, v1, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v0
 
@@ -206,17 +208,11 @@
 
     iget-object v1, p0, Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView$b;->a:Landroid/animation/AnimatorSet;
 
-    invoke-virtual {v0, v1, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v3, v2, [Ljava/lang/Object;
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    invoke-virtual {v0, v1, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_0
-    :goto_0
     iget-object v1, p0, Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView$b;->b:Landroid/animation/AnimatorSet;
 
     invoke-virtual {v1}, Landroid/animation/AnimatorSet;->isRunning()Z
@@ -227,13 +223,17 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView$b;->b:Landroid/animation/AnimatorSet;
 
-    invoke-virtual {v0, p0, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v1, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v0, p0, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     const-string v0, "PhoneActionMenuView"
 
     const-string v1, "reverse: "
@@ -241,7 +241,6 @@
     invoke-static {v0, v1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :cond_1
-    :goto_2
     return-void
 .end method
 
@@ -260,7 +259,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setImportantForAccessibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView$b;->c:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
@@ -273,7 +272,6 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setImportantForAccessibility(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -336,7 +334,7 @@
 
     iget-object p1, p0, Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView$b;->d:Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView;
 
-    iget-object v0, p1, Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView;->f:LNh/a;
+    iget-object v0, p1, Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView;->f:LRh/a;
 
     if-eqz v0, :cond_1
 
@@ -361,7 +359,7 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p1, Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView;->f:LNh/a;
+    iget-object v0, p1, Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView;->f:LRh/a;
 
     invoke-virtual {v0}, Landroid/view/View;->getTranslationY()F
 

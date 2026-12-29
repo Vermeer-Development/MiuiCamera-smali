@@ -321,7 +321,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v0}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -459,7 +459,7 @@
     :goto_0
     monitor-exit v1
 
-    goto :goto_2
+    return-object v0
 
     :goto_1
     monitor-exit v1
@@ -469,7 +469,6 @@
     throw p0
 
     :cond_2
-    :goto_2
     return-object v0
 .end method
 

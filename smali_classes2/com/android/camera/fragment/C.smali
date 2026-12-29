@@ -9,16 +9,16 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic b:Lcom/android/camera/data/data/d;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(ILcom/android/camera/data/data/d;)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera/fragment/C;->a:I
+    iput p1, p0, Lcom/android/camera/fragment/C;->a:I
 
-    iput-object p1, p0, Lcom/android/camera/fragment/C;->b:Ljava/lang/Object;
+    iput-object p2, p0, Lcom/android/camera/fragment/C;->b:Lcom/android/camera/data/data/d;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -28,79 +28,59 @@
 
 # virtual methods
 .method public final test(Ljava/lang/Object;)Z
-    .locals 3
+    .locals 1
 
-    const/4 v0, 0x0
+    iget v0, p0, Lcom/android/camera/fragment/C;->a:I
 
-    const/4 v1, 0x1
+    packed-switch v0, :pswitch_data_0
 
-    iget-object v2, p0, Lcom/android/camera/fragment/C;->b:Ljava/lang/Object;
+    iget-object p0, p0, Lcom/android/camera/fragment/C;->b:Lcom/android/camera/data/data/d;
 
-    iget p0, p0, Lcom/android/camera/fragment/C;->a:I
+    check-cast p1, Lcom/xiaomi/camera/cloudfilter/entity/FilterData;
 
-    packed-switch p0, :pswitch_data_0
-
-    check-cast v2, Lbg/h;
-
-    invoke-virtual {v2, p1}, Lbg/h;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/Boolean;
-
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->Th(Lcom/android/camera/data/data/d;Lcom/xiaomi/camera/cloudfilter/entity/FilterData;)Z
 
     move-result p0
 
     return p0
 
     :pswitch_0
-    check-cast p1, Lcom/android/camera/litegallery/a;
-
-    sget-object p0, Lcom/android/camera/litegallery/GalleryContainerManager;->s:Ljava/lang/String;
-
-    check-cast v2, Lcom/android/camera/litegallery/a;
-
-    if-eq p1, v2, :cond_0
-
-    move v0, v1
-
-    :cond_0
-    return v0
-
-    :pswitch_1
     check-cast p1, Lcom/xiaomi/camera/cloudfilter/entity/FilterData;
 
     invoke-virtual {p1}, Lcom/xiaomi/camera/cloudfilter/entity/FilterData;->getData()Lcom/xiaomi/camera/cloudfilter/entity/CloudFilterItem;
 
-    move-result-object p0
+    move-result-object p1
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/cloudfilter/entity/CloudFilterItem;->getFilterId()I
-
-    move-result p0
-
-    and-int/lit16 p0, p0, 0xfff
-
-    check-cast v2, Lcom/android/camera/data/data/d;
-
-    iget-object p1, v2, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
-
-    invoke-static {p1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    invoke-virtual {p1}, Lcom/xiaomi/camera/cloudfilter/entity/CloudFilterItem;->getFilterId()I
 
     move-result p1
 
     and-int/lit16 p1, p1, 0xfff
 
-    if-ne p0, p1, :cond_1
+    iget-object p0, p0, Lcom/android/camera/fragment/C;->b:Lcom/android/camera/data/data/d;
 
-    move v0, v1
+    iget-object p0, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    :cond_1
-    return v0
+    invoke-static {p0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result p0
+
+    and-int/lit16 p0, p0, 0xfff
+
+    if-ne p1, p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
 
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

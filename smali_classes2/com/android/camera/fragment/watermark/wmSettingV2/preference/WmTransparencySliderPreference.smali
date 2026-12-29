@@ -53,14 +53,14 @@
 # instance fields
 .field public a:Lcom/google/android/material/slider/Slider;
 
-.field public b:LI2/a;
+.field public b:LK2/a;
 
 .field public c:Z
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 1
+    .locals 2
 
     .line 1
     const-string v0, "context"
@@ -69,13 +69,15 @@
 
     const/16 v0, 0xc
 
-    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmTransparencySliderPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    const/4 v1, 0x0
+
+    invoke-direct {p0, p1, p2, v0, v1}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmTransparencySliderPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 2
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .locals 0
 
     and-int/lit8 p3, p3, 0x2
 
@@ -83,18 +85,18 @@
 
     const/4 p2, 0x0
 
-    :cond_0
-    const p3, 0x7f04068e
-
-    const/4 v0, 0x0
-
     .line 2
-    const-string v1, "context"
+    :cond_0
+    const-string p3, "context"
 
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 p3, 0x0
+
+    const p4, 0x7f040690
 
     .line 3
-    invoke-direct {p0, p1, p2, v0, p3}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     const p1, 0x7f0e0318
 
@@ -142,7 +144,7 @@
 
     move-result-object v3
 
-    const v4, 0x7f140f00
+    const v4, 0x7f141068
 
     invoke-virtual {v3, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -186,7 +188,7 @@
 
     move-result-object v2
 
-    const v3, 0x7f140eff
+    const v3, 0x7f141067
 
     invoke-virtual {v2, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -311,9 +313,9 @@
     invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
 
     :cond_4
-    sget-object p1, Lx9/H;->a:Lx9/H;
+    sget-object p1, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {p1}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {p1}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p1
 
@@ -321,11 +323,13 @@
 
     if-eqz p1, :cond_5
 
-    iget-object p1, p1, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {p1}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object p1
 
     if-eqz p1, :cond_5
 
-    invoke-virtual {p1}, Lx9/M;->t()F
+    invoke-virtual {p1}, Ly9/M;->s()F
 
     move-result p1
 
@@ -370,9 +374,9 @@
 
     if-eqz p1, :cond_8
 
-    new-instance v0, LL2/r;
+    new-instance v0, LN2/r;
 
-    invoke-direct {v0, p0}, LL2/r;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmTransparencySliderPreference;)V
+    invoke-direct {v0, p0}, LN2/r;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmTransparencySliderPreference;)V
 
     invoke-virtual {p1, v0}, Lcom/google/android/material/slider/Slider;->addOnChangeListener(Lcom/google/android/material/slider/BaseOnChangeListener;)V
 

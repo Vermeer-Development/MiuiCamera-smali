@@ -31,28 +31,6 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lb0/f;I)V
-    .locals 1
-
-    .line 3
-    invoke-virtual {p2}, Lb0/f;->getItems()Ljava/util/List;
-
-    move-result-object v0
-
-    invoke-virtual {p2, p3}, Lb0/f;->i(I)I
-
-    move-result p2
-
-    invoke-direct {p0, p1, v0, p2}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;-><init>(Landroid/content/Context;Ljava/util/List;I)V
-
-    const/4 p1, 0x1
-
-    .line 4
-    iput-boolean p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;->isClickEnable:Z
-
-    return-void
-.end method
-
 .method public constructor <init>(Landroid/content/Context;Lcom/android/camera/data/data/c;)V
     .locals 0
 
@@ -66,6 +44,28 @@
     const/4 p1, 0x1
 
     .line 2
+    iput-boolean p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;->isClickEnable:Z
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Ld0/f;I)V
+    .locals 1
+
+    .line 3
+    invoke-virtual {p2}, Ld0/f;->getItems()Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-virtual {p2, p3}, Ld0/f;->i(I)I
+
+    move-result p2
+
+    invoke-direct {p0, p1, v0, p2}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;-><init>(Landroid/content/Context;Ljava/util/List;I)V
+
+    const/4 p1, 0x1
+
+    .line 4
     iput-boolean p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;->isClickEnable:Z
 
     return-void

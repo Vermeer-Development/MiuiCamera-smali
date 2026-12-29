@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lwc/b;
+.implements Lyc/b;
 
 
 # instance fields
@@ -30,13 +30,9 @@
 
     invoke-virtual {p0, p0, v0}, Landroid/os/Binder;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
 
-    const-string v0, "invalid null lListener"
-
-    invoke-static {p1, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
-
     iput-object p1, p0, Lcom/xiaomi/continuity/channel/a;->a:Lcom/xiaomi/continuity/channel/ChannelInnerListener;
 
-    invoke-static {}, Lwc/i;->a()Ljava/util/Set;
+    invoke-static {}, Lyc/i;->a()Ljava/util/Set;
 
     move-result-object p1
 

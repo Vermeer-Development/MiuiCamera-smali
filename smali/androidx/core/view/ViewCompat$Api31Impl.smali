@@ -112,7 +112,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/view/View;->setOnReceiveContentListener([Ljava/lang/String;Landroid/view/OnReceiveContentListener;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroidx/core/view/ViewCompat$OnReceiveContentListenerAdapter;
@@ -121,6 +121,5 @@
 
     invoke-virtual {p0, p1, v0}, Landroid/view/View;->setOnReceiveContentListener([Ljava/lang/String;Landroid/view/OnReceiveContentListener;)V
 
-    :goto_0
     return-void
 .end method

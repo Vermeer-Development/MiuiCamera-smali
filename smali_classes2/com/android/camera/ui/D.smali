@@ -36,28 +36,7 @@
 
     iget-object p0, p0, Lcom/android/camera/ui/D;->b:Ljava/lang/Object;
 
-    check-cast p0, Li5/h;
-
-    iget-object p0, p0, Li5/h;->b:Li5/w;
-
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Float;
-
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    move-result p1
-
-    invoke-virtual {p0, p1}, Lh5/d;->n(F)V
-
-    return-void
-
-    :pswitch_0
-    iget-object p0, p0, Lcom/android/camera/ui/D;->b:Ljava/lang/Object;
-
-    check-cast p0, Lh5/a;
+    check-cast p0, Lv2/d;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -71,11 +50,42 @@
 
     move-result p1
 
-    const/high16 v0, 0x43b40000    # 360.0f
+    iget-object p0, p0, Lv2/d;->w:Lcom/airbnb/lottie/LottieAnimationView;
 
-    mul-float/2addr p1, v0
+    const/high16 v0, 0x3f800000    # 1.0f
 
-    iput p1, p0, Lh5/a;->d:F
+    sub-float/2addr v0, p1
+
+    const/high16 p1, 0x437f0000    # 255.0f
+
+    mul-float/2addr v0, p1
+
+    float-to-int p1, v0
+
+    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageAlpha(I)V
+
+    return-void
+
+    :pswitch_0
+    iget-object p0, p0, Lcom/android/camera/ui/D;->b:Ljava/lang/Object;
+
+    check-cast p0, Lk5/c;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    iget-object v0, p0, Lk5/f;->d:Lk5/n;
+
+    invoke-virtual {v0, p1}, Lj5/c;->e(I)V
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -84,7 +94,7 @@
     :pswitch_1
     iget-object p0, p0, Lcom/android/camera/ui/D;->b:Ljava/lang/Object;
 
-    check-cast p0, Lcom/android/camera/ui/D0;
+    check-cast p0, Lcom/android/camera/ui/C0;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -94,11 +104,11 @@
 
     check-cast p1, Landroid/graphics/PointF;
 
-    iget-object v0, p0, Lcom/android/camera/ui/D0;->j:Landroid/widget/TextView;
+    iget-object v0, p0, Lcom/android/camera/ui/C0;->j:Landroid/widget/TextView;
 
-    iget-object v1, p0, Lcom/android/camera/ui/D0;->m:Landroid/content/Context;
+    iget-object v1, p0, Lcom/android/camera/ui/C0;->m:Landroid/content/Context;
 
-    invoke-static {v1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v1
 
@@ -118,7 +128,7 @@
 
     mul-float/2addr v1, p1
 
-    iget p0, p0, Lcom/android/camera/ui/D0;->o:I
+    iget p0, p0, Lcom/android/camera/ui/C0;->o:I
 
     int-to-float p0, p0
 
@@ -137,7 +147,7 @@
 
     check-cast p0, Lcom/android/camera/ui/HorizontalScopeZoomView;
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->i0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->h0:Z
 
     if-eqz v0, :cond_1
 
@@ -158,7 +168,7 @@
     goto :goto_1
 
     :cond_1
-    iget-boolean v0, p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->j0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->i0:Z
 
     if-eqz v0, :cond_2
 

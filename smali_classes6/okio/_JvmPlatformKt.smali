@@ -23,7 +23,7 @@
         "Lkotlin/Function0;",
         "action",
         "withLock",
-        "(Ljava/util/concurrent/locks/ReentrantLock;Lzf/a;)Ljava/lang/Object;",
+        "(Ljava/util/concurrent/locks/ReentrantLock;LCf/a;)Ljava/lang/Object;",
         "Ljava/lang/ArrayIndexOutOfBoundsException;",
         "ArrayIndexOutOfBoundsException",
         "Ljava/io/Closeable;",
@@ -57,7 +57,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object v0, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object v0, LTg/a;->b:Ljava/nio/charset/Charset;
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
 
@@ -89,14 +89,14 @@
 
     new-instance v0, Ljava/lang/String;
 
-    sget-object v1, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object v1, LTg/a;->b:Ljava/nio/charset/Charset;
 
     invoke-direct {v0, p0, v1}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
 
     return-object v0
 .end method
 
-.method public static final withLock(Ljava/util/concurrent/locks/ReentrantLock;Lzf/a;)Ljava/lang/Object;
+.method public static final withLock(Ljava/util/concurrent/locks/ReentrantLock;LCf/a;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -104,7 +104,7 @@
             "Ljava/lang/Object;",
             ">(",
             "Ljava/util/concurrent/locks/ReentrantLock;",
-            "Lzf/a<",
+            "LCf/a<",
             "+TT;>;)TT;"
         }
     .end annotation
@@ -120,7 +120,7 @@
     invoke-interface {p0}, Ljava/util/concurrent/locks/Lock;->lock()V
 
     :try_start_0
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p1
     :try_end_0

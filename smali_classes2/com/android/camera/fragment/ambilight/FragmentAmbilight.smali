@@ -3,8 +3,8 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/f;
-.implements LV3/g1;
+.implements LX3/f;
+.implements LX3/g1;
 
 
 # instance fields
@@ -20,7 +20,7 @@
 
 .field public f:I
 
-.field public g:Lb0/f;
+.field public g:Ld0/f;
 
 .field public h:Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;
 
@@ -56,7 +56,34 @@
 
 
 # virtual methods
-.method public final Cc()V
+.method public final B5(Ljava/lang/String;)V
+    .locals 2
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    iget-object v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->k:Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->k:Landroid/widget/TextView;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_0
+    iget-object p0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->k:Landroid/widget/TextView;
+
+    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    return-void
+.end method
+
+.method public final Ec()V
     .locals 3
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->j:Z
@@ -72,15 +99,15 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LV3/e;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/e;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/V0;
+    new-instance v1, LC/I1;
 
-    const/4 v2, 0x7
+    const/16 v2, 0xa
 
-    invoke-direct {v1, p0, v2}, LA/V0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/I1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -89,7 +116,7 @@
     return-void
 .end method
 
-.method public final Df(ILandroid/view/View;)V
+.method public final Ef(ILandroid/view/View;)V
     .locals 6
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/AbstractFragment;->isEnableClick()Z
@@ -98,46 +125,45 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     iget v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->d:I
 
-    if-ne v0, p1, :cond_2
+    if-ne v0, p1, :cond_1
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->i:Z
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
-    if-eqz p2, :cond_2
+    if-eqz p2, :cond_1
 
-    sget-object p1, LA/t2;->f:LA/t2;
+    sget-object p1, LC/a2;->f:LC/a2;
 
-    iget-boolean p1, p1, LA/t2;->d:Z
+    iget-boolean p1, p1, LC/a2;->d:Z
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_3
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
 
     move-result p0
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_3
 
     const p0, 0x8000
 
     invoke-virtual {p2, p0}, Landroid/view/View;->sendAccessibilityEvent(I)V
 
-    :cond_1
     return-void
 
-    :cond_2
+    :cond_1
     iget-object p2, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
     const-string v0, "onItemSelected: index = "
 
     const-string v1, ", mCurrentMode = "
 
-    invoke-static {p1, v0, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -149,13 +175,13 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    iget v2, v1, Le0/o;->s:I
+    iget v2, v1, Lg0/s;->s:I
 
-    invoke-virtual {v1, v2}, Le0/o;->B(I)I
+    invoke-virtual {v1, v2}, Lg0/s;->B(I)I
 
     move-result v1
 
@@ -170,9 +196,9 @@
     const/4 p2, 0x0
 
     :try_start_0
-    iget-object v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Lb0/f;
+    iget-object v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Ld0/f;
 
-    invoke-virtual {v0}, Lb0/f;->getItems()Ljava/util/List;
+    invoke-virtual {v0}, Ld0/f;->getItems()Ljava/util/List;
 
     move-result-object v0
 
@@ -184,19 +210,19 @@
 
     iget-object v0, v0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Lb0/f;
+    iget-object v1, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Ld0/f;
 
     iget v2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {v1, v2}, Lb0/f;->j(I)I
+    invoke-virtual {v1, v2}, Ld0/f;->j(I)I
 
     move-result v1
 
-    iget-object v2, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Lb0/f;
+    iget-object v2, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Ld0/f;
 
     iget v3, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {v2}, Lb0/f;->getItems()Ljava/util/List;
+    invoke-virtual {v2}, Ld0/f;->getItems()Ljava/util/List;
 
     move-result-object v4
 
@@ -204,17 +230,17 @@
 
     move-result v4
 
-    if-lt p1, v4, :cond_3
+    if-lt p1, v4, :cond_2
 
     move v4, p2
 
     goto :goto_0
 
-    :cond_3
+    :cond_2
     move v4, p1
 
     :goto_0
-    invoke-virtual {v2}, Lb0/f;->getItems()Ljava/util/List;
+    invoke-virtual {v2}, Ld0/f;->getItems()Ljava/util/List;
 
     move-result-object v5
 
@@ -246,25 +272,25 @@
 
     iput v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->m:I
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Ff(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Gf(I)V
 
-    invoke-static {}, LV3/e;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/e;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LT1/b;
+    new-instance v0, LR/a;
 
-    const/4 v2, 0x0
+    const/4 v2, 0x1
 
-    invoke-direct {v0, p0, v1, v2}, LT1/b;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v0, p0, v1, v2}, LR/a;-><init>(Ljava/lang/Object;II)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Cc()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Ec()V
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p1
@@ -291,11 +317,12 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
+    :cond_3
     :goto_1
     return-void
 .end method
 
-.method public final Ff(I)V
+.method public final Gf(I)V
     .locals 5
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -308,10 +335,10 @@
 
     if-ne p1, v1, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v1
 
@@ -361,21 +388,21 @@
 
     iput p1, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->d:I
 
-    const v2, 0x7f1407a2
+    const v2, 0x7f14086c
 
     if-le v1, v0, :cond_6
 
-    sget-object v1, LA/t2;->f:LA/t2;
+    sget-object v1, LC/a2;->f:LC/a2;
 
-    iget-boolean v1, v1, LA/t2;->d:Z
-
-    if-eqz v1, :cond_5
-
-    iget-object v1, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Lb0/f;
+    iget-boolean v1, v1, LC/a2;->d:Z
 
     if-eqz v1, :cond_5
 
-    invoke-virtual {v1}, Lb0/f;->getItems()Ljava/util/List;
+    iget-object v1, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Ld0/f;
+
+    if-eqz v1, :cond_5
+
+    invoke-virtual {v1}, Ld0/f;->getItems()Ljava/util/List;
 
     move-result-object v1
 
@@ -429,11 +456,11 @@
 
     if-le v1, v0, :cond_a
 
-    iget-object v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Lb0/f;
+    iget-object v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Ld0/f;
 
     if-eqz v0, :cond_9
 
-    invoke-virtual {v0}, Lb0/f;->getItems()Ljava/util/List;
+    invoke-virtual {v0}, Ld0/f;->getItems()Ljava/util/List;
 
     move-result-object v0
 
@@ -477,9 +504,9 @@
 
     invoke-static {v3, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    sget-object v1, LA/t2;->f:LA/t2;
+    sget-object v1, LC/a2;->f:LC/a2;
 
-    iget-boolean v3, v1, LA/t2;->d:Z
+    iget-boolean v3, v1, LC/a2;->d:Z
 
     if-eqz v3, :cond_9
 
@@ -522,7 +549,7 @@
 
     invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const v0, 0x7f140102
+    const v0, 0x7f140105
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -536,15 +563,15 @@
 
     invoke-virtual {v3, v0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    iget-boolean v0, v1, LA/t2;->d:Z
+    iget-boolean v0, v1, LC/a2;->d:Z
 
     if-eqz v0, :cond_9
 
-    new-instance v0, LIi/k;
+    new-instance v0, LCb/a;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, v1, p0, v3}, LIi/k;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p0, v3}, LCb/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const-wide/16 v1, 0x64
 
@@ -565,33 +592,39 @@
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->scrollIfNeed(I)Z
 
     :cond_b
+    :goto_3
     return-void
 .end method
 
-.method public final Qc()V
+.method public final Sc()V
     .locals 2
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     const/16 v1, 0xbb
 
-    if-eq v0, v1, :cond_0
+    if-eq v0, v1, :cond_1
 
     const/16 v1, 0xbf
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Cc()V
+    return-void
 
     :cond_1
+    :goto_0
+    invoke-virtual {p0}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Ec()V
+
     return-void
 .end method
 
-.method public final configFragmentData(LT/b;)V
+.method public final configFragmentData(LV/b;)V
     .locals 2
 
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/4 p0, 0x0
 
@@ -599,53 +632,53 @@
 
     const/4 v1, 0x4
 
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
 
     const/4 v0, 0x6
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/4 v0, 0x2
 
     new-array p0, p0, [I
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
 
-.method public final constructConfigItem()LT/a;
+.method public final constructConfigItem()LV/a;
     .locals 1
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LT/a$a;
+    new-instance p0, LV/a$a;
 
-    invoke-direct {p0}, LT/a$a;-><init>()V
+    invoke-direct {p0}, LV/a$a;-><init>()V
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, LT/a$a;->a:Z
+    iput-boolean v0, p0, LV/a$a;->a:Z
 
-    iput-boolean v0, p0, LT/a$a;->b:Z
+    iput-boolean v0, p0, LV/a$a;->b:Z
 
-    iput-boolean v0, p0, LT/a$a;->c:Z
+    iput-boolean v0, p0, LV/a$a;->c:Z
 
     const/4 v0, 0x0
 
-    iput v0, p0, LT/a$a;->e:I
+    iput v0, p0, LV/a$a;->e:I
 
     const/16 v0, 0x8
 
-    iput v0, p0, LT/a$a;->f:I
+    iput v0, p0, LV/a$a;->f:I
 
     const/16 v0, 0xa
 
-    iput v0, p0, LT/a$a;->d:I
+    iput v0, p0, LV/a$a;->d:I
 
-    invoke-virtual {p0}, LT/a$a;->a()LT/a;
+    invoke-virtual {p0}, LV/a$a;->a()LV/a;
 
     move-result-object p0
 
@@ -785,32 +818,32 @@
 
     if-ne v1, v2, :cond_0
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v1
 
-    const-class v2, Lb0/f;
+    const-class v2, Ld0/f;
 
     :goto_0
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lb0/f;
+    check-cast v1, Ld0/f;
 
     goto :goto_1
 
     :cond_0
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v1
 
-    const-class v2, Lb0/J;
+    const-class v2, Ld0/I;
 
     goto :goto_0
 
     :goto_1
-    iput-object v1, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Lb0/f;
+    iput-object v1, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Ld0/f;
 
     const v1, 0x7f0b008d
 
@@ -824,19 +857,19 @@
 
     new-instance p1, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Lb0/f;
+    iget-object v1, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->g:Ld0/f;
 
     iget v2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-direct {p1, v0, v1, v2}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;-><init>(Landroid/content/Context;Lb0/f;I)V
+    invoke-direct {p1, v0, v1, v2}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;-><init>(Landroid/content/Context;Ld0/f;I)V
 
     iput-object p1, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->h:Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;
 
-    new-instance v1, LA/q3;
+    new-instance v1, LAc/m;
 
     const/4 v2, 0x2
 
-    invoke-direct {v1, p0, v2}, LA/q3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LAc/m;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v1}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->setOnItemSelectListener(Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;)V
 
@@ -893,12 +926,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -920,7 +952,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Cc()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Ec()V
 
     :cond_1
     :goto_0
@@ -957,15 +989,15 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    invoke-static {}, LV3/e;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/e;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/y1;
+    new-instance v1, LA2/q;
 
-    const/16 v2, 0xe
+    const/16 v2, 0x1b
 
-    invoke-direct {v1, v2}, LA/y1;-><init>(I)V
+    invoke-direct {v1, v2}, LA2/q;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -988,8 +1020,6 @@
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->b:Landroid/widget/LinearLayout;
-
-    const/4 v1, 0x0
 
     if-eqz v0, :cond_3
 
@@ -1019,20 +1049,20 @@
 
     if-eqz v0, :cond_2
 
-    return v1
+    goto :goto_0
 
     :cond_2
-    invoke-virtual {p0}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Cc()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Ec()V
 
-    invoke-static {}, LV3/e;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/e;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/E;
+    new-instance v1, LB2/n;
 
-    const/16 v2, 0x11
+    const/16 v2, 0x18
 
-    invoke-direct {v1, v2}, LA/E;-><init>(I)V
+    invoke-direct {v1, v2}, LB2/n;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1044,7 +1074,7 @@
 
     const-string v3, "click"
 
-    invoke-static {v2, v0, v3, v1}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v0, v3, v1}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->onBackEvent(I)Z
 
@@ -1054,7 +1084,9 @@
 
     :cond_3
     :goto_0
-    return v1
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public final onRecordingPrepare()V
@@ -1082,7 +1114,7 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->b:Landroid/widget/LinearLayout;
 
-    invoke-static {v1}, LO/a;->d(Landroid/view/View;)V
+    invoke-static {v1}, LQ/a;->d(Landroid/view/View;)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->e:Landroid/widget/LinearLayout;
 
@@ -1168,87 +1200,87 @@
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p1
 
-    const-class p2, Lb0/f;
+    const-class p2, Ld0/f;
 
-    invoke-virtual {p1, p2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lb0/f;
+    check-cast p1, Ld0/f;
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object p2
-
-    const-class p3, Lb0/J;
-
-    invoke-virtual {p2, p3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p2
 
-    check-cast p2, Lb0/J;
+    const-class p3, Ld0/I;
+
+    invoke-virtual {p2, p3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Ld0/I;
 
     iget p3, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     if-ne p3, v0, :cond_3
 
-    invoke-virtual {p1, p3}, Lb0/f;->i(I)I
+    invoke-virtual {p1, p3}, Ld0/f;->i(I)I
 
     move-result p1
 
     goto :goto_0
 
     :cond_3
-    invoke-virtual {p2, p3}, Lb0/f;->i(I)I
+    invoke-virtual {p2, p3}, Ld0/f;->i(I)I
 
     move-result p1
 
     :goto_0
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Ff(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Gf(I)V
 
     const/4 p2, 0x0
 
-    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Df(ILandroid/view/View;)V
+    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->Ef(ILandroid/view/View;)V
 
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LU3/f;)V
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    const-class v0, LV3/f;
+    const-class v0, LX3/f;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
-    const-class v0, LV3/g1;
+    const-class v0, LX3/g1;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LU3/f;)V
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    const-class v0, LV3/f;
+    const-class v0, LX3/f;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
-    const-class v0, LV3/g1;
+    const-class v0, LX3/g1;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -1282,7 +1314,7 @@
 
     invoke-virtual {p2, v0}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result p2
 
@@ -1362,7 +1394,7 @@
 
     invoke-virtual {p2, v0}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result p2
 
@@ -1446,7 +1478,7 @@
 
     check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result p2
 
@@ -1456,13 +1488,13 @@
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    invoke-static {}, Ls0/b;->v()I
+    invoke-static {}, Lu0/b;->v()I
 
     move-result p2
 
     invoke-virtual {p1, p2}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
 
-    invoke-static {}, Ls0/b;->u()I
+    invoke-static {}, Lu0/b;->u()I
 
     move-result p2
 
@@ -1486,7 +1518,7 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    sget-boolean p2, Ls0/e;->n:Z
+    sget-boolean p2, Lu0/d;->n:Z
 
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
@@ -1641,33 +1673,6 @@
     mul-int/lit8 p0, p0, 0x4
 
     iput p0, p1, Landroid/view/ViewGroup$LayoutParams;->height:I
-
-    return-void
-.end method
-
-.method public final y5(Ljava/lang/String;)V
-    .locals 2
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    iget-object v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->k:Landroid/widget/TextView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->k:Landroid/widget/TextView;
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    :cond_0
-    iget-object p0, p0, Lcom/android/camera/fragment/ambilight/FragmentAmbilight;->k:Landroid/widget/TextView;
-
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     return-void
 .end method

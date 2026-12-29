@@ -60,11 +60,11 @@
 
     iget-object p0, p0, Lcom/android/camera/litegallery/FragmentGallery2$initView$2;->n:Lcom/android/camera/litegallery/FragmentGallery2;
 
-    invoke-virtual {p0}, Lcom/android/camera/litegallery/FragmentGallery2;->Pd()I
+    invoke-virtual {p0}, Lcom/android/camera/litegallery/FragmentGallery2;->Rd()I
 
     move-result p1
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/litegallery/FragmentGallery2;->oe(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/litegallery/FragmentGallery2;->se(I)V
 
     return-void
 .end method

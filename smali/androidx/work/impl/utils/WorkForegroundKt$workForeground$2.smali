@@ -1,14 +1,14 @@
 .class final Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/work/impl/utils/WorkForegroundKt;->workForeground(Landroid/content/Context;Landroidx/work/impl/model/WorkSpec;Landroidx/work/ListenableWorker;Landroidx/work/ForegroundUpdater;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lof/e;)Ljava/lang/Object;
+    value = Landroidx/work/impl/utils/WorkForegroundKt;->workForeground(Landroid/content/Context;Landroidx/work/impl/model/WorkSpec;Landroidx/work/ListenableWorker;Landroidx/work/ForegroundUpdater;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,10 +18,10 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/p<",
-        "LSg/E;",
-        "Lof/e<",
+        "Ltf/i;",
+        "LCf/p<",
+        "LVg/E;",
+        "Lrf/e<",
         "-",
         "Ljava/lang/Void;",
         ">;",
@@ -35,11 +35,11 @@
         "\u0000\u000c\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0010\u0003\u001a\n \u0002*\u0004\u0018\u00010\u00010\u0001*\u00020\u0000H\u008a@\u00a2\u0006\u0004\u0008\u0003\u0010\u0004"
     }
     d2 = {
-        "LSg/E;",
+        "LVg/E;",
         "Ljava/lang/Void;",
         "kotlin.jvm.PlatformType",
         "<anonymous>",
-        "(LSg/E;)Ljava/lang/Void;"
+        "(LVg/E;)Ljava/lang/Void;"
     }
     k = 0x3
     mv = {
@@ -49,7 +49,7 @@
     }
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.work.impl.utils.WorkForegroundKt$workForeground$2"
     f = "WorkForeground.kt"
     l = {
@@ -73,7 +73,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/work/ListenableWorker;Landroidx/work/impl/model/WorkSpec;Landroidx/work/ForegroundUpdater;Landroid/content/Context;Lof/e;)V
+.method public constructor <init>(Landroidx/work/ListenableWorker;Landroidx/work/impl/model/WorkSpec;Landroidx/work/ForegroundUpdater;Landroid/content/Context;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -82,7 +82,7 @@
             "Landroidx/work/impl/model/WorkSpec;",
             "Landroidx/work/ForegroundUpdater;",
             "Landroid/content/Context;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;",
             ">;)V"
@@ -99,28 +99,28 @@
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p5}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, p1, p5}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lof/e;)Lof/e;
+.method public final create(Ljava/lang/Object;Lrf/e;)Lrf/e;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lof/e<",
+            "Lrf/e<",
             "*>;)",
-            "Lof/e<",
-            "Lkf/A;",
+            "Lrf/e<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 
-    new-instance p1, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;
+    new-instance v0, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;
 
     iget-object v1, p0, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;->$worker:Landroidx/work/ListenableWorker;
 
@@ -130,22 +130,20 @@
 
     iget-object v4, p0, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;->$context:Landroid/content/Context;
 
-    move-object v0, p1
-
     move-object v5, p2
 
-    invoke-direct/range {v0 .. v5}, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;-><init>(Landroidx/work/ListenableWorker;Landroidx/work/impl/model/WorkSpec;Landroidx/work/ForegroundUpdater;Landroid/content/Context;Lof/e;)V
+    invoke-direct/range {v0 .. v5}, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;-><init>(Landroidx/work/ListenableWorker;Landroidx/work/impl/model/WorkSpec;Landroidx/work/ForegroundUpdater;Landroid/content/Context;Lrf/e;)V
 
-    return-object p1
+    return-object v0
 .end method
 
-.method public final invoke(LSg/E;Lof/e;)Ljava/lang/Object;
+.method public final invoke(LVg/E;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LSg/E;",
-            "Lof/e<",
+            "LVg/E;",
+            "Lrf/e<",
             "-",
             "Ljava/lang/Void;",
             ">;)",
@@ -154,13 +152,13 @@
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;->create(Ljava/lang/Object;Lof/e;)Lof/e;
+    invoke-virtual {p0, p1, p2}, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;->create(Ljava/lang/Object;Lrf/e;)Lrf/e;
 
     move-result-object p0
 
     check-cast p0, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -173,11 +171,11 @@
     .locals 0
 
     .line 2
-    check-cast p1, LSg/E;
+    check-cast p1, LVg/E;
 
-    check-cast p2, Lof/e;
+    check-cast p2, Lrf/e;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;->invoke(LSg/E;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;->invoke(LVg/E;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -187,7 +185,7 @@
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 7
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v1, p0, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;->label:I
 
@@ -201,9 +199,9 @@
 
     if-ne v1, v2, :cond_0
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-object p1
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -215,12 +213,12 @@
     throw p0
 
     :cond_1
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_0
 
     :cond_2
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object p1, p0, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;->$worker:Landroidx/work/ListenableWorker;
 
@@ -236,13 +234,13 @@
 
     iput v3, p0, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;->label:I
 
-    invoke-static {p1, v1, p0}, Landroidx/work/impl/WorkerWrapperKt;->awaitWithin(Lcom/google/common/util/concurrent/ListenableFuture;Landroidx/work/ListenableWorker;Lof/e;)Ljava/lang/Object;
+    invoke-static {p1, v1, p0}, Landroidx/work/impl/WorkerWrapperKt;->awaitWithin(Lcom/google/common/util/concurrent/ListenableFuture;Landroidx/work/ListenableWorker;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p1
 
     if-ne p1, v0, :cond_3
 
-    return-object v0
+    goto :goto_1
 
     :cond_3
     :goto_0
@@ -296,17 +294,17 @@
 
     iput v2, p0, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;->label:I
 
-    invoke-static {p1, p0}, Landroidx/concurrent/futures/ListenableFutureKt;->await(Lcom/google/common/util/concurrent/ListenableFuture;Lof/e;)Ljava/lang/Object;
+    invoke-static {p1, p0}, Landroidx/concurrent/futures/ListenableFutureKt;->await(Lcom/google/common/util/concurrent/ListenableFuture;Lrf/e;)Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
 
-    if-ne p1, v0, :cond_4
+    if-ne p0, v0, :cond_4
 
+    :goto_1
     return-object v0
 
     :cond_4
-    :goto_1
-    return-object p1
+    return-object p0
 
     :cond_5
     new-instance p1, Ljava/lang/StringBuilder;
@@ -321,7 +319,7 @@
 
     const-string v0, ") but did not provide ForegroundInfo"
 
-    invoke-static {p1, p0, v0}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, v0}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

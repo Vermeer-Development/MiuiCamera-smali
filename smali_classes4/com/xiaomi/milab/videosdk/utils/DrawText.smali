@@ -1013,286 +1013,284 @@
 
     move-result-object v4
 
-    new-instance v11, Landroid/graphics/Canvas;
+    new-instance v5, Landroid/graphics/Canvas;
 
-    invoke-direct {v11, v4}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
+    invoke-direct {v5, v4}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
 
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
-    invoke-virtual {v11, v5, v5, v5, v5}, Landroid/graphics/Canvas;->drawARGB(IIII)V
+    invoke-virtual {v5, v6, v6, v6, v6}, Landroid/graphics/Canvas;->drawARGB(IIII)V
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v12
+    move-result-wide v11
 
-    iget-object v5, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mTextAnimList:Ljava/util/ArrayList;
+    iget-object v6, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mTextAnimList:Ljava/util/ArrayList;
 
-    invoke-virtual {v5}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v6}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    move-result-object v14
+    move-result-object v13
 
     :goto_0
-    invoke-interface {v14}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v13}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v5
+    move-result v6
 
-    if-eqz v5, :cond_f
+    if-eqz v6, :cond_f
 
-    invoke-interface {v14}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;
-
-    iget-object v6, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mAnimPropertiesMap:Ljava/util/Map;
-
-    invoke-interface {v6, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v13}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v6
 
-    check-cast v6, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;
+    check-cast v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;
 
-    long-to-int v7, v2
+    iget-object v7, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mAnimPropertiesMap:Ljava/util/Map;
 
-    const-string v8, "alpha"
+    invoke-interface {v7, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v6, v8, v1, v7}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetInt(Ljava/lang/String;II)I
+    move-result-object v7
 
-    move-result v8
+    check-cast v7, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;
 
-    const/16 v9, 0xff
+    long-to-int v8, v2
 
-    if-le v8, v9, :cond_0
+    const-string v9, "alpha"
 
-    move v8, v9
+    invoke-virtual {v7, v9, v1, v8}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetInt(Ljava/lang/String;II)I
+
+    move-result v9
+
+    const/16 v10, 0xff
+
+    if-le v9, v10, :cond_0
+
+    move v9, v10
 
     :cond_0
-    sget-object v9, Lcom/xiaomi/milab/videosdk/utils/DrawText$1;->$SwitchMap$com$xiaomi$milab$videosdk$utils$TextAnim$Type:[I
+    sget-object v10, Lcom/xiaomi/milab/videosdk/utils/DrawText$1;->$SwitchMap$com$xiaomi$milab$videosdk$utils$TextAnim$Type:[I
 
-    iget v10, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->type:I
+    iget v14, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->type:I
 
-    invoke-static {v10}, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;->valueOf(I)Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;
+    invoke-static {v14}, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;->valueOf(I)Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;
 
-    move-result-object v10
+    move-result-object v14
 
-    invoke-virtual {v10}, Ljava/lang/Enum;->ordinal()I
+    invoke-virtual {v14}, Ljava/lang/Enum;->ordinal()I
 
-    move-result v10
+    move-result v14
 
-    aget v9, v9, v10
+    aget v10, v10, v14
 
-    const-string v10, "transY"
+    const-string v14, "transY"
 
     const/4 v15, 0x1
 
-    move-object/from16 v16, v14
+    move-object/from16 v16, v4
 
-    const-string v14, "transX"
+    const-string v4, "transX"
 
     const/high16 v17, 0x40000000    # 2.0f
 
-    if-eq v9, v15, :cond_7
+    if-eq v10, v15, :cond_7
 
     const/4 v15, 0x2
 
-    if-eq v9, v15, :cond_6
+    if-eq v10, v15, :cond_6
 
     const/4 v15, 0x3
 
-    move-object/from16 v19, v4
+    move-object/from16 v19, v13
 
-    const/4 v4, 0x0
+    const/4 v13, 0x0
 
-    if-eq v9, v15, :cond_4
+    if-eq v10, v15, :cond_4
 
-    const/4 v6, 0x4
+    const/4 v4, 0x4
 
-    if-eq v9, v6, :cond_2
+    if-eq v10, v4, :cond_2
 
     const/4 v4, 0x5
 
-    if-eq v9, v4, :cond_1
+    if-eq v10, v4, :cond_1
 
     :goto_1
-    move-object v5, v11
+    move-wide/from16 v26, v11
 
-    move-wide/from16 v20, v12
-
-    goto/16 :goto_7
+    goto/16 :goto_6
 
     :cond_1
     iget-object v4, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mPaintMap:Ljava/util/Map;
 
-    invoke-interface {v4, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v4, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
     check-cast v4, Landroid/graphics/Paint;
 
-    iget-object v6, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mBitmapMap:Ljava/util/HashMap;
-
-    invoke-virtual {v6, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v6
-
-    check-cast v6, Landroid/graphics/Bitmap;
-
-    invoke-virtual {v6}, Landroid/graphics/Bitmap;->getWidth()I
-
-    move-result v6
-
-    int-to-float v6, v6
-
     iget-object v7, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mBitmapMap:Ljava/util/HashMap;
 
-    invoke-virtual {v7, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v7, v6}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v7
 
     check-cast v7, Landroid/graphics/Bitmap;
 
-    invoke-virtual {v7}, Landroid/graphics/Bitmap;->getHeight()I
+    invoke-virtual {v7}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v7
 
     int-to-float v7, v7
 
-    iget v9, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->centerPointX:F
+    iget-object v8, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mBitmapMap:Ljava/util/HashMap;
 
-    div-float v6, v6, v17
+    invoke-virtual {v8, v6}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    sub-float/2addr v9, v6
+    move-result-object v8
 
-    iget v6, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->centerPointY:F
+    check-cast v8, Landroid/graphics/Bitmap;
+
+    invoke-virtual {v8}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v8
+
+    int-to-float v8, v8
+
+    iget v10, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->centerPointX:F
 
     div-float v7, v7, v17
 
-    sub-float/2addr v6, v7
+    sub-float/2addr v10, v7
 
-    invoke-virtual {v4, v8}, Landroid/graphics/Paint;->setAlpha(I)V
+    iget v7, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->centerPointY:F
 
-    iget-object v7, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
+    div-float v8, v8, v17
 
-    invoke-interface {v7, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    sub-float/2addr v7, v8
+
+    invoke-virtual {v4, v9}, Landroid/graphics/Paint;->setAlpha(I)V
+
+    iget-object v8, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
+
+    invoke-interface {v8, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, Landroid/graphics/Matrix;
+
+    invoke-virtual {v8}, Landroid/graphics/Matrix;->reset()V
+
+    iget-object v8, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
+
+    invoke-interface {v8, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, Landroid/graphics/Matrix;
+
+    iget v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posX:F
+
+    add-float/2addr v9, v10
+
+    iget v13, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
+
+    add-float/2addr v13, v7
+
+    invoke-virtual {v8, v9, v13}, Landroid/graphics/Matrix;->postTranslate(FF)Z
+
+    iget-object v8, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
+
+    invoke-interface {v8, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, Landroid/graphics/Matrix;
+
+    iget-object v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->scale:Ljava/lang/String;
+
+    invoke-static {v9}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
+
+    move-result v9
+
+    iget-object v13, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->scale:Ljava/lang/String;
+
+    invoke-static {v13}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
+
+    move-result v13
+
+    iget v14, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posX:F
+
+    add-float/2addr v14, v10
+
+    iget v15, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
+
+    add-float/2addr v15, v7
+
+    invoke-virtual {v8, v9, v13, v14, v15}, Landroid/graphics/Matrix;->postScale(FFFF)Z
+
+    iget-object v8, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
+
+    invoke-interface {v8, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, Landroid/graphics/Matrix;
+
+    iget-object v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->rotate:Ljava/lang/String;
+
+    invoke-static {v9}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
+
+    move-result v9
+
+    iget v13, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posX:F
+
+    add-float/2addr v13, v10
+
+    iget v10, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
+
+    add-float/2addr v10, v7
+
+    invoke-virtual {v8, v9, v13, v10}, Landroid/graphics/Matrix;->postRotate(FFF)Z
+
+    iget-object v7, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mBitmapMap:Ljava/util/HashMap;
+
+    invoke-virtual {v7, v6}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v7
 
-    check-cast v7, Landroid/graphics/Matrix;
+    check-cast v7, Landroid/graphics/Bitmap;
 
-    invoke-virtual {v7}, Landroid/graphics/Matrix;->reset()V
+    iget-object v8, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
 
-    iget-object v7, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
-
-    invoke-interface {v7, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v7
-
-    check-cast v7, Landroid/graphics/Matrix;
-
-    iget v8, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posX:F
-
-    add-float/2addr v8, v9
-
-    iget v10, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
-
-    add-float/2addr v10, v6
-
-    invoke-virtual {v7, v8, v10}, Landroid/graphics/Matrix;->postTranslate(FF)Z
-
-    iget-object v7, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
-
-    invoke-interface {v7, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v7
-
-    check-cast v7, Landroid/graphics/Matrix;
-
-    iget-object v8, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->scale:Ljava/lang/String;
-
-    invoke-static {v8}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
-
-    move-result v8
-
-    iget-object v10, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->scale:Ljava/lang/String;
-
-    invoke-static {v10}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
-
-    move-result v10
-
-    iget v14, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posX:F
-
-    add-float/2addr v14, v9
-
-    iget v15, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
-
-    add-float/2addr v15, v6
-
-    invoke-virtual {v7, v8, v10, v14, v15}, Landroid/graphics/Matrix;->postScale(FFFF)Z
-
-    iget-object v7, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
-
-    invoke-interface {v7, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v7
-
-    check-cast v7, Landroid/graphics/Matrix;
-
-    iget-object v8, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->rotate:Ljava/lang/String;
-
-    invoke-static {v8}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
-
-    move-result v8
-
-    iget v10, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posX:F
-
-    add-float/2addr v10, v9
-
-    iget v9, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
-
-    add-float/2addr v9, v6
-
-    invoke-virtual {v7, v8, v10, v9}, Landroid/graphics/Matrix;->postRotate(FFF)Z
-
-    iget-object v6, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mBitmapMap:Ljava/util/HashMap;
-
-    invoke-virtual {v6, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v8, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v6
 
-    check-cast v6, Landroid/graphics/Bitmap;
+    check-cast v6, Landroid/graphics/Matrix;
 
-    iget-object v7, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
-
-    invoke-interface {v7, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Landroid/graphics/Matrix;
-
-    invoke-virtual {v11, v6, v5, v4}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Matrix;Landroid/graphics/Paint;)V
+    invoke-virtual {v5, v7, v6, v4}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Matrix;Landroid/graphics/Paint;)V
 
     goto/16 :goto_1
 
     :cond_2
-    iget-object v6, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mPaintMap:Ljava/util/Map;
+    iget-object v4, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mPaintMap:Ljava/util/Map;
 
-    invoke-interface {v6, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v4, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v4
 
-    check-cast v6, Landroid/graphics/Paint;
+    check-cast v4, Landroid/graphics/Paint;
 
-    invoke-virtual {v6}, Landroid/graphics/Paint;->reset()V
+    invoke-virtual {v4}, Landroid/graphics/Paint;->reset()V
 
     sget-object v7, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
-    invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    invoke-virtual {v4, v7}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
     const/4 v7, 0x1
 
-    invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setAntiAlias(Z)V
+    invoke-virtual {v4, v7}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
-    iget-object v7, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->color:Ljava/lang/String;
+    iget-object v7, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->color:Ljava/lang/String;
 
     if-eqz v7, :cond_3
 
@@ -1300,120 +1298,122 @@
 
     move-result v7
 
-    invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v4, v7}, Landroid/graphics/Paint;->setColor(I)V
 
     :cond_3
-    iget v7, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->textSize:F
+    iget v7, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->textSize:F
 
-    invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+    invoke-virtual {v4, v7}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    invoke-virtual {v6, v8}, Landroid/graphics/Paint;->setAlpha(I)V
+    invoke-virtual {v4, v9}, Landroid/graphics/Paint;->setAlpha(I)V
 
-    iget-boolean v7, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->thrutext:Z
+    iget-boolean v7, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->thrutext:Z
 
-    invoke-virtual {v6, v7}, Landroid/graphics/Paint;->setStrikeThruText(Z)V
+    invoke-virtual {v4, v7}, Landroid/graphics/Paint;->setStrikeThruText(Z)V
 
-    invoke-virtual {v6, v4}, Landroid/graphics/Paint;->setTextSkewX(F)V
+    invoke-virtual {v4, v13}, Landroid/graphics/Paint;->setTextSkewX(F)V
 
-    iget-object v4, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mPathMap:Ljava/util/HashMap;
+    iget-object v7, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mPathMap:Ljava/util/HashMap;
 
-    invoke-virtual {v4, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v7, v6}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v6
 
-    check-cast v4, Landroid/graphics/Path;
+    check-cast v6, Landroid/graphics/Path;
 
-    invoke-virtual {v11, v4, v6}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    invoke-virtual {v5, v6, v4}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
     goto/16 :goto_1
 
     :cond_4
-    iget-object v9, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mPaintMap:Ljava/util/Map;
+    iget-object v10, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mPaintMap:Ljava/util/Map;
 
-    invoke-interface {v9, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v10, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v9
+    move-result-object v10
 
-    move-object v15, v9
+    check-cast v10, Landroid/graphics/Paint;
 
-    check-cast v15, Landroid/graphics/Paint;
+    invoke-virtual {v10}, Landroid/graphics/Paint;->reset()V
 
-    invoke-virtual {v15}, Landroid/graphics/Paint;->reset()V
+    sget-object v15, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
-    sget-object v9, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
+    invoke-virtual {v10, v15}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    invoke-virtual {v15, v9}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    const/4 v15, 0x1
 
-    const/4 v9, 0x1
+    invoke-virtual {v10, v15}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
-    invoke-virtual {v15, v9}, Landroid/graphics/Paint;->setAntiAlias(Z)V
+    iget-object v15, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->color:Ljava/lang/String;
 
-    iget-object v9, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->color:Ljava/lang/String;
+    if-eqz v15, :cond_5
 
-    if-eqz v9, :cond_5
+    invoke-static {v15}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
 
-    invoke-static {v9}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
+    move-result v15
 
-    move-result v9
-
-    invoke-virtual {v15, v9}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v10, v15}, Landroid/graphics/Paint;->setColor(I)V
 
     :cond_5
-    iget v9, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->textSize:F
+    iget v15, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->textSize:F
 
-    invoke-virtual {v15, v9}, Landroid/graphics/Paint;->setTextSize(F)V
+    invoke-virtual {v10, v15}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    iget v9, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->textSize:F
+    iget v15, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->textSize:F
 
-    invoke-virtual {v15, v9}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+    invoke-virtual {v10, v15}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    iget-boolean v9, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->underline:Z
+    iget-boolean v15, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->underline:Z
 
-    invoke-virtual {v15, v9}, Landroid/graphics/Paint;->setUnderlineText(Z)V
+    invoke-virtual {v10, v15}, Landroid/graphics/Paint;->setUnderlineText(Z)V
 
-    iget-boolean v9, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->bold:Z
+    iget-boolean v15, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->bold:Z
 
-    invoke-virtual {v15, v9}, Landroid/graphics/Paint;->setFakeBoldText(Z)V
+    invoke-virtual {v10, v15}, Landroid/graphics/Paint;->setFakeBoldText(Z)V
 
-    invoke-virtual {v15, v8}, Landroid/graphics/Paint;->setAlpha(I)V
+    invoke-virtual {v10, v9}, Landroid/graphics/Paint;->setAlpha(I)V
 
-    iget-boolean v8, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->thrutext:Z
+    iget-boolean v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->thrutext:Z
 
-    invoke-virtual {v15, v8}, Landroid/graphics/Paint;->setStrikeThruText(Z)V
+    invoke-virtual {v10, v9}, Landroid/graphics/Paint;->setStrikeThruText(Z)V
 
-    invoke-virtual {v15, v4}, Landroid/graphics/Paint;->setTextSkewX(F)V
+    invoke-virtual {v10, v13}, Landroid/graphics/Paint;->setTextSkewX(F)V
 
-    iget v4, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posX:F
+    iget v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posX:F
 
-    iget v8, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->centerPointX:F
+    iget v13, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->centerPointX:F
 
-    add-float v9, v4, v8
+    add-float v15, v9, v13
 
-    move-wide/from16 v20, v12
+    move-object/from16 v18, v5
 
-    iget v12, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
+    iget v5, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
 
-    iget v13, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->centerPointY:F
+    move/from16 v17, v5
 
-    add-float/2addr v12, v13
+    iget v5, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->centerPointY:F
 
-    add-float/2addr v4, v8
+    add-float v5, v17, v5
 
-    invoke-virtual {v6, v14, v1, v7}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
+    add-float/2addr v9, v13
 
-    move-result-wide v13
+    move v13, v5
 
-    double-to-float v8, v13
+    invoke-virtual {v7, v4, v1, v8}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
 
-    add-float/2addr v8, v4
+    move-result-wide v4
 
-    iget v4, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
+    double-to-float v4, v4
+
+    add-float/2addr v9, v4
+
+    iget v4, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
 
     iget v5, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->centerPointY:F
 
     add-float/2addr v4, v5
 
-    invoke-virtual {v6, v10, v1, v7}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
+    invoke-virtual {v7, v14, v1, v8}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
 
     move-result-wide v5
 
@@ -1421,159 +1421,154 @@
 
     add-float/2addr v4, v5
 
-    move-object v5, v11
+    move v8, v9
 
-    move v6, v9
+    move v7, v13
 
-    move v7, v12
+    move v6, v15
+
+    move-object/from16 v5, v18
 
     move v9, v4
 
-    move-object v10, v15
-
     invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    goto/16 :goto_7
+    goto/16 :goto_1
 
     :cond_6
-    move-object/from16 v19, v4
+    move-object/from16 v19, v13
 
-    move-wide/from16 v20, v12
-
-    goto :goto_3
+    goto :goto_2
 
     :cond_7
-    move-object/from16 v19, v4
+    move-object/from16 v19, v13
 
-    move-wide/from16 v20, v12
+    iget-object v10, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->text:Ljava/lang/String;
 
-    iget-object v4, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->text:Ljava/lang/String;
+    invoke-static {v10}, Lcom/xiaomi/milab/videosdk/utils/StringUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    invoke-static {v4}, Lcom/xiaomi/milab/videosdk/utils/StringUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    move-result v10
 
-    move-result v4
+    if-eqz v10, :cond_8
 
-    if-eqz v4, :cond_8
-
-    :goto_2
-    move-object v5, v11
-
-    goto/16 :goto_7
+    goto/16 :goto_1
 
     :cond_8
-    :goto_3
-    iget-object v4, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mPaintMap:Ljava/util/Map;
+    :goto_2
+    iget-object v10, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mPaintMap:Ljava/util/Map;
 
-    invoke-interface {v4, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v10, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v10
 
-    check-cast v4, Landroid/text/TextPaint;
+    check-cast v10, Landroid/text/TextPaint;
 
-    invoke-virtual {v4, v8}, Landroid/graphics/Paint;->setAlpha(I)V
+    invoke-virtual {v10, v9}, Landroid/graphics/Paint;->setAlpha(I)V
 
-    iget v8, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->textSize:F
+    iget v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->textSize:F
 
-    float-to-double v8, v8
+    move-wide/from16 v26, v11
 
-    const-string v12, "scale"
+    float-to-double v11, v9
 
-    invoke-virtual {v6, v12, v1, v7}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
+    const-string v9, "scale"
 
-    move-result-wide v12
+    invoke-virtual {v7, v9, v1, v8}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
 
-    mul-double/2addr v12, v8
+    move-result-wide v20
 
-    double-to-float v8, v12
+    mul-double v11, v11, v20
 
-    invoke-virtual {v4, v8}, Landroid/graphics/Paint;->setTextSize(F)V
+    double-to-float v9, v11
 
-    iget-object v8, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->text:Ljava/lang/String;
+    invoke-virtual {v10, v9}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    invoke-virtual {v4, v8}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+    iget-object v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->text:Ljava/lang/String;
 
-    move-result v8
-
-    const/high16 v9, 0x3f800000    # 1.0f
-
-    add-float/2addr v8, v9
-
-    iput v8, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->textWidth:F
-
-    iget v8, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->type:I
-
-    sget-object v9, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;->TEXT:Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;
-
-    invoke-virtual {v9}, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;->getValue()I
+    invoke-virtual {v10, v9}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
 
     move-result v9
+
+    const/high16 v11, 0x3f800000    # 1.0f
+
+    add-float/2addr v9, v11
+
+    iput v9, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->textWidth:F
+
+    iget v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->type:I
+
+    sget-object v11, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;->TEXT:Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;
+
+    invoke-virtual {v11}, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;->getValue()I
+
+    move-result v11
 
     const-string v12, "evaporate"
 
-    if-ne v8, v9, :cond_a
+    if-ne v9, v11, :cond_a
 
-    iget-object v8, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->evaporate:Ljava/lang/String;
+    iget-object v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->evaporate:Ljava/lang/String;
 
-    invoke-static {v8}, Lcom/xiaomi/milab/videosdk/utils/StringUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-static {v9}, Lcom/xiaomi/milab/videosdk/utils/StringUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    move-result v8
+    move-result v9
 
-    if-nez v8, :cond_9
+    if-nez v9, :cond_9
 
-    invoke-virtual {v6, v12, v1, v7}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
+    invoke-virtual {v7, v12, v1, v8}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
 
-    move-result-wide v8
+    move-result-wide v11
 
-    double-to-float v8, v8
+    double-to-float v9, v11
 
-    iget-object v9, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->text:Ljava/lang/String;
+    iget-object v11, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->text:Ljava/lang/String;
 
     iget v12, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->textWidth:F
 
-    iget-boolean v13, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->isChangeSize:Z
+    iget-boolean v13, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->isChangeSize:Z
 
-    invoke-static {v9, v4, v12, v8, v13}, Lcom/xiaomi/milab/videosdk/utils/Bitmaps;->textEvaporateAsBitmap(Ljava/lang/String;Landroid/text/TextPaint;FFZ)Landroid/graphics/Bitmap;
+    invoke-static {v11, v10, v12, v9, v13}, Lcom/xiaomi/milab/videosdk/utils/Bitmaps;->textEvaporateAsBitmap(Ljava/lang/String;Landroid/text/TextPaint;FFZ)Landroid/graphics/Bitmap;
 
-    move-result-object v4
+    move-result-object v9
 
-    :goto_4
-    move-object v9, v14
+    :goto_3
+    move-object v11, v14
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_9
-    iget-object v8, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->text:Ljava/lang/String;
+    iget-object v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->text:Ljava/lang/String;
 
-    iget v9, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->textWidth:F
+    iget v11, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->textWidth:F
 
-    invoke-static {v8, v4, v9}, Lcom/xiaomi/milab/videosdk/utils/Bitmaps;->textAsBitmap(Ljava/lang/String;Landroid/text/TextPaint;F)Landroid/graphics/Bitmap;
+    invoke-static {v9, v10, v11}, Lcom/xiaomi/milab/videosdk/utils/Bitmaps;->textAsBitmap(Ljava/lang/String;Landroid/text/TextPaint;F)Landroid/graphics/Bitmap;
 
-    move-result-object v4
+    move-result-object v9
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_a
-    iget v8, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->type:I
+    iget v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->type:I
 
-    sget-object v9, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;->CUE:Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;
+    sget-object v11, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;->CUE:Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;
 
-    invoke-virtual {v9}, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;->getValue()I
+    invoke-virtual {v11}, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Type;->getValue()I
 
-    move-result v9
+    move-result v11
 
-    if-ne v8, v9, :cond_c
+    if-ne v9, v11, :cond_c
 
-    iget-object v8, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->cues:Ljava/util/List;
+    iget-object v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->cues:Ljava/util/List;
 
-    if-eqz v8, :cond_c
+    if-eqz v9, :cond_c
 
-    invoke-interface {v8}, Ljava/util/List;->size()I
+    invoke-interface {v9}, Ljava/util/List;->size()I
 
-    move-result v9
+    move-result v11
 
-    if-lez v9, :cond_c
+    if-lez v11, :cond_c
 
-    move-object v9, v14
+    move-object v11, v14
 
     int-to-long v13, v1
 
@@ -1581,7 +1576,7 @@
 
     move-result-wide v13
 
-    invoke-direct {v0, v8, v13, v14}, Lcom/xiaomi/milab/videosdk/utils/DrawText;->getCueByPts(Ljava/util/List;J)Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;
+    invoke-direct {v0, v9, v13, v14}, Lcom/xiaomi/milab/videosdk/utils/DrawText;->getCueByPts(Ljava/util/List;J)Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;
 
     move-result-object v13
 
@@ -1589,7 +1584,7 @@
 
     iget-object v14, v13, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;->text:Ljava/lang/String;
 
-    invoke-virtual {v4, v14}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+    invoke-virtual {v10, v14}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
 
     move-result v14
 
@@ -1603,31 +1598,31 @@
 
     check-cast v14, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;
 
-    invoke-direct {v0, v8, v13}, Lcom/xiaomi/milab/videosdk/utils/DrawText;->getOldCue(Ljava/util/List;Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;)Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;
+    invoke-direct {v0, v9, v13}, Lcom/xiaomi/milab/videosdk/utils/DrawText;->getOldCue(Ljava/util/List;Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;)Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;
 
-    move-result-object v8
+    move-result-object v9
 
-    if-eqz v8, :cond_b
+    if-eqz v9, :cond_b
 
-    invoke-direct {v0, v13, v8, v4}, Lcom/xiaomi/milab/videosdk/utils/DrawText;->getCueDiffInfo(Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;Landroid/text/TextPaint;)Lcom/xiaomi/milab/videosdk/utils/CueDiffInfo;
+    invoke-direct {v0, v13, v9, v10}, Lcom/xiaomi/milab/videosdk/utils/DrawText;->getCueDiffInfo(Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;Landroid/text/TextPaint;)Lcom/xiaomi/milab/videosdk/utils/CueDiffInfo;
 
-    move-result-object v8
+    move-result-object v9
 
-    move-object/from16 v27, v8
+    move-object/from16 v25, v9
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_b
-    const/16 v27, 0x0
+    const/16 v25, 0x0
 
-    :goto_5
+    :goto_4
     if-eqz v14, :cond_d
 
-    invoke-virtual {v14, v12, v1, v7}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
+    invoke-virtual {v14, v12, v1, v8}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
 
     move-result-wide v14
 
-    double-to-float v8, v14
+    double-to-float v9, v14
 
     iget-object v12, v13, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;->text:Ljava/lang/String;
 
@@ -1635,65 +1630,65 @@
 
     iget-boolean v13, v13, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Cue;->isChangeSize:Z
 
-    move-object/from16 v22, v12
+    move/from16 v23, v9
 
-    move-object/from16 v23, v4
+    move-object/from16 v21, v10
 
-    move/from16 v24, v14
+    move-object/from16 v20, v12
 
-    move/from16 v25, v8
+    move/from16 v24, v13
 
-    move/from16 v26, v13
+    move/from16 v22, v14
 
-    invoke-static/range {v22 .. v27}, Lcom/xiaomi/milab/videosdk/utils/Bitmaps;->textSubtitleAsBitmap(Ljava/lang/String;Landroid/text/TextPaint;FFZLcom/xiaomi/milab/videosdk/utils/CueDiffInfo;)Landroid/graphics/Bitmap;
+    invoke-static/range {v20 .. v25}, Lcom/xiaomi/milab/videosdk/utils/Bitmaps;->textSubtitleAsBitmap(Ljava/lang/String;Landroid/text/TextPaint;FFZLcom/xiaomi/milab/videosdk/utils/CueDiffInfo;)Landroid/graphics/Bitmap;
 
-    move-result-object v4
+    move-result-object v9
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_c
-    move-object v9, v14
+    move-object v11, v14
 
     :cond_d
-    const/4 v4, 0x0
+    const/4 v9, 0x0
 
-    :goto_6
-    if-nez v4, :cond_e
+    :goto_5
+    if-nez v9, :cond_e
 
-    goto/16 :goto_2
+    goto/16 :goto_6
 
     :cond_e
-    iget-object v8, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mBitmapMap:Ljava/util/HashMap;
+    iget-object v10, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mBitmapMap:Ljava/util/HashMap;
 
-    invoke-virtual {v8, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v10, v6, v9}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v4}, Landroid/graphics/Bitmap;->getWidth()I
+    invoke-virtual {v9}, Landroid/graphics/Bitmap;->getWidth()I
 
-    move-result v8
+    move-result v10
 
-    int-to-float v8, v8
+    int-to-float v10, v10
 
-    invoke-virtual {v4}, Landroid/graphics/Bitmap;->getHeight()I
+    invoke-virtual {v9}, Landroid/graphics/Bitmap;->getHeight()I
 
-    move-result v4
+    move-result v9
 
-    int-to-float v4, v4
+    int-to-float v9, v9
 
     iget v12, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->centerPointX:F
 
-    div-float v8, v8, v17
+    div-float v10, v10, v17
 
-    sub-float/2addr v12, v8
+    sub-float/2addr v12, v10
 
     iget v13, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->centerPointY:F
 
-    div-float v4, v4, v17
+    div-float v9, v9, v17
 
-    sub-float/2addr v13, v4
+    sub-float/2addr v13, v9
 
     iget-object v14, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
 
-    invoke-interface {v14, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v14, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v14
 
@@ -1701,67 +1696,67 @@
 
     invoke-virtual {v14}, Landroid/graphics/Matrix;->reset()V
 
-    invoke-virtual {v6, v9, v1, v7}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
+    invoke-virtual {v7, v4, v1, v8}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
 
     move-result-wide v14
 
-    move-object/from16 v17, v11
+    move/from16 v17, v9
 
-    new-instance v11, Ljava/lang/StringBuilder;
+    new-instance v9, Ljava/lang/StringBuilder;
 
-    move/from16 v18, v4
+    move/from16 v18, v10
 
-    const-string v4, "tranX1:"
+    const-string v10, "tranX1:"
 
-    invoke-direct {v11, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v9, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v11, v14, v15}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v14, v15}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
-    const-string v4, "position"
+    const-string v10, "position"
 
-    invoke-virtual {v11, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v11, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v4, "length"
+    const-string v10, "length"
 
-    invoke-virtual {v11, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v11, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v9
 
-    const-string v11, "tranX"
+    const-string v10, "tranX"
 
-    invoke-static {v11, v4}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v10, v9}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    iget-object v4, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
+    iget-object v9, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
 
-    invoke-interface {v4, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v9, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v9
 
-    check-cast v4, Landroid/graphics/Matrix;
+    check-cast v9, Landroid/graphics/Matrix;
 
-    iget v11, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posX:F
+    iget v10, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posX:F
 
-    add-float/2addr v11, v12
+    add-float/2addr v10, v12
 
-    invoke-virtual {v6, v9, v1, v7}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
+    invoke-virtual {v7, v4, v1, v8}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
 
     move-result-wide v14
 
     double-to-float v14, v14
 
-    add-float/2addr v11, v14
+    add-float/2addr v10, v14
 
-    iget v14, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
+    iget v14, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
 
     add-float/2addr v14, v13
 
-    invoke-virtual {v6, v10, v1, v7}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
+    invoke-virtual {v7, v11, v1, v8}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
 
     move-result-wide v2
 
@@ -1769,11 +1764,11 @@
 
     add-float/2addr v14, v2
 
-    invoke-virtual {v4, v11, v14}, Landroid/graphics/Matrix;->postTranslate(FF)Z
+    invoke-virtual {v9, v10, v14}, Landroid/graphics/Matrix;->postTranslate(FF)Z
 
     iget-object v2, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
 
-    invoke-interface {v2, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v2, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -1781,49 +1776,49 @@
 
     const-string v3, "rotate"
 
-    invoke-virtual {v6, v3, v1, v7}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
+    invoke-virtual {v7, v3, v1, v8}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
 
-    move-result-wide v3
+    move-result-wide v9
 
-    double-to-float v3, v3
+    double-to-float v3, v9
 
-    iget v4, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posX:F
+    iget v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posX:F
 
-    add-float/2addr v4, v12
+    add-float/2addr v9, v12
 
-    add-float/2addr v4, v8
+    add-float v9, v9, v18
 
-    float-to-double v11, v4
+    float-to-double v9, v9
 
-    invoke-virtual {v6, v9, v1, v7}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
+    invoke-virtual {v7, v4, v1, v8}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
 
-    move-result-wide v8
+    move-result-wide v14
 
-    add-double/2addr v8, v11
+    add-double/2addr v14, v9
 
-    double-to-float v4, v8
+    double-to-float v4, v14
 
-    iget v8, v5, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
+    iget v9, v6, Lcom/xiaomi/milab/videosdk/utils/TextAnim$Anim;->posY:F
 
-    add-float/2addr v8, v13
+    add-float/2addr v9, v13
 
-    add-float v8, v8, v18
+    add-float v9, v9, v17
 
-    float-to-double v8, v8
+    float-to-double v9, v9
 
-    invoke-virtual {v6, v10, v1, v7}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
+    invoke-virtual {v7, v11, v1, v8}, Lcom/xiaomi/milab/videosdk/XmsAnimProperties;->AnimGetDouble(Ljava/lang/String;II)D
 
-    move-result-wide v6
+    move-result-wide v7
 
-    add-double/2addr v6, v8
+    add-double/2addr v7, v9
 
-    double-to-float v6, v6
+    double-to-float v7, v7
 
-    invoke-virtual {v2, v3, v4, v6}, Landroid/graphics/Matrix;->postRotate(FFF)Z
+    invoke-virtual {v2, v3, v4, v7}, Landroid/graphics/Matrix;->postRotate(FFF)Z
 
     iget-object v2, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mBitmapMap:Ljava/util/HashMap;
 
-    invoke-virtual {v2, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, v6}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -1831,7 +1826,7 @@
 
     iget-object v3, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mMatrixMap:Ljava/util/Map;
 
-    invoke-interface {v3, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v3, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -1839,33 +1834,29 @@
 
     iget-object v4, v0, Lcom/xiaomi/milab/videosdk/utils/DrawText;->mPaintMap:Ljava/util/Map;
 
-    invoke-interface {v4, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v4, v6}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
     check-cast v4, Landroid/graphics/Paint;
 
-    move-object/from16 v5, v17
-
     invoke-virtual {v5, v2, v3, v4}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Matrix;Landroid/graphics/Paint;)V
 
-    :goto_7
+    :goto_6
     move-wide/from16 v2, p2
 
-    move-object v11, v5
+    move-object/from16 v4, v16
 
-    move-object/from16 v14, v16
+    move-object/from16 v13, v19
 
-    move-object/from16 v4, v19
-
-    move-wide/from16 v12, v20
+    move-wide/from16 v11, v26
 
     goto/16 :goto_0
 
     :cond_f
-    move-object/from16 v19, v4
+    move-object/from16 v16, v4
 
-    move-wide/from16 v20, v12
+    move-wide/from16 v26, v11
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -1877,9 +1868,9 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move-wide/from16 v3, v20
+    move-wide/from16 v3, v26
 
-    invoke-static {v0, v1, v3, v4, v2}, LA/S;->f(JJLjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v1, v3, v4, v2}, LC/H;->h(JJLjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1887,5 +1878,5 @@
 
     invoke-static {v1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    return-object v19
+    return-object v16
 .end method

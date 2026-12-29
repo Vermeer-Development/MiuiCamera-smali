@@ -231,12 +231,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -400,14 +399,14 @@
 
     if-gez v2, :cond_0
 
-    goto :goto_2
+    goto/16 :goto_2
 
     :cond_0
     iget v5, p0, Landroidx/recyclerview/widget/AsyncListUtil;->mItemCount:I
 
     if-lt v4, v5, :cond_1
 
-    return-void
+    goto :goto_2
 
     :cond_1
     iget-boolean v5, p0, Landroidx/recyclerview/widget/AsyncListUtil;->mAllowScrollHints:Z

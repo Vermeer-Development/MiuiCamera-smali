@@ -83,7 +83,7 @@
 
     iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;->mCurrentIndex:I
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -211,7 +211,7 @@
 
     move-result v1
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v2
 
@@ -264,7 +264,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lr5/a;->a(Landroid/content/Context;)I
+    invoke-static {p0}, Lt5/a;->a(Landroid/content/Context;)I
 
     move-result p0
 
@@ -701,7 +701,7 @@
 
     invoke-virtual {p2, p0}, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->onPairSecondProcessChanged(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     iget-object v0, v0, Landroidx/core/util/Pair;->second:Ljava/lang/Object;
@@ -752,7 +752,7 @@
 
     if-eq v0, p2, :cond_0
 
-    goto :goto_0
+    return-void
 
     .line 3
     :cond_0
@@ -760,7 +760,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;->adjustLayoutParams(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_1
@@ -783,7 +783,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/PictureStyleAdapterMM;->adjustLayoutParams(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     .line 8
     :cond_2
@@ -814,7 +814,6 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setRotation(F)V
 
-    :goto_0
     return-void
 .end method
 
@@ -940,14 +939,14 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p0
 
-    const v0, 0x7f1407a2
+    const v0, 0x7f14086c
 
     invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -964,11 +963,11 @@
     move-result-object p0
 
     :cond_1
-    if-eqz p3, :cond_2
+    if-eqz p3, :cond_3
 
     const-string p2, ", "
 
-    invoke-static {p0, p2}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, p2}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -976,7 +975,7 @@
 
     move-result-object p2
 
-    const p3, 0x7f140102
+    const p3, 0x7f140105
 
     invoke-virtual {p2, p3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -990,29 +989,29 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    sget-object p0, LA/t2;->f:LA/t2;
+    sget-object p0, LC/a2;->f:LC/a2;
 
-    iget-boolean p0, p0, LA/t2;->d:Z
+    iget-boolean p0, p0, LC/a2;->d:Z
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_2
 
-    new-instance p0, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/a;
+    new-instance p0, LC/A1;
 
-    const/4 p2, 0x0
+    const/16 p2, 0x18
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/a;-><init>(Landroid/view/View;I)V
+    invoke-direct {p0, p1, p2}, LC/A1;-><init>(Ljava/lang/Object;I)V
 
     const-wide/16 p2, 0x64
 
     invoke-virtual {p1, p0, p2, p3}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_0
-
     :cond_2
-    invoke-virtual {p1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+    :goto_0
+    return-void
 
     :cond_3
-    :goto_0
+    invoke-virtual {p1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
     return-void
 .end method
 

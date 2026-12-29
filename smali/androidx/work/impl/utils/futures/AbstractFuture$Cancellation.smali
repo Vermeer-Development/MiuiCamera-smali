@@ -43,7 +43,7 @@
 
     sput-object v1, Landroidx/work/impl/utils/futures/AbstractFuture$Cancellation;->CAUSELESS_INTERRUPTED:Landroidx/work/impl/utils/futures/AbstractFuture$Cancellation;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroidx/work/impl/utils/futures/AbstractFuture$Cancellation;
@@ -62,7 +62,6 @@
 
     sput-object v0, Landroidx/work/impl/utils/futures/AbstractFuture$Cancellation;->CAUSELESS_INTERRUPTED:Landroidx/work/impl/utils/futures/AbstractFuture$Cancellation;
 
-    :goto_0
     return-void
 .end method
 

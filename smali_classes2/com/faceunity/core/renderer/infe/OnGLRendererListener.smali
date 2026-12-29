@@ -11,7 +11,7 @@
     d2 = {
         "Lcom/faceunity/core/renderer/infe/OnGLRendererListener;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "onSurfaceCreated",
         "()V",
         "",

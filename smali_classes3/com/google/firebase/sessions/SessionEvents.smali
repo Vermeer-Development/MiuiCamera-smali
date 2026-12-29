@@ -109,7 +109,7 @@
 
     if-eqz p8, :cond_0
 
-    sget-object p4, Llf/w;->a:Llf/w;
+    sget-object p4, Lof/x;->a:Lof/x;
 
     :cond_0
     move-object v4, p4
@@ -134,11 +134,6 @@
 
     move-object v6, p8
 
-    goto :goto_1
-
-    :cond_2
-    move-object v6, p6
-
     :goto_1
     move-object v0, p0
 
@@ -148,6 +143,14 @@
 
     move-object v3, p3
 
+    goto :goto_2
+
+    :cond_2
+    move-object v6, p6
+
+    goto :goto_1
+
+    :goto_2
     invoke-virtual/range {v0 .. v6}, Lcom/google/firebase/sessions/SessionEvents;->buildSession(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/sessions/SessionDetails;Lcom/google/firebase/sessions/settings/SessionsSettings;Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)Lcom/google/firebase/sessions/SessionEvent;
 
     move-result-object p0
@@ -162,7 +165,7 @@
 
     sget-object p0, Lcom/google/firebase/sessions/DataCollectionState;->COLLECTION_SDK_NOT_INSTALLED:Lcom/google/firebase/sessions/DataCollectionState;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p1}, Lcom/google/firebase/sessions/api/SessionSubscriber;->isDataCollectionEnabled()Z
@@ -173,12 +176,11 @@
 
     sget-object p0, Lcom/google/firebase/sessions/DataCollectionState;->COLLECTION_ENABLED:Lcom/google/firebase/sessions/DataCollectionState;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     sget-object p0, Lcom/google/firebase/sessions/DataCollectionState;->COLLECTION_DISABLED:Lcom/google/firebase/sessions/DataCollectionState;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -214,13 +216,13 @@
 
     invoke-static {v3, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v2, "sessionDetails"
+    const-string v2, "sessionDetails"
 
     move-object/from16 v4, p2
 
     invoke-static {v4, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v2, "sessionsSettings"
+    const-string v2, "sessionsSettings"
 
     move-object/from16 v5, p3
 
@@ -246,41 +248,41 @@
 
     sget-object v13, Lcom/google/firebase/sessions/EventType;->SESSION_START:Lcom/google/firebase/sessions/EventType;
 
-    new-instance v14, Lcom/google/firebase/sessions/SessionInfo;
+    new-instance v4, Lcom/google/firebase/sessions/SessionInfo;
 
     invoke-virtual/range {p2 .. p2}, Lcom/google/firebase/sessions/SessionDetails;->getSessionId()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v5
 
     invoke-virtual/range {p2 .. p2}, Lcom/google/firebase/sessions/SessionDetails;->getFirstSessionId()Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v6
 
     invoke-virtual/range {p2 .. p2}, Lcom/google/firebase/sessions/SessionDetails;->getSessionIndex()I
 
-    move-result v8
+    move-result v7
 
     invoke-virtual/range {p2 .. p2}, Lcom/google/firebase/sessions/SessionDetails;->getSessionStartTimestampUs()J
 
-    move-result-wide v9
+    move-result-wide v8
 
-    new-instance v15, Lcom/google/firebase/sessions/DataCollectionStatus;
+    new-instance v10, Lcom/google/firebase/sessions/DataCollectionStatus;
 
-    sget-object v4, Lcom/google/firebase/sessions/api/SessionSubscriber$Name;->PERFORMANCE:Lcom/google/firebase/sessions/api/SessionSubscriber$Name;
+    sget-object v14, Lcom/google/firebase/sessions/api/SessionSubscriber$Name;->PERFORMANCE:Lcom/google/firebase/sessions/api/SessionSubscriber$Name;
 
-    invoke-interface {v1, v4}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v1, v14}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v14
 
-    check-cast v4, Lcom/google/firebase/sessions/api/SessionSubscriber;
+    check-cast v14, Lcom/google/firebase/sessions/api/SessionSubscriber;
 
-    invoke-direct {v0, v4}, Lcom/google/firebase/sessions/SessionEvents;->toDataCollectionState(Lcom/google/firebase/sessions/api/SessionSubscriber;)Lcom/google/firebase/sessions/DataCollectionState;
+    invoke-direct {v0, v14}, Lcom/google/firebase/sessions/SessionEvents;->toDataCollectionState(Lcom/google/firebase/sessions/api/SessionSubscriber;)Lcom/google/firebase/sessions/DataCollectionState;
 
-    move-result-object v4
+    move-result-object v14
 
-    sget-object v3, Lcom/google/firebase/sessions/api/SessionSubscriber$Name;->CRASHLYTICS:Lcom/google/firebase/sessions/api/SessionSubscriber$Name;
+    sget-object v15, Lcom/google/firebase/sessions/api/SessionSubscriber$Name;->CRASHLYTICS:Lcom/google/firebase/sessions/api/SessionSubscriber$Name;
 
-    invoke-interface {v1, v3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v1, v15}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -290,27 +292,15 @@
 
     move-result-object v1
 
+    move-object v15, v4
+
     invoke-virtual/range {p3 .. p3}, Lcom/google/firebase/sessions/settings/SessionsSettings;->getSamplingRate()D
 
-    move-result-wide v11
+    move-result-wide v3
 
-    invoke-direct {v15, v4, v1, v11, v12}, Lcom/google/firebase/sessions/DataCollectionStatus;-><init>(Lcom/google/firebase/sessions/DataCollectionState;Lcom/google/firebase/sessions/DataCollectionState;D)V
+    invoke-direct {v10, v14, v1, v3, v4}, Lcom/google/firebase/sessions/DataCollectionStatus;-><init>(Lcom/google/firebase/sessions/DataCollectionState;Lcom/google/firebase/sessions/DataCollectionState;D)V
 
-    move-object v4, v14
-
-    move-object v5, v6
-
-    move-object v6, v7
-
-    move v7, v8
-
-    move-wide v8, v9
-
-    move-object v10, v15
-
-    move-object/from16 v11, p5
-
-    move-object/from16 v12, p6
+    move-object v4, v15
 
     invoke-direct/range {v4 .. v12}, Lcom/google/firebase/sessions/SessionInfo;-><init>(Ljava/lang/String;Ljava/lang/String;IJLcom/google/firebase/sessions/DataCollectionStatus;Ljava/lang/String;Ljava/lang/String;)V
 
@@ -318,13 +308,13 @@
 
     move-result-object v0
 
-    invoke-direct {v2, v13, v14, v0}, Lcom/google/firebase/sessions/SessionEvent;-><init>(Lcom/google/firebase/sessions/EventType;Lcom/google/firebase/sessions/SessionInfo;Lcom/google/firebase/sessions/ApplicationInfo;)V
+    invoke-direct {v2, v13, v15, v0}, Lcom/google/firebase/sessions/SessionEvent;-><init>(Lcom/google/firebase/sessions/EventType;Lcom/google/firebase/sessions/SessionInfo;Lcom/google/firebase/sessions/ApplicationInfo;)V
 
     return-object v2
 .end method
 
 .method public final getApplicationInfo(Lcom/google/firebase/FirebaseApp;)Lcom/google/firebase/sessions/ApplicationInfo;
-    .locals 14
+    .locals 13
 
     const-string p0, "firebaseApp"
 
@@ -360,7 +350,7 @@
 
     move-result-object v4
 
-    new-instance v12, Lcom/google/firebase/sessions/ApplicationInfo;
+    new-instance v8, Lcom/google/firebase/sessions/ApplicationInfo;
 
     invoke-virtual {p1}, Lcom/google/firebase/FirebaseApp;->getOptions()Lcom/google/firebase/FirebaseOptions;
 
@@ -368,27 +358,31 @@
 
     invoke-virtual {v1}, Lcom/google/firebase/FirebaseOptions;->getApplicationId()Ljava/lang/String;
 
-    move-result-object v8
+    move-result-object v9
 
     const-string v1, "getApplicationId(...)"
 
-    invoke-static {v8, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object v9, Landroid/os/Build;->MODEL:Ljava/lang/String;
+    sget-object v10, Landroid/os/Build;->MODEL:Ljava/lang/String;
 
     const-string v1, "MODEL"
 
-    invoke-static {v9, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v10, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object v10, Landroid/os/Build$VERSION;->RELEASE:Ljava/lang/String;
+    move-object v11, v9
+
+    sget-object v9, Landroid/os/Build$VERSION;->RELEASE:Ljava/lang/String;
 
     const-string v1, "RELEASE"
 
-    invoke-static {v10, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object v11, Lcom/google/firebase/sessions/LogEnvironment;->LOG_ENVIRONMENT_PROD:Lcom/google/firebase/sessions/LogEnvironment;
+    move-object v12, v10
 
-    new-instance v13, Lcom/google/firebase/sessions/AndroidApplicationInfo;
+    sget-object v10, Lcom/google/firebase/sessions/LogEnvironment;->LOG_ENVIRONMENT_PROD:Lcom/google/firebase/sessions/LogEnvironment;
+
+    new-instance v1, Lcom/google/firebase/sessions/AndroidApplicationInfo;
 
     invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
@@ -414,11 +408,11 @@
 
     invoke-virtual {p1}, Lcom/google/firebase/FirebaseApp;->getApplicationContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object v6
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0, v1}, Lcom/google/firebase/sessions/ProcessDetailsProvider;->getMyProcessDetails(Landroid/content/Context;)Lcom/google/firebase/sessions/ProcessDetails;
+    invoke-virtual {p0, v6}, Lcom/google/firebase/sessions/ProcessDetailsProvider;->getMyProcessDetails(Landroid/content/Context;)Lcom/google/firebase/sessions/ProcessDetails;
 
     move-result-object v6
 
@@ -432,29 +426,21 @@
 
     move-result-object v7
 
-    move-object v1, v13
-
     invoke-direct/range {v1 .. v7}, Lcom/google/firebase/sessions/AndroidApplicationInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/sessions/ProcessDetails;Ljava/util/List;)V
 
-    const-string p0, "3.0.0"
+    move-object v5, v8
 
-    move-object v5, v12
+    const-string v8, "3.0.0"
 
-    move-object v6, v8
+    move-object v6, v11
 
-    move-object v7, v9
+    move-object v7, v12
 
-    move-object v8, p0
-
-    move-object v9, v10
-
-    move-object v10, v11
-
-    move-object v11, v13
+    move-object v11, v1
 
     invoke-direct/range {v5 .. v11}, Lcom/google/firebase/sessions/ApplicationInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/sessions/LogEnvironment;Lcom/google/firebase/sessions/AndroidApplicationInfo;)V
 
-    return-object v12
+    return-object v5
 .end method
 
 .method public final getSESSION_EVENT_ENCODER$com_google_firebase_firebase_sessions()Lcom/google/firebase/encoders/DataEncoder;

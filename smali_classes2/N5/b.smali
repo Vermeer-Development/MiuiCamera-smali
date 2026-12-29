@@ -3,79 +3,107 @@
 .source "SourceFile"
 
 
-# static fields
-.field public static final synthetic a:I
+# instance fields
+.field public a:LM5/b;
+
+.field public b:LM5/b;
+
+.field public c:LT5/a;
+
+.field public d:I
+
+.field public e:LM5/a;
+
+.field public f:Landroid/graphics/RectF;
+
+.field public g:I
+
+.field public h:Z
+
+.field public i:Z
+
+.field public j:I
+
+.field public k:I
+
+.field public l:LN5/a;
+
+.field public final m:Landroid/graphics/Rect;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>()V
+    .locals 1
 
-    new-instance v0, Ljava/util/HashSet;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/16 v1, 0x20
+    new-instance v0, Landroid/graphics/Rect;
 
-    invoke-direct {v0, v1}, Ljava/util/HashSet;-><init>(I)V
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object v0, p0, LN5/b;->m:Landroid/graphics/Rect;
 
     return-void
 .end method
 
-.method public static a(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;Landroid/opengl/EGLSurface;Landroid/opengl/EGLContext;)V
-    .locals 3
 
-    invoke-static {}, Landroid/opengl/EGL14;->eglGetError()I
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 7
 
-    move-result v0
+    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    const/16 v1, 0x3000
+    iget-object v0, p0, LN5/b;->a:LM5/b;
 
-    if-eq v0, v1, :cond_0
+    iget-object v0, v0, LM5/b;->b:[I
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    const/4 v1, 0x0
 
-    const-string v2, "before makeCurrent warning. gl error:"
+    aget v0, v0, v1
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iget-object v2, p0, LN5/b;->b:LM5/b;
 
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    iget-object v2, v2, LM5/b;->b:[I
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    aget v1, v2, v1
 
-    move-result-object v0
+    iget-object p0, p0, LN5/b;->m:Landroid/graphics/Rect;
 
-    const-string v1, "MIGLUtil"
+    invoke-virtual {p0}, Landroid/graphics/Rect;->width()I
 
-    invoke-static {v1, v0}, LK3/a;->z(Ljava/lang/String;Ljava/lang/String;)V
+    move-result v2
 
-    :cond_0
-    invoke-static {p0, p1, p2, p3}, Landroid/opengl/EGL14;->eglMakeCurrent(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;Landroid/opengl/EGLSurface;Landroid/opengl/EGLContext;)Z
+    invoke-virtual {p0}, Landroid/graphics/Rect;->height()I
 
     move-result p0
 
-    if-eqz p0, :cond_1
+    const/4 v3, 0x0
 
-    return-void
+    invoke-static {v3}, Ljava/util/Arrays;->toString([F)Ljava/lang/String;
 
-    :cond_1
-    new-instance p0, Ljava/lang/RuntimeException;
+    move-result-object v3
 
-    new-instance p1, Ljava/lang/StringBuilder;
+    const-string v4, "RenderParams: fboIn("
 
-    const-string p2, "eglMakeCurrent failed\uff1a err: "
+    const-string v5, ") fboOut("
 
-    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string v6, ") width("
 
-    invoke-static {}, Landroid/opengl/EGL14;->eglGetError()I
+    invoke-static {v0, v1, v4, v5, v6}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result p2
+    move-result-object v0
 
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const-string v1, ") height("
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const-string v4, ") trans("
 
-    move-result-object p1
+    invoke-static {v0, v2, v1, p0, v4}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
-    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+    const-string p0, ")"
 
-    throw p0
+    invoke-static {v0, v3, p0}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

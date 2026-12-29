@@ -29,7 +29,7 @@
         "source",
         "Landroidx/lifecycle/Lifecycle$Event;",
         "event",
-        "Lkf/A;",
+        "Lnf/x;",
         "onStateChanged",
         "(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V",
         "Landroidx/lifecycle/DefaultLifecycleObserver;",

@@ -39,7 +39,7 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Lna/d;->d()Lna/d;
+    invoke-static {}, Lpa/c;->d()Lpa/c;
 
     new-instance p0, Lcom/android/camera/features/mode/capture/CaptureModule;
 

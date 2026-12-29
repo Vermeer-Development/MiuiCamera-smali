@@ -132,7 +132,7 @@
 
     if-lt v0, v1, :cond_0
 
-    new-instance v0, Landroidx/media/VolumeProviderCompat$1;
+    new-instance v2, Landroidx/media/VolumeProviderCompat$1;
 
     iget v4, p0, Landroidx/media/VolumeProviderCompat;->mControlType:I
 
@@ -142,32 +142,36 @@
 
     iget-object v7, p0, Landroidx/media/VolumeProviderCompat;->mControlId:Ljava/lang/String;
 
-    move-object v2, v0
-
     move-object v3, p0
 
     invoke-direct/range {v2 .. v7}, Landroidx/media/VolumeProviderCompat$1;-><init>(Landroidx/media/VolumeProviderCompat;IIILjava/lang/String;)V
 
-    iput-object v0, p0, Landroidx/media/VolumeProviderCompat;->mVolumeProviderFwk:Landroid/media/VolumeProvider;
+    iput-object v2, v3, Landroidx/media/VolumeProviderCompat;->mVolumeProviderFwk:Landroid/media/VolumeProvider;
 
     goto :goto_0
 
     :cond_0
-    new-instance v0, Landroidx/media/VolumeProviderCompat$2;
+    move-object v3, p0
 
-    iget v1, p0, Landroidx/media/VolumeProviderCompat;->mControlType:I
+    new-instance p0, Landroidx/media/VolumeProviderCompat$2;
 
-    iget v2, p0, Landroidx/media/VolumeProviderCompat;->mMaxVolume:I
+    iget v0, v3, Landroidx/media/VolumeProviderCompat;->mControlType:I
 
-    iget v3, p0, Landroidx/media/VolumeProviderCompat;->mCurrentVolume:I
+    iget v1, v3, Landroidx/media/VolumeProviderCompat;->mMaxVolume:I
 
-    invoke-direct {v0, p0, v1, v2, v3}, Landroidx/media/VolumeProviderCompat$2;-><init>(Landroidx/media/VolumeProviderCompat;III)V
+    iget v2, v3, Landroidx/media/VolumeProviderCompat;->mCurrentVolume:I
 
-    iput-object v0, p0, Landroidx/media/VolumeProviderCompat;->mVolumeProviderFwk:Landroid/media/VolumeProvider;
+    invoke-direct {p0, v3, v0, v1, v2}, Landroidx/media/VolumeProviderCompat$2;-><init>(Landroidx/media/VolumeProviderCompat;III)V
+
+    iput-object p0, v3, Landroidx/media/VolumeProviderCompat;->mVolumeProviderFwk:Landroid/media/VolumeProvider;
+
+    goto :goto_0
 
     :cond_1
+    move-object v3, p0
+
     :goto_0
-    iget-object p0, p0, Landroidx/media/VolumeProviderCompat;->mVolumeProviderFwk:Landroid/media/VolumeProvider;
+    iget-object p0, v3, Landroidx/media/VolumeProviderCompat;->mVolumeProviderFwk:Landroid/media/VolumeProvider;
 
     return-object p0
 .end method

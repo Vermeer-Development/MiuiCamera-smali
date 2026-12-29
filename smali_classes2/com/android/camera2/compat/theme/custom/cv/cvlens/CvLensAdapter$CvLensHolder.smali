@@ -55,59 +55,64 @@
     .locals 5
 
     .line 2
+    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setFocusable(Z)V
+
+    .line 3
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter$CvLensHolder;->this$0:Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;
 
-    iget-object v1, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object v2, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    iget v2, p1, Lcom/android/camera/data/data/d;->k:I
+    iget v3, p1, Lcom/android/camera/data/data/d;->k:I
 
     invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;->access$000(Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;)I
 
-    move-result v3
+    move-result v4
 
-    const/4 v4, 0x0
-
-    if-ne p2, v3, :cond_0
+    if-ne p2, v4, :cond_0
 
     const/4 p2, 0x1
 
     goto :goto_0
 
     :cond_0
-    move p2, v4
+    move p2, v1
 
     :goto_0
-    invoke-virtual {v0, v1, v2, p2}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->setAccessible(Landroid/view/View;IZ)V
+    invoke-virtual {v0, v2, v3, p2}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->setAccessible(Landroid/view/View;IZ)V
 
-    .line 3
+    .line 4
     iget-object p2, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
 
     iget v0, p1, Lcom/android/camera/data/data/d;->c:I
 
     invoke-virtual {p2, v0}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    .line 4
+    .line 5
     iget-object p2, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
 
-    invoke-virtual {p2, v4}, Landroid/widget/ImageView;->setVisibility(I)V
+    invoke-virtual {p2, v1}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    .line 5
+    .line 6
     iget p2, p1, Lcom/android/camera/data/data/d;->k:I
 
     const/4 v0, -0x1
 
     if-eq p2, v0, :cond_2
 
-    .line 6
+    .line 7
     const-string p2, "bo"
 
-    invoke-static {p2}, Lt6/b;->d(Ljava/lang/String;)Z
+    invoke-static {p2}, Lv6/b;->d(Ljava/lang/String;)Z
 
     move-result p2
 
     if-eqz p2, :cond_1
 
-    .line 7
+    .line 8
     iget-object p2, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mNameTextView:Lcom/android/camera/ui/AdaptiveTextView;
 
     iget-object p0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
@@ -124,9 +129,9 @@
 
     invoke-virtual {p2, p0}, Lcom/android/camera/ui/AdaptiveTextView;->setCustomText(Ljava/lang/CharSequence;)V
 
-    goto :goto_1
+    return-void
 
-    .line 8
+    .line 9
     :cond_1
     iget-object p2, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mNameTextView:Lcom/android/camera/ui/AdaptiveTextView;
 
@@ -144,9 +149,9 @@
 
     invoke-virtual {p2, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_1
+    return-void
 
-    .line 9
+    .line 10
     :cond_2
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mNameTextView:Lcom/android/camera/ui/AdaptiveTextView;
 
@@ -154,7 +159,6 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_1
     return-void
 .end method
 

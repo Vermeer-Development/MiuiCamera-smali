@@ -197,45 +197,45 @@
     goto :goto_0
 
     :cond_2
-    new-instance v0, Landroid/media/MediaCodec$BufferInfo;
+    new-instance v3, Landroid/media/MediaCodec$BufferInfo;
 
-    invoke-direct {v0}, Landroid/media/MediaCodec$BufferInfo;-><init>()V
+    invoke-direct {v3}, Landroid/media/MediaCodec$BufferInfo;-><init>()V
 
     invoke-virtual {p1}, Ljava/nio/Buffer;->capacity()I
 
-    move-result v2
+    move-result v0
 
-    invoke-static {v2}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+    invoke-static {v0}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
 
-    move-result-object v2
+    move-result-object v0
 
-    invoke-virtual {v2}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
 
-    iget v3, p3, Landroid/media/MediaCodec$BufferInfo;->offset:I
+    iget v2, p3, Landroid/media/MediaCodec$BufferInfo;->offset:I
 
-    invoke-virtual {v2, v3}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+    invoke-virtual {v0, v2}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
-    iget v3, p3, Landroid/media/MediaCodec$BufferInfo;->size:I
+    iget v2, p3, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    new-array v4, v3, [B
+    new-array v4, v2, [B
 
-    invoke-virtual {p1, v4, v1, v3}, Ljava/nio/ByteBuffer;->get([BII)Ljava/nio/ByteBuffer;
+    invoke-virtual {p1, v4, v1, v2}, Ljava/nio/ByteBuffer;->get([BII)Ljava/nio/ByteBuffer;
 
     iget p1, p3, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    invoke-virtual {v2, v4, v1, p1}, Ljava/nio/ByteBuffer;->put([BII)Ljava/nio/ByteBuffer;
+    invoke-virtual {v0, v4, v1, p1}, Ljava/nio/ByteBuffer;->put([BII)Ljava/nio/ByteBuffer;
 
     iget p1, p3, Landroid/media/MediaCodec$BufferInfo;->offset:I
 
-    invoke-virtual {v2, p1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+    invoke-virtual {v0, p1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
     iget p1, p3, Landroid/media/MediaCodec$BufferInfo;->offset:I
 
-    iget v3, p3, Landroid/media/MediaCodec$BufferInfo;->size:I
+    iget v2, p3, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    add-int/2addr p1, v3
+    add-int/2addr p1, v2
 
-    invoke-virtual {v2, p1}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
+    invoke-virtual {v0, p1}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
 
     iget v4, p3, Landroid/media/MediaCodec$BufferInfo;->offset:I
 
@@ -245,21 +245,19 @@
 
     iget v8, p3, Landroid/media/MediaCodec$BufferInfo;->flags:I
 
-    move-object v3, v0
-
     invoke-virtual/range {v3 .. v8}, Landroid/media/MediaCodec$BufferInfo;->set(IIJI)V
 
     new-instance p1, Lcom/xiaomi/mediacodec/MoviePlayer;
 
     invoke-direct {p1}, Lcom/xiaomi/mediacodec/MoviePlayer;-><init>()V
 
-    new-instance v3, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;
+    new-instance v2, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;
 
-    invoke-direct {v3, p1}, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;-><init>(Lcom/xiaomi/mediacodec/MoviePlayer;)V
+    invoke-direct {v2, p1}, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;-><init>(Lcom/xiaomi/mediacodec/MoviePlayer;)V
 
-    iput-object v2, v3, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;->buffer:Ljava/nio/ByteBuffer;
+    iput-object v0, v2, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;->buffer:Ljava/nio/ByteBuffer;
 
-    iput-object v0, v3, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;->info:Landroid/media/MediaCodec$BufferInfo;
+    iput-object v3, v2, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;->info:Landroid/media/MediaCodec$BufferInfo;
 
     iget-object p1, p0, Lcom/xiaomi/mediacodec/VideoEncoder$1;->this$0:Lcom/xiaomi/mediacodec/VideoEncoder;
 
@@ -267,7 +265,7 @@
 
     move-result-object p1
 
-    invoke-interface {p1, v3}, Ljava/util/Queue;->add(Ljava/lang/Object;)Z
+    invoke-interface {p1, v2}, Ljava/util/Queue;->add(Ljava/lang/Object;)Z
 
     :cond_3
     :goto_0
@@ -346,10 +344,12 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -366,7 +366,6 @@
     invoke-static {p0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
     :cond_4
-    :goto_1
     return-void
 
     :cond_5
@@ -374,7 +373,7 @@
 
     const-string p1, "couldn\'t fetch buffer at index "
 
-    invoke-static {p2, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

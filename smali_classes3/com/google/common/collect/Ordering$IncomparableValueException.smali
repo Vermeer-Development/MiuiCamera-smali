@@ -27,21 +27,11 @@
 
 # direct methods
 .method public constructor <init>(Ljava/lang/Object;)V
-    .locals 3
+    .locals 1
 
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    const-string v0, "Cannot compare value: "
 
-    move-result-object v0
-
-    invoke-virtual {v0}, Ljava/lang/String;->length()I
-
-    move-result v1
-
-    add-int/lit8 v1, v1, 0x16
-
-    const-string v2, "Cannot compare value: "
-
-    invoke-static {v1, v2, v0}, LB3/d;->a(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LAc/N;->e(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 

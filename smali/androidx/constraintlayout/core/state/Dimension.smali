@@ -357,7 +357,7 @@
 
     invoke-virtual {p2, v0, p1, p3, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setHorizontalMatchStyle(IIIF)V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_3
     iget p3, p0, Landroidx/constraintlayout/core/state/Dimension;->mMin:I
@@ -384,7 +384,7 @@
 
     invoke-virtual {p2, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setHorizontalDimensionBehaviour(Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;)V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_6
     sget-object p3, Landroidx/constraintlayout/core/state/Dimension;->PARENT_DIMENSION:Ljava/lang/Object;
@@ -395,7 +395,7 @@
 
     invoke-virtual {p2, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setHorizontalDimensionBehaviour(Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;)V
 
-    goto :goto_2
+    return-void
 
     :cond_7
     if-nez p1, :cond_10
@@ -408,7 +408,7 @@
 
     invoke-virtual {p2, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setWidth(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_8
     iget-boolean p3, p0, Landroidx/constraintlayout/core/state/Dimension;->mIsSuggested:Z
@@ -448,7 +448,7 @@
 
     invoke-virtual {p2, v0, p1, p3, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setVerticalMatchStyle(IIIF)V
 
-    goto :goto_2
+    return-void
 
     :cond_b
     iget p3, p0, Landroidx/constraintlayout/core/state/Dimension;->mMin:I
@@ -475,7 +475,7 @@
 
     invoke-virtual {p2, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setVerticalDimensionBehaviour(Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;)V
 
-    goto :goto_2
+    return-void
 
     :cond_e
     sget-object p3, Landroidx/constraintlayout/core/state/Dimension;->PARENT_DIMENSION:Ljava/lang/Object;
@@ -486,7 +486,7 @@
 
     invoke-virtual {p2, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setVerticalDimensionBehaviour(Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;)V
 
-    goto :goto_2
+    return-void
 
     :cond_f
     if-nez p1, :cond_10
@@ -500,7 +500,6 @@
     invoke-virtual {p2, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setHeight(I)V
 
     :cond_10
-    :goto_2
     return-void
 .end method
 

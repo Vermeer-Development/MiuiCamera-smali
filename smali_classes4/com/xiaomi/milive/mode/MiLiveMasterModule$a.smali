@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Led/e$a;
+.implements Lgd/g$a;
 
 
 # annotations

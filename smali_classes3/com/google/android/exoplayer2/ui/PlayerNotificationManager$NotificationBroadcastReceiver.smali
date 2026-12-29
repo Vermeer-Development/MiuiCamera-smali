@@ -126,7 +126,7 @@
     :goto_0
     invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->play()V
 
-    goto/16 :goto_1
+    return-void
 
     :cond_3
     const-string v1, "com.google.android.exoplayer.pause"
@@ -139,7 +139,7 @@
 
     invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->pause()V
 
-    goto/16 :goto_1
+    return-void
 
     :cond_4
     const-string v1, "com.google.android.exoplayer.prev"
@@ -152,7 +152,7 @@
 
     invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->seekToPrevious()V
 
-    goto :goto_1
+    return-void
 
     :cond_5
     const-string v1, "com.google.android.exoplayer.rewind"
@@ -165,7 +165,7 @@
 
     invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->seekBack()V
 
-    goto :goto_1
+    return-void
 
     :cond_6
     const-string v1, "com.google.android.exoplayer.ffwd"
@@ -178,7 +178,7 @@
 
     invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->seekForward()V
 
-    goto :goto_1
+    return-void
 
     :cond_7
     const-string v1, "com.google.android.exoplayer.next"
@@ -191,7 +191,7 @@
 
     invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->seekToNext()V
 
-    goto :goto_1
+    return-void
 
     :cond_8
     const-string v1, "com.google.android.exoplayer.stop"
@@ -204,7 +204,7 @@
 
     invoke-interface {p1, v2}, Lcom/google/android/exoplayer2/Player;->stop(Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_9
     const-string v1, "com.google.android.exoplayer.dismiss"
@@ -219,7 +219,7 @@
 
     invoke-static {p0, v2}, Lcom/google/android/exoplayer2/ui/PlayerNotificationManager;->access$800(Lcom/google/android/exoplayer2/ui/PlayerNotificationManager;Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_a
     if-eqz v0, :cond_b

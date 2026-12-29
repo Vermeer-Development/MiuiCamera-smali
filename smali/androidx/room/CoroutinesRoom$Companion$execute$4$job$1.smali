@@ -1,14 +1,14 @@
 .class final Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/room/CoroutinesRoom$Companion;->execute(Landroidx/room/RoomDatabase;ZLandroid/os/CancellationSignal;Ljava/util/concurrent/Callable;Lof/e;)Ljava/lang/Object;
+    value = Landroidx/room/CoroutinesRoom$Companion;->execute(Landroidx/room/RoomDatabase;ZLandroid/os/CancellationSignal;Ljava/util/concurrent/Callable;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,12 +18,12 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/p<",
-        "LSg/E;",
-        "Lof/e<",
+        "Ltf/i;",
+        "LCf/p<",
+        "LVg/E;",
+        "Lrf/e<",
         "-",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;",
         "Ljava/lang/Object;",
         ">;"
@@ -36,10 +36,10 @@
     }
     d2 = {
         "R",
-        "LSg/E;",
-        "Lkf/A;",
+        "LVg/E;",
+        "Lnf/x;",
         "<anonymous>",
-        "(LSg/E;)V"
+        "(LVg/E;)V"
     }
     k = 0x3
     mv = {
@@ -49,7 +49,7 @@
     }
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.room.CoroutinesRoom$Companion$execute$4$job$1"
     f = "CoroutinesRoom.kt"
     l = {}
@@ -67,10 +67,10 @@
     .end annotation
 .end field
 
-.field final synthetic $continuation:LSg/i;
+.field final synthetic $continuation:LVg/h;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LSg/i<",
+            "LVg/h<",
             "TR;>;"
         }
     .end annotation
@@ -80,16 +80,16 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/concurrent/Callable;LSg/i;Lof/e;)V
+.method public constructor <init>(Ljava/util/concurrent/Callable;LVg/h;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/concurrent/Callable<",
             "TR;>;",
-            "LSg/i<",
+            "LVg/h<",
             "-TR;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;",
             ">;)V"
@@ -98,27 +98,27 @@
 
     iput-object p1, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->$callable:Ljava/util/concurrent/Callable;
 
-    iput-object p2, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->$continuation:LSg/i;
+    iput-object p2, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->$continuation:LVg/h;
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p3}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, p1, p3}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lof/e;)Lof/e;
+.method public final create(Ljava/lang/Object;Lrf/e;)Lrf/e;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lof/e<",
+            "Lrf/e<",
             "*>;)",
-            "Lof/e<",
-            "Lkf/A;",
+            "Lrf/e<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -127,35 +127,35 @@
 
     iget-object v0, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->$callable:Ljava/util/concurrent/Callable;
 
-    iget-object p0, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->$continuation:LSg/i;
+    iget-object p0, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->$continuation:LVg/h;
 
-    invoke-direct {p1, v0, p0, p2}, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;-><init>(Ljava/util/concurrent/Callable;LSg/i;Lof/e;)V
+    invoke-direct {p1, v0, p0, p2}, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;-><init>(Ljava/util/concurrent/Callable;LVg/h;Lrf/e;)V
 
     return-object p1
 .end method
 
-.method public final invoke(LSg/E;Lof/e;)Ljava/lang/Object;
+.method public final invoke(LVg/E;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LSg/E;",
-            "Lof/e<",
+            "LVg/E;",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->create(Ljava/lang/Object;Lof/e;)Lof/e;
+    invoke-virtual {p0, p1, p2}, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->create(Ljava/lang/Object;Lrf/e;)Lrf/e;
 
     move-result-object p0
 
     check-cast p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -168,11 +168,11 @@
     .locals 0
 
     .line 2
-    check-cast p1, LSg/E;
+    check-cast p1, LVg/E;
 
-    check-cast p2, Lof/e;
+    check-cast p2, Lrf/e;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->invoke(LSg/E;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->invoke(LVg/E;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -182,13 +182,13 @@
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v0, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->label:I
 
     if-nez v0, :cond_0
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     :try_start_0
     iget-object p1, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->$callable:Ljava/util/concurrent/Callable;
@@ -197,9 +197,9 @@
 
     move-result-object p1
 
-    iget-object v0, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->$continuation:LSg/i;
+    iget-object v0, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->$continuation:LVg/h;
 
-    invoke-interface {v0, p1}, Lof/e;->resumeWith(Ljava/lang/Object;)V
+    invoke-interface {v0, p1}, Lrf/e;->resumeWith(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -208,16 +208,16 @@
     :catchall_0
     move-exception p1
 
-    iget-object p0, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->$continuation:LSg/i;
+    iget-object p0, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$job$1;->$continuation:LVg/h;
 
-    invoke-static {p1}, Lkf/l;->a(Ljava/lang/Throwable;)Lkf/k$a;
+    invoke-static {p1}, Lnf/j;->a(Ljava/lang/Throwable;)Lnf/i$a;
 
     move-result-object p1
 
-    invoke-interface {p0, p1}, Lof/e;->resumeWith(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, Lrf/e;->resumeWith(Ljava/lang/Object;)V
 
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 

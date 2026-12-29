@@ -99,6 +99,8 @@
 
     invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     new-instance v5, Ljava/lang/StringBuilder;
 
     const-string v6, "  Has "
@@ -125,19 +127,21 @@
 
     invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    aget-object v5, v2, v3
+    aget-object v4, v2, v3
 
-    check-cast v5, Lorg/apache/poi/hslf/record/SlideListWithText;
+    check-cast v4, Lorg/apache/poi/hslf/record/SlideListWithText;
 
-    invoke-virtual {v5}, Lorg/apache/poi/hslf/record/SlideListWithText;->getSlideAtomsSets()[Lorg/apache/poi/hslf/record/SlideListWithText$SlideAtomsSet;
+    invoke-virtual {v4}, Lorg/apache/poi/hslf/record/SlideListWithText;->getSlideAtomsSets()[Lorg/apache/poi/hslf/record/SlideListWithText$SlideAtomsSet;
 
-    move-result-object v5
+    move-result-object v4
+
+    sget-object v5, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v7, Ljava/lang/StringBuilder;
 
     invoke-direct {v7, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    array-length v6, v5
+    array-length v6, v4
 
     invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -149,16 +153,16 @@
 
     move-result-object v6
 
-    invoke-virtual {v4, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v5, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    move v4, v1
+    move v5, v1
 
     :goto_2
-    array-length v6, v5
+    array-length v6, v4
 
-    if-ge v4, v6, :cond_5
+    if-ge v5, v6, :cond_5
 
-    aget-object v6, v5, v4
+    aget-object v6, v4, v5
 
     invoke-virtual {v6}, Lorg/apache/poi/hslf/record/SlideListWithText$SlideAtomsSet;->getSlidePersistAtom()Lorg/apache/poi/hslf/record/SlidePersistAtom;
 
@@ -170,7 +174,7 @@
 
     const-string v9, " has slide id "
 
-    invoke-static {v4, v8, v9}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v8, v9}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v9
 
@@ -186,29 +190,27 @@
 
     invoke-virtual {v7, v9}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v9, Ljava/lang/StringBuilder;
+    sget-object v7, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v9, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string v9, " has ref id "
 
-    invoke-virtual {v9, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-static {v5, v8, v9}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v8, " has ref id "
-
-    invoke-virtual {v9, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v8
 
     invoke-virtual {v6}, Lorg/apache/poi/hslf/record/SlidePersistAtom;->getRefID()I
 
     move-result v6
 
-    invoke-virtual {v9, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v6
 
     invoke-virtual {v7, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    aget-object v6, v5, v4
+    aget-object v6, v4, v5
 
     invoke-virtual {v6}, Lorg/apache/poi/hslf/record/SlideListWithText$SlideAtomsSet;->getSlideRecords()[Lorg/apache/poi/hslf/record/Record;
 
@@ -288,7 +290,7 @@
     goto :goto_3
 
     :cond_4
-    add-int/lit8 v4, v4, 0x1
+    add-int/lit8 v5, v5, 0x1
 
     goto/16 :goto_2
 

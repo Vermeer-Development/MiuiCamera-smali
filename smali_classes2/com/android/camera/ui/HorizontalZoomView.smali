@@ -1,5 +1,5 @@
 .class public Lcom/android/camera/ui/HorizontalZoomView;
-.super Lcom/android/camera/ui/c;
+.super Lcom/android/camera/ui/b;
 .source "SourceFile"
 
 
@@ -102,7 +102,7 @@
     invoke-virtual {p0, p3, v0}, Landroid/view/View;->setLayerType(ILandroid/graphics/Paint;)V
 
     .line 9
-    sget-object v0, LA/H3;->BaseHorizontalZoomView:[I
+    sget-object v0, LC/g3;->BaseHorizontalZoomView:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -121,7 +121,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -178,56 +178,54 @@
 .method public final b(I)F
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v0
 
     if-ge p1, v0, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object p0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/c$a;->measureGap(I)F
+    invoke-virtual {p0, p1}, Lcom/android/camera/ui/b$a;->measureGap(I)F
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public final c(I)F
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v0
 
     if-ge p1, v0, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object p0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/c$a;->measureWidth(I)F
+    invoke-virtual {p0, p1}, Lcom/android/camera/ui/b$a;->measureWidth(I)F
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -242,9 +240,9 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v3, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v3, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v3}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v3}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v3
 
@@ -280,17 +278,17 @@
 
     if-ne v3, p1, :cond_2
 
-    return v6
+    goto :goto_6
 
     :cond_2
-    iget-object v5, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v5, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     if-eqz v5, :cond_7
 
     :goto_2
-    iget-object v5, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v5, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v5}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v5}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v5
 
@@ -333,9 +331,9 @@
 
     mul-float/2addr p0, p1
 
-    add-float/2addr v6, p0
+    add-float/2addr p0, v6
 
-    goto :goto_6
+    return p0
 
     :cond_4
     if-ge v5, p1, :cond_5
@@ -381,9 +379,9 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v3, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v3, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v3}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v3}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v3
 
@@ -402,9 +400,9 @@
     goto :goto_1
 
     :cond_1
-    iget-object v4, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v4, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v4}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v4}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v4
 
@@ -434,7 +432,7 @@
 
     int-to-float p0, v3
 
-    goto :goto_2
+    return p0
 
     :cond_3
     iget v0, p0, Lcom/android/camera/ui/HorizontalZoomView;->i:F
@@ -453,19 +451,19 @@
 
     int-to-float p0, v4
 
-    goto :goto_2
+    return p0
 
     :cond_4
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     const/4 v4, 0x0
 
     if-eqz v0, :cond_7
 
     :cond_5
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v0}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v0
 
@@ -515,9 +513,9 @@
 
     div-float/2addr v1, p0
 
-    sub-float p0, p1, v1
+    sub-float/2addr p1, v1
 
-    goto :goto_2
+    return p1
 
     :cond_6
     cmpg-float v9, v8, v4
@@ -548,33 +546,30 @@
 
     div-float/2addr v0, p0
 
-    add-float p0, v0, p1
+    add-float/2addr v0, p1
 
-    goto :goto_2
+    return v0
 
     :cond_7
-    move p0, v4
-
-    :goto_2
-    return p0
+    return v4
 .end method
 
 .method public final f(FI)V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     if-eqz v0, :cond_0
 
-    instance-of v1, v0, Lcom/android/camera/ui/c$c;
+    instance-of v1, v0, Lcom/android/camera/ui/b$c;
 
     if-eqz v1, :cond_0
 
-    check-cast v0, Lcom/android/camera/ui/c$c;
+    check-cast v0, Lcom/android/camera/ui/b$c;
 
     const/4 v1, 0x0
 
-    invoke-interface {v0, p0, p1, p2, v1}, Lcom/android/camera/ui/c$c;->onPositionSelect(Landroid/view/View;FII)V
+    invoke-interface {v0, p0, p1, p2, v1}, Lcom/android/camera/ui/b$c;->onPositionSelect(Landroid/view/View;FII)V
 
     :cond_0
     return-void
@@ -591,9 +586,9 @@
 
     move-result p1
 
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v0}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v0
 
@@ -607,30 +602,30 @@
 
     move-result p1
 
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     if-eqz v0, :cond_0
 
-    instance-of v1, v0, Lcom/android/camera/ui/c$c;
+    instance-of v1, v0, Lcom/android/camera/ui/b$c;
 
     if-eqz v1, :cond_0
 
-    check-cast v0, Lcom/android/camera/ui/c$c;
+    check-cast v0, Lcom/android/camera/ui/b$c;
 
     const/4 v1, 0x0
 
     const/4 v2, 0x3
 
-    invoke-interface {v0, p0, p1, v2, v1}, Lcom/android/camera/ui/c$c;->onPositionSelect(Landroid/view/View;FII)V
+    invoke-interface {v0, p0, p1, v2, v1}, Lcom/android/camera/ui/b$c;->onPositionSelect(Landroid/view/View;FII)V
 
     :cond_0
     return-void
 .end method
 
-.method public getDrawAdapter()Lcom/android/camera/ui/c$a;
+.method public getDrawAdapter()Lcom/android/camera/ui/b$a;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object p0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     return-object p0
 .end method
@@ -662,9 +657,9 @@
 
     iget v0, p0, Lcom/android/camera/ui/HorizontalZoomView;->i:F
 
-    iget-object v3, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v3, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v3}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v3}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v3
 
@@ -688,11 +683,11 @@
 .method public final i(F)V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     if-eqz v0, :cond_2
 
-    invoke-virtual {v0}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v0
 
@@ -702,9 +697,9 @@
 
     if-ltz v0, :cond_0
 
-    iget-object p1, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object p1, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {p1}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {p1}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result p1
 
@@ -713,11 +708,11 @@
     int-to-float p1, p1
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/c$a;->setCurrentValue(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/b$a;->setCurrentValue(Ljava/lang/String;)V
 
     float-to-int p1, p1
 
@@ -745,11 +740,11 @@
 
     const/4 v1, 0x2
 
-    if-ne v0, v1, :cond_5
+    if-ne v0, v1, :cond_4
 
     iget v2, p0, Lcom/android/camera/ui/HorizontalZoomView;->n:I
 
-    if-ne v0, v2, :cond_1
+    if-ne v0, v2, :cond_0
 
     iget v2, p0, Lcom/android/camera/ui/HorizontalZoomView;->w:F
 
@@ -757,38 +752,37 @@
 
     cmpl-float v2, v2, v3
 
-    if-eqz v2, :cond_0
+    if-eqz v2, :cond_4
 
     iget-boolean v2, p0, Lcom/android/camera/ui/HorizontalZoomView;->o:Z
 
-    if-ne v2, p1, :cond_1
+    if-ne v2, p1, :cond_0
+
+    goto :goto_2
 
     :cond_0
-    return-void
-
-    :cond_1
     iget-object v2, p0, Lcom/android/camera/ui/HorizontalZoomView;->u:Landroid/animation/ValueAnimator;
 
-    if-eqz v2, :cond_2
+    if-eqz v2, :cond_1
 
     invoke-virtual {v2}, Landroid/animation/ValueAnimator;->isRunning()Z
 
     move-result v2
 
-    if-eqz v2, :cond_2
+    if-eqz v2, :cond_1
 
     iget-object v2, p0, Lcom/android/camera/ui/HorizontalZoomView;->u:Landroid/animation/ValueAnimator;
 
     invoke-virtual {v2}, Landroid/animation/ValueAnimator;->cancel()V
 
-    :cond_2
+    :cond_1
     iput v0, p0, Lcom/android/camera/ui/HorizontalZoomView;->n:I
 
     iput-boolean p1, p0, Lcom/android/camera/ui/HorizontalZoomView;->o:Z
 
     new-array v1, v1, [F
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     fill-array-data v1, :array_0
 
@@ -798,7 +792,7 @@
 
     goto :goto_0
 
-    :cond_3
+    :cond_2
     fill-array-data v1, :array_1
 
     invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
@@ -808,13 +802,13 @@
     :goto_0
     iput-object v1, p0, Lcom/android/camera/ui/HorizontalZoomView;->u:Landroid/animation/ValueAnimator;
 
-    if-eqz p1, :cond_4
+    if-eqz p1, :cond_3
 
     const-wide/16 v2, 0xc8
 
     goto :goto_1
 
-    :cond_4
+    :cond_3
     const-wide/16 v2, 0x190
 
     :goto_1
@@ -822,7 +816,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, LA/c0;->j(Landroid/animation/ValueAnimator;)V
+    invoke-static {v1}, LC/P;->l(Landroid/animation/ValueAnimator;)V
 
     iget-object v1, p0, Lcom/android/camera/ui/HorizontalZoomView;->u:Landroid/animation/ValueAnimator;
 
@@ -844,7 +838,8 @@
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
-    :cond_5
+    :cond_4
+    :goto_2
     return-void
 
     nop
@@ -929,7 +924,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LA/c0;->j(Landroid/animation/ValueAnimator;)V
+    invoke-static {v0}, LC/P;->l(Landroid/animation/ValueAnimator;)V
 
     iget-object v0, p0, Lcom/android/camera/ui/HorizontalZoomView;->u:Landroid/animation/ValueAnimator;
 
@@ -1036,9 +1031,9 @@
 
     move-result v0
 
-    iget-object v1, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v1, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/c$a;->isSingleValueLine(I)Z
+    invoke-virtual {v1, v0}, Lcom/android/camera/ui/b$a;->isSingleValueLine(I)Z
 
     move-result v1
 
@@ -1068,7 +1063,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/HorizontalZoomView;->j(Z)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     if-eqz v1, :cond_2
@@ -1083,11 +1078,11 @@
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/HorizontalZoomView;->g(F)V
 
     :goto_1
-    iget-object p1, p0, Lcom/android/camera/ui/c;->d:Lcom/android/camera/ui/c$e;
+    iget-object p1, p0, Lcom/android/camera/ui/b;->d:Lcom/android/camera/ui/b$e;
 
     if-eqz p1, :cond_3
 
-    invoke-interface {p1, v2}, Lcom/android/camera/ui/c$e;->onTouchUpState(I)V
+    invoke-interface {p1, v2}, Lcom/android/camera/ui/b$e;->onTouchUpState(I)V
 
     :cond_3
     invoke-virtual {p0, v0}, Lcom/android/camera/ui/HorizontalZoomView;->d(I)F
@@ -1096,7 +1091,6 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/HorizontalZoomView;->k(F)V
 
-    :goto_2
     return-void
 .end method
 
@@ -1116,11 +1110,11 @@
 .end method
 
 .method public onDraw(Landroid/graphics/Canvas;)V
-    .locals 19
+    .locals 21
 
     move-object/from16 v0, p0
 
-    move-object/from16 v7, p1
+    move-object/from16 v3, p1
 
     iget v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->l:F
 
@@ -1128,30 +1122,30 @@
 
     cmpl-float v1, v1, v2
 
-    const/16 v8, -0x64
+    const/16 v7, -0x64
 
-    const/4 v9, -0x1
+    const/4 v8, -0x1
 
     if-eqz v1, :cond_0
 
     iget v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->j:I
 
-    if-ne v1, v9, :cond_0
+    if-ne v1, v8, :cond_0
 
-    iput v8, v0, Lcom/android/camera/ui/HorizontalZoomView;->j:I
+    iput v7, v0, Lcom/android/camera/ui/HorizontalZoomView;->j:I
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v2
 
     sub-int/2addr v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
 
     move-result v2
 
@@ -1159,36 +1153,36 @@
 
     int-to-float v1, v1
 
-    const/high16 v10, 0x40000000    # 2.0f
+    const/high16 v9, 0x40000000    # 2.0f
 
-    div-float v11, v1, v10
+    div-float v10, v1, v9
 
-    iget-object v1, v0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v1, v0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     if-nez v1, :cond_1
 
-    return-void
+    goto/16 :goto_9
 
     :cond_1
     iget v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->g:F
 
-    const/4 v12, 0x0
+    const/4 v11, 0x0
 
-    cmpl-float v1, v1, v12
+    cmpl-float v1, v1, v11
 
     if-nez v1, :cond_2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
     move-result v2
 
     sub-int/2addr v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
 
     move-result v2
 
@@ -1198,138 +1192,140 @@
 
     iput v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->g:F
 
-    iget-object v2, v0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v2, v0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v2, v1}, Lcom/android/camera/ui/c$a;->setAvailableWidth(F)V
+    invoke-virtual {v2, v1}, Lcom/android/camera/ui/b$a;->setAvailableWidth(F)V
 
     :cond_2
     iget-boolean v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->t:Z
 
-    const/4 v13, 0x1
+    const/4 v12, 0x1
 
-    const/4 v14, 0x0
+    const/4 v13, 0x0
 
     if-eqz v1, :cond_3
 
-    iget-object v2, v0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v2, v0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v2}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v2}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v2
 
-    sub-int/2addr v2, v13
+    sub-int/2addr v2, v12
 
-    move v15, v2
+    move v14, v2
 
     goto :goto_0
 
     :cond_3
-    move v15, v14
+    move v14, v13
 
     :goto_0
     if-eqz v1, :cond_4
 
-    move v6, v14
+    move v15, v13
 
     goto :goto_1
 
     :cond_4
-    iget-object v2, v0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v2, v0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v2}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v2}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v2
 
-    sub-int/2addr v2, v13
+    sub-int/2addr v2, v12
 
-    move v6, v2
+    move v15, v2
 
     :goto_1
     if-eqz v1, :cond_5
 
-    move/from16 v16, v9
+    move/from16 v16, v8
 
     goto :goto_2
 
     :cond_5
-    move/from16 v16, v13
+    move/from16 v16, v12
 
     :goto_2
     iget v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->h:F
 
-    invoke-virtual {v0, v15}, Lcom/android/camera/ui/HorizontalZoomView;->c(I)F
+    invoke-virtual {v0, v14}, Lcom/android/camera/ui/HorizontalZoomView;->c(I)F
 
     move-result v2
 
-    div-float/2addr v2, v10
+    div-float/2addr v2, v9
 
     add-float/2addr v2, v1
 
     iget v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->j:I
 
-    if-eq v1, v8, :cond_9
+    if-eq v1, v7, :cond_8
 
-    move v10, v14
+    move v9, v13
 
     :goto_3
-    iget-object v1, v0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v1, v0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v1}, Lcom/android/camera/ui/c$a;->getCount()I
-
-    move-result v1
-
-    if-ge v10, v1, :cond_7
-
-    mul-int v1, v10, v16
-
-    add-int v3, v1, v15
-
-    invoke-virtual {v0, v3}, Lcom/android/camera/ui/HorizontalZoomView;->b(I)F
+    invoke-virtual {v1}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v1
 
-    add-float v12, v1, v2
+    if-ge v9, v1, :cond_7
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    mul-int v1, v9, v16
 
-    invoke-virtual {v7, v12, v11}, Landroid/graphics/Canvas;->translate(FF)V
+    add-int/2addr v1, v14
 
-    iget-object v1, v0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/HorizontalZoomView;->b(I)F
 
-    iget v2, v0, Lcom/android/camera/ui/HorizontalZoomView;->j:I
+    move-result v4
 
-    if-ne v2, v3, :cond_6
+    add-float v11, v4, v2
 
-    move v4, v13
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->save()I
+
+    invoke-virtual {v3, v11, v10}, Landroid/graphics/Canvas;->translate(FF)V
+
+    iget-object v2, v0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
+
+    iget v4, v0, Lcom/android/camera/ui/HorizontalZoomView;->j:I
+
+    if-ne v4, v1, :cond_6
+
+    move v4, v12
 
     goto :goto_4
 
     :cond_6
-    move v4, v14
+    move v4, v13
 
     :goto_4
     iget v5, v0, Lcom/android/camera/ui/HorizontalZoomView;->n:I
 
     iget v6, v0, Lcom/android/camera/ui/HorizontalZoomView;->w:F
 
-    move v2, v3
+    move-object/from16 v20, v2
 
-    move-object/from16 v3, p1
+    move v2, v1
 
-    invoke-virtual/range {v1 .. v6}, Lcom/android/camera/ui/c$a;->draw(ILandroid/graphics/Canvas;ZIF)V
+    move-object/from16 v1, v20
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
+    invoke-virtual/range {v1 .. v6}, Lcom/android/camera/ui/b$a;->draw(ILandroid/graphics/Canvas;ZIF)V
 
-    add-int/lit8 v10, v10, 0x1
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->restore()V
 
-    move v2, v12
+    add-int/lit8 v9, v9, 0x1
+
+    move v2, v11
 
     goto :goto_3
 
     :cond_7
     iget v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->j:I
 
-    if-eq v1, v9, :cond_8
+    if-eq v1, v8, :cond_11
 
     invoke-virtual {v0, v1}, Lcom/android/camera/ui/HorizontalZoomView;->d(I)F
 
@@ -1337,33 +1333,32 @@
 
     iput v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->l:F
 
-    iput v8, v0, Lcom/android/camera/ui/HorizontalZoomView;->j:I
+    iput v7, v0, Lcom/android/camera/ui/HorizontalZoomView;->j:I
 
-    :cond_8
     return-void
 
-    :cond_9
+    :cond_8
     iget v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->k:F
 
-    const/high16 v3, -0x3d380000    # -100.0f
+    const/high16 v4, -0x3d380000    # -100.0f
 
-    cmpl-float v4, v1, v3
+    cmpl-float v5, v1, v4
 
-    if-eqz v4, :cond_a
+    if-eqz v5, :cond_9
 
     invoke-static {v1}, Ljava/lang/Math;->round(F)I
 
     move-result v1
 
-    iget-object v4, v0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v5, v0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v4}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v5}, Lcom/android/camera/ui/b$a;->getCount()I
 
-    move-result v4
+    move-result v5
 
-    sub-int/2addr v4, v13
+    sub-int/2addr v5, v12
 
-    invoke-static {v1, v14, v4}, Landroidx/core/math/MathUtils;->clamp(III)I
+    invoke-static {v1, v13, v5}, Landroidx/core/math/MathUtils;->clamp(III)I
 
     move-result v1
 
@@ -1373,9 +1368,9 @@
 
     iput v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->l:F
 
-    iput v3, v0, Lcom/android/camera/ui/HorizontalZoomView;->k:F
+    iput v4, v0, Lcom/android/camera/ui/HorizontalZoomView;->k:F
 
-    :cond_a
+    :cond_9
     iget v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->l:F
 
     invoke-virtual {v0, v1}, Lcom/android/camera/ui/HorizontalZoomView;->h(F)F
@@ -1384,214 +1379,211 @@
 
     iput v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->l:F
 
-    move v3, v13
+    move v4, v12
 
-    move v1, v14
+    move v1, v13
 
     :goto_5
-    iget-object v4, v0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v5, v0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v4}, Lcom/android/camera/ui/c$a;->getCount()I
-
-    move-result v4
-
-    if-ge v1, v4, :cond_11
-
-    mul-int v4, v1, v16
-
-    add-int/2addr v4, v15
-
-    add-int/lit8 v8, v1, 0x1
-
-    mul-int v1, v8, v16
-
-    add-int/2addr v1, v15
-
-    invoke-virtual {v0, v4}, Lcom/android/camera/ui/HorizontalZoomView;->b(I)F
+    invoke-virtual {v5}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v5
 
-    add-float/2addr v5, v2
+    if-ge v1, v5, :cond_10
 
-    iget v2, v0, Lcom/android/camera/ui/HorizontalZoomView;->l:F
+    mul-int v5, v1, v16
 
-    sub-float v13, v5, v2
+    add-int/2addr v5, v14
 
-    if-eqz v3, :cond_f
+    add-int/lit8 v7, v1, 0x1
 
-    iget v14, v0, Lcom/android/camera/ui/HorizontalZoomView;->h:F
+    mul-int v1, v7, v16
 
-    invoke-virtual {v0, v15}, Lcom/android/camera/ui/HorizontalZoomView;->c(I)F
+    add-int/2addr v1, v14
 
-    move-result v17
+    invoke-virtual {v0, v5}, Lcom/android/camera/ui/HorizontalZoomView;->b(I)F
 
-    div-float v17, v17, v10
+    move-result v6
 
-    add-float v17, v17, v14
+    add-float/2addr v2, v6
 
-    cmpg-float v2, v2, v17
+    iget v6, v0, Lcom/android/camera/ui/HorizontalZoomView;->l:F
 
-    if-gtz v2, :cond_b
+    move/from16 v17, v9
 
-    move v13, v15
+    sub-float v9, v2, v6
 
-    :goto_6
-    const/4 v9, 0x0
+    move/from16 v18, v11
 
-    goto :goto_7
+    if-eqz v4, :cond_e
 
-    :cond_b
-    iget v2, v0, Lcom/android/camera/ui/HorizontalZoomView;->l:F
+    iget v11, v0, Lcom/android/camera/ui/HorizontalZoomView;->h:F
 
-    iget v14, v0, Lcom/android/camera/ui/HorizontalZoomView;->i:F
+    invoke-virtual {v0, v14}, Lcom/android/camera/ui/HorizontalZoomView;->c(I)F
 
-    invoke-virtual {v0, v6}, Lcom/android/camera/ui/HorizontalZoomView;->c(I)F
+    move-result v19
 
-    move-result v17
+    div-float v19, v19, v17
 
-    div-float v17, v17, v10
+    add-float v19, v19, v11
 
-    sub-float v14, v14, v17
+    cmpg-float v6, v6, v19
 
-    cmpl-float v2, v2, v14
+    if-gtz v6, :cond_a
 
-    if-ltz v2, :cond_c
+    move v8, v13
 
-    move v13, v6
+    move v9, v14
 
     goto :goto_6
 
-    :cond_c
-    cmpg-float v2, v13, v12
+    :cond_a
+    iget v6, v0, Lcom/android/camera/ui/HorizontalZoomView;->l:F
 
-    if-gtz v2, :cond_d
+    iget v11, v0, Lcom/android/camera/ui/HorizontalZoomView;->i:F
 
-    neg-float v2, v13
+    invoke-virtual {v0, v15}, Lcom/android/camera/ui/HorizontalZoomView;->c(I)F
+
+    move-result v19
+
+    div-float v19, v19, v17
+
+    sub-float v11, v11, v19
+
+    cmpl-float v6, v6, v11
+
+    if-ltz v6, :cond_b
+
+    move v8, v13
+
+    move v9, v15
+
+    goto :goto_6
+
+    :cond_b
+    cmpg-float v6, v9, v18
+
+    if-gtz v6, :cond_c
+
+    neg-float v6, v9
 
     invoke-virtual {v0, v1}, Lcom/android/camera/ui/HorizontalZoomView;->b(I)F
 
     move-result v1
 
-    div-float/2addr v1, v10
+    div-float v1, v1, v17
 
-    cmpg-float v1, v2, v1
+    cmpg-float v1, v6, v1
 
-    if-lez v1, :cond_e
+    if-lez v1, :cond_d
 
-    :cond_d
-    cmpl-float v1, v13, v12
+    :cond_c
+    cmpl-float v1, v9, v18
 
-    if-ltz v1, :cond_f
+    if-ltz v1, :cond_e
 
-    invoke-virtual {v0, v4}, Lcom/android/camera/ui/HorizontalZoomView;->b(I)F
+    invoke-virtual {v0, v5}, Lcom/android/camera/ui/HorizontalZoomView;->b(I)F
 
     move-result v1
 
-    div-float/2addr v1, v10
+    div-float v1, v1, v17
 
-    cmpg-float v1, v13, v1
+    cmpg-float v1, v9, v1
 
-    if-gtz v1, :cond_f
+    if-gtz v1, :cond_e
 
-    :cond_e
-    move v13, v4
+    :cond_d
+    move v9, v5
+
+    move v8, v13
 
     goto :goto_6
 
-    :cond_f
-    move v13, v9
+    :cond_e
+    move v9, v8
 
-    move v9, v3
+    move v8, v4
+
+    :goto_6
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->save()I
+
+    invoke-virtual {v3, v2, v10}, Landroid/graphics/Canvas;->translate(FF)V
+
+    iget-object v1, v0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
+
+    if-nez v8, :cond_f
+
+    if-ne v9, v5, :cond_f
+
+    move v4, v12
 
     :goto_7
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    move v6, v2
 
-    invoke-virtual {v7, v5, v11}, Landroid/graphics/Canvas;->translate(FF)V
-
-    iget-object v1, v0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
-
-    if-nez v9, :cond_10
-
-    if-ne v13, v4, :cond_10
-
-    const/4 v14, 0x1
+    move v2, v5
 
     goto :goto_8
 
-    :cond_10
-    const/4 v14, 0x0
+    :cond_f
+    move v4, v13
+
+    goto :goto_7
 
     :goto_8
-    iget v3, v0, Lcom/android/camera/ui/HorizontalZoomView;->n:I
+    iget v5, v0, Lcom/android/camera/ui/HorizontalZoomView;->n:I
 
-    iget v2, v0, Lcom/android/camera/ui/HorizontalZoomView;->w:F
+    move v11, v6
 
-    move/from16 v17, v2
+    iget v6, v0, Lcom/android/camera/ui/HorizontalZoomView;->w:F
 
-    move v2, v4
+    invoke-virtual/range {v1 .. v6}, Lcom/android/camera/ui/b$a;->draw(ILandroid/graphics/Canvas;ZIF)V
 
-    move/from16 v18, v3
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->restore()V
 
-    move-object/from16 v3, p1
+    move v1, v7
 
-    move v4, v14
+    move v4, v8
 
-    move v14, v5
+    move v8, v9
 
-    move/from16 v5, v18
+    move v2, v11
 
-    move/from16 v18, v6
+    move/from16 v9, v17
 
-    move/from16 v6, v17
-
-    invoke-virtual/range {v1 .. v6}, Lcom/android/camera/ui/c$a;->draw(ILandroid/graphics/Canvas;ZIF)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
-
-    move v1, v8
-
-    move v3, v9
-
-    move v9, v13
-
-    move v2, v14
-
-    move/from16 v6, v18
-
-    const/4 v13, 0x1
-
-    const/4 v14, 0x0
+    move/from16 v11, v18
 
     goto/16 :goto_5
 
-    :cond_11
-    if-eqz v3, :cond_12
+    :cond_10
+    if-eqz v4, :cond_11
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->save()I
 
     iget v1, v0, Lcom/android/camera/ui/HorizontalZoomView;->l:F
 
-    invoke-virtual {v7, v1, v11}, Landroid/graphics/Canvas;->translate(FF)V
+    invoke-virtual {v3, v1, v10}, Landroid/graphics/Canvas;->translate(FF)V
 
-    iget-object v1, v0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v1, v0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
+
+    move v3, v4
 
     iget v4, v0, Lcom/android/camera/ui/HorizontalZoomView;->n:I
 
     iget v5, v0, Lcom/android/camera/ui/HorizontalZoomView;->w:F
 
-    const/4 v2, -0x1
-
     move-object v0, v1
 
-    move v1, v2
+    const/4 v1, -0x1
 
     move-object/from16 v2, p1
 
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/c$a;->draw(ILandroid/graphics/Canvas;ZIF)V
+    invoke-virtual/range {v0 .. v5}, Lcom/android/camera/ui/b$a;->draw(ILandroid/graphics/Canvas;ZIF)V
 
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
 
-    :cond_12
+    :cond_11
+    :goto_9
     return-void
 .end method
 
@@ -1633,9 +1625,9 @@
 
     if-eqz v2, :cond_1
 
-    iget-object v2, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v2, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v2}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v2}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v2
 
@@ -1652,9 +1644,9 @@
 
     invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityNodeInfo;->addAction(Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;)V
 
-    iget-object p0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object p0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {p0}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {p0}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result p0
 
@@ -1688,7 +1680,7 @@
 
     invoke-super {p0, p1, p2}, Landroid/view/View;->onMeasure(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
@@ -1735,7 +1727,7 @@
 
     iput p1, p0, Lcom/android/camera/ui/HorizontalZoomView;->g:F
 
-    iget-object p0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object p0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     if-eqz p0, :cond_1
 
@@ -1745,10 +1737,9 @@
 
     if-lez p2, :cond_1
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/c$a;->setAvailableWidth(F)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ui/b$a;->setAvailableWidth(F)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1777,7 +1768,7 @@
     return v1
 
     :cond_1
-    invoke-super {p0, p1}, Lcom/android/camera/ui/c;->onTouchEvent(Landroid/view/MotionEvent;)Z
+    invoke-super {p0, p1}, Lcom/android/camera/ui/b;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
     move-result v0
 
@@ -1807,11 +1798,11 @@
     goto/16 :goto_2
 
     :cond_3
-    iget-object v0, p0, Lcom/android/camera/ui/c;->d:Lcom/android/camera/ui/c$e;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->d:Lcom/android/camera/ui/b$e;
 
     if-eqz v0, :cond_4
 
-    invoke-interface {v0, v4}, Lcom/android/camera/ui/c$e;->onTouchUpState(I)V
+    invoke-interface {v0, v4}, Lcom/android/camera/ui/b$e;->onTouchUpState(I)V
 
     :cond_4
     iput v1, p0, Lcom/android/camera/ui/HorizontalZoomView;->m:I
@@ -1934,11 +1925,11 @@
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/ui/HorizontalZoomView;->m(FZ)V
 
     :goto_1
-    iget-object v0, p0, Lcom/android/camera/ui/c;->d:Lcom/android/camera/ui/c$e;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->d:Lcom/android/camera/ui/b$e;
 
     if-eqz v0, :cond_b
 
-    invoke-interface {v0, v4}, Lcom/android/camera/ui/c$e;->onTouchUpState(I)V
+    invoke-interface {v0, v4}, Lcom/android/camera/ui/b$e;->onTouchUpState(I)V
 
     :cond_b
     iput v1, p0, Lcom/android/camera/ui/HorizontalZoomView;->m:I
@@ -2025,7 +2016,7 @@
 
     if-eqz p2, :cond_1
 
-    return v0
+    goto :goto_0
 
     :cond_1
     iget p2, p0, Lcom/android/camera/ui/HorizontalZoomView;->l:F
@@ -2054,16 +2045,16 @@
 
     invoke-virtual {p0, p1, v2}, Lcom/android/camera/ui/HorizontalZoomView;->f(FI)V
 
-    goto :goto_0
+    return v0
 
     :cond_2
     const/16 v1, 0x1000
 
     if-ne p1, v1, :cond_3
 
-    iget-object p1, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object p1, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {p1}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {p1}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result p1
 
@@ -2087,11 +2078,11 @@
 .method public setIndexButtonSelection(F)V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     if-eqz v0, :cond_2
 
-    invoke-virtual {v0}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v0
 
@@ -2101,9 +2092,9 @@
 
     if-ltz v0, :cond_0
 
-    iget-object p1, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object p1, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {p1}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {p1}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result p1
 
@@ -2112,21 +2103,21 @@
     int-to-float p1, p1
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/c$a;->setCurrentValue(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/b$a;->setCurrentValue(Ljava/lang/String;)V
 
     const/4 v0, 0x4
 
     invoke-virtual {p0, p1, v0}, Lcom/android/camera/ui/HorizontalZoomView;->f(FI)V
 
-    iget-object v1, p0, Lcom/android/camera/ui/c;->d:Lcom/android/camera/ui/c$e;
+    iget-object v1, p0, Lcom/android/camera/ui/b;->d:Lcom/android/camera/ui/b$e;
 
     if-eqz v1, :cond_1
 
-    invoke-interface {v1, v0}, Lcom/android/camera/ui/c$e;->onTouchUpState(I)V
+    invoke-interface {v1, v0}, Lcom/android/camera/ui/b$e;->onTouchUpState(I)V
 
     :cond_1
     invoke-static {p1}, Ljava/lang/Math;->round(F)I
@@ -2146,7 +2137,7 @@
 .method public setRotate(I)V
     .locals 0
 
-    iget-object p1, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object p1, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     if-eqz p1, :cond_0
 
@@ -2159,11 +2150,11 @@
 .method public setSelection(F)V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/c$a;->setCurrentValue(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/b$a;->setCurrentValue(Ljava/lang/String;)V
 
     iget v0, p0, Lcom/android/camera/ui/HorizontalZoomView;->g:F
 
@@ -2184,9 +2175,9 @@
 
     move-result p1
 
-    iget-object v0, p0, Lcom/android/camera/ui/c;->b:Lcom/android/camera/ui/c$a;
+    iget-object v0, p0, Lcom/android/camera/ui/b;->b:Lcom/android/camera/ui/b$a;
 
-    invoke-virtual {v0}, Lcom/android/camera/ui/c$a;->getCount()I
+    invoke-virtual {v0}, Lcom/android/camera/ui/b$a;->getCount()I
 
     move-result v0
 
@@ -2232,7 +2223,7 @@
     return-void
 .end method
 
-.method public setTipsStatesChangesListener(Lcom/android/camera/ui/c$d;)V
+.method public setTipsStatesChangesListener(Lcom/android/camera/ui/b$d;)V
     .locals 0
 
     return-void

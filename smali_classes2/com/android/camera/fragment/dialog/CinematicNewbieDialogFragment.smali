@@ -34,34 +34,34 @@
     return-void
 .end method
 
-.method public static X9()V
+.method public static Ga()V
     .locals 3
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lea/a;->f()Lea/a;
+    invoke-virtual {v0}, Lga/a;->f()Lga/a;
 
     const-string v1, "pref_camera_first_cinematic_use_hint_shown_key"
 
     const/4 v2, 0x0
 
-    invoke-virtual {v0, v1, v2}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    invoke-virtual {v0, v1, v2}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
 
-    invoke-virtual {v0}, Lea/a;->b()V
+    invoke-virtual {v0}, Lga/a;->b()V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lea/a;->f()Lea/a;
+    invoke-virtual {v0}, Lga/a;->f()Lga/a;
 
     const-string v1, "pref_camera_first_cclock_use_hint_shown_key"
 
-    invoke-virtual {v0, v1, v2}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    invoke-virtual {v0, v1, v2}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
 
-    invoke-virtual {v0}, Lea/a;->b()V
+    invoke-virtual {v0}, Lga/a;->b()V
 
     return-void
 .end method
@@ -75,7 +75,7 @@
 
     invoke-super {p0}, Landroidx/fragment/app/DialogFragment;->dismiss()V
 
-    invoke-static {}, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment;->X9()V
+    invoke-static {}, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment;->Ga()V
 
     return-void
 .end method
@@ -111,7 +111,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dialog/AiSceneNewbieDialogFragment;->onBackEvent(I)Z
 
-    invoke-static {}, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment;->X9()V
+    invoke-static {}, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment;->Ga()V
 
     return-void
 .end method
@@ -183,13 +183,13 @@
 
     new-instance v1, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment$b;
 
-    const v2, 0x7f140427
+    const v2, 0x7f14046e
 
     const v3, 0x7f08019b
 
-    const v4, 0x7f140426
+    const v4, 0x7f14046d
 
-    const v5, 0x7f140425
+    const v5, 0x7f14046c
 
     invoke-direct {v1, v2, v3, v4, v5}, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment$b;-><init>(IIII)V
 
@@ -199,13 +199,13 @@
 
     new-instance v1, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment$b;
 
-    const v2, 0x7f1403a9
+    const v2, 0x7f1403b4
 
     const v3, 0x7f080197
 
-    const v4, 0x7f1403ab
+    const v4, 0x7f1403b6
 
-    const v5, 0x7f1403a8
+    const v5, 0x7f1403b3
 
     invoke-direct {v1, v4, v3, v2, v5}, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment$b;-><init>(IIII)V
 
@@ -215,7 +215,7 @@
 
     new-instance v1, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment$b;
 
-    const v2, 0x7f1403aa
+    const v2, 0x7f1403b5
 
     const v3, 0x7f080198
 
@@ -223,7 +223,7 @@
 
     invoke-virtual {p3, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    sget p3, Ls0/e;->g:I
+    sget p3, Lu0/d;->g:I
 
     iget-object v1, p0, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment;->a:Lcom/android/camera/ui/WrapContentHeightViewPager;
 
@@ -257,9 +257,9 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment;->a:Lcom/android/camera/ui/WrapContentHeightViewPager;
 
-    new-instance v3, LX1/d;
+    new-instance v3, LZ1/e;
 
-    invoke-direct {v3, p0}, LX1/d;-><init>(Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment;)V
+    invoke-direct {v3, p0}, LZ1/e;-><init>(Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment;)V
 
     invoke-virtual {v2, v3}, Landroidx/viewpager/widget/ViewPager;->addOnPageChangeListener(Landroidx/viewpager/widget/ViewPager$OnPageChangeListener;)V
 
@@ -311,7 +311,7 @@
 
     invoke-super {p0}, Landroidx/fragment/app/DialogFragment;->onStop()V
 
-    invoke-static {}, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment;->X9()V
+    invoke-static {}, Lcom/android/camera/fragment/dialog/CinematicNewbieDialogFragment;->Ga()V
 
     return-void
 .end method

@@ -26,7 +26,7 @@
         "Landroid/hardware/Camera;",
         "kotlin.jvm.PlatformType",
         "it",
-        "Lkf/A;",
+        "Lnf/x;",
         "onAutoFocus",
         "(ZLandroid/hardware/Camera;)V",
         "<anonymous>"

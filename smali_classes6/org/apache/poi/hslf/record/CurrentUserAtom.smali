@@ -447,7 +447,7 @@
 
     const-string v7, " found, treating as if there was no username set"
 
-    invoke-static {v0, v1, v6, v7}, LE5/a;->f(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v6, v7}, LAc/d0;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -502,7 +502,7 @@
 
     iput-object v0, p0, Lorg/apache/poi/hslf/record/CurrentUserAtom;->lastEditUser:Ljava/lang/String;
 
-    goto :goto_2
+    return-void
 
     :cond_4
     new-array v1, v0, [B
@@ -517,7 +517,6 @@
 
     iput-object v0, p0, Lorg/apache/poi/hslf/record/CurrentUserAtom;->lastEditUser:Ljava/lang/String;
 
-    :goto_2
     return-void
 .end method
 

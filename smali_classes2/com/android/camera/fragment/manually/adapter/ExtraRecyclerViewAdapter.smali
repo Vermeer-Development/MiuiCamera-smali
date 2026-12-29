@@ -28,11 +28,11 @@
 
 .field protected final mItemWidth:I
 
-.field protected final mManuallyListener:Li2/k;
+.field protected final mManuallyListener:Lk2/o;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/data/data/c;ILi2/k;II)V
+.method public constructor <init>(Lcom/android/camera/data/data/c;ILk2/o;II)V
     .locals 7
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -52,12 +52,12 @@
     move v6, p5
 
     .line 1
-    invoke-direct/range {v0 .. v6}, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;-><init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILi2/k;II)V
+    invoke-direct/range {v0 .. v6}, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;-><init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILk2/o;II)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILi2/k;II)V
+.method public constructor <init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILk2/o;II)V
     .locals 0
 
     .line 2
@@ -73,7 +73,7 @@
     iput p3, p0, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;->mCurrentMode:I
 
     .line 6
-    iput-object p4, p0, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;->mManuallyListener:Li2/k;
+    iput-object p4, p0, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;->mManuallyListener:Lk2/o;
 
     .line 7
     iput p5, p0, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;->mItemWidth:I
@@ -107,12 +107,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -398,7 +397,7 @@
         }
     .end annotation
 
-    if-eqz p3, :cond_1
+    if-eqz p3, :cond_2
 
     .line 3
     invoke-interface {p3}, Ljava/util/List;->isEmpty()Z
@@ -419,7 +418,7 @@
 
     instance-of v0, v0, Ljava/lang/Boolean;
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
     .line 5
     invoke-interface {p3, p2}, Ljava/util/List;->get(I)Ljava/lang/Object;
@@ -430,15 +429,14 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;->updateItemSelectState(Lcom/android/camera/fragment/CommonRecyclerViewHolder;Ljava/lang/Boolean;)V
 
-    goto :goto_1
+    :cond_1
+    return-void
 
     .line 6
-    :cond_1
+    :cond_2
     :goto_0
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;->onBindViewHolder(Lcom/android/camera/fragment/CommonRecyclerViewHolder;I)V
 
-    :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -455,16 +453,16 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
@@ -533,7 +531,7 @@
     invoke-virtual {p0, v0, p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(ILjava/lang/Object;)V
 
     :cond_3
-    iget-object v0, p0, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;->mManuallyListener:Li2/k;
+    iget-object v0, p0, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;->mManuallyListener:Lk2/o;
 
     if-eqz v0, :cond_4
 
@@ -545,9 +543,10 @@
 
     const/4 v4, 0x0
 
-    invoke-interface/range {v0 .. v6}, Li2/k;->onManuallyDataChanged(Lcom/android/camera/data/data/c;Ljava/lang/String;Ljava/lang/String;ZII)V
+    invoke-interface/range {v0 .. v6}, Lk2/o;->onManuallyDataChanged(Lcom/android/camera/data/data/c;Ljava/lang/String;Ljava/lang/String;ZII)V
 
     :cond_4
+    :goto_0
     return-void
 .end method
 
@@ -570,7 +569,7 @@
     const/4 v0, 0x0
 
     .line 1
-    invoke-static {p1, p2, p1, v0}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p2, p1, v0}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 

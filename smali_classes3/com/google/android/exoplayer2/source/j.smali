@@ -46,11 +46,11 @@
 .method public final run()V
     .locals 6
 
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/j;->a:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
+
     iget-object v2, p0, Lcom/google/android/exoplayer2/source/j;->c:Lcom/google/android/exoplayer2/source/LoadEventInfo;
 
     iget-object v3, p0, Lcom/google/android/exoplayer2/source/j;->d:Lcom/google/android/exoplayer2/source/MediaLoadData;
-
-    iget-object v0, p0, Lcom/google/android/exoplayer2/source/j;->a:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/source/j;->b:Lcom/google/android/exoplayer2/source/MediaSourceEventListener;
 

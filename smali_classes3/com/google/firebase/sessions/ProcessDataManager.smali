@@ -25,7 +25,7 @@
         "isColdStart",
         "(Ljava/util/Map;)Z",
         "isMyProcessStale",
-        "Lkf/A;",
+        "Lnf/x;",
         "onSessionGenerated",
         "()V",
         "updateProcessDataMap",

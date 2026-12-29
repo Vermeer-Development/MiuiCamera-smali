@@ -27,7 +27,7 @@
     d2 = {
         "androidx/lifecycle/ComputableLiveData$_liveData$1",
         "Landroidx/lifecycle/LiveData;",
-        "Lkf/A;",
+        "Lnf/x;",
         "onActive",
         "()V",
         "lifecycle-livedata_release"

@@ -4,18 +4,18 @@
 
 
 # instance fields
-.field public final a:LA9/a;
+.field public final a:LB9/a;
 
 
 # direct methods
-.method public constructor <init>(LA9/a;)V
+.method public constructor <init>(LB9/a;)V
     .locals 1
 
     const/4 v0, 0x0
 
     invoke-direct {p0, v0}, Landroid/os/ResultReceiver;-><init>(Landroid/os/Handler;)V
 
-    iput-object p1, p0, Lcom/market/pm/api/MarketInstallObserver;->a:LA9/a;
+    iput-object p1, p0, Lcom/market/pm/api/MarketInstallObserver;->a:LB9/a;
 
     return-void
 .end method
@@ -27,7 +27,7 @@
 
     invoke-super {p0, p1, p2}, Landroid/os/ResultReceiver;->onReceiveResult(ILandroid/os/Bundle;)V
 
-    iget-object p0, p0, Lcom/market/pm/api/MarketInstallObserver;->a:LA9/a;
+    iget-object p0, p0, Lcom/market/pm/api/MarketInstallObserver;->a:LB9/a;
 
     if-eqz p0, :cond_6
 
@@ -39,7 +39,9 @@
 
     const/4 v3, 0x0
 
-    iget-object v4, p0, LA9/a;->a:LX0/a;
+    iget-object v4, p0, LB9/a;->a:Ljava/lang/Object;
+
+    check-cast v4, LAc/c0;
 
     const-string v5, "returnCode"
 
@@ -62,7 +64,9 @@
 
     invoke-static {v2, p2, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, p0, LA9/a;->b:Landroidx/fragment/app/FragmentActivity;
+    iget-object p0, p0, LB9/a;->b:Ljava/lang/Object;
+
+    check-cast p0, Landroidx/fragment/app/FragmentActivity;
 
     invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
@@ -76,9 +80,9 @@
     move-object v1, p0
 
     :goto_0
-    invoke-virtual {v4, v1, v3}, LX0/a;->a(Ljava/lang/String;Z)V
+    invoke-virtual {v4, v1, v3}, LAc/c0;->a(Ljava/lang/String;Z)V
 
-    goto :goto_3
+    return-void
 
     :cond_2
     invoke-virtual {p2, v6}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
@@ -119,9 +123,9 @@
     move-object v1, p0
 
     :goto_1
-    invoke-virtual {v4, v1, v3}, LX0/a;->a(Ljava/lang/String;Z)V
+    invoke-virtual {v4, v1, v3}, LAc/c0;->a(Ljava/lang/String;Z)V
 
-    goto :goto_3
+    return-void
 
     :cond_4
     invoke-virtual {p2, v6}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
@@ -134,7 +138,7 @@
 
     const-string p2, "installForGlobal: installed, returnCode is "
 
-    invoke-static {p1, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -150,7 +154,7 @@
     move-object v1, p0
 
     :goto_2
-    invoke-virtual {v4, v1, v0}, LX0/a;->a(Ljava/lang/String;Z)V
+    invoke-virtual {v4, v1, v0}, LAc/c0;->a(Ljava/lang/String;Z)V
 
     :cond_6
     :goto_3

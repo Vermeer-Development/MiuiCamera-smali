@@ -4,9 +4,9 @@
 
 # interfaces
 .implements Lio/reactivex/functions/Consumer;
-.implements Lcom/android/camera/ui/c$e;
-.implements LV3/r0;
-.implements Lcom/android/camera/fragment/beauty/p;
+.implements Lcom/android/camera/ui/b$e;
+.implements LX3/r0;
+.implements Lcom/android/camera/fragment/beauty/l;
 
 
 # annotations
@@ -16,30 +16,30 @@
         "Lio/reactivex/functions/Consumer<",
         "Ljava/lang/Integer;",
         ">;",
-        "Lcom/android/camera/ui/c$e;",
-        "LV3/r0;",
-        "Lcom/android/camera/fragment/beauty/p;"
+        "Lcom/android/camera/ui/b$e;",
+        "LX3/r0;",
+        "Lcom/android/camera/fragment/beauty/l;"
     }
 .end annotation
 
 
 # instance fields
-.field public a:LA/B3;
+.field public a:LC/a3;
 
 .field public b:Ljava/util/HashMap;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/HashMap<",
             "Ljava/lang/String;",
-            "LA/B3;",
+            "LC/a3;",
             ">;"
         }
     .end annotation
 .end field
 
-.field public c:Lf0/b0;
+.field public c:Lh0/g0;
 
-.field public d:Lcom/android/camera/fragment/beauty/q;
+.field public d:Lcom/android/camera/fragment/beauty/m;
 
 .field public e:Lio/reactivex/disposables/Disposable;
 
@@ -53,13 +53,13 @@
     .end annotation
 .end field
 
-.field public g:Lc6/a;
+.field public g:Le6/a;
 
 .field public h:Ljava/lang/String;
 
 .field public i:I
 
-.field public j:Lb7/q;
+.field public j:LI1/m;
 
 
 # direct methods
@@ -71,7 +71,7 @@
     return-void
 .end method
 
-.method public static Ff(Ljava/util/List;)Ljava/util/ArrayList;
+.method public static Gf(Ljava/util/List;)Ljava/util/ArrayList;
     .locals 3
 
     new-instance v0, Ljava/util/ArrayList;
@@ -93,13 +93,13 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/android/camera/data/data/B;
+    check-cast v1, Lcom/android/camera/data/data/A;
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
 
     move-result-object v2
 
-    iget v1, v1, Lcom/android/camera/data/data/B;->b:I
+    iget v1, v1, Lcom/android/camera/data/data/A;->b:I
 
     invoke-virtual {v2, v1}, Landroid/app/Application;->getString(I)Ljava/lang/String;
 
@@ -115,20 +115,37 @@
 
 
 # virtual methods
-.method public final Df(Ljava/lang/String;Z)Lcom/android/camera/fragment/beauty/q;
+.method public final Da(Ljava/lang/String;LC/a3;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->b:Ljava/util/HashMap;
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0, p1, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final Ef(Ljava/lang/String;Z)Lcom/android/camera/fragment/beauty/m;
     .locals 8
 
     const/4 v0, 0x1
 
     const/4 v1, 0x0
 
-    iget-object v2, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->j:Lb7/q;
+    iget-object v2, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->j:LI1/m;
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lf0/b0;
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lh0/g0;
 
-    iget-object v2, v2, Lb7/q;->b:Ljava/util/HashMap;
+    iget-object v2, v2, LI1/m;->a:Ljava/lang/Object;
 
-    iget-object v3, p0, Lf0/b0;->f0:LVa/c;
+    check-cast v2, Ljava/util/HashMap;
+
+    iget-object v3, p0, Lh0/g0;->f0:Lh0/B0;
 
     const-string v4, "female"
 
@@ -138,7 +155,7 @@
 
     move-result p2
 
-    invoke-static {p1, p2}, LA/u0;->g(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/h0;->g(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p2
 
@@ -158,7 +175,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/android/camera/fragment/beauty/q;
+    check-cast p0, Lcom/android/camera/fragment/beauty/m;
 
     goto/16 :goto_4
 
@@ -258,7 +275,7 @@
     :goto_1
     packed-switch v6, :pswitch_data_0
 
-    new-instance v0, Lcom/android/camera/fragment/beauty/n;
+    new-instance v0, Lcom/android/camera/fragment/beauty/j;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -266,50 +283,50 @@
 
     invoke-direct {v5}, Ljava/util/HashMap;-><init>()V
 
-    iput-object v5, v0, Lcom/android/camera/fragment/beauty/n;->c:Ljava/util/HashMap;
+    iput-object v5, v0, Lcom/android/camera/fragment/beauty/j;->c:Ljava/util/HashMap;
 
-    iput-object p1, v0, Lcom/android/camera/fragment/beauty/n;->d:Ljava/lang/String;
+    iput-object p1, v0, Lcom/android/camera/fragment/beauty/j;->d:Ljava/lang/String;
 
-    invoke-static {p1}, LA/u0;->e(Ljava/lang/String;)Z
+    invoke-static {p1}, LC/h0;->e(Ljava/lang/String;)Z
 
     move-result v5
 
     if-eqz v5, :cond_7
 
-    iget-object p0, p0, Lf0/b0;->h:Lc6/b;
+    iget-object p0, p0, Lh0/g0;->h:Le6/b;
 
-    iput-object p0, v0, Lcom/android/camera/fragment/beauty/n;->f:Lc6/b;
+    iput-object p0, v0, Lcom/android/camera/fragment/beauty/j;->f:Le6/b;
 
     :cond_7
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Le0/o;->z()I
+    invoke-virtual {p0}, Lg0/s;->z()I
 
-    iget v5, p0, Le0/o;->s:I
+    iget v5, p0, Lg0/s;->s:I
 
-    invoke-virtual {p0, v5}, Le0/o;->B(I)I
+    invoke-virtual {p0, v5}, Lg0/s;->B(I)I
 
     move-result p0
 
-    iput p0, v0, Lcom/android/camera/fragment/beauty/n;->g:I
+    iput p0, v0, Lcom/android/camera/fragment/beauty/j;->g:I
 
-    invoke-static {}, LF3/f;->V()LF3/f;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, LF3/f;->R()LZ5/d;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object p0
 
-    iget-object v5, v0, Lcom/android/camera/fragment/beauty/n;->f:Lc6/b;
-
-    invoke-virtual {v3, v5, p0, p1}, LVa/c;->e(Lc6/b;LZ5/d;Ljava/lang/String;)Ljava/util/ArrayList;
+    invoke-virtual {p0}, LH3/f;->R()Lb6/c;
 
     move-result-object p0
 
-    iput-object p0, v0, Lcom/android/camera/fragment/beauty/n;->e:Ljava/util/ArrayList;
+    iget-object v5, v0, Lcom/android/camera/fragment/beauty/j;->f:Le6/b;
+
+    invoke-virtual {v3, v5, p0, p1}, Lh0/B0;->d(Le6/b;Lb6/c;Ljava/lang/String;)Ljava/util/ArrayList;
+
+    move-result-object p0
+
+    iput-object p0, v0, Lcom/android/camera/fragment/beauty/j;->e:Ljava/util/ArrayList;
 
     invoke-virtual {p0}, Ljava/util/ArrayList;->isEmpty()Z
 
@@ -321,21 +338,21 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/android/camera/data/data/B;
+    check-cast p0, Lcom/android/camera/data/data/A;
 
-    iget-object p0, p0, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object p0, p0, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
-    iput-object p0, v0, Lcom/android/camera/fragment/beauty/n;->a:Ljava/lang/String;
+    iput-object p0, v0, Lcom/android/camera/fragment/beauty/j;->a:Ljava/lang/String;
 
     invoke-static {v4}, Lcom/android/camera/data/data/j;->g1(Ljava/lang/String;)Z
 
     move-result p1
 
-    invoke-static {p0, p1}, LA/u0;->g(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/h0;->g(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p0
 
-    iput-object p0, v0, Lcom/android/camera/fragment/beauty/n;->b:Ljava/lang/String;
+    iput-object p0, v0, Lcom/android/camera/fragment/beauty/j;->b:Ljava/lang/String;
 
     :cond_8
     :goto_2
@@ -344,28 +361,28 @@
     goto/16 :goto_3
 
     :pswitch_0
-    new-instance v0, Lcom/android/camera/fragment/beauty/v;
+    new-instance v0, Lcom/android/camera/fragment/beauty/s;
 
-    invoke-direct {v0, p1, v3, p0}, Lcom/android/camera/fragment/beauty/w;-><init>(Ljava/lang/String;LVa/c;Lf0/b0;)V
+    invoke-direct {v0, p1, v3, p0}, Lcom/android/camera/fragment/beauty/t;-><init>(Ljava/lang/String;Lh0/B0;Lh0/g0;)V
 
-    const-string/jumbo p0, "sub_makeup"
+    const-string p0, "sub_makeup"
 
-    iput-object p0, v0, Lcom/android/camera/fragment/beauty/v;->f:Ljava/lang/String;
+    iput-object p0, v0, Lcom/android/camera/fragment/beauty/s;->f:Ljava/lang/String;
 
     new-instance p0, Ljava/util/HashMap;
 
     invoke-direct {p0}, Ljava/util/HashMap;-><init>()V
 
-    iput-object p0, v0, Lcom/android/camera/fragment/beauty/v;->g:Ljava/util/HashMap;
+    iput-object p0, v0, Lcom/android/camera/fragment/beauty/s;->g:Ljava/util/HashMap;
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->f()Ljava/lang/String;
+    invoke-static {}, Lcom/android/camera/data/data/k;->f()Ljava/lang/String;
 
     goto :goto_2
 
     :pswitch_1
-    new-instance v1, Lcom/android/camera/fragment/beauty/z;
+    new-instance v1, Lcom/android/camera/fragment/beauty/x;
 
-    invoke-direct {v1, p1, v3, p0, v0}, Lcom/android/camera/fragment/beauty/z;-><init>(Ljava/lang/String;LVa/c;Lf0/b0;Z)V
+    invoke-direct {v1, p1, v3, p0, v0}, Lcom/android/camera/fragment/beauty/x;-><init>(Ljava/lang/String;Lh0/B0;Lh0/g0;Z)V
 
     move-object p0, v1
 
@@ -382,21 +399,21 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/beauty/a;->b:Ljava/util/HashMap;
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Le0/o;->z()I
+    invoke-virtual {v0}, Lg0/s;->z()I
 
-    invoke-static {}, LF3/f;->V()LF3/f;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, LF3/f;->R()LZ5/d;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v0
 
-    invoke-virtual {v3, v5, v0, p1}, LVa/c;->e(Lc6/b;LZ5/d;Ljava/lang/String;)Ljava/util/ArrayList;
+    invoke-virtual {v0}, LH3/f;->R()Lb6/c;
+
+    move-result-object v0
+
+    invoke-virtual {v3, v5, v0, p1}, Lh0/B0;->d(Le6/b;Lb6/c;Ljava/lang/String;)Ljava/util/ArrayList;
 
     move-result-object p1
 
@@ -412,23 +429,23 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/android/camera/data/data/B;
+    check-cast p1, Lcom/android/camera/data/data/A;
 
-    iget-object p1, p1, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object p1, p1, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
     iput-object p1, p0, Lcom/android/camera/fragment/beauty/a;->a:Ljava/lang/String;
 
     goto :goto_3
 
     :pswitch_3
-    new-instance v0, Lcom/android/camera/fragment/beauty/w;
+    new-instance v0, Lcom/android/camera/fragment/beauty/t;
 
-    invoke-direct {v0, p1, v3, p0}, Lcom/android/camera/fragment/beauty/w;-><init>(Ljava/lang/String;LVa/c;Lf0/b0;)V
+    invoke-direct {v0, p1, v3, p0}, Lcom/android/camera/fragment/beauty/t;-><init>(Ljava/lang/String;Lh0/B0;Lh0/g0;)V
 
     goto :goto_2
 
     :pswitch_4
-    new-instance p0, Lcom/android/camera/fragment/beauty/O;
+    new-instance p0, Lcom/android/camera/fragment/beauty/N;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -436,27 +453,27 @@
 
     invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
-    iput-object v0, p0, Lcom/android/camera/fragment/beauty/O;->b:Ljava/util/HashMap;
+    iput-object v0, p0, Lcom/android/camera/fragment/beauty/N;->b:Ljava/util/HashMap;
 
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Le0/o;->z()I
-
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LF3/f;->R()LZ5/d;
+    invoke-virtual {v0}, Lg0/s;->z()I
+
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v0
 
-    invoke-virtual {v3, v5, v0, p1}, LVa/c;->e(Lc6/b;LZ5/d;Ljava/lang/String;)Ljava/util/ArrayList;
+    invoke-virtual {v0}, LH3/f;->R()Lb6/c;
+
+    move-result-object v0
+
+    invoke-virtual {v3, v5, v0, p1}, Lh0/B0;->d(Le6/b;Lb6/c;Ljava/lang/String;)Ljava/util/ArrayList;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/O;->c:Ljava/util/ArrayList;
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/N;->c:Ljava/util/ArrayList;
 
     invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
 
@@ -468,20 +485,22 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/android/camera/data/data/B;
+    check-cast p1, Lcom/android/camera/data/data/A;
 
-    iget-object p1, p1, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object p1, p1, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/O;->a:Ljava/lang/String;
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/N;->a:Ljava/lang/String;
 
     :cond_9
     :goto_3
     invoke-virtual {v2, p2, p0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :goto_4
-    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/q;->f()V
+    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/m;->f()V
 
     return-object p0
+
+    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -502,7 +521,15 @@
     .end packed-switch
 .end method
 
-.method public Kf()V
+.method public final L9()Lh0/g0;
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lh0/g0;
+
+    return-object p0
+.end method
+
+.method public Lf()V
     .locals 0
 
     return-void
@@ -516,9 +543,9 @@
         type = 0x2
     .end annotation
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lf0/b0;
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lh0/g0;
 
-    invoke-virtual {p0}, Lf0/b0;->B()Ljava/lang/String;
+    invoke-virtual {p0}, Lh0/g0;->B()Ljava/lang/String;
 
     move-result-object p0
 
@@ -551,39 +578,30 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
-.end method
-
-.method public final N9()Lf0/b0;
-    .locals 0
-
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lf0/b0;
-
-    return-object p0
 .end method
 
 .method public abstract Nf()Z
 .end method
 
-.method public final Rb(IZ)V
+.method public final Sb(IZ)V
     .locals 1
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
     invoke-virtual {v0, p1, p2}, Lcom/android/camera/ui/CombineSlideView;->i(IZ)V
 
-    iget-object p2, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
+    iget-object p2, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
 
     if-eqz p2, :cond_1
 
-    invoke-interface {p2}, Lcom/android/camera/fragment/beauty/q;->m()Z
+    invoke-interface {p2}, Lcom/android/camera/fragment/beauty/m;->m()Z
 
     move-result p2
 
@@ -618,50 +636,327 @@
     return-void
 .end method
 
-.method public final U()V
+.method public final Th()V
+    .locals 9
+
+    const/4 v0, 0x5
+
+    const/4 v1, 0x2
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->resetSlideTip()V
+
+    iget-object v3, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
+
+    invoke-interface {v3}, Lcom/android/camera/fragment/beauty/m;->e()I
+
+    move-result v3
+
+    iget-object v4, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
+
+    invoke-interface {v4}, Lcom/android/camera/fragment/beauty/m;->b()I
+
+    move-result v4
+
+    iget-object v5, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->getCurrentType()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v6}, Lcom/android/camera/ui/CombineSlideView;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    iget-object v5, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->h:Ljava/lang/String;
+
+    if-nez v5, :cond_0
+
+    const-string v5, "pref_beautify_empty"
+
+    :cond_0
+    iget-object v6, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mSlidingAdapter:Lcom/android/camera/ui/M;
+
+    const/4 v7, -0x1
+
+    invoke-virtual {v5}, Ljava/lang/String;->hashCode()I
+
+    move-result v8
+
+    sparse-switch v8, :sswitch_data_0
+
+    goto :goto_0
+
+    :sswitch_0
+    const-string v8, "pref_beautify_hairline_ratio_key"
+
+    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const/4 v7, 0x6
+
+    goto :goto_0
+
+    :sswitch_1
+    const-string v8, "pref_beautify_nose_tip"
+
+    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    move v7, v0
+
+    goto :goto_0
+
+    :sswitch_2
+    const-string v8, "pref_beautify_jaw"
+
+    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    const/4 v7, 0x4
+
+    goto :goto_0
+
+    :sswitch_3
+    const-string v8, "pref_beautify_temple"
+
+    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_4
+
+    goto :goto_0
+
+    :cond_4
+    const/4 v7, 0x3
+
+    goto :goto_0
+
+    :sswitch_4
+    const-string v8, "pref_beautify_chin_ratio_key"
+
+    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_5
+
+    goto :goto_0
+
+    :cond_5
+    move v7, v1
+
+    goto :goto_0
+
+    :sswitch_5
+    const-string v8, "pref_beautify_cheekbone"
+
+    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_6
+
+    goto :goto_0
+
+    :cond_6
+    const/4 v7, 0x1
+
+    goto :goto_0
+
+    :sswitch_6
+    const-string v8, "pref_beautify_lips_ratio_key"
+
+    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    if-nez v8, :cond_7
+
+    goto :goto_0
+
+    :cond_7
+    move v7, v2
+
+    :goto_0
+    packed-switch v7, :pswitch_data_0
+
+    goto :goto_1
+
+    :pswitch_0
+    const/16 v0, 0xa
+
+    :goto_1
+    invoke-static {v4}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    new-instance v8, Lu5/d;
+
+    invoke-direct {v8}, Ljava/lang/Object;-><init>()V
+
+    iput-object v5, v8, Lu5/d;->a:Ljava/lang/String;
+
+    iput v2, v8, Lu5/d;->b:I
+
+    iput-object v7, v8, Lu5/d;->c:Ljava/lang/String;
+
+    iput v1, v8, Lu5/d;->d:I
+
+    const/4 v7, 0x0
+
+    iput-object v7, v8, Lu5/d;->f:Lcom/android/camera/ui/b$a$b;
+
+    iput v0, v8, Lu5/d;->e:I
+
+    if-nez v0, :cond_8
+
+    iput v1, v8, Lu5/d;->e:I
+
+    :cond_8
+    invoke-static {v5}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ComponentRunningBeautyLevelMM;->createBeautyData(Ljava/lang/String;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-interface {v6, v8, v0, v1}, Lcom/android/camera/ui/M;->initDataList(Lu5/d;Ljava/util/List;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
+
+    iget-object v1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mSlidingAdapter:Lcom/android/camera/ui/M;
+
+    invoke-static {v4}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-interface {v1, v3}, Lcom/android/camera/ui/M;->mapValueToPosition(Ljava/lang/String;)F
+
+    move-result v1
+
+    invoke-static {v1}, Ljava/lang/Math;->round(F)I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    iget-object v0, v0, Lcom/android/camera/ui/CombineSlideView;->a:Lcom/android/camera/ui/N;
+
+    invoke-interface {v0, v1, v2}, Lcom/android/camera/ui/N;->c(FZ)V
+
+    int-to-float v0, v4
+
+    const/high16 v1, 0x42c80000    # 100.0f
+
+    div-float/2addr v0, v1
+
+    iget-object v3, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
+
+    invoke-interface {v3}, Lcom/android/camera/fragment/beauty/m;->h()Ljava/lang/String;
+
+    move-result-object v3
+
+    iget-object v4, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->b:Ljava/util/HashMap;
+
+    if-eqz v4, :cond_9
+
+    invoke-virtual {v4, v3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, LC/a3;
+
+    iput-object v3, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->a:LC/a3;
+
+    :cond_9
+    iget-object v3, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->a:LC/a3;
+
+    if-eqz v3, :cond_a
+
+    mul-float/2addr v0, v1
+
+    float-to-int v0, v0
+
+    invoke-interface {v3, v0}, LC/a3;->onProcessChanged(I)V
+
+    :cond_a
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
+
+    invoke-interface {v0}, Lcom/android/camera/fragment/beauty/m;->j()Z
+
+    move-result v0
+
+    iget-object v1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
+
+    invoke-virtual {v1, v0}, Lcom/android/camera/ui/CombineSlideView;->setEnabled(Z)V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
+
+    if-eqz v0, :cond_b
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    goto :goto_2
+
+    :cond_b
+    const/high16 v0, 0x3f000000    # 0.5f
+
+    :goto_2
+    invoke-virtual {p0, v2, v0}, Lcom/android/camera/ui/CombineSlideView;->d(IF)V
+
+    return-void
+
+    :sswitch_data_0
+    .sparse-switch
+        -0x12884130 -> :sswitch_6
+        -0x11b7155a -> :sswitch_5
+        -0x102a61a6 -> :sswitch_4
+        -0x307ebcf -> :sswitch_3
+        0x2e85dcbc -> :sswitch_2
+        0x4a977d13 -> :sswitch_1
+        0x62f067e6 -> :sswitch_0
+    .end sparse-switch
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final V()V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/q;->U()V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final Uc(Ljava/lang/String;LA/B3;)V
-    .locals 0
-
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->b:Ljava/util/HashMap;
-
-    if-nez p0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-virtual {p0, p1, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public Ug(Ljava/lang/Integer;)V
-    .locals 0
-    .param p1    # Ljava/lang/Integer;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
-
-    if-eqz p0, :cond_0
-
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
-    move-result p1
-
-    invoke-interface {p0, p1}, Lcom/android/camera/fragment/beauty/q;->k(I)V
+    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/m;->V()V
 
     :cond_0
     return-void
@@ -675,16 +970,16 @@
             "Ljava/lang/String;",
             "Z)",
             "Ljava/util/List<",
-            "Lcom/android/camera/data/data/B;",
+            "Lcom/android/camera/data/data/A;",
             ">;"
         }
     .end annotation
 
-    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->Df(Ljava/lang/String;Z)Lcom/android/camera/fragment/beauty/q;
+    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->Ef(Ljava/lang/String;Z)Lcom/android/camera/fragment/beauty/m;
 
     move-result-object p0
 
-    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/q;->a()Ljava/util/List;
+    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/m;->a()Ljava/util/List;
 
     move-result-object p0
 
@@ -705,17 +1000,17 @@
 
     check-cast p1, Ljava/lang/Integer;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->Ug(Ljava/lang/Integer;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->fh(Ljava/lang/Integer;)V
 
     return-void
 .end method
 
-.method public ea(ILjava/lang/String;Ljava/lang/String;Z)V
+.method public ca(ILjava/lang/String;Ljava/lang/String;Z)V
     .locals 0
 
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
 
-    invoke-interface {p1}, Lcom/android/camera/fragment/beauty/q;->e()I
+    invoke-interface {p1}, Lcom/android/camera/fragment/beauty/m;->e()I
 
     move-result p1
 
@@ -728,16 +1023,37 @@
     :cond_0
     iput-object p3, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->h:Ljava/lang/String;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->sh()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->Th()V
 
     const/4 p1, 0x1
 
-    invoke-virtual {p0, p1, p1}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->gh(ZZ)V
+    invoke-virtual {p0, p1, p1}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->oh(ZZ)V
 
     return-void
 .end method
 
-.method public final ei(ILjava/lang/String;)V
+.method public fh(Ljava/lang/Integer;)V
+    .locals 0
+    .param p1    # Ljava/lang/Integer;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
+
+    if-eqz p0, :cond_0
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lcom/android/camera/fragment/beauty/m;->k(I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final fi(ILjava/lang/String;)V
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->b:Ljava/util/HashMap;
@@ -746,36 +1062,14 @@
 
     move-result-object p0
 
-    check-cast p0, LA/B3;
+    check-cast p0, LC/a3;
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0, p1}, LA/B3;->updateProcessColor(I)V
+    invoke-interface {p0, p1}, LC/a3;->updateProcessColor(I)V
 
     :cond_0
     return-void
-.end method
-
-.method public final fc()Z
-    .locals 0
-
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
-
-    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
-
-    move-result p0
-
-    if-nez p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
 .end method
 
 .method public final getCurrentType()Ljava/lang/String;
@@ -787,7 +1081,7 @@
 
     move-result v0
 
-    const v1, 0x7f140deb
+    const v1, 0x7f140ef4
 
     if-eqz v0, :cond_0
 
@@ -1281,271 +1575,268 @@
 
     move-result-object p0
 
-    goto/16 :goto_1
+    return-object p0
 
     :pswitch_0
-    const v0, 0x7f1402a8
+    const v0, 0x7f1402ae
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto/16 :goto_1
+    return-object p0
 
     :pswitch_1
-    const v0, 0x7f140295
+    const v0, 0x7f14029b
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto/16 :goto_1
+    return-object p0
 
     :pswitch_2
-    const v0, 0x7f140297
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto/16 :goto_1
-
-    :pswitch_3
-    const v0, 0x7f140622
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto/16 :goto_1
-
-    :pswitch_4
     const v0, 0x7f14029d
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto/16 :goto_1
+    return-object p0
 
-    :pswitch_5
+    :pswitch_3
+    const v0, 0x7f140678
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_4
     const v0, 0x7f1402a3
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto/16 :goto_1
+    return-object p0
 
-    :pswitch_6
-    const v0, 0x7f14062a
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto/16 :goto_1
-
-    :pswitch_7
-    const v0, 0x7f140e73
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto/16 :goto_1
-
-    :pswitch_8
-    const v0, 0x7f14062f
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto/16 :goto_1
-
-    :pswitch_9
-    const v0, 0x7f14062d
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto/16 :goto_1
-
-    :pswitch_a
-    const v0, 0x7f140e76
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto/16 :goto_1
-
-    :pswitch_b
-    const v0, 0x7f140fb4
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto/16 :goto_1
-
-    :pswitch_c
-    const v0, 0x7f1402a4
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto/16 :goto_1
-
-    :pswitch_d
-    const v0, 0x7f140624
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto/16 :goto_1
-
-    :pswitch_e
-    const v0, 0x7f140e71
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto/16 :goto_1
-
-    :pswitch_f
-    const v0, 0x7f140293
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto/16 :goto_1
-
-    :pswitch_10
-    const v0, 0x7f14029c
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_1
-
-    :pswitch_11
-    const v0, 0x7f140632
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_1
-
-    :pswitch_12
-    const v0, 0x7f140766
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_1
-
-    :pswitch_13
-    const v0, 0x7f14061c
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_1
-
-    :pswitch_14
-    const v0, 0x7f14061b
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_1
-
-    :pswitch_15
-    const v0, 0x7f140626
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_1
-
-    :pswitch_16
-    const v0, 0x7f140623
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_1
-
-    :pswitch_17
-    const v0, 0x7f1402aa
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_1
-
-    :pswitch_18
-    const v0, 0x7f1402a7
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_1
-
-    :pswitch_19
-    const v0, 0x7f1402a1
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_1
-
-    :pswitch_1a
-    const v0, 0x7f140296
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_1
-
-    :pswitch_1b
-    const v0, 0x7f140292
-
-    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_1
-
-    :pswitch_1c
+    :pswitch_5
     const v0, 0x7f1402a9
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
-    nop
+    :pswitch_6
+    const v0, 0x7f140680
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_7
+    const v0, 0x7f140fcd
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_8
+    const v0, 0x7f140685
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_9
+    const v0, 0x7f140683
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_a
+    const v0, 0x7f140fd0
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_b
+    const v0, 0x7f14112e
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_c
+    const v0, 0x7f1402aa
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_d
+    const v0, 0x7f14067a
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_e
+    const v0, 0x7f140fcb
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_f
+    const v0, 0x7f140299
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_10
+    const v0, 0x7f1402a2
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_11
+    const v0, 0x7f140688
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_12
+    const v0, 0x7f1407d1
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_13
+    const v0, 0x7f140672
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_14
+    const v0, 0x7f140671
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_15
+    const v0, 0x7f14067c
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_16
+    const v0, 0x7f140679
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_17
+    const v0, 0x7f1402b0
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_18
+    const v0, 0x7f1402ad
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_19
+    const v0, 0x7f1402a7
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_1a
+    const v0, 0x7f14029c
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_1b
+    const v0, 0x7f140298
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_1c
+    const v0, 0x7f1402af
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 
     :sswitch_data_0
     .sparse-switch
@@ -1614,10 +1905,242 @@
     .end packed-switch
 .end method
 
-.method public final gh(ZZ)V
+.method public final ic()Z
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
+
+    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public initView(Landroid/view/View;)V
+    .locals 3
+    .param p1    # Landroid/view/View;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->initView(Landroid/view/View;)V
+
+    new-instance p1, Ljava/util/HashMap;
+
+    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->b:Ljava/util/HashMap;
+
+    new-instance p1, Le6/a;
+
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->g:Le6/a;
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object p1
+
+    const-class v0, Lh0/g0;
+
+    invoke-virtual {p1, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Lh0/g0;
+
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lh0/g0;
+
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->j:LI1/m;
+
+    if-nez p1, :cond_0
+
+    new-instance p1, LI1/m;
+
+    invoke-direct {p1}, LI1/m;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->j:LI1/m;
+
+    :cond_0
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lh0/g0;
+
+    invoke-virtual {p1}, Lh0/g0;->B()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lh0/g0;
+
+    iget v1, v0, Lh0/g0;->j:I
+
+    invoke-virtual {v0, v1, p1}, Lh0/g0;->M(ILjava/lang/String;)V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->Nf()Z
+
+    move-result v0
+
+    invoke-virtual {p0, p1, v0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->Ef(Ljava/lang/String;Z)Lcom/android/camera/fragment/beauty/m;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
+
+    :goto_0
+    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationSeekbar()Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    const-string v1, ""
+
+    invoke-interface {p1, v0, v1, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->getBeautyLevelSeekbarAdapter(Landroid/content/Context;Ljava/lang/String;Lk2/p;)Lcom/android/camera/ui/M;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mSlidingAdapter:Lcom/android/camera/ui/M;
+
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
+
+    invoke-virtual {p1, p0}, Lcom/android/camera/ui/CombineSlideView;->setListener(Lcom/android/camera/ui/b$e;)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
+
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mSlidingAdapter:Lcom/android/camera/ui/M;
+
+    const/high16 v1, -0x40000000    # -2.0f
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->getButtons()[Lu5/a;
+
+    move-result-object v2
+
+    invoke-virtual {p1, v0, v1, v2}, Lcom/android/camera/ui/CombineSlideView;->b(Lcom/android/camera/ui/M;F[Lu5/a;)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
+
+    sget-object v0, La0/a;->f:La0/a;
+
+    invoke-virtual {v0}, La0/a;->h()Z
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Lcom/android/camera/ui/CombineSlideView;->l(Z)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->e:Lio/reactivex/disposables/Disposable;
+
+    if-eqz p1, :cond_2
+
+    invoke-interface {p1}, Lio/reactivex/disposables/Disposable;->isDisposed()Z
+
+    move-result p1
+
+    if-nez p1, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    new-instance p1, LAc/p;
+
+    const/4 v0, 0x5
+
+    invoke-direct {p1, p0, v0}, LAc/p;-><init>(Ljava/lang/Object;I)V
+
+    sget-object v0, Lio/reactivex/BackpressureStrategy;->DROP:Lio/reactivex/BackpressureStrategy;
+
+    invoke-static {p1, v0}, Lio/reactivex/Flowable;->create(Lio/reactivex/FlowableOnSubscribe;Lio/reactivex/BackpressureStrategy;)Lio/reactivex/Flowable;
+
+    move-result-object p1
+
+    sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraSetupScheduler:Lio/reactivex/Scheduler;
+
+    invoke-virtual {p1, v0}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+
+    move-result-object p1
+
+    new-instance v0, LD3/b;
+
+    const/4 v1, 0x2
+
+    invoke-direct {v0, v1}, LD3/b;-><init>(I)V
+
+    invoke-virtual {p1, v0}, Lio/reactivex/Flowable;->onBackpressureDrop(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p0}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->e:Lio/reactivex/disposables/Disposable;
+
+    :goto_1
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->Lf()V
+
+    return-void
+.end method
+
+.method public final notifyDataChanged(II)V
+    .locals 0
+
+    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/BaseFragment;->notifyDataChanged(II)V
+
+    const/4 p2, 0x4
+
+    if-ne p1, p2, :cond_0
+
+    sget-object p1, La0/a;->f:La0/a;
+
+    iget-boolean p1, p1, La0/a;->b:Z
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->vi()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public notifyThemeChanged(II)V
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportFlashScreenHalo"
+        type = 0x0
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->vi()V
+
+    return-void
+.end method
+
+.method public final oh(ZZ)V
     .locals 3
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->Q()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->Q()Z
 
     move-result v0
 
@@ -1658,7 +2181,7 @@
 
     invoke-virtual {p0, v1, p1}, Lcom/android/camera/ui/CombineSlideView;->d(IF)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     if-eqz p1, :cond_2
@@ -1677,250 +2200,6 @@
 
     invoke-virtual {p0, v2, p2, p1}, Lcom/android/camera/fragment/BaseFragment;->animateViews(IZLandroid/view/View;)V
 
-    :goto_1
-    return-void
-.end method
-
-.method public initView(Landroid/view/View;)V
-    .locals 3
-    .param p1    # Landroid/view/View;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->initView(Landroid/view/View;)V
-
-    new-instance p1, Ljava/util/HashMap;
-
-    invoke-direct {p1}, Ljava/util/HashMap;-><init>()V
-
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->b:Ljava/util/HashMap;
-
-    new-instance p1, Lc6/a;
-
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->g:Lc6/a;
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p1
-
-    const-class v0, Lf0/b0;
-
-    invoke-virtual {p1, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Lf0/b0;
-
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lf0/b0;
-
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->j:Lb7/q;
-
-    if-nez p1, :cond_0
-
-    new-instance p1, Lb7/q;
-
-    const/4 v0, 0x1
-
-    invoke-direct {p1, v0}, Lb7/q;-><init>(I)V
-
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->j:Lb7/q;
-
-    :cond_0
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lf0/b0;
-
-    invoke-virtual {p1}, Lf0/b0;->B()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lf0/b0;
-
-    iget v1, v0, Lf0/b0;->j:I
-
-    invoke-virtual {v0, v1, p1}, Lf0/b0;->M(ILjava/lang/String;)V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->Nf()Z
-
-    move-result v0
-
-    invoke-virtual {p0, p1, v0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->Df(Ljava/lang/String;Z)Lcom/android/camera/fragment/beauty/q;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
-
-    :goto_0
-    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
-
-    move-result-object p1
-
-    invoke-interface {p1}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationSeekbar()Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;
-
-    move-result-object p1
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    const-string v1, ""
-
-    invoke-interface {p1, v0, v1, p0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->getBeautyLevelSeekbarAdapter(Landroid/content/Context;Ljava/lang/String;Li2/l;)Lcom/android/camera/ui/M;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mSlidingAdapter:Lcom/android/camera/ui/M;
-
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
-
-    invoke-virtual {p1, p0}, Lcom/android/camera/ui/CombineSlideView;->setListener(Lcom/android/camera/ui/c$e;)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
-
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mSlidingAdapter:Lcom/android/camera/ui/M;
-
-    const/high16 v1, -0x40000000    # -2.0f
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->getButtons()[Ls5/a;
-
-    move-result-object v2
-
-    invoke-virtual {p1, v0, v1, v2}, Lcom/android/camera/ui/CombineSlideView;->b(Lcom/android/camera/ui/M;F[Ls5/a;)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
-
-    sget-object v0, LY/a;->f:LY/a;
-
-    invoke-virtual {v0}, LY/a;->h()Z
-
-    move-result v0
-
-    invoke-virtual {p1, v0}, Lcom/android/camera/ui/CombineSlideView;->l(Z)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->e:Lio/reactivex/disposables/Disposable;
-
-    if-eqz p1, :cond_2
-
-    invoke-interface {p1}, Lio/reactivex/disposables/Disposable;->isDisposed()Z
-
-    move-result p1
-
-    if-nez p1, :cond_2
-
-    goto :goto_1
-
-    :cond_2
-    new-instance p1, LA3/g2;
-
-    const/4 v0, 0x7
-
-    invoke-direct {p1, p0, v0}, LA3/g2;-><init>(Ljava/lang/Object;I)V
-
-    sget-object v0, Lio/reactivex/BackpressureStrategy;->DROP:Lio/reactivex/BackpressureStrategy;
-
-    invoke-static {p1, v0}, Lio/reactivex/Flowable;->create(Lio/reactivex/FlowableOnSubscribe;Lio/reactivex/BackpressureStrategy;)Lio/reactivex/Flowable;
-
-    move-result-object p1
-
-    sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraSetupScheduler:Lio/reactivex/Scheduler;
-
-    invoke-virtual {p1, v0}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
-
-    move-result-object p1
-
-    new-instance v0, LA/b1;
-
-    const/4 v1, 0x2
-
-    invoke-direct {v0, v1}, LA/b1;-><init>(I)V
-
-    invoke-virtual {p1, v0}, Lio/reactivex/Flowable;->onBackpressureDrop(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
-
-    move-result-object p1
-
-    invoke-virtual {p1, p0}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->e:Lio/reactivex/disposables/Disposable;
-
-    :goto_1
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->Kf()V
-
-    return-void
-.end method
-
-.method public final nh(ILjava/lang/String;Z)V
-    .locals 1
-
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->g:Lc6/a;
-
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    iput v0, p1, Lc6/a;->a:I
-
-    iput-boolean p3, p1, Lc6/a;->b:Z
-
-    iput-object p2, p1, Lc6/a;->c:Ljava/lang/String;
-
-    invoke-static {}, Lcom/android/camera/data/data/l;->f()Ljava/lang/String;
-
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
-
-    iget-object p2, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->g:Lc6/a;
-
-    const/4 v0, 0x0
-
-    invoke-interface {p1, p2, p3, v0}, Lcom/android/camera/fragment/beauty/q;->b(Lc6/a;ZZ)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    return-void
-.end method
-
-.method public final notifyDataChanged(II)V
-    .locals 0
-
-    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/BaseFragment;->notifyDataChanged(II)V
-
-    const/4 p2, 0x4
-
-    if-ne p1, p2, :cond_0
-
-    sget-object p1, LY/a;->f:LY/a;
-
-    iget-boolean p1, p1, LY/a;->b:Z
-
-    if-eqz p1, :cond_0
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->ui()V
-
-    :cond_0
-    return-void
-.end method
-
-.method public notifyThemeChanged(II)V
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportFlashScreenHalo"
-        type = 0x0
-    .end annotation
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->ui()V
-
     return-void
 .end method
 
@@ -1931,7 +2210,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-static {p1}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
@@ -1956,9 +2235,9 @@
 
     div-float/2addr p1, p2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
 
-    invoke-interface {v0}, Lcom/android/camera/fragment/beauty/q;->h()Ljava/lang/String;
+    invoke-interface {v0}, Lcom/android/camera/fragment/beauty/m;->h()Ljava/lang/String;
 
     move-result-object v0
 
@@ -1968,9 +2247,9 @@
 
     move-result-object v0
 
-    check-cast v0, LA/B3;
+    check-cast v0, LC/a3;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->a:LA/B3;
+    iput-object v0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->a:LC/a3;
 
     if-eqz v0, :cond_1
 
@@ -1978,9 +2257,10 @@
 
     float-to-int p0, p1
 
-    invoke-interface {v0, p0}, LA/B3;->onProcessChanged(I)V
+    invoke-interface {v0, p0}, LC/a3;->onProcessChanged(I)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -1989,13 +2269,13 @@
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStop()V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lf0/b0;
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->c:Lh0/g0;
 
     if-eqz p0, :cond_0
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lf0/b0;->l0:Z
+    iput-boolean v0, p0, Lh0/g0;->l0:Z
 
     :cond_0
     return-void
@@ -2004,34 +2284,26 @@
 .method public final onTouchUpState(I)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/q;->i()V
+    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/m;->i()V
 
     :cond_0
     return-void
 .end method
 
-.method public register(LS3/f;)V
+.method public register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/r0;
+    const-class v0, LX3/r0;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
-
-    return-void
-.end method
-
-.method public final sc()V
-    .locals 0
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->sh()V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -2050,348 +2322,54 @@
     return-void
 .end method
 
-.method public final sh()V
-    .locals 9
-
-    const/4 v0, 0x5
-
-    const/4 v1, 0x2
-
-    const/4 v2, 0x0
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->resetSlideTip()V
-
-    iget-object v3, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
-
-    invoke-interface {v3}, Lcom/android/camera/fragment/beauty/q;->e()I
-
-    move-result v3
-
-    iget-object v4, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
-
-    invoke-interface {v4}, Lcom/android/camera/fragment/beauty/q;->c()I
-
-    move-result v4
-
-    iget-object v5, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->getCurrentType()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v5, v6}, Lcom/android/camera/ui/CombineSlideView;->setContentDescription(Ljava/lang/CharSequence;)V
-
-    iget-object v5, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->h:Ljava/lang/String;
-
-    if-nez v5, :cond_0
-
-    const-string v5, "pref_beautify_empty"
-
-    :cond_0
-    iget-object v6, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mSlidingAdapter:Lcom/android/camera/ui/M;
-
-    const/4 v7, -0x1
-
-    invoke-virtual {v5}, Ljava/lang/String;->hashCode()I
-
-    move-result v8
-
-    sparse-switch v8, :sswitch_data_0
-
-    goto :goto_0
-
-    :sswitch_0
-    const-string v8, "pref_beautify_hairline_ratio_key"
-
-    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v8
-
-    if-nez v8, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    const/4 v7, 0x6
-
-    goto :goto_0
-
-    :sswitch_1
-    const-string v8, "pref_beautify_nose_tip"
-
-    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v8
-
-    if-nez v8, :cond_2
-
-    goto :goto_0
-
-    :cond_2
-    move v7, v0
-
-    goto :goto_0
-
-    :sswitch_2
-    const-string v8, "pref_beautify_jaw"
-
-    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v8
-
-    if-nez v8, :cond_3
-
-    goto :goto_0
-
-    :cond_3
-    const/4 v7, 0x4
-
-    goto :goto_0
-
-    :sswitch_3
-    const-string v8, "pref_beautify_temple"
-
-    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v8
-
-    if-nez v8, :cond_4
-
-    goto :goto_0
-
-    :cond_4
-    const/4 v7, 0x3
-
-    goto :goto_0
-
-    :sswitch_4
-    const-string v8, "pref_beautify_chin_ratio_key"
-
-    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v8
-
-    if-nez v8, :cond_5
-
-    goto :goto_0
-
-    :cond_5
-    move v7, v1
-
-    goto :goto_0
-
-    :sswitch_5
-    const-string v8, "pref_beautify_cheekbone"
-
-    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v8
-
-    if-nez v8, :cond_6
-
-    goto :goto_0
-
-    :cond_6
-    const/4 v7, 0x1
-
-    goto :goto_0
-
-    :sswitch_6
-    const-string v8, "pref_beautify_lips_ratio_key"
-
-    invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v8
-
-    if-nez v8, :cond_7
-
-    goto :goto_0
-
-    :cond_7
-    move v7, v2
-
-    :goto_0
-    packed-switch v7, :pswitch_data_0
-
-    goto :goto_1
-
-    :pswitch_0
-    const/16 v0, 0xa
-
-    :goto_1
-    invoke-static {v4}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object v7
-
-    new-instance v8, Ls5/d;
-
-    invoke-direct {v8}, Ljava/lang/Object;-><init>()V
-
-    iput-object v5, v8, Ls5/d;->a:Ljava/lang/String;
-
-    iput v2, v8, Ls5/d;->b:I
-
-    iput-object v7, v8, Ls5/d;->c:Ljava/lang/String;
-
-    iput v1, v8, Ls5/d;->d:I
-
-    const/4 v7, 0x0
-
-    iput-object v7, v8, Ls5/d;->f:Lcom/android/camera/ui/c$a$b;
-
-    iput v0, v8, Ls5/d;->e:I
-
-    if-nez v0, :cond_8
-
-    iput v1, v8, Ls5/d;->e:I
-
-    :cond_8
-    invoke-static {v5}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ComponentRunningBeautyLevelMM;->createBeautyData(Ljava/lang/String;)Ljava/util/List;
-
-    move-result-object v0
-
-    invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-interface {v6, v8, v0, v1}, Lcom/android/camera/ui/M;->initDataList(Ls5/d;Ljava/util/List;Ljava/lang/String;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
-
-    iget-object v1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mSlidingAdapter:Lcom/android/camera/ui/M;
-
-    invoke-static {v4}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-interface {v1, v3}, Lcom/android/camera/ui/M;->mapValueToPosition(Ljava/lang/String;)F
-
-    move-result v1
-
-    invoke-static {v1}, Ljava/lang/Math;->round(F)I
-
-    move-result v1
-
-    int-to-float v1, v1
-
-    iget-object v0, v0, Lcom/android/camera/ui/CombineSlideView;->a:Lcom/android/camera/ui/N;
-
-    invoke-interface {v0, v1, v2}, Lcom/android/camera/ui/N;->c(FZ)V
-
-    int-to-float v0, v4
-
-    const/high16 v1, 0x42c80000    # 100.0f
-
-    div-float/2addr v0, v1
-
-    iget-object v3, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
-
-    invoke-interface {v3}, Lcom/android/camera/fragment/beauty/q;->h()Ljava/lang/String;
-
-    move-result-object v3
-
-    iget-object v4, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->b:Ljava/util/HashMap;
-
-    if-eqz v4, :cond_9
-
-    invoke-virtual {v4, v3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, LA/B3;
-
-    iput-object v3, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->a:LA/B3;
-
-    :cond_9
-    iget-object v3, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->a:LA/B3;
-
-    if-eqz v3, :cond_a
-
-    mul-float/2addr v0, v1
-
-    float-to-int v0, v0
-
-    invoke-interface {v3, v0}, LA/B3;->onProcessChanged(I)V
-
-    :cond_a
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
-
-    invoke-interface {v0}, Lcom/android/camera/fragment/beauty/q;->j()Z
-
-    move-result v0
-
-    iget-object v1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
-
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/CombineSlideView;->setEnabled(Z)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
-
-    if-eqz v0, :cond_b
-
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    goto :goto_2
-
-    :cond_b
-    const/high16 v0, 0x3f000000    # 0.5f
-
-    :goto_2
-    invoke-virtual {p0, v2, v0}, Lcom/android/camera/ui/CombineSlideView;->d(IF)V
-
-    return-void
-
-    :sswitch_data_0
-    .sparse-switch
-        -0x12884130 -> :sswitch_6
-        -0x11b7155a -> :sswitch_5
-        -0x102a61a6 -> :sswitch_4
-        -0x307ebcf -> :sswitch_3
-        0x2e85dcbc -> :sswitch_2
-        0x4a977d13 -> :sswitch_1
-        0x62f067e6 -> :sswitch_0
-    .end sparse-switch
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final ui()V
+.method public final th(ILjava/lang/String;Z)V
     .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->g:Le6/a;
 
-    if-eqz p0, :cond_0
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    sget-object v0, LY/a;->f:LY/a;
+    iput v0, p1, Le6/a;->a:I
 
-    invoke-virtual {v0}, LY/a;->h()Z
+    iput-boolean p3, p1, Le6/a;->b:Z
 
-    move-result v0
+    iput-object p2, p1, Le6/a;->c:Ljava/lang/String;
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/ui/CombineSlideView;->l(Z)V
+    invoke-static {}, Lcom/android/camera/data/data/k;->f()Ljava/lang/String;
 
-    :cond_0
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
+
+    iget-object p2, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->g:Le6/a;
+
+    const/4 v0, 0x0
+
+    invoke-interface {p1, p2, p3, v0}, Lcom/android/camera/fragment/beauty/m;->c(Le6/a;ZZ)V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     return-void
 .end method
 
-.method public unRegister(LS3/f;)V
+.method public final uc()V
+    .locals 0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->Th()V
+
+    return-void
+.end method
+
+.method public unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/r0;
+    const-class v0, LX3/r0;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->e:Lio/reactivex/disposables/Disposable;
 
@@ -2422,9 +2400,9 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
-    sget-object p2, Lcom/android/camera/ui/c$b;->a:Lcom/android/camera/ui/c$b;
+    sget-object p2, Lcom/android/camera/ui/b$b;->a:Lcom/android/camera/ui/b$b;
 
-    invoke-virtual {p1, p2}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/c$b;)V
+    invoke-virtual {p1, p2}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/b$b;)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->h:Ljava/lang/String;
 
@@ -2461,7 +2439,7 @@
 
     const/4 v0, 0x0
 
-    invoke-interface {p1, v0, p2, p0}, Lcom/android/camera/ui/M;->initDataList(Ls5/d;Ljava/util/List;Ljava/lang/String;)V
+    invoke-interface {p1, v0, p2, p0}, Lcom/android/camera/ui/M;->initDataList(Lu5/d;Ljava/util/List;Ljava/lang/String;)V
 
     :cond_1
     return-void
@@ -2478,9 +2456,9 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
-    sget-object p2, Lcom/android/camera/ui/c$b;->a:Lcom/android/camera/ui/c$b;
+    sget-object p2, Lcom/android/camera/ui/b$b;->a:Lcom/android/camera/ui/b$b;
 
-    invoke-virtual {p1, p2}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/c$b;)V
+    invoke-virtual {p1, p2}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/b$b;)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->h:Ljava/lang/String;
 
@@ -2517,7 +2495,7 @@
 
     const/4 v0, 0x0
 
-    invoke-interface {p1, v0, p2, p0}, Lcom/android/camera/ui/M;->initDataList(Ls5/d;Ljava/util/List;Ljava/lang/String;)V
+    invoke-interface {p1, v0, p2, p0}, Lcom/android/camera/ui/M;->initDataList(Lu5/d;Ljava/util/List;Ljava/lang/String;)V
 
     :cond_1
     return-void
@@ -2534,9 +2512,9 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
-    sget-object p2, Lcom/android/camera/ui/c$b;->b:Lcom/android/camera/ui/c$b;
+    sget-object p2, Lcom/android/camera/ui/b$b;->b:Lcom/android/camera/ui/b$b;
 
-    invoke-virtual {p1, p2}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/c$b;)V
+    invoke-virtual {p1, p2}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/b$b;)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->h:Ljava/lang/String;
 
@@ -2573,7 +2551,7 @@
 
     const/4 v0, 0x0
 
-    invoke-interface {p1, v0, p2, p0}, Lcom/android/camera/ui/M;->initDataList(Ls5/d;Ljava/util/List;Ljava/lang/String;)V
+    invoke-interface {p1, v0, p2, p0}, Lcom/android/camera/ui/M;->initDataList(Lu5/d;Ljava/util/List;Ljava/lang/String;)V
 
     :cond_1
     return-void
@@ -2590,9 +2568,9 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
-    sget-object p2, Lcom/android/camera/ui/c$b;->c:Lcom/android/camera/ui/c$b;
+    sget-object p2, Lcom/android/camera/ui/b$b;->c:Lcom/android/camera/ui/b$b;
 
-    invoke-virtual {p1, p2}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/c$b;)V
+    invoke-virtual {p1, p2}, Lcom/android/camera/ui/CombineSlideView;->setLayoutType(Lcom/android/camera/ui/b$b;)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->h:Ljava/lang/String;
 
@@ -2629,28 +2607,28 @@
 
     const/4 v0, 0x0
 
-    invoke-interface {p1, v0, p2, p0}, Lcom/android/camera/ui/M;->initDataList(Ls5/d;Ljava/util/List;Ljava/lang/String;)V
+    invoke-interface {p1, v0, p2, p0}, Lcom/android/camera/ui/M;->initDataList(Lu5/d;Ljava/util/List;Ljava/lang/String;)V
 
     :cond_1
     return-void
 .end method
 
-.method public final xa(I)V
+.method public final va(I)V
     .locals 5
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/b0;
+    const-class v1, Lh0/g0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/b0;
+    check-cast v0, Lh0/g0;
 
-    iget-object v0, v0, Lf0/b0;->h:Lc6/b;
+    iget-object v0, v0, Lh0/g0;->h:Le6/b;
 
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->b:Ljava/util/HashMap;
 
@@ -2688,7 +2666,7 @@
 
     check-cast v1, Ljava/lang/String;
 
-    invoke-static {v1, v0}, Lcom/android/camera/data/data/j;->r(Ljava/lang/String;Lc6/b;)I
+    invoke-static {v1, v0}, Lcom/android/camera/data/data/j;->r(Ljava/lang/String;Le6/b;)I
 
     move-result v1
 
@@ -2705,7 +2683,7 @@
 
     check-cast v1, Ljava/lang/String;
 
-    invoke-static {v1, v0}, Lcom/android/camera/data/data/j;->w(Ljava/lang/String;Lc6/b;)I
+    invoke-static {v1, v0}, Lcom/android/camera/data/data/j;->w(Ljava/lang/String;Le6/b;)I
 
     move-result v1
 
@@ -2725,9 +2703,9 @@
 
     move-result-object v3
 
-    check-cast v3, LA/B3;
+    check-cast v3, LC/a3;
 
-    invoke-interface {v3}, LA/B3;->getItemTag()Ljava/lang/String;
+    invoke-interface {v3}, LC/a3;->getItemTag()Ljava/lang/String;
 
     move-result-object v4
 
@@ -2743,7 +2721,7 @@
 
     if-eqz v2, :cond_0
 
-    invoke-interface {v3, v1}, LA/B3;->onProcessChanged(I)V
+    invoke-interface {v3, v1}, LC/a3;->onProcessChanged(I)V
 
     goto :goto_0
 
@@ -2751,21 +2729,40 @@
     return-void
 .end method
 
-.method public final y7(Z)V
-    .locals 0
+.method public final vi()V
+    .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/q;
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->mCombineSlideView:Lcom/android/camera/ui/CombineSlideView;
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/q;->g()V
+    sget-object v0, La0/a;->f:La0/a;
+
+    invoke-virtual {v0}, La0/a;->h()Z
+
+    move-result v0
+
+    invoke-virtual {p0, v0}, Lcom/android/camera/ui/CombineSlideView;->l(Z)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final x7(Z)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyFragment;->d:Lcom/android/camera/fragment/beauty/m;
+
+    if-eqz p0, :cond_0
+
+    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/m;->g()V
 
     :cond_0
     if-eqz p1, :cond_1
 
     const/4 p0, 0x0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/beauty/D;->b(Z)V
+    invoke-static {p0}, Lcom/android/camera/fragment/beauty/B;->b(Z)V
 
     :cond_1
     return-void

@@ -51,7 +51,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object v0, p0, Lcom/google/firebase/concurrent/PausableExecutorImpl;->queue:Ljava/util/concurrent/LinkedBlockingQueue;
@@ -89,6 +89,7 @@
     goto :goto_0
 
     :cond_2
+    :goto_1
     return-void
 .end method
 

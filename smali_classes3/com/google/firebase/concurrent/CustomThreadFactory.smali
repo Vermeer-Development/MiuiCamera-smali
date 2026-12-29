@@ -35,10 +35,6 @@
 
 .method public constructor <init>(Ljava/lang/String;ILandroid/os/StrictMode$ThreadPolicy;)V
     .locals 1
-    .param p3    # Landroid/os/StrictMode$ThreadPolicy;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 

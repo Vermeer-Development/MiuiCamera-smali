@@ -47,14 +47,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -180,7 +179,7 @@
 
     move-result v3
 
-    const v4, 0x7f140566
+    const v4, 0x7f1405af
 
     if-ne v3, v4, :cond_1
 
@@ -198,7 +197,7 @@
     invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 10
-    invoke-static {v1}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {v1}, LO/h;->n(Landroid/view/View;)V
 
     .line 11
     iget-object v3, p0, Lcom/android/camera/fragment/top/TopExpandAdapter;->c:Ljava/lang/String;
@@ -216,9 +215,9 @@
 
     .line 13
     :cond_2
-    sget-object p2, LA/t2;->f:LA/t2;
+    sget-object p2, LC/a2;->f:LC/a2;
 
-    iget-boolean p2, p2, LA/t2;->d:Z
+    iget-boolean p2, p2, LC/a2;->d:Z
 
     if-eqz p2, :cond_4
 
@@ -240,18 +239,18 @@
 
     move-result-object p0
 
-    const p1, 0x7f140102
+    const p1, 0x7f140105
 
     invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
     .line 16
-    new-instance p1, Lcom/android/camera/fragment/top/P;
+    new-instance p1, LCb/r;
 
-    const/4 p2, 0x0
+    const/4 p2, 0x2
 
-    invoke-direct {p1, p2, v1, v2, p0}, Lcom/android/camera/fragment/top/P;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p1, p2, v1, v2, p0}, LCb/r;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     const-wide/16 v2, 0x64
 
@@ -273,13 +272,12 @@
     .line 20
     invoke-virtual {v1, p0}, Landroid/view/View;->setAccessibilityDelegate(Landroid/view/View$AccessibilityDelegate;)V
 
-    goto :goto_2
+    return-void
 
     .line 21
     :cond_4
     invoke-virtual {v1, v2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -336,7 +334,7 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/top/TopExpandAdapter;->c:Ljava/lang/String;
 
-    invoke-virtual {v1, p1, v2, v0}, Lcom/android/camera/fragment/top/FragmentTopConfig;->Cf(Lcom/android/camera/data/data/c;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, p1, v2, v0}, Lcom/android/camera/fragment/top/FragmentTopConfig;->Df(Lcom/android/camera/data/data/c;Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
     iput-object v0, p0, Lcom/android/camera/fragment/top/TopExpandAdapter;->c:Ljava/lang/String;
@@ -353,7 +351,7 @@
 
     const/4 p2, 0x0
 
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

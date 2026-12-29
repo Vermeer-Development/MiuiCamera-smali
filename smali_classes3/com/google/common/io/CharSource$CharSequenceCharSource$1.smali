@@ -67,8 +67,6 @@
 # virtual methods
 .method public bridge synthetic computeNext()Ljava/lang/Object;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     invoke-virtual {p0}, Lcom/google/common/io/CharSource$CharSequenceCharSource$1;->computeNext()Ljava/lang/String;
@@ -80,8 +78,6 @@
 
 .method public computeNext()Ljava/lang/String;
     .locals 2
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 2
     iget-object v0, p0, Lcom/google/common/io/CharSource$CharSequenceCharSource$1;->lines:Ljava/util/Iterator;

@@ -48,7 +48,7 @@
 
     if-lez v0, :cond_0
 
-    return v1
+    goto/16 :goto_2
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView$7;->this$0:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;
@@ -63,7 +63,7 @@
 
     if-eqz v0, :cond_1
 
-    return v1
+    goto/16 :goto_2
 
     :cond_1
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawX()F
@@ -175,7 +175,7 @@
     :goto_1
     const-string p1, "onDoubleTap: index = "
 
-    invoke-static {v4, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v4}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -207,6 +207,7 @@
 
     if-eqz p1, :cond_5
 
+    :goto_2
     return v1
 
     :cond_5
@@ -234,7 +235,7 @@
 
     invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->toggleShowMode()V
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_6
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView$7;->this$0:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;
@@ -281,7 +282,7 @@
 
     invoke-virtual {p1, v3, v2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->scrollTo(II)V
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_7
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView$7;->this$0:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;
@@ -302,7 +303,7 @@
 
     invoke-virtual {p1, v2, v3}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->scrollTo(II)V
 
-    :goto_2
+    :goto_3
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView$7;->this$0:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;
 
     invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->toggleShowMode()V
@@ -312,20 +313,20 @@
     invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->n(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;)V
 
     :cond_8
-    :goto_3
+    :goto_4
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView$7;->this$0:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;
 
     invoke-static {p1, v3}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->j(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;Z)V
 
-    new-instance p1, LUb/h;
+    new-instance p1, LWb/h;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     const-string v0, "key_multi_link_click"
 
-    iput-object v0, p1, LUb/h;->a:Ljava/lang/String;
+    iput-object v0, p1, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v0, LUb/f;
+    new-instance v0, LWb/f;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -333,31 +334,31 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v0, p1, LUb/h;->b:LUb/f;
+    iput-object v0, p1, LWb/h;->b:LWb/f;
 
-    new-instance v0, LZb/c;
+    new-instance v0, Lbc/c;
 
     const-string v2, "attr_compose_type"
 
     const-string v3, "double_click"
 
-    invoke-direct {v0, v2, v3}, LZb/c;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v3}, Lbc/c;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p1, v0}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {p1, v0}, LWb/h;->a(Ljava/lang/Object;)V
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView$7;->this$0:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;
 
@@ -389,30 +390,30 @@
 
     const-string p0, "full"
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_9
     const-string p0, "quarter"
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_a
     const-string/jumbo p0, "trisection"
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_b
     const-string p0, "bisect"
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_c
     const-string p0, "none"
 
-    :goto_4
-    invoke-virtual {p1, p0, v2}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    :goto_5
+    invoke-virtual {p1, p0, v2}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p1}, LUb/h;->d()V
+    invoke-virtual {p1}, LWb/h;->d()V
 
     return v1
 .end method

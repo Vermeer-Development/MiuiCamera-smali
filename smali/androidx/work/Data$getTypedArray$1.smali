@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/work/Data;->getTypedArray(Ljava/lang/String;Lzf/p;)Ljava/lang/Object;
+    value = Landroidx/work/Data;->getTypedArray(Ljava/lang/String;LCf/p;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Ljava/lang/Integer;",
         "TT;>;"
     }

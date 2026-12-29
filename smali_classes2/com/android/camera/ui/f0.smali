@@ -29,191 +29,198 @@
 .method public final onDraw(Landroid/graphics/Canvas;)V
     .locals 11
 
-    invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
+    invoke-super/range {p0 .. p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/f0;->d:Z
+    iget-boolean v1, p0, Lcom/android/camera/ui/f0;->d:Z
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/ui/f0;->c:Landroid/graphics/Rect;
+    iget-object v1, p0, Lcom/android/camera/ui/f0;->c:Landroid/graphics/Rect;
 
-    new-instance v1, Landroid/graphics/RectF;
+    new-instance v2, Landroid/graphics/RectF;
 
-    invoke-direct {v1, v0}, Landroid/graphics/RectF;-><init>(Landroid/graphics/Rect;)V
-
-    iget v0, p0, Lcom/android/camera/ui/f0;->h:F
-
-    iget-object p0, p0, Lcom/android/camera/ui/f0;->a:Landroid/graphics/Paint;
-
-    invoke-virtual {p1, v1, v0, v0, p0}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
-
-    goto/16 :goto_0
-
-    :cond_0
-    iget-object v0, p0, Lcom/android/camera/ui/f0;->c:Landroid/graphics/Rect;
+    invoke-direct {v2, v1}, Landroid/graphics/RectF;-><init>(Landroid/graphics/Rect;)V
 
     iget v1, p0, Lcom/android/camera/ui/f0;->h:F
 
-    const/4 v2, 0x0
+    iget-object v0, p0, Lcom/android/camera/ui/f0;->a:Landroid/graphics/Paint;
 
-    cmpl-float v1, v1, v2
+    invoke-virtual {p1, v2, v1, v1, v0}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
 
-    if-lez v1, :cond_1
+    return-void
 
-    goto/16 :goto_0
+    :cond_0
+    iget-object v1, p0, Lcom/android/camera/ui/f0;->c:Landroid/graphics/Rect;
+
+    iget v2, p0, Lcom/android/camera/ui/f0;->h:F
+
+    const/4 v4, 0x0
+
+    cmpl-float v2, v2, v4
+
+    if-lez v2, :cond_1
+
+    return-void
 
     :cond_1
-    iget v1, v0, Landroid/graphics/Rect;->top:I
+    iget v2, v1, Landroid/graphics/Rect;->top:I
 
-    int-to-float v1, v1
+    int-to-float v2, v2
 
-    const/high16 v2, 0x40000000    # 2.0f
+    const/high16 v4, 0x40000000    # 2.0f
 
-    add-float/2addr v1, v2
+    add-float v5, v2, v4
 
-    iget v3, v0, Landroid/graphics/Rect;->bottom:I
+    iget v2, v1, Landroid/graphics/Rect;->bottom:I
 
-    int-to-float v3, v3
+    int-to-float v2, v2
 
-    sub-float v2, v3, v2
+    sub-float/2addr v2, v4
 
-    iget v3, v0, Landroid/graphics/Rect;->right:I
+    iget v4, v1, Landroid/graphics/Rect;->right:I
 
-    int-to-float v10, v3
+    int-to-float v9, v4
 
-    iget v0, v0, Landroid/graphics/Rect;->left:I
+    iget v1, v1, Landroid/graphics/Rect;->left:I
 
-    int-to-float v0, v0
+    int-to-float v4, v1
 
-    iget v3, p0, Lcom/android/camera/ui/f0;->e:F
+    iget v1, p0, Lcom/android/camera/ui/f0;->e:F
 
-    add-float v6, v0, v3
+    add-float v6, v4, v1
 
     iget-object v8, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
 
+    move v7, v5
+
     move-object v3, p1
 
-    move v4, v0
+    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    move v5, v1
+    move v10, v4
 
-    move v7, v1
+    move v1, v5
+
+    iget v3, p0, Lcom/android/camera/ui/f0;->f:F
+
+    add-float v4, v10, v3
+
+    add-float v5, v1, v3
+
+    iget v3, p0, Lcom/android/camera/ui/f0;->e:F
+
+    add-float v7, v1, v3
+
+    iget-object v8, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
+
+    move v6, v4
+
+    move-object v3, p1
+
+    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    iget v3, p0, Lcom/android/camera/ui/f0;->e:F
+
+    sub-float v6, v9, v3
+
+    iget-object v8, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
+
+    move v7, v2
+
+    move-object v3, p1
+
+    move v5, v2
+
+    move v4, v9
 
     invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     iget v3, p0, Lcom/android/camera/ui/f0;->f:F
 
-    add-float v7, v0, v3
+    sub-float v4, v9, v3
 
-    add-float v6, v1, v3
-
-    iget v3, p0, Lcom/android/camera/ui/f0;->e:F
-
-    add-float v8, v1, v3
-
-    iget-object v9, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
-
-    move-object v4, p1
-
-    move v5, v7
-
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    sub-float v5, v2, v3
 
     iget v3, p0, Lcom/android/camera/ui/f0;->e:F
 
-    sub-float v7, v10, v3
-
-    iget-object v9, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
-
-    move v5, v10
-
-    move v6, v2
-
-    move v8, v2
-
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    iget v3, p0, Lcom/android/camera/ui/f0;->f:F
-
-    sub-float v7, v10, v3
-
-    sub-float v6, v2, v3
-
-    iget v3, p0, Lcom/android/camera/ui/f0;->e:F
-
-    sub-float v8, v2, v3
-
-    iget-object v9, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
-
-    move v5, v7
-
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    iget v3, p0, Lcom/android/camera/ui/f0;->e:F
-
-    add-float v7, v0, v3
-
-    iget-object v9, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
-
-    move v5, v0
-
-    move v6, v2
-
-    move v8, v2
-
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    iget v3, p0, Lcom/android/camera/ui/f0;->f:F
-
-    add-float v7, v0, v3
-
-    sub-float v6, v2, v3
-
-    iget v0, p0, Lcom/android/camera/ui/f0;->e:F
-
-    sub-float v8, v2, v0
-
-    iget-object v9, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
-
-    move v5, v7
-
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    iget v0, p0, Lcom/android/camera/ui/f0;->e:F
-
-    sub-float v6, v10, v0
+    sub-float v7, v2, v3
 
     iget-object v8, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
 
+    move v6, v4
+
     move-object v3, p1
+
+    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    iget v3, p0, Lcom/android/camera/ui/f0;->e:F
+
+    add-float v6, v10, v3
+
+    iget-object v8, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
+
+    move v7, v2
+
+    move-object v3, p1
+
+    move v5, v2
 
     move v4, v10
 
-    move v5, v1
+    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    move v7, v1
+    iget v2, p0, Lcom/android/camera/ui/f0;->f:F
+
+    add-float/2addr v4, v2
+
+    sub-float v2, v5, v2
+
+    iget v3, p0, Lcom/android/camera/ui/f0;->e:F
+
+    sub-float v7, v5, v3
+
+    iget-object v8, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
+
+    move v6, v4
+
+    move-object v3, p1
+
+    move v5, v2
 
     invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    iget v0, p0, Lcom/android/camera/ui/f0;->f:F
+    iget v2, p0, Lcom/android/camera/ui/f0;->e:F
 
-    sub-float v5, v10, v0
+    sub-float v6, v9, v2
 
-    add-float v4, v1, v0
+    iget-object v8, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
 
-    iget v0, p0, Lcom/android/camera/ui/f0;->e:F
+    move v7, v1
 
-    add-float v6, v1, v0
+    move v5, v1
 
-    iget-object v7, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
+    move v4, v9
 
-    move-object v2, p1
+    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    move v3, v5
+    iget v1, p0, Lcom/android/camera/ui/f0;->f:F
 
-    invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    sub-float/2addr v4, v1
 
-    :goto_0
+    add-float/2addr v1, v5
+
+    iget v2, p0, Lcom/android/camera/ui/f0;->e:F
+
+    add-float v7, v5, v2
+
+    iget-object v8, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
+
+    move v6, v4
+
+    move v5, v1
+
+    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
     return-void
 .end method
 
@@ -224,13 +231,13 @@
 
     iget-object p1, p0, Lcom/android/camera/ui/f0;->b:Landroid/graphics/Paint;
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const v1, 0x7f0609f0
 
     iget-boolean v2, p0, Lcom/android/camera/ui/f0;->g:Z
 
-    invoke-virtual {v0, v1, v2}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, v2}, La0/d;->a(IZ)I
 
     move-result v0
 

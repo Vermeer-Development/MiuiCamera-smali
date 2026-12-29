@@ -35,7 +35,7 @@
         "",
         "isSidecarVersionSupported",
         "(Landroidx/window/core/Version;)Z",
-        "Lkf/A;",
+        "Lnf/x;",
         "resetInstance",
         "DEBUG",
         "Z",
@@ -127,7 +127,7 @@
 
     :cond_0
     :goto_0
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -185,14 +185,13 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    move-object v0, p0
+    return-object p0
 
     :catchall_0
     :cond_1
-    :goto_0
     return-object v0
 .end method
 

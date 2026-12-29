@@ -24,7 +24,7 @@
         "",
         "input",
         "landmark",
-        "Lkf/A;",
+        "Lnf/x;",
         "loadPosterPhoto",
         "(JII[B[F)V",
         "loadPosterTemplate",
@@ -131,115 +131,114 @@
 
     mul-double v14, v16, v12
 
-    int-to-double v0, v4
+    move/from16 p0, v1
 
-    mul-double v16, v2, v2
+    move-wide/from16 v16, v2
 
-    mul-double v18, v5, v5
+    int-to-double v1, v4
 
-    add-double v16, v16, v18
+    mul-double v18, v16, v16
 
-    mul-double v16, v16, v12
+    mul-double v20, v5, v5
 
-    move-wide/from16 v20, v5
+    add-double v18, v18, v20
 
-    sub-double v4, v0, v16
+    mul-double v18, v18, v12
+
+    move v0, v4
+
+    move-wide/from16 v22, v5
+
+    sub-double v4, v1, v18
 
     invoke-static {v14, v15, v4, v5}, Ljava/lang/Math;->atan2(DD)D
 
-    move-result-wide v4
+    move-result-wide v3
 
-    const-wide v14, 0x400921fb54442d18L    # Math.PI
+    const-wide v5, 0x400921fb54442d18L    # Math.PI
 
-    div-double/2addr v4, v14
+    div-double/2addr v3, v5
 
-    const/16 v6, 0xb4
+    const/16 v7, 0xb4
 
-    int-to-double v14, v6
+    int-to-double v14, v7
 
-    mul-double/2addr v4, v14
+    mul-double/2addr v3, v14
 
-    mul-double v22, v10, v20
+    mul-double v18, v10, v22
 
-    mul-double v24, v8, v2
+    mul-double v24, v8, v16
 
-    sub-double v22, v22, v24
+    sub-double v18, v18, v24
 
-    mul-double v22, v22, v12
+    mul-double v18, v18, v12
 
-    invoke-static/range {v22 .. v23}, Ljava/lang/Math;->asin(D)D
+    invoke-static/range {v18 .. v19}, Ljava/lang/Math;->asin(D)D
 
-    move-result-wide v22
+    move-result-wide v18
 
-    const-wide v16, 0x400921fb54442d18L    # Math.PI
+    div-double v18, v18, v5
 
-    div-double v22, v22, v16
-
-    mul-double v22, v22, v14
+    mul-double v18, v18, v14
 
     mul-double/2addr v10, v8
 
-    mul-double v2, v2, v20
+    mul-double v5, v16, v22
 
-    add-double/2addr v2, v10
+    add-double/2addr v5, v10
 
-    mul-double/2addr v2, v12
+    mul-double/2addr v5, v12
 
     mul-double/2addr v8, v8
 
-    add-double v8, v8, v18
+    add-double v8, v8, v20
 
     mul-double/2addr v8, v12
 
-    sub-double/2addr v0, v8
+    sub-double/2addr v1, v8
 
-    invoke-static {v2, v3, v0, v1}, Ljava/lang/Math;->atan2(DD)D
+    invoke-static {v5, v6, v1, v2}, Ljava/lang/Math;->atan2(DD)D
 
-    const/16 v0, 0x1e
+    const/16 v1, 0x1e
 
-    int-to-double v0, v0
+    int-to-double v1, v1
 
-    cmpl-double v0, v4, v0
+    cmpl-double v1, v3, v1
 
-    if-gtz v0, :cond_1
+    if-gtz v1, :cond_1
 
-    const/16 v0, -0x1e
+    const/16 v1, -0x1e
 
-    int-to-double v0, v0
+    int-to-double v1, v1
 
-    cmpg-double v0, v4, v0
+    cmpg-double v1, v3, v1
 
-    if-ltz v0, :cond_1
+    if-ltz v1, :cond_1
 
-    const/16 v0, 0xf
+    const/16 v1, 0xf
 
-    int-to-double v0, v0
+    int-to-double v1, v1
 
-    cmpl-double v0, v22, v0
+    cmpl-double v1, v18, v1
 
-    if-gtz v0, :cond_1
+    if-gtz v1, :cond_1
 
-    const/16 v0, -0xf
+    const/16 v1, -0xf
 
-    int-to-double v0, v0
+    int-to-double v1, v1
 
-    cmpg-double v0, v22, v0
+    cmpg-double v1, v18, v1
 
-    if-gez v0, :cond_0
+    if-gez v1, :cond_0
 
     goto :goto_0
 
     :cond_0
-    const/4 v1, 0x0
-
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
-    const/4 v1, 0x1
-
-    :goto_1
-    return v1
+    return v0
 .end method
 
 .method public final fixPosterFaceParam(JD)V
@@ -269,7 +268,7 @@
 
     invoke-direct {v0, p0, p3, p4}, Lcom/faceunity/core/controller/poster/PosterController$fixPosterFaceParam$1;-><init>(Lcom/faceunity/core/controller/poster/PosterController;D)V
 
-    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionBackground(JLzf/l;)V
+    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionBackground(JLCf/l;)V
 
     return-void
 .end method
@@ -324,13 +323,9 @@
 
     invoke-static {p6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lcom/faceunity/core/controller/poster/PosterController$loadPosterPhoto$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/controller/poster/PosterController$loadPosterPhoto$1;
 
     move-object v2, p0
-
-    move-object v3, p6
 
     move v4, p3
 
@@ -338,9 +333,11 @@
 
     move-object v6, p5
 
+    move-object v3, p6
+
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/controller/poster/PosterController$loadPosterPhoto$1;-><init>(Lcom/faceunity/core/controller/poster/PosterController;[FII[B)V
 
-    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionGL(JLzf/l;)V
+    invoke-virtual {v2, p1, p2, v1}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionGL(JLCf/l;)V
 
     return-void
 .end method
@@ -356,13 +353,9 @@
 
     invoke-static {p6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lcom/faceunity/core/controller/poster/PosterController$loadPosterTemplate$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/controller/poster/PosterController$loadPosterTemplate$1;
 
     move-object v2, p0
-
-    move-object v3, p6
 
     move v4, p3
 
@@ -370,9 +363,11 @@
 
     move-object v6, p5
 
+    move-object v3, p6
+
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/controller/poster/PosterController$loadPosterTemplate$1;-><init>(Lcom/faceunity/core/controller/poster/PosterController;[FII[B)V
 
-    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionGL(JLzf/l;)V
+    invoke-virtual {v2, p1, p2, v1}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionGL(JLCf/l;)V
 
     return-void
 .end method

@@ -119,7 +119,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object v1
 
     :catch_0
     move-exception p0
@@ -130,14 +130,13 @@
 
     move-result-object p1
 
-    const-string/jumbo v0, "unable to load android socket classes"
+    const-string v0, "unable to load android socket classes"
 
     const/4 v1, 0x5
 
     invoke-virtual {p1, v0, v1, p0}, Lokhttp3/internal/platform/Platform;->log(Ljava/lang/String;ILjava/lang/Throwable;)V
 
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v1
+    return-object p0
 .end method

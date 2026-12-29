@@ -54,7 +54,7 @@
     :cond_0
     const-string p0, "ModeEditor"
 
-    const-string v0, "onBackPressed"
+    const-string/jumbo v0, "onBackPressed"
 
     invoke-static {p0, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -68,7 +68,7 @@
         .end annotation
     .end param
 
-    invoke-static {p0}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p0}, Lu0/b;->I(Landroid/content/Context;)V
 
     invoke-super {p0, p1}, Landroidx/appcompat/app/AppCompatActivity;->onConfigurationChanged(Landroid/content/res/Configuration;)V
 
@@ -82,6 +82,8 @@
         .end annotation
     .end param
 
+    const/4 v0, 0x0
+
     invoke-super {p0, p1}, Landroidx/fragment/app/FragmentActivity;->onCreate(Landroid/os/Bundle;)V
 
     invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
@@ -92,51 +94,51 @@
 
     move-result-object p1
 
-    const/16 v0, 0x500
+    const/16 v1, 0x500
 
-    invoke-virtual {p1, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
+    invoke-virtual {p1, v1}, Landroid/view/View;->setSystemUiVisibility(I)V
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result p1
 
     if-nez p1, :cond_0
 
-    invoke-static {}, Ls0/j;->c()Z
+    invoke-static {}, Lu0/i;->c()Z
 
     move-result p1
 
     if-eqz p1, :cond_1
 
     :cond_0
-    invoke-static {p0}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p0}, Lu0/b;->I(Landroid/content/Context;)V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object p1
-
-    const-class v0, Le0/n;
-
-    invoke-virtual {p1, v0}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    new-instance v0, LA/H;
+    const-class v1, Lg0/r;
 
-    const/4 v1, 0x3
+    invoke-virtual {p1, v1}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
 
-    invoke-direct {v0, v1}, LA/H;-><init>(I)V
+    move-result-object p1
 
-    invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    new-instance v1, LB2/h;
+
+    const/4 v2, 0x4
+
+    invoke-direct {v1, v2, v0}, LB2/h;-><init>(IB)V
+
+    invoke-virtual {p1, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_1
-    invoke-static {p0}, Lr5/c;->f(Landroid/app/Activity;)Z
+    invoke-static {p0}, Lt5/c;->f(Landroid/app/Activity;)Z
 
     move-result p1
 
@@ -149,17 +151,17 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {p1}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result p1
 
     iput-boolean p1, p0, Lcom/android/camera/ModeEditorActivity;->b:Z
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
     if-eqz p1, :cond_3
 
-    invoke-virtual {p0, v0}, Landroid/app/Activity;->setShowWhenLocked(Z)V
+    invoke-virtual {p0, v1}, Landroid/app/Activity;->setShowWhenLocked(Z)V
 
     :cond_3
     const p1, 0x7f0e0023
@@ -180,31 +182,29 @@
 
     iput-object p1, p0, Lcom/android/camera/ModeEditorActivity;->a:Lcom/android/camera/fragment/mode/FragmentMoreModeBase;
 
-    iput-boolean v0, p1, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->n:Z
+    iput-boolean v1, p1, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->n:Z
 
     invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
 
     move-result-object p1
 
-    const-string v1, "from_where"
+    const-string v2, "from_where"
 
-    const/4 v2, 0x0
-
-    invoke-virtual {p1, v1, v2}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+    invoke-virtual {p1, v2, v0}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
     move-result p1
 
-    iget-object v1, p0, Lcom/android/camera/ModeEditorActivity;->a:Lcom/android/camera/fragment/mode/FragmentMoreModeBase;
+    iget-object v2, p0, Lcom/android/camera/ModeEditorActivity;->a:Lcom/android/camera/fragment/mode/FragmentMoreModeBase;
 
     if-nez p1, :cond_4
 
     goto :goto_0
 
     :cond_4
-    move v0, v2
+    move v1, v0
 
     :goto_0
-    iput-boolean v0, v1, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->o:Z
+    iput-boolean v1, v2, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->o:Z
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentActivity;->getSupportFragmentManager()Landroidx/fragment/app/FragmentManager;
 
@@ -214,11 +214,11 @@
 
     move-result-object p1
 
-    const v0, 0x7f0b05b7
+    const v1, 0x7f0b05b7
 
-    iget-object v1, p0, Lcom/android/camera/ModeEditorActivity;->a:Lcom/android/camera/fragment/mode/FragmentMoreModeBase;
+    iget-object v2, p0, Lcom/android/camera/ModeEditorActivity;->a:Lcom/android/camera/fragment/mode/FragmentMoreModeBase;
 
-    invoke-virtual {p1, v0, v1}, Landroidx/fragment/app/FragmentTransaction;->add(ILandroidx/fragment/app/Fragment;)Landroidx/fragment/app/FragmentTransaction;
+    invoke-virtual {p1, v1, v2}, Landroidx/fragment/app/FragmentTransaction;->add(ILandroidx/fragment/app/Fragment;)Landroidx/fragment/app/FragmentTransaction;
 
     move-result-object p1
 
@@ -230,7 +230,7 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, v2}, Landroid/view/Window;->setNavigationBarColor(I)V
+    invoke-virtual {p0, v0}, Landroid/view/Window;->setNavigationBarColor(I)V
 
     return-void
 .end method

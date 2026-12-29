@@ -27,7 +27,7 @@
         "Lokio/BufferedSource;",
         "source",
         "length",
-        "Lkf/A;",
+        "Lnf/x;",
         "data",
         "(ZILokio/BufferedSource;I)V",
         "associatedStreamId",

@@ -313,222 +313,142 @@
 .end method
 
 .method public synthetic constructor <init>(II[B[B[BIIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 12
+    .locals 1
 
-    move/from16 v0, p9
+    and-int/lit8 p10, p9, 0x4
 
-    and-int/lit8 v1, v0, 0x4
+    const/4 v0, 0x0
 
-    const/4 v2, 0x0
+    if-eqz p10, :cond_0
 
-    if-eqz v1, :cond_0
-
-    move-object v6, v2
-
-    goto :goto_0
+    move-object p3, v0
 
     :cond_0
-    move-object v6, p3
+    and-int/lit8 p10, p9, 0x8
 
-    :goto_0
-    and-int/lit8 v1, v0, 0x8
+    if-eqz p10, :cond_1
 
-    if-eqz v1, :cond_1
-
-    move-object v7, v2
-
-    goto :goto_1
+    move-object p4, v0
 
     :cond_1
-    move-object/from16 v7, p4
+    and-int/lit8 p10, p9, 0x10
 
-    :goto_1
-    and-int/lit8 v1, v0, 0x10
+    if-eqz p10, :cond_2
 
-    if-eqz v1, :cond_2
-
-    move-object v8, v2
-
-    goto :goto_2
+    move-object p5, v0
 
     :cond_2
-    move-object/from16 v8, p5
+    and-int/lit8 p10, p9, 0x20
 
-    :goto_2
-    and-int/lit8 v1, v0, 0x20
+    const/4 v0, 0x0
 
-    const/4 v2, 0x0
+    if-eqz p10, :cond_3
 
-    if-eqz v1, :cond_3
-
-    move v9, v2
-
-    goto :goto_3
+    move p6, v0
 
     :cond_3
-    move/from16 v9, p6
+    and-int/lit8 p10, p9, 0x40
 
-    :goto_3
-    and-int/lit8 v1, v0, 0x40
+    if-eqz p10, :cond_4
 
-    if-eqz v1, :cond_4
-
-    move v10, v2
-
-    goto :goto_4
+    move p7, v0
 
     :cond_4
-    move/from16 v10, p7
+    and-int/lit16 p9, p9, 0x80
 
-    :goto_4
-    and-int/lit16 v0, v0, 0x80
+    if-eqz p9, :cond_5
 
-    if-eqz v0, :cond_5
-
-    move v11, v2
-
-    goto :goto_5
-
-    :cond_5
-    move/from16 v11, p8
-
-    :goto_5
-    move-object v3, p0
-
-    move v4, p1
-
-    move v5, p2
+    move p8, v0
 
     .line 8
-    invoke-direct/range {v3 .. v11}, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;-><init>(II[B[B[BIII)V
+    :cond_5
+    invoke-direct/range {p0 .. p8}, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;-><init>(II[B[B[BIII)V
 
     return-void
 .end method
 
 .method public static synthetic copy$default(Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;II[B[B[BIIIILjava/lang/Object;)Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;
-    .locals 9
+    .locals 0
 
-    move-object v0, p0
+    and-int/lit8 p10, p9, 0x1
 
-    move/from16 v1, p9
+    if-eqz p10, :cond_0
 
-    and-int/lit8 v2, v1, 0x1
-
-    if-eqz v2, :cond_0
-
-    iget v2, v0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->width:I
-
-    goto :goto_0
+    iget p1, p0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->width:I
 
     :cond_0
-    move v2, p1
+    and-int/lit8 p10, p9, 0x2
 
-    :goto_0
-    and-int/lit8 v3, v1, 0x2
+    if-eqz p10, :cond_1
 
-    if-eqz v3, :cond_1
-
-    iget v3, v0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->height:I
-
-    goto :goto_1
+    iget p2, p0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->height:I
 
     :cond_1
-    move v3, p2
+    and-int/lit8 p10, p9, 0x4
 
-    :goto_1
-    and-int/lit8 v4, v1, 0x4
+    if-eqz p10, :cond_2
 
-    if-eqz v4, :cond_2
-
-    iget-object v4, v0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->buffer:[B
-
-    goto :goto_2
+    iget-object p3, p0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->buffer:[B
 
     :cond_2
-    move-object v4, p3
+    and-int/lit8 p10, p9, 0x8
 
-    :goto_2
-    and-int/lit8 v5, v1, 0x8
+    if-eqz p10, :cond_3
 
-    if-eqz v5, :cond_3
-
-    iget-object v5, v0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->buffer1:[B
-
-    goto :goto_3
+    iget-object p4, p0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->buffer1:[B
 
     :cond_3
-    move-object v5, p4
+    and-int/lit8 p10, p9, 0x10
 
-    :goto_3
-    and-int/lit8 v6, v1, 0x10
+    if-eqz p10, :cond_4
 
-    if-eqz v6, :cond_4
-
-    iget-object v6, v0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->buffer2:[B
-
-    goto :goto_4
+    iget-object p5, p0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->buffer2:[B
 
     :cond_4
-    move-object v6, p5
+    and-int/lit8 p10, p9, 0x20
 
-    :goto_4
-    and-int/lit8 v7, v1, 0x20
+    if-eqz p10, :cond_5
 
-    if-eqz v7, :cond_5
-
-    iget v7, v0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->stride:I
-
-    goto :goto_5
+    iget p6, p0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->stride:I
 
     :cond_5
-    move v7, p6
+    and-int/lit8 p10, p9, 0x40
 
-    :goto_5
-    and-int/lit8 v8, v1, 0x40
+    if-eqz p10, :cond_6
 
-    if-eqz v8, :cond_6
-
-    iget v8, v0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->stride1:I
-
-    goto :goto_6
+    iget p7, p0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->stride1:I
 
     :cond_6
-    move/from16 v8, p7
+    and-int/lit16 p9, p9, 0x80
 
-    :goto_6
-    and-int/lit16 v1, v1, 0x80
+    if-eqz p9, :cond_7
 
-    if-eqz v1, :cond_7
-
-    iget v1, v0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->stride2:I
-
-    goto :goto_7
+    iget p8, p0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->stride2:I
 
     :cond_7
-    move/from16 v1, p8
+    move p9, p7
 
-    :goto_7
-    move p1, v2
+    move p10, p8
 
-    move p2, v3
+    move-object p7, p5
 
-    move-object p3, v4
+    move p8, p6
 
-    move-object p4, v5
+    move-object p5, p3
 
-    move-object p5, v6
+    move-object p6, p4
 
-    move p6, v7
+    move p3, p1
 
-    move/from16 p7, v8
+    move p4, p2
 
-    move/from16 p8, v1
+    move-object p2, p0
 
-    invoke-virtual/range {p0 .. p8}, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->copy(II[B[B[BIII)Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;
+    invoke-virtual/range {p2 .. p10}, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;->copy(II[B[B[BIII)Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 
@@ -598,31 +518,13 @@
 .end method
 
 .method public final copy(II[B[B[BIII)Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;
-    .locals 10
+    .locals 0
 
-    new-instance v9, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;
+    new-instance p0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;
 
-    move-object v0, v9
+    invoke-direct/range {p0 .. p8}, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;-><init>(II[B[B[BIII)V
 
-    move v1, p1
-
-    move v2, p2
-
-    move-object v3, p3
-
-    move-object v4, p4
-
-    move-object v5, p5
-
-    move/from16 v6, p6
-
-    move/from16 v7, p7
-
-    move/from16 v8, p8
-
-    invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;-><init>(II[B[B[BIII)V
-
-    return-object v9
+    return-object p0
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
@@ -1112,7 +1014,7 @@
 
     const-string v1, ")"
 
-    invoke-static {v0, v1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

@@ -364,7 +364,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 21
+    .locals 19
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -376,34 +376,34 @@
 
     move-object/from16 v0, p0
 
-    move-object/from16 v7, p2
+    move-object/from16 v2, p2
 
-    move/from16 v8, p3
+    move/from16 v4, p3
 
     .line 3
-    sget v9, Lcom/google/android/material/textfield/TextInputLayout;->DEF_STYLE_RES:I
+    sget v5, Lcom/google/android/material/textfield/TextInputLayout;->DEF_STYLE_RES:I
 
     move-object/from16 v1, p1
 
-    invoke-static {v1, v7, v8, v9}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {v1, v2, v4, v5}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-direct {v0, v1, v7, v8}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    invoke-direct {v0, v1, v2, v4}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    const/4 v10, -0x1
+    const/4 v7, -0x1
 
     .line 4
-    iput v10, v0, Lcom/google/android/material/textfield/TextInputLayout;->minEms:I
+    iput v7, v0, Lcom/google/android/material/textfield/TextInputLayout;->minEms:I
 
     .line 5
-    iput v10, v0, Lcom/google/android/material/textfield/TextInputLayout;->maxEms:I
+    iput v7, v0, Lcom/google/android/material/textfield/TextInputLayout;->maxEms:I
 
     .line 6
-    iput v10, v0, Lcom/google/android/material/textfield/TextInputLayout;->minWidth:I
+    iput v7, v0, Lcom/google/android/material/textfield/TextInputLayout;->minWidth:I
 
     .line 7
-    iput v10, v0, Lcom/google/android/material/textfield/TextInputLayout;->maxWidth:I
+    iput v7, v0, Lcom/google/android/material/textfield/TextInputLayout;->maxWidth:I
 
     .line 8
     new-instance v1, Lcom/google/android/material/textfield/IndicatorViewController;
@@ -413,11 +413,11 @@
     iput-object v1, v0, Lcom/google/android/material/textfield/TextInputLayout;->indicatorViewController:Lcom/google/android/material/textfield/IndicatorViewController;
 
     .line 9
-    new-instance v1, LE5/a;
+    new-instance v1, LM4/w;
 
-    const/16 v2, 0xb
+    const/16 v3, 0xf
 
-    invoke-direct {v1, v2}, LE5/a;-><init>(I)V
+    invoke-direct {v1, v3}, LM4/w;-><init>(I)V
 
     iput-object v1, v0, Lcom/google/android/material/textfield/TextInputLayout;->lengthCounter:Lcom/google/android/material/textfield/TextInputLayout$LengthCounter;
 
@@ -456,247 +456,233 @@
 
     iput-object v1, v0, Lcom/google/android/material/textfield/TextInputLayout;->collapsingTextHelper:Lcom/google/android/material/internal/CollapsingTextHelper;
 
-    const/4 v11, 0x0
+    const/4 v8, 0x0
 
     .line 15
-    iput-boolean v11, v0, Lcom/google/android/material/textfield/TextInputLayout;->globalLayoutListenerAdded:Z
+    iput-boolean v8, v0, Lcom/google/android/material/textfield/TextInputLayout;->globalLayoutListenerAdded:Z
 
     .line 16
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v12
+    move-result-object v3
 
-    const/4 v13, 0x1
+    const/4 v9, 0x1
 
     .line 17
-    invoke-virtual {v0, v13}, Landroid/widget/LinearLayout;->setOrientation(I)V
+    invoke-virtual {v0, v9}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
     .line 18
-    invoke-virtual {v0, v11}, Landroid/view/View;->setWillNotDraw(Z)V
+    invoke-virtual {v0, v8}, Landroid/view/View;->setWillNotDraw(Z)V
 
     .line 19
-    invoke-virtual {v0, v13}, Landroid/view/ViewGroup;->setAddStatesFromChildren(Z)V
+    invoke-virtual {v0, v9}, Landroid/view/ViewGroup;->setAddStatesFromChildren(Z)V
 
     .line 20
-    new-instance v14, Landroid/widget/FrameLayout;
+    new-instance v10, Landroid/widget/FrameLayout;
 
-    invoke-direct {v14, v12}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
+    invoke-direct {v10, v3}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
-    iput-object v14, v0, Lcom/google/android/material/textfield/TextInputLayout;->inputFrame:Landroid/widget/FrameLayout;
+    iput-object v10, v0, Lcom/google/android/material/textfield/TextInputLayout;->inputFrame:Landroid/widget/FrameLayout;
 
     .line 21
-    invoke-virtual {v14, v13}, Landroid/view/ViewGroup;->setAddStatesFromChildren(Z)V
+    invoke-virtual {v10, v9}, Landroid/view/ViewGroup;->setAddStatesFromChildren(Z)V
 
     .line 22
-    sget-object v2, Lcom/google/android/material/animation/AnimationUtils;->LINEAR_INTERPOLATOR:Landroid/animation/TimeInterpolator;
+    sget-object v6, Lcom/google/android/material/animation/AnimationUtils;->LINEAR_INTERPOLATOR:Landroid/animation/TimeInterpolator;
 
-    invoke-virtual {v1, v2}, Lcom/google/android/material/internal/CollapsingTextHelper;->setTextSizeInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-virtual {v1, v6}, Lcom/google/android/material/internal/CollapsingTextHelper;->setTextSizeInterpolator(Landroid/animation/TimeInterpolator;)V
 
     .line 23
-    invoke-virtual {v1, v2}, Lcom/google/android/material/internal/CollapsingTextHelper;->setPositionInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-virtual {v1, v6}, Lcom/google/android/material/internal/CollapsingTextHelper;->setPositionInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    const v2, 0x800033
+    const v6, 0x800033
 
     .line 24
-    invoke-virtual {v1, v2}, Lcom/google/android/material/internal/CollapsingTextHelper;->setCollapsedTextGravity(I)V
+    invoke-virtual {v1, v6}, Lcom/google/android/material/internal/CollapsingTextHelper;->setCollapsedTextGravity(I)V
+
+    move-object v1, v3
 
     .line 25
     sget-object v3, Lcom/google/android/material/R$styleable;->TextInputLayout:[I
 
-    sget v15, Lcom/google/android/material/R$styleable;->TextInputLayout_counterTextAppearance:I
+    sget v11, Lcom/google/android/material/R$styleable;->TextInputLayout_counterTextAppearance:I
 
-    sget v6, Lcom/google/android/material/R$styleable;->TextInputLayout_counterOverflowTextAppearance:I
+    sget v12, Lcom/google/android/material/R$styleable;->TextInputLayout_counterOverflowTextAppearance:I
 
-    sget v5, Lcom/google/android/material/R$styleable;->TextInputLayout_errorTextAppearance:I
+    sget v13, Lcom/google/android/material/R$styleable;->TextInputLayout_errorTextAppearance:I
 
-    sget v4, Lcom/google/android/material/R$styleable;->TextInputLayout_helperTextTextAppearance:I
+    sget v14, Lcom/google/android/material/R$styleable;->TextInputLayout_helperTextTextAppearance:I
 
-    sget v2, Lcom/google/android/material/R$styleable;->TextInputLayout_hintTextAppearance:I
+    sget v15, Lcom/google/android/material/R$styleable;->TextInputLayout_hintTextAppearance:I
 
-    filled-new-array {v15, v6, v5, v4, v2}, [I
+    filled-new-array {v11, v12, v13, v14, v15}, [I
 
-    move-result-object v16
-
-    move-object v1, v12
-
-    move/from16 v17, v2
-
-    move-object/from16 v2, p2
-
-    move/from16 v18, v4
-
-    move/from16 v4, p3
-
-    move/from16 v19, v5
-
-    move v5, v9
-
-    move/from16 v20, v6
-
-    move-object/from16 v6, v16
+    move-result-object v6
 
     .line 26
     invoke-static/range {v1 .. v6}, Lcom/google/android/material/internal/ThemeEnforcement;->obtainTintedStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroidx/appcompat/widget/TintTypedArray;
 
-    move-result-object v1
-
-    .line 27
-    new-instance v2, Lcom/google/android/material/textfield/StartCompoundLayout;
-
-    invoke-direct {v2, v0, v1}, Lcom/google/android/material/textfield/StartCompoundLayout;-><init>(Lcom/google/android/material/textfield/TextInputLayout;Landroidx/appcompat/widget/TintTypedArray;)V
-
-    iput-object v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->startLayout:Lcom/google/android/material/textfield/StartCompoundLayout;
-
-    .line 28
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_hintEnabled:I
-
-    invoke-virtual {v1, v3, v13}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
-
-    move-result v3
-
-    iput-boolean v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->hintEnabled:Z
-
-    .line 29
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_android_hint:I
-
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
-
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setHint(Ljava/lang/CharSequence;)V
+    .line 27
+    new-instance v6, Lcom/google/android/material/textfield/StartCompoundLayout;
+
+    invoke-direct {v6, v0, v3}, Lcom/google/android/material/textfield/StartCompoundLayout;-><init>(Lcom/google/android/material/textfield/TextInputLayout;Landroidx/appcompat/widget/TintTypedArray;)V
+
+    iput-object v6, v0, Lcom/google/android/material/textfield/TextInputLayout;->startLayout:Lcom/google/android/material/textfield/StartCompoundLayout;
+
+    .line 28
+    sget v8, Lcom/google/android/material/R$styleable;->TextInputLayout_hintEnabled:I
+
+    invoke-virtual {v3, v8, v9}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+
+    move-result v8
+
+    iput-boolean v8, v0, Lcom/google/android/material/textfield/TextInputLayout;->hintEnabled:Z
+
+    .line 29
+    sget v8, Lcom/google/android/material/R$styleable;->TextInputLayout_android_hint:I
+
+    invoke-virtual {v3, v8}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
+
+    move-result-object v8
+
+    invoke-virtual {v0, v8}, Lcom/google/android/material/textfield/TextInputLayout;->setHint(Ljava/lang/CharSequence;)V
 
     .line 30
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_hintAnimationEnabled:I
+    sget v8, Lcom/google/android/material/R$styleable;->TextInputLayout_hintAnimationEnabled:I
 
-    invoke-virtual {v1, v3, v13}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v3, v8, v9}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
 
-    move-result v3
+    move-result v8
 
-    iput-boolean v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->hintAnimationEnabled:Z
+    iput-boolean v8, v0, Lcom/google/android/material/textfield/TextInputLayout;->hintAnimationEnabled:Z
 
     .line 31
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_expandedHintEnabled:I
+    sget v8, Lcom/google/android/material/R$styleable;->TextInputLayout_expandedHintEnabled:I
 
-    invoke-virtual {v1, v3, v13}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v3, v8, v9}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
 
-    move-result v3
+    move-result v8
 
-    iput-boolean v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->expandedHintEnabled:Z
+    iput-boolean v8, v0, Lcom/google/android/material/textfield/TextInputLayout;->expandedHintEnabled:Z
 
     .line 32
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_android_minEms:I
+    sget v8, Lcom/google/android/material/R$styleable;->TextInputLayout_android_minEms:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v3, v8}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
-    move-result v4
+    move-result v16
 
-    if-eqz v4, :cond_0
+    if-eqz v16, :cond_0
 
     .line 33
-    invoke-virtual {v1, v3, v10}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
+    invoke-virtual {v3, v8, v7}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
 
-    move-result v3
+    move-result v8
 
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setMinEms(I)V
+    invoke-virtual {v0, v8}, Lcom/google/android/material/textfield/TextInputLayout;->setMinEms(I)V
 
     goto :goto_0
 
     .line 34
     :cond_0
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_android_minWidth:I
+    sget v8, Lcom/google/android/material/R$styleable;->TextInputLayout_android_minWidth:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v3, v8}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
-    move-result v4
+    move-result v16
 
-    if-eqz v4, :cond_1
+    if-eqz v16, :cond_1
 
     .line 35
-    invoke-virtual {v1, v3, v10}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {v3, v8, v7}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
 
-    move-result v3
+    move-result v8
 
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setMinWidth(I)V
+    invoke-virtual {v0, v8}, Lcom/google/android/material/textfield/TextInputLayout;->setMinWidth(I)V
 
     .line 36
     :cond_1
     :goto_0
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_android_maxEms:I
+    sget v8, Lcom/google/android/material/R$styleable;->TextInputLayout_android_maxEms:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v3, v8}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
-    move-result v4
+    move-result v16
 
-    if-eqz v4, :cond_2
+    if-eqz v16, :cond_2
 
     .line 37
-    invoke-virtual {v1, v3, v10}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
+    invoke-virtual {v3, v8, v7}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
 
-    move-result v3
+    move-result v8
 
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setMaxEms(I)V
+    invoke-virtual {v0, v8}, Lcom/google/android/material/textfield/TextInputLayout;->setMaxEms(I)V
 
     goto :goto_1
 
     .line 38
     :cond_2
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_android_maxWidth:I
+    sget v8, Lcom/google/android/material/R$styleable;->TextInputLayout_android_maxWidth:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v3, v8}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
-    move-result v4
+    move-result v16
 
-    if-eqz v4, :cond_3
+    if-eqz v16, :cond_3
 
     .line 39
-    invoke-virtual {v1, v3, v10}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {v3, v8, v7}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
 
-    move-result v3
+    move-result v8
 
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setMaxWidth(I)V
+    invoke-virtual {v0, v8}, Lcom/google/android/material/textfield/TextInputLayout;->setMaxWidth(I)V
 
     .line 40
     :cond_3
     :goto_1
-    invoke-static {v12, v7, v8, v9}, Lcom/google/android/material/shape/ShapeAppearanceModel;->builder(Landroid/content/Context;Landroid/util/AttributeSet;II)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
+    invoke-static {v1, v2, v4, v5}, Lcom/google/android/material/shape/ShapeAppearanceModel;->builder(Landroid/content/Context;Landroid/util/AttributeSet;II)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v3}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->build()Lcom/google/android/material/shape/ShapeAppearanceModel;
+    invoke-virtual {v2}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->build()Lcom/google/android/material/shape/ShapeAppearanceModel;
 
-    move-result-object v3
+    move-result-object v2
 
-    iput-object v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
+    iput-object v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
 
     .line 41
-    invoke-virtual {v12}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v3
+    move-result-object v2
 
     sget v4, Lcom/google/android/material/R$dimen;->mtrl_textinput_box_label_cutout_padding:I
 
     .line 42
-    invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    invoke-virtual {v2, v4}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
-    move-result v3
+    move-result v2
 
-    iput v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxLabelCutoutPaddingPx:I
+    iput v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxLabelCutoutPaddingPx:I
 
     .line 43
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_boxCollapsedPaddingTop:I
+    sget v2, Lcom/google/android/material/R$styleable;->TextInputLayout_boxCollapsedPaddingTop:I
+
+    const/4 v4, 0x0
 
     .line 44
-    invoke-virtual {v1, v3, v11}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {v3, v2, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
 
-    move-result v3
+    move-result v2
 
-    iput v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxCollapsedPaddingTopPx:I
+    iput v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxCollapsedPaddingTopPx:I
 
     .line 45
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_boxStrokeWidth:I
+    sget v2, Lcom/google/android/material/R$styleable;->TextInputLayout_boxStrokeWidth:I
 
     .line 46
-    invoke-virtual {v12}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v4
 
@@ -708,17 +694,17 @@
     move-result v4
 
     .line 48
-    invoke-virtual {v1, v3, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {v3, v2, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
 
-    move-result v3
+    move-result v2
 
-    iput v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxStrokeWidthDefaultPx:I
+    iput v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxStrokeWidthDefaultPx:I
 
     .line 49
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_boxStrokeWidthFocused:I
+    sget v2, Lcom/google/android/material/R$styleable;->TextInputLayout_boxStrokeWidthFocused:I
 
     .line 50
-    invoke-virtual {v12}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v4
 
@@ -730,111 +716,111 @@
     move-result v4
 
     .line 52
-    invoke-virtual {v1, v3, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {v3, v2, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
 
-    move-result v3
+    move-result v2
 
-    iput v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxStrokeWidthFocusedPx:I
+    iput v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxStrokeWidthFocusedPx:I
 
     .line 53
-    iget v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxStrokeWidthDefaultPx:I
+    iget v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxStrokeWidthDefaultPx:I
 
-    iput v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxStrokeWidthPx:I
+    iput v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxStrokeWidthPx:I
 
     .line 54
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_boxCornerRadiusTopStart:I
+    sget v2, Lcom/google/android/material/R$styleable;->TextInputLayout_boxCornerRadiusTopStart:I
 
     const/high16 v4, -0x40800000    # -1.0f
 
     .line 55
-    invoke-virtual {v1, v3, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimension(IF)F
+    invoke-virtual {v3, v2, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimension(IF)F
 
-    move-result v3
+    move-result v2
 
     .line 56
     sget v5, Lcom/google/android/material/R$styleable;->TextInputLayout_boxCornerRadiusTopEnd:I
 
     .line 57
-    invoke-virtual {v1, v5, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimension(IF)F
+    invoke-virtual {v3, v5, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimension(IF)F
 
     move-result v5
 
     .line 58
-    sget v6, Lcom/google/android/material/R$styleable;->TextInputLayout_boxCornerRadiusBottomEnd:I
+    sget v8, Lcom/google/android/material/R$styleable;->TextInputLayout_boxCornerRadiusBottomEnd:I
 
     .line 59
-    invoke-virtual {v1, v6, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimension(IF)F
+    invoke-virtual {v3, v8, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimension(IF)F
 
-    move-result v6
+    move-result v8
 
     .line 60
-    sget v7, Lcom/google/android/material/R$styleable;->TextInputLayout_boxCornerRadiusBottomStart:I
+    sget v9, Lcom/google/android/material/R$styleable;->TextInputLayout_boxCornerRadiusBottomStart:I
 
     .line 61
-    invoke-virtual {v1, v7, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimension(IF)F
+    invoke-virtual {v3, v9, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDimension(IF)F
 
     move-result v4
 
     .line 62
-    iget-object v7, v0, Lcom/google/android/material/textfield/TextInputLayout;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
+    iget-object v9, v0, Lcom/google/android/material/textfield/TextInputLayout;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
 
-    invoke-virtual {v7}, Lcom/google/android/material/shape/ShapeAppearanceModel;->toBuilder()Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
+    invoke-virtual {v9}, Lcom/google/android/material/shape/ShapeAppearanceModel;->toBuilder()Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
 
-    move-result-object v7
+    move-result-object v9
 
-    const/4 v8, 0x0
+    const/16 v17, 0x0
 
-    cmpl-float v9, v3, v8
+    cmpl-float v18, v2, v17
 
-    if-ltz v9, :cond_4
+    if-ltz v18, :cond_4
 
     .line 63
-    invoke-virtual {v7, v3}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->setTopLeftCornerSize(F)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
+    invoke-virtual {v9, v2}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->setTopLeftCornerSize(F)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
 
     :cond_4
-    cmpl-float v3, v5, v8
+    cmpl-float v2, v5, v17
 
-    if-ltz v3, :cond_5
+    if-ltz v2, :cond_5
 
     .line 64
-    invoke-virtual {v7, v5}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->setTopRightCornerSize(F)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
+    invoke-virtual {v9, v5}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->setTopRightCornerSize(F)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
 
     :cond_5
-    cmpl-float v3, v6, v8
+    cmpl-float v2, v8, v17
 
-    if-ltz v3, :cond_6
+    if-ltz v2, :cond_6
 
     .line 65
-    invoke-virtual {v7, v6}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->setBottomRightCornerSize(F)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
+    invoke-virtual {v9, v8}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->setBottomRightCornerSize(F)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
 
     :cond_6
-    cmpl-float v3, v4, v8
+    cmpl-float v2, v4, v17
 
-    if-ltz v3, :cond_7
+    if-ltz v2, :cond_7
 
     .line 66
-    invoke-virtual {v7, v4}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->setBottomLeftCornerSize(F)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
+    invoke-virtual {v9, v4}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->setBottomLeftCornerSize(F)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
 
     .line 67
     :cond_7
-    invoke-virtual {v7}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->build()Lcom/google/android/material/shape/ShapeAppearanceModel;
+    invoke-virtual {v9}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->build()Lcom/google/android/material/shape/ShapeAppearanceModel;
 
-    move-result-object v3
+    move-result-object v2
 
-    iput-object v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
+    iput-object v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
 
     .line 68
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_boxBackgroundColor:I
+    sget v2, Lcom/google/android/material/R$styleable;->TextInputLayout_boxBackgroundColor:I
 
     .line 69
-    invoke-static {v12, v1, v3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroidx/appcompat/widget/TintTypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v1, v3, v2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroidx/appcompat/widget/TintTypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object v3
+    move-result-object v2
 
-    if-eqz v3, :cond_9
+    if-eqz v2, :cond_9
 
     .line 70
-    invoke-virtual {v3}, Landroid/content/res/ColorStateList;->getDefaultColor()I
+    invoke-virtual {v2}, Landroid/content/res/ColorStateList;->getDefaultColor()I
 
     move-result v4
 
@@ -844,23 +830,23 @@
     iput v4, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxBackgroundColor:I
 
     .line 72
-    invoke-virtual {v3}, Landroid/content/res/ColorStateList;->isStateful()Z
+    invoke-virtual {v2}, Landroid/content/res/ColorStateList;->isStateful()Z
 
     move-result v4
 
     const v5, 0x1010367
 
-    const v6, -0x101009e
+    const v8, -0x101009e
 
     if-eqz v4, :cond_8
 
     .line 73
-    filled-new-array {v6}, [I
+    filled-new-array {v8}, [I
 
     move-result-object v4
 
     .line 74
-    invoke-virtual {v3, v4, v10}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    invoke-virtual {v2, v4, v7}, Landroid/content/res/ColorStateList;->getColorForState([II)I
 
     move-result v4
 
@@ -868,55 +854,55 @@
 
     const v4, 0x101009c
 
-    const v6, 0x101009e
+    const v8, 0x101009e
 
     .line 75
-    filled-new-array {v4, v6}, [I
+    filled-new-array {v4, v8}, [I
 
     move-result-object v4
 
     .line 76
-    invoke-virtual {v3, v4, v10}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    invoke-virtual {v2, v4, v7}, Landroid/content/res/ColorStateList;->getColorForState([II)I
 
     move-result v4
 
     iput v4, v0, Lcom/google/android/material/textfield/TextInputLayout;->focusedFilledBackgroundColor:I
 
     .line 77
-    filled-new-array {v5, v6}, [I
+    filled-new-array {v5, v8}, [I
 
     move-result-object v4
 
     .line 78
-    invoke-virtual {v3, v4, v10}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    invoke-virtual {v2, v4, v7}, Landroid/content/res/ColorStateList;->getColorForState([II)I
 
-    move-result v3
+    move-result v2
 
-    iput v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->hoveredFilledBackgroundColor:I
+    iput v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->hoveredFilledBackgroundColor:I
 
     goto :goto_2
 
     .line 79
     :cond_8
-    iget v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->defaultFilledBackgroundColor:I
+    iget v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->defaultFilledBackgroundColor:I
 
-    iput v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->focusedFilledBackgroundColor:I
+    iput v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->focusedFilledBackgroundColor:I
 
     .line 80
-    sget v3, Lcom/google/android/material/R$color;->mtrl_filled_background_color:I
+    sget v2, Lcom/google/android/material/R$color;->mtrl_filled_background_color:I
 
     .line 81
-    invoke-static {v12, v3}, Landroidx/appcompat/content/res/AppCompatResources;->getColorStateList(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    invoke-static {v1, v2}, Landroidx/appcompat/content/res/AppCompatResources;->getColorStateList(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
 
-    move-result-object v3
+    move-result-object v2
 
     .line 82
-    filled-new-array {v6}, [I
+    filled-new-array {v8}, [I
 
     move-result-object v4
 
     .line 83
-    invoke-virtual {v3, v4, v10}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    invoke-virtual {v2, v4, v7}, Landroid/content/res/ColorStateList;->getColorForState([II)I
 
     move-result v4
 
@@ -928,93 +914,97 @@
     move-result-object v4
 
     .line 85
-    invoke-virtual {v3, v4, v10}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    invoke-virtual {v2, v4, v7}, Landroid/content/res/ColorStateList;->getColorForState([II)I
 
-    move-result v3
+    move-result v2
 
-    iput v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->hoveredFilledBackgroundColor:I
+    iput v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->hoveredFilledBackgroundColor:I
 
     goto :goto_2
 
-    .line 86
     :cond_9
-    iput v11, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxBackgroundColor:I
+    const/4 v4, 0x0
+
+    .line 86
+    iput v4, v0, Lcom/google/android/material/textfield/TextInputLayout;->boxBackgroundColor:I
 
     .line 87
-    iput v11, v0, Lcom/google/android/material/textfield/TextInputLayout;->defaultFilledBackgroundColor:I
+    iput v4, v0, Lcom/google/android/material/textfield/TextInputLayout;->defaultFilledBackgroundColor:I
 
     .line 88
-    iput v11, v0, Lcom/google/android/material/textfield/TextInputLayout;->disabledFilledBackgroundColor:I
+    iput v4, v0, Lcom/google/android/material/textfield/TextInputLayout;->disabledFilledBackgroundColor:I
 
     .line 89
-    iput v11, v0, Lcom/google/android/material/textfield/TextInputLayout;->focusedFilledBackgroundColor:I
+    iput v4, v0, Lcom/google/android/material/textfield/TextInputLayout;->focusedFilledBackgroundColor:I
 
     .line 90
-    iput v11, v0, Lcom/google/android/material/textfield/TextInputLayout;->hoveredFilledBackgroundColor:I
+    iput v4, v0, Lcom/google/android/material/textfield/TextInputLayout;->hoveredFilledBackgroundColor:I
 
     .line 91
     :goto_2
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_android_textColorHint:I
+    sget v2, Lcom/google/android/material/R$styleable;->TextInputLayout_android_textColorHint:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v3, v2}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
     move-result v4
 
     if-eqz v4, :cond_a
 
     .line 92
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v3, v2}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v3
+    move-result-object v2
 
-    iput-object v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->focusedTextColor:Landroid/content/res/ColorStateList;
+    iput-object v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->focusedTextColor:Landroid/content/res/ColorStateList;
 
-    iput-object v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->defaultHintTextColor:Landroid/content/res/ColorStateList;
+    iput-object v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->defaultHintTextColor:Landroid/content/res/ColorStateList;
 
     .line 93
     :cond_a
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_boxStrokeColor:I
+    sget v2, Lcom/google/android/material/R$styleable;->TextInputLayout_boxStrokeColor:I
 
     .line 94
-    invoke-static {v12, v1, v3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroidx/appcompat/widget/TintTypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v1, v3, v2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroidx/appcompat/widget/TintTypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object v4
 
+    const/4 v5, 0x0
+
     .line 95
-    invoke-virtual {v1, v3, v11}, Landroidx/appcompat/widget/TintTypedArray;->getColor(II)I
+    invoke-virtual {v3, v2, v5}, Landroidx/appcompat/widget/TintTypedArray;->getColor(II)I
 
-    move-result v3
+    move-result v2
 
-    iput v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->focusedStrokeColor:I
+    iput v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->focusedStrokeColor:I
 
     .line 96
-    sget v3, Lcom/google/android/material/R$color;->mtrl_textinput_default_box_stroke_color:I
+    sget v2, Lcom/google/android/material/R$color;->mtrl_textinput_default_box_stroke_color:I
 
     .line 97
-    invoke-static {v12, v3}, Landroidx/core/content/ContextCompat;->getColor(Landroid/content/Context;I)I
+    invoke-static {v1, v2}, Landroidx/core/content/ContextCompat;->getColor(Landroid/content/Context;I)I
 
-    move-result v3
+    move-result v2
 
-    iput v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->defaultStrokeColor:I
+    iput v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->defaultStrokeColor:I
 
     .line 98
-    sget v3, Lcom/google/android/material/R$color;->mtrl_textinput_disabled_color:I
+    sget v2, Lcom/google/android/material/R$color;->mtrl_textinput_disabled_color:I
 
-    invoke-static {v12, v3}, Landroidx/core/content/ContextCompat;->getColor(Landroid/content/Context;I)I
+    invoke-static {v1, v2}, Landroidx/core/content/ContextCompat;->getColor(Landroid/content/Context;I)I
 
-    move-result v3
+    move-result v2
 
-    iput v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->disabledColor:I
+    iput v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->disabledColor:I
 
     .line 99
-    sget v3, Lcom/google/android/material/R$color;->mtrl_textinput_hovered_box_stroke_color:I
+    sget v2, Lcom/google/android/material/R$color;->mtrl_textinput_hovered_box_stroke_color:I
 
     .line 100
-    invoke-static {v12, v3}, Landroidx/core/content/ContextCompat;->getColor(Landroid/content/Context;I)I
+    invoke-static {v1, v2}, Landroidx/core/content/ContextCompat;->getColor(Landroid/content/Context;I)I
 
-    move-result v3
+    move-result v2
 
-    iput v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->hoveredStrokeColor:I
+    iput v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->hoveredStrokeColor:I
 
     if-eqz v4, :cond_b
 
@@ -1023,158 +1013,156 @@
 
     .line 102
     :cond_b
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_boxStrokeErrorColor:I
+    sget v2, Lcom/google/android/material/R$styleable;->TextInputLayout_boxStrokeErrorColor:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v3, v2}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
     move-result v4
 
     if-eqz v4, :cond_c
 
     .line 103
-    invoke-static {v12, v1, v3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroidx/appcompat/widget/TintTypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v1, v3, v2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroidx/appcompat/widget/TintTypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object v3
+    move-result-object v1
 
     .line 104
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setBoxStrokeErrorColor(Landroid/content/res/ColorStateList;)V
-
-    :cond_c
-    move/from16 v3, v17
+    invoke-virtual {v0, v1}, Lcom/google/android/material/textfield/TextInputLayout;->setBoxStrokeErrorColor(Landroid/content/res/ColorStateList;)V
 
     .line 105
-    invoke-virtual {v1, v3, v10}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+    :cond_c
+    invoke-virtual {v3, v15, v7}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
 
-    move-result v4
+    move-result v1
 
-    if-eq v4, v10, :cond_d
+    const/4 v4, 0x0
+
+    if-eq v1, v7, :cond_d
 
     .line 106
-    invoke-virtual {v1, v3, v11}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+    invoke-virtual {v3, v15, v4}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
 
-    move-result v3
+    move-result v1
 
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setHintTextAppearance(I)V
+    invoke-virtual {v0, v1}, Lcom/google/android/material/textfield/TextInputLayout;->setHintTextAppearance(I)V
 
     .line 107
     :cond_d
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_cursorColor:I
+    sget v1, Lcom/google/android/material/R$styleable;->TextInputLayout_cursorColor:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v3
+    move-result-object v1
 
-    iput-object v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->cursorColor:Landroid/content/res/ColorStateList;
+    iput-object v1, v0, Lcom/google/android/material/textfield/TextInputLayout;->cursorColor:Landroid/content/res/ColorStateList;
 
     .line 108
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_cursorErrorColor:I
+    sget v1, Lcom/google/android/material/R$styleable;->TextInputLayout_cursorErrorColor:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v3
+    move-result-object v1
 
-    iput-object v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->cursorErrorColor:Landroid/content/res/ColorStateList;
-
-    move/from16 v3, v19
+    iput-object v1, v0, Lcom/google/android/material/textfield/TextInputLayout;->cursorErrorColor:Landroid/content/res/ColorStateList;
 
     .line 109
-    invoke-virtual {v1, v3, v11}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+    invoke-virtual {v3, v13, v4}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
 
-    move-result v3
+    move-result v1
 
     .line 110
-    sget v4, Lcom/google/android/material/R$styleable;->TextInputLayout_errorContentDescription:I
+    sget v2, Lcom/google/android/material/R$styleable;->TextInputLayout_errorContentDescription:I
 
     .line 111
-    invoke-virtual {v1, v4}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
+    invoke-virtual {v3, v2}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
 
-    move-result-object v4
+    move-result-object v2
 
     .line 112
     sget v5, Lcom/google/android/material/R$styleable;->TextInputLayout_errorAccessibilityLiveRegion:I
 
+    const/4 v8, 0x1
+
     .line 113
-    invoke-virtual {v1, v5, v13}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
+    invoke-virtual {v3, v5, v8}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
 
     move-result v5
 
     .line 114
-    sget v6, Lcom/google/android/material/R$styleable;->TextInputLayout_errorEnabled:I
+    sget v8, Lcom/google/android/material/R$styleable;->TextInputLayout_errorEnabled:I
 
-    invoke-virtual {v1, v6, v11}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
-
-    move-result v6
-
-    move/from16 v7, v18
-
-    .line 115
-    invoke-virtual {v1, v7, v11}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
-
-    move-result v7
-
-    .line 116
-    sget v8, Lcom/google/android/material/R$styleable;->TextInputLayout_helperTextEnabled:I
-
-    .line 117
-    invoke-virtual {v1, v8, v11}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v3, v8, v4}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
 
     move-result v8
 
-    .line 118
-    sget v9, Lcom/google/android/material/R$styleable;->TextInputLayout_helperText:I
-
-    invoke-virtual {v1, v9}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
-
-    move-result-object v9
-
-    .line 119
-    sget v12, Lcom/google/android/material/R$styleable;->TextInputLayout_placeholderTextAppearance:I
-
-    .line 120
-    invoke-virtual {v1, v12, v11}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
-
-    move-result v12
-
-    .line 121
-    sget v13, Lcom/google/android/material/R$styleable;->TextInputLayout_placeholderText:I
-
-    invoke-virtual {v1, v13}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
-
-    move-result-object v13
-
-    .line 122
-    sget v10, Lcom/google/android/material/R$styleable;->TextInputLayout_counterEnabled:I
-
-    invoke-virtual {v1, v10, v11}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
-
-    move-result v10
-
-    .line 123
-    sget v11, Lcom/google/android/material/R$styleable;->TextInputLayout_counterMaxLength:I
-
-    move-object/from16 p2, v9
-
-    const/4 v9, -0x1
-
-    invoke-virtual {v1, v11, v9}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
+    .line 115
+    invoke-virtual {v3, v14, v4}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
 
     move-result v9
 
-    invoke-virtual {v0, v9}, Lcom/google/android/material/textfield/TextInputLayout;->setCounterMaxLength(I)V
+    .line 116
+    sget v13, Lcom/google/android/material/R$styleable;->TextInputLayout_helperTextEnabled:I
 
-    const/4 v9, 0x0
+    .line 117
+    invoke-virtual {v3, v13, v4}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+
+    move-result v13
+
+    .line 118
+    sget v14, Lcom/google/android/material/R$styleable;->TextInputLayout_helperText:I
+
+    invoke-virtual {v3, v14}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
+
+    move-result-object v14
+
+    .line 119
+    sget v15, Lcom/google/android/material/R$styleable;->TextInputLayout_placeholderTextAppearance:I
+
+    .line 120
+    invoke-virtual {v3, v15, v4}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+
+    move-result v15
+
+    .line 121
+    sget v7, Lcom/google/android/material/R$styleable;->TextInputLayout_placeholderText:I
+
+    invoke-virtual {v3, v7}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
+
+    move-result-object v7
+
+    move-object/from16 p2, v14
+
+    .line 122
+    sget v14, Lcom/google/android/material/R$styleable;->TextInputLayout_counterEnabled:I
+
+    invoke-virtual {v3, v14, v4}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+
+    move-result v14
+
+    .line 123
+    sget v4, Lcom/google/android/material/R$styleable;->TextInputLayout_counterMaxLength:I
+
+    move/from16 p3, v14
+
+    const/4 v14, -0x1
+
+    invoke-virtual {v3, v4, v14}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
+
+    move-result v4
+
+    invoke-virtual {v0, v4}, Lcom/google/android/material/textfield/TextInputLayout;->setCounterMaxLength(I)V
+
+    const/4 v4, 0x0
 
     .line 124
-    invoke-virtual {v1, v15, v9}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+    invoke-virtual {v3, v11, v4}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
 
     move-result v11
 
     iput v11, v0, Lcom/google/android/material/textfield/TextInputLayout;->counterTextAppearance:I
 
-    move/from16 v11, v20
-
     .line 125
-    invoke-virtual {v1, v11, v9}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+    invoke-virtual {v3, v12, v4}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
 
     move-result v11
 
@@ -1184,192 +1172,194 @@
     sget v11, Lcom/google/android/material/R$styleable;->TextInputLayout_boxBackgroundMode:I
 
     .line 127
-    invoke-virtual {v1, v11, v9}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
+    invoke-virtual {v3, v11, v4}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
 
-    move-result v9
+    move-result v4
 
     .line 128
-    invoke-virtual {v0, v9}, Lcom/google/android/material/textfield/TextInputLayout;->setBoxBackgroundMode(I)V
+    invoke-virtual {v0, v4}, Lcom/google/android/material/textfield/TextInputLayout;->setBoxBackgroundMode(I)V
 
     .line 129
-    invoke-virtual {v0, v4}, Lcom/google/android/material/textfield/TextInputLayout;->setErrorContentDescription(Ljava/lang/CharSequence;)V
+    invoke-virtual {v0, v2}, Lcom/google/android/material/textfield/TextInputLayout;->setErrorContentDescription(Ljava/lang/CharSequence;)V
 
     .line 130
     invoke-virtual {v0, v5}, Lcom/google/android/material/textfield/TextInputLayout;->setErrorAccessibilityLiveRegion(I)V
 
     .line 131
-    iget v4, v0, Lcom/google/android/material/textfield/TextInputLayout;->counterOverflowTextAppearance:I
+    iget v2, v0, Lcom/google/android/material/textfield/TextInputLayout;->counterOverflowTextAppearance:I
 
-    invoke-virtual {v0, v4}, Lcom/google/android/material/textfield/TextInputLayout;->setCounterOverflowTextAppearance(I)V
+    invoke-virtual {v0, v2}, Lcom/google/android/material/textfield/TextInputLayout;->setCounterOverflowTextAppearance(I)V
 
     .line 132
-    invoke-virtual {v0, v7}, Lcom/google/android/material/textfield/TextInputLayout;->setHelperTextTextAppearance(I)V
+    invoke-virtual {v0, v9}, Lcom/google/android/material/textfield/TextInputLayout;->setHelperTextTextAppearance(I)V
 
     .line 133
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setErrorTextAppearance(I)V
+    invoke-virtual {v0, v1}, Lcom/google/android/material/textfield/TextInputLayout;->setErrorTextAppearance(I)V
 
     .line 134
-    iget v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->counterTextAppearance:I
+    iget v1, v0, Lcom/google/android/material/textfield/TextInputLayout;->counterTextAppearance:I
 
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setCounterTextAppearance(I)V
+    invoke-virtual {v0, v1}, Lcom/google/android/material/textfield/TextInputLayout;->setCounterTextAppearance(I)V
 
     .line 135
-    invoke-virtual {v0, v13}, Lcom/google/android/material/textfield/TextInputLayout;->setPlaceholderText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v0, v7}, Lcom/google/android/material/textfield/TextInputLayout;->setPlaceholderText(Ljava/lang/CharSequence;)V
 
     .line 136
-    invoke-virtual {v0, v12}, Lcom/google/android/material/textfield/TextInputLayout;->setPlaceholderTextAppearance(I)V
+    invoke-virtual {v0, v15}, Lcom/google/android/material/textfield/TextInputLayout;->setPlaceholderTextAppearance(I)V
 
     .line 137
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_errorTextColor:I
+    sget v1, Lcom/google/android/material/R$styleable;->TextInputLayout_errorTextColor:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
-    move-result v4
+    move-result v2
 
-    if-eqz v4, :cond_e
+    if-eqz v2, :cond_e
 
     .line 138
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setErrorTextColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v0, v1}, Lcom/google/android/material/textfield/TextInputLayout;->setErrorTextColor(Landroid/content/res/ColorStateList;)V
 
     .line 139
     :cond_e
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_helperTextTextColor:I
+    sget v1, Lcom/google/android/material/R$styleable;->TextInputLayout_helperTextTextColor:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
-    move-result v4
+    move-result v2
 
-    if-eqz v4, :cond_f
+    if-eqz v2, :cond_f
 
     .line 140
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setHelperTextColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v0, v1}, Lcom/google/android/material/textfield/TextInputLayout;->setHelperTextColor(Landroid/content/res/ColorStateList;)V
 
     .line 141
     :cond_f
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_hintTextColor:I
+    sget v1, Lcom/google/android/material/R$styleable;->TextInputLayout_hintTextColor:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
-    move-result v4
+    move-result v2
 
-    if-eqz v4, :cond_10
+    if-eqz v2, :cond_10
 
     .line 142
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setHintTextColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v0, v1}, Lcom/google/android/material/textfield/TextInputLayout;->setHintTextColor(Landroid/content/res/ColorStateList;)V
 
     .line 143
     :cond_10
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_counterTextColor:I
+    sget v1, Lcom/google/android/material/R$styleable;->TextInputLayout_counterTextColor:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
-    move-result v4
+    move-result v2
 
-    if-eqz v4, :cond_11
+    if-eqz v2, :cond_11
 
     .line 144
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setCounterTextColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v0, v1}, Lcom/google/android/material/textfield/TextInputLayout;->setCounterTextColor(Landroid/content/res/ColorStateList;)V
 
     .line 145
     :cond_11
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_counterOverflowTextColor:I
+    sget v1, Lcom/google/android/material/R$styleable;->TextInputLayout_counterOverflowTextColor:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
-    move-result v4
+    move-result v2
 
-    if-eqz v4, :cond_12
+    if-eqz v2, :cond_12
 
     .line 146
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v3
+    move-result-object v1
 
     .line 147
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setCounterOverflowTextColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v0, v1}, Lcom/google/android/material/textfield/TextInputLayout;->setCounterOverflowTextColor(Landroid/content/res/ColorStateList;)V
 
     .line 148
     :cond_12
-    sget v3, Lcom/google/android/material/R$styleable;->TextInputLayout_placeholderTextColor:I
+    sget v1, Lcom/google/android/material/R$styleable;->TextInputLayout_placeholderTextColor:I
 
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
-    move-result v4
+    move-result v2
 
-    if-eqz v4, :cond_13
+    if-eqz v2, :cond_13
 
     .line 149
-    invoke-virtual {v1, v3}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v3, v1}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v3
+    move-result-object v1
 
     .line 150
-    invoke-virtual {v0, v3}, Lcom/google/android/material/textfield/TextInputLayout;->setPlaceholderTextColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v0, v1}, Lcom/google/android/material/textfield/TextInputLayout;->setPlaceholderTextColor(Landroid/content/res/ColorStateList;)V
 
     .line 151
     :cond_13
-    new-instance v3, Lcom/google/android/material/textfield/EndCompoundLayout;
+    new-instance v1, Lcom/google/android/material/textfield/EndCompoundLayout;
 
-    invoke-direct {v3, v0, v1}, Lcom/google/android/material/textfield/EndCompoundLayout;-><init>(Lcom/google/android/material/textfield/TextInputLayout;Landroidx/appcompat/widget/TintTypedArray;)V
+    invoke-direct {v1, v0, v3}, Lcom/google/android/material/textfield/EndCompoundLayout;-><init>(Lcom/google/android/material/textfield/TextInputLayout;Landroidx/appcompat/widget/TintTypedArray;)V
 
-    iput-object v3, v0, Lcom/google/android/material/textfield/TextInputLayout;->endLayout:Lcom/google/android/material/textfield/EndCompoundLayout;
+    iput-object v1, v0, Lcom/google/android/material/textfield/TextInputLayout;->endLayout:Lcom/google/android/material/textfield/EndCompoundLayout;
 
     .line 152
-    sget v4, Lcom/google/android/material/R$styleable;->TextInputLayout_android_enabled:I
+    sget v2, Lcom/google/android/material/R$styleable;->TextInputLayout_android_enabled:I
 
-    const/4 v5, 0x1
+    const/4 v4, 0x1
 
-    invoke-virtual {v1, v4, v5}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v3, v2, v4}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
 
-    move-result v4
+    move-result v2
 
     .line 153
-    invoke-virtual {v1}, Landroidx/appcompat/widget/TintTypedArray;->recycle()V
+    invoke-virtual {v3}, Landroidx/appcompat/widget/TintTypedArray;->recycle()V
 
-    const/4 v1, 0x2
+    const/4 v3, 0x2
 
     .line 154
-    invoke-static {v0, v1}, Landroidx/core/view/ViewCompat;->setImportantForAccessibility(Landroid/view/View;I)V
+    invoke-static {v0, v3}, Landroidx/core/view/ViewCompat;->setImportantForAccessibility(Landroid/view/View;I)V
 
     .line 155
-    invoke-static {v0, v5}, Landroidx/core/view/ViewCompat;->setImportantForAutofill(Landroid/view/View;I)V
+    invoke-static {v0, v4}, Landroidx/core/view/ViewCompat;->setImportantForAutofill(Landroid/view/View;I)V
 
     .line 156
-    invoke-virtual {v14, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    invoke-virtual {v10, v6}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
     .line 157
-    invoke-virtual {v14, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    invoke-virtual {v10, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
     .line 158
-    invoke-virtual {v0, v14}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    invoke-virtual {v0, v10}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
     .line 159
-    invoke-virtual {v0, v4}, Lcom/google/android/material/textfield/TextInputLayout;->setEnabled(Z)V
+    invoke-virtual {v0, v2}, Lcom/google/android/material/textfield/TextInputLayout;->setEnabled(Z)V
 
     .line 160
-    invoke-virtual {v0, v8}, Lcom/google/android/material/textfield/TextInputLayout;->setHelperTextEnabled(Z)V
+    invoke-virtual {v0, v13}, Lcom/google/android/material/textfield/TextInputLayout;->setHelperTextEnabled(Z)V
 
     .line 161
-    invoke-virtual {v0, v6}, Lcom/google/android/material/textfield/TextInputLayout;->setErrorEnabled(Z)V
+    invoke-virtual {v0, v8}, Lcom/google/android/material/textfield/TextInputLayout;->setErrorEnabled(Z)V
+
+    move/from16 v1, p3
 
     .line 162
-    invoke-virtual {v0, v10}, Lcom/google/android/material/textfield/TextInputLayout;->setCounterEnabled(Z)V
+    invoke-virtual {v0, v1}, Lcom/google/android/material/textfield/TextInputLayout;->setCounterEnabled(Z)V
 
     move-object/from16 v1, p2
 
@@ -1516,7 +1506,7 @@
 
     invoke-static {v0, v1, v2, v3, p0}, Landroidx/core/view/ViewCompat;->setPaddingRelative(Landroid/view/View;IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -1774,7 +1764,7 @@
 
     iput-object v1, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxUnderlineFocused:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
-    goto :goto_1
+    return-void
 
     :cond_1
     new-instance v0, Ljava/lang/IllegalArgumentException;
@@ -1787,7 +1777,7 @@
 
     const-string v2, " is illegal; only @BoxBackgroundMode constants are supported."
 
-    invoke-static {v1, v2, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v1, v2, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1816,7 +1806,7 @@
 
     iput-object v0, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxUnderlineFocused:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
-    goto :goto_1
+    return-void
 
     :cond_3
     iput-object v1, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxBackground:Lcom/google/android/material/shape/MaterialShapeDrawable;
@@ -1825,7 +1815,6 @@
 
     iput-object v1, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxUnderlineFocused:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
-    :goto_1
     return-void
 .end method
 
@@ -1862,7 +1851,9 @@
 
     invoke-static {v0, p0}, Lcom/google/android/material/color/MaterialColors;->layer(II)I
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_0
     return v0
@@ -2213,12 +2204,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2237,12 +2227,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2390,12 +2379,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3107,13 +3095,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -3134,13 +3121,12 @@
 
     if-gt p0, v1, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method private static synthetic lambda$new$0(Landroid/text/Editable;)I
@@ -3152,12 +3138,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3205,7 +3190,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/textfield/TextInputLayout;->tmpRectF:Landroid/graphics/RectF;
@@ -3378,7 +3363,7 @@
 
     if-nez v1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     check-cast v0, Landroid/widget/AutoCompleteTextView;
@@ -3401,7 +3386,7 @@
 
     invoke-virtual {v0, p0}, Landroid/widget/AutoCompleteTextView;->setDropDownBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 v2, 0x1
@@ -3757,12 +3742,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3802,12 +3786,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3891,7 +3874,7 @@
 
     iput v0, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxCollapsedPaddingTopPx:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -3917,7 +3900,6 @@
     iput v0, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxCollapsedPaddingTopPx:I
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -4436,29 +4418,33 @@
     .line 22
     iget-boolean p2, p0, Lcom/google/android/material/textfield/TextInputLayout;->hintExpanded:Z
 
-    if-nez p2, :cond_c
+    if-nez p2, :cond_b
 
     .line 23
     :cond_9
     invoke-direct {p0, p1}, Lcom/google/android/material/textfield/TextInputLayout;->expandHint(Z)V
 
-    goto :goto_4
+    return-void
 
     :cond_a
     :goto_3
-    if-nez p2, :cond_b
+    if-nez p2, :cond_c
 
     .line 24
     iget-boolean p2, p0, Lcom/google/android/material/textfield/TextInputLayout;->hintExpanded:Z
 
-    if-eqz p2, :cond_c
+    if-eqz p2, :cond_b
+
+    goto :goto_4
+
+    :cond_b
+    return-void
 
     .line 25
-    :cond_b
-    invoke-direct {p0, p1}, Lcom/google/android/material/textfield/TextInputLayout;->collapseHint(Z)V
-
     :cond_c
     :goto_4
+    invoke-direct {p0, p1}, Lcom/google/android/material/textfield/TextInputLayout;->collapseHint(Z)V
+
     return-void
 .end method
 
@@ -4560,13 +4546,12 @@
     .line 4
     invoke-direct {p0}, Lcom/google/android/material/textfield/TextInputLayout;->showPlaceholderText()V
 
-    goto :goto_0
+    return-void
 
     .line 5
     :cond_0
     invoke-direct {p0}, Lcom/google/android/material/textfield/TextInputLayout;->hidePlaceholderText()V
 
-    :goto_0
     return-void
 .end method
 
@@ -4609,19 +4594,18 @@
 
     iput v2, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxStrokeColor:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-eqz p2, :cond_1
 
     iput v1, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxStrokeColor:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iput v0, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxStrokeColor:I
 
-    :goto_0
     return-void
 .end method
 
@@ -4703,12 +4687,11 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/material/textfield/TextInputLayout;->setEditText(Landroid/widget/EditText;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1, p2, p3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4853,12 +4836,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -4912,7 +4894,7 @@
 
     iput-boolean v1, p0, Lcom/google/android/material/textfield/TextInputLayout;->isProvidingHint:Z
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p1
@@ -4981,7 +4963,6 @@
     goto :goto_0
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
@@ -5213,7 +5194,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/textfield/TextInputLayout;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
@@ -5228,7 +5209,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -5253,7 +5233,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/textfield/TextInputLayout;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
@@ -5268,7 +5248,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -5293,7 +5272,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/textfield/TextInputLayout;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
@@ -5308,7 +5287,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -5333,7 +5311,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/textfield/TextInputLayout;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
@@ -5348,7 +5326,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -5590,12 +5567,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -5672,12 +5648,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -5706,12 +5681,11 @@
 
     iget-object p0, p0, Lcom/google/android/material/textfield/TextInputLayout;->hint:Ljava/lang/CharSequence;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -5844,12 +5818,11 @@
 
     iget-object p0, p0, Lcom/google/android/material/textfield/TextInputLayout;->placeholderText:Ljava/lang/CharSequence;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -6223,22 +6196,27 @@
 
     move-result v1
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iget-object v0, p0, Lcom/google/android/material/textfield/TextInputLayout;->editText:Landroid/widget/EditText;
 
-    new-instance v1, LA3/L0;
+    new-instance v1, LC/w1;
 
-    const/16 v2, 0x1a
+    const/16 v2, 0x1c
 
-    invoke-direct {v1, p0, v2}, LA3/L0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/w1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    :cond_1
     return-void
 .end method
 
@@ -6758,7 +6736,7 @@
 
     if-ne p1, v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iput p1, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxBackgroundMode:I
@@ -6770,6 +6748,7 @@
     invoke-direct {p0}, Lcom/google/android/material/textfield/TextInputLayout;->onApplyBoxBackgroundMode()V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -6888,7 +6867,7 @@
     :goto_3
     iget-object p4, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxBackground:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
-    if-eqz p4, :cond_4
+    if-eqz p4, :cond_5
 
     invoke-virtual {p4}, Lcom/google/android/material/shape/MaterialShapeDrawable;->getTopLeftCornerResolvedSize()F
 
@@ -6896,7 +6875,7 @@
 
     cmpl-float p4, p4, v1
 
-    if-nez p4, :cond_4
+    if-nez p4, :cond_5
 
     iget-object p4, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxBackground:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
@@ -6906,7 +6885,7 @@
 
     cmpl-float p4, p4, p1
 
-    if-nez p4, :cond_4
+    if-nez p4, :cond_5
 
     iget-object p4, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxBackground:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
@@ -6916,7 +6895,7 @@
 
     cmpl-float p4, p4, p2
 
-    if-nez p4, :cond_4
+    if-nez p4, :cond_5
 
     iget-object p4, p0, Lcom/google/android/material/textfield/TextInputLayout;->boxBackground:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
@@ -6926,9 +6905,15 @@
 
     cmpl-float p4, p4, p3
 
-    if-eqz p4, :cond_5
+    if-eqz p4, :cond_4
+
+    goto :goto_4
 
     :cond_4
+    return-void
+
+    :cond_5
+    :goto_4
     iget-object p4, p0, Lcom/google/android/material/textfield/TextInputLayout;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
 
     invoke-virtual {p4}, Lcom/google/android/material/shape/ShapeAppearanceModel;->toBuilder()Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
@@ -6959,7 +6944,6 @@
 
     invoke-direct {p0}, Lcom/google/android/material/textfield/TextInputLayout;->applyBoxAttributes()V
 
-    :cond_5
     return-void
 .end method
 
@@ -7710,14 +7694,13 @@
 
     invoke-virtual {p0, p1}, Lcom/google/android/material/textfield/IndicatorViewController;->showError(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p0, p0, Lcom/google/android/material/textfield/TextInputLayout;->indicatorViewController:Lcom/google/android/material/textfield/IndicatorViewController;
 
     invoke-virtual {p0}, Lcom/google/android/material/textfield/IndicatorViewController;->hideError()V
 
-    :goto_0
     return-void
 .end method
 
@@ -7897,38 +7880,37 @@
 
     move-result v0
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     invoke-virtual {p0}, Lcom/google/android/material/textfield/TextInputLayout;->isHelperTextEnabled()Z
 
     move-result p1
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_0
 
     const/4 p1, 0x0
 
     invoke-virtual {p0, p1}, Lcom/google/android/material/textfield/TextInputLayout;->setHelperTextEnabled(Z)V
 
-    goto :goto_0
-
     :cond_0
+    return-void
+
+    :cond_1
     invoke-virtual {p0}, Lcom/google/android/material/textfield/TextInputLayout;->isHelperTextEnabled()Z
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_2
 
     const/4 v0, 0x1
 
     invoke-virtual {p0, v0}, Lcom/google/android/material/textfield/TextInputLayout;->setHelperTextEnabled(Z)V
 
-    :cond_1
+    :cond_2
     iget-object p0, p0, Lcom/google/android/material/textfield/TextInputLayout;->indicatorViewController:Lcom/google/android/material/textfield/IndicatorViewController;
 
     invoke-virtual {p0, p1}, Lcom/google/android/material/textfield/IndicatorViewController;->showHelper(Ljava/lang/CharSequence;)V
 
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -9256,7 +9238,7 @@
 
     move-result v6
 
-    if-eqz v6, :cond_9
+    if-eqz v6, :cond_8
 
     iget-object v2, p0, Lcom/google/android/material/textfield/TextInputLayout;->endLayout:Lcom/google/android/material/textfield/EndCompoundLayout;
 
@@ -9333,7 +9315,7 @@
 
     invoke-static {v0, v1, v2, p0, v3}, Landroidx/core/widget/TextViewCompat;->setCompoundDrawablesRelative(Landroid/widget/TextView;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_2
+    return v5
 
     :cond_6
     if-nez v7, :cond_7
@@ -9353,7 +9335,7 @@
 
     iget-object v3, p0, Lcom/google/android/material/textfield/TextInputLayout;->endDummyDrawable:Landroid/graphics/drawable/Drawable;
 
-    if-eq v2, v3, :cond_8
+    if-eq v2, v3, :cond_a
 
     iput-object v2, p0, Lcom/google/android/material/textfield/TextInputLayout;->originalEditTextEndDrawable:Landroid/graphics/drawable/Drawable;
 
@@ -9367,20 +9349,12 @@
 
     invoke-static {p0, v0, v1, v3, v2}, Landroidx/core/widget/TextViewCompat;->setCompoundDrawablesRelative(Landroid/widget/TextView;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_2
+    return v5
 
     :cond_8
-    move v5, v0
-
-    :goto_2
-    move v0, v5
-
-    goto :goto_4
-
-    :cond_9
     iget-object v6, p0, Lcom/google/android/material/textfield/TextInputLayout;->endDummyDrawable:Landroid/graphics/drawable/Drawable;
 
-    if-eqz v6, :cond_b
+    if-eqz v6, :cond_a
 
     iget-object v6, p0, Lcom/google/android/material/textfield/TextInputLayout;->editText:Landroid/widget/EditText;
 
@@ -9392,7 +9366,7 @@
 
     iget-object v7, p0, Lcom/google/android/material/textfield/TextInputLayout;->endDummyDrawable:Landroid/graphics/drawable/Drawable;
 
-    if-ne v3, v7, :cond_a
+    if-ne v3, v7, :cond_9
 
     iget-object v0, p0, Lcom/google/android/material/textfield/TextInputLayout;->editText:Landroid/widget/EditText;
 
@@ -9406,18 +9380,17 @@
 
     invoke-static {v0, v1, v3, v7, v4}, Landroidx/core/widget/TextViewCompat;->setCompoundDrawablesRelative(Landroid/widget/TextView;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_3
-
-    :cond_a
-    move v5, v0
-
-    :goto_3
-    iput-object v2, p0, Lcom/google/android/material/textfield/TextInputLayout;->endDummyDrawable:Landroid/graphics/drawable/Drawable;
-
     goto :goto_2
 
-    :cond_b
-    :goto_4
+    :cond_9
+    move v5, v0
+
+    :goto_2
+    iput-object v2, p0, Lcom/google/android/material/textfield/TextInputLayout;->endDummyDrawable:Landroid/graphics/drawable/Drawable;
+
+    return v5
+
+    :cond_a
     return v0
 .end method
 
@@ -9441,7 +9414,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     invoke-static {v0}, Landroidx/appcompat/widget/DrawableUtils;->canSafelyMutateDrawable(Landroid/graphics/drawable/Drawable;)Z
@@ -9473,7 +9446,7 @@
 
     invoke-virtual {v0, p0}, Landroid/graphics/drawable/Drawable;->setColorFilter(Landroid/graphics/ColorFilter;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-boolean v1, p0, Lcom/google/android/material/textfield/TextInputLayout;->counterOverflowed:Z
@@ -9496,7 +9469,7 @@
 
     invoke-virtual {v0, p0}, Landroid/graphics/drawable/Drawable;->setColorFilter(Landroid/graphics/ColorFilter;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     invoke-static {v0}, Landroidx/core/graphics/drawable/DrawableCompat;->clearColorFilter(Landroid/graphics/drawable/Drawable;)V

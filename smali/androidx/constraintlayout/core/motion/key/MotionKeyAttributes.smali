@@ -306,7 +306,7 @@
     goto/16 :goto_1
 
     :sswitch_0
-    const-string v5, "pathRotate"
+    const-string/jumbo v5, "pathRotate"
 
     invoke-virtual {v2, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -386,7 +386,7 @@
     goto/16 :goto_1
 
     :sswitch_5
-    const-string v5, "pivotY"
+    const-string/jumbo v5, "pivotY"
 
     invoke-virtual {v2, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -402,7 +402,7 @@
     goto/16 :goto_1
 
     :sswitch_6
-    const-string v5, "pivotX"
+    const-string/jumbo v5, "pivotX"
 
     invoke-virtual {v2, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -783,8 +783,6 @@
     :cond_11
     return-void
 
-    nop
-
     :sswitch_data_0
     .sparse-switch
         -0x4a771f66 -> :sswitch_d
@@ -931,7 +929,7 @@
 
     if-nez v0, :cond_5
 
-    const-string v0, "pivotX"
+    const-string/jumbo v0, "pivotX"
 
     invoke-virtual {p1, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
@@ -944,7 +942,7 @@
 
     if-nez v0, :cond_6
 
-    const-string v0, "pivotY"
+    const-string/jumbo v0, "pivotY"
 
     invoke-virtual {p1, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
@@ -996,7 +994,7 @@
 
     if-nez v0, :cond_a
 
-    const-string v0, "pathRotate"
+    const-string/jumbo v0, "pathRotate"
 
     invoke-virtual {p1, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
@@ -1316,7 +1314,7 @@
 
     move-result-object v0
 
-    const-string v1, "pivotX"
+    const-string/jumbo v1, "pivotX"
 
     invoke-virtual {p1, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1335,7 +1333,7 @@
 
     move-result-object v0
 
-    const-string v1, "pivotY"
+    const-string/jumbo v1, "pivotY"
 
     invoke-virtual {p1, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1411,7 +1409,7 @@
 
     move-result-object v0
 
-    const-string v1, "pathRotate"
+    const-string/jumbo v1, "pathRotate"
 
     invoke-virtual {p1, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1506,7 +1504,7 @@
 
     const-string v2, "CUSTOM,"
 
-    invoke-static {v2, v1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 

@@ -37,34 +37,34 @@
     return-void
 .end method
 
-.method public static synthetic a(Lr2/f;Landroid/view/View;)V
+.method public static synthetic a(Lt2/e;Landroid/view/View;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/StartExtraTopBarSecondPartLayout;->lambda$updateData$1(Lr2/f;Landroid/view/View;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/StartExtraTopBarSecondPartLayout;->lambda$updateData$1(Lt2/e;Landroid/view/View;)V
 
     return-void
 .end method
 
-.method public static synthetic b(Ljava/util/ArrayList;Lr2/f;)V
+.method public static synthetic b(Ljava/util/ArrayList;Lt2/e;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/StartExtraTopBarSecondPartLayout;->lambda$updateData$0(Ljava/util/List;Lr2/f;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/StartExtraTopBarSecondPartLayout;->lambda$updateData$0(Ljava/util/List;Lt2/e;)V
 
     return-void
 .end method
 
-.method public static synthetic c(Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/StartExtraTopBarSecondPartLayout;ILr2/f;)V
+.method public static synthetic c(Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/StartExtraTopBarSecondPartLayout;ILt2/e;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/StartExtraTopBarSecondPartLayout;->lambda$updateData$2(ILr2/f;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/StartExtraTopBarSecondPartLayout;->lambda$updateData$2(ILt2/e;)V
 
     return-void
 .end method
 
-.method private static lambda$updateData$0(Ljava/util/List;Lr2/f;)V
+.method private static lambda$updateData$0(Ljava/util/List;Lt2/e;)V
     .locals 2
 
-    iget v0, p1, Lr2/f;->a:I
+    iget v0, p1, Lt2/e;->a:I
 
     const/16 v1, 0xaa2
 
@@ -76,10 +76,10 @@
     return-void
 .end method
 
-.method private static lambda$updateData$1(Lr2/f;Landroid/view/View;)V
+.method private static lambda$updateData$1(Lt2/e;Landroid/view/View;)V
     .locals 1
 
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result v0
 
@@ -88,14 +88,14 @@
     return-void
 
     :cond_0
-    iget-object p0, p0, Lr2/f;->i:Landroid/view/View$OnClickListener;
+    iget-object p0, p0, Lt2/e;->i:Landroid/view/View$OnClickListener;
 
     invoke-interface {p0, p1}, Landroid/view/View$OnClickListener;->onClick(Landroid/view/View;)V
 
     return-void
 .end method
 
-.method private lambda$updateData$2(ILr2/f;)V
+.method private lambda$updateData$2(ILt2/e;)V
     .locals 3
 
     new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;
@@ -108,9 +108,9 @@
 
     invoke-direct {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;-><init>(Landroid/content/Context;)V
 
-    iget-object v1, p2, Lr2/f;->g:Lr2/f$c;
+    iget-object v1, p2, Lt2/e;->g:Lt2/e$c;
 
-    invoke-interface {v1, p1}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {v1, p1}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object p1
 
@@ -124,13 +124,13 @@
 
     invoke-interface {v2, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {v1, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/ExtraTopBarImageViewHolder;->updateView(Lr2/g;)V
+    invoke-virtual {v1, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/ExtraTopBarImageViewHolder;->updateView(Lt2/f;)V
 
-    new-instance v1, Lcom/android/camera/features/mode/aiwatermark/a;
+    new-instance v1, LJ1/g;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x5
 
-    invoke-direct {v1, p2, v2}, Lcom/android/camera/features/mode/aiwatermark/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p2, v2}, LJ1/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -150,7 +150,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget p0, p1, Lr2/g;->j:I
+    iget p0, p1, Lt2/f;->j:I
 
     if-nez p0, :cond_0
 
@@ -158,14 +158,13 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 p0, 0x8
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -288,17 +287,17 @@
     goto :goto_1
 
     :cond_0
-    check-cast v2, Lr2/f;
+    check-cast v2, Lt2/e;
 
-    iget v3, v2, Lr2/f;->c:I
+    iget v3, v2, Lt2/e;->c:I
 
     if-ne v3, p1, :cond_2
 
     iget v3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/StartExtraTopBarSecondPartLayout;->mMode:I
 
-    iget-object v2, v2, Lr2/f;->g:Lr2/f$c;
+    iget-object v2, v2, Lt2/e;->g:Lt2/e$c;
 
-    invoke-interface {v2, v3}, Lr2/f$c;->updateResource(I)Lr2/g;
+    invoke-interface {v2, v3}, Lt2/e$c;->updateResource(I)Lt2/f;
 
     move-result-object v2
 
@@ -310,9 +309,9 @@
 
     check-cast v3, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/ExtraTopBarImageViewHolder;
 
-    invoke-virtual {v3, v2}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/ExtraTopBarImageViewHolder;->updateView(Lr2/g;)V
+    invoke-virtual {v3, v2}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/ExtraTopBarImageViewHolder;->updateView(Lt2/f;)V
 
-    iget v2, v2, Lr2/g;->j:I
+    iget v2, v2, Lt2/f;->j:I
 
     if-nez v2, :cond_1
 
@@ -367,7 +366,7 @@
         value = {
             "(I",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;",
             "Landroid/view/View$OnClickListener;",
             "Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/IExtraTopBarUIConfig;",
@@ -404,11 +403,11 @@
 
     move-result-object p2
 
-    new-instance p4, LA/M0;
+    new-instance p4, LH1/e;
 
-    const/16 v0, 0x14
+    const/16 v0, 0xf
 
-    invoke-direct {p4, p3, v0}, LA/M0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p4, p3, v0}, LH1/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {p2, p4}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
@@ -418,18 +417,18 @@
 
     if-gtz p2, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     invoke-interface {p3}, Ljava/util/Collection;->stream()Ljava/util/stream/Stream;
 
     move-result-object p2
 
-    new-instance p3, LZ5/E;
+    new-instance p3, LP0/h;
 
-    const/4 p4, 0x3
+    const/4 p4, 0x2
 
-    invoke-direct {p3, p0, p1, p4}, LZ5/E;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {p3, p0, p1, p4}, LP0/h;-><init>(Ljava/lang/Object;II)V
 
     invoke-interface {p2, p3}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
@@ -447,9 +446,9 @@
 
     if-eqz v0, :cond_5
 
-    sget v0, Ls0/e;->g:I
+    sget v0, Lu0/d;->g:I
 
-    sget v1, Ls0/e;->f:I
+    sget v1, Lu0/d;->f:I
 
     new-instance v2, Landroid/graphics/Rect;
 
@@ -459,7 +458,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v0}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -533,30 +532,30 @@
 
     invoke-virtual {v1, v3, v4, v5, v2}, Landroid/view/ViewGroup$MarginLayoutParams;->setMargins(IIII)V
 
-    invoke-static {}, Ls0/b;->N()Z
+    invoke-static {}, Lu0/b;->N()Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v0
 
     if-eqz v0, :cond_3
 
     :cond_2
-    invoke-static {}, Ls0/b;->H()I
+    invoke-static {}, Lu0/b;->H()I
 
     move-result v0
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v2
 
@@ -565,17 +564,17 @@
     iput v2, v1, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
     :cond_3
-    invoke-static {}, Ls0/b;->O()Z
+    invoke-static {}, Lu0/b;->O()Z
 
     move-result v0
 
     if-eqz v0, :cond_4
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Le0/o;->K()Z
+    invoke-virtual {v0}, Lg0/s;->K()Z
 
     move-result v0
 

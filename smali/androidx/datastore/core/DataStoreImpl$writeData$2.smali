@@ -1,14 +1,14 @@
 .class final Landroidx/datastore/core/DataStoreImpl$writeData$2;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/datastore/core/DataStoreImpl;->writeData$datastore_core_release(Ljava/lang/Object;ZLof/e;)Ljava/lang/Object;
+    value = Landroidx/datastore/core/DataStoreImpl;->writeData$datastore_core_release(Ljava/lang/Object;ZLrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/p<",
+        "Ltf/i;",
+        "LCf/p<",
         "Landroidx/datastore/core/WriteScope<",
         "TT;>;",
-        "Lof/e<",
+        "Lrf/e<",
         "-",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;",
         "Ljava/lang/Object;",
         ">;"
@@ -38,7 +38,7 @@
     d2 = {
         "T",
         "Landroidx/datastore/core/WriteScope;",
-        "Lkf/A;",
+        "Lnf/x;",
         "<anonymous>",
         "(Landroidx/datastore/core/WriteScope;)V"
     }
@@ -50,7 +50,7 @@
     }
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.datastore.core.DataStoreImpl$writeData$2"
     f = "DataStoreImpl.kt"
     l = {
@@ -91,7 +91,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lkotlin/jvm/internal/A;Landroidx/datastore/core/DataStoreImpl;Ljava/lang/Object;ZLof/e;)V
+.method public constructor <init>(Lkotlin/jvm/internal/A;Landroidx/datastore/core/DataStoreImpl;Ljava/lang/Object;ZLrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -99,7 +99,7 @@
             "Lkotlin/jvm/internal/A;",
             "Landroidx/datastore/core/DataStoreImpl<",
             "TT;>;TT;Z",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/core/DataStoreImpl$writeData$2;",
             ">;)V"
@@ -116,28 +116,28 @@
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p5}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, p1, p5}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lof/e;)Lof/e;
-    .locals 7
+.method public final create(Ljava/lang/Object;Lrf/e;)Lrf/e;
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lof/e<",
+            "Lrf/e<",
             "*>;)",
-            "Lof/e<",
-            "Lkf/A;",
+            "Lrf/e<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 
-    new-instance v6, Landroidx/datastore/core/DataStoreImpl$writeData$2;
+    new-instance v0, Landroidx/datastore/core/DataStoreImpl$writeData$2;
 
     iget-object v1, p0, Landroidx/datastore/core/DataStoreImpl$writeData$2;->$newVersion:Lkotlin/jvm/internal/A;
 
@@ -147,40 +147,38 @@
 
     iget-boolean v4, p0, Landroidx/datastore/core/DataStoreImpl$writeData$2;->$updateCache:Z
 
-    move-object v0, v6
-
     move-object v5, p2
 
-    invoke-direct/range {v0 .. v5}, Landroidx/datastore/core/DataStoreImpl$writeData$2;-><init>(Lkotlin/jvm/internal/A;Landroidx/datastore/core/DataStoreImpl;Ljava/lang/Object;ZLof/e;)V
+    invoke-direct/range {v0 .. v5}, Landroidx/datastore/core/DataStoreImpl$writeData$2;-><init>(Lkotlin/jvm/internal/A;Landroidx/datastore/core/DataStoreImpl;Ljava/lang/Object;ZLrf/e;)V
 
-    iput-object p1, v6, Landroidx/datastore/core/DataStoreImpl$writeData$2;->L$0:Ljava/lang/Object;
+    iput-object p1, v0, Landroidx/datastore/core/DataStoreImpl$writeData$2;->L$0:Ljava/lang/Object;
 
-    return-object v6
+    return-object v0
 .end method
 
-.method public final invoke(Landroidx/datastore/core/WriteScope;Lof/e;)Ljava/lang/Object;
+.method public final invoke(Landroidx/datastore/core/WriteScope;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/datastore/core/WriteScope<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Landroidx/datastore/core/DataStoreImpl$writeData$2;->create(Ljava/lang/Object;Lof/e;)Lof/e;
+    invoke-virtual {p0, p1, p2}, Landroidx/datastore/core/DataStoreImpl$writeData$2;->create(Ljava/lang/Object;Lrf/e;)Lrf/e;
 
     move-result-object p0
 
     check-cast p0, Landroidx/datastore/core/DataStoreImpl$writeData$2;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Landroidx/datastore/core/DataStoreImpl$writeData$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -195,9 +193,9 @@
     .line 2
     check-cast p1, Landroidx/datastore/core/WriteScope;
 
-    check-cast p2, Lof/e;
+    check-cast p2, Lrf/e;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/datastore/core/DataStoreImpl$writeData$2;->invoke(Landroidx/datastore/core/WriteScope;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Landroidx/datastore/core/DataStoreImpl$writeData$2;->invoke(Landroidx/datastore/core/WriteScope;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -207,7 +205,7 @@
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 6
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v1, p0, Landroidx/datastore/core/DataStoreImpl$writeData$2;->label:I
 
@@ -221,9 +219,9 @@
 
     if-ne v1, v2, :cond_0
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -243,12 +241,12 @@
 
     check-cast v3, Landroidx/datastore/core/WriteScope;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_0
 
     :cond_2
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object p1, p0, Landroidx/datastore/core/DataStoreImpl$writeData$2;->L$0:Ljava/lang/Object;
 
@@ -268,13 +266,13 @@
 
     iput v3, p0, Landroidx/datastore/core/DataStoreImpl$writeData$2;->label:I
 
-    invoke-interface {v4, p0}, Landroidx/datastore/core/InterProcessCoordinator;->incrementAndGetVersion(Lof/e;)Ljava/lang/Object;
+    invoke-interface {v4, p0}, Landroidx/datastore/core/InterProcessCoordinator;->incrementAndGetVersion(Lrf/e;)Ljava/lang/Object;
 
     move-result-object v3
 
     if-ne v3, v0, :cond_3
 
-    return-object v0
+    goto :goto_1
 
     :cond_3
     move-object v5, v3
@@ -302,16 +300,17 @@
 
     iput v2, p0, Landroidx/datastore/core/DataStoreImpl$writeData$2;->label:I
 
-    invoke-interface {v3, p1, p0}, Landroidx/datastore/core/WriteScope;->writeData(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+    invoke-interface {v3, p1, p0}, Landroidx/datastore/core/WriteScope;->writeData(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p1
 
     if-ne p1, v0, :cond_4
 
+    :goto_1
     return-object v0
 
     :cond_4
-    :goto_1
+    :goto_2
     iget-boolean p1, p0, Landroidx/datastore/core/DataStoreImpl$writeData$2;->$updateCache:Z
 
     if-eqz p1, :cond_6
@@ -332,12 +331,12 @@
 
     move-result v2
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_5
     const/4 v2, 0x0
 
-    :goto_2
+    :goto_3
     iget-object p0, p0, Landroidx/datastore/core/DataStoreImpl$writeData$2;->$newVersion:Lkotlin/jvm/internal/A;
 
     iget p0, p0, Lkotlin/jvm/internal/A;->a:I
@@ -347,7 +346,7 @@
     invoke-virtual {p1, v0}, Landroidx/datastore/core/DataStoreInMemoryCache;->tryUpdate(Landroidx/datastore/core/State;)Landroidx/datastore/core/State;
 
     :cond_6
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

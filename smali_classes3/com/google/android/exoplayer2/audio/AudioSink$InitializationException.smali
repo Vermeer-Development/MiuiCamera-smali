@@ -36,13 +36,13 @@
 
     const-string v2, ", "
 
-    invoke-static {p1, p2, v0, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
     const-string v0, ")"
 
-    invoke-static {p2, p3, v2, p4, v0}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {p2, p3, v2, p4, v0}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     if-eqz p6, :cond_0
 

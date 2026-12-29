@@ -18,20 +18,32 @@
 .field public static final US_ASCII:Ljava/nio/charset/Charset;
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
 .end field
 
 .field public static final UTF_16:Ljava/nio/charset/Charset;
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 .end field
 
 .field public static final UTF_16BE:Ljava/nio/charset/Charset;
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
 .end field
 
 .field public static final UTF_16LE:Ljava/nio/charset/Charset;
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 .end field
 

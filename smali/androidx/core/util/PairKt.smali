@@ -15,16 +15,16 @@
         "component1",
         "(Landroidx/core/util/Pair;)Ljava/lang/Object;",
         "component2",
-        "Lkf/j;",
+        "Lnf/h;",
         "toKotlinPair",
-        "(Landroidx/core/util/Pair;)Lkf/j;",
+        "(Landroidx/core/util/Pair;)Lnf/h;",
         "toAndroidXPair",
-        "(Lkf/j;)Landroidx/core/util/Pair;",
+        "(Lnf/h;)Landroidx/core/util/Pair;",
         "Landroid/util/Pair;",
         "(Landroid/util/Pair;)Ljava/lang/Object;",
-        "(Landroid/util/Pair;)Lkf/j;",
+        "(Landroid/util/Pair;)Lnf/h;",
         "toAndroidPair",
-        "(Lkf/j;)Landroid/util/Pair;",
+        "(Lnf/h;)Landroid/util/Pair;",
         "core-ktx_release"
     }
     k = 0x2
@@ -142,7 +142,7 @@
     return-object p0
 .end method
 
-.method public static final toAndroidPair(Lkf/j;)Landroid/util/Pair;
+.method public static final toAndroidPair(Lnf/h;)Landroid/util/Pair;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -151,7 +151,7 @@
             "S:",
             "Ljava/lang/Object;",
             ">(",
-            "Lkf/j<",
+            "Lnf/h<",
             "+TF;+TS;>;)",
             "Landroid/util/Pair<",
             "TF;TS;>;"
@@ -160,16 +160,16 @@
 
     new-instance v0, Landroid/util/Pair;
 
-    iget-object v1, p0, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v1, p0, Lnf/h;->a:Ljava/lang/Object;
 
-    iget-object p0, p0, Lkf/j;->b:Ljava/lang/Object;
+    iget-object p0, p0, Lnf/h;->b:Ljava/lang/Object;
 
     invoke-direct {v0, v1, p0}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     return-object v0
 .end method
 
-.method public static final toAndroidXPair(Lkf/j;)Landroidx/core/util/Pair;
+.method public static final toAndroidXPair(Lnf/h;)Landroidx/core/util/Pair;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -178,7 +178,7 @@
             "S:",
             "Ljava/lang/Object;",
             ">(",
-            "Lkf/j<",
+            "Lnf/h<",
             "+TF;+TS;>;)",
             "Landroidx/core/util/Pair<",
             "TF;TS;>;"
@@ -187,16 +187,16 @@
 
     new-instance v0, Landroidx/core/util/Pair;
 
-    iget-object v1, p0, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v1, p0, Lnf/h;->a:Ljava/lang/Object;
 
-    iget-object p0, p0, Lkf/j;->b:Ljava/lang/Object;
+    iget-object p0, p0, Lnf/h;->b:Ljava/lang/Object;
 
     invoke-direct {v0, v1, p0}, Landroidx/core/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     return-object v0
 .end method
 
-.method public static final toKotlinPair(Landroid/util/Pair;)Lkf/j;
+.method public static final toKotlinPair(Landroid/util/Pair;)Lnf/h;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -207,24 +207,24 @@
             ">(",
             "Landroid/util/Pair<",
             "TF;TS;>;)",
-            "Lkf/j<",
+            "Lnf/h<",
             "TF;TS;>;"
         }
     .end annotation
 
     .line 2
-    new-instance v0, Lkf/j;
+    new-instance v0, Lnf/h;
 
     iget-object v1, p0, Landroid/util/Pair;->first:Ljava/lang/Object;
 
     iget-object p0, p0, Landroid/util/Pair;->second:Ljava/lang/Object;
 
-    invoke-direct {v0, v1, p0}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     return-object v0
 .end method
 
-.method public static final toKotlinPair(Landroidx/core/util/Pair;)Lkf/j;
+.method public static final toKotlinPair(Landroidx/core/util/Pair;)Lnf/h;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -235,19 +235,19 @@
             ">(",
             "Landroidx/core/util/Pair<",
             "TF;TS;>;)",
-            "Lkf/j<",
+            "Lnf/h<",
             "TF;TS;>;"
         }
     .end annotation
 
     .line 1
-    new-instance v0, Lkf/j;
+    new-instance v0, Lnf/h;
 
     iget-object v1, p0, Landroidx/core/util/Pair;->first:Ljava/lang/Object;
 
     iget-object p0, p0, Landroidx/core/util/Pair;->second:Ljava/lang/Object;
 
-    invoke-direct {v0, v1, p0}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     return-object v0
 .end method

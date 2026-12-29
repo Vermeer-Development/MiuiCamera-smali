@@ -76,20 +76,14 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
-
     :cond_0
-    :goto_1
     add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    :goto_2
+    :catch_0
+    move-exception p0
+
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "netReceiver error: "

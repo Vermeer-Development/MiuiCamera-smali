@@ -3,51 +3,50 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroidx/lifecycle/Observer;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/UnStickLiveData;
+.field public final synthetic a:Lcom/android/camera/fragment/watermark/wmSettingV2/preview/FragmentWatermarkPreview;
 
-.field public final synthetic b:Landroidx/lifecycle/Observer;
+.field public final synthetic b:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/UnStickLiveData;Landroidx/lifecycle/Observer;)V
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preview/FragmentWatermarkPreview;I)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LO2/a;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/UnStickLiveData;
+    iput-object p1, p0, LO2/a;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/preview/FragmentWatermarkPreview;
 
-    iput-object p2, p0, LO2/a;->b:Landroidx/lifecycle/Observer;
+    iput p2, p0, LO2/a;->b:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onChanged(Ljava/lang/Object;)V
-    .locals 3
+.method public final run()V
+    .locals 4
 
-    iget-object v0, p0, LO2/a;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/UnStickLiveData;
+    iget-object v0, p0, LO2/a;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/preview/FragmentWatermarkPreview;
 
-    iget-object v0, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/UnStickLiveData;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const/4 v1, 0x1
+    invoke-static {}, LIg/H;->u()Z
 
-    const/4 v2, 0x0
+    move-result v1
 
-    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/atomic/AtomicBoolean;->compareAndSet(ZZ)Z
+    sget-object v2, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
 
-    move-result v0
+    new-instance v3, LO2/c;
 
-    if-eqz v0, :cond_0
+    iget p0, p0, LO2/a;->b:I
 
-    iget-object p0, p0, LO2/a;->b:Landroidx/lifecycle/Observer;
+    invoke-direct {v3, v0, p0, v1}, LO2/c;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preview/FragmentWatermarkPreview;IZ)V
 
-    invoke-interface {p0, p1}, Landroidx/lifecycle/Observer;->onChanged(Ljava/lang/Object;)V
+    invoke-static {v2, v3}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
-    :cond_0
     return-void
 .end method

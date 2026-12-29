@@ -42,7 +42,7 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$SpatializerWrapperV32;->spatializer:Landroid/media/Spatializer;
 
-    invoke-static {p1}, Landroidx/core/view/accessibility/b;->a(Landroid/media/Spatializer;)I
+    invoke-static {p1}, Lcom/google/android/exoplayer2/trackselection/l;->a(Landroid/media/Spatializer;)I
 
     move-result p1
 
@@ -78,7 +78,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$SpatializerWrapperV32;
@@ -89,10 +89,7 @@
 
     invoke-direct {v0, p0}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$SpatializerWrapperV32;-><init>(Landroid/media/Spatializer;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 
@@ -163,7 +160,7 @@
 
     move-result-object p2
 
-    invoke-static {p0, p1, p2}, Lcom/google/android/exoplayer2/trackselection/j;->a(Landroid/media/Spatializer;Landroid/media/AudioAttributes;Landroid/media/AudioFormat;)Z
+    invoke-static {p0, p1, p2}, Lcom/google/android/exoplayer2/trackselection/n;->a(Landroid/media/Spatializer;Landroid/media/AudioAttributes;Landroid/media/AudioFormat;)Z
 
     move-result p0
 
@@ -204,7 +201,7 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$SpatializerWrapperV32;->listener:Landroid/media/Spatializer$OnSpatializerStateChangedListener;
 
-    invoke-static {p2, v0, p0}, Lcom/google/android/exoplayer2/trackselection/i;->a(Landroid/media/Spatializer;Landroidx/emoji2/text/a;Landroid/media/Spatializer$OnSpatializerStateChangedListener;)V
+    invoke-static {p2, v0, p0}, Lcom/google/android/exoplayer2/trackselection/j;->a(Landroid/media/Spatializer;Landroidx/emoji2/text/a;Landroid/media/Spatializer$OnSpatializerStateChangedListener;)V
 
     :cond_1
     :goto_0
@@ -216,7 +213,7 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$SpatializerWrapperV32;->spatializer:Landroid/media/Spatializer;
 
-    invoke-static {p0}, Landroidx/core/view/accessibility/a;->b(Landroid/media/Spatializer;)Z
+    invoke-static {p0}, Lcom/google/android/exoplayer2/trackselection/k;->a(Landroid/media/Spatializer;)Z
 
     move-result p0
 
@@ -228,7 +225,7 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$SpatializerWrapperV32;->spatializer:Landroid/media/Spatializer;
 
-    invoke-static {p0}, Lcom/google/android/exoplayer2/trackselection/h;->a(Landroid/media/Spatializer;)Z
+    invoke-static {p0}, Lcom/google/android/exoplayer2/trackselection/i;->a(Landroid/media/Spatializer;)Z
 
     move-result p0
 
@@ -259,7 +256,7 @@
     :cond_0
     iget-object v1, p0, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$SpatializerWrapperV32;->spatializer:Landroid/media/Spatializer;
 
-    invoke-static {v1, v0}, Landroidx/core/view/accessibility/c;->b(Landroid/media/Spatializer;Landroid/media/Spatializer$OnSpatializerStateChangedListener;)V
+    invoke-static {v1, v0}, Lcom/google/android/exoplayer2/trackselection/m;->a(Landroid/media/Spatializer;Landroid/media/Spatializer$OnSpatializerStateChangedListener;)V
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$SpatializerWrapperV32;->handler:Landroid/os/Handler;
 

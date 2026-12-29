@@ -93,7 +93,7 @@
 
     iput-object p1, p0, Lcom/google/android/material/bottomsheet/BottomSheetDialog$EdgeToEdgeCallback;->lightBottomSheet:Ljava/lang/Boolean;
 
-    goto :goto_1
+    return-void
 
     .line 8
     :cond_1
@@ -118,7 +118,7 @@
 
     iput-object p1, p0, Lcom/google/android/material/bottomsheet/BottomSheetDialog$EdgeToEdgeCallback;->lightBottomSheet:Ljava/lang/Boolean;
 
-    goto :goto_1
+    return-void
 
     :cond_2
     const/4 p1, 0x0
@@ -126,7 +126,6 @@
     .line 10
     iput-object p1, p0, Lcom/google/android/material/bottomsheet/BottomSheetDialog$EdgeToEdgeCallback;->lightBottomSheet:Ljava/lang/Boolean;
 
-    :goto_1
     return-void
 .end method
 
@@ -201,7 +200,7 @@
 
     invoke-virtual {p1, v0, p0, v1, v2}, Landroid/view/View;->setPadding(IIII)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-virtual {p1}, Landroid/view/View;->getTop()I
@@ -236,7 +235,6 @@
     invoke-virtual {p1, p0, v2, v0, v1}, Landroid/view/View;->setPadding(IIII)V
 
     :cond_4
-    :goto_1
     return-void
 .end method
 
@@ -289,7 +287,7 @@
 
     if-ne v0, p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iput-object p1, p0, Lcom/google/android/material/bottomsheet/BottomSheetDialog$EdgeToEdgeCallback;->window:Landroid/view/Window;
@@ -311,5 +309,6 @@
     iput-boolean p1, p0, Lcom/google/android/material/bottomsheet/BottomSheetDialog$EdgeToEdgeCallback;->lightStatusBar:Z
 
     :cond_1
+    :goto_0
     return-void
 .end method

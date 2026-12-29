@@ -193,7 +193,7 @@
     const-string p1, "Unexpected elf class: "
 
     .line 14
-    invoke-static {p2, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

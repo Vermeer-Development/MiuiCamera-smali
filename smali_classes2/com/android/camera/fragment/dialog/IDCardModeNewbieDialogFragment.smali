@@ -79,7 +79,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-static {v1}, Ljc/N;->c(Landroid/content/Context;)Z
+    invoke-static {v1}, Llc/N;->c(Landroid/content/Context;)Z
 
     move-result v1
 
@@ -98,11 +98,11 @@
 
     move-result-object p1
 
-    new-instance p2, LH1/g;
+    new-instance p2, LM2/d;
 
     const/4 v0, 0x2
 
-    invoke-direct {p2, p0, v0}, LH1/g;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LM2/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 

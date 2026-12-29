@@ -15,7 +15,7 @@
         "()V",
         "",
         "encryptedBytes",
-        "Lkf/A;",
+        "Lnf/x;",
         "nativeDT",
         "([B)V",
         "Ljava/io/InputStream;",

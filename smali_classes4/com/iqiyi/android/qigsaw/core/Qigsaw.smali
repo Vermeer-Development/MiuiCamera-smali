@@ -67,7 +67,7 @@
 
     const-string p0, "init currentProcessName = "
 
-    invoke-static {p0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -183,7 +183,7 @@
 
     invoke-direct {p0}, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->onBaseContextAttached()V
 
-    goto :goto_0
+    return-void
 
     .line 6
     :cond_1
@@ -193,7 +193,6 @@
 
     if-eqz p0, :cond_0
 
-    :goto_0
     return-void
 .end method
 
@@ -272,61 +271,57 @@
 
     invoke-static {}, Lcom/iqiyi/android/qigsaw/core/common/SplitBaseInfoProvider;->isQigsawMode()Z
 
-    move-result v0
+    move-result v3
 
-    iget-boolean v1, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->isMainProcess:Z
+    iget-boolean v0, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->isMainProcess:Z
 
-    if-eqz v1, :cond_1
+    if-eqz v0, :cond_1
 
-    iget-object v1, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->splitConfiguration:Lcom/iqiyi/android/qigsaw/core/SplitConfiguration;
+    iget-object v0, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->splitConfiguration:Lcom/iqiyi/android/qigsaw/core/SplitConfiguration;
 
-    iget-object v1, v1, Lcom/iqiyi/android/qigsaw/core/SplitConfiguration;->updateReporter:Lcom/iqiyi/android/qigsaw/core/splitreport/SplitUpdateReporter;
+    iget-object v0, v0, Lcom/iqiyi/android/qigsaw/core/SplitConfiguration;->updateReporter:Lcom/iqiyi/android/qigsaw/core/splitreport/SplitUpdateReporter;
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
-    new-instance v1, Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitUpdateReporter;
+    new-instance v0, Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitUpdateReporter;
 
-    iget-object v2, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->context:Landroid/content/Context;
+    iget-object v1, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->context:Landroid/content/Context;
 
-    invoke-direct {v1, v2}, Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitUpdateReporter;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v1}, Lcom/iqiyi/android/qigsaw/core/splitreport/DefaultSplitUpdateReporter;-><init>(Landroid/content/Context;)V
 
     :cond_0
-    invoke-static {v1}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitUpdateReporterManager;->install(Lcom/iqiyi/android/qigsaw/core/splitreport/SplitUpdateReporter;)V
+    invoke-static {v0}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitUpdateReporterManager;->install(Lcom/iqiyi/android/qigsaw/core/splitreport/SplitUpdateReporter;)V
 
     :cond_1
     iget-object v1, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->context:Landroid/content/Context;
 
-    iget-object v2, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->splitConfiguration:Lcom/iqiyi/android/qigsaw/core/SplitConfiguration;
+    iget-object v0, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->splitConfiguration:Lcom/iqiyi/android/qigsaw/core/SplitConfiguration;
 
-    iget v3, v2, Lcom/iqiyi/android/qigsaw/core/SplitConfiguration;->splitLoadMode:I
+    iget v2, v0, Lcom/iqiyi/android/qigsaw/core/SplitConfiguration;->splitLoadMode:I
 
     iget-boolean v4, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->isMainProcess:Z
 
     iget-object v5, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->currentProcessName:Ljava/lang/String;
 
-    iget-object v6, v2, Lcom/iqiyi/android/qigsaw/core/SplitConfiguration;->workProcesses:[Ljava/lang/String;
+    iget-object v6, v0, Lcom/iqiyi/android/qigsaw/core/SplitConfiguration;->workProcesses:[Ljava/lang/String;
 
-    iget-object v7, v2, Lcom/iqiyi/android/qigsaw/core/SplitConfiguration;->forbiddenWorkProcesses:[Ljava/lang/String;
-
-    move v2, v3
-
-    move v3, v0
+    iget-object v7, v0, Lcom/iqiyi/android/qigsaw/core/SplitConfiguration;->forbiddenWorkProcesses:[Ljava/lang/String;
 
     invoke-static/range {v1 .. v7}, Lcom/iqiyi/android/qigsaw/core/splitload/SplitLoadManagerService;->install(Landroid/content/Context;IZZLjava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)V
 
     invoke-static {}, Lcom/iqiyi/android/qigsaw/core/splitload/SplitLoadManagerService;->getInstance()Lcom/iqiyi/android/qigsaw/core/splitload/SplitLoadManager;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Lcom/iqiyi/android/qigsaw/core/splitload/SplitLoadManager;->injectPathClassloader()V
+    invoke-virtual {v0}, Lcom/iqiyi/android/qigsaw/core/splitload/SplitLoadManager;->injectPathClassloader()V
 
     invoke-static {}, Lcom/iqiyi/android/qigsaw/core/extension/AABExtension;->getInstance()Lcom/iqiyi/android/qigsaw/core/extension/AABExtension;
 
-    move-result-object v1
+    move-result-object v0
 
-    iget-object v2, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->context:Landroid/content/Context;
+    iget-object v1, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->context:Landroid/content/Context;
 
-    invoke-virtual {v1, v2, v0}, Lcom/iqiyi/android/qigsaw/core/extension/AABExtension;->createAndActiveSplitApplication(Landroid/content/Context;Z)V
+    invoke-virtual {v0, v1, v3}, Lcom/iqiyi/android/qigsaw/core/extension/AABExtension;->createAndActiveSplitApplication(Landroid/content/Context;Z)V
 
     iget-object p0, p0, Lcom/iqiyi/android/qigsaw/core/Qigsaw;->context:Landroid/content/Context;
 

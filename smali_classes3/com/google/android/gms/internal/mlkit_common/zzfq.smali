@@ -20,7 +20,7 @@
 
     sput-object v0, Lcom/google/android/gms/internal/mlkit_common/zzfq;->zza:Lcom/google/android/gms/internal/mlkit_common/zzfq;
 
-    const-string/jumbo v0, "screenName"
+    const-string v0, "screenName"
 
     invoke-static {v0}, Lcom/google/firebase/encoders/FieldDescriptor;->builder(Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
@@ -28,9 +28,9 @@
 
     const/4 v1, 0x1
 
-    const-string/jumbo v2, "sessionId"
+    const-string v2, "sessionId"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -38,7 +38,7 @@
 
     const-string/jumbo v2, "timestampMs"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -46,7 +46,7 @@
 
     const-string v2, "options"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -54,7 +54,7 @@
 
     const-string v2, "elementName"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -62,7 +62,7 @@
 
     const-string v2, "isAutoCaptureMode"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -70,7 +70,7 @@
 
     const-string v2, "pageIndex"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -78,7 +78,7 @@
 
     const-string v2, "appliedToAllPages"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -86,7 +86,7 @@
 
     const-string v2, "errorCode"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -94,7 +94,7 @@
 
     const-string v2, "callerAppId"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -102,13 +102,13 @@
 
     const-string v2, "cleanUpStrokeSize"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
     const/16 v1, 0xb
 
-    invoke-static {v1, v0}, LA3/h2;->j(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
+    invoke-static {v1, v0}, LC3/A2;->h(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
 
     return-void
 .end method

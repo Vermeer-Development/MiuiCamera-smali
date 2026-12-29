@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LQ3/a;
+.implements LS3/a;
 
 
 # annotations
@@ -69,7 +69,7 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/lc/equipstreet/EquipStreetPreviewConfigNew;->mLeftOrRight:I
 
-    sget v0, Ls0/e;->g:I
+    sget v0, Lu0/d;->g:I
 
     mul-int/lit8 p1, p1, 0x2
 
@@ -97,7 +97,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget v0, Ls0/e;->f:I
+    sget v0, Lu0/d;->f:I
 
     int-to-float v0, v0
 
@@ -109,7 +109,7 @@
 
     move-result v0
 
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result v1
 

@@ -11,7 +11,7 @@
     value = {
         "Ljava/lang/Object;",
         "Landroidx/startup/Initializer<",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -64,11 +64,11 @@
 
     check-cast p1, Landroid/app/Application;
 
-    sget-object p0, Lja/d;->a:Landroid/app/Application;
+    sget-object p0, Lla/d;->a:Landroid/app/Application;
 
     if-nez p0, :cond_0
 
-    sput-object p1, Lja/d;->a:Landroid/app/Application;
+    sput-object p1, Lla/d;->a:Landroid/app/Application;
 
     :cond_0
     const/4 p0, 0x0
@@ -81,7 +81,7 @@
 
     invoke-static {p1, v0, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -99,7 +99,7 @@
         }
     .end annotation
 
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
     return-object p0
 .end method

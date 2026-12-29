@@ -71,7 +71,7 @@
     .line 4
     invoke-interface {p1, v0}, Landroidx/sqlite/db/SupportSQLiteProgram;->bindNull(I)V
 
-    goto :goto_0
+    return-void
 
     .line 5
     :cond_0
@@ -85,7 +85,6 @@
 
     invoke-interface {p1, v0, v1, v2}, Landroidx/sqlite/db/SupportSQLiteProgram;->bindLong(IJ)V
 
-    :goto_0
     return-void
 .end method
 

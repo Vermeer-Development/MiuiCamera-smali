@@ -115,7 +115,7 @@
 
     const-string p1, "Sorry, I don\'t know how to deal with PLCs of type "
 
-    invoke-static {v1, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

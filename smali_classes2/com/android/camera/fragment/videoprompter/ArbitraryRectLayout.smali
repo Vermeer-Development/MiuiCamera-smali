@@ -6,13 +6,9 @@
 # annotations
 .annotation system Ldalvik/annotation/MemberClasses;
     value = {
-        Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+        Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
     }
 .end annotation
-
-
-# static fields
-.field public static final synthetic H:I
 
 
 # instance fields
@@ -24,7 +20,7 @@
 
 .field public final b:Lmiuix/animation/controller/AnimState;
 
-.field public c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+.field public c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
 .field public d:I
 
@@ -79,9 +75,9 @@
 
     invoke-direct {p0, p1, p2, v1}, Landroidx/constraintlayout/widget/ConstraintLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    sget-object p2, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    sget-object p2, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
-    iput-object p2, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iput-object p2, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
     iput v1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->d:I
 
@@ -191,7 +187,7 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->b:Lmiuix/animation/controller/AnimState;
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -321,7 +317,7 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v2
 
@@ -345,14 +341,14 @@
 
     if-eq v4, p0, :cond_0
 
-    goto :goto_0
+    return-object v3
 
     :cond_0
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result p0
 
-    invoke-static {}, Ls0/b;->H()I
+    invoke-static {}, Lu0/b;->H()I
 
     move-result v2
 
@@ -368,7 +364,7 @@
 
     iput v1, v3, Landroid/graphics/Rect;->right:I
 
-    sget p0, Ls0/e;->g:I
+    sget p0, Lu0/d;->g:I
 
     add-int/2addr v2, p0
 
@@ -378,14 +374,14 @@
 
     invoke-static {v3}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->k(Landroid/graphics/Rect;)V
 
-    goto :goto_0
+    return-object v3
 
     :cond_1
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result p0
 
-    invoke-static {}, Ls0/b;->H()I
+    invoke-static {}, Lu0/b;->H()I
 
     move-result v2
 
@@ -395,7 +391,7 @@
 
     iput v2, v3, Landroid/graphics/Rect;->top:I
 
-    sget p0, Ls0/e;->g:I
+    sget p0, Lu0/d;->g:I
 
     sub-int v4, p0, v0
 
@@ -415,7 +411,7 @@
 
     invoke-static {v3}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->k(Landroid/graphics/Rect;)V
 
-    goto :goto_0
+    return-object v3
 
     :cond_2
     const/4 v1, 0x0
@@ -448,18 +444,17 @@
 
     iput p0, v3, Landroid/graphics/Rect;->bottom:I
 
-    :goto_0
     return-object v3
 .end method
 
 .method private getPreviewWidth()I
     .locals 0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p0}, LG7/b;->l0()Z
+    invoke-virtual {p0}, LI7/c;->k0()Z
 
     move-result p0
 
@@ -467,7 +462,7 @@
 
     const/4 p0, 0x5
 
-    invoke-static {p0}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {p0}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object p0
 
@@ -478,7 +473,7 @@
     return p0
 
     :cond_0
-    sget p0, Ls0/e;->g:I
+    sget p0, Lu0/d;->g:I
 
     return p0
 .end method
@@ -550,15 +545,13 @@
 
     invoke-direct {v11}, Landroid/graphics/RectF;-><init>()V
 
-    new-instance v0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$e;
-
-    move-object v4, v0
+    new-instance v4, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
 
     move-object v5, p0
 
-    invoke-direct/range {v4 .. v12}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$e;-><init>(Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;Ljava/lang/String;Ljava/lang/String;ZLandroid/graphics/RectF;ZLandroid/graphics/RectF;Z)V
+    invoke-direct/range {v4 .. v12}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;-><init>(Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;Ljava/lang/String;Ljava/lang/String;ZLandroid/graphics/RectF;ZLandroid/graphics/RectF;Z)V
 
-    return-object v0
+    return-object v4
 .end method
 
 .method public static k(Landroid/graphics/Rect;)V
@@ -576,7 +569,7 @@
 
     const/4 v3, 0x2
 
-    invoke-static {v0, v1, v3, v2}, LFa/b;->b(IIII)I
+    invoke-static {v0, v1, v3, v2}, LC/g2;->c(IIII)I
 
     move-result v2
 
@@ -584,7 +577,7 @@
 
     iget v4, p0, Landroid/graphics/Rect;->top:I
 
-    invoke-static {v1, v0, v3, v4}, LFa/b;->b(IIII)I
+    invoke-static {v1, v0, v3, v4}, LC/g2;->c(IIII)I
 
     move-result v3
 
@@ -621,7 +614,7 @@
 
     const/high16 v3, 0x40000000    # 2.0f
 
-    invoke-static {v0, v1, v3, v2}, LA/X;->d(FFFF)F
+    invoke-static {v0, v1, v3, v2}, LC3/A2;->a(FFFF)F
 
     move-result v2
 
@@ -629,7 +622,7 @@
 
     iget v4, p0, Landroid/graphics/RectF;->top:F
 
-    invoke-static {v1, v0, v3, v4}, LA/X;->d(FFFF)F
+    invoke-static {v1, v0, v3, v4}, LC3/A2;->a(FFFF)F
 
     move-result v3
 
@@ -947,7 +940,7 @@
 
     const/4 p1, 0x5
 
-    invoke-static {p1}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {p1}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -955,7 +948,7 @@
 
     neg-int p2, p2
 
-    invoke-static {p1}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {p1}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -1151,7 +1144,7 @@
 
     move-result p1
 
-    sget-object v2, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    sget-object v2, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
     const/4 v3, 0x0
 
@@ -1159,9 +1152,9 @@
 
     const/4 v5, 0x1
 
-    if-eqz p1, :cond_9
+    if-eqz p1, :cond_a
 
-    sget-object v6, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    sget-object v6, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
     if-eq p1, v5, :cond_6
 
@@ -1171,10 +1164,10 @@
 
     if-eq p1, v2, :cond_0
 
-    goto/16 :goto_4
+    goto/16 :goto_1
 
     :cond_0
-    iput-object v6, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iput-object v6, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->m(FF)Z
 
@@ -1182,7 +1175,7 @@
 
     if-eqz p1, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->A(FF)V
@@ -1224,7 +1217,7 @@
 
     move-result v1
 
-    if-ne v0, v1, :cond_d
+    if-ne v0, v1, :cond_7
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->k:Landroid/util/Size;
 
@@ -1232,7 +1225,7 @@
 
     move-result v0
 
-    if-ne p1, v0, :cond_d
+    if-ne p1, v0, :cond_7
 
     goto :goto_0
 
@@ -1260,7 +1253,7 @@
 
     move-result v1
 
-    if-ne v0, v1, :cond_d
+    if-ne v0, v1, :cond_7
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->k:Landroid/util/Size;
 
@@ -1268,51 +1261,53 @@
 
     move-result v0
 
-    if-ne p1, v0, :cond_d
+    if-ne p1, v0, :cond_7
 
     :cond_5
     :goto_0
     iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->t:Z
 
-    if-nez p1, :cond_d
+    if-nez p1, :cond_7
 
     iput-boolean v5, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->t:Z
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Loc/c;->a()V
+    invoke-virtual {p0}, Lqc/c;->a()V
 
-    goto/16 :goto_4
+    return-void
 
     :cond_6
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
-    if-ne p1, v6, :cond_8
+    if-ne p1, v6, :cond_9
 
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->m(FF)Z
 
     move-result p1
 
-    if-eqz p1, :cond_7
-
-    return-void
+    if-eqz p1, :cond_8
 
     :cond_7
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->A(FF)V
+    :goto_1
+    return-void
 
     :cond_8
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->A(FF)V
+
+    :cond_9
     iput-boolean v3, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->t:Z
 
-    iput-object v2, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iput-object v2, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->r()V
 
-    goto/16 :goto_4
+    return-void
 
-    :cond_9
-    invoke-static {}, Ls0/b;->V()Z
+    :cond_a
+    invoke-static {}, Lu0/b;->V()Z
 
     move-result p1
 
@@ -1328,7 +1323,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_a
+    if-eqz p1, :cond_b
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
@@ -1342,9 +1337,9 @@
 
     iput p1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->i:I
 
-    goto :goto_1
+    goto :goto_2
 
-    :cond_a
+    :cond_b
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
     move-result p1
@@ -1357,7 +1352,7 @@
 
     iput p1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->i:I
 
-    :goto_1
+    :goto_2
     new-instance p1, Landroid/graphics/Rect;
 
     invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
@@ -1376,7 +1371,7 @@
 
     cmpg-float v0, v0, v1
 
-    if-gez v0, :cond_b
+    if-gez v0, :cond_c
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->j:Landroid/graphics/PointF;
 
@@ -1392,9 +1387,9 @@
 
     iput v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->d:I
 
-    goto :goto_2
+    goto :goto_3
 
-    :cond_b
+    :cond_c
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->j:Landroid/graphics/PointF;
 
     iget v1, p1, Landroid/graphics/Rect;->left:I
@@ -1409,7 +1404,7 @@
 
     iput v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->d:I
 
-    :goto_2
+    :goto_3
     iget v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->g:F
 
     invoke-virtual {p1}, Landroid/graphics/Rect;->centerY()I
@@ -1420,7 +1415,7 @@
 
     cmpg-float v0, v0, v1
 
-    if-gez v0, :cond_c
+    if-gez v0, :cond_d
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->j:Landroid/graphics/PointF;
 
@@ -1436,9 +1431,9 @@
 
     iput v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->d:I
 
-    goto :goto_3
+    goto :goto_4
 
-    :cond_c
+    :cond_d
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->j:Landroid/graphics/PointF;
 
     iget v1, p1, Landroid/graphics/Rect;->top:I
@@ -1453,7 +1448,7 @@
 
     iput v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->d:I
 
-    :goto_3
+    :goto_4
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "setAnchorPointWhenZooming: displayedRect = "
@@ -1498,10 +1493,8 @@
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->u()V
 
-    iput-object v2, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iput-object v2, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
-    :cond_d
-    :goto_4
     return-void
 .end method
 
@@ -1598,23 +1591,23 @@
     :cond_3
     const/4 p2, 0x1
 
-    invoke-static {p2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
     const/4 v2, 0x5
 
-    invoke-static {v2}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v2}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object v2
 
-    invoke-static {}, Ls0/b;->V()Z
+    invoke-static {}, Lu0/b;->V()Z
 
     move-result v4
 
     if-eqz v4, :cond_4
 
-    invoke-static {}, Ls0/b;->G()I
+    invoke-static {}, Lu0/b;->G()I
 
     move-result v4
 
@@ -1625,7 +1618,7 @@
 
     move-result-object v4
 
-    invoke-static {v4}, Ls0/b;->D(Landroid/content/Context;)I
+    invoke-static {v4}, Lu0/b;->D(Landroid/content/Context;)I
 
     move-result v4
 
@@ -1644,7 +1637,7 @@
 
     if-le v4, v6, :cond_5
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v6
 
@@ -1732,13 +1725,13 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
     const/4 v1, 0x5
 
-    invoke-static {v1}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -1754,13 +1747,13 @@
 
     sub-int/2addr v2, v3
 
-    invoke-static {}, Ls0/b;->V()Z
+    invoke-static {}, Lu0/b;->V()Z
 
     move-result v3
 
     if-eqz v3, :cond_0
 
-    invoke-static {}, Ls0/b;->G()I
+    invoke-static {}, Lu0/b;->G()I
 
     move-result v3
 
@@ -1771,7 +1764,7 @@
 
     move-result-object v3
 
-    invoke-static {v3}, Ls0/b;->D(Landroid/content/Context;)I
+    invoke-static {v3}, Lu0/b;->D(Landroid/content/Context;)I
 
     move-result v3
 
@@ -1788,7 +1781,7 @@
 
     if-le v3, v5, :cond_1
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v5
 
@@ -1874,7 +1867,7 @@
 
     if-eqz v0, :cond_0
 
-    return p1
+    goto :goto_0
 
     :cond_0
     invoke-direct {p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->getPreviewWidth()I
@@ -1886,6 +1879,7 @@
     return p0
 
     :cond_1
+    :goto_0
     return p1
 .end method
 
@@ -1923,13 +1917,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1951,13 +1944,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1968,7 +1960,7 @@
 
     move-result v0
 
-    sget-object v1, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    sget-object v1, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
     const/4 v2, 0x1
 
@@ -1984,7 +1976,7 @@
 
     if-eq v0, v1, :cond_0
 
-    goto/16 :goto_0
+    return v2
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawX()F
@@ -2005,7 +1997,7 @@
 
     invoke-virtual {p0, v0, p1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->z(FF)V
 
-    goto/16 :goto_0
+    return v2
 
     :cond_1
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawX()F
@@ -2026,9 +2018,9 @@
 
     invoke-virtual {p0, v0, p1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->z(FF)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
-    sget-object v0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->b:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    sget-object v0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;->b:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
     const/4 v3, 0x0
 
@@ -2037,7 +2029,7 @@
     return v3
 
     :cond_2
-    iput-object v1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iput-object v1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -2113,7 +2105,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->r()V
 
-    goto :goto_0
+    return v2
 
     :cond_3
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getRawX()F
@@ -2144,9 +2136,8 @@
 
     invoke-virtual {p1, v0, v3}, Landroid/graphics/PointF;->set(FF)V
 
-    iput-object v1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iput-object v1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
-    :goto_0
     return v2
 .end method
 
@@ -2251,7 +2242,7 @@
 
     invoke-interface {v0, v2, p0}, Lmiuix/animation/FolmeStyle;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_1
+    return-void
 
     :cond_2
     :goto_0
@@ -2269,7 +2260,6 @@
 
     invoke-interface {p0, v2}, Lmiuix/animation/FolmeStyle;->setTo(Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    :goto_1
     return-void
 .end method
 
@@ -2298,7 +2288,7 @@
 
     const-string v0, "restorePrompterSize: "
 
-    invoke-static {p0, v0}, LA/P;->d(Landroid/graphics/Rect;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LB2/m;->e(Landroid/graphics/Rect;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2312,7 +2302,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
@@ -2322,7 +2312,7 @@
 
     move-result-object p0
 
-    invoke-virtual {v0, v1, p0}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {v0, v1, p0}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
     :cond_0
     return-void
@@ -2767,7 +2757,7 @@
 
     move-result-object v0
 
-    new-instance v1, Lij/g;
+    new-instance v1, Lmj/g;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -2775,9 +2765,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$d;
+    new-instance v1, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$e;
 
-    invoke-direct {v1, p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$d;-><init>(Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;)V
+    invoke-direct {v1, p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$e;-><init>(Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;)V
 
     invoke-virtual {v0, v1}, Landroidx/core/view/ViewPropertyAnimatorCompat;->setListener(Landroidx/core/view/ViewPropertyAnimatorListener;)Landroidx/core/view/ViewPropertyAnimatorCompat;
 
@@ -2809,7 +2799,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->w()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/high16 p1, 0x3f800000    # 1.0f
@@ -2832,7 +2822,7 @@
 
     move-result-object p1
 
-    new-instance p2, Lij/g;
+    new-instance p2, Lmj/g;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
@@ -2840,9 +2830,9 @@
 
     move-result-object p1
 
-    new-instance p2, Lcom/android/camera/fragment/videoprompter/a;
+    new-instance p2, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$d;
 
-    invoke-direct {p2, p0}, Lcom/android/camera/fragment/videoprompter/a;-><init>(Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;)V
+    invoke-direct {p2, p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$d;-><init>(Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;)V
 
     invoke-virtual {p1, p2}, Landroidx/core/view/ViewPropertyAnimatorCompat;->setListener(Landroidx/core/view/ViewPropertyAnimatorListener;)Landroidx/core/view/ViewPropertyAnimatorCompat;
 
@@ -2850,7 +2840,6 @@
 
     invoke-virtual {p0}, Landroidx/core/view/ViewPropertyAnimatorCompat;->start()V
 
-    :goto_0
     return-void
 .end method
 
@@ -2863,20 +2852,19 @@
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->n()Z
 
     move-result p0
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_c
 
     invoke-static {p1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->k(Landroid/graphics/Rect;)V
 
-    :cond_0
     return-void
 
-    :cond_1
+    :cond_0
     invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
 
     move-result v0
@@ -2901,21 +2889,21 @@
 
     sub-int/2addr v1, v2
 
-    if-lez v0, :cond_4
+    if-lez v0, :cond_3
 
-    if-eqz p2, :cond_3
+    if-eqz p2, :cond_2
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->n()Z
 
     move-result v2
 
-    if-eqz v2, :cond_2
+    if-eqz v2, :cond_1
 
     sget-object v2, Lmiuix/animation/property/ViewProperty;->WIDTH:Lmiuix/animation/property/ViewProperty;
 
     goto :goto_0
 
-    :cond_2
+    :cond_1
     sget-object v2, Lmiuix/animation/property/ViewProperty;->HEIGHT:Lmiuix/animation/property/ViewProperty;
 
     :goto_0
@@ -2929,29 +2917,29 @@
 
     invoke-virtual {p2, v2, v3, v4}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
 
-    :cond_3
+    :cond_2
     iget v2, p1, Landroid/graphics/Rect;->bottom:I
 
     sub-int/2addr v2, v0
 
     iput v2, p1, Landroid/graphics/Rect;->bottom:I
 
-    :cond_4
-    if-lez v1, :cond_7
+    :cond_3
+    if-lez v1, :cond_6
 
-    if-eqz p2, :cond_6
+    if-eqz p2, :cond_5
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->n()Z
 
     move-result v0
 
-    if-eqz v0, :cond_5
+    if-eqz v0, :cond_4
 
     sget-object v0, Lmiuix/animation/property/ViewProperty;->HEIGHT:Lmiuix/animation/property/ViewProperty;
 
     goto :goto_1
 
-    :cond_5
+    :cond_4
     sget-object v0, Lmiuix/animation/property/ViewProperty;->WIDTH:Lmiuix/animation/property/ViewProperty;
 
     :goto_1
@@ -2965,14 +2953,14 @@
 
     invoke-virtual {p2, v0, v2, v3}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
 
-    :cond_6
+    :cond_5
     iget v0, p1, Landroid/graphics/Rect;->left:I
 
     add-int/2addr v0, v1
 
     iput v0, p1, Landroid/graphics/Rect;->left:I
 
-    :cond_7
+    :cond_6
     iget v0, p1, Landroid/graphics/Rect;->top:I
 
     iget-object v1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->o:Landroid/graphics/Rect;
@@ -2981,7 +2969,7 @@
 
     const/4 v3, 0x0
 
-    if-ge v0, v2, :cond_8
+    if-ge v0, v2, :cond_7
 
     sub-int/2addr v2, v0
 
@@ -2989,18 +2977,18 @@
 
     goto :goto_2
 
-    :cond_8
+    :cond_7
     iget v0, p1, Landroid/graphics/Rect;->bottom:I
 
     iget v1, v1, Landroid/graphics/Rect;->bottom:I
 
-    if-le v0, v1, :cond_9
+    if-le v0, v1, :cond_8
 
     sub-int/2addr v1, v0
 
     invoke-virtual {p1, v3, v1}, Landroid/graphics/Rect;->offset(II)V
 
-    :cond_9
+    :cond_8
     :goto_2
     iget v0, p1, Landroid/graphics/Rect;->left:I
 
@@ -3008,7 +2996,7 @@
 
     iget v2, v1, Landroid/graphics/Rect;->left:I
 
-    if-ge v0, v2, :cond_a
+    if-ge v0, v2, :cond_9
 
     sub-int/2addr v2, v0
 
@@ -3016,29 +3004,29 @@
 
     goto :goto_3
 
-    :cond_a
+    :cond_9
     iget v0, p1, Landroid/graphics/Rect;->right:I
 
     iget v1, v1, Landroid/graphics/Rect;->right:I
 
-    if-le v0, v1, :cond_b
+    if-le v0, v1, :cond_a
 
     sub-int/2addr v1, v0
 
     invoke-virtual {p1, v1, v3}, Landroid/graphics/Rect;->offset(II)V
 
-    :cond_b
+    :cond_a
     :goto_3
     invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->n()Z
 
     move-result v0
 
-    if-eqz v0, :cond_c
+    if-eqz v0, :cond_b
 
     invoke-static {p1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->k(Landroid/graphics/Rect;)V
 
-    :cond_c
-    if-eqz p2, :cond_d
+    :cond_b
+    if-eqz p2, :cond_c
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->A:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$b;
 
@@ -3062,7 +3050,7 @@
 
     invoke-virtual {p2, v0, p0, p1}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
 
-    :cond_d
+    :cond_c
     return-void
 .end method
 
@@ -3122,9 +3110,9 @@
     goto/16 :goto_0
 
     :cond_0
-    sget-object v0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;->b:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    sget-object v0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;->b:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$f;
+    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->c:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$g;
 
     const/4 v0, 0x1
 

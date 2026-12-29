@@ -44,9 +44,6 @@
             "TK;TV;>;"
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 .end field
 
 .field final expireAfterAccessNanos:J
@@ -86,9 +83,6 @@
 .end field
 
 .field final ticker:Lcom/google/common/base/Ticker;
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
-.end field
 
 .field final valueEquivalence:Lcom/google/common/base/Equivalence;
     .annotation system Ldalvik/annotation/Signature;
@@ -114,7 +108,7 @@
 
 # direct methods
 .method private constructor <init>(Lcom/google/common/cache/LocalCache$Strength;Lcom/google/common/cache/LocalCache$Strength;Lcom/google/common/base/Equivalence;Lcom/google/common/base/Equivalence;JJJLcom/google/common/cache/Weigher;ILcom/google/common/cache/RemovalListener;Lcom/google/common/base/Ticker;Lcom/google/common/cache/CacheLoader;)V
-    .locals 0
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -174,20 +168,32 @@
 
     move-result-object p1
 
-    if-eq p14, p1, :cond_0
+    if-eq p14, p1, :cond_1
 
     sget-object p1, Lcom/google/common/cache/CacheBuilder;->NULL_TICKER:Lcom/google/common/base/Ticker;
 
-    if-ne p14, p1, :cond_1
+    if-ne p14, p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    const/4 p14, 0x0
+    move-object v0, p14
+
+    goto :goto_1
 
     :cond_1
-    iput-object p14, p0, Lcom/google/common/cache/LocalCache$ManualSerializationProxy;->ticker:Lcom/google/common/base/Ticker;
+    :goto_0
+    const/4 p1, 0x0
+
+    move-object v0, p1
+
+    :goto_1
+    iput-object v0, p0, Lcom/google/common/cache/LocalCache$ManualSerializationProxy;->ticker:Lcom/google/common/base/Ticker;
+
+    move-object/from16 p1, p15
 
     .line 14
-    iput-object p15, p0, Lcom/google/common/cache/LocalCache$ManualSerializationProxy;->loader:Lcom/google/common/cache/CacheLoader;
+    iput-object p1, p0, Lcom/google/common/cache/LocalCache$ManualSerializationProxy;->loader:Lcom/google/common/cache/CacheLoader;
 
     return-void
 .end method

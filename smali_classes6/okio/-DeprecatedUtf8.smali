@@ -61,7 +61,7 @@
 .method public final size(Ljava/lang/String;)J
     .locals 2
 
-    const-string/jumbo p0, "string"
+    const-string p0, "string"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -82,7 +82,7 @@
 .method public final size(Ljava/lang/String;II)J
     .locals 0
 
-    const-string/jumbo p0, "string"
+    const-string p0, "string"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

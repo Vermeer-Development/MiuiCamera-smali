@@ -125,13 +125,15 @@
 
 # virtual methods
 .method public final nextAlarmManagerId()I
-    .locals 2
+    .locals 3
 
     iget-object v0, p0, Landroidx/work/impl/utils/IdGenerator;->workDatabase:Landroidx/work/impl/WorkDatabase;
 
-    new-instance v1, Landroidx/work/impl/utils/e;
+    new-instance v1, Landroidx/work/impl/utils/d;
 
-    invoke-direct {v1, p0}, Landroidx/work/impl/utils/e;-><init>(Landroidx/work/impl/utils/IdGenerator;)V
+    const/4 v2, 0x0
+
+    invoke-direct {v1, p0, v2}, Landroidx/work/impl/utils/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroidx/room/RoomDatabase;->runInTransaction(Ljava/util/concurrent/Callable;)Ljava/lang/Object;
 
@@ -155,9 +157,9 @@
 
     iget-object v0, p0, Landroidx/work/impl/utils/IdGenerator;->workDatabase:Landroidx/work/impl/WorkDatabase;
 
-    new-instance v1, Landroidx/work/impl/utils/f;
+    new-instance v1, Landroidx/work/impl/utils/e;
 
-    invoke-direct {v1, p0, p1, p2}, Landroidx/work/impl/utils/f;-><init>(Landroidx/work/impl/utils/IdGenerator;II)V
+    invoke-direct {v1, p0, p1, p2}, Landroidx/work/impl/utils/e;-><init>(Landroidx/work/impl/utils/IdGenerator;II)V
 
     invoke-virtual {v0, v1}, Landroidx/room/RoomDatabase;->runInTransaction(Ljava/util/concurrent/Callable;)Ljava/lang/Object;
 

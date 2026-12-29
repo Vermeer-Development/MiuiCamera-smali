@@ -14,10 +14,10 @@
     }
     d2 = {
         "T",
-        "Lof/e;",
+        "Lrf/e;",
         "Ljava/util/function/Consumer;",
         "asConsumer",
-        "(Lof/e;)Ljava/util/function/Consumer;",
+        "(Lrf/e;)Ljava/util/function/Consumer;",
         "core-ktx_release"
     }
     k = 0x2
@@ -31,7 +31,7 @@
 
 
 # direct methods
-.method public static final asConsumer(Lof/e;)Ljava/util/function/Consumer;
+.method public static final asConsumer(Lrf/e;)Ljava/util/function/Consumer;
     .locals 1
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x18
@@ -42,7 +42,7 @@
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/util/function/Consumer<",
             "TT;>;"
@@ -51,7 +51,7 @@
 
     new-instance v0, Landroidx/core/util/ContinuationConsumer;
 
-    invoke-direct {v0, p0}, Landroidx/core/util/ContinuationConsumer;-><init>(Lof/e;)V
+    invoke-direct {v0, p0}, Landroidx/core/util/ContinuationConsumer;-><init>(Lrf/e;)V
 
     return-object v0
 .end method

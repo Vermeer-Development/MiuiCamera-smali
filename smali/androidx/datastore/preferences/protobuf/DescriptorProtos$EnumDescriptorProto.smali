@@ -1177,7 +1177,9 @@
     goto :goto_1
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_2
 
@@ -1185,7 +1187,7 @@
     :goto_1
     monitor-exit p1
 
-    goto :goto_3
+    return-object p0
 
     :goto_2
     monitor-exit p1
@@ -1195,7 +1197,6 @@
     throw p0
 
     :cond_2
-    :goto_3
     return-object p0
 
     :pswitch_3
@@ -1212,7 +1213,7 @@
 
     const-class v3, Landroidx/datastore/preferences/protobuf/DescriptorProtos$EnumValueDescriptorProto;
 
-    const-string v4, "options_"
+    const-string/jumbo v4, "options_"
 
     const-string/jumbo v5, "reservedRange_"
 
@@ -1514,13 +1515,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public hasOptions()Z
@@ -1534,11 +1534,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

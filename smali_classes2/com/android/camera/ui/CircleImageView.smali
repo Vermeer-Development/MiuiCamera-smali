@@ -21,19 +21,19 @@
 
     invoke-direct {p0, p1, p2}, Landroidx/appcompat/widget/AppCompatImageView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    sget-object v0, Lec/i;->CircleImageView:[I
+    sget-object v0, Lgc/i;->CircleImageView:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, Lec/i;->CircleImageView_innerRadius:I
+    sget p2, Lgc/i;->CircleImageView_innerRadius:I
 
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
-    sget v1, Lec/c;->circle_inner_radius:I
+    sget v1, Lgc/c;->circle_inner_radius:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -45,13 +45,13 @@
 
     iput p2, p0, Lcom/android/camera/ui/CircleImageView;->c:I
 
-    sget p2, Lec/i;->CircleImageView_outerRadius:I
+    sget p2, Lgc/i;->CircleImageView_outerRadius:I
 
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
-    sget v1, Lec/c;->circle_outer_radius:I
+    sget v1, Lgc/c;->circle_outer_radius:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 

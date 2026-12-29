@@ -10,6 +10,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -396,23 +399,23 @@
 
     invoke-interface {v1}, Lcom/google/common/util/concurrent/Service;->state()Lcom/google/common/util/concurrent/Service$State;
 
-    move-result-object v2
+    move-result-object v1
 
-    sget-object v3, Lcom/google/common/util/concurrent/Service$State;->NEW:Lcom/google/common/util/concurrent/Service$State;
+    sget-object v2, Lcom/google/common/util/concurrent/Service$State;->NEW:Lcom/google/common/util/concurrent/Service$State;
 
-    if-ne v2, v3, :cond_0
+    if-ne v1, v2, :cond_0
 
-    const/4 v3, 0x1
+    const/4 v1, 0x1
 
     goto :goto_1
 
     :cond_0
-    const/4 v3, 0x0
+    const/4 v1, 0x0
 
     :goto_1
-    const-string v4, "Service %s is %s, cannot start it."
+    const-string v2, "Not all services are NEW, cannot start %s"
 
-    invoke-static {v3, v4, v1, v2}, Lcom/google/common/base/Preconditions;->checkState(ZLjava/lang/String;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-static {v1, v2, p0}, Lcom/google/common/base/Preconditions;->checkState(ZLjava/lang/String;Ljava/lang/Object;)V
 
     goto :goto_0
 
@@ -454,19 +457,15 @@
 
     sget-object v4, Ljava/util/logging/Level;->WARNING:Ljava/util/logging/Level;
 
-    invoke-static {v1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/lang/String;->length()I
-
-    move-result v5
-
-    add-int/lit8 v5, v5, 0x18
+    new-instance v5, Ljava/lang/StringBuilder;
 
     const-string v6, "Unable to start Service "
 
-    invoke-static {v5, v6, v1}, LB3/d;->a(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
 
@@ -556,7 +555,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v1, "services"
+    const-string v1, "services"
 
     invoke-virtual {v0, v1, p0}, Lcom/google/common/base/MoreObjects$ToStringHelper;->add(Ljava/lang/String;Ljava/lang/Object;)Lcom/google/common/base/MoreObjects$ToStringHelper;
 

@@ -63,48 +63,48 @@
         }
     .end annotation
 
-    new-instance v0, Ljava/io/DataInputStream;
+    new-instance v1, Ljava/io/DataInputStream;
 
-    new-instance v1, Ljava/io/FileInputStream;
+    new-instance v0, Ljava/io/FileInputStream;
 
-    invoke-direct {v1, p0}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
+    invoke-direct {v0, p0}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
 
-    invoke-direct {v0, v1}, Ljava/io/DataInputStream;-><init>(Ljava/io/InputStream;)V
+    invoke-direct {v1, v0}, Ljava/io/DataInputStream;-><init>(Ljava/io/InputStream;)V
 
     :try_start_0
-    new-instance p0, Landroidx/profileinstaller/ProfileVerifier$Cache;
+    new-instance v2, Landroidx/profileinstaller/ProfileVerifier$Cache;
 
-    invoke-virtual {v0}, Ljava/io/DataInputStream;->readInt()I
+    invoke-virtual {v1}, Ljava/io/DataInputStream;->readInt()I
 
     move-result v3
 
-    invoke-virtual {v0}, Ljava/io/DataInputStream;->readInt()I
+    invoke-virtual {v1}, Ljava/io/DataInputStream;->readInt()I
 
     move-result v4
 
-    invoke-virtual {v0}, Ljava/io/DataInputStream;->readLong()J
+    invoke-virtual {v1}, Ljava/io/DataInputStream;->readLong()J
 
     move-result-wide v5
 
-    invoke-virtual {v0}, Ljava/io/DataInputStream;->readLong()J
+    invoke-virtual {v1}, Ljava/io/DataInputStream;->readLong()J
 
     move-result-wide v7
-
-    move-object v2, p0
 
     invoke-direct/range {v2 .. v8}, Landroidx/profileinstaller/ProfileVerifier$Cache;-><init>(IIJJ)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-virtual {v0}, Ljava/io/InputStream;->close()V
+    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
 
-    return-object p0
+    return-object v2
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     :try_start_1
-    invoke-virtual {v0}, Ljava/io/InputStream;->close()V
+    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -133,13 +133,13 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     instance-of v2, p1, Landroidx/profileinstaller/ProfileVerifier$Cache;
 
     if-nez v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Landroidx/profileinstaller/ProfileVerifier$Cache;
@@ -172,16 +172,10 @@
 
     if-nez p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 

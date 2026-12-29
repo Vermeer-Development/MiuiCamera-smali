@@ -25,12 +25,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -49,12 +48,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -93,10 +91,12 @@
 
     if-ge p0, v0, :cond_2
 
-    goto :goto_0
+    return v2
 
     :cond_2
-    const/4 v2, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_3
     :goto_0
@@ -118,12 +118,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

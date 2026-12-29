@@ -78,8 +78,6 @@
 # virtual methods
 .method public bridge synthetic computeNext()Ljava/lang/Object;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     invoke-virtual {p0}, Lcom/google/common/collect/StandardTable$Column$EntrySetIterator;->computeNext()Ljava/util/Map$Entry;
@@ -97,9 +95,6 @@
             "Ljava/util/Map$Entry<",
             "TR;TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     .line 2

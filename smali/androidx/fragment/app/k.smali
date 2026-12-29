@@ -30,7 +30,7 @@
 
     check-cast p1, Landroid/content/Intent;
 
-    invoke-static {p1, p0}, Landroidx/fragment/app/FragmentActivity;->Wi(Landroid/content/Intent;Landroidx/fragment/app/FragmentActivity;)V
+    invoke-static {p1, p0}, Landroidx/fragment/app/FragmentActivity;->Xi(Landroid/content/Intent;Landroidx/fragment/app/FragmentActivity;)V
 
     return-void
 .end method

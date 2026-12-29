@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field protected mFilterProcessor:Laa/h;
+.field protected mFilterProcessor:Lca/h;
 
 
 # direct methods
@@ -17,11 +17,11 @@
 
     invoke-direct {p0}, Lcom/xiaomi/camera/mivi/mtk/IOfflineProcessor;-><init>()V
 
-    new-instance v0, Laa/h;
+    new-instance v0, Lca/h;
 
-    invoke-direct {v0}, Laa/h;-><init>()V
+    invoke-direct {v0}, Lca/h;-><init>()V
 
-    iput-object v0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageProcessor;->mFilterProcessor:Laa/h;
+    iput-object v0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageProcessor;->mFilterProcessor:Lca/h;
 
     return-void
 .end method
@@ -59,60 +59,58 @@
 
     move-result-wide v2
 
-    invoke-virtual {v0, v2, v3}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->getParallelTaskData(J)Laa/o;
+    invoke-virtual {v0, v2, v3}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->getParallelTaskData(J)Lca/n;
 
-    move-result-object v0
+    move-result-object v5
 
     invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageData;->getReProcessImages()Landroid/util/SparseArray;
 
     move-result-object p1
 
-    const/4 v2, 0x0
+    const/4 v0, 0x0
 
     :goto_0
     invoke-virtual {p1}, Landroid/util/SparseArray;->size()I
 
-    move-result v3
+    move-result v2
 
-    if-ge v2, v3, :cond_0
+    if-ge v0, v2, :cond_0
 
-    invoke-virtual {p1, v2}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Landroid/util/SparseArray;->valueAt(I)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v2
 
-    move-object v6, v3
+    move-object v6, v2
 
     check-cast v6, Landroid/media/Image;
 
     invoke-virtual {v6}, Landroid/media/Image;->getHardwareBuffer()Landroid/hardware/HardwareBuffer;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-static {v3}, Lcom/xiaomi/gl/texture/CameraNativeTool;->isNv21(Landroid/hardware/HardwareBuffer;)Z
+    invoke-static {v2}, Lcom/xiaomi/gl/texture/CameraNativeTool;->isNv21(Landroid/hardware/HardwareBuffer;)Z
 
-    move-result v3
+    move-result v2
 
-    xor-int/lit8 v8, v3, 0x1
+    xor-int/lit8 v8, v2, 0x1
 
-    iget-object v4, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageProcessor;->mFilterProcessor:Laa/h;
+    iget-object v4, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageProcessor;->mFilterProcessor:Lca/h;
 
-    invoke-virtual {p1, v2}, Landroid/util/SparseArray;->keyAt(I)I
+    invoke-virtual {p1, v0}, Landroid/util/SparseArray;->keyAt(I)I
 
     move-result v7
 
     invoke-static {}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->getImageProcessorListener()Lcom/xiaomi/camera/mivi/MIVICaptureManager$ImageProcessorListener;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-interface {v3}, Lcom/xiaomi/camera/mivi/MIVICaptureManager$ImageProcessorListener;->getYuvProcessor()Laa/j;
+    invoke-interface {v2}, Lcom/xiaomi/camera/mivi/MIVICaptureManager$ImageProcessorListener;->getYuvProcessor()Lca/j;
 
     move-result-object v9
 
-    move-object v5, v0
+    invoke-virtual/range {v4 .. v9}, Lca/h;->a(Lca/n;Landroid/media/Image;IZLca/j;)V
 
-    invoke-virtual/range {v4 .. v9}, Laa/h;->a(Laa/o;Landroid/media/Image;IZLaa/j;)V
-
-    add-int/lit8 v2, v2, 0x1
+    add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 

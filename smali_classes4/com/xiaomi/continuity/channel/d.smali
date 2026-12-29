@@ -48,15 +48,13 @@
 
     move-result-object p2
 
-    check-cast p0, Lcom/xiaomi/continuity/channel/e;
+    check-cast p0, Lcom/xiaomi/continuity/channel/f;
 
-    new-instance p3, LDb/i;
+    new-instance p3, Lcom/xiaomi/continuity/channel/e;
 
-    const/4 p4, 0x2
+    invoke-direct {p3, p0, p1, p2}, Lcom/xiaomi/continuity/channel/e;-><init>(Lcom/xiaomi/continuity/channel/f;ILjava/lang/String;)V
 
-    invoke-direct {p3, p0, p1, p4, p2}, LDb/i;-><init>(Ljava/lang/Object;IILjava/lang/Object;)V
-
-    iget-object p0, p0, Lcom/xiaomi/continuity/channel/e;->b:Ljava/util/concurrent/Executor;
+    iget-object p0, p0, Lcom/xiaomi/continuity/channel/f;->b:Ljava/util/concurrent/Executor;
 
     invoke-interface {p0, p3}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 

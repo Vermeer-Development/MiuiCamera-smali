@@ -111,7 +111,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 10
+    .locals 13
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -121,14 +121,16 @@
         .end annotation
     .end param
 
-    .line 3
-    sget v6, Lcom/google/android/material/search/SearchBar;->DEF_STYLE_RES:I
+    move/from16 v3, p3
 
-    invoke-static {p1, p2, p3, v6}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    .line 3
+    sget v4, Lcom/google/android/material/search/SearchBar;->DEF_STYLE_RES:I
+
+    invoke-static {p1, p2, v3, v4}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     move-result-object p1
 
-    invoke-direct {p0, p1, p2, p3}, Landroidx/appcompat/widget/Toolbar;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    invoke-direct {p0, p1, p2, v3}, Landroidx/appcompat/widget/Toolbar;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     const/4 p1, -0x1
 
@@ -145,7 +147,7 @@
     .line 6
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v7
+    move-result-object v0
 
     .line 7
     invoke-direct {p0, p2}, Lcom/google/android/material/search/SearchBar;->validateAttributes(Landroid/util/AttributeSet;)V
@@ -153,231 +155,221 @@
     .line 8
     invoke-virtual {p0}, Lcom/google/android/material/search/SearchBar;->getDefaultNavigationIconResource()I
 
-    move-result v0
+    move-result v2
 
-    invoke-static {v7, v0}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, v2}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v0
+    move-result-object v2
 
-    iput-object v0, p0, Lcom/google/android/material/search/SearchBar;->defaultNavigationIcon:Landroid/graphics/drawable/Drawable;
+    iput-object v2, p0, Lcom/google/android/material/search/SearchBar;->defaultNavigationIcon:Landroid/graphics/drawable/Drawable;
 
     .line 9
-    new-instance v0, Lcom/google/android/material/search/SearchBarAnimationHelper;
+    new-instance v2, Lcom/google/android/material/search/SearchBarAnimationHelper;
 
-    invoke-direct {v0}, Lcom/google/android/material/search/SearchBarAnimationHelper;-><init>()V
+    invoke-direct {v2}, Lcom/google/android/material/search/SearchBarAnimationHelper;-><init>()V
 
-    iput-object v0, p0, Lcom/google/android/material/search/SearchBar;->searchBarAnimationHelper:Lcom/google/android/material/search/SearchBarAnimationHelper;
+    iput-object v2, p0, Lcom/google/android/material/search/SearchBar;->searchBarAnimationHelper:Lcom/google/android/material/search/SearchBarAnimationHelper;
 
     .line 10
     sget-object v2, Lcom/google/android/material/R$styleable;->SearchBar:[I
 
-    const/4 v8, 0x0
+    const/4 v6, 0x0
 
-    new-array v5, v8, [I
-
-    move-object v0, v7
+    new-array v5, v6, [I
 
     move-object v1, p2
-
-    move v3, p3
-
-    move v4, v6
 
     .line 11
     invoke-static/range {v0 .. v5}, Lcom/google/android/material/internal/ThemeEnforcement;->obtainStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
-    move-result-object v0
-
-    .line 12
-    invoke-static {v7, p2, p3, v6}, Lcom/google/android/material/shape/ShapeAppearanceModel;->builder(Landroid/content/Context;Landroid/util/AttributeSet;II)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
-
-    move-result-object p2
-
-    invoke-virtual {p2}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->build()Lcom/google/android/material/shape/ShapeAppearanceModel;
-
     move-result-object v2
 
+    .line 12
+    invoke-static {v0, p2, v3, v4}, Lcom/google/android/material/shape/ShapeAppearanceModel;->builder(Landroid/content/Context;Landroid/util/AttributeSet;II)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->build()Lcom/google/android/material/shape/ShapeAppearanceModel;
+
+    move-result-object v8
+
     .line 13
-    sget p2, Lcom/google/android/material/R$styleable;->SearchBar_backgroundTint:I
+    sget v1, Lcom/google/android/material/R$styleable;->SearchBar_backgroundTint:I
 
-    invoke-virtual {v0, p2, v8}, Landroid/content/res/TypedArray;->getColor(II)I
+    invoke-virtual {v2, v1, v6}, Landroid/content/res/TypedArray;->getColor(II)I
 
-    move-result v3
+    move-result v9
 
     .line 14
-    sget p2, Lcom/google/android/material/R$styleable;->SearchBar_elevation:I
+    sget v1, Lcom/google/android/material/R$styleable;->SearchBar_elevation:I
 
-    const/4 p3, 0x0
+    const/4 v3, 0x0
 
-    invoke-virtual {v0, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {v2, v1, v3}, Landroid/content/res/TypedArray;->getDimension(IF)F
+
+    move-result v10
+
+    .line 15
+    sget v1, Lcom/google/android/material/R$styleable;->SearchBar_defaultMarginsEnabled:I
+
+    const/4 v3, 0x1
+
+    invoke-virtual {v2, v1, v3}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result v1
+
+    iput-boolean v1, p0, Lcom/google/android/material/search/SearchBar;->defaultMarginsEnabled:Z
+
+    .line 16
+    sget v1, Lcom/google/android/material/R$styleable;->SearchBar_defaultScrollFlagsEnabled:I
+
+    invoke-virtual {v2, v1, v3}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result v1
+
+    iput-boolean v1, p0, Lcom/google/android/material/search/SearchBar;->defaultScrollFlagsEnabled:Z
+
+    .line 17
+    sget v1, Lcom/google/android/material/R$styleable;->SearchBar_hideNavigationIcon:I
+
+    invoke-virtual {v2, v1, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result v1
+
+    .line 18
+    sget v4, Lcom/google/android/material/R$styleable;->SearchBar_forceDefaultNavigationOnClickListener:I
+
+    .line 19
+    invoke-virtual {v2, v4, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result v4
 
-    .line 15
-    sget p2, Lcom/google/android/material/R$styleable;->SearchBar_defaultMarginsEnabled:I
-
-    const/4 p3, 0x1
-
-    invoke-virtual {v0, p2, p3}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
-
-    move-result p2
-
-    iput-boolean p2, p0, Lcom/google/android/material/search/SearchBar;->defaultMarginsEnabled:Z
-
-    .line 16
-    sget p2, Lcom/google/android/material/R$styleable;->SearchBar_defaultScrollFlagsEnabled:I
-
-    invoke-virtual {v0, p2, p3}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
-
-    move-result p2
-
-    iput-boolean p2, p0, Lcom/google/android/material/search/SearchBar;->defaultScrollFlagsEnabled:Z
-
-    .line 17
-    sget p2, Lcom/google/android/material/R$styleable;->SearchBar_hideNavigationIcon:I
-
-    invoke-virtual {v0, p2, v8}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
-
-    move-result p2
-
-    .line 18
-    sget v1, Lcom/google/android/material/R$styleable;->SearchBar_forceDefaultNavigationOnClickListener:I
-
-    .line 19
-    invoke-virtual {v0, v1, v8}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
-
-    move-result v1
-
-    iput-boolean v1, p0, Lcom/google/android/material/search/SearchBar;->forceDefaultNavigationOnClickListener:Z
+    iput-boolean v4, p0, Lcom/google/android/material/search/SearchBar;->forceDefaultNavigationOnClickListener:Z
 
     .line 20
-    sget v1, Lcom/google/android/material/R$styleable;->SearchBar_tintNavigationIcon:I
+    sget v4, Lcom/google/android/material/R$styleable;->SearchBar_tintNavigationIcon:I
 
-    invoke-virtual {v0, v1, p3}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v2, v4, v3}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v1
+    move-result v4
 
-    iput-boolean v1, p0, Lcom/google/android/material/search/SearchBar;->tintNavigationIcon:Z
+    iput-boolean v4, p0, Lcom/google/android/material/search/SearchBar;->tintNavigationIcon:Z
 
     .line 21
-    sget v1, Lcom/google/android/material/R$styleable;->SearchBar_navigationIconTint:I
+    sget v4, Lcom/google/android/material/R$styleable;->SearchBar_navigationIconTint:I
 
-    invoke-virtual {v0, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {v2, v4}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     move-result v5
 
     if-eqz v5, :cond_0
 
     .line 22
-    invoke-virtual {v0, v1, p1}, Landroid/content/res/TypedArray;->getColor(II)I
+    invoke-virtual {v2, v4, p1}, Landroid/content/res/TypedArray;->getColor(II)I
 
-    move-result v1
+    move-result v4
 
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v1
+    move-result-object v4
 
-    iput-object v1, p0, Lcom/google/android/material/search/SearchBar;->navigationIconTint:Ljava/lang/Integer;
+    iput-object v4, p0, Lcom/google/android/material/search/SearchBar;->navigationIconTint:Ljava/lang/Integer;
 
     .line 23
     :cond_0
-    sget v1, Lcom/google/android/material/R$styleable;->SearchBar_android_textAppearance:I
+    sget v4, Lcom/google/android/material/R$styleable;->SearchBar_android_textAppearance:I
 
-    invoke-virtual {v0, v1, p1}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    invoke-virtual {v2, v4, p1}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
     move-result p1
 
     .line 24
-    sget v1, Lcom/google/android/material/R$styleable;->SearchBar_android_text:I
+    sget v4, Lcom/google/android/material/R$styleable;->SearchBar_android_text:I
 
-    invoke-virtual {v0, v1}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+    invoke-virtual {v2, v4}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v4
 
     .line 25
     sget v5, Lcom/google/android/material/R$styleable;->SearchBar_android_hint:I
 
-    invoke-virtual {v0, v5}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+    invoke-virtual {v2, v5}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
     move-result-object v5
 
     .line 26
-    sget v6, Lcom/google/android/material/R$styleable;->SearchBar_strokeWidth:I
+    sget v7, Lcom/google/android/material/R$styleable;->SearchBar_strokeWidth:I
 
-    const/high16 v9, -0x40800000    # -1.0f
+    const/high16 v11, -0x40800000    # -1.0f
 
-    invoke-virtual {v0, v6, v9}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {v2, v7, v11}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result v6
+    move-result v11
 
     .line 27
-    sget v9, Lcom/google/android/material/R$styleable;->SearchBar_strokeColor:I
+    sget v7, Lcom/google/android/material/R$styleable;->SearchBar_strokeColor:I
 
-    invoke-virtual {v0, v9, v8}, Landroid/content/res/TypedArray;->getColor(II)I
+    invoke-virtual {v2, v7, v6}, Landroid/content/res/TypedArray;->getColor(II)I
 
-    move-result v8
+    move-result v12
 
     .line 28
-    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {v2}, Landroid/content/res/TypedArray;->recycle()V
 
-    if-nez p2, :cond_1
+    if-nez v1, :cond_1
 
     .line 29
     invoke-direct {p0}, Lcom/google/android/material/search/SearchBar;->initNavigationIcon()V
 
     .line 30
     :cond_1
-    invoke-virtual {p0, p3}, Landroid/view/View;->setClickable(Z)V
+    invoke-virtual {p0, v3}, Landroid/view/View;->setClickable(Z)V
 
     .line 31
-    invoke-virtual {p0, p3}, Landroid/view/View;->setFocusable(Z)V
+    invoke-virtual {p0, v3}, Landroid/view/View;->setFocusable(Z)V
 
     .line 32
-    invoke-static {v7}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+    invoke-static {v0}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
-    move-result-object p2
+    move-result-object v0
 
-    sget v0, Lcom/google/android/material/R$layout;->mtrl_search_bar:I
+    sget v1, Lcom/google/android/material/R$layout;->mtrl_search_bar:I
 
-    invoke-virtual {p2, v0, p0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
+    invoke-virtual {v0, v1, p0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
 
     .line 33
-    iput-boolean p3, p0, Lcom/google/android/material/search/SearchBar;->layoutInflated:Z
+    iput-boolean v3, p0, Lcom/google/android/material/search/SearchBar;->layoutInflated:Z
 
     .line 34
-    sget p2, Lcom/google/android/material/R$id;->open_search_bar_text_view:I
+    sget v0, Lcom/google/android/material/R$id;->open_search_bar_text_view:I
 
-    invoke-virtual {p0, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object p2
+    move-result-object v0
 
-    check-cast p2, Landroid/widget/TextView;
+    check-cast v0, Landroid/widget/TextView;
 
-    iput-object p2, p0, Lcom/google/android/material/search/SearchBar;->textView:Landroid/widget/TextView;
+    iput-object v0, p0, Lcom/google/android/material/search/SearchBar;->textView:Landroid/widget/TextView;
 
     .line 35
-    invoke-static {p0, v4}, Landroidx/core/view/ViewCompat;->setElevation(Landroid/view/View;F)V
+    invoke-static {p0, v10}, Landroidx/core/view/ViewCompat;->setElevation(Landroid/view/View;F)V
 
     .line 36
-    invoke-direct {p0, p1, v1, v5}, Lcom/google/android/material/search/SearchBar;->initTextView(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, p1, v4, v5}, Lcom/google/android/material/search/SearchBar;->initTextView(ILjava/lang/String;Ljava/lang/String;)V
 
-    move-object v1, p0
-
-    move v5, v6
-
-    move v6, v8
+    move-object v7, p0
 
     .line 37
-    invoke-direct/range {v1 .. v6}, Lcom/google/android/material/search/SearchBar;->initBackground(Lcom/google/android/material/shape/ShapeAppearanceModel;IFFI)V
+    invoke-direct/range {v7 .. v12}, Lcom/google/android/material/search/SearchBar;->initBackground(Lcom/google/android/material/shape/ShapeAppearanceModel;IFFI)V
 
     .line 38
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p1
 
-    const-string p2, "accessibility"
+    const-string v0, "accessibility"
 
-    invoke-virtual {p1, p2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -428,7 +420,7 @@
 
     if-nez p1, :cond_0
 
-    move p1, p2
+    return p2
 
     :cond_0
     return p1
@@ -721,12 +713,11 @@
 
     invoke-virtual {p1, v0, p3, p0, p5}, Landroid/view/View;->layout(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1, p2, p3, p4, p5}, Landroid/view/View;->layout(IIII)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1081,7 +1072,7 @@
 
     invoke-virtual {v0, v1}, Lcom/google/android/material/appbar/AppBarLayout$LayoutParams;->setScrollFlags(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {v0}, Lcom/google/android/material/appbar/AppBarLayout$LayoutParams;->getScrollFlags()I
@@ -1095,7 +1086,6 @@
     invoke-virtual {v0, p0}, Lcom/google/android/material/appbar/AppBarLayout$LayoutParams;->setScrollFlags(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1144,7 +1134,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const-string/jumbo p0, "title"
@@ -1165,6 +1155,7 @@
 
     if-nez p0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -1472,14 +1463,13 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-static {p0}, Landroidx/core/view/ViewCompat;->getElevation(Landroid/view/View;)F
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 

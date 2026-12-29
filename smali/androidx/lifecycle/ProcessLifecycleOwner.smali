@@ -23,7 +23,7 @@
         "Landroidx/lifecycle/LifecycleOwner;",
         "<init>",
         "()V",
-        "Lkf/A;",
+        "Lnf/x;",
         "activityStarted$lifecycle_process_release",
         "activityStarted",
         "activityResumed$lifecycle_process_release",
@@ -143,11 +143,11 @@
 
     iput-object v0, p0, Landroidx/lifecycle/ProcessLifecycleOwner;->registry:Landroidx/lifecycle/LifecycleRegistry;
 
-    new-instance v0, LA3/k2;
+    new-instance v0, LC/T0;
 
     const/16 v1, 0xd
 
-    invoke-direct {v0, p0, v1}, LA3/k2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/T0;-><init>(Ljava/lang/Object;I)V
 
     iput-object v0, p0, Landroidx/lifecycle/ProcessLifecycleOwner;->delayedPauseRunnable:Ljava/lang/Runnable;
 
@@ -274,7 +274,7 @@
 
     iput-boolean v0, p0, Landroidx/lifecycle/ProcessLifecycleOwner;->pauseSent:Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Landroidx/lifecycle/ProcessLifecycleOwner;->handler:Landroid/os/Handler;
@@ -286,7 +286,6 @@
     invoke-virtual {v0, p0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

@@ -275,7 +275,7 @@
 
     invoke-virtual {p1, p0}, Lcom/google/gson/stream/JsonWriter;->value(Ljava/lang/Number;)Lcom/google/gson/stream/JsonWriter;
 
-    goto/16 :goto_3
+    return-void
 
     .line 7
     :cond_1
@@ -292,7 +292,7 @@
 
     invoke-virtual {p1, p0}, Lcom/google/gson/stream/JsonWriter;->value(Z)Lcom/google/gson/stream/JsonWriter;
 
-    goto/16 :goto_3
+    return-void
 
     .line 9
     :cond_2
@@ -302,7 +302,7 @@
 
     invoke-virtual {p1, p0}, Lcom/google/gson/stream/JsonWriter;->value(Ljava/lang/String;)Lcom/google/gson/stream/JsonWriter;
 
-    goto/16 :goto_3
+    return-void
 
     .line 10
     :cond_3
@@ -346,7 +346,7 @@
     :cond_4
     invoke-virtual {p1}, Lcom/google/gson/stream/JsonWriter;->endArray()Lcom/google/gson/stream/JsonWriter;
 
-    goto :goto_3
+    return-void
 
     .line 15
     :cond_5
@@ -409,7 +409,7 @@
     :cond_6
     invoke-virtual {p1}, Lcom/google/gson/stream/JsonWriter;->endObject()Lcom/google/gson/stream/JsonWriter;
 
-    goto :goto_3
+    return-void
 
     .line 21
     :cond_7
@@ -440,7 +440,6 @@
     :goto_2
     invoke-virtual {p1}, Lcom/google/gson/stream/JsonWriter;->nullValue()Lcom/google/gson/stream/JsonWriter;
 
-    :goto_3
     return-void
 .end method
 

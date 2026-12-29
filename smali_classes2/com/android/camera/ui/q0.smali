@@ -1,61 +1,55 @@
-.class public final Lcom/android/camera/ui/q0;
-.super Landroid/animation/AnimatorListenerAdapter;
+.class public final synthetic Lcom/android/camera/ui/q0;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/ui/StrokeMarqueeTextView;
+.field public final synthetic a:Lcom/android/camera/ui/TextureVideoView;
 
-.field public final synthetic b:Lcom/android/camera/ui/StrokeMarqueeTextView$a;
+.field public final synthetic b:I
+
+.field public final synthetic c:I
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/ui/StrokeMarqueeTextView$a;Lcom/android/camera/ui/StrokeMarqueeTextView;)V
+.method public synthetic constructor <init>(Lcom/android/camera/ui/TextureVideoView;II)V
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera/ui/q0;->b:Lcom/android/camera/ui/StrokeMarqueeTextView$a;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, Lcom/android/camera/ui/q0;->a:Lcom/android/camera/ui/StrokeMarqueeTextView;
+    iput-object p1, p0, Lcom/android/camera/ui/q0;->a:Lcom/android/camera/ui/TextureVideoView;
 
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    iput p2, p0, Lcom/android/camera/ui/q0;->b:I
+
+    iput p3, p0, Lcom/android/camera/ui/q0;->c:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationCancel(Landroid/animation/Animator;)V
-    .locals 1
+.method public final run()V
+    .locals 2
 
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationCancel(Landroid/animation/Animator;)V
+    sget-object v0, Lcom/android/camera/ui/TextureVideoView;->s:Landroid/os/HandlerThread;
 
-    const/4 p1, 0x0
+    iget-object v0, p0, Lcom/android/camera/ui/q0;->a:Lcom/android/camera/ui/TextureVideoView;
 
-    iget-object v0, p0, Lcom/android/camera/ui/q0;->b:Lcom/android/camera/ui/StrokeMarqueeTextView$a;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iput p1, v0, Lcom/android/camera/ui/StrokeMarqueeTextView$a;->h:F
+    iget v1, p0, Lcom/android/camera/ui/q0;->b:I
 
-    iget-object p0, p0, Lcom/android/camera/ui/q0;->a:Lcom/android/camera/ui/StrokeMarqueeTextView;
+    if-lez v1, :cond_0
 
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    iget p0, p0, Lcom/android/camera/ui/q0;->c:I
 
-    const/4 p0, 0x0
+    if-lez p0, :cond_0
 
-    iput-byte p0, v0, Lcom/android/camera/ui/StrokeMarqueeTextView$a;->a:B
+    invoke-virtual {v0, v1, p0}, Lcom/android/camera/ui/TextureVideoView;->h(II)V
 
-    return-void
-.end method
-
-.method public final onAnimationStart(Landroid/animation/Animator;)V
-    .locals 0
-
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationStart(Landroid/animation/Animator;)V
-
-    iget-object p0, p0, Lcom/android/camera/ui/q0;->b:Lcom/android/camera/ui/StrokeMarqueeTextView$a;
-
-    const/4 p1, 0x2
-
-    iput-byte p1, p0, Lcom/android/camera/ui/StrokeMarqueeTextView$a;->a:B
-
+    :cond_0
     return-void
 .end method

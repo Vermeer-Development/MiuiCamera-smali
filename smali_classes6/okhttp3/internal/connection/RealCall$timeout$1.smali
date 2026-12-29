@@ -20,7 +20,7 @@
     d2 = {
         "okhttp3/internal/connection/RealCall$timeout$1",
         "Lokio/AsyncTimeout;",
-        "Lkf/A;",
+        "Lnf/x;",
         "timedOut",
         "()V",
         "okhttp"

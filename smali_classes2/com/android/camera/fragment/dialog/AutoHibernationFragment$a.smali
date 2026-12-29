@@ -50,7 +50,7 @@
 
     move-result v1
 
-    const-string/jumbo v3, "status"
+    const-string v3, "status"
 
     const/4 v4, -0x1
 
@@ -96,7 +96,7 @@
 
     const-string p2, "%"
 
-    invoke-static {p1, p2}, LA/T;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LM4/w;->g(ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

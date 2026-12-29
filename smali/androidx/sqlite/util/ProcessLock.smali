@@ -31,7 +31,7 @@
         "processLock",
         "<init>",
         "(Ljava/lang/String;Ljava/io/File;Z)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "lock",
         "(Z)V",
         "unlock",
@@ -218,7 +218,7 @@
 
     iput-object p1, p0, Landroidx/sqlite/util/ProcessLock;->lockChannel:Ljava/nio/channels/FileChannel;
 
-    goto :goto_2
+    return-void
 
     :cond_1
     new-instance p1, Ljava/io/IOException;
@@ -243,7 +243,6 @@
     invoke-static {p0, v0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :cond_2
-    :goto_2
     return-void
 .end method
 

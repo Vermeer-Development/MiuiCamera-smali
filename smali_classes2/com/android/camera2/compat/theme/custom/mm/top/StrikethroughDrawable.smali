@@ -228,7 +228,7 @@
 
     iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mEndX:F
 
-    invoke-static {v1, v0, p1, v0}, LA/y3;->a(FFFF)F
+    invoke-static {v1, v0, p1, v0}, LA2/l;->c(FFFF)F
 
     move-result v0
 
@@ -238,7 +238,7 @@
 
     iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mEndY:F
 
-    invoke-static {v1, v0, p1, v0}, LA/y3;->a(FFFF)F
+    invoke-static {v1, v0, p1, v0}, LA2/l;->c(FFFF)F
 
     move-result p1
 
@@ -254,7 +254,7 @@
 
 # virtual methods
 .method public drawStrikethrough(Landroid/graphics/Canvas;Landroid/graphics/ColorFilter;)V
-    .locals 7
+    .locals 13
 
     iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mEndX:F
 
@@ -262,15 +262,21 @@
 
     cmpl-float v0, v0, v1
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mEndY:F
 
     cmpl-float v0, v0, v1
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iget v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mStartX:F
 
     iget v3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mStartY:F
@@ -285,23 +291,24 @@
 
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mPaint:Landroid/graphics/Paint;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mPaint:Landroid/graphics/Paint;
 
-    invoke-virtual {v0, p2}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
+    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setColorFilter(Landroid/graphics/ColorFilter;)Landroid/graphics/ColorFilter;
 
-    iget v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mStartX:F
+    iget v8, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mStartX:F
 
-    iget v3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mStartY:F
+    iget v9, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mStartY:F
 
-    iget v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mChangeX:F
+    iget v10, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mChangeX:F
 
-    iget v5, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mChangeY:F
+    iget v11, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mChangeY:F
 
-    iget-object v6, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mPaint:Landroid/graphics/Paint;
+    iget-object v12, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mPaint:Landroid/graphics/Paint;
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    move-object v7, v1
 
-    :cond_1
+    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
     return-void
 .end method
 
@@ -457,11 +464,11 @@
 
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;->mValueAnimator:Landroid/animation/ValueAnimator;
 
-    new-instance v1, Lcom/android/camera/fragment/top/z;
+    new-instance v1, LZ1/a;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2}, Lcom/android/camera/fragment/top/z;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LZ1/a;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 

@@ -132,13 +132,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -157,12 +156,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -379,24 +377,20 @@
 
     if-eqz p0, :cond_6
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_6
     const/4 p0, 0x0
 
-    :goto_3
-    move v0, p0
-
-    goto :goto_5
+    return p0
 
     :cond_7
-    :goto_4
+    :goto_3
     const/4 p0, 0x1
 
-    goto :goto_3
+    return p0
 
     :cond_8
-    :goto_5
     return v0
 .end method
 
@@ -434,11 +428,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

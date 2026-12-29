@@ -265,12 +265,11 @@
 
     invoke-direct {p0, p1}, Landroidx/recyclerview/widget/AdapterHelper;->dispatchAndUpdateViewHolders(Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;)V
 
-    goto :goto_6
+    return-void
 
     :cond_7
     invoke-direct {p0, p1}, Landroidx/recyclerview/widget/AdapterHelper;->postponeAndUpdateViewHolders(Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;)V
 
-    :goto_6
     return-void
 .end method
 
@@ -380,12 +379,11 @@
 
     invoke-direct {p0, p1}, Landroidx/recyclerview/widget/AdapterHelper;->dispatchAndUpdateViewHolders(Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;)V
 
-    goto :goto_3
+    return-void
 
     :cond_6
     invoke-direct {p0, p1}, Landroidx/recyclerview/widget/AdapterHelper;->postponeAndUpdateViewHolders(Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;)V
 
-    :goto_3
     return-void
 .end method
 
@@ -509,7 +507,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "op should be remove or update."
+    const-string/jumbo v1, "op should be remove or update."
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -662,7 +660,7 @@
 
     invoke-interface {p0, v0, p1}, Landroidx/recyclerview/widget/AdapterHelper$Callback;->offsetPositionsForMove(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -694,7 +692,7 @@
 
     invoke-interface {p0, v0, v1, p1}, Landroidx/recyclerview/widget/AdapterHelper$Callback;->markViewHoldersUpdated(IILjava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p0, p0, Landroidx/recyclerview/widget/AdapterHelper;->mCallback:Landroidx/recyclerview/widget/AdapterHelper$Callback;
@@ -705,7 +703,7 @@
 
     invoke-interface {p0, v0, p1}, Landroidx/recyclerview/widget/AdapterHelper$Callback;->offsetPositionsForRemovingLaidOutOrNewView(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object p0, p0, Landroidx/recyclerview/widget/AdapterHelper;->mCallback:Landroidx/recyclerview/widget/AdapterHelper$Callback;
@@ -716,7 +714,6 @@
 
     invoke-interface {p0, v0, p1}, Landroidx/recyclerview/widget/AdapterHelper$Callback;->offsetPositionsForAdd(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1260,12 +1257,12 @@
 
     invoke-interface {p0, p2, v0, p1}, Landroidx/recyclerview/widget/AdapterHelper$Callback;->markViewHoldersUpdated(IILjava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p1, "only remove and update ops can be dispatched in first pass"
+    const-string/jumbo p1, "only remove and update ops can be dispatched in first pass"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -1278,7 +1275,6 @@
 
     invoke-interface {p0, p2, p1}, Landroidx/recyclerview/widget/AdapterHelper$Callback;->offsetPositionsForRemovingInvisible(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1406,12 +1402,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1428,12 +1423,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1458,12 +1452,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1484,7 +1477,7 @@
 
     invoke-direct {p0, p1, p2, p3, p4}, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;-><init>(IIILjava/lang/Object;)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iput p1, p0, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->cmd:I
@@ -1495,7 +1488,6 @@
 
     iput-object p4, p0, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->payload:Ljava/lang/Object;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1535,7 +1527,7 @@
 
     if-ne p0, v1, :cond_1
 
-    move v0, v1
+    return v1
 
     :cond_1
     return v0
@@ -1577,7 +1569,7 @@
 
     if-ne p0, v1, :cond_1
 
-    move v0, v1
+    return v1
 
     :cond_1
     return v0
@@ -1623,7 +1615,7 @@
 
     if-ne p0, v1, :cond_1
 
-    move v0, v1
+    return v1
 
     :cond_1
     return v0
@@ -1676,7 +1668,7 @@
 
     if-ne p0, v1, :cond_1
 
-    move v0, v1
+    return v1
 
     :cond_1
     return v0

@@ -29,7 +29,7 @@
         "rest",
         "(Ljava/lang/String;[Ljava/lang/String;)V",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "onInvalidated",
         "(Ljava/util/Set;)V",
         "[Ljava/lang/String;",
@@ -68,18 +68,18 @@
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    invoke-static {}, LAe/b;->i()Lmf/b;
+    invoke-static {}, LA/b;->k()Lpf/b;
 
     move-result-object v0
 
     .line 3
-    invoke-static {v0, p2}, Llf/r;->D(Ljava/util/Collection;[Ljava/lang/Object;)V
+    invoke-static {v0, p2}, Lof/s;->F(Ljava/util/Collection;[Ljava/lang/Object;)V
 
     .line 4
-    invoke-virtual {v0, p1}, Lmf/b;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p1}, Lpf/b;->add(Ljava/lang/Object;)Z
 
     .line 5
-    invoke-static {v0}, LAe/b;->c(Lmf/b;)Lmf/b;
+    invoke-static {v0}, LA/b;->h(Ljava/util/List;)Lpf/b;
 
     move-result-object p1
 
@@ -88,7 +88,7 @@
     .line 6
     new-array p2, p2, [Ljava/lang/String;
 
-    invoke-virtual {p1, p2}, Lmf/b;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lpf/b;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
     move-result-object p1
 

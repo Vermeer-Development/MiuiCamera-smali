@@ -28,7 +28,7 @@
         "",
         "",
         "tables",
-        "Lkf/A;",
+        "Lnf/x;",
         "onInvalidated",
         "(Ljava/util/Set;)V",
         "Landroidx/room/InvalidationTracker;",
@@ -149,11 +149,10 @@
 
     invoke-virtual {p1, p0}, Landroidx/room/InvalidationTracker;->removeObserver(Landroidx/room/InvalidationTracker$Observer;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {v0, p1}, Landroidx/room/InvalidationTracker$Observer;->onInvalidated(Ljava/util/Set;)V
 
-    :goto_0
     return-void
 .end method

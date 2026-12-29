@@ -64,7 +64,7 @@
 
     const-string v1, "destory effect id: "
 
-    invoke-static {p0, p1, v1, v0}, Landroidx/appcompat/app/h;->n(JLjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1, v1, v0}, LC/g2;->j(JLjava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -105,7 +105,7 @@
 
     const-string v1, "set param for audio track  id: "
 
-    invoke-static {p0, p1, v1, v0}, Landroidx/appcompat/app/h;->n(JLjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1, v1, v0}, LC/g2;->j(JLjava/lang/String;Ljava/lang/String;)V
 
     const/4 v0, 0x0
 
@@ -152,7 +152,7 @@
 
     const-string v6, ", "
 
-    invoke-static {v5, v3, v6}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v3, v6}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -297,7 +297,7 @@
 
     const-string v6, ", "
 
-    invoke-static {v5, v3, v6}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v3, v6}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 

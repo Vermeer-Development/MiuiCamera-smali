@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtCompatible;
 .end annotation
 
@@ -46,7 +43,7 @@
 .end method
 
 .method public static asUnicodeEscaper(Lcom/google/common/escape/Escaper;)Lcom/google/common/escape/UnicodeEscaper;
-    .locals 3
+    .locals 2
 
     invoke-static {p0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -82,26 +79,12 @@
 
     move-result-object p0
 
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
+    const-string v1, "Cannot create a UnicodeEscaper from: "
 
-    move-result v1
-
-    const-string v2, "Cannot create a UnicodeEscaper from: "
-
-    if-eqz v1, :cond_2
-
-    invoke-virtual {v2, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_0
-
-    :cond_2
-    new-instance p0, Ljava/lang/String;
-
-    invoke-direct {p0, v2}, Ljava/lang/String;-><init>(Ljava/lang/String;)V
-
-    :goto_0
     invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     throw v0
@@ -121,8 +104,6 @@
 
 .method public static computeReplacement(Lcom/google/common/escape/CharEscaper;C)Ljava/lang/String;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     invoke-virtual {p0, p1}, Lcom/google/common/escape/CharEscaper;->escape(C)[C
@@ -138,8 +119,6 @@
 
 .method public static computeReplacement(Lcom/google/common/escape/UnicodeEscaper;I)Ljava/lang/String;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 2
     invoke-virtual {p0, p1}, Lcom/google/common/escape/UnicodeEscaper;->escape(I)[C
@@ -163,28 +142,19 @@
 
 .method private static stringOrNull([C)Ljava/lang/String;
     .locals 1
-    .param p0    # [C
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     if-nez p0, :cond_0
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Ljava/lang/String;
 
     invoke-direct {v0, p0}, Ljava/lang/String;-><init>([C)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method private static wrap(Lcom/google/common/escape/CharEscaper;)Lcom/google/common/escape/UnicodeEscaper;

@@ -231,7 +231,7 @@
 
     move-result v10
 
-    sget v11, Lzi/e;->day:I
+    sget v11, LDi/e;->day:I
 
     if-ne v10, v11, :cond_5
 

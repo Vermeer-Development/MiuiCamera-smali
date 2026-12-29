@@ -17,12 +17,12 @@
 
 
 # virtual methods
-.method public getCameraFocusPaintCenterIndicator(Landroid/content/Context;)Li5/m;
+.method public getCameraFocusPaintCenterIndicator(Landroid/content/Context;)Lk5/k;
     .locals 0
 
-    new-instance p0, Li5/m;
+    new-instance p0, Lk5/k;
 
-    invoke-direct {p0, p1}, Lh5/c;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0, p1}, Lj5/c;-><init>(Landroid/content/Context;)V
 
     return-object p0
 .end method
@@ -30,20 +30,20 @@
 .method public getFocusViewOuterRectcolor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060131
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
     return p0
 .end method
 
-.method public setCenterFlag(Li5/m;Z)V
+.method public setCenterFlag(Lk5/k;Z)V
     .locals 0
 
     if-eqz p2, :cond_0
@@ -56,15 +56,15 @@
     const/4 p0, 0x0
 
     :goto_0
-    invoke-virtual {p1, p0}, Li5/m;->o(I)V
+    invoke-virtual {p1, p0}, Lk5/k;->o(I)V
 
     return-void
 .end method
 
-.method public setIndicatorBitmapSun(Li5/m;Landroid/graphics/Bitmap;)V
+.method public setIndicatorBitmapSun(Lk5/k;Landroid/graphics/Bitmap;)V
     .locals 0
 
-    iput-object p2, p1, Li5/m;->I:Landroid/graphics/Bitmap;
+    iput-object p2, p1, Lk5/k;->I:Landroid/graphics/Bitmap;
 
     return-void
 .end method

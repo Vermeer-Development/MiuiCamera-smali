@@ -86,7 +86,7 @@
 
     iput-wide v0, p0, Lcom/faceunity/core/model/prop/humanOutline/HumanOutline;->mLineSize:D
 
-    new-instance p1, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
 
     const/16 v11, 0x8
 
@@ -100,11 +100,9 @@
 
     const-wide/16 v9, 0x0
 
-    move-object v2, p1
-
     invoke-direct/range {v2 .. v12}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDDILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    iput-object p1, p0, Lcom/faceunity/core/model/prop/humanOutline/HumanOutline;->mLineColor:Lcom/faceunity/core/entity/FUColorRGBData;
+    iput-object v2, p0, Lcom/faceunity/core/model/prop/humanOutline/HumanOutline;->mLineColor:Lcom/faceunity/core/entity/FUColorRGBData;
 
     return-void
 .end method

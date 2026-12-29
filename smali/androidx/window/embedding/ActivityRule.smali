@@ -81,7 +81,7 @@
     iput-boolean p2, p0, Landroidx/window/embedding/ActivityRule;->alwaysExpand:Z
 
     .line 4
-    invoke-static {p1}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {p1}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object p1
 
@@ -219,7 +219,7 @@
 
     new-instance p1, Landroidx/window/embedding/ActivityRule;
 
-    invoke-static {v0}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {v0}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object v0
 

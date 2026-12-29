@@ -89,11 +89,9 @@
 .method public createTrackSelections([Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection$Definition;Lcom/google/android/exoplayer2/upstream/BandwidthMeter;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/Timeline;)[Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;
     .locals 0
 
-    new-instance p2, LA/j2;
+    new-instance p2, LAc/r;
 
-    const/4 p3, 0x6
-
-    invoke-direct {p2, p0, p3}, LA/j2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0}, LAc/r;-><init>(Ljava/lang/Object;)V
 
     invoke-static {p1, p2}, Lcom/google/android/exoplayer2/trackselection/TrackSelectionUtil;->createTrackSelectionsForDefinitions([Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection$Definition;Lcom/google/android/exoplayer2/trackselection/TrackSelectionUtil$AdaptiveTrackSelectionFactory;)[Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;
 

@@ -70,7 +70,7 @@
 
 # virtual methods
 .method public onAdLoadError(Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$AdLoadException;Lcom/google/android/exoplayer2/upstream/DataSpec;)V
-    .locals 7
+    .locals 6
 
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$ComponentListener;->stopped:Z
 
@@ -87,7 +87,7 @@
 
     move-result-object p0
 
-    new-instance v6, Lcom/google/android/exoplayer2/source/LoadEventInfo;
+    new-instance v0, Lcom/google/android/exoplayer2/source/LoadEventInfo;
 
     invoke-static {}, Lcom/google/android/exoplayer2/source/LoadEventInfo;->getNewId()J
 
@@ -97,17 +97,15 @@
 
     move-result-wide v4
 
-    move-object v0, v6
-
     move-object v3, p2
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/source/LoadEventInfo;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;J)V
 
     const/4 p2, 0x6
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
-    invoke-virtual {p0, v6, p2, p1, v0}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadError(Lcom/google/android/exoplayer2/source/LoadEventInfo;ILjava/io/IOException;Z)V
+    invoke-virtual {p0, v0, p2, p1, v1}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadError(Lcom/google/android/exoplayer2/source/LoadEventInfo;ILjava/io/IOException;Z)V
 
     return-void
 .end method

@@ -18,7 +18,7 @@
 
 .field public final g:Landroid/graphics/Matrix;
 
-.field public final h:LA/L2;
+.field public final h:LC/o2;
 
 .field public i:I
 
@@ -91,7 +91,7 @@
 
     const/high16 v0, 0x3f800000    # 1.0f
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v0
 
@@ -119,11 +119,11 @@
 
     check-cast p1, Lcom/android/camera/ActivityBase;
 
-    invoke-virtual {p1}, Lcom/android/camera/ActivityBase;->R()LA/L2;
+    invoke-virtual {p1}, Lcom/android/camera/ActivityBase;->S()LC/o2;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera/ui/AfRegionsView;->h:LA/L2;
+    iput-object p1, p0, Lcom/android/camera/ui/AfRegionsView;->h:LC/o2;
 
     return-void
 .end method
@@ -147,19 +147,19 @@
 
     const/high16 v1, 0x3f800000    # 1.0f
 
-    invoke-static {v0, v1}, Lic/f;->d(Ljava/lang/String;F)F
+    invoke-static {v0, v1}, Lkc/f;->d(Ljava/lang/String;F)F
 
     move-result v0
 
     const-string v2, "camera.preview.debug.debugPreviewAreaH"
 
-    invoke-static {v2, v1}, Lic/f;->d(Ljava/lang/String;F)F
+    invoke-static {v2, v1}, Lkc/f;->d(Ljava/lang/String;F)F
 
     move-result v1
 
     iget-object v2, p0, Lcom/android/camera/ui/AfRegionsView;->m:Landroid/graphics/Rect;
 
-    invoke-static {v2, v0, v1}, LFg/y;->d(Landroid/graphics/Rect;FF)Landroid/graphics/Rect;
+    invoke-static {v2, v0, v1}, LR7/b;->e(Landroid/graphics/Rect;FF)Landroid/graphics/Rect;
 
     move-result-object v0
 

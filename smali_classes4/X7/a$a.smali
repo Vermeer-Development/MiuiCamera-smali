@@ -1,9 +1,6 @@
 .class public final LX7/a$a;
-.super Lkotlin/jvm/internal/n;
+.super Ljava/lang/Object;
 .source "SourceFile"
-
-# interfaces
-.implements Lzf/l;
 
 
 # annotations
@@ -13,104 +10,133 @@
 
 .annotation system Ldalvik/annotation/InnerClass;
     accessFlags = 0x19
-    name = null
-.end annotation
-
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
-        "Ljava/lang/Boolean;",
-        "Ljava/lang/String;",
-        ">;"
-    }
+    name = "a"
 .end annotation
 
 
-# static fields
-.field public static final a:LX7/a$a;
+# instance fields
+.field public final a:Ljava/lang/String;
+
+.field public final b:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
 
-    new-instance v0, LX7/a$a;
+    const-string v0, "module"
 
-    const/4 v1, 0x1
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {v0, v1}, Lkotlin/jvm/internal/n;-><init>(I)V
+    const-string v0, "item"
 
-    sput-object v0, LX7/a$a;->a:LX7/a$a;
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LX7/a$a;->a:Ljava/lang/String;
+
+    iput-object p2, p0, LX7/a$a;->b:Ljava/lang/String;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
-    check-cast p1, Ljava/lang/Boolean;
+    const/4 v0, 0x1
 
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+    if-ne p0, p1, :cond_0
 
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    sget-object p0, LX7/a;->d:[B
-
-    invoke-static {p0}, LX7/a$c;->a([B)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_0
+    return v0
 
     :cond_0
-    sget-object p0, Lh8/a;->i:Lkf/n;
+    instance-of v1, p1, LX7/a$a;
 
-    invoke-virtual {p0}, Lkf/n;->getValue()Ljava/lang/Object;
+    const/4 v2, 0x0
 
-    move-result-object p0
+    if-nez v1, :cond_1
 
-    check-cast p0, Ljava/lang/Boolean;
+    return v2
 
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+    :cond_1
+    check-cast p1, LX7/a$a;
+
+    iget-object v1, p1, LX7/a$a;->a:Ljava/lang/String;
+
+    iget-object v3, p0, LX7/a$a;->a:Ljava/lang/String;
+
+    invoke-static {v3, v1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    return v2
+
+    :cond_2
+    iget-object p0, p0, LX7/a$a;->b:Ljava/lang/String;
+
+    iget-object p1, p1, LX7/a$a;->b:Ljava/lang/String;
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p0
 
-    if-eqz p0, :cond_1
+    if-nez p0, :cond_3
 
-    sget-object p0, LX7/a;->f:[B
+    return v2
 
-    invoke-static {p0}, LX7/a$c;->a([B)Ljava/lang/String;
+    :cond_3
+    return v0
+.end method
 
-    move-result-object p0
+.method public final hashCode()I
+    .locals 1
 
-    goto :goto_0
+    iget-object v0, p0, LX7/a$a;->a:Ljava/lang/String;
 
-    :cond_1
-    sget-object p0, LX7/a;->e:[B
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
-    invoke-static {p0}, LX7/a$c;->a([B)Ljava/lang/String;
+    move-result v0
 
-    move-result-object p0
+    mul-int/lit8 v0, v0, 0x1f
 
-    :goto_0
-    sget-object p1, LX7/a;->b:[B
+    iget-object p0, p0, LX7/a$a;->b:Ljava/lang/String;
 
-    invoke-static {p1}, LX7/a$c;->a([B)Ljava/lang/String;
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
 
-    move-result-object p1
+    move-result p0
 
-    sget-object v0, LX7/a;->c:[B
+    add-int/2addr p0, v0
 
-    invoke-static {v0}, LX7/a$c;->a([B)Ljava/lang/String;
+    return p0
+.end method
 
-    move-result-object v0
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
-    invoke-static {p1, p0, v0}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Key(module="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, LX7/a$a;->a:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", item="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, LX7/a$a;->b:Ljava/lang/String;
+
+    const/16 v1, 0x29
+
+    invoke-static {v1, p0, v0}, LAc/N;->c(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

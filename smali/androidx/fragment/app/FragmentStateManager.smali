@@ -566,7 +566,7 @@
 
     iget-object p0, p0, Landroidx/fragment/app/Fragment;->mTargetWho:Ljava/lang/String;
 
-    invoke-static {v1, p0, v3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -875,7 +875,7 @@
 
     const-string v2, " for "
 
-    invoke-static {v1, v0, v2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v0, v2}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -965,7 +965,7 @@
 
     invoke-virtual {v1, p0, v0, v3}, Landroidx/fragment/app/FragmentLifecycleCallbacksDispatcher;->dispatchOnFragmentCreated(Landroidx/fragment/app/Fragment;Landroid/os/Bundle;Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     const/4 p0, 0x1
@@ -974,7 +974,6 @@
 
     invoke-virtual {v1}, Landroidx/fragment/app/Fragment;->restoreChildFragmentState()V
 
-    :goto_1
     return-void
 .end method
 
@@ -1503,7 +1502,7 @@
 
     iput v3, p0, Landroidx/fragment/app/Fragment;->mState:I
 
-    goto/16 :goto_4
+    return-void
 
     :cond_5
     :goto_1
@@ -1653,7 +1652,6 @@
 
     invoke-virtual {v0, p0}, Landroidx/fragment/app/FragmentStore;->makeInactive(Landroidx/fragment/app/FragmentStateManager;)V
 
-    :goto_4
     return-void
 .end method
 
@@ -2547,7 +2545,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-virtual {v0, p1}, Landroid/os/Bundle;->setClassLoader(Ljava/lang/ClassLoader;)V
@@ -2662,6 +2660,7 @@
     iput-boolean p1, p0, Landroidx/fragment/app/Fragment;->mDeferStart:Z
 
     :cond_4
+    :goto_1
     return-void
 
     :catch_0
@@ -3026,7 +3025,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/4 v0, 0x2
@@ -3108,6 +3107,7 @@
     iput-object v0, p0, Landroidx/fragment/app/Fragment;->mSavedViewRegistryState:Landroid/os/Bundle;
 
     :cond_3
+    :goto_0
     return-void
 .end method
 

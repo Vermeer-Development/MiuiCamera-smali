@@ -95,7 +95,7 @@
 
     iget-object v3, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$4;->this$0:Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;
 
-    invoke-virtual {v3, v1, v2}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->getParallelTaskData(J)Laa/o;
+    invoke-virtual {v3, v1, v2}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->getParallelTaskData(J)Lca/n;
 
     move-result-object v3
 
@@ -109,7 +109,7 @@
 
     invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v6, v3, Laa/o;->c:I
+    iget v6, v3, Lca/n;->c:I
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -121,11 +121,11 @@
 
     invoke-static {v4, v5, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {v3, p2, p1}, Laa/o;->a(I[B)V
+    invoke-virtual {v3, p2, p1}, Lca/n;->a(I[B)V
 
     const-string p2, "JPEG"
 
-    invoke-virtual {v3, p2}, Laa/o;->g(Ljava/lang/String;)Z
+    invoke-virtual {v3, p2}, Lca/n;->g(Ljava/lang/String;)Z
 
     move-result p2
 
@@ -139,7 +139,7 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     iget-object p2, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$4;->this$0:Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;
@@ -177,7 +177,7 @@
 
     monitor-exit p2
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p0
@@ -191,7 +191,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$4;->this$0:Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;
 
-    iget-object p2, v3, Laa/o;->K:Landroid/media/Image;
+    iget-object p2, v3, Lca/n;->K:Landroid/media/Image;
 
     const-string v0, "tuning"
 
@@ -217,9 +217,9 @@
 
     const-string p0, "JPEG"
 
-    invoke-static {v3, p0}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->notifyFinish(Laa/o;Ljava/lang/String;)V
+    invoke-static {v3, p0}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->notifyFinish(Lca/n;Ljava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :goto_0
     :try_start_1
@@ -234,7 +234,7 @@
 
     const-string p1, "onJpegAvailable: null task data. timestamp="
 
-    invoke-static {v1, v2, p1}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, p1}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -242,7 +242,6 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method
 

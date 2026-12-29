@@ -49,15 +49,11 @@
 .method public constructor <init>(JLcom/google/android/exoplayer2/upstream/DataSpec;J)V
     .locals 12
 
-    move-object v3, p3
-
     .line 1
-    iget-object v4, v3, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
+    iget-object v4, p3, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
 
     .line 2
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object v5
+    sget-object v5, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     const-wide/16 v8, 0x0
 
@@ -66,6 +62,8 @@
     move-object v0, p0
 
     move-wide v1, p1
+
+    move-object v3, p3
 
     move-wide/from16 v6, p4
 

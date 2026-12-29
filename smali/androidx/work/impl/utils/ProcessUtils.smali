@@ -109,7 +109,7 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
@@ -123,6 +123,5 @@
 
     move-result p0
 
-    :goto_1
     return p0
 .end method

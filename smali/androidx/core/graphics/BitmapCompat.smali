@@ -23,7 +23,7 @@
 .end method
 
 .method public static createScaledBitmap(Landroid/graphics/Bitmap;IILandroid/graphics/Rect;Z)Landroid/graphics/Bitmap;
-    .locals 20
+    .locals 19
     .param p0    # Landroid/graphics/Bitmap;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -49,7 +49,7 @@
 
     if-eqz v3, :cond_1
 
-    invoke-virtual/range {p3 .. p3}, Landroid/graphics/Rect;->isEmpty()Z
+    invoke-virtual {v3}, Landroid/graphics/Rect;->isEmpty()Z
 
     move-result v4
 
@@ -61,7 +61,7 @@
 
     iget v4, v3, Landroid/graphics/Rect;->right:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/Bitmap;->getWidth()I
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v5
 
@@ -73,7 +73,7 @@
 
     iget v4, v3, Landroid/graphics/Rect;->bottom:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/Bitmap;->getHeight()I
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getHeight()I
 
     move-result v5
 
@@ -92,34 +92,34 @@
 
     :cond_1
     :goto_0
-    invoke-static/range {p0 .. p0}, Landroidx/core/graphics/BitmapCompat$Api27Impl;->copyBitmapIfHardware(Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Landroidx/core/graphics/BitmapCompat$Api27Impl;->copyBitmapIfHardware(Landroid/graphics/Bitmap;)Landroid/graphics/Bitmap;
 
     move-result-object v4
 
     if-eqz v3, :cond_2
 
-    invoke-virtual/range {p3 .. p3}, Landroid/graphics/Rect;->width()I
+    invoke-virtual {v3}, Landroid/graphics/Rect;->width()I
 
     move-result v5
 
     goto :goto_1
 
     :cond_2
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/Bitmap;->getWidth()I
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v5
 
     :goto_1
     if-eqz v3, :cond_3
 
-    invoke-virtual/range {p3 .. p3}, Landroid/graphics/Rect;->height()I
+    invoke-virtual {v3}, Landroid/graphics/Rect;->height()I
 
     move-result v6
 
     goto :goto_2
 
     :cond_3
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/Bitmap;->getHeight()I
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getHeight()I
 
     move-result v6
 
@@ -162,19 +162,19 @@
 
     if-nez v3, :cond_7
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/Bitmap;->getWidth()I
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v12
 
     if-ne v1, v12, :cond_7
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/Bitmap;->getHeight()I
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getHeight()I
 
     move-result v12
 
     if-ne v2, v12, :cond_7
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/Bitmap;->isMutable()Z
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->isMutable()Z
 
     move-result v1
 
@@ -182,7 +182,7 @@
 
     if-ne v0, v4, :cond_6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/Bitmap;->getConfig()Landroid/graphics/Bitmap$Config;
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getConfig()Landroid/graphics/Bitmap$Config;
 
     move-result-object v1
 
@@ -321,7 +321,7 @@
     :goto_8
     if-eqz p4, :cond_d
 
-    invoke-static/range {p0 .. p0}, Landroidx/core/graphics/BitmapCompat$Api27Impl;->isAlreadyF16AndLinear(Landroid/graphics/Bitmap;)Z
+    invoke-static {v0}, Landroidx/core/graphics/BitmapCompat$Api27Impl;->isAlreadyF16AndLinear(Landroid/graphics/Bitmap;)Z
 
     move-result v9
 
@@ -371,17 +371,17 @@
 
     invoke-virtual {v10, v4, v13, v3, v12}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
 
+    move-object v3, v9
+
+    move-object v9, v4
+
+    move-object v4, v3
+
     move v13, v11
 
     const/4 v3, 0x0
 
     const/4 v10, 0x0
-
-    move-object/from16 v19, v9
-
-    move-object v9, v4
-
-    move-object/from16 v4, v19
 
     goto :goto_b
 
@@ -456,28 +456,28 @@
 
     move-result v11
 
-    move-object/from16 v17, v4
+    move/from16 v17, v10
 
     invoke-static {v6, v2, v15, v8}, Landroidx/core/graphics/BitmapCompat;->sizeAtStep(IIII)I
 
-    move-result v4
+    move-result v10
 
-    move-object/from16 v18, v12
+    move/from16 v18, v13
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    invoke-virtual {v3, v12, v12, v11, v4}, Landroid/graphics/Rect;->set(IIII)V
+    invoke-virtual {v3, v13, v13, v11, v10}, Landroid/graphics/Rect;->set(IIII)V
 
-    if-nez v10, :cond_15
+    if-nez v17, :cond_15
 
     if-nez v15, :cond_15
 
-    const/4 v4, 0x1
+    const/4 v10, 0x1
 
     goto :goto_10
 
     :cond_15
-    move v4, v12
+    move v10, v13
 
     :goto_10
     if-eqz v9, :cond_16
@@ -499,12 +499,12 @@
     goto :goto_11
 
     :cond_16
-    move v11, v12
+    move v11, v13
 
     :goto_11
-    if-eqz v9, :cond_19
+    if-eqz v9, :cond_18
 
-    if-eq v9, v0, :cond_19
+    if-eq v9, v0, :cond_18
 
     if-eqz p4, :cond_17
 
@@ -512,91 +512,85 @@
 
     move-result v16
 
-    if-eqz v16, :cond_19
+    if-eqz v16, :cond_18
 
     :cond_17
-    if-eqz v4, :cond_18
+    if-eqz v10, :cond_1d
 
-    if-eqz v11, :cond_19
+    if-eqz v11, :cond_18
 
-    if-eqz v13, :cond_18
-
-    goto :goto_12
+    if-eqz v18, :cond_1d
 
     :cond_18
-    move-object v4, v9
+    if-eq v9, v0, :cond_19
 
-    goto :goto_16
-
-    :cond_19
-    :goto_12
-    if-eq v9, v0, :cond_1a
-
-    if-eqz v9, :cond_1a
+    if-eqz v9, :cond_19
 
     invoke-virtual {v9}, Landroid/graphics/Bitmap;->recycle()V
 
+    :cond_19
+    if-lez v17, :cond_1a
+
+    move/from16 v9, v18
+
+    goto :goto_12
+
     :cond_1a
-    if-lez v10, :cond_1b
+    move/from16 v9, v17
 
-    move v9, v13
-
-    goto :goto_13
-
-    :cond_1b
-    move v9, v10
-
-    :goto_13
+    :goto_12
     invoke-static {v5, v1, v9, v7}, Landroidx/core/graphics/BitmapCompat;->sizeAtStep(IIII)I
 
     move-result v9
 
-    if-lez v15, :cond_1c
+    if-lez v15, :cond_1b
 
-    move v11, v13
+    move/from16 v11, v18
 
-    goto :goto_14
+    goto :goto_13
 
-    :cond_1c
+    :cond_1b
     move v11, v15
 
-    :goto_14
+    :goto_13
     invoke-static {v6, v2, v11, v8}, Landroidx/core/graphics/BitmapCompat;->sizeAtStep(IIII)I
 
     move-result v11
 
-    if-eqz p4, :cond_1d
+    if-eqz p4, :cond_1c
 
-    if-nez v4, :cond_1d
+    if-nez v10, :cond_1c
 
-    const/4 v4, 0x1
+    const/4 v10, 0x1
 
-    goto :goto_15
+    goto :goto_14
+
+    :cond_1c
+    move v10, v13
+
+    :goto_14
+    invoke-static {v9, v11, v0, v10}, Landroidx/core/graphics/BitmapCompat$Api27Impl;->createBitmapWithSourceColorspace(IILandroid/graphics/Bitmap;Z)Landroid/graphics/Bitmap;
+
+    move-result-object v9
 
     :cond_1d
-    move v4, v12
+    new-instance v10, Landroid/graphics/Canvas;
 
-    :goto_15
-    invoke-static {v9, v11, v0, v4}, Landroidx/core/graphics/BitmapCompat$Api27Impl;->createBitmapWithSourceColorspace(IILandroid/graphics/Bitmap;Z)Landroid/graphics/Bitmap;
+    invoke-direct {v10, v9}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
 
-    move-result-object v4
-
-    :goto_16
-    new-instance v9, Landroid/graphics/Canvas;
-
-    invoke-direct {v9, v4}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
-
-    move-object/from16 v12, v17
-
-    move-object/from16 v11, v18
-
-    invoke-virtual {v9, v12, v14, v3, v11}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+    invoke-virtual {v10, v4, v14, v3, v12}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
 
     invoke-virtual {v14, v3}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
 
-    move-object v9, v12
+    move-object v10, v9
 
-    move-object v12, v11
+    move-object v9, v4
+
+    move-object v4, v10
+
+    move/from16 v10, v17
+
+    move/from16 v13, v18
 
     const/4 v11, 0x1
 

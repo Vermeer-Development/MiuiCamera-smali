@@ -30,7 +30,7 @@
         "(Landroidx/window/layout/SidecarAdapter;Landroidx/window/sidecar/SidecarInterface$SidecarCallback;)V",
         "Landroidx/window/sidecar/SidecarDeviceState;",
         "newDeviceState",
-        "Lkf/A;",
+        "Lnf/x;",
         "onDeviceStateChanged",
         "(Landroidx/window/sidecar/SidecarDeviceState;)V",
         "Landroid/os/IBinder;",
@@ -161,7 +161,7 @@
 
     invoke-interface {p0, p1}, Landroidx/window/sidecar/SidecarInterface$SidecarCallback;->onDeviceStateChanged(Landroidx/window/sidecar/SidecarDeviceState;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 

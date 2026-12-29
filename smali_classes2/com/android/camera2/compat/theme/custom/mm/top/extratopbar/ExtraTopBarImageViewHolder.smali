@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public updateView(Lr2/g;)V
+.method public updateView(Lt2/f;)V
     .locals 5
 
     iget-object p0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
@@ -29,11 +29,11 @@
 
     if-eqz p1, :cond_3
 
-    iget v1, p1, Lr2/g;->a:I
+    iget v1, p1, Lt2/f;->a:I
 
-    iget-boolean v2, p1, Lr2/g;->n:Z
+    iget-boolean v2, p1, Lt2/f;->n:Z
 
-    iget-boolean v3, p1, Lr2/g;->h:Z
+    iget-boolean v3, p1, Lt2/f;->h:Z
 
     if-eqz v3, :cond_0
 
@@ -44,16 +44,16 @@
     goto :goto_0
 
     :cond_0
-    sget-object v3, LY/d;->c:LY/d;
+    sget-object v3, La0/d;->c:La0/d;
 
     const v4, 0x7f060ab5
 
-    invoke-virtual {v3, v4, v2}, LY/d;->a(IZ)I
+    invoke-virtual {v3, v4, v2}, La0/d;->a(IZ)I
 
     move-result v3
 
     :goto_0
-    invoke-static {v3, v2}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v3, v2}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v2
 
@@ -61,7 +61,7 @@
 
     invoke-virtual {p0, v1}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
 
-    iget v1, p1, Lr2/g;->f:I
+    iget v1, p1, Lt2/f;->f:I
 
     if-lez v1, :cond_1
 
@@ -76,20 +76,20 @@
     invoke-virtual {p0, v1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
     :cond_1
-    iget p1, p1, Lr2/g;->j:I
+    iget p1, p1, Lt2/f;->j:I
 
     if-nez p1, :cond_2
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     const/16 p1, 0x8
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-virtual {p0}, Landroid/widget/ImageView;->clearColorFilter()V
@@ -99,6 +99,5 @@
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
     :cond_4
-    :goto_1
     return-void
 .end method

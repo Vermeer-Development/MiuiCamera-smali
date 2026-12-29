@@ -729,7 +729,7 @@
     :goto_0
     monitor-exit p1
 
-    goto :goto_2
+    return-object p0
 
     :goto_1
     monitor-exit p1
@@ -739,7 +739,6 @@
     throw p0
 
     :cond_1
-    :goto_2
     return-object p0
 
     :pswitch_3
@@ -752,7 +751,7 @@
 
     const-string p1, "number_"
 
-    const-string p2, "options_"
+    const-string/jumbo p2, "options_"
 
     const-class p3, Landroidx/datastore/preferences/protobuf/Option;
 
@@ -783,8 +782,6 @@
     invoke-direct {p0}, Landroidx/datastore/preferences/protobuf/EnumValue;-><init>()V
 
     return-object p0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x1

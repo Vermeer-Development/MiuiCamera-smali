@@ -19,7 +19,7 @@
 .end method
 
 .method public static doRevertVideoSync(Ljava/lang/String;Ljava/lang/String;)Z
-    .locals 23
+    .locals 21
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "WrongConstant"
@@ -158,9 +158,11 @@
     move-wide/from16 v19, v9
 
     :cond_0
-    sub-long v13, v19, v9
+    move-wide/from16 p0, v11
 
-    iput-wide v13, v4, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
+    sub-long v11, v19, v9
+
+    iput-wide v11, v4, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
 
     invoke-virtual {v3, v5, v0}, Landroid/media/MediaExtractor;->readSampleData(Ljava/nio/ByteBuffer;I)I
 
@@ -183,13 +185,13 @@
     :cond_1
     invoke-virtual {v7, v8, v5, v4}, Landroid/media/MediaMuxer;->writeSampleData(ILjava/nio/ByteBuffer;Landroid/media/MediaCodec$BufferInfo;)V
 
-    sub-long v13, v9, v11
+    sub-long v11, v9, p0
 
-    cmp-long v6, v13, v15
+    cmp-long v6, v11, v15
 
     if-lez v6, :cond_2
 
-    invoke-virtual {v3, v13, v14, v0}, Landroid/media/MediaExtractor;->seekTo(JI)V
+    invoke-virtual {v3, v11, v12, v0}, Landroid/media/MediaExtractor;->seekTo(JI)V
 
     goto :goto_1
 
@@ -206,15 +208,15 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    move-wide/from16 v17, v13
+    move-wide/from16 v17, v15
 
-    const-wide/16 v13, -0x1
+    move-wide v15, v9
 
-    move-wide/from16 v21, v9
+    move-wide/from16 v9, v17
 
-    move-wide v9, v15
+    move-wide/from16 v17, v11
 
-    move-wide/from16 v15, v21
+    move-wide/from16 v11, p0
 
     goto :goto_0
 
@@ -230,7 +232,7 @@
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v1, v2, v3}, LA/l2;->b(JLjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v2, v3}, LC/T1;->g(JLjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -266,9 +268,7 @@
     :catchall_2
     move-exception v0
 
-    move-object v2, v0
-
-    invoke-virtual {v1, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+    invoke-virtual {v1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
     :goto_4
     throw v1
@@ -306,7 +306,7 @@
 
     if-eqz v2, :cond_1
 
-    return v1
+    goto :goto_1
 
     :cond_0
     const-string v3, "video/"
@@ -317,6 +317,7 @@
 
     if-eqz v2, :cond_1
 
+    :goto_1
     return v1
 
     :cond_1

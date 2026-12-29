@@ -41,7 +41,7 @@
 
     iget-object p0, p0, Lcom/android/camera/ActivityBase$a;->a:Lcom/android/camera/ActivityBase;
 
-    iget-object p1, p0, Lcom/android/camera/ActivityBase;->o0:Lcom/android/camera/ui/CardImageView;
+    iget-object p1, p0, Lcom/android/camera/ActivityBase;->n0:Lcom/android/camera/ui/CardImageView;
 
     invoke-virtual {p1}, Landroid/widget/ImageView;->getDrawable()Landroid/graphics/drawable/Drawable;
 
@@ -65,11 +65,11 @@
     move-object p1, v1
 
     :goto_0
-    iget-object v0, p0, Lcom/android/camera/ActivityBase;->o0:Lcom/android/camera/ui/CardImageView;
+    iget-object v0, p0, Lcom/android/camera/ActivityBase;->n0:Lcom/android/camera/ui/CardImageView;
 
     invoke-virtual {v0, v1}, Landroidx/appcompat/widget/AppCompatImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
 
-    iget-object p0, p0, Lcom/android/camera/ActivityBase;->o0:Lcom/android/camera/ui/CardImageView;
+    iget-object p0, p0, Lcom/android/camera/ActivityBase;->n0:Lcom/android/camera/ui/CardImageView;
 
     const/16 v0, 0x8
 

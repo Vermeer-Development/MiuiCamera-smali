@@ -89,7 +89,7 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     check-cast p2, Lcom/google/android/exoplayer2/video/spherical/SphericalGLSurfaceView;
@@ -102,7 +102,7 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImpl$FrameMetadataListener;->internalCameraMotionListener:Lcom/google/android/exoplayer2/video/spherical/CameraMotionListener;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p2}, Lcom/google/android/exoplayer2/video/spherical/SphericalGLSurfaceView;->getVideoFrameMetadataListener()Lcom/google/android/exoplayer2/video/VideoFrameMetadataListener;
@@ -117,21 +117,20 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlayerImpl$FrameMetadataListener;->internalCameraMotionListener:Lcom/google/android/exoplayer2/video/spherical/CameraMotionListener;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     check-cast p2, Lcom/google/android/exoplayer2/video/spherical/CameraMotionListener;
 
     iput-object p2, p0, Lcom/google/android/exoplayer2/ExoPlayerImpl$FrameMetadataListener;->cameraMotionListener:Lcom/google/android/exoplayer2/video/spherical/CameraMotionListener;
 
-    goto :goto_0
+    return-void
 
     :cond_3
     check-cast p2, Lcom/google/android/exoplayer2/video/VideoFrameMetadataListener;
 
     iput-object p2, p0, Lcom/google/android/exoplayer2/ExoPlayerImpl$FrameMetadataListener;->videoFrameMetadataListener:Lcom/google/android/exoplayer2/video/VideoFrameMetadataListener;
 
-    :goto_0
     return-void
 .end method
 
@@ -176,7 +175,7 @@
 .end method
 
 .method public onVideoFrameAboutToBeRendered(JJLcom/google/android/exoplayer2/Format;Landroid/media/MediaFormat;)V
-    .locals 8
+    .locals 7
     .param p6    # Landroid/media/MediaFormat;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -197,19 +196,11 @@
     invoke-interface/range {v0 .. v6}, Lcom/google/android/exoplayer2/video/VideoFrameMetadataListener;->onVideoFrameAboutToBeRendered(JJLcom/google/android/exoplayer2/Format;Landroid/media/MediaFormat;)V
 
     :cond_0
-    iget-object v1, p0, Lcom/google/android/exoplayer2/ExoPlayerImpl$FrameMetadataListener;->videoFrameMetadataListener:Lcom/google/android/exoplayer2/video/VideoFrameMetadataListener;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/ExoPlayerImpl$FrameMetadataListener;->videoFrameMetadataListener:Lcom/google/android/exoplayer2/video/VideoFrameMetadataListener;
 
-    if-eqz v1, :cond_1
+    if-eqz p0, :cond_1
 
-    move-wide v2, p1
-
-    move-wide v4, p3
-
-    move-object v6, p5
-
-    move-object v7, p6
-
-    invoke-interface/range {v1 .. v7}, Lcom/google/android/exoplayer2/video/VideoFrameMetadataListener;->onVideoFrameAboutToBeRendered(JJLcom/google/android/exoplayer2/Format;Landroid/media/MediaFormat;)V
+    invoke-interface/range {p0 .. p6}, Lcom/google/android/exoplayer2/video/VideoFrameMetadataListener;->onVideoFrameAboutToBeRendered(JJLcom/google/android/exoplayer2/Format;Landroid/media/MediaFormat;)V
 
     :cond_1
     return-void

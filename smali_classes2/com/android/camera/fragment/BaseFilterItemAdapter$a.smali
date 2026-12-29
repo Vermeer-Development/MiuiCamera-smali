@@ -79,11 +79,11 @@
 
     move-result-object p3
 
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result p4
 
-    const v0, 0x7f0808b4
+    const v0, 0x7f0808b8
 
     iget-object p0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$a;->a:Landroid/widget/ImageView;
 
@@ -94,11 +94,11 @@
     goto :goto_0
 
     :cond_0
-    sget-boolean p4, Ls0/e;->n:Z
+    sget-boolean p4, Lu0/d;->n:Z
 
     if-eqz p4, :cond_1
 
-    invoke-static {}, Ls0/b;->R()Z
+    invoke-static {}, Lu0/b;->R()Z
 
     move-result p4
 

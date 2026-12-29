@@ -2,33 +2,14 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/window/OnBackInvokedCallback;
-
-
-# instance fields
-.field public final synthetic a:Landroidx/appcompat/app/AppCompatDelegateImpl;
-
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/appcompat/app/AppCompatDelegateImpl;)V
-    .locals 0
+.method public static bridge synthetic a(Landroid/window/OnBackInvokedDispatcher;Landroidx/appcompat/app/g;)V
+    .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const v0, 0xf4240
 
-    iput-object p1, p0, Landroidx/appcompat/app/f;->a:Landroidx/appcompat/app/AppCompatDelegateImpl;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onBackInvoked()V
-    .locals 0
-
-    iget-object p0, p0, Landroidx/appcompat/app/f;->a:Landroidx/appcompat/app/AppCompatDelegateImpl;
-
-    invoke-virtual {p0}, Landroidx/appcompat/app/AppCompatDelegateImpl;->onBackPressed()Z
+    invoke-interface {p0, v0, p1}, Landroid/window/OnBackInvokedDispatcher;->registerOnBackInvokedCallback(ILandroid/window/OnBackInvokedCallback;)V
 
     return-void
 .end method

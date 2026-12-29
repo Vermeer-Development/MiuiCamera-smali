@@ -3,44 +3,60 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Ljava/util/concurrent/Callable;
 
 
 # instance fields
-.field public final synthetic a:Landroidx/work/impl/WorkDatabase;
+.field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/String;
-
-.field public final synthetic c:Landroidx/work/impl/WorkManagerImpl;
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/work/impl/WorkDatabase;Ljava/lang/String;Landroidx/work/impl/WorkManagerImpl;)V
+.method public synthetic constructor <init>(Ljava/lang/Object;I)V
     .locals 0
 
+    iput p2, p0, Landroidx/work/impl/utils/d;->a:I
+
+    iput-object p1, p0, Landroidx/work/impl/utils/d;->b:Ljava/lang/Object;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Landroidx/work/impl/utils/d;->a:Landroidx/work/impl/WorkDatabase;
-
-    iput-object p2, p0, Landroidx/work/impl/utils/d;->b:Ljava/lang/String;
-
-    iput-object p3, p0, Landroidx/work/impl/utils/d;->c:Landroidx/work/impl/WorkManagerImpl;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final call()Ljava/lang/Object;
+    .locals 1
 
-    iget-object v0, p0, Landroidx/work/impl/utils/d;->a:Landroidx/work/impl/WorkDatabase;
+    iget v0, p0, Landroidx/work/impl/utils/d;->a:I
 
-    iget-object v1, p0, Landroidx/work/impl/utils/d;->b:Ljava/lang/String;
+    iget-object p0, p0, Landroidx/work/impl/utils/d;->b:Ljava/lang/Object;
 
-    iget-object p0, p0, Landroidx/work/impl/utils/d;->c:Landroidx/work/impl/WorkManagerImpl;
+    packed-switch v0, :pswitch_data_0
 
-    invoke-static {v0, v1, p0}, Landroidx/work/impl/utils/CancelWorkRunnable$forTag$1;->a(Landroidx/work/impl/WorkDatabase;Ljava/lang/String;Landroidx/work/impl/WorkManagerImpl;)V
+    check-cast p0, Lcom/android/camera/module/VideoModule;
 
-    return-void
+    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->xj(Lcom/android/camera/module/VideoModule;)Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_0
+    check-cast p0, Landroidx/work/impl/utils/IdGenerator;
+
+    invoke-static {p0}, Landroidx/work/impl/utils/IdGenerator;->b(Landroidx/work/impl/utils/IdGenerator;)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

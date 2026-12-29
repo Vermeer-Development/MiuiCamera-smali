@@ -92,6 +92,18 @@
     const/4 v0, 0x0
 
     :goto_0
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move-object v3, p2
+
+    move-object v5, p3
+
+    move-object v6, p4
+
+    move-wide v7, p5
+
     move v4, v0
 
     goto :goto_1
@@ -105,18 +117,6 @@
     goto :goto_0
 
     :goto_1
-    move-object v1, p0
-
-    move-object v2, p1
-
-    move-object v3, p2
-
-    move-object v5, p3
-
-    move-object v6, p4
-
-    move-wide v7, p5
-
     invoke-direct/range {v1 .. v8}, Lcom/google/zxing/Result;-><init>(Ljava/lang/String;[BI[Lcom/google/zxing/ResultPoint;Lcom/google/zxing/BarcodeFormat;J)V
 
     return-void
@@ -133,7 +133,7 @@
 
     iput-object p1, p0, Lcom/google/zxing/Result;->resultPoints:[Lcom/google/zxing/ResultPoint;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-eqz p1, :cond_1
@@ -165,7 +165,6 @@
     iput-object v1, p0, Lcom/google/zxing/Result;->resultPoints:[Lcom/google/zxing/ResultPoint;
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -254,13 +253,12 @@
 
     iput-object p1, p0, Lcom/google/zxing/Result;->resultMetadata:Ljava/util/Map;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {v0, p1}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

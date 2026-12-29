@@ -286,46 +286,47 @@
 .end method
 
 .method public write([BII)V
-    .locals 11
+    .locals 9
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_0
 
-    if-ltz p2, :cond_1
+    if-ltz p2, :cond_0
 
-    if-ltz p3, :cond_1
+    if-ltz p3, :cond_0
 
     .line 5
     array-length v0, p1
 
     sub-int/2addr v0, p3
 
-    if-lt v0, p2, :cond_1
+    if-lt v0, p2, :cond_0
 
     iget-wide v0, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStream$UnsafeDirectNioEncoder;->limit:J
 
-    int-to-long v9, p3
+    int-to-long v7, p3
 
-    sub-long/2addr v0, v9
+    sub-long/2addr v0, v7
 
     iget-wide v5, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStream$UnsafeDirectNioEncoder;->position:J
 
     cmp-long v0, v0, v5
 
-    if-gez v0, :cond_0
+    if-gez v0, :cond_1
+
+    :cond_0
+    move-object v2, p1
 
     goto :goto_0
 
-    :cond_0
+    :cond_1
     int-to-long v3, p2
 
     move-object v2, p1
-
-    move-wide v7, v9
 
     .line 6
     invoke-static/range {v2 .. v8}, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->copyMemory([BJJJ)V
@@ -333,15 +334,14 @@
     .line 7
     iget-wide p1, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStream$UnsafeDirectNioEncoder;->position:J
 
-    add-long/2addr p1, v9
+    add-long/2addr p1, v7
 
     iput-wide p1, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStream$UnsafeDirectNioEncoder;->position:J
 
     return-void
 
-    :cond_1
     :goto_0
-    if-nez p1, :cond_2
+    if-nez v2, :cond_2
 
     .line 8
     new-instance p0, Ljava/lang/NullPointerException;
@@ -639,14 +639,13 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$UnsafeDirectNioEncoder;->writeUInt32NoTag(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     int-to-long v0, p1
 
     invoke-virtual {p0, v0, v1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$UnsafeDirectNioEncoder;->writeUInt64NoTag(J)V
 
-    :goto_0
     return-void
 .end method
 
@@ -819,7 +818,7 @@
 
     invoke-virtual {p0, v0, v1, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$UnsafeDirectNioEncoder;->write([BII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Ljava/nio/ByteBuffer;->duplicate()Ljava/nio/ByteBuffer;
@@ -830,7 +829,6 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$UnsafeDirectNioEncoder;->write(Ljava/nio/ByteBuffer;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -943,22 +941,12 @@
 
     iput-wide v4, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStream$UnsafeDirectNioEncoder;->position:J
 
-    goto :goto_3
+    return-void
 
     :catch_0
-    move-exception p0
-
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :catch_2
     move-exception v2
 
-    goto :goto_2
+    goto :goto_0
 
     :cond_0
     invoke-static {p1}, Landroidx/datastore/preferences/protobuf/Utf8;->encodedLength(Ljava/lang/String;)I
@@ -983,34 +971,37 @@
 
     iput-wide v3, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStream$UnsafeDirectNioEncoder;->position:J
     :try_end_0
-    .catch Landroidx/datastore/preferences/protobuf/Utf8$UnpairedSurrogateException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Landroidx/datastore/preferences/protobuf/Utf8$UnpairedSurrogateException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_1
 
-    goto :goto_3
+    return-void
+
+    :catch_1
+    move-exception p0
+
+    new-instance p1, Landroidx/datastore/preferences/protobuf/CodedOutputStream$OutOfSpaceException;
+
+    invoke-direct {p1, p0}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$OutOfSpaceException;-><init>(Ljava/lang/Throwable;)V
+
+    throw p1
+
+    :catch_2
+    move-exception p0
+
+    new-instance p1, Landroidx/datastore/preferences/protobuf/CodedOutputStream$OutOfSpaceException;
+
+    invoke-direct {p1, p0}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$OutOfSpaceException;-><init>(Ljava/lang/Throwable;)V
+
+    throw p1
 
     :goto_0
-    new-instance p1, Landroidx/datastore/preferences/protobuf/CodedOutputStream$OutOfSpaceException;
-
-    invoke-direct {p1, p0}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$OutOfSpaceException;-><init>(Ljava/lang/Throwable;)V
-
-    throw p1
-
-    :goto_1
-    new-instance p1, Landroidx/datastore/preferences/protobuf/CodedOutputStream$OutOfSpaceException;
-
-    invoke-direct {p1, p0}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$OutOfSpaceException;-><init>(Ljava/lang/Throwable;)V
-
-    throw p1
-
-    :goto_2
     iput-wide v0, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStream$UnsafeDirectNioEncoder;->position:J
 
     invoke-direct {p0, v0, v1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$UnsafeDirectNioEncoder;->repositionBuffer(J)V
 
     invoke-virtual {p0, p1, v2}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->inefficientWriteStringNoTag(Ljava/lang/String;Landroidx/datastore/preferences/protobuf/Utf8$UnpairedSurrogateException;)V
 
-    :goto_3
     return-void
 .end method
 

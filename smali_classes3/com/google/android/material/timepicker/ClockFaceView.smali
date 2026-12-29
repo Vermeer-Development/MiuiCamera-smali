@@ -496,35 +496,35 @@
     return-object p0
 
     :cond_0
-    new-instance p2, Landroid/graphics/RadialGradient;
+    new-instance v0, Landroid/graphics/RadialGradient;
 
     invoke-virtual {p1}, Landroid/graphics/RectF;->centerX()F
 
-    move-result v0
+    move-result p2
 
     iget-object v1, p0, Lcom/google/android/material/timepicker/ClockFaceView;->scratch:Landroid/graphics/RectF;
 
     iget v1, v1, Landroid/graphics/RectF;->left:F
 
-    sub-float v1, v0, v1
+    sub-float v1, p2, v1
 
     invoke-virtual {p1}, Landroid/graphics/RectF;->centerY()F
 
-    move-result v0
+    move-result p2
 
     iget-object v2, p0, Lcom/google/android/material/timepicker/ClockFaceView;->scratch:Landroid/graphics/RectF;
 
     iget v2, v2, Landroid/graphics/RectF;->top:F
 
-    sub-float v2, v0, v2
+    sub-float v2, p2, v2
 
     invoke-virtual {p1}, Landroid/graphics/RectF;->width()F
 
     move-result p1
 
-    const/high16 v0, 0x3f000000    # 0.5f
+    const/high16 p2, 0x3f000000    # 0.5f
 
-    mul-float v3, p1, v0
+    mul-float v3, p1, p2
 
     iget-object v4, p0, Lcom/google/android/material/timepicker/ClockFaceView;->gradientColors:[I
 
@@ -532,11 +532,9 @@
 
     sget-object v6, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
 
-    move-object v0, p2
-
     invoke-direct/range {v0 .. v6}, Landroid/graphics/RadialGradient;-><init>(FFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    return-object p2
+    return-object v0
 .end method
 
 .method private getSelectedTextView(Landroid/graphics/RectF;)Landroid/widget/TextView;

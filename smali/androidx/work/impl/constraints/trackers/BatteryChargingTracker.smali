@@ -38,7 +38,7 @@
         "(Landroid/content/Intent;)Z",
         "readSystemState",
         "()Ljava/lang/Boolean;",
-        "Lkf/A;",
+        "Lnf/x;",
         "onBroadcastReceive",
         "(Landroid/content/Intent;)V",
         "Landroid/content/IntentFilter;",
@@ -98,13 +98,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -141,7 +140,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-static {}, Landroidx/work/Logger;->get()Landroidx/work/Logger;
@@ -184,7 +183,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/work/impl/constraints/trackers/ConstraintTracker;->setState(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :sswitch_1
     const-string v0, "android.os.action.CHARGING"
@@ -202,7 +201,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/work/impl/constraints/trackers/ConstraintTracker;->setState(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :sswitch_2
     const-string v0, "android.os.action.DISCHARGING"
@@ -220,7 +219,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/work/impl/constraints/trackers/ConstraintTracker;->setState(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :sswitch_3
     const-string v0, "android.intent.action.ACTION_POWER_DISCONNECTED"
@@ -231,14 +230,14 @@
 
     if-nez p1, :cond_4
 
-    goto :goto_0
+    :goto_0
+    return-void
 
     :cond_4
     sget-object p1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
     invoke-virtual {p0, p1}, Landroidx/work/impl/constraints/trackers/ConstraintTracker;->setState(Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 
     nop

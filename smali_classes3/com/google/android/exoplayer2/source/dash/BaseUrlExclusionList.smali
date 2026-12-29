@@ -246,7 +246,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;->serviceLocation:Ljava/lang/String;
@@ -255,10 +255,9 @@
 
     invoke-virtual {p0, p1}, Ljava/lang/String;->compareTo(Ljava/lang/String;)I
 
-    move-result v0
+    move-result p0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public static getPriorityCount(Ljava/util/List;)I
@@ -628,7 +627,9 @@
     :cond_0
     new-instance v0, Lcom/google/android/exoplayer2/source/dash/a;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lcom/google/android/exoplayer2/source/dash/a;-><init>(I)V
 
     invoke-static {p1, v0}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
 
@@ -721,11 +722,13 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/dash/BaseUrlExclusionList;->selectWeighted(Ljava/util/List;)Lcom/google/android/exoplayer2/source/dash/manifest/BaseUrl;
 
-    move-result-object v2
+    move-result-object p1
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/dash/BaseUrlExclusionList;->selectionsTaken:Ljava/util/Map;
 
-    invoke-interface {p0, v0, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, v0, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-object p1
 
     :cond_3
     return-object v2

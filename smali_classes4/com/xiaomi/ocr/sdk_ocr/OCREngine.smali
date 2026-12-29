@@ -54,7 +54,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception v1
@@ -69,7 +69,6 @@
 
     invoke-static {v2, v1, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -224,9 +223,9 @@
 
     invoke-static {p0, p1, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    monitor-exit v0
 
     return-object p0
 
@@ -316,9 +315,9 @@
 
     invoke-static {p0, p1, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    monitor-exit v0
 
     return-object p0
 
@@ -456,43 +455,47 @@
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeLock:Ljava/lang/Object;
+    iget-object v1, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeLock:Ljava/lang/Object;
 
-    monitor-enter v0
+    monitor-enter v1
 
     :try_start_0
-    iget-wide v1, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
+    iget-wide v2, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
 
-    const-wide/16 v3, 0x0
+    const-wide/16 v4, 0x0
 
-    cmp-long v1, v1, v3
+    cmp-long v0, v2, v4
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
-    iget-object v1, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mCacheDir:Ljava/lang/String;
+    iget-object v0, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mCacheDir:Ljava/lang/String;
 
     iget-object v2, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mLibDir:Ljava/lang/String;
 
-    invoke-direct {p0, v1, v2}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->nativeInit(Ljava/lang/String;Ljava/lang/String;)J
+    invoke-direct {p0, v0, v2}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->nativeInit(Ljava/lang/String;Ljava/lang/String;)J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    iput-wide v1, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
+    iput-wide v2, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
+
+    :cond_0
+    move-wide v5, v4
 
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
-    :cond_0
     :goto_0
-    iget-wide v5, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
+    iget-wide v3, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
 
-    cmp-long v1, v5, v3
+    cmp-long v0, v3, v5
 
-    if-nez v1, :cond_1
+    if-nez v0, :cond_1
 
     const-string p0, "OCREngine"
 
@@ -504,35 +507,31 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    monitor-exit v1
 
     return-object p0
 
     :cond_1
     const/4 v7, 0x1
 
-    move-object v1, p0
+    move-object v2, p0
 
-    move-wide v2, v5
+    move-object v5, p1
 
-    move-object v4, p1
+    move-object v6, p2
 
-    move-object v5, p2
-
-    move v6, v7
-
-    invoke-direct/range {v1 .. v6}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->nativeOCRRecognizeBitmap(JLandroid/graphics/Bitmap;[Lcom/xiaomi/ocr/sdk_ocr/OCRData$Location;Z)Lcom/xiaomi/ocr/sdk_ocr/OCRData$OCRResult;
+    invoke-direct/range {v2 .. v7}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->nativeOCRRecognizeBitmap(JLandroid/graphics/Bitmap;[Lcom/xiaomi/ocr/sdk_ocr/OCRData$Location;Z)Lcom/xiaomi/ocr/sdk_ocr/OCRData$OCRResult;
 
     move-result-object p0
 
-    monitor-exit v0
+    monitor-exit v1
 
     return-object p0
 
     :goto_1
-    monitor-exit v0
+    monitor-exit v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -684,43 +683,47 @@
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeLock:Ljava/lang/Object;
+    iget-object v1, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeLock:Ljava/lang/Object;
 
-    monitor-enter v0
+    monitor-enter v1
 
     :try_start_0
-    iget-wide v1, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
+    iget-wide v2, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
 
-    const-wide/16 v3, 0x0
+    const-wide/16 v4, 0x0
 
-    cmp-long v1, v1, v3
+    cmp-long v0, v2, v4
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
-    iget-object v1, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mCacheDir:Ljava/lang/String;
+    iget-object v0, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mCacheDir:Ljava/lang/String;
 
     iget-object v2, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mLibDir:Ljava/lang/String;
 
-    invoke-direct {p0, v1, v2}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->nativeInit(Ljava/lang/String;Ljava/lang/String;)J
+    invoke-direct {p0, v0, v2}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->nativeInit(Ljava/lang/String;Ljava/lang/String;)J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    iput-wide v1, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
+    iput-wide v2, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
+
+    :cond_0
+    move-wide v5, v4
 
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
-    :cond_0
     :goto_0
-    iget-wide v5, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
+    iget-wide v3, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
 
-    cmp-long v1, v5, v3
+    cmp-long v0, v3, v5
 
-    if-nez v1, :cond_1
+    if-nez v0, :cond_1
 
     const-string p0, "OCREngine"
 
@@ -732,35 +735,31 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    monitor-exit v1
 
     return-object p0
 
     :cond_1
     const/4 v7, 0x0
 
-    move-object v1, p0
+    move-object v2, p0
 
-    move-wide v2, v5
+    move-object v5, p1
 
-    move-object v4, p1
+    move-object v6, p2
 
-    move-object v5, p2
-
-    move v6, v7
-
-    invoke-direct/range {v1 .. v6}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->nativeOCRRecognizeBitmap(JLandroid/graphics/Bitmap;[Lcom/xiaomi/ocr/sdk_ocr/OCRData$Location;Z)Lcom/xiaomi/ocr/sdk_ocr/OCRData$OCRResult;
+    invoke-direct/range {v2 .. v7}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->nativeOCRRecognizeBitmap(JLandroid/graphics/Bitmap;[Lcom/xiaomi/ocr/sdk_ocr/OCRData$Location;Z)Lcom/xiaomi/ocr/sdk_ocr/OCRData$OCRResult;
 
     move-result-object p0
 
-    monitor-exit v0
+    monitor-exit v1
 
     return-object p0
 
     :goto_1
-    monitor-exit v0
+    monitor-exit v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -811,9 +810,9 @@
 
     invoke-static {p0, v1, v2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    monitor-exit v0
 
     return-object p0
 
@@ -930,11 +929,11 @@
 
     const-string v2, ", init time:"
 
-    invoke-static {p2, p1, v2}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p1, v2}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
-    invoke-static {v0, v1, p1}, LA/l2;->b(JLjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v1, p1}, LC/T1;->g(JLjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -993,12 +992,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1068,7 +1066,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v1, v2}, LA/l2;->b(JLjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v1, v2}, LC/T1;->g(JLjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1099,7 +1097,7 @@
 .end method
 
 .method public setOCRRegionDetectImage(Landroid/media/Image;Lcom/xiaomi/ocr/sdk_ocr/OCRData$RotateFlags;)V
-    .locals 1
+    .locals 5
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/lang/IllegalStateException;
@@ -1108,17 +1106,49 @@
 
     sget-boolean v0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->sIsLoadSuccess:Z
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
+    iget-object v0, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeLock:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget-wide v1, p0, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->mNativeObj:J
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v1, v1, v3
+
+    if-nez v1, :cond_0
+
+    monitor-exit v0
+
+    return-void
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_0
+
+    :cond_0
     invoke-virtual {p2}, Ljava/lang/Enum;->ordinal()I
 
     move-result p2
 
     invoke-direct {p0, p1, p2}, Lcom/xiaomi/ocr/sdk_ocr/OCREngine;->nativeOCRRegionDetectSetInput(Landroid/media/Image;I)V
 
+    monitor-exit v0
+
     return-void
 
-    :cond_0
+    :goto_0
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p0
+
+    :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
 
     const-string p1, "ocr so load failed"

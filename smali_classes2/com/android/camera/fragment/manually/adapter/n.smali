@@ -39,11 +39,11 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Loc/c;->a()V
+    invoke-virtual {p0}, Lqc/c;->a()V
 
     :cond_0
     return-void

@@ -46,7 +46,7 @@
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_2
 
     :try_start_1
-    invoke-static {v4}, LY8/c;->i(Ljava/io/RandomAccessFile;)[[Ljava/security/cert/X509Certificate;
+    invoke-static {v4}, La9/d;->i(Ljava/io/RandomAccessFile;)[[Ljava/security/cert/X509Certificate;
 
     move-result-object v5
 
@@ -144,7 +144,7 @@
     return v3
 
     :cond_4
-    invoke-static {v1, p0, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

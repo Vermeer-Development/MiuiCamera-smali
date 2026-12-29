@@ -36,7 +36,65 @@
 
     packed-switch p0, :pswitch_data_0
 
-    check-cast v0, Lcom/android/camera/ui/D0;
+    check-cast v0, Lv2/d;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Float;
+
+    invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
+
+    move-result p0
+
+    iget-object p1, v0, Lv2/d;->w:Lcom/airbnb/lottie/LottieAnimationView;
+
+    const/high16 v0, 0x437f0000    # 255.0f
+
+    mul-float/2addr p0, v0
+
+    float-to-int p0, p0
+
+    invoke-virtual {p1, p0}, Landroid/widget/ImageView;->setImageAlpha(I)V
+
+    return-void
+
+    :pswitch_0
+    check-cast v0, Lk5/c;
+
+    iget-object p0, v0, Lk5/f;->d:Lk5/n;
+
+    iget v1, p0, Lj5/c;->e:I
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->cancel()V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Lj5/c;->e(I)V
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+
+    :goto_0
+    return-void
+
+    :pswitch_1
+    check-cast v0, Lcom/android/camera/ui/C0;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -48,26 +106,24 @@
 
     iget p0, p0, Landroid/graphics/PointF;->x:F
 
-    iget p1, v0, Lcom/android/camera/ui/D0;->o:I
+    iget p1, v0, Lcom/android/camera/ui/C0;->o:I
 
     int-to-float p1, p1
 
-    mul-float/2addr p0, p1
-
     const v1, 0x3fa66666    # 1.3f
 
-    mul-float/2addr p0, v1
+    invoke-static {p0, p1, v1, p1}, LC/s2;->a(FFFF)F
 
-    add-float/2addr p0, p1
+    move-result p0
 
     float-to-int p0, p0
 
-    invoke-virtual {v0, p0}, Lcom/android/camera/ui/D0;->c(I)V
+    invoke-virtual {v0, p0}, Lcom/android/camera/ui/C0;->c(I)V
 
     return-void
 
-    :pswitch_0
-    sget p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->r0:I
+    :pswitch_2
+    sget p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->q0:I
 
     check-cast v0, Lcom/android/camera/ui/HorizontalScopeZoomView;
 
@@ -89,10 +145,10 @@
 
     return-void
 
-    nop
-
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

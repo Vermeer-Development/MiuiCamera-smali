@@ -34,7 +34,7 @@
 .method public final a(D)V
     .locals 6
 
-    invoke-static {}, LV3/o0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
@@ -42,11 +42,11 @@
 
     move-result-object p1
 
-    check-cast p1, LV3/o0;
+    check-cast p1, LX3/o0;
 
     const/4 p2, 0x1
 
-    invoke-interface {p1, p2}, LV3/o0;->wh(Z)Z
+    invoke-interface {p1, p2}, LX3/o0;->xh(Z)Z
 
     move-result p1
 
@@ -54,9 +54,9 @@
 
     iget-object p0, p0, Lcom/android/camera/module/CloneModule$b;->a:Lcom/android/camera/module/CloneModule;
 
-    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {p1}, Ls3/f;->isPaused()Z
+    invoke-interface {p1}, Lu3/g;->isPaused()Z
 
     move-result p1
 
@@ -66,13 +66,13 @@
 
     move-result-wide v0
 
-    invoke-static {p0}, Lcom/android/camera/module/CloneModule;->Ha(Lcom/android/camera/module/CloneModule;)J
+    invoke-static {p0}, Lcom/android/camera/module/CloneModule;->Na(Lcom/android/camera/module/CloneModule;)J
 
     move-result-wide v2
 
     const-wide/16 v4, 0xbb8
 
-    invoke-static/range {v0 .. v5}, LE2/w;->m(JJJ)Z
+    invoke-static/range {v0 .. v5}, LH7/a;->l(JJJ)Z
 
     move-result p1
 
@@ -82,21 +82,21 @@
 
     if-nez p1, :cond_0
 
-    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p1}, Ls3/j;->Y()LF3/t;
+    invoke-interface {p1}, Lu3/k;->Z()LH3/r;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p1}, Ls3/j;->Y()LF3/t;
+    invoke-interface {p1}, Lu3/k;->Z()LH3/r;
 
     move-result-object p1
 
-    invoke-interface {p1}, LF3/t;->B0()Z
+    invoke-interface {p1}, LH3/r;->B0()Z
 
     move-result p1
 
@@ -108,13 +108,13 @@
 
     if-nez p1, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {p0}, Lu3/k;->Z()LH3/r;
 
     move-result-object p0
 
-    invoke-interface {p0}, LF3/t;->p0()Z
+    invoke-interface {p0}, LH3/r;->q0()Z
 
     :cond_0
     return-void
@@ -125,17 +125,17 @@
 
     iget-object p0, p0, Lcom/android/camera/module/CloneModule$b;->a:Lcom/android/camera/module/CloneModule;
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {v0}, Ls3/f;->D()Z
+    invoke-interface {v0}, Lu3/g;->D()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Ls3/j;->q()I
+    invoke-interface {p0}, Lu3/k;->p()I
 
     move-result p0
 
@@ -143,11 +143,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

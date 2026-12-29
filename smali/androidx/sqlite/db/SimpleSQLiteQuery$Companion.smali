@@ -27,7 +27,7 @@
         "",
         "index",
         "arg",
-        "Lkf/A;",
+        "Lnf/x;",
         "bind",
         "(Landroidx/sqlite/db/SupportSQLiteProgram;ILjava/lang/Object;)V",
         "",
@@ -72,7 +72,7 @@
     .line 4
     invoke-interface {p1, p2}, Landroidx/sqlite/db/SupportSQLiteProgram;->bindNull(I)V
 
-    goto/16 :goto_1
+    return-void
 
     .line 5
     :cond_0
@@ -85,7 +85,7 @@
 
     invoke-interface {p1, p2, p3}, Landroidx/sqlite/db/SupportSQLiteProgram;->bindBlob(I[B)V
 
-    goto/16 :goto_1
+    return-void
 
     .line 7
     :cond_1
@@ -104,7 +104,7 @@
 
     invoke-interface {p1, p2, v0, v1}, Landroidx/sqlite/db/SupportSQLiteProgram;->bindDouble(ID)V
 
-    goto/16 :goto_1
+    return-void
 
     .line 9
     :cond_2
@@ -121,7 +121,7 @@
 
     invoke-interface {p1, p2, v0, v1}, Landroidx/sqlite/db/SupportSQLiteProgram;->bindDouble(ID)V
 
-    goto :goto_1
+    return-void
 
     .line 11
     :cond_3
@@ -138,7 +138,7 @@
 
     invoke-interface {p1, p2, v0, v1}, Landroidx/sqlite/db/SupportSQLiteProgram;->bindLong(IJ)V
 
-    goto :goto_1
+    return-void
 
     .line 13
     :cond_4
@@ -157,7 +157,7 @@
 
     invoke-interface {p1, p2, v0, v1}, Landroidx/sqlite/db/SupportSQLiteProgram;->bindLong(IJ)V
 
-    goto :goto_1
+    return-void
 
     .line 15
     :cond_5
@@ -176,7 +176,7 @@
 
     invoke-interface {p1, p2, v0, v1}, Landroidx/sqlite/db/SupportSQLiteProgram;->bindLong(IJ)V
 
-    goto :goto_1
+    return-void
 
     .line 17
     :cond_6
@@ -195,7 +195,7 @@
 
     invoke-interface {p1, p2, v0, v1}, Landroidx/sqlite/db/SupportSQLiteProgram;->bindLong(IJ)V
 
-    goto :goto_1
+    return-void
 
     .line 19
     :cond_7
@@ -208,7 +208,7 @@
 
     invoke-interface {p1, p2, p3}, Landroidx/sqlite/db/SupportSQLiteProgram;->bindString(ILjava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     .line 21
     :cond_8
@@ -235,7 +235,6 @@
     :goto_0
     invoke-interface {p1, p2, v0, v1}, Landroidx/sqlite/db/SupportSQLiteProgram;->bindLong(IJ)V
 
-    :goto_1
     return-void
 
     .line 23
@@ -282,7 +281,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_1
 
     .line 1
     :cond_0
@@ -304,5 +303,6 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method

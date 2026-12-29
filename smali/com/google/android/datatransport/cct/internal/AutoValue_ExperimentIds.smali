@@ -66,7 +66,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_3
 
     check-cast p1, Lcom/google/android/datatransport/cct/internal/ExperimentIds;
 
@@ -118,15 +118,9 @@
 
     if-eqz p0, :cond_3
 
-    goto :goto_2
-
-    :cond_3
-    move v0, v2
-
-    :goto_2
     return v0
 
-    :cond_4
+    :cond_3
     return v2
 .end method
 

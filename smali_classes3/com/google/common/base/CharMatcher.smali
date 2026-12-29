@@ -235,17 +235,14 @@
 
     check-cast p0, Lcom/google/common/base/CharMatcher;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Lcom/google/common/base/CharMatcher$ForPredicate;
 
     invoke-direct {v0, p0}, Lcom/google/common/base/CharMatcher$ForPredicate;-><init>(Lcom/google/common/base/Predicate;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public static inRange(CC)Lcom/google/common/base/CharMatcher;
@@ -303,6 +300,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     const/16 v0, 0x3ff
 
     if-gt p0, v0, :cond_0
@@ -313,12 +313,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -407,6 +406,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     if-eqz p0, :cond_3
 
     const/4 v0, 0x0
@@ -433,7 +435,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p0, Lcom/google/common/base/CharMatcher$BitSetMatcher;
@@ -442,7 +444,6 @@
 
     invoke-direct {p0, p1, p2, v0}, Lcom/google/common/base/CharMatcher$BitSetMatcher;-><init>(Ljava/util/BitSet;Ljava/lang/String;Lcom/google/common/base/CharMatcher$1;)V
 
-    :goto_0
     return-object p0
 
     :cond_1
@@ -637,9 +638,9 @@
 
     move-result v4
 
-    if-eqz v4, :cond_2
+    if-eqz v4, :cond_1
 
-    if-ne v2, p2, :cond_1
+    if-ne v2, p2, :cond_2
 
     add-int/lit8 v2, v3, -0x1
 
@@ -655,14 +656,17 @@
 
     move-result v2
 
-    if-nez v2, :cond_1
+    if-nez v2, :cond_2
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
 
+    :cond_1
+    move v4, p2
+
     goto :goto_1
 
-    :cond_1
+    :cond_2
     new-instance v5, Ljava/lang/StringBuilder;
 
     invoke-direct {v5, v3}, Ljava/lang/StringBuilder;-><init>(I)V
@@ -687,9 +691,10 @@
 
     return-object p0
 
-    :cond_2
     :goto_1
     add-int/lit8 v1, v1, 0x1
+
+    move p2, v4
 
     goto :goto_0
 
@@ -887,12 +892,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -929,6 +933,9 @@
 .method public precomputedInternal()Lcom/google/common/base/CharMatcher;
     .locals 6
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     new-instance v0, Ljava/util/BitSet;
@@ -978,29 +985,16 @@
 
     const/16 v4, 0x9
 
-    invoke-static {v4, v2, v1}, LA/T;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v2, v1}, LM4/w;->f(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
     goto :goto_0
 
     :cond_1
-    invoke-virtual {v4}, Ljava/lang/String;->length()I
-
-    move-result v2
-
-    if-eqz v2, :cond_2
-
     invoke-virtual {v1, v4}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
-
-    goto :goto_0
-
-    :cond_2
-    new-instance v2, Ljava/lang/String;
-
-    invoke-direct {v2, v1}, Ljava/lang/String;-><init>(Ljava/lang/String;)V
 
     :goto_0
     new-instance v4, Lcom/google/common/base/CharMatcher$1;
@@ -1210,7 +1204,7 @@
 
     const/16 v8, 0x10
 
-    invoke-static {v4, v6, v7, v8}, LA/A2;->c(IIII)I
+    invoke-static {v4, v6, v7, v8}, LQ1/w;->a(IIII)I
 
     move-result v6
 
@@ -1260,6 +1254,9 @@
 .method public setBits(Ljava/util/BitSet;)V
     .locals 2
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const v0, 0xffff
@@ -1355,7 +1352,7 @@
 
     move-result-object p0
 
-    goto :goto_2
+    return-object p0
 
     :cond_2
     add-int/lit8 v6, v0, 0x1
@@ -1378,7 +1375,6 @@
 
     move-result-object p0
 
-    :goto_2
     return-object p0
 .end method
 

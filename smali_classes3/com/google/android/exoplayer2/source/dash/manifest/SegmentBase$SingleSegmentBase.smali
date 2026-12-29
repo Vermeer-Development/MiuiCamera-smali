@@ -64,7 +64,7 @@
 
 # virtual methods
 .method public getIndex()Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
-    .locals 7
+    .locals 6
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -78,21 +78,16 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    new-instance v6, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
+    new-instance v0, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
 
     const/4 v1, 0x0
 
     iget-wide v2, p0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$SingleSegmentBase;->indexStart:J
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;-><init>(Ljava/lang/String;JJ)V
 
-    move-object p0, v6
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method

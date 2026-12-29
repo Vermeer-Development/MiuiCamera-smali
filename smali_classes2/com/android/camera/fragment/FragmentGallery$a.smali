@@ -40,7 +40,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/FragmentGallery$a;->a:Lcom/android/camera/fragment/FragmentGallery;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/FragmentGallery;->Wc(Lcom/android/camera/fragment/FragmentGallery;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/fragment/FragmentGallery;->id(Lcom/android/camera/fragment/FragmentGallery;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -54,7 +54,7 @@
 
     const-string v2, ", newState: "
 
-    invoke-static {v0, v1, p2, v2}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p2, v2}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -72,7 +72,7 @@
 
     if-ne p2, p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentGallery;->me()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentGallery;->qe()V
 
     :cond_0
     iput p2, p0, Lcom/android/camera/fragment/FragmentGallery;->j:I

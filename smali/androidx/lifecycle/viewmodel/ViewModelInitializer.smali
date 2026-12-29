@@ -28,13 +28,13 @@
         "Landroidx/lifecycle/viewmodel/CreationExtras;",
         "initializer",
         "<init>",
-        "(Ljava/lang/Class;Lzf/l;)V",
+        "(Ljava/lang/Class;LCf/l;)V",
         "Ljava/lang/Class;",
         "getClazz$lifecycle_viewmodel_release",
         "()Ljava/lang/Class;",
-        "Lzf/l;",
+        "LCf/l;",
         "getInitializer$lifecycle_viewmodel_release",
-        "()Lzf/l;",
+        "()LCf/l;",
         "lifecycle-viewmodel_release"
     }
     k = 0x1
@@ -57,10 +57,10 @@
     .end annotation
 .end field
 
-.field private final initializer:Lzf/l;
+.field private final initializer:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             "TT;>;"
         }
@@ -69,14 +69,14 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Class;Lzf/l;)V
+.method public constructor <init>(Ljava/lang/Class;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Class<",
             "TT;>;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             "+TT;>;)V"
@@ -95,7 +95,7 @@
 
     iput-object p1, p0, Landroidx/lifecycle/viewmodel/ViewModelInitializer;->clazz:Ljava/lang/Class;
 
-    iput-object p2, p0, Landroidx/lifecycle/viewmodel/ViewModelInitializer;->initializer:Lzf/l;
+    iput-object p2, p0, Landroidx/lifecycle/viewmodel/ViewModelInitializer;->initializer:LCf/l;
 
     return-void
 .end method
@@ -117,18 +117,18 @@
     return-object p0
 .end method
 
-.method public final getInitializer$lifecycle_viewmodel_release()Lzf/l;
+.method public final getInitializer$lifecycle_viewmodel_release()LCf/l;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lzf/l<",
+            "LCf/l<",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             "TT;>;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/lifecycle/viewmodel/ViewModelInitializer;->initializer:Lzf/l;
+    iget-object p0, p0, Landroidx/lifecycle/viewmodel/ViewModelInitializer;->initializer:LCf/l;
 
     return-object p0
 .end method

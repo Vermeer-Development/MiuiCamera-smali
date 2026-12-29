@@ -69,23 +69,22 @@
 
     if-nez p0, :cond_1
 
-    goto :goto_1
+    return-object v0
 
     :cond_1
-    new-instance v0, Landroid/service/media/MediaBrowserService$BrowserRoot;
+    new-instance p1, Landroid/service/media/MediaBrowserService$BrowserRoot;
 
     invoke-static {p0}, Landroidx/media/MediaBrowserServiceCompat$BrowserRoot;->access$000(Landroidx/media/MediaBrowserServiceCompat$BrowserRoot;)Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p2
 
     invoke-static {p0}, Landroidx/media/MediaBrowserServiceCompat$BrowserRoot;->access$100(Landroidx/media/MediaBrowserServiceCompat$BrowserRoot;)Landroid/os/Bundle;
 
     move-result-object p0
 
-    invoke-direct {v0, p1, p0}, Landroid/service/media/MediaBrowserService$BrowserRoot;-><init>(Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-direct {p1, p2, p0}, Landroid/service/media/MediaBrowserService$BrowserRoot;-><init>(Ljava/lang/String;Landroid/os/Bundle;)V
 
-    :goto_1
-    return-object v0
+    return-object p1
 .end method
 
 .method public onLoadChildren(Ljava/lang/String;Landroid/service/media/MediaBrowserService$Result;)V

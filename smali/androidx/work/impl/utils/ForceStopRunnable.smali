@@ -260,7 +260,7 @@
     :catchall_0
     move-exception v0
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_0
     move v6, v4
@@ -314,17 +314,20 @@
 
     invoke-virtual {p0}, Landroidx/room/RoomDatabase;->endTransaction()V
 
-    if-nez v6, :cond_2
+    if-nez v6, :cond_3
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_2
+
+    goto :goto_2
 
     :cond_2
-    move v4, v5
-
-    :cond_3
     return v4
 
+    :cond_3
     :goto_2
+    return v5
+
+    :goto_3
     invoke-virtual {p0}, Landroidx/room/RoomDatabase;->endTransaction()V
 
     throw v0
@@ -369,7 +372,7 @@
 
     invoke-virtual {p0, v0}, Landroidx/work/impl/utils/PreferenceUtils;->setNeedsReschedule(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroidx/work/impl/utils/ForceStopRunnable;->isForceStopped()Z
@@ -410,7 +413,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroidx/work/impl/utils/PreferenceUtils;->setLastForceStopEventMillis(J)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-eqz v0, :cond_2
@@ -446,7 +449,6 @@
     invoke-static {v0, v1, p0}, Landroidx/work/impl/Schedulers;->schedule(Landroidx/work/Configuration;Landroidx/work/impl/WorkDatabase;Ljava/util/List;)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -513,7 +515,7 @@
 
     check-cast v1, Landroid/app/ActivityManager;
 
-    invoke-static {v1}, Landroidx/core/view/F;->c(Landroid/app/ActivityManager;)Ljava/util/List;
+    invoke-static {v1}, LC/k0;->c(Landroid/app/ActivityManager;)Ljava/util/List;
 
     move-result-object v1
 
@@ -544,11 +546,11 @@
 
     move-result-object v5
 
-    invoke-static {v5}, Landroidx/core/view/G;->b(Ljava/lang/Object;)Landroid/app/ApplicationExitInfo;
+    invoke-static {v5}, Landroidx/core/view/y;->a(Ljava/lang/Object;)Landroid/app/ApplicationExitInfo;
 
     move-result-object v5
 
-    invoke-static {v5}, Landroidx/core/view/r;->b(Landroid/app/ApplicationExitInfo;)I
+    invoke-static {v5}, LH0/i;->a(Landroid/app/ApplicationExitInfo;)I
 
     move-result v6
 
@@ -556,7 +558,7 @@
 
     if-ne v6, v7, :cond_2
 
-    invoke-static {v5}, LA/U3;->b(Landroid/app/ApplicationExitInfo;)J
+    invoke-static {v5}, Landroidx/core/view/z;->a(Landroid/app/ApplicationExitInfo;)J
 
     move-result-wide v5
 

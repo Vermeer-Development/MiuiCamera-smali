@@ -16,7 +16,7 @@
         "",
         "Landroidx/work/impl/model/Preference;",
         "preference",
-        "Lkf/A;",
+        "Lnf/x;",
         "insertPreference",
         "(Landroidx/work/impl/model/Preference;)V",
         "",

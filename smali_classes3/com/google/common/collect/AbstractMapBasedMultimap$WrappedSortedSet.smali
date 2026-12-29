@@ -37,10 +37,6 @@
         .annotation runtime Lcom/google/common/collect/ParametricNullness;
         .end annotation
     .end param
-    .param p3    # Ljava/util/SortedSet;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;",
@@ -68,9 +64,6 @@
             "Ljava/util/Comparator<",
             "-TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-virtual {p0}, Lcom/google/common/collect/AbstractMapBasedMultimap$WrappedSortedSet;->getSortedSetDelegate()Ljava/util/SortedSet;

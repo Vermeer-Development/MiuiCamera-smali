@@ -16,7 +16,7 @@
 
 
 # instance fields
-.field public b:Loi/c;
+.field public b:Lsi/b;
 
 .field public c:F
 
@@ -78,7 +78,7 @@
     iput-boolean p1, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->f:Z
 
     .line 11
-    new-instance p1, Loi/c;
+    new-instance v0, Lsi/b;
 
     .line 12
     instance-of v2, p0, Lmiuix/internal/view/RadioButtonAnimatedStateListDrawable;
@@ -100,13 +100,11 @@
 
     iget v10, p3, Lmiuix/internal/view/a$a;->i:I
 
-    move-object v0, p1
-
     move-object v1, p0
 
-    invoke-direct/range {v0 .. v10}, Loi/c;-><init>(Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;ZIIIIIIII)V
+    invoke-direct/range {v0 .. v10}, Lsi/b;-><init>(Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;ZIIIIIIII)V
 
-    iput-object p1, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Loi/c;
+    iput-object v0, v1, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Lsi/b;
 
     return-void
 .end method
@@ -128,7 +126,7 @@
 
     const-string p1, "MiuixCheckbox"
 
-    const-string/jumbo v0, "try catch UnsupportedOperationException insafeGetColor"
+    const-string v0, "try catch UnsupportedOperationException insafeGetColor"
 
     invoke-static {p1, v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
@@ -152,7 +150,7 @@
 
     const-string p1, "MiuixCheckbox"
 
-    const-string/jumbo v0, "try catch Exception insafeGetInt"
+    const-string v0, "try catch Exception insafeGetInt"
 
     invoke-static {p1, v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
@@ -180,37 +178,37 @@
 
     move-result v0
 
-    sget-object v1, LCh/a$m;->CheckWidgetDrawable:[I
+    sget-object v1, LGh/a$m;->CheckWidgetDrawable:[I
 
     invoke-virtual {p1, v0, v1}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes(I[I)Landroid/content/res/TypedArray;
 
-    move-result-object v0
+    move-result-object v1
 
-    new-instance v1, Landroid/util/TypedValue;
+    new-instance v0, Landroid/util/TypedValue;
 
-    invoke-direct {v1}, Landroid/util/TypedValue;-><init>()V
+    invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
 
     const v2, 0x1010590
 
     const/4 v3, 0x1
 
-    invoke-virtual {p1, v2, v1, v3}, Landroid/content/res/Resources$Theme;->resolveAttribute(ILandroid/util/TypedValue;Z)Z
+    invoke-virtual {p1, v2, v0, v3}, Landroid/content/res/Resources$Theme;->resolveAttribute(ILandroid/util/TypedValue;Z)Z
 
-    iget p1, v1, Landroid/util/TypedValue;->type:I
+    iget p1, v0, Landroid/util/TypedValue;->type:I
 
-    iget v1, v1, Landroid/util/TypedValue;->data:I
+    iget v0, v0, Landroid/util/TypedValue;->data:I
 
-    invoke-static {p1, v1}, Landroid/util/TypedValue;->coerceToString(II)Ljava/lang/String;
+    invoke-static {p1, v0}, Landroid/util/TypedValue;->coerceToString(II)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string/jumbo v1, "true"
+    const-string v0, "true"
 
-    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p1
 
-    const-string v1, "#ffffff"
+    const-string v0, "#ffffff"
 
     if-eqz p1, :cond_0
 
@@ -223,16 +221,16 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {v1}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
+    invoke-static {v0}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
 
     move-result v2
 
     :goto_0
     iget-object v3, p0, Lmiuix/internal/view/a;->a:Lmiuix/internal/view/a$a;
 
-    sget v4, LCh/a$m;->CheckWidgetDrawable_checkwidget_disableBackgroundColor:I
+    sget v4, LGh/a$m;->CheckWidgetDrawable_checkwidget_disableBackgroundColor:I
 
-    invoke-static {v0, v4, v2}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->c(Landroid/content/res/TypedArray;II)I
+    invoke-static {v1, v4, v2}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->c(Landroid/content/res/TypedArray;II)I
 
     move-result v4
 
@@ -240,9 +238,9 @@
 
     iget-object v3, p0, Lmiuix/internal/view/a;->a:Lmiuix/internal/view/a$a;
 
-    sget v4, LCh/a$m;->CheckWidgetDrawable_checkwidget_checkOnAlphaBackgroundColor:I
+    sget v4, LGh/a$m;->CheckWidgetDrawable_checkwidget_checkOnAlphaBackgroundColor:I
 
-    invoke-static {v0, v4, v2}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->c(Landroid/content/res/TypedArray;II)I
+    invoke-static {v1, v4, v2}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->c(Landroid/content/res/TypedArray;II)I
 
     move-result v2
 
@@ -267,29 +265,29 @@
     :goto_2
     iget-object v3, p0, Lmiuix/internal/view/a;->a:Lmiuix/internal/view/a$a;
 
-    sget v4, LCh/a$m;->CheckWidgetDrawable_checkwidget_checkOnBackgroundColor:I
+    sget v4, LGh/a$m;->CheckWidgetDrawable_checkwidget_checkOnBackgroundColor:I
 
-    invoke-static {v0, v4, v2}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->c(Landroid/content/res/TypedArray;II)I
+    invoke-static {v1, v4, v2}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->c(Landroid/content/res/TypedArray;II)I
 
     move-result v2
 
     iput v2, v3, Lmiuix/internal/view/a$a;->d:I
 
-    invoke-static {v1}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
+    invoke-static {v0}, Landroid/graphics/Color;->parseColor(Ljava/lang/String;)I
 
-    move-result v1
+    move-result v0
 
     iget-object v2, p0, Lmiuix/internal/view/a;->a:Lmiuix/internal/view/a$a;
 
-    sget v3, LCh/a$m;->CheckWidgetDrawable_checkwidget_strokeColor:I
+    sget v3, LGh/a$m;->CheckWidgetDrawable_checkwidget_strokeColor:I
 
-    invoke-static {v0, v3, v1}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->c(Landroid/content/res/TypedArray;II)I
+    invoke-static {v1, v3, v0}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->c(Landroid/content/res/TypedArray;II)I
 
-    move-result v1
+    move-result v0
 
-    iput v1, v2, Lmiuix/internal/view/a$a;->e:I
+    iput v0, v2, Lmiuix/internal/view/a$a;->e:I
 
-    const/16 v1, 0x33
+    const/16 v0, 0x33
 
     const/16 v2, 0xf
 
@@ -300,14 +298,14 @@
     goto :goto_3
 
     :cond_2
-    move v3, v1
+    move v3, v0
 
     :goto_3
     iget-object v4, p0, Lmiuix/internal/view/a;->a:Lmiuix/internal/view/a$a;
 
-    sget v5, LCh/a$m;->CheckWidgetDrawable_checkwidget_backgroundNormalAlpha:I
+    sget v5, LGh/a$m;->CheckWidgetDrawable_checkwidget_backgroundNormalAlpha:I
 
-    invoke-static {v0, v5, v3}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->d(Landroid/content/res/TypedArray;II)I
+    invoke-static {v1, v5, v3}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->d(Landroid/content/res/TypedArray;II)I
 
     move-result v3
 
@@ -315,26 +313,26 @@
 
     if-eqz p1, :cond_3
 
-    move v1, v2
+    move v0, v2
 
     :cond_3
     iget-object v2, p0, Lmiuix/internal/view/a;->a:Lmiuix/internal/view/a$a;
 
-    sget v3, LCh/a$m;->CheckWidgetDrawable_checkwidget_backgroundDisableAlpha:I
+    sget v3, LGh/a$m;->CheckWidgetDrawable_checkwidget_backgroundDisableAlpha:I
 
-    invoke-static {v0, v3, v1}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->d(Landroid/content/res/TypedArray;II)I
+    invoke-static {v1, v3, v0}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->d(Landroid/content/res/TypedArray;II)I
 
-    move-result v1
+    move-result v0
 
-    iput v1, v2, Lmiuix/internal/view/a$a;->g:I
+    iput v0, v2, Lmiuix/internal/view/a$a;->g:I
 
-    const/16 v1, 0xff
+    const/16 v0, 0xff
 
     const/4 v2, 0x0
 
     if-eqz p1, :cond_4
 
-    move v3, v1
+    move v3, v0
 
     goto :goto_4
 
@@ -344,9 +342,9 @@
     :goto_4
     iget-object v4, p0, Lmiuix/internal/view/a;->a:Lmiuix/internal/view/a$a;
 
-    sget v5, LCh/a$m;->CheckWidgetDrawable_checkwidget_strokeNormalAlpha:I
+    sget v5, LGh/a$m;->CheckWidgetDrawable_checkwidget_strokeNormalAlpha:I
 
-    invoke-static {v0, v5, v3}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->d(Landroid/content/res/TypedArray;II)I
+    invoke-static {v1, v5, v3}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->d(Landroid/content/res/TypedArray;II)I
 
     move-result v3
 
@@ -357,25 +355,25 @@
     goto :goto_5
 
     :cond_5
-    move v1, v2
+    move v0, v2
 
     :goto_5
     iget-object p1, p0, Lmiuix/internal/view/a;->a:Lmiuix/internal/view/a$a;
 
-    sget v3, LCh/a$m;->CheckWidgetDrawable_checkwidget_strokeDisableAlpha:I
+    sget v3, LGh/a$m;->CheckWidgetDrawable_checkwidget_strokeDisableAlpha:I
 
-    invoke-static {v0, v3, v1}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->d(Landroid/content/res/TypedArray;II)I
+    invoke-static {v1, v3, v0}, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->d(Landroid/content/res/TypedArray;II)I
 
-    move-result v1
+    move-result v0
 
-    iput v1, p1, Lmiuix/internal/view/a$a;->i:I
+    iput v0, p1, Lmiuix/internal/view/a$a;->i:I
 
     iget-object p1, p0, Lmiuix/internal/view/a;->a:Lmiuix/internal/view/a$a;
 
-    sget v1, LCh/a$m;->CheckWidgetDrawable_checkwidget_touchAnimEnable:I
+    sget v0, LGh/a$m;->CheckWidgetDrawable_checkwidget_touchAnimEnable:I
 
     :try_start_0
-    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v1, v0, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result v2
     :try_end_0
@@ -384,48 +382,46 @@
     goto :goto_6
 
     :catch_0
-    move-exception v1
+    move-exception v0
 
     const-string v3, "MiuixCheckbox"
 
-    const-string/jumbo v4, "try catch Exception insafeGetBoolean"
+    const-string v4, "try catch Exception insafeGetBoolean"
 
-    invoke-static {v3, v4, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {v3, v4, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :goto_6
     iput-boolean v2, p1, Lmiuix/internal/view/a$a;->j:Z
 
-    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {v1}, Landroid/content/res/TypedArray;->recycle()V
 
-    new-instance p1, Loi/c;
+    new-instance v3, Lsi/b;
 
     instance-of v5, p0, Lmiuix/internal/view/RadioButtonAnimatedStateListDrawable;
 
-    iget-object v0, p0, Lmiuix/internal/view/a;->a:Lmiuix/internal/view/a$a;
+    iget-object p1, p0, Lmiuix/internal/view/a;->a:Lmiuix/internal/view/a$a;
 
-    iget v6, v0, Lmiuix/internal/view/a$a;->b:I
+    iget v6, p1, Lmiuix/internal/view/a$a;->b:I
 
-    iget v7, v0, Lmiuix/internal/view/a$a;->c:I
+    iget v7, p1, Lmiuix/internal/view/a$a;->c:I
 
-    iget v8, v0, Lmiuix/internal/view/a$a;->d:I
+    iget v8, p1, Lmiuix/internal/view/a$a;->d:I
 
-    iget v9, v0, Lmiuix/internal/view/a$a;->f:I
+    iget v9, p1, Lmiuix/internal/view/a$a;->f:I
 
-    iget v10, v0, Lmiuix/internal/view/a$a;->g:I
+    iget v10, p1, Lmiuix/internal/view/a$a;->g:I
 
-    iget v11, v0, Lmiuix/internal/view/a$a;->e:I
+    iget v11, p1, Lmiuix/internal/view/a$a;->e:I
 
-    iget v12, v0, Lmiuix/internal/view/a$a;->h:I
+    iget v12, p1, Lmiuix/internal/view/a$a;->h:I
 
-    iget v13, v0, Lmiuix/internal/view/a$a;->i:I
-
-    move-object v3, p1
+    iget v13, p1, Lmiuix/internal/view/a$a;->i:I
 
     move-object v4, p0
 
-    invoke-direct/range {v3 .. v13}, Loi/c;-><init>(Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;ZIIIIIIII)V
+    invoke-direct/range {v3 .. v13}, Lsi/b;-><init>(Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;ZIIIIIIII)V
 
-    iput-object p1, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Loi/c;
+    iput-object v3, v4, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Lsi/b;
 
     return-void
 .end method
@@ -433,7 +429,7 @@
 .method public b()I
     .locals 0
 
-    sget p0, LCh/a$l;->CheckWidgetDrawable_CheckBox:I
+    sget p0, LGh/a$l;->CheckWidgetDrawable_CheckBox:I
 
     return p0
 .end method
@@ -462,21 +458,21 @@
 
     if-nez v0, :cond_2
 
-    iget-object v0, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Loi/c;
+    iget-object v0, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Lsi/b;
 
     if-eqz v0, :cond_1
 
-    iget-object v1, v0, Loi/c;->d:Loi/a;
+    iget-object v1, v0, Lsi/b;->d:Lsi/a;
 
-    invoke-virtual {v1, p1}, Loi/a;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v1, p1}, Lsi/a;->draw(Landroid/graphics/Canvas;)V
 
-    iget-object v1, v0, Loi/c;->e:Loi/a;
+    iget-object v1, v0, Lsi/b;->e:Lsi/a;
 
-    invoke-virtual {v1, p1}, Loi/a;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v1, p1}, Lsi/a;->draw(Landroid/graphics/Canvas;)V
 
-    iget-object v0, v0, Loi/c;->f:Loi/a;
+    iget-object v0, v0, Lsi/b;->f:Lsi/a;
 
-    invoke-virtual {v0, p1}, Loi/a;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v0, p1}, Lsi/a;->draw(Landroid/graphics/Canvas;)V
 
     :cond_1
     invoke-super {p0, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
@@ -498,21 +494,21 @@
 
     if-eqz v0, :cond_4
 
-    iget-object v0, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Loi/c;
+    iget-object v0, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Lsi/b;
 
     if-eqz v0, :cond_3
 
-    iget-object v1, v0, Loi/c;->d:Loi/a;
+    iget-object v1, v0, Lsi/b;->d:Lsi/a;
 
-    invoke-virtual {v1, p1}, Loi/a;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v1, p1}, Lsi/a;->draw(Landroid/graphics/Canvas;)V
 
-    iget-object v1, v0, Loi/c;->e:Loi/a;
+    iget-object v1, v0, Lsi/b;->e:Lsi/a;
 
-    invoke-virtual {v1, p1}, Loi/a;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v1, p1}, Lsi/a;->draw(Landroid/graphics/Canvas;)V
 
-    iget-object v0, v0, Loi/c;->f:Loi/a;
+    iget-object v0, v0, Lsi/b;->f:Lsi/a;
 
-    invoke-virtual {v0, p1}, Loi/a;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v0, p1}, Lsi/a;->draw(Landroid/graphics/Canvas;)V
 
     :cond_3
     const/high16 v0, 0x437f0000    # 255.0f
@@ -573,19 +569,19 @@
 .method public e(IIII)V
     .locals 1
 
-    iget-object p0, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Loi/c;
+    iget-object p0, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Lsi/b;
 
     if-eqz p0, :cond_0
 
-    iget-object v0, p0, Loi/c;->d:Loi/a;
+    iget-object v0, p0, Lsi/b;->d:Lsi/a;
 
     invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    iget-object v0, p0, Loi/c;->e:Loi/a;
+    iget-object v0, p0, Lsi/b;->e:Lsi/a;
 
     invoke-virtual {v0, p1, p2, p3, p4}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    iget-object p0, p0, Loi/c;->f:Loi/a;
+    iget-object p0, p0, Lsi/b;->f:Lsi/a;
 
     invoke-virtual {p0, p1, p2, p3, p4}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
@@ -596,19 +592,19 @@
 .method public f(Landroid/graphics/Rect;)V
     .locals 1
 
-    iget-object p0, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Loi/c;
+    iget-object p0, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Lsi/b;
 
     if-eqz p0, :cond_0
 
-    iget-object v0, p0, Loi/c;->d:Loi/a;
+    iget-object v0, p0, Lsi/b;->d:Lsi/a;
 
     invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
 
-    iget-object v0, p0, Loi/c;->e:Loi/a;
+    iget-object v0, p0, Lsi/b;->e:Lsi/a;
 
     invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
 
-    iget-object p0, p0, Loi/c;->f:Loi/a;
+    iget-object p0, p0, Lsi/b;->f:Lsi/a;
 
     invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setBounds(Landroid/graphics/Rect;)V
 
@@ -623,7 +619,7 @@
 
     move-result v0
 
-    iget-object v1, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Loi/c;
+    iget-object v1, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Lsi/b;
 
     if-nez v1, :cond_0
 
@@ -699,7 +695,7 @@
     :cond_5
     if-eqz v4, :cond_10
 
-    iget-object p1, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Loi/c;
+    iget-object p1, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Lsi/b;
 
     if-eqz p1, :cond_10
 
@@ -726,7 +722,7 @@
     goto/16 :goto_2
 
     :cond_6
-    iget-object v2, p1, Loi/c;->h:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->h:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -734,12 +730,12 @@
 
     if-nez v2, :cond_7
 
-    iget-object v2, p1, Loi/c;->h:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->h:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/SpringAnimation;->start()V
 
     :cond_7
-    iget-object v2, p1, Loi/c;->n:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->n:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -747,14 +743,14 @@
 
     if-nez v2, :cond_8
 
-    iget-object v2, p1, Loi/c;->n:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->n:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/SpringAnimation;->start()V
 
     :cond_8
     if-nez v5, :cond_9
 
-    iget-object v2, p1, Loi/c;->i:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->i:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -762,12 +758,12 @@
 
     if-nez v2, :cond_9
 
-    iget-object v2, p1, Loi/c;->i:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->i:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/SpringAnimation;->start()V
 
     :cond_9
-    iget-object v2, p1, Loi/c;->j:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->j:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -775,12 +771,12 @@
 
     if-eqz v2, :cond_a
 
-    iget-object v2, p1, Loi/c;->j:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->j:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
     :cond_a
-    iget-object v2, p1, Loi/c;->k:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->k:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -788,12 +784,12 @@
 
     if-eqz v2, :cond_b
 
-    iget-object v2, p1, Loi/c;->k:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->k:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
     :cond_b
-    iget-object v2, p1, Loi/c;->o:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->o:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -801,12 +797,12 @@
 
     if-eqz v2, :cond_c
 
-    iget-object v2, p1, Loi/c;->o:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->o:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
     :cond_c
-    iget-object v2, p1, Loi/c;->p:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->p:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -814,12 +810,12 @@
 
     if-eqz v2, :cond_d
 
-    iget-object v2, p1, Loi/c;->p:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->p:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
     :cond_d
-    iget-object v2, p1, Loi/c;->q:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->q:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -827,12 +823,12 @@
 
     if-eqz v2, :cond_e
 
-    iget-object v2, p1, Loi/c;->q:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->q:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
     :cond_e
-    iget-object v2, p1, Loi/c;->m:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->m:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -840,12 +836,12 @@
 
     if-eqz v2, :cond_f
 
-    iget-object v2, p1, Loi/c;->m:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->m:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
     :cond_f
-    iget-object v2, p1, Loi/c;->l:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v2, p1, Lsi/b;->l:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v2}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -853,7 +849,7 @@
 
     if-eqz v2, :cond_10
 
-    iget-object p1, p1, Loi/c;->l:Lmiuix/animation/physics/SpringAnimation;
+    iget-object p1, p1, Lsi/b;->l:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {p1}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
@@ -867,15 +863,15 @@
 
     iget-boolean p1, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->g:Z
 
-    iget-object v2, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Loi/c;
+    iget-object v2, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Lsi/b;
 
     if-eqz v2, :cond_13
 
-    iget-object v3, v2, Loi/c;->d:Loi/a;
+    iget-object v3, v2, Lsi/b;->d:Lsi/a;
 
-    iget-object v6, v2, Loi/c;->e:Loi/a;
+    iget-object v6, v2, Lsi/b;->e:Lsi/a;
 
-    iget-object v7, v2, Loi/c;->f:Loi/a;
+    iget-object v7, v2, Lsi/b;->f:Lsi/a;
 
     if-eqz p1, :cond_12
 
@@ -883,34 +879,34 @@
 
     const/16 p1, 0xff
 
-    invoke-virtual {v7, p1}, Loi/a;->setAlpha(I)V
+    invoke-virtual {v7, p1}, Lsi/a;->setAlpha(I)V
 
     const/16 p1, 0x19
 
-    invoke-virtual {v6, p1}, Loi/a;->setAlpha(I)V
+    invoke-virtual {v6, p1}, Lsi/a;->setAlpha(I)V
 
     goto :goto_3
 
     :cond_11
-    invoke-virtual {v7, v1}, Loi/a;->setAlpha(I)V
+    invoke-virtual {v7, v1}, Lsi/a;->setAlpha(I)V
 
-    invoke-virtual {v6, v1}, Loi/a;->setAlpha(I)V
+    invoke-virtual {v6, v1}, Lsi/a;->setAlpha(I)V
 
     :goto_3
-    iget p1, v2, Loi/c;->a:I
+    iget p1, v2, Lsi/b;->a:I
 
-    invoke-virtual {v3, p1}, Loi/a;->setAlpha(I)V
+    invoke-virtual {v3, p1}, Lsi/a;->setAlpha(I)V
 
     goto :goto_4
 
     :cond_12
-    invoke-virtual {v7, v1}, Loi/a;->setAlpha(I)V
+    invoke-virtual {v7, v1}, Lsi/a;->setAlpha(I)V
 
-    invoke-virtual {v6, v1}, Loi/a;->setAlpha(I)V
+    invoke-virtual {v6, v1}, Lsi/a;->setAlpha(I)V
 
-    iget p1, v2, Loi/c;->b:I
+    iget p1, v2, Lsi/b;->b:I
 
-    invoke-virtual {v3, p1}, Loi/a;->setAlpha(I)V
+    invoke-virtual {v3, p1}, Lsi/a;->setAlpha(I)V
 
     :goto_4
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
@@ -927,7 +923,7 @@
     if-eq v5, p1, :cond_23
 
     :cond_14
-    iget-object p1, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Loi/c;
+    iget-object p1, p0, Lmiuix/internal/view/CheckBoxAnimatedStateListDrawable;->b:Lsi/b;
 
     if-eqz p1, :cond_23
 
@@ -954,7 +950,7 @@
     goto/16 :goto_6
 
     :cond_15
-    iget-object v1, p1, Loi/c;->h:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->h:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -962,12 +958,12 @@
 
     if-eqz v1, :cond_16
 
-    iget-object v1, p1, Loi/c;->h:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->h:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
     :cond_16
-    iget-object v1, p1, Loi/c;->n:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->n:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -975,12 +971,12 @@
 
     if-eqz v1, :cond_17
 
-    iget-object v1, p1, Loi/c;->n:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->n:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
     :cond_17
-    iget-object v1, p1, Loi/c;->i:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->i:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -988,12 +984,12 @@
 
     if-eqz v1, :cond_18
 
-    iget-object v1, p1, Loi/c;->i:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->i:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
     :cond_18
-    iget-object v1, p1, Loi/c;->j:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->j:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -1001,14 +997,14 @@
 
     if-nez v1, :cond_19
 
-    iget-object v1, p1, Loi/c;->j:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->j:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/SpringAnimation;->start()V
 
     :cond_19
     if-eqz v5, :cond_1d
 
-    iget-object v1, p1, Loi/c;->m:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->m:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -1016,12 +1012,12 @@
 
     if-eqz v1, :cond_1a
 
-    iget-object v1, p1, Loi/c;->m:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->m:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
     :cond_1a
-    iget-object v1, p1, Loi/c;->l:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->l:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -1029,7 +1025,7 @@
 
     if-nez v1, :cond_1b
 
-    iget-object v1, p1, Loi/c;->l:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->l:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/SpringAnimation;->start()V
 
@@ -1038,21 +1034,21 @@
 
     invoke-direct {v1}, Landroid/os/Handler;-><init>()V
 
-    new-instance v2, LEh/c;
+    new-instance v2, LK2/G;
 
     const/4 v3, 0x1
 
-    invoke-direct {v2, p1, v3}, LEh/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p1, v3}, LK2/G;-><init>(Ljava/lang/Object;I)V
 
     const-wide/16 v6, 0x32
 
     invoke-virtual {v1, v2, v6, v7}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    iget-boolean v1, p1, Loi/c;->r:Z
+    iget-boolean v1, p1, Lsi/b;->r:Z
 
     if-eqz v1, :cond_1c
 
-    iget-object v1, p1, Loi/c;->k:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->k:Lmiuix/animation/physics/SpringAnimation;
 
     const/high16 v2, 0x41200000    # 10.0f
 
@@ -1061,7 +1057,7 @@
     goto :goto_5
 
     :cond_1c
-    iget-object v1, p1, Loi/c;->k:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->k:Lmiuix/animation/physics/SpringAnimation;
 
     const/high16 v2, 0x40a00000    # 5.0f
 
@@ -1070,7 +1066,7 @@
     goto :goto_5
 
     :cond_1d
-    iget-object v1, p1, Loi/c;->l:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->l:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -1078,12 +1074,12 @@
 
     if-eqz v1, :cond_1e
 
-    iget-object v1, p1, Loi/c;->l:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->l:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->cancel()V
 
     :cond_1e
-    iget-object v1, p1, Loi/c;->m:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->m:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -1091,12 +1087,12 @@
 
     if-nez v1, :cond_1f
 
-    iget-object v1, p1, Loi/c;->m:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->m:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/SpringAnimation;->start()V
 
     :cond_1f
-    iget-object v1, p1, Loi/c;->q:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->q:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/DynamicAnimation;->isRunning()Z
 
@@ -1104,13 +1100,13 @@
 
     if-nez v1, :cond_20
 
-    iget-object v1, p1, Loi/c;->q:Lmiuix/animation/physics/SpringAnimation;
+    iget-object v1, p1, Lsi/b;->q:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {v1}, Lmiuix/animation/physics/SpringAnimation;->start()V
 
     :cond_20
     :goto_5
-    iget-object p1, p1, Loi/c;->k:Lmiuix/animation/physics/SpringAnimation;
+    iget-object p1, p1, Lsi/b;->k:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {p1}, Lmiuix/animation/physics/SpringAnimation;->start()V
 
@@ -1118,13 +1114,13 @@
 
     :cond_21
     :goto_6
-    iget-object v1, p1, Loi/c;->f:Loi/a;
+    iget-object v1, p1, Lsi/b;->f:Lsi/a;
 
     const/high16 v2, 0x437f0000    # 255.0f
 
     if-eqz v5, :cond_22
 
-    iget-object p1, p1, Loi/c;->l:Lmiuix/animation/physics/SpringAnimation;
+    iget-object p1, p1, Lsi/b;->l:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {p1}, Lmiuix/animation/physics/SpringAnimation;->getSpring()Lmiuix/animation/physics/SpringForce;
 
@@ -1138,12 +1134,12 @@
 
     float-to-int p1, p1
 
-    invoke-virtual {v1, p1}, Loi/a;->setAlpha(I)V
+    invoke-virtual {v1, p1}, Lsi/a;->setAlpha(I)V
 
     goto :goto_7
 
     :cond_22
-    iget-object p1, p1, Loi/c;->m:Lmiuix/animation/physics/SpringAnimation;
+    iget-object p1, p1, Lsi/b;->m:Lmiuix/animation/physics/SpringAnimation;
 
     invoke-virtual {p1}, Lmiuix/animation/physics/SpringAnimation;->getSpring()Lmiuix/animation/physics/SpringForce;
 
@@ -1157,7 +1153,7 @@
 
     float-to-int p1, p1
 
-    invoke-virtual {v1, p1}, Loi/a;->setAlpha(I)V
+    invoke-virtual {v1, p1}, Lsi/a;->setAlpha(I)V
 
     :cond_23
     :goto_7

@@ -470,7 +470,7 @@
 
     iput p7, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->verticalBias:F
 
-    goto :goto_2
+    return-object p0
 
     :cond_2
     :goto_0
@@ -482,7 +482,7 @@
 
     iput p7, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->horizontalBias:F
 
-    goto :goto_2
+    return-object p0
 
     :cond_3
     :goto_1
@@ -494,7 +494,6 @@
 
     iput p7, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->horizontalBias:F
 
-    :goto_2
     return-object p0
 
     :cond_4
@@ -522,7 +521,7 @@
 .end method
 
 .method public centerHorizontally(I)Landroidx/constraintlayout/widget/ConstraintProperties;
-    .locals 8
+    .locals 16
 
     if-nez p1, :cond_0
 
@@ -540,34 +539,33 @@
 
     const/4 v5, 0x2
 
-    move-object v0, p0
+    move-object/from16 v0, p0
 
     .line 4
     invoke-virtual/range {v0 .. v7}, Landroidx/constraintlayout/widget/ConstraintProperties;->center(IIIIIIF)Landroidx/constraintlayout/widget/ConstraintProperties;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    const/4 v6, 0x0
+    const/4 v14, 0x0
 
-    const/high16 v7, 0x3f000000    # 0.5f
+    const/high16 v15, 0x3f000000    # 0.5f
 
-    const/4 v2, 0x2
+    const/4 v10, 0x2
 
-    const/4 v3, 0x0
+    const/4 v11, 0x0
 
-    const/4 v5, 0x1
+    const/4 v13, 0x1
 
-    move-object v0, p0
+    move/from16 v12, p1
 
-    move v1, p1
+    move-object/from16 v8, p0
 
-    move v4, p1
+    move/from16 v9, p1
 
     .line 5
-    invoke-virtual/range {v0 .. v7}, Landroidx/constraintlayout/widget/ConstraintProperties;->center(IIIIIIF)Landroidx/constraintlayout/widget/ConstraintProperties;
+    invoke-virtual/range {v8 .. v15}, Landroidx/constraintlayout/widget/ConstraintProperties;->center(IIIIIIF)Landroidx/constraintlayout/widget/ConstraintProperties;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -593,7 +591,7 @@
 .end method
 
 .method public centerHorizontallyRtl(I)Landroidx/constraintlayout/widget/ConstraintProperties;
-    .locals 8
+    .locals 16
 
     if-nez p1, :cond_0
 
@@ -611,34 +609,33 @@
 
     const/4 v5, 0x7
 
-    move-object v0, p0
+    move-object/from16 v0, p0
 
     .line 4
     invoke-virtual/range {v0 .. v7}, Landroidx/constraintlayout/widget/ConstraintProperties;->center(IIIIIIF)Landroidx/constraintlayout/widget/ConstraintProperties;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    const/4 v6, 0x0
+    const/4 v14, 0x0
 
-    const/high16 v7, 0x3f000000    # 0.5f
+    const/high16 v15, 0x3f000000    # 0.5f
 
-    const/4 v2, 0x7
+    const/4 v10, 0x7
 
-    const/4 v3, 0x0
+    const/4 v11, 0x0
 
-    const/4 v5, 0x6
+    const/4 v13, 0x6
 
-    move-object v0, p0
+    move/from16 v12, p1
 
-    move v1, p1
+    move-object/from16 v8, p0
 
-    move v4, p1
+    move/from16 v9, p1
 
     .line 5
-    invoke-virtual/range {v0 .. v7}, Landroidx/constraintlayout/widget/ConstraintProperties;->center(IIIIIIF)Landroidx/constraintlayout/widget/ConstraintProperties;
+    invoke-virtual/range {v8 .. v15}, Landroidx/constraintlayout/widget/ConstraintProperties;->center(IIIIIIF)Landroidx/constraintlayout/widget/ConstraintProperties;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -664,7 +661,7 @@
 .end method
 
 .method public centerVertically(I)Landroidx/constraintlayout/widget/ConstraintProperties;
-    .locals 8
+    .locals 16
 
     if-nez p1, :cond_0
 
@@ -682,34 +679,33 @@
 
     const/4 v5, 0x4
 
-    move-object v0, p0
+    move-object/from16 v0, p0
 
     .line 4
     invoke-virtual/range {v0 .. v7}, Landroidx/constraintlayout/widget/ConstraintProperties;->center(IIIIIIF)Landroidx/constraintlayout/widget/ConstraintProperties;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    const/4 v6, 0x0
+    const/4 v14, 0x0
 
-    const/high16 v7, 0x3f000000    # 0.5f
+    const/high16 v15, 0x3f000000    # 0.5f
 
-    const/4 v2, 0x4
+    const/4 v10, 0x4
 
-    const/4 v3, 0x0
+    const/4 v11, 0x0
 
-    const/4 v5, 0x3
+    const/4 v13, 0x3
 
-    move-object v0, p0
+    move/from16 v12, p1
 
-    move v1, p1
+    move-object/from16 v8, p0
 
-    move v4, p1
+    move/from16 v9, p1
 
     .line 5
-    invoke-virtual/range {v0 .. v7}, Landroidx/constraintlayout/widget/ConstraintProperties;->center(IIIIIIF)Landroidx/constraintlayout/widget/ConstraintProperties;
+    invoke-virtual/range {v8 .. v15}, Landroidx/constraintlayout/widget/ConstraintProperties;->center(IIIIIIF)Landroidx/constraintlayout/widget/ConstraintProperties;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -779,7 +775,7 @@
 
     const-string p1, " unknown"
 
-    invoke-static {p4, p0, p1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p4, p0, p1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -812,7 +808,7 @@
 
     invoke-virtual {p1, p4}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginEnd(I)V
 
-    goto/16 :goto_7
+    return-object p0
 
     :cond_1
     new-instance p1, Ljava/lang/IllegalArgumentException;
@@ -825,7 +821,7 @@
 
     move-result-object p0
 
-    invoke-static {p2, p0, v7}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0, v7}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -858,7 +854,7 @@
 
     invoke-virtual {p1, p4}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
 
-    goto/16 :goto_7
+    return-object p0
 
     :cond_3
     new-instance p1, Ljava/lang/IllegalArgumentException;
@@ -871,7 +867,7 @@
 
     move-result-object p0
 
-    invoke-static {p2, p0, v7}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0, v7}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -933,7 +929,7 @@
 
     iput p4, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->baselineMargin:I
 
-    goto/16 :goto_7
+    return-object p0
 
     :cond_6
     new-instance p1, Ljava/lang/IllegalArgumentException;
@@ -946,7 +942,7 @@
 
     move-result-object p0
 
-    invoke-static {p2, p0, v7}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0, v7}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -991,7 +987,7 @@
 
     iput p4, p1, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    goto/16 :goto_7
+    return-object p0
 
     :cond_8
     new-instance p1, Ljava/lang/IllegalArgumentException;
@@ -1004,7 +1000,7 @@
 
     move-result-object p0
 
-    invoke-static {p2, p0, v7}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0, v7}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1049,7 +1045,7 @@
 
     iput p4, p1, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    goto :goto_7
+    return-object p0
 
     :cond_a
     new-instance p1, Ljava/lang/IllegalArgumentException;
@@ -1062,7 +1058,7 @@
 
     move-result-object p0
 
-    invoke-static {p2, p0, v7}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0, v7}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1095,7 +1091,7 @@
 
     iput p4, p1, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
 
-    goto :goto_7
+    return-object p0
 
     :cond_c
     new-instance p1, Ljava/lang/IllegalArgumentException;
@@ -1108,7 +1104,7 @@
 
     move-result-object p0
 
-    invoke-static {p2, p0, v7}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0, v7}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1141,7 +1137,6 @@
 
     iput p4, p1, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
-    :goto_7
     return-object p0
 
     :cond_e
@@ -1157,7 +1152,7 @@
 
     move-result-object p0
 
-    invoke-static {p2, p0, v7}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0, v7}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1295,14 +1290,14 @@
 
     iput p2, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->goneEndMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_1
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
 
     iput p2, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->goneStartMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_2
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -1318,28 +1313,27 @@
 
     iput p2, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->goneBottomMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_4
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
 
     iput p2, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->goneTopMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_5
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
 
     iput p2, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->goneRightMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_6
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
 
     iput p2, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->goneLeftMargin:I
 
-    :goto_0
     return-object p0
 
     :pswitch_data_0
@@ -1402,14 +1396,14 @@
 
     invoke-virtual {p1, p2}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginEnd(I)V
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_1
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
 
     invoke-virtual {p1, p2}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_2
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -1425,28 +1419,27 @@
 
     iput p2, p1, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_4
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
 
     iput p2, p1, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_5
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
 
     iput p2, p1, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_6
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
 
     iput p2, p1, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
-    :goto_0
     return-object p0
 
     :pswitch_data_0
@@ -1491,7 +1484,7 @@
 
     iput v0, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->goneEndMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_1
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
@@ -1506,14 +1499,14 @@
 
     iput v0, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->goneStartMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_2
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
 
     iput v1, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->baselineToBaseline:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_3
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
@@ -1526,7 +1519,7 @@
 
     iput v0, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->goneBottomMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_4
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
@@ -1539,7 +1532,7 @@
 
     iput v0, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->goneTopMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_5
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
@@ -1552,7 +1545,7 @@
 
     iput v0, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->goneRightMargin:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_6
     iget-object p1, p0, Landroidx/constraintlayout/widget/ConstraintProperties;->mParams:Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;
@@ -1565,7 +1558,6 @@
 
     iput v0, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->goneLeftMargin:I
 
-    :goto_0
     return-object p0
 
     :pswitch_data_0
@@ -1684,7 +1676,7 @@
 
     invoke-virtual {p0, v6}, Landroidx/constraintlayout/widget/ConstraintProperties;->removeConstraints(I)Landroidx/constraintlayout/widget/ConstraintProperties;
 
-    goto :goto_3
+    return-object p0
 
     :cond_6
     :goto_1
@@ -1763,7 +1755,6 @@
 
     invoke-virtual {p0, v8}, Landroidx/constraintlayout/widget/ConstraintProperties;->removeConstraints(I)Landroidx/constraintlayout/widget/ConstraintProperties;
 
-    :goto_3
     return-object p0
 .end method
 

@@ -48,9 +48,6 @@
             "-TC;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private rowComparator:Ljava/util/Comparator;
@@ -59,9 +56,6 @@
             "Ljava/util/Comparator<",
             "-TR;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -224,7 +218,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "rowComparator"
+    const-string v0, "rowComparator"
 
     invoke-static {p1, v0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -262,7 +256,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v1, "row"
+    const-string v1, "row"
 
     invoke-static {v0, v1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -289,7 +283,7 @@
 
     invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-object p0
 
     .line 7
     :cond_0
@@ -307,7 +301,6 @@
 
     invoke-virtual {p0, v0, v1, p1}, Lcom/google/common/collect/ImmutableTable$Builder;->put(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableTable$Builder;
 
-    :goto_0
     return-object p0
 .end method
 

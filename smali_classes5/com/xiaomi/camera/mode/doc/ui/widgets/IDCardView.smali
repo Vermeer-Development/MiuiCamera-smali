@@ -67,7 +67,7 @@
 
     move-result-object p2
 
-    sget v0, Leb/a;->id_card_big_rect_color:I
+    sget v0, Lgb/a;->id_card_big_rect_color:I
 
     invoke-virtual {p2, v0}, Landroid/content/Context;->getColor(I)I
 
@@ -93,7 +93,7 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    invoke-static {}, Ls0/b;->c()Z
+    invoke-static {}, Lu0/b;->c()Z
 
     move-result v0
 
@@ -101,10 +101,10 @@
 
     const v0, 0x3f98b439    # 1.193f
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
@@ -112,25 +112,24 @@
 
     const v0, 0x3fb851ec    # 1.44f
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    invoke-static {}, Ls0/b;->f()Z
+    invoke-static {}, Lu0/b;->f()Z
 
     move-result v0
 
     if-eqz v0, :cond_2
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->h0()V
+    invoke-virtual {v0}, LI7/c;->g0()V
 
     :cond_2
     const/high16 v0, 0x3f800000    # 1.0f
 
-    :goto_0
     return v0
 .end method
 
@@ -269,19 +268,19 @@
 
     invoke-virtual {p1, v0, v3}, Landroid/graphics/Matrix;->postTranslate(FF)Z
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v0
 
@@ -351,38 +350,39 @@
 
     if-eqz p1, :cond_0
 
-    sget v1, Leb/c;->id_card_head:I
+    sget v1, Lgb/c;->id_card_head:I
 
-    sget v2, Leb/b;->id_card_head_margin_left:I
+    sget v2, Lgb/b;->id_card_head_margin_left:I
 
-    sget v3, Leb/b;->id_card_head_margin_top:I
+    sget v3, Lgb/b;->id_card_head_margin_top:I
 
-    sget v4, Leb/b;->id_card_head_rect_width:I
+    sget v4, Lgb/b;->id_card_head_rect_width:I
 
-    sget v5, Leb/b;->id_card_head_rect_height:I
+    sget v5, Lgb/b;->id_card_head_rect_height:I
 
     move-object v0, p0
 
     invoke-virtual/range {v0 .. v5}, Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;->b(IIIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    sget v7, Leb/c;->id_card_emblem:I
+    move-object v0, p0
 
-    sget v8, Leb/b;->id_card_emblem_margin_left:I
+    sget v7, Lgb/c;->id_card_emblem:I
 
-    sget v9, Leb/b;->id_card_emblem_margin_top:I
+    sget v8, Lgb/b;->id_card_emblem_margin_left:I
 
-    sget v10, Leb/b;->id_card_emblem_rect_width:I
+    sget v9, Lgb/b;->id_card_emblem_margin_top:I
 
-    sget v11, Leb/b;->id_card_emblem_rect_height:I
+    sget v10, Lgb/b;->id_card_emblem_rect_width:I
 
-    move-object v6, p0
+    sget v11, Lgb/b;->id_card_emblem_rect_height:I
+
+    move-object v6, v0
 
     invoke-virtual/range {v6 .. v11}, Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;->b(IIIII)V
 
-    :goto_0
     return-void
 .end method
 
@@ -401,25 +401,25 @@
 
     move-result v1
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result v2
 
     if-eqz v2, :cond_0
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v2
 
     if-eqz v2, :cond_0
 
-    sget v2, Leb/b;->id_card_rect_height:I
+    sget v2, Lgb/b;->id_card_rect_height:I
 
     invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -427,7 +427,7 @@
 
     mul-float/2addr v2, v1
 
-    sget v3, Leb/b;->id_card_rect_width:I
+    sget v3, Lgb/b;->id_card_rect_width:I
 
     invoke-virtual {v0, v3}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -439,7 +439,7 @@
     goto :goto_1
 
     :cond_0
-    sget v2, Leb/b;->id_card_rect_width:I
+    sget v2, Lgb/b;->id_card_rect_width:I
 
     invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -447,7 +447,7 @@
 
     mul-float/2addr v2, v1
 
-    sget v3, Leb/b;->id_card_rect_height:I
+    sget v3, Lgb/b;->id_card_rect_height:I
 
     invoke-virtual {v0, v3}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -468,7 +468,7 @@
 
     const/high16 v4, 0x40000000    # 2.0f
 
-    invoke-static {v3, v2, v4, v1}, LA/X;->d(FFFF)F
+    invoke-static {v3, v2, v4, v1}, LC3/A2;->a(FFFF)F
 
     move-result v1
 
@@ -482,13 +482,13 @@
 
     int-to-float p1, p1
 
-    invoke-static {p1, v0, v4, v3}, LA/X;->d(FFFF)F
+    invoke-static {p1, v0, v4, v3}, LC3/A2;->a(FFFF)F
 
     move-result p1
 
     new-instance v3, Landroid/graphics/RectF;
 
-    sget v4, Ls0/e;->g:I
+    sget v4, Lu0/d;->g:I
 
     int-to-float v4, v4
 
@@ -510,7 +510,7 @@
 
     add-float/2addr v2, v1
 
-    sget v4, Ls0/e;->g:I
+    sget v4, Lu0/d;->g:I
 
     int-to-float v4, v4
 
@@ -520,11 +520,11 @@
 
     new-instance v3, Landroid/graphics/RectF;
 
-    sget v4, Ls0/e;->g:I
+    sget v4, Lu0/d;->g:I
 
     int-to-float v4, v4
 
-    sget v6, Ls0/e;->f:I
+    sget v6, Lu0/d;->f:I
 
     int-to-float v6, v6
 
@@ -546,7 +546,7 @@
 
     iput v0, v3, Landroid/graphics/RectF;->bottom:F
 
-    sget p1, Leb/c;->id_card_1:I
+    sget p1, Lgb/c;->id_card_1:I
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;->a(I)Landroid/graphics/Bitmap;
 
@@ -554,7 +554,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;->i:Landroid/graphics/Bitmap;
 
-    sget p1, Leb/c;->id_card_2:I
+    sget p1, Lgb/c;->id_card_2:I
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;->a(I)Landroid/graphics/Bitmap;
 
@@ -562,7 +562,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;->j:Landroid/graphics/Bitmap;
 
-    sget p1, Leb/c;->id_card_3:I
+    sget p1, Lgb/c;->id_card_3:I
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;->a(I)Landroid/graphics/Bitmap;
 
@@ -570,7 +570,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;->k:Landroid/graphics/Bitmap;
 
-    sget p1, Leb/c;->id_card_4:I
+    sget p1, Lgb/c;->id_card_4:I
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/camera/mode/doc/ui/widgets/IDCardView;->a(I)Landroid/graphics/Bitmap;
 

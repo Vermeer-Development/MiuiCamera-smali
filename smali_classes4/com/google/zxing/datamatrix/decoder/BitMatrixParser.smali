@@ -301,7 +301,9 @@
 
     if-eqz p0, :cond_6
 
-    or-int/lit8 v0, v0, 0x1
+    or-int/lit8 p0, v0, 0x1
+
+    return p0
 
     :cond_6
     return v0
@@ -406,7 +408,9 @@
 
     if-eqz p0, :cond_6
 
-    or-int/lit8 v0, v0, 0x1
+    or-int/lit8 p0, v0, 0x1
+
+    return p0
 
     :cond_6
     return v0
@@ -505,7 +509,9 @@
 
     if-eqz p0, :cond_6
 
-    or-int/lit8 v0, v0, 0x1
+    or-int/lit8 p0, v0, 0x1
+
+    return p0
 
     :cond_6
     return v0
@@ -610,7 +616,9 @@
 
     if-eqz p0, :cond_6
 
-    or-int/lit8 v0, v0, 0x1
+    or-int/lit8 p0, v0, 0x1
+
+    return p0
 
     :cond_6
     return v0
@@ -752,7 +760,9 @@
 
     if-eqz p0, :cond_6
 
-    or-int/lit8 v0, v0, 0x1
+    or-int/lit8 p0, v0, 0x1
+
+    return p0
 
     :cond_6
     return v0

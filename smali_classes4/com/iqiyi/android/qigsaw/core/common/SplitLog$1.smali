@@ -155,7 +155,7 @@
     :cond_2
     const-string p0, "  "
 
-    invoke-static {p3, p0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p3, p0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 

@@ -37,7 +37,7 @@
     :try_start_0
     const-class v1, Landroid/widget/AbsListView;
 
-    const-string v2, "positionSelector"
+    const-string/jumbo v2, "positionSelector"
 
     sget-object v3, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
@@ -93,14 +93,13 @@
     :try_end_0
     .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
 
     invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_0
     return-void
 .end method
 
@@ -180,26 +179,20 @@
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :catch_0
     move-exception p0
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     goto :goto_0
 
     :catch_1
     move-exception p0
 
-    goto :goto_1
+    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :goto_0
-    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
-
-    goto :goto_2
-
-    :goto_1
-    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
-
-    :goto_2
     return-void
 .end method

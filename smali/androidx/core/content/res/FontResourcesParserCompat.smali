@@ -135,9 +135,7 @@
 
     if-nez p1, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 
@@ -153,9 +151,7 @@
 
     if-nez v1, :cond_1
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -606,13 +602,11 @@
     goto :goto_6
 
     :cond_6
-    new-instance p0, Landroidx/core/content/res/FontResourcesParserCompat$FontFileResourceEntry;
-
-    move-object v2, p0
+    new-instance v2, Landroidx/core/content/res/FontResourcesParserCompat$FontFileResourceEntry;
 
     invoke-direct/range {v2 .. v8}, Landroidx/core/content/res/FontResourcesParserCompat$FontFileResourceEntry;-><init>(Ljava/lang/String;IZLjava/lang/String;II)V
 
-    return-object p0
+    return-object v2
 .end method
 
 .method private static skip(Lorg/xmlpull/v1/XmlPullParser;)V

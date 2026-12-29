@@ -24,7 +24,7 @@
         "network",
         "Landroid/net/NetworkCapabilities;",
         "capabilities",
-        "Lkf/A;",
+        "Lnf/x;",
         "onCapabilitiesChanged",
         "(Landroid/net/Network;Landroid/net/NetworkCapabilities;)V",
         "onLost",

@@ -76,7 +76,7 @@
 
     const/4 v4, 0x4
 
-    invoke-static {v2, v3, v4, v1}, LA/y3;->b(IIII)I
+    invoke-static {v2, v3, v4, v1}, LC/s2;->c(IIII)I
 
     move-result v1
 
@@ -190,12 +190,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -267,7 +266,7 @@
 
     const-string v0, "PsshAtomUtil"
 
-    invoke-static {v1, p0, v0}, LA/Y;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p0, v0}, LB2/m;->m(ILjava/lang/String;Ljava/lang/String;)V
 
     return-object v2
 

@@ -7,16 +7,16 @@
 
 
 # instance fields
-.field public final synthetic a:Ljava/util/ArrayList;
+.field public final synthetic a:Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/util/ArrayList;)V
+.method public synthetic constructor <init>(Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/x;->a:Ljava/util/ArrayList;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/x;->a:Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;
 
     return-void
 .end method
@@ -30,9 +30,9 @@
 
     check-cast p2, Lcom/android/camera/data/data/c;
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/x;->a:Ljava/util/ArrayList;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/x;->a:Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;->Nf(Ljava/util/ArrayList;Ljava/lang/String;Lcom/android/camera/data/data/c;)V
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;->oh(Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;Ljava/lang/String;Lcom/android/camera/data/data/c;)V
 
     return-void
 .end method

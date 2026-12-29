@@ -34,7 +34,7 @@
         "byteCount",
         "read",
         "(Lokio/Buffer;J)J",
-        "Lkf/A;",
+        "Lnf/x;",
         "responseBodyComplete",
         "()V",
         "Lokio/ForwardingTimeout;",
@@ -77,7 +77,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -123,7 +123,7 @@
 .method public read(Lokio/Buffer;J)J
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -209,7 +209,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v1, "state: "
+    const-string v1, "state: "
 
     invoke-static {p0, v1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 

@@ -222,7 +222,7 @@
     const-string p2, "KIT_FUGLUtils"
 
     .line 32
-    invoke-static {p0, p2, p1}, LA/N;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {p0, p2, p1}, LC/T1;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     return-void
 
@@ -278,11 +278,11 @@
 
     const-string v1, ": EGL error: 0x"
 
-    invoke-static {p1, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
-    invoke-static {p0, p1}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -385,7 +385,7 @@
     :cond_1
     const/4 v9, 0x1
 
-    new-array p1, v9, [Landroid/opengl/EGLConfig;
+    new-array v7, v9, [Landroid/opengl/EGLConfig;
 
     new-array v10, v3, [I
 
@@ -396,8 +396,6 @@
     const/4 v11, 0x0
 
     const/4 v6, 0x0
-
-    move-object v7, p1
 
     invoke-static/range {v4 .. v11}, Landroid/opengl/EGL14;->eglChooseConfig(Landroid/opengl/EGLDisplay;[II[Landroid/opengl/EGLConfig;II[II)Z
 
@@ -430,7 +428,7 @@
     return-object p0
 
     :cond_2
-    aget-object p0, p1, v12
+    aget-object p0, v7, v12
 
     return-object p0
 .end method
@@ -525,7 +523,7 @@
     :cond_0
     new-instance p0, Ljava/lang/RuntimeException;
 
-    const-string/jumbo p1, "surface was null"
+    const-string p1, "surface was null"
 
     invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
@@ -550,7 +548,7 @@
 
     const-string v0, "invalid surface: "
 
-    invoke-static {p1, v0}, LA/Q;->j(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LAc/N;->e(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -587,7 +585,7 @@
     :cond_2
     new-instance p0, Ljava/lang/RuntimeException;
 
-    const-string/jumbo p1, "surface was null"
+    const-string p1, "surface was null"
 
     invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
@@ -675,12 +673,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

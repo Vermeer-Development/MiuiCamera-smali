@@ -19,7 +19,7 @@
         "delegate",
         "<init>",
         "(Landroid/database/sqlite/SQLiteStatement;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "execute",
         "()V",
         "",

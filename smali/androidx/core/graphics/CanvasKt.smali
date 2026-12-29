@@ -11,42 +11,42 @@
     d2 = {
         "Landroid/graphics/Canvas;",
         "Lkotlin/Function1;",
-        "Lkf/A;",
+        "Lnf/x;",
         "block",
         "withSave",
-        "(Landroid/graphics/Canvas;Lzf/l;)V",
+        "(Landroid/graphics/Canvas;LCf/l;)V",
         "",
         "x",
         "y",
         "withTranslation",
-        "(Landroid/graphics/Canvas;FFLzf/l;)V",
+        "(Landroid/graphics/Canvas;FFLCf/l;)V",
         "degrees",
         "pivotX",
         "pivotY",
         "withRotation",
-        "(Landroid/graphics/Canvas;FFFLzf/l;)V",
+        "(Landroid/graphics/Canvas;FFFLCf/l;)V",
         "withScale",
-        "(Landroid/graphics/Canvas;FFFFLzf/l;)V",
+        "(Landroid/graphics/Canvas;FFFFLCf/l;)V",
         "withSkew",
         "Landroid/graphics/Matrix;",
         "matrix",
         "withMatrix",
-        "(Landroid/graphics/Canvas;Landroid/graphics/Matrix;Lzf/l;)V",
+        "(Landroid/graphics/Canvas;Landroid/graphics/Matrix;LCf/l;)V",
         "Landroid/graphics/Rect;",
         "clipRect",
         "withClip",
-        "(Landroid/graphics/Canvas;Landroid/graphics/Rect;Lzf/l;)V",
+        "(Landroid/graphics/Canvas;Landroid/graphics/Rect;LCf/l;)V",
         "Landroid/graphics/RectF;",
-        "(Landroid/graphics/Canvas;Landroid/graphics/RectF;Lzf/l;)V",
+        "(Landroid/graphics/Canvas;Landroid/graphics/RectF;LCf/l;)V",
         "",
         "left",
         "top",
         "right",
         "bottom",
-        "(Landroid/graphics/Canvas;IIIILzf/l;)V",
+        "(Landroid/graphics/Canvas;IIIILCf/l;)V",
         "Landroid/graphics/Path;",
         "clipPath",
-        "(Landroid/graphics/Canvas;Landroid/graphics/Path;Lzf/l;)V",
+        "(Landroid/graphics/Canvas;Landroid/graphics/Path;LCf/l;)V",
         "core-ktx_release"
     }
     k = 0x2
@@ -60,17 +60,17 @@
 
 
 # direct methods
-.method public static final withClip(Landroid/graphics/Canvas;FFFFLzf/l;)V
+.method public static final withClip(Landroid/graphics/Canvas;FFFFLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Canvas;",
             "FFFF",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -85,7 +85,7 @@
 
     .line 15
     :try_start_0
-    invoke-interface {p5, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p5, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -102,17 +102,17 @@
     throw p1
 .end method
 
-.method public static final withClip(Landroid/graphics/Canvas;IIIILzf/l;)V
+.method public static final withClip(Landroid/graphics/Canvas;IIIILCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Canvas;",
             "IIII",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -127,7 +127,7 @@
 
     .line 11
     :try_start_0
-    invoke-interface {p5, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p5, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -144,17 +144,17 @@
     throw p1
 .end method
 
-.method public static final withClip(Landroid/graphics/Canvas;Landroid/graphics/Path;Lzf/l;)V
+.method public static final withClip(Landroid/graphics/Canvas;Landroid/graphics/Path;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Canvas;",
             "Landroid/graphics/Path;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -169,7 +169,7 @@
 
     .line 19
     :try_start_0
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -186,17 +186,17 @@
     throw p1
 .end method
 
-.method public static final withClip(Landroid/graphics/Canvas;Landroid/graphics/Rect;Lzf/l;)V
+.method public static final withClip(Landroid/graphics/Canvas;Landroid/graphics/Rect;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Canvas;",
             "Landroid/graphics/Rect;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -211,7 +211,7 @@
 
     .line 3
     :try_start_0
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -228,17 +228,17 @@
     throw p1
 .end method
 
-.method public static final withClip(Landroid/graphics/Canvas;Landroid/graphics/RectF;Lzf/l;)V
+.method public static final withClip(Landroid/graphics/Canvas;Landroid/graphics/RectF;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Canvas;",
             "Landroid/graphics/RectF;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -253,7 +253,7 @@
 
     .line 7
     :try_start_0
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -270,17 +270,17 @@
     throw p1
 .end method
 
-.method public static final withMatrix(Landroid/graphics/Canvas;Landroid/graphics/Matrix;Lzf/l;)V
+.method public static final withMatrix(Landroid/graphics/Canvas;Landroid/graphics/Matrix;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Canvas;",
             "Landroid/graphics/Matrix;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -292,7 +292,7 @@
     invoke-virtual {p0, p1}, Landroid/graphics/Canvas;->concat(Landroid/graphics/Matrix;)V
 
     :try_start_0
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -308,7 +308,7 @@
     throw p1
 .end method
 
-.method public static synthetic withMatrix$default(Landroid/graphics/Canvas;Landroid/graphics/Matrix;Lzf/l;ILjava/lang/Object;)V
+.method public static synthetic withMatrix$default(Landroid/graphics/Canvas;Landroid/graphics/Matrix;LCf/l;ILjava/lang/Object;)V
     .locals 0
 
     and-int/lit8 p3, p3, 0x1
@@ -327,7 +327,7 @@
     invoke-virtual {p0, p1}, Landroid/graphics/Canvas;->concat(Landroid/graphics/Matrix;)V
 
     :try_start_0
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -343,17 +343,17 @@
     throw p1
 .end method
 
-.method public static final withRotation(Landroid/graphics/Canvas;FFFLzf/l;)V
+.method public static final withRotation(Landroid/graphics/Canvas;FFFLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Canvas;",
             "FFF",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -365,7 +365,7 @@
     invoke-virtual {p0, p1, p2, p3}, Landroid/graphics/Canvas;->rotate(FFF)V
 
     :try_start_0
-    invoke-interface {p4, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p4, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -381,7 +381,7 @@
     throw p1
 .end method
 
-.method public static synthetic withRotation$default(Landroid/graphics/Canvas;FFFLzf/l;ILjava/lang/Object;)V
+.method public static synthetic withRotation$default(Landroid/graphics/Canvas;FFFLCf/l;ILjava/lang/Object;)V
     .locals 1
 
     and-int/lit8 p6, p5, 0x1
@@ -414,7 +414,7 @@
     invoke-virtual {p0, p1, p2, p3}, Landroid/graphics/Canvas;->rotate(FFF)V
 
     :try_start_0
-    invoke-interface {p4, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p4, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -430,16 +430,16 @@
     throw p1
 .end method
 
-.method public static final withSave(Landroid/graphics/Canvas;Lzf/l;)V
+.method public static final withSave(Landroid/graphics/Canvas;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Canvas;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -449,7 +449,7 @@
     move-result v0
 
     :try_start_0
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -465,17 +465,17 @@
     throw p1
 .end method
 
-.method public static final withScale(Landroid/graphics/Canvas;FFFFLzf/l;)V
+.method public static final withScale(Landroid/graphics/Canvas;FFFFLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Canvas;",
             "FFFF",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -487,7 +487,7 @@
     invoke-virtual {p0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->scale(FFFF)V
 
     :try_start_0
-    invoke-interface {p5, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p5, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -503,7 +503,7 @@
     throw p1
 .end method
 
-.method public static synthetic withScale$default(Landroid/graphics/Canvas;FFFFLzf/l;ILjava/lang/Object;)V
+.method public static synthetic withScale$default(Landroid/graphics/Canvas;FFFFLCf/l;ILjava/lang/Object;)V
     .locals 1
 
     and-int/lit8 p7, p6, 0x1
@@ -545,7 +545,7 @@
     invoke-virtual {p0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->scale(FFFF)V
 
     :try_start_0
-    invoke-interface {p5, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p5, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -561,17 +561,17 @@
     throw p1
 .end method
 
-.method public static final withSkew(Landroid/graphics/Canvas;FFLzf/l;)V
+.method public static final withSkew(Landroid/graphics/Canvas;FFLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Canvas;",
             "FF",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -583,7 +583,7 @@
     invoke-virtual {p0, p1, p2}, Landroid/graphics/Canvas;->skew(FF)V
 
     :try_start_0
-    invoke-interface {p3, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -599,7 +599,7 @@
     throw p1
 .end method
 
-.method public static synthetic withSkew$default(Landroid/graphics/Canvas;FFLzf/l;ILjava/lang/Object;)V
+.method public static synthetic withSkew$default(Landroid/graphics/Canvas;FFLCf/l;ILjava/lang/Object;)V
     .locals 1
 
     and-int/lit8 p5, p4, 0x1
@@ -625,7 +625,7 @@
     invoke-virtual {p0, p1, p2}, Landroid/graphics/Canvas;->skew(FF)V
 
     :try_start_0
-    invoke-interface {p3, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -641,17 +641,17 @@
     throw p1
 .end method
 
-.method public static final withTranslation(Landroid/graphics/Canvas;FFLzf/l;)V
+.method public static final withTranslation(Landroid/graphics/Canvas;FFLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Canvas;",
             "FF",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -663,7 +663,7 @@
     invoke-virtual {p0, p1, p2}, Landroid/graphics/Canvas;->translate(FF)V
 
     :try_start_0
-    invoke-interface {p3, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -679,7 +679,7 @@
     throw p1
 .end method
 
-.method public static synthetic withTranslation$default(Landroid/graphics/Canvas;FFLzf/l;ILjava/lang/Object;)V
+.method public static synthetic withTranslation$default(Landroid/graphics/Canvas;FFLCf/l;ILjava/lang/Object;)V
     .locals 1
 
     and-int/lit8 p5, p4, 0x1
@@ -705,7 +705,7 @@
     invoke-virtual {p0, p1, p2}, Landroid/graphics/Canvas;->translate(FF)V
 
     :try_start_0
-    invoke-interface {p3, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

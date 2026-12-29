@@ -44,7 +44,7 @@
         "handle",
         "(Ljava/lang/String;Ljava/lang/Class;Landroidx/lifecycle/SavedStateHandle;)Landroidx/lifecycle/ViewModel;",
         "viewModel",
-        "Lkf/A;",
+        "Lnf/x;",
         "onRequery",
         "(Landroidx/lifecycle/ViewModel;)V",
         "Landroidx/savedstate/SavedStateRegistry;",
@@ -108,7 +108,7 @@
 .method public constructor <init>(Landroidx/savedstate/SavedStateRegistryOwner;Landroid/os/Bundle;)V
     .locals 1
 
-    const-string v0, "owner"
+    const-string/jumbo v0, "owner"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -283,7 +283,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 4
     :cond_0
@@ -295,7 +295,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 
     .line 5

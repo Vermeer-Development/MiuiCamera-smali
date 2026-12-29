@@ -35,9 +35,6 @@
             "TV;>;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field final synthetic this$1:Lcom/google/common/collect/AbstractMapBasedMultimap$KeySet;

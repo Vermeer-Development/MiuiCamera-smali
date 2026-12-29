@@ -291,13 +291,12 @@
     .line 2
     iput p1, p0, Landroidx/media/AudioAttributesImplBase$Builder;->mContentType:I
 
-    goto :goto_0
+    return-object p0
 
     .line 3
     :cond_0
     iput p1, p0, Landroidx/media/AudioAttributesImplBase$Builder;->mContentType:I
 
-    :goto_0
     return-object p0
 .end method
 
@@ -399,7 +398,7 @@
     .line 2
     iput p1, p0, Landroidx/media/AudioAttributesImplBase$Builder;->mUsage:I
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_0
     const/16 p1, 0xc
@@ -407,13 +406,12 @@
     .line 3
     iput p1, p0, Landroidx/media/AudioAttributesImplBase$Builder;->mUsage:I
 
-    goto :goto_0
+    return-object p0
 
     .line 4
     :pswitch_1
     iput p1, p0, Landroidx/media/AudioAttributesImplBase$Builder;->mUsage:I
 
-    :goto_0
     return-object p0
 
     nop

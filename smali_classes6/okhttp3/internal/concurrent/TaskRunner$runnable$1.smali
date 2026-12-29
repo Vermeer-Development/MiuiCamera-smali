@@ -23,7 +23,7 @@
     d2 = {
         "okhttp3/internal/concurrent/TaskRunner$runnable$1",
         "Ljava/lang/Runnable;",
-        "Lkf/A;",
+        "Lnf/x;",
         "run",
         "()V",
         "okhttp"
@@ -112,7 +112,7 @@
 
     move-result-wide v4
 
-    const-string/jumbo v6, "starting"
+    const-string v6, "starting"
 
     invoke-static {v1, v0, v6}, Lokhttp3/internal/concurrent/TaskLoggerKt;->access$log(Lokhttp3/internal/concurrent/Task;Lokhttp3/internal/concurrent/TaskQueue;Ljava/lang/String;)V
 
@@ -128,7 +128,7 @@
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
     :try_start_2
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object v2, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 

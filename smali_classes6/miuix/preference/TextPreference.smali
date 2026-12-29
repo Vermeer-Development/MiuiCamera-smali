@@ -22,7 +22,7 @@
     .locals 1
 
     .line 53
-    sget v0, LJi/t;->textPreferenceStyle:I
+    sget v0, LNi/t;->textPreferenceStyle:I
 
     invoke-direct {p0, p1, p2, v0}, Lmiuix/preference/TextPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
@@ -33,27 +33,27 @@
     .locals 2
 
     .line 1
-    sget v0, LJi/A;->Miuix_Preference_TextPreference:I
+    sget v0, LNi/A;->Miuix_Preference_TextPreference:I
 
     .line 2
     invoke-direct {p0, p1, p2, p3, v0}, Lmiuix/preference/BasePreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 3
-    sget-object v1, LJi/B;->TextPreference:[I
+    sget-object v1, LNi/B;->TextPreference:[I
 
     invoke-virtual {p1, p2, v1, p3, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
     .line 4
-    sget p3, LJi/B;->TextPreference_android_text:I
+    sget p3, LNi/B;->TextPreference_android_text:I
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->getText(I)Ljava/lang/CharSequence;
 
     move-result-object p3
 
     .line 5
-    sget v0, LJi/B;->TextPreference_textProvider:I
+    sget v0, LNi/B;->TextPreference_textProvider:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
@@ -85,8 +85,6 @@
 
     move-result p3
 
-    const/4 v1, 0x0
-
     if-nez p3, :cond_1
 
     .line 11
@@ -106,24 +104,28 @@
 
     move-result-object p1
 
+    const/4 p3, 0x0
+
     .line 13
+    new-array v1, p3, [Ljava/lang/Class;
+
     invoke-virtual {p1, v1}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object p1
 
-    const/4 p3, 0x1
+    const/4 v1, 0x1
 
     .line 14
-    invoke-virtual {p1, p3}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    invoke-virtual {p1, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
     .line 15
-    invoke-virtual {p1, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    new-array p3, p3, [Ljava/lang/Object;
+
+    invoke-virtual {p1, p3}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 
-    move-object v1, p1
-
-    check-cast v1, Lmiuix/preference/TextPreference$a;
+    check-cast p1, Lmiuix/preference/TextPreference$a;
     :try_end_0
     .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_4
     .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_3
@@ -163,7 +165,7 @@
     new-instance p1, Ljava/lang/IllegalStateException;
 
     .line 17
-    invoke-static {p2, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -177,7 +179,7 @@
     new-instance p1, Ljava/lang/IllegalStateException;
 
     .line 20
-    invoke-static {p2, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -193,7 +195,7 @@
     const-string p2, "Can\'t access non-public constructor "
 
     .line 23
-    invoke-static {p2, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -209,7 +211,7 @@
     const-string p2, "Error creating TextProvider "
 
     .line 26
-    invoke-static {p2, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -225,7 +227,7 @@
     const-string p2, "Can\'t find provider: "
 
     .line 29
-    invoke-static {p2, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -234,10 +236,12 @@
 
     throw p1
 
-    .line 31
     :cond_1
+    const/4 p1, 0x0
+
+    .line 31
     :goto_5
-    iput-object v1, p0, Lmiuix/preference/TextPreference;->g:Lmiuix/preference/TextPreference$a;
+    iput-object p1, p0, Lmiuix/preference/TextPreference;->g:Lmiuix/preference/TextPreference$a;
 
     .line 32
     invoke-virtual {p0}, Landroidx/preference/Preference;->notifyChanged()V
@@ -258,7 +262,7 @@
 
     iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    sget v0, LJi/x;->text_right:I
+    sget v0, LNi/x;->text_right:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -296,7 +300,7 @@
 
     move-result-object v3
 
-    invoke-static {v3}, LWh/k;->e(Landroid/content/Context;)I
+    invoke-static {v3}, Lai/k;->e(Landroid/content/Context;)I
 
     move-result v3
 
@@ -320,7 +324,7 @@
 
     move-result v5
 
-    sget v7, LJi/y;->miuix_preference_flexible_text:I
+    sget v7, LNi/y;->miuix_preference_flexible_text:I
 
     if-ne v5, v7, :cond_2
 
@@ -328,7 +332,7 @@
 
     move-result v5
 
-    sget v7, LJi/y;->miuix_preference_widget_text:I
+    sget v7, LNi/y;->miuix_preference_widget_text:I
 
     if-ne v5, v7, :cond_2
 
@@ -353,7 +357,7 @@
 
     move-result-object p0
 
-    sget v5, LJi/v;->miuix_preference_widget_layout_max_width:I
+    sget v5, LNi/v;->miuix_preference_widget_layout_max_width:I
 
     invoke-virtual {p0, v5}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 

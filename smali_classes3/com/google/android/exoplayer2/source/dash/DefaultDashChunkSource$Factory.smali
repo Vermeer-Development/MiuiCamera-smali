@@ -113,9 +113,7 @@
     invoke-interface {v12, v1}, Lcom/google/android/exoplayer2/upstream/DataSource;->addTransferListener(Lcom/google/android/exoplayer2/upstream/TransferListener;)V
 
     :cond_0
-    new-instance v1, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource;
-
-    move-object v3, v1
+    new-instance v3, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource;
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource$Factory;->chunkExtractorFactory:Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor$Factory;
 
@@ -147,5 +145,5 @@
 
     invoke-direct/range {v3 .. v19}, Lcom/google/android/exoplayer2/source/dash/DefaultDashChunkSource;-><init>(Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor$Factory;Lcom/google/android/exoplayer2/upstream/LoaderErrorThrower;Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;Lcom/google/android/exoplayer2/source/dash/BaseUrlExclusionList;I[ILcom/google/android/exoplayer2/trackselection/ExoTrackSelection;ILcom/google/android/exoplayer2/upstream/DataSource;JIZLjava/util/List;Lcom/google/android/exoplayer2/source/dash/PlayerEmsgHandler$PlayerTrackEmsgHandler;Lcom/google/android/exoplayer2/analytics/PlayerId;)V
 
-    return-object v1
+    return-object v3
 .end method

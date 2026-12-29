@@ -205,7 +205,7 @@
 
     iput p2, p0, Landroidx/recyclerview/widget/LinearLayoutManager$AnchorInfo;->mCoordinate:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p2, p0, Landroidx/recyclerview/widget/LinearLayoutManager$AnchorInfo;->mOrientationHelper:Landroidx/recyclerview/widget/OrientationHelper;
@@ -279,7 +279,6 @@
     iput p2, p0, Landroidx/recyclerview/widget/LinearLayoutManager$AnchorInfo;->mCoordinate:I
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -316,12 +315,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -382,7 +380,7 @@
 
     const/16 v1, 0x7d
 
-    invoke-static {v0, p0, v1}, Landroidx/appcompat/app/h;->l(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LAc/d0;->j(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
 
     move-result-object p0
 

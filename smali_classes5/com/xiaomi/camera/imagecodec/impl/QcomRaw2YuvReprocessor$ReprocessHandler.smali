@@ -54,7 +54,7 @@
 
     invoke-super {p0, p1}, Landroid/os/Handler;->handleMessage(Landroid/os/Message;)V
 
-    goto :goto_2
+    return-void
 
     :cond_0
     const-string p1, "QcomRaw2YuvReprocessor"
@@ -131,7 +131,7 @@
 
     invoke-static {p0}, Lcom/xiaomi/camera/imagecodec/impl/QcomRaw2YuvReprocessor;->access$1700(Lcom/xiaomi/camera/imagecodec/impl/QcomRaw2YuvReprocessor;)V
 
-    goto :goto_2
+    return-void
 
     :goto_1
     :try_start_1
@@ -161,6 +161,5 @@
     invoke-static {p0}, Lcom/xiaomi/camera/imagecodec/impl/QcomRaw2YuvReprocessor;->access$1600(Lcom/xiaomi/camera/imagecodec/impl/QcomRaw2YuvReprocessor;)V
 
     :cond_3
-    :goto_2
     return-void
 .end method

@@ -115,7 +115,7 @@
 .end method
 
 .method public synthetic constructor <init>(Landroid/content/Context;Ljava/lang/String;Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 7
+    .locals 1
 
     and-int/lit8 p7, p6, 0x8
 
@@ -123,36 +123,18 @@
 
     if-eqz p7, :cond_0
 
-    move v5, v0
-
-    goto :goto_0
+    move p4, v0
 
     :cond_0
-    move v5, p4
+    and-int/lit8 p6, p6, 0x10
 
-    :goto_0
-    and-int/lit8 p4, p6, 0x10
+    if-eqz p6, :cond_1
 
-    if-eqz p4, :cond_1
-
-    move v6, v0
-
-    goto :goto_1
-
-    :cond_1
-    move v6, p5
-
-    :goto_1
-    move-object v1, p0
-
-    move-object v2, p1
-
-    move-object v3, p2
-
-    move-object v4, p3
+    move p5, v0
 
     .line 7
-    invoke-direct/range {v1 .. v6}, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration;-><init>(Landroid/content/Context;Ljava/lang/String;Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;ZZ)V
+    :cond_1
+    invoke-direct/range {p0 .. p5}, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration;-><init>(Landroid/content/Context;Ljava/lang/String;Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;ZZ)V
 
     return-void
 .end method

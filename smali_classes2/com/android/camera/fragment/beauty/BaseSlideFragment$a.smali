@@ -42,8 +42,6 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseSlideFragment$a;->a:Lcom/android/camera/fragment/beauty/BaseSlideFragment;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseSlideFragment;->b:Lcom/android/camera/fragment/beauty/BaseSlideFragment$a;
 
     invoke-virtual {p0, v0}, Landroid/os/Handler;->removeMessages(I)V

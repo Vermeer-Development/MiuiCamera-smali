@@ -268,7 +268,7 @@
 
     const-string p2, "Couldn\'t find meta-data for provider with authority "
 
-    invoke-static {p2, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -500,7 +500,7 @@
 
     const/high16 p0, 0x10000000
 
-    goto :goto_1
+    return p0
 
     :cond_0
     const-string/jumbo v0, "w"
@@ -532,7 +532,7 @@
 
     const/high16 p0, 0x2a000000
 
-    goto :goto_1
+    return p0
 
     :cond_2
     const-string/jumbo v0, "rw"
@@ -545,7 +545,7 @@
 
     const/high16 p0, 0x38000000
 
-    goto :goto_1
+    return p0
 
     :cond_3
     const-string/jumbo v0, "rwt"
@@ -558,14 +558,14 @@
 
     const/high16 p0, 0x3c000000    # 0.0078125f
 
-    goto :goto_1
+    return p0
 
     :cond_4
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
     const-string v1, "Invalid mode: "
 
-    invoke-static {v1, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -577,7 +577,6 @@
     :goto_0
     const/high16 p0, 0x2c000000
 
-    :goto_1
     return p0
 .end method
 
@@ -634,7 +633,7 @@
 
     move-result-object v1
 
-    const-string v3, "path"
+    const-string/jumbo v3, "path"
 
     invoke-interface {p1, v2, v3}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -813,7 +812,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {v1, v0, p0}, LA/T;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0, p0}, LM4/w;->f(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/top/FragmentTopMenu;->sf(IZZ)V
+    value = Lcom/android/camera/fragment/top/FragmentTopMenu;->uf(IZZ)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -56,7 +56,7 @@
 
     const/4 v0, 0x5
 
-    invoke-virtual {p0, v0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ff(IZ)V
+    invoke-virtual {p0, v0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Gf(IZ)V
 
     goto :goto_0
 
@@ -75,7 +75,7 @@
 
     check-cast p1, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     iput v0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
@@ -104,7 +104,7 @@
 
     const/4 v0, 0x5
 
-    invoke-virtual {p0, v0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Ff(IZ)V
+    invoke-virtual {p0, v0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Gf(IZ)V
 
     goto :goto_0
 
@@ -123,7 +123,7 @@
 
     check-cast p1, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->y0:I
+    iget v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->x0:I
 
     iput v0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 

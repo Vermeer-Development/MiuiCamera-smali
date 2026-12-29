@@ -42,7 +42,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 4
+    .locals 5
 
     new-instance v0, Ljava/util/HashMap;
 
@@ -57,7 +57,9 @@
 
     const/4 v3, 0x0
 
-    invoke-virtual {v2, v3}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v4, v3, [Ljava/lang/Class;
+
+    invoke-virtual {v2, v4}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object v2
 
@@ -69,7 +71,9 @@
 
     const-class v2, Landroidx/constraintlayout/motion/widget/KeyPosition;
 
-    invoke-virtual {v2, v3}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v4, v3, [Ljava/lang/Class;
+
+    invoke-virtual {v2, v4}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object v2
 
@@ -81,7 +85,9 @@
 
     const-class v2, Landroidx/constraintlayout/motion/widget/KeyCycle;
 
-    invoke-virtual {v2, v3}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v4, v3, [Ljava/lang/Class;
+
+    invoke-virtual {v2, v4}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object v2
 
@@ -93,7 +99,9 @@
 
     const-class v2, Landroidx/constraintlayout/motion/widget/KeyTimeCycle;
 
-    invoke-virtual {v2, v3}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v4, v3, [Ljava/lang/Class;
+
+    invoke-virtual {v2, v4}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object v2
 
@@ -105,6 +113,8 @@
 
     const-class v2, Landroidx/constraintlayout/motion/widget/KeyTrigger;
 
+    new-array v3, v3, [Ljava/lang/Class;
+
     invoke-virtual {v2, v3}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object v2
@@ -113,7 +123,7 @@
     :try_end_0
     .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -124,7 +134,6 @@
 
     invoke-static {v1, v2, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -145,7 +154,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Lorg/xmlpull/v1/XmlPullParser;)V
-    .locals 7
+    .locals 6
 
     .line 3
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -165,20 +174,18 @@
 
     const/4 v1, 0x0
 
-    move-object v2, v1
-
     :goto_0
-    const/4 v3, 0x1
+    const/4 v2, 0x1
 
-    if-eq v0, v3, :cond_6
+    if-eq v0, v2, :cond_6
 
-    const/4 v3, 0x2
+    const/4 v2, 0x2
 
-    if-eq v0, v3, :cond_1
+    if-eq v0, v2, :cond_1
 
-    const/4 v3, 0x3
+    const/4 v2, 0x3
 
-    if-eq v0, v3, :cond_0
+    if-eq v0, v2, :cond_0
 
     goto/16 :goto_3
 
@@ -188,25 +195,15 @@
 
     invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
     if-eqz v0, :cond_5
 
-    return-void
-
-    :catch_0
-    move-exception p0
-
     goto/16 :goto_4
-
-    :catch_1
-    move-exception p0
-
-    goto/16 :goto_5
 
     .line 7
     :cond_1
@@ -215,126 +212,130 @@
     move-result-object v0
 
     .line 8
-    sget-object v3, Landroidx/constraintlayout/motion/widget/KeyFrames;->sKeyMakers:Ljava/util/HashMap;
+    sget-object v2, Landroidx/constraintlayout/motion/widget/KeyFrames;->sKeyMakers:Ljava/util/HashMap;
 
-    invoke-virtual {v3, v0}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v0}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
 
-    move-result v3
+    move-result v2
     :try_end_0
-    .catch Lorg/xmlpull/v1/XmlPullParserException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lorg/xmlpull/v1/XmlPullParserException; {:try_start_0 .. :try_end_0} :catch_3
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_2
 
-    if-eqz v3, :cond_3
+    if-eqz v2, :cond_3
 
     .line 9
     :try_start_1
-    sget-object v3, Landroidx/constraintlayout/motion/widget/KeyFrames;->sKeyMakers:Ljava/util/HashMap;
+    sget-object v2, Landroidx/constraintlayout/motion/widget/KeyFrames;->sKeyMakers:Ljava/util/HashMap;
 
-    invoke-virtual {v3, v0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v2, v0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Ljava/lang/reflect/Constructor;
+    check-cast v2, Ljava/lang/reflect/Constructor;
 
-    if-eqz v3, :cond_2
+    if-eqz v2, :cond_2
+
+    const/4 v0, 0x0
 
     .line 10
-    invoke-virtual {v3, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v0, v0, [Ljava/lang/Object;
+
+    invoke-virtual {v2, v0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Landroidx/constraintlayout/motion/widget/Key;
     :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_3
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 11
     :try_start_2
     invoke-static {p2}, Landroid/util/Xml;->asAttributeSet(Lorg/xmlpull/v1/XmlPullParser;)Landroid/util/AttributeSet;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-virtual {v0, p1, v2}, Landroidx/constraintlayout/motion/widget/Key;->load(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-virtual {v0, p1, v1}, Landroidx/constraintlayout/motion/widget/Key;->load(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 12
     invoke-virtual {p0, v0}, Landroidx/constraintlayout/motion/widget/KeyFrames;->addKey(Landroidx/constraintlayout/motion/widget/Key;)V
     :try_end_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
     :goto_1
-    move-object v2, v0
+    move-object v1, v0
 
     goto :goto_3
 
-    :catch_2
-    move-exception v2
+    :catch_0
+    move-exception v1
 
     goto :goto_2
 
-    :catch_3
+    :catch_1
     move-exception v0
 
-    move-object v6, v2
+    move-object v5, v1
 
-    move-object v2, v0
+    move-object v1, v0
 
-    move-object v0, v6
+    move-object v0, v5
 
     goto :goto_2
 
     .line 13
     :cond_2
     :try_start_3
-    new-instance v3, Ljava/lang/NullPointerException;
+    new-instance v2, Ljava/lang/NullPointerException;
 
-    new-instance v4, Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v5, "Keymaker for "
+    const-string v4, "Keymaker for "
 
-    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v0, " not found"
 
-    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-direct {v3, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
 
-    throw v3
+    throw v2
     :try_end_3
-    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_3
+    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_1
 
     .line 14
     :goto_2
     :try_start_4
-    const-string v3, "KeyFrames"
+    const-string v2, "KeyFrames"
 
-    const-string/jumbo v4, "unable to create "
+    const-string/jumbo v3, "unable to create "
 
-    invoke-static {v3, v4, v2}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {v2, v3, v1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     goto :goto_1
 
     .line 15
     :cond_3
-    const-string v3, "CustomAttribute"
+    const-string v2, "CustomAttribute"
 
-    invoke-virtual {v0, v3}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    invoke-virtual {v0, v2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
-    move-result v3
+    move-result v2
 
-    if-eqz v3, :cond_4
+    if-eqz v2, :cond_4
 
-    if-eqz v2, :cond_5
+    if-eqz v1, :cond_5
 
     .line 16
-    iget-object v0, v2, Landroidx/constraintlayout/motion/widget/Key;->mCustomConstraints:Ljava/util/HashMap;
+    iget-object v0, v1, Landroidx/constraintlayout/motion/widget/Key;->mCustomConstraints:Ljava/util/HashMap;
 
     if-eqz v0, :cond_5
 
@@ -345,18 +346,18 @@
 
     .line 18
     :cond_4
-    const-string v3, "CustomMethod"
+    const-string v2, "CustomMethod"
 
-    invoke-virtual {v0, v3}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    invoke-virtual {v0, v2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
     move-result v0
 
     if-eqz v0, :cond_5
 
-    if-eqz v2, :cond_5
+    if-eqz v1, :cond_5
 
     .line 19
-    iget-object v0, v2, Landroidx/constraintlayout/motion/widget/Key;->mCustomConstraints:Ljava/util/HashMap;
+    iget-object v0, v1, Landroidx/constraintlayout/motion/widget/Key;->mCustomConstraints:Ljava/util/HashMap;
 
     if-eqz v0, :cond_5
 
@@ -370,23 +371,27 @@
 
     move-result v0
     :try_end_4
-    .catch Lorg/xmlpull/v1/XmlPullParserException; {:try_start_4 .. :try_end_4} :catch_1
-    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
+    .catch Lorg/xmlpull/v1/XmlPullParserException; {:try_start_4 .. :try_end_4} :catch_3
+    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_2
 
     goto/16 :goto_0
 
+    :catch_2
+    move-exception p0
+
     .line 22
-    :goto_4
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    goto :goto_6
+    goto :goto_4
+
+    :catch_3
+    move-exception p0
 
     .line 23
-    :goto_5
     invoke-virtual {p0}, Lorg/xmlpull/v1/XmlPullParserException;->printStackTrace()V
 
     :cond_6
-    :goto_6
+    :goto_4
     return-void
 .end method
 

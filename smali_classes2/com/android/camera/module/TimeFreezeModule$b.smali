@@ -44,7 +44,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/module/CloneModule;->stopCaptureToPreviewResult()V
 
-    invoke-static {p0}, Lcom/android/camera/module/TimeFreezeModule;->fe(Lcom/android/camera/module/TimeFreezeModule;)V
+    invoke-static {p0}, Lcom/android/camera/module/TimeFreezeModule;->je(Lcom/android/camera/module/TimeFreezeModule;)V
 
     return-void
 .end method

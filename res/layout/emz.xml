@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<merge
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <TextView android:ellipsize="end" android:id="@android:id/text1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
-    <ImageView android:id="@id/arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/cqe" />
-</merge>
+    <miuix.pickerwidget.widget.NumberPickerGroup android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <miuix.pickerwidget.widget.NumberPicker android:id="@id/day" style="@style/hrv" />
+        <miuix.pickerwidget.widget.NumberPicker android:id="@id/hour" android:text="@string/gwp" style="@style/hrt" />
+        <miuix.pickerwidget.widget.NumberPicker android:id="@id/minute" android:text="@string/gwq" style="@style/hrt" />
+    </miuix.pickerwidget.widget.NumberPickerGroup>
+</LinearLayout>

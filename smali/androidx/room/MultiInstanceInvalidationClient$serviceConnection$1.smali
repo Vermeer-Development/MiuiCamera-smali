@@ -27,7 +27,7 @@
         "name",
         "Landroid/os/IBinder;",
         "service",
-        "Lkf/A;",
+        "Lnf/x;",
         "onServiceConnected",
         "(Landroid/content/ComponentName;Landroid/os/IBinder;)V",
         "onServiceDisconnected",

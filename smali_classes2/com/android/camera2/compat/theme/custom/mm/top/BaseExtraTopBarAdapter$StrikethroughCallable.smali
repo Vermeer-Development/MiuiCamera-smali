@@ -59,7 +59,7 @@
 
     const-string v5, " mIsStrikethroughShowing false"
 
-    invoke-static {v1, v2, v3, v4, v5}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, v3, v4, v5}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -109,7 +109,7 @@
 
     const-string v3, "index: "
 
-    invoke-static {v0, v3}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v3
 
@@ -133,7 +133,7 @@
 
     invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemRemoved(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, v1, Lcom/android/camera2/compat/theme/custom/mm/top/BaseExtraTopBarAdapter;->TAG:Ljava/lang/String;
@@ -145,6 +145,5 @@
     invoke-static {p0, v0, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

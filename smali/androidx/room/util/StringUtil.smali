@@ -21,7 +21,7 @@
         "builder",
         "",
         "count",
-        "Lkf/A;",
+        "Lnf/x;",
         "appendPlaceholders",
         "(Ljava/lang/StringBuilder;I)V",
         "",
@@ -132,16 +132,15 @@
 
     const/16 v5, 0x3e
 
-    invoke-static/range {v0 .. v5}, Llf/t;->V(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lzf/l;I)Ljava/lang/String;
+    invoke-static/range {v0 .. v5}, Lof/u;->X(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LCf/l;I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -182,7 +181,7 @@
 
     aput-char v2, v1, v3
 
-    invoke-static {p0, v1}, LQg/p;->Z(Ljava/lang/CharSequence;[C)Ljava/util/List;
+    invoke-static {p0, v1}, LTg/p;->O(Ljava/lang/CharSequence;[C)Ljava/util/List;
 
     move-result-object p0
 
@@ -242,7 +241,7 @@
     goto :goto_0
 
     :cond_1
-    move-object v0, v1
+    return-object v1
 
     :cond_2
     return-object v0

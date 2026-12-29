@@ -240,23 +240,23 @@
 
     invoke-static {v12, v14, v0}, Lcom/google/android/material/carousel/CarouselStrategy;->getChildMaskPercentage(FFF)F
 
-    move-result v15
+    move-result v12
 
-    iget v12, v2, Lcom/google/android/material/carousel/Arrangement;->mediumSize:F
+    iget v14, v2, Lcom/google/android/material/carousel/Arrangement;->mediumSize:F
 
-    iget v14, v2, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
+    iget v15, v2, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
 
-    invoke-static {v12, v14, v0}, Lcom/google/android/material/carousel/CarouselStrategy;->getChildMaskPercentage(FFF)F
+    invoke-static {v14, v15, v0}, Lcom/google/android/material/carousel/CarouselStrategy;->getChildMaskPercentage(FFF)F
 
     move-result v0
 
-    new-instance v12, Lcom/google/android/material/carousel/KeylineState$Builder;
+    new-instance v14, Lcom/google/android/material/carousel/KeylineState$Builder;
 
-    iget v14, v2, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
+    iget v15, v2, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
 
-    invoke-direct {v12, v14, v1}, Lcom/google/android/material/carousel/KeylineState$Builder;-><init>(FF)V
+    invoke-direct {v14, v15, v1}, Lcom/google/android/material/carousel/KeylineState$Builder;-><init>(FF)V
 
-    invoke-virtual {v12, v7, v11, v3}, Lcom/google/android/material/carousel/KeylineState$Builder;->addAnchorKeyline(FFF)Lcom/google/android/material/carousel/KeylineState$Builder;
+    invoke-virtual {v14, v7, v11, v3}, Lcom/google/android/material/carousel/KeylineState$Builder;->addAnchorKeyline(FFF)Lcom/google/android/material/carousel/KeylineState$Builder;
 
     move-result-object v1
 
@@ -264,11 +264,13 @@
 
     if-lez v7, :cond_0
 
-    iget v12, v2, Lcom/google/android/material/carousel/Arrangement;->smallSize:F
+    iget v14, v2, Lcom/google/android/material/carousel/Arrangement;->smallSize:F
 
     int-to-float v7, v7
 
     div-float/2addr v7, v4
+
+    move/from16 p0, v4
 
     move/from16 v18, v5
 
@@ -280,11 +282,13 @@
 
     double-to-int v4, v4
 
-    invoke-virtual {v1, v8, v15, v12, v4}, Lcom/google/android/material/carousel/KeylineState$Builder;->addKeylineRange(FFFI)Lcom/google/android/material/carousel/KeylineState$Builder;
+    invoke-virtual {v1, v8, v12, v14, v4}, Lcom/google/android/material/carousel/KeylineState$Builder;->addKeylineRange(FFFI)Lcom/google/android/material/carousel/KeylineState$Builder;
 
     goto :goto_0
 
     :cond_0
+    move/from16 p0, v4
+
     move/from16 v18, v5
 
     :goto_0
@@ -296,9 +300,7 @@
 
     int-to-float v4, v4
 
-    const/high16 v7, 0x40000000    # 2.0f
-
-    div-float/2addr v4, v7
+    div-float v4, v4, p0
 
     float-to-double v7, v4
 
@@ -311,21 +313,21 @@
     invoke-virtual {v1, v9, v0, v5, v4}, Lcom/google/android/material/carousel/KeylineState$Builder;->addKeylineRange(FFFI)Lcom/google/android/material/carousel/KeylineState$Builder;
 
     :cond_1
-    iget v4, v2, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
+    iget v15, v2, Lcom/google/android/material/carousel/Arrangement;->largeSize:F
 
-    iget v5, v2, Lcom/google/android/material/carousel/Arrangement;->largeCount:I
+    iget v4, v2, Lcom/google/android/material/carousel/Arrangement;->largeCount:I
 
     const/16 v17, 0x1
 
     const/4 v14, 0x0
 
+    move/from16 v16, v12
+
     move-object v12, v1
 
-    move v7, v15
+    move/from16 v1, v16
 
-    move v15, v4
-
-    move/from16 v16, v5
+    move/from16 v16, v4
 
     invoke-virtual/range {v12 .. v17}, Lcom/google/android/material/carousel/KeylineState$Builder;->addKeylineRange(FFFIZ)Lcom/google/android/material/carousel/KeylineState$Builder;
 
@@ -337,26 +339,19 @@
 
     int-to-float v4, v4
 
-    const/high16 v8, 0x40000000    # 2.0f
+    div-float v4, v4, p0
 
-    div-float/2addr v4, v8
+    float-to-double v7, v4
 
-    float-to-double v12, v4
+    invoke-static {v7, v8}, Ljava/lang/Math;->ceil(D)D
 
-    invoke-static {v12, v13}, Ljava/lang/Math;->ceil(D)D
+    move-result-wide v7
 
-    move-result-wide v12
+    double-to-int v4, v7
 
-    double-to-int v4, v12
-
-    invoke-virtual {v1, v10, v0, v5, v4}, Lcom/google/android/material/carousel/KeylineState$Builder;->addKeylineRange(FFFI)Lcom/google/android/material/carousel/KeylineState$Builder;
-
-    goto :goto_1
+    invoke-virtual {v12, v10, v0, v5, v4}, Lcom/google/android/material/carousel/KeylineState$Builder;->addKeylineRange(FFFI)Lcom/google/android/material/carousel/KeylineState$Builder;
 
     :cond_2
-    const/high16 v8, 0x40000000    # 2.0f
-
-    :goto_1
     iget v0, v2, Lcom/google/android/material/carousel/Arrangement;->smallCount:I
 
     if-lez v0, :cond_3
@@ -365,7 +360,7 @@
 
     int-to-float v0, v0
 
-    div-float/2addr v0, v8
+    div-float v0, v0, p0
 
     float-to-double v4, v0
 
@@ -375,14 +370,14 @@
 
     double-to-int v0, v4
 
-    invoke-virtual {v1, v6, v7, v2, v0}, Lcom/google/android/material/carousel/KeylineState$Builder;->addKeylineRange(FFFI)Lcom/google/android/material/carousel/KeylineState$Builder;
+    invoke-virtual {v12, v6, v1, v2, v0}, Lcom/google/android/material/carousel/KeylineState$Builder;->addKeylineRange(FFFI)Lcom/google/android/material/carousel/KeylineState$Builder;
 
     :cond_3
     move/from16 v0, v18
 
-    invoke-virtual {v1, v0, v11, v3}, Lcom/google/android/material/carousel/KeylineState$Builder;->addAnchorKeyline(FFF)Lcom/google/android/material/carousel/KeylineState$Builder;
+    invoke-virtual {v12, v0, v11, v3}, Lcom/google/android/material/carousel/KeylineState$Builder;->addAnchorKeyline(FFF)Lcom/google/android/material/carousel/KeylineState$Builder;
 
-    invoke-virtual {v1}, Lcom/google/android/material/carousel/KeylineState$Builder;->build()Lcom/google/android/material/carousel/KeylineState;
+    invoke-virtual {v12}, Lcom/google/android/material/carousel/KeylineState$Builder;->build()Lcom/google/android/material/carousel/KeylineState;
 
     move-result-object v0
 

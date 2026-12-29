@@ -130,12 +130,12 @@
     .line 2
     invoke-super {p0, p1}, Landroid/os/AsyncTask;->onPostExecute(Ljava/lang/Object;)V
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_0
 
     .line 3
     sget-boolean v0, Landroidx/print/PrintHelper;->PRINT_ACTIVITY_RESPECTS_ORIENTATION:Z
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     iget-object v0, p0, Landroidx/print/PrintHelper$PrintUriAdapter$1;->this$1:Landroidx/print/PrintHelper$PrintUriAdapter;
 
@@ -143,10 +143,18 @@
 
     iget v0, v0, Landroidx/print/PrintHelper;->mOrientation:I
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    move-object v2, p1
+
+    goto :goto_1
 
     .line 4
-    :cond_0
+    :cond_1
+    :goto_0
     monitor-enter p0
 
     .line 5
@@ -164,7 +172,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     .line 7
     invoke-virtual {v0}, Landroid/print/PrintAttributes$MediaSize;->isPortrait()Z
@@ -175,7 +183,7 @@
 
     move-result v1
 
-    if-eq v0, v1, :cond_1
+    if-eq v0, v1, :cond_0
 
     .line 8
     new-instance v7, Landroid/graphics/Matrix;
@@ -209,10 +217,12 @@
 
     move-result-object p1
 
-    goto :goto_0
+    goto :goto_2
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     .line 12
     :try_start_1
@@ -222,9 +232,11 @@
 
     throw p1
 
+    :goto_1
+    move-object p1, v2
+
     .line 13
-    :cond_1
-    :goto_0
+    :goto_2
     iget-object v0, p0, Landroidx/print/PrintHelper$PrintUriAdapter$1;->this$1:Landroidx/print/PrintHelper$PrintUriAdapter;
 
     iput-object p1, v0, Landroidx/print/PrintHelper$PrintUriAdapter;->mBitmap:Landroid/graphics/Bitmap;
@@ -275,7 +287,7 @@
 
     invoke-virtual {v2, p1, v1}, Landroid/print/PrintDocumentAdapter$LayoutResultCallback;->onLayoutFinished(Landroid/print/PrintDocumentInfo;Z)V
 
-    goto :goto_1
+    goto :goto_3
 
     .line 20
     :cond_2
@@ -284,7 +296,7 @@
     invoke-virtual {p1, v0}, Landroid/print/PrintDocumentAdapter$LayoutResultCallback;->onLayoutFailed(Ljava/lang/CharSequence;)V
 
     .line 21
-    :goto_1
+    :goto_3
     iget-object p0, p0, Landroidx/print/PrintHelper$PrintUriAdapter$1;->this$1:Landroidx/print/PrintHelper$PrintUriAdapter;
 
     iput-object v0, p0, Landroidx/print/PrintHelper$PrintUriAdapter;->mLoadBitmap:Landroid/os/AsyncTask;

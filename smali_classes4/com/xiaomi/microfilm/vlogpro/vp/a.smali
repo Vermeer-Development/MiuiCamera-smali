@@ -176,7 +176,7 @@
 
     check-cast v1, [Ljava/lang/String;
 
-    invoke-static {v1}, Ljc/y;->b([Ljava/lang/String;)V
+    invoke-static {v1}, Llc/x;->b([Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -259,7 +259,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Ljc/y;->b([Ljava/lang/String;)V
+    invoke-static {p0}, Llc/x;->b([Ljava/lang/String;)V
 
     return-void
 .end method
@@ -302,7 +302,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/a;->g:Ljava/util/TreeMap;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/a;->g:Ljava/util/TreeMap;
+
+    return-object p0
 
     :cond_0
     return-object v0
@@ -334,7 +336,7 @@
 
     invoke-direct {v0, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0}, Ljc/y;->m(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v0}, Llc/x;->m(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object p0
     :try_end_0
@@ -351,7 +353,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v0}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v0}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -383,7 +385,7 @@
 
     const-string v1, "video_name"
 
-    invoke-static {v0, p0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -414,7 +416,7 @@
 
     const-string v3, "video_orientation"
 
-    invoke-static {v0, v2, v3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2, v3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -423,7 +425,7 @@
 
     invoke-direct {v2, v0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v2}, Ljc/y;->m(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v2}, Llc/x;->m(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v0
     :try_end_0
@@ -440,7 +442,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v2}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v2}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -505,7 +507,7 @@
 
     invoke-direct {v1, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/a$a;-><init>(Lcom/xiaomi/microfilm/vlogpro/vp/a;)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_0
     return-void

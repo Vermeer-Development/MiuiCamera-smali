@@ -50,7 +50,7 @@
 
     iget-object p0, p0, Lcom/android/camera/module/FunModule$e;->a:Lcom/android/camera/module/FunModule;
 
-    invoke-static {p0}, Lcom/android/camera/module/FunModule;->fe(Lcom/android/camera/module/FunModule;)F
+    invoke-static {p0}, Lcom/android/camera/module/FunModule;->je(Lcom/android/camera/module/FunModule;)F
 
     move-result p0
 
@@ -62,17 +62,17 @@
 
     add-long/2addr p0, v0
 
-    invoke-static {p0, p1}, LAe/b;->f(J)Ljava/lang/String;
+    invoke-static {p0, p1}, Lca/A;->g(J)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {}, LV3/f1;->a()LV3/f1;
+    invoke-static {}, LX3/f1;->a()LX3/f1;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-interface {p1, p0}, LV3/f1;->updateRecordingTime(Ljava/lang/String;)V
+    invoke-interface {p1, p0}, LX3/f1;->updateRecordingTime(Ljava/lang/String;)V
 
     :cond_0
     return-void

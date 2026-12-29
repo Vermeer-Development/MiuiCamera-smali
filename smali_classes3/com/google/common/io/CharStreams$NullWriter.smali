@@ -58,10 +58,6 @@
 
 .method public append(Ljava/lang/CharSequence;)Ljava/io/Writer;
     .locals 0
-    .param p1    # Ljava/lang/CharSequence;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 2
     return-object p0
@@ -69,10 +65,6 @@
 
 .method public append(Ljava/lang/CharSequence;II)Ljava/io/Writer;
     .locals 0
-    .param p1    # Ljava/lang/CharSequence;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-nez p1, :cond_0
 
@@ -110,10 +102,6 @@
 
 .method public bridge synthetic append(Ljava/lang/CharSequence;)Ljava/lang/Appendable;
     .locals 0
-    .param p1    # Ljava/lang/CharSequence;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -130,10 +118,6 @@
 
 .method public bridge synthetic append(Ljava/lang/CharSequence;II)Ljava/lang/Appendable;
     .locals 0
-    .param p1    # Ljava/lang/CharSequence;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;

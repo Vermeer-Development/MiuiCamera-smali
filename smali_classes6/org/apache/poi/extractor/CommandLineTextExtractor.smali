@@ -36,6 +36,8 @@
 
     invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     const-string v2, "   CommandLineTextExtractor <filename> [filename] [filename]"
 
     invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
@@ -56,21 +58,25 @@
 
     invoke-virtual {v1, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v2, Ljava/io/File;
+    new-instance v1, Ljava/io/File;
 
-    aget-object v3, p0, v0
+    aget-object v2, p0, v0
 
-    invoke-direct {v2, v3}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v1, v2}, Ljava/io/PrintStream;->println(Ljava/lang/Object;)V
+    sget-object v2, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-static {v2}, Lorg/apache/poi/extractor/ExtractorFactory;->createExtractor(Ljava/io/File;)Lorg/apache/poi/POITextExtractor;
+    invoke-virtual {v2, v1}, Ljava/io/PrintStream;->println(Ljava/lang/Object;)V
+
+    invoke-static {v1}, Lorg/apache/poi/extractor/ExtractorFactory;->createExtractor(Ljava/io/File;)Lorg/apache/poi/POITextExtractor;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lorg/apache/poi/POITextExtractor;->getMetadataTextExtractor()Lorg/apache/poi/POITextExtractor;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lorg/apache/poi/POITextExtractor;->getMetadataTextExtractor()Lorg/apache/poi/POITextExtractor;
-
-    move-result-object v3
+    sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -80,19 +86,17 @@
 
     sget-object v6, Lorg/apache/poi/extractor/CommandLineTextExtractor;->DIVIDER:Ljava/lang/String;
 
-    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v6, v3}, LC/S1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/io/PrintStream;)V
 
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    move-result-object v4
+    invoke-virtual {v2}, Lorg/apache/poi/POITextExtractor;->getText()Ljava/lang/String;
 
-    invoke-virtual {v1, v4}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    move-result-object v2
 
-    invoke-virtual {v3}, Lorg/apache/poi/POITextExtractor;->getText()Ljava/lang/String;
+    invoke-virtual {v3, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    move-result-object v3
-
-    invoke-virtual {v1, v3}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    sget-object v2, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -100,19 +104,17 @@
 
     sget-object v4, Lorg/apache/poi/extractor/CommandLineTextExtractor;->DIVIDER:Ljava/lang/String;
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v4, v2}, LC/S1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/io/PrintStream;)V
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    sget-object v2, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    move-result-object v3
+    invoke-virtual {v1}, Lorg/apache/poi/POITextExtractor;->getText()Ljava/lang/String;
 
-    invoke-virtual {v1, v3}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    move-result-object v1
 
-    invoke-virtual {v2}, Lorg/apache/poi/POITextExtractor;->getText()Ljava/lang/String;
+    invoke-virtual {v2, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    sget-object v1, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     sget-object v2, Lorg/apache/poi/extractor/CommandLineTextExtractor;->DIVIDER:Ljava/lang/String;
 

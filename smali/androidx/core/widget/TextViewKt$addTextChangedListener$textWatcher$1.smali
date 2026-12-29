@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/widget/TextViewKt;->addTextChangedListener(Landroid/widget/TextView;Lzf/r;Lzf/r;Lzf/l;)Landroid/text/TextWatcher;
+    value = Landroidx/core/widget/TextViewKt;->addTextChangedListener(Landroid/widget/TextView;LCf/r;LCf/r;LCf/l;)Landroid/text/TextWatcher;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -25,7 +25,7 @@
         "Landroid/text/TextWatcher;",
         "Landroid/text/Editable;",
         "s",
-        "Lkf/A;",
+        "Lnf/x;",
         "afterTextChanged",
         "(Landroid/text/Editable;)V",
         "",
@@ -51,40 +51,40 @@
 
 
 # instance fields
-.field final synthetic $afterTextChanged:Lzf/l;
+.field final synthetic $afterTextChanged:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroid/text/Editable;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 .end field
 
-.field final synthetic $beforeTextChanged:Lzf/r;
+.field final synthetic $beforeTextChanged:LCf/r;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/r<",
+            "LCf/r<",
             "Ljava/lang/CharSequence;",
             "Ljava/lang/Integer;",
             "Ljava/lang/Integer;",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 .end field
 
-.field final synthetic $onTextChanged:Lzf/r;
+.field final synthetic $onTextChanged:LCf/r;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/r<",
+            "LCf/r<",
             "Ljava/lang/CharSequence;",
             "Ljava/lang/Integer;",
             "Ljava/lang/Integer;",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -92,17 +92,17 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/l;Lzf/r;Lzf/r;)V
+.method public constructor <init>(LCf/l;LCf/r;LCf/r;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/Editable;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/r<",
+            "LCf/r<",
             "-",
             "Ljava/lang/CharSequence;",
             "-",
@@ -111,9 +111,9 @@
             "Ljava/lang/Integer;",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/r<",
+            "LCf/r<",
             "-",
             "Ljava/lang/CharSequence;",
             "-",
@@ -122,16 +122,16 @@
             "Ljava/lang/Integer;",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;->$afterTextChanged:Lzf/l;
+    iput-object p1, p0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;->$afterTextChanged:LCf/l;
 
-    iput-object p2, p0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;->$beforeTextChanged:Lzf/r;
+    iput-object p2, p0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;->$beforeTextChanged:LCf/r;
 
-    iput-object p3, p0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;->$onTextChanged:Lzf/r;
+    iput-object p3, p0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;->$onTextChanged:LCf/r;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -143,9 +143,9 @@
 .method public afterTextChanged(Landroid/text/Editable;)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;->$afterTextChanged:Lzf/l;
+    iget-object p0, p0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;->$afterTextChanged:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -153,7 +153,7 @@
 .method public beforeTextChanged(Ljava/lang/CharSequence;III)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;->$beforeTextChanged:Lzf/r;
+    iget-object p0, p0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;->$beforeTextChanged:LCf/r;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -167,7 +167,7 @@
 
     move-result-object p4
 
-    invoke-interface {p0, p1, p2, p3, p4}, Lzf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2, p3, p4}, LCf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -175,7 +175,7 @@
 .method public onTextChanged(Ljava/lang/CharSequence;III)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;->$onTextChanged:Lzf/r;
+    iget-object p0, p0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;->$onTextChanged:LCf/r;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -189,7 +189,7 @@
 
     move-result-object p4
 
-    invoke-interface {p0, p1, p2, p3, p4}, Lzf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2, p3, p4}, LCf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

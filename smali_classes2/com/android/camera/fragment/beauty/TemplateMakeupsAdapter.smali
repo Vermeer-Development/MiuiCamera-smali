@@ -13,7 +13,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lcom/android/camera/fragment/beauty/BaseImageTextAdapter<",
-        "Lcom/android/camera/data/data/B;",
+        "Lcom/android/camera/data/data/A;",
         ">;"
     }
 .end annotation
@@ -42,7 +42,7 @@
             "Landroid/view/View;",
             "I)",
             "Lcom/android/camera/fragment/beauty/BaseImageTextAdapter<",
-            "Lcom/android/camera/data/data/B;",
+            "Lcom/android/camera/data/data/A;",
             ">.BaseImageTextViewHolder;"
         }
     .end annotation

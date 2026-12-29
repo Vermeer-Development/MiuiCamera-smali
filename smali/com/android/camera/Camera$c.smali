@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/Camera;->uk(Z)V
+    value = Lcom/android/camera/Camera;->vk(Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

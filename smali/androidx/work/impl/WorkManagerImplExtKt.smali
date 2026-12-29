@@ -28,22 +28,22 @@
         "schedulersCreator",
         "Landroidx/work/impl/WorkManagerImpl;",
         "createWorkManager",
-        "(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;Lzf/t;)Landroidx/work/impl/WorkManagerImpl;",
+        "(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;LCf/t;)Landroidx/work/impl/WorkManagerImpl;",
         "WorkManagerImpl",
         "createTestWorkManager",
         "(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)Landroidx/work/impl/WorkManagerImpl;",
         "TestWorkManagerImpl",
         "",
         "schedulers",
-        "([Landroidx/work/impl/Scheduler;)Lzf/t;",
+        "([Landroidx/work/impl/Scheduler;)LCf/t;",
         "createSchedulers",
         "(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;)Ljava/util/List;",
         "taskExecutor",
-        "LSg/E;",
+        "LVg/E;",
         "createWorkManagerScope",
-        "(Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)LSg/E;",
+        "(Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)LVg/E;",
         "WorkManagerScope",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "(Landroidx/work/impl/WorkManagerImpl;)V",
         "SchedulersCreator",
@@ -81,9 +81,9 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, Landroidx/work/impl/WorkManagerImplExtKt$close$1;-><init>(Landroidx/work/impl/WorkManagerImpl;Lof/e;)V
+    invoke-direct {v0, p0, v1}, Landroidx/work/impl/WorkManagerImplExtKt$close$1;-><init>(Landroidx/work/impl/WorkManagerImpl;Lrf/e;)V
 
-    invoke-static {v0}, LSg/f;->c(Lzf/p;)Ljava/lang/Object;
+    invoke-static {v0}, LVg/e;->c(LCf/p;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroidx/work/impl/WorkManagerImpl;->getWorkDatabase()Landroidx/work/impl/WorkDatabase;
 
@@ -120,23 +120,21 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Landroidx/work/impl/background/greedy/GreedyScheduler;
+    new-instance v1, Landroidx/work/impl/background/greedy/GreedyScheduler;
 
     new-instance v6, Landroidx/work/impl/WorkLauncherImpl;
 
     invoke-direct {v6, p5, p2}, Landroidx/work/impl/WorkLauncherImpl;-><init>(Landroidx/work/impl/Processor;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)V
 
-    move-object v1, v0
-
     move-object v2, p0
 
     move-object v3, p1
 
+    move-object v7, p2
+
     move-object v4, p4
 
     move-object v5, p5
-
-    move-object v7, p2
 
     invoke-direct/range {v1 .. v7}, Landroidx/work/impl/background/greedy/GreedyScheduler;-><init>(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;Landroidx/work/impl/WorkLauncher;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)V
 
@@ -150,9 +148,9 @@
 
     const/4 p1, 0x1
 
-    aput-object v0, p0, p1
+    aput-object v1, p0, p1
 
-    invoke-static {p0}, Llf/n;->v([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p0}, Lof/o;->x([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p0
 
@@ -210,7 +208,7 @@
 
     move-object v6, p2
 
-    invoke-static/range {v4 .. v12}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;Lzf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
+    invoke-static/range {v4 .. v12}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;LCf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
 
     move-result-object p0
 
@@ -247,7 +245,7 @@
 
     move-object v2, p1
 
-    invoke-static/range {v1 .. v9}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;Lzf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
+    invoke-static/range {v1 .. v9}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;LCf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
 
     move-result-object p0
 
@@ -288,7 +286,7 @@
 
     move-object v3, p2
 
-    invoke-static/range {v1 .. v9}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;Lzf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
+    invoke-static/range {v1 .. v9}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;LCf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
 
     move-result-object p0
 
@@ -333,7 +331,7 @@
 
     move-object v4, p3
 
-    invoke-static/range {v1 .. v9}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;Lzf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
+    invoke-static/range {v1 .. v9}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;LCf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
 
     move-result-object p0
 
@@ -382,7 +380,7 @@
 
     move-object v5, p4
 
-    invoke-static/range {v1 .. v9}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;Lzf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
+    invoke-static/range {v1 .. v9}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;LCf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
 
     move-result-object p0
 
@@ -435,15 +433,15 @@
 
     move-object v6, p5
 
-    invoke-static/range {v1 .. v9}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;Lzf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
+    invoke-static/range {v1 .. v9}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;LCf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final createWorkManager(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;Lzf/t;)Landroidx/work/impl/WorkManagerImpl;
-    .locals 8
+.method public static final createWorkManager(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;LCf/t;)Landroidx/work/impl/WorkManagerImpl;
+    .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -453,7 +451,7 @@
             "Landroidx/work/impl/WorkDatabase;",
             "Landroidx/work/impl/constraints/trackers/Trackers;",
             "Landroidx/work/impl/Processor;",
-            "Lzf/t<",
+            "LCf/t<",
             "-",
             "Landroid/content/Context;",
             "-",
@@ -503,129 +501,131 @@
 
     invoke-static {p6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object v0, p6
+    move-object v8, p1
 
-    move-object v1, p0
+    move-object p1, p0
 
-    move-object v2, p1
+    move-object p0, p6
 
-    move-object v3, p2
+    move-object p6, p5
 
-    move-object v4, p3
+    move-object p5, p4
 
-    move-object v5, p4
+    move-object p4, p3
 
-    move-object v6, p5
+    move-object p3, p2
+
+    move-object p2, v8
 
     .line 6
-    invoke-interface/range {v0 .. v6}, Lzf/t;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface/range {p0 .. p6}, LCf/t;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object p6
+    move-result-object p0
 
-    move-object v5, p6
+    move-object v5, p0
 
     check-cast v5, Ljava/util/List;
 
     .line 7
-    new-instance p6, Landroidx/work/impl/WorkManagerImpl;
+    new-instance v0, Landroidx/work/impl/WorkManagerImpl;
 
     .line 8
-    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
     move-result-object v1
 
-    move-object v0, p6
+    move-object v2, p2
 
-    move-object v7, p4
+    move-object v3, p3
+
+    move-object v4, p4
+
+    move-object v7, p5
+
+    move-object v6, p6
 
     .line 9
     invoke-direct/range {v0 .. v7}, Landroidx/work/impl/WorkManagerImpl;-><init>(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Ljava/util/List;Landroidx/work/impl/Processor;Landroidx/work/impl/constraints/trackers/Trackers;)V
 
-    return-object p6
+    return-object v0
 .end method
 
-.method public static synthetic createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;Lzf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
-    .locals 12
+.method public static synthetic createWorkManager$default(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;LCf/t;ILjava/lang/Object;)Landroidx/work/impl/WorkManagerImpl;
+    .locals 10
 
     and-int/lit8 v0, p7, 0x4
 
     if-eqz v0, :cond_0
 
-    new-instance v0, Landroidx/work/impl/utils/taskexecutor/WorkManagerTaskExecutor;
+    new-instance p2, Landroidx/work/impl/utils/taskexecutor/WorkManagerTaskExecutor;
 
     invoke-virtual {p1}, Landroidx/work/Configuration;->getTaskExecutor()Ljava/util/concurrent/Executor;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-direct {v0, v1}, Landroidx/work/impl/utils/taskexecutor/WorkManagerTaskExecutor;-><init>(Ljava/util/concurrent/Executor;)V
-
-    goto :goto_0
+    invoke-direct {p2, v0}, Landroidx/work/impl/utils/taskexecutor/WorkManagerTaskExecutor;-><init>(Ljava/util/concurrent/Executor;)V
 
     :cond_0
-    move-object v0, p2
+    move-object v3, p2
 
-    :goto_0
-    and-int/lit8 v1, p7, 0x8
+    and-int/lit8 p2, p7, 0x8
 
-    const-string v2, "context.applicationContext"
+    const-string v0, "context.applicationContext"
 
-    if-eqz v1, :cond_1
+    if-eqz p2, :cond_1
 
-    sget-object v1, Landroidx/work/impl/WorkDatabase;->Companion:Landroidx/work/impl/WorkDatabase$Companion;
+    sget-object p2, Landroidx/work/impl/WorkDatabase;->Companion:Landroidx/work/impl/WorkDatabase$Companion;
 
     invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
-    move-result-object v3
+    move-result-object p3
 
-    invoke-static {v3, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {v0}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getSerialTaskExecutor()Landroidx/work/impl/utils/taskexecutor/SerialExecutor;
+    invoke-interface {v3}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getSerialTaskExecutor()Landroidx/work/impl/utils/taskexecutor/SerialExecutor;
 
-    move-result-object v4
+    move-result-object v1
 
-    const-string/jumbo v5, "workTaskExecutor.serialTaskExecutor"
+    const-string/jumbo v2, "workTaskExecutor.serialTaskExecutor"
 
-    invoke-static {v4, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-virtual {p1}, Landroidx/work/Configuration;->getClock()Landroidx/work/Clock;
 
-    move-result-object v5
+    move-result-object v2
 
     invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v6
+    move-result-object v4
 
-    sget v7, Landroidx/work/R$bool;->workmanager_test_configuration:I
+    sget v5, Landroidx/work/R$bool;->workmanager_test_configuration:I
 
-    invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getBoolean(I)Z
+    invoke-virtual {v4, v5}, Landroid/content/res/Resources;->getBoolean(I)Z
 
-    move-result v6
+    move-result v4
 
-    invoke-virtual {v1, v3, v4, v5, v6}, Landroidx/work/impl/WorkDatabase$Companion;->create(Landroid/content/Context;Ljava/util/concurrent/Executor;Landroidx/work/Clock;Z)Landroidx/work/impl/WorkDatabase;
+    invoke-virtual {p2, p3, v1, v2, v4}, Landroidx/work/impl/WorkDatabase$Companion;->create(Landroid/content/Context;Ljava/util/concurrent/Executor;Landroidx/work/Clock;Z)Landroidx/work/impl/WorkDatabase;
 
-    move-result-object v1
-
-    goto :goto_1
+    move-result-object p3
 
     :cond_1
-    move-object v1, p3
+    and-int/lit8 p2, p7, 0x10
 
-    :goto_1
-    and-int/lit8 v3, p7, 0x10
+    if-eqz p2, :cond_2
 
-    if-eqz v3, :cond_2
-
-    new-instance v11, Landroidx/work/impl/constraints/trackers/Trackers;
+    new-instance v1, Landroidx/work/impl/constraints/trackers/Trackers;
 
     invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-static {v3, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const/16 v9, 0x3c
+    const/16 v8, 0x3c
 
-    const/4 v10, 0x0
+    const/4 v9, 0x0
+
+    const/4 v4, 0x0
 
     const/4 v5, 0x0
 
@@ -633,83 +633,74 @@
 
     const/4 v7, 0x0
 
-    const/4 v8, 0x0
+    invoke-direct/range {v1 .. v9}, Landroidx/work/impl/constraints/trackers/Trackers;-><init>(Landroid/content/Context;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/constraints/trackers/ConstraintTracker;Landroidx/work/impl/constraints/trackers/BatteryNotLowTracker;Landroidx/work/impl/constraints/trackers/ConstraintTracker;Landroidx/work/impl/constraints/trackers/ConstraintTracker;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    move-object v2, v11
+    move-object v5, v1
 
-    move-object v4, v0
-
-    invoke-direct/range {v2 .. v10}, Landroidx/work/impl/constraints/trackers/Trackers;-><init>(Landroid/content/Context;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/constraints/trackers/ConstraintTracker;Landroidx/work/impl/constraints/trackers/BatteryNotLowTracker;Landroidx/work/impl/constraints/trackers/ConstraintTracker;Landroidx/work/impl/constraints/trackers/ConstraintTracker;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    goto :goto_2
+    goto :goto_0
 
     :cond_2
-    move-object/from16 v11, p4
+    move-object v5, p4
 
-    :goto_2
-    and-int/lit8 v2, p7, 0x20
+    :goto_0
+    and-int/lit8 p2, p7, 0x20
 
-    if-eqz v2, :cond_3
+    if-eqz p2, :cond_3
 
-    new-instance v2, Landroidx/work/impl/Processor;
+    new-instance p2, Landroidx/work/impl/Processor;
 
     invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
-    move-result-object v3
+    move-result-object p4
 
-    move-object v4, p1
+    invoke-direct {p2, p4, p1, v3, p3}, Landroidx/work/impl/Processor;-><init>(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;)V
 
-    invoke-direct {v2, v3, p1, v0, v1}, Landroidx/work/impl/Processor;-><init>(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;)V
+    move-object v6, p2
+
+    goto :goto_1
+
+    :cond_3
+    move-object v6, p5
+
+    :goto_1
+    and-int/lit8 p2, p7, 0x40
+
+    if-eqz p2, :cond_4
+
+    sget-object p2, Landroidx/work/impl/WorkManagerImplExtKt$WorkManagerImpl$1;->INSTANCE:Landroidx/work/impl/WorkManagerImplExtKt$WorkManagerImpl$1;
+
+    move-object v7, p2
+
+    :goto_2
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move-object v4, p3
 
     goto :goto_3
 
-    :cond_3
-    move-object v4, p1
+    :cond_4
+    move-object/from16 v7, p6
 
-    move-object/from16 v2, p5
+    goto :goto_2
 
     :goto_3
-    and-int/lit8 v3, p7, 0x40
+    invoke-static/range {v1 .. v7}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;LCf/t;)Landroidx/work/impl/WorkManagerImpl;
 
-    if-eqz v3, :cond_4
+    move-result-object p0
 
-    sget-object v3, Landroidx/work/impl/WorkManagerImplExtKt$WorkManagerImpl$1;->INSTANCE:Landroidx/work/impl/WorkManagerImplExtKt$WorkManagerImpl$1;
-
-    goto :goto_4
-
-    :cond_4
-    move-object/from16 v3, p6
-
-    :goto_4
-    move-object p2, p0
-
-    move-object p3, p1
-
-    move-object/from16 p4, v0
-
-    move-object/from16 p5, v1
-
-    move-object/from16 p6, v11
-
-    move-object/from16 p7, v2
-
-    move-object/from16 p8, v3
-
-    invoke-static/range {p2 .. p8}, Landroidx/work/impl/WorkManagerImplExtKt;->createWorkManager(Landroid/content/Context;Landroidx/work/Configuration;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/constraints/trackers/Trackers;Landroidx/work/impl/Processor;Lzf/t;)Landroidx/work/impl/WorkManagerImpl;
-
-    move-result-object v0
-
-    return-object v0
+    return-object p0
 .end method
 
-.method public static final createWorkManagerScope(Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)LSg/E;
+.method public static final createWorkManagerScope(Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)LVg/E;
     .locals 1
 
     const-string/jumbo v0, "taskExecutor"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LSg/B;
+    invoke-interface {p0}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LVg/B;
 
     move-result-object p0
 
@@ -717,21 +708,21 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p0}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {p0}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final varargs schedulers([Landroidx/work/impl/Scheduler;)Lzf/t;
+.method public static final varargs schedulers([Landroidx/work/impl/Scheduler;)LCf/t;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "([",
             "Landroidx/work/impl/Scheduler;",
             ")",
-            "Lzf/t<",
+            "LCf/t<",
             "Landroid/content/Context;",
             "Landroidx/work/Configuration;",
             "Landroidx/work/impl/utils/taskexecutor/TaskExecutor;",

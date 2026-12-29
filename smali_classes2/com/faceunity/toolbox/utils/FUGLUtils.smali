@@ -210,7 +210,7 @@
 
     const-string v1, ": glError 0x"
 
-    invoke-static {p0, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -484,15 +484,15 @@
 
     const/4 v3, 0x0
 
-    move v4, p3
+    move v8, p3
+
+    move-object v10, p0
 
     move v5, p1
 
     move v6, p2
 
-    move v8, p3
-
-    move-object v10, p0
+    move v4, p3
 
     .line 9
     invoke-static/range {v2 .. v10}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
@@ -583,13 +583,10 @@
 
     invoke-static {v1}, Landroid/opengl/GLES20;->glDeleteProgram(I)V
 
-    goto :goto_0
+    return v0
 
     :cond_3
-    move v0, v1
-
-    :goto_0
-    return v0
+    return v1
 .end method
 
 .method public static createTextureObject(I)I
@@ -767,7 +764,7 @@
 
     const-string p0, "KIT_FUGLUtils"
 
-    invoke-static {v2, p0, v0}, LA/N;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {v2, p0, v0}, LC/T1;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     return v0
 .end method
@@ -851,7 +848,7 @@
 
     invoke-static {v0}, Landroid/opengl/GLES20;->glDeleteShader(I)V
 
-    move v0, v2
+    return v2
 
     :cond_0
     return v0

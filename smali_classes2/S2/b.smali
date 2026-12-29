@@ -1,29 +1,36 @@
-.class public final LS2/b;
+.class public final synthetic LS2/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/view/View$OnFocusChangeListener;
 
-# static fields
-.field public static final a:LS2/b;
 
-.field public static final b:Ljava/util/LinkedHashMap;
+# instance fields
+.field public final synthetic a:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;)V
+    .locals 0
 
-    new-instance v0, LS2/b;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LS2/b;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;
 
-    sput-object v0, LS2/b;->a:LS2/b;
+    return-void
+.end method
 
-    new-instance v0, Ljava/util/LinkedHashMap;
 
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
+# virtual methods
+.method public final onFocusChange(Landroid/view/View;Z)V
+    .locals 0
 
-    sput-object v0, LS2/b;->b:Ljava/util/LinkedHashMap;
+    sget p1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;->g:I
+
+    iget-object p0, p0, LS2/b;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;->a()V
 
     return-void
 .end method

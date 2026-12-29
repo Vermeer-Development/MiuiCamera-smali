@@ -13,9 +13,6 @@
 .end field
 
 .field private final zab:Lcom/google/android/gms/common/internal/zaj;
-    .annotation runtime Lorg/checkerframework/checker/initialization/qual/NotOnlyInitialized;
-    .end annotation
-.end field
 
 .field private final zac:Ljava/util/ArrayList;
 
@@ -152,7 +149,7 @@
     :cond_1
     const-string p0, "Don\'t know how to handle message: "
 
-    invoke-static {v0, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

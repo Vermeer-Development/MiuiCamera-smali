@@ -17,7 +17,7 @@
     d2 = {
         "Lcom/google/firebase/sessions/SharedSessionRepository;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "appBackground",
         "()V",
         "appForeground",

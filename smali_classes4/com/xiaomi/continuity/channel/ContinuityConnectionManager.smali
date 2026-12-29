@@ -27,11 +27,11 @@
     .end annotation
 .end field
 
-.field private mService:Lwc/f;
+.field private mService:Lyc/f;
 
 
 # direct methods
-.method private constructor <init>(Lwc/f;Landroid/content/Context;)V
+.method private constructor <init>(Lyc/f;Landroid/content/Context;)V
     .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -46,7 +46,7 @@
 
     iput-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mServerChannelListener:Ljava/util/HashMap;
 
-    iput-object p1, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lwc/f;
+    iput-object p1, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lyc/f;
 
     iput-object p2, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mContext:Landroid/content/Context;
 
@@ -62,15 +62,15 @@
 
     invoke-direct {p1, p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$a;-><init>(Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;)V
 
-    invoke-virtual {p0, p1}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->addServiceListener(Lwc/b;)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->addServiceListener(Lyc/b;)V
 
     return-void
 .end method
 
-.method public static synthetic access$002(Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;Lwc/f;)Lwc/f;
+.method public static synthetic access$002(Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;Lyc/f;)Lyc/f;
     .locals 0
 
-    iput-object p1, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lwc/f;
+    iput-object p1, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lyc/f;
 
     return-object p1
 .end method
@@ -100,7 +100,7 @@
 
     const-string v0, "channel.NOTIFY_QOS_STATUS_CHANGED"
 
-    invoke-static {p0, v0}, Lwc/i;->b(Ljava/lang/String;Ljava/lang/String;)Z
+    invoke-static {p0, v0}, Lyc/i;->b(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result p0
 
@@ -116,7 +116,7 @@
 
     const-string v0, "channel.SDK_SUPPORT_NEGOTIATION"
 
-    invoke-static {p0, v0}, Lwc/i;->b(Ljava/lang/String;Ljava/lang/String;)Z
+    invoke-static {p0, v0}, Lyc/i;->b(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result p0
 
@@ -132,7 +132,7 @@
 
     const-string v0, "channel.CONFIRM_WITH_USER_DATA"
 
-    invoke-static {p0, v0}, Lwc/i;->b(Ljava/lang/String;Ljava/lang/String;)Z
+    invoke-static {p0, v0}, Lyc/i;->b(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result p0
 
@@ -151,7 +151,7 @@
 
     if-nez v1, :cond_0
 
-    invoke-static {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getSystemService(Landroid/content/Context;)Lwc/f;
+    invoke-static {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getSystemService(Landroid/content/Context;)Lyc/f;
 
     move-result-object v1
 
@@ -161,7 +161,7 @@
 
     move-result-object p0
 
-    invoke-direct {v2, v1, p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;-><init>(Lwc/f;Landroid/content/Context;)V
+    invoke-direct {v2, v1, p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;-><init>(Lyc/f;Landroid/content/Context;)V
 
     sput-object v2, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->sInstance:Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;
 
@@ -214,13 +214,13 @@
     return-object p0
 .end method
 
-.method private declared-synchronized getService()Lwc/f;
+.method private declared-synchronized getService()Lyc/f;
     .locals 4
 
     monitor-enter p0
 
     :try_start_0
-    iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lwc/f;
+    iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lyc/f;
 
     if-eqz v0, :cond_0
 
@@ -234,7 +234,7 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lwc/f;
+    iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lyc/f;
 
     invoke-interface {v0}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
 
@@ -257,14 +257,14 @@
     :goto_0
     iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mContext:Landroid/content/Context;
 
-    invoke-static {v0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getSystemService(Landroid/content/Context;)Lwc/f;
+    invoke-static {v0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getSystemService(Landroid/content/Context;)Lyc/f;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lwc/f;
+    iput-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lyc/f;
 
     :cond_1
-    iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lwc/f;
+    iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lyc/f;
 
     if-nez v0, :cond_2
 
@@ -278,10 +278,10 @@
 
     const/4 v3, 0x0
 
-    invoke-static {v1, v3, v2, v0}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, v3, v2, v0}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_2
-    iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lwc/f;
+    iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lyc/f;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -298,10 +298,10 @@
     throw v0
 .end method
 
-.method private static getSystemService(Landroid/content/Context;)Lwc/f;
+.method private static getSystemService(Landroid/content/Context;)Lyc/f;
     .locals 9
 
-    invoke-static {p0}, Lwc/d;->a(Landroid/content/Context;)Lwc/d;
+    invoke-static {p0}, Lyc/d;->a(Landroid/content/Context;)Lyc/d;
 
     move-result-object p0
 
@@ -323,13 +323,13 @@
     if-ge v3, v5, :cond_2
 
     :try_start_0
-    iget-object v5, p0, Lwc/d;->b:Lwc/e;
+    iget-object v5, p0, Lyc/d;->b:Lyc/e;
 
-    new-instance v6, Lwc/c;
+    new-instance v6, Lyc/c;
 
     invoke-direct {v6}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {v5, v6}, Lxc/c;->g(Lwc/c;)Lxc/c$a;
+    invoke-virtual {v5, v6}, Lzc/e;->i(Lyc/c;)Lzc/e$a;
 
     move-result-object v5
 
@@ -357,12 +357,12 @@
     :goto_1
     if-eqz v4, :cond_1
 
-    iget-object v5, p0, Lwc/d;->d:Ljava/util/ArrayList;
+    iget-object v5, p0, Lyc/d;->d:Ljava/util/ArrayList;
 
     monitor-enter v5
 
     :try_start_1
-    iget-object v3, p0, Lwc/d;->d:Ljava/util/ArrayList;
+    iget-object v3, p0, Lyc/d;->d:Ljava/util/ArrayList;
 
     invoke-virtual {v3, v0}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
 
@@ -370,7 +370,7 @@
 
     if-nez v3, :cond_0
 
-    iget-object p0, p0, Lwc/d;->d:Ljava/util/ArrayList;
+    iget-object p0, p0, Lyc/d;->d:Ljava/util/ArrayList;
 
     invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -403,7 +403,7 @@
     :goto_4
     if-eqz v4, :cond_4
 
-    sget p0, Lwc/f$a;->a:I
+    sget p0, Lyc/f$a;->a:I
 
     const-string p0, "com.xiaomi.continuity.IContinuityConnectionManager"
 
@@ -413,20 +413,20 @@
 
     if-eqz p0, :cond_3
 
-    instance-of v0, p0, Lwc/f;
+    instance-of v0, p0, Lyc/f;
 
     if-eqz v0, :cond_3
 
-    check-cast p0, Lwc/f;
+    check-cast p0, Lyc/f;
 
     goto :goto_5
 
     :cond_3
-    new-instance p0, Lwc/f$a$a;
+    new-instance p0, Lyc/f$a$a;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v4, p0, Lwc/f$a$a;->a:Landroid/os/IBinder;
+    iput-object v4, p0, Lyc/f$a$a;->a:Landroid/os/IBinder;
 
     :goto_5
     return-object p0
@@ -438,19 +438,19 @@
 
     const-string v1, "getSystemService fail"
 
-    invoke-static {v0, v2, v1, p0}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v0, v2, v1, p0}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-object v2
 .end method
 
 
 # virtual methods
-.method public addServiceListener(Lwc/b;)V
+.method public addServiceListener(Lyc/b;)V
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mContext:Landroid/content/Context;
 
-    invoke-static {p0}, Lwc/d;->a(Landroid/content/Context;)Lwc/d;
+    invoke-static {p0}, Lyc/d;->a(Landroid/content/Context;)Lyc/d;
 
     move-result-object p0
 
@@ -458,7 +458,7 @@
 
     invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object p0, p0, Lwc/d;->c:Ljava/util/concurrent/CopyOnWriteArrayList;
+    iget-object p0, p0, Lyc/d;->c:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {p0, p1}, Ljava/util/concurrent/CopyOnWriteArrayList;->add(Ljava/lang/Object;)Z
 
@@ -468,7 +468,7 @@
 .method public confirmChannel(IILcom/xiaomi/continuity/channel/ChannelConfirmOptions;)I
     .locals 4
 
-    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lwc/f;
+    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lyc/f;
 
     move-result-object v0
 
@@ -485,14 +485,14 @@
 
     if-eqz v3, :cond_0
 
-    invoke-interface {v0, p1, p2, p3}, Lwc/f;->m0(IILcom/xiaomi/continuity/channel/ChannelConfirmOptions;)V
+    invoke-interface {v0, p1, p2, p3}, Lyc/f;->l0(IILcom/xiaomi/continuity/channel/ChannelConfirmOptions;)V
 
-    goto :goto_0
+    return v2
 
     :catch_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->checkApiFeatureUserData()Z
@@ -505,14 +505,13 @@
 
     move-result-object p0
 
-    invoke-interface {v0, p1, p2, p0}, Lwc/f;->g0(IILjava/lang/String;)V
+    invoke-interface {v0, p1, p2, p0}, Lyc/f;->e0(IILjava/lang/String;)V
 
-    goto :goto_0
+    return v2
 
     :cond_1
-    invoke-interface {v0, p1, p2}, Lwc/f;->y(II)V
+    invoke-interface {v0, p1, p2}, Lyc/f;->v(II)V
 
-    :goto_0
     return v2
 
     :cond_2
@@ -522,20 +521,20 @@
 
     const/4 p2, 0x0
 
-    invoke-static {v1, p2, p0, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, p2, p0, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    goto :goto_1
 
-    :goto_1
+    :goto_0
     new-array p1, v2, [Ljava/lang/Object;
 
     const-string p2, "confirmChannel:"
 
-    invoke-static {v1, p0, p2, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, p0, p2, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_2
+    :goto_1
     const p0, 0x10ccc8
 
     return p0
@@ -564,20 +563,18 @@
 
     invoke-static {p5, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    new-instance p5, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$c;
+    new-instance v6, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$c;
 
     invoke-virtual {p3}, Lcom/xiaomi/continuity/channel/ClientChannelOptionsV2;->getTrustLevel()I
 
-    move-result v0
-
-    invoke-direct {p5, p0, v0, p4}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$c;-><init>(Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;ILcom/xiaomi/continuity/channel/ChannelInnerListener;)V
+    invoke-direct {v6, p0, p4}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$c;-><init>(Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;Lcom/xiaomi/continuity/channel/ChannelInnerListener;)V
 
     .line 1
     :try_start_0
-    invoke-virtual {p0, p5}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->addServiceListener(Lwc/b;)V
+    invoke-virtual {p0, v6}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->addServiceListener(Lyc/b;)V
 
     .line 2
-    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lwc/f;
+    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lyc/f;
 
     move-result-object v1
 
@@ -597,33 +594,33 @@
 
     move-object v5, p3
 
-    move-object v6, p5
-
-    invoke-interface/range {v1 .. v6}, Lwc/f;->W(Ljava/lang/String;Lcom/xiaomi/continuity/netbus/LinkAddress;Lcom/xiaomi/continuity/ServiceName;Lcom/xiaomi/continuity/channel/ClientChannelOptionsV2;Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$c;)I
+    invoke-interface/range {v1 .. v6}, Lyc/f;->R(Ljava/lang/String;Lcom/xiaomi/continuity/netbus/LinkAddress;Lcom/xiaomi/continuity/ServiceName;Lcom/xiaomi/continuity/channel/ClientChannelOptionsV2;Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$c;)I
 
     move-result p1
 
     goto :goto_1
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_0
 
     :cond_0
-    iget-object v2, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mPackageName:Ljava/lang/String;
-
-    invoke-virtual {p3}, Lcom/xiaomi/continuity/channel/ClientChannelOptionsV2;->toClientChannelOptions()Lcom/xiaomi/continuity/channel/ClientChannelOptions;
-
-    move-result-object v5
-
     move-object v3, p1
 
     move-object v4, p2
 
-    move-object v6, p5
+    move-object v5, p3
 
-    invoke-interface/range {v1 .. v6}, Lwc/f;->p(Ljava/lang/String;Lcom/xiaomi/continuity/netbus/LinkAddress;Lcom/xiaomi/continuity/ServiceName;Lcom/xiaomi/continuity/channel/ClientChannelOptions;Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$c;)I
+    iget-object v2, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mPackageName:Ljava/lang/String;
+
+    invoke-virtual {v5}, Lcom/xiaomi/continuity/channel/ClientChannelOptionsV2;->toClientChannelOptions()Lcom/xiaomi/continuity/channel/ClientChannelOptions;
+
+    move-result-object v5
+
+    invoke-interface/range {v1 .. v6}, Lyc/f;->n(Ljava/lang/String;Lcom/xiaomi/continuity/netbus/LinkAddress;Lcom/xiaomi/continuity/ServiceName;Lcom/xiaomi/continuity/channel/ClientChannelOptions;Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$c;)I
 
     move-result p1
     :try_end_0
@@ -640,7 +637,7 @@
 
     const-string p4, "createChannel:"
 
-    invoke-static {p3, p1, p4, p2}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p3, p1, p4, p2}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_1
     const/4 p1, -0x3
@@ -649,7 +646,7 @@
     if-gez p1, :cond_2
 
     .line 3
-    invoke-virtual {p0, p5}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lwc/b;)V
+    invoke-virtual {p0, v6}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lyc/b;)V
 
     :cond_2
     return p1
@@ -678,20 +675,18 @@
 
     invoke-static {p5, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    new-instance p5, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$b;
+    new-instance v6, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$b;
 
     invoke-virtual {p3}, Lcom/xiaomi/continuity/channel/ClientChannelOptionsV2;->getTrustLevel()I
 
-    move-result v0
-
-    invoke-direct {p5, p0, v0, p4}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$b;-><init>(Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;ILcom/xiaomi/continuity/channel/ChannelInnerListener;)V
+    invoke-direct {v6, p0, p4}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$b;-><init>(Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;Lcom/xiaomi/continuity/channel/ChannelInnerListener;)V
 
     .line 4
     :try_start_0
-    invoke-virtual {p0, p5}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->addServiceListener(Lwc/b;)V
+    invoke-virtual {p0, v6}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->addServiceListener(Lyc/b;)V
 
     .line 5
-    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lwc/f;
+    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lyc/f;
 
     move-result-object v1
 
@@ -711,33 +706,33 @@
 
     move-object v5, p3
 
-    move-object v6, p5
-
-    invoke-interface/range {v1 .. v6}, Lwc/f;->K(Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/continuity/ServiceName;Lcom/xiaomi/continuity/channel/ClientChannelOptionsV2;Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$b;)I
+    invoke-interface/range {v1 .. v6}, Lyc/f;->G(Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/continuity/ServiceName;Lcom/xiaomi/continuity/channel/ClientChannelOptionsV2;Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$b;)I
 
     move-result p1
 
     goto :goto_1
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_0
 
     :cond_0
-    iget-object v2, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mPackageName:Ljava/lang/String;
-
-    invoke-virtual {p3}, Lcom/xiaomi/continuity/channel/ClientChannelOptionsV2;->toClientChannelOptions()Lcom/xiaomi/continuity/channel/ClientChannelOptions;
-
-    move-result-object v5
-
     move-object v3, p1
 
     move-object v4, p2
 
-    move-object v6, p5
+    move-object v5, p3
 
-    invoke-interface/range {v1 .. v6}, Lwc/f;->u(Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/continuity/ServiceName;Lcom/xiaomi/continuity/channel/ClientChannelOptions;Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$b;)I
+    iget-object v2, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mPackageName:Ljava/lang/String;
+
+    invoke-virtual {v5}, Lcom/xiaomi/continuity/channel/ClientChannelOptionsV2;->toClientChannelOptions()Lcom/xiaomi/continuity/channel/ClientChannelOptions;
+
+    move-result-object v5
+
+    invoke-interface/range {v1 .. v6}, Lyc/f;->r(Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/continuity/ServiceName;Lcom/xiaomi/continuity/channel/ClientChannelOptions;Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$b;)I
 
     move-result p1
     :try_end_0
@@ -754,7 +749,7 @@
 
     const-string p4, "createChannel:"
 
-    invoke-static {p3, p1, p4, p2}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p3, p1, p4, p2}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_1
     const/4 p1, -0x3
@@ -763,7 +758,7 @@
     if-gez p1, :cond_2
 
     .line 6
-    invoke-virtual {p0, p5}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lwc/b;)V
+    invoke-virtual {p0, v6}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lyc/b;)V
 
     :cond_2
     return p1
@@ -772,7 +767,7 @@
 .method public destroyChannel(I)I
     .locals 4
 
-    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lwc/f;
+    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lyc/f;
 
     move-result-object p0
 
@@ -785,7 +780,7 @@
     if-eqz p0, :cond_0
 
     :try_start_0
-    invoke-interface {p0, p1}, Lwc/f;->Z(I)V
+    invoke-interface {p0, p1}, Lyc/f;->T(I)V
 
     return v2
 
@@ -801,7 +796,7 @@
 
     const/4 v3, 0x0
 
-    invoke-static {v1, v3, p0, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, v3, p0, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -812,7 +807,7 @@
 
     const-string v2, "destroyChannel:"
 
-    invoke-static {v1, p0, v2, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, p0, v2, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return v0
 .end method
@@ -824,14 +819,14 @@
 
     if-nez v0, :cond_0
 
-    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lwc/f;
+    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lyc/f;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
     :try_start_0
-    invoke-interface {v0}, Lwc/f;->O()Ljava/lang/String;
+    invoke-interface {v0}, Lyc/f;->K()Ljava/lang/String;
 
     move-result-object v0
 
@@ -856,14 +851,14 @@
 .method public getChannelInfoExt(II)Landroid/os/Bundle;
     .locals 1
 
-    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lwc/f;
+    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lyc/f;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
     :try_start_0
-    invoke-interface {p0, p1, p2}, Lwc/f;->G(II)Landroid/os/Bundle;
+    invoke-interface {p0, p1, p2}, Lyc/f;->B(II)Landroid/os/Bundle;
 
     move-result-object p0
     :try_end_0
@@ -882,7 +877,7 @@
 
     const-string v0, "getChannelInfoExt:"
 
-    invoke-static {p2, p0, v0, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p2, p0, v0, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_0
     new-instance p0, Landroid/os/Bundle;
@@ -901,7 +896,7 @@
 .method public notifyChannelServerConnected(Lcom/xiaomi/continuity/ServiceName;I)V
     .locals 4
 
-    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lwc/f;
+    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lyc/f;
 
     move-result-object v0
 
@@ -918,15 +913,15 @@
 
     const-string v3, "channel.NOTIFY_SERVER_CONNECTED"
 
-    invoke-static {p0, v3}, Lwc/i;->b(Ljava/lang/String;Ljava/lang/String;)Z
+    invoke-static {p0, v3}, Lyc/i;->b(Ljava/lang/String;Ljava/lang/String;)Z
 
     move-result p0
 
     if-eqz p0, :cond_1
 
-    invoke-interface {v0, p1, p2}, Lwc/f;->g(Lcom/xiaomi/continuity/ServiceName;I)V
+    invoke-interface {v0, p1, p2}, Lyc/f;->f(Lcom/xiaomi/continuity/ServiceName;I)V
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p0
@@ -940,28 +935,27 @@
 
     const/4 p2, 0x0
 
-    invoke-static {v2, p2, p0, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, p2, p0, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :goto_0
     new-array p1, v1, [Ljava/lang/Object;
 
     const-string p2, "notifyChannelServerConnected:"
 
-    invoke-static {v2, p0, p2, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, p0, p2, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_1
-    :goto_1
     return-void
 .end method
 
 .method public notifyChannelServerCreateFailed(I)V
     .locals 3
 
-    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lwc/f;
+    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lyc/f;
 
     move-result-object p0
 
@@ -972,9 +966,9 @@
     if-eqz p0, :cond_0
 
     :try_start_0
-    invoke-interface {p0, p1, v1}, Lwc/f;->E(II)V
+    invoke-interface {p0, p1, v1}, Lyc/f;->A(II)V
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p0
@@ -988,20 +982,19 @@
 
     const/4 v2, 0x0
 
-    invoke-static {v0, v2, p0, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v0, v2, p0, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :goto_0
     new-array p1, v1, [Ljava/lang/Object;
 
     const-string v1, "notifyChannelServerCreateFailed:"
 
-    invoke-static {v0, p0, v1, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v0, p0, v1, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -1020,19 +1013,19 @@
 
     if-le p2, v3, :cond_0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_0
-    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lwc/f;
+    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lyc/f;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
     :try_start_0
-    invoke-interface {p0, p1, p2}, Lwc/f;->E(II)V
+    invoke-interface {p0, p1, p2}, Lyc/f;->A(II)V
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p0
@@ -1044,33 +1037,32 @@
 
     new-array p1, v1, [Ljava/lang/Object;
 
-    invoke-static {v2, v0, p0, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v0, p0, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :goto_0
     new-array p1, v1, [Ljava/lang/Object;
 
     const-string p2, "notifyChannelServerCreated:"
 
-    invoke-static {v2, p0, p2, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, p0, p2, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 
     :cond_2
-    :goto_2
+    :goto_1
     const-string v3, "invalid port = "
 
-    invoke-static {p2, v3}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p2
 
     new-array v1, v1, [Ljava/lang/Object;
 
-    invoke-static {v2, v0, p2, v1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v0, p2, v1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->notifyChannelServerCreateFailed(I)V
 
@@ -1104,7 +1096,7 @@
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lwc/f;
+    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lyc/f;
 
     move-result-object v0
 
@@ -1126,7 +1118,7 @@
 
     invoke-direct {v1, p3}, Lcom/xiaomi/continuity/channel/a;-><init>(Lcom/xiaomi/continuity/channel/ChannelInnerListener;)V
 
-    invoke-virtual {p0, v1}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->addServiceListener(Lwc/b;)V
+    invoke-virtual {p0, v1}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->addServiceListener(Lyc/b;)V
 
     iget-object p3, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mServerChannelListener:Ljava/util/HashMap;
 
@@ -1134,7 +1126,7 @@
 
     iget-object p3, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mPackageName:Ljava/lang/String;
 
-    invoke-interface {v0, p3, p1, p2, v1}, Lwc/f;->x(Ljava/lang/String;Lcom/xiaomi/continuity/ServiceName;Lcom/xiaomi/continuity/channel/ServerChannelOptions;Lcom/xiaomi/continuity/channel/a;)I
+    invoke-interface {v0, p3, p1, p2, v1}, Lyc/f;->u(Ljava/lang/String;Lcom/xiaomi/continuity/ServiceName;Lcom/xiaomi/continuity/channel/ServerChannelOptions;Lcom/xiaomi/continuity/channel/a;)I
 
     move-result p2
 
@@ -1144,7 +1136,7 @@
 
     invoke-virtual {p3, p1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {p0, v1}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lwc/b;)V
+    invoke-virtual {p0, v1}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lyc/b;)V
 
     goto :goto_0
 
@@ -1194,7 +1186,7 @@
 
     const-string p3, "RemoteException registerChannelListener:"
 
-    invoke-static {p2, p0, p3, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p2, p0, p3, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :goto_2
     const p0, 0x10ccc8
@@ -1202,16 +1194,16 @@
     return p0
 .end method
 
-.method public removeServiceListener(Lwc/b;)V
+.method public removeServiceListener(Lyc/b;)V
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mContext:Landroid/content/Context;
 
-    invoke-static {p0}, Lwc/d;->a(Landroid/content/Context;)Lwc/d;
+    invoke-static {p0}, Lyc/d;->a(Landroid/content/Context;)Lyc/d;
 
     move-result-object p0
 
-    iget-object p0, p0, Lwc/d;->c:Ljava/util/concurrent/CopyOnWriteArrayList;
+    iget-object p0, p0, Lyc/d;->c:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     invoke-virtual {p0, p1}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
 
@@ -1229,7 +1221,7 @@
 
     invoke-static {p5}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lwc/f;
+    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lyc/f;
 
     move-result-object p0
 
@@ -1242,11 +1234,11 @@
     if-eqz p0, :cond_0
 
     :try_start_0
-    new-instance v3, Lcom/xiaomi/continuity/channel/e;
+    new-instance v3, Lcom/xiaomi/continuity/channel/f;
 
-    invoke-direct {v3, p4, p5}, Lcom/xiaomi/continuity/channel/e;-><init>(Lcom/xiaomi/continuity/channel/SendResultCallback;Ljava/util/concurrent/Executor;)V
+    invoke-direct {v3, p4, p5}, Lcom/xiaomi/continuity/channel/f;-><init>(Lcom/xiaomi/continuity/channel/SendResultCallback;Ljava/util/concurrent/Executor;)V
 
-    invoke-interface {p0, p1, p2, p3, v3}, Lwc/f;->n(I[BLandroid/os/Bundle;Lcom/xiaomi/continuity/channel/e;)I
+    invoke-interface {p0, p1, p2, p3, v3}, Lyc/f;->k(I[BLandroid/os/Bundle;Lcom/xiaomi/continuity/channel/f;)I
 
     move-result p0
 
@@ -1264,7 +1256,7 @@
 
     const/4 p2, 0x0
 
-    invoke-static {v2, p2, p0, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, p2, p0, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1275,7 +1267,7 @@
 
     const-string p2, "send:"
 
-    invoke-static {v2, p0, p2, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, p0, p2, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return v0
 .end method
@@ -1283,7 +1275,7 @@
 .method public unbindService()V
     .locals 5
 
-    iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lwc/f;
+    iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lyc/f;
 
     if-eqz v0, :cond_3
 
@@ -1295,22 +1287,22 @@
 
     const-string v2, "unbind Connection Service"
 
-    invoke-static {v1, v2, v0}, Lzc/a;->c(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, v2, v0}, LBc/a;->c(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mContext:Landroid/content/Context;
 
-    invoke-static {v0}, Lwc/d;->a(Landroid/content/Context;)Lwc/d;
+    invoke-static {v0}, Lyc/d;->a(Landroid/content/Context;)Lyc/d;
 
     move-result-object v0
 
     const-string v1, "continuity_connection"
 
-    iget-object v2, v0, Lwc/d;->d:Ljava/util/ArrayList;
+    iget-object v2, v0, Lyc/d;->d:Ljava/util/ArrayList;
 
     monitor-enter v2
 
     :try_start_0
-    iget-object v3, v0, Lwc/d;->d:Ljava/util/ArrayList;
+    iget-object v3, v0, Lyc/d;->d:Ljava/util/ArrayList;
 
     invoke-virtual {v3, v1}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
 
@@ -1318,7 +1310,7 @@
 
     if-eqz v3, :cond_0
 
-    iget-object v3, v0, Lwc/d;->d:Ljava/util/ArrayList;
+    iget-object v3, v0, Lyc/d;->d:Ljava/util/ArrayList;
 
     invoke-virtual {v3, v1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
@@ -1331,7 +1323,7 @@
 
     :cond_0
     :goto_0
-    iget-object v1, v0, Lwc/d;->d:Ljava/util/ArrayList;
+    iget-object v1, v0, Lyc/d;->d:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
 
@@ -1341,7 +1333,7 @@
 
     if-nez v1, :cond_1
 
-    iget-object v1, v0, Lwc/d;->d:Ljava/util/ArrayList;
+    iget-object v1, v0, Lyc/d;->d:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
@@ -1349,7 +1341,7 @@
 
     if-ne v1, v3, :cond_2
 
-    iget-object v1, v0, Lwc/d;->d:Ljava/util/ArrayList;
+    iget-object v1, v0, Lyc/d;->d:Ljava/util/ArrayList;
 
     const-string v4, "universal_feature_manager_service"
 
@@ -1360,21 +1352,21 @@
     if-eqz v1, :cond_2
 
     :cond_1
-    iget-object v1, v0, Lwc/d;->d:Ljava/util/ArrayList;
+    iget-object v1, v0, Lyc/d;->d:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
 
-    iget-object v0, v0, Lwc/d;->b:Lwc/e;
+    iget-object v0, v0, Lyc/d;->b:Lyc/e;
 
-    iput-boolean v3, v0, Lxc/c;->m:Z
+    iput-boolean v3, v0, Lzc/e;->m:Z
 
-    iget-object v1, v0, Lxc/c;->h:Landroid/os/Handler;
+    iget-object v1, v0, Lzc/e;->h:Landroid/os/Handler;
 
-    new-instance v3, Ls2/d;
+    new-instance v3, Lrc/b;
 
-    const/4 v4, 0x2
+    const/4 v4, 0x3
 
-    invoke-direct {v3, v0, v4}, Ls2/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, v0, v4}, Lrc/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1388,11 +1380,11 @@
     const/4 v0, 0x0
 
     :try_start_1
-    iput-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lwc/f;
+    iput-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->mService:Lyc/f;
 
     monitor-exit p0
 
-    goto :goto_2
+    return-void
 
     :catchall_1
     move-exception v0
@@ -1412,7 +1404,6 @@
     throw p0
 
     :cond_3
-    :goto_2
     return-void
 .end method
 
@@ -1447,15 +1438,15 @@
 
     if-eqz v3, :cond_1
 
-    invoke-virtual {p0, v3}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lwc/b;)V
+    invoke-virtual {p0, v3}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lyc/b;)V
 
-    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lwc/f;
+    invoke-direct {p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->getService()Lyc/f;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0, p1}, Lwc/f;->r0(Lcom/xiaomi/continuity/ServiceName;)I
+    invoke-interface {p0, p1}, Lyc/f;->q0(Lcom/xiaomi/continuity/ServiceName;)I
 
     move-result p0
 
@@ -1475,7 +1466,7 @@
 
     new-array v3, v1, [Ljava/lang/Object;
 
-    invoke-static {p0, v4, p1, v3}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p0, v4, p1, v3}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     monitor-exit v2
 
@@ -1488,11 +1479,11 @@
 
     new-array v3, v1, [Ljava/lang/Object;
 
-    invoke-static {p0, v4, p1, v3}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    monitor-exit v2
+    invoke-static {p0, v4, p1, v3}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     const p0, 0x10d498
+
+    monitor-exit v2
 
     return p0
 
@@ -1515,7 +1506,7 @@
 
     const-string v2, "unregisterChannelListener:"
 
-    invoke-static {v1, p0, v2, p1}, Lzc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, p0, v2, p1}, LBc/a;->b(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return v0
 .end method

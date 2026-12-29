@@ -217,9 +217,9 @@
     monitor-enter v2
 
     :try_start_2
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEglSurfaceLocked()V
+    invoke-direct {v1}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEglSurfaceLocked()V
 
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEGLContextLocked()V
+    invoke-direct {v1}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEGLContextLocked()V
 
     monitor-exit v2
 
@@ -279,9 +279,9 @@
 
     if-eqz v15, :cond_5
 
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEglSurfaceLocked()V
+    invoke-direct {v1}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEglSurfaceLocked()V
 
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEGLContextLocked()V
+    invoke-direct {v1}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEGLContextLocked()V
 
     iput-boolean v0, v1, Lcom/faceunity/core/weight/GLTextureView$GLThread;->shouldReleaseEGLContext:Z
 
@@ -290,9 +290,9 @@
     :cond_5
     if-eqz v3, :cond_6
 
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEglSurfaceLocked()V
+    invoke-direct {v1}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEglSurfaceLocked()V
 
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEGLContextLocked()V
+    invoke-direct {v1}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEGLContextLocked()V
 
     move v3, v0
 
@@ -303,7 +303,7 @@
 
     if-eqz v15, :cond_7
 
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEglSurfaceLocked()V
+    invoke-direct {v1}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEglSurfaceLocked()V
 
     :cond_7
     if-eqz v2, :cond_a
@@ -345,7 +345,7 @@
     if-eqz v15, :cond_a
 
     :cond_9
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEGLContextLocked()V
+    invoke-direct {v1}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEGLContextLocked()V
 
     :cond_a
     if-eqz v2, :cond_b
@@ -377,7 +377,7 @@
 
     if-eqz v2, :cond_c
 
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEglSurfaceLocked()V
+    invoke-direct {v1}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEglSurfaceLocked()V
 
     :cond_c
     const/4 v2, 0x1
@@ -427,7 +427,7 @@
     move v13, v4
 
     :cond_f
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->readyToDraw()Z
+    invoke-direct {v1}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->readyToDraw()Z
 
     move-result v2
 
@@ -790,9 +790,9 @@
     monitor-enter v2
 
     :try_start_d
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEglSurfaceLocked()V
+    invoke-direct {v1}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEglSurfaceLocked()V
 
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEGLContextLocked()V
+    invoke-direct {v1}, Lcom/faceunity/core/weight/GLTextureView$GLThread;->stopEGLContextLocked()V
 
     monitor-exit v2
     :try_end_d
@@ -816,42 +816,41 @@
 
     iget-boolean v0, p0, Lcom/faceunity/core/weight/GLTextureView$GLThread;->paused:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     iget-boolean v0, p0, Lcom/faceunity/core/weight/GLTextureView$GLThread;->hasSurface:Z
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     iget-boolean v0, p0, Lcom/faceunity/core/weight/GLTextureView$GLThread;->surfaceIsBad:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     iget v0, p0, Lcom/faceunity/core/weight/GLTextureView$GLThread;->width:I
 
-    if-lez v0, :cond_0
+    if-lez v0, :cond_1
 
     iget v0, p0, Lcom/faceunity/core/weight/GLTextureView$GLThread;->height:I
 
-    if-lez v0, :cond_0
+    if-lez v0, :cond_1
 
     iget-boolean v0, p0, Lcom/faceunity/core/weight/GLTextureView$GLThread;->requestRender:Z
 
     const/4 v1, 0x1
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
 
     iget p0, p0, Lcom/faceunity/core/weight/GLTextureView$GLThread;->renderMode:I
 
-    if-ne p0, v1, :cond_0
-
-    goto :goto_0
+    if-ne p0, v1, :cond_1
 
     :cond_0
-    const/4 v1, 0x0
+    return v1
 
     :cond_1
-    :goto_0
-    return v1
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method private stopEGLContextLocked()V
@@ -919,12 +918,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1386,14 +1384,13 @@
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    :catch_0
     invoke-static {}, Lcom/faceunity/core/weight/GLTextureView;->access$700()Lcom/faceunity/core/weight/GLTextureView$GLThreadManager;
 
     move-result-object v0
 
     invoke-virtual {v0, p0}, Lcom/faceunity/core/weight/GLTextureView$GLThreadManager;->threadExiting(Lcom/faceunity/core/weight/GLTextureView$GLThread;)V
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception v0
@@ -1406,7 +1403,13 @@
 
     throw v0
 
-    :goto_0
+    :catch_0
+    invoke-static {}, Lcom/faceunity/core/weight/GLTextureView;->access$700()Lcom/faceunity/core/weight/GLTextureView$GLThreadManager;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Lcom/faceunity/core/weight/GLTextureView$GLThreadManager;->threadExiting(Lcom/faceunity/core/weight/GLTextureView$GLThread;)V
+
     return-void
 .end method
 

@@ -4,10 +4,10 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
+.annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
-.annotation build Lcom/google/common/annotations/GwtIncompatible;
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
 .end annotation
 
 .annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
@@ -42,46 +42,8 @@
 
 .field private static final LARGE_LAZY_CUTOFF:I = 0x400
 
-.field private static final READ_WRITE_LOCK_SUPPLIER:Lcom/google/common/base/Supplier;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lcom/google/common/base/Supplier<",
-            "Ljava/util/concurrent/locks/ReadWriteLock;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field private static final WEAK_SAFE_READ_WRITE_LOCK_SUPPLIER:Lcom/google/common/base/Supplier;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lcom/google/common/base/Supplier<",
-            "Ljava/util/concurrent/locks/ReadWriteLock;",
-            ">;"
-        }
-    .end annotation
-.end field
-
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Lcom/google/common/util/concurrent/Striped$5;
-
-    invoke-direct {v0}, Lcom/google/common/util/concurrent/Striped$5;-><init>()V
-
-    sput-object v0, Lcom/google/common/util/concurrent/Striped;->READ_WRITE_LOCK_SUPPLIER:Lcom/google/common/base/Supplier;
-
-    new-instance v0, Lcom/google/common/util/concurrent/Striped$6;
-
-    invoke-direct {v0}, Lcom/google/common/util/concurrent/Striped$6;-><init>()V
-
-    sput-object v0, Lcom/google/common/util/concurrent/Striped;->WEAK_SAFE_READ_WRITE_LOCK_SUPPLIER:Lcom/google/common/base/Supplier;
-
-    return-void
-.end method
-
 .method private constructor <init>()V
     .locals 0
 
@@ -98,6 +60,16 @@
     invoke-direct {p0}, Lcom/google/common/util/concurrent/Striped;-><init>()V
 
     return-void
+.end method
+
+.method public static synthetic a(I)Ljava/util/concurrent/Semaphore;
+    .locals 0
+
+    invoke-static {p0}, Lcom/google/common/util/concurrent/Striped;->lambda$semaphore$1(I)Ljava/util/concurrent/Semaphore;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 .method public static synthetic access$200(I)I
@@ -118,6 +90,26 @@
     move-result p0
 
     return p0
+.end method
+
+.method public static synthetic b()Ljava/util/concurrent/locks/Lock;
+    .locals 1
+
+    invoke-static {}, Lcom/google/common/util/concurrent/Striped;->lambda$lazyWeakLock$0()Ljava/util/concurrent/locks/Lock;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public static synthetic c(I)Ljava/util/concurrent/Semaphore;
+    .locals 0
+
+    invoke-static {p0}, Lcom/google/common/util/concurrent/Striped;->lambda$lazyWeakSemaphore$2(I)Ljava/util/concurrent/Semaphore;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 .method private static ceilToPowerOfTwo(I)I
@@ -163,6 +155,40 @@
     return-object v0
 .end method
 
+.method private static synthetic lambda$lazyWeakLock$0()Ljava/util/concurrent/locks/Lock;
+    .locals 2
+
+    new-instance v0, Ljava/util/concurrent/locks/ReentrantLock;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Ljava/util/concurrent/locks/ReentrantLock;-><init>(Z)V
+
+    return-object v0
+.end method
+
+.method private static synthetic lambda$lazyWeakSemaphore$2(I)Ljava/util/concurrent/Semaphore;
+    .locals 2
+
+    new-instance v0, Ljava/util/concurrent/Semaphore;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, v1}, Ljava/util/concurrent/Semaphore;-><init>(IZ)V
+
+    return-object v0
+.end method
+
+.method private static synthetic lambda$semaphore$1(I)Ljava/util/concurrent/Semaphore;
+    .locals 1
+
+    new-instance v0, Lcom/google/common/util/concurrent/Striped$PaddedSemaphore;
+
+    invoke-direct {v0, p0}, Lcom/google/common/util/concurrent/Striped$PaddedSemaphore;-><init>(I)V
+
+    return-object v0
+.end method
+
 .method private static lazy(ILcom/google/common/base/Supplier;)Lcom/google/common/util/concurrent/Striped;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
@@ -189,14 +215,13 @@
 
     invoke-direct {v0, p0, p1}, Lcom/google/common/util/concurrent/Striped$SmallLazyStriped;-><init>(ILcom/google/common/base/Supplier;)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/google/common/util/concurrent/Striped$LargeLazyStriped;
 
     invoke-direct {v0, p0, p1}, Lcom/google/common/util/concurrent/Striped$LargeLazyStriped;-><init>(ILcom/google/common/base/Supplier;)V
 
-    :goto_0
     return-object v0
 .end method
 
@@ -211,9 +236,9 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/google/common/util/concurrent/Striped$2;
+    new-instance v0, Lcom/google/common/util/concurrent/y;
 
-    invoke-direct {v0}, Lcom/google/common/util/concurrent/Striped$2;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     invoke-static {p0, v0}, Lcom/google/common/util/concurrent/Striped;->lazy(ILcom/google/common/base/Supplier;)Lcom/google/common/util/concurrent/Striped;
 
@@ -233,7 +258,9 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/google/common/util/concurrent/Striped;->WEAK_SAFE_READ_WRITE_LOCK_SUPPLIER:Lcom/google/common/base/Supplier;
+    new-instance v0, Lcom/google/common/util/concurrent/u;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     invoke-static {p0, v0}, Lcom/google/common/util/concurrent/Striped;->lazy(ILcom/google/common/base/Supplier;)Lcom/google/common/util/concurrent/Striped;
 
@@ -253,9 +280,9 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/google/common/util/concurrent/Striped$4;
+    new-instance v0, Lcom/google/common/util/concurrent/x;
 
-    invoke-direct {v0, p1}, Lcom/google/common/util/concurrent/Striped$4;-><init>(I)V
+    invoke-direct {v0, p1}, Lcom/google/common/util/concurrent/x;-><init>(I)V
 
     invoke-static {p0, v0}, Lcom/google/common/util/concurrent/Striped;->lazy(ILcom/google/common/base/Supplier;)Lcom/google/common/util/concurrent/Striped;
 
@@ -275,9 +302,9 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/google/common/util/concurrent/Striped$1;
+    new-instance v0, Lcom/google/common/util/concurrent/v;
 
-    invoke-direct {v0}, Lcom/google/common/util/concurrent/Striped$1;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     invoke-static {p0, v0}, Lcom/google/common/util/concurrent/Striped;->custom(ILcom/google/common/base/Supplier;)Lcom/google/common/util/concurrent/Striped;
 
@@ -297,7 +324,9 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/google/common/util/concurrent/Striped;->READ_WRITE_LOCK_SUPPLIER:Lcom/google/common/base/Supplier;
+    new-instance v0, Lcom/google/common/util/concurrent/z;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     invoke-static {p0, v0}, Lcom/google/common/util/concurrent/Striped;->custom(ILcom/google/common/base/Supplier;)Lcom/google/common/util/concurrent/Striped;
 
@@ -317,9 +346,9 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/google/common/util/concurrent/Striped$3;
+    new-instance v0, Lcom/google/common/util/concurrent/w;
 
-    invoke-direct {v0, p1}, Lcom/google/common/util/concurrent/Striped$3;-><init>(I)V
+    invoke-direct {v0, p1}, Lcom/google/common/util/concurrent/w;-><init>(I)V
 
     invoke-static {p0, v0}, Lcom/google/common/util/concurrent/Striped;->custom(ILcom/google/common/base/Supplier;)Lcom/google/common/util/concurrent/Striped;
 

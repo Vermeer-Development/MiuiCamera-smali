@@ -2,96 +2,125 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/view/animation/Interpolator;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Landroid/graphics/Paint;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final a:Landroid/graphics/Paint;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TT;"
+        }
+    .end annotation
+.end field
+
+.field public b:[I
+
+
+# direct methods
+.method public constructor <init>(Landroid/graphics/Paint;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lij/b;->b:[I
+
+    iput-object p1, p0, Lij/b;->a:Landroid/graphics/Paint;
+
+    const/16 p0, 0xff
+
+    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setAlpha(I)V
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final getInterpolation(F)F
-    .locals 6
+.method public final a([I)Z
+    .locals 1
 
-    const/high16 p0, 0x3f800000    # 1.0f
+    iput-object p1, p0, Lij/b;->b:[I
 
-    sub-float p1, p0, p1
+    iget-object p0, p0, Lij/b;->a:Landroid/graphics/Paint;
 
-    float-to-double v0, p1
+    invoke-virtual {p0}, Landroid/graphics/Paint;->getColor()I
 
-    const-wide v2, 0x3fd745d1745d1746L    # 0.36363636363636365
+    move-result p1
 
-    cmpg-double v2, v0, v2
+    const/4 v0, 0x0
 
-    const/high16 v3, 0x40f20000    # 7.5625f
+    invoke-virtual {p0, v0}, Landroid/graphics/Paint;->setColor(I)V
 
-    if-gez v2, :cond_0
+    if-eqz p1, :cond_0
 
-    mul-float/2addr v3, p1
-
-    mul-float/2addr v3, p1
-
-    goto :goto_1
-
-    :cond_0
-    const-wide v4, 0x3fe745d1745d1746L    # 0.7272727272727273
-
-    cmpg-double p1, v0, v4
-
-    if-gez p1, :cond_1
-
-    const-wide v4, 0x3fe1745d1745d174L    # 0.5454545454545454
-
-    sub-double/2addr v0, v4
-
-    double-to-float p1, v0
-
-    mul-float/2addr v3, p1
-
-    mul-float/2addr v3, p1
-
-    const/high16 p1, 0x3f400000    # 0.75f
-
-    :goto_0
-    add-float/2addr v3, p1
-
-    goto :goto_1
-
-    :cond_1
-    const-wide v4, 0x3fed1745d1745d17L    # 0.9090909090909091
-
-    cmpg-double p1, v0, v4
-
-    if-gez p1, :cond_2
-
-    const-wide v4, 0x3fea2e8ba2e8ba2fL    # 0.8181818181818182
-
-    sub-double/2addr v0, v4
-
-    double-to-float p1, v0
-
-    mul-float/2addr v3, p1
-
-    mul-float/2addr v3, p1
-
-    const/high16 p1, 0x3f700000    # 0.9375f
-
-    goto :goto_0
-
-    :cond_2
-    const-wide v4, 0x3fee8ba2e8ba2e8cL    # 0.9545454545454546
-
-    sub-double/2addr v0, v4
-
-    double-to-float p1, v0
-
-    mul-float/2addr v3, p1
-
-    mul-float/2addr v3, p1
-
-    const/high16 p1, 0x3f7c0000    # 0.984375f
-
-    goto :goto_0
-
-    :goto_1
-    sub-float/2addr p0, v3
+    const/4 p0, 0x1
 
     return p0
+
+    :cond_0
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "color=#"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lij/b;->a:Landroid/graphics/Paint;
+
+    invoke-virtual {v1}, Landroid/graphics/Paint;->getColor()I
+
+    move-result v1
+
+    invoke-static {v1}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", state="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, Lij/b;->b:[I
+
+    if-eqz p0, :cond_0
+
+    invoke-static {p0}, Ljava/util/Arrays;->toString([I)Ljava/lang/String;
+
+    move-result-object p0
+
+    goto :goto_0
+
+    :cond_0
+    const-string p0, "null"
+
+    :goto_0
+    const-string v1, ", colorList=null"
+
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

@@ -23,7 +23,7 @@
         "Landroid/os/Bundle;",
         "saveState",
         "()Landroid/os/Bundle;",
-        "Lkf/A;",
+        "Lnf/x;",
         "performRestore",
         "()V",
         "",
@@ -38,7 +38,7 @@
         "Landroid/os/Bundle;",
         "Landroidx/lifecycle/SavedStateHandlesVM;",
         "viewModel$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getViewModel",
         "()Landroidx/lifecycle/SavedStateHandlesVM;",
         "viewModel",
@@ -61,7 +61,7 @@
 
 .field private final savedStateRegistry:Landroidx/savedstate/SavedStateRegistry;
 
-.field private final viewModel$delegate:Lkf/f;
+.field private final viewModel$delegate:Lnf/e;
 
 
 # direct methods
@@ -84,11 +84,11 @@
 
     invoke-direct {p1, p2}, Landroidx/lifecycle/SavedStateHandlesProvider$viewModel$2;-><init>(Landroidx/lifecycle/ViewModelStoreOwner;)V
 
-    invoke-static {p1}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {p1}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/lifecycle/SavedStateHandlesProvider;->viewModel$delegate:Lkf/f;
+    iput-object p1, p0, Landroidx/lifecycle/SavedStateHandlesProvider;->viewModel$delegate:Lnf/e;
 
     return-void
 .end method
@@ -96,9 +96,9 @@
 .method private final getViewModel()Landroidx/lifecycle/SavedStateHandlesVM;
     .locals 0
 
-    iget-object p0, p0, Landroidx/lifecycle/SavedStateHandlesProvider;->viewModel$delegate:Lkf/f;
+    iget-object p0, p0, Landroidx/lifecycle/SavedStateHandlesProvider;->viewModel$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 

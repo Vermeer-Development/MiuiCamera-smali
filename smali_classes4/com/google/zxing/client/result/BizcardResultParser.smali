@@ -22,7 +22,7 @@
     :cond_0
     if-nez p1, :cond_1
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     new-instance v0, Ljava/lang/StringBuilder;
@@ -41,7 +41,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -169,33 +168,31 @@
 
     invoke-static {v4, v0, v2}, Lcom/google/zxing/client/result/AbstractDoCoMoResultParser;->matchSingleDoCoMoPrefixedField(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v4
 
     .line 12
-    const-string v4, "F:"
+    const-string v5, "F:"
 
-    invoke-static {v4, v0, v2}, Lcom/google/zxing/client/result/AbstractDoCoMoResultParser;->matchSingleDoCoMoPrefixedField(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v5, v0, v2}, Lcom/google/zxing/client/result/AbstractDoCoMoResultParser;->matchSingleDoCoMoPrefixedField(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v5
 
     .line 13
-    const-string v4, "E:"
+    const-string v6, "E:"
 
-    invoke-static {v4, v0, v2}, Lcom/google/zxing/client/result/AbstractDoCoMoResultParser;->matchSingleDoCoMoPrefixedField(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v6, v0, v2}, Lcom/google/zxing/client/result/AbstractDoCoMoResultParser;->matchSingleDoCoMoPrefixedField(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v0
 
     .line 14
     new-instance v2, Lcom/google/zxing/client/result/AddressBookParsedResult;
 
-    move-object v4, v2
-
     invoke-static {v1}, Lcom/google/zxing/client/result/ResultParser;->maybeWrap(Ljava/lang/String;)[Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v1
 
     .line 15
-    invoke-static {v3, v6, v7}, Lcom/google/zxing/client/result/BizcardResultParser;->buildPhoneNumbers(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)[Ljava/lang/String;
+    invoke-static {v3, v4, v5}, Lcom/google/zxing/client/result/BizcardResultParser;->buildPhoneNumbers(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object v8
 
@@ -224,9 +221,13 @@
 
     const/16 v17, 0x0
 
+    move-object v5, v1
+
+    move-object v4, v2
+
     invoke-direct/range {v4 .. v20}, Lcom/google/zxing/client/result/AddressBookParsedResult;-><init>([Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)V
 
-    return-object v2
+    return-object v4
 .end method
 
 .method public bridge synthetic parse(Lcom/google/zxing/Result;)Lcom/google/zxing/client/result/ParsedResult;

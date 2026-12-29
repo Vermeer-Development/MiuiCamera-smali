@@ -29,7 +29,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "LI0/c;",
+            "LK0/c;",
             ">;"
         }
     .end annotation
@@ -42,7 +42,7 @@
 
     const-string v0, "ListScreen"
 
-    invoke-static {v0}, LFb/b;->a(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, LHb/b;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -110,7 +110,7 @@
 
     iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->mItemDecoration:Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;
 
-    const p2, 0x7f0805f1
+    const p2, 0x7f0805f2
 
     invoke-static {p1, p2}, Landroidx/core/content/ContextCompat;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
@@ -133,30 +133,28 @@
     goto :goto_0
 
     :cond_0
-    const/16 p1, 0x64
+    const/16 p2, 0x64
 
-    move v3, p1
+    move v3, p2
 
     move v4, v3
 
     :goto_0
-    new-instance p1, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter;
+    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter;
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->getFriendShotWizard()Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-virtual {p2}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->getActivity()Lcom/android/camera/ActivityBase;
+    invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->getActivity()Lcom/android/camera/ActivityBase;
 
     move-result-object v1
-
-    move-object v0, p1
 
     move-object v5, p0
 
     invoke-direct/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter;-><init>(Landroid/content/Context;Ljava/util/List;IILandroid/view/View$OnClickListener;)V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->mAdapter:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter;
+    iput-object v0, v5, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->mAdapter:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter;
 
     return-void
 .end method
@@ -169,10 +167,10 @@
     return-void
 .end method
 
-.method public static synthetic c(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;LI0/c;Landroid/content/DialogInterface;I)V
+.method public static synthetic c(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;LK0/c;Landroid/content/DialogInterface;I)V
     .locals 0
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->lambda$showConfirmDialog$2(LI0/c;Landroid/content/DialogInterface;I)V
+    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->lambda$showConfirmDialog$2(LK0/c;Landroid/content/DialogInterface;I)V
 
     return-void
 .end method
@@ -200,13 +198,13 @@
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->getRemoteDeviceById(Ljava/lang/String;)LI0/c;
+    invoke-virtual {v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->getRemoteDeviceById(Ljava/lang/String;)LK0/c;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    iget v0, p1, LI0/c;->i:I
+    iget v0, p1, LK0/c;->i:I
 
     const/4 v1, 0x1
 
@@ -220,7 +218,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v2, p1, LI0/c;->i:I
+    iget v2, p1, LK0/c;->i:I
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -234,12 +232,12 @@
 
     invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->showConfirmDialog(LI0/c;)V
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->showConfirmDialog(LK0/c;)V
 
     return-void
 
     :cond_0
-    invoke-static {}, LV3/U;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/U;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
@@ -253,11 +251,11 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/U;
+    check-cast p0, LX3/U;
 
-    invoke-interface {p0}, LV3/U;->tryStopFriendProcess()Z
+    invoke-interface {p0}, LX3/U;->tryStopFriendProcess()Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->getFriendShotWizard()Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;
@@ -272,7 +270,6 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->dismiss()V
 
-    :goto_0
     return-void
 .end method
 
@@ -289,7 +286,7 @@
     return-void
 .end method
 
-.method private lambda$showConfirmDialog$2(LI0/c;Landroid/content/DialogInterface;I)V
+.method private lambda$showConfirmDialog$2(LK0/c;Landroid/content/DialogInterface;I)V
     .locals 0
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->getFriendShotWizard()Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;
@@ -318,15 +315,15 @@
 
     invoke-virtual {p2}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->sendCancelConnect()V
 
-    const p2, 0x7f140720
+    const p2, 0x7f14077c
 
     invoke-virtual {p0, p2}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->setAlertDialogTitle(I)V
 
     const/4 p2, 0x0
 
-    iput p2, p1, LI0/c;->i:I
+    iput p2, p1, LK0/c;->i:I
 
-    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->onConnectivityStateChanged(LI0/c;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->onConnectivityStateChanged(LK0/c;)V
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->getFriendShotWizard()Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;
 
@@ -334,15 +331,15 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->stopClientChannel()V
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string p1, "key_multi_link_click"
 
-    iput-object p1, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object p1, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p1, LUb/f;
+    new-instance p1, LWb/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -350,34 +347,34 @@
 
     invoke-direct {p2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p2, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object p2, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance p2, Ljava/util/LinkedHashMap;
 
     invoke-direct {p2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p2, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object p2, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance p2, Ljava/util/LinkedHashMap;
 
     invoke-direct {p2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p2, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object p2, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p1, p0, LUb/h;->b:LUb/f;
+    iput-object p1, p0, LWb/h;->b:LWb/f;
 
     const-string p1, "attr_feature_name"
 
     const-string p2, "cancel_connect"
 
-    invoke-virtual {p0, p2, p1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, p2, p1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     return-void
 .end method
 
-.method private refreshData(LI0/c;)V
+.method private refreshData(LK0/c;)V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->mRemoteDeviceList:Ljava/util/List;
@@ -398,7 +395,7 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget v0, p1, LI0/c;->h:I
+    iget v0, p1, LK0/c;->h:I
 
     const/4 v1, 0x2
 
@@ -447,7 +444,7 @@
     return-void
 .end method
 
-.method private showConfirmDialog(LI0/c;)V
+.method private showConfirmDialog(LK0/c;)V
     .locals 4
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -472,13 +469,13 @@
 
     move-result-object v1
 
-    iget-object v2, p1, LI0/c;->d:Ljava/lang/String;
+    iget-object v2, p1, LK0/c;->d:Ljava/lang/String;
 
     filled-new-array {v2}, [Ljava/lang/Object;
 
     move-result-object v2
 
-    const v3, 0x7f140f7c
+    const v3, 0x7f1410ef
 
     invoke-virtual {v1, v3, v2}, Lcom/android/camera/ActivityBase;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -486,21 +483,21 @@
 
     invoke-virtual {v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->q(Ljava/lang/CharSequence;)V
 
-    new-instance v1, LE2/o;
+    new-instance v1, LT1/f;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x2
 
-    invoke-direct {v1, v2, p0}, LE2/o;-><init>(ILandroid/view/View$OnClickListener;)V
+    invoke-direct {v1, p0, v2}, LT1/f;-><init>(Ljava/lang/Object;I)V
 
-    const v2, 0x7f140599
+    const v2, 0x7f1405e2
 
     invoke-virtual {v0, v2, v1}, Lmiuix/appcompat/app/AlertDialog$a;->u(ILandroid/content/DialogInterface$OnClickListener;)V
 
-    new-instance v1, Lg6/a;
+    new-instance v1, Li6/a;
 
-    invoke-direct {v1, p0, p1}, Lg6/a;-><init>(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;LI0/c;)V
+    invoke-direct {v1, p0, p1}, Li6/a;-><init>(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;LK0/c;)V
 
-    const p1, 0x7f14059e
+    const p1, 0x7f1405e7
 
     invoke-virtual {v0, p1, v1}, Lmiuix/appcompat/app/AlertDialog$a;->D(ILandroid/content/DialogInterface$OnClickListener;)V
 
@@ -527,10 +524,10 @@
 
 
 # virtual methods
-.method public onAvailabilityStateChanged(LI0/c;)V
+.method public onAvailabilityStateChanged(LK0/c;)V
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->refreshData(LI0/c;)V
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->refreshData(LK0/c;)V
 
     return-void
 .end method
@@ -571,7 +568,7 @@
 
     move-result v1
 
-    const v2, 0x7f140f87
+    const v2, 0x7f1410fa
 
     if-eqz v1, :cond_1
 
@@ -683,7 +680,7 @@
 
     move-result-object v3
 
-    invoke-virtual {v3, v1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->getRemoteDeviceById(Ljava/lang/String;)LI0/c;
+    invoke-virtual {v3, v1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->getRemoteDeviceById(Ljava/lang/String;)LK0/c;
 
     move-result-object v1
 
@@ -698,31 +695,37 @@
     return-void
 
     :cond_3
-    iget v3, v1, LI0/c;->i:I
+    iget v3, v1, LK0/c;->i:I
 
     const/4 v4, 0x1
 
     if-ne v3, v4, :cond_4
 
-    invoke-direct {p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->showConfirmDialog(LI0/c;)V
+    invoke-direct {p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->showConfirmDialog(LK0/c;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     const/4 v1, 0x5
 
-    if-eq v3, v1, :cond_5
+    if-eq v3, v1, :cond_6
 
     const/4 v1, 0x4
 
-    if-eq v3, v1, :cond_5
+    if-eq v3, v1, :cond_6
 
-    if-ne v3, v0, :cond_7
+    if-ne v3, v0, :cond_5
+
+    goto :goto_0
 
     :cond_5
+    return-void
+
+    :cond_6
+    :goto_0
     iget-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->isBlockTouch:Z
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_7
 
     sget-object p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->TAG:Ljava/lang/String;
 
@@ -736,7 +739,7 @@
 
     return-void
 
-    :cond_6
+    :cond_7
     invoke-virtual {p0, v2}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->setAlertDialogTitle(I)V
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->getFriendShotWizard()Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;
@@ -773,8 +776,6 @@
 
     invoke-virtual {p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->startTimer(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;)V
 
-    :cond_7
-    :goto_0
     return-void
 
     :cond_8
@@ -788,7 +789,7 @@
     return-void
 .end method
 
-.method public onConnectivityStateChanged(LI0/c;)V
+.method public onConnectivityStateChanged(LK0/c;)V
     .locals 3
 
     sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->TAG:Ljava/lang/String;
@@ -799,7 +800,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v2, p1, LI0/c;->i:I
+    iget v2, p1, LK0/c;->i:I
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -811,18 +812,18 @@
 
     invoke-static {v2, v0, v1}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
-    iget p1, p1, LI0/c;->i:I
+    iget p1, p1, LK0/c;->i:I
 
     packed-switch p1, :pswitch_data_0
 
-    goto :goto_0
+    return-void
 
     :pswitch_0
     const/4 p1, 0x1
 
     iput-boolean p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->isBlockTouch:Z
 
-    const p1, 0x7f140720
+    const p1, 0x7f14077c
 
     invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->setAlertDialogTitle(I)V
 
@@ -846,7 +847,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->startTimer(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_1
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->getFriendShotWizard()Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;
@@ -863,14 +864,13 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->dismiss()V
 
-    goto :goto_0
+    return-void
 
     :pswitch_2
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->mAdapter:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter;
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    :goto_0
     return-void
 
     :pswitch_data_0
@@ -912,15 +912,15 @@
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->mConfirmationDialog:Lmiuix/appcompat/app/AlertDialog;
 
     :cond_0
-    sget-object v0, LAb/A$b;->a:LAb/A;
+    sget-object v0, LCb/y$b;->a:LCb/y;
 
-    invoke-virtual {v0}, LAb/A;->d()Z
+    invoke-virtual {v0}, LCb/y;->d()Z
 
     move-result v1
 
     if-nez v1, :cond_1
 
-    invoke-virtual {v0}, LAb/A;->e()Z
+    invoke-virtual {v0}, LCb/y;->e()Z
 
     move-result v0
 
@@ -957,7 +957,7 @@
 
     invoke-interface {v0}, Ljava/util/List;->clear()V
 
-    const v0, 0x7f140720
+    const v0, 0x7f14077c
 
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->setAlertDialogTitle(I)V
 
@@ -987,11 +987,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera/fragment/top/j;
+    new-instance v1, LP2/b;
 
-    const/4 v3, 0x2
+    const/4 v3, 0x5
 
-    invoke-direct {v1, p0, v3}, Lcom/android/camera/fragment/top/j;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v3}, LP2/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -1101,7 +1101,7 @@
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->getRemoteDeviceById(Ljava/lang/String;)LI0/c;
+    invoke-virtual {v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->getRemoteDeviceById(Ljava/lang/String;)LK0/c;
 
     move-result-object p1
 
@@ -1111,7 +1111,7 @@
 
     invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->sendCancelConnect()V
 
-    const v0, 0x7f140720
+    const v0, 0x7f14077c
 
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->setAlertDialogTitle(I)V
 
@@ -1119,11 +1119,11 @@
 
     const/4 v0, 0x5
 
-    iput v0, p1, LI0/c;->i:I
+    iput v0, p1, LK0/c;->i:I
 
-    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->onConnectivityStateChanged(LI0/c;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->onConnectivityStateChanged(LK0/c;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_RESET_CONNECTION:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
@@ -1142,7 +1142,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->createTcpServerChannel()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_CONNECT_ACK:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
@@ -1175,7 +1175,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->handleRemoteError()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_RESET_STATE:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
@@ -1187,7 +1187,6 @@
     iput-boolean p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/screen/ListScreen;->isBlockTouch:Z
 
     :cond_3
-    :goto_0
     return-void
 .end method
 

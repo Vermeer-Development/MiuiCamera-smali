@@ -291,12 +291,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -487,7 +486,7 @@
 
     invoke-virtual {v1}, Lcom/iqiyi/android/qigsaw/core/splitinstall/DeferredDownloadCallback;->onCompleted()V
 
-    goto :goto_2
+    return-void
 
     :catch_0
     move-exception p0
@@ -525,7 +524,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     const/16 p1, -0x63
@@ -546,7 +545,6 @@
 
     invoke-static {v0, p0, p2, p1}, Lcom/iqiyi/android/qigsaw/core/common/SplitLog;->printErrStackTrace(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -754,12 +752,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -878,13 +875,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1116,7 +1112,9 @@
 
     invoke-direct {p0, p1}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSupervisorImpl;->checkRequestErrorCode(Ljava/util/List;)I
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_2
     return v0
@@ -1177,7 +1175,7 @@
 
     const-string v4, "startInstall session id: "
 
-    invoke-static {v0, v4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -1300,7 +1298,7 @@
 
     invoke-virtual {p1}, Lcom/iqiyi/android/qigsaw/core/splitinstall/StartDownloadCallback;->onCompleted()V
 
-    goto :goto_2
+    return-void
 
     :catch_0
     move-exception p0
@@ -1341,7 +1339,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     const-string p1, "Failed to copy internal splits"
@@ -1356,7 +1354,6 @@
 
     invoke-interface {p3, p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;->onError(Landroid/os/Bundle;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -1513,7 +1510,7 @@
 
     invoke-interface {p2, p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;->onError(Landroid/os/Bundle;)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     :goto_0
@@ -1525,7 +1522,7 @@
 
     const-string v0, "result of cancel request : "
 
-    invoke-static {v0, p0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v0, p0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1539,7 +1536,7 @@
 
     invoke-interface {p2, p1, p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;->onCancelInstall(ILandroid/os/Bundle;)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-static {v5}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor;->bundleErrorCode(I)Landroid/os/Bundle;
@@ -1548,7 +1545,6 @@
 
     invoke-interface {p2, p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;->onError(Landroid/os/Bundle;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -1657,7 +1653,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_2
 
     invoke-direct {p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSupervisorImpl;->getInstalledSplitForAAB()Ljava/util/Set;
 
@@ -1667,7 +1663,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     invoke-direct {p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSupervisorImpl;->getInstalledSplitForAAB()Ljava/util/Set;
 
@@ -1677,32 +1673,31 @@
 
     move-result p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_0
 
     const/4 p0, 0x0
 
     invoke-interface {p2, p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;->onDeferredInstall(Landroid/os/Bundle;)V
 
-    goto :goto_0
-
     :cond_0
+    return-void
+
+    :cond_1
     invoke-direct {p0, p1}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSupervisorImpl;->getNeed2BeInstalledSplits(Ljava/util/List;)Ljava/util/List;
 
     move-result-object p1
 
     invoke-direct {p0, p1, p2}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSupervisorImpl;->deferredDownloadSplits(Ljava/util/List;Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;)V
 
-    goto :goto_0
+    return-void
 
-    :cond_1
+    :cond_2
     invoke-static {v0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor;->bundleErrorCode(I)Landroid/os/Bundle;
 
     move-result-object p0
 
     invoke-interface {p2, p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;->onError(Landroid/os/Bundle;)V
 
-    :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -1804,7 +1799,7 @@
 
     invoke-interface {p2, p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;->onDeferredUninstall(Landroid/os/Bundle;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     const/4 p0, 0x0
@@ -1823,7 +1818,6 @@
 
     invoke-interface {p2, p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;->onError(Landroid/os/Bundle;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1873,13 +1867,11 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     invoke-interface {p1, p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;->onGetSessionStates(Ljava/util/List;)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
@@ -1916,7 +1908,6 @@
     :cond_1
     invoke-interface {p1, v0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;->onGetSessionStates(Ljava/util/List;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -1949,7 +1940,7 @@
 
     invoke-interface {p2, p0}, Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;->onError(Landroid/os/Bundle;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSupervisorImpl;->getNeed2BeInstalledSplits(Ljava/util/List;)Ljava/util/List;
@@ -1983,6 +1974,5 @@
     :cond_1
     invoke-direct {p0, p1, v0, p2}, Lcom/iqiyi/android/qigsaw/core/splitinstall/SplitInstallSupervisorImpl;->startDownloadSplits(Ljava/util/List;Ljava/util/List;Lcom/iqiyi/android/qigsaw/core/splitinstall/remote/SplitInstallSupervisor$Callback;)V
 
-    :goto_0
     return-void
 .end method

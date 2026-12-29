@@ -1,169 +1,93 @@
-.class public final synthetic Lcom/android/camera/fragment/I;
+.class public interface abstract Lcom/android/camera/fragment/I;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/util/function/Consumer;
-
-
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:I
-
-.field public final synthetic c:Ljava/lang/Object;
-
-.field public final synthetic d:Ljava/lang/Object;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/fragment/FragmentTimerCapture;ILcom/android/camera/module/BaseModule;)V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    iput v0, p0, Lcom/android/camera/fragment/I;->a:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lcom/android/camera/fragment/I;->c:Ljava/lang/Object;
-
-    iput p2, p0, Lcom/android/camera/fragment/I;->b:I
-
-    iput-object p3, p0, Lcom/android/camera/fragment/I;->d:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Ljava/lang/String;Lcom/android/camera/fragment/beauty/p;I)V
-    .locals 1
-
-    .line 2
-    const/4 v0, 0x1
-
-    iput v0, p0, Lcom/android/camera/fragment/I;->a:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lcom/android/camera/fragment/I;->c:Ljava/lang/Object;
-
-    iput-object p2, p0, Lcom/android/camera/fragment/I;->d:Ljava/lang/Object;
-
-    iput p3, p0, Lcom/android/camera/fragment/I;->b:I
-
-    return-void
-.end method
-
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 3
+.method public changeCaptureViewViewAccessibility(Z)V
+    .locals 2
 
-    iget v0, p0, Lcom/android/camera/fragment/I;->a:I
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
-    packed-switch v0, :pswitch_data_0
+    move-result-object p0
 
-    check-cast p1, Ljava/util/Map$Entry;
+    new-instance v0, LC3/c;
 
-    if-nez p1, :cond_0
+    const/4 v1, 0x1
 
-    goto :goto_0
+    invoke-direct {v0, p1, v1}, LC3/c;-><init>(ZI)V
 
-    :cond_0
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    move-result-object v0
+    invoke-static {}, LX3/o;->impl()Ljava/util/Optional;
 
-    check-cast v0, Ljava/lang/String;
+    move-result-object p0
 
-    iget-object v1, p0, Lcom/android/camera/fragment/I;->c:Ljava/lang/Object;
+    new-instance v0, LC3/d;
 
-    check-cast v1, Ljava/lang/String;
+    const/4 v1, 0x3
 
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-direct {v0, p1, v1}, LC3/d;-><init>(ZI)V
 
-    move-result v0
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    if-nez v0, :cond_1
+    invoke-static {}, Lc4/d;->impl()Ljava/util/Optional;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/I;->d:Ljava/lang/Object;
+    move-result-object p0
 
-    check-cast v0, Lcom/android/camera/fragment/beauty/p;
+    new-instance v0, LC3/V;
 
-    invoke-interface {v0}, Lcom/android/camera/fragment/beauty/p;->n0()[Ljava/lang/String;
+    invoke-direct {v0, p1, v1}, LC3/V;-><init>(ZI)V
 
-    move-result-object v1
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {}, LX3/B0;->impl()Ljava/util/Optional;
 
-    move-result-object v1
+    move-result-object p0
 
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    new-instance v0, LC3/a0;
 
-    move-result-object v2
+    const/4 v1, 0x1
 
-    invoke-interface {v1, v2}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+    invoke-direct {v0, p1, v1}, LC3/a0;-><init>(ZI)V
 
-    move-result v1
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    if-eqz v1, :cond_1
+    invoke-static {}, LX3/d;->impl()Ljava/util/Optional;
 
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    move-result-object p0
 
-    move-result-object p1
+    new-instance v0, LC3/p;
 
-    check-cast p1, Lcom/android/camera/fragment/beauty/p;
+    const/4 v1, 0x4
 
-    invoke-interface {v0}, Lcom/android/camera/fragment/beauty/p;->a7()Z
+    invoke-direct {v0, p1, v1}, LC3/p;-><init>(ZI)V
 
-    move-result v0
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    iget p0, p0, Lcom/android/camera/fragment/I;->b:I
+    invoke-static {}, LX3/o0;->impl()Ljava/util/Optional;
 
-    invoke-interface {p1, p0, v0}, Lcom/android/camera/fragment/beauty/p;->L1(IZ)V
+    move-result-object p0
 
-    :cond_1
-    :goto_0
-    return-void
+    new-instance v0, LC3/q;
 
-    :pswitch_0
-    check-cast p1, LV3/P0;
+    const/4 v1, 0x2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/I;->c:Ljava/lang/Object;
+    invoke-direct {v0, p1, v1}, LC3/q;-><init>(ZI)V
 
-    check-cast v0, Lcom/android/camera/fragment/FragmentTimerCapture;
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    iget v1, p0, Lcom/android/camera/fragment/I;->b:I
+    invoke-static {}, Lj1/a;->impl()Ljava/util/Optional;
 
-    iput v1, v0, Lcom/android/camera/fragment/FragmentTimerCapture;->k:I
+    move-result-object p0
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    new-instance v0, LC3/r;
 
-    move-result-object v1
+    const/4 v1, 0x3
 
-    const/4 v2, 0x1
+    invoke-direct {v0, p1, v1}, LC3/r;-><init>(ZI)V
 
-    iput-boolean v2, v1, Lf0/q0;->z:Z
-
-    iget-object v0, v0, Lcom/android/camera/fragment/FragmentTimerCapture;->b:Landroid/view/View;
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/I;->d:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera/module/BaseModule;
-
-    invoke-interface {p1, p0}, LV3/P0;->Ng(Lcom/android/camera/module/M;)V
-
-    invoke-interface {p1}, LV3/P0;->onStart()V
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

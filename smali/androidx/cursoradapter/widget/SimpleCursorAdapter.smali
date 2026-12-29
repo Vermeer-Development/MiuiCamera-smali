@@ -90,7 +90,7 @@
 .method private findColumns(Landroid/database/Cursor;[Ljava/lang/String;)V
     .locals 4
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_3
 
     array-length v0, p2
 
@@ -111,7 +111,7 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, v0, :cond_3
+    if-ge v1, v0, :cond_2
 
     iget-object v2, p0, Landroidx/cursoradapter/widget/SimpleCursorAdapter;->mFrom:[I
 
@@ -128,11 +128,13 @@
     goto :goto_0
 
     :cond_2
+    return-void
+
+    :cond_3
     const/4 p1, 0x0
 
     iput-object p1, p0, Landroidx/cursoradapter/widget/SimpleCursorAdapter;->mFrom:[I
 
-    :cond_3
     return-void
 .end method
 
@@ -351,7 +353,7 @@
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     invoke-static {p2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
@@ -360,7 +362,6 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/ImageView;->setImageURI(Landroid/net/Uri;)V
 
-    :goto_0
     return-void
 .end method
 

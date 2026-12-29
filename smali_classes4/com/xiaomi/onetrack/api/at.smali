@@ -36,7 +36,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget p0, p0, Lcom/xiaomi/onetrack/api/at;->a:I
@@ -68,5 +68,6 @@
     invoke-virtual {p0}, Lcom/xiaomi/onetrack/a/c/b;->b()V
 
     :cond_1
+    :goto_0
     return-void
 .end method

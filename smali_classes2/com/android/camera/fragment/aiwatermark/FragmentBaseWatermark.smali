@@ -9,7 +9,7 @@
 # instance fields
 .field public a:I
 
-.field public b:LH/b;
+.field public b:LJ/b;
 
 .field public c:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -19,7 +19,7 @@
 
 .field public f:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$ImageTextItemPadding;
 
-.field public final g:Lf0/b;
+.field public final g:Lh0/b;
 
 .field public h:Lcom/android/camera/ui/EdgeGradientView;
 
@@ -40,7 +40,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->b:LH/b;
+    iput-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->b:LJ/b;
 
     iput-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->e:Landroidx/recyclerview/widget/LinearLayoutManager;
 
@@ -48,19 +48,19 @@
 
     iput-boolean v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->j:Z
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    const-class v2, Lf0/b;
+    const-class v2, Lh0/b;
 
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lf0/b;
+    check-cast v1, Lh0/b;
 
-    iput-object v1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->g:Lf0/b;
+    iput-object v1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->g:Lh0/b;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -78,19 +78,19 @@
 
 
 # virtual methods
-.method public abstract Df()Ljava/util/ArrayList;
+.method public abstract Ef()Ljava/util/ArrayList;
 .end method
 
-.method public final Ff(IIZ)V
+.method public final Gf(IIZ)V
     .locals 1
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
-    if-eqz p3, :cond_3
+    if-eqz p3, :cond_2
 
     if-nez p1, :cond_0
 
@@ -100,7 +100,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/EdgeGradientView;->setEdgeFlags(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     add-int/lit8 p2, p2, -0x1
@@ -113,7 +113,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/EdgeGradientView;->setEdgeFlags(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->h:Lcom/android/camera/ui/EdgeGradientView;
@@ -122,17 +122,16 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/EdgeGradientView;->setEdgeFlags(I)V
 
-    goto :goto_0
-
     :cond_2
+    return-void
+
+    :cond_3
     iget-object p0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->h:Lcom/android/camera/ui/EdgeGradientView;
 
     const/4 p1, 0x0
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/EdgeGradientView;->setEdgeFlags(I)V
 
-    :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -161,7 +160,7 @@
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->Df()Ljava/util/ArrayList;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->Ef()Ljava/util/ArrayList;
 
     move-result-object v0
 
@@ -201,9 +200,9 @@
 
     move-result v2
 
-    iget-object v3, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->g:Lf0/b;
+    iget-object v3, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->g:Lh0/b;
 
-    invoke-virtual {v3}, Lf0/b;->j()Ljava/lang/String;
+    invoke-virtual {v3}, Lh0/b;->j()Ljava/lang/String;
 
     move-result-object v3
 
@@ -216,9 +215,9 @@
 
     move-result-object v5
 
-    check-cast v5, LH/m;
+    check-cast v5, LJ/m;
 
-    iget-object v5, v5, LH/m;->a:Ljava/lang/String;
+    iget-object v5, v5, LJ/m;->a:Ljava/lang/String;
 
     invoke-static {v5, v3}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
@@ -253,11 +252,9 @@
 
     iput-object v2, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->d:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
 
-    new-instance v0, LA3/g2;
+    new-instance v0, LAc/r;
 
-    const/4 v1, 0x4
-
-    invoke-direct {v0, p0, v1}, LA3/g2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0}, LAc/r;-><init>(Ljava/lang/Object;)V
 
     invoke-virtual {v2, v0}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->setOnItemSelectListener(Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;)V
 
@@ -407,13 +404,13 @@
 
     move-result-object v3
 
-    check-cast v3, LH/m;
+    check-cast v3, LJ/m;
 
-    iget-object v3, v3, LH/m;->a:Ljava/lang/String;
+    iget-object v3, v3, LJ/m;->a:Ljava/lang/String;
 
-    iget-object v4, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->g:Lf0/b;
+    iget-object v4, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->g:Lh0/b;
 
-    invoke-virtual {v4}, Lf0/b;->j()Ljava/lang/String;
+    invoke-virtual {v4}, Lh0/b;->j()Ljava/lang/String;
 
     move-result-object v4
 
@@ -536,7 +533,7 @@
     move p1, p2
 
     :goto_0
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
@@ -579,7 +576,7 @@
 
     iget p1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->a:I
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->Df()Ljava/util/ArrayList;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->Ef()Ljava/util/ArrayList;
 
     move-result-object v0
 
@@ -589,9 +586,9 @@
 
     iget-boolean v1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->j:Z
 
-    invoke-virtual {p0, p1, v0, v1}, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->Ff(IIZ)V
+    invoke-virtual {p0, p1, v0, v1}, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->Gf(IIZ)V
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
@@ -622,7 +619,7 @@
 
     invoke-virtual {p0, p2}, Landroidx/recyclerview/widget/LinearLayoutManager;->setOrientation(I)V
 
-    goto :goto_3
+    return-void
 
     :cond_3
     iget-object p1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->c:Landroidx/recyclerview/widget/RecyclerView;
@@ -648,6 +645,5 @@
 
     invoke-virtual {p0, p2}, Landroidx/recyclerview/widget/LinearLayoutManager;->setOrientation(I)V
 
-    :goto_3
     return-void
 .end method

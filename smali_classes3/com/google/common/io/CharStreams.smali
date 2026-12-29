@@ -7,6 +7,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/io/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -32,8 +35,6 @@
 
 .method public static asWriter(Ljava/lang/Appendable;)Ljava/io/Writer;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     instance-of v0, p0, Ljava/io/Writer;
 
@@ -235,9 +236,6 @@
 
 .method public static exhaust(Ljava/lang/Readable;)J
     .locals 7
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -278,8 +276,6 @@
 
 .method public static nullWriter()Ljava/io/Writer;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     invoke-static {}, Lcom/google/common/io/CharStreams$NullWriter;->access$000()Lcom/google/common/io/CharStreams$NullWriter;
 
@@ -290,9 +286,6 @@
 
 .method public static readLines(Ljava/lang/Readable;Lcom/google/common/io/LineProcessor;)Ljava/lang/Object;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation runtime Lcom/google/common/io/ParametricNullness;
     .end annotation
 
@@ -353,9 +346,6 @@
 
 .method public static readLines(Ljava/lang/Readable;)Ljava/util/List;
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -402,9 +392,6 @@
 
 .method public static skipFully(Ljava/io/Reader;J)V
     .locals 4
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -482,11 +469,10 @@
 
     invoke-static {p0, v0}, Lcom/google/common/io/CharStreams;->copyReaderToBuilder(Ljava/io/Reader;Ljava/lang/StringBuilder;)J
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     invoke-static {p0, v0}, Lcom/google/common/io/CharStreams;->copy(Ljava/lang/Readable;Ljava/lang/Appendable;)J
 
-    :goto_0
     return-object v0
 .end method

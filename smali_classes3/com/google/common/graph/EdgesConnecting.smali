@@ -71,9 +71,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     iget-object v0, p0, Lcom/google/common/graph/EdgesConnecting;->nodeToOutEdge:Ljava/util/Map;
 
     iget-object p0, p0, Lcom/google/common/graph/EdgesConnecting;->targetNode:Ljava/lang/Object;
@@ -89,10 +86,6 @@
 # virtual methods
 .method public contains(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-direct {p0}, Lcom/google/common/graph/EdgesConnecting;->getConnectingEdge()Ljava/lang/Object;
 
@@ -108,12 +101,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -143,7 +135,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 4
     :cond_0
@@ -151,7 +143,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -177,11 +168,10 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x1
 
-    :goto_0
     return p0
 .end method

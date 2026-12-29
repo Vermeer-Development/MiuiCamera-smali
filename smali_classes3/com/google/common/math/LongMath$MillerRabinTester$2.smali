@@ -72,62 +72,58 @@
 
 # virtual methods
 .method public mulMod(JJJ)J
-    .locals 15
-
-    move-object v0, p0
+    .locals 13
 
     move-wide/from16 v5, p5
 
-    const/16 v1, 0x20
+    const/16 v0, 0x20
 
-    ushr-long v2, p1, v1
+    ushr-long v1, p1, v0
 
-    ushr-long v7, p3, v1
+    ushr-long v3, p3, v0
 
-    const-wide v9, 0xffffffffL
+    const-wide v7, 0xffffffffL
 
-    and-long v11, p1, v9
+    and-long v9, p1, v7
 
-    and-long v9, p3, v9
+    and-long v7, p3, v7
 
-    mul-long v13, v2, v7
+    mul-long v11, v1, v3
 
-    invoke-direct {p0, v13, v14, v5, v6}, Lcom/google/common/math/LongMath$MillerRabinTester$2;->times2ToThe32Mod(JJ)J
+    invoke-direct {p0, v11, v12, v5, v6}, Lcom/google/common/math/LongMath$MillerRabinTester$2;->times2ToThe32Mod(JJ)J
 
-    move-result-wide v13
+    move-result-wide v11
 
-    mul-long/2addr v2, v9
+    mul-long/2addr v1, v7
 
-    add-long/2addr v2, v13
+    add-long/2addr v1, v11
 
-    const-wide/16 v13, 0x0
+    const-wide/16 v11, 0x0
 
-    cmp-long v1, v2, v13
+    cmp-long v0, v1, v11
 
-    if-gez v1, :cond_0
+    if-gez v0, :cond_0
 
-    invoke-static {v2, v3, v5, v6}, Lcom/google/common/primitives/UnsignedLongs;->remainder(JJ)J
-
-    move-result-wide v2
-
-    :cond_0
-    mul-long/2addr v7, v11
-
-    add-long/2addr v7, v2
-
-    invoke-direct {p0, v7, v8, v5, v6}, Lcom/google/common/math/LongMath$MillerRabinTester$2;->times2ToThe32Mod(JJ)J
+    invoke-static {v1, v2, v5, v6}, Lcom/google/common/primitives/UnsignedLongs;->remainder(JJ)J
 
     move-result-wide v1
 
-    mul-long/2addr v11, v9
+    :cond_0
+    mul-long/2addr v3, v9
 
-    invoke-static {v11, v12, v5, v6}, Lcom/google/common/primitives/UnsignedLongs;->remainder(JJ)J
+    add-long/2addr v3, v1
+
+    invoke-direct {p0, v3, v4, v5, v6}, Lcom/google/common/math/LongMath$MillerRabinTester$2;->times2ToThe32Mod(JJ)J
+
+    move-result-wide v1
+
+    mul-long/2addr v9, v7
+
+    invoke-static {v9, v10, v5, v6}, Lcom/google/common/primitives/UnsignedLongs;->remainder(JJ)J
 
     move-result-wide v3
 
     move-object v0, p0
-
-    move-wide/from16 v5, p5
 
     invoke-direct/range {v0 .. v6}, Lcom/google/common/math/LongMath$MillerRabinTester$2;->plusMod(JJJ)J
 

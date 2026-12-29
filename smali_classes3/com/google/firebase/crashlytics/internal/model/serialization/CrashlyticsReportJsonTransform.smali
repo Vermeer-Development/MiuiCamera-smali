@@ -496,7 +496,7 @@
     goto :goto_1
 
     :sswitch_5
-    const-string/jumbo v3, "rss"
+    const-string v3, "rss"
 
     invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -657,6 +657,8 @@
     move-result-object p0
 
     return-object p0
+
+    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -1397,7 +1399,7 @@
     goto :goto_1
 
     :sswitch_4
-    const-string/jumbo v3, "rollouts"
+    const-string v3, "rollouts"
 
     invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -1495,6 +1497,8 @@
     move-result-object p0
 
     return-object p0
+
+    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -2953,7 +2957,7 @@
     goto :goto_1
 
     :sswitch_1
-    const-string/jumbo v3, "rolloutVariant"
+    const-string v3, "rolloutVariant"
 
     invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -3049,8 +3053,6 @@
     move-result-object p0
 
     return-object p0
-
-    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -4011,7 +4013,7 @@
     goto/16 :goto_1
 
     :sswitch_0
-    const-string/jumbo v3, "session"
+    const-string v3, "session"
 
     invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -4171,7 +4173,7 @@
     goto :goto_1
 
     :sswitch_a
-    const-string/jumbo v3, "sdkVersion"
+    const-string v3, "sdkVersion"
 
     invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -4401,7 +4403,7 @@
 
     if-nez v2, :cond_1
 
-    const-string/jumbo v2, "rolloutId"
+    const-string v2, "rolloutId"
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -4953,11 +4955,6 @@
 
     return-object p1
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :catchall_0
     move-exception p1
 
@@ -4979,7 +4976,9 @@
     :try_end_4
     .catch Ljava/lang/IllegalStateException; {:try_start_4 .. :try_end_4} :catch_0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/io/IOException;
 
     invoke-direct {p1, p0}, Ljava/io/IOException;-><init>(Ljava/lang/Throwable;)V
@@ -5045,11 +5044,6 @@
 
     return-object p1
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :catchall_0
     move-exception p1
 
@@ -5071,7 +5065,9 @@
     :try_end_4
     .catch Ljava/lang/IllegalStateException; {:try_start_4 .. :try_end_4} :catch_0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/io/IOException;
 
     invoke-direct {p1, p0}, Ljava/io/IOException;-><init>(Ljava/lang/Throwable;)V
@@ -5137,11 +5133,6 @@
 
     return-object p1
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :catchall_0
     move-exception p1
 
@@ -5163,7 +5154,9 @@
     :try_end_4
     .catch Ljava/lang/IllegalStateException; {:try_start_4 .. :try_end_4} :catch_0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/io/IOException;
 
     invoke-direct {p1, p0}, Ljava/io/IOException;-><init>(Ljava/lang/Throwable;)V

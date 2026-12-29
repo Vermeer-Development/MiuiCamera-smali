@@ -32,7 +32,7 @@
         "(I)V",
         "",
         "fileName",
-        "Lkf/A;",
+        "Lnf/x;",
         "deleteDatabaseFile",
         "(Ljava/lang/String;)V",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
@@ -103,7 +103,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p1, p0, v0}, LQg/l;->B(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, p0, v0}, LTg/l;->q(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result p0
 
@@ -195,7 +195,7 @@
 
     if-nez p0, :cond_6
 
-    goto :goto_4
+    return-void
 
     :cond_6
     new-instance p0, Ljava/lang/StringBuilder;
@@ -223,7 +223,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_4
+    return-void
 
     :catch_0
     move-exception p0
@@ -233,7 +233,6 @@
     invoke-static {v0, p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :cond_7
-    :goto_4
     return-void
 .end method
 
@@ -252,7 +251,7 @@
 .method public onCorruption(Landroidx/sqlite/db/SupportSQLiteDatabase;)V
     .locals 3
 
-    const-string v0, "p.second"
+    const-string/jumbo v0, "p.second"
 
     const-string v1, "db"
 
@@ -282,20 +281,19 @@
 
     move-result v1
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_0
 
     invoke-interface {p1}, Landroidx/sqlite/db/SupportSQLiteDatabase;->getPath()Ljava/lang/String;
 
     move-result-object p1
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_4
 
     invoke-direct {p0, p1}, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;->deleteDatabaseFile(Ljava/lang/String;)V
 
-    :cond_0
     return-void
 
-    :cond_1
+    :cond_0
     const/4 v1, 0x0
 
     :try_start_0
@@ -324,7 +322,7 @@
     goto :goto_3
 
     :goto_1
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_1
 
     check-cast v1, Ljava/lang/Iterable;
 
@@ -337,7 +335,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_3
+    if-eqz v1, :cond_2
 
     invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -355,21 +353,21 @@
 
     goto :goto_2
 
-    :cond_2
+    :cond_1
     invoke-interface {p1}, Landroidx/sqlite/db/SupportSQLiteDatabase;->getPath()Ljava/lang/String;
 
     move-result-object p1
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-direct {p0, p1}, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;->deleteDatabaseFile(Ljava/lang/String;)V
 
-    :cond_3
+    :cond_2
     throw v2
 
     :catch_1
     :goto_3
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_3
 
     check-cast v1, Ljava/lang/Iterable;
 
@@ -382,7 +380,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_5
+    if-eqz v1, :cond_4
 
     invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -400,16 +398,16 @@
 
     goto :goto_4
 
-    :cond_4
+    :cond_3
     invoke-interface {p1}, Landroidx/sqlite/db/SupportSQLiteDatabase;->getPath()Ljava/lang/String;
 
     move-result-object p1
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_4
 
     invoke-direct {p0, p1}, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;->deleteDatabaseFile(Ljava/lang/String;)V
 
-    :cond_5
+    :cond_4
     return-void
 .end method
 
@@ -429,7 +427,7 @@
 
     const-string v0, " to "
 
-    invoke-static {p2, p3, p1, v0}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p1, v0}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

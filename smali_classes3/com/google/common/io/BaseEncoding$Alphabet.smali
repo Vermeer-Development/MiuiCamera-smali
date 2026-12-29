@@ -25,6 +25,8 @@
 
 .field private final decodabet:[B
 
+.field private final ignoreCase:Z
+
 .field final mask:I
 
 .field private final name:Ljava/lang/String;
@@ -34,10 +36,27 @@
 
 # direct methods
 .method public constructor <init>(Ljava/lang/String;[C)V
-    .locals 8
+    .locals 2
 
+    .line 1
+    invoke-static {p2}, Lcom/google/common/io/BaseEncoding$Alphabet;->decodabetFor([C)[B
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-direct {p0, p1, p2, v0, v1}, Lcom/google/common/io/BaseEncoding$Alphabet;-><init>(Ljava/lang/String;[C[BZ)V
+
+    return-void
+.end method
+
+.method private constructor <init>(Ljava/lang/String;[C[BZ)V
+    .locals 3
+
+    .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 3
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
@@ -46,6 +65,7 @@
 
     iput-object p1, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->name:Ljava/lang/String;
 
+    .line 4
     invoke-static {p2}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
@@ -54,6 +74,7 @@
 
     iput-object p1, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->chars:[C
 
+    .line 5
     :try_start_0
     array-length p1, p2
 
@@ -65,40 +86,113 @@
 
     iput p1, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->bitsPerChar:I
     :try_end_0
-    .catch Ljava/lang/ArithmeticException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/ArithmeticException; {:try_start_0 .. :try_end_0} :catch_0
 
-    invoke-static {p1}, Ljava/lang/Integer;->lowestOneBit(I)I
-
-    move-result v0
-
-    const/16 v1, 0x8
-
-    invoke-static {v1, v0}, Ljava/lang/Math;->min(II)I
+    .line 6
+    invoke-static {p1}, Ljava/lang/Integer;->numberOfTrailingZeros(I)I
 
     move-result v0
 
-    :try_start_1
-    div-int/2addr v1, v0
+    rsub-int/lit8 v1, v0, 0x3
 
+    const/4 v2, 0x1
+
+    shl-int v1, v2, v1
+
+    .line 7
     iput v1, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->charsPerChunk:I
 
-    div-int/2addr p1, v0
+    shr-int/2addr p1, v0
 
+    .line 8
     iput p1, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->bytesPerChunk:I
-    :try_end_1
-    .catch Ljava/lang/ArithmeticException; {:try_start_1 .. :try_end_1} :catch_0
 
+    .line 9
     array-length p1, p2
 
-    const/4 v0, 0x1
-
-    sub-int/2addr p1, v0
+    sub-int/2addr p1, v2
 
     iput p1, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->mask:I
 
-    const/16 p1, 0x80
+    .line 10
+    iput-object p3, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->decodabet:[B
 
-    new-array v1, p1, [B
+    .line 11
+    new-array p1, v1, [Z
+
+    const/4 p2, 0x0
+
+    .line 12
+    :goto_0
+    iget p3, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->bytesPerChunk:I
+
+    if-ge p2, p3, :cond_0
+
+    mul-int/lit8 p3, p2, 0x8
+
+    .line 13
+    iget v0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->bitsPerChar:I
+
+    sget-object v1, Ljava/math/RoundingMode;->CEILING:Ljava/math/RoundingMode;
+
+    invoke-static {p3, v0, v1}, Lcom/google/common/math/IntMath;->divide(IILjava/math/RoundingMode;)I
+
+    move-result p3
+
+    aput-boolean v2, p1, p3
+
+    add-int/lit8 p2, p2, 0x1
+
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    iput-object p1, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->validPadding:[Z
+
+    .line 15
+    iput-boolean p4, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->ignoreCase:Z
+
+    return-void
+
+    :catch_0
+    move-exception p0
+
+    .line 16
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    new-instance p3, Ljava/lang/StringBuilder;
+
+    const-string p4, "Illegal alphabet length "
+
+    invoke-direct {p3, p4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    array-length p2, p2
+
+    invoke-virtual {p3, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-direct {p1, p2, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw p1
+.end method
+
+.method public static synthetic access$000(Lcom/google/common/io/BaseEncoding$Alphabet;)[C
+    .locals 0
+
+    iget-object p0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->chars:[C
+
+    return-object p0
+.end method
+
+.method private static decodabetFor([C)[B
+    .locals 9
+
+    const/16 v0, 0x80
+
+    new-array v1, v0, [B
 
     const/4 v2, -0x1
 
@@ -109,31 +203,31 @@
     move v4, v3
 
     :goto_0
-    array-length v5, p2
+    array-length v5, p0
 
     if-ge v4, v5, :cond_2
 
-    aget-char v5, p2, v4
+    aget-char v5, p0, v4
 
-    if-ge v5, p1, :cond_0
+    const/4 v6, 0x1
 
-    move v6, v0
+    if-ge v5, v0, :cond_0
+
+    move v7, v6
 
     goto :goto_1
 
     :cond_0
-    move v6, v3
+    move v7, v3
 
     :goto_1
-    const-string v7, "Non-ASCII character: %s"
+    const-string v8, "Non-ASCII character: %s"
 
-    invoke-static {v6, v7, v5}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;C)V
+    invoke-static {v7, v8, v5}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;C)V
 
-    aget-byte v6, v1, v5
+    aget-byte v7, v1, v5
 
-    if-ne v6, v2, :cond_1
-
-    move v6, v0
+    if-ne v7, v2, :cond_1
 
     goto :goto_2
 
@@ -154,97 +248,7 @@
     goto :goto_0
 
     :cond_2
-    iput-object v1, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->decodabet:[B
-
-    iget p1, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->charsPerChunk:I
-
-    new-array p1, p1, [Z
-
-    :goto_3
-    iget p2, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->bytesPerChunk:I
-
-    if-ge v3, p2, :cond_3
-
-    mul-int/lit8 p2, v3, 0x8
-
-    iget v1, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->bitsPerChar:I
-
-    sget-object v2, Ljava/math/RoundingMode;->CEILING:Ljava/math/RoundingMode;
-
-    invoke-static {p2, v1, v2}, Lcom/google/common/math/IntMath;->divide(IILjava/math/RoundingMode;)I
-
-    move-result p2
-
-    aput-boolean v0, p1, p2
-
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_3
-
-    :cond_3
-    iput-object p1, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->validPadding:[Z
-
-    return-void
-
-    :catch_0
-    move-exception p0
-
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    new-instance v0, Ljava/lang/String;
-
-    invoke-direct {v0, p2}, Ljava/lang/String;-><init>([C)V
-
-    invoke-virtual {v0}, Ljava/lang/String;->length()I
-
-    move-result p2
-
-    const-string v1, "Illegal alphabet "
-
-    if-eqz p2, :cond_4
-
-    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p2
-
-    goto :goto_4
-
-    :cond_4
-    new-instance p2, Ljava/lang/String;
-
-    invoke-direct {p2, v1}, Ljava/lang/String;-><init>(Ljava/lang/String;)V
-
-    :goto_4
-    invoke-direct {p1, p2, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    throw p1
-
-    :catch_1
-    move-exception p0
-
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    array-length p2, p2
-
-    const/16 v0, 0x23
-
-    const-string v1, "Illegal alphabet length "
-
-    invoke-static {v0, p2, v1}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-direct {p1, p2, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    throw p1
-.end method
-
-.method public static synthetic access$000(Lcom/google/common/io/BaseEncoding$Alphabet;)[C
-    .locals 0
-
-    iget-object p0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->chars:[C
-
-    return-object p0
+    return-object v1
 .end method
 
 .method private hasLowerCase()Z
@@ -336,12 +340,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -357,69 +360,32 @@
 
     const/16 v1, 0x7f
 
-    if-le p1, v1, :cond_1
+    if-gt p1, v1, :cond_3
 
-    new-instance p0, Lcom/google/common/io/BaseEncoding$DecodingException;
-
-    invoke-static {p1}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {v0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    goto :goto_0
-
-    :cond_0
-    new-instance p1, Ljava/lang/String;
-
-    invoke-direct {p1, v0}, Ljava/lang/String;-><init>(Ljava/lang/String;)V
-
-    :goto_0
-    invoke-direct {p0, p1}, Lcom/google/common/io/BaseEncoding$DecodingException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    :cond_1
     iget-object p0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->decodabet:[B
 
     aget-byte p0, p0, p1
 
     const/4 v2, -0x1
 
-    if-ne p0, v2, :cond_5
+    if-ne p0, v2, :cond_2
 
     const/16 p0, 0x20
 
-    if-le p1, p0, :cond_3
+    if-le p1, p0, :cond_1
 
-    if-ne p1, v1, :cond_2
+    if-ne p1, v1, :cond_0
 
-    goto :goto_1
+    goto :goto_0
 
-    :cond_2
+    :cond_0
     new-instance p0, Lcom/google/common/io/BaseEncoding$DecodingException;
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const/16 v1, 0x19
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(I)V
-
     const-string v1, "Unrecognized character: "
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
@@ -431,42 +397,39 @@
 
     throw p0
 
-    :cond_3
-    :goto_1
+    :cond_1
+    :goto_0
     new-instance p0, Lcom/google/common/io/BaseEncoding$DecodingException;
 
-    invoke-static {p1}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p1, v1}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
-
-    move-result v1
-
-    if-eqz v1, :cond_4
-
-    invoke-virtual {v0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    goto :goto_2
-
-    :cond_4
-    new-instance p1, Ljava/lang/String;
-
-    invoke-direct {p1, v0}, Ljava/lang/String;-><init>(Ljava/lang/String;)V
-
-    :goto_2
     invoke-direct {p0, p1}, Lcom/google/common/io/BaseEncoding$DecodingException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
-    :cond_5
+    :cond_2
     return p0
+
+    :cond_3
+    new-instance p0, Lcom/google/common/io/BaseEncoding$DecodingException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p1, v1}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Lcom/google/common/io/BaseEncoding$DecodingException;-><init>(Ljava/lang/String;)V
+
+    throw p0
 .end method
 
 .method public encode(I)C
@@ -480,17 +443,21 @@
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
-    .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
+    .locals 3
 
     instance-of v0, p1, Lcom/google/common/io/BaseEncoding$Alphabet;
+
+    const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
     check-cast p1, Lcom/google/common/io/BaseEncoding$Alphabet;
+
+    iget-boolean v0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->ignoreCase:Z
+
+    iget-boolean v2, p1, Lcom/google/common/io/BaseEncoding$Alphabet;->ignoreCase:Z
+
+    if-ne v0, v2, :cond_0
 
     iget-object p0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->chars:[C
 
@@ -500,24 +467,129 @@
 
     move-result p0
 
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
     return p0
 
     :cond_0
-    const/4 p0, 0x0
-
-    return p0
+    return v1
 .end method
 
 .method public hashCode()I
-    .locals 0
+    .locals 1
+
+    iget-object v0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->chars:[C
+
+    invoke-static {v0}, Ljava/util/Arrays;->hashCode([C)I
+
+    move-result v0
+
+    iget-boolean p0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->ignoreCase:Z
+
+    if-eqz p0, :cond_0
+
+    const/16 p0, 0x4cf
+
+    goto :goto_0
+
+    :cond_0
+    const/16 p0, 0x4d5
+
+    :goto_0
+    add-int/2addr v0, p0
+
+    return v0
+.end method
+
+.method public ignoreCase()Lcom/google/common/io/BaseEncoding$Alphabet;
+    .locals 8
+
+    iget-boolean v0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->ignoreCase:Z
+
+    if-eqz v0, :cond_0
+
+    return-object p0
+
+    :cond_0
+    iget-object v0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->decodabet:[B
+
+    array-length v1, v0
+
+    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([BI)[B
+
+    move-result-object v0
+
+    const/16 v1, 0x41
+
+    :goto_0
+    const/16 v2, 0x5a
+
+    const/4 v3, 0x1
+
+    if-gt v1, v2, :cond_3
+
+    or-int/lit8 v2, v1, 0x20
+
+    iget-object v4, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->decodabet:[B
+
+    aget-byte v5, v4, v1
+
+    aget-byte v4, v4, v2
+
+    const/4 v6, -0x1
+
+    if-ne v5, v6, :cond_1
+
+    aput-byte v4, v0, v1
+
+    goto :goto_2
+
+    :cond_1
+    if-ne v4, v6, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    const/4 v3, 0x0
+
+    :goto_1
+    int-to-char v4, v1
+
+    int-to-char v6, v2
+
+    const-string v7, "Can\'t ignoreCase() since \'%s\' and \'%s\' encode different values"
+
+    invoke-static {v3, v7, v4, v6}, Lcom/google/common/base/Preconditions;->checkState(ZLjava/lang/String;CC)V
+
+    aput-byte v5, v0, v2
+
+    :goto_2
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_3
+    new-instance v1, Lcom/google/common/io/BaseEncoding$Alphabet;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v4, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->name:Ljava/lang/String;
+
+    const-string v5, ".ignoreCase()"
+
+    invoke-static {v2, v4, v5}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
 
     iget-object p0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->chars:[C
 
-    invoke-static {p0}, Ljava/util/Arrays;->hashCode([C)I
+    invoke-direct {v1, v2, p0, v0, v3}, Lcom/google/common/io/BaseEncoding$Alphabet;-><init>(Ljava/lang/String;[C[BZ)V
 
-    move-result p0
-
-    return p0
+    return-object v1
 .end method
 
 .method public isValidPaddingStartPosition(I)Z
@@ -535,7 +607,7 @@
 .end method
 
 .method public lowerCase()Lcom/google/common/io/BaseEncoding$Alphabet;
-    .locals 4
+    .locals 5
 
     invoke-direct {p0}, Lcom/google/common/io/BaseEncoding$Alphabet;->hasUpperCase()Z
 
@@ -586,20 +658,31 @@
     :cond_1
     new-instance v1, Lcom/google/common/io/BaseEncoding$Alphabet;
 
-    iget-object p0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->name:Ljava/lang/String;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v3, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->name:Ljava/lang/String;
+
+    const-string v4, ".lowerCase()"
+
+    invoke-static {v2, v3, v4}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2, v0}, Lcom/google/common/io/BaseEncoding$Alphabet;-><init>(Ljava/lang/String;[C)V
+
+    iget-boolean p0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->ignoreCase:Z
+
+    if-eqz p0, :cond_2
+
+    invoke-virtual {v1}, Lcom/google/common/io/BaseEncoding$Alphabet;->ignoreCase()Lcom/google/common/io/BaseEncoding$Alphabet;
 
     move-result-object p0
 
-    const-string v2, ".lowerCase()"
+    return-object p0
 
-    invoke-virtual {p0, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {v1, p0, v0}, Lcom/google/common/io/BaseEncoding$Alphabet;-><init>(Ljava/lang/String;[C)V
-
+    :cond_2
     return-object v1
 .end method
 
@@ -620,12 +703,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -638,7 +720,7 @@
 .end method
 
 .method public upperCase()Lcom/google/common/io/BaseEncoding$Alphabet;
-    .locals 4
+    .locals 5
 
     invoke-direct {p0}, Lcom/google/common/io/BaseEncoding$Alphabet;->hasLowerCase()Z
 
@@ -689,19 +771,30 @@
     :cond_1
     new-instance v1, Lcom/google/common/io/BaseEncoding$Alphabet;
 
-    iget-object p0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->name:Ljava/lang/String;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v3, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->name:Ljava/lang/String;
+
+    const-string v4, ".upperCase()"
+
+    invoke-static {v2, v3, v4}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v1, v2, v0}, Lcom/google/common/io/BaseEncoding$Alphabet;-><init>(Ljava/lang/String;[C)V
+
+    iget-boolean p0, p0, Lcom/google/common/io/BaseEncoding$Alphabet;->ignoreCase:Z
+
+    if-eqz p0, :cond_2
+
+    invoke-virtual {v1}, Lcom/google/common/io/BaseEncoding$Alphabet;->ignoreCase()Lcom/google/common/io/BaseEncoding$Alphabet;
 
     move-result-object p0
 
-    const-string v2, ".upperCase()"
+    return-object p0
 
-    invoke-virtual {p0, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {v1, p0, v0}, Lcom/google/common/io/BaseEncoding$Alphabet;-><init>(Ljava/lang/String;[C)V
-
+    :cond_2
     return-object v1
 .end method

@@ -93,7 +93,7 @@
 
     if-eqz p3, :cond_0
 
-    sget-object p2, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object p2, LTg/a;->b:Ljava/nio/charset/Charset;
 
     :cond_0
     invoke-virtual {p0, p1, p2}, Lokio/ByteString$Companion;->encodeString(Ljava/lang/String;Ljava/nio/charset/Charset;)Lokio/ByteString;
@@ -134,7 +134,7 @@
 .method public final -deprecated_decodeBase64(Ljava/lang/String;)Lokio/ByteString;
     .locals 1
 
-    const-string/jumbo v0, "string"
+    const-string v0, "string"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -148,7 +148,7 @@
 .method public final -deprecated_decodeHex(Ljava/lang/String;)Lokio/ByteString;
     .locals 1
 
-    const-string/jumbo v0, "string"
+    const-string v0, "string"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -162,7 +162,7 @@
 .method public final -deprecated_encodeString(Ljava/lang/String;Ljava/nio/charset/Charset;)Lokio/ByteString;
     .locals 1
 
-    const-string/jumbo v0, "string"
+    const-string v0, "string"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -180,7 +180,7 @@
 .method public final -deprecated_encodeUtf8(Ljava/lang/String;)Lokio/ByteString;
     .locals 1
 
-    const-string/jumbo v0, "string"
+    const-string v0, "string"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -252,13 +252,12 @@
 
     invoke-direct {p1, p0}, Lokio/ByteString;-><init>([B)V
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object p1
+    return-object p0
 .end method
 
 .method public final decodeHex(Ljava/lang/String;)Lokio/ByteString;
@@ -470,7 +469,7 @@
 
     add-int/2addr p0, p2
 
-    invoke-static {p1, p2, p0}, LFg/C;->f([BII)[B
+    invoke-static {p1, p2, p0}, LIg/u;->q([BII)[B
 
     move-result-object p0
 
@@ -531,7 +530,7 @@
     :cond_2
     const-string p0, "byteCount < 0: "
 
-    invoke-static {p2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

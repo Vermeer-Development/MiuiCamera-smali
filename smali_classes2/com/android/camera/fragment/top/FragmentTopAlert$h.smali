@@ -42,11 +42,11 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Qj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/TextView;
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Rj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/TextView;
 
     move-result-object v0
 
-    invoke-static {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Wj(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/view/View;)V
+    invoke-static {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Xj(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/view/View;)V
 
     :cond_0
     return-void

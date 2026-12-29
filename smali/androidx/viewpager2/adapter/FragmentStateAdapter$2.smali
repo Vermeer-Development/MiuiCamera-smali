@@ -57,7 +57,7 @@
 
     if-eqz p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-interface {p1}, Landroidx/lifecycle/LifecycleOwner;->getLifecycle()Landroidx/lifecycle/Lifecycle;
@@ -85,5 +85,6 @@
     invoke-virtual {p1, p0}, Landroidx/viewpager2/adapter/FragmentStateAdapter;->placeFragmentInViewHolder(Landroidx/viewpager2/adapter/FragmentViewHolder;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method

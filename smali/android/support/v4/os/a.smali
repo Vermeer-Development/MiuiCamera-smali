@@ -21,7 +21,7 @@
 
 
 # static fields
-.field public static final a0:Ljava/lang/String;
+.field public static final W:Ljava/lang/String;
 
 
 # direct methods
@@ -38,14 +38,14 @@
 
     move-result-object v0
 
-    sput-object v0, Landroid/support/v4/os/a;->a0:Ljava/lang/String;
+    sput-object v0, Landroid/support/v4/os/a;->W:Ljava/lang/String;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public abstract Q(ILandroid/os/Bundle;)V
+.method public abstract L(ILandroid/os/Bundle;)V
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;

@@ -268,7 +268,7 @@
 
     const-class v1, Landroid/os/PowerManager;
 
-    const-string v2, "power"
+    const-string/jumbo v2, "power"
 
     invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -292,7 +292,7 @@
 
     const-class v1, Landroid/telephony/TelephonyManager;
 
-    const-string v2, "phone"
+    const-string/jumbo v2, "phone"
 
     invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 

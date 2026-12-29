@@ -73,7 +73,7 @@
     goto :goto_0
 
     :cond_0
-    new-instance v1, Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_ApplicationExitInfo;
+    new-instance v3, Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_ApplicationExitInfo;
 
     iget v4, v0, Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_ApplicationExitInfo$Builder;->pid:I
 
@@ -93,11 +93,9 @@
 
     const/16 v16, 0x0
 
-    move-object v3, v1
-
     invoke-direct/range {v3 .. v16}, Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_ApplicationExitInfo;-><init>(ILjava/lang/String;IIJJJLjava/lang/String;Ljava/util/List;Lcom/google/firebase/crashlytics/internal/model/AutoValue_CrashlyticsReport_ApplicationExitInfo$1;)V
 
-    return-object v1
+    return-object v3
 
     :cond_1
     :goto_0
@@ -184,7 +182,7 @@
 
     const-string v2, "Missing required properties:"
 
-    invoke-static {v2, v1}, LVa/a;->i(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v2, v1}, LIg/v0;->l(Ljava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v1
 

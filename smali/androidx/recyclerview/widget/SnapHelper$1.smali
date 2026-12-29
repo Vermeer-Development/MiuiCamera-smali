@@ -63,15 +63,20 @@
 .method public onScrolled(Landroidx/recyclerview/widget/RecyclerView;II)V
     .locals 0
 
-    if-nez p2, :cond_0
+    if-nez p2, :cond_1
 
-    if-eqz p3, :cond_1
+    if-eqz p3, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     const/4 p1, 0x1
 
     iput-boolean p1, p0, Landroidx/recyclerview/widget/SnapHelper$1;->mScrolled:Z
 
-    :cond_1
     return-void
 .end method

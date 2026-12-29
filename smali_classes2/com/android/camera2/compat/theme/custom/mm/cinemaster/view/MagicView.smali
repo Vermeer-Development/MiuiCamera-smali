@@ -248,9 +248,9 @@
 .end method
 
 .method private addTextureView(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
-    .locals 10
+    .locals 9
 
-    new-instance v7, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;
+    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -260,88 +260,89 @@
 
     iget-boolean v5, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mIsLandscape:Z
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mLayoutType:I
+    iget v2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mLayoutType:I
 
-    const/4 v8, 0x0
+    const/4 v7, 0x0
 
-    const/4 v9, 0x1
+    const/4 v8, 0x1
 
-    if-nez v0, :cond_0
+    if-nez v2, :cond_0
 
-    move v6, v9
-
-    goto :goto_0
-
-    :cond_0
     move v6, v8
 
     :goto_0
-    move-object v0, v7
-
     move-object v2, p1
 
     move-object v3, p2
 
+    goto :goto_1
+
+    :cond_0
+    move v6, v7
+
+    goto :goto_0
+
+    :goto_1
     invoke-direct/range {v0 .. v6}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;ZZZ)V
 
-    invoke-virtual {v7, p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->setLabelText(Ljava/lang/String;)V
+    invoke-virtual {v0, v3}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->setLabelText(Ljava/lang/String;)V
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
 
-    invoke-virtual {p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->isRemoteControlAllowed()Z
+    invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->isRemoteControlAllowed()Z
 
-    move-result p2
+    move-result p1
 
-    invoke-virtual {v7, p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->setIsRemoteControl(Z)V
+    invoke-virtual {v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->setIsRemoteControl(Z)V
 
-    invoke-virtual {v7, p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->setRemoteStateListener(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView$OnRemoteStateListener;)V
+    invoke-virtual {v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->setRemoteStateListener(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView$OnRemoteStateListener;)V
 
-    invoke-virtual {p0, v7}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
 
-    invoke-virtual {p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->getPlayerMap()Ljava/util/Map;
+    invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->getPlayerMap()Ljava/util/Map;
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p2, p1, v7}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
 
-    invoke-virtual {p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->getLabelMap()Ljava/util/Map;
+    invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->getLabelMap()Ljava/util/Map;
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p2, p3, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p3, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/4 p2, -0x1
+    const/4 p1, -0x1
 
-    if-eq p4, p2, :cond_1
+    if-eq p4, p1, :cond_1
 
-    iget p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mCurrentIndex:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mCurrentIndex:I
 
-    if-lt p2, p4, :cond_1
+    if-lt p1, p4, :cond_1
 
-    add-int/2addr p2, v9
+    add-int/2addr p1, v8
 
-    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mCurrentIndex:I
+    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mCurrentIndex:I
 
-    invoke-direct {p0, p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->scrollToIndex(I)V
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->scrollToIndex(I)V
 
     :cond_1
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->getCurrentIp()Ljava/lang/String;
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    move-result p2
+    move-result p1
 
-    if-eqz p2, :cond_2
+    if-eqz p1, :cond_2
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mCurrentIp:Ljava/lang/String;
+    iput-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mCurrentIp:Ljava/lang/String;
 
-    iput v8, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mCurrentIndex:I
+    iput v7, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mCurrentIndex:I
 
     :cond_2
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->addAndRefreshViews()V
@@ -657,7 +658,7 @@
 
     invoke-interface {p0, p2, p1}, Lmiuix/animation/FolmeStyle;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_3
+    return-void
 
     :cond_1
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
@@ -756,7 +757,6 @@
 
     invoke-interface {p0, p2, p1}, Lmiuix/animation/FolmeStyle;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    :goto_3
     return-void
 
     nop
@@ -983,7 +983,7 @@
 
     invoke-interface {p0, p2, p1}, Lmiuix/animation/FolmeStyle;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mViewId:I
@@ -1068,7 +1068,6 @@
 
     invoke-interface {p0, p2, p1}, Lmiuix/animation/FolmeStyle;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    :goto_1
     return-void
 
     nop
@@ -1099,7 +1098,7 @@
 
     invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->forEachStreamTextureView(Ljava/util/function/Consumer;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->getLayoutType()I
@@ -1119,7 +1118,6 @@
     invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->forEachStreamTextureView(Ljava/util/function/Consumer;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1432,100 +1430,99 @@
 
     const/4 v5, 0x0
 
-    if-eqz p0, :cond_9
+    if-eqz p0, :cond_8
 
     if-ne p1, v4, :cond_0
 
     return v5
 
     :cond_0
-    if-ne p1, v3, :cond_2
+    if-ne p1, v3, :cond_1
 
-    if-nez p2, :cond_1
-
-    move v0, v5
-
-    :cond_1
-    return v0
-
-    :cond_2
-    if-ne p1, v2, :cond_5
-
-    if-nez p2, :cond_3
+    if-nez p2, :cond_f
 
     return v5
 
+    :cond_1
+    if-ne p1, v2, :cond_4
+
+    if-nez p2, :cond_2
+
+    return v5
+
+    :cond_2
+    if-ne p2, v4, :cond_3
+
+    goto :goto_0
+
     :cond_3
-    if-ne p2, v4, :cond_4
-
-    return v0
-
-    :cond_4
     if-ne p2, v3, :cond_10
 
     div-int/2addr v0, v3
 
     return v0
 
-    :cond_5
+    :cond_4
     if-ne p1, v1, :cond_10
 
-    if-nez p2, :cond_6
+    if-nez p2, :cond_5
 
     return v5
+
+    :cond_5
+    if-ne p2, v4, :cond_6
+
+    goto :goto_0
 
     :cond_6
-    if-ne p2, v4, :cond_7
+    if-ne p2, v3, :cond_7
 
-    return v0
+    return v5
 
     :cond_7
-    if-ne p2, v3, :cond_8
-
-    return v5
-
-    :cond_8
     if-ne p2, v2, :cond_10
 
-    return v0
+    goto :goto_0
 
-    :cond_9
-    if-ne p1, v4, :cond_a
+    :cond_8
+    if-ne p1, v4, :cond_9
 
     return v5
 
-    :cond_a
-    if-ne p1, v3, :cond_b
+    :cond_9
+    if-ne p1, v3, :cond_a
 
     div-int/2addr v0, v3
 
     return v0
 
+    :cond_a
+    if-ne p1, v2, :cond_d
+
+    if-nez p2, :cond_b
+
+    goto :goto_0
+
     :cond_b
-    if-ne p1, v2, :cond_e
+    if-ne p2, v4, :cond_c
 
-    if-nez p2, :cond_c
-
-    return v0
+    goto :goto_0
 
     :cond_c
-    if-ne p2, v4, :cond_d
-
-    return v0
-
-    :cond_d
     return v5
 
-    :cond_e
+    :cond_d
     if-ne p1, v1, :cond_10
 
-    if-nez p2, :cond_f
+    if-nez p2, :cond_e
 
-    return v0
+    goto :goto_0
 
-    :cond_f
+    :cond_e
     if-ne p2, v4, :cond_10
 
+    :cond_f
+    :goto_0
     return v0
 
     :cond_10
@@ -1581,7 +1578,7 @@
     :cond_3
     if-ne p2, v4, :cond_12
 
-    return v0
+    goto :goto_0
 
     :cond_4
     if-ne p1, v1, :cond_12
@@ -1598,12 +1595,12 @@
     :cond_6
     if-ne p2, v4, :cond_7
 
-    return v0
+    goto :goto_0
 
     :cond_7
     if-ne p2, v2, :cond_12
 
-    return v0
+    goto :goto_0
 
     :cond_8
     if-ne p1, v3, :cond_9
@@ -1611,54 +1608,53 @@
     return v5
 
     :cond_9
-    if-ne p1, v4, :cond_b
+    if-ne p1, v4, :cond_a
 
-    if-nez p2, :cond_a
-
-    move v0, v5
-
-    :cond_a
-    return v0
-
-    :cond_b
-    if-ne p1, v2, :cond_e
-
-    if-nez p2, :cond_c
+    if-nez p2, :cond_11
 
     return v5
 
+    :cond_a
+    if-ne p1, v2, :cond_d
+
+    if-nez p2, :cond_b
+
+    return v5
+
+    :cond_b
+    if-ne p2, v3, :cond_c
+
+    goto :goto_0
+
     :cond_c
-    if-ne p2, v3, :cond_d
-
-    return v0
-
-    :cond_d
     if-ne p2, v4, :cond_12
 
     div-int/2addr v0, v4
 
     return v0
 
-    :cond_e
+    :cond_d
     if-ne p1, v1, :cond_12
 
-    if-nez p2, :cond_f
+    if-nez p2, :cond_e
 
     return v5
+
+    :cond_e
+    if-ne p2, v3, :cond_f
+
+    goto :goto_0
 
     :cond_f
-    if-ne p2, v3, :cond_10
-
-    return v0
-
-    :cond_10
-    if-ne p2, v4, :cond_11
+    if-ne p2, v4, :cond_10
 
     return v5
 
-    :cond_11
+    :cond_10
     if-ne p2, v2, :cond_12
 
+    :cond_11
+    :goto_0
     return v0
 
     :cond_12
@@ -1674,7 +1670,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result p0
 
@@ -1695,7 +1691,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result p0
 
@@ -1818,7 +1814,7 @@
 
     if-gt p2, v3, :cond_1
 
-    move p0, v2
+    return v2
 
     :cond_1
     return p0
@@ -2789,7 +2785,7 @@
 
     if-ge v0, v1, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     .line 3
     :cond_0
@@ -2848,7 +2844,7 @@
     const-string v3, ", targetIndex = "
 
     .line 7
-    invoke-static {v1, v2, p1, v3}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, p1, v3}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3152,7 +3148,7 @@
 
     if-eqz v2, :cond_6
 
-    return-void
+    goto :goto_2
 
     :cond_6
     iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
@@ -3170,6 +3166,7 @@
     invoke-direct {p0, p1, p2, v1, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->addTextureView(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
     :cond_7
+    :goto_2
     return-void
 .end method
 
@@ -3399,7 +3396,7 @@
 
     const-string v1, ", b = "
 
-    invoke-static {p1, p3, p2, p4, v1}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {p1, p3, p2, p4, v1}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     invoke-virtual {p1, p5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -3497,7 +3494,7 @@
 
     if-gtz v3, :cond_1
 
-    return-void
+    goto :goto_3
 
     :cond_1
     iget v3, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mResizeMode:I
@@ -3566,11 +3563,11 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
 
-    new-instance v0, Lcom/android/camera/module/t;
+    new-instance v0, Lcom/android/camera/features/mode/cinematic/k;
 
-    const/4 v1, 0x5
+    const/16 v1, 0x13
 
-    invoke-direct {v0, v1}, Lcom/android/camera/module/t;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/k;-><init>(I)V
 
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->forEachStreamTextureView(Ljava/util/function/Consumer;)V
 
@@ -3598,11 +3595,11 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
 
-    new-instance v0, LV3/l1;
+    new-instance v0, LX1/D;
 
-    const/16 v1, 0x14
+    const/16 v1, 0x15
 
-    invoke-direct {v0, v1}, LV3/l1;-><init>(I)V
+    invoke-direct {v0, v1}, LX1/D;-><init>(I)V
 
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->forEachStreamTextureView(Ljava/util/function/Consumer;)V
 
@@ -4018,7 +4015,7 @@
 .method public setAdapter(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;)V
     .locals 0
 
-    invoke-static {}, Ljc/L;->a()V
+    invoke-static {}, Llc/L;->a()V
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
 
@@ -4127,11 +4124,11 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
 
-    new-instance v1, LZ5/F;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/c;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x0
 
-    invoke-direct {v1, p0, p1, v2}, LZ5/F;-><init>(Ljava/lang/Object;ZI)V
+    invoke-direct {v1, p0, p1, v2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/c;-><init>(Ljava/lang/Object;ZI)V
 
     invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;->forEachStreamTextureView(Ljava/util/function/Consumer;)V
 
@@ -4203,7 +4200,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mMagicAdapter:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicAdapter;
@@ -4218,7 +4215,7 @@
 
     if-ge v0, v1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mAnimationLockList:Ljava/util/List;
@@ -4229,7 +4226,7 @@
 
     if-lez v0, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mIsLockOnLayout:Ljava/util/concurrent/atomic/AtomicBoolean;
@@ -4240,6 +4237,7 @@
 
     if-eqz v0, :cond_3
 
+    :goto_0
     return-void
 
     :cond_3
@@ -4251,14 +4249,14 @@
 
     iput v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mLayoutType:I
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_4
     const/4 v0, 0x0
 
     iput v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->mLayoutType:I
 
-    :goto_0
+    :goto_1
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->animatorRefreshViews()V
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/MagicView;->notifyLayoutTypeChanged()V

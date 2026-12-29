@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Llj/b;
+.implements Lpj/b;
 
 
 # annotations
@@ -57,13 +57,13 @@
 
     iput-object v0, p0, Lmiuix/visual/check/BorderLayout;->a:Lmiuix/animation/IFolme;
 
-    sget-object v2, Lmj/c;->BorderLayout:[I
+    sget-object v2, Lqj/c;->BorderLayout:[I
 
     invoke-virtual {p1, p2, v2}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
-    sget v2, Lmj/c;->BorderLayout_checkedBackGround:I
+    sget v2, Lqj/c;->BorderLayout_checkedBackGround:I
 
     invoke-virtual {p2, v2}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -75,7 +75,7 @@
 
     move-result-object v3
 
-    sget v4, Lmj/b;->borderlayout_bg_stroke_width:I
+    sget v4, Lqj/b;->borderlayout_bg_stroke_width:I
 
     invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -85,13 +85,13 @@
 
     move-result-object p1
 
-    sget v4, Lmj/a;->visual_check_borderlayout_bg_stroke_color:I
+    sget v4, Lqj/a;->visual_check_borderlayout_bg_stroke_color:I
 
     invoke-virtual {p1, v4}, Landroid/content/res/Resources;->getColor(I)I
 
     move-result p1
 
-    sget v4, Lmj/c;->BorderLayout_android_strokeWidth:I
+    sget v4, Lqj/c;->BorderLayout_android_strokeWidth:I
 
     int-to-float v5, v3
 
@@ -101,7 +101,7 @@
 
     iput v4, p0, Lmiuix/visual/check/BorderLayout;->d:F
 
-    sget v4, Lmj/c;->BorderLayout_android_strokeColor:I
+    sget v4, Lqj/c;->BorderLayout_android_strokeColor:I
 
     invoke-virtual {p2, v4, p1}, Landroid/content/res/TypedArray;->getColor(II)I
 
@@ -109,7 +109,7 @@
 
     iput p1, p0, Lmiuix/visual/check/BorderLayout;->f:I
 
-    sget p1, Lmj/c;->BorderLayout_android_shape:I
+    sget p1, Lqj/c;->BorderLayout_android_shape:I
 
     invoke-virtual {p2, p1, v1}, Landroid/content/res/TypedArray;->getInt(II)I
 
@@ -117,7 +117,7 @@
 
     iput p1, p0, Lmiuix/visual/check/BorderLayout;->e:I
 
-    sget p1, Lmj/c;->BorderLayout_android_radius:I
+    sget p1, Lqj/c;->BorderLayout_android_radius:I
 
     const v4, 0x7f7fffff    # Float.MAX_VALUE
 
@@ -243,7 +243,7 @@
     :goto_0
     invoke-virtual {v0, p0}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     const/4 v1, -0x2
@@ -290,7 +290,7 @@
 
     invoke-interface {p0, p1}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_1
+    return-void
 
     :cond_2
     iget-object p0, p0, Lmiuix/visual/check/BorderLayout;->mDrawableTarget:Lmiuix/visual/check/BorderLayout$DrawableTarget;
@@ -325,7 +325,6 @@
 
     invoke-interface {p0, p1}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    :goto_1
     return-void
 
     :array_0
@@ -478,7 +477,7 @@
 
     invoke-virtual {p0, p1}, Lmiuix/smooth/SmoothContainerDrawable2;->d(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     instance-of v0, p0, Landroid/graphics/drawable/GradientDrawable;
@@ -490,7 +489,6 @@
     invoke-virtual {p0, p1}, Landroid/graphics/drawable/GradientDrawable;->setCornerRadius(F)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -511,7 +509,7 @@
 
     invoke-virtual {v0, p1}, Lmiuix/smooth/SmoothContainerDrawable2;->g(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     instance-of v1, v0, Landroid/graphics/drawable/GradientDrawable;
@@ -527,7 +525,6 @@
     invoke-virtual {v0, p0, p1}, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -572,7 +569,7 @@
 
     invoke-virtual {v0, p1}, Lmiuix/smooth/SmoothContainerDrawable2;->h(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     instance-of v1, v0, Landroid/graphics/drawable/GradientDrawable;
@@ -586,6 +583,5 @@
     invoke-virtual {v0, p1, p0}, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

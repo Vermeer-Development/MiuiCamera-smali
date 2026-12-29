@@ -1,862 +1,850 @@
-.class public final LCe/b;
+.class public LCe/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LR7/a;
 
-# instance fields
-.field public a:Z
 
-.field public b:Z
+# static fields
+.field public static a:Ljava/lang/Boolean;
 
-.field public c:Lze/b;
+.field public static b:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-.field public d:J
-
-.field public final e:Lwe/a;
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-.end field
-
-.field public final f:Lye/c;
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-.end field
+.field public static c:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lwe/a;Lye/c;)V
+.method public constructor <init>()V
     .locals 0
-    .param p1    # Lwe/a;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p2    # Lye/c;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LCe/b;->e:Lwe/a;
-
-    iput-object p2, p0, LCe/b;->f:Lye/c;
 
     return-void
 .end method
 
+.method public static a(Ljava/lang/String;)Ljava/lang/String;
+    .locals 3
 
-# virtual methods
-.method public final a()V
-    .locals 17
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    move-object/from16 v0, p0
+    invoke-virtual {p0, v0}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
 
-    invoke-static {}, Lwe/b;->a()Lwe/b;
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/String;->toCharArray()[C
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    aget-char v1, p0, v0
+
+    const/16 v2, 0x61
+
+    if-lt v1, v2, :cond_0
+
+    const/16 v2, 0x7a
+
+    if-gt v1, v2, :cond_0
+
+    add-int/lit8 v1, v1, -0x20
+
+    int-to-char v1, v1
+
+    aput-char v1, p0, v0
+
+    :cond_0
+    new-instance v0, Ljava/lang/String;
+
+    invoke-direct {v0, p0}, Ljava/lang/String;-><init>([C)V
+
+    return-object v0
+.end method
+
+.method public static c(Ljava/lang/Integer;)Ljava/lang/String;
+    .locals 2
+
+    if-nez p0, :cond_0
+
+    const-string p0, "null"
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    if-eqz v0, :cond_6
+
+    const/4 v1, 0x1
+
+    if-eq v0, v1, :cond_5
+
+    const/4 v1, 0x2
+
+    if-eq v0, v1, :cond_4
+
+    const/4 v1, 0x3
+
+    if-eq v0, v1, :cond_3
+
+    const/4 v1, 0x4
+
+    if-eq v0, v1, :cond_2
+
+    const/4 v1, 0x5
+
+    if-eq v0, v1, :cond_1
+
+    const-string v0, "unknown: "
+
+    invoke-static {v0, p0}, LJ1/d;->g(Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_1
+    const-string p0, "precapture"
+
+    return-object p0
+
+    :cond_2
+    const-string p0, "flash_required"
+
+    return-object p0
+
+    :cond_3
+    const-string p0, "locked"
+
+    return-object p0
+
+    :cond_4
+    const-string p0, "converged"
+
+    return-object p0
+
+    :cond_5
+    const-string p0, "searching"
+
+    return-object p0
+
+    :cond_6
+    const-string p0, "inactive"
+
+    return-object p0
+.end method
+
+.method public static d(Ljava/lang/Integer;)Ljava/lang/String;
+    .locals 1
+
+    if-nez p0, :cond_0
+
+    const-string p0, "null"
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    packed-switch v0, :pswitch_data_0
+
+    const-string v0, "unknown="
+
+    invoke-static {v0, p0}, LJ1/d;->g(Ljava/lang/String;Ljava/lang/Integer;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_0
+    const-string p0, "passive_unfocused"
+
+    return-object p0
+
+    :pswitch_1
+    const-string p0, "not_focus_locked"
+
+    return-object p0
+
+    :pswitch_2
+    const-string p0, "focused_locked"
+
+    return-object p0
+
+    :pswitch_3
+    const-string p0, "active_scan"
+
+    return-object p0
+
+    :pswitch_4
+    const-string p0, "passive_focused"
+
+    return-object p0
+
+    :pswitch_5
+    const-string p0, "passive_scan"
+
+    return-object p0
+
+    :pswitch_6
+    const-string p0, "inactive"
+
+    return-object p0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public static e(Ljava/lang/Integer;)Ljava/lang/String;
+    .locals 1
+
+    if-nez p0, :cond_0
+
+    const-string p0, "null"
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    move-result p0
+
+    if-eqz p0, :cond_4
+
+    const/4 v0, 0x1
+
+    if-eq p0, v0, :cond_3
+
+    const/4 v0, 0x2
+
+    if-eq p0, v0, :cond_2
+
+    const/4 v0, 0x3
+
+    if-eq p0, v0, :cond_1
+
+    const-string p0, "unknown"
+
+    return-object p0
+
+    :cond_1
+    const-string p0, "locked"
+
+    return-object p0
+
+    :cond_2
+    const-string p0, "converged"
+
+    return-object p0
+
+    :cond_3
+    const-string p0, "searching"
+
+    return-object p0
+
+    :cond_4
+    const-string p0, "inactive"
+
+    return-object p0
+.end method
+
+.method public static g()LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+    .locals 3
+
+    sget-object v0, LCe/b;->b:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+
+    if-eqz v0, :cond_0
+
+    return-object v0
+
+    :cond_0
+    sget-object v0, LI7/b;->c:Lnf/l;
+
+    invoke-virtual {v0}, Lnf/l;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    sput-object v0, LCe/b;->c:Ljava/lang/String;
+
+    const v0, 0x6fcb1d49
+
+    :try_start_0
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v2, "\u1d2a\u1d26\u1d24\u1d67\u1d24\u1d20\u1d67\u1d2d\u1d2c\u1d3f\u1d20\u1d2a\u1d2c\u1d67"
+
+    invoke-static {v0, v2}, Lpc/e;->f(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget-object v2, LCe/b;->c:Ljava/lang/String;
+
+    invoke-static {v2}, LCe/b;->a(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
 
-    iget-object v1, v1, Lwe/b;->g:LCe/g;
+    invoke-static {v1}, LT8/c;->a(Ljava/lang/String;)Ljava/lang/Class;
 
-    new-instance v2, LCe/c;
+    move-result-object v1
 
-    iget-object v3, v0, LCe/b;->e:Lwe/a;
+    invoke-virtual {v1}, Ljava/lang/Class;->newInstance()Ljava/lang/Object;
 
-    iget-object v4, v0, LCe/b;->f:Lye/c;
+    move-result-object v1
 
-    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+    check-cast v1, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    const-string v5, "Content-Range"
+    sput-object v1, LCe/b;->b:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-static {}, Lwe/b;->a()Lwe/b;
+    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    move-result-object v6
+    sput-object v1, LCe/b;->a:Ljava/lang/Boolean;
+    :try_end_0
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_0
 
-    iget-object v6, v6, Lwe/b;->g:LCe/g;
+    goto :goto_1
 
-    invoke-virtual {v6, v3}, LCe/g;->c(Lwe/a;)V
+    :catch_0
+    invoke-static {}, Llj/b;->i()Z
 
-    invoke-static {}, Lwe/b;->a()Lwe/b;
+    move-result v1
 
-    move-result-object v6
+    if-eqz v1, :cond_1
 
-    iget-object v6, v6, Lwe/b;->g:LCe/g;
+    new-instance v0, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v6}, LCe/g;->b()V
+    invoke-direct {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;-><init>()V
 
-    invoke-static {}, Lwe/b;->a()Lwe/b;
+    sput-object v0, LCe/b;->b:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    move-result-object v6
+    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
-    iget-object v6, v6, Lwe/b;->d:Lcom/xiaomi/okdownload/core/connection/a$b;
-
-    iget-object v7, v3, Lwe/a;->c:Ljava/lang/String;
-
-    invoke-interface {v6, v7}, Lcom/xiaomi/okdownload/core/connection/a$b;->a(Ljava/lang/String;)Lcom/xiaomi/okdownload/core/connection/a;
-
-    move-result-object v6
-
-    :try_start_0
-    iget-object v7, v4, Lye/c;->c:Ljava/lang/String;
-
-    invoke-static {v7}, Lxe/d;->b(Ljava/lang/CharSequence;)Z
-
-    move-result v7
-
-    if-nez v7, :cond_0
-
-    const-string v7, "If-Match"
-
-    iget-object v4, v4, Lye/c;->c:Ljava/lang/String;
-
-    invoke-interface {v6, v7, v4}, Lcom/xiaomi/okdownload/core/connection/a;->d(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception v0
-
-    goto/16 :goto_14
-
-    :cond_0
-    :goto_0
-    const-string v4, "Range"
-
-    const-string v7, "bytes=0-0"
-
-    invoke-interface {v6, v4, v7}, Lcom/xiaomi/okdownload/core/connection/a;->d(Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-static {}, Lwe/b;->a()Lwe/b;
-
-    move-result-object v4
-
-    iget-object v4, v4, Lwe/b;->b:LBe/b;
-
-    iget-object v4, v4, LBe/b;->a:LBe/b$a;
-
-    invoke-interface {v6}, Lcom/xiaomi/okdownload/core/connection/a;->b()Ljava/util/Map;
-
-    move-result-object v7
-
-    invoke-virtual {v4, v3, v7}, LBe/b$a;->b(Lwe/a;Ljava/util/Map;)V
-
-    invoke-interface {v6}, Lcom/xiaomi/okdownload/core/connection/a;->execute()Lcom/xiaomi/okdownload/core/connection/a$a;
-
-    move-result-object v7
-
-    invoke-interface {v7}, Lcom/xiaomi/okdownload/core/connection/a$a;->e()Ljava/lang/String;
-
-    move-result-object v8
-
-    iput-object v8, v3, Lwe/a;->t:Ljava/lang/String;
-
-    invoke-interface {v7}, Lcom/xiaomi/okdownload/core/connection/a$a;->getResponseCode()I
-
-    move-result v8
-
-    iput v8, v2, LCe/c;->e:I
-
-    invoke-interface {v7}, Lcom/xiaomi/okdownload/core/connection/a$a;->getResponseCode()I
-
-    move-result v8
-
-    const/16 v9, 0xce
-
-    const/4 v10, 0x1
-
-    if-ne v8, v9, :cond_1
-
-    move v8, v10
+    sput-object v0, LCe/b;->a:Ljava/lang/Boolean;
 
     goto :goto_1
 
     :cond_1
-    const-string v8, "Accept-Ranges"
-
-    invoke-interface {v7, v8}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v8
-
-    const-string v11, "bytes"
-
-    invoke-virtual {v11, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v8
-
-    :goto_1
-    iput-boolean v8, v2, LCe/c;->a:Z
-
-    invoke-interface {v7, v5}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v8
-
-    const-wide/16 v11, -0x1
-
-    const/4 v13, 0x2
-
-    if-nez v8, :cond_3
-
-    :catch_0
-    :cond_2
-    move-wide v14, v11
-
-    goto :goto_2
-
-    :cond_3
-    const-string v14, "/"
-
-    invoke-virtual {v8, v14}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
-
-    move-result-object v8
-
-    array-length v14, v8
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    if-lt v14, v13, :cond_2
-
     :try_start_1
-    aget-object v8, v8, v10
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-static {v8}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    move-result-wide v14
+    const-string v2, "\u1d2a\u1d26\u1d24\u1d67\u1d24\u1d20\u1d67\u1d2d\u1d2c\u1d3f\u1d20\u1d2a\u1d2c\u1d67\u1d26\u1d3d\u1d21\u1d2c\u1d3b\u1d3a\u1d67"
+
+    invoke-static {v0, v2}, Lpc/e;->f(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget-object v0, Landroid/os/Build;->MANUFACTURER:Ljava/lang/String;
+
+    invoke-static {v0}, LCe/b;->a(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, LT8/c;->a(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Class;->newInstance()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
     :try_end_1
-    .catch Ljava/lang/NumberFormatException; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
-    :goto_2
-    cmp-long v8, v14, v11
-
-    const-string v9, "Transfer-Encoding"
-
-    if-eqz v8, :cond_4
-
-    goto :goto_3
-
-    :cond_4
-    :try_start_2
-    invoke-interface {v7, v9}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v8
-
-    if-eqz v8, :cond_5
-
-    const-string v14, "chunked"
-
-    invoke-virtual {v8, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v8
-
-    :cond_5
-    move-wide v14, v11
-
-    :goto_3
-    iput-wide v14, v2, LCe/c;->b:J
-
-    const-string v8, "Etag"
-
-    invoke-interface {v7, v8}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v8
-
-    iput-object v8, v2, LCe/c;->c:Ljava/lang/String;
-
-    invoke-static {v7}, LCe/c;->a(Lcom/xiaomi/okdownload/core/connection/a$a;)Ljava/lang/String;
-
-    move-result-object v8
-
-    iput-object v8, v2, LCe/c;->d:Ljava/lang/String;
-
-    invoke-interface {v7}, Lcom/xiaomi/okdownload/core/connection/a$a;->c()Ljava/util/Map;
-
-    move-result-object v8
-
-    if-nez v8, :cond_6
-
-    new-instance v8, Ljava/util/HashMap;
-
-    invoke-direct {v8}, Ljava/util/HashMap;-><init>()V
-
-    :cond_6
-    iget v14, v2, LCe/c;->e:I
-
-    invoke-virtual {v4, v3, v14, v8}, LBe/b$a;->a(Lwe/a;ILjava/util/Map;)V
-
-    iget-wide v14, v2, LCe/c;->b:J
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    cmp-long v4, v14, v11
-
-    const-string v8, "Content-Length"
-
-    const/4 v14, 0x0
-
-    if-eqz v4, :cond_8
-
-    :cond_7
-    :goto_4
-    move v4, v14
-
-    goto :goto_6
-
-    :cond_8
-    :try_start_3
-    invoke-interface {v7, v5}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    if-eqz v4, :cond_9
-
-    invoke-virtual {v4}, Ljava/lang/String;->length()I
-
-    move-result v4
-
-    if-lez v4, :cond_9
-
-    goto :goto_4
-
-    :cond_9
-    invoke-interface {v7, v9}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    if-eqz v4, :cond_a
-
-    const-string v5, "chunked"
-
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_a
-
-    move v4, v10
-
-    goto :goto_5
-
-    :cond_a
-    move v4, v14
-
-    :goto_5
-    if-eqz v4, :cond_b
-
-    goto :goto_4
-
-    :cond_b
-    invoke-interface {v7, v8}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    if-eqz v4, :cond_7
-
-    invoke-virtual {v4}, Ljava/lang/String;->length()I
-
-    move-result v4
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    if-gtz v4, :cond_c
-
-    goto :goto_4
-
-    :cond_c
-    move v4, v10
-
-    :goto_6
-    invoke-interface {v6}, Lcom/xiaomi/okdownload/core/connection/a;->release()V
-
-    if-eqz v4, :cond_e
-
-    invoke-static {}, Lwe/b;->a()Lwe/b;
-
-    move-result-object v4
-
-    iget-object v4, v4, Lwe/b;->d:Lcom/xiaomi/okdownload/core/connection/a$b;
-
-    iget-object v5, v3, Lwe/a;->c:Ljava/lang/String;
-
-    invoke-interface {v4, v5}, Lcom/xiaomi/okdownload/core/connection/a$b;->a(Ljava/lang/String;)Lcom/xiaomi/okdownload/core/connection/a;
-
-    move-result-object v4
-
-    invoke-static {}, Lwe/b;->a()Lwe/b;
-
-    move-result-object v5
-
-    iget-object v5, v5, Lwe/b;->b:LBe/b;
-
-    iget-object v5, v5, LBe/b;->a:LBe/b$a;
-
-    :try_start_4
-    invoke-interface {v4}, Lcom/xiaomi/okdownload/core/connection/a;->a()Z
-
-    invoke-interface {v4}, Lcom/xiaomi/okdownload/core/connection/a;->b()Ljava/util/Map;
-
-    move-result-object v6
-
-    invoke-virtual {v5, v3, v6}, LBe/b$a;->b(Lwe/a;Ljava/util/Map;)V
-
-    invoke-interface {v4}, Lcom/xiaomi/okdownload/core/connection/a;->execute()Lcom/xiaomi/okdownload/core/connection/a$a;
-
-    move-result-object v6
-
-    invoke-interface {v6}, Lcom/xiaomi/okdownload/core/connection/a$a;->getResponseCode()I
-
-    move-result v7
-
-    invoke-interface {v6}, Lcom/xiaomi/okdownload/core/connection/a$a;->c()Ljava/util/Map;
-
-    move-result-object v9
-
-    invoke-virtual {v5, v3, v7, v9}, LBe/b$a;->a(Lwe/a;ILjava/util/Map;)V
-
-    invoke-interface {v6, v8}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v3
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_1
-
-    if-nez v3, :cond_d
+    goto :goto_0
 
     :catch_1
-    move-wide v5, v11
+    new-instance v0, LM7/a;
 
-    goto :goto_7
+    invoke-direct {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;-><init>()V
 
-    :cond_d
-    :try_start_5
-    invoke-static {v3}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+    :goto_0
+    sput-object v0, LCe/b;->b:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    move-result-wide v5
-    :try_end_5
-    .catch Ljava/lang/NumberFormatException; {:try_start_5 .. :try_end_5} :catch_1
-    .catchall {:try_start_5 .. :try_end_5} :catchall_1
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    :goto_7
-    :try_start_6
-    iput-wide v5, v2, LCe/c;->b:J
-    :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+    sput-object v0, LCe/b;->a:Ljava/lang/Boolean;
 
-    invoke-interface {v4}, Lcom/xiaomi/okdownload/core/connection/a;->release()V
+    :goto_1
+    sget-object v0, LCe/b;->b:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    goto :goto_8
-
-    :catchall_1
-    move-exception v0
-
-    invoke-interface {v4}, Lcom/xiaomi/okdownload/core/connection/a;->release()V
-
-    throw v0
-
-    :cond_e
-    :goto_8
-    iget-boolean v3, v2, LCe/c;->a:Z
-
-    iget-wide v4, v2, LCe/c;->b:J
-
-    cmp-long v6, v4, v11
-
-    if-nez v6, :cond_f
-
-    move v6, v10
-
-    goto :goto_9
-
-    :cond_f
-    move v6, v14
-
-    :goto_9
-    iget-object v7, v2, LCe/c;->c:Ljava/lang/String;
-
-    iget-object v8, v2, LCe/c;->d:Ljava/lang/String;
-
-    iget v2, v2, LCe/c;->e:I
-
-    iget-object v9, v0, LCe/b;->e:Lwe/a;
-
-    iget-object v11, v0, LCe/b;->f:Lye/c;
-
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    iget-object v1, v9, Lwe/a;->p:LCe/g$a;
-
-    iget-object v1, v1, LCe/g$a;->a:Ljava/lang/String;
-
-    invoke-static {v1}, Lxe/d;->b(Ljava/lang/CharSequence;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_18
-
-    invoke-static {v8}, Lxe/d;->b(Ljava/lang/CharSequence;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_16
-
-    iget-object v1, v9, Lwe/a;->c:Ljava/lang/String;
-
-    sget-object v8, LCe/g;->c:Ljava/util/regex/Pattern;
-
-    invoke-virtual {v8, v1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
-
-    move-result-object v8
-
-    const/4 v12, 0x0
-
-    move-object v15, v12
-
-    :goto_a
-    invoke-virtual {v8}, Ljava/util/regex/Matcher;->find()Z
-
-    move-result v16
-
-    if-eqz v16, :cond_10
-
-    invoke-virtual {v8, v10}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
-
-    move-result-object v15
-
-    goto :goto_a
-
-    :cond_10
-    invoke-static {v15}, Lxe/d;->b(Ljava/lang/CharSequence;)Z
-
-    move-result v8
-
-    if-eqz v8, :cond_14
-
-    :try_start_7
-    const-string v8, "MD5"
-
-    invoke-static {v8}, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
-
-    move-result-object v8
-
-    const-string v15, "UTF-8"
-
-    invoke-virtual {v1, v15}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
-
-    move-result-object v1
-
-    invoke-virtual {v8, v1}, Ljava/security/MessageDigest;->digest([B)[B
-
-    move-result-object v1
-    :try_end_7
-    .catch Ljava/security/NoSuchAlgorithmException; {:try_start_7 .. :try_end_7} :catch_2
-    .catch Ljava/io/UnsupportedEncodingException; {:try_start_7 .. :try_end_7} :catch_2
-
-    goto :goto_b
-
-    :catch_2
-    move-object v1, v12
-
-    :goto_b
-    if-eqz v1, :cond_13
-
-    new-instance v8, Ljava/lang/StringBuilder;
-
-    array-length v12, v1
-
-    mul-int/2addr v12, v13
-
-    invoke-direct {v8, v12}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    array-length v12, v1
-
-    move v13, v14
-
-    :goto_c
-    if-ge v13, v12, :cond_12
-
-    aget-byte v15, v1, v13
-
-    and-int/lit16 v15, v15, 0xff
-
-    const/16 v10, 0x10
-
-    if-ge v15, v10, :cond_11
-
-    const/16 v10, 0x30
-
-    invoke-virtual {v8, v10}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    :cond_11
-    invoke-static {v15}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
-
-    move-result-object v10
-
-    invoke-virtual {v8, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    add-int/lit8 v13, v13, 0x1
-
-    const/4 v10, 0x1
-
-    goto :goto_c
-
-    :cond_12
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v12
-
-    :cond_13
-    move-object v8, v12
-
-    goto :goto_d
-
-    :cond_14
-    move-object v8, v15
-
-    :goto_d
-    if-eqz v8, :cond_15
-
-    goto :goto_e
-
-    :cond_15
-    new-instance v0, Ljava/io/IOException;
-
-    const-string v1, "Can\'t find valid filename."
-
-    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_16
-    :goto_e
-    iget-object v1, v9, Lwe/a;->p:LCe/g$a;
-
-    iget-object v1, v1, LCe/g$a;->a:Ljava/lang/String;
-
-    invoke-static {v1}, Lxe/d;->b(Ljava/lang/CharSequence;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_18
-
-    monitor-enter v9
-
-    :try_start_8
-    iget-object v1, v9, Lwe/a;->p:LCe/g$a;
-
-    iget-object v1, v1, LCe/g$a;->a:Ljava/lang/String;
-
-    invoke-static {v1}, Lxe/d;->b(Ljava/lang/CharSequence;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_17
-
-    iget-object v1, v9, Lwe/a;->p:LCe/g$a;
-
-    iput-object v8, v1, LCe/g$a;->a:Ljava/lang/String;
-
-    iget-object v1, v11, Lye/c;->f:LCe/g$a;
-
-    iput-object v8, v1, LCe/g$a;->a:Ljava/lang/String;
-
-    :cond_17
-    monitor-exit v9
-
-    goto :goto_f
-
-    :catchall_2
-    move-exception v0
-
-    monitor-exit v9
-    :try_end_8
-    .catchall {:try_start_8 .. :try_end_8} :catchall_2
-
-    throw v0
-
-    :cond_18
-    :goto_f
-    iget-object v1, v0, LCe/b;->f:Lye/c;
-
-    iput-boolean v6, v1, Lye/c;->i:Z
-
-    iput-object v7, v1, Lye/c;->c:Ljava/lang/String;
-
-    invoke-static {}, Lwe/b;->a()Lwe/b;
-
-    move-result-object v1
-
-    iget-object v1, v1, Lwe/b;->a:LBe/e;
-
-    iget-object v6, v0, LCe/b;->e:Lwe/a;
-
-    invoke-virtual {v1, v6}, LBe/e;->g(Lwe/a;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_20
-
-    iget-object v1, v0, LCe/b;->f:Lye/c;
-
-    invoke-virtual {v1}, Lye/c;->e()J
-
-    move-result-wide v8
-
-    const-wide/16 v10, 0x0
-
-    cmp-long v1, v8, v10
-
-    if-eqz v1, :cond_19
-
-    const/4 v1, 0x1
-
-    goto :goto_10
-
-    :cond_19
-    move v1, v14
-
-    :goto_10
-    iget-object v6, v0, LCe/b;->f:Lye/c;
-
-    invoke-static {v2, v1, v6, v7}, LCe/g;->a(IZLye/c;Ljava/lang/String;)Lze/b;
-
-    move-result-object v1
-
-    if-nez v1, :cond_1a
-
-    const/4 v6, 0x1
-
-    goto :goto_11
-
-    :cond_1a
-    move v6, v14
-
-    :goto_11
-    iput-boolean v6, v0, LCe/b;->b:Z
-
-    iput-object v1, v0, LCe/b;->c:Lze/b;
-
-    iput-wide v4, v0, LCe/b;->d:J
-
-    iput-boolean v3, v0, LCe/b;->a:Z
-
-    const/16 v1, 0x1a0
-
-    if-ne v2, v1, :cond_1b
-
-    cmp-long v1, v4, v10
-
-    if-ltz v1, :cond_1b
-
-    if-eqz v6, :cond_1b
-
-    goto :goto_13
-
-    :cond_1b
-    iget-object v1, v0, LCe/b;->f:Lye/c;
-
-    invoke-virtual {v1}, Lye/c;->e()J
-
-    move-result-wide v3
-
-    cmp-long v1, v3, v10
-
-    if-eqz v1, :cond_1c
-
-    const/4 v10, 0x1
-
-    goto :goto_12
-
-    :cond_1c
-    move v10, v14
-
-    :goto_12
-    const/16 v1, 0xc8
-
-    const/16 v3, 0xce
-
-    if-eq v2, v3, :cond_1d
-
-    if-ne v2, v1, :cond_1e
-
-    :cond_1d
-    if-ne v2, v1, :cond_1f
-
-    if-nez v10, :cond_1e
-
-    goto :goto_13
-
-    :cond_1e
-    new-instance v1, LDe/h;
-
-    iget-object v0, v0, LCe/b;->f:Lye/c;
-
-    invoke-virtual {v0}, Lye/c;->e()J
-
-    move-result-wide v3
-
-    invoke-direct {v1, v2, v3, v4}, LDe/h;-><init>(IJ)V
-
-    throw v1
-
-    :cond_1f
-    :goto_13
-    return-void
-
-    :cond_20
-    sget-object v0, LDe/b;->a:LDe/b$a;
-
-    throw v0
-
-    :goto_14
-    invoke-interface {v6}, Lcom/xiaomi/okdownload/core/connection/a;->release()V
-
-    throw v0
+    return-object v0
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 3
+.method public static i(Ljava/lang/String;)Ljava/lang/String;
+    .locals 4
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x2
+
+    const-string v2, "[]"
+
+    invoke-virtual {p0, v2}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "["
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    sub-int/2addr v3, v1
+
+    invoke-virtual {p0, v0, v3}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, LCe/b;->i(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    const/4 v2, -0x1
+
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    move-result v3
+
+    sparse-switch v3, :sswitch_data_0
+
+    :goto_0
+    move v0, v2
+
+    goto/16 :goto_1
+
+    :sswitch_0
+    const-string v0, "short"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const/16 v0, 0x8
+
+    goto/16 :goto_1
+
+    :sswitch_1
+    const-string v0, "float"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    const/4 v0, 0x7
+
+    goto :goto_1
+
+    :sswitch_2
+    const-string v0, "boolean"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    const/4 v0, 0x6
+
+    goto :goto_1
+
+    :sswitch_3
+    const-string v0, "void"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_4
+
+    goto :goto_0
+
+    :cond_4
+    const/4 v0, 0x5
+
+    goto :goto_1
+
+    :sswitch_4
+    const-string v0, "long"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_5
+
+    goto :goto_0
+
+    :cond_5
+    const/4 v0, 0x4
+
+    goto :goto_1
+
+    :sswitch_5
+    const-string v0, "char"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_6
+
+    goto :goto_0
+
+    :cond_6
+    const/4 v0, 0x3
+
+    goto :goto_1
+
+    :sswitch_6
+    const-string v0, "byte"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_7
+
+    goto :goto_0
+
+    :cond_7
+    move v0, v1
+
+    goto :goto_1
+
+    :sswitch_7
+    const-string v0, "int"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_8
+
+    goto :goto_0
+
+    :cond_8
+    const/4 v0, 0x1
+
+    goto :goto_1
+
+    :sswitch_8
+    const-string v1, "double"
+
+    invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_9
+
+    goto :goto_0
+
+    :cond_9
+    :goto_1
+    packed-switch v0, :pswitch_data_0
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "acceptRange["
+    const-string v1, "L"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-boolean v1, p0, LCe/b;->a:Z
+    const/16 v1, 0x2e
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    const/16 v2, 0x2f
 
-    const-string v1, "] resumable["
+    invoke-virtual {p0, v1, v2}, Ljava/lang/String;->replace(CC)Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object p0
 
-    iget-boolean v1, p0, LCe/b;->b:Z
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    const-string p0, ";"
 
-    const-string v1, "] failedCause["
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    iget-object v1, p0, LCe/b;->c:Lze/b;
+    move-result-object p0
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    return-object p0
 
-    const-string v1, "] instanceLength["
+    :pswitch_0
+    const-string p0, "S"
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    return-object p0
 
-    iget-wide v1, p0, LCe/b;->d:J
+    :pswitch_1
+    const-string p0, "F"
 
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    return-object p0
 
-    const-string v1, "] "
+    :pswitch_2
+    const-string p0, "Z"
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    return-object p0
 
-    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    :pswitch_3
+    const-string p0, "V"
+
+    return-object p0
+
+    :pswitch_4
+    const-string p0, "J"
+
+    return-object p0
+
+    :pswitch_5
+    const-string p0, "C"
+
+    return-object p0
+
+    :pswitch_6
+    const-string p0, "B"
+
+    return-object p0
+
+    :pswitch_7
+    const-string p0, "I"
+
+    return-object p0
+
+    :pswitch_8
+    const-string p0, "D"
+
+    return-object p0
+
+    :sswitch_data_0
+    .sparse-switch
+        -0x4f08842f -> :sswitch_8
+        0x197ef -> :sswitch_7
+        0x2e6108 -> :sswitch_6
+        0x2e9356 -> :sswitch_5
+        0x32c67c -> :sswitch_4
+        0x375194 -> :sswitch_3
+        0x3db6c28 -> :sswitch_2
+        0x5d0225c -> :sswitch_1
+        0x685847c -> :sswitch_0
+    .end sparse-switch
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public static j()I
+    .locals 3
+
+    sget-boolean v0, LI7/c;->i:Z
+
+    sget-object v0, LI7/c$b;->a:LI7/c;
+
+    invoke-virtual {v0}, LI7/c;->j0()Z
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_1
+
+    invoke-static {}, Lcom/android/camera/data/data/z;->g()Lh0/C;
+
+    move-result-object v0
+
+    iget-boolean v0, v0, Lh0/C;->a:Z
+
+    if-eqz v0, :cond_1
+
+    sget v0, Lu0/d;->f:I
+
+    int-to-float v0, v0
+
+    sget v2, Lu0/d;->g:I
+
+    int-to-float v2, v2
+
+    div-float/2addr v0, v2
+
+    const v2, 0x3fd6c16c
+
+    cmpg-float v2, v0, v2
+
+    if-ltz v2, :cond_1
+
+    const/high16 v2, 0x40200000    # 2.5f
+
+    cmpl-float v0, v0, v2
+
+    if-lez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return v0
+
+    :cond_1
+    :goto_0
+    return v1
+.end method
+
+.method public static final k(Lnh/q;Ljava/lang/String;)V
+    .locals 2
+
+    const-string v0, "Trailing comma before the end of JSON "
+
+    invoke-virtual {v0, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    iget v0, p0, Lnh/q;->a:I
+
+    add-int/lit8 v0, v0, -0x1
+
+    const-string v1, "Trailing commas are non-complaint JSON and not allowed by default. Use \'allowTrailingCommas = true\' in \'Json {}\' builder to support them."
+
+    invoke-virtual {p0, v0, p1, v1}, Lnh/q;->j(ILjava/lang/String;Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public static synthetic l(Lnh/q;)V
+    .locals 1
+
+    const-string v0, "object"
+
+    invoke-static {p0, v0}, LCe/b;->k(Lnh/q;Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public static final m(Ljava/lang/CharSequence;I)Ljava/lang/CharSequence;
+    .locals 5
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
+    move-result v0
+
+    const/16 v1, 0xc8
+
+    if-ge v0, v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, -0x1
+
+    const-string v1, "....."
+
+    if-ne p1, v0, :cond_2
+
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
+    move-result p1
+
+    add-int/lit8 p1, p1, -0x3c
+
+    if-gtz p1, :cond_1
+
+    :goto_0
+    return-object p0
+
+    :cond_1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
+    move-result v1
+
+    invoke-interface {p0, p1, v1}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object p0
 
@@ -867,4 +855,288 @@
     move-result-object p0
 
     return-object p0
+
+    :cond_2
+    add-int/lit8 v0, p1, -0x1e
+
+    add-int/lit8 p1, p1, 0x1e
+
+    const-string v2, ""
+
+    if-gtz v0, :cond_3
+
+    move-object v3, v2
+
+    goto :goto_1
+
+    :cond_3
+    move-object v3, v1
+
+    :goto_1
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
+    move-result v4
+
+    if-lt p1, v4, :cond_4
+
+    move-object v1, v2
+
+    :cond_4
+    invoke-static {v3}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    if-gez v0, :cond_5
+
+    const/4 v0, 0x0
+
+    :cond_5
+    invoke-interface {p0}, Ljava/lang/CharSequence;->length()I
+
+    move-result v3
+
+    if-le p1, v3, :cond_6
+
+    move p1, v3
+
+    :cond_6
+    invoke-interface {p0, v0, p1}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public b(Ljava/lang/String;Ljava/lang/String;)Z
+    .locals 0
+
+    invoke-static {p1, p2}, LR7/b;->f(Ljava/lang/String;Ljava/lang/String;)I
+
+    move-result p0
+
+    if-ltz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public f()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public h()Ljava/lang/String;
+    .locals 1
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object p0
+
+    const/16 v0, 0x24
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->lastIndexOf(I)I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, 0x1
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public n(Lokhttp3/HttpUrl;LCe/e;LCe/d;)V
+    .locals 2
+
+    const-string p0, "httpUrl"
+
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p0, "eventModel"
+
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v0, "RequestFailed, url: "
+
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Lokhttp3/HttpUrl;->url()Ljava/net/URL;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p1, ", dnsDuration: "
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p2, LCe/e;->h:J
+
+    invoke-virtual {p0, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, ", connectDuration: "
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p2, LCe/e;->i:J
+
+    invoke-virtual {p0, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p2, LCe/e;->i:J
+
+    invoke-virtual {p0, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, ", requestDuration: "
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p2, LCe/e;->k:J
+
+    invoke-virtual {p0, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, ", responseDuration: "
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p2, LCe/e;->l:J
+
+    invoke-virtual {p0, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, ", callDuration: "
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v0, p2, LCe/e;->g:J
+
+    invoke-virtual {p0, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, ", secureDuration: "
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide p1, p2, LCe/e;->j:J
+
+    invoke-virtual {p0, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, ", reason: Type: "
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    sget-object p1, LCe/c$a;->a:LCe/c$a;
+
+    iget-object p2, p3, LCe/d;->b:LCe/c;
+
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    const-string p1, "CallFailed"
+
+    goto :goto_0
+
+    :cond_0
+    sget-object p1, LCe/c$b;->a:LCe/c$b;
+
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    const-string p1, "ConnectFailed"
+
+    goto :goto_0
+
+    :cond_1
+    sget-object p1, LCe/c$c;->a:LCe/c$c;
+
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    const-string p1, "RequestFailed"
+
+    goto :goto_0
+
+    :cond_2
+    sget-object p1, LCe/c$d;->a:LCe/c$d;
+
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_3
+
+    const-string p1, "ResponseFailed"
+
+    :goto_0
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, ", except: "
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p1, p3, LCe/d;->a:Ljava/io/IOException;
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "AnalyticsEventListener"
+
+    invoke-static {p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-void
+
+    :cond_3
+    new-instance p0, LCb/B;
+
+    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw p0
+.end method
+
+.method public o(Landroid/os/Message;)Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
 .end method

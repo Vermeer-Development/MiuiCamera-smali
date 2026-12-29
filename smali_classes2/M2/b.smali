@@ -3,44 +3,38 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Ljava/util/concurrent/Callable;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/watermark/wmSettingV2/preview/FragmentWatermarkPreview;
-
-.field public final synthetic b:Z
-
-.field public final synthetic c:Z
+.field public final synthetic a:Landroid/graphics/Bitmap;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preview/FragmentWatermarkPreview;ZZ)V
+.method public synthetic constructor <init>(Landroid/graphics/Bitmap;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LM2/b;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/preview/FragmentWatermarkPreview;
-
-    iput-boolean p2, p0, LM2/b;->b:Z
-
-    iput-boolean p3, p0, LM2/b;->c:Z
+    iput-object p1, p0, LM2/b;->a:Landroid/graphics/Bitmap;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final call()Ljava/lang/Object;
+    .locals 1
 
-    iget-boolean v0, p0, LM2/b;->c:Z
+    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getContext()Landroid/content/Context;
 
-    iget-object v1, p0, LM2/b;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/preview/FragmentWatermarkPreview;
+    move-result-object v0
 
-    iget-boolean p0, p0, LM2/b;->b:Z
+    iget-object p0, p0, LM2/b;->a:Landroid/graphics/Bitmap;
 
-    invoke-static {v1, p0, v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/preview/FragmentWatermarkPreview;->Jb(Lcom/android/camera/fragment/watermark/wmSettingV2/preview/FragmentWatermarkPreview;ZZ)V
+    invoke-static {v0, p0}, LIc/e;->a(Landroid/content/Context;Landroid/graphics/Bitmap;)LIc/d;
 
-    return-void
+    move-result-object p0
+
+    return-object p0
 .end method

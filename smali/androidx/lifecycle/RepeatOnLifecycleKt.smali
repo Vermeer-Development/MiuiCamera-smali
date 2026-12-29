@@ -13,15 +13,15 @@
         "Landroidx/lifecycle/Lifecycle$State;",
         "state",
         "Lkotlin/Function2;",
-        "LSg/E;",
-        "Lof/e;",
-        "Lkf/A;",
+        "LVg/E;",
+        "Lrf/e;",
+        "Lnf/x;",
         "",
         "block",
         "repeatOnLifecycle",
-        "(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;LCf/p;Lrf/e;)Ljava/lang/Object;",
         "Landroidx/lifecycle/LifecycleOwner;",
-        "(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$State;Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$State;LCf/p;Lrf/e;)Ljava/lang/Object;",
         "lifecycle-runtime-ktx_release"
     }
     k = 0x2
@@ -35,26 +35,26 @@
 
 
 # direct methods
-.method public static final repeatOnLifecycle(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public static final repeatOnLifecycle(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;LCf/p;Lrf/e;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/lifecycle/Lifecycle;",
             "Landroidx/lifecycle/Lifecycle$State;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -75,7 +75,7 @@
     if-ne v0, v1, :cond_0
 
     .line 3
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 
@@ -85,20 +85,20 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, p2, v1}, Landroidx/lifecycle/RepeatOnLifecycleKt$repeatOnLifecycle$3;-><init>(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Lzf/p;Lof/e;)V
+    invoke-direct {v0, p0, p1, p2, v1}, Landroidx/lifecycle/RepeatOnLifecycleKt$repeatOnLifecycle$3;-><init>(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;LCf/p;Lrf/e;)V
 
-    invoke-static {v0, p3}, LSg/F;->b(Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-static {v0, p3}, LVg/F;->c(LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_1
 
     return-object p0
 
     :cond_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 
@@ -113,26 +113,26 @@
     throw p0
 .end method
 
-.method public static final repeatOnLifecycle(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$State;Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public static final repeatOnLifecycle(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$State;LCf/p;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/lifecycle/LifecycleOwner;",
             "Landroidx/lifecycle/Lifecycle$State;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -143,18 +143,18 @@
 
     move-result-object p0
 
-    invoke-static {p0, p1, p2, p3}, Landroidx/lifecycle/RepeatOnLifecycleKt;->repeatOnLifecycle(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p1, p2, p3}, Landroidx/lifecycle/RepeatOnLifecycleKt;->repeatOnLifecycle(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

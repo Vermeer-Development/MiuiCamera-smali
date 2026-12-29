@@ -143,7 +143,7 @@
 
     invoke-virtual {p1, p0, v3}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :try_start_0
@@ -223,7 +223,6 @@
     invoke-virtual {p1, p0, v3}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
@@ -333,7 +332,7 @@
     :cond_0
     const-string p0, "Split Apk res path : "
 
-    invoke-static {p0, v1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -485,7 +484,7 @@
 
     if-eqz v2, :cond_1
 
-    goto :goto_2
+    return-object v3
 
     :cond_1
     add-int/lit8 p1, p1, 0x1
@@ -498,7 +497,6 @@
     invoke-virtual {v3, p1, p0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
     :cond_3
-    :goto_2
     return-object v3
 .end method
 

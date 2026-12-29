@@ -29,7 +29,7 @@
         "body",
         "<init>",
         "(Lokhttp3/Headers;Lokio/BufferedSource;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "Lokhttp3/Headers;",

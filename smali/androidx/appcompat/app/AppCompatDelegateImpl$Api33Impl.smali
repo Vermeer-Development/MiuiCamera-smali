@@ -32,7 +32,7 @@
     .annotation build Landroidx/annotation/DoNotInline;
     .end annotation
 
-    invoke-static {p0}, Landroidx/appcompat/app/d;->a(Landroid/app/Activity;)Landroid/window/OnBackInvokedDispatcher;
+    invoke-static {p0}, Landroidx/appcompat/app/e;->a(Landroid/app/Activity;)Landroid/window/OnBackInvokedDispatcher;
 
     move-result-object p0
 
@@ -46,15 +46,15 @@
 
     invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v0, Landroidx/appcompat/app/f;
+    new-instance v0, Landroidx/appcompat/app/g;
 
-    invoke-direct {v0, p1}, Landroidx/appcompat/app/f;-><init>(Landroidx/appcompat/app/AppCompatDelegateImpl;)V
+    invoke-direct {v0, p1}, Landroidx/appcompat/app/g;-><init>(Landroidx/appcompat/app/AppCompatDelegateImpl;)V
 
-    invoke-static {p0}, LZ5/b;->a(Ljava/lang/Object;)Landroid/window/OnBackInvokedDispatcher;
+    invoke-static {p0}, Landroidx/appcompat/app/c;->a(Ljava/lang/Object;)Landroid/window/OnBackInvokedDispatcher;
 
     move-result-object p0
 
-    invoke-static {p0, v0}, Landroidx/appcompat/app/e;->c(Landroid/window/OnBackInvokedDispatcher;Landroidx/appcompat/app/f;)V
+    invoke-static {p0, v0}, Landroidx/appcompat/app/f;->a(Landroid/window/OnBackInvokedDispatcher;Landroidx/appcompat/app/g;)V
 
     return-object v0
 .end method
@@ -64,15 +64,15 @@
     .annotation build Landroidx/annotation/DoNotInline;
     .end annotation
 
-    invoke-static {p1}, LRh/h;->b(Ljava/lang/Object;)Landroid/window/OnBackInvokedCallback;
+    invoke-static {p1}, Landroidx/appcompat/app/b;->d(Ljava/lang/Object;)Landroid/window/OnBackInvokedCallback;
 
     move-result-object p1
 
-    invoke-static {p0}, LZ5/b;->a(Ljava/lang/Object;)Landroid/window/OnBackInvokedDispatcher;
+    invoke-static {p0}, Landroidx/appcompat/app/c;->a(Ljava/lang/Object;)Landroid/window/OnBackInvokedDispatcher;
 
     move-result-object p0
 
-    invoke-static {p0, p1}, Landroidx/appcompat/app/c;->a(Landroid/window/OnBackInvokedDispatcher;Landroid/window/OnBackInvokedCallback;)V
+    invoke-static {p0, p1}, Landroidx/appcompat/app/d;->a(Landroid/window/OnBackInvokedDispatcher;Landroid/window/OnBackInvokedCallback;)V
 
     return-void
 .end method

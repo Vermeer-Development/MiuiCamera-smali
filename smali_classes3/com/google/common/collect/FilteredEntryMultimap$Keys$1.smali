@@ -36,8 +36,46 @@
     return-void
 .end method
 
+.method public static synthetic a(Lcom/google/common/base/Predicate;Ljava/util/Map$Entry;)Z
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/common/collect/FilteredEntryMultimap$Keys$1;->lambda$removeEntriesIf$0(Lcom/google/common/base/Predicate;Ljava/util/Map$Entry;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static synthetic lambda$removeEntriesIf$0(Lcom/google/common/base/Predicate;Ljava/util/Map$Entry;)Z
+    .locals 1
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/util/Collection;
+
+    invoke-interface {p1}, Ljava/util/Collection;->size()I
+
+    move-result p1
+
+    invoke-static {v0, p1}, Lcom/google/common/collect/Multisets;->immutableEntry(Ljava/lang/Object;I)Lcom/google/common/collect/Multiset$Entry;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1}, Lcom/google/common/base/Predicate;->apply(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
 .method private removeEntriesIf(Lcom/google/common/base/Predicate;)Z
-    .locals 2
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -48,15 +86,15 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lcom/google/common/collect/FilteredEntryMultimap$Keys$1;->this$1:Lcom/google/common/collect/FilteredEntryMultimap$Keys;
+    iget-object p0, p0, Lcom/google/common/collect/FilteredEntryMultimap$Keys$1;->this$1:Lcom/google/common/collect/FilteredEntryMultimap$Keys;
 
-    iget-object v0, v0, Lcom/google/common/collect/FilteredEntryMultimap$Keys;->this$0:Lcom/google/common/collect/FilteredEntryMultimap;
+    iget-object p0, p0, Lcom/google/common/collect/FilteredEntryMultimap$Keys;->this$0:Lcom/google/common/collect/FilteredEntryMultimap;
 
-    new-instance v1, Lcom/google/common/collect/FilteredEntryMultimap$Keys$1$1;
+    new-instance v0, Lcom/google/common/collect/a;
 
-    invoke-direct {v1, p0, p1}, Lcom/google/common/collect/FilteredEntryMultimap$Keys$1$1;-><init>(Lcom/google/common/collect/FilteredEntryMultimap$Keys$1;Lcom/google/common/base/Predicate;)V
+    invoke-direct {v0, p1}, Lcom/google/common/collect/a;-><init>(Lcom/google/common/base/Predicate;)V
 
-    invoke-virtual {v0, v1}, Lcom/google/common/collect/FilteredEntryMultimap;->removeEntriesIf(Lcom/google/common/base/Predicate;)Z
+    invoke-virtual {p0, v0}, Lcom/google/common/collect/FilteredEntryMultimap;->removeEntriesIf(Lcom/google/common/base/Predicate;)Z
 
     move-result p0
 

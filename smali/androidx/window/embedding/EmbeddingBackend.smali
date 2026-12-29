@@ -17,7 +17,7 @@
         "",
         "Landroidx/window/embedding/EmbeddingRule;",
         "rules",
-        "Lkf/A;",
+        "Lnf/x;",
         "setSplitRules",
         "(Ljava/util/Set;)V",
         "getSplitRules",

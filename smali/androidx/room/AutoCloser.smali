@@ -27,7 +27,7 @@
         "(JLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/Executor;)V",
         "Landroidx/sqlite/db/SupportSQLiteOpenHelper;",
         "delegateOpenHelper",
-        "Lkf/A;",
+        "Lnf/x;",
         "init",
         "(Landroidx/sqlite/db/SupportSQLiteOpenHelper;)V",
         "V",
@@ -35,7 +35,7 @@
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "block",
         "executeRefCountingFunction",
-        "(Lzf/l;)Ljava/lang/Object;",
+        "(LCf/l;)Ljava/lang/Object;",
         "incrementCountAndEnsureDbIsOpen",
         "()Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "decrementCountAndScheduleClose",
@@ -204,19 +204,19 @@
 
     iput-wide p1, p0, Landroidx/room/AutoCloser;->lastDecrementRefCountTimeStamp:J
 
-    new-instance p1, LA/Y2;
+    new-instance p1, LC3/L0;
 
-    const/16 p2, 0xc
+    const/16 p2, 0x9
 
-    invoke-direct {p1, p0, p2}, LA/Y2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LC3/L0;-><init>(Ljava/lang/Object;I)V
 
     iput-object p1, p0, Landroidx/room/AutoCloser;->executeAutoCloser:Ljava/lang/Runnable;
 
-    new-instance p1, LA/d4;
+    new-instance p1, LC/d0;
 
-    const/16 p2, 0xb
+    const/16 p2, 0x8
 
-    invoke-direct {p1, p0, p2}, LA/d4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LC/d0;-><init>(Ljava/lang/Object;I)V
 
     iput-object p1, p0, Landroidx/room/AutoCloser;->autoCloser:Ljava/lang/Runnable;
 
@@ -285,7 +285,7 @@
 
     invoke-interface {v1}, Ljava/lang/Runnable;->run()V
 
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
 
     goto :goto_0
 
@@ -315,7 +315,7 @@
     :cond_3
     iput-object v2, p0, Landroidx/room/AutoCloser;->delegateDatabase:Landroidx/sqlite/db/SupportSQLiteDatabase;
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
@@ -327,7 +327,7 @@
     :try_start_3
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string v1, "onAutoCloseCallback is null but it should have been set before use. Please file a bug against Room at: https://issuetracker.google.com/issues/new?component=413107&template=1096568"
+    const-string/jumbo v1, "onAutoCloseCallback is null but it should have been set before use. Please file a bug against Room at: https://issuetracker.google.com/issues/new?component=413107&template=1096568"
 
     invoke-direct {p0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
@@ -403,7 +403,7 @@
 
     iput-object v1, p0, Landroidx/room/AutoCloser;->delegateDatabase:Landroidx/sqlite/db/SupportSQLiteDatabase;
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -464,7 +464,7 @@
 
     :cond_1
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -490,14 +490,14 @@
     throw p0
 .end method
 
-.method public final executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+.method public final executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<V:",
             "Ljava/lang/Object;",
             ">(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/sqlite/db/SupportSQLiteDatabase;",
             "+TV;>;)TV;"
@@ -513,7 +513,7 @@
 
     move-result-object v0
 
-    invoke-interface {p1, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
     :try_end_0
@@ -714,7 +714,7 @@
 .method public final setAutoCloseCallback(Ljava/lang/Runnable;)V
     .locals 1
 
-    const-string v0, "onAutoClose"
+    const-string/jumbo v0, "onAutoClose"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -46,11 +46,11 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v0, p2, v1}, Lq6/a;->j(Landroid/widget/TextView;Landroid/graphics/Typeface;I)Z
+    invoke-static {v0, p2, v1}, Ls6/a;->j(Landroid/widget/TextView;Landroid/graphics/Typeface;I)Z
 
     const-string p2, "bo"
 
-    invoke-static {p2}, Lt6/b;->d(Ljava/lang/String;)Z
+    invoke-static {p2}, Lv6/b;->d(Ljava/lang/String;)Z
 
     move-result p2
 
@@ -62,13 +62,12 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/AdaptiveTextView;->setCustomText(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mNameTextView:Lcom/android/camera/ui/AdaptiveTextView;
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_0
     return-void
 .end method

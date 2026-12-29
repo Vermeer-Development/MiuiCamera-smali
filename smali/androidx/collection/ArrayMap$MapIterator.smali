@@ -47,7 +47,9 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iget p1, p1, Landroidx/collection/SimpleArrayMap;->mSize:I
+    invoke-virtual {p1}, Landroidx/collection/SimpleArrayMap;->size()I
+
+    move-result p1
 
     add-int/lit8 p1, p1, -0x1
 
@@ -92,7 +94,7 @@
 
     move-result-object v2
 
-    invoke-static {v0, v2}, Landroidx/collection/ContainerHelpers;->equal(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v2}, Landroidx/collection/internal/ContainerHelpersKt;->equal(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -110,13 +112,15 @@
 
     move-result-object p0
 
-    invoke-static {p1, p0}, Landroidx/collection/ContainerHelpers;->equal(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, p0}, Landroidx/collection/internal/ContainerHelpersKt;->equal(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p0
 
     if-eqz p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1
@@ -206,12 +210,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

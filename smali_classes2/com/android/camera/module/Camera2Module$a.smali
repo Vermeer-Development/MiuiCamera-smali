@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lq3/b$a;
+.implements Ls3/b$a;
 
 
 # annotations
@@ -37,13 +37,13 @@
 .method public final a()V
     .locals 2
 
-    invoke-static {}, Lq3/b;->j()Lq3/b;
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
     move-result-object v0
 
-    iget-object v0, v0, Lq3/b;->a:Lq3/a;
+    iget-object v0, v0, Ls3/b;->a:Ls3/a;
 
-    invoke-interface {v0}, Lq3/a;->c()Landroid/location/Location;
+    invoke-interface {v0}, Ls3/a;->c()Landroid/location/Location;
 
     move-result-object v0
 

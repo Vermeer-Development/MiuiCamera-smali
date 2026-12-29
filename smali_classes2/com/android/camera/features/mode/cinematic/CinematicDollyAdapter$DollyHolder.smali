@@ -42,7 +42,7 @@
 
     invoke-virtual {p0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x2
@@ -78,7 +78,6 @@
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setVisibility(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -113,7 +112,7 @@
 
     invoke-virtual {p0, v3}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v4, 0x2
@@ -195,7 +194,7 @@
     .line 14
     invoke-virtual {v1}, Lcom/android/camera/ui/FastmotionTextureVideoView;->d()V
 
-    goto :goto_0
+    return-void
 
     .line 15
     :cond_1
@@ -225,7 +224,6 @@
     invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 

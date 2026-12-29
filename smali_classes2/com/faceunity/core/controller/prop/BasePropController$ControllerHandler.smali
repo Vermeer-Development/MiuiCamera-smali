@@ -28,7 +28,7 @@
         "(Landroid/os/Looper;Lcom/faceunity/core/controller/prop/BasePropController;)V",
         "Landroid/os/Message;",
         "msg",
-        "Lkf/A;",
+        "Lnf/x;",
         "handleMessage",
         "(Landroid/os/Message;)V",
         "Lcom/faceunity/core/controller/prop/BasePropController;",

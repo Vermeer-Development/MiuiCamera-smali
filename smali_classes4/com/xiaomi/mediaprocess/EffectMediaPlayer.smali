@@ -217,7 +217,7 @@
 
     const/4 v0, 0x2
 
-    invoke-static {v0}, Lt/i;->a(I)I
+    invoke-static {v0}, Lv/i;->a(I)I
 
     move-result v0
 

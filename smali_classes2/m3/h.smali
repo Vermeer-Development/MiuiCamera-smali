@@ -1,103 +1,91 @@
-.class public final Lm3/h;
-.super Ljava/lang/Object;
+.class public final enum Lm3/h;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "Lm3/h;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final enum a:Lm3/h;
+
+.field public static final enum b:Lm3/h;
+
+.field public static final synthetic c:[Lm3/h;
+
+
 # direct methods
-.method public static a(Landroid/view/View;Z)V
+.method static constructor <clinit>()V
     .locals 4
 
-    invoke-virtual {p0}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+    new-instance v0, Lm3/h;
+
+    const-string v1, "ALPHA"
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, Lm3/h;->a:Lm3/h;
+
+    new-instance v1, Lm3/h;
+
+    const-string v2, "TRANS"
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v1, Lm3/h;->b:Lm3/h;
+
+    filled-new-array {v0, v1}, [Lm3/h;
 
     move-result-object v0
 
-    new-instance v1, Lij/g;
-
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
-    invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)Landroid/view/ViewPropertyAnimator;
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    const v2, 0x3f87ae14    # 1.06f
-
-    if-eqz p1, :cond_0
-
-    move v3, v2
-
-    goto :goto_0
-
-    :cond_0
-    move v3, v1
-
-    :goto_0
-    if-eqz p1, :cond_1
-
-    move v1, v2
-
-    :cond_1
-    invoke-virtual {v0, v3}, Landroid/view/ViewPropertyAnimator;->scaleX(F)Landroid/view/ViewPropertyAnimator;
-
-    move-result-object p1
-
-    invoke-virtual {p1, v1}, Landroid/view/ViewPropertyAnimator;->scaleY(F)Landroid/view/ViewPropertyAnimator;
-
-    move-result-object p1
-
-    const-wide/16 v1, 0xfa
-
-    invoke-virtual {p1, v1, v2}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
-
-    move-result-object p1
-
-    new-instance v1, Lm3/h$a;
-
-    invoke-direct {v1, p0, v0}, Lm3/h$a;-><init>(Landroid/view/View;Landroid/view/ViewPropertyAnimator;)V
-
-    invoke-virtual {p1, v1}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Landroid/view/ViewPropertyAnimator;->start()V
+    sput-object v0, Lm3/h;->c:[Lm3/h;
 
     return-void
 .end method
 
-.method public static b(Landroid/view/View;FF)V
-    .locals 2
+.method public constructor <init>()V
+    .locals 0
 
-    if-nez p0, :cond_0
+    const/4 p0, 0x0
 
-    return-void
+    throw p0
+.end method
 
-    :cond_0
-    new-instance v0, Landroid/view/animation/TranslateAnimation;
+.method public static valueOf(Ljava/lang/String;)Lm3/h;
+    .locals 1
 
-    const/4 v1, 0x0
+    const-class v0, Lm3/h;
 
-    invoke-direct {v0, v1, v1, p1, p2}, Landroid/view/animation/TranslateAnimation;-><init>(FFFF)V
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    const-wide/16 p1, 0xfa
+    move-result-object p0
 
-    invoke-virtual {v0, p1, p2}, Landroid/view/animation/Animation;->setDuration(J)V
+    check-cast p0, Lm3/h;
 
-    new-instance p1, Lij/g;
+    return-object p0
+.end method
 
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+.method public static values()[Lm3/h;
+    .locals 1
 
-    invoke-virtual {v0, p1}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
+    sget-object v0, Lm3/h;->c:[Lm3/h;
 
-    const/4 p1, 0x1
+    invoke-virtual {v0}, [Lm3/h;->clone()Ljava/lang/Object;
 
-    invoke-virtual {v0, p1}, Landroid/view/animation/Animation;->setFillAfter(Z)V
+    move-result-object v0
 
-    const/4 p1, 0x0
+    check-cast v0, [Lm3/h;
 
-    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
-
-    invoke-virtual {p0}, Landroid/view/View;->clearAnimation()V
-
-    invoke-virtual {p0, v0}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
-
-    return-void
+    return-object v0
 .end method

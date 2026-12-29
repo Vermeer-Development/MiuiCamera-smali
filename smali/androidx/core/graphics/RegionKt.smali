@@ -28,10 +28,10 @@
         "and",
         "xor",
         "Lkotlin/Function1;",
-        "Lkf/A;",
+        "Lnf/x;",
         "action",
         "forEach",
-        "(Landroid/graphics/Region;Lzf/l;)V",
+        "(Landroid/graphics/Region;LCf/l;)V",
         "",
         "iterator",
         "(Landroid/graphics/Region;)Ljava/util/Iterator;",
@@ -94,16 +94,16 @@
     return p0
 .end method
 
-.method public static final forEach(Landroid/graphics/Region;Lzf/l;)V
+.method public static final forEach(Landroid/graphics/Region;LCf/l;)V
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Region;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Rect;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -126,7 +126,7 @@
     return-void
 
     :cond_0
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     goto :goto_0
 .end method

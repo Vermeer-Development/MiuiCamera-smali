@@ -58,7 +58,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_3
+    if-eqz v1, :cond_2
 
     check-cast p1, Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$FilesPayload$File;
 
@@ -98,15 +98,9 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_1
-
-    :cond_2
-    move v0, v2
-
-    :goto_1
     return v0
 
-    :cond_3
+    :cond_2
     return v2
 .end method
 

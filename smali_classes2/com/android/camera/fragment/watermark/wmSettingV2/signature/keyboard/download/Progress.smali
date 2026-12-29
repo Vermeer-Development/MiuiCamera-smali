@@ -135,7 +135,7 @@
 
     iget-wide v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/Progress;->downloadSize:J
 
-    invoke-static {v0, v1}, LE2/w;->g(J)Ljava/lang/String;
+    invoke-static {v0, v1}, LC3/Y1;->r(J)Ljava/lang/String;
 
     move-result-object p0
 
@@ -185,7 +185,7 @@
 
     const-wide/16 v0, 0x0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     new-instance p0, Ljava/math/BigDecimal;
@@ -228,7 +228,6 @@
 
     move-result-wide v0
 
-    :goto_0
     return-wide v0
 
     :cond_1
@@ -294,7 +293,7 @@
 
     iget-wide v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/download/Progress;->totalSize:J
 
-    invoke-static {v0, v1}, LE2/w;->g(J)Ljava/lang/String;
+    invoke-static {v0, v1}, LC3/Y1;->r(J)Ljava/lang/String;
 
     move-result-object p0
 

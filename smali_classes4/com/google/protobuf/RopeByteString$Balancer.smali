@@ -119,7 +119,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/protobuf/RopeByteString$Balancer;->insert(Lcom/google/protobuf/ByteString;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     instance-of v0, p1, Lcom/google/protobuf/RopeByteString;
@@ -140,7 +140,6 @@
 
     invoke-direct {p0, p1}, Lcom/google/protobuf/RopeByteString$Balancer;->doBalance(Lcom/google/protobuf/ByteString;)V
 
-    :goto_0
     return-void
 
     :cond_1
@@ -227,7 +226,7 @@
 
     if-lt v2, v1, :cond_0
 
-    goto/16 :goto_2
+    goto :goto_2
 
     :cond_0
     invoke-static {v0}, Lcom/google/protobuf/RopeByteString;->minLength(I)I
@@ -346,7 +345,7 @@
 
     invoke-virtual {p0, v0}, Ljava/util/ArrayDeque;->push(Ljava/lang/Object;)V
 
-    goto :goto_3
+    return-void
 
     :cond_3
     :goto_2
@@ -354,6 +353,5 @@
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayDeque;->push(Ljava/lang/Object;)V
 
-    :goto_3
     return-void
 .end method

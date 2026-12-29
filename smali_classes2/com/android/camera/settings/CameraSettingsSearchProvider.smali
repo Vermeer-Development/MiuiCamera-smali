@@ -115,7 +115,7 @@
 
     new-instance p1, Landroid/database/MatrixCursor;
 
-    sget-object p2, Lh4/a;->a:[Ljava/lang/String;
+    sget-object p2, Lj4/a;->a:[Ljava/lang/String;
 
     invoke-direct {p1, p2}, Landroid/database/MatrixCursor;-><init>([Ljava/lang/String;)V
 
@@ -135,129 +135,129 @@
 
     invoke-direct {p2, p3}, Ljava/util/ArrayList;-><init>(I)V
 
-    new-instance p3, Lh4/b;
+    new-instance p3, Lj4/b;
 
     invoke-direct {p3}, Ljava/lang/Object;-><init>()V
 
-    const p4, 0x7f140c8f
+    const p4, 0x7f140d6f
 
-    iput p4, p3, Lh4/b;->a:I
+    iput p4, p3, Lj4/b;->a:I
 
     invoke-virtual {p2, p3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance p3, Lh4/b;
+    new-instance p3, Lj4/b;
 
     const-string/jumbo p4, "target_tag:com.android.camera.fragment.settings.CameraCamcorderPreferenceFragment"
 
-    const p5, 0x7f140ea2
+    const p5, 0x7f141002
 
-    invoke-direct {p3, p5, p4}, Lh4/b;-><init>(ILjava/lang/String;)V
+    invoke-direct {p3, p5, p4}, Lj4/b;-><init>(ILjava/lang/String;)V
 
     invoke-virtual {p2, p3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance p3, Lh4/b;
+    new-instance p3, Lj4/b;
 
-    const p4, 0x7f140d74
+    const p4, 0x7f140e73
 
     const-string/jumbo p5, "target_tag:com.android.camera.fragment.settings.CameraCommonPreferenceFragment"
 
-    invoke-direct {p3, p4, p5}, Lh4/b;-><init>(ILjava/lang/String;)V
+    invoke-direct {p3, p4, p5}, Lj4/b;-><init>(ILjava/lang/String;)V
 
     invoke-virtual {p2, p3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance p3, Lh4/b;
+    new-instance p3, Lj4/b;
 
-    const p4, 0x7f140cee
+    const p4, 0x7f140dd5
 
-    invoke-direct {p3, p4, p5}, Lh4/b;-><init>(ILjava/lang/String;)V
+    invoke-direct {p3, p4, p5}, Lj4/b;-><init>(ILjava/lang/String;)V
 
     invoke-virtual {p2, p3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    sget-boolean p3, LG7/b;->i:Z
+    sget-boolean p3, LI7/c;->i:Z
 
-    sget-object p3, LG7/b$b;->a:LG7/b;
+    sget-object p3, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p3}, LG7/b;->x()Z
+    invoke-virtual {p3}, LI7/c;->x()Z
 
     move-result p4
 
     if-nez p4, :cond_0
 
-    new-instance p4, Lh4/b;
+    new-instance p4, Lj4/b;
 
-    const v0, 0x7f140d2d
+    const v0, 0x7f140e18
 
-    invoke-direct {p4, v0, p5}, Lh4/b;-><init>(ILjava/lang/String;)V
+    invoke-direct {p4, v0, p5}, Lj4/b;-><init>(ILjava/lang/String;)V
 
     invoke-virtual {p2, p4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_0
-    invoke-virtual {p3}, LG7/b;->E0()Z
+    invoke-virtual {p3}, LI7/c;->D0()Z
 
     move-result p4
 
     if-eqz p4, :cond_1
 
-    new-instance p4, Lh4/b;
+    new-instance p4, Lj4/b;
 
-    const v0, 0x7f140ce3
+    const v0, 0x7f140dc9
 
-    invoke-direct {p4, v0, p5}, Lh4/b;-><init>(ILjava/lang/String;)V
+    invoke-direct {p4, v0, p5}, Lj4/b;-><init>(ILjava/lang/String;)V
 
     invoke-virtual {p2, p4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_1
-    new-instance p4, Lh4/b;
+    new-instance p4, Lj4/b;
 
-    const v0, 0x7f140e56
+    const v0, 0x7f140f82
 
-    invoke-direct {p4, v0, p5}, Lh4/b;-><init>(ILjava/lang/String;)V
-
-    invoke-virtual {p2, p4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    new-instance p4, Lh4/b;
-
-    const v0, 0x7f140b79
-
-    invoke-direct {p4, v0, p5}, Lh4/b;-><init>(ILjava/lang/String;)V
+    invoke-direct {p4, v0, p5}, Lj4/b;-><init>(ILjava/lang/String;)V
 
     invoke-virtual {p2, p4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {}, Ll4/A;->l()Z
+    new-instance p4, Lj4/b;
+
+    const v0, 0x7f140c55
+
+    invoke-direct {p4, v0, p5}, Lj4/b;-><init>(ILjava/lang/String;)V
+
+    invoke-virtual {p2, p4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-static {}, Ln4/C;->l()Z
 
     move-result p4
 
     if-eqz p4, :cond_2
 
-    new-instance p4, Lh4/b;
+    new-instance p4, Lj4/b;
 
-    const v0, 0x7f140e33
+    const v0, 0x7f140f4d
 
-    invoke-direct {p4, v0, p5}, Lh4/b;-><init>(ILjava/lang/String;)V
+    invoke-direct {p4, v0, p5}, Lj4/b;-><init>(ILjava/lang/String;)V
 
     invoke-virtual {p2, p4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_2
-    invoke-virtual {p3}, LG7/b;->f0()Z
+    invoke-virtual {p3}, LI7/c;->f0()Z
 
     move-result p3
 
     if-eqz p3, :cond_3
 
-    new-instance p3, Lh4/b;
+    new-instance p3, Lj4/b;
 
-    const p4, 0x7f140e34
+    const p4, 0x7f140f4e
 
-    invoke-direct {p3, p4, p5}, Lh4/b;-><init>(ILjava/lang/String;)V
+    invoke-direct {p3, p4, p5}, Lj4/b;-><init>(ILjava/lang/String;)V
 
     invoke-virtual {p2, p3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_3
-    new-instance p3, Lh4/b;
+    new-instance p3, Lj4/b;
 
-    const p4, 0x7f14051a
+    const p4, 0x7f140563
 
-    invoke-direct {p3, p4, p5}, Lh4/b;-><init>(ILjava/lang/String;)V
+    invoke-direct {p3, p4, p5}, Lj4/b;-><init>(ILjava/lang/String;)V
 
     invoke-virtual {p2, p3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -288,9 +288,9 @@
 
     move-result-object p4
 
-    check-cast p4, Lh4/b;
+    check-cast p4, Lj4/b;
 
-    iget p5, p4, Lh4/b;->a:I
+    iget p5, p4, Lj4/b;->a:I
 
     invoke-virtual {p0, p5}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -302,11 +302,11 @@
 
     move-result-object v1
 
-    iget-boolean v2, p4, Lh4/b;->b:Z
+    iget-boolean v2, p4, Lj4/b;->b:Z
 
     if-eqz v2, :cond_4
 
-    iget-object v2, p4, Lh4/b;->c:Ljava/lang/String;
+    iget-object v2, p4, Lj4/b;->c:Ljava/lang/String;
 
     goto :goto_1
 
@@ -322,7 +322,7 @@
 
     iput-object v2, v0, Lcom/android/camera/settings/CameraSettingsSearchProvider$a;->c:Ljava/lang/String;
 
-    iget-object p4, p4, Lh4/b;->d:Ljava/lang/String;
+    iget-object p4, p4, Lj4/b;->d:Ljava/lang/String;
 
     iput-object p4, v0, Lcom/android/camera/settings/CameraSettingsSearchProvider$a;->d:Ljava/lang/String;
 

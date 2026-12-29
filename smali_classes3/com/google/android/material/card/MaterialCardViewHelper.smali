@@ -496,6 +496,15 @@
 
     move-result p0
 
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
     return p0
 .end method
 
@@ -720,35 +729,33 @@
 
     double-to-int v1, v1
 
-    move v7, v0
+    move v5, v0
 
-    move v6, v1
+    move v4, v1
 
     goto :goto_0
 
     :cond_0
     const/4 v0, 0x0
 
-    move v6, v0
+    move v4, v0
 
-    move v7, v6
+    move v5, v4
 
     :goto_0
-    new-instance v0, Lcom/google/android/material/card/MaterialCardViewHelper$1;
+    new-instance v1, Lcom/google/android/material/card/MaterialCardViewHelper$1;
 
-    move-object v1, v0
+    move v6, v4
+
+    move v7, v5
 
     move-object v2, p0
 
     move-object v3, p1
 
-    move v4, v6
-
-    move v5, v7
-
     invoke-direct/range {v1 .. v7}, Lcom/google/android/material/card/MaterialCardViewHelper$1;-><init>(Lcom/google/android/material/card/MaterialCardViewHelper;Landroid/graphics/drawable/Drawable;IIII)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method private isCheckedIconBottom()Z
@@ -764,12 +771,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -786,12 +792,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -842,12 +847,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -878,12 +882,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -959,7 +962,7 @@
 
     invoke-virtual {p0, p1}, Landroid/graphics/drawable/DrawableWrapper;->setDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/card/MaterialCardViewHelper;->materialCardView:Lcom/google/android/material/card/MaterialCardView;
@@ -970,7 +973,6 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setForeground(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -991,7 +993,7 @@
 
     invoke-virtual {v0, p0}, Landroid/graphics/drawable/RippleDrawable;->setColor(Landroid/content/res/ColorStateList;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/card/MaterialCardViewHelper;->compatRippleDrawable:Lcom/google/android/material/shape/MaterialShapeDrawable;
@@ -1003,7 +1005,6 @@
     invoke-virtual {v0, p0}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setFillColor(Landroid/content/res/ColorStateList;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1290,14 +1291,13 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroid/content/res/ColorStateList;->getDefaultColor()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -1801,7 +1801,7 @@
     .line 3
     invoke-virtual {p0, p1}, Lcom/google/android/material/card/MaterialCardViewHelper;->animateCheckedIcon(Z)V
 
-    goto :goto_2
+    return-void
 
     :cond_0
     if-eqz p1, :cond_1
@@ -1831,7 +1831,6 @@
     iput p1, p0, Lcom/google/android/material/card/MaterialCardViewHelper;->checkedAnimationProgress:F
 
     :cond_3
-    :goto_2
     return-void
 .end method
 

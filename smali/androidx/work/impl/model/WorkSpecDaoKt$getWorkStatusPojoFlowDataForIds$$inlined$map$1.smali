@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements LVg/e;
+.implements LYg/f;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/work/impl/model/WorkSpecDaoKt;->getWorkStatusPojoFlowDataForIds(Landroidx/work/impl/model/WorkSpecDao;Ljava/util/UUID;)LVg/e;
+    value = Landroidx/work/impl/model/WorkSpecDaoKt;->getWorkStatusPojoFlowDataForIds(Landroidx/work/impl/model/WorkSpecDao;Ljava/util/UUID;)LYg/f;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LVg/e<",
+        "LYg/f<",
         "Landroidx/work/WorkInfo;",
         ">;"
     }
@@ -31,12 +31,12 @@
     }
     d2 = {
         "kotlinx/coroutines/flow/internal/SafeCollector_commonKt$unsafeFlow$1",
-        "LVg/e;",
-        "LVg/f;",
+        "LYg/f;",
+        "LYg/g;",
         "collector",
-        "Lkf/A;",
+        "Lnf/x;",
         "collect",
-        "(LVg/f;Lof/e;)Ljava/lang/Object;",
+        "(LYg/g;Lrf/e;)Ljava/lang/Object;",
         "kotlinx-coroutines-core"
     }
     k = 0x1
@@ -50,14 +50,14 @@
 
 
 # instance fields
-.field final synthetic $this_unsafeTransform$inlined:LVg/e;
+.field final synthetic $this_unsafeTransform$inlined:LYg/f;
 
 
 # direct methods
-.method public constructor <init>(LVg/e;)V
+.method public constructor <init>(LYg/f;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/work/impl/model/WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1;->$this_unsafeTransform$inlined:LVg/e;
+    iput-object p1, p0, Landroidx/work/impl/model/WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1;->$this_unsafeTransform$inlined:LYg/f;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -66,27 +66,27 @@
 
 
 # virtual methods
-.method public collect(LVg/f;Lof/e;)Ljava/lang/Object;
+.method public collect(LYg/g;Lrf/e;)Ljava/lang/Object;
     .locals 1
 
-    iget-object p0, p0, Landroidx/work/impl/model/WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1;->$this_unsafeTransform$inlined:LVg/e;
+    iget-object p0, p0, Landroidx/work/impl/model/WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1;->$this_unsafeTransform$inlined:LYg/f;
 
     new-instance v0, Landroidx/work/impl/model/WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1$2;
 
-    invoke-direct {v0, p1}, Landroidx/work/impl/model/WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1$2;-><init>(LVg/f;)V
+    invoke-direct {v0, p1}, Landroidx/work/impl/model/WorkSpecDaoKt$getWorkStatusPojoFlowDataForIds$$inlined$map$1$2;-><init>(LYg/g;)V
 
-    invoke-interface {p0, v0, p2}, LVg/e;->collect(LVg/f;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, v0, p2}, LYg/f;->collect(LYg/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

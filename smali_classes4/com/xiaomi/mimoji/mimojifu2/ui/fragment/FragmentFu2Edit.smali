@@ -4,9 +4,9 @@
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
-.implements LV3/Y;
-.implements Lre/a;
-.implements Lre/b;
+.implements LX3/Y;
+.implements Lte/a;
+.implements Lte/b;
 
 
 # instance fields
@@ -24,31 +24,31 @@
 
 .field public Z:Landroid/widget/Button;
 
-.field public a:Lqe/l;
+.field public a:Lse/n;
 
-.field public b:LRd/a;
+.field public b:LTd/a;
 
 .field public c:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/ScaleGLTextureView;
 
+.field public final c0:LAc/e;
+
 .field public d:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;
 
-.field public final d0:LU1/a;
+.field public final d0:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;
 
 .field public e:Landroidx/recyclerview/widget/RecyclerView;
 
-.field public final e0:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;
+.field public final e0:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$b;
 
 .field public f:Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/BaseListAdapter;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/BaseListAdapter<",
-            "LNd/f;",
+            "LPd/f;",
             ">;"
         }
     .end annotation
 .end field
-
-.field public final f0:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$b;
 
 .field public final g:Ljava/util/HashMap;
     .annotation system Ldalvik/annotation/Signature;
@@ -56,7 +56,7 @@
             "Ljava/util/HashMap<",
             "Ljava/lang/String;",
             "Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/BaseListAdapter<",
-            "LNd/e;",
+            "LPd/e;",
             ">;>;"
         }
     .end annotation
@@ -100,9 +100,9 @@
 
 .field public q:Z
 
-.field public r:LNd/d;
+.field public r:LPd/d;
 
-.field public s:Lgd/s;
+.field public s:Lid/s;
 
 .field public t:Z
 
@@ -159,30 +159,30 @@
 
     iput-boolean v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->q:Z
 
-    new-instance v0, LU1/a;
+    new-instance v0, LAc/e;
 
-    const/4 v1, 0x6
+    const/16 v1, 0x10
 
-    invoke-direct {v0, p0, v1}, LU1/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LAc/e;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->d0:LU1/a;
+    iput-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->c0:LAc/e;
 
     new-instance v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;
 
     invoke-direct {v0, p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
 
-    iput-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e0:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;
+    iput-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->d0:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;
 
     new-instance v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$b;
 
     invoke-direct {v0, p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$b;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
 
-    iput-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->f0:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$b;
+    iput-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e0:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$b;
 
     return-void
 .end method
 
-.method public static Wc(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
+.method public static id(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
     .locals 3
 
     iget-boolean v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->t:Z
@@ -204,7 +204,7 @@
 
     iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->n:Landroid/widget/TextView;
 
-    const v1, 0x7f140956
+    const v1, 0x7f140a22
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(I)V
 
@@ -212,7 +212,7 @@
 
     iput v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->u:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/16 v2, 0xc9
@@ -244,38 +244,38 @@
     return-void
 .end method
 
-.method public static fe()V
+.method public static je()V
     .locals 4
 
-    sget-object v0, LLd/a;->a:Ljava/lang/String;
+    sget-object v0, LNd/a;->a:Ljava/lang/String;
 
-    sget-object v0, LUd/c;->h:LUd/c;
+    sget-object v0, LWd/c;->h:LWd/c;
 
     const-string v1, "config/editor_config.json"
 
-    invoke-virtual {v0, v1}, LUd/c;->i(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, LWd/c;->i(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     const-string v2, "config/color.json"
 
-    invoke-virtual {v0, v2}, LUd/c;->i(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v2}, LWd/c;->i(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {}, Laa/D;->e()Ljava/lang/String;
+    invoke-static {}, LIg/H;->d()Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, LUd/c;->i(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v3}, LWd/c;->i(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-static {v1, v2, v3}, LLd/a;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2, v3}, LNd/a;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v1, "others/capture_config.json"
 
-    invoke-virtual {v0, v1}, LUd/c;->i(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, LWd/c;->i(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -283,7 +283,7 @@
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v1}, Laa/D;->k(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, LIg/H;->r(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -291,15 +291,15 @@
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sput-object v1, LLd/a;->d:Ljava/lang/String;
+    sput-object v1, LNd/a;->d:Ljava/lang/String;
 
-    sget-object v1, LWd/b;->a:Ljava/lang/String;
+    sget-object v1, LYd/b;->a:Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, LUd/c;->j(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, LWd/c;->j(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual {v0}, LUd/c;->f()Ljava/lang/String;
+    invoke-virtual {v0}, LWd/c;->f()Ljava/lang/String;
 
     move-result-object v0
 
@@ -311,13 +311,13 @@
 
     invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sput-object v1, LLd/a;->e:Ljava/lang/String;
+    sput-object v1, LNd/a;->e:Ljava/lang/String;
 
-    sput-object v0, LLd/a;->f:Ljava/lang/String;
+    sput-object v0, LNd/a;->f:Ljava/lang/String;
 
-    sget-object v0, LLd/a;->h:LLd/a$b;
+    sget-object v0, LNd/a;->h:LNd/a$b;
 
-    sget-object v1, LWd/a;->e:[Ljava/lang/String;
+    sget-object v1, LYd/a;->e:[Ljava/lang/String;
 
     invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
@@ -330,20 +330,20 @@
 
 
 # virtual methods
-.method public final Da()V
+.method public final Aa()V
     .locals 6
 
     iget-boolean v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Q:Z
 
     if-nez v0, :cond_3
 
-    invoke-static {}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->fe()V
+    invoke-static {}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->je()V
 
-    iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
+    iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
 
     iget v1, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->m:I
 
-    iget-object v2, v0, Lqe/l;->b:LSd/b;
+    iget-object v2, v0, Lse/n;->b:LUd/b;
 
     const/4 v3, 0x0
 
@@ -351,23 +351,23 @@
 
     if-eqz v2, :cond_2
 
-    invoke-virtual {v2}, LSd/b;->j()V
+    invoke-virtual {v2}, LUd/b;->j()V
 
-    iget-object v2, v0, Lqe/l;->c:LSd/a;
+    iget-object v2, v0, Lse/n;->c:LUd/a;
 
     if-eqz v2, :cond_1
 
-    sget-object v5, Lqe/l;->z:Lcom/faceunity/core/avatar/model/Avatar;
+    sget-object v5, Lse/n;->z:Lcom/faceunity/core/avatar/model/Avatar;
 
     invoke-static {v5}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v2, v5}, LSd/a;->a(Lcom/faceunity/core/avatar/model/Avatar;)V
+    invoke-virtual {v2, v5}, LUd/a;->a(Lcom/faceunity/core/avatar/model/Avatar;)V
 
-    iget-object v2, v0, Lqe/l;->b:LSd/b;
+    iget-object v2, v0, Lse/n;->b:LUd/b;
 
     if-eqz v2, :cond_0
 
-    iget-object v2, v2, LSd/b;->c:Ljava/util/ArrayList;
+    iget-object v2, v2, LUd/b;->c:Ljava/util/ArrayList;
 
     invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
@@ -377,19 +377,19 @@
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v1, LNd/c;
+    check-cast v1, LPd/c;
 
-    invoke-virtual {v0, v1}, Lqe/l;->a(LNd/c;)V
+    invoke-virtual {v0, v1}, Lse/n;->a(LPd/c;)V
 
-    iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->r:LNd/d;
+    iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->r:LPd/d;
 
     if-eqz v0, :cond_3
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
+    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
 
-    invoke-virtual {p0, v0}, Lqe/l;->b(LNd/d;)V
+    invoke-virtual {p0, v0}, Lse/n;->b(LPd/d;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {v4}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
@@ -409,11 +409,10 @@
     throw v3
 
     :cond_3
-    :goto_0
     return-void
 .end method
 
-.method public final Pd()V
+.method public final Rd()V
     .locals 3
 
     iget v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->u:I
@@ -422,15 +421,15 @@
 
     if-ne v0, v1, :cond_1
 
-    invoke-static {}, Lld/f;->impl()Ljava/util/Optional;
+    invoke-static {}, Lnd/f;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lr2/c;
+    new-instance v1, Lcom/android/camera/features/mode/capture/d;
 
-    const/4 v2, 0x3
+    const/16 v2, 0x1c
 
-    invoke-direct {v1, v2}, Lr2/c;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/capture/d;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -438,78 +437,82 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lte/b;
+    new-instance v0, Lh2/c;
 
-    const/4 v1, 0x0
+    const/16 v1, 0xa
 
-    invoke-direct {v0, v1}, Lte/b;-><init>(I)V
+    invoke-direct {v0, v1}, Lh2/c;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lcom/xiaomi/mimoji/common/module/g;
+    new-instance v0, Lvd/a;
 
-    const/16 v1, 0x10
+    const/4 v1, 0x1
 
-    invoke-direct {v0, v1}, Lcom/xiaomi/mimoji/common/module/g;-><init>(I)V
+    invoke-direct {v0, v1}, Lvd/a;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 v1, 0x3
 
-    if-eq v0, v1, :cond_2
+    if-eq v0, v1, :cond_3
 
     const/4 v1, 0x2
 
-    if-ne v0, v1, :cond_3
+    if-ne v0, v1, :cond_2
+
+    goto :goto_0
 
     :cond_2
+    return-void
+
+    :cond_3
+    :goto_0
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/FragmentActivity;
 
     move-result-object p0
 
-    new-instance v0, LA3/K;
+    new-instance v0, Lcom/xiaomi/mimoji/common/module/h;
 
-    const/4 v1, 0x3
+    const/4 v1, 0x2
 
-    invoke-direct {v0, v1}, LA3/K;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/xiaomi/mimoji/common/module/h;-><init>(I)V
 
     invoke-virtual {p0, v0}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/fragment/top/f;
+    new-instance v0, Lcom/xiaomi/milive/mode/e;
 
-    const/16 v1, 0x19
+    const/16 v1, 0x9
 
-    invoke-direct {v0, v1}, Lcom/android/camera/fragment/top/f;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/xiaomi/milive/mode/e;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :cond_3
-    :goto_0
     return-void
 .end method
 
-.method public final configFragmentData(LT/b;)V
+.method public final configFragmentData(LV/b;)V
     .locals 2
 
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/4 p0, 0x0
 
@@ -517,25 +520,25 @@
 
     const/4 v1, 0x1
 
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
 
     const/4 v0, 0x6
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/16 v0, 0xb
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/4 v0, 0x5
 
     new-array p0, p0, [I
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
@@ -567,7 +570,7 @@
 .end method
 
 .method public final initView(Landroid/view/View;)V
-    .locals 35
+    .locals 33
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -577,444 +580,442 @@
 
     move-object/from16 v1, p1
 
-    const/4 v2, 0x7
-
-    const/4 v3, 0x1
+    const/4 v2, 0x1
 
     invoke-super/range {p0 .. p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-static {v4}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v3}, Llc/N;->b(Landroid/content/Context;)Z
 
-    move-result v4
+    move-result v3
 
-    iput-boolean v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->M:Z
+    iput-boolean v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->M:Z
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
-    move-result-object v4
+    move-result-object v3
 
-    const-class v5, Lgd/s;
+    const-class v4, Lid/s;
 
-    invoke-virtual {v4, v5}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {v3, v4}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
-    move-result-object v4
+    move-result-object v3
 
-    check-cast v4, Lgd/s;
+    check-cast v3, Lid/s;
 
-    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->s:Lgd/s;
+    iput-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->s:Lid/s;
 
-    new-instance v4, Lqe/l;
+    new-instance v3, Lse/n;
 
-    invoke-direct {v4, v0}, Lqe/l;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
+    invoke-direct {v3, v0}, Lse/n;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
 
-    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
+    iput-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
 
-    const v4, 0x7f0b03aa
+    const v3, 0x7f0b03aa
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/ScaleGLTextureView;
+
+    iput-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->c:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/ScaleGLTextureView;
+
+    const v3, 0x7f0b0546
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/LinearLayout;
+
+    iput-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->l:Landroid/widget/LinearLayout;
+
+    const v3, 0x7f0b057a
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;
+
+    iput-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->d:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;
+
+    const v3, 0x7f0b0846
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroidx/recyclerview/widget/RecyclerView;
+
+    iput-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
+
+    const v3, 0x7f0b0656
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/LinearLayout;
+
+    iput-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->x:Landroid/widget/LinearLayout;
+
+    const v3, 0x7f0b0755
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/RelativeLayout;
+
+    iput-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->y:Landroid/widget/RelativeLayout;
+
+    const v3, 0x7f0b0847
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/LinearLayout;
+
+    iput-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->A:Landroid/widget/LinearLayout;
+
+    const v3, 0x7f0b0118
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/Button;
+
+    iput-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Z:Landroid/widget/Button;
+
+    const v3, 0x7f0b011b
+
+    invoke-virtual {v1, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/Button;
+
+    const v4, 0x7f0b091e
 
     invoke-virtual {v1, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v4
 
-    check-cast v4, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/ScaleGLTextureView;
+    check-cast v4, Landroid/widget/TextView;
 
-    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->c:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/ScaleGLTextureView;
+    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->n:Landroid/widget/TextView;
 
-    const v4, 0x7f0b0546
-
-    invoke-virtual {v1, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v4
-
-    check-cast v4, Landroid/widget/LinearLayout;
-
-    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->l:Landroid/widget/LinearLayout;
-
-    const v4, 0x7f0b057a
+    const v4, 0x7f0b0116
 
     invoke-virtual {v1, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v4
 
-    check-cast v4, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;
+    check-cast v4, Landroid/widget/TextView;
 
-    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->d:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;
+    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->o:Landroid/widget/TextView;
 
-    const v4, 0x7f0b0846
-
-    invoke-virtual {v1, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v4
-
-    check-cast v4, Landroidx/recyclerview/widget/RecyclerView;
-
-    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
-
-    const v4, 0x7f0b0656
-
-    invoke-virtual {v1, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v4
-
-    check-cast v4, Landroid/widget/LinearLayout;
-
-    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->x:Landroid/widget/LinearLayout;
-
-    const v4, 0x7f0b0755
-
-    invoke-virtual {v1, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v4
-
-    check-cast v4, Landroid/widget/RelativeLayout;
-
-    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->y:Landroid/widget/RelativeLayout;
-
-    const v4, 0x7f0b0847
-
-    invoke-virtual {v1, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v4
-
-    check-cast v4, Landroid/widget/LinearLayout;
-
-    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->A:Landroid/widget/LinearLayout;
-
-    const v4, 0x7f0b0118
-
-    invoke-virtual {v1, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v4
-
-    check-cast v4, Landroid/widget/Button;
-
-    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Z:Landroid/widget/Button;
-
-    const v4, 0x7f0b011b
-
-    invoke-virtual {v1, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v4
-
-    check-cast v4, Landroid/widget/Button;
-
-    const v5, 0x7f0b091e
-
-    invoke-virtual {v1, v5}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v5
-
-    check-cast v5, Landroid/widget/TextView;
-
-    iput-object v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->n:Landroid/widget/TextView;
-
-    const v5, 0x7f0b0116
-
-    invoke-virtual {v1, v5}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v5
-
-    check-cast v5, Landroid/widget/TextView;
-
-    iput-object v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->o:Landroid/widget/TextView;
-
-    iget-object v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->n:Landroid/widget/TextView;
-
-    invoke-virtual {v5, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    iget-object v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->o:Landroid/widget/TextView;
-
-    invoke-virtual {v5, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    iget-object v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Z:Landroid/widget/Button;
-
-    invoke-virtual {v5, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->n:Landroid/widget/TextView;
 
     invoke-virtual {v4, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->c:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/ScaleGLTextureView;
+    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->o:Landroid/widget/TextView;
 
-    const/4 v6, 0x0
+    invoke-virtual {v4, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-virtual {v5, v6}, Landroid/view/TextureView;->setOpaque(Z)V
+    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Z:Landroid/widget/Button;
 
-    iget-object v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
+    invoke-virtual {v4, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v3, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    new-instance v7, LRd/a;
+    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->c:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/ScaleGLTextureView;
 
-    invoke-direct {v7}, LRd/a;-><init>()V
+    const/4 v5, 0x0
 
-    iput-object v7, v5, Lqe/l;->r:LRd/a;
+    invoke-virtual {v4, v5}, Landroid/view/TextureView;->setOpaque(Z)V
 
-    const/16 v8, 0x500
+    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
 
-    const/16 v9, 0x2d0
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v7, v9, v8}, LRd/a;->a(LRd/a;II)V
+    new-instance v6, LTd/a;
 
-    iget-object v7, v5, Lqe/l;->r:LRd/a;
+    invoke-direct {v6}, LTd/a;-><init>()V
 
-    const/4 v8, 0x0
+    iput-object v6, v4, Lse/n;->r:LTd/a;
 
-    const-string v9, "mCustomRenderer"
+    const/16 v7, 0x500
 
-    if-eqz v7, :cond_23
+    const/16 v8, 0x2d0
 
-    iget-object v10, v5, Lqe/l;->y:LJj/o;
+    invoke-static {v6, v8, v7}, LTd/a;->a(LTd/a;II)V
 
-    invoke-virtual {v7, v10}, Lcom/faceunity/core/renderer/base/FUAbstractRenderer;->bindListener(Lcom/faceunity/core/renderer/infe/OnGLRendererListener;)Lcom/faceunity/core/renderer/base/FUAbstractRenderer;
+    iget-object v6, v4, Lse/n;->r:LTd/a;
 
-    iget-object v5, v5, Lqe/l;->r:LRd/a;
+    const/4 v7, 0x0
 
-    if-eqz v5, :cond_22
+    const-string v8, "mCustomRenderer"
 
-    iput-object v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LRd/a;
+    if-eqz v6, :cond_23
 
-    iget-object v7, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->c:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/ScaleGLTextureView;
+    iget-object v9, v4, Lse/n;->y:LQd/b;
 
-    invoke-virtual {v5, v7}, Lcom/faceunity/core/renderer/base/FUAbstractRenderer;->bindGLTextureView(Lcom/faceunity/core/weight/GLTextureView;)Lcom/faceunity/core/renderer/base/FUAbstractRenderer;
+    invoke-virtual {v6, v9}, Lcom/faceunity/core/renderer/base/FUAbstractRenderer;->bindListener(Lcom/faceunity/core/renderer/infe/OnGLRendererListener;)Lcom/faceunity/core/renderer/base/FUAbstractRenderer;
 
-    iget-object v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->d:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;
+    iget-object v4, v4, Lse/n;->r:LTd/a;
 
-    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    if-eqz v4, :cond_22
 
-    const-string v7, "listener"
+    iput-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LTd/a;
 
-    iget-object v9, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e0:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;
+    iget-object v6, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->c:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/ScaleGLTextureView;
 
-    invoke-static {v9, v7}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v4, v6}, Lcom/faceunity/core/renderer/base/FUAbstractRenderer;->bindGLTextureView(Lcom/faceunity/core/weight/GLTextureView;)Lcom/faceunity/core/renderer/base/FUAbstractRenderer;
 
-    iput-object v9, v5, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->s:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;
+    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->d:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;
 
-    iput-boolean v6, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->C:Z
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iput-boolean v6, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Q:Z
+    const-string v6, "listener"
 
-    iget-object v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Z:Landroid/widget/Button;
+    iget-object v8, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->d0:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;
 
-    new-array v7, v3, [Landroid/view/View;
+    invoke-static {v8, v6}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    aput-object v5, v7, v6
+    iput-object v8, v4, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->s:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;
 
-    const v5, 0x7f0600a0
+    iput-boolean v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->C:Z
 
-    invoke-static {v5, v7}, LM/i;->g(I[Landroid/view/View;)V
+    iput-boolean v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Q:Z
 
-    const v5, 0x7f0600a2
+    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Z:Landroid/widget/Button;
 
-    new-array v7, v3, [Landroid/view/View;
+    new-array v6, v2, [Landroid/view/View;
 
-    aput-object v4, v7, v6
+    aput-object v4, v6, v5
 
-    invoke-static {v5, v7}, LM/i;->g(I[Landroid/view/View;)V
+    const v4, 0x7f0600a0
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-static {v4, v6}, LO/h;->g(I[Landroid/view/View;)V
 
-    move-result-object v5
+    const v4, 0x7f0600a2
 
-    const v7, 0x7f07021b
+    new-array v6, v2, [Landroid/view/View;
 
-    invoke-virtual {v5, v7}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    aput-object v3, v6, v5
 
-    move-result v5
+    invoke-static {v4, v6}, LO/h;->g(I[Landroid/view/View;)V
 
-    iget-object v7, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Z:Landroid/widget/Button;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
-    invoke-virtual {v7}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    move-result-object v4
 
-    move-result-object v7
+    const v6, 0x7f07021b
 
-    iput v5, v7, Landroid/view/ViewGroup$LayoutParams;->width:I
-
-    iget-object v9, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Z:Landroid/widget/Button;
-
-    invoke-virtual {v9, v7}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    invoke-virtual {v4}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v7
-
-    iput v5, v7, Landroid/view/ViewGroup$LayoutParams;->width:I
-
-    invoke-virtual {v4, v7}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v4}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v4, v6}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v4
 
-    iget-object v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v6, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Z:Landroid/widget/Button;
 
-    invoke-virtual {v5}, Landroid/view/View;->getPaddingRight()I
+    invoke-virtual {v6}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result v5
+    move-result-object v6
 
-    iget-object v7, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
+    iput v4, v6, Landroid/view/ViewGroup$LayoutParams;->width:I
 
-    invoke-virtual {v7}, Landroid/view/View;->getPaddingTop()I
+    iget-object v8, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Z:Landroid/widget/Button;
 
-    move-result v7
+    invoke-virtual {v8, v6}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    invoke-static {}, Ls0/e;->i()I
+    invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result v9
+    move-result-object v6
 
-    iget-object v10, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
+    iput v4, v6, Landroid/view/ViewGroup$LayoutParams;->width:I
 
-    invoke-virtual {v10, v4, v7, v5, v9}, Landroid/view/View;->setPadding(IIII)V
+    invoke-virtual {v3, v6}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->s:Lgd/s;
+    iget-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
 
-    iget v4, v4, Lgd/s;->p:I
+    invoke-virtual {v3}, Landroid/view/View;->getPaddingLeft()I
 
-    invoke-static {}, Lld/f;->a()Lld/f;
+    move-result v3
 
-    move-result-object v5
+    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
 
-    if-nez v5, :cond_0
+    invoke-virtual {v4}, Landroid/view/View;->getPaddingRight()I
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    move-result v4
+
+    iget-object v6, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v6}, Landroid/view/View;->getPaddingTop()I
+
+    move-result v6
+
+    invoke-static {}, Lu0/d;->i()I
+
+    move-result v8
+
+    iget-object v9, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v9, v3, v6, v4, v8}, Landroid/view/View;->setPadding(IIII)V
+
+    iget-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->s:Lid/s;
+
+    iget v3, v3, Lid/s;->p:I
+
+    invoke-static {}, Lnd/f;->a()Lnd/f;
+
+    move-result-object v4
+
+    if-nez v4, :cond_0
+
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera/module/t;
+    new-instance v1, Le1/h;
 
-    const/16 v2, 0x18
+    const/16 v2, 0xb
 
-    invoke-direct {v1, v2}, Lcom/android/camera/module/t;-><init>(I)V
+    invoke-direct {v1, v2}, Le1/h;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 
     :cond_0
-    const/4 v7, 0x4
+    const/4 v6, 0x4
 
-    const/16 v9, 0xc9
+    const/16 v8, 0xc9
 
-    if-eq v4, v9, :cond_2
+    if-eq v3, v8, :cond_2
 
-    const/16 v9, 0xcb
+    const/16 v8, 0xcb
 
-    if-eq v4, v9, :cond_1
+    if-eq v3, v8, :cond_1
 
     goto :goto_0
 
     :cond_1
-    invoke-interface {v5, v7}, Lld/f;->L0(I)V
+    invoke-interface {v4, v6}, Lnd/f;->L0(I)V
 
-    invoke-interface {v5, v6}, Lld/c;->Ke(Z)V
+    invoke-interface {v4, v5}, Lnd/c;->Oe(Z)V
 
-    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->n:Landroid/widget/TextView;
+    iget-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->n:Landroid/widget/TextView;
 
-    const v5, 0x7f140952
+    const v4, 0x7f140a1e
 
-    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(I)V
+    invoke-virtual {v3, v4}, Landroid/widget/TextView;->setText(I)V
 
-    iput v9, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->k:I
+    iput v8, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->k:I
 
-    iput v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->u:I
+    iput v2, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->u:I
 
     goto :goto_0
 
     :cond_2
-    invoke-interface {v5, v7}, Lld/f;->L0(I)V
+    invoke-interface {v4, v6}, Lnd/f;->L0(I)V
 
-    invoke-static {}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->fe()V
+    invoke-static {}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->je()V
 
-    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->s:Lgd/s;
+    iget-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->s:Lid/s;
 
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v5
-
-    invoke-virtual {v4, v5}, Lgd/s;->a(Ljava/lang/Integer;)Lcom/xiaomi/mimoji/common/bean/MimojiItem;
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v4
 
-    check-cast v4, Lcom/xiaomi/mimoji/common/bean/AvatarItem;
+    invoke-virtual {v3, v4}, Lid/s;->a(Ljava/lang/Integer;)Lcom/xiaomi/mimoji/common/bean/MimojiItem;
 
-    sget-object v5, LUd/c;->h:LUd/c;
+    move-result-object v3
 
-    invoke-virtual {v5, v4}, LUd/c;->e(Lcom/xiaomi/mimoji/common/bean/AvatarItem;)Lcom/faceunity/core/avatar/model/Avatar;
+    check-cast v3, Lcom/xiaomi/mimoji/common/bean/AvatarItem;
 
-    move-result-object v5
+    sget-object v4, LWd/c;->h:LWd/c;
 
-    invoke-virtual {v5}, Lcom/faceunity/core/avatar/model/Avatar;->clone()Lcom/faceunity/core/avatar/model/Avatar;
+    invoke-virtual {v4, v3}, LWd/c;->e(Lcom/xiaomi/mimoji/common/bean/AvatarItem;)Lcom/faceunity/core/avatar/model/Avatar;
 
-    move-result-object v5
+    move-result-object v4
 
-    sput-object v5, Lqe/l;->z:Lcom/faceunity/core/avatar/model/Avatar;
+    invoke-virtual {v4}, Lcom/faceunity/core/avatar/model/Avatar;->clone()Lcom/faceunity/core/avatar/model/Avatar;
 
-    sput-object v4, Lqe/l;->B:Lcom/xiaomi/mimoji/common/bean/AvatarItem;
+    move-result-object v4
 
-    iput v9, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->k:I
+    sput-object v4, Lse/n;->z:Lcom/faceunity/core/avatar/model/Avatar;
 
-    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->n:Landroid/widget/TextView;
+    sput-object v3, Lse/n;->B:Lcom/xiaomi/mimoji/common/bean/AvatarItem;
 
-    const v5, 0x7f1408bf
+    iput v8, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->k:I
 
-    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(I)V
+    iget-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->n:Landroid/widget/TextView;
 
-    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->o:Landroid/widget/TextView;
+    const v4, 0x7f14098b
 
-    invoke-virtual {v4, v6}, Landroid/widget/TextView;->setEnabled(Z)V
+    invoke-virtual {v3, v4}, Landroid/widget/TextView;->setText(I)V
 
-    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->o:Landroid/widget/TextView;
+    iget-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->o:Landroid/widget/TextView;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v3, v5}, Landroid/widget/TextView;->setEnabled(Z)V
 
-    move-result-object v5
+    iget-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->o:Landroid/widget/TextView;
 
-    const v7, 0x7f060b14
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
-    invoke-virtual {v5, v7, v8}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
+    move-result-object v4
 
-    move-result v5
+    const v6, 0x7f060b14
 
-    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTextColor(I)V
+    invoke-virtual {v4, v6, v7}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
 
-    const/4 v4, 0x3
+    move-result v4
 
-    iput v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->u:I
+    invoke-virtual {v3, v4}, Landroid/widget/TextView;->setTextColor(I)V
+
+    const/4 v3, 0x3
+
+    iput v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->u:I
 
     :goto_0
-    sget-object v4, LA/t2;->f:LA/t2;
+    sget-object v3, LC/a2;->f:LC/a2;
 
-    iget-boolean v4, v4, LA/t2;->d:Z
+    iget-boolean v3, v3, LC/a2;->d:Z
 
-    if-eqz v4, :cond_3
+    if-eqz v3, :cond_3
 
-    new-instance v4, Ldd/q;
+    new-instance v3, Lve/c;
 
-    invoke-direct {v4, v0, v2}, Ldd/q;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, v0, v5}, Lve/c;-><init>(Ljava/lang/Object;I)V
 
-    const-wide/16 v9, 0x64
+    const-wide/16 v8, 0x64
 
-    invoke-virtual {v1, v4, v9, v10}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+    invoke-virtual {v1, v3, v8, v9}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
     :cond_3
     iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->setHasFixedSize(Z)V
+    invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setHasFixedSize(Z)V
 
     iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v4, Landroidx/recyclerview/widget/LinearLayoutManager;
+    new-instance v3, Landroidx/recyclerview/widget/LinearLayoutManager;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-direct {v4, v5, v3, v6}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;IZ)V
+    invoke-direct {v3, v4, v2, v5}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;IZ)V
 
-    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
     iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -1022,164 +1023,162 @@
 
     move-result-object v1
 
-    instance-of v4, v1, Landroidx/recyclerview/widget/SimpleItemAnimator;
+    instance-of v3, v1, Landroidx/recyclerview/widget/SimpleItemAnimator;
 
-    if-eqz v4, :cond_4
+    if-eqz v3, :cond_4
 
     check-cast v1, Landroidx/recyclerview/widget/SimpleItemAnimator;
 
-    invoke-virtual {v1, v6}, Landroidx/recyclerview/widget/SimpleItemAnimator;->setSupportsChangeAnimations(Z)V
+    invoke-virtual {v1, v5}, Landroidx/recyclerview/widget/SimpleItemAnimator;->setSupportsChangeAnimations(Z)V
 
     :cond_4
     new-instance v1, Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/BaseListAdapter;
 
-    new-instance v4, Ljava/util/ArrayList;
+    new-instance v3, Ljava/util/ArrayList;
 
-    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
-    new-instance v5, Lte/e;
+    new-instance v4, Lve/f;
 
-    invoke-direct {v5, v0}, Lte/e;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
+    invoke-direct {v4, v0}, Lve/f;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
 
-    const v7, 0x7f0e01e9
+    const v6, 0x7f0e01e9
 
-    filled-new-array {v7}, [I
+    filled-new-array {v6}, [I
 
-    move-result-object v7
+    move-result-object v6
 
-    invoke-direct {v1, v4, v5, v7}, Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/BaseListAdapter;-><init>(Ljava/util/ArrayList;Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/CommonDelegate;[I)V
+    invoke-direct {v1, v3, v4, v6}, Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/BaseListAdapter;-><init>(Ljava/util/ArrayList;Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/CommonDelegate;[I)V
 
     iput-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->f:Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/BaseListAdapter;
 
-    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v3, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v4, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+    invoke-virtual {v3, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
+    iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const-string v4, "updateListener"
+    const-string v3, "updateListener"
 
-    iget-object v5, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->d0:LU1/a;
+    iget-object v4, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->c0:LAc/e;
 
-    invoke-static {v5, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v4, "dynamicListener"
+    const-string v3, "dynamicListener"
 
-    iget-object v7, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->f0:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$b;
+    iget-object v6, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->e0:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$b;
 
-    invoke-static {v7, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v4, LK4/s;
+    new-instance v3, LM4/f;
 
-    const/4 v9, 0x5
+    const/4 v8, 0x6
 
-    invoke-direct {v4, v9}, LK4/s;-><init>(I)V
+    invoke-direct {v3, v8}, LM4/f;-><init>(I)V
 
-    const-string v9, "KIT_EditorViewModel"
+    const-string v8, "KIT_EditorViewModel"
 
-    invoke-static {v9, v4}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v8, v3}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;LCf/a;)V
 
-    iput-object v5, v1, Lqe/l;->j:LU1/a;
+    iput-object v4, v1, Lse/n;->j:LAc/e;
 
-    iput-object v7, v1, Lqe/l;->m:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$b;
+    iput-object v6, v1, Lse/n;->m:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$b;
 
-    new-instance v4, LSd/b;
+    new-instance v3, LUd/b;
 
-    invoke-direct {v4}, LSd/b;-><init>()V
+    invoke-direct {v3}, LUd/b;-><init>()V
 
-    iput-object v4, v1, Lqe/l;->b:LSd/b;
+    iput-object v3, v1, Lse/n;->b:LUd/b;
 
-    new-instance v5, LPd/c;
+    new-instance v4, LRd/d;
 
-    invoke-direct {v5, v4}, LPd/c;-><init>(LSd/b;)V
+    invoke-direct {v4, v3}, LRd/d;-><init>(LUd/b;)V
 
-    iput-object v5, v1, Lqe/l;->i:LPd/c;
+    iput-object v4, v1, Lse/n;->i:LRd/d;
 
-    new-instance v4, LSd/a;
+    new-instance v3, LUd/a;
 
-    iget-object v5, v1, Lqe/l;->b:LSd/b;
+    iget-object v4, v1, Lse/n;->b:LUd/b;
 
-    const-string v7, "mEditorSourceRepo"
+    const-string v6, "mEditorSourceRepo"
 
-    if-eqz v5, :cond_21
+    if-eqz v4, :cond_21
 
-    invoke-direct {v4, v5}, LSd/a;-><init>(LSd/b;)V
+    invoke-direct {v3, v4}, LUd/a;-><init>(LUd/b;)V
 
-    iput-object v4, v1, Lqe/l;->c:LSd/a;
+    iput-object v3, v1, Lse/n;->c:LUd/a;
 
-    new-instance v4, LSd/c;
+    new-instance v3, LUd/c;
 
-    iget-object v5, v1, Lqe/l;->b:LSd/b;
+    iget-object v4, v1, Lse/n;->b:LUd/b;
 
-    if-eqz v5, :cond_20
+    if-eqz v4, :cond_20
 
-    invoke-direct {v4, v5}, LSd/c;-><init>(LSd/b;)V
+    invoke-direct {v3, v4}, LUd/c;-><init>(LUd/b;)V
 
-    iput-object v4, v1, Lqe/l;->d:LSd/c;
+    iput-object v3, v1, Lse/n;->d:LUd/c;
 
-    new-instance v4, LOd/c;
+    new-instance v3, LQd/a;
 
-    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
 
-    iput-object v4, v1, Lqe/l;->e:LOd/c;
+    iput-object v3, v1, Lse/n;->e:LQd/a;
 
-    sget-object v4, Lqe/l;->z:Lcom/faceunity/core/avatar/model/Avatar;
+    sget-object v3, Lse/n;->z:Lcom/faceunity/core/avatar/model/Avatar;
 
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v3}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v4}, Lcom/faceunity/core/avatar/model/Avatar;->clone()Lcom/faceunity/core/avatar/model/Avatar;
+    invoke-virtual {v3}, Lcom/faceunity/core/avatar/model/Avatar;->clone()Lcom/faceunity/core/avatar/model/Avatar;
 
-    move-result-object v11
+    move-result-object v10
 
-    const-string v4, "avatar"
+    const-string v3, "avatar"
 
-    invoke-static {v11, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v10, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v4, Lcom/faceunity/core/entity/FUBundleData;
+    new-instance v11, Lcom/faceunity/core/entity/FUBundleData;
 
-    sget-object v13, LLd/a;->f:Ljava/lang/String;
+    sget-object v12, LNd/a;->f:Ljava/lang/String;
 
-    const/16 v17, 0xe
+    const/16 v16, 0xe
 
-    const/16 v18, 0x0
+    const/16 v17, 0x0
+
+    const/4 v13, 0x0
 
     const/4 v14, 0x0
 
     const/4 v15, 0x0
 
-    const/16 v16, 0x0
+    invoke-direct/range {v11 .. v17}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    move-object v12, v4
+    new-instance v9, Lcom/faceunity/core/avatar/model/Scene;
 
-    invoke-direct/range {v12 .. v18}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    const/4 v3, 0x2
 
-    new-instance v15, Lcom/faceunity/core/avatar/model/Scene;
+    invoke-direct {v9, v11, v7, v3, v7}, Lcom/faceunity/core/avatar/model/Scene;-><init>(Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    const/4 v14, 0x2
+    iget-object v11, v9, Lcom/faceunity/core/avatar/model/Scene;->processorConfig:Lcom/faceunity/core/avatar/scene/ProcessorConfig;
 
-    invoke-direct {v15, v4, v8, v14, v8}, Lcom/faceunity/core/avatar/model/Scene;-><init>(Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-static {v11, v5, v5, v3, v7}, Lcom/faceunity/core/avatar/scene/ProcessorConfig;->setEnableDynamicBone$default(Lcom/faceunity/core/avatar/scene/ProcessorConfig;ZZILjava/lang/Object;)V
 
-    iget-object v4, v15, Lcom/faceunity/core/avatar/model/Scene;->processorConfig:Lcom/faceunity/core/avatar/scene/ProcessorConfig;
+    const-string v15, ""
 
-    invoke-static {v4, v6, v6, v14, v8}, Lcom/faceunity/core/avatar/scene/ProcessorConfig;->setEnableDynamicBone$default(Lcom/faceunity/core/avatar/scene/ProcessorConfig;ZZILjava/lang/Object;)V
+    invoke-static {v15}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
 
-    const-string v4, ""
+    move-result v11
 
-    invoke-static {v4}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
+    if-eqz v11, :cond_5
 
-    move-result v10
+    invoke-static {v15}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
 
-    if-eqz v10, :cond_5
+    move-result v11
 
-    invoke-static {v4}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
+    if-eqz v11, :cond_5
 
-    move-result v10
-
-    if-eqz v10, :cond_5
-
-    iget-object v10, v11, Lcom/faceunity/core/avatar/model/Avatar;->animationGraph:Lcom/faceunity/core/avatar/avatar/AnimationGraph;
+    iget-object v11, v10, Lcom/faceunity/core/avatar/model/Avatar;->animationGraph:Lcom/faceunity/core/avatar/avatar/AnimationGraph;
 
     const/16 v20, 0x4
 
@@ -1191,163 +1190,165 @@
 
     const/16 v19, 0x0
 
-    move-object/from16 v16, v10
+    move-object/from16 v16, v11
 
     invoke-static/range {v16 .. v21}, Lcom/faceunity/core/avatar/avatar/AnimationGraph;->setAnimationGraphAndLogic$default(Lcom/faceunity/core/avatar/avatar/AnimationGraph;Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)V
 
     :cond_5
-    iget-object v10, v11, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
+    iget-object v11, v10, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
 
-    invoke-static {v10, v6, v3, v8}, Lcom/faceunity/core/avatar/avatar/Animation;->removeAllAnimations$default(Lcom/faceunity/core/avatar/avatar/Animation;ZILjava/lang/Object;)V
+    invoke-static {v11, v5, v2, v7}, Lcom/faceunity/core/avatar/avatar/Animation;->removeAllAnimations$default(Lcom/faceunity/core/avatar/avatar/Animation;ZILjava/lang/Object;)V
 
-    sget-object v13, LUd/c;->h:LUd/c;
+    sget-object v11, LWd/c;->h:LWd/c;
 
     const-string v12, "age"
 
-    invoke-virtual {v11, v12}, Lcom/faceunity/core/avatar/model/Avatar;->getComponent(Ljava/lang/String;)Lcom/faceunity/core/entity/FUBundleData;
+    invoke-virtual {v10, v12}, Lcom/faceunity/core/avatar/model/Avatar;->getComponent(Ljava/lang/String;)Lcom/faceunity/core/entity/FUBundleData;
 
-    move-result-object v10
+    move-result-object v13
 
-    if-eqz v10, :cond_6
+    if-eqz v13, :cond_6
 
-    invoke-virtual {v10}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+    invoke-virtual {v13}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v13
 
     goto :goto_1
 
     :cond_6
-    move-object v10, v8
+    move-object v13, v7
 
     :goto_1
-    invoke-virtual {v13, v10}, LUd/c;->c(Ljava/lang/String;)I
+    invoke-virtual {v11, v13}, LWd/c;->c(Ljava/lang/String;)I
 
-    move-result v10
+    move-result v13
 
-    invoke-static {v10}, LSd/b;->g(I)Ljava/lang/String;
+    invoke-static {v13}, LUd/b;->g(I)Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v13
 
-    iget-object v2, v5, LSd/b;->k:Lorg/json/JSONObject;
+    iget-object v14, v4, LUd/b;->k:Lorg/json/JSONObject;
 
-    move-object/from16 p1, v13
+    move-object/from16 p1, v11
 
-    const-string v13, "light"
+    const-string v11, "light"
 
-    invoke-virtual {v10, v13}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+    invoke-virtual {v13, v11}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    const-string v3, "icon"
+    invoke-virtual {v14, v2}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+
+    move-result-object v2
+
+    const-string v14, "icon"
 
     if-nez v2, :cond_7
 
-    move-object/from16 v19, v8
+    move-object/from16 v18, v7
 
     goto :goto_2
 
     :cond_7
-    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v2, v14}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    move-object/from16 v19, v2
+    move-object/from16 v18, v2
 
     :goto_2
-    iget-object v2, v5, LSd/b;->k:Lorg/json/JSONObject;
+    iget-object v2, v4, LUd/b;->k:Lorg/json/JSONObject;
 
-    const-string v5, "animation"
+    const-string v4, "animation"
 
-    invoke-virtual {v10, v5}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v13, v4}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v13
 
-    invoke-virtual {v2, v10}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+    invoke-virtual {v2, v13}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
     move-result-object v2
 
     if-nez v2, :cond_8
 
-    move-object v2, v8
+    move-object v2, v7
 
     goto :goto_3
 
     :cond_8
-    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v2, v14}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
     :goto_3
-    invoke-static/range {v19 .. v19}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
+    invoke-static/range {v18 .. v18}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
 
-    move-result v3
+    move-result v13
 
-    if-eqz v3, :cond_9
+    if-eqz v13, :cond_9
 
-    new-instance v3, Lcom/faceunity/core/entity/FUBundleData;
+    new-instance v17, Lcom/faceunity/core/entity/FUBundleData;
 
-    invoke-static/range {v19 .. v19}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static/range {v18 .. v18}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    const/16 v23, 0xe
-
-    const/16 v24, 0x0
-
-    const/16 v20, 0x0
-
-    const/16 v21, 0x0
-
-    const/16 v22, 0x0
-
-    move-object/from16 v18, v3
-
-    invoke-direct/range {v18 .. v24}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    invoke-static {v15, v3, v6, v14, v8}, Lcom/faceunity/core/avatar/model/Scene;->setLightingBundle$default(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/entity/FUBundleData;ZILjava/lang/Object;)V
-
-    :cond_9
-    const/4 v3, 0x1
-
-    invoke-static {v15, v3, v6, v14, v8}, Lcom/faceunity/core/avatar/model/Scene;->setEnableShadow$default(Lcom/faceunity/core/avatar/model/Scene;ZZILjava/lang/Object;)V
-
-    iget-object v3, v15, Lcom/faceunity/core/avatar/model/Scene;->cameraAnimationGraph:Lcom/faceunity/core/avatar/scene/CameraAnimationGraph;
-
-    const/16 v22, 0x4
+    const/16 v22, 0xe
 
     const/16 v23, 0x0
 
-    const-string v19, "BaseBlendNodeBlendTime0"
+    const/16 v19, 0x0
 
     const/16 v20, 0x0
 
     const/16 v21, 0x0
 
-    move-object/from16 v18, v3
+    invoke-direct/range {v17 .. v23}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-static/range {v18 .. v23}, Lcom/faceunity/core/avatar/scene/CameraAnimationGraph;->setAnimationGraphParam$default(Lcom/faceunity/core/avatar/scene/CameraAnimationGraph;Ljava/lang/String;FZILjava/lang/Object;)V
+    move-object/from16 v13, v17
 
-    iget-object v3, v15, Lcom/faceunity/core/avatar/model/Scene;->camera:Lcom/faceunity/core/avatar/scene/Camera;
+    invoke-static {v9, v13, v5, v3, v7}, Lcom/faceunity/core/avatar/model/Scene;->setLightingBundle$default(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/entity/FUBundleData;ZILjava/lang/Object;)V
 
-    invoke-static {v3, v6, v6, v14, v8}, Lcom/faceunity/core/avatar/scene/Camera;->setEnableRenderCamera$default(Lcom/faceunity/core/avatar/scene/Camera;ZZILjava/lang/Object;)V
+    :cond_9
+    const/4 v13, 0x1
+
+    invoke-static {v9, v13, v5, v3, v7}, Lcom/faceunity/core/avatar/model/Scene;->setEnableShadow$default(Lcom/faceunity/core/avatar/model/Scene;ZZILjava/lang/Object;)V
+
+    iget-object v13, v9, Lcom/faceunity/core/avatar/model/Scene;->cameraAnimationGraph:Lcom/faceunity/core/avatar/scene/CameraAnimationGraph;
+
+    const/16 v21, 0x4
+
+    const/16 v22, 0x0
+
+    const-string v18, "BaseBlendNodeBlendTime0"
+
+    const/16 v19, 0x0
+
+    const/16 v20, 0x0
+
+    move-object/from16 v17, v13
+
+    invoke-static/range {v17 .. v22}, Lcom/faceunity/core/avatar/scene/CameraAnimationGraph;->setAnimationGraphParam$default(Lcom/faceunity/core/avatar/scene/CameraAnimationGraph;Ljava/lang/String;FZILjava/lang/Object;)V
+
+    iget-object v13, v9, Lcom/faceunity/core/avatar/model/Scene;->camera:Lcom/faceunity/core/avatar/scene/Camera;
+
+    invoke-static {v13, v5, v5, v3, v7}, Lcom/faceunity/core/avatar/scene/Camera;->setEnableRenderCamera$default(Lcom/faceunity/core/avatar/scene/Camera;ZZILjava/lang/Object;)V
 
     invoke-static {v2}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
 
-    move-result v3
+    move-result v13
 
-    if-eqz v3, :cond_a
+    if-eqz v13, :cond_a
 
-    iget-object v3, v11, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
+    iget-object v13, v10, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
 
-    new-instance v10, Lcom/faceunity/core/entity/FUAnimationBundleData;
+    new-instance v19, Lcom/faceunity/core/entity/FUAnimationBundleData;
 
     invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    const/16 v30, 0x1fe
+    const/16 v29, 0x1fe
 
-    const/16 v31, 0x0
+    const/16 v30, 0x0
+
+    const/16 v21, 0x0
 
     const/16 v22, 0x0
 
@@ -1363,295 +1364,268 @@
 
     const/16 v28, 0x0
 
-    const/16 v29, 0x0
+    move-object/from16 v20, v2
 
-    move-object/from16 v20, v10
+    invoke-direct/range {v19 .. v30}, Lcom/faceunity/core/entity/FUAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    move-object/from16 v21, v2
+    move-object/from16 v2, v19
 
-    invoke-direct/range {v20 .. v31}, Lcom/faceunity/core/entity/FUAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    invoke-static {v3, v10, v6, v14, v8}, Lcom/faceunity/core/avatar/avatar/Animation;->playAnimation$default(Lcom/faceunity/core/avatar/avatar/Animation;Lcom/faceunity/core/entity/FUAnimationBundleData;ZILjava/lang/Object;)V
+    invoke-static {v13, v2, v5, v3, v7}, Lcom/faceunity/core/avatar/avatar/Animation;->playAnimation$default(Lcom/faceunity/core/avatar/avatar/Animation;Lcom/faceunity/core/entity/FUAnimationBundleData;ZILjava/lang/Object;)V
 
     :cond_a
-    iget-object v2, v11, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
+    iget-object v2, v10, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
 
-    new-instance v3, Lcom/faceunity/core/entity/FUCoordinate3DData;
+    new-instance v13, Lcom/faceunity/core/entity/FUCoordinate3DData;
 
-    const/4 v10, 0x0
+    const/4 v14, 0x0
 
-    invoke-direct {v3, v10, v10, v10}, Lcom/faceunity/core/entity/FUCoordinate3DData;-><init>(FFF)V
+    invoke-direct {v13, v14, v14, v14}, Lcom/faceunity/core/entity/FUCoordinate3DData;-><init>(FFF)V
 
-    invoke-static {v2, v3, v6, v14, v8}, Lcom/faceunity/core/avatar/avatar/TransForm;->setPosition$default(Lcom/faceunity/core/avatar/avatar/TransForm;Lcom/faceunity/core/entity/FUCoordinate3DData;ZILjava/lang/Object;)V
+    invoke-static {v2, v13, v5, v3, v7}, Lcom/faceunity/core/avatar/avatar/TransForm;->setPosition$default(Lcom/faceunity/core/avatar/avatar/TransForm;Lcom/faceunity/core/entity/FUCoordinate3DData;ZILjava/lang/Object;)V
 
-    iget-object v2, v11, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
+    iget-object v2, v10, Lcom/faceunity/core/avatar/model/Avatar;->transForm:Lcom/faceunity/core/avatar/avatar/TransForm;
 
-    invoke-static {v2, v10, v6, v14, v8}, Lcom/faceunity/core/avatar/avatar/TransForm;->setRotate$default(Lcom/faceunity/core/avatar/avatar/TransForm;FZILjava/lang/Object;)V
+    invoke-static {v2, v14, v5, v3, v7}, Lcom/faceunity/core/avatar/avatar/TransForm;->setRotate$default(Lcom/faceunity/core/avatar/avatar/TransForm;FZILjava/lang/Object;)V
 
-    const/4 v2, 0x6
+    const/4 v13, 0x6
 
-    const/4 v3, 0x0
+    const/4 v14, 0x0
 
-    const/16 v18, 0x0
+    move-object v2, v11
 
-    const/16 v19, 0x0
+    const/4 v11, 0x0
 
-    move-object v10, v15
+    move-object/from16 v17, v12
 
-    move-object/from16 v32, v12
+    const/4 v12, 0x0
 
-    move-object/from16 v12, v18
+    move-object/from16 v32, v2
 
-    move-object/from16 v33, p1
+    move-object/from16 v31, v17
 
-    move-object/from16 v34, v13
+    move-object/from16 v2, p1
 
-    move/from16 v13, v19
+    invoke-static/range {v9 .. v14}, Lcom/faceunity/core/avatar/model/Scene;->addAvatar$default(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/listener/OnExecuteListener;ZILjava/lang/Object;)V
 
-    move v6, v14
+    iput-object v9, v1, Lse/n;->o:Lcom/faceunity/core/avatar/model/Scene;
 
-    move v14, v2
+    iget-object v9, v1, Lse/n;->d:LUd/c;
 
-    move-object v2, v15
+    if-eqz v9, :cond_1f
 
-    move-object v15, v3
+    sget-object v10, Lse/n;->z:Lcom/faceunity/core/avatar/model/Avatar;
 
-    invoke-static/range {v10 .. v15}, Lcom/faceunity/core/avatar/model/Scene;->addAvatar$default(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/listener/OnExecuteListener;ZILjava/lang/Object;)V
+    invoke-static {v10}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iput-object v2, v1, Lqe/l;->o:Lcom/faceunity/core/avatar/model/Scene;
+    new-instance v17, Lcom/faceunity/core/entity/FUBundleData;
 
-    iget-object v2, v1, Lqe/l;->d:LSd/c;
+    sget-object v18, LNd/a;->f:Ljava/lang/String;
 
-    if-eqz v2, :cond_1f
-
-    sget-object v11, Lqe/l;->z:Lcom/faceunity/core/avatar/model/Avatar;
-
-    invoke-static {v11}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
-
-    new-instance v3, Lcom/faceunity/core/entity/FUBundleData;
-
-    sget-object v20, LLd/a;->f:Ljava/lang/String;
-
-    const/16 v24, 0xe
-
-    const/16 v25, 0x0
-
-    const/16 v21, 0x0
-
-    const/16 v22, 0x0
+    const/16 v22, 0xe
 
     const/16 v23, 0x0
 
-    move-object/from16 v19, v3
+    const/16 v19, 0x0
 
-    invoke-direct/range {v19 .. v25}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    const/16 v20, 0x0
 
-    new-instance v15, Lcom/faceunity/core/avatar/model/Scene;
+    const/16 v21, 0x0
 
-    invoke-direct {v15, v3, v8, v6, v8}, Lcom/faceunity/core/avatar/model/Scene;-><init>(Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v17 .. v23}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    iget-object v3, v15, Lcom/faceunity/core/avatar/model/Scene;->processorConfig:Lcom/faceunity/core/avatar/scene/ProcessorConfig;
+    move-object/from16 v11, v17
 
-    const/4 v10, 0x0
+    new-instance v12, Lcom/faceunity/core/avatar/model/Scene;
 
-    const/4 v12, 0x1
+    invoke-direct {v12, v11, v7, v3, v7}, Lcom/faceunity/core/avatar/model/Scene;-><init>(Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-static {v3, v12, v10, v6, v8}, Lcom/faceunity/core/avatar/scene/ProcessorConfig;->setEnableDynamicBone$default(Lcom/faceunity/core/avatar/scene/ProcessorConfig;ZZILjava/lang/Object;)V
+    iget-object v11, v12, Lcom/faceunity/core/avatar/model/Scene;->processorConfig:Lcom/faceunity/core/avatar/scene/ProcessorConfig;
 
-    invoke-static {v4}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
+    const/4 v13, 0x1
 
-    move-result v3
+    invoke-static {v11, v13, v5, v3, v7}, Lcom/faceunity/core/avatar/scene/ProcessorConfig;->setEnableDynamicBone$default(Lcom/faceunity/core/avatar/scene/ProcessorConfig;ZZILjava/lang/Object;)V
 
-    if-eqz v3, :cond_b
+    invoke-static {v15}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
 
-    invoke-static {v4}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
+    move-result v11
 
-    move-result v3
+    if-eqz v11, :cond_b
 
-    if-eqz v3, :cond_b
+    invoke-static {v15}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
 
-    iget-object v3, v11, Lcom/faceunity/core/avatar/model/Avatar;->animationGraph:Lcom/faceunity/core/avatar/avatar/AnimationGraph;
+    move-result v11
 
-    const/16 v23, 0x4
+    if-eqz v11, :cond_b
 
-    const/16 v24, 0x0
+    iget-object v11, v10, Lcom/faceunity/core/avatar/model/Avatar;->animationGraph:Lcom/faceunity/core/avatar/avatar/AnimationGraph;
 
-    const-string v20, ""
-
-    const-string v21, ""
+    const/16 v21, 0x4
 
     const/16 v22, 0x0
 
-    move-object/from16 v19, v3
+    const-string v18, ""
 
-    invoke-static/range {v19 .. v24}, Lcom/faceunity/core/avatar/avatar/AnimationGraph;->setAnimationGraphAndLogic$default(Lcom/faceunity/core/avatar/avatar/AnimationGraph;Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)V
+    const-string v19, ""
+
+    const/16 v20, 0x0
+
+    move-object/from16 v17, v11
+
+    invoke-static/range {v17 .. v22}, Lcom/faceunity/core/avatar/avatar/AnimationGraph;->setAnimationGraphAndLogic$default(Lcom/faceunity/core/avatar/avatar/AnimationGraph;Ljava/lang/String;Ljava/lang/String;ZILjava/lang/Object;)V
 
     :cond_b
-    iget-object v3, v11, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
+    iget-object v11, v10, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
 
-    const/4 v4, 0x0
+    const/4 v13, 0x1
 
-    const/4 v10, 0x1
+    invoke-static {v11, v5, v13, v7}, Lcom/faceunity/core/avatar/avatar/Animation;->removeAllAnimations$default(Lcom/faceunity/core/avatar/avatar/Animation;ZILjava/lang/Object;)V
 
-    invoke-static {v3, v4, v10, v8}, Lcom/faceunity/core/avatar/avatar/Animation;->removeAllAnimations$default(Lcom/faceunity/core/avatar/avatar/Animation;ZILjava/lang/Object;)V
+    move-object/from16 v11, v31
 
-    move-object/from16 v3, v32
+    invoke-virtual {v10, v11}, Lcom/faceunity/core/avatar/model/Avatar;->getComponent(Ljava/lang/String;)Lcom/faceunity/core/entity/FUBundleData;
 
-    invoke-virtual {v11, v3}, Lcom/faceunity/core/avatar/model/Avatar;->getComponent(Ljava/lang/String;)Lcom/faceunity/core/entity/FUBundleData;
+    move-result-object v11
 
-    move-result-object v3
+    if-eqz v11, :cond_c
 
-    if-eqz v3, :cond_c
+    invoke-virtual {v11}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
-    invoke-virtual {v3}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
-
-    move-result-object v3
-
-    :goto_4
-    move-object/from16 v4, v33
-
-    goto :goto_5
-
-    :cond_c
-    move-object v3, v8
+    move-result-object v11
 
     goto :goto_4
 
-    :goto_5
-    invoke-virtual {v4, v3}, LUd/c;->c(Ljava/lang/String;)I
+    :cond_c
+    move-object v11, v7
 
-    move-result v3
+    :goto_4
+    invoke-virtual {v2, v11}, LWd/c;->c(Ljava/lang/String;)I
 
-    iget-object v2, v2, LSd/c;->a:LSd/b;
+    move-result v2
 
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v9, v9, LUd/c;->a:LUd/b;
 
-    invoke-static {v3}, LSd/b;->g(I)Ljava/lang/String;
+    invoke-virtual {v9}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v3
+    invoke-static {v2}, LUd/b;->g(I)Ljava/lang/String;
 
-    iget-object v4, v2, LSd/b;->k:Lorg/json/JSONObject;
+    move-result-object v2
 
-    move-object/from16 v10, v34
+    iget-object v11, v9, LUd/b;->k:Lorg/json/JSONObject;
 
-    invoke-virtual {v3, v10}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    move-object/from16 v13, v32
 
-    move-result-object v10
+    invoke-virtual {v2, v13}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-virtual {v4, v10}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+    move-result-object v13
 
-    move-result-object v4
+    invoke-virtual {v11, v13}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
-    const-string v10, "preview"
+    move-result-object v11
 
-    if-nez v4, :cond_d
+    const-string v13, "preview"
 
-    move-object/from16 v20, v8
+    if-nez v11, :cond_d
 
-    goto :goto_6
+    move-object/from16 v18, v7
+
+    goto :goto_5
 
     :cond_d
-    invoke-virtual {v4, v10}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v11, v13}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v11
 
-    move-object/from16 v20, v4
+    move-object/from16 v18, v11
 
-    :goto_6
-    iget-object v2, v2, LSd/b;->k:Lorg/json/JSONObject;
+    :goto_5
+    iget-object v9, v9, LUd/b;->k:Lorg/json/JSONObject;
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v2, v4}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v2, v3}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
+    invoke-virtual {v9, v2}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
     move-result-object v2
 
     if-nez v2, :cond_e
 
-    move-object v2, v8
+    move-object v2, v7
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_e
-    invoke-virtual {v2, v10}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v2, v13}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    :goto_7
-    invoke-static/range {v20 .. v20}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
+    :goto_6
+    invoke-static/range {v18 .. v18}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
 
-    move-result v3
+    move-result v4
 
-    if-eqz v3, :cond_f
+    if-eqz v4, :cond_f
 
-    new-instance v3, Lcom/faceunity/core/entity/FUBundleData;
+    new-instance v17, Lcom/faceunity/core/entity/FUBundleData;
 
-    invoke-static/range {v20 .. v20}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static/range {v18 .. v18}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    const/16 v24, 0xe
-
-    const/16 v25, 0x0
-
-    const/16 v21, 0x0
-
-    const/16 v22, 0x0
+    const/16 v22, 0xe
 
     const/16 v23, 0x0
 
-    move-object/from16 v19, v3
+    const/16 v19, 0x0
 
-    invoke-direct/range {v19 .. v25}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    const/16 v20, 0x0
 
-    const/4 v4, 0x0
+    const/16 v21, 0x0
 
-    invoke-static {v15, v3, v4, v6, v8}, Lcom/faceunity/core/avatar/model/Scene;->setLightingBundle$default(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/entity/FUBundleData;ZILjava/lang/Object;)V
+    invoke-direct/range {v17 .. v23}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    :goto_8
-    const/4 v3, 0x1
+    move-object/from16 v4, v17
 
-    goto :goto_9
+    invoke-static {v12, v4, v5, v3, v7}, Lcom/faceunity/core/avatar/model/Scene;->setLightingBundle$default(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/entity/FUBundleData;ZILjava/lang/Object;)V
 
     :cond_f
-    const/4 v4, 0x0
+    const/4 v13, 0x1
 
-    goto :goto_8
+    invoke-static {v12, v13, v5, v3, v7}, Lcom/faceunity/core/avatar/model/Scene;->setEnableShadow$default(Lcom/faceunity/core/avatar/model/Scene;ZZILjava/lang/Object;)V
 
-    :goto_9
-    invoke-static {v15, v3, v4, v6, v8}, Lcom/faceunity/core/avatar/model/Scene;->setEnableShadow$default(Lcom/faceunity/core/avatar/model/Scene;ZZILjava/lang/Object;)V
+    iget-object v4, v12, Lcom/faceunity/core/avatar/model/Scene;->cameraAnimationGraph:Lcom/faceunity/core/avatar/scene/CameraAnimationGraph;
 
-    iget-object v3, v15, Lcom/faceunity/core/avatar/model/Scene;->cameraAnimationGraph:Lcom/faceunity/core/avatar/scene/CameraAnimationGraph;
+    const/16 v21, 0x4
 
-    const/16 v23, 0x4
+    const/16 v22, 0x0
 
-    const/16 v24, 0x0
+    const-string v18, "BaseBlendNodeBlendTime0"
 
-    const-string v20, "BaseBlendNodeBlendTime0"
+    const/16 v19, 0x0
+
+    const/16 v20, 0x0
+
+    move-object/from16 v17, v4
+
+    invoke-static/range {v17 .. v22}, Lcom/faceunity/core/avatar/scene/CameraAnimationGraph;->setAnimationGraphParam$default(Lcom/faceunity/core/avatar/scene/CameraAnimationGraph;Ljava/lang/String;FZILjava/lang/Object;)V
+
+    invoke-static {v2}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_10
+
+    iget-object v4, v10, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
+
+    new-instance v19, Lcom/faceunity/core/entity/FUAnimationBundleData;
+
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    const/16 v29, 0x1fe
+
+    const/16 v30, 0x0
 
     const/16 v21, 0x0
 
     const/16 v22, 0x0
-
-    move-object/from16 v19, v3
-
-    invoke-static/range {v19 .. v24}, Lcom/faceunity/core/avatar/scene/CameraAnimationGraph;->setAnimationGraphParam$default(Lcom/faceunity/core/avatar/scene/CameraAnimationGraph;Ljava/lang/String;FZILjava/lang/Object;)V
-
-    invoke-static {v2}, Lcom/faceunity/toolbox/utils/FUVerifyUtils;->isNotBlank(Ljava/lang/CharSequence;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_10
-
-    iget-object v3, v11, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
-
-    new-instance v4, Lcom/faceunity/core/entity/FUAnimationBundleData;
-
-    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
-
-    const/16 v31, 0x1fe
-
-    const/16 v32, 0x0
 
     const/16 v23, 0x0
 
@@ -1665,445 +1639,1082 @@
 
     const/16 v28, 0x0
 
-    const/16 v29, 0x0
+    move-object/from16 v20, v2
 
-    const/16 v30, 0x0
+    invoke-direct/range {v19 .. v30}, Lcom/faceunity/core/entity/FUAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    move-object/from16 v21, v4
+    move-object/from16 v2, v19
 
-    move-object/from16 v22, v2
-
-    invoke-direct/range {v21 .. v32}, Lcom/faceunity/core/entity/FUAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    const/4 v2, 0x0
-
-    invoke-static {v3, v4, v2, v6, v8}, Lcom/faceunity/core/avatar/avatar/Animation;->playAnimation$default(Lcom/faceunity/core/avatar/avatar/Animation;Lcom/faceunity/core/entity/FUAnimationBundleData;ZILjava/lang/Object;)V
+    invoke-static {v4, v2, v5, v3, v7}, Lcom/faceunity/core/avatar/avatar/Animation;->playAnimation$default(Lcom/faceunity/core/avatar/avatar/Animation;Lcom/faceunity/core/entity/FUAnimationBundleData;ZILjava/lang/Object;)V
 
     :cond_10
-    const/4 v14, 0x6
+    const/16 v21, 0x6
 
-    const/4 v2, 0x0
+    const/16 v22, 0x0
 
-    const/4 v12, 0x0
+    const/16 v19, 0x0
 
-    const/4 v13, 0x0
+    const/16 v20, 0x0
 
-    move-object v10, v15
+    move-object/from16 v18, v10
 
-    move-object v3, v15
+    move-object/from16 v17, v12
 
-    move-object v15, v2
+    invoke-static/range {v17 .. v22}, Lcom/faceunity/core/avatar/model/Scene;->addAvatar$default(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/listener/OnExecuteListener;ZILjava/lang/Object;)V
 
-    invoke-static/range {v10 .. v15}, Lcom/faceunity/core/avatar/model/Scene;->addAvatar$default(Lcom/faceunity/core/avatar/model/Scene;Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/listener/OnExecuteListener;ZILjava/lang/Object;)V
+    move-object/from16 v2, v17
 
-    iput-object v3, v1, Lqe/l;->n:Lcom/faceunity/core/avatar/model/Scene;
+    iput-object v2, v1, Lse/n;->n:Lcom/faceunity/core/avatar/model/Scene;
 
-    iget-object v2, v1, Lqe/l;->c:LSd/a;
+    iget-object v2, v1, Lse/n;->c:LUd/a;
 
-    const-string v3, "mDataAnalyzeHelper"
+    const-string v4, "mDataAnalyzeHelper"
 
     if-eqz v2, :cond_1e
 
-    sget-object v4, Lqe/l;->z:Lcom/faceunity/core/avatar/model/Avatar;
+    sget-object v9, Lse/n;->z:Lcom/faceunity/core/avatar/model/Avatar;
 
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v9}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v2, v4}, LSd/a;->a(Lcom/faceunity/core/avatar/model/Avatar;)V
+    invoke-virtual {v2, v9}, LUd/a;->a(Lcom/faceunity/core/avatar/model/Avatar;)V
 
-    iget-object v2, v1, Lqe/l;->b:LSd/b;
+    iget-object v2, v1, Lse/n;->b:LUd/b;
 
     if-eqz v2, :cond_1d
 
-    iget-object v2, v2, LSd/b;->c:Ljava/util/ArrayList;
+    iget-object v2, v2, LUd/b;->c:Ljava/util/ArrayList;
 
-    iget-object v4, v1, Lqe/l;->a:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;
+    iget-object v9, v1, Lse/n;->a:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;
 
     invoke-virtual {v2}, Ljava/util/ArrayList;->isEmpty()Z
 
-    move-result v5
-
-    if-nez v5, :cond_15
-
-    iget-object v5, v4, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->l:Landroid/widget/LinearLayout;
-
-    const/4 v10, 0x0
-
-    invoke-virtual {v5, v10}, Landroid/view/View;->setVisibility(I)V
-
-    const/4 v5, 0x0
-
-    :goto_a
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
-
     move-result v10
 
-    if-ge v5, v10, :cond_14
+    if-nez v10, :cond_15
 
-    new-instance v15, Landroid/widget/ImageView;
+    iget-object v10, v9, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->l:Landroid/widget/LinearLayout;
 
-    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    invoke-virtual {v10, v5}, Landroid/view/View;->setVisibility(I)V
 
-    move-result-object v10
+    move v10, v5
 
-    invoke-direct {v15, v10}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
-
-    new-instance v10, Landroid/view/ViewGroup$LayoutParams;
-
-    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v11
-
-    const v12, 0x7f070495
-
-    invoke-virtual {v11, v12}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    :goto_7
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
 
     move-result v11
 
-    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    if-ge v10, v11, :cond_14
+
+    new-instance v11, Landroid/widget/ImageView;
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v12
+
+    invoke-direct {v11, v12}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
+
+    new-instance v12, Landroid/view/ViewGroup$LayoutParams;
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v13
 
-    invoke-virtual {v13, v12}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    const v14, 0x7f070495
+
+    invoke-virtual {v13, v14}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+
+    move-result v13
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v15
+
+    invoke-virtual {v15, v14}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+
+    move-result v14
+
+    invoke-direct {v12, v13, v14}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
+
+    invoke-virtual {v11, v12}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    invoke-virtual {v2, v10}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, LPd/c;
+
+    iget v13, v9, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->m:I
+
+    if-ne v10, v13, :cond_11
+
+    iget-object v13, v12, LPd/c;->d:Ljava/lang/String;
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
+
+    move-result-object v14
+
+    invoke-static {v14, v13}, Lcom/faceunity/toolbox/media/FUMediaUtils;->loadBitmap(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
+
+    move-result-object v13
+
+    if-eqz v13, :cond_12
+
+    invoke-virtual {v11, v13}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+
+    goto :goto_8
+
+    :cond_11
+    iget-object v13, v12, LPd/c;->c:Ljava/lang/String;
+
+    invoke-virtual {v9}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
+
+    move-result-object v14
+
+    invoke-static {v14, v13}, Lcom/faceunity/toolbox/media/FUMediaUtils;->loadBitmap(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
+
+    move-result-object v13
+
+    if-eqz v13, :cond_12
+
+    invoke-virtual {v11, v13}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+
+    :cond_12
+    :goto_8
+    new-instance v13, Lve/a;
+
+    invoke-direct {v13, v9, v10, v2, v12}, Lve/a;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;ILjava/util/ArrayList;LPd/c;)V
+
+    invoke-virtual {v11, v13}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+
+    iget-object v12, v12, LPd/c;->a:Ljava/lang/String;
+
+    const-string v13, "head"
+
+    invoke-virtual {v12, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v12
 
-    invoke-direct {v10, v11, v12}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
+    if-eqz v12, :cond_13
 
-    invoke-virtual {v15, v10}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    const v12, 0x7f14026d
 
-    invoke-virtual {v2, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    :goto_9
+    invoke-virtual {v9, v12}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v12
 
-    move-object v14, v10
-
-    check-cast v14, LNd/c;
-
-    iget v10, v4, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->m:I
-
-    if-ne v5, v10, :cond_11
-
-    iget-object v10, v14, LNd/c;->d:Ljava/lang/String;
-
-    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
-
-    move-result-object v11
-
-    invoke-static {v11, v10}, Lcom/faceunity/toolbox/media/FUMediaUtils;->loadBitmap(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
-
-    move-result-object v10
-
-    if-eqz v10, :cond_12
-
-    invoke-virtual {v15, v10}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
-
-    goto :goto_b
-
-    :cond_11
-    iget-object v10, v14, LNd/c;->c:Ljava/lang/String;
-
-    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
-
-    move-result-object v11
-
-    invoke-static {v11, v10}, Lcom/faceunity/toolbox/media/FUMediaUtils;->loadBitmap(Landroid/content/Context;Ljava/lang/String;)Landroid/graphics/Bitmap;
-
-    move-result-object v10
-
-    if-eqz v10, :cond_12
-
-    invoke-virtual {v15, v10}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
-
-    :cond_12
-    :goto_b
-    new-instance v13, LF2/c;
-
-    const/16 v19, 0x1
-
-    move-object v10, v13
-
-    move-object v11, v4
-
-    move v12, v5
-
-    move-object v6, v13
-
-    move-object v13, v2
-
-    move-object/from16 p1, v14
-
-    move-object v8, v15
-
-    move/from16 v15, v19
-
-    invoke-direct/range {v10 .. v15}, LF2/c;-><init>(Ljava/lang/Object;ILjava/lang/Object;Ljava/lang/Object;I)V
-
-    invoke-virtual {v8, v6}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    move-object/from16 v10, p1
-
-    iget-object v6, v10, LNd/c;->a:Ljava/lang/String;
-
-    const-string v10, "head"
-
-    invoke-virtual {v6, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_13
-
-    const v6, 0x7f140267
-
-    :goto_c
-    invoke-virtual {v4, v6}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    move-result-object v6
-
-    goto :goto_d
+    goto :goto_a
 
     :cond_13
-    const v6, 0x7f14026c
+    const v12, 0x7f140272
 
-    goto :goto_c
+    goto :goto_9
 
-    :goto_d
-    invoke-virtual {v8, v6}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+    :goto_a
+    invoke-virtual {v11, v12}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    iget-object v6, v4, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->l:Landroid/widget/LinearLayout;
+    iget-object v12, v9, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->l:Landroid/widget/LinearLayout;
 
-    invoke-virtual {v6, v8}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    invoke-virtual {v12, v11}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    const/4 v6, 0x1
+    const/16 v16, 0x1
 
-    add-int/2addr v5, v6
+    add-int/lit8 v10, v10, 0x1
 
-    const/4 v6, 0x2
-
-    const/4 v8, 0x0
-
-    goto/16 :goto_a
+    goto :goto_7
 
     :cond_14
-    iget-object v4, v4, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
-
-    const/4 v5, 0x0
+    iget-object v9, v9, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
 
     invoke-virtual {v2, v5}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v2
 
-    check-cast v2, LNd/c;
+    check-cast v2, LPd/c;
 
-    invoke-virtual {v4, v2}, Lqe/l;->a(LNd/c;)V
+    invoke-virtual {v9, v2}, Lse/n;->a(LPd/c;)V
 
     :cond_15
-    iget-object v2, v1, Lqe/l;->b:LSd/b;
+    iget-object v2, v1, Lse/n;->b:LUd/b;
 
     if-eqz v2, :cond_1c
 
-    iget-object v2, v2, LSd/b;->k:Lorg/json/JSONObject;
+    iget-object v2, v2, LUd/b;->k:Lorg/json/JSONObject;
 
-    sget-object v4, LLd/a;->a:Ljava/lang/String;
+    sget-object v9, LNd/a;->a:Ljava/lang/String;
 
-    const-string v4, "animation_engine"
+    const-string v9, "animation_engine"
 
-    invoke-virtual {v2, v4}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+    invoke-virtual {v2, v9}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
     move-result v2
 
     if-eqz v2, :cond_1b
 
-    iget-object v2, v1, Lqe/l;->c:LSd/a;
+    iget-object v2, v1, Lse/n;->c:LUd/a;
 
     if-eqz v2, :cond_1a
 
-    iget-object v2, v1, Lqe/l;->n:Lcom/faceunity/core/avatar/model/Scene;
+    iget-object v2, v1, Lse/n;->n:Lcom/faceunity/core/avatar/model/Scene;
 
     if-eqz v2, :cond_19
 
-    invoke-static {v2}, LSd/a;->b(Lcom/faceunity/core/avatar/model/Scene;)Lcom/faceunity/core/avatar/model/Avatar;
+    invoke-static {v2}, LUd/a;->b(Lcom/faceunity/core/avatar/model/Scene;)Lcom/faceunity/core/avatar/model/Avatar;
 
     move-result-object v2
 
     if-eqz v2, :cond_1b
 
-    iget-object v3, v1, Lqe/l;->b:LSd/b;
+    iget-object v4, v1, Lse/n;->b:LUd/b;
 
-    if-eqz v3, :cond_18
+    if-eqz v4, :cond_18
 
-    invoke-virtual {v3}, LSd/b;->d()Ljava/util/ArrayList;
-
-    move-result-object v3
-
-    iget-object v4, v1, Lqe/l;->b:LSd/b;
-
-    if-eqz v4, :cond_17
-
-    invoke-virtual {v4}, LSd/b;->e()Ljava/util/HashMap;
+    invoke-virtual {v4}, LUd/b;->d()Ljava/util/ArrayList;
 
     move-result-object v4
 
-    iget-object v5, v1, Lqe/l;->b:LSd/b;
+    iget-object v9, v1, Lse/n;->b:LUd/b;
 
-    if-eqz v5, :cond_16
+    if-eqz v9, :cond_17
 
-    invoke-virtual {v5}, LSd/b;->f()Ljava/util/ArrayList;
+    invoke-virtual {v9}, LUd/b;->e()Ljava/util/HashMap;
 
-    move-result-object v5
+    move-result-object v9
 
-    new-instance v6, LMd/f;
+    iget-object v10, v1, Lse/n;->b:LUd/b;
 
-    invoke-direct {v6, v2}, LMd/f;-><init>(Lcom/faceunity/core/avatar/model/Avatar;)V
+    if-eqz v10, :cond_16
 
-    invoke-virtual {v6, v3, v4, v5}, LMd/f;->a(Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/ArrayList;)V
+    invoke-virtual {v10}, LUd/b;->f()Ljava/util/ArrayList;
 
-    iput-object v6, v1, Lqe/l;->t:LMd/f;
+    move-result-object v6
 
-    invoke-virtual {v3}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    new-instance v10, LOd/e;
+
+    invoke-direct {v10, v2}, LOd/e;-><init>(Lcom/faceunity/core/avatar/model/Avatar;)V
+
+    invoke-virtual {v10, v4, v9, v6}, LOd/e;->a(Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/ArrayList;)V
+
+    iput-object v10, v1, Lse/n;->t:LOd/e;
+
+    invoke-virtual {v4}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
-    :goto_e
+    :goto_b
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v3
+    move-result v4
 
-    if-eqz v3, :cond_1b
+    if-eqz v4, :cond_1b
 
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v4
 
-    check-cast v3, Lcom/faceunity/core/entity/FUAnimationBundleData;
+    check-cast v4, Lcom/faceunity/core/entity/FUAnimationBundleData;
 
-    iget-object v4, v2, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
+    iget-object v6, v2, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
 
-    const/4 v5, 0x0
+    invoke-static {v6, v4, v5, v3, v7}, Lcom/faceunity/core/avatar/avatar/Animation;->addAnimation$default(Lcom/faceunity/core/avatar/avatar/Animation;Lcom/faceunity/core/entity/FUAnimationBundleData;ZILjava/lang/Object;)V
 
-    const/4 v6, 0x0
-
-    const/4 v7, 0x2
-
-    invoke-static {v4, v3, v5, v7, v6}, Lcom/faceunity/core/avatar/avatar/Animation;->addAnimation$default(Lcom/faceunity/core/avatar/avatar/Animation;Lcom/faceunity/core/entity/FUAnimationBundleData;ZILjava/lang/Object;)V
-
-    goto :goto_e
+    goto :goto_b
 
     :cond_16
-    const/4 v6, 0x0
+    invoke-static {v6}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v6
+    throw v7
 
     :cond_17
-    const/4 v6, 0x0
+    invoke-static {v6}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v6
+    throw v7
 
     :cond_18
-    const/4 v6, 0x0
+    invoke-static {v6}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v6
+    throw v7
 
     :cond_19
-    const/4 v6, 0x0
-
     const-string v0, "mPreviewScene"
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    throw v6
+    throw v7
 
     :cond_1a
-    const/4 v6, 0x0
+    invoke-static {v4}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    invoke-static {v3}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v6
+    throw v7
 
     :cond_1b
-    new-instance v1, LD9/e;
+    new-instance v1, LE9/e;
 
-    const/4 v2, 0x7
+    const/16 v2, 0x8
 
-    invoke-direct {v1, v2}, LD9/e;-><init>(I)V
+    invoke-direct {v1, v2}, LE9/e;-><init>(I)V
 
-    invoke-static {v9, v1}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v8, v1}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;LCf/a;)V
 
     iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->c:Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/ScaleGLTextureView;
 
-    new-instance v2, Lte/c;
+    new-instance v2, Lve/d;
 
-    invoke-direct {v2, v0}, Lte/c;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
+    invoke-direct {v2, v0}, Lve/d;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
 
     invoke-virtual {v1, v2}, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/ScaleGLTextureView;->setOnTouchListener(Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/ScaleGLTextureView$a;)V
 
     return-void
 
     :cond_1c
-    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-static {v6}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v7
+
+    :cond_1d
+    invoke-static {v6}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v7
+
+    :cond_1e
+    invoke-static {v4}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v7
+
+    :cond_1f
+    const-string v0, "mSceneRepo"
+
+    invoke-static {v0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v7
+
+    :cond_20
+    invoke-static {v6}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v7
+
+    :cond_21
+    invoke-static {v6}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v7
+
+    :cond_22
+    invoke-static {v8}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v7
+
+    :cond_23
+    invoke-static {v8}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v7
+.end method
+
+.method public final onBackEvent(I)Z
+    .locals 2
+
+    iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->s:Lid/s;
+
+    invoke-virtual {v0}, Lid/s;->d()Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-ne p1, v0, :cond_1
+
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->se()V
+
+    return v0
+
+    :cond_1
+    return v1
+.end method
+
+.method public final onClick(Landroid/view/View;)V
+    .locals 22
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "NonConstantResourceId"
+        }
+    .end annotation
+
+    move-object/from16 v0, p0
+
+    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getId()I
+
+    move-result v1
+
+    const-string v2, "KIT_EditorViewModel"
+
+    const-string v3, "mDataAnalyzeHelper"
+
+    const-string v4, "mPreviewScene"
+
+    const/4 v5, 0x2
+
+    const/4 v6, 0x1
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    sparse-switch v1, :sswitch_data_0
+
+    return-void
+
+    :sswitch_0
+    iget-object v1, v0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v9, "onClick: tv_back"
+
+    invoke-static {v1, v9}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->u:I
+
+    if-ne v1, v5, :cond_8
+
+    iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v9, Lse/n;->A:Lcom/faceunity/core/avatar/model/Avatar;
+
+    if-eqz v9, :cond_0
+
+    invoke-virtual {v9}, Lcom/faceunity/core/avatar/model/Avatar;->clone()Lcom/faceunity/core/avatar/model/Avatar;
+
+    move-result-object v9
+
+    goto :goto_0
+
+    :cond_0
+    move-object v9, v8
+
+    :goto_0
+    sput-object v9, Lse/n;->z:Lcom/faceunity/core/avatar/model/Avatar;
+
+    if-eqz v9, :cond_1
+
+    iget-object v9, v9, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
+
+    if-eqz v9, :cond_1
+
+    new-instance v10, Lcom/faceunity/core/entity/FUAnimationBundleData;
+
+    const/16 v20, 0x1f6
+
+    const/16 v21, 0x0
+
+    const-string v11, "pta/animation/ani_xiaomi_huxi.bundle"
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    const/4 v14, 0x1
+
+    const/4 v15, 0x0
+
+    const/16 v16, 0x0
+
+    const/16 v17, 0x0
+
+    const/16 v18, 0x0
+
+    const/16 v19, 0x0
+
+    invoke-direct/range {v10 .. v21}, Lcom/faceunity/core/entity/FUAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    invoke-static {v9, v10, v7, v5, v8}, Lcom/faceunity/core/avatar/avatar/Animation;->playAnimation$default(Lcom/faceunity/core/avatar/avatar/Animation;Lcom/faceunity/core/entity/FUAnimationBundleData;ZILjava/lang/Object;)V
+
+    :cond_1
+    iget-object v5, v1, Lse/n;->n:Lcom/faceunity/core/avatar/model/Scene;
+
+    if-eqz v5, :cond_7
+
+    invoke-virtual {v5}, Lcom/faceunity/core/avatar/model/Scene;->getAvatars()Ljava/util/ArrayList;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lcom/faceunity/core/avatar/model/Avatar;
+
+    iget-object v5, v5, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
+
+    invoke-virtual {v5, v7}, Lcom/faceunity/core/avatar/avatar/Animation;->resetCurrentAnimation(Z)V
+
+    iget-object v5, v1, Lse/n;->o:Lcom/faceunity/core/avatar/model/Scene;
+
+    if-eqz v5, :cond_6
+
+    invoke-virtual {v5}, Lcom/faceunity/core/avatar/model/Scene;->getAvatars()Ljava/util/ArrayList;
+
+    move-result-object v9
+
+    invoke-virtual {v9, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v9
+
+    check-cast v9, Lcom/faceunity/core/avatar/model/Avatar;
+
+    sget-object v10, Lse/n;->z:Lcom/faceunity/core/avatar/model/Avatar;
+
+    if-eqz v10, :cond_2
+
+    invoke-virtual {v10}, Lcom/faceunity/core/avatar/model/Avatar;->clone()Lcom/faceunity/core/avatar/model/Avatar;
+
+    move-result-object v10
+
+    goto :goto_1
+
+    :cond_2
+    move-object v10, v8
+
+    :goto_1
+    invoke-virtual {v5, v9, v10, v8, v7}, Lcom/faceunity/core/avatar/model/Scene;->replaceAvatar(Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/listener/OnExecuteListener;Z)V
+
+    iget-object v5, v1, Lse/n;->n:Lcom/faceunity/core/avatar/model/Scene;
+
+    if-eqz v5, :cond_5
+
+    invoke-virtual {v5}, Lcom/faceunity/core/avatar/model/Scene;->getAvatars()Ljava/util/ArrayList;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Lcom/faceunity/core/avatar/model/Avatar;
+
+    sget-object v9, Lse/n;->z:Lcom/faceunity/core/avatar/model/Avatar;
+
+    new-instance v10, LK/a;
+
+    invoke-direct {v10, v1}, LK/a;-><init>(Ljava/lang/Object;)V
+
+    invoke-virtual {v5, v4, v9, v10, v7}, Lcom/faceunity/core/avatar/model/Scene;->replaceAvatar(Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/listener/OnExecuteListener;Z)V
+
+    iget-object v4, v1, Lse/n;->c:LUd/a;
+
+    if-eqz v4, :cond_4
+
+    sget-object v3, Lse/n;->z:Lcom/faceunity/core/avatar/model/Avatar;
+
+    invoke-static {v3}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    invoke-virtual {v4, v3}, LUd/a;->a(Lcom/faceunity/core/avatar/model/Avatar;)V
+
+    iget-object v3, v1, Lse/n;->u:LPd/d;
+
+    if-eqz v3, :cond_3
+
+    iget-object v3, v3, LPd/d;->a:Ljava/lang/String;
+
+    new-instance v4, Lse/a;
+
+    invoke-direct {v4, v3, v8}, Lse/a;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-static {v2, v4}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;LCf/a;)V
+
+    sget-object v2, LNd/a;->h:LNd/a$b;
+
+    invoke-virtual {v2, v3}, LNd/a$b;->contains(Ljava/lang/Object;)Z
+
+    iget-object v2, v1, Lse/n;->v:Ljava/util/HashMap;
+
+    const-string v4, ""
+
+    invoke-virtual {v2, v3, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_3
+    iget-object v2, v1, Lse/n;->h:Ljava/util/ArrayList;
+
+    iget-object v1, v1, Lse/n;->a:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;
+
+    invoke-virtual {v1, v2}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->yd(Ljava/util/ArrayList;)V
+
+    iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->n:Landroid/widget/TextView;
+
+    const v2, 0x7f140a1e
+
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(I)V
+
+    iput v6, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->u:I
+
+    iput-boolean v7, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->t:Z
+
+    return-void
+
+    :cond_4
+    invoke-static {v3}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v8
+
+    :cond_5
+    invoke-static {v4}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v8
+
+    :cond_6
+    const-string v0, "mDynamicScene"
+
+    invoke-static {v0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v8
+
+    :cond_7
+    invoke-static {v4}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v8
+
+    :cond_8
+    invoke-virtual {v0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->se()V
+
+    return-void
+
+    :sswitch_1
+    iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Z:Landroid/widget/Button;
+
+    invoke-virtual {v1, v7}, Landroid/view/View;->setClickable(Z)V
+
+    iget-object v0, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v1, LM4/k;
+
+    const/4 v3, 0x7
+
+    invoke-direct {v1, v3}, LM4/k;-><init>(I)V
+
+    invoke-static {v2, v1}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;LCf/a;)V
+
+    iput-boolean v6, v0, Lse/n;->s:Z
+
+    return-void
+
+    :sswitch_2
+    iput-boolean v6, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->H:Z
+
+    iget-object v0, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LTd/a;
+
+    invoke-virtual {v0}, LTd/a;->pauseRender()V
+
+    return-void
+
+    :sswitch_3
+    const/4 v1, 0x3
+
+    iput v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->u:I
+
+    iput-boolean v6, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Q:Z
+
+    iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
+
+    iget-object v2, v1, Lse/n;->n:Lcom/faceunity/core/avatar/model/Scene;
+
+    if-eqz v2, :cond_b
+
+    iget-object v2, v2, Lcom/faceunity/core/avatar/model/Scene;->cameraAnimation:Lcom/faceunity/core/avatar/scene/CameraAnimation;
+
+    new-instance v9, Lcom/faceunity/core/entity/FUAnimationBundleData;
+
+    const/16 v17, 0x0
+
+    const/16 v18, 0x0
+
+    const-string v10, "pta/camera/adult/cam_huanxing.bundle"
+
+    const/4 v11, 0x0
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    const/4 v14, 0x0
+
+    const/4 v15, 0x0
+
+    const/16 v16, 0x0
+
+    const/16 v19, 0x1fe
+
+    const/16 v20, 0x0
+
+    invoke-direct/range {v9 .. v20}, Lcom/faceunity/core/entity/FUAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+
+    invoke-static {v2, v9, v7, v5, v8}, Lcom/faceunity/core/avatar/scene/CameraAnimation;->setAnimation$default(Lcom/faceunity/core/avatar/scene/CameraAnimation;Lcom/faceunity/core/entity/FUAnimationBundleData;ZILjava/lang/Object;)V
+
+    iget-object v2, v1, Lse/n;->c:LUd/a;
+
+    if-eqz v2, :cond_a
+
+    iget-object v1, v1, Lse/n;->n:Lcom/faceunity/core/avatar/model/Scene;
+
+    if-eqz v1, :cond_9
+
+    invoke-static {v1}, LUd/a;->b(Lcom/faceunity/core/avatar/model/Scene;)Lcom/faceunity/core/avatar/model/Avatar;
+
+    move-result-object v1
+
+    sget-object v2, LWd/c;->h:LWd/c;
+
+    iput-object v1, v2, LWd/c;->d:Lcom/faceunity/core/avatar/model/Avatar;
+
+    iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LTd/a;
+
+    invoke-virtual {v1}, LTd/a;->pauseRender()V
+
+    new-instance v1, LAc/d0;
+
+    const/16 v2, 0x13
+
+    invoke-direct {v1, v2}, LAc/d0;-><init>(I)V
+
+    invoke-static {v1}, Lio/reactivex/Single;->create(Lio/reactivex/SingleOnSubscribe;)Lio/reactivex/Single;
+
+    move-result-object v1
+
+    invoke-static {}, Lio/reactivex/schedulers/Schedulers;->io()Lio/reactivex/Scheduler;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Lio/reactivex/Single;->subscribeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Single;
+
+    move-result-object v1
+
+    sget-object v2, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
+
+    invoke-virtual {v1, v2}, Lio/reactivex/Single;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Single;
+
+    move-result-object v1
+
+    new-instance v2, LC/Q1;
+
+    const/4 v3, 0x7
+
+    invoke-direct {v2, v0, v3}, LC/Q1;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v1, v2}, Lio/reactivex/Single;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
+
+    move-result-object v1
+
+    iget-object v0, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->h:Lio/reactivex/disposables/CompositeDisposable;
+
+    invoke-virtual {v0, v1}, Lio/reactivex/disposables/CompositeDisposable;->add(Lio/reactivex/disposables/Disposable;)Z
+
+    return-void
+
+    :cond_9
+    invoke-static {v4}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v8
+
+    :cond_a
+    invoke-static {v3}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v8
+
+    :cond_b
+    invoke-static {v4}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v8
+
+    :sswitch_data_0
+    .sparse-switch
+        0x7f0b0116 -> :sswitch_3
+        0x7f0b0118 -> :sswitch_2
+        0x7f0b011b -> :sswitch_1
+        0x7f0b091e -> :sswitch_0
+    .end sparse-switch
+.end method
+
+.method public final onDestroy()V
+    .locals 4
+
+    iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LTd/a;
+
+    invoke-virtual {v0}, LTd/a;->release()V
 
     const/4 v0, 0x0
 
-    throw v0
+    iput-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LTd/a;
 
-    :cond_1d
-    move-object v0, v8
+    iget-object v1, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
 
-    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    throw v0
+    new-instance v2, LM4/n;
 
-    :cond_1e
-    move-object v0, v8
+    const/16 v3, 0x9
 
-    invoke-static {v3}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-direct {v2, v3}, LM4/n;-><init>(I)V
 
-    throw v0
+    const-string v3, "KIT_EditorViewModel"
 
-    :cond_1f
-    move-object v0, v8
+    invoke-static {v3, v2}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;LCf/a;)V
 
-    const-string v1, "mSceneRepo"
+    sput-object v0, Lse/n;->z:Lcom/faceunity/core/avatar/model/Avatar;
 
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    iput-object v0, v1, Lse/n;->j:LAc/e;
 
-    throw v0
+    iput-object v0, v1, Lse/n;->m:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$b;
 
-    :cond_20
-    move-object v0, v8
+    iget-object v2, v1, Lse/n;->i:LRd/d;
 
-    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    if-eqz v2, :cond_0
 
-    throw v0
+    iget-object v2, v2, LRd/d;->d:Lio/reactivex/disposables/CompositeDisposable;
 
-    :cond_21
-    move-object v0, v8
+    invoke-virtual {v2}, Lio/reactivex/disposables/CompositeDisposable;->clear()V
 
-    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    :cond_0
+    iget-object v2, v1, Lse/n;->l:LSd/e;
 
-    throw v0
+    if-eqz v2, :cond_1
 
-    :cond_22
-    move-object v0, v8
+    invoke-virtual {v2}, LSd/e;->a()V
 
-    invoke-static {v9}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    :cond_1
+    iput-object v0, v1, Lse/n;->l:LSd/e;
 
-    throw v0
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onDestroy()V
 
-    :cond_23
-    move-object v0, v8
+    iget-boolean p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->C:Z
 
-    invoke-static {v9}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    if-nez p0, :cond_2
 
-    throw v0
+    invoke-static {}, Lnd/b;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, Lp5/a;
+
+    const/4 v1, 0x4
+
+    invoke-direct {v0, v1}, Lp5/a;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :cond_2
+    return-void
 .end method
 
-.method public final me(Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/BaseViewHolder;LNd/b;)V
+.method public final onHiddenChanged(Z)V
+    .locals 0
+
+    invoke-super {p0, p1}, Landroidx/fragment/app/Fragment;->onHiddenChanged(Z)V
+
+    if-eqz p1, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LTd/a;
+
+    invoke-virtual {p0}, LTd/a;->pauseRender()V
+
+    return-void
+
+    :cond_0
+    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LTd/a;
+
+    invoke-virtual {p0}, LTd/a;->resumeRender()V
+
+    return-void
+.end method
+
+.method public final onPause()V
+    .locals 1
+
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onPause()V
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->p:Z
+
+    iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->s:Lid/s;
+
+    invoke-virtual {v0}, Lid/s;->d()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LTd/a;
+
+    invoke-virtual {p0}, LTd/a;->pauseRender()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final onResume()V
+    .locals 4
+
+    invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->onResume()V
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->p:Z
+
+    iget-object v1, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->s:Lid/s;
+
+    invoke-virtual {v1}, Lid/s;->d()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    iget-object v1, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LTd/a;
+
+    invoke-virtual {v1}, LTd/a;->resumeRender()V
+
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Aa()V
+
+    :cond_0
+    iget-boolean v1, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->q:Z
+
+    if-eqz v1, :cond_1
+
+    iput-boolean v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->q:Z
+
+    return-void
+
+    :cond_1
+    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v0, LI7/a;
+
+    const/4 v1, 0x6
+
+    invoke-direct {v0, v1}, LI7/a;-><init>(I)V
+
+    const-string v1, "KIT_EditorViewModel"
+
+    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;LCf/a;)V
+
+    iget-object v0, p0, Lse/n;->u:LPd/d;
+
+    if-eqz v0, :cond_2
+
+    new-instance v2, Lse/b;
+
+    const/4 v3, 0x1
+
+    invoke-direct {v2, v3, v0}, Lse/b;-><init>(ILPd/d;)V
+
+    invoke-static {v1, v2}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;LCf/a;)V
+
+    sget-object v2, LNd/a;->h:LNd/a$b;
+
+    iget-object v3, v0, LPd/d;->a:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, LNd/a$b;->contains(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    new-instance v2, LT/g;
+
+    const/4 v3, 0x1
+
+    invoke-direct {v2, v0, v3}, LT/g;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {v1, v2}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;LCf/a;)V
+
+    iget-object v1, p0, Lse/n;->k:Lnf/l;
+
+    invoke-virtual {v1}, Lnf/l;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/faceunity/toolbox/async/FUSerialScheduler;
+
+    new-instance v2, LC/V0;
+
+    const/16 v3, 0xa
+
+    invoke-direct {v2, v3, p0, v0}, LC/V0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-virtual {v1, v2}, Lcom/faceunity/toolbox/async/FUSerialScheduler;->execute(Ljava/lang/Runnable;)V
+
+    :cond_2
+    return-void
+.end method
+
+.method public final onStop()V
+    .locals 0
+
+    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStop()V
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->h:Lio/reactivex/disposables/CompositeDisposable;
+
+    invoke-virtual {p0}, Lio/reactivex/disposables/CompositeDisposable;->clear()V
+
+    return-void
+.end method
+
+.method public final pendingShow()V
+    .locals 1
+
+    invoke-super {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->pendingShow()V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LTd/a;
+
+    if-eqz p0, :cond_0
+
+    invoke-virtual {p0}, LTd/a;->resumeRender()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final provideAnimateElement(ILjava/util/List;I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I",
+            "Ljava/util/List<",
+            "Lio/reactivex/Completable;",
+            ">;I)V"
+        }
+    .end annotation
+
+    invoke-super {p0, p1, p2, p3}, Lcom/android/camera/fragment/BaseFragment;->provideAnimateElement(ILjava/util/List;I)V
+
+    const/4 p1, 0x4
+
+    if-ne p3, p1, :cond_0
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->C:Z
+
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Rd()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final qe(Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/BaseViewHolder;LPd/b;)V
     .locals 1
 
     const v0, 0x7f0b0451
@@ -2124,7 +2735,7 @@
 
     move-result-object p0
 
-    sget-object v0, LNd/b;->b:LNd/b;
+    sget-object v0, LPd/b;->b:LPd/b;
 
     if-ne p2, v0, :cond_0
 
@@ -2134,7 +2745,7 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 p0, 0x8
@@ -2143,11 +2754,26 @@
 
     invoke-virtual {p1}, Landroid/view/View;->clearAnimation()V
 
-    :goto_0
     return-void
 .end method
 
-.method public final oe()V
+.method public final register(LU3/f;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
+
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
+
+    const-class v0, Lte/a;
+
+    check-cast p1, LU3/g;
+
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
+
+    return-void
+.end method
+
+.method public final se()V
     .locals 4
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
@@ -2197,17 +2823,17 @@
     goto :goto_0
 
     :cond_2
-    const v1, 0x7f1408ff
+    const v1, 0x7f1409cb
 
     goto :goto_0
 
     :cond_3
-    const v1, 0x7f140900
+    const v1, 0x7f1409cc
 
     goto :goto_0
 
     :cond_4
-    const v1, 0x7f140902
+    const v1, 0x7f1409ce
 
     :goto_0
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
@@ -2218,19 +2844,19 @@
 
     invoke-virtual {v0, v2}, Lmiuix/appcompat/app/AlertDialog$a;->f(Z)V
 
-    new-instance v1, Lte/h;
+    new-instance v1, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$d;
 
-    invoke-direct {v1, p0}, Lte/h;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
+    invoke-direct {v1, p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$d;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
 
-    const v2, 0x7f1408e2
+    const v2, 0x7f1409ae
 
     invoke-virtual {v0, v2, v1}, Lmiuix/appcompat/app/AlertDialog$a;->D(ILandroid/content/DialogInterface$OnClickListener;)V
 
-    new-instance v1, Lte/g;
+    new-instance v1, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$c;
 
-    invoke-direct {v1, p0}, Lte/g;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
+    invoke-direct {v1, p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$c;-><init>(Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;)V
 
-    const v2, 0x7f1408bf
+    const v2, 0x7f14098b
 
     invoke-virtual {v0, v2, v1}, Lmiuix/appcompat/app/AlertDialog$a;->u(ILandroid/content/DialogInterface$OnClickListener;)V
 
@@ -2243,773 +2869,23 @@
     return-void
 .end method
 
-.method public final onBackEvent(I)Z
-    .locals 2
-
-    iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->s:Lgd/s;
-
-    invoke-virtual {v0}, Lgd/s;->d()Z
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    if-nez v0, :cond_0
-
-    return v1
-
-    :cond_0
-    const/4 v0, 0x1
-
-    if-ne p1, v0, :cond_1
-
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->oe()V
-
-    return v0
-
-    :cond_1
-    return v1
-.end method
-
-.method public final onClick(Landroid/view/View;)V
-    .locals 23
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "NonConstantResourceId"
-        }
-    .end annotation
-
-    move-object/from16 v0, p0
-
-    invoke-virtual/range {p1 .. p1}, Landroid/view/View;->getId()I
-
-    move-result v1
-
-    const-string v2, "KIT_EditorViewModel"
-
-    const-string v3, "mDataAnalyzeHelper"
-
-    const-string v4, "mPreviewScene"
-
-    const/4 v5, 0x2
-
-    const/4 v7, 0x0
-
-    const/4 v8, 0x0
-
-    sparse-switch v1, :sswitch_data_0
-
-    goto/16 :goto_2
-
-    :sswitch_0
-    iget-object v1, v0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v9, "onClick: tv_back"
-
-    invoke-static {v1, v9}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    iget v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->u:I
-
-    if-ne v1, v5, :cond_8
-
-    iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
-
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    sget-object v9, Lqe/l;->A:Lcom/faceunity/core/avatar/model/Avatar;
-
-    if-eqz v9, :cond_0
-
-    invoke-virtual {v9}, Lcom/faceunity/core/avatar/model/Avatar;->clone()Lcom/faceunity/core/avatar/model/Avatar;
-
-    move-result-object v9
-
-    goto :goto_0
-
-    :cond_0
-    move-object v9, v8
-
-    :goto_0
-    sput-object v9, Lqe/l;->z:Lcom/faceunity/core/avatar/model/Avatar;
-
-    if-eqz v9, :cond_1
-
-    iget-object v9, v9, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
-
-    if-eqz v9, :cond_1
-
-    new-instance v15, Lcom/faceunity/core/entity/FUAnimationBundleData;
-
-    const/16 v20, 0x1f6
-
-    const/16 v21, 0x0
-
-    const-string v11, "pta/animation/ani_xiaomi_huxi.bundle"
-
-    const/4 v12, 0x0
-
-    const/4 v13, 0x0
-
-    const/4 v14, 0x1
-
-    const/16 v16, 0x0
-
-    const/16 v17, 0x0
-
-    const/16 v18, 0x0
-
-    const/16 v19, 0x0
-
-    const/16 v22, 0x0
-
-    move-object v10, v15
-
-    move-object v6, v15
-
-    move-object/from16 v15, v16
-
-    move/from16 v16, v17
-
-    move-object/from16 v17, v18
-
-    move-object/from16 v18, v19
-
-    move-object/from16 v19, v22
-
-    invoke-direct/range {v10 .. v21}, Lcom/faceunity/core/entity/FUAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    invoke-static {v9, v6, v7, v5, v8}, Lcom/faceunity/core/avatar/avatar/Animation;->playAnimation$default(Lcom/faceunity/core/avatar/avatar/Animation;Lcom/faceunity/core/entity/FUAnimationBundleData;ZILjava/lang/Object;)V
-
-    :cond_1
-    iget-object v5, v1, Lqe/l;->n:Lcom/faceunity/core/avatar/model/Scene;
-
-    if-eqz v5, :cond_7
-
-    invoke-virtual {v5}, Lcom/faceunity/core/avatar/model/Scene;->getAvatars()Ljava/util/ArrayList;
-
-    move-result-object v5
-
-    invoke-virtual {v5, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Lcom/faceunity/core/avatar/model/Avatar;
-
-    iget-object v5, v5, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
-
-    invoke-virtual {v5, v7}, Lcom/faceunity/core/avatar/avatar/Animation;->resetCurrentAnimation(Z)V
-
-    iget-object v5, v1, Lqe/l;->o:Lcom/faceunity/core/avatar/model/Scene;
-
-    if-eqz v5, :cond_6
-
-    invoke-virtual {v5}, Lcom/faceunity/core/avatar/model/Scene;->getAvatars()Ljava/util/ArrayList;
-
-    move-result-object v6
-
-    invoke-virtual {v6, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v6
-
-    check-cast v6, Lcom/faceunity/core/avatar/model/Avatar;
-
-    sget-object v9, Lqe/l;->z:Lcom/faceunity/core/avatar/model/Avatar;
-
-    if-eqz v9, :cond_2
-
-    invoke-virtual {v9}, Lcom/faceunity/core/avatar/model/Avatar;->clone()Lcom/faceunity/core/avatar/model/Avatar;
-
-    move-result-object v9
-
-    goto :goto_1
-
-    :cond_2
-    move-object v9, v8
-
-    :goto_1
-    invoke-virtual {v5, v6, v9, v8, v7}, Lcom/faceunity/core/avatar/model/Scene;->replaceAvatar(Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/listener/OnExecuteListener;Z)V
-
-    iget-object v5, v1, Lqe/l;->n:Lcom/faceunity/core/avatar/model/Scene;
-
-    if-eqz v5, :cond_5
-
-    invoke-virtual {v5}, Lcom/faceunity/core/avatar/model/Scene;->getAvatars()Ljava/util/ArrayList;
-
-    move-result-object v4
-
-    invoke-virtual {v4, v7}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Lcom/faceunity/core/avatar/model/Avatar;
-
-    sget-object v6, Lqe/l;->z:Lcom/faceunity/core/avatar/model/Avatar;
-
-    new-instance v9, LUf/d;
-
-    const/4 v10, 0x4
-
-    invoke-direct {v9, v1, v10}, LUf/d;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v5, v4, v6, v9, v7}, Lcom/faceunity/core/avatar/model/Scene;->replaceAvatar(Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/avatar/model/Avatar;Lcom/faceunity/core/listener/OnExecuteListener;Z)V
-
-    iget-object v4, v1, Lqe/l;->c:LSd/a;
-
-    if-eqz v4, :cond_4
-
-    sget-object v3, Lqe/l;->z:Lcom/faceunity/core/avatar/model/Avatar;
-
-    invoke-static {v3}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
-
-    invoke-virtual {v4, v3}, LSd/a;->a(Lcom/faceunity/core/avatar/model/Avatar;)V
-
-    iget-object v3, v1, Lqe/l;->u:LNd/d;
-
-    if-eqz v3, :cond_3
-
-    iget-object v3, v3, LNd/d;->a:Ljava/lang/String;
-
-    new-instance v4, Lqe/a;
-
-    invoke-direct {v4, v3, v8}, Lqe/a;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-static {v2, v4}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;Lzf/a;)V
-
-    sget-object v2, LLd/a;->h:LLd/a$b;
-
-    invoke-virtual {v2, v3}, LLd/a$b;->contains(Ljava/lang/Object;)Z
-
-    iget-object v2, v1, Lqe/l;->v:Ljava/util/HashMap;
-
-    const-string v4, ""
-
-    invoke-virtual {v2, v3, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    :cond_3
-    iget-object v2, v1, Lqe/l;->h:Ljava/util/ArrayList;
-
-    iget-object v1, v1, Lqe/l;->a:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;
-
-    invoke-virtual {v1, v2}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->vd(Ljava/util/ArrayList;)V
-
-    iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->n:Landroid/widget/TextView;
-
-    const v2, 0x7f140952
-
-    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(I)V
-
-    const/4 v1, 0x1
-
-    iput v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->u:I
-
-    iput-boolean v7, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->t:Z
-
-    return-void
-
-    :cond_4
-    invoke-static {v3}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v8
-
-    :cond_5
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v8
-
-    :cond_6
-    const-string v0, "mDynamicScene"
-
-    invoke-static {v0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v8
-
-    :cond_7
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v8
-
-    :cond_8
-    invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->oe()V
-
-    goto/16 :goto_2
-
-    :sswitch_1
-    iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Z:Landroid/widget/Button;
-
-    invoke-virtual {v1, v7}, Landroid/view/View;->setClickable(Z)V
-
-    iget-object v0, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    new-instance v1, LK4/f;
-
-    const/4 v3, 0x4
-
-    invoke-direct {v1, v3}, LK4/f;-><init>(I)V
-
-    invoke-static {v2, v1}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;Lzf/a;)V
-
-    const/4 v1, 0x1
-
-    iput-boolean v1, v0, Lqe/l;->s:Z
-
-    goto :goto_2
-
-    :sswitch_2
-    const/4 v1, 0x1
-
-    iput-boolean v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->H:Z
-
-    iget-object v0, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LRd/a;
-
-    invoke-virtual {v0}, LRd/a;->pauseRender()V
-
-    goto :goto_2
-
-    :sswitch_3
-    const/4 v1, 0x1
-
-    const/4 v2, 0x3
-
-    iput v2, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->u:I
-
-    iput-boolean v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Q:Z
-
-    iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
-
-    iget-object v2, v1, Lqe/l;->n:Lcom/faceunity/core/avatar/model/Scene;
-
-    if-eqz v2, :cond_b
-
-    iget-object v2, v2, Lcom/faceunity/core/avatar/model/Scene;->cameraAnimation:Lcom/faceunity/core/avatar/scene/CameraAnimation;
-
-    new-instance v6, Lcom/faceunity/core/entity/FUAnimationBundleData;
-
-    const/16 v17, 0x0
-
-    const/16 v18, 0x0
-
-    const-string v10, "pta/camera/adult/cam_huanxing.bundle"
-
-    const/4 v11, 0x0
-
-    const/4 v12, 0x0
-
-    const/4 v13, 0x0
-
-    const/4 v14, 0x0
-
-    const/4 v15, 0x0
-
-    const/16 v16, 0x0
-
-    const/16 v19, 0x1fe
-
-    const/16 v20, 0x0
-
-    move-object v9, v6
-
-    invoke-direct/range {v9 .. v20}, Lcom/faceunity/core/entity/FUAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    invoke-static {v2, v6, v7, v5, v8}, Lcom/faceunity/core/avatar/scene/CameraAnimation;->setAnimation$default(Lcom/faceunity/core/avatar/scene/CameraAnimation;Lcom/faceunity/core/entity/FUAnimationBundleData;ZILjava/lang/Object;)V
-
-    iget-object v2, v1, Lqe/l;->c:LSd/a;
-
-    if-eqz v2, :cond_a
-
-    iget-object v1, v1, Lqe/l;->n:Lcom/faceunity/core/avatar/model/Scene;
-
-    if-eqz v1, :cond_9
-
-    invoke-static {v1}, LSd/a;->b(Lcom/faceunity/core/avatar/model/Scene;)Lcom/faceunity/core/avatar/model/Avatar;
-
-    move-result-object v1
-
-    sget-object v2, LUd/c;->h:LUd/c;
-
-    iput-object v1, v2, LUd/c;->d:Lcom/faceunity/core/avatar/model/Avatar;
-
-    iget-object v1, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LRd/a;
-
-    invoke-virtual {v1}, LRd/a;->pauseRender()V
-
-    new-instance v1, LA/X;
-
-    const/16 v2, 0xe
-
-    invoke-direct {v1, v2}, LA/X;-><init>(I)V
-
-    invoke-static {v1}, Lio/reactivex/Single;->create(Lio/reactivex/SingleOnSubscribe;)Lio/reactivex/Single;
-
-    move-result-object v1
-
-    invoke-static {}, Lio/reactivex/schedulers/Schedulers;->io()Lio/reactivex/Scheduler;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Lio/reactivex/Single;->subscribeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Single;
-
-    move-result-object v1
-
-    sget-object v2, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
-
-    invoke-virtual {v1, v2}, Lio/reactivex/Single;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Single;
-
-    move-result-object v1
-
-    new-instance v2, LB3/e;
-
-    const/16 v3, 0xd
-
-    invoke-direct {v2, v0, v3}, LB3/e;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v1, v2}, Lio/reactivex/Single;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
-
-    move-result-object v1
-
-    iget-object v0, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->h:Lio/reactivex/disposables/CompositeDisposable;
-
-    invoke-virtual {v0, v1}, Lio/reactivex/disposables/CompositeDisposable;->add(Lio/reactivex/disposables/Disposable;)Z
-
-    :goto_2
-    return-void
-
-    :cond_9
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v8
-
-    :cond_a
-    invoke-static {v3}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v8
-
-    :cond_b
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    throw v8
-
-    nop
-
-    :sswitch_data_0
-    .sparse-switch
-        0x7f0b0116 -> :sswitch_3
-        0x7f0b0118 -> :sswitch_2
-        0x7f0b011b -> :sswitch_1
-        0x7f0b091e -> :sswitch_0
-    .end sparse-switch
-.end method
-
-.method public final onDestroy()V
-    .locals 4
-
-    iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LRd/a;
-
-    invoke-virtual {v0}, LRd/a;->release()V
-
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LRd/a;
-
-    iget-object v1, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
-
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    new-instance v2, LK4/i;
-
-    const/4 v3, 0x4
-
-    invoke-direct {v2, v3}, LK4/i;-><init>(I)V
-
-    const-string v3, "KIT_EditorViewModel"
-
-    invoke-static {v3, v2}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;Lzf/a;)V
-
-    sput-object v0, Lqe/l;->z:Lcom/faceunity/core/avatar/model/Avatar;
-
-    iput-object v0, v1, Lqe/l;->j:LU1/a;
-
-    iput-object v0, v1, Lqe/l;->m:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$b;
-
-    iget-object v2, v1, Lqe/l;->i:LPd/c;
-
-    if-eqz v2, :cond_0
-
-    iget-object v2, v2, LPd/c;->d:Lio/reactivex/disposables/CompositeDisposable;
-
-    invoke-virtual {v2}, Lio/reactivex/disposables/CompositeDisposable;->clear()V
-
-    :cond_0
-    iget-object v2, v1, Lqe/l;->l:LQd/e;
-
-    if-eqz v2, :cond_1
-
-    invoke-virtual {v2}, LQd/e;->b()V
-
-    :cond_1
-    iput-object v0, v1, Lqe/l;->l:LQd/e;
-
-    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onDestroy()V
-
-    iget-boolean p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->C:Z
-
-    if-nez p0, :cond_2
-
-    invoke-static {}, Lld/b;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance v0, Lcom/xiaomi/microfilm/milive/mode/b;
-
-    const/16 v1, 0x10
-
-    invoke-direct {v0, v1}, Lcom/xiaomi/microfilm/milive/mode/b;-><init>(I)V
-
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    :cond_2
-    return-void
-.end method
-
-.method public final onHiddenChanged(Z)V
-    .locals 0
-
-    invoke-super {p0, p1}, Landroidx/fragment/app/Fragment;->onHiddenChanged(Z)V
-
-    if-eqz p1, :cond_0
-
-    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LRd/a;
-
-    invoke-virtual {p0}, LRd/a;->pauseRender()V
-
-    goto :goto_0
-
-    :cond_0
-    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LRd/a;
-
-    invoke-virtual {p0}, LRd/a;->resumeRender()V
-
-    :goto_0
-    return-void
-.end method
-
-.method public final onPause()V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onPause()V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    const/4 v0, 0x1
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
-    iput-boolean v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->p:Z
+    const-class v0, Lte/a;
 
-    iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->s:Lgd/s;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {v0}, Lgd/s;->d()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LRd/a;
-
-    invoke-virtual {p0}, LRd/a;->pauseRender()V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final onResume()V
-    .locals 4
-
-    invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->onResume()V
-
-    const/4 v0, 0x0
-
-    iput-boolean v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->p:Z
-
-    iget-object v1, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->s:Lgd/s;
-
-    invoke-virtual {v1}, Lgd/s;->d()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    iget-object v1, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LRd/a;
-
-    invoke-virtual {v1}, LRd/a;->resumeRender()V
-
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Da()V
-
-    :cond_0
-    iget-boolean v1, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->q:Z
-
-    if-eqz v1, :cond_1
-
-    iput-boolean v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->q:Z
-
-    goto :goto_0
-
-    :cond_1
-    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    new-instance v0, LK4/k;
-
-    const/4 v1, 0x6
-
-    invoke-direct {v0, v1}, LK4/k;-><init>(I)V
-
-    const-string v1, "KIT_EditorViewModel"
-
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;Lzf/a;)V
-
-    iget-object v0, p0, Lqe/l;->u:LNd/d;
-
-    if-eqz v0, :cond_2
-
-    new-instance v2, Lqe/b;
-
-    const/4 v3, 0x1
-
-    invoke-direct {v2, v3, v0}, Lqe/b;-><init>(ILNd/d;)V
-
-    invoke-static {v1, v2}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;Lzf/a;)V
-
-    sget-object v2, LLd/a;->h:LLd/a$b;
-
-    iget-object v3, v0, LNd/d;->a:Ljava/lang/String;
-
-    invoke-virtual {v2, v3}, LLd/a$b;->contains(Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_2
-
-    new-instance v2, LAd/e;
-
-    const/4 v3, 0x5
-
-    invoke-direct {v2, v0, v3}, LAd/e;-><init>(Ljava/lang/Object;I)V
-
-    invoke-static {v1, v2}, Lcom/faceunity/toolbox/utils/FULogger;->i(Ljava/lang/String;Lzf/a;)V
-
-    iget-object v1, p0, Lqe/l;->k:Lkf/n;
-
-    invoke-virtual {v1}, Lkf/n;->getValue()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Lcom/faceunity/toolbox/async/FUSerialScheduler;
-
-    new-instance v2, LDb/f;
-
-    const/4 v3, 0x5
-
-    invoke-direct {v2, v3, p0, v0}, LDb/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
-    invoke-virtual {v1, v2}, Lcom/faceunity/toolbox/async/FUSerialScheduler;->execute(Ljava/lang/Runnable;)V
-
-    :cond_2
-    :goto_0
-    return-void
-.end method
-
-.method public final onStop()V
-    .locals 0
-
-    invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStop()V
-
-    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->h:Lio/reactivex/disposables/CompositeDisposable;
-
-    invoke-virtual {p0}, Lio/reactivex/disposables/CompositeDisposable;->clear()V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final pendingShow()V
-    .locals 1
-
-    invoke-super {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->pendingShow()V
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->b:LRd/a;
-
-    if-eqz p0, :cond_0
-
-    invoke-virtual {p0}, LRd/a;->resumeRender()V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final provideAnimateElement(ILjava/util/List;I)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(I",
-            "Ljava/util/List<",
-            "Lio/reactivex/Completable;",
-            ">;I)V"
-        }
-    .end annotation
-
-    invoke-super {p0, p1, p2, p3}, Lcom/android/camera/fragment/BaseFragment;->provideAnimateElement(ILjava/util/List;I)V
-
-    const/4 p1, 0x4
-
-    if-ne p3, p1, :cond_0
-
-    const/4 p1, 0x1
-
-    iput-boolean p1, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->C:Z
-
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->Pd()V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final register(LS3/f;)V
-    .locals 1
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
-
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
-
-    const-class v0, Lre/a;
-
-    check-cast p1, LS3/g;
-
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
-
-    return-void
-.end method
-
-.method public final unRegister(LS3/f;)V
-    .locals 1
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
-
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
-
-    const-class v0, Lre/a;
-
-    check-cast p1, LS3/g;
-
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
-
-    return-void
-.end method
-
-.method public final vd(Ljava/util/ArrayList;)V
+.method public final yd(Ljava/util/ArrayList;)V
     .locals 1
 
     iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->g:Ljava/util/HashMap;

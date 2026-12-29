@@ -3,32 +3,14 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroidx/dynamicanimation/animation/DynamicAnimation$OnAnimationEndListener;
-
-
-# instance fields
-.field public final synthetic a:Landroidx/transition/Transition$SeekController;
-
-
-# direct methods
-.method public synthetic constructor <init>(Landroidx/transition/Transition$SeekController;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Landroidx/transition/b;->a:Landroidx/transition/Transition$SeekController;
-
-    return-void
-.end method
+.implements Landroidx/transition/Transition$TransitionNotification;
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroidx/dynamicanimation/animation/DynamicAnimation;ZFF)V
+.method public final notifyListener(Landroidx/transition/Transition$TransitionListener;Landroidx/transition/Transition;Z)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/transition/b;->a:Landroidx/transition/Transition$SeekController;
-
-    invoke-static {p0, p1, p2, p3, p4}, Landroidx/transition/Transition$SeekController;->a(Landroidx/transition/Transition$SeekController;Landroidx/dynamicanimation/animation/DynamicAnimation;ZFF)V
+    invoke-interface {p1, p2, p3}, Landroidx/transition/Transition$TransitionListener;->onTransitionStart(Landroidx/transition/Transition;Z)V
 
     return-void
 .end method

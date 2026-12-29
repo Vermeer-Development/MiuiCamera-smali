@@ -77,17 +77,17 @@
 
     iput-object v0, p0, Lcom/xiaomi/camera/mivi/qcom/ICameraImageReceiver;->mPrepareLock:Ljava/lang/Object;
 
-    new-instance v0, LA/S1;
+    new-instance v0, LC/z1;
 
-    const/16 v1, 0x19
+    const/16 v1, 0xe
 
-    invoke-direct {v0, p0, v1}, LA/S1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/z1;-><init>(Ljava/lang/Object;I)V
 
     iput-object v0, p0, Lcom/xiaomi/camera/mivi/qcom/ICameraImageReceiver;->mReleaseTask:Ljava/lang/Runnable;
 
     const-string v0, "ICameraImageReceiver-"
 
-    invoke-static {v0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -103,17 +103,17 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v0, LA/l3;
+    new-instance v0, LC/L2;
 
     const-string v1, "CameraImageReceiver-"
 
-    invoke-static {v1, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
     const/4 v1, 0x5
 
-    invoke-direct {v0, p1, v1}, LA/l3;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, p1, v1}, LC/L2;-><init>(Ljava/lang/String;I)V
 
     invoke-static {v0}, Ljava/util/concurrent/Executors;->newSingleThreadExecutor(Ljava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
 
@@ -121,7 +121,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/ICameraImageReceiver;->mRequestExecutor:Ljava/util/concurrent/Executor;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Ljava/util/concurrent/Executors;->newSingleThreadExecutor()Ljava/util/concurrent/ExecutorService;
@@ -130,7 +130,6 @@
 
     iput-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/ICameraImageReceiver;->mRequestExecutor:Ljava/util/concurrent/Executor;
 
-    :goto_0
     return-void
 .end method
 
@@ -161,13 +160,13 @@
 
     move-result-object v0
 
-    new-instance v1, LA3/L0;
+    new-instance v1, LC/k1;
 
-    const/16 v2, 0x1b
+    const/16 v2, 0x11
 
-    invoke-direct {v1, p0, v2}, LA3/L0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/k1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method
@@ -315,7 +314,7 @@
 .end method
 
 .method public request(Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;Ljava/lang/String;)V
-    .locals 3
+    .locals 4
 
     iget-object v0, p0, Lcom/xiaomi/camera/mivi/qcom/ICameraImageReceiver;->mIsSubmitting:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -332,9 +331,11 @@
 
     iget-object v1, p0, Lcom/xiaomi/camera/mivi/qcom/ICameraImageReceiver;->mRequestExecutor:Ljava/util/concurrent/Executor;
 
-    new-instance v2, LAb/B;
+    new-instance v2, Landroidx/work/c;
 
-    invoke-direct {v2, p0, p1, p2}, LAb/B;-><init>(Lcom/xiaomi/camera/mivi/qcom/ICameraImageReceiver;Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;Ljava/lang/String;)V
+    const/4 v3, 0x1
+
+    invoke-direct {v2, v3, p0, p1, p2}, Landroidx/work/c;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 

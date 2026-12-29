@@ -3,18 +3,32 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/ToIntFunction;
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/xiaomi/microfilm/dualcam/mode/c;->a:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final applyAsInt(Ljava/lang/Object;)I
+.method public final run()V
     .locals 0
 
-    check-cast p1, LM0/k;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/c;->a:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;
 
-    invoke-static {p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Kf(LM0/k;)I
+    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;->Kj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoGridModule;)V
 
-    move-result p0
-
-    return p0
+    return-void
 .end method

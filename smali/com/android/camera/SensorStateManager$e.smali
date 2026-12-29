@@ -43,7 +43,7 @@
 .method public final onSensorChanged(Landroid/hardware/SensorEvent;)V
     .locals 7
 
-    sget-boolean v0, Lcom/android/camera/SensorStateManager;->s0:Z
+    sget-boolean v0, Lcom/android/camera/SensorStateManager;->r0:Z
 
     iget-object p0, p0, Lcom/android/camera/SensorStateManager$e;->a:Lcom/android/camera/SensorStateManager;
 
@@ -51,7 +51,7 @@
 
     move-result-object v0
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_5
 
     invoke-interface {v0}, Lcom/android/camera/SensorStateManager$p;->g()Z
 
@@ -78,7 +78,7 @@
 
     if-gez v3, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     iget-wide v3, p0, Lcom/android/camera/SensorStateManager;->s:J
@@ -87,7 +87,7 @@
 
     cmp-long v3, v3, v5
 
-    if-eqz v3, :cond_5
+    if-eqz v3, :cond_4
 
     const-wide/32 v3, 0x3b9aca00
 
@@ -155,20 +155,19 @@
 
     move-result p0
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_5
 
     invoke-interface {v0, p1}, Lcom/android/camera/SensorStateManager$p;->onSensorChanged(Landroid/hardware/SensorEvent;)V
 
-    :cond_4
     return-void
 
-    :cond_5
+    :cond_4
     :goto_0
     iget-wide v0, p1, Landroid/hardware/SensorEvent;->timestamp:J
 
     iput-wide v0, p0, Lcom/android/camera/SensorStateManager;->s:J
 
-    :cond_6
+    :cond_5
     :goto_1
     return-void
 .end method

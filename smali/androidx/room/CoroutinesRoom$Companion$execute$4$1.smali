@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/room/CoroutinesRoom$Companion;->execute(Landroidx/room/RoomDatabase;ZLandroid/os/CancellationSignal;Ljava/util/concurrent/Callable;Lof/e;)Ljava/lang/Object;
+    value = Landroidx/room/CoroutinesRoom$Companion;->execute(Landroidx/room/RoomDatabase;ZLandroid/os/CancellationSignal;Ljava/util/concurrent/Callable;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,9 +19,9 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Ljava/lang/Throwable;",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -34,7 +34,7 @@
         "R",
         "",
         "it",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "(Ljava/lang/Throwable;)V",
         "<anonymous>"
@@ -51,16 +51,16 @@
 # instance fields
 .field final synthetic $cancellationSignal:Landroid/os/CancellationSignal;
 
-.field final synthetic $job:LSg/n0;
+.field final synthetic $job:LVg/l0;
 
 
 # direct methods
-.method public constructor <init>(Landroid/os/CancellationSignal;LSg/n0;)V
+.method public constructor <init>(Landroid/os/CancellationSignal;LVg/l0;)V
     .locals 0
 
     iput-object p1, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$1;->$cancellationSignal:Landroid/os/CancellationSignal;
 
-    iput-object p2, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$1;->$job:LSg/n0;
+    iput-object p2, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$1;->$job:LVg/l0;
 
     const/4 p1, 0x1
 
@@ -79,7 +79,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/room/CoroutinesRoom$Companion$execute$4$1;->invoke(Ljava/lang/Throwable;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -97,12 +97,12 @@
 
     .line 4
     :cond_0
-    iget-object p0, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$1;->$job:LSg/n0;
+    iget-object p0, p0, Landroidx/room/CoroutinesRoom$Companion$execute$4$1;->$job:LVg/l0;
 
     const/4 p1, 0x0
 
     .line 5
-    invoke-interface {p0, p1}, LSg/n0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {p0, p1}, LVg/l0;->a(Ljava/util/concurrent/CancellationException;)V
 
     return-void
 .end method

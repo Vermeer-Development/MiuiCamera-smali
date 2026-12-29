@@ -43,7 +43,7 @@
         "Ljavax/net/ssl/SSLSocket;",
         "sslSocket",
         "isFallback",
-        "Lkf/A;",
+        "Lnf/x;",
         "applyConnectionSpec",
         "(Lokhttp3/ConnectionSpec;Ljavax/net/ssl/SSLSocket;Z)V",
         "okhttp"
@@ -89,7 +89,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "value"
+    const-string v0, "value"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -108,7 +108,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sslSocket"
+    const-string v0, "sslSocket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -152,7 +152,7 @@
 .method public static final parseCookie(JLokhttp3/HttpUrl;Ljava/lang/String;)Lokhttp3/Cookie;
     .locals 1
 
-    const-string/jumbo v0, "url"
+    const-string v0, "url"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

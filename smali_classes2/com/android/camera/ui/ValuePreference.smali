@@ -19,7 +19,7 @@
     invoke-direct {p0, p1, p2}, Lmiuix/preference/TextPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 2
-    sget-object v0, Lec/i;->ValuePreference:[I
+    sget-object v0, Lgc/i;->ValuePreference:[I
 
     const/4 v1, 0x0
 
@@ -28,7 +28,7 @@
     move-result-object p1
 
     .line 3
-    sget p2, Lec/i;->ValuePreference_maxEms:I
+    sget p2, Lgc/i;->ValuePreference_maxEms:I
 
     const/4 v0, -0x1
 
@@ -69,7 +69,7 @@
 
     iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    sget v0, Lec/e;->text_right:I
+    sget v0, Lgc/e;->text_right:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 

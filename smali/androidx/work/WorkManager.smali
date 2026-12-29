@@ -78,15 +78,15 @@
         "Landroidx/work/WorkInfo;",
         "getWorkInfoByIdLiveData",
         "(Ljava/util/UUID;)Landroidx/lifecycle/LiveData;",
-        "LVg/e;",
+        "LYg/f;",
         "getWorkInfoByIdFlow",
-        "(Ljava/util/UUID;)LVg/e;",
+        "(Ljava/util/UUID;)LYg/f;",
         "getWorkInfoById",
         "(Ljava/util/UUID;)Lcom/google/common/util/concurrent/ListenableFuture;",
         "getWorkInfosByTagLiveData",
         "(Ljava/lang/String;)Landroidx/lifecycle/LiveData;",
         "getWorkInfosByTagFlow",
-        "(Ljava/lang/String;)LVg/e;",
+        "(Ljava/lang/String;)LYg/f;",
         "getWorkInfosByTag",
         "(Ljava/lang/String;)Lcom/google/common/util/concurrent/ListenableFuture;",
         "getWorkInfosForUniqueWorkLiveData",
@@ -97,7 +97,7 @@
         "getWorkInfosLiveData",
         "(Landroidx/work/WorkQuery;)Landroidx/lifecycle/LiveData;",
         "getWorkInfosFlow",
-        "(Landroidx/work/WorkQuery;)LVg/e;",
+        "(Landroidx/work/WorkQuery;)LYg/f;",
         "getWorkInfos",
         "(Landroidx/work/WorkQuery;)Lcom/google/common/util/concurrent/ListenableFuture;",
         "Landroidx/work/WorkManager$UpdateResult;",
@@ -214,7 +214,7 @@
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    invoke-static {p3}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p3}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p3
 
@@ -247,7 +247,7 @@
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    invoke-static {p1}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p1}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p1
 
@@ -293,7 +293,7 @@
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    invoke-static {p1}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p1}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p1
 
@@ -336,7 +336,7 @@
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    invoke-static {p3}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p3}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p3
 
@@ -399,13 +399,13 @@
     .end annotation
 .end method
 
-.method public abstract getWorkInfoByIdFlow(Ljava/util/UUID;)LVg/e;
+.method public abstract getWorkInfoByIdFlow(Ljava/util/UUID;)LYg/f;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/UUID;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Landroidx/work/WorkInfo;",
             ">;"
         }
@@ -453,13 +453,13 @@
     .end annotation
 .end method
 
-.method public abstract getWorkInfosByTagFlow(Ljava/lang/String;)LVg/e;
+.method public abstract getWorkInfosByTagFlow(Ljava/lang/String;)LYg/f;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Ljava/util/List<",
             "Landroidx/work/WorkInfo;",
             ">;>;"
@@ -481,13 +481,13 @@
     .end annotation
 .end method
 
-.method public abstract getWorkInfosFlow(Landroidx/work/WorkQuery;)LVg/e;
+.method public abstract getWorkInfosFlow(Landroidx/work/WorkQuery;)LYg/f;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/work/WorkQuery;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Ljava/util/List<",
             "Landroidx/work/WorkInfo;",
             ">;>;"
@@ -509,13 +509,13 @@
     .end annotation
 .end method
 
-.method public abstract getWorkInfosForUniqueWorkFlow(Ljava/lang/String;)LVg/e;
+.method public abstract getWorkInfosForUniqueWorkFlow(Ljava/lang/String;)LYg/f;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Ljava/util/List<",
             "Landroidx/work/WorkInfo;",
             ">;>;"

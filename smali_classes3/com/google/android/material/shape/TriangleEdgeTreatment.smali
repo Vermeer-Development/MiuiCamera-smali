@@ -57,7 +57,7 @@
 
     invoke-virtual {p4, p1, v1}, Lcom/google/android/material/shape/ShapePath;->lineTo(FF)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget v0, p0, Lcom/google/android/material/shape/TriangleEdgeTreatment;->size:F
@@ -80,6 +80,5 @@
 
     invoke-virtual {p4, p0, v1, p1, v1}, Lcom/google/android/material/shape/ShapePath;->lineTo(FFFF)V
 
-    :goto_0
     return-void
 .end method

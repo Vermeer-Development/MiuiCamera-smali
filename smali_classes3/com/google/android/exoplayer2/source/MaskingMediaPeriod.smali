@@ -71,7 +71,7 @@
 
     if-eqz p0, :cond_0
 
-    move-wide p1, v0
+    return-wide v0
 
     :cond_0
     return-wide p1
@@ -94,12 +94,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -257,12 +256,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -281,7 +279,7 @@
 
     invoke-interface {v0}, Lcom/google/android/exoplayer2/source/MediaPeriod;->maybeThrowPrepareError()V
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception v0
@@ -297,7 +295,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :goto_0
     iget-object v1, p0, Lcom/google/android/exoplayer2/source/MaskingMediaPeriod;->listener:Lcom/google/android/exoplayer2/source/MaskingMediaPeriod$PrepareListener;
@@ -317,7 +315,6 @@
     invoke-interface {v1, p0, v0}, Lcom/google/android/exoplayer2/source/MaskingMediaPeriod$PrepareListener;->onPrepareError(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Ljava/io/IOException;)V
 
     :cond_1
-    :goto_1
     return-void
 
     :cond_2
@@ -482,57 +479,40 @@
 .end method
 
 .method public selectTracks([Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;[Z[Lcom/google/android/exoplayer2/source/SampleStream;[ZJ)J
-    .locals 13
+    .locals 6
 
-    move-object v0, p0
+    iget-wide v0, p0, Lcom/google/android/exoplayer2/source/MaskingMediaPeriod;->preparePositionOverrideUs:J
 
-    iget-wide v1, v0, Lcom/google/android/exoplayer2/source/MaskingMediaPeriod;->preparePositionOverrideUs:J
+    const-wide v2, -0x7fffffffffffffffL    # -4.9E-324
 
-    const-wide v3, -0x7fffffffffffffffL    # -4.9E-324
+    cmp-long v4, v0, v2
 
-    cmp-long v5, v1, v3
+    if-eqz v4, :cond_0
 
-    if-eqz v5, :cond_0
+    iget-wide v4, p0, Lcom/google/android/exoplayer2/source/MaskingMediaPeriod;->preparePositionUs:J
 
-    iget-wide v5, v0, Lcom/google/android/exoplayer2/source/MaskingMediaPeriod;->preparePositionUs:J
+    cmp-long v4, p5, v4
 
-    cmp-long v5, p5, v5
+    if-nez v4, :cond_0
 
-    if-nez v5, :cond_0
+    iput-wide v2, p0, Lcom/google/android/exoplayer2/source/MaskingMediaPeriod;->preparePositionOverrideUs:J
 
-    iput-wide v3, v0, Lcom/google/android/exoplayer2/source/MaskingMediaPeriod;->preparePositionOverrideUs:J
-
-    move-wide v11, v1
-
-    goto :goto_0
+    move-wide p5, v0
 
     :cond_0
-    move-wide/from16 v11, p5
+    iget-object p0, p0, Lcom/google/android/exoplayer2/source/MaskingMediaPeriod;->mediaPeriod:Lcom/google/android/exoplayer2/source/MediaPeriod;
 
-    :goto_0
-    iget-object v0, v0, Lcom/google/android/exoplayer2/source/MaskingMediaPeriod;->mediaPeriod:Lcom/google/android/exoplayer2/source/MediaPeriod;
+    invoke-static {p0}, Lcom/google/android/exoplayer2/util/Util;->castNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-static {v0}, Lcom/google/android/exoplayer2/util/Util;->castNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object p0
 
-    move-result-object v0
+    check-cast p0, Lcom/google/android/exoplayer2/source/MediaPeriod;
 
-    move-object v6, v0
+    invoke-interface/range {p0 .. p6}, Lcom/google/android/exoplayer2/source/MediaPeriod;->selectTracks([Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;[Z[Lcom/google/android/exoplayer2/source/SampleStream;[ZJ)J
 
-    check-cast v6, Lcom/google/android/exoplayer2/source/MediaPeriod;
+    move-result-wide p0
 
-    move-object v7, p1
-
-    move-object v8, p2
-
-    move-object/from16 v9, p3
-
-    move-object/from16 v10, p4
-
-    invoke-interface/range {v6 .. v12}, Lcom/google/android/exoplayer2/source/MediaPeriod;->selectTracks([Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;[Z[Lcom/google/android/exoplayer2/source/SampleStream;[ZJ)J
-
-    move-result-wide v0
-
-    return-wide v0
+    return-wide p0
 .end method
 
 .method public setMediaSource(Lcom/google/android/exoplayer2/source/MediaSource;)V

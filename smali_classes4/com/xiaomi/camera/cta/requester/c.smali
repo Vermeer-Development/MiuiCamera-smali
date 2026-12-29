@@ -3,191 +3,215 @@
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lcom/xiaomi/camera/cta/requester/c$b;,
-        Lcom/xiaomi/camera/cta/requester/c$c;,
-        Lcom/xiaomi/camera/cta/requester/c$a;
-    }
-.end annotation
-
-
 # static fields
-.field public static final a:Ljava/util/concurrent/ConcurrentHashMap;
+.field public static final a:Lcom/xiaomi/camera/cta/requester/c$a;
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 1
 
-    new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
+    new-instance v0, Lcom/xiaomi/camera/cta/requester/c$a;
 
-    invoke-direct {v0}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    sput-object v0, Lcom/xiaomi/camera/cta/requester/c;->a:Ljava/util/concurrent/ConcurrentHashMap;
+    sput-object v0, Lcom/xiaomi/camera/cta/requester/c;->a:Lcom/xiaomi/camera/cta/requester/c$a;
 
     return-void
 .end method
 
-.method public static a()Lcom/xiaomi/camera/cta/requester/c$c;
+.method public static final a(Landroidx/fragment/app/FragmentActivity;)Lcom/xiaomi/camera/cta/requester/CtaViewModel;
     .locals 2
 
-    sget-object v0, Lt6/b;->c0:Ljava/lang/String;
+    new-instance v0, Landroidx/lifecycle/ViewModelProvider;
+
+    new-instance v1, Landroidx/lifecycle/SavedStateViewModelFactory;
+
+    invoke-direct {v1}, Landroidx/lifecycle/SavedStateViewModelFactory;-><init>()V
+
+    invoke-direct {v0, p0, v1}, Landroidx/lifecycle/ViewModelProvider;-><init>(Landroidx/lifecycle/ViewModelStoreOwner;Landroidx/lifecycle/ViewModelProvider$Factory;)V
+
+    const-class p0, Lcom/xiaomi/camera/cta/requester/CtaViewModel;
+
+    invoke-virtual {v0, p0}, Landroidx/lifecycle/ViewModelProvider;->get(Ljava/lang/Class;)Landroidx/lifecycle/ViewModel;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/xiaomi/camera/cta/requester/CtaViewModel;
+
+    return-object p0
+.end method
+
+.method public static final b(Landroidx/fragment/app/FragmentActivity;Lcom/xiaomi/camera/cta/requester/CtaViewModel;Landroid/content/Intent;Lcom/xiaomi/camera/cta/requester/d$a;)V
+    .locals 8
+
+    invoke-virtual {p0}, Landroidx/activity/ComponentActivity;->getActivityResultRegistry()Landroidx/activity/result/ActivityResultRegistry;
+
+    move-result-object v0
+
+    const-string v1, "<get-activityResultRegistry>(...)"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v3, Lkotlin/jvm/internal/C;
+
+    invoke-direct {v3}, Lkotlin/jvm/internal/C;-><init>()V
+
+    new-instance v5, Lcom/xiaomi/camera/cta/requester/CTARequester$startCTAForResult$observer$1;
+
+    invoke-direct {v5, v3, p0}, Lcom/xiaomi/camera/cta/requester/CTARequester$startCTAForResult$observer$1;-><init>(Lkotlin/jvm/internal/C;Landroidx/fragment/app/FragmentActivity;)V
+
+    invoke-virtual {p0}, Landroidx/activity/ComponentActivity;->getLifecycle()Landroidx/lifecycle/Lifecycle;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v5}, Landroidx/lifecycle/Lifecycle;->addObserver(Landroidx/lifecycle/LifecycleObserver;)V
+
+    new-instance v2, Lda/a;
+
+    move-object v4, p0
+
+    move-object v7, p1
+
+    move-object v6, p3
+
+    invoke-direct/range {v2 .. v7}, Lda/a;-><init>(Lkotlin/jvm/internal/C;Landroidx/fragment/app/FragmentActivity;Lcom/xiaomi/camera/cta/requester/CTARequester$startCTAForResult$observer$1;Lcom/xiaomi/camera/cta/requester/d$a;Lcom/xiaomi/camera/cta/requester/CtaViewModel;)V
+
+    new-instance p0, Landroidx/activity/result/contract/ActivityResultContracts$StartActivityForResult;
+
+    invoke-direct {p0}, Landroidx/activity/result/contract/ActivityResultContracts$StartActivityForResult;-><init>()V
+
+    const-string p1, "cta_rq_for_result"
+
+    invoke-virtual {v0, p1, p0, v2}, Landroidx/activity/result/ActivityResultRegistry;->register(Ljava/lang/String;Landroidx/activity/result/contract/ActivityResultContract;Landroidx/activity/result/ActivityResultCallback;)Landroidx/activity/result/ActivityResultLauncher;
+
+    move-result-object p0
+
+    iput-object p0, v3, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
+
+    iget-object p0, v7, Lcom/xiaomi/camera/cta/requester/CtaViewModel;->b:LYg/F;
+
+    invoke-virtual {p0}, LYg/F;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    const-string p1, "startCTAForResult state:"
+
+    invoke-static {p0, p1}, LAc/N;->e(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    new-array p3, p1, [Ljava/lang/Object;
+
+    const-string v0, "CTARequester"
+
+    invoke-static {v0, p0, p3}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object p0, v7, Lcom/xiaomi/camera/cta/requester/CtaViewModel;->b:LYg/F;
+
+    invoke-virtual {p0}, LYg/F;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    sget-object p3, Lcom/xiaomi/camera/cta/requester/CtaViewModel$a$b;->a:Lcom/xiaomi/camera/cta/requester/CtaViewModel$a$b;
+
+    invoke-static {p0, p3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    invoke-static {}, Lcom/xiaomi/camera/cta/requester/b;->c()Z
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    invoke-virtual {v7, p3}, Lcom/xiaomi/camera/cta/requester/CtaViewModel;->a(Lcom/xiaomi/camera/cta/requester/CtaViewModel$a;)V
+
+    const-string p0, "real request cta"
+
+    new-array p1, p1, [Ljava/lang/Object;
+
+    invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object p0, v3, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
+
+    check-cast p0, Landroidx/activity/result/ActivityResultLauncher;
+
+    invoke-virtual {p0, p2}, Landroidx/activity/result/ActivityResultLauncher;->launch(Ljava/lang/Object;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public static final c(Landroidx/fragment/app/FragmentActivity;LC/i1;)V
+    .locals 4
+
+    const-string v0, "activity"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-static {}, Lv6/g;->c()Z
+
+    move-result v0
+
+    invoke-static {}, Lcom/xiaomi/camera/cta/requester/b;->b()Lcom/xiaomi/camera/cta/requester/a;
+
+    move-result-object v1
+
+    iget-object v1, v1, Lcom/xiaomi/camera/cta/requester/a;->a:Lea/b;
+
+    invoke-interface {v1, p0, v0}, Lea/b;->a(Landroidx/fragment/app/FragmentActivity;Z)Landroid/content/Intent;
+
+    move-result-object v0
+
+    sget-object v1, Lcom/xiaomi/camera/cta/requester/b$a;->c:Lcom/xiaomi/camera/cta/requester/b$a;
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getContext()Landroid/content/Context;
+    if-eqz p1, :cond_1
 
-    move-result-object v0
+    invoke-virtual {p1, v1}, LC/i1;->a(Lcom/xiaomi/camera/cta/requester/b$a;)V
 
-    invoke-static {v0}, Lt6/b;->e(Landroid/content/Context;)V
+    return-void
 
     :cond_0
-    invoke-static {}, LGg/s;->k()Z
+    invoke-static {}, Lcom/xiaomi/camera/cta/requester/b;->c()Z
 
-    move-result v0
+    move-result v2
 
-    if-eqz v0, :cond_2
+    if-eqz v2, :cond_2
 
-    sget-object v0, Lt6/b;->c0:Ljava/lang/String;
+    if-eqz p1, :cond_1
 
-    const-string v1, "KR"
-
-    invoke-virtual {v1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    sget-boolean v0, LG7/c;->m:Z
-
-    if-nez v0, :cond_1
-
-    sget-boolean v0, LG7/b;->i:Z
-
-    sget-object v0, LG7/b$b;->a:LG7/b;
-
-    invoke-virtual {v0}, LG7/b;->v()V
-
-    goto :goto_0
+    invoke-virtual {p1, v1}, LC/i1;->a(Lcom/xiaomi/camera/cta/requester/b$a;)V
 
     :cond_1
-    sget-object v0, Lcom/xiaomi/camera/cta/requester/c$c;->b:Lcom/xiaomi/camera/cta/requester/c$c;
-
-    return-object v0
+    return-void
 
     :cond_2
-    :goto_0
-    sget-boolean v0, LG7/b;->i:Z
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/j1;
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    const/4 v2, 0x1
 
-    invoke-virtual {v0}, LG7/b;->f0()Z
+    invoke-direct {v1, p1, v2}, Lcom/android/camera2/compat/theme/custom/mm/top/j1;-><init>(Ljava/lang/Object;I)V
 
-    move-result v0
+    invoke-static {p0}, Landroidx/lifecycle/LifecycleOwnerKt;->getLifecycleScope(Landroidx/lifecycle/LifecycleOwner;)Landroidx/lifecycle/LifecycleCoroutineScope;
 
-    if-eqz v0, :cond_3
+    move-result-object p1
 
-    sget-object v0, Lcom/xiaomi/camera/cta/requester/c$c;->a:Lcom/xiaomi/camera/cta/requester/c$c;
+    new-instance v2, Lcom/xiaomi/camera/cta/requester/d;
 
-    return-object v0
+    const/4 v3, 0x0
 
-    :cond_3
-    sget-object v0, Lcom/xiaomi/camera/cta/requester/c$c;->c:Lcom/xiaomi/camera/cta/requester/c$c;
+    invoke-direct {v2, p0, v0, v1, v3}, Lcom/xiaomi/camera/cta/requester/d;-><init>(Landroidx/fragment/app/FragmentActivity;Landroid/content/Intent;Lcom/android/camera2/compat/theme/custom/mm/top/j1;Lrf/e;)V
 
-    return-object v0
-.end method
+    const/4 p0, 0x3
 
-.method public static b()Lcom/xiaomi/camera/cta/requester/b;
-    .locals 2
-
-    invoke-static {}, Lcom/xiaomi/camera/cta/requester/c;->a()Lcom/xiaomi/camera/cta/requester/c$c;
-
-    move-result-object v0
-
-    sget-object v1, Lcom/xiaomi/camera/cta/requester/c$c;->a:Lcom/xiaomi/camera/cta/requester/c$c;
-
-    if-ne v1, v0, :cond_0
-
-    new-instance v0, Lca/a;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    goto :goto_0
-
-    :cond_0
-    sget-object v1, Lcom/xiaomi/camera/cta/requester/c$c;->b:Lcom/xiaomi/camera/cta/requester/c$c;
-
-    if-ne v1, v0, :cond_1
-
-    new-instance v0, Lca/c;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    goto :goto_0
-
-    :cond_1
-    new-instance v0, LEg/n;
-
-    const/4 v1, 0x4
-
-    invoke-direct {v0, v1}, LEg/n;-><init>(I)V
-
-    :goto_0
-    new-instance v1, Lcom/xiaomi/camera/cta/requester/b;
-
-    invoke-direct {v1, v0}, Lcom/xiaomi/camera/cta/requester/b;-><init>(Lca/b;)V
-
-    return-object v1
-.end method
-
-.method public static c()Z
-    .locals 1
-
-    invoke-static {}, Lcom/xiaomi/camera/cta/requester/c;->b()Lcom/xiaomi/camera/cta/requester/b;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Lcom/xiaomi/camera/cta/requester/b;->b()Z
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public static d(Lba/b;)V
-    .locals 1
-    .param p0    # Lba/b;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-
-    invoke-static {}, Lcom/xiaomi/camera/cta/requester/c;->c()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    invoke-interface {p0}, Lba/b;->a()V
-
-    goto :goto_0
-
-    :cond_0
-    sget-object v0, Lcom/xiaomi/camera/cta/requester/c$b;->a:Ljava/util/concurrent/CopyOnWriteArraySet;
-
-    invoke-virtual {v0, p0}, Ljava/util/concurrent/CopyOnWriteArraySet;->add(Ljava/lang/Object;)Z
-
-    :goto_0
-    return-void
-.end method
-
-.method public static e(Lba/b;)V
-    .locals 1
-
-    sget-object v0, Lcom/xiaomi/camera/cta/requester/c$b;->a:Ljava/util/concurrent/CopyOnWriteArraySet;
-
-    invoke-virtual {v0, p0}, Ljava/util/concurrent/CopyOnWriteArraySet;->remove(Ljava/lang/Object;)Z
+    invoke-static {p1, v3, v3, v2, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     return-void
 .end method

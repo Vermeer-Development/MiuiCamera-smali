@@ -95,7 +95,7 @@
 
     if-nez p2, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget-object p2, p0, Lcom/xiaomi/onetrack/util/g;->a:Lcom/xiaomi/onetrack/util/e;
@@ -106,7 +106,7 @@
 
     if-nez p2, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     iget-object p0, p0, Lcom/xiaomi/onetrack/util/g;->a:Lcom/xiaomi/onetrack/util/e;
@@ -115,18 +115,11 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :catch_0
     move-exception p0
 
-    goto :goto_1
-
-    :cond_3
-    :goto_0
-    return-void
-
-    :goto_1
     invoke-static {}, Lcom/xiaomi/onetrack/util/e;->b()Ljava/lang/String;
 
     move-result-object p1
@@ -137,6 +130,7 @@
 
     invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_2
+    :cond_3
+    :goto_0
     return-void
 .end method

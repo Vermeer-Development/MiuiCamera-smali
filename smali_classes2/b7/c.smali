@@ -1,36 +1,19 @@
 .class public final Lb7/c;
-.super Ljava/lang/Object;
+.super Lb7/f;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<A:",
-        "Lb7/b;",
-        "M:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;"
-    }
-.end annotation
-
-
 # instance fields
-.field public final a:Lb7/o;
-
-.field public final b:LI6/h$a;
+.field public final e:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lb7/o;LI6/h$a;)V
+.method public constructor <init>(LL6/i;Ljava/lang/String;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, p2}, LV6/k;-><init>(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    iput-object p1, p0, Lb7/c;->a:Lb7/o;
-
-    iput-object p2, p0, Lb7/c;->b:LI6/h$a;
+    iput-object p3, p0, Lb7/c;->e:Ljava/lang/Object;
 
     return-void
 .end method

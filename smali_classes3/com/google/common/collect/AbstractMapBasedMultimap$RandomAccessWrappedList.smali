@@ -33,10 +33,6 @@
         .annotation runtime Lcom/google/common/collect/ParametricNullness;
         .end annotation
     .end param
-    .param p3    # Ljava/util/List;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;",

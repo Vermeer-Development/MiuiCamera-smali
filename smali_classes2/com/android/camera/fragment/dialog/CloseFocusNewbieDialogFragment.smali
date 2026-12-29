@@ -25,7 +25,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, LA/N;->i(Ljava/lang/String;Z)V
+    invoke-static {p0, v0}, LC/G;->f(Ljava/lang/String;Z)V
 
     return-void
 .end method
@@ -71,11 +71,11 @@
 
     move-result-object p2
 
-    new-instance p3, LK2/e;
+    new-instance p3, LP2/a;
 
-    const/4 v0, 0x1
+    const/4 v0, 0x2
 
-    invoke-direct {p3, p0, v0}, LK2/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p3, p0, v0}, LP2/a;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, p3}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -91,7 +91,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, LA/N;->i(Ljava/lang/String;Z)V
+    invoke-static {p0, v0}, LC/G;->f(Ljava/lang/String;Z)V
 
     return-void
 .end method

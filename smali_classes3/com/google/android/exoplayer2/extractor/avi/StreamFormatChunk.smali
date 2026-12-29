@@ -170,7 +170,7 @@
 
     const-string v1, "StreamFormatChunk"
 
-    invoke-static {p0, v0, v1}, LA/Y;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0, v1}, LB2/m;->m(ILjava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
@@ -273,7 +273,7 @@
 
     const-string v1, "StreamFormatChunk"
 
-    invoke-static {v0, p0, v1}, LA/Y;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, v1}, LB2/m;->m(ILjava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 

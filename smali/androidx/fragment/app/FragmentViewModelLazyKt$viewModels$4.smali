@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/fragment/app/FragmentViewModelLazyKt;->viewModels(Landroidx/fragment/app/Fragment;Lzf/a;Lzf/a;)Lkf/f;
+    value = Landroidx/fragment/app/FragmentViewModelLazyKt;->viewModels(Landroidx/fragment/app/Fragment;LCf/a;LCf/a;)Lnf/e;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
+        "LCf/a<",
         "Landroidx/lifecycle/ViewModelProvider$Factory;",
         ">;"
     }
@@ -47,10 +47,10 @@
 
 
 # instance fields
-.field final synthetic $owner$delegate:Lkf/f;
+.field final synthetic $owner$delegate:Lnf/e;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lkf/f<",
+            "Lnf/e<",
             "Landroidx/lifecycle/ViewModelStoreOwner;",
             ">;"
         }
@@ -61,13 +61,13 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/fragment/app/Fragment;Lkf/f;)V
+.method public constructor <init>(Landroidx/fragment/app/Fragment;Lnf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/fragment/app/Fragment;",
-            "Lkf/f<",
+            "Lnf/e<",
             "+",
             "Landroidx/lifecycle/ViewModelStoreOwner;",
             ">;)V"
@@ -76,7 +76,7 @@
 
     iput-object p1, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$4;->$this_viewModels:Landroidx/fragment/app/Fragment;
 
-    iput-object p2, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$4;->$owner$delegate:Lkf/f;
+    iput-object p2, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$4;->$owner$delegate:Lnf/e;
 
     const/4 p1, 0x0
 
@@ -91,9 +91,9 @@
     .locals 2
 
     .line 2
-    iget-object v0, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$4;->$owner$delegate:Lkf/f;
+    iget-object v0, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$4;->$owner$delegate:Lnf/e;
 
-    invoke-static {v0}, Landroidx/fragment/app/FragmentViewModelLazyKt;->access$viewModels$lambda-0(Lkf/f;)Landroidx/lifecycle/ViewModelStoreOwner;
+    invoke-static {v0}, Landroidx/fragment/app/FragmentViewModelLazyKt;->access$viewModels$lambda-0(Lnf/e;)Landroidx/lifecycle/ViewModelStoreOwner;
 
     move-result-object v0
 
@@ -109,28 +109,33 @@
     const/4 v0, 0x0
 
     :goto_0
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     invoke-interface {v0}, Landroidx/lifecycle/HasDefaultViewModelProviderFactory;->getDefaultViewModelProviderFactory()Landroidx/lifecycle/ViewModelProvider$Factory;
 
     move-result-object v0
 
-    if-nez v0, :cond_2
+    if-nez v0, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    return-object v0
 
     .line 3
-    :cond_1
+    :cond_2
+    :goto_1
     iget-object p0, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$4;->$this_viewModels:Landroidx/fragment/app/Fragment;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getDefaultViewModelProviderFactory()Landroidx/lifecycle/ViewModelProvider$Factory;
 
-    move-result-object v0
+    move-result-object p0
 
-    const-string p0, "defaultViewModelProviderFactory"
+    const-string v0, "defaultViewModelProviderFactory"
 
-    invoke-static {v0, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :cond_2
-    return-object v0
+    return-object p0
 .end method
 
 .method public bridge synthetic invoke()Ljava/lang/Object;

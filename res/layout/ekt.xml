@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.cardview.widget.CardView android:gravity="center" android:layout_gravity="center" android:focusable="false" android:layout_width="@dimen/di0" android:layout_height="@dimen/bvv" android:importantForAccessibility="no" app:nt="@color/fullscreen_background_cv" app:nw="@dimen/bw9" app:nx="0.0dip"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <ImageView android:layout_gravity="center" android:id="@id/effect_indicator" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/live_effect_line" android:layout_centerInParent="true" android:contentDescription="@null" />
-</androidx.cardview.widget.CardView>
+<com.android.camera.litegallery.AutoGalleryLayout android:id="@id/container" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.camera.litegallery.GalleryView android:id="@id/imageView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" />
+    <ImageView android:id="@id/ac0" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <include android:id="@id/share_and_delete" android:visibility="invisible" layout="@layout/ek4" />
+</com.android.camera.litegallery.AutoGalleryLayout>

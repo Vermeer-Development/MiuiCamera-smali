@@ -31,7 +31,7 @@
         "",
         "createQuery",
         "()Ljava/lang/String;",
-        "Lkf/A;",
+        "Lnf/x;",
         "assertNotMainThread",
         "()V",
         "acquire",
@@ -43,7 +43,7 @@
         "lock",
         "Ljava/util/concurrent/atomic/AtomicBoolean;",
         "stmt$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "stmt",
         "room-runtime_release"
     }
@@ -62,7 +62,7 @@
 
 .field private final lock:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-.field private final stmt$delegate:Lkf/f;
+.field private final stmt$delegate:Lnf/e;
 
 
 # direct methods
@@ -89,11 +89,11 @@
 
     invoke-direct {p1, p0}, Landroidx/room/SharedSQLiteStatement$stmt$2;-><init>(Landroidx/room/SharedSQLiteStatement;)V
 
-    invoke-static {p1}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {p1}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/room/SharedSQLiteStatement;->stmt$delegate:Lkf/f;
+    iput-object p1, p0, Landroidx/room/SharedSQLiteStatement;->stmt$delegate:Lnf/e;
 
     return-void
 .end method
@@ -128,9 +128,9 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/room/SharedSQLiteStatement;->stmt$delegate:Lkf/f;
+    iget-object p0, p0, Landroidx/room/SharedSQLiteStatement;->stmt$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -149,7 +149,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 3
     :cond_0
@@ -157,7 +157,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

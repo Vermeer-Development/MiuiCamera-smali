@@ -57,7 +57,7 @@
     :cond_0
     const-string v0, "Uri path is null: "
 
-    invoke-static {p0, v0}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -74,7 +74,7 @@
     :cond_1
     const-string v0, "Uri lacks \'file\' scheme: "
 
-    invoke-static {p0, v0}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

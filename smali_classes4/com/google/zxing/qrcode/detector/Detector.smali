@@ -158,7 +158,7 @@
 
     if-eq p3, p0, :cond_0
 
-    goto :goto_0
+    return p2
 
     :cond_0
     invoke-static {}, Lcom/google/zxing/NotFoundException;->getNotFoundInstance()Lcom/google/zxing/NotFoundException;
@@ -168,15 +168,14 @@
     throw p0
 
     :cond_1
-    add-int/lit8 p2, p0, 0x6
+    add-int/lit8 p0, p0, 0x6
 
-    goto :goto_0
+    return p0
 
     :cond_2
-    add-int/lit8 p2, p0, 0x8
+    add-int/lit8 p0, p0, 0x8
 
-    :goto_0
-    return p2
+    return p0
 .end method
 
 .method private static createTransform(Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;I)Lcom/google/zxing/common/PerspectiveTransform;
@@ -188,7 +187,7 @@
 
     const/high16 v1, 0x40600000    # 3.5f
 
-    sub-float v9, v0, v1
+    sub-float v4, v0, v1
 
     if-eqz p3, :cond_0
 
@@ -202,15 +201,16 @@
 
     const/high16 v2, 0x40400000    # 3.0f
 
-    sub-float v2, v9, v2
+    sub-float v2, v4, v2
 
+    move v6, v2
+
+    :goto_0
     move v14, v0
 
     move v15, v1
 
-    move v7, v2
-
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     invoke-virtual/range {p1 .. p1}, Lcom/google/zxing/ResultPoint;->getX()F
@@ -227,31 +227,29 @@
 
     move-result v1
 
-    add-float/2addr v1, v0
+    add-float/2addr v0, v1
 
     invoke-virtual/range {p1 .. p1}, Lcom/google/zxing/ResultPoint;->getY()F
 
-    move-result v0
+    move-result v1
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/zxing/ResultPoint;->getY()F
 
     move-result v2
 
-    sub-float/2addr v0, v2
+    sub-float/2addr v1, v2
 
     invoke-virtual/range {p2 .. p2}, Lcom/google/zxing/ResultPoint;->getY()F
 
     move-result v2
 
-    add-float/2addr v2, v0
+    add-float/2addr v1, v2
 
-    move v14, v1
+    move v6, v4
 
-    move v15, v2
+    goto :goto_0
 
-    move v7, v9
-
-    :goto_0
+    :goto_1
     invoke-virtual/range {p0 .. p0}, Lcom/google/zxing/ResultPoint;->getX()F
 
     move-result v10
@@ -284,9 +282,9 @@
 
     const/high16 v8, 0x40600000    # 3.5f
 
-    move v4, v9
+    move v7, v6
 
-    move v6, v7
+    move v9, v4
 
     invoke-static/range {v2 .. v17}, Lcom/google/zxing/common/PerspectiveTransform;->quadrilateralToQuadrilateral(FFFFFFFFFFFFFFFF)Lcom/google/zxing/common/PerspectiveTransform;
 
@@ -429,31 +427,29 @@
     move v10, v14
 
     :goto_5
-    if-ne v15, v3, :cond_6
-
     move/from16 v16, v0
+
+    if-ne v15, v3, :cond_6
 
     move v0, v3
 
-    move/from16 p2, v5
+    move/from16 p2, v7
 
     move-object/from16 v3, p0
 
     goto :goto_6
 
     :cond_6
-    move-object/from16 v3, p0
-
-    move/from16 v16, v0
-
-    move/from16 p2, v5
-
     const/4 v0, 0x0
 
-    :goto_6
-    iget-object v5, v3, Lcom/google/zxing/qrcode/detector/Detector;->image:Lcom/google/zxing/common/BitMatrix;
+    move-object/from16 v3, p0
 
-    invoke-virtual {v5, v2, v10}, Lcom/google/zxing/common/BitMatrix;->get(II)Z
+    move/from16 p2, v7
+
+    :goto_6
+    iget-object v7, v3, Lcom/google/zxing/qrcode/detector/Detector;->image:Lcom/google/zxing/common/BitMatrix;
+
+    invoke-virtual {v7, v2, v10}, Lcom/google/zxing/common/BitMatrix;->get(II)Z
 
     move-result v2
 
@@ -486,12 +482,12 @@
     :cond_9
     add-int/2addr v14, v11
 
-    sub-int/2addr v9, v7
+    sub-int v9, v9, p2
 
     :cond_a
     add-int/2addr v13, v12
 
-    move/from16 v5, p2
+    move/from16 v7, p2
 
     move/from16 v0, v16
 
@@ -502,14 +498,10 @@
     goto :goto_3
 
     :cond_b
-    move/from16 p2, v5
-
     move v0, v10
 
     :goto_7
     if-ne v15, v0, :cond_c
-
-    move/from16 v5, p2
 
     invoke-static {v5, v6, v1, v4}, Lcom/google/zxing/common/detector/MathUtils;->distance(IIII)F
 
@@ -857,19 +849,17 @@
 
     if-ltz p2, :cond_0
 
-    new-instance p2, Lcom/google/zxing/qrcode/detector/AlignmentPatternFinder;
+    new-instance v2, Lcom/google/zxing/qrcode/detector/AlignmentPatternFinder;
 
     iget-object v3, p0, Lcom/google/zxing/qrcode/detector/Detector;->image:Lcom/google/zxing/common/BitMatrix;
 
     iget-object v9, p0, Lcom/google/zxing/qrcode/detector/Detector;->resultPointCallback:Lcom/google/zxing/ResultPointCallback;
 
-    move-object v2, p2
-
     move v8, p1
 
     invoke-direct/range {v2 .. v9}, Lcom/google/zxing/qrcode/detector/AlignmentPatternFinder;-><init>(Lcom/google/zxing/common/BitMatrix;IIIIFLcom/google/zxing/ResultPointCallback;)V
 
-    invoke-virtual {p2}, Lcom/google/zxing/qrcode/detector/AlignmentPatternFinder;->find()Lcom/google/zxing/qrcode/detector/AlignmentPattern;
+    invoke-virtual {v2}, Lcom/google/zxing/qrcode/detector/AlignmentPatternFinder;->find()Lcom/google/zxing/qrcode/detector/AlignmentPattern;
 
     move-result-object p0
 

@@ -38,8 +38,6 @@
 
     iget-object p0, p0, Lcom/android/camera/ui/Z;->a:Lcom/android/camera/ui/MotionDetectionView;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     const/high16 v0, 0x43000000    # 128.0f
 
     mul-float/2addr p1, v0

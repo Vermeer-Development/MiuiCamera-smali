@@ -161,12 +161,12 @@
 
     if-nez p0, :cond_1
 
-    return v0
+    goto :goto_0
 
     :cond_1
     const/16 p0, 0x1000
 
-    if-eq p2, p0, :cond_4
+    if-eq p2, p0, :cond_3
 
     const/16 p0, 0x2000
 
@@ -178,9 +178,9 @@
 
     const p0, 0x102003a
 
-    if-eq p2, p0, :cond_4
+    if-eq p2, p0, :cond_3
 
-    return v0
+    goto :goto_0
 
     :cond_2
     invoke-virtual {p1}, Landroid/view/View;->getHeight()I
@@ -213,7 +213,7 @@
 
     move-result p2
 
-    if-eq p0, p2, :cond_3
+    if-eq p0, p2, :cond_4
 
     invoke-virtual {p1}, Landroid/view/View;->getScrollX()I
 
@@ -232,9 +232,6 @@
     return p3
 
     :cond_3
-    return v0
-
-    :cond_4
     invoke-virtual {p1}, Landroid/view/View;->getHeight()I
 
     move-result p0
@@ -269,7 +266,7 @@
 
     move-result p2
 
-    if-eq p0, p2, :cond_5
+    if-eq p0, p2, :cond_4
 
     invoke-virtual {p1}, Landroid/view/View;->getScrollX()I
 
@@ -287,6 +284,7 @@
 
     return p3
 
-    :cond_5
+    :cond_4
+    :goto_0
     return v0
 .end method

@@ -14,16 +14,16 @@
 
 
 # virtual methods
-.method public final fj()V
+.method public final gj()V
     .locals 6
 
-    invoke-static {p0}, Lr5/c;->f(Landroid/app/Activity;)Z
+    invoke-static {p0}, Lt5/c;->f(Landroid/app/Activity;)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
@@ -56,7 +56,7 @@
 
     iput v2, p0, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->f:I
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/settings/PreferenceExtraActivity;->ej()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/settings/PreferenceExtraActivity;->fj()Ljava/lang/String;
 
     move-result-object v2
 
@@ -104,7 +104,7 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->e:Lcom/android/camera/fragment/settings/BasePreferenceFragment;
 
-    invoke-virtual {v1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->sf()I
+    invoke-virtual {v1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->uf()I
 
     move-result v1
 
@@ -126,7 +126,7 @@
 
     invoke-virtual {v0, v1}, Lmiuix/appcompat/app/ActionBar;->k(Lcom/android/camera/fragment/settings/SettingsActionBarStrategy;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :try_start_0

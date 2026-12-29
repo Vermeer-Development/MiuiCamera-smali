@@ -319,9 +319,9 @@
 
     move-result v5
 
-    const/4 v0, -0x1
+    const/4 p0, -0x1
 
-    if-ne v5, v0, :cond_0
+    if-ne v5, p0, :cond_0
 
     const/4 p0, 0x0
 
@@ -329,21 +329,31 @@
 
     .line 5
     :cond_0
-    iget v0, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferPosition:I
+    iget p0, v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferPosition:I
 
-    add-int/2addr v0, v5
+    add-int/2addr p0, v5
 
-    iput v0, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferLength:I
+    iput p0, v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferLength:I
+
+    move-object p0, v1
+
+    move p1, v4
+
+    move p2, v6
 
     goto :goto_0
 
-    .line 6
     :cond_1
-    iget p2, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferPosition:I
+    move-object v1, p0
 
-    add-int/2addr p2, p1
+    move v4, p1
 
-    iput p2, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferPosition:I
+    .line 6
+    iget p0, v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferPosition:I
+
+    add-int/2addr p0, v4
+
+    iput p0, v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferPosition:I
 
     const/4 p0, 0x1
 
@@ -410,42 +420,46 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->readFromUpstream([BIIIZ)I
 
-    move-result p3
+    move-result p0
 
-    const/4 v0, -0x1
+    const/4 p3, -0x1
 
-    if-ne p3, v0, :cond_0
+    if-ne p0, p3, :cond_0
 
-    return v0
+    return p3
 
     :cond_0
-    iget v0, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferLength:I
+    iget p3, v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferLength:I
 
-    add-int/2addr v0, p3
+    add-int/2addr p3, p0
 
-    iput v0, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferLength:I
+    iput p3, v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferLength:I
 
     goto :goto_0
 
     :cond_1
-    invoke-static {p3, v0}, Ljava/lang/Math;->min(II)I
+    move-object v1, p0
 
-    move-result p3
+    move v4, p3
+
+    invoke-static {v4, v0}, Ljava/lang/Math;->min(II)I
+
+    move-result p0
 
     :goto_0
-    iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBuffer:[B
+    iget-object p3, v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBuffer:[B
 
-    iget v1, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferPosition:I
+    iget v0, v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferPosition:I
 
-    invoke-static {v0, v1, p1, p2, p3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {p3, v0, p1, p2, p0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    iget p1, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferPosition:I
+    iget p1, v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferPosition:I
 
-    add-int/2addr p1, p3
+    add-int/2addr p1, p0
 
-    iput p1, p0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferPosition:I
+    iput p1, v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->peekBufferPosition:I
 
-    return p3
+    return p0
 .end method
 
 .method public peekFully([BII)V
@@ -528,8 +542,13 @@
 
     move-result v0
 
+    goto :goto_0
+
     :cond_0
-    invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->commitBytesRead(I)V
+    move-object v1, p0
+
+    :goto_0
+    invoke-direct {v1, v0}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->commitBytesRead(I)V
 
     return v0
 .end method
@@ -589,20 +608,21 @@
 
     goto :goto_0
 
-    .line 3
     :cond_0
-    invoke-direct {p0, v5}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->commitBytesRead(I)V
+    move-object v1, p0
+
+    .line 3
+    invoke-direct {v1, v5}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->commitBytesRead(I)V
 
     if-eq v5, v0, :cond_1
 
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -687,8 +707,13 @@
 
     move-result v0
 
+    goto :goto_0
+
     :cond_0
-    invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->commitBytesRead(I)V
+    move-object v1, p0
+
+    :goto_0
+    invoke-direct {v1, v0}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->commitBytesRead(I)V
 
     return v0
 .end method
@@ -758,19 +783,20 @@
 
     goto :goto_0
 
-    .line 5
     :cond_0
-    invoke-direct {p0, v5}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->commitBytesRead(I)V
+    move-object v1, p0
+
+    .line 5
+    invoke-direct {v1, v5}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->commitBytesRead(I)V
 
     if-eq v5, v0, :cond_1
 
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method

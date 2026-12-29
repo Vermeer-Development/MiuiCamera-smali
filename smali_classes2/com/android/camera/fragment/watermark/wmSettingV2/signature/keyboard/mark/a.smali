@@ -4,7 +4,7 @@
 
 
 # static fields
-.field public static final a:LV2/a;
+.field public static final a:LX2/a;
 
 .field public static final b:Lokhttp3/CacheControl;
 
@@ -13,9 +13,9 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 8
+    .locals 7
 
-    new-instance v2, LJ8/f$a$a;
+    new-instance v2, LL8/g$a$a;
 
     new-instance v0, Ljava/io/File;
 
@@ -33,7 +33,7 @@
 
     const-string v3, "/photo_editor"
 
-    invoke-static {v1, v3}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v3}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -41,7 +41,7 @@
 
     invoke-direct {v0, v1, v3}, Ljava/io/File;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-direct {v2, v0}, LJ8/f$a$a;-><init>(Ljava/io/File;)V
+    invoke-direct {v2, v0}, LL8/g$a$a;-><init>(Ljava/io/File;)V
 
     new-instance v0, Lokhttp3/CacheControl$Builder;
 
@@ -69,7 +69,7 @@
 
     sput-object v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/mark/a;->c:Lokhttp3/CacheControl;
 
-    new-instance v7, LJ8/f$a;
+    new-instance v0, LL8/g$a;
 
     const/4 v4, 0x0
 
@@ -81,17 +81,15 @@
 
     const/16 v6, 0x3ee
 
-    move-object v0, v7
+    invoke-direct/range {v0 .. v6}, LL8/g$a;-><init>(Ljava/lang/String;LL8/g$a$a;LZ7/a$b;LPj/a;Ljava/util/List;I)V
 
-    invoke-direct/range {v0 .. v6}, LJ8/f$a;-><init>(Ljava/lang/String;LJ8/f$a$a;LX7/a$b;LMj/a;Ljava/util/List;I)V
-
-    invoke-static {v7}, LJ8/f;->a(LJ8/f$a;)LJj/z;
+    invoke-static {v0}, LL8/g;->a(LL8/g$a;)LMj/y;
 
     move-result-object v0
 
-    const-class v1, LV2/a;
+    const-class v1, LX2/a;
 
-    invoke-virtual {v0, v1}, LJj/z;->b(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, LMj/y;->b(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -99,9 +97,9 @@
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v0, LV2/a;
+    check-cast v0, LX2/a;
 
-    sput-object v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/mark/a;->a:LV2/a;
+    sput-object v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/mark/a;->a:LX2/a;
 
     return-void
 .end method

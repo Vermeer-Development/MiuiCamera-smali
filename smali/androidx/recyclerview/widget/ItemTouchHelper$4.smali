@@ -112,7 +112,7 @@
 
     invoke-virtual {v0, v1, p0}, Landroidx/recyclerview/widget/ItemTouchHelper$Callback;->onSwiped(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object v0, p0, Landroidx/recyclerview/widget/ItemTouchHelper$4;->this$0:Landroidx/recyclerview/widget/ItemTouchHelper;
@@ -122,6 +122,5 @@
     invoke-virtual {v0, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     :cond_2
-    :goto_0
     return-void
 .end method

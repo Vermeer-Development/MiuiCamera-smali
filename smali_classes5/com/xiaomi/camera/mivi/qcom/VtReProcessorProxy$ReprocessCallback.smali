@@ -77,7 +77,7 @@
 
     invoke-static {p0, p1}, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->a(Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x0
@@ -90,7 +90,6 @@
 
     invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -101,7 +100,7 @@
 
     const-string p0, "onJpegAvailable: "
 
-    invoke-static {p0, p2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -121,7 +120,7 @@
 
     const-string p3, "onJpegImageAvailable: "
 
-    invoke-static {p3, p2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p3
 
@@ -193,7 +192,7 @@
 
     invoke-static {p0, p1, p2}, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->b(Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;Landroid/media/Image;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string p0, "onJpegImageAvailable: but host VtReProcessorProxy is recycle"
@@ -202,7 +201,6 @@
 
     invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -213,7 +211,7 @@
 
     const-string p0, "onTuningImageAvailable: "
 
-    invoke-static {p0, p2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -235,7 +233,7 @@
 
     const-string p0, "onYuvAvailable: "
 
-    invoke-static {p0, p2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

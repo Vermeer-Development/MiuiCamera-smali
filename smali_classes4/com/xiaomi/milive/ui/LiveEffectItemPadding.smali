@@ -4,18 +4,18 @@
 
 
 # instance fields
-.field public final a:Lcd/a;
+.field public final a:Led/a;
 
 .field public final b:I
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lcd/a;)V
+.method public constructor <init>(Landroid/content/Context;Led/a;)V
     .locals 0
 
     invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;-><init>()V
 
-    iput-object p2, p0, Lcom/xiaomi/milive/ui/LiveEffectItemPadding;->a:Lcd/a;
+    iput-object p2, p0, Lcom/xiaomi/milive/ui/LiveEffectItemPadding;->a:Led/a;
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -37,11 +37,11 @@
 .method public final a(I)Z
     .locals 2
 
-    iget-object p0, p0, Lcom/xiaomi/milive/ui/LiveEffectItemPadding;->a:Lcd/a;
+    iget-object p0, p0, Lcom/xiaomi/milive/ui/LiveEffectItemPadding;->a:Led/a;
 
-    iget v0, p0, Lcd/a;->d:I
+    iget v0, p0, Led/a;->d:I
 
-    iget p0, p0, Lcd/a;->e:I
+    iget p0, p0, Led/a;->e:I
 
     if-eqz p1, :cond_0
 
@@ -63,12 +63,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -79,7 +78,7 @@
 
     move-result p3
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
@@ -127,7 +126,7 @@
     :goto_1
     invoke-virtual {p1, v1, v2, p0, v2}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_3
+    return-void
 
     :cond_2
     invoke-virtual {p0, p3}, Lcom/xiaomi/milive/ui/LiveEffectItemPadding;->a(I)Z
@@ -144,6 +143,5 @@
     :goto_2
     invoke-virtual {p1, v2, v2, v2, v1}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_3
     return-void
 .end method

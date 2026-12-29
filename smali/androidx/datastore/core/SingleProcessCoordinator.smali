@@ -20,32 +20,32 @@
         "(Ljava/lang/String;)V",
         "T",
         "Lkotlin/Function1;",
-        "Lof/e;",
+        "Lrf/e;",
         "",
         "block",
         "lock",
-        "(Lzf/l;Lof/e;)Ljava/lang/Object;",
+        "(LCf/l;Lrf/e;)Ljava/lang/Object;",
         "Lkotlin/Function2;",
         "",
         "tryLock",
-        "(Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(LCf/p;Lrf/e;)Ljava/lang/Object;",
         "",
         "getVersion",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "incrementAndGetVersion",
         "Ljava/lang/String;",
-        "Lbh/a;",
+        "Lfh/a;",
         "mutex",
-        "Lbh/a;",
+        "Lfh/a;",
         "Landroidx/datastore/core/AtomicInt;",
         "version",
         "Landroidx/datastore/core/AtomicInt;",
-        "LVg/e;",
-        "Lkf/A;",
+        "LYg/f;",
+        "Lnf/x;",
         "updateNotifications",
-        "LVg/e;",
+        "LYg/f;",
         "getUpdateNotifications",
-        "()LVg/e;",
+        "()LYg/f;",
         "datastore-core_release"
     }
     k = 0x1
@@ -61,13 +61,13 @@
 # instance fields
 .field private final filePath:Ljava/lang/String;
 
-.field private final mutex:Lbh/a;
+.field private final mutex:Lfh/a;
 
-.field private final updateNotifications:LVg/e;
+.field private final updateNotifications:LYg/f;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LVg/e<",
-            "Lkf/A;",
+            "LYg/f<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -88,11 +88,11 @@
 
     iput-object p1, p0, Landroidx/datastore/core/SingleProcessCoordinator;->filePath:Ljava/lang/String;
 
-    invoke-static {}, Lbh/d;->a()Lbh/c;
+    invoke-static {}, Lfh/d;->a()Lfh/c;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/datastore/core/SingleProcessCoordinator;->mutex:Lbh/a;
+    iput-object p1, p0, Landroidx/datastore/core/SingleProcessCoordinator;->mutex:Lfh/a;
 
     new-instance p1, Landroidx/datastore/core/AtomicInt;
 
@@ -106,41 +106,41 @@
 
     const/4 v0, 0x0
 
-    invoke-direct {p1, v0}, Landroidx/datastore/core/SingleProcessCoordinator$updateNotifications$1;-><init>(Lof/e;)V
+    invoke-direct {p1, v0}, Landroidx/datastore/core/SingleProcessCoordinator$updateNotifications$1;-><init>(Lrf/e;)V
 
-    new-instance v0, LVg/A;
+    new-instance v0, LYg/D;
 
-    invoke-direct {v0, p1}, LVg/A;-><init>(Lzf/p;)V
+    invoke-direct {v0, p1}, LYg/D;-><init>(LCf/p;)V
 
-    iput-object v0, p0, Landroidx/datastore/core/SingleProcessCoordinator;->updateNotifications:LVg/e;
+    iput-object v0, p0, Landroidx/datastore/core/SingleProcessCoordinator;->updateNotifications:LYg/f;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public getUpdateNotifications()LVg/e;
+.method public getUpdateNotifications()LYg/f;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LVg/e<",
-            "Lkf/A;",
+            "LYg/f<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/datastore/core/SingleProcessCoordinator;->updateNotifications:LVg/e;
+    iget-object p0, p0, Landroidx/datastore/core/SingleProcessCoordinator;->updateNotifications:LYg/f;
 
     return-object p0
 .end method
 
-.method public getVersion(Lof/e;)Ljava/lang/Object;
+.method public getVersion(Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Ljava/lang/Integer;",
             ">;)",
@@ -161,12 +161,12 @@
     return-object p1
 .end method
 
-.method public incrementAndGetVersion(Lof/e;)Ljava/lang/Object;
+.method public incrementAndGetVersion(Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Ljava/lang/Integer;",
             ">;)",
@@ -187,20 +187,20 @@
     return-object p1
 .end method
 
-.method public lock(Lzf/l;Lof/e;)Ljava/lang/Object;
+.method public lock(LCf/l;Lrf/e;)Ljava/lang/Object;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -231,12 +231,12 @@
     :cond_0
     new-instance v0, Landroidx/datastore/core/SingleProcessCoordinator$lock$1;
 
-    invoke-direct {v0, p0, p2}, Landroidx/datastore/core/SingleProcessCoordinator$lock$1;-><init>(Landroidx/datastore/core/SingleProcessCoordinator;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Landroidx/datastore/core/SingleProcessCoordinator$lock$1;-><init>(Landroidx/datastore/core/SingleProcessCoordinator;Lrf/e;)V
 
     :goto_0
     iget-object p2, v0, Landroidx/datastore/core/SingleProcessCoordinator$lock$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Landroidx/datastore/core/SingleProcessCoordinator$lock$1;->label:I
 
@@ -254,19 +254,19 @@
 
     iget-object p0, v0, Landroidx/datastore/core/SingleProcessCoordinator$lock$1;->L$0:Ljava/lang/Object;
 
-    check-cast p0, Lbh/a;
+    check-cast p0, Lfh/a;
 
     :try_start_0
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_2
+    goto :goto_3
 
     :catchall_0
     move-exception p1
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -280,20 +280,20 @@
     :cond_2
     iget-object p0, v0, Landroidx/datastore/core/SingleProcessCoordinator$lock$1;->L$1:Ljava/lang/Object;
 
-    check-cast p0, Lbh/a;
+    check-cast p0, Lfh/a;
 
     iget-object p1, v0, Landroidx/datastore/core/SingleProcessCoordinator$lock$1;->L$0:Ljava/lang/Object;
 
-    check-cast p1, Lzf/l;
+    check-cast p1, LCf/l;
 
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
     :cond_3
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    iget-object p0, p0, Landroidx/datastore/core/SingleProcessCoordinator;->mutex:Lbh/a;
+    iget-object p0, p0, Landroidx/datastore/core/SingleProcessCoordinator;->mutex:Lfh/a;
 
     iput-object p1, v0, Landroidx/datastore/core/SingleProcessCoordinator$lock$1;->L$0:Ljava/lang/Object;
 
@@ -301,13 +301,13 @@
 
     iput v4, v0, Landroidx/datastore/core/SingleProcessCoordinator$lock$1;->label:I
 
-    invoke-interface {p0, v0}, Lbh/a;->b(Lqf/c;)Ljava/lang/Object;
+    invoke-interface {p0, v0}, Lfh/a;->b(Ltf/c;)Ljava/lang/Object;
 
     move-result-object p2
 
     if-ne p2, v1, :cond_4
 
-    return-object v1
+    goto :goto_2
 
     :cond_4
     :goto_1
@@ -318,7 +318,7 @@
 
     iput v3, v0, Landroidx/datastore/core/SingleProcessCoordinator$lock$1;->label:I
 
-    invoke-interface {p1, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p2
     :try_end_1
@@ -326,36 +326,37 @@
 
     if-ne p2, v1, :cond_5
 
+    :goto_2
     return-object v1
 
     :cond_5
-    :goto_2
-    invoke-interface {p0, v5}, Lbh/a;->c(Ljava/lang/Object;)V
+    :goto_3
+    invoke-interface {p0, v5}, Lfh/a;->c(Ljava/lang/Object;)V
 
     return-object p2
 
-    :goto_3
-    invoke-interface {p0, v5}, Lbh/a;->c(Ljava/lang/Object;)V
+    :goto_4
+    invoke-interface {p0, v5}, Lfh/a;->c(Ljava/lang/Object;)V
 
     throw p1
 .end method
 
-.method public tryLock(Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public tryLock(LCf/p;Lrf/e;)Ljava/lang/Object;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Ljava/lang/Boolean;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -386,12 +387,12 @@
     :cond_0
     new-instance v0, Landroidx/datastore/core/SingleProcessCoordinator$tryLock$1;
 
-    invoke-direct {v0, p0, p2}, Landroidx/datastore/core/SingleProcessCoordinator$tryLock$1;-><init>(Landroidx/datastore/core/SingleProcessCoordinator;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Landroidx/datastore/core/SingleProcessCoordinator$tryLock$1;-><init>(Landroidx/datastore/core/SingleProcessCoordinator;Lrf/e;)V
 
     :goto_0
     iget-object p2, v0, Landroidx/datastore/core/SingleProcessCoordinator$tryLock$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Landroidx/datastore/core/SingleProcessCoordinator$tryLock$1;->label:I
 
@@ -407,10 +408,10 @@
 
     iget-object p1, v0, Landroidx/datastore/core/SingleProcessCoordinator$tryLock$1;->L$0:Ljava/lang/Object;
 
-    check-cast p1, Lbh/a;
+    check-cast p1, Lfh/a;
 
     :try_start_0
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -431,11 +432,11 @@
     throw p0
 
     :cond_2
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    iget-object p0, p0, Landroidx/datastore/core/SingleProcessCoordinator;->mutex:Lbh/a;
+    iget-object p0, p0, Landroidx/datastore/core/SingleProcessCoordinator;->mutex:Lfh/a;
 
-    invoke-interface {p0, v4}, Lbh/a;->a(Ljava/lang/Object;)Z
+    invoke-interface {p0, v4}, Lfh/a;->a(Ljava/lang/Object;)Z
 
     move-result p2
 
@@ -450,7 +451,7 @@
 
     iput v3, v0, Landroidx/datastore/core/SingleProcessCoordinator$tryLock$1;->label:I
 
-    invoke-interface {p1, v2, v0}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2, v0}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
     :try_end_1
@@ -472,7 +473,7 @@
     :goto_1
     if-eqz p0, :cond_4
 
-    invoke-interface {p1, v4}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p1, v4}, Lfh/a;->c(Ljava/lang/Object;)V
 
     :cond_4
     return-object p2
@@ -491,7 +492,7 @@
     :goto_2
     if-eqz p0, :cond_5
 
-    invoke-interface {p1, v4}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p1, v4}, Lfh/a;->c(Ljava/lang/Object;)V
 
     :cond_5
     throw p2

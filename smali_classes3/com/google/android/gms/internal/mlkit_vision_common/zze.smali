@@ -46,10 +46,6 @@
 
 .method public static zza(Ljava/lang/String;)Z
     .locals 0
-    .param p0    # Ljava/lang/String;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-eqz p0, :cond_1
 

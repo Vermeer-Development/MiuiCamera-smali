@@ -31,21 +31,21 @@
 
 
 # instance fields
-.field private final appInfoProvider:Ljf/a;
+.field private final appInfoProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/ApplicationInfo;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final blockingDispatcherProvider:Ljf/a;
+.field private final blockingDispatcherProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
-            "Lof/h;",
+            "Lmf/a<",
+            "Lrf/g;",
             ">;"
         }
     .end annotation
@@ -53,39 +53,39 @@
 
 
 # direct methods
-.method public constructor <init>(Ljf/a;Ljf/a;)V
+.method public constructor <init>(Lmf/a;Lmf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/ApplicationInfo;",
             ">;",
-            "Ljf/a<",
-            "Lof/h;",
+            "Lmf/a<",
+            "Lrf/g;",
             ">;)V"
         }
     .end annotation
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;->appInfoProvider:Ljf/a;
+    iput-object p1, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;->appInfoProvider:Lmf/a;
 
-    iput-object p2, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;->blockingDispatcherProvider:Ljf/a;
+    iput-object p2, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;->blockingDispatcherProvider:Lmf/a;
 
     return-void
 .end method
 
-.method public static create(Ljf/a;Ljf/a;)Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;
+.method public static create(Lmf/a;Lmf/a;)Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/ApplicationInfo;",
             ">;",
-            "Ljf/a<",
-            "Lof/h;",
+            "Lmf/a<",
+            "Lrf/g;",
             ">;)",
             "Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;"
         }
@@ -93,17 +93,17 @@
 
     new-instance v0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;-><init>(Ljf/a;Ljf/a;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;-><init>(Lmf/a;Lmf/a;)V
 
     return-object v0
 .end method
 
-.method public static newInstance(Lcom/google/firebase/sessions/ApplicationInfo;Lof/h;)Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;
+.method public static newInstance(Lcom/google/firebase/sessions/ApplicationInfo;Lrf/g;)Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;
     .locals 1
 
     new-instance v0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;-><init>(Lcom/google/firebase/sessions/ApplicationInfo;Lof/h;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;-><init>(Lcom/google/firebase/sessions/ApplicationInfo;Lrf/g;)V
 
     return-object v0
 .end method
@@ -114,23 +114,23 @@
     .locals 1
 
     .line 2
-    iget-object v0, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;->appInfoProvider:Ljf/a;
+    iget-object v0, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;->appInfoProvider:Lmf/a;
 
-    invoke-interface {v0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Lcom/google/firebase/sessions/ApplicationInfo;
 
-    iget-object p0, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;->blockingDispatcherProvider:Ljf/a;
+    iget-object p0, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;->blockingDispatcherProvider:Lmf/a;
 
-    invoke-interface {p0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {p0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lof/h;
+    check-cast p0, Lrf/g;
 
-    invoke-static {v0, p0}, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;->newInstance(Lcom/google/firebase/sessions/ApplicationInfo;Lof/h;)Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;
+    invoke-static {v0, p0}, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher_Factory;->newInstance(Lcom/google/firebase/sessions/ApplicationInfo;Lrf/g;)Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;
 
     move-result-object p0
 

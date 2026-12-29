@@ -14,7 +14,7 @@
 # instance fields
 .field public a:Z
 
-.field public b:Lpi/c;
+.field public b:Lti/c;
 
 .field public c:Landroid/graphics/Rect;
 
@@ -61,7 +61,7 @@
 
     if-eqz v0, :cond_4
 
-    iget-object v0, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lpi/c;
+    iget-object v0, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lti/c;
 
     if-eqz v0, :cond_4
 
@@ -100,9 +100,9 @@
 
     invoke-direct {v3, v1, v2}, Landroid/graphics/Point;-><init>(II)V
 
-    iget-object v4, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lpi/c;
+    iget-object v4, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lti/c;
 
-    invoke-interface {v4}, Lpi/c;->c()Landroid/view/View;
+    invoke-interface {v4}, Lti/c;->c()Landroid/view/View;
 
     move-result-object v4
 
@@ -178,20 +178,20 @@
 
     iput v8, v5, Landroid/graphics/Rect;->bottom:I
 
-    iget-object v4, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lpi/c;
+    iget-object v4, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lti/c;
 
-    invoke-interface {v4, v5, v0, v3, p0}, Lpi/c;->f(Landroid/graphics/Rect;Landroid/graphics/Point;Landroid/graphics/Point;Lmiuix/internal/widget/ActionSheetRootView;)Landroid/graphics/Point;
+    invoke-interface {v4, v5, v0, v3, p0}, Lti/c;->f(Landroid/graphics/Rect;Landroid/graphics/Point;Landroid/graphics/Point;Lmiuix/internal/widget/ActionSheetRootView;)Landroid/graphics/Point;
 
     move-result-object v0
 
     goto :goto_1
 
     :cond_2
-    iget-object v4, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lpi/c;
+    iget-object v4, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lti/c;
 
     iget-object v5, p0, Lmiuix/internal/widget/ActionSheetRootView;->c:Landroid/graphics/Rect;
 
-    invoke-interface {v4, v5, v0, v3, p0}, Lpi/c;->f(Landroid/graphics/Rect;Landroid/graphics/Point;Landroid/graphics/Point;Lmiuix/internal/widget/ActionSheetRootView;)Landroid/graphics/Point;
+    invoke-interface {v4, v5, v0, v3, p0}, Lti/c;->f(Landroid/graphics/Rect;Landroid/graphics/Point;Landroid/graphics/Point;Lmiuix/internal/widget/ActionSheetRootView;)Landroid/graphics/Point;
 
     move-result-object v0
 
@@ -267,7 +267,7 @@
 
     invoke-static {v1, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    sget-boolean p1, Lwi/a;->b:Z
+    sget-boolean p1, LAi/a;->b:Z
 
     const/16 v2, 0x2eb
 
@@ -357,21 +357,21 @@
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    goto :goto_1
+    return-void
 
     :cond_5
-    sget-boolean p1, Lwi/a;->g:Z
+    sget-boolean p1, LAi/a;->g:Z
 
     iget-object v0, p0, Lmiuix/internal/widget/a;->a:Landroid/content/Context;
 
     if-eqz p1, :cond_6
 
-    invoke-static {v0}, Lwi/b;->c(Landroid/content/Context;)Z
+    invoke-static {v0}, LAi/b;->c(Landroid/content/Context;)Z
 
     move-result p1
 
     :cond_6
-    invoke-static {v0}, LWh/a;->f(Landroid/content/Context;)Z
+    invoke-static {v0}, Lai/a;->f(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -417,9 +417,11 @@
     :cond_8
     iget-object p1, p0, Lmiuix/internal/widget/a;->d:Lmiuix/internal/widget/ActionSheetRootView;
 
-    new-instance v0, Lpi/e;
+    new-instance v0, LGe/e;
 
-    invoke-direct {v0, p0}, Lpi/e;-><init>(Lmiuix/internal/widget/a;)V
+    const/4 v2, 0x1
+
+    invoke-direct {v0, p0, v2}, LGe/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -429,7 +431,6 @@
     invoke-static {v1, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_a
-    :goto_1
     return-void
 .end method
 
@@ -444,11 +445,11 @@
 
     iput-object v0, p0, Lmiuix/internal/widget/ActionSheetRootView;->f:Lmiuix/internal/widget/ActionSheetRootView$a;
 
-    iget-object v0, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lpi/c;
+    iget-object v0, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lti/c;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, Lpi/c;->c()Landroid/view/View;
+    invoke-interface {v0}, Lti/c;->c()Landroid/view/View;
 
     move-result-object v0
 
@@ -471,11 +472,11 @@
 
     invoke-super {p0}, Landroid/view/View;->onDetachedFromWindow()V
 
-    iget-object v0, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lpi/c;
+    iget-object v0, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lti/c;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, Lpi/c;->c()Landroid/view/View;
+    invoke-interface {v0}, Lti/c;->c()Landroid/view/View;
 
     move-result-object v0
 
@@ -506,7 +507,7 @@
 .method public final onMeasure(II)V
     .locals 1
 
-    sget v0, LCh/a$h;->action_sheet_content_panel:I
+    sget v0, LGh/a$h;->action_sheet_content_panel:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -529,10 +530,10 @@
     return-void
 .end method
 
-.method public setContentController(Lpi/c;)V
+.method public setContentController(Lti/c;)V
     .locals 0
 
-    iput-object p1, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lpi/c;
+    iput-object p1, p0, Lmiuix/internal/widget/ActionSheetRootView;->b:Lti/c;
 
     return-void
 .end method

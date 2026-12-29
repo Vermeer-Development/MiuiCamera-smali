@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/v;
+.implements LX3/v;
 .implements Lcom/android/camera/ui/DollyProcessView$b;
 
 
@@ -24,7 +24,7 @@
 
 
 # virtual methods
-.method public final Jh()V
+.method public final Kh()V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -36,7 +36,7 @@
     return-void
 .end method
 
-.method public final W9()V
+.method public final U9()V
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/features/mode/cinematic/FragmentCinematicDollyProcess;->a:Lcom/android/camera/ui/DollyProcessView;
@@ -49,15 +49,15 @@
 
     move-result-object v0
 
-    invoke-static {}, La4/c;->impl()Ljava/util/Optional;
+    invoke-static {}, Lc4/c;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LA/t;
+    new-instance v2, LC/f;
 
-    const/16 v3, 0xd
+    const/16 v3, 0x10
 
-    invoke-direct {v2, v3}, LA/t;-><init>(I)V
+    invoke-direct {v2, v3}, LC/f;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -111,7 +111,33 @@
     return-void
 .end method
 
-.method public final Wc()Z
+.method public final getFragmentId()I
+    .locals 0
+
+    const/16 p0, 0xd5
+
+    return p0
+.end method
+
+.method public final getLayoutResourceId()I
+    .locals 0
+
+    const p0, 0x7f0e00bb
+
+    return p0
+.end method
+
+.method public final getLogTag()Ljava/lang/String;
+    .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    const-string p0, "FragmentCinematicDollyProcess"
+
+    return-object p0
+.end method
+
+.method public final id()Z
     .locals 3
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -156,17 +182,17 @@
 
     check-cast v0, Lcom/android/camera/ActivityBase;
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
-    invoke-interface {v0}, Lcom/android/camera/module/M;->getUserEventMgr()Ls3/i;
+    invoke-interface {v0}, Lcom/android/camera/module/H;->getUserEventMgr()Lu3/j;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/i;->isIgnoreTouchEvent()Z
+    invoke-interface {v0}, Lu3/j;->isIgnoreTouchEvent()Z
 
     move-result v0
 
@@ -186,32 +212,6 @@
     const/4 p0, 0x1
 
     return p0
-.end method
-
-.method public final getFragmentId()I
-    .locals 0
-
-    const/16 p0, 0xd5
-
-    return p0
-.end method
-
-.method public final getLayoutResourceId()I
-    .locals 0
-
-    const p0, 0x7f0e00bb
-
-    return p0
-.end method
-
-.method public final getLogTag()Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    const-string p0, "FragmentCinematicDollyProcess"
-
-    return-object p0
 .end method
 
 .method public final initView(Landroid/view/View;)V
@@ -237,17 +237,17 @@
 
     invoke-virtual {p1, p0}, Lcom/android/camera/ui/DollyProcessView;->setIndexClickListener(Lcom/android/camera/ui/DollyProcessView$b;)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class v0, Lf0/q;
+    const-class v0, Lh0/r;
 
-    invoke-virtual {p1, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/q;
+    check-cast p1, Lh0/r;
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -261,17 +261,17 @@
 
     move-result-object p1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/r;
+    const-class v1, Lh0/s;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/r;
+    check-cast v0, Lh0/s;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -399,30 +399,30 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/v;
+    const-class v0, LX3/v;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/v;
+    const-class v0, LX3/v;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -482,11 +482,11 @@
 
     check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->h()I
+    invoke-static {}, Lu0/b;->h()I
 
     move-result p2
 
-    invoke-static {}, Ls0/b;->w()I
+    invoke-static {}, Lu0/b;->w()I
 
     move-result v0
 
@@ -520,13 +520,13 @@
 
     check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->s()I
+    invoke-static {}, Lu0/b;->s()I
 
     move-result p2
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result p2
 
@@ -585,7 +585,7 @@
 
     check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->h()I
+    invoke-static {}, Lu0/b;->h()I
 
     move-result p2
 

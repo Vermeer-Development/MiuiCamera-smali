@@ -1,23 +1,21 @@
-.class public LS5/e;
-.super Ljava/lang/Object;
+.class public final LS5/e;
+.super LIg/k;
 .source "SourceFile"
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public a:I
 
-.field public final b:Landroid/graphics/Rect;
+.field public b:I
 
+.field public c:I
 
-# direct methods
-.method public constructor <init>(Landroid/graphics/Rect;Ljava/lang/String;)V
-    .locals 0
+.field public d:I
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public e:I
 
-    iput-object p2, p0, LS5/e;->a:Ljava/lang/String;
+.field public f:I
 
-    iput-object p1, p0, LS5/e;->b:Landroid/graphics/Rect;
+.field public g:Ljava/nio/FloatBuffer;
 
-    return-void
-.end method
+.field public h:Ljava/nio/FloatBuffer;

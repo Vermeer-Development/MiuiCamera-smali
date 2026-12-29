@@ -124,12 +124,11 @@
 
     sget-object p0, Lcom/google/firebase/crashlytics/internal/common/DeliveryMechanism;->APP_STORE:Lcom/google/firebase/crashlytics/internal/common/DeliveryMechanism;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Lcom/google/firebase/crashlytics/internal/common/DeliveryMechanism;->DEVELOPER:Lcom/google/firebase/crashlytics/internal/common/DeliveryMechanism;
 
-    :goto_0
     return-object p0
 .end method
 

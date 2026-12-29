@@ -188,7 +188,7 @@
     :goto_0
     monitor-exit v0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit v0
@@ -198,7 +198,6 @@
     throw v1
 
     :cond_1
-    :goto_2
     return-void
 .end method
 
@@ -219,14 +218,13 @@
     .line 6
     invoke-virtual {p0}, Lcom/xiaomi/onetrack/c/z;->c()V
 
-    goto :goto_0
+    return-void
 
     .line 7
     :cond_0
     invoke-virtual {p0}, Lcom/xiaomi/onetrack/c/z;->d()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

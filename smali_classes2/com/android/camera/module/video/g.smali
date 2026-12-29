@@ -10,7 +10,7 @@
 # instance fields
 .field public a:Z
 
-.field public b:LUe/f;
+.field public b:LWe/f;
 
 .field public c:I
 
@@ -47,20 +47,20 @@
 .method public final a(Lcom/android/camera/ui/h0;)V
     .locals 1
 
-    sget-object v0, LRe/d;->m:LRe/d;
+    sget-object v0, LTe/d;->m:LTe/d;
 
-    invoke-interface {p1, v0}, Lcom/android/camera/ui/h0;->i(LRe/d;)V
+    invoke-interface {p1, v0}, Lcom/android/camera/ui/h0;->c(LTe/d;)V
 
     monitor-enter p0
 
     :try_start_0
-    iget-object p1, p0, Lcom/android/camera/module/video/g;->b:LUe/f;
+    iget-object p1, p0, Lcom/android/camera/module/video/g;->b:LWe/f;
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p1, LUe/e;->a:LUe/c;
+    iget-object p1, p1, LWe/e;->a:LWe/c;
 
-    iget-object p1, p1, LUe/c;->a:Landroid/opengl/EGLDisplay;
+    iget-object p1, p1, LWe/c;->a:Landroid/opengl/EGLDisplay;
 
     invoke-static {p1}, Lcom/xiaomi/gl/MIGL;->eglMakeNoCurrent(Landroid/opengl/EGLDisplay;)Z
 
@@ -82,13 +82,13 @@
 .method public final b(Lcom/android/camera/ui/h0;I)V
     .locals 3
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->P1()Z
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->P1()Z
 
     move-result v0
 
@@ -102,13 +102,13 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
     const-string v2, "pref_camera_pro_video_waveform_graph"
 
-    invoke-virtual {v0, v2, v1}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {v0, v2, v1}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -121,24 +121,24 @@
     :cond_0
     iput p2, p0, Lcom/android/camera/module/video/g;->c:I
 
-    sget-object p2, LRe/d;->m:LRe/d;
+    sget-object p2, LTe/d;->m:LTe/d;
 
-    invoke-interface {p1, p2}, Lcom/android/camera/ui/h0;->b(LRe/d;)Laf/t;
+    invoke-interface {p1, p2}, Lcom/android/camera/ui/h0;->i(LTe/d;)Ldf/t;
 
     move-result-object v0
 
-    check-cast v0, Laf/e;
+    check-cast v0, Ldf/e;
 
     if-eqz v0, :cond_1
 
-    iput-object p0, v0, Laf/e;->g:Lcom/android/camera/module/video/g;
+    iput-object p0, v0, Ldf/e;->g:Lcom/android/camera/module/video/g;
 
-    iget-object v0, v0, Laf/e;->q:Laf/e$a;
+    iget-object v0, v0, Ldf/e;->q:Ldf/e$a;
 
-    iput-object p0, v0, Laf/e$a;->a:Lcom/android/camera/module/video/g;
+    iput-object p0, v0, Ldf/e$a;->a:Lcom/android/camera/module/video/g;
 
     :cond_1
-    invoke-interface {p1, p2, v1}, Lcom/android/camera/ui/h0;->g(LRe/d;Z)V
+    invoke-interface {p1, p2, v1}, Lcom/android/camera/ui/h0;->b(LTe/d;Z)V
 
     :cond_2
     return-void

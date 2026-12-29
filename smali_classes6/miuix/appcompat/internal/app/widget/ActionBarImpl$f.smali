@@ -74,7 +74,7 @@
 
     move-result p1
 
-    sget v0, LCh/a$h;->action_bar_container:I
+    sget v0, LGh/a$h;->action_bar_container:I
 
     if-ne p1, v0, :cond_0
 

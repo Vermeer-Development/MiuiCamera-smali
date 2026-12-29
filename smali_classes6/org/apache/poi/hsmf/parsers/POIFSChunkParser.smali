@@ -239,7 +239,7 @@
 
     if-ge v1, v2, :cond_2
 
-    return-void
+    goto/16 :goto_2
 
     :cond_2
     const/16 v1, 0x5f
@@ -252,7 +252,7 @@
 
     if-ne v2, v3, :cond_3
 
-    return-void
+    goto/16 :goto_2
 
     :cond_3
     invoke-virtual {v0, v1}, Ljava/lang/String;->lastIndexOf(I)I
@@ -277,7 +277,7 @@
 
     move-result v5
 
-    if-nez v5, :cond_e
+    if-nez v5, :cond_d
 
     const-string v5, "Olk10SideProps_"
 
@@ -287,7 +287,7 @@
 
     if-eqz v5, :cond_4
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     :cond_4
     invoke-virtual {v0}, Ljava/lang/String;->length()I
@@ -298,7 +298,7 @@
 
     sub-int/2addr v5, v6
 
-    if-gt v1, v5, :cond_d
+    if-gt v1, v5, :cond_c
 
     const/4 v0, 0x4
 
@@ -399,7 +399,7 @@
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_1
 
     :goto_1
-    if-eqz v0, :cond_c
+    if-eqz v0, :cond_d
 
     instance-of v1, p0, Lorg/apache/poi/poifs/filesystem/DocumentNode;
 
@@ -420,7 +420,7 @@
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
 
-    goto :goto_2
+    return-void
 
     :catch_0
     move-exception p1
@@ -462,12 +462,9 @@
     :cond_b
     invoke-interface {p1, v0}, Lorg/apache/poi/hsmf/datatypes/ChunkGroup;->record(Lorg/apache/poi/hsmf/datatypes/Chunk;)V
 
-    :catch_1
-    :cond_c
-    :goto_2
     return-void
 
-    :cond_d
+    :cond_c
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
     const-string p1, "Invalid chunk name "
@@ -480,8 +477,9 @@
 
     throw p0
 
-    :cond_e
-    :goto_3
+    :catch_1
+    :cond_d
+    :goto_2
     return-void
 .end method
 

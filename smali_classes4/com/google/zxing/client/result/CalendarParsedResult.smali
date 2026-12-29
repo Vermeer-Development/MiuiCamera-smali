@@ -78,24 +78,20 @@
 .end method
 
 .method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;DD)V
-    .locals 7
+    .locals 6
 
-    move-object v0, p0
+    sget-object v0, Lcom/google/zxing/client/result/ParsedResultType;->CALENDAR:Lcom/google/zxing/client/result/ParsedResultType;
 
-    sget-object v1, Lcom/google/zxing/client/result/ParsedResultType;->CALENDAR:Lcom/google/zxing/client/result/ParsedResultType;
+    invoke-direct {p0, v0}, Lcom/google/zxing/client/result/ParsedResult;-><init>(Lcom/google/zxing/client/result/ParsedResultType;)V
 
-    invoke-direct {p0, v1}, Lcom/google/zxing/client/result/ParsedResult;-><init>(Lcom/google/zxing/client/result/ParsedResultType;)V
-
-    move-object v1, p1
-
-    iput-object v1, v0, Lcom/google/zxing/client/result/CalendarParsedResult;->summary:Ljava/lang/String;
+    iput-object p1, p0, Lcom/google/zxing/client/result/CalendarParsedResult;->summary:Ljava/lang/String;
 
     :try_start_0
     invoke-static {p2}, Lcom/google/zxing/client/result/CalendarParsedResult;->parseDate(Ljava/lang/String;)J
 
-    move-result-wide v1
+    move-result-wide v0
 
-    iput-wide v1, v0, Lcom/google/zxing/client/result/CalendarParsedResult;->start:J
+    iput-wide v0, p0, Lcom/google/zxing/client/result/CalendarParsedResult;->start:J
     :try_end_0
     .catch Ljava/text/ParseException; {:try_start_0 .. :try_end_0} :catch_1
 
@@ -103,23 +99,23 @@
 
     invoke-static {p4}, Lcom/google/zxing/client/result/CalendarParsedResult;->parseDurationMS(Ljava/lang/CharSequence;)J
 
-    move-result-wide v3
+    move-result-wide v2
 
-    const-wide/16 v5, 0x0
+    const-wide/16 v4, 0x0
 
-    cmp-long v5, v3, v5
+    cmp-long p1, v2, v4
 
-    if-gez v5, :cond_0
+    if-gez p1, :cond_0
 
-    const-wide/16 v1, -0x1
+    const-wide/16 v0, -0x1
 
     goto :goto_0
 
     :cond_0
-    add-long/2addr v1, v3
+    add-long/2addr v0, v2
 
     :goto_0
-    iput-wide v1, v0, Lcom/google/zxing/client/result/CalendarParsedResult;->end:J
+    iput-wide v0, p0, Lcom/google/zxing/client/result/CalendarParsedResult;->end:J
 
     goto :goto_1
 
@@ -127,99 +123,95 @@
     :try_start_1
     invoke-static {p3}, Lcom/google/zxing/client/result/CalendarParsedResult;->parseDate(Ljava/lang/String;)J
 
-    move-result-wide v1
+    move-result-wide v0
 
-    iput-wide v1, v0, Lcom/google/zxing/client/result/CalendarParsedResult;->end:J
+    iput-wide v0, p0, Lcom/google/zxing/client/result/CalendarParsedResult;->end:J
     :try_end_1
     .catch Ljava/text/ParseException; {:try_start_1 .. :try_end_1} :catch_0
 
     :goto_1
     invoke-virtual {p2}, Ljava/lang/String;->length()I
 
-    move-result v1
+    move-result p1
 
-    const/4 v2, 0x0
+    const/4 p2, 0x0
 
-    const/4 v3, 0x1
+    const/4 p4, 0x1
 
-    const/16 v4, 0x8
+    const/16 v0, 0x8
 
-    if-ne v1, v4, :cond_2
+    if-ne p1, v0, :cond_2
 
-    move v1, v3
+    move p1, p4
 
     goto :goto_2
 
     :cond_2
-    move v1, v2
+    move p1, p2
 
     :goto_2
-    iput-boolean v1, v0, Lcom/google/zxing/client/result/CalendarParsedResult;->startAllDay:Z
+    iput-boolean p1, p0, Lcom/google/zxing/client/result/CalendarParsedResult;->startAllDay:Z
 
     if-eqz p3, :cond_3
 
     invoke-virtual {p3}, Ljava/lang/String;->length()I
 
-    move-result v1
+    move-result p1
 
-    if-ne v1, v4, :cond_3
+    if-ne p1, v0, :cond_3
 
-    move v2, v3
+    move p2, p4
 
     :cond_3
-    iput-boolean v2, v0, Lcom/google/zxing/client/result/CalendarParsedResult;->endAllDay:Z
+    iput-boolean p2, p0, Lcom/google/zxing/client/result/CalendarParsedResult;->endAllDay:Z
 
-    move-object v1, p5
+    iput-object p5, p0, Lcom/google/zxing/client/result/CalendarParsedResult;->location:Ljava/lang/String;
 
-    iput-object v1, v0, Lcom/google/zxing/client/result/CalendarParsedResult;->location:Ljava/lang/String;
+    iput-object p6, p0, Lcom/google/zxing/client/result/CalendarParsedResult;->organizer:Ljava/lang/String;
 
-    move-object v1, p6
+    iput-object p7, p0, Lcom/google/zxing/client/result/CalendarParsedResult;->attendees:[Ljava/lang/String;
 
-    iput-object v1, v0, Lcom/google/zxing/client/result/CalendarParsedResult;->organizer:Ljava/lang/String;
+    iput-object p8, p0, Lcom/google/zxing/client/result/CalendarParsedResult;->description:Ljava/lang/String;
 
-    move-object v1, p7
+    move-wide p1, p9
 
-    iput-object v1, v0, Lcom/google/zxing/client/result/CalendarParsedResult;->attendees:[Ljava/lang/String;
+    iput-wide p1, p0, Lcom/google/zxing/client/result/CalendarParsedResult;->latitude:D
 
-    move-object v1, p8
+    move-wide/from16 p1, p11
 
-    iput-object v1, v0, Lcom/google/zxing/client/result/CalendarParsedResult;->description:Ljava/lang/String;
-
-    move-wide/from16 v1, p9
-
-    iput-wide v1, v0, Lcom/google/zxing/client/result/CalendarParsedResult;->latitude:D
-
-    move-wide/from16 v1, p11
-
-    iput-wide v1, v0, Lcom/google/zxing/client/result/CalendarParsedResult;->longitude:D
+    iput-wide p1, p0, Lcom/google/zxing/client/result/CalendarParsedResult;->longitude:D
 
     return-void
 
     :catch_0
     move-exception v0
 
-    new-instance v1, Ljava/lang/IllegalArgumentException;
+    move-object p0, v0
 
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    new-instance p1, Ljava/lang/IllegalArgumentException;
 
-    move-result-object v0
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    invoke-direct {v1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    move-result-object p0
 
-    throw v1
+    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
 
     :catch_1
     move-exception v0
 
-    new-instance v1, Ljava/lang/IllegalArgumentException;
+    move-object p0, v0
 
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    new-instance p1, Ljava/lang/IllegalArgumentException;
 
-    move-result-object v0
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    invoke-direct {v1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    move-result-object p0
 
-    throw v1
+    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
 .end method
 
 .method private static format(ZJ)Ljava/lang/String;
@@ -572,7 +564,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Ljava/util/Date;
@@ -581,10 +573,7 @@
 
     invoke-direct {v0, v1, v2}, Ljava/util/Date;-><init>(J)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public getEndTimestamp()J

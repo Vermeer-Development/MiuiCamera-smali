@@ -104,439 +104,461 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 45
+    .locals 44
 
     new-instance v0, Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;
 
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+
+    const-string v2, "alphaLcParenBoth"
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v2, v3}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+
     new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v1, v2
+    const-string v3, "alphaUcParenBoth"
 
-    const-string v3, "alphaLcParenBoth"
-
-    const/4 v4, 0x1
+    const/4 v4, 0x2
 
     invoke-direct {v2, v3, v4}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v3, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v2, v3
+    const-string v4, "alphaLcParenR"
 
-    const-string v4, "alphaUcParenBoth"
-
-    const/4 v5, 0x2
+    const/4 v5, 0x3
 
     invoke-direct {v3, v4, v5}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v4, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v3, v4
+    const-string v5, "alphaUcParenR"
 
-    const-string v5, "alphaLcParenR"
-
-    const/4 v6, 0x3
+    const/4 v6, 0x4
 
     invoke-direct {v4, v5, v6}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v5, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v4, v5
+    const-string v6, "alphaLcPeriod"
 
-    const-string v6, "alphaUcParenR"
-
-    const/4 v7, 0x4
+    const/4 v7, 0x5
 
     invoke-direct {v5, v6, v7}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v6, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v5, v6
+    const-string v7, "alphaUcPeriod"
 
-    const-string v7, "alphaLcPeriod"
-
-    const/4 v8, 0x5
+    const/4 v8, 0x6
 
     invoke-direct {v6, v7, v8}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v7, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v6, v7
+    const-string v8, "arabicParenBoth"
 
-    const-string v8, "alphaUcPeriod"
-
-    const/4 v9, 0x6
+    const/4 v9, 0x7
 
     invoke-direct {v7, v8, v9}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v8, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v7, v8
+    const-string v9, "arabicParenR"
 
-    const-string v9, "arabicParenBoth"
-
-    const/4 v10, 0x7
+    const/16 v10, 0x8
 
     invoke-direct {v8, v9, v10}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v9, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v8, v9
+    const-string v10, "arabicPeriod"
 
-    const-string v10, "arabicParenR"
-
-    const/16 v11, 0x8
+    const/16 v11, 0x9
 
     invoke-direct {v9, v10, v11}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v10, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v9, v10
+    const-string v11, "arabicPlain"
 
-    const-string v11, "arabicPeriod"
-
-    const/16 v12, 0x9
+    const/16 v12, 0xa
 
     invoke-direct {v10, v11, v12}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v11, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v10, v11
+    const-string v12, "romanLcParenBoth"
 
-    const-string v12, "arabicPlain"
-
-    const/16 v13, 0xa
+    const/16 v13, 0xb
 
     invoke-direct {v11, v12, v13}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v12, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v11, v12
+    const-string v13, "romanUcParenBoth"
 
-    const-string v13, "romanLcParenBoth"
-
-    const/16 v14, 0xb
+    const/16 v14, 0xc
 
     invoke-direct {v12, v13, v14}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v13, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v12, v13
+    const-string v14, "romanLcParenR"
 
-    const-string v14, "romanUcParenBoth"
-
-    const/16 v15, 0xc
+    const/16 v15, 0xd
 
     invoke-direct {v13, v14, v15}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
     new-instance v14, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object v13, v14
-
-    const-string v15, "romanLcParenR"
-
-    move-object/from16 v42, v0
-
-    const/16 v0, 0xd
-
-    invoke-direct {v14, v15, v0}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
-
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
-
-    move-object v14, v0
-
     const-string v15, "romanUcParenR"
 
-    move-object/from16 v43, v1
+    move-object/from16 v16, v1
 
     const/16 v1, 0xe
 
-    invoke-direct {v0, v15, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v14, v15, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
-
-    move-object v15, v0
+    new-instance v15, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
     const-string v1, "romanLcPeriod"
 
-    move-object/from16 v44, v2
+    move-object/from16 v17, v2
 
     const/16 v2, 0xf
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v15, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v16, v0
+    const-string v2, "romanUcPeriod"
 
-    const-string v1, "romanUcPeriod"
+    move-object/from16 v18, v3
 
-    const/16 v2, 0x10
+    const/16 v3, 0x10
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v2, v3}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v17, v0
+    const-string v3, "circleNumDbPlain"
 
-    const-string v1, "circleNumDbPlain"
+    move-object/from16 v19, v1
 
-    const/16 v2, 0x11
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v18, v0
+    const-string v3, "circleNumWdBlackPlain"
 
-    const-string v1, "circleNumWdBlackPlain"
+    move-object/from16 v20, v2
 
     const/16 v2, 0x12
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v19, v0
+    const-string v3, "circleNumWdWhitePlain"
 
-    const-string v1, "circleNumWdWhitePlain"
+    move-object/from16 v21, v1
 
-    const/16 v2, 0x13
+    const/16 v1, 0x13
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v20, v0
+    const-string v3, "arabicDbPeriod"
 
-    const-string v1, "arabicDbPeriod"
+    move-object/from16 v22, v2
 
     const/16 v2, 0x14
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v21, v0
+    const-string v3, "arabicDbPlain"
 
-    const-string v1, "arabicDbPlain"
+    move-object/from16 v23, v1
 
-    const/16 v2, 0x15
+    const/16 v1, 0x15
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v22, v0
+    const-string v3, "ea1ChsPeriod"
 
-    const-string v1, "ea1ChsPeriod"
+    move-object/from16 v24, v2
 
     const/16 v2, 0x16
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v23, v0
+    const-string v3, "ea1ChsPlain"
 
-    const-string v1, "ea1ChsPlain"
+    move-object/from16 v25, v1
 
-    const/16 v2, 0x17
+    const/16 v1, 0x17
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v24, v0
+    const-string v3, "ea1ChtPeriod"
 
-    const-string v1, "ea1ChtPeriod"
+    move-object/from16 v26, v2
 
     const/16 v2, 0x18
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v25, v0
+    const-string v3, "ea1ChtPlain"
 
-    const-string v1, "ea1ChtPlain"
+    move-object/from16 v27, v1
 
-    const/16 v2, 0x19
+    const/16 v1, 0x19
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v26, v0
+    const-string v3, "ea1JpnChsDbPeriod"
 
-    const-string v1, "ea1JpnChsDbPeriod"
+    move-object/from16 v28, v2
 
     const/16 v2, 0x1a
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v27, v0
+    const-string v3, "ea1JpnKorPlain"
 
-    const-string v1, "ea1JpnKorPlain"
+    move-object/from16 v29, v1
 
-    const/16 v2, 0x1b
+    const/16 v1, 0x1b
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v28, v0
+    const-string v3, "ea1JpnKorPeriod"
 
-    const-string v1, "ea1JpnKorPeriod"
+    move-object/from16 v30, v2
 
     const/16 v2, 0x1c
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v29, v0
+    const-string v3, "arabic1Minus"
 
-    const-string v1, "arabic1Minus"
+    move-object/from16 v31, v1
 
-    const/16 v2, 0x1d
+    const/16 v1, 0x1d
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v30, v0
+    const-string v3, "arabic2Minus"
 
-    const-string v1, "arabic2Minus"
+    move-object/from16 v32, v2
 
     const/16 v2, 0x1e
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v31, v0
+    const-string v3, "hebrew2Minus"
 
-    const-string v1, "hebrew2Minus"
+    move-object/from16 v33, v1
 
-    const/16 v2, 0x1f
+    const/16 v1, 0x1f
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v32, v0
+    const-string v3, "thaiAlphaPeriod"
 
-    const-string v1, "thaiAlphaPeriod"
+    move-object/from16 v34, v2
 
     const/16 v2, 0x20
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v33, v0
+    const-string v3, "thaiAlphaParenR"
 
-    const-string v1, "thaiAlphaParenR"
+    move-object/from16 v35, v1
 
-    const/16 v2, 0x21
+    const/16 v1, 0x21
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v34, v0
+    const-string v3, "thaiAlphaParenBoth"
 
-    const-string v1, "thaiAlphaParenBoth"
+    move-object/from16 v36, v2
 
     const/16 v2, 0x22
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v35, v0
+    const-string v3, "thaiNumPeriod"
 
-    const-string v1, "thaiNumPeriod"
+    move-object/from16 v37, v1
 
-    const/16 v2, 0x23
+    const/16 v1, 0x23
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v36, v0
+    const-string v3, "thaiNumParenR"
 
-    const-string v1, "thaiNumParenR"
+    move-object/from16 v38, v2
 
     const/16 v2, 0x24
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v37, v0
+    const-string v3, "thaiNumParenBoth"
 
-    const-string v1, "thaiNumParenBoth"
+    move-object/from16 v39, v1
 
-    const/16 v2, 0x25
+    const/16 v1, 0x25
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v38, v0
+    const-string v3, "hindiAlphaPeriod"
 
-    const-string v1, "hindiAlphaPeriod"
+    move-object/from16 v40, v2
 
     const/16 v2, 0x26
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v39, v0
+    const-string v3, "hindiNumPeriod"
 
-    const-string v1, "hindiNumPeriod"
+    move-object/from16 v41, v1
 
-    const/16 v2, 0x27
+    const/16 v1, 0x27
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v40, v0
+    const-string v3, "hindiNumParenR"
 
-    const-string v1, "hindiNumParenR"
+    move-object/from16 v42, v2
 
     const/16 v2, 0x28
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
+    new-instance v2, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-object/from16 v41, v0
+    const-string v3, "hindiAlpha1Period"
 
-    const-string v1, "hindiAlpha1Period"
+    move-object/from16 v43, v1
 
-    const/16 v2, 0x29
+    const/16 v1, 0x29
 
-    invoke-direct {v0, v1, v2}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v1}, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;-><init>(Ljava/lang/String;I)V
 
-    move-object/from16 v1, v43
+    move-object/from16 v1, v41
 
-    move-object/from16 v2, v44
+    move-object/from16 v41, v2
+
+    move-object/from16 v2, v17
+
+    move-object/from16 v17, v20
+
+    move-object/from16 v20, v23
+
+    move-object/from16 v23, v26
+
+    move-object/from16 v26, v29
+
+    move-object/from16 v29, v32
+
+    move-object/from16 v32, v35
+
+    move-object/from16 v35, v38
+
+    move-object/from16 v38, v1
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v3, v18
+
+    move-object/from16 v16, v19
+
+    move-object/from16 v18, v21
+
+    move-object/from16 v19, v22
+
+    move-object/from16 v21, v24
+
+    move-object/from16 v22, v25
+
+    move-object/from16 v24, v27
+
+    move-object/from16 v25, v28
+
+    move-object/from16 v27, v30
+
+    move-object/from16 v28, v31
+
+    move-object/from16 v30, v33
+
+    move-object/from16 v31, v34
+
+    move-object/from16 v33, v36
+
+    move-object/from16 v34, v37
+
+    move-object/from16 v36, v39
+
+    move-object/from16 v37, v40
+
+    move-object/from16 v39, v42
+
+    move-object/from16 v40, v43
 
     filled-new-array/range {v1 .. v41}, [Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;
 
-    move-result-object v0
+    move-result-object v1
 
-    move-object/from16 v1, v42
+    invoke-direct {v0, v1}, Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;-><init>([Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
 
-    invoke-direct {v1, v0}, Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;-><init>([Lorg/apache/xmlbeans/StringEnumAbstractBase;)V
-
-    sput-object v1, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;->table:Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;
+    sput-object v0, Lorg/openxmlformats/schemas/drawingml/x2006/main/STTextAutonumberScheme$Enum;->table:Lorg/apache/xmlbeans/StringEnumAbstractBase$Table;
 
     return-void
 .end method

@@ -39,9 +39,9 @@
 
     iget-object p0, p0, Lmiuix/preference/DropDownPreference$b;->a:Lmiuix/preference/DropDownPreference;
 
-    iget-object p0, p0, Lmiuix/preference/DropDownPreference;->f:LIh/b;
+    iget-object p0, p0, Lmiuix/preference/DropDownPreference;->f:LMh/b;
 
-    invoke-virtual {p0}, LIh/b;->notifyDataSetChanged()V
+    invoke-virtual {p0}, LMh/b;->notifyDataSetChanged()V
 
     return-void
 .end method

@@ -77,9 +77,9 @@
     :goto_0
     int-to-float p0, p0
 
-    div-float v0, p0, v1
+    div-float/2addr p0, v1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     if-eqz p2, :cond_2
@@ -177,12 +177,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -303,7 +302,7 @@
 .method public abstract getCollapsedHeight()I
 .end method
 
-.method public bridge synthetic getCurrentMaterial()LWh/f;
+.method public bridge synthetic getCurrentMaterial()Lai/f;
     .locals 0
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -313,7 +312,7 @@
     return-object p0
 .end method
 
-.method public bridge synthetic getMaterial()LWh/g;
+.method public bridge synthetic getMaterial()Lai/g;
     .locals 0
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -538,9 +537,9 @@
 .method public abstract synthetic setEnableBlur(Z)V
 .end method
 
-.method public bridge synthetic setMaterial(LWh/f;)V
+.method public bridge synthetic setMaterial(Lai/f;)V
     .locals 0
-    .param p1    # LWh/f;
+    .param p1    # Lai/f;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
@@ -549,9 +548,9 @@
     return-void
 .end method
 
-.method public bridge synthetic setMaterial(LWh/g;)V
+.method public bridge synthetic setMaterial(Lai/g;)V
     .locals 0
-    .param p1    # LWh/g;
+    .param p1    # Lai/g;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param

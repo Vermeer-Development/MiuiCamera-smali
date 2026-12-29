@@ -25,7 +25,7 @@
 
 
 # direct methods
-.method public static synthetic a(Landroid/widget/EditText;)V
+.method public static synthetic b(Landroid/widget/EditText;)V
     .locals 0
 
     invoke-static {p0}, Lcom/google/android/material/datepicker/DateSelector;->lambda$showKeyboardWithAutoHideBehavior$1(Landroid/view/View;)V
@@ -33,7 +33,7 @@
     return-void
 .end method
 
-.method public static synthetic e([Landroid/widget/EditText;Landroid/view/View;Z)V
+.method public static synthetic d([Landroid/widget/EditText;Landroid/view/View;Z)V
     .locals 0
 
     invoke-static {p0, p1, p2}, Lcom/google/android/material/datepicker/DateSelector;->lambda$showKeyboardWithAutoHideBehavior$0([Landroid/widget/EditText;Landroid/view/View;Z)V
@@ -122,11 +122,11 @@
     :cond_1
     aget-object p0, p0, v2
 
-    new-instance v0, LA/b4;
+    new-instance v0, LC/N;
 
     const/16 v1, 0x1a
 
-    invoke-direct {v0, p0, v1}, LA/b4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/N;-><init>(Ljava/lang/Object;I)V
 
     const-wide/16 v1, 0x64
 

@@ -137,7 +137,7 @@
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     sget-object p0, Lorg/apache/poi/hsmf/datatypes/RecipientChunks;->logger:Lorg/apache/poi/util/POILogger;
@@ -153,7 +153,6 @@
     invoke-virtual {p0, v0, p1}, Lorg/apache/poi/util/POILogger;->log(ILjava/lang/Object;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -265,7 +264,7 @@
 
     const/4 p0, 0x1
 
-    invoke-static {p0, p0, v0}, LA/T;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p0, v0}, LM4/w;->f(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

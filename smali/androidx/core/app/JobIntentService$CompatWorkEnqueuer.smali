@@ -38,7 +38,7 @@
 
     iput-object v0, p0, Landroidx/core/app/JobIntentService$CompatWorkEnqueuer;->mContext:Landroid/content/Context;
 
-    const-string v0, "power"
+    const-string/jumbo v0, "power"
 
     invoke-virtual {p1, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
@@ -158,7 +158,7 @@
     :goto_0
     monitor-exit p0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit p0
@@ -168,7 +168,6 @@
     throw p1
 
     :cond_1
-    :goto_2
     return-void
 .end method
 

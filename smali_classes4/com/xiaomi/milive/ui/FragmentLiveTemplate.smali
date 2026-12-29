@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Led/i;
+.implements Lgd/k;
 .implements Lcom/xiaomi/milive/ui/LiveEffectAdapter$a;
 .implements Landroid/view/View$OnClickListener;
 
@@ -23,11 +23,11 @@
 
 .field public g:Lcom/xiaomi/milive/ui/LiveEffectAdapter;
 
-.field public h:Lfd/i;
+.field public h:Lhd/h;
 
 .field public i:Landroid/widget/ImageView;
 
-.field public j:Lcd/a;
+.field public j:Led/a;
 
 .field public final k:Lio/reactivex/disposables/CompositeDisposable;
 
@@ -59,7 +59,7 @@
     return-void
 .end method
 
-.method public static synthetic Df(Lcom/xiaomi/milive/ui/FragmentLiveTemplate;Ljava/lang/Throwable;)V
+.method public static synthetic Ef(Lcom/xiaomi/milive/ui/FragmentLiveTemplate;Ljava/lang/Throwable;)V
     .locals 2
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -70,7 +70,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA/T;->l(Ljava/lang/Throwable;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->h(Ljava/lang/Throwable;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -83,10 +83,10 @@
     return-void
 .end method
 
-.method public static synthetic Ff(Lcom/xiaomi/milive/ui/FragmentLiveTemplate;Ljava/lang/Throwable;)V
+.method public static synthetic Gf(Lcom/xiaomi/milive/ui/FragmentLiveTemplate;Ljava/lang/Throwable;)V
     .locals 2
 
-    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->gh()V
+    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->oh()V
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -96,7 +96,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA/T;->l(Ljava/lang/Throwable;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->h(Ljava/lang/Throwable;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -109,7 +109,7 @@
     return-void
 .end method
 
-.method public static synthetic Kf(Lcom/xiaomi/milive/ui/FragmentLiveTemplate;)Ljava/lang/String;
+.method public static synthetic Lf(Lcom/xiaomi/milive/ui/FragmentLiveTemplate;)Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -154,11 +154,11 @@
 
     const-string v2, "bo"
 
-    invoke-static {v2}, Lt6/b;->d(Ljava/lang/String;)Z
+    invoke-static {v2}, Lv6/b;->d(Ljava/lang/String;)Z
 
     move-result v3
 
-    const v4, 0x7f1407a2
+    const v4, 0x7f14086c
 
     if-eqz v3, :cond_0
 
@@ -178,9 +178,9 @@
     invoke-virtual {v1, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     :goto_0
-    sget-object v3, LY/a;->f:LY/a;
+    sget-object v3, La0/a;->f:La0/a;
 
-    iget-boolean v4, v3, LY/a;->b:Z
+    iget-boolean v4, v3, La0/a;->b:Z
 
     const v5, 0x7f060025
 
@@ -250,7 +250,7 @@
     invoke-virtual {v1, v4, v6, v6, v5}, Landroid/widget/TextView;->setShadowLayer(FFFI)V
 
     :goto_1
-    invoke-static {v2}, Lt6/b;->d(Ljava/lang/String;)Z
+    invoke-static {v2}, Lv6/b;->d(Ljava/lang/String;)Z
 
     move-result v2
 
@@ -285,7 +285,7 @@
 
     const v1, 0x3f7ae148    # 0.98f
 
-    invoke-static {v1, p1}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {v1, p1}, LO/h;->j(F[Landroid/view/View;)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -297,7 +297,7 @@
 
     move-result-object p1
 
-    iget-boolean v1, v3, LY/a;->b:Z
+    iget-boolean v1, v3, La0/a;->b:Z
 
     if-eqz v1, :cond_3
 
@@ -317,13 +317,13 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result p0
 
     const p1, 0x7f08025b
 
-    const v1, 0x7f0808b4
+    const v1, 0x7f0808b8
 
     if-eqz p0, :cond_4
 
@@ -332,7 +332,7 @@
     goto :goto_3
 
     :cond_4
-    sget-boolean p0, Ls0/e;->n:Z
+    sget-boolean p0, Lu0/d;->n:Z
 
     if-nez p0, :cond_5
 
@@ -344,7 +344,7 @@
     invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
     :goto_3
-    invoke-static {}, Ls0/b;->L()Z
+    invoke-static {}, Lu0/b;->L()Z
 
     move-result p0
 
@@ -356,8 +356,36 @@
     return-void
 .end method
 
-.method public final Ug()V
-    .locals 7
+.method public final configFragmentData(LV/b;)V
+    .locals 2
+
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
+
+    const/4 p0, 0x0
+
+    new-array v0, p0, [I
+
+    const/4 v1, 0x4
+
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
+
+    const/4 v0, 0x6
+
+    new-array v1, p0, [I
+
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
+
+    const/4 v0, 0x2
+
+    new-array p0, p0, [I
+
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
+
+    return-void
+.end method
+
+.method public final fh()V
+    .locals 6
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -379,9 +407,9 @@
 
     iput v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
 
-    iget-object v3, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Lcd/a;
+    iget-object v3, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Led/a;
 
-    iget-object v3, v3, Lc4/e;->b:Ljava/util/ArrayList;
+    iget-object v3, v3, Le4/e;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
 
@@ -392,9 +420,9 @@
     move v3, v1
 
     :goto_0
-    iget-object v4, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Lcd/a;
+    iget-object v4, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Led/a;
 
-    iget-object v4, v4, Lc4/e;->b:Ljava/util/ArrayList;
+    iget-object v4, v4, Le4/e;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
 
@@ -402,9 +430,9 @@
 
     if-ge v3, v4, :cond_1
 
-    iget-object v4, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Lcd/a;
+    iget-object v4, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Led/a;
 
-    invoke-virtual {v4, v3}, Lc4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
+    invoke-virtual {v4, v3}, Le4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
 
     move-result-object v4
 
@@ -460,17 +488,15 @@
 
     move-result-object v2
 
-    iget-object v3, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Lcd/a;
+    iget-object v3, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Led/a;
 
     iget v4, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
 
-    new-instance v5, LU1/a;
+    new-instance v5, LW1/g;
 
-    const/4 v6, 0x3
+    invoke-direct {v5, p0}, LW1/g;-><init>(Ljava/lang/Object;)V
 
-    invoke-direct {v5, p0, v6}, LU1/a;-><init>(Ljava/lang/Object;I)V
-
-    iget-object v3, v3, Lc4/e;->b:Ljava/util/ArrayList;
+    iget-object v3, v3, Le4/e;->b:Ljava/util/ArrayList;
 
     invoke-direct {v0, v2, v4, v3, v5}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;-><init>(Landroid/content/Context;ILjava/util/List;Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;)V
 
@@ -484,13 +510,13 @@
 
     move-result-object v2
 
-    iget-object v3, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Lcd/a;
+    iget-object v3, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Led/a;
 
-    invoke-direct {v0, v2, v3}, Lcom/xiaomi/milive/ui/LiveEffectItemPadding;-><init>(Landroid/content/Context;Lcd/a;)V
+    invoke-direct {v0, v2, v3}, Lcom/xiaomi/milive/ui/LiveEffectItemPadding;-><init>(Landroid/content/Context;Led/a;)V
 
     iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->q:Lcom/xiaomi/milive/ui/LiveEffectItemPadding;
 
-    new-instance v0, Lfd/i;
+    new-instance v0, Lhd/h;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -500,7 +526,7 @@
 
     invoke-direct {v0, v2, v3}, Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
-    iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
+    iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -518,7 +544,7 @@
 
     invoke-virtual {v2, v3}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v2
 
@@ -542,24 +568,24 @@
 
     iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    iget-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
+    iget-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
 
     invoke-virtual {v2, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->setOrientation(I)V
 
-    iget-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
+    iget-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
 
     invoke-virtual {v2, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->setReverseLayout(Z)V
 
     goto :goto_2
 
     :cond_3
-    iget-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
+    iget-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
 
     const/4 v3, 0x1
 
     invoke-virtual {v2, v3}, Landroidx/recyclerview/widget/LinearLayoutManager;->setOrientation(I)V
 
-    iget-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
+    iget-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
 
     invoke-virtual {v2, v3}, Landroidx/recyclerview/widget/LinearLayoutManager;->setReverseLayout(Z)V
 
@@ -570,7 +596,7 @@
 
     iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->e:Lmiuix/recyclerview/widget/RecyclerView;
 
-    iget-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
+    iget-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
 
     invoke-virtual {v0, v2}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
@@ -582,7 +608,7 @@
 
     iget v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v2
 
@@ -608,7 +634,7 @@
     sub-int/2addr v1, v2
 
     :goto_3
-    iget-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
+    iget-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
 
     if-eqz v2, :cond_5
 
@@ -642,34 +668,6 @@
     move-result-object v0
 
     invoke-virtual {p0, v0}, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->t4(Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public final configFragmentData(LT/b;)V
-    .locals 2
-
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
-
-    const/4 p0, 0x0
-
-    new-array v0, p0, [I
-
-    const/4 v1, 0x4
-
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
-
-    const/4 v0, 0x6
-
-    new-array v1, p0, [I
-
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
-
-    const/4 v0, 0x2
-
-    new-array p0, p0, [I
-
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
 
     return-void
 .end method
@@ -713,7 +711,7 @@
 
     const p0, 0x7f0711c8
 
-    invoke-static {p0}, LA3/E2;->a(I)I
+    invoke-static {p0}, LB2/m;->d(I)I
 
     move-result p0
 
@@ -741,7 +739,7 @@
 
     const p0, 0x7f0711c9
 
-    invoke-static {p0}, LA3/E2;->a(I)I
+    invoke-static {p0}, LB2/m;->d(I)I
 
     move-result p0
 
@@ -762,88 +760,6 @@
     add-int/2addr v0, p0
 
     return v0
-.end method
-
-.method public final gh()V
-    .locals 5
-
-    invoke-static {}, LZ/a;->e()Lh0/a;
-
-    move-result-object v0
-
-    const-class v1, Lcd/c;
-
-    invoke-virtual {v0, v1}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
-
-    move-result-object v0
-
-    check-cast v0, Lcd/c;
-
-    sget-object v1, Lbd/a;->k:Ljava/lang/String;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    new-instance v2, Lc4/q;
-
-    const-string v3, "effect.json"
-
-    const-string v4, "effect_version"
-
-    invoke-direct {v2, v3, v1, v4}, Lc4/q;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    const-class v1, Lcd/a;
-
-    invoke-virtual {v2, v1}, Lc4/a;->g(Ljava/lang/Class;)Lio/reactivex/Observable;
-
-    move-result-object v1
-
-    new-instance v2, LA3/A2;
-
-    const/4 v3, 0x1
-
-    invoke-direct {v2, v0, v3}, LA3/A2;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v1, v2}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
-
-    move-result-object v0
-
-    invoke-static {}, Lio/reactivex/schedulers/Schedulers;->io()Lio/reactivex/Scheduler;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Lio/reactivex/Observable;->subscribeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
-
-    move-result-object v0
-
-    invoke-static {}, Lio/reactivex/android/schedulers/AndroidSchedulers;->mainThread()Lio/reactivex/Scheduler;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Lio/reactivex/Observable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
-
-    move-result-object v0
-
-    new-instance v1, LI2/b;
-
-    const/4 v2, 0x4
-
-    invoke-direct {v1, p0, v2}, LI2/b;-><init>(Ljava/lang/Object;I)V
-
-    new-instance v2, LB3/e;
-
-    const/16 v3, 0xa
-
-    invoke-direct {v2, p0, v3}, LB3/e;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v1, v2}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
-
-    move-result-object v0
-
-    iget-object p0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->k:Lio/reactivex/disposables/CompositeDisposable;
-
-    invoke-virtual {p0, v0}, Lio/reactivex/disposables/CompositeDisposable;->add(Lio/reactivex/disposables/Disposable;)Z
-
-    return-void
 .end method
 
 .method public final initView(Landroid/view/View;)V
@@ -871,13 +787,13 @@
 
     iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->a:Landroid/widget/LinearLayout;
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object v0
 
     const-class v2, Lcom/xiaomi/milive/data/LiveMasterProcessing;
 
-    invoke-virtual {v0, v2}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {v0, v2}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object v0
 
@@ -925,7 +841,7 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    const v2, 0x7f140803
+    const v2, 0x7f1408cd
 
     invoke-virtual {v0, v2}, Landroid/widget/TextView;->setText(I)V
 
@@ -957,19 +873,19 @@
 
     iput-object p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->i:Landroid/widget/ImageView;
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object p1
 
-    const-class v0, Lcd/c;
+    const-class v0, Led/d;
 
-    invoke-virtual {p1, v0}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {p1, v0}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object p1
 
-    check-cast p1, Lcd/c;
+    check-cast p1, Led/d;
 
-    iget-object v0, p1, Lcd/c;->a:Lcd/a;
+    iget-object v0, p1, Led/d;->a:Led/a;
 
     if-eqz v0, :cond_0
 
@@ -979,21 +895,21 @@
     const/4 v0, 0x0
 
     :goto_0
-    iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Lcd/a;
+    iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Led/a;
 
     if-eqz v0, :cond_1
 
-    iget-boolean v0, v0, Lc4/e;->c:Z
+    iget-boolean v0, v0, Le4/e;->c:Z
 
     if-nez v0, :cond_1
 
-    iget-boolean v0, p1, Lcd/c;->b:Z
+    iget-boolean v0, p1, Led/d;->b:Z
 
     if-nez v0, :cond_1
 
-    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->Ug()V
+    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->fh()V
 
-    goto/16 :goto_1
+    return-void
 
     :cond_1
     iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->m:Landroid/view/View;
@@ -1004,11 +920,11 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v2, Lbd/a;->k:Ljava/lang/String;
+    sget-object v2, Ldd/a;->k:Ljava/lang/String;
 
     const-string v3, "effect.json"
 
-    invoke-static {v0, v2, v3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2, v3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1016,13 +932,13 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v4, Lbd/a;->l:Ljava/lang/String;
+    sget-object v4, Ldd/a;->l:Ljava/lang/String;
 
-    invoke-static {v2, v4, v3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4, v3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    sget-object v4, Lcd/b;->a:Ljava/lang/String;
+    sget-object v4, Led/b;->a:Ljava/lang/String;
 
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -1030,9 +946,9 @@
 
     invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    sget-object v5, Lcd/b;->a:Ljava/lang/String;
+    sget-object v5, Led/b;->a:Ljava/lang/String;
 
-    invoke-static {v4, v5, v3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v5, v3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -1062,12 +978,12 @@
 
     if-gez v0, :cond_2
 
-    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->gh()V
+    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->oh()V
 
-    goto :goto_1
+    return-void
 
     :cond_2
-    invoke-static {}, LK3/a;->q()Z
+    invoke-static {}, Llc/c;->q()Z
 
     move-result v0
 
@@ -1081,34 +997,34 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->gh()V
+    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->oh()V
 
     const/4 p0, 0x1
 
-    iput-boolean p0, p1, Lcd/c;->b:Z
+    iput-boolean p0, p1, Led/d;->b:Z
 
-    goto :goto_1
+    return-void
 
     :cond_3
-    iput-boolean v1, p1, Lcd/c;->b:Z
+    iput-boolean v1, p1, Led/d;->b:Z
 
-    new-instance p1, Lc4/s;
+    new-instance p1, Le4/s;
 
-    invoke-direct {p1, v3, v2}, Lc4/s;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p1, v3, v2}, Le4/s;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p1, v2}, Lc4/a;->h(Ljava/lang/Object;)Lio/reactivex/Observable;
+    invoke-virtual {p1, v2}, Le4/a;->h(Ljava/lang/Object;)Lio/reactivex/Observable;
 
     move-result-object p1
 
-    new-instance v0, Lfd/h;
+    new-instance v0, Lhd/g;
 
-    invoke-direct {v0, p0, v2, v4}, Lfd/h;-><init>(Lcom/xiaomi/milive/ui/FragmentLiveTemplate;Ljava/lang/String;Ljava/io/File;)V
+    invoke-direct {v0, p0, v2, v4}, Lhd/g;-><init>(Lcom/xiaomi/milive/ui/FragmentLiveTemplate;Ljava/lang/String;Ljava/io/File;)V
 
-    new-instance v1, LE2/e;
+    new-instance v1, LC/Q2;
 
-    const/4 v2, 0x5
+    const/16 v2, 0x9
 
-    invoke-direct {v1, p0, v2}, LE2/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/Q2;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0, v1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
@@ -1118,7 +1034,6 @@
 
     invoke-virtual {p0, p1}, Lio/reactivex/disposables/CompositeDisposable;->add(Lio/reactivex/disposables/Disposable;)Z
 
-    :goto_1
     return-void
 .end method
 
@@ -1137,19 +1052,19 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object v1
 
-    const-class v2, Lcd/c;
+    const-class v2, Led/d;
 
-    invoke-virtual {v1, v2}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {v1, v2}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object v1
 
-    check-cast v1, Lcd/c;
+    check-cast v1, Led/d;
 
-    iget-object v2, v1, Lcd/c;->a:Lcd/a;
+    iget-object v2, v1, Led/d;->a:Led/a;
 
     if-eqz v2, :cond_0
 
@@ -1159,22 +1074,22 @@
     const/4 v2, 0x0
 
     :goto_0
-    iput-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Lcd/a;
+    iput-object v2, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Led/a;
 
     if-eqz v2, :cond_5
 
-    iget-boolean p0, v2, Lc4/e;->c:Z
+    iget-boolean p0, v2, Le4/e;->c:Z
 
     if-nez p0, :cond_5
 
-    iget-boolean p0, v1, Lcd/c;->b:Z
+    iget-boolean p0, v1, Led/d;->b:Z
 
     if-eqz p0, :cond_1
 
     goto :goto_3
 
     :cond_1
-    iget-object p0, v2, Lc4/e;->b:Ljava/util/ArrayList;
+    iget-object p0, v2, Le4/e;->b:Ljava/util/ArrayList;
 
     invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -1204,7 +1119,7 @@
     :cond_2
     iget-object v1, v1, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
 
-    sget-object v2, Lbd/a;->o:Ljava/util/HashMap;
+    sget-object v2, Ldd/a;->o:Ljava/util/HashMap;
 
     invoke-virtual {v2, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1241,7 +1156,7 @@
 
     move-result-object p0
 
-    const v1, 0x7f1407a2
+    const v1, 0x7f14086c
 
     invoke-virtual {p0, v1}, Landroid/app/Application;->getString(I)Ljava/lang/String;
 
@@ -1252,362 +1167,6 @@
     :cond_5
     :goto_3
     return-object v0
-.end method
-
-.method public final nh(I)V
-    .locals 7
-
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v1, "select effectItem "
-
-    invoke-static {p1, v1, v0}, LB3/d;->d(ILjava/lang/String;Ljava/lang/String;)V
-
-    iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Lcd/a;
-
-    invoke-virtual {v0, p1}, Lc4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/xiaomi/milive/data/EffectItem;
-
-    invoke-virtual {v0}, Lcom/android/camera/resource/BaseResourceItem;->getCurrentState()I
-
-    move-result v1
-
-    iget-object v2, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v3, "checkDownloadState: "
-
-    invoke-static {v1, v3}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object v3
-
-    const/4 v4, 0x0
-
-    new-array v5, v4, [Ljava/lang/Object;
-
-    invoke-static {v2, v3, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    const/4 v2, 0x1
-
-    if-eqz v1, :cond_8
-
-    const/4 v3, 0x2
-
-    if-eq v1, v3, :cond_c
-
-    const/4 v5, 0x5
-
-    if-eq v1, v5, :cond_c
-
-    iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->p:Lcom/xiaomi/milive/data/EffectItem;
-
-    iget v1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
-
-    iget-object v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->i:Landroid/widget/ImageView;
-
-    const/16 v6, 0x8
-
-    invoke-virtual {v5, v6}, Landroid/widget/ImageView;->setVisibility(I)V
-
-    iput p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
-
-    iget-object v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->g:Lcom/xiaomi/milive/ui/LiveEffectAdapter;
-
-    invoke-virtual {v5, p1}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->setSelectedIndex(I)V
-
-    iget-object v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->g:Lcom/xiaomi/milive/ui/LiveEffectAdapter;
-
-    sget-object v6, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    invoke-virtual {v5, v1, v6}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(ILjava/lang/Object;)V
-
-    iget-object v1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->g:Lcom/xiaomi/milive/ui/LiveEffectAdapter;
-
-    iget v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
-
-    invoke-virtual {v1, v5, v6}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(ILjava/lang/Object;)V
-
-    iget v1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
-
-    iget-object v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
-
-    invoke-virtual {v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->findFirstVisibleItemPosition()I
-
-    move-result v5
-
-    if-eq v1, v5, :cond_3
-
-    iget-object v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
-
-    invoke-virtual {v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->findFirstCompletelyVisibleItemPosition()I
-
-    move-result v5
-
-    if-ne v1, v5, :cond_0
-
-    goto :goto_1
-
-    :cond_0
-    iget-object v4, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
-
-    invoke-virtual {v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->findLastVisibleItemPosition()I
-
-    move-result v4
-
-    if-eq v1, v4, :cond_2
-
-    iget-object v4, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
-
-    invoke-virtual {v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->findLastCompletelyVisibleItemPosition()I
-
-    move-result v4
-
-    if-ne v1, v4, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    move v4, v1
-
-    goto :goto_2
-
-    :cond_2
-    :goto_0
-    add-int/lit8 v4, v1, 0x1
-
-    iget-object v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
-
-    invoke-virtual {v5}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getItemCount()I
-
-    move-result v5
-
-    sub-int/2addr v5, v2
-
-    invoke-static {v4, v5}, Ljava/lang/Math;->min(II)I
-
-    move-result v4
-
-    goto :goto_2
-
-    :cond_3
-    :goto_1
-    add-int/lit8 v5, v1, -0x1
-
-    invoke-static {v4, v5}, Ljava/lang/Math;->max(II)I
-
-    move-result v4
-
-    :goto_2
-    if-eq v4, v1, :cond_4
-
-    iget-object v1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lfd/i;
-
-    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->scrollToPosition(I)V
-
-    :cond_4
-    iget-object v1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->n:Lcom/xiaomi/milive/data/LiveMasterProcessing;
-
-    invoke-virtual {v1}, Lcom/xiaomi/milive/data/LiveMasterProcessing;->getCurrentEffect()Lcom/xiaomi/milive/data/EffectItem;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_5
-
-    iget-object v1, v1, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
-
-    iget-object v4, v0, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
-
-    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_7
-
-    :cond_5
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v1
-
-    const-class v4, Lf0/P;
-
-    invoke-virtual {v1, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Lf0/P;
-
-    invoke-virtual {v0}, Lcom/xiaomi/milive/data/EffectItem;->getFilter()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-virtual {v1, v4}, Lf0/P;->i(Ljava/lang/String;)V
-
-    iget-object v1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->n:Lcom/xiaomi/milive/data/LiveMasterProcessing;
-
-    invoke-virtual {v1, v0}, Lcom/xiaomi/milive/data/LiveMasterProcessing;->setCurrentEffect(Lcom/xiaomi/milive/data/EffectItem;)V
-
-    iget-object p0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->g:Lcom/xiaomi/milive/ui/LiveEffectAdapter;
-
-    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/ui/LiveEffectAdapter;->getItemViewType(I)I
-
-    move-result p0
-
-    if-eq p0, v2, :cond_6
-
-    if-eq p0, v3, :cond_6
-
-    const/4 p1, 0x3
-
-    if-eq p0, p1, :cond_6
-
-    goto :goto_3
-
-    :cond_6
-    invoke-static {}, Led/a;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, Lcom/android/camera2/compat/theme/custom/mm/top/W0;
-
-    const/4 v1, 0x3
-
-    invoke-direct {p1, v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/W0;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    :goto_3
-    new-instance p0, LUb/h;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const-string p1, "M_miLive_"
-
-    iput-object p1, p0, LUb/h;->a:Ljava/lang/String;
-
-    new-instance p1, LUb/f;
-
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    new-instance v1, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v1, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
-
-    new-instance v1, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v1, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
-
-    new-instance v1, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v1, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
-
-    iput-object p1, p0, LUb/h;->b:LUb/f;
-
-    const-string p1, "attr_mi_live_kaleidoscope_name"
-
-    iget-object v0, v0, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
-
-    invoke-virtual {p0, v0, p1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual {p0}, LUb/h;->d()V
-
-    :cond_7
-    return-void
-
-    :cond_8
-    invoke-virtual {v0}, Lcom/android/camera/resource/BaseResourceItem;->getCurrentState()I
-
-    move-result p1
-
-    if-eqz p1, :cond_9
-
-    goto :goto_4
-
-    :cond_9
-    invoke-static {}, LK3/a;->q()Z
-
-    move-result p1
-
-    if-nez p1, :cond_a
-
-    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v0, "check network"
-
-    new-array v1, v4, [Ljava/lang/Object;
-
-    invoke-static {p1, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object p0
-
-    const p1, 0x7f1407e1
-
-    invoke-static {p0, p1, v4}, LA/g4;->c(Landroid/content/Context;IZ)V
-
-    goto :goto_4
-
-    :cond_a
-    iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->p:Lcom/xiaomi/milive/data/EffectItem;
-
-    iget-object p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->o:Lcom/android/camera/data/observeable/VMResource;
-
-    if-nez p1, :cond_b
-
-    invoke-static {}, LZ/a;->e()Lh0/a;
-
-    move-result-object p1
-
-    const-class v1, Lcom/android/camera/data/observeable/VMResource;
-
-    invoke-virtual {p1, v1}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
-
-    move-result-object p1
-
-    check-cast p1, Lcom/android/camera/data/observeable/VMResource;
-
-    iput-object p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->o:Lcom/android/camera/data/observeable/VMResource;
-
-    new-instance v1, LA/r3;
-
-    const/16 v3, 0xa
-
-    invoke-direct {v1, p0, v3}, LA/r3;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {p1, p0, v1}, Lcom/android/camera/data/observeable/VMResource;->startObservable(Landroidx/lifecycle/LifecycleOwner;Lio/reactivex/functions/Consumer;)V
-
-    :cond_b
-    new-instance p1, Ljava/lang/ref/WeakReference;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v1
-
-    invoke-direct {p1, v1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
-
-    iget-object p0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->o:Lcom/android/camera/data/observeable/VMResource;
-
-    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Landroidx/fragment/app/FragmentActivity;
-
-    const/4 v1, 0x0
-
-    invoke-virtual {p0, v0, p1, v1, v2}, Lcom/android/camera/data/observeable/VMResource;->startAndGetDownloadDisposable(Lcom/android/camera/resource/BaseResourceItem;Landroidx/fragment/app/FragmentActivity;Lio/reactivex/ObservableEmitter;Z)Lio/reactivex/disposables/Disposable;
-
-    :cond_c
-    :goto_4
-    return-void
 .end method
 
 .method public final notifyThemeChanged(II)V
@@ -1625,9 +1184,9 @@
 
     move-result-object p1
 
-    sget-object p2, LY/a;->f:LY/a;
+    sget-object p2, La0/a;->f:La0/a;
 
-    iget-boolean p2, p2, LY/a;->b:Z
+    iget-boolean p2, p2, La0/a;->b:Z
 
     const/4 v0, -0x1
 
@@ -1663,32 +1222,114 @@
     return-void
 .end method
 
+.method public final oh()V
+    .locals 5
+
+    invoke-static {}, Lb0/a;->d()Lj0/a;
+
+    move-result-object v0
+
+    const-class v1, Led/d;
+
+    invoke-virtual {v0, v1}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
+
+    move-result-object v0
+
+    check-cast v0, Led/d;
+
+    sget-object v1, Ldd/a;->k:Ljava/lang/String;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v2, Le4/q;
+
+    const-string v3, "effect.json"
+
+    const-string v4, "effect_version"
+
+    invoke-direct {v2, v3, v1, v4}, Le4/q;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    const-class v1, Led/a;
+
+    invoke-virtual {v2, v1}, Le4/a;->g(Ljava/lang/Class;)Lio/reactivex/Observable;
+
+    move-result-object v1
+
+    new-instance v2, Led/c;
+
+    const/4 v3, 0x0
+
+    invoke-direct {v2, v0, v3}, Led/c;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v1, v2}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
+
+    move-result-object v0
+
+    invoke-static {}, Lio/reactivex/schedulers/Schedulers;->io()Lio/reactivex/Scheduler;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lio/reactivex/Observable;->subscribeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
+
+    move-result-object v0
+
+    invoke-static {}, Lio/reactivex/android/schedulers/AndroidSchedulers;->mainThread()Lio/reactivex/Scheduler;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lio/reactivex/Observable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
+
+    move-result-object v0
+
+    new-instance v1, LK2/d;
+
+    const/16 v2, 0x8
+
+    invoke-direct {v1, p0, v2}, LK2/d;-><init>(Ljava/lang/Object;I)V
+
+    new-instance v2, LL2/c;
+
+    const/4 v3, 0x5
+
+    invoke-direct {v2, p0, v3}, LL2/c;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1, v2}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
+
+    move-result-object v0
+
+    iget-object p0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->k:Lio/reactivex/disposables/CompositeDisposable;
+
+    invoke-virtual {p0, v0}, Lio/reactivex/disposables/CompositeDisposable;->add(Lio/reactivex/disposables/Disposable;)Z
+
+    return-void
+.end method
+
 .method public final onBackEvent(I)Z
     .locals 1
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BasePanelFragment;->unloadFragment()V
 
-    invoke-static {}, LV3/o;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/xiaomi/mimoji/common/module/h;
+    new-instance p1, Lcom/xiaomi/microfilm/milive/mode/b;
 
-    const/16 v0, 0x9
+    const/16 v0, 0xc
 
-    invoke-direct {p1, v0}, Lcom/xiaomi/mimoji/common/module/h;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/xiaomi/microfilm/milive/mode/b;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, La4/d;->impl()Ljava/util/Optional;
+    invoke-static {}, Lc4/d;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/fragment/top/w;
+    new-instance p1, Lcom/xiaomi/microfilm/milive/mode/b;
 
-    const/16 v0, 0x15
+    const/4 v0, 0x7
 
-    invoke-direct {p1, v0}, Lcom/android/camera/fragment/top/w;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/xiaomi/microfilm/milive/mode/b;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1712,7 +1353,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
@@ -1736,15 +1377,15 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {}, Led/a;->impl()Ljava/util/Optional;
+    invoke-static {}, Lgd/a;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, Lcom/xiaomi/mimoji/common/module/g;
+    new-instance v0, Lf3/e;
 
     const/4 v1, 0x5
 
-    invoke-direct {v0, v1}, Lcom/xiaomi/mimoji/common/module/g;-><init>(I)V
+    invoke-direct {v0, v1}, Lf3/e;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1755,21 +1396,21 @@
 
     invoke-virtual {p1, v0}, Lcom/xiaomi/milive/data/LiveMasterProcessing;->setCurrentEffect(Lcom/xiaomi/milive/data/EffectItem;)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class v0, Lf0/P;
+    const-class v0, Lh0/U;
 
-    invoke-virtual {p1, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/P;
+    check-cast p1, Lh0/U;
 
     const-string v0, "0"
 
-    invoke-virtual {p1, v0}, Lf0/P;->i(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lh0/U;->i(Ljava/lang/String;)V
 
     iget-object p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->g:Lcom/xiaomi/milive/ui/LiveEffectAdapter;
 
@@ -1792,6 +1433,7 @@
     iput v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
 
     :cond_2
+    :goto_1
     return-void
 .end method
 
@@ -1818,12 +1460,12 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 3
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LU3/f;)V
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -1835,13 +1477,13 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    const-class v0, Led/i;
+    const-class v0, Lgd/k;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
     return-void
 .end method
@@ -1849,11 +1491,11 @@
 .method public final t4(Ljava/lang/String;)V
     .locals 5
 
-    iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Lcd/a;
+    iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Led/a;
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->n:Lcom/xiaomi/milive/data/LiveMasterProcessing;
@@ -1864,11 +1506,11 @@
 
     move-result p1
 
-    iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Lcd/a;
+    iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Led/a;
 
-    iget v1, v0, Lcd/a;->e:I
+    iget v1, v0, Led/a;->e:I
 
-    iget v0, v0, Lcd/a;->d:I
+    iget v0, v0, Led/a;->d:I
 
     iget-object p0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->e:Lmiuix/recyclerview/widget/RecyclerView;
 
@@ -1880,7 +1522,7 @@
 
     if-nez p0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     const/4 v2, 0x1
@@ -1897,7 +1539,8 @@
 
     if-eq p1, v2, :cond_2
 
-    goto :goto_0
+    :goto_0
+    return-void
 
     :cond_2
     add-int/2addr v0, v1
@@ -1906,28 +1549,381 @@
 
     invoke-virtual {p0, v0, v3}, Landroidx/recyclerview/widget/LinearLayoutManager;->scrollToPositionWithOffset(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     add-int/2addr v0, v2
 
     invoke-virtual {p0, v0, v3}, Landroidx/recyclerview/widget/LinearLayoutManager;->scrollToPositionWithOffset(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     invoke-virtual {p0, v3, v3}, Landroidx/recyclerview/widget/LinearLayoutManager;->scrollToPositionWithOffset(II)V
 
-    :goto_0
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final th(I)V
+    .locals 7
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v1, "select effectItem "
+
+    invoke-static {p1, v1, v0}, LAc/N;->j(ILjava/lang/String;Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->j:Led/a;
+
+    invoke-virtual {v0, p1}, Le4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/xiaomi/milive/data/EffectItem;
+
+    invoke-virtual {v0}, Lcom/android/camera/resource/BaseResourceItem;->getCurrentState()I
+
+    move-result v1
+
+    iget-object v2, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v3, "checkDownloadState: "
+
+    invoke-static {v3, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object v3
+
+    const/4 v4, 0x0
+
+    new-array v5, v4, [Ljava/lang/Object;
+
+    invoke-static {v2, v3, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_7
+
+    const/4 v3, 0x2
+
+    if-eq v1, v3, :cond_8
+
+    const/4 v5, 0x5
+
+    if-eq v1, v5, :cond_8
+
+    iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->p:Lcom/xiaomi/milive/data/EffectItem;
+
+    iget v1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
+
+    iget-object v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->i:Landroid/widget/ImageView;
+
+    const/16 v6, 0x8
+
+    invoke-virtual {v5, v6}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iput p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
+
+    iget-object v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->g:Lcom/xiaomi/milive/ui/LiveEffectAdapter;
+
+    invoke-virtual {v5, p1}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->setSelectedIndex(I)V
+
+    iget-object v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->g:Lcom/xiaomi/milive/ui/LiveEffectAdapter;
+
+    sget-object v6, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    invoke-virtual {v5, v1, v6}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(ILjava/lang/Object;)V
+
+    iget-object v1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->g:Lcom/xiaomi/milive/ui/LiveEffectAdapter;
+
+    iget v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
+
+    invoke-virtual {v1, v5, v6}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(ILjava/lang/Object;)V
+
+    iget v1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->f:I
+
+    iget-object v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
+
+    invoke-virtual {v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->findFirstVisibleItemPosition()I
+
+    move-result v5
+
+    if-eq v1, v5, :cond_3
+
+    iget-object v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
+
+    invoke-virtual {v5}, Landroidx/recyclerview/widget/LinearLayoutManager;->findFirstCompletelyVisibleItemPosition()I
+
+    move-result v5
+
+    if-ne v1, v5, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    iget-object v4, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
+
+    invoke-virtual {v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->findLastVisibleItemPosition()I
+
+    move-result v4
+
+    if-eq v1, v4, :cond_2
+
+    iget-object v4, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
+
+    invoke-virtual {v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->findLastCompletelyVisibleItemPosition()I
+
+    move-result v4
+
+    if-ne v1, v4, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    move v4, v1
+
+    goto :goto_2
+
+    :cond_2
+    :goto_0
+    add-int/lit8 v4, v1, 0x1
+
+    iget-object v5, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
+
+    invoke-virtual {v5}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getItemCount()I
+
+    move-result v5
+
+    sub-int/2addr v5, v2
+
+    invoke-static {v4, v5}, Ljava/lang/Math;->min(II)I
+
+    move-result v4
+
+    goto :goto_2
+
+    :cond_3
+    :goto_1
+    add-int/lit8 v5, v1, -0x1
+
+    invoke-static {v4, v5}, Ljava/lang/Math;->max(II)I
+
+    move-result v4
+
+    :goto_2
+    if-eq v4, v1, :cond_4
+
+    iget-object v1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->h:Lhd/h;
+
+    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/LinearLayoutManager;->scrollToPosition(I)V
+
+    :cond_4
+    iget-object v1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->n:Lcom/xiaomi/milive/data/LiveMasterProcessing;
+
+    invoke-virtual {v1}, Lcom/xiaomi/milive/data/LiveMasterProcessing;->getCurrentEffect()Lcom/xiaomi/milive/data/EffectItem;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_5
+
+    iget-object v1, v1, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
+
+    iget-object v4, v0, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
+
+    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_8
+
+    :cond_5
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v1
+
+    const-class v4, Lh0/U;
+
+    invoke-virtual {v1, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lh0/U;
+
+    invoke-virtual {v0}, Lcom/xiaomi/milive/data/EffectItem;->getFilter()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v4}, Lh0/U;->i(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->n:Lcom/xiaomi/milive/data/LiveMasterProcessing;
+
+    invoke-virtual {v1, v0}, Lcom/xiaomi/milive/data/LiveMasterProcessing;->setCurrentEffect(Lcom/xiaomi/milive/data/EffectItem;)V
+
+    iget-object p0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->g:Lcom/xiaomi/milive/ui/LiveEffectAdapter;
+
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/ui/LiveEffectAdapter;->getItemViewType(I)I
+
+    move-result p0
+
+    if-eq p0, v2, :cond_6
+
+    if-eq p0, v3, :cond_6
+
+    const/4 p1, 0x3
+
+    if-eq p0, p1, :cond_6
+
+    goto :goto_3
+
+    :cond_6
+    invoke-static {}, Lgd/a;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, LH1/e;
+
+    const/16 v1, 0x13
+
+    invoke-direct {p1, v0, v1}, LH1/e;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :goto_3
+    new-instance p0, LWb/h;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string p1, "M_miLive_"
+
+    iput-object p1, p0, LWb/h;->a:Ljava/lang/String;
+
+    new-instance p1, LWb/f;
+
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v1, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v1, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
+
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v1, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
+
+    iput-object p1, p0, LWb/h;->b:LWb/f;
+
+    const-string p1, "attr_mi_live_kaleidoscope_name"
+
+    iget-object v0, v0, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
+
+    invoke-virtual {p0, v0, p1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, LWb/h;->d()V
+
+    return-void
+
+    :cond_7
+    invoke-virtual {v0}, Lcom/android/camera/resource/BaseResourceItem;->getCurrentState()I
+
+    move-result p1
+
+    if-eqz p1, :cond_9
+
+    :cond_8
+    return-void
+
+    :cond_9
+    invoke-static {}, Llc/c;->q()Z
+
+    move-result p1
+
+    if-nez p1, :cond_a
+
+    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v0, "check network"
+
+    new-array v1, v4, [Ljava/lang/Object;
+
+    invoke-static {p1, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    const p1, 0x7f1408ab
+
+    invoke-static {p0, p1, v4}, LC/E3;->c(Landroid/content/Context;IZ)V
+
+    return-void
+
+    :cond_a
+    iput-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->p:Lcom/xiaomi/milive/data/EffectItem;
+
+    iget-object p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->o:Lcom/android/camera/data/observeable/VMResource;
+
+    if-nez p1, :cond_b
+
+    invoke-static {}, Lb0/a;->d()Lj0/a;
+
+    move-result-object p1
+
+    const-class v1, Lcom/android/camera/data/observeable/VMResource;
+
+    invoke-virtual {p1, v1}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/android/camera/data/observeable/VMResource;
+
+    iput-object p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->o:Lcom/android/camera/data/observeable/VMResource;
+
+    new-instance v1, LC/Y;
+
+    const/4 v3, 0x5
+
+    invoke-direct {v1, p0, v3}, LC/Y;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p1, p0, v1}, Lcom/android/camera/data/observeable/VMResource;->startObservable(Landroidx/lifecycle/LifecycleOwner;Lio/reactivex/functions/Consumer;)V
+
+    :cond_b
+    new-instance p1, Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-direct {p1, v1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    iget-object p0, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->o:Lcom/android/camera/data/observeable/VMResource;
+
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Landroidx/fragment/app/FragmentActivity;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v0, p1, v1, v2}, Lcom/android/camera/data/observeable/VMResource;->startAndGetDownloadDisposable(Lcom/android/camera/resource/BaseResourceItem;Landroidx/fragment/app/FragmentActivity;Lio/reactivex/ObservableEmitter;Z)Lio/reactivex/disposables/Disposable;
+
+    return-void
+.end method
+
+.method public final unRegister(LU3/f;)V
     .locals 3
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LU3/f;)V
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -1939,13 +1935,13 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    const-class v0, Led/i;
+    const-class v0, Lgd/k;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
     return-void
 .end method
@@ -1962,11 +1958,11 @@
         }
     .end annotation
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result p2
 
-    invoke-static {p2, p1}, Lr5/c;->c(ILandroid/view/View;)V
+    invoke-static {p2, p1}, Lt5/c;->c(ILandroid/view/View;)V
 
     iget-object p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->g:Lcom/xiaomi/milive/ui/LiveEffectAdapter;
 
@@ -1994,7 +1990,7 @@
         }
     .end annotation
 
-    sget-boolean p2, Ls0/e;->n:Z
+    sget-boolean p2, Lu0/d;->n:Z
 
     if-eqz p2, :cond_0
 
@@ -2053,7 +2049,7 @@
     check-cast p2, Landroid/widget/FrameLayout$LayoutParams;
 
     :cond_1
-    sget v1, Ls0/e;->g:I
+    sget v1, Lu0/d;->g:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -2091,7 +2087,7 @@
 
     sub-int/2addr v1, v2
 
-    sget-boolean v2, Ls0/e;->n:Z
+    sget-boolean v2, Lu0/d;->n:Z
 
     const v3, 0x7f07057f
 
@@ -2119,7 +2115,7 @@
     move-result v2
 
     :goto_1
-    sget-boolean v5, Ls0/e;->n:Z
+    sget-boolean v5, Lu0/d;->n:Z
 
     const v6, 0x7f07151d
 
@@ -2129,7 +2125,7 @@
 
     if-eqz v5, :cond_4
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result v3
 
@@ -2221,7 +2217,7 @@
     goto :goto_2
 
     :cond_4
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result v4
 
@@ -2241,7 +2237,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 

@@ -445,12 +445,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -474,12 +473,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -521,12 +519,11 @@
 
     if-ne v1, v2, :cond_1
 
-    goto :goto_0
+    return-object v0
 
     :cond_1
     const/4 v0, 0x0
 
-    :goto_0
     return-object v0
 .end method
 
@@ -609,7 +606,7 @@
     :try_start_0
     sget-object v1, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->MEMORY_CLASS:Ljava/lang/Class;
 
-    const-string v3, "peekLong"
+    const-string/jumbo v3, "peekLong"
 
     sget-object v4, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
@@ -619,7 +616,7 @@
 
     invoke-virtual {v1, v3, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    const-string v3, "pokeLong"
+    const-string/jumbo v3, "pokeLong"
 
     sget-object v5, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
 
@@ -629,7 +626,7 @@
 
     invoke-virtual {v1, v3, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    const-string v3, "pokeInt"
+    const-string/jumbo v3, "pokeInt"
 
     sget-object v5, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
@@ -639,7 +636,7 @@
 
     invoke-virtual {v1, v3, v6}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    const-string v3, "peekInt"
+    const-string/jumbo v3, "peekInt"
 
     filled-new-array {p0, v4}, [Ljava/lang/Class;
 
@@ -647,7 +644,7 @@
 
     invoke-virtual {v1, v3, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    const-string v3, "pokeByte"
+    const-string/jumbo v3, "pokeByte"
 
     sget-object v4, Ljava/lang/Byte;->TYPE:Ljava/lang/Class;
 
@@ -657,7 +654,7 @@
 
     invoke-virtual {v1, v3, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    const-string v3, "peekByte"
+    const-string/jumbo v3, "peekByte"
 
     filled-new-array {p0}, [Ljava/lang/Class;
 
@@ -665,7 +662,7 @@
 
     invoke-virtual {v1, v3, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    const-string v3, "pokeByteArray"
+    const-string/jumbo v3, "pokeByteArray"
 
     filled-new-array {p0, v0, v5, v5}, [Ljava/lang/Class;
 
@@ -673,7 +670,7 @@
 
     invoke-virtual {v1, v3, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    const-string v3, "peekByteArray"
+    const-string/jumbo v3, "peekByteArray"
 
     filled-new-array {p0, v0, v5, v5}, [Ljava/lang/Class;
 
@@ -711,12 +708,11 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-object p0
 
     :catchall_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -736,13 +732,12 @@
 
     move-result-wide v0
 
-    goto :goto_1
+    return-wide v0
 
     :cond_1
     :goto_0
     const-wide/16 v0, -0x1
 
-    :goto_1
     return-wide v0
 .end method
 
@@ -819,12 +814,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -839,12 +833,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1225,12 +1218,11 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-object v0
 
     :catchall_0
     const/4 v0, 0x0
 
-    :goto_0
     return-object v0
 .end method
 
@@ -1275,7 +1267,7 @@
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v3, "platform method missing - proto runtime falling back to safer methods: "
+    const-string/jumbo v3, "platform method missing - proto runtime falling back to safer methods: "
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

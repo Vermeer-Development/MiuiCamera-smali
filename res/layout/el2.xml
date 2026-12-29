@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="vertical" android:id="@id/topPanel" android:layout_width="fill_parent" android:layout_height="wrap_content"
+<LinearLayout android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <LinearLayout android:id="@id/title_template" style="?acw">
-        <ImageView android:id="@android:id/icon" style="?acv" />
-        <androidx.appcompat.widget.DialogTitle android:id="@id/alertTitle" style="?acx" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/rotate_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/c55" android:paddingVertical="@dimen/ba8">
+        <ImageView android:id="@id/location_icon" android:background="@drawable/ic_wr_location_icon" android:layout_width="@dimen/b_v" android:layout_height="@dimen/b_w" android:layout_marginTop="@dimen/b_m" />
+        <TextView android:textSize="@dimen/ba2" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/location_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ba0" android:maxWidth="@dimen/ba1" android:maxLines="3" android:fontFamily="mipro-normal" android:layout_marginStart="@dimen/b_z" />
     </LinearLayout>
-    <android.widget.Space android:id="@id/titleDividerNoCustom" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/c5_" />
 </LinearLayout>

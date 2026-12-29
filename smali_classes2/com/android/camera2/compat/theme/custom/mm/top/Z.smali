@@ -3,24 +3,24 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lr2/g$a;
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILr2/g$a;)V
+.method public synthetic constructor <init>(Ljava/lang/Object;I)V
     .locals 0
 
+    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Z;->a:I
+
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Z;->b:Ljava/lang/Object;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Z;->a:I
-
-    iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Z;->b:Lr2/g$a;
 
     return-void
 .end method
@@ -30,15 +30,37 @@
 .method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Z;->b:Lr2/g$a;
+    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Z;->a:I
 
-    check-cast p1, Lb0/j0;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Z;->b:Ljava/lang/Object;
 
-    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Z;->a:I
+    packed-switch v0, :pswitch_data_0
 
-    invoke-static {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->O3(ILr2/g$a;Lb0/j0;)Lkf/A;
+    check-cast p0, Landroid/content/res/Resources;
+
+    check-cast p1, Ld0/f0;
+
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->r4(Landroid/content/res/Resources;Ld0/f0;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
+
+    :pswitch_0
+    check-cast p0, Landroid/view/View;
+
+    check-cast p1, Lh0/o0;
+
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->r2(Landroid/view/View;Lh0/o0;)Lnf/x;
+
+    move-result-object p0
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -444,12 +444,17 @@
 
     move-object v6, v0
 
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v0, p0
+
     goto :goto_3
 
     :cond_3
     move-object v6, p6
 
-    :goto_3
     move-object v0, p0
 
     move-object v1, p1
@@ -457,6 +462,7 @@
     move-object v2, p2
 
     .line 16
+    :goto_3
     invoke-direct/range {v0 .. v6}, Landroidx/work/impl/constraints/trackers/Trackers;-><init>(Landroid/content/Context;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/impl/constraints/trackers/ConstraintTracker;Landroidx/work/impl/constraints/trackers/BatteryNotLowTracker;Landroidx/work/impl/constraints/trackers/ConstraintTracker;Landroidx/work/impl/constraints/trackers/ConstraintTracker;)V
 
     return-void

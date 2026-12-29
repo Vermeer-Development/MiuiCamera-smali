@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/animation/AnimatorKt;->doOnRepeat(Landroid/animation/Animator;Lzf/l;)Landroid/animation/Animator$AnimatorListener;
+    value = Landroidx/core/animation/AnimatorKt;->doOnRepeat(Landroid/animation/Animator;LCf/l;)Landroid/animation/Animator$AnimatorListener;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -25,7 +25,7 @@
         "Landroid/animation/Animator$AnimatorListener;",
         "Landroid/animation/Animator;",
         "animator",
-        "Lkf/A;",
+        "Lnf/x;",
         "onAnimationRepeat",
         "(Landroid/animation/Animator;)V",
         "onAnimationEnd",
@@ -44,14 +44,14 @@
 
 
 # instance fields
-.field final synthetic $onRepeat:Lzf/l;
+.field final synthetic $onRepeat:LCf/l;
 
 
 # direct methods
-.method public constructor <init>(Lzf/l;)V
+.method public constructor <init>(LCf/l;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/core/animation/AnimatorKt$doOnRepeat$$inlined$addListener$default$1;->$onRepeat:Lzf/l;
+    iput-object p1, p0, Landroidx/core/animation/AnimatorKt$doOnRepeat$$inlined$addListener$default$1;->$onRepeat:LCf/l;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -75,9 +75,9 @@
 .method public onAnimationRepeat(Landroid/animation/Animator;)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/core/animation/AnimatorKt$doOnRepeat$$inlined$addListener$default$1;->$onRepeat:Lzf/l;
+    iget-object p0, p0, Landroidx/core/animation/AnimatorKt$doOnRepeat$$inlined$addListener$default$1;->$onRepeat:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

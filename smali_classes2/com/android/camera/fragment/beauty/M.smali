@@ -3,64 +3,61 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Consumer;
+.implements Landroid/widget/AdapterView$OnItemClickListener;
 
 
 # instance fields
-.field public final synthetic a:Landroid/text/SpannableStringBuilder;
-
-.field public final synthetic b:Ljava/util/concurrent/atomic/AtomicInteger;
-
-.field public final synthetic c:Landroid/text/Spanned;
-
-.field public final synthetic d:Ljava/util/concurrent/atomic/AtomicInteger;
+.field public final synthetic a:Lcom/android/camera/fragment/beauty/VideoBokehColorRetentionFragment;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/text/SpannableStringBuilder;Ljava/util/concurrent/atomic/AtomicInteger;Landroid/text/Spanned;Ljava/util/concurrent/atomic/AtomicInteger;)V
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/beauty/VideoBokehColorRetentionFragment;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/M;->a:Landroid/text/SpannableStringBuilder;
-
-    iput-object p2, p0, Lcom/android/camera/fragment/beauty/M;->b:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    iput-object p3, p0, Lcom/android/camera/fragment/beauty/M;->c:Landroid/text/Spanned;
-
-    iput-object p4, p0, Lcom/android/camera/fragment/beauty/M;->d:Ljava/util/concurrent/atomic/AtomicInteger;
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/M;->a:Lcom/android/camera/fragment/beauty/VideoBokehColorRetentionFragment;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 3
+.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
+    .locals 0
 
-    check-cast p1, Landroid/text/style/URLSpan;
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/M;->a:Lcom/android/camera/fragment/beauty/VideoBokehColorRetentionFragment;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/M;->a:Landroid/text/SpannableStringBuilder;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {v0, p1}, Landroid/text/SpannableStringBuilder;->removeSpan(Ljava/lang/Object;)V
+    invoke-virtual {p2}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/M;->c:Landroid/text/Spanned;
+    move-result-object p0
 
-    invoke-interface {v0, p1}, Landroid/text/Spanned;->getSpanStart(Ljava/lang/Object;)I
+    if-eqz p0, :cond_0
 
-    move-result v1
+    instance-of p1, p0, Lcom/android/camera/data/data/A;
 
-    iget-object v2, p0, Lcom/android/camera/fragment/beauty/M;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+    if-eqz p1, :cond_0
 
-    invoke-virtual {v2, v1}, Ljava/util/concurrent/atomic/AtomicInteger;->set(I)V
+    check-cast p0, Lcom/android/camera/data/data/A;
 
-    invoke-interface {v0, p1}, Landroid/text/Spanned;->getSpanEnd(Ljava/lang/Object;)I
+    invoke-static {}, LX3/r0;->a()LX3/r0;
 
-    move-result p1
+    move-result-object p1
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/M;->d:Ljava/util/concurrent/atomic/AtomicInteger;
+    if-eqz p1, :cond_0
 
-    invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicInteger;->set(I)V
+    iget-object p2, p0, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
+    iget p0, p0, Lcom/android/camera/data/data/A;->b:I
+
+    const/4 p3, 0x1
+
+    const-string p4, "8"
+
+    invoke-interface {p1, p0, p4, p2, p3}, LX3/r0;->ca(ILjava/lang/String;Ljava/lang/String;Z)V
+
+    :cond_0
     return-void
 .end method

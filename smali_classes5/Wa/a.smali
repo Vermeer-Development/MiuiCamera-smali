@@ -1,61 +1,26 @@
-.class public final synthetic LWa/a;
+.class public interface abstract LWa/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/util/function/IntFunction;
-
-
-# instance fields
-.field public final synthetic a:LWa/b;
-
-
-# direct methods
-.method public synthetic constructor <init>(LWa/b;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LWa/a;->a:LWa/b;
-
-    return-void
-.end method
-
 
 # virtual methods
-.method public final apply(I)Ljava/lang/Object;
-    .locals 4
+.method public abstract a(LH1/q;)Ljava/lang/Object;
+.end method
 
-    iget-object p0, p0, LWa/a;->a:LWa/b;
+.method public abstract b(I)V
+.end method
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+.method public abstract c(LH1/q;)Ljava/lang/Object;
+.end method
 
-    const/4 v0, 0x0
+.method public abstract d(I)V
+.end method
 
-    new-array v1, v0, [Ljava/lang/Object;
+.method public abstract e(ILH1/r;)Ljava/lang/Object;
+.end method
 
-    const-string v2, "CircularMediaRecorder"
+.method public abstract f(Ljava/lang/String;)V
+.end method
 
-    const-string v3, "timeoutCallBack E"
-
-    invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object p0, p0, LWa/b;->d:LZa/a;
-
-    if-eqz p0, :cond_0
-
-    invoke-virtual {p0}, LZa/a;->a()V
-
-    :cond_0
-    const-string p0, "timeoutCallBack X"
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    invoke-static {v2, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p0
-
-    return-object p0
+.method public abstract g(Ltf/i;)Ljava/lang/Object;
 .end method

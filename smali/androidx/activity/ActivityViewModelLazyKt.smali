@@ -15,12 +15,12 @@
         "Lkotlin/Function0;",
         "Landroidx/lifecycle/ViewModelProvider$Factory;",
         "factoryProducer",
-        "Lkf/f;",
+        "Lnf/e;",
         "viewModels",
-        "(Landroidx/activity/ComponentActivity;Lzf/a;)Lkf/f;",
+        "(Landroidx/activity/ComponentActivity;LCf/a;)Lnf/e;",
         "Landroidx/lifecycle/viewmodel/CreationExtras;",
         "extrasProducer",
-        "(Landroidx/activity/ComponentActivity;Lzf/a;Lzf/a;)Lkf/f;",
+        "(Landroidx/activity/ComponentActivity;LCf/a;LCf/a;)Lnf/e;",
         "activity_release"
     }
     k = 0x2
@@ -34,7 +34,7 @@
 
 
 # direct methods
-.method public static final viewModels(Landroidx/activity/ComponentActivity;Lzf/a;)Lkf/f;
+.method public static final viewModels(Landroidx/activity/ComponentActivity;LCf/a;)Lnf/e;
     .locals 1
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
@@ -45,11 +45,11 @@
             "Landroidx/lifecycle/ViewModel;",
             ">(",
             "Landroidx/activity/ComponentActivity;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelProvider$Factory;",
             ">;)",
-            "Lkf/f<",
+            "Lnf/e<",
             "TVM;>;"
         }
     .end annotation
@@ -74,7 +74,7 @@
     throw p0
 .end method
 
-.method public static final viewModels(Landroidx/activity/ComponentActivity;Lzf/a;Lzf/a;)Lkf/f;
+.method public static final viewModels(Landroidx/activity/ComponentActivity;LCf/a;LCf/a;)Lnf/e;
     .locals 0
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
@@ -85,15 +85,15 @@
             "Landroidx/lifecycle/ViewModel;",
             ">(",
             "Landroidx/activity/ComponentActivity;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelProvider$Factory;",
             ">;)",
-            "Lkf/f<",
+            "Lnf/e<",
             "TVM;>;"
         }
     .end annotation
@@ -118,7 +118,7 @@
     throw p0
 .end method
 
-.method public static viewModels$default(Landroidx/activity/ComponentActivity;Lzf/a;ILjava/lang/Object;)Lkf/f;
+.method public static viewModels$default(Landroidx/activity/ComponentActivity;LCf/a;ILjava/lang/Object;)Lnf/e;
     .locals 0
 
     and-int/lit8 p2, p2, 0x1
@@ -149,7 +149,7 @@
     throw p3
 .end method
 
-.method public static viewModels$default(Landroidx/activity/ComponentActivity;Lzf/a;Lzf/a;ILjava/lang/Object;)Lkf/f;
+.method public static viewModels$default(Landroidx/activity/ComponentActivity;LCf/a;LCf/a;ILjava/lang/Object;)Lnf/e;
     .locals 0
 
     and-int/lit8 p1, p3, 0x2

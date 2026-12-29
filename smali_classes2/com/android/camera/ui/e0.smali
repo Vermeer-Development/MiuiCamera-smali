@@ -38,13 +38,11 @@
 
     iget-object p0, p0, Lcom/android/camera/ui/e0;->a:Lcom/android/camera/ui/MotionDetectionView;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     iget v0, p0, Lcom/android/camera/ui/MotionDetectionView;->e:F
 
     iget v1, p0, Lcom/android/camera/ui/MotionDetectionView;->f:F
 
-    invoke-static {v1, v0, p1, v0}, LA/y3;->a(FFFF)F
+    invoke-static {v1, v0, p1, v0}, LA2/l;->c(FFFF)F
 
     move-result p1
 

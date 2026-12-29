@@ -28,7 +28,7 @@
 
 
 # instance fields
-.field public f:LIh/b;
+.field public f:LMh/b;
 
 .field public final g:Landroid/widget/ArrayAdapter;
 
@@ -83,7 +83,7 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 8
 
-    sget v0, LJi/t;->dropdownPreferenceStyle:I
+    sget v0, LNi/t;->dropdownPreferenceStyle:I
 
     const/4 v1, 0x0
 
@@ -111,25 +111,25 @@
 
     iput-object v3, p0, Lmiuix/preference/DropDownPreference;->s:Lmiuix/preference/DropDownPreference$a;
 
-    sget-object v3, LJi/B;->DropDownPreference:[I
+    sget-object v3, LNi/B;->DropDownPreference:[I
 
     invoke-virtual {p1, p2, v3, v0, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object v4
 
-    sget v5, LJi/B;->DropDownPreference_adapter:I
+    sget v5, LNi/B;->DropDownPreference_adapter:I
 
     invoke-virtual {v4, v5}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
     move-result-object v5
 
-    sget v6, LJi/B;->DropDownPreference_dimVisible:I
+    sget v6, LNi/B;->DropDownPreference_dimVisible:I
 
     invoke-virtual {v4, v6, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result v6
 
-    sget v7, LJi/B;->DropDownPreference_iconOnlyEnabled:I
+    sget v7, LNi/B;->DropDownPreference_iconOnlyEnabled:I
 
     invoke-virtual {v4, v7, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -209,7 +209,7 @@
 
     const-string p2, "Can\'t find Adapter: "
 
-    invoke-static {p2, v5}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v5}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -222,7 +222,7 @@
 
     const-string p2, "Can\'t access non-public constructor "
 
-    invoke-static {p2, v5}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v5}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -235,7 +235,7 @@
 
     const-string p2, "Could not instantiate the Adapter: "
 
-    invoke-static {p2, v5}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v5}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -248,7 +248,7 @@
 
     const-string p2, "Error creating Adapter "
 
-    invoke-static {p2, v5}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v5}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -261,27 +261,27 @@
 
     invoke-direct {v2, p1, v1}, Landroid/widget/ArrayAdapter;-><init>(Landroid/content/Context;I)V
 
-    iput-boolean v1, v2, LDh/a;->e:Z
+    iput-boolean v1, v2, LHh/a;->e:Z
 
     invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
     move-result-object v4
 
-    iput-object v4, v2, LDh/a;->d:Landroid/view/LayoutInflater;
+    iput-object v4, v2, LHh/a;->d:Landroid/view/LayoutInflater;
 
     invoke-virtual {p1, p2, v3, v0, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
-    sget v0, LJi/B;->DropDownPreference_entries:I
+    sget v0, LNi/B;->DropDownPreference_entries:I
 
     invoke-static {p2, v0, v1}, Landroidx/core/content/res/TypedArrayUtils;->getTextArray(Landroid/content/res/TypedArray;II)[Ljava/lang/CharSequence;
 
     move-result-object v0
 
-    iput-object v0, v2, LDh/a;->a:[Ljava/lang/CharSequence;
+    iput-object v0, v2, LHh/a;->a:[Ljava/lang/CharSequence;
 
-    sget v0, LJi/B;->DropDownPreference_entryValues:I
+    sget v0, LNi/B;->DropDownPreference_entryValues:I
 
     invoke-static {p2, v0, v1}, Landroidx/core/content/res/TypedArrayUtils;->getTextArray(Landroid/content/res/TypedArray;II)[Ljava/lang/CharSequence;
 
@@ -289,21 +289,21 @@
 
     iput-object v0, v2, Lmiuix/preference/DropDownPreference$f;->g:[Ljava/lang/CharSequence;
 
-    sget v0, LJi/B;->DropDownPreference_entrySummaries:I
+    sget v0, LNi/B;->DropDownPreference_entrySummaries:I
 
     invoke-static {p2, v0, v1}, Landroidx/core/content/res/TypedArrayUtils;->getTextArray(Landroid/content/res/TypedArray;II)[Ljava/lang/CharSequence;
 
     move-result-object v0
 
-    iput-object v0, v2, LDh/a;->b:[Ljava/lang/CharSequence;
+    iput-object v0, v2, LHh/a;->b:[Ljava/lang/CharSequence;
 
     invoke-static {p2, v7, v1, v1}, Landroidx/core/content/res/TypedArrayUtils;->getBoolean(Landroid/content/res/TypedArray;IIZ)Z
 
     move-result v0
 
-    iput-boolean v0, v2, LDh/a;->e:Z
+    iput-boolean v0, v2, LHh/a;->e:Z
 
-    sget v0, LJi/B;->DropDownPreference_entryIcons:I
+    sget v0, LNi/B;->DropDownPreference_entryIcons:I
 
     const/4 v3, -0x1
 
@@ -361,7 +361,7 @@
     :goto_5
     if-nez v0, :cond_3
 
-    iput-object p2, v2, LDh/a;->c:[Landroid/graphics/drawable/Drawable;
+    iput-object p2, v2, LHh/a;->c:[Landroid/graphics/drawable/Drawable;
 
     goto :goto_8
 
@@ -406,13 +406,13 @@
     goto :goto_6
 
     :cond_5
-    iput-object p1, v2, LDh/a;->c:[Landroid/graphics/drawable/Drawable;
+    iput-object p1, v2, LHh/a;->c:[Landroid/graphics/drawable/Drawable;
 
     :goto_8
     iput-object v2, p0, Lmiuix/preference/DropDownPreference;->g:Landroid/widget/ArrayAdapter;
 
     :goto_9
-    new-instance p1, LIh/b;
+    new-instance p1, LMh/b;
 
     invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
@@ -424,11 +424,11 @@
 
     invoke-direct {v0, p0}, Lmiuix/preference/DropDownPreference$g;-><init>(Lmiuix/preference/DropDownPreference;)V
 
-    sget v3, LCh/a$j;->miuix_appcompat_simple_spinner_layout_integrated:I
+    sget v3, LGh/a$j;->miuix_appcompat_simple_spinner_layout_integrated:I
 
-    invoke-direct {p1, p2, v3, v2, v0}, LIh/b;-><init>(Landroid/content/Context;ILandroid/widget/ArrayAdapter;LIh/b$b;)V
+    invoke-direct {p1, p2, v3, v2, v0}, LMh/b;-><init>(Landroid/content/Context;ILandroid/widget/ArrayAdapter;LMh/b$b;)V
 
-    iput-object p1, p0, Lmiuix/preference/DropDownPreference;->f:LIh/b;
+    iput-object p1, p0, Lmiuix/preference/DropDownPreference;->f:LMh/b;
 
     iget-object p1, p0, Lmiuix/preference/DropDownPreference;->g:Landroid/widget/ArrayAdapter;
 
@@ -438,7 +438,7 @@
 
     check-cast p1, Lmiuix/preference/DropDownPreference$f;
 
-    iget-object p2, p1, LDh/a;->a:[Ljava/lang/CharSequence;
+    iget-object p2, p1, LHh/a;->a:[Ljava/lang/CharSequence;
 
     iput-object p2, p0, Lmiuix/preference/DropDownPreference;->k:[Ljava/lang/CharSequence;
 
@@ -498,7 +498,7 @@
 
     invoke-super {p0}, Landroidx/preference/Preference;->notifyChanged()V
 
-    iget-object v0, p0, Lmiuix/preference/DropDownPreference;->f:LIh/b;
+    iget-object v0, p0, Lmiuix/preference/DropDownPreference;->f:LMh/b;
 
     if-eqz v0, :cond_0
 
@@ -523,7 +523,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LWh/k;->e(Landroid/content/Context;)I
+    invoke-static {v0}, Lai/k;->e(Landroid/content/Context;)I
 
     move-result v0
 
@@ -545,25 +545,30 @@
 
     move-result v0
 
-    sget v1, LJi/y;->miuix_preference_flexible_layout:I
+    sget v1, LNi/y;->miuix_preference_flexible_layout:I
 
-    if-eq v0, v1, :cond_1
+    if-eq v0, v1, :cond_2
 
-    sget v2, LJi/y;->miuix_dropdown_preference_flexible_layout:I
+    sget v2, LNi/y;->miuix_dropdown_preference_flexible_layout:I
 
-    if-ne v0, v2, :cond_3
+    if-ne v0, v2, :cond_1
+
+    goto :goto_1
 
     :cond_1
-    iget-boolean v0, p0, Lmiuix/preference/DropDownPreference;->n:Z
-
-    if-eqz v0, :cond_2
-
-    sget v1, LJi/y;->miuix_dropdown_preference_flexible_layout:I
+    return-void
 
     :cond_2
-    invoke-virtual {p0, v1}, Landroidx/preference/Preference;->setLayoutResource(I)V
+    :goto_1
+    iget-boolean v0, p0, Lmiuix/preference/DropDownPreference;->n:Z
+
+    if-eqz v0, :cond_3
+
+    sget v1, LNi/y;->miuix_dropdown_preference_flexible_layout:I
 
     :cond_3
+    invoke-virtual {p0, v1}, Landroidx/preference/Preference;->setLayoutResource(I)V
+
     return-void
 .end method
 
@@ -576,7 +581,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LWh/k;->e(Landroid/content/Context;)I
+    invoke-static {v0}, Lai/k;->e(Landroid/content/Context;)I
 
     move-result v0
 
@@ -596,9 +601,9 @@
     :goto_0
     iput-boolean v0, p0, Lmiuix/preference/DropDownPreference;->n:Z
 
-    iget-object v0, p0, Lmiuix/preference/DropDownPreference;->f:LIh/b;
+    iget-object v0, p0, Lmiuix/preference/DropDownPreference;->f:LMh/b;
 
-    iget-object v0, v0, LIh/b;->a:Landroid/widget/ArrayAdapter;
+    iget-object v0, v0, LMh/b;->a:Landroid/widget/ArrayAdapter;
 
     invoke-virtual {v0}, Landroid/widget/ArrayAdapter;->getCount()I
 
@@ -608,7 +613,7 @@
 
     iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    sget v3, LJi/x;->spinner:I
+    sget v3, LNi/x;->spinner:I
 
     invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -630,13 +635,13 @@
 
     if-eqz v0, :cond_1
 
-    new-instance v0, LIh/b;
+    new-instance v0, LMh/b;
 
     invoke-virtual {p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
     move-result-object v3
 
-    sget v4, LJi/y;->miuix_appcompat_simple_spinner_flexible_layout_integrated:I
+    sget v4, LNi/y;->miuix_appcompat_simple_spinner_flexible_layout_integrated:I
 
     new-instance v5, Lmiuix/preference/DropDownPreference$g;
 
@@ -644,9 +649,9 @@
 
     invoke-direct {v5, p0}, Lmiuix/preference/DropDownPreference$g;-><init>(Lmiuix/preference/DropDownPreference;)V
 
-    invoke-direct {v0, v3, v4, v6, v5}, LIh/b;-><init>(Landroid/content/Context;ILandroid/widget/ArrayAdapter;LIh/b$b;)V
+    invoke-direct {v0, v3, v4, v6, v5}, LMh/b;-><init>(Landroid/content/Context;ILandroid/widget/ArrayAdapter;LMh/b$b;)V
 
-    iput-object v0, p0, Lmiuix/preference/DropDownPreference;->f:LIh/b;
+    iput-object v0, p0, Lmiuix/preference/DropDownPreference;->f:LMh/b;
 
     :cond_1
     iget-object v0, p0, Lmiuix/preference/DropDownPreference;->j:Lmiuix/appcompat/widget/Spinner;
@@ -663,7 +668,7 @@
 
     iget-object v0, p0, Lmiuix/preference/DropDownPreference;->j:Lmiuix/appcompat/widget/Spinner;
 
-    iget-object v3, p0, Lmiuix/preference/DropDownPreference;->f:LIh/b;
+    iget-object v3, p0, Lmiuix/preference/DropDownPreference;->f:LMh/b;
 
     invoke-virtual {v0, v3}, Lmiuix/appcompat/widget/Spinner;->setAdapter(Landroid/widget/SpinnerAdapter;)V
 
@@ -891,7 +896,7 @@
 
     const-string p0, "DropDownPreference"
 
-    const-string/jumbo p1, "trigger from perform click"
+    const-string p1, "trigger from perform click"
 
     invoke-static {p0, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 

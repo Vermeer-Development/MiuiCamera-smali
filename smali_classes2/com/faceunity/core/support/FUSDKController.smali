@@ -36,7 +36,7 @@
         "getModuleCode",
         "(I)I",
         "level",
-        "Lkf/A;",
+        "Lnf/x;",
         "setLogLevel",
         "(I)V",
         "createEGLContext",
@@ -714,7 +714,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -736,7 +736,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -758,7 +758,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -780,7 +780,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -792,7 +792,7 @@
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "slots"
+    const-string p0, "slots"
 
     invoke-static {p3, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -806,7 +806,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -866,7 +866,7 @@
 
     const-string v2, "     errorMessage:"
 
-    invoke-static {v1, p0, v2, v0}, Landroidx/appcompat/app/h;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2, v0}, LIg/v0;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -885,7 +885,7 @@
 
     sget-object v0, Lcom/faceunity/core/support/FUSDKController$clearCacheResource$1;->INSTANCE:Lcom/faceunity/core/support/FUSDKController$clearCacheResource$1;
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {}, Lcom/faceunity/wrapper/faceunity;->fuClearCacheResource()V
 
@@ -905,7 +905,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -923,7 +923,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -935,7 +935,7 @@
 
     sget-object v0, Lcom/faceunity/core/support/FUSDKController$createEGLContext$1;->INSTANCE:Lcom/faceunity/core/support/FUSDKController$createEGLContext$1;
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {}, Lcom/faceunity/wrapper/faceunity;->fuCreateEGLContext()V
 
@@ -955,7 +955,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -977,7 +977,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     .line 3
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuCreateItemFromPackage([B)I
@@ -989,7 +989,7 @@
 
     invoke-direct {p1, p0, p2}, Lcom/faceunity/core/support/FUSDKController$createItemFromPackage$2;-><init>(ILjava/lang/String;)V
 
-    invoke-static {v0, p1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1015,7 +1015,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     .line 7
     invoke-static {p1, p3}, Lcom/faceunity/wrapper/faceunity;->fuCreateItemFromPackageWithPath([BLjava/lang/String;)I
@@ -1027,7 +1027,7 @@
 
     invoke-direct {p1, p0, p2, p3}, Lcom/faceunity/core/support/FUSDKController$createItemFromPackage$4;-><init>(ILjava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {v0, p1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1045,7 +1045,7 @@
 
     const-string v1, "KIT_FUSDKController"
 
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1059,11 +1059,9 @@
 
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuCreateTexForItem(ILjava/lang/String;[BII)I
 
-    move-result p0
+    move-result v5
 
-    new-instance p3, Lcom/faceunity/core/support/FUSDKController$createTexForItem$1;
-
-    move-object v0, p3
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$createTexForItem$1;
 
     move v1, p1
 
@@ -1073,15 +1071,13 @@
 
     move v4, p5
 
-    move v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$createTexForItem$1;-><init>(ILjava/lang/String;III)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, p3}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v5
 .end method
 
 .method public final decodeAvatar(Ljava/lang/String;)Lcom/faceunity/wrapper/faceunity$AvatarSetting;
@@ -1101,7 +1097,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-object p0
 .end method
@@ -1123,7 +1119,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1135,7 +1131,7 @@
 
     sget-object v0, Lcom/faceunity/core/support/FUSDKController$destroyAllItems$1;->INSTANCE:Lcom/faceunity/core/support/FUSDKController$destroyAllItems$1;
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {}, Lcom/faceunity/wrapper/faceunity;->fuDestroyAllItems()V
 
@@ -1155,7 +1151,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1169,7 +1165,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuDestroyItem(I)V
 
@@ -1189,7 +1185,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1201,7 +1197,7 @@
 
     sget-object v0, Lcom/faceunity/core/support/FUSDKController$done$1;->INSTANCE:Lcom/faceunity/core/support/FUSDKController$done$1;
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {}, Lcom/faceunity/wrapper/faceunity;->fuDone()V
 
@@ -1221,7 +1217,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1239,7 +1235,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1257,7 +1253,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1275,7 +1271,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1293,7 +1289,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1311,7 +1307,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1329,7 +1325,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1347,7 +1343,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1365,7 +1361,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1383,7 +1379,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1401,7 +1397,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1419,7 +1415,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1437,7 +1433,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1455,7 +1451,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1473,7 +1469,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1491,7 +1487,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1509,7 +1505,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1527,7 +1523,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1545,7 +1541,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1563,7 +1559,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1581,7 +1577,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1599,7 +1595,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1617,7 +1613,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1635,7 +1631,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1653,7 +1649,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1671,7 +1667,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1689,7 +1685,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1707,7 +1703,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1725,7 +1721,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1747,7 +1743,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1765,7 +1761,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1779,7 +1775,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuFaceProcessorSetDetectSmallFace(I)V
 
@@ -1795,7 +1791,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuFaceProcessorSetFaceLandmarkQuality(I)V
 
@@ -1811,7 +1807,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuFaceProcessorSetMinFaceRatio(F)V
 
@@ -1827,7 +1823,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuFaceProcessorSetUseCaptureEyeLookCam(I)I
 
@@ -1835,41 +1831,47 @@
 .end method
 
 .method public final fuRenderBeautifyOnly(III[III)I
-    .locals 7
+    .locals 2
 
     new-instance p0, Lcom/faceunity/core/support/FUSDKController$fuRenderBeautifyOnly$1;
 
-    move-object v0, p0
+    move v1, p2
+
+    move p2, p1
+
+    move p1, p6
+
+    move p6, p3
+
+    move p3, v1
+
+    move v1, p5
+
+    move-object p5, p4
+
+    move p4, v1
+
+    invoke-direct/range {p0 .. p6}, Lcom/faceunity/core/support/FUSDKController$fuRenderBeautifyOnly$1;-><init>(IIII[II)V
 
     move v1, p6
 
-    move v2, p1
+    move-object p6, p5
 
-    move v3, p2
-
-    move v4, p5
-
-    move-object v5, p4
-
-    move v6, p3
-
-    invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$fuRenderBeautifyOnly$1;-><init>(IIII[II)V
+    move p5, v1
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
-    move v2, p5
+    move v1, p3
 
-    move v3, p1
+    move p3, p2
 
-    move v4, p2
+    move p2, p4
 
-    move v5, p3
+    move p4, v1
 
-    move-object v6, p4
-
-    invoke-static/range {v1 .. v6}, Lcom/faceunity/wrapper/faceunity;->fuBeautifyImage(IIIII[I)I
+    invoke-static/range {p1 .. p6}, Lcom/faceunity/wrapper/faceunity;->fuBeautifyImage(IIIII[I)I
 
     move-result p0
 
@@ -1877,7 +1879,7 @@
 
     invoke-direct {p1, p0}, Lcom/faceunity/core/support/FUSDKController$fuRenderBeautifyOnly$2;-><init>(I)V
 
-    invoke-static {v0, p1}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p1}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -1920,132 +1922,78 @@
     .line 1
     invoke-virtual/range {v1 .. v12}, Lcom/faceunity/core/support/FUSDKController;->fuRenderDualInput(III[III[BIII[B)I
 
-    move-result v0
+    move-result p0
 
-    return v0
+    return p0
 .end method
 
 .method public final fuRenderDualInput(III[III[BIII[B)I
-    .locals 15
+    .locals 12
 
-    const-string v0, "items"
+    const-string p0, "items"
 
-    move-object/from16 v13, p4
+    move-object/from16 v4, p4
 
-    invoke-static {v13, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "img"
+    const-string p0, "img"
 
-    move-object/from16 v14, p7
+    move-object/from16 v7, p7
 
-    invoke-static {v14, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
     new-instance v0, Lcom/faceunity/core/support/FUSDKController$fuRenderDualInput$1;
 
-    move-object v1, v0
+    move v1, p1
 
-    move/from16 v2, p1
+    move v2, p2
 
-    move/from16 v3, p2
+    move v3, p3
 
-    move/from16 v4, p3
+    move/from16 v5, p5
 
-    move-object/from16 v5, p4
+    move/from16 v6, p6
 
-    move/from16 v6, p5
+    move/from16 v8, p8
 
-    move/from16 v7, p6
+    move/from16 v9, p9
 
-    move-object/from16 v8, p7
+    move/from16 v10, p10
 
-    move/from16 v9, p8
+    move-object/from16 v11, p11
 
-    move/from16 v10, p9
+    invoke-direct/range {v0 .. v11}, Lcom/faceunity/core/support/FUSDKController$fuRenderDualInput$1;-><init>(III[III[BIII[B)V
 
-    move/from16 v11, p10
+    const-string p0, "KIT_FUSDKController"
 
-    move-object/from16 v12, p11
-
-    invoke-direct/range {v1 .. v12}, Lcom/faceunity/core/support/FUSDKController$fuRenderDualInput$1;-><init>(III[III[BIII[B)V
-
-    const-string v1, "KIT_FUSDKController"
-
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     .line 3
     invoke-static/range {p1 .. p11}, Lcom/faceunity/wrapper/faceunity;->fuRenderDualInput(III[III[BIII[B)I
 
-    move-result v0
+    move-result p1
 
     .line 4
-    new-instance v2, Lcom/faceunity/core/support/FUSDKController$fuRenderDualInput$2;
+    new-instance p2, Lcom/faceunity/core/support/FUSDKController$fuRenderDualInput$2;
 
-    invoke-direct {v2, v0}, Lcom/faceunity/core/support/FUSDKController$fuRenderDualInput$2;-><init>(I)V
+    invoke-direct {p2, p1}, Lcom/faceunity/core/support/FUSDKController$fuRenderDualInput$2;-><init>(I)V
 
-    invoke-static {v1, v2}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, p2}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
-    return v0
+    return p1
 .end method
 
 .method public final fuRenderImg(III[II[BIII[B)I
-    .locals 13
+    .locals 11
 
-    const-string v0, "img"
+    const-string p0, "img"
 
-    move-object/from16 v12, p6
+    move-object/from16 v6, p6
 
-    invoke-static {v12, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance v0, Lcom/faceunity/core/support/FUSDKController$fuRenderImg$1;
-
-    move-object v1, v0
-
-    move v2, p1
-
-    move v3, p2
-
-    move/from16 v4, p3
-
-    move-object/from16 v5, p4
-
-    move/from16 v6, p5
-
-    move-object/from16 v7, p6
-
-    move/from16 v8, p7
-
-    move/from16 v9, p8
-
-    move/from16 v10, p9
-
-    move-object/from16 v11, p10
-
-    invoke-direct/range {v1 .. v11}, Lcom/faceunity/core/support/FUSDKController$fuRenderImg$1;-><init>(III[II[BIII[B)V
-
-    const-string v1, "KIT_FUSDKController"
-
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
-
-    invoke-static/range {p1 .. p10}, Lcom/faceunity/wrapper/faceunity;->fuRenderImg(III[II[BIII[B)I
-
-    move-result v0
-
-    new-instance v2, Lcom/faceunity/core/support/FUSDKController$fuRenderImg$2;
-
-    invoke-direct {v2, v0}, Lcom/faceunity/core/support/FUSDKController$fuRenderImg$2;-><init>(I)V
-
-    invoke-static {v1, v2}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
-
-    return v0
-.end method
-
-.method public final fuRenderTexture(III[III)I
-    .locals 7
-
-    new-instance p0, Lcom/faceunity/core/support/FUSDKController$fuRenderTexture$1;
-
-    move-object v0, p0
 
     move v1, p1
 
@@ -2055,15 +2003,45 @@
 
     move-object v4, p4
 
-    move v5, p5
+    move/from16 v5, p5
 
-    move v6, p6
+    move/from16 v7, p7
 
-    invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$fuRenderTexture$1;-><init>(III[III)V
+    move/from16 v8, p8
+
+    move/from16 v9, p9
+
+    move-object/from16 v10, p10
+
+    invoke-direct/range {v0 .. v10}, Lcom/faceunity/core/support/FUSDKController$fuRenderImg$1;-><init>(III[II[BIII[B)V
+
+    const-string p0, "KIT_FUSDKController"
+
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
+
+    invoke-static/range {p1 .. p10}, Lcom/faceunity/wrapper/faceunity;->fuRenderImg(III[II[BIII[B)I
+
+    move-result p1
+
+    new-instance p2, Lcom/faceunity/core/support/FUSDKController$fuRenderImg$2;
+
+    invoke-direct {p2, p1}, Lcom/faceunity/core/support/FUSDKController$fuRenderImg$2;-><init>(I)V
+
+    invoke-static {p0, p2}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
+
+    return p1
+.end method
+
+.method public final fuRenderTexture(III[III)I
+    .locals 1
+
+    new-instance p0, Lcom/faceunity/core/support/FUSDKController$fuRenderTexture$1;
+
+    invoke-direct/range {p0 .. p6}, Lcom/faceunity/core/support/FUSDKController$fuRenderTexture$1;-><init>(III[III)V
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     invoke-static/range {p1 .. p6}, Lcom/faceunity/wrapper/faceunity;->fuRenderTexture(III[III)I
 
@@ -2073,89 +2051,79 @@
 
     invoke-direct {p1, p0}, Lcom/faceunity/core/support/FUSDKController$fuRenderTexture$2;-><init>(I)V
 
-    invoke-static {v0, p1}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p1}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
 
 .method public final fuRenderYUV(III[II[B[B[BIIIZ)I
-    .locals 16
+    .locals 13
 
-    const-string/jumbo v0, "y_buffer"
+    const-string/jumbo p0, "y_buffer"
 
-    move-object/from16 v14, p6
+    move-object/from16 v6, p6
 
-    invoke-static {v14, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "u_buffer"
+    const-string/jumbo p0, "u_buffer"
 
-    move-object/from16 v15, p7
+    move-object/from16 v7, p7
 
-    invoke-static {v15, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "v_buffer"
+    const-string/jumbo p0, "v_buffer"
 
-    move-object/from16 v13, p8
+    move-object/from16 v8, p8
 
-    invoke-static {v13, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v8, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance v0, Lcom/faceunity/core/support/FUSDKController$fuRenderYUV$1;
 
-    move-object v1, v0
+    move v1, p1
 
-    move/from16 v2, p1
+    move v2, p2
 
-    move/from16 v3, p2
+    move/from16 v3, p3
 
-    move/from16 v4, p3
+    move-object/from16 v4, p4
 
-    move-object/from16 v5, p4
+    move/from16 v5, p5
 
-    move/from16 v6, p5
+    move/from16 v9, p9
 
-    move-object/from16 v7, p6
+    move/from16 v10, p10
 
-    move-object/from16 v8, p7
+    move/from16 v11, p11
 
-    move-object/from16 v9, p8
+    move/from16 v12, p12
 
-    move/from16 v10, p9
+    invoke-direct/range {v0 .. v12}, Lcom/faceunity/core/support/FUSDKController$fuRenderYUV$1;-><init>(III[II[B[B[BIIIZ)V
 
-    move/from16 v11, p10
+    const-string p0, "KIT_FUSDKController"
 
-    move/from16 v12, p11
-
-    move/from16 v13, p12
-
-    invoke-direct/range {v1 .. v13}, Lcom/faceunity/core/support/FUSDKController$fuRenderYUV$1;-><init>(III[II[B[B[BIIIZ)V
-
-    const-string v1, "KIT_FUSDKController"
-
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     invoke-static/range {p1 .. p12}, Lcom/faceunity/wrapper/faceunity;->fuRenderYUV(III[II[B[B[BIIIZ)I
 
-    move-result v0
+    move-result p1
 
-    new-instance v2, Lcom/faceunity/core/support/FUSDKController$fuRenderYUV$2;
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$fuRenderYUV$2;
 
-    invoke-direct {v2, v0}, Lcom/faceunity/core/support/FUSDKController$fuRenderYUV$2;-><init>(I)V
+    invoke-direct {v0, p1}, Lcom/faceunity/core/support/FUSDKController$fuRenderYUV$2;-><init>(I)V
 
-    invoke-static {v1, v2}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
-    return v0
+    return p1
 .end method
 
 .method public final fuSetInstanceFaceBeautyColor(IIIII)I
-    .locals 8
+    .locals 7
 
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuSetInstanceFacebeautyColor(IIIII)I
 
-    move-result p0
+    move-result v6
 
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$fuSetInstanceFaceBeautyColor$1;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$fuSetInstanceFaceBeautyColor$1;
 
     move v1, p1
 
@@ -2167,15 +2135,13 @@
 
     move v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$fuSetInstanceFaceBeautyColor$1;-><init>(IIIIII)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final getCameraAnimationFrameNumber(I)I
@@ -2191,7 +2157,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -2213,7 +2179,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -2235,7 +2201,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -2257,7 +2223,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -2279,7 +2245,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     const-string p1, "res"
 
@@ -2289,7 +2255,7 @@
 .end method
 
 .method public final getCameraAnimationLogicNodeParamBoolean(IILjava/lang/String;Ljava/lang/String;)Z
-    .locals 7
+    .locals 6
 
     const-string p0, "logicName"
 
@@ -2301,11 +2267,9 @@
 
     invoke-static {p1, p2, p3, p4}, Lcom/faceunity/wrapper/faceunity;->fuGetAnimLogicNodeParamBoolCamera(IILjava/lang/String;Ljava/lang/String;)Z
 
-    move-result p0
+    move-result v5
 
-    new-instance v6, Lcom/faceunity/core/support/FUSDKController$getCameraAnimationLogicNodeParamBoolean$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$getCameraAnimationLogicNodeParamBoolean$1;
 
     move v1, p1
 
@@ -2315,19 +2279,17 @@
 
     move-object v4, p4
 
-    move v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$getCameraAnimationLogicNodeParamBoolean$1;-><init>(IILjava/lang/String;Ljava/lang/String;Z)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v6}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v5
 .end method
 
 .method public final getCameraAnimationLogicNodeParamFloat(IILjava/lang/String;Ljava/lang/String;)F
-    .locals 7
+    .locals 6
 
     const-string p0, "logicName"
 
@@ -2339,11 +2301,9 @@
 
     invoke-static {p1, p2, p3, p4}, Lcom/faceunity/wrapper/faceunity;->fuGetAnimLogicNodeParamFloatCamera(IILjava/lang/String;Ljava/lang/String;)F
 
-    move-result p0
+    move-result v5
 
-    new-instance v6, Lcom/faceunity/core/support/FUSDKController$getCameraAnimationLogicNodeParamFloat$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$getCameraAnimationLogicNodeParamFloat$1;
 
     move v1, p1
 
@@ -2353,19 +2313,17 @@
 
     move-object v4, p4
 
-    move v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$getCameraAnimationLogicNodeParamFloat$1;-><init>(IILjava/lang/String;Ljava/lang/String;F)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v6}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v5
 .end method
 
 .method public final getCameraAnimationLogicNodeParamInt(IILjava/lang/String;Ljava/lang/String;)I
-    .locals 7
+    .locals 6
 
     const-string p0, "logicName"
 
@@ -2377,11 +2335,9 @@
 
     invoke-static {p1, p2, p3, p4}, Lcom/faceunity/wrapper/faceunity;->fuGetAnimLogicNodeParamIntCamera(IILjava/lang/String;Ljava/lang/String;)I
 
-    move-result p0
+    move-result v5
 
-    new-instance v6, Lcom/faceunity/core/support/FUSDKController$getCameraAnimationLogicNodeParamInt$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$getCameraAnimationLogicNodeParamInt$1;
 
     move v1, p1
 
@@ -2391,19 +2347,17 @@
 
     move-object v4, p4
 
-    move v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$getCameraAnimationLogicNodeParamInt$1;-><init>(IILjava/lang/String;Ljava/lang/String;I)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v6}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v5
 .end method
 
 .method public final getCameraAnimationLogicNodeParamString(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-    .locals 7
+    .locals 6
 
     const-string p0, "logicName"
 
@@ -2415,11 +2369,9 @@
 
     invoke-static {p1, p2, p3, p4}, Lcom/faceunity/wrapper/faceunity;->fuGetAnimLogicNodeParamStringCamera(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object v5
 
-    new-instance v6, Lcom/faceunity/core/support/FUSDKController$getCameraAnimationLogicNodeParamString$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$getCameraAnimationLogicNodeParamString$1;
 
     move v1, p1
 
@@ -2429,19 +2381,17 @@
 
     move-object v4, p4
 
-    move-object v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$getCameraAnimationLogicNodeParamString$1;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v6}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    const-string p1, "res"
+    const-string p0, "res"
 
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    return-object p0
+    return-object v5
 .end method
 
 .method public final getCurrentRotationMode()I
@@ -2457,7 +2407,7 @@
 
     const-string v1, "KIT_FUSDKController"
 
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -2485,7 +2435,7 @@
 
     const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -2513,7 +2463,7 @@
 
     const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -2541,7 +2491,7 @@
 
     const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -2569,7 +2519,7 @@
 
     const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -2587,7 +2537,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -2605,7 +2555,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -2627,7 +2577,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -2649,7 +2599,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -2671,7 +2621,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -2693,7 +2643,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     const-string p1, "res"
 
@@ -2703,7 +2653,7 @@
 .end method
 
 .method public final getInstanceAnimationLogicNodeParamBoolean(IILjava/lang/String;Ljava/lang/String;)Z
-    .locals 7
+    .locals 6
 
     const-string p0, "logicName"
 
@@ -2715,11 +2665,9 @@
 
     invoke-static {p1, p2, p3, p4}, Lcom/faceunity/wrapper/faceunity;->fuGetAnimLogicNodeParamBool(IILjava/lang/String;Ljava/lang/String;)Z
 
-    move-result p0
+    move-result v5
 
-    new-instance v6, Lcom/faceunity/core/support/FUSDKController$getInstanceAnimationLogicNodeParamBoolean$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$getInstanceAnimationLogicNodeParamBoolean$1;
 
     move v1, p1
 
@@ -2729,19 +2677,17 @@
 
     move-object v4, p4
 
-    move v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$getInstanceAnimationLogicNodeParamBoolean$1;-><init>(IILjava/lang/String;Ljava/lang/String;Z)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v6}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v5
 .end method
 
 .method public final getInstanceAnimationLogicNodeParamFloat(IILjava/lang/String;Ljava/lang/String;)F
-    .locals 7
+    .locals 6
 
     const-string p0, "logicName"
 
@@ -2753,11 +2699,9 @@
 
     invoke-static {p1, p2, p3, p4}, Lcom/faceunity/wrapper/faceunity;->fuGetAnimLogicNodeParamFloat(IILjava/lang/String;Ljava/lang/String;)F
 
-    move-result p0
+    move-result v5
 
-    new-instance v6, Lcom/faceunity/core/support/FUSDKController$getInstanceAnimationLogicNodeParamFloat$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$getInstanceAnimationLogicNodeParamFloat$1;
 
     move v1, p1
 
@@ -2767,19 +2711,17 @@
 
     move-object v4, p4
 
-    move v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$getInstanceAnimationLogicNodeParamFloat$1;-><init>(IILjava/lang/String;Ljava/lang/String;F)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v6}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v5
 .end method
 
 .method public final getInstanceAnimationLogicNodeParamInt(IILjava/lang/String;Ljava/lang/String;)I
-    .locals 7
+    .locals 6
 
     const-string p0, "logicName"
 
@@ -2791,11 +2733,9 @@
 
     invoke-static {p1, p2, p3, p4}, Lcom/faceunity/wrapper/faceunity;->fuGetAnimLogicNodeParamInt(IILjava/lang/String;Ljava/lang/String;)I
 
-    move-result p0
+    move-result v5
 
-    new-instance v6, Lcom/faceunity/core/support/FUSDKController$getInstanceAnimationLogicNodeParamInt$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$getInstanceAnimationLogicNodeParamInt$1;
 
     move v1, p1
 
@@ -2805,19 +2745,17 @@
 
     move-object v4, p4
 
-    move v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$getInstanceAnimationLogicNodeParamInt$1;-><init>(IILjava/lang/String;Ljava/lang/String;I)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v6}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v5
 .end method
 
 .method public final getInstanceAnimationLogicNodeParamString(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-    .locals 7
+    .locals 6
 
     const-string p0, "logicName"
 
@@ -2829,11 +2767,9 @@
 
     invoke-static {p1, p2, p3, p4}, Lcom/faceunity/wrapper/faceunity;->fuGetAnimLogicNodeParamString(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object v5
 
-    new-instance v6, Lcom/faceunity/core/support/FUSDKController$getInstanceAnimationLogicNodeParamString$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$getInstanceAnimationLogicNodeParamString$1;
 
     move v1, p1
 
@@ -2843,131 +2779,125 @@
 
     move-object v4, p4
 
-    move-object v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$getInstanceAnimationLogicNodeParamString$1;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v6}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    const-string p1, "res"
+    const-string p0, "res"
 
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    return-object p0
+    return-object v5
 .end method
 
 .method public final getInstanceBoundingBoxScreenCoordinateWithOffset(IFFFFFF)[F
-    .locals 12
+    .locals 10
 
-    const/4 v0, 0x4
+    const/4 p0, 0x4
 
-    new-array v0, v0, [F
+    new-array v1, p0, [F
 
-    move v1, p1
+    move v0, p1
 
-    move-object v2, v0
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move/from16 v6, p6
+
+    move/from16 v7, p7
+
+    invoke-static/range {v0 .. v7}, Lcom/faceunity/wrapper/faceunity;->fuGetInstanceBoundingBoxScreenCoordinateWithOffset(I[FFFFFFF)I
+
+    move-result v9
+
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$getInstanceBoundingBoxScreenCoordinateWithOffset$1;
 
     move v3, p2
 
     move v4, p3
 
-    move/from16 v5, p4
+    move v5, p4
 
-    move/from16 v6, p5
+    move v6, p5
 
     move/from16 v7, p6
 
     move/from16 v8, p7
 
-    invoke-static/range {v1 .. v8}, Lcom/faceunity/wrapper/faceunity;->fuGetInstanceBoundingBoxScreenCoordinateWithOffset(I[FFFFFFF)I
+    move-object v2, v1
 
-    move-result v10
+    move v1, p1
 
-    new-instance v11, Lcom/faceunity/core/support/FUSDKController$getInstanceBoundingBoxScreenCoordinateWithOffset$1;
+    invoke-direct/range {v0 .. v9}, Lcom/faceunity/core/support/FUSDKController$getInstanceBoundingBoxScreenCoordinateWithOffset$1;-><init>(I[FFFFFFFI)V
 
-    move-object v1, v11
+    move-object v1, v2
 
-    move v2, p1
+    const-string p0, "KIT_FUSDKController"
 
-    move-object v3, v0
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    move v4, p2
-
-    move v5, p3
-
-    move/from16 v6, p4
-
-    move/from16 v7, p5
-
-    move/from16 v8, p6
-
-    move/from16 v9, p7
-
-    invoke-direct/range {v1 .. v10}, Lcom/faceunity/core/support/FUSDKController$getInstanceBoundingBoxScreenCoordinateWithOffset$1;-><init>(I[FFFFFFFI)V
-
-    const-string v1, "KIT_FUSDKController"
-
-    invoke-static {v1, v11}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
-
-    return-object v0
+    return-object v1
 .end method
 
 .method public final getInstanceBoundingBoxScreenCoordinateWithOffsetNoLimit(IFFFFFF)[F
-    .locals 12
+    .locals 10
 
-    const/4 v0, 0x4
+    const/4 p0, 0x4
 
-    new-array v0, v0, [F
+    new-array v1, p0, [F
 
-    move v1, p1
+    move v0, p1
 
-    move-object v2, v0
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    move/from16 v6, p6
+
+    move/from16 v7, p7
+
+    invoke-static/range {v0 .. v7}, Lcom/faceunity/wrapper/faceunity;->fuGetInstanceBoundingBoxScreenCoordinateWithOffsetNoLimit(I[FFFFFFF)I
+
+    move-result v9
+
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$getInstanceBoundingBoxScreenCoordinateWithOffsetNoLimit$1;
 
     move v3, p2
 
     move v4, p3
 
-    move/from16 v5, p4
+    move v5, p4
 
-    move/from16 v6, p5
+    move v6, p5
 
     move/from16 v7, p6
 
     move/from16 v8, p7
 
-    invoke-static/range {v1 .. v8}, Lcom/faceunity/wrapper/faceunity;->fuGetInstanceBoundingBoxScreenCoordinateWithOffsetNoLimit(I[FFFFFFF)I
+    move-object v2, v1
 
-    move-result v10
+    move v1, p1
 
-    new-instance v11, Lcom/faceunity/core/support/FUSDKController$getInstanceBoundingBoxScreenCoordinateWithOffsetNoLimit$1;
+    invoke-direct/range {v0 .. v9}, Lcom/faceunity/core/support/FUSDKController$getInstanceBoundingBoxScreenCoordinateWithOffsetNoLimit$1;-><init>(I[FFFFFFFI)V
 
-    move-object v1, v11
+    move-object v1, v2
 
-    move v2, p1
+    const-string p0, "KIT_FUSDKController"
 
-    move-object v3, v0
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    move v4, p2
-
-    move v5, p3
-
-    move/from16 v6, p4
-
-    move/from16 v7, p5
-
-    move/from16 v8, p6
-
-    move/from16 v9, p7
-
-    invoke-direct/range {v1 .. v10}, Lcom/faceunity/core/support/FUSDKController$getInstanceBoundingBoxScreenCoordinateWithOffsetNoLimit$1;-><init>(I[FFFFFFFI)V
-
-    const-string v1, "KIT_FUSDKController"
-
-    invoke-static {v1, v11}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
-
-    return-object v0
+    return-object v1
 .end method
 
 .method public final getInstanceFaceUpOriginalValue(ILjava/lang/String;)F
@@ -2987,7 +2917,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3009,7 +2939,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     new-instance p1, Lcom/faceunity/core/entity/FUCoordinate2DData;
 
@@ -3043,7 +2973,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     const-string p1, "res"
 
@@ -3069,7 +2999,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     const-string p1, "res"
 
@@ -3095,7 +3025,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     new-instance p1, Lcom/faceunity/core/entity/FUCoordinate3DData;
 
@@ -3129,7 +3059,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3147,7 +3077,7 @@
 
     const-string v1, "KIT_FUSDKController"
 
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     const-string v0, "res"
 
@@ -3169,7 +3099,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3187,7 +3117,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3205,7 +3135,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3223,7 +3153,7 @@
 
     const-string v1, "KIT_FUSDKController"
 
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3241,7 +3171,7 @@
 
     const-string v1, "KIT_FUSDKController"
 
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3259,7 +3189,7 @@
 
     const-string v1, "KIT_FUSDKController"
 
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3277,7 +3207,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3295,7 +3225,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3317,7 +3247,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3339,7 +3269,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3361,7 +3291,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3383,7 +3313,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3405,7 +3335,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3427,7 +3357,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3449,7 +3379,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3467,7 +3397,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3479,7 +3409,7 @@
 
     sget-object v0, Lcom/faceunity/core/support/FUSDKController$humanProcessorReset$1;->INSTANCE:Lcom/faceunity/core/support/FUSDKController$humanProcessorReset$1;
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {}, Lcom/faceunity/wrapper/faceunity;->fuHumanProcessorReset()V
 
@@ -3499,7 +3429,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3513,7 +3443,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1, p2, p3}, Lcom/faceunity/wrapper/faceunity;->fuHumanProcessorSetAvatarAnimFilterParams(IFF)V
 
@@ -3529,7 +3459,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuHumanProcessorSetBVHInPlaneMirrorType(I)V
 
@@ -3545,7 +3475,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuHumanProcessorSetBVHInPlaneRotation(I)V
 
@@ -3561,7 +3491,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuHumanProcessorSetEnableBVHOutput(Z)V
 
@@ -3577,7 +3507,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuHumanProcessorSetEnableHandProcessor(Z)V
 
@@ -3593,7 +3523,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuHumanProcessorSetMaxHumans(I)V
 
@@ -3617,19 +3547,18 @@
 
     const-string p2, "KIT_FUSDKController"
 
-    invoke-static {p2, p1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p2, p1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     const/4 p1, 0x1
 
     if-ne p0, p1, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public final isAIModelLoaded(I)Z
@@ -3645,19 +3574,18 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     const/4 p1, 0x1
 
     if-ne p0, p1, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public final isLibraryInit()Z
@@ -3673,19 +3601,18 @@
 
     const-string v1, "KIT_FUSDKController"
 
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     const/4 v0, 0x1
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public final isTracking()I
@@ -3701,13 +3628,13 @@
 
     const-string v1, "KIT_FUSDKController"
 
-    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
 
 .method public final itemSetParam(ILjava/lang/String;D)I
-    .locals 7
+    .locals 6
 
     const-string p0, "name"
 
@@ -3716,12 +3643,10 @@
     .line 3
     invoke-static {p1, p2, p3, p4}, Lcom/faceunity/wrapper/faceunity;->fuItemSetParam(ILjava/lang/String;D)I
 
-    move-result p0
+    move-result v5
 
     .line 4
-    new-instance v6, Lcom/faceunity/core/support/FUSDKController$itemSetParam$2;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$itemSetParam$2;
 
     move v1, p1
 
@@ -3729,15 +3654,13 @@
 
     move-wide v3, p3
 
-    move v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$itemSetParam$2;-><init>(ILjava/lang/String;DI)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v6}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v5
 .end method
 
 .method public final itemSetParam(ILjava/lang/String;Ljava/lang/String;)I
@@ -3763,7 +3686,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3787,7 +3710,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3815,7 +3738,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -3837,19 +3760,18 @@
 
     const-string p2, "KIT_FUSDKController"
 
-    invoke-static {p2, p1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p2, p1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     const/4 p1, 0x1
 
     if-ne p0, p1, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public final loadLibrary(Ljava/lang/String;)V
@@ -3865,7 +3787,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity$LoadConfig;->loadLibrary(Ljava/lang/String;)V
 
@@ -3893,19 +3815,18 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     const/4 p1, 0x1
 
     if-ne p0, p1, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public final onCameraChange()V
@@ -3915,7 +3836,7 @@
 
     sget-object v0, Lcom/faceunity/core/support/FUSDKController$onCameraChange$1;->INSTANCE:Lcom/faceunity/core/support/FUSDKController$onCameraChange$1;
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {}, Lcom/faceunity/wrapper/faceunity;->fuOnCameraChange()V
 
@@ -3929,7 +3850,7 @@
 
     sget-object v0, Lcom/faceunity/core/support/FUSDKController$onDeviceLost$1;->INSTANCE:Lcom/faceunity/core/support/FUSDKController$onDeviceLost$1;
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {}, Lcom/faceunity/wrapper/faceunity;->fuOnDeviceLost()V
 
@@ -3943,7 +3864,7 @@
 
     sget-object v0, Lcom/faceunity/core/support/FUSDKController$onDeviceLostSafe$1;->INSTANCE:Lcom/faceunity/core/support/FUSDKController$onDeviceLostSafe$1;
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {}, Lcom/faceunity/wrapper/faceunity;->fuOnDeviceLostSafe()V
 
@@ -3961,7 +3882,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -3977,7 +3898,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -3999,25 +3920,24 @@
 
     const-string p2, "KIT_FUSDKController"
 
-    invoke-static {p2, p1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p2, p1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     const/4 p1, 0x1
 
     if-ne p0, p1, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public final recordMemoryUsage(Ljava/lang/String;)I
     .locals 1
 
-    const-string/jumbo p0, "tag"
+    const-string p0, "tag"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -4031,7 +3951,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4049,7 +3969,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4067,19 +3987,18 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     const/4 p1, 0x1
 
     if-ne p0, p1, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public final releaseEGLContext()V
@@ -4089,7 +4008,7 @@
 
     sget-object v0, Lcom/faceunity/core/support/FUSDKController$releaseEGLContext$1;->INSTANCE:Lcom/faceunity/core/support/FUSDKController$releaseEGLContext$1;
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {}, Lcom/faceunity/wrapper/faceunity;->fuReleaseEGLContext()V
 
@@ -4113,7 +4032,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4135,7 +4054,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4153,7 +4072,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4169,7 +4088,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -4185,7 +4104,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -4203,7 +4122,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4215,7 +4134,7 @@
 
     sget-object v0, Lcom/faceunity/core/support/FUSDKController$runCache$1;->INSTANCE:Lcom/faceunity/core/support/FUSDKController$runCache$1;
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {}, Lcom/faceunity/wrapper/faceunity;->fuRunCache()V
 
@@ -4235,7 +4154,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuSetAICacheDirectory(Ljava/lang/String;)I
 
@@ -4255,21 +4174,19 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
 
 .method public final setBackgroundColor(IIIII)I
-    .locals 8
+    .locals 7
 
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuSetBackgroundColor(IIIII)I
 
-    move-result p0
+    move-result v6
 
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$setBackgroundColor$1;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setBackgroundColor$1;
 
     move v1, p1
 
@@ -4281,19 +4198,17 @@
 
     move v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setBackgroundColor$1;-><init>(IIIIII)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final setBackgroundTexture(II[BII)I
-    .locals 8
+    .locals 7
 
     const-string p0, "data"
 
@@ -4301,11 +4216,9 @@
 
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuUpdateBackgroundTexture(II[BII)I
 
-    move-result p0
+    move-result v6
 
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$setBackgroundTexture$1;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setBackgroundTexture$1;
 
     move v1, p1
 
@@ -4317,71 +4230,59 @@
 
     move v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setBackgroundTexture$1;-><init>(II[BIII)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final setBackgroundTextureId(IIIII)I
-    .locals 11
+    .locals 7
 
-    const/4 v3, 0x1
+    move v3, p3
 
-    move v0, p1
+    const/4 p3, 0x1
 
-    move v1, p2
+    move p0, p1
 
-    move v2, p3
+    move p1, p2
+
+    move p2, v3
+
+    invoke-static/range {p0 .. p5}, Lcom/faceunity/wrapper/faceunity;->fuUpdateBackgroundTextureID(IIIIII)I
+
+    move-result v6
+
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setBackgroundTextureId$1;
+
+    move v1, p0
+
+    move v2, p1
 
     move v4, p4
 
-    move/from16 v5, p5
+    move v5, p5
 
-    invoke-static/range {v0 .. v5}, Lcom/faceunity/wrapper/faceunity;->fuUpdateBackgroundTextureID(IIIIII)I
+    invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setBackgroundTextureId$1;-><init>(IIIIII)V
 
-    move-result v0
+    const-string p0, "KIT_FUSDKController"
 
-    new-instance v1, Lcom/faceunity/core/support/FUSDKController$setBackgroundTextureId$1;
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    move-object v4, v1
-
-    move v5, p1
-
-    move v6, p2
-
-    move v7, p3
-
-    move v8, p4
-
-    move/from16 v9, p5
-
-    move v10, v0
-
-    invoke-direct/range {v4 .. v10}, Lcom/faceunity/core/support/FUSDKController$setBackgroundTextureId$1;-><init>(IIIIII)V
-
-    const-string v2, "KIT_FUSDKController"
-
-    invoke-static {v2, v1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
-
-    return v0
+    return v6
 .end method
 
 .method public final setBackgroundTextureParams(IIFFFFZI)I
-    .locals 12
+    .locals 10
 
     invoke-static/range {p1 .. p8}, Lcom/faceunity/wrapper/faceunity;->fuSetBackgroundParams(IIFFFFZI)I
 
-    move-result v10
+    move-result v9
 
-    new-instance v11, Lcom/faceunity/core/support/FUSDKController$setBackgroundTextureParams$1;
-
-    move-object v0, v11
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setBackgroundTextureParams$1;
 
     move v1, p1
 
@@ -4389,9 +4290,9 @@
 
     move v3, p3
 
-    move/from16 v4, p4
+    move v4, p4
 
-    move/from16 v5, p5
+    move v5, p5
 
     move/from16 v6, p6
 
@@ -4399,15 +4300,13 @@
 
     move/from16 v8, p8
 
-    move v9, v10
-
     invoke-direct/range {v0 .. v9}, Lcom/faceunity/core/support/FUSDKController$setBackgroundTextureParams$1;-><init>(IIFFFFZII)V
 
-    const-string v0, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {v0, v11}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return v10
+    return v9
 .end method
 
 .method public final setBinaryShaderProgramDirectory(Ljava/lang/String;)I
@@ -4427,7 +4326,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4445,7 +4344,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuSetCacheDirectory(Ljava/lang/String;)V
 
@@ -4473,7 +4372,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4497,7 +4396,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4521,7 +4420,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4549,7 +4448,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4573,13 +4472,13 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
 
 .method public final setCameraAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;F)I
-    .locals 8
+    .locals 7
 
     const-string p0, "logicName"
 
@@ -4592,12 +4491,10 @@
     .line 3
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuSetAnimLogicNodeParamFloatCamera(IILjava/lang/String;Ljava/lang/String;F)I
 
-    move-result p0
+    move-result v6
 
     .line 4
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$setCameraAnimationLogicNodeParam$2;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setCameraAnimationLogicNodeParam$2;
 
     move v1, p1
 
@@ -4609,19 +4506,17 @@
 
     move v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setCameraAnimationLogicNodeParam$2;-><init>(IILjava/lang/String;Ljava/lang/String;FI)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final setCameraAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;I)I
-    .locals 8
+    .locals 7
 
     const-string p0, "logicName"
 
@@ -4634,12 +4529,10 @@
     .line 1
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuSetAnimLogicNodeParamIntCamera(IILjava/lang/String;Ljava/lang/String;I)I
 
-    move-result p0
+    move-result v6
 
     .line 2
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$setCameraAnimationLogicNodeParam$1;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setCameraAnimationLogicNodeParam$1;
 
     move v1, p1
 
@@ -4651,19 +4544,17 @@
 
     move v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setCameraAnimationLogicNodeParam$1;-><init>(IILjava/lang/String;Ljava/lang/String;II)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final setCameraAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
-    .locals 8
+    .locals 7
 
     const-string p0, "logicName"
 
@@ -4680,12 +4571,10 @@
     .line 7
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuSetAnimLogicNodeParamStringCamera(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
 
-    move-result p0
+    move-result v6
 
     .line 8
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$setCameraAnimationLogicNodeParam$4;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setCameraAnimationLogicNodeParam$4;
 
     move v1, p1
 
@@ -4697,19 +4586,17 @@
 
     move-object v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setCameraAnimationLogicNodeParam$4;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final setCameraAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;Z)I
-    .locals 8
+    .locals 7
 
     const-string p0, "logicName"
 
@@ -4722,12 +4609,10 @@
     .line 5
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuSetAnimLogicNodeParamBoolCamera(IILjava/lang/String;Ljava/lang/String;Z)I
 
-    move-result p0
+    move-result v6
 
     .line 6
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$setCameraAnimationLogicNodeParam$3;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setCameraAnimationLogicNodeParam$3;
 
     move v1, p1
 
@@ -4739,15 +4624,13 @@
 
     move v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setCameraAnimationLogicNodeParam$3;-><init>(IILjava/lang/String;Ljava/lang/String;ZI)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final setCurrentScene(I)I
@@ -4763,7 +4646,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4777,7 +4660,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuSetDefaultRotationMode(I)V
 
@@ -4797,7 +4680,7 @@
 
     const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -4815,7 +4698,7 @@
 
     const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -4833,7 +4716,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4851,7 +4734,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4865,7 +4748,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuSetInputBufferMatrix(I)V
 
@@ -4883,7 +4766,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -4897,7 +4780,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuSetInputTextureMatrix(I)V
 
@@ -4925,7 +4808,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4949,7 +4832,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -4973,7 +4856,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5001,7 +4884,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5025,13 +4908,13 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
 
 .method public final setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;F)I
-    .locals 8
+    .locals 7
 
     const-string p0, "logicName"
 
@@ -5044,12 +4927,10 @@
     .line 3
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuSetAnimLogicNodeParamFloat(IILjava/lang/String;Ljava/lang/String;F)I
 
-    move-result p0
+    move-result v6
 
     .line 4
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$setInstanceAnimationLogicNodeParam$2;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceAnimationLogicNodeParam$2;
 
     move v1, p1
 
@@ -5061,19 +4942,17 @@
 
     move v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setInstanceAnimationLogicNodeParam$2;-><init>(IILjava/lang/String;Ljava/lang/String;FI)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;I)I
-    .locals 8
+    .locals 7
 
     const-string p0, "logicName"
 
@@ -5086,12 +4965,10 @@
     .line 1
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuSetAnimLogicNodeParamInt(IILjava/lang/String;Ljava/lang/String;I)I
 
-    move-result p0
+    move-result v6
 
     .line 2
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$setInstanceAnimationLogicNodeParam$1;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceAnimationLogicNodeParam$1;
 
     move v1, p1
 
@@ -5103,19 +4980,17 @@
 
     move v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setInstanceAnimationLogicNodeParam$1;-><init>(IILjava/lang/String;Ljava/lang/String;II)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
-    .locals 8
+    .locals 7
 
     const-string p0, "logicName"
 
@@ -5132,12 +5007,10 @@
     .line 7
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuSetAnimLogicNodeParamString(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
 
-    move-result p0
+    move-result v6
 
     .line 8
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$setInstanceAnimationLogicNodeParam$4;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceAnimationLogicNodeParam$4;
 
     move v1, p1
 
@@ -5149,19 +5022,17 @@
 
     move-object v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setInstanceAnimationLogicNodeParam$4;-><init>(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;Z)I
-    .locals 8
+    .locals 7
 
     const-string p0, "logicName"
 
@@ -5174,12 +5045,10 @@
     .line 5
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuSetAnimLogicNodeParamBool(IILjava/lang/String;Ljava/lang/String;Z)I
 
-    move-result p0
+    move-result v6
 
     .line 6
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$setInstanceAnimationLogicNodeParam$3;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceAnimationLogicNodeParam$3;
 
     move v1, p1
 
@@ -5191,15 +5060,13 @@
 
     move v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setInstanceAnimationLogicNodeParam$3;-><init>(IILjava/lang/String;Ljava/lang/String;ZI)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final setInstanceBlendExpression(I[F)I
@@ -5215,7 +5082,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5237,13 +5104,13 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
 
 .method public final setInstanceColor(ILjava/lang/String;III)I
-    .locals 8
+    .locals 7
 
     const-string p0, "name"
 
@@ -5251,11 +5118,9 @@
 
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuSetInstanceColor(ILjava/lang/String;III)I
 
-    move-result p0
+    move-result v6
 
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$setInstanceColor$1;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceColor$1;
 
     move v1, p1
 
@@ -5267,15 +5132,13 @@
 
     move v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setInstanceColor$1;-><init>(ILjava/lang/String;IIII)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final setInstanceColorIntensity(ILjava/lang/String;F)I
@@ -5295,7 +5158,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5317,7 +5180,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5335,21 +5198,19 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
 
 .method public final setInstanceDelatTranslationFromDeltaScreenCoordWithLimit(IFFFFFF)I
-    .locals 11
+    .locals 9
 
     invoke-static/range {p1 .. p7}, Lcom/faceunity/wrapper/faceunity;->fuSetInstanceDelatTranslationFromDeltaScreenCoordWithLimit(IFFFFFF)I
 
-    move-result v9
+    move-result v8
 
-    new-instance v10, Lcom/faceunity/core/support/FUSDKController$setInstanceDelatTranslationFromDeltaScreenCoordWithLimit$1;
-
-    move-object v0, v10
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceDelatTranslationFromDeltaScreenCoordWithLimit$1;
 
     move v1, p1
 
@@ -5359,21 +5220,19 @@
 
     move v4, p4
 
-    move/from16 v5, p5
+    move v5, p5
 
-    move/from16 v6, p6
+    move v6, p6
 
     move/from16 v7, p7
 
-    move v8, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/support/FUSDKController$setInstanceDelatTranslationFromDeltaScreenCoordWithLimit$1;-><init>(IFFFFFFI)V
 
-    const-string v0, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {v0, v10}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return v9
+    return v8
 .end method
 
 .method public final setInstanceEnableHumanAnimDriver(IZ)I
@@ -5389,7 +5248,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5407,7 +5266,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5425,21 +5284,19 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
 
 .method public final setInstanceEyeRotationRange(IFFFFFF)I
-    .locals 11
+    .locals 9
 
     invoke-static/range {p1 .. p7}, Lcom/faceunity/wrapper/faceunity;->fuSetInstanceEyeRotationRange(IFFFFFF)I
 
-    move-result v9
+    move-result v8
 
-    new-instance v10, Lcom/faceunity/core/support/FUSDKController$setInstanceEyeRotationRange$1;
-
-    move-object v0, v10
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceEyeRotationRange$1;
 
     move v1, p1
 
@@ -5449,21 +5306,19 @@
 
     move v4, p4
 
-    move/from16 v5, p5
+    move v5, p5
 
-    move/from16 v6, p6
+    move v6, p6
 
     move/from16 v7, p7
 
-    move v8, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/support/FUSDKController$setInstanceEyeRotationRange$1;-><init>(IFFFFFFI)V
 
-    const-string v0, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {v0, v10}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return v9
+    return v8
 .end method
 
 .method public final setInstanceFaceProcessorFaceId(II)I
@@ -5479,7 +5334,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5501,7 +5356,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5519,7 +5374,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5541,21 +5396,19 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
 
 .method public final setInstanceFocusEyeToCameraParams(IFFF)I
-    .locals 7
+    .locals 6
 
     invoke-static {p1, p2, p3, p4}, Lcom/faceunity/wrapper/faceunity;->fuSetInstanceFocusEyeToCameraParams(IFFF)I
 
-    move-result p0
+    move-result v5
 
-    new-instance v6, Lcom/faceunity/core/support/FUSDKController$setInstanceFocusEyeToCameraParams$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceFocusEyeToCameraParams$1;
 
     move v1, p1
 
@@ -5565,15 +5418,13 @@
 
     move v4, p4
 
-    move v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$setInstanceFocusEyeToCameraParams$1;-><init>(IFFFI)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v6}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v5
 .end method
 
 .method public final setInstanceHeadRotationZRange(IFF)I
@@ -5589,7 +5440,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5607,7 +5458,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5625,21 +5476,19 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
 
 .method public final setInstanceRiggingRetargeterAvatarFixModeTransScale(IFFF)I
-    .locals 7
+    .locals 6
 
     invoke-static {p1, p2, p3, p4}, Lcom/faceunity/wrapper/faceunity;->fuSetInstanceRiggingRetargeterAvatarFixModeTransScale(IFFF)I
 
-    move-result p0
+    move-result v5
 
-    new-instance v6, Lcom/faceunity/core/support/FUSDKController$setInstanceRiggingRetargeterAvatarFixModeTransScale$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceRiggingRetargeterAvatarFixModeTransScale$1;
 
     move v1, p1
 
@@ -5649,15 +5498,13 @@
 
     move v4, p4
 
-    move v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$setInstanceRiggingRetargeterAvatarFixModeTransScale$1;-><init>(IFFFI)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v6}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v5
 .end method
 
 .method public final setInstanceRiggingRetargeterAvatarFollowMode(II)I
@@ -5673,7 +5520,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5691,7 +5538,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5709,7 +5556,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5727,7 +5574,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5745,7 +5592,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5763,21 +5610,19 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
 
 .method public final setInstanceTargetPosition(IFFF)I
-    .locals 7
+    .locals 6
 
     invoke-static {p1, p2, p3, p4}, Lcom/faceunity/wrapper/faceunity;->fuSetInstanceTargetPosition(IFFF)I
 
-    move-result p0
+    move-result v5
 
-    new-instance v6, Lcom/faceunity/core/support/FUSDKController$setInstanceTargetPosition$1;
-
-    move-object v0, v6
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceTargetPosition$1;
 
     move v1, p1
 
@@ -5787,27 +5632,23 @@
 
     move v4, p4
 
-    move v5, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController$setInstanceTargetPosition$1;-><init>(IFFFI)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v6}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v5
 .end method
 
 .method public final setInstanceTargetPositionGradually(IFFFI)I
-    .locals 8
+    .locals 7
 
     invoke-static {p1, p2, p3, p4, p5}, Lcom/faceunity/wrapper/faceunity;->fuSetInstanceTargetPositionGradually(IFFFI)I
 
-    move-result p0
+    move-result v6
 
-    new-instance v7, Lcom/faceunity/core/support/FUSDKController$setInstanceTargetPositionGradually$1;
-
-    move-object v0, v7
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceTargetPositionGradually$1;
 
     move v1, p1
 
@@ -5819,27 +5660,23 @@
 
     move v5, p5
 
-    move v6, p0
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController$setInstanceTargetPositionGradually$1;-><init>(IFFFII)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v7}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v6
 .end method
 
 .method public final setInstanceTargetPositionRange(IFFFFFF)I
-    .locals 11
+    .locals 9
 
     invoke-static/range {p1 .. p7}, Lcom/faceunity/wrapper/faceunity;->fuSetInstanceTargetPositionRange(IFFFFFF)I
 
-    move-result v9
+    move-result v8
 
-    new-instance v10, Lcom/faceunity/core/support/FUSDKController$setInstanceTargetPositionRange$1;
-
-    move-object v0, v10
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceTargetPositionRange$1;
 
     move v1, p1
 
@@ -5849,21 +5686,19 @@
 
     move v4, p4
 
-    move/from16 v5, p5
+    move v5, p5
 
-    move/from16 v6, p6
+    move v6, p6
 
     move/from16 v7, p7
 
-    move v8, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/support/FUSDKController$setInstanceTargetPositionRange$1;-><init>(IFFFFFFI)V
 
-    const-string v0, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {v0, v10}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return v9
+    return v8
 .end method
 
 .method public final setInstanceTranslateDelta(IF)I
@@ -5879,21 +5714,19 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
 
 .method public final setInstanceTranslationZWithLimit(IFFFFF)I
-    .locals 9
+    .locals 8
 
     invoke-static/range {p1 .. p6}, Lcom/faceunity/wrapper/faceunity;->fuSetInstanceTranslationZWithLimit(IFFFFF)I
 
-    move-result p0
+    move-result v7
 
-    new-instance v8, Lcom/faceunity/core/support/FUSDKController$setInstanceTranslationZWithLimit$1;
-
-    move-object v0, v8
+    new-instance v0, Lcom/faceunity/core/support/FUSDKController$setInstanceTranslationZWithLimit$1;
 
     move v1, p1
 
@@ -5907,15 +5740,13 @@
 
     move v6, p6
 
-    move v7, p0
-
     invoke-direct/range {v0 .. v7}, Lcom/faceunity/core/support/FUSDKController$setInstanceTranslationZWithLimit$1;-><init>(IFFFFFI)V
 
-    const-string p1, "KIT_FUSDKController"
+    const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p1, v8}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
-    return p0
+    return v7
 .end method
 
 .method public final setInstanceUVAnimArray(I[I)I
@@ -5935,7 +5766,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -5953,7 +5784,7 @@
 
     const-string p0, "KIT_FUSDKController"
 
-    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p0, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -5967,7 +5798,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuSetMaxFaces(I)I
 
@@ -5987,7 +5818,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -6001,7 +5832,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuSetOutputMatrix(I)V
 
@@ -6017,7 +5848,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1, p2}, Lcom/faceunity/wrapper/faceunity;->fuSetOutputResolution(II)V
 
@@ -6037,7 +5868,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -6055,7 +5886,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -6073,7 +5904,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -6091,7 +5922,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -6105,7 +5936,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuSetReadbackSync(Z)V
 
@@ -6133,7 +5964,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -6155,7 +5986,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -6169,7 +6000,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuSetRttCacheState(I)V
 
@@ -6185,7 +6016,7 @@
 
     const-string v0, "KIT_FUSDKController"
 
-    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v0, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     invoke-static {p1}, Lcom/faceunity/wrapper/faceunity;->fuSetTrackFaceAIType(I)V
 
@@ -6231,7 +6062,7 @@
 
     invoke-direct {v3, p1, v0, v2}, Lcom/faceunity/core/support/FUSDKController$setup$1;-><init>([BILjava/lang/String;)V
 
-    invoke-static {v1, v3}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v1, v3}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     .line 7
     :cond_0
@@ -6239,7 +6070,7 @@
 
     invoke-direct {v2, p1, v0}, Lcom/faceunity/core/support/FUSDKController$setup$2;-><init>([BI)V
 
-    invoke-static {v1, v2}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {v1, v2}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     if-eqz v0, :cond_1
 
@@ -6279,7 +6110,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     if-eqz v0, :cond_0
 
@@ -6316,7 +6147,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-object p0
 .end method
@@ -6348,7 +6179,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v1}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     if-eqz v0, :cond_0
 
@@ -6369,7 +6200,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -6385,7 +6216,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -6401,7 +6232,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -6417,7 +6248,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -6439,7 +6270,7 @@
 
     const-string p2, "KIT_FUSDKController"
 
-    invoke-static {p2, p1}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p2, p1}, Lcom/faceunity/toolbox/utils/FULogger;->v(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -6461,7 +6292,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -6483,7 +6314,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method
@@ -6505,7 +6336,7 @@
 
     const-string p1, "KIT_FUSDKController"
 
-    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;Lzf/a;)V
+    invoke-static {p1, v0}, Lcom/faceunity/toolbox/utils/FULogger;->d(Ljava/lang/String;LCf/a;)V
 
     return p0
 .end method

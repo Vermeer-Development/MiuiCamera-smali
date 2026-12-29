@@ -54,9 +54,9 @@
 
     iget-object v0, p0, Lcom/google/common/collect/Iterables$9;->val$iterables:Ljava/lang/Iterable;
 
-    invoke-static {}, Lcom/google/common/collect/Iterables;->toIterator()Lcom/google/common/base/Function;
+    new-instance v1, Lcom/google/common/collect/b;
 
-    move-result-object v1
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     invoke-static {v0, v1}, Lcom/google/common/collect/Iterables;->transform(Ljava/lang/Iterable;Lcom/google/common/base/Function;)Ljava/lang/Iterable;
 

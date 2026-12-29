@@ -225,13 +225,13 @@
 
     iget-boolean v2, p0, Landroidx/work/impl/constraints/NetworkState;->isValidated:Z
 
-    invoke-static {v0, v1, v2}, LA/O;->c(IIZ)I
+    invoke-static {v0, v1, v2}, LAc/d0;->e(IIZ)I
 
     move-result v0
 
     iget-boolean v2, p0, Landroidx/work/impl/constraints/NetworkState;->isMetered:Z
 
-    invoke-static {v0, v1, v2}, LA/O;->c(IIZ)I
+    invoke-static {v0, v1, v2}, LAc/d0;->e(IIZ)I
 
     move-result v0
 
@@ -315,7 +315,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, Landroidx/appcompat/app/h;->l(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LAc/d0;->j(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
 
     move-result-object p0
 

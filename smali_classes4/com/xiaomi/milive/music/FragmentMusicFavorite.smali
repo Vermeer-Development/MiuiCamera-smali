@@ -8,10 +8,10 @@
 
 
 # direct methods
-.method public constructor <init>(Ldd/r;)V
+.method public constructor <init>(Lfd/r;)V
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;-><init>(Ldd/r;)V
+    invoke-direct {p0, p1}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;-><init>(Lfd/r;)V
 
     new-instance p1, Ljava/util/ArrayList;
 
@@ -24,7 +24,7 @@
 
 
 # virtual methods
-.method public final Pd()Ljava/lang/String;
+.method public final Rd()Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -58,14 +58,12 @@
     return p0
 .end method
 
-.method public final me()V
+.method public final qe()V
     .locals 3
 
-    new-instance v0, LA/z1;
+    new-instance v0, LW1/g;
 
-    const/4 v1, 0x6
-
-    invoke-direct {v0, p0, v1}, LA/z1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0}, LW1/g;-><init>(Ljava/lang/Object;)V
 
     invoke-static {v0}, Lio/reactivex/Observable;->create(Lio/reactivex/ObservableOnSubscribe;)Lio/reactivex/Observable;
 
@@ -85,11 +83,11 @@
 
     move-result-object v0
 
-    new-instance v1, LB3/e;
+    new-instance v1, LK2/d;
 
-    const/16 v2, 0x9
+    const/4 v2, 0x7
 
-    invoke-direct {v1, p0, v2}, LB3/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LK2/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 

@@ -127,25 +127,25 @@
 
     fill-array-data v1, :array_f
 
+    move-object/from16 v24, v0
+
+    move-object/from16 v25, v1
+
     move-object/from16 v16, v2
 
     move-object/from16 v17, v3
-
-    move-object/from16 v18, v7
 
     move-object/from16 v19, v4
 
     move-object/from16 v20, v5
 
-    move-object/from16 v21, v8
-
     move-object/from16 v22, v6
 
+    move-object/from16 v18, v7
+
+    move-object/from16 v21, v8
+
     move-object/from16 v23, v9
-
-    move-object/from16 v24, v0
-
-    move-object/from16 v25, v1
 
     filled-new-array/range {v10 .. v25}, [[I
 
@@ -921,7 +921,7 @@
 
     const-string v0, "Illegal number of error correction codewords specified: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

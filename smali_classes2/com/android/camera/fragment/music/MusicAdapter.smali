@@ -20,7 +20,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Ls2/g;",
+            "Lu2/g;",
             ">;"
         }
     .end annotation
@@ -32,7 +32,7 @@
 
 .field public e:J
 
-.field public f:Lje/b;
+.field public f:Lu2/e;
 
 .field public g:Lcom/bumptech/glide/request/RequestOptions;
 
@@ -75,11 +75,11 @@
 
     move-result-object p2
 
-    check-cast p2, Ls2/g;
+    check-cast p2, Lu2/g;
 
     iget-object v2, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-static {v2}, LM/i;->o(Landroid/view/View;)V
+    invoke-static {v2}, LO/h;->o(Landroid/view/View;)V
 
     iget-object v2, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
@@ -117,7 +117,7 @@
 
     invoke-virtual {v3}, Landroid/widget/TextView;->setSingleLine()V
 
-    iget-object v5, p2, Ls2/g;->a:Ljava/lang/String;
+    iget-object v5, p2, Lu2/g;->a:Ljava/lang/String;
 
     const-string v6, ""
 
@@ -154,7 +154,7 @@
 
     move-result-object v5
 
-    const v7, 0x7f1407c9
+    const v7, 0x7f140893
 
     invoke-virtual {v5, v7}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -175,7 +175,7 @@
 
     invoke-virtual {v5}, Landroid/widget/TextView;->setSingleLine()V
 
-    iget-object v4, p2, Ls2/g;->b:Ljava/lang/String;
+    iget-object v4, p2, Lu2/g;->b:Ljava/lang/String;
 
     if-eqz v4, :cond_3
 
@@ -208,7 +208,7 @@
 
     move-result-object v4
 
-    const v6, 0x7f1407ed
+    const v6, 0x7f1408b7
 
     invoke-virtual {v4, v6}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -229,7 +229,7 @@
 
     invoke-virtual {v4, v5}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
 
-    iget-object v5, p2, Ls2/g;->h:Ljava/lang/String;
+    iget-object v5, p2, Lu2/g;->h:Ljava/lang/String;
 
     if-eqz v5, :cond_6
 
@@ -239,7 +239,7 @@
 
     move-result-object v5
 
-    iget-object v6, p2, Ls2/g;->h:Ljava/lang/String;
+    iget-object v6, p2, Lu2/g;->h:Ljava/lang/String;
 
     invoke-virtual {v5, v6}, Lcom/bumptech/glide/RequestManager;->load(Ljava/lang/String;)Lcom/bumptech/glide/RequestBuilder;
 
@@ -256,9 +256,9 @@
     goto :goto_3
 
     :cond_6
-    iget-wide v5, p2, Ls2/g;->c:J
+    iget-wide v5, p2, Lu2/g;->c:J
 
-    iget-wide v7, p2, Ls2/g;->d:J
+    iget-wide v7, p2, Lu2/g;->d:J
 
     const-wide/16 v9, 0x0
 
@@ -266,7 +266,7 @@
 
     if-lez v11, :cond_7
 
-    sget-object v5, Ls2/j;->c:Landroid/net/Uri;
+    sget-object v5, Lu2/k;->c:Landroid/net/Uri;
 
     invoke-static {v5, v7, v8}, Landroid/content/ContentUris;->withAppendedId(Landroid/net/Uri;J)Landroid/net/Uri;
 
@@ -275,7 +275,7 @@
     goto :goto_2
 
     :cond_7
-    sget-object v7, Ls2/j;->a:[Ljava/lang/String;
+    sget-object v7, Lu2/k;->a:[Ljava/lang/String;
 
     cmp-long v7, v5, v9
 
@@ -356,7 +356,7 @@
 
     move-result-object v4
 
-    iget-wide v5, p2, Ls2/g;->e:J
+    iget-wide v5, p2, Lu2/g;->e:J
 
     iget-wide v7, p0, Lcom/android/camera/fragment/music/MusicAdapter;->e:J
 
@@ -372,9 +372,9 @@
 
     if-le v5, v6, :cond_9
 
-    iget-object v5, p2, Ls2/g;->i:Ljava/lang/String;
+    iget-object v5, p2, Lu2/g;->i:Ljava/lang/String;
 
-    sget-object v6, Ls2/j;->e:Ljava/util/ArrayList;
+    sget-object v6, Lu2/k;->e:Ljava/util/ArrayList;
 
     invoke-virtual {v6, v5}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
 
@@ -382,7 +382,7 @@
 
     if-eqz v5, :cond_9
 
-    invoke-static {v4}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {v4}, LO/h;->n(Landroid/view/View;)V
 
     invoke-virtual {v4, v1}, Landroid/view/View;->setVisibility(I)V
 
@@ -406,19 +406,19 @@
 
     check-cast v4, Landroid/widget/ImageView;
 
-    sget-object v5, LY/d;->c:LY/d;
+    sget-object v5, La0/d;->c:La0/d;
 
     const v6, 0x7f06013e
 
     const v8, 0x7f080154
 
-    invoke-virtual {v5, v4, v8, v6, v0}, LY/d;->c(Landroid/view/View;IIZ)V
+    invoke-virtual {v5, v4, v8, v6, v0}, La0/d;->c(Landroid/view/View;IIZ)V
 
     new-array v0, v0, [Landroid/view/View;
 
     aput-object v4, v0, v1
 
-    invoke-static {v0}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->m([Landroid/view/View;)V
 
     invoke-virtual {v4, p2}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
@@ -432,13 +432,13 @@
 
     invoke-virtual {v0, p2}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    new-instance v5, Ls2/h;
+    new-instance v5, Lu2/h;
 
-    invoke-direct {v5, p0, v4, p1, v0}, Ls2/h;-><init>(Lcom/android/camera/fragment/music/MusicAdapter;Landroid/widget/ImageView;Lcom/android/camera/fragment/CommonRecyclerViewHolder;Landroid/widget/ProgressBar;)V
+    invoke-direct {v5, p0, v4, p1, v0}, Lu2/h;-><init>(Lcom/android/camera/fragment/music/MusicAdapter;Landroid/widget/ImageView;Lcom/android/camera/fragment/CommonRecyclerViewHolder;Landroid/widget/ProgressBar;)V
 
     invoke-virtual {v4, v5}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-boolean v5, p2, Ls2/g;->k:Z
+    iget-boolean v5, p2, Lu2/g;->k:Z
 
     if-eqz v5, :cond_a
 
@@ -454,17 +454,17 @@
     invoke-virtual {v0, v7}, Landroid/view/View;->setVisibility(I)V
 
     :goto_5
-    iget-boolean v0, p2, Ls2/g;->j:Z
+    iget-boolean v0, p2, Lu2/g;->j:Z
 
     if-eqz v0, :cond_b
 
-    const v0, 0x7f08070e
+    const v0, 0x7f08070f
 
     invoke-virtual {v4, v0}, Landroid/widget/ImageView;->setImageResource(I)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/music/MusicAdapter;->c:Landroid/content/Context;
 
-    const v5, 0x7f1400ad
+    const v5, 0x7f1400af
 
     invoke-virtual {v0, v5}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -475,13 +475,13 @@
     goto :goto_6
 
     :cond_b
-    const v0, 0x7f080705
+    const v0, 0x7f080706
 
     invoke-virtual {v4, v0}, Landroid/widget/ImageView;->setImageResource(I)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/music/MusicAdapter;->c:Landroid/content/Context;
 
-    const v5, 0x7f1400ae
+    const v5, 0x7f1400b0
 
     invoke-virtual {v0, v5}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -498,7 +498,7 @@
 
     check-cast p1, Landroid/widget/TextView;
 
-    iget-object p2, p2, Ls2/g;->f:Ljava/lang/String;
+    iget-object p2, p2, Lu2/g;->f:Ljava/lang/String;
 
     invoke-virtual {p2}, Ljava/lang/String;->trim()Ljava/lang/String;
 
@@ -569,7 +569,7 @@
 
     const/4 p2, 0x0
 
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

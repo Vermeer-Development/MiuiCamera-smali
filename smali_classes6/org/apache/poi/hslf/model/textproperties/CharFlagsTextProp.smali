@@ -39,11 +39,11 @@
 
     const-string v2, "italic"
 
-    const-string/jumbo v3, "underline"
+    const-string v3, "underline"
 
     const-string v4, "char_unknown_1"
 
-    const-string/jumbo v5, "shadow"
+    const-string v5, "shadow"
 
     const-string v6, "fehint"
 
@@ -51,7 +51,7 @@
 
     const-string v8, "kumi"
 
-    const-string/jumbo v9, "strikethrough"
+    const-string v9, "strikethrough"
 
     const-string v10, "emboss"
 

@@ -7,6 +7,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/io/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -468,7 +471,7 @@
 
     if-nez p0, :cond_0
 
-    move v2, v3
+    return v3
 
     :cond_0
     return v2
@@ -544,17 +547,14 @@
 
     check-cast p0, Ljava/io/BufferedInputStream;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Ljava/io/BufferedInputStream;
 
     invoke-direct {v0, p0}, Ljava/io/BufferedInputStream;-><init>(Ljava/io/InputStream;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public abstract openStream()Ljava/io/InputStream;
@@ -567,7 +567,7 @@
 
 .method public read(Lcom/google/common/io/ByteProcessor;)Ljava/lang/Object;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation runtime Lcom/google/common/io/ParametricNullness;
     .end annotation
 
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
@@ -852,9 +852,6 @@
 
 .method public sizeIfKnown()Lcom/google/common/base/Optional;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -872,11 +869,9 @@
 .end method
 
 .method public slice(JJ)Lcom/google/common/io/ByteSource;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/common/io/ByteSource$SlicedByteSource;
-
-    move-object v0, v6
+    new-instance v0, Lcom/google/common/io/ByteSource$SlicedByteSource;
 
     move-object v1, p0
 
@@ -886,5 +881,5 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/common/io/ByteSource$SlicedByteSource;-><init>(Lcom/google/common/io/ByteSource;JJ)V
 
-    return-object v6
+    return-object v0
 .end method

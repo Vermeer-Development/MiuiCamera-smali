@@ -1,11 +1,11 @@
 .class final Lcom/google/firebase/sessions/InstallationId$Companion$create$1;
-.super Lqf/c;
+.super Ltf/c;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/google/firebase/sessions/InstallationId$Companion;->create(Lcom/google/firebase/installations/FirebaseInstallationsApi;Lof/e;)Ljava/lang/Object;
+    value = Lcom/google/firebase/sessions/InstallationId$Companion;->create(Lcom/google/firebase/installations/FirebaseInstallationsApi;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -23,7 +23,7 @@
     xi = 0x30
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "com.google.firebase.sessions.InstallationId$Companion"
     f = "InstallationId.kt"
     l = {
@@ -45,13 +45,13 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/firebase/sessions/InstallationId$Companion;Lof/e;)V
+.method public constructor <init>(Lcom/google/firebase/sessions/InstallationId$Companion;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/sessions/InstallationId$Companion;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Lcom/google/firebase/sessions/InstallationId$Companion$create$1;",
             ">;)V"
@@ -60,7 +60,7 @@
 
     iput-object p1, p0, Lcom/google/firebase/sessions/InstallationId$Companion$create$1;->this$0:Lcom/google/firebase/sessions/InstallationId$Companion;
 
-    invoke-direct {p0, p2}, Lqf/c;-><init>(Lof/e;)V
+    invoke-direct {p0, p2}, Ltf/c;-><init>(Lrf/e;)V
 
     return-void
 .end method
@@ -84,7 +84,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0, p0}, Lcom/google/firebase/sessions/InstallationId$Companion;->create(Lcom/google/firebase/installations/FirebaseInstallationsApi;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, p0}, Lcom/google/firebase/sessions/InstallationId$Companion;->create(Lcom/google/firebase/installations/FirebaseInstallationsApi;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

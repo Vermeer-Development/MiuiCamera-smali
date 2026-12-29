@@ -20,7 +20,7 @@
         "(Landroid/content/Context;II)V",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "db",
-        "Lkf/A;",
+        "Lnf/x;",
         "migrate",
         "(Landroidx/sqlite/db/SupportSQLiteDatabase;)V",
         "Landroid/content/Context;",
@@ -96,7 +96,7 @@
 
     invoke-interface {p1, v0, p0}, Landroidx/sqlite/db/SupportSQLiteDatabase;->execSQL(Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/work/impl/RescheduleMigration;->mContext:Landroid/content/Context;
@@ -119,6 +119,5 @@
 
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    :goto_0
     return-void
 .end method

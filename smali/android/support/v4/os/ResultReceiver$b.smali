@@ -26,7 +26,7 @@
 
     invoke-direct {p0}, Landroid/os/Binder;-><init>()V
 
-    sget-object p1, Landroid/support/v4/os/a;->a0:Ljava/lang/String;
+    sget-object p1, Landroid/support/v4/os/a;->W:Ljava/lang/String;
 
     invoke-virtual {p0, p0, p1}, Landroid/os/Binder;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
 
@@ -35,14 +35,12 @@
 
 
 # virtual methods
-.method public final Q(ILandroid/os/Bundle;)V
+.method public final L(ILandroid/os/Bundle;)V
     .locals 0
 
     iget-object p0, p0, Landroid/support/v4/os/ResultReceiver$b;->b:Landroid/support/v4/os/ResultReceiver;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p0, p1, p2}, Landroid/support/v4/os/ResultReceiver;->b(ILandroid/os/Bundle;)V
+    invoke-virtual {p0, p1, p2}, Landroid/support/v4/os/ResultReceiver;->a(ILandroid/os/Bundle;)V
 
     return-void
 .end method

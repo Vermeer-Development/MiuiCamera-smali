@@ -26,19 +26,9 @@
 .end annotation
 
 
-# direct methods
-.method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-
 # virtual methods
 .method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
-    .locals 7
+    .locals 6
 
     check-cast p1, Lmiuix/appcompat/internal/view/menu/f;
 
@@ -78,18 +68,13 @@
     move v5, v2
 
     :goto_1
-    const/4 v6, -0x1
-
     if-eq v0, v5, :cond_2
 
     and-int/2addr p0, v1
 
-    if-ne p0, v1, :cond_6
+    if-ne p0, v1, :cond_5
 
-    :goto_2
-    move v3, v6
-
-    goto :goto_4
+    goto :goto_3
 
     :cond_2
     and-int/lit8 v0, p0, 0x1
@@ -98,12 +83,12 @@
 
     move v0, v3
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_3
     move v0, v2
 
-    :goto_3
+    :goto_2
     and-int/lit8 v1, v4, 0x1
 
     if-ne v1, v3, :cond_4
@@ -111,22 +96,26 @@
     move v2, v3
 
     :cond_4
-    if-eq v0, v2, :cond_5
+    if-eq v0, v2, :cond_6
 
     and-int/2addr p0, v3
 
-    if-ne p0, v3, :cond_6
+    if-ne p0, v3, :cond_5
 
-    goto :goto_2
+    :goto_3
+    const/4 p0, -0x1
+
+    return p0
 
     :cond_5
+    return v3
+
+    :cond_6
     iget p0, p1, Lmiuix/appcompat/internal/view/menu/f;->c:I
 
     iget p1, p2, Lmiuix/appcompat/internal/view/menu/f;->c:I
 
-    sub-int v3, p0, p1
+    sub-int/2addr p0, p1
 
-    :cond_6
-    :goto_4
-    return v3
+    return p0
 .end method

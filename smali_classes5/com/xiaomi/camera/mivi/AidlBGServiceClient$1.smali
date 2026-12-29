@@ -36,19 +36,19 @@
 .method private reclaimMemoryForCamera(I)V
     .locals 8
 
-    sget p0, Lcom/android/camera/module/O;->a:I
+    sget p0, Lcom/android/camera/module/J;->a:I
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v0
 
-    iget-object v0, v0, LF3/f;->a:LF3/b;
+    iget-object v0, v0, LH3/f;->a:LH3/b;
 
-    iget v0, v0, LF3/b;->a:I
+    iget v0, v0, LH3/b;->a:I
 
     int-to-long v1, p0
 
-    sget-object p0, LY9/d;->j:Ljava/lang/reflect/Method;
+    sget-object p0, Laa/c;->j:Ljava/lang/reflect/Method;
 
     const-string v3, "CameraOptManager"
 
@@ -81,7 +81,7 @@
     .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/NullPointerException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -93,7 +93,7 @@
     goto :goto_0
 
     :cond_0
-    sget-object p0, LY9/d;->g:Ljava/lang/Class;
+    sget-object p0, Laa/c;->g:Ljava/lang/Class;
 
     if-eqz p0, :cond_1
 
@@ -112,7 +112,7 @@
 
     move-result-object p0
 
-    sput-object p0, LY9/d;->j:Ljava/lang/reflect/Method;
+    sput-object p0, Laa/c;->j:Ljava/lang/reflect/Method;
 
     invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
@@ -140,7 +140,7 @@
     .catch Ljava/lang/ClassCastException; {:try_start_1 .. :try_end_1} :catch_1
     .catch Ljava/lang/NullPointerException; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_0
+    return-void
 
     :catch_1
     move-exception p0
@@ -183,7 +183,7 @@
 
     invoke-virtual {v2}, Lcom/xiaomi/camera/mivi/AidlBGServiceClient;->initMockCamera()V
 
-    invoke-static/range {p1 .. p1}, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;->opt(Lvendor/xiaomi/hardware/aidlbgservice/CallbackData;)Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;
+    invoke-static {v1}, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;->opt(Lvendor/xiaomi/hardware/aidlbgservice/CallbackData;)Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;
 
     move-result-object v2
 
@@ -238,7 +238,7 @@
 
     const-string v7, ", height: "
 
-    invoke-static {v11, v12, v14, v15, v7}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v11, v12, v14, v15, v7}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v7
 

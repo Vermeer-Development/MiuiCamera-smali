@@ -1,26 +1,42 @@
-.class public interface abstract LNc/a;
+.class public final LNc/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# virtual methods
-.method public abstract a()Ljava/lang/String;
-.end method
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LNc/a$a;,
+        LNc/a$b;
+    }
+.end annotation
 
-.method public abstract b()Z
-.end method
 
-.method public abstract c(Lorg/json/JSONObject;Lx9/L;)V
-.end method
+# instance fields
+.field public a:Z
 
-.method public abstract d(Z)V
-.end method
+.field public final b:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "LNc/a$a;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.method public abstract e()Ljava/lang/String;
-.end method
 
-.method public abstract f()Z
-.end method
+# direct methods
+.method public constructor <init>()V
+    .locals 1
 
-.method public abstract getId()Ljava/lang/String;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, LNc/a;->b:Ljava/util/ArrayList;
+
+    return-void
 .end method

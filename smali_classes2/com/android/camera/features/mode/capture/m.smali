@@ -7,16 +7,20 @@
 
 
 # instance fields
-.field public final synthetic a:F
+.field public final synthetic a:I
+
+.field public final synthetic b:I
 
 
 # direct methods
-.method public synthetic constructor <init>(F)V
+.method public synthetic constructor <init>(II)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, Lcom/android/camera/features/mode/capture/m;->a:F
+    iput p1, p0, Lcom/android/camera/features/mode/capture/m;->a:I
+
+    iput p2, p0, Lcom/android/camera/features/mode/capture/m;->b:I
 
     return-void
 .end method
@@ -26,13 +30,13 @@
 .method public final accept(Ljava/lang/Object;)V
     .locals 1
 
-    check-cast p1, La4/c;
+    check-cast p1, LX3/e;
 
-    const/16 v0, 0x12
+    iget v0, p0, Lcom/android/camera/features/mode/capture/m;->a:I
 
-    iget p0, p0, Lcom/android/camera/features/mode/capture/m;->a:F
+    iget p0, p0, Lcom/android/camera/features/mode/capture/m;->b:I
 
-    invoke-interface {p1, p0, v0}, La4/c;->l0(FI)Z
+    invoke-interface {p1, v0, p0}, LX3/e;->onSceneModeSelect(II)V
 
     return-void
 .end method

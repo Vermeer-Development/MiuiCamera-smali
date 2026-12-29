@@ -40,7 +40,7 @@
         "(JLokio/Buffer;J)J",
         "size",
         "()J",
-        "Lkf/A;",
+        "Lnf/x;",
         "resize",
         "(J)V",
         "write",
@@ -180,10 +180,10 @@
 
     add-long/2addr v1, p1
 
-    move-wide v9, p1
+    move-wide v4, p1
 
     :goto_0
-    cmp-long v3, v9, v1
+    cmp-long v3, v4, v1
 
     if-gez v3, :cond_2
 
@@ -191,101 +191,99 @@
 
     invoke-virtual {v0, v3}, Lokio/Buffer;->writableSegment$okio(I)Lokio/Segment;
 
-    move-result-object v11
+    move-result-object v9
 
-    iget-object v6, v11, Lokio/Segment;->data:[B
+    iget-object v6, v9, Lokio/Segment;->data:[B
 
-    iget v7, v11, Lokio/Segment;->limit:I
+    iget v7, v9, Lokio/Segment;->limit:I
 
-    sub-long v3, v1, v9
+    sub-long v10, v1, v4
 
-    rsub-int v5, v7, 0x2000
+    rsub-int v3, v7, 0x2000
 
-    int-to-long v12, v5
+    int-to-long v12, v3
 
-    invoke-static {v3, v4, v12, v13}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v10, v11, v12, v13}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide v3
+    move-result-wide v10
 
-    long-to-int v8, v3
+    long-to-int v8, v10
 
     move-object v3, p0
 
-    move-wide v4, v9
-
     invoke-virtual/range {v3 .. v8}, Lokio/FileHandle;->protectedRead(J[BII)I
 
-    move-result v3
+    move-result v6
 
-    const/4 v4, -0x1
+    const/4 v3, -0x1
 
-    if-ne v3, v4, :cond_1
+    if-ne v6, v3, :cond_1
 
-    iget v1, v11, Lokio/Segment;->pos:I
+    iget p0, v9, Lokio/Segment;->pos:I
 
-    iget v2, v11, Lokio/Segment;->limit:I
+    iget v1, v9, Lokio/Segment;->limit:I
 
-    if-ne v1, v2, :cond_0
+    if-ne p0, v1, :cond_0
 
-    invoke-virtual {v11}, Lokio/Segment;->pop()Lokio/Segment;
+    invoke-virtual {v9}, Lokio/Segment;->pop()Lokio/Segment;
 
-    move-result-object v1
+    move-result-object p0
 
-    iput-object v1, v0, Lokio/Buffer;->head:Lokio/Segment;
+    iput-object p0, v0, Lokio/Buffer;->head:Lokio/Segment;
 
-    invoke-static {v11}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
+    invoke-static {v9}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
 
     :cond_0
-    cmp-long v0, p1, v9
+    cmp-long p0, p1, v4
 
-    if-nez v0, :cond_2
+    if-nez p0, :cond_2
 
     const-wide/16 v0, -0x1
 
     return-wide v0
 
     :cond_1
-    iget v4, v11, Lokio/Segment;->limit:I
+    iget v3, v9, Lokio/Segment;->limit:I
 
-    add-int/2addr v4, v3
+    add-int/2addr v3, v6
 
-    iput v4, v11, Lokio/Segment;->limit:I
+    iput v3, v9, Lokio/Segment;->limit:I
 
-    int-to-long v3, v3
+    int-to-long v6, v6
 
-    add-long/2addr v9, v3
+    add-long/2addr v4, v6
 
-    invoke-virtual/range {p3 .. p3}, Lokio/Buffer;->size()J
+    invoke-virtual {v0}, Lokio/Buffer;->size()J
 
-    move-result-wide v5
+    move-result-wide v8
 
-    add-long/2addr v5, v3
+    add-long/2addr v8, v6
 
-    invoke-virtual {v0, v5, v6}, Lokio/Buffer;->setSize$okio(J)V
+    invoke-virtual {v0, v8, v9}, Lokio/Buffer;->setSize$okio(J)V
 
     goto :goto_0
 
     :cond_2
-    sub-long/2addr v9, p1
+    sub-long/2addr v4, p1
 
-    return-wide v9
+    return-wide v4
 
     :cond_3
-    const-string v0, "byteCount < 0: "
+    const-string p0, "byteCount < 0: "
 
-    invoke-static {v1, v2, v0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    new-instance v1, Ljava/lang/IllegalArgumentException;
+    new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-direct {v1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    throw v1
+    throw v0
 .end method
 
 .method public static synthetic sink$default(Lokio/FileHandle;JILjava/lang/Object;)Lokio/Sink;
@@ -355,7 +353,7 @@
 .end method
 
 .method private final writeNoCloseCheck(JLokio/Buffer;J)V
-    .locals 8
+    .locals 7
 
     invoke-virtual {p3}, Lokio/Buffer;->size()J
 
@@ -367,77 +365,77 @@
 
     invoke-static/range {v0 .. v5}, Lokio/-SegmentedByteString;->checkOffsetAndCount(JJJ)V
 
-    add-long/2addr p4, p1
-
-    :cond_0
-    :goto_0
-    cmp-long v0, p1, p4
-
-    if-gez v0, :cond_1
-
-    iget-object v6, p3, Lokio/Buffer;->head:Lokio/Segment;
-
-    invoke-static {v6}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
-
-    sub-long v0, p4, p1
-
-    iget v2, v6, Lokio/Segment;->limit:I
-
-    iget v3, v6, Lokio/Segment;->pos:I
-
-    sub-int/2addr v2, v3
-
-    int-to-long v2, v2
-
-    invoke-static {v0, v1, v2, v3}, Ljava/lang/Math;->min(JJ)J
-
-    move-result-wide v0
-
-    long-to-int v7, v0
-
-    iget-object v3, v6, Lokio/Segment;->data:[B
-
-    iget v4, v6, Lokio/Segment;->pos:I
-
-    move-object v0, p0
+    add-long p4, p1, v4
 
     move-wide v1, p1
 
-    move v5, v7
+    :goto_0
+    cmp-long p1, v1, p4
+
+    if-gez p1, :cond_1
+
+    iget-object p1, p3, Lokio/Buffer;->head:Lokio/Segment;
+
+    invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    sub-long v3, p4, v1
+
+    iget p2, p1, Lokio/Segment;->limit:I
+
+    iget v0, p1, Lokio/Segment;->pos:I
+
+    sub-int/2addr p2, v0
+
+    int-to-long v5, p2
+
+    invoke-static {v3, v4, v5, v6}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v3
+
+    long-to-int v5, v3
+
+    iget-object v3, p1, Lokio/Segment;->data:[B
+
+    iget v4, p1, Lokio/Segment;->pos:I
+
+    move-object v0, p0
 
     invoke-virtual/range {v0 .. v5}, Lokio/FileHandle;->protectedWrite(J[BII)V
 
-    iget v0, v6, Lokio/Segment;->pos:I
+    iget p0, p1, Lokio/Segment;->pos:I
 
-    add-int/2addr v0, v7
+    add-int/2addr p0, v5
 
-    iput v0, v6, Lokio/Segment;->pos:I
+    iput p0, p1, Lokio/Segment;->pos:I
 
-    int-to-long v0, v7
+    int-to-long v3, v5
 
-    add-long/2addr p1, v0
+    add-long/2addr v1, v3
 
     invoke-virtual {p3}, Lokio/Buffer;->size()J
 
-    move-result-wide v2
+    move-result-wide v5
 
-    sub-long/2addr v2, v0
+    sub-long/2addr v5, v3
 
-    invoke-virtual {p3, v2, v3}, Lokio/Buffer;->setSize$okio(J)V
+    invoke-virtual {p3, v5, v6}, Lokio/Buffer;->setSize$okio(J)V
 
-    iget v0, v6, Lokio/Segment;->pos:I
+    iget p0, p1, Lokio/Segment;->pos:I
 
-    iget v1, v6, Lokio/Segment;->limit:I
+    iget p2, p1, Lokio/Segment;->limit:I
 
-    if-ne v0, v1, :cond_0
+    if-ne p0, p2, :cond_0
 
-    invoke-virtual {v6}, Lokio/Segment;->pop()Lokio/Segment;
+    invoke-virtual {p1}, Lokio/Segment;->pop()Lokio/Segment;
 
-    move-result-object v0
+    move-result-object p0
 
-    iput-object v0, p3, Lokio/Buffer;->head:Lokio/Segment;
+    iput-object p0, p3, Lokio/Buffer;->head:Lokio/Segment;
 
-    invoke-static {v6}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
+    invoke-static {p1}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
+
+    :cond_0
+    move-object p0, v0
 
     goto :goto_0
 
@@ -507,7 +505,7 @@
 
     :cond_1
     :try_start_2
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
@@ -546,7 +544,7 @@
 
     if-nez v1, :cond_0
 
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -612,7 +610,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -688,7 +686,7 @@
     :cond_2
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string/jumbo p1, "sink was not created by this FileHandle"
+    const-string p1, "sink was not created by this FileHandle"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -703,7 +701,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -779,7 +777,7 @@
     :cond_2
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string/jumbo p1, "source was not created by this FileHandle"
+    const-string p1, "source was not created by this FileHandle"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -847,24 +845,24 @@
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    iget-object v0, p0, Lokio/FileHandle;->lock:Ljava/util/concurrent/locks/ReentrantLock;
+    iget-object v1, p0, Lokio/FileHandle;->lock:Ljava/util/concurrent/locks/ReentrantLock;
 
     .line 2
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->lock()V
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->lock()V
 
     .line 3
     :try_start_0
-    iget-boolean v1, p0, Lokio/FileHandle;->closed:Z
+    iget-boolean v0, p0, Lokio/FileHandle;->closed:Z
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
     .line 4
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 5
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     .line 6
     invoke-virtual/range {p0 .. p5}, Lokio/FileHandle;->protectedRead(J[BII)I
@@ -874,7 +872,9 @@
     return p0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 
@@ -893,7 +893,7 @@
 
     .line 8
     :goto_0
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     throw p0
 .end method
@@ -906,29 +906,29 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
-    iget-object v0, p0, Lokio/FileHandle;->lock:Ljava/util/concurrent/locks/ReentrantLock;
+    iget-object v1, p0, Lokio/FileHandle;->lock:Ljava/util/concurrent/locks/ReentrantLock;
 
     .line 10
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->lock()V
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->lock()V
 
     .line 11
     :try_start_0
-    iget-boolean v1, p0, Lokio/FileHandle;->closed:Z
+    iget-boolean v0, p0, Lokio/FileHandle;->closed:Z
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
     .line 12
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 13
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     .line 14
     invoke-direct/range {p0 .. p5}, Lokio/FileHandle;->readNoCloseCheck(JLokio/Buffer;J)J
@@ -938,7 +938,9 @@
     return-wide p0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 
@@ -957,7 +959,7 @@
 
     .line 16
     :goto_0
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     throw p0
 .end method
@@ -970,7 +972,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -979,7 +981,7 @@
 
     const-string v1, "closed"
 
-    const-string/jumbo v2, "sink was not created by this FileHandle"
+    const-string v2, "sink was not created by this FileHandle"
 
     if-eqz v0, :cond_2
 
@@ -1018,7 +1020,7 @@
     .line 24
     invoke-virtual {v0, p2, p3}, Lokio/FileHandle$FileHandleSink;->setPosition(J)V
 
-    goto :goto_0
+    return-void
 
     .line 25
     :cond_0
@@ -1064,7 +1066,6 @@
     .line 29
     invoke-virtual {p1, p2, p3}, Lokio/FileHandle$FileHandleSink;->setPosition(J)V
 
-    :goto_0
     return-void
 
     .line 30
@@ -1092,7 +1093,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1101,7 +1102,7 @@
 
     const-string v1, "closed"
 
-    const-string/jumbo v2, "source was not created by this FileHandle"
+    const-string v2, "source was not created by this FileHandle"
 
     if-eqz v0, :cond_3
 
@@ -1164,7 +1165,7 @@
     .line 8
     invoke-virtual {p1, v3, v4}, Lokio/RealBufferedSource;->skip(J)V
 
-    goto :goto_0
+    return-void
 
     .line 9
     :cond_0
@@ -1176,7 +1177,7 @@
     .line 11
     invoke-virtual {v0, p2, p3}, Lokio/FileHandle$FileHandleSource;->setPosition(J)V
 
-    goto :goto_0
+    return-void
 
     .line 12
     :cond_1
@@ -1222,7 +1223,6 @@
     .line 16
     invoke-virtual {p1, p2, p3}, Lokio/FileHandle$FileHandleSource;->setPosition(J)V
 
-    :goto_0
     return-void
 
     .line 17
@@ -1263,7 +1263,7 @@
 
     if-nez v1, :cond_0
 
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1391,7 +1391,7 @@
 
     if-nez v1, :cond_0
 
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1490,7 +1490,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1500,24 +1500,24 @@
     if-eqz v0, :cond_1
 
     .line 12
-    iget-object v0, p0, Lokio/FileHandle;->lock:Ljava/util/concurrent/locks/ReentrantLock;
+    iget-object v1, p0, Lokio/FileHandle;->lock:Ljava/util/concurrent/locks/ReentrantLock;
 
     .line 13
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->lock()V
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->lock()V
 
     .line 14
     :try_start_0
-    iget-boolean v1, p0, Lokio/FileHandle;->closed:Z
+    iget-boolean v0, p0, Lokio/FileHandle;->closed:Z
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
     .line 15
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 16
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     .line 17
     invoke-direct/range {p0 .. p5}, Lokio/FileHandle;->writeNoCloseCheck(JLokio/Buffer;J)V
@@ -1525,7 +1525,9 @@
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 
@@ -1544,7 +1546,7 @@
 
     .line 19
     :goto_0
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     throw p0
 
@@ -1572,24 +1574,24 @@
     if-eqz v0, :cond_1
 
     .line 2
-    iget-object v0, p0, Lokio/FileHandle;->lock:Ljava/util/concurrent/locks/ReentrantLock;
+    iget-object v1, p0, Lokio/FileHandle;->lock:Ljava/util/concurrent/locks/ReentrantLock;
 
     .line 3
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->lock()V
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->lock()V
 
     .line 4
     :try_start_0
-    iget-boolean v1, p0, Lokio/FileHandle;->closed:Z
+    iget-boolean v0, p0, Lokio/FileHandle;->closed:Z
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
     .line 5
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 6
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     .line 7
     invoke-virtual/range {p0 .. p5}, Lokio/FileHandle;->protectedWrite(J[BII)V
@@ -1597,7 +1599,9 @@
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 
@@ -1616,7 +1620,7 @@
 
     .line 9
     :goto_0
-    invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     throw p0
 

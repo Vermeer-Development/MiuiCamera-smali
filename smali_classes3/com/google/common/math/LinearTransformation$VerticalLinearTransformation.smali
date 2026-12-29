@@ -18,9 +18,6 @@
 .field inverse:Lcom/google/common/math/LinearTransformation;
     .annotation runtime Lcom/google/errorprone/annotations/concurrent/LazyInit;
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field final x:D
@@ -60,21 +57,19 @@
 .end method
 
 .method private createInverse()Lcom/google/common/math/LinearTransformation;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/common/math/LinearTransformation$RegularLinearTransformation;
+    new-instance v0, Lcom/google/common/math/LinearTransformation$RegularLinearTransformation;
 
     const-wide/16 v1, 0x0
 
     iget-wide v3, p0, Lcom/google/common/math/LinearTransformation$VerticalLinearTransformation;->x:D
 
-    move-object v0, v6
-
     move-object v5, p0
 
     invoke-direct/range {v0 .. v5}, Lcom/google/common/math/LinearTransformation$RegularLinearTransformation;-><init>(DDLcom/google/common/math/LinearTransformation;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 

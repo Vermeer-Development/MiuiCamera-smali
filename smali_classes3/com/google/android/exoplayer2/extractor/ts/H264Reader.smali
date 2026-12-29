@@ -105,12 +105,6 @@
 
 .method private assertTracksCreated()V
     .locals 1
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "output",
-            "sampleReader"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
@@ -125,12 +119,6 @@
 
 .method private endNalUnit(JIIJ)V
     .locals 7
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output",
-            "sampleReader"
-        }
-    .end annotation
 
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader;->hasOutputFormat:Z
 
@@ -428,11 +416,6 @@
 
 .method private nalUnitData([BII)V
     .locals 1
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "sampleReader"
-        }
-    .end annotation
 
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader;->hasOutputFormat:Z
 
@@ -468,12 +451,7 @@
 .end method
 
 .method private startNalUnit(JIJ)V
-    .locals 7
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "sampleReader"
-        }
-    .end annotation
+    .locals 1
 
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader;->hasOutputFormat:Z
 
@@ -501,15 +479,9 @@
 
     invoke-virtual {v0, p3}, Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;->startNalUnit(I)V
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader;->sampleReader:Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader;->sampleReader:Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;
 
-    move-wide v2, p1
-
-    move v4, p3
-
-    move-wide v5, p4
-
-    invoke-virtual/range {v1 .. v6}, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->startNalUnit(JIJ)V
+    invoke-virtual/range {p0 .. p5}, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->startNalUnit(JIJ)V
 
     return-void
 .end method
@@ -609,13 +581,15 @@
 
     invoke-direct/range {v7 .. v13}, Lcom/google/android/exoplayer2/extractor/ts/H264Reader;->endNalUnit(JIIJ)V
 
-    iget-wide v7, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader;->pesTimeUs:J
+    move-object v3, v7
 
-    move-object v3, p0
+    iget-wide v7, v3, Lcom/google/android/exoplayer2/extractor/ts/H264Reader;->pesTimeUs:J
 
     invoke-direct/range {v3 .. v8}, Lcom/google/android/exoplayer2/extractor/ts/H264Reader;->startNalUnit(JIJ)V
 
     add-int/lit8 v0, p1, 0x3
+
+    move-object p0, v3
 
     goto :goto_0
 .end method

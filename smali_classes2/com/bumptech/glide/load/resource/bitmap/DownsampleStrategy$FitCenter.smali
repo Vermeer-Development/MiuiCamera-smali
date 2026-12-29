@@ -80,7 +80,7 @@
 
     if-nez p0, :cond_1
 
-    goto :goto_0
+    return p1
 
     :cond_1
     invoke-static {p0}, Ljava/lang/Integer;->highestOneBit(I)I
@@ -91,6 +91,5 @@
 
     div-float/2addr p1, p0
 
-    :goto_0
     return p1
 .end method

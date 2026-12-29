@@ -511,7 +511,7 @@
 .end method
 
 .method private processStreamList(Lcom/google/android/exoplayer2/extractor/avi/ListChunk;I)Lcom/google/android/exoplayer2/extractor/avi/ChunkReader;
-    .locals 13
+    .locals 11
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -555,7 +555,7 @@
     :cond_1
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/extractor/avi/AviStreamHeaderChunk;->getDurationUs()J
 
-    move-result-wide v11
+    move-result-wide v7
 
     iget-object v1, v1, Lcom/google/android/exoplayer2/extractor/avi/StreamFormatChunk;->format:Lcom/google/android/exoplayer2/Format;
 
@@ -620,21 +620,17 @@
 
     invoke-interface {v10, p1}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->format(Lcom/google/android/exoplayer2/Format;)V
 
-    new-instance p1, Lcom/google/android/exoplayer2/extractor/avi/ChunkReader;
+    new-instance v4, Lcom/google/android/exoplayer2/extractor/avi/ChunkReader;
 
     iget v9, v0, Lcom/google/android/exoplayer2/extractor/avi/AviStreamHeaderChunk;->length:I
 
-    move-object v4, p1
-
     move v5, p2
-
-    move-wide v7, v11
 
     invoke-direct/range {v4 .. v10}, Lcom/google/android/exoplayer2/extractor/avi/ChunkReader;-><init>(IIJILcom/google/android/exoplayer2/extractor/TrackOutput;)V
 
-    iput-wide v11, p0, Lcom/google/android/exoplayer2/extractor/avi/AviExtractor;->durationUs:J
+    iput-wide v7, p0, Lcom/google/android/exoplayer2/extractor/avi/AviExtractor;->durationUs:J
 
-    return-object p1
+    return-object v4
 .end method
 
 .method private readMoviChunks(Lcom/google/android/exoplayer2/extractor/ExtractorInput;)I
@@ -1336,14 +1332,13 @@
 
     iput v0, p0, Lcom/google/android/exoplayer2/extractor/avi/AviExtractor;->state:I
 
-    goto :goto_1
+    return-void
 
     :cond_1
     const/4 p1, 0x3
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/avi/AviExtractor;->state:I
 
-    :goto_1
     return-void
 
     :cond_2
@@ -1407,7 +1402,9 @@
 
     if-ne p0, p1, :cond_1
 
-    const/4 v2, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v2

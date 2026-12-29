@@ -37,11 +37,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LA/H2;
+    new-instance v0, LC/F;
 
     const/16 v1, 0x8
 
-    invoke-direct {v0, v1}, LA/H2;-><init>(I)V
+    invoke-direct {v0, v1}, LC/F;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/StarRating;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -213,17 +213,14 @@
 
     invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/StarRating;-><init>(I)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     new-instance v1, Lcom/google/android/exoplayer2/StarRating;
 
     invoke-direct {v1, v0, p0}, Lcom/google/android/exoplayer2/StarRating;-><init>(IF)V
 
-    move-object p0, v1
-
-    :goto_0
-    return-object p0
+    return-object v1
 .end method
 
 .method private static keyForField(I)Ljava/lang/String;
@@ -272,7 +269,9 @@
 
     if-nez p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1
@@ -336,12 +335,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

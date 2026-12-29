@@ -29,22 +29,22 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    const/4 p0, 0x0
+    const-string p0, "receive ACTION_RESET_CAMERA_PREF action, reset camera settings!"
 
-    new-array p1, p0, [Ljava/lang/Object;
+    const/4 p1, 0x0
 
-    const-string v0, "ResetPreference"
+    new-array v0, p1, [Ljava/lang/Object;
 
-    const-string v1, "receive ACTION_RESET_CAMERA_PREF action, reset camera settings!"
+    const-string v1, "ResetPreference"
 
-    invoke-static {v0, v1, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    const/4 p1, 0x1
+    const/4 p0, 0x1
 
-    invoke-static {p1}, Lcom/android/camera/fragment/settings/common/OtherSettingFragments;->Pi(Z)V
+    invoke-static {p0}, Lcom/android/camera/fragment/settings/common/OtherSettingFragments;->Qi(Z)V
 
     const-string/jumbo v0, "watermark"
 
@@ -54,50 +54,50 @@
 
     const-string v0, "on receive reset camera pref action, watermark: "
 
-    invoke-static {v0, p2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    new-array p0, p0, [Ljava/lang/Object;
+    new-array p1, p1, [Ljava/lang/Object;
 
     const-string v1, "OtherSettingFragments"
 
-    invoke-static {v1, v0, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, v0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     if-eqz p2, :cond_2
 
-    const-string p0, "on"
+    const-string p1, "on"
 
-    invoke-virtual {p0, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result p0
+    move-result p1
 
-    if-eqz p0, :cond_2
+    if-eqz p1, :cond_2
 
-    sget-object p0, Lx9/H;->a:Lx9/H;
+    sget-object p1, Ly9/I;->m:Ly9/I;
 
-    invoke-static {p1}, Lx9/H;->b(Z)V
+    invoke-virtual {p1, p0}, Ly9/H;->b(Z)V
 
-    const-string p1, "1"
+    const-string p0, "1"
 
-    invoke-virtual {p0, p1}, Lx9/H;->i(Ljava/lang/String;)Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {p1, p0}, Ly9/H;->i(Ljava/lang/String;)Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p2
 
     if-eqz p2, :cond_1
 
-    invoke-static {p1}, Lx9/H;->q(Ljava/lang/String;)V
+    invoke-virtual {p1, p0}, Ly9/H;->q(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    invoke-virtual {p0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {p1}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p0
 
     if-eqz p0, :cond_2
 
-    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->P()V
+    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->Y()V
 
     :cond_2
     :goto_0

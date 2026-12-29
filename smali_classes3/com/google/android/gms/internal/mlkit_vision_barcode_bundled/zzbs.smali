@@ -117,13 +117,11 @@
     :cond_5
     invoke-static {p1, p0}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->ensureAtEnd(Landroid/os/Parcel;I)V
 
-    new-instance p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzbr;
-
-    move-object v3, p0
+    new-instance v3, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzbr;
 
     invoke-direct/range {v3 .. v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzbr;-><init>(Z[BZFZ)V
 
-    return-object p0
+    return-object v3
 .end method
 
 .method public final synthetic newArray(I)[Ljava/lang/Object;

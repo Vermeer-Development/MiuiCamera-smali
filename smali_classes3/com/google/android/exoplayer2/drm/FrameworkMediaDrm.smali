@@ -489,7 +489,7 @@
 .method private static forceWidevineL3(Landroid/media/MediaDrm;)V
     .locals 2
 
-    const-string/jumbo v0, "securityLevel"
+    const-string v0, "securityLevel"
 
     const-string v1, "L3"
 
@@ -690,13 +690,14 @@
 
     if-nez v3, :cond_4
 
-    return-object v1
+    goto :goto_3
 
     :cond_4
     if-lt v4, v5, :cond_5
 
     if-ne v3, v2, :cond_5
 
+    :goto_3
     return-object v1
 
     :cond_5
@@ -729,21 +730,23 @@
 .end method
 
 .method private synthetic lambda$setOnEventListener$1(Lcom/google/android/exoplayer2/drm/ExoMediaDrm$OnEventListener;Landroid/media/MediaDrm;[BII[B)V
-    .locals 6
+    .locals 0
 
-    move-object v0, p1
+    move-object p2, p1
 
-    move-object v1, p0
+    move-object p1, p0
 
-    move-object v2, p3
+    move-object p0, p2
 
-    move v3, p4
+    move-object p2, p3
 
-    move v4, p5
+    move p3, p4
 
-    move-object v5, p6
+    move p4, p5
 
-    invoke-interface/range {v0 .. v5}, Lcom/google/android/exoplayer2/drm/ExoMediaDrm$OnEventListener;->onEvent(Lcom/google/android/exoplayer2/drm/ExoMediaDrm;[BII[B)V
+    move-object p5, p6
+
+    invoke-interface/range {p0 .. p5}, Lcom/google/android/exoplayer2/drm/ExoMediaDrm$OnEventListener;->onEvent(Lcom/google/android/exoplayer2/drm/ExoMediaDrm;[BII[B)V
 
     return-void
 .end method
@@ -877,14 +880,6 @@
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :goto_0
     new-instance v0, Lcom/google/android/exoplayer2/drm/UnsupportedDrmException;
 
     const/4 v1, 0x2
@@ -893,7 +888,9 @@
 
     throw v0
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     new-instance v0, Lcom/google/android/exoplayer2/drm/UnsupportedDrmException;
 
     const/4 v1, 0x1
@@ -1002,7 +999,7 @@
 
     if-eqz v0, :cond_0
 
-    const-string/jumbo v0, "securityLevel"
+    const-string v0, "securityLevel"
 
     .line 4
     invoke-virtual {p0, v0}, Lcom/google/android/exoplayer2/drm/FrameworkMediaDrm;->getPropertyString(Ljava/lang/String;)Ljava/lang/String;
@@ -1604,17 +1601,16 @@
     :try_end_0
     .catch Ljava/lang/UnsupportedOperationException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     const-string p0, "FrameworkMediaDrm"
 
-    const-string/jumbo p1, "setLogSessionId failed."
+    const-string p1, "setLogSessionId failed."
 
     invoke-static {p0, p1}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 

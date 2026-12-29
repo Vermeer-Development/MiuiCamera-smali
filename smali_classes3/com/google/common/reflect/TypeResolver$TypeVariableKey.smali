@@ -93,19 +93,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public static forLookup(Ljava/lang/reflect/Type;)Lcom/google/common/reflect/TypeResolver$TypeVariableKey;
     .locals 1
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     instance-of v0, p0, Ljava/lang/reflect/TypeVariable;
 
@@ -129,10 +126,6 @@
 # virtual methods
 .method public equals(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/reflect/TypeResolver$TypeVariableKey;
 

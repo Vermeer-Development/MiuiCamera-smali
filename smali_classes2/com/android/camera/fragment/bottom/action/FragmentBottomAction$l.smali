@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->Si(Z)V
+    value = Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->Ui(Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public final synthetic a:Ll5/b;
+.field public final synthetic a:Ln5/b;
 
 .field public final synthetic b:Landroid/widget/ProgressBar;
 
@@ -23,12 +23,12 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;Ll5/b;Landroid/widget/ProgressBar;)V
+.method public constructor <init>(Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;Ln5/b;Landroid/widget/ProgressBar;)V
     .locals 0
 
     iput-object p1, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$l;->c:Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
 
-    iput-object p2, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$l;->a:Ll5/b;
+    iput-object p2, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$l;->a:Ln5/b;
 
     iput-object p3, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$l;->b:Landroid/widget/ProgressBar;
 
@@ -44,17 +44,17 @@
 
     invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationCancel(Landroid/animation/Animator;)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$l;->a:Ll5/b;
+    iget-object p1, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$l;->a:Ln5/b;
 
-    iget-object v0, p1, Ll5/b;->d:Ll5/v;
+    iget-object v0, p1, Ln5/b;->d:Ln5/u;
 
-    iget v1, v0, Lh5/c;->i:I
+    iget v1, v0, Lj5/c;->i:I
 
-    invoke-virtual {v0, v1}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v1}, Lj5/c;->i(I)V
 
-    iget-object v0, p1, Ll5/b;->d:Ll5/v;
+    iget-object v0, p1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0}, Ll5/v;->h()V
+    invoke-virtual {v0}, Ln5/u;->h()V
 
     invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -78,17 +78,17 @@
 
     invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationEnd(Landroid/animation/Animator;)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$l;->a:Ll5/b;
+    iget-object p1, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$l;->a:Ln5/b;
 
-    iget-object v0, p1, Ll5/b;->d:Ll5/v;
+    iget-object v0, p1, Ln5/b;->d:Ln5/u;
 
-    iget v1, v0, Lh5/c;->i:I
+    iget v1, v0, Lj5/c;->i:I
 
-    invoke-virtual {v0, v1}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v1}, Lj5/c;->i(I)V
 
-    iget-object v0, p1, Ll5/b;->d:Ll5/v;
+    iget-object v0, p1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0}, Ll5/v;->h()V
+    invoke-virtual {v0}, Ln5/u;->h()V
 
     invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 

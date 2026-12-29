@@ -45,27 +45,27 @@
 .end method
 
 .method public static create(II)Lcom/google/android/exoplayer2/util/GlProgram$Attribute;
-    .locals 13
+    .locals 12
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
-    new-array v1, v0, [I
+    new-array v2, v1, [I
 
-    const v2, 0x8b8a
+    const v3, 0x8b8a
 
     const/4 v11, 0x0
 
-    invoke-static {p0, v2, v1, v11}, Landroid/opengl/GLES20;->glGetProgramiv(II[II)V
+    invoke-static {p0, v3, v2, v11}, Landroid/opengl/GLES20;->glGetProgramiv(II[II)V
 
-    aget v2, v1, v11
+    aget v2, v2, v11
 
-    new-array v12, v2, [B
+    new-array v9, v2, [B
 
-    new-array v3, v0, [I
+    new-array v3, v1, [I
 
-    new-array v5, v0, [I
+    new-array v5, v1, [I
 
-    new-array v7, v0, [I
+    new-array v7, v1, [I
 
     const/4 v8, 0x0
 
@@ -79,25 +79,23 @@
 
     move v1, p1
 
-    move-object v9, v12
-
     invoke-static/range {v0 .. v10}, Landroid/opengl/GLES20;->glGetActiveAttrib(III[II[II[II[BI)V
 
-    new-instance v0, Ljava/lang/String;
+    new-instance v1, Ljava/lang/String;
 
-    invoke-static {v12}, Lcom/google/android/exoplayer2/util/GlProgram;->access$000([B)I
+    invoke-static {v9}, Lcom/google/android/exoplayer2/util/GlProgram;->access$000([B)I
 
-    move-result v1
+    move-result v2
 
-    invoke-direct {v0, v12, v11, v1}, Ljava/lang/String;-><init>([BII)V
+    invoke-direct {v1, v9, v11, v2}, Ljava/lang/String;-><init>([BII)V
 
-    invoke-static {p0, v0}, Lcom/google/android/exoplayer2/util/GlProgram;->access$100(ILjava/lang/String;)I
+    invoke-static {p0, v1}, Lcom/google/android/exoplayer2/util/GlProgram;->access$100(ILjava/lang/String;)I
 
-    move-result v1
+    move-result v0
 
     new-instance v2, Lcom/google/android/exoplayer2/util/GlProgram$Attribute;
 
-    invoke-direct {v2, v0, p1, v1}, Lcom/google/android/exoplayer2/util/GlProgram$Attribute;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v2, v1, p1, v0}, Lcom/google/android/exoplayer2/util/GlProgram$Attribute;-><init>(Ljava/lang/String;II)V
 
     return-object v2
 .end method

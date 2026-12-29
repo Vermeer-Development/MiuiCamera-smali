@@ -23,7 +23,7 @@
         "",
         "",
         "tables",
-        "Lkf/A;",
+        "Lnf/x;",
         "onInvalidated",
         "(Ljava/util/Set;)V",
         "room-runtime_release"

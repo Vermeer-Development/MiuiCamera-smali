@@ -39,15 +39,15 @@
 
 # virtual methods
 .method public final onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
-    .locals 17
+    .locals 18
 
     move-object/from16 v0, p0
 
     const/4 v1, 0x2
 
-    const/4 v2, 0x0
+    const/4 v2, 0x1
 
-    const/4 v3, 0x1
+    const/4 v3, 0x0
 
     invoke-virtual/range {p2 .. p2}, Landroid/view/MotionEvent;->getRawX()F
 
@@ -67,7 +67,7 @@
 
     iget-object v7, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview$a;->c:Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview;
 
-    if-eqz v6, :cond_f
+    if-eqz v6, :cond_e
 
     const-string v8, "TARGET_Y_TAG"
 
@@ -81,20 +81,28 @@
 
     const/4 v15, 0x3
 
-    if-eq v6, v3, :cond_2
+    if-eq v6, v2, :cond_1
 
-    if-eq v6, v1, :cond_0
+    if-eq v6, v1, :cond_2
 
-    if-eq v6, v15, :cond_2
-
-    return v2
+    if-eq v6, v15, :cond_1
 
     :cond_0
-    iget-object v6, v7, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview;->Q:Lad/c;
+    move/from16 v17, v3
 
-    iget-boolean v6, v6, Lad/c;->n:Z
+    goto/16 :goto_7
 
-    if-eqz v6, :cond_1
+    :cond_1
+    move/from16 v16, v2
+
+    goto/16 :goto_0
+
+    :cond_2
+    iget-object v6, v7, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview;->Q:Lcd/c;
+
+    iget-boolean v6, v6, Lcd/c;->n:Z
+
+    if-eqz v6, :cond_0
 
     iget v6, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview$a;->a:I
 
@@ -124,91 +132,93 @@
 
     float-to-int v15, v15
 
-    iget-object v7, v7, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview;->Q:Lad/c;
+    iget-object v7, v7, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview;->Q:Lcd/c;
 
     invoke-virtual {v7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v11, Ljava/lang/StringBuilder;
+    move/from16 v16, v2
 
-    const-string v12, "updateTranslation "
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    invoke-direct {v11, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string v11, "updateTranslation "
 
-    invoke-virtual {v11, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-direct {v2, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v12, " "
+    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v11, " "
 
-    invoke-virtual {v11, v15}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2, v15}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    move-result-object v11
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    new-array v12, v2, [Ljava/lang/Object;
+    move-result-object v2
 
-    invoke-static {v14, v11, v12}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    new-array v11, v3, [Ljava/lang/Object;
 
-    iget v11, v7, Lad/c;->f:I
+    invoke-static {v14, v2, v11}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget v12, v7, Lad/c;->a:I
+    iget v2, v7, Lcd/c;->f:I
 
-    sub-int/2addr v11, v12
+    iget v11, v7, Lcd/c;->a:I
 
-    iget v14, v7, Lad/c;->g:I
+    sub-int/2addr v2, v11
 
-    add-int/2addr v14, v12
+    iget v12, v7, Lcd/c;->g:I
 
-    invoke-static {v6, v11, v14}, Landroidx/core/math/MathUtils;->clamp(III)I
+    add-int/2addr v12, v11
 
-    move-result v6
+    invoke-static {v6, v2, v12}, Landroidx/core/math/MathUtils;->clamp(III)I
 
-    iput v6, v7, Lad/c;->e:I
+    move-result v2
 
-    iget v6, v7, Lad/c;->j:I
+    iput v2, v7, Lcd/c;->e:I
 
-    sub-int/2addr v6, v12
+    iget v2, v7, Lcd/c;->j:I
 
-    iget v11, v7, Lad/c;->k:I
+    sub-int/2addr v2, v11
 
-    add-int/2addr v11, v12
+    iget v6, v7, Lcd/c;->k:I
 
-    invoke-static {v15, v6, v11}, Landroidx/core/math/MathUtils;->clamp(III)I
+    add-int/2addr v6, v11
 
-    move-result v6
+    invoke-static {v15, v2, v6}, Landroidx/core/math/MathUtils;->clamp(III)I
 
-    iput v6, v7, Lad/c;->i:I
+    move-result v2
 
-    iget v6, v7, Lad/c;->e:I
+    iput v2, v7, Lcd/c;->i:I
+
+    iget v2, v7, Lcd/c;->e:I
+
+    int-to-float v2, v2
+
+    iget-object v6, v7, Lcd/c;->t:Landroid/view/View;
+
+    invoke-virtual {v6, v2}, Landroid/view/View;->setTranslationX(F)V
+
+    iget v2, v7, Lcd/c;->i:I
+
+    int-to-float v2, v2
+
+    invoke-virtual {v6, v2}, Landroid/view/View;->setTranslationY(F)V
+
+    iget v2, v7, Lcd/c;->e:I
+
+    int-to-float v2, v2
+
+    iget v6, v7, Lcd/c;->i:I
 
     int-to-float v6, v6
-
-    iget-object v11, v7, Lad/c;->t:Landroid/view/View;
-
-    invoke-virtual {v11, v6}, Landroid/view/View;->setTranslationX(F)V
-
-    iget v6, v7, Lad/c;->i:I
-
-    int-to-float v6, v6
-
-    invoke-virtual {v11, v6}, Landroid/view/View;->setTranslationY(F)V
-
-    iget v6, v7, Lad/c;->e:I
-
-    int-to-float v6, v6
-
-    iget v11, v7, Lad/c;->i:I
-
-    int-to-float v11, v11
 
     new-array v1, v1, [F
 
-    aput v6, v1, v2
+    aput v2, v1, v3
 
-    aput v11, v1, v3
+    aput v6, v1, v16
 
-    iget-object v2, v7, Lad/c;->v:Lmiuix/animation/utils/VelocityMonitor;
+    iget-object v2, v7, Lcd/c;->v:Lmiuix/animation/utils/VelocityMonitor;
 
     invoke-virtual {v2, v1}, Lmiuix/animation/utils/VelocityMonitor;->update([F)V
 
@@ -220,23 +230,23 @@
 
     move-result-object v1
 
-    const-wide/16 v11, 0x1
+    const-wide/16 v2, 0x1
 
-    invoke-interface {v1, v11, v12}, Lmiuix/animation/FolmeStyle;->setFlags(J)Lmiuix/animation/IStateStyle;
+    invoke-interface {v1, v2, v3}, Lmiuix/animation/FolmeStyle;->setFlags(J)Lmiuix/animation/IStateStyle;
 
     move-result-object v1
 
-    iget v2, v7, Lad/c;->e:I
+    iget v6, v7, Lcd/c;->e:I
 
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v2
+    move-result-object v6
 
-    filled-new-array {v10, v2}, [Ljava/lang/Object;
+    filled-new-array {v10, v6}, [Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v6
 
-    invoke-interface {v1, v2}, Lmiuix/animation/FolmeStyle;->setTo([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+    invoke-interface {v1, v6}, Lmiuix/animation/FolmeStyle;->setTo([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
     filled-new-array {v9}, [Ljava/lang/Object;
 
@@ -246,11 +256,11 @@
 
     move-result-object v1
 
-    invoke-interface {v1, v11, v12}, Lmiuix/animation/FolmeStyle;->setFlags(J)Lmiuix/animation/IStateStyle;
+    invoke-interface {v1, v2, v3}, Lmiuix/animation/FolmeStyle;->setFlags(J)Lmiuix/animation/IStateStyle;
 
     move-result-object v1
 
-    iget v2, v7, Lad/c;->i:I
+    iget v2, v7, Lcd/c;->i:I
 
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -266,137 +276,138 @@
 
     iput v5, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview$a;->b:I
 
-    return v3
+    return v16
 
-    :cond_1
-    return v2
+    :goto_0
+    iget-object v0, v7, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview;->Q:Lcd/c;
 
-    :cond_2
-    iget-object v0, v7, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview;->Q:Lad/c;
+    iget-boolean v2, v0, Lcd/c;->n:Z
 
-    iget-boolean v4, v0, Lad/c;->n:Z
+    if-eqz v2, :cond_0
 
-    if-eqz v4, :cond_e
+    iput-boolean v3, v0, Lcd/c;->n:Z
 
-    iput-boolean v2, v0, Lad/c;->n:Z
+    iget-object v2, v0, Lcd/c;->v:Lmiuix/animation/utils/VelocityMonitor;
 
-    iget-object v4, v0, Lad/c;->v:Lmiuix/animation/utils/VelocityMonitor;
-
-    invoke-virtual {v4, v2}, Lmiuix/animation/utils/VelocityMonitor;->getVelocity(I)F
-
-    move-result v5
-
-    invoke-virtual {v4, v3}, Lmiuix/animation/utils/VelocityMonitor;->getVelocity(I)F
+    invoke-virtual {v2, v3}, Lmiuix/animation/utils/VelocityMonitor;->getVelocity(I)F
 
     move-result v4
 
-    const/high16 v6, 0x44fa0000    # 2000.0f
+    move/from16 v5, v16
 
-    cmpl-float v11, v5, v6
+    invoke-virtual {v2, v5}, Lmiuix/animation/utils/VelocityMonitor;->getVelocity(I)F
 
-    const/high16 v12, -0x3b060000    # -2000.0f
+    move-result v2
 
-    if-lez v11, :cond_3
+    const/high16 v5, 0x44fa0000    # 2000.0f
 
-    iget v11, v0, Lad/c;->g:I
+    cmpl-float v6, v4, v5
 
-    goto :goto_0
+    const/high16 v11, -0x3b060000    # -2000.0f
+
+    if-lez v6, :cond_3
+
+    iget v6, v0, Lcd/c;->g:I
+
+    goto :goto_1
 
     :cond_3
-    cmpg-float v11, v5, v12
+    cmpg-float v6, v4, v11
 
-    if-gez v11, :cond_4
+    if-gez v6, :cond_4
 
-    iget v11, v0, Lad/c;->f:I
+    iget v6, v0, Lcd/c;->f:I
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_4
-    iget v11, v0, Lad/c;->e:I
+    iget v6, v0, Lcd/c;->e:I
 
-    iget v15, v0, Lad/c;->h:I
+    iget v12, v0, Lcd/c;->h:I
 
-    if-ge v11, v15, :cond_5
+    if-ge v6, v12, :cond_5
 
-    iget v11, v0, Lad/c;->f:I
+    iget v6, v0, Lcd/c;->f:I
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_5
-    iget v11, v0, Lad/c;->g:I
-
-    :goto_0
-    cmpl-float v6, v4, v6
-
-    if-lez v6, :cond_6
-
-    iget v6, v0, Lad/c;->k:I
-
-    goto :goto_1
-
-    :cond_6
-    cmpg-float v6, v4, v12
-
-    if-gez v6, :cond_7
-
-    iget v6, v0, Lad/c;->j:I
-
-    goto :goto_1
-
-    :cond_7
-    iget v6, v0, Lad/c;->i:I
-
-    iget v12, v0, Lad/c;->l:I
-
-    if-ge v6, v12, :cond_8
-
-    iget v6, v0, Lad/c;->j:I
-
-    goto :goto_1
-
-    :cond_8
-    iget v6, v0, Lad/c;->k:I
+    iget v6, v0, Lcd/c;->g:I
 
     :goto_1
-    const-string v12, "moveToEdge mSpeedX: "
+    cmpl-float v5, v2, v5
 
-    const-string v15, ", mSpeedY: "
+    if-lez v5, :cond_6
 
-    const-string v1, ", destX: "
+    iget v5, v0, Lcd/c;->k:I
 
-    invoke-static {v12, v5, v15, v4, v1}, LA/T;->m(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
+    goto :goto_2
 
-    move-result-object v1
+    :cond_6
+    cmpg-float v5, v2, v11
+
+    if-gez v5, :cond_7
+
+    iget v5, v0, Lcd/c;->j:I
+
+    goto :goto_2
+
+    :cond_7
+    iget v5, v0, Lcd/c;->i:I
+
+    iget v11, v0, Lcd/c;->l:I
+
+    if-ge v5, v11, :cond_8
+
+    iget v5, v0, Lcd/c;->j:I
+
+    goto :goto_2
+
+    :cond_8
+    iget v5, v0, Lcd/c;->k:I
+
+    :goto_2
+    const-string v11, "moveToEdge mSpeedX: "
+
+    const-string v12, ", mSpeedY: "
+
+    const-string v15, ", destX: "
+
+    invoke-static {v11, v4, v12, v2, v15}, LJ1/d;->h(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
 
     const-string v4, ", destY: "
 
-    invoke-static {v1, v11, v6, v4}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v6, v5, v4}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v2
 
-    new-array v4, v2, [Ljava/lang/Object;
+    new-array v4, v3, [Ljava/lang/Object;
 
-    invoke-static {v14, v1, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v14, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-boolean v3, v0, Lad/c;->b:Z
+    const/4 v2, 0x1
 
-    iput-boolean v3, v0, Lad/c;->c:Z
+    iput-boolean v2, v0, Lcd/c;->b:Z
+
+    iput-boolean v2, v0, Lcd/c;->c:Z
 
     filled-new-array {v13}, [Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-static {v1}, Lmiuix/animation/Folme;->useValue([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+    invoke-static {v2}, Lmiuix/animation/Folme;->useValue([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    move-result-object v1
+    move-result-object v2
 
-    const-wide/16 v4, 0x1
+    const-wide/16 v11, 0x1
 
-    invoke-interface {v1, v4, v5}, Lmiuix/animation/FolmeStyle;->setFlags(J)Lmiuix/animation/IStateStyle;
+    invoke-interface {v2, v11, v12}, Lmiuix/animation/FolmeStyle;->setFlags(J)Lmiuix/animation/IStateStyle;
 
-    move-result-object v1
+    move-result-object v2
 
-    iget v4, v0, Lad/c;->e:I
+    iget v4, v0, Lcd/c;->e:I
 
     invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -406,159 +417,151 @@
 
     move-result-object v4
 
-    invoke-interface {v1, v4}, Lmiuix/animation/FolmeStyle;->setTo([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+    invoke-interface {v2, v4}, Lmiuix/animation/FolmeStyle;->setTo([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    move-result-object v1
-
-    invoke-static {v11}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v4
-
-    new-instance v5, Lmiuix/animation/base/AnimConfig;
-
-    invoke-direct {v5}, Lmiuix/animation/base/AnimConfig;-><init>()V
-
-    const/4 v12, 0x2
-
-    new-array v13, v12, [F
-
-    fill-array-data v13, :array_0
-
-    const/4 v12, -0x2
-
-    invoke-virtual {v5, v12, v13}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v5
-
-    new-instance v13, Lad/a;
-
-    invoke-direct {v13, v0}, Lad/a;-><init>(Lad/c;)V
-
-    new-array v15, v3, [Lmiuix/animation/listener/TransitionListener;
-
-    aput-object v13, v15, v2
-
-    invoke-virtual {v5, v15}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v5
-
-    filled-new-array {v10, v4, v5}, [Ljava/lang/Object;
-
-    move-result-object v4
-
-    invoke-interface {v1, v4}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
-
-    filled-new-array {v9}, [Ljava/lang/Object;
-
-    move-result-object v1
-
-    invoke-static {v1}, Lmiuix/animation/Folme;->useValue([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
-
-    move-result-object v1
-
-    const-wide/16 v4, 0x1
-
-    invoke-interface {v1, v4, v5}, Lmiuix/animation/FolmeStyle;->setFlags(J)Lmiuix/animation/IStateStyle;
-
-    move-result-object v1
-
-    iget v4, v0, Lad/c;->i:I
-
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v4
-
-    filled-new-array {v8, v4}, [Ljava/lang/Object;
-
-    move-result-object v4
-
-    invoke-interface {v1, v4}, Lmiuix/animation/FolmeStyle;->setTo([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
-
-    move-result-object v1
+    move-result-object v2
 
     invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v4
 
-    new-instance v5, Lmiuix/animation/base/AnimConfig;
+    new-instance v11, Lmiuix/animation/base/AnimConfig;
 
-    invoke-direct {v5}, Lmiuix/animation/base/AnimConfig;-><init>()V
+    invoke-direct {v11}, Lmiuix/animation/base/AnimConfig;-><init>()V
 
-    const/4 v9, 0x2
+    new-array v12, v1, [F
 
-    new-array v10, v9, [F
+    fill-array-data v12, :array_0
 
-    fill-array-data v10, :array_1
+    const/4 v13, -0x2
 
-    invoke-virtual {v5, v12, v10}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
+    invoke-virtual {v11, v13, v12}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
 
-    move-result-object v5
+    move-result-object v11
 
-    new-instance v10, Lad/b;
+    new-instance v12, Lcd/a;
 
-    invoke-direct {v10, v0}, Lad/b;-><init>(Lad/c;)V
+    invoke-direct {v12, v0, v3}, Lcd/a;-><init>(Ljava/lang/Object;I)V
 
-    new-array v12, v3, [Lmiuix/animation/listener/TransitionListener;
+    move/from16 v17, v3
 
-    aput-object v10, v12, v2
+    const/4 v15, 0x1
 
-    invoke-virtual {v5, v12}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
+    new-array v3, v15, [Lmiuix/animation/listener/TransitionListener;
 
-    move-result-object v5
+    aput-object v12, v3, v17
 
-    filled-new-array {v8, v4, v5}, [Ljava/lang/Object;
+    invoke-virtual {v11, v3}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v3
+
+    filled-new-array {v10, v4, v3}, [Ljava/lang/Object;
+
+    move-result-object v3
+
+    invoke-interface {v2, v3}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+
+    filled-new-array {v9}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lmiuix/animation/Folme;->useValue([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+
+    move-result-object v2
+
+    const-wide/16 v11, 0x1
+
+    invoke-interface {v2, v11, v12}, Lmiuix/animation/FolmeStyle;->setFlags(J)Lmiuix/animation/IStateStyle;
+
+    move-result-object v2
+
+    iget v3, v0, Lcd/c;->i:I
+
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    filled-new-array {v8, v3}, [Ljava/lang/Object;
+
+    move-result-object v3
+
+    invoke-interface {v2, v3}, Lmiuix/animation/FolmeStyle;->setTo([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+
+    move-result-object v2
+
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    new-instance v4, Lmiuix/animation/base/AnimConfig;
+
+    invoke-direct {v4}, Lmiuix/animation/base/AnimConfig;-><init>()V
+
+    new-array v9, v1, [F
+
+    fill-array-data v9, :array_1
+
+    invoke-virtual {v4, v13, v9}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
 
     move-result-object v4
 
-    invoke-interface {v1, v4}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+    new-instance v9, Lcd/b;
 
-    new-instance v1, Landroid/util/Pair;
+    invoke-direct {v9, v0}, Lcd/b;-><init>(Lcd/c;)V
 
-    iget v4, v0, Lad/c;->h:I
+    const/4 v15, 0x1
 
-    if-le v11, v4, :cond_9
+    new-array v10, v15, [Lmiuix/animation/listener/TransitionListener;
 
-    move v4, v3
+    aput-object v9, v10, v17
 
-    goto :goto_2
-
-    :cond_9
-    move v4, v2
-
-    :goto_2
-    invoke-static {v4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-virtual {v4, v10}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
 
     move-result-object v4
 
-    iget v0, v0, Lad/c;->l:I
+    filled-new-array {v8, v3, v4}, [Ljava/lang/Object;
 
-    if-ge v6, v0, :cond_a
+    move-result-object v3
 
-    move v0, v3
+    invoke-interface {v2, v3}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+
+    new-instance v2, Landroid/util/Pair;
+
+    iget v3, v0, Lcd/c;->h:I
+
+    if-le v6, v3, :cond_9
+
+    const/4 v3, 0x1
 
     goto :goto_3
 
-    :cond_a
-    move v0, v2
+    :cond_9
+    move/from16 v3, v17
 
     :goto_3
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v3
+
+    iget v0, v0, Lcd/c;->l:I
+
+    if-ge v5, v0, :cond_a
+
+    const/4 v5, 0x1
+
+    goto :goto_4
+
+    :cond_a
+    move/from16 v5, v17
+
+    :goto_4
+    invoke-static {v5}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object v0
 
-    invoke-direct {v1, v4, v0}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, v0}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    iget-object v0, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
-
-    check-cast v0, Ljava/lang/Boolean;
-
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_c
-
-    iget-object v0, v1, Landroid/util/Pair;->second:Ljava/lang/Object;
+    iget-object v0, v2, Landroid/util/Pair;->first:Ljava/lang/Object;
 
     check-cast v0, Ljava/lang/Boolean;
 
@@ -568,17 +571,7 @@
 
     if-eqz v0, :cond_b
 
-    move v1, v2
-
-    goto :goto_5
-
-    :cond_b
-    move v1, v9
-
-    goto :goto_5
-
-    :cond_c
-    iget-object v0, v1, Landroid/util/Pair;->second:Ljava/lang/Object;
+    iget-object v0, v2, Landroid/util/Pair;->second:Ljava/lang/Object;
 
     check-cast v0, Ljava/lang/Boolean;
 
@@ -588,22 +581,40 @@
 
     if-eqz v0, :cond_d
 
-    move v15, v3
+    move/from16 v1, v17
 
-    goto :goto_4
+    goto :goto_6
 
-    :cond_d
+    :cond_b
+    iget-object v0, v2, Landroid/util/Pair;->second:Ljava/lang/Object;
+
+    check-cast v0, Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_c
+
+    const/4 v15, 0x1
+
+    goto :goto_5
+
+    :cond_c
     const/4 v15, 0x3
 
-    :goto_4
+    :goto_5
     move v1, v15
 
-    :goto_5
+    :cond_d
+    :goto_6
     const-string v0, "updatePointTypeByTouchAction pointType= "
 
-    invoke-static {v1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
+
+    move/from16 v2, v17
 
     new-array v2, v2, [Ljava/lang/Object;
 
@@ -615,32 +626,36 @@
 
     const-string v2, "demo_shift"
 
-    const/4 v4, 0x0
+    const/4 v3, 0x0
 
-    invoke-virtual {v7, v1, v2, v4, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview;->vd(ILjava/lang/String;Ljava/lang/String;Z)V
+    invoke-virtual {v7, v1, v2, v3, v0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview;->yd(ILjava/lang/String;Ljava/lang/String;Z)V
 
-    return v3
+    const/4 v15, 0x1
+
+    return v15
 
     :cond_e
-    return v2
+    move v15, v2
 
-    :cond_f
     iget-object v1, v7, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview;->f:Lcom/airbnb/lottie/LottieAnimationView;
 
     invoke-virtual {v1}, Lcom/airbnb/lottie/LottieAnimationView;->isAnimating()Z
 
     move-result v1
 
-    if-eqz v1, :cond_10
+    if-eqz v1, :cond_f
 
-    return v2
+    const/16 v17, 0x0
 
-    :cond_10
-    iget-object v1, v7, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview;->Q:Lad/c;
+    :goto_7
+    return v17
 
-    iput-boolean v3, v1, Lad/c;->n:Z
+    :cond_f
+    iget-object v1, v7, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview;->Q:Lcd/c;
 
-    iget-object v1, v1, Lad/c;->v:Lmiuix/animation/utils/VelocityMonitor;
+    iput-boolean v15, v1, Lcd/c;->n:Z
+
+    iget-object v1, v1, Lcd/c;->v:Lmiuix/animation/utils/VelocityMonitor;
 
     invoke-virtual {v1}, Lmiuix/animation/utils/VelocityMonitor;->clear()V
 
@@ -648,9 +663,7 @@
 
     iput v5, v0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProPreview$a;->b:I
 
-    return v3
-
-    nop
+    return v15
 
     :array_0
     .array-data 4

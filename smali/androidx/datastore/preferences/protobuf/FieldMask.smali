@@ -596,7 +596,7 @@
     :goto_0
     monitor-exit p1
 
-    goto :goto_2
+    return-object p0
 
     :goto_1
     monitor-exit p1
@@ -606,7 +606,6 @@
     throw p0
 
     :cond_1
-    :goto_2
     return-object p0
 
     :pswitch_3
@@ -615,7 +614,7 @@
     return-object p0
 
     :pswitch_4
-    const-string p0, "paths_"
+    const-string/jumbo p0, "paths_"
 
     filled-new-array {p0}, [Ljava/lang/Object;
 
@@ -644,8 +643,6 @@
     invoke-direct {p0}, Landroidx/datastore/preferences/protobuf/FieldMask;-><init>()V
 
     return-object p0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x1

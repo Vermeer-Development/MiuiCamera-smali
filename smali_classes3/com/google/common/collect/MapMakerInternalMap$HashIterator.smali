@@ -36,9 +36,6 @@
             "TK;TV;TE;TS;>;"
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 .end field
 
 .field currentTable:Ljava/util/concurrent/atomic/AtomicReferenceArray;
@@ -47,9 +44,6 @@
             "Ljava/util/concurrent/atomic/AtomicReferenceArray<",
             "TE;>;"
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
     .end annotation
 .end field
 
@@ -60,9 +54,6 @@
             "TK;TV;TE;TS;>.WriteThroughEntry;"
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 .end field
 
 .field nextEntry:Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
@@ -70,9 +61,6 @@
         value = {
             "TE;"
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
     .end annotation
 .end field
 
@@ -82,9 +70,6 @@
             "Lcom/google/common/collect/MapMakerInternalMap<",
             "TK;TV;TE;TS;>.WriteThroughEntry;"
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
     .end annotation
 .end field
 
@@ -135,7 +120,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/common/collect/MapMakerInternalMap$HashIterator;->nextInTable()Z
@@ -144,7 +129,7 @@
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget v0, p0, Lcom/google/common/collect/MapMakerInternalMap$HashIterator;->nextSegmentIndex:I
@@ -188,6 +173,7 @@
     if-eqz v0, :cond_1
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
@@ -261,12 +247,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

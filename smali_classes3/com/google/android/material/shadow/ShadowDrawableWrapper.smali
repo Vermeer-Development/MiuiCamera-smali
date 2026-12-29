@@ -231,204 +231,194 @@
 .end method
 
 .method private buildShadowCorners()V
-    .locals 16
+    .locals 15
 
-    move-object/from16 v0, p0
+    const/4 v0, 0x3
 
-    const/4 v1, 0x3
+    const/4 v1, 0x0
 
-    const/4 v2, 0x0
+    new-instance v2, Landroid/graphics/RectF;
+
+    iget v3, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
+
+    neg-float v4, v3
+
+    neg-float v5, v3
+
+    invoke-direct {v2, v4, v5, v3, v3}, Landroid/graphics/RectF;-><init>(FFFF)V
 
     new-instance v3, Landroid/graphics/RectF;
 
-    iget v4, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
+    invoke-direct {v3, v2}, Landroid/graphics/RectF;-><init>(Landroid/graphics/RectF;)V
+
+    iget v4, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowSize:F
 
     neg-float v5, v4
 
-    neg-float v6, v4
+    neg-float v4, v4
 
-    invoke-direct {v3, v5, v6, v4, v4}, Landroid/graphics/RectF;-><init>(FFFF)V
+    invoke-virtual {v3, v5, v4}, Landroid/graphics/RectF;->inset(FF)V
 
-    new-instance v4, Landroid/graphics/RectF;
+    iget-object v4, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
 
-    invoke-direct {v4, v3}, Landroid/graphics/RectF;-><init>(Landroid/graphics/RectF;)V
+    if-nez v4, :cond_0
 
-    iget v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowSize:F
+    new-instance v4, Landroid/graphics/Path;
 
-    neg-float v6, v5
+    invoke-direct {v4}, Landroid/graphics/Path;-><init>()V
 
-    neg-float v5, v5
-
-    invoke-virtual {v4, v6, v5}, Landroid/graphics/RectF;->inset(FF)V
-
-    iget-object v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
-
-    if-nez v5, :cond_0
-
-    new-instance v5, Landroid/graphics/Path;
-
-    invoke-direct {v5}, Landroid/graphics/Path;-><init>()V
-
-    iput-object v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
+    iput-object v4, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v5}, Landroid/graphics/Path;->reset()V
+    invoke-virtual {v4}, Landroid/graphics/Path;->reset()V
 
     :goto_0
-    iget-object v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
+    iget-object v4, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
 
-    sget-object v6, Landroid/graphics/Path$FillType;->EVEN_ODD:Landroid/graphics/Path$FillType;
+    sget-object v5, Landroid/graphics/Path$FillType;->EVEN_ODD:Landroid/graphics/Path$FillType;
 
-    invoke-virtual {v5, v6}, Landroid/graphics/Path;->setFillType(Landroid/graphics/Path$FillType;)V
+    invoke-virtual {v4, v5}, Landroid/graphics/Path;->setFillType(Landroid/graphics/Path$FillType;)V
 
-    iget-object v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
+    iget-object v4, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
 
-    iget v6, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
+    iget v5, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
 
-    neg-float v6, v6
+    neg-float v5, v5
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
-    invoke-virtual {v5, v6, v7}, Landroid/graphics/Path;->moveTo(FF)V
+    invoke-virtual {v4, v5, v6}, Landroid/graphics/Path;->moveTo(FF)V
 
-    iget-object v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
+    iget-object v4, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
 
-    iget v6, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowSize:F
+    iget v5, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowSize:F
 
-    neg-float v6, v6
+    neg-float v5, v5
 
-    invoke-virtual {v5, v6, v7}, Landroid/graphics/Path;->rLineTo(FF)V
+    invoke-virtual {v4, v5, v6}, Landroid/graphics/Path;->rLineTo(FF)V
 
-    iget-object v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
+    iget-object v4, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
 
-    const/high16 v6, 0x43340000    # 180.0f
+    const/high16 v5, 0x43340000    # 180.0f
 
-    const/high16 v8, 0x42b40000    # 90.0f
+    const/high16 v7, 0x42b40000    # 90.0f
 
-    invoke-virtual {v5, v4, v6, v8, v2}, Landroid/graphics/Path;->arcTo(Landroid/graphics/RectF;FFZ)V
+    invoke-virtual {v4, v3, v5, v7, v1}, Landroid/graphics/Path;->arcTo(Landroid/graphics/RectF;FFZ)V
 
-    iget-object v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
+    iget-object v4, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
 
-    const/high16 v6, 0x43870000    # 270.0f
+    const/high16 v5, 0x43870000    # 270.0f
 
-    const/high16 v8, -0x3d4c0000    # -90.0f
+    const/high16 v7, -0x3d4c0000    # -90.0f
 
-    invoke-virtual {v5, v3, v6, v8, v2}, Landroid/graphics/Path;->arcTo(Landroid/graphics/RectF;FFZ)V
+    invoke-virtual {v4, v2, v5, v7, v1}, Landroid/graphics/Path;->arcTo(Landroid/graphics/RectF;FFZ)V
 
-    iget-object v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
+    iget-object v4, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
 
-    invoke-virtual {v5}, Landroid/graphics/Path;->close()V
+    invoke-virtual {v4}, Landroid/graphics/Path;->close()V
 
-    iget v5, v4, Landroid/graphics/RectF;->top:F
+    iget v4, v3, Landroid/graphics/RectF;->top:F
 
-    neg-float v11, v5
+    neg-float v10, v4
 
-    cmpl-float v5, v11, v7
+    cmpl-float v4, v10, v6
 
-    const/high16 v6, 0x3f800000    # 1.0f
+    const/high16 v5, 0x3f800000    # 1.0f
 
-    if-lez v5, :cond_1
+    if-lez v4, :cond_1
 
-    iget v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
+    iget v4, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
 
-    div-float/2addr v5, v11
+    div-float/2addr v4, v10
 
-    const/high16 v8, 0x40000000    # 2.0f
+    const/high16 v7, 0x40000000    # 2.0f
 
-    invoke-static {v6, v5, v8, v5}, LA/X;->d(FFFF)F
+    invoke-static {v5, v4, v7, v4}, LC3/A2;->a(FFFF)F
 
-    move-result v8
+    move-result v7
 
-    iget-object v15, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPaint:Landroid/graphics/Paint;
+    iget-object v14, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPaint:Landroid/graphics/Paint;
 
-    new-instance v14, Landroid/graphics/RadialGradient;
+    move v8, v7
 
-    iget v9, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowStartColor:I
+    new-instance v7, Landroid/graphics/RadialGradient;
 
-    iget v10, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowMiddleColor:I
+    iget v9, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowStartColor:I
 
-    iget v12, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowEndColor:I
+    iget v11, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowMiddleColor:I
 
-    filled-new-array {v2, v9, v10, v12}, [I
+    iget v12, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowEndColor:I
 
-    move-result-object v12
-
-    const/4 v9, 0x4
-
-    new-array v13, v9, [F
-
-    aput v7, v13, v2
-
-    const/4 v7, 0x1
-
-    aput v5, v13, v7
-
-    const/4 v5, 0x2
-
-    aput v8, v13, v5
-
-    aput v6, v13, v1
-
-    sget-object v5, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
-
-    const/4 v9, 0x0
-
-    const/4 v10, 0x0
-
-    move-object v8, v14
-
-    move-object v6, v14
-
-    move-object v14, v5
-
-    invoke-direct/range {v8 .. v14}, Landroid/graphics/RadialGradient;-><init>(FFF[I[FLandroid/graphics/Shader$TileMode;)V
-
-    invoke-virtual {v15, v6}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
-
-    :cond_1
-    iget-object v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->edgeShadowPaint:Landroid/graphics/Paint;
-
-    new-instance v14, Landroid/graphics/LinearGradient;
-
-    iget v8, v3, Landroid/graphics/RectF;->top:F
-
-    iget v10, v4, Landroid/graphics/RectF;->top:F
-
-    iget v3, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowStartColor:I
-
-    iget v4, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowMiddleColor:I
-
-    iget v6, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowEndColor:I
-
-    filled-new-array {v3, v4, v6}, [I
+    filled-new-array {v1, v9, v11, v12}, [I
 
     move-result-object v11
 
-    new-array v12, v1, [F
+    const/4 v9, 0x4
 
-    fill-array-data v12, :array_0
+    new-array v12, v9, [F
+
+    aput v6, v12, v1
+
+    const/4 v6, 0x1
+
+    aput v4, v12, v6
+
+    const/4 v4, 0x2
+
+    aput v8, v12, v4
+
+    aput v5, v12, v0
 
     sget-object v13, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
 
-    const/4 v7, 0x0
+    const/4 v8, 0x0
 
     const/4 v9, 0x0
 
-    move-object v6, v14
+    invoke-direct/range {v7 .. v13}, Landroid/graphics/RadialGradient;-><init>(FFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    invoke-direct/range {v6 .. v13}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
+    invoke-virtual {v14, v7}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    invoke-virtual {v5, v14}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    :cond_1
+    iget-object v4, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->edgeShadowPaint:Landroid/graphics/Paint;
 
-    iget-object v0, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->edgeShadowPaint:Landroid/graphics/Paint;
+    new-instance v5, Landroid/graphics/LinearGradient;
 
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setAntiAlias(Z)V
+    iget v7, v2, Landroid/graphics/RectF;->top:F
+
+    iget v9, v3, Landroid/graphics/RectF;->top:F
+
+    iget v2, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowStartColor:I
+
+    iget v3, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowMiddleColor:I
+
+    iget v6, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowEndColor:I
+
+    filled-new-array {v2, v3, v6}, [I
+
+    move-result-object v10
+
+    new-array v11, v0, [F
+
+    fill-array-data v11, :array_0
+
+    sget-object v12, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
+
+    const/4 v6, 0x0
+
+    const/4 v8, 0x0
+
+    invoke-direct/range {v5 .. v12}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
+
+    invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+
+    iget-object p0, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->edgeShadowPaint:Landroid/graphics/Paint;
+
+    invoke-virtual {p0, v1}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
     return-void
-
-    nop
 
     :array_0
     .array-data 4
@@ -497,7 +487,7 @@
 .end method
 
 .method private drawShadow(Landroid/graphics/Canvas;)V
-    .locals 20
+    .locals 18
     .param p1    # Landroid/graphics/Canvas;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -505,411 +495,368 @@
 
     move-object/from16 v0, p0
 
-    move-object/from16 v7, p1
+    move-object/from16 v1, p1
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
 
-    move-result v8
+    move-result v7
 
-    iget v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->rotation:F
-
-    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
-
-    invoke-virtual {v2}, Landroid/graphics/RectF;->centerX()F
-
-    move-result v2
+    iget v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->rotation:F
 
     iget-object v3, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
 
-    invoke-virtual {v3}, Landroid/graphics/RectF;->centerY()F
+    invoke-virtual {v3}, Landroid/graphics/RectF;->centerX()F
 
     move-result v3
 
-    invoke-virtual {v7, v1, v2, v3}, Landroid/graphics/Canvas;->rotate(FFF)V
+    iget-object v4, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
 
-    iget v9, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
+    invoke-virtual {v4}, Landroid/graphics/RectF;->centerY()F
 
-    neg-float v1, v9
+    move-result v4
 
-    iget v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowSize:F
+    invoke-virtual {v1, v2, v3, v4}, Landroid/graphics/Canvas;->rotate(FFF)V
 
-    sub-float v10, v1, v2
+    iget v8, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
 
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
+    neg-float v2, v8
 
-    invoke-virtual {v1}, Landroid/graphics/RectF;->width()F
+    iget v3, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowSize:F
 
-    move-result v1
+    sub-float v3, v2, v3
 
-    const/high16 v2, 0x40000000    # 2.0f
+    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
 
-    mul-float v11, v9, v2
+    invoke-virtual {v2}, Landroid/graphics/RectF;->width()F
 
-    sub-float/2addr v1, v11
+    move-result v2
 
-    const/4 v2, 0x0
+    const/high16 v4, 0x40000000    # 2.0f
 
-    cmpl-float v1, v1, v2
+    mul-float v9, v8, v4
 
-    const/4 v3, 0x0
+    sub-float/2addr v2, v9
 
-    const/4 v4, 0x1
+    const/4 v4, 0x0
 
-    if-lez v1, :cond_0
+    cmpl-float v2, v2, v4
 
-    move v12, v4
+    const/4 v5, 0x0
+
+    const/4 v6, 0x1
+
+    if-lez v2, :cond_0
+
+    move v10, v6
 
     goto :goto_0
 
     :cond_0
-    move v12, v3
+    move v10, v5
 
     :goto_0
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
+    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
 
-    invoke-virtual {v1}, Landroid/graphics/RectF;->height()F
+    invoke-virtual {v2}, Landroid/graphics/RectF;->height()F
 
-    move-result v1
+    move-result v2
 
-    sub-float/2addr v1, v11
+    sub-float/2addr v2, v9
 
-    cmpl-float v1, v1, v2
+    cmpl-float v2, v2, v4
 
-    if-lez v1, :cond_1
+    if-lez v2, :cond_1
 
-    move v13, v4
+    move v11, v6
 
     goto :goto_1
 
     :cond_1
-    move v13, v3
+    move v11, v5
 
     :goto_1
-    iget v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->rawShadowSize:F
+    iget v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->rawShadowSize:F
 
-    const/high16 v2, 0x3e800000    # 0.25f
+    const/high16 v4, 0x3e800000    # 0.25f
 
-    mul-float/2addr v2, v1
+    mul-float/2addr v4, v2
 
-    sub-float v2, v1, v2
+    sub-float v4, v2, v4
 
-    const/high16 v3, 0x3f000000    # 0.5f
+    const/high16 v5, 0x3f000000    # 0.5f
 
-    mul-float/2addr v3, v1
+    mul-float/2addr v5, v2
 
-    sub-float v3, v1, v3
+    sub-float v5, v2, v5
 
-    const/high16 v14, 0x3f800000    # 1.0f
+    const/high16 v12, 0x3f800000    # 1.0f
 
-    mul-float v4, v1, v14
+    mul-float v6, v2, v12
 
-    sub-float/2addr v1, v4
+    sub-float/2addr v2, v6
 
-    add-float/2addr v3, v9
+    add-float/2addr v5, v8
 
-    div-float v15, v9, v3
+    div-float v13, v8, v5
 
-    add-float/2addr v2, v9
+    add-float/2addr v4, v8
 
-    div-float v6, v9, v2
+    div-float v14, v8, v4
 
-    add-float/2addr v1, v9
+    add-float/2addr v2, v8
 
-    div-float v5, v9, v1
+    div-float v15, v8, v2
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
+
+    move-result v2
+
+    iget-object v4, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
+
+    iget v5, v4, Landroid/graphics/RectF;->left:F
+
+    add-float/2addr v5, v8
+
+    iget v4, v4, Landroid/graphics/RectF;->top:F
+
+    add-float/2addr v4, v8
+
+    invoke-virtual {v1, v5, v4}, Landroid/graphics/Canvas;->translate(FF)V
+
+    invoke-virtual {v1, v13, v14}, Landroid/graphics/Canvas;->scale(FF)V
+
+    iget-object v4, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
+
+    iget-object v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPaint:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, v4, v5}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+
+    if-eqz v10, :cond_2
+
+    div-float v4, v12, v13
+
+    invoke-virtual {v1, v4, v12}, Landroid/graphics/Canvas;->scale(FF)V
+
+    iget-object v4, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
+
+    invoke-virtual {v4}, Landroid/graphics/RectF;->width()F
 
     move-result v4
 
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
+    sub-float/2addr v4, v9
 
-    iget v2, v1, Landroid/graphics/RectF;->left:F
+    iget v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
 
-    add-float/2addr v2, v9
+    neg-float v5, v5
 
-    iget v1, v1, Landroid/graphics/RectF;->top:F
+    iget-object v6, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->edgeShadowPaint:Landroid/graphics/Paint;
 
-    add-float/2addr v1, v9
+    move/from16 v16, v2
 
-    invoke-virtual {v7, v2, v1}, Landroid/graphics/Canvas;->translate(FF)V
+    const/4 v2, 0x0
 
-    invoke-virtual {v7, v15, v6}, Landroid/graphics/Canvas;->scale(FF)V
+    move/from16 v17, v12
 
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
-
-    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPaint:Landroid/graphics/Paint;
-
-    invoke-virtual {v7, v1, v2}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
-
-    if-eqz v12, :cond_2
-
-    div-float v1, v14, v15
-
-    invoke-virtual {v7, v1, v14}, Landroid/graphics/Canvas;->scale(FF)V
-
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
-
-    invoke-virtual {v1}, Landroid/graphics/RectF;->width()F
-
-    move-result v1
-
-    sub-float v16, v1, v11
-
-    iget v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
-
-    neg-float v3, v1
-
-    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->edgeShadowPaint:Landroid/graphics/Paint;
-
-    const/16 v17, 0x0
-
-    move-object/from16 v1, p1
-
-    move-object/from16 v18, v2
-
-    move/from16 v2, v17
-
-    move/from16 v17, v3
-
-    move v3, v10
-
-    move v14, v4
-
-    move/from16 v4, v16
-
-    move/from16 v19, v5
-
-    move/from16 v5, v17
-
-    move/from16 v16, v8
-
-    move v8, v6
-
-    move-object/from16 v6, v18
+    move/from16 v12, v16
 
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     goto :goto_2
 
     :cond_2
-    move v14, v4
+    move/from16 v17, v12
 
-    move/from16 v19, v5
-
-    move/from16 v16, v8
-
-    move v8, v6
+    move v12, v2
 
     :goto_2
-    invoke-virtual {v7, v14}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v1, v12}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    move-result v14
-
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
-
-    iget v2, v1, Landroid/graphics/RectF;->right:F
-
-    sub-float/2addr v2, v9
-
-    iget v1, v1, Landroid/graphics/RectF;->bottom:F
-
-    sub-float/2addr v1, v9
-
-    invoke-virtual {v7, v2, v1}, Landroid/graphics/Canvas;->translate(FF)V
-
-    move/from16 v6, v19
-
-    invoke-virtual {v7, v15, v6}, Landroid/graphics/Canvas;->scale(FF)V
-
-    const/high16 v1, 0x43340000    # 180.0f
-
-    invoke-virtual {v7, v1}, Landroid/graphics/Canvas;->rotate(F)V
-
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
-
-    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPaint:Landroid/graphics/Paint;
-
-    invoke-virtual {v7, v1, v2}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
-
-    if-eqz v12, :cond_3
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    div-float v2, v1, v15
-
-    invoke-virtual {v7, v2, v1}, Landroid/graphics/Canvas;->scale(FF)V
-
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
-
-    invoke-virtual {v1}, Landroid/graphics/RectF;->width()F
-
-    move-result v1
-
-    sub-float v4, v1, v11
-
-    iget v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
-
-    neg-float v1, v1
-
-    iget v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowSize:F
-
-    add-float v5, v1, v2
-
-    iget-object v12, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->edgeShadowPaint:Landroid/graphics/Paint;
-
-    const/4 v2, 0x0
-
-    move-object/from16 v1, p1
-
-    move v3, v10
-
-    move/from16 v17, v8
-
-    move v8, v6
-
-    move-object v6, v12
-
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_3
-
-    :cond_3
-    move/from16 v17, v8
-
-    move v8, v6
-
-    :goto_3
-    invoke-virtual {v7, v14}, Landroid/graphics/Canvas;->restoreToCount(I)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
 
     move-result v12
 
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
+    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
 
-    iget v2, v1, Landroid/graphics/RectF;->left:F
+    iget v4, v2, Landroid/graphics/RectF;->right:F
 
-    add-float/2addr v2, v9
+    sub-float/2addr v4, v8
 
-    iget v1, v1, Landroid/graphics/RectF;->bottom:F
+    iget v2, v2, Landroid/graphics/RectF;->bottom:F
 
-    sub-float/2addr v1, v9
+    sub-float/2addr v2, v8
 
-    invoke-virtual {v7, v2, v1}, Landroid/graphics/Canvas;->translate(FF)V
+    invoke-virtual {v1, v4, v2}, Landroid/graphics/Canvas;->translate(FF)V
 
-    invoke-virtual {v7, v15, v8}, Landroid/graphics/Canvas;->scale(FF)V
+    invoke-virtual {v1, v13, v15}, Landroid/graphics/Canvas;->scale(FF)V
 
-    const/high16 v1, 0x43870000    # 270.0f
+    const/high16 v2, 0x43340000    # 180.0f
 
-    invoke-virtual {v7, v1}, Landroid/graphics/Canvas;->rotate(F)V
+    invoke-virtual {v1, v2}, Landroid/graphics/Canvas;->rotate(F)V
 
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
+    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
 
-    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPaint:Landroid/graphics/Paint;
+    iget-object v4, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPaint:Landroid/graphics/Paint;
 
-    invoke-virtual {v7, v1, v2}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    invoke-virtual {v1, v2, v4}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
-    if-eqz v13, :cond_4
+    if-eqz v10, :cond_3
 
-    const/high16 v1, 0x3f800000    # 1.0f
+    div-float v2, v17, v13
 
-    div-float v14, v1, v8
+    move/from16 v4, v17
 
-    invoke-virtual {v7, v14, v1}, Landroid/graphics/Canvas;->scale(FF)V
+    invoke-virtual {v1, v2, v4}, Landroid/graphics/Canvas;->scale(FF)V
 
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
+    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
 
-    invoke-virtual {v1}, Landroid/graphics/RectF;->height()F
+    invoke-virtual {v2}, Landroid/graphics/RectF;->width()F
 
-    move-result v1
+    move-result v2
 
-    sub-float v4, v1, v11
+    sub-float v4, v2, v9
 
-    iget v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
+    iget v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
 
-    neg-float v5, v1
+    neg-float v2, v2
+
+    iget v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->shadowSize:F
+
+    add-float/2addr v5, v2
 
     iget-object v6, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->edgeShadowPaint:Landroid/graphics/Paint;
 
     const/4 v2, 0x0
 
-    move-object/from16 v1, p1
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    move v3, v10
+    :cond_3
+    invoke-virtual {v1, v12}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
+
+    move-result v10
+
+    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
+
+    iget v4, v2, Landroid/graphics/RectF;->left:F
+
+    add-float/2addr v4, v8
+
+    iget v2, v2, Landroid/graphics/RectF;->bottom:F
+
+    sub-float/2addr v2, v8
+
+    invoke-virtual {v1, v4, v2}, Landroid/graphics/Canvas;->translate(FF)V
+
+    invoke-virtual {v1, v13, v15}, Landroid/graphics/Canvas;->scale(FF)V
+
+    const/high16 v2, 0x43870000    # 270.0f
+
+    invoke-virtual {v1, v2}, Landroid/graphics/Canvas;->rotate(F)V
+
+    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
+
+    iget-object v4, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPaint:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, v2, v4}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+
+    if-eqz v11, :cond_4
+
+    const/high16 v4, 0x3f800000    # 1.0f
+
+    div-float v12, v4, v15
+
+    invoke-virtual {v1, v12, v4}, Landroid/graphics/Canvas;->scale(FF)V
+
+    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
+
+    invoke-virtual {v2}, Landroid/graphics/RectF;->height()F
+
+    move-result v2
+
+    sub-float v4, v2, v9
+
+    iget v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
+
+    neg-float v5, v2
+
+    iget-object v6, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->edgeShadowPaint:Landroid/graphics/Paint;
+
+    const/4 v2, 0x0
 
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_4
-    invoke-virtual {v7, v12}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v1, v10}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
 
     move-result v6
 
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
+    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
 
-    iget v2, v1, Landroid/graphics/RectF;->right:F
+    iget v4, v2, Landroid/graphics/RectF;->right:F
+
+    sub-float/2addr v4, v8
+
+    iget v2, v2, Landroid/graphics/RectF;->top:F
+
+    add-float/2addr v2, v8
+
+    invoke-virtual {v1, v4, v2}, Landroid/graphics/Canvas;->translate(FF)V
+
+    invoke-virtual {v1, v13, v14}, Landroid/graphics/Canvas;->scale(FF)V
+
+    const/high16 v2, 0x42b40000    # 90.0f
+
+    invoke-virtual {v1, v2}, Landroid/graphics/Canvas;->rotate(F)V
+
+    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
+
+    iget-object v4, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPaint:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, v2, v4}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+
+    if-eqz v11, :cond_5
+
+    const/high16 v4, 0x3f800000    # 1.0f
+
+    div-float v12, v4, v14
+
+    invoke-virtual {v1, v12, v4}, Landroid/graphics/Canvas;->scale(FF)V
+
+    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
+
+    invoke-virtual {v2}, Landroid/graphics/RectF;->height()F
+
+    move-result v2
 
     sub-float/2addr v2, v9
 
-    iget v1, v1, Landroid/graphics/RectF;->top:F
+    iget v4, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
 
-    add-float/2addr v1, v9
-
-    invoke-virtual {v7, v2, v1}, Landroid/graphics/Canvas;->translate(FF)V
-
-    move/from16 v9, v17
-
-    invoke-virtual {v7, v15, v9}, Landroid/graphics/Canvas;->scale(FF)V
-
-    const/high16 v1, 0x42b40000    # 90.0f
-
-    invoke-virtual {v7, v1}, Landroid/graphics/Canvas;->rotate(F)V
-
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPath:Landroid/graphics/Path;
-
-    iget-object v2, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerShadowPaint:Landroid/graphics/Paint;
-
-    invoke-virtual {v7, v1, v2}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
-
-    if-eqz v13, :cond_5
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    div-float v14, v1, v9
-
-    invoke-virtual {v7, v14, v1}, Landroid/graphics/Canvas;->scale(FF)V
-
-    iget-object v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->contentBounds:Landroid/graphics/RectF;
-
-    invoke-virtual {v1}, Landroid/graphics/RectF;->height()F
-
-    move-result v1
-
-    sub-float v3, v1, v11
-
-    iget v1, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->cornerRadius:F
-
-    neg-float v4, v1
+    neg-float v4, v4
 
     iget-object v5, v0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->edgeShadowPaint:Landroid/graphics/Paint;
 
     const/4 v1, 0x0
 
-    move-object/from16 v0, p1
+    move v0, v3
 
-    move v2, v10
+    move v3, v2
+
+    move v2, v0
+
+    move-object/from16 v0, p1
 
     invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
+    move-object v1, v0
+
     :cond_5
-    invoke-virtual {v7, v6}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v1, v6}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    move/from16 v0, v16
-
-    invoke-virtual {v7, v0}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v1, v7}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     return-void
 .end method
@@ -927,7 +874,7 @@
 
     if-ne v0, v1, :cond_0
 
-    add-int/lit8 p0, p0, -0x1
+    sub-int/2addr p0, v1
 
     :cond_0
     return p0
@@ -1005,11 +952,9 @@
 
     iget p0, p0, Lcom/google/android/material/shadow/ShadowDrawableWrapper;->rawMaxShadowSize:F
 
-    mul-float/2addr p0, v2
+    invoke-static {p0, v2, v4, v0}, LC/s2;->a(FFFF)F
 
-    mul-float/2addr p0, v4
-
-    add-float/2addr p0, v0
+    move-result p0
 
     return p0
 .end method

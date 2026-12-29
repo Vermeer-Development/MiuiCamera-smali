@@ -157,7 +157,7 @@
 
     invoke-virtual {p0, p1}, Ljava/io/Writer;->write(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p3, -0x1
@@ -182,7 +182,7 @@
 
     invoke-virtual {p0, p1}, Ljava/io/Writer;->write(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Landroidx/constraintlayout/widget/ConstraintSet$WriteXmlEngine;->writer:Ljava/io/Writer;
@@ -210,7 +210,6 @@
     invoke-virtual {p0, p1}, Ljava/io/Writer;->write(Ljava/lang/String;)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -310,7 +309,7 @@
 
     const-string v0, "=\""
 
-    invoke-static {p4, p1, v0}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p4, p1, v0}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -369,7 +368,7 @@
 
     check-cast p0, Ljava/lang/String;
 
-    invoke-static {v0, p0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -378,7 +377,7 @@
     :cond_0
     if-nez p1, :cond_1
 
-    const-string p0, "parent"
+    const-string/jumbo p0, "parent"
 
     return-object p0
 
@@ -1059,7 +1058,7 @@
 
     const-string/jumbo v3, "wrap"
 
-    const-string v7, "percent"
+    const-string/jumbo v7, "percent"
 
     const-string/jumbo v12, "spread"
 

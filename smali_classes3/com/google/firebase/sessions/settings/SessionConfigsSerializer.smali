@@ -29,13 +29,13 @@
         "Ljava/io/InputStream;",
         "input",
         "readFrom",
-        "(Ljava/io/InputStream;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/io/InputStream;Lrf/e;)Ljava/lang/Object;",
         "t",
         "Ljava/io/OutputStream;",
         "output",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeTo",
-        "(Lcom/google/firebase/sessions/settings/SessionConfigs;Ljava/io/OutputStream;Lof/e;)Ljava/lang/Object;",
+        "(Lcom/google/firebase/sessions/settings/SessionConfigs;Ljava/io/OutputStream;Lrf/e;)Ljava/lang/Object;",
         "defaultValue",
         "Lcom/google/firebase/sessions/settings/SessionConfigs;",
         "getDefaultValue",
@@ -68,7 +68,7 @@
 
     sput-object v0, Lcom/google/firebase/sessions/settings/SessionConfigsSerializer;->INSTANCE:Lcom/google/firebase/sessions/settings/SessionConfigsSerializer;
 
-    new-instance v0, Lcom/google/firebase/sessions/settings/SessionConfigs;
+    new-instance v1, Lcom/google/firebase/sessions/settings/SessionConfigs;
 
     const/4 v3, 0x0
 
@@ -80,11 +80,9 @@
 
     const/4 v6, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v6}, Lcom/google/firebase/sessions/settings/SessionConfigs;-><init>(Ljava/lang/Boolean;Ljava/lang/Double;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Long;)V
 
-    sput-object v0, Lcom/google/firebase/sessions/settings/SessionConfigsSerializer;->defaultValue:Lcom/google/firebase/sessions/settings/SessionConfigs;
+    sput-object v1, Lcom/google/firebase/sessions/settings/SessionConfigsSerializer;->defaultValue:Lcom/google/firebase/sessions/settings/SessionConfigs;
 
     return-void
 .end method
@@ -119,13 +117,13 @@
     return-object p0
 .end method
 
-.method public readFrom(Ljava/io/InputStream;Lof/e;)Ljava/lang/Object;
+.method public readFrom(Ljava/io/InputStream;Lrf/e;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/io/InputStream;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
             ">;)",
@@ -134,15 +132,15 @@
     .end annotation
 
     :try_start_0
-    sget-object p0, Lih/b;->d:Lih/b$a;
+    sget-object p0, Lmh/b;->d:Lmh/b$a;
 
-    invoke-static {p1}, LHh/c;->t(Ljava/io/InputStream;)[B
+    invoke-static {p1}, LHg/m;->g(Ljava/io/InputStream;)[B
 
     move-result-object p1
 
     new-instance p2, Ljava/lang/String;
 
-    sget-object v0, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object v0, LTg/a;->b:Ljava/nio/charset/Charset;
 
     invoke-direct {p2, p1, v0}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
 
@@ -150,11 +148,11 @@
 
     sget-object p1, Lcom/google/firebase/sessions/settings/SessionConfigs;->Companion:Lcom/google/firebase/sessions/settings/SessionConfigs$Companion;
 
-    invoke-virtual {p1}, Lcom/google/firebase/sessions/settings/SessionConfigs$Companion;->serializer()Ldh/a;
+    invoke-virtual {p1}, Lcom/google/firebase/sessions/settings/SessionConfigs$Companion;->serializer()Lhh/a;
 
     move-result-object p1
 
-    invoke-virtual {p0, p1, p2}, Lih/b;->a(Ldh/a;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Lmh/b;->a(Lhh/a;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -176,36 +174,36 @@
     throw p1
 .end method
 
-.method public writeTo(Lcom/google/firebase/sessions/settings/SessionConfigs;Ljava/io/OutputStream;Lof/e;)Ljava/lang/Object;
+.method public writeTo(Lcom/google/firebase/sessions/settings/SessionConfigs;Ljava/io/OutputStream;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
             "Ljava/io/OutputStream;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 2
-    sget-object p0, Lih/b;->d:Lih/b$a;
+    sget-object p0, Lmh/b;->d:Lmh/b$a;
 
     sget-object p3, Lcom/google/firebase/sessions/settings/SessionConfigs;->Companion:Lcom/google/firebase/sessions/settings/SessionConfigs$Companion;
 
-    invoke-virtual {p3}, Lcom/google/firebase/sessions/settings/SessionConfigs$Companion;->serializer()Ldh/a;
+    invoke-virtual {p3}, Lcom/google/firebase/sessions/settings/SessionConfigs$Companion;->serializer()Lhh/a;
 
     move-result-object p3
 
-    invoke-virtual {p0, p3, p1}, Lih/b;->b(Ldh/a;Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {p0, p3, p1}, Lmh/b;->b(Lhh/a;Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object p0
 
     .line 3
-    sget-object p1, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object p1, LTg/a;->b:Ljava/nio/charset/Charset;
 
     invoke-virtual {p0, p1}, Ljava/lang/String;->getBytes(Ljava/nio/charset/Charset;)[B
 
@@ -219,18 +217,18 @@
     invoke-virtual {p2, p0}, Ljava/io/OutputStream;->write([B)V
 
     .line 5
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method public bridge synthetic writeTo(Ljava/lang/Object;Ljava/io/OutputStream;Lof/e;)Ljava/lang/Object;
+.method public bridge synthetic writeTo(Ljava/lang/Object;Ljava/io/OutputStream;Lrf/e;)Ljava/lang/Object;
     .locals 0
 
     .line 1
     check-cast p1, Lcom/google/firebase/sessions/settings/SessionConfigs;
 
-    invoke-virtual {p0, p1, p2, p3}, Lcom/google/firebase/sessions/settings/SessionConfigsSerializer;->writeTo(Lcom/google/firebase/sessions/settings/SessionConfigs;Ljava/io/OutputStream;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2, p3}, Lcom/google/firebase/sessions/settings/SessionConfigsSerializer;->writeTo(Lcom/google/firebase/sessions/settings/SessionConfigs;Ljava/io/OutputStream;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

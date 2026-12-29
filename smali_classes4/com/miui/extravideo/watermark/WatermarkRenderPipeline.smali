@@ -103,13 +103,13 @@
 
     iget-object v0, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mPostFrameBuffer:Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     invoke-virtual {v0}, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;->getWidth()I
 
     move-result v0
 
-    if-ne v0, p1, :cond_0
+    if-ne v0, p1, :cond_1
 
     iget-object v0, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mPostFrameBuffer:Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
@@ -117,23 +117,28 @@
 
     move-result v0
 
-    if-eq v0, p2, :cond_2
+    if-eq v0, p2, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iget-object v0, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mPostFrameBuffer:Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     invoke-virtual {v0}, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;->release()V
 
-    :cond_1
+    :cond_2
     new-instance v0, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
     invoke-direct {v0, p1, p2}, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;-><init>(II)V
 
     iput-object v0, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mPostFrameBuffer:Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
-    :cond_2
     return-void
 .end method
 
@@ -142,13 +147,13 @@
 
     iget-object v0, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mPreFrameBuffer:Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     invoke-virtual {v0}, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;->getWidth()I
 
     move-result v0
 
-    if-ne v0, p1, :cond_0
+    if-ne v0, p1, :cond_1
 
     iget-object v0, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mPreFrameBuffer:Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
@@ -156,23 +161,28 @@
 
     move-result v0
 
-    if-eq v0, p2, :cond_2
+    if-eq v0, p2, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iget-object v0, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mPreFrameBuffer:Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     invoke-virtual {v0}, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;->release()V
 
-    :cond_1
+    :cond_2
     new-instance v0, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
     invoke-direct {v0, p1, p2}, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;-><init>(II)V
 
     iput-object v0, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mPreFrameBuffer:Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
-    :cond_2
     return-void
 .end method
 
@@ -634,13 +644,12 @@
 
     aput p2, p0, p1
 
-    goto :goto_7
+    return-object p0
 
     .line 59
     :cond_d
     aput v4, p0, p1
 
-    :goto_7
     return-object p0
 .end method
 
@@ -708,7 +717,7 @@
 .end method
 
 .method public init(IILandroid/graphics/Bitmap;[FI)V
-    .locals 9
+    .locals 10
 
     iput p1, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mParentW:I
 
@@ -734,92 +743,84 @@
 
     invoke-virtual/range {v1 .. v6}, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->getWatermarkRange(IIIZZ)[I
 
-    move-result-object p5
+    move-result-object p0
 
-    iput-object p5, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkRange:[I
+    iput-object p0, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkRange:[I
 
-    const/4 v0, 0x2
+    const/4 p1, 0x2
 
-    aget v1, p5, v0
+    aget p2, p0, p1
 
-    iput v1, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkW:I
+    iput p2, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkW:I
 
-    const/4 v1, 0x3
+    const/4 p2, 0x3
 
-    aget p5, p5, v1
+    aget p0, p0, p2
 
-    iput p5, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkH:I
+    iput p0, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkH:I
 
-    iget-object p5, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mRenderSurface:Lcom/miui/extravideo/watermark/gles/PbufferSurface;
+    iget-object p0, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mRenderSurface:Lcom/miui/extravideo/watermark/gles/PbufferSurface;
 
-    invoke-virtual {p5}, Lcom/miui/extravideo/watermark/gles/EglSurfaceBase;->makeCurrent()V
+    invoke-virtual {p0}, Lcom/miui/extravideo/watermark/gles/EglSurfaceBase;->makeCurrent()V
 
-    new-instance p5, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
+    new-instance p0, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
-    iget v1, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkW:I
+    iget p2, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkW:I
 
-    iget v2, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkH:I
+    iget p5, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkH:I
 
-    invoke-direct {p5, v1, v2}, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;-><init>(II)V
+    invoke-direct {p0, p2, p5}, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;-><init>(II)V
 
-    iput-object p5, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mPreFrameBuffer:Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
+    iput-object p0, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mPreFrameBuffer:Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
-    new-instance p5, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
+    new-instance p0, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
-    iget v1, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkW:I
+    iget p2, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkW:I
 
-    iget v2, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkH:I
+    iget p5, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkH:I
 
-    invoke-direct {p5, v1, v2}, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;-><init>(II)V
+    invoke-direct {p0, p2, p5}, Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;-><init>(II)V
 
-    iput-object p5, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mPostFrameBuffer:Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
+    iput-object p0, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mPostFrameBuffer:Lcom/miui/extravideo/watermark/gles/GLFrameBuffer;
 
-    new-instance p5, Lcom/miui/extravideo/watermark/render/YuvToRgbRender;
+    new-instance p0, Lcom/miui/extravideo/watermark/render/YuvToRgbRender;
 
-    invoke-direct {p5}, Lcom/miui/extravideo/watermark/render/YuvToRgbRender;-><init>()V
+    invoke-direct {p0}, Lcom/miui/extravideo/watermark/render/YuvToRgbRender;-><init>()V
 
-    iput-object p5, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mYuvToRgbRender:Lcom/miui/extravideo/watermark/render/YuvToRgbRender;
+    iput-object p0, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mYuvToRgbRender:Lcom/miui/extravideo/watermark/render/YuvToRgbRender;
 
-    new-instance p5, Lcom/miui/extravideo/watermark/render/RgbToYuvRender;
+    new-instance p0, Lcom/miui/extravideo/watermark/render/RgbToYuvRender;
 
-    invoke-direct {p5}, Lcom/miui/extravideo/watermark/render/RgbToYuvRender;-><init>()V
+    invoke-direct {p0}, Lcom/miui/extravideo/watermark/render/RgbToYuvRender;-><init>()V
 
-    iput-object p5, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mRgbToYuvRender:Lcom/miui/extravideo/watermark/render/RgbToYuvRender;
+    iput-object p0, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mRgbToYuvRender:Lcom/miui/extravideo/watermark/render/RgbToYuvRender;
 
-    iget p5, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkRotation:I
+    iget p0, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkRotation:I
 
-    add-int/lit16 v1, p5, 0x168
+    add-int/lit16 p2, p0, 0x168
 
-    rem-int/lit16 v1, v1, 0x168
+    rem-int/lit16 p2, p2, 0x168
 
-    const/16 v2, 0x5a
+    const/16 p5, 0x5a
 
-    if-eq v1, v2, :cond_1
+    if-eq p2, p5, :cond_0
 
-    add-int/lit16 p5, p5, 0x168
+    add-int/lit16 p0, p0, 0x168
 
-    rem-int/lit16 p5, p5, 0x168
+    rem-int/lit16 p0, p0, 0x168
 
-    const/16 v1, 0x10e
+    const/16 p2, 0x10e
 
-    if-ne p5, v1, :cond_0
-
-    goto :goto_0
+    if-ne p0, p2, :cond_1
 
     :cond_0
-    move v2, p1
+    move v9, v3
 
-    move v3, p2
+    move v3, v2
 
-    goto :goto_1
+    move v2, v9
 
     :cond_1
-    :goto_0
-    move v3, p1
-
-    move v2, p2
-
-    :goto_1
     invoke-virtual {p3}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v4
@@ -828,76 +829,76 @@
 
     move-result v5
 
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    aget v6, p4, p1
+    aget v6, p4, p0
 
     const/4 p2, 0x1
 
     aget v7, p4, p2
 
-    aget v8, p4, v0
+    aget v8, p4, p1
 
     invoke-static/range {v2 .. v8}, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->calcDualCameraWatermarkLocation(IIIIFFF)[I
 
-    move-result-object p4
+    move-result-object p1
 
-    aget p5, p4, p1
+    aget p4, p1, p0
 
-    iget-object v0, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkRange:[I
+    iget-object p5, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkRange:[I
 
-    const/4 v1, 0x4
+    const/4 v0, 0x4
 
-    aget v1, v0, v1
+    aget v0, p5, v0
 
-    sub-int/2addr p5, v1
+    sub-int/2addr p4, v0
 
-    aput p5, p4, p1
+    aput p4, p1, p0
 
-    aget p1, p4, p2
+    aget p0, p1, p2
 
-    const/4 p5, 0x5
+    const/4 p4, 0x5
 
-    aget p5, v0, p5
+    aget p4, p5, p4
 
-    sub-int/2addr p1, p5
+    sub-int/2addr p0, p4
 
-    aput p1, p4, p2
+    aput p0, p1, p2
 
-    new-instance p1, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;
+    new-instance p0, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;
 
-    iget p5, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkW:I
+    iget p4, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkW:I
 
-    iget v0, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkH:I
+    iget p5, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkH:I
 
-    if-le p5, v0, :cond_2
+    if-le p4, p5, :cond_2
 
-    move v1, p5
+    move v0, p4
 
-    goto :goto_2
+    goto :goto_0
 
     :cond_2
-    move v1, v0
+    move v0, p5
 
-    :goto_2
-    if-le p5, v0, :cond_3
+    :goto_0
+    if-le p4, p5, :cond_3
 
-    move p5, v0
+    move p4, p5
 
     :cond_3
-    invoke-direct {p1, v1, p5, p4}, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;-><init>(II[I)V
+    invoke-direct {p0, v0, p4, p1}, Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;-><init>(II[I)V
 
-    iput-object p1, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkTextureRenderExt:Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;
+    iput-object p0, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkTextureRenderExt:Lcom/miui/extravideo/watermark/render/WatermarkTextureRenderExt;
 
-    const/4 p1, -0x1
+    const/4 p0, -0x1
 
-    invoke-static {p3, p1, p2}, Lcom/miui/extravideo/watermark/gles/OpenGlUtils;->loadTexture(Landroid/graphics/Bitmap;IZ)I
+    invoke-static {p3, p0, p2}, Lcom/miui/extravideo/watermark/gles/OpenGlUtils;->loadTexture(Landroid/graphics/Bitmap;IZ)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkBitmapTexId:I
+    iput p0, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mWatermarkBitmapTexId:I
 
-    iget-object p0, p0, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mRenderSurface:Lcom/miui/extravideo/watermark/gles/PbufferSurface;
+    iget-object p0, v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->mRenderSurface:Lcom/miui/extravideo/watermark/gles/PbufferSurface;
 
     invoke-virtual {p0}, Lcom/miui/extravideo/watermark/gles/EglSurfaceBase;->makeNothingCurrent()V
 

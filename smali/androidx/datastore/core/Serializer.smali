@@ -24,13 +24,13 @@
         "Ljava/io/InputStream;",
         "input",
         "readFrom",
-        "(Ljava/io/InputStream;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/io/InputStream;Lrf/e;)Ljava/lang/Object;",
         "t",
         "Ljava/io/OutputStream;",
         "output",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeTo",
-        "(Ljava/lang/Object;Ljava/io/OutputStream;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/Object;Ljava/io/OutputStream;Lrf/e;)Ljava/lang/Object;",
         "getDefaultValue",
         "()Ljava/lang/Object;",
         "defaultValue",
@@ -55,26 +55,26 @@
     .end annotation
 .end method
 
-.method public abstract readFrom(Ljava/io/InputStream;Lof/e;)Ljava/lang/Object;
+.method public abstract readFrom(Ljava/io/InputStream;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/io/InputStream;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 .end method
 
-.method public abstract writeTo(Ljava/lang/Object;Ljava/io/OutputStream;Lof/e;)Ljava/lang/Object;
+.method public abstract writeTo(Ljava/lang/Object;Ljava/io/OutputStream;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
             "Ljava/io/OutputStream;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }

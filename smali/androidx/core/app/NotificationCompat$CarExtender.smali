@@ -302,7 +302,7 @@
     invoke-virtual {v0, v2, v1}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
 
     :cond_2
-    const-string v1, "on_reply"
+    const-string/jumbo v1, "on_reply"
 
     invoke-virtual {p0}, Landroidx/core/app/NotificationCompat$CarExtender$UnreadConversation;->getReplyPendingIntent()Landroid/app/PendingIntent;
 
@@ -310,7 +310,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
 
-    const-string v1, "on_read"
+    const-string/jumbo v1, "on_read"
 
     invoke-virtual {p0}, Landroidx/core/app/NotificationCompat$CarExtender$UnreadConversation;->getReadPendingIntent()Landroid/app/PendingIntent;
 
@@ -318,7 +318,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
 
-    const-string v1, "participants"
+    const-string/jumbo v1, "participants"
 
     invoke-virtual {p0}, Landroidx/core/app/NotificationCompat$CarExtender$UnreadConversation;->getParticipants()[Ljava/lang/String;
 
@@ -411,7 +411,7 @@
     move-object v7, v1
 
     :goto_2
-    const-string v2, "on_read"
+    const-string/jumbo v2, "on_read"
 
     invoke-virtual {v0, v2}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
 
@@ -421,7 +421,7 @@
 
     check-cast v10, Landroid/app/PendingIntent;
 
-    const-string v2, "on_reply"
+    const-string/jumbo v2, "on_reply"
 
     invoke-virtual {v0, v2}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
 
@@ -439,7 +439,7 @@
 
     check-cast v2, Landroid/app/RemoteInput;
 
-    const-string v3, "participants"
+    const-string/jumbo v3, "participants"
 
     invoke-virtual {v0, v3}, Landroid/os/Bundle;->getStringArray(Ljava/lang/String;)[Ljava/lang/String;
 
@@ -453,12 +453,12 @@
 
     if-eq v3, v4, :cond_5
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_5
     if-eqz v2, :cond_6
 
-    new-instance v1, Landroidx/core/app/RemoteInput;
+    new-instance v12, Landroidx/core/app/RemoteInput;
 
     invoke-static {v2}, Landroidx/core/app/NotificationCompat$CarExtender$Api20Impl;->getResultKey(Landroid/app/RemoteInput;)Ljava/lang/String;
 
@@ -486,27 +486,30 @@
 
     const/16 v19, 0x0
 
-    move-object v12, v1
-
     invoke-direct/range {v12 .. v19}, Landroidx/core/app/RemoteInput;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;[Ljava/lang/CharSequence;ZILandroid/os/Bundle;Ljava/util/Set;)V
+
+    move-object v8, v12
+
+    goto :goto_3
 
     :cond_6
     move-object v8, v1
 
-    new-instance v1, Landroidx/core/app/NotificationCompat$CarExtender$UnreadConversation;
+    :goto_3
+    new-instance v6, Landroidx/core/app/NotificationCompat$CarExtender$UnreadConversation;
 
-    const-string/jumbo v2, "timestamp"
+    const-string/jumbo v1, "timestamp"
 
-    invoke-virtual {v0, v2}, Landroid/os/Bundle;->getLong(Ljava/lang/String;)J
+    invoke-virtual {v0, v1}, Landroid/os/Bundle;->getLong(Ljava/lang/String;)J
 
     move-result-wide v12
 
-    move-object v6, v1
-
     invoke-direct/range {v6 .. v13}, Landroidx/core/app/NotificationCompat$CarExtender$UnreadConversation;-><init>([Ljava/lang/String;Landroidx/core/app/RemoteInput;Landroid/app/PendingIntent;Landroid/app/PendingIntent;[Ljava/lang/String;J)V
 
+    return-object v6
+
     :cond_7
-    :goto_3
+    :goto_4
     return-object v1
 .end method
 

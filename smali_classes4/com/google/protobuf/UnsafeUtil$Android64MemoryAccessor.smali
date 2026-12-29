@@ -176,12 +176,11 @@
 
     invoke-static {p1, p2, p3, p4}, Lcom/google/protobuf/UnsafeUtil;->access$800(Ljava/lang/Object;JZ)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p1, p2, p3, p4}, Lcom/google/protobuf/UnsafeUtil;->access$900(Ljava/lang/Object;JZ)V
 
-    :goto_0
     return-void
 .end method
 
@@ -207,30 +206,23 @@
     .line 2
     invoke-static {p1, p2, p3, p4}, Lcom/google/protobuf/UnsafeUtil;->access$400(Ljava/lang/Object;JB)V
 
-    goto :goto_0
+    return-void
 
     .line 3
     :cond_0
     invoke-static {p1, p2, p3, p4}, Lcom/google/protobuf/UnsafeUtil;->access$500(Ljava/lang/Object;JB)V
 
-    :goto_0
     return-void
 .end method
 
 .method public putDouble(Ljava/lang/Object;JD)V
-    .locals 6
+    .locals 0
 
     invoke-static {p4, p5}, Ljava/lang/Double;->doubleToLongBits(D)J
 
-    move-result-wide v4
+    move-result-wide p4
 
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move-wide v2, p2
-
-    invoke-virtual/range {v0 .. v5}, Lcom/google/protobuf/UnsafeUtil$MemoryAccessor;->putLong(Ljava/lang/Object;JJ)V
+    invoke-virtual/range {p0 .. p5}, Lcom/google/protobuf/UnsafeUtil$MemoryAccessor;->putLong(Ljava/lang/Object;JJ)V
 
     return-void
 .end method

@@ -31,16 +31,16 @@
 
 
 # virtual methods
-.method public final a(Laa/o;)V
+.method public final a(Lca/n;)V
     .locals 1
 
-    iget-object v0, p1, Laa/o;->x:Laa/w;
+    iget-object v0, p1, Lca/n;->x:Lca/t;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0, p1}, Laa/w;->b(Laa/o;)V
+    invoke-interface {v0, p1}, Lca/t;->a(Lca/n;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/b$a;->a:Lcom/android/camera/b;
@@ -61,11 +61,10 @@
 
     move-result-object p0
 
-    check-cast p0, Laa/w;
+    check-cast p0, Lca/t;
 
-    invoke-interface {p0, p1}, Laa/w;->b(Laa/o;)V
+    invoke-interface {p0, p1}, Lca/t;->a(Lca/n;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

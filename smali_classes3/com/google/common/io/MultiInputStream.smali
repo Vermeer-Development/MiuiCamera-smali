@@ -7,15 +7,15 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/io/ElementTypesAreNonnullByDefault;
 .end annotation
 
 
 # instance fields
 .field private in:Ljava/io/InputStream;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private it:Ljava/util/Iterator;
     .annotation system Ldalvik/annotation/Signature;
@@ -146,7 +146,7 @@
 
     iput-object v1, p0, Lcom/google/common/io/MultiInputStream;->in:Ljava/io/InputStream;
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception v0
@@ -156,7 +156,6 @@
     throw v0
 
     :cond_0
-    :goto_0
     return-void
 .end method
 

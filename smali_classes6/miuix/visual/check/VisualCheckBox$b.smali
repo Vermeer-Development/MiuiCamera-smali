@@ -41,13 +41,13 @@
 
     if-ne p1, p0, :cond_0
 
-    instance-of p1, p2, Llj/b;
+    instance-of p1, p2, Lpj/b;
 
     if-eqz p1, :cond_0
 
     iget-object p0, p0, Lmiuix/visual/check/VisualCheckBox;->c:Ljava/util/ArrayList;
 
-    check-cast p2, Llj/b;
+    check-cast p2, Lpj/b;
 
     invoke-virtual {p0, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -62,7 +62,7 @@
 
     if-ne p1, p0, :cond_0
 
-    instance-of p1, p2, Llj/b;
+    instance-of p1, p2, Lpj/b;
 
     if-eqz p1, :cond_0
 

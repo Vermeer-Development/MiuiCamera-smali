@@ -35,7 +35,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -153,7 +153,7 @@
 
     invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setTextAlign(Landroid/graphics/Paint$Align;)V
 
-    invoke-static {}, Lq6/a;->b()Landroid/graphics/Typeface;
+    invoke-static {}, Ls6/a;->b()Landroid/graphics/Typeface;
 
     move-result-object p0
 
@@ -173,7 +173,7 @@
 
     const/16 p2, 0x1f4
 
-    invoke-static {p1, p0, p2}, Lq6/a;->f(Landroid/graphics/Paint;Ljava/lang/String;I)Z
+    invoke-static {p1, p0, p2}, Ls6/a;->f(Landroid/graphics/Paint;Ljava/lang/String;I)Z
 
     return-void
 .end method
@@ -221,28 +221,28 @@
 
     invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    iget-object v0, p0, Lcom/android/camera/features/mode/street/ui/ViewfinderView;->e:Ljava/util/ArrayList;
+    iget-object p1, p0, Lcom/android/camera/features/mode/street/ui/ViewfinderView;->e:Ljava/util/ArrayList;
 
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v0
 
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    check-cast v0, Landroid/graphics/RectF;
 
-    move-result v1
+    iget-object v1, p0, Lcom/android/camera/features/mode/street/ui/ViewfinderView;->c:Landroid/graphics/Paint;
 
-    if-eqz v1, :cond_0
-
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/graphics/RectF;
-
-    iget-object v2, p0, Lcom/android/camera/features/mode/street/ui/ViewfinderView;->c:Landroid/graphics/Paint;
-
-    invoke-virtual {p1, v1, v2}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+    invoke-virtual {v3, v0, v1}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
 
     goto :goto_0
 

@@ -289,13 +289,12 @@
 
     invoke-virtual {p0, v0, v2, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     invoke-virtual {p0, v0, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     :cond_5
-    :goto_2
     return-void
 .end method
 
@@ -400,11 +399,11 @@
     invoke-virtual {v0, p2}, Landroid/widget/TextView;->setTextColor(I)V
 
     :goto_0
-    new-instance p2, LJ2/e;
+    new-instance p2, LL2/f;
 
     const/4 v1, 0x1
 
-    invoke-direct {p2, v1, p1, p0}, LJ2/e;-><init>(ILjava/lang/String;Ljava/lang/Object;)V
+    invoke-direct {p2, v1, p0, p1}, LL2/f;-><init>(ILjava/lang/Object;Ljava/lang/String;)V
 
     invoke-virtual {v0, p2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 

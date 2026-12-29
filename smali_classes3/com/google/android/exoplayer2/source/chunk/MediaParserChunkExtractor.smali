@@ -52,11 +52,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LA/P2;
+    new-instance v0, LQ1/w;
 
-    const/16 v1, 0xa
+    const/4 v1, 0x6
 
-    invoke-direct {v0, v1}, LA/P2;-><init>(I)V
+    invoke-direct {v0, v1}, LQ1/w;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/source/chunk/MediaParserChunkExtractor;->FACTORY:Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor$Factory;
 

@@ -59,9 +59,7 @@
     invoke-direct {p0, p1, p2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 3
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     iput-object v0, p0, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->textCues:Ljava/util/List;
 
@@ -435,7 +433,7 @@
 .end method
 
 .method private updateWebView()V
-    .locals 31
+    .locals 32
 
     move-object/from16 v0, p0
 
@@ -513,7 +511,9 @@
 
     invoke-virtual {v2, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
+
+    move v6, v5
 
     :goto_0
     iget-object v7, v0, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->textCues:Ljava/util/List;
@@ -564,7 +564,9 @@
 
     const/high16 v15, 0x3f800000    # 1.0f
 
-    const-string v5, "%.2f%%"
+    move/from16 v16, v4
+
+    const-string v4, "%.2f%%"
 
     if-eqz v14, :cond_4
 
@@ -582,7 +584,7 @@
 
     move-result-object v13
 
-    invoke-static {v5, v13}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v13}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v13
 
@@ -608,9 +610,11 @@
     move-result v14
 
     :goto_2
-    move-object/from16 v20, v13
+    move/from16 v17, v10
 
-    const/4 v8, 0x0
+    move-object/from16 v22, v13
+
+    move v10, v5
 
     goto :goto_4
 
@@ -619,11 +623,13 @@
 
     cmpl-float v14, v13, v14
 
-    const-string v8, "%.2fem"
+    move/from16 v17, v10
+
+    const-string v10, "%.2fem"
 
     if-ltz v14, :cond_3
 
-    mul-float/2addr v13, v4
+    mul-float v13, v13, v16
 
     invoke-static {v13}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -633,16 +639,16 @@
 
     move-result-object v13
 
-    invoke-static {v8, v13}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v10, v13}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v13
 
-    move-object/from16 v20, v13
+    move v10, v5
 
-    const/4 v8, 0x0
+    move v14, v10
 
     :goto_3
-    const/4 v14, 0x0
+    move-object/from16 v22, v13
 
     goto :goto_4
 
@@ -651,7 +657,7 @@
 
     sub-float/2addr v13, v15
 
-    mul-float/2addr v13, v4
+    mul-float v13, v13, v16
 
     invoke-static {v13}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -661,49 +667,26 @@
 
     move-result-object v13
 
-    invoke-static {v8, v13}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v10, v13}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v13
 
-    move-object/from16 v20, v13
+    move v14, v5
 
-    const/4 v8, 0x1
+    move v10, v8
 
     goto :goto_3
 
     :cond_4
-    iget v8, v0, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->bottomPaddingFraction:F
+    move/from16 v17, v10
 
-    sub-float/2addr v15, v8
+    iget v10, v0, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->bottomPaddingFraction:F
+
+    sub-float/2addr v15, v10
 
     mul-float/2addr v15, v12
 
     invoke-static {v15}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v8
-
-    filled-new-array {v8}, [Ljava/lang/Object;
-
-    move-result-object v8
-
-    invoke-static {v5, v8}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v13
-
-    const/16 v14, -0x64
-
-    goto :goto_2
-
-    :goto_4
-    iget v13, v7, Lcom/google/android/exoplayer2/text/Cue;->size:F
-
-    cmpl-float v10, v13, v10
-
-    if-eqz v10, :cond_5
-
-    mul-float/2addr v13, v12
-
-    invoke-static {v13}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     move-result-object v10
 
@@ -711,282 +694,306 @@
 
     move-result-object v10
 
-    invoke-static {v5, v10}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v10}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v13
+
+    const/16 v14, -0x64
+
+    move v10, v5
+
+    goto :goto_3
+
+    :goto_4
+    iget v13, v7, Lcom/google/android/exoplayer2/text/Cue;->size:F
+
+    cmpl-float v15, v13, v17
+
+    if-eqz v15, :cond_5
+
+    mul-float/2addr v13, v12
+
+    invoke-static {v13}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v12
+
+    filled-new-array {v12}, [Ljava/lang/Object;
+
+    move-result-object v12
+
+    invoke-static {v4, v12}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v4
 
     :goto_5
-    move-object/from16 v22, v5
+    move-object/from16 v24, v4
 
     goto :goto_6
 
     :cond_5
-    const-string v5, "fit-content"
+    const-string v4, "fit-content"
 
     goto :goto_5
 
     :goto_6
-    iget-object v5, v7, Lcom/google/android/exoplayer2/text/Cue;->textAlignment:Landroid/text/Layout$Alignment;
+    iget-object v4, v7, Lcom/google/android/exoplayer2/text/Cue;->textAlignment:Landroid/text/Layout$Alignment;
 
-    invoke-static {v5}, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->convertAlignmentToCss(Landroid/text/Layout$Alignment;)Ljava/lang/String;
-
-    move-result-object v23
-
-    iget v5, v7, Lcom/google/android/exoplayer2/text/Cue;->verticalType:I
-
-    invoke-static {v5}, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->convertVerticalTypeToCss(I)Ljava/lang/String;
-
-    move-result-object v24
-
-    iget v5, v7, Lcom/google/android/exoplayer2/text/Cue;->textSizeType:I
-
-    iget v10, v7, Lcom/google/android/exoplayer2/text/Cue;->textSize:F
-
-    invoke-direct {v0, v5, v10}, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->convertTextSizeToCss(IF)Ljava/lang/String;
+    invoke-static {v4}, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->convertAlignmentToCss(Landroid/text/Layout$Alignment;)Ljava/lang/String;
 
     move-result-object v25
 
-    iget-boolean v5, v7, Lcom/google/android/exoplayer2/text/Cue;->windowColorSet:Z
+    iget v4, v7, Lcom/google/android/exoplayer2/text/Cue;->verticalType:I
 
-    if-eqz v5, :cond_6
+    invoke-static {v4}, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->convertVerticalTypeToCss(I)Ljava/lang/String;
 
-    iget v5, v7, Lcom/google/android/exoplayer2/text/Cue;->windowColor:I
+    move-result-object v26
+
+    iget v4, v7, Lcom/google/android/exoplayer2/text/Cue;->textSizeType:I
+
+    iget v12, v7, Lcom/google/android/exoplayer2/text/Cue;->textSize:F
+
+    invoke-direct {v0, v4, v12}, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->convertTextSizeToCss(IF)Ljava/lang/String;
+
+    move-result-object v27
+
+    iget-boolean v4, v7, Lcom/google/android/exoplayer2/text/Cue;->windowColorSet:Z
+
+    if-eqz v4, :cond_6
+
+    iget v4, v7, Lcom/google/android/exoplayer2/text/Cue;->windowColor:I
 
     goto :goto_7
 
     :cond_6
-    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->style:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->style:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
 
-    iget v5, v5, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->windowColor:I
+    iget v4, v4, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->windowColor:I
 
     :goto_7
-    invoke-static {v5}, Lcom/google/android/exoplayer2/ui/HtmlUtils;->toCssRgba(I)Ljava/lang/String;
+    invoke-static {v4}, Lcom/google/android/exoplayer2/ui/HtmlUtils;->toCssRgba(I)Ljava/lang/String;
 
-    move-result-object v26
+    move-result-object v28
 
-    iget v5, v7, Lcom/google/android/exoplayer2/text/Cue;->verticalType:I
+    iget v4, v7, Lcom/google/android/exoplayer2/text/Cue;->verticalType:I
 
-    const-string/jumbo v10, "right"
+    const-string v12, "right"
 
-    const/4 v12, 0x2
+    const/4 v13, 0x2
 
-    const-string/jumbo v13, "top"
+    const-string/jumbo v15, "top"
 
-    const-string v15, "left"
+    const-string v17, "left"
 
-    const/4 v4, 0x1
+    if-eq v4, v8, :cond_b
 
-    if-eq v5, v4, :cond_b
+    if-eq v4, v13, :cond_8
 
-    if-eq v5, v12, :cond_8
+    if-eqz v10, :cond_7
 
-    if-eqz v8, :cond_7
-
-    const-string v13, "bottom"
+    const-string v15, "bottom"
 
     :cond_7
-    move-object/from16 v19, v13
+    move-object/from16 v21, v15
 
-    move-object/from16 v17, v15
+    move-object/from16 v19, v17
 
     goto :goto_a
 
     :cond_8
-    if-eqz v8, :cond_9
+    if-eqz v10, :cond_9
 
     goto :goto_9
 
     :cond_9
     :goto_8
-    move-object v10, v15
+    move-object/from16 v12, v17
 
     :cond_a
     :goto_9
-    move-object/from16 v19, v10
+    move-object/from16 v21, v12
 
-    move-object/from16 v17, v13
+    move-object/from16 v19, v15
 
     goto :goto_a
 
     :cond_b
-    if-eqz v8, :cond_a
+    if-eqz v10, :cond_a
 
     goto :goto_8
 
     :goto_a
-    if-eq v5, v12, :cond_d
+    if-eq v4, v13, :cond_d
 
-    const/4 v4, 0x1
+    if-ne v4, v8, :cond_c
 
-    if-ne v5, v4, :cond_c
-
-    goto :goto_b
+    goto :goto_c
 
     :cond_c
     const-string/jumbo v4, "width"
 
-    move-object/from16 v21, v4
+    :goto_b
+    move-object/from16 v23, v4
 
-    goto :goto_c
+    goto :goto_d
 
     :cond_d
-    :goto_b
+    :goto_c
     const-string v4, "height"
 
-    move-object/from16 v21, v4
-
-    move/from16 v30, v14
+    move/from16 v23, v14
 
     move v14, v11
 
-    move/from16 v11, v30
+    move/from16 v11, v23
 
-    :goto_c
+    goto :goto_b
+
+    :goto_d
     iget-object v4, v7, Lcom/google/android/exoplayer2/text/Cue;->text:Ljava/lang/CharSequence;
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v5
+    move-result-object v10
 
-    invoke-virtual {v5}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v10}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v5
+    move-result-object v10
 
-    invoke-virtual {v5}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+    invoke-virtual {v10}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
-    move-result-object v5
+    move-result-object v10
 
-    iget v5, v5, Landroid/util/DisplayMetrics;->density:F
+    iget v10, v10, Landroid/util/DisplayMetrics;->density:F
 
-    invoke-static {v4, v5}, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter;->convert(Ljava/lang/CharSequence;F)Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$HtmlAndCss;
+    invoke-static {v4, v10}, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter;->convert(Ljava/lang/CharSequence;F)Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$HtmlAndCss;
 
     move-result-object v4
 
     invoke-virtual {v2}, Ljava/util/HashMap;->keySet()Ljava/util/Set;
 
-    move-result-object v5
+    move-result-object v10
 
-    invoke-interface {v5}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
-    move-result-object v5
-
-    :goto_d
-    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v8
-
-    if-eqz v8, :cond_10
-
-    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v8
-
-    check-cast v8, Ljava/lang/String;
-
-    invoke-virtual {v2, v8}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v10}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
     move-result-object v10
 
-    check-cast v10, Ljava/lang/String;
+    :goto_e
+    invoke-interface {v10}, Ljava/util/Iterator;->hasNext()Z
 
-    invoke-virtual {v2, v8, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    move-result v12
 
-    move-result-object v10
+    if-eqz v12, :cond_10
 
-    check-cast v10, Ljava/lang/String;
+    invoke-interface {v10}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    if-eqz v10, :cond_f
+    move-result-object v12
 
-    invoke-virtual {v2, v8}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    check-cast v12, Ljava/lang/String;
 
-    move-result-object v8
+    invoke-virtual {v2, v12}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v10, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result-object v13
 
-    move-result v8
+    check-cast v13, Ljava/lang/String;
 
-    if-eqz v8, :cond_e
+    invoke-virtual {v2, v12, v13}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_e
+    move-result-object v13
 
-    :cond_e
-    const/4 v8, 0x0
+    check-cast v13, Ljava/lang/String;
+
+    if-eqz v13, :cond_f
+
+    invoke-virtual {v2, v12}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v12
+
+    invoke-virtual {v13, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v12
+
+    if-eqz v12, :cond_e
 
     goto :goto_f
 
+    :cond_e
+    move v12, v5
+
+    goto :goto_10
+
     :cond_f
-    :goto_e
-    const/4 v8, 0x1
-
     :goto_f
-    invoke-static {v8}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
+    move v12, v8
 
-    goto :goto_d
+    :goto_10
+    invoke-static {v12}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
+
+    goto :goto_e
 
     :cond_10
     invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v16
+    move-result-object v18
 
     invoke-static {v9}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    move-result-object v18
+    move-result-object v20
 
     invoke-static {v11}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v27
+    move-result-object v29
 
     invoke-static {v14}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v28
+    move-result-object v30
 
     invoke-static {v7}, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->getBlockShearTransformFunction(Lcom/google/android/exoplayer2/text/Cue;)Ljava/lang/String;
 
-    move-result-object v29
+    move-result-object v31
 
-    filled-new-array/range {v16 .. v29}, [Ljava/lang/Object;
-
-    move-result-object v5
-
-    const-string v8, "<div style=\'position:absolute;z-index:%s;%s:%.2f%%;%s:%s;%s:%s;text-align:%s;writing-mode:%s;font-size:%s;background-color:%s;transform:translate(%s%%,%s%%)%s;\'>"
-
-    invoke-static {v8, v5}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v5, "<span class=\'%s\'>"
-
-    filled-new-array {v3}, [Ljava/lang/Object;
+    filled-new-array/range {v18 .. v31}, [Ljava/lang/Object;
 
     move-result-object v8
 
-    invoke-static {v5, v8}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    const-string v9, "<div style=\'position:absolute;z-index:%s;%s:%.2f%%;%s:%s;%s:%s;text-align:%s;writing-mode:%s;font-size:%s;background-color:%s;transform:translate(%s%%,%s%%)%s;\'>"
 
-    move-result-object v5
+    invoke-static {v9, v8}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
-    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v8
 
-    iget-object v5, v7, Lcom/google/android/exoplayer2/text/Cue;->multiRowAlignment:Landroid/text/Layout$Alignment;
+    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    if-eqz v5, :cond_11
+    const-string v8, "<span class=\'%s\'>"
 
-    invoke-static {v5}, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->convertAlignmentToCss(Landroid/text/Layout$Alignment;)Ljava/lang/String;
+    filled-new-array {v3}, [Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v9
 
-    filled-new-array {v5}, [Ljava/lang/Object;
+    invoke-static {v8, v9}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v8
 
-    const-string v7, "<span style=\'display:inline-block; text-align:%s;\'>"
+    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v7, v5}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    iget-object v7, v7, Lcom/google/android/exoplayer2/text/Cue;->multiRowAlignment:Landroid/text/Layout$Alignment;
 
-    move-result-object v5
+    if-eqz v7, :cond_11
 
-    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v7}, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->convertAlignmentToCss(Landroid/text/Layout$Alignment;)Ljava/lang/String;
+
+    move-result-object v7
+
+    filled-new-array {v7}, [Ljava/lang/Object;
+
+    move-result-object v7
+
+    const-string v8, "<span style=\'display:inline-block; text-align:%s;\'>"
+
+    invoke-static {v8, v7}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     iget-object v4, v4, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$HtmlAndCss;->html:Ljava/lang/String;
 
@@ -996,21 +1003,21 @@
 
     invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    goto :goto_10
+    goto :goto_11
 
     :cond_11
     iget-object v4, v4, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$HtmlAndCss;->html:Ljava/lang/String;
 
     invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    :goto_10
+    :goto_11
     const-string v4, "</span></div>"
 
     invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     add-int/lit8 v6, v6, 0x1
 
-    const v4, 0x3f99999a    # 1.2f
+    move/from16 v4, v16
 
     goto/16 :goto_0
 
@@ -1033,38 +1040,38 @@
 
     move-result-object v4
 
-    :goto_11
+    :goto_12
     invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v5
+    move-result v6
 
-    if-eqz v5, :cond_13
+    if-eqz v6, :cond_13
 
     invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v6
 
-    check-cast v5, Ljava/lang/String;
-
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string/jumbo v6, "{"
+    check-cast v6, Ljava/lang/String;
 
     invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    const-string/jumbo v7, "{"
 
-    move-result-object v5
+    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    check-cast v5, Ljava/lang/String;
+    invoke-virtual {v2, v6}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v6
 
-    const-string/jumbo v5, "}"
+    check-cast v6, Ljava/lang/String;
 
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    goto :goto_11
+    const-string/jumbo v6, "}"
+
+    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    goto :goto_12
 
     :cond_13
     const-string v2, "</style></head>"
@@ -1075,9 +1082,7 @@
 
     move-result-object v2
 
-    const/4 v3, 0x0
-
-    invoke-virtual {v1, v3, v2}, Ljava/lang/StringBuilder;->insert(ILjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v5, v2}, Ljava/lang/StringBuilder;->insert(ILjava/lang/String;)Ljava/lang/StringBuilder;
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/ui/WebViewSubtitleOutput;->webView:Landroid/webkit/WebView;
 
@@ -1091,9 +1096,7 @@
 
     move-result-object v1
 
-    const/4 v2, 0x1
-
-    invoke-static {v1, v2}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+    invoke-static {v1, v8}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
 
     move-result-object v1
 

@@ -37,7 +37,7 @@
 
     iput-object v0, p0, Landroidx/media/AudioAttributesCompat$Builder;->mBuilderImpl:Landroidx/media/AudioAttributesImpl$Builder;
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
@@ -47,7 +47,6 @@
 
     iput-object v0, p0, Landroidx/media/AudioAttributesCompat$Builder;->mBuilderImpl:Landroidx/media/AudioAttributesImpl$Builder;
 
-    :goto_0
     return-void
 .end method
 
@@ -69,7 +68,7 @@
 
     iput-object v0, p0, Landroidx/media/AudioAttributesCompat$Builder;->mBuilderImpl:Landroidx/media/AudioAttributesImpl$Builder;
 
-    goto :goto_0
+    return-void
 
     .line 8
     :cond_0
@@ -83,7 +82,6 @@
 
     iput-object v0, p0, Landroidx/media/AudioAttributesCompat$Builder;->mBuilderImpl:Landroidx/media/AudioAttributesImpl$Builder;
 
-    :goto_0
     return-void
 .end method
 

@@ -25,7 +25,7 @@
         "Lcom/faceunity/core/media/video/encoder/MediaEncoder$MediaEncoderListener;",
         "Lcom/faceunity/core/media/video/encoder/MediaEncoder;",
         "encoder",
-        "Lkf/A;",
+        "Lnf/x;",
         "onPrepared",
         "(Lcom/faceunity/core/media/video/encoder/MediaEncoder;)V",
         "onStopped",

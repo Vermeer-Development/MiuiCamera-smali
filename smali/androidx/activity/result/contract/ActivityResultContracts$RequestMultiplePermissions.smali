@@ -186,7 +186,7 @@
     .line 3
     new-instance p0, Landroidx/activity/result/contract/ActivityResultContract$SynchronousResult;
 
-    sget-object p1, Llf/w;->a:Llf/w;
+    sget-object p1, Lof/x;->a:Lof/x;
 
     invoke-direct {p0, p1}, Landroidx/activity/result/contract/ActivityResultContract$SynchronousResult;-><init>(Ljava/lang/Object;)V
 
@@ -219,13 +219,13 @@
     :cond_1
     const/4 p0, 0x0
 
-    goto :goto_2
+    return-object p0
 
     .line 6
     :cond_2
     array-length p0, p2
 
-    invoke-static {p0}, Llf/D;->o(I)I
+    invoke-static {p0}, Lof/F;->z(I)I
 
     move-result p0
 
@@ -265,7 +265,6 @@
 
     invoke-direct {p0, p1}, Landroidx/activity/result/contract/ActivityResultContract$SynchronousResult;-><init>(Ljava/lang/Object;)V
 
-    :goto_2
     return-object p0
 .end method
 
@@ -295,18 +294,18 @@
     .end annotation
 
     .line 2
-    sget-object p0, Llf/w;->a:Llf/w;
+    sget-object p0, Lof/x;->a:Lof/x;
 
     const/4 v0, -0x1
 
     if-eq p1, v0, :cond_0
 
-    return-object p0
+    goto :goto_2
 
     :cond_0
     if-nez p2, :cond_1
 
-    return-object p0
+    goto :goto_2
 
     .line 3
     :cond_1
@@ -373,15 +372,15 @@
 
     .line 9
     :cond_4
-    invoke-static {p1}, Llf/k;->E([Ljava/lang/Object;)Ljava/util/ArrayList;
+    invoke-static {p1}, Lof/l;->M([Ljava/lang/Object;)Ljava/util/ArrayList;
 
     move-result-object p1
 
-    invoke-static {p1, p0}, Llf/t;->t0(Ljava/lang/Iterable;Ljava/lang/Iterable;)Ljava/util/ArrayList;
+    invoke-static {p1, p0}, Lof/u;->v0(Ljava/lang/Iterable;Ljava/lang/Iterable;)Ljava/util/ArrayList;
 
     move-result-object p0
 
-    invoke-static {p0}, Llf/E;->w(Ljava/util/List;)Ljava/util/Map;
+    invoke-static {p0}, Lof/G;->I(Ljava/util/List;)Ljava/util/Map;
 
     move-result-object p0
 

@@ -34,13 +34,13 @@
 .method public final run()V
     .locals 2
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/source/rtsp/g;->c:Ljava/util/List;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/rtsp/g;->a:Lcom/google/android/exoplayer2/source/rtsp/RtspMessageChannel$Sender;
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/source/rtsp/g;->a:Lcom/google/android/exoplayer2/source/rtsp/RtspMessageChannel$Sender;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/source/rtsp/g;->b:[B
 
-    iget-object p0, p0, Lcom/google/android/exoplayer2/source/rtsp/g;->b:[B
+    iget-object p0, p0, Lcom/google/android/exoplayer2/source/rtsp/g;->c:Ljava/util/List;
 
-    invoke-static {v1, p0, v0}, Lcom/google/android/exoplayer2/source/rtsp/RtspMessageChannel$Sender;->a(Lcom/google/android/exoplayer2/source/rtsp/RtspMessageChannel$Sender;[BLjava/util/List;)V
+    invoke-static {v0, v1, p0}, Lcom/google/android/exoplayer2/source/rtsp/RtspMessageChannel$Sender;->a(Lcom/google/android/exoplayer2/source/rtsp/RtspMessageChannel$Sender;[BLjava/util/List;)V
 
     return-void
 .end method

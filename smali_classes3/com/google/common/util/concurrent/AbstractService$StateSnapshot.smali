@@ -16,9 +16,6 @@
 
 # instance fields
 .field final failure:Ljava/lang/Throwable;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field final shutdownWhenStartupFinishes:Z
 
@@ -41,10 +38,6 @@
 
 .method public constructor <init>(Lcom/google/common/util/concurrent/Service$State;ZLjava/lang/Throwable;)V
     .locals 4
-    .param p3    # Ljava/lang/Throwable;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V

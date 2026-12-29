@@ -38,7 +38,7 @@
         "byteCount",
         "split",
         "(I)Lokio/Segment;",
-        "Lkf/A;",
+        "Lnf/x;",
         "compact",
         "sink",
         "writeTo",
@@ -170,7 +170,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget v0, p0, Lokio/Segment;->limit:I
@@ -211,6 +211,7 @@
 
     if-le v0, v1, :cond_2
 
+    :goto_1
     return-void
 
     :cond_2
@@ -305,7 +306,7 @@
 
     iput-boolean v0, p0, Lokio/Segment;->shared:Z
 
-    new-instance v0, Lokio/Segment;
+    new-instance v1, Lokio/Segment;
 
     iget-object v2, p0, Lokio/Segment;->data:[B
 
@@ -317,11 +318,9 @@
 
     const/4 v6, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v6}, Lokio/Segment;-><init>([BIIZZ)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public final split(I)Lokio/Segment;
@@ -362,7 +361,7 @@
 
     const/4 v5, 0x0
 
-    invoke-static {v1, v2, v5, v3, v4}, LFg/C;->d([B[BIII)V
+    invoke-static {v1, v2, v5, v3, v4}, LIg/u;->l([B[BIII)V
 
     :goto_0
     iget v1, v0, Lokio/Segment;->pos:I
@@ -396,21 +395,21 @@
 .end method
 
 .method public final unsharedCopy()Lokio/Segment;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lokio/Segment;
+    new-instance v0, Lokio/Segment;
 
-    iget-object v0, p0, Lokio/Segment;->data:[B
+    iget-object v1, p0, Lokio/Segment;->data:[B
 
-    array-length v1, v0
+    array-length v2, v1
 
-    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([BI)[B
+    invoke-static {v1, v2}, Ljava/util/Arrays;->copyOf([BI)[B
 
     move-result-object v1
 
-    const-string v0, "copyOf(...)"
+    const-string v2, "copyOf(...)"
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     iget v2, p0, Lokio/Segment;->pos:I
 
@@ -420,17 +419,15 @@
 
     const/4 v5, 0x1
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lokio/Segment;-><init>([BIIZZ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public final writeTo(Lokio/Segment;I)V
     .locals 5
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -460,7 +457,7 @@
 
     const/4 v2, 0x0
 
-    invoke-static {v1, v1, v2, v3, v0}, LFg/C;->d([B[BIII)V
+    invoke-static {v1, v1, v2, v3, v0}, LIg/u;->l([B[BIII)V
 
     iget v0, p1, Lokio/Segment;->limit:I
 
@@ -500,7 +497,7 @@
 
     add-int v4, v3, p2
 
-    invoke-static {v0, v1, v2, v3, v4}, LFg/C;->d([B[BIII)V
+    invoke-static {v0, v1, v2, v3, v4}, LIg/u;->l([B[BIII)V
 
     iget v0, p1, Lokio/Segment;->limit:I
 

@@ -84,7 +84,7 @@
 .method public constructor <init>(Lokio/Source;Ljava/lang/String;)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -109,7 +109,7 @@
 .method public constructor <init>(Lokio/Source;Ljava/security/MessageDigest;)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -134,7 +134,7 @@
 .method public constructor <init>(Lokio/Source;Ljavax/crypto/Mac;)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -159,7 +159,7 @@
 .method public constructor <init>(Lokio/Source;Lokio/ByteString;Ljava/lang/String;)V
     .locals 2
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -189,7 +189,7 @@
     invoke-virtual {v0, v1}, Ljavax/crypto/Mac;->init(Ljava/security/Key;)V
 
     .line 10
-    sget-object p2, Lkf/A;->a:Lkf/A;
+    sget-object p2, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catch Ljava/security/InvalidKeyException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -345,7 +345,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -37,7 +37,7 @@
 
     const-string v2, "android_asset"
 
-    invoke-static {v0, v1, v2, v1}, Landroidx/appcompat/app/h;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2, v1}, LIg/v0;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 

@@ -3,9 +3,9 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/Y;
+.implements LX3/Y;
 .implements Landroid/view/View$OnClickListener;
-.implements LV3/k1;
+.implements LX3/k1;
 
 
 # direct methods
@@ -19,7 +19,7 @@
 
 
 # virtual methods
-.method public final M7()V
+.method public final L7()V
     .locals 1
 
     const/4 v0, 0x5
@@ -95,15 +95,15 @@
     return v0
 
     :cond_0
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA3/h;
+    new-instance p1, LX1/D;
 
-    const/16 v1, 0x1b
+    const/4 v1, 0x2
 
-    invoke-direct {p1, v1}, LA3/h;-><init>(I)V
+    invoke-direct {p1, v1}, LX1/D;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -137,45 +137,44 @@
 
     if-ne p3, p1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x5
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dialog/ZoomFingerNewbieDialogFragment;->onBackEvent(I)Z
 
-    :goto_0
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
-    const-class v0, LV3/k1;
+    const-class v0, LX3/k1;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
-    const-class v0, LV3/k1;
+    const-class v0, LX3/k1;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method

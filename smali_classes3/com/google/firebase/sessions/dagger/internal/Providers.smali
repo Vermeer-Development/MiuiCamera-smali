@@ -12,14 +12,14 @@
     return-void
 .end method
 
-.method public static asDaggerProvider(Ljf/a;)Lcom/google/firebase/sessions/dagger/internal/Provider;
+.method public static asDaggerProvider(Lmf/a;)Lcom/google/firebase/sessions/dagger/internal/Provider;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Ljf/a<",
+            "Lmf/a<",
             "TT;>;)",
             "Lcom/google/firebase/sessions/dagger/internal/Provider<",
             "TT;>;"
@@ -30,7 +30,7 @@
 
     new-instance v0, Lcom/google/firebase/sessions/dagger/internal/Providers$1;
 
-    invoke-direct {v0, p0}, Lcom/google/firebase/sessions/dagger/internal/Providers$1;-><init>(Ljf/a;)V
+    invoke-direct {v0, p0}, Lcom/google/firebase/sessions/dagger/internal/Providers$1;-><init>(Lmf/a;)V
 
     return-object v0
 .end method

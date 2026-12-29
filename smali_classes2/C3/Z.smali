@@ -3,38 +3,51 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lio/reactivex/functions/Action;
+.implements Ljava/util/function/Function;
 
 
 # instance fields
-.field public final synthetic a:LC3/a0;
+.field public final synthetic a:I
 
 
 # direct methods
-.method public synthetic constructor <init>(LC3/a0;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LC3/Z;->a:LC3/a0;
+    iput p1, p0, LC3/Z;->a:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    iget-object p0, p0, LC3/Z;->a:LC3/a0;
+    check-cast p1, Lcom/android/camera/module/H;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    instance-of v0, p1, Lcom/android/camera/module/TimeFreezeModule;
 
-    sget-object p0, Lga/a$c;->o:Lga/a$c;
+    if-eqz v0, :cond_0
 
-    const/4 v0, 0x0
+    check-cast p1, Lcom/android/camera/module/TimeFreezeModule;
 
-    invoke-virtual {p0, v0}, Lga/a$c;->b(Z)V
+    iget p0, p0, LC3/Z;->a:I
 
-    return-void
+    invoke-virtual {p1, p0}, Lcom/android/camera/module/TimeFreezeModule;->dispatchConfigChange(I)Z
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    return-object p0
 .end method

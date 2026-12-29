@@ -40,7 +40,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget p1, p1, Landroid/os/Message;->what:I
@@ -69,31 +69,32 @@
 
     if-eq p1, p0, :cond_1
 
-    goto :goto_0
+    :goto_0
+    return-void
 
     :cond_1
     invoke-interface {v0}, Lcom/android/camera/ui/m0;->onSnapForceUp()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    iput-boolean v1, p0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
+    iput-boolean v1, p0, Lcom/android/camera/ui/CameraSnapView;->i0:Z
 
     invoke-interface {v0}, Lcom/android/camera/ui/m0;->onSnapCancelOut()V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     invoke-interface {v0}, Lcom/android/camera/ui/m0;->onSnapLongPressCancelIn()V
 
-    goto :goto_0
+    return-void
 
     :cond_4
-    iput-boolean v1, p0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
+    iput-boolean v1, p0, Lcom/android/camera/ui/CameraSnapView;->i0:Z
 
     invoke-interface {v0}, Lcom/android/camera/ui/m0;->onSnapLongPressCancelOut()V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     const p1, 0x7f7fffff    # Float.MAX_VALUE
@@ -108,7 +109,7 @@
 
     check-cast p1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
 
-    iget-object p1, p1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->h0:Lq5/c;
+    iget-object p1, p1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->g0:Ls5/c;
 
     if-eqz p1, :cond_6
 
@@ -123,11 +124,10 @@
 
     invoke-interface {p0}, Lcom/android/camera/ui/m0;->onSnapLongPress()V
 
-    goto :goto_0
+    return-void
 
     :cond_7
     invoke-interface {v0}, Lcom/android/camera/ui/m0;->onSnapClick()V
 
-    :goto_0
     return-void
 .end method

@@ -250,7 +250,9 @@
     return-void
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     new-instance p1, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdl;
 

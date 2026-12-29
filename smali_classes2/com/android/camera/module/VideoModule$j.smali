@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/module/VideoModule$j;
-.super LP/d;
+.super LR/e;
 .source "SourceFile"
 
 

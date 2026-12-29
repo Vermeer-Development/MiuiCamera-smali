@@ -1198,13 +1198,11 @@
     shl-int/lit8 v5, p2, 0x1
 
     .line 6
-    new-instance p2, Lio/reactivex/internal/operators/observable/ObservableCombineLatest;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableCombineLatest;
 
     const/4 v2, 0x0
 
     const/4 v6, 0x0
-
-    move-object v1, p2
 
     move-object v3, p0
 
@@ -1212,7 +1210,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableCombineLatest;-><init>([Lio/reactivex/ObservableSource;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
 
-    invoke-static {p2}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -1319,13 +1317,11 @@
     shl-int/lit8 v5, p2, 0x1
 
     .line 13
-    new-instance p2, Lio/reactivex/internal/operators/observable/ObservableCombineLatest;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableCombineLatest;
 
     const/4 v3, 0x0
 
     const/4 v6, 0x0
-
-    move-object v1, p2
 
     move-object v2, p0
 
@@ -1333,7 +1329,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableCombineLatest;-><init>([Lio/reactivex/ObservableSource;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
 
-    invoke-static {p2}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -1466,13 +1462,11 @@
     shl-int/lit8 v5, p2, 0x1
 
     .line 12
-    new-instance p2, Lio/reactivex/internal/operators/observable/ObservableCombineLatest;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableCombineLatest;
 
     const/4 v2, 0x0
 
     const/4 v6, 0x1
-
-    move-object v1, p2
 
     move-object v3, p0
 
@@ -1480,7 +1474,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableCombineLatest;-><init>([Lio/reactivex/ObservableSource;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
 
-    invoke-static {p2}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -1582,13 +1576,11 @@
     shl-int/lit8 v4, p2, 0x1
 
     .line 7
-    new-instance p2, Lio/reactivex/internal/operators/observable/ObservableCombineLatest;
+    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableCombineLatest;
 
     const/4 v2, 0x0
 
     const/4 v5, 0x1
-
-    move-object v0, p2
 
     move-object v1, p0
 
@@ -1596,7 +1588,7 @@
 
     invoke-direct/range {v0 .. v5}, Lio/reactivex/internal/operators/observable/ObservableCombineLatest;-><init>([Lio/reactivex/ObservableSource;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
 
-    invoke-static {p2}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -2659,9 +2651,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableDoOnEach;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableDoOnEach;
 
     move-object v2, p0
 
@@ -2675,7 +2665,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableDoOnEach;-><init>(Lio/reactivex/ObservableSource;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -3119,14 +3109,14 @@
     return-object p0
 .end method
 
-.method public static fromPublisher(LHj/b;)Lio/reactivex/Observable;
+.method public static fromPublisher(LKj/b;)Lio/reactivex/Observable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Observable<",
             "TT;>;"
@@ -3153,7 +3143,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/observable/ObservableFromPublisher;
 
-    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/observable/ObservableFromPublisher;-><init>(LHj/b;)V
+    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/observable/ObservableFromPublisher;-><init>(LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
@@ -3485,19 +3475,17 @@
     invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 4
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableInterval;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableInterval;
 
-    const-wide/16 v1, 0x0
+    const-wide/16 v2, 0x0
 
-    invoke-static {v1, v2, p0, p1}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v2, v3, p0, p1}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide p0
 
-    invoke-static {v1, v2, p2, p3}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v2, v3, p2, p3}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide v4
-
-    move-object v1, v0
 
     move-wide v2, p0
 
@@ -3507,7 +3495,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/observable/ObservableInterval;-><init>(JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -3539,9 +3527,9 @@
 
     move-result-object v5
 
-    move-wide v0, p0
-
     move-wide v2, p0
+
+    move-wide v0, p0
 
     move-object v4, p2
 
@@ -3573,9 +3561,9 @@
         value = "custom"
     .end annotation
 
-    move-wide v0, p0
-
     move-wide v2, p0
+
+    move-wide v0, p0
 
     move-object v4, p2
 
@@ -3626,13 +3614,13 @@
 
     invoke-static/range {v0 .. v9}, Lio/reactivex/Observable;->intervalRange(JJJJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public static intervalRange(JJJJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
-    .locals 16
+    .locals 15
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(JJJJ",
@@ -3687,15 +3675,15 @@
 
     sub-long/2addr v0, v6
 
-    add-long v6, v0, p0
+    add-long/2addr v0, p0
 
-    cmp-long v0, p0, v4
+    cmp-long v6, p0, v4
 
-    if-lez v0, :cond_2
+    if-lez v6, :cond_2
 
-    cmp-long v0, v6, v4
+    cmp-long v6, v0, v4
 
-    if-ltz v0, :cond_1
+    if-ltz v6, :cond_1
 
     goto :goto_0
 
@@ -3712,45 +3700,43 @@
     .line 4
     :cond_2
     :goto_0
-    const-string v0, "unit is null"
+    const-string v6, "unit is null"
 
-    invoke-static {v9, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v9, v6}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 5
-    const-string v0, "scheduler is null"
+    const-string v6, "scheduler is null"
 
-    invoke-static {v10, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v10, v6}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-wide v6, v0
 
     .line 6
-    new-instance v11, Lio/reactivex/internal/operators/observable/ObservableIntervalRange;
+    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableIntervalRange;
 
     invoke-static {v4, v5, v2, v3}, Ljava/lang/Math;->max(JJ)J
 
-    move-result-wide v12
+    move-result-wide v1
 
-    move-wide/from16 v0, p6
+    move-wide/from16 v11, p6
 
-    invoke-static {v4, v5, v0, v1}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v4, v5, v11, v12}, Ljava/lang/Math;->max(JJ)J
 
-    move-result-wide v14
+    move-result-wide v3
 
-    move-object v0, v11
+    move-wide v13, v6
 
-    move-wide/from16 v1, p0
+    move-wide v7, v3
 
-    move-wide v3, v6
+    move-wide v3, v13
 
-    move-wide v5, v12
+    move-wide v5, v1
 
-    move-wide v7, v14
-
-    move-object/from16 v9, p8
-
-    move-object/from16 v10, p9
+    move-wide v1, p0
 
     invoke-direct/range {v0 .. v10}, Lio/reactivex/internal/operators/observable/ObservableIntervalRange;-><init>(JJJJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)V
 
-    invoke-static {v11}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object v0
 
@@ -3763,7 +3749,7 @@
     const-string v3, "count >= 0 required but it was "
 
     .line 8
-    invoke-static {v0, v1, v3}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v3}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -4417,7 +4403,7 @@
     invoke-static {p0, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableFlatMap;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableFlatMap;
 
     invoke-static {}, Lio/reactivex/internal/functions/Functions;->identity()Lio/reactivex/functions/Function;
 
@@ -4431,13 +4417,11 @@
 
     const/4 v4, 0x0
 
-    move-object v1, v0
-
     move-object v2, p0
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableFlatMap;-><init>(Lio/reactivex/ObservableSource;Lio/reactivex/functions/Function;ZII)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -4478,7 +4462,7 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 8
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableFlatMap;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableFlatMap;
 
     invoke-static {}, Lio/reactivex/internal/functions/Functions;->identity()Lio/reactivex/functions/Function;
 
@@ -4490,15 +4474,13 @@
 
     move-result v6
 
-    move-object v1, v0
-
     move-object v2, p0
 
     move v5, p1
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableFlatMap;-><init>(Lio/reactivex/ObservableSource;Lio/reactivex/functions/Function;ZII)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -5027,7 +5009,7 @@
     invoke-static {p0, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableFlatMap;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableFlatMap;
 
     invoke-static {}, Lio/reactivex/internal/functions/Functions;->identity()Lio/reactivex/functions/Function;
 
@@ -5041,13 +5023,11 @@
 
     const/4 v4, 0x1
 
-    move-object v1, v0
-
     move-object v2, p0
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableFlatMap;-><init>(Lio/reactivex/ObservableSource;Lio/reactivex/functions/Function;ZII)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -5088,7 +5068,7 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 8
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableFlatMap;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableFlatMap;
 
     invoke-static {}, Lio/reactivex/internal/functions/Functions;->identity()Lio/reactivex/functions/Function;
 
@@ -5100,15 +5080,13 @@
 
     move-result v6
 
-    move-object v1, v0
-
     move-object v2, p0
 
     move v5, p1
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableFlatMap;-><init>(Lio/reactivex/ObservableSource;Lio/reactivex/functions/Function;ZII)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -5564,7 +5542,7 @@
 
     const-string v0, "count >= 0 required but it was "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -5663,7 +5641,7 @@
 
     const-string p1, "count >= 0 required but it was "
 
-    invoke-static {p2, p3, p1}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p1}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -6042,9 +6020,7 @@
     invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 3
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableTimeoutTimed;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableTimeoutTimed;
 
     move-object v2, p0
 
@@ -6052,13 +6028,13 @@
 
     move-object v5, p3
 
-    move-object v6, p5
-
     move-object v7, p4
+
+    move-object v6, p5
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/observable/ObservableTimeoutTimed;-><init>(Lio/reactivex/Observable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Lio/reactivex/ObservableSource;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -7511,7 +7487,7 @@
     invoke-static {p0, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 3
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableZip;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableZip;
 
     invoke-static {}, Lio/reactivex/Observable;->bufferSize()I
 
@@ -7521,15 +7497,13 @@
 
     const/4 v2, 0x0
 
-    move-object v1, v0
-
     move-object v3, p0
 
     move-object v4, p1
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableZip;-><init>([Lio/reactivex/ObservableSource;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -7582,23 +7556,21 @@
 
     invoke-static {p2, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableZip;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableZip;
 
     const/4 v3, 0x0
 
-    move-object v1, v0
-
-    move-object v2, p3
-
     move-object v4, p0
-
-    move v5, p2
 
     move v6, p1
 
+    move v5, p2
+
+    move-object v2, p3
+
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableZip;-><init>([Lio/reactivex/ObservableSource;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -7646,23 +7618,21 @@
 
     invoke-static {p3, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableZip;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableZip;
 
     const/4 v2, 0x0
-
-    move-object v1, v0
 
     move-object v3, p0
 
     move-object v4, p1
 
-    move v5, p3
-
     move v6, p2
+
+    move v5, p3
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableZip;-><init>([Lio/reactivex/ObservableSource;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -7892,7 +7862,7 @@
 
     if-eqz p0, :cond_0
 
-    move-object p1, p0
+    return-object p0
 
     :cond_0
     return-object p1
@@ -8087,7 +8057,7 @@
 
     if-eqz p0, :cond_0
 
-    move-object p1, p0
+    return-object p0
 
     :cond_0
     return-object p1
@@ -8602,13 +8572,11 @@
     invoke-static {v9, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 13
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableBufferTimed;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableBufferTimed;
 
     const v10, 0x7fffffff
 
     const/4 v11, 0x0
-
-    move-object v1, v0
 
     move-object v2, p0
 
@@ -8618,11 +8586,11 @@
 
     invoke-direct/range {v1 .. v11}, Lio/reactivex/internal/operators/observable/ObservableBufferTimed;-><init>(Lio/reactivex/ObservableSource;JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Ljava/util/concurrent/Callable;IZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public final buffer(JLjava/util/concurrent/TimeUnit;)Lio/reactivex/Observable;
@@ -8822,8 +8790,6 @@
     .line 17
     const-string v0, "unit is null"
 
-    move-object v7, p3
-
     invoke-static {p3, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 18
@@ -8848,25 +8814,25 @@
     invoke-static {v10, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 21
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableBufferTimed;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableBufferTimed;
 
-    move-object v1, v0
+    move-wide v5, p1
 
     move-object v2, p0
 
     move-wide v3, p1
 
-    move-wide v5, p1
+    move-object v7, p3
 
     move/from16 v11, p7
 
     invoke-direct/range {v1 .. v11}, Lio/reactivex/internal/operators/observable/ObservableBufferTimed;-><init>(Lio/reactivex/ObservableSource;JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Ljava/util/concurrent/Callable;IZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public final buffer(Lio/reactivex/ObservableSource;)Lio/reactivex/Observable;
@@ -9880,11 +9846,9 @@
     invoke-static {p3, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableConcatMapEager;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableConcatMapEager;
 
     sget-object v4, Lio/reactivex/internal/util/ErrorMode;->IMMEDIATE:Lio/reactivex/internal/util/ErrorMode;
-
-    move-object v1, v0
 
     move-object v2, p0
 
@@ -9896,7 +9860,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableConcatMapEager;-><init>(Lio/reactivex/ObservableSource;Lio/reactivex/functions/Function;Lio/reactivex/internal/util/ErrorMode;II)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -9942,13 +9906,21 @@
     invoke-static {p3, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableConcatMapEager;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableConcatMapEager;
 
     if-eqz p4, :cond_0
 
     sget-object p4, Lio/reactivex/internal/util/ErrorMode;->END:Lio/reactivex/internal/util/ErrorMode;
 
     :goto_0
+    move-object v2, p0
+
+    move-object v3, p1
+
+    move v5, p2
+
+    move v6, p3
+
     move-object v4, p4
 
     goto :goto_1
@@ -9959,19 +9931,9 @@
     goto :goto_0
 
     :goto_1
-    move-object v1, v0
-
-    move-object v2, p0
-
-    move-object v3, p1
-
-    move v5, p2
-
-    move v6, p3
-
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableConcatMapEager;-><init>(Lio/reactivex/ObservableSource;Lio/reactivex/functions/Function;Lio/reactivex/internal/util/ErrorMode;II)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -10784,9 +10746,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 6
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableDebounceTimed;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableDebounceTimed;
 
     move-object v2, p0
 
@@ -10798,7 +10758,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableDebounceTimed;-><init>(Lio/reactivex/ObservableSource;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -10985,9 +10945,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 8
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableDelay;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableDelay;
 
     move-object v2, p0
 
@@ -11001,7 +10959,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/observable/ObservableDelay;-><init>(Lio/reactivex/ObservableSource;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Z)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -12025,7 +11983,7 @@
     const-string v0, "index >= 0 required but it was "
 
     .line 3
-    invoke-static {p1, p2, v0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -12081,7 +12039,7 @@
     const-string p3, "index >= 0 required but it was "
 
     .line 12
-    invoke-static {p1, p2, p3}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p3}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -12131,7 +12089,7 @@
 
     const-string v0, "index >= 0 required but it was "
 
-    invoke-static {p1, p2, v0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -12759,7 +12717,7 @@
 .end method
 
 .method public final flatMap(Lio/reactivex/functions/Function;ZII)Lio/reactivex/Observable;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
@@ -12827,9 +12785,7 @@
 
     .line 11
     :cond_1
-    new-instance v6, Lio/reactivex/internal/operators/observable/ObservableFlatMap;
-
-    move-object v0, v6
+    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableFlatMap;
 
     move-object v1, p0
 
@@ -12843,7 +12799,7 @@
 
     invoke-direct/range {v0 .. v5}, Lio/reactivex/internal/operators/observable/ObservableFlatMap;-><init>(Lio/reactivex/ObservableSource;Lio/reactivex/functions/Function;ZII)V
 
-    invoke-static {v6}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -13463,9 +13419,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 8
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableGroupBy;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableGroupBy;
 
     move-object v2, p0
 
@@ -13473,13 +13427,13 @@
 
     move-object v4, p2
 
-    move v5, p4
-
     move v6, p3
+
+    move v5, p4
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableGroupBy;-><init>(Lio/reactivex/ObservableSource;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;IZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -13581,9 +13535,7 @@
 
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableGroupJoin;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableGroupJoin;
 
     move-object v2, p0
 
@@ -13597,7 +13549,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableGroupJoin;-><init>(Lio/reactivex/ObservableSource;Lio/reactivex/ObservableSource;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;Lio/reactivex/functions/BiFunction;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -13736,9 +13688,7 @@
 
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableJoin;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableJoin;
 
     move-object v2, p0
 
@@ -13752,7 +13702,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableJoin;-><init>(Lio/reactivex/ObservableSource;Lio/reactivex/ObservableSource;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;Lio/reactivex/functions/BiFunction;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -14727,7 +14677,7 @@
     const-string v0, "times >= 0 required but it was "
 
     .line 5
-    invoke-static {p1, p2, v0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -14949,7 +14899,7 @@
 .end method
 
 .method public final replay(Lio/reactivex/functions/Function;IJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
-    .locals 6
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
@@ -14996,18 +14946,18 @@
 
     invoke-static {p6, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    move-object v0, p0
+    move-object v1, p0
 
-    move v1, p2
+    move v2, p2
 
-    move-wide v2, p3
+    move-wide v3, p3
 
-    move-object v4, p5
+    move-object v5, p5
 
-    move-object v5, p6
+    move-object v6, p6
 
     .line 12
-    invoke-static/range {v0 .. v5}, Lio/reactivex/internal/operators/observable/ObservableInternalHelper;->replayCallable(Lio/reactivex/Observable;IJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)Ljava/util/concurrent/Callable;
+    invoke-static/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableInternalHelper;->replayCallable(Lio/reactivex/Observable;IJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)Ljava/util/concurrent/Callable;
 
     move-result-object p0
 
@@ -15331,7 +15281,7 @@
 .end method
 
 .method public final replay(IJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)Lio/reactivex/observables/ConnectableObservable;
-    .locals 6
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(IJ",
@@ -15365,18 +15315,18 @@
 
     invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    move-object v0, p0
+    move-object v1, p5
 
-    move-wide v1, p2
+    move p5, p1
 
-    move-object v3, p4
+    move-wide p1, p2
 
-    move-object v4, p5
+    move-object p3, p4
 
-    move v5, p1
+    move-object p4, v1
 
     .line 36
-    invoke-static/range {v0 .. v5}, Lio/reactivex/internal/operators/observable/ObservableReplay;->create(Lio/reactivex/ObservableSource;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;I)Lio/reactivex/observables/ConnectableObservable;
+    invoke-static/range {p0 .. p5}, Lio/reactivex/internal/operators/observable/ObservableReplay;->create(Lio/reactivex/ObservableSource;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;I)Lio/reactivex/observables/ConnectableObservable;
 
     move-result-object p0
 
@@ -15634,7 +15584,7 @@
     const-string p3, "times >= 0 required but it was "
 
     .line 8
-    invoke-static {p1, p2, p3}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p3}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -15814,7 +15764,7 @@
 
     invoke-virtual {p0, p1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/Observer;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Lio/reactivex/observers/SafeObserver;
@@ -15823,7 +15773,6 @@
 
     invoke-virtual {p0, v0}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/Observer;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -15889,11 +15838,9 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableSampleTimed;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableSampleTimed;
 
     const/4 v7, 0x0
-
-    move-object v1, v0
 
     move-object v2, p0
 
@@ -15905,7 +15852,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/observable/ObservableSampleTimed;-><init>(Lio/reactivex/ObservableSource;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Z)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -15943,9 +15890,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 8
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableSampleTimed;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableSampleTimed;
 
     move-object v2, p0
 
@@ -15959,7 +15904,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/observable/ObservableSampleTimed;-><init>(Lio/reactivex/ObservableSource;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Z)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -16498,7 +16443,7 @@
     const-string v0, "count >= 0 required but it was "
 
     .line 4
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -16673,9 +16618,7 @@
     shl-int/lit8 v7, p6, 0x1
 
     .line 17
-    new-instance p6, Lio/reactivex/internal/operators/observable/ObservableSkipLastTimed;
-
-    move-object v1, p6
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableSkipLastTimed;
 
     move-object v2, p0
 
@@ -16689,7 +16632,7 @@
 
     invoke-direct/range {v1 .. v8}, Lio/reactivex/internal/operators/observable/ObservableSkipLastTimed;-><init>(Lio/reactivex/ObservableSource;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;IZ)V
 
-    invoke-static {p6}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -17327,15 +17270,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     .line 15
-    :goto_0
     invoke-static {p0}, Lio/reactivex/exceptions/Exceptions;->throwIfFatal(Ljava/lang/Throwable;)V
 
     .line 16
@@ -17354,8 +17289,10 @@
     .line 19
     throw p1
 
+    :catch_0
+    move-exception p0
+
     .line 20
-    :goto_1
     throw p0
 .end method
 
@@ -17988,7 +17925,7 @@
     const-string v0, "count >= 0 required but it was "
 
     .line 3
-    invoke-static {p1, p2, v0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -18128,7 +18065,7 @@
     const-string v0, "count >= 0 required but it was "
 
     .line 5
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -18228,7 +18165,7 @@
 .end method
 
 .method public final takeLast(JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;ZI)Lio/reactivex/Observable;
-    .locals 11
+    .locals 10
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(JJ",
@@ -18247,14 +18184,10 @@
         value = "custom"
     .end annotation
 
-    move-wide v2, p1
-
     .line 13
     const-string v0, "unit is null"
 
-    move-object/from16 v6, p5
-
-    invoke-static {v6, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 14
     const-string v0, "scheduler is null"
@@ -18272,14 +18205,12 @@
 
     const-wide/16 v0, 0x0
 
-    cmp-long v0, v2, v0
+    cmp-long v0, p1, v0
 
     if-ltz v0, :cond_0
 
     .line 16
-    new-instance v10, Lio/reactivex/internal/operators/observable/ObservableTakeLastTimed;
-
-    move-object v0, v10
+    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableTakeLastTimed;
 
     move-object v1, p0
 
@@ -18287,17 +18218,13 @@
 
     move-wide v4, p3
 
-    move-object/from16 v6, p5
-
-    move-object/from16 v7, p6
-
-    move/from16 v8, p8
+    move-object v6, p5
 
     move/from16 v9, p7
 
     invoke-direct/range {v0 .. v9}, Lio/reactivex/internal/operators/observable/ObservableTakeLastTimed;-><init>(Lio/reactivex/ObservableSource;JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;IZ)V
 
-    invoke-static {v10}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object v0
 
@@ -18310,7 +18237,7 @@
     const-string v1, "count >= 0 required but it was "
 
     .line 18
-    invoke-static {p1, p2, v1}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v1}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -18764,9 +18691,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 4
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableThrottleFirstTimed;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableThrottleFirstTimed;
 
     move-object v2, p0
 
@@ -18778,7 +18703,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/observable/ObservableThrottleFirstTimed;-><init>(Lio/reactivex/ObservableSource;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -18948,9 +18873,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 6
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableThrottleLatest;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableThrottleLatest;
 
     move-object v2, p0
 
@@ -18964,7 +18887,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/observable/ObservableThrottleLatest;-><init>(Lio/reactivex/Observable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Z)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -19325,7 +19248,7 @@
 .end method
 
 .method public final timeout(JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Lio/reactivex/ObservableSource;)Lio/reactivex/Observable;
-    .locals 6
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
@@ -19350,18 +19273,14 @@
 
     invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    move-object v0, p0
+    move-object v1, p5
 
-    move-wide v1, p1
+    move-object p5, p4
 
-    move-object v3, p3
-
-    move-object v4, p5
-
-    move-object v5, p4
+    move-object p4, v1
 
     .line 8
-    invoke-direct/range {v0 .. v5}, Lio/reactivex/Observable;->timeout0(JLjava/util/concurrent/TimeUnit;Lio/reactivex/ObservableSource;Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
+    invoke-direct/range {p0 .. p5}, Lio/reactivex/Observable;->timeout0(JLjava/util/concurrent/TimeUnit;Lio/reactivex/ObservableSource;Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -20493,11 +20412,11 @@
 
     move-result v5
 
+    move-wide v3, p1
+
     move-object v0, p0
 
     move-wide v1, p1
-
-    move-wide v3, p1
 
     invoke-virtual/range {v0 .. v5}, Lio/reactivex/Observable;->window(JJI)Lio/reactivex/Observable;
 
@@ -20576,9 +20495,7 @@
     invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 6
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableWindow;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableWindow;
 
     move-object v2, p0
 
@@ -20590,7 +20507,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/observable/ObservableWindow;-><init>(Lio/reactivex/ObservableSource;JJI)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -20708,8 +20625,6 @@
     .line 9
     const-string v0, "timespan"
 
-    move-wide v3, p1
-
     invoke-static {p1, p2, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(JLjava/lang/String;)J
 
     .line 10
@@ -20741,23 +20656,23 @@
     invoke-static {v7, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 14
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableWindowTimed;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableWindowTimed;
 
     const-wide v9, 0x7fffffffffffffffL
 
     const/4 v12, 0x0
 
-    move-object v1, v0
-
     move-object v2, p0
+
+    move-wide v3, p1
 
     invoke-direct/range {v1 .. v12}, Lio/reactivex/internal/operators/observable/ObservableWindowTimed;-><init>(Lio/reactivex/ObservableSource;JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;JIZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public final window(JLjava/util/concurrent/TimeUnit;)Lio/reactivex/Observable;
@@ -21008,9 +20923,9 @@
 
     invoke-virtual/range {v0 .. v8}, Lio/reactivex/Observable;->window(JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;JZI)Lio/reactivex/Observable;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public final window(JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;JZI)Lio/reactivex/Observable;
@@ -21063,25 +20978,23 @@
     invoke-static {v9, v10, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(JLjava/lang/String;)J
 
     .line 25
-    new-instance v0, Lio/reactivex/internal/operators/observable/ObservableWindowTimed;
+    new-instance v1, Lio/reactivex/internal/operators/observable/ObservableWindowTimed;
 
-    move-object v1, v0
+    move-wide v5, p1
 
     move-object v2, p0
 
     move-wide v3, p1
 
-    move-wide v5, p1
-
     move/from16 v12, p7
 
     invoke-direct/range {v1 .. v12}, Lio/reactivex/internal/operators/observable/ObservableWindowTimed;-><init>(Lio/reactivex/ObservableSource;JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;JIZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public final window(Lio/reactivex/ObservableSource;)Lio/reactivex/Observable;

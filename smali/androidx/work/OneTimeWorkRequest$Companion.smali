@@ -121,7 +121,7 @@
 
     const/16 v0, 0xa
 
-    invoke-static {p1, v0}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {p1, v0}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v0
 

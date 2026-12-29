@@ -37,12 +37,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -73,13 +72,10 @@
 
     if-ne v0, p0, :cond_0
 
-    goto :goto_0
+    return v2
 
     :cond_0
-    move v2, v3
-
-    :goto_0
-    return v2
+    return v3
 .end method
 
 .method private static checkAndReadFirstSampleNumber(Lcom/google/android/exoplayer2/util/ParsableByteArray;Lcom/google/android/exoplayer2/extractor/FlacStreamMetadata;ZLcom/google/android/exoplayer2/extractor/FlacFrameReader$SampleNumberHolder;)Z
@@ -123,11 +119,11 @@
 
     move-object/from16 v1, p1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
 
     move-result v2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt()J
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt()J
 
     move-result-wide v3
 
@@ -254,7 +250,7 @@
 
     if-eqz v0, :cond_3
 
-    move v8, v6
+    return v6
 
     :cond_3
     return v8
@@ -282,13 +278,10 @@
 
     if-ne p2, p0, :cond_1
 
-    goto :goto_0
+    return v1
 
     :cond_1
-    move v1, v3
-
-    :goto_0
-    return v1
+    return v3
 
     :cond_2
     const/16 p1, 0xc
@@ -303,18 +296,15 @@
 
     if-ne p0, v0, :cond_3
 
-    goto :goto_1
+    return v1
 
     :cond_3
-    move v1, v3
-
-    :goto_1
-    return v1
+    return v3
 
     :cond_4
     const/16 p1, 0xe
 
-    if-gt p2, p1, :cond_7
+    if-gt p2, p1, :cond_6
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
 
@@ -327,15 +317,9 @@
     :cond_5
     if-ne p0, v0, :cond_6
 
-    goto :goto_2
-
-    :cond_6
-    move v1, v3
-
-    :goto_2
     return v1
 
-    :cond_7
+    :cond_6
     return v3
 .end method
 
@@ -353,13 +337,12 @@
 
     if-ne p0, p1, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private static checkChannelAssignment(ILcom/google/android/exoplayer2/extractor/FlacStreamMetadata;)Z
@@ -379,7 +362,7 @@
 
     if-ne p0, p1, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -395,7 +378,7 @@
 
     if-ne p0, p1, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1

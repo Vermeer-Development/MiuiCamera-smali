@@ -16,7 +16,7 @@
 .method public abstract d(I)V
 .end method
 
-.method public abstract e(Lcom/android/camera/ui/c$e;)V
+.method public abstract e(Lcom/android/camera/ui/b$e;)V
 .end method
 
 .method public abstract f()Lcom/android/camera/ui/ZoomViewMM;
@@ -25,10 +25,10 @@
 .method public abstract g(Z)V
 .end method
 
-.method public abstract h(Lcom/android/camera/ui/c$b;)V
+.method public abstract h(Lcom/android/camera/ui/b$b;)V
 .end method
 
-.method public abstract i()Lcom/android/camera/ui/c$a;
+.method public abstract i()Lcom/android/camera/ui/b$a;
 .end method
 
 .method public abstract setContentDescription(Ljava/lang/CharSequence;)V

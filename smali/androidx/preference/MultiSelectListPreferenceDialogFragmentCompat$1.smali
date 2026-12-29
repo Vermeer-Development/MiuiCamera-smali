@@ -61,7 +61,7 @@
 
     iput-boolean p1, p0, Landroidx/preference/MultiSelectListPreferenceDialogFragmentCompat;->mPreferenceChanged:Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/preference/MultiSelectListPreferenceDialogFragmentCompat$1;->this$0:Landroidx/preference/MultiSelectListPreferenceDialogFragmentCompat;
@@ -86,6 +86,5 @@
 
     iput-boolean p1, p0, Landroidx/preference/MultiSelectListPreferenceDialogFragmentCompat;->mPreferenceChanged:Z
 
-    :goto_0
     return-void
 .end method

@@ -212,7 +212,7 @@
 
     const/4 v1, 0x0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     check-cast p0, Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView;
 
@@ -220,15 +220,23 @@
 
     sget-object v0, Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView$a;->b:Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView$a;
 
-    if-eq p0, v0, :cond_0
+    if-eq p0, v0, :cond_1
 
     sget-object v0, Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView$a;->c:Lmiuix/appcompat/internal/view/menu/action/PhoneActionMenuView$a;
 
-    if-ne p0, v0, :cond_1
+    if-ne p0, v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    const/4 v1, 0x1
+    return v1
 
     :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_2
     return v1
 .end method

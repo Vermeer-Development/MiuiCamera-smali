@@ -21,7 +21,7 @@
         "()V",
         "Lcom/faceunity/core/entity/FUBundleData;",
         "bundleData",
-        "Lkf/A;",
+        "Lnf/x;",
         "loadControllerBundle",
         "(Lcom/faceunity/core/entity/FUBundleData;)V",
         "",
@@ -53,21 +53,21 @@
         "Lkotlin/Function0;",
         "unit",
         "doActionAdapter",
-        "(ZLzf/a;)V",
+        "(ZLCf/a;)V",
         "doActionBackgroundGL",
         "",
         "Lkotlin/Function1;",
         "doSceneActionAdapter",
-        "(JZLzf/l;)V",
+        "(JZLCf/l;)V",
         "doSceneActionGL",
-        "(JLzf/l;)V",
+        "(JLCf/l;)V",
         "doSceneActionBackgroundGL",
         "avatarId",
         "doAvatarActionGL",
         "doAvatarActionBackgroundGL",
         "doAvatarActionAdapter",
         "doBackgroundAction",
-        "(Lzf/a;)V",
+        "(LCf/a;)V",
         "doGLThreadAction",
         "Lcom/faceunity/core/avatar/entity/FUACompareData;",
         "compareData",
@@ -111,7 +111,7 @@
         "bundleList",
         "(ILjava/util/ArrayList;)V",
         "doSceneActionBackground",
-        "(JLzf/a;)V",
+        "(JLCf/a;)V",
         "doAvatarActionBackground",
         "dataTime",
         "doCompareDataGL",
@@ -153,7 +153,7 @@
         "releaseControllerSource",
         "Lcom/faceunity/core/schedule/FUThreadSchedule;",
         "mFUAvatarThreadSchedule$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMFUAvatarThreadSchedule",
         "()Lcom/faceunity/core/schedule/FUThreadSchedule;",
         "mFUAvatarThreadSchedule",
@@ -285,7 +285,7 @@
     .end annotation
 .end field
 
-.field private final mBundleManager$delegate:Lkf/f;
+.field private final mBundleManager$delegate:Lnf/e;
 
 .field private volatile mControllerBundleHandle:I
 
@@ -300,9 +300,9 @@
     .end annotation
 .end field
 
-.field private final mFUAvatarDataConverter$delegate:Lkf/f;
+.field private final mFUAvatarDataConverter$delegate:Lnf/e;
 
-.field private final mFUAvatarThreadSchedule$delegate:Lkf/f;
+.field private final mFUAvatarThreadSchedule$delegate:Lnf/e;
 
 .field private final mHandleReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
     .annotation system Ldalvik/annotation/Signature;
@@ -363,27 +363,27 @@
 
     sget-object v0, Lcom/faceunity/core/avatar/control/BaseAvatarController$mFUAvatarThreadSchedule$2;->INSTANCE:Lcom/faceunity/core/avatar/control/BaseAvatarController$mFUAvatarThreadSchedule$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mFUAvatarThreadSchedule$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mFUAvatarThreadSchedule$delegate:Lnf/e;
 
     sget-object v0, Lcom/faceunity/core/avatar/control/BaseAvatarController$mFUAvatarDataConverter$2;->INSTANCE:Lcom/faceunity/core/avatar/control/BaseAvatarController$mFUAvatarDataConverter$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mFUAvatarDataConverter$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mFUAvatarDataConverter$delegate:Lnf/e;
 
     sget-object v0, Lcom/faceunity/core/avatar/control/BaseAvatarController$mBundleManager$2;->INSTANCE:Lcom/faceunity/core/avatar/control/BaseAvatarController$mBundleManager$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mBundleManager$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mBundleManager$delegate:Lnf/e;
 
     const/4 v0, -0x1
 
@@ -820,7 +820,7 @@
     .line 12
     sget-object p2, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
-    invoke-static {v0}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v0}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v0
 
@@ -1213,9 +1213,9 @@
 
     move-result-object v1
 
-    check-cast v1, Lzf/a;
+    check-cast v1, LCf/a;
 
-    invoke-interface {v1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v1}, LCf/a;->invoke()Ljava/lang/Object;
 
     goto :goto_0
 
@@ -1306,9 +1306,9 @@
 
     move-result-object v1
 
-    check-cast v1, Lzf/a;
+    check-cast v1, LCf/a;
 
-    invoke-interface {v1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v1}, LCf/a;->invoke()Ljava/lang/Object;
 
     goto :goto_0
 
@@ -1722,7 +1722,7 @@
 
     sget-object p2, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
-    invoke-static {v0}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v0}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v0
 
@@ -1733,13 +1733,12 @@
 
     move-result-object p2
 
-    :cond_3
     :goto_1
     invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
 
     move-result p3
 
-    if-eqz p3, :cond_8
+    if-eqz p3, :cond_9
 
     invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -1751,13 +1750,13 @@
 
     move-result v0
 
-    if-nez v0, :cond_3
+    if-nez v0, :cond_7
 
     invoke-virtual {p3}, Lcom/faceunity/core/entity/FUAnimationBundleData;->isHeadNode()Z
 
     move-result v0
 
-    if-nez v0, :cond_3
+    if-nez v0, :cond_7
 
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
 
@@ -1769,17 +1768,17 @@
 
     invoke-virtual {v0, v1}, Lcom/faceunity/core/bundle/FUBundleManager;->getBundleHandle(Ljava/lang/String;)I
 
-    move-result v0
+    move-result v4
 
-    if-lez v0, :cond_3
+    if-lez v4, :cond_7
 
     invoke-virtual {p3}, Lcom/faceunity/core/entity/FUAnimationBundleData;->getInternalLerp()Ljava/lang/Boolean;
 
-    move-result-object v1
+    move-result-object v0
 
-    if-eqz v1, :cond_4
+    if-eqz v0, :cond_3
 
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result v7
 
@@ -1793,18 +1792,21 @@
 
     move v3, p1
 
-    move v4, v0
-
     invoke-virtual/range {v2 .. v7}, Lcom/faceunity/core/support/FUSDKController;->setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;Z)I
 
-    :cond_4
+    goto :goto_2
+
+    :cond_3
+    move v3, p1
+
+    :goto_2
     invoke-virtual {p3}, Lcom/faceunity/core/entity/FUAnimationBundleData;->isSupportRandom()Z
 
-    move-result v1
+    move-result p1
 
-    if-eqz v1, :cond_5
+    if-eqz p1, :cond_4
 
-    sget-object v1, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object v2, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     invoke-virtual {p3}, Lcom/faceunity/core/entity/FUAnimationBundleData;->getNodeName()Ljava/lang/String;
 
@@ -1815,12 +1817,6 @@
     invoke-virtual {p3}, Lcom/faceunity/core/entity/FUAnimationBundleData;->getProbability()I
 
     move-result v7
-
-    move-object v2, v1
-
-    move v3, p1
-
-    move v4, v0
 
     invoke-virtual/range {v2 .. v7}, Lcom/faceunity/core/support/FUSDKController;->setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;I)I
 
@@ -1836,20 +1832,20 @@
 
     invoke-virtual/range {v2 .. v7}, Lcom/faceunity/core/support/FUSDKController;->setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;Z)I
 
-    :cond_5
+    :cond_4
     invoke-virtual {p3}, Lcom/faceunity/core/entity/FUAnimationBundleData;->isSupportRandomGroup()Z
 
-    move-result v1
+    move-result p1
 
-    if-eqz v1, :cond_3
+    if-eqz p1, :cond_8
 
     invoke-virtual {p3}, Lcom/faceunity/core/entity/FUAnimationBundleData;->getRandomGroupIndex()Ljava/lang/Integer;
 
-    move-result-object v1
+    move-result-object p1
 
-    if-eqz v1, :cond_6
+    if-eqz p1, :cond_5
 
-    invoke-virtual {v1}, Ljava/lang/Number;->intValue()I
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
 
     move-result v7
 
@@ -1861,20 +1857,16 @@
 
     const-string v6, "randomGroupIndex"
 
-    move v3, p1
-
-    move v4, v0
-
     invoke-virtual/range {v2 .. v7}, Lcom/faceunity/core/support/FUSDKController;->setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;I)I
 
-    :cond_6
+    :cond_5
     invoke-virtual {p3}, Lcom/faceunity/core/entity/FUAnimationBundleData;->getRandomGroupRepeatable()Ljava/lang/Boolean;
 
-    move-result-object v1
+    move-result-object p1
 
-    if-eqz v1, :cond_7
+    if-eqz p1, :cond_6
 
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result v7
 
@@ -1886,18 +1878,14 @@
 
     const-string v6, "randomGroupRepeatable"
 
-    move v3, p1
-
-    move v4, v0
-
     invoke-virtual/range {v2 .. v7}, Lcom/faceunity/core/support/FUSDKController;->setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;Z)I
 
-    :cond_7
+    :cond_6
     invoke-virtual {p3}, Lcom/faceunity/core/entity/FUAnimationBundleData;->getRandomGroupMark()Ljava/lang/String;
 
     move-result-object v7
 
-    if-eqz v7, :cond_3
+    if-eqz v7, :cond_8
 
     sget-object v2, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
@@ -1907,15 +1895,20 @@
 
     const-string v6, "randomGroupMark"
 
+    invoke-virtual/range {v2 .. v7}, Lcom/faceunity/core/support/FUSDKController;->setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
+
+    goto :goto_3
+
+    :cond_7
     move v3, p1
 
-    move v4, v0
-
-    invoke-virtual/range {v2 .. v7}, Lcom/faceunity/core/support/FUSDKController;->setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)I
+    :cond_8
+    :goto_3
+    move p1, v3
 
     goto/16 :goto_1
 
-    :cond_8
+    :cond_9
     return-void
 .end method
 
@@ -2152,7 +2145,7 @@
 
     move-result v4
 
-    invoke-static {v2}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v2}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v2
 
@@ -2235,7 +2228,7 @@
 .end method
 
 .method private final applyCompareInstanceAnimations(JLjava/util/List;Ljava/util/List;Ljava/util/HashSet;Ljava/util/HashSet;Ljava/util/HashSet;Ljava/util/HashSet;)V
-    .locals 14
+    .locals 11
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
@@ -2262,129 +2255,127 @@
         }
     .end annotation
 
-    move-object v6, p0
-
-    move-wide v7, p1
-
     .line 34
-    move-object/from16 v0, p4
+    move-object v1, p4
 
-    check-cast v0, Ljava/lang/Iterable;
+    check-cast v1, Ljava/lang/Iterable;
 
     .line 35
-    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object v9
+    move-result-object v6
 
     :goto_0
-    invoke-interface {v9}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v0
+    move-result v1
 
-    const/16 v10, 0x5f
+    const/16 v7, 0x5f
 
-    if-eqz v0, :cond_2
+    if-eqz v1, :cond_2
 
-    invoke-interface {v9}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Lcom/faceunity/core/entity/FUAnimationBundleData;
+    check-cast v1, Lcom/faceunity/core/entity/FUAnimationBundleData;
 
     .line 36
-    new-instance v1, Ljava/util/ArrayList;
-
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 37
     new-instance v2, Ljava/util/ArrayList;
 
     invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
+    .line 37
+    new-instance v3, Ljava/util/ArrayList;
+
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+
     .line 38
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMFUAvatarDataConverter()Lcom/faceunity/core/avatar/business/AvatarDataConverter;
 
-    move-result-object v3
+    move-result-object v4
 
-    invoke-virtual {v3, v0, v1, v2}, Lcom/faceunity/core/avatar/business/AvatarDataConverter;->converterAnimationData(Lcom/faceunity/core/entity/FUAnimationBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+    invoke-virtual {v4, v1, v2, v3}, Lcom/faceunity/core/avatar/business/AvatarDataConverter;->converterAnimationData(Lcom/faceunity/core/entity/FUAnimationBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
 
     .line 39
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    move-object/from16 v11, p6
+    move-object/from16 v8, p6
 
     .line 40
-    invoke-virtual {v11, v2}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {v8, v3}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
 
     .line 41
-    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object v12
+    move-result-object v9
 
     :goto_1
-    invoke-interface {v12}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    invoke-interface {v12}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/faceunity/core/entity/FUBundleData;
-
-    .line 42
-    iget-object v1, v6, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v2, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, v10}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-direct {p0, v1, v2}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getReferenceCount(Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;)I
+    invoke-interface {v9}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v1
 
-    move-object/from16 v13, p5
+    if-eqz v1, :cond_1
 
-    if-nez v1, :cond_0
+    invoke-interface {v9}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/faceunity/core/entity/FUBundleData;
+
+    .line 42
+    iget-object v2, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v3, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-direct {p0, v2, v3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getReferenceCount(Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;)I
+
+    move-result v2
+
+    move-object/from16 v10, p5
+
+    if-nez v2, :cond_0
 
     .line 43
-    invoke-virtual {v13, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v10, v1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    :cond_0
+    move-object v2, v1
 
     .line 44
-    :cond_0
-    iget-object v1, v6, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
+    iget-object v1, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v2, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2, v10}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v2
 
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
 
@@ -2401,97 +2392,97 @@
     goto :goto_1
 
     :cond_1
-    move-object/from16 v13, p5
+    move-object/from16 v10, p5
 
     goto :goto_0
 
     .line 45
     :cond_2
-    move-object/from16 v0, p3
+    move-object v1, p3
 
-    check-cast v0, Ljava/lang/Iterable;
+    check-cast v1, Ljava/lang/Iterable;
 
     .line 46
-    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object v9
+    move-result-object v6
 
     :goto_2
-    invoke-interface {v9}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_5
+    if-eqz v1, :cond_5
 
-    invoke-interface {v9}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Lcom/faceunity/core/entity/FUAnimationBundleData;
+    check-cast v1, Lcom/faceunity/core/entity/FUAnimationBundleData;
 
     .line 47
-    new-instance v1, Ljava/util/ArrayList;
-
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 48
     new-instance v2, Ljava/util/ArrayList;
 
     invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
+    .line 48
+    new-instance v3, Ljava/util/ArrayList;
+
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+
     .line 49
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMFUAvatarDataConverter()Lcom/faceunity/core/avatar/business/AvatarDataConverter;
 
-    move-result-object v3
+    move-result-object v4
 
-    invoke-virtual {v3, v0, v1, v2}, Lcom/faceunity/core/avatar/business/AvatarDataConverter;->converterAnimationData(Lcom/faceunity/core/entity/FUAnimationBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+    invoke-virtual {v4, v1, v2, v3}, Lcom/faceunity/core/avatar/business/AvatarDataConverter;->converterAnimationData(Lcom/faceunity/core/entity/FUAnimationBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
 
     .line 50
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    move-object/from16 v11, p8
+    move-object/from16 v8, p8
 
     .line 51
-    invoke-virtual {v11, v2}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {v8, v3}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
 
     .line 52
-    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object v12
+    move-result-object v9
 
     :goto_3
-    invoke-interface {v12}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v9}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_4
+    if-eqz v1, :cond_4
 
-    invoke-interface {v12}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v9}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    move-object v13, v0
+    move-object v10, v1
 
-    check-cast v13, Lcom/faceunity/core/entity/FUBundleData;
+    check-cast v10, Lcom/faceunity/core/entity/FUBundleData;
 
     .line 53
-    iget-object v1, v6, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
+    iget-object v1, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v0, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v13}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+    invoke-virtual {v10}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
 
@@ -2506,193 +2497,26 @@
     invoke-static/range {v0 .. v5}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->removeReferenceCount$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;IILjava/lang/Object;)V
 
     .line 54
-    iget-object v1, v6, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mHandleReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
+    iget-object v1, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mHandleReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-virtual {v13}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+    invoke-virtual {v10}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
     move-result-object v2
 
     invoke-static/range {v0 .. v5}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->removeReferenceCount$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;IILjava/lang/Object;)V
 
     .line 55
-    iget-object v0, v6, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v1, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, v10}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v13}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-direct {p0, v0, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getReferenceCount(Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;)I
-
-    move-result v0
-
-    if-nez v0, :cond_3
-
-    move-object/from16 v0, p7
-
-    .line 56
-    invoke-virtual {v0, v13}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
-
-    goto :goto_3
-
-    :cond_3
-    move-object/from16 v0, p7
-
-    goto :goto_3
-
-    :cond_4
-    move-object/from16 v0, p7
-
-    goto/16 :goto_2
-
-    :cond_5
-    return-void
-.end method
-
-.method private final applyCompareInstanceAnimations(Lcom/faceunity/core/avatar/entity/FUACompareData;)V
-    .locals 16
-
-    move-object/from16 v6, p0
-
-    .line 1
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->getAvatarBindAnimationMap()Ljava/util/LinkedHashMap;
-
-    move-result-object v0
-
-    .line 2
-    invoke-interface {v0}, Ljava/util/Map;->entrySet()Ljava/util/Set;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
-    move-result-object v7
-
-    :goto_0
-    invoke-interface {v7}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v0
-
-    const/16 v8, 0x5f
-
-    if-eqz v0, :cond_3
-
-    invoke-interface {v7}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/util/Map$Entry;
-
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Number;
-
-    invoke-virtual {v1}, Ljava/lang/Number;->longValue()J
-
-    move-result-wide v9
-
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/util/ArrayList;
-
-    .line 3
-    new-instance v11, Ljava/util/HashSet;
-
-    invoke-direct {v11}, Ljava/util/HashSet;-><init>()V
-
-    .line 4
-    new-instance v12, Ljava/util/HashSet;
-
-    invoke-direct {v12}, Ljava/util/HashSet;-><init>()V
-
-    .line 5
-    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v13
-
-    :cond_0
-    invoke-interface {v13}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    invoke-interface {v13}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/faceunity/core/entity/FUAnimationBundleData;
-
-    .line 6
-    new-instance v1, Ljava/util/ArrayList;
-
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 7
-    new-instance v2, Ljava/util/ArrayList;
-
-    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
-
-    .line 8
-    invoke-virtual/range {p0 .. p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMFUAvatarDataConverter()Lcom/faceunity/core/avatar/business/AvatarDataConverter;
-
-    move-result-object v3
-
-    invoke-virtual {v3, v0, v1, v2}, Lcom/faceunity/core/avatar/business/AvatarDataConverter;->converterAnimationData(Lcom/faceunity/core/entity/FUAnimationBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
-
-    .line 9
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
-
-    .line 10
-    invoke-virtual {v12, v2}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
-
-    .line 11
-    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v14
-
-    :goto_1
-    invoke-interface {v14}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    invoke-interface {v14}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/faceunity/core/entity/FUBundleData;
-
-    .line 12
-    iget-object v1, v6, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
+    iget-object v1, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v2, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2, v8}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+    invoke-virtual {v10}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
     move-result-object v3
 
@@ -2702,32 +2526,373 @@
 
     move-result-object v2
 
-    invoke-direct {v6, v1, v2}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getReferenceCount(Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;)I
+    invoke-direct {p0, v1, v2}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getReferenceCount(Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;)I
 
     move-result v1
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_3
+
+    move-object/from16 v1, p7
+
+    .line 56
+    invoke-virtual {v1, v10}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    goto :goto_3
+
+    :cond_3
+    move-object/from16 v1, p7
+
+    goto :goto_3
+
+    :cond_4
+    move-object/from16 v1, p7
+
+    goto/16 :goto_2
+
+    :cond_5
+    return-void
+.end method
+
+.method private final applyCompareInstanceAnimations(Lcom/faceunity/core/avatar/entity/FUACompareData;)V
+    .locals 15
+
+    .line 1
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->getAvatarBindAnimationMap()Ljava/util/LinkedHashMap;
+
+    move-result-object v1
+
+    .line 2
+    invoke-interface {v1}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v6
+
+    :goto_0
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    const/16 v7, 0x5f
+
+    if-eqz v1, :cond_3
+
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/util/Map$Entry;
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Number;
+
+    invoke-virtual {v2}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v8
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/util/ArrayList;
+
+    .line 3
+    new-instance v10, Ljava/util/HashSet;
+
+    invoke-direct {v10}, Ljava/util/HashSet;-><init>()V
+
+    .line 4
+    new-instance v11, Ljava/util/HashSet;
+
+    invoke-direct {v11}, Ljava/util/HashSet;-><init>()V
+
+    .line 5
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object v12
+
+    :cond_0
+    invoke-interface {v12}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    invoke-interface {v12}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/faceunity/core/entity/FUAnimationBundleData;
+
+    .line 6
+    new-instance v2, Ljava/util/ArrayList;
+
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    .line 7
+    new-instance v3, Ljava/util/ArrayList;
+
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+
+    .line 8
+    invoke-virtual {p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMFUAvatarDataConverter()Lcom/faceunity/core/avatar/business/AvatarDataConverter;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v1, v2, v3}, Lcom/faceunity/core/avatar/business/AvatarDataConverter;->converterAnimationData(Lcom/faceunity/core/entity/FUAnimationBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+
+    .line 9
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    .line 10
+    invoke-virtual {v11, v3}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
+
+    .line 11
+    invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object v13
+
+    :goto_1
+    invoke-interface {v13}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {v13}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/faceunity/core/entity/FUBundleData;
+
+    .line 12
+    iget-object v2, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v3, v8, v9}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-direct {p0, v2, v3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getReferenceCount(Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;)I
+
+    move-result v2
+
+    if-nez v2, :cond_1
 
     .line 13
-    invoke-virtual {v11, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v10, v1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+
+    :cond_1
+    move-object v2, v1
 
     .line 14
-    :cond_1
-    iget-object v1, v6, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
+    iget-object v1, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v3, v8, v9}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v4, 0x4
+
+    const/4 v5, 0x0
+
+    const/4 v3, 0x0
+
+    move-object v0, p0
+
+    invoke-static/range {v0 .. v5}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->addReferenceCount$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;IILjava/lang/Object;)V
+
+    goto :goto_1
+
+    .line 15
+    :cond_2
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->getAvatarBindAnimationParamsExecuteMap()Ljava/util/LinkedHashMap;
+
+    move-result-object v1
+
+    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v2
+
+    invoke-interface {v1, v2, v11}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 16
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->getAvatarBindAnimationExecuteMap()Ljava/util/LinkedHashMap;
+
+    move-result-object v1
+
+    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v2
+
+    invoke-interface {v1, v2, v10}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto/16 :goto_0
+
+    .line 17
+    :cond_3
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->getAvatarUnbindAnimationMap()Ljava/util/LinkedHashMap;
+
+    move-result-object v1
+
+    .line 18
+    invoke-interface {v1}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object v1
+
+    invoke-interface {v1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v6
+
+    :goto_2
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_7
+
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/util/Map$Entry;
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Number;
+
+    invoke-virtual {v2}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v8
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/util/ArrayList;
+
+    .line 19
+    new-instance v10, Ljava/util/HashSet;
+
+    invoke-direct {v10}, Ljava/util/HashSet;-><init>()V
+
+    .line 20
+    new-instance v11, Ljava/util/HashSet;
+
+    invoke-direct {v11}, Ljava/util/HashSet;-><init>()V
+
+    .line 21
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object v12
+
+    :cond_4
+    invoke-interface {v12}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_6
+
+    invoke-interface {v12}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/faceunity/core/entity/FUAnimationBundleData;
+
+    .line 22
+    new-instance v2, Ljava/util/ArrayList;
+
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    .line 23
+    new-instance v3, Ljava/util/ArrayList;
+
+    invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
+
+    .line 24
+    invoke-virtual {p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMFUAvatarDataConverter()Lcom/faceunity/core/avatar/business/AvatarDataConverter;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v1, v2, v3}, Lcom/faceunity/core/avatar/business/AvatarDataConverter;->converterAnimationData(Lcom/faceunity/core/entity/FUAnimationBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+
+    .line 25
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    .line 26
+    invoke-virtual {v11, v3}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
+
+    .line 27
+    invoke-interface {v2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object v13
+
+    :cond_5
+    :goto_3
+    invoke-interface {v13}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_4
+
+    invoke-interface {v13}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    move-object v14, v1
+
+    check-cast v14, Lcom/faceunity/core/entity/FUBundleData;
+
+    .line 28
+    iget-object v1, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v2, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v8, v9}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2, v8}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+    invoke-virtual {v14}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v3
 
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -2739,222 +2904,48 @@
 
     const/4 v3, 0x0
 
-    move-object/from16 v0, p0
-
-    invoke-static/range {v0 .. v5}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->addReferenceCount$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;IILjava/lang/Object;)V
-
-    goto :goto_1
-
-    .line 15
-    :cond_2
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->getAvatarBindAnimationParamsExecuteMap()Ljava/util/LinkedHashMap;
-
-    move-result-object v0
-
-    invoke-static {v9, v10}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v1
-
-    invoke-interface {v0, v1, v12}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 16
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->getAvatarBindAnimationExecuteMap()Ljava/util/LinkedHashMap;
-
-    move-result-object v0
-
-    invoke-static {v9, v10}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v1
-
-    invoke-interface {v0, v1, v11}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    goto/16 :goto_0
-
-    .line 17
-    :cond_3
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->getAvatarUnbindAnimationMap()Ljava/util/LinkedHashMap;
-
-    move-result-object v0
-
-    .line 18
-    invoke-interface {v0}, Ljava/util/Map;->entrySet()Ljava/util/Set;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
-    move-result-object v7
-
-    :goto_2
-    invoke-interface {v7}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_7
-
-    invoke-interface {v7}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/util/Map$Entry;
-
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Number;
-
-    invoke-virtual {v1}, Ljava/lang/Number;->longValue()J
-
-    move-result-wide v9
-
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/util/ArrayList;
-
-    .line 19
-    new-instance v11, Ljava/util/HashSet;
-
-    invoke-direct {v11}, Ljava/util/HashSet;-><init>()V
-
-    .line 20
-    new-instance v12, Ljava/util/HashSet;
-
-    invoke-direct {v12}, Ljava/util/HashSet;-><init>()V
-
-    .line 21
-    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v13
-
-    :cond_4
-    invoke-interface {v13}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_6
-
-    invoke-interface {v13}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lcom/faceunity/core/entity/FUAnimationBundleData;
-
-    .line 22
-    new-instance v1, Ljava/util/ArrayList;
-
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
-
-    .line 23
-    new-instance v2, Ljava/util/ArrayList;
-
-    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
-
-    .line 24
-    invoke-virtual/range {p0 .. p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMFUAvatarDataConverter()Lcom/faceunity/core/avatar/business/AvatarDataConverter;
-
-    move-result-object v3
-
-    invoke-virtual {v3, v0, v1, v2}, Lcom/faceunity/core/avatar/business/AvatarDataConverter;->converterAnimationData(Lcom/faceunity/core/entity/FUAnimationBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
-
-    .line 25
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
-
-    .line 26
-    invoke-virtual {v12, v2}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
-
-    .line 27
-    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v14
-
-    :cond_5
-    :goto_3
-    invoke-interface {v14}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_4
-
-    invoke-interface {v14}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v0
-
-    move-object v15, v0
-
-    check-cast v15, Lcom/faceunity/core/entity/FUBundleData;
-
-    .line 28
-    iget-object v1, v6, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v0, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, v8}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v15}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    const/4 v4, 0x4
-
-    const/4 v5, 0x0
-
-    const/4 v3, 0x0
-
-    move-object/from16 v0, p0
+    move-object v0, p0
 
     invoke-static/range {v0 .. v5}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->removeReferenceCount$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;IILjava/lang/Object;)V
 
     .line 29
-    iget-object v1, v6, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mHandleReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
+    iget-object v1, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mHandleReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-virtual {v15}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+    invoke-virtual {v14}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
     move-result-object v2
 
     invoke-static/range {v0 .. v5}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->removeReferenceCount$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;IILjava/lang/Object;)V
 
     .line 30
-    iget-object v0, v6, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
+    iget-object v1, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mAvatarAnimationReferenceCountMap:Ljava/util/concurrent/ConcurrentHashMap;
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v1, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v8, v9}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v7}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v15}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+    invoke-virtual {v14}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {p0, v1, v2}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getReferenceCount(Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;)I
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result v1
 
-    move-result-object v1
-
-    invoke-direct {v6, v0, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getReferenceCount(Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;)I
-
-    move-result v0
-
-    if-nez v0, :cond_5
+    if-nez v1, :cond_5
 
     .line 31
-    invoke-virtual {v11, v15}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v10, v14}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     goto :goto_3
 
@@ -2962,24 +2953,24 @@
     :cond_6
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->getAvatarUnbindAnimationParamsExecuteMap()Ljava/util/LinkedHashMap;
 
-    move-result-object v0
-
-    invoke-static {v9, v10}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     move-result-object v1
 
-    invoke-interface {v0, v1, v12}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v2
+
+    invoke-interface {v1, v2, v11}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 33
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/avatar/entity/FUACompareData;->getAvatarUnbindAnimationExecuteMap()Ljava/util/LinkedHashMap;
 
-    move-result-object v0
-
-    invoke-static {v9, v10}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     move-result-object v1
 
-    invoke-interface {v0, v1, v11}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v2
+
+    invoke-interface {v1, v2, v10}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     goto/16 :goto_2
 
@@ -3041,7 +3032,7 @@
 
     invoke-direct {v3, v1, p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController$applyCreateBundle$$inlined$forEach$lambda$1;-><init>(Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/CountDownLatch;)V
 
-    invoke-virtual {v2, v3}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueThreadPoolEvent(Lzf/a;)V
+    invoke-virtual {v2, v3}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueThreadPoolEvent(LCf/a;)V
 
     goto :goto_0
 
@@ -3480,13 +3471,12 @@
 
     move-result-object p1
 
-    :cond_0
     :goto_0
     invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -3552,23 +3542,32 @@
 
     invoke-static/range {v3 .. v8}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->removeReferenceCount$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;IILjava/lang/Object;)V
 
-    if-lez v2, :cond_0
+    if-lez v2, :cond_1
 
-    sget-object v0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object p0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
 
-    move-result v1
+    move-result v0
 
     filled-new-array {v2}, [I
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-virtual {v0, v1, v2}, Lcom/faceunity/core/support/FUSDKController;->unbindItemsFromScene(I[I)I
+    invoke-virtual {p0, v0, v1}, Lcom/faceunity/core/support/FUSDKController;->unbindItemsFromScene(I[I)I
+
+    goto :goto_1
+
+    :cond_0
+    move-object v3, p0
+
+    :cond_1
+    :goto_1
+    move-object p0, v3
 
     goto :goto_0
 
-    :cond_1
+    :cond_2
     return-void
 .end method
 
@@ -3655,9 +3654,9 @@
 
     move-result-object v1
 
-    check-cast v1, Lzf/a;
+    check-cast v1, LCf/a;
 
-    invoke-interface {v1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v1}, LCf/a;->invoke()Ljava/lang/Object;
 
     goto :goto_0
 
@@ -3748,9 +3747,9 @@
 
     move-result-object v1
 
-    check-cast v1, Lzf/a;
+    check-cast v1, LCf/a;
 
-    invoke-interface {v1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v1}, LCf/a;->invoke()Ljava/lang/Object;
 
     goto :goto_0
 
@@ -3775,13 +3774,12 @@
 
     move-result-object p1
 
-    :cond_0
     :goto_0
     invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v0
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_4
 
     invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -3818,7 +3816,7 @@
 
     check-cast v1, Ljava/lang/Integer;
 
-    if-eqz v1, :cond_0
+    if-eqz v1, :cond_2
 
     .line 4
     new-instance v2, Ljava/util/ArrayList;
@@ -3834,13 +3832,12 @@
 
     move-result-object v0
 
-    :cond_1
     :goto_1
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v3
 
-    if-eqz v3, :cond_2
+    if-eqz v3, :cond_1
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -3878,41 +3875,55 @@
 
     invoke-static/range {v4 .. v9}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->removeReferenceCount$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;IILjava/lang/Object;)V
 
-    if-lez v3, :cond_1
+    if-lez v3, :cond_0
 
     .line 8
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v3
+    move-result-object p0
 
-    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_0
+    move-object p0, v4
 
     goto :goto_1
 
+    :cond_1
+    move-object v4, p0
+
     .line 9
-    :cond_2
     invoke-interface {v2}, Ljava/util/Collection;->isEmpty()Z
 
-    move-result v0
+    move-result p0
 
-    if-nez v0, :cond_0
+    if-nez p0, :cond_3
 
     .line 10
-    sget-object v0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object p0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
 
-    move-result v1
+    move-result v0
 
-    invoke-static {v2}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v2}, Lof/u;->o0(Ljava/util/Collection;)[I
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-virtual {v0, v1, v2}, Lcom/faceunity/core/support/FUSDKController;->unbindItemsFromInstance(I[I)I
+    invoke-virtual {p0, v0, v1}, Lcom/faceunity/core/support/FUSDKController;->unbindItemsFromInstance(I[I)I
+
+    goto :goto_2
+
+    :cond_2
+    move-object v4, p0
+
+    :cond_3
+    :goto_2
+    move-object p0, v4
 
     goto :goto_0
 
-    :cond_3
+    :cond_4
     return-void
 .end method
 
@@ -4003,11 +4014,11 @@
     if-eqz p3, :cond_4
 
     .line 12
-    instance-of v2, p3, LAf/a;
+    instance-of v2, p3, LDf/a;
 
     if-eqz v2, :cond_3
 
-    instance-of v2, p3, LAf/b;
+    instance-of v2, p3, LDf/b;
 
     if-eqz v2, :cond_2
 
@@ -4096,7 +4107,7 @@
     .line 19
     sget-object p0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
-    invoke-static {v0}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v0}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object p2
 
@@ -4361,13 +4372,12 @@
 
     move-result-object p1
 
-    :cond_0
     :goto_0
     invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v0
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_4
 
     invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -4403,7 +4413,7 @@
 
     check-cast v1, Ljava/lang/Integer;
 
-    if-eqz v1, :cond_0
+    if-eqz v1, :cond_2
 
     new-instance v2, Ljava/util/ArrayList;
 
@@ -4417,13 +4427,12 @@
 
     move-result-object v0
 
-    :cond_1
     :goto_1
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v3
 
-    if-eqz v3, :cond_2
+    if-eqz v3, :cond_1
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -4459,42 +4468,56 @@
 
     invoke-static/range {v4 .. v9}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->removeReferenceCount$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;IILjava/lang/Object;)V
 
-    if-lez v3, :cond_1
+    if-lez v3, :cond_0
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v3
+    move-result-object p0
 
-    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v2, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_0
+    move-object p0, v4
 
     goto :goto_1
 
-    :cond_2
+    :cond_1
+    move-object v4, p0
+
     invoke-interface {v2}, Ljava/util/Collection;->isEmpty()Z
 
-    move-result v0
+    move-result p0
 
-    if-nez v0, :cond_0
+    if-nez p0, :cond_3
 
-    sget-object v0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object p0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
 
-    move-result v1
+    move-result v0
 
-    invoke-static {v2}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v2}, Lof/u;->o0(Ljava/util/Collection;)[I
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-virtual {v0, v1, v2}, Lcom/faceunity/core/support/FUSDKController;->unbindItemsFromScene(I[I)I
+    invoke-virtual {p0, v0, v1}, Lcom/faceunity/core/support/FUSDKController;->unbindItemsFromScene(I[I)I
+
+    goto :goto_2
+
+    :cond_2
+    move-object v4, p0
+
+    :cond_3
+    :goto_2
+    move-object p0, v4
 
     goto :goto_0
 
-    :cond_3
+    :cond_4
     return-void
 .end method
 
-.method public static synthetic doActionAdapter$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;ZLzf/a;ILjava/lang/Object;)V
+.method public static synthetic doActionAdapter$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;ZLCf/a;ILjava/lang/Object;)V
     .locals 0
 
     if-nez p4, :cond_1
@@ -4508,7 +4531,7 @@
     move p1, p4
 
     :cond_0
-    invoke-virtual {p0, p1, p2}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionAdapter(ZLzf/a;)V
+    invoke-virtual {p0, p1, p2}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionAdapter(ZLCf/a;)V
 
     return-void
 
@@ -4522,7 +4545,7 @@
     throw p0
 .end method
 
-.method public static synthetic doActionBackgroundGL$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;ZLzf/a;ILjava/lang/Object;)V
+.method public static synthetic doActionBackgroundGL$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;ZLCf/a;ILjava/lang/Object;)V
     .locals 0
 
     if-nez p4, :cond_1
@@ -4536,7 +4559,7 @@
     move p1, p4
 
     :cond_0
-    invoke-virtual {p0, p1, p2}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionBackgroundGL(ZLzf/a;)V
+    invoke-virtual {p0, p1, p2}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doActionBackgroundGL(ZLCf/a;)V
 
     return-void
 
@@ -4550,7 +4573,7 @@
     throw p0
 .end method
 
-.method public static synthetic doAvatarActionAdapter$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;JZLzf/l;ILjava/lang/Object;)V
+.method public static synthetic doAvatarActionAdapter$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;JZLCf/l;ILjava/lang/Object;)V
     .locals 0
 
     if-nez p6, :cond_1
@@ -4562,7 +4585,7 @@
     const/4 p3, 0x1
 
     :cond_0
-    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionAdapter(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionAdapter(JZLCf/l;)V
 
     return-void
 
@@ -4576,27 +4599,27 @@
     throw p0
 .end method
 
-.method private final doAvatarActionBackground(JLzf/a;)V
+.method private final doAvatarActionBackground(JLCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
     new-instance v0, Lcom/faceunity/core/avatar/control/BaseAvatarController$doAvatarActionBackground$1;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doAvatarActionBackground$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLzf/a;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doAvatarActionBackground$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLCf/a;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(LCf/a;)V
 
     return-void
 .end method
 
-.method public static synthetic doAvatarActionBackgroundGL$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;JZLzf/l;ILjava/lang/Object;)V
+.method public static synthetic doAvatarActionBackgroundGL$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;JZLCf/l;ILjava/lang/Object;)V
     .locals 0
 
     if-nez p6, :cond_1
@@ -4608,7 +4631,7 @@
     const/4 p3, 0x1
 
     :cond_0
-    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackgroundGL(JZLCf/l;)V
 
     return-void
 
@@ -4622,27 +4645,27 @@
     throw p0
 .end method
 
-.method private final doCompareDataGL(JLzf/a;)V
+.method private final doCompareDataGL(JLCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
     new-instance v0, Lcom/faceunity/core/avatar/control/BaseAvatarController$doCompareDataGL$1;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doCompareDataGL$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLzf/a;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doCompareDataGL$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLCf/a;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doGLThreadAction(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doGLThreadAction(LCf/a;)V
 
     return-void
 .end method
 
-.method public static synthetic doSceneActionAdapter$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;JZLzf/l;ILjava/lang/Object;)V
+.method public static synthetic doSceneActionAdapter$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;JZLCf/l;ILjava/lang/Object;)V
     .locals 0
 
     if-nez p6, :cond_1
@@ -4654,7 +4677,7 @@
     const/4 p3, 0x1
 
     :cond_0
-    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionAdapter(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionAdapter(JZLCf/l;)V
 
     return-void
 
@@ -4668,27 +4691,27 @@
     throw p0
 .end method
 
-.method private final doSceneActionBackground(JLzf/a;)V
+.method private final doSceneActionBackground(JLCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
     new-instance v0, Lcom/faceunity/core/avatar/control/BaseAvatarController$doSceneActionBackground$1;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doSceneActionBackground$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLzf/a;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doSceneActionBackground$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLCf/a;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(LCf/a;)V
 
     return-void
 .end method
 
-.method public static synthetic doSceneActionBackgroundGL$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;JZLzf/l;ILjava/lang/Object;)V
+.method public static synthetic doSceneActionBackgroundGL$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;JZLCf/l;ILjava/lang/Object;)V
     .locals 0
 
     if-nez p6, :cond_1
@@ -4700,7 +4723,7 @@
     const/4 p3, 0x1
 
     :cond_0
-    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLzf/l;)V
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackgroundGL(JZLCf/l;)V
 
     return-void
 
@@ -4717,9 +4740,9 @@
 .method private final getMFUAvatarThreadSchedule()Lcom/faceunity/core/schedule/FUThreadSchedule;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mFUAvatarThreadSchedule$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mFUAvatarThreadSchedule$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -5613,7 +5636,7 @@
     .line 19
     const-string v9, "head/"
 
-    invoke-static {v8, v9, v6}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {v8, v9, v6}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result v6
 
@@ -5669,7 +5692,7 @@
     .line 25
     sget-object p0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
-    invoke-static {v3}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v3}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v3
 
@@ -5709,7 +5732,7 @@
     .line 30
     sget-object p0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
-    invoke-static {v0}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v0}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v0
 
@@ -5726,7 +5749,7 @@
     .line 32
     sget-object p0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
-    invoke-static {v1}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v1}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v0
 
@@ -5744,7 +5767,7 @@
     .line 34
     invoke-virtual {p0, p1, v0, v1}, Lcom/faceunity/core/support/FUSDKController;->bindItemsWithSlotToInstance(I[I[Ljava/lang/String;)I
 
-    goto :goto_2
+    return-void
 
     .line 35
     :cond_7
@@ -5755,7 +5778,6 @@
     throw p0
 
     :cond_8
-    :goto_2
     return-void
 .end method
 
@@ -5816,7 +5838,7 @@
 
     invoke-direct {v2, p0, p1, p2}, Lcom/faceunity/core/avatar/control/BaseAvatarController$applyCompData$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;Lcom/faceunity/core/avatar/entity/FUACompareData;Lcom/faceunity/core/listener/OnExecuteListener;)V
 
-    invoke-direct {p0, v0, v1, v2}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doCompareDataGL(JLzf/a;)V
+    invoke-direct {p0, v0, v1, v2}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doCompareDataGL(JLCf/a;)V
 
     return-void
 .end method
@@ -5833,7 +5855,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Llf/n;->s([Ljava/lang/Object;)Ljava/util/ArrayList;
+    invoke-static {p1}, Lof/o;->u([Ljava/lang/Object;)Ljava/util/ArrayList;
 
     move-result-object p1
 
@@ -5944,50 +5966,52 @@
 
     goto :goto_0
 
-    .line 12
     :cond_1
-    new-instance p1, Ljava/util/concurrent/CountDownLatch;
+    move-object v3, p0
+
+    .line 12
+    new-instance p0, Ljava/util/concurrent/CountDownLatch;
 
     invoke-virtual {v0}, Ljava/util/HashSet;->size()I
 
-    move-result v1
+    move-result p1
 
-    invoke-direct {p1, v1}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
+    invoke-direct {p0, p1}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
 
     .line 13
     invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object v0
+    move-result-object p1
 
     :goto_1
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_2
+    if-eqz v0, :cond_2
 
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/faceunity/core/entity/FUBundleData;
+
+    .line 14
+    invoke-direct {v3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMFUAvatarThreadSchedule()Lcom/faceunity/core/schedule/FUThreadSchedule;
 
     move-result-object v1
 
-    check-cast v1, Lcom/faceunity/core/entity/FUBundleData;
+    new-instance v2, Lcom/faceunity/core/avatar/control/BaseAvatarController$applyCreateAnimationBundle$$inlined$forEach$lambda$1;
 
-    .line 14
-    invoke-direct {p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMFUAvatarThreadSchedule()Lcom/faceunity/core/schedule/FUThreadSchedule;
+    invoke-direct {v2, v0, v3, p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController$applyCreateAnimationBundle$$inlined$forEach$lambda$1;-><init>(Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/CountDownLatch;)V
 
-    move-result-object v2
-
-    new-instance v3, Lcom/faceunity/core/avatar/control/BaseAvatarController$applyCreateAnimationBundle$$inlined$forEach$lambda$1;
-
-    invoke-direct {v3, v1, p0, p1}, Lcom/faceunity/core/avatar/control/BaseAvatarController$applyCreateAnimationBundle$$inlined$forEach$lambda$1;-><init>(Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/CountDownLatch;)V
-
-    invoke-virtual {v2, v3}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueThreadPoolEvent(Lzf/a;)V
+    invoke-virtual {v1, v2}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueThreadPoolEvent(LCf/a;)V
 
     goto :goto_1
 
     .line 15
     :cond_2
-    invoke-virtual {p1}, Ljava/util/concurrent/CountDownLatch;->await()V
+    invoke-virtual {p0}, Ljava/util/concurrent/CountDownLatch;->await()V
 
     return-void
 .end method
@@ -6070,13 +6094,12 @@
 
     move-result-object p2
 
-    :cond_2
     :goto_1
     invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v0
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_4
 
     invoke-interface {p2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -6094,11 +6117,11 @@
 
     invoke-virtual {v1, v2}, Lcom/faceunity/core/bundle/FUBundleManager;->getBundleHandle(Ljava/lang/String;)I
 
-    move-result v1
+    move-result v5
 
-    if-lez v1, :cond_2
+    if-lez v5, :cond_2
 
-    sget-object v2, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object v3, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     invoke-virtual {v0}, Lcom/faceunity/core/entity/FUAnimationBundleData;->getNodeName()Ljava/lang/String;
 
@@ -6106,13 +6129,9 @@
 
     const-string v7, "nextAnimHandle"
 
-    move-object v3, v2
+    move v8, v5
 
     move v4, p1
-
-    move v5, v1
-
-    move v8, v1
 
     invoke-virtual/range {v3 .. v8}, Lcom/faceunity/core/support/FUSDKController;->setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;I)I
 
@@ -6130,11 +6149,11 @@
 
     invoke-virtual {v0}, Lcom/faceunity/core/entity/FUAnimationBundleData;->getInternalLerp()Ljava/lang/Boolean;
 
-    move-result-object v3
+    move-result-object p1
 
-    if-eqz v3, :cond_2
+    if-eqz p1, :cond_3
 
-    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result v8
 
@@ -6144,17 +6163,20 @@
 
     const-string v7, "internalLerp"
 
-    move-object v3, v2
+    invoke-virtual/range {v3 .. v8}, Lcom/faceunity/core/support/FUSDKController;->setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;Z)I
 
+    goto :goto_2
+
+    :cond_2
     move v4, p1
 
-    move v5, v1
-
-    invoke-virtual/range {v3 .. v8}, Lcom/faceunity/core/support/FUSDKController;->setInstanceAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;Z)I
+    :cond_3
+    :goto_2
+    move p1, v4
 
     goto :goto_1
 
-    :cond_3
+    :cond_4
     return-void
 .end method
 
@@ -6175,11 +6197,11 @@
 
     invoke-virtual {p0, v0}, Lcom/faceunity/core/bundle/FUBundleManager;->getBundleHandle(Ljava/lang/String;)I
 
-    move-result p0
+    move-result v3
 
-    if-lez p0, :cond_0
+    if-lez v3, :cond_0
 
-    sget-object v0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object v1, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     invoke-virtual {p2}, Lcom/faceunity/core/entity/FUAnimationBundleData;->getNodeName()Ljava/lang/String;
 
@@ -6187,13 +6209,9 @@
 
     const-string v5, "nextAnimHandle"
 
-    move-object v1, v0
+    move v6, v3
 
     move v2, p1
-
-    move v3, p0
-
-    move v6, p0
 
     invoke-virtual/range {v1 .. v6}, Lcom/faceunity/core/support/FUSDKController;->setCameraAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;I)I
 
@@ -6211,11 +6229,11 @@
 
     invoke-virtual {p2}, Lcom/faceunity/core/entity/FUAnimationBundleData;->getInternalLerp()Ljava/lang/Boolean;
 
-    move-result-object v1
+    move-result-object p0
 
-    if-eqz v1, :cond_0
+    if-eqz p0, :cond_0
 
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result v6
 
@@ -6225,12 +6243,6 @@
 
     const-string v5, "internalLerp"
 
-    move-object v1, v0
-
-    move v2, p1
-
-    move v3, p0
-
     invoke-virtual/range {v1 .. v6}, Lcom/faceunity/core/support/FUSDKController;->setCameraAnimationLogicNodeParam(IILjava/lang/String;Ljava/lang/String;Z)I
 
     :cond_0
@@ -6238,7 +6250,7 @@
 .end method
 
 .method public final applyReplaceAvatarAnimation(JILjava/util/List;Ljava/util/List;)V
-    .locals 15
+    .locals 10
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(JI",
@@ -6253,78 +6265,66 @@
         }
     .end annotation
 
-    move-object v9, p0
-
-    move/from16 v10, p3
-
     const-string v0, "oldAnimations"
 
-    move-object/from16 v3, p4
-
-    invoke-static {v3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "newAnimations"
 
-    move-object/from16 v4, p5
+    invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    new-instance v7, Ljava/util/HashSet;
 
-    new-instance v11, Ljava/util/HashSet;
+    invoke-direct {v7}, Ljava/util/HashSet;-><init>()V
 
-    invoke-direct {v11}, Ljava/util/HashSet;-><init>()V
+    new-instance v6, Ljava/util/HashSet;
 
-    new-instance v12, Ljava/util/HashSet;
+    invoke-direct {v6}, Ljava/util/HashSet;-><init>()V
 
-    invoke-direct {v12}, Ljava/util/HashSet;-><init>()V
+    new-instance v9, Ljava/util/HashSet;
 
-    new-instance v13, Ljava/util/HashSet;
+    invoke-direct {v9}, Ljava/util/HashSet;-><init>()V
 
-    invoke-direct {v13}, Ljava/util/HashSet;-><init>()V
+    new-instance v8, Ljava/util/HashSet;
 
-    new-instance v14, Ljava/util/HashSet;
+    invoke-direct {v8}, Ljava/util/HashSet;-><init>()V
 
-    invoke-direct {v14}, Ljava/util/HashSet;-><init>()V
+    move-object v1, p0
 
-    move-object v0, p0
+    move-wide v2, p1
 
-    move-wide/from16 v1, p1
+    move-object v4, p4
 
-    move-object v5, v12
+    move-object v5, p5
 
-    move-object v6, v11
+    invoke-direct/range {v1 .. v9}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->applyCompareInstanceAnimations(JLjava/util/List;Ljava/util/List;Ljava/util/HashSet;Ljava/util/HashSet;Ljava/util/HashSet;Ljava/util/HashSet;)V
 
-    move-object v7, v14
+    invoke-direct {v1, p3, v8, v9}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->applyUnbindInstanceAnimation(ILjava/util/HashSet;Ljava/util/HashSet;)V
 
-    move-object v8, v13
+    invoke-direct {v1, p3, v6, v7}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->applyBindInstanceAnimation(ILjava/util/HashSet;Ljava/util/HashSet;)V
 
-    invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->applyCompareInstanceAnimations(JLjava/util/List;Ljava/util/List;Ljava/util/HashSet;Ljava/util/HashSet;Ljava/util/HashSet;Ljava/util/HashSet;)V
+    invoke-interface {v8}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    invoke-direct {p0, v10, v14, v13}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->applyUnbindInstanceAnimation(ILjava/util/HashSet;Ljava/util/HashSet;)V
-
-    invoke-direct {p0, v10, v12, v11}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->applyBindInstanceAnimation(ILjava/util/HashSet;Ljava/util/HashSet;)V
-
-    invoke-interface {v14}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v0
+    move-result-object p0
 
     :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v1
+    move-result p1
 
-    if-eqz v1, :cond_0
+    if-eqz p1, :cond_0
 
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object p1
 
-    check-cast v1, Lcom/faceunity/core/entity/FUBundleData;
+    check-cast p1, Lcom/faceunity/core/entity/FUBundleData;
 
-    invoke-virtual {v1}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p1
 
-    invoke-virtual {p0, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->destroyBundle(Ljava/lang/String;)V
+    invoke-virtual {v1, p1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->destroyBundle(Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -6358,7 +6358,7 @@
 .end method
 
 .method public final applySetCustomTexture$lib_core_release(IILcom/faceunity/core/entity/FUSceneCustomTextureBundleData;)V
-    .locals 10
+    .locals 9
 
     const-string p0, "bundle"
 
@@ -6370,7 +6370,7 @@
 
     if-eqz p0, :cond_2
 
-    sget-object v9, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object v0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     invoke-virtual {p0}, Lcom/faceunity/core/entity/FUCustomTexture;->getXSize()F
 
@@ -6400,8 +6400,6 @@
 
     move-result v8
 
-    move-object v0, v9
-
     move v1, p1
 
     move v2, p2
@@ -6410,9 +6408,9 @@
 
     invoke-virtual {p0}, Lcom/faceunity/core/entity/FUCustomTexture;->getTextureId()I
 
-    move-result p3
+    move-result p1
 
-    if-lez p3, :cond_0
+    if-lez p1, :cond_0
 
     invoke-virtual {p0}, Lcom/faceunity/core/entity/FUCustomTexture;->getTextureId()I
 
@@ -6426,22 +6424,16 @@
 
     move-result v5
 
-    move-object v0, v9
-
-    move v1, p1
-
-    move v2, p2
-
     invoke-virtual/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController;->setBackgroundTextureId(IIIII)I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/faceunity/core/entity/FUCustomTexture;->getTextureId()I
 
-    move-result p3
+    move-result p1
 
-    if-nez p3, :cond_1
+    if-nez p1, :cond_1
 
     invoke-virtual {p0}, Lcom/faceunity/core/entity/FUCustomTexture;->getTextureId()I
 
@@ -6454,12 +6446,6 @@
     invoke-virtual {p0}, Lcom/faceunity/core/entity/FUCustomTexture;->getHeight()I
 
     move-result v5
-
-    move-object v0, v9
-
-    move v1, p1
-
-    move v2, p2
 
     invoke-virtual/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController;->setBackgroundTextureId(IIIII)I
 
@@ -6478,16 +6464,9 @@
 
     move-result v5
 
-    move-object v0, v9
-
-    move v1, p1
-
-    move v2, p2
-
     invoke-virtual/range {v0 .. v5}, Lcom/faceunity/core/support/FUSDKController;->setBackgroundTexture(II[BII)I
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -6520,7 +6499,6 @@
 
     move-result-object v1
 
-    :cond_0
     :goto_0
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
@@ -6569,54 +6547,59 @@
     .line 16
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v2
+    move-result-object p0
 
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_0
+    move-object p0, v4
 
     goto :goto_0
 
-    .line 17
     :cond_1
+    move-object v4, p0
+
+    .line 17
     invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
 
-    move-result v1
+    move-result p0
 
-    if-nez v1, :cond_2
+    if-nez p0, :cond_2
 
     .line 18
-    sget-object v1, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object p0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
-    invoke-static {v0}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v0}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v0
 
-    invoke-virtual {v1, p1, v0}, Lcom/faceunity/core/support/FUSDKController;->unbindItemsFromInstance(I[I)I
+    invoke-virtual {p0, p1, v0}, Lcom/faceunity/core/support/FUSDKController;->unbindItemsFromInstance(I[I)I
 
     .line 19
     :cond_2
     invoke-interface {p2}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object p1
+    move-result-object p0
 
     :goto_1
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result p2
+    move-result p1
 
-    if-eqz p2, :cond_3
+    if-eqz p1, :cond_3
 
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object p2
+    move-result-object p1
 
-    check-cast p2, Lcom/faceunity/core/entity/FUBundleData;
+    check-cast p1, Lcom/faceunity/core/entity/FUBundleData;
 
     .line 20
-    invoke-virtual {p2}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-virtual {p0, p2}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->destroyBundle(Ljava/lang/String;)V
+    invoke-virtual {v4, p1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->destroyBundle(Ljava/lang/String;)V
 
     goto :goto_1
 
@@ -6677,13 +6660,13 @@
     return-void
 .end method
 
-.method public final doActionAdapter(ZLzf/a;)V
+.method public final doActionAdapter(ZLCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(Z",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -6698,28 +6681,27 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, p2}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueBackgroundEvent(Lzf/a;)V
+    invoke-virtual {p0, p2}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueBackgroundEvent(LCf/a;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMFUAvatarThreadSchedule()Lcom/faceunity/core/schedule/FUThreadSchedule;
 
     move-result-object p0
 
-    invoke-virtual {p0, p2}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueGLEvent(Lzf/a;)V
+    invoke-virtual {p0, p2}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueGLEvent(LCf/a;)V
 
-    :goto_0
     return-void
 .end method
 
-.method public final doActionBackgroundGL(ZLzf/a;)V
+.method public final doActionBackgroundGL(ZLCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(Z",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -6732,32 +6714,31 @@
 
     new-instance p1, Lcom/faceunity/core/avatar/control/BaseAvatarController$doActionBackgroundGL$1;
 
-    invoke-direct {p1, p0, p2}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doActionBackgroundGL$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;Lzf/a;)V
+    invoke-direct {p1, p0, p2}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doActionBackgroundGL$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;LCf/a;)V
 
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(Lzf/a;)V
+    invoke-virtual {p0, p1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(LCf/a;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMFUAvatarThreadSchedule()Lcom/faceunity/core/schedule/FUThreadSchedule;
 
     move-result-object p0
 
-    invoke-virtual {p0, p2}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueGLEvent(Lzf/a;)V
+    invoke-virtual {p0, p2}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueGLEvent(LCf/a;)V
 
-    :goto_0
     return-void
 .end method
 
-.method public final doAvatarActionAdapter(JZLzf/l;)V
+.method public final doAvatarActionAdapter(JZLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(JZ",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -6770,28 +6751,27 @@
 
     new-instance p3, Lcom/faceunity/core/avatar/control/BaseAvatarController$doAvatarActionAdapter$1;
 
-    invoke-direct {p3, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doAvatarActionAdapter$1;-><init>(Lzf/l;)V
+    invoke-direct {p3, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doAvatarActionAdapter$1;-><init>(LCf/l;)V
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackground(JLzf/a;)V
+    invoke-direct {p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionBackground(JLCf/a;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-virtual {p0, p1, p2, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionGL(JLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionGL(JLCf/l;)V
 
-    :goto_0
     return-void
 .end method
 
-.method public final doAvatarActionBackgroundGL(JZLzf/l;)V
+.method public final doAvatarActionBackgroundGL(JZLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(JZ",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -6804,28 +6784,27 @@
 
     new-instance p3, Lcom/faceunity/core/avatar/control/BaseAvatarController$doAvatarActionBackgroundGL$1;
 
-    invoke-direct {p3, p0, p1, p2, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doAvatarActionBackgroundGL$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLzf/l;)V
+    invoke-direct {p3, p0, p1, p2, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doAvatarActionBackgroundGL$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLCf/l;)V
 
-    invoke-virtual {p0, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(Lzf/a;)V
+    invoke-virtual {p0, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(LCf/a;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-virtual {p0, p1, p2, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionGL(JLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doAvatarActionGL(JLCf/l;)V
 
-    :goto_0
     return-void
 .end method
 
-.method public final doAvatarActionGL(JLzf/l;)V
+.method public final doAvatarActionGL(JLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -6836,20 +6815,20 @@
 
     new-instance v0, Lcom/faceunity/core/avatar/control/BaseAvatarController$doAvatarActionGL$1;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doAvatarActionGL$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLzf/l;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doAvatarActionGL$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLCf/l;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doGLThreadAction(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doGLThreadAction(LCf/a;)V
 
     return-void
 .end method
 
-.method public final doBackgroundAction(Lzf/a;)V
+.method public final doBackgroundAction(LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -6862,18 +6841,18 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueBackgroundEvent(Lzf/a;)V
+    invoke-virtual {p0, p1}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueBackgroundEvent(LCf/a;)V
 
     return-void
 .end method
 
-.method public final doGLThreadAction(Lzf/a;)V
+.method public final doGLThreadAction(LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -6886,20 +6865,20 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueGLEvent(Lzf/a;)V
+    invoke-virtual {p0, p1}, Lcom/faceunity/core/schedule/FUThreadSchedule;->queueGLEvent(LCf/a;)V
 
     return-void
 .end method
 
-.method public final doSceneActionAdapter(JZLzf/l;)V
+.method public final doSceneActionAdapter(JZLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(JZ",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -6912,28 +6891,27 @@
 
     new-instance p3, Lcom/faceunity/core/avatar/control/BaseAvatarController$doSceneActionAdapter$1;
 
-    invoke-direct {p3, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doSceneActionAdapter$1;-><init>(Lzf/l;)V
+    invoke-direct {p3, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doSceneActionAdapter$1;-><init>(LCf/l;)V
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackground(JLzf/a;)V
+    invoke-direct {p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionBackground(JLCf/a;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-virtual {p0, p1, p2, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionGL(JLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionGL(JLCf/l;)V
 
-    :goto_0
     return-void
 .end method
 
-.method public final doSceneActionBackgroundGL(JZLzf/l;)V
+.method public final doSceneActionBackgroundGL(JZLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(JZ",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -6946,28 +6924,27 @@
 
     new-instance p3, Lcom/faceunity/core/avatar/control/BaseAvatarController$doSceneActionBackgroundGL$1;
 
-    invoke-direct {p3, p0, p1, p2, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doSceneActionBackgroundGL$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLzf/l;)V
+    invoke-direct {p3, p0, p1, p2, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doSceneActionBackgroundGL$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLCf/l;)V
 
-    invoke-virtual {p0, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(Lzf/a;)V
+    invoke-virtual {p0, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(LCf/a;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-virtual {p0, p1, p2, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionGL(JLzf/l;)V
+    invoke-virtual {p0, p1, p2, p4}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doSceneActionGL(JLCf/l;)V
 
-    :goto_0
     return-void
 .end method
 
-.method public final doSceneActionGL(JLzf/l;)V
+.method public final doSceneActionGL(JLCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -6978,9 +6955,9 @@
 
     new-instance v0, Lcom/faceunity/core/avatar/control/BaseAvatarController$doSceneActionGL$1;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doSceneActionGL$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLzf/l;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController$doSceneActionGL$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;JLCf/l;)V
 
-    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doGLThreadAction(Lzf/a;)V
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doGLThreadAction(LCf/a;)V
 
     return-void
 .end method
@@ -7047,9 +7024,9 @@
 .method public final getMBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mBundleManager$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mBundleManager$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -7069,9 +7046,9 @@
 .method public final getMFUAvatarDataConverter()Lcom/faceunity/core/avatar/business/AvatarDataConverter;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mFUAvatarDataConverter$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/avatar/control/BaseAvatarController;->mFUAvatarDataConverter$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -7137,7 +7114,7 @@
 
     invoke-virtual {p0, p1}, Lcom/faceunity/core/support/FUSDKController;->enableBinaryShaderProgram(Z)I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object p0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
@@ -7150,7 +7127,6 @@
 
     invoke-virtual {p0, p1}, Lcom/faceunity/core/support/FUSDKController;->setBinaryShaderProgramDirectory(Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -7213,7 +7189,7 @@
 
     const-string v1, "  path:"
 
-    invoke-static {v0, p0, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p0, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -7287,7 +7263,7 @@
 
     invoke-direct {v1, p0, v0}, Lcom/faceunity/core/avatar/control/BaseAvatarController$release$1;-><init>(Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/CountDownLatch;)V
 
-    invoke-virtual {p0, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(Lzf/a;)V
+    invoke-virtual {p0, v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->doBackgroundAction(LCf/a;)V
 
     invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->await()V
 
@@ -7297,12 +7273,11 @@
 
     invoke-virtual {p0}, Lcom/faceunity/core/schedule/FUThreadSchedule;->releaseThread()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->releaseControllerSource()V
 
-    :goto_0
     return-void
 .end method
 
@@ -7413,20 +7388,20 @@
 
     if-lez v0, :cond_0
 
-    sget-object v1, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object p0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     filled-new-array {v0}, [I
 
     move-result-object v0
 
-    invoke-virtual {v1, p1, v0}, Lcom/faceunity/core/support/FUSDKController;->unbindItemsFromScene(I[I)I
+    invoke-virtual {p0, p1, v0}, Lcom/faceunity/core/support/FUSDKController;->unbindItemsFromScene(I[I)I
 
     :cond_0
     invoke-virtual {p2}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->destroyBundle(Ljava/lang/String;)V
+    invoke-virtual {v1, p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->destroyBundle(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -7472,51 +7447,56 @@
 
     invoke-static/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->removeReferenceCount$default(Lcom/faceunity/core/avatar/control/BaseAvatarController;Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;IILjava/lang/Object;)V
 
-    sget-object v1, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object p0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     filled-new-array {v0}, [I
 
     move-result-object v0
 
-    invoke-virtual {v1, p1, v0}, Lcom/faceunity/core/support/FUSDKController;->unbindItemsFromScene(I[I)I
+    invoke-virtual {p0, p1, v0}, Lcom/faceunity/core/support/FUSDKController;->unbindItemsFromScene(I[I)I
+
+    goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
+    move-object v1, p0
 
-    move-result-object v0
+    :goto_0
+    invoke-virtual {v1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->getMBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
+
+    move-result-object p0
 
     invoke-virtual {p3}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v0, v1}, Lcom/faceunity/core/bundle/FUBundleManager;->getBundleHandle(Ljava/lang/String;)I
+    invoke-virtual {p0, v0}, Lcom/faceunity/core/bundle/FUBundleManager;->getBundleHandle(Ljava/lang/String;)I
 
-    move-result v0
+    move-result p0
 
-    if-lez v0, :cond_2
+    if-lez p0, :cond_2
 
-    sget-object v1, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object v0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
-    filled-new-array {v0}, [I
+    filled-new-array {p0}, [I
 
     move-result-object v2
 
-    invoke-virtual {v1, p1, v2}, Lcom/faceunity/core/support/FUSDKController;->bindItemsToScene(I[I)I
+    invoke-virtual {v0, p1, v2}, Lcom/faceunity/core/support/FUSDKController;->bindItemsToScene(I[I)I
 
-    instance-of v1, p3, Lcom/faceunity/core/entity/FUSceneCustomTextureBundleData;
+    instance-of v0, p3, Lcom/faceunity/core/entity/FUSceneCustomTextureBundleData;
 
-    if-eqz v1, :cond_1
+    if-eqz v0, :cond_1
 
     check-cast p3, Lcom/faceunity/core/entity/FUSceneCustomTextureBundleData;
 
-    invoke-virtual {p0, p1, v0, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->applySetCustomTexture$lib_core_release(IILcom/faceunity/core/entity/FUSceneCustomTextureBundleData;)V
+    invoke-virtual {v1, p1, p0, p3}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->applySetCustomTexture$lib_core_release(IILcom/faceunity/core/entity/FUSceneCustomTextureBundleData;)V
 
     :cond_1
     invoke-virtual {p2}, Lcom/faceunity/core/entity/FUBundleData;->getPath()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->destroyBundle(Ljava/lang/String;)V
+    invoke-virtual {v1, p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->destroyBundle(Ljava/lang/String;)V
 
     :cond_2
     return-void

@@ -329,7 +329,7 @@
 
     const-string v0, "AudioFocusManager"
 
-    invoke-static {p1, p0, v0}, LA/Y;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p0, v0}, LB2/m;->m(ILjava/lang/String;Ljava/lang/String;)V
 
     return-void
 
@@ -363,7 +363,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/AudioFocusManager;->setAudioFocusState(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     :goto_0
@@ -375,7 +375,6 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/AudioFocusManager;->setAudioFocusState(I)V
 
-    :goto_1
     return-void
 .end method
 
@@ -549,7 +548,7 @@
 
     if-ne v0, p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iput p1, p0, Lcom/google/android/exoplayer2/AudioFocusManager;->audioFocusState:I
@@ -572,7 +571,7 @@
 
     if-nez v0, :cond_2
 
-    return-void
+    goto :goto_1
 
     :cond_2
     iput p1, p0, Lcom/google/android/exoplayer2/AudioFocusManager;->volumeMultiplier:F
@@ -584,6 +583,7 @@
     invoke-interface {p0, p1}, Lcom/google/android/exoplayer2/AudioFocusManager$PlayerControl;->setVolumeMultiplier(F)V
 
     :cond_3
+    :goto_1
     return-void
 .end method
 
@@ -601,7 +601,9 @@
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
     :goto_0
@@ -621,13 +623,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 
@@ -721,7 +722,9 @@
 
     if-eqz p1, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0
@@ -731,7 +734,9 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/AudioFocusManager;->requestAudioFocus()I
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_2
     return v0

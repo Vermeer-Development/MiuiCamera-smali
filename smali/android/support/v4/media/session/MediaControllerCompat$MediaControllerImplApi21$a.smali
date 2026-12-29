@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public final H(Landroid/support/v4/media/session/ParcelableVolumeInfo;)V
+.method public final C(Landroid/support/v4/media/session/ParcelableVolumeInfo;)V
     .locals 0
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -30,7 +30,7 @@
     throw p0
 .end method
 
-.method public final N()V
+.method public final J()V
     .locals 0
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -45,7 +45,7 @@
     throw p0
 .end method
 
-.method public final a0()V
+.method public final V()V
     .locals 0
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -60,7 +60,7 @@
     throw p0
 .end method
 
-.method public final d0()V
+.method public final Z()V
     .locals 0
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -90,7 +90,7 @@
     throw p0
 .end method
 
-.method public final z()V
+.method public final w()V
     .locals 0
     .annotation system Ldalvik/annotation/Throws;
         value = {

@@ -21,9 +21,9 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lnet/majorkernelpanic/streaming/video/VideoQuality;
+    new-instance v0, Lnet/majorkernelpanic/streaming/video/VideoQuality;
 
     const/16 v4, 0x14
 
@@ -35,11 +35,9 @@
 
     const/16 v3, 0x90
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lnet/majorkernelpanic/streaming/video/VideoQuality;-><init>(IIIII)V
 
-    sput-object v6, Lnet/majorkernelpanic/streaming/video/VideoQuality;->DEFAULT_VIDEO_QUALITY:Lnet/majorkernelpanic/streaming/video/VideoQuality;
+    sput-object v0, Lnet/majorkernelpanic/streaming/video/VideoQuality;->DEFAULT_VIDEO_QUALITY:Lnet/majorkernelpanic/streaming/video/VideoQuality;
 
     return-void
 .end method
@@ -63,9 +61,9 @@
 .end method
 
 .method public static copyOf(Lnet/majorkernelpanic/streaming/video/VideoQuality;)Lnet/majorkernelpanic/streaming/video/VideoQuality;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lnet/majorkernelpanic/streaming/video/VideoQuality;
+    new-instance v0, Lnet/majorkernelpanic/streaming/video/VideoQuality;
 
     iget v1, p0, Lnet/majorkernelpanic/streaming/video/VideoQuality;->encoder:I
 
@@ -77,11 +75,9 @@
 
     iget v5, p0, Lnet/majorkernelpanic/streaming/video/VideoQuality;->bitRate:I
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lnet/majorkernelpanic/streaming/video/VideoQuality;-><init>(IIIII)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static parseQuality(Ljava/lang/String;Ljava/lang/String;)Lnet/majorkernelpanic/streaming/video/VideoQuality;
@@ -99,7 +95,7 @@
 
     if-eqz p0, :cond_2
 
-    const-string/jumbo v3, "video/avc"
+    const-string v3, "video/avc"
 
     invoke-virtual {p0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -112,7 +108,7 @@
     goto :goto_0
 
     :cond_0
-    const-string/jumbo v3, "video/hevc"
+    const-string v3, "video/hevc"
 
     invoke-virtual {p0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -229,7 +225,9 @@
 
     if-ne p1, p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1
@@ -263,7 +261,7 @@
     :goto_0
     const-string v1, ": ("
 
-    invoke-static {v0, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -271,7 +269,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "x"
+    const-string v1, "x"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

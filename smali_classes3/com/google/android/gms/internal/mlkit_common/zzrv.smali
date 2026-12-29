@@ -175,7 +175,7 @@
     goto :goto_0
 
     :cond_0
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_common/zzrx;
+    new-instance v2, Lcom/google/android/gms/internal/mlkit_common/zzrx;
 
     iget-boolean v5, p0, Lcom/google/android/gms/internal/mlkit_common/zzrv;->zzc:Z
 
@@ -185,11 +185,9 @@
 
     const/4 v10, 0x0
 
-    move-object v2, v0
-
     invoke-direct/range {v2 .. v10}, Lcom/google/android/gms/internal/mlkit_common/zzrx;-><init>(Lcom/google/android/gms/internal/mlkit_common/zzmu;Ljava/lang/String;ZZLcom/google/mlkit/common/sdkinternal/ModelType;Lcom/google/android/gms/internal/mlkit_common/zzna;ILcom/google/android/gms/internal/mlkit_common/zzrw;)V
 
-    return-object v0
+    return-object v2
 
     :cond_1
     :goto_0

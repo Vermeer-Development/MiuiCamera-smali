@@ -67,39 +67,37 @@
 
     const/4 v5, 0x1
 
-    move v0, p5
-
-    move v1, p7
+    move v4, p1
 
     move v2, p2
 
     move v3, p3
 
-    move v4, p1
+    move v0, p5
+
+    move v1, p7
 
     invoke-static/range {v0 .. v5}, Lcom/google/android/material/transition/TransitionUtils;->lerp(FFFFFZ)F
 
-    move-result v0
+    move-result p0
 
-    div-float p1, v0, p5
+    div-float p1, p0, v0
 
-    div-float p2, v0, p7
+    div-float p2, p0, v1
 
     mul-float p3, p4, p1
 
     mul-float p5, p6, p2
 
-    new-instance p7, Lcom/google/android/material/transition/FitModeResult;
+    move p4, p0
 
-    move-object p0, p7
+    new-instance p0, Lcom/google/android/material/transition/FitModeResult;
 
-    move p4, v0
-
-    move p6, v0
+    move p6, p4
 
     invoke-direct/range {p0 .. p6}, Lcom/google/android/material/transition/FitModeResult;-><init>(FFFFFF)V
 
-    return-object p7
+    return-object p0
 .end method
 
 .method public shouldMaskStartBounds(Lcom/google/android/material/transition/FitModeResult;)Z
@@ -115,11 +113,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

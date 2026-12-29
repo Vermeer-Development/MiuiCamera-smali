@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/util/LruCacheKt;->lruCache(ILzf/p;Lzf/l;Lzf/r;)Landroid/util/LruCache;
+    value = Landroidx/core/util/LruCacheKt;->lruCache(ILCf/p;LCf/l;LCf/r;)Landroid/util/LruCache;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -38,7 +38,7 @@
         "evicted",
         "oldValue",
         "newValue",
-        "Lkf/A;",
+        "Lnf/x;",
         "entryRemoved",
         "(ZLjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V",
         "core-ktx_release"
@@ -54,31 +54,31 @@
 
 
 # instance fields
-.field final synthetic $create:Lzf/l;
+.field final synthetic $create:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "TK;TV;>;"
         }
     .end annotation
 .end field
 
-.field final synthetic $onEntryRemoved:Lzf/r;
+.field final synthetic $onEntryRemoved:LCf/r;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/r<",
+            "LCf/r<",
             "Ljava/lang/Boolean;",
             "TK;TV;TV;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 .end field
 
-.field final synthetic $sizeOf:Lzf/p;
+.field final synthetic $sizeOf:LCf/p;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/p<",
+            "LCf/p<",
             "TK;TV;",
             "Ljava/lang/Integer;",
             ">;"
@@ -88,31 +88,31 @@
 
 
 # direct methods
-.method public constructor <init>(ILzf/p;Lzf/l;Lzf/r;)V
+.method public constructor <init>(ILCf/p;LCf/l;LCf/r;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I",
-            "Lzf/p<",
+            "LCf/p<",
             "-TK;-TV;",
             "Ljava/lang/Integer;",
             ">;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TK;+TV;>;",
-            "Lzf/r<",
+            "LCf/r<",
             "-",
             "Ljava/lang/Boolean;",
             "-TK;-TV;-TV;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p2, p0, Landroidx/core/util/LruCacheKt$lruCache$4;->$sizeOf:Lzf/p;
+    iput-object p2, p0, Landroidx/core/util/LruCacheKt$lruCache$4;->$sizeOf:LCf/p;
 
-    iput-object p3, p0, Landroidx/core/util/LruCacheKt$lruCache$4;->$create:Lzf/l;
+    iput-object p3, p0, Landroidx/core/util/LruCacheKt$lruCache$4;->$create:LCf/l;
 
-    iput-object p4, p0, Landroidx/core/util/LruCacheKt$lruCache$4;->$onEntryRemoved:Lzf/r;
+    iput-object p4, p0, Landroidx/core/util/LruCacheKt$lruCache$4;->$onEntryRemoved:LCf/r;
 
     invoke-direct {p0, p1}, Landroid/util/LruCache;-><init>(I)V
 
@@ -129,9 +129,9 @@
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/core/util/LruCacheKt$lruCache$4;->$create:Lzf/l;
+    iget-object p0, p0, Landroidx/core/util/LruCacheKt$lruCache$4;->$create:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -146,13 +146,13 @@
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/core/util/LruCacheKt$lruCache$4;->$onEntryRemoved:Lzf/r;
+    iget-object p0, p0, Landroidx/core/util/LruCacheKt$lruCache$4;->$onEntryRemoved:LCf/r;
 
     invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p1
 
-    invoke-interface {p0, p1, p2, p3, p4}, Lzf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2, p3, p4}, LCf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -165,9 +165,9 @@
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/core/util/LruCacheKt$lruCache$4;->$sizeOf:Lzf/p;
+    iget-object p0, p0, Landroidx/core/util/LruCacheKt$lruCache$4;->$sizeOf:LCf/p;
 
-    invoke-interface {p0, p1, p2}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 

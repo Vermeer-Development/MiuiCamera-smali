@@ -32,7 +32,7 @@
         "(Landroidx/savedstate/SavedStateRegistry;Landroidx/lifecycle/Lifecycle;Ljava/lang/String;Landroid/os/Bundle;)Landroidx/lifecycle/SavedStateHandleController;",
         "Landroidx/lifecycle/ViewModel;",
         "viewModel",
-        "Lkf/A;",
+        "Lnf/x;",
         "attachHandleIfNeeded",
         "(Landroidx/lifecycle/ViewModel;Landroidx/savedstate/SavedStateRegistry;Landroidx/lifecycle/Lifecycle;)V",
         "tryToAddRecreator",
@@ -184,7 +184,7 @@
 
     invoke-virtual {p2, p0}, Landroidx/lifecycle/Lifecycle;->addObserver(Landroidx/lifecycle/LifecycleObserver;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -192,6 +192,5 @@
 
     invoke-virtual {p1, p0}, Landroidx/savedstate/SavedStateRegistry;->runOnNextRecreation(Ljava/lang/Class;)V
 
-    :goto_1
     return-void
 .end method

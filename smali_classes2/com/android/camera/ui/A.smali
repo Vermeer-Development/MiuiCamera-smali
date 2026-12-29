@@ -1,17 +1,46 @@
-.class public interface abstract Lcom/android/camera/ui/A;
+.class public final synthetic Lcom/android/camera/ui/A;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+
+
+# instance fields
+.field public final synthetic a:Landroid/view/View;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/view/View;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera/ui/A;->a:Landroid/view/View;
+
+    return-void
+.end method
+
 
 # virtual methods
-.method public abstract a(I)V
-.end method
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
+    .locals 1
 
-.method public abstract b()V
-.end method
+    sget v0, Lcom/android/camera/ui/FocusView;->L0:I
 
-.method public abstract c()V
-.end method
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
-.method public abstract d()V
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Float;
+
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    move-result p1
+
+    iget-object p0, p0, Lcom/android/camera/ui/A;->a:Landroid/view/View;
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
+
+    return-void
 .end method

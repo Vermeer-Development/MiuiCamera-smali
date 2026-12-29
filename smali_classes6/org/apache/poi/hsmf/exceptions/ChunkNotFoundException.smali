@@ -26,7 +26,7 @@
     const-string v0, " was named, but not found in POIFS object"
 
     .line 3
-    invoke-static {p1, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

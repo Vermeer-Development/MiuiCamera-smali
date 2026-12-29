@@ -43,7 +43,7 @@
 
     if-nez v1, :cond_0
 
-    return p2
+    goto :goto_0
 
     :cond_0
     iget v2, v0, Landroidx/recyclerview/widget/ItemTouchHelper;->mOverdrawChildPosition:I
@@ -72,11 +72,11 @@
     :cond_2
     if-ge p2, v2, :cond_3
 
-    goto :goto_0
+    :goto_0
+    return p2
 
     :cond_3
     add-int/lit8 p2, p2, 0x1
 
-    :goto_0
     return p2
 .end method

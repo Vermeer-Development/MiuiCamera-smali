@@ -37,7 +37,7 @@
         "lifecycleImpact",
         "Landroidx/fragment/app/FragmentStateManager;",
         "fragmentStateManager",
-        "Lkf/A;",
+        "Lnf/x;",
         "enqueue",
         "(Landroidx/fragment/app/SpecialEffectsController$Operation$State;Landroidx/fragment/app/SpecialEffectsController$Operation$LifecycleImpact;Landroidx/fragment/app/FragmentStateManager;)V",
         "updateFinalState",
@@ -266,19 +266,19 @@
 
     invoke-interface {p1, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    new-instance p1, Landroidx/fragment/app/r;
+    new-instance p1, Landroidx/fragment/app/p;
 
-    invoke-direct {p1, p0, v1}, Landroidx/fragment/app/r;-><init>(Landroidx/fragment/app/SpecialEffectsController;Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;)V
-
-    invoke-virtual {v1, p1}, Landroidx/fragment/app/SpecialEffectsController$Operation;->addCompletionListener(Ljava/lang/Runnable;)V
-
-    new-instance p1, Landroidx/fragment/app/s;
-
-    invoke-direct {p1, p0, v1}, Landroidx/fragment/app/s;-><init>(Landroidx/fragment/app/SpecialEffectsController;Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;)V
+    invoke-direct {p1, p0, v1}, Landroidx/fragment/app/p;-><init>(Landroidx/fragment/app/SpecialEffectsController;Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;)V
 
     invoke-virtual {v1, p1}, Landroidx/fragment/app/SpecialEffectsController$Operation;->addCompletionListener(Ljava/lang/Runnable;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    new-instance p1, Landroidx/fragment/app/q;
+
+    invoke-direct {p1, p0, v1}, Landroidx/fragment/app/q;-><init>(Landroidx/fragment/app/SpecialEffectsController;Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;)V
+
+    invoke-virtual {v1, p1}, Landroidx/fragment/app/SpecialEffectsController$Operation;->addCompletionListener(Ljava/lang/Runnable;)V
+
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -321,7 +321,7 @@
 
     iget-object p1, p1, Landroidx/fragment/app/Fragment;->mView:Landroid/view/View;
 
-    const-string v1, "operation.fragment.mView"
+    const-string/jumbo v1, "operation.fragment.mView"
 
     invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -551,16 +551,16 @@
 
     check-cast v2, Ljava/lang/Iterable;
 
-    invoke-static {v0, v2}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v0, v2}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     goto :goto_1
 
     :cond_1
-    invoke-static {v0}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {v0}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object p1
 
-    invoke-static {p1}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {p1}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object p1
 
@@ -657,7 +657,7 @@
 .method public final applyContainerChangesToOperation$fragment_release(Landroidx/fragment/app/SpecialEffectsController$Operation;)V
     .locals 3
 
-    const-string v0, "operation"
+    const-string/jumbo v0, "operation"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -679,7 +679,7 @@
 
     move-result-object v1
 
-    const-string v2, "operation.fragment.requireView()"
+    const-string/jumbo v2, "operation.fragment.requireView()"
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -717,7 +717,7 @@
         }
     .end annotation
 
-    const-string v0, "operations"
+    const-string/jumbo v0, "operations"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -752,16 +752,16 @@
 
     check-cast v3, Ljava/lang/Iterable;
 
-    invoke-static {v1, v3}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v1, v3}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     goto :goto_0
 
     :cond_0
-    invoke-static {v1}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {v1}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object v1
 
-    invoke-static {v1}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v1}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object v1
 
@@ -813,7 +813,7 @@
     goto :goto_2
 
     :cond_2
-    invoke-static {v0}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v0}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object p0
 
@@ -1110,7 +1110,7 @@
 
     check-cast v0, Ljava/util/Collection;
 
-    invoke-static {v0}, Llf/t;->o0(Ljava/util/Collection;)Ljava/util/ArrayList;
+    invoke-static {v0}, Lof/u;->q0(Ljava/util/Collection;)Ljava/util/ArrayList;
 
     move-result-object v0
 
@@ -1194,7 +1194,7 @@
 
     check-cast v3, Ljava/util/Collection;
 
-    invoke-static {v3}, Llf/t;->o0(Ljava/util/Collection;)Ljava/util/ArrayList;
+    invoke-static {v3}, Lof/u;->q0(Ljava/util/Collection;)Ljava/util/ArrayList;
 
     move-result-object v3
 
@@ -1274,7 +1274,7 @@
 
     check-cast v3, Ljava/util/Collection;
 
-    invoke-static {v3}, Llf/t;->o0(Ljava/util/Collection;)Ljava/util/ArrayList;
+    invoke-static {v3}, Lof/u;->q0(Ljava/util/Collection;)Ljava/util/ArrayList;
 
     move-result-object v3
 
@@ -1460,7 +1460,7 @@
 
     check-cast v9, Ljava/lang/Iterable;
 
-    invoke-static {v6, v9}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v6, v9}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     goto :goto_7
 
@@ -1532,7 +1532,7 @@
     invoke-static {p0, v0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_14
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -1585,7 +1585,7 @@
 
     check-cast v3, Ljava/util/Collection;
 
-    invoke-static {v3}, Llf/t;->o0(Ljava/util/Collection;)Ljava/util/ArrayList;
+    invoke-static {v3}, Lof/u;->q0(Ljava/util/Collection;)Ljava/util/ArrayList;
 
     move-result-object v3
 
@@ -1681,7 +1681,7 @@
 
     check-cast v3, Ljava/util/Collection;
 
-    invoke-static {v3}, Llf/t;->o0(Ljava/util/Collection;)Ljava/util/ArrayList;
+    invoke-static {v3}, Lof/u;->q0(Ljava/util/Collection;)Ljava/util/ArrayList;
 
     move-result-object v3
 
@@ -1768,7 +1768,7 @@
     goto :goto_2
 
     :cond_6
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1882,13 +1882,10 @@
 
     if-eq p1, p0, :cond_3
 
-    goto :goto_2
+    return-object v0
 
     :cond_3
-    move-object v0, v1
-
-    :goto_2
-    return-object v0
+    return-object v1
 .end method
 
 .method public final getContainer()Landroid/view/ViewGroup;
@@ -1960,7 +1957,7 @@
 
     iget-object v6, v6, Landroidx/fragment/app/Fragment;->mView:Landroid/view/View;
 
-    const-string v7, "operation.fragment.mView"
+    const-string/jumbo v7, "operation.fragment.mView"
 
     invoke-static {v6, v7}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2012,7 +2009,7 @@
     :goto_1
     iput-boolean v1, p0, Landroidx/fragment/app/SpecialEffectsController;->isContainerPostponed:Z
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -2093,16 +2090,16 @@
 
     check-cast v2, Ljava/lang/Iterable;
 
-    invoke-static {v1, v2}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v1, v2}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     goto :goto_0
 
     :cond_1
-    invoke-static {v1}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {v1}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object v0
 
-    invoke-static {v0}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v0}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object v0
 

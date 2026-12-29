@@ -306,16 +306,15 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return-object p1
 
     .line 3
     :cond_0
     invoke-static {p1, p2}, Lcom/google/protobuf/UnknownFieldSetLite;->mutableCopyOf(Lcom/google/protobuf/UnknownFieldSetLite;Lcom/google/protobuf/UnknownFieldSetLite;)Lcom/google/protobuf/UnknownFieldSetLite;
 
-    move-result-object p1
+    move-result-object p0
 
-    :goto_0
-    return-object p1
+    return-object p0
 .end method
 
 .method public bridge synthetic merge(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;

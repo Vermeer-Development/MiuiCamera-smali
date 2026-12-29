@@ -44,7 +44,7 @@
 
     iput-object p1, p0, Lmiuix/appcompat/internal/view/menu/ListMenuItemView;->l:Landroid/content/Context;
 
-    sget-object v0, LCh/a$m;->MenuView:[I
+    sget-object v0, LGh/a$m;->MenuView:[I
 
     const/4 v1, 0x0
 
@@ -52,7 +52,7 @@
 
     move-result-object p2
 
-    sget v0, LCh/a$m;->MenuView_android_itemBackground:I
+    sget v0, LGh/a$m;->MenuView_android_itemBackground:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -60,7 +60,7 @@
 
     iput-object v0, p0, Lmiuix/appcompat/internal/view/menu/ListMenuItemView;->h:Landroid/graphics/drawable/Drawable;
 
-    sget v0, LCh/a$m;->MenuView_android_itemTextAppearance:I
+    sget v0, LGh/a$m;->MenuView_android_itemTextAppearance:I
 
     const/4 v2, -0x1
 
@@ -70,7 +70,7 @@
 
     iput v0, p0, Lmiuix/appcompat/internal/view/menu/ListMenuItemView;->i:I
 
-    sget v0, LCh/a$m;->MenuView_preserveIconSpacing:I
+    sget v0, LGh/a$m;->MenuView_preserveIconSpacing:I
 
     invoke-virtual {p2, v0, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -277,7 +277,7 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    sget v0, LCh/a$h;->title:I
+    sget v0, LGh/a$h;->title:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -298,7 +298,7 @@
     invoke-virtual {v0, v1, v2}, Landroid/widget/TextView;->setTextAppearance(Landroid/content/Context;I)V
 
     :cond_0
-    sget v0, LCh/a$h;->shortcut:I
+    sget v0, LGh/a$h;->shortcut:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -371,7 +371,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/ListMenuItemView;->a:Lmiuix/appcompat/internal/view/menu/f;
@@ -392,7 +392,7 @@
 
     move-result-object v0
 
-    sget v2, LCh/a$j;->miuix_appcompat_list_menu_item_radio:I
+    sget v2, LGh/a$j;->miuix_appcompat_list_menu_item_radio:I
 
     invoke-virtual {v0, v2, p0, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
@@ -420,7 +420,7 @@
 
     move-result-object v0
 
-    sget v2, LCh/a$j;->miuix_appcompat_list_menu_item_checkbox:I
+    sget v2, LGh/a$j;->miuix_appcompat_list_menu_item_checkbox:I
 
     invoke-virtual {v0, v2, p0, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
@@ -469,7 +469,7 @@
 
     invoke-virtual {v2, v3}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_5
     iget-object p1, p0, Lmiuix/appcompat/internal/view/menu/ListMenuItemView;->e:Landroidx/appcompat/widget/AppCompatCheckBox;
@@ -511,7 +511,7 @@
 
     move-result-object v0
 
-    sget v2, LCh/a$j;->miuix_appcompat_list_menu_item_radio:I
+    sget v2, LGh/a$j;->miuix_appcompat_list_menu_item_radio:I
 
     invoke-virtual {v0, v2, p0, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
@@ -537,7 +537,7 @@
 
     move-result-object v0
 
-    sget v2, LCh/a$j;->miuix_appcompat_list_menu_item_checkbox:I
+    sget v2, LGh/a$j;->miuix_appcompat_list_menu_item_checkbox:I
 
     invoke-virtual {v0, v2, p0, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
@@ -603,7 +603,7 @@
 
     if-nez v2, :cond_2
 
-    return-void
+    goto :goto_4
 
     :cond_2
     iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/ListMenuItemView;->b:Landroidx/appcompat/widget/AppCompatImageView;
@@ -616,7 +616,7 @@
 
     if-nez v3, :cond_3
 
-    return-void
+    goto :goto_4
 
     :cond_3
     if-nez v2, :cond_4
@@ -625,7 +625,7 @@
 
     move-result-object v2
 
-    sget v3, LCh/a$j;->miuix_appcompat_list_menu_item_icon:I
+    sget v3, LGh/a$j;->miuix_appcompat_list_menu_item_icon:I
 
     invoke-virtual {v2, v3, p0, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
@@ -653,7 +653,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_4
+    return-void
 
     :cond_6
     :goto_2
@@ -719,7 +719,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lmiuix/appcompat/internal/view/menu/ListMenuItemView;->d:Landroid/widget/TextView;
@@ -737,6 +737,5 @@
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

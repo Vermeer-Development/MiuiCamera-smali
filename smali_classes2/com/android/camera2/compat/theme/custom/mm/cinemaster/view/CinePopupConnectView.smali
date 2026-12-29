@@ -193,39 +193,41 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->viewRoot:Landroid/view/View;
 
-    new-instance v1, LV1/k;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/j;
 
-    const/4 v2, 0x3
+    const/4 v2, 0x1
 
-    invoke-direct {v1, v2}, LV1/k;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/j;-><init>(I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->btnConnectStart:Landroid/widget/Button;
 
-    new-instance v1, LN2/a;
+    new-instance v1, LT1/a;
 
-    const/4 v2, 0x4
+    const/4 v2, 0x2
 
-    invoke-direct {v1, p0, v2}, LN2/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LT1/a;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->ivConCamera:Landroidx/appcompat/widget/AppCompatButton;
 
-    new-instance v1, LJ2/b;
+    new-instance v1, LJ1/g;
 
-    invoke-direct {v1, p0, v2}, LJ2/b;-><init>(Ljava/lang/Object;I)V
+    const/4 v2, 0x4
+
+    invoke-direct {v1, p0, v2}, LJ1/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->ivConMonitor:Landroidx/appcompat/widget/AppCompatButton;
 
-    new-instance v1, LN2/b;
+    new-instance v1, LJ1/h;
 
     const/4 v2, 0x3
 
-    invoke-direct {v1, p0, v2}, LN2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LJ1/h;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -312,21 +314,21 @@
 
     iput-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->tvConnectSubTitle:Landroid/widget/TextView;
 
-    sget v3, Lcom/android/camera/module/O;->a:I
+    sget v3, Lcom/android/camera/module/J;->a:I
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object v5
-
-    const-class v6, Lb0/j0;
-
-    invoke-virtual {v5, v6}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v5
 
-    new-instance v6, LA3/B;
+    const-class v6, Ld0/i0;
 
-    invoke-direct {v6, v3, v1}, LA3/B;-><init>(II)V
+    invoke-virtual {v5, v6}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object v5
+
+    new-instance v6, LC3/b0;
+
+    invoke-direct {v6, v3, v1}, LC3/b0;-><init>(II)V
 
     invoke-virtual {v5, v6}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -358,7 +360,7 @@
 
     move-result-object v5
 
-    const v6, 0x7f140526
+    const v6, 0x7f14056f
 
     invoke-virtual {v3, v6, v5}, Landroid/content/res/Resources;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -371,7 +373,7 @@
 
     move-result-object v3
 
-    const v6, 0x7f140525
+    const v6, 0x7f14056e
 
     filled-new-array {v5}, [Ljava/lang/Object;
 
@@ -414,9 +416,9 @@
 
     iput-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->btnConnectStart:Landroid/widget/Button;
 
-    const v5, 0x7f080d43
+    const v5, 0x7f080d47
 
-    invoke-static {v5, v3}, LY/e;->b(ILandroid/view/View;)V
+    invoke-static {v5, v3}, La0/e;->b(ILandroid/view/View;)V
 
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->btnConnectStart:Landroid/widget/Button;
 
@@ -434,7 +436,7 @@
 
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->btnConnectStart:Landroid/widget/Button;
 
-    invoke-static {v3}, Lq6/a;->h(Landroid/widget/TextView;)V
+    invoke-static {v3}, Ls6/a;->h(Landroid/widget/TextView;)V
 
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->btnConnectStart:Landroid/widget/Button;
 
@@ -444,7 +446,7 @@
 
     const v3, 0x7f0600a2
 
-    invoke-static {v3, v4}, LM/i;->g(I[Landroid/view/View;)V
+    invoke-static {v3, v4}, LO/h;->g(I[Landroid/view/View;)V
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -456,7 +458,7 @@
 
     move-result v3
 
-    invoke-static {v3}, LY/e;->a(I)Landroid/content/res/ColorStateList;
+    invoke-static {v3}, La0/e;->a(I)Landroid/content/res/ColorStateList;
 
     move-result-object v3
 
@@ -470,9 +472,9 @@
 
     iput-object v4, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->ivConCamera:Landroidx/appcompat/widget/AppCompatButton;
 
-    sget-object v5, Lc4/h;->a:Lc4/i;
+    sget-object v5, Le4/h;->a:Le4/i;
 
-    invoke-interface {v5}, Lc4/i;->a()I
+    invoke-interface {v5}, Le4/i;->a()I
 
     move-result v6
 
@@ -490,11 +492,11 @@
 
     invoke-virtual {v4, v1}, Landroid/view/View;->setSelected(Z)V
 
-    sget-object v4, LG7/b$b;->a:LG7/b;
+    sget-object v4, LI7/c$b;->a:LI7/c;
 
-    iget-object v4, v4, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v4, v4, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v4}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->Q1()Z
+    invoke-virtual {v4}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->Q1()Z
 
     move-result v4
 
@@ -546,7 +548,7 @@
 
     move-result-object v8
 
-    const v9, 0x7f1403fc
+    const v9, 0x7f140443
 
     invoke-virtual {v6, v9, v8}, Landroid/content/res/Resources;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -609,7 +611,7 @@
 
     iput-object v4, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->ivConMonitor:Landroidx/appcompat/widget/AppCompatButton;
 
-    invoke-interface {v5}, Lc4/i;->C()I
+    invoke-interface {v5}, Le4/i;->C()I
 
     move-result v5
 
@@ -647,7 +649,7 @@
 
     move-result-object v4
 
-    const v5, 0x7f140521
+    const v5, 0x7f14056a
 
     invoke-virtual {v4, v5}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -747,7 +749,7 @@
 
     move-result-object v4
 
-    invoke-static {v4}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v4}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v4
 
@@ -892,15 +894,15 @@
 
     iput-boolean p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->isCanRemoteControl:Z
 
-    new-instance p1, LUb/h;
+    new-instance p1, LWb/h;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     const-string p2, "key_multi_link_click"
 
-    iput-object p2, p1, LUb/h;->a:Ljava/lang/String;
+    iput-object p2, p1, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p2, LUb/f;
+    new-instance p2, LWb/f;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
@@ -908,37 +910,37 @@
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p2, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v0, p2, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p2, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v0, p2, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p2, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v0, p2, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p2, p1, LUb/h;->b:LUb/f;
+    iput-object p2, p1, LWb/h;->b:LWb/f;
 
-    new-instance p2, LZb/c;
+    new-instance p2, Lbc/c;
 
     iget-boolean p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->isCanRemoteControl:Z
 
-    invoke-static {p0}, LK3/a;->g(Z)Ljava/lang/String;
+    invoke-static {p0}, LH2/a;->j(Z)Ljava/lang/String;
 
     move-result-object p0
 
     const-string v0, "attr_remote"
 
-    invoke-direct {p2, v0, p0}, LZb/c;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p2, v0, p0}, Lbc/c;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p1, p2}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {p1, p2}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {p1}, LUb/h;->d()V
+    invoke-virtual {p1}, LWb/h;->d()V
 
     return-void
 .end method
@@ -946,13 +948,13 @@
 .method private lambda$initListener$5(Landroid/widget/CompoundButton;Z)V
     .locals 1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
     const-string v0, "pref_cinemaster_hibernation_state"
 
-    invoke-virtual {p1, v0, p2}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    invoke-virtual {p1, v0, p2}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
 
     iput-boolean p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->mIsScreenPromptEnable:Z
 
@@ -980,7 +982,7 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->loadingView:Landroid/view/View;
@@ -999,7 +1001,7 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->viewSelect:Landroid/view/View;
@@ -1010,22 +1012,21 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
 .method private static trackSelectMiShotRole(Ljava/lang/String;)V
     .locals 3
 
-    new-instance v0, LUb/h;
+    new-instance v0, LWb/h;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const-string v1, "key_multi_link_click"
 
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v1, LUb/f;
+    new-instance v1, LWb/f;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -1033,31 +1034,31 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v1, v0, LUb/h;->b:LUb/f;
+    iput-object v1, v0, LWb/h;->b:LWb/f;
 
-    new-instance v1, LZb/c;
+    new-instance v1, Lbc/c;
 
     const-string v2, "attr_device_role"
 
-    invoke-direct {v1, v2, p0}, LZb/c;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v2, p0}, Lbc/c;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {v0, v1}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {v0}, LUb/h;->d()V
+    invoke-virtual {v0}, LWb/h;->d()V
 
     return-void
 .end method
@@ -1111,7 +1112,7 @@
 
     const/4 v4, 0x1
 
-    invoke-static {v2, v4}, LY/a;->e(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v2, v4}, La0/a;->e(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v2
 
@@ -1219,7 +1220,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f140408
+    const v1, 0x7f14044f
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1232,7 +1233,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f140407
+    const v1, 0x7f14044e
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1249,7 +1250,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f140523
+    const v1, 0x7f14056c
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1262,7 +1263,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f140524
+    const v1, 0x7f14056d
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1374,7 +1375,7 @@
 
     move-result-object v1
 
-    const v4, 0x7f14051e
+    const v4, 0x7f140567
 
     invoke-virtual {v1, v4}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1390,11 +1391,11 @@
 
     const p1, 0x7f0600a0
 
-    invoke-static {p1, v1}, LM/i;->g(I[Landroid/view/View;)V
+    invoke-static {p1, v1}, LO/h;->g(I[Landroid/view/View;)V
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->btnConnectStart:Landroid/widget/Button;
 
-    const v1, 0x7f080d42
+    const v1, 0x7f080d46
 
     invoke-virtual {p1, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -1422,7 +1423,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f14051f
+    const v1, 0x7f140568
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1436,7 +1437,7 @@
 
     move-result-object p0
 
-    const v0, 0x7f140408
+    const v0, 0x7f14044f
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1444,7 +1445,7 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto/16 :goto_1
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->tvConnectTitle:Landroid/widget/TextView;
@@ -1453,7 +1454,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f140520
+    const v1, 0x7f140569
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1467,7 +1468,7 @@
 
     move-result-object p0
 
-    const v0, 0x7f140407
+    const v0, 0x7f14044e
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1475,7 +1476,7 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->viewSelect:Landroid/view/View;
@@ -1492,7 +1493,7 @@
 
     move-result-object v1
 
-    const v4, 0x7f14051d
+    const v4, 0x7f140566
 
     invoke-virtual {v1, v4}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1508,13 +1509,13 @@
 
     const p1, 0x7f0600a2
 
-    invoke-static {p1, v0}, LM/i;->g(I[Landroid/view/View;)V
+    invoke-static {p1, v0}, LO/h;->g(I[Landroid/view/View;)V
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->btnConnectStart:Landroid/widget/Button;
 
-    const v0, 0x7f080d43
+    const v0, 0x7f080d47
 
-    invoke-static {v0, p1}, LY/e;->b(ILandroid/view/View;)V
+    invoke-static {v0, p1}, La0/e;->b(ILandroid/view/View;)V
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupConnectView;->btnConnectStart:Landroid/widget/Button;
 
@@ -1536,7 +1537,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f140527
+    const v1, 0x7f140570
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1558,7 +1559,7 @@
 
     move-result-object p0
 
-    const v0, 0x7f140525
+    const v0, 0x7f14056e
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1572,7 +1573,6 @@
     :goto_0
     invoke-virtual {p1, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -1587,16 +1587,16 @@
 
     if-eqz v1, :cond_0
 
-    const v1, 0x7f080d42
+    const v1, 0x7f080d46
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
     goto :goto_0
 
     :cond_0
-    const v1, 0x7f080d43
+    const v1, 0x7f080d47
 
-    invoke-static {v1, v0}, LY/e;->b(ILandroid/view/View;)V
+    invoke-static {v1, v0}, La0/e;->b(ILandroid/view/View;)V
 
     :cond_1
     :goto_0
@@ -1632,7 +1632,7 @@
 
     move-result v0
 
-    invoke-static {v0}, LY/e;->a(I)Landroid/content/res/ColorStateList;
+    invoke-static {v0}, La0/e;->a(I)Landroid/content/res/ColorStateList;
 
     move-result-object v0
 

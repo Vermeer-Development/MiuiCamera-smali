@@ -67,7 +67,9 @@
     goto :goto_0
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_1
 
@@ -77,7 +79,8 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    :cond_1
+    return-object p0
 
     :goto_1
     const-string v0, "VivoDeviceIDHelper"
@@ -88,7 +91,5 @@
 
     invoke-static {v0, p1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_1
-    :goto_2
     return-object p0
 .end method

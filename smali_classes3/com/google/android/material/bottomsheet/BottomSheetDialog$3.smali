@@ -54,14 +54,13 @@
 
     invoke-virtual {p2, p0}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setDismissable(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x0
 
     invoke-virtual {p2, p0}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setDismissable(Z)V
 
-    :goto_0
     return-void
 .end method
 

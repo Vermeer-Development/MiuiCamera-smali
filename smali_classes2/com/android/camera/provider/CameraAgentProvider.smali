@@ -6,7 +6,8 @@
 # annotations
 .annotation system Ldalvik/annotation/MemberClasses;
     value = {
-        Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;
+        Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;,
+        Lcom/android/camera/provider/CameraAgentProvider$FunctionOutput;
     }
 .end annotation
 
@@ -51,7 +52,7 @@
 
 # virtual methods
 .method public final call(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
-    .locals 25
+    .locals 27
     .param p1    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -83,49 +84,49 @@
 
     const-string v7, "off"
 
-    const-string/jumbo v8, "watermark_leica_supported"
+    const-string/jumbo v9, "watermark_leica_supported"
 
-    const/4 v9, 0x3
+    const-string v10, "agent_supported_version"
 
-    const/4 v10, 0x2
+    const/4 v11, 0x3
 
-    new-instance v11, Landroid/os/Bundle;
+    new-instance v12, Landroid/os/Bundle;
 
-    invoke-direct {v11}, Landroid/os/Bundle;-><init>()V
+    invoke-direct {v12}, Landroid/os/Bundle;-><init>()V
 
-    const-string v12, "call "
+    const-string v13, "call "
 
-    invoke-static {v12, v1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v13, v1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v12
-
-    const/4 v13, 0x0
-
-    new-array v14, v13, [Ljava/lang/Object;
-
-    const-string v15, "CameraAgentProvider"
-
-    invoke-static {v15, v12, v14}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual/range {p1 .. p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result-object v13
 
     const/4 v14, 0x0
 
-    invoke-virtual/range {p1 .. p1}, Ljava/lang/String;->hashCode()I
+    new-array v15, v14, [Ljava/lang/Object;
 
-    move-result v16
+    const-string v8, "CameraAgentProvider"
 
-    sparse-switch v16, :sswitch_data_0
+    invoke-static {v8, v13, v15}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 v15, 0x0
+
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    move-result v18
+
+    sparse-switch v18, :sswitch_data_0
 
     :goto_0
-    const/4 v12, -0x1
+    const/4 v13, -0x1
 
     goto :goto_1
 
     :sswitch_0
-    const-string v12, "com.xiaomi.camera.rcs.REMOTE_CONTROL_REQUEST"
+    const-string v13, "com.xiaomi.camera.rcs.REMOTE_CONTROL_REQUEST"
 
-    invoke-virtual {v1, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v1, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -134,14 +135,14 @@
     goto :goto_0
 
     :cond_0
-    move v12, v10
+    const/4 v13, 0x4
 
     goto :goto_1
 
     :sswitch_1
-    const-string v12, "execute_action"
+    const-string v13, "is_foreground"
 
-    invoke-virtual {v1, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v1, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -150,12 +151,14 @@
     goto :goto_0
 
     :cond_1
-    const/4 v12, 0x1
+    move v13, v11
 
     goto :goto_1
 
     :sswitch_2
-    invoke-virtual {v1, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v13, "execute_action"
+
+    invoke-virtual {v1, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -164,205 +167,237 @@
     goto :goto_0
 
     :cond_2
-    move v12, v13
+    const/4 v13, 0x2
+
+    goto :goto_1
+
+    :sswitch_3
+    invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    const/4 v13, 0x1
+
+    goto :goto_1
+
+    :sswitch_4
+    invoke-virtual {v1, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_4
+
+    goto :goto_0
+
+    :cond_4
+    move v13, v14
 
     :goto_1
-    packed-switch v12, :pswitch_data_0
+    packed-switch v13, :pswitch_data_0
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->x()I
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->x()I
 
     move-result v0
 
     const-string v1, "dynamic_ddfid: "
 
-    invoke-static {v0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
-    new-array v2, v13, [Ljava/lang/Object;
+    new-array v2, v14, [Ljava/lang/Object;
 
-    invoke-static {v15, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     const-string v1, "dynamic_ddfid"
 
     int-to-long v2, v0
 
-    invoke-virtual {v11, v1, v2, v3}, Landroid/os/Bundle;->putLong(Ljava/lang/String;J)V
+    invoke-virtual {v12, v1, v2, v3}, Landroid/os/Bundle;->putLong(Ljava/lang/String;J)V
 
-    goto/16 :goto_1b
+    return-object v12
 
     :pswitch_0
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/R0;
+    const-class v1, LX3/R0;
 
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/x;
+    new-instance v1, LC/h3;
 
-    invoke-direct {v1, v10}, LA/x;-><init>(I)V
+    invoke-direct {v1, v14}, LC/h3;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object v0
 
-    invoke-virtual {v0, v14}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v15}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, LA/K3;
+    check-cast v0, LC/k3;
 
     const-string v1, "errno"
 
-    if-nez v0, :cond_3
+    if-nez v0, :cond_5
 
     const-string v0, "Camera remote control agent was not found"
 
-    new-array v2, v13, [Ljava/lang/Object;
+    new-array v2, v14, [Ljava/lang/Object;
 
-    invoke-static {v15, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {v11, v1, v9}, Landroid/os/Bundle;->putInt(Ljava/lang/String;I)V
+    invoke-virtual {v12, v1, v11}, Landroid/os/Bundle;->putInt(Ljava/lang/String;I)V
 
-    return-object v11
+    return-object v12
 
-    :cond_3
+    :cond_5
     const-string v8, "call: "
 
-    invoke-static {v8, v2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
 
-    new-array v11, v13, [Ljava/lang/Object;
+    new-array v9, v14, [Ljava/lang/Object;
 
-    const-string v12, "RemoteControlAgent"
+    const-string v10, "RemoteControlAgent"
 
-    invoke-static {v12, v8, v11}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v8, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static/range {p2 .. p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v8
 
-    if-eqz v8, :cond_4
+    if-eqz v8, :cond_6
 
     const-string v0, "call: null command"
 
-    new-array v1, v13, [Ljava/lang/Object;
+    new-array v1, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
 
-    goto/16 :goto_16
+    return-object v0
 
-    :cond_4
-    if-nez v3, :cond_5
+    :cond_6
+    if-nez v3, :cond_7
 
     const-string v0, "call: null args"
 
-    new-array v1, v13, [Ljava/lang/Object;
+    new-array v1, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
 
-    goto/16 :goto_16
+    return-object v0
 
-    :cond_5
+    :cond_7
     const-string v8, "com.xiaomi.camera.rcs.REMOTE_CONTROL_CLIENT"
 
     invoke-virtual {v3, v8}, Landroid/os/Bundle;->getBinder(Ljava/lang/String;)Landroid/os/IBinder;
 
     move-result-object v8
 
-    if-nez v8, :cond_6
+    if-nez v8, :cond_8
 
     const-string v0, "remote control client was not found"
 
-    new-array v1, v13, [Ljava/lang/Object;
+    new-array v1, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
 
-    goto/16 :goto_16
+    return-object v0
 
-    :cond_6
-    const-string v11, "com.xiaomi.camera.rcs.REMOTE_CONTROL_CLIENT_ID"
+    :cond_8
+    const-string v9, "com.xiaomi.camera.rcs.REMOTE_CONTROL_CLIENT_ID"
 
-    invoke-virtual {v3, v11}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v3, v9}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v11
+    move-result-object v9
 
-    const-string v15, "remote control client id: "
+    const-string v12, "remote control client id: "
 
-    invoke-static {v15, v11}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v12, v9}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v11
+    move-result-object v9
 
-    new-array v15, v13, [Ljava/lang/Object;
+    new-array v12, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v11, v15}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v9, v12}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    const-string v11, "com.xiaomi.camera.rcs.REMOTE_CONTROL_REQUEST_ID"
+    const-string v9, "com.xiaomi.camera.rcs.REMOTE_CONTROL_REQUEST_ID"
 
-    invoke-virtual {v3, v11}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v3, v9}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v11
+    move-result-object v9
 
-    const-string v15, "remote control request id: "
+    const-string v12, "remote control request id: "
 
-    invoke-static {v15, v11}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v12, v9}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v15
+    move-result-object v12
 
-    new-array v9, v13, [Ljava/lang/Object;
+    new-array v13, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v15, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v12, v13}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-instance v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;
+    new-instance v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;
 
-    invoke-direct {v9}, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;-><init>()V
+    invoke-direct {v12}, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;-><init>()V
 
-    iput-object v14, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->e:Ljava/lang/String;
+    iput-object v15, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->e:Ljava/lang/String;
 
-    iput-object v8, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->f:Landroid/os/IBinder;
+    iput-object v8, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->f:Landroid/os/IBinder;
 
-    iput-object v11, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->d:Ljava/lang/String;
+    iput-object v9, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->d:Ljava/lang/String;
 
-    iput-object v0, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->g:LA/K3;
+    iput-object v0, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->g:LC/k3;
 
-    invoke-virtual/range {p2 .. p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const-string v8, "0"
 
-    const-string v11, "3"
+    const-string v9, "3"
 
-    const-string v15, "com.xiaomi.camera.rcs.setTimerDuration"
+    const/16 p0, 0x2710
 
-    invoke-virtual {v2, v15}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const/16 p1, 0x1388
 
-    move-result v15
+    const-string v11, "com.xiaomi.camera.rcs.setTimerDuration"
 
-    if-nez v15, :cond_2c
+    invoke-virtual {v2, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    const-string v15, "com.xiaomi.camera.rcs.setFlashMode"
+    move-result v11
 
-    invoke-virtual {v2, v15}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    if-nez v11, :cond_2f
 
-    move-result v15
+    const-string v11, "com.xiaomi.camera.rcs.setFlashMode"
 
-    if-nez v15, :cond_26
+    invoke-virtual {v2, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v11
+
+    if-nez v11, :cond_29
 
     const-string v1, "handleRequest: "
 
@@ -370,9 +405,9 @@
 
     move-result-object v1
 
-    new-array v8, v13, [Ljava/lang/Object;
+    new-array v8, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v1, v8}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v1, v8}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     const-string v1, "capturing_mode"
 
@@ -382,101 +417,113 @@
 
     const-string v11, "camera_facing"
 
-    const/16 v15, 0xa3
+    const/16 v12, 0xa3
 
-    invoke-virtual/range {p2 .. p2}, Ljava/lang/String;->hashCode()I
+    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
 
-    move-result v19
+    move-result v20
 
-    sparse-switch v19, :sswitch_data_1
+    sparse-switch v20, :sswitch_data_1
 
-    :goto_2
-    const/16 v17, -0x1
+    const/16 v16, -0x1
 
-    goto :goto_3
-
-    :sswitch_3
-    const-string v10, "com.xiaomi.camera.rcs.getSupportedFlashModes"
-
-    invoke-virtual {v2, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v10
-
-    if-nez v10, :cond_7
-
-    goto :goto_2
-
-    :cond_7
-    const/4 v10, 0x4
-
-    move/from16 v17, v10
-
-    goto :goto_3
-
-    :sswitch_4
-    const-string v10, "com.xiaomi.camera.rcs.zoomIn"
-
-    invoke-virtual {v2, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v10
-
-    if-nez v10, :cond_8
-
-    goto :goto_2
-
-    :cond_8
-    const/16 v17, 0x3
+    const/16 v20, 0xbb8
 
     goto :goto_3
 
     :sswitch_5
-    const-string v10, "com.xiaomi.camera.rcs.setFocusArea"
+    const/16 v20, 0xbb8
 
-    invoke-virtual {v2, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v13, "com.xiaomi.camera.rcs.getSupportedFlashModes"
 
-    move-result v10
+    invoke-virtual {v2, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v10, :cond_9
+    move-result v13
+
+    if-nez v13, :cond_9
 
     goto :goto_2
 
     :cond_9
-    const/16 v17, 0x2
+    const/16 v16, 0x4
 
     goto :goto_3
 
     :sswitch_6
-    const-string v10, "com.xiaomi.camera.rcs.zoomOut"
+    const/16 v20, 0xbb8
 
-    invoke-virtual {v2, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v13, "com.xiaomi.camera.rcs.zoomIn"
 
-    move-result v10
+    invoke-virtual {v2, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v10, :cond_a
+    move-result v13
+
+    if-nez v13, :cond_a
 
     goto :goto_2
 
     :cond_a
-    const/16 v17, 0x1
+    const/16 v16, 0x3
 
     goto :goto_3
 
     :sswitch_7
-    const-string v10, "com.xiaomi.camera.rcs.getSupportedTimerDurations"
+    const/16 v20, 0xbb8
 
-    invoke-virtual {v2, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v13, "com.xiaomi.camera.rcs.setFocusArea"
 
-    move-result v10
+    invoke-virtual {v2, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v10, :cond_b
+    move-result v13
+
+    if-nez v13, :cond_b
 
     goto :goto_2
 
     :cond_b
-    move/from16 v17, v13
+    const/16 v16, 0x2
+
+    goto :goto_3
+
+    :sswitch_8
+    const/16 v20, 0xbb8
+
+    const-string v13, "com.xiaomi.camera.rcs.zoomOut"
+
+    invoke-virtual {v2, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v13
+
+    if-nez v13, :cond_c
+
+    goto :goto_2
+
+    :cond_c
+    const/16 v16, 0x1
+
+    goto :goto_3
+
+    :sswitch_9
+    const/16 v20, 0xbb8
+
+    const-string v13, "com.xiaomi.camera.rcs.getSupportedTimerDurations"
+
+    invoke-virtual {v2, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v13
+
+    if-nez v13, :cond_d
+
+    :goto_2
+    const/16 v16, -0x1
+
+    goto :goto_3
+
+    :cond_d
+    move/from16 v16, v14
 
     :goto_3
-    packed-switch v17, :pswitch_data_1
+    packed-switch v16, :pswitch_data_1
 
     const-string/jumbo v0, "unsupported custom request: "
 
@@ -484,169 +531,170 @@
 
     move-result-object v0
 
-    new-array v1, v13, [Ljava/lang/Object;
+    new-array v1, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_10
+    return-object v15
 
     :pswitch_1
-    new-instance v14, Landroid/os/Bundle;
+    new-instance v0, Landroid/os/Bundle;
 
-    invoke-direct {v14}, Landroid/os/Bundle;-><init>()V
+    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
 
     const/4 v2, -0x1
 
     invoke-virtual {v3, v11, v2}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
 
-    move-result v0
+    move-result v2
 
     invoke-virtual {v3, v9, v8}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
 
-    move-result v2
+    move-result v8
 
-    invoke-virtual {v3, v1, v2}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
+    invoke-virtual {v3, v1, v8}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
 
     move-result v1
 
-    const-string v2, "flash_mode_values"
+    const-string v3, "flash_mode_values"
 
-    const/4 v3, 0x1
+    const/4 v8, 0x1
 
-    if-ne v3, v0, :cond_c
+    if-ne v8, v2, :cond_e
 
     filled-new-array {v7}, [Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    new-instance v1, Ljava/util/ArrayList;
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-direct {v1, v3}, Ljava/util/ArrayList;-><init>(I)V
+    invoke-direct {v2, v8}, Ljava/util/ArrayList;-><init>(I)V
 
-    aget-object v0, v0, v13
+    aget-object v1, v1, v14
 
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v1}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+    invoke-static {v2}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Ljava/util/List;
+    check-cast v1, Ljava/util/List;
 
-    invoke-static {v0}, Lzb/h;->b(Ljava/util/List;)Ljava/lang/String;
+    invoke-static {v1}, LBb/h;->b(Ljava/util/List;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v14, v2, v0}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v3, v1}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto/16 :goto_10
+    return-object v0
 
-    :cond_c
-    if-ne v15, v1, :cond_d
+    :cond_e
+    if-ne v12, v1, :cond_f
 
     filled-new-array {v7, v5, v4, v6}, [Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Ljava/util/List;
+    check-cast v1, Ljava/util/List;
 
-    invoke-static {v0}, Lzb/h;->b(Ljava/util/List;)Ljava/lang/String;
+    invoke-static {v1}, LBb/h;->b(Ljava/util/List;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v14, v2, v0}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v3, v1}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto/16 :goto_10
+    return-object v0
 
-    :cond_d
-    const/16 v0, 0xa2
+    :cond_f
+    const/16 v2, 0xa2
 
-    if-ne v0, v1, :cond_25
+    if-ne v2, v1, :cond_10
 
     filled-new-array {v7, v6}, [Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Ljava/util/List;
+    check-cast v1, Ljava/util/List;
 
-    invoke-static {v0}, Lzb/h;->b(Ljava/util/List;)Ljava/lang/String;
+    invoke-static {v1}, LBb/h;->b(Ljava/util/List;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v14, v2, v0}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v3, v1}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto/16 :goto_10
+    :cond_10
+    return-object v0
 
     :pswitch_2
     const/16 v1, 0xa8
 
-    invoke-virtual {v0, v1}, LA/K3;->W(I)V
+    invoke-virtual {v0, v1}, LC/k3;->S(I)V
 
-    sget-object v14, LA/K3;->C:Landroid/os/Bundle;
+    sget-object v0, LC/k3;->C:Landroid/os/Bundle;
 
-    goto/16 :goto_10
+    return-object v0
 
     :pswitch_3
-    sget-object v1, Lzb/h;->a:Ljava/lang/String;
+    sget-object v1, LBb/h;->a:Ljava/lang/String;
 
     const-string v1, "focus_area"
 
-    invoke-virtual {v3, v1, v14}, Landroid/os/Bundle;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v3, v1, v15}, Landroid/os/Bundle;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    if-eqz v1, :cond_10
+    if-eqz v1, :cond_13
 
-    invoke-virtual {v1, v13}, Ljava/lang/String;->charAt(I)C
+    invoke-virtual {v1, v14}, Ljava/lang/String;->charAt(I)C
 
     move-result v2
 
     const/16 v3, 0x28
 
-    if-ne v2, v3, :cond_10
+    if-ne v2, v3, :cond_13
 
     invoke-virtual {v1}, Ljava/lang/String;->length()I
 
     move-result v2
 
-    const/4 v3, 0x1
+    const/4 v8, 0x1
 
-    sub-int/2addr v2, v3
+    sub-int/2addr v2, v8
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->charAt(I)C
 
     move-result v2
 
-    const/16 v4, 0x29
+    const/16 v3, 0x29
 
-    if-eq v2, v4, :cond_e
+    if-eq v2, v3, :cond_11
 
     goto :goto_5
 
-    :cond_e
+    :cond_11
     const/4 v2, 0x2
 
-    new-array v14, v2, [F
+    new-array v15, v2, [F
 
-    invoke-static {v3, v3, v1}, LA/T;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v8, v1}, LM4/w;->f(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    if-nez v1, :cond_f
+    if-nez v1, :cond_12
 
     goto :goto_5
 
-    :cond_f
+    :cond_12
     new-instance v2, Landroid/text/TextUtils$SimpleStringSplitter;
 
     const/16 v3, 0x2c
@@ -659,14 +707,14 @@
 
     move-result-object v1
 
-    move v2, v13
+    move v2, v14
 
     :goto_4
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v3
 
-    if-eqz v3, :cond_10
+    if-eqz v3, :cond_13
 
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -674,319 +722,316 @@
 
     check-cast v3, Ljava/lang/String;
 
-    const/4 v4, 0x1
+    const/16 v17, 0x1
 
-    add-int/lit8 v5, v2, 0x1
+    add-int/lit8 v4, v2, 0x1
 
     invoke-static {v3}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
 
     move-result v3
 
-    aput v3, v14, v2
+    aput v3, v15, v2
 
-    move v2, v5
+    move v2, v4
 
     goto :goto_4
 
-    :cond_10
+    :cond_13
     :goto_5
-    if-eqz v14, :cond_24
+    if-eqz v15, :cond_27
 
-    iget-object v1, v0, LA/W3;->k:Lcom/android/camera/ActivityBase;
+    iget-object v1, v0, LC/w3;->k:Lcom/android/camera/ActivityBase;
 
-    invoke-virtual {v1}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
-
-    move-result-object v1
-
-    iget-object v1, v1, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
-
-    if-nez v1, :cond_11
-
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
-
-    :goto_6
-    move-object v14, v0
-
-    goto/16 :goto_10
-
-    :cond_11
-    invoke-interface {v1}, Lcom/android/camera/module/M;->getModuleState()Ls3/f;
+    invoke-virtual {v1}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v1
 
-    if-nez v1, :cond_12
+    iget-object v1, v1, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
+    if-nez v1, :cond_14
 
-    goto :goto_6
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
 
-    :cond_12
-    invoke-interface {v1}, Ls3/f;->u()Landroid/graphics/Rect;
+    return-object v0
+
+    :cond_14
+    invoke-interface {v1}, Lcom/android/camera/module/H;->getModuleState()Lu3/g;
+
+    move-result-object v1
+
+    if-nez v1, :cond_15
+
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
+
+    return-object v0
+
+    :cond_15
+    invoke-interface {v1}, Lu3/g;->u()Landroid/graphics/Rect;
 
     move-result-object v1
 
     const-string v2, "preview rectangle: "
 
-    invoke-static {v1, v2}, LA/P;->d(Landroid/graphics/Rect;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, LB2/m;->e(Landroid/graphics/Rect;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    new-array v3, v13, [Ljava/lang/Object;
+    new-array v3, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    if-eqz v1, :cond_23
+    if-eqz v1, :cond_26
 
     invoke-virtual {v1}, Landroid/graphics/Rect;->isEmpty()Z
 
     move-result v2
 
-    if-eqz v2, :cond_13
+    if-eqz v2, :cond_16
 
-    goto/16 :goto_f
+    goto/16 :goto_e
 
-    :cond_13
-    iget-object v2, v0, LA/W3;->g:LYa/b;
+    :cond_16
+    iget-object v2, v0, LC/w3;->g:Lab/c;
 
-    if-nez v2, :cond_14
+    if-nez v2, :cond_17
 
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
 
-    goto :goto_6
+    return-object v0
 
-    :cond_14
+    :cond_17
     new-instance v3, Landroid/util/Size;
 
-    iget v4, v2, LYa/b;->i:I
+    iget v4, v2, Lab/c;->i:I
 
-    iget v5, v2, LYa/b;->j:I
+    iget v5, v2, Lab/c;->j:I
 
     invoke-direct {v3, v4, v5}, Landroid/util/Size;-><init>(II)V
 
     const-string v4, "canvas size: "
 
-    invoke-static {v4, v3}, LA/y3;->e(Ljava/lang/String;Landroid/util/Size;)Ljava/lang/String;
+    invoke-static {v4, v3}, LC/X2;->d(Ljava/lang/String;Landroid/util/Size;)Ljava/lang/String;
 
     move-result-object v4
 
-    new-array v5, v13, [Ljava/lang/Object;
+    new-array v5, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {v3}, Landroid/util/Size;->getWidth()I
 
     move-result v4
 
-    if-eqz v4, :cond_22
+    if-eqz v4, :cond_25
 
     invoke-virtual {v3}, Landroid/util/Size;->getHeight()I
 
     move-result v4
 
-    if-nez v4, :cond_15
+    if-nez v4, :cond_18
 
-    goto/16 :goto_e
+    goto/16 :goto_d
 
-    :cond_15
+    :cond_18
     new-instance v4, Landroid/util/Size;
 
-    iget v5, v2, LYa/b;->g:I
+    iget v5, v2, Lab/c;->g:I
 
-    iget v2, v2, LYa/b;->h:I
+    iget v2, v2, Lab/c;->h:I
 
     invoke-direct {v4, v5, v2}, Landroid/util/Size;-><init>(II)V
 
     const-string/jumbo v2, "texture size: "
 
-    invoke-static {v2, v4}, LA/y3;->e(Ljava/lang/String;Landroid/util/Size;)Ljava/lang/String;
+    invoke-static {v2, v4}, LC/X2;->d(Ljava/lang/String;Landroid/util/Size;)Ljava/lang/String;
 
     move-result-object v2
 
-    new-array v5, v13, [Ljava/lang/Object;
+    new-array v5, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v2, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v2, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {v4}, Landroid/util/Size;->getWidth()I
 
     move-result v2
 
-    if-eqz v2, :cond_21
+    if-eqz v2, :cond_24
 
     invoke-virtual {v4}, Landroid/util/Size;->getHeight()I
 
     move-result v2
 
-    if-nez v2, :cond_16
+    if-nez v2, :cond_19
 
-    goto/16 :goto_d
+    goto/16 :goto_c
 
-    :cond_16
-    aget v2, v14, v13
+    :cond_19
+    aget v2, v15, v14
 
-    const/4 v4, 0x1
+    const/16 v17, 0x1
 
-    aget v5, v14, v4
+    aget v4, v15, v17
 
     invoke-virtual {v3}, Landroid/util/Size;->getWidth()I
 
-    move-result v4
+    move-result v5
 
     invoke-virtual {v3}, Landroid/util/Size;->getHeight()I
 
     move-result v3
 
-    iget v6, v0, LA/W3;->q:I
+    iget v6, v0, LC/w3;->q:I
 
-    iget v7, v0, LA/W3;->r:I
+    iget v7, v0, LC/w3;->r:I
 
-    iget-object v8, v0, LA/K3;->s:[F
+    iget-object v8, v0, LC/k3;->s:[F
 
     const/16 v9, 0x10e
 
-    const/16 v10, 0x5a
+    const/16 v11, 0x5a
 
-    if-eq v7, v10, :cond_17
+    if-eq v7, v11, :cond_1a
 
-    if-ne v7, v9, :cond_18
+    if-ne v7, v9, :cond_1b
 
-    :cond_17
-    if-nez v6, :cond_18
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
-
-    move-result v11
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
-
-    move-result v14
-
-    invoke-static {v11, v14}, LFb/a;->b(II)LFb/a;
-
-    move-result-object v11
-
-    invoke-virtual {v11, v4, v3}, LFb/a;->a(II)Landroid/graphics/Rect;
-
-    move-result-object v11
-
-    goto :goto_7
-
-    :cond_18
-    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
-
-    move-result v11
+    :cond_1a
+    if-nez v6, :cond_1b
 
     invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
 
-    move-result v14
+    move-result v12
 
-    invoke-static {v11, v14}, LFb/a;->b(II)LFb/a;
+    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
 
-    move-result-object v11
+    move-result v13
 
-    invoke-virtual {v11, v4, v3}, LFb/a;->a(II)Landroid/graphics/Rect;
+    invoke-static {v12, v13}, LHb/a;->b(II)LHb/a;
 
-    move-result-object v11
+    move-result-object v12
 
-    :goto_7
-    const-string v14, "center crop rect: "
+    invoke-virtual {v12, v5, v3}, LHb/a;->a(II)Landroid/graphics/Rect;
 
-    invoke-static {v11, v14}, LA/P;->d(Landroid/graphics/Rect;Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v12
 
-    move-result-object v14
+    goto :goto_6
 
-    new-array v15, v13, [Ljava/lang/Object;
+    :cond_1b
+    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
 
-    invoke-static {v12, v14, v15}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    move-result v12
 
-    new-instance v14, Ljava/lang/StringBuilder;
+    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
+
+    move-result v13
+
+    invoke-static {v12, v13}, LHb/a;->b(II)LHb/a;
+
+    move-result-object v12
+
+    invoke-virtual {v12, v5, v3}, LHb/a;->a(II)Landroid/graphics/Rect;
+
+    move-result-object v12
+
+    :goto_6
+    const-string v13, "center crop rect: "
+
+    invoke-static {v12, v13}, LB2/m;->e(Landroid/graphics/Rect;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v13
+
+    new-array v15, v14, [Ljava/lang/Object;
+
+    invoke-static {v10, v13, v15}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance v13, Ljava/lang/StringBuilder;
 
     const-string v15, "raw focus position: "
 
-    invoke-direct {v14, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v13, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v14, v2}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v2}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
     const-string v15, ", "
 
-    invoke-virtual {v14, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v14, v5}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v4}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v14}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v13}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v14
+    move-result-object v13
 
-    new-array v9, v13, [Ljava/lang/Object;
+    new-array v9, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v14, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v13, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    int-to-float v4, v4
+    int-to-float v5, v5
 
-    mul-float/2addr v2, v4
+    mul-float/2addr v2, v5
 
     int-to-float v3, v3
 
-    mul-float/2addr v5, v3
+    mul-float/2addr v4, v3
 
-    const-string/jumbo v3, "source focus position: "
+    const-string v3, "source focus position: "
 
-    invoke-static {v3, v2, v15, v5}, LA/S;->g(Ljava/lang/String;FLjava/lang/String;F)Ljava/lang/String;
+    invoke-static {v3, v2, v15, v4}, LC/H;->i(Ljava/lang/String;FLjava/lang/String;F)Ljava/lang/String;
 
     move-result-object v3
 
-    new-array v4, v13, [Ljava/lang/Object;
+    new-array v5, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v3, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget v3, v11, Landroid/graphics/Rect;->left:I
+    iget v3, v12, Landroid/graphics/Rect;->left:I
 
     int-to-float v3, v3
 
     sub-float/2addr v2, v3
 
-    iget v3, v11, Landroid/graphics/Rect;->top:I
+    iget v3, v12, Landroid/graphics/Rect;->top:I
 
     int-to-float v3, v3
 
-    sub-float/2addr v5, v3
+    sub-float/2addr v4, v3
 
     const/4 v3, 0x0
 
-    cmpg-float v4, v2, v3
+    cmpg-float v5, v2, v3
 
-    if-ltz v4, :cond_20
+    if-ltz v5, :cond_23
 
-    invoke-virtual {v11}, Landroid/graphics/Rect;->width()I
+    invoke-virtual {v12}, Landroid/graphics/Rect;->width()I
 
-    move-result v4
+    move-result v5
 
-    int-to-float v4, v4
+    int-to-float v5, v5
 
-    cmpl-float v4, v2, v4
+    cmpl-float v5, v2, v5
 
-    if-lez v4, :cond_19
+    if-lez v5, :cond_1c
 
-    goto/16 :goto_b
+    goto/16 :goto_a
 
-    :cond_19
-    cmpg-float v3, v5, v3
+    :cond_1c
+    cmpg-float v3, v4, v3
 
-    if-ltz v3, :cond_1f
+    if-ltz v3, :cond_22
 
-    invoke-virtual {v11}, Landroid/graphics/Rect;->height()I
+    invoke-virtual {v12}, Landroid/graphics/Rect;->height()I
 
     move-result v3
 
     int-to-float v3, v3
 
-    cmpl-float v3, v5, v3
+    cmpl-float v3, v4, v3
 
-    if-lez v3, :cond_1a
+    if-lez v3, :cond_1d
 
-    goto/16 :goto_a
+    goto/16 :goto_9
 
-    :cond_1a
-    invoke-virtual {v11}, Landroid/graphics/Rect;->width()I
+    :cond_1d
+    invoke-virtual {v12}, Landroid/graphics/Rect;->width()I
 
     move-result v3
 
@@ -994,64 +1039,64 @@
 
     div-float/2addr v2, v3
 
-    invoke-virtual {v11}, Landroid/graphics/Rect;->height()I
+    invoke-virtual {v12}, Landroid/graphics/Rect;->height()I
 
     move-result v3
 
     int-to-float v3, v3
 
-    div-float/2addr v5, v3
+    div-float/2addr v4, v3
 
-    if-nez v6, :cond_1e
+    if-nez v6, :cond_21
 
-    if-nez v7, :cond_1b
+    if-nez v7, :cond_1e
+
+    goto :goto_7
+
+    :cond_1e
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    if-ne v7, v11, :cond_1f
+
+    sub-float v2, v3, v2
+
+    move v3, v2
+
+    move v2, v4
 
     goto :goto_8
 
-    :cond_1b
-    const/high16 v3, 0x3f800000    # 1.0f
+    :cond_1f
+    const/16 v5, 0xb4
 
-    if-ne v7, v10, :cond_1c
-
-    sub-float v2, v3, v2
-
-    move v3, v2
-
-    move v2, v5
-
-    goto :goto_9
-
-    :cond_1c
-    const/16 v4, 0xb4
-
-    if-ne v7, v4, :cond_1d
+    if-ne v7, v5, :cond_20
 
     sub-float v2, v3, v2
 
-    sub-float/2addr v3, v5
+    sub-float/2addr v3, v4
 
-    goto :goto_9
+    goto :goto_8
 
-    :cond_1d
-    const/16 v4, 0x10e
+    :cond_20
+    const/16 v5, 0x10e
 
-    if-ne v7, v4, :cond_1e
+    if-ne v7, v5, :cond_21
 
-    sub-float/2addr v3, v5
+    sub-float/2addr v3, v4
 
-    move/from16 v24, v3
+    move/from16 v26, v3
 
     move v3, v2
 
-    move/from16 v2, v24
+    move/from16 v2, v26
 
-    goto :goto_9
+    goto :goto_8
 
-    :cond_1e
+    :cond_21
+    :goto_7
+    move v3, v4
+
     :goto_8
-    move v3, v5
-
-    :goto_9
     invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
 
     move-result v4
@@ -1070,13 +1115,13 @@
 
     const-string v4, "preview focus position: "
 
-    invoke-static {v4, v2, v15, v3}, LA/S;->g(Ljava/lang/String;FLjava/lang/String;F)Ljava/lang/String;
+    invoke-static {v4, v2, v15, v3}, LC/H;->i(Ljava/lang/String;FLjava/lang/String;F)Ljava/lang/String;
 
     move-result-object v4
 
-    new-array v5, v13, [Ljava/lang/Object;
+    new-array v5, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     iget v4, v1, Landroid/graphics/Rect;->left:I
 
@@ -1092,113 +1137,107 @@
 
     const-string v1, "screen focus position: "
 
-    invoke-static {v1, v2, v15, v3}, LA/S;->g(Ljava/lang/String;FLjava/lang/String;F)Ljava/lang/String;
+    invoke-static {v1, v2, v15, v3}, LC/H;->i(Ljava/lang/String;FLjava/lang/String;F)Ljava/lang/String;
 
     move-result-object v1
 
-    new-array v4, v13, [Ljava/lang/Object;
+    new-array v4, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v1, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v1, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    aput v2, v8, v13
+    aput v2, v8, v14
 
-    const/4 v1, 0x1
+    const/16 v17, 0x1
 
-    aput v3, v8, v1
+    aput v3, v8, v17
 
-    iget-object v2, v0, LA/K3;->s:[F
+    iget-object v1, v0, LC/k3;->s:[F
 
-    aget v3, v2, v13
+    aget v23, v1, v14
 
-    aget v1, v2, v1
+    aget v24, v1, v17
 
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
-    move-result-wide v4
+    move-result-wide v21
 
-    const/16 v18, 0x0
+    const/16 v20, 0x0
 
-    const/high16 v23, 0x3f800000    # 1.0f
+    const/high16 v25, 0x3f800000    # 1.0f
 
-    move-object/from16 v17, v0
+    move-object/from16 v19, v0
 
-    move-wide/from16 v19, v4
+    invoke-virtual/range {v19 .. v25}, LC/k3;->f0(IJFFF)V
 
-    move/from16 v21, v3
+    const/16 v20, 0x1
 
-    move/from16 v22, v1
+    const/16 v25, 0x0
 
-    invoke-virtual/range {v17 .. v23}, LA/K3;->f0(IJFFF)V
+    invoke-virtual/range {v19 .. v25}, LC/k3;->f0(IJFFF)V
 
-    const/16 v18, 0x1
+    sget-object v0, LC/k3;->C:Landroid/os/Bundle;
 
-    const/16 v23, 0x0
-
-    invoke-virtual/range {v17 .. v23}, LA/K3;->f0(IJFFF)V
-
-    sget-object v0, LA/K3;->C:Landroid/os/Bundle;
-
-    goto/16 :goto_6
-
-    :cond_1f
-    :goto_a
-    const-string/jumbo v0, "source focus position y is out of rang"
-
-    new-array v1, v13, [Ljava/lang/Object;
-
-    invoke-static {v12, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    goto :goto_c
-
-    :cond_20
-    :goto_b
-    const-string/jumbo v0, "source focus position x is out of rang"
-
-    new-array v1, v13, [Ljava/lang/Object;
-
-    invoke-static {v12, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :goto_c
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
-
-    goto/16 :goto_6
-
-    :cond_21
-    :goto_d
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
-
-    goto/16 :goto_6
+    return-object v0
 
     :cond_22
-    :goto_e
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
+    :goto_9
+    const-string v0, "source focus position y is out of rang"
 
-    goto/16 :goto_6
+    new-array v1, v14, [Ljava/lang/Object;
+
+    invoke-static {v10, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    goto :goto_b
 
     :cond_23
-    :goto_f
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
+    :goto_a
+    const-string v0, "source focus position x is out of rang"
 
-    goto/16 :goto_6
+    new-array v1, v14, [Ljava/lang/Object;
+
+    invoke-static {v10, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :goto_b
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
+
+    return-object v0
 
     :cond_24
-    sget-object v14, LA/K3;->A:Landroid/os/Bundle;
+    :goto_c
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
 
-    goto :goto_10
+    return-object v0
+
+    :cond_25
+    :goto_d
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
+
+    return-object v0
+
+    :cond_26
+    :goto_e
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
+
+    return-object v0
+
+    :cond_27
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
+
+    return-object v0
 
     :pswitch_4
     const/16 v1, 0xa9
 
-    invoke-virtual {v0, v1}, LA/K3;->W(I)V
+    invoke-virtual {v0, v1}, LC/k3;->S(I)V
 
-    sget-object v14, LA/K3;->C:Landroid/os/Bundle;
+    sget-object v0, LC/k3;->C:Landroid/os/Bundle;
 
-    goto :goto_10
+    return-object v0
 
     :pswitch_5
-    new-instance v14, Landroid/os/Bundle;
+    new-instance v0, Landroid/os/Bundle;
 
-    invoke-direct {v14}, Landroid/os/Bundle;-><init>()V
+    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
 
     const/4 v2, -0x1
 
@@ -1206,205 +1245,196 @@
 
     invoke-virtual {v3, v9, v8}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
 
-    move-result v0
+    move-result v2
 
-    invoke-virtual {v3, v1, v0}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
+    invoke-virtual {v3, v1, v2}, Landroid/os/Bundle;->getInt(Ljava/lang/String;I)I
 
-    move-result v0
+    move-result v1
 
-    if-ne v15, v0, :cond_25
+    if-ne v12, v1, :cond_28
 
-    invoke-static {v13}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v0
-
-    const/16 v1, 0xbb8
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v14}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
 
-    const/16 v2, 0x1388
-
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static/range {v20 .. v20}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    const/16 v3, 0x2710
-
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static/range {p1 .. p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v3
 
-    filled-new-array {v0, v1, v2, v3}, [Ljava/lang/Integer;
+    invoke-static/range {p0 .. p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v0
+    move-result-object v4
 
-    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    filled-new-array {v1, v2, v3, v4}, [Ljava/lang/Integer;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Ljava/util/List;
+    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
-    invoke-static {v0}, Lzb/h;->b(Ljava/util/List;)Ljava/lang/String;
+    move-result-object v1
 
-    move-result-object v0
+    check-cast v1, Ljava/util/List;
 
-    const-string/jumbo v1, "timer_duration_values"
+    invoke-static {v1}, LBb/h;->b(Ljava/util/List;)Ljava/lang/String;
 
-    invoke-virtual {v14, v1, v0}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    move-result-object v1
 
-    :cond_25
-    :goto_10
-    move-object v0, v14
+    const-string/jumbo v2, "timer_duration_values"
 
-    goto/16 :goto_16
+    invoke-virtual {v0, v2, v1}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_26
-    move v2, v10
+    :cond_28
+    return-object v0
 
+    :cond_29
     const-string v0, "ComponentConfigFlash"
 
-    iput-object v0, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->a:Ljava/lang/String;
+    iput-object v0, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->a:Ljava/lang/String;
 
-    sget-object v0, Lzb/h;->a:Ljava/lang/String;
+    sget-object v0, LBb/h;->a:Ljava/lang/String;
 
     const-string v0, "flash_mode"
 
-    invoke-virtual {v3, v0, v14}, Landroid/os/Bundle;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v3, v0, v15}, Landroid/os/Bundle;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string v3, "flash mode: "
+    const-string v2, "flash mode: "
 
-    invoke-static {v3, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
-    new-array v10, v13, [Ljava/lang/Object;
+    new-array v3, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v3, v10}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    move-result v3
+    move-result v2
 
-    if-eqz v3, :cond_27
+    if-eqz v2, :cond_2a
 
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
 
-    goto/16 :goto_16
+    return-object v0
 
-    :cond_27
+    :cond_2a
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
-    move-result v3
+    move-result v2
 
-    sparse-switch v3, :sswitch_data_2
+    sparse-switch v2, :sswitch_data_2
 
-    :goto_11
-    const/16 v16, -0x1
+    :goto_f
+    const/4 v11, -0x1
 
-    goto :goto_12
-
-    :sswitch_8
-    invoke-virtual {v0, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_28
-
-    goto :goto_11
-
-    :cond_28
-    const/16 v16, 0x3
-
-    goto :goto_12
-
-    :sswitch_9
-    invoke-virtual {v0, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_29
-
-    goto :goto_11
-
-    :cond_29
-    move/from16 v16, v2
-
-    goto :goto_12
+    goto :goto_10
 
     :sswitch_a
-    invoke-virtual {v0, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_2a
-
-    goto :goto_11
-
-    :cond_2a
-    const/16 v16, 0x1
-
-    goto :goto_12
-
-    :sswitch_b
-    invoke-virtual {v0, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
     if-nez v0, :cond_2b
 
-    goto :goto_11
+    goto :goto_f
 
     :cond_2b
-    move/from16 v16, v13
+    const/4 v11, 0x3
 
-    :goto_12
-    packed-switch v16, :pswitch_data_2
+    goto :goto_10
 
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
+    :sswitch_b
+    invoke-virtual {v0, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    goto/16 :goto_16
+    move-result v0
+
+    if-nez v0, :cond_2c
+
+    goto :goto_f
+
+    :cond_2c
+    const/4 v11, 0x2
+
+    goto :goto_10
+
+    :sswitch_c
+    invoke-virtual {v0, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2d
+
+    goto :goto_f
+
+    :cond_2d
+    const/4 v11, 0x1
+
+    goto :goto_10
+
+    :sswitch_d
+    invoke-virtual {v0, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2e
+
+    goto :goto_f
+
+    :cond_2e
+    move v11, v14
+
+    :goto_10
+    packed-switch v11, :pswitch_data_2
+
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
+
+    return-object v0
 
     :pswitch_6
     const-string v0, "2"
 
-    iput-object v0, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
+    iput-object v0, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
 
-    goto :goto_13
+    goto :goto_11
 
     :pswitch_7
-    iput-object v11, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
+    iput-object v9, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
 
-    goto :goto_13
+    goto :goto_11
 
     :pswitch_8
-    iput-object v8, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
+    iput-object v8, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
 
-    goto :goto_13
+    goto :goto_11
 
     :pswitch_9
     const-string v0, "1"
 
-    iput-object v0, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
+    iput-object v0, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
 
-    :goto_13
-    iget-object v0, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
+    :goto_11
+    iget-object v0, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
 
-    iput-object v0, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->c:Ljava/lang/String;
+    iput-object v0, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->c:Ljava/lang/String;
 
-    goto :goto_15
+    goto :goto_13
 
-    :cond_2c
+    :cond_2f
+    const/16 v20, 0xbb8
+
     const-string v0, "ComponentRunningTimer"
 
-    iput-object v0, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->a:Ljava/lang/String;
+    iput-object v0, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->a:Ljava/lang/String;
 
-    sget-object v0, Lzb/h;->a:Ljava/lang/String;
+    sget-object v0, LBb/h;->a:Ljava/lang/String;
 
     const-string/jumbo v0, "timer_duration"
 
@@ -1416,104 +1446,116 @@
 
     const-string/jumbo v2, "timer duration: "
 
-    invoke-static {v0, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
-    new-array v3, v13, [Ljava/lang/Object;
+    new-array v3, v14, [Ljava/lang/Object;
 
-    invoke-static {v12, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v10, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    if-gez v0, :cond_2d
+    if-gez v0, :cond_30
 
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
 
-    goto :goto_16
-
-    :cond_2d
-    if-eqz v0, :cond_31
-
-    const/16 v2, 0xbb8
-
-    if-eq v0, v2, :cond_30
-
-    const/16 v2, 0x1388
-
-    if-eq v0, v2, :cond_2f
-
-    const/16 v2, 0x2710
-
-    if-eq v0, v2, :cond_2e
-
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
-
-    goto :goto_16
-
-    :cond_2e
-    const-string v0, "10"
-
-    iput-object v0, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
-
-    goto :goto_14
-
-    :cond_2f
-    const-string v0, "5"
-
-    iput-object v0, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
-
-    goto :goto_14
+    return-object v0
 
     :cond_30
-    iput-object v11, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
+    if-eqz v0, :cond_34
 
-    goto :goto_14
+    move/from16 v2, v20
+
+    if-eq v0, v2, :cond_33
+
+    move/from16 v2, p1
+
+    if-eq v0, v2, :cond_32
+
+    move/from16 v2, p0
+
+    if-eq v0, v2, :cond_31
+
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
+
+    return-object v0
 
     :cond_31
-    iput-object v8, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
+    const-string v0, "10"
 
-    :goto_14
-    iget-object v0, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
+    iput-object v0, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
 
-    iput-object v0, v9, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->c:Ljava/lang/String;
+    goto :goto_12
 
-    :goto_15
+    :cond_32
+    const-string v0, "5"
+
+    iput-object v0, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
+
+    goto :goto_12
+
+    :cond_33
+    iput-object v9, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
+
+    goto :goto_12
+
+    :cond_34
+    iput-object v8, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
+
+    :goto_12
+    iget-object v0, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
+
+    iput-object v0, v12, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->c:Ljava/lang/String;
+
+    :goto_13
     sget-object v0, Lcom/android/camera/provider/CameraAgentProvider;->b:Lcom/xiaomi/camera/utils/lifecycle/FreshLiveData;
 
     invoke-virtual {v0}, Landroidx/lifecycle/LiveData;->hasActiveObservers()Z
 
     move-result v2
 
-    if-nez v2, :cond_32
+    if-nez v2, :cond_35
 
-    sget-object v0, LA/K3;->A:Landroid/os/Bundle;
+    sget-object v0, LC/k3;->A:Landroid/os/Bundle;
 
-    goto :goto_16
+    return-object v0
 
-    :cond_32
-    invoke-virtual {v0, v9}, Lcom/xiaomi/camera/utils/lifecycle/FreshLiveData;->postValue(Ljava/lang/Object;)V
+    :cond_35
+    invoke-virtual {v0, v12}, Lcom/xiaomi/camera/utils/lifecycle/FreshLiveData;->postValue(Ljava/lang/Object;)V
 
     new-instance v0, Landroid/os/Bundle;
 
     invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
 
-    invoke-virtual {v0, v1, v13}, Landroid/os/Bundle;->putInt(Ljava/lang/String;I)V
+    invoke-virtual {v0, v1, v14}, Landroid/os/Bundle;->putInt(Ljava/lang/String;I)V
 
-    :goto_16
     return-object v0
 
     :pswitch_a
-    if-nez v3, :cond_33
+    sget-object v0, Lcom/android/camera/provider/CameraAgentProvider;->b:Lcom/xiaomi/camera/utils/lifecycle/FreshLiveData;
+
+    invoke-virtual {v0}, Landroidx/lifecycle/LiveData;->hasActiveObservers()Z
+
+    move-result v0
+
+    const-string v1, "result"
+
+    invoke-virtual {v12, v1, v0}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
+
+    return-object v12
+
+    :pswitch_b
+    if-nez v3, :cond_36
 
     const-string v0, "extras null"
 
-    new-array v1, v13, [Ljava/lang/Object;
+    new-array v1, v14, [Ljava/lang/Object;
 
-    invoke-static {v15, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_1b
+    return-object v12
 
-    :cond_33
-    invoke-virtual/range {p3 .. p3}, Landroid/os/Bundle;->keySet()Ljava/util/Set;
+    :cond_36
+    invoke-virtual {v3}, Landroid/os/Bundle;->keySet()Ljava/util/Set;
 
     move-result-object v1
 
@@ -1521,12 +1563,12 @@
 
     move-result-object v1
 
-    :goto_17
+    :goto_14
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v2
 
-    if-eqz v2, :cond_34
+    if-eqz v2, :cond_37
 
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -1538,7 +1580,7 @@
 
     const-string v5, " | "
 
-    invoke-static {v4, v2, v5}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v2, v5}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v4
 
@@ -1556,48 +1598,48 @@
 
     move-result-object v2
 
-    new-array v4, v13, [Ljava/lang/Object;
+    new-array v4, v14, [Ljava/lang/Object;
 
-    invoke-static {v15, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_17
+    goto :goto_14
 
-    :cond_34
-    invoke-virtual/range {p0 .. p0}, Landroid/content/ContentProvider;->getCallingPackage()Ljava/lang/String;
+    :cond_37
+    invoke-virtual {v0}, Landroid/content/ContentProvider;->getCallingPackage()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-static {v1}, LA/v2;->b(Ljava/lang/String;)Z
+    invoke-static {v1}, LC/b2;->c(Ljava/lang/String;)Z
 
     move-result v2
 
-    if-nez v2, :cond_35
+    if-nez v2, :cond_38
 
     const-string v0, "callerVerify, failed"
 
-    new-array v1, v13, [Ljava/lang/Object;
+    new-array v1, v14, [Ljava/lang/Object;
 
-    invoke-static {v15, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_1b
+    return-object v12
 
-    :cond_35
-    sget-boolean v2, LG7/c;->b:Z
+    :cond_38
+    sget-boolean v2, LI7/d;->b:Z
 
-    if-eqz v2, :cond_36
+    if-eqz v2, :cond_39
 
     const-string v0, "debuggable, bypass"
 
-    new-array v1, v13, [Ljava/lang/Object;
+    new-array v1, v14, [Ljava/lang/Object;
 
-    invoke-static {v15, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_19
+    goto :goto_16
 
-    :cond_36
+    :cond_39
     iget-object v2, v0, Lcom/android/camera/provider/CameraAgentProvider;->a:Ljava/util/ArrayList;
 
-    if-nez v2, :cond_37
+    if-nez v2, :cond_3a
 
     new-instance v2, Ljava/util/ArrayList;
 
@@ -1605,14 +1647,14 @@
 
     iput-object v2, v0, Lcom/android/camera/provider/CameraAgentProvider;->a:Ljava/util/ArrayList;
 
-    :cond_37
+    :cond_3a
     iget-object v2, v0, Lcom/android/camera/provider/CameraAgentProvider;->a:Ljava/util/ArrayList;
 
     invoke-virtual {v2, v1}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
 
     move-result v2
 
-    if-nez v2, :cond_3a
+    if-nez v2, :cond_3d
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1622,20 +1664,20 @@
 
     move-result v2
 
-    if-nez v2, :cond_38
+    if-nez v2, :cond_3b
 
-    invoke-virtual/range {p0 .. p0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
 
     move-result-object v2
 
-    invoke-static {v2, v1}, LFg/C;->s(Landroid/content/Context;Ljava/lang/String;)Z
+    invoke-static {v2, v1}, LC3/Y1;->z(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v2
 
-    goto :goto_18
+    goto :goto_15
 
-    :cond_38
-    invoke-virtual/range {p0 .. p0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
+    :cond_3b
+    invoke-virtual {v0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
 
     move-result-object v2
 
@@ -1643,34 +1685,28 @@
 
     invoke-static {v2, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v2, v1}, LHh/c;->n(Landroid/content/Context;Ljava/lang/String;)Ljava/util/List;
-
-    move-result-object v2
-
-    const-string v4, "04AE3124F9AD716EB027B92D59DE8C86C9CF589E"
-
-    invoke-interface {v2, v4}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+    invoke-static {v2, v1}, LC3/Y1;->z(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v2
 
-    :goto_18
-    if-nez v2, :cond_39
+    :goto_15
+    if-nez v2, :cond_3c
 
-    const-string/jumbo v0, "signatureVerify, failed"
+    const-string v0, "signatureVerify, failed"
 
-    new-array v1, v13, [Ljava/lang/Object;
+    new-array v1, v14, [Ljava/lang/Object;
 
-    invoke-static {v15, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_1b
+    return-object v12
 
-    :cond_39
+    :cond_3c
     iget-object v0, v0, Lcom/android/camera/provider/CameraAgentProvider;->a:Ljava/util/ArrayList;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :cond_3a
-    :goto_19
+    :cond_3d
+    :goto_16
     const-string v0, "in"
 
     invoke-virtual {v3, v0}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
@@ -1702,7 +1738,7 @@
 
     invoke-direct {v1, v0}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
 
-    const-string/jumbo v0, "specified_key"
+    const-string v0, "specified_key"
 
     invoke-virtual {v1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1710,7 +1746,7 @@
 
     iput-object v0, v3, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->a:Ljava/lang/String;
 
-    const-string/jumbo v0, "specified_value"
+    const-string v0, "specified_value"
 
     invoke-virtual {v1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1718,7 +1754,7 @@
 
     iput-object v0, v3, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->b:Ljava/lang/String;
 
-    const-string/jumbo v0, "specified_control"
+    const-string v0, "specified_control"
 
     invoke-virtual {v1, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1728,9 +1764,9 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    move-object v14, v3
+    move-object v15, v3
 
-    goto :goto_1a
+    goto :goto_17
 
     :catch_0
     move-exception v0
@@ -1739,99 +1775,114 @@
 
     move-result-object v0
 
-    new-array v1, v13, [Ljava/lang/Object;
+    new-array v1, v14, [Ljava/lang/Object;
 
-    invoke-static {v15, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1a
-    if-nez v14, :cond_3b
+    :goto_17
+    if-nez v15, :cond_3e
 
     const-string v0, "input parse null"
 
-    new-array v1, v13, [Ljava/lang/Object;
+    new-array v1, v14, [Ljava/lang/Object;
 
-    invoke-static {v15, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1b
+    goto :goto_18
 
-    :cond_3b
-    sget-boolean v0, LG7/b;->i:Z
+    :cond_3e
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->x()I
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->x()I
 
     move-result v0
 
-    if-gtz v0, :cond_3c
+    if-gtz v0, :cond_3f
 
-    iget-object v0, v14, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->d:Ljava/lang/String;
+    iget-object v0, v15, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->d:Ljava/lang/String;
 
-    iget-object v1, v14, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->e:Ljava/lang/String;
+    iget-object v1, v15, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->e:Ljava/lang/String;
 
-    const/4 v2, 0x1
+    const/4 v8, 0x1
 
-    invoke-static {v2, v0, v1}, LA/v2;->a(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v8, v0, v1}, LC/b2;->a(ILjava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1b
+    goto :goto_18
 
-    :cond_3c
+    :cond_3f
     sget-object v0, Lcom/android/camera/provider/CameraAgentProvider;->b:Lcom/xiaomi/camera/utils/lifecycle/FreshLiveData;
 
     invoke-virtual {v0}, Landroidx/lifecycle/LiveData;->hasActiveObservers()Z
 
     move-result v1
 
-    if-eqz v1, :cond_3d
+    if-eqz v1, :cond_40
 
-    invoke-virtual {v0, v14}, Lcom/xiaomi/camera/utils/lifecycle/FreshLiveData;->postValue(Ljava/lang/Object;)V
+    const-string v1, "postValue"
 
-    goto :goto_1b
+    new-array v2, v14, [Ljava/lang/Object;
 
-    :cond_3d
+    invoke-static {v8, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {v0, v15}, Lcom/xiaomi/camera/utils/lifecycle/FreshLiveData;->postValue(Ljava/lang/Object;)V
+
+    goto :goto_18
+
+    :cond_40
     const-string v0, "null observer"
 
-    new-array v1, v13, [Ljava/lang/Object;
+    new-array v1, v14, [Ljava/lang/Object;
 
-    invoke-static {v15, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, v14, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->d:Ljava/lang/String;
+    iget-object v0, v15, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->d:Ljava/lang/String;
 
-    iget-object v1, v14, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->e:Ljava/lang/String;
+    iget-object v1, v15, Lcom/android/camera/provider/CameraAgentProvider$FunctionInput;->e:Ljava/lang/String;
 
     const/4 v2, -0x1
 
-    invoke-static {v2, v0, v1}, LA/v2;->a(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v0, v1}, LC/b2;->a(ILjava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1b
+    :goto_18
+    return-object v12
 
-    :pswitch_b
-    sget-boolean v0, LG7/b;->i:Z
+    :pswitch_c
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->s1()Z
+    invoke-virtual {v0}, LI7/c;->s1()Z
 
     move-result v0
 
-    invoke-virtual {v11, v8, v0}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
+    invoke-virtual {v12, v9, v0}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
 
-    :goto_1b
-    return-object v11
+    return-object v12
 
-    nop
+    :pswitch_d
+    const/4 v2, 0x2
+
+    invoke-virtual {v12, v10, v2}, Landroid/os/Bundle;->putInt(Ljava/lang/String;I)V
+
+    return-object v12
 
     :sswitch_data_0
     .sparse-switch
-        -0x5dd001be -> :sswitch_2
-        -0x5b83d9c0 -> :sswitch_1
+        -0x6e66a073 -> :sswitch_4
+        -0x5dd001be -> :sswitch_3
+        -0x5b83d9c0 -> :sswitch_2
+        -0x4e4c88 -> :sswitch_1
         0x7423d443 -> :sswitch_0
     .end sparse-switch
 
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_d
+        :pswitch_c
         :pswitch_b
         :pswitch_a
         :pswitch_0
@@ -1839,11 +1890,11 @@
 
     :sswitch_data_1
     .sparse-switch
-        -0x64568eff -> :sswitch_7
-        -0x590d5a74 -> :sswitch_6
-        -0x2cd7252e -> :sswitch_5
-        -0x23e7a8d9 -> :sswitch_4
-        -0xd1b0df9 -> :sswitch_3
+        -0x64568eff -> :sswitch_9
+        -0x590d5a74 -> :sswitch_8
+        -0x2cd7252e -> :sswitch_7
+        -0x23e7a8d9 -> :sswitch_6
+        -0xd1b0df9 -> :sswitch_5
     .end sparse-switch
 
     :pswitch_data_1
@@ -1857,10 +1908,10 @@
 
     :sswitch_data_2
     .sparse-switch
-        0xddf -> :sswitch_b
-        0x1ad6f -> :sswitch_a
-        0x2dddaf -> :sswitch_9
-        0x696d3fc -> :sswitch_8
+        0xddf -> :sswitch_d
+        0x1ad6f -> :sswitch_c
+        0x2dddaf -> :sswitch_b
+        0x696d3fc -> :sswitch_a
     .end sparse-switch
 
     :pswitch_data_2

@@ -25,7 +25,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v1, "rtp://0.0.0.0"
+    const-string v1, "rtp://0.0.0.0"
 
     filled-new-array {v1, p0}, [Ljava/lang/Object;
 

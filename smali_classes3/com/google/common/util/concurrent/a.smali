@@ -2,30 +2,33 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/util/concurrent/Executor;
+
+
+# instance fields
+.field public final synthetic a:Lcom/google/common/util/concurrent/AbstractExecutionThreadService;
+
 
 # direct methods
-.method public static synthetic a(Lsun/misc/Unsafe;Lcom/google/common/util/concurrent/AbstractFuture;JLjava/lang/Object;Ljava/lang/Object;)Z
-    .locals 1
+.method public synthetic constructor <init>(Lcom/google/common/util/concurrent/AbstractExecutionThreadService;)V
+    .locals 0
 
-    :cond_0
-    invoke-virtual/range {p0 .. p5}, Lsun/misc/Unsafe;->compareAndSwapObject(Ljava/lang/Object;JLjava/lang/Object;Ljava/lang/Object;)Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result v0
+    iput-object p1, p0, Lcom/google/common/util/concurrent/a;->a:Lcom/google/common/util/concurrent/AbstractExecutionThreadService;
 
-    if-eqz v0, :cond_1
+    return-void
+.end method
 
-    const/4 p0, 0x1
 
-    return p0
+# virtual methods
+.method public final execute(Ljava/lang/Runnable;)V
+    .locals 0
 
-    :cond_1
-    invoke-virtual {p0, p1, p2, p3}, Lsun/misc/Unsafe;->getObject(Ljava/lang/Object;J)Ljava/lang/Object;
+    iget-object p0, p0, Lcom/google/common/util/concurrent/a;->a:Lcom/google/common/util/concurrent/AbstractExecutionThreadService;
 
-    move-result-object v0
+    invoke-static {p0, p1}, Lcom/google/common/util/concurrent/AbstractExecutionThreadService;->a(Lcom/google/common/util/concurrent/AbstractExecutionThreadService;Ljava/lang/Runnable;)V
 
-    if-eq v0, p4, :cond_0
-
-    const/4 p0, 0x0
-
-    return p0
+    return-void
 .end method

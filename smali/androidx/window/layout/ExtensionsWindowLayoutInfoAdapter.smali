@@ -170,7 +170,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "oemFeature"
+    const-string/jumbo v0, "oemFeature"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -239,7 +239,7 @@
 
     move-result-object v4
 
-    const-string v5, "oemFeature.bounds"
+    const-string/jumbo v5, "oemFeature.bounds"
 
     invoke-static {v4, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -253,19 +253,21 @@
     if-eqz p0, :cond_4
 
     .line 9
-    new-instance v3, Landroidx/window/layout/HardwareFoldingFeature;
+    new-instance p0, Landroidx/window/layout/HardwareFoldingFeature;
 
-    new-instance p0, Landroidx/window/core/Bounds;
+    new-instance p1, Landroidx/window/core/Bounds;
 
     invoke-virtual {p2}, Landroidx/window/extensions/layout/FoldingFeature;->getBounds()Landroid/graphics/Rect;
 
-    move-result-object p1
+    move-result-object p2
 
-    invoke-static {p1, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {p0, p1}, Landroidx/window/core/Bounds;-><init>(Landroid/graphics/Rect;)V
+    invoke-direct {p1, p2}, Landroidx/window/core/Bounds;-><init>(Landroid/graphics/Rect;)V
 
-    invoke-direct {v3, p0, v0, v1}, Landroidx/window/layout/HardwareFoldingFeature;-><init>(Landroidx/window/core/Bounds;Landroidx/window/layout/HardwareFoldingFeature$Type;Landroidx/window/layout/FoldingFeature$State;)V
+    invoke-direct {p0, p1, v0, v1}, Landroidx/window/layout/HardwareFoldingFeature;-><init>(Landroidx/window/core/Bounds;Landroidx/window/layout/HardwareFoldingFeature$Type;Landroidx/window/layout/FoldingFeature$State;)V
+
+    return-object p0
 
     :cond_4
     return-object v3

@@ -3,44 +3,50 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/concurrent/Callable;
+.implements LCf/a;
 
 
 # instance fields
-.field public final synthetic a:Landroidx/work/impl/utils/IdGenerator;
+.field public final synthetic a:Landroidx/work/impl/utils/WorkForegroundUpdater;
 
-.field public final synthetic b:I
+.field public final synthetic b:Ljava/util/UUID;
 
-.field public final synthetic c:I
+.field public final synthetic c:Landroidx/work/ForegroundInfo;
+
+.field public final synthetic d:Landroid/content/Context;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/work/impl/utils/IdGenerator;II)V
+.method public synthetic constructor <init>(Landroidx/work/impl/utils/WorkForegroundUpdater;Ljava/util/UUID;Landroidx/work/ForegroundInfo;Landroid/content/Context;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/work/impl/utils/f;->a:Landroidx/work/impl/utils/IdGenerator;
+    iput-object p1, p0, Landroidx/work/impl/utils/f;->a:Landroidx/work/impl/utils/WorkForegroundUpdater;
 
-    iput p2, p0, Landroidx/work/impl/utils/f;->b:I
+    iput-object p2, p0, Landroidx/work/impl/utils/f;->b:Ljava/util/UUID;
 
-    iput p3, p0, Landroidx/work/impl/utils/f;->c:I
+    iput-object p3, p0, Landroidx/work/impl/utils/f;->c:Landroidx/work/ForegroundInfo;
+
+    iput-object p4, p0, Landroidx/work/impl/utils/f;->d:Landroid/content/Context;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final call()Ljava/lang/Object;
-    .locals 2
+.method public final invoke()Ljava/lang/Object;
+    .locals 3
 
-    iget v0, p0, Landroidx/work/impl/utils/f;->c:I
+    iget-object v0, p0, Landroidx/work/impl/utils/f;->a:Landroidx/work/impl/utils/WorkForegroundUpdater;
 
-    iget-object v1, p0, Landroidx/work/impl/utils/f;->a:Landroidx/work/impl/utils/IdGenerator;
+    iget-object v1, p0, Landroidx/work/impl/utils/f;->b:Ljava/util/UUID;
 
-    iget p0, p0, Landroidx/work/impl/utils/f;->b:I
+    iget-object v2, p0, Landroidx/work/impl/utils/f;->c:Landroidx/work/ForegroundInfo;
 
-    invoke-static {v1, p0, v0}, Landroidx/work/impl/utils/IdGenerator;->a(Landroidx/work/impl/utils/IdGenerator;II)Ljava/lang/Integer;
+    iget-object p0, p0, Landroidx/work/impl/utils/f;->d:Landroid/content/Context;
+
+    invoke-static {v0, v1, v2, p0}, Landroidx/work/impl/utils/WorkForegroundUpdater;->a(Landroidx/work/impl/utils/WorkForegroundUpdater;Ljava/util/UUID;Landroidx/work/ForegroundInfo;Landroid/content/Context;)Ljava/lang/Void;
 
     move-result-object p0
 

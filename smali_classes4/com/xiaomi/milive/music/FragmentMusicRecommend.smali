@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public m:Lcd/d;
+.field public m:Led/e;
 
 .field public n:Lcom/android/camera/data/observeable/VMResource;
 
@@ -12,7 +12,7 @@
 
 
 # direct methods
-.method public static synthetic Df(Lcom/xiaomi/milive/music/FragmentMusicRecommend;Ljava/lang/Throwable;)V
+.method public static synthetic Ef(Lcom/xiaomi/milive/music/FragmentMusicRecommend;Ljava/lang/Throwable;)V
     .locals 2
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -23,7 +23,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA/T;->l(Ljava/lang/Throwable;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->h(Ljava/lang/Throwable;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -36,7 +36,7 @@
     return-void
 .end method
 
-.method public static synthetic Ff(Lcom/xiaomi/milive/music/FragmentMusicRecommend;)V
+.method public static synthetic Gf(Lcom/xiaomi/milive/music/FragmentMusicRecommend;)V
     .locals 2
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public static synthetic Kf(Lcom/xiaomi/milive/music/FragmentMusicRecommend;Ljava/lang/Throwable;)V
+.method public static synthetic Lf(Lcom/xiaomi/milive/music/FragmentMusicRecommend;Ljava/lang/Throwable;)V
     .locals 2
 
     invoke-virtual {p0}, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->Lg()V
@@ -65,7 +65,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA/T;->l(Ljava/lang/Throwable;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->h(Ljava/lang/Throwable;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -83,41 +83,41 @@
 .method public final Lg()V
     .locals 5
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object v0
 
-    const-class v1, Lcd/f;
+    const-class v1, Led/g;
 
-    invoke-virtual {v0, v1}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {v0, v1}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object v0
 
-    check-cast v0, Lcd/f;
+    check-cast v0, Led/g;
 
-    sget-object v1, Lbd/a;->e:Ljava/lang/String;
+    sget-object v1, Ldd/a;->e:Ljava/lang/String;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v2, Lc4/q;
+    new-instance v2, Le4/q;
 
     const-string v3, "music.json"
 
     const-string v4, "music_version"
 
-    invoke-direct {v2, v3, v1, v4}, Lc4/q;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v2, v3, v1, v4}, Le4/q;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    const-class v1, Lcd/d;
+    const-class v1, Led/e;
 
-    invoke-virtual {v2, v1}, Lc4/a;->g(Ljava/lang/Class;)Lio/reactivex/Observable;
+    invoke-virtual {v2, v1}, Le4/a;->g(Ljava/lang/Class;)Lio/reactivex/Observable;
 
     move-result-object v1
 
-    new-instance v2, LX2/d;
+    new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/manually/i;
 
-    const/4 v3, 0x1
+    const/4 v3, 0x2
 
-    invoke-direct {v2, v0, v3}, LX2/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v3}, Lcom/android/camera2/compat/theme/custom/mm/manually/i;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
 
@@ -131,7 +131,7 @@
 
     move-result-object v0
 
-    new-instance v1, Ldd/i;
+    new-instance v1, Lfd/i;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -147,17 +147,15 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/xiaomi/microfilm/vlog/vv/e;
+    new-instance v1, LC3/i2;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x7
 
-    invoke-direct {v1, p0, v2}, Lcom/xiaomi/microfilm/vlog/vv/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC3/i2;-><init>(Ljava/lang/Object;I)V
 
-    new-instance v2, LA/s3;
+    new-instance v2, Ld3/a;
 
-    const/4 v3, 0x3
-
-    invoke-direct {v2, v3}, LA/s3;-><init>(I)V
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
     invoke-virtual {v0, v1, v2}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
@@ -192,9 +190,9 @@
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
 
-    iget-object v2, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Lcd/d;
+    iget-object v2, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Led/e;
 
-    iget-object v2, v2, Lc4/e;->b:Ljava/util/ArrayList;
+    iget-object v2, v2, Le4/e;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
 
@@ -203,9 +201,9 @@
     if-lez v2, :cond_0
 
     :goto_0
-    iget-object v2, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Lcd/d;
+    iget-object v2, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Led/e;
 
-    iget-object v2, v2, Lc4/e;->b:Ljava/util/ArrayList;
+    iget-object v2, v2, Le4/e;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
 
@@ -213,9 +211,9 @@
 
     if-ge v1, v2, :cond_0
 
-    iget-object v2, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Lcd/d;
+    iget-object v2, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Led/e;
 
-    invoke-virtual {v2, v1}, Lc4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
+    invoke-virtual {v2, v1}, Le4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
 
     move-result-object v2
 
@@ -234,7 +232,7 @@
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-static {}, Ldd/p;->a()Lcom/xiaomi/milive/data/MusicItem;
+    invoke-static {}, Lfd/q;->a()Lcom/xiaomi/milive/data/MusicItem;
 
     move-result-object v1
 
@@ -257,7 +255,7 @@
 
     if-nez v1, :cond_2
 
-    invoke-virtual {p0, v0}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->fe(Ljava/util/List;)V
+    invoke-virtual {p0, v0}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->je(Ljava/util/List;)V
 
     iget-object v0, p0, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->d:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -265,16 +263,15 @@
 
     invoke-virtual {v0, p0}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-virtual {v1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    :goto_1
     return-void
 .end method
 
-.method public final Pd()Ljava/lang/String;
+.method public final Rd()Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -308,24 +305,24 @@
     return p0
 .end method
 
-.method public final me()V
+.method public final qe()V
     .locals 11
 
     const/4 v0, 0x1
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object v1
 
-    const-class v2, Lcd/f;
+    const-class v2, Led/g;
 
-    invoke-virtual {v1, v2}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {v1, v2}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object v1
 
-    check-cast v1, Lcd/f;
+    check-cast v1, Led/g;
 
-    iget-object v2, v1, Lcd/f;->a:Lcd/d;
+    iget-object v2, v1, Led/g;->a:Led/e;
 
     if-eqz v2, :cond_0
 
@@ -335,17 +332,17 @@
     const/4 v2, 0x0
 
     :goto_0
-    iput-object v2, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Lcd/d;
+    iput-object v2, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Led/e;
 
     const/4 v3, 0x0
 
     if-eqz v2, :cond_1
 
-    iget-boolean v2, v2, Lc4/e;->c:Z
+    iget-boolean v2, v2, Le4/e;->c:Z
 
     if-nez v2, :cond_1
 
-    iget-boolean v2, v1, Lcd/f;->b:Z
+    iget-boolean v2, v1, Led/g;->b:Z
 
     if-nez v2, :cond_1
 
@@ -358,11 +355,11 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v4, Lbd/a;->e:Ljava/lang/String;
+    sget-object v4, Ldd/a;->e:Ljava/lang/String;
 
     const-string v5, "music.json"
 
-    invoke-static {v2, v4, v5}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4, v5}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -370,13 +367,13 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v6, Lbd/a;->f:Ljava/lang/String;
+    sget-object v6, Ldd/a;->f:Ljava/lang/String;
 
-    invoke-static {v4, v6, v5}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v6, v5}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
-    sget-object v6, Lcd/e;->a:Ljava/lang/String;
+    sget-object v6, Led/f;->a:Ljava/lang/String;
 
     new-instance v6, Ljava/lang/StringBuilder;
 
@@ -384,9 +381,9 @@
 
     invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    sget-object v7, Lcd/e;->a:Ljava/lang/String;
+    sget-object v7, Led/f;->a:Ljava/lang/String;
 
-    invoke-static {v6, v7, v5}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v7, v5}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -404,7 +401,7 @@
 
     iget-object v7, p0, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->c:Landroid/widget/TextView;
 
-    const v8, 0x7f1407d7
+    const v8, 0x7f1408a1
 
     invoke-virtual {v7, v8}, Landroid/widget/TextView;->setText(I)V
 
@@ -435,7 +432,7 @@
     goto :goto_1
 
     :cond_2
-    invoke-static {}, LK3/a;->q()Z
+    invoke-static {}, Llc/c;->q()Z
 
     move-result v7
 
@@ -451,7 +448,7 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->Lg()V
 
-    iput-boolean v0, v1, Lcd/f;->b:Z
+    iput-boolean v0, v1, Led/g;->b:Z
 
     if-nez v2, :cond_4
 
@@ -459,32 +456,32 @@
 
     move-result-object v1
 
-    const v2, 0x7f1407e1
+    const v2, 0x7f1408ab
 
-    invoke-static {v1, v2, v3}, LA/g4;->c(Landroid/content/Context;IZ)V
+    invoke-static {v1, v2, v3}, LC/E3;->c(Landroid/content/Context;IZ)V
 
     goto :goto_1
 
     :cond_3
-    iput-boolean v3, v1, Lcd/f;->b:Z
+    iput-boolean v3, v1, Led/g;->b:Z
 
-    new-instance v1, Lc4/s;
+    new-instance v1, Le4/s;
 
-    invoke-direct {v1, v5, v4}, Lc4/s;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v5, v4}, Le4/s;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v1, v4}, Lc4/a;->h(Ljava/lang/Object;)Lio/reactivex/Observable;
+    invoke-virtual {v1, v4}, Le4/a;->h(Ljava/lang/Object;)Lio/reactivex/Observable;
 
     move-result-object v1
 
-    new-instance v2, Ldd/h;
+    new-instance v2, Lfd/h;
 
-    invoke-direct {v2, p0, v4, v6}, Ldd/h;-><init>(Lcom/xiaomi/milive/music/FragmentMusicRecommend;Ljava/lang/String;Ljava/io/File;)V
+    invoke-direct {v2, p0, v4, v6}, Lfd/h;-><init>(Lcom/xiaomi/milive/music/FragmentMusicRecommend;Ljava/lang/String;Ljava/io/File;)V
 
-    new-instance v4, LJ8/d;
+    new-instance v4, LRd/b;
 
-    const/4 v5, 0x2
+    const/4 v5, 0x4
 
-    invoke-direct {v4, p0, v5}, LJ8/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v4, p0, v5}, LRd/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2, v4}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
@@ -496,7 +493,7 @@
 
     :cond_4
     :goto_1
-    invoke-static {}, Ldd/p;->a()Lcom/xiaomi/milive/data/MusicItem;
+    invoke-static {}, Lfd/q;->a()Lcom/xiaomi/milive/data/MusicItem;
 
     move-result-object v1
 
@@ -506,7 +503,7 @@
 
     aget-object v2, v2, v0
 
-    iget-object v4, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Lcd/d;
+    iget-object v4, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Led/e;
 
     if-eqz v4, :cond_8
 
@@ -533,9 +530,9 @@
     move v1, v3
 
     :goto_2
-    iget-object v4, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Lcd/d;
+    iget-object v4, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Led/e;
 
-    iget-object v4, v4, Lc4/e;->b:Ljava/util/ArrayList;
+    iget-object v4, v4, Le4/e;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v4}, Ljava/util/ArrayList;->size()I
 
@@ -543,9 +540,9 @@
 
     if-ge v1, v4, :cond_8
 
-    iget-object v4, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Lcd/d;
+    iget-object v4, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Led/e;
 
-    invoke-virtual {v4, v1}, Lc4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
+    invoke-virtual {v4, v1}, Le4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
 
     move-result-object v4
 
@@ -561,9 +558,9 @@
 
     iput-object v4, p0, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->h:Lcom/xiaomi/milive/data/MusicItem;
 
-    sput-object v4, Ldd/p;->a:Lcom/xiaomi/milive/data/MusicItem;
+    sput-object v4, Lfd/q;->a:Lcom/xiaomi/milive/data/MusicItem;
 
-    sput v3, Ldd/p;->b:I
+    sput v3, Lfd/q;->b:I
 
     :cond_7
     add-int/2addr v1, v0
@@ -575,7 +572,7 @@
     return-void
 .end method
 
-.method public final vd(Lcom/xiaomi/milive/data/MusicItem;)V
+.method public final yd(Lcom/xiaomi/milive/data/MusicItem;)V
     .locals 4
 
     invoke-virtual {p1}, Lcom/android/camera/resource/BaseResourceItem;->getCurrentState()I
@@ -587,7 +584,7 @@
     return-void
 
     :cond_0
-    invoke-static {}, LK3/a;->q()Z
+    invoke-static {}, Llc/c;->q()Z
 
     move-result v0
 
@@ -607,30 +604,30 @@
 
     move-result-object p0
 
-    const p1, 0x7f1407e1
+    const p1, 0x7f1408ab
 
-    invoke-static {p0, p1, v1}, LA/g4;->c(Landroid/content/Context;IZ)V
+    invoke-static {p0, p1, v1}, LC/E3;->c(Landroid/content/Context;IZ)V
 
     return-void
 
     :cond_1
     iput-object p1, p0, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->h:Lcom/xiaomi/milive/data/MusicItem;
 
-    invoke-static {}, Led/a;->impl()Ljava/util/Optional;
+    invoke-static {}, Lgd/a;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v2, Lcom/android/camera/module/K;
+    new-instance v2, Le2/h;
 
-    const/16 v3, 0x14
+    const/4 v3, 0x3
 
-    invoke-direct {v2, v3}, Lcom/android/camera/module/K;-><init>(I)V
+    invoke-direct {v2, v3}, Le2/h;-><init>(I)V
 
     invoke-virtual {v0, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    sput-object p1, Ldd/p;->a:Lcom/xiaomi/milive/data/MusicItem;
+    sput-object p1, Lfd/q;->a:Lcom/xiaomi/milive/data/MusicItem;
 
-    sput v1, Ldd/p;->b:I
+    sput v1, Lfd/q;->b:I
 
     const-wide/16 v0, 0x0
 
@@ -642,13 +639,13 @@
 
     if-nez v0, :cond_2
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object v0
 
     const-class v1, Lcom/android/camera/data/observeable/VMResource;
 
-    invoke-virtual {v0, v1}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {v0, v1}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object v0
 
@@ -656,11 +653,11 @@
 
     iput-object v0, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->n:Lcom/android/camera/data/observeable/VMResource;
 
-    new-instance v1, LKa/b;
+    new-instance v1, LK2/v;
 
-    const/4 v2, 0x7
+    const/4 v2, 0x3
 
-    invoke-direct {v1, p0, v2}, LKa/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LK2/v;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, p0, v1}, Lcom/android/camera/data/observeable/VMResource;->startObservable(Landroidx/lifecycle/LifecycleOwner;Lio/reactivex/functions/Consumer;)V
 
@@ -673,15 +670,15 @@
 
     invoke-direct {v0, v1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
-    new-instance v1, LDb/e;
+    new-instance v1, Lfd/j;
 
-    invoke-direct {v1, p0, p1, v0}, LDb/e;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, p0, p1, v0}, Lfd/j;-><init>(Lcom/xiaomi/milive/music/FragmentMusicRecommend;Lcom/xiaomi/milive/data/MusicItem;Ljava/lang/ref/WeakReference;)V
 
     invoke-static {v1}, Lio/reactivex/Observable;->create(Lio/reactivex/ObservableOnSubscribe;)Lio/reactivex/Observable;
 
     move-result-object p1
 
-    new-instance v0, Ldd/j;
+    new-instance v0, Lfd/k;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -697,17 +694,17 @@
 
     move-result-object p1
 
-    new-instance v0, LG3/c;
+    new-instance v0, LH1/z;
 
     const/4 v1, 0x3
 
-    invoke-direct {v0, p0, v1}, LG3/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LH1/z;-><init>(Ljava/lang/Object;I)V
 
-    new-instance v1, LH2/c;
+    new-instance v1, LL8/d;
 
     const/4 v2, 0x4
 
-    invoke-direct {v1, p0, v2}, LH2/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LL8/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0, v1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 

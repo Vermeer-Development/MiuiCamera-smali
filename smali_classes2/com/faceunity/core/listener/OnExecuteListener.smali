@@ -11,7 +11,7 @@
     d2 = {
         "Lcom/faceunity/core/listener/OnExecuteListener;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "onCompleted",
         "()V",
         "lib_core_release"

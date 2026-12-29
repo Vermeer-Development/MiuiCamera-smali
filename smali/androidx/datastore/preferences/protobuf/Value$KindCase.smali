@@ -70,63 +70,63 @@
 
     sput-object v1, Landroidx/datastore/preferences/protobuf/Value$KindCase;->NUMBER_VALUE:Landroidx/datastore/preferences/protobuf/Value$KindCase;
 
-    new-instance v3, Landroidx/datastore/preferences/protobuf/Value$KindCase;
+    move v3, v2
+
+    new-instance v2, Landroidx/datastore/preferences/protobuf/Value$KindCase;
 
     const-string v4, "STRING_VALUE"
 
     const/4 v6, 0x3
 
-    invoke-direct {v3, v4, v5, v6}, Landroidx/datastore/preferences/protobuf/Value$KindCase;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v2, v4, v5, v6}, Landroidx/datastore/preferences/protobuf/Value$KindCase;-><init>(Ljava/lang/String;II)V
 
-    sput-object v3, Landroidx/datastore/preferences/protobuf/Value$KindCase;->STRING_VALUE:Landroidx/datastore/preferences/protobuf/Value$KindCase;
+    sput-object v2, Landroidx/datastore/preferences/protobuf/Value$KindCase;->STRING_VALUE:Landroidx/datastore/preferences/protobuf/Value$KindCase;
 
-    new-instance v4, Landroidx/datastore/preferences/protobuf/Value$KindCase;
+    move v4, v3
+
+    new-instance v3, Landroidx/datastore/preferences/protobuf/Value$KindCase;
 
     const-string v5, "BOOL_VALUE"
 
     const/4 v7, 0x4
 
-    invoke-direct {v4, v5, v6, v7}, Landroidx/datastore/preferences/protobuf/Value$KindCase;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v3, v5, v6, v7}, Landroidx/datastore/preferences/protobuf/Value$KindCase;-><init>(Ljava/lang/String;II)V
 
-    sput-object v4, Landroidx/datastore/preferences/protobuf/Value$KindCase;->BOOL_VALUE:Landroidx/datastore/preferences/protobuf/Value$KindCase;
+    sput-object v3, Landroidx/datastore/preferences/protobuf/Value$KindCase;->BOOL_VALUE:Landroidx/datastore/preferences/protobuf/Value$KindCase;
 
-    new-instance v5, Landroidx/datastore/preferences/protobuf/Value$KindCase;
+    move v5, v4
+
+    new-instance v4, Landroidx/datastore/preferences/protobuf/Value$KindCase;
 
     const-string v6, "STRUCT_VALUE"
 
     const/4 v8, 0x5
 
-    invoke-direct {v5, v6, v7, v8}, Landroidx/datastore/preferences/protobuf/Value$KindCase;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v4, v6, v7, v8}, Landroidx/datastore/preferences/protobuf/Value$KindCase;-><init>(Ljava/lang/String;II)V
 
-    sput-object v5, Landroidx/datastore/preferences/protobuf/Value$KindCase;->STRUCT_VALUE:Landroidx/datastore/preferences/protobuf/Value$KindCase;
+    sput-object v4, Landroidx/datastore/preferences/protobuf/Value$KindCase;->STRUCT_VALUE:Landroidx/datastore/preferences/protobuf/Value$KindCase;
 
-    new-instance v6, Landroidx/datastore/preferences/protobuf/Value$KindCase;
+    move v6, v5
+
+    new-instance v5, Landroidx/datastore/preferences/protobuf/Value$KindCase;
 
     const-string v7, "LIST_VALUE"
 
     const/4 v9, 0x6
 
-    invoke-direct {v6, v7, v8, v9}, Landroidx/datastore/preferences/protobuf/Value$KindCase;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v5, v7, v8, v9}, Landroidx/datastore/preferences/protobuf/Value$KindCase;-><init>(Ljava/lang/String;II)V
 
-    sput-object v6, Landroidx/datastore/preferences/protobuf/Value$KindCase;->LIST_VALUE:Landroidx/datastore/preferences/protobuf/Value$KindCase;
+    sput-object v5, Landroidx/datastore/preferences/protobuf/Value$KindCase;->LIST_VALUE:Landroidx/datastore/preferences/protobuf/Value$KindCase;
 
-    new-instance v7, Landroidx/datastore/preferences/protobuf/Value$KindCase;
+    move v7, v6
+
+    new-instance v6, Landroidx/datastore/preferences/protobuf/Value$KindCase;
 
     const-string v8, "KIND_NOT_SET"
 
-    invoke-direct {v7, v8, v9, v2}, Landroidx/datastore/preferences/protobuf/Value$KindCase;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v8, v9, v7}, Landroidx/datastore/preferences/protobuf/Value$KindCase;-><init>(Ljava/lang/String;II)V
 
-    sput-object v7, Landroidx/datastore/preferences/protobuf/Value$KindCase;->KIND_NOT_SET:Landroidx/datastore/preferences/protobuf/Value$KindCase;
-
-    move-object v2, v3
-
-    move-object v3, v4
-
-    move-object v4, v5
-
-    move-object v5, v6
-
-    move-object v6, v7
+    sput-object v6, Landroidx/datastore/preferences/protobuf/Value$KindCase;->KIND_NOT_SET:Landroidx/datastore/preferences/protobuf/Value$KindCase;
 
     filled-new-array/range {v0 .. v6}, [Landroidx/datastore/preferences/protobuf/Value$KindCase;
 

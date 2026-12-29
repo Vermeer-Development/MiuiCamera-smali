@@ -12,7 +12,7 @@
         "Ljava/lang/Object;",
         ">",
         "Landroidx/activity/result/ActivityResultLauncher<",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -26,7 +26,7 @@
         "I",
         "O",
         "Landroidx/activity/result/ActivityResultLauncher;",
-        "Lkf/A;",
+        "Lnf/x;",
         "launcher",
         "Landroidx/activity/result/contract/ActivityResultContract;",
         "callerContract",
@@ -37,7 +37,7 @@
         "Landroidx/core/app/ActivityOptionsCompat;",
         "options",
         "launch",
-        "(Lkf/A;Landroidx/core/app/ActivityOptionsCompat;)V",
+        "(Lnf/x;Landroidx/core/app/ActivityOptionsCompat;)V",
         "unregister",
         "()V",
         "Landroidx/activity/result/ActivityResultLauncher;",
@@ -48,7 +48,7 @@
         "getCallerInput",
         "()Ljava/lang/Object;",
         "resultContract$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getResultContract",
         "resultContract",
         "contract",
@@ -87,7 +87,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Landroidx/activity/result/contract/ActivityResultContract<",
-            "Lkf/A;",
+            "Lnf/x;",
             "TO;>;"
         }
     .end annotation
@@ -102,7 +102,7 @@
     .end annotation
 .end field
 
-.field private final resultContract$delegate:Lkf/f;
+.field private final resultContract$delegate:Lnf/e;
 
 
 # direct methods
@@ -138,11 +138,11 @@
 
     invoke-direct {p1, p0}, Landroidx/activity/result/ActivityResultCallerLauncher$resultContract$2;-><init>(Landroidx/activity/result/ActivityResultCallerLauncher;)V
 
-    invoke-static {p1}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {p1}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/activity/result/ActivityResultCallerLauncher;->resultContract$delegate:Lkf/f;
+    iput-object p1, p0, Landroidx/activity/result/ActivityResultCallerLauncher;->resultContract$delegate:Lnf/e;
 
     invoke-direct {p0}, Landroidx/activity/result/ActivityResultCallerLauncher;->getResultContract()Landroidx/activity/result/contract/ActivityResultContract;
 
@@ -159,14 +159,14 @@
         value = {
             "()",
             "Landroidx/activity/result/contract/ActivityResultContract<",
-            "Lkf/A;",
+            "Lnf/x;",
             "TO;>;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/activity/result/ActivityResultCallerLauncher;->resultContract$delegate:Lkf/f;
+    iget-object p0, p0, Landroidx/activity/result/ActivityResultCallerLauncher;->resultContract$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -211,7 +211,7 @@
         value = {
             "()",
             "Landroidx/activity/result/contract/ActivityResultContract<",
-            "Lkf/A;",
+            "Lnf/x;",
             "TO;>;"
         }
     .end annotation
@@ -225,14 +225,14 @@
     .locals 0
 
     .line 1
-    check-cast p1, Lkf/A;
+    check-cast p1, Lnf/x;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/activity/result/ActivityResultCallerLauncher;->launch(Lkf/A;Landroidx/core/app/ActivityOptionsCompat;)V
+    invoke-virtual {p0, p1, p2}, Landroidx/activity/result/ActivityResultCallerLauncher;->launch(Lnf/x;Landroidx/core/app/ActivityOptionsCompat;)V
 
     return-void
 .end method
 
-.method public launch(Lkf/A;Landroidx/core/app/ActivityOptionsCompat;)V
+.method public launch(Lnf/x;Landroidx/core/app/ActivityOptionsCompat;)V
     .locals 1
 
     const-string v0, "input"

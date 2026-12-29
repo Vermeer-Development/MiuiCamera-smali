@@ -54,7 +54,7 @@
 
     move-result-object p1
 
-    sget v0, LJi/z;->miuix_appcompat_accessibility_expand_state:I
+    sget v0, LNi/z;->miuix_appcompat_accessibility_expand_state:I
 
     invoke-virtual {p1, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -67,7 +67,7 @@
 
     move-result-object p1
 
-    sget v0, LJi/z;->miuix_appcompat_accessibility_collapse_state:I
+    sget v0, LNi/z;->miuix_appcompat_accessibility_collapse_state:I
 
     invoke-virtual {p1, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 

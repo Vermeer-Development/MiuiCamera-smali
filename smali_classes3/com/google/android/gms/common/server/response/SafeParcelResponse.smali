@@ -612,7 +612,7 @@
 
     const-string p1, "Unknown field out type = "
 
-    invoke-static {v2, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1030,7 +1030,7 @@
     :cond_8
     const-string v4, "\":\""
 
-    invoke-static {p1, v6, v8, v4}, LA3/E2;->i(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v6, v8, v4}, LC/G;->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {v2, v8}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -1187,7 +1187,7 @@
 
     const-string p1, "Overread allowed size end="
 
-    invoke-static {p2, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1259,7 +1259,7 @@
 
     const-string p2, "Unknown type = "
 
-    invoke-static {p1, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

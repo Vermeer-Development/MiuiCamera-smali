@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lg3/f;
+.implements Li3/e;
 
 
 # static fields
@@ -27,7 +27,7 @@
     return-void
 .end method
 
-.method public static gj(Ljava/util/List;)Z
+.method public static hj(Ljava/util/List;)Z
     .locals 5
 
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
@@ -78,9 +78,9 @@
     :goto_2
     iget-object v3, v2, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
-    iget-object v4, v2, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->u:LO3/a;
+    iget-object v4, v2, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->u:LQ3/a;
 
-    invoke-virtual {v2, v3, v4}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->nh(Landroidx/preference/PreferenceGroup;Landroid/content/SharedPreferences;)V
+    invoke-virtual {v2, v3, v4}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->th(Landroidx/preference/PreferenceGroup;Landroid/content/SharedPreferences;)V
 
     goto :goto_0
 
@@ -90,7 +90,7 @@
 
 
 # virtual methods
-.method public final ej()Ljava/lang/String;
+.method public final fj()Ljava/lang/String;
     .locals 0
 
     const-string p0, ""
@@ -98,7 +98,7 @@
     return-object p0
 .end method
 
-.method public final fj()V
+.method public final gj()V
     .locals 8
 
     iget-object v0, p0, Lmiuix/appcompat/app/AppCompatActivity;->b:Lmiuix/appcompat/app/j;
@@ -128,7 +128,7 @@
     goto/16 :goto_4
 
     :cond_0
-    const v3, 0x7f140d14
+    const v3, 0x7f140dfd
 
     invoke-virtual {v0, v3}, Landroidx/appcompat/app/ActionBar;->setTitle(I)V
 
@@ -142,15 +142,15 @@
 
     invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-static {}, LV3/Z;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/Z;->impl()Ljava/util/Optional;
 
     move-result-object v4
 
-    new-instance v5, LA/g;
+    new-instance v5, LC/h1;
 
-    const/4 v6, 0x2
+    const/4 v6, 0x1
 
-    invoke-direct {v5, v6}, LA/g;-><init>(I)V
+    invoke-direct {v5, v6}, LC/h1;-><init>(I)V
 
     invoke-virtual {v4, v5}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -186,7 +186,7 @@
 
     new-instance v5, Landroidx/core/util/Pair;
 
-    const v7, 0x7f140380
+    const v7, 0x7f14038a
 
     invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -211,7 +211,7 @@
 
     new-instance v4, Landroidx/core/util/Pair;
 
-    const v5, 0x7f141138
+    const v5, 0x7f1412c7
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -225,7 +225,7 @@
     :goto_1
     new-instance v4, Landroidx/core/util/Pair;
 
-    const v5, 0x7f1409c3
+    const v5, 0x7f140a8f
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -239,7 +239,7 @@
 
     new-instance v4, Landroidx/core/util/Pair;
 
-    const v5, 0x7f1409e7
+    const v5, 0x7f140ab5
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -253,7 +253,7 @@
 
     new-instance v4, Landroidx/core/util/Pair;
 
-    const v5, 0x7f141238
+    const v5, 0x7f1413c9
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -265,13 +265,13 @@
 
     invoke-virtual {v3, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    sget-boolean v4, Lt6/b;->v:Z
+    sget-boolean v4, Lv6/b;->v:Z
 
     if-eqz v4, :cond_4
 
     new-instance v4, Landroidx/core/util/Pair;
 
-    const v5, 0x7f14039c
+    const v5, 0x7f1403a6
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -354,9 +354,9 @@
     goto :goto_2
 
     :cond_5
-    new-instance v2, LA/K2;
+    new-instance v2, LC/n2;
 
-    invoke-direct {v2, v0}, LA/K2;-><init>(Lmiuix/appcompat/app/ActionBar;)V
+    invoke-direct {v2, v0}, LC/n2;-><init>(Lmiuix/appcompat/app/ActionBar;)V
 
     invoke-virtual {v0, v2}, Lmiuix/appcompat/app/ActionBar;->d(Lmiuix/appcompat/app/ActionBar$a;)V
 
@@ -438,7 +438,7 @@
     return-void
 .end method
 
-.method public final hj()V
+.method public final ij()V
     .locals 4
 
     const/4 v0, 0x0
@@ -483,7 +483,7 @@
 
     check-cast v1, Lcom/android/camera/fragment/settings/CameraHandleFragment;
 
-    invoke-virtual {v1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Kf()V
+    invoke-virtual {v1}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Lf()V
 
     goto :goto_0
 
@@ -497,7 +497,7 @@
     return-void
 .end method
 
-.method public final ij()V
+.method public final jj()V
     .locals 2
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentActivity;->getSupportFragmentManager()Landroidx/fragment/app/FragmentManager;
@@ -532,7 +532,7 @@
 
     check-cast v0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;
 
-    invoke-virtual {v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Kf()V
+    invoke-virtual {v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Lf()V
 
     goto :goto_0
 
@@ -540,7 +540,7 @@
     return-void
 .end method
 
-.method public final jj(ZZ)V
+.method public final kj(ZZ)V
     .locals 5
 
     iget-object v0, p0, Lmiuix/appcompat/app/AppCompatActivity;->b:Lmiuix/appcompat/app/j;
@@ -569,12 +569,12 @@
 
     if-eqz v2, :cond_0
 
-    const v3, 0x7f140380
+    const v3, 0x7f14038a
 
     goto :goto_0
 
     :cond_0
-    const v3, 0x7f141138
+    const v3, 0x7f1412c7
 
     :goto_0
     invoke-virtual {p0, v3}, Lcom/android/camera/CameraPreferenceActivity;->getText(I)Ljava/lang/CharSequence;
@@ -597,11 +597,11 @@
 
     if-nez p2, :cond_1
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p1}, LG7/b;->C()V
+    invoke-virtual {p1}, LI7/c;->C()V
 
     :cond_1
     if-eqz v4, :cond_3
@@ -616,12 +616,12 @@
 
     invoke-virtual {v0, v3, p1, p0}, Lmiuix/appcompat/app/ActionBar;->i(Ljava/lang/String;Ljava/lang/Class;Landroid/os/Bundle;)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
-    invoke-virtual {p0}, Lcom/android/camera/CameraPreferenceActivity;->hj()V
+    invoke-virtual {p0}, Lcom/android/camera/CameraPreferenceActivity;->ij()V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-virtual {v0}, Landroidx/appcompat/app/ActionBar;->newTab()Landroidx/appcompat/app/ActionBar$Tab;
@@ -638,20 +638,20 @@
 
     invoke-virtual {v0, v3, p0, p1}, Lmiuix/appcompat/app/ActionBar;->c(Ljava/lang/String;Landroidx/appcompat/app/ActionBar$Tab;Landroid/os/Bundle;)V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     if-nez p1, :cond_8
 
     if-eqz v4, :cond_8
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    iget p2, p1, Le0/o;->s:I
+    iget p2, p1, Lg0/s;->s:I
 
-    invoke-virtual {p1, p2}, Le0/o;->B(I)I
+    invoke-virtual {p1, p2}, Lg0/s;->B(I)I
 
     move-result p1
 
@@ -659,24 +659,24 @@
 
     if-ne p1, p2, :cond_5
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
     const/16 p2, 0xe1
 
-    invoke-virtual {p1, p2}, Le0/o;->Y(I)V
+    invoke-virtual {p1, p2}, Lg0/s;->Y(I)V
 
     :cond_5
-    invoke-static {}, LV3/Z;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/Z;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance p2, LA/g;
+    new-instance p2, LC/h1;
 
-    const/4 v4, 0x2
+    const/4 v4, 0x1
 
-    invoke-direct {p2, v4}, LA/g;-><init>(I)V
+    invoke-direct {p2, v4}, LC/h1;-><init>(I)V
 
     invoke-virtual {p1, p2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -696,9 +696,9 @@
 
     if-eqz p1, :cond_6
 
-    invoke-virtual {p0}, Lcom/android/camera/CameraPreferenceActivity;->hj()V
+    invoke-virtual {p0}, Lcom/android/camera/CameraPreferenceActivity;->ij()V
 
-    goto :goto_1
+    return-void
 
     :cond_6
     if-eqz v2, :cond_7
@@ -711,13 +711,12 @@
 
     invoke-virtual {v0, v3, p1, p0}, Lmiuix/appcompat/app/ActionBar;->i(Ljava/lang/String;Ljava/lang/Class;Landroid/os/Bundle;)V
 
-    goto :goto_1
+    return-void
 
     :cond_7
     invoke-virtual {v0, v1}, Lmiuix/appcompat/app/ActionBar;->h(Landroidx/appcompat/app/ActionBar$Tab;)V
 
     :cond_8
-    :goto_1
     return-void
 .end method
 
@@ -726,11 +725,11 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/settings/BasePreferenceActivity;->onBackPressed()V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Le0/o;->V()V
+    invoke-virtual {p0}, Lg0/s;->V()V
 
     return-void
 .end method
@@ -812,7 +811,7 @@
 .method public final onCreateOptionsMenu(Landroid/view/Menu;)Z
     .locals 1
 
-    invoke-static {}, Lcom/android/camera/data/data/q;->b()Ljava/util/ArrayList;
+    invoke-static {}, Lcom/android/camera/data/data/p;->b()Ljava/util/ArrayList;
 
     move-result-object v0
 
@@ -861,7 +860,7 @@
 
     const/16 v0, 0xa0
 
-    invoke-static {p0, v0}, Lr0/g;->b(Landroidx/fragment/app/FragmentActivity;I)V
+    invoke-static {p0, v0}, Lt0/i;->b(Landroidx/fragment/app/FragmentActivity;I)V
 
     const-string p0, "CameraPreferenceActivity"
 
@@ -884,15 +883,15 @@
 
     invoke-super {p0}, Landroidx/fragment/app/FragmentActivity;->onPause()V
 
-    invoke-static {}, LV3/Z;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/Z;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/D;
+    new-instance v0, LA2/d;
 
     const/4 v1, 0x2
 
-    invoke-direct {v0, v1}, LA/D;-><init>(I)V
+    invoke-direct {v0, v1}, LA2/d;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -920,20 +919,20 @@
 
     iput-boolean v2, p0, Lcom/android/camera/CameraPreferenceActivity;->h:Z
 
-    goto :goto_1
+    return-void
 
     :cond_0
-    invoke-static {v0}, Lcom/android/camera/CameraPreferenceActivity;->gj(Ljava/util/List;)Z
+    invoke-static {v0}, Lcom/android/camera/CameraPreferenceActivity;->hj(Ljava/util/List;)Z
 
     move-result v1
 
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_5
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    iget-object v1, v1, Le0/o;->l:Ljava/util/HashMap;
+    iget-object v1, v1, Lg0/s;->l:Ljava/util/HashMap;
 
     invoke-virtual {v1}, Ljava/util/HashMap;->isEmpty()Z
 
@@ -945,11 +944,11 @@
 
     const-string v3, "CameraPreferenceActivity"
 
-    const-string v4, "onRestart: global().isTimeOutEmpty, reInitActivity."
+    const-string/jumbo v4, "onRestart: global().isTimeOutEmpty, reInitActivity."
 
     invoke-static {v3, v4, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/CameraPreferenceActivity;->ij()V
+    invoke-virtual {p0}, Lcom/android/camera/CameraPreferenceActivity;->jj()V
 
     :cond_1
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
@@ -962,7 +961,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_5
+    if-eqz v0, :cond_4
 
     invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -982,11 +981,11 @@
 
     check-cast v1, Lcom/android/camera/fragment/settings/CameraCommonPreferenceFragment;
 
-    iget-object v3, v1, Lcom/android/camera/fragment/settings/CameraCommonPreferenceFragment;->f0:Landroidx/preference/Preference;
+    iget-object v3, v1, Lcom/android/camera/fragment/settings/CameraCommonPreferenceFragment;->e0:Landroidx/preference/Preference;
 
     check-cast v3, Landroidx/preference/CheckBoxPreference;
 
-    invoke-virtual {v1, v3}, Lcom/android/camera/fragment/settings/CameraCommonPreferenceFragment;->Pi(Landroidx/preference/CheckBoxPreference;)V
+    invoke-virtual {v1, v3}, Lcom/android/camera/fragment/settings/CameraCommonPreferenceFragment;->Qi(Landroidx/preference/CheckBoxPreference;)V
 
     :cond_3
     check-cast v0, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;
@@ -996,10 +995,11 @@
     goto :goto_0
 
     :cond_4
-    invoke-virtual {p0}, Lcom/android/camera/CameraPreferenceActivity;->ij()V
+    return-void
 
     :cond_5
-    :goto_1
+    invoke-virtual {p0}, Lcom/android/camera/CameraPreferenceActivity;->jj()V
+
     return-void
 .end method
 
@@ -1008,26 +1008,26 @@
 
     invoke-super {p0}, Landroidx/fragment/app/FragmentActivity;->onResume()V
 
-    sget-boolean v0, Lt6/b;->v:Z
+    sget-boolean v0, Lv6/b;->v:Z
 
     const/4 v1, 0x1
 
     if-eqz v0, :cond_0
 
-    const v0, 0x7f1402fe
+    const v0, 0x7f140304
 
-    invoke-static {p0, v0, v1}, LA/g4;->c(Landroid/content/Context;IZ)V
+    invoke-static {p0, v0, v1}, LC/E3;->c(Landroid/content/Context;IZ)V
 
     :cond_0
-    invoke-static {}, LV3/Z;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/Z;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v2, LA/g;
+    new-instance v2, LC/h1;
 
-    const/4 v3, 0x2
+    const/4 v3, 0x1
 
-    invoke-direct {v2, v3}, LA/g;-><init>(I)V
+    invoke-direct {v2, v3}, LC/h1;-><init>(I)V
 
     invoke-virtual {v0, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -1045,17 +1045,17 @@
 
     move-result v0
 
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/CameraPreferenceActivity;->jj(ZZ)V
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/CameraPreferenceActivity;->kj(ZZ)V
 
-    invoke-static {}, LV3/Z;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/Z;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/h;
+    new-instance v1, LA2/c;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x2
 
-    invoke-direct {v1, p0, v2}, LA/h;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LA2/c;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1109,7 +1109,7 @@
 
     if-nez v1, :cond_0
 
-    invoke-static {v0}, Lcom/android/camera/CameraPreferenceActivity;->gj(Ljava/util/List;)Z
+    invoke-static {v0}, Lcom/android/camera/CameraPreferenceActivity;->hj(Ljava/util/List;)Z
 
     move-result v0
 
@@ -1121,12 +1121,12 @@
     return-void
 .end method
 
-.method public final r2(Z)V
+.method public final q2(Z)V
     .locals 4
 
-    const-string v0, "onCameraHandleStateChanged: "
+    const-string/jumbo v0, "onCameraHandleStateChanged: "
 
-    invoke-static {v0, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1138,7 +1138,7 @@
 
     invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0, p1, v1}, Lcom/android/camera/CameraPreferenceActivity;->jj(ZZ)V
+    invoke-virtual {p0, p1, v1}, Lcom/android/camera/CameraPreferenceActivity;->kj(ZZ)V
 
     return-void
 .end method

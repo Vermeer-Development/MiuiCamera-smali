@@ -28,7 +28,7 @@
     .locals 1
 
     .line 8
-    sget v0, LJi/t;->stretchableWidgetPreferenceStyle:I
+    sget v0, LNi/t;->stretchableWidgetPreferenceStyle:I
 
     invoke-direct {p0, p1, p2, v0}, Lmiuix/preference/StretchableWidgetPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
@@ -42,7 +42,7 @@
     invoke-direct {p0, p1, p2, p3}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 2
-    invoke-virtual {p0, p2}, Lmiuix/preference/BasePreference;->h(Landroid/util/AttributeSet;)V
+    invoke-virtual {p0, p2}, Lmiuix/preference/BasePreference;->g(Landroid/util/AttributeSet;)V
 
     const/4 v0, 0x0
 
@@ -50,14 +50,14 @@
     iput v0, p0, Lmiuix/preference/StretchableWidgetPreference;->n:I
 
     .line 4
-    sget-object v1, LJi/B;->StretchableWidgetPreference:[I
+    sget-object v1, LNi/B;->StretchableWidgetPreference:[I
 
     invoke-virtual {p1, p2, v1, p3, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
     .line 5
-    sget p2, LJi/B;->StretchableWidgetPreference_detail_message:I
+    sget p2, LNi/B;->StretchableWidgetPreference_detail_message:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
@@ -66,7 +66,7 @@
     iput-object p2, p0, Lmiuix/preference/StretchableWidgetPreference;->m:Ljava/lang/String;
 
     .line 6
-    sget p2, LJi/B;->StretchableWidgetPreference_expand_state:I
+    sget p2, LNi/B;->StretchableWidgetPreference_expand_state:I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -89,7 +89,7 @@
 
     iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    sget v0, LJi/x;->top_view:I
+    sget v0, LNi/x;->top_view:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -129,7 +129,7 @@
 
     iput v0, p0, Lmiuix/preference/StretchableWidgetPreference;->n:I
 
-    sget v0, LJi/x;->title:I
+    sget v0, LNi/x;->title:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -137,7 +137,7 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    sget v0, LJi/x;->detail_msg_text:I
+    sget v0, LNi/x;->detail_msg_text:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -147,7 +147,7 @@
 
     iput-object v0, p0, Lmiuix/preference/StretchableWidgetPreference;->i:Landroid/widget/TextView;
 
-    sget v0, LJi/x;->state_image:I
+    sget v0, LNi/x;->state_image:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -157,11 +157,11 @@
 
     iput-object v0, p0, Lmiuix/preference/StretchableWidgetPreference;->f:Landroid/widget/ImageView;
 
-    sget v2, LJi/w;->miuix_stretchable_widget_state_collapse:I
+    sget v2, LNi/w;->miuix_stretchable_widget_state_collapse:I
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setBackgroundResource(I)V
 
-    sget v0, LJi/x;->button_line:I
+    sget v0, LNi/x;->button_line:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -169,7 +169,7 @@
 
     iput-object v0, p0, Lmiuix/preference/StretchableWidgetPreference;->j:Landroid/view/View;
 
-    sget v0, LJi/x;->top_line:I
+    sget v0, LNi/x;->top_line:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -189,7 +189,7 @@
 
     iget-object v0, p0, Lmiuix/preference/StretchableWidgetPreference;->f:Landroid/widget/ImageView;
 
-    sget v2, LJi/w;->miuix_stretchable_widget_state_expand:I
+    sget v2, LNi/w;->miuix_stretchable_widget_state_expand:I
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -229,7 +229,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v2, "start"
+    const-string v2, "start"
 
     invoke-interface {v0, v2}, Lmiuix/animation/FolmeStyle;->setup(Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
@@ -237,7 +237,7 @@
 
     iget v3, p0, Lmiuix/preference/StretchableWidgetPreference;->n:I
 
-    const-string/jumbo v4, "widgetHeight"
+    const-string v4, "widgetHeight"
 
     invoke-interface {v0, v4, v3}, Lmiuix/animation/IStateStyle;->add(Ljava/lang/String;I)Lmiuix/animation/IStateStyle;
 

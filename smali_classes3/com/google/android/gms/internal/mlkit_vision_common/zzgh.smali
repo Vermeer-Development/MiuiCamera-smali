@@ -30,7 +30,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v1, v0}, LA/T;->c(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
+    invoke-static {v1, v0}, LIg/v0;->h(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
 
     move-result-object v0
 

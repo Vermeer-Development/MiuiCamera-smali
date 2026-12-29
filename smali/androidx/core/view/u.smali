@@ -4,48 +4,40 @@
 
 
 # direct methods
-.method public static bridge synthetic a()I
-    .locals 1
-
-    invoke-static {}, Landroid/view/WindowInsets$Type;->tappableElement()I
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public static bridge synthetic b(Landroid/net/NetworkRequest;)Landroid/net/NetworkSpecifier;
+.method public static bridge synthetic a(Landroid/view/WindowInsetsController;)I
     .locals 0
 
-    invoke-virtual {p0}, Landroid/net/NetworkRequest;->getNetworkSpecifier()Landroid/net/NetworkSpecifier;
+    invoke-interface {p0}, Landroid/view/WindowInsetsController;->getSystemBarsBehavior()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static bridge synthetic b(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
+    .locals 0
+
+    invoke-virtual {p0, p1}, Landroid/view/WindowInsets;->getInsetsIgnoringVisibility(I)Landroid/graphics/Insets;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static bridge synthetic c(Landroid/view/Window;)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p0, v0}, Landroid/view/Window;->setDecorFitsSystemWindows(Z)V
-
-    return-void
-.end method
-
-.method public static bridge synthetic d(Landroid/view/WindowInsetsAnimationController;Z)V
+.method public static bridge synthetic c(Landroid/view/WindowInsetsAnimation;)Landroid/view/animation/Interpolator;
     .locals 0
 
-    invoke-interface {p0, p1}, Landroid/view/WindowInsetsAnimationController;->finish(Z)V
+    invoke-virtual {p0}, Landroid/view/WindowInsetsAnimation;->getInterpolator()Landroid/view/animation/Interpolator;
 
-    return-void
+    move-result-object p0
+
+    return-object p0
 .end method
 
-.method public static bridge synthetic e(Landroid/view/WindowInsetsController;Landroidx/core/view/w;)V
+.method public static bridge synthetic d(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/String;)V
     .locals 0
 
-    invoke-interface {p0, p1}, Landroid/view/WindowInsetsController;->removeOnControllableInsetsChangedListener(Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;)V
+    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setStateDescription(Ljava/lang/CharSequence;)V
 
     return-void
 .end method

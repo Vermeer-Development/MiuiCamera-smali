@@ -40,7 +40,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v1
@@ -53,7 +53,6 @@
 
     invoke-static {v0, v2, v1}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -144,7 +143,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-object p0
 
     .line 22
     :catch_0
@@ -154,9 +153,9 @@
 
     invoke-static {p0, v0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
 
+    .line 23
     const-string p0, ""
 
-    :goto_2
     return-object p0
 .end method
 
@@ -178,19 +177,19 @@
 .method public static a([B)Ljava/lang/String;
     .locals 2
 
-    .line 23
+    .line 24
     invoke-static {}, Lcom/xiaomi/onetrack/d/c;->a()[B
 
     move-result-object v0
 
     const/4 v1, 0x1
 
-    .line 24
+    .line 25
     invoke-static {v0, v1}, Lcom/xiaomi/onetrack/d/d;->a([BZ)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 25
+    .line 26
     invoke-virtual {v0}, Ljava/lang/String;->getBytes()[B
 
     move-result-object v0
@@ -199,7 +198,7 @@
 
     move-result-object p0
 
-    .line 26
+    .line 27
     new-instance v0, Ljava/lang/String;
 
     invoke-direct {v0, p0}, Ljava/lang/String;-><init>([B)V
@@ -347,7 +346,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object v1
 
     :catch_0
     move-exception v0
@@ -361,10 +360,10 @@
 
     invoke-static {v1, v0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
 
-    const-string v1, ""
+    .line 11
+    const-string v0, ""
 
-    :goto_0
-    return-object v1
+    return-object v0
 
     :array_0
     .array-data 1
@@ -407,19 +406,19 @@
 .method public static b(Ljava/lang/String;)[B
     .locals 2
 
-    .line 11
+    .line 12
     invoke-static {}, Lcom/xiaomi/onetrack/d/c;->a()[B
 
     move-result-object v0
 
     const/4 v1, 0x1
 
-    .line 12
+    .line 13
     invoke-static {v0, v1}, Lcom/xiaomi/onetrack/d/d;->a([BZ)Ljava/lang/String;
 
     move-result-object v0
 
-    .line 13
+    .line 14
     invoke-virtual {p0}, Ljava/lang/String;->getBytes()[B
 
     move-result-object p0

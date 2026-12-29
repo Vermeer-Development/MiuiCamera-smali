@@ -34,7 +34,7 @@
 
     invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
 
-    const-string/jumbo v1, "session_id"
+    const-string v1, "session_id"
 
     invoke-virtual {v0, v1, p0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 

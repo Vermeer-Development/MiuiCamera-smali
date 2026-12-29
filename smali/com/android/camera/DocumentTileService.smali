@@ -34,7 +34,7 @@
 
     const-string/jumbo v0, "ro.miui.region"
 
-    invoke-static {v0}, Lic/f;->a(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lkc/f;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -46,11 +46,11 @@
 
     if-eqz v0, :cond_1
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->i0()Z
+    invoke-virtual {v0}, LI7/c;->h0()Z
 
     move-result v0
 
@@ -73,7 +73,7 @@
 
     move-result-object v2
 
-    const v3, 0x7f1405c1
+    const v3, 0x7f140610
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -147,7 +147,7 @@
 
     move-result-object v0
 
-    invoke-static {p0, v0}, LA/R2;->a(Lcom/android/camera/DocumentTileService;Landroid/app/PendingIntent;)V
+    invoke-static {p0, v0}, LC/u2;->b(Lcom/android/camera/DocumentTileService;Landroid/app/PendingIntent;)V
 
     return-void
 .end method
@@ -163,7 +163,7 @@
 
     const-string v0, "DocumentTileService"
 
-    const-string v1, "onCreate"
+    const-string/jumbo v1, "onCreate"
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -181,7 +181,7 @@
 
     const-string v0, "DocumentTileService"
 
-    const-string v1, "onDestroy"
+    const-string/jumbo v1, "onDestroy"
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -199,7 +199,7 @@
 
     const-string v1, "DocumentTileService"
 
-    const-string v2, "onStartListening"
+    const-string/jumbo v2, "onStartListening"
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -221,7 +221,7 @@
 
     const-string v1, "DocumentTileService"
 
-    const-string v2, "onStopListening"
+    const-string/jumbo v2, "onStopListening"
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -248,7 +248,7 @@
 
     const-string v0, "DocumentTileService"
 
-    const-string v1, "onTileAdded"
+    const-string/jumbo v1, "onTileAdded"
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -268,7 +268,7 @@
 
     const-string v0, "DocumentTileService"
 
-    const-string v1, "onTileRemoved"
+    const-string/jumbo v1, "onTileRemoved"
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 

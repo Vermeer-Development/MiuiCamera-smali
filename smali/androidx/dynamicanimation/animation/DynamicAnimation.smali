@@ -395,7 +395,7 @@
     .line 28
     iput v0, p0, Landroidx/dynamicanimation/animation/DynamicAnimation;->mMinVisibleChange:F
 
-    goto :goto_2
+    return-void
 
     .line 29
     :cond_1
@@ -415,14 +415,14 @@
     .line 30
     iput p1, p0, Landroidx/dynamicanimation/animation/DynamicAnimation;->mMinVisibleChange:F
 
-    goto :goto_2
+    return-void
 
     .line 31
     :cond_3
     :goto_0
     iput v0, p0, Landroidx/dynamicanimation/animation/DynamicAnimation;->mMinVisibleChange:F
 
-    goto :goto_2
+    return-void
 
     :cond_4
     :goto_1
@@ -431,7 +431,6 @@
     .line 32
     iput p1, p0, Landroidx/dynamicanimation/animation/DynamicAnimation;->mMinVisibleChange:F
 
-    :goto_2
     return-void
 .end method
 
@@ -620,7 +619,7 @@
 
     invoke-virtual {v0, p0, v1, v2}, Landroidx/dynamicanimation/animation/AnimationHandler;->addAnimationFrameCallback(Landroidx/dynamicanimation/animation/AnimationHandler$AnimationFrameCallback;J)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -632,7 +631,6 @@
     throw p0
 
     :cond_2
-    :goto_0
     return-void
 .end method
 

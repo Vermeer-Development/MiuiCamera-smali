@@ -142,11 +142,11 @@
 
     invoke-virtual {v2, v3, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v3, "robolectric"
+    const-string v3, "robolectric"
 
     invoke-virtual {v2, v3, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v3, "samsung"
+    const-string v3, "samsung"
 
     invoke-virtual {v2, v3, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -496,7 +496,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     .line 3
     :cond_0
@@ -591,7 +591,7 @@
 
     if-nez v1, :cond_3
 
-    return-void
+    goto :goto_1
 
     .line 14
     :cond_3
@@ -606,7 +606,7 @@
 
     if-nez v0, :cond_5
 
-    return-void
+    goto :goto_1
 
     .line 16
     :cond_4
@@ -621,6 +621,7 @@
     invoke-interface {p1, p0}, Lcom/google/android/material/color/DynamicColors$OnAppliedCallback;->onApplied(Landroid/app/Activity;)V
 
     :cond_6
+    :goto_1
     return-void
 .end method
 
@@ -668,17 +669,16 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, Lcom/google/android/material/color/a;->a(Landroid/app/UiModeManager;)F
+    invoke-static {p0}, Landroidx/appsearch/platformstorage/converter/t;->a(Landroid/app/UiModeManager;)F
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -757,7 +757,7 @@
 
     if-eqz v0, :cond_3
 
-    move v2, v1
+    return v1
 
     :cond_3
     return v2
@@ -837,7 +837,7 @@
 
     if-nez v0, :cond_0
 
-    return-object p0
+    goto :goto_0
 
     .line 6
     :cond_0
@@ -857,6 +857,7 @@
     :cond_1
     if-nez v0, :cond_2
 
+    :goto_0
     return-object p0
 
     .line 8

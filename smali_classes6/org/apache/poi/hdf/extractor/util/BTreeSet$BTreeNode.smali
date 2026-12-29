@@ -148,7 +148,9 @@
 
     if-nez p0, :cond_5
 
-    const/4 v0, -0x1
+    const/4 p0, -0x1
+
+    return p0
 
     :cond_5
     :goto_1
@@ -253,7 +255,7 @@
 
     if-nez p1, :cond_1
 
-    return-void
+    goto :goto_2
 
     :cond_1
     invoke-direct {p1}, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->isRoot()Z
@@ -420,13 +422,12 @@
 
     if-ne v0, p0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method private isRoot()Z
@@ -438,12 +439,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -636,7 +636,7 @@
 
     iput-object v5, p0, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_parent:Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;
 
-    goto/16 :goto_a
+    return-void
 
     :cond_5
     iget-object v3, p0, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_entries:[Lorg/apache/poi/hdf/extractor/util/BTreeSet$Entry;
@@ -822,7 +822,6 @@
     iput-object v5, p0, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_parent:Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;
 
     :cond_b
-    :goto_a
     return-void
 .end method
 
@@ -1007,7 +1006,7 @@
 
     iput-object v4, p0, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_parent:Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;
 
-    goto/16 :goto_8
+    return-void
 
     :cond_4
     iget-object v3, p0, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_entries:[Lorg/apache/poi/hdf/extractor/util/BTreeSet$Entry;
@@ -1163,7 +1162,6 @@
     iput-object v4, p0, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_parent:Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;
 
     :cond_9
-    :goto_8
     return-void
 .end method
 
@@ -1435,7 +1433,7 @@
 
     iput v0, v1, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_nrElements:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v3, p0, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_entries:[Lorg/apache/poi/hdf/extractor/util/BTreeSet$Entry;
@@ -1492,7 +1490,6 @@
 
     iput p0, v1, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_nrElements:I
 
-    :goto_0
     return-void
 .end method
 
@@ -1587,7 +1584,7 @@
 
     iput p0, v1, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_nrElements:I
 
-    goto :goto_3
+    return-void
 
     :cond_1
     move v2, v4
@@ -1696,7 +1693,6 @@
 
     iput p0, v1, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_nrElements:I
 
-    :goto_3
     return-void
 .end method
 
@@ -1751,7 +1747,7 @@
 
 # virtual methods
 .method public delete(Ljava/lang/Object;I)Z
-    .locals 7
+    .locals 6
 
     const/4 v0, 0x1
 
@@ -1763,15 +1759,15 @@
 
     const/4 v3, -0x1
 
-    move-object v4, p0
-
     if-eq v1, v3, :cond_3
 
-    move v6, v1
+    move v4, v1
 
     move v1, p2
 
-    move p2, v6
+    move p2, v4
+
+    move-object v4, p0
 
     :goto_0
     iget-object v4, v4, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_entries:[Lorg/apache/poi/hdf/extractor/util/BTreeSet$Entry;
@@ -1807,6 +1803,8 @@
     return v2
 
     :cond_3
+    move-object v4, p0
+
     move v1, p2
 
     :goto_2
@@ -2049,7 +2047,7 @@
 
     if-ne p2, v0, :cond_6
 
-    goto :goto_1
+    return v1
 
     :cond_6
     iget-object p0, p0, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->_entries:[Lorg/apache/poi/hdf/extractor/util/BTreeSet$Entry;
@@ -2060,10 +2058,9 @@
 
     invoke-virtual {p0, p1, p2}, Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;->insert(Ljava/lang/Object;I)Z
 
-    move-result v1
+    move-result p0
 
-    :goto_1
-    return v1
+    return p0
 .end method
 
 .method public isLeaf()Z
@@ -2079,7 +2076,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0

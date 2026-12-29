@@ -74,7 +74,7 @@
 
 
 # virtual methods
-.method public final a(LA3/W1;)V
+.method public final a(LC3/Z1;)V
     .locals 6
 
     const/4 v0, 0x0
@@ -105,7 +105,7 @@
 
     const-string p0, "MediaEffectCamera"
 
-    invoke-static {v0, v1, p0, p1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v0, v1, p0, p1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     return-void
 .end method
@@ -123,7 +123,7 @@
 
     const-string v3, "MediaEffectCamera"
 
-    invoke-static {v1, v2, v3, v0}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v1, v2, v3, v0}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     iget-wide v0, p0, Lcom/xiaomi/mediaprocess/MediaEffectCamera;->a:J
 
@@ -149,7 +149,7 @@
 
     const-string v3, "MediaEffectCamera"
 
-    invoke-static {v1, v2, v3, v0}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v1, v2, v3, v0}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     iget-wide v0, p0, Lcom/xiaomi/mediaprocess/MediaEffectCamera;->a:J
 
@@ -165,7 +165,7 @@
 
     const-string v1, "MediaEffectCamera"
 
-    invoke-static {p1, v0, v1}, LVa/a;->l(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, v1}, LC/P;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     iget-wide v0, p0, Lcom/xiaomi/mediaprocess/MediaEffectCamera;->a:J
 
@@ -205,11 +205,11 @@
 
     move v4, p1
 
+    move-wide v7, p2
+
     move-object v5, p4
 
     move-object v6, p5
-
-    move-wide v7, p2
 
     invoke-static/range {v2 .. v8}, Lcom/xiaomi/mediaprocess/MediaEffectCamera;->StartRecordingJni(JILjava/lang/String;Ljava/lang/String;J)V
 
@@ -229,7 +229,7 @@
 
     const-string v3, "MediaEffectCamera"
 
-    invoke-static {v1, v2, v3, v0}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v1, v2, v3, v0}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     iget-wide v0, p0, Lcom/xiaomi/mediaprocess/MediaEffectCamera;->a:J
 

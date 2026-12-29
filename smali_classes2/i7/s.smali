@@ -1,306 +1,662 @@
-.class public Li7/s;
-.super Lh7/c;
+.class public final Li7/s;
+.super Li7/f;
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Li7/f<",
+        "Li7/s;",
+        ">;"
+    }
+.end annotation
+
+
 # instance fields
-.field public final s:Ll7/u;
+.field public final b:Ljava/util/LinkedHashMap;
 
 
 # direct methods
-.method public constructor <init>(Lh7/c;Ll7/u;)V
-    .locals 1
-
-    .line 3
-    iget-object v0, p1, Lh7/c;->c:LM6/j;
-
-    invoke-direct {p0, p1, v0}, Lh7/c;-><init>(Lh7/c;LM6/j;)V
-
-    .line 4
-    iput-object p2, p0, Li7/s;->s:Ll7/u;
-
-    return-void
-.end method
-
-.method public constructor <init>(Li7/s;Ll7/u$a;LM6/j;)V
+.method public constructor <init>(Li7/l;)V
     .locals 0
 
-    .line 1
-    invoke-direct {p0, p1, p3}, Lh7/c;-><init>(Lh7/c;LM6/j;)V
+    invoke-direct {p0, p1}, Li7/f;-><init>(Li7/l;)V
 
-    .line 2
-    iput-object p2, p0, Li7/s;->s:Ll7/u;
+    new-instance p1, Ljava/util/LinkedHashMap;
+
+    invoke-direct {p1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object p1, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final c(Li7/l;Ljava/lang/Class;LT6/C;)LT6/n;
-    .locals 2
+.method public final A(Ljava/lang/String;)LV6/l;
+    .locals 0
+
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-virtual {p0, p1}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, LV6/l;
+
+    if-eqz p0, :cond_0
+
+    return-object p0
+
+    :cond_0
+    sget-object p0, Li7/o;->a:Li7/o;
+
+    return-object p0
+.end method
+
+.method public final D(ILjava/lang/String;)V
+    .locals 1
+
+    iget-object v0, p0, Li7/f;->a:Li7/l;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p1}, Li7/l;->a(I)Li7/j;
+
+    move-result-object p1
+
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-interface {p0, p2, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final E(JLjava/lang/String;)V
+    .locals 1
+
+    iget-object v0, p0, Li7/f;->a:Li7/l;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v0, Li7/n;
+
+    invoke-direct {v0, p1, p2}, Li7/n;-><init>(J)V
+
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-interface {p0, p3, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final F(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    if-nez p2, :cond_0
+
+    invoke-virtual {p0}, Li7/f;->C()Li7/q;
+
+    move-result-object p2
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v0, p0, Li7/f;->a:Li7/l;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p2}, Li7/l;->b(Ljava/lang/String;)Li7/u;
+
+    move-result-object p2
+
+    :goto_0
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-interface {p0, p1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final G(Ljava/lang/String;LV6/l;)LV6/l;
+    .locals 0
+
+    if-nez p2, :cond_0
+
+    invoke-virtual {p0}, Li7/f;->C()Li7/q;
+
+    move-result-object p2
+
+    :cond_0
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-interface {p0, p1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, LV6/l;
+
+    return-object p0
+.end method
+
+.method public final H(LL6/f;LV6/C;ZZ)V
+    .locals 4
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-virtual {p0}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Map$Entry;
+
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Li7/b;
+
+    if-eqz p3, :cond_0
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    instance-of v2, v1, Li7/a;
+
+    if-eqz v2, :cond_0
+
+    invoke-virtual {v1}, LV6/m$a;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    if-eqz p4, :cond_1
+
+    invoke-virtual {v1}, LV6/l;->u()Li7/m;
+
+    move-result-object v2
+
+    sget-object v3, Li7/m;->e:Li7/m;
+
+    if-ne v2, v3, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, LL6/f;->o(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1, p2}, Li7/b;->b(LL6/f;LV6/C;)V
+
+    goto :goto_0
+
+    :cond_2
+    return-void
+.end method
+
+.method public final I(Ljava/lang/String;LV6/l;)V
+    .locals 0
+
+    if-nez p2, :cond_0
+
+    invoke-virtual {p0}, Li7/f;->C()Li7/q;
+
+    move-result-object p2
+
+    :cond_0
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-interface {p0, p1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final b(LL6/f;LV6/C;)V
+    .locals 4
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    if-eqz p2, :cond_1
+
+    sget-object v0, LV6/B;->s:LV6/B;
+
+    iget-object v1, p2, LV6/C;->a:LV6/A;
+
+    invoke-virtual {v1, v0}, LV6/A;->q(LV6/B;)Z
+
+    move-result v0
+
+    xor-int/lit8 v2, v0, 0x1
+
+    sget-object v3, LX6/m;->c:LX6/m;
+
+    iget-object v1, v1, LX6/o;->h:LX6/j;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget v1, v1, LX6/j;->a:I
+
+    invoke-virtual {v3, v1}, LX6/m;->d(I)Z
+
+    move-result v1
+
+    xor-int/lit8 v3, v1, 0x1
+
+    if-eqz v0, :cond_0
+
+    if-nez v1, :cond_1
+
+    :cond_0
+    invoke-virtual {p1, p0}, LL6/f;->I(Ljava/lang/Object;)V
+
+    invoke-virtual {p0, p1, p2, v2, v3}, Li7/s;->H(LL6/f;LV6/C;ZZ)V
+
+    invoke-virtual {p1}, LL6/f;->m()V
+
+    return-void
+
+    :cond_1
+    invoke-virtual {p1, p0}, LL6/f;->I(Ljava/lang/Object;)V
+
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-virtual {p0}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Map$Entry;
+
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LV6/l;
+
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, LL6/f;->o(Ljava/lang/String;)V
+
+    invoke-interface {v1, p1, p2}, LV6/m;->b(LL6/f;LV6/C;)V
+
+    goto :goto_0
+
+    :cond_2
+    invoke-virtual {p1}, LL6/f;->m()V
+
+    return-void
+.end method
+
+.method public final c()LL6/l;
+    .locals 0
+
+    sget-object p0, LL6/l;->j:LL6/l;
+
+    return-object p0
+.end method
+
+.method public final e(LL6/f;LV6/C;Lg7/g;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    if-eqz p2, :cond_0
+
+    sget-object v0, LV6/B;->s:LV6/B;
+
+    iget-object v1, p2, LV6/C;->a:LV6/A;
+
+    invoke-virtual {v1, v0}, LV6/A;->q(LV6/B;)Z
+
+    move-result v0
+
+    xor-int/lit8 v0, v0, 0x1
+
+    sget-object v2, LX6/m;->c:LX6/m;
+
+    iget-object v1, v1, LX6/o;->h:LX6/j;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget v1, v1, LX6/j;->a:I
+
+    invoke-virtual {v2, v1}, LX6/m;->d(I)Z
+
+    move-result v1
+
+    xor-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    move v1, v0
+
+    :goto_0
+    sget-object v2, LL6/l;->j:LL6/l;
+
+    invoke-virtual {p3, v2, p0}, Lg7/g;->d(LL6/l;Ljava/lang/Object;)LT6/b;
+
+    move-result-object v2
+
+    invoke-virtual {p3, p1, v2}, Lg7/g;->e(LL6/f;LT6/b;)LT6/b;
+
+    move-result-object v2
+
+    if-nez v0, :cond_2
+
+    if-eqz v1, :cond_1
+
+    goto :goto_2
+
+    :cond_1
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-virtual {p0}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_1
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Map$Entry;
+
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LV6/l;
+
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    invoke-virtual {p1, v0}, LL6/f;->o(Ljava/lang/String;)V
+
+    invoke-interface {v1, p1, p2}, LV6/m;->b(LL6/f;LV6/C;)V
+
+    goto :goto_1
+
+    :cond_2
+    :goto_2
+    invoke-virtual {p0, p1, p2, v0, v1}, Li7/s;->H(LL6/f;LV6/C;ZZ)V
+
+    :cond_3
+    invoke-virtual {p3, p1, v2}, Lg7/g;->f(LL6/f;LT6/b;)LT6/b;
+
+    return-void
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    if-ne p1, p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    if-nez p1, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    instance-of v0, p1, Li7/s;
+
+    if-eqz v0, :cond_2
+
+    check-cast p1, Li7/s;
+
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    iget-object p1, p1, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-interface {p0, p1}, Ljava/util/Map;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_2
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-interface {p0}, Ljava/util/Map;->hashCode()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final isEmpty()Z
+    .locals 0
+
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-interface {p0}, Ljava/util/Map;->isEmpty()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final p()LV6/l;
+    .locals 4
+
+    new-instance v0, Li7/s;
+
+    iget-object v1, p0, Li7/f;->a:Li7/l;
+
+    invoke-direct {v0, v1}, Li7/s;-><init>(Li7/l;)V
+
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-virtual {p0}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/util/Map$Entry;
+
+    iget-object v2, v0, Li7/s;->b:Ljava/util/LinkedHashMap;
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v3
+
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LV6/l;
+
+    invoke-virtual {v1}, LV6/l;->p()LV6/l;
+
+    move-result-object v1
+
+    invoke-interface {v2, v3, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_0
+
+    :cond_0
+    return-object v0
+.end method
+
+.method public final r()Ljava/util/Iterator;
+    .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "(",
-            "Li7/l;",
-            "Ljava/lang/Class<",
-            "*>;",
-            "LT6/C;",
-            ")",
-            "LT6/n<",
-            "Ljava/lang/Object;",
+            "()",
+            "Ljava/util/Iterator<",
+            "LV6/l;",
             ">;"
         }
     .end annotation
 
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            LT6/k;
-        }
-    .end annotation
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
 
-    iget-object p1, p0, Lh7/c;->g:LT6/i;
+    invoke-virtual {p0}, Ljava/util/LinkedHashMap;->values()Ljava/util/Collection;
 
-    if-eqz p1, :cond_0
+    move-result-object p0
 
-    invoke-virtual {p3, p1, p2}, LT6/C;->n(LT6/i;Ljava/lang/Class;)LT6/i;
+    invoke-interface {p0}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p3, p1, p0}, LT6/C;->w(LT6/i;LT6/c;)LT6/n;
-
-    move-result-object p1
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {p3, p2, p0}, LT6/C;->y(Ljava/lang/Class;LT6/c;)LT6/n;
-
-    move-result-object p1
-
-    :goto_0
-    invoke-virtual {p1}, LT6/n;->e()Z
-
-    move-result p3
-
-    iget-object v0, p0, Li7/s;->s:Ll7/u;
-
-    if-eqz p3, :cond_1
-
-    instance-of p3, p1, Li7/t;
-
-    if-eqz p3, :cond_1
-
-    move-object p3, p1
-
-    check-cast p3, Li7/t;
-
-    sget-object v1, Ll7/u;->a:Ll7/u$b;
-
-    new-instance v1, Ll7/u$a;
-
-    iget-object p3, p3, Li7/t;->l:Ll7/u;
-
-    invoke-direct {v1, v0, p3}, Ll7/u$a;-><init>(Ll7/u;Ll7/u;)V
-
-    move-object v0, v1
-
-    :cond_1
-    invoke-virtual {p1, v0}, LT6/n;->h(Ll7/u;)LT6/n;
-
-    move-result-object p1
-
-    iget-object p3, p0, Lh7/c;->n:Li7/l;
-
-    invoke-virtual {p3, p2, p1}, Li7/l;->b(Ljava/lang/Class;LT6/n;)Li7/l;
-
-    move-result-object p2
-
-    iput-object p2, p0, Lh7/c;->n:Li7/l;
-
-    return-object p1
+    return-object p0
 .end method
 
-.method public final g(LT6/n;)V
-    .locals 3
+.method public final s()Ljava/util/Iterator;
+    .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "(",
-            "LT6/n<",
-            "Ljava/lang/Object;",
-            ">;)V"
+            "()",
+            "Ljava/util/Iterator<",
+            "Ljava/util/Map$Entry<",
+            "Ljava/lang/String;",
+            "LV6/l;",
+            ">;>;"
         }
     .end annotation
 
-    if-eqz p1, :cond_1
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
 
-    invoke-virtual {p1}, LT6/n;->e()Z
+    invoke-virtual {p0}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
 
-    move-result v0
+    move-result-object p0
 
-    iget-object v1, p0, Li7/s;->s:Ll7/u;
+    invoke-interface {p0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
-    if-eqz v0, :cond_0
+    move-result-object p0
 
-    instance-of v0, p1, Li7/t;
-
-    if-eqz v0, :cond_0
-
-    move-object v0, p1
-
-    check-cast v0, Li7/t;
-
-    sget-object v2, Ll7/u;->a:Ll7/u$b;
-
-    new-instance v2, Ll7/u$a;
-
-    iget-object v0, v0, Li7/t;->l:Ll7/u;
-
-    invoke-direct {v2, v1, v0}, Ll7/u$a;-><init>(Ll7/u;Ll7/u;)V
-
-    move-object v1, v2
-
-    :cond_0
-    invoke-virtual {p1, v1}, LT6/n;->h(Ll7/u;)LT6/n;
-
-    move-result-object p1
-
-    :cond_1
-    invoke-super {p0, p1}, Lh7/c;->g(LT6/n;)V
-
-    return-void
+    return-object p0
 .end method
 
-.method public final i(Ll7/u;)Lh7/c;
-    .locals 3
+.method public final size()I
+    .locals 0
 
-    iget-object v0, p0, Lh7/c;->c:LM6/j;
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
 
-    iget-object v0, v0, LM6/j;->a:Ljava/lang/String;
+    invoke-interface {p0}, Ljava/util/Map;->size()I
 
-    invoke-virtual {p1, v0}, Ll7/u;->a(Ljava/lang/String;)Ljava/lang/String;
+    move-result p0
 
-    move-result-object v0
-
-    new-instance v1, Ll7/u$a;
-
-    iget-object v2, p0, Li7/s;->s:Ll7/u;
-
-    invoke-direct {v1, p1, v2}, Ll7/u$a;-><init>(Ll7/u;Ll7/u;)V
-
-    new-instance p1, LM6/j;
-
-    invoke-direct {p1, v0}, LM6/j;-><init>(Ljava/lang/String;)V
-
-    new-instance v0, Li7/s;
-
-    invoke-direct {v0, p0, v1, p1}, Li7/s;-><init>(Li7/s;Ll7/u$a;LM6/j;)V
-
-    return-object v0
+    return p0
 .end method
 
-.method public k(Ljava/lang/Object;LJ6/f;LT6/C;)V
-    .locals 4
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/Exception;
-        }
-    .end annotation
+.method public final t(Ljava/lang/String;)LV6/l;
+    .locals 0
 
-    invoke-virtual {p0, p1}, Lh7/c;->h(Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object p0, p0, Li7/s;->b:Ljava/util/LinkedHashMap;
 
-    move-result-object v0
+    invoke-virtual {p0, p1}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    if-nez v0, :cond_0
+    move-result-object p0
 
-    return-void
+    check-cast p0, LV6/l;
 
-    :cond_0
-    iget-object v1, p0, Lh7/c;->k:LT6/n;
+    return-object p0
+.end method
 
-    if-nez v1, :cond_2
+.method public final u()Li7/m;
+    .locals 0
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    sget-object p0, Li7/m;->g:Li7/m;
 
-    move-result-object v1
-
-    iget-object v2, p0, Lh7/c;->n:Li7/l;
-
-    invoke-virtual {v2, v1}, Li7/l;->c(Ljava/lang/Class;)LT6/n;
-
-    move-result-object v3
-
-    if-nez v3, :cond_1
-
-    invoke-virtual {p0, v2, v1, p3}, Li7/s;->c(Li7/l;Ljava/lang/Class;LT6/C;)LT6/n;
-
-    move-result-object v1
-
-    goto :goto_0
-
-    :cond_1
-    move-object v1, v3
-
-    :cond_2
-    :goto_0
-    iget-object v2, p0, Lh7/c;->p:Ljava/lang/Object;
-
-    if-eqz v2, :cond_4
-
-    sget-object v3, LI6/r$a;->d:LI6/r$a;
-
-    if-ne v3, v2, :cond_3
-
-    invoke-virtual {v1, p3, v0}, LT6/n;->d(LT6/C;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_4
-
-    return-void
-
-    :cond_3
-    invoke-virtual {v2, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_4
-
-    return-void
-
-    :cond_4
-    if-ne v0, p1, :cond_5
-
-    invoke-virtual {p0, p2, p3, v1}, Lh7/c;->e(LJ6/f;LT6/C;LT6/n;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_5
-
-    return-void
-
-    :cond_5
-    invoke-virtual {v1}, LT6/n;->e()Z
-
-    move-result p1
-
-    if-nez p1, :cond_6
-
-    iget-object p1, p0, Lh7/c;->c:LM6/j;
-
-    invoke-virtual {p2, p1}, LJ6/f;->r(LJ6/o;)V
-
-    :cond_6
-    iget-object p0, p0, Lh7/c;->m:Le7/h;
-
-    if-nez p0, :cond_7
-
-    invoke-virtual {v1, v0, p2, p3}, LT6/n;->f(Ljava/lang/Object;LJ6/f;LT6/C;)V
-
-    goto :goto_1
-
-    :cond_7
-    invoke-virtual {v1, v0, p2, p3, p0}, LT6/n;->g(Ljava/lang/Object;LJ6/f;LT6/C;Le7/h;)V
-
-    :goto_1
-    return-void
+    return-object p0
 .end method

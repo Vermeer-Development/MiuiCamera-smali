@@ -23,7 +23,7 @@
     d2 = {
         "Params",
         "Result",
-        "Lkf/A;",
+        "Lnf/x;",
         "run",
         "()V",
         "<anonymous>"

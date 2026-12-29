@@ -733,7 +733,7 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -759,7 +759,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_0
 
     :cond_3
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -824,7 +824,6 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    :goto_0
     return-void
 
     :cond_6
@@ -855,6 +854,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_0
     return-void
 
     :cond_8
@@ -1080,7 +1080,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_0
 
     :cond_3
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -1145,8 +1145,7 @@
 
     if-lt v0, v1, :cond_5
 
-    :goto_0
-    return-void
+    goto :goto_0
 
     :cond_6
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -1176,6 +1175,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_0
     return-void
 
     :cond_8
@@ -1285,7 +1285,7 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -1311,7 +1311,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_0
 
     :cond_3
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -1376,7 +1376,6 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    :goto_0
     return-void
 
     :cond_6
@@ -1407,6 +1406,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_0
     return-void
 
     :cond_8
@@ -1502,7 +1502,7 @@
 
     if-eqz p1, :cond_1
 
-    return-void
+    goto/16 :goto_0
 
     :cond_1
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -1594,7 +1594,7 @@
 
     if-eqz v0, :cond_7
 
-    return-void
+    goto :goto_0
 
     :cond_7
     iget-object v0, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -1779,7 +1779,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_0
 
     :cond_3
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -1844,8 +1844,7 @@
 
     if-lt v0, v1, :cond_5
 
-    :goto_0
-    return-void
+    goto :goto_0
 
     :cond_6
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -1875,6 +1874,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_0
     return-void
 
     :cond_8
@@ -1970,7 +1970,7 @@
 
     if-eqz p1, :cond_1
 
-    return-void
+    goto/16 :goto_0
 
     :cond_1
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -2062,7 +2062,7 @@
 
     if-eqz v0, :cond_7
 
-    return-void
+    goto :goto_0
 
     :cond_7
     iget-object v0, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -2425,7 +2425,7 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -2451,7 +2451,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_0
 
     :cond_3
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -2516,7 +2516,6 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    :goto_0
     return-void
 
     :cond_6
@@ -2547,6 +2546,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_0
     return-void
 
     :cond_8
@@ -2656,7 +2656,7 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -2682,7 +2682,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_0
 
     :cond_3
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -2747,7 +2747,6 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    :goto_0
     return-void
 
     :cond_6
@@ -2778,6 +2777,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_0
     return-void
 
     :cond_8
@@ -3229,7 +3229,7 @@
 
     if-eqz p1, :cond_1
 
-    return-void
+    goto/16 :goto_0
 
     :cond_1
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -3321,7 +3321,7 @@
 
     if-eqz v0, :cond_7
 
-    return-void
+    goto :goto_0
 
     :cond_7
     iget-object v0, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -3506,7 +3506,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_0
 
     :cond_3
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -3571,8 +3571,7 @@
 
     if-lt v0, v1, :cond_5
 
-    :goto_0
-    return-void
+    goto :goto_0
 
     :cond_6
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -3602,6 +3601,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_0
     return-void
 
     :cond_8
@@ -3711,7 +3711,7 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -3737,7 +3737,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_0
 
     :cond_3
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -3802,7 +3802,6 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    :goto_0
     return-void
 
     :cond_6
@@ -3833,6 +3832,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_0
     return-void
 
     :cond_8
@@ -3942,7 +3942,7 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -3968,7 +3968,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_0
 
     :cond_3
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -4033,7 +4033,6 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    :goto_0
     return-void
 
     :cond_6
@@ -4064,6 +4063,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_0
     return-void
 
     :cond_8
@@ -4179,7 +4179,7 @@
 
     if-eqz p1, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -4221,6 +4221,7 @@
 
     if-eqz v0, :cond_4
 
+    :goto_1
     return-void
 
     :cond_4
@@ -4382,7 +4383,7 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -4408,7 +4409,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_0
 
     :cond_3
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -4473,7 +4474,6 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    :goto_0
     return-void
 
     :cond_6
@@ -4504,6 +4504,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_0
     return-void
 
     :cond_8
@@ -4613,7 +4614,7 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/google/protobuf/InvalidProtocolBufferException;->invalidWireType()Lcom/google/protobuf/InvalidProtocolBufferException$InvalidWireTypeException;
@@ -4639,7 +4640,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_0
 
     :cond_3
     iget-object p1, p0, Lcom/google/protobuf/CodedInputStreamReader;->input:Lcom/google/protobuf/CodedInputStream;
@@ -4704,7 +4705,6 @@
 
     invoke-direct {p0, v1}, Lcom/google/protobuf/CodedInputStreamReader;->requirePosition(I)V
 
-    :goto_0
     return-void
 
     :cond_6
@@ -4735,6 +4735,7 @@
 
     if-eqz v0, :cond_8
 
+    :goto_0
     return-void
 
     :cond_8

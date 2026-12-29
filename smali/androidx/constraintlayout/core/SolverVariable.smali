@@ -250,7 +250,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -790,7 +790,7 @@
 
     if-ge v3, v6, :cond_4
 
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -842,7 +842,7 @@
 
     const-string v6, ", "
 
-    invoke-static {v0, v6}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v6}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -851,7 +851,7 @@
     :cond_3
     const-string v6, "] "
 
-    invoke-static {v0, v6}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v6}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -865,7 +865,7 @@
 
     const-string p0, " (-)"
 
-    invoke-static {v0, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -874,9 +874,11 @@
 
     const-string p0, " (*)"
 
-    invoke-static {v0, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_6
     return-object v0
@@ -903,7 +905,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -918,7 +920,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

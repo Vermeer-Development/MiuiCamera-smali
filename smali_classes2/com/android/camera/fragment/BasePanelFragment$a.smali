@@ -34,15 +34,15 @@
 .method public final onAnimationEnd(Landroid/animation/Animator;)V
     .locals 2
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA3/d1;
+    new-instance v0, LA2/t;
 
-    const/4 v1, 0x7
+    const/16 v1, 0x9
 
-    invoke-direct {v0, p0, v1}, LA3/d1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LA2/t;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

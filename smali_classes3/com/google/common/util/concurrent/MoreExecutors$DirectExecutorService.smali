@@ -7,6 +7,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation system Ldalvik/annotation/EnclosingClass;
     value = Lcom/google/common/util/concurrent/MoreExecutors;
 .end annotation
@@ -180,9 +183,9 @@
 
     if-nez v0, :cond_0
 
-    monitor-exit p3
-
     const/4 p0, 0x1
+
+    monitor-exit p3
 
     return p0
 
@@ -198,9 +201,9 @@
 
     if-gtz v0, :cond_1
 
-    monitor-exit p3
-
     const/4 p0, 0x0
+
+    monitor-exit p3
 
     return p0
 
@@ -374,9 +377,7 @@
 
     invoke-virtual {p0}, Lcom/google/common/util/concurrent/MoreExecutors$DirectExecutorService;->shutdown()V
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 .end method

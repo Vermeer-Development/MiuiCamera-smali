@@ -28,17 +28,17 @@
 
     const/4 v1, 0x1
 
-    const-string/jumbo v2, "sessionId"
+    const-string v2, "sessionId"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
     const/4 v1, 0x2
 
-    const-string/jumbo v2, "sessionDurationMs"
+    const-string v2, "sessionDurationMs"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -46,7 +46,7 @@
 
     const-string v2, "callerAppId"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -54,7 +54,7 @@
 
     const-string v2, "numRetakes"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -62,7 +62,7 @@
 
     const-string v2, "pages"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -70,13 +70,13 @@
 
     const-string v2, "isSessionCanceled"
 
-    invoke-static {v1, v0, v2}, LA/P;->a(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LC/X2;->b(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
     const/4 v1, 0x7
 
-    invoke-static {v1, v0}, LA/Q;->n(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
+    invoke-static {v1, v0}, LAc/d0;->l(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
 
     return-void
 .end method

@@ -1,23 +1,58 @@
-.class public interface abstract Lcom/android/camera/fragment/beauty/p;
+.class public final synthetic Lcom/android/camera/fragment/beauty/p;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/lang/Runnable;
 
-# virtual methods
-.method public abstract L1(IZ)V
-.end method
 
-.method public abstract a7()Z
-.end method
+# instance fields
+.field public final synthetic a:I
 
-.method public abstract n0()[Ljava/lang/String;
-.end method
+.field public final synthetic b:Landroid/view/View;
 
-.method public r2(I)V
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/view/View;I)V
     .locals 0
+
+    iput p2, p0, Lcom/android/camera/fragment/beauty/p;->a:I
+
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/p;->b:Landroid/view/View;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
-.method public abstract x1()Ljava/lang/String;
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    iget v0, p0, Lcom/android/camera/fragment/beauty/p;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/p;->b:Landroid/view/View;
+
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->I(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_0
+    const/16 v0, 0x80
+
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/p;->b:Landroid/view/View;
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->sendAccessibilityEvent(I)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

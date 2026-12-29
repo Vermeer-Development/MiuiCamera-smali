@@ -257,9 +257,9 @@
 
     move-object v2, p2
 
-    move-object v3, p4
-
     move-object v5, p3
+
+    move-object v3, p4
 
     invoke-virtual/range {v0 .. v5}, Landroidx/appcompat/app/AlertController;->setButton(ILjava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;Landroid/os/Message;Landroid/graphics/drawable/Drawable;)V
 
@@ -396,22 +396,12 @@
 .end method
 
 .method public setView(Landroid/view/View;IIII)V
-    .locals 6
+    .locals 0
 
     .line 2
-    iget-object v0, p0, Landroidx/appcompat/app/AlertDialog;->mAlert:Landroidx/appcompat/app/AlertController;
+    iget-object p0, p0, Landroidx/appcompat/app/AlertDialog;->mAlert:Landroidx/appcompat/app/AlertController;
 
-    move-object v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move v5, p5
-
-    invoke-virtual/range {v0 .. v5}, Landroidx/appcompat/app/AlertController;->setView(Landroid/view/View;IIII)V
+    invoke-virtual/range {p0 .. p5}, Landroidx/appcompat/app/AlertController;->setView(Landroid/view/View;IIII)V
 
     return-void
 .end method

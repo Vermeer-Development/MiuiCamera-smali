@@ -25,7 +25,7 @@
         "Landroid/view/View$OnAttachStateChangeListener;",
         "Landroid/view/View;",
         "v",
-        "Lkf/A;",
+        "Lnf/x;",
         "onViewAttachedToWindow",
         "(Landroid/view/View;)V",
         "onViewDetachedFromWindow",
@@ -42,10 +42,10 @@
 
 
 # instance fields
-.field final synthetic $$this$callbackFlow:LUg/x;
+.field final synthetic $$this$callbackFlow:LXg/v;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LUg/x<",
+            "LXg/v<",
             "Landroid/graphics/Rect;",
             ">;"
         }
@@ -60,12 +60,12 @@
 
 
 # direct methods
-.method public constructor <init>(LUg/x;Landroid/view/View;Landroid/view/ViewTreeObserver$OnScrollChangedListener;Landroid/view/View$OnLayoutChangeListener;)V
+.method public constructor <init>(LXg/v;Landroid/view/View;Landroid/view/ViewTreeObserver$OnScrollChangedListener;Landroid/view/View$OnLayoutChangeListener;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LUg/x<",
+            "LXg/v<",
             "-",
             "Landroid/graphics/Rect;",
             ">;",
@@ -76,7 +76,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/activity/PipHintTrackerKt$trackPipAnimationHintView$flow$1$attachStateChangeListener$1;->$$this$callbackFlow:LUg/x;
+    iput-object p1, p0, Landroidx/activity/PipHintTrackerKt$trackPipAnimationHintView$flow$1$attachStateChangeListener$1;->$$this$callbackFlow:LXg/v;
 
     iput-object p2, p0, Landroidx/activity/PipHintTrackerKt$trackPipAnimationHintView$flow$1$attachStateChangeListener$1;->$view:Landroid/view/View;
 
@@ -98,7 +98,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p1, p0, Landroidx/activity/PipHintTrackerKt$trackPipAnimationHintView$flow$1$attachStateChangeListener$1;->$$this$callbackFlow:LUg/x;
+    iget-object p1, p0, Landroidx/activity/PipHintTrackerKt$trackPipAnimationHintView$flow$1$attachStateChangeListener$1;->$$this$callbackFlow:LXg/v;
 
     iget-object v0, p0, Landroidx/activity/PipHintTrackerKt$trackPipAnimationHintView$flow$1$attachStateChangeListener$1;->$view:Landroid/view/View;
 
@@ -106,7 +106,7 @@
 
     move-result-object v0
 
-    invoke-interface {p1, v0}, LUg/A;->u(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, LXg/y;->p(Ljava/lang/Object;)Ljava/lang/Object;
 
     iget-object p1, p0, Landroidx/activity/PipHintTrackerKt$trackPipAnimationHintView$flow$1$attachStateChangeListener$1;->$view:Landroid/view/View;
 

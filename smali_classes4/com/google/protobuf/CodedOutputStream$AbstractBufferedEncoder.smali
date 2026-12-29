@@ -295,14 +295,13 @@
 
     invoke-virtual {p0, p1}, Lcom/google/protobuf/CodedOutputStream$AbstractBufferedEncoder;->bufferUInt32NoTag(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     int-to-long v0, p1
 
     invoke-virtual {p0, v0, v1}, Lcom/google/protobuf/CodedOutputStream$AbstractBufferedEncoder;->bufferUInt64NoTag(J)V
 
-    :goto_0
     return-void
 .end method
 

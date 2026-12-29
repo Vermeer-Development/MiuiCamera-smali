@@ -45,13 +45,12 @@
 
     check-cast v0, Lcom/google/android/play/core/splitinstall/protocol/ISplitInstallServiceProxy;
 
-    goto :goto_0
+    return-object v0
 
     :cond_1
     new-instance v0, Lcom/google/android/play/core/splitinstall/protocol/ISplitInstallServiceImpl;
 
     invoke-direct {v0, p0}, Lcom/google/android/play/core/splitinstall/protocol/ISplitInstallServiceImpl;-><init>(Landroid/os/IBinder;)V
 
-    :goto_0
     return-object v0
 .end method

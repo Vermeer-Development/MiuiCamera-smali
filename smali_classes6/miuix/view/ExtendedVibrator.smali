@@ -54,7 +54,7 @@
 
     invoke-static {v0}, Lmiuix/view/HapticCompat;->registerProvider(Lmiuix/view/h;)V
 
-    const-string/jumbo v0, "setup ExtendedVibrator success."
+    const-string v0, "setup ExtendedVibrator success."
 
     invoke-static {v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
@@ -82,7 +82,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lwh/a;->a(Ljava/lang/String;)V
+    invoke-static {p0}, LAh/a;->a(Ljava/lang/String;)V
 
     const/4 p0, 0x2
 

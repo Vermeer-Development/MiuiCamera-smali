@@ -13,9 +13,6 @@
 .annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
 .end annotation
 
-.annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
-.end annotation
-
 .annotation system Ldalvik/annotation/MemberClasses;
     value = {
         Lcom/google/common/util/concurrent/ForwardingListenableFuture$SimpleForwardingListenableFuture;

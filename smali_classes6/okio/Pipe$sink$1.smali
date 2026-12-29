@@ -27,7 +27,7 @@
         "source",
         "",
         "byteCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "write",
         "(Lokio/Buffer;J)V",
         "flush",
@@ -136,7 +136,7 @@
     :cond_2
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo v1, "source is closed"
+    const-string v1, "source is closed"
 
     invoke-direct {p0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -145,7 +145,7 @@
     :catchall_0
     move-exception p0
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     :cond_3
     :goto_0
@@ -162,7 +162,7 @@
     const/4 v2, 0x0
 
     :goto_1
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -252,7 +252,7 @@
 
     invoke-virtual {v0, v5, v6}, Lokio/Timeout;->deadlineNanoTime(J)Lokio/Timeout;
 
-    goto :goto_2
+    return-void
 
     :catchall_1
     move-exception v1
@@ -301,7 +301,7 @@
 
     invoke-virtual {v0}, Lokio/Timeout;->clearDeadline()Lokio/Timeout;
 
-    goto :goto_2
+    return-void
 
     :catchall_2
     move-exception v1
@@ -322,10 +322,9 @@
     throw v1
 
     :cond_9
-    :goto_2
     return-void
 
-    :goto_3
+    :goto_2
     invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     throw p0
@@ -391,7 +390,7 @@
     :cond_1
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo v1, "source is closed"
+    const-string v1, "source is closed"
 
     invoke-direct {p0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -400,14 +399,14 @@
     :catchall_0
     move-exception p0
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     :cond_2
     :goto_0
     const/4 v2, 0x0
 
     :goto_1
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -497,7 +496,7 @@
 
     invoke-virtual {v0, v5, v6}, Lokio/Timeout;->deadlineNanoTime(J)Lokio/Timeout;
 
-    goto :goto_2
+    return-void
 
     :catchall_1
     move-exception v1
@@ -546,7 +545,7 @@
 
     invoke-virtual {v0}, Lokio/Timeout;->clearDeadline()Lokio/Timeout;
 
-    goto :goto_2
+    return-void
 
     :catchall_2
     move-exception v1
@@ -567,7 +566,6 @@
     throw v1
 
     :cond_8
-    :goto_2
     return-void
 
     :cond_9
@@ -591,7 +589,7 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    :goto_3
+    :goto_2
     invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     throw p0
@@ -608,7 +606,7 @@
 .method public write(Lokio/Buffer;J)V
     .locals 11
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -706,7 +704,7 @@
     :catchall_0
     move-exception p0
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     :cond_2
     invoke-static {v6, v7, p2, p3}, Ljava/lang/Math;->min(JJ)J
@@ -732,7 +730,7 @@
     :cond_3
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "source is closed"
+    const-string p1, "source is closed"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -742,7 +740,7 @@
     const/4 v2, 0x0
 
     :goto_1
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -832,7 +830,7 @@
 
     invoke-virtual {v0, v5, v6}, Lokio/Timeout;->deadlineNanoTime(J)Lokio/Timeout;
 
-    goto :goto_2
+    return-void
 
     :catchall_1
     move-exception p1
@@ -881,7 +879,7 @@
 
     invoke-virtual {v0}, Lokio/Timeout;->clearDeadline()Lokio/Timeout;
 
-    goto :goto_2
+    return-void
 
     :catchall_2
     move-exception p1
@@ -902,7 +900,6 @@
     throw p1
 
     :cond_a
-    :goto_2
     return-void
 
     :cond_b
@@ -924,7 +921,7 @@
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    :goto_3
+    :goto_2
     invoke-interface {v0}, Ljava/util/concurrent/locks/Lock;->unlock()V
 
     throw p0

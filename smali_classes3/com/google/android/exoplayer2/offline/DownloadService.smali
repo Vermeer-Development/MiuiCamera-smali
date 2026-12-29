@@ -208,7 +208,7 @@
     .line 8
     iput p1, p0, Lcom/google/android/exoplayer2/offline/DownloadService;->channelDescriptionResourceId:I
 
-    goto :goto_0
+    return-void
 
     .line 9
     :cond_0
@@ -227,7 +227,6 @@
     .line 12
     iput p6, p0, Lcom/google/android/exoplayer2/offline/DownloadService;->channelDescriptionResourceId:I
 
-    :goto_0
     return-void
 .end method
 
@@ -489,7 +488,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "requirements"
+    const-string p1, "requirements"
 
     invoke-virtual {p0, p1, p2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
 
@@ -625,13 +624,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -654,7 +652,7 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/offline/DownloadService$ForegroundNotificationUpdater;->startPeriodicUpdates()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/offline/DownloadService;->foregroundNotificationUpdater:Lcom/google/android/exoplayer2/offline/DownloadService$ForegroundNotificationUpdater;
@@ -662,7 +660,6 @@
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/offline/DownloadService$ForegroundNotificationUpdater;->invalidate()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -721,7 +718,7 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/offline/DownloadService$ForegroundNotificationUpdater;->startPeriodicUpdates()V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     add-int/lit8 v0, v0, 0x1
@@ -729,7 +726,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method
 
@@ -776,7 +772,7 @@
 
     iput-boolean v0, p0, Lcom/google/android/exoplayer2/offline/DownloadService;->isStopped:Z
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/offline/DownloadService;->isStopped:Z
@@ -791,7 +787,6 @@
 
     iput-boolean v0, p0, Lcom/google/android/exoplayer2/offline/DownloadService;->isStopped:Z
 
-    :goto_0
     return-void
 .end method
 
@@ -1046,12 +1041,11 @@
 
     invoke-static {p0, p1}, Lcom/google/android/exoplayer2/util/Util;->startForegroundService(Landroid/content/Context;Landroid/content/Intent;)Landroid/content/ComponentName;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p1}, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
 
-    :goto_0
     return-void
 .end method
 
@@ -1124,58 +1118,58 @@
     :cond_0
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v0
+    move-result-object v9
 
-    sget-object v1, Lcom/google/android/exoplayer2/offline/DownloadService;->downloadManagerHelpers:Ljava/util/HashMap;
+    sget-object v0, Lcom/google/android/exoplayer2/offline/DownloadService;->downloadManagerHelpers:Ljava/util/HashMap;
 
-    invoke-virtual {v1, v0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v9}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v1
 
-    check-cast v2, Lcom/google/android/exoplayer2/offline/DownloadService$DownloadManagerHelper;
+    check-cast v1, Lcom/google/android/exoplayer2/offline/DownloadService$DownloadManagerHelper;
 
-    if-nez v2, :cond_4
+    if-nez v1, :cond_4
 
-    iget-object v2, p0, Lcom/google/android/exoplayer2/offline/DownloadService;->foregroundNotificationUpdater:Lcom/google/android/exoplayer2/offline/DownloadService$ForegroundNotificationUpdater;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/offline/DownloadService;->foregroundNotificationUpdater:Lcom/google/android/exoplayer2/offline/DownloadService$ForegroundNotificationUpdater;
 
-    const/4 v3, 0x0
+    const/4 v2, 0x0
 
-    const/4 v4, 0x1
+    const/4 v3, 0x1
 
-    if-eqz v2, :cond_1
+    if-eqz v1, :cond_1
 
-    move v7, v4
+    move v7, v3
 
     goto :goto_0
 
     :cond_1
-    move v7, v3
+    move v7, v2
 
     :goto_0
-    sget v2, Lcom/google/android/exoplayer2/util/Util;->SDK_INT:I
+    sget v1, Lcom/google/android/exoplayer2/util/Util;->SDK_INT:I
 
-    const/16 v5, 0x1f
+    const/16 v4, 0x1f
 
-    if-ge v2, v5, :cond_2
+    if-ge v1, v4, :cond_2
 
-    move v3, v4
+    move v2, v3
 
     :cond_2
     if-eqz v7, :cond_3
 
-    if-eqz v3, :cond_3
+    if-eqz v2, :cond_3
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/offline/DownloadService;->getScheduler()Lcom/google/android/exoplayer2/scheduler/Scheduler;
 
-    move-result-object v2
+    move-result-object v1
 
     :goto_1
-    move-object v8, v2
+    move-object v8, v1
 
     goto :goto_2
 
     :cond_3
-    const/4 v2, 0x0
+    const/4 v1, 0x0
 
     goto :goto_1
 
@@ -1186,7 +1180,7 @@
 
     invoke-virtual {v6}, Lcom/google/android/exoplayer2/offline/DownloadManager;->resumeDownloads()V
 
-    new-instance v2, Lcom/google/android/exoplayer2/offline/DownloadService$DownloadManagerHelper;
+    new-instance v4, Lcom/google/android/exoplayer2/offline/DownloadService$DownloadManagerHelper;
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/offline/DownloadService;->getApplicationContext()Landroid/content/Context;
 
@@ -1194,18 +1188,16 @@
 
     const/4 v10, 0x0
 
-    move-object v4, v2
-
-    move-object v9, v0
-
     invoke-direct/range {v4 .. v10}, Lcom/google/android/exoplayer2/offline/DownloadService$DownloadManagerHelper;-><init>(Landroid/content/Context;Lcom/google/android/exoplayer2/offline/DownloadManager;ZLcom/google/android/exoplayer2/scheduler/Scheduler;Ljava/lang/Class;Lcom/google/android/exoplayer2/offline/DownloadService$1;)V
 
-    invoke-virtual {v1, v0, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v9, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-object v1, v4
 
     :cond_4
-    iput-object v2, p0, Lcom/google/android/exoplayer2/offline/DownloadService;->downloadManagerHelper:Lcom/google/android/exoplayer2/offline/DownloadService$DownloadManagerHelper;
+    iput-object v1, p0, Lcom/google/android/exoplayer2/offline/DownloadService;->downloadManagerHelper:Lcom/google/android/exoplayer2/offline/DownloadService$DownloadManagerHelper;
 
-    invoke-virtual {v2, p0}, Lcom/google/android/exoplayer2/offline/DownloadService$DownloadManagerHelper;->attachService(Lcom/google/android/exoplayer2/offline/DownloadService;)V
+    invoke-virtual {v1, p0}, Lcom/google/android/exoplayer2/offline/DownloadService$DownloadManagerHelper;->attachService(Lcom/google/android/exoplayer2/offline/DownloadService;)V
 
     return-void
 .end method
@@ -1544,7 +1536,7 @@
 
     check-cast p1, Landroid/content/Intent;
 
-    const-string/jumbo p2, "requirements"
+    const-string p2, "requirements"
 
     invoke-virtual {p1, p2}, Landroid/content/Intent;->getParcelableExtra(Ljava/lang/String;)Landroid/os/Parcelable;
 
@@ -1636,6 +1628,8 @@
 
     :cond_12
     return v1
+
+    nop
 
     :sswitch_data_0
     .sparse-switch

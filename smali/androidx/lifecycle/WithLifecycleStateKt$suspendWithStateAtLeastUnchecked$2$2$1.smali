@@ -22,7 +22,7 @@
     }
     d2 = {
         "R",
-        "Lkf/A;",
+        "Lnf/x;",
         "run",
         "()V",
         "<anonymous>"

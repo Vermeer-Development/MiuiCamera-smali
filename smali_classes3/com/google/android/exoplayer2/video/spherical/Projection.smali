@@ -77,7 +77,7 @@
 .end method
 
 .method public static createEquirectangular(FIIFFI)Lcom/google/android/exoplayer2/video/spherical/Projection;
-    .locals 31
+    .locals 33
 
     move/from16 v0, p0
 
@@ -254,267 +254,200 @@
     :goto_6
     if-ge v1, v9, :cond_a
 
-    move/from16 p4, v7
+    move/from16 v17, v3
 
-    move/from16 v17, v8
+    move/from16 p4, v4
 
-    const/4 v7, 0x2
+    const/4 v3, 0x2
 
-    const/4 v8, 0x0
+    const/4 v4, 0x0
 
     :goto_7
-    if-ge v8, v7, :cond_9
+    if-ge v4, v3, :cond_9
 
-    if-nez v8, :cond_5
+    if-nez v4, :cond_5
 
-    move/from16 v7, p4
+    move v3, v7
 
-    move/from16 v18, v9
+    :goto_8
+    move/from16 v18, v5
+
+    goto :goto_9
+
+    :cond_5
+    move v3, v11
 
     goto :goto_8
 
-    :cond_5
-    move/from16 v18, v9
+    :goto_9
+    int-to-float v5, v1
 
-    move v7, v11
-
-    :goto_8
-    int-to-float v9, v1
-
-    mul-float/2addr v9, v6
+    mul-float/2addr v5, v6
 
     const v19, 0x40490fdb    # (float)Math.PI
 
-    add-float v19, v9, v19
+    add-float v19, v5, v19
 
-    div-float v20, v4, v16
+    div-float v20, p4, v16
 
-    move/from16 v21, v6
+    move/from16 v21, v5
 
-    sub-float v6, v19, v20
+    sub-float v5, v19, v20
 
     add-int/lit8 v19, v14, 0x1
 
-    move/from16 v20, v1
+    move/from16 v20, v6
 
-    float-to-double v1, v0
+    move/from16 v22, v7
 
-    move/from16 v22, v5
+    float-to-double v6, v0
 
-    float-to-double v5, v6
+    move-wide/from16 v23, v6
+
+    float-to-double v5, v5
 
     .line 11
     invoke-static {v5, v6}, Ljava/lang/Math;->sin(D)D
 
-    move-result-wide v23
+    move-result-wide v25
 
-    mul-double v23, v23, v1
+    mul-double v25, v25, v23
 
-    move/from16 v25, v8
+    move-wide/from16 v27, v5
 
-    float-to-double v7, v7
+    float-to-double v5, v3
 
-    invoke-static {v7, v8}, Ljava/lang/Math;->cos(D)D
-
-    move-result-wide v26
-
-    move-object/from16 v28, v10
-
-    move/from16 v29, v11
-
-    mul-double v10, v26, v23
-
-    double-to-float v10, v10
-
-    neg-float v10, v10
-
-    aput v10, v12, v14
-
-    add-int/lit8 v10, v14, 0x2
-
-    .line 12
-    invoke-static {v7, v8}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v23
-
-    move v11, v3
-
-    move/from16 v26, v4
-
-    mul-double v3, v23, v1
-
-    double-to-float v3, v3
-
-    aput v3, v12, v19
-
-    add-int/lit8 v3, v14, 0x3
-
-    .line 13
     invoke-static {v5, v6}, Ljava/lang/Math;->cos(D)D
 
-    move-result-wide v4
+    move-result-wide v29
 
-    mul-double/2addr v4, v1
+    move-wide/from16 v31, v5
 
-    invoke-static {v7, v8}, Ljava/lang/Math;->cos(D)D
+    mul-double v5, v29, v25
 
-    move-result-wide v1
+    double-to-float v3, v5
 
-    mul-double/2addr v1, v4
+    neg-float v3, v3
 
-    double-to-float v1, v1
+    aput v3, v12, v14
 
-    aput v1, v12, v10
+    add-int/lit8 v3, v14, 0x2
 
-    add-int/lit8 v1, v15, 0x1
+    .line 12
+    invoke-static/range {v31 .. v32}, Ljava/lang/Math;->sin(D)D
 
-    div-float v9, v9, v26
+    move-result-wide v5
+
+    mul-double v5, v5, v23
+
+    double-to-float v5, v5
+
+    aput v5, v12, v19
+
+    add-int/lit8 v5, v14, 0x3
+
+    .line 13
+    invoke-static/range {v27 .. v28}, Ljava/lang/Math;->cos(D)D
+
+    move-result-wide v6
+
+    mul-double v6, v6, v23
+
+    invoke-static/range {v31 .. v32}, Ljava/lang/Math;->cos(D)D
+
+    move-result-wide v23
+
+    mul-double v6, v6, v23
+
+    double-to-float v6, v6
+
+    aput v6, v12, v3
+
+    add-int/lit8 v3, v15, 0x1
+
+    div-float v6, v21, p4
 
     .line 14
-    aput v9, v28, v15
+    aput v6, v10, v15
 
-    add-int/lit8 v2, v15, 0x2
+    add-int/lit8 v6, v15, 0x2
 
-    add-int v8, v13, v25
+    add-int v7, v13, v4
 
-    int-to-float v4, v8
+    int-to-float v7, v7
 
-    mul-float v4, v4, v22
+    mul-float v7, v7, v18
 
-    div-float/2addr v4, v11
+    div-float v7, v7, v17
 
     .line 15
-    aput v4, v28, v1
+    aput v7, v10, v3
 
-    if-nez v20, :cond_6
+    if-nez v1, :cond_6
 
-    if-eqz v25, :cond_7
+    if-eqz v4, :cond_7
 
     :cond_6
-    move/from16 v1, p2
+    if-ne v1, v2, :cond_8
 
-    move/from16 v4, v20
+    const/4 v3, 0x1
 
-    goto :goto_9
+    if-ne v4, v3, :cond_8
 
     :cond_7
-    move/from16 v1, p2
-
-    move/from16 v4, v20
-
-    move/from16 v6, v25
-
-    goto :goto_a
-
-    :goto_9
-    move/from16 v6, v25
-
-    if-ne v4, v1, :cond_8
-
-    const/4 v5, 0x1
-
-    if-ne v6, v5, :cond_8
-
-    :goto_a
-    const/4 v5, 0x3
+    const/4 v3, 0x3
 
     .line 16
-    invoke-static {v12, v14, v12, v3, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {v12, v14, v12, v5, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     add-int/lit8 v14, v14, 0x6
 
-    move-object/from16 v7, v28
-
-    const/4 v5, 0x2
+    const/4 v3, 0x2
 
     .line 17
-    invoke-static {v7, v15, v7, v2, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {v10, v15, v10, v6, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     add-int/lit8 v15, v15, 0x4
 
-    goto :goto_b
+    goto :goto_a
 
     :cond_8
-    move-object/from16 v7, v28
+    const/4 v3, 0x2
 
-    const/4 v5, 0x2
+    move v14, v5
 
-    move v15, v2
+    move v15, v6
 
-    move v14, v3
+    :goto_a
+    add-int/lit8 v4, v4, 0x1
 
-    :goto_b
-    add-int/lit8 v8, v6, 0x1
+    move/from16 v5, v18
 
-    move v2, v1
+    move/from16 v6, v20
 
-    move v1, v4
-
-    move-object v10, v7
-
-    move v3, v11
-
-    move/from16 v9, v18
-
-    move/from16 v6, v21
-
-    move/from16 v4, v26
-
-    move/from16 v11, v29
-
-    move v7, v5
-
-    move/from16 v5, v22
+    move/from16 v7, v22
 
     goto/16 :goto_7
 
     :cond_9
-    move/from16 v26, v4
+    move/from16 v18, v5
 
-    move/from16 v22, v5
+    move/from16 v20, v6
 
-    move/from16 v21, v6
+    move/from16 v22, v7
 
-    move v5, v7
+    add-int/lit8 v1, v1, 0x1
 
-    move/from16 v18, v9
+    move/from16 v4, p4
 
-    move-object v7, v10
-
-    move/from16 v29, v11
-
-    move v4, v1
-
-    move v1, v2
-
-    move v11, v3
-
-    add-int/lit8 v2, v4, 0x1
-
-    move/from16 v8, v17
-
-    move/from16 v5, v22
-
-    move/from16 v4, v26
-
-    move/from16 v11, v29
-
-    move/from16 v7, p4
-
-    move/from16 v30, v2
-
-    move v2, v1
-
-    move/from16 v1, v30
+    move/from16 v3, v17
 
     goto/16 :goto_6
 
     :cond_a
-    move/from16 v17, v8
-
     move/from16 v1, p1
 
-    move/from16 v13, v17
+    move v13, v8
 
     const/4 v8, 0x1
 
@@ -522,17 +455,15 @@
 
     goto/16 :goto_5
 
-    :cond_b
-    move-object v7, v10
-
     .line 18
+    :cond_b
     new-instance v0, Lcom/google/android/exoplayer2/video/spherical/Projection$SubMesh;
 
     const/4 v1, 0x0
 
-    const/4 v2, 0x1
+    const/4 v3, 0x1
 
-    invoke-direct {v0, v1, v12, v7, v2}, Lcom/google/android/exoplayer2/video/spherical/Projection$SubMesh;-><init>(I[F[FI)V
+    invoke-direct {v0, v1, v12, v10, v3}, Lcom/google/android/exoplayer2/video/spherical/Projection$SubMesh;-><init>(I[F[FI)V
 
     .line 19
     new-instance v1, Lcom/google/android/exoplayer2/video/spherical/Projection;

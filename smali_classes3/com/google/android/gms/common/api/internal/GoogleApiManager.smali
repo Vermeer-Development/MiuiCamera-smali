@@ -79,9 +79,6 @@
 .field private final zaq:Ljava/util/Set;
 
 .field private final zar:Landroid/os/Handler;
-    .annotation runtime Lorg/checkerframework/checker/initialization/qual/NotOnlyInitialized;
-    .end annotation
-.end field
 
 .field private volatile zas:Z
 
@@ -284,7 +281,7 @@
 
     const-string v3, " is not available on this device. Connection failed with: "
 
-    invoke-static {v2, p0, v3, v1}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p0, v3, v1}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -662,7 +659,7 @@
 
     const-string p0, "Unknown message id: "
 
-    invoke-static {v0, p0, v4}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, v4}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
     return v8
 
@@ -1149,7 +1146,7 @@
 
     const-string v2, ": "
 
-    invoke-static {v1, p0, v2, p1}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2, p1}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1177,7 +1174,7 @@
 
     const-string p1, " while trying to fail enqueued calls."
 
-    invoke-static {p0, v0, p1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, p1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1946,11 +1943,9 @@
 .end method
 
 .method public final zaw(Lcom/google/android/gms/common/internal/MethodInvocation;IJI)V
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/gms/common/api/internal/zace;
-
-    move-object v0, v6
+    new-instance v0, Lcom/google/android/gms/common/api/internal/zace;
 
     move-object v1, p1
 
@@ -1966,7 +1961,7 @@
 
     const/16 p2, 0x12
 
-    invoke-virtual {p1, p2, v6}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
+    invoke-virtual {p1, p2, v0}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
 
     move-result-object p1
 

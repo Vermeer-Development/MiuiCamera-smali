@@ -3,56 +3,42 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Consumer;
+.implements Ljava/util/function/Function;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
 
-.field public final synthetic b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
+.field public final synthetic b:Landroid/view/MotionEvent;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;I)V
+.method public synthetic constructor <init>(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;Landroid/view/MotionEvent;)V
     .locals 0
 
-    iput p2, p0, Lcom/xiaomi/microfilm/dualcam/mode/i;->a:I
-
-    iput-object p1, p0, Lcom/xiaomi/microfilm/dualcam/mode/i;->b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/xiaomi/microfilm/dualcam/mode/i;->a:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
+
+    iput-object p2, p0, Lcom/xiaomi/microfilm/dualcam/mode/i;->b:Landroid/view/MotionEvent;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    iget v0, p0, Lcom/xiaomi/microfilm/dualcam/mode/i;->a:I
+    check-cast p1, LN0/W;
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/i;->b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/dualcam/mode/i;->a:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
 
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/i;->b:Landroid/view/MotionEvent;
 
-    check-cast p1, LZ5/a;
+    invoke-static {v0, p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->wf(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;Landroid/view/MotionEvent;LN0/W;)Ljava/lang/Boolean;
 
-    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Pd(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LZ5/a;)V
+    move-result-object p0
 
-    return-void
-
-    :pswitch_0
-    check-cast p1, LL0/Q;
-
-    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->sf(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LL0/Q;)V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

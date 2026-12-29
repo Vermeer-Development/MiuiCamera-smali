@@ -39,7 +39,7 @@
 
     iput-object v0, p0, Landroidx/core/view/WindowInsetsCompat$Builder;->mImpl:Landroidx/core/view/WindowInsetsCompat$BuilderImpl;
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
@@ -49,7 +49,6 @@
 
     iput-object v0, p0, Landroidx/core/view/WindowInsetsCompat$Builder;->mImpl:Landroidx/core/view/WindowInsetsCompat$BuilderImpl;
 
-    :goto_0
     return-void
 .end method
 
@@ -77,7 +76,7 @@
 
     iput-object v0, p0, Landroidx/core/view/WindowInsetsCompat$Builder;->mImpl:Landroidx/core/view/WindowInsetsCompat$BuilderImpl;
 
-    goto :goto_0
+    return-void
 
     .line 8
     :cond_0
@@ -87,7 +86,6 @@
 
     iput-object v0, p0, Landroidx/core/view/WindowInsetsCompat$Builder;->mImpl:Landroidx/core/view/WindowInsetsCompat$BuilderImpl;
 
-    :goto_0
     return-void
 .end method
 

@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation runtime Lcom/google/common/reflect/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -59,10 +56,6 @@
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/reflect/TypeParameter;
 

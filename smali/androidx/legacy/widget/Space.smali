@@ -98,19 +98,16 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    move p0, p1
-
-    goto :goto_0
+    return p1
 
     :cond_1
     invoke-static {p0, p1}, Ljava/lang/Math;->min(II)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 

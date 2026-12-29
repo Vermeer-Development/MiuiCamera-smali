@@ -177,44 +177,50 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Lcom/google/android/exoplayer2/RenderersFactory;Lcom/google/android/exoplayer2/source/MediaSource$Factory;Lcom/google/android/exoplayer2/trackselection/TrackSelector;Lcom/google/android/exoplayer2/LoadControl;Lcom/google/android/exoplayer2/upstream/BandwidthMeter;Lcom/google/android/exoplayer2/analytics/AnalyticsCollector;)V
-    .locals 8
+    .locals 2
+
+    move-object v0, p2
 
     .line 5
-    new-instance v2, Lcom/google/android/exoplayer2/Y;
+    new-instance p2, Lcom/google/android/exoplayer2/Y;
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
-    invoke-direct {v2, p2, v0}, Lcom/google/android/exoplayer2/Y;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, v0, v1}, Lcom/google/android/exoplayer2/Y;-><init>(Ljava/lang/Object;I)V
 
-    new-instance v3, Lcom/google/android/exoplayer2/v;
+    move-object v0, p3
 
-    invoke-direct {v3, p3}, Lcom/google/android/exoplayer2/v;-><init>(Lcom/google/android/exoplayer2/source/MediaSource$Factory;)V
+    new-instance p3, Lcom/google/android/exoplayer2/v;
 
-    new-instance v4, Lcom/google/android/exoplayer2/b;
+    invoke-direct {p3, v0}, Lcom/google/android/exoplayer2/v;-><init>(Lcom/google/android/exoplayer2/source/MediaSource$Factory;)V
 
-    const/4 p2, 0x1
+    move-object v0, p4
 
-    invoke-direct {v4, p4, p2}, Lcom/google/android/exoplayer2/b;-><init>(Ljava/lang/Object;I)V
+    new-instance p4, Lcom/google/android/exoplayer2/b;
 
-    new-instance v5, Lcom/google/android/exoplayer2/c;
+    invoke-direct {p4, v0, v1}, Lcom/google/android/exoplayer2/b;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v5, p5, p2}, Lcom/google/android/exoplayer2/c;-><init>(Ljava/lang/Object;I)V
+    move-object v0, p5
 
-    new-instance v6, Lcom/google/android/exoplayer2/c;
+    new-instance p5, Lcom/google/android/exoplayer2/c;
 
-    const/4 p2, 0x0
+    invoke-direct {p5, v0, v1}, Lcom/google/android/exoplayer2/c;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v6, p6, p2}, Lcom/google/android/exoplayer2/c;-><init>(Ljava/lang/Object;I)V
+    move-object v0, p6
 
-    new-instance v7, Lcom/google/android/exoplayer2/d;
+    new-instance p6, Lcom/google/android/exoplayer2/c;
 
-    invoke-direct {v7, p7}, Lcom/google/android/exoplayer2/d;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsCollector;)V
+    const/4 v1, 0x0
 
-    move-object v0, p0
+    invoke-direct {p6, v0, v1}, Lcom/google/android/exoplayer2/c;-><init>(Ljava/lang/Object;I)V
 
-    move-object v1, p1
+    move-object v0, p7
 
-    invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/ExoPlayer$Builder;-><init>(Landroid/content/Context;Lcom/google/common/base/Supplier;Lcom/google/common/base/Supplier;Lcom/google/common/base/Supplier;Lcom/google/common/base/Supplier;Lcom/google/common/base/Supplier;Lcom/google/common/base/Function;)V
+    new-instance p7, Lcom/google/android/exoplayer2/d;
+
+    invoke-direct {p7, v0}, Lcom/google/android/exoplayer2/d;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsCollector;)V
+
+    invoke-direct/range {p0 .. p7}, Lcom/google/android/exoplayer2/ExoPlayer$Builder;-><init>(Landroid/content/Context;Lcom/google/common/base/Supplier;Lcom/google/common/base/Supplier;Lcom/google/common/base/Supplier;Lcom/google/common/base/Supplier;Lcom/google/common/base/Supplier;Lcom/google/common/base/Function;)V
 
     return-void
 .end method

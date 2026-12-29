@@ -1,124 +1,160 @@
-.class public final LC3/M;
-.super LB3/q;
+.class public final synthetic LC3/M;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/util/function/Consumer;
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "LB3/q<",
-        "Ljava/lang/Boolean;",
-        "Lcom/android/camera/module/Camera2Module;",
-        ">;"
-    }
-.end annotation
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Z
+
+.field public final synthetic c:Ljava/lang/Object;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/Object;ZI)V
+    .locals 0
+
+    .line 1
+    iput p3, p0, LC3/M;->a:I
+
+    iput-object p1, p0, LC3/M;->c:Ljava/lang/Object;
+
+    iput-boolean p2, p0, LC3/M;->b:Z
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(ZLd0/G;)V
+    .locals 1
+
+    .line 2
+    const/4 v0, 0x0
+
+    iput v0, p0, LC3/M;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p1, p0, LC3/M;->b:Z
+
+    iput-object p2, p0, LC3/M;->c:Ljava/lang/Object;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 2
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
 
-    iget-object v0, p0, LB3/i;->a:Lcom/android/camera/module/BaseModule;
+    iget v0, p0, LC3/M;->a:I
 
-    check-cast v0, Lcom/android/camera/module/Camera2Module;
+    packed-switch v0, :pswitch_data_0
 
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    check-cast p1, Lcom/android/camera/module/BaseModule;
 
-    invoke-virtual {p0, v1}, LB3/q;->u(Ljava/lang/Object;)Ljava/lang/Object;
+    iget-boolean v0, p0, LC3/M;->b:Z
 
-    move-result-object p0
+    iget-object p0, p0, LC3/M;->c:Ljava/lang/Object;
 
-    check-cast p0, Ljava/lang/Boolean;
+    check-cast p0, Lcom/android/camera/fragment/FragmentMainContent;
 
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+    if-nez v0, :cond_1
 
-    move-result p0
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {v0, p0}, Lcom/android/camera/module/Camera2Module;->setHHTDisabled(Z)V
+    invoke-virtual {p1}, Lcom/android/camera/module/BaseModule;->needSkipDrawFace()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const/4 p1, 0x1
+
+    :goto_1
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/FragmentMainContent;->B7(Z)V
 
     return-void
-.end method
 
-.method public final b()V
-    .locals 0
+    :pswitch_0
+    check-cast p1, LX3/d0;
+
+    iget-object v0, p0, LC3/M;->c:Ljava/lang/Object;
+
+    check-cast v0, Lcom/android/camera/fragment/BaseFragment;
+
+    iget-boolean p0, p0, LC3/M;->b:Z
+
+    invoke-static {v0, p0, p1}, Lcom/android/camera/fragment/BaseFragment;->Jb(Lcom/android/camera/fragment/BaseFragment;ZLX3/d0;)V
 
     return-void
-.end method
 
-.method public final c()Z
-    .locals 0
+    :pswitch_1
+    check-cast p1, LX3/Z0;
 
-    const/4 p0, 0x1
+    iget-object v0, p0, LC3/M;->c:Ljava/lang/Object;
 
-    return p0
-.end method
+    check-cast v0, Lcom/android/camera/data/data/c;
 
-.method public final d()I
-    .locals 0
+    iget-boolean p0, p0, LC3/M;->b:Z
 
-    const/16 p0, 0x1e
+    invoke-interface {p1, v0, p0}, LX3/Z0;->onCustomWheelScroll(Lcom/android/camera/data/data/c;Z)V
 
-    return p0
-.end method
+    return-void
 
-.method public final f()Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
+    :pswitch_2
+    check-cast p1, Lcom/android/camera/module/H;
 
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
+    invoke-interface {p1}, Lcom/android/camera/module/H;->getModuleIndex()I
 
-    const-string p0, "HHTDisable"
+    move-result p1
 
-    return-object p0
-.end method
+    const/16 v0, 0xa2
 
-.method public final g()Z
-    .locals 0
+    if-eq p1, v0, :cond_2
 
-    sget-boolean p0, LG7/b;->i:Z
+    const/16 v0, 0xa4
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    if-eq p1, v0, :cond_2
 
-    iget-object p0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    const/16 v0, 0xa9
 
-    invoke-virtual {p0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->w7()Z
+    if-ne p1, v0, :cond_3
 
-    move-result p0
+    :cond_2
+    iget-boolean v0, p0, LC3/M;->b:Z
 
-    return p0
-.end method
+    if-eqz v0, :cond_3
 
-.method public final h()Z
-    .locals 0
+    iget-object p0, p0, LC3/M;->c:Ljava/lang/Object;
 
-    const/4 p0, 0x0
+    check-cast p0, Ld0/G;
 
-    return p0
-.end method
+    const-string v0, "off"
 
-.method public final t()Landroid/hardware/camera2/CaptureResult$Key;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
+    invoke-virtual {p0, p1, v0}, Ld0/G;->setComponentValue(ILjava/lang/String;)V
 
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Landroid/hardware/camera2/CaptureResult$Key<",
-            "Ljava/lang/Boolean;",
-            ">;"
-        }
-    .end annotation
+    :cond_3
+    return-void
 
-    sget-object p0, Ln6/J;->F:Ln6/K;
-
-    invoke-virtual {p0}, Ln6/K;->a()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Landroid/hardware/camera2/CaptureResult$Key;
-
-    return-object p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

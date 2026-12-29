@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public final Ui()Ljava/lang/String;
+.method public final Vi()Ljava/lang/String;
     .locals 0
 
     const-string p0, "14"

@@ -1125,7 +1125,9 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
@@ -1133,7 +1135,7 @@
     :goto_0
     monitor-exit p1
 
-    goto :goto_2
+    return-object p0
 
     :goto_1
     monitor-exit p1
@@ -1143,7 +1145,6 @@
     throw p0
 
     :cond_1
-    :goto_2
     return-object p0
 
     :pswitch_3
@@ -1162,11 +1163,11 @@
 
     const-string/jumbo v4, "typeUrl_"
 
-    const-string v5, "oneofIndex_"
+    const-string/jumbo v5, "oneofIndex_"
 
-    const-string v6, "packed_"
+    const-string/jumbo v6, "packed_"
 
-    const-string v7, "options_"
+    const-string/jumbo v7, "options_"
 
     const-class v8, Landroidx/datastore/preferences/protobuf/Option;
 

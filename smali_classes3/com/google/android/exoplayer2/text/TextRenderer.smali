@@ -141,9 +141,7 @@
 .method private clearOutput()V
     .locals 1
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/text/TextRenderer;->updateOutput(Ljava/util/List;)V
 
@@ -178,7 +176,7 @@
 
     if-lt v0, v1, :cond_1
 
-    goto :goto_0
+    return-wide v2
 
     :cond_1
     iget-object v0, p0, Lcom/google/android/exoplayer2/text/TextRenderer;->subtitle:Lcom/google/android/exoplayer2/text/SubtitleOutputBuffer;
@@ -187,10 +185,9 @@
 
     invoke-virtual {v0, p0}, Lcom/google/android/exoplayer2/text/SubtitleOutputBuffer;->getEventTime(I)J
 
-    move-result-wide v2
+    move-result-wide v0
 
-    :goto_0
-    return-wide v2
+    return-wide v0
 .end method
 
 .method private handleDecoderError(Lcom/google/android/exoplayer2/text/SubtitleDecoderException;)V
@@ -364,12 +361,11 @@
 
     invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/text/TextRenderer;->invokeUpdateOutputInternal(Ljava/util/List;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -463,7 +459,7 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/text/TextRenderer;->replaceDecoder()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/exoplayer2/text/TextRenderer;->releaseBuffers()V
@@ -478,7 +474,6 @@
 
     invoke-interface {p0}, Lcom/google/android/exoplayer2/decoder/Decoder;->flush()V
 
-    :goto_0
     return-void
 .end method
 
@@ -499,12 +494,11 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/text/TextRenderer;->decoderReplacementState:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/exoplayer2/text/TextRenderer;->initDecoder()V
 
-    :goto_0
     return-void
 .end method
 
@@ -540,7 +534,7 @@
 
     if-eqz p3, :cond_1
 
-    return-void
+    goto/16 :goto_7
 
     :cond_1
     iget-object p3, p0, Lcom/google/android/exoplayer2/text/TextRenderer;->nextSubtitle:Lcom/google/android/exoplayer2/text/SubtitleOutputBuffer;
@@ -595,7 +589,7 @@
 
     if-eq p3, v0, :cond_3
 
-    return-void
+    goto/16 :goto_7
 
     :cond_3
     iget-object p3, p0, Lcom/google/android/exoplayer2/text/TextRenderer;->subtitle:Lcom/google/android/exoplayer2/text/SubtitleOutputBuffer;
@@ -719,7 +713,7 @@
 
     if-ne p1, v0, :cond_b
 
-    return-void
+    goto/16 :goto_7
 
     :cond_b
     :goto_3
@@ -748,7 +742,7 @@
 
     if-nez p1, :cond_c
 
-    return-void
+    goto :goto_7
 
     :cond_c
     iput-object p1, p0, Lcom/google/android/exoplayer2/text/TextRenderer;->nextInputBuffer:Lcom/google/android/exoplayer2/text/SubtitleInputBuffer;
@@ -816,7 +810,7 @@
 
     if-nez p2, :cond_10
 
-    return-void
+    goto :goto_7
 
     :cond_10
     iget-wide p2, p2, Lcom/google/android/exoplayer2/Format;->subsampleOffsetUs:J
@@ -863,12 +857,13 @@
 
     if-ne p2, p1, :cond_b
 
-    return-void
+    goto :goto_7
 
     :goto_6
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/text/TextRenderer;->handleDecoderError(Lcom/google/android/exoplayer2/text/SubtitleDecoderException;)V
 
     :cond_12
+    :goto_7
     return-void
 .end method
 

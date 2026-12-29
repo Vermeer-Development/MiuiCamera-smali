@@ -26,9 +26,9 @@
         "set",
         "immutableCopyOfSet",
         "(Ljava/util/Set;)Ljava/util/Set;",
-        "LSg/B;",
+        "LVg/B;",
         "ioDispatcher",
-        "()LSg/B;",
+        "()LVg/B;",
         "datastore-preferences-core"
     }
     k = 0x2
@@ -60,7 +60,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p0}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {p0}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object p0
 
@@ -106,12 +106,12 @@
     return-object p0
 .end method
 
-.method public static final ioDispatcher()LSg/B;
+.method public static final ioDispatcher()LVg/B;
     .locals 1
 
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    sget-object v0, LZg/b;->a:LZg/b;
+    sget-object v0, Ldh/b;->a:Ldh/b;
 
     return-object v0
 .end method

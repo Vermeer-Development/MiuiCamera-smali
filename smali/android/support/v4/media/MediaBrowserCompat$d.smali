@@ -123,12 +123,12 @@
 
     if-eq v0, p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object p0, p0, Landroid/support/v4/media/MediaBrowserCompat$d;->e:Landroidx/collection/ArrayMap;
 
-    invoke-virtual {p0, p2}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, p2}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -142,7 +142,7 @@
 
     new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string p1, "onLoadChildren for id that isn\'t subscribed id="
+    const-string/jumbo p1, "onLoadChildren for id that isn\'t subscribed id="
 
     invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -157,12 +157,13 @@
     invoke-static {p1, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_1
+    :goto_0
     return-void
 
     :cond_2
     const/4 p1, 0x0
 
-    :goto_0
+    :goto_1
     iget-object p2, p0, Landroid/support/v4/media/MediaBrowserCompat$i;->b:Ljava/util/ArrayList;
 
     invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
@@ -191,14 +192,14 @@
 
     check-cast p0, Landroid/support/v4/media/MediaBrowserCompat$j;
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_3
     add-int/lit8 p1, p1, 0x1
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_4
-    :goto_1
+    :goto_2
     return-void
 .end method

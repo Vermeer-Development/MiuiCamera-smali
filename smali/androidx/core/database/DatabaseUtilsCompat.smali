@@ -87,7 +87,7 @@
 
     const-string v2, ")"
 
-    invoke-static {v0, p0, v1, p1, v2}, LFa/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1, p1, v2}, LC3/A2;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

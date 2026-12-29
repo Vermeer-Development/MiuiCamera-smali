@@ -14,7 +14,7 @@
         "<init>",
         "()V",
         "workerFactory",
-        "Lkf/A;",
+        "Lnf/x;",
         "addFactory",
         "(Landroidx/work/WorkerFactory;)V",
         "Landroid/content/Context;",
@@ -129,7 +129,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :catchall_0
     move-exception p0
@@ -138,7 +138,7 @@
 
     const/16 p3, 0x29
 
-    invoke-static {p3, p1, p2}, LA/P;->b(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p1, p2}, LC/H;->f(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -155,8 +155,7 @@
     throw p0
 
     :cond_1
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method

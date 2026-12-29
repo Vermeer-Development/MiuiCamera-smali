@@ -41,7 +41,7 @@
 
     iput p1, p0, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->selection:I
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 v0, 0x1
@@ -57,6 +57,5 @@
     iput v0, p0, Lcom/google/android/gms/dynamite/DynamiteModule$VersionPolicy$SelectionResult;->selection:I
 
     :cond_1
-    :goto_0
     return-object p0
 .end method

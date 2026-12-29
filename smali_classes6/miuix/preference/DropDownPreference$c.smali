@@ -48,11 +48,7 @@
 
     iget-object v0, p0, Lmiuix/preference/DropDownPreference$c;->b:Lmiuix/preference/DropDownPreference;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     iget-object p0, p0, Lmiuix/preference/DropDownPreference$c;->a:Landroidx/preference/PreferenceViewHolder;
-
-    if-eqz p0, :cond_0
 
     iget-object p0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 

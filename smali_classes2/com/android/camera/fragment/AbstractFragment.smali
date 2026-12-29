@@ -3,10 +3,10 @@
 .source "SourceFile"
 
 # interfaces
-.implements LS3/a;
+.implements LU3/a;
 .implements Lcom/android/camera/fragment/a;
-.implements Lk3/j;
-.implements LV3/b0;
+.implements Lm3/j;
+.implements LX3/b0;
 
 
 # annotations
@@ -29,7 +29,7 @@
 
 .field private mLastDisplayOri:I
 
-.field private mLayoutParamsSwitcher:Lcom/android/camera/fragment/Q;
+.field private mLayoutParamsSwitcher:Lcom/android/camera/fragment/K;
 
 .field private mRegisterAuto:Z
 
@@ -37,7 +37,7 @@
 
 .field private mSupportAsyncInflater:Z
 
-.field private mUIType:Lo3/s;
+.field private mUIType:Lq3/u;
 
 
 # direct methods
@@ -54,9 +54,9 @@
 
     iput v0, p0, Lcom/android/camera/fragment/AbstractFragment;->mContainerType:I
 
-    sget-object v0, Lo3/s;->d:Lo3/s;
+    sget-object v0, Lq3/u;->d:Lq3/u;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/AbstractFragment;->mUIType:Lo3/s;
+    iput-object v0, p0, Lcom/android/camera/fragment/AbstractFragment;->mUIType:Lq3/u;
 
     const/4 v0, 0x0
 
@@ -65,18 +65,18 @@
     return-void
 .end method
 
-.method public static synthetic J9(Lcom/android/camera/fragment/AbstractFragment;Lk3/g;Lk3/g;)V
+.method public static synthetic Ga(Lcom/android/camera/fragment/AbstractFragment;Ljava/lang/Runnable;Landroid/view/View;ILandroid/view/ViewGroup;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->lambda$onLayoutChange$1(Lk3/g;Lk3/g;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/AbstractFragment;->lambda$asyncInflater$0(Ljava/lang/Runnable;Landroid/view/View;ILandroid/view/ViewGroup;)V
 
     return-void
 .end method
 
-.method public static synthetic X9(Lcom/android/camera/fragment/AbstractFragment;Ljava/lang/Runnable;Landroid/view/View;ILandroid/view/ViewGroup;)V
+.method public static synthetic V9(Lcom/android/camera/fragment/AbstractFragment;Lm3/g;Lm3/g;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/AbstractFragment;->lambda$asyncInflater$0(Ljava/lang/Runnable;Landroid/view/View;ILandroid/view/ViewGroup;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->lambda$onLayoutChange$1(Lm3/g;Lm3/g;)V
 
     return-void
 .end method
@@ -91,7 +91,7 @@
     return-void
 .end method
 
-.method private lambda$onLayoutChange$1(Lk3/g;Lk3/g;)V
+.method private lambda$onLayoutChange$1(Lm3/g;Lm3/g;)V
     .locals 2
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
@@ -100,7 +100,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
@@ -113,23 +113,23 @@
 
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/AbstractFragment;->baseUpdateView(Landroid/view/View;Landroid/os/Bundle;)V
 
-    instance-of p1, p1, Lk3/n;
+    instance-of p1, p1, Lm3/n;
 
     const/4 v0, 0x0
 
     if-eqz p1, :cond_1
 
-    instance-of p1, p2, Lk3/n;
+    instance-of p1, p2, Lm3/n;
 
     if-eqz p1, :cond_1
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    iget p2, p1, Le0/o;->s:I
+    iget p2, p1, Lg0/s;->s:I
 
-    invoke-virtual {p1, p2}, Le0/o;->B(I)I
+    invoke-virtual {p1, p2}, Lg0/s;->B(I)I
 
     move-result p1
 
@@ -144,13 +144,13 @@
 
     if-eqz p1, :cond_2
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    iget p2, p1, Le0/o;->s:I
+    iget p2, p1, Lg0/s;->s:I
 
-    invoke-virtual {p1, p2}, Le0/o;->B(I)I
+    invoke-virtual {p1, p2}, Lg0/s;->B(I)I
 
     move-result p1
 
@@ -159,17 +159,18 @@
     invoke-interface {p0, p1, v0, p2}, Lcom/android/camera/fragment/a;->provideAnimateElement(ILjava/util/List;I)V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
 .method private liteCameraOri()Z
     .locals 1
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p0}, LG7/b;->l0()Z
+    invoke-virtual {p0}, LI7/c;->k0()Z
 
     move-result v0
 
@@ -177,25 +178,24 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-boolean p0, LG7/c;->c:Z
+    sget-boolean p0, LI7/d;->c:Z
 
     if-eqz p0, :cond_0
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 
 # virtual methods
 .method public asyncInflater(Landroid/content/Context;Landroid/view/ViewGroup;Ljava/lang/Runnable;)V
-    .locals 4
+    .locals 5
     .param p3    # Ljava/lang/Runnable;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -225,19 +225,21 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v0, LA8/a;
+    new-instance v0, LC8/a;
 
-    invoke-direct {v0, p1}, LA8/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p1}, LC8/a;-><init>(Landroid/content/Context;)V
 
-    new-instance p1, LHb/t;
+    new-instance p1, LHd/a;
 
-    invoke-direct {p1, p0, p3}, LHb/t;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    const/4 v4, 0x2
+
+    invoke-direct {p1, v4, p0, p3}, LHd/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/AbstractFragment;->getLayoutIdByLayoutMode()I
 
     move-result p3
 
-    invoke-virtual {v0, p3, p2, p1}, LA8/a;->a(ILandroid/view/ViewGroup;LA8/a$d;)V
+    invoke-virtual {v0, p3, p2, p1}, LC8/a;->a(ILandroid/view/ViewGroup;LC8/a$d;)V
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -249,7 +251,7 @@
 
     const-string p1, " by async inflater."
 
-    invoke-static {v2, p0, p1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p0, p1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -257,7 +259,7 @@
 
     invoke-static {v3, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {p3}, Ljava/lang/Runnable;->run()V
@@ -272,7 +274,7 @@
 
     const-string p1, " by sync inflater."
 
-    invoke-static {v2, p0, p1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p0, p1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -280,7 +282,6 @@
 
     invoke-static {v3, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -299,22 +300,22 @@
         .end annotation
     .end param
 
-    iget-object v0, p0, Lcom/android/camera/fragment/AbstractFragment;->mLayoutParamsSwitcher:Lcom/android/camera/fragment/Q;
+    iget-object v0, p0, Lcom/android/camera/fragment/AbstractFragment;->mLayoutParamsSwitcher:Lcom/android/camera/fragment/K;
 
     if-eqz v0, :cond_1
 
     monitor-enter v0
 
     :try_start_0
-    iget-object v1, v0, Lcom/android/camera/fragment/Q;->b:Ljava/util/HashSet;
+    iget-object v1, v0, Lcom/android/camera/fragment/K;->b:Ljava/util/HashSet;
 
     if-eqz v1, :cond_0
 
-    new-instance v2, LV1/B;
+    new-instance v2, LA2/s;
 
-    const/16 v3, 0xa
+    const/16 v3, 0x1b
 
-    invoke-direct {v2, v3}, LV1/B;-><init>(I)V
+    invoke-direct {v2, v3}, LA2/s;-><init>(I)V
 
     invoke-interface {v1, v2}, Ljava/lang/Iterable;->forEach(Ljava/util/function/Consumer;)V
     :try_end_0
@@ -345,7 +346,7 @@
     :goto_2
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result v0
 
@@ -353,10 +354,10 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView4Normal(Landroid/view/View;Landroid/os/Bundle;)V
 
-    goto :goto_3
+    return-void
 
     :cond_2
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 
@@ -364,10 +365,10 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView4SecondScreen(Landroid/view/View;Landroid/os/Bundle;)V
 
-    goto :goto_3
+    return-void
 
     :cond_3
-    invoke-static {}, Ls0/b;->T()Z
+    invoke-static {}, Lu0/b;->T()Z
 
     move-result v0
 
@@ -377,10 +378,10 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lcom/android/camera/fragment/AbstractFragment;->updateView4Simple(Landroid/view/View;Landroid/os/Bundle;Z)V
 
-    goto :goto_3
+    return-void
 
     :cond_4
-    invoke-static {}, Ls0/b;->X()Z
+    invoke-static {}, Lu0/b;->X()Z
 
     move-result v0
 
@@ -390,27 +391,27 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lcom/android/camera/fragment/AbstractFragment;->updateView4Simple(Landroid/view/View;Landroid/os/Bundle;Z)V
 
-    goto :goto_3
+    return-void
 
     :cond_5
-    invoke-static {}, Ls0/b;->L()Z
+    invoke-static {}, Lu0/b;->L()Z
 
     move-result v0
 
     if-eqz v0, :cond_6
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Ld0/j;->p:Z
+    iget-boolean v0, v0, Lf0/j;->p:Z
 
     invoke-virtual {p0, p1, p2, v0}, Lcom/android/camera/fragment/AbstractFragment;->updateView4Flip(Landroid/view/View;Landroid/os/Bundle;Z)V
 
-    goto :goto_3
+    return-void
 
     :cond_6
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
@@ -418,26 +419,30 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView4Pad(Landroid/view/View;Landroid/os/Bundle;)V
 
-    goto :goto_3
+    return-void
 
     :cond_7
-    invoke-static {}, Ls0/b;->N()Z
+    invoke-static {}, Lu0/b;->N()Z
 
     move-result v0
 
-    if-nez v0, :cond_8
+    if-nez v0, :cond_9
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
-    if-eqz v0, :cond_9
+    if-eqz v0, :cond_8
+
+    goto :goto_3
 
     :cond_8
-    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView4SplitInner(Landroid/view/View;Landroid/os/Bundle;)V
+    return-void
 
     :cond_9
     :goto_3
+    invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView4SplitInner(Landroid/view/View;Landroid/os/Bundle;)V
+
     return-void
 .end method
 
@@ -464,29 +469,29 @@
     .annotation build Landroidx/annotation/LayoutRes;
     .end annotation
 
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, Ls0/b;->L()Z
+    invoke-static {}, Lu0/b;->L()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->M0()Z
+    invoke-virtual {v0}, LI7/c;->L0()Z
 
     move-result v0
 
@@ -533,10 +538,10 @@
     return p0
 .end method
 
-.method public final getUIType()Lo3/s;
+.method public final getUIType()Lq3/u;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/AbstractFragment;->mUIType:Lo3/s;
+    iget-object p0, p0, Lcom/android/camera/fragment/AbstractFragment;->mUIType:Lq3/u;
 
     return-object p0
 .end method
@@ -574,7 +579,7 @@
     return p0
 .end method
 
-.method public notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+.method public notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
     .locals 0
 
     return-void
@@ -622,7 +627,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ls0/e;->f(Landroid/app/Activity;)I
+    invoke-static {p1}, Lu0/d;->f(Landroid/app/Activity;)I
 
     move-result p1
 
@@ -665,7 +670,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Ls0/e;->f(Landroid/app/Activity;)I
+    invoke-static {v1}, Lu0/d;->f(Landroid/app/Activity;)I
 
     move-result v1
 
@@ -690,13 +695,13 @@
 
     invoke-virtual {p0, p1, v0}, Lcom/android/camera/fragment/AbstractFragment;->baseUpdateView(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    iget v0, p1, Le0/o;->s:I
+    iget v0, p1, Lg0/s;->s:I
 
-    invoke-virtual {p1, v0}, Le0/o;->B(I)I
+    invoke-virtual {p1, v0}, Lg0/s;->B(I)I
 
     move-result p1
 
@@ -812,7 +817,7 @@
     return-void
 .end method
 
-.method public onLayoutChange(Lk3/g;Lk3/g;)V
+.method public onLayoutChange(Lm3/g;Lm3/g;)V
     .locals 6
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
@@ -826,11 +831,11 @@
     return-void
 
     :cond_0
-    new-instance v0, Laa/t;
+    new-instance v0, LCb/q;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, v1, p0, p1, p2}, Laa/t;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p0, p1, p2}, LCb/q;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/AbstractFragment;->autoSwitchLayoutParams()Z
 
@@ -838,11 +843,11 @@
 
     if-eqz p1, :cond_4
 
-    iget-object p1, p0, Lcom/android/camera/fragment/AbstractFragment;->mLayoutParamsSwitcher:Lcom/android/camera/fragment/Q;
+    iget-object p1, p0, Lcom/android/camera/fragment/AbstractFragment;->mLayoutParamsSwitcher:Lcom/android/camera/fragment/K;
 
     if-nez p1, :cond_1
 
-    new-instance p1, Lcom/android/camera/fragment/Q;
+    new-instance p1, Lcom/android/camera/fragment/K;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -850,16 +855,16 @@
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    new-instance v1, LA8/a;
+    new-instance v1, LC8/a;
 
-    invoke-direct {v1, p2}, LA8/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, p2}, LC8/a;-><init>(Landroid/content/Context;)V
 
-    iput-object v1, p1, Lcom/android/camera/fragment/Q;->a:LA8/a;
+    iput-object v1, p1, Lcom/android/camera/fragment/K;->a:LC8/a;
 
-    iput-object p1, p0, Lcom/android/camera/fragment/AbstractFragment;->mLayoutParamsSwitcher:Lcom/android/camera/fragment/Q;
+    iput-object p1, p0, Lcom/android/camera/fragment/AbstractFragment;->mLayoutParamsSwitcher:Lcom/android/camera/fragment/K;
 
     :cond_1
-    iget-object p1, p0, Lcom/android/camera/fragment/AbstractFragment;->mLayoutParamsSwitcher:Lcom/android/camera/fragment/Q;
+    iget-object p1, p0, Lcom/android/camera/fragment/AbstractFragment;->mLayoutParamsSwitcher:Lcom/android/camera/fragment/K;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
 
@@ -876,7 +881,7 @@
     :try_start_0
     const-string v2, "LayoutParamsSwitcher"
 
-    const-string/jumbo v3, "switch start."
+    const-string v3, "switch start."
 
     const/4 v4, 0x0
 
@@ -884,7 +889,7 @@
 
     invoke-static {v2, v3, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v2, p1, Lcom/android/camera/fragment/Q;->b:Ljava/util/HashSet;
+    iget-object v2, p1, Lcom/android/camera/fragment/K;->b:Ljava/util/HashSet;
 
     if-nez v2, :cond_2
 
@@ -892,7 +897,7 @@
 
     invoke-direct {v2}, Ljava/util/HashSet;-><init>()V
 
-    iput-object v2, p1, Lcom/android/camera/fragment/Q;->b:Ljava/util/HashSet;
+    iput-object v2, p1, Lcom/android/camera/fragment/K;->b:Ljava/util/HashSet;
 
     goto :goto_0
 
@@ -903,21 +908,21 @@
 
     :cond_2
     :goto_0
-    new-instance v2, Lcom/android/camera/fragment/Q$a;
+    new-instance v2, Lcom/android/camera/fragment/K$a;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
-    sget-object v3, Lcom/android/camera/fragment/Q$a$a;->a:Lcom/android/camera/fragment/Q$a$a;
+    sget-object v3, Lcom/android/camera/fragment/K$a$a;->a:Lcom/android/camera/fragment/K$a$a;
 
-    iput-object v3, v2, Lcom/android/camera/fragment/Q$a;->a:Lcom/android/camera/fragment/Q$a$a;
+    iput-object v3, v2, Lcom/android/camera/fragment/K$a;->a:Lcom/android/camera/fragment/K$a$a;
 
-    iput-object v0, v2, Lcom/android/camera/fragment/Q$a;->b:Laa/t;
+    iput-object v0, v2, Lcom/android/camera/fragment/K$a;->b:LCb/q;
 
-    iget-object v0, p1, Lcom/android/camera/fragment/Q;->b:Ljava/util/HashSet;
+    iget-object v0, p1, Lcom/android/camera/fragment/K;->b:Ljava/util/HashSet;
 
     invoke-virtual {v0, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, v2, Lcom/android/camera/fragment/Q$a;->a:Lcom/android/camera/fragment/Q$a$a;
+    iget-object v0, v2, Lcom/android/camera/fragment/K$a;->a:Lcom/android/camera/fragment/K$a$a;
 
     if-eq v0, v3, :cond_3
 
@@ -928,22 +933,22 @@
 
     const-string v3, "LayoutParamsSwitcher"
 
-    const-string/jumbo v4, "switcherDoneListener start."
+    const-string v4, "switcherDoneListener start."
 
     invoke-static {v3, v4, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object v0, Lcom/android/camera/fragment/Q$a$a;->b:Lcom/android/camera/fragment/Q$a$a;
+    sget-object v0, Lcom/android/camera/fragment/K$a$a;->b:Lcom/android/camera/fragment/K$a$a;
 
-    invoke-virtual {v2, v0}, Lcom/android/camera/fragment/Q$a;->a(Lcom/android/camera/fragment/Q$a$a;)V
+    invoke-virtual {v2, v0}, Lcom/android/camera/fragment/K$a;->a(Lcom/android/camera/fragment/K$a$a;)V
 
     :goto_1
-    iget-object v0, p1, Lcom/android/camera/fragment/Q;->a:LA8/a;
+    iget-object v0, p1, Lcom/android/camera/fragment/K;->a:LC8/a;
 
-    new-instance v3, Lcom/android/camera/fragment/P;
+    new-instance v3, LAc/M;
 
-    invoke-direct {v3, p1, v2}, Lcom/android/camera/fragment/P;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, p1, v2}, LAc/M;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-virtual {v0, v1, p2, v3}, LA8/a;->a(ILandroid/view/ViewGroup;LA8/a$d;)V
+    invoke-virtual {v0, v1, p2, v3}, LC8/a;->a(ILandroid/view/ViewGroup;LC8/a$d;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -960,7 +965,7 @@
     throw p0
 
     :cond_4
-    invoke-virtual {v0}, Laa/t;->run()V
+    invoke-virtual {v0}, LCb/q;->run()V
 
     :goto_3
     invoke-virtual {p0}, Lcom/android/camera/fragment/AbstractFragment;->notifyLayoutChange()V
@@ -968,7 +973,7 @@
     return-void
 .end method
 
-.method public onShot(LX/h;)V
+.method public onShot(LZ/h;)V
     .locals 1
 
     new-instance p0, Ljava/lang/StringBuilder;
@@ -1010,7 +1015,7 @@
     return-void
 .end method
 
-.method public register(LS3/f;)V
+.method public register(LU3/f;)V
     .locals 0
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
@@ -1025,9 +1030,9 @@
 
     iput-boolean v0, p0, Lcom/android/camera/fragment/AbstractFragment;->mRegistered:Z
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
     return-void
 .end method
@@ -1039,7 +1044,7 @@
 
     const-string v0, "setClickEnable: "
 
-    invoke-static {v0, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1080,12 +1085,12 @@
     return-void
 .end method
 
-.method public setUIType(Lo3/s;)V
+.method public setUIType(Lq3/u;)V
     .locals 1
 
-    iput-object p1, p0, Lcom/android/camera/fragment/AbstractFragment;->mUIType:Lo3/s;
+    iput-object p1, p0, Lcom/android/camera/fragment/AbstractFragment;->mUIType:Lq3/u;
 
-    sget-object v0, Lo3/s;->a:Lo3/s;
+    sget-object v0, Lq3/u;->a:Lq3/u;
 
     if-eq p1, v0, :cond_0
 
@@ -1102,7 +1107,7 @@
     return-void
 .end method
 
-.method public unRegister(LS3/f;)V
+.method public unRegister(LU3/f;)V
     .locals 0
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
@@ -1113,9 +1118,9 @@
 .method public final unRegisterProtocol()V
     .locals 1
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
     return-void
 .end method
@@ -1211,7 +1216,7 @@
         .end annotation
     .end param
 
-    invoke-static {}, Ls0/b;->N()Z
+    invoke-static {}, Lu0/b;->N()Z
 
     move-result v0
 
@@ -1219,10 +1224,10 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateLayout4GalleryMode(Landroid/view/View;Landroid/os/Bundle;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
@@ -1231,6 +1236,5 @@
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateLayout4LaptopMode(Landroid/view/View;Landroid/os/Bundle;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

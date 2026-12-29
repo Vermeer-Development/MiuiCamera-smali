@@ -21,12 +21,12 @@
         "",
         "<init>",
         "()V",
-        "Lkf/A;",
+        "Lnf/x;",
         "scheduleNext",
         "Lkotlin/Function0;",
         "unit",
         "executeGLEvent",
-        "(Lzf/a;)V",
+        "(LCf/a;)V",
         "addOrdinaryEvent",
         "Lcom/faceunity/toolbox/async/FUSerialScheduler;",
         "mSerialScheduler",
@@ -73,8 +73,8 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;"
         }
     .end annotation
@@ -254,7 +254,7 @@
 
     move-result-object v0
 
-    check-cast v0, Lzf/a;
+    check-cast v0, LCf/a;
 
     iget-object v1, p0, Lcom/faceunity/core/support/FUSchedulerManager;->mTaskLock:Ljava/lang/Object;
 
@@ -265,17 +265,17 @@
 
     new-instance v3, Lcom/faceunity/core/support/FUSchedulerManager$scheduleNext$$inlined$synchronized$lambda$1;
 
-    invoke-direct {v3, p0, v0}, Lcom/faceunity/core/support/FUSchedulerManager$scheduleNext$$inlined$synchronized$lambda$1;-><init>(Lcom/faceunity/core/support/FUSchedulerManager;Lzf/a;)V
+    invoke-direct {v3, p0, v0}, Lcom/faceunity/core/support/FUSchedulerManager$scheduleNext$$inlined$synchronized$lambda$1;-><init>(Lcom/faceunity/core/support/FUSchedulerManager;LCf/a;)V
 
     invoke-virtual {v2, v3}, Lcom/faceunity/toolbox/async/FUSerialScheduler;->execute(Ljava/lang/Runnable;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     monitor-exit v1
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -285,19 +285,18 @@
     throw p0
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
 
 # virtual methods
-.method public final addOrdinaryEvent(Lzf/a;)V
+.method public final addOrdinaryEvent(LCf/a;)V
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -317,7 +316,7 @@
 
     invoke-direct {p0}, Lcom/faceunity/core/support/FUSchedulerManager;->scheduleNext()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -333,13 +332,13 @@
     throw p0
 .end method
 
-.method public final executeGLEvent(Lzf/a;)V
+.method public final executeGLEvent(LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -353,9 +352,9 @@
     monitor-enter p0
 
     :try_start_0
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

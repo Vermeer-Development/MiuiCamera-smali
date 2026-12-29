@@ -20,7 +20,7 @@
         "",
         "list",
         "(Lokio/Path;Z)Ljava/util/List;",
-        "Lkf/A;",
+        "Lnf/x;",
         "requireExist",
         "(Lokio/Path;)V",
         "requireCreate",
@@ -117,7 +117,7 @@
     const-string p2, "no such file: "
 
     .line 5
-    invoke-static {p1, p2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -133,7 +133,7 @@
     const-string p2, "failed to list "
 
     .line 8
-    invoke-static {p1, p2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -179,7 +179,7 @@
 
     .line 14
     :cond_3
-    invoke-static {p0}, Llf/r;->G(Ljava/util/List;)V
+    invoke-static {p0}, Lof/s;->I(Ljava/util/List;)V
 
     return-object p0
 .end method
@@ -280,11 +280,11 @@
 .method public atomicMove(Lokio/Path;Lokio/Path;)V
     .locals 2
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "target"
+    const-string p0, "target"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -408,7 +408,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     new-instance p0, Ljava/io/IOException;
@@ -436,7 +436,7 @@
 
     const-string p2, "failed to create directory: "
 
-    invoke-static {p1, p2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -445,23 +445,24 @@
     throw p0
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
 .method public createSymlink(Lokio/Path;Lokio/Path;)V
     .locals 0
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "target"
+    const-string p0, "target"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "unsupported"
+    const-string p1, "unsupported"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -506,7 +507,7 @@
 
     const-string p2, "no such file: "
 
-    invoke-static {p1, p2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -519,7 +520,7 @@
 
     const-string p2, "failed to delete "
 
-    invoke-static {p1, p2}, LA/H2;->f(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/g2;->h(Lokio/Path;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -648,11 +649,11 @@
     return-object p0
 
     :cond_0
-    new-instance p0, Lokio/FileMetadata;
+    new-instance v0, Lokio/FileMetadata;
 
     invoke-static {v5, v6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-static {v3, v4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
@@ -670,13 +671,11 @@
 
     const/4 v8, 0x0
 
-    move-object v0, p0
-
-    move-object v4, p1
+    move-object v4, p0
 
     invoke-direct/range {v0 .. v10}, Lokio/FileMetadata;-><init>(ZZLokio/Path;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public openReadOnly(Lokio/Path;)Lokio/FileHandle;

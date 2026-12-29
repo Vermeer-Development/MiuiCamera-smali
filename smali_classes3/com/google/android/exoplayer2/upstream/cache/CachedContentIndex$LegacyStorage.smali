@@ -198,7 +198,7 @@
 
     add-int/2addr v0, p0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     mul-int/lit8 v0, v0, 0x1f
@@ -211,10 +211,9 @@
 
     move-result p0
 
-    add-int/2addr v0, p0
+    add-int/2addr p0, v0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private readCachedContent(ILjava/io/DataInputStream;)Lcom/google/android/exoplayer2/upstream/cache/CachedContent;

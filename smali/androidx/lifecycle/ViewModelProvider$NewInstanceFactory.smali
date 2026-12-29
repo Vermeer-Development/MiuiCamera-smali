@@ -148,9 +148,13 @@
     const/4 v0, 0x0
 
     :try_start_0
-    invoke-virtual {p1, v0}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v1, v0, [Ljava/lang/Class;
+
+    invoke-virtual {p1, v1}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object v1
+
+    new-array v0, v0, [Ljava/lang/Object;
 
     invoke-virtual {v1, v0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -186,7 +190,7 @@
     :goto_0
     new-instance v1, Ljava/lang/RuntimeException;
 
-    invoke-static {p1, p0}, LA/O;->e(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/S1;->d(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -197,7 +201,7 @@
     :goto_1
     new-instance v1, Ljava/lang/RuntimeException;
 
-    invoke-static {p1, p0}, LA/O;->e(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/S1;->d(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -208,7 +212,7 @@
     :goto_2
     new-instance v1, Ljava/lang/RuntimeException;
 
-    invoke-static {p1, p0}, LA/O;->e(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/S1;->d(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

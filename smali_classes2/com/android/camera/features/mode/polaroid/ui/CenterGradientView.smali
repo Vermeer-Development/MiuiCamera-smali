@@ -49,7 +49,7 @@
 
 # virtual methods
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 22
+    .locals 18
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "DrawAllocation"
@@ -67,11 +67,11 @@
     return-void
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v2
 
@@ -81,13 +81,15 @@
 
     div-int/lit8 v3, v3, 0x2
 
-    new-instance v12, Landroid/graphics/LinearGradient;
+    new-instance v4, Landroid/graphics/LinearGradient;
 
-    int-to-float v13, v3
+    int-to-float v6, v3
 
     iget v9, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->d:I
 
-    sget-object v21, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
+    sget-object v17, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
+
+    move v5, v6
 
     const/4 v6, 0x0
 
@@ -97,81 +99,77 @@
 
     const/4 v10, 0x0
 
-    move-object v4, v12
-
-    move v5, v13
-
-    move-object/from16 v11, v21
+    move-object/from16 v11, v17
 
     invoke-direct/range {v4 .. v11}, Landroid/graphics/LinearGradient;-><init>(FFFFIILandroid/graphics/Shader$TileMode;)V
 
-    iget-object v4, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->a:Landroid/graphics/Paint;
+    iget-object v6, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->a:Landroid/graphics/Paint;
 
-    invoke-virtual {v4, v12}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-virtual {v6, v4}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
     iget-object v4, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->b:Landroid/graphics/Paint;
 
-    iget v5, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->d:I
+    iget v6, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->d:I
 
-    invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v4, v6}, Landroid/graphics/Paint;->setColor(I)V
 
-    new-instance v4, Landroid/graphics/LinearGradient;
+    new-instance v10, Landroid/graphics/LinearGradient;
 
     sub-int v3, v1, v3
 
-    int-to-float v3, v3
+    int-to-float v8, v3
 
-    int-to-float v1, v1
+    int-to-float v13, v1
 
-    iget v5, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->d:I
-
-    const/16 v20, 0x0
+    iget v15, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->d:I
 
     const/16 v16, 0x0
 
-    const/16 v18, 0x0
+    const/4 v12, 0x0
 
-    move-object v14, v4
+    const/4 v14, 0x0
 
-    move v15, v3
+    move v11, v8
 
-    move/from16 v17, v1
+    invoke-direct/range {v10 .. v17}, Landroid/graphics/LinearGradient;-><init>(FFFFIILandroid/graphics/Shader$TileMode;)V
 
-    move/from16 v19, v5
+    iget-object v1, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->c:Landroid/graphics/Paint;
 
-    invoke-direct/range {v14 .. v21}, Landroid/graphics/LinearGradient;-><init>(FFFFIILandroid/graphics/Shader$TileMode;)V
+    invoke-virtual {v1, v10}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    iget-object v5, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->c:Landroid/graphics/Paint;
+    int-to-float v9, v2
 
-    invoke-virtual {v5, v4}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    iget-object v10, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->a:Landroid/graphics/Paint;
 
-    int-to-float v2, v2
+    const/4 v6, 0x0
 
-    iget-object v9, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->a:Landroid/graphics/Paint;
+    move v8, v5
 
-    const/4 v5, 0x0
+    move-object/from16 v5, p1
 
-    move-object/from16 v4, p1
+    invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    move v7, v13
+    move v5, v8
 
-    move v8, v2
+    iget-object v10, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->b:Landroid/graphics/Paint;
 
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move v6, v5
 
-    iget-object v9, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->b:Landroid/graphics/Paint;
+    move v8, v11
 
-    move v5, v13
+    move-object/from16 v5, p1
 
-    move v7, v3
+    invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move v5, v6
 
-    iget-object v9, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->c:Landroid/graphics/Paint;
+    iget-object v10, v0, Lcom/android/camera/features/mode/polaroid/ui/CenterGradientView;->c:Landroid/graphics/Paint;
 
-    move v7, v1
+    move v8, v13
 
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v5, p1
+
+    invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     return-void
 .end method

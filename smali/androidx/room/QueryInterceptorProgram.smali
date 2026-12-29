@@ -20,7 +20,7 @@
         "bindIndex",
         "",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "saveArgsToCache",
         "(ILjava/lang/Object;)V",
         "index",

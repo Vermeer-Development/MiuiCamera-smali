@@ -233,14 +233,6 @@
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :goto_0
     new-instance p1, Ljava/lang/IllegalStateException;
 
     const-string v0, "Could not execute method for android:onClick"
@@ -249,7 +241,9 @@
 
     throw p1
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     new-instance p1, Ljava/lang/IllegalStateException;
 
     const-string v0, "Could not execute non-public method for android:onClick"

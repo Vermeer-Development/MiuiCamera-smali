@@ -262,13 +262,13 @@
 
     move-result-object p1
 
-    new-instance v0, Landroidx/work/impl/utils/h;
+    new-instance v0, Landroidx/work/impl/utils/g;
 
-    invoke-direct {v0, p0, p2, p3}, Landroidx/work/impl/utils/h;-><init>(Landroidx/work/impl/utils/WorkProgressUpdater;Ljava/util/UUID;Landroidx/work/Data;)V
+    invoke-direct {v0, p0, p2, p3}, Landroidx/work/impl/utils/g;-><init>(Landroidx/work/impl/utils/WorkProgressUpdater;Ljava/util/UUID;Landroidx/work/Data;)V
 
     const-string/jumbo p0, "updateProgress"
 
-    invoke-static {p1, p0, v0}, Landroidx/work/ListenableFutureKt;->executeAsync(Ljava/util/concurrent/Executor;Ljava/lang/String;Lzf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {p1, p0, v0}, Landroidx/work/ListenableFutureKt;->executeAsync(Ljava/util/concurrent/Executor;Ljava/lang/String;LCf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 

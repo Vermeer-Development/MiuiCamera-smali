@@ -111,7 +111,7 @@
 .end method
 
 .method private static instantiate(Ljava/lang/String;)Lcom/google/firebase/components/ComponentRegistrar;
-    .locals 7
+    .locals 6
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -123,26 +123,30 @@
 
     const-string v3, "Class "
 
-    const/4 v4, 0x0
-
     :try_start_0
     invoke-static {p0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
-    move-result-object v5
+    move-result-object v4
 
-    const-class v6, Lcom/google/firebase/components/ComponentRegistrar;
+    const-class v5, Lcom/google/firebase/components/ComponentRegistrar;
 
-    invoke-virtual {v6, v5}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+    invoke-virtual {v5, v4}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
 
-    move-result v6
+    move-result v5
 
-    if-eqz v6, :cond_0
+    if-eqz v5, :cond_0
 
-    invoke-virtual {v5, v4}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    const/4 v2, 0x0
 
-    move-result-object v2
+    new-array v5, v2, [Ljava/lang/Class;
 
-    invoke-virtual {v2, v4}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v4, v5}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+
+    move-result-object v4
+
+    new-array v2, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v4, v2}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -171,23 +175,23 @@
     goto :goto_3
 
     :cond_0
-    new-instance v5, Lcom/google/firebase/components/InvalidRegistrarException;
+    new-instance v4, Lcom/google/firebase/components/InvalidRegistrarException;
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    invoke-direct {v6, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v6, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-direct {v5, v2}, Lcom/google/firebase/components/InvalidRegistrarException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v2}, Lcom/google/firebase/components/InvalidRegistrarException;-><init>(Ljava/lang/String;)V
 
-    throw v5
+    throw v4
     :try_end_0
     .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_4
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_3
@@ -198,7 +202,7 @@
     :goto_0
     new-instance v2, Lcom/google/firebase/components/InvalidRegistrarException;
 
-    invoke-static {v1, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -209,7 +213,7 @@
     :goto_1
     new-instance v2, Lcom/google/firebase/components/InvalidRegistrarException;
 
-    invoke-static {v1, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -220,7 +224,7 @@
     :goto_2
     new-instance v3, Lcom/google/firebase/components/InvalidRegistrarException;
 
-    invoke-static {v1, p0, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -231,7 +235,7 @@
     :goto_3
     new-instance v3, Lcom/google/firebase/components/InvalidRegistrarException;
 
-    invoke-static {v1, p0, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -258,7 +262,9 @@
 
     invoke-static {v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    return-object v4
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
 .method private static synthetic lambda$discoverLazy$0(Ljava/lang/String;)Lcom/google/firebase/components/ComponentRegistrar;

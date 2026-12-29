@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->Ce(Z)V
+    value = Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->Ge(Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -48,7 +48,7 @@
 
     iget-object v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview$b;->b:Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;
 
-    invoke-static {v0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->vd(Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->yd(Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -92,7 +92,7 @@
 
     const/4 p1, 0x0
 
-    iput-object p1, v0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->k0:Ljava/lang/String;
+    iput-object p1, v0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->j0:Ljava/lang/String;
 
     iput-object p1, v0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->o:Landroid/net/Uri;
 
@@ -100,7 +100,7 @@
 
     if-eqz p1, :cond_0
 
-    iget p3, v0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->h0:I
+    iget p3, v0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->g0:I
 
     const/16 v1, 0xa
 
@@ -143,11 +143,11 @@
 
     move-result v2
 
-    invoke-static {v2, p3, v1}, LA/b3;->b(IILandroidx/fragment/app/FragmentActivity;)V
+    invoke-static {v2, p3, v1}, LC/E2;->b(IILandroidx/fragment/app/FragmentActivity;)V
 
     if-nez p1, :cond_1
 
-    invoke-virtual {v0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->uf()V
+    invoke-virtual {v0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->wf()V
 
     :cond_1
     iget-boolean p1, v0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->w:Z
@@ -159,26 +159,25 @@
     :cond_2
     iget-object p1, v0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->p:Landroid/view/TextureView;
 
-    invoke-virtual {v0, p1}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->Fe(Landroid/view/TextureView;)Z
+    invoke-virtual {v0, p1}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->Je(Landroid/view/TextureView;)Z
 
     if-eqz p2, :cond_3
 
     iget-object p1, v0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->c:Landroid/view/View;
 
-    new-instance p2, LA/C2;
+    new-instance p2, LC/t1;
 
-    const/16 p3, 0x16
+    const/16 p3, 0x15
 
-    invoke-direct {p2, p0, p3}, LA/C2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, p3}, LC/t1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_3
-    invoke-virtual {v0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->Df()V
+    invoke-virtual {v0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->Ef()V
 
-    :goto_0
     return-void
 .end method
 
@@ -187,7 +186,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview$b;->b:Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;
 
-    invoke-static {p0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->fe(Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->je(Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -219,7 +218,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview$b;->b:Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;
 
-    invoke-static {p0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->Pd(Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->Rd(Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -271,12 +270,12 @@
 
     if-nez p1, :cond_0
 
-    iget-boolean p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->d0:Z
+    iget-boolean p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->c0:Z
 
     if-eqz p1, :cond_2
 
     :cond_0
-    invoke-static {p0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->me(Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->qe(Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -288,9 +287,9 @@
 
     invoke-static {p1, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-boolean v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->d0:Z
+    iput-boolean v0, p0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->c0:Z
 
-    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->uf()V
+    invoke-virtual {p0}, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->wf()V
 
     iget-object p1, p0, Lcom/xiaomi/milive/ui/FragmentLiveMasterReview;->p:Landroid/view/TextureView;
 
@@ -304,19 +303,19 @@
 
     invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
     if-nez p1, :cond_1
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result p1
 

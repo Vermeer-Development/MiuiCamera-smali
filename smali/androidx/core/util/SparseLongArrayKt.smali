@@ -17,7 +17,7 @@
         "(Landroid/util/SparseLongArray;I)Z",
         "",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "set",
         "(Landroid/util/SparseLongArray;IJ)V",
         "other",
@@ -31,7 +31,7 @@
         "(Landroid/util/SparseLongArray;IJ)J",
         "Lkotlin/Function0;",
         "getOrElse",
-        "(Landroid/util/SparseLongArray;ILzf/a;)J",
+        "(Landroid/util/SparseLongArray;ILCf/a;)J",
         "isEmpty",
         "(Landroid/util/SparseLongArray;)Z",
         "isNotEmpty",
@@ -42,13 +42,13 @@
         "Lkotlin/Function2;",
         "action",
         "forEach",
-        "(Landroid/util/SparseLongArray;Lzf/p;)V",
-        "Llf/A;",
+        "(Landroid/util/SparseLongArray;LCf/p;)V",
+        "Lof/C;",
         "keyIterator",
-        "(Landroid/util/SparseLongArray;)Llf/A;",
-        "Llf/B;",
+        "(Landroid/util/SparseLongArray;)Lof/C;",
+        "Lof/D;",
         "valueIterator",
-        "(Landroid/util/SparseLongArray;)Llf/B;",
+        "(Landroid/util/SparseLongArray;)Lof/D;",
         "getSize",
         "(Landroid/util/SparseLongArray;)I",
         "size",
@@ -76,12 +76,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -96,12 +95,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -116,27 +114,26 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public static final forEach(Landroid/util/SparseLongArray;Lzf/p;)V
+.method public static final forEach(Landroid/util/SparseLongArray;LCf/p;)V
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/util/SparseLongArray;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Ljava/lang/Integer;",
             "-",
             "Ljava/lang/Long;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -166,7 +163,7 @@
 
     move-result-object v3
 
-    invoke-interface {p1, v2, v3}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2, v3}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     add-int/lit8 v1, v1, 0x1
 
@@ -186,14 +183,14 @@
     return-wide p0
 .end method
 
-.method public static final getOrElse(Landroid/util/SparseLongArray;ILzf/a;)J
+.method public static final getOrElse(Landroid/util/SparseLongArray;ILCf/a;)J
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/util/SparseLongArray;",
             "I",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/Long;",
             ">;)J"
         }
@@ -209,10 +206,10 @@
 
     move-result-wide p0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -222,7 +219,6 @@
 
     move-result-wide p0
 
-    :goto_0
     return-wide p0
 .end method
 
@@ -247,12 +243,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -267,16 +262,15 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public static final keyIterator(Landroid/util/SparseLongArray;)Llf/A;
+.method public static final keyIterator(Landroid/util/SparseLongArray;)Lof/C;
     .locals 1
 
     new-instance v0, Landroidx/core/util/SparseLongArrayKt$keyIterator$1;
@@ -377,7 +371,7 @@
     return-void
 .end method
 
-.method public static final valueIterator(Landroid/util/SparseLongArray;)Llf/B;
+.method public static final valueIterator(Landroid/util/SparseLongArray;)Lof/D;
     .locals 1
 
     new-instance v0, Landroidx/core/util/SparseLongArrayKt$valueIterator$1;

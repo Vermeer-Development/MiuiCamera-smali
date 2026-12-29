@@ -56,11 +56,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/Tracks;->EMPTY:Lcom/google/android/exoplayer2/Tracks;
 
-    new-instance v0, LA/c0;
+    new-instance v0, LC/T1;
 
-    const/16 v1, 0x11
+    const/16 v1, 0xf
 
-    invoke-direct {v0, v1}, LA/c0;-><init>(I)V
+    invoke-direct {v0, v1}, LC/T1;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/Tracks;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -438,13 +438,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 

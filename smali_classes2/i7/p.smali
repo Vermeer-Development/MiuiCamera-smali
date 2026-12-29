@@ -1,152 +1,77 @@
-.class public final Li7/p;
-.super LT6/n;
+.class public abstract Li7/p;
+.super LL6/k;
 .source "SourceFile"
-
-# interfaces
-.implements Lh7/i;
 
 
 # annotations
-.annotation system Ldalvik/annotation/Signature;
+.annotation system Ldalvik/annotation/MemberClasses;
     value = {
-        "LT6/n<",
-        "Ljava/lang/Object;",
-        ">;",
-        "Lh7/i;"
+        Li7/p$b;,
+        Li7/p$a;,
+        Li7/p$c;
     }
 .end annotation
 
 
 # instance fields
-.field public final a:Le7/h;
+.field public final c:Li7/p;
 
-.field public final b:LT6/n;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "LT6/n<",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public d:Ljava/lang/String;
+
+.field public e:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Le7/h;LT6/n;)V
+.method public constructor <init>(ILi7/p;)V
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Le7/h;",
-            "LT6/n<",
-            "*>;)V"
-        }
-    .end annotation
 
-    invoke-direct {p0}, LT6/n;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Li7/p;->a:Le7/h;
+    iput p1, p0, LL6/k;->a:I
 
-    iput-object p2, p0, Li7/p;->b:LT6/n;
+    const/4 p1, -0x1
+
+    iput p1, p0, LL6/k;->b:I
+
+    iput-object p2, p0, Li7/p;->c:Li7/p;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(LT6/C;LT6/c;)LT6/n;
-    .locals 2
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "LT6/C;",
-            "LT6/c;",
-            ")",
-            "LT6/n<",
-            "*>;"
-        }
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            LT6/k;
-        }
-    .end annotation
-
-    iget-object v0, p0, Li7/p;->b:LT6/n;
-
-    instance-of v1, v0, Lh7/i;
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {p1, v0, p2}, LT6/C;->B(LT6/n;LT6/c;)LT6/n;
-
-    move-result-object p1
-
-    goto :goto_0
-
-    :cond_0
-    move-object p1, v0
-
-    :goto_0
-    if-ne p1, v0, :cond_1
-
-    return-object p0
-
-    :cond_1
-    new-instance p2, Li7/p;
-
-    iget-object p0, p0, Li7/p;->a:Le7/h;
-
-    invoke-direct {p2, p0, p1}, Li7/p;-><init>(Le7/h;LT6/n;)V
-
-    return-object p2
-.end method
-
-.method public final c()Ljava/lang/Class;
+.method public final a()Ljava/lang/String;
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/lang/Class<",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
 
-    const-class p0, Ljava/lang/Object;
+    iget-object p0, p0, Li7/p;->d:Ljava/lang/String;
 
     return-object p0
 .end method
 
-.method public final f(Ljava/lang/Object;LJ6/f;LT6/C;)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public final b()Ljava/lang/Object;
+    .locals 0
 
-    iget-object v0, p0, Li7/p;->b:LT6/n;
+    iget-object p0, p0, Li7/p;->e:Ljava/lang/Object;
 
-    iget-object p0, p0, Li7/p;->a:Le7/h;
+    return-object p0
+.end method
 
-    invoke-virtual {v0, p1, p2, p3, p0}, LT6/n;->g(Ljava/lang/Object;LJ6/f;LT6/C;Le7/h;)V
+.method public final g(Ljava/lang/Object;)V
+    .locals 0
+
+    iput-object p1, p0, Li7/p;->e:Ljava/lang/Object;
 
     return-void
 .end method
 
-.method public final g(Ljava/lang/Object;LJ6/f;LT6/C;Le7/h;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public abstract i()LV6/l;
+.end method
 
-    iget-object p0, p0, Li7/p;->b:LT6/n;
+.method public abstract j()LL6/l;
+.end method
 
-    invoke-virtual {p0, p1, p2, p3, p4}, LT6/n;->g(Ljava/lang/Object;LJ6/f;LT6/C;Le7/h;)V
+.method public abstract k()Li7/p$a;
+.end method
 
-    return-void
+.method public abstract l()Li7/p$b;
 .end method

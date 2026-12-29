@@ -3,22 +3,22 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnDismissListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic b:Lcom/android/camera/module/VideoModule;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(Lcom/android/camera/module/VideoModule;I)V
     .locals 0
 
     iput p2, p0, Lcom/android/camera/module/U;->a:I
 
-    iput-object p1, p0, Lcom/android/camera/module/U;->b:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/android/camera/module/U;->b:Lcom/android/camera/module/VideoModule;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -27,25 +27,26 @@
 
 
 # virtual methods
-.method public final onDismiss(Landroid/content/DialogInterface;)V
+.method public final run()V
     .locals 1
 
     iget v0, p0, Lcom/android/camera/module/U;->a:I
 
-    iget-object p0, p0, Lcom/android/camera/module/U;->b:Ljava/lang/Object;
+    iget-object p0, p0, Lcom/android/camera/module/U;->b:Lcom/android/camera/module/VideoModule;
 
     packed-switch v0, :pswitch_data_0
 
-    check-cast p0, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/FragmentExtraTopConfig;
-
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/FragmentExtraTopConfig;->sf(Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/FragmentExtraTopConfig;Landroid/content/DialogInterface;)V
+    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Lf(Lcom/android/camera/module/VideoModule;)V
 
     return-void
 
     :pswitch_0
-    check-cast p0, Lcom/android/camera/module/VideoBase;
+    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->jj(Lcom/android/camera/module/VideoModule;)V
 
-    invoke-static {p0, p1}, Lcom/android/camera/module/VideoBase;->I8(Lcom/android/camera/module/VideoBase;Landroid/content/DialogInterface;)V
+    return-void
+
+    :pswitch_1
+    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->qe(Lcom/android/camera/module/VideoModule;)V
 
     return-void
 
@@ -53,6 +54,7 @@
 
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

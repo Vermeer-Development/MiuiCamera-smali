@@ -518,7 +518,7 @@
 .end method
 
 .method private doExtract(Landroid/media/MediaExtractor;ILandroid/media/MediaCodec;Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;)V
-    .locals 27
+    .locals 32
 
     move-object/from16 v1, p0
 
@@ -526,60 +526,60 @@
 
     move/from16 v3, p2
 
-    move-object/from16 v11, p3
+    move-object/from16 v4, p3
 
-    invoke-virtual/range {p3 .. p3}, Landroid/media/MediaCodec;->getInputBuffers()[Ljava/nio/ByteBuffer;
+    invoke-virtual {v4}, Landroid/media/MediaCodec;->getInputBuffers()[Ljava/nio/ByteBuffer;
 
-    move-result-object v12
+    move-result-object v11
 
-    iget-wide v4, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeekPosMS:J
+    iget-wide v5, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeekPosMS:J
 
-    const-wide/16 v13, 0x3e8
+    const-wide/16 v12, 0x3e8
 
-    mul-long/2addr v4, v13
+    mul-long/2addr v5, v12
 
-    const/4 v15, 0x0
+    const/4 v14, 0x0
 
-    invoke-virtual {v2, v4, v5, v15}, Landroid/media/MediaExtractor;->seekTo(JI)V
+    invoke-virtual {v2, v5, v6, v14}, Landroid/media/MediaExtractor;->seekTo(JI)V
 
-    const-wide/16 v16, -0x1
+    const-wide/16 v15, -0x1
 
-    move/from16 v18, v15
+    move/from16 v17, v14
 
-    move/from16 v19, v18
+    move/from16 v18, v17
 
-    move-wide/from16 v4, v16
+    move-wide v5, v15
 
     :goto_0
     const/4 v0, 0x1
 
-    if-nez v18, :cond_1b
+    if-nez v17, :cond_1c
 
-    iget-boolean v6, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mIsStopRequested:Z
+    iget-boolean v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mIsStopRequested:Z
 
-    if-eqz v6, :cond_0
+    if-eqz v7, :cond_0
 
     const-string v2, "Stop requested"
 
     invoke-static {v2}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    goto/16 :goto_e
+    goto/16 :goto_11
 
     :cond_0
-    iget-boolean v6, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mIsPause:Z
+    iget-boolean v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mIsPause:Z
 
-    if-eqz v6, :cond_1
+    if-eqz v7, :cond_1
 
-    iget-object v6, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mWaitEvent:Ljava/lang/Object;
+    iget-object v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mWaitEvent:Ljava/lang/Object;
 
-    monitor-enter v6
+    monitor-enter v7
 
     :try_start_0
     iget-object v0, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mWaitEvent:Ljava/lang/Object;
 
-    const-wide/16 v7, 0xa
+    const-wide/16 v8, 0xa
 
-    invoke-virtual {v0, v7, v8}, Ljava/lang/Object;->wait(J)V
+    invoke-virtual {v0, v8, v9}, Ljava/lang/Object;->wait(J)V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -595,107 +595,107 @@
     move-exception v0
 
     :try_start_1
-    new-instance v7, Ljava/lang/StringBuilder;
+    new-instance v8, Ljava/lang/StringBuilder;
 
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v8, " found InterruptedException exception at doExtract "
+    const-string v9, " found InterruptedException exception at doExtract "
 
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v7, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
     invoke-static {v0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
     :goto_1
-    monitor-exit v6
+    monitor-exit v7
 
     goto :goto_0
 
     :goto_2
-    monitor-exit v6
+    monitor-exit v7
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     throw v0
 
     :cond_1
-    iget-boolean v6, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeeking:Z
+    iget-boolean v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeeking:Z
 
-    if-eqz v6, :cond_2
+    if-eqz v7, :cond_2
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v7, Ljava/lang/StringBuilder;
 
-    const-string v7, "doExtract seekTo: mSeekPos: "
+    const-string v8, "doExtract seekTo: mSeekPos: "
 
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v7, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-wide v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeekPosMS:J
+    iget-wide v8, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeekPosMS:J
 
-    invoke-virtual {v6, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v8, v9}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string v7, " seekMode: "
+    const-string v8, " seekMode: "
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeekMode:I
-
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-static {v6}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
-
-    iget-wide v6, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeekPosMS:J
-
-    mul-long/2addr v6, v13
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     iget v8, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeekMode:I
 
-    invoke-virtual {v2, v6, v7, v8}, Landroid/media/MediaExtractor;->seekTo(JI)V
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    iput-boolean v15, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeeking:Z
-
-    :cond_2
-    invoke-virtual/range {p1 .. p1}, Landroid/media/MediaExtractor;->getSampleTrackIndex()I
-
-    move-result v6
-
-    iget v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->maudioTrack:I
-
-    if-ne v6, v7, :cond_4
-
-    new-instance v6, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;
-
-    invoke-direct {v6, v1}, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;-><init>(Lcom/xiaomi/mediacodec/MoviePlayer;)V
-
-    iget v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mMaxAudioSize:I
-
-    invoke-static {v7}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v7
 
-    iput-object v7, v6, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;->buffer:Ljava/nio/ByteBuffer;
+    invoke-static {v7}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    invoke-virtual {v2, v7, v15}, Landroid/media/MediaExtractor;->readSampleData(Ljava/nio/ByteBuffer;I)I
+    iget-wide v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeekPosMS:J
 
-    move-result v22
+    mul-long/2addr v7, v12
 
-    if-lez v22, :cond_4
+    iget v9, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeekMode:I
 
-    invoke-virtual/range {p1 .. p1}, Landroid/media/MediaExtractor;->getSampleTrackIndex()I
+    invoke-virtual {v2, v7, v8, v9}, Landroid/media/MediaExtractor;->seekTo(JI)V
+
+    iput-boolean v14, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mSeeking:Z
+
+    :cond_2
+    invoke-virtual {v2}, Landroid/media/MediaExtractor;->getSampleTrackIndex()I
 
     move-result v7
 
     iget v8, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->maudioTrack:I
 
     if-ne v7, v8, :cond_4
+
+    new-instance v7, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;
+
+    invoke-direct {v7, v1}, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;-><init>(Lcom/xiaomi/mediacodec/MoviePlayer;)V
+
+    iget v8, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mMaxAudioSize:I
+
+    invoke-static {v8}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+
+    move-result-object v8
+
+    iput-object v8, v7, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;->buffer:Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v2, v8, v14}, Landroid/media/MediaExtractor;->readSampleData(Ljava/nio/ByteBuffer;I)I
+
+    move-result v21
+
+    if-lez v21, :cond_4
+
+    invoke-virtual {v2}, Landroid/media/MediaExtractor;->getSampleTrackIndex()I
+
+    move-result v8
+
+    iget v9, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->maudioTrack:I
+
+    if-ne v8, v9, :cond_4
 
     iget-boolean v0, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mVideoOnly:Z
 
@@ -705,152 +705,158 @@
 
     invoke-direct {v0}, Landroid/media/MediaCodec$BufferInfo;-><init>()V
 
-    iput-object v0, v6, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;->info:Landroid/media/MediaCodec$BufferInfo;
+    iput-object v0, v7, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    invoke-virtual/range {p1 .. p1}, Landroid/media/MediaExtractor;->getSampleTime()J
+    invoke-virtual {v2}, Landroid/media/MediaExtractor;->getSampleTime()J
 
-    move-result-wide v23
+    move-result-wide v22
 
-    invoke-virtual/range {p1 .. p1}, Landroid/media/MediaExtractor;->getSampleFlags()I
+    invoke-virtual {v2}, Landroid/media/MediaExtractor;->getSampleFlags()I
 
-    move-result v25
+    move-result v24
 
-    const/16 v21, 0x0
+    const/16 v20, 0x0
 
-    move-object/from16 v20, v0
+    move-object/from16 v19, v0
 
-    invoke-virtual/range {v20 .. v25}, Landroid/media/MediaCodec$BufferInfo;->set(IIJI)V
+    invoke-virtual/range {v19 .. v24}, Landroid/media/MediaCodec$BufferInfo;->set(IIJI)V
 
     iget-object v0, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mFrameCallback:Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;
 
-    invoke-interface {v0, v6}, Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;->onAudioFrame(Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;)V
+    invoke-interface {v0, v7}, Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;->onAudioFrame(Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;)V
 
     :cond_3
-    invoke-virtual/range {p1 .. p1}, Landroid/media/MediaExtractor;->advance()Z
+    invoke-virtual {v2}, Landroid/media/MediaExtractor;->advance()Z
 
     goto/16 :goto_0
 
     :cond_4
-    const-wide/16 v8, 0x2710
+    const-wide/16 v7, 0x2710
 
-    const-wide/16 v6, 0x0
+    move-wide/from16 v19, v5
 
-    if-nez v19, :cond_a
+    if-nez v18, :cond_a
 
-    invoke-virtual {v11, v8, v9}, Landroid/media/MediaCodec;->dequeueInputBuffer(J)I
+    invoke-virtual {v4, v7, v8}, Landroid/media/MediaCodec;->dequeueInputBuffer(J)I
 
-    move-result v10
+    move-result v5
 
-    if-ltz v10, :cond_a
+    if-ltz v5, :cond_a
 
-    cmp-long v20, v4, v16
+    cmp-long v6, v19, v15
 
-    if-nez v20, :cond_5
+    if-nez v6, :cond_5
 
     invoke-static {}, Ljava/lang/System;->nanoTime()J
 
-    move-result-wide v4
+    move-result-wide v19
 
     :cond_5
-    move-wide/from16 v20, v4
+    aget-object v6, v11, v5
 
-    aget-object v4, v12, v10
+    invoke-virtual {v2, v6, v14}, Landroid/media/MediaExtractor;->readSampleData(Ljava/nio/ByteBuffer;I)I
 
-    invoke-virtual {v2, v4, v15}, Landroid/media/MediaExtractor;->readSampleData(Ljava/nio/ByteBuffer;I)I
-
-    move-result v22
+    move-result v6
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    if-ltz v22, :cond_6
+    if-ltz v6, :cond_9
 
-    iget-boolean v4, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mIsStopRequested:Z
+    iget-boolean v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mIsStopRequested:Z
 
-    if-eqz v4, :cond_7
+    if-eqz v7, :cond_6
+
+    const-wide/16 v14, 0x2710
+
+    :goto_3
+    const-wide/16 v12, 0x0
+
+    goto :goto_6
 
     :cond_6
-    move-wide v13, v8
+    invoke-virtual {v2}, Landroid/media/MediaExtractor;->getSampleTrackIndex()I
+
+    move-result v7
+
+    if-eq v7, v3, :cond_7
+
+    const-string v7, "MoviePlayer"
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    const-wide/16 v23, 0x0
+
+    const-string v9, "WEIRD: got sample from track "
+
+    invoke-direct {v8, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2}, Landroid/media/MediaExtractor;->getSampleTrackIndex()I
+
+    move-result v9
+
+    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v9, ", expected "
+
+    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-static {v7, v8}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     goto :goto_4
 
     :cond_7
-    invoke-virtual/range {p1 .. p1}, Landroid/media/MediaExtractor;->getSampleTrackIndex()I
+    const-wide/16 v23, 0x0
 
-    move-result v4
-
-    if-eq v4, v3, :cond_8
-
-    const-string v4, "MoviePlayer"
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    const-string v8, "WEIRD: got sample from track "
-
-    invoke-direct {v5, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/media/MediaExtractor;->getSampleTrackIndex()I
-
-    move-result v8
-
-    invoke-virtual {v5, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v8, ", expected "
-
-    invoke-virtual {v5, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-static {v4, v5}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
-
-    :cond_8
-    invoke-virtual/range {p1 .. p1}, Landroid/media/MediaExtractor;->getSampleTime()J
+    :goto_4
+    invoke-virtual {v2}, Landroid/media/MediaExtractor;->getSampleTime()J
 
     move-result-wide v8
 
-    iget-wide v4, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mStartTime:J
+    iget-wide v12, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mStartTime:J
 
-    cmp-long v4, v4, v6
+    cmp-long v7, v12, v23
 
-    if-nez v4, :cond_9
+    if-nez v7, :cond_8
 
     iput-wide v8, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mStartTime:J
 
-    :cond_9
-    const/16 v25, 0x0
+    :cond_8
+    move v7, v6
 
-    const/16 v26, 0x0
+    const/4 v6, 0x0
 
-    move-object/from16 v4, p3
+    const/4 v10, 0x0
 
-    move v5, v10
+    move-wide/from16 v12, v23
 
-    move-wide v13, v6
-
-    move/from16 v6, v25
-
-    move/from16 v7, v22
-
-    const-wide/16 v13, 0x2710
-
-    move/from16 v10, v26
+    const-wide/16 v14, 0x2710
 
     invoke-virtual/range {v4 .. v10}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
-    invoke-virtual/range {p1 .. p1}, Landroid/media/MediaExtractor;->advance()Z
+    invoke-virtual {v2}, Landroid/media/MediaExtractor;->advance()Z
 
-    :goto_3
-    move-wide/from16 v4, v20
+    move-object/from16 v4, p3
 
-    goto :goto_5
+    :goto_5
+    move-wide/from16 v5, v19
 
-    :goto_4
+    goto :goto_7
+
+    :cond_9
+    move-wide v14, v7
+
+    goto :goto_3
+
+    :goto_6
     const-wide/16 v8, 0x0
 
-    const/16 v19, 0x4
+    const/4 v10, 0x4
 
     const/4 v6, 0x0
 
@@ -858,111 +864,69 @@
 
     move-object/from16 v4, p3
 
-    move v5, v10
-
-    move/from16 v10, v19
-
     invoke-virtual/range {v4 .. v10}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
-    const-string v4, "sent input EOS"
+    const-string v5, "sent input EOS"
 
-    invoke-static {v4}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
+    invoke-static {v5}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    move/from16 v19, v0
+    move/from16 v18, v0
 
-    goto :goto_3
+    goto :goto_5
 
     :cond_a
-    move-wide v13, v8
+    move-wide v14, v7
 
-    :goto_5
-    if-nez v18, :cond_1a
+    const-wide/16 v12, 0x0
 
-    iget-object v6, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mBufferInfo:Landroid/media/MediaCodec$BufferInfo;
+    goto :goto_5
 
-    invoke-virtual {v11, v6, v13, v14}, Landroid/media/MediaCodec;->dequeueOutputBuffer(Landroid/media/MediaCodec$BufferInfo;J)I
+    :goto_7
+    if-nez v17, :cond_1b
 
-    move-result v6
+    iget-object v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mBufferInfo:Landroid/media/MediaCodec$BufferInfo;
 
-    const/4 v7, -0x1
+    invoke-virtual {v4, v7, v14, v15}, Landroid/media/MediaCodec;->dequeueOutputBuffer(Landroid/media/MediaCodec$BufferInfo;J)I
 
-    if-ne v6, v7, :cond_b
+    move-result v7
+
+    const/4 v8, -0x1
+
+    if-ne v7, v8, :cond_b
 
     const-string v0, "no output from decoder available"
 
     invoke-static {v0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    goto/16 :goto_d
+    goto/16 :goto_10
 
     :cond_b
-    const/4 v7, -0x3
+    const/4 v8, -0x3
 
-    if-ne v6, v7, :cond_c
+    if-ne v7, v8, :cond_c
 
-    goto/16 :goto_d
+    goto/16 :goto_10
 
     :cond_c
-    const/4 v7, -0x2
+    const/4 v8, -0x2
 
-    if-ne v6, v7, :cond_12
+    if-ne v7, v8, :cond_12
 
-    invoke-virtual/range {p3 .. p3}, Landroid/media/MediaCodec;->getOutputFormat()Landroid/media/MediaFormat;
+    invoke-virtual {v4}, Landroid/media/MediaCodec;->getOutputFormat()Landroid/media/MediaFormat;
 
     move-result-object v0
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v7, Ljava/lang/StringBuilder;
 
-    const-string v7, "== AMEDIACODEC_INFO_OUTPUT_FORMAT_CHANGED "
+    const-string v8, "== AMEDIACODEC_INFO_OUTPUT_FORMAT_CHANGED "
 
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v7, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v0}, Landroid/media/MediaFormat;->toString()Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v8
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-static {v6}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
-
-    new-instance v6, Ljava/lang/StringBuilder;
-
-    const-string v7, "decoder output format changed: "
-
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v6, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-static {v6}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
-
-    const-string v6, "crop-top"
-
-    invoke-virtual {v0, v6}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_d
-
-    const-string v6, "crop-top"
-
-    invoke-virtual {v0, v6}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
-
-    move-result v6
-
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    const-string v8, "Crop-top:"
-
-    invoke-direct {v7, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -970,35 +934,13 @@
 
     invoke-static {v7}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    move/from16 v23, v6
-
-    goto :goto_6
-
-    :cond_d
-    move/from16 v23, v15
-
-    :goto_6
-    const-string v6, "crop-bottom"
-
-    invoke-virtual {v0, v6}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_e
-
-    const-string v6, "crop-bottom"
-
-    invoke-virtual {v0, v6}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
-
-    move-result v6
-
     new-instance v7, Ljava/lang/StringBuilder;
 
-    const-string v8, "Crop-bottom:"
+    const-string v8, "decoder output format changed: "
 
     invoke-direct {v7, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -1006,93 +948,15 @@
 
     invoke-static {v7}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    move/from16 v25, v6
+    const-string v7, "crop-top"
 
-    goto :goto_7
+    invoke-virtual {v0, v7}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
 
-    :cond_e
-    move/from16 v25, v15
+    move-result v7
 
-    :goto_7
-    const-string v6, "crop-left"
+    if-eqz v7, :cond_d
 
-    invoke-virtual {v0, v6}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_f
-
-    const-string v6, "crop-left"
-
-    invoke-virtual {v0, v6}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
-
-    move-result v6
-
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    const-string v8, "Crop-left:"
-
-    invoke-direct {v7, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-static {v7}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
-
-    move/from16 v24, v6
-
-    goto :goto_8
-
-    :cond_f
-    move/from16 v24, v15
-
-    :goto_8
-    const-string v6, "crop-right"
-
-    invoke-virtual {v0, v6}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_10
-
-    const-string v6, "crop-right"
-
-    invoke-virtual {v0, v6}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
-
-    move-result v6
-
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    const-string v8, "Crop-right:"
-
-    invoke-direct {v7, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-static {v7}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
-
-    move/from16 v26, v6
-
-    goto :goto_9
-
-    :cond_10
-    move/from16 v26, v15
-
-    :goto_9
-    const-string v6, "width"
-
-    invoke-virtual {v0, v6}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
-
-    move-result v6
-
-    const-string v7, "height"
+    const-string v7, "crop-top"
 
     invoke-virtual {v0, v7}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
 
@@ -1100,15 +964,9 @@
 
     new-instance v8, Ljava/lang/StringBuilder;
 
-    const-string v9, "width :"
+    const-string v9, "Crop-top:"
 
     invoke-direct {v8, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v9, " height:"
-
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v8, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -1118,31 +976,35 @@
 
     invoke-static {v8}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    const-string v8, "color-format"
+    move/from16 v28, v7
 
-    invoke-virtual {v0, v8}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
+    goto :goto_8
 
-    move-result v8
+    :cond_d
+    const/16 v28, 0x0
 
-    if-eqz v8, :cond_11
+    :goto_8
+    const-string v7, "crop-bottom"
 
-    const-string v8, "color-format"
+    invoke-virtual {v0, v7}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
 
-    invoke-virtual {v0, v8}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+    move-result v7
+
+    if-eqz v7, :cond_e
+
+    const-string v7, "crop-bottom"
+
+    invoke-virtual {v0, v7}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+
+    move-result v7
 
     new-instance v8, Ljava/lang/StringBuilder;
 
-    const-string v9, "Color format:"
+    const-string v9, "Crop-bottom:"
 
     invoke-direct {v8, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v9, "color-format"
-
-    invoke-virtual {v0, v9}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
-
-    move-result v9
-
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v8, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -1150,202 +1012,347 @@
 
     invoke-static {v8}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    :cond_11
-    const-string v8, "stride"
+    move/from16 v30, v7
+
+    goto :goto_9
+
+    :cond_e
+    const/16 v30, 0x0
+
+    :goto_9
+    const-string v7, "crop-left"
+
+    invoke-virtual {v0, v7}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_f
+
+    const-string v7, "crop-left"
+
+    invoke-virtual {v0, v7}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+
+    move-result v7
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    const-string v9, "Crop-left:"
+
+    invoke-direct {v8, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v8, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-static {v8}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
+
+    move/from16 v29, v7
+
+    goto :goto_a
+
+    :cond_f
+    const/16 v29, 0x0
+
+    :goto_a
+    const-string v7, "crop-right"
+
+    invoke-virtual {v0, v7}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_10
+
+    const-string v7, "crop-right"
+
+    invoke-virtual {v0, v7}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+
+    move-result v7
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    const-string v9, "Crop-right:"
+
+    invoke-direct {v8, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v8, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-static {v8}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
+
+    move/from16 v31, v7
+
+    goto :goto_b
+
+    :cond_10
+    const/16 v31, 0x0
+
+    :goto_b
+    const-string v7, "width"
+
+    invoke-virtual {v0, v7}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+
+    move-result v7
+
+    const-string v8, "height"
 
     invoke-virtual {v0, v8}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
 
     move-result v8
 
-    const-string v9, "slice-height"
+    new-instance v9, Ljava/lang/StringBuilder;
+
+    const-string v10, "width :"
+
+    invoke-direct {v9, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v9, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v10, " height:"
+
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-static {v9}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
+
+    const-string v9, "color-format"
+
+    invoke-virtual {v0, v9}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_11
+
+    const-string v9, "color-format"
 
     invoke-virtual {v0, v9}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
 
+    new-instance v9, Ljava/lang/StringBuilder;
+
+    const-string v10, "Color format:"
+
+    invoke-direct {v9, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    const-string v10, "color-format"
+
+    invoke-virtual {v0, v10}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+
+    move-result v10
+
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-static {v9}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
+
+    :cond_11
+    const-string v9, "stride"
+
+    invoke-virtual {v0, v9}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+
+    move-result v9
+
+    const-string v10, "slice-height"
+
+    invoke-virtual {v0, v10}, Landroid/media/MediaFormat;->getInteger(Ljava/lang/String;)I
+
     move-result v0
 
-    iget-object v9, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mFrameCallback:Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;
+    iget-object v10, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mFrameCallback:Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;
 
-    move-object/from16 v20, v9
+    move/from16 v26, v7
 
-    move/from16 v21, v6
+    move/from16 v27, v8
 
-    move/from16 v22, v7
+    move-object/from16 v25, v10
 
-    invoke-interface/range {v20 .. v26}, Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;->onVideoCrop(IIIIII)V
+    invoke-interface/range {v25 .. v31}, Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;->onVideoCrop(IIIIII)V
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v7, Ljava/lang/StringBuilder;
 
-    const-string v7, " stride:"
+    const-string v8, " stride:"
 
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v7, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v6, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v7, " height stride:"
+    const-string v8, " height stride:"
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
     invoke-static {v0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    goto/16 :goto_d
+    goto/16 :goto_10
 
     :cond_12
-    if-ltz v6, :cond_19
+    if-ltz v7, :cond_1a
 
-    const-wide/16 v7, 0x0
+    cmp-long v8, v5, v12
 
-    cmp-long v9, v4, v7
-
-    if-eqz v9, :cond_13
+    if-eqz v8, :cond_13
 
     invoke-static {}, Ljava/lang/System;->nanoTime()J
 
-    move-result-wide v7
+    move-result-wide v8
 
-    new-instance v9, Ljava/lang/StringBuilder;
+    new-instance v10, Ljava/lang/StringBuilder;
 
-    const-string v10, "startup lag "
+    const-string v14, "startup lag "
 
-    invoke-direct {v9, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v10, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    sub-long/2addr v7, v4
+    sub-long/2addr v8, v5
 
-    long-to-double v4, v7
+    long-to-double v5, v8
 
-    const-wide v7, 0x412e848000000000L    # 1000000.0
+    const-wide v8, 0x412e848000000000L    # 1000000.0
 
-    div-double/2addr v4, v7
+    div-double/2addr v5, v8
 
-    invoke-virtual {v9, v4, v5}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v5, v6}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
-    const-string v4, " ms"
+    const-string v5, " ms"
 
-    invoke-virtual {v9, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-static {v4}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
+    invoke-static {v5}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    const-wide/16 v4, 0x0
+    move-wide v9, v12
+
+    goto :goto_c
 
     :cond_13
-    iget-object v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mBufferInfo:Landroid/media/MediaCodec$BufferInfo;
+    move-wide v9, v5
 
-    iget v7, v7, Landroid/media/MediaCodec$BufferInfo;->flags:I
+    :goto_c
+    iget-object v5, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mBufferInfo:Landroid/media/MediaCodec$BufferInfo;
 
-    and-int/lit8 v7, v7, 0x4
+    iget v5, v5, Landroid/media/MediaCodec$BufferInfo;->flags:I
 
-    if-eqz v7, :cond_15
+    and-int/lit8 v5, v5, 0x4
 
-    const-string v7, "output EOS"
+    if-eqz v5, :cond_15
 
-    invoke-static {v7}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
+    const-string v5, "output EOS"
 
-    iget-boolean v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mLoop:Z
+    invoke-static {v5}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    if-nez v7, :cond_14
+    iget-boolean v5, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mLoop:Z
 
-    iget-object v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mFrameCallback:Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;
+    if-nez v5, :cond_14
 
-    invoke-interface {v7}, Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;->onDecoderFinished()V
+    iget-object v5, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mFrameCallback:Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;
 
-    const-string v7, "output EOS onDecoderFinished!"
+    invoke-interface {v5}, Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;->onDecoderFinished()V
 
-    invoke-static {v7}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
+    const-string v5, "output EOS onDecoderFinished!"
+
+    invoke-static {v5}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
     :cond_14
-    move/from16 v18, v0
+    move/from16 v17, v0
 
     :cond_15
-    iget-object v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mBufferInfo:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v5, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mBufferInfo:Landroid/media/MediaCodec$BufferInfo;
 
-    iget-wide v8, v7, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
+    iget-wide v14, v5, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
 
-    iput-wide v8, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mWrittenPresentationTimeUs:J
+    iput-wide v14, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mWrittenPresentationTimeUs:J
 
-    iget v7, v7, Landroid/media/MediaCodec$BufferInfo;->size:I
+    iget v5, v5, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    if-eqz v7, :cond_16
+    if-eqz v5, :cond_16
 
-    goto :goto_a
+    goto :goto_d
 
     :cond_16
-    move v0, v15
+    const/4 v0, 0x0
 
-    :goto_a
-    invoke-virtual {v11, v6, v0}, Landroid/media/MediaCodec;->releaseOutputBuffer(IZ)V
+    :goto_d
+    invoke-virtual {v4, v7, v0}, Landroid/media/MediaCodec;->releaseOutputBuffer(IZ)V
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    iget-wide v6, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mOutputFrames:J
+    iget-wide v5, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mOutputFrames:J
 
-    const-wide/16 v8, 0x1
+    const-wide/16 v7, 0x1
 
-    add-long/2addr v6, v8
+    add-long/2addr v5, v7
 
-    iput-wide v6, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mOutputFrames:J
+    iput-wide v5, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mOutputFrames:J
 
     iget-object v0, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mFrameCallback:Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;
 
-    iget-wide v6, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mDurationUs:J
+    iget-wide v5, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mDurationUs:J
 
-    const-wide/16 v8, 0x0
+    cmp-long v7, v5, v12
 
-    cmp-long v10, v6, v8
+    if-nez v7, :cond_17
 
-    if-nez v10, :cond_17
+    move-wide v5, v12
 
-    const-wide/16 v6, 0x0
-
-    goto :goto_b
+    goto :goto_e
 
     :cond_17
-    iget-wide v8, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mWrittenPresentationTimeUs:J
+    iget-wide v7, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mWrittenPresentationTimeUs:J
 
-    const-wide/16 v13, 0x64
+    const-wide/16 v14, 0x64
 
-    mul-long/2addr v8, v13
+    mul-long/2addr v7, v14
 
-    div-long v6, v8, v6
+    div-long v5, v7, v5
 
-    :goto_b
-    long-to-int v6, v6
+    :goto_e
+    long-to-int v5, v5
 
-    invoke-interface {v0, v6}, Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;->onVideoFrame(I)V
+    invoke-interface {v0, v5}, Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;->onVideoFrame(I)V
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v6, "onVideoFrame mDurationUs: "
+    const-string v5, "onVideoFrame mDurationUs: "
 
-    invoke-direct {v0, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-wide v6, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mDurationUs:J
+    iget-wide v5, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mDurationUs:J
 
-    invoke-virtual {v0, v6, v7}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string v6, " mWrittenPresentationTimeUs: "
+    const-string v5, " mWrittenPresentationTimeUs: "
 
-    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-wide v6, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mWrittenPresentationTimeUs:J
+    iget-wide v5, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mWrittenPresentationTimeUs:J
 
-    invoke-virtual {v0, v6, v7}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string v6, " stop:"
+    const-string v5, " stop:"
 
-    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-boolean v6, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mIsStopRequested:Z
+    iget-boolean v5, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mIsStopRequested:Z
 
-    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -1353,7 +1360,7 @@
 
     invoke-static {v0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
-    if-nez v18, :cond_18
+    if-nez v17, :cond_18
 
     :try_start_2
     iget-object v0, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->semp:Ljava/util/concurrent/Semaphore;
@@ -1362,7 +1369,7 @@
     :try_end_2
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_1
 
-    goto :goto_c
+    goto :goto_f
 
     :catch_1
     const-string v0, "semp faild!"
@@ -1370,10 +1377,10 @@
     invoke-static {v0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
     :cond_18
-    :goto_c
+    :goto_f
     iget-boolean v0, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mLoop:Z
 
-    if-eqz v0, :cond_1a
+    if-eqz v0, :cond_19
 
     const-string v0, "Reached EOS, looping"
 
@@ -1381,26 +1388,31 @@
 
     const/4 v0, 0x2
 
-    const-wide/16 v6, 0x0
+    invoke-virtual {v2, v12, v13, v0}, Landroid/media/MediaExtractor;->seekTo(JI)V
 
-    invoke-virtual {v2, v6, v7, v0}, Landroid/media/MediaExtractor;->seekTo(JI)V
-
-    invoke-virtual/range {p3 .. p3}, Landroid/media/MediaCodec;->flush()V
+    invoke-virtual {v4}, Landroid/media/MediaCodec;->flush()V
 
     invoke-interface/range {p4 .. p4}, Lcom/xiaomi/mediacodec/MoviePlayer$FrameCallback;->loopReset()V
 
-    move/from16 v18, v15
+    move-wide v5, v9
 
-    move/from16 v19, v18
+    const/16 v17, 0x0
 
-    goto :goto_d
+    const/16 v18, 0x0
+
+    goto :goto_10
 
     :cond_19
+    move-wide v5, v9
+
+    goto :goto_10
+
+    :cond_1a
     new-instance v0, Ljava/lang/RuntimeException;
 
     const-string v1, "unexpected result from decoder.dequeueOutputBuffer: "
 
-    invoke-static {v6, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v7}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1408,14 +1420,18 @@
 
     throw v0
 
-    :cond_1a
-    :goto_d
-    const-wide/16 v13, 0x3e8
+    :cond_1b
+    :goto_10
+    const-wide/16 v12, 0x3e8
+
+    const/4 v14, 0x0
+
+    const-wide/16 v15, -0x1
 
     goto/16 :goto_0
 
-    :cond_1b
-    :goto_e
+    :cond_1c
+    :goto_11
     iput-boolean v0, v1, Lcom/xiaomi/mediacodec/MoviePlayer;->mEndOfDecoder:Z
 
     const-string v0, " end of decoder "

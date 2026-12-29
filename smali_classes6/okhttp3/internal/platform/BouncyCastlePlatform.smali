@@ -36,7 +36,7 @@
         "",
         "Lokhttp3/Protocol;",
         "protocols",
-        "Lkf/A;",
+        "Lnf/x;",
         "configureTlsExtensions",
         "(Ljavax/net/ssl/SSLSocket;Ljava/lang/String;Ljava/util/List;)V",
         "getSelectedProtocol",
@@ -154,7 +154,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sslSocket"
+    const-string v0, "sslSocket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -170,7 +170,7 @@
 .method public getSelectedProtocol(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
     .locals 1
 
-    const-string/jumbo v0, "sslSocket"
+    const-string v0, "sslSocket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -254,7 +254,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "toString(this)"
+    const-string v0, "toString(this)"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -278,7 +278,7 @@
 .method public trustManager(Ljavax/net/ssl/SSLSocketFactory;)Ljavax/net/ssl/X509TrustManager;
     .locals 0
 
-    const-string/jumbo p0, "sslSocketFactory"
+    const-string p0, "sslSocketFactory"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

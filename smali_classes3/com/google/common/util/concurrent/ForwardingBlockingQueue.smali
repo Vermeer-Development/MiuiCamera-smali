@@ -10,10 +10,10 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
-.annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
 .end annotation
 
-.annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+.annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
 .end annotation
 
 .annotation system Ldalvik/annotation/Signature;
@@ -85,6 +85,9 @@
 
 .method public drainTo(Ljava/util/Collection;)I
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -107,6 +110,9 @@
 
 .method public drainTo(Ljava/util/Collection;I)I
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -129,6 +135,9 @@
 
 .method public offer(Ljava/lang/Object;JLjava/util/concurrent/TimeUnit;)Z
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TE;J",
@@ -156,6 +165,9 @@
 
 .method public poll(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
@@ -168,9 +180,6 @@
         value = {
             Ljava/lang/InterruptedException;
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-virtual {p0}, Lcom/google/common/util/concurrent/ForwardingBlockingQueue;->delegate()Ljava/util/concurrent/BlockingQueue;
@@ -223,6 +232,9 @@
 
 .method public take()Ljava/lang/Object;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()TE;"

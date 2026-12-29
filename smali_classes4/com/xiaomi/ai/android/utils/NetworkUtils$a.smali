@@ -15,13 +15,13 @@
 
 
 # instance fields
-.field public final a:Lj9/d;
+.field public final a:Ll9/c;
 
 .field public volatile b:Z
 
 
 # direct methods
-.method public constructor <init>(Lj9/d;)V
+.method public constructor <init>(Ll9/c;)V
     .locals 1
 
     invoke-direct {p0}, Landroid/content/BroadcastReceiver;-><init>()V
@@ -30,7 +30,7 @@
 
     iput-boolean v0, p0, Lcom/xiaomi/ai/android/utils/NetworkUtils$a;->b:Z
 
-    iput-object p1, p0, Lcom/xiaomi/ai/android/utils/NetworkUtils$a;->a:Lj9/d;
+    iput-object p1, p0, Lcom/xiaomi/ai/android/utils/NetworkUtils$a;->a:Ll9/c;
 
     return-void
 .end method
@@ -77,9 +77,9 @@
 
     const-string v0, "NetworkUtils"
 
-    invoke-static {v0, p2}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p2}, Lv9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
 
-    sget-object p2, Lr9/b;->a:Ljava/util/concurrent/ThreadPoolExecutor;
+    sget-object p2, Ls9/b;->a:Ljava/util/concurrent/ThreadPoolExecutor;
 
     new-instance v0, Lcom/xiaomi/ai/android/utils/NetworkUtils$a$a;
 

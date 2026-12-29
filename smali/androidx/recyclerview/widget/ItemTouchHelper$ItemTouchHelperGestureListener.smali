@@ -62,7 +62,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Landroidx/recyclerview/widget/ItemTouchHelper$ItemTouchHelperGestureListener;->this$0:Landroidx/recyclerview/widget/ItemTouchHelper;
@@ -95,7 +95,7 @@
 
     if-nez v1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     const/4 v1, 0x0
@@ -149,5 +149,6 @@
     invoke-virtual {p0, v0, p1}, Landroidx/recyclerview/widget/ItemTouchHelper;->select(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
 
     :cond_2
+    :goto_0
     return-void
 .end method

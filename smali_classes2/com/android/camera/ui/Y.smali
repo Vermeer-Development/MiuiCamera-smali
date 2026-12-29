@@ -48,7 +48,7 @@
 
     mul-float/2addr p1, v1
 
-    iput p1, p0, Lcom/android/camera/ui/MotionDetectionView;->g0:F
+    iput p1, p0, Lcom/android/camera/ui/MotionDetectionView;->f0:F
 
     iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->i:Landroid/graphics/Paint;
 
@@ -58,7 +58,7 @@
 
     iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->h:Landroid/graphics/Paint;
 
-    iget v0, p0, Lcom/android/camera/ui/MotionDetectionView;->g0:F
+    iget v0, p0, Lcom/android/camera/ui/MotionDetectionView;->f0:F
 
     float-to-int v0, v0
 

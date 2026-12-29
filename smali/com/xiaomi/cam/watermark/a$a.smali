@@ -31,18 +31,18 @@
     .end annotation
 .end field
 
-.field public final b:LFf/d;
+.field public final b:LIf/d;
 
-.field public final c:LFf/d;
+.field public final c:LIf/d;
 
-.field public final d:LFf/d;
+.field public final d:LIf/d;
 
 .field public final e:I
 
-.field public final f:Lkf/j;
+.field public final f:Lnf/h;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lkf/j<",
+            "Lnf/h<",
             "Ljava/lang/Integer;",
             "Ljava/lang/Integer;",
             ">;"
@@ -63,7 +63,7 @@
         }
     .end annotation
 
-    const-string v0, "pixels"
+    const-string/jumbo v0, "pixels"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -157,7 +157,7 @@
 
     move-result-object p1
 
-    new-instance v2, LFf/d;
+    new-instance v2, LIf/d;
 
     aget v3, p1, v1
 
@@ -165,11 +165,11 @@
 
     aget v5, p1, v4
 
-    invoke-direct {v2, v3, v5, v4}, LFf/b;-><init>(III)V
+    invoke-direct {v2, v3, v5, v4}, LIf/b;-><init>(III)V
 
-    iput-object v2, p0, Lcom/xiaomi/cam/watermark/a$a;->b:LFf/d;
+    iput-object v2, p0, Lcom/xiaomi/cam/watermark/a$a;->b:LIf/d;
 
-    new-instance v5, LFf/d;
+    new-instance v5, LIf/d;
 
     const/4 v6, 0x2
 
@@ -179,11 +179,11 @@
 
     aget v7, p1, v7
 
-    invoke-direct {v5, v6, v7, v4}, LFf/b;-><init>(III)V
+    invoke-direct {v5, v6, v7, v4}, LIf/b;-><init>(III)V
 
-    iput-object v5, p0, Lcom/xiaomi/cam/watermark/a$a;->c:LFf/d;
+    iput-object v5, p0, Lcom/xiaomi/cam/watermark/a$a;->c:LIf/d;
 
-    new-instance v7, LFf/d;
+    new-instance v7, LIf/d;
 
     const/4 v8, 0x4
 
@@ -193,21 +193,21 @@
 
     aget p1, p1, v9
 
-    invoke-direct {v7, v8, p1, v4}, LFf/b;-><init>(III)V
+    invoke-direct {v7, v8, p1, v4}, LIf/b;-><init>(III)V
 
-    iput-object v7, p0, Lcom/xiaomi/cam/watermark/a$a;->d:LFf/d;
+    iput-object v7, p0, Lcom/xiaomi/cam/watermark/a$a;->d:LIf/d;
 
-    iget p1, v2, LFf/b;->b:I
+    iget p1, v2, LIf/b;->b:I
 
     sub-int/2addr p1, v3
 
-    iget v2, v5, LFf/b;->b:I
+    iget v2, v5, LIf/b;->b:I
 
     sub-int/2addr v2, v6
 
     mul-int/2addr v2, p1
 
-    iget p1, v7, LFf/b;->b:I
+    iget p1, v7, LIf/b;->b:I
 
     sub-int/2addr p1, v8
 
@@ -227,9 +227,9 @@
 
     if-eqz v2, :cond_7
 
-    new-instance p1, Lkf/j;
+    new-instance p1, Lnf/h;
 
-    invoke-direct {p1, v3, v3}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p1, v3, v3}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     goto :goto_2
 
@@ -312,14 +312,14 @@
 
     move-result-object p1
 
-    new-instance v1, Lkf/j;
+    new-instance v1, Lnf/h;
 
-    invoke-direct {v1, v0, p1}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v0, p1}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     move-object p1, v1
 
     :goto_2
-    iput-object p1, p0, Lcom/xiaomi/cam/watermark/a$a;->f:Lkf/j;
+    iput-object p1, p0, Lcom/xiaomi/cam/watermark/a$a;->f:Lnf/h;
 
     return-void
 .end method

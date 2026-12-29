@@ -237,22 +237,22 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v3, Lgd/q;->d:Ljava/lang/String;
+    sget-object v3, Lid/q;->d:Ljava/lang/String;
 
     const-string v4, "fonts/FZMiaoWuJW.ttf"
 
-    invoke-static {v2, v3, v4}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, v4}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    sget-object v3, Lq6/a;->a:Ljava/util/HashMap;
+    sget-object v3, Ls6/a;->a:Ljava/util/HashMap;
 
-    const-class v3, Lq6/a;
+    const-class v3, Ls6/a;
 
     monitor-enter v3
 
     :try_start_0
-    sget-object v4, Lq6/a;->a:Ljava/util/HashMap;
+    sget-object v4, Ls6/a;->a:Ljava/util/HashMap;
 
     invoke-virtual {v4, v2}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
 
@@ -372,15 +372,15 @@
 
     iget-object v2, p0, Lcom/xiaomi/mimoji/gif/GifEditLayout;->e:Lcom/xiaomi/mimoji/gif/LimitInputEditText;
 
-    new-instance v7, Ltd/c;
+    new-instance v7, Lvd/c;
 
     invoke-direct {v7}, Ljava/lang/Object;-><init>()V
 
     invoke-virtual {v2, v7}, Landroid/widget/TextView;->setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V
 
-    new-instance v2, Ltd/d;
+    new-instance v2, Lvd/d;
 
-    invoke-direct {v2}, Ltd/d;-><init>()V
+    invoke-direct {v2}, Lvd/d;-><init>()V
 
     iget-object v7, p0, Lcom/xiaomi/mimoji/gif/GifEditLayout;->e:Lcom/xiaomi/mimoji/gif/LimitInputEditText;
 
@@ -536,12 +536,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -604,7 +603,7 @@
 
     const/4 v0, 0x0
 
-    if-nez p2, :cond_4
+    if-nez p2, :cond_3
 
     invoke-virtual {p1}, Landroid/view/View;->getId()I
 
@@ -612,7 +611,7 @@
 
     const p2, 0x7f0b029f
 
-    if-ne p1, p2, :cond_4
+    if-ne p1, p2, :cond_3
 
     iget-boolean p1, p0, Lcom/xiaomi/mimoji/gif/GifEditLayout;->l:Z
 
@@ -622,7 +621,7 @@
 
     iget-object p1, p0, Lcom/xiaomi/mimoji/gif/GifEditLayout;->b:Landroid/widget/FrameLayout;
 
-    const p2, 0x7f080d4a
+    const p2, 0x7f080d4e
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -644,7 +643,7 @@
     :goto_0
     invoke-virtual {p1, v0}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_1
+    return v1
 
     :cond_2
     invoke-virtual {p0}, Lcom/xiaomi/mimoji/gif/GifEditLayout;->c()Z
@@ -678,12 +677,6 @@
     invoke-virtual {p0, p1}, Landroid/widget/EditText;->setSelection(I)V
 
     :cond_3
-    move v1, v0
-
-    :goto_1
-    return v1
-
-    :cond_4
     return v0
 .end method
 

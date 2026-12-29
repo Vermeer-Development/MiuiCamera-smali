@@ -140,7 +140,7 @@
 
     const-string p0, "__"
 
-    invoke-static {v0, p0, v1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -980,47 +980,42 @@
 
     invoke-direct {v0, p0, p2}, Landroidx/constraintlayout/core/state/HelperReference;-><init>(Landroidx/constraintlayout/core/state/State;Landroidx/constraintlayout/core/state/State$Helper;)V
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
-    new-instance p2, Landroidx/constraintlayout/core/state/helpers/BarrierReference;
+    new-instance v0, Landroidx/constraintlayout/core/state/helpers/BarrierReference;
 
-    invoke-direct {p2, p0}, Landroidx/constraintlayout/core/state/helpers/BarrierReference;-><init>(Landroidx/constraintlayout/core/state/State;)V
+    invoke-direct {v0, p0}, Landroidx/constraintlayout/core/state/helpers/BarrierReference;-><init>(Landroidx/constraintlayout/core/state/State;)V
 
-    :goto_0
-    move-object v0, p2
-
-    goto :goto_1
+    goto :goto_0
 
     :cond_2
-    new-instance p2, Landroidx/constraintlayout/core/state/helpers/AlignVerticallyReference;
+    new-instance v0, Landroidx/constraintlayout/core/state/helpers/AlignVerticallyReference;
 
-    invoke-direct {p2, p0}, Landroidx/constraintlayout/core/state/helpers/AlignVerticallyReference;-><init>(Landroidx/constraintlayout/core/state/State;)V
+    invoke-direct {v0, p0}, Landroidx/constraintlayout/core/state/helpers/AlignVerticallyReference;-><init>(Landroidx/constraintlayout/core/state/State;)V
 
     goto :goto_0
 
     :cond_3
-    new-instance p2, Landroidx/constraintlayout/core/state/helpers/AlignHorizontallyReference;
+    new-instance v0, Landroidx/constraintlayout/core/state/helpers/AlignHorizontallyReference;
 
-    invoke-direct {p2, p0}, Landroidx/constraintlayout/core/state/helpers/AlignHorizontallyReference;-><init>(Landroidx/constraintlayout/core/state/State;)V
+    invoke-direct {v0, p0}, Landroidx/constraintlayout/core/state/helpers/AlignHorizontallyReference;-><init>(Landroidx/constraintlayout/core/state/State;)V
 
     goto :goto_0
 
     :cond_4
-    new-instance p2, Landroidx/constraintlayout/core/state/helpers/VerticalChainReference;
+    new-instance v0, Landroidx/constraintlayout/core/state/helpers/VerticalChainReference;
 
-    invoke-direct {p2, p0}, Landroidx/constraintlayout/core/state/helpers/VerticalChainReference;-><init>(Landroidx/constraintlayout/core/state/State;)V
+    invoke-direct {v0, p0}, Landroidx/constraintlayout/core/state/helpers/VerticalChainReference;-><init>(Landroidx/constraintlayout/core/state/State;)V
 
     goto :goto_0
 
     :cond_5
-    new-instance p2, Landroidx/constraintlayout/core/state/helpers/HorizontalChainReference;
+    new-instance v0, Landroidx/constraintlayout/core/state/helpers/HorizontalChainReference;
 
-    invoke-direct {p2, p0}, Landroidx/constraintlayout/core/state/helpers/HorizontalChainReference;-><init>(Landroidx/constraintlayout/core/state/State;)V
+    invoke-direct {v0, p0}, Landroidx/constraintlayout/core/state/helpers/HorizontalChainReference;-><init>(Landroidx/constraintlayout/core/state/State;)V
 
-    goto :goto_0
-
-    :goto_1
+    :goto_0
     invoke-virtual {v0, p1}, Landroidx/constraintlayout/core/state/ConstraintReference;->setKey(Ljava/lang/Object;)V
 
     iget-object p0, p0, Landroidx/constraintlayout/core/state/State;->mHelperReferences:Ljava/util/HashMap;

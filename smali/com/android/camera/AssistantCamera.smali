@@ -38,7 +38,7 @@
 
     const-string v2, "AssistantCamera"
 
-    const-string v3, "onCreate E"
+    const-string/jumbo v3, "onCreate E"
 
     invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -59,7 +59,7 @@
     invoke-virtual {p1, v1}, Landroid/content/Intent;->removeExtra(Ljava/lang/String;)V
 
     :cond_0
-    const-string v3, "onCreate isVoiceRoot E"
+    const-string/jumbo v3, "onCreate isVoiceRoot E"
 
     new-array v4, v0, [Ljava/lang/Object;
 
@@ -69,7 +69,7 @@
 
     move-result v3
 
-    const-string v4, "onCreate isVoiceRoot X"
+    const-string/jumbo v4, "onCreate isVoiceRoot X"
 
     new-array v5, v0, [Ljava/lang/Object;
 
@@ -90,11 +90,11 @@
 
     invoke-virtual {p1, v3, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
 
-    sget-object p1, LA/g3$a;->a:LA/g3;
+    sget-object p1, LC/J2$a;->a:LC/J2;
 
-    iput v1, p1, LA/g3;->a:I
+    iput v1, p1, LC/J2;->a:I
 
-    const-string p1, "onCreate startCamera E"
+    const-string/jumbo p1, "onCreate startCamera E"
 
     new-array v1, v0, [Ljava/lang/Object;
 
@@ -112,7 +112,7 @@
 
     invoke-virtual {p0, v0, v0}, Landroid/app/Activity;->overridePendingTransition(II)V
 
-    const-string p1, "onCreate startCamera X"
+    const-string/jumbo p1, "onCreate startCamera X"
 
     new-array v1, v0, [Ljava/lang/Object;
 
@@ -120,7 +120,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/AssistantCamera;->finish()V
 
-    const-string p0, "onCreate X"
+    const-string/jumbo p0, "onCreate X"
 
     new-array p1, v0, [Ljava/lang/Object;
 

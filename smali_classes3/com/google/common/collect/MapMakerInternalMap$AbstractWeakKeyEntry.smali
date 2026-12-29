@@ -36,30 +36,15 @@
 # instance fields
 .field final hash:I
 
-.field final next:Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "TE;"
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
-.end field
-
 
 # direct methods
-.method public constructor <init>(Ljava/lang/ref/ReferenceQueue;Ljava/lang/Object;ILcom/google/common/collect/MapMakerInternalMap$InternalEntry;)V
+.method public constructor <init>(Ljava/lang/ref/ReferenceQueue;Ljava/lang/Object;I)V
     .locals 0
-    .param p4    # Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/ref/ReferenceQueue<",
-            "TK;>;TK;ITE;)V"
+            "TK;>;TK;I)V"
         }
     .end annotation
 
@@ -67,14 +52,12 @@
 
     iput p3, p0, Lcom/google/common/collect/MapMakerInternalMap$AbstractWeakKeyEntry;->hash:I
 
-    iput-object p4, p0, Lcom/google/common/collect/MapMakerInternalMap$AbstractWeakKeyEntry;->next:Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
-
     return-void
 .end method
 
 
 # virtual methods
-.method public getHash()I
+.method public final getHash()I
     .locals 0
 
     iget p0, p0, Lcom/google/common/collect/MapMakerInternalMap$AbstractWeakKeyEntry;->hash:I
@@ -82,7 +65,7 @@
     return p0
 .end method
 
-.method public getKey()Ljava/lang/Object;
+.method public final getKey()Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -105,7 +88,7 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/google/common/collect/MapMakerInternalMap$AbstractWeakKeyEntry;->next:Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
+    const/4 p0, 0x0
 
     return-object p0
 .end method

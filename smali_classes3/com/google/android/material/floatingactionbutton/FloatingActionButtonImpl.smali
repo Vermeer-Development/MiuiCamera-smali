@@ -540,7 +540,7 @@
 
     move-result-object p2
 
-    const-string/jumbo v1, "scale"
+    const-string v1, "scale"
 
     invoke-virtual {p1, v1}, Lcom/google/android/material/animation/MotionSpec;->getTiming(Ljava/lang/String;)Lcom/google/android/material/animation/MotionTiming;
 
@@ -622,17 +622,15 @@
 .end method
 
 .method private createDefaultAnimator(FFFII)Landroid/animation/AnimatorSet;
-    .locals 15
+    .locals 13
 
-    move-object v10, p0
+    new-instance v10, Landroid/animation/AnimatorSet;
 
-    new-instance v11, Landroid/animation/AnimatorSet;
+    invoke-direct {v10}, Landroid/animation/AnimatorSet;-><init>()V
 
-    invoke-direct {v11}, Landroid/animation/AnimatorSet;-><init>()V
+    new-instance v11, Ljava/util/ArrayList;
 
-    new-instance v12, Ljava/util/ArrayList;
-
-    invoke-direct {v12}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v11}, Ljava/util/ArrayList;-><init>()V
 
     const/4 v0, 0x2
 
@@ -642,87 +640,85 @@
 
     invoke-static {v0}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
-    move-result-object v13
+    move-result-object v12
 
-    iget-object v0, v10, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+    iget-object v0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
 
     invoke-virtual {v0}, Landroid/view/View;->getAlpha()F
 
     move-result v2
 
-    iget-object v0, v10, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+    iget-object v0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
 
     invoke-virtual {v0}, Landroid/view/View;->getScaleX()F
 
     move-result v4
 
-    iget-object v0, v10, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+    iget-object v0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
 
     invoke-virtual {v0}, Landroid/view/View;->getScaleY()F
 
     move-result v6
 
-    iget v7, v10, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->imageMatrixScale:F
+    iget v7, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->imageMatrixScale:F
 
     new-instance v9, Landroid/graphics/Matrix;
 
-    iget-object v0, v10, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->tmpMatrix:Landroid/graphics/Matrix;
+    iget-object v0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->tmpMatrix:Landroid/graphics/Matrix;
 
     invoke-direct {v9, v0}, Landroid/graphics/Matrix;-><init>(Landroid/graphics/Matrix;)V
 
-    new-instance v14, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl$4;
-
-    move-object v0, v14
+    new-instance v0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl$4;
 
     move-object v1, p0
 
-    move/from16 v3, p1
+    move v3, p1
 
-    move/from16 v5, p2
+    move v5, p2
 
     move/from16 v8, p3
 
     invoke-direct/range {v0 .. v9}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl$4;-><init>(Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;FFFFFFFLandroid/graphics/Matrix;)V
 
-    invoke-virtual {v13, v14}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {v12, v0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    invoke-virtual {v12, v13}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v11, v12}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v11, v12}, Lcom/google/android/material/animation/AnimatorSetCompat;->playTogether(Landroid/animation/AnimatorSet;Ljava/util/List;)V
+    invoke-static {v10, v11}, Lcom/google/android/material/animation/AnimatorSetCompat;->playTogether(Landroid/animation/AnimatorSet;Ljava/util/List;)V
 
-    iget-object v0, v10, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+    iget-object v0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
 
     invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    iget-object v1, v10, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+    iget-object v2, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
 
-    invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v2}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v1
+    move-result-object v2
 
-    sget v2, Lcom/google/android/material/R$integer;->material_motion_duration_long_1:I
+    sget v3, Lcom/google/android/material/R$integer;->material_motion_duration_long_1:I
 
-    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getInteger(I)I
+    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getInteger(I)I
 
-    move-result v1
+    move-result v2
 
-    move/from16 v2, p4
+    move/from16 v3, p4
 
-    invoke-static {v0, v2, v1}, Lcom/google/android/material/motion/MotionUtils;->resolveThemeDuration(Landroid/content/Context;II)I
+    invoke-static {v0, v3, v2}, Lcom/google/android/material/motion/MotionUtils;->resolveThemeDuration(Landroid/content/Context;II)I
 
     move-result v0
 
-    int-to-long v0, v0
+    int-to-long v2, v0
 
-    invoke-virtual {v11, v0, v1}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
+    invoke-virtual {v10, v2, v3}, Landroid/animation/AnimatorSet;->setDuration(J)Landroid/animation/AnimatorSet;
 
-    iget-object v0, v10, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+    iget-object v0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
 
     invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -736,9 +732,9 @@
 
     move-result-object v0
 
-    invoke-virtual {v11, v0}, Landroid/animation/AnimatorSet;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-virtual {v10, v0}, Landroid/animation/AnimatorSet;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    return-object v11
+    return-object v10
 
     :array_0
     .array-data 4
@@ -833,12 +829,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1100,7 +1095,9 @@
 
     invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_0
     return v1
@@ -1119,7 +1116,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->currentAnimator:Landroid/animation/Animator;
@@ -1145,6 +1142,8 @@
 
     move-result-object v0
 
+    move-object v1, p0
+
     goto :goto_0
 
     :cond_2
@@ -1165,13 +1164,13 @@
     move-result-object v0
 
     :goto_0
-    new-instance v1, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl$1;
+    new-instance p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl$1;
 
-    invoke-direct {v1, p0, p2, p1}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl$1;-><init>(Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;ZLcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl$InternalVisibilityChangedListener;)V
+    invoke-direct {p0, v1, p2, p1}, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl$1;-><init>(Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;ZLcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl$InternalVisibilityChangedListener;)V
 
-    invoke-virtual {v0, v1}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {v0, p0}, Landroid/animation/AnimatorSet;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->hideListeners:Ljava/util/ArrayList;
+    iget-object p0, v1, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->hideListeners:Ljava/util/ArrayList;
 
     if-eqz p0, :cond_3
 
@@ -1199,10 +1198,12 @@
     :cond_3
     invoke-virtual {v0}, Landroid/animation/AnimatorSet;->start()V
 
-    goto :goto_3
+    return-void
 
     :cond_4
-    iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
+    move-object v1, p0
+
+    iget-object p0, v1, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;
 
     if-eqz p2, :cond_5
 
@@ -1329,7 +1330,7 @@
 
     if-ne p0, v2, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -1341,7 +1342,7 @@
 
     if-eq p0, v0, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1
@@ -1368,7 +1369,7 @@
 
     if-ne p0, v0, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -1378,7 +1379,7 @@
 
     if-eq p0, v2, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1
@@ -1498,7 +1499,7 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v0, Landroid/graphics/drawable/InsetDrawable;
+    new-instance v1, Landroid/graphics/drawable/InsetDrawable;
 
     iget-object v2, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->contentBackground:Landroid/graphics/drawable/Drawable;
 
@@ -1510,15 +1511,13 @@
 
     iget v6, p1, Landroid/graphics/Rect;->bottom:I
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v6}, Landroid/graphics/drawable/InsetDrawable;-><init>(Landroid/graphics/drawable/Drawable;IIII)V
 
     iget-object p0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->shadowViewDelegate:Lcom/google/android/material/shadow/ShadowViewDelegate;
 
-    invoke-interface {p0, v0}, Lcom/google/android/material/shadow/ShadowViewDelegate;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-interface {p0, v1}, Lcom/google/android/material/shadow/ShadowViewDelegate;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->shadowViewDelegate:Lcom/google/android/material/shadow/ShadowViewDelegate;
@@ -1527,7 +1526,6 @@
 
     invoke-interface {p1, p0}, Lcom/google/android/material/shadow/ShadowViewDelegate;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1956,13 +1954,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1979,7 +1976,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_5
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->currentAnimator:Landroid/animation/Animator;
@@ -2125,7 +2122,7 @@
     :cond_8
     invoke-virtual {v0}, Landroid/animation/AnimatorSet;->start()V
 
-    goto :goto_5
+    return-void
 
     :cond_9
     iget-object v0, p0, Lcom/google/android/material/floatingactionbutton/FloatingActionButtonImpl;->view:Lcom/google/android/material/floatingactionbutton/FloatingActionButton;

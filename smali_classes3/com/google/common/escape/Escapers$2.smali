@@ -33,8 +33,6 @@
 # virtual methods
 .method public escape(I)[C
     .locals 7
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     const/high16 v0, 0x10000
 
@@ -133,12 +131,12 @@
     aput-char p1, v4, v1
 
     :cond_5
-    if-eqz p0, :cond_6
+    if-eqz p0, :cond_7
 
     :goto_3
     array-length p1, p0
 
-    if-ge v1, p1, :cond_7
+    if-ge v1, p1, :cond_6
 
     add-int p1, v3, v1
 
@@ -151,10 +149,12 @@
     goto :goto_3
 
     :cond_6
+    return-object v4
+
+    :cond_7
     aget-char p0, v0, v2
 
     aput-char p0, v4, v3
 
-    :cond_7
     return-object v4
 .end method

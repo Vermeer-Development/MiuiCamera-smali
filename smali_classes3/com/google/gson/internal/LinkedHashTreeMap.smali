@@ -392,13 +392,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -628,12 +627,12 @@
 
     iput-object p2, v0, Lcom/google/gson/internal/LinkedHashTreeMap$Node;->left:Lcom/google/gson/internal/LinkedHashTreeMap$Node;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iput-object p2, v0, Lcom/google/gson/internal/LinkedHashTreeMap$Node;->right:Lcom/google/gson/internal/LinkedHashTreeMap$Node;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget p1, p1, Lcom/google/gson/internal/LinkedHashTreeMap$Node;->hash:I
@@ -648,7 +647,6 @@
 
     aput-object p2, p0, p1
 
-    :goto_0
     return-void
 .end method
 
@@ -900,12 +898,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -924,7 +921,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/google/gson/internal/LinkedHashTreeMap$EntrySet;
@@ -933,12 +930,11 @@
 
     iput-object v0, p0, Lcom/google/gson/internal/LinkedHashTreeMap;->entrySet:Lcom/google/gson/internal/LinkedHashTreeMap$EntrySet;
 
-    :goto_0
     return-object v0
 .end method
 
 .method public find(Ljava/lang/Object;Z)Lcom/google/gson/internal/LinkedHashTreeMap$Node;
-    .locals 12
+    .locals 11
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;Z)",
@@ -1023,9 +1019,7 @@
     if-nez v8, :cond_4
 
     :goto_3
-    move-object v10, v3
-
-    move v11, v7
+    move v10, v7
 
     goto :goto_4
 
@@ -1047,19 +1041,22 @@
     :cond_6
     iget-object v7, p0, Lcom/google/gson/internal/LinkedHashTreeMap;->header:Lcom/google/gson/internal/LinkedHashTreeMap$Node;
 
-    if-nez v10, :cond_9
+    if-nez v3, :cond_9
 
     sget-object p2, Lcom/google/gson/internal/LinkedHashTreeMap;->NATURAL_ORDER:Ljava/util/Comparator;
 
-    if-ne v0, p2, :cond_8
+    if-ne v0, p2, :cond_7
 
     instance-of p2, p1, Ljava/lang/Comparable;
 
-    if-eqz p2, :cond_7
+    if-eqz p2, :cond_8
+
+    :cond_7
+    move-object v4, v3
 
     goto :goto_5
 
-    :cond_7
+    :cond_8
     new-instance p0, Ljava/lang/ClassCastException;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -1080,59 +1077,52 @@
 
     throw p0
 
-    :cond_8
     :goto_5
-    new-instance p2, Lcom/google/gson/internal/LinkedHashTreeMap$Node;
+    new-instance v3, Lcom/google/gson/internal/LinkedHashTreeMap$Node;
 
     iget-object v8, v7, Lcom/google/gson/internal/LinkedHashTreeMap$Node;->prev:Lcom/google/gson/internal/LinkedHashTreeMap$Node;
-
-    move-object v3, p2
-
-    move-object v4, v10
 
     move-object v5, p1
 
     invoke-direct/range {v3 .. v8}, Lcom/google/gson/internal/LinkedHashTreeMap$Node;-><init>(Lcom/google/gson/internal/LinkedHashTreeMap$Node;Ljava/lang/Object;ILcom/google/gson/internal/LinkedHashTreeMap$Node;Lcom/google/gson/internal/LinkedHashTreeMap$Node;)V
 
-    aput-object p2, v1, v2
+    aput-object v3, v1, v2
 
     goto :goto_7
 
     :cond_9
-    new-instance p2, Lcom/google/gson/internal/LinkedHashTreeMap$Node;
+    move-object v5, p1
+
+    move-object v4, v3
+
+    new-instance v3, Lcom/google/gson/internal/LinkedHashTreeMap$Node;
 
     iget-object v8, v7, Lcom/google/gson/internal/LinkedHashTreeMap$Node;->prev:Lcom/google/gson/internal/LinkedHashTreeMap$Node;
 
-    move-object v3, p2
-
-    move-object v4, v10
-
-    move-object v5, p1
-
     invoke-direct/range {v3 .. v8}, Lcom/google/gson/internal/LinkedHashTreeMap$Node;-><init>(Lcom/google/gson/internal/LinkedHashTreeMap$Node;Ljava/lang/Object;ILcom/google/gson/internal/LinkedHashTreeMap$Node;Lcom/google/gson/internal/LinkedHashTreeMap$Node;)V
 
-    if-gez v11, :cond_a
+    if-gez v10, :cond_a
 
-    iput-object p2, v10, Lcom/google/gson/internal/LinkedHashTreeMap$Node;->left:Lcom/google/gson/internal/LinkedHashTreeMap$Node;
+    iput-object v3, v4, Lcom/google/gson/internal/LinkedHashTreeMap$Node;->left:Lcom/google/gson/internal/LinkedHashTreeMap$Node;
 
     goto :goto_6
 
     :cond_a
-    iput-object p2, v10, Lcom/google/gson/internal/LinkedHashTreeMap$Node;->right:Lcom/google/gson/internal/LinkedHashTreeMap$Node;
+    iput-object v3, v4, Lcom/google/gson/internal/LinkedHashTreeMap$Node;->right:Lcom/google/gson/internal/LinkedHashTreeMap$Node;
 
     :goto_6
-    invoke-direct {p0, v10, v9}, Lcom/google/gson/internal/LinkedHashTreeMap;->rebalance(Lcom/google/gson/internal/LinkedHashTreeMap$Node;Z)V
+    invoke-direct {p0, v4, v9}, Lcom/google/gson/internal/LinkedHashTreeMap;->rebalance(Lcom/google/gson/internal/LinkedHashTreeMap$Node;Z)V
 
     :goto_7
     iget p1, p0, Lcom/google/gson/internal/LinkedHashTreeMap;->size:I
 
-    add-int/lit8 v0, p1, 0x1
+    add-int/lit8 p2, p1, 0x1
 
-    iput v0, p0, Lcom/google/gson/internal/LinkedHashTreeMap;->size:I
+    iput p2, p0, Lcom/google/gson/internal/LinkedHashTreeMap;->size:I
 
-    iget v0, p0, Lcom/google/gson/internal/LinkedHashTreeMap;->threshold:I
+    iget p2, p0, Lcom/google/gson/internal/LinkedHashTreeMap;->threshold:I
 
-    if-le p1, v0, :cond_b
+    if-le p1, p2, :cond_b
 
     invoke-direct {p0}, Lcom/google/gson/internal/LinkedHashTreeMap;->doubleCapacity()V
 
@@ -1143,7 +1133,7 @@
 
     iput p1, p0, Lcom/google/gson/internal/LinkedHashTreeMap;->modCount:I
 
-    return-object p2
+    return-object v3
 .end method
 
 .method public findByEntry(Ljava/util/Map$Entry;)Lcom/google/gson/internal/LinkedHashTreeMap$Node;
@@ -1180,13 +1170,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public findByObject(Ljava/lang/Object;)Lcom/google/gson/internal/LinkedHashTreeMap$Node;
@@ -1210,11 +1199,11 @@
     :try_start_0
     invoke-virtual {p0, p1, v1}, Lcom/google/gson/internal/LinkedHashTreeMap;->find(Ljava/lang/Object;Z)Lcom/google/gson/internal/LinkedHashTreeMap$Node;
 
-    move-result-object v0
+    move-result-object p0
     :try_end_0
     .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
 
-    nop
+    return-object p0
 
     :catch_0
     :cond_0
@@ -1239,12 +1228,11 @@
 
     iget-object p0, p0, Lcom/google/gson/internal/LinkedHashTreeMap$Node;->value:Ljava/lang/Object;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1262,7 +1250,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/google/gson/internal/LinkedHashTreeMap$KeySet;
@@ -1271,7 +1259,6 @@
 
     iput-object v0, p0, Lcom/google/gson/internal/LinkedHashTreeMap;->keySet:Lcom/google/gson/internal/LinkedHashTreeMap$KeySet;
 
-    :goto_0
     return-object v0
 .end method
 
@@ -1325,12 +1312,11 @@
 
     iget-object p0, p0, Lcom/google/gson/internal/LinkedHashTreeMap$Node;->value:Ljava/lang/Object;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 

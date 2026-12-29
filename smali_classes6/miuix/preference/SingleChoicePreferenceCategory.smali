@@ -36,7 +36,7 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 3
 
-    sget v0, LJi/t;->choiceCategoryPreferenceStyle:I
+    sget v0, LNi/t;->choiceCategoryPreferenceStyle:I
 
     const/4 v1, 0x0
 
@@ -54,13 +54,13 @@
 
     iput-object p1, p0, Lmiuix/preference/SingleChoicePreferenceCategory;->f:Landroid/content/Context;
 
-    sget-object v2, LJi/B;->ChoicePreferenceCategory:[I
+    sget-object v2, LNi/B;->ChoicePreferenceCategory:[I
 
     invoke-virtual {p1, p2, v2, v0, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, LJi/B;->ChoicePreferenceCategory_android_entries:I
+    sget p2, LNi/B;->ChoicePreferenceCategory_android_entries:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getTextArray(I)[Ljava/lang/CharSequence;
 
@@ -68,7 +68,7 @@
 
     iput-object p2, p0, Lmiuix/preference/SingleChoicePreferenceCategory;->a:[Ljava/lang/CharSequence;
 
-    sget p2, LJi/B;->ChoicePreferenceCategory_android_entryValues:I
+    sget p2, LNi/B;->ChoicePreferenceCategory_android_entryValues:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getTextArray(I)[Ljava/lang/CharSequence;
 
@@ -76,7 +76,7 @@
 
     iput-object p2, p0, Lmiuix/preference/SingleChoicePreferenceCategory;->b:[Ljava/lang/CharSequence;
 
-    sget p2, LJi/B;->ChoicePreferenceCategory_summaries:I
+    sget p2, LNi/B;->ChoicePreferenceCategory_summaries:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getTextArray(I)[Ljava/lang/CharSequence;
 
@@ -84,7 +84,7 @@
 
     iput-object p2, p0, Lmiuix/preference/SingleChoicePreferenceCategory;->c:[Ljava/lang/CharSequence;
 
-    sget p2, LJi/B;->ChoicePreferenceCategory_cardGroupEnabled:I
+    sget p2, LNi/B;->ChoicePreferenceCategory_cardGroupEnabled:I
 
     const/4 v0, 0x1
 
@@ -99,7 +99,7 @@
     return-void
 .end method
 
-.method public static h(Landroidx/preference/Preference;)Lmiuix/preference/SingleChoicePreferenceCategory$b;
+.method public static g(Landroidx/preference/Preference;)Lmiuix/preference/SingleChoicePreferenceCategory$b;
     .locals 1
 
     instance-of v0, p0, Lmiuix/preference/SingleChoicePreference;
@@ -137,7 +137,7 @@
         .end annotation
     .end param
 
-    invoke-static {p1}, Lmiuix/preference/SingleChoicePreferenceCategory;->h(Landroidx/preference/Preference;)Lmiuix/preference/SingleChoicePreferenceCategory$b;
+    invoke-static {p1}, Lmiuix/preference/SingleChoicePreferenceCategory;->g(Landroidx/preference/Preference;)Lmiuix/preference/SingleChoicePreferenceCategory$b;
 
     move-result-object v0
 
@@ -201,7 +201,7 @@
     return p1
 .end method
 
-.method public final i(Landroidx/preference/Preference;)V
+.method public final h(Landroidx/preference/Preference;)V
     .locals 1
 
     if-nez p1, :cond_1
@@ -222,7 +222,7 @@
     return-void
 
     :cond_1
-    invoke-static {p1}, Lmiuix/preference/SingleChoicePreferenceCategory;->h(Landroidx/preference/Preference;)Lmiuix/preference/SingleChoicePreferenceCategory$b;
+    invoke-static {p1}, Lmiuix/preference/SingleChoicePreferenceCategory;->g(Landroidx/preference/Preference;)Lmiuix/preference/SingleChoicePreferenceCategory$b;
 
     move-result-object p1
 
@@ -234,7 +234,7 @@
 
     if-eqz v0, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     const/4 v0, 0x1
@@ -260,6 +260,7 @@
     invoke-virtual {p0, p1}, Lmiuix/preference/SingleChoicePreferenceCategory;->setValue(Ljava/lang/String;)V
 
     :cond_3
+    :goto_0
     return-void
 .end method
 
@@ -291,7 +292,7 @@
 
     if-ne v2, v3, :cond_0
 
-    goto :goto_1
+    return-void
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
@@ -299,7 +300,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method
 

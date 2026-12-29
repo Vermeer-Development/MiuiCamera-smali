@@ -3,23 +3,15 @@
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:[I
+# instance fields
+.field public a:I
 
+.field public b:F
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.field public c:F
 
-    const v0, 0x75737373
+.field public d:I
 
-    const v1, -0x75d9d9da    # -7.999784E-33f
+.field public e:I
 
-    filled-new-array {v0, v1}, [I
-
-    move-result-object v0
-
-    sput-object v0, Lfj/a;->a:[I
-
-    return-void
-.end method
+.field public f:Lmiuix/springback/view/SpringBackLayout;

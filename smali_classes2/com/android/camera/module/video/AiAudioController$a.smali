@@ -53,7 +53,7 @@
 
     iget-object v0, p0, Lcom/android/camera/module/video/AiAudioController$a;->b:Lcom/android/camera/module/video/AiAudioController;
 
-    iget-object v1, v0, Lcom/android/camera/module/video/AiAudioController;->b:LD/a;
+    iget-object v1, v0, Lcom/android/camera/module/video/AiAudioController;->b:LF/a;
 
     if-eqz v1, :cond_3
 
@@ -61,7 +61,7 @@
 
     if-nez v2, :cond_3
 
-    iget-object v1, v1, LD/a;->a:Landroid/media/AudioParaManger;
+    iget-object v1, v1, LF/a;->a:Landroid/media/AudioParaManger;
 
     const-string v2, "AiAudioParameterManager"
 
@@ -78,7 +78,7 @@
     goto :goto_1
 
     :cond_0
-    sget-boolean v4, LD/a;->b:Z
+    sget-boolean v4, LF/a;->b:Z
 
     iget p0, p0, Lcom/android/camera/module/video/AiAudioController$a;->a:I
 
@@ -86,7 +86,7 @@
 
     const-string v4, "createAudioEffects: E. sessionId = "
 
-    invoke-static {p0, v4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -100,7 +100,7 @@
 
     const-string v1, "createAudioEffects: X. ret = "
 
-    invoke-static {v1, p0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v1, p0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v1
 
@@ -114,9 +114,9 @@
     goto :goto_1
 
     :cond_1
-    sget-object v4, LD/a;->c:LD/a$a;
+    sget-object v4, LF/a;->c:LF/a$a;
 
-    invoke-virtual {v4}, LC9/f;->d()Ljava/lang/Object;
+    invoke-virtual {v4}, LC5/a;->h()Ljava/lang/Object;
 
     move-result-object v4
 
@@ -141,7 +141,7 @@
     :cond_2
     const-string v4, "creatOzoEffect: E. sessionId = "
 
-    invoke-static {p0, v4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v4
 

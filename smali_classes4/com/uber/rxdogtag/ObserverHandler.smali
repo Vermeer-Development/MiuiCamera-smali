@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public handle(Lio/reactivex/Flowable;LHj/c;)LHj/c;
+.method public handle(Lio/reactivex/Flowable;LKj/c;)LKj/c;
     .locals 0
 
     .line 5

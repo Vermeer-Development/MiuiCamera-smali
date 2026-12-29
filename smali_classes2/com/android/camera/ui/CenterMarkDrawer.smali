@@ -75,7 +75,7 @@
 
 # virtual methods
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 19
+    .locals 22
 
     move-object/from16 v0, p0
 
@@ -150,11 +150,11 @@
 
     if-eqz v1, :cond_7
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v2
 
@@ -255,7 +255,7 @@
 
     div-float/2addr v3, v8
 
-    sub-float v10, v1, v3
+    sub-float v17, v1, v3
 
     int-to-float v2, v2
 
@@ -265,142 +265,142 @@
 
     div-float v5, v4, v8
 
-    sub-float v11, v2, v5
+    sub-float v18, v2, v5
 
-    add-float v12, v3, v1
+    add-float v19, v3, v1
 
     mul-float/2addr v4, v6
 
-    add-float v13, v4, v2
+    add-float v20, v4, v2
 
-    iget-object v14, v0, Lcom/android/camera/ui/CenterMarkDrawer;->d:Landroid/graphics/Paint;
+    iget-object v3, v0, Lcom/android/camera/ui/CenterMarkDrawer;->d:Landroid/graphics/Paint;
 
-    move-object/from16 v9, p1
+    move-object/from16 v16, p1
 
-    invoke-virtual/range {v9 .. v14}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v21, v3
+
+    invoke-virtual/range {v16 .. v21}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     sget v3, Lcom/android/camera/ui/CenterMarkDrawer;->g:F
 
     div-float/2addr v3, v8
 
-    sub-float v12, v1, v3
+    sub-float v17, v1, v3
 
-    add-float v14, v3, v1
+    add-float v19, v3, v1
 
     sget v1, Lcom/android/camera/ui/CenterMarkDrawer;->h:F
 
-    add-float v15, v2, v1
+    add-float v20, v2, v1
 
     iget-object v1, v0, Lcom/android/camera/ui/CenterMarkDrawer;->c:Landroid/graphics/Paint;
 
-    move-object/from16 v11, p1
+    move-object/from16 v21, v1
 
-    move v13, v2
+    move/from16 v18, v2
 
-    move-object/from16 v16, v1
-
-    invoke-virtual/range {v11 .. v16}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v16 .. v21}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     goto :goto_2
 
     :cond_6
     int-to-float v1, v1
 
-    mul-float v10, v1, v7
-
-    sget v1, Lcom/android/camera/ui/CenterMarkDrawer;->g:F
-
-    div-float/2addr v1, v8
-
-    sub-float v12, v10, v1
-
-    int-to-float v2, v2
-
-    mul-float/2addr v2, v7
-
-    sget v3, Lcom/android/camera/ui/CenterMarkDrawer;->h:F
-
-    div-float v4, v3, v8
-
-    sub-float v13, v2, v4
-
-    add-float v14, v1, v10
-
-    mul-float/2addr v3, v6
-
-    add-float v15, v3, v2
-
-    iget-object v1, v0, Lcom/android/camera/ui/CenterMarkDrawer;->d:Landroid/graphics/Paint;
-
-    move-object/from16 v11, p1
-
-    move-object/from16 v16, v1
-
-    invoke-virtual/range {v11 .. v16}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    sget v1, Lcom/android/camera/ui/CenterMarkDrawer;->g:F
-
-    div-float/2addr v1, v8
-
-    sub-float v14, v10, v1
-
-    add-float v16, v1, v10
-
-    sget v1, Lcom/android/camera/ui/CenterMarkDrawer;->h:F
-
-    add-float v17, v2, v1
-
-    iget-object v1, v0, Lcom/android/camera/ui/CenterMarkDrawer;->c:Landroid/graphics/Paint;
-
-    move-object/from16 v13, p1
-
-    move v15, v2
-
-    move-object/from16 v18, v1
-
-    invoke-virtual/range {v13 .. v18}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    sget v1, Lcom/android/camera/ui/CenterMarkDrawer;->h:F
-
-    div-float v3, v1, v8
-
-    sub-float v12, v10, v3
+    mul-float/2addr v1, v7
 
     sget v3, Lcom/android/camera/ui/CenterMarkDrawer;->g:F
 
     div-float/2addr v3, v8
 
-    sub-float v13, v2, v3
+    sub-float v17, v1, v3
 
-    mul-float/2addr v1, v6
+    int-to-float v2, v2
 
-    add-float v14, v1, v10
+    mul-float/2addr v2, v7
 
-    add-float v15, v3, v2
+    sget v4, Lcom/android/camera/ui/CenterMarkDrawer;->h:F
 
-    iget-object v1, v0, Lcom/android/camera/ui/CenterMarkDrawer;->d:Landroid/graphics/Paint;
+    div-float v5, v4, v8
 
-    move-object/from16 v16, v1
+    sub-float v18, v2, v5
 
-    invoke-virtual/range {v11 .. v16}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    add-float v19, v3, v1
 
-    sget v1, Lcom/android/camera/ui/CenterMarkDrawer;->g:F
+    mul-float/2addr v4, v6
 
-    div-float/2addr v1, v8
+    add-float v20, v4, v2
 
-    sub-float v11, v2, v1
+    iget-object v3, v0, Lcom/android/camera/ui/CenterMarkDrawer;->d:Landroid/graphics/Paint;
+
+    move-object/from16 v16, p1
+
+    move-object/from16 v21, v3
+
+    invoke-virtual/range {v16 .. v21}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    sget v3, Lcom/android/camera/ui/CenterMarkDrawer;->g:F
+
+    div-float/2addr v3, v8
+
+    sub-float v17, v1, v3
+
+    add-float v19, v3, v1
 
     sget v3, Lcom/android/camera/ui/CenterMarkDrawer;->h:F
 
-    add-float v12, v10, v3
+    add-float v20, v2, v3
 
-    add-float v13, v1, v2
+    iget-object v3, v0, Lcom/android/camera/ui/CenterMarkDrawer;->c:Landroid/graphics/Paint;
 
-    iget-object v14, v0, Lcom/android/camera/ui/CenterMarkDrawer;->c:Landroid/graphics/Paint;
+    move/from16 v18, v2
 
-    move-object/from16 v9, p1
+    move-object/from16 v21, v3
 
-    invoke-virtual/range {v9 .. v14}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v16 .. v21}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    sget v3, Lcom/android/camera/ui/CenterMarkDrawer;->h:F
+
+    div-float v4, v3, v8
+
+    sub-float v17, v1, v4
+
+    sget v4, Lcom/android/camera/ui/CenterMarkDrawer;->g:F
+
+    div-float/2addr v4, v8
+
+    sub-float v18, v2, v4
+
+    mul-float/2addr v3, v6
+
+    add-float v19, v3, v1
+
+    add-float v20, v4, v2
+
+    iget-object v3, v0, Lcom/android/camera/ui/CenterMarkDrawer;->d:Landroid/graphics/Paint;
+
+    move-object/from16 v21, v3
+
+    invoke-virtual/range {v16 .. v21}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    sget v3, Lcom/android/camera/ui/CenterMarkDrawer;->g:F
+
+    div-float/2addr v3, v8
+
+    sub-float v18, v2, v3
+
+    sget v4, Lcom/android/camera/ui/CenterMarkDrawer;->h:F
+
+    add-float v19, v1, v4
+
+    add-float v20, v3, v2
+
+    iget-object v2, v0, Lcom/android/camera/ui/CenterMarkDrawer;->c:Landroid/graphics/Paint;
+
+    move/from16 v17, v1
+
+    move-object/from16 v21, v2
+
+    invoke-virtual/range {v16 .. v21}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_7
     :goto_2

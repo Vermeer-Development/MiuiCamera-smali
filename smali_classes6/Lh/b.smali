@@ -1,21 +1,21 @@
 .class public final LLh/b;
-.super Landroidx/core/view/AccessibilityDelegateCompat;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# virtual methods
-.method public final onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;)V
-    .locals 0
+# instance fields
+.field public a:I
 
-    invoke-super {p0, p1, p2}, Landroidx/core/view/AccessibilityDelegateCompat;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;)V
+.field public b:I
 
-    const-class p0, Landroid/widget/Button;
+.field public c:I
 
-    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+.field public d:I
 
-    move-result-object p0
+.field public e:I
 
-    invoke-virtual {p2, p0}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setClassName(Ljava/lang/CharSequence;)V
+.field public f:I
 
-    return-void
-.end method
+.field public g:I
+
+.field public h:Z

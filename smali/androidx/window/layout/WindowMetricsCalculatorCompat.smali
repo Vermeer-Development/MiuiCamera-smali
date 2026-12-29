@@ -20,7 +20,7 @@
         "activity",
         "Landroid/graphics/Rect;",
         "bounds",
-        "Lkf/A;",
+        "Lnf/x;",
         "getRectSizeFromDisplay",
         "(Landroid/app/Activity;Landroid/graphics/Rect;)V",
         "Landroid/content/Context;",
@@ -97,7 +97,7 @@
 .end method
 
 .method private final getCutoutForDisplay(Landroid/view/Display;)Landroid/view/DisplayCutout;
-    .locals 5
+    .locals 4
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "BanUncheckedReflection"
@@ -108,74 +108,78 @@
         value = 0x1c
     .end annotation
 
-    const/4 p0, 0x0
-
     :try_start_0
-    const-string v0, "android.view.DisplayInfo"
+    const-string p0, "android.view.DisplayInfo"
 
-    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-static {p0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-virtual {v0, p0}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    const/4 v0, 0x0
 
-    move-result-object v0
+    new-array v1, v0, [Ljava/lang/Class;
+
+    invoke-virtual {p0, v1}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+
+    move-result-object p0
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    invoke-virtual {p0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
-    invoke-virtual {v0, p0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v0, v0, [Ljava/lang/Object;
 
-    move-result-object v0
+    invoke-virtual {p0, v0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v2
+    move-result-object v0
 
-    const-string v3, "getDisplayInfo"
+    const-string v2, "getDisplayInfo"
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object v4
-
-    filled-new-array {v4}, [Ljava/lang/Class;
-
-    move-result-object v4
-
-    invoke-virtual {v2, v3, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-
-    filled-new-array {v0}, [Ljava/lang/Object;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object v3
 
-    invoke-virtual {v2, p1, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    filled-new-array {v3}, [Ljava/lang/Class;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result-object v3
+
+    invoke-virtual {v0, v2, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+
+    filled-new-array {p0}, [Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-virtual {v0, p1, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object p1
 
-    const-string v2, "displayCutout"
+    const-string v0, "displayCutout"
 
-    invoke-virtual {p1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    invoke-virtual {p1, v0}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
     move-result-object p1
 
     invoke-virtual {p1, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
-    invoke-virtual {p1, v0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
 
-    instance-of v0, p1, Landroid/view/DisplayCutout;
+    instance-of p1, p0, Landroid/view/DisplayCutout;
 
-    if-eqz v0, :cond_0
+    if-eqz p1, :cond_0
 
-    check-cast p1, Landroid/view/DisplayCutout;
+    check-cast p0, Landroid/view/DisplayCutout;
     :try_end_0
     .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_5
     .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_4
@@ -184,82 +188,64 @@
     .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_0
 
-    move-object p0, p1
-
-    goto :goto_6
+    return-object p0
 
     :catch_0
-    move-exception p1
+    move-exception p0
+
+    sget-object p1, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
+
+    invoke-static {p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
 
     goto :goto_0
 
     :catch_1
-    move-exception p1
+    move-exception p0
 
-    goto :goto_1
+    sget-object p1, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
+
+    invoke-static {p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    goto :goto_0
 
     :catch_2
-    move-exception p1
+    move-exception p0
 
-    goto :goto_2
+    sget-object p1, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
+
+    invoke-static {p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    goto :goto_0
 
     :catch_3
-    move-exception p1
+    move-exception p0
 
-    goto :goto_3
+    sget-object p1, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
+
+    invoke-static {p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    goto :goto_0
 
     :catch_4
-    move-exception p1
+    move-exception p0
 
-    goto :goto_4
+    sget-object p1, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
+
+    invoke-static {p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    goto :goto_0
 
     :catch_5
-    move-exception p1
+    move-exception p0
 
-    goto :goto_5
+    sget-object p1, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
 
-    :goto_0
-    sget-object v0, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
-
-    invoke-static {v0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    goto :goto_6
-
-    :goto_1
-    sget-object v0, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
-
-    invoke-static {v0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    goto :goto_6
-
-    :goto_2
-    sget-object v0, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
-
-    invoke-static {v0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    goto :goto_6
-
-    :goto_3
-    sget-object v0, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
-
-    invoke-static {v0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    goto :goto_6
-
-    :goto_4
-    sget-object v0, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
-
-    invoke-static {v0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    goto :goto_6
-
-    :goto_5
-    sget-object v0, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
-
-    invoke-static {v0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :cond_0
-    :goto_6
+    :goto_0
+    const/4 p0, 0x0
+
     return-object p0
 .end method
 
@@ -286,12 +272,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -450,13 +435,12 @@
 
     iput p0, v0, Landroid/graphics/Rect;->bottom:I
 
-    goto :goto_1
+    return-object v0
 
     :cond_1
     :goto_0
     invoke-virtual {p1, v0}, Landroid/view/Display;->getRectSize(Landroid/graphics/Rect;)V
 
-    :goto_1
     return-object v0
 .end method
 
@@ -512,7 +496,7 @@
 
     iput p1, v0, Landroid/graphics/Rect;->bottom:I
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     iget p1, v0, Landroid/graphics/Rect;->right:I
@@ -528,7 +512,6 @@
     iput p1, v0, Landroid/graphics/Rect;->right:I
 
     :cond_1
-    :goto_0
     return-object v0
 .end method
 
@@ -561,52 +544,56 @@
 
     move-result-object v1
 
+    const/4 v2, 0x0
+
     :try_start_0
-    const-class v2, Landroid/content/res/Configuration;
+    const-class v3, Landroid/content/res/Configuration;
 
-    const-string/jumbo v3, "windowConfiguration"
+    const-string/jumbo v4, "windowConfiguration"
 
-    invoke-virtual {v2, v3}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    invoke-virtual {v3, v4}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
-    move-result-object v2
+    move-result-object v3
 
-    const/4 v3, 0x1
+    const/4 v4, 0x1
 
-    invoke-virtual {v2, v3}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    invoke-virtual {v3, v4}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
-    invoke-virtual {v2, v1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v3, v1}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
-    sget-object v2, Landroidx/window/layout/ActivityCompatHelperApi24;->INSTANCE:Landroidx/window/layout/ActivityCompatHelperApi24;
+    sget-object v3, Landroidx/window/layout/ActivityCompatHelperApi24;->INSTANCE:Landroidx/window/layout/ActivityCompatHelperApi24;
 
-    invoke-virtual {v2, p1}, Landroidx/window/layout/ActivityCompatHelperApi24;->isInMultiWindowMode(Landroid/app/Activity;)Z
+    invoke-virtual {v3, p1}, Landroidx/window/layout/ActivityCompatHelperApi24;->isInMultiWindowMode(Landroid/app/Activity;)Z
 
-    move-result v2
+    move-result v3
     :try_end_0
     .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_3
     .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_2
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
 
-    const-string v3, "null cannot be cast to non-null type android.graphics.Rect"
+    const-string v4, "null cannot be cast to non-null type android.graphics.Rect"
 
-    const/4 v4, 0x0
-
-    if-eqz v2, :cond_1
+    if-eqz v3, :cond_1
 
     :try_start_1
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v2
+    move-result-object v3
 
     const-string v5, "getBounds"
 
-    invoke-virtual {v2, v5, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v6, v2, [Ljava/lang/Class;
 
-    move-result-object v2
+    invoke-virtual {v3, v5, v6}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    invoke-virtual {v2, v1, v4}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v3
+
+    new-array v5, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v3, v1, v5}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -641,22 +628,26 @@
     :cond_0
     new-instance v1, Ljava/lang/NullPointerException;
 
-    invoke-direct {v1, v3}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v4}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
 
     throw v1
 
     :cond_1
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v2
+    move-result-object v3
 
     const-string v5, "getAppBounds"
 
-    invoke-virtual {v2, v5, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v6, v2, [Ljava/lang/Class;
 
-    move-result-object v2
+    invoke-virtual {v3, v5, v6}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    invoke-virtual {v2, v1, v4}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v3
+
+    new-array v5, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v3, v1, v5}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -671,7 +662,7 @@
     :cond_2
     new-instance v1, Ljava/lang/NullPointerException;
 
-    invoke-direct {v1, v3}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v4}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
 
     throw v1
     :try_end_1
@@ -681,36 +672,36 @@
     .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_1 .. :try_end_1} :catch_0
 
     :goto_0
-    sget-object v2, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
+    sget-object v3, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
 
-    invoke-static {v2, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {v3, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
 
     invoke-direct {p0, p1, v0}, Landroidx/window/layout/WindowMetricsCalculatorCompat;->getRectSizeFromDisplay(Landroid/app/Activity;Landroid/graphics/Rect;)V
 
     goto :goto_4
 
     :goto_1
-    sget-object v2, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
+    sget-object v3, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
 
-    invoke-static {v2, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {v3, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
 
     invoke-direct {p0, p1, v0}, Landroidx/window/layout/WindowMetricsCalculatorCompat;->getRectSizeFromDisplay(Landroid/app/Activity;Landroid/graphics/Rect;)V
 
     goto :goto_4
 
     :goto_2
-    sget-object v2, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
+    sget-object v3, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
 
-    invoke-static {v2, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {v3, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
 
     invoke-direct {p0, p1, v0}, Landroidx/window/layout/WindowMetricsCalculatorCompat;->getRectSizeFromDisplay(Landroid/app/Activity;Landroid/graphics/Rect;)V
 
     goto :goto_4
 
     :goto_3
-    sget-object v2, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
+    sget-object v3, Landroidx/window/layout/WindowMetricsCalculatorCompat;->TAG:Ljava/lang/String;
 
-    invoke-static {v2, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {v3, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
 
     invoke-direct {p0, p1, v0}, Landroidx/window/layout/WindowMetricsCalculatorCompat;->getRectSizeFromDisplay(Landroid/app/Activity;Landroid/graphics/Rect;)V
 
@@ -723,41 +714,39 @@
 
     move-result-object v1
 
-    new-instance v2, Landroid/graphics/Point;
+    new-instance v3, Landroid/graphics/Point;
 
-    invoke-direct {v2}, Landroid/graphics/Point;-><init>()V
+    invoke-direct {v3}, Landroid/graphics/Point;-><init>()V
 
-    sget-object v3, Landroidx/window/layout/DisplayCompatHelperApi17;->INSTANCE:Landroidx/window/layout/DisplayCompatHelperApi17;
+    sget-object v4, Landroidx/window/layout/DisplayCompatHelperApi17;->INSTANCE:Landroidx/window/layout/DisplayCompatHelperApi17;
 
-    const-string v4, "currentDisplay"
+    const-string v5, "currentDisplay"
 
-    invoke-static {v1, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v3, v1, v2}, Landroidx/window/layout/DisplayCompatHelperApi17;->getRealSize(Landroid/view/Display;Landroid/graphics/Point;)V
+    invoke-virtual {v4, v1, v3}, Landroidx/window/layout/DisplayCompatHelperApi17;->getRealSize(Landroid/view/Display;Landroid/graphics/Point;)V
 
-    sget-object v3, Landroidx/window/layout/ActivityCompatHelperApi24;->INSTANCE:Landroidx/window/layout/ActivityCompatHelperApi24;
+    sget-object v4, Landroidx/window/layout/ActivityCompatHelperApi24;->INSTANCE:Landroidx/window/layout/ActivityCompatHelperApi24;
 
-    invoke-virtual {v3, p1}, Landroidx/window/layout/ActivityCompatHelperApi24;->isInMultiWindowMode(Landroid/app/Activity;)Z
+    invoke-virtual {v4, p1}, Landroidx/window/layout/ActivityCompatHelperApi24;->isInMultiWindowMode(Landroid/app/Activity;)Z
 
-    move-result v4
+    move-result v5
 
-    const/4 v5, 0x0
-
-    if-nez v4, :cond_5
+    if-nez v5, :cond_5
 
     invoke-direct {p0, p1}, Landroidx/window/layout/WindowMetricsCalculatorCompat;->getNavigationBarHeight(Landroid/content/Context;)I
 
-    move-result v4
+    move-result v5
 
     iget v6, v0, Landroid/graphics/Rect;->bottom:I
 
-    add-int v7, v6, v4
+    add-int v7, v6, v5
 
-    iget v8, v2, Landroid/graphics/Point;->y:I
+    iget v8, v3, Landroid/graphics/Point;->y:I
 
     if-ne v7, v8, :cond_3
 
-    add-int/2addr v6, v4
+    add-int/2addr v6, v5
 
     iput v6, v0, Landroid/graphics/Rect;->bottom:I
 
@@ -766,13 +755,13 @@
     :cond_3
     iget v6, v0, Landroid/graphics/Rect;->right:I
 
-    add-int v7, v6, v4
+    add-int v7, v6, v5
 
-    iget v8, v2, Landroid/graphics/Point;->x:I
+    iget v8, v3, Landroid/graphics/Point;->x:I
 
     if-ne v7, v8, :cond_4
 
-    add-int/2addr v6, v4
+    add-int/2addr v6, v5
 
     iput v6, v0, Landroid/graphics/Rect;->right:I
 
@@ -781,30 +770,30 @@
     :cond_4
     iget v6, v0, Landroid/graphics/Rect;->left:I
 
-    if-ne v6, v4, :cond_5
+    if-ne v6, v5, :cond_5
 
-    iput v5, v0, Landroid/graphics/Rect;->left:I
+    iput v2, v0, Landroid/graphics/Rect;->left:I
 
     :cond_5
     :goto_5
     invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
 
-    move-result v4
+    move-result v5
 
-    iget v6, v2, Landroid/graphics/Point;->x:I
+    iget v6, v3, Landroid/graphics/Point;->x:I
 
-    if-lt v4, v6, :cond_6
+    if-lt v5, v6, :cond_6
 
     invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
 
-    move-result v4
+    move-result v5
 
-    iget v6, v2, Landroid/graphics/Point;->y:I
+    iget v6, v3, Landroid/graphics/Point;->y:I
 
-    if-ge v4, v6, :cond_a
+    if-ge v5, v6, :cond_a
 
     :cond_6
-    invoke-virtual {v3, p1}, Landroidx/window/layout/ActivityCompatHelperApi24;->isInMultiWindowMode(Landroid/app/Activity;)Z
+    invoke-virtual {v4, p1}, Landroidx/window/layout/ActivityCompatHelperApi24;->isInMultiWindowMode(Landroid/app/Activity;)Z
 
     move-result p1
 
@@ -822,48 +811,48 @@
 
     invoke-virtual {v1, p0}, Landroidx/window/layout/DisplayCompatHelperApi28;->safeInsetLeft(Landroid/view/DisplayCutout;)I
 
-    move-result v3
+    move-result v4
 
-    if-ne p1, v3, :cond_7
+    if-ne p1, v4, :cond_7
 
-    iput v5, v0, Landroid/graphics/Rect;->left:I
+    iput v2, v0, Landroid/graphics/Rect;->left:I
 
     :cond_7
-    iget p1, v2, Landroid/graphics/Point;->x:I
+    iget p1, v3, Landroid/graphics/Point;->x:I
 
-    iget v3, v0, Landroid/graphics/Rect;->right:I
+    iget v4, v0, Landroid/graphics/Rect;->right:I
 
-    sub-int/2addr p1, v3
+    sub-int/2addr p1, v4
 
     invoke-virtual {v1, p0}, Landroidx/window/layout/DisplayCompatHelperApi28;->safeInsetRight(Landroid/view/DisplayCutout;)I
 
-    move-result v3
+    move-result v4
 
-    if-ne p1, v3, :cond_8
+    if-ne p1, v4, :cond_8
 
     iget p1, v0, Landroid/graphics/Rect;->right:I
 
     invoke-virtual {v1, p0}, Landroidx/window/layout/DisplayCompatHelperApi28;->safeInsetRight(Landroid/view/DisplayCutout;)I
 
-    move-result v3
+    move-result v4
 
-    add-int/2addr v3, p1
+    add-int/2addr v4, p1
 
-    iput v3, v0, Landroid/graphics/Rect;->right:I
+    iput v4, v0, Landroid/graphics/Rect;->right:I
 
     :cond_8
     iget p1, v0, Landroid/graphics/Rect;->top:I
 
     invoke-virtual {v1, p0}, Landroidx/window/layout/DisplayCompatHelperApi28;->safeInsetTop(Landroid/view/DisplayCutout;)I
 
-    move-result v3
+    move-result v4
 
-    if-ne p1, v3, :cond_9
+    if-ne p1, v4, :cond_9
 
-    iput v5, v0, Landroid/graphics/Rect;->top:I
+    iput v2, v0, Landroid/graphics/Rect;->top:I
 
     :cond_9
-    iget p1, v2, Landroid/graphics/Point;->y:I
+    iget p1, v3, Landroid/graphics/Point;->y:I
 
     iget v2, v0, Landroid/graphics/Rect;->bottom:I
 
@@ -890,7 +879,7 @@
 .end method
 
 .method public final computeWindowBoundsQ$window_release(Landroid/app/Activity;)Landroid/graphics/Rect;
-    .locals 4
+    .locals 5
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "BanUncheckedReflection",
@@ -939,11 +928,15 @@
 
     const/4 v3, 0x0
 
-    invoke-virtual {v1, v2, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v4, v3, [Ljava/lang/Class;
+
+    invoke-virtual {v1, v2, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v1
 
     new-instance v2, Landroid/graphics/Rect;
+
+    new-array v3, v3, [Ljava/lang/Object;
 
     invoke-virtual {v1, v0, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -955,7 +948,7 @@
 
     invoke-direct {v2, v0}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
 
-    goto :goto_4
+    return-object v2
 
     :catch_0
     move-exception v0
@@ -998,7 +991,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/window/layout/WindowMetricsCalculatorCompat;->computeWindowBoundsP$window_release(Landroid/app/Activity;)Landroid/graphics/Rect;
 
-    move-result-object v2
+    move-result-object p0
 
     goto :goto_4
 
@@ -1009,7 +1002,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/window/layout/WindowMetricsCalculatorCompat;->computeWindowBoundsP$window_release(Landroid/app/Activity;)Landroid/graphics/Rect;
 
-    move-result-object v2
+    move-result-object p0
 
     goto :goto_4
 
@@ -1020,7 +1013,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/window/layout/WindowMetricsCalculatorCompat;->computeWindowBoundsP$window_release(Landroid/app/Activity;)Landroid/graphics/Rect;
 
-    move-result-object v2
+    move-result-object p0
 
     goto :goto_4
 
@@ -1031,10 +1024,10 @@
 
     invoke-virtual {p0, p1}, Landroidx/window/layout/WindowMetricsCalculatorCompat;->computeWindowBoundsP$window_release(Landroid/app/Activity;)Landroid/graphics/Rect;
 
-    move-result-object v2
+    move-result-object p0
 
     :goto_4
-    return-object v2
+    return-object p0
 .end method
 
 .method public final getRealSizeForDisplay$window_release(Landroid/view/Display;)Landroid/graphics/Point;

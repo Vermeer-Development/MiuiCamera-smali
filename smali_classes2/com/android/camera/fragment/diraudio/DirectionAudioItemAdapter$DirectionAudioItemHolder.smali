@@ -66,7 +66,7 @@
 
     const-string v0, "bo"
 
-    invoke-static {v0}, Lt6/b;->d(Ljava/lang/String;)Z
+    invoke-static {v0}, Lv6/b;->d(Ljava/lang/String;)Z
 
     move-result v0
 
@@ -136,7 +136,7 @@
 
     if-eqz p2, :cond_2
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->A()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->A()Z
 
     move-result p1
 

@@ -292,7 +292,7 @@
 
     invoke-virtual {p4, p2, v0, p1, p0}, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller$Action;->update(IIILandroid/view/animation/Interpolator;)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     :goto_1
@@ -305,7 +305,6 @@
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller;->stop()V
 
     :cond_5
-    :goto_2
     return-void
 .end method
 
@@ -362,43 +361,43 @@
 
     if-nez p2, :cond_0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     if-lez p2, :cond_1
 
-    move p2, v1
+    move v9, v1
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_1
-    move p2, v0
+    move v9, v0
 
-    :goto_0
-    move v9, p2
-
-    goto :goto_2
+    goto :goto_1
 
     :cond_2
-    :goto_1
+    :goto_0
     move v9, v3
 
-    :goto_2
+    :goto_1
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
 
     move-result-object p2
 
-    if-eqz p2, :cond_4
+    if-eqz p2, :cond_3
 
     invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->canScrollHorizontally()Z
 
     move-result v4
 
-    if-nez v4, :cond_3
-
-    goto :goto_3
+    if-nez v4, :cond_4
 
     :cond_3
+    move-object v4, p0
+
+    goto :goto_2
+
+    :cond_4
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v4
@@ -439,140 +438,139 @@
 
     invoke-virtual/range {v4 .. v9}, Lcom/xiaomi/mimoji/common/widget/baseview/BaseLinearSmoothScroller;->calculateDtToFit(IIIII)I
 
-    move-result p2
+    move-result p0
+
+    goto :goto_3
+
+    :goto_2
+    move p0, v3
+
+    :goto_3
+    iget-object p2, v4, Lcom/xiaomi/mimoji/common/widget/baseview/BaseLinearSmoothScroller;->c:Landroid/graphics/PointF;
+
+    if-eqz p2, :cond_7
+
+    iget p2, p2, Landroid/graphics/PointF;->y:F
+
+    cmpl-float p2, p2, v2
+
+    if-nez p2, :cond_5
 
     goto :goto_4
 
-    :cond_4
-    :goto_3
-    move p2, v3
+    :cond_5
+    if-lez p2, :cond_6
 
-    :goto_4
-    iget-object v4, p0, Lcom/xiaomi/mimoji/common/widget/baseview/BaseLinearSmoothScroller;->c:Landroid/graphics/PointF;
-
-    if-eqz v4, :cond_7
-
-    iget v4, v4, Landroid/graphics/PointF;->y:F
-
-    cmpl-float v2, v4, v2
-
-    if-nez v2, :cond_5
+    move v9, v1
 
     goto :goto_5
-
-    :cond_5
-    if-lez v2, :cond_6
-
-    move v0, v1
 
     :cond_6
     move v9, v0
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_7
-    :goto_5
+    :goto_4
     move v9, v3
 
-    :goto_6
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+    :goto_5
+    invoke-virtual {v4}, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
 
-    move-result-object v0
+    move-result-object p2
 
-    if-eqz v0, :cond_9
+    if-eqz p2, :cond_9
 
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->canScrollVertically()Z
+    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->canScrollVertically()Z
 
-    move-result v1
+    move-result v0
 
-    if-nez v1, :cond_8
+    if-nez v0, :cond_8
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_8
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Landroidx/recyclerview/widget/RecyclerView$LayoutParams;
+    check-cast v0, Landroidx/recyclerview/widget/RecyclerView$LayoutParams;
 
-    invoke-virtual {v0, p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getDecoratedTop(Landroid/view/View;)I
+    invoke-virtual {p2, p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getDecoratedTop(Landroid/view/View;)I
 
-    move-result v2
+    move-result v1
 
-    iget v3, v1, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+    iget v2, v0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    sub-int v5, v2, v3
+    sub-int v5, v1, v2
 
-    invoke-virtual {v0, p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getDecoratedBottom(Landroid/view/View;)I
+    invoke-virtual {p2, p1}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getDecoratedBottom(Landroid/view/View;)I
 
     move-result p1
 
-    iget v1, v1, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    iget v0, v0, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    add-int v6, p1, v1
+    add-int v6, p1, v0
 
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingTop()I
+    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingTop()I
 
     move-result v7
 
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getHeight()I
+    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getHeight()I
 
     move-result p1
 
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingBottom()I
+    invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView$LayoutManager;->getPaddingBottom()I
 
-    move-result v0
+    move-result p2
 
-    sub-int v8, p1, v0
-
-    move-object v4, p0
+    sub-int v8, p1, p2
 
     invoke-virtual/range {v4 .. v9}, Lcom/xiaomi/mimoji/common/widget/baseview/BaseLinearSmoothScroller;->calculateDtToFit(IIIII)I
 
     move-result v3
 
     :cond_9
-    :goto_7
-    mul-int p1, p2, p2
+    :goto_6
+    mul-int p1, p0, p0
 
-    mul-int v0, v3, v3
+    mul-int p2, v3, v3
 
-    add-int/2addr v0, p1
+    add-int/2addr p2, p1
 
-    int-to-double v0, v0
+    int-to-double p1, p2
 
-    invoke-static {v0, v1}, Ljava/lang/Math;->sqrt(D)D
+    invoke-static {p1, p2}, Ljava/lang/Math;->sqrt(D)D
 
-    move-result-wide v0
+    move-result-wide p1
 
-    double-to-int p1, v0
+    double-to-int p1, p1
 
-    invoke-virtual {p0, p1}, Lcom/xiaomi/mimoji/common/widget/baseview/BaseLinearSmoothScroller;->calculateTimeForScrolling(I)I
+    invoke-virtual {v4, p1}, Lcom/xiaomi/mimoji/common/widget/baseview/BaseLinearSmoothScroller;->calculateTimeForScrolling(I)I
 
     move-result p1
 
-    int-to-double v0, p1
+    int-to-double p1, p1
 
-    const-wide v4, 0x3fd57a786c22680aL    # 0.3356
+    const-wide v0, 0x3fd57a786c22680aL    # 0.3356
 
-    div-double/2addr v0, v4
+    div-double/2addr p1, v0
 
-    invoke-static {v0, v1}, Ljava/lang/Math;->ceil(D)D
+    invoke-static {p1, p2}, Ljava/lang/Math;->ceil(D)D
 
-    move-result-wide v0
+    move-result-wide p1
 
-    double-to-int p1, v0
+    double-to-int p1, p1
 
     if-lez p1, :cond_a
 
-    neg-int p2, p2
+    neg-int p0, p0
 
-    neg-int v0, v3
+    neg-int p2, v3
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/baseview/BaseLinearSmoothScroller;->b:Landroid/view/animation/DecelerateInterpolator;
+    iget-object v0, v4, Lcom/xiaomi/mimoji/common/widget/baseview/BaseLinearSmoothScroller;->b:Landroid/view/animation/DecelerateInterpolator;
 
-    invoke-virtual {p3, p2, v0, p1, p0}, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller$Action;->update(IIILandroid/view/animation/Interpolator;)V
+    invoke-virtual {p3, p0, p2, p1, v0}, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller$Action;->update(IIILandroid/view/animation/Interpolator;)V
 
     :cond_a
     return-void

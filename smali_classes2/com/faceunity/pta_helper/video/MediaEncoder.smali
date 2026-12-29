@@ -188,7 +188,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     invoke-virtual {v0}, Landroid/media/MediaCodec;->getOutputBuffers()[Ljava/nio/ByteBuffer;
@@ -205,7 +205,7 @@
 
     if-nez v1, :cond_1
 
-    return-void
+    goto/16 :goto_4
 
     :cond_1
     const/4 v2, 0x0
@@ -241,11 +241,6 @@
     const/4 v4, 0x5
 
     if-le v3, v4, :cond_2
-
-    goto/16 :goto_5
-
-    :catch_0
-    move-exception p0
 
     goto/16 :goto_4
 
@@ -295,7 +290,7 @@
 
     monitor-enter v1
     :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
 
     :goto_1
     :try_start_1
@@ -312,7 +307,7 @@
     :try_start_2
     invoke-virtual {v1, v4, v5}, Ljava/lang/Object;->wait(J)V
     :try_end_2
-    .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     goto :goto_1
@@ -322,11 +317,11 @@
 
     goto :goto_2
 
-    :catch_1
+    :catch_0
     :try_start_3
     monitor-exit v1
 
-    goto/16 :goto_5
+    goto/16 :goto_4
 
     :cond_5
     monitor-exit v1
@@ -426,7 +421,7 @@
 
     iput-boolean v2, p0, Lcom/faceunity/pta_helper/video/MediaEncoder;->mIsCapturing:Z
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_c
     new-instance p0, Ljava/lang/RuntimeException;
@@ -453,13 +448,15 @@
 
     throw p0
     :try_end_4
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_1
 
-    :goto_4
+    :catch_1
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_d
-    :goto_5
+    :goto_4
     return-void
 .end method
 
@@ -470,7 +467,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/faceunity/pta_helper/video/MediaEncoder;->mMediaCodec:Landroid/media/MediaCodec;
@@ -521,9 +518,11 @@
 
     invoke-virtual/range {v4 .. v10}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
+    move-wide v8, p3
+
     iget-object v4, p0, Lcom/faceunity/pta_helper/video/MediaEncoder;->mMediaCodec:Landroid/media/MediaCodec;
 
     const/4 v6, 0x0
@@ -531,8 +530,6 @@
     const/4 v10, 0x0
 
     move v7, p2
-
-    move-wide v8, p3
 
     invoke-virtual/range {v4 .. v10}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
@@ -583,9 +580,9 @@
 
     :cond_1
     :goto_0
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    monitor-exit v0
 
     return p0
 
@@ -614,12 +611,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 

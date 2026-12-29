@@ -34,7 +34,7 @@
         "(Ljava/lang/String;I)V",
         "Ljava/lang/Runnable;",
         "command",
-        "Lkf/A;",
+        "Lnf/x;",
         "execute",
         "(Ljava/lang/Runnable;)V",
         "",

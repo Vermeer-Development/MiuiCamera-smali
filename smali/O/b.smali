@@ -1,101 +1,125 @@
-.class public final LO/b;
-.super LO/c;
+.class public final synthetic LO/b;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public h:F
+.field public final synthetic a:I
+
+.field public final synthetic b:Ljava/lang/Object;
+
+.field public final synthetic c:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;)V
+.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-direct {p0, p1}, LO/c;-><init>(Landroid/view/View;)V
+    iput p1, p0, LO/b;->a:I
 
-    const/high16 p1, 0x3f800000    # 1.0f
+    iput-object p2, p0, LO/b;->b:Ljava/lang/Object;
 
-    iput p1, p0, LO/b;->h:F
+    iput-object p3, p0, LO/b;->c:Ljava/lang/Object;
 
-    return-void
-.end method
-
-.method public static d(Landroid/view/View;)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p0, v0}, Landroid/view/View;->setAlpha(F)V
-
-    const/16 v0, 0x8
-
-    invoke-static {v0, p0}, LO/c;->c(ILandroid/view/View;)V
-
-    return-void
-.end method
-
-.method public static e(Landroid/view/View;)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    invoke-static {p0, v0}, Landroidx/core/view/ViewCompat;->setAlpha(Landroid/view/View;F)V
-
-    const/4 v0, 0x4
-
-    invoke-static {v0, p0}, LO/c;->c(ILandroid/view/View;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Landroidx/core/view/ViewPropertyAnimatorCompat;
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
     .locals 2
 
-    const/4 v0, 0x0
+    iget-object v0, p0, LO/b;->c:Ljava/lang/Object;
 
-    iget-object v1, p0, LO/c;->a:Landroid/view/View;
+    iget-object v1, p0, LO/b;->b:Ljava/lang/Object;
 
-    invoke-static {v0, v1}, LO/c;->c(ILandroid/view/View;)V
+    iget p0, p0, LO/b;->a:I
 
-    iget p0, p0, LO/b;->h:F
+    packed-switch p0, :pswitch_data_0
 
-    invoke-static {v1, p0}, Landroidx/core/view/ViewCompat;->setAlpha(Landroid/view/View;F)V
+    sget p0, Lmicamx/compat/ui/widget/switchbutton/SwitchButton;->q:I
 
-    invoke-static {v1}, Landroidx/core/view/ViewCompat;->animate(Landroid/view/View;)Landroidx/core/view/ViewPropertyAnimatorCompat;
+    const-string/jumbo p0, "this$0"
+
+    check-cast v1, Lmicamx/compat/ui/widget/switchbutton/SwitchButton;
+
+    invoke-static {v1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p0, "$targetView"
+
+    check-cast v0, Landroid/view/View;
+
+    invoke-static {v0, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p0, "animation"
+
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedFraction()F
+
+    const/4 p0, 0x0
+
+    throw p0
+
+    :pswitch_0
+    check-cast v1, LO/f;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
 
     move-result-object p0
 
-    const/4 v0, 0x0
+    check-cast p0, Ljava/lang/Integer;
 
-    invoke-virtual {p0, v0}, Landroidx/core/view/ViewPropertyAnimatorCompat;->alpha(F)Landroidx/core/view/ViewPropertyAnimatorCompat;
+    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+
+    move-result p0
+
+    iput p0, v1, LO/f;->i:I
+
+    check-cast v0, Ljava/util/ArrayList;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
 
-    return-object p0
-.end method
+    :cond_0
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
-.method public final b()V
-    .locals 1
+    move-result p1
 
-    invoke-super {p0}, LO/c;->b()V
+    if-eqz p1, :cond_1
 
-    iget-boolean v0, p0, LO/c;->e:Z
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    if-eqz v0, :cond_0
+    move-result-object p1
 
-    const/16 v0, 0x8
+    check-cast p1, Landroid/view/View;
+
+    if-eqz p1, :cond_0
+
+    iget v0, v1, LO/f;->i:I
+
+    int-to-float v0, v0
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setRotation(F)V
 
     goto :goto_0
 
-    :cond_0
-    const/4 v0, 0x4
-
-    :goto_0
-    iget-object p0, p0, LO/c;->a:Landroid/view/View;
-
-    invoke-static {v0, p0}, LO/c;->c(ILandroid/view/View;)V
-
+    :cond_1
     return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

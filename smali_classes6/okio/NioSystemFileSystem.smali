@@ -27,7 +27,7 @@
         "(Ljava/nio/file/Path;)Lokio/FileMetadata;",
         "source",
         "target",
-        "Lkf/A;",
+        "Lnf/x;",
         "atomicMove",
         "(Lokio/Path;Lokio/Path;)V",
         "createSymlink",
@@ -76,12 +76,11 @@
 
     if-eqz p1, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -90,11 +89,11 @@
 .method public atomicMove(Lokio/Path;Lokio/Path;)V
     .locals 2
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "target"
+    const-string p0, "target"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -125,17 +124,12 @@
 
     invoke-static {p0, p1, p2}, Ljava/nio/file/Files;->move(Ljava/nio/file/Path;Ljava/nio/file/Path;[Ljava/nio/file/CopyOption;)Ljava/nio/file/Path;
     :try_end_0
-    .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_0
-    .catch Ljava/lang/UnsupportedOperationException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/nio/file/NoSuchFileException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/UnsupportedOperationException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-void
 
     :catch_0
-    move-exception p0
-
-    goto :goto_0
-
-    :catch_1
     new-instance p0, Ljava/io/IOException;
 
     const-string p1, "atomic move not supported"
@@ -144,7 +138,9 @@
 
     throw p0
 
-    :goto_0
+    :catch_1
+    move-exception p0
+
     new-instance p1, Ljava/io/FileNotFoundException;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -159,11 +155,11 @@
 .method public createSymlink(Lokio/Path;Lokio/Path;)V
     .locals 0
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "target"
+    const-string p0, "target"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -185,7 +181,7 @@
 .end method
 
 .method public final metadataOrNull(Ljava/nio/file/Path;)Lokio/FileMetadata;
-    .locals 14
+    .locals 13
 
     const-string v0, "nioPath"
 
@@ -231,7 +227,7 @@
 
     .line 7
     :goto_0
-    new-instance v13, Lokio/FileMetadata;
+    new-instance v2, Lokio/FileMetadata;
 
     .line 8
     invoke-interface {v1}, Ljava/nio/file/attribute/BasicFileAttributes;->isRegularFile()Z
@@ -246,13 +242,13 @@
     if-eqz p1, :cond_1
 
     .line 10
-    sget-object v2, Lokio/Path;->Companion:Lokio/Path$Companion;
+    sget-object v5, Lokio/Path;->Companion:Lokio/Path$Companion;
 
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
-    const/4 v6, 0x1
+    const/4 v7, 0x1
 
-    invoke-static {v2, p1, v5, v6, v0}, Lokio/Path$Companion;->get$default(Lokio/Path$Companion;Ljava/nio/file/Path;ZILjava/lang/Object;)Lokio/Path;
+    invoke-static {v5, p1, v6, v7, v0}, Lokio/Path$Companion;->get$default(Lokio/Path$Companion;Ljava/nio/file/Path;ZILjava/lang/Object;)Lokio/Path;
 
     move-result-object p1
 
@@ -331,12 +327,10 @@
 
     const/4 v10, 0x0
 
-    move-object v2, v13
-
     .line 15
     invoke-direct/range {v2 .. v12}, Lokio/FileMetadata;-><init>(ZZLokio/Path;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/Map;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object v13
+    return-object v2
 
     :catch_0
     return-object v0

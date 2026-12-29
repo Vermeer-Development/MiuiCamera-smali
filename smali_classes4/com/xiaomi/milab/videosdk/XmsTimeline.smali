@@ -444,13 +444,13 @@
 
     move-object v1, p0
 
+    move-object v7, p1
+
     move v4, p2
 
     move v5, p3
 
     move v6, p4
-
-    move-object v7, p1
 
     invoke-direct/range {v1 .. v7}, Lcom/xiaomi/milab/videosdk/XmsTimeline;->nativeExportGif(JIIILjava/lang/String;)V
 
@@ -523,11 +523,9 @@
 
     return-void
 
-    :cond_0
-    move-object v0, p0
-
     .line 2
-    iget-wide v0, v0, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
+    :cond_0
+    iget-wide v0, p0, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
 
     move v2, p1
 
@@ -717,11 +715,11 @@
 
     if-eqz v2, :cond_0
 
+    const-wide/16 v2, -0x1
+
     monitor-exit v1
 
-    const-wide/16 v0, -0x1
-
-    return-wide v0
+    return-wide v2
 
     :catchall_0
     move-exception p0
@@ -779,11 +777,11 @@
 
     if-eqz v2, :cond_0
 
+    const-wide/16 v2, -0x1
+
     monitor-exit v1
 
-    const-wide/16 v0, -0x1
-
-    return-wide v0
+    return-wide v2
 
     :catchall_0
     move-exception p0
@@ -1300,7 +1298,7 @@
 
     invoke-virtual {p0, v0}, Lcom/xiaomi/milab/videosdk/XmsTimeline;->setForceSync(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object p0, Lcom/xiaomi/milab/videosdk/XmsTimeline;->TAG:Ljava/lang/String;
@@ -1309,7 +1307,6 @@
 
     invoke-static {p0, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method
 

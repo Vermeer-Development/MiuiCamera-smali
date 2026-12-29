@@ -1415,7 +1415,7 @@
     .line 4
     invoke-virtual {p0, p1}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint32(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     int-to-long v0, p1
@@ -1423,7 +1423,6 @@
     .line 5
     invoke-virtual {p0, v0, v1}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint64(J)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2148,7 +2147,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint32OneByte(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     and-int/lit16 v0, p1, -0x4000
@@ -2157,7 +2156,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint32TwoBytes(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/high16 v0, -0x200000
@@ -2168,7 +2167,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint32ThreeBytes(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const/high16 v0, -0x10000000
@@ -2179,12 +2178,11 @@
 
     invoke-direct {p0, p1}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint32FourBytes(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     invoke-direct {p0, p1}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint32FiveBytes(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2197,57 +2195,56 @@
 
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_0
+    return-void
 
     :pswitch_0
     invoke-direct {p0, p1, p2}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint64TenBytes(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_1
     invoke-direct {p0, p1, p2}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint64NineBytes(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_2
     invoke-direct {p0, p1, p2}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint64EightBytes(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_3
     invoke-direct {p0, p1, p2}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint64SevenBytes(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_4
     invoke-direct {p0, p1, p2}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint64SixBytes(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_5
     invoke-direct {p0, p1, p2}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint64FiveBytes(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_6
     invoke-direct {p0, p1, p2}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint64FourBytes(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_7
     invoke-direct {p0, p1, p2}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint64ThreeBytes(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_8
     invoke-direct {p0, p1, p2}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint64TwoBytes(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_9
     invoke-direct {p0, p1, p2}, Lcom/google/protobuf/BinaryWriter$SafeDirectWriter;->writeVarint64OneByte(J)V
 
-    :goto_0
     return-void
 
     :pswitch_data_0

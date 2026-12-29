@@ -1,9 +1,9 @@
-.class public final LV6/j;
+.class public abstract LV6/j;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/io/Serializable;
+.implements LY6/r;
 
 
 # annotations
@@ -13,18 +13,242 @@
     }
 .end annotation
 
-
-# instance fields
-.field public final a:I
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "LY6/r;"
+    }
+.end annotation
 
 
 # direct methods
-.method public constructor <init>(II)V
+.method public constructor <init>()V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p2, p0, LV6/j;->a:I
-
     return-void
+.end method
+
+
+# virtual methods
+.method public b(LV6/g;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LV6/g;",
+            ")TT;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            LV6/k;
+        }
+    .end annotation
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public d(LV6/g;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            LV6/k;
+        }
+    .end annotation
+
+    invoke-virtual {p0, p1}, LV6/j;->b(LV6/g;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public abstract e(LL6/i;LV6/g;)Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LL6/i;",
+            "LV6/g;",
+            ")TT;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;,
+            LL6/c;
+        }
+    .end annotation
+.end method
+
+.method public f(LL6/i;LV6/g;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LL6/i;",
+            "LV6/g;",
+            "TT;)TT;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;,
+            LL6/c;
+        }
+    .end annotation
+
+    invoke-virtual {p2, p0}, LV6/g;->v(LV6/j;)V
+
+    invoke-virtual {p0, p1, p2}, LV6/j;->e(LL6/i;LV6/g;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public g(LL6/i;LV6/g;Lg7/d;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;,
+            LL6/c;
+        }
+    .end annotation
+
+    invoke-virtual {p3, p1, p2}, Lg7/d;->b(LL6/i;LV6/g;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public h(Ljava/lang/String;)LY6/u;
+    .locals 3
+
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    const-string v1, "Cannot handle managed/back reference \'"
+
+    const-string v2, "\': type: value deserializer of type "
+
+    invoke-static {v1, p1, v2}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, " does not support them"
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public i()Ln7/a;
+    .locals 0
+
+    sget-object p0, Ln7/a;->c:Ln7/a;
+
+    return-object p0
+.end method
+
+.method public j(LV6/g;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            LV6/k;
+        }
+    .end annotation
+
+    invoke-virtual {p0, p1}, LV6/j;->b(LV6/g;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public k()LZ6/s;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public l()Ljava/lang/Class;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/lang/Class<",
+            "*>;"
+        }
+    .end annotation
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public m()Z
+    .locals 0
+
+    instance-of p0, p0, LY6/a;
+
+    return p0
+.end method
+
+.method public n()Lm7/f;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public o(LV6/f;)Ljava/lang/Boolean;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public p(Ln7/t;)LV6/j;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ln7/t;",
+            ")",
+            "LV6/j<",
+            "TT;>;"
+        }
+    .end annotation
+
+    return-object p0
 .end method

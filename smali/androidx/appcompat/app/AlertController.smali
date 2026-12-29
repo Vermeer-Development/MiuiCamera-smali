@@ -702,12 +702,11 @@
     :goto_3
     if-eqz v0, :cond_9
 
-    goto :goto_4
+    return-void
 
     :cond_9
     invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_4
     return-void
 .end method
 
@@ -755,7 +754,7 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/16 v1, 0x8
@@ -798,12 +797,11 @@
 
     invoke-virtual {p1, p0, v0, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -862,7 +860,7 @@
     invoke-virtual {v2, v3, v3}, Landroid/view/Window;->setFlags(II)V
 
     :cond_4
-    if-eqz v1, :cond_6
+    if-eqz v1, :cond_7
 
     iget-object v1, p0, Landroidx/appcompat/app/AlertController;->mWindow:Landroid/view/Window;
 
@@ -899,7 +897,7 @@
     :cond_5
     iget-object p0, p0, Landroidx/appcompat/app/AlertController;->mListView:Landroid/widget/ListView;
 
-    if-eqz p0, :cond_7
+    if-eqz p0, :cond_6
 
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
@@ -911,15 +909,14 @@
 
     iput p1, p0, Landroid/widget/LinearLayout$LayoutParams;->weight:F
 
-    goto :goto_1
-
     :cond_6
+    return-void
+
+    :cond_7
     const/16 p0, 0x8
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setVisibility(I)V
 
-    :cond_7
-    :goto_1
     return-void
 .end method
 
@@ -956,7 +953,7 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Landroidx/appcompat/app/AlertController;->mWindow:Landroid/view/Window;
@@ -1007,7 +1004,7 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p1, p0, Landroidx/appcompat/app/AlertController;->mIcon:Landroid/graphics/drawable/Drawable;
@@ -1018,7 +1015,7 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p1, p0, Landroidx/appcompat/app/AlertController;->mTitleView:Landroid/widget/TextView;
@@ -1053,7 +1050,7 @@
 
     invoke-virtual {p0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object v0, p0, Landroidx/appcompat/app/AlertController;->mWindow:Landroid/view/Window;
@@ -1072,7 +1069,6 @@
 
     invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1348,13 +1344,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v2
 
     :cond_0
-    const/4 v2, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v2
+    return p0
 .end method
 
 
@@ -1455,12 +1450,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1479,12 +1473,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1520,7 +1513,7 @@
 
     iput-object p5, p0, Landroidx/appcompat/app/AlertController;->mButtonPositiveIcon:Landroid/graphics/drawable/Drawable;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -1538,7 +1531,7 @@
 
     iput-object p5, p0, Landroidx/appcompat/app/AlertController;->mButtonNegativeIcon:Landroid/graphics/drawable/Drawable;
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iput-object p2, p0, Landroidx/appcompat/app/AlertController;->mButtonNeutralText:Ljava/lang/CharSequence;
@@ -1547,7 +1540,6 @@
 
     iput-object p5, p0, Landroidx/appcompat/app/AlertController;->mButtonNeutralIcon:Landroid/graphics/drawable/Drawable;
 
-    :goto_0
     return-void
 .end method
 
@@ -1597,7 +1589,7 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 p0, 0x8
@@ -1606,7 +1598,6 @@
     invoke-virtual {v0, p0}, Landroid/widget/ImageView;->setVisibility(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1636,7 +1627,7 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 p0, 0x8
@@ -1645,7 +1636,6 @@
     invoke-virtual {v1, p0}, Landroid/widget/ImageView;->setVisibility(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

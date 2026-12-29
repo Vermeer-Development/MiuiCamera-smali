@@ -1,75 +1,101 @@
 .class public final LMi/b;
-.super Landroid/animation/AnimatorListenerAdapter;
+.super Landroidx/core/view/AccessibilityDelegateCompat;
 .source "SourceFile"
 
 
 # instance fields
-.field public final synthetic a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
-
-.field public final synthetic b:Landroid/view/ViewPropertyAnimator;
-
-.field public final synthetic c:Landroid/view/View;
-
-.field public final synthetic d:Lmiuix/recyclerview/card/CardDefaultItemAnimator;
+.field public final synthetic a:LMi/c;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;Landroid/view/ViewPropertyAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Lmiuix/recyclerview/card/CardDefaultItemAnimator;)V
+.method public constructor <init>(LMi/c;)V
     .locals 0
 
-    iput-object p4, p0, LMi/b;->d:Lmiuix/recyclerview/card/CardDefaultItemAnimator;
+    iput-object p1, p0, LMi/b;->a:LMi/c;
 
-    iput-object p3, p0, LMi/b;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
-
-    iput-object p2, p0, LMi/b;->b:Landroid/view/ViewPropertyAnimator;
-
-    iput-object p1, p0, LMi/b;->c:Landroid/view/View;
-
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    invoke-direct {p0}, Landroidx/core/view/AccessibilityDelegateCompat;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
+.method public final dispatchPopulateAccessibilityEvent(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
     .locals 1
+    .param p1    # Landroid/view/View;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # Landroid/view/accessibility/AccessibilityEvent;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
 
-    iget-object p1, p0, LMi/b;->b:Landroid/view/ViewPropertyAnimator;
+    invoke-super {p0, p1, p2}, Landroidx/core/view/AccessibilityDelegateCompat;->dispatchPopulateAccessibilityEvent(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)Z
 
-    const/4 v0, 0x0
+    move-result p1
 
-    invoke-virtual {p1, v0}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {p2}, Landroid/view/accessibility/AccessibilityEvent;->getEventType()I
 
-    iget-object p1, p0, LMi/b;->c:Landroid/view/View;
+    move-result p2
 
-    const/high16 v0, 0x3f800000    # 1.0f
+    const/16 v0, 0x100
 
-    invoke-virtual {p1, v0}, Landroid/view/View;->setAlpha(F)V
+    if-eq p2, v0, :cond_1
 
-    iget-object p1, p0, LMi/b;->d:Lmiuix/recyclerview/card/CardDefaultItemAnimator;
+    const/high16 v0, 0x10000
 
-    iget-object p0, p0, LMi/b;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    if-ne p2, v0, :cond_0
 
-    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/SimpleItemAnimator;->dispatchRemoveFinished(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+    goto :goto_0
 
-    iget-object v0, p1, Lmiuix/recyclerview/card/CardDefaultItemAnimator;->j:Ljava/util/ArrayList;
+    :cond_0
+    return p1
 
-    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
+    :cond_1
+    :goto_0
+    iget-object p0, p0, LMi/b;->a:LMi/c;
 
-    invoke-virtual {p1}, Lmiuix/recyclerview/card/CardDefaultItemAnimator;->dispatchFinishedWhenDone()V
+    invoke-virtual {p0}, LMi/a;->a()V
 
-    return-void
+    return p1
 .end method
 
-.method public final onAnimationStart(Landroid/animation/Animator;)V
+.method public final onInitializeAccessibilityEvent(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
     .locals 0
+    .param p1    # Landroid/view/View;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # Landroid/view/accessibility/AccessibilityEvent;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
 
-    iget-object p1, p0, LMi/b;->d:Lmiuix/recyclerview/card/CardDefaultItemAnimator;
+    invoke-super {p0, p1, p2}, Landroidx/core/view/AccessibilityDelegateCompat;->onInitializeAccessibilityEvent(Landroid/view/View;Landroid/view/accessibility/AccessibilityEvent;)V
 
-    iget-object p0, p0, LMi/b;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    invoke-virtual {p2}, Landroid/view/accessibility/AccessibilityEvent;->getEventType()I
 
-    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/SimpleItemAnimator;->dispatchRemoveStarting(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+    move-result p1
+
+    const/16 p2, 0x100
+
+    if-eq p1, p2, :cond_1
+
+    const/high16 p2, 0x10000
+
+    if-ne p1, p2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
+    iget-object p0, p0, LMi/b;->a:LMi/c;
+
+    invoke-virtual {p0}, LMi/a;->a()V
 
     return-void
 .end method

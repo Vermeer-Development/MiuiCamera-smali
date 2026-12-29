@@ -157,7 +157,7 @@
 
     const-string p0, "image/*"
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     instance-of p0, p1, Landroidx/activity/result/contract/ActivityResultContracts$PickVisualMedia$VideoOnly;
@@ -166,7 +166,7 @@
 
     const-string/jumbo p0, "video/*"
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     instance-of p0, p1, Landroidx/activity/result/contract/ActivityResultContracts$PickVisualMedia$SingleMimeType;
@@ -179,7 +179,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     instance-of p0, p1, Landroidx/activity/result/contract/ActivityResultContracts$PickVisualMedia$ImageAndVideo;
@@ -188,11 +188,10 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 
     :cond_3
-    new-instance p0, Lkf/h;
+    new-instance p0, LCb/B;
 
     invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
@@ -214,12 +213,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -278,13 +276,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -303,12 +300,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -329,7 +325,7 @@
 
     if-lt p0, v0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     const/4 v0, 0x0
@@ -346,11 +342,8 @@
 
     if-lt p0, v2, :cond_1
 
-    goto :goto_0
+    return v1
 
     :cond_1
-    move v1, v0
-
-    :goto_0
-    return v1
+    return v0
 .end method

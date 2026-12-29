@@ -30,11 +30,7 @@
 
 # virtual methods
 .method public abstract getLibraryName()Ljava/lang/String;
-    .annotation runtime Ljavax/annotation/Nonnull;
-    .end annotation
 .end method
 
 .method public abstract getVersion()Ljava/lang/String;
-    .annotation runtime Ljavax/annotation/Nonnull;
-    .end annotation
 .end method

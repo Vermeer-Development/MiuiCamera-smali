@@ -41,7 +41,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     :try_start_0
@@ -63,7 +63,7 @@
 
     iput-object p1, p0, Lcom/xiaomi/onetrack/g/d;->e:Lorg/json/JSONArray;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const-string p1, "error"
@@ -132,7 +132,7 @@
 
     const-string v1, "\'}"
 
-    invoke-static {v0, p0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

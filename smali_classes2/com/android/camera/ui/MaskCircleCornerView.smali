@@ -57,7 +57,7 @@
 
 # virtual methods
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 11
+    .locals 8
 
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
@@ -81,11 +81,13 @@
 
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;)I
 
-    move-result v0
+    move-result p1
+
+    move-object v0, v1
 
     iget v1, p0, Lcom/android/camera/ui/MaskCircleCornerView;->c:F
 
-    add-float v5, v1, v2
+    add-float/2addr v2, v1
 
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
@@ -93,9 +95,9 @@
 
     int-to-float v1, v1
 
-    iget v2, p0, Lcom/android/camera/ui/MaskCircleCornerView;->d:F
+    iget v3, p0, Lcom/android/camera/ui/MaskCircleCornerView;->d:F
 
-    sub-float v6, v1, v2
+    sub-float v3, v1, v3
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
@@ -103,21 +105,19 @@
 
     int-to-float v1, v1
 
-    iget v2, p0, Lcom/android/camera/ui/MaskCircleCornerView;->e:F
+    iget v4, p0, Lcom/android/camera/ui/MaskCircleCornerView;->e:F
 
-    sub-float v7, v1, v2
+    sub-float v4, v1, v4
 
-    iget-object v10, p0, Lcom/android/camera/ui/MaskCircleCornerView;->a:Landroid/graphics/Paint;
+    iget-object v7, p0, Lcom/android/camera/ui/MaskCircleCornerView;->a:Landroid/graphics/Paint;
 
-    const/high16 v8, 0x41700000    # 15.0f
+    const/high16 v5, 0x41700000    # 15.0f
 
-    const/high16 v9, 0x41700000    # 15.0f
+    const/high16 v6, 0x41700000    # 15.0f
 
-    const/4 v4, 0x0
+    const/4 v1, 0x0
 
-    move-object v3, p1
-
-    invoke-virtual/range {v3 .. v10}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v0 .. v7}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
     iget-object v1, p0, Lcom/android/camera/ui/MaskCircleCornerView;->a:Landroid/graphics/Paint;
 
@@ -129,21 +129,21 @@
 
     move-result v1
 
-    int-to-float v5, v1
+    int-to-float v3, v1
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
-    int-to-float v6, v1
+    int-to-float v4, v1
 
-    iget-object v7, p0, Lcom/android/camera/ui/MaskCircleCornerView;->a:Landroid/graphics/Paint;
+    iget-object v5, p0, Lcom/android/camera/ui/MaskCircleCornerView;->a:Landroid/graphics/Paint;
 
-    const/4 v3, 0x0
+    const/4 v1, 0x0
 
-    move-object v2, p1
+    const/4 v2, 0x0
 
-    invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     iget-object p0, p0, Lcom/android/camera/ui/MaskCircleCornerView;->a:Landroid/graphics/Paint;
 
@@ -151,7 +151,7 @@
 
     invoke-virtual {p0, v1}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
 
-    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     return-void
 .end method

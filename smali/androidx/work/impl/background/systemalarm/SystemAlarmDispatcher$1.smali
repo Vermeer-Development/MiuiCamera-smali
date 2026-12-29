@@ -217,10 +217,9 @@
 
     invoke-direct {v1, p0}, Landroidx/work/impl/background/systemalarm/SystemAlarmDispatcher$DequeueAndCheckForCompletion;-><init>(Landroidx/work/impl/background/systemalarm/SystemAlarmDispatcher;)V
 
-    :goto_0
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception v0
@@ -278,6 +277,8 @@
 
     invoke-direct {v1, p0}, Landroidx/work/impl/background/systemalarm/SystemAlarmDispatcher$DequeueAndCheckForCompletion;-><init>(Landroidx/work/impl/background/systemalarm/SystemAlarmDispatcher;)V
 
+    invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
     goto :goto_0
 
     :catchall_1
@@ -330,7 +331,7 @@
     throw v0
 
     :cond_0
-    :goto_1
+    :goto_0
     return-void
 
     :catchall_2

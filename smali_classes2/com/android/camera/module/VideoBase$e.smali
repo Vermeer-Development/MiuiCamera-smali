@@ -15,12 +15,12 @@
 
 
 # virtual methods
-.method public abstract a(Ljava/util/List;)V
+.method public abstract b(Ljava/util/List;)V
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/List<",
-            "Lj3/b$a;",
+            "Ll3/b$a;",
             ">;)V"
         }
     .end annotation

@@ -1,94 +1,158 @@
-.class public final Lcom/xiaomi/microfilm/vlog/vv/n;
-.super Ljava/lang/Object;
+.class public abstract Lcom/xiaomi/microfilm/vlog/vv/n;
+.super Lj0/c;
 .source "SourceFile"
 
-# interfaces
-.implements Lio/reactivex/CompletableOnSubscribe;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lj0/c;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final TAG:Ljava/lang/String; = "ProcessingWorkspace"
 
 
 # instance fields
-.field public final synthetic a:Ljava/lang/String;
-
-.field public final synthetic b:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;
+.field protected mItemList:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;Ljava/lang/String;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()V"
-        }
-    .end annotation
+.method public constructor <init>()V
+    .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lj0/c;-><init>()V
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->b:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;
+    new-instance v0, Ljava/util/ArrayList;
 
-    iput-object p2, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->a:Ljava/lang/String;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final subscribe(Lio/reactivex/CompletableEmitter;)V
-    .locals 3
-    .annotation system Ldalvik/annotation/Throws;
+.method public achieveEndOfCycle()Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public abstract add(Ljava/lang/Object;)V
+    .annotation system Ldalvik/annotation/Signature;
         value = {
-            Ljava/lang/Exception;
+            "(TT;)V"
+        }
+    .end annotation
+.end method
+
+.method public final getList()Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "TT;>;"
         }
     .end annotation
 
-    invoke-static {}, LY3/a;->a()LY3/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    move-result-object v0
+    return-object p0
+.end method
 
-    if-eqz v0, :cond_2
+.method public abstract getWorkspaceDir()Ljava/lang/String;
+.end method
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->a:Ljava/lang/String;
+.method public isEmpty()Z
+    .locals 0
 
-    invoke-static {v1}, Ll4/A;->B(Ljava/lang/String;)Z
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    move-result v2
+    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
 
-    if-eqz v2, :cond_1
+    move-result p0
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->b:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;
+    return p0
+.end method
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;->s0:Lp4/a;
+.method public abstract remove(Ljava/lang/Object;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+.end method
+
+.method public abstract restoreWorkspace(I)Z
+.end method
+
+.method public rollbackData()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final validWorkspaceDir()V
+    .locals 2
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    new-instance v0, Ljava/io/File;
+
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/vv/n;->getWorkspaceDir()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0}, Ljava/io/File;->exists()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v0}, Ljava/io/File;->isDirectory()Z
+
+    move-result v1
 
     if-nez v1, :cond_0
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;->Ce(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;)Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/io/File;->delete()Z
+
+    :cond_0
+    invoke-virtual {v0}, Ljava/io/File;->exists()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/vv/n;->getWorkspaceDir()Ljava/lang/String;
 
     move-result-object p0
 
-    const/4 p1, 0x0
+    filled-new-array {p0}, [Ljava/lang/String;
 
-    new-array p1, p1, [Ljava/lang/Object;
+    move-result-object p0
 
-    const-string v0, "videoFile is NULL, will not save"
-
-    invoke-static {p0, v0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return-void
-
-    :cond_0
-    invoke-virtual {v1}, Lp4/a;->h()Landroid/net/Uri;
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;->s0:Lp4/a;
-
-    invoke-interface {v0, p0}, LY3/f;->x(Lp4/a;)V
-
-    goto :goto_0
+    invoke-static {p0}, Llc/x;->k([Ljava/lang/String;)V
 
     :cond_1
-    invoke-interface {v0, v1}, LY3/f;->r(Ljava/lang/String;)V
-
-    :cond_2
-    :goto_0
-    invoke-interface {p1}, Lio/reactivex/CompletableEmitter;->onComplete()V
-
     return-void
 .end method

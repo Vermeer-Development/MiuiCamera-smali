@@ -34,13 +34,13 @@
 .method public final call()Ljava/lang/Object;
     .locals 2
 
-    iget-object v0, p0, Lcom/google/firebase/concurrent/l;->c:Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;
+    iget-object v0, p0, Lcom/google/firebase/concurrent/l;->a:Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;
 
-    iget-object v1, p0, Lcom/google/firebase/concurrent/l;->a:Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;
+    iget-object v1, p0, Lcom/google/firebase/concurrent/l;->b:Ljava/util/concurrent/Callable;
 
-    iget-object p0, p0, Lcom/google/firebase/concurrent/l;->b:Ljava/util/concurrent/Callable;
+    iget-object p0, p0, Lcom/google/firebase/concurrent/l;->c:Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;
 
-    invoke-static {v1, p0, v0}, Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;->g(Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;Ljava/util/concurrent/Callable;Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;)Ljava/util/concurrent/Future;
+    invoke-static {v0, v1, p0}, Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;->g(Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;Ljava/util/concurrent/Callable;Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;)Ljava/util/concurrent/Future;
 
     move-result-object p0
 

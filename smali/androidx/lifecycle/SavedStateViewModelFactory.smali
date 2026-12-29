@@ -38,7 +38,7 @@
         "(Ljava/lang/String;Ljava/lang/Class;)Landroidx/lifecycle/ViewModel;",
         "(Ljava/lang/Class;)Landroidx/lifecycle/ViewModel;",
         "viewModel",
-        "Lkf/A;",
+        "Lnf/x;",
         "onRequery",
         "(Landroidx/lifecycle/ViewModel;)V",
         "Landroid/app/Application;",
@@ -95,7 +95,7 @@
 .method public constructor <init>(Landroid/app/Application;Landroidx/savedstate/SavedStateRegistryOwner;)V
     .locals 1
 
-    const-string v0, "owner"
+    const-string/jumbo v0, "owner"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -115,7 +115,7 @@
         }
     .end annotation
 
-    const-string v0, "owner"
+    const-string/jumbo v0, "owner"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -331,7 +331,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     .line 10
     :cond_2
@@ -347,7 +347,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     .line 11
     :cond_3
@@ -360,7 +360,6 @@
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
     .line 13
@@ -461,7 +460,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     .line 23
     :cond_1
@@ -475,7 +474,6 @@
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
     .line 24
@@ -513,7 +511,7 @@
 
     move-result-object p0
 
-    goto :goto_2
+    goto :goto_1
 
     .line 28
     :cond_3
@@ -530,7 +528,7 @@
     move-result-object p0
 
     .line 29
-    :goto_2
+    :goto_1
     const-string p2, "androidx.lifecycle.savedstate.vm.tag"
 
     .line 30

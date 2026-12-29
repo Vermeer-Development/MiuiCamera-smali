@@ -60,7 +60,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -156,11 +156,6 @@
 
     return-object v0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_1
     new-instance v0, Lorg/json/JSONObject;
 
@@ -172,7 +167,9 @@
 
     return-object p2
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/RuntimeException;
 
     invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
@@ -181,7 +178,7 @@
 .end method
 
 .method private assignClassMemberVariable(Landroid/content/Context;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)Z
-    .locals 17
+    .locals 22
 
     move-object/from16 v0, p0
 
@@ -200,7 +197,7 @@
     const/4 v7, 0x0
 
     :try_start_0
-    invoke-virtual/range {p2 .. p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object v8
 
@@ -259,9 +256,7 @@
     :catch_0
     move-exception v0
 
-    move v5, v7
-
-    goto/16 :goto_6
+    goto/16 :goto_4
 
     :cond_0
     :goto_0
@@ -274,19 +269,25 @@
 
     const-string v15, "class java.lang.String"
 
-    const-string v14, "class [I"
+    const/16 v16, 0xd
 
-    const-string v9, "class android.graphics.Rect"
+    const-string v11, "class [I"
 
-    const-string v11, "class java.lang.Long"
+    const/16 v17, 0xb
+
+    const-string v13, "class android.graphics.Rect"
+
+    const/16 v18, 0xe
+
+    const-string v14, "class java.lang.Long"
 
     sparse-switch v6, :sswitch_data_0
 
-    goto/16 :goto_1
+    goto/16 :goto_2
 
     :sswitch_0
     :try_start_2
-    invoke-virtual {v10, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v10, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v6
 
@@ -294,7 +295,10 @@
 
     const/16 v6, 0x14
 
-    goto/16 :goto_2
+    :goto_1
+    move/from16 v19, v9
+
+    goto/16 :goto_3
 
     :sswitch_1
     const-string v6, "class java.util.concurrent.ConcurrentHashMap"
@@ -307,7 +311,7 @@
 
     const/16 v6, 0x1b
 
-    goto/16 :goto_2
+    goto :goto_1
 
     :sswitch_2
     const-string v6, "class android.graphics.RectF"
@@ -320,7 +324,7 @@
 
     const/16 v6, 0x15
 
-    goto/16 :goto_2
+    goto :goto_1
 
     :sswitch_3
     const-string v6, "class java.util.ArrayList"
@@ -333,7 +337,7 @@
 
     const/16 v6, 0x1a
 
-    goto/16 :goto_2
+    goto :goto_1
 
     :sswitch_4
     const-string v6, "class java.lang.Boolean"
@@ -346,7 +350,7 @@
 
     const/16 v6, 0x8
 
-    goto/16 :goto_2
+    goto :goto_1
 
     :sswitch_5
     const-string v6, "class android.util.Size"
@@ -359,10 +363,10 @@
 
     const/16 v6, 0x11
 
-    goto/16 :goto_2
+    goto :goto_1
 
     :sswitch_6
-    invoke-virtual {v10, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v10, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v6
 
@@ -370,7 +374,7 @@
 
     const/16 v6, 0x13
 
-    goto/16 :goto_2
+    goto :goto_1
 
     :sswitch_7
     const-string v6, "class [B"
@@ -383,7 +387,7 @@
 
     const/16 v6, 0x12
 
-    goto/16 :goto_2
+    goto :goto_1
 
     :sswitch_8
     invoke-virtual {v10, v15}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -394,7 +398,7 @@
 
     const/16 v6, 0x10
 
-    goto/16 :goto_2
+    goto :goto_1
 
     :sswitch_9
     const-string v6, "class java.lang.Short"
@@ -407,7 +411,7 @@
 
     const/16 v6, 0xa
 
-    goto/16 :goto_2
+    goto :goto_1
 
     :sswitch_a
     const-string v6, "class java.lang.Float"
@@ -418,9 +422,11 @@
 
     if-eqz v6, :cond_1
 
-    const/16 v6, 0xe
+    move/from16 v19, v9
 
-    goto/16 :goto_2
+    move/from16 v6, v18
+
+    goto/16 :goto_3
 
     :sswitch_b
     const-string v6, "class android.hardware.camera2.params.MeteringRectangle"
@@ -433,7 +439,7 @@
 
     const/16 v6, 0x19
 
-    goto/16 :goto_2
+    goto :goto_1
 
     :sswitch_c
     const-string v6, "class java.lang.Double"
@@ -446,7 +452,7 @@
 
     const/16 v6, 0xf
 
-    goto/16 :goto_2
+    goto/16 :goto_1
 
     :sswitch_d
     const-string v6, "class android.graphics.PointF"
@@ -459,7 +465,7 @@
 
     const/16 v6, 0x16
 
-    goto/16 :goto_2
+    goto/16 :goto_1
 
     :sswitch_e
     const-string v6, "short"
@@ -472,7 +478,7 @@
 
     const/4 v6, 0x2
 
-    goto/16 :goto_2
+    goto/16 :goto_1
 
     :sswitch_f
     const-string v6, "float"
@@ -485,7 +491,7 @@
 
     const/4 v6, 0x6
 
-    goto/16 :goto_2
+    goto/16 :goto_1
 
     :sswitch_10
     const-string v6, "boolean"
@@ -498,7 +504,7 @@
 
     move v6, v7
 
-    goto/16 :goto_2
+    goto/16 :goto_1
 
     :sswitch_11
     const-string v6, "long"
@@ -511,7 +517,7 @@
 
     const/4 v6, 0x4
 
-    goto/16 :goto_2
+    goto/16 :goto_1
 
     :sswitch_12
     const-string v6, "char"
@@ -524,7 +530,7 @@
 
     const/4 v6, 0x5
 
-    goto :goto_2
+    goto/16 :goto_1
 
     :sswitch_13
     const-string v6, "byte"
@@ -535,9 +541,11 @@
 
     if-eqz v6, :cond_1
 
-    const/4 v6, 0x1
+    move v6, v9
 
-    goto :goto_2
+    move/from16 v19, v6
+
+    goto :goto_3
 
     :sswitch_14
     const-string v6, "int"
@@ -550,7 +558,7 @@
 
     const/4 v6, 0x3
 
-    goto :goto_2
+    goto/16 :goto_1
 
     :sswitch_15
     const-string v6, "class android.graphics.Bitmap"
@@ -563,7 +571,7 @@
 
     const/16 v6, 0x17
 
-    goto :goto_2
+    goto/16 :goto_1
 
     :sswitch_16
     const-string v6, "class java.lang.Integer"
@@ -574,12 +582,14 @@
 
     if-eqz v6, :cond_1
 
-    const/16 v6, 0xb
+    move/from16 v19, v9
 
-    goto :goto_2
+    move/from16 v6, v17
+
+    goto :goto_3
 
     :sswitch_17
-    invoke-virtual {v10, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v10, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v6
 
@@ -587,7 +597,7 @@
 
     const/16 v6, 0xc
 
-    goto :goto_2
+    goto/16 :goto_1
 
     :sswitch_18
     const-string v6, "class java.lang.Byte"
@@ -600,7 +610,7 @@
 
     const/16 v6, 0x9
 
-    goto :goto_2
+    goto/16 :goto_1
 
     :sswitch_19
     const-string v6, "double"
@@ -613,7 +623,7 @@
 
     const/4 v6, 0x7
 
-    goto :goto_2
+    goto/16 :goto_1
 
     :sswitch_1a
     const-string v6, "class java.lang.Character"
@@ -624,9 +634,11 @@
 
     if-eqz v6, :cond_1
 
-    const/16 v6, 0xd
+    move/from16 v19, v9
 
-    goto :goto_2
+    move/from16 v6, v16
+
+    goto :goto_3
 
     :sswitch_1b
     const-string v6, "class android.location.Location"
@@ -642,27 +654,29 @@
 
     const/16 v6, 0x18
 
-    goto :goto_2
+    goto/16 :goto_1
 
     :cond_1
-    :goto_1
+    :goto_2
     const/4 v6, -0x1
 
-    :goto_2
-    const-string v13, ", valueType: "
+    goto/16 :goto_1
+
+    :goto_3
+    const-string v9, ", valueType: "
 
     const-string v7, "_"
 
-    move-object/from16 v16, v15
+    move/from16 v21, v6
 
-    const-string v15, "assign class member variable, fieldType: "
+    const-string v6, "assign class member variable, fieldType: "
 
-    packed-switch v6, :pswitch_data_0
+    packed-switch v21, :pswitch_data_0
 
-    move-object/from16 v6, p1
+    move-object/from16 v15, p1
 
     :try_start_3
-    invoke-direct {v0, v6, v2, v3}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->analysisConfusionTypeMemberValue(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-direct {v0, v15, v2, v3}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->analysisConfusionTypeMemberValue(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -670,17 +684,7 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    :goto_3
-    const/4 v2, 0x1
-
-    goto/16 :goto_5
-
-    :catch_1
-    move-exception v0
-
-    const/4 v5, 0x0
-
-    goto/16 :goto_6
+    return v19
 
     :cond_2
     new-instance v0, Ljava/lang/StringBuilder;
@@ -709,10 +713,7 @@
 
     invoke-static {v4, v0, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_4
-    const/4 v7, 0x0
-
-    goto/16 :goto_7
+    return v1
 
     :pswitch_0
     const-string v2, "TypeMapKey_"
@@ -721,9 +722,7 @@
 
     move-result v2
 
-    const/16 v5, 0xb
-
-    add-int/2addr v2, v5
+    add-int/lit8 v2, v2, 0xb
 
     invoke-virtual {v3, v7, v2}, Ljava/lang/String;->indexOf(Ljava/lang/String;I)I
 
@@ -739,37 +738,33 @@
 
     move-result v5
 
-    const/16 v6, 0xd
-
-    add-int/2addr v5, v6
+    add-int/lit8 v5, v5, 0xd
 
     invoke-virtual {v3, v7, v5}, Ljava/lang/String;->indexOf(Ljava/lang/String;I)I
 
-    move-result v6
+    move-result v7
 
-    invoke-virtual {v3, v5, v6}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+    invoke-virtual {v3, v5, v7}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
     move-result-object v5
 
-    const/4 v7, 0x1
+    add-int/lit8 v7, v7, 0x1
 
-    add-int/2addr v6, v7
+    invoke-virtual {v3, v7}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
-    invoke-virtual {v3, v6}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+    move-result-object v7
 
-    move-result-object v6
+    invoke-virtual {v14, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    invoke-virtual {v11, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result v15
 
-    move-result v7
+    if-eqz v15, :cond_3
 
-    if-eqz v7, :cond_3
+    invoke-virtual {v11, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    invoke-virtual {v14, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    move-result v11
 
-    move-result v7
-
-    if-eqz v7, :cond_3
+    if-eqz v11, :cond_3
 
     new-instance v2, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$3;
 
@@ -779,7 +774,7 @@
 
     move-result-object v2
 
-    invoke-virtual {v0, v6, v2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->stringToObjectViaGson(Ljava/lang/String;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+    invoke-virtual {v0, v7, v2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->stringToObjectViaGson(Ljava/lang/String;Ljava/lang/reflect/Type;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -787,20 +782,20 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto :goto_3
+    return v19
 
     :cond_3
-    invoke-virtual {v11, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v14, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v7
+    move-result v11
 
-    if-eqz v7, :cond_4
+    if-eqz v11, :cond_4
 
-    invoke-virtual {v9, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v13, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v7
+    move-result v11
 
-    if-eqz v7, :cond_4
+    if-eqz v11, :cond_4
 
     new-instance v2, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$4;
 
@@ -810,7 +805,7 @@
 
     move-result-object v2
 
-    invoke-virtual {v0, v6, v2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->stringToObjectViaGson(Ljava/lang/String;Ljava/lang/reflect/Type;)Ljava/lang/Object;
+    invoke-virtual {v0, v7, v2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->stringToObjectViaGson(Ljava/lang/String;Ljava/lang/reflect/Type;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -818,12 +813,12 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_3
+    return v19
 
     :cond_4
     new-instance v0, Ljava/lang/StringBuilder;
 
-    invoke-direct {v0, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -833,7 +828,7 @@
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -851,18 +846,18 @@
 
     invoke-static {v4, v0, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_4
+    return v1
 
     :pswitch_1
+    move-object/from16 v21, v15
+
     const-string v2, "TypeArrayList_"
 
     invoke-virtual {v3, v2}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I
 
     move-result v2
 
-    const/16 v5, 0xe
-
-    add-int/2addr v2, v5
+    add-int/lit8 v2, v2, 0xe
 
     invoke-virtual {v3, v7, v2}, Ljava/lang/String;->indexOf(Ljava/lang/String;I)I
 
@@ -872,21 +867,19 @@
 
     move-result-object v2
 
-    const/4 v6, 0x1
-
-    add-int/2addr v5, v6
+    add-int/lit8 v5, v5, 0x1
 
     invoke-virtual {v3, v5}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v5
 
-    move-object/from16 v6, v16
+    move-object/from16 v7, v21
 
-    invoke-virtual {v6, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v7, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v6
+    move-result v7
 
-    if-eqz v6, :cond_5
+    if-eqz v7, :cond_5
 
     new-instance v2, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$2;
 
@@ -904,16 +897,16 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_3
+    return v19
 
     :cond_5
     new-instance v0, Ljava/lang/StringBuilder;
 
-    invoke-direct {v0, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -931,13 +924,13 @@
 
     invoke-static {v4, v0, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_3
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_3 .. :try_end_3} :catch_1
-    .catch Ljava/lang/IllegalAccessException; {:try_start_3 .. :try_end_3} :catch_1
+    .catch Ljava/lang/NoSuchFieldException; {:try_start_3 .. :try_end_3} :catch_0
+    .catch Ljava/lang/IllegalAccessException; {:try_start_3 .. :try_end_3} :catch_0
 
-    goto/16 :goto_4
+    return v1
 
     :pswitch_2
-    move-object/from16 v6, p1
+    move-object/from16 v15, p1
 
     :try_start_4
     new-instance v2, Lorg/json/JSONObject;
@@ -952,7 +945,7 @@
 
     check-cast v3, Ljava/lang/String;
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
+    invoke-virtual {v15}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
 
     move-result-object v5
 
@@ -974,13 +967,13 @@
 
     invoke-virtual {v8, v1, v3}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
     :try_end_4
-    .catch Lorg/json/JSONException; {:try_start_4 .. :try_end_4} :catch_2
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_4 .. :try_end_4} :catch_1
-    .catch Ljava/lang/IllegalAccessException; {:try_start_4 .. :try_end_4} :catch_1
+    .catch Lorg/json/JSONException; {:try_start_4 .. :try_end_4} :catch_1
+    .catch Ljava/lang/NoSuchFieldException; {:try_start_4 .. :try_end_4} :catch_0
+    .catch Ljava/lang/IllegalAccessException; {:try_start_4 .. :try_end_4} :catch_0
 
-    goto/16 :goto_3
+    return v19
 
-    :catch_2
+    :catch_1
     move-exception v0
 
     :try_start_5
@@ -991,9 +984,9 @@
     throw v1
 
     :pswitch_3
-    move-object/from16 v6, p1
+    move-object/from16 v15, p1
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
+    invoke-virtual {v15}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
 
     move-result-object v2
 
@@ -1005,31 +998,31 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_3
+    return v19
 
     :pswitch_4
-    const/4 v2, 0x1
+    move/from16 v2, v19
 
     invoke-virtual {v0, v3, v2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->stringToByteArray(Ljava/lang/String;Z)[B
 
     move-result-object v0
 
-    array-length v2, v0
+    array-length v3, v0
 
-    const/4 v3, 0x0
+    const/4 v5, 0x0
 
-    invoke-static {v0, v3, v2}, Landroid/graphics/BitmapFactory;->decodeByteArray([BII)Landroid/graphics/Bitmap;
+    invoke-static {v0, v5, v3}, Landroid/graphics/BitmapFactory;->decodeByteArray([BII)Landroid/graphics/Bitmap;
 
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_3
+    return v2
 
     :pswitch_5
-    move-object/from16 v6, p1
+    move-object/from16 v15, p1
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
+    invoke-virtual {v15}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
 
     move-result-object v2
 
@@ -1041,12 +1034,14 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_3
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_6
-    move-object/from16 v6, p1
+    move-object/from16 v15, p1
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
+    invoke-virtual {v15}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
 
     move-result-object v2
 
@@ -1058,12 +1053,14 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_3
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_7
-    move-object/from16 v6, p1
+    move-object/from16 v15, p1
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
+    invoke-virtual {v15}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
 
     move-result-object v2
 
@@ -1075,7 +1072,9 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_3
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_8
     new-instance v2, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$1;
@@ -1094,10 +1093,12 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_3
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_9
-    const/4 v2, 0x1
+    move/from16 v2, v19
 
     invoke-virtual {v0, v3, v2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->stringToByteArray(Ljava/lang/String;Z)[B
 
@@ -1105,51 +1106,45 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_5
+    return v2
 
     :pswitch_a
-    const/4 v2, 0x1
-
-    invoke-static/range {p4 .. p4}, Landroid/util/Size;->parseSize(Ljava/lang/String;)Landroid/util/Size;
+    invoke-static {v3}, Landroid/util/Size;->parseSize(Ljava/lang/String;)Landroid/util/Size;
 
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_b
-    const/4 v2, 0x1
-
     invoke-virtual {v8, v1, v3}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_5
+    return v19
 
     :pswitch_c
-    const/4 v2, 0x1
-
-    invoke-static/range {p4 .. p4}, Ljava/lang/Double;->valueOf(Ljava/lang/String;)Ljava/lang/Double;
+    invoke-static {v3}, Ljava/lang/Double;->valueOf(Ljava/lang/String;)Ljava/lang/Double;
 
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_5
+    return v19
 
     :pswitch_d
-    const/4 v2, 0x1
-
-    invoke-static/range {p4 .. p4}, Ljava/lang/Float;->valueOf(Ljava/lang/String;)Ljava/lang/Float;
+    invoke-static {v3}, Ljava/lang/Float;->valueOf(Ljava/lang/String;)Ljava/lang/Float;
 
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_e
-    const/4 v2, 0x1
-
     const/4 v5, 0x0
 
     invoke-virtual {v3, v5}, Ljava/lang/String;->charAt(I)C
@@ -1162,82 +1157,82 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_f
-    const/4 v2, 0x1
-
-    invoke-static/range {p4 .. p4}, Ljava/lang/Long;->valueOf(Ljava/lang/String;)Ljava/lang/Long;
+    invoke-static {v3}, Ljava/lang/Long;->valueOf(Ljava/lang/String;)Ljava/lang/Long;
 
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_10
-    const/4 v2, 0x1
-
-    invoke-static/range {p4 .. p4}, Ljava/lang/Integer;->valueOf(Ljava/lang/String;)Ljava/lang/Integer;
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(Ljava/lang/String;)Ljava/lang/Integer;
 
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_11
-    const/4 v2, 0x1
-
-    invoke-static/range {p4 .. p4}, Ljava/lang/Short;->valueOf(Ljava/lang/String;)Ljava/lang/Short;
+    invoke-static {v3}, Ljava/lang/Short;->valueOf(Ljava/lang/String;)Ljava/lang/Short;
 
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_12
-    const/4 v2, 0x1
-
-    invoke-static/range {p4 .. p4}, Ljava/lang/Byte;->valueOf(Ljava/lang/String;)Ljava/lang/Byte;
+    invoke-static {v3}, Ljava/lang/Byte;->valueOf(Ljava/lang/String;)Ljava/lang/Byte;
 
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_13
-    const/4 v2, 0x1
-
-    invoke-static/range {p4 .. p4}, Ljava/lang/Boolean;->valueOf(Ljava/lang/String;)Ljava/lang/Boolean;
+    invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Ljava/lang/String;)Ljava/lang/Boolean;
 
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto/16 :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_14
-    const/4 v2, 0x1
+    invoke-static {v3}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
 
-    invoke-static/range {p4 .. p4}, Ljava/lang/Double;->parseDouble(Ljava/lang/String;)D
+    move-result-wide v2
 
-    move-result-wide v5
-
-    invoke-static {v5, v6}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+    invoke-static {v2, v3}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_15
-    const/4 v2, 0x1
-
-    invoke-static/range {p4 .. p4}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
+    invoke-static {v3}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
 
     move-result v0
 
@@ -1246,18 +1241,14 @@
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
-    :try_end_5
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_5 .. :try_end_5} :catch_1
-    .catch Ljava/lang/IllegalAccessException; {:try_start_5 .. :try_end_5} :catch_1
 
-    goto :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_16
-    const/4 v2, 0x1
-
     const/4 v5, 0x0
 
-    :try_start_6
     invoke-virtual {v3, v5}, Ljava/lang/String;->charAt(I)C
 
     move-result v0
@@ -1268,36 +1259,27 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto :goto_5
+    const/16 v19, 0x1
 
-    :catch_3
-    move-exception v0
-
-    goto :goto_6
+    return v19
 
     :pswitch_17
-    const/4 v2, 0x1
+    invoke-static {v3}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
-    const/4 v5, 0x0
+    move-result-wide v2
 
-    invoke-static/range {p4 .. p4}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
-
-    move-result-wide v6
-
-    invoke-static {v6, v7}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_18
-    const/4 v2, 0x1
-
-    const/4 v5, 0x0
-
-    invoke-static/range {p4 .. p4}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    invoke-static {v3}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
     move-result v0
 
@@ -1307,14 +1289,12 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_19
-    const/4 v2, 0x1
-
-    const/4 v5, 0x0
-
-    invoke-static/range {p4 .. p4}, Ljava/lang/Short;->parseShort(Ljava/lang/String;)S
+    invoke-static {v3}, Ljava/lang/Short;->parseShort(Ljava/lang/String;)S
 
     move-result v0
 
@@ -1324,14 +1304,12 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_1a
-    const/4 v2, 0x1
-
-    const/4 v5, 0x0
-
-    invoke-static/range {p4 .. p4}, Ljava/lang/Byte;->parseByte(Ljava/lang/String;)B
+    invoke-static {v3}, Ljava/lang/Byte;->parseByte(Ljava/lang/String;)B
 
     move-result v0
 
@@ -1341,14 +1319,12 @@
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    goto :goto_5
+    const/16 v19, 0x1
+
+    return v19
 
     :pswitch_1b
-    const/4 v2, 0x1
-
-    const/4 v5, 0x0
-
-    invoke-static/range {p4 .. p4}, Ljava/lang/Boolean;->parseBoolean(Ljava/lang/String;)Z
+    invoke-static {v3}, Ljava/lang/Boolean;->parseBoolean(Ljava/lang/String;)Z
 
     move-result v0
 
@@ -1357,24 +1333,22 @@
     move-result-object v0
 
     invoke-virtual {v8, v1, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
-    :try_end_6
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_6 .. :try_end_6} :catch_3
-    .catch Ljava/lang/IllegalAccessException; {:try_start_6 .. :try_end_6} :catch_3
+    :try_end_5
+    .catch Ljava/lang/NoSuchFieldException; {:try_start_5 .. :try_end_5} :catch_0
+    .catch Ljava/lang/IllegalAccessException; {:try_start_5 .. :try_end_5} :catch_0
 
-    :goto_5
-    move v7, v2
+    const/16 v19, 0x1
 
-    goto :goto_7
+    return v19
 
-    :goto_6
+    :goto_4
     const-string v1, "assign class member variable, e: "
 
     invoke-static {v4, v1, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    move v7, v5
+    const/16 v20, 0x0
 
-    :goto_7
-    return v7
+    return v20
 
     :sswitch_data_0
     .sparse-switch
@@ -1640,16 +1614,13 @@
 
     goto/16 :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_6
-
     :cond_4
     :goto_5
     return-object v3
 
-    :goto_6
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/RuntimeException;
 
     invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
@@ -1657,15 +1628,17 @@
     throw p1
 .end method
 
-.method private createParallelTaskData(Landroid/content/Context;Lorg/json/JSONObject;)Laa/o;
+.method private createParallelTaskData(Landroid/content/Context;Lorg/json/JSONObject;)Lca/n;
     .locals 3
 
     :try_start_0
-    const-class v0, Laa/o;
+    const-class v0, Lca/n;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v2, v1, [Ljava/lang/Class;
+
+    invoke-virtual {v0, v2}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object v0
 
@@ -1673,11 +1646,13 @@
 
     invoke-virtual {v0, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
+    new-array v1, v1, [Ljava/lang/Object;
+
     invoke-virtual {v0, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Laa/o;
+    check-cast v0, Lca/n;
     :try_end_0
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_0
@@ -1753,7 +1728,7 @@
     return v4
 
     :cond_1
-    invoke-static {v4, p1}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v4, p1}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -1820,7 +1795,7 @@
 
     move-result-object v2
 
-    invoke-static {}, Ltb/b;->c()Ltb/b;
+    invoke-static {}, Lvb/b;->c()Lvb/b;
 
     move-result-object v3
 
@@ -1829,7 +1804,7 @@
     monitor-enter v3
 
     :try_start_0
-    iget-object v6, v3, Ltb/b;->a:Ljava/util/HashMap;
+    iget-object v6, v3, Lvb/b;->a:Ljava/util/HashMap;
 
     new-instance v7, Ljava/lang/StringBuilder;
 
@@ -1861,7 +1836,7 @@
     invoke-direct {v3, p1}, Ljava/io/ByteArrayInputStream;-><init>([B)V
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
-    .catch Lh/c; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Lj/c; {:try_start_1 .. :try_end_1} :catch_0
 
     :try_start_2
     new-instance p1, Ljava/io/ByteArrayOutputStream;
@@ -1871,19 +1846,19 @@
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
     :try_start_3
-    invoke-static {p2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;->b(Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;)Lh/d;
+    invoke-static {p2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;->b(Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;)Lj/d;
 
     move-result-object v1
 
     if-nez v1, :cond_0
 
-    sget v1, Lu6/b;->a:I
+    sget v1, Lw6/b;->a:I
 
-    sget-object v1, Lh/e;->a:Li/r;
+    sget-object v1, Lj/e;->a:Lk/p;
 
-    new-instance v1, Li/m;
+    new-instance v1, Lk/k;
 
-    invoke-direct {v1}, Li/m;-><init>()V
+    invoke-direct {v1}, Lk/k;-><init>()V
 
     const-string v4, "http://ns.xiaomi.com/photos/1.0/camera/"
 
@@ -1893,7 +1868,7 @@
 
     move-result-object v6
 
-    invoke-virtual {v1, v4, v5, v6}, Li/m;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-virtual {v1, v4, v5, v6}, Lk/k;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
 
     goto :goto_0
 
@@ -1904,7 +1879,7 @@
 
     :cond_0
     :goto_0
-    invoke-static {v3, p1, v1}, Lu6/b;->e(Ljava/io/ByteArrayInputStream;Ljava/io/ByteArrayOutputStream;Lh/d;)V
+    invoke-static {v3, p1, v1}, Lw6/b;->e(Ljava/io/ByteArrayInputStream;Ljava/io/ByteArrayOutputStream;Lj/d;)V
 
     invoke-static {p2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;->a(Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;)[B
 
@@ -1929,7 +1904,7 @@
     invoke-virtual {v3}, Ljava/io/ByteArrayInputStream;->close()V
     :try_end_5
     .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_0
-    .catch Lh/c; {:try_start_5 .. :try_end_5} :catch_0
+    .catch Lj/c; {:try_start_5 .. :try_end_5} :catch_0
 
     goto :goto_6
 
@@ -1980,7 +1955,7 @@
     throw p1
     :try_end_9
     .catch Ljava/io/IOException; {:try_start_9 .. :try_end_9} :catch_0
-    .catch Lh/c; {:try_start_9 .. :try_end_9} :catch_0
+    .catch Lj/c; {:try_start_9 .. :try_end_9} :catch_0
 
     :goto_5
     const-string p2, "ParallelTaskDataConverter"
@@ -1990,14 +1965,14 @@
     invoke-static {p2, v1, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :goto_6
-    invoke-static {}, Ltb/b;->c()Ltb/b;
+    invoke-static {}, Lvb/b;->c()Lvb/b;
 
     move-result-object p1
 
     monitor-enter p1
 
     :try_start_a
-    iget-object p2, p1, Ltb/b;->a:Ljava/util/HashMap;
+    iget-object p2, p1, Lvb/b;->a:Ljava/util/HashMap;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -2092,11 +2067,11 @@
 
     invoke-virtual {v2}, Ljava/io/StringWriter;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     move-exception p0
@@ -2107,7 +2082,6 @@
 
     invoke-static {p1, v1, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-object v0
 .end method
 
@@ -2136,7 +2110,7 @@
 .method private getThumbnailPath(Landroid/content/Context;Ljava/lang/String;)Ljava/nio/file/Path;
     .locals 3
 
-    invoke-static {p1, p2}, Lq4/d;->c(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, Ls4/d;->c(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2148,13 +2122,13 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {}, Ll0/b;->b()Lo0/b;
+    invoke-static {}, Ln0/b;->b()Lq0/b;
 
     move-result-object p1
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p2}, Lo0/b;->H(Ljava/lang/String;)Lm0/b;
+    invoke-static {p2}, Lq0/b;->I(Ljava/lang/String;)Lo0/b;
 
     move-result-object p1
 
@@ -2178,7 +2152,7 @@
 
     if-eqz p1, :cond_0
 
-    iget-object p0, p1, Lm0/b;->j:Ljava/lang/String;
+    iget-object p0, p1, Lo0/b;->j:Ljava/lang/String;
 
     :cond_0
     invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -2301,7 +2275,9 @@
 
     if-ne p0, p1, :cond_2
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
     :goto_0
@@ -2648,7 +2624,7 @@
 
     const-string v4, ", value: "
 
-    invoke-static {v3, v1, v4, v2}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v1, v4, v2}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -2689,7 +2665,7 @@
 .end method
 
 .method private memberVariableDataToJSON(Ljava/lang/Object;Ljava/util/ArrayList;)Ljava/lang/String;
-    .locals 18
+    .locals 19
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -2772,11 +2748,13 @@
 
     sget-boolean v14, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->DEBUG:Z
     :try_end_0
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
-    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_1
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
     const-string v15, "memberVariableDataToJSON name: "
+
+    move/from16 v16, v5
 
     const-string v5, "ParallelTaskDataConverter"
 
@@ -2791,48 +2769,48 @@
 
     invoke-virtual {v7, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-object/from16 v16, v4
+    move-object/from16 v17, v3
 
-    const-string v4, ", value: "
+    const-string v3, ", value: "
 
-    invoke-virtual {v7, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v7, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    const-string v4, ", type: "
+    const-string v3, ", type: "
 
-    invoke-virtual {v7, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v7, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v4, ", modifiers: 0x"
+    const-string v3, ", modifiers: 0x"
 
-    invoke-virtual {v7, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-static {v9}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-virtual {v7, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    move/from16 v17, v6
+    move-object/from16 v18, v4
 
     const/4 v7, 0x0
 
-    new-array v6, v7, [Ljava/lang/Object;
+    new-array v4, v7, [Ljava/lang/Object;
 
-    invoke-static {v5, v4, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     goto :goto_1
 
     :catchall_0
     move-exception v0
 
-    goto :goto_6
+    goto/16 :goto_6
 
     :catch_0
     move-exception v0
@@ -2840,20 +2818,20 @@
     goto :goto_5
 
     :cond_1
-    move-object/from16 v16, v4
+    move-object/from16 v17, v3
 
-    move/from16 v17, v6
+    move-object/from16 v18, v4
 
     :goto_1
-    invoke-virtual {v3}, Ljava/lang/Class;->toString()Ljava/lang/String;
+    invoke-virtual/range {v17 .. v17}, Ljava/lang/Class;->toString()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-direct {v0, v4, v13, v9, v12}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->isMemberNeedToSkip(Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Z
+    invoke-direct {v0, v3, v13, v9, v12}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->isMemberNeedToSkip(Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Z
 
-    move-result v4
+    move-result v3
 
-    if-eqz v4, :cond_2
+    if-eqz v3, :cond_2
 
     :goto_2
     const/4 v7, 0x0
@@ -2863,42 +2841,42 @@
     :cond_2
     invoke-direct {v0, v13, v10, v12, v1}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->valueToString(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;Ljava/util/ArrayList;)Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    move-result v6
+    move-result v4
 
-    if-eqz v6, :cond_3
+    if-eqz v4, :cond_3
 
     goto :goto_2
 
     :cond_3
     if-eqz v14, :cond_4
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v6, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v7, ", valueStr: "
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v4
 
     const/4 v7, 0x0
 
     new-array v9, v7, [Ljava/lang/Object;
 
-    invoke-static {v5, v6, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, v4, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     goto :goto_3
 
@@ -2906,20 +2884,36 @@
     const/4 v7, 0x0
 
     :goto_3
-    invoke-virtual {v2, v10, v4}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+    invoke-virtual {v2, v10, v3}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
     :goto_4
     add-int/lit8 v8, v8, 0x1
 
-    move-object/from16 v4, v16
+    move/from16 v5, v16
 
-    move/from16 v6, v17
+    move-object/from16 v3, v17
 
-    const/4 v5, 0x1
+    move-object/from16 v4, v18
 
     goto/16 :goto_0
 
+    :catchall_1
+    move-exception v0
+
+    move/from16 v16, v5
+
+    goto :goto_6
+
+    :catch_1
+    move-exception v0
+
+    move/from16 v16, v5
+
+    goto :goto_5
+
     :cond_5
+    move/from16 v16, v5
+
     invoke-virtual {v2}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object v0
@@ -2928,13 +2922,11 @@
     .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual/range {p2 .. p2}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
     move-result v2
 
-    const/4 v3, 0x1
-
-    sub-int/2addr v2, v3
+    add-int/lit8 v2, v2, -0x1
 
     invoke-virtual {v1, v2}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
@@ -2951,20 +2943,18 @@
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     :goto_6
-    invoke-virtual/range {p2 .. p2}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
     move-result v2
 
-    const/4 v3, 0x1
-
-    sub-int/2addr v2, v3
+    add-int/lit8 v2, v2, -0x1
 
     invoke-virtual {v1, v2}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
     throw v0
 .end method
 
-.method private parallelTaskDataToBytes(Laa/o;)[B
+.method private parallelTaskDataToBytes(Lca/n;)[B
     .locals 8
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -3190,7 +3180,7 @@
     throw v1
 .end method
 
-.method private stringToParallelTaskData(Landroid/content/Context;Ljava/lang/String;)Laa/o;
+.method private stringToParallelTaskData(Landroid/content/Context;Ljava/lang/String;)Lca/n;
     .locals 6
 
     sget-boolean v0, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->DEBUG:Z
@@ -3289,7 +3279,7 @@
 
     invoke-direct {p2, v4}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {p0, p1, p2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->createParallelTaskData(Landroid/content/Context;Lorg/json/JSONObject;)Laa/o;
+    invoke-direct {p0, p1, p2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->createParallelTaskData(Landroid/content/Context;Lorg/json/JSONObject;)Lca/n;
 
     move-result-object v5
     :try_end_0
@@ -3854,7 +3844,7 @@
 
     const-string v0, "Type_"
 
-    invoke-static {v0, p1, v2, p0}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, v2, p0}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -3942,7 +3932,7 @@
 
     const-string v5, "_TypeMapValue_"
 
-    invoke-static {v0, v4, v5, v3, v2}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v4, v5, v3, v2}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -4000,7 +3990,7 @@
 
     const-string v3, "TypeArrayList_"
 
-    invoke-static {v3, v0, v2, p0}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v0, v2, p0}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4174,7 +4164,7 @@
 
     const-string v2, ", value: "
 
-    invoke-static {p0, p1, v0, p2, v2}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, p1, v0, p2, v2}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -4294,7 +4284,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     :try_start_0
@@ -4302,7 +4292,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -4361,20 +4351,20 @@
 
     move-result-wide v4
 
-    invoke-static {p2, p3, p4, v1}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->getParallelTaskData(Ljava/lang/String;JZ)Laa/o;
+    invoke-static {p2, p3, p4, v1}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->getParallelTaskData(Ljava/lang/String;JZ)Lca/n;
 
     move-result-object p2
 
     if-eqz p2, :cond_5
 
-    iget-boolean p3, p2, Laa/o;->m0:Z
+    iget-boolean p3, p2, Lca/n;->m0:Z
 
     if-eqz p3, :cond_1
 
     goto :goto_1
 
     :cond_1
-    invoke-virtual {p0, p2, v1}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->convertTaskDataItem(Laa/o;Z)Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;
+    invoke-virtual {p0, p2, v1}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->convertTaskDataItem(Lca/n;Z)Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;
 
     move-result-object p2
 
@@ -4410,7 +4400,7 @@
 
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v4, v5, p1}, LA/l2;->b(JLjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v4, v5, p1}, LC/T1;->g(JLjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -4461,7 +4451,7 @@
     return-object p1
 .end method
 
-.method public convertTaskDataItem(Laa/o;Z)Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;
+.method public convertTaskDataItem(Lca/n;Z)Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;
     .locals 12
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -4474,7 +4464,7 @@
 
     const-string v3, "convert parallel task data item, remove item: "
 
-    iget v4, p1, Laa/o;->t:I
+    iget v4, p1, Lca/n;->t:I
 
     invoke-direct {p0, v4}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->isNeedParallelTaskDataConvert(I)Z
 
@@ -4494,9 +4484,9 @@
 
     invoke-direct {p0, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget p1, p1, Laa/o;->t:I
+    iget p1, p1, Lca/n;->t:I
 
-    invoke-static {p1, p0}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4507,9 +4497,9 @@
     return-object v6
 
     :cond_0
-    iget-object v4, p1, Laa/o;->W:Ljava/lang/String;
+    iget-object v4, p1, Lca/n;->W:Ljava/lang/String;
 
-    iget-wide v8, p1, Laa/o;->b0:J
+    iget-wide v8, p1, Lca/n;->b0:J
 
     invoke-direct {p0, v4, v8, v9}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->getCacheMapKey(Ljava/lang/String;J)Ljava/lang/String;
 
@@ -4521,7 +4511,7 @@
 
     const-string v10, "convert parallel task data item enter lock, cache: "
 
-    invoke-static {v10, p2}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v10, p2}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v10
 
@@ -4562,7 +4552,7 @@
 
     invoke-direct {v10, v5}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;-><init>(I)V
 
-    invoke-direct {p0, p1}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->parallelTaskDataToBytes(Laa/o;)[B
+    invoke-direct {p0, p1}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->parallelTaskDataToBytes(Lca/n;)[B
 
     move-result-object p1
 
@@ -4593,7 +4583,7 @@
 
     invoke-static {v7, p1, p2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_0
-    .catch Lh/c; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lj/c; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     iget-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->mConvertLock:Ljava/util/concurrent/locks/ReentrantLock;
@@ -4646,17 +4636,17 @@
     :try_start_1
     invoke-static {v10, p1}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;->f(Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;Ljava/lang/String;)V
 
-    sget p1, Lu6/b;->a:I
+    sget p1, Lw6/b;->a:I
 
-    sget-object p1, Lh/e;->a:Li/r;
+    sget-object p1, Lj/e;->a:Lk/p;
 
-    new-instance p1, Li/m;
+    new-instance p1, Lk/k;
 
-    invoke-direct {p1}, Li/m;-><init>()V
+    invoke-direct {p1}, Lk/k;-><init>()V
 
-    invoke-static {v10, p1}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;->e(Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;Li/m;)V
+    invoke-static {v10, p1}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;->e(Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;Lk/k;)V
 
-    invoke-static {v10}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;->b(Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;)Lh/d;
+    invoke-static {v10}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;->b(Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter$ParallelItem;)Lj/d;
 
     move-result-object p1
 
@@ -4668,9 +4658,9 @@
 
     move-result-object v11
 
-    check-cast p1, Li/m;
+    check-cast p1, Lk/k;
 
-    invoke-virtual {p1, v3, v6, v11}, Li/m;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-virtual {p1, v3, v6, v11}, Lk/k;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
 
     if-eqz p2, :cond_4
 
@@ -4702,7 +4692,7 @@
 
     invoke-static {v7, p1, p2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_1
-    .catch Lh/c; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Lj/c; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     iget-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->mConvertLock:Ljava/util/concurrent/locks/ReentrantLock;
@@ -4836,9 +4826,9 @@
 
     iget-object v1, p0, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->mParallelItemCacheMap:Ljava/util/concurrent/ConcurrentHashMap;
 
-    new-instance v2, Lcom/xiaomi/camera/mivi/qcom/g;
+    new-instance v2, Lcom/xiaomi/camera/mivi/qcom/f;
 
-    invoke-direct {v2, v0}, Lcom/xiaomi/camera/mivi/qcom/g;-><init>(Ljava/util/concurrent/atomic/AtomicInteger;)V
+    invoke-direct {v2, v0}, Lcom/xiaomi/camera/mivi/qcom/f;-><init>(Ljava/util/concurrent/atomic/AtomicInteger;)V
 
     invoke-virtual {v1, v2}, Ljava/util/concurrent/ConcurrentHashMap;->forEach(Ljava/util/function/BiConsumer;)V
 
@@ -4860,7 +4850,7 @@
 
     const-string v3, "}"
 
-    invoke-static {p0, v0, v1, v2, v3}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, v1, v2, v3}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5721,13 +5711,10 @@
 
     if-nez p2, :cond_8
 
-    goto :goto_1
+    return p0
 
     :cond_8
-    move p0, v0
-
-    :goto_1
-    return p0
+    return v0
 
     :pswitch_0
     invoke-static {p2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
@@ -5768,8 +5755,6 @@
 
     return p0
 
-    nop
-
     :sswitch_data_0
     .sparse-switch
         -0x4f08842f -> :sswitch_7
@@ -5809,12 +5794,12 @@
     return-object p0
 .end method
 
-.method public readParallelTaskDataFromSmallJpeg(Landroid/content/Context;Ljava/lang/String;)Laa/o;
+.method public readParallelTaskDataFromSmallJpeg(Landroid/content/Context;Ljava/lang/String;)Lca/n;
     .locals 7
 
     const-string v0, "read parallel task data from small jpeg, pictureName: "
 
-    invoke-static {v0, p2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -5834,11 +5819,11 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v2, Ll4/A;->f:Ljava/lang/String;
+    sget-object v2, Ln4/C;->f:Ljava/lang/String;
 
     const-string v6, "/"
 
-    invoke-static {v0, v2, v6, p2}, Landroidx/appcompat/app/h;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2, v6, p2}, LIg/v0;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -5939,21 +5924,21 @@
 
     :cond_2
     :try_start_1
-    new-instance p2, Lu6/b$b;
+    new-instance p2, Lw6/b$b;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
     const-string v6, "paralleldata"
 
-    iput-object v6, p2, Lu6/b$b;->a:Ljava/lang/String;
+    iput-object v6, p2, Lw6/b$b;->a:Ljava/lang/String;
 
-    filled-new-array {p2}, [Lu6/b$b;
+    filled-new-array {p2}, [Lw6/b$b;
 
     move-result-object v6
 
-    invoke-static {v0, v6}, Lu6/b;->a(Ljava/io/FileInputStream;[Lu6/b$b;)V
+    invoke-static {v0, v6}, Lw6/b;->a(Ljava/io/FileInputStream;[Lw6/b$b;)V
 
-    iget-object p2, p2, Lu6/b$b;->d:[B
+    iget-object p2, p2, Lw6/b$b;->d:[B
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
@@ -5997,13 +5982,13 @@
 
     move-result-object p2
 
-    invoke-direct {p0, p1, p2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->stringToParallelTaskData(Landroid/content/Context;Ljava/lang/String;)Laa/o;
+    invoke-direct {p0, p1, p2}, Lcom/xiaomi/camera/mivi/qcom/ParallelTaskDataConverter;->stringToParallelTaskData(Landroid/content/Context;Ljava/lang/String;)Lca/n;
 
     move-result-object p0
 
     if-eqz p0, :cond_4
 
-    iput-boolean v0, p0, Laa/o;->q0:Z
+    iput-boolean v0, p0, Lca/n;->q0:Z
 
     :cond_4
     new-instance p1, Ljava/lang/StringBuilder;
@@ -6018,7 +6003,7 @@
 
     invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v4, v5, p1}, LA/l2;->b(JLjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v4, v5, p1}, LC/T1;->g(JLjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 

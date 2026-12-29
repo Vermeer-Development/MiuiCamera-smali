@@ -36,11 +36,11 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    invoke-static {p0}, LSh/e;->d(Landroid/view/WindowManager;)Landroid/view/WindowMetrics;
+    invoke-static {p0}, LWh/e;->b(Landroid/view/WindowManager;)Landroid/view/WindowMetrics;
 
     move-result-object p0
 
-    invoke-static {p0}, LSh/d;->a(Landroid/view/WindowMetrics;)Landroid/graphics/Rect;
+    invoke-static {p0}, LWh/c;->a(Landroid/view/WindowMetrics;)Landroid/graphics/Rect;
 
     move-result-object p0
 

@@ -32,7 +32,7 @@
         "activity",
         "Landroidx/window/layout/WindowLayoutInfo;",
         "newLayout",
-        "Lkf/A;",
+        "Lnf/x;",
         "onWindowLayoutChanged",
         "(Landroid/app/Activity;Landroidx/window/layout/WindowLayoutInfo;)V",
         "window_release"

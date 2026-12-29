@@ -83,7 +83,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -94,7 +94,7 @@
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, p1, v2}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, v2}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     goto :goto_0
 

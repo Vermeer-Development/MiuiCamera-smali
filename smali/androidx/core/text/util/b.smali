@@ -4,22 +4,22 @@
 
 
 # direct methods
-.method public static bridge synthetic a(Landroid/graphics/RuntimeShader;[F)V
+.method public static bridge synthetic a()I
     .locals 1
 
-    const-string/jumbo v0, "uTrackCanvasSize"
+    sget-object v0, Landroid/icu/text/DateFormat$HourCycle;->HOUR_CYCLE_23:Landroid/icu/text/DateFormat$HourCycle;
 
-    invoke-virtual {p0, v0, p1}, Landroid/graphics/RuntimeShader;->setFloatUniform(Ljava/lang/String;[F)V
+    invoke-virtual {v0}, Landroid/icu/text/DateFormat$HourCycle;->ordinal()I
 
-    return-void
+    move-result v0
+
+    return v0
 .end method
 
-.method public static bridge synthetic b()[Landroid/icu/text/DateFormat$HourCycle;
-    .locals 1
+.method public static bridge synthetic b(Landroid/view/Choreographer;Landroid/view/Choreographer$VsyncCallback;)V
+    .locals 0
 
-    invoke-static {}, Landroid/icu/text/DateFormat$HourCycle;->values()[Landroid/icu/text/DateFormat$HourCycle;
+    invoke-virtual {p0, p1}, Landroid/view/Choreographer;->postVsyncCallback(Landroid/view/Choreographer$VsyncCallback;)V
 
-    move-result-object v0
-
-    return-object v0
+    return-void
 .end method

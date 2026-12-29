@@ -74,12 +74,11 @@
 
     invoke-direct {p0}, Lokhttp3/internal/platform/android/Android10SocketAdapter;-><init>()V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -91,6 +90,15 @@
     invoke-virtual {p0}, Lokhttp3/internal/platform/Platform$Companion;->isAndroid()Z
 
     move-result p0
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
 
     return p0
 .end method

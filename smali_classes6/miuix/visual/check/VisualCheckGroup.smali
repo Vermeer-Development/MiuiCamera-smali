@@ -1,5 +1,5 @@
 .class public Lmiuix/visual/check/VisualCheckGroup;
-.super Llj/a;
+.super Lpj/a;
 .source "SourceFile"
 
 
@@ -38,7 +38,7 @@
         .end annotation
     .end param
 
-    invoke-direct {p0, p1, p2}, Llj/a;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-direct {p0, p1, p2}, Lpj/a;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     const/4 v0, -0x1
 
@@ -60,13 +60,13 @@
 
     iput-object v1, p0, Lmiuix/visual/check/VisualCheckGroup;->g:Lmiuix/visual/check/VisualCheckGroup$a;
 
-    sget-object v1, Lmj/c;->VisualCheckGroup:[I
+    sget-object v1, Lqj/c;->VisualCheckGroup:[I
 
     invoke-virtual {p1, p2, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, Lmj/c;->VisualCheckGroup_checkedButton:I
+    sget p2, Lqj/c;->VisualCheckGroup_checkedButton:I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
@@ -100,7 +100,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0, p0, p1}, Lmiuix/visual/check/VisualCheckGroup$b;->c(Lmiuix/visual/check/VisualCheckGroup;I)V
+    invoke-interface {v0, p0, p1}, Lmiuix/visual/check/VisualCheckGroup$b;->e(Lmiuix/visual/check/VisualCheckGroup;I)V
 
     :cond_0
     return-void

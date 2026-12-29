@@ -122,13 +122,12 @@
 
     iput-object p3, p0, Landroidx/appcompat/widget/AbsActionBarView;->mPopupContext:Landroid/content/Context;
 
-    goto :goto_0
+    return-void
 
     .line 8
     :cond_0
     iput-object p1, p0, Landroidx/appcompat/widget/AbsActionBarView;->mPopupContext:Landroid/content/Context;
 
-    :goto_0
     return-void
 .end method
 
@@ -155,12 +154,11 @@
 
     sub-int/2addr p0, p1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     add-int/2addr p0, p1
 
-    :goto_0
     return p0
 .end method
 
@@ -197,12 +195,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -320,12 +317,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -503,7 +499,7 @@
 
     const/4 v1, 0x2
 
-    invoke-static {p4, v0, v1, p3}, LFa/b;->b(IIII)I
+    invoke-static {p4, v0, v1, p3}, LC/g2;->c(IIII)I
 
     move-result p3
 

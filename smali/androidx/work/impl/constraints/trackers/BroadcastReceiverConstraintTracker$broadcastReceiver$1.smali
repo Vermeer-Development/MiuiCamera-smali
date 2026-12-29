@@ -24,7 +24,7 @@
         "context",
         "Landroid/content/Intent;",
         "intent",
-        "Lkf/A;",
+        "Lnf/x;",
         "onReceive",
         "(Landroid/content/Context;Landroid/content/Intent;)V",
         "work-runtime_release"

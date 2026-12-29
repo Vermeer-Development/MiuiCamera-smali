@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final a:Lob/c;
+.field public final a:Lqb/c;
 
 .field public b:Ljava/lang/String;
 
@@ -25,11 +25,11 @@
 
     invoke-direct {p0, p1, p2}, Landroid/view/View;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    new-instance p1, Lob/c;
+    new-instance p1, Lqb/c;
 
-    invoke-direct {p1}, Lob/c;-><init>()V
+    invoke-direct {p1}, Lqb/c;-><init>()V
 
-    iput-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->a:Lob/c;
+    iput-object p1, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->a:Lqb/c;
 
     const-string p1, ""
 
@@ -71,11 +71,11 @@
 
     rem-int/lit16 v6, v0, 0x168
 
-    iget-object v1, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->a:Lob/c;
+    iget-object v1, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/PrivacyWatermarkView;->a:Lqb/c;
 
     move-object v2, p1
 
-    invoke-virtual/range {v1 .. v6}, Lob/c;->a(Landroid/graphics/Canvas;Ljava/lang/String;III)V
+    invoke-virtual/range {v1 .. v6}, Lqb/c;->a(Landroid/graphics/Canvas;Ljava/lang/String;III)V
 
     :cond_0
     return-void
@@ -100,12 +100,11 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1, p2}, Landroid/view/View;->onMeasure(II)V
 
-    :goto_0
     return-void
 .end method
 

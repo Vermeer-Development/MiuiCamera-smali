@@ -58,7 +58,7 @@
 
     const/4 p0, 0x5
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/util/logging/LogRecord;->getLevel()Ljava/util/logging/Level;
@@ -77,11 +77,10 @@
 
     const/4 p0, 0x4
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x3
 
-    :goto_0
     return p0
 .end method

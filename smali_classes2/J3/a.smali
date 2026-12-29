@@ -1,222 +1,365 @@
 .class public final LJ3/a;
-.super Ljava/lang/Object;
+.super LJ3/f;
 .source "SourceFile"
-
-# interfaces
-.implements Lcom/iqiyi/android/qigsaw/core/common/SplitLog$Logger;
 
 
 # virtual methods
-.method public final d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-    .locals 0
+.method public final d()Z
+    .locals 2
 
-    .line 3
-    invoke-static {p1, p2, p3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    iget-object p0, p0, LJ3/f;->a:Ljava/lang/Object;
 
-    return-void
-.end method
+    check-cast p0, LJ3/g;
 
-.method public final varargs d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 0
+    iget p0, p0, LJ3/g;->c:I
 
-    if-eqz p3, :cond_1
+    const/16 v0, 0xa3
 
-    .line 1
-    array-length p0, p3
+    const/4 v1, 0x0
 
-    if-nez p0, :cond_0
+    if-eq p0, v0, :cond_0
 
-    goto :goto_0
+    const/16 v0, 0xa7
 
-    :cond_0
-    invoke-static {p2, p3}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    if-eq p0, v0, :cond_0
 
-    move-result-object p2
+    const/16 v0, 0xaf
 
-    :cond_1
-    :goto_0
-    const/4 p0, 0x0
+    if-eq p0, v0, :cond_0
 
-    .line 2
-    new-array p0, p0, [Ljava/lang/Object;
+    const/16 v0, 0xb6
 
-    invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    if-eq p0, v0, :cond_0
 
-    return-void
-.end method
+    const/16 v0, 0xba
 
-.method public final e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-    .locals 0
+    if-eq p0, v0, :cond_0
 
-    .line 3
-    invoke-static {p1, p2, p3}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    const/16 v0, 0xbf
 
-    return-void
-.end method
+    if-eq p0, v0, :cond_0
 
-.method public final varargs e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 0
+    const/16 v0, 0xcd
 
-    if-eqz p3, :cond_1
+    if-eq p0, v0, :cond_0
 
-    .line 1
-    array-length p0, p3
+    const/16 v0, 0xe0
 
-    if-nez p0, :cond_0
+    if-eq p0, v0, :cond_0
 
-    goto :goto_0
+    const/16 v0, 0xe1
+
+    if-eq p0, v0, :cond_0
+
+    const/16 v0, 0xe4
+
+    if-eq p0, v0, :cond_0
+
+    const/16 v0, 0xe5
+
+    if-eq p0, v0, :cond_0
+
+    return v1
 
     :cond_0
-    invoke-static {p2, p3}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    const-string p0, "capture shot type could handle"
 
-    move-result-object p2
+    new-array v0, v1, [Ljava/lang/Object;
 
-    :cond_1
-    :goto_0
-    const/4 p0, 0x0
+    const-string v1, "ShotTypeHandler"
 
-    .line 2
-    new-array p0, p0, [Ljava/lang/Object;
+    invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    const/4 p0, 0x1
 
-    return-void
+    return p0
 .end method
 
-.method public final i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-    .locals 0
+.method public final i()Ljava/lang/Object;
+    .locals 10
 
-    .line 3
-    invoke-static {p1, p2, p3}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    sget-boolean v0, LI7/c;->i:Z
 
-    return-void
-.end method
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-.method public final varargs i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 0
+    invoke-virtual {v0}, LI7/c;->v0()Z
 
-    if-eqz p3, :cond_1
+    move-result v1
 
-    .line 1
-    array-length p0, p3
+    iget-object p0, p0, LJ3/f;->a:Ljava/lang/Object;
 
-    if-nez p0, :cond_0
+    const/16 v2, 0x10
 
-    goto :goto_0
+    const/16 v3, 0xa7
+
+    const/4 v4, 0x1
+
+    if-eqz v1, :cond_1
+
+    check-cast p0, LJ3/g;
+
+    iget v0, p0, LJ3/g;->c:I
+
+    if-ne v0, v3, :cond_0
+
+    iget p0, p0, LJ3/g;->k:I
+
+    if-ne p0, v4, :cond_0
+
+    const/16 p0, 0x14
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
-    invoke-static {p2, p3}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object p2
+    move-result-object p0
 
-    :cond_1
-    :goto_0
-    const/4 p0, 0x0
-
-    .line 2
-    new-array p0, p0, [Ljava/lang/Object;
-
-    invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public final varargs printErrStackTrace(Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 0
-
-    if-eqz p4, :cond_1
-
-    array-length p0, p4
-
-    if-nez p0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    invoke-static {p3, p4}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p3
+    return-object p0
 
     :cond_1
-    :goto_0
-    if-nez p3, :cond_2
+    check-cast p0, LJ3/g;
 
-    const-string p3, ""
+    iget v1, p0, LJ3/g;->f:I
+
+    iget v5, p0, LJ3/g;->c:I
+
+    iget-boolean v6, p0, LJ3/g;->i:Z
+
+    const/4 v7, 0x0
+
+    if-eq v1, v4, :cond_c
+
+    const/4 v8, 0x2
+
+    const/4 v9, 0x5
+
+    if-eq v1, v8, :cond_2
+
+    invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
 
     :cond_2
-    invoke-static {p1, p3, p2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    if-eqz v6, :cond_3
 
-    return-void
-.end method
+    const/16 p0, 0x9
 
-.method public final v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-    .locals 0
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 3
-    invoke-static {p1, p2, p3}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    move-result-object p0
 
-    return-void
-.end method
+    return-object p0
 
-.method public final varargs v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 0
+    :cond_3
+    iget-object v1, p0, LJ3/g;->a:Lb6/G;
 
-    if-eqz p3, :cond_1
+    iget-object v1, v1, Lb6/G;->K0:Ld6/a;
 
-    .line 1
-    array-length p0, p3
+    iget v1, v1, Ld6/a;->a:I
 
-    if-nez p0, :cond_0
+    const/16 v6, 0x8
+
+    and-int/2addr v1, v6
+
+    if-eqz v1, :cond_4
+
+    iget-boolean v1, p0, LJ3/g;->n:Z
+
+    if-eqz v1, :cond_4
+
+    const/16 p0, 0x13
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_4
+    iget-boolean v1, p0, LJ3/g;->h:Z
+
+    const-string v8, "ShotTypeHandler"
+
+    if-eqz v1, :cond_8
+
+    const-string v1, "multi raw case"
+
+    new-array v3, v7, [Ljava/lang/Object;
+
+    invoke-static {v8, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {v0}, LI7/c;->J()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_5
+
+    iget-object p0, p0, LJ3/g;->a:Lb6/G;
+
+    const/16 v0, 0x20
+
+    iput v0, p0, Lb6/G;->X2:I
 
     goto :goto_0
 
-    :cond_0
-    invoke-static {p2, p3}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    :cond_5
+    invoke-virtual {v0}, LI7/c;->K()Z
 
-    move-result-object p2
+    move-result v1
 
-    .line 2
-    :cond_1
-    :goto_0
-    invoke-static {p1, p2}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
+    if-eqz v1, :cond_6
 
-    return-void
-.end method
+    iget-object p0, p0, LJ3/g;->a:Lb6/G;
 
-.method public final w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-    .locals 0
+    const/16 v0, 0x30
 
-    .line 3
-    invoke-static {p1, p2, p3}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    return-void
-.end method
-
-.method public final varargs w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 0
-
-    if-eqz p3, :cond_1
-
-    .line 1
-    array-length p0, p3
-
-    if-nez p0, :cond_0
+    iput v0, p0, Lb6/G;->X2:I
 
     goto :goto_0
 
-    :cond_0
-    invoke-static {p2, p3}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    :cond_6
+    invoke-virtual {v0}, LI7/c;->S()Z
 
-    move-result-object p2
+    move-result v0
 
-    :cond_1
+    if-eqz v0, :cond_7
+
+    iget-object p0, p0, LJ3/g;->a:Lb6/G;
+
+    const/16 v0, 0x40
+
+    iput v0, p0, Lb6/G;->X2:I
+
+    goto :goto_0
+
+    :cond_7
+    iget-object p0, p0, LJ3/g;->a:Lb6/G;
+
+    iput v2, p0, Lb6/G;->X2:I
+
     :goto_0
-    const/4 p0, 0x0
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 2
-    new-array p0, p0, [Ljava/lang/Object;
+    move-result-object p0
 
-    invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    return-object p0
 
-    return-void
+    :cond_8
+    iget-boolean v0, p0, LJ3/g;->g:Z
+
+    if-eqz v0, :cond_9
+
+    const-string v0, "multi frame case"
+
+    new-array v1, v7, [Ljava/lang/Object;
+
+    invoke-static {v8, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object p0, p0, LJ3/g;->a:Lb6/G;
+
+    iput v7, p0, Lb6/G;->X2:I
+
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_9
+    iget-boolean v0, p0, LJ3/g;->l:Z
+
+    if-eqz v0, :cond_a
+
+    const-string v0, "multi raw case for cup"
+
+    new-array v1, v7, [Ljava/lang/Object;
+
+    invoke-static {v8, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object p0, p0, LJ3/g;->a:Lb6/G;
+
+    iput v2, p0, Lb6/G;->X2:I
+
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_a
+    if-ne v5, v3, :cond_b
+
+    iget v0, p0, LJ3/g;->k:I
+
+    if-ne v0, v4, :cond_b
+
+    iget-boolean p0, p0, LJ3/g;->m:Z
+
+    if-eqz p0, :cond_b
+
+    const/16 p0, 0xe
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_b
+    invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_c
+    if-eqz v6, :cond_d
+
+    const/4 p0, 0x3
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_d
+    if-ne v5, v3, :cond_e
+
+    iget p0, p0, LJ3/g;->k:I
+
+    if-ne p0, v4, :cond_e
+
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_e
+    invoke-static {}, Lcom/android/camera/data/data/k;->c0()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_f
+
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_f
+    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
 .end method

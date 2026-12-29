@@ -118,13 +118,12 @@
 
     iput p0, p1, Landroid/graphics/Rect;->right:I
 
-    goto :goto_1
+    return-void
 
     :cond_1
     div-int/lit8 v0, v0, 0x2
 
     iput v0, p1, Landroid/graphics/Rect;->right:I
 
-    :goto_1
     return-void
 .end method

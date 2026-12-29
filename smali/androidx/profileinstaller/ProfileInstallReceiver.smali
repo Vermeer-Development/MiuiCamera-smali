@@ -106,7 +106,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
@@ -121,7 +121,7 @@
 
     if-eqz v1, :cond_1
 
-    new-instance p2, Landroidx/profileinstaller/b;
+    new-instance p2, Landroidx/appfunctions/internal/b;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
@@ -133,7 +133,7 @@
 
     invoke-static {p1, p2, v0, p0}, Landroidx/profileinstaller/ProfileInstaller;->writeProfile(Landroid/content/Context;Ljava/util/concurrent/Executor;Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_1
     const-string v1, "androidx.profileinstaller.action.SKIP_FILE"
@@ -164,7 +164,7 @@
 
     if-eqz v0, :cond_2
 
-    new-instance p2, Landroidx/profileinstaller/b;
+    new-instance p2, Landroidx/appfunctions/internal/b;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
@@ -174,7 +174,7 @@
 
     invoke-static {p1, p2, v0}, Landroidx/profileinstaller/ProfileInstaller;->writeSkipFile(Landroid/content/Context;Ljava/util/concurrent/Executor;Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const-string v0, "DELETE_SKIP_FILE"
@@ -185,7 +185,7 @@
 
     if-eqz p2, :cond_6
 
-    new-instance p2, Landroidx/profileinstaller/b;
+    new-instance p2, Landroidx/appfunctions/internal/b;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
@@ -195,7 +195,7 @@
 
     invoke-static {p1, p2, v0}, Landroidx/profileinstaller/ProfileInstaller;->deleteSkipFile(Landroid/content/Context;Ljava/util/concurrent/Executor;Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     const-string v1, "androidx.profileinstaller.action.SAVE_PROFILE"
@@ -212,7 +212,7 @@
 
     invoke-static {p1}, Landroidx/profileinstaller/ProfileInstallReceiver;->saveProfile(Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     const-string v1, "androidx.profileinstaller.action.BENCHMARK_OPERATION"
@@ -249,7 +249,7 @@
 
     invoke-static {p1, v0}, Landroidx/profileinstaller/BenchmarkOperation;->dropShaderCache(Landroid/content/Context;Landroidx/profileinstaller/ProfileInstallReceiver$ResultDiagnostics;)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     const/16 p0, 0x10

@@ -36,7 +36,7 @@
 
 # direct methods
 .method private constructor <init>(Ljava/lang/String;Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;Lcom/google/android/exoplayer2/upstream/DataSource$Factory;JLcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;ZLjava/lang/Object;)V
-    .locals 10
+    .locals 8
     .param p1    # Ljava/lang/String;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -46,191 +46,176 @@
         .end annotation
     .end param
 
-    move-object v0, p0
-
-    move-object v1, p2
-
     .line 2
     invoke-direct {p0}, Lcom/google/android/exoplayer2/source/BaseMediaSource;-><init>()V
 
-    move-object v2, p3
-
     .line 3
-    iput-object v2, v0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->dataSourceFactory:Lcom/google/android/exoplayer2/upstream/DataSource$Factory;
-
-    move-wide v2, p4
+    iput-object p3, p0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->dataSourceFactory:Lcom/google/android/exoplayer2/upstream/DataSource$Factory;
 
     .line 4
-    iput-wide v2, v0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->durationUs:J
-
-    move-object/from16 v4, p6
+    iput-wide p4, p0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->durationUs:J
 
     .line 5
-    iput-object v4, v0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
-
-    move/from16 v4, p7
+    iput-object p6, p0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
 
     .line 6
-    iput-boolean v4, v0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->treatLoadErrorsAsEndOfStream:Z
+    iput-boolean p7, p0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->treatLoadErrorsAsEndOfStream:Z
 
     .line 7
-    new-instance v4, Lcom/google/android/exoplayer2/MediaItem$Builder;
+    new-instance p3, Lcom/google/android/exoplayer2/MediaItem$Builder;
 
-    invoke-direct {v4}, Lcom/google/android/exoplayer2/MediaItem$Builder;-><init>()V
+    invoke-direct {p3}, Lcom/google/android/exoplayer2/MediaItem$Builder;-><init>()V
 
-    sget-object v5, Landroid/net/Uri;->EMPTY:Landroid/net/Uri;
+    sget-object p6, Landroid/net/Uri;->EMPTY:Landroid/net/Uri;
 
     .line 8
-    invoke-virtual {v4, v5}, Lcom/google/android/exoplayer2/MediaItem$Builder;->setUri(Landroid/net/Uri;)Lcom/google/android/exoplayer2/MediaItem$Builder;
+    invoke-virtual {p3, p6}, Lcom/google/android/exoplayer2/MediaItem$Builder;->setUri(Landroid/net/Uri;)Lcom/google/android/exoplayer2/MediaItem$Builder;
 
-    move-result-object v4
+    move-result-object p3
 
-    iget-object v5, v1, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->uri:Landroid/net/Uri;
+    iget-object p6, p2, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->uri:Landroid/net/Uri;
 
     .line 9
-    invoke-virtual {v5}, Landroid/net/Uri;->toString()Ljava/lang/String;
+    invoke-virtual {p6}, Landroid/net/Uri;->toString()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object p6
 
-    invoke-virtual {v4, v5}, Lcom/google/android/exoplayer2/MediaItem$Builder;->setMediaId(Ljava/lang/String;)Lcom/google/android/exoplayer2/MediaItem$Builder;
+    invoke-virtual {p3, p6}, Lcom/google/android/exoplayer2/MediaItem$Builder;->setMediaId(Ljava/lang/String;)Lcom/google/android/exoplayer2/MediaItem$Builder;
 
-    move-result-object v4
+    move-result-object p3
 
     .line 10
     invoke-static {p2}, Lcom/google/common/collect/ImmutableList;->of(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList;
 
-    move-result-object v5
+    move-result-object p6
 
-    invoke-virtual {v4, v5}, Lcom/google/android/exoplayer2/MediaItem$Builder;->setSubtitleConfigurations(Ljava/util/List;)Lcom/google/android/exoplayer2/MediaItem$Builder;
+    invoke-virtual {p3, p6}, Lcom/google/android/exoplayer2/MediaItem$Builder;->setSubtitleConfigurations(Ljava/util/List;)Lcom/google/android/exoplayer2/MediaItem$Builder;
 
-    move-result-object v4
+    move-result-object p3
 
-    move-object/from16 v5, p8
+    move-object/from16 p6, p8
 
     .line 11
-    invoke-virtual {v4, v5}, Lcom/google/android/exoplayer2/MediaItem$Builder;->setTag(Ljava/lang/Object;)Lcom/google/android/exoplayer2/MediaItem$Builder;
+    invoke-virtual {p3, p6}, Lcom/google/android/exoplayer2/MediaItem$Builder;->setTag(Ljava/lang/Object;)Lcom/google/android/exoplayer2/MediaItem$Builder;
 
-    move-result-object v4
+    move-result-object p3
 
     .line 12
-    invoke-virtual {v4}, Lcom/google/android/exoplayer2/MediaItem$Builder;->build()Lcom/google/android/exoplayer2/MediaItem;
+    invoke-virtual {p3}, Lcom/google/android/exoplayer2/MediaItem$Builder;->build()Lcom/google/android/exoplayer2/MediaItem;
 
-    move-result-object v8
+    move-result-object v7
 
-    iput-object v8, v0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
+    iput-object v7, p0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
 
     .line 13
-    new-instance v4, Lcom/google/android/exoplayer2/Format$Builder;
+    new-instance p3, Lcom/google/android/exoplayer2/Format$Builder;
 
-    invoke-direct {v4}, Lcom/google/android/exoplayer2/Format$Builder;-><init>()V
+    invoke-direct {p3}, Lcom/google/android/exoplayer2/Format$Builder;-><init>()V
 
-    iget-object v5, v1, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->mimeType:Ljava/lang/String;
+    iget-object p6, p2, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->mimeType:Ljava/lang/String;
 
-    const-string/jumbo v6, "text/x-unknown"
+    const-string/jumbo p7, "text/x-unknown"
 
     .line 14
-    invoke-static {v5, v6}, Lcom/google/common/base/MoreObjects;->firstNonNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p6, p7}, Lcom/google/common/base/MoreObjects;->firstNonNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object p6
 
-    check-cast v5, Ljava/lang/String;
+    check-cast p6, Ljava/lang/String;
 
-    invoke-virtual {v4, v5}, Lcom/google/android/exoplayer2/Format$Builder;->setSampleMimeType(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
+    invoke-virtual {p3, p6}, Lcom/google/android/exoplayer2/Format$Builder;->setSampleMimeType(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
 
-    move-result-object v4
+    move-result-object p3
 
-    iget-object v5, v1, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->language:Ljava/lang/String;
+    iget-object p6, p2, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->language:Ljava/lang/String;
 
     .line 15
-    invoke-virtual {v4, v5}, Lcom/google/android/exoplayer2/Format$Builder;->setLanguage(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
+    invoke-virtual {p3, p6}, Lcom/google/android/exoplayer2/Format$Builder;->setLanguage(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
 
-    move-result-object v4
+    move-result-object p3
 
-    iget v5, v1, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->selectionFlags:I
+    iget p6, p2, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->selectionFlags:I
 
     .line 16
-    invoke-virtual {v4, v5}, Lcom/google/android/exoplayer2/Format$Builder;->setSelectionFlags(I)Lcom/google/android/exoplayer2/Format$Builder;
+    invoke-virtual {p3, p6}, Lcom/google/android/exoplayer2/Format$Builder;->setSelectionFlags(I)Lcom/google/android/exoplayer2/Format$Builder;
 
-    move-result-object v4
+    move-result-object p3
 
-    iget v5, v1, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->roleFlags:I
+    iget p6, p2, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->roleFlags:I
 
     .line 17
-    invoke-virtual {v4, v5}, Lcom/google/android/exoplayer2/Format$Builder;->setRoleFlags(I)Lcom/google/android/exoplayer2/Format$Builder;
+    invoke-virtual {p3, p6}, Lcom/google/android/exoplayer2/Format$Builder;->setRoleFlags(I)Lcom/google/android/exoplayer2/Format$Builder;
 
-    move-result-object v4
+    move-result-object p3
 
-    iget-object v5, v1, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->label:Ljava/lang/String;
+    iget-object p6, p2, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->label:Ljava/lang/String;
 
     .line 18
-    invoke-virtual {v4, v5}, Lcom/google/android/exoplayer2/Format$Builder;->setLabel(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
+    invoke-virtual {p3, p6}, Lcom/google/android/exoplayer2/Format$Builder;->setLabel(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
 
-    move-result-object v4
+    move-result-object p3
 
     .line 19
-    iget-object v5, v1, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->id:Ljava/lang/String;
+    iget-object p6, p2, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->id:Ljava/lang/String;
 
-    if-eqz v5, :cond_0
+    if-eqz p6, :cond_0
 
-    goto :goto_0
+    move-object p1, p6
 
     :cond_0
-    move-object v5, p1
+    invoke-virtual {p3, p1}, Lcom/google/android/exoplayer2/Format$Builder;->setId(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
 
-    :goto_0
-    invoke-virtual {v4, v5}, Lcom/google/android/exoplayer2/Format$Builder;->setId(Ljava/lang/String;)Lcom/google/android/exoplayer2/Format$Builder;
-
-    move-result-object v4
+    move-result-object p1
 
     .line 20
-    invoke-virtual {v4}, Lcom/google/android/exoplayer2/Format$Builder;->build()Lcom/google/android/exoplayer2/Format;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/Format$Builder;->build()Lcom/google/android/exoplayer2/Format;
 
-    move-result-object v4
+    move-result-object p1
 
-    iput-object v4, v0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->format:Lcom/google/android/exoplayer2/Format;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->format:Lcom/google/android/exoplayer2/Format;
 
     .line 21
-    new-instance v4, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    new-instance p1, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
-    invoke-direct {v4}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;-><init>()V
+    invoke-direct {p1}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;-><init>()V
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->uri:Landroid/net/Uri;
+    iget-object p2, p2, Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;->uri:Landroid/net/Uri;
 
     .line 22
-    invoke-virtual {v4, v1}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setUri(Landroid/net/Uri;)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {p1, p2}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setUri(Landroid/net/Uri;)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
-    move-result-object v1
+    move-result-object p1
 
-    const/4 v4, 0x1
+    const/4 p2, 0x1
 
     .line 23
-    invoke-virtual {v1, v4}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setFlags(I)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
+    invoke-virtual {p1, p2}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->setFlags(I)Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;
 
-    move-result-object v1
+    move-result-object p1
 
     .line 24
-    invoke-virtual {v1}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->build()Lcom/google/android/exoplayer2/upstream/DataSpec;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/DataSpec$Builder;->build()Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    move-result-object v1
+    move-result-object p1
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
     .line 25
-    new-instance v9, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;
-
-    const/4 v6, 0x0
-
-    const/4 v7, 0x0
+    new-instance v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;
 
     const/4 v5, 0x0
 
-    move-object v1, v9
+    const/4 v6, 0x0
 
-    move-wide v2, p4
+    const/4 v3, 0x1
 
-    invoke-direct/range {v1 .. v8}, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;-><init>(JZZZLjava/lang/Object;Lcom/google/android/exoplayer2/MediaItem;)V
+    const/4 v4, 0x0
 
-    iput-object v9, v0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->timeline:Lcom/google/android/exoplayer2/Timeline;
+    move-wide v1, p4
+
+    invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;-><init>(JZZZLjava/lang/Object;Lcom/google/android/exoplayer2/MediaItem;)V
+
+    iput-object v0, p0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->timeline:Lcom/google/android/exoplayer2/Timeline;
 
     return-void
 .end method
@@ -249,7 +234,7 @@
 .method public createPeriod(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/upstream/Allocator;J)Lcom/google/android/exoplayer2/source/MediaPeriod;
     .locals 10
 
-    new-instance p2, Lcom/google/android/exoplayer2/source/SingleSampleMediaPeriod;
+    new-instance v0, Lcom/google/android/exoplayer2/source/SingleSampleMediaPeriod;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
@@ -269,11 +254,9 @@
 
     iget-boolean v9, p0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;->treatLoadErrorsAsEndOfStream:Z
 
-    move-object v0, p2
-
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/SingleSampleMediaPeriod;-><init>(Lcom/google/android/exoplayer2/upstream/DataSpec;Lcom/google/android/exoplayer2/upstream/DataSource$Factory;Lcom/google/android/exoplayer2/upstream/TransferListener;Lcom/google/android/exoplayer2/Format;JLcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;Z)V
 
-    return-object p2
+    return-object v0
 .end method
 
 .method public getMediaItem()Lcom/google/android/exoplayer2/MediaItem;

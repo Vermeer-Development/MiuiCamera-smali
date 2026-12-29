@@ -37,13 +37,13 @@
 
 # direct methods
 .method public constructor <init>([I[D[[D)V
-    .locals 24
+    .locals 22
 
     move-object/from16 v0, p0
 
     move-object/from16 v1, p2
 
-    invoke-direct/range {p0 .. p0}, Landroidx/constraintlayout/core/motion/utils/CurveFit;-><init>()V
+    invoke-direct {v0}, Landroidx/constraintlayout/core/motion/utils/CurveFit;-><init>()V
 
     const/4 v2, 0x1
 
@@ -88,6 +88,8 @@
 
     if-eq v8, v9, :cond_0
 
+    move v9, v6
+
     goto :goto_3
 
     :cond_0
@@ -96,7 +98,7 @@
     goto :goto_2
 
     :goto_1
-    move v6, v5
+    move v9, v5
 
     goto :goto_3
 
@@ -112,38 +114,38 @@
     goto :goto_1
 
     :cond_3
-    move v6, v9
-
     :goto_3
-    new-instance v22, Landroidx/constraintlayout/core/motion/utils/ArcCurveFit$Arc;
+    new-instance v8, Landroidx/constraintlayout/core/motion/utils/ArcCurveFit$Arc;
 
     aget-wide v10, v1, v4
 
-    add-int/lit8 v23, v4, 0x1
+    add-int/lit8 v6, v4, 0x1
 
-    aget-wide v12, v1, v23
+    aget-wide v12, v1, v6
 
-    aget-object v8, p3, v4
+    aget-object v14, p3, v4
 
-    aget-wide v14, v8, v3
+    move-object/from16 v16, v14
 
-    aget-wide v16, v8, v2
+    aget-wide v14, v16, v3
 
-    aget-object v8, p3, v23
+    aget-wide v16, v16, v2
 
-    aget-wide v18, v8, v3
+    aget-object v18, p3, v6
 
-    aget-wide v20, v8, v2
+    move-object/from16 v20, v18
 
-    move-object/from16 v8, v22
+    aget-wide v18, v20, v3
 
-    move v9, v6
+    aget-wide v20, v20, v2
 
     invoke-direct/range {v8 .. v21}, Landroidx/constraintlayout/core/motion/utils/ArcCurveFit$Arc;-><init>(IDDDDDD)V
 
-    aput-object v22, v7, v4
+    aput-object v8, v7, v4
 
-    move/from16 v4, v23
+    move v4, v6
+
+    move v6, v9
 
     goto :goto_0
 
@@ -541,7 +543,7 @@
 
     aput-wide p1, p3, v2
 
-    goto :goto_0
+    return-void
 
     .line 6
     :cond_0
@@ -593,7 +595,6 @@
 
     aput-wide p1, p3, v2
 
-    :goto_0
     return-void
 
     .line 9
@@ -675,7 +676,7 @@
 
     aput-wide v5, p3, v2
 
-    goto :goto_1
+    return-void
 
     .line 15
     :cond_2
@@ -727,7 +728,6 @@
 
     aput-wide v5, p3, v2
 
-    :goto_1
     return-void
 
     .line 18
@@ -771,7 +771,7 @@
     move v0, v1
 
     .line 21
-    :goto_2
+    :goto_0
     iget-object v3, p0, Landroidx/constraintlayout/core/motion/utils/ArcCurveFit;->mArcs:[Landroidx/constraintlayout/core/motion/utils/ArcCurveFit$Arc;
 
     array-length v4, v3
@@ -843,7 +843,7 @@
     :cond_7
     add-int/lit8 v0, v0, 0x1
 
-    goto :goto_2
+    goto :goto_0
 
     :cond_8
     return-void
@@ -925,7 +925,7 @@
 
     aput p0, p3, v2
 
-    goto :goto_0
+    return-void
 
     .line 34
     :cond_0
@@ -981,7 +981,6 @@
 
     aput p0, p3, v2
 
-    :goto_0
     return-void
 
     .line 37
@@ -1067,7 +1066,7 @@
 
     aput p0, p3, v2
 
-    goto :goto_1
+    return-void
 
     .line 43
     :cond_2
@@ -1099,7 +1098,6 @@
 
     aput p0, p3, v2
 
-    :goto_1
     return-void
 
     .line 46
@@ -1116,7 +1114,7 @@
 
     move-wide p1, v3
 
-    goto :goto_2
+    goto :goto_0
 
     .line 47
     :cond_4
@@ -1142,11 +1140,11 @@
     iget-wide p1, p1, Landroidx/constraintlayout/core/motion/utils/ArcCurveFit$Arc;->mTime2:D
 
     :cond_5
-    :goto_2
+    :goto_0
     move v0, v1
 
     .line 49
-    :goto_3
+    :goto_1
     iget-object v3, p0, Landroidx/constraintlayout/core/motion/utils/ArcCurveFit;->mArcs:[Landroidx/constraintlayout/core/motion/utils/ArcCurveFit$Arc;
 
     array-length v4, v3
@@ -1226,7 +1224,7 @@
     :cond_7
     add-int/lit8 v0, v0, 0x1
 
-    goto :goto_3
+    goto :goto_1
 
     :cond_8
     return-void

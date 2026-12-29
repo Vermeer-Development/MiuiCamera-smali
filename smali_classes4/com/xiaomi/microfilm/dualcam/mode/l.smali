@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LZ5/a$f;
+.implements Lb6/a$f;
 
 
 # instance fields
@@ -28,7 +28,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/l;->a:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
 
-    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Bj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;Lcom/android/camera/module/loader/camera2/FocusTask;)V
+    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Cj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;Lcom/android/camera/module/loader/camera2/FocusTask;)V
 
     return-void
 .end method

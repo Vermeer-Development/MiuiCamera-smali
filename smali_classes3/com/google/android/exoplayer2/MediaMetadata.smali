@@ -319,7 +319,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 2
 
     new-instance v0, Lcom/google/android/exoplayer2/MediaMetadata$Builder;
 
@@ -331,9 +331,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/MediaMetadata;->EMPTY:Lcom/google/android/exoplayer2/MediaMetadata;
 
-    new-instance v0, LA/A2;
+    new-instance v0, LJ1/d;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x7
+
+    invoke-direct {v0, v1}, LJ1/d;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/MediaMetadata;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -1292,7 +1294,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -1302,7 +1304,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto/16 :goto_1
+    goto/16 :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/MediaMetadata;
@@ -1607,21 +1609,15 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 
 .method public hashCode()I
-    .locals 32
+    .locals 31
 
     move-object/from16 v0, p0
 
@@ -1663,69 +1659,97 @@
 
     iget-object v15, v0, Lcom/google/android/exoplayer2/MediaMetadata;->folderType:Ljava/lang/Integer;
 
-    move-object/from16 v31, v1
+    move-object/from16 v16, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->isPlayable:Ljava/lang/Boolean;
 
-    move-object/from16 v16, v1
+    move-object/from16 v17, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->recordingYear:Ljava/lang/Integer;
 
-    move-object/from16 v17, v1
+    move-object/from16 v18, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->recordingMonth:Ljava/lang/Integer;
 
-    move-object/from16 v18, v1
+    move-object/from16 v19, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->recordingDay:Ljava/lang/Integer;
 
-    move-object/from16 v19, v1
+    move-object/from16 v20, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->releaseYear:Ljava/lang/Integer;
 
-    move-object/from16 v20, v1
+    move-object/from16 v21, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->releaseMonth:Ljava/lang/Integer;
 
-    move-object/from16 v21, v1
+    move-object/from16 v22, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->releaseDay:Ljava/lang/Integer;
 
-    move-object/from16 v22, v1
+    move-object/from16 v23, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->writer:Ljava/lang/CharSequence;
 
-    move-object/from16 v23, v1
+    move-object/from16 v24, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->composer:Ljava/lang/CharSequence;
 
-    move-object/from16 v24, v1
+    move-object/from16 v25, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->conductor:Ljava/lang/CharSequence;
 
-    move-object/from16 v25, v1
+    move-object/from16 v26, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->discNumber:Ljava/lang/Integer;
 
-    move-object/from16 v26, v1
+    move-object/from16 v27, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->totalDiscCount:Ljava/lang/Integer;
 
-    move-object/from16 v27, v1
+    move-object/from16 v28, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->genre:Ljava/lang/CharSequence;
 
-    move-object/from16 v28, v1
+    move-object/from16 v29, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/MediaMetadata;->compilation:Ljava/lang/CharSequence;
 
-    move-object/from16 v29, v1
-
     iget-object v0, v0, Lcom/google/android/exoplayer2/MediaMetadata;->station:Ljava/lang/CharSequence;
 
-    move-object/from16 v30, v0
+    move-object/from16 v30, v29
 
-    move-object/from16 v1, v31
+    move-object/from16 v29, v1
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v17
+
+    move-object/from16 v17, v18
+
+    move-object/from16 v18, v19
+
+    move-object/from16 v19, v20
+
+    move-object/from16 v20, v21
+
+    move-object/from16 v21, v22
+
+    move-object/from16 v22, v23
+
+    move-object/from16 v23, v24
+
+    move-object/from16 v24, v25
+
+    move-object/from16 v25, v26
+
+    move-object/from16 v26, v27
+
+    move-object/from16 v27, v28
+
+    move-object/from16 v28, v30
+
+    move-object/from16 v30, v0
 
     filled-new-array/range {v1 .. v30}, [Ljava/lang/Object;
 

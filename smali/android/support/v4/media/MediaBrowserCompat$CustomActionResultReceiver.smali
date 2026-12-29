@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public final b(ILandroid/os/Bundle;)V
+.method public final a(ILandroid/os/Bundle;)V
     .locals 0
 
     return-void

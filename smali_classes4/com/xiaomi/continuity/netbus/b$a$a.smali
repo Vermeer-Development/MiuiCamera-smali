@@ -22,7 +22,7 @@
 
 
 # virtual methods
-.method public final J(Ljava/lang/String;ILjava/lang/String;Landroid/os/ResultReceiver;)V
+.method public final F(Ljava/lang/String;ILjava/lang/String;Landroid/os/ResultReceiver;)V
     .locals 2
 
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;

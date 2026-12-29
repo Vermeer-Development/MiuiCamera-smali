@@ -29,7 +29,7 @@
         "event",
         "<init>",
         "(Landroidx/lifecycle/LifecycleRegistry;Landroidx/lifecycle/Lifecycle$Event;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "run",
         "()V",
         "Landroidx/lifecycle/LifecycleRegistry;",

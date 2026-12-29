@@ -108,7 +108,7 @@
 
     const-string v7, "notindexed="
 
-    const-string v8, "order="
+    const-string/jumbo v8, "order="
 
     filled-new-array/range {v2 .. v10}, [Ljava/lang/String;
 
@@ -180,7 +180,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "options"
+    const-string/jumbo v0, "options"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

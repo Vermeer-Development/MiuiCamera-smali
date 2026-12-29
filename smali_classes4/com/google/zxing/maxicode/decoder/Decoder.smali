@@ -159,7 +159,7 @@
 .end method
 
 .method public decode(Lcom/google/zxing/common/BitMatrix;Ljava/util/Map;)Lcom/google/zxing/common/DecoderResult;
-    .locals 8
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -186,7 +186,7 @@
     .line 3
     invoke-virtual {p2}, Lcom/google/zxing/maxicode/decoder/BitMatrixParser;->readCodewords()[B
 
-    move-result-object p1
+    move-result-object v1
 
     const/4 v2, 0x0
 
@@ -198,35 +198,33 @@
 
     move-object v0, p0
 
-    move-object v1, p1
-
     .line 4
     invoke-direct/range {v0 .. v5}, Lcom/google/zxing/maxicode/decoder/Decoder;->correctErrors([BIIII)I
 
-    move-result p2
+    move-result p0
 
-    const/4 v6, 0x0
+    const/4 p1, 0x0
 
     .line 5
-    aget-byte v0, p1, v6
+    aget-byte p2, v1, p1
 
-    and-int/lit8 v7, v0, 0xf
+    and-int/lit8 p2, p2, 0xf
 
-    const/4 v0, 0x2
+    const/4 v2, 0x2
 
-    if-eq v7, v0, :cond_1
+    if-eq p2, v2, :cond_1
 
-    const/4 v0, 0x3
+    const/4 v2, 0x3
 
-    if-eq v7, v0, :cond_1
+    if-eq p2, v2, :cond_1
 
-    const/4 v0, 0x4
+    const/4 v2, 0x4
 
-    if-eq v7, v0, :cond_1
+    if-eq p2, v2, :cond_1
 
-    const/4 v0, 0x5
+    const/4 v2, 0x5
 
-    if-ne v7, v0, :cond_0
+    if-ne p2, v2, :cond_0
 
     const/16 v2, 0x14
 
@@ -236,32 +234,28 @@
 
     const/4 v5, 0x1
 
-    move-object v0, p0
-
-    move-object v1, p1
-
     .line 6
     invoke-direct/range {v0 .. v5}, Lcom/google/zxing/maxicode/decoder/Decoder;->correctErrors([BIIII)I
 
-    move-result v0
+    move-result v2
 
-    add-int/2addr p2, v0
+    add-int/2addr p0, v2
+
+    const/16 v2, 0x14
 
     const/4 v5, 0x2
-
-    move-object v0, p0
 
     .line 7
     invoke-direct/range {v0 .. v5}, Lcom/google/zxing/maxicode/decoder/Decoder;->correctErrors([BIIII)I
 
-    move-result p0
+    move-result v0
 
-    add-int/2addr p2, p0
+    add-int/2addr p0, v0
 
-    const/16 p0, 0x4e
+    const/16 v0, 0x4e
 
     .line 8
-    new-array p0, p0, [B
+    new-array v0, v0, [B
 
     goto :goto_0
 
@@ -282,59 +276,55 @@
 
     const/4 v5, 0x1
 
-    move-object v0, p0
-
-    move-object v1, p1
-
     .line 10
     invoke-direct/range {v0 .. v5}, Lcom/google/zxing/maxicode/decoder/Decoder;->correctErrors([BIIII)I
 
-    move-result v0
+    move-result v2
 
-    add-int/2addr p2, v0
+    add-int/2addr p0, v2
+
+    const/16 v2, 0x14
 
     const/4 v5, 0x2
-
-    move-object v0, p0
 
     .line 11
     invoke-direct/range {v0 .. v5}, Lcom/google/zxing/maxicode/decoder/Decoder;->correctErrors([BIIII)I
 
-    move-result p0
+    move-result v0
 
-    add-int/2addr p2, p0
+    add-int/2addr p0, v0
 
-    const/16 p0, 0x5e
+    const/16 v0, 0x5e
 
     .line 12
-    new-array p0, p0, [B
+    new-array v0, v0, [B
 
     :goto_0
-    const/16 v0, 0xa
+    const/16 v2, 0xa
 
     .line 13
-    invoke-static {p1, v6, p0, v6, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {v1, p1, v0, p1, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     .line 14
-    array-length v1, p0
+    array-length p1, v0
 
-    sub-int/2addr v1, v0
+    sub-int/2addr p1, v2
 
-    const/16 v2, 0x14
+    const/16 v3, 0x14
 
-    invoke-static {p1, v2, p0, v0, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {v1, v3, v0, v2, p1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     .line 15
-    invoke-static {p0, v7}, Lcom/google/zxing/maxicode/decoder/DecodedBitStreamParser;->decode([BI)Lcom/google/zxing/common/DecoderResult;
-
-    move-result-object p0
-
-    .line 16
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v0, p2}, Lcom/google/zxing/maxicode/decoder/DecodedBitStreamParser;->decode([BI)Lcom/google/zxing/common/DecoderResult;
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lcom/google/zxing/common/DecoderResult;->setErrorsCorrected(Ljava/lang/Integer;)V
+    .line 16
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    return-object p0
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Lcom/google/zxing/common/DecoderResult;->setErrorsCorrected(Ljava/lang/Integer;)V
+
+    return-object p1
 .end method

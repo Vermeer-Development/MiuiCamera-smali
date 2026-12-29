@@ -98,11 +98,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
     const/16 p0, 0x5d
 
@@ -114,7 +109,9 @@
 
     return-object p0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance v0, Ljava/lang/AssertionError;
 
     invoke-direct {v0, p0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V

@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public updateView(Lr2/g;)V
+.method public updateView(Lt2/f;)V
     .locals 3
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
@@ -27,24 +27,24 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p1, Lr2/g;->k:Ljava/lang/String;
+    iget-object v0, p1, Lt2/f;->k:Ljava/lang/String;
 
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
-    iget-boolean v1, p1, Lr2/g;->n:Z
+    iget-boolean v1, p1, Lt2/f;->n:Z
 
     const v2, 0x7f060ab5
 
-    invoke-virtual {v0, v2, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v2, v1}, La0/d;->a(IZ)I
 
     move-result v0
 
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->setTextColor(I)V
 
     :cond_0
-    iget p1, p1, Lr2/g;->j:I
+    iget p1, p1, Lt2/f;->j:I
 
     if-nez p1, :cond_1
 
@@ -52,7 +52,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/16 p1, 0x8
@@ -60,6 +60,5 @@
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
     :cond_2
-    :goto_0
     return-void
 .end method

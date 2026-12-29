@@ -125,7 +125,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lokio/internal/ResourceFileSystem;
+    new-instance v1, Lokio/internal/ResourceFileSystem;
 
     const/4 v5, 0x4
 
@@ -135,13 +135,11 @@
 
     const/4 v4, 0x0
 
-    move-object v1, v0
-
     move-object v2, p0
 
     invoke-direct/range {v1 .. v6}, Lokio/internal/ResourceFileSystem;-><init>(Ljava/lang/ClassLoader;ZLokio/FileSystem;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public static final cipherSink(Lokio/Sink;Ljavax/crypto/Cipher;)Lokio/CipherSink;
@@ -287,7 +285,7 @@
 
     const-string v0, "getsockname failed"
 
-    invoke-static {p0, v0, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, v0, v1}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result p0
 
@@ -299,7 +297,9 @@
     :goto_0
     if-eqz p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1
@@ -317,7 +317,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "zipPath"
+    const-string v0, "zipPath"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -325,7 +325,7 @@
 
     const/4 v1, 0x4
 
-    invoke-static {p1, p0, v0, v1, v0}, Lokio/internal/ZipFilesKt;->openZip$default(Lokio/Path;Lokio/FileSystem;Lzf/l;ILjava/lang/Object;)Lokio/ZipFileSystem;
+    invoke-static {p1, p0, v0, v1, v0}, Lokio/internal/ZipFilesKt;->openZip$default(Lokio/Path;Lokio/FileSystem;LCf/l;ILjava/lang/Object;)Lokio/ZipFileSystem;
 
     move-result-object p0
 

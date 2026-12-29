@@ -38,13 +38,13 @@
 .method public final onStateChanged(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
     .locals 6
 
-    iget-object v0, p0, Landroidx/activity/result/a;->a:Landroidx/activity/result/ActivityResultRegistry;
-
-    iget-object v1, p0, Landroidx/activity/result/a;->b:Ljava/lang/String;
-
     iget-object v2, p0, Landroidx/activity/result/a;->c:Landroidx/activity/result/ActivityResultCallback;
 
     iget-object v3, p0, Landroidx/activity/result/a;->d:Landroidx/activity/result/contract/ActivityResultContract;
+
+    iget-object v0, p0, Landroidx/activity/result/a;->a:Landroidx/activity/result/ActivityResultRegistry;
+
+    iget-object v1, p0, Landroidx/activity/result/a;->b:Ljava/lang/String;
 
     move-object v4, p1
 

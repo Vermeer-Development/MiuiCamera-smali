@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout android:id="@id/container2" android:layout_width="fill_parent" android:layout_height="@dimen/byg"
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dsn"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <com.android.camera.ui.TextureVideoView android:id="@id/playerView" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" />
-    <com.android.camera.litegallery.GalleryView android:id="@id/cover" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" />
-    <ImageButton android:layout_gravity="center" android:id="@id/playerButton" android:background="@color/transparent" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/gallery2_play_button" />
-    <ImageButton android:layout_gravity="start|bottom|center" android:id="@id/pauseButton" android:background="@color/transparent" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/byd" android:src="@drawable/gallery2_pause" android:layout_marginStart="@dimen/byf" />
-    <ImageButton android:layout_gravity="end|bottom|center" android:id="@id/muteButton" android:background="@color/transparent" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/byd" android:src="@drawable/gallery2_mute" android:layout_marginEnd="@dimen/byf" />
-    <TextView android:layout_gravity="bottom|center" android:id="@id/timeLine" android:background="@drawable/time_line_background" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/byd" android:paddingHorizontal="@dimen/byl" android:paddingVertical="@dimen/bym" />
-    <miuix.miuixbasewidget.widget.HyperProgressSeekBar android:layout_gravity="bottom" android:id="@id/seekbar" android:focusable="true" android:visibility="invisible" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/byi" android:layout_marginHorizontal="@dimen/bye" style="@style/htb" />
-</FrameLayout>
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center" android:id="@id/top_editor_item_icon" android:background="@drawable/top_editor_item_bg" android:padding="8.0dip" android:layout_width="56.0dip" android:layout_height="56.0dip" android:layout_margin="8.0dip" android:contentDescription="@null" />
+    <TextView android:textSize="11.0dip" android:textColor="@color/white_alpha_50" android:layout_gravity="center" android:id="@id/top_editor_item_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dip" />
+</LinearLayout>

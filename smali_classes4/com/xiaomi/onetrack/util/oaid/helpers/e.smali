@@ -98,7 +98,7 @@
 
     move-result v2
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_0
 
     iget-object v2, p0, Lcom/xiaomi/onetrack/util/oaid/helpers/e;->a:Ljava/util/concurrent/LinkedBlockingQueue;
 
@@ -115,15 +115,17 @@
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    if-nez v2, :cond_0
+    if-nez v2, :cond_1
 
+    :cond_0
+    :goto_0
     iget-object p0, p0, Lcom/xiaomi/onetrack/util/oaid/helpers/e;->c:Landroid/content/ServiceConnection;
 
     invoke-virtual {p1, p0}, Landroid/content/Context;->unbindService(Landroid/content/ServiceConnection;)V
 
     return-object v1
 
-    :cond_0
+    :cond_1
     :try_start_1
     new-instance v6, Lcom/xiaomi/onetrack/util/oaid/a/c$b;
 
@@ -155,22 +157,11 @@
     :catchall_0
     move-exception v0
 
-    goto :goto_3
+    goto :goto_1
 
     :catch_0
     move-exception v2
 
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    iget-object p0, p0, Lcom/xiaomi/onetrack/util/oaid/helpers/e;->c:Landroid/content/ServiceConnection;
-
-    invoke-virtual {p1, p0}, Landroid/content/Context;->unbindService(Landroid/content/ServiceConnection;)V
-
-    goto :goto_2
-
-    :goto_1
     :try_start_2
     const-string v3, "HonorDeviceIDHelper"
 
@@ -192,12 +183,13 @@
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    goto :goto_0
+    iget-object p0, p0, Lcom/xiaomi/onetrack/util/oaid/helpers/e;->c:Landroid/content/ServiceConnection;
 
-    :goto_2
+    invoke-virtual {p1, p0}, Landroid/content/Context;->unbindService(Landroid/content/ServiceConnection;)V
+
     return-object v1
 
-    :goto_3
+    :goto_1
     iget-object p0, p0, Lcom/xiaomi/onetrack/util/oaid/helpers/e;->c:Landroid/content/ServiceConnection;
 
     invoke-virtual {p1, p0}, Landroid/content/Context;->unbindService(Landroid/content/ServiceConnection;)V

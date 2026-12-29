@@ -1,169 +1,119 @@
-.class public final synthetic Lm3/n;
-.super Ljava/lang/Object;
+.class public final Lm3/n;
+.super Lm3/m;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/util/function/Consumer;
-
-
-# instance fields
-.field public final synthetic a:I
-
-
-# direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
-
-    iput p1, p0, Lm3/n;->a:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
+.method public final R()Lm3/k;
+    .locals 0
+
+    sget-object p0, Lm3/k;->c:Lm3/k;
+
+    return-object p0
+.end method
+
+.method public final c(Lm3/g;)Z
     .locals 2
 
-    const/4 v0, 0x1
+    invoke-super {p0, p1}, Lm3/a;->c(Lm3/g;)Z
 
-    iget p0, p0, Lm3/n;->a:I
+    move-result v0
 
-    packed-switch p0, :pswitch_data_0
+    instance-of v1, p1, Lm3/n;
 
-    check-cast p1, LV3/B;
+    if-eqz v1, :cond_1
 
-    const/16 p0, 0x20c
+    if-eqz v0, :cond_0
 
-    invoke-interface {p1, p0}, LV3/B;->b4(I)V
+    iget p0, p0, Lm3/a;->h:I
 
-    return-void
+    check-cast p1, Lm3/n;
 
-    :pswitch_0
-    check-cast p1, LV3/h1;
+    iget p1, p1, Lm3/a;->h:I
 
-    invoke-interface {p1}, LV3/h1;->canProvide()Z
+    if-ne p0, p1, :cond_0
 
-    move-result p0
+    const/4 p0, 0x1
 
-    if-eqz p0, :cond_0
-
-    const/16 p0, 0xc2
-
-    filled-new-array {p0}, [I
-
-    move-result-object p0
-
-    invoke-interface {p1, p0}, LV3/h1;->updateConfigItem([I)V
+    return p0
 
     :cond_0
-    return-void
-
-    :pswitch_1
-    check-cast p1, LV3/o0;
-
-    invoke-interface {p1}, LV3/o0;->mf()V
-
-    return-void
-
-    :pswitch_2
-    check-cast p1, LV3/P0;
-
-    const/4 p0, 0x5
-
-    invoke-interface {p1, p0}, LV3/P0;->La(I)V
-
-    return-void
-
-    :pswitch_3
-    check-cast p1, LV3/d;
-
     const/4 p0, 0x0
 
-    invoke-interface {p1, p0}, LV3/d;->X4(Z)V
+    return p0
 
-    return-void
+    :cond_1
+    return v0
+.end method
 
-    :pswitch_4
-    check-cast p1, LS3/b;
+.method public final g()Ln3/a;
+    .locals 1
 
-    invoke-interface {p1, v0}, LS3/b;->Ye(Z)V
+    new-instance v0, Ln3/g;
 
-    return-void
+    invoke-direct {v0, p0}, Ln3/a;-><init>(Lm3/a;)V
 
-    :pswitch_5
-    check-cast p1, LZ5/a;
+    return-object v0
+.end method
 
-    invoke-virtual {p1, v0}, LZ5/a;->a0(Z)V
+.method public final toString()Ljava/lang/String;
+    .locals 2
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
 
-    return-void
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    :pswitch_6
-    check-cast p1, LV3/d0;
+    const-string v1, "PadLayout{mWholeArea="
 
-    const/16 p0, 0x16
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const v1, 0xfff2
+    iget-object v1, p0, Lm3/a;->a:Landroid/graphics/Rect;
 
-    invoke-interface {p1, p0, v1, v0}, LV3/d0;->ob(III)V
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    return-void
+    const-string v1, ", mPreviewViews="
 
-    :pswitch_7
-    check-cast p1, LV3/f1;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-interface {p1, v0}, LV3/f1;->setRecordingTimeState(I)V
+    iget-object v1, p0, Lm3/a;->d:[I
 
-    return-void
+    invoke-static {v1}, Ljava/util/Arrays;->toString([I)Ljava/lang/String;
 
-    :pswitch_8
-    check-cast p1, Landroidx/fragment/app/FragmentActivity;
+    move-result-object v1
 
-    invoke-virtual {p1}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mControlViews="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lm3/a;->e:[I
+
+    invoke-static {v1}, Ljava/util/Arrays;->toString([I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mGalleryViews="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, Lm3/a;->f:[I
+
+    invoke-static {p0}, Ljava/util/Arrays;->toString([I)Ljava/lang/String;
 
     move-result-object p0
 
-    const-string p1, "android.intent.extra.TIMER_DURATION_SECONDS"
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p0, p1}, Landroid/content/Intent;->removeExtra(Ljava/lang/String;)V
+    const-string/jumbo p0, "} "
 
-    return-void
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    :pswitch_9
-    check-cast p1, LV3/m1;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    const/4 p0, 0x2
+    move-result-object p0
 
-    const/4 v0, 0x7
-
-    invoke-interface {p1, p0, v0}, LX3/a;->dismiss(II)Z
-
-    return-void
-
-    :pswitch_a
-    check-cast p1, Landroid/os/Handler;
-
-    sget-object p0, Lcom/android/camera/litegallery/GalleryOnItemTouchListener;->e:Ljava/lang/String;
-
-    const/4 p0, 0x0
-
-    invoke-virtual {p1, p0}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
-
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

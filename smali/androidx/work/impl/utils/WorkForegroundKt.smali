@@ -19,9 +19,9 @@
         "foregroundUpdater",
         "Landroidx/work/impl/utils/taskexecutor/TaskExecutor;",
         "taskExecutor",
-        "Lkf/A;",
+        "Lnf/x;",
         "workForeground",
-        "(Landroid/content/Context;Landroidx/work/impl/model/WorkSpec;Landroidx/work/ListenableWorker;Landroidx/work/ForegroundUpdater;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lof/e;)Ljava/lang/Object;",
+        "(Landroid/content/Context;Landroidx/work/impl/model/WorkSpec;Landroidx/work/ListenableWorker;Landroidx/work/ForegroundUpdater;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lrf/e;)Ljava/lang/Object;",
         "",
         "TAG",
         "Ljava/lang/String;",
@@ -68,8 +68,8 @@
     return-object v0
 .end method
 
-.method public static final workForeground(Landroid/content/Context;Landroidx/work/impl/model/WorkSpec;Landroidx/work/ListenableWorker;Landroidx/work/ForegroundUpdater;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lof/e;)Ljava/lang/Object;
-    .locals 7
+.method public static final workForeground(Landroid/content/Context;Landroidx/work/impl/model/WorkSpec;Landroidx/work/ListenableWorker;Landroidx/work/ForegroundUpdater;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Lrf/e;)Ljava/lang/Object;
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -78,9 +78,9 @@
             "Landroidx/work/ListenableWorker;",
             "Landroidx/work/ForegroundUpdater;",
             "Landroidx/work/impl/utils/taskexecutor/TaskExecutor;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -107,44 +107,42 @@
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p4}, LA3/o2;->c(Ljava/util/concurrent/Executor;)LSg/B;
+    invoke-static {p4}, LGc/h;->f(Ljava/util/concurrent/Executor;)LVg/B;
 
     move-result-object p4
 
-    new-instance v6, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;
+    new-instance v0, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;
 
     const/4 v5, 0x0
 
-    move-object v0, v6
-
-    move-object v1, p2
+    move-object v4, p0
 
     move-object v2, p1
 
+    move-object v1, p2
+
     move-object v3, p3
 
-    move-object v4, p0
+    invoke-direct/range {v0 .. v5}, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;-><init>(Landroidx/work/ListenableWorker;Landroidx/work/impl/model/WorkSpec;Landroidx/work/ForegroundUpdater;Landroid/content/Context;Lrf/e;)V
 
-    invoke-direct/range {v0 .. v5}, Landroidx/work/impl/utils/WorkForegroundKt$workForeground$2;-><init>(Landroidx/work/ListenableWorker;Landroidx/work/impl/model/WorkSpec;Landroidx/work/ForegroundUpdater;Landroid/content/Context;Lof/e;)V
-
-    invoke-static {v6, p4, p5}, LSg/f;->d(Lzf/p;Lof/h;Lof/e;)Ljava/lang/Object;
+    invoke-static {v0, p4, p5}, LVg/e;->d(LCf/p;Lrf/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_1
 
     return-object p0
 
     :cond_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 
     :cond_2
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

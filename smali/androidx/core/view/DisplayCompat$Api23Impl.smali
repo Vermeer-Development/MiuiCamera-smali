@@ -63,18 +63,17 @@
 
     invoke-direct {p1, v0, p0}, Landroidx/core/view/DisplayCompat$ModeCompat;-><init>(Landroid/view/Display$Mode;Landroid/graphics/Point;)V
 
-    goto :goto_1
+    return-object p1
 
     :cond_1
     :goto_0
-    new-instance p1, Landroidx/core/view/DisplayCompat$ModeCompat;
+    new-instance p0, Landroidx/core/view/DisplayCompat$ModeCompat;
 
-    const/4 p0, 0x1
+    const/4 p1, 0x1
 
-    invoke-direct {p1, v0, p0}, Landroidx/core/view/DisplayCompat$ModeCompat;-><init>(Landroid/view/Display$Mode;Z)V
+    invoke-direct {p0, v0, p1}, Landroidx/core/view/DisplayCompat$ModeCompat;-><init>(Landroid/view/Display$Mode;Z)V
 
-    :goto_1
-    return-object p1
+    return-object p0
 .end method
 
 .method public static getSupportedModes(Landroid/content/Context;Landroid/view/Display;)[Landroidx/core/view/DisplayCompat$ModeCompat;
@@ -294,12 +293,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -330,11 +328,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

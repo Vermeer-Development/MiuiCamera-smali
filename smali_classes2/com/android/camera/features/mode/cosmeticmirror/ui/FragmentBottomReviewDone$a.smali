@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone$a;
-.super LM/i$b;
+.super LO/h$b;
 .source "SourceFile"
 
 
@@ -58,7 +58,7 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->c:Landroid/view/View;
 
-    invoke-static {p1}, LM/i;->a(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->a(Landroid/view/View;)V
 
     iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
 
@@ -80,19 +80,19 @@
 
     invoke-virtual {p1, v3}, Landroid/view/View;->setRotation(F)V
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result p1
 
     if-eqz p1, :cond_0
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result p1
 
@@ -110,23 +110,23 @@
 
     invoke-static {v2, v0}, Lcom/android/camera/fragment/g;->f(Z[Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-static {}, Ls0/b;->f()Z
+    invoke-static {}, Lu0/b;->f()Z
 
     move-result p1
 
     if-eqz p1, :cond_1
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p1}, LG7/b;->h0()V
+    invoke-virtual {p1}, LI7/c;->g0()V
 
     :cond_1
-    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->Pd(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;)I
+    invoke-static {p0}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->Rd(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;)I
 
     move-result p1
 
@@ -146,30 +146,30 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundResource(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class v3, Lf0/s0;
+    const-class v3, Lh0/y0;
 
-    invoke-virtual {p1, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Lf0/s0;
-
-    iget-object p1, p1, Lf0/s0;->b:Lf0/t0;
-
-    invoke-virtual {p1}, Lf0/t0;->a()Lf0/t0;
+    invoke-virtual {p1, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    iget p1, p1, Lf0/t0;->e:I
+    check-cast p1, Lh0/y0;
 
-    invoke-static {p1, v2}, LGg/s;->q(IZ)Z
+    iget-object p1, p1, Lh0/y0;->b:Lh0/z0;
+
+    invoke-virtual {p1}, Lh0/z0;->b()Lh0/z0;
+
+    move-result-object p1
+
+    iget p1, p1, Lh0/z0;->e:I
+
+    invoke-static {p1, v2}, LC5/b;->x(IZ)Z
 
     move-result p1
 
@@ -185,6 +185,5 @@
 
     invoke-static {p1, v0}, Lcom/android/camera/fragment/g;->f(Z[Landroid/view/View;)V
 
-    :goto_0
     return-void
 .end method

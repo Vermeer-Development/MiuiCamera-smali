@@ -468,7 +468,7 @@
 
     if-eqz p0, :cond_2
 
-    return-void
+    goto :goto_2
 
     :cond_2
     invoke-virtual {p1}, Landroid/view/ViewGroup;->getChildCount()I
@@ -507,6 +507,7 @@
     goto :goto_1
 
     :cond_5
+    :goto_2
     return-void
 .end method
 

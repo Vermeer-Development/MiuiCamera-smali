@@ -41,14 +41,14 @@
     invoke-direct {p0, p1, p2, p3}, Lcom/android/camera/ui/StrokeAdaptiveTextView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 4
-    invoke-static {}, Lt6/b;->c()Z
+    invoke-static {}, Lv6/b;->c()Z
 
     move-result p1
 
     if-eqz p1, :cond_0
 
     .line 5
-    invoke-static {p0}, Lq6/a;->h(Landroid/widget/TextView;)V
+    invoke-static {p0}, Ls6/a;->h(Landroid/widget/TextView;)V
 
     goto :goto_0
 
@@ -75,7 +75,7 @@
 
     .line 8
     :goto_0
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p1
 
@@ -158,7 +158,7 @@
 
     invoke-virtual {p0, v1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    invoke-static {}, Lt6/b;->c()Z
+    invoke-static {}, Lv6/b;->c()Z
 
     move-result v1
 
@@ -177,23 +177,23 @@
     goto :goto_1
 
     :cond_1
-    sget-object v1, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
-    invoke-virtual {v1}, LY/a;->h()Z
+    invoke-virtual {v1}, La0/a;->h()Z
 
     move-result v1
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060b23
 
-    invoke-virtual {v2, v3, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v1}, La0/d;->a(IZ)I
 
     move-result v1
 
     invoke-virtual {p0, v1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    invoke-static {}, Lt6/b;->c()Z
+    invoke-static {}, Lv6/b;->c()Z
 
     move-result v1
 
@@ -221,9 +221,9 @@
 .method public updateActivatedIcon(Z)V
     .locals 6
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->h()Z
+    invoke-virtual {v0}, La0/a;->h()Z
 
     move-result v0
 
@@ -233,7 +233,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 
@@ -274,11 +274,11 @@
     goto :goto_1
 
     :cond_1
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const v2, 0x7f060ab5
 
-    invoke-virtual {v0, v2, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v2, v1}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -289,7 +289,7 @@
     move-result v0
 
     :cond_2
-    invoke-static {v0, v1}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v0, v1}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object p1
 

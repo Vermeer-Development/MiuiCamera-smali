@@ -20,7 +20,7 @@
         "",
         "width",
         "height",
-        "Lkf/A;",
+        "Lnf/x;",
         "createBgSegment",
         "([BII)V",
         "removeBgSegment",

@@ -16,7 +16,7 @@
 
 .field public final c:Ljava/util/concurrent/CopyOnWriteArrayList;
 
-.field public final d:LA/f2;
+.field public final d:LC/T0;
 
 
 # direct methods
@@ -41,13 +41,13 @@
 
     iput-object v0, p0, Lcom/xiaomi/continuity/channel/b;->c:Ljava/util/concurrent/CopyOnWriteArrayList;
 
-    new-instance v0, LA/f2;
+    new-instance v0, LC/T0;
 
-    const/16 v1, 0x17
+    const/16 v1, 0x16
 
-    invoke-direct {v0, p0, v1}, LA/f2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/T0;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v0, p0, Lcom/xiaomi/continuity/channel/b;->d:LA/f2;
+    iput-object v0, p0, Lcom/xiaomi/continuity/channel/b;->d:LC/T0;
 
     invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -69,7 +69,7 @@
 
     invoke-direct {p1, p0}, Lcom/xiaomi/continuity/channel/b$a;-><init>(Lcom/xiaomi/continuity/channel/b;)V
 
-    invoke-virtual {p2, p1}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->addServiceListener(Lwc/b;)V
+    invoke-virtual {p2, p1}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->addServiceListener(Lyc/b;)V
 
     return-void
 .end method

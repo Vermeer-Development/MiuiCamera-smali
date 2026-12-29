@@ -244,7 +244,7 @@
     :cond_0
     invoke-virtual {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/DiverseAdapter;->initSubRecyclerView(Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/DiverseAdapter$DiverseViewHolder;I)V
 
-    goto :goto_0
+    return-void
 
     .line 3
     :cond_1
@@ -260,7 +260,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -301,13 +301,12 @@
     .line 7
     invoke-super {p0, p1, p2, p3}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->onBindViewHolder(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILjava/util/List;)V
 
-    goto :goto_0
+    return-void
 
     .line 8
     :cond_0
     invoke-virtual {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/DiverseAdapter;->onBindViewHolder(Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/DiverseAdapter$DiverseViewHolder;I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -355,10 +354,10 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    if-eqz p3, :cond_1
+    if-eqz p3, :cond_2
 
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -382,7 +381,7 @@
 
     move-result-object p2
 
-    const p3, 0x7f140102
+    const p3, 0x7f140105
 
     invoke-virtual {p2, p3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -396,25 +395,27 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    sget-object p0, LA/t2;->f:LA/t2;
+    sget-object p0, LC/a2;->f:LC/a2;
 
-    iget-boolean p0, p0, LA/t2;->d:Z
+    iget-boolean p0, p0, LC/a2;->d:Z
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
 
-    new-instance p0, LYc/d;
+    new-instance p0, Lcom/android/camera/fragment/beauty/u;
 
     const/4 p2, 0x1
 
-    invoke-direct {p0, p1, p2}, LYc/d;-><init>(Landroid/view/View;I)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera/fragment/beauty/u;-><init>(Landroid/view/View;I)V
 
     const-wide/16 p2, 0x64
 
     invoke-virtual {p1, p0, p2, p3}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_0
-
     :cond_1
+    :goto_0
+    return-void
+
+    :cond_2
     invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p0
@@ -425,8 +426,6 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :cond_2
-    :goto_0
     return-void
 .end method
 

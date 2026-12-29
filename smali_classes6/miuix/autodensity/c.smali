@@ -29,7 +29,7 @@
 
     invoke-super {p0, p1}, Landroid/app/Fragment;->onAttach(Landroid/content/Context;)V
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result p0
 
@@ -61,7 +61,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {p0}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_0
     invoke-static {p1}, Lmiuix/autodensity/AutoDensityConfig;->updateDensity(Landroid/content/Context;)V
@@ -76,7 +76,7 @@
 
     move-result-object v0
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v1
 
@@ -100,7 +100,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v1}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_0
     iget-object v1, p0, Lmiuix/autodensity/c;->b:Lmiuix/autodensity/AutoDensityConfig;
@@ -148,7 +148,7 @@
 
     const-string v1, "mActivityInfo"
 
-    invoke-static {v0, p1, v1}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v0, p1, v1}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p1
 

@@ -24,7 +24,7 @@
         "Ljava/io/Closeable;",
         "",
         "enabled",
-        "Lkf/A;",
+        "Lnf/x;",
         "setWriteAheadLoggingEnabled",
         "(Z)V",
         "close",

@@ -71,7 +71,7 @@
     .line 14
     const-string v0, "addAdMonitorToDatabase Throwable\uff1a"
 
-    const-string/jumbo v1, "\u6dfb\u52a0\u540e\uff0cad monitor url \u4e2d\u4e8b\u4ef6\u4e2a\u6570\u4e3a "
+    const-string v1, "\u6dfb\u52a0\u540e\uff0cad monitor url \u4e2d\u4e8b\u4ef6\u4e2a\u6570\u4e3a "
 
     const-string v2, "DB-Thread: AdMonitorManager.addAdMonitorToDatabase , row="
 
@@ -354,7 +354,7 @@
     :goto_0
     monitor-exit p0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit p0
@@ -364,7 +364,6 @@
     throw v0
 
     :cond_1
-    :goto_2
     return-void
 .end method
 
@@ -392,14 +391,13 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_0
     return-void
 .end method
 
@@ -664,7 +662,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -690,7 +688,6 @@
 
     invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -708,7 +705,7 @@
 
     const/4 v1, 0x0
 
-    if-ge p5, v0, :cond_2
+    if-ge p5, v0, :cond_1
 
     sub-int/2addr p5, p0
 
@@ -730,206 +727,189 @@
 
     if-ltz p1, :cond_1
 
-    goto :goto_0
-
-    :cond_1
-    move p0, v1
-
-    :goto_0
     return p0
 
-    :cond_2
+    :cond_1
     return v1
 .end method
 
 .method public b()Lcom/xiaomi/onetrack/a/c/a;
-    .locals 22
+    .locals 17
 
-    move-object/from16 v7, p0
+    move-object/from16 v1, p0
 
     .line 1
-    iget-object v8, v7, Lcom/xiaomi/onetrack/a/a;->i:Lcom/xiaomi/onetrack/a/a$a;
+    iget-object v7, v1, Lcom/xiaomi/onetrack/a/a;->i:Lcom/xiaomi/onetrack/a/a$a;
 
-    monitor-enter v8
-
-    const/4 v9, 0x0
+    monitor-enter v7
 
     .line 2
     :try_start_0
-    iget-object v0, v7, Lcom/xiaomi/onetrack/a/a;->i:Lcom/xiaomi/onetrack/a/a$a;
+    iget-object v0, v1, Lcom/xiaomi/onetrack/a/a;->i:Lcom/xiaomi/onetrack/a/a$a;
 
     invoke-virtual {v0}, Landroid/database/sqlite/SQLiteOpenHelper;->getReadableDatabase()Landroid/database/sqlite/SQLiteDatabase;
 
-    move-result-object v10
+    move-result-object v9
 
     .line 3
-    const-string v11, "monitor"
+    const-string v10, "monitor"
 
-    const-string v17, "_id ASC"
-
-    const/4 v13, 0x0
+    const-string v16, "_id ASC"
 
     const/4 v12, 0x0
+
+    const/4 v11, 0x0
+
+    const/4 v13, 0x0
 
     const/4 v14, 0x0
 
     const/4 v15, 0x0
 
-    const/16 v16, 0x0
+    invoke-virtual/range {v9 .. v16}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
 
-    invoke-virtual/range {v10 .. v17}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
-
-    move-result-object v10
+    move-result-object v9
     :try_end_0
-    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_0 .. :try_end_0} :catch_3
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_0 .. :try_end_0} :catch_5
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_4
     .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
     .line 4
     :try_start_1
     const-string v0, "_id"
 
-    invoke-interface {v10, v0}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    invoke-interface {v9, v0}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
 
     move-result v0
 
     .line 5
-    const-string v1, "appid"
+    const-string v2, "appid"
 
-    invoke-interface {v10, v1}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    invoke-interface {v9, v2}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
 
     .line 6
-    const-string v1, "package"
+    const-string v2, "package"
 
-    invoke-interface {v10, v1}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    invoke-interface {v9, v2}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
 
     .line 7
-    const-string v1, "event_name"
+    const-string v2, "event_name"
 
-    invoke-interface {v10, v1}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    invoke-interface {v9, v2}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
 
     .line 8
-    const-string v1, "timestamp"
+    const-string v2, "timestamp"
 
-    invoke-interface {v10, v1}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    invoke-interface {v9, v2}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v10
+
+    .line 9
+    const-string v2, "url"
+
+    invoke-interface {v9, v2}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
 
     move-result v11
 
-    .line 9
-    const-string v1, "url"
+    .line 10
+    const-string v2, "send_count"
 
-    invoke-interface {v10, v1}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    invoke-interface {v9, v2}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
 
     move-result v12
 
-    .line 10
-    const-string v1, "send_count"
-
-    invoke-interface {v10, v1}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
-
-    move-result v13
-
     .line 11
-    new-instance v14, Ljava/util/ArrayList;
+    new-instance v13, Ljava/util/ArrayList;
 
-    invoke-direct {v14}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v13}, Ljava/util/ArrayList;-><init>()V
 
     .line 12
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v15
+    move-result-wide v2
 
-    const/16 v17, 0x0
-
-    move/from16 v18, v17
+    const/4 v15, 0x0
 
     .line 13
     :goto_0
-    invoke-interface {v10}, Landroid/database/Cursor;->moveToNext()Z
+    invoke-interface {v9}, Landroid/database/Cursor;->moveToNext()Z
 
-    move-result v1
+    move-result v4
 
-    if-eqz v1, :cond_2
+    if-eqz v4, :cond_2
 
     .line 14
-    invoke-interface {v10, v13}, Landroid/database/Cursor;->getInt(I)I
+    invoke-interface {v9, v12}, Landroid/database/Cursor;->getInt(I)I
 
     move-result v6
 
     .line 15
-    invoke-interface {v10, v11}, Landroid/database/Cursor;->getLong(I)J
+    invoke-interface {v9, v10}, Landroid/database/Cursor;->getLong(I)J
 
     move-result-wide v4
-
-    move-object/from16 v1, p0
-
-    move-wide v2, v15
-
-    move-wide/from16 v19, v4
-
-    move/from16 v21, v6
 
     .line 16
     invoke-virtual/range {v1 .. v6}, Lcom/xiaomi/onetrack/a/a;->a(JJI)Z
 
-    move-result v1
+    move-result v16
 
-    if-nez v1, :cond_0
+    if-nez v16, :cond_1
+
+    :cond_0
+    move-object/from16 v1, p0
 
     goto :goto_0
 
     .line 17
-    :cond_0
-    invoke-interface {v10, v0}, Landroid/database/Cursor;->getInt(I)I
+    :cond_1
+    invoke-interface {v9, v0}, Landroid/database/Cursor;->getInt(I)I
 
     move-result v1
+    :try_end_1
+    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_1 .. :try_end_1} :catch_3
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_2
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    const/16 v16, 0x0
 
     .line 18
-    invoke-interface {v10, v12}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
+    :try_start_2
+    invoke-interface {v9, v11}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v8
 
     .line 19
-    new-instance v3, Lcom/xiaomi/onetrack/a/b/a;
+    new-instance v14, Lcom/xiaomi/onetrack/a/b/a;
 
-    invoke-direct {v3}, Lcom/xiaomi/onetrack/a/b/a;-><init>()V
+    invoke-direct {v14}, Lcom/xiaomi/onetrack/a/b/a;-><init>()V
 
     .line 20
-    invoke-virtual {v3, v2}, Lcom/xiaomi/onetrack/a/b/a;->b(Ljava/lang/String;)V
+    invoke-virtual {v14, v8}, Lcom/xiaomi/onetrack/a/b/a;->b(Ljava/lang/String;)V
 
     .line 21
-    invoke-virtual {v3, v1}, Lcom/xiaomi/onetrack/a/b/a;->a(I)V
-
-    move-wide/from16 v1, v19
+    invoke-virtual {v14, v1}, Lcom/xiaomi/onetrack/a/b/a;->a(I)V
 
     .line 22
-    invoke-virtual {v3, v1, v2}, Lcom/xiaomi/onetrack/a/b/a;->a(J)V
-
-    move/from16 v1, v21
+    invoke-virtual {v14, v4, v5}, Lcom/xiaomi/onetrack/a/b/a;->a(J)V
 
     .line 23
-    invoke-virtual {v3, v1}, Lcom/xiaomi/onetrack/a/b/a;->b(I)V
+    invoke-virtual {v14, v6}, Lcom/xiaomi/onetrack/a/b/a;->b(I)V
 
     .line 24
-    invoke-virtual {v14, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v13, v14}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    add-int/lit8 v1, v18, 0x1
+    add-int/lit8 v15, v15, 0x1
 
-    const/16 v2, 0x64
+    const/16 v1, 0x64
 
-    if-lt v1, v2, :cond_1
+    if-lt v15, v1, :cond_0
 
     goto :goto_1
-
-    :cond_1
-    move/from16 v18, v1
-
-    goto :goto_0
 
     :catchall_0
     move-exception v0
 
-    move-object v9, v10
+    move-object v8, v9
 
     goto/16 :goto_7
 
@@ -941,81 +921,97 @@
     :catch_1
     move-exception v0
 
+    goto/16 :goto_5
+
+    :catch_2
+    move-exception v0
+
+    const/16 v16, 0x0
+
+    goto :goto_3
+
+    :catch_3
+    move-exception v0
+
+    const/16 v16, 0x0
+
     goto :goto_5
 
     :cond_2
-    move/from16 v1, v18
+    const/16 v16, 0x0
 
     .line 25
     :goto_1
-    invoke-virtual {v14}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v13}, Ljava/util/ArrayList;->size()I
 
     move-result v0
 
-    const/4 v2, 0x1
+    const/4 v1, 0x1
 
-    if-lez v0, :cond_4
+    if-lez v0, :cond_3
 
     .line 26
     const-string v0, "AdMonitorManager"
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v4, "get ad monitor size :"
+    const-string v3, "get ad monitor size :"
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v14}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v13}, Ljava/util/ArrayList;->size()I
 
-    move-result v4
+    move-result v3
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-static {v0, v3}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 27
-    invoke-interface {v10}, Landroid/database/Cursor;->isAfterLast()Z
+    invoke-interface {v9}, Landroid/database/Cursor;->isAfterLast()Z
 
     move-result v0
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_4
 
     .line 28
     const-string v0, "AdMonitorManager"
 
-    const-string v3, "cursor isAfterLast"
+    const-string v2, "cursor isAfterLast"
 
-    invoke-static {v0, v3}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_3
+    move v14, v1
 
     goto :goto_2
 
-    :cond_3
-    move/from16 v2, v17
+    :cond_4
+    const/4 v14, 0x0
 
     .line 29
-    :cond_4
     :goto_2
     new-instance v0, Lcom/xiaomi/onetrack/a/c/a;
 
-    invoke-direct {v0, v1, v14, v2}, Lcom/xiaomi/onetrack/a/c/a;-><init>(ILjava/util/ArrayList;Z)V
-    :try_end_1
-    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_1 .. :try_end_1} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    invoke-direct {v0, v15, v13, v14}, Lcom/xiaomi/onetrack/a/c/a;-><init>(ILjava/util/ArrayList;Z)V
+    :try_end_2
+    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     .line 30
-    :try_start_2
-    invoke-interface {v10}, Landroid/database/Cursor;->close()V
+    :try_start_3
+    invoke-interface {v9}, Landroid/database/Cursor;->close()V
 
-    monitor-exit v8
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+    monitor-exit v7
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
     return-object v0
 
@@ -1027,47 +1023,55 @@
     :catchall_2
     move-exception v0
 
+    const/16 v16, 0x0
+
+    move-object/from16 v8, v16
+
     goto :goto_7
 
-    :catch_2
+    :catch_4
     move-exception v0
 
-    move-object v10, v9
+    const/16 v16, 0x0
+
+    move-object/from16 v9, v16
 
     goto :goto_3
 
-    :catch_3
+    :catch_5
     move-exception v0
 
-    move-object v10, v9
+    const/16 v16, 0x0
+
+    move-object/from16 v9, v16
 
     goto :goto_5
 
     .line 31
     :goto_3
-    :try_start_3
+    :try_start_4
     const-string v1, "AdMonitorManager"
 
     const-string v2, ""
 
     invoke-static {v1, v2, v0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    if-eqz v10, :cond_5
+    if-eqz v9, :cond_5
 
     .line 32
     :goto_4
-    :try_start_4
-    invoke-interface {v10}, Landroid/database/Cursor;->close()V
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+    :try_start_5
+    invoke-interface {v9}, Landroid/database/Cursor;->close()V
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
     goto :goto_6
 
     .line 33
     :goto_5
-    :try_start_5
+    :try_start_6
     const-string v1, "AdMonitorManager"
 
     const-string v2, "blob too big ***"
@@ -1076,26 +1080,26 @@
 
     .line 34
     invoke-direct/range {p0 .. p0}, Lcom/xiaomi/onetrack/a/a;->f()V
-    :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_0
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_0
 
-    if-eqz v10, :cond_5
+    if-eqz v9, :cond_5
 
     goto :goto_4
 
     .line 35
     :cond_5
     :goto_6
-    :try_start_6
-    monitor-exit v8
+    :try_start_7
+    monitor-exit v7
 
-    return-object v9
+    return-object v16
 
     :goto_7
-    if-eqz v9, :cond_6
+    if-eqz v8, :cond_6
 
     .line 36
-    invoke-interface {v9}, Landroid/database/Cursor;->close()V
+    invoke-interface {v8}, Landroid/database/Cursor;->close()V
 
     .line 37
     :cond_6
@@ -1103,9 +1107,9 @@
 
     .line 38
     :goto_8
-    monitor-exit v8
-    :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+    monitor-exit v7
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_1
 
     throw v0
 .end method
@@ -1478,211 +1482,185 @@
 .end method
 
 .method public d()V
-    .locals 17
-
-    move-object/from16 v0, p0
+    .locals 14
 
     const-string v1, "remove obsolete ad monitor failed with "
 
-    const-string v2, "after delete obsolete ad monitor record remains="
+    const-string v0, "after delete obsolete ad monitor record remains="
 
-    const-string v3, "*** deleted obsolete ad monitor count="
+    const-string v2, "*** deleted obsolete ad monitor count="
 
-    iget-object v4, v0, Lcom/xiaomi/onetrack/a/a;->i:Lcom/xiaomi/onetrack/a/a$a;
+    iget-object v3, p0, Lcom/xiaomi/onetrack/a/a;->i:Lcom/xiaomi/onetrack/a/a$a;
 
-    monitor-enter v4
+    monitor-enter v3
+
+    const/4 v4, 0x0
 
     :try_start_0
-    iget-object v6, v0, Lcom/xiaomi/onetrack/a/a;->i:Lcom/xiaomi/onetrack/a/a$a;
+    iget-object v5, p0, Lcom/xiaomi/onetrack/a/a;->i:Lcom/xiaomi/onetrack/a/a$a;
 
-    invoke-virtual {v6}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
+    invoke-virtual {v5}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
 
     move-result-object v6
 
-    const-string v15, "send_count >= ? "
+    const-string v9, "send_count >= ? "
 
     const-wide/16 v7, 0x4
 
     invoke-static {v7, v8}, Ljava/lang/Long;->toString(J)Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v5
 
-    filled-new-array {v7}, [Ljava/lang/String;
+    filled-new-array {v5}, [Ljava/lang/String;
 
-    move-result-object v14
+    move-result-object v10
 
-    const-string v8, "monitor"
+    const-string v7, "monitor"
 
-    const-string v7, "timestamp"
+    const-string v5, "timestamp"
 
-    filled-new-array {v7}, [Ljava/lang/String;
+    filled-new-array {v5}, [Ljava/lang/String;
 
-    move-result-object v9
+    move-result-object v8
 
-    const-string v16, "_id ASC"
+    const-string v13, "_id ASC"
+
+    const/4 v11, 0x0
 
     const/4 v12, 0x0
 
-    const/4 v13, 0x0
+    invoke-virtual/range {v6 .. v13}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
 
-    move-object v7, v6
+    move-result-object v4
 
-    move-object v10, v15
+    invoke-interface {v4}, Landroid/database/Cursor;->getCount()I
 
-    move-object v11, v14
+    move-result v5
 
-    move-object v5, v14
+    if-eqz v5, :cond_0
 
-    move-object/from16 v14, v16
+    const-string v5, "monitor"
 
-    invoke-virtual/range {v7 .. v14}, Landroid/database/sqlite/SQLiteDatabase;->query(Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
-
-    move-result-object v7
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
-    .catchall {:try_start_0 .. :try_end_0} :catchall_2
-
-    :try_start_1
-    invoke-interface {v7}, Landroid/database/Cursor;->getCount()I
-
-    move-result v8
-
-    if-eqz v8, :cond_0
-
-    const-string v8, "monitor"
-
-    invoke-virtual {v6, v8, v15, v5}, Landroid/database/sqlite/SQLiteDatabase;->delete(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)I
+    invoke-virtual {v6, v5, v9, v10}, Landroid/database/sqlite/SQLiteDatabase;->delete(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;)I
 
     move-result v5
 
     const-string v6, "AdMonitorManager"
 
-    new-instance v8, Ljava/lang/StringBuilder;
+    new-instance v7, Ljava/lang/StringBuilder;
 
-    invoke-direct {v8, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v7, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v8, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-static {v6, v3}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v6, v2}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
     :catchall_0
     move-exception v0
 
-    move-object v5, v7
+    move-object p0, v0
 
-    goto :goto_3
+    goto :goto_4
 
     :catch_0
     move-exception v0
 
-    move-object v5, v7
+    move-object p0, v0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     :goto_0
-    sget-boolean v3, Lcom/xiaomi/onetrack/util/r;->a:Z
+    sget-boolean v2, Lcom/xiaomi/onetrack/util/r;->a:Z
 
-    if-eqz v3, :cond_1
+    if-eqz v2, :cond_1
 
-    const-string v3, "AdMonitorManager"
+    const-string v2, "AdMonitorManager"
 
     new-instance v5, Ljava/lang/StringBuilder;
 
-    invoke-direct {v5, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/onetrack/a/a;->e()J
+    invoke-virtual {p0}, Lcom/xiaomi/onetrack/a/a;->e()J
 
-    move-result-wide v8
+    move-result-wide v6
 
-    invoke-virtual {v5, v8, v9}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v6, v7}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-static {v3, v0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    invoke-static {v2, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     :cond_1
-    :try_start_2
-    invoke-interface {v7}, Landroid/database/Cursor;->close()V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+    :goto_1
+    :try_start_1
+    invoke-interface {v4}, Landroid/database/Cursor;->close()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    goto :goto_2
+    goto :goto_3
 
     :catchall_1
     move-exception v0
 
-    goto :goto_4
+    move-object p0, v0
 
-    :catchall_2
-    move-exception v0
+    goto :goto_5
 
-    const/4 v5, 0x0
+    :goto_2
+    :try_start_2
+    const-string v0, "AdMonitorManager"
 
-    goto :goto_3
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    :catch_1
-    move-exception v0
+    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const/4 v5, 0x0
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    :goto_1
-    :try_start_3
-    const-string v2, "AdMonitorManager"
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    move-result-object p0
 
-    invoke-direct {v3, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->d(Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    if-eqz v4, :cond_2
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v2, v0}, Lcom/xiaomi/onetrack/util/r;->d(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_3
-
-    if-eqz v5, :cond_2
-
-    :try_start_4
-    invoke-interface {v5}, Landroid/database/Cursor;->close()V
+    goto :goto_1
 
     :cond_2
-    :goto_2
-    monitor-exit v4
+    :goto_3
+    :try_start_3
+    monitor-exit v3
 
     return-void
 
-    :catchall_3
-    move-exception v0
+    :goto_4
+    if-eqz v4, :cond_3
 
-    :goto_3
-    if-eqz v5, :cond_3
-
-    invoke-interface {v5}, Landroid/database/Cursor;->close()V
+    invoke-interface {v4}, Landroid/database/Cursor;->close()V
 
     :cond_3
-    throw v0
+    throw p0
 
-    :goto_4
-    monitor-exit v4
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+    :goto_5
+    monitor-exit v3
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    throw v0
+    throw p0
 .end method
 
 .method public e()J
@@ -1716,7 +1694,7 @@
 
     const-string v1, "AdMonitorManager"
 
-    invoke-static {p0, v0, v1}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, v0, v1}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     const-wide/16 v0, 0x0
 

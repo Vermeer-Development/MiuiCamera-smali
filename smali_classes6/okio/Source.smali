@@ -24,7 +24,7 @@
         "Lokio/Timeout;",
         "timeout",
         "()Lokio/Timeout;",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "okio"

@@ -47,9 +47,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p0}, Lcom/google/common/collect/ForwardingSortedSet;->delegate()Ljava/util/SortedSet;
 
     move-result-object p0
@@ -175,12 +172,6 @@
 
 .method public standardContains(Ljava/lang/Object;)Z
     .locals 2
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     const/4 v0, 0x0
 
@@ -207,7 +198,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :catch_0
     :cond_0
@@ -216,12 +209,6 @@
 
 .method public standardRemove(Ljava/lang/Object;)Z
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     const/4 v0, 0x0
 
@@ -278,9 +265,6 @@
         .annotation runtime Lcom/google/common/collect/ParametricNullness;
         .end annotation
     .end param
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TE;TE;)",

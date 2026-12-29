@@ -140,7 +140,9 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedIntToInt()I
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_0
     return v0

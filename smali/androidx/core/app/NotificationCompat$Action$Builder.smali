@@ -309,13 +309,14 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object p0, p0, Landroidx/core/app/NotificationCompat$Action$Builder;->mIntent:Landroid/app/PendingIntent;
 
     if-eqz p0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -507,7 +508,7 @@
 
     move-object/from16 v0, p0
 
-    invoke-direct/range {p0 .. p0}, Landroidx/core/app/NotificationCompat$Action$Builder;->checkContextualActionNullFields()V
+    invoke-direct {v0}, Landroidx/core/app/NotificationCompat$Action$Builder;->checkContextualActionNullFields()V
 
     new-instance v1, Ljava/util/ArrayList;
 
@@ -611,7 +612,7 @@
     goto :goto_2
 
     :goto_3
-    new-instance v1, Landroidx/core/app/NotificationCompat$Action;
+    new-instance v5, Landroidx/core/app/NotificationCompat$Action;
 
     iget-object v6, v0, Landroidx/core/app/NotificationCompat$Action$Builder;->mIcon:Landroidx/core/graphics/drawable/IconCompat;
 
@@ -631,13 +632,11 @@
 
     iget-boolean v0, v0, Landroidx/core/app/NotificationCompat$Action$Builder;->mAuthenticationRequired:Z
 
-    move-object v5, v1
-
     move/from16 v16, v0
 
     invoke-direct/range {v5 .. v16}, Landroidx/core/app/NotificationCompat$Action;-><init>(Landroidx/core/graphics/drawable/IconCompat;Ljava/lang/CharSequence;Landroid/app/PendingIntent;Landroid/os/Bundle;[Landroidx/core/app/RemoteInput;[Landroidx/core/app/RemoteInput;ZIZZZ)V
 
-    return-object v1
+    return-object v5
 .end method
 
 .method public extend(Landroidx/core/app/NotificationCompat$Action$Extender;)Landroidx/core/app/NotificationCompat$Action$Builder;

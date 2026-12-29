@@ -115,7 +115,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_5
+    if-eqz v1, :cond_4
 
     check-cast p1, Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event$Application$Execution;
 
@@ -215,15 +215,9 @@
 
     if-eqz p0, :cond_4
 
-    goto :goto_3
-
-    :cond_4
-    move v0, v2
-
-    :goto_3
     return v0
 
-    :cond_5
+    :cond_4
     return v2
 .end method
 

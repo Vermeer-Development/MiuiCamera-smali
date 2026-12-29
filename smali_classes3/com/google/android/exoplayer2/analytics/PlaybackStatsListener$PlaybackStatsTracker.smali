@@ -184,9 +184,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     :goto_0
     iput-object v0, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->playbackStateHistory:Ljava/util/List;
@@ -200,9 +198,7 @@
     goto :goto_1
 
     :cond_1
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     :goto_1
     iput-object v0, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->mediaTimeHistory:Ljava/util/List;
@@ -216,9 +212,7 @@
     goto :goto_2
 
     :cond_2
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     :goto_2
     iput-object v0, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->videoFormatHistory:Ljava/util/List;
@@ -232,9 +226,7 @@
     goto :goto_3
 
     :cond_3
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     :goto_3
     iput-object v0, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->audioFormatHistory:Ljava/util/List;
@@ -248,9 +240,7 @@
     goto :goto_4
 
     :cond_4
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     :goto_4
     iput-object v0, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->fatalErrorHistory:Ljava/util/List;
@@ -264,9 +254,7 @@
     goto :goto_5
 
     :cond_5
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     :goto_5
     iput-object p1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->nonFatalErrorHistory:Ljava/util/List;
@@ -324,7 +312,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v1, v0}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, v0}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -401,7 +389,7 @@
 
     if-eq p1, p0, :cond_1
 
-    move v0, v3
+    return v3
 
     :cond_1
     return v0
@@ -423,13 +411,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -453,13 +440,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -483,13 +469,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -635,7 +620,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-wide v0, p1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->realtimeMs:J
@@ -678,6 +663,7 @@
     invoke-interface {p0, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
@@ -728,7 +714,7 @@
 
     if-nez v3, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget v3, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->currentPlaybackState:I
@@ -743,7 +729,7 @@
 
     if-nez v3, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget-object v3, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->mediaTimeHistory:Ljava/util/List;
@@ -756,7 +742,7 @@
 
     iget-object v3, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->mediaTimeHistory:Ljava/util/List;
 
-    invoke-static {v2, v3}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, v3}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -793,7 +779,7 @@
 
     invoke-interface {p0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object p3, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->mediaTimeHistory:Ljava/util/List;
@@ -832,7 +818,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-wide v0, p1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->realtimeMs:J
@@ -886,6 +872,7 @@
     invoke-interface {p0, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_3
+    :goto_0
     return-void
 .end method
 
@@ -961,7 +948,7 @@
 
     if-ne p0, v2, :cond_5
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_5
     invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getPlayWhenReady()Z
@@ -983,16 +970,15 @@
 
     const/16 p0, 0xa
 
-    goto :goto_0
+    return p0
 
     :cond_7
     const/4 p0, 0x6
 
-    :goto_0
     return p0
 
     :cond_8
-    :goto_1
+    :goto_0
     return v4
 
     :cond_9
@@ -1015,7 +1001,9 @@
 
     if-eqz p0, :cond_b
 
-    const/16 v2, 0x9
+    const/16 p0, 0x9
+
+    return p0
 
     :cond_b
     return v2
@@ -1403,23 +1391,23 @@
     goto :goto_8
 
     :goto_9
-    new-instance v3, Lcom/google/android/exoplayer2/analytics/PlaybackStats;
+    new-instance v7, Lcom/google/android/exoplayer2/analytics/PlaybackStats;
 
     if-eqz p1, :cond_8
 
-    iget-object v4, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->playbackStateHistory:Ljava/util/List;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->playbackStateHistory:Ljava/util/List;
 
     :goto_a
-    move-object v10, v4
+    move-object v10, v3
 
     goto :goto_b
 
     :cond_8
-    new-instance v4, Ljava/util/ArrayList;
+    new-instance v3, Ljava/util/ArrayList;
 
-    iget-object v6, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->playbackStateHistory:Ljava/util/List;
+    iget-object v4, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->playbackStateHistory:Ljava/util/List;
 
-    invoke-direct {v4, v6}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    invoke-direct {v3, v4}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
     goto :goto_a
 
@@ -1428,63 +1416,61 @@
 
     iget-boolean v14, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isForeground:Z
 
-    iget-boolean v4, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->hasBeenReady:Z
+    iget-boolean v3, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->hasBeenReady:Z
 
-    xor-int/lit8 v15, v4, 0x1
+    xor-int/lit8 v15, v3, 0x1
 
-    iget-boolean v4, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->hasEnded:Z
+    iget-boolean v3, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->hasEnded:Z
 
     xor-int/lit8 v20, v1, 0x1
 
     iget v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->pauseCount:I
 
-    iget v6, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->pauseBufferCount:I
+    iget v4, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->pauseBufferCount:I
 
-    iget v7, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->seekCount:I
+    iget v6, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->seekCount:I
 
     iget v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->rebufferCount:I
 
-    move/from16 v22, v6
+    move/from16 v21, v3
 
-    iget-wide v5, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maxRebufferTimeMs:J
+    iget-wide v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maxRebufferTimeMs:J
 
-    iget-boolean v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isAd:Z
+    iget-boolean v5, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isAd:Z
 
-    move/from16 v24, v8
+    move/from16 v23, v1
 
-    move-object/from16 v23, v9
+    move-wide/from16 v25, v2
 
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->videoFormatHeightTimeMs:J
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->videoFormatHeightTimeMs:J
 
-    move-wide/from16 v25, v8
+    move-wide/from16 v30, v1
 
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->videoFormatHeightTimeProduct:J
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->videoFormatHeightTimeProduct:J
 
-    move-wide/from16 v30, v8
+    move-wide/from16 v32, v1
 
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->videoFormatBitrateTimeMs:J
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->videoFormatBitrateTimeMs:J
 
-    move-wide/from16 v32, v8
+    move-wide/from16 v34, v1
 
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->videoFormatBitrateTimeProduct:J
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->videoFormatBitrateTimeProduct:J
 
-    move-wide/from16 v34, v8
+    move-wide/from16 v36, v1
 
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->audioFormatTimeMs:J
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->audioFormatTimeMs:J
 
-    move-wide/from16 v36, v8
+    move-wide/from16 v38, v1
 
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->audioFormatBitrateTimeProduct:J
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->audioFormatBitrateTimeProduct:J
 
-    move-wide/from16 v38, v8
+    iget v3, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->initialVideoFormatHeight:I
 
-    iget v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->initialVideoFormatHeight:I
+    move-wide/from16 v40, v1
 
-    const/4 v9, -0x1
+    const/4 v1, -0x1
 
-    move/from16 v27, v8
-
-    if-ne v8, v9, :cond_9
+    if-ne v3, v1, :cond_9
 
     const/16 v42, 0x0
 
@@ -1494,137 +1480,115 @@
     const/16 v42, 0x1
 
     :goto_c
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->initialVideoFormatBitrate:J
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->initialVideoFormatBitrate:J
 
-    const-wide/16 v40, -0x1
+    const-wide/16 v43, -0x1
 
-    cmp-long v43, v8, v40
+    cmp-long v24, v1, v43
 
-    move-wide/from16 v44, v8
+    move-wide/from16 v44, v43
 
-    if-nez v43, :cond_a
+    if-nez v24, :cond_a
 
     const/16 v43, 0x0
 
-    goto :goto_d
+    :goto_d
+    move-wide/from16 v46, v1
+
+    goto :goto_e
 
     :cond_a
     const/16 v43, 0x1
 
-    :goto_d
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->initialAudioFormatBitrate:J
+    goto :goto_d
 
-    cmp-long v40, v8, v40
+    :goto_e
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->initialAudioFormatBitrate:J
 
-    if-nez v40, :cond_b
+    cmp-long v24, v1, v44
 
-    move-wide/from16 v40, v8
+    move-wide/from16 v45, v46
+
+    if-nez v24, :cond_b
 
     const/16 v47, 0x0
 
-    goto :goto_e
+    :goto_f
+    move-wide/from16 v48, v1
+
+    goto :goto_10
 
     :cond_b
-    move-wide/from16 v40, v8
-
     const/16 v47, 0x1
 
-    :goto_e
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->bandwidthTimeMs:J
+    goto :goto_f
 
-    move-wide/from16 v48, v8
+    :goto_10
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->bandwidthTimeMs:J
 
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->bandwidthBytes:J
+    move-wide/from16 v50, v1
 
-    move-wide/from16 v50, v8
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->bandwidthBytes:J
 
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->droppedFrames:J
+    move-wide/from16 v52, v1
 
-    move-wide/from16 v52, v8
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->droppedFrames:J
 
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->audioUnderruns:J
+    move-wide/from16 v54, v1
 
-    move-wide/from16 v54, v8
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->audioUnderruns:J
 
-    iget v8, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->fatalErrorCount:I
+    move-wide/from16 v56, v1
 
-    if-lez v8, :cond_c
+    iget v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->fatalErrorCount:I
+
+    if-lez v1, :cond_c
 
     const/16 v58, 0x1
 
-    goto :goto_f
+    goto :goto_11
 
     :cond_c
     const/16 v58, 0x0
 
-    :goto_f
-    iget v9, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->nonFatalErrorCount:I
+    :goto_11
+    iget v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->nonFatalErrorCount:I
 
-    move/from16 v60, v9
+    move/from16 v59, v1
 
-    iget-object v9, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->fatalErrorHistory:Ljava/util/List;
-
-    move-object/from16 v61, v9
+    iget-object v1, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->fatalErrorHistory:Ljava/util/List;
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->nonFatalErrorHistory:Ljava/util/List;
 
+    move/from16 v24, v8
+
+    const/4 v8, 0x1
+
     move-object/from16 v62, v0
 
-    const/4 v0, 0x1
+    move-object/from16 v61, v1
 
-    move/from16 v59, v8
+    move/from16 v60, v2
 
-    move-wide/from16 v45, v44
+    move/from16 v44, v3
 
-    move-wide/from16 v56, v54
+    move/from16 v22, v4
 
-    move/from16 v44, v27
+    move/from16 v27, v5
 
-    move-wide/from16 v54, v52
+    move/from16 v16, v21
 
-    move-wide/from16 v52, v50
+    move/from16 v21, v23
 
-    move-wide/from16 v50, v48
-
-    move-wide/from16 v48, v40
-
-    move-wide/from16 v40, v38
-
-    move-wide/from16 v38, v36
-
-    move-wide/from16 v36, v34
-
-    move-wide/from16 v34, v32
-
-    move-wide/from16 v32, v30
-
-    move-wide/from16 v30, v25
-
-    move v8, v0
-
-    move v0, v7
-
-    move-object v7, v3
-
-    move-object/from16 v9, v23
-
-    move/from16 v16, v4
-
-    move/from16 v21, v1
-
-    move/from16 v23, v0
-
-    move-wide/from16 v25, v5
-
-    move/from16 v27, v2
+    move/from16 v23, v6
 
     invoke-direct/range {v7 .. v62}, Lcom/google/android/exoplayer2/analytics/PlaybackStats;-><init>(I[JLjava/util/List;Ljava/util/List;JIIIIJIIIIIJILjava/util/List;Ljava/util/List;JJJJJJIIIJIJJJJJIIILjava/util/List;Ljava/util/List;)V
 
-    return-object v3
+    return-object v7
 .end method
 
 .method public onEvents(Lcom/google/android/exoplayer2/Player;Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ZJZIZZLcom/google/android/exoplayer2/PlaybackException;Ljava/lang/Exception;JJLcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/video/VideoSize;)V
-    .locals 15
+    .locals 14
     .param p10    # Lcom/google/android/exoplayer2/PlaybackException;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -1646,283 +1610,281 @@
         .end annotation
     .end param
 
-    move-object v0, p0
+    move-object/from16 v0, p2
 
-    move-object/from16 v1, p2
+    move-wide/from16 v1, p4
 
-    move-wide/from16 v2, p4
+    move-object/from16 v3, p10
 
-    move-object/from16 v4, p10
+    move-object/from16 v4, p11
 
-    move-object/from16 v5, p11
+    move-object/from16 v5, p16
 
-    move-object/from16 v6, p16
+    move-object/from16 v6, p17
 
-    move-object/from16 v7, p17
+    move-object/from16 v7, p18
 
-    move-object/from16 v8, p18
+    const-wide v8, -0x7fffffffffffffffL    # -4.9E-324
 
-    const-wide v9, -0x7fffffffffffffffL    # -4.9E-324
+    cmp-long v10, v1, v8
 
-    cmp-long v11, v2, v9
+    const/4 v11, 0x1
 
-    const/4 v12, 0x1
+    if-eqz v10, :cond_0
 
-    if-eqz v11, :cond_0
+    iget-wide v12, v0, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->realtimeMs:J
 
-    iget-wide v13, v1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->realtimeMs:J
+    invoke-direct {p0, v12, v13, v1, v2}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateMediaTimeHistory(JJ)V
 
-    invoke-direct {p0, v13, v14, v2, v3}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateMediaTimeHistory(JJ)V
-
-    iput-boolean v12, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isSeeking:Z
+    iput-boolean v11, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isSeeking:Z
 
     :cond_0
-    invoke-interface/range {p1 .. p1}, Lcom/google/android/exoplayer2/Player;->getPlaybackState()I
+    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getPlaybackState()I
 
-    move-result v2
+    move-result v1
 
-    const/4 v3, 0x2
+    const/4 v2, 0x2
 
-    const/4 v11, 0x0
+    const/4 v10, 0x0
 
-    if-eq v2, v3, :cond_1
+    if-eq v1, v2, :cond_1
 
-    iput-boolean v11, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isSeeking:Z
+    iput-boolean v10, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isSeeking:Z
 
     :cond_1
-    invoke-interface/range {p1 .. p1}, Lcom/google/android/exoplayer2/Player;->getPlaybackState()I
+    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getPlaybackState()I
 
-    move-result v2
+    move-result v1
 
-    if-eq v2, v12, :cond_2
+    if-eq v1, v11, :cond_2
 
-    const/4 v13, 0x4
+    const/4 v12, 0x4
 
-    if-eq v2, v13, :cond_2
+    if-eq v1, v12, :cond_2
 
     if-eqz p6, :cond_3
 
     :cond_2
-    iput-boolean v11, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isInterruptedByAd:Z
+    iput-boolean v10, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isInterruptedByAd:Z
 
     :cond_3
-    if-eqz v4, :cond_4
+    if-eqz v3, :cond_4
 
-    iput-boolean v12, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->hasFatalError:Z
+    iput-boolean v11, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->hasFatalError:Z
 
-    iget v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->fatalErrorCount:I
+    iget v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->fatalErrorCount:I
 
-    add-int/2addr v2, v12
+    add-int/2addr v1, v11
 
-    iput v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->fatalErrorCount:I
+    iput v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->fatalErrorCount:I
 
-    iget-boolean v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->keepHistory:Z
+    iget-boolean v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->keepHistory:Z
 
-    if-eqz v2, :cond_5
+    if-eqz v1, :cond_5
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->fatalErrorHistory:Ljava/util/List;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->fatalErrorHistory:Ljava/util/List;
 
-    new-instance v11, Lcom/google/android/exoplayer2/analytics/PlaybackStats$EventTimeAndException;
+    new-instance v10, Lcom/google/android/exoplayer2/analytics/PlaybackStats$EventTimeAndException;
 
-    invoke-direct {v11, v1, v4}, Lcom/google/android/exoplayer2/analytics/PlaybackStats$EventTimeAndException;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/Exception;)V
+    invoke-direct {v10, v0, v3}, Lcom/google/android/exoplayer2/analytics/PlaybackStats$EventTimeAndException;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/Exception;)V
 
-    invoke-interface {v2, v11}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v1, v10}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :cond_4
-    invoke-interface/range {p1 .. p1}, Lcom/google/android/exoplayer2/Player;->getPlayerError()Lcom/google/android/exoplayer2/PlaybackException;
+    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getPlayerError()Lcom/google/android/exoplayer2/PlaybackException;
 
-    move-result-object v2
+    move-result-object v1
 
-    if-nez v2, :cond_5
+    if-nez v1, :cond_5
 
-    iput-boolean v11, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->hasFatalError:Z
+    iput-boolean v10, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->hasFatalError:Z
 
     :cond_5
     :goto_0
-    iget-boolean v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isForeground:Z
+    iget-boolean v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isForeground:Z
 
-    if-eqz v2, :cond_7
+    if-eqz v1, :cond_7
 
-    iget-boolean v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isInterruptedByAd:Z
+    iget-boolean v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->isInterruptedByAd:Z
 
-    if-nez v2, :cond_7
+    if-nez v1, :cond_7
 
-    invoke-interface/range {p1 .. p1}, Lcom/google/android/exoplayer2/Player;->getCurrentTracks()Lcom/google/android/exoplayer2/Tracks;
+    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getCurrentTracks()Lcom/google/android/exoplayer2/Tracks;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-virtual {v2, v3}, Lcom/google/android/exoplayer2/Tracks;->isTypeSelected(I)Z
-
-    move-result v3
-
-    const/4 v4, 0x0
-
-    if-nez v3, :cond_6
-
-    invoke-direct {p0, v1, v4}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateVideoFormat(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;)V
-
-    :cond_6
-    invoke-virtual {v2, v12}, Lcom/google/android/exoplayer2/Tracks;->isTypeSelected(I)Z
+    invoke-virtual {v1, v2}, Lcom/google/android/exoplayer2/Tracks;->isTypeSelected(I)Z
 
     move-result v2
 
-    if-nez v2, :cond_7
+    const/4 v3, 0x0
 
-    invoke-direct {p0, v1, v4}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateAudioFormat(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;)V
+    if-nez v2, :cond_6
+
+    invoke-direct {p0, v0, v3}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateVideoFormat(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;)V
+
+    :cond_6
+    invoke-virtual {v1, v11}, Lcom/google/android/exoplayer2/Tracks;->isTypeSelected(I)Z
+
+    move-result v1
+
+    if-nez v1, :cond_7
+
+    invoke-direct {p0, v0, v3}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateAudioFormat(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;)V
 
     :cond_7
-    if-eqz v6, :cond_8
+    if-eqz v5, :cond_8
 
-    invoke-direct {p0, v1, v6}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateVideoFormat(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;)V
+    invoke-direct {p0, v0, v5}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateVideoFormat(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;)V
 
     :cond_8
-    if-eqz v7, :cond_9
+    if-eqz v6, :cond_9
 
-    invoke-direct {p0, v1, v7}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateAudioFormat(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;)V
+    invoke-direct {p0, v0, v6}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateAudioFormat(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;)V
 
     :cond_9
-    iget-object v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->currentVideoFormat:Lcom/google/android/exoplayer2/Format;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->currentVideoFormat:Lcom/google/android/exoplayer2/Format;
 
-    if-eqz v2, :cond_a
+    if-eqz v1, :cond_a
 
-    iget v3, v2, Lcom/google/android/exoplayer2/Format;->height:I
+    iget v2, v1, Lcom/google/android/exoplayer2/Format;->height:I
 
-    const/4 v4, -0x1
+    const/4 v3, -0x1
 
-    if-ne v3, v4, :cond_a
+    if-ne v2, v3, :cond_a
 
-    if-eqz v8, :cond_a
+    if-eqz v7, :cond_a
 
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/Format;->buildUpon()Lcom/google/android/exoplayer2/Format$Builder;
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/Format;->buildUpon()Lcom/google/android/exoplayer2/Format$Builder;
 
-    move-result-object v2
+    move-result-object v1
 
-    iget v3, v8, Lcom/google/android/exoplayer2/video/VideoSize;->width:I
+    iget v2, v7, Lcom/google/android/exoplayer2/video/VideoSize;->width:I
 
-    invoke-virtual {v2, v3}, Lcom/google/android/exoplayer2/Format$Builder;->setWidth(I)Lcom/google/android/exoplayer2/Format$Builder;
+    invoke-virtual {v1, v2}, Lcom/google/android/exoplayer2/Format$Builder;->setWidth(I)Lcom/google/android/exoplayer2/Format$Builder;
 
-    move-result-object v2
+    move-result-object v1
 
-    iget v3, v8, Lcom/google/android/exoplayer2/video/VideoSize;->height:I
+    iget v2, v7, Lcom/google/android/exoplayer2/video/VideoSize;->height:I
 
-    invoke-virtual {v2, v3}, Lcom/google/android/exoplayer2/Format$Builder;->setHeight(I)Lcom/google/android/exoplayer2/Format$Builder;
+    invoke-virtual {v1, v2}, Lcom/google/android/exoplayer2/Format$Builder;->setHeight(I)Lcom/google/android/exoplayer2/Format$Builder;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/Format$Builder;->build()Lcom/google/android/exoplayer2/Format;
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/Format$Builder;->build()Lcom/google/android/exoplayer2/Format;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateVideoFormat(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;)V
+    invoke-direct {p0, v0, v1}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateVideoFormat(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;)V
 
     :cond_a
     if-eqz p9, :cond_b
 
-    iput-boolean v12, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->startedLoading:Z
+    iput-boolean v11, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->startedLoading:Z
 
     :cond_b
     if-eqz p8, :cond_c
 
-    iget-wide v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->audioUnderruns:J
+    iget-wide v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->audioUnderruns:J
 
-    const-wide/16 v6, 0x1
+    const-wide/16 v5, 0x1
 
-    add-long/2addr v2, v6
+    add-long/2addr v1, v5
 
-    iput-wide v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->audioUnderruns:J
+    iput-wide v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->audioUnderruns:J
 
     :cond_c
-    iget-wide v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->droppedFrames:J
+    iget-wide v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->droppedFrames:J
 
-    move/from16 v4, p7
+    move/from16 v3, p7
 
-    int-to-long v6, v4
+    int-to-long v5, v3
 
-    add-long/2addr v2, v6
+    add-long/2addr v1, v5
 
-    iput-wide v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->droppedFrames:J
+    iput-wide v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->droppedFrames:J
 
-    iget-wide v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->bandwidthTimeMs:J
+    iget-wide v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->bandwidthTimeMs:J
 
-    add-long v2, v2, p12
+    add-long v1, v1, p12
 
-    iput-wide v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->bandwidthTimeMs:J
+    iput-wide v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->bandwidthTimeMs:J
 
-    iget-wide v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->bandwidthBytes:J
+    iget-wide v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->bandwidthBytes:J
 
-    add-long v2, v2, p14
+    add-long v1, v1, p14
 
-    iput-wide v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->bandwidthBytes:J
+    iput-wide v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->bandwidthBytes:J
 
-    if-eqz v5, :cond_d
+    if-eqz v4, :cond_d
 
-    iget v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->nonFatalErrorCount:I
+    iget v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->nonFatalErrorCount:I
 
-    add-int/2addr v2, v12
+    add-int/2addr v1, v11
 
-    iput v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->nonFatalErrorCount:I
+    iput v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->nonFatalErrorCount:I
 
-    iget-boolean v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->keepHistory:Z
+    iget-boolean v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->keepHistory:Z
 
-    if-eqz v2, :cond_d
+    if-eqz v1, :cond_d
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->nonFatalErrorHistory:Ljava/util/List;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->nonFatalErrorHistory:Ljava/util/List;
 
-    new-instance v3, Lcom/google/android/exoplayer2/analytics/PlaybackStats$EventTimeAndException;
+    new-instance v2, Lcom/google/android/exoplayer2/analytics/PlaybackStats$EventTimeAndException;
 
-    invoke-direct {v3, v1, v5}, Lcom/google/android/exoplayer2/analytics/PlaybackStats$EventTimeAndException;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/Exception;)V
+    invoke-direct {v2, v0, v4}, Lcom/google/android/exoplayer2/analytics/PlaybackStats$EventTimeAndException;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/Exception;)V
 
-    invoke-interface {v2, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v1, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_d
     invoke-direct/range {p0 .. p1}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->resolveNewPlaybackState(Lcom/google/android/exoplayer2/Player;)I
 
-    move-result v2
+    move-result v1
 
-    invoke-interface/range {p1 .. p1}, Lcom/google/android/exoplayer2/Player;->getPlaybackParameters()Lcom/google/android/exoplayer2/PlaybackParameters;
+    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getPlaybackParameters()Lcom/google/android/exoplayer2/PlaybackParameters;
 
-    move-result-object v3
+    move-result-object p1
 
-    iget v3, v3, Lcom/google/android/exoplayer2/PlaybackParameters;->speed:F
+    iget p1, p1, Lcom/google/android/exoplayer2/PlaybackParameters;->speed:F
 
-    iget v4, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->currentPlaybackState:I
+    iget v2, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->currentPlaybackState:I
 
-    if-ne v4, v2, :cond_e
+    if-ne v2, v1, :cond_e
 
-    iget v4, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->currentPlaybackSpeed:F
+    iget v2, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->currentPlaybackSpeed:F
 
-    cmpl-float v4, v4, v3
+    cmpl-float v2, v2, p1
 
-    if-eqz v4, :cond_10
+    if-eqz v2, :cond_10
 
     :cond_e
-    iget-wide v4, v1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->realtimeMs:J
+    iget-wide v2, v0, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->realtimeMs:J
 
     if-eqz p3, :cond_f
 
-    iget-wide v9, v1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->eventPlaybackPositionMs:J
+    iget-wide v8, v0, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->eventPlaybackPositionMs:J
 
     :cond_f
-    invoke-direct {p0, v4, v5, v9, v10}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateMediaTimeHistory(JJ)V
+    invoke-direct {p0, v2, v3, v8, v9}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeUpdateMediaTimeHistory(JJ)V
 
-    iget-wide v4, v1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->realtimeMs:J
+    iget-wide v2, v0, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->realtimeMs:J
 
-    invoke-direct {p0, v4, v5}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeRecordVideoFormatTime(J)V
+    invoke-direct {p0, v2, v3}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeRecordVideoFormatTime(J)V
 
-    iget-wide v4, v1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->realtimeMs:J
+    iget-wide v2, v0, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->realtimeMs:J
 
-    invoke-direct {p0, v4, v5}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeRecordAudioFormatTime(J)V
+    invoke-direct {p0, v2, v3}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->maybeRecordAudioFormatTime(J)V
 
     :cond_10
-    iput v3, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->currentPlaybackSpeed:F
+    iput p1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->currentPlaybackSpeed:F
 
-    iget v3, v0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->currentPlaybackState:I
+    iget p1, p0, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->currentPlaybackState:I
 
-    if-eq v3, v2, :cond_11
+    if-eq p1, v1, :cond_11
 
-    invoke-direct {p0, v2, v1}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->updatePlaybackState(ILcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;)V
+    invoke-direct {p0, v1, v0}, Lcom/google/android/exoplayer2/analytics/PlaybackStatsListener$PlaybackStatsTracker;->updatePlaybackState(ILcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;)V
 
     :cond_11
     return-void

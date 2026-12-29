@@ -34,9 +34,6 @@
             "TE;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field isLinkedHash:Z
@@ -112,9 +109,6 @@
             "Lcom/google/common/collect/ObjectCountHashMap<",
             "TT;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     instance-of v0, p0, Lcom/google/common/collect/RegularImmutableMultiset;
@@ -263,7 +257,7 @@
     .line 4
     instance-of v0, p1, Lcom/google/common/collect/Multiset;
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     .line 5
     invoke-static {p1}, Lcom/google/common/collect/Multisets;->cast(Ljava/lang/Iterable;)Lcom/google/common/collect/Multiset;
@@ -300,7 +294,7 @@
     move-result p1
 
     :goto_0
-    if-ltz p1, :cond_2
+    if-ltz p1, :cond_1
 
     .line 9
     invoke-virtual {v0, p1}, Lcom/google/common/collect/ObjectCountHashMap;->getKey(I)Ljava/lang/Object;
@@ -357,7 +351,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
     invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -378,11 +372,13 @@
 
     goto :goto_1
 
-    .line 15
     :cond_1
+    return-object p0
+
+    .line 15
+    :cond_2
     invoke-super {p0, p1}, Lcom/google/common/collect/ImmutableCollection$Builder;->addAll(Ljava/lang/Iterable;)Lcom/google/common/collect/ImmutableCollection$Builder;
 
-    :cond_2
     return-object p0
 .end method
 
@@ -607,7 +603,7 @@
 
     invoke-virtual {p2, p1}, Lcom/google/common/collect/ObjectCountHashMap;->remove(Ljava/lang/Object;)I
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     iget-object v0, p0, Lcom/google/common/collect/ImmutableMultiset$Builder;->contents:Lcom/google/common/collect/ObjectCountHashMap;
@@ -618,6 +614,5 @@
 
     invoke-virtual {v0, p1, p2}, Lcom/google/common/collect/ObjectCountHashMap;->put(Ljava/lang/Object;I)I
 
-    :goto_1
     return-object p0
 .end method

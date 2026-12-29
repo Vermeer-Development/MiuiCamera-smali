@@ -28,16 +28,12 @@
 
 .method public contains(Ljava/lang/Object;)Z
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Ljava/util/Map$Entry;
 
     const/4 v1, 0x0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
     check-cast p1, Ljava/util/Map$Entry;
 
@@ -61,11 +57,11 @@
 
     move-result p1
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_1
 
     const/4 p1, 0x1
 
-    if-nez v2, :cond_1
+    if-nez v2, :cond_0
 
     invoke-virtual {p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdb;->zza()Ljava/util/Map;
 
@@ -81,16 +77,12 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     return p1
 
     :cond_1
-    move v1, p1
-
-    :cond_2
-    :goto_0
     return v1
 .end method
 
@@ -110,10 +102,6 @@
 
 .method public remove(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-virtual {p0, p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdb;->contains(Ljava/lang/Object;)Z
 

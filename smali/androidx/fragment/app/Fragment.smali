@@ -334,6 +334,14 @@
     return-void
 .end method
 
+.method public static synthetic H9(Landroidx/fragment/app/Fragment;)V
+    .locals 0
+
+    invoke-direct {p0}, Landroidx/fragment/app/Fragment;->lambda$performCreateView$0()V
+
+    return-void
+.end method
+
 .method private ensureAnimationInfo()Landroidx/fragment/app/Fragment$AnimationInfo;
     .locals 1
 
@@ -499,7 +507,7 @@
 .end method
 
 .method public static instantiate(Landroid/content/Context;Ljava/lang/String;Landroid/os/Bundle;)Landroidx/fragment/app/Fragment;
-    .locals 3
+    .locals 4
     .param p0    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -537,9 +545,13 @@
     const/4 v2, 0x0
 
     .line 5
-    invoke-virtual {p0, v2}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v3, v2, [Ljava/lang/Class;
+
+    invoke-virtual {p0, v3}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object p0
+
+    new-array v2, v2, [Ljava/lang/Object;
 
     invoke-virtual {p0, v2}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -568,40 +580,39 @@
     .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_1
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     :catch_2
     move-exception p0
 
-    goto :goto_3
+    goto :goto_2
 
     :catch_3
     move-exception p0
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_0
-    :goto_0
     return-object p0
 
     .line 8
-    :goto_1
+    :goto_0
     new-instance p2, Landroidx/fragment/app/Fragment$InstantiationException;
 
     const-string v0, ": calling Fragment constructor caused an exception"
 
     .line 9
-    invoke-static {v1, p1, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -611,13 +622,13 @@
     throw p2
 
     .line 11
-    :goto_2
+    :goto_1
     new-instance p2, Landroidx/fragment/app/Fragment$InstantiationException;
 
     const-string v0, ": could not find Fragment constructor"
 
     .line 12
-    invoke-static {v1, p1, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -627,11 +638,11 @@
     throw p2
 
     .line 14
-    :goto_3
+    :goto_2
     new-instance p2, Landroidx/fragment/app/Fragment$InstantiationException;
 
     .line 15
-    invoke-static {v1, p1, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -641,11 +652,11 @@
     throw p2
 
     .line 17
-    :goto_4
+    :goto_3
     new-instance p2, Landroidx/fragment/app/Fragment$InstantiationException;
 
     .line 18
-    invoke-static {v1, p1, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -714,48 +725,46 @@
 
     if-gt v0, v1, :cond_0
 
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicReference;
+    new-instance v5, Ljava/util/concurrent/atomic/AtomicReference;
 
-    invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
+    invoke-direct {v5}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
 
-    new-instance v1, Landroidx/fragment/app/Fragment$9;
-
-    move-object v2, v1
+    new-instance v2, Landroidx/fragment/app/Fragment$9;
 
     move-object v3, p0
 
-    move-object v4, p2
-
-    move-object v5, v0
-
     move-object v6, p1
+
+    move-object v4, p2
 
     move-object v7, p3
 
     invoke-direct/range {v2 .. v7}, Landroidx/fragment/app/Fragment$9;-><init>(Landroidx/fragment/app/Fragment;Landroidx/arch/core/util/Function;Ljava/util/concurrent/atomic/AtomicReference;Landroidx/activity/result/contract/ActivityResultContract;Landroidx/activity/result/ActivityResultCallback;)V
 
-    invoke-direct {p0, v1}, Landroidx/fragment/app/Fragment;->registerOnPreAttachListener(Landroidx/fragment/app/Fragment$OnPreAttachedListener;)V
+    invoke-direct {v3, v2}, Landroidx/fragment/app/Fragment;->registerOnPreAttachListener(Landroidx/fragment/app/Fragment$OnPreAttachedListener;)V
 
-    new-instance p2, Landroidx/fragment/app/Fragment$10;
+    new-instance p0, Landroidx/fragment/app/Fragment$10;
 
-    invoke-direct {p2, p0, v0, p1}, Landroidx/fragment/app/Fragment$10;-><init>(Landroidx/fragment/app/Fragment;Ljava/util/concurrent/atomic/AtomicReference;Landroidx/activity/result/contract/ActivityResultContract;)V
+    invoke-direct {p0, v3, v5, v6}, Landroidx/fragment/app/Fragment$10;-><init>(Landroidx/fragment/app/Fragment;Ljava/util/concurrent/atomic/AtomicReference;Landroidx/activity/result/contract/ActivityResultContract;)V
 
-    return-object p2
+    return-object p0
 
     :cond_0
-    new-instance p1, Ljava/lang/IllegalStateException;
+    move-object v3, p0
 
-    const-string p2, "Fragment "
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string p3, " is attempting to registerForActivityResult after being created. Fragments must call registerForActivityResult() before they are created (i.e. initialization, onAttach(), or onCreate())."
+    const-string p1, "Fragment "
 
-    invoke-static {p2, p0, p3}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    const-string p2, " is attempting to registerForActivityResult after being created. Fragments must call registerForActivityResult() before they are created (i.e. initialization, onAttach(), or onCreate())."
 
-    move-result-object p0
+    invoke-static {p1, v3, p2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    move-result-object p1
 
-    throw p1
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
 .end method
 
 .method private registerOnPreAttachListener(Landroidx/fragment/app/Fragment$OnPreAttachedListener;)V
@@ -771,14 +780,13 @@
 
     invoke-virtual {p1}, Landroidx/fragment/app/Fragment$OnPreAttachedListener;->onPreAttached()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/fragment/app/Fragment;->mOnPreAttachedListeners:Ljava/util/ArrayList;
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -847,16 +855,18 @@
     return-void
 .end method
 
-.method public static synthetic v9(Landroidx/fragment/app/Fragment;)V
-    .locals 0
-
-    invoke-direct {p0}, Landroidx/fragment/app/Fragment;->lambda$performCreateView$0()V
-
-    return-void
-.end method
-
 
 # virtual methods
+.method public Ad()Landroid/content/Context;
+    .locals 0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method public callStartTransitionListener(Z)V
     .locals 2
 
@@ -1416,7 +1426,7 @@
 
     const-string v0, "  "
 
-    invoke-static {p1, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1513,7 +1523,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentHostCallback;->getActivity()Landroid/app/Activity;
@@ -1522,7 +1532,6 @@
 
     check-cast p0, Landroidx/fragment/app/FragmentActivity;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1544,13 +1553,12 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1572,13 +1580,12 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1629,7 +1636,7 @@
 
     const-string v2, " has not been attached yet."
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1649,14 +1656,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentHostCallback;->getContext()Landroid/content/Context;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2040,14 +2046,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentHostCallback;->onGetHost()Ljava/lang/Object;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2125,7 +2130,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string p1, "onGetLayoutInflater() cannot be executed until the Fragment is attached to the FragmentManager."
+    const-string/jumbo p1, "onGetLayoutInflater() cannot be executed until the Fragment is attached to the FragmentManager."
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
@@ -2202,7 +2207,7 @@
 
     const-string v2, " not associated with a fragment manager."
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2305,7 +2310,9 @@
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getExitTransition()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v0
@@ -2361,7 +2368,9 @@
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getEnterTransition()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v0
@@ -2422,7 +2431,9 @@
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getSharedElementEnterTransition()Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v0
@@ -2647,7 +2658,7 @@
 
     const-string v2, " when getView() is null i.e., before onCreateView() or after onDestroyView()"
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2823,12 +2834,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2864,13 +2874,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2883,12 +2892,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2927,12 +2935,11 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2972,12 +2979,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3045,12 +3051,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3804,7 +3809,7 @@
 
     const-string v1, " did not call through to super.onActivityCreated()"
 
-    invoke-static {v0, p0, v1}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3889,7 +3894,7 @@
 
     const-string v2, " did not call through to super.onAttach()"
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3992,7 +3997,7 @@
 
     const-string v1, " did not call through to super.onCreate()"
 
-    invoke-static {v0, p0, v1}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4037,7 +4042,9 @@
 
     move-result p0
 
-    or-int/2addr v1, p0
+    or-int/2addr p0, v1
+
+    return p0
 
     :cond_1
     return v1
@@ -4072,11 +4079,11 @@
 
     move-result-object v1
 
-    new-instance v2, LA/q0;
+    new-instance v2, LC/m0;
 
-    const/16 v3, 0xa
+    const/16 v3, 0xf
 
-    invoke-direct {v2, p0, v3}, LA/q0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v3}, LC/m0;-><init>(Ljava/lang/Object;I)V
 
     invoke-direct {v0, p0, v1, v2}, Landroidx/fragment/app/FragmentViewLifecycleOwner;-><init>(Landroidx/fragment/app/Fragment;Landroidx/lifecycle/ViewModelStore;Ljava/lang/Runnable;)V
 
@@ -4151,7 +4158,7 @@
 
     invoke-virtual {p1, p0}, Landroidx/lifecycle/MutableLiveData;->setValue(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p1, p0, Landroidx/fragment/app/Fragment;->mViewLifecycleOwner:Landroidx/fragment/app/FragmentViewLifecycleOwner;
@@ -4166,7 +4173,6 @@
 
     iput-object p1, p0, Landroidx/fragment/app/Fragment;->mViewLifecycleOwner:Landroidx/fragment/app/FragmentViewLifecycleOwner;
 
-    :goto_0
     return-void
 
     :cond_2
@@ -4215,7 +4221,7 @@
 
     const-string v2, " did not call through to super.onDestroy()"
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4291,7 +4297,7 @@
 
     const-string v2, " did not call through to super.onDestroyView()"
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4349,7 +4355,7 @@
 
     const-string v2, " did not call through to super.onDetach()"
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4513,7 +4519,7 @@
 
     const-string v2, " did not call through to super.onPause()"
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4562,7 +4568,9 @@
 
     move-result p0
 
-    or-int/2addr v1, p0
+    or-int/2addr p0, v1
+
+    return p0
 
     :cond_1
     return v1
@@ -4579,15 +4587,21 @@
 
     iget-object v1, p0, Landroidx/fragment/app/Fragment;->mIsPrimaryNavigationFragment:Ljava/lang/Boolean;
 
-    if-eqz v1, :cond_0
+    if-eqz v1, :cond_1
 
     invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result v1
 
-    if-eq v1, v0, :cond_1
+    if-eq v1, v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object v1
@@ -4600,7 +4614,6 @@
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentManager;->dispatchPrimaryNavigationFragmentChanged()V
 
-    :cond_1
     return-void
 .end method
 
@@ -4659,7 +4672,7 @@
 
     const-string v2, " did not call through to super.onResume()"
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4731,7 +4744,7 @@
 
     const-string v2, " did not call through to super.onStart()"
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4787,7 +4800,7 @@
 
     const-string v2, " did not call through to super.onStop()"
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5053,7 +5066,7 @@
 
     const-string v0, " not attached to Activity"
 
-    invoke-static {p2, p0, v0}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0, v0}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5082,7 +5095,7 @@
 
     const-string v2, " not attached to an activity."
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5111,7 +5124,7 @@
 
     const-string v2, " does not have any arguments."
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5140,7 +5153,7 @@
 
     const-string v2, " not attached to a context."
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5184,7 +5197,7 @@
 
     const-string v2, " not attached to a host."
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5216,7 +5229,7 @@
 
     const-string v2, " is not attached to any Fragment or host"
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5275,7 +5288,7 @@
 
     const-string v2, " did not return a View from onCreateView() or this was called before onCreateView()."
 
-    invoke-static {v1, p0, v2}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5367,7 +5380,7 @@
     const-string v1, " did not call through to super.onViewStateRestored()"
 
     .line 10
-    invoke-static {v0, p0, v1}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5767,19 +5780,18 @@
 
     invoke-virtual {v0, p0}, Landroidx/fragment/app/FragmentManager;->addRetainedFragment(Landroidx/fragment/app/Fragment;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {v0, p0}, Landroidx/fragment/app/FragmentManager;->removeRetainedFragment(Landroidx/fragment/app/Fragment;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 p1, 0x1
 
     iput-boolean p1, p0, Landroidx/fragment/app/Fragment;->mRetainInstanceChangedWhileDetached:Z
 
-    :goto_0
     return-void
 .end method
 
@@ -5907,7 +5919,7 @@
 
     const-string v0, " must share the same FragmentManager to be set as a target fragment"
 
-    invoke-static {p2, p1, v0}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, v0}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -6146,7 +6158,7 @@
     const-string v0, " not attached to Activity"
 
     .line 5
-    invoke-static {p2, p0, v0}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0, v0}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -6209,7 +6221,7 @@
     const-string p3, " not attached to Activity"
 
     .line 5
-    invoke-static {p2, p0, p3}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0, p3}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -6242,9 +6254,7 @@
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
-    move-object v1, p0
-
-    iget-object v0, v1, Landroidx/fragment/app/Fragment;->mHost:Landroidx/fragment/app/FragmentHostCallback;
+    iget-object v0, p0, Landroidx/fragment/app/Fragment;->mHost:Landroidx/fragment/app/FragmentHostCallback;
 
     const-string v2, "Fragment "
 
@@ -6268,23 +6278,17 @@
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move v3, p2
-
     invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     const-string v2, " IntentSender: "
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-object v2, p1
-
     invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     const-string v4, " fillInIntent: "
 
     invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-object v4, p3
 
     invoke-virtual {v0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -6307,12 +6311,6 @@
     goto :goto_0
 
     :cond_0
-    move-object v2, p1
-
-    move v3, p2
-
-    move-object v4, p3
-
     move-object/from16 v8, p7
 
     :goto_0
@@ -6334,8 +6332,6 @@
 
     move v7, p6
 
-    move-object/from16 v8, p7
-
     invoke-virtual/range {v0 .. v8}, Landroidx/fragment/app/FragmentManager;->launchStartIntentSenderForResult(Landroidx/fragment/app/Fragment;Landroid/content/IntentSender;ILandroid/content/Intent;IIILandroid/os/Bundle;)V
 
     return-void
@@ -6345,7 +6341,7 @@
 
     const-string v3, " not attached to Activity"
 
-    invoke-static {v2, p0, v3}, LA/P;->e(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p0, v3}, LC/L;->g(Ljava/lang/String;Landroidx/fragment/app/Fragment;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -6384,7 +6380,7 @@
 
     iput-boolean v0, p0, Landroidx/fragment/app/Fragment$AnimationInfo;->mEnterTransitionPostponed:Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
@@ -6415,7 +6411,7 @@
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->postAtFrontOfQueue(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const/4 v0, 0x1
@@ -6523,14 +6519,4 @@
     invoke-virtual {p1, p0}, Landroid/view/View;->setOnCreateContextMenuListener(Landroid/view/View$OnCreateContextMenuListener;)V
 
     return-void
-.end method
-
-.method public xd()Landroid/content/Context;
-    .locals 0
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object p0
-
-    return-object p0
 .end method

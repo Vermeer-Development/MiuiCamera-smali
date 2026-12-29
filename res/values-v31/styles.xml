@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="hmv">
+    <style name="hn2">
         <item name="android:colorBackground">@color/m3_sys_color_dynamic_light_background</item>
         <item name="android:textColorPrimary">@color/m3_dynamic_default_color_primary_text</item>
         <item name="android:textColorPrimaryDisableOnly">@color/m3_dynamic_primary_text_disable_only</item>
@@ -60,6 +60,6 @@
         <item name="u6">@color/m3_sys_color_dynamic_light_tertiary_container</item>
         <item name="u7">@color/m3_sys_color_dynamic_tertiary_fixed</item>
         <item name="u8">@color/m3_sys_color_dynamic_tertiary_fixed_dim</item>
-        <item name="a7t">true</item>
+        <item name="a7v">true</item>
     </style>
 </resources>

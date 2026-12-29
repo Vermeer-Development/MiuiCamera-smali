@@ -4,7 +4,7 @@
 
 
 # annotations
-.annotation runtime LZ8/m;
+.annotation runtime Lb9/m;
     generateAdapter = true
 .end annotation
 
@@ -54,27 +54,27 @@
 .method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;J)V
     .locals 1
     .param p1    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "content"
         .end annotation
     .end param
     .param p2    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "moduleKey"
         .end annotation
     .end param
     .param p3    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "ruleId"
         .end annotation
     .end param
     .param p4    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "status"
         .end annotation
     .end param
     .param p5    # J
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "version"
         .end annotation
     .end param
@@ -111,27 +111,27 @@
 .method public final copy(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;J)Lcom/miui/camerainfra/cloudconfig/data/http/bean/Rule;
     .locals 7
     .param p1    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "content"
         .end annotation
     .end param
     .param p2    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "moduleKey"
         .end annotation
     .end param
     .param p3    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "ruleId"
         .end annotation
     .end param
     .param p4    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "status"
         .end annotation
     .end param
     .param p5    # J
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "version"
         .end annotation
     .end param
@@ -148,9 +148,7 @@
 
     invoke-static {p4, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, Lcom/miui/camerainfra/cloudconfig/data/http/bean/Rule;
-
-    move-object v0, p0
+    new-instance v0, Lcom/miui/camerainfra/cloudconfig/data/http/bean/Rule;
 
     move-object v1, p1
 
@@ -164,7 +162,7 @@
 
     invoke-direct/range {v0 .. v6}, Lcom/miui/camerainfra/cloudconfig/data/http/bean/Rule;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;J)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final equals(Ljava/lang/Object;)Z
@@ -277,19 +275,19 @@
 
     iget-object v2, p0, Lcom/miui/camerainfra/cloudconfig/data/http/bean/Rule;->b:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/miui/camerainfra/cloudconfig/data/http/bean/Rule;->c:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/miui/camerainfra/cloudconfig/data/http/bean/Rule;->d:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 

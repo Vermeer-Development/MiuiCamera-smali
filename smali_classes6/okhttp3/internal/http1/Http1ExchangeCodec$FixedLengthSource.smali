@@ -30,7 +30,7 @@
         "byteCount",
         "read",
         "(Lokio/Buffer;J)J",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "J",
@@ -61,7 +61,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -136,7 +136,7 @@
 .method public read(Lokio/Buffer;J)J
     .locals 7
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -201,7 +201,7 @@
 
     new-instance p1, Ljava/net/ProtocolException;
 
-    const-string/jumbo p2, "unexpected end of stream"
+    const-string p2, "unexpected end of stream"
 
     invoke-direct {p1, p2}, Ljava/net/ProtocolException;-><init>(Ljava/lang/String;)V
 

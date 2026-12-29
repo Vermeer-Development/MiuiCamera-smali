@@ -27,7 +27,7 @@
         "bindIndex",
         "",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "saveArgsToCache",
         "(ILjava/lang/Object;)V",
         "close",
@@ -418,11 +418,11 @@
 
     iget-object v0, p0, Landroidx/room/QueryInterceptorStatement;->queryCallbackExecutor:Ljava/util/concurrent/Executor;
 
-    new-instance v1, LA/Y2;
+    new-instance v1, LC3/L0;
 
-    const/16 v2, 0xd
+    const/16 v2, 0xa
 
-    invoke-direct {v1, p0, v2}, LA/Y2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC3/L0;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -438,11 +438,11 @@
 
     iget-object v0, p0, Landroidx/room/QueryInterceptorStatement;->queryCallbackExecutor:Ljava/util/concurrent/Executor;
 
-    new-instance v1, LA3/L0;
+    new-instance v1, LC/B2;
 
-    const/16 v2, 0xa
+    const/4 v2, 0x7
 
-    invoke-direct {v1, p0, v2}, LA3/L0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/B2;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -460,11 +460,11 @@
 
     iget-object v0, p0, Landroidx/room/QueryInterceptorStatement;->queryCallbackExecutor:Ljava/util/concurrent/Executor;
 
-    new-instance v1, LA/d4;
+    new-instance v1, LC/d0;
 
-    const/16 v2, 0xc
+    const/16 v2, 0x9
 
-    invoke-direct {v1, p0, v2}, LA/d4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/d0;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -482,11 +482,11 @@
 
     iget-object v0, p0, Landroidx/room/QueryInterceptorStatement;->queryCallbackExecutor:Ljava/util/concurrent/Executor;
 
-    new-instance v1, LA/S1;
+    new-instance v1, LC/a1;
 
-    const/16 v2, 0xe
+    const/16 v2, 0xc
 
-    invoke-direct {v1, p0, v2}, LA/S1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/a1;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -504,11 +504,11 @@
 
     iget-object v0, p0, Landroidx/room/QueryInterceptorStatement;->queryCallbackExecutor:Ljava/util/concurrent/Executor;
 
-    new-instance v1, LA/b4;
+    new-instance v1, LB2/k;
 
-    const/16 v2, 0xb
+    const/16 v2, 0xf
 
-    invoke-direct {v1, p0, v2}, LA/b4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LB2/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 

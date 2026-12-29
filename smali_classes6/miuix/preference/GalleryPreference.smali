@@ -40,7 +40,7 @@
 
 .field public q:Lmiuix/viewpager2/widget/ViewPager2;
 
-.field public r:Lsi/d;
+.field public r:Lwi/f;
 
 .field public final s:Z
 
@@ -63,7 +63,7 @@
         .end annotation
     .end param
 
-    sget v0, LJi/A;->Miuix_Preference_GalleryPreference:I
+    sget v0, LNi/A;->Miuix_Preference_GalleryPreference:I
 
     const/4 v1, 0x0
 
@@ -77,13 +77,13 @@
 
     iput-object v2, p0, Lmiuix/preference/GalleryPreference;->g:Landroid/view/LayoutInflater;
 
-    sget-object v2, LJi/B;->GalleryPreference:[I
+    sget-object v2, LNi/B;->GalleryPreference:[I
 
     invoke-virtual {p1, p2, v2, v1, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
-    sget v0, LJi/B;->GalleryPreference_galleryLayout:I
+    sget v0, LNi/B;->GalleryPreference_galleryLayout:I
 
     invoke-virtual {p2, v0, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
@@ -91,7 +91,7 @@
 
     iput v0, p0, Lmiuix/preference/GalleryPreference;->l:I
 
-    sget v0, LJi/B;->BasePreference_cardEnable:I
+    sget v0, LNi/B;->BasePreference_cardEnable:I
 
     invoke-virtual {p2, v0, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -111,19 +111,19 @@
 
     iput-object v0, p0, Lmiuix/preference/GalleryPreference;->i:Ljava/lang/CharSequence;
 
-    sget v0, LJi/B;->GalleryPreference_galleryLayoutArray:I
+    sget v0, LNi/B;->GalleryPreference_galleryLayoutArray:I
 
     invoke-virtual {p2, v0, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
     move-result v0
 
-    sget v2, LJi/B;->GalleryPreference_galleryTitleArray:I
+    sget v2, LNi/B;->GalleryPreference_galleryTitleArray:I
 
     invoke-virtual {p2, v2, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
     move-result v2
 
-    sget v3, LJi/B;->GalleryPreference_gallerySummaryArray:I
+    sget v3, LNi/B;->GalleryPreference_gallerySummaryArray:I
 
     invoke-virtual {p2, v3, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
@@ -245,7 +245,7 @@
 
     if-nez v0, :cond_d
 
-    sget v0, LJi/x;->miuix_gallery_preference_layout_root:I
+    sget v0, LNi/x;->miuix_gallery_preference_layout_root:I
 
     invoke-virtual {p1, v0}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
 
@@ -255,7 +255,7 @@
 
     iput-object v0, p0, Lmiuix/preference/GalleryPreference;->n:Landroid/widget/LinearLayout;
 
-    sget v0, LJi/x;->miuix_gallery_preference_external_title:I
+    sget v0, LNi/x;->miuix_gallery_preference_external_title:I
 
     invoke-virtual {p1, v0}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
 
@@ -265,7 +265,7 @@
 
     iput-object v0, p0, Lmiuix/preference/GalleryPreference;->o:Landroid/widget/TextView;
 
-    sget v0, LJi/x;->miuix_gallery_preference_external_summary:I
+    sget v0, LNi/x;->miuix_gallery_preference_external_summary:I
 
     invoke-virtual {p1, v0}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
 
@@ -277,9 +277,9 @@
 
     if-eqz p1, :cond_0
 
-    new-instance v0, LJi/c;
+    new-instance v0, LNi/c;
 
-    invoke-direct {v0, p1}, LJi/c;-><init>(Landroid/widget/TextView;)V
+    invoke-direct {v0, p1}, LNi/c;-><init>(Landroid/widget/TextView;)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->addOnLayoutChangeListener(Landroid/view/View$OnLayoutChangeListener;)V
 
@@ -327,11 +327,11 @@
 
     invoke-virtual {p1, v2, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;I)V
 
-    new-instance p1, Lsi/d;
+    new-instance p1, Lwi/f;
 
-    invoke-direct {p1, v0}, Lsi/d;-><init>(Landroid/content/Context;)V
+    invoke-direct {p1, v0}, Lwi/f;-><init>(Landroid/content/Context;)V
 
-    iput-object p1, p0, Lmiuix/preference/GalleryPreference;->r:Lsi/d;
+    iput-object p1, p0, Lmiuix/preference/GalleryPreference;->r:Lwi/f;
 
     iget-object v2, p0, Lmiuix/preference/GalleryPreference;->q:Lmiuix/viewpager2/widget/ViewPager2;
 
@@ -343,15 +343,15 @@
 
     move-result v2
 
-    invoke-virtual {p1, v2}, Lsi/d;->setIndicatorCount(I)V
+    invoke-virtual {p1, v2}, Lwi/f;->setIndicatorCount(I)V
 
-    iget-object p1, p0, Lmiuix/preference/GalleryPreference;->r:Lsi/d;
+    iget-object p1, p0, Lmiuix/preference/GalleryPreference;->r:Lwi/f;
 
     new-instance v2, Lmiuix/preference/GalleryPreference$b;
 
     invoke-direct {v2, p0}, Lmiuix/preference/GalleryPreference$b;-><init>(Lmiuix/preference/GalleryPreference;)V
 
-    invoke-virtual {p1, v2}, Lsi/d;->setOnPageChangeListener(Lsi/d$b;)V
+    invoke-virtual {p1, v2}, Lwi/f;->setOnPageChangeListener(Lwi/f$b;)V
 
     iget-object p1, p0, Lmiuix/preference/GalleryPreference;->t:Lmiuix/preference/GalleryPreference$c;
 
@@ -370,7 +370,7 @@
     :cond_2
     iget-object p1, p0, Lmiuix/preference/GalleryPreference;->n:Landroid/widget/LinearLayout;
 
-    iget-object v2, p0, Lmiuix/preference/GalleryPreference;->r:Lsi/d;
+    iget-object v2, p0, Lmiuix/preference/GalleryPreference;->r:Lwi/f;
 
     invoke-virtual {p1, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
@@ -466,7 +466,7 @@
 
     if-eqz v2, :cond_7
 
-    iget-object v2, p0, Lmiuix/preference/GalleryPreference;->r:Lsi/d;
+    iget-object v2, p0, Lmiuix/preference/GalleryPreference;->r:Lwi/f;
 
     if-eqz v2, :cond_7
 
@@ -474,7 +474,7 @@
 
     int-to-float v3, v3
 
-    invoke-static {v0, v3}, LWh/k;->c(Landroid/content/Context;F)I
+    invoke-static {v0, v3}, Lai/k;->c(Landroid/content/Context;F)I
 
     move-result v0
 
@@ -583,7 +583,7 @@
     invoke-virtual {p1, v1}, Landroid/view/View;->setImportantForAccessibility(I)V
 
     :cond_b
-    iget-object p1, p0, Lmiuix/preference/GalleryPreference;->r:Lsi/d;
+    iget-object p1, p0, Lmiuix/preference/GalleryPreference;->r:Lwi/f;
 
     if-eqz p1, :cond_c
 

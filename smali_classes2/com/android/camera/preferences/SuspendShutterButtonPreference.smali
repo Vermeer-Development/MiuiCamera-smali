@@ -80,7 +80,7 @@
 
 
 # virtual methods
-.method public final i()V
+.method public final h()V
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/preferences/SuspendShutterButtonPreference;->i:Landroid/widget/VideoView;
@@ -101,7 +101,7 @@
 
     const-string v3, "/"
 
-    invoke-static {v2, v1, v3}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v1, v3}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -119,9 +119,9 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/VideoView;->setVideoURI(Landroid/net/Uri;)V
 
-    new-instance v1, LO3/f;
+    new-instance v1, LQ3/f;
 
-    invoke-direct {v1, p0}, LO3/f;-><init>(Lcom/android/camera/preferences/SuspendShutterButtonPreference;)V
+    invoke-direct {v1, p0}, LQ3/f;-><init>(Lcom/android/camera/preferences/SuspendShutterButtonPreference;)V
 
     invoke-virtual {v0, v1}, Landroid/widget/VideoView;->setOnPreparedListener(Landroid/media/MediaPlayer$OnPreparedListener;)V
 
@@ -222,7 +222,7 @@
     :cond_1
     if-nez v1, :cond_2
 
-    invoke-virtual {p0}, Lcom/android/camera/preferences/SuspendShutterButtonPreference;->i()V
+    invoke-virtual {p0}, Lcom/android/camera/preferences/SuspendShutterButtonPreference;->h()V
 
     iget-object p0, p0, Lcom/android/camera/preferences/SuspendShutterButtonPreference;->i:Landroid/widget/VideoView;
 

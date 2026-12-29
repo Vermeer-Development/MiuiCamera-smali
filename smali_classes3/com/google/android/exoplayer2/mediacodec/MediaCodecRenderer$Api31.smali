@@ -36,11 +36,9 @@
 
     move-result-object p1
 
-    invoke-static {}, Landroidx/core/view/j;->b()Landroid/media/metrics/LogSessionId;
+    invoke-static {}, Landroidx/appsearch/platformstorage/x;->b()Landroid/media/metrics/LogSessionId;
 
-    move-result-object v0
-
-    invoke-static {p1, v0}, Landroidx/core/view/f;->d(Landroid/media/metrics/LogSessionId;Ljava/lang/Object;)Z
+    invoke-static {p1}, Landroidx/appfunctions/e;->k(Landroid/media/metrics/LogSessionId;)Z
 
     move-result v0
 
@@ -50,7 +48,7 @@
 
     const-string v0, "log-session-id"
 
-    invoke-static {p1}, Landroidx/core/view/j;->e(Landroid/media/metrics/LogSessionId;)Ljava/lang/String;
+    invoke-static {p1}, Landroidx/appsearch/platformstorage/x;->e(Landroid/media/metrics/LogSessionId;)Ljava/lang/String;
 
     move-result-object p1
 

@@ -55,10 +55,6 @@
 
 .method public onSuccess(Ljava/io/Closeable;)V
     .locals 1
-    .param p1    # Ljava/io/Closeable;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 2
     iget-object v0, p0, Lcom/google/common/util/concurrent/ClosingFuture$1;->val$closingFuture:Lcom/google/common/util/concurrent/ClosingFuture;
@@ -80,10 +76,6 @@
 
 .method public bridge synthetic onSuccess(Ljava/lang/Object;)V
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 1
     check-cast p1, Ljava/io/Closeable;

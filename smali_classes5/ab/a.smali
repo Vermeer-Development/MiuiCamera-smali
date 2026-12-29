@@ -1,531 +1,461 @@
 .class public Lab/a;
-.super Lab/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static final e:Z
-
-
 # instance fields
-.field public final a:Landroid/media/MediaMuxer;
+.field public a:Landroid/opengl/EGLDisplay;
 
-.field public final b:LXa/k;
+.field public b:Landroid/opengl/EGLContext;
 
-.field public final c:I
-
-.field public final d:Lab/c$a;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lab/c$a<",
-            "Ljava/lang/Long;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public c:Landroid/opengl/EGLConfig;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    const-string v0, "AUDIO_SAMPLE_WRITER"
-
-    const/4 v1, 0x3
-
-    invoke-static {v0, v1}, Landroid/util/Log;->isLoggable(Ljava/lang/String;I)Z
-
-    move-result v0
-
-    sput-boolean v0, Lab/a;->e:Z
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/media/MediaMuxer;LXa/k;ILab/c$a;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Landroid/media/MediaMuxer;",
-            "LXa/k;",
-            "I",
-            "Lab/c$a<",
-            "Ljava/lang/Long;",
-            ">;)V"
-        }
-    .end annotation
+.method public constructor <init>(Landroid/opengl/EGLContext;I)V
+    .locals 9
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lab/a;->a:Landroid/media/MediaMuxer;
+    sget-object v0, Landroid/opengl/EGL14;->EGL_NO_DISPLAY:Landroid/opengl/EGLDisplay;
 
-    iput-object p2, p0, Lab/a;->b:LXa/k;
+    iput-object v0, p0, Lab/a;->a:Landroid/opengl/EGLDisplay;
 
-    iput p3, p0, Lab/a;->c:I
+    sget-object v1, Landroid/opengl/EGL14;->EGL_NO_CONTEXT:Landroid/opengl/EGLContext;
 
-    iput-object p4, p0, Lab/a;->d:Lab/c$a;
+    iput-object v1, p0, Lab/a;->b:Landroid/opengl/EGLContext;
 
-    return-void
-.end method
+    const/4 v1, 0x0
 
+    iput-object v1, p0, Lab/a;->c:Landroid/opengl/EGLConfig;
 
-# virtual methods
-.method public final b()J
-    .locals 28
+    sget-object v2, Landroid/opengl/EGL14;->EGL_NO_DISPLAY:Landroid/opengl/EGLDisplay;
 
-    move-object/from16 v1, p0
+    if-ne v0, v2, :cond_6
 
-    const/4 v2, 0x0
+    if-nez p1, :cond_0
 
-    new-array v0, v2, [Ljava/lang/Object;
-
-    const-string v3, "writeAudioSamples: E"
-
-    const-string v4, "AudioSampleWriter"
-
-    invoke-static {v4, v3, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v3, v1, Lab/a;->d:Lab/c$a;
-
-    :try_start_0
-    iget-object v0, v3, Lab/c$a;->a:Ljava/util/concurrent/CountDownLatch;
-
-    invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->await()V
-    :try_end_0
-    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-exception v0
-
-    const-string v5, "SampleWriter"
-
-    invoke-static {v5, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    :goto_0
-    iget-object v0, v3, Lab/c$a;->b:Ljava/lang/Long;
-
-    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
-
-    move-result-wide v5
-
-    iget-object v0, v1, Lab/a;->b:LXa/k;
-
-    iget-wide v7, v0, LXa/k;->e:J
-
-    const-wide/16 v9, 0x0
-
-    cmp-long v3, v5, v9
-
-    if-gez v3, :cond_0
-
-    move-wide v5, v9
+    sget-object p1, Landroid/opengl/EGL14;->EGL_NO_CONTEXT:Landroid/opengl/EGLContext;
 
     :cond_0
-    add-long/2addr v7, v5
+    const/4 v0, 0x0
 
-    iget-wide v5, v0, LXa/k;->f:J
+    invoke-static {v0}, Landroid/opengl/EGL14;->eglGetDisplay(I)Landroid/opengl/EGLDisplay;
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    move-result-object v2
 
-    const-string v11, "writeAudioSamples: head timestamp: "
+    iput-object v2, p0, Lab/a;->a:Landroid/opengl/EGLDisplay;
 
-    invoke-direct {v3, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    sget-object v3, Landroid/opengl/EGL14;->EGL_NO_DISPLAY:Landroid/opengl/EGLDisplay;
 
-    iget-wide v11, v0, LXa/k;->e:J
+    if-eq v2, v3, :cond_5
 
-    invoke-virtual {v3, v11, v12}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    const/4 v3, 0x2
 
-    const-string v11, ":"
+    new-array v4, v3, [I
 
-    invoke-static {v7, v8, v11, v3}, LA/c0;->b(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    const/4 v5, 0x1
 
-    move-result-object v3
-
-    new-array v12, v2, [Ljava/lang/Object;
-
-    const-string v13, "writeAudioSamples: tail timestamp: "
-
-    invoke-static {v4, v3, v12, v13}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v3
-
-    iget-wide v12, v0, LXa/k;->f:J
-
-    invoke-virtual {v3, v12, v13}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-static {v5, v6, v11, v3}, LA/c0;->b(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
-
-    move-result-object v3
-
-    new-array v11, v2, [Ljava/lang/Object;
-
-    invoke-static {v4, v3, v11}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    const-wide/16 v11, -0x1
-
-    move v3, v2
-
-    move/from16 v17, v3
-
-    move-wide v13, v9
-
-    move-wide v15, v13
-
-    :goto_1
-    if-nez v3, :cond_f
-
-    sget-boolean v18, Lab/a;->e:Z
-
-    if-eqz v18, :cond_1
-
-    const-string v9, "writeAudioSamples: take: E"
-
-    new-array v10, v2, [Ljava/lang/Object;
-
-    invoke-static {v4, v9, v10}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_1
-    :try_start_1
-    invoke-virtual/range {p0 .. p0}, Lab/a;->c()LXa/j;
-
-    move-result-object v9
-    :try_end_1
-    .catch Ljava/lang/InterruptedException; {:try_start_1 .. :try_end_1} :catch_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    const/4 v10, 0x1
-
-    if-eqz v9, :cond_2
-
-    iget v2, v9, LXa/j;->e:I
-
-    sub-int/2addr v2, v10
-
-    iput v2, v9, LXa/j;->e:I
-
-    if-gtz v2, :cond_2
-
-    iget-object v2, v9, LXa/j;->f:LV2/c;
-
-    if-eqz v2, :cond_2
-
-    invoke-virtual {v2, v9}, LV2/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    :cond_2
-    if-eqz v18, :cond_3
-
-    const-string v2, "writeAudioSamples: take: X"
-
-    move/from16 v21, v3
-
-    const/4 v10, 0x0
-
-    new-array v3, v10, [Ljava/lang/Object;
-
-    invoke-static {v4, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    goto :goto_2
-
-    :cond_3
-    move/from16 v21, v3
-
-    :goto_2
-    invoke-virtual {v1, v9}, Lab/c;->a(LXa/j;)Z
+    invoke-static {v2, v4, v0, v4, v5}, Landroid/opengl/EGL14;->eglInitialize(Landroid/opengl/EGLDisplay;[II[II)Z
 
     move-result v2
 
     if-eqz v2, :cond_4
 
-    move-wide/from16 v22, v7
+    and-int/lit8 v1, p2, 0x2
 
-    const-wide/16 v19, 0x0
+    const/16 v2, 0x3038
 
-    goto/16 :goto_9
+    const/16 v4, 0x3098
+
+    if-eqz v1, :cond_1
+
+    const/4 v1, 0x3
+
+    invoke-virtual {p0, p2, v1}, Lab/a;->b(II)Landroid/opengl/EGLConfig;
+
+    move-result-object v6
+
+    if-eqz v6, :cond_1
+
+    filled-new-array {v4, v1, v2}, [I
+
+    move-result-object v1
+
+    iget-object v7, p0, Lab/a;->a:Landroid/opengl/EGLDisplay;
+
+    invoke-static {v7, v6, p1, v1, v0}, Landroid/opengl/EGL14;->eglCreateContext(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLConfig;Landroid/opengl/EGLContext;[II)Landroid/opengl/EGLContext;
+
+    move-result-object v1
+
+    invoke-static {}, Landroid/opengl/EGL14;->eglGetError()I
+
+    move-result v7
+
+    const/16 v8, 0x3000
+
+    if-ne v7, v8, :cond_1
+
+    iput-object v6, p0, Lab/a;->c:Landroid/opengl/EGLConfig;
+
+    iput-object v1, p0, Lab/a;->b:Landroid/opengl/EGLContext;
+
+    :cond_1
+    iget-object v1, p0, Lab/a;->b:Landroid/opengl/EGLContext;
+
+    sget-object v6, Landroid/opengl/EGL14;->EGL_NO_CONTEXT:Landroid/opengl/EGLContext;
+
+    if-ne v1, v6, :cond_3
+
+    invoke-virtual {p0, p2, v3}, Lab/a;->b(II)Landroid/opengl/EGLConfig;
+
+    move-result-object p2
+
+    if-eqz p2, :cond_2
+
+    filled-new-array {v4, v3, v2}, [I
+
+    move-result-object v1
+
+    iget-object v2, p0, Lab/a;->a:Landroid/opengl/EGLDisplay;
+
+    invoke-static {v2, p2, p1, v1, v0}, Landroid/opengl/EGL14;->eglCreateContext(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLConfig;Landroid/opengl/EGLContext;[II)Landroid/opengl/EGLContext;
+
+    move-result-object p1
+
+    const-string v1, "eglCreateContext"
+
+    invoke-static {v1}, Lab/a;->a(Ljava/lang/String;)V
+
+    iput-object p2, p0, Lab/a;->c:Landroid/opengl/EGLConfig;
+
+    iput-object p1, p0, Lab/a;->b:Landroid/opengl/EGLContext;
+
+    goto :goto_0
+
+    :cond_2
+    new-instance p0, Ljava/lang/RuntimeException;
+
+    const-string p1, "Unable to find a suitable EGLConfig"
+
+    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_3
+    :goto_0
+    new-array p1, v5, [I
+
+    iget-object p2, p0, Lab/a;->a:Landroid/opengl/EGLDisplay;
+
+    iget-object p0, p0, Lab/a;->b:Landroid/opengl/EGLContext;
+
+    invoke-static {p2, p0, v4, p1, v0}, Landroid/opengl/EGL14;->eglQueryContext(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLContext;I[II)Z
+
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string p2, "EGLContext created, client version "
+
+    invoke-direct {p0, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    aget p1, p1, v0
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array p1, v0, [Ljava/lang/Object;
+
+    const-string p2, "EglCore"
+
+    invoke-static {p2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
 
     :cond_4
-    iget-object v2, v9, LXa/j;->a:Ljava/nio/ByteBuffer;
+    iput-object v1, p0, Lab/a;->a:Landroid/opengl/EGLDisplay;
 
-    iget-object v3, v9, LXa/j;->b:Landroid/media/MediaCodec$BufferInfo;
+    new-instance p0, Ljava/lang/RuntimeException;
 
-    iget-wide v9, v3, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
+    const-string p1, "unable to initialize EGL14"
 
-    cmp-long v21, v9, v7
+    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
-    move-wide/from16 v22, v7
-
-    if-ltz v21, :cond_b
-
-    sub-long v24, v9, v13
-
-    cmp-long v8, v11, v24
-
-    if-gez v8, :cond_b
-
-    if-nez v17, :cond_6
-
-    iget-wide v13, v0, LXa/k;->e:J
-
-    sub-long v13, v9, v13
-
-    iput-wide v13, v0, LXa/k;->i:J
-
-    if-eqz v18, :cond_5
-
-    const-string v8, "writeAudioSamples: first audio sample timestamp: "
-
-    invoke-static {v9, v10, v8}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
-
-    move-result-object v8
-
-    const/4 v13, 0x0
-
-    new-array v14, v13, [Ljava/lang/Object;
-
-    invoke-static {v4, v8, v14}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    throw p0
 
     :cond_5
-    move-wide v13, v9
+    new-instance p0, Ljava/lang/RuntimeException;
 
-    const/16 v17, 0x1
+    const-string p1, "unable to get EGL14 display"
+
+    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+
+    throw p0
 
     :cond_6
-    iget-wide v8, v3, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
+    new-instance p0, Ljava/lang/RuntimeException;
 
-    cmp-long v10, v8, v5
+    const-string p1, "EGL already set up"
 
-    if-gez v10, :cond_9
+    invoke-direct {p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
-    move-wide/from16 v24, v8
+    throw p0
+.end method
 
-    iget-wide v7, v0, LXa/k;->s:J
+.method public static a(Ljava/lang/String;)V
+    .locals 3
 
-    const-wide/16 v19, 0x0
+    invoke-static {}, Landroid/opengl/EGL14;->eglGetError()I
 
-    cmp-long v9, v7, v19
+    move-result v0
 
-    if-lez v9, :cond_7
+    const/16 v1, 0x3000
 
-    sub-long v26, v24, v13
+    if-ne v0, v1, :cond_0
 
-    cmp-long v7, v26, v7
+    return-void
 
-    if-lez v7, :cond_7
+    :cond_0
+    new-instance v1, Ljava/lang/RuntimeException;
 
-    const/4 v7, 0x0
+    const-string v2, ": EGL error: 0x"
 
-    goto :goto_4
+    invoke-static {p0, v2}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    :cond_7
-    sub-long v8, v24, v13
+    move-result-object p0
 
-    iput-wide v8, v3, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
+    invoke-static {v0, p0}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
-    iget-object v7, v1, Lab/a;->a:Landroid/media/MediaMuxer;
+    move-result-object p0
 
-    iget v8, v1, Lab/a;->c:I
+    invoke-direct {v1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v7, v8, v2, v3}, Landroid/media/MediaMuxer;->writeSampleData(ILjava/nio/ByteBuffer;Landroid/media/MediaCodec$BufferInfo;)V
+    throw v1
+.end method
 
-    iget-wide v7, v3, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
 
-    if-eqz v18, :cond_8
+# virtual methods
+.method public b(II)Landroid/opengl/EGLConfig;
+    .locals 12
 
-    new-instance v9, Ljava/lang/StringBuilder;
+    const/4 v0, 0x4
 
-    const-string v11, "writeAudioSamples: audio sample timestamp: "
+    const/4 v1, 0x3
 
-    invoke-direct {v9, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-lt p2, v1, :cond_0
 
-    iget-wide v11, v3, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
+    const/16 v2, 0x44
 
-    add-long/2addr v11, v13
+    goto :goto_0
 
-    invoke-virtual {v9, v11, v12}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    :cond_0
+    move v2, v0
 
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :goto_0
+    const/16 v3, 0xd
 
-    move-result-object v9
+    new-array v5, v3, [I
 
-    const/4 v11, 0x0
-
-    new-array v12, v11, [Ljava/lang/Object;
-
-    invoke-static {v4, v9, v12}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    goto :goto_3
-
-    :cond_8
-    const/4 v11, 0x0
-
-    :goto_3
-    move-wide v11, v7
-
-    move-wide/from16 v15, v24
-
-    const/4 v7, 0x4
-
-    goto :goto_5
-
-    :cond_9
-    const/4 v7, 0x0
-
-    const-wide/16 v19, 0x0
-
-    :goto_4
-    if-eqz v18, :cond_a
-
-    const-string v8, "writeAudioSamples: stop writing as reaching the ending timestamp"
-
-    new-array v9, v7, [Ljava/lang/Object;
-
-    invoke-static {v4, v8, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_a
-    const/4 v7, 0x4
-
-    iput v7, v3, Landroid/media/MediaCodec$BufferInfo;->flags:I
-
-    goto :goto_5
-
-    :cond_b
-    const/4 v7, 0x4
-
-    const-wide/16 v19, 0x0
-
-    :goto_5
-    invoke-virtual {v2}, Ljava/nio/Buffer;->limit()I
-
-    move-result v2
-
-    if-eqz v2, :cond_d
-
-    iget v2, v3, Landroid/media/MediaCodec$BufferInfo;->flags:I
-
-    and-int/2addr v2, v7
-
-    if-eqz v2, :cond_c
-
-    goto :goto_6
-
-    :cond_c
     const/4 v3, 0x0
 
-    goto :goto_7
+    const/16 v4, 0x3024
 
-    :cond_d
-    :goto_6
-    const/4 v3, 0x1
+    aput v4, v5, v3
 
-    :goto_7
-    move-wide/from16 v9, v19
+    const/4 v4, 0x1
 
-    :goto_8
-    move-wide/from16 v7, v22
+    const/16 v6, 0x8
+
+    aput v6, v5, v4
+
+    const/4 v7, 0x2
+
+    const/16 v8, 0x3023
+
+    aput v8, v5, v7
+
+    aput v6, v5, v1
+
+    const/16 v1, 0x3022
+
+    aput v1, v5, v0
+
+    const/4 v0, 0x5
+
+    aput v6, v5, v0
+
+    const/4 v0, 0x6
+
+    const/16 v1, 0x3021
+
+    aput v1, v5, v0
+
+    const/4 v0, 0x7
+
+    aput v6, v5, v0
+
+    const/16 v0, 0x3040
+
+    aput v0, v5, v6
+
+    const/16 v0, 0x9
+
+    aput v2, v5, v0
+
+    const/16 v0, 0xa
+
+    const/16 v1, 0x3038
+
+    aput v1, v5, v0
+
+    const/16 v2, 0xb
+
+    aput v3, v5, v2
+
+    const/16 v6, 0xc
+
+    aput v1, v5, v6
+
+    and-int/2addr p1, v4
+
+    if-eqz p1, :cond_1
+
+    const/16 p1, 0x3142
+
+    aput p1, v5, v0
+
+    aput v4, v5, v2
+
+    :cond_1
+    const/4 v9, 0x1
+
+    new-array v7, v9, [Landroid/opengl/EGLConfig;
+
+    new-array v10, v4, [I
+
+    iget-object v4, p0, Lab/a;->a:Landroid/opengl/EGLDisplay;
+
+    const/4 v11, 0x0
+
+    const/4 v6, 0x0
+
+    const/4 v8, 0x0
+
+    invoke-static/range {v4 .. v11}, Landroid/opengl/EGL14;->eglChooseConfig(Landroid/opengl/EGLDisplay;[II[Landroid/opengl/EGLConfig;II[II)Z
+
+    move-result p0
+
+    if-nez p0, :cond_2
+
+    const-string p0, "unable to find RGB8888 / "
+
+    const-string p1, " EGLConfig"
+
+    invoke-static {p2, p0, p1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array p1, v3, [Ljava/lang/Object;
+
+    const-string p2, "EglCore"
+
+    invoke-static {p2, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_2
+    aget-object p0, v7, v3
+
+    return-object p0
+.end method
+
+.method public final c()V
+    .locals 2
+
+    iget-object v0, p0, Lab/a;->a:Landroid/opengl/EGLDisplay;
+
+    sget-object v1, Landroid/opengl/EGL14;->EGL_NO_DISPLAY:Landroid/opengl/EGLDisplay;
+
+    if-eq v0, v1, :cond_0
+
+    invoke-static {v0}, Lcom/xiaomi/gl/MIGL;->eglMakeNoCurrent(Landroid/opengl/EGLDisplay;)Z
+
+    iget-object v0, p0, Lab/a;->a:Landroid/opengl/EGLDisplay;
+
+    iget-object v1, p0, Lab/a;->b:Landroid/opengl/EGLContext;
+
+    invoke-static {v0, v1}, Landroid/opengl/EGL14;->eglDestroyContext(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLContext;)Z
+
+    invoke-static {}, Landroid/opengl/EGL14;->eglReleaseThread()Z
+
+    iget-object v0, p0, Lab/a;->a:Landroid/opengl/EGLDisplay;
+
+    invoke-static {v0}, Landroid/opengl/EGL14;->eglTerminate(Landroid/opengl/EGLDisplay;)Z
+
+    :cond_0
+    sget-object v0, Landroid/opengl/EGL14;->EGL_NO_DISPLAY:Landroid/opengl/EGLDisplay;
+
+    iput-object v0, p0, Lab/a;->a:Landroid/opengl/EGLDisplay;
+
+    sget-object v0, Landroid/opengl/EGL14;->EGL_NO_CONTEXT:Landroid/opengl/EGLContext;
+
+    iput-object v0, p0, Lab/a;->b:Landroid/opengl/EGLContext;
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lab/a;->c:Landroid/opengl/EGLConfig;
+
+    return-void
+.end method
+
+.method public final finalize()V
+    .locals 3
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Throwable;
+        }
+    .end annotation
+
+    :try_start_0
+    iget-object v0, p0, Lab/a;->a:Landroid/opengl/EGLDisplay;
+
+    sget-object v1, Landroid/opengl/EGL14;->EGL_NO_DISPLAY:Landroid/opengl/EGLDisplay;
+
+    if-eq v0, v1, :cond_0
+
+    const-string v0, "EglCore"
+
+    const-string v1, "WARNING: EglCore was not explicitly released -- state may be leaked"
 
     const/4 v2, 0x0
 
-    goto/16 :goto_1
+    new-array v2, v2, [Ljava/lang/Object;
+
+    invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {p0}, Lab/a;->c()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
 
     :catchall_0
     move-exception v0
 
-    move-object v1, v0
+    goto :goto_1
 
-    throw v1
+    :cond_0
+    :goto_0
+    invoke-super {p0}, Ljava/lang/Object;->finalize()V
 
-    :catch_1
-    move/from16 v21, v3
+    return-void
 
-    move-wide/from16 v22, v7
+    :goto_1
+    invoke-super {p0}, Ljava/lang/Object;->finalize()V
 
-    const-wide/16 v19, 0x0
-
-    if-eqz v18, :cond_e
-
-    const/4 v2, 0x0
-
-    new-array v3, v2, [Ljava/lang/Object;
-
-    const-string v2, "writeAudioSamples: take: meet interrupted exception"
-
-    invoke-static {v4, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_e
-    :goto_9
-    move-wide/from16 v9, v19
-
-    move/from16 v3, v21
-
-    goto :goto_8
-
-    :cond_f
-    const-string v1, "writeAudioSamples: X: duration: "
-
-    const-string v2, ",firstFramePTS = "
-
-    invoke-static {v11, v12, v1, v2}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    invoke-virtual {v1, v13, v14}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v2, ",lastFramePTS = "
-
-    move-wide v9, v15
-
-    invoke-static {v9, v10, v2, v1}, LA/c0;->b(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
-
-    move-result-object v1
-
-    const/4 v2, 0x0
-
-    new-array v3, v2, [Ljava/lang/Object;
-
-    invoke-static {v4, v1, v3}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v3, "writeAudioSamples: X: offset: "
-
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-wide v5, v0, LXa/k;->i:J
-
-    invoke-virtual {v1, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    new-array v2, v2, [Ljava/lang/Object;
-
-    invoke-static {v4, v1, v2}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual {v0}, LXa/k;->a()V
-
-    return-wide v11
-.end method
-
-.method public c()LXa/j;
-    .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/InterruptedException;
-        }
-    .end annotation
-
-    iget-object p0, p0, Lab/a;->b:LXa/k;
-
-    iget-object p0, p0, LXa/k;->r:Ljava/util/concurrent/LinkedBlockingQueue;
-
-    invoke-virtual {p0}, Ljava/util/concurrent/LinkedBlockingQueue;->take()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, LXa/j;
-
-    return-object p0
+    throw v0
 .end method

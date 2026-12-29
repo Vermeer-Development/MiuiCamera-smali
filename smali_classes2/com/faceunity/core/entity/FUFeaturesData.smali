@@ -161,81 +161,69 @@
 .end method
 
 .method public synthetic constructor <init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 9
+    .locals 8
 
     and-int/lit8 v0, p8, 0x4
 
     if-eqz v0, :cond_0
 
     .line 2
-    new-instance v0, Ljava/util/LinkedHashMap;
+    new-instance p4, Ljava/util/LinkedHashMap;
 
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
-
-    move-object v5, v0
-
-    goto :goto_0
+    invoke-direct {p4}, Ljava/util/LinkedHashMap;-><init>()V
 
     :cond_0
-    move-object v5, p4
+    move-object v4, p4
 
-    :goto_0
-    and-int/lit8 v0, p8, 0x8
+    and-int/lit8 p4, p8, 0x8
 
-    if-eqz v0, :cond_1
+    if-eqz p4, :cond_1
 
     .line 3
-    new-instance v0, Ljava/util/LinkedHashMap;
+    new-instance p5, Ljava/util/LinkedHashMap;
 
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
+    invoke-direct {p5}, Ljava/util/LinkedHashMap;-><init>()V
 
-    move-object v6, v0
+    :cond_1
+    move-object v5, p5
+
+    and-int/lit8 p4, p8, 0x10
+
+    if-eqz p4, :cond_2
+
+    .line 4
+    new-instance p6, Ljava/util/ArrayList;
+
+    invoke-direct {p6}, Ljava/util/ArrayList;-><init>()V
+
+    :cond_2
+    move-object v6, p6
+
+    and-int/lit8 p4, p8, 0x20
+
+    if-eqz p4, :cond_3
+
+    const/4 p4, 0x1
+
+    move v7, p4
+
+    :goto_0
+    move-object v0, p0
+
+    move-wide v1, p1
+
+    move-object v3, p3
 
     goto :goto_1
 
-    :cond_1
-    move-object v6, p5
-
-    :goto_1
-    and-int/lit8 v0, p8, 0x10
-
-    if-eqz v0, :cond_2
-
-    .line 4
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    move-object v7, v0
-
-    goto :goto_2
-
-    :cond_2
-    move-object v7, p6
-
-    :goto_2
-    and-int/lit8 v0, p8, 0x20
-
-    if-eqz v0, :cond_3
-
-    const/4 v0, 0x1
-
-    move v8, v0
-
-    goto :goto_3
-
     :cond_3
-    move/from16 v8, p7
+    move v7, p7
 
-    :goto_3
-    move-object v1, p0
-
-    move-wide v2, p1
-
-    move-object v4, p3
+    goto :goto_0
 
     .line 5
-    invoke-direct/range {v1 .. v8}, Lcom/faceunity/core/entity/FUFeaturesData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;Z)V
+    :goto_1
+    invoke-direct/range {v0 .. v7}, Lcom/faceunity/core/entity/FUFeaturesData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;Z)V
 
     return-void
 .end method
@@ -243,97 +231,67 @@
 .method public static synthetic copy$default(Lcom/faceunity/core/entity/FUFeaturesData;JLcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;ZILjava/lang/Object;)Lcom/faceunity/core/entity/FUFeaturesData;
     .locals 8
 
-    move-object v0, p0
+    and-int/lit8 v0, p8, 0x1
 
-    and-int/lit8 v1, p8, 0x1
+    if-eqz v0, :cond_0
 
-    if-eqz v1, :cond_0
-
-    iget-wide v1, v0, Lcom/faceunity/core/entity/FUFeaturesData;->id:J
-
-    goto :goto_0
+    iget-wide p1, p0, Lcom/faceunity/core/entity/FUFeaturesData;->id:J
 
     :cond_0
     move-wide v1, p1
 
-    :goto_0
-    and-int/lit8 v3, p8, 0x2
+    and-int/lit8 p1, p8, 0x2
 
-    if-eqz v3, :cond_1
+    if-eqz p1, :cond_1
 
-    iget-object v3, v0, Lcom/faceunity/core/entity/FUFeaturesData;->bundle:Lcom/faceunity/core/entity/FUBundleData;
-
-    goto :goto_1
+    iget-object p3, p0, Lcom/faceunity/core/entity/FUFeaturesData;->bundle:Lcom/faceunity/core/entity/FUBundleData;
 
     :cond_1
     move-object v3, p3
 
-    :goto_1
-    and-int/lit8 v4, p8, 0x4
+    and-int/lit8 p1, p8, 0x4
 
-    if-eqz v4, :cond_2
+    if-eqz p1, :cond_2
 
-    iget-object v4, v0, Lcom/faceunity/core/entity/FUFeaturesData;->params:Ljava/util/LinkedHashMap;
-
-    goto :goto_2
+    iget-object p4, p0, Lcom/faceunity/core/entity/FUFeaturesData;->params:Ljava/util/LinkedHashMap;
 
     :cond_2
     move-object v4, p4
 
-    :goto_2
-    and-int/lit8 v5, p8, 0x8
+    and-int/lit8 p1, p8, 0x8
 
-    if-eqz v5, :cond_3
+    if-eqz p1, :cond_3
 
-    iget-object v5, v0, Lcom/faceunity/core/entity/FUFeaturesData;->texPaths:Ljava/util/LinkedHashMap;
-
-    goto :goto_3
+    iget-object p5, p0, Lcom/faceunity/core/entity/FUFeaturesData;->texPaths:Ljava/util/LinkedHashMap;
 
     :cond_3
     move-object v5, p5
 
-    :goto_3
-    and-int/lit8 v6, p8, 0x10
+    and-int/lit8 p1, p8, 0x10
 
-    if-eqz v6, :cond_4
+    if-eqz p1, :cond_4
 
-    iget-object v6, v0, Lcom/faceunity/core/entity/FUFeaturesData;->childBundles:Ljava/util/ArrayList;
-
-    goto :goto_4
+    iget-object p6, p0, Lcom/faceunity/core/entity/FUFeaturesData;->childBundles:Ljava/util/ArrayList;
 
     :cond_4
     move-object v6, p6
 
-    :goto_4
-    and-int/lit8 v7, p8, 0x20
+    and-int/lit8 p1, p8, 0x20
 
-    if-eqz v7, :cond_5
+    if-eqz p1, :cond_5
 
-    iget-boolean v7, v0, Lcom/faceunity/core/entity/FUFeaturesData;->enable:Z
-
-    goto :goto_5
+    iget-boolean p7, p0, Lcom/faceunity/core/entity/FUFeaturesData;->enable:Z
 
     :cond_5
+    move-object v0, p0
+
     move v7, p7
 
-    :goto_5
-    move-wide p1, v1
+    invoke-virtual/range {v0 .. v7}, Lcom/faceunity/core/entity/FUFeaturesData;->copy(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;Z)Lcom/faceunity/core/entity/FUFeaturesData;
 
-    move-object p3, v3
+    move-result-object p0
 
-    move-object p4, v4
-
-    move-object p5, v5
-
-    move-object p6, v6
-
-    move p7, v7
-
-    invoke-virtual/range {p0 .. p7}, Lcom/faceunity/core/entity/FUFeaturesData;->copy(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;Z)Lcom/faceunity/core/entity/FUFeaturesData;
-
-    move-result-object v0
-
-    return-object v0
+    return-object p0
 .end method
 
 
@@ -449,9 +407,7 @@
 
     invoke-static {p6, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, Lcom/faceunity/core/entity/FUFeaturesData;
-
-    move-object v0, p0
+    new-instance v0, Lcom/faceunity/core/entity/FUFeaturesData;
 
     move-wide v1, p1
 
@@ -467,7 +423,7 @@
 
     invoke-direct/range {v0 .. v7}, Lcom/faceunity/core/entity/FUFeaturesData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;Z)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
@@ -768,7 +724,7 @@
 
     const-string v1, ")"
 
-    invoke-static {v0, p0, v1}, LA/H2;->e(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LM4/w;->i(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

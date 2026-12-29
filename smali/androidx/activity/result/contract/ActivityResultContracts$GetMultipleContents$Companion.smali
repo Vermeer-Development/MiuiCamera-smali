@@ -101,7 +101,7 @@
 
     if-eqz v0, :cond_1
 
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
     return-object p0
 

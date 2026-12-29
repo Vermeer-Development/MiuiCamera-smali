@@ -166,7 +166,7 @@
     goto :goto_0
 
     :sswitch_1
-    const-string v1, "overshoot"
+    const-string/jumbo v1, "overshoot"
 
     invoke-virtual {p0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -260,13 +260,7 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {p0, v0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-static {v0, v1, p0}, LC/S1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/io/PrintStream;)V
 
     sget-object p0, Landroidx/constraintlayout/core/motion/utils/Easing;->sDefault:Landroidx/constraintlayout/core/motion/utils/Easing;
 

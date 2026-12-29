@@ -3,8 +3,8 @@
 .source "SourceFile"
 
 # interfaces
-.implements Li2/l;
-.implements Lcom/android/camera/ui/c$e;
+.implements Lk2/p;
+.implements Lcom/android/camera/ui/b$e;
 
 
 # instance fields
@@ -12,9 +12,9 @@
 
 .field public b:Landroid/widget/LinearLayout;
 
-.field public c:Lz2/b;
+.field public c:LB2/b;
 
-.field public d:Lf0/d0;
+.field public d:Lh0/i0;
 
 .field public e:I
 
@@ -57,7 +57,7 @@
 .end method
 
 .method public final initView(Landroid/view/View;)V
-    .locals 13
+    .locals 12
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -65,19 +65,19 @@
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/d0;
+    const-class v1, Lh0/i0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/d0;
+    check-cast v0, Lh0/i0;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->d:Lf0/d0;
+    iput-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->d:Lh0/i0;
 
     const v0, 0x7f0b07ea
 
@@ -103,7 +103,7 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->a:Lcom/android/camera/ui/ZoomViewMM;
 
-    const v0, 0x7f140fe9
+    const v0, 0x7f141170
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -115,7 +115,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->a:Lcom/android/camera/ui/ZoomViewMM;
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v3
 
@@ -123,7 +123,7 @@
 
     invoke-virtual {p1, v0, v3, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;II)V
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->i0()Ljava/lang/String;
+    invoke-static {}, Lcom/android/camera/data/data/z;->i0()Ljava/lang/String;
 
     move-result-object p1
 
@@ -187,7 +187,7 @@
 
     iput v0, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->i:I
 
-    new-instance v0, Lz2/b;
+    new-instance v0, LB2/b;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -199,13 +199,13 @@
 
     move-result-object v4
 
-    invoke-direct {v0, v3, v4, p0}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;-><init>(Landroid/content/Context;Ljava/lang/String;Li2/l;)V
+    invoke-direct {v0, v3, v4, p0}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;-><init>(Landroid/content/Context;Ljava/lang/String;Lk2/p;)V
 
-    iput-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->c:Lz2/b;
+    iput-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->c:LB2/b;
 
-    iget-object v3, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->d:Lf0/d0;
+    iget-object v3, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->d:Lh0/i0;
 
-    iget-object v3, v3, Lf0/d0;->c:[I
+    iget-object v3, v3, Lh0/i0;->c:[I
 
     const/4 v4, 0x1
 
@@ -223,7 +223,7 @@
     move v5, v2
 
     :goto_0
-    new-instance v12, Lcom/android/camera/ui/c$a$b;
+    new-instance v6, Lcom/android/camera/ui/b$a$b;
 
     iget v7, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->e:I
 
@@ -235,31 +235,29 @@
 
     iget v11, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->g:I
 
-    move-object v6, v12
+    invoke-direct/range {v6 .. v11}, Lcom/android/camera/ui/b$a$b;-><init>(IIIII)V
 
-    invoke-direct/range {v6 .. v11}, Lcom/android/camera/ui/c$a$b;-><init>(IIIII)V
+    new-instance v7, Lu5/d;
 
-    new-instance v6, Ls5/d;
+    invoke-direct {v7}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v6}, Ljava/lang/Object;-><init>()V
+    iput-object v1, v7, Lu5/d;->a:Ljava/lang/String;
 
-    iput-object v1, v6, Ls5/d;->a:Ljava/lang/String;
+    iput v2, v7, Lu5/d;->b:I
 
-    iput v2, v6, Ls5/d;->b:I
+    iput-object v1, v7, Lu5/d;->c:Ljava/lang/String;
 
-    iput-object v1, v6, Ls5/d;->c:Ljava/lang/String;
+    iput v5, v7, Lu5/d;->d:I
 
-    iput v5, v6, Ls5/d;->d:I
-
-    iput-object v12, v6, Ls5/d;->f:Lcom/android/camera/ui/c$a$b;
+    iput-object v6, v7, Lu5/d;->f:Lcom/android/camera/ui/b$a$b;
 
     const/4 v5, 0x6
 
-    iput v5, v6, Ls5/d;->e:I
+    iput v5, v7, Lu5/d;->e:I
 
     new-array v5, v3, [Ljava/lang/String;
 
-    move v7, v2
+    move v6, v2
 
     :goto_1
     if-ge v2, v3, :cond_1
@@ -268,11 +266,11 @@
 
     move-result-object v8
 
-    aput-object v8, v5, v7
+    aput-object v8, v5, v6
 
     add-int/lit8 v2, v2, 0x1
 
-    add-int/2addr v7, v4
+    add-int/2addr v6, v4
 
     goto :goto_1
 
@@ -281,23 +279,23 @@
 
     move-result-object v2
 
-    invoke-virtual {v0, v6, v2, v1}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->initDataList(Ls5/d;Ljava/util/List;Ljava/lang/String;)V
+    invoke-virtual {v0, v7, v2, v1}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->initDataList(Lu5/d;Ljava/util/List;Ljava/lang/String;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->a:Lcom/android/camera/ui/ZoomViewMM;
 
-    invoke-virtual {v0, p0}, Lcom/android/camera/ui/c;->setListener(Lcom/android/camera/ui/c$e;)V
+    invoke-virtual {v0, p0}, Lcom/android/camera/ui/b;->setListener(Lcom/android/camera/ui/b$e;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->a:Lcom/android/camera/ui/ZoomViewMM;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->c:Lz2/b;
+    iget-object v1, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->c:LB2/b;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
     move-result v2
 
-    invoke-virtual {v0, v1, v2}, Lcom/android/camera/ui/ZoomViewMM;->i(Lcom/android/camera/ui/c$a;I)V
+    invoke-virtual {v0, v1, v2}, Lcom/android/camera/ui/ZoomViewMM;->i(Lcom/android/camera/ui/b$a;I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->c:Lz2/b;
+    iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->c:LB2/b;
 
     invoke-virtual {v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->mapValueToPosition(Ljava/lang/String;)F
 
@@ -311,9 +309,9 @@
 
     invoke-virtual {v0, p1}, Lcom/android/camera/ui/ZoomViewMM;->j(F)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->d:Lf0/d0;
+    iget-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->d:Lh0/i0;
 
-    iget p1, p1, Lf0/d0;->h:I
+    iget p1, p1, Lh0/i0;->h:I
 
     iget-object p0, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->a:Lcom/android/camera/ui/ZoomViewMM;
 
@@ -327,7 +325,7 @@
 .method public final onManuallyDataChanged(Ljava/lang/String;I)V
     .locals 3
 
-    iget-object p2, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->c:Lz2/b;
+    iget-object p2, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->c:LB2/b;
 
     invoke-virtual {p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->mapValueToPosition(Ljava/lang/String;)F
 
@@ -367,11 +365,11 @@
 
     invoke-virtual {p1, v0}, Lcom/android/camera/ui/ZoomViewMM;->j(F)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->d:Lf0/d0;
+    iget-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->d:Lh0/i0;
 
-    iput p2, p1, Lf0/d0;->h:I
+    iput p2, p1, Lh0/i0;->h:I
 
-    iget-object p1, p1, Lf0/d0;->i:[I
+    iget-object p1, p1, Lh0/i0;->i:[I
 
     array-length v0, p1
 
@@ -392,31 +390,29 @@
     :goto_0
     aget p1, p1, p2
 
-    sget-object p2, LS3/g$a;->a:LS3/g;
+    sget-object p2, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LX3/f;
+    const-class v0, LZ3/f;
 
-    invoke-virtual {p2, v0}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p2, v0}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance v0, Lcom/android/camera/fragment/top/x;
+    new-instance v0, LB2/c;
 
-    const/4 v1, 0x3
-
-    invoke-direct {v0, p0, p1, v1}, Lcom/android/camera/fragment/top/x;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v0, p0, p1}, LB2/c;-><init>(Lcom/android/camera/fragment/softlight/FragmentColorTemp;I)V
 
     invoke-virtual {p2, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/fragment/top/e;
+    new-instance p1, LA3/b;
 
-    const/16 p2, 0x1c
+    const/4 p2, 0x1
 
-    invoke-direct {p1, p2}, Lcom/android/camera/fragment/top/e;-><init>(I)V
+    invoke-direct {p1, p2}, LA3/b;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -426,11 +422,11 @@
 .method public final onTouchUpState(I)V
     .locals 4
 
-    iget-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->d:Lf0/d0;
+    iget-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentColorTemp;->d:Lh0/i0;
 
-    iget p1, p1, Lf0/d0;->h:I
+    iget p1, p1, Lh0/i0;->h:I
 
-    sget-object v0, Lc5/a;->a:Ljava/lang/String;
+    sget-object v0, Le5/a;->a:Ljava/lang/String;
 
     const-wide/16 v0, 0x0
 
@@ -444,7 +440,7 @@
 
     int-to-double v0, p1
 
-    sget-object p1, Lc5/a;->d:[Ljava/lang/String;
+    sget-object p1, Le5/a;->d:[Ljava/lang/String;
 
     array-length v2, p1
 
@@ -480,7 +476,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0, p1}, LG4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {p0, v0, p1}, LI4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -490,15 +486,15 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BaseViewPagerFragment;->onViewCreatedAndJumpOut()V
 
-    invoke-static {}, LV3/H0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/H0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/fragment/top/f;
+    new-instance v0, LA2/d;
 
-    const/16 v1, 0x1b
+    const/4 v1, 0x1
 
-    invoke-direct {v0, v1}, Lcom/android/camera/fragment/top/f;-><init>(I)V
+    invoke-direct {v0, v1}, LA2/d;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -514,7 +510,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, LA/u3;->a()LA/u3;
+    invoke-static {}, LC/T2;->a()LC/T2;
 
     move-result-object p0
 
@@ -522,13 +518,13 @@
 
     const/high16 p2, 0x3f000000    # 0.5f
 
-    invoke-virtual {p0, p2, p1}, LA/u3;->i(FI)V
+    invoke-virtual {p0, p2, p1}, LC/T2;->i(FI)V
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Loc/c;->b()V
+    invoke-virtual {p0}, Lqc/c;->b()V
 
     :cond_0
     return-void

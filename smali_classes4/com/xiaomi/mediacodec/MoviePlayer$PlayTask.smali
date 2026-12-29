@@ -158,7 +158,6 @@
 
     if-nez v0, :cond_0
 
-    :goto_0
     iget-object v0, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mLocalHandler:Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask$LocalHandler;
 
     iget-object p0, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mFeedback:Lcom/xiaomi/mediacodec/MoviePlayer$PlayerFeedback;
@@ -169,7 +168,7 @@
 
     invoke-virtual {v0, p0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mLocalHandler:Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask$LocalHandler;
@@ -182,7 +181,7 @@
 
     invoke-virtual {v0, p0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p0
@@ -197,7 +196,7 @@
     :catchall_1
     move-exception v0
 
-    goto :goto_2
+    goto :goto_1
 
     :catch_0
     move-exception v3
@@ -236,11 +235,32 @@
 
     iget-boolean v0, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mError:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mLocalHandler:Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask$LocalHandler;
+
+    iget-object p0, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mFeedback:Lcom/xiaomi/mediacodec/MoviePlayer$PlayerFeedback;
+
+    invoke-virtual {v0, v1, p0}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
     goto :goto_0
 
-    :goto_1
+    :cond_1
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mLocalHandler:Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask$LocalHandler;
+
+    iget-object p0, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mFeedback:Lcom/xiaomi/mediacodec/MoviePlayer$PlayerFeedback;
+
+    invoke-virtual {v0, v2, p0}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
+
+    :goto_0
     return-void
 
     :catchall_2
@@ -253,7 +273,7 @@
 
     throw p0
 
-    :goto_2
+    :goto_1
     iget-object v3, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mStopLock:Ljava/lang/Object;
 
     monitor-enter v3
@@ -271,7 +291,7 @@
 
     iget-boolean v3, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mError:Z
 
-    if-nez v3, :cond_1
+    if-nez v3, :cond_2
 
     iget-object v2, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mLocalHandler:Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask$LocalHandler;
 
@@ -283,9 +303,9 @@
 
     invoke-virtual {v2, p0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
-    goto :goto_3
+    goto :goto_2
 
-    :cond_1
+    :cond_2
     iget-object v1, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mLocalHandler:Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask$LocalHandler;
 
     iget-object p0, p0, Lcom/xiaomi/mediacodec/MoviePlayer$PlayTask;->mFeedback:Lcom/xiaomi/mediacodec/MoviePlayer$PlayerFeedback;
@@ -296,7 +316,7 @@
 
     invoke-virtual {v1, p0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
-    :goto_3
+    :goto_2
     throw v0
 
     :catchall_3

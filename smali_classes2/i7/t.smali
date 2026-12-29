@@ -1,110 +1,26 @@
 .class public final Li7/t;
-.super Lj7/d;
+.super Li7/w;
 .source "SourceFile"
 
 
 # instance fields
-.field public final l:Ll7/u;
+.field public final a:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Li7/t;Li7/j;)V
-    .locals 1
-
-    .line 7
-    iget-object v0, p1, Lj7/d;->g:Ljava/lang/Object;
-
-    invoke-direct {p0, p1, p2, v0}, Lj7/d;-><init>(Lj7/d;Li7/j;Ljava/lang/Object;)V
-
-    .line 8
-    iget-object p1, p1, Li7/t;->l:Ll7/u;
-
-    iput-object p1, p0, Li7/t;->l:Ll7/u;
-
-    return-void
-.end method
-
-.method public constructor <init>(Li7/t;Li7/j;Ljava/lang/Object;)V
+.method public constructor <init>(Ljava/lang/Object;)V
     .locals 0
 
-    .line 1
-    invoke-direct {p0, p1, p2, p3}, Lj7/d;-><init>(Lj7/d;Li7/j;Ljava/lang/Object;)V
+    invoke-direct {p0}, Li7/b;-><init>()V
 
-    .line 2
-    iget-object p1, p1, Li7/t;->l:Ll7/u;
-
-    iput-object p1, p0, Li7/t;->l:Ll7/u;
-
-    return-void
-.end method
-
-.method public constructor <init>(Li7/t;Ljava/util/Set;Ljava/util/Set;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Li7/t;",
-            "Ljava/util/Set<",
-            "Ljava/lang/String;",
-            ">;",
-            "Ljava/util/Set<",
-            "Ljava/lang/String;",
-            ">;)V"
-        }
-    .end annotation
-
-    .line 3
-    invoke-direct {p0, p1, p2, p3}, Lj7/d;-><init>(Lj7/d;Ljava/util/Set;Ljava/util/Set;)V
-
-    .line 4
-    iget-object p1, p1, Li7/t;->l:Ll7/u;
-
-    iput-object p1, p0, Li7/t;->l:Ll7/u;
-
-    return-void
-.end method
-
-.method public constructor <init>(Li7/t;[Lh7/c;[Lh7/c;)V
-    .locals 0
-
-    .line 5
-    invoke-direct {p0, p1, p2, p3}, Lj7/d;-><init>(Lj7/d;[Lh7/c;[Lh7/c;)V
-
-    .line 6
-    iget-object p1, p1, Li7/t;->l:Ll7/u;
-
-    iput-object p1, p0, Li7/t;->l:Ll7/u;
-
-    return-void
-.end method
-
-.method public constructor <init>(Lj7/d;Ll7/u;)V
-    .locals 2
-
-    .line 9
-    iget-object v0, p1, Lj7/d;->d:[Lh7/c;
-
-    invoke-static {v0, p2}, Lj7/d;->s([Lh7/c;Ll7/u;)[Lh7/c;
-
-    move-result-object v0
-
-    iget-object v1, p1, Lj7/d;->e:[Lh7/c;
-
-    invoke-static {v1, p2}, Lj7/d;->s([Lh7/c;Ll7/u;)[Lh7/c;
-
-    move-result-object v1
-
-    invoke-direct {p0, p1, v0, v1}, Lj7/d;-><init>(Lj7/d;[Lh7/c;[Lh7/c;)V
-
-    .line 10
-    iput-object p2, p0, Li7/t;->l:Ll7/u;
+    iput-object p1, p0, Li7/t;->a:Ljava/lang/Object;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final f(Ljava/lang/Object;LJ6/f;LT6/C;)V
+.method public final b(LL6/f;LV6/C;)V
     .locals 1
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -112,183 +28,201 @@
         }
     .end annotation
 
-    invoke-virtual {p2, p1}, LJ6/f;->j(Ljava/lang/Object;)V
+    iget-object p0, p0, Li7/t;->a:Ljava/lang/Object;
 
-    iget-object v0, p0, Lj7/d;->i:Li7/j;
+    if-nez p0, :cond_0
 
-    if-eqz v0, :cond_0
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p0, p1, p2, p3, v0}, Lj7/d;->p(Ljava/lang/Object;LJ6/f;LT6/C;Z)V
+    invoke-virtual {p2, p1}, LV6/C;->o(LL6/f;)V
 
     return-void
 
     :cond_0
-    iget-object v0, p0, Lj7/d;->g:Ljava/lang/Object;
+    instance-of v0, p0, LV6/m;
 
-    if-nez v0, :cond_1
+    if-eqz v0, :cond_1
 
-    invoke-virtual {p0, p1, p2, p3}, Lj7/d;->t(Ljava/lang/Object;LJ6/f;LT6/C;)V
+    check-cast p0, LV6/m;
 
-    return-void
-
-    :cond_1
-    invoke-virtual {p0, p1, p2, p3}, Lj7/d;->u(Ljava/lang/Object;LJ6/f;LT6/C;)V
-
-    const/4 p0, 0x0
-
-    throw p0
-.end method
-
-.method public final g(Ljava/lang/Object;LJ6/f;LT6/C;Le7/h;)V
-    .locals 2
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    sget-object v0, LT6/B;->h:LT6/B;
-
-    iget-object v1, p3, LT6/C;->a:LT6/A;
-
-    invoke-virtual {v1, v0}, LT6/A;->r(LT6/B;)Z
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    if-nez v0, :cond_2
-
-    invoke-virtual {p2, p1}, LJ6/f;->j(Ljava/lang/Object;)V
-
-    iget-object v0, p0, Lj7/d;->i:Li7/j;
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p0, p1, p2, p3, p4}, Lj7/d;->o(Ljava/lang/Object;LJ6/f;LT6/C;Le7/h;)V
-
-    return-void
-
-    :cond_0
-    iget-object p4, p0, Lj7/d;->g:Ljava/lang/Object;
-
-    if-nez p4, :cond_1
-
-    invoke-virtual {p0, p1, p2, p3}, Lj7/d;->t(Ljava/lang/Object;LJ6/f;LT6/C;)V
+    invoke-interface {p0, p1, p2}, LV6/m;->b(LL6/f;LV6/C;)V
 
     return-void
 
     :cond_1
-    invoke-virtual {p0, p1, p2, p3}, Lj7/d;->u(Ljava/lang/Object;LJ6/f;LT6/C;)V
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    throw v1
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    :cond_2
-    const-string p1, "Unwrapped property requires use of type information: cannot serialize without disabling `SerializationFeature.FAIL_ON_UNWRAPPED_TYPE_IDENTIFIERS`"
+    move-result-object v0
 
-    iget-object p0, p0, Lj7/Q;->a:Ljava/lang/Class;
+    invoke-virtual {p2, v0}, LV6/C;->v(Ljava/lang/Class;)LV6/n;
 
-    invoke-virtual {p3, p0, p1}, LT6/d;->h(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    move-result-object v0
 
-    throw v1
+    invoke-virtual {v0, p0, p1, p2}, LV6/n;->f(Ljava/lang/Object;LL6/f;LV6/C;)V
+
+    return-void
 .end method
 
-.method public final h(Ll7/u;)LT6/n;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ll7/u;",
-            ")",
-            "LT6/n<",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-
-    new-instance v0, Li7/t;
-
-    invoke-direct {v0, p0, p1}, Li7/t;-><init>(Lj7/d;Ll7/u;)V
-
-    return-object v0
-.end method
-
-.method public final r()Lj7/d;
+.method public final c()LL6/l;
     .locals 0
 
-    return-object p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    iget-object p0, p0, Lj7/Q;->a:Ljava/lang/Class;
-
-    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
-    move-result-object p0
-
-    const-string v0, "UnwrappingBeanSerializer for "
-
-    invoke-virtual {v0, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
+    sget-object p0, LL6/l;->o:LL6/l;
 
     return-object p0
 .end method
 
-.method public final v(Ljava/util/Set;Ljava/util/Set;)Lj7/d;
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
+
+    const/4 v0, 0x1
+
+    if-ne p1, p0, :cond_0
+
+    return v0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    if-nez p1, :cond_1
+
+    return v1
+
+    :cond_1
+    instance-of v2, p1, Li7/t;
+
+    if-eqz v2, :cond_4
+
+    check-cast p1, Li7/t;
+
+    iget-object p1, p1, Li7/t;->a:Ljava/lang/Object;
+
+    iget-object p0, p0, Li7/t;->a:Ljava/lang/Object;
+
+    if-nez p0, :cond_3
+
+    if-nez p1, :cond_2
+
+    return v0
+
+    :cond_2
+    return v1
+
+    :cond_3
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_4
+    return v1
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget-object p0, p0, Li7/t;->a:Ljava/lang/Object;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final i()I
     .locals 1
-    .annotation system Ldalvik/annotation/Signature;
+
+    iget-object p0, p0, Li7/t;->a:Ljava/lang/Object;
+
+    instance-of v0, p0, Ljava/lang/Number;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Ljava/lang/Number;
+
+    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
+
+    move-result p0
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final k()J
+    .locals 2
+
+    iget-object p0, p0, Li7/t;->a:Ljava/lang/Object;
+
+    instance-of v0, p0, Ljava/lang/Number;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Ljava/lang/Number;
+
+    invoke-virtual {p0}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v0
+
+    return-wide v0
+
+    :cond_0
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+.end method
+
+.method public final l()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Li7/t;->a:Ljava/lang/Object;
+
+    if-nez p0, :cond_0
+
+    const-string p0, "null"
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final n()[B
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
         value = {
-            "(",
-            "Ljava/util/Set<",
-            "Ljava/lang/String;",
-            ">;",
-            "Ljava/util/Set<",
-            "Ljava/lang/String;",
-            ">;)",
-            "Lj7/d;"
+            Ljava/io/IOException;
         }
     .end annotation
 
-    new-instance v0, Li7/t;
+    iget-object p0, p0, Li7/t;->a:Ljava/lang/Object;
 
-    invoke-direct {v0, p0, p1, p2}, Li7/t;-><init>(Li7/t;Ljava/util/Set;Ljava/util/Set;)V
+    instance-of v0, p0, [B
 
-    return-object v0
+    if-eqz v0, :cond_0
+
+    check-cast p0, [B
+
+    return-object p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
-.method public final w(Ljava/lang/Object;)Lj7/d;
-    .locals 2
+.method public final u()Li7/m;
+    .locals 0
 
-    new-instance v0, Li7/t;
+    sget-object p0, Li7/m;->h:Li7/m;
 
-    iget-object v1, p0, Lj7/d;->i:Li7/j;
-
-    invoke-direct {v0, p0, v1, p1}, Li7/t;-><init>(Li7/t;Li7/j;Ljava/lang/Object;)V
-
-    return-object v0
-.end method
-
-.method public final x(Li7/j;)Lj7/d;
-    .locals 1
-
-    new-instance v0, Li7/t;
-
-    invoke-direct {v0, p0, p1}, Li7/t;-><init>(Li7/t;Li7/j;)V
-
-    return-object v0
-.end method
-
-.method public final y([Lh7/c;[Lh7/c;)Lj7/d;
-    .locals 1
-
-    new-instance v0, Li7/t;
-
-    invoke-direct {v0, p0, p1, p2}, Li7/t;-><init>(Li7/t;[Lh7/c;[Lh7/c;)V
-
-    return-object v0
+    return-object p0
 .end method

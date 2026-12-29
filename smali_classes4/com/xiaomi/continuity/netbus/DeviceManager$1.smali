@@ -6,16 +6,16 @@
 # instance fields
 .field public final synthetic a:Ljava/lang/String;
 
-.field public final synthetic b:Lyc/c;
+.field public final synthetic b:LAc/c;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Lyc/c;LA/A2;)V
+.method public constructor <init>(Ljava/lang/String;LAc/c;LC/g2;)V
     .locals 0
 
     iput-object p1, p0, Lcom/xiaomi/continuity/netbus/DeviceManager$1;->a:Ljava/lang/String;
 
-    iput-object p2, p0, Lcom/xiaomi/continuity/netbus/DeviceManager$1;->b:Lyc/c;
+    iput-object p2, p0, Lcom/xiaomi/continuity/netbus/DeviceManager$1;->b:LAc/c;
 
     const/4 p1, 0x0
 
@@ -67,9 +67,9 @@
 
     const-string v3, "%s result code:%s,message:%s"
 
-    invoke-static {v2, v3, v1}, Lzc/a;->a(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v3, v1}, LBc/a;->a(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, p0, Lcom/xiaomi/continuity/netbus/DeviceManager$1;->b:Lyc/c;
+    iget-object p0, p0, Lcom/xiaomi/continuity/netbus/DeviceManager$1;->b:LAc/c;
 
     if-nez p1, :cond_1
 
@@ -81,13 +81,12 @@
 
     check-cast p1, Lcom/xiaomi/continuity/netbus/LinkAddress;
 
-    invoke-virtual {p0, p1}, Lyc/c;->e(Landroid/os/Parcelable;)V
+    invoke-virtual {p0, p1}, LAc/c;->e(Landroid/os/Parcelable;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
-    invoke-virtual {p0, p1, v0}, Lyc/c;->b(ILjava/lang/String;)V
+    invoke-virtual {p0, p1, v0}, LAc/c;->b(ILjava/lang/String;)V
 
-    :goto_1
     return-void
 .end method

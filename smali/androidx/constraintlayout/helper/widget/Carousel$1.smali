@@ -145,7 +145,7 @@
 
     if-le v0, v2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Landroidx/constraintlayout/helper/widget/Carousel$1;->this$0:Landroidx/constraintlayout/helper/widget/Carousel;
@@ -182,7 +182,7 @@
 
     if-ge v0, v2, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget-object v0, p0, Landroidx/constraintlayout/helper/widget/Carousel$1;->this$0:Landroidx/constraintlayout/helper/widget/Carousel;
@@ -198,5 +198,6 @@
     invoke-virtual {v0, v2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     :cond_2
+    :goto_0
     return-void
 .end method

@@ -125,7 +125,7 @@
 
     iput-boolean p1, p0, Lmiuix/internal/view/a$a;->j:Z
 
-    goto :goto_1
+    return-void
 
     .line 15
     :cond_3
@@ -137,7 +137,6 @@
 
     invoke-static {p2, p0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_1
     return-void
 .end method
 

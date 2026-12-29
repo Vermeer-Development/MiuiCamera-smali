@@ -138,6 +138,8 @@
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     const-string v1, "  PublisherTextExtractor <file.pub>"
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V

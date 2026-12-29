@@ -187,12 +187,11 @@
 
     const/16 p0, 0x9
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 
     :pswitch_2
@@ -533,11 +532,11 @@
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/util/NetworkTypeObserver;->mainHandler:Landroid/os/Handler;
 
-    new-instance v1, LMi/a;
+    new-instance v1, LM2/g;
 
-    const/4 v2, 0x6
+    const/16 v2, 0x8
 
-    invoke-direct {v1, v2, p0, p1}, LMi/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LM2/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 

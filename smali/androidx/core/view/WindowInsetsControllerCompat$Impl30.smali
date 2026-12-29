@@ -56,7 +56,7 @@
     .end param
 
     .line 1
-    invoke-static {p1}, Landroidx/core/view/L;->b(Landroid/view/Window;)Landroid/view/WindowInsetsController;
+    invoke-static {p1}, Landroidx/core/view/z;->b(Landroid/view/Window;)Landroid/view/WindowInsetsController;
 
     move-result-object v0
 
@@ -148,9 +148,9 @@
     return-void
 
     :cond_0
-    new-instance v0, Landroidx/core/view/M;
+    new-instance v0, Landroidx/core/view/A;
 
-    invoke-direct {v0, p0, p1}, Landroidx/core/view/M;-><init>(Landroidx/core/view/WindowInsetsControllerCompat$Impl30;Landroidx/core/view/WindowInsetsControllerCompat$OnControllableInsetsChangedListener;)V
+    invoke-direct {v0, p0, p1}, Landroidx/core/view/A;-><init>(Landroidx/core/view/WindowInsetsControllerCompat$Impl30;Landroidx/core/view/WindowInsetsControllerCompat$OnControllableInsetsChangedListener;)V
 
     iget-object v1, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mListeners:Landroidx/collection/SimpleArrayMap;
 
@@ -158,13 +158,13 @@
 
     iget-object p0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    invoke-static {p0, v0}, Landroidx/core/view/H;->c(Landroid/view/WindowInsetsController;Landroidx/core/view/M;)V
+    invoke-static {p0, v0}, LC/a;->d(Landroid/view/WindowInsetsController;Landroidx/core/view/A;)V
 
     return-void
 .end method
 
 .method public controlWindowInsetsAnimation(IJLandroid/view/animation/Interpolator;Landroid/os/CancellationSignal;Landroidx/core/view/WindowInsetsAnimationControlListenerCompat;)V
-    .locals 7
+    .locals 1
     .param p4    # Landroid/view/animation/Interpolator;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -178,21 +178,15 @@
         .end annotation
     .end param
 
-    new-instance v6, Landroidx/core/view/WindowInsetsControllerCompat$Impl30$1;
+    move-object v0, p6
 
-    invoke-direct {v6, p0, p6}, Landroidx/core/view/WindowInsetsControllerCompat$Impl30$1;-><init>(Landroidx/core/view/WindowInsetsControllerCompat$Impl30;Landroidx/core/view/WindowInsetsAnimationControlListenerCompat;)V
+    new-instance p6, Landroidx/core/view/WindowInsetsControllerCompat$Impl30$1;
 
-    iget-object v0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
+    invoke-direct {p6, p0, v0}, Landroidx/core/view/WindowInsetsControllerCompat$Impl30$1;-><init>(Landroidx/core/view/WindowInsetsControllerCompat$Impl30;Landroidx/core/view/WindowInsetsAnimationControlListenerCompat;)V
 
-    move v1, p1
+    iget-object p0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    move-wide v2, p2
-
-    move-object v4, p4
-
-    move-object v5, p5
-
-    invoke-static/range {v0 .. v6}, Landroidx/core/view/A;->f(Landroid/view/WindowInsetsController;IJLandroid/view/animation/Interpolator;Landroid/os/CancellationSignal;Landroid/view/WindowInsetsAnimationControlListener;)V
+    invoke-static/range {p0 .. p6}, Landroidx/core/view/q;->d(Landroid/view/WindowInsetsController;IJLandroid/view/animation/Interpolator;Landroid/os/CancellationSignal;Landroid/view/WindowInsetsAnimationControlListener;)V
 
     return-void
 .end method
@@ -207,7 +201,7 @@
 
     iget-object p0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    invoke-static {p0}, LSh/e;->a(Landroid/view/WindowInsetsController;)I
+    invoke-static {p0}, Landroidx/core/view/u;->a(Landroid/view/WindowInsetsController;)I
 
     move-result p0
 
@@ -230,7 +224,7 @@
 
     and-int/lit8 p1, p1, -0x9
 
-    invoke-static {p0, p1}, Landroidx/core/view/v;->d(Landroid/view/WindowInsetsController;I)V
+    invoke-static {p0, p1}, Landroidx/core/view/l;->d(Landroid/view/WindowInsetsController;I)V
 
     return-void
 .end method
@@ -240,11 +234,11 @@
 
     iget-object v0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    invoke-static {v0}, LF0/i;->e(Landroid/view/WindowInsetsController;)V
+    invoke-static {v0}, Landroidx/core/view/y;->e(Landroid/view/WindowInsetsController;)V
 
     iget-object p0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    invoke-static {p0}, Landroidx/core/view/K;->b(Landroid/view/WindowInsetsController;)I
+    invoke-static {p0}, LH0/i;->b(Landroid/view/WindowInsetsController;)I
 
     move-result p0
 
@@ -254,12 +248,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -268,11 +261,11 @@
 
     iget-object v0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    invoke-static {v0}, LF0/i;->e(Landroid/view/WindowInsetsController;)V
+    invoke-static {v0}, Landroidx/core/view/y;->e(Landroid/view/WindowInsetsController;)V
 
     iget-object p0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    invoke-static {p0}, Landroidx/core/view/K;->b(Landroid/view/WindowInsetsController;)I
+    invoke-static {p0}, LH0/i;->b(Landroid/view/WindowInsetsController;)I
 
     move-result p0
 
@@ -282,12 +275,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -304,7 +296,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Landroidx/core/view/C;->a(Ljava/lang/Object;)Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;
+    invoke-static {p1}, Landroidx/core/view/s;->a(Ljava/lang/Object;)Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;
 
     move-result-object p1
 
@@ -312,7 +304,7 @@
 
     iget-object p0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    invoke-static {p0, p1}, Landroidx/core/view/D;->c(Landroid/view/WindowInsetsController;Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;)V
+    invoke-static {p0, p1}, Landroidx/core/view/t;->c(Landroid/view/WindowInsetsController;Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;)V
 
     :cond_0
     return-void
@@ -334,9 +326,9 @@
     :cond_0
     iget-object p0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    invoke-static {p0}, LK2/n;->c(Landroid/view/WindowInsetsController;)V
+    invoke-static {p0}, LWh/e;->d(Landroid/view/WindowInsetsController;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p1, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mWindow:Landroid/view/Window;
@@ -348,9 +340,8 @@
     :cond_2
     iget-object p0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    invoke-static {p0}, Landroidx/core/view/J;->d(Landroid/view/WindowInsetsController;)V
+    invoke-static {p0}, LC/k0;->f(Landroid/view/WindowInsetsController;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -370,9 +361,9 @@
     :cond_0
     iget-object p0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    invoke-static {p0}, Landroidx/core/view/E;->c(Landroid/view/WindowInsetsController;)V
+    invoke-static {p0}, Landroidx/core/view/v;->d(Landroid/view/WindowInsetsController;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p1, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mWindow:Landroid/view/Window;
@@ -384,9 +375,8 @@
     :cond_2
     iget-object p0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    invoke-static {p0}, Landroidx/core/view/I;->a(Landroid/view/WindowInsetsController;)V
+    invoke-static {p0}, LWh/c;->b(Landroid/view/WindowInsetsController;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -395,7 +385,7 @@
 
     iget-object p0, p0, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->mInsetsController:Landroid/view/WindowInsetsController;
 
-    invoke-static {p0, p1}, Landroidx/core/view/B;->f(Landroid/view/WindowInsetsController;I)V
+    invoke-static {p0, p1}, Landroidx/core/view/r;->c(Landroid/view/WindowInsetsController;I)V
 
     return-void
 .end method
@@ -436,7 +426,7 @@
 
     and-int/lit8 p1, p1, -0x9
 
-    invoke-static {p0, p1}, Landroidx/core/view/s;->c(Landroid/view/WindowInsetsController;I)V
+    invoke-static {p0, p1}, Landroidx/core/view/j;->c(Landroid/view/WindowInsetsController;I)V
 
     return-void
 .end method

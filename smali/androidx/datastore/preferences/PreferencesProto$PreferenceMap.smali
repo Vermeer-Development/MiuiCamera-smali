@@ -564,7 +564,7 @@
     :goto_0
     monitor-exit p1
 
-    goto :goto_2
+    return-object p0
 
     :goto_1
     monitor-exit p1
@@ -574,7 +574,6 @@
     throw p0
 
     :cond_1
-    :goto_2
     return-object p0
 
     :pswitch_3
@@ -705,9 +704,9 @@
 
     move-result-object p0
 
-    move-object p2, p0
+    check-cast p0, Landroidx/datastore/preferences/PreferencesProto$Value;
 
-    check-cast p2, Landroidx/datastore/preferences/PreferencesProto$Value;
+    return-object p0
 
     :cond_0
     return-object p2

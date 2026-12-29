@@ -224,7 +224,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -255,7 +255,6 @@
 
     invoke-virtual {v0, v1, p1, p0}, Landroidx/work/Logger;->error(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -667,7 +666,7 @@
 
     invoke-virtual {p1}, Landroidx/room/RoomDatabase;->endTransaction()V
 
-    goto :goto_4
+    return v2
 
     :goto_3
     invoke-virtual {p1}, Landroidx/room/RoomDatabase;->endTransaction()V
@@ -675,7 +674,6 @@
     throw p0
 
     :cond_6
-    :goto_4
     return v2
 .end method
 
@@ -1077,7 +1075,7 @@
     .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_2
+    return-void
 
     :catchall_0
     move-exception p0

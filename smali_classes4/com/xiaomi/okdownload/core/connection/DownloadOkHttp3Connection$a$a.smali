@@ -27,13 +27,13 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LAe/a;
+    new-instance p0, LCe/a;
 
-    new-instance p1, LAe/b;
+    new-instance p1, LCe/b;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, p1}, LAe/a;-><init>(LAe/b;)V
+    invoke-direct {p0, p1}, LCe/a;-><init>(LCe/b;)V
 
     return-object p0
 .end method

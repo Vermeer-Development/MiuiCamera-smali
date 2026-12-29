@@ -121,9 +121,7 @@
     if-nez p6, :cond_0
 
     .line 7
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     goto :goto_0
 
@@ -254,15 +252,13 @@
     if-eqz v1, :cond_0
 
     .line 5
-    new-instance v1, Lcom/google/android/exoplayer2/source/dash/manifest/Representation$SingleSegmentRepresentation;
+    new-instance v2, Lcom/google/android/exoplayer2/source/dash/manifest/Representation$SingleSegmentRepresentation;
 
     move-object v7, v0
 
     check-cast v7, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$SingleSegmentBase;
 
     const-wide/16 v12, -0x1
-
-    move-object v2, v1
 
     move-wide v3, p0
 
@@ -280,7 +276,7 @@
 
     invoke-direct/range {v2 .. v13}, Lcom/google/android/exoplayer2/source/dash/manifest/Representation$SingleSegmentRepresentation;-><init>(JLcom/google/android/exoplayer2/Format;Ljava/util/List;Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$SingleSegmentBase;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/lang/String;J)V
 
-    return-object v1
+    return-object v2
 
     .line 6
     :cond_0
@@ -289,39 +285,37 @@
     if-eqz v1, :cond_1
 
     .line 7
-    new-instance v1, Lcom/google/android/exoplayer2/source/dash/manifest/Representation$MultiSegmentRepresentation;
+    new-instance v3, Lcom/google/android/exoplayer2/source/dash/manifest/Representation$MultiSegmentRepresentation;
 
-    move-object v7, v0
+    move-object v8, v0
 
-    check-cast v7, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;
+    check-cast v8, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;
 
-    move-object v2, v1
+    move-wide v4, p0
 
-    move-wide v3, p0
+    move-object/from16 v6, p2
 
-    move-object/from16 v5, p2
+    move-object/from16 v7, p3
 
-    move-object/from16 v6, p3
+    move-object/from16 v9, p5
 
-    move-object/from16 v8, p5
+    move-object/from16 v10, p6
 
-    move-object/from16 v9, p6
+    move-object/from16 v11, p7
 
-    move-object/from16 v10, p7
+    invoke-direct/range {v3 .. v11}, Lcom/google/android/exoplayer2/source/dash/manifest/Representation$MultiSegmentRepresentation;-><init>(JLcom/google/android/exoplayer2/Format;Ljava/util/List;Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;Ljava/util/List;Ljava/util/List;Ljava/util/List;)V
 
-    invoke-direct/range {v2 .. v10}, Lcom/google/android/exoplayer2/source/dash/manifest/Representation$MultiSegmentRepresentation;-><init>(JLcom/google/android/exoplayer2/Format;Ljava/util/List;Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;Ljava/util/List;Ljava/util/List;Ljava/util/List;)V
-
-    return-object v1
+    return-object v3
 
     .line 8
     :cond_1
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string/jumbo v1, "segmentBase must be of type SingleSegmentBase or MultiSegmentBase"
+    const-string p1, "segmentBase must be of type SingleSegmentBase or MultiSegmentBase"
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 .end method
 
 

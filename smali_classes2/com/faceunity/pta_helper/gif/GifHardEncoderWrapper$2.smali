@@ -51,7 +51,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoderWrapper$2;->this$0:Lcom/faceunity/pta_helper/gif/GifHardEncoderWrapper;
@@ -132,7 +132,7 @@
 
     invoke-static {p0, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/faceunity/pta_helper/gif/GifHardEncoderWrapper;->access$300()Ljava/lang/String;
@@ -143,7 +143,7 @@
 
     invoke-static {p0, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object v0, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoderWrapper$2;->this$0:Lcom/faceunity/pta_helper/gif/GifHardEncoderWrapper;

@@ -7,6 +7,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/io/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -145,14 +148,13 @@
 
     invoke-direct {v0, p0}, Lcom/google/common/io/CharSource$StringCharSource;-><init>(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/google/common/io/CharSource$CharSequenceCharSource;
 
     invoke-direct {v0, p0}, Lcom/google/common/io/CharSource$CharSequenceCharSource;-><init>(Ljava/lang/CharSequence;)V
 
-    :goto_0
     return-object v0
 .end method
 
@@ -160,8 +162,6 @@
 # virtual methods
 .method public asByteSource(Ljava/nio/charset/Charset;)Lcom/google/common/io/ByteSource;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     new-instance v0, Lcom/google/common/io/CharSource$AsByteSource;
 
@@ -351,7 +351,7 @@
 
     if-nez p0, :cond_0
 
-    move v2, v3
+    return v3
 
     :cond_0
     return v2
@@ -411,9 +411,6 @@
 
 .method public length()J
     .locals 3
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -490,9 +487,6 @@
 
 .method public lengthIfKnown()Lcom/google/common/base/Optional;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -527,17 +521,14 @@
 
     check-cast p0, Ljava/io/BufferedReader;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Ljava/io/BufferedReader;
 
     invoke-direct {v0, p0}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public abstract openStream()Ljava/io/Reader;
@@ -607,9 +598,6 @@
         value = {
             Ljava/io/IOException;
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     invoke-static {}, Lcom/google/common/io/Closer;->create()Lcom/google/common/io/Closer;
@@ -750,9 +738,6 @@
 
 .method public readLines(Lcom/google/common/io/LineProcessor;)Ljava/lang/Object;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation runtime Lcom/google/common/io/ParametricNullness;
     .end annotation
 

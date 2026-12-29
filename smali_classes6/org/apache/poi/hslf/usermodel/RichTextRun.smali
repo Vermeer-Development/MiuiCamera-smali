@@ -159,14 +159,13 @@
 
     const/4 p0, -0x1
 
-    goto :goto_1
+    return p0
 
     :cond_2
     invoke-virtual {v0}, Lorg/apache/poi/hslf/model/textproperties/TextProp;->getValue()I
 
     move-result p0
 
-    :goto_1
     return p0
 .end method
 
@@ -252,14 +251,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_3
+    return p0
 
     :cond_4
     invoke-virtual {v0, p2}, Lorg/apache/poi/hslf/model/textproperties/BitMaskTextProp;->getSubValue(I)Z
 
     move-result p0
 
-    :goto_3
     return p0
 .end method
 
@@ -340,14 +338,13 @@
 
     const/4 p0, -0x1
 
-    goto :goto_1
+    return p0
 
     :cond_3
     invoke-virtual {v0}, Lorg/apache/poi/hslf/model/textproperties/TextProp;->getValue()I
 
     move-result p0
 
-    :goto_1
     return p0
 .end method
 
@@ -702,14 +699,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/hslf/model/textproperties/TextPropCollection;->getReservedField()S
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -765,7 +761,7 @@
 .method public getSpaceAfter()I
     .locals 1
 
-    const-string/jumbo v0, "spaceafter"
+    const-string v0, "spaceafter"
 
     invoke-direct {p0, v0}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->getParaTextPropVal(Ljava/lang/String;)I
 
@@ -784,7 +780,7 @@
 .method public getSpaceBefore()I
     .locals 1
 
-    const-string/jumbo v0, "spacebefore"
+    const-string v0, "spacebefore"
 
     invoke-direct {p0, v0}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->getParaTextPropVal(Ljava/lang/String;)I
 
@@ -811,7 +807,7 @@
 .method public getSuperscript()I
     .locals 1
 
-    const-string/jumbo v0, "superscript"
+    const-string v0, "superscript"
 
     invoke-direct {p0, v0}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->getCharTextPropVal(Ljava/lang/String;)I
 
@@ -852,7 +848,7 @@
 .method public getTextOffset()I
     .locals 1
 
-    const-string/jumbo v0, "text.offset"
+    const-string v0, "text.offset"
 
     invoke-direct {p0, v0}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->getParaTextPropVal(Ljava/lang/String;)I
 
@@ -1218,7 +1214,7 @@
 
     iput-object p1, p0, Lorg/apache/poi/hslf/usermodel/RichTextRun;->_fontname:Ljava/lang/String;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {v0}, Lorg/apache/poi/hslf/usermodel/SlideShow;->getFontCollection()Lorg/apache/poi/hslf/record/FontCollection;
@@ -1233,7 +1229,6 @@
 
     invoke-virtual {p0, v0, p1}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->setCharTextPropVal(Ljava/lang/String;I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1334,7 +1329,7 @@
 .method public setSpaceAfter(I)V
     .locals 1
 
-    const-string/jumbo v0, "spaceafter"
+    const-string v0, "spaceafter"
 
     invoke-virtual {p0, v0, p1}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->setParaTextPropVal(Ljava/lang/String;I)V
 
@@ -1344,7 +1339,7 @@
 .method public setSpaceBefore(I)V
     .locals 1
 
-    const-string/jumbo v0, "spacebefore"
+    const-string v0, "spacebefore"
 
     invoke-virtual {p0, v0, p1}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->setParaTextPropVal(Ljava/lang/String;I)V
 
@@ -1364,7 +1359,7 @@
 .method public setSuperscript(I)V
     .locals 1
 
-    const-string/jumbo v0, "superscript"
+    const-string v0, "superscript"
 
     invoke-virtual {p0, v0, p1}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->setCharTextPropVal(Ljava/lang/String;I)V
 
@@ -1392,7 +1387,7 @@
 
     div-int/lit8 p1, p1, 0x48
 
-    const-string/jumbo v0, "text.offset"
+    const-string v0, "text.offset"
 
     invoke-virtual {p0, v0, p1}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->setParaTextPropVal(Ljava/lang/String;I)V
 

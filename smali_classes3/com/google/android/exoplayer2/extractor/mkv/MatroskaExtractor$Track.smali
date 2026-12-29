@@ -271,11 +271,6 @@
 
 .method private assertOutputInitialized()V
     .locals 0
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "output"
-        }
-    .end annotation
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
@@ -289,12 +284,6 @@
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/ParserException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "codecPrivate"
         }
     .end annotation
 
@@ -748,7 +737,7 @@
 
     const/4 v3, 0x0
 
-    if-ne v0, v2, :cond_2
+    if-ne v0, v2, :cond_1
 
     const/16 v0, 0x18
 
@@ -788,15 +777,9 @@
 
     if-nez p0, :cond_1
 
-    goto :goto_0
-
-    :cond_1
-    move v1, v3
-
-    :goto_0
     return v1
 
-    :cond_2
+    :cond_1
     return v3
 
     :catch_0
@@ -996,34 +979,21 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 
 # virtual methods
 .method public initializeOutput(Lcom/google/android/exoplayer2/extractor/ExtractorOutput;I)V
-    .locals 20
+    .locals 19
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/ParserException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "this.output"
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "codecId"
         }
     .end annotation
 
@@ -1761,19 +1731,13 @@
     const-string/jumbo v16, "video/hevc"
 
     :goto_6
-    const/4 v5, 0x0
-
-    const/4 v6, -0x1
-
-    const/4 v13, -0x1
-
-    move-object/from16 v19, v2
+    move-object v5, v2
 
     move-object v2, v1
 
-    move-object/from16 v1, v19
+    move-object v1, v5
 
-    goto/16 :goto_f
+    goto :goto_3
 
     :pswitch_7
     invoke-static {}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor;->access$500()[B
@@ -2384,7 +2348,7 @@
 
     if-eqz v9, :cond_2f
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->getHdrStaticInfo()[B
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->getHdrStaticInfo()[B
 
     move-result-object v3
 
@@ -2774,11 +2738,6 @@
 
 .method public outputPendingSampleMetadata()V
     .locals 2
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/mkv/MatroskaExtractor$Track;->trueHdSampleRechunker:Lcom/google/android/exoplayer2/extractor/TrueHdSampleRechunker;
 

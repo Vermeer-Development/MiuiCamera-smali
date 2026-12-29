@@ -1,18 +1,64 @@
-.class public abstract Lqa/b;
-.super Landroid/os/Binder;
+.class public final Lqa/b;
+.super Ljava/lang/Object;
 .source "SourceFile"
-
-# interfaces
-.implements Landroid/os/IInterface;
 
 
 # annotations
-.annotation system Ldalvik/annotation/MemberClasses;
+.annotation system Ldalvik/annotation/Signature;
     value = {
-        Lqa/b$a;
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
     }
 .end annotation
 
 
-# static fields
-.field public static final synthetic a:I
+# instance fields
+.field public final a:Ljava/lang/Exception;
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/Exception;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 3
+    iput-object p1, p0, Lqa/b;->a:Ljava/lang/Exception;
+
+    return-void
+.end method
+
+.method public static a()Lqa/b;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lqa/b<",
+            "Ljava/lang/Void;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, Lqa/b;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lqa/b;-><init>(Ljava/lang/Exception;)V
+
+    return-object v0
+.end method

@@ -64,7 +64,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v1, "task"
+    const-string v1, "task"
 
     invoke-virtual {v0, v1}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 

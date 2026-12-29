@@ -117,7 +117,7 @@
 
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    const v1, 0x7f1407cd
+    const v1, 0x7f140897
 
     invoke-virtual {p0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -251,15 +251,15 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/TextView;->setSingleLine(Z)V
 
-    new-instance p0, LA/x1;
+    new-instance p0, LC/t1;
 
-    const/16 p2, 0x19
+    const/16 p2, 0x11
 
-    invoke-direct {p0, p1, p2}, LA/x1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p0, p1, p2}, LC/t1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x2
@@ -272,7 +272,6 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/TextView;->setSelected(Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -283,7 +282,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p1, p2, p1, v0}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p2, p1, v0}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 
@@ -299,7 +298,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LM/i;->h([Landroid/view/View;)V
+    invoke-static {p0}, LO/h;->h([Landroid/view/View;)V
 
     new-instance p0, Lcom/android/camera/fragment/CommonRecyclerViewHolder;
 

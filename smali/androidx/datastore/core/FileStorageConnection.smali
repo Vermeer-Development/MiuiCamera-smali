@@ -33,10 +33,10 @@
         "Landroidx/datastore/core/InterProcessCoordinator;",
         "coordinator",
         "Lkotlin/Function0;",
-        "Lkf/A;",
+        "Lnf/x;",
         "onClose",
         "<init>",
-        "(Ljava/io/File;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/InterProcessCoordinator;Lzf/a;)V",
+        "(Ljava/io/File;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/InterProcessCoordinator;LCf/a;)V",
         "checkNotClosed",
         "()V",
         "createParentDirectories",
@@ -45,28 +45,28 @@
         "Lkotlin/Function3;",
         "Landroidx/datastore/core/ReadScope;",
         "",
-        "Lof/e;",
+        "Lrf/e;",
         "",
         "block",
         "readScope",
-        "(Lzf/q;Lof/e;)Ljava/lang/Object;",
+        "(LCf/q;Lrf/e;)Ljava/lang/Object;",
         "Lkotlin/Function2;",
         "Landroidx/datastore/core/WriteScope;",
         "writeScope",
-        "(Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(LCf/p;Lrf/e;)Ljava/lang/Object;",
         "close",
         "Ljava/io/File;",
         "Landroidx/datastore/core/Serializer;",
         "Landroidx/datastore/core/InterProcessCoordinator;",
         "getCoordinator",
         "()Landroidx/datastore/core/InterProcessCoordinator;",
-        "Lzf/a;",
+        "LCf/a;",
         "Ljava/util/concurrent/atomic/AtomicBoolean;",
         "closed",
         "Ljava/util/concurrent/atomic/AtomicBoolean;",
-        "Lbh/a;",
+        "Lfh/a;",
         "transactionMutex",
-        "Lbh/a;",
+        "Lfh/a;",
         "datastore-core_release"
     }
     k = 0x1
@@ -86,11 +86,11 @@
 
 .field private final file:Ljava/io/File;
 
-.field private final onClose:Lzf/a;
+.field private final onClose:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -105,11 +105,11 @@
     .end annotation
 .end field
 
-.field private final transactionMutex:Lbh/a;
+.field private final transactionMutex:Lfh/a;
 
 
 # direct methods
-.method public constructor <init>(Ljava/io/File;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/InterProcessCoordinator;Lzf/a;)V
+.method public constructor <init>(Ljava/io/File;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/InterProcessCoordinator;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -118,8 +118,8 @@
             "Landroidx/datastore/core/Serializer<",
             "TT;>;",
             "Landroidx/datastore/core/InterProcessCoordinator;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -136,7 +136,7 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "onClose"
+    const-string/jumbo v0, "onClose"
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -148,7 +148,7 @@
 
     iput-object p3, p0, Landroidx/datastore/core/FileStorageConnection;->coordinator:Landroidx/datastore/core/InterProcessCoordinator;
 
-    iput-object p4, p0, Landroidx/datastore/core/FileStorageConnection;->onClose:Lzf/a;
+    iput-object p4, p0, Landroidx/datastore/core/FileStorageConnection;->onClose:LCf/a;
 
     new-instance p1, Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -158,11 +158,11 @@
 
     iput-object p1, p0, Landroidx/datastore/core/FileStorageConnection;->closed:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    invoke-static {}, Lbh/d;->a()Lbh/c;
+    invoke-static {}, Lfh/d;->a()Lfh/c;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/datastore/core/FileStorageConnection;->transactionMutex:Lbh/a;
+    iput-object p1, p0, Landroidx/datastore/core/FileStorageConnection;->transactionMutex:Lfh/a;
 
     return-void
 .end method
@@ -248,9 +248,9 @@
 
     invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
-    iget-object p0, p0, Landroidx/datastore/core/FileStorageConnection;->onClose:Lzf/a;
+    iget-object p0, p0, Landroidx/datastore/core/FileStorageConnection;->onClose:LCf/a;
 
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
 
     return-void
 .end method
@@ -263,24 +263,24 @@
     return-object p0
 .end method
 
-.method public readScope(Lzf/q;Lof/e;)Ljava/lang/Object;
+.method public readScope(LCf/q;Lrf/e;)Ljava/lang/Object;
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
             "Ljava/lang/Object;",
             ">(",
-            "Lzf/q<",
+            "LCf/q<",
             "-",
             "Landroidx/datastore/core/ReadScope<",
             "TT;>;-",
             "Ljava/lang/Boolean;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TR;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TR;>;)",
             "Ljava/lang/Object;"
         }
@@ -311,12 +311,12 @@
     :cond_0
     new-instance v0, Landroidx/datastore/core/FileStorageConnection$readScope$1;
 
-    invoke-direct {v0, p0, p2}, Landroidx/datastore/core/FileStorageConnection$readScope$1;-><init>(Landroidx/datastore/core/FileStorageConnection;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Landroidx/datastore/core/FileStorageConnection$readScope$1;-><init>(Landroidx/datastore/core/FileStorageConnection;Lrf/e;)V
 
     :goto_0
     iget-object p2, v0, Landroidx/datastore/core/FileStorageConnection$readScope$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Landroidx/datastore/core/FileStorageConnection$readScope$1;->label:I
 
@@ -339,7 +339,7 @@
     check-cast v0, Landroidx/datastore/core/FileStorageConnection;
 
     :try_start_0
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -368,13 +368,13 @@
     throw p0
 
     :cond_2
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
     invoke-direct {p0}, Landroidx/datastore/core/FileStorageConnection;->checkNotClosed()V
 
-    iget-object p2, p0, Landroidx/datastore/core/FileStorageConnection;->transactionMutex:Lbh/a;
+    iget-object p2, p0, Landroidx/datastore/core/FileStorageConnection;->transactionMutex:Lfh/a;
 
-    invoke-interface {p2, v3}, Lbh/a;->a(Ljava/lang/Object;)Z
+    invoke-interface {p2, v3}, Lfh/a;->a(Ljava/lang/Object;)Z
 
     move-result p2
 
@@ -402,7 +402,7 @@
 
     iput v4, v0, Landroidx/datastore/core/FileStorageConnection$readScope$1;->label:I
 
-    invoke-interface {p1, v2, v5, v0}, Lzf/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2, v5, v0}, LCf/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
     :try_end_2
@@ -439,9 +439,9 @@
 
     if-eqz p0, :cond_4
 
-    iget-object p0, v0, Landroidx/datastore/core/FileStorageConnection;->transactionMutex:Lbh/a;
+    iget-object p0, v0, Landroidx/datastore/core/FileStorageConnection;->transactionMutex:Lfh/a;
 
-    invoke-interface {p0, v3}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p0, v3}, Lfh/a;->c(Ljava/lang/Object;)V
 
     :cond_4
     return-object p2
@@ -480,7 +480,7 @@
     move-exception p1
 
     :try_start_6
-    invoke-static {v0, p1}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {v0, p1}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     :goto_4
     throw v0
@@ -493,32 +493,32 @@
     :goto_5
     if-eqz p2, :cond_6
 
-    iget-object p0, p0, Landroidx/datastore/core/FileStorageConnection;->transactionMutex:Lbh/a;
+    iget-object p0, p0, Landroidx/datastore/core/FileStorageConnection;->transactionMutex:Lfh/a;
 
-    invoke-interface {p0, v3}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p0, v3}, Lfh/a;->c(Ljava/lang/Object;)V
 
     :cond_6
     throw p1
 .end method
 
-.method public writeScope(Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public writeScope(LCf/p;Lrf/e;)Ljava/lang/Object;
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Landroidx/datastore/core/WriteScope<",
             "TT;>;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -551,12 +551,12 @@
     :cond_0
     new-instance v1, Landroidx/datastore/core/FileStorageConnection$writeScope$1;
 
-    invoke-direct {v1, p0, p2}, Landroidx/datastore/core/FileStorageConnection$writeScope$1;-><init>(Landroidx/datastore/core/FileStorageConnection;Lof/e;)V
+    invoke-direct {v1, p0, p2}, Landroidx/datastore/core/FileStorageConnection$writeScope$1;-><init>(Landroidx/datastore/core/FileStorageConnection;Lrf/e;)V
 
     :goto_0
     iget-object p2, v1, Landroidx/datastore/core/FileStorageConnection$writeScope$1;->result:Ljava/lang/Object;
 
-    sget-object v2, Lpf/a;->a:Lpf/a;
+    sget-object v2, Lsf/a;->a:Lsf/a;
 
     iget v3, v1, Landroidx/datastore/core/FileStorageConnection$writeScope$1;->label:I
 
@@ -582,23 +582,23 @@
 
     iget-object v2, v1, Landroidx/datastore/core/FileStorageConnection$writeScope$1;->L$1:Ljava/lang/Object;
 
-    check-cast v2, Lbh/a;
+    check-cast v2, Lfh/a;
 
     iget-object v1, v1, Landroidx/datastore/core/FileStorageConnection$writeScope$1;->L$0:Ljava/lang/Object;
 
     check-cast v1, Landroidx/datastore/core/FileStorageConnection;
 
     :try_start_0
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto/16 :goto_2
+    goto/16 :goto_3
 
     :catchall_0
     move-exception p2
 
-    goto/16 :goto_5
+    goto/16 :goto_6
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -612,17 +612,17 @@
     :cond_2
     iget-object p0, v1, Landroidx/datastore/core/FileStorageConnection$writeScope$1;->L$2:Ljava/lang/Object;
 
-    check-cast p0, Lbh/a;
+    check-cast p0, Lfh/a;
 
     iget-object p1, v1, Landroidx/datastore/core/FileStorageConnection$writeScope$1;->L$1:Ljava/lang/Object;
 
-    check-cast p1, Lzf/p;
+    check-cast p1, LCf/p;
 
     iget-object v3, v1, Landroidx/datastore/core/FileStorageConnection$writeScope$1;->L$0:Ljava/lang/Object;
 
     check-cast v3, Landroidx/datastore/core/FileStorageConnection;
 
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
     move-object p2, p0
 
@@ -631,7 +631,7 @@
     goto :goto_1
 
     :cond_3
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
     invoke-direct {p0}, Landroidx/datastore/core/FileStorageConnection;->checkNotClosed()V
 
@@ -639,7 +639,7 @@
 
     invoke-direct {p0, p2}, Landroidx/datastore/core/FileStorageConnection;->createParentDirectories(Ljava/io/File;)V
 
-    iget-object p2, p0, Landroidx/datastore/core/FileStorageConnection;->transactionMutex:Lbh/a;
+    iget-object p2, p0, Landroidx/datastore/core/FileStorageConnection;->transactionMutex:Lfh/a;
 
     iput-object p0, v1, Landroidx/datastore/core/FileStorageConnection$writeScope$1;->L$0:Ljava/lang/Object;
 
@@ -649,13 +649,13 @@
 
     iput v5, v1, Landroidx/datastore/core/FileStorageConnection$writeScope$1;->label:I
 
-    invoke-interface {p2, v1}, Lbh/a;->b(Lqf/c;)Ljava/lang/Object;
+    invoke-interface {p2, v1}, Lfh/a;->b(Ltf/c;)Ljava/lang/Object;
 
     move-result-object v3
 
     if-ne v3, v2, :cond_4
 
-    return-object v2
+    goto :goto_2
 
     :cond_4
     :goto_1
@@ -707,7 +707,7 @@
 
     iput v4, v1, Landroidx/datastore/core/FileStorageConnection$writeScope$1;->label:I
 
-    invoke-interface {p1, v5, v1}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v5, v1}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
     :try_end_3
@@ -715,6 +715,7 @@
 
     if-ne p1, v2, :cond_5
 
+    :goto_2
     return-object v2
 
     :cond_5
@@ -726,9 +727,9 @@
 
     move-object p0, v5
 
-    :goto_2
+    :goto_3
     :try_start_4
-    sget-object p2, Lkf/A;->a:Lkf/A;
+    sget-object p2, Lnf/x;->a:Lnf/x;
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
@@ -739,12 +740,12 @@
 
     move-object p0, v6
 
-    goto :goto_3
+    goto :goto_4
 
     :catchall_1
     move-exception p0
 
-    :goto_3
+    :goto_4
     if-nez p0, :cond_8
 
     :try_start_6
@@ -762,7 +763,7 @@
 
     if-eqz p0, :cond_6
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_6
     new-instance p0, Ljava/io/IOException;
@@ -801,7 +802,7 @@
 
     move-object p2, v2
 
-    goto :goto_8
+    goto :goto_9
 
     :catch_0
     move-exception p0
@@ -810,18 +811,18 @@
 
     move-object p2, v2
 
-    goto :goto_7
+    goto :goto_8
 
     :cond_7
-    :goto_4
+    :goto_5
     :try_start_7
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_2
 
-    invoke-interface {v2, v6}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {v2, v6}, Lfh/a;->c(Ljava/lang/Object;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 
@@ -843,21 +844,21 @@
 
     move-object p0, v5
 
-    :goto_5
+    :goto_6
     :try_start_9
     invoke-interface {p0}, Landroidx/datastore/core/Closeable;->close()V
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_4
 
-    goto :goto_6
+    goto :goto_7
 
     :catchall_4
     move-exception p0
 
     :try_start_a
-    invoke-static {p2, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p2, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
-    :goto_6
+    :goto_7
     throw p2
     :try_end_a
     .catch Ljava/io/IOException; {:try_start_a .. :try_end_a} :catch_0
@@ -866,12 +867,12 @@
     :catchall_5
     move-exception p0
 
-    goto :goto_8
+    goto :goto_9
 
     :catch_1
     move-exception p0
 
-    :goto_7
+    :goto_8
     :try_start_b
     invoke-virtual {v3}, Ljava/io/File;->exists()Z
 
@@ -886,8 +887,8 @@
     :try_end_b
     .catchall {:try_start_b .. :try_end_b} :catchall_5
 
-    :goto_8
-    invoke-interface {p2, v6}, Lbh/a;->c(Ljava/lang/Object;)V
+    :goto_9
+    invoke-interface {p2, v6}, Lfh/a;->c(Ljava/lang/Object;)V
 
     throw p0
 .end method

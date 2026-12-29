@@ -31,7 +31,7 @@
         "(Landroid/content/Context;Landroidx/work/WorkerParameters;)V",
         "Landroidx/work/ListenableWorker$Result;",
         "setupAndRunConstraintTrackingWork",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "Landroidx/work/ListenableWorker;",
         "delegate",
         "Landroidx/work/impl/constraints/WorkConstraintsTracker;",
@@ -39,7 +39,7 @@
         "Landroidx/work/impl/model/WorkSpec;",
         "workSpec",
         "runWorker",
-        "(Landroidx/work/ListenableWorker;Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/work/ListenableWorker;Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Lrf/e;)Ljava/lang/Object;",
         "doWork",
         "Landroidx/work/WorkerParameters;",
         "ConstraintUnsatisfiedException",
@@ -78,27 +78,27 @@
     return-void
 .end method
 
-.method public static final synthetic access$runWorker(Landroidx/work/impl/workers/ConstraintTrackingWorker;Landroidx/work/ListenableWorker;Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Lof/e;)Ljava/lang/Object;
+.method public static final synthetic access$runWorker(Landroidx/work/impl/workers/ConstraintTrackingWorker;Landroidx/work/ListenableWorker;Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Lrf/e;)Ljava/lang/Object;
     .locals 0
 
-    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/work/impl/workers/ConstraintTrackingWorker;->runWorker(Landroidx/work/ListenableWorker;Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Lof/e;)Ljava/lang/Object;
+    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/work/impl/workers/ConstraintTrackingWorker;->runWorker(Landroidx/work/ListenableWorker;Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final synthetic access$setupAndRunConstraintTrackingWork(Landroidx/work/impl/workers/ConstraintTrackingWorker;Lof/e;)Ljava/lang/Object;
+.method public static final synthetic access$setupAndRunConstraintTrackingWork(Landroidx/work/impl/workers/ConstraintTrackingWorker;Lrf/e;)Ljava/lang/Object;
     .locals 0
 
-    invoke-direct {p0, p1}, Landroidx/work/impl/workers/ConstraintTrackingWorker;->setupAndRunConstraintTrackingWork(Lof/e;)Ljava/lang/Object;
+    invoke-direct {p0, p1}, Landroidx/work/impl/workers/ConstraintTrackingWorker;->setupAndRunConstraintTrackingWork(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private final runWorker(Landroidx/work/ListenableWorker;Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Lof/e;)Ljava/lang/Object;
+.method private final runWorker(Landroidx/work/ListenableWorker;Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Lrf/e;)Ljava/lang/Object;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -106,7 +106,7 @@
             "Landroidx/work/ListenableWorker;",
             "Landroidx/work/impl/constraints/WorkConstraintsTracker;",
             "Landroidx/work/impl/model/WorkSpec;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/work/ListenableWorker$Result;",
             ">;)",
@@ -139,12 +139,12 @@
     :cond_0
     new-instance v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$runWorker$1;
 
-    invoke-direct {v0, p0, p4}, Landroidx/work/impl/workers/ConstraintTrackingWorker$runWorker$1;-><init>(Landroidx/work/impl/workers/ConstraintTrackingWorker;Lof/e;)V
+    invoke-direct {v0, p0, p4}, Landroidx/work/impl/workers/ConstraintTrackingWorker$runWorker$1;-><init>(Landroidx/work/impl/workers/ConstraintTrackingWorker;Lrf/e;)V
 
     :goto_0
     iget-object p0, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$runWorker$1;->result:Ljava/lang/Object;
 
-    sget-object p4, Lpf/a;->a:Lpf/a;
+    sget-object p4, Lsf/a;->a:Lsf/a;
 
     iget v1, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$runWorker$1;->label:I
 
@@ -154,7 +154,7 @@
 
     if-ne v1, v2, :cond_1
 
-    invoke-static {p0}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p0}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
@@ -168,17 +168,17 @@
     throw p0
 
     :cond_2
-    invoke-static {p0}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p0}, Lnf/j;->b(Ljava/lang/Object;)V
 
     new-instance p0, Landroidx/work/impl/workers/ConstraintTrackingWorker$runWorker$2;
 
     const/4 v1, 0x0
 
-    invoke-direct {p0, p1, p2, p3, v1}, Landroidx/work/impl/workers/ConstraintTrackingWorker$runWorker$2;-><init>(Landroidx/work/ListenableWorker;Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Lof/e;)V
+    invoke-direct {p0, p1, p2, p3, v1}, Landroidx/work/impl/workers/ConstraintTrackingWorker$runWorker$2;-><init>(Landroidx/work/ListenableWorker;Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Lrf/e;)V
 
     iput v2, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$runWorker$1;->label:I
 
-    invoke-static {p0, v0}, LSg/F;->b(Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, v0}, LVg/F;->c(LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -195,12 +195,12 @@
     return-object p0
 .end method
 
-.method private final setupAndRunConstraintTrackingWork(Lof/e;)Ljava/lang/Object;
-    .locals 14
+.method private final setupAndRunConstraintTrackingWork(Lrf/e;)Ljava/lang/Object;
+    .locals 15
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/work/ListenableWorker$Result;",
             ">;)",
@@ -208,72 +208,82 @@
         }
     .end annotation
 
-    instance-of v1, p1, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;
+    move-object/from16 v0, p1
 
-    if-eqz v1, :cond_0
+    instance-of v2, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;
 
-    move-object v1, p1
+    if-eqz v2, :cond_0
 
-    check-cast v1, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;
+    move-object v2, v0
 
-    iget v2, v1, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->label:I
+    check-cast v2, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;
 
-    const/high16 v3, -0x80000000
+    iget v3, v2, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->label:I
 
-    and-int v4, v2, v3
+    const/high16 v4, -0x80000000
 
-    if-eqz v4, :cond_0
+    and-int v5, v3, v4
 
-    sub-int/2addr v2, v3
+    if-eqz v5, :cond_0
 
-    iput v2, v1, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->label:I
+    sub-int/2addr v3, v4
+
+    iput v3, v2, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->label:I
 
     :goto_0
-    move-object v0, v1
+    move-object v6, v2
 
     goto :goto_1
 
     :cond_0
-    new-instance v1, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;
+    new-instance v2, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;
 
-    invoke-direct {v1, p0, p1}, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;-><init>(Landroidx/work/impl/workers/ConstraintTrackingWorker;Lof/e;)V
+    invoke-direct {v2, p0, v0}, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;-><init>(Landroidx/work/impl/workers/ConstraintTrackingWorker;Lrf/e;)V
 
     goto :goto_0
 
     :goto_1
-    iget-object v1, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->result:Ljava/lang/Object;
+    iget-object v0, v6, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->result:Ljava/lang/Object;
 
-    sget-object v8, Lpf/a;->a:Lpf/a;
+    sget-object v7, Lsf/a;->a:Lsf/a;
 
-    iget v2, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->label:I
+    iget v2, v6, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->label:I
 
-    const/4 v9, 0x1
+    const/4 v8, 0x1
 
     if-eqz v2, :cond_2
 
-    if-ne v2, v9, :cond_1
+    if-ne v2, v8, :cond_1
 
-    iget-object v2, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->L$1:Ljava/lang/Object;
+    iget-object v1, v6, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->L$1:Ljava/lang/Object;
 
-    check-cast v2, Landroidx/work/ListenableWorker;
+    check-cast v1, Landroidx/work/ListenableWorker;
 
-    iget-object v0, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->L$0:Ljava/lang/Object;
+    iget-object v2, v6, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->L$0:Ljava/lang/Object;
 
-    move-object v3, v0
-
-    check-cast v3, Landroidx/work/impl/workers/ConstraintTrackingWorker;
+    check-cast v2, Landroidx/work/impl/workers/ConstraintTrackingWorker;
 
     :try_start_0
-    invoke-static {v1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_0
+
+    move-object v14, v2
+
+    move-object v2, v1
+
+    move-object v1, v14
 
     goto/16 :goto_2
 
     :catch_0
     move-exception v0
 
-    move-object v7, v3
+    move-object v14, v2
+
+    move-object v2, v1
+
+    move-object v1, v14
 
     goto/16 :goto_3
 
@@ -287,83 +297,88 @@
     throw v0
 
     :cond_2
-    invoke-static {v1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, Lnf/j;->b(Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Landroidx/work/ListenableWorker;->getInputData()Landroidx/work/Data;
 
-    move-result-object v1
+    move-result-object v0
 
     const-string v2, "androidx.work.impl.workers.ConstraintTrackingWorker.ARGUMENT_CLASS_NAME"
 
-    invoke-virtual {v1, v2}, Landroidx/work/Data;->getString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v2}, Landroidx/work/Data;->getString(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v2
 
-    const-string v2, "No worker to delegate to."
+    const-string v3, "No worker to delegate to."
 
-    const-string v3, "failure()"
+    const-string v4, "failure()"
 
-    if-eqz v1, :cond_e
+    if-eqz v2, :cond_3
 
-    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
+    invoke-interface {v2}, Ljava/lang/CharSequence;->length()I
 
-    move-result v4
+    move-result v0
 
-    if-nez v4, :cond_3
-
-    goto/16 :goto_6
+    if-nez v0, :cond_4
 
     :cond_3
+    move-object v9, v3
+
+    goto/16 :goto_5
+
+    :cond_4
     invoke-virtual {p0}, Landroidx/work/ListenableWorker;->getApplicationContext()Landroid/content/Context;
 
-    move-result-object v4
+    move-result-object v0
 
-    invoke-static {v4}, Landroidx/work/impl/WorkManagerImpl;->getInstance(Landroid/content/Context;)Landroidx/work/impl/WorkManagerImpl;
-
-    move-result-object v4
-
-    const-string v5, "getInstance(applicationContext)"
-
-    invoke-static {v4, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual {v4}, Landroidx/work/impl/WorkManagerImpl;->getWorkDatabase()Landroidx/work/impl/WorkDatabase;
+    invoke-static {v0}, Landroidx/work/impl/WorkManagerImpl;->getInstance(Landroid/content/Context;)Landroidx/work/impl/WorkManagerImpl;
 
     move-result-object v5
 
-    invoke-virtual {v5}, Landroidx/work/impl/WorkDatabase;->workSpecDao()Landroidx/work/impl/model/WorkSpecDao;
+    const-string v0, "getInstance(applicationContext)"
 
-    move-result-object v5
+    invoke-static {v5, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v5}, Landroidx/work/impl/WorkManagerImpl;->getWorkDatabase()Landroidx/work/impl/WorkDatabase;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroidx/work/impl/WorkDatabase;->workSpecDao()Landroidx/work/impl/model/WorkSpecDao;
+
+    move-result-object v0
 
     invoke-virtual {p0}, Landroidx/work/ListenableWorker;->getId()Ljava/util/UUID;
 
-    move-result-object v6
+    move-result-object v9
 
-    invoke-virtual {v6}, Ljava/util/UUID;->toString()Ljava/lang/String;
+    invoke-virtual {v9}, Ljava/util/UUID;->toString()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v9
 
     const-string v10, "id.toString()"
 
-    invoke-static {v6, v10}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, v10}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {v5, v6}, Landroidx/work/impl/model/WorkSpecDao;->getWorkSpec(Ljava/lang/String;)Landroidx/work/impl/model/WorkSpec;
+    invoke-interface {v0, v9}, Landroidx/work/impl/model/WorkSpecDao;->getWorkSpec(Ljava/lang/String;)Landroidx/work/impl/model/WorkSpec;
 
-    move-result-object v5
+    move-result-object v0
 
-    if-nez v5, :cond_4
+    if-nez v0, :cond_5
 
     invoke-static {}, Landroidx/work/ListenableWorker$Result;->failure()Landroidx/work/ListenableWorker$Result;
 
     move-result-object v0
 
-    invoke-static {v0, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-object v0
 
-    :cond_4
-    new-instance v6, Landroidx/work/impl/constraints/WorkConstraintsTracker;
+    :cond_5
+    move-object v9, v3
 
-    invoke-virtual {v4}, Landroidx/work/impl/WorkManagerImpl;->getTrackers()Landroidx/work/impl/constraints/trackers/Trackers;
+    new-instance v3, Landroidx/work/impl/constraints/WorkConstraintsTracker;
+
+    invoke-virtual {v5}, Landroidx/work/impl/WorkManagerImpl;->getTrackers()Landroidx/work/impl/constraints/trackers/Trackers;
 
     move-result-object v10
 
@@ -371,13 +386,13 @@
 
     invoke-static {v10, v11}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {v6, v10}, Landroidx/work/impl/constraints/WorkConstraintsTracker;-><init>(Landroidx/work/impl/constraints/trackers/Trackers;)V
+    invoke-direct {v3, v10}, Landroidx/work/impl/constraints/WorkConstraintsTracker;-><init>(Landroidx/work/impl/constraints/trackers/Trackers;)V
 
-    invoke-virtual {v6, v5}, Landroidx/work/impl/constraints/WorkConstraintsTracker;->areAllConstraintsMet(Landroidx/work/impl/model/WorkSpec;)Z
+    invoke-virtual {v3, v0}, Landroidx/work/impl/constraints/WorkConstraintsTracker;->areAllConstraintsMet(Landroidx/work/impl/model/WorkSpec;)Z
 
     move-result v10
 
-    if-nez v10, :cond_5
+    if-nez v10, :cond_6
 
     invoke-static {}, Landroidx/work/impl/workers/ConstraintTrackingWorkerKt;->access$getTAG$p()Ljava/lang/String;
 
@@ -385,7 +400,7 @@
 
     invoke-static {}, Landroidx/work/Logger;->get()Landroidx/work/Logger;
 
-    move-result-object v2
+    move-result-object v1
 
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -393,17 +408,17 @@
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v1, ". Requesting retry."
+    const-string v2, ". Requesting retry."
 
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-virtual {v2, v0, v1}, Landroidx/work/Logger;->debug(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, v0, v2}, Landroidx/work/Logger;->debug(Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-static {}, Landroidx/work/ListenableWorker$Result;->retry()Landroidx/work/ListenableWorker$Result;
 
@@ -415,7 +430,7 @@
 
     return-object v0
 
-    :cond_5
+    :cond_6
     invoke-static {}, Landroidx/work/impl/workers/ConstraintTrackingWorkerKt;->access$getTAG$p()Ljava/lang/String;
 
     move-result-object v10
@@ -430,7 +445,7 @@
 
     invoke-direct {v12, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v12, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v12, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -453,122 +468,117 @@
 
     iget-object v12, p0, Landroidx/work/impl/workers/ConstraintTrackingWorker;->workerParameters:Landroidx/work/WorkerParameters;
 
-    invoke-virtual {v10, v11, v1, v12}, Landroidx/work/WorkerFactory;->createWorkerWithDefaultFallback(Landroid/content/Context;Ljava/lang/String;Landroidx/work/WorkerParameters;)Landroidx/work/ListenableWorker;
+    invoke-virtual {v10, v11, v2, v12}, Landroidx/work/WorkerFactory;->createWorkerWithDefaultFallback(Landroid/content/Context;Ljava/lang/String;Landroidx/work/WorkerParameters;)Landroidx/work/ListenableWorker;
 
-    move-result-object v10
+    move-result-object v2
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    iget-object v1, p0, Landroidx/work/impl/workers/ConstraintTrackingWorker;->workerParameters:Landroidx/work/WorkerParameters;
+    iget-object v4, p0, Landroidx/work/impl/workers/ConstraintTrackingWorker;->workerParameters:Landroidx/work/WorkerParameters;
 
-    invoke-virtual {v1}, Landroidx/work/WorkerParameters;->getTaskExecutor()Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
+    invoke-virtual {v4}, Landroidx/work/WorkerParameters;->getTaskExecutor()Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
 
-    move-result-object v1
+    move-result-object v4
 
-    invoke-interface {v1}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getMainThreadExecutor()Ljava/util/concurrent/Executor;
+    invoke-interface {v4}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getMainThreadExecutor()Ljava/util/concurrent/Executor;
 
-    move-result-object v1
+    move-result-object v4
 
-    const-string/jumbo v2, "workerParameters.taskExecutor.mainThreadExecutor"
+    const-string/jumbo v5, "workerParameters.taskExecutor.mainThreadExecutor"
 
-    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     :try_start_2
-    invoke-static {v1}, LA3/o2;->c(Ljava/util/concurrent/Executor;)LSg/B;
+    invoke-static {v4}, LGc/h;->f(Ljava/util/concurrent/Executor;)LVg/B;
 
-    move-result-object v11
+    move-result-object v9
 
-    new-instance v12, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$5;
+    move-object v4, v0
 
-    const/4 v13, 0x0
+    new-instance v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$5;
 
-    move-object v1, v12
+    const/4 v5, 0x0
 
-    move-object v2, p0
+    move-object v1, p0
 
-    move-object v3, v10
+    invoke-direct/range {v0 .. v5}, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$5;-><init>(Landroidx/work/impl/workers/ConstraintTrackingWorker;Landroidx/work/ListenableWorker;Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Lrf/e;)V
 
-    move-object v4, v6
+    iput-object p0, v6, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->L$0:Ljava/lang/Object;
 
-    move-object v6, v13
+    iput-object v2, v6, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->L$1:Ljava/lang/Object;
 
-    invoke-direct/range {v1 .. v6}, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$5;-><init>(Landroidx/work/impl/workers/ConstraintTrackingWorker;Landroidx/work/ListenableWorker;Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;Lof/e;)V
+    iput v8, v6, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->label:I
 
-    iput-object p0, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->L$0:Ljava/lang/Object;
+    invoke-static {v0, v9, v6}, LVg/e;->d(LCf/p;Lrf/g;Lrf/e;)Ljava/lang/Object;
 
-    iput-object v10, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->L$1:Ljava/lang/Object;
-
-    iput v9, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$setupAndRunConstraintTrackingWork$1;->label:I
-
-    invoke-static {v12, v11, v0}, LSg/f;->d(Lzf/p;Lof/h;Lof/e;)Ljava/lang/Object;
-
-    move-result-object v1
+    move-result-object v0
     :try_end_2
-    .catch Ljava/util/concurrent/CancellationException; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Ljava/util/concurrent/CancellationException; {:try_start_2 .. :try_end_2} :catch_2
 
-    if-ne v1, v8, :cond_6
+    if-ne v0, v7, :cond_7
 
-    return-object v8
+    return-object v7
 
-    :cond_6
-    move-object v3, p0
-
-    move-object v2, v10
+    :cond_7
+    move-object v1, p0
 
     :goto_2
     :try_start_3
-    check-cast v1, Landroidx/work/ListenableWorker$Result;
+    check-cast v0, Landroidx/work/ListenableWorker$Result;
     :try_end_3
-    .catch Ljava/util/concurrent/CancellationException; {:try_start_3 .. :try_end_3} :catch_0
+    .catch Ljava/util/concurrent/CancellationException; {:try_start_3 .. :try_end_3} :catch_1
 
-    goto :goto_5
+    return-object v0
 
     :catch_1
     move-exception v0
 
-    move-object v7, p0
+    goto :goto_3
 
-    move-object v2, v10
+    :catch_2
+    move-exception v0
+
+    move-object v1, p0
 
     :goto_3
-    invoke-virtual {v7}, Landroidx/work/ListenableWorker;->isStopped()Z
+    invoke-virtual {v1}, Landroidx/work/ListenableWorker;->isStopped()Z
 
-    move-result v1
+    move-result v3
 
-    if-nez v1, :cond_7
+    if-nez v3, :cond_8
 
-    instance-of v1, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$ConstraintUnsatisfiedException;
+    instance-of v3, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$ConstraintUnsatisfiedException;
 
-    if-eqz v1, :cond_a
+    if-eqz v3, :cond_b
 
-    :cond_7
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+    :cond_8
+    sget v3, Landroid/os/Build$VERSION;->SDK_INT:I
 
-    const/16 v3, 0x1f
+    const/16 v4, 0x1f
 
-    if-ge v1, v3, :cond_8
+    if-ge v3, v4, :cond_9
 
     const/16 v1, -0x200
 
     goto :goto_4
 
-    :cond_8
-    invoke-virtual {v7}, Landroidx/work/ListenableWorker;->isStopped()Z
+    :cond_9
+    invoke-virtual {v1}, Landroidx/work/ListenableWorker;->isStopped()Z
 
-    move-result v1
+    move-result v3
 
-    if-eqz v1, :cond_9
+    if-eqz v3, :cond_a
 
-    invoke-virtual {v7}, Landroidx/work/ListenableWorker;->getStopReason()I
+    invoke-virtual {v1}, Landroidx/work/ListenableWorker;->getStopReason()I
 
     move-result v1
 
     goto :goto_4
 
-    :cond_9
+    :cond_a
     instance-of v1, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$ConstraintUnsatisfiedException;
 
-    if-eqz v1, :cond_c
+    if-eqz v1, :cond_d
 
     move-object v1, v0
 
@@ -581,26 +591,25 @@
     :goto_4
     invoke-virtual {v2, v1}, Landroidx/work/ListenableWorker;->stop(I)V
 
-    :cond_a
+    :cond_b
     instance-of v1, v0, Landroidx/work/impl/workers/ConstraintTrackingWorker$ConstraintUnsatisfiedException;
 
-    if-eqz v1, :cond_b
+    if-eqz v1, :cond_c
 
     invoke-static {}, Landroidx/work/ListenableWorker$Result;->retry()Landroidx/work/ListenableWorker$Result;
 
-    move-result-object v1
+    move-result-object v0
 
-    const-string/jumbo v0, "{\n            // there a\u2026throw cancelled\n        }"
+    const-string/jumbo v1, "{\n            // there a\u2026throw cancelled\n        }"
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :goto_5
-    return-object v1
-
-    :cond_b
-    throw v0
+    return-object v0
 
     :cond_c
+    throw v0
+
+    :cond_d
     new-instance v0, Ljava/lang/IllegalStateException;
 
     const-string v1, "Unreachable"
@@ -614,47 +623,46 @@
 
     invoke-static {}, Landroidx/work/impl/workers/ConstraintTrackingWorkerKt;->access$getTAG$p()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v3
 
     invoke-static {}, Landroidx/work/Logger;->get()Landroidx/work/Logger;
 
     move-result-object v6
 
-    invoke-virtual {v6, v5, v2}, Landroidx/work/Logger;->debug(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v6, v3, v9}, Landroidx/work/Logger;->debug(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v4}, Landroidx/work/impl/WorkManagerImpl;->getConfiguration()Landroidx/work/Configuration;
+    invoke-virtual {v5}, Landroidx/work/impl/WorkManagerImpl;->getConfiguration()Landroidx/work/Configuration;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-virtual {v2}, Landroidx/work/Configuration;->getWorkerInitializationExceptionHandler()Landroidx/core/util/Consumer;
+    invoke-virtual {v3}, Landroidx/work/Configuration;->getWorkerInitializationExceptionHandler()Landroidx/core/util/Consumer;
 
-    move-result-object v2
+    move-result-object v3
 
-    if-eqz v2, :cond_d
+    if-eqz v3, :cond_e
 
-    new-instance v4, Landroidx/work/WorkerExceptionInfo;
+    new-instance v5, Landroidx/work/WorkerExceptionInfo;
 
-    iget-object v5, p0, Landroidx/work/impl/workers/ConstraintTrackingWorker;->workerParameters:Landroidx/work/WorkerParameters;
+    iget-object v1, p0, Landroidx/work/impl/workers/ConstraintTrackingWorker;->workerParameters:Landroidx/work/WorkerParameters;
 
-    invoke-direct {v4, v1, v5, v0}, Landroidx/work/WorkerExceptionInfo;-><init>(Ljava/lang/String;Landroidx/work/WorkerParameters;Ljava/lang/Throwable;)V
+    invoke-direct {v5, v2, v1, v0}, Landroidx/work/WorkerExceptionInfo;-><init>(Ljava/lang/String;Landroidx/work/WorkerParameters;Ljava/lang/Throwable;)V
 
     invoke-static {}, Landroidx/work/impl/workers/ConstraintTrackingWorkerKt;->access$getTAG$p()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v2, v4, v0}, Landroidx/work/impl/utils/WorkerExceptionUtilsKt;->safeAccept(Landroidx/core/util/Consumer;Landroidx/work/WorkerExceptionInfo;Ljava/lang/String;)V
+    invoke-static {v3, v5, v0}, Landroidx/work/impl/utils/WorkerExceptionUtilsKt;->safeAccept(Landroidx/core/util/Consumer;Landroidx/work/WorkerExceptionInfo;Ljava/lang/String;)V
 
-    :cond_d
+    :cond_e
     invoke-static {}, Landroidx/work/ListenableWorker$Result;->failure()Landroidx/work/ListenableWorker$Result;
 
     move-result-object v0
 
-    invoke-static {v0, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-object v0
 
-    :cond_e
-    :goto_6
+    :goto_5
     invoke-static {}, Landroidx/work/impl/workers/ConstraintTrackingWorkerKt;->access$getTAG$p()Ljava/lang/String;
 
     move-result-object v0
@@ -663,25 +671,25 @@
 
     move-result-object v1
 
-    invoke-virtual {v1, v0, v2}, Landroidx/work/Logger;->error(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, v0, v9}, Landroidx/work/Logger;->error(Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-static {}, Landroidx/work/ListenableWorker$Result;->failure()Landroidx/work/ListenableWorker$Result;
 
     move-result-object v0
 
-    invoke-static {v0, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
 
 # virtual methods
-.method public doWork(Lof/e;)Ljava/lang/Object;
+.method public doWork(Lrf/e;)Ljava/lang/Object;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/work/ListenableWorker$Result;",
             ">;)",
@@ -697,7 +705,7 @@
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v0}, LA3/o2;->c(Ljava/util/concurrent/Executor;)LSg/B;
+    invoke-static {v0}, LGc/h;->f(Ljava/util/concurrent/Executor;)LVg/B;
 
     move-result-object v0
 
@@ -705,9 +713,9 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, Landroidx/work/impl/workers/ConstraintTrackingWorker$doWork$2;-><init>(Landroidx/work/impl/workers/ConstraintTrackingWorker;Lof/e;)V
+    invoke-direct {v1, p0, v2}, Landroidx/work/impl/workers/ConstraintTrackingWorker$doWork$2;-><init>(Landroidx/work/impl/workers/ConstraintTrackingWorker;Lrf/e;)V
 
-    invoke-static {v1, v0, p1}, LSg/f;->d(Lzf/p;Lof/h;Lof/e;)Ljava/lang/Object;
+    invoke-static {v1, v0, p1}, LVg/e;->d(LCf/p;Lrf/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

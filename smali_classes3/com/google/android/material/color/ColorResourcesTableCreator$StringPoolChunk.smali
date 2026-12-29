@@ -357,7 +357,7 @@
     iget-object v7, p0, Lcom/google/android/material/color/ColorResourcesTableCreator$StringPoolChunk;->styledSpanIndex:Ljava/util/List;
 
     .line 29
-    invoke-static {v4, v3, v7}, LVa/a;->d(IILjava/util/List;)I
+    invoke-static {v4, v3, v7}, LC/T1;->d(IILjava/util/List;)I
 
     move-result v3
 
@@ -445,9 +445,7 @@
     move-result-object p0
 
     :goto_0
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     invoke-direct {v0, p0, p1}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 

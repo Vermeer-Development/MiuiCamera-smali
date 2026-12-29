@@ -143,7 +143,7 @@
     move-object p2, p1
 
     :goto_0
-    invoke-static {p0, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, v1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     return-object p2
 
@@ -156,7 +156,7 @@
     :catchall_1
     move-exception p2
 
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw p2
 .end method

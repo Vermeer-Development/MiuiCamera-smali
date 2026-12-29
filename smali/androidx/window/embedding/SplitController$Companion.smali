@@ -29,7 +29,7 @@
         "context",
         "",
         "staticRuleResourceId",
-        "Lkf/A;",
+        "Lnf/x;",
         "initialize",
         "(Landroid/content/Context;I)V",
         "globalInstance",
@@ -112,7 +112,7 @@
 
     :cond_0
     :goto_0
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -157,7 +157,7 @@
 
     if-nez p1, :cond_0
 
-    sget-object p1, Llf/x;->a:Llf/x;
+    sget-object p1, Lof/y;->a:Lof/y;
 
     :cond_0
     invoke-static {p0, p1}, Landroidx/window/embedding/SplitController;->access$setStaticSplitRules(Landroidx/window/embedding/SplitController;Ljava/util/Set;)V

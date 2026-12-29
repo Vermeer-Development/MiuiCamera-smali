@@ -20,13 +20,13 @@
         "minState",
         "Landroidx/lifecycle/DispatchQueue;",
         "dispatchQueue",
-        "LSg/n0;",
+        "LVg/l0;",
         "parentJob",
         "<init>",
-        "(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Landroidx/lifecycle/DispatchQueue;LSg/n0;)V",
-        "Lkf/A;",
+        "(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Landroidx/lifecycle/DispatchQueue;LVg/l0;)V",
+        "Lnf/x;",
         "handleDestroy",
-        "(LSg/n0;)V",
+        "(LVg/l0;)V",
         "finish",
         "()V",
         "Landroidx/lifecycle/Lifecycle;",
@@ -58,7 +58,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Landroidx/lifecycle/DispatchQueue;LSg/n0;)V
+.method public constructor <init>(Landroidx/lifecycle/Lifecycle;Landroidx/lifecycle/Lifecycle$State;Landroidx/lifecycle/DispatchQueue;LVg/l0;)V
     .locals 1
 
     const-string v0, "lifecycle"
@@ -73,7 +73,7 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "parentJob"
+    const-string/jumbo v0, "parentJob"
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -85,9 +85,9 @@
 
     iput-object p3, p0, Landroidx/lifecycle/LifecycleController;->dispatchQueue:Landroidx/lifecycle/DispatchQueue;
 
-    new-instance p2, Landroidx/lifecycle/c;
+    new-instance p2, Landroidx/lifecycle/b;
 
-    invoke-direct {p2, p0, p4}, Landroidx/lifecycle/c;-><init>(Landroidx/lifecycle/LifecycleController;LSg/n0;)V
+    invoke-direct {p2, p0, p4}, Landroidx/lifecycle/b;-><init>(Landroidx/lifecycle/LifecycleController;LVg/l0;)V
 
     iput-object p2, p0, Landroidx/lifecycle/LifecycleController;->observer:Landroidx/lifecycle/LifecycleEventObserver;
 
@@ -101,40 +101,39 @@
 
     const/4 p1, 0x0
 
-    invoke-interface {p4, p1}, LSg/n0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {p4, p1}, LVg/l0;->a(Ljava/util/concurrent/CancellationException;)V
 
     invoke-virtual {p0}, Landroidx/lifecycle/LifecycleController;->finish()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1, p2}, Landroidx/lifecycle/Lifecycle;->addObserver(Landroidx/lifecycle/LifecycleObserver;)V
 
-    :goto_0
     return-void
 .end method
 
-.method public static synthetic a(Landroidx/lifecycle/LifecycleController;LSg/n0;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+.method public static synthetic a(Landroidx/lifecycle/LifecycleController;LVg/l0;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
     .locals 0
 
-    invoke-static {p0, p1, p2, p3}, Landroidx/lifecycle/LifecycleController;->observer$lambda$0(Landroidx/lifecycle/LifecycleController;LSg/n0;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+    invoke-static {p0, p1, p2, p3}, Landroidx/lifecycle/LifecycleController;->observer$lambda$0(Landroidx/lifecycle/LifecycleController;LVg/l0;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
 
     return-void
 .end method
 
-.method private final handleDestroy(LSg/n0;)V
+.method private final handleDestroy(LVg/l0;)V
     .locals 1
 
     const/4 v0, 0x0
 
-    invoke-interface {p1, v0}, LSg/n0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {p1, v0}, LVg/l0;->a(Ljava/util/concurrent/CancellationException;)V
 
     invoke-virtual {p0}, Landroidx/lifecycle/LifecycleController;->finish()V
 
     return-void
 .end method
 
-.method private static final observer$lambda$0(Landroidx/lifecycle/LifecycleController;LSg/n0;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+.method private static final observer$lambda$0(Landroidx/lifecycle/LifecycleController;LVg/l0;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
     .locals 1
 
     const-string/jumbo v0, "this$0"
@@ -167,11 +166,11 @@
 
     const/4 p2, 0x0
 
-    invoke-interface {p1, p2}, LSg/n0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {p1, p2}, LVg/l0;->a(Ljava/util/concurrent/CancellationException;)V
 
     invoke-virtual {p0}, Landroidx/lifecycle/LifecycleController;->finish()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {p2}, Landroidx/lifecycle/LifecycleOwner;->getLifecycle()Landroidx/lifecycle/Lifecycle;
@@ -194,14 +193,13 @@
 
     invoke-virtual {p0}, Landroidx/lifecycle/DispatchQueue;->pause()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Landroidx/lifecycle/LifecycleController;->dispatchQueue:Landroidx/lifecycle/DispatchQueue;
 
     invoke-virtual {p0}, Landroidx/lifecycle/DispatchQueue;->resume()V
 
-    :goto_0
     return-void
 .end method
 

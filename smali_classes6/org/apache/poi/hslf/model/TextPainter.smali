@@ -238,7 +238,7 @@
 .end method
 
 .method public getTextElements(FLjava/awt/font/FontRenderContext;)[Lorg/apache/poi/hslf/model/TextPainter$TextElement;
-    .locals 23
+    .locals 22
 
     move-object/from16 v0, p0
 
@@ -378,7 +378,7 @@
 
     const-string v2, "; text.length: "
 
-    invoke-static {v5, v1, v2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v1, v2}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -453,11 +453,11 @@
 
     if-le v13, v10, :cond_6
 
-    move/from16 v22, v13
+    move/from16 v21, v13
 
     move v13, v10
 
-    move/from16 v10, v22
+    move/from16 v10, v21
 
     :cond_6
     if-eqz v13, :cond_7
@@ -611,142 +611,144 @@
 
     move-result-object v9
 
-    move-object v13, v8
+    move-object/from16 p2, v2
 
     invoke-virtual {v9}, Ljava/awt/geom/Rectangle2D;->getHeight()D
 
-    move-result-wide v8
+    move-result-wide v1
 
-    double-to-float v8, v8
+    double-to-float v1, v1
 
     invoke-virtual {v12}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->getLineSpacing()I
 
-    move-result v9
+    move-result v2
 
-    if-nez v9, :cond_10
+    if-nez v2, :cond_10
 
-    const/16 v9, 0x64
+    const/16 v2, 0x64
 
     :cond_10
-    new-instance v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;
+    new-instance v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;
 
-    invoke-direct {v15}, Lorg/apache/poi/hslf/model/TextPainter$TextElement;-><init>()V
+    invoke-direct {v9}, Lorg/apache/poi/hslf/model/TextPainter$TextElement;-><init>()V
+
+    if-ltz v2, :cond_11
+
+    invoke-virtual/range {p2 .. p2}, Ljava/awt/font/TextLayout;->getAscent()F
+
+    move-result v15
 
     const/high16 v20, 0x42c80000    # 100.0f
 
-    if-ltz v9, :cond_11
+    int-to-float v13, v2
 
-    invoke-virtual {v2}, Ljava/awt/font/TextLayout;->getAscent()F
+    mul-float/2addr v15, v13
 
-    move-result v21
+    div-float v15, v15, v20
 
-    int-to-float v1, v9
-
-    mul-float v21, v21, v1
-
-    div-float v1, v21, v20
-
-    iput v1, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->ascent:F
+    iput v15, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->ascent:F
 
     goto :goto_7
 
     :cond_11
-    neg-int v1, v9
+    const/high16 v20, 0x42c80000    # 100.0f
 
-    mul-int/lit8 v1, v1, 0x48
+    neg-int v13, v2
 
-    div-int/lit16 v1, v1, 0x240
+    mul-int/lit8 v13, v13, 0x48
 
-    int-to-float v1, v1
+    div-int/lit16 v13, v13, 0x240
 
-    iput v1, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->ascent:F
+    int-to-float v13, v13
+
+    iput v13, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->ascent:F
 
     :goto_7
     invoke-virtual {v12}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->getAlignment()I
 
-    move-result v1
+    move-result v13
 
-    iput v1, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->_align:I
+    iput v13, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->_align:I
 
-    invoke-virtual {v2}, Ljava/awt/font/TextLayout;->getAdvance()F
+    invoke-virtual/range {p2 .. p2}, Ljava/awt/font/TextLayout;->getAdvance()F
 
-    move-result v1
+    move-result v13
 
-    iput v1, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->advance:F
+    iput v13, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->advance:F
 
-    iput v10, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->_textOffset:I
+    iput v10, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->_textOffset:I
 
-    new-instance v1, Ljava/text/AttributedString;
+    new-instance v10, Ljava/text/AttributedString;
 
-    invoke-direct {v1, v3, v5, v6}, Ljava/text/AttributedString;-><init>(Ljava/text/AttributedCharacterIterator;II)V
+    invoke-direct {v10, v3, v5, v6}, Ljava/text/AttributedString;-><init>(Ljava/text/AttributedCharacterIterator;II)V
 
-    iput-object v1, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->_text:Ljava/text/AttributedString;
+    iput-object v10, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->_text:Ljava/text/AttributedString;
 
-    iput v5, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->textStartIndex:I
+    iput v5, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->textStartIndex:I
 
-    iput v6, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->textEndIndex:I
+    iput v6, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->textEndIndex:I
 
     if-eqz v11, :cond_13
 
     invoke-virtual {v12}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->getSpaceBefore()I
 
-    move-result v1
+    move-result v10
 
-    if-ltz v1, :cond_12
+    if-ltz v10, :cond_12
 
-    int-to-float v1, v1
+    int-to-float v10, v10
 
-    mul-float/2addr v1, v8
+    mul-float/2addr v10, v1
 
-    div-float v1, v1, v20
+    div-float v10, v10, v20
 
     goto :goto_8
 
     :cond_12
-    neg-int v1, v1
+    neg-int v10, v10
 
-    mul-int/lit8 v1, v1, 0x48
+    mul-int/lit8 v10, v10, 0x48
 
-    div-int/lit16 v1, v1, 0x240
+    div-int/lit16 v10, v10, 0x240
 
-    int-to-float v1, v1
+    int-to-float v10, v10
 
     :goto_8
-    iget v10, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->ascent:F
+    iget v13, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->ascent:F
 
-    add-float/2addr v10, v1
+    add-float/2addr v13, v10
 
-    iput v10, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->ascent:F
+    iput v13, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->ascent:F
 
     :cond_13
-    if-ltz v9, :cond_14
+    if-ltz v2, :cond_14
 
-    invoke-virtual {v2}, Ljava/awt/font/TextLayout;->getDescent()F
+    invoke-virtual/range {p2 .. p2}, Ljava/awt/font/TextLayout;->getDescent()F
 
-    move-result v1
+    move-result v10
 
-    invoke-virtual {v2}, Ljava/awt/font/TextLayout;->getLeading()F
+    invoke-virtual/range {p2 .. p2}, Ljava/awt/font/TextLayout;->getLeading()F
 
-    move-result v2
+    move-result v13
 
-    add-float/2addr v1, v2
+    add-float/2addr v10, v13
 
-    int-to-float v2, v9
+    int-to-float v2, v2
 
-    mul-float/2addr v1, v2
+    mul-float/2addr v10, v2
 
-    div-float v1, v1, v20
+    div-float v10, v10, v20
 
     goto :goto_9
 
     :cond_14
-    neg-int v1, v9
+    neg-int v2, v2
 
-    mul-int/lit8 v1, v1, 0x48
+    mul-int/lit8 v2, v2, 0x48
 
-    div-int/lit16 v1, v1, 0x240
+    div-int/lit16 v2, v2, 0x240
 
-    int-to-float v1, v1
+    int-to-float v10, v2
 
     :goto_9
     if-eqz v11, :cond_16
@@ -759,30 +761,30 @@
 
     int-to-float v2, v2
 
-    mul-float/2addr v8, v2
+    mul-float/2addr v1, v2
 
-    div-float v8, v8, v20
+    div-float v1, v1, v20
 
     goto :goto_a
 
     :cond_15
-    neg-int v2, v2
+    neg-int v1, v2
 
-    mul-int/lit8 v2, v2, 0x48
+    mul-int/lit8 v1, v1, 0x48
 
-    div-int/lit16 v2, v2, 0x240
+    div-int/lit16 v1, v1, 0x240
 
-    int-to-float v8, v2
+    int-to-float v1, v1
 
     :goto_a
-    iget v2, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->ascent:F
+    iget v2, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->ascent:F
 
-    add-float/2addr v2, v8
+    add-float/2addr v2, v1
 
-    iput v2, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->ascent:F
+    iput v2, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->ascent:F
 
     :cond_16
-    iput v1, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->descent:F
+    iput v10, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->descent:F
 
     invoke-virtual {v12}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->isBullet()Z
 
@@ -815,9 +817,9 @@
 
     if-eqz v2, :cond_18
 
-    sget-object v8, Ljava/awt/font/TextAttribute;->FOREGROUND:Ljava/awt/font/TextAttribute;
+    sget-object v10, Ljava/awt/font/TextAttribute;->FOREGROUND:Ljava/awt/font/TextAttribute;
 
-    invoke-virtual {v1, v8, v2}, Ljava/text/AttributedString;->addAttribute(Ljava/text/AttributedCharacterIterator$Attribute;Ljava/lang/Object;)V
+    invoke-virtual {v1, v10, v2}, Ljava/text/AttributedString;->addAttribute(Ljava/text/AttributedCharacterIterator$Attribute;Ljava/lang/Object;)V
 
     goto :goto_b
 
@@ -826,98 +828,98 @@
 
     invoke-interface {v3, v2}, Ljava/text/AttributedCharacterIterator;->getAttribute(Ljava/text/AttributedCharacterIterator$Attribute;)Ljava/lang/Object;
 
-    move-result-object v8
+    move-result-object v10
 
-    invoke-virtual {v1, v2, v8}, Ljava/text/AttributedString;->addAttribute(Ljava/text/AttributedCharacterIterator$Attribute;Ljava/lang/Object;)V
+    invoke-virtual {v1, v2, v10}, Ljava/text/AttributedString;->addAttribute(Ljava/text/AttributedCharacterIterator$Attribute;Ljava/lang/Object;)V
 
     :goto_b
     invoke-virtual {v12}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->getBulletFont()I
 
     move-result v2
 
-    const/4 v8, -0x1
+    const/4 v10, -0x1
 
-    if-ne v2, v8, :cond_19
+    if-ne v2, v10, :cond_19
 
     invoke-virtual {v12}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->getFontIndex()I
 
     move-result v2
 
     :cond_19
-    iget-object v8, v0, Lorg/apache/poi/hslf/model/TextPainter;->_shape:Lorg/apache/poi/hslf/model/TextShape;
+    iget-object v10, v0, Lorg/apache/poi/hslf/model/TextPainter;->_shape:Lorg/apache/poi/hslf/model/TextShape;
 
-    invoke-virtual {v8}, Lorg/apache/poi/hslf/model/Shape;->getSheet()Lorg/apache/poi/hslf/model/Sheet;
+    invoke-virtual {v10}, Lorg/apache/poi/hslf/model/Shape;->getSheet()Lorg/apache/poi/hslf/model/Sheet;
 
-    move-result-object v8
+    move-result-object v10
 
-    invoke-virtual {v8}, Lorg/apache/poi/hslf/model/Sheet;->getSlideShow()Lorg/apache/poi/hslf/usermodel/SlideShow;
+    invoke-virtual {v10}, Lorg/apache/poi/hslf/model/Sheet;->getSlideShow()Lorg/apache/poi/hslf/usermodel/SlideShow;
 
-    move-result-object v8
+    move-result-object v10
 
-    invoke-virtual {v8, v2}, Lorg/apache/poi/hslf/usermodel/SlideShow;->getFont(I)Lorg/apache/poi/hslf/model/PPFont;
+    invoke-virtual {v10, v2}, Lorg/apache/poi/hslf/usermodel/SlideShow;->getFont(I)Lorg/apache/poi/hslf/model/PPFont;
 
     move-result-object v2
 
-    sget-object v8, Ljava/awt/font/TextAttribute;->FAMILY:Ljava/awt/font/TextAttribute;
+    sget-object v10, Ljava/awt/font/TextAttribute;->FAMILY:Ljava/awt/font/TextAttribute;
 
     invoke-virtual {v2}, Lorg/apache/poi/hslf/model/PPFont;->getFontName()Ljava/lang/String;
 
-    move-result-object v9
+    move-result-object v11
 
-    invoke-virtual {v1, v8, v9}, Ljava/text/AttributedString;->addAttribute(Ljava/text/AttributedCharacterIterator$Attribute;Ljava/lang/Object;)V
+    invoke-virtual {v1, v10, v11}, Ljava/text/AttributedString;->addAttribute(Ljava/text/AttributedCharacterIterator$Attribute;Ljava/lang/Object;)V
 
     invoke-virtual {v12}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->getBulletSize()I
 
-    move-result v9
+    move-result v11
 
     invoke-virtual {v12}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->getFontSize()I
 
-    move-result v10
+    move-result v13
 
-    const/4 v11, -0x1
+    const/4 v15, -0x1
 
-    if-eq v9, v11, :cond_1a
+    if-eq v11, v15, :cond_1a
 
-    mul-int/2addr v10, v9
+    mul-int/2addr v13, v11
 
-    int-to-float v9, v10
+    int-to-float v11, v13
 
-    const v10, 0x3c23d70a    # 0.01f
+    const v13, 0x3c23d70a    # 0.01f
 
-    mul-float/2addr v9, v10
+    mul-float/2addr v11, v13
 
-    invoke-static {v9}, Ljava/lang/Math;->round(F)I
+    invoke-static {v11}, Ljava/lang/Math;->round(F)I
 
-    move-result v10
+    move-result v13
 
     :cond_1a
-    sget-object v9, Ljava/awt/font/TextAttribute;->SIZE:Ljava/awt/font/TextAttribute;
+    sget-object v11, Ljava/awt/font/TextAttribute;->SIZE:Ljava/awt/font/TextAttribute;
 
-    new-instance v11, Ljava/lang/Float;
+    new-instance v15, Ljava/lang/Float;
 
-    int-to-float v10, v10
+    int-to-float v13, v13
 
-    invoke-direct {v11, v10}, Ljava/lang/Float;-><init>(F)V
+    invoke-direct {v15, v13}, Ljava/lang/Float;-><init>(F)V
 
-    invoke-virtual {v1, v9, v11}, Ljava/text/AttributedString;->addAttribute(Ljava/text/AttributedCharacterIterator$Attribute;Ljava/lang/Object;)V
+    invoke-virtual {v1, v11, v15}, Ljava/text/AttributedString;->addAttribute(Ljava/text/AttributedCharacterIterator$Attribute;Ljava/lang/Object;)V
 
-    new-instance v9, Ljava/awt/Font;
+    new-instance v11, Ljava/awt/Font;
 
     invoke-virtual {v2}, Lorg/apache/poi/hslf/model/PPFont;->getFontName()Ljava/lang/String;
 
     move-result-object v2
 
-    const/4 v10, 0x1
+    const/4 v13, 0x1
 
-    const/4 v11, 0x0
+    const/4 v15, 0x0
 
-    invoke-direct {v9, v2, v11, v10}, Ljava/awt/Font;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v2, v15, v13}, Ljava/awt/Font;-><init>(Ljava/lang/String;II)V
 
     invoke-virtual {v12}, Lorg/apache/poi/hslf/usermodel/RichTextRun;->getBulletChar()C
 
     move-result v2
 
-    invoke-virtual {v9, v2}, Ljava/awt/Font;->canDisplay(C)Z
+    invoke-virtual {v11, v2}, Ljava/awt/Font;->canDisplay(C)Z
 
     move-result v2
 
@@ -925,7 +927,7 @@
 
     const-string v2, "Arial"
 
-    invoke-virtual {v1, v8, v2}, Ljava/text/AttributedString;->addAttribute(Ljava/text/AttributedCharacterIterator$Attribute;Ljava/lang/Object;)V
+    invoke-virtual {v1, v10, v2}, Ljava/text/AttributedString;->addAttribute(Ljava/text/AttributedCharacterIterator$Attribute;Ljava/lang/Object;)V
 
     new-instance v2, Ljava/text/AttributedString;
 
@@ -937,9 +939,9 @@
 
     move-result-object v1
 
-    const-string/jumbo v8, "\u25a0"
+    const-string v10, "\u25a0"
 
-    invoke-direct {v2, v8, v1}, Ljava/text/AttributedString;-><init>(Ljava/lang/String;Ljava/util/Map;)V
+    invoke-direct {v2, v10, v1}, Ljava/text/AttributedString;-><init>(Ljava/lang/String;Ljava/util/Map;)V
 
     move-object v1, v2
 
@@ -952,20 +954,18 @@
 
     move-result v2
 
-    const/4 v5, 0x1
+    const/4 v13, 0x1
 
-    if-le v2, v5, :cond_1c
+    if-le v2, v13, :cond_1c
 
-    iput-object v1, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->_bullet:Ljava/text/AttributedString;
+    iput-object v1, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->_bullet:Ljava/text/AttributedString;
 
-    iput v14, v15, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->_bulletOffset:I
+    iput v14, v9, Lorg/apache/poi/hslf/model/TextPainter$TextElement;->_bulletOffset:I
 
     :cond_1c
-    invoke-virtual {v7, v15}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v7, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     move/from16 v1, p1
-
-    move-object v8, v13
 
     goto/16 :goto_6
 
@@ -1015,7 +1015,7 @@
 
     if-nez v1, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     const/4 v2, 0x0
@@ -1376,5 +1376,6 @@
     goto/16 :goto_2
 
     :cond_8
+    :goto_4
     return-void
 .end method

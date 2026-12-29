@@ -467,7 +467,7 @@
     goto :goto_3
 
     :goto_6
-    new-instance v0, Lcom/google/zxing/common/DecoderResult;
+    new-instance v7, Lcom/google/zxing/common/DecoderResult;
 
     invoke-virtual {v1}, Lcom/google/zxing/common/ECIStringBuilder;->toString()Ljava/lang/String;
 
@@ -475,9 +475,9 @@
 
     invoke-virtual {v5}, Ljava/util/ArrayList;->isEmpty()Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_d
+    if-eqz v0, :cond_d
 
     const/4 v5, 0x0
 
@@ -486,15 +486,11 @@
 
     const/4 v11, 0x0
 
-    move-object v7, v0
-
     move-object v8, p0
 
     invoke-direct/range {v7 .. v12}, Lcom/google/zxing/common/DecoderResult;-><init>([BLjava/lang/String;Ljava/util/List;Ljava/lang/String;I)V
 
-    return-object v0
-
-    nop
+    return-object v7
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -528,7 +524,7 @@
 
     if-ne v2, v3, :cond_1
 
-    return-void
+    goto :goto_2
 
     :cond_1
     invoke-virtual {p0, v3}, Lcom/google/zxing/common/BitSource;->readBits(I)I
@@ -539,7 +535,7 @@
 
     if-ne v2, v4, :cond_2
 
-    return-void
+    goto :goto_2
 
     :cond_2
     invoke-virtual {p0, v3}, Lcom/google/zxing/common/BitSource;->readBits(I)I
@@ -637,6 +633,7 @@
 
     if-gtz v2, :cond_0
 
+    :goto_2
     return-void
 .end method
 
@@ -1026,7 +1023,7 @@
 
     if-ne v5, v6, :cond_1
 
-    return-void
+    goto/16 :goto_4
 
     :cond_1
     invoke-virtual {p0, v6}, Lcom/google/zxing/common/BitSource;->readBits(I)I
@@ -1037,7 +1034,7 @@
 
     if-ne v5, v7, :cond_2
 
-    return-void
+    goto/16 :goto_4
 
     :cond_2
     invoke-virtual {p0, v6}, Lcom/google/zxing/common/BitSource;->readBits(I)I
@@ -1228,6 +1225,7 @@
 
     if-gtz v5, :cond_0
 
+    :goto_4
     return-void
 .end method
 
@@ -1282,7 +1280,7 @@
 
     if-gt v0, v1, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     const/4 v0, 0x0
@@ -1290,7 +1288,7 @@
     :goto_0
     const/4 v1, 0x4
 
-    if-ge v0, v1, :cond_5
+    if-ge v0, v1, :cond_4
 
     const/4 v1, 0x6
 
@@ -1300,7 +1298,7 @@
 
     const/16 v2, 0x1f
 
-    if-ne v1, v2, :cond_3
+    if-ne v1, v2, :cond_2
 
     invoke-virtual {p0}, Lcom/google/zxing/common/BitSource;->getBitOffset()I
 
@@ -1310,21 +1308,20 @@
 
     rsub-int/lit8 p1, p1, 0x8
 
-    if-eq p1, v0, :cond_2
+    if-eq p1, v0, :cond_5
 
     invoke-virtual {p0, p1}, Lcom/google/zxing/common/BitSource;->readBits(I)I
 
-    :cond_2
     return-void
 
-    :cond_3
+    :cond_2
     and-int/lit8 v2, v1, 0x20
 
-    if-nez v2, :cond_4
+    if-nez v2, :cond_3
 
     or-int/lit8 v1, v1, 0x40
 
-    :cond_4
+    :cond_3
     int-to-char v1, v1
 
     invoke-virtual {p1, v1}, Lcom/google/zxing/common/ECIStringBuilder;->append(C)V
@@ -1333,13 +1330,15 @@
 
     goto :goto_0
 
-    :cond_5
+    :cond_4
     invoke-virtual {p0}, Lcom/google/zxing/common/BitSource;->available()I
 
     move-result v0
 
     if-gtz v0, :cond_0
 
+    :cond_5
+    :goto_1
     return-void
 .end method
 
@@ -1381,7 +1380,7 @@
 
     if-ne v5, v6, :cond_1
 
-    return-void
+    goto/16 :goto_4
 
     :cond_1
     invoke-virtual {p0, v6}, Lcom/google/zxing/common/BitSource;->readBits(I)I
@@ -1392,7 +1391,7 @@
 
     if-ne v5, v7, :cond_2
 
-    return-void
+    goto/16 :goto_4
 
     :cond_2
     invoke-virtual {p0, v6}, Lcom/google/zxing/common/BitSource;->readBits(I)I
@@ -1594,6 +1593,7 @@
 
     if-gtz v5, :cond_0
 
+    :goto_4
     return-void
 .end method
 
@@ -1646,11 +1646,10 @@
 
     if-ltz p0, :cond_0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     add-int/lit16 p0, p0, 0x100
 
-    :goto_0
     return p0
 .end method

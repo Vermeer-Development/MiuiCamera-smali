@@ -73,20 +73,19 @@
 
     const p1, 0x7f0e0301
 
-    invoke-static {p0, p1, p0, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p0, p1, p0, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const p1, 0x7f0e0302
 
-    invoke-static {p0, p1, p0, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p0, p1, p0, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -127,37 +126,36 @@
 
     const/16 p0, -0x100
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/high16 p0, -0x10000
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const p0, -0xbbbbbc
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const p0, -0x333334
 
-    goto :goto_0
+    return p0
 
     :cond_3
     const p0, -0xff0100
 
-    goto :goto_0
+    return p0
 
     :cond_4
     const p0, -0xffff01
 
-    goto :goto_0
+    return p0
 
     :cond_5
     const p0, -0xff0001
 
-    :goto_0
     return p0
 .end method
 
@@ -332,11 +330,11 @@
     goto :goto_2
 
     :cond_6
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060ab5
 
-    invoke-virtual {v2, v3, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v1}, La0/d;->a(IZ)I
 
     move-result v2
 
@@ -370,7 +368,7 @@
 
     invoke-virtual {p3, v0}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    invoke-static {v2, v1}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v2, v1}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v0
 
@@ -447,7 +445,7 @@
 
     const v0, 0x3f4ccccd    # 0.8f
 
-    invoke-static {v0, p3}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {v0, p3}, LO/h;->j(F[Landroid/view/View;)V
 
     :goto_5
     iget-boolean p2, p2, Lcom/android/camera/data/data/d;->s:Z

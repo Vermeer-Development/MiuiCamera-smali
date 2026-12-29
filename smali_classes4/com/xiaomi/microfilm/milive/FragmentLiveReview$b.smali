@@ -39,14 +39,14 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview$b;->a:Lcom/xiaomi/microfilm/milive/FragmentLiveReview;
 
-    iget v0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->g0:I
+    iget v0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->f0:I
 
     if-eq v0, p1, :cond_0
 
-    iput p1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->g0:I
+    iput p1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->f0:I
 
     :cond_0
-    iget-object p0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->i0:Lio/reactivex/ObservableEmitter;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->h0:Lio/reactivex/ObservableEmitter;
 
     if-eqz p0, :cond_1
 
@@ -65,14 +65,14 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview$b;->a:Lcom/xiaomi/microfilm/milive/FragmentLiveReview;
 
-    iget v0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->j0:I
+    iget v0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->i0:I
 
     if-eq v0, p1, :cond_0
 
-    iput p1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->j0:I
+    iput p1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->i0:I
 
     :cond_0
-    iget-object p0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->l0:Lio/reactivex/ObservableEmitter;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->k0:Lio/reactivex/ObservableEmitter;
 
     if-eqz p0, :cond_1
 

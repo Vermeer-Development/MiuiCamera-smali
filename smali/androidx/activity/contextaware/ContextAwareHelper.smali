@@ -18,7 +18,7 @@
         "()Landroid/content/Context;",
         "Landroidx/activity/contextaware/OnContextAvailableListener;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "addOnContextAvailableListener",
         "(Landroidx/activity/contextaware/OnContextAvailableListener;)V",
         "removeOnContextAvailableListener",

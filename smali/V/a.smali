@@ -1,58 +1,47 @@
-.class public final synthetic LV/a;
+.class public final LV/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LV/a$a;
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic a:LV/b;
+.field public final a:Z
 
-.field public final synthetic b:LV/g;
+.field public final b:Z
+
+.field public final c:Z
+
+.field public final d:I
+
+.field public final e:I
+
+.field public final f:I
 
 
 # direct methods
-.method public synthetic constructor <init>(LV/b;LV/g;)V
+.method public constructor <init>(IIIZZZ)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LV/a;->a:LV/b;
+    iput-boolean p4, p0, LV/a;->a:Z
 
-    iput-object p2, p0, LV/a;->b:LV/g;
+    iput-boolean p5, p0, LV/a;->b:Z
 
-    return-void
-.end method
+    iput-boolean p6, p0, LV/a;->c:Z
 
+    iput p1, p0, LV/a;->d:I
 
-# virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 1
+    iput p2, p0, LV/a;->e:I
 
-    iget-object v0, p0, LV/a;->a:LV/b;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Float;
-
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    iget-object v0, v0, LV/b;->g:Ljava/util/HashMap;
-
-    iget-object p0, p0, LV/a;->b:LV/g;
-
-    iget p0, p0, LV/g;->a:I
-
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p0
-
-    invoke-virtual {v0, p0, p1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    iput p3, p0, LV/a;->f:I
 
     return-void
 .end method

@@ -153,7 +153,7 @@
 
     aget v6, v1, v5
 
-    invoke-static {p0, v6}, Llf/k;->B([II)Z
+    invoke-static {p0, v6}, Lof/l;->K([II)Z
 
     move-result v7
 

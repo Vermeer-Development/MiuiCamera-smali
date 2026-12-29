@@ -13,9 +13,6 @@
 .annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
 .end annotation
 
-.annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
-.end annotation
-
 .annotation system Ldalvik/annotation/MemberClasses;
     value = {
         Lcom/google/common/util/concurrent/ForwardingFuture$SimpleForwardingFuture;
@@ -47,6 +44,8 @@
 # virtual methods
 .method public cancel(Z)Z
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     invoke-virtual {p0}, Lcom/google/common/util/concurrent/ForwardingFuture;->delegate()Ljava/util/concurrent/Future;
 
@@ -85,6 +84,9 @@
     .annotation runtime Lcom/google/common/util/concurrent/ParametricNullness;
     .end annotation
 
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()TV;"
@@ -113,6 +115,9 @@
 .method public get(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Object;
     .locals 0
     .annotation runtime Lcom/google/common/util/concurrent/ParametricNullness;
+    .end annotation
+
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;

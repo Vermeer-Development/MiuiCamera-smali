@@ -28,419 +28,409 @@
 
 # direct methods
 .method public constructor <init>(Lcom/android/camera/module/pano/PanoramaModule;)V
-    .locals 19
+    .locals 11
 
-    move-object/from16 v0, p0
+    iput-object p1, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->e:Lcom/android/camera/module/pano/PanoramaModule;
 
-    move-object/from16 v1, p1
+    invoke-direct {p0}, Lcom/android/camera/panorama/AttachHelper;-><init>()V
 
-    iput-object v1, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->e:Lcom/android/camera/module/pano/PanoramaModule;
+    iget-object v0, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mInitParam:Lcom/android/camera/panorama/MorphoPanoramaGP3$InitParam;
 
-    invoke-direct/range {p0 .. p0}, Lcom/android/camera/panorama/AttachHelper;-><init>()V
+    iget v0, v0, Lcom/android/camera/panorama/MorphoPanoramaGP3$InitParam;->output_rotation:I
 
-    iget-object v2, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mInitParam:Lcom/android/camera/panorama/MorphoPanoramaGP3$InitParam;
+    rem-int/lit16 v0, v0, 0xb4
 
-    iget v2, v2, Lcom/android/camera/panorama/MorphoPanoramaGP3$InitParam;->output_rotation:I
+    const/16 v1, 0x5a
 
-    rem-int/lit16 v2, v2, 0xb4
+    if-ne v0, v1, :cond_0
 
-    const/16 v3, 0x5a
+    iget-object v0, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
 
-    if-ne v2, v3, :cond_0
+    invoke-virtual {v0}, Landroid/util/Size;->getWidth()I
 
-    iget-object v2, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
+    move-result v0
 
-    invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
+    iput v0, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->a:I
 
-    move-result v2
+    iget-object v0, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
 
-    iput v2, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->a:I
+    invoke-virtual {v0}, Landroid/util/Size;->getHeight()I
 
-    iget-object v2, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
+    move-result v0
 
-    invoke-virtual {v2}, Landroid/util/Size;->getHeight()I
-
-    move-result v2
-
-    iput v2, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->b:I
+    iput v0, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->b:I
 
     goto :goto_0
 
     :cond_0
-    iget-object v2, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
+    iget-object v0, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
 
-    invoke-virtual {v2}, Landroid/util/Size;->getHeight()I
+    invoke-virtual {v0}, Landroid/util/Size;->getHeight()I
 
-    move-result v2
+    move-result v0
 
-    iput v2, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->a:I
+    iput v0, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->a:I
 
-    iget-object v2, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
+    iget-object v0, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
 
-    invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
+    invoke-virtual {v0}, Landroid/util/Size;->getWidth()I
 
-    move-result v2
+    move-result v0
 
-    iput v2, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->b:I
+    iput v0, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->b:I
 
     :goto_0
-    new-instance v2, Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v3, "PreviewAttach mPreviewImgWidth = "
+    const-string v1, "PreviewAttach mPreviewImgWidth = "
 
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v3, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->a:I
+    iget v1, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->a:I
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v3, ", mPreviewImgHeight = "
+    const-string v1, ", mPreviewImgHeight = "
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v3, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->b:I
+    iget v1, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->b:I
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v0
 
-    const/4 v3, 0x0
+    const/4 v1, 0x0
 
-    new-array v4, v3, [Ljava/lang/Object;
+    new-array v2, v1, [Ljava/lang/Object;
 
-    const-string v5, "PanoramaModule"
+    const-string v3, "PanoramaModule"
 
-    invoke-static {v5, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->Wc(Lcom/android/camera/module/pano/PanoramaModule;)Lcom/android/camera/panorama/MorphoPanoramaGP3;
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Zc(Lcom/android/camera/module/pano/PanoramaModule;)Lcom/android/camera/panorama/MorphoPanoramaGP3;
 
-    move-result-object v2
+    move-result-object v0
 
-    iget v4, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->a:I
+    iget v2, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->a:I
 
-    iget v6, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->b:I
+    iget v4, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->b:I
 
-    invoke-virtual {v2, v4, v6}, Lcom/android/camera/panorama/MorphoPanoramaGP3;->setPreviewImage(II)I
+    invoke-virtual {v0, v2, v4}, Lcom/android/camera/panorama/MorphoPanoramaGP3;->setPreviewImage(II)I
 
-    move-result v2
+    move-result v0
 
-    if-eqz v2, :cond_1
+    if-eqz v0, :cond_1
 
-    sget-object v4, Ljava/util/Locale;->US:Ljava/util/Locale;
-
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    filled-new-array {v2}, [Ljava/lang/Object;
-
-    move-result-object v2
-
-    const-string v6, "PreviewAttach setPreviewImage error ret:0x%08X"
-
-    invoke-static {v4, v6, v2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v2
-
-    new-array v3, v3, [Ljava/lang/Object;
-
-    invoke-static {v5, v2, v3}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_1
-    sget-object v2, LS3/g$a;->a:LS3/g;
-
-    const-class v3, LV3/I0;
-
-    invoke-virtual {v2, v3}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
-
-    move-result-object v2
-
-    check-cast v2, LV3/I0;
-
-    if-eqz v2, :cond_7
-
-    new-instance v3, Lcom/android/camera/panorama/PositionDetector;
-
-    iget-object v7, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mInitParam:Lcom/android/camera/panorama/MorphoPanoramaGP3$InitParam;
-
-    invoke-interface {v2}, LV3/I0;->Qf()Landroid/view/ViewGroup;
-
-    move-result-object v8
-
-    iget v9, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mPictureWidth:I
-
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->jb(Lcom/android/camera/module/pano/PanoramaModule;)Lcom/android/camera/panorama/direction/DirectionFunction;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Lcom/android/camera/panorama/direction/DirectionFunction;->getDirection()I
-
-    move-result v10
-
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->Rc(Lcom/android/camera/module/pano/PanoramaModule;)I
-
-    move-result v11
-
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->jc(Lcom/android/camera/module/pano/PanoramaModule;)I
-
-    move-result v12
-
-    move-object v6, v3
-
-    invoke-direct/range {v6 .. v12}, Lcom/android/camera/panorama/PositionDetector;-><init>(Lcom/android/camera/panorama/MorphoPanoramaGP3$InitParam;Landroid/view/ViewGroup;IIII)V
-
-    iput-object v3, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->c:Lcom/android/camera/panorama/PositionDetector;
-
-    iget-object v13, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mRoundDetector:Lcom/android/camera/panorama/RoundDetector;
-
-    iget-object v2, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mInitParam:Lcom/android/camera/panorama/MorphoPanoramaGP3$InitParam;
-
-    iget v14, v2, Lcom/android/camera/panorama/MorphoPanoramaGP3$InitParam;->output_rotation:I
-
-    iget v2, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mViewAngleH:F
-
-    iget v3, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mViewAngleV:F
-
-    const/16 v18, 0x0
-
-    const/4 v15, 0x1
-
-    move/from16 v16, v2
-
-    move/from16 v17, v3
-
-    invoke-virtual/range {v13 .. v18}, Lcom/android/camera/panorama/RoundDetector;->setStartPosition(IIFFZ)V
-
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    iget v3, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->b:I
-
-    iget v4, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->a:I
-
-    const/4 v6, 0x0
-
-    if-eqz v2, :cond_3
-
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Landroid/graphics/Bitmap;->getWidth()I
-
-    move-result v2
-
-    if-ne v2, v4, :cond_2
-
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Landroid/graphics/Bitmap;->getHeight()I
-
-    move-result v2
-
-    if-eq v2, v3, :cond_3
-
-    :cond_2
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Landroid/graphics/Bitmap;->recycle()V
-
-    invoke-static {v1, v6}, Lcom/android/camera/module/pano/PanoramaModule;->sf(Lcom/android/camera/module/pano/PanoramaModule;Landroid/graphics/Bitmap;)V
-
-    :cond_3
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_5
-
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Landroid/graphics/Bitmap;->getWidth()I
-
-    move-result v2
-
-    iget-object v7, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
-
-    invoke-virtual {v7}, Landroid/util/Size;->getWidth()I
-
-    move-result v7
-
-    if-ne v2, v7, :cond_4
-
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Landroid/graphics/Bitmap;->getHeight()I
-
-    move-result v2
-
-    iget-object v7, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
-
-    invoke-virtual {v7}, Landroid/util/Size;->getHeight()I
-
-    move-result v7
-
-    if-eq v2, v7, :cond_5
-
-    :cond_4
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Landroid/graphics/Bitmap;->recycle()V
-
-    invoke-static {v1, v6}, Lcom/android/camera/module/pano/PanoramaModule;->oe(Lcom/android/camera/module/pano/PanoramaModule;Landroid/graphics/Bitmap;)V
-
-    :cond_5
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    if-nez v2, :cond_6
-
-    sget-object v2, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
-
-    invoke-static {v4, v3, v2}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    invoke-static {v1, v2}, Lcom/android/camera/module/pano/PanoramaModule;->sf(Lcom/android/camera/module/pano/PanoramaModule;Landroid/graphics/Bitmap;)V
-
-    :cond_6
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    if-nez v2, :cond_7
-
-    iget-object v2, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
-
-    invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
-
-    move-result v2
-
-    iget-object v3, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
-
-    invoke-virtual {v3}, Landroid/util/Size;->getHeight()I
-
-    move-result v3
-
-    sget-object v4, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
-
-    invoke-static {v2, v3, v4}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    invoke-static {v1, v2}, Lcom/android/camera/module/pano/PanoramaModule;->oe(Lcom/android/camera/module/pano/PanoramaModule;Landroid/graphics/Bitmap;)V
-
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Landroid/graphics/Bitmap;->getWidth()I
-
-    move-result v2
-
-    iget v3, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mPictureWidth:I
-
-    mul-int/2addr v2, v3
-
-    iget v3, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mPictureHeight:I
-
-    div-int/2addr v2, v3
-
-    div-int/lit8 v2, v2, 0x2
-
-    iput v2, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->d:I
-
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Landroid/graphics/Bitmap;->getWidth()I
-
-    move-result v2
-
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
-
-    move-result-object v3
-
-    invoke-virtual {v3}, Landroid/graphics/Bitmap;->getHeight()I
-
-    move-result v3
-
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v3
-
-    iget v4, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mPictureWidth:I
-
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v4
-
-    iget v6, v1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mPictureHeight:I
-
-    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v6
-
-    iget v0, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->d:I
+    sget-object v2, Ljava/util/Locale;->US:Ljava/util/Locale;
 
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
 
-    filled-new-array {v2, v3, v4, v6, v0}, [Ljava/lang/Object;
+    filled-new-array {v0}, [Ljava/lang/Object;
 
     move-result-object v0
 
-    const-string v2, "allocateDisplayBuffers: mDispPreviewImage %s x %s mPicture %s x %s mAttachPosOffsetY %s"
+    const-string v4, "PreviewAttach setPreviewImage error ret:0x%08X"
 
-    invoke-static {v5, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v4, v0}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
-    new-instance v0, Landroid/graphics/Canvas;
+    move-result-object v0
 
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    new-array v1, v1, [Ljava/lang/Object;
+
+    invoke-static {v3, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_1
+    sget-object v0, LU3/g$a;->a:LU3/g;
+
+    const-class v1, LX3/I0;
+
+    invoke-virtual {v0, v1}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
+
+    move-result-object v0
+
+    check-cast v0, LX3/I0;
+
+    if-eqz v0, :cond_7
+
+    new-instance v4, Lcom/android/camera/panorama/PositionDetector;
+
+    iget-object v5, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mInitParam:Lcom/android/camera/panorama/MorphoPanoramaGP3$InitParam;
+
+    invoke-interface {v0}, LX3/I0;->Qf()Landroid/view/ViewGroup;
+
+    move-result-object v6
+
+    iget v7, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mPictureWidth:I
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Nb(Lcom/android/camera/module/pano/PanoramaModule;)Lcom/android/camera/panorama/direction/DirectionFunction;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/android/camera/panorama/direction/DirectionFunction;->getDirection()I
+
+    move-result v8
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Wc(Lcom/android/camera/module/pano/PanoramaModule;)I
+
+    move-result v9
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Tc(Lcom/android/camera/module/pano/PanoramaModule;)I
+
+    move-result v10
+
+    invoke-direct/range {v4 .. v10}, Lcom/android/camera/panorama/PositionDetector;-><init>(Lcom/android/camera/panorama/MorphoPanoramaGP3$InitParam;Landroid/view/ViewGroup;IIII)V
+
+    iput-object v4, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->c:Lcom/android/camera/panorama/PositionDetector;
+
+    iget-object v5, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mRoundDetector:Lcom/android/camera/panorama/RoundDetector;
+
+    iget-object v0, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mInitParam:Lcom/android/camera/panorama/MorphoPanoramaGP3$InitParam;
+
+    iget v6, v0, Lcom/android/camera/panorama/MorphoPanoramaGP3$InitParam;->output_rotation:I
+
+    iget v8, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mViewAngleH:F
+
+    iget v9, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mViewAngleV:F
+
+    const/4 v10, 0x0
+
+    const/4 v7, 0x1
+
+    invoke-virtual/range {v5 .. v10}, Lcom/android/camera/panorama/RoundDetector;->setStartPosition(IIFFZ)V
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    iget v1, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->b:I
+
+    iget v2, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->a:I
+
+    const/4 v4, 0x0
+
+    if-eqz v0, :cond_3
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v0
+
+    if-ne v0, v2, :cond_2
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v0
+
+    if-eq v0, v1, :cond_3
+
+    :cond_2
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
+
+    invoke-static {p1, v4}, Lcom/android/camera/module/pano/PanoramaModule;->uf(Lcom/android/camera/module/pano/PanoramaModule;Landroid/graphics/Bitmap;)V
+
+    :cond_3
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_5
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v0
+
+    iget-object v5, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
+
+    invoke-virtual {v5}, Landroid/util/Size;->getWidth()I
+
+    move-result v5
+
+    if-ne v0, v5, :cond_4
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v0
+
+    iget-object v5, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
+
+    invoke-virtual {v5}, Landroid/util/Size;->getHeight()I
+
+    move-result v5
+
+    if-eq v0, v5, :cond_5
+
+    :cond_4
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
+
+    invoke-static {p1, v4}, Lcom/android/camera/module/pano/PanoramaModule;->se(Lcom/android/camera/module/pano/PanoramaModule;Landroid/graphics/Bitmap;)V
+
+    :cond_5
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    if-nez v0, :cond_6
+
+    sget-object v0, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
+
+    invoke-static {v2, v1, v0}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-static {p1, v0}, Lcom/android/camera/module/pano/PanoramaModule;->uf(Lcom/android/camera/module/pano/PanoramaModule;Landroid/graphics/Bitmap;)V
+
+    :cond_6
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    if-nez v0, :cond_7
+
+    iget-object v0, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
+
+    invoke-virtual {v0}, Landroid/util/Size;->getWidth()I
+
+    move-result v0
+
+    iget-object v1, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mThumbnailViewSize:Landroid/util/Size;
+
+    invoke-virtual {v1}, Landroid/util/Size;->getHeight()I
+
+    move-result v1
+
+    sget-object v2, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
+
+    invoke-static {v0, v1, v2}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-static {p1, v0}, Lcom/android/camera/module/pano/PanoramaModule;->se(Lcom/android/camera/module/pano/PanoramaModule;Landroid/graphics/Bitmap;)V
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v0
+
+    iget v1, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mPictureWidth:I
+
+    mul-int/2addr v0, v1
+
+    iget v1, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mPictureHeight:I
+
+    div-int/2addr v0, v1
+
+    div-int/lit8 v0, v0, 0x2
+
+    iput v0, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->d:I
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v1
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    iget v2, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mPictureWidth:I
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    invoke-direct {v0, v2}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
+    iget v4, p1, Lcom/android/camera/module/pano/PanoramaModuleBase;->mPictureHeight:I
 
-    invoke-static {v1, v0}, Lcom/android/camera/module/pano/PanoramaModule;->re(Lcom/android/camera/module/pano/PanoramaModule;Landroid/graphics/Canvas;)V
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    new-instance v0, Landroid/graphics/Paint;
+    move-result-object v4
 
-    invoke-direct {v0}, Landroid/graphics/Paint;-><init>()V
+    iget p0, p0, Lcom/android/camera/module/pano/PanoramaModule$e;->d:I
 
-    invoke-static {v1, v0}, Lcom/android/camera/module/pano/PanoramaModule;->Ce(Lcom/android/camera/module/pano/PanoramaModule;Landroid/graphics/Paint;)V
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    invoke-static/range {p1 .. p1}, Lcom/android/camera/module/pano/PanoramaModule;->ic(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Paint;
+    move-result-object p0
+
+    filled-new-array {v0, v1, v2, v4, p0}, [Ljava/lang/Object;
+
+    move-result-object p0
+
+    const-string v0, "allocateDisplayBuffers: mDispPreviewImage %s x %s mPicture %s x %s mAttachPosOffsetY %s"
+
+    invoke-static {v3, v0, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance p0, Landroid/graphics/Canvas;
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v0
 
-    new-instance v1, Landroid/graphics/PorterDuffXfermode;
+    invoke-direct {p0, v0}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
 
-    sget-object v2, Landroid/graphics/PorterDuff$Mode;->SRC:Landroid/graphics/PorterDuff$Mode;
+    invoke-static {p1, p0}, Lcom/android/camera/module/pano/PanoramaModule;->ve(Lcom/android/camera/module/pano/PanoramaModule;Landroid/graphics/Canvas;)V
 
-    invoke-direct {v1, v2}, Landroid/graphics/PorterDuffXfermode;-><init>(Landroid/graphics/PorterDuff$Mode;)V
+    new-instance p0, Landroid/graphics/Paint;
 
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
+    invoke-direct {p0}, Landroid/graphics/Paint;-><init>()V
+
+    invoke-static {p1, p0}, Lcom/android/camera/module/pano/PanoramaModule;->Ge(Lcom/android/camera/module/pano/PanoramaModule;Landroid/graphics/Paint;)V
+
+    invoke-static {p1}, Lcom/android/camera/module/pano/PanoramaModule;->mc(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Paint;
+
+    move-result-object p0
+
+    new-instance p1, Landroid/graphics/PorterDuffXfermode;
+
+    sget-object v0, Landroid/graphics/PorterDuff$Mode;->SRC:Landroid/graphics/PorterDuff$Mode;
+
+    invoke-direct {p1, v0}, Landroid/graphics/PorterDuffXfermode;-><init>(Landroid/graphics/PorterDuff$Mode;)V
+
+    invoke-virtual {p0, p1}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
 
     :cond_7
     return-void
@@ -455,11 +445,11 @@
 
     iget-object v0, v0, Lcom/android/camera/module/pano/PanoramaModule$e;->e:Lcom/android/camera/module/pano/PanoramaModule;
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Wc(Lcom/android/camera/module/pano/PanoramaModule;)Lcom/android/camera/panorama/MorphoPanoramaGP3;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Zc(Lcom/android/camera/module/pano/PanoramaModule;)Lcom/android/camera/panorama/MorphoPanoramaGP3;
 
     move-result-object v1
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v2
 
@@ -475,7 +465,7 @@
 
     const-string/jumbo v0, "updatePreviewImage: error ret="
 
-    invoke-static {v1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -486,7 +476,7 @@
     return-void
 
     :cond_0
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v1
 
@@ -501,7 +491,7 @@
     return-void
 
     :cond_1
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v1
 
@@ -509,7 +499,7 @@
 
     move-result v1
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v4
 
@@ -517,7 +507,7 @@
 
     move-result v4
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v5
 
@@ -525,7 +515,7 @@
 
     move-result v5
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Jb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Xb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v6
 
@@ -533,7 +523,7 @@
 
     move-result v6
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v7
 
@@ -541,7 +531,7 @@
 
     move-result v7
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v8
 
@@ -560,7 +550,7 @@
     if-gt v5, v6, :cond_3
 
     :cond_2
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v7
 
@@ -568,7 +558,7 @@
 
     move-result v7
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v8
 
@@ -629,7 +619,7 @@
     const/16 v9, 0x5a
 
     :goto_0
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v5
 
@@ -643,11 +633,11 @@
 
     invoke-virtual {v15, v5}, Landroid/graphics/Matrix;->postRotate(F)Z
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v10
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v5
 
@@ -655,7 +645,7 @@
 
     move-result v13
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->xd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->yd(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Bitmap;
 
     move-result-object v5
 
@@ -734,11 +724,11 @@
     invoke-direct {v8, v3, v3, v1, v7}, Landroid/graphics/Rect;-><init>(IIII)V
 
     :goto_1
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Nb(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Canvas;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->lc(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Canvas;
 
     move-result-object v1
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->ic(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Paint;
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->mc(Lcom/android/camera/module/pano/PanoramaModule;)Landroid/graphics/Paint;
 
     move-result-object v0
 
@@ -770,7 +760,7 @@
 .end method
 
 .method public final handleAttachImage()Z
-    .locals 20
+    .locals 18
 
     move-object/from16 v1, p0
 
@@ -785,81 +775,69 @@
     :try_start_0
     iget-object v3, v1, Lcom/android/camera/panorama/AttachHelper;->srcImage:Lcom/android/camera/panorama/CaptureImage;
 
-    invoke-static {v0, v3}, Lcom/android/camera/module/pano/PanoramaModule;->Cf(Lcom/android/camera/module/pano/PanoramaModule;Lcom/android/camera/panorama/CaptureImage;)V
+    invoke-static {v0, v3}, Lcom/android/camera/module/pano/PanoramaModule;->Df(Lcom/android/camera/module/pano/PanoramaModule;Lcom/android/camera/panorama/CaptureImage;)V
 
     const/4 v3, 0x2
 
-    new-array v15, v3, [D
+    new-array v14, v3, [D
 
-    const/4 v14, 0x1
+    const/4 v4, 0x1
 
-    new-array v13, v14, [I
+    new-array v15, v4, [I
 
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Wc(Lcom/android/camera/module/pano/PanoramaModule;)Lcom/android/camera/panorama/MorphoPanoramaGP3;
+    move v5, v4
+
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Zc(Lcom/android/camera/module/pano/PanoramaModule;)Lcom/android/camera/panorama/MorphoPanoramaGP3;
 
     move-result-object v4
 
-    iget-object v5, v1, Lcom/android/camera/panorama/AttachHelper;->byteBuffer:[Ljava/nio/ByteBuffer;
+    iget-object v6, v1, Lcom/android/camera/panorama/AttachHelper;->byteBuffer:[Ljava/nio/ByteBuffer;
 
-    const/4 v12, 0x0
+    const/4 v7, 0x0
 
-    aget-object v6, v5, v12
+    move v8, v5
 
-    aget-object v7, v5, v14
+    aget-object v5, v6, v7
 
-    aget-object v8, v5, v3
+    move-object v9, v6
 
-    iget-object v5, v1, Lcom/android/camera/panorama/AttachHelper;->rowStride:[I
+    aget-object v6, v9, v8
 
-    aget v9, v5, v12
+    aget-object v9, v9, v3
 
-    aget v10, v5, v14
+    iget-object v10, v1, Lcom/android/camera/panorama/AttachHelper;->rowStride:[I
 
-    aget v11, v5, v3
+    move v11, v8
 
-    iget-object v5, v1, Lcom/android/camera/panorama/AttachHelper;->pixelStride:[I
+    aget v8, v10, v7
 
-    aget v16, v5, v12
+    move v12, v7
 
-    aget v17, v5, v14
+    move-object v7, v9
 
-    aget v18, v5, v3
+    aget v9, v10, v11
 
-    move-object v5, v6
+    aget v10, v10, v3
 
-    move-object v6, v7
+    iget-object v13, v1, Lcom/android/camera/panorama/AttachHelper;->pixelStride:[I
 
-    move-object v7, v8
+    move/from16 v16, v11
 
-    move v8, v9
+    aget v11, v13, v12
 
-    move v9, v10
+    move/from16 v17, v12
 
-    move v10, v11
+    aget v12, v13, v16
 
-    move/from16 v11, v16
+    aget v13, v13, v3
 
-    move v3, v12
-
-    move/from16 v12, v17
-
-    move-object/from16 v17, v13
-
-    move/from16 v13, v18
-
-    move/from16 v18, v14
-
-    move-object v14, v15
-
-    move-object/from16 v19, v15
-
-    move-object/from16 v15, v17
+    move/from16 v3, v17
 
     invoke-virtual/range {v4 .. v15}, Lcom/android/camera/panorama/MorphoPanoramaGP3;->attach(Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;IIIIII[D[I)I
 
     const-string v4, "PreviewAttach status=0x%08X"
 
-    aget v5, v17, v3
+    aget v5, v15, v3
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -871,7 +849,7 @@
 
     invoke-static {v2, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    aget v4, v17, v3
+    aget v4, v15, v3
 
     const/16 v5, 0x1000
 
@@ -881,20 +859,20 @@
 
     move-result-object v5
 
-    move v12, v3
+    move v7, v3
 
     const/4 v6, 0x2
 
     :goto_0
-    if-ge v12, v6, :cond_1
+    if-ge v7, v6, :cond_1
 
-    aget v7, v5, v12
+    aget v8, v5, v7
 
-    and-int/2addr v7, v4
+    and-int/2addr v8, v4
 
-    if-eqz v7, :cond_0
+    if-eqz v8, :cond_0
 
-    const-string/jumbo v4, "stop_capture_out_of_range"
+    const-string v4, "stop_capture_out_of_range"
 
     goto :goto_1
 
@@ -904,7 +882,7 @@
     goto/16 :goto_3
 
     :cond_0
-    add-int/lit8 v12, v12, 0x1
+    add-int/lit8 v7, v7, 0x1
 
     goto :goto_0
 
@@ -913,7 +891,7 @@
 
     if-eqz v4, :cond_2
 
-    const-string/jumbo v4, "stop_capture_reverse"
+    const-string v4, "stop_capture_reverse"
 
     goto :goto_1
 
@@ -933,15 +911,15 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/panorama/AttachHelper;->closeSrc()V
+    invoke-virtual {v1}, Lcom/android/camera/panorama/AttachHelper;->closeSrc()V
 
     return v3
 
     :cond_3
     :try_start_1
-    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Hd(Lcom/android/camera/module/pano/PanoramaModule;)V
+    invoke-static {v0}, Lcom/android/camera/module/pano/PanoramaModule;->Ad(Lcom/android/camera/module/pano/PanoramaModule;)V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/module/pano/PanoramaModule$e;->a()V
+    invoke-virtual {v1}, Lcom/android/camera/module/pano/PanoramaModule$e;->a()V
 
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -951,7 +929,7 @@
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    aget-wide v5, v19, v3
+    aget-wide v5, v14, v3
 
     invoke-virtual {v4, v5, v6}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
@@ -959,7 +937,7 @@
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    aget-wide v5, v19, v18
+    aget-wide v5, v14, v16
 
     invoke-virtual {v4, v5, v6}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
@@ -973,21 +951,21 @@
 
     move-result-object v4
 
-    new-instance v5, LA/h0;
+    new-instance v5, LC/d0;
 
     const/16 v6, 0x12
 
-    invoke-direct {v5, v1, v6}, LA/h0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v5, v1, v6}, LC/d0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v4, v5}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     const/4 v4, 0x0
 
-    aget-wide v5, v19, v4
+    aget-wide v5, v14, v4
 
     const/4 v7, 0x1
 
-    aget-wide v8, v19, v7
+    aget-wide v8, v14, v7
 
     iget-object v10, v1, Lcom/android/camera/module/pano/PanoramaModule$e;->c:Lcom/android/camera/panorama/PositionDetector;
 
@@ -999,7 +977,7 @@
 
     const-string v8, "PanoramaModule"
 
-    invoke-static {v5, v6, v8}, LA/H2;->g(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v5, v6, v8}, LC/L;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     if-ne v5, v7, :cond_4
 
@@ -1014,18 +992,18 @@
 
     move-result-object v6
 
-    new-instance v7, LM2/a;
+    new-instance v7, LY5/e;
 
     const/4 v8, 0x1
 
-    invoke-direct {v7, v1, v5, v8}, LM2/a;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v7, v1, v5, v8}, LY5/e;-><init>(Ljava/lang/Object;II)V
 
     invoke-virtual {v6, v7}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :goto_2
     if-eqz v4, :cond_5
 
-    const-string/jumbo v4, "stop_capture_complete"
+    const-string v4, "stop_capture_complete"
 
     iput-object v4, v0, Lcom/android/camera/module/pano/PanoramaModuleBase;->mMistatsStopMode:Ljava/lang/String;
 
@@ -1037,21 +1015,21 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/panorama/AttachHelper;->closeSrc()V
+    invoke-virtual {v1}, Lcom/android/camera/panorama/AttachHelper;->closeSrc()V
 
     return v3
 
     :cond_5
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/panorama/AttachHelper;->closeSrc()V
+    invoke-virtual {v1}, Lcom/android/camera/panorama/AttachHelper;->closeSrc()V
 
     const-string v0, "PreviewAttach attach end"
 
     invoke-static {v2, v0}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    return v18
+    return v16
 
     :goto_3
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/panorama/AttachHelper;->closeSrc()V
+    invoke-virtual {v1}, Lcom/android/camera/panorama/AttachHelper;->closeSrc()V
 
     throw v0
 .end method

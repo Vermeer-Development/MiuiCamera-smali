@@ -347,7 +347,7 @@
 
     if-nez v1, :cond_1
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_1
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -431,17 +431,14 @@
     :cond_6
     if-nez v2, :cond_7
 
-    goto :goto_2
+    return-object v0
 
     :cond_7
     array-length p0, v2
 
     if-ne v5, p0, :cond_8
 
-    move-object v0, v2
-
-    :goto_2
-    return-object v0
+    return-object v2
 
     :cond_8
     invoke-static {v2, v5}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
@@ -451,7 +448,7 @@
     return-object p0
 
     :cond_9
-    :goto_3
+    :goto_2
     array-length p1, p0
 
     invoke-static {p0, p1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;

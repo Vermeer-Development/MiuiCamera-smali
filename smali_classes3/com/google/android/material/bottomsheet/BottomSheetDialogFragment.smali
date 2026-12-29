@@ -60,12 +60,11 @@
 
     invoke-super {p0}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0}, Landroidx/fragment/app/DialogFragment;->dismiss()V
 
-    :goto_0
     return-void
 .end method
 
@@ -95,7 +94,7 @@
 
     invoke-direct {p0}, Lcom/google/android/material/bottomsheet/BottomSheetDialogFragment;->dismissAfterAnimation()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->getDialog()Landroid/app/Dialog;
@@ -125,7 +124,6 @@
 
     invoke-virtual {p1, v0}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->setState(I)V
 
-    :goto_0
     return-void
 .end method
 

@@ -16,698 +16,1177 @@
 
 .field public final l:I
 
-.field public final m:LG5/b;
+.field public final m:Lr6/d;
 
 .field public final n:Z
 
+.field public final o:Ltc/e;
+
+.field public final p:Z
+
 
 # direct methods
-.method public constructor <init>(IIIZZILE5/d;)V
-    .locals 19
+.method public constructor <init>(IIILjava/lang/String;ZZLtc/e;LG5/c;Z)V
+    .locals 26
 
     move-object/from16 v0, p0
 
-    move/from16 v1, p3
+    move/from16 v1, p1
 
-    move/from16 v2, p4
+    move/from16 v2, p2
 
-    move-object/from16 v3, p7
+    move/from16 v3, p3
+
+    move/from16 v4, p5
+
+    move-object/from16 v5, p8
+
+    move/from16 v6, p9
 
     invoke-direct/range {p0 .. p3}, Lcom/android/camera/effect/renders/p;-><init>(III)V
 
-    iput-boolean v2, v0, LG5/a;->n:Z
+    iput-boolean v4, v0, LG5/a;->n:Z
 
-    move/from16 v6, p5
+    move/from16 v11, p6
 
-    iput-boolean v6, v0, Lrc/c;->d:Z
+    iput-boolean v11, v0, Ltc/c;->d:Z
+
+    move-object/from16 v13, p7
+
+    iput-object v13, v0, LG5/a;->o:Ltc/e;
+
+    iput-boolean v6, v0, LG5/a;->p:Z
 
     invoke-static/range {p1 .. p2}, Ljava/lang/Math;->min(II)I
 
-    move-result v4
-
-    int-to-float v4, v4
-
-    const v5, 0x453b8000    # 3000.0f
-
-    div-float v13, v4, v5
-
-    sget-boolean v4, LG5/b;->u:Z
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v14
-
-    const/4 v12, 0x0
-
-    new-array v4, v12, [Ljava/lang/Object;
-
-    const-string v11, "WestCoastDeviceWaterMarkTexture"
-
-    const-string/jumbo v5, "westcoast watermark : E"
-
-    invoke-static {v11, v5, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v4, v3, LE5/d;->a:Ljava/lang/String;
-
-    new-instance v8, LI5/b;
-
-    invoke-direct {v8, v4, v13}, LI5/b;-><init>(Ljava/lang/String;F)V
-
-    iget-object v4, v8, LI5/a;->b:Landroid/text/TextPaint;
-
-    invoke-virtual {v4}, Landroid/graphics/Paint;->getTextSize()F
-
-    move-result v4
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    const-string v7, "newInstance: logoSize="
-
-    invoke-direct {v5, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    const-string v4, ", "
-
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget v4, v8, LI5/a;->c:I
-
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string/jumbo v4, "x"
-
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget v7, v8, LI5/a;->d:I
-
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    new-array v7, v12, [Ljava/lang/Object;
-
-    invoke-static {v11, v5, v7}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    const-string v7, " "
-
-    invoke-direct {v5, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-object v3, v3, LE5/d;->b:Ljava/lang/String;
-
-    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    const-string v5, "  | "
-
-    invoke-virtual {v3, v5}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
-
     move-result v7
 
-    if-nez v7, :cond_0
+    int-to-float v7, v7
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    const v8, 0x453b8000    # 3000.0f
 
-    move-result-object v3
+    div-float v12, v7, v8
 
-    :cond_0
-    new-instance v10, LI5/c;
+    iget-boolean v7, v5, LG5/c;->c:Z
 
-    invoke-direct {v10, v3, v13}, LI5/b;-><init>(Ljava/lang/String;F)V
+    const-string v8, " "
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    iget-object v9, v5, LG5/c;->b:Ljava/lang/String;
 
-    const-string v5, "newInstance: productSize = "
+    if-nez v7, :cond_1
 
-    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iget-boolean v7, v5, LG5/c;->d:Z
 
-    iget v5, v10, LI5/a;->c:I
-
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget v5, v10, LI5/a;->d:I
-
-    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    new-array v5, v12, [Ljava/lang/Object;
-
-    invoke-static {v11, v3, v5}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    new-instance v9, LH5/b;
-
-    invoke-direct {v9}, Ljava/lang/Object;-><init>()V
-
-    sget-object v3, LA9/c;->a:Landroid/content/Context;
-
-    sget v5, LLb/b;->ic_west_coast_icon:I
-
-    invoke-static {v3, v5}, Landroidx/core/content/ContextCompat;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
-
-    move-result-object v3
-
-    iput-object v3, v9, LH5/a;->a:Landroid/graphics/drawable/Drawable;
-
-    const/high16 v3, 0x43340000    # 180.0f
-
-    mul-float/2addr v3, v13
-
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
-
-    move-result v3
-
-    iput v3, v9, LH5/a;->b:I
-
-    const/high16 v3, 0x42980000    # 76.0f
-
-    mul-float/2addr v3, v13
-
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
-
-    move-result v3
-
-    iput v3, v9, LH5/a;->c:I
-
-    const/high16 v3, 0x41500000    # 13.0f
-
-    mul-float/2addr v3, v13
-
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
-
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
-
-    move-result v5
-
-    iput v5, v9, LH5/a;->d:I
-
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
-
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
-
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
-
-    move-result v3
-
-    iput v3, v9, LH5/a;->e:I
-
-    const/4 v3, 0x1
-
-    const/4 v5, 0x0
-
-    move/from16 v7, p6
-
-    if-ne v7, v3, :cond_1
-
-    new-instance v3, LH5/c;
-
-    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
-
-    sget-object v7, LA9/c;->a:Landroid/content/Context;
-
-    sget v12, LLb/b;->ic_west_coast_icon_princess:I
-
-    invoke-static {v7, v12}, Landroidx/core/content/ContextCompat;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
-
-    move-result-object v7
-
-    iput-object v7, v3, LH5/a;->a:Landroid/graphics/drawable/Drawable;
-
-    const/high16 v7, 0x43040000    # 132.0f
-
-    mul-float/2addr v7, v13
-
-    invoke-static {v7}, Ljava/lang/Math;->round(F)I
-
-    move-result v7
-
-    iput v7, v3, LH5/a;->b:I
-
-    const/high16 v7, 0x43020000    # 130.0f
-
-    mul-float/2addr v7, v13
-
-    invoke-static {v7}, Ljava/lang/Math;->round(F)I
-
-    move-result v7
-
-    iput v7, v3, LH5/a;->c:I
-
-    mul-float/2addr v5, v13
-
-    invoke-static {v5}, Ljava/lang/Math;->round(F)I
-
-    const/high16 v5, 0x42700000    # 60.0f
-
-    mul-float/2addr v5, v13
-
-    invoke-static {v5}, Ljava/lang/Math;->round(F)I
-
-    move-result v5
-
-    iput v5, v3, LH5/a;->d:I
-
-    :goto_0
-    move-object v12, v3
-
-    goto :goto_1
-
-    :cond_1
-    new-instance v3, LH5/d;
-
-    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
-
-    sget-object v7, LA9/c;->a:Landroid/content/Context;
-
-    sget v12, LLb/b;->ic_west_coast_icon_queen:I
-
-    invoke-static {v7, v12}, Landroidx/core/content/ContextCompat;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
-
-    move-result-object v7
-
-    iput-object v7, v3, LH5/a;->a:Landroid/graphics/drawable/Drawable;
-
-    const/high16 v7, 0x42e00000    # 112.0f
-
-    mul-float/2addr v7, v13
-
-    invoke-static {v7}, Ljava/lang/Math;->round(F)I
-
-    move-result v7
-
-    iput v7, v3, LH5/a;->b:I
-
-    const/high16 v7, 0x433c0000    # 188.0f
-
-    mul-float/2addr v7, v13
-
-    invoke-static {v7}, Ljava/lang/Math;->round(F)I
-
-    move-result v7
-
-    iput v7, v3, LH5/a;->c:I
-
-    mul-float/2addr v5, v13
-
-    invoke-static {v5}, Ljava/lang/Math;->round(F)I
-
-    const/high16 v5, 0x429c0000    # 78.0f
-
-    mul-float/2addr v5, v13
-
-    invoke-static {v5}, Ljava/lang/Math;->round(F)I
-
-    move-result v5
-
-    iput v5, v3, LH5/a;->d:I
+    if-eqz v7, :cond_0
 
     goto :goto_0
 
-    :goto_1
-    iget v3, v8, LI5/a;->c:I
+    :cond_0
+    iget-object v11, v5, LG5/c;->a:Ljava/lang/String;
 
-    iget v5, v10, LI5/a;->c:I
+    invoke-static {v11}, LF5/g;->c(Ljava/lang/String;)Landroid/graphics/drawable/Drawable;
 
-    add-int/2addr v3, v5
+    move-result-object v7
 
-    iget v5, v9, LH5/a;->e:I
+    move v5, v12
 
-    mul-int/lit8 v5, v5, 0x2
+    invoke-static {v8, v9}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    add-int/2addr v3, v5
+    move-result-object v12
 
-    iget v7, v9, LH5/a;->b:I
+    move-object/from16 v8, p4
 
-    add-int/2addr v3, v7
+    move/from16 v10, p6
 
-    iget v7, v8, LI5/a;->d:I
+    move v9, v5
 
-    iget v6, v9, LH5/a;->c:I
+    invoke-static/range {v7 .. v12}, Lr6/e;->r(Landroid/graphics/drawable/Drawable;Ljava/lang/String;FZLjava/lang/String;Ljava/lang/String;)Lr6/e;
 
-    add-int/2addr v5, v6
+    move-result-object v5
 
-    invoke-static {v7, v5}, Ljava/lang/Math;->max(II)I
+    move v12, v9
+
+    iput-object v5, v0, LG5/a;->m:Lr6/d;
+
+    const/4 v4, 0x0
+
+    goto/16 :goto_3
+
+    :cond_1
+    :goto_0
+    sget-boolean v7, LH5/a;->A:Z
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v10
+
+    const/high16 v7, 0x42980000    # 76.0f
+
+    mul-float/2addr v7, v12
+
+    sget-boolean v15, Lr6/e;->x:Z
+
+    sget-object v15, LQe/b;->a:Ljava/lang/String;
+
+    sget-object v15, LQe/b;->a:Ljava/lang/String;
+
+    const-string v14, "sans-serif-medium"
+
+    const/4 v4, 0x1
+
+    const-string v6, "\'wght\' 630"
+
+    invoke-static {v4, v15, v6, v14}, LQe/b;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/graphics/Typeface;
+
+    move-result-object v4
+
+    invoke-static {v4, v7}, LH5/a;->o(Landroid/graphics/Typeface;F)Landroid/text/TextPaint;
+
+    move-result-object v14
+
+    invoke-virtual {v14}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    move-result-object v4
+
+    iget-object v5, v5, LG5/c;->a:Ljava/lang/String;
+
+    invoke-virtual {v14, v5}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v6
+
+    move-object v15, v5
+
+    float-to-double v5, v6
+
+    invoke-static {v5, v6}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v5
+
+    double-to-int v5, v5
+
+    iget v6, v4, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    iget v4, v4, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    sub-int/2addr v6, v4
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    move-wide/from16 v17, v10
+
+    const-string v10, "newInstance: logoSize="
+
+    invoke-direct {v4, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    const-string v10, ", "
+
+    invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string/jumbo v10, "x"
+
+    invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    const/4 v11, 0x0
+
+    new-array v13, v11, [Ljava/lang/Object;
+
+    const-string v11, "WestCoastDeviceWaterMarkTexture"
+
+    invoke-static {v11, v4, v13}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    const-string v8, " | "
+
+    invoke-virtual {v4, v8}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+
+    move-result v9
+
+    if-nez v9, :cond_2
+
+    invoke-virtual {v4, v8}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    :cond_2
+    invoke-static {}, Lr6/e;->q()Landroid/graphics/Typeface;
+
+    move-result-object v8
+
+    invoke-static {v8, v7}, LH5/a;->o(Landroid/graphics/Typeface;F)Landroid/text/TextPaint;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    move-result-object v8
+
+    invoke-virtual {v7, v4}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result v9
+
+    move-object/from16 v19, v14
+
+    float-to-double v13, v9
+
+    invoke-static {v13, v14}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v13
+
+    double-to-int v9, v13
+
+    iget v13, v8, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    iget v8, v8, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    sub-int/2addr v13, v8
+
+    const-string v8, "newInstance: productSize = "
+
+    invoke-static {v9, v13, v8, v10}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/4 v13, 0x0
+
+    new-array v14, v13, [Ljava/lang/Object;
+
+    invoke-static {v11, v8, v14}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    const/high16 v8, 0x41000000    # 8.0f
+
+    mul-float/2addr v8, v12
+
+    invoke-static {v8}, Ljava/lang/Math;->round(F)I
+
+    move-result v8
+
+    sget-object v13, LB9/c;->a:Landroid/content/Context;
+
+    sget v14, LNb/b;->ic_west_coast:I
+
+    invoke-static {v13, v14}, Landroidx/core/content/ContextCompat;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v13
+
+    const/high16 v14, 0x43ca0000    # 404.0f
+
+    mul-float/2addr v14, v12
+
+    invoke-static {v14}, Ljava/lang/Math;->round(F)I
+
+    move-result v14
+
+    const/high16 v20, 0x42e00000    # 112.0f
+
+    mul-float v20, v20, v12
+
+    move-object/from16 v21, v4
+
+    invoke-static/range {v20 .. v20}, Ljava/lang/Math;->round(F)I
+
+    move-result v4
+
+    add-int v20, v5, v9
+
+    add-int v20, v20, v8
+
+    move-object/from16 p8, v7
+
+    add-int v7, v20, v14
+
+    invoke-static {v6, v4}, Ljava/lang/Math;->max(II)I
+
+    move-result v6
+
+    move-object/from16 v20, v13
+
+    new-instance v13, Ljava/lang/StringBuilder;
+
+    move-object/from16 v22, v15
+
+    const-string v15, "newInstance: ratio="
+
+    invoke-direct {v13, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v13, v12}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    const-string v15, ", logoWidth="
+
+    invoke-virtual {v13, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v13, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v5, ", productWidth="
+
+    invoke-virtual {v13, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v5, ", iconPadding="
+
+    const-string v15, ", iconSize="
+
+    invoke-static {v13, v9, v5, v8, v15}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+
+    const-string v5, ", size = "
+
+    invoke-static {v13, v14, v10, v4, v5}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+
+    invoke-static {v13, v7, v6, v10}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const/4 v13, 0x0
+
+    new-array v9, v13, [Ljava/lang/Object;
+
+    invoke-static {v11, v5, v9}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-static/range {p4 .. p4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v5
 
-    iget v6, v12, LH5/a;->c:I
+    if-eqz v5, :cond_3
 
-    add-int/2addr v5, v6
+    move v15, v8
 
-    iget v6, v12, LH5/a;->d:I
+    move v8, v7
 
-    if-nez v6, :cond_2
+    new-instance v7, LH5/a;
 
-    iget v6, v12, LH5/a;->e:I
+    const/4 v10, 0x1
 
-    :cond_2
-    add-int/2addr v6, v5
+    move/from16 v16, v13
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    move-object/from16 v13, v22
 
-    const-string v7, "newInstance: ratio="
+    move-object/from16 v22, p8
 
-    invoke-direct {v5, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    move v9, v6
 
-    invoke-virtual {v5, v13}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    move-object/from16 v23, v11
 
-    const-string v7, ", logoWidth="
+    move-wide/from16 v5, v17
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move/from16 v11, p6
 
-    iget v7, v8, LI5/a;->c:I
+    move/from16 v18, v4
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    move/from16 v17, v14
 
-    const-string v7, ", productWidth="
+    move/from16 v4, v16
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-object/from16 v14, v19
 
-    iget v7, v10, LI5/a;->c:I
+    move-object/from16 v16, v20
 
-    const-string v2, ", size = "
+    move-object/from16 v19, v21
 
-    invoke-static {v5, v7, v2, v3, v4}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    move-object/from16 v21, p4
 
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    move-object/from16 v20, p8
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-direct/range {v7 .. v22}, LH5/a;-><init>(IIZZFLjava/lang/String;Landroid/text/TextPaint;ILandroid/graphics/drawable/Drawable;IILjava/lang/String;Landroid/text/TextPaint;Ljava/lang/String;Landroid/text/TextPaint;)V
 
-    move-result-object v2
+    move-object/from16 v25, v23
 
-    const/4 v5, 0x0
-
-    new-array v7, v5, [Ljava/lang/Object;
-
-    invoke-static {v11, v2, v7}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    new-instance v2, LI5/d;
-
-    const-string v5, "SPECIAL EDITION"
-
-    invoke-direct {v2, v5, v13}, LI5/b;-><init>(Ljava/lang/String;F)V
-
-    iget v5, v2, LI5/a;->c:I
-
-    iget v7, v2, LI5/a;->d:I
-
-    invoke-static {v3, v5}, Ljava/lang/Math;->max(II)I
-
-    move-result v17
-
-    sget-boolean v3, LG5/b;->u:Z
-
-    if-eqz v3, :cond_3
-
-    const/16 v3, 0xc
-
-    goto :goto_2
+    goto/16 :goto_2
 
     :cond_3
-    const/16 v3, 0x1c
+    move v9, v6
 
-    :goto_2
-    int-to-float v3, v3
+    move v15, v8
 
-    mul-float/2addr v3, v13
+    move-object/from16 v23, v11
 
-    float-to-int v3, v3
+    move-wide/from16 v5, v17
 
-    add-int/2addr v6, v3
+    move-object/from16 v16, v20
 
-    add-int/2addr v6, v7
+    move-object/from16 v20, p8
 
-    const-string v3, "newInstance: secondLineSize = "
+    move/from16 v18, v4
 
-    invoke-static {v5, v7, v3, v4}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    move v8, v7
 
-    move-result-object v3
+    move v4, v13
 
-    const/4 v7, 0x0
+    move/from16 v17, v14
 
-    new-array v4, v7, [Ljava/lang/Object;
+    move-object/from16 v14, v19
 
-    invoke-static {v11, v3, v4}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    move-object/from16 v19, v21
 
-    new-instance v5, LG5/b;
+    move-object/from16 v13, v22
 
-    move-object v3, v5
+    invoke-static {}, Lr6/e;->q()Landroid/graphics/Typeface;
 
-    move/from16 v4, v17
+    move-result-object v7
 
-    move-object v1, v5
+    const/high16 v11, 0x42940000    # 74.0f
 
-    move v5, v6
+    mul-float/2addr v11, v12
 
-    move/from16 v6, p5
+    invoke-static {v7, v11}, LH5/a;->o(Landroid/graphics/Typeface;F)Landroid/text/TextPaint;
 
-    move/from16 v16, v7
+    move-result-object v7
 
-    move v7, v13
+    invoke-virtual {v7}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
 
-    move/from16 v17, v13
+    move-result-object v11
 
-    move-object v13, v11
+    move-object/from16 v4, p4
 
-    move-object v11, v2
+    move/from16 v21, v9
 
-    move/from16 v2, v16
+    invoke-virtual {v7, v4}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
 
-    invoke-direct/range {v3 .. v12}, LG5/b;-><init>(IIZFLI5/b;LH5/b;LI5/c;LI5/d;LH5/a;)V
+    move-result v9
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    move/from16 v22, v12
 
-    const-string/jumbo v4, "westcoast watermark : X  cost="
+    move-object/from16 v24, v13
 
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    float-to-double v12, v9
 
-    const-string v4, "ms"
+    invoke-static {v12, v13}, Ljava/lang/Math;->ceil(D)D
 
-    invoke-static {v14, v15, v4, v3}, LA/X;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    move-result-wide v12
 
-    move-result-object v3
+    double-to-int v9, v12
 
-    new-array v2, v2, [Ljava/lang/Object;
+    iget v12, v11, Landroid/graphics/Paint$FontMetricsInt;->descent:I
 
-    invoke-static {v13, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    iget v11, v11, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
 
-    iput-object v1, v0, LG5/a;->m:LG5/b;
+    sub-int/2addr v12, v11
 
-    invoke-virtual {v1}, Lp6/n;->d()I
+    invoke-static {v8, v9}, Ljava/lang/Math;->max(II)I
 
-    move-result v2
+    move-result v8
 
-    iput v2, v0, LG5/a;->k:I
+    sget-boolean v11, LH5/a;->A:Z
 
-    invoke-virtual {v1}, Lp6/n;->a()I
+    if-eqz v11, :cond_4
 
-    move-result v1
+    const/16 v11, 0xc
 
-    iput v1, v0, LG5/a;->l:I
-
-    const/16 v3, 0xb4
-
-    const/high16 v4, 0x40000000    # 2.0f
-
-    move/from16 v5, p3
-
-    if-eqz v5, :cond_5
-
-    if-ne v5, v3, :cond_4
-
-    goto :goto_3
+    goto :goto_1
 
     :cond_4
-    iget v6, v0, Lrc/c;->b:I
+    const/16 v11, 0x1c
 
-    int-to-float v6, v6
+    :goto_1
+    int-to-float v11, v11
 
-    div-float/2addr v6, v4
+    mul-float v11, v11, v22
 
-    int-to-float v2, v2
+    float-to-int v11, v11
 
-    div-float/2addr v2, v4
+    add-int v11, v21, v11
 
-    sub-float/2addr v6, v2
+    add-int/2addr v11, v12
 
-    invoke-static {v6}, Ljava/lang/Math;->round(F)I
+    const-string v13, "newInstance: secondLineSize = "
 
-    move-result v2
+    invoke-static {v9, v12, v13, v10}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    and-int/lit8 v2, v2, -0x2
+    move-result-object v9
 
-    iput v2, v0, LG5/a;->i:I
+    const/4 v10, 0x0
+
+    new-array v12, v10, [Ljava/lang/Object;
+
+    move-object/from16 v13, v23
+
+    invoke-static {v13, v9, v12}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    move/from16 v12, v22
+
+    move-object/from16 v22, v7
+
+    new-instance v7, LH5/a;
+
+    move v9, v10
+
+    const/4 v10, 0x0
+
+    move-object/from16 v21, v4
+
+    move v4, v9
+
+    move v9, v11
+
+    move-object/from16 v25, v13
+
+    move-object/from16 v13, v24
+
+    move/from16 v11, p6
+
+    invoke-direct/range {v7 .. v22}, LH5/a;-><init>(IIZZFLjava/lang/String;Landroid/text/TextPaint;ILandroid/graphics/drawable/Drawable;IILjava/lang/String;Landroid/text/TextPaint;Ljava/lang/String;Landroid/text/TextPaint;)V
+
+    :goto_2
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    const-string v9, "newInstance: cost="
+
+    invoke-direct {v8, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    const-string v9, "ms"
+
+    invoke-static {v5, v6, v9, v8}, LC/L;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object v5
+
+    new-array v6, v4, [Ljava/lang/Object;
+
+    move-object/from16 v13, v25
+
+    invoke-static {v13, v5, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iput-object v7, v0, LG5/a;->m:Lr6/d;
+
+    :goto_3
+    iget-object v5, v0, LG5/a;->m:Lr6/d;
+
+    invoke-virtual {v5}, Lr6/n;->d()I
+
+    move-result v5
+
+    iput v5, v0, LG5/a;->k:I
+
+    iget-object v6, v0, LG5/a;->m:Lr6/d;
+
+    invoke-virtual {v6}, Lr6/n;->a()I
+
+    move-result v6
+
+    iput v6, v0, LG5/a;->l:I
+
+    const/16 v8, 0x5a
+
+    const/4 v9, 0x3
+
+    const/4 v10, 0x4
+
+    const/4 v11, 0x6
+
+    const/4 v13, 0x7
+
+    const/16 v14, 0x8
+
+    const/high16 v15, 0x42d80000    # 108.0f
+
+    const/high16 v16, 0x43020000    # 130.0f
+
+    const/4 v4, 0x2
+
+    if-eqz p9, :cond_13
+
+    mul-float v16, v16, v12
+
+    invoke-static/range {v16 .. v16}, Ljava/lang/Math;->round(F)I
+
+    move-result v3
+
+    and-int/lit8 v3, v3, -0x2
+
+    mul-float/2addr v15, v12
+
+    invoke-static {v15}, Ljava/lang/Math;->round(F)I
+
+    move-result v12
+
+    and-int/lit8 v12, v12, -0x2
+
+    if-eqz p5, :cond_5
+
+    invoke-static/range {p1 .. p2}, LF5/g;->e(II)I
+
+    move-result v15
 
     goto :goto_4
 
     :cond_5
-    :goto_3
-    iget v6, v0, Lrc/c;->a:I
-
-    int-to-float v6, v6
-
-    div-float/2addr v6, v4
-
-    int-to-float v2, v2
-
-    div-float/2addr v2, v4
-
-    sub-float/2addr v6, v2
-
-    invoke-static {v6}, Ljava/lang/Math;->round(F)I
-
-    move-result v2
-
-    and-int/lit8 v2, v2, -0x2
-
-    iput v2, v0, LG5/a;->i:I
+    const/4 v15, 0x0
 
     :goto_4
-    const/high16 v2, 0x42d80000    # 108.0f
+    if-le v1, v2, :cond_c
 
-    mul-float v2, v2, v17
+    invoke-virtual/range {p7 .. p7}, Ljava/lang/Enum;->ordinal()I
 
-    invoke-static {v2}, Ljava/lang/Math;->round(F)I
+    move-result v7
 
-    move-result v2
+    if-eq v7, v4, :cond_b
 
-    and-int/lit8 v2, v2, -0x2
+    if-eq v7, v9, :cond_6
 
-    iput v2, v0, LG5/a;->j:I
+    if-eq v7, v10, :cond_a
 
-    const/16 v4, 0x10e
+    if-eq v7, v11, :cond_9
 
-    const/16 v6, 0x5a
+    if-eq v7, v13, :cond_8
 
-    if-eqz p4, :cond_9
+    if-eq v7, v14, :cond_7
 
-    if-eq v5, v6, :cond_6
+    sub-int/2addr v1, v3
 
-    if-ne v5, v4, :cond_7
+    sub-int v3, v1, v5
 
     :cond_6
-    move/from16 v5, p1
+    :goto_5
+    add-int/2addr v12, v15
 
-    move/from16 v7, p2
+    goto :goto_7
+
+    :cond_7
+    sub-int/2addr v1, v5
+
+    div-int/lit8 v3, v1, 0x2
 
     goto :goto_5
 
-    :cond_7
-    move/from16 v5, p1
-
-    move/from16 v7, p2
-
-    goto :goto_6
-
-    :goto_5
-    if-le v5, v7, :cond_8
-
-    move/from16 v18, v7
-
-    move v7, v5
-
-    move/from16 v5, v18
-
     :cond_8
-    :goto_6
-    invoke-static {v5, v7}, LD5/f;->e(II)I
+    sub-int/2addr v1, v5
 
-    move-result v8
+    div-int/lit8 v3, v1, 0x2
 
-    if-le v5, v7, :cond_9
+    sub-int v1, v2, v6
 
-    add-int/2addr v2, v8
+    div-int/lit8 v12, v1, 0x2
 
-    iput v2, v0, LG5/a;->j:I
+    goto :goto_7
 
     :cond_9
-    iget v2, v0, Lrc/c;->a:I
+    sub-int/2addr v1, v5
 
-    iget v5, v0, Lrc/c;->b:I
+    div-int/lit8 v3, v1, 0x2
 
-    iget v7, v0, LG5/a;->j:I
+    invoke-static {v2, v12, v6, v15}, LC/H;->b(IIII)I
 
-    iget v8, v0, Lrc/c;->c:I
-
-    if-eqz v8, :cond_d
-
-    if-eq v8, v6, :cond_c
-
-    if-eq v8, v3, :cond_b
-
-    if-eq v8, v4, :cond_a
+    move-result v12
 
     goto :goto_7
 
     :cond_a
-    div-int/lit8 v1, v1, 0x2
+    sub-int/2addr v1, v3
 
-    add-int/2addr v1, v7
+    sub-int v3, v1, v5
 
-    iput v1, v0, LG5/a;->g:I
+    invoke-static {v2, v12, v6, v15}, LC/H;->b(IIII)I
 
-    div-int/lit8 v5, v5, 0x2
-
-    iput v5, v0, LG5/a;->h:I
+    move-result v12
 
     goto :goto_7
 
     :cond_b
-    div-int/lit8 v2, v2, 0x2
+    invoke-static {v2, v12, v6, v15}, LC/H;->b(IIII)I
 
-    iput v2, v0, LG5/a;->g:I
-
-    div-int/lit8 v1, v1, 0x2
-
-    add-int/2addr v1, v7
-
-    iput v1, v0, LG5/a;->h:I
+    move-result v12
 
     goto :goto_7
 
     :cond_c
-    sub-int/2addr v2, v7
+    invoke-virtual/range {p7 .. p7}, Ljava/lang/Enum;->ordinal()I
 
-    div-int/lit8 v1, v1, 0x2
+    move-result v7
 
-    sub-int/2addr v2, v1
+    if-eq v7, v4, :cond_12
 
-    iput v2, v0, LG5/a;->g:I
+    if-eq v7, v9, :cond_11
 
-    div-int/lit8 v5, v5, 0x2
+    if-eq v7, v10, :cond_10
 
-    iput v5, v0, LG5/a;->h:I
+    if-eq v7, v11, :cond_f
+
+    if-eq v7, v13, :cond_e
+
+    if-eq v7, v14, :cond_d
+
+    invoke-static {v1, v3, v5, v15}, LC/H;->b(IIII)I
+
+    move-result v3
 
     goto :goto_7
 
     :cond_d
-    div-int/lit8 v2, v2, 0x2
+    sub-int/2addr v1, v5
 
-    iput v2, v0, LG5/a;->g:I
+    div-int/lit8 v3, v1, 0x2
 
-    sub-int/2addr v5, v7
+    goto :goto_7
 
-    div-int/lit8 v1, v1, 0x2
+    :cond_e
+    sub-int/2addr v1, v5
 
-    sub-int/2addr v5, v1
+    div-int/lit8 v3, v1, 0x2
+
+    sub-int v1, v2, v6
+
+    div-int/lit8 v12, v1, 0x2
+
+    goto :goto_7
+
+    :cond_f
+    sub-int/2addr v1, v5
+
+    div-int/lit8 v3, v1, 0x2
+
+    :goto_6
+    sub-int v1, v2, v12
+
+    sub-int v12, v1, v6
+
+    goto :goto_7
+
+    :cond_10
+    invoke-static {v1, v3, v5, v15}, LC/H;->b(IIII)I
+
+    move-result v3
+
+    goto :goto_6
+
+    :cond_11
+    add-int/2addr v3, v15
+
+    goto :goto_7
+
+    :cond_12
+    add-int/2addr v3, v15
+
+    goto :goto_6
+
+    :goto_7
+    new-instance v1, Landroid/util/Pair;
+
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-static {v12}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    invoke-direct {v1, v2, v3}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    goto/16 :goto_d
+
+    :cond_13
+    mul-float v16, v16, v12
+
+    invoke-static/range {v16 .. v16}, Ljava/lang/Math;->round(F)I
+
+    move-result v7
+
+    and-int/lit8 v7, v7, -0x2
+
+    mul-float/2addr v15, v12
+
+    invoke-static {v15}, Ljava/lang/Math;->round(F)I
+
+    move-result v12
+
+    and-int/lit8 v12, v12, -0x2
+
+    invoke-static/range {p1 .. p2}, Ljava/lang/Math;->min(II)I
+
+    move-result v15
+
+    invoke-static/range {p1 .. p2}, Ljava/lang/Math;->max(II)I
+
+    move-result v16
+
+    if-eqz p5, :cond_14
+
+    invoke-static/range {p1 .. p2}, LF5/g;->e(II)I
+
+    move-result v1
+
+    goto :goto_8
+
+    :cond_14
+    const/4 v1, 0x0
+
+    :goto_8
+    if-eq v3, v8, :cond_1c
+
+    const/16 v2, 0x10e
+
+    if-ne v3, v2, :cond_15
+
+    goto :goto_a
+
+    :cond_15
+    invoke-virtual/range {p7 .. p7}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v2
+
+    if-eq v2, v4, :cond_1b
+
+    if-eq v2, v9, :cond_16
+
+    if-eq v2, v10, :cond_1a
+
+    if-eq v2, v11, :cond_19
+
+    if-eq v2, v13, :cond_18
+
+    if-eq v2, v14, :cond_17
+
+    sub-int v16, v16, v7
+
+    sub-int v7, v16, v5
+
+    :cond_16
+    :goto_9
+    add-int/2addr v12, v1
+
+    goto :goto_c
+
+    :cond_17
+    sub-int v16, v16, v5
+
+    div-int/lit8 v7, v16, 0x2
+
+    goto :goto_9
+
+    :cond_18
+    sub-int v16, v16, v5
+
+    div-int/lit8 v7, v16, 0x2
+
+    sub-int/2addr v15, v6
+
+    div-int/lit8 v12, v15, 0x2
+
+    goto :goto_c
+
+    :cond_19
+    sub-int v16, v16, v5
+
+    div-int/lit8 v7, v16, 0x2
+
+    invoke-static {v15, v12, v6, v1}, LC/H;->b(IIII)I
+
+    move-result v12
+
+    goto :goto_c
+
+    :cond_1a
+    sub-int v16, v16, v7
+
+    sub-int v7, v16, v5
+
+    invoke-static {v15, v12, v6, v1}, LC/H;->b(IIII)I
+
+    move-result v12
+
+    goto :goto_c
+
+    :cond_1b
+    invoke-static {v15, v12, v6, v1}, LC/H;->b(IIII)I
+
+    move-result v12
+
+    goto :goto_c
+
+    :cond_1c
+    :goto_a
+    invoke-virtual/range {p7 .. p7}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v2
+
+    if-eq v2, v4, :cond_22
+
+    if-eq v2, v9, :cond_21
+
+    if-eq v2, v10, :cond_20
+
+    if-eq v2, v11, :cond_1f
+
+    if-eq v2, v13, :cond_1e
+
+    if-eq v2, v14, :cond_1d
+
+    invoke-static {v15, v7, v5, v1}, LC/H;->b(IIII)I
+
+    move-result v7
+
+    goto :goto_c
+
+    :cond_1d
+    sub-int/2addr v15, v5
+
+    div-int/lit8 v7, v15, 0x2
+
+    goto :goto_c
+
+    :cond_1e
+    sub-int/2addr v15, v5
+
+    div-int/lit8 v7, v15, 0x2
+
+    sub-int v16, v16, v6
+
+    div-int/lit8 v12, v16, 0x2
+
+    goto :goto_c
+
+    :cond_1f
+    sub-int/2addr v15, v5
+
+    div-int/lit8 v7, v15, 0x2
+
+    :goto_b
+    sub-int v16, v16, v12
+
+    sub-int v12, v16, v6
+
+    goto :goto_c
+
+    :cond_20
+    invoke-static {v15, v7, v5, v1}, LC/H;->b(IIII)I
+
+    move-result v7
+
+    goto :goto_b
+
+    :cond_21
+    add-int/2addr v7, v1
+
+    goto :goto_c
+
+    :cond_22
+    add-int/2addr v7, v1
+
+    goto :goto_b
+
+    :goto_c
+    new-instance v1, Landroid/util/Pair;
+
+    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-static {v12}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v3
+
+    invoke-direct {v1, v2, v3}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    :goto_d
+    iget-object v2, v1, Landroid/util/Pair;->first:Ljava/lang/Object;
+
+    check-cast v2, Ljava/lang/Integer;
+
+    invoke-virtual {v2}, Ljava/lang/Integer;->intValue()I
+
+    move-result v2
+
+    iput v2, v0, LG5/a;->i:I
+
+    iget-object v1, v1, Landroid/util/Pair;->second:Ljava/lang/Object;
+
+    check-cast v1, Ljava/lang/Integer;
+
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+
+    move-result v1
+
+    iput v1, v0, LG5/a;->j:I
+
+    iget-boolean v3, v0, Ltc/c;->d:Z
+
+    iget v7, v0, Ltc/c;->c:I
+
+    iget v9, v0, Ltc/c;->b:I
+
+    iget v10, v0, Ltc/c;->a:I
+
+    const/16 v11, 0xb4
+
+    if-eqz v3, :cond_27
+
+    if-eqz v7, :cond_26
+
+    if-eq v7, v8, :cond_25
+
+    if-eq v7, v11, :cond_24
+
+    const/16 v3, 0x10e
+
+    if-eq v7, v3, :cond_23
+
+    goto :goto_e
+
+    :cond_23
+    div-int/2addr v6, v4
+
+    add-int/2addr v6, v1
+
+    iput v6, v0, LG5/a;->g:I
+
+    div-int/2addr v5, v4
+
+    add-int/2addr v5, v2
 
     iput v5, v0, LG5/a;->h:I
 
-    :goto_7
-    const-string v1, "WestCoastDeviceWaterMark"
+    goto :goto_e
 
-    invoke-virtual/range {p0 .. p0}, LG5/a;->toString()Ljava/lang/String;
+    :cond_24
+    sub-int/2addr v10, v2
+
+    div-int/2addr v5, v4
+
+    sub-int/2addr v10, v5
+
+    iput v10, v0, LG5/a;->g:I
+
+    div-int/2addr v6, v4
+
+    add-int/2addr v6, v1
+
+    iput v6, v0, LG5/a;->h:I
+
+    goto :goto_e
+
+    :cond_25
+    sub-int/2addr v10, v1
+
+    div-int/2addr v6, v4
+
+    sub-int/2addr v10, v6
+
+    iput v10, v0, LG5/a;->g:I
+
+    sub-int/2addr v9, v2
+
+    div-int/2addr v5, v4
+
+    sub-int/2addr v9, v5
+
+    iput v9, v0, LG5/a;->h:I
+
+    goto :goto_e
+
+    :cond_26
+    div-int/2addr v5, v4
+
+    add-int/2addr v5, v2
+
+    iput v5, v0, LG5/a;->g:I
+
+    sub-int/2addr v9, v1
+
+    div-int/2addr v6, v4
+
+    sub-int/2addr v9, v6
+
+    iput v9, v0, LG5/a;->h:I
+
+    goto :goto_e
+
+    :cond_27
+    if-eqz v7, :cond_2b
+
+    if-eq v7, v8, :cond_2a
+
+    if-eq v7, v11, :cond_29
+
+    const/16 v3, 0x10e
+
+    if-eq v7, v3, :cond_28
+
+    goto :goto_e
+
+    :cond_28
+    div-int/2addr v6, v4
+
+    add-int/2addr v6, v1
+
+    iput v6, v0, LG5/a;->g:I
+
+    sub-int/2addr v9, v2
+
+    div-int/2addr v5, v4
+
+    sub-int/2addr v9, v5
+
+    iput v9, v0, LG5/a;->h:I
+
+    goto :goto_e
+
+    :cond_29
+    div-int/2addr v5, v4
+
+    add-int/2addr v5, v2
+
+    iput v5, v0, LG5/a;->g:I
+
+    div-int/2addr v6, v4
+
+    add-int/2addr v6, v1
+
+    iput v6, v0, LG5/a;->h:I
+
+    goto :goto_e
+
+    :cond_2a
+    sub-int/2addr v10, v1
+
+    div-int/2addr v6, v4
+
+    sub-int/2addr v10, v6
+
+    iput v10, v0, LG5/a;->g:I
+
+    div-int/2addr v5, v4
+
+    add-int/2addr v5, v2
+
+    iput v5, v0, LG5/a;->h:I
+
+    goto :goto_e
+
+    :cond_2b
+    sub-int/2addr v10, v2
+
+    div-int/2addr v5, v4
+
+    sub-int/2addr v10, v5
+
+    iput v10, v0, LG5/a;->g:I
+
+    sub-int/2addr v9, v1
+
+    div-int/2addr v6, v4
+
+    sub-int/2addr v9, v6
+
+    iput v9, v0, LG5/a;->h:I
+
+    :goto_e
+    const-string v1, "DeviceWaterMark"
+
+    invoke-virtual {v0}, LG5/a;->toString()Ljava/lang/String;
 
     move-result-object v0
 
@@ -753,20 +1232,20 @@
 .method public final e()V
     .locals 0
 
-    iget-object p0, p0, LG5/a;->m:LG5/b;
+    iget-object p0, p0, LG5/a;->m:Lr6/d;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lp6/n;->h()V
+    invoke-virtual {p0}, Lr6/n;->h()V
 
     :cond_0
     return-void
 .end method
 
-.method public final f()Lp6/b;
+.method public final f()Lr6/b;
     .locals 0
 
-    iget-object p0, p0, LG5/a;->m:LG5/b;
+    iget-object p0, p0, LG5/a;->m:Lr6/d;
 
     return-object p0
 .end method
@@ -776,11 +1255,11 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "WestCoastDeviceWaterMark{pictureWidth="
+    const-string v1, "DeviceWaterMark{pictureWidth="
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v1, p0, Lrc/c;->a:I
+    iget v1, p0, Ltc/c;->a:I
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -788,7 +1267,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v1, p0, Lrc/c;->b:I
+    iget v1, p0, Ltc/c;->b:I
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -796,7 +1275,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v1, p0, Lrc/c;->c:I
+    iget v1, p0, Ltc/c;->c:I
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -852,7 +1331,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-boolean v1, p0, Lrc/c;->d:Z
+    iget-boolean v1, p0, Ltc/c;->d:Z
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -860,7 +1339,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, LG5/a;->m:LG5/b;
+    iget-object v1, p0, LG5/a;->m:Lr6/d;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -868,11 +1347,27 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-boolean p0, p0, LG5/a;->n:Z
+    iget-boolean v1, p0, LG5/a;->n:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mDevicePosition="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, LG5/a;->o:Ltc/e;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", mJpegDataIsRotated="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean p0, p0, LG5/a;->p:Z
 
     const/16 v1, 0x7d
 
-    invoke-static {v0, p0, v1}, Landroidx/appcompat/app/h;->l(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LAc/d0;->j(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
 
     move-result-object p0
 

@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtCompatible;
 .end annotation
 
@@ -123,6 +120,8 @@
 .field public static final JPEG:Lcom/google/common/net/MediaType;
 
 .field public static final JSON_UTF_8:Lcom/google/common/net/MediaType;
+
+.field public static final JWT:Lcom/google/common/net/MediaType;
 
 .field public static final KEY_ARCHIVE:Lcom/google/common/net/MediaType;
 
@@ -327,18 +326,12 @@
             ">;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private final subtype:Ljava/lang/String;
 
 .field private toString:Ljava/lang/String;
     .annotation runtime Lcom/google/errorprone/annotations/concurrent/LazyInit;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -983,6 +976,14 @@
 
     sput-object v0, Lcom/google/common/net/MediaType;->JSON_UTF_8:Lcom/google/common/net/MediaType;
 
+    const-string v0, "jwt"
+
+    invoke-static {v5, v0}, Lcom/google/common/net/MediaType;->createConstant(Ljava/lang/String;Ljava/lang/String;)Lcom/google/common/net/MediaType;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/google/common/net/MediaType;->JWT:Lcom/google/common/net/MediaType;
+
     const-string v0, "manifest+json"
 
     invoke-static {v5, v0}, Lcom/google/common/net/MediaType;->createConstantUtf8(Ljava/lang/String;Ljava/lang/String;)Lcom/google/common/net/MediaType;
@@ -1197,7 +1198,7 @@
 
     sput-object v0, Lcom/google/common/net/MediaType;->RDF_XML_UTF_8:Lcom/google/common/net/MediaType;
 
-    const-string/jumbo v0, "rtf"
+    const-string v0, "rtf"
 
     invoke-static {v5, v0}, Lcom/google/common/net/MediaType;->createConstantUtf8(Ljava/lang/String;Ljava/lang/String;)Lcom/google/common/net/MediaType;
 
@@ -1375,18 +1376,10 @@
     return-void
 .end method
 
-.method public static synthetic access$000()Lcom/google/common/base/CharMatcher;
-    .locals 1
-
-    sget-object v0, Lcom/google/common/net/MediaType;->TOKEN_MATCHER:Lcom/google/common/base/CharMatcher;
-
-    return-object v0
-.end method
-
-.method public static synthetic access$100(Ljava/lang/String;)Ljava/lang/String;
+.method public static synthetic a(Ljava/lang/String;)Ljava/lang/String;
     .locals 0
 
-    invoke-static {p0}, Lcom/google/common/net/MediaType;->escapeAndQuote(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/google/common/net/MediaType;->lambda$computeToString$0(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1404,7 +1397,7 @@
 .end method
 
 .method private computeToString()Ljava/lang/String;
-    .locals 3
+    .locals 2
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -1434,13 +1427,13 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, Lcom/google/common/net/MediaType;->parameters:Lcom/google/common/collect/ImmutableListMultimap;
+    iget-object p0, p0, Lcom/google/common/net/MediaType;->parameters:Lcom/google/common/collect/ImmutableListMultimap;
 
-    new-instance v2, Lcom/google/common/net/MediaType$2;
+    new-instance v1, Lcom/google/common/net/a;
 
-    invoke-direct {v2, p0}, Lcom/google/common/net/MediaType$2;-><init>(Lcom/google/common/net/MediaType;)V
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {v1, v2}, Lcom/google/common/collect/Multimaps;->transformValues(Lcom/google/common/collect/ListMultimap;Lcom/google/common/base/Function;)Lcom/google/common/collect/ListMultimap;
+    invoke-static {p0, v1}, Lcom/google/common/collect/Multimaps;->transformValues(Lcom/google/common/collect/ListMultimap;Lcom/google/common/base/Function;)Lcom/google/common/collect/ListMultimap;
 
     move-result-object p0
 
@@ -1809,6 +1802,33 @@
     return-object p0
 .end method
 
+.method private static synthetic lambda$computeToString$0(Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    sget-object v0, Lcom/google/common/net/MediaType;->TOKEN_MATCHER:Lcom/google/common/base/CharMatcher;
+
+    invoke-virtual {v0, p0}, Lcom/google/common/base/CharMatcher;->matchesAllOf(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    return-object p0
+
+    :cond_0
+    invoke-static {p0}, Lcom/google/common/net/MediaType;->escapeAndQuote(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method private static normalizeParameterValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     .locals 2
 
@@ -1836,7 +1856,9 @@
 
     invoke-static {p1}, Lcom/google/common/base/Ascii;->toLowerCase(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object p1
@@ -1881,17 +1903,19 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lcom/google/common/net/MediaType;->parameters:Lcom/google/common/collect/ImmutableListMultimap;
+    iget-object p0, p0, Lcom/google/common/net/MediaType;->parameters:Lcom/google/common/collect/ImmutableListMultimap;
 
-    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMultimap;->asMap()Lcom/google/common/collect/ImmutableMap;
+    invoke-virtual {p0}, Lcom/google/common/collect/ImmutableMultimap;->asMap()Lcom/google/common/collect/ImmutableMap;
 
-    move-result-object v0
+    move-result-object p0
 
-    new-instance v1, Lcom/google/common/net/MediaType$1;
+    new-instance v0, Lcom/google/common/net/b;
 
-    invoke-direct {v1, p0}, Lcom/google/common/net/MediaType$1;-><init>(Lcom/google/common/net/MediaType;)V
+    const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lcom/google/common/collect/Maps;->transformValues(Ljava/util/Map;Lcom/google/common/base/Function;)Ljava/util/Map;
+    invoke-direct {v0, v1}, Lcom/google/common/net/b;-><init>(I)V
+
+    invoke-static {p0, v0}, Lcom/google/common/collect/Maps;->transformValues(Ljava/util/Map;Lcom/google/common/base/Function;)Ljava/util/Map;
 
     move-result-object p0
 
@@ -1900,6 +1924,8 @@
 
 .method public static parse(Ljava/lang/String;)Lcom/google/common/net/MediaType;
     .locals 9
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     invoke-static {p0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -2047,17 +2073,11 @@
     :goto_3
     new-instance v1, Ljava/lang/IllegalArgumentException;
 
-    const/16 v2, 0x12
+    const-string v2, "Could not parse \'"
 
-    invoke-static {v2, p0}, LA/S;->d(ILjava/lang/String;)I
+    const-string v3, "\'"
 
-    move-result v2
-
-    const-string v3, "Could not parse \'"
-
-    const-string v4, "\'"
-
-    invoke-static {v2, v3, p0, v4}, LA/H2;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p0, v3}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2140,21 +2160,11 @@
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    invoke-virtual {v2}, Ljava/lang/String;->length()I
+    const-string v0, "Multiple charset values defined: "
 
-    move-result v0
+    const-string v1, ", "
 
-    add-int/lit8 v0, v0, 0x23
-
-    invoke-static {v0, v3}, LA/S;->d(ILjava/lang/String;)I
-
-    move-result v0
-
-    const-string v1, "Multiple charset values defined: "
-
-    const-string v4, ", "
-
-    invoke-static {v1, v2, v4, v0, v3}, LA/T;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2, v1, v3}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2171,10 +2181,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 4
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, 0x1
 
@@ -2187,7 +2193,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_1
 
     check-cast p1, Lcom/google/common/net/MediaType;
 
@@ -2225,15 +2231,9 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
-
-    :cond_1
-    move v0, v2
-
-    :goto_0
     return v0
 
-    :cond_2
+    :cond_1
     return v2
 .end method
 
@@ -2263,13 +2263,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2365,12 +2364,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2652,7 +2650,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object v0, p0, Lcom/google/common/net/MediaType;->type:Ljava/lang/String;
@@ -2663,6 +2661,5 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method

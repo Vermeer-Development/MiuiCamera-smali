@@ -51,7 +51,7 @@
     :goto_0
     if-nez p0, :cond_1
 
-    return-void
+    goto :goto_3
 
     :cond_1
     move-object v0, p1
@@ -103,5 +103,6 @@
     invoke-static {v0}, Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;->e(Lmiuix/appcompat/internal/app/widget/SecondaryTabContainerView$SecondaryTabView;)V
 
     :cond_4
+    :goto_3
     return-void
 .end method

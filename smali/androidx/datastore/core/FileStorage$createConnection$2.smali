@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
@@ -19,8 +19,8 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
-        "Lkf/A;",
+        "LCf/a<",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -31,7 +31,7 @@
     }
     d2 = {
         "T",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "()V",
         "<anonymous>"
@@ -70,7 +70,7 @@
     .line 1
     invoke-virtual {p0}, Landroidx/datastore/core/FileStorage$createConnection$2;->invoke()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -102,7 +102,7 @@
     invoke-interface {v0, p0}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
 
     .line 4
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

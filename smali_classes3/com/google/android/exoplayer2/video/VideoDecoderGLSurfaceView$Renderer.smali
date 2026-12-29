@@ -225,11 +225,6 @@
 
 .method private setupTextures()V
     .locals 4
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "program"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/video/VideoDecoderGLSurfaceView$Renderer;->yuvTextures:[I
 

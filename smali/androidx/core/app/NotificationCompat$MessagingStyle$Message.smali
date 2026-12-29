@@ -200,7 +200,7 @@
 
     const-string/jumbo v4, "sender_person"
 
-    const-string v5, "person"
+    const-string/jumbo v5, "person"
 
     const-string/jumbo v6, "time"
 
@@ -547,14 +547,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/core/app/Person;->getName()Ljava/lang/CharSequence;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

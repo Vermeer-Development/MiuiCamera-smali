@@ -44,66 +44,91 @@
     return p0
 .end method
 
-.method public final b(Z)LWh/f$b;
-    .locals 2
+.method public final b(Z)Lai/f$b;
+    .locals 3
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
     iget-object p0, p0, Lmiuix/appcompat/widget/Button$d;->a:Lmiuix/appcompat/widget/Button;
 
-    iget-object v0, p0, Lmiuix/appcompat/widget/Button;->e:LWh/g;
+    iget-object p0, p0, Lmiuix/appcompat/widget/Button;->e:Lai/g;
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
-    if-nez v0, :cond_0
+    if-nez p0, :cond_0
 
-    return-object v1
+    return-object v0
 
     :cond_0
-    invoke-virtual {v0, p1}, LWh/g;->b(Z)LWh/f;
+    iget-object v1, p0, Lai/g;->a:Lai/f;
 
-    move-result-object v0
+    iget-object p0, p0, Lai/g;->b:Lai/f;
 
-    if-nez v0, :cond_1
-
-    move-object v0, v1
-
-    goto :goto_0
-
-    :cond_1
-    iget-object v0, v0, LWh/f;->c:LWh/f$b;
+    if-nez p0, :cond_1
 
     :goto_0
-    iget-object p0, p0, Lmiuix/appcompat/widget/Button;->e:LWh/g;
-
-    invoke-virtual {p0, p1}, LWh/g;->b(Z)LWh/f;
-
-    move-result-object p0
-
-    if-nez p0, :cond_2
+    move-object v2, v1
 
     goto :goto_1
 
+    :cond_1
+    if-eqz p1, :cond_2
+
+    goto :goto_0
+
     :cond_2
-    iget-object v1, p0, LWh/f;->a:LWh/f$c;
+    move-object v2, p0
 
     :goto_1
-    if-nez v0, :cond_3
+    if-nez v2, :cond_3
 
-    if-eqz v1, :cond_3
+    move-object v2, v0
 
-    new-instance v0, LWh/f$b;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    const/4 p0, 0x0
-
-    iput p0, v0, LWh/f$b;->a:I
-
-    iput-object v1, v0, LWh/f$b;->b:LWh/f$c;
+    goto :goto_2
 
     :cond_3
-    return-object v0
+    iget-object v2, v2, Lai/f;->c:Lai/f$b;
+
+    :goto_2
+    if-nez p0, :cond_4
+
+    goto :goto_3
+
+    :cond_4
+    if-eqz p1, :cond_5
+
+    goto :goto_3
+
+    :cond_5
+    move-object v1, p0
+
+    :goto_3
+    if-nez v1, :cond_6
+
+    goto :goto_4
+
+    :cond_6
+    iget-object v0, v1, Lai/f;->a:Lai/f$c;
+
+    :goto_4
+    if-nez v2, :cond_7
+
+    if-eqz v0, :cond_7
+
+    new-instance p0, Lai/f$b;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 p1, 0x0
+
+    iput p1, p0, Lai/f$b;->a:I
+
+    iput-object v0, p0, Lai/f$b;->b:Lai/f$c;
+
+    return-object p0
+
+    :cond_7
+    return-object v2
 .end method
 
 .method public final c(Z)V

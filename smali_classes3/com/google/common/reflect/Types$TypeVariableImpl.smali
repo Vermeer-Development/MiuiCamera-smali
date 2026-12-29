@@ -93,10 +93,6 @@
 # virtual methods
 .method public equals(Ljava/lang/Object;)Z
     .locals 4
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     sget-boolean v0, Lcom/google/common/reflect/Types$NativeTypeVariableEquals;->NATIVE_TYPE_VARIABLE_ONLY:Z
 
@@ -104,9 +100,9 @@
 
     const/4 v2, 0x0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_0
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -116,7 +112,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     invoke-static {p1}, Ljava/lang/reflect/Proxy;->getInvocationHandler(Ljava/lang/Object;)Ljava/lang/reflect/InvocationHandler;
 
@@ -124,7 +120,7 @@
 
     instance-of v0, v0, Lcom/google/common/reflect/Types$TypeVariableInvocationHandler;
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     invoke-static {p1}, Ljava/lang/reflect/Proxy;->getInvocationHandler(Ljava/lang/Object;)Ljava/lang/reflect/InvocationHandler;
 
@@ -132,7 +128,7 @@
 
     check-cast p1, Lcom/google/common/reflect/Types$TypeVariableInvocationHandler;
 
-    invoke-static {p1}, Lcom/google/common/reflect/Types$TypeVariableInvocationHandler;->access$600(Lcom/google/common/reflect/Types$TypeVariableInvocationHandler;)Lcom/google/common/reflect/Types$TypeVariableImpl;
+    invoke-static {p1}, Lcom/google/common/reflect/Types$TypeVariableInvocationHandler;->access$500(Lcom/google/common/reflect/Types$TypeVariableInvocationHandler;)Lcom/google/common/reflect/Types$TypeVariableImpl;
 
     move-result-object p1
 
@@ -170,21 +166,15 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
-
-    :cond_0
-    move v1, v2
-
-    :goto_0
     return v1
 
-    :cond_1
+    :cond_0
     return v2
 
-    :cond_2
+    :cond_1
     instance-of v0, p1, Ljava/lang/reflect/TypeVariable;
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_2
 
     check-cast p1, Ljava/lang/reflect/TypeVariable;
 
@@ -198,7 +188,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_2
 
     iget-object p0, p0, Lcom/google/common/reflect/Types$TypeVariableImpl;->genericDeclaration:Ljava/lang/reflect/GenericDeclaration;
 
@@ -210,17 +200,11 @@
 
     move-result p0
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_2
 
-    goto :goto_1
-
-    :cond_3
-    move v1, v2
-
-    :goto_1
     return v1
 
-    :cond_4
+    :cond_2
     return v2
 .end method
 

@@ -181,7 +181,7 @@
 
     move-result-object v5
 
-    const-string/jumbo v6, "toBinaryString(it)"
+    const-string v6, "toBinaryString(it)"
 
     invoke-static {v5, v6}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -197,7 +197,7 @@
 
     const/16 v6, 0x30
 
-    invoke-static {v5, v4, v6}, LQg/l;->F(Ljava/lang/String;CC)Ljava/lang/String;
+    invoke-static {v5, v4, v6}, LTg/l;->u(Ljava/lang/String;CC)Ljava/lang/String;
 
     move-result-object v4
 
@@ -238,7 +238,7 @@
 
     aget-object v3, v0, v3
 
-    const-string/jumbo v7, "|PADDED"
+    const-string v7, "|PADDED"
 
     invoke-static {v7, v3}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
@@ -436,11 +436,11 @@
 
     const-string p2, "PUSH_PROMISE"
 
-    invoke-static {p0, p1, p2}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LTg/l;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     if-nez p1, :cond_3
@@ -453,12 +453,11 @@
 
     const-string p2, "COMPRESSED"
 
-    invoke-static {p0, p1, p2}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LTg/l;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
     :cond_3
-    :goto_1
     return-object p0
 
     :cond_4
@@ -468,14 +467,13 @@
 
     const-string p0, "ACK"
 
-    goto :goto_2
+    return-object p0
 
     :cond_5
     sget-object p0, Lokhttp3/internal/http2/Http2;->BINARY:[Ljava/lang/String;
 
     aget-object p0, p0, p2
 
-    :goto_2
     return-object p0
 
     :cond_6
@@ -497,7 +495,7 @@
 
     aget-object p0, p0, p1
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -514,7 +512,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

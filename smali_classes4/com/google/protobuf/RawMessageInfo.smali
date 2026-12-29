@@ -45,7 +45,7 @@
 
     iput p1, p0, Lcom/google/protobuf/RawMessageInfo;->flags:I
 
-    goto :goto_1
+    return-void
 
     :cond_0
     and-int/lit16 p1, p1, 0x1fff
@@ -82,7 +82,6 @@
 
     iput p1, p0, Lcom/google/protobuf/RawMessageInfo;->flags:I
 
-    :goto_1
     return-void
 .end method
 
@@ -125,12 +124,11 @@
 
     sget-object p0, Lcom/google/protobuf/ProtoSyntax;->PROTO2:Lcom/google/protobuf/ProtoSyntax;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Lcom/google/protobuf/ProtoSyntax;->PROTO3:Lcom/google/protobuf/ProtoSyntax;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -147,11 +145,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

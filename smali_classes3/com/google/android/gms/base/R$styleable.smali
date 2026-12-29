@@ -36,9 +36,9 @@
 .method public static constructor <clinit>()V
     .locals 3
 
-    const v0, 0x7f040405
+    const v0, 0x7f040407
 
-    const v1, 0x7f040406
+    const v1, 0x7f040408
 
     const v2, 0x7f0401b9
 
@@ -50,7 +50,7 @@
 
     const v0, 0x7f04021a
 
-    const v1, 0x7f0406e0
+    const v1, 0x7f0406e2
 
     const v2, 0x7f04013f
 

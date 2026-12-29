@@ -291,22 +291,21 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     add-int/lit16 p0, p0, -0xc8
 
-    goto :goto_0
+    return p0
 
     :cond_1
     add-int/lit8 p0, p0, -0x40
 
-    goto :goto_0
+    return p0
 
     :cond_2
     add-int/lit8 p0, p0, 0x57
 
-    :goto_0
     return p0
 .end method
 

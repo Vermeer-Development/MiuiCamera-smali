@@ -408,7 +408,7 @@
 
     const-string/jumbo p0, "updateOrientation: isLandscape="
 
-    invoke-static {p0, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p0
 

@@ -89,7 +89,7 @@
 
     const-string v0, "["
 
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 

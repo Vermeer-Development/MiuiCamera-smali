@@ -125,9 +125,7 @@
     :cond_0
     move-object v7, p0
 
-    new-instance p0, Lcom/google/firebase/crashlytics/internal/common/AppData;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/firebase/crashlytics/internal/common/AppData;
 
     move-object v1, p2
 
@@ -139,7 +137,7 @@
 
     invoke-direct/range {v0 .. v8}, Lcom/google/firebase/crashlytics/internal/common/AppData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/firebase/crashlytics/internal/DevelopmentPlatformProvider;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method private static getAppBuildVersion(Landroid/content/pm/PackageInfo;)Ljava/lang/String;

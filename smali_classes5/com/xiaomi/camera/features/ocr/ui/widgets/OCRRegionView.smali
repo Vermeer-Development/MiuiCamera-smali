@@ -132,7 +132,7 @@
 
     move-result-object p1
 
-    sget p2, LBa/a;->ocr_region_color:I
+    sget p2, LDa/a;->ocr_region_color:I
 
     const/4 v0, 0x0
 
@@ -144,7 +144,7 @@
 
     move-result-object p2
 
-    sget v1, LBa/a;->ocr_region_shadow_color:I
+    sget v1, LDa/a;->ocr_region_shadow_color:I
 
     invoke-virtual {p2, v1, v0}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
 
@@ -154,7 +154,7 @@
 
     move-result-object v0
 
-    sget v1, LBa/b;->ocr_region_stroke_width:I
+    sget v1, LDa/b;->ocr_region_stroke_width:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -166,7 +166,7 @@
 
     move-result-object v1
 
-    sget v2, LBa/b;->ocr_region_shadow_stroke_width:I
+    sget v2, LDa/b;->ocr_region_shadow_stroke_width:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -178,7 +178,7 @@
 
     move-result-object v2
 
-    sget v3, LBa/b;->ocr_region_corner_length:I
+    sget v3, LDa/b;->ocr_region_corner_length:I
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -190,7 +190,7 @@
 
     move-result-object v2
 
-    sget v3, LBa/b;->ocr_region_shadow_corner_length:I
+    sget v3, LDa/b;->ocr_region_shadow_corner_length:I
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -202,7 +202,7 @@
 
     move-result-object v2
 
-    sget v3, LBa/b;->ocr_region_round_radius:I
+    sget v3, LDa/b;->ocr_region_round_radius:I
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -214,7 +214,7 @@
 
     move-result-object v2
 
-    sget v3, LBa/b;->ocr_region_view_min_stoke_width:I
+    sget v3, LDa/b;->ocr_region_view_min_stoke_width:I
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimension(I)F
 
@@ -294,153 +294,127 @@
 .end method
 
 .method public static a(Landroid/graphics/Path;Landroid/graphics/RectF;FFF)V
-    .locals 21
+    .locals 18
 
-    move-object/from16 v8, p0
+    move-object/from16 v0, p0
 
-    move-object/from16 v0, p1
+    move-object/from16 v1, p1
 
-    iget v9, v0, Landroid/graphics/RectF;->top:F
+    iget v2, v1, Landroid/graphics/RectF;->top:F
 
-    iget v10, v0, Landroid/graphics/RectF;->bottom:F
+    iget v8, v1, Landroid/graphics/RectF;->bottom:F
 
-    iget v11, v0, Landroid/graphics/RectF;->right:F
+    iget v9, v1, Landroid/graphics/RectF;->right:F
 
-    iget v12, v0, Landroid/graphics/RectF;->left:F
+    iget v1, v1, Landroid/graphics/RectF;->left:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/Path;->reset()V
+    invoke-virtual {v0}, Landroid/graphics/Path;->reset()V
 
-    add-float v13, v9, p2
+    add-float v10, v2, p2
 
-    invoke-virtual {v8, v12, v13}, Landroid/graphics/Path;->moveTo(FF)V
+    invoke-virtual {v0, v1, v10}, Landroid/graphics/Path;->moveTo(FF)V
 
-    add-float v0, v9, p3
+    add-float v3, v2, p3
 
-    sub-float v14, v0, p4
+    sub-float v11, v3, p4
 
-    invoke-virtual {v8, v12, v14}, Landroid/graphics/Path;->lineTo(FF)V
+    invoke-virtual {v0, v1, v11}, Landroid/graphics/Path;->lineTo(FF)V
 
-    add-float v0, v12, p3
+    add-float v3, v1, p3
 
-    sub-float v15, v0, p4
+    sub-float v12, v3, p4
 
-    invoke-virtual {v8, v15, v9}, Landroid/graphics/Path;->moveTo(FF)V
+    invoke-virtual {v0, v12, v2}, Landroid/graphics/Path;->moveTo(FF)V
 
-    add-float v7, v12, p2
+    add-float v13, v1, p2
 
-    invoke-virtual {v8, v7, v9}, Landroid/graphics/Path;->lineTo(FF)V
+    invoke-virtual {v0, v13, v2}, Landroid/graphics/Path;->lineTo(FF)V
 
-    const/4 v0, 0x2
+    const/4 v3, 0x2
 
-    int-to-float v0, v0
+    int-to-float v3, v3
 
-    mul-float v16, p3, v0
+    mul-float v14, p3, v3
 
-    add-float v17, v12, v16
+    add-float v3, v1, v14
 
-    add-float v18, v9, v16
+    add-float v4, v2, v14
 
-    const/16 v19, 0x1
+    const/4 v7, 0x1
 
     const/high16 v5, 0x43340000    # 180.0f
 
     const/high16 v6, 0x42b40000    # 90.0f
 
-    move-object/from16 v0, p0
-
-    move v1, v12
-
-    move v2, v9
-
-    move/from16 v3, v17
-
-    move/from16 v4, v18
-
-    move/from16 v20, v7
-
-    move/from16 v7, v19
-
     invoke-virtual/range {v0 .. v7}, Landroid/graphics/Path;->arcTo(FFFFFFZ)V
 
-    invoke-virtual {v8, v11, v13}, Landroid/graphics/Path;->moveTo(FF)V
+    move v15, v1
 
-    invoke-virtual {v8, v11, v14}, Landroid/graphics/Path;->lineTo(FF)V
+    move/from16 v16, v3
 
-    sub-float v0, v11, p3
+    invoke-virtual {v0, v9, v10}, Landroid/graphics/Path;->moveTo(FF)V
 
-    add-float v13, v0, p4
+    invoke-virtual {v0, v9, v11}, Landroid/graphics/Path;->lineTo(FF)V
 
-    invoke-virtual {v8, v13, v9}, Landroid/graphics/Path;->moveTo(FF)V
+    sub-float v1, v9, p3
 
-    sub-float v14, v11, p2
+    add-float v10, v1, p4
 
-    invoke-virtual {v8, v14, v9}, Landroid/graphics/Path;->lineTo(FF)V
+    invoke-virtual {v0, v10, v2}, Landroid/graphics/Path;->moveTo(FF)V
 
-    sub-float v19, v11, v16
+    sub-float v11, v9, p2
 
-    const/4 v7, 0x1
+    invoke-virtual {v0, v11, v2}, Landroid/graphics/Path;->lineTo(FF)V
+
+    sub-float v1, v9, v14
 
     const/high16 v5, 0x43870000    # 270.0f
 
-    move-object/from16 v0, p0
-
-    move/from16 v1, v19
-
-    move v3, v11
+    move v3, v9
 
     invoke-virtual/range {v0 .. v7}, Landroid/graphics/Path;->arcTo(FFFFFFZ)V
 
-    sub-float v9, v10, p2
+    sub-float v9, v8, p2
 
-    invoke-virtual {v8, v11, v9}, Landroid/graphics/Path;->moveTo(FF)V
+    invoke-virtual {v0, v3, v9}, Landroid/graphics/Path;->moveTo(FF)V
 
-    sub-float v0, v10, p3
+    sub-float v2, v8, p3
 
-    add-float v7, v0, p4
+    add-float v2, v2, p4
 
-    invoke-virtual {v8, v11, v7}, Landroid/graphics/Path;->lineTo(FF)V
+    invoke-virtual {v0, v3, v2}, Landroid/graphics/Path;->lineTo(FF)V
 
-    invoke-virtual {v8, v13, v10}, Landroid/graphics/Path;->moveTo(FF)V
+    invoke-virtual {v0, v10, v8}, Landroid/graphics/Path;->moveTo(FF)V
 
-    invoke-virtual {v8, v14, v10}, Landroid/graphics/Path;->lineTo(FF)V
+    invoke-virtual {v0, v11, v8}, Landroid/graphics/Path;->lineTo(FF)V
 
-    sub-float v13, v10, v16
-
-    const/4 v14, 0x1
+    sub-float v4, v8, v14
 
     const/4 v5, 0x0
 
-    move-object/from16 v0, p0
+    move/from16 v17, v8
 
-    move v2, v13
+    move v8, v2
 
-    move v4, v10
+    move v2, v4
 
-    move v11, v7
-
-    move v7, v14
+    move/from16 v4, v17
 
     invoke-virtual/range {v0 .. v7}, Landroid/graphics/Path;->arcTo(FFFFFFZ)V
 
-    invoke-virtual {v8, v12, v9}, Landroid/graphics/Path;->moveTo(FF)V
+    invoke-virtual {v0, v15, v9}, Landroid/graphics/Path;->moveTo(FF)V
 
-    invoke-virtual {v8, v12, v11}, Landroid/graphics/Path;->lineTo(FF)V
+    invoke-virtual {v0, v15, v8}, Landroid/graphics/Path;->lineTo(FF)V
 
-    invoke-virtual {v8, v15, v10}, Landroid/graphics/Path;->moveTo(FF)V
+    invoke-virtual {v0, v12, v4}, Landroid/graphics/Path;->moveTo(FF)V
 
-    move/from16 v0, v20
-
-    invoke-virtual {v8, v0, v10}, Landroid/graphics/Path;->lineTo(FF)V
-
-    const/4 v7, 0x1
+    invoke-virtual {v0, v13, v4}, Landroid/graphics/Path;->lineTo(FF)V
 
     const/high16 v5, 0x42b40000    # 90.0f
 
-    move-object/from16 v0, p0
+    move v1, v15
 
-    move v1, v12
-
-    move/from16 v3, v17
+    move/from16 v3, v16
 
     invoke-virtual/range {v0 .. v7}, Landroid/graphics/Path;->arcTo(FFFFFFZ)V
 

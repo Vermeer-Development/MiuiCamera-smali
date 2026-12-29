@@ -149,7 +149,9 @@
 
     const/high16 p0, 0x40000000    # 2.0f
 
-    or-int/2addr v0, p0
+    or-int/2addr p0, v0
+
+    return p0
 
     :cond_2
     return v0
@@ -170,7 +172,7 @@
 
     aget-wide v0, v0, p0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/mp4/FragmentedMp4Extractor$TrackBundle;->fragment:Lcom/google/android/exoplayer2/extractor/mp4/TrackFragment;
@@ -181,7 +183,6 @@
 
     aget-wide v0, v0, p0
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -200,7 +201,7 @@
 
     aget-wide v0, v0, p0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/mp4/FragmentedMp4Extractor$TrackBundle;->fragment:Lcom/google/android/exoplayer2/extractor/mp4/TrackFragment;
@@ -211,7 +212,6 @@
 
     move-result-wide v0
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -230,7 +230,7 @@
 
     aget p0, v0, p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/mp4/FragmentedMp4Extractor$TrackBundle;->fragment:Lcom/google/android/exoplayer2/extractor/mp4/TrackFragment;
@@ -241,7 +241,6 @@
 
     aget p0, v0, p0
 
-    :goto_0
     return p0
 .end method
 
@@ -295,7 +294,7 @@
 
     if-eqz p0, :cond_2
 
-    move-object v1, v2
+    return-object v2
 
     :cond_2
     return-object v1
@@ -715,7 +714,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v1, p0, Lcom/google/android/exoplayer2/extractor/mp4/FragmentedMp4Extractor$TrackBundle;->fragment:Lcom/google/android/exoplayer2/extractor/mp4/TrackFragment;
@@ -748,6 +747,7 @@
     invoke-virtual {v1, p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->skipBytes(I)V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 

@@ -24,7 +24,7 @@
         "androidx/lifecycle/Transformations$switchMap$2",
         "Landroidx/lifecycle/Observer;",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "onChanged",
         "(Ljava/lang/Object;)V",
         "Landroidx/lifecycle/LiveData;",
@@ -92,7 +92,7 @@
 
     if-ne v0, p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-eqz v0, :cond_1
@@ -114,11 +114,12 @@
 
     new-instance v1, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;
 
-    invoke-direct {v1, v0}, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;-><init>(Lzf/l;)V
+    invoke-direct {v1, v0}, Landroidx/lifecycle/Transformations$sam$androidx_lifecycle_Observer$0;-><init>(LCf/l;)V
 
     invoke-virtual {p0, p1, v1}, Landroidx/lifecycle/MediatorLiveData;->addSource(Landroidx/lifecycle/LiveData;Landroidx/lifecycle/Observer;)V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 

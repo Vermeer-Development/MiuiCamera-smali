@@ -134,7 +134,7 @@
 
     const-string v1, "fieldNumber must be positive: "
 
-    invoke-static {p0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -144,15 +144,13 @@
 .end method
 
 .method public static forField(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Z)Lcom/google/protobuf/FieldInfo;
-    .locals 15
+    .locals 14
 
     move-object/from16 v3, p2
 
-    invoke-static/range {p1 .. p1}, Lcom/google/protobuf/FieldInfo;->checkFieldNumber(I)V
+    invoke-static {p1}, Lcom/google/protobuf/FieldInfo;->checkFieldNumber(I)V
 
     const-string v0, "field"
-
-    move-object v1, p0
 
     invoke-static {p0, v0}, Lcom/google/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
@@ -168,7 +166,7 @@
 
     if-eq v3, v0, :cond_0
 
-    new-instance v14, Lcom/google/protobuf/FieldInfo;
+    new-instance v0, Lcom/google/protobuf/FieldInfo;
 
     const/4 v12, 0x0
 
@@ -188,28 +186,24 @@
 
     const/4 v11, 0x0
 
-    move-object v0, v14
-
     move-object v1, p0
 
-    move/from16 v2, p1
-
-    move-object/from16 v3, p2
+    move v2, p1
 
     move/from16 v8, p3
 
     invoke-direct/range {v0 .. v13}, Lcom/google/protobuf/FieldInfo;-><init>(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/Class;Ljava/lang/reflect/Field;IZZLcom/google/protobuf/OneofInfo;Ljava/lang/Class;Ljava/lang/Object;Lcom/google/protobuf/Internal$EnumVerifier;Ljava/lang/reflect/Field;)V
 
-    return-object v14
+    return-object v0
 
     :cond_0
-    new-instance v0, Ljava/lang/IllegalStateException;
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string v1, "Shouldn\'t be called for repeated message fields."
+    const-string p1, "Shouldn\'t be called for repeated message fields."
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 .end method
 
 .method public static forFieldWithEnumVerifier(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Lcom/google/protobuf/Internal$EnumVerifier;)Lcom/google/protobuf/FieldInfo;
@@ -219,11 +213,9 @@
 
     const-string v0, "field"
 
-    move-object v2, p0
-
     invoke-static {p0, v0}, Lcom/google/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    new-instance v0, Lcom/google/protobuf/FieldInfo;
+    new-instance v1, Lcom/google/protobuf/FieldInfo;
 
     const/4 v12, 0x0
 
@@ -243,7 +235,7 @@
 
     const/4 v11, 0x0
 
-    move-object v1, v0
+    move-object v2, p0
 
     move/from16 v3, p1
 
@@ -253,7 +245,7 @@
 
     invoke-direct/range {v1 .. v14}, Lcom/google/protobuf/FieldInfo;-><init>(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/Class;Ljava/lang/reflect/Field;IZZLcom/google/protobuf/OneofInfo;Ljava/lang/Class;Ljava/lang/Object;Lcom/google/protobuf/Internal$EnumVerifier;Ljava/lang/reflect/Field;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public static forMapField(Ljava/lang/reflect/Field;ILjava/lang/Object;Lcom/google/protobuf/Internal$EnumVerifier;)Lcom/google/protobuf/FieldInfo;
@@ -269,11 +261,9 @@
 
     const-string v0, "field"
 
-    move-object v2, p0
-
     invoke-static {p0, v0}, Lcom/google/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    new-instance v0, Lcom/google/protobuf/FieldInfo;
+    new-instance v1, Lcom/google/protobuf/FieldInfo;
 
     sget-object v4, Lcom/google/protobuf/FieldType;->MAP:Lcom/google/protobuf/FieldType;
 
@@ -293,7 +283,7 @@
 
     const/4 v10, 0x0
 
-    move-object v1, v0
+    move-object v2, p0
 
     move/from16 v3, p1
 
@@ -301,11 +291,11 @@
 
     invoke-direct/range {v1 .. v14}, Lcom/google/protobuf/FieldInfo;-><init>(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/Class;Ljava/lang/reflect/Field;IZZLcom/google/protobuf/OneofInfo;Ljava/lang/Class;Ljava/lang/Object;Lcom/google/protobuf/Internal$EnumVerifier;Ljava/lang/reflect/Field;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public static forOneofMemberField(ILcom/google/protobuf/FieldType;Lcom/google/protobuf/OneofInfo;Ljava/lang/Class;ZLcom/google/protobuf/Internal$EnumVerifier;)Lcom/google/protobuf/FieldInfo;
-    .locals 15
+    .locals 14
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I",
@@ -319,13 +309,11 @@
         }
     .end annotation
 
-    move-object/from16 v3, p1
-
     invoke-static {p0}, Lcom/google/protobuf/FieldInfo;->checkFieldNumber(I)V
 
     const-string v0, "fieldType"
 
-    invoke-static {v3, v0}, Lcom/google/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v0}, Lcom/google/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     const-string v0, "oneof"
 
@@ -339,13 +327,13 @@
 
     invoke-static {v10, v0}, Lcom/google/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/protobuf/FieldType;->isScalar()Z
+    invoke-virtual {p1}, Lcom/google/protobuf/FieldType;->isScalar()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    new-instance v14, Lcom/google/protobuf/FieldInfo;
+    new-instance v0, Lcom/google/protobuf/FieldInfo;
 
     const/4 v11, 0x0
 
@@ -361,23 +349,17 @@
 
     const/4 v7, 0x0
 
-    move-object v0, v14
-
     move v2, p0
 
-    move-object/from16 v3, p1
+    move-object v3, p1
 
     move/from16 v8, p4
-
-    move-object/from16 v9, p2
-
-    move-object/from16 v10, p3
 
     move-object/from16 v12, p5
 
     invoke-direct/range {v0 .. v13}, Lcom/google/protobuf/FieldInfo;-><init>(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/Class;Ljava/lang/reflect/Field;IZZLcom/google/protobuf/OneofInfo;Ljava/lang/Class;Ljava/lang/Object;Lcom/google/protobuf/Internal$EnumVerifier;Ljava/lang/reflect/Field;)V
 
-    return-object v14
+    return-object v0
 
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
@@ -388,15 +370,13 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move v2, p0
-
     invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     const-string v2, " is of type "
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -408,15 +388,13 @@
 .end method
 
 .method public static forPackedField(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/reflect/Field;)Lcom/google/protobuf/FieldInfo;
-    .locals 15
+    .locals 14
 
     move-object/from16 v3, p2
 
-    invoke-static/range {p1 .. p1}, Lcom/google/protobuf/FieldInfo;->checkFieldNumber(I)V
+    invoke-static {p1}, Lcom/google/protobuf/FieldInfo;->checkFieldNumber(I)V
 
     const-string v0, "field"
-
-    move-object v1, p0
 
     invoke-static {p0, v0}, Lcom/google/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
@@ -432,7 +410,7 @@
 
     if-eq v3, v0, :cond_0
 
-    new-instance v14, Lcom/google/protobuf/FieldInfo;
+    new-instance v0, Lcom/google/protobuf/FieldInfo;
 
     const/4 v11, 0x0
 
@@ -452,28 +430,24 @@
 
     const/4 v10, 0x0
 
-    move-object v0, v14
-
     move-object v1, p0
 
-    move/from16 v2, p1
-
-    move-object/from16 v3, p2
+    move v2, p1
 
     move-object/from16 v13, p3
 
     invoke-direct/range {v0 .. v13}, Lcom/google/protobuf/FieldInfo;-><init>(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/Class;Ljava/lang/reflect/Field;IZZLcom/google/protobuf/OneofInfo;Ljava/lang/Class;Ljava/lang/Object;Lcom/google/protobuf/Internal$EnumVerifier;Ljava/lang/reflect/Field;)V
 
-    return-object v14
+    return-object v0
 
     :cond_0
-    new-instance v0, Ljava/lang/IllegalStateException;
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string v1, "Shouldn\'t be called for repeated message fields."
+    const-string p1, "Shouldn\'t be called for repeated message fields."
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 .end method
 
 .method public static forPackedFieldWithEnumVerifier(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Lcom/google/protobuf/Internal$EnumVerifier;Ljava/lang/reflect/Field;)Lcom/google/protobuf/FieldInfo;
@@ -483,11 +457,9 @@
 
     const-string v0, "field"
 
-    move-object v2, p0
-
     invoke-static {p0, v0}, Lcom/google/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    new-instance v0, Lcom/google/protobuf/FieldInfo;
+    new-instance v1, Lcom/google/protobuf/FieldInfo;
 
     const/4 v11, 0x0
 
@@ -505,7 +477,7 @@
 
     const/4 v10, 0x0
 
-    move-object v1, v0
+    move-object v2, p0
 
     move/from16 v3, p1
 
@@ -517,19 +489,17 @@
 
     invoke-direct/range {v1 .. v14}, Lcom/google/protobuf/FieldInfo;-><init>(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/Class;Ljava/lang/reflect/Field;IZZLcom/google/protobuf/OneofInfo;Ljava/lang/Class;Ljava/lang/Object;Lcom/google/protobuf/Internal$EnumVerifier;Ljava/lang/reflect/Field;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public static forProto2OptionalField(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/reflect/Field;IZLcom/google/protobuf/Internal$EnumVerifier;)Lcom/google/protobuf/FieldInfo;
-    .locals 15
+    .locals 14
 
     move-object/from16 v5, p3
 
-    invoke-static/range {p1 .. p1}, Lcom/google/protobuf/FieldInfo;->checkFieldNumber(I)V
+    invoke-static {p1}, Lcom/google/protobuf/FieldInfo;->checkFieldNumber(I)V
 
     const-string v0, "field"
-
-    move-object v1, p0
 
     invoke-static {p0, v0}, Lcom/google/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
@@ -557,22 +527,22 @@
     goto :goto_0
 
     :cond_1
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string v1, "presenceMask must have exactly one bit set: "
+    const-string p1, "presenceMask must have exactly one bit set: "
 
     move/from16 v6, p4
 
-    invoke-static {v6, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v6}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p1
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 
     :goto_0
-    new-instance v14, Lcom/google/protobuf/FieldInfo;
+    new-instance v0, Lcom/google/protobuf/FieldInfo;
 
     const/4 v11, 0x0
 
@@ -586,17 +556,9 @@
 
     const/4 v10, 0x0
 
-    move-object v0, v14
-
     move-object v1, p0
 
-    move/from16 v2, p1
-
-    move-object/from16 v3, p2
-
-    move-object/from16 v5, p3
-
-    move/from16 v6, p4
+    move v2, p1
 
     move/from16 v8, p5
 
@@ -604,19 +566,17 @@
 
     invoke-direct/range {v0 .. v13}, Lcom/google/protobuf/FieldInfo;-><init>(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/Class;Ljava/lang/reflect/Field;IZZLcom/google/protobuf/OneofInfo;Ljava/lang/Class;Ljava/lang/Object;Lcom/google/protobuf/Internal$EnumVerifier;Ljava/lang/reflect/Field;)V
 
-    return-object v14
+    return-object v0
 .end method
 
 .method public static forProto2RequiredField(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/reflect/Field;IZLcom/google/protobuf/Internal$EnumVerifier;)Lcom/google/protobuf/FieldInfo;
-    .locals 15
+    .locals 14
 
     move-object/from16 v5, p3
 
-    invoke-static/range {p1 .. p1}, Lcom/google/protobuf/FieldInfo;->checkFieldNumber(I)V
+    invoke-static {p1}, Lcom/google/protobuf/FieldInfo;->checkFieldNumber(I)V
 
     const-string v0, "field"
-
-    move-object v1, p0
 
     invoke-static {p0, v0}, Lcom/google/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
@@ -644,22 +604,22 @@
     goto :goto_0
 
     :cond_1
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string v1, "presenceMask must have exactly one bit set: "
+    const-string p1, "presenceMask must have exactly one bit set: "
 
     move/from16 v6, p4
 
-    invoke-static {v6, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v6}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p1
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 
     :goto_0
-    new-instance v14, Lcom/google/protobuf/FieldInfo;
+    new-instance v0, Lcom/google/protobuf/FieldInfo;
 
     const/4 v11, 0x0
 
@@ -673,17 +633,9 @@
 
     const/4 v10, 0x0
 
-    move-object v0, v14
-
     move-object v1, p0
 
-    move/from16 v2, p1
-
-    move-object/from16 v3, p2
-
-    move-object/from16 v5, p3
-
-    move/from16 v6, p4
+    move v2, p1
 
     move/from16 v8, p5
 
@@ -691,7 +643,7 @@
 
     invoke-direct/range {v0 .. v13}, Lcom/google/protobuf/FieldInfo;-><init>(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/Class;Ljava/lang/reflect/Field;IZZLcom/google/protobuf/OneofInfo;Ljava/lang/Class;Ljava/lang/Object;Lcom/google/protobuf/Internal$EnumVerifier;Ljava/lang/reflect/Field;)V
 
-    return-object v14
+    return-object v0
 .end method
 
 .method public static forRepeatedMessageField(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/Class;)Lcom/google/protobuf/FieldInfo;
@@ -712,8 +664,6 @@
 
     const-string v0, "field"
 
-    move-object v2, p0
-
     invoke-static {p0, v0}, Lcom/google/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     const-string v0, "fieldType"
@@ -728,7 +678,7 @@
 
     invoke-static {v5, v0}, Lcom/google/protobuf/Internal;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    new-instance v0, Lcom/google/protobuf/FieldInfo;
+    new-instance v1, Lcom/google/protobuf/FieldInfo;
 
     const/4 v13, 0x0
 
@@ -748,13 +698,13 @@
 
     const/4 v12, 0x0
 
-    move-object v1, v0
+    move-object v2, p0
 
     move/from16 v3, p1
 
     invoke-direct/range {v1 .. v14}, Lcom/google/protobuf/FieldInfo;-><init>(Ljava/lang/reflect/Field;ILcom/google/protobuf/FieldType;Ljava/lang/Class;Ljava/lang/reflect/Field;IZZLcom/google/protobuf/OneofInfo;Ljava/lang/Class;Ljava/lang/Object;Lcom/google/protobuf/Internal$EnumVerifier;Ljava/lang/reflect/Field;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method private static isExactlyOneBitSet(I)Z
@@ -770,12 +720,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -928,12 +877,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     iget-object p0, p0, Lcom/google/protobuf/FieldInfo;->oneofStoredType:Ljava/lang/Class;
 
-    :goto_0
     return-object p0
 .end method
 

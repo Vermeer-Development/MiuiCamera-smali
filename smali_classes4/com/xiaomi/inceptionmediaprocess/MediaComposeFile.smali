@@ -57,7 +57,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/inceptionmediaprocess/MediaComposeFile;->m_compose_file:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     invoke-static {}, Lcom/xiaomi/inceptionmediaprocess/MediaComposeFile;->BeginComposeJni()V
 
@@ -77,7 +77,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/inceptionmediaprocess/MediaComposeFile;->m_compose_file:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     invoke-static {}, Lcom/xiaomi/inceptionmediaprocess/MediaComposeFile;->CancelComposeJni()V
 
@@ -128,7 +128,7 @@
 
     iget-wide p3, p0, Lcom/xiaomi/inceptionmediaprocess/MediaComposeFile;->m_compose_file:J
 
-    invoke-static {p3, p4, p1, p2}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {p3, p4, p1, p2}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     const/4 p0, 0x1
 
@@ -148,7 +148,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/inceptionmediaprocess/MediaComposeFile;->m_compose_file:J
 
-    invoke-static {v2, v3, v0, v1}, LA/A2;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v2, v3, v0, v1}, LJ1/d;->j(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     invoke-static {}, Lcom/xiaomi/inceptionmediaprocess/MediaComposeFile;->DestructMediaComposeFileJni()V
 

@@ -31,182 +31,169 @@
 
 # instance fields
 .field private volatile listeners:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private volatile value:Ljava/lang/Object;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private volatile waiters:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 11
+    .locals 13
 
-    const-class v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
+    const-class v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
 
     :try_start_0
-    const-string v1, "guava.concurrent.generate_cancellation_cause"
+    const-string v0, "guava.concurrent.generate_cancellation_cause"
 
     const-string v2, "false"
 
-    invoke-static {v1, v2}, Ljava/lang/System;->getProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2}, Ljava/lang/System;->getProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-static {v1}, Ljava/lang/Boolean;->parseBoolean(Ljava/lang/String;)Z
+    invoke-static {v0}, Ljava/lang/Boolean;->parseBoolean(Ljava/lang/String;)Z
 
-    move-result v1
+    move-result v0
     :try_end_0
     .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
 
     goto :goto_0
 
     :catch_0
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
     :goto_0
-    sput-boolean v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zza:Z
+    sput-boolean v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zza:Z
 
-    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;
+    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;
 
     const-class v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;
 
-    invoke-direct {v1, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;-><init>(Ljava/lang/Class;)V
+    invoke-direct {v0, v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;-><init>(Ljava/lang/Class;)V
 
-    sput-object v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;
 
-    const/4 v1, 0x0
+    const/4 v3, 0x0
 
     :try_start_1
-    new-instance v3, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzi;
+    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzi;
 
-    invoke-direct {v3, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzi;-><init>(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzed;)V
+    invoke-direct {v0, v3}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzi;-><init>(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzed;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
     .catch Ljava/lang/Error; {:try_start_1 .. :try_end_1} :catch_1
 
-    move-object v5, v1
+    move-object v6, v3
 
-    move-object v9, v5
+    move-object v12, v6
 
     goto :goto_1
 
     :catch_1
-    move-exception v3
+    move-exception v0
+
+    move-object v4, v0
 
     :try_start_2
-    new-instance v10, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zze;
+    new-instance v5, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zze;
 
-    const-class v4, Ljava/lang/Thread;
+    const-class v0, Ljava/lang/Thread;
 
-    const-string/jumbo v5, "thread"
+    const-string/jumbo v6, "thread"
 
-    invoke-static {v0, v4, v5}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    move-result-object v5
-
-    const-string v4, "next"
-
-    invoke-static {v0, v0, v4}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    invoke-static {v1, v0, v6}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     move-result-object v6
 
-    const-string/jumbo v4, "waiters"
+    const-string v0, "next"
 
-    invoke-static {v2, v0, v4}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    invoke-static {v1, v1, v0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     move-result-object v7
 
-    const-class v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;
+    const-string/jumbo v0, "waiters"
 
-    const-string v4, "listeners"
-
-    invoke-static {v2, v0, v4}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    invoke-static {v2, v1, v0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     move-result-object v8
 
-    const-class v0, Ljava/lang/Object;
+    const-class v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;
 
-    const-string/jumbo v4, "value"
+    const-string v1, "listeners"
 
-    invoke-static {v2, v0, v4}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    invoke-static {v2, v0, v1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     move-result-object v9
 
-    move-object v4, v10
+    const-class v0, Ljava/lang/Object;
 
-    invoke-direct/range {v4 .. v9}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zze;-><init>(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;)V
+    const-string/jumbo v1, "value"
+
+    invoke-static {v2, v0, v1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    move-result-object v10
+
+    invoke-direct/range {v5 .. v10}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zze;-><init>(Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
     .catch Ljava/lang/Error; {:try_start_2 .. :try_end_2} :catch_2
 
-    move-object v9, v1
+    move-object v6, v3
 
-    move-object v5, v3
+    move-object v12, v4
 
-    move-object v3, v10
+    move-object v0, v5
 
     goto :goto_1
 
     :catch_2
     move-exception v0
 
-    new-instance v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzg;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzg;
 
-    invoke-direct {v2, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzg;-><init>(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzeb;)V
+    invoke-direct {v1, v3}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzg;-><init>(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzeb;)V
 
-    move-object v9, v0
+    move-object v6, v0
 
-    move-object v5, v3
+    move-object v0, v1
 
-    move-object v3, v2
+    move-object v12, v4
 
     :goto_1
-    sput-object v3, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zzc:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zza;
+    sput-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zzc:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zza;
 
-    if-eqz v9, :cond_0
+    if-eqz v6, :cond_0
 
-    sget-object v6, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;
+    sget-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;
 
-    invoke-virtual {v6}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;->zza()Ljava/util/logging/Logger;
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;->zza()Ljava/util/logging/Logger;
 
-    move-result-object v0
+    move-result-object v7
 
-    sget-object v7, Ljava/util/logging/Level;->SEVERE:Ljava/util/logging/Level;
+    sget-object v2, Ljava/util/logging/Level;->SEVERE:Ljava/util/logging/Level;
 
-    const-string v4, "UnsafeAtomicHelper is broken!"
+    const-string v11, "UnsafeAtomicHelper is broken!"
 
-    const-string v2, "com.google.common.util.concurrent.AbstractFuture"
+    const-string v9, "com.google.common.util.concurrent.AbstractFuture"
 
-    const-string v3, "<clinit>"
+    const-string v10, "<clinit>"
 
-    move-object v1, v7
+    move-object v8, v2
 
-    invoke-virtual/range {v0 .. v5}, Ljava/util/logging/Logger;->logp(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual/range {v7 .. v12}, Ljava/util/logging/Logger;->logp(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    invoke-virtual {v6}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;->zza()Ljava/util/logging/Logger;
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;->zza()Ljava/util/logging/Logger;
 
-    move-result-object v4
+    move-result-object v1
 
-    const-string v8, "SafeAtomicHelper is broken!"
+    const-string v5, "SafeAtomicHelper is broken!"
 
-    const-string v6, "com.google.common.util.concurrent.AbstractFuture"
+    const-string v3, "com.google.common.util.concurrent.AbstractFuture"
 
-    const-string v0, "<clinit>"
+    const-string v4, "<clinit>"
 
-    move-object v5, v7
-
-    move-object v7, v0
-
-    invoke-virtual/range {v4 .. v9}, Ljava/util/logging/Logger;->logp(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual/range {v1 .. v6}, Ljava/util/logging/Logger;->logp(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_0
     new-instance v0, Ljava/lang/Object;
@@ -421,41 +408,40 @@
     return-object v3
 
     :catch_0
-    move-exception p0
+    move-exception v0
 
     goto :goto_2
 
     :catch_1
-    move-exception v0
-
-    goto :goto_3
-
-    :catch_2
     move-exception v3
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_6
     if-nez v3, :cond_7
 
-    sget-object v3, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zzd:Ljava/lang/Object;
+    sget-object p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zzd:Ljava/lang/Object;
     :try_end_0
-    .catch Ljava/util/concurrent/ExecutionException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-    .catch Ljava/lang/Error; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/util/concurrent/ExecutionException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/Error; {:try_start_0 .. :try_end_0} :catch_2
+
+    return-object p0
 
     :cond_7
     return-object v3
 
-    :goto_2
+    :catch_2
+    move-exception p0
+
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzc;
 
     invoke-direct {v0, p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzc;-><init>(Ljava/lang/Throwable;)V
 
     return-object v0
 
-    :goto_3
+    :goto_2
     if-nez v1, :cond_8
 
     new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzc;
@@ -485,7 +471,7 @@
 
     return-object p0
 
-    :goto_4
+    :goto_3
     if-eqz v1, :cond_9
 
     new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzb;
@@ -756,7 +742,7 @@
 
     const-string v2, ", info=["
 
-    invoke-static {p1, v2, v1, v3}, LA3/E2;->i(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v2, v1, v3}, LC/G;->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
     :goto_1
@@ -780,10 +766,6 @@
 
 .method private final zzu(Ljava/lang/StringBuilder;Ljava/lang/Object;)V
     .locals 0
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-ne p2, p0, :cond_0
 
@@ -954,7 +936,9 @@
     return-void
 
     :catch_0
-    move-exception v5
+    move-exception v0
+
+    move-object v5, v0
 
     sget-object v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzes;
 
@@ -976,7 +960,7 @@
 
     const-string v3, " with executor "
 
-    invoke-static {v2, p0, v3, p1}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p0, v3, p1}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -1127,7 +1111,7 @@
     :goto_0
     or-int/2addr v1, v4
 
-    if-eqz v1, :cond_8
+    if-eqz v1, :cond_9
 
     sget-boolean v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zza:Z
 
@@ -1169,13 +1153,13 @@
 
     move-result v5
 
-    if-eqz v5, :cond_7
+    if-eqz v5, :cond_8
 
     invoke-static {p0, p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->zzv(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;Z)V
 
     instance-of p0, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzf;
 
-    if-eqz p0, :cond_5
+    if-eqz p0, :cond_7
 
     check-cast v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzf;
 
@@ -1210,27 +1194,24 @@
     goto :goto_3
 
     :cond_5
-    :goto_5
-    move v2, v3
-
-    goto :goto_6
+    return v3
 
     :cond_6
     invoke-interface {p0, p1}, Ljava/util/concurrent/Future;->cancel(Z)Z
 
-    goto :goto_5
-
     :cond_7
+    return v3
+
+    :cond_8
     iget-object v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->value:Ljava/lang/Object;
 
     instance-of v5, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzf;
 
     if-nez v5, :cond_3
 
-    move v2, v4
+    return v4
 
-    :cond_8
-    :goto_6
+    :cond_9
     return v2
 .end method
 
@@ -1650,12 +1631,12 @@
 
     .line 41
     :cond_e
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->toString()Ljava/lang/String;
 
     move-result-object v6
 
     .line 42
-    invoke-virtual/range {p3 .. p3}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object v7
 
@@ -1666,7 +1647,7 @@
     move-result-object v7
 
     .line 43
-    invoke-virtual/range {p3 .. p3}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object v12
 
@@ -1796,7 +1777,7 @@
 
     .line 48
     :cond_14
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->isDone()Z
+    invoke-virtual {v0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;->isDone()Z
 
     move-result v0
 
@@ -1822,7 +1803,7 @@
     const-string v1, " for "
 
     .line 51
-    invoke-static {v2, v1, v6}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1, v6}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1982,8 +1963,6 @@
 
 .method public zzf()Ljava/lang/String;
     .locals 3
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     instance-of v0, p0, Ljava/util/concurrent/ScheduledFuture;
 
@@ -1997,11 +1976,11 @@
 
     move-result-wide v0
 
-    const-string/jumbo p0, "remaining delay=["
+    const-string p0, "remaining delay=["
 
     const-string v2, " ms]"
 
-    invoke-static {v0, v1, p0, v2}, LE5/a;->f(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p0, v2}, LAc/d0;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2015,8 +1994,6 @@
 
 .method public final zzg()Ljava/lang/Throwable;
     .locals 1
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     instance-of v0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzh;
 

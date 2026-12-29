@@ -298,7 +298,7 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     if-eqz p2, :cond_1
@@ -309,7 +309,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const p1, 0x10100b9
@@ -318,19 +318,19 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_2
     if-eqz p2, :cond_3
 
     sget p0, Landroidx/fragment/R$animator;->fragment_fade_enter:I
 
-    goto :goto_0
+    return p0
 
     :cond_3
     sget p0, Landroidx/fragment/R$animator;->fragment_fade_exit:I
 
-    goto :goto_0
+    return p0
 
     :cond_4
     if-eqz p2, :cond_5
@@ -341,7 +341,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_5
     const p1, 0x10100bb
@@ -350,30 +350,29 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_6
     if-eqz p2, :cond_7
 
     sget p0, Landroidx/fragment/R$animator;->fragment_close_enter:I
 
-    goto :goto_0
+    return p0
 
     :cond_7
     sget p0, Landroidx/fragment/R$animator;->fragment_close_exit:I
 
-    goto :goto_0
+    return p0
 
     :cond_8
     if-eqz p2, :cond_9
 
     sget p0, Landroidx/fragment/R$animator;->fragment_open_enter:I
 
-    goto :goto_0
+    return p0
 
     :cond_9
     sget p0, Landroidx/fragment/R$animator;->fragment_open_exit:I
 
-    :goto_0
     return p0
 .end method

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
@@ -27,7 +27,7 @@
 
 
 # virtual methods
-.method public final run()V
+.method public final accept(Ljava/lang/Object;)V
     .locals 1
 
     iget v0, p0, Lcom/android/camera/module/Z;->a:I
@@ -36,17 +36,16 @@
 
     packed-switch v0, :pswitch_data_0
 
-    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Kf(Lcom/android/camera/module/VideoModule;)V
+    check-cast p1, LU3/e;
+
+    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->kj(Lcom/android/camera/module/VideoModule;LU3/e;)V
 
     return-void
 
     :pswitch_0
-    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->ij(Lcom/android/camera/module/VideoModule;)V
+    check-cast p1, LX3/f1;
 
-    return-void
-
-    :pswitch_1
-    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->me(Lcom/android/camera/module/VideoModule;)V
+    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->nj(Lcom/android/camera/module/VideoModule;LX3/f1;)V
 
     return-void
 
@@ -54,7 +53,6 @@
 
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

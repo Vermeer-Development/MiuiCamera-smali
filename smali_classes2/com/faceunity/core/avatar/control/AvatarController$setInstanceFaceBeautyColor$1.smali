@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
@@ -19,9 +19,9 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Ljava/lang/Integer;",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -33,7 +33,7 @@
     d2 = {
         "",
         "it",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "(I)V",
         "<anonymous>"
@@ -86,7 +86,7 @@
 
     invoke-virtual {p0, p1}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceFaceBeautyColor$1;->invoke(I)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -144,7 +144,7 @@
 
     invoke-virtual/range {v2 .. v7}, Lcom/faceunity/core/support/FUSDKController;->fuSetInstanceFaceBeautyColor(IIIII)I
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
@@ -188,6 +188,5 @@
 
     invoke-static {p1, p0}, Lcom/faceunity/toolbox/utils/FULogger;->e(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method

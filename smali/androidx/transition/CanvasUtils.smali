@@ -44,11 +44,10 @@
 
     invoke-static {p0}, Landroidx/transition/CanvasUtils$Api29Impl;->enableZ(Landroid/graphics/Canvas;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p0}, Landroidx/transition/CanvasUtils$Api29Impl;->disableZ(Landroid/graphics/Canvas;)V
 
-    :goto_0
     return-void
 .end method

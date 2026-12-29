@@ -1,48 +1,69 @@
-.class public final synthetic Lcom/xiaomi/microfilm/vlogpro/mode/b;
-.super Ljava/lang/Object;
+.class public final Lcom/xiaomi/microfilm/vlogpro/mode/b;
+.super Le1/d;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public final synthetic a:Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;
-
-.field public final synthetic b:Ljava/lang/String;
-
-.field public final synthetic c:Landroid/net/Uri;
+.field public final synthetic b:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;Ljava/lang/String;Landroid/net/Uri;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lcom/xiaomi/microfilm/vlogpro/mode/b;->b:I
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/mode/b;->a:Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;
-
-    iput-object p2, p0, Lcom/xiaomi/microfilm/vlogpro/mode/b;->b:Ljava/lang/String;
-
-    iput-object p3, p0, Lcom/xiaomi/microfilm/vlogpro/mode/b;->c:Landroid/net/Uri;
+    invoke-direct {p0}, Le1/d;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 2
+.method public final a(Le1/o;)I
+    .locals 0
 
-    check-cast p1, LV3/w1;
+    iget p0, p0, Lcom/xiaomi/microfilm/vlogpro/mode/b;->b:I
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlogpro/mode/b;->a:Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;
+    packed-switch p0, :pswitch_data_0
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlogpro/mode/b;->b:Ljava/lang/String;
+    const p0, 0x9002
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/mode/b;->c:Landroid/net/Uri;
+    return p0
 
-    invoke-static {v0, v1, p0, p1}, Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;->n7(Lcom/xiaomi/microfilm/vlogpro/mode/VlogProModule;Ljava/lang/String;Landroid/net/Uri;LV3/w1;)V
+    :pswitch_0
+    const p0, 0x800c
 
-    return-void
+    return p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final getModuleId()I
+    .locals 0
+
+    iget p0, p0, Lcom/xiaomi/microfilm/vlogpro/mode/b;->b:I
+
+    packed-switch p0, :pswitch_data_0
+
+    const/16 p0, 0xbc
+
+    return p0
+
+    :pswitch_0
+    const/16 p0, 0xdb
+
+    return p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

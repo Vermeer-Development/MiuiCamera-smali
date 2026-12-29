@@ -88,7 +88,7 @@
     return v5
 
     :cond_1
-    new-instance v4, Lcom/google/android/exoplayer2/source/LoadEventInfo;
+    new-instance v9, Lcom/google/android/exoplayer2/source/LoadEventInfo;
 
     iget-wide v10, v3, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$RequestTask;->taskId:J
 
@@ -106,31 +106,33 @@
 
     move-result-wide v17
 
-    iget-wide v6, v3, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$RequestTask;->startTimeMs:J
+    move v4, v5
 
-    sub-long v17, v17, v6
+    move v7, v6
 
-    iget-wide v6, v2, Lcom/google/android/exoplayer2/drm/MediaDrmCallbackException;->bytesLoaded:J
+    iget-wide v5, v3, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$RequestTask;->startTimeMs:J
 
-    move-object v9, v4
+    sub-long v17, v17, v5
 
-    move-wide/from16 v19, v6
+    iget-wide v5, v2, Lcom/google/android/exoplayer2/drm/MediaDrmCallbackException;->bytesLoaded:J
+
+    move-wide/from16 v19, v5
 
     invoke-direct/range {v9 .. v20}, Lcom/google/android/exoplayer2/source/LoadEventInfo;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JJJ)V
 
-    new-instance v6, Lcom/google/android/exoplayer2/source/MediaLoadData;
+    new-instance v5, Lcom/google/android/exoplayer2/source/MediaLoadData;
 
-    invoke-direct {v6, v8}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(I)V
+    invoke-direct {v5, v8}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(I)V
 
-    invoke-virtual/range {p2 .. p2}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+    invoke-virtual {v2}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
-    move-result-object v7
+    move-result-object v6
 
-    instance-of v7, v7, Ljava/io/IOException;
+    instance-of v6, v6, Ljava/io/IOException;
 
-    if-eqz v7, :cond_2
+    if-eqz v6, :cond_2
 
-    invoke-virtual/range {p2 .. p2}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+    invoke-virtual {v2}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
     move-result-object v2
 
@@ -139,50 +141,50 @@
     goto :goto_0
 
     :cond_2
-    new-instance v7, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$UnexpectedDrmSessionException;
+    new-instance v6, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$UnexpectedDrmSessionException;
 
-    invoke-virtual/range {p2 .. p2}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+    invoke-virtual {v2}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
     move-result-object v2
 
-    invoke-direct {v7, v2}, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$UnexpectedDrmSessionException;-><init>(Ljava/lang/Throwable;)V
+    invoke-direct {v6, v2}, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$UnexpectedDrmSessionException;-><init>(Ljava/lang/Throwable;)V
 
-    move-object v2, v7
+    move-object v2, v6
 
     :goto_0
-    iget-object v7, v1, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$RequestHandler;->this$0:Lcom/google/android/exoplayer2/drm/DefaultDrmSession;
+    iget-object v6, v1, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$RequestHandler;->this$0:Lcom/google/android/exoplayer2/drm/DefaultDrmSession;
 
-    invoke-static {v7}, Lcom/google/android/exoplayer2/drm/DefaultDrmSession;->access$200(Lcom/google/android/exoplayer2/drm/DefaultDrmSession;)Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
+    invoke-static {v6}, Lcom/google/android/exoplayer2/drm/DefaultDrmSession;->access$200(Lcom/google/android/exoplayer2/drm/DefaultDrmSession;)Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
 
-    move-result-object v7
+    move-result-object v6
 
     new-instance v8, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy$LoadErrorInfo;
 
     iget v3, v3, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$RequestTask;->errorCount:I
 
-    invoke-direct {v8, v4, v6, v2, v3}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy$LoadErrorInfo;-><init>(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;I)V
+    invoke-direct {v8, v9, v5, v2, v3}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy$LoadErrorInfo;-><init>(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;I)V
 
-    invoke-interface {v7, v8}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->getRetryDelayMsFor(Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy$LoadErrorInfo;)J
+    invoke-interface {v6, v8}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->getRetryDelayMsFor(Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy$LoadErrorInfo;)J
 
     move-result-wide v2
 
-    const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
+    const-wide v5, -0x7fffffffffffffffL    # -4.9E-324
 
-    cmp-long v4, v2, v6
+    cmp-long v5, v2, v5
 
-    if-nez v4, :cond_3
+    if-nez v5, :cond_3
 
-    return v5
+    return v4
 
     :cond_3
     monitor-enter p0
 
     :try_start_0
-    iget-boolean v4, v1, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$RequestHandler;->isReleased:Z
+    iget-boolean v5, v1, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$RequestHandler;->isReleased:Z
 
-    if-nez v4, :cond_4
+    if-nez v5, :cond_4
 
-    invoke-static/range {p1 .. p1}, Landroid/os/Message;->obtain(Landroid/os/Message;)Landroid/os/Message;
+    invoke-static {v0}, Landroid/os/Message;->obtain(Landroid/os/Message;)Landroid/os/Message;
 
     move-result-object v0
 
@@ -190,9 +192,7 @@
 
     monitor-exit p0
 
-    const/4 v0, 0x1
-
-    return v0
+    return v7
 
     :catchall_0
     move-exception v0
@@ -202,7 +202,7 @@
     :cond_4
     monitor-exit p0
 
-    return v5
+    return v4
 
     :goto_1
     monitor-exit p0
@@ -299,7 +299,7 @@
 
     if-eqz v2, :cond_2
 
-    return-void
+    goto :goto_4
 
     :cond_2
     :goto_2
@@ -343,15 +343,16 @@
     :catchall_0
     move-exception p1
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_3
     :goto_3
     monitor-exit p0
 
+    :goto_4
     return-void
 
-    :goto_4
+    :goto_5
     monitor-exit p0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
@@ -360,9 +361,9 @@
 .end method
 
 .method public post(ILjava/lang/Object;Z)V
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$RequestTask;
+    new-instance v0, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$RequestTask;
 
     invoke-static {}, Lcom/google/android/exoplayer2/source/LoadEventInfo;->getNewId()J
 
@@ -372,15 +373,13 @@
 
     move-result-wide v4
 
-    move-object v0, v7
+    move-object v6, p2
 
     move v3, p3
 
-    move-object v6, p2
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/drm/DefaultDrmSession$RequestTask;-><init>(JZJLjava/lang/Object;)V
 
-    invoke-virtual {p0, p1, v7}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
+    invoke-virtual {p0, p1, v0}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
 
     move-result-object p0
 

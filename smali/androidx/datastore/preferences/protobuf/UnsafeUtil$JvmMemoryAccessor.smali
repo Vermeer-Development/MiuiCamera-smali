@@ -28,10 +28,8 @@
 .method public copyMemory(J[BJJ)V
     .locals 9
 
-    move-object v0, p0
-
     .line 1
-    iget-object v0, v0, Landroidx/datastore/preferences/protobuf/UnsafeUtil$MemoryAccessor;->unsafe:Lsun/misc/Unsafe;
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/UnsafeUtil$MemoryAccessor;->unsafe:Lsun/misc/Unsafe;
 
     sget-wide v1, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->BYTE_ARRAY_BASE_OFFSET:J
 
@@ -53,10 +51,8 @@
 .method public copyMemory([BJJJ)V
     .locals 9
 
-    move-object v0, p0
-
     .line 2
-    iget-object v0, v0, Landroidx/datastore/preferences/protobuf/UnsafeUtil$MemoryAccessor;->unsafe:Lsun/misc/Unsafe;
+    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/UnsafeUtil$MemoryAccessor;->unsafe:Lsun/misc/Unsafe;
 
     sget-wide v1, Landroidx/datastore/preferences/protobuf/UnsafeUtil;->BYTE_ARRAY_BASE_OFFSET:J
 
@@ -216,17 +212,11 @@
 .end method
 
 .method public putDouble(Ljava/lang/Object;JD)V
-    .locals 6
+    .locals 0
 
-    iget-object v0, p0, Landroidx/datastore/preferences/protobuf/UnsafeUtil$MemoryAccessor;->unsafe:Lsun/misc/Unsafe;
+    iget-object p0, p0, Landroidx/datastore/preferences/protobuf/UnsafeUtil$MemoryAccessor;->unsafe:Lsun/misc/Unsafe;
 
-    move-object v1, p1
-
-    move-wide v2, p2
-
-    move-wide v4, p4
-
-    invoke-virtual/range {v0 .. v5}, Lsun/misc/Unsafe;->putDouble(Ljava/lang/Object;JD)V
+    invoke-virtual/range {p0 .. p5}, Lsun/misc/Unsafe;->putDouble(Ljava/lang/Object;JD)V
 
     return-void
 .end method

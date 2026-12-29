@@ -17,9 +17,9 @@
         "Landroidx/work/Tracer;",
         "createDefaultTracer",
         "()Landroidx/work/Tracer;",
-        "Lof/h;",
+        "Lrf/g;",
         "asExecutor",
-        "(Lof/h;)Ljava/util/concurrent/Executor;",
+        "(Lrf/g;)Ljava/util/concurrent/Executor;",
         "",
         "DEFAULT_CONTENT_URI_TRIGGERS_WORKERS_LIMIT",
         "I",
@@ -40,10 +40,10 @@
 
 
 # direct methods
-.method public static final synthetic access$asExecutor(Lof/h;)Ljava/util/concurrent/Executor;
+.method public static final synthetic access$asExecutor(Lrf/g;)Ljava/util/concurrent/Executor;
     .locals 0
 
-    invoke-static {p0}, Landroidx/work/ConfigurationKt;->asExecutor(Lof/h;)Ljava/util/concurrent/Executor;
+    invoke-static {p0}, Landroidx/work/ConfigurationKt;->asExecutor(Lrf/g;)Ljava/util/concurrent/Executor;
 
     move-result-object p0
 
@@ -70,20 +70,20 @@
     return-object v0
 .end method
 
-.method private static final asExecutor(Lof/h;)Ljava/util/concurrent/Executor;
+.method private static final asExecutor(Lrf/g;)Ljava/util/concurrent/Executor;
     .locals 2
 
     const/4 v0, 0x0
 
     if-eqz p0, :cond_0
 
-    sget-object v1, Lof/f$a;->a:Lof/f$a;
+    sget-object v1, Lrf/f$a;->a:Lrf/f$a;
 
-    invoke-interface {p0, v1}, Lof/h;->get(Lof/h$b;)Lof/h$a;
+    invoke-interface {p0, v1}, Lrf/g;->get(Lrf/g$b;)Lrf/g$a;
 
     move-result-object p0
 
-    check-cast p0, Lof/f;
+    check-cast p0, Lrf/f;
 
     goto :goto_0
 
@@ -91,11 +91,11 @@
     move-object p0, v0
 
     :goto_0
-    instance-of v1, p0, LSg/B;
+    instance-of v1, p0, LVg/B;
 
     if-eqz v1, :cond_1
 
-    check-cast p0, LSg/B;
+    check-cast p0, LVg/B;
 
     goto :goto_1
 
@@ -103,31 +103,37 @@
     move-object p0, v0
 
     :goto_1
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_5
 
-    instance-of v1, p0, LSg/f0;
+    instance-of v1, p0, LVg/d0;
 
     if-eqz v1, :cond_2
 
     move-object v0, p0
 
-    check-cast v0, LSg/f0;
+    check-cast v0, LVg/d0;
 
     :cond_2
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_4
 
-    invoke-virtual {v0}, LSg/f0;->k()Ljava/util/concurrent/Executor;
+    invoke-virtual {v0}, LVg/d0;->h()Ljava/util/concurrent/Executor;
 
     move-result-object v0
 
-    if-nez v0, :cond_4
+    if-nez v0, :cond_3
+
+    goto :goto_2
 
     :cond_3
-    new-instance v0, LSg/U;
-
-    invoke-direct {v0, p0}, LSg/U;-><init>(LSg/B;)V
+    return-object v0
 
     :cond_4
+    :goto_2
+    new-instance v0, LVg/S;
+
+    invoke-direct {v0, p0}, LVg/S;-><init>(LVg/B;)V
+
+    :cond_5
     return-object v0
 .end method
 

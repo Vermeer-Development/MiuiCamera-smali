@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/fragment/app/FragmentViewModelLazyKt;->viewModels(Landroidx/fragment/app/Fragment;Lzf/a;Lzf/a;Lzf/a;)Lkf/f;
+    value = Landroidx/fragment/app/FragmentViewModelLazyKt;->viewModels(Landroidx/fragment/app/Fragment;LCf/a;LCf/a;LCf/a;)Lnf/e;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
+        "LCf/a<",
         "Landroidx/lifecycle/viewmodel/CreationExtras;",
         ">;"
     }
@@ -47,20 +47,20 @@
 
 
 # instance fields
-.field final synthetic $extrasProducer:Lzf/a;
+.field final synthetic $extrasProducer:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
+            "LCf/a<",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             ">;"
         }
     .end annotation
 .end field
 
-.field final synthetic $owner$delegate:Lkf/f;
+.field final synthetic $owner$delegate:Lnf/e;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lkf/f<",
+            "Lnf/e<",
             "Landroidx/lifecycle/ViewModelStoreOwner;",
             ">;"
         }
@@ -69,25 +69,25 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/a;Lkf/f;)V
+.method public constructor <init>(LCf/a;Lnf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             ">;",
-            "Lkf/f<",
+            "Lnf/e<",
             "+",
             "Landroidx/lifecycle/ViewModelStoreOwner;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$7;->$extrasProducer:Lzf/a;
+    iput-object p1, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$7;->$extrasProducer:LCf/a;
 
-    iput-object p2, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$7;->$owner$delegate:Lkf/f;
+    iput-object p2, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$7;->$owner$delegate:Lnf/e;
 
     const/4 p1, 0x0
 
@@ -102,53 +102,57 @@
     .locals 1
 
     .line 2
-    iget-object v0, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$7;->$extrasProducer:Lzf/a;
+    iget-object v0, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$7;->$extrasProducer:LCf/a;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
-    invoke-interface {v0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v0}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Landroidx/lifecycle/viewmodel/CreationExtras;
 
-    if-nez v0, :cond_3
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    return-object v0
 
     .line 3
-    :cond_0
-    iget-object p0, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$7;->$owner$delegate:Lkf/f;
+    :cond_1
+    :goto_0
+    iget-object p0, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$7;->$owner$delegate:Lnf/e;
 
-    invoke-static {p0}, Landroidx/fragment/app/FragmentViewModelLazyKt;->access$viewModels$lambda-1(Lkf/f;)Landroidx/lifecycle/ViewModelStoreOwner;
+    invoke-static {p0}, Landroidx/fragment/app/FragmentViewModelLazyKt;->access$viewModels$lambda-1(Lnf/e;)Landroidx/lifecycle/ViewModelStoreOwner;
 
     move-result-object p0
 
     instance-of v0, p0, Landroidx/lifecycle/HasDefaultViewModelProviderFactory;
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     check-cast p0, Landroidx/lifecycle/HasDefaultViewModelProviderFactory;
 
-    goto :goto_0
+    goto :goto_1
 
-    :cond_1
+    :cond_2
     const/4 p0, 0x0
 
-    :goto_0
-    if-eqz p0, :cond_2
+    :goto_1
+    if-eqz p0, :cond_3
 
     invoke-interface {p0}, Landroidx/lifecycle/HasDefaultViewModelProviderFactory;->getDefaultViewModelCreationExtras()Landroidx/lifecycle/viewmodel/CreationExtras;
 
-    move-result-object v0
+    move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     .line 4
-    :cond_2
-    sget-object v0, Landroidx/lifecycle/viewmodel/CreationExtras$Empty;->INSTANCE:Landroidx/lifecycle/viewmodel/CreationExtras$Empty;
-
     :cond_3
-    :goto_1
-    return-object v0
+    sget-object p0, Landroidx/lifecycle/viewmodel/CreationExtras$Empty;->INSTANCE:Landroidx/lifecycle/viewmodel/CreationExtras$Empty;
+
+    return-object p0
 .end method
 
 .method public bridge synthetic invoke()Ljava/lang/Object;

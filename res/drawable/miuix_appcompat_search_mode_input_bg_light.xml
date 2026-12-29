@@ -3,8 +3,8 @@
   xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape>
-            <solid android:color="?afn" />
-            <padding android:top="@dimen/ctf" android:bottom="@dimen/cte" />
+            <solid android:color="?afp" />
+            <padding android:top="@dimen/ctj" android:bottom="@dimen/cti" />
         </shape>
     </item>
 </layer-list>

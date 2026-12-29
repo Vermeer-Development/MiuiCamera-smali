@@ -88,7 +88,7 @@
 
     if-nez p0, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -110,7 +110,7 @@
 
     if-nez p0, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1
@@ -230,7 +230,7 @@
 
     move-result v1
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_2
 
     const-string v1, "android.permission.MEDIA_CONTENT_CONTROL"
 
@@ -238,7 +238,7 @@
 
     move-result v1
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_2
 
     invoke-interface {p1}, Landroidx/media/MediaSessionManager$RemoteUserInfoImpl;->getUid()I
 
@@ -246,19 +246,24 @@
 
     const/16 v2, 0x3e8
 
-    if-eq v1, v2, :cond_1
+    if-eq v1, v2, :cond_2
 
     invoke-virtual {p0, p1}, Landroidx/media/MediaSessionManagerImplBase;->isEnabledNotificationListener(Landroidx/media/MediaSessionManager$RemoteUserInfoImpl;)Z
 
     move-result p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    const/4 v0, 0x1
+    return v0
 
     :cond_2
-    return v0
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
 
     :catch_0
     sget-boolean p0, Landroidx/media/MediaSessionManagerImplBase;->DEBUG:Z

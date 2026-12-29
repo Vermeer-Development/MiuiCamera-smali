@@ -147,9 +147,9 @@
 .end method
 
 .method public build()Lcom/google/firebase/components/ComponentRuntime;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/firebase/components/ComponentRuntime;
+    new-instance v0, Lcom/google/firebase/components/ComponentRuntime;
 
     iget-object v1, p0, Lcom/google/firebase/components/ComponentRuntime$Builder;->defaultExecutor:Ljava/util/concurrent/Executor;
 
@@ -161,11 +161,9 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/firebase/components/ComponentRuntime;-><init>(Ljava/util/concurrent/Executor;Ljava/lang/Iterable;Ljava/util/Collection;Lcom/google/firebase/components/ComponentRegistrarProcessor;Lcom/google/firebase/components/ComponentRuntime$1;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public setProcessor(Lcom/google/firebase/components/ComponentRegistrarProcessor;)Lcom/google/firebase/components/ComponentRuntime$Builder;

@@ -380,7 +380,7 @@
 
     const-string v1, ", but package was not "
 
-    invoke-static {p2, v0, v1}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, v0, v1}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
@@ -403,7 +403,7 @@
 
     const-string p1, "No package found for authority: "
 
-    invoke-static {p1, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -488,23 +488,23 @@
 
     invoke-virtual {v2}, Landroid/net/Uri$Builder;->build()Landroid/net/Uri;
 
+    move-result-object v5
+
+    new-instance v2, Landroid/net/Uri$Builder;
+
+    invoke-direct {v2}, Landroid/net/Uri$Builder;-><init>()V
+
+    invoke-virtual {v2, v3}, Landroid/net/Uri$Builder;->scheme(Ljava/lang/String;)Landroid/net/Uri$Builder;
+
     move-result-object v2
 
-    new-instance v4, Landroid/net/Uri$Builder;
-
-    invoke-direct {v4}, Landroid/net/Uri$Builder;-><init>()V
-
-    invoke-virtual {v4, v3}, Landroid/net/Uri$Builder;->scheme(Ljava/lang/String;)Landroid/net/Uri$Builder;
-
-    move-result-object v3
-
-    invoke-virtual {v3, v0}, Landroid/net/Uri$Builder;->authority(Ljava/lang/String;)Landroid/net/Uri$Builder;
+    invoke-virtual {v2, v0}, Landroid/net/Uri$Builder;->authority(Ljava/lang/String;)Landroid/net/Uri$Builder;
 
     move-result-object v0
 
-    const-string v3, "file"
+    const-string v2, "file"
 
-    invoke-virtual {v0, v3}, Landroid/net/Uri$Builder;->appendPath(Ljava/lang/String;)Landroid/net/Uri$Builder;
+    invoke-virtual {v0, v2}, Landroid/net/Uri$Builder;->appendPath(Ljava/lang/String;)Landroid/net/Uri$Builder;
 
     move-result-object v0
 
@@ -512,30 +512,30 @@
 
     move-result-object v0
 
-    move-object/from16 v3, p0
+    move-object/from16 v2, p0
 
-    invoke-static {v3, v2}, Landroidx/core/provider/FontProvider$ContentQueryWrapper;->make(Landroid/content/Context;Landroid/net/Uri;)Landroidx/core/provider/FontProvider$ContentQueryWrapper;
+    invoke-static {v2, v5}, Landroidx/core/provider/FontProvider$ContentQueryWrapper;->make(Landroid/content/Context;Landroid/net/Uri;)Landroidx/core/provider/FontProvider$ContentQueryWrapper;
 
-    move-result-object v3
+    move-result-object v4
 
-    const/4 v11, 0x0
+    const/4 v2, 0x0
 
     :try_start_0
-    const-string v4, "_id"
+    const-string v6, "_id"
 
-    const-string v5, "file_id"
+    const-string v7, "file_id"
 
-    const-string v6, "font_ttc_index"
+    const-string v8, "font_ttc_index"
 
-    const-string v7, "font_variation_settings"
+    const-string v9, "font_variation_settings"
 
-    const-string v8, "font_weight"
+    const-string v10, "font_weight"
 
-    const-string v9, "font_italic"
+    const-string v11, "font_italic"
 
-    const-string/jumbo v10, "result_code"
+    const-string/jumbo v12, "result_code"
 
-    filled-new-array/range {v4 .. v10}, [Ljava/lang/String;
+    filled-new-array/range {v6 .. v12}, [Ljava/lang/String;
 
     move-result-object v6
 
@@ -543,74 +543,70 @@
 
     invoke-virtual/range {p1 .. p1}, Landroidx/core/provider/FontRequest;->getQuery()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    filled-new-array {v4}, [Ljava/lang/String;
+    filled-new-array {v3}, [Ljava/lang/String;
 
     move-result-object v8
 
     const/4 v9, 0x0
 
-    move-object v4, v3
-
-    move-object v5, v2
-
     move-object/from16 v10, p3
 
     invoke-interface/range {v4 .. v10}, Landroidx/core/provider/FontProvider$ContentQueryWrapper;->query(Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Landroid/os/CancellationSignal;)Landroid/database/Cursor;
 
-    move-result-object v11
+    move-result-object v2
 
-    if-eqz v11, :cond_6
+    if-eqz v2, :cond_6
 
-    invoke-interface {v11}, Landroid/database/Cursor;->getCount()I
-
-    move-result v5
-
-    if-lez v5, :cond_6
-
-    const-string/jumbo v1, "result_code"
-
-    invoke-interface {v11, v1}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
-
-    move-result v1
-
-    new-instance v5, Ljava/util/ArrayList;
-
-    invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
-
-    const-string v6, "_id"
-
-    invoke-interface {v11, v6}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    invoke-interface {v2}, Landroid/database/Cursor;->getCount()I
 
     move-result v6
 
-    const-string v7, "file_id"
+    if-lez v6, :cond_6
 
-    invoke-interface {v11, v7}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    const-string/jumbo v1, "result_code"
+
+    invoke-interface {v2, v1}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v1
+
+    new-instance v6, Ljava/util/ArrayList;
+
+    invoke-direct {v6}, Ljava/util/ArrayList;-><init>()V
+
+    const-string v7, "_id"
+
+    invoke-interface {v2, v7}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
 
     move-result v7
 
-    const-string v8, "font_ttc_index"
+    const-string v8, "file_id"
 
-    invoke-interface {v11, v8}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    invoke-interface {v2, v8}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
 
     move-result v8
 
-    const-string v9, "font_weight"
+    const-string v9, "font_ttc_index"
 
-    invoke-interface {v11, v9}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    invoke-interface {v2, v9}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
 
     move-result v9
 
-    const-string v10, "font_italic"
+    const-string v10, "font_weight"
 
-    invoke-interface {v11, v10}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+    invoke-interface {v2, v10}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
 
     move-result v10
 
+    const-string v11, "font_italic"
+
+    invoke-interface {v2, v11}, Landroid/database/Cursor;->getColumnIndex(Ljava/lang/String;)I
+
+    move-result v11
+
     :goto_0
-    invoke-interface {v11}, Landroid/database/Cursor;->moveToNext()Z
+    invoke-interface {v2}, Landroid/database/Cursor;->moveToNext()Z
 
     move-result v12
 
@@ -620,7 +616,7 @@
 
     if-eq v1, v12, :cond_0
 
-    invoke-interface {v11, v1}, Landroid/database/Cursor;->getInt(I)I
+    invoke-interface {v2, v1}, Landroid/database/Cursor;->getInt(I)I
 
     move-result v13
 
@@ -629,17 +625,21 @@
     :catchall_0
     move-exception v0
 
-    goto :goto_6
+    move-object/from16 p0, v4
+
+    goto :goto_7
 
     :cond_0
     const/4 v13, 0x0
 
     :goto_1
-    if-eq v8, v12, :cond_1
+    if-eq v9, v12, :cond_1
 
-    invoke-interface {v11, v8}, Landroid/database/Cursor;->getInt(I)I
+    invoke-interface {v2, v9}, Landroid/database/Cursor;->getInt(I)I
 
     move-result v14
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     goto :goto_2
 
@@ -647,47 +647,53 @@
     const/4 v14, 0x0
 
     :goto_2
-    if-ne v7, v12, :cond_2
+    if-ne v8, v12, :cond_2
 
-    move-object/from16 p1, v5
+    move-object/from16 p0, v4
 
-    invoke-interface {v11, v6}, Landroid/database/Cursor;->getLong(I)J
+    :try_start_1
+    invoke-interface {v2, v7}, Landroid/database/Cursor;->getLong(I)J
 
-    move-result-wide v4
+    move-result-wide v3
 
-    invoke-static {v2, v4, v5}, Landroid/content/ContentUris;->withAppendedId(Landroid/net/Uri;J)Landroid/net/Uri;
+    invoke-static {v5, v3, v4}, Landroid/content/ContentUris;->withAppendedId(Landroid/net/Uri;J)Landroid/net/Uri;
 
-    move-result-object v4
+    move-result-object v3
 
     goto :goto_3
 
+    :catchall_1
+    move-exception v0
+
+    goto :goto_7
+
     :cond_2
-    move-object/from16 p1, v5
+    move-object/from16 p0, v4
 
-    invoke-interface {v11, v7}, Landroid/database/Cursor;->getLong(I)J
+    invoke-interface {v2, v8}, Landroid/database/Cursor;->getLong(I)J
 
-    move-result-wide v4
+    move-result-wide v3
 
-    invoke-static {v0, v4, v5}, Landroid/content/ContentUris;->withAppendedId(Landroid/net/Uri;J)Landroid/net/Uri;
+    invoke-static {v0, v3, v4}, Landroid/content/ContentUris;->withAppendedId(Landroid/net/Uri;J)Landroid/net/Uri;
 
-    move-result-object v4
+    move-result-object v3
 
     :goto_3
-    if-eq v9, v12, :cond_3
+    if-eq v10, v12, :cond_3
 
-    invoke-interface {v11, v9}, Landroid/database/Cursor;->getInt(I)I
+    invoke-interface {v2, v10}, Landroid/database/Cursor;->getInt(I)I
 
-    move-result v5
+    move-result v4
 
     goto :goto_4
 
     :cond_3
-    const/16 v5, 0x190
+    const/16 v4, 0x190
 
     :goto_4
-    if-eq v10, v12, :cond_4
+    if-eq v11, v12, :cond_4
 
-    invoke-interface {v11, v10}, Landroid/database/Cursor;->getInt(I)I
+    invoke-interface {v2, v11}, Landroid/database/Cursor;->getInt(I)I
 
     move-result v12
 
@@ -701,28 +707,35 @@
     const/4 v15, 0x0
 
     :goto_5
-    invoke-static {v4, v14, v5, v15, v13}, Landroidx/core/provider/FontsContractCompat$FontInfo;->create(Landroid/net/Uri;IIZI)Landroidx/core/provider/FontsContractCompat$FontInfo;
+    invoke-static {v3, v14, v4, v15, v13}, Landroidx/core/provider/FontsContractCompat$FontInfo;->create(Landroid/net/Uri;IIZI)Landroidx/core/provider/FontsContractCompat$FontInfo;
 
-    move-result-object v4
+    move-result-object v3
 
-    move-object/from16 v5, p1
+    invoke-virtual {v6, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    move-object/from16 v4, p0
 
     goto :goto_0
 
     :cond_5
-    move-object v1, v5
+    move-object/from16 p0, v4
+
+    move-object v1, v6
+
+    goto :goto_6
 
     :cond_6
-    if-eqz v11, :cond_7
+    move-object/from16 p0, v4
 
-    invoke-interface {v11}, Landroid/database/Cursor;->close()V
+    :goto_6
+    if-eqz v2, :cond_7
+
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
 
     :cond_7
-    invoke-interface {v3}, Landroidx/core/provider/FontProvider$ContentQueryWrapper;->close()V
+    invoke-interface/range {p0 .. p0}, Landroidx/core/provider/FontProvider$ContentQueryWrapper;->close()V
 
     const/4 v0, 0x0
 
@@ -736,13 +749,13 @@
 
     return-object v0
 
-    :goto_6
-    if-eqz v11, :cond_8
+    :goto_7
+    if-eqz v2, :cond_8
 
-    invoke-interface {v11}, Landroid/database/Cursor;->close()V
+    invoke-interface {v2}, Landroid/database/Cursor;->close()V
 
     :cond_8
-    invoke-interface {v3}, Landroidx/core/provider/FontProvider$ContentQueryWrapper;->close()V
+    invoke-interface/range {p0 .. p0}, Landroidx/core/provider/FontProvider$ContentQueryWrapper;->close()V
 
     throw v0
 .end method

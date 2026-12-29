@@ -444,11 +444,11 @@
 
     const-string v0, ": resetAnimation,"
 
-    invoke-static {p2, v0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, v0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
-    invoke-static {p1, p2}, LA/T;->f(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, p2}, LIg/v0;->k(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -1028,19 +1028,19 @@
 
     invoke-static {v2, p2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    move-object v0, p0
+    move-object v3, p0
 
-    move-object v1, p1
+    move-object v4, p1
 
-    move v2, p3
+    move v5, p3
 
-    move v3, p4
+    move v6, p4
 
-    move v4, p5
+    move v7, p5
 
-    move v5, p6
+    move v8, p6
 
-    invoke-virtual/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;->animateMove(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;IIII)Z
+    invoke-virtual/range {v3 .. v8}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;->animateMove(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;IIII)Z
 
     move-result p0
 
@@ -1146,60 +1146,46 @@
     invoke-virtual {v0, v2}, Landroid/view/View;->setAlpha(F)V
 
     :cond_11
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;->mPendingChanges:Ljava/util/ArrayList;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;->mPendingChanges:Ljava/util/ArrayList;
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;
+    new-instance p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;
 
-    move-object v2, v0
+    invoke-direct/range {p0 .. p6}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;IIII)V
 
-    move-object v3, p1
-
-    move-object v4, p2
-
-    move v5, p3
-
-    move v6, p4
-
-    move v7, p5
-
-    move v8, p6
-
-    invoke-direct/range {v2 .. v8}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;IIII)V
-
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     return v1
 .end method
 
 .method public animateChangeImpl(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;)V
-    .locals 14
+    .locals 12
 
-    iget-object v6, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;->oldHolder:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;
+    iget-object v5, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;->oldHolder:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;
 
     const/4 v0, 0x0
 
-    if-nez v6, :cond_0
+    if-nez v5, :cond_0
 
     move-object v4, v0
 
     goto :goto_0
 
     :cond_0
-    iget-object v1, v6, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
+    iget-object v1, v5, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
 
     move-object v4, v1
 
     :goto_0
-    iget-object v13, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;->newHolder:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;
+    iget-object v11, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;->newHolder:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;
 
-    if-eqz v13, :cond_1
+    if-eqz v11, :cond_1
 
-    iget-object v0, v13, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
+    iget-object v0, v11, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
 
     :cond_1
-    move-object v11, v0
+    move-object v10, v0
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
     if-eqz v4, :cond_2
 
@@ -1241,80 +1227,79 @@
 
     invoke-virtual {v3, v0}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
 
-    invoke-virtual {v3, v7}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v3, v6}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
 
-    move-result-object v8
+    move-result-object v7
 
-    new-instance v9, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$7;
-
-    move-object v0, v9
+    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$7;
 
     move-object v1, p0
 
     move-object v2, p1
 
-    move-object v5, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$7;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;Landroid/view/ViewPropertyAnimator;Landroid/view/View;Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;)V
 
-    invoke-virtual {v8, v9}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v7, v0}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-virtual {v0}, Landroid/view/ViewPropertyAnimator;->start()V
+    invoke-virtual {p0}, Landroid/view/ViewPropertyAnimator;->start()V
+
+    goto :goto_1
 
     :cond_2
-    if-eqz v11, :cond_3
+    move-object v1, p0
 
-    invoke-virtual {v11}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
+    move-object v2, p1
 
-    move-result-object v10
+    :goto_1
+    if-eqz v10, :cond_3
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;->mChangeAnimations:Ljava/util/ArrayList;
+    invoke-virtual {v10}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
 
-    iget-object v1, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;->newHolder:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;
+    move-result-object v9
 
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    iget-object p0, v1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;->mChangeAnimations:Ljava/util/ArrayList;
 
-    invoke-virtual {v10, v7}, Landroid/view/ViewPropertyAnimator;->translationX(F)Landroid/view/ViewPropertyAnimator;
+    iget-object p1, v2, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;->newHolder:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;
 
-    move-result-object v0
+    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {v0, v7}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v9, v6}, Landroid/view/ViewPropertyAnimator;->translationX(F)Landroid/view/ViewPropertyAnimator;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$ItemAnimator;->getChangeDuration()J
+    invoke-virtual {p0, v6}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
 
-    move-result-wide v1
+    move-result-object p0
 
-    invoke-virtual {v0, v1, v2}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$ItemAnimator;->getChangeDuration()J
 
-    move-result-object v0
+    move-result-wide v3
 
-    iget-object v1, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;->newHolder:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;
+    invoke-virtual {p0, v3, v4}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
 
-    invoke-virtual {v1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->getItemViewAlpha()F
+    move-result-object p0
 
-    move-result v1
+    iget-object p1, v2, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;->newHolder:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;
 
-    invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->getItemViewAlpha()F
 
-    move-result-object v0
+    move-result p1
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$8;
+    invoke-virtual {p0, p1}, Landroid/view/ViewPropertyAnimator;->alpha(F)Landroid/view/ViewPropertyAnimator;
+
+    move-result-object p0
+
+    new-instance v6, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$8;
 
     move-object v7, v1
 
-    move-object v8, p0
+    move-object v8, v2
 
-    move-object v9, p1
+    invoke-direct/range {v6 .. v11}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$8;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;Landroid/view/ViewPropertyAnimator;Landroid/view/View;Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;)V
 
-    move-object v12, v13
-
-    invoke-direct/range {v7 .. v12}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$8;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$ChangeInfo;Landroid/view/ViewPropertyAnimator;Landroid/view/View;Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;)V
-
-    invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {p0, v6}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
     move-result-object p0
 
@@ -1331,13 +1316,13 @@
 
     invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     const-string p1, ",,,,newHolder="
 
     invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -1432,7 +1417,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA/T;->f(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LIg/v0;->k(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1478,7 +1463,7 @@
 
     invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, p2}, LA/T;->f(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, p2}, LIg/v0;->k(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -1511,9 +1496,7 @@
     :cond_4
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;->mPendingMoves:Ljava/util/ArrayList;
 
-    new-instance p3, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$MoveInfo;
-
-    move-object v4, p3
+    new-instance v4, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$MoveInfo;
 
     move-object v5, p1
 
@@ -1523,7 +1506,7 @@
 
     invoke-direct/range {v4 .. v9}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$MoveInfo;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;IIII)V
 
-    invoke-virtual {p2, p3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -1533,7 +1516,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;->mPendingMoves:Ljava/util/ArrayList;
 
-    invoke-static {p0, p1}, LFa/b;->h(Ljava/util/ArrayList;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p1}, LB2/m;->i(Ljava/util/ArrayList;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1547,9 +1530,7 @@
 .end method
 
 .method public animateMoveImpl(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;IIII)V
-    .locals 14
-
-    move-object v2, p1
+    .locals 13
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -1557,7 +1538,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA/T;->f(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LIg/v0;->k(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1569,11 +1550,11 @@
 
     invoke-static {v3, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v4, v2, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
+    iget-object v4, p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;->itemView:Landroid/view/View;
 
     sub-int v3, p4, p2
 
-    sub-int v11, p5, p3
+    sub-int v5, p5, p3
 
     const/4 v0, 0x0
 
@@ -1586,7 +1567,7 @@
     invoke-virtual {v1, v0}, Landroid/view/ViewPropertyAnimator;->translationX(F)Landroid/view/ViewPropertyAnimator;
 
     :cond_0
-    if-eqz v11, :cond_1
+    if-eqz v5, :cond_1
 
     invoke-virtual {v4}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
 
@@ -1597,51 +1578,43 @@
     :cond_1
     invoke-virtual {v4}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
 
-    move-result-object v12
+    move-result-object v6
 
-    move-object v1, p0
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;->mMoveAnimations:Ljava/util/Map;
 
-    iget-object v0, v1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;->mMoveAnimations:Ljava/util/Map;
+    new-instance v7, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$MoveInfo;
 
-    new-instance v13, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$MoveInfo;
+    const/4 v8, 0x0
 
-    const/4 v6, 0x0
+    move v9, p2
 
-    move-object v5, v13
+    move/from16 v10, p3
 
-    move/from16 v7, p2
+    move/from16 v11, p4
 
-    move/from16 v8, p3
+    move/from16 v12, p5
 
-    move/from16 v9, p4
+    invoke-direct/range {v7 .. v12}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$MoveInfo;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;IIII)V
 
-    move/from16 v10, p5
-
-    invoke-direct/range {v5 .. v10}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$MoveInfo;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;IIII)V
-
-    invoke-interface {v0, p1, v13}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1, v7}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$ItemAnimator;->getMoveDuration()J
 
-    move-result-wide v5
+    move-result-wide v7
 
-    invoke-virtual {v12, v5, v6}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v6, v7, v8}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
 
     move-result-object v7
 
-    new-instance v8, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$6;
+    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$6;
 
-    move-object v0, v8
+    move-object v1, p0
 
     move-object v2, p1
 
-    move v5, v11
-
-    move-object v6, v12
-
     invoke-direct/range {v0 .. v6}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator$6;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;ILandroid/view/View;ILandroid/view/ViewPropertyAnimator;)V
 
-    invoke-virtual {v7, v8}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v7, v0}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
     move-result-object v0
 
@@ -1965,7 +1938,7 @@
 
     invoke-direct {v7, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v7}, LA/T;->f(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v7}, LIg/v0;->k(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -2535,13 +2508,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2556,7 +2528,7 @@
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;->mPendingMoves:Ljava/util/ArrayList;
 
-    invoke-static {v1, v0}, LFa/b;->h(Ljava/util/ArrayList;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v0}, LB2/m;->i(Ljava/util/ArrayList;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2606,7 +2578,7 @@
 
     const-string v12, ",changesPending="
 
-    invoke-static {v10, v11, v12, v2, v5}, LA/T;->n(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZ)Ljava/lang/StringBuilder;
+    invoke-static {v10, v11, v12, v2, v5}, LIg/v0;->o(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZ)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -2775,7 +2747,7 @@
 
     iget-object v5, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/DefaultItemAnimator;->mPendingAdditions:Ljava/util/ArrayList;
 
-    invoke-static {v5, v2}, LFa/b;->h(Ljava/util/ArrayList;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v5, v2}, LB2/m;->i(Ljava/util/ArrayList;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v2
 

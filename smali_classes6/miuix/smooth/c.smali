@@ -31,7 +31,7 @@
 
     const-string v0, "SmoothCornerHelper"
 
-    const-string/jumbo v1, "this device is not support system smooth corner"
+    const-string v1, "this device is not support system smooth corner"
 
     invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
@@ -61,7 +61,7 @@
 
     new-array v2, v2, [Ljava/lang/Object;
 
-    invoke-static {v0, p0, v1, v3, v2}, LQi/a;->f(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v0, p0, v1, v3, v2}, LUi/a;->f(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -120,7 +120,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -133,13 +133,13 @@
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     :try_start_0
     const-class v0, Landroid/view/View;
 
-    const-string/jumbo v1, "setSmoothCornerEnabled"
+    const-string v1, "setSmoothCornerEnabled"
 
     sget-object v2, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
@@ -155,18 +155,18 @@
 
     move-result-object p1
 
-    invoke-static {v0, p0, v1, v2, p1}, LQi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
+    invoke-static {v0, p0, v1, v2, p1}, LUi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
 
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v0, "setViewSmoothCornerEnable fail "
+    const-string v0, "setViewSmoothCornerEnable fail "
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

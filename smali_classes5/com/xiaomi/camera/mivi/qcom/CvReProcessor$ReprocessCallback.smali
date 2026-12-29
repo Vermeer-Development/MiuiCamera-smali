@@ -77,7 +77,7 @@
 
     invoke-static {p0, p1}, Lcom/xiaomi/camera/mivi/qcom/CvReProcessor;->a(Lcom/xiaomi/camera/mivi/qcom/CvReProcessor;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x0
@@ -90,7 +90,6 @@
 
     invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -187,7 +186,7 @@
 
     invoke-static {p0, p1, p2}, Lcom/xiaomi/camera/mivi/qcom/CvReProcessor;->b(Lcom/xiaomi/camera/mivi/qcom/CvReProcessor;Landroid/media/Image;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string p0, "onJpegImageAvailable: but host CvReProcessor is recycle"
@@ -196,7 +195,6 @@
 
     invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 

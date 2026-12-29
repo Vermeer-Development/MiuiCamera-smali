@@ -13,7 +13,7 @@
         "size",
         "offset",
         "byteCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "checkOffsetAndCount",
         "(JJJ)V",
         "",
@@ -203,11 +203,11 @@
     :cond_0
     new-instance v0, Ljava/lang/ArrayIndexOutOfBoundsException;
 
-    const-string/jumbo v1, "size="
+    const-string v1, "size="
 
     const-string v2, " offset="
 
-    invoke-static {p0, p1, v1, v2}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, p1, v1, v2}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -215,7 +215,7 @@
 
     const-string p1, " byteCount="
 
-    invoke-static {p4, p5, p1, p0}, LA/c0;->b(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p4, p5, p1, p0}, LQ1/w;->c(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -331,7 +331,7 @@
 .method public static final resolveDefaultParameter(Lokio/Buffer$UnsafeCursor;)Lokio/Buffer$UnsafeCursor;
     .locals 1
 
-    const-string/jumbo v0, "unsafeCursor"
+    const-string v0, "unsafeCursor"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -704,7 +704,7 @@
 
     .line 15
     :cond_1
-    invoke-static {v11, v1, v3}, LQg/l;->z([CII)Ljava/lang/String;
+    invoke-static {v11, v1, v3}, LTg/l;->o([CII)Ljava/lang/String;
 
     move-result-object p0
 
@@ -712,7 +712,7 @@
 .end method
 
 .method public static final toHexString(J)Ljava/lang/String;
-    .locals 21
+    .locals 25
 
     const/16 v4, 0xc
 
@@ -816,18 +816,20 @@
 
     shr-long v15, p0, v15
 
-    move/from16 v17, v13
+    const/16 v17, 0x1
 
-    and-long v12, v15, v9
+    const/16 v18, 0x0
 
-    long-to-int v12, v12
+    and-long v0, v15, v9
 
-    aget-char v12, v14, v12
+    long-to-int v0, v0
+
+    aget-char v0, v14, v0
 
     .line 23
     invoke-static {}, Lokio/internal/-ByteString;->getHEX_DIGIT_CHARS()[C
 
-    move-result-object v13
+    move-result-object v1
 
     const/16 v14, 0x24
 
@@ -837,7 +839,7 @@
 
     long-to-int v14, v14
 
-    aget-char v13, v13, v14
+    aget-char v1, v1, v14
 
     .line 24
     invoke-static {}, Lokio/internal/-ByteString;->getHEX_DIGIT_CHARS()[C
@@ -848,16 +850,20 @@
 
     shr-long v15, p0, v15
 
-    and-long v0, v15, v9
+    const/16 v19, 0x4
 
-    long-to-int v0, v0
+    const/16 v20, 0x8
 
-    aget-char v0, v14, v0
+    and-long v2, v15, v9
+
+    long-to-int v2, v2
+
+    aget-char v2, v14, v2
 
     .line 25
     invoke-static {}, Lokio/internal/-ByteString;->getHEX_DIGIT_CHARS()[C
 
-    move-result-object v1
+    move-result-object v3
 
     const/16 v14, 0x1c
 
@@ -867,7 +873,7 @@
 
     long-to-int v14, v14
 
-    aget-char v1, v1, v14
+    aget-char v3, v3, v14
 
     .line 26
     invoke-static {}, Lokio/internal/-ByteString;->getHEX_DIGIT_CHARS()[C
@@ -878,26 +884,28 @@
 
     shr-long v15, p0, v15
 
-    and-long v2, v15, v9
+    move-wide/from16 v21, v9
 
-    long-to-int v2, v2
+    and-long v9, v15, v21
 
-    aget-char v2, v14, v2
+    long-to-int v9, v9
+
+    aget-char v9, v14, v9
 
     .line 27
     invoke-static {}, Lokio/internal/-ByteString;->getHEX_DIGIT_CHARS()[C
 
-    move-result-object v3
+    move-result-object v10
 
     const/16 v14, 0x14
 
     shr-long v14, p0, v14
 
-    and-long/2addr v14, v9
+    and-long v14, v14, v21
 
     long-to-int v14, v14
 
-    aget-char v3, v3, v14
+    aget-char v10, v10, v14
 
     .line 28
     invoke-static {}, Lokio/internal/-ByteString;->getHEX_DIGIT_CHARS()[C
@@ -906,39 +914,37 @@
 
     shr-long v15, p0, v5
 
-    move/from16 v18, v6
+    move/from16 v23, v13
 
-    and-long v5, v15, v9
+    and-long v12, v15, v21
 
-    long-to-int v5, v5
+    long-to-int v12, v12
 
-    aget-char v5, v14, v5
+    aget-char v12, v14, v12
 
     .line 29
     invoke-static {}, Lokio/internal/-ByteString;->getHEX_DIGIT_CHARS()[C
 
-    move-result-object v6
+    move-result-object v13
 
     shr-long v14, p0, v4
 
-    and-long/2addr v14, v9
+    and-long v14, v14, v21
 
     long-to-int v14, v14
 
-    aget-char v6, v6, v14
+    aget-char v13, v13, v14
 
     .line 30
     invoke-static {}, Lokio/internal/-ByteString;->getHEX_DIGIT_CHARS()[C
 
     move-result-object v14
 
-    const/16 v15, 0x8
+    shr-long v15, p0, v20
 
-    shr-long v19, p0, v15
+    move/from16 v24, v4
 
-    move/from16 v16, v5
-
-    and-long v4, v19, v9
+    and-long v4, v15, v21
 
     long-to-int v4, v4
 
@@ -949,11 +955,9 @@
 
     move-result-object v5
 
-    const/4 v14, 0x4
+    shr-long v14, p0, v19
 
-    shr-long v19, p0, v14
-
-    and-long v14, v19, v9
+    and-long v14, v14, v21
 
     long-to-int v14, v14
 
@@ -964,81 +968,75 @@
 
     move-result-object v14
 
-    and-long v9, p0, v9
+    move v15, v0
 
-    long-to-int v9, v9
+    move/from16 v16, v1
 
-    aget-char v9, v14, v9
+    and-long v0, p0, v21
 
-    const/16 v10, 0x10
+    long-to-int v0, v0
 
-    new-array v14, v10, [C
+    aget-char v0, v14, v0
 
-    const/4 v10, 0x0
+    const/16 v1, 0x10
 
-    aput-char v18, v14, v10
+    new-array v14, v1, [C
 
-    const/4 v15, 0x1
+    aput-char v6, v14, v18
 
-    aput-char v7, v14, v15
+    aput-char v7, v14, v17
 
-    const/4 v7, 0x2
+    const/4 v1, 0x2
 
-    aput-char v8, v14, v7
+    aput-char v8, v14, v1
 
-    const/4 v7, 0x3
+    const/4 v1, 0x3
 
-    aput-char v11, v14, v7
+    aput-char v11, v14, v1
 
-    const/4 v7, 0x4
+    aput-char v23, v14, v19
 
-    aput-char v17, v14, v7
+    const/4 v1, 0x5
 
-    const/4 v7, 0x5
+    aput-char v15, v14, v1
 
-    aput-char v12, v14, v7
+    const/4 v1, 0x6
 
-    const/4 v7, 0x6
+    aput-char v16, v14, v1
 
-    aput-char v13, v14, v7
+    const/4 v1, 0x7
 
-    const/4 v7, 0x7
+    aput-char v2, v14, v1
 
-    aput-char v0, v14, v7
+    aput-char v3, v14, v20
 
-    const/16 v0, 0x8
+    const/16 v1, 0x9
 
-    aput-char v1, v14, v0
+    aput-char v9, v14, v1
 
-    const/16 v0, 0x9
+    const/16 v1, 0xa
 
-    aput-char v2, v14, v0
+    aput-char v10, v14, v1
 
-    const/16 v0, 0xa
+    const/16 v1, 0xb
 
-    aput-char v3, v14, v0
+    aput-char v12, v14, v1
 
-    const/16 v0, 0xb
+    aput-char v13, v14, v24
 
-    aput-char v16, v14, v0
+    const/16 v1, 0xd
 
-    const/16 v0, 0xc
+    aput-char v4, v14, v1
 
-    aput-char v6, v14, v0
+    const/16 v1, 0xe
 
-    const/16 v0, 0xd
+    aput-char v5, v14, v1
 
-    aput-char v4, v14, v0
+    const/16 v1, 0xf
 
-    const/16 v0, 0xe
+    aput-char v0, v14, v1
 
-    aput-char v5, v14, v0
-
-    const/16 v0, 0xf
-
-    aput-char v9, v14, v0
-
-    move v1, v10
+    move/from16 v1, v18
 
     const/16 v0, 0x10
 
@@ -1052,15 +1050,13 @@
 
     if-ne v2, v3, :cond_1
 
-    const/4 v2, 0x1
-
-    add-int/2addr v1, v2
+    add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
     .line 34
     :cond_1
-    invoke-static {v14, v1, v0}, LQg/l;->z([CII)Ljava/lang/String;
+    invoke-static {v14, v1, v0}, LTg/l;->o([CII)Ljava/lang/String;
 
     move-result-object v0
 

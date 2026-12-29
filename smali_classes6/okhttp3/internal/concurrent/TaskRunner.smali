@@ -25,7 +25,7 @@
         "(Lokhttp3/internal/concurrent/TaskRunner$Backend;)V",
         "Lokhttp3/internal/concurrent/Task;",
         "task",
-        "Lkf/A;",
+        "Lnf/x;",
         "beforeRun",
         "(Lokhttp3/internal/concurrent/Task;)V",
         "runTask",
@@ -508,7 +508,7 @@
     :try_start_1
     invoke-direct {p0, p1, v2, v3}, Lokhttp3/internal/concurrent/TaskRunner;->afterRun(Lokhttp3/internal/concurrent/Task;J)V
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -535,7 +535,7 @@
     :try_start_2
     invoke-direct {p0, p1, v3, v4}, Lokhttp3/internal/concurrent/TaskRunner;->afterRun(Lokhttp3/internal/concurrent/Task;J)V
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
@@ -577,7 +577,7 @@
 
     check-cast v1, Ljava/lang/Iterable;
 
-    invoke-static {v0, v1}, Llf/t;->c0(Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/ArrayList;
+    invoke-static {v0, v1}, Lof/u;->e0(Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/ArrayList;
 
     move-result-object v0
     :try_end_0
@@ -928,7 +928,7 @@
 .method public final kickCoordinator$okhttp(Lokhttp3/internal/concurrent/TaskQueue;)V
     .locals 2
 
-    const-string/jumbo v0, "taskQueue"
+    const-string v0, "taskQueue"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1018,7 +1018,7 @@
 
     invoke-interface {p1, p0}, Lokhttp3/internal/concurrent/TaskRunner$Backend;->coordinatorNotify(Lokhttp3/internal/concurrent/TaskRunner;)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     iget-object p1, p0, Lokhttp3/internal/concurrent/TaskRunner;->backend:Lokhttp3/internal/concurrent/TaskRunner$Backend;
@@ -1027,7 +1027,6 @@
 
     invoke-interface {p1, p0}, Lokhttp3/internal/concurrent/TaskRunner$Backend;->execute(Ljava/lang/Runnable;)V
 
-    :goto_2
     return-void
 .end method
 

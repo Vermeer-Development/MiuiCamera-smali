@@ -441,7 +441,7 @@
 
     if-eqz p1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     new-instance p1, Lcom/google/android/exoplayer2/Timeline$Window;
@@ -541,6 +541,7 @@
     goto :goto_1
 
     :cond_3
+    :goto_2
     return-void
 .end method
 

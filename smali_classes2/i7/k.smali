@@ -1,176 +1,144 @@
 .class public final Li7/k;
-.super LI6/M;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final b:Lh7/c;
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Li7/k$a;,
+        Li7/k$b;
+    }
+.end annotation
+
+
+# static fields
+.field public static final a:LV6/v;
 
 
 # direct methods
-.method public constructor <init>(Lh7/c;Ljava/lang/Class;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
-    invoke-direct {p0, p2}, LI6/M;-><init>(Ljava/lang/Class;)V
+    new-instance v0, Lf7/a;
 
-    iput-object p1, p0, Li7/k;->b:Lh7/c;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(LI6/K;)Z
-    .locals 3
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "LI6/K<",
-            "*>;)Z"
-        }
-    .end annotation
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object v0
-
-    const-class v1, Li7/k;
+    new-instance v1, LL6/d;
 
     const/4 v2, 0x0
 
-    if-ne v0, v1, :cond_0
+    invoke-direct {v1, v2}, LL6/d;-><init>(LV6/t;)V
 
-    check-cast p1, Li7/k;
+    invoke-direct {v0, v1}, LV6/t;-><init>(LL6/d;)V
 
-    iget-object v0, p0, LI6/M;->a:Ljava/lang/Class;
+    iget-object v1, v0, LV6/t;->d:LV6/A;
 
-    iget-object v1, p1, LI6/M;->a:Ljava/lang/Class;
+    new-instance v2, LV6/v;
 
-    if-ne v1, v0, :cond_0
+    invoke-direct {v2, v0, v1}, LV6/v;-><init>(LV6/t;LV6/A;)V
 
-    iget-object p1, p1, Li7/k;->b:Lh7/c;
+    sput-object v2, Li7/k;->a:LV6/v;
 
-    iget-object p0, p0, Li7/k;->b:Lh7/c;
+    iget-object v1, v0, LV6/t;->d:LV6/A;
 
-    if-ne p1, p0, :cond_0
+    new-instance v2, LV6/v;
 
-    const/4 v2, 0x1
+    invoke-direct {v2, v0, v1}, LV6/v;-><init>(LV6/t;LV6/A;)V
+
+    iget-object v1, v1, LV6/A;->l:LU6/e;
+
+    sget-object v2, LV6/v$a;->b:LV6/v$a;
+
+    if-nez v1, :cond_0
+
+    sget-object v1, LV6/v;->f:LU6/l;
 
     :cond_0
-    return v2
-.end method
+    if-nez v1, :cond_1
 
-.method public final b(Ljava/lang/Class;)LI6/K;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/Class<",
-            "*>;)",
-            "LI6/K<",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
-
-    iget-object v0, p0, LI6/M;->a:Ljava/lang/Class;
-
-    if-ne p1, v0, :cond_0
+    move-object v3, v2
 
     goto :goto_0
 
-    :cond_0
-    new-instance v0, Li7/k;
+    :cond_1
+    new-instance v3, LV6/v$a;
 
-    iget-object p0, p0, Li7/k;->b:Lh7/c;
-
-    invoke-direct {v0, p0, p1}, Li7/k;-><init>(Lh7/c;Ljava/lang/Class;)V
-
-    move-object p0, v0
+    invoke-direct {v3, v1}, LV6/v$a;-><init>(LL6/n;)V
 
     :goto_0
-    return-object p0
-.end method
+    if-ne v2, v3, :cond_2
 
-.method public final c(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
+    goto :goto_1
 
-    iget-object p0, p0, Li7/k;->b:Lh7/c;
+    :cond_2
+    new-instance v1, LV6/v;
+
+    :goto_1
+    iget-object v1, v0, LV6/t;->b:Lm7/o;
+
+    const-class v2, LV6/l;
+
+    invoke-virtual {v1, v2}, Lm7/o;->k(Ljava/lang/reflect/Type;)LV6/i;
+
+    move-result-object v1
+
+    iget-object v2, v0, LV6/t;->g:LV6/f;
+
+    new-instance v3, LV6/u;
+
+    invoke-direct {v3}, LL6/m;-><init>()V
+
+    iget-object v3, v0, LV6/t;->h:LY6/l;
+
+    iget-object v0, v0, LV6/t;->j:Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v4, LV6/h;->u:LV6/h;
+
+    invoke-virtual {v2, v4}, LV6/f;->q(LV6/h;)Z
+
+    if-eqz v1, :cond_4
+
+    sget-object v4, LV6/h;->M:LV6/h;
+
+    invoke-virtual {v2, v4}, LV6/f;->q(LV6/h;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_3
+
+    goto :goto_2
+
+    :cond_3
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, LV6/j;
+
+    if-nez v4, :cond_4
 
     :try_start_0
-    invoke-virtual {p0, p1}, Lh7/c;->h(Ljava/lang/Object;)Ljava/lang/Object;
+    check-cast v3, LY6/l$a;
 
-    move-result-object p0
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance v4, LY6/l$a;
+
+    invoke-direct {v4, v3, v2}, LV6/g;-><init>(LV6/g;LV6/f;)V
+
+    invoke-virtual {v4, v1}, LV6/g;->t(LV6/i;)LV6/j;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_4
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    return-object p0
+    .catch LL6/c; {:try_start_0 .. :try_end_0} :catch_0
 
     :catch_0
-    move-exception p1
-
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v2, "Problem accessing property \'"
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-object p0, p0, Lh7/c;->c:LM6/j;
-
-    iget-object p0, p0, LM6/j;->a:Ljava/lang/String;
-
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p0, "\': "
-
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {v0, p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    throw v0
-
-    :catch_1
-    move-exception p0
-
-    throw p0
-.end method
-
-.method public final e(Ljava/lang/Object;)LI6/K$a;
-    .locals 2
-
-    if-nez p1, :cond_0
-
-    const/4 p0, 0x0
-
-    return-object p0
-
-    :cond_0
-    new-instance v0, LI6/K$a;
-
-    const-class v1, Li7/k;
-
-    iget-object p0, p0, LI6/M;->a:Ljava/lang/Class;
-
-    invoke-direct {v0, v1, p0, p1}, LI6/K$a;-><init>(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
-
-    return-object v0
-.end method
-
-.method public final f()LI6/K;
-    .locals 0
-
-    return-object p0
+    :cond_4
+    :goto_2
+    return-void
 .end method

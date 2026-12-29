@@ -1,171 +1,339 @@
-.class public final enum LV6/d;
-.super Ljava/lang/Enum;
+.class public abstract LV6/d;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Enum<",
-        "LV6/d;",
-        ">;"
-    }
-.end annotation
-
-
-# static fields
-.field public static final enum a:LV6/d;
-
-.field public static final enum b:LV6/d;
-
-.field public static final enum c:LV6/d;
-
-.field public static final enum d:LV6/d;
-
-.field public static final enum e:LV6/d;
-
-.field public static final enum f:LV6/d;
-
-.field public static final synthetic g:[LV6/d;
-
-
 # direct methods
-.method static constructor <clinit>()V
-    .locals 12
+.method public constructor <init>()V
+    .locals 0
 
-    new-instance v0, LV6/d;
-
-    const-string v1, "Array"
-
-    const/4 v2, 0x0
-
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    new-instance v1, LV6/d;
-
-    const-string v2, "Object"
-
-    const/4 v3, 0x1
-
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    new-instance v2, LV6/d;
-
-    const-string v3, "Integer"
-
-    const/4 v4, 0x2
-
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v2, LV6/d;->a:LV6/d;
-
-    new-instance v3, LV6/d;
-
-    const-string v4, "Float"
-
-    const/4 v5, 0x3
-
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v3, LV6/d;->b:LV6/d;
-
-    new-instance v4, LV6/d;
-
-    const-string v5, "Boolean"
-
-    const/4 v6, 0x4
-
-    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v4, LV6/d;->c:LV6/d;
-
-    new-instance v5, LV6/d;
-
-    const-string v6, "String"
-
-    const/4 v7, 0x5
-
-    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v5, LV6/d;->d:LV6/d;
-
-    new-instance v6, LV6/d;
-
-    const-string v7, "Binary"
-
-    const/4 v8, 0x6
-
-    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    new-instance v7, LV6/d;
-
-    const-string v8, "EmptyArray"
-
-    const/4 v9, 0x7
-
-    invoke-direct {v7, v8, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v7, LV6/d;->e:LV6/d;
-
-    new-instance v8, LV6/d;
-
-    const-string v9, "EmptyObject"
-
-    const/16 v10, 0x8
-
-    invoke-direct {v8, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    new-instance v9, LV6/d;
-
-    const-string v10, "EmptyString"
-
-    const/16 v11, 0x9
-
-    invoke-direct {v9, v10, v11}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v9, LV6/d;->f:LV6/d;
-
-    filled-new-array/range {v0 .. v9}, [LV6/d;
-
-    move-result-object v0
-
-    sput-object v0, LV6/d;->g:[LV6/d;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 0
+.method public static a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    if-nez p1, :cond_0
+
+    return-object p0
+
+    :cond_0
+    const-string v0, ": "
+
+    invoke-static {p0, v0, p1}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static b(Ljava/lang/String;)Ljava/lang/String;
+    .locals 3
+
+    if-nez p0, :cond_0
+
+    const-string p0, "[N/A]"
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v0
+
+    const/16 v1, 0x1f4
+
+    if-gt v0, v1, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p0, v2, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "]...["
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/String;->length()I
+
+    move-result v2
+
+    sub-int/2addr v2, v1
+
+    invoke-virtual {p0, v2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    :goto_0
+    const-string v0, "\""
+
+    invoke-static {v0, p0, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final c(Ljava/lang/Object;)Ln7/k;
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            LV6/k;
+        }
+    .end annotation
+
+    instance-of v0, p1, Ln7/k;
+
+    if-eqz v0, :cond_0
+
+    check-cast p1, Ln7/k;
+
+    return-object p1
+
+    :cond_0
+    instance-of v0, p1, Ljava/lang/Class;
+
+    if-eqz v0, :cond_4
+
+    check-cast p1, Ljava/lang/Class;
+
+    const-class v0, Ln7/k$a;
+
+    if-eq p1, v0, :cond_3
+
+    invoke-static {p1}, Ln7/i;->t(Ljava/lang/Class;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    const-class v0, Ln7/k;
+
+    invoke-virtual {v0, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {p0}, LV6/d;->d()LX6/n;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, LX6/n;->h()V
+
+    sget-object v0, LV6/p;->p:LV6/p;
+
+    invoke-virtual {p0, v0}, LX6/n;->k(LV6/p;)Z
+
+    move-result p0
+
+    invoke-static {p1, p0}, Ln7/i;->h(Ljava/lang/Class;Z)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ln7/k;
+
+    return-object p0
+
+    :cond_2
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "AnnotationIntrospector returned Class "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    const-string v1, "; expected Class<Converter>"
+
+    invoke-static {p1, v0, v1}, LC/F;->e(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_3
+    :goto_0
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_4
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "AnnotationIntrospector returned Converter definition of type "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, "; expected type Converter or Class<Converter> instead"
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public abstract d()LX6/n;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "LX6/n<",
+            "*>;"
+        }
+    .end annotation
+.end method
+
+.method public abstract e()Lm7/o;
+.end method
+
+.method public final f(Ld7/A;)LK6/K;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            LV6/k;
+        }
+    .end annotation
+
+    invoke-virtual {p0}, LV6/d;->d()LX6/n;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, LX6/n;->h()V
+
+    sget-object v0, LV6/p;->p:LV6/p;
+
+    invoke-virtual {p0, v0}, LX6/n;->k(LV6/p;)Z
+
+    move-result p0
+
+    iget-object v0, p1, Ld7/A;->b:Ljava/lang/Class;
+
+    invoke-static {v0, p0}, Ln7/i;->h(Ljava/lang/Class;Z)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, LK6/K;
+
+    iget-object p1, p1, Ld7/A;->d:Ljava/lang/Class;
+
+    invoke-virtual {p0, p1}, LK6/K;->b(Ljava/lang/Class;)LK6/K;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final g(Ld7/A;)LK6/N;
+    .locals 1
+
+    invoke-virtual {p0}, LV6/d;->d()LX6/n;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, LX6/n;->h()V
+
+    sget-object v0, LV6/p;->p:LV6/p;
+
+    invoke-virtual {p0, v0}, LX6/n;->k(LV6/p;)Z
+
+    move-result p0
+
+    iget-object p1, p1, Ld7/A;->c:Ljava/lang/Class;
+
+    invoke-static {p1, p0}, Ln7/i;->h(Ljava/lang/Class;Z)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, LK6/N;
+
+    return-object p0
+.end method
+
+.method public final h(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Ljava/lang/Class<",
+            "*>;",
+            "Ljava/lang/String;",
+            ")TT;"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            LV6/k;
+        }
+    .end annotation
+
+    if-nez p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p0}, LV6/d;->e()Lm7/o;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, Lm7/o;->k(Ljava/lang/reflect/Type;)LV6/i;
+
+    :goto_0
+    invoke-virtual {p0, p2}, LV6/d;->i(Ljava/lang/String;)Ljava/lang/Object;
 
     const/4 p0, 0x0
 
     throw p0
 .end method
 
-.method public static valueOf(Ljava/lang/String;)LV6/d;
-    .locals 1
-
-    const-class v0, LV6/d;
-
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    move-result-object p0
-
-    check-cast p0, LV6/d;
-
-    return-object p0
-.end method
-
-.method public static values()[LV6/d;
-    .locals 1
-
-    sget-object v0, LV6/d;->g:[LV6/d;
-
-    invoke-virtual {v0}, [LV6/d;->clone()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, [LV6/d;
-
-    return-object v0
+.method public abstract i(Ljava/lang/String;)Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            LV6/k;
+        }
+    .end annotation
 .end method

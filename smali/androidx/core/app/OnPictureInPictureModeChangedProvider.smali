@@ -14,7 +14,7 @@
         "Landroidx/core/util/Consumer;",
         "Landroidx/core/app/PictureInPictureModeChangedInfo;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "addOnPictureInPictureModeChangedListener",
         "(Landroidx/core/util/Consumer;)V",
         "removeOnPictureInPictureModeChangedListener",

@@ -157,7 +157,7 @@
 
     if-nez v0, :cond_0
 
-    goto/16 :goto_3
+    goto/16 :goto_4
 
     :cond_0
     invoke-virtual {p1}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
@@ -176,7 +176,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dialog/BaseDialogFragment;->setDialogWindowType(Landroid/view/Window;)V
 
-    sget-object v0, Lt5/a;->a:Lt5/a;
+    sget-object v0, Lv5/a;->a:Lv5/a;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/FragmentActivity;
 
@@ -210,7 +210,13 @@
 
     move v1, v2
 
-    goto :goto_0
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    move v1, v3
+
+    goto :goto_1
 
     :catch_0
     move-exception v1
@@ -222,21 +228,20 @@
 
     invoke-static {v4, v5, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :cond_1
-    move v1, v3
+    goto :goto_0
 
-    :goto_0
-    sput-boolean v1, Lt5/a;->b:Z
+    :goto_1
+    sput-boolean v1, Lv5/a;->b:Z
 
     const-string v1, "ro.miui.notch"
 
-    invoke-static {v1, v3}, Lic/f;->e(Ljava/lang/String;I)I
+    invoke-static {v1, v3}, Lkc/f;->e(Ljava/lang/String;I)I
 
     move-result v1
 
     if-ne v1, v2, :cond_2
 
-    sget-boolean v1, Lt5/a;->b:Z
+    sget-boolean v1, Lv5/a;->b:Z
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -244,15 +249,15 @@
 
     move v3, v2
 
-    goto :goto_1
+    goto :goto_2
 
     :catchall_0
     move-exception p0
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_2
-    :goto_1
+    :goto_2
     monitor-exit v0
 
     if-eqz v3, :cond_4
@@ -287,7 +292,7 @@
 
     return-void
 
-    :goto_2
+    :goto_3
     :try_start_2
     monitor-exit v0
     :try_end_2
@@ -296,7 +301,7 @@
     throw p0
 
     :cond_5
-    :goto_3
+    :goto_4
     return-void
 .end method
 

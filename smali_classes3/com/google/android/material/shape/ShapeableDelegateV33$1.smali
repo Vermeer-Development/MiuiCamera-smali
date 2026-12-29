@@ -48,7 +48,7 @@
 
     iget-object p0, p0, Lcom/google/android/material/shape/ShapeableDelegate;->shapePath:Landroid/graphics/Path;
 
-    invoke-static {p2, p0}, LF0/i;->d(Landroid/graphics/Outline;Landroid/graphics/Path;)V
+    invoke-static {p2, p0}, Lcom/google/android/material/drawable/a;->a(Landroid/graphics/Outline;Landroid/graphics/Path;)V
 
     :cond_0
     return-void

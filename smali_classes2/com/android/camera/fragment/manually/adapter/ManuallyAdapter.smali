@@ -391,12 +391,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -446,7 +445,7 @@
 
     sparse-switch v1, :sswitch_data_0
 
-    goto/16 :goto_0
+    return-object p0
 
     :sswitch_0
     if-eqz v0, :cond_1
@@ -455,33 +454,33 @@
 
     move-result-object p0
 
-    const p1, 0x7f140e12
+    const p1, 0x7f140f28
 
     invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto/16 :goto_0
+    return-object p0
 
     :cond_1
     invoke-virtual {p2}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object p0
 
-    const p1, 0x7f140e14
+    const p1, 0x7f140f2a
 
     invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto/16 :goto_0
+    return-object p0
 
     :sswitch_1
-    check-cast p1, Lb0/C0;
+    check-cast p1, Ld0/B0;
 
     if-eqz v0, :cond_2
 
-    iget-boolean v0, p1, Lb0/C0;->e:Z
+    iget-boolean v0, p1, Ld0/B0;->e:Z
 
     if-eqz v0, :cond_2
 
@@ -489,7 +488,7 @@
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p1, p3}, Lb0/C0;->c(I)Ljava/lang/String;
+    invoke-virtual {p1, p3}, Ld0/B0;->c(I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -501,7 +500,7 @@
 
     move-result-object p0
 
-    goto/16 :goto_0
+    return-object p0
 
     :cond_2
     iget-boolean p0, p1, Lcom/android/camera/data/data/c;->mIsDisplayStringFromResourceId:Z
@@ -512,7 +511,7 @@
 
     move-result-object p0
 
-    invoke-virtual {p1, p3}, Lb0/C0;->getValueDisplayString(I)I
+    invoke-virtual {p1, p3}, Ld0/B0;->getValueDisplayString(I)I
 
     move-result p1
 
@@ -520,19 +519,19 @@
 
     move-result-object p0
 
-    goto/16 :goto_0
+    return-object p0
 
     :cond_3
     invoke-virtual {p1, p3}, Lcom/android/camera/data/data/c;->getValueDisplayStringNotFromResource(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto/16 :goto_0
+    return-object p0
 
     :sswitch_2
-    check-cast p1, Lb0/X0;
+    check-cast p1, Ld0/V0;
 
-    iget-boolean p0, p1, Lb0/X0;->a:Z
+    iget-boolean p0, p1, Ld0/V0;->a:Z
 
     if-eqz p0, :cond_4
 
@@ -540,7 +539,7 @@
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget p1, p1, Lb0/X0;->b:I
+    iget p1, p1, Ld0/V0;->b:I
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -556,28 +555,28 @@
 
     move-result-object p0
 
-    goto/16 :goto_0
+    return-object p0
 
     :cond_4
     invoke-virtual {p1, p3}, Lcom/android/camera/data/data/c;->getValueDisplayStringNotFromResource(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto/16 :goto_0
+    return-object p0
 
     :sswitch_3
     invoke-virtual {p1, p3}, Lcom/android/camera/data/data/c;->getValueDisplayStringNotFromResource(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto/16 :goto_0
+    return-object p0
 
     :sswitch_4
-    check-cast p1, Lb0/I0;
+    check-cast p1, Ld0/G0;
 
     if-eqz v0, :cond_5
 
-    iget-boolean v0, p1, Lb0/I0;->e:Z
+    iget-boolean v0, p1, Ld0/G0;->e:Z
 
     if-eqz v0, :cond_5
 
@@ -585,7 +584,7 @@
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget p1, p1, Lb0/I0;->d:I
+    iget p1, p1, Ld0/G0;->d:I
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -599,7 +598,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_5
     iget-boolean p0, p1, Lcom/android/camera/data/data/c;->mIsDisplayStringFromResourceId:Z
@@ -618,35 +617,35 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_6
     invoke-virtual {p1, p3}, Lcom/android/camera/data/data/c;->getValueDisplayStringNotFromResource(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :sswitch_5
     move-object p0, p1
 
-    check-cast p0, Lb0/F0;
+    check-cast p0, Ld0/E0;
 
     if-eqz v0, :cond_7
 
-    invoke-virtual {p0}, Lb0/F0;->k()Z
+    invoke-virtual {p0}, Ld0/E0;->k()Z
 
     move-result v0
 
     if-eqz v0, :cond_7
 
-    iget-byte p1, p0, Lb0/F0;->k:B
+    iget-byte p1, p0, Ld0/E0;->k:B
 
-    invoke-virtual {p0, p1}, Lb0/F0;->i(I)Ljava/lang/String;
+    invoke-virtual {p0, p1}, Ld0/E0;->i(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_7
     iget-boolean p0, p1, Lcom/android/camera/data/data/c;->mIsDisplayStringFromResourceId:Z
@@ -665,29 +664,29 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_8
     invoke-virtual {p1, p3}, Lcom/android/camera/data/data/c;->getValueDisplayStringNotFromResource(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :sswitch_6
-    check-cast p1, Lb0/p0;
+    check-cast p1, Ld0/o0;
 
     if-eqz v0, :cond_9
 
-    iget-boolean p0, p1, Lf0/j;->o0:Z
+    iget-boolean p0, p1, Lh0/k;->n0:Z
 
     if-eqz p0, :cond_9
 
-    invoke-virtual {p1, p3}, Lb0/p0;->c(I)Ljava/lang/String;
+    invoke-virtual {p1, p3}, Ld0/o0;->c(I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_9
     iget-boolean p0, p1, Lcom/android/camera/data/data/c;->mIsDisplayStringFromResourceId:Z
@@ -706,29 +705,26 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_a
-    invoke-virtual {p1, p3}, Lb0/p0;->c(I)Ljava/lang/String;
+    invoke-virtual {p1, p3}, Ld0/o0;->c(I)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
-
-    nop
 
     :sswitch_data_0
     .sparse-switch
-        0x7f140b7b -> :sswitch_6
-        0x7f140be1 -> :sswitch_5
-        0x7f140c82 -> :sswitch_4
-        0x7f140ca5 -> :sswitch_3
-        0x7f140d5c -> :sswitch_3
-        0x7f140d5e -> :sswitch_3
-        0x7f140db1 -> :sswitch_2
-        0x7f140e11 -> :sswitch_1
-        0x7f140e48 -> :sswitch_0
+        0x7f140c57 -> :sswitch_6
+        0x7f140cc0 -> :sswitch_5
+        0x7f140d61 -> :sswitch_4
+        0x7f140d8a -> :sswitch_3
+        0x7f140e59 -> :sswitch_3
+        0x7f140e5b -> :sswitch_3
+        0x7f140eb0 -> :sswitch_2
+        0x7f140f27 -> :sswitch_1
+        0x7f140f67 -> :sswitch_0
     .end sparse-switch
 .end method
 
@@ -743,51 +739,51 @@
 .method public isProParamAutoMode(Lcom/android/camera/data/data/c;)Z
     .locals 1
 
-    instance-of v0, p1, Lb0/D0;
+    instance-of v0, p1, Ld0/C0;
 
     if-nez v0, :cond_4
 
-    instance-of v0, p1, Lb0/l0;
+    instance-of v0, p1, Ld0/k0;
 
     if-nez v0, :cond_4
 
-    instance-of v0, p1, Lb0/k0;
+    instance-of v0, p1, Ld0/j0;
 
     if-eqz v0, :cond_0
 
     goto :goto_1
 
     :cond_0
-    instance-of v0, p1, Lb0/F0;
+    instance-of v0, p1, Ld0/E0;
 
     if-eqz v0, :cond_1
 
-    check-cast p1, Lb0/F0;
+    check-cast p1, Ld0/E0;
 
-    invoke-virtual {p1}, Lb0/F0;->k()Z
+    invoke-virtual {p1}, Ld0/E0;->k()Z
 
     move-result p0
 
-    goto :goto_2
+    return p0
 
     :cond_1
-    instance-of v0, p1, Lb0/p0;
+    instance-of v0, p1, Ld0/o0;
 
     if-nez v0, :cond_3
 
-    instance-of v0, p1, Lb0/G0;
+    instance-of v0, p1, Ld0/F0;
 
     if-nez v0, :cond_3
 
-    instance-of v0, p1, Lb0/X0;
+    instance-of v0, p1, Ld0/V0;
 
     if-nez v0, :cond_3
 
-    instance-of v0, p1, Lb0/C0;
+    instance-of v0, p1, Ld0/B0;
 
     if-nez v0, :cond_3
 
-    instance-of v0, p1, Lb0/I0;
+    instance-of v0, p1, Ld0/G0;
 
     if-eqz v0, :cond_2
 
@@ -810,23 +806,22 @@
 
     move-result p0
 
-    goto :goto_2
+    return p0
 
     :cond_3
     :goto_0
     check-cast p1, Lcom/android/camera/data/data/v;
 
-    invoke-interface {p1}, Lcom/android/camera/data/data/v;->a()Z
+    invoke-interface {p1}, Lcom/android/camera/data/data/v;->b()Z
 
     move-result p0
 
-    goto :goto_2
+    return p0
 
     :cond_4
     :goto_1
     const/4 p0, 0x0
 
-    :goto_2
     return p0
 .end method
 
@@ -902,7 +897,7 @@
     check-cast v2, Landroid/widget/ImageView;
 
     .line 7
-    invoke-direct/range {p0 .. p0}, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->isChangeParameters()Z
+    invoke-direct {v0}, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->isChangeParameters()Z
 
     move-result v0
 
@@ -924,7 +919,7 @@
 
     invoke-virtual {v1, v0}, Landroid/view/View;->setEnabled(Z)V
 
-    goto/16 :goto_f
+    return-void
 
     .line 10
     :cond_1
@@ -978,16 +973,16 @@
     check-cast v3, Landroid/widget/ImageView;
 
     .line 16
-    instance-of v4, v2, Lb0/F0;
+    instance-of v4, v2, Ld0/E0;
 
     .line 17
-    sget-boolean v7, LG7/b;->i:Z
+    sget-boolean v7, LI7/c;->i:Z
 
     .line 18
-    sget-object v7, LG7/b$b;->a:LG7/b;
+    sget-object v7, LI7/c$b;->a:LI7/c;
 
     .line 19
-    invoke-virtual {v7}, LG7/b;->s1()Z
+    invoke-virtual {v7}, LI7/c;->s1()Z
 
     move-result v7
 
@@ -1023,7 +1018,7 @@
 
     move-result v9
 
-    if-lez v9, :cond_1c
+    if-lez v9, :cond_1b
 
     .line 22
     invoke-virtual {v2}, Lcom/android/camera/data/data/c;->disableUpdate()Z
@@ -1050,20 +1045,20 @@
     invoke-virtual {v3, v7}, Landroid/view/View;->setBackgroundResource(I)V
 
     .line 26
-    check-cast v2, Lb0/F0;
+    check-cast v2, Ld0/E0;
 
     iget v0, v0, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->mCurrentMode:I
 
-    invoke-virtual {v2, v0, v8}, Lb0/F0;->h(IZ)I
+    invoke-virtual {v2, v0, v8}, Ld0/E0;->h(IZ)I
 
     move-result v0
 
     invoke-virtual {v3, v0}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    goto/16 :goto_f
+    return-void
 
     :cond_4
-    if-eqz v4, :cond_1c
+    if-eqz v4, :cond_1b
 
     .line 27
     invoke-virtual {v3, v6}, Landroid/widget/ImageView;->setVisibility(I)V
@@ -1072,17 +1067,17 @@
     invoke-virtual {v3, v7}, Landroid/view/View;->setBackgroundResource(I)V
 
     .line 29
-    check-cast v2, Lb0/F0;
+    check-cast v2, Ld0/E0;
 
     iget v0, v0, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->mCurrentMode:I
 
-    invoke-virtual {v2, v0, v8}, Lb0/F0;->h(IZ)I
+    invoke-virtual {v2, v0, v8}, Ld0/E0;->h(IZ)I
 
     move-result v0
 
     invoke-virtual {v3, v0}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    goto/16 :goto_f
+    return-void
 
     .line 30
     :cond_5
@@ -1090,7 +1085,7 @@
 
     move-result v3
 
-    if-nez v3, :cond_1a
+    if-nez v3, :cond_19
 
     .line 31
     iget-object v3, v0, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->mComponentDataList:Ljava/util/List;
@@ -1156,10 +1151,12 @@
 
     check-cast v8, Landroid/widget/TextView;
 
+    move-object v9, v7
+
     .line 39
     invoke-static {}, Lcom/android/camera/data/data/s;->x()I
 
-    move-result v9
+    move-result v7
 
     .line 40
     iget-object v10, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
@@ -1168,7 +1165,7 @@
 
     move-result-object v10
 
-    const v11, 0x7f0805e8
+    const v11, 0x7f0805e9
 
     invoke-static {v10, v11}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
@@ -1195,7 +1192,7 @@
 
     move-result-object v12
 
-    const v13, 0x7f0805e9
+    const v13, 0x7f0805ea
 
     invoke-static {v12, v13}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
@@ -1234,7 +1231,7 @@
     move-result v13
 
     .line 46
-    invoke-static {v13, v5}, LY/a;->e(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v13, v5}, La0/a;->e(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v13
 
@@ -1260,7 +1257,9 @@
     goto :goto_3
 
     :cond_9
-    move v14, v6
+    move v14, v5
+
+    move v5, v6
 
     .line 49
     :goto_3
@@ -1285,26 +1284,26 @@
     check-cast v15, Landroid/widget/RelativeLayout$LayoutParams;
 
     .line 52
-    instance-of v5, v2, Lb0/I0;
+    instance-of v14, v2, Ld0/G0;
 
-    if-nez v5, :cond_a
+    if-nez v14, :cond_a
 
-    instance-of v6, v2, Lb0/D0;
+    instance-of v6, v2, Ld0/C0;
 
     if-eqz v6, :cond_b
 
     :cond_a
-    move-object/from16 p2, v12
+    move/from16 p2, v5
 
     goto :goto_5
 
     .line 53
     :cond_b
-    instance-of v6, v2, Lb0/G0;
+    instance-of v6, v2, Ld0/F0;
 
     if-nez v6, :cond_d
 
-    instance-of v6, v2, Lb0/C0;
+    instance-of v6, v2, Ld0/B0;
 
     if-eqz v6, :cond_c
 
@@ -1316,7 +1315,7 @@
     .line 54
     iput v6, v15, Landroid/widget/RelativeLayout$LayoutParams;->width:I
 
-    move-object/from16 p2, v12
+    move/from16 p2, v5
 
     goto :goto_6
 
@@ -1329,33 +1328,33 @@
 
     move-result-object v6
 
-    move-object/from16 p2, v12
+    move/from16 p2, v5
 
-    const v12, 0x7f070a10
+    const v5, 0x7f070a10
 
-    invoke-virtual {v6, v12}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v6, v5}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    move-result v6
+    move-result v5
 
-    iput v6, v15, Landroid/widget/RelativeLayout$LayoutParams;->width:I
+    iput v5, v15, Landroid/widget/RelativeLayout$LayoutParams;->width:I
 
     goto :goto_6
 
     .line 56
     :goto_5
-    iget-object v6, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object v5, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-virtual {v6}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v5}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v6
+    move-result-object v5
 
-    const v12, 0x7f070a0f
+    const v6, 0x7f070a0f
 
-    invoke-virtual {v6, v12}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    move-result v6
+    move-result v5
 
-    iput v6, v15, Landroid/widget/RelativeLayout$LayoutParams;->width:I
+    iput v5, v15, Landroid/widget/RelativeLayout$LayoutParams;->width:I
 
     .line 57
     :goto_6
@@ -1364,33 +1363,44 @@
     .line 58
     invoke-virtual {v2}, Lcom/android/camera/data/data/c;->disableUpdate()Z
 
-    move-result v6
+    move-result v5
 
-    if-eqz v6, :cond_10
+    if-eqz v5, :cond_10
 
-    iget-boolean v6, v2, Lcom/android/camera/data/data/c;->mIsKeepValueWhenDisabled:Z
+    iget-boolean v5, v2, Lcom/android/camera/data/data/c;->mIsKeepValueWhenDisabled:Z
 
-    if-nez v6, :cond_10
+    if-nez v5, :cond_10
 
     .line 59
-    instance-of v6, v2, Lb0/p0;
+    instance-of v5, v2, Ld0/o0;
 
-    if-nez v6, :cond_f
+    if-nez v5, :cond_e
 
-    instance-of v6, v2, Lb0/C0;
+    instance-of v5, v2, Ld0/B0;
 
-    if-nez v6, :cond_f
+    if-nez v5, :cond_e
 
-    if-nez v5, :cond_f
+    if-nez v14, :cond_e
 
-    instance-of v5, v2, Lb0/G0;
+    instance-of v5, v2, Ld0/F0;
 
-    if-eqz v5, :cond_e
+    if-eqz v5, :cond_f
+
+    :cond_e
+    move-object v5, v10
+
+    move-object v6, v11
+
+    move-object v10, v12
+
+    move v11, v13
+
+    move/from16 v12, p2
 
     goto :goto_7
 
     .line 60
-    :cond_e
+    :cond_f
     iget-object v1, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
     const/4 v5, 0x0
@@ -1409,49 +1419,44 @@
 
     invoke-virtual {v4, v1}, Landroid/widget/TextView;->setText(I)V
 
+    move-object v1, v4
+
     .line 63
     invoke-virtual {v0, v2}, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->isProParamAutoMode(Lcom/android/camera/data/data/c;)Z
 
-    move-result v5
+    move-result v4
 
-    move-object/from16 v0, p0
+    move/from16 v5, p2
 
-    move-object v1, v7
-
-    move-object v2, v4
+    move-object v2, v1
 
     move-object v3, v8
 
-    move v4, v5
-
-    move v5, v14
-
-    move v6, v13
-
-    move v7, v9
-
-    move-object v8, v11
+    move-object v1, v9
 
     move-object v9, v10
 
-    move-object/from16 v10, p2
+    move-object v8, v11
+
+    move-object v10, v12
+
+    move v6, v13
 
     .line 64
     invoke-virtual/range {v0 .. v10}, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->updateProUIStatus(Landroid/widget/ImageView;Landroid/widget/TextView;Landroid/widget/TextView;ZZZILandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_8
+    return-void
 
     .line 65
-    :cond_f
     :goto_7
     check-cast v2, Lcom/android/camera/data/data/v;
 
     .line 66
     iget-object v1, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    const/4 v5, 0x1
+    const/4 v14, 0x1
 
-    invoke-virtual {v1, v5}, Landroid/view/View;->setEnabled(Z)V
+    invoke-virtual {v1, v14}, Landroid/view/View;->setEnabled(Z)V
 
     const/4 v1, 0x0
 
@@ -1468,93 +1473,106 @@
     invoke-virtual {v4, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 69
-    invoke-interface {v2}, Lcom/android/camera/data/data/v;->a()Z
+    invoke-interface {v2}, Lcom/android/camera/data/data/v;->b()Z
 
-    move-result v5
-
-    move-object/from16 v0, p0
-
-    move-object v1, v7
+    move-result v1
 
     move-object v2, v4
 
     move-object v3, v8
 
-    move v4, v5
+    move v4, v1
 
-    move v5, v14
+    move-object v8, v6
 
-    move v6, v13
+    move-object v1, v9
 
-    move v7, v9
+    move v6, v11
 
-    move-object v8, v11
+    move-object v9, v5
 
-    move-object v9, v10
-
-    move-object/from16 v10, p2
+    move v5, v12
 
     .line 70
     invoke-virtual/range {v0 .. v10}, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->updateProUIStatus(Landroid/widget/ImageView;Landroid/widget/TextView;Landroid/widget/TextView;ZZZILandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
-    :goto_8
     return-void
 
-    .line 71
     :cond_10
-    iget-object v5, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    move-object v5, v10
 
-    const/4 v6, 0x1
+    move-object v6, v11
 
-    invoke-virtual {v5, v6}, Landroid/view/View;->setEnabled(Z)V
+    move-object v10, v12
+
+    move v11, v13
+
+    const/4 v14, 0x1
+
+    move/from16 v12, p2
+
+    .line 71
+    iget-object v13, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {v13, v14}, Landroid/view/View;->setEnabled(Z)V
+
+    goto :goto_8
+
+    :cond_11
+    move-object v6, v12
+
+    move v12, v5
+
+    move-object v5, v10
+
+    move-object v10, v6
+
+    move-object v6, v11
+
+    move v11, v13
+
+    .line 72
+    :goto_8
+    invoke-virtual {v3}, Landroid/view/View;->getVisibility()I
+
+    move-result v13
+
+    if-eqz v13, :cond_12
+
+    const/4 v13, 0x0
+
+    .line 73
+    invoke-virtual {v3, v13}, Landroid/view/View;->setVisibility(I)V
 
     goto :goto_9
 
-    :cond_11
-    move-object/from16 p2, v12
-
-    .line 72
-    :goto_9
-    invoke-virtual {v3}, Landroid/view/View;->getVisibility()I
-
-    move-result v5
-
-    if-eqz v5, :cond_12
-
-    const/4 v5, 0x0
-
-    .line 73
-    invoke-virtual {v3, v5}, Landroid/view/View;->setVisibility(I)V
-
-    goto :goto_a
-
     :cond_12
-    const/4 v5, 0x0
+    const/4 v13, 0x0
 
     .line 74
-    :goto_a
+    :goto_9
     iget-object v3, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    iget v6, v0, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->mCurrentMode:I
+    iget v14, v0, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->mCurrentMode:I
 
-    invoke-virtual {v0, v2, v3, v6}, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->getManuallyValue(Lcom/android/camera/data/data/c;Landroid/view/View;I)Ljava/lang/String;
+    invoke-virtual {v0, v2, v3, v14}, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->getManuallyValue(Lcom/android/camera/data/data/c;Landroid/view/View;I)Ljava/lang/String;
 
     move-result-object v3
 
     .line 75
     invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    move-result v6
+    move-result v14
 
-    if-nez v6, :cond_13
+    if-nez v14, :cond_13
 
     .line 76
-    invoke-virtual {v4, v5}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v4, v13}, Landroid/view/View;->setVisibility(I)V
 
     .line 77
     invoke-virtual {v4, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_c
+    goto :goto_b
 
     .line 78
     :cond_13
@@ -1562,9 +1580,9 @@
 
     move-result v3
 
-    const v5, 0x7f140e48
+    const v13, 0x7f140f67
 
-    if-ne v3, v5, :cond_15
+    if-ne v3, v13, :cond_15
 
     .line 79
     invoke-virtual {v2}, Lcom/android/camera/data/data/c;->disableUpdate()Z
@@ -1580,15 +1598,15 @@
 
     move-result-object v3
 
-    const v5, 0x7f140e13
+    const v13, 0x7f140f29
 
-    invoke-virtual {v3, v5}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v3, v13}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v3
 
     invoke-virtual {v4, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_b
+    goto :goto_a
 
     .line 81
     :cond_14
@@ -1598,25 +1616,25 @@
 
     move-result-object v3
 
-    iget v5, v0, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->mCurrentMode:I
+    iget v13, v0, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->mCurrentMode:I
 
     .line 82
-    invoke-virtual {v2, v5}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {v2, v13}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v13
 
-    invoke-static {v5}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+    invoke-static {v13}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
-    move-result v5
+    move-result v13
 
     .line 83
-    invoke-static {v3, v5}, Lcom/android/camera/data/data/j;->y(Landroid/content/Context;I)Ljava/lang/String;
+    invoke-static {v3, v13}, Lcom/android/camera/data/data/j;->y(Landroid/content/Context;I)Ljava/lang/String;
 
     move-result-object v3
 
     invoke-virtual {v4, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_b
+    goto :goto_a
 
     .line 84
     :cond_15
@@ -1624,7 +1642,7 @@
 
     invoke-virtual {v4, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_b
+    :goto_a
     const/16 v3, 0x8
 
     .line 85
@@ -1638,28 +1656,28 @@
     move-result v3
 
     .line 87
-    iget v5, v0, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->mCurrentMode:I
+    iget v13, v0, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->mCurrentMode:I
 
-    invoke-virtual {v2, v5}, Lcom/android/camera/data/data/c;->getValueSelectedShadowDrawable(I)I
+    invoke-virtual {v2, v13}, Lcom/android/camera/data/data/c;->getValueSelectedShadowDrawable(I)I
 
-    move-result v5
+    move-result v13
 
-    const/4 v6, -0x1
+    const/4 v14, -0x1
 
-    if-eq v3, v6, :cond_19
+    if-eq v3, v14, :cond_1b
 
-    if-ne v5, v6, :cond_16
+    if-ne v13, v14, :cond_16
 
-    goto/16 :goto_e
+    goto/16 :goto_d
 
     :cond_16
-    const/4 v3, 0x0
+    const/4 v13, 0x0
 
     .line 88
-    invoke-virtual {v7, v3}, Landroid/widget/ImageView;->setVisibility(I)V
+    invoke-virtual {v9, v13}, Landroid/widget/ImageView;->setVisibility(I)V
 
     .line 89
-    invoke-virtual {v7, v14}, Landroid/view/View;->setActivated(Z)V
+    invoke-virtual {v9, v12}, Landroid/view/View;->setActivated(Z)V
 
     const/4 v3, 0x0
 
@@ -1667,7 +1685,7 @@
     invoke-virtual {v4, v3}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
     .line 91
-    :goto_c
+    :goto_b
     invoke-virtual {v2}, Lcom/android/camera/data/data/c;->getContentDescriptionString()I
 
     move-result v3
@@ -1683,13 +1701,13 @@
 
     invoke-virtual {v2}, Lcom/android/camera/data/data/c;->getContentDescriptionString()I
 
-    move-result v5
+    move-result v13
 
-    invoke-virtual {v3, v5}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v3, v13}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v3
 
-    goto :goto_d
+    goto :goto_c
 
     .line 93
     :cond_17
@@ -1702,46 +1720,48 @@
     move-result-object v3
 
     .line 94
-    :goto_d
-    iget-object v5, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    :goto_c
+    iget-object v13, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    const-string v6, " "
+    const-string v14, " "
 
     .line 95
-    invoke-static {v3, v6}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v14}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v12
+    move-result-object v15
+
+    move-object/from16 p2, v5
 
     .line 96
     invoke-virtual {v4}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
 
-    move-result-object v15
+    move-result-object v5
 
-    invoke-virtual {v12, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v15, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v12, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v15, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v6, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object v5, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
     .line 97
-    invoke-virtual {v6}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v5}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v6
+    move-result-object v5
 
-    const v15, 0x7f1400b7
+    const v14, 0x7f1400b9
 
-    invoke-virtual {v6, v15}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v5, v14}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v5
 
-    invoke-virtual {v12, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v15, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v15}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v5
 
     .line 98
-    invoke-virtual {v5, v6}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+    invoke-virtual {v13, v5}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
     .line 99
     invoke-virtual {v4}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
@@ -1756,51 +1776,43 @@
     .line 101
     invoke-virtual {v0, v2}, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->isProParamAutoMode(Lcom/android/camera/data/data/c;)Z
 
-    move-result v5
+    move-result v2
 
-    if-eqz v13, :cond_18
+    if-eqz v11, :cond_18
 
     .line 102
     iget-object v1, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    const/4 v2, 0x0
+    const/4 v13, 0x0
 
-    invoke-virtual {v1, v2}, Landroid/view/View;->setEnabled(Z)V
+    invoke-virtual {v1, v13}, Landroid/view/View;->setEnabled(Z)V
 
     :cond_18
-    move-object/from16 v0, p0
+    move-object v1, v4
 
-    move-object v1, v7
+    move v4, v2
 
-    move-object v2, v4
+    move-object v2, v1
 
     move-object v3, v8
 
-    move v4, v5
+    move-object v1, v9
 
-    move v5, v14
+    move v5, v12
 
-    move v6, v13
+    move-object/from16 v9, p2
 
-    move v7, v9
+    move-object v8, v6
 
-    move-object v8, v11
-
-    move-object v9, v10
-
-    move-object/from16 v10, p2
+    move v6, v11
 
     .line 103
     invoke-virtual/range {v0 .. v10}, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->updateProUIStatus(Landroid/widget/ImageView;Landroid/widget/TextView;Landroid/widget/TextView;ZZZILandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_f
-
-    :cond_19
-    :goto_e
     return-void
 
     .line 104
-    :cond_1a
+    :cond_19
     iget-object v3, v0, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->mItemTypeList:Ljava/util/List;
 
     invoke-interface {v3, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
@@ -1813,14 +1825,14 @@
 
     move-result v2
 
-    const/4 v3, 0x1
+    const/4 v14, 0x1
 
-    if-ne v2, v3, :cond_1c
+    if-ne v2, v14, :cond_1b
 
     .line 105
     iget-boolean v2, v0, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->mIsPadMode:Z
 
-    if-eqz v2, :cond_1b
+    if-eqz v2, :cond_1a
 
     .line 106
     iget-object v1, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
@@ -1829,10 +1841,10 @@
 
     invoke-virtual {v1, v0}, Landroid/view/View;->setRotation(F)V
 
-    goto :goto_f
+    return-void
 
     .line 107
-    :cond_1b
+    :cond_1a
     iget-object v1, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
     const v2, 0x7f0b0516
@@ -1847,8 +1859,8 @@
 
     invoke-direct {v0, v1, v2}, Lcom/android/camera/fragment/manually/adapter/ManuallyAdapter;->updateDividerLocation(Landroid/view/View;I)V
 
-    :cond_1c
-    :goto_f
+    :cond_1b
+    :goto_d
     return-void
 .end method
 
@@ -1887,7 +1899,7 @@
     const p2, 0x7f0e0115
 
     .line 1
-    invoke-static {p1, p2, p1, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p2, p1, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 
@@ -1928,7 +1940,7 @@
     const p2, 0x7f0e0117
 
     .line 8
-    invoke-static {p1, p2, p1, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p2, p1, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 
@@ -1969,7 +1981,7 @@
     const p2, 0x7f0e0116
 
     .line 15
-    invoke-static {p1, p2, p1, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p2, p1, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 
@@ -2015,7 +2027,7 @@
     const p0, 0x7f0e011a
 
     .line 23
-    invoke-static {p1, p0, p1, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 
@@ -2025,7 +2037,7 @@
     const p0, 0x7f0e0119
 
     .line 24
-    invoke-static {p1, p0, p1, v1}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, v1}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 
@@ -2039,7 +2051,7 @@
     const/high16 p2, -0x3e600000    # -20.0f
 
     .line 26
-    invoke-static {p2}, Ls0/e;->b(F)I
+    invoke-static {p2}, Lu0/d;->b(F)I
 
     move-result p2
 

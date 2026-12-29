@@ -34,13 +34,13 @@
 .method public final run()V
     .locals 2
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/a0;->c:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/a0;->a:Lcom/google/android/exoplayer2/MediaPeriodQueue;
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/a0;->a:Lcom/google/android/exoplayer2/MediaPeriodQueue;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/a0;->b:Lcom/google/common/collect/ImmutableList$Builder;
 
-    iget-object p0, p0, Lcom/google/android/exoplayer2/a0;->b:Lcom/google/common/collect/ImmutableList$Builder;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/a0;->c:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    invoke-static {v1, p0, v0}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->a(Lcom/google/android/exoplayer2/MediaPeriodQueue;Lcom/google/common/collect/ImmutableList$Builder;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;)V
+    invoke-static {v0, v1, p0}, Lcom/google/android/exoplayer2/MediaPeriodQueue;->a(Lcom/google/android/exoplayer2/MediaPeriodQueue;Lcom/google/common/collect/ImmutableList$Builder;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;)V
 
     return-void
 .end method

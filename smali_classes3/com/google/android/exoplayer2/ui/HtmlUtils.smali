@@ -21,7 +21,7 @@
 
     const-string v2, " *"
 
-    invoke-static {v0, p0, v1, p0, v2}, LFa/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1, p0, v2}, LC3/A2;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -77,7 +77,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "rgba(%d,%d,%d,%.3f)"
+    const-string v0, "rgba(%d,%d,%d,%.3f)"
 
     invoke-static {v0, p0}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 

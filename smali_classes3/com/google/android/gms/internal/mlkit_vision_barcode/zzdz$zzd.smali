@@ -9,19 +9,10 @@
 
 # instance fields
 .field next:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field final zzb:Ljava/lang/Runnable;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field final zzc:Ljava/util/concurrent/Executor;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods

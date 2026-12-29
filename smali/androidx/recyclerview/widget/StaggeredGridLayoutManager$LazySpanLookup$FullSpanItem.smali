@@ -142,12 +142,11 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     aget p0, p0, p1
 
-    :goto_0
     return p0
 .end method
 
@@ -234,13 +233,12 @@
 
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeIntArray([I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x0
 
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
-    :goto_0
     return-void
 .end method

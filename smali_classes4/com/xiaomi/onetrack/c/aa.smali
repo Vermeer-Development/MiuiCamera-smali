@@ -43,7 +43,7 @@
     :cond_0
     if-lt v0, v1, :cond_1
 
-    return-void
+    goto/16 :goto_4
 
     :cond_1
     invoke-static {}, Lcom/xiaomi/onetrack/c/n;->a()Lcom/xiaomi/onetrack/c/n;
@@ -140,7 +140,7 @@
 
     invoke-static {p0, v0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_4
+    return-void
 
     :cond_4
     add-int/lit8 v0, v0, 0x1

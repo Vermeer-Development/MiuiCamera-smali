@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lc1/l;
+.implements Le1/j;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/xiaomi/microfilm/vlogpro/mode/a;->c()Lc1/l;
+    value = Lcom/xiaomi/microfilm/vlogpro/mode/a;->d()Le1/j;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -21,7 +21,7 @@
 .method public final h()I
     .locals 0
 
-    sget p0, Lc1/l;->a:I
+    sget p0, Le1/j;->a:I
 
     return p0
 .end method

@@ -117,7 +117,7 @@
 
     aput-object p2, p0, p1
 
-    invoke-static {p0}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {p0}, LO/h;->m([Landroid/view/View;)V
 
     return-void
 .end method
@@ -143,9 +143,9 @@
 
     move-result p1
 
-    const v2, 0x7f0b09d7
-
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceAdapter$WorkspaceItemHolder;->g:Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceAdapter;
+
+    const v2, 0x7f0b09d7
 
     if-eq p1, v2, :cond_3
 
@@ -153,24 +153,22 @@
 
     if-eq p1, v2, :cond_0
 
-    goto/16 :goto_1
+    return-void
 
     :cond_0
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     const-string p1, "workspace_menu"
 
     invoke-static {p1}, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceAdapter;->f(Ljava/lang/String;)V
 
-    new-instance p1, LRh/m;
+    new-instance p1, LVh/m;
 
     iget-object v2, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceAdapter;->a:Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;
 
     const/4 v3, 0x0
 
-    invoke-direct {p1, v2, v0, v3}, LRh/m;-><init>(Landroid/content/Context;Landroid/view/View;I)V
+    invoke-direct {p1, v2, v0, v3}, LVh/m;-><init>(Landroid/content/Context;Landroid/view/View;I)V
 
-    invoke-virtual {p1}, LRh/m;->a()Landroid/view/Menu;
+    invoke-virtual {p1}, LVh/m;->a()Landroid/view/Menu;
 
     move-result-object v0
 
@@ -178,7 +176,7 @@
 
     move-result-object v2
 
-    const v4, 0x7f14120a
+    const v4, 0x7f14139b
 
     invoke-virtual {v2, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -188,7 +186,7 @@
 
     invoke-interface {v0, v1, v4, v4, v2}, Landroid/view/Menu;->add(IIILjava/lang/CharSequence;)Landroid/view/MenuItem;
 
-    invoke-virtual {p1}, LRh/m;->a()Landroid/view/Menu;
+    invoke-virtual {p1}, LVh/m;->a()Landroid/view/Menu;
 
     move-result-object v0
 
@@ -196,7 +194,7 @@
 
     move-result-object v2
 
-    const v4, 0x7f14120c
+    const v4, 0x7f14139d
 
     invoke-virtual {v2, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -206,7 +204,7 @@
 
     invoke-interface {v0, v1, v4, v4, v2}, Landroid/view/Menu;->add(IIILjava/lang/CharSequence;)Landroid/view/MenuItem;
 
-    invoke-virtual {p1}, LRh/m;->a()Landroid/view/Menu;
+    invoke-virtual {p1}, LVh/m;->a()Landroid/view/Menu;
 
     move-result-object v0
 
@@ -214,7 +212,7 @@
 
     move-result-object v2
 
-    const v4, 0x7f14120b
+    const v4, 0x7f14139c
 
     invoke-virtual {v2, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -224,19 +222,21 @@
 
     invoke-interface {v0, v1, v4, v4, v2}, Landroid/view/Menu;->add(IIILjava/lang/CharSequence;)Landroid/view/MenuItem;
 
-    new-instance v0, LB2/a;
+    new-instance v0, LAc/h;
 
-    invoke-direct {v0, p0}, LB2/a;-><init>(Ljava/lang/Object;)V
+    const/4 v1, 0x6
 
-    iput-object v0, p1, LRh/m;->e:LRh/m$b;
+    invoke-direct {v0, p0, v1}, LAc/h;-><init>(Ljava/lang/Object;I)V
 
-    iget-object p0, p1, LRh/m;->d:LRh/m$a;
+    iput-object v0, p1, LVh/m;->e:LVh/m$b;
 
-    iget-object v0, p1, LRh/m;->b:Lmiuix/appcompat/internal/view/menu/d;
+    iget-object p0, p1, LVh/m;->d:LVh/m$a;
 
-    iget-object v1, p0, Lpi/m;->i0:Lpi/j;
+    iget-object v0, p1, LVh/m;->b:Lmiuix/appcompat/internal/view/menu/d;
 
-    iget-object v2, v1, Lpi/j;->b:Ljava/util/ArrayList;
+    iget-object v1, p0, Lti/l;->h0:Lti/i;
+
+    iget-object v2, v1, Lti/i;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v2}, Ljava/util/ArrayList;->clear()V
 
@@ -269,11 +269,11 @@
     :cond_2
     invoke-virtual {v1}, Landroid/widget/BaseAdapter;->notifyDataSetChanged()V
 
-    iget-object p1, p1, LRh/m;->c:Landroid/view/View;
+    iget-object p1, p1, LVh/m;->c:Landroid/view/View;
 
-    invoke-virtual {p0, p1}, Lpi/m;->showAsDropDown(Landroid/view/View;)V
+    invoke-virtual {p0, p1}, Lti/l;->showAsDropDown(Landroid/view/View;)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     iget-object p1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceAdapter;->h:Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;
@@ -286,8 +286,7 @@
 
     check-cast p0, Lcom/xiaomi/microfilm/vlogpro/vp/a;
 
-    invoke-virtual {p1, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->ej(Lcom/xiaomi/microfilm/vlogpro/vp/a;)V
+    invoke-virtual {p1, p0}, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceActivity;->fj(Lcom/xiaomi/microfilm/vlogpro/vp/a;)V
 
-    :goto_1
     return-void
 .end method

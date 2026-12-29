@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/graphics/ImageDecoderKt;->decodeDrawable(Landroid/graphics/ImageDecoder$Source;Lzf/q;)Landroid/graphics/drawable/Drawable;
+    value = Landroidx/core/graphics/ImageDecoderKt;->decodeDrawable(Landroid/graphics/ImageDecoder$Source;LCf/q;)Landroid/graphics/drawable/Drawable;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -27,7 +27,7 @@
         "info",
         "Landroid/graphics/ImageDecoder$Source;",
         "source",
-        "Lkf/A;",
+        "Lnf/x;",
         "onHeaderDecoded",
         "(Landroid/graphics/ImageDecoder;Landroid/graphics/ImageDecoder$ImageInfo;Landroid/graphics/ImageDecoder$Source;)V",
         "<anonymous>"
@@ -42,14 +42,14 @@
 
 
 # instance fields
-.field final synthetic $action:Lzf/q;
+.field final synthetic $action:LCf/q;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/q<",
+            "LCf/q<",
             "Landroid/graphics/ImageDecoder;",
             "Landroid/graphics/ImageDecoder$ImageInfo;",
             "Landroid/graphics/ImageDecoder$Source;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -57,24 +57,24 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/q;)V
+.method public constructor <init>(LCf/q;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/q<",
+            "LCf/q<",
             "-",
             "Landroid/graphics/ImageDecoder;",
             "-",
             "Landroid/graphics/ImageDecoder$ImageInfo;",
             "-",
             "Landroid/graphics/ImageDecoder$Source;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/core/graphics/ImageDecoderKt$decodeDrawable$1;->$action:Lzf/q;
+    iput-object p1, p0, Landroidx/core/graphics/ImageDecoderKt$decodeDrawable$1;->$action:LCf/q;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -86,9 +86,9 @@
 .method public final onHeaderDecoded(Landroid/graphics/ImageDecoder;Landroid/graphics/ImageDecoder$ImageInfo;Landroid/graphics/ImageDecoder$Source;)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/core/graphics/ImageDecoderKt$decodeDrawable$1;->$action:Lzf/q;
+    iget-object p0, p0, Landroidx/core/graphics/ImageDecoderKt$decodeDrawable$1;->$action:LCf/q;
 
-    invoke-interface {p0, p1, p2, p3}, Lzf/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2, p3}, LCf/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

@@ -95,15 +95,15 @@
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string v0, "key_mimoji_click"
 
-    iput-object v0, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object v0, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v0, LUb/f;
+    new-instance v0, LWb/f;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -111,29 +111,29 @@
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v1, Ljava/util/LinkedHashMap;
 
     invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v1, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v1, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v0, p0, LUb/h;->b:LUb/f;
+    iput-object v0, p0, LWb/h;->b:LWb/f;
 
     const-string v0, "attr_operate_state"
 
     const-string v1, "mimoji_play_exit"
 
-    invoke-virtual {p0, v1, v0}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v1, v0}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     return-void
 .end method

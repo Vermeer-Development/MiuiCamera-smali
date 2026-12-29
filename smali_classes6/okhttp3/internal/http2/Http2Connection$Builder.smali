@@ -112,7 +112,7 @@
 .method public constructor <init>(ZLokhttp3/internal/concurrent/TaskRunner;)V
     .locals 1
 
-    const-string/jumbo v0, "taskRunner"
+    const-string v0, "taskRunner"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -256,7 +256,7 @@
     return-object p0
 
     :cond_0
-    const-string/jumbo p0, "sink"
+    const-string p0, "sink"
 
     invoke-static {p0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
@@ -275,7 +275,7 @@
     return-object p0
 
     :cond_0
-    const-string/jumbo p0, "socket"
+    const-string p0, "socket"
 
     invoke-static {p0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
@@ -294,7 +294,7 @@
     return-object p0
 
     :cond_0
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
@@ -440,7 +440,7 @@
     .end annotation
 
     .line 1
-    const-string/jumbo v0, "socket"
+    const-string v0, "socket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -474,7 +474,7 @@
     .end annotation
 
     .line 2
-    const-string/jumbo v0, "socket"
+    const-string v0, "socket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -512,7 +512,7 @@
     .end annotation
 
     .line 3
-    const-string/jumbo v0, "socket"
+    const-string v0, "socket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -520,7 +520,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -553,7 +553,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "socket"
+    const-string v0, "socket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -561,11 +561,11 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

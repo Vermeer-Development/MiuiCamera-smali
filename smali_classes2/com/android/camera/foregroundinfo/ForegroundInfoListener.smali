@@ -93,13 +93,13 @@
 .method public static w0()Z
     .locals 4
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result v1
 
@@ -109,17 +109,17 @@
 
     if-eqz v1, :cond_0
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    invoke-static {}, LQ1/e;->c()LQ1/e;
+    invoke-static {}, LS1/e;->c()LS1/e;
 
     move-result-object v1
 
-    invoke-virtual {v1}, LQ1/e;->d()Z
+    invoke-virtual {v1}, LS1/e;->d()Z
 
     move-result v1
 
@@ -133,23 +133,26 @@
     move v1, v2
 
     :goto_0
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, Ls0/j;->c()Z
+    invoke-static {}, Lu0/i;->c()Z
 
     move-result v0
 
-    if-nez v1, :cond_1
+    if-nez v1, :cond_2
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
+
+    goto :goto_1
 
     :cond_1
-    move v2, v3
+    return v2
 
     :cond_2
-    return v2
+    :goto_1
+    return v3
 .end method
 
 

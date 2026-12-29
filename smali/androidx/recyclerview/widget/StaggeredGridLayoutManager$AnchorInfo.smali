@@ -100,7 +100,7 @@
 
     iput v0, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager$AnchorInfo;->mOffset:I
 
-    goto :goto_0
+    return-void
 
     .line 5
     :cond_0
@@ -116,7 +116,6 @@
 
     iput v0, p0, Landroidx/recyclerview/widget/StaggeredGridLayoutManager$AnchorInfo;->mOffset:I
 
-    :goto_0
     return-void
 .end method
 

@@ -1,203 +1,153 @@
-.class public final LK5/b;
-.super Ljava/lang/Object;
+.class public LK5/b;
+.super LK5/a;
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:[I
-
-.field public final b:[I
-
-.field public final c:Landroid/util/Size;
-
-
 # direct methods
-.method public constructor <init>(II)V
-    .locals 6
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "AndroidLog"
-        }
-    .end annotation
+.method public constructor <init>(Ljava/lang/String;F)V
+    .locals 5
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v0, 0x1
+    iput-object p1, p0, LK5/a;->a:Ljava/lang/String;
 
-    new-array v1, v0, [I
+    invoke-virtual {p0}, LK5/b;->d()Landroid/graphics/Typeface;
 
-    iput-object v1, p0, LK5/b;->a:[I
+    move-result-object v0
 
-    new-array v0, v0, [I
+    invoke-virtual {p0}, LK5/b;->c()I
 
-    iput-object v0, p0, LK5/b;->b:[I
+    move-result v1
 
-    new-instance v2, Landroid/util/Size;
+    int-to-float v1, v1
 
-    invoke-direct {v2, p1, p2}, Landroid/util/Size;-><init>(II)V
+    mul-float/2addr v1, p2
 
-    iput-object v2, p0, LK5/b;->c:Landroid/util/Size;
+    invoke-virtual {p0}, LK5/b;->a()I
 
-    invoke-static {p1, p2, v0, v1}, LR5/b;->c(II[I[I)Z
+    move-result p2
 
-    move-result p0
+    invoke-virtual {p0}, LK5/b;->b()F
 
-    if-nez p0, :cond_0
+    move-result v2
 
-    invoke-static {p1, p2, v0, v1}, LR5/b;->c(II[I[I)Z
+    new-instance v3, Landroid/text/TextPaint;
 
-    :cond_0
-    sget-object p0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+    const/4 v4, 0x1
 
-    const/4 p0, 0x0
+    invoke-direct {v3, v4}, Landroid/text/TextPaint;-><init>(I)V
 
-    aget v0, v0, p0
+    invoke-virtual {v3, v1}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    aget p0, v1, p0
+    invoke-virtual {v3, p2}, Landroid/graphics/Paint;->setColor(I)V
 
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+    invoke-virtual {v3, v0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
 
-    move-result-object v1
+    const/high16 p2, 0x3f800000    # 1.0f
 
-    invoke-virtual {v1}, Ljava/lang/Thread;->getId()J
+    const/4 v0, 0x0
 
-    move-result-wide v1
+    const/high16 v1, -0x80000000
 
-    const-string v3, "New FrameBuffer: fbo="
+    invoke-virtual {v3, p2, v0, v0, v1}, Landroid/graphics/Paint;->setShadowLayer(FFFI)V
 
-    const-string v4, " tex="
+    sget-object p2, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
-    const-string v5, " "
+    invoke-virtual {v3, p2}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    invoke-static {v0, p0, v3, v4, v5}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v2}, Landroid/graphics/Paint;->setLetterSpacing(F)V
 
-    move-result-object p0
+    iput-object v3, p0, LK5/a;->b:Landroid/text/TextPaint;
 
-    const-string v0, "*"
+    invoke-virtual {v3}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
 
-    const-string v3, " tid="
+    move-result-object p2
 
-    invoke-static {p0, p1, v0, p2, v3}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    iget p2, p2, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
 
-    invoke-virtual {p0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    iput p2, p0, LK5/a;->e:I
 
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
 
-    move-result-object p0
+    move-result-object p2
 
-    const-string p1, "FrameBuffer"
+    iget p2, p2, Landroid/graphics/Paint$FontMetricsInt;->descent:I
 
-    invoke-static {p1, p0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+    iget-object p2, p0, LK5/a;->b:Landroid/text/TextPaint;
+
+    invoke-virtual {p2, p1}, Landroid/graphics/Paint;->measureText(Ljava/lang/String;)F
+
+    move-result p1
+
+    float-to-double p1, p1
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide p1
+
+    double-to-int p1, p1
+
+    iput p1, p0, LK5/a;->c:I
+
+    iget-object p1, p0, LK5/a;->b:Landroid/text/TextPaint;
+
+    invoke-virtual {p1}, Landroid/graphics/Paint;->getFontMetricsInt()Landroid/graphics/Paint$FontMetricsInt;
+
+    move-result-object p1
+
+    iget p2, p1, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+
+    iget p1, p1, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+
+    sub-int/2addr p2, p1
+
+    iput p2, p0, LK5/a;->d:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 12
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "AndroidLog"
-        }
-    .end annotation
+.method public a()I
+    .locals 0
+
+    const/4 p0, -0x1
+
+    return p0
+.end method
+
+.method public b()F
+    .locals 0
+
+    const p0, 0x3db851ec    # 0.09f
+
+    return p0
+.end method
+
+.method public c()I
+    .locals 0
+
+    const/16 p0, 0x32
+
+    return p0
+.end method
+
+.method public d()Landroid/graphics/Typeface;
+    .locals 3
+
+    sget-object p0, LQe/b;->a:Ljava/lang/String;
+
+    sget-object p0, LQe/b;->a:Ljava/lang/String;
 
     const/4 v0, 0x1
 
-    sget-object v1, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+    const-string v1, "\'wght\' 630"
 
-    iget-object v1, p0, LK5/b;->b:[I
+    const-string v2, "sans-serif-medium"
 
-    const/4 v2, 0x0
-
-    aget v3, v1, v2
-
-    iget-object v4, p0, LK5/b;->a:[I
-
-    aget v5, v4, v2
-
-    iget-object p0, p0, LK5/b;->c:Landroid/util/Size;
-
-    invoke-virtual {p0}, Landroid/util/Size;->getWidth()I
-
-    move-result v6
-
-    invoke-virtual {p0}, Landroid/util/Size;->getHeight()I
-
-    move-result p0
-
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
-
-    move-result-object v7
-
-    invoke-virtual {v7}, Ljava/lang/Thread;->getId()J
-
-    move-result-wide v7
-
-    const-string v9, "Release FrameBuffer: fbo="
-
-    const-string v10, " tex="
-
-    const-string v11, " "
-
-    invoke-static {v3, v5, v9, v10, v11}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v3
-
-    const-string v5, "*"
-
-    const-string v9, " tid="
-
-    invoke-static {v3, v6, v5, p0, v9}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
-
-    invoke-virtual {v3, v7, v8}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v0, p0, v1, v2}, LQe/b;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/graphics/Typeface;
 
     move-result-object p0
 
-    const-string v3, "FrameBuffer"
-
-    invoke-static {v3, p0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
-
-    sget p0, LN5/a;->a:I
-
-    invoke-static {v1}, Ljava/util/Arrays;->stream([I)Ljava/util/stream/IntStream;
-
-    move-result-object p0
-
-    new-instance v5, LEc/c;
-
-    invoke-direct {v5, v3, v0}, LEc/c;-><init>(Ljava/lang/String;I)V
-
-    invoke-interface {p0, v5}, Ljava/util/stream/IntStream;->forEach(Ljava/util/function/IntConsumer;)V
-
-    invoke-static {v4, v3}, LN5/a;->j([ILjava/lang/String;)V
-
-    filled-new-array {v1, v4}, [[I
-
-    move-result-object p0
-
-    sget v1, LN5/b;->a:I
-
-    move v1, v2
-
-    :goto_0
-    const/4 v3, 0x2
-
-    if-ge v1, v3, :cond_1
-
-    aget-object v3, p0, v1
-
-    if-eqz v3, :cond_0
-
-    invoke-static {v3, v2}, Ljava/util/Arrays;->fill([II)V
-
-    :cond_0
-    add-int/2addr v1, v0
-
-    goto :goto_0
-
-    :cond_1
-    return-void
+    return-object p0
 .end method

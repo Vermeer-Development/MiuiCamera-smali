@@ -14,11 +14,11 @@
         "endVersion",
         "Lkotlin/Function1;",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
-        "Lkf/A;",
+        "Lnf/x;",
         "migrate",
         "Landroidx/room/migration/Migration;",
         "Migration",
-        "(IILzf/l;)Landroidx/room/migration/Migration;",
+        "(IILCf/l;)Landroidx/room/migration/Migration;",
         "room-ktx_release"
     }
     k = 0x2
@@ -32,15 +32,15 @@
 
 
 # direct methods
-.method public static final Migration(IILzf/l;)Landroidx/room/migration/Migration;
+.method public static final Migration(IILCf/l;)Landroidx/room/migration/Migration;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(II",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/sqlite/db/SupportSQLiteDatabase;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroidx/room/migration/Migration;"
         }
@@ -48,7 +48,7 @@
 
     new-instance v0, Landroidx/room/migration/MigrationImpl;
 
-    invoke-direct {v0, p0, p1, p2}, Landroidx/room/migration/MigrationImpl;-><init>(IILzf/l;)V
+    invoke-direct {v0, p0, p1, p2}, Landroidx/room/migration/MigrationImpl;-><init>(IILCf/l;)V
 
     return-object v0
 .end method

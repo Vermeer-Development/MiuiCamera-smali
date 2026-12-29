@@ -158,7 +158,7 @@
 
     if-lez p0, :cond_2
 
-    move-object v0, v1
+    return-object v1
 
     :cond_2
     return-object v0
@@ -166,7 +166,7 @@
     :cond_3
     if-eqz v1, :cond_4
 
-    move-object v0, v1
+    return-object v1
 
     :cond_4
     return-object v0
@@ -232,12 +232,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -252,7 +251,7 @@
 .end method
 
 .method private updateState(Landroid/location/Location;)V
-    .locals 18
+    .locals 17
     .param p1    # Landroid/location/Location;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -264,127 +263,133 @@
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v8
+    move-result-wide v2
 
     invoke-static {}, Landroidx/appcompat/app/TwilightCalculator;->getInstance()Landroidx/appcompat/app/TwilightCalculator;
 
-    move-result-object v10
+    move-result-object v4
 
     const-wide/32 v11, 0x5265c00
 
-    sub-long v2, v8, v11
+    sub-long v5, v2, v11
 
     invoke-virtual/range {p1 .. p1}, Landroid/location/Location;->getLatitude()D
 
-    move-result-wide v4
+    move-result-wide v7
+
+    invoke-virtual/range {p1 .. p1}, Landroid/location/Location;->getLongitude()D
+
+    move-result-wide v9
+
+    invoke-virtual/range {v4 .. v10}, Landroidx/appcompat/app/TwilightCalculator;->calculateTwilight(JDD)V
+
+    invoke-virtual/range {p1 .. p1}, Landroid/location/Location;->getLatitude()D
+
+    move-result-wide v5
+
+    move-object v1, v4
+
+    move-wide v4, v5
 
     invoke-virtual/range {p1 .. p1}, Landroid/location/Location;->getLongitude()D
 
     move-result-wide v6
 
-    move-object v1, v10
-
     invoke-virtual/range {v1 .. v7}, Landroidx/appcompat/app/TwilightCalculator;->calculateTwilight(JDD)V
 
-    invoke-virtual/range {p1 .. p1}, Landroid/location/Location;->getLatitude()D
+    move-object v4, v1
 
-    move-result-wide v4
+    iget v1, v4, Landroidx/appcompat/app/TwilightCalculator;->state:I
 
-    invoke-virtual/range {p1 .. p1}, Landroid/location/Location;->getLongitude()D
+    const/4 v5, 0x1
 
-    move-result-wide v6
-
-    move-wide v2, v8
-
-    invoke-virtual/range {v1 .. v7}, Landroidx/appcompat/app/TwilightCalculator;->calculateTwilight(JDD)V
-
-    iget v1, v10, Landroidx/appcompat/app/TwilightCalculator;->state:I
-
-    const/4 v2, 0x1
-
-    if-ne v1, v2, :cond_0
+    if-ne v1, v5, :cond_0
 
     :goto_0
-    move v13, v2
+    move v1, v5
 
     goto :goto_1
 
     :cond_0
-    const/4 v2, 0x0
+    const/4 v5, 0x0
 
     goto :goto_0
 
     :goto_1
-    iget-wide v14, v10, Landroidx/appcompat/app/TwilightCalculator;->sunrise:J
+    iget-wide v13, v4, Landroidx/appcompat/app/TwilightCalculator;->sunrise:J
 
-    iget-wide v6, v10, Landroidx/appcompat/app/TwilightCalculator;->sunset:J
+    iget-wide v5, v4, Landroidx/appcompat/app/TwilightCalculator;->sunset:J
 
-    add-long v2, v8, v11
+    add-long v7, v2, v11
+
+    move-wide v9, v5
+
+    move-wide v5, v7
 
     invoke-virtual/range {p1 .. p1}, Landroid/location/Location;->getLatitude()D
 
-    move-result-wide v4
+    move-result-wide v7
 
     invoke-virtual/range {p1 .. p1}, Landroid/location/Location;->getLongitude()D
 
     move-result-wide v11
 
-    move-object v1, v10
+    move-wide v15, v11
 
-    move-wide/from16 v16, v6
+    move-wide v11, v9
 
-    move-wide v6, v11
+    move-wide v9, v15
 
-    invoke-virtual/range {v1 .. v7}, Landroidx/appcompat/app/TwilightCalculator;->calculateTwilight(JDD)V
+    invoke-virtual/range {v4 .. v10}, Landroidx/appcompat/app/TwilightCalculator;->calculateTwilight(JDD)V
 
-    iget-wide v1, v10, Landroidx/appcompat/app/TwilightCalculator;->sunrise:J
+    iget-wide v4, v4, Landroidx/appcompat/app/TwilightCalculator;->sunrise:J
 
-    const-wide/16 v3, -0x1
+    const-wide/16 v6, -0x1
 
-    cmp-long v5, v14, v3
+    cmp-long v8, v13, v6
 
-    if-eqz v5, :cond_4
+    if-eqz v8, :cond_4
 
-    cmp-long v3, v16, v3
+    cmp-long v6, v11, v6
 
-    if-nez v3, :cond_1
+    if-nez v6, :cond_1
 
     goto :goto_3
 
     :cond_1
-    cmp-long v3, v8, v16
+    cmp-long v6, v2, v11
 
-    if-lez v3, :cond_2
+    if-lez v6, :cond_2
 
-    move-wide v14, v1
+    move-wide v13, v4
 
     goto :goto_2
 
     :cond_2
-    cmp-long v1, v8, v14
+    cmp-long v2, v2, v13
 
-    if-lez v1, :cond_3
+    if-lez v2, :cond_3
 
-    move-wide/from16 v14, v16
+    move-wide v13, v11
 
     :cond_3
     :goto_2
-    const-wide/32 v1, 0xea60
+    const-wide/32 v2, 0xea60
 
-    add-long/2addr v14, v1
+    add-long/2addr v13, v2
 
     goto :goto_4
 
     :cond_4
     :goto_3
-    const-wide/32 v1, 0x2932e00
+    const-wide/32 v4, 0x2932e00
 
-    add-long v14, v8, v1
+    add-long v13, v2, v4
 
     :goto_4
-    iput-boolean v13, v0, Landroidx/appcompat/app/TwilightManager$TwilightState;->isNight:Z
+    iput-boolean v1, v0, Landroidx/appcompat/app/TwilightManager$TwilightState;->isNight:Z
 
-    iput-wide v14, v0, Landroidx/appcompat/app/TwilightManager$TwilightState;->nextUpdate:J
+    iput-wide v13, v0, Landroidx/appcompat/app/TwilightManager$TwilightState;->nextUpdate:J
 
     return-void
 .end method
@@ -449,12 +454,11 @@
     :cond_2
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_3
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method

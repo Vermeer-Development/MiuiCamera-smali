@@ -21,7 +21,7 @@
 .end method
 
 .method public static cam16Ucs(IID)I
-    .locals 32
+    .locals 22
 
     invoke-static/range {p0 .. p0}, Lcom/google/android/material/color/utilities/Cam16;->fromInt(I)Lcom/google/android/material/color/utilities/Cam16;
 
@@ -33,15 +33,15 @@
 
     invoke-virtual {v0}, Lcom/google/android/material/color/utilities/Cam16;->getJstar()D
 
-    move-result-wide v8
+    move-result-wide v4
 
     invoke-virtual {v0}, Lcom/google/android/material/color/utilities/Cam16;->getAstar()D
 
-    move-result-wide v16
+    move-result-wide v10
 
     invoke-virtual {v0}, Lcom/google/android/material/color/utilities/Cam16;->getBstar()D
 
-    move-result-wide v24
+    move-result-wide v14
 
     invoke-virtual {v1}, Lcom/google/android/material/color/utilities/Cam16;->getJstar()D
 
@@ -49,37 +49,47 @@
 
     invoke-virtual {v1}, Lcom/google/android/material/color/utilities/Cam16;->getAstar()D
 
-    move-result-wide v10
+    move-result-wide v12
 
     invoke-virtual {v1}, Lcom/google/android/material/color/utilities/Cam16;->getBstar()D
 
-    move-result-wide v18
+    move-result-wide v0
 
-    move-wide v4, v8
+    move-wide v8, v4
 
     move-wide/from16 v6, p2
 
-    invoke-static/range {v2 .. v9}, LA/N;->a(DDDD)D
+    invoke-static/range {v2 .. v9}, LAc/u;->a(DDDD)D
 
-    move-result-wide v26
+    move-result-wide v2
 
-    move-wide/from16 v12, v16
+    move-wide v6, v12
 
-    move-wide/from16 v14, p2
+    move-wide v12, v10
 
-    invoke-static/range {v10 .. v17}, LA/N;->a(DDDD)D
+    move-wide v8, v10
 
-    move-result-wide v28
+    move-wide/from16 v10, p2
 
-    move-wide/from16 v20, v24
+    invoke-static/range {v6 .. v13}, LAc/u;->a(DDDD)D
 
-    move-wide/from16 v22, p2
+    move-result-wide v4
 
-    invoke-static/range {v18 .. v25}, LA/N;->a(DDDD)D
+    move-wide/from16 v18, v14
 
-    move-result-wide v30
+    move-wide/from16 v16, p2
 
-    invoke-static/range {v26 .. v31}, Lcom/google/android/material/color/utilities/Cam16;->fromUcs(DDD)Lcom/google/android/material/color/utilities/Cam16;
+    move-wide v12, v0
+
+    invoke-static/range {v12 .. v19}, LAc/u;->a(DDDD)D
+
+    move-result-wide v20
+
+    move-wide/from16 v16, v2
+
+    move-wide/from16 v18, v4
+
+    invoke-static/range {v16 .. v21}, Lcom/google/android/material/color/utilities/Cam16;->fromUcs(DDD)Lcom/google/android/material/color/utilities/Cam16;
 
     move-result-object v0
 

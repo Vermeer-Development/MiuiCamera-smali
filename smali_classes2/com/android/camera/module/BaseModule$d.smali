@@ -74,7 +74,7 @@
 
     if-eqz v1, :cond_2
 
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getModuleCallback()Lcom/android/camera/module/N;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getModuleCallback()Lcom/android/camera/module/I;
 
     move-result-object v1
 

@@ -64,7 +64,7 @@
     return-void
 .end method
 
-.method public static final createFlow(Landroidx/room/RoomDatabase;Z[Ljava/lang/String;Ljava/util/concurrent/Callable;)LVg/e;
+.method public static final createFlow(Landroidx/room/RoomDatabase;Z[Ljava/lang/String;Ljava/util/concurrent/Callable;)LYg/f;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -76,21 +76,21 @@
             "Ljava/lang/String;",
             "Ljava/util/concurrent/Callable<",
             "TR;>;)",
-            "LVg/e<",
+            "LYg/f<",
             "TR;>;"
         }
     .end annotation
 
     sget-object v0, Landroidx/room/CoroutinesRoom;->Companion:Landroidx/room/CoroutinesRoom$Companion;
 
-    invoke-virtual {v0, p0, p1, p2, p3}, Landroidx/room/CoroutinesRoom$Companion;->createFlow(Landroidx/room/RoomDatabase;Z[Ljava/lang/String;Ljava/util/concurrent/Callable;)LVg/e;
+    invoke-virtual {v0, p0, p1, p2, p3}, Landroidx/room/CoroutinesRoom$Companion;->createFlow(Landroidx/room/RoomDatabase;Z[Ljava/lang/String;Ljava/util/concurrent/Callable;)LYg/f;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final execute(Landroidx/room/RoomDatabase;ZLandroid/os/CancellationSignal;Ljava/util/concurrent/Callable;Lof/e;)Ljava/lang/Object;
+.method public static final execute(Landroidx/room/RoomDatabase;ZLandroid/os/CancellationSignal;Ljava/util/concurrent/Callable;Lrf/e;)Ljava/lang/Object;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -102,7 +102,7 @@
             "Landroid/os/CancellationSignal;",
             "Ljava/util/concurrent/Callable<",
             "TR;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TR;>;)",
             "Ljava/lang/Object;"
         }
@@ -121,14 +121,14 @@
 
     move-object v5, p4
 
-    invoke-virtual/range {v0 .. v5}, Landroidx/room/CoroutinesRoom$Companion;->execute(Landroidx/room/RoomDatabase;ZLandroid/os/CancellationSignal;Ljava/util/concurrent/Callable;Lof/e;)Ljava/lang/Object;
+    invoke-virtual/range {v0 .. v5}, Landroidx/room/CoroutinesRoom$Companion;->execute(Landroidx/room/RoomDatabase;ZLandroid/os/CancellationSignal;Ljava/util/concurrent/Callable;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final execute(Landroidx/room/RoomDatabase;ZLjava/util/concurrent/Callable;Lof/e;)Ljava/lang/Object;
+.method public static final execute(Landroidx/room/RoomDatabase;ZLjava/util/concurrent/Callable;Lrf/e;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -139,7 +139,7 @@
             "Z",
             "Ljava/util/concurrent/Callable<",
             "TR;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TR;>;)",
             "Ljava/lang/Object;"
         }
@@ -148,7 +148,7 @@
     .line 2
     sget-object v0, Landroidx/room/CoroutinesRoom;->Companion:Landroidx/room/CoroutinesRoom$Companion;
 
-    invoke-virtual {v0, p0, p1, p2, p3}, Landroidx/room/CoroutinesRoom$Companion;->execute(Landroidx/room/RoomDatabase;ZLjava/util/concurrent/Callable;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {v0, p0, p1, p2, p3}, Landroidx/room/CoroutinesRoom$Companion;->execute(Landroidx/room/RoomDatabase;ZLjava/util/concurrent/Callable;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

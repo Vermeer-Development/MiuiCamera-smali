@@ -12,7 +12,7 @@
         "Landroidx/savedstate/SavedStateRegistryOwner;",
         "Landroidx/lifecycle/ViewModelStoreOwner;",
         "T",
-        "Lkf/A;",
+        "Lnf/x;",
         "enableSavedStateHandles",
         "(Landroidx/savedstate/SavedStateRegistryOwner;)V",
         "savedStateRegistryOwner",
@@ -246,14 +246,16 @@
     .line 5
     invoke-virtual {v0, p0, p3}, Landroidx/lifecycle/SavedStateHandle$Companion;->createHandle(Landroid/os/Bundle;Landroid/os/Bundle;)Landroidx/lifecycle/SavedStateHandle;
 
-    move-result-object v0
+    move-result-object p0
 
     .line 6
     invoke-virtual {p1}, Landroidx/lifecycle/SavedStateHandlesVM;->getHandles()Ljava/util/Map;
 
-    move-result-object p0
+    move-result-object p1
 
-    invoke-interface {p0, p2, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p2, p0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-object p0
 
     :cond_0
     return-object v0

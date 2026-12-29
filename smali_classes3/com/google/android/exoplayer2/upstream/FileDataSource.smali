@@ -67,9 +67,9 @@
 
     invoke-direct {v1, v2, v3}, Ljava/io/RandomAccessFile;-><init>(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_0
-    .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_2
 
     return-object v1
 
@@ -79,16 +79,13 @@
     goto :goto_0
 
     :catch_1
-    move-exception p0
+    move-exception v1
 
     goto :goto_1
 
     :catch_2
-    move-exception v1
+    move-exception p0
 
-    goto :goto_2
-
-    :goto_0
     new-instance v0, Lcom/google/android/exoplayer2/upstream/FileDataSource$FileDataSourceException;
 
     const/16 v1, 0x7d0
@@ -97,14 +94,14 @@
 
     throw v0
 
-    :goto_1
+    :goto_0
     new-instance v1, Lcom/google/android/exoplayer2/upstream/FileDataSource$FileDataSourceException;
 
     invoke-direct {v1, p0, v0}, Lcom/google/android/exoplayer2/upstream/FileDataSource$FileDataSourceException;-><init>(Ljava/lang/Throwable;I)V
 
     throw v1
 
-    :goto_2
+    :goto_1
     invoke-virtual {p0}, Landroid/net/Uri;->getQuery()Ljava/lang/String;
 
     move-result-object v2
@@ -143,12 +140,12 @@
 
     if-eqz v2, :cond_0
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_0
     const/16 v0, 0x7d5
 
-    :goto_3
+    :goto_2
     invoke-direct {p0, v1, v0}, Lcom/google/android/exoplayer2/upstream/FileDataSource$FileDataSourceException;-><init>(Ljava/lang/Throwable;I)V
 
     throw p0
@@ -174,7 +171,7 @@
 
     const-string v6, ",fragment="
 
-    invoke-static {v4, v2, v5, v3, v6}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v2, v5, v3, v6}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -324,15 +321,7 @@
 
     sub-long/2addr v0, v2
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
-    :goto_0
     iput-wide v0, p0, Lcom/google/android/exoplayer2/upstream/FileDataSource;->bytesRemaining:J
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
@@ -364,7 +353,9 @@
 
     throw p0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Lcom/google/android/exoplayer2/upstream/FileDataSource$FileDataSourceException;
 
     const/16 v0, 0x7d0

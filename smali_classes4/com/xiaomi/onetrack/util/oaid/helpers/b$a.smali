@@ -66,233 +66,199 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 21
+    .locals 20
 
     new-instance v1, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v0, v1
+    const/4 v0, 0x0
 
-    const/4 v2, 0x0
+    const-string v2, "ASUS"
 
-    const-string v3, "ASUS"
+    const-string v3, "asus"
 
-    const-string v4, "asus"
-
-    invoke-direct {v1, v4, v2, v3}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v1, v3, v0, v2}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v1, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->a:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v2, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v1, v2
+    const/4 v0, 0x1
 
-    const/4 v3, 0x1
+    const-string v3, "HUAWEI"
 
-    const-string v4, "HUAWEI"
+    const-string v4, "huawei"
 
-    const-string v5, "huawei"
-
-    invoke-direct {v2, v5, v3, v4}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v2, v4, v0, v3}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v2, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->b:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v3, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v2, v3
+    const/4 v0, 0x2
 
-    const/4 v4, 0x2
+    const-string v4, "LENOVO"
 
-    const-string v5, "LENOVO"
+    const-string v5, "lenovo"
 
-    const-string v6, "lenovo"
-
-    invoke-direct {v3, v6, v4, v5}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v3, v5, v0, v4}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v3, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->c:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v4, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v3, v4
+    const/4 v0, 0x3
 
-    const/4 v5, 0x3
+    const-string v5, "MOTOLORA"
 
-    const-string v6, "MOTOLORA"
+    const-string v6, "motolora"
 
-    const-string v7, "motolora"
-
-    invoke-direct {v4, v7, v5, v6}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v4, v6, v0, v5}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v4, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->d:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v5, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v4, v5
+    const/4 v0, 0x4
 
-    const/4 v6, 0x4
+    const-string v6, "MEIZU"
 
-    const-string v7, "MEIZU"
+    const-string v7, "meizu"
 
-    const-string v8, "meizu"
-
-    invoke-direct {v5, v8, v6, v7}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v5, v7, v0, v6}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v5, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->e:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v6, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v5, v6
+    const/4 v0, 0x5
 
-    const/4 v7, 0x5
+    const-string v7, "OPPO"
 
-    const-string v8, "OPPO"
+    const-string v8, "oppo"
 
-    const-string v9, "oppo"
-
-    invoke-direct {v6, v9, v7, v8}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v6, v8, v0, v7}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v6, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->f:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v7, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v6, v7
+    const/4 v0, 0x6
 
-    const/4 v8, 0x6
+    const-string v8, "SAMSUNG"
 
-    const-string v9, "SAMSUNG"
+    const-string v9, "samsung"
 
-    const-string v10, "samsung"
-
-    invoke-direct {v7, v10, v8, v9}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v7, v9, v0, v8}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v7, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->g:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v8, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v7, v8
+    const/4 v0, 0x7
 
-    const/4 v9, 0x7
+    const-string v9, "NUBIA"
 
-    const-string v10, "NUBIA"
+    const-string v10, "numbia"
 
-    const-string v11, "numbia"
-
-    invoke-direct {v8, v11, v9, v10}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v8, v10, v0, v9}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v8, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->h:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v9, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v8, v9
+    const/16 v0, 0x8
 
-    const/16 v10, 0x8
+    const-string v10, "VIVO"
 
-    const-string v11, "VIVO"
+    const-string v11, "vivo"
 
-    const-string v12, "vivo"
-
-    invoke-direct {v9, v12, v10, v11}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v9, v11, v0, v10}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v9, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->i:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v10, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v9, v10
+    const/16 v0, 0x9
 
-    const/16 v11, 0x9
+    const-string v11, "XIAOMI"
 
-    const-string v12, "XIAOMI"
+    const-string v12, "xiaomi"
 
-    const-string v13, "xiaomi"
-
-    invoke-direct {v10, v13, v11, v12}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v10, v12, v0, v11}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v10, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->j:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v11, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v10, v11
+    const/16 v0, 0xa
 
-    const/16 v12, 0xa
+    const-string v12, "REDMI"
 
-    const-string v13, "REDMI"
+    const-string v13, "redmi"
 
-    const-string v14, "redmi"
-
-    invoke-direct {v11, v14, v12, v13}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v11, v13, v0, v12}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v11, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->k:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v12, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v11, v12
+    const/16 v0, 0xb
 
-    const/16 v13, 0xb
+    const-string v13, "BLACKSHARK"
 
-    const-string v14, "BLACKSHARK"
+    const-string v14, "blackshark"
 
-    const-string v15, "blackshark"
-
-    invoke-direct {v12, v15, v13, v14}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v12, v14, v0, v13}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v12, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->l:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v13, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v12, v13
+    const/16 v0, 0xc
 
-    const/16 v14, 0xc
+    const-string v14, "ONEPLUS"
 
-    const-string v15, "ONEPLUS"
+    const-string v15, "oneplus"
 
-    move-object/from16 v17, v0
-
-    const-string v0, "oneplus"
-
-    invoke-direct {v13, v0, v14, v15}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v13, v15, v0, v14}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
     sput-object v13, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->m:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    new-instance v0, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
+    new-instance v14, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v13, v0
-
-    const/16 v14, 0xd
+    const/16 v0, 0xd
 
     const-string v15, "ZTE"
 
-    move-object/from16 v18, v1
+    move-object/from16 v16, v1
 
     const-string v1, "zte"
 
-    invoke-direct {v0, v1, v14, v15}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v14, v1, v0, v15}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->n:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
+    sput-object v14, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->n:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    new-instance v0, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
+    new-instance v15, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object v14, v0
+    const/16 v0, 0xe
 
-    const/16 v1, 0xe
+    const-string v1, "FERRMEOS"
 
-    const-string v15, "FERRMEOS"
-
-    move-object/from16 v19, v2
+    move-object/from16 v17, v2
 
     const-string v2, "freemeos"
 
-    invoke-direct {v0, v2, v1, v15}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v15, v2, v0, v1}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->o:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
+    sput-object v15, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->o:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     new-instance v0, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
-
-    move-object v15, v0
 
     const/16 v1, 0xf
 
     const-string v2, "SSUI"
 
-    move-object/from16 v20, v3
+    move-object/from16 v18, v3
 
     const-string v3, "ssui"
 
@@ -300,29 +266,31 @@
 
     sput-object v0, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->p:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    new-instance v0, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
+    new-instance v1, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object/from16 v16, v0
+    const/16 v2, 0x10
 
-    const/16 v1, 0x10
+    const-string v3, "HONOR"
 
-    const-string v2, "HONOR"
+    move-object/from16 v19, v0
 
-    const-string v3, "honor"
+    const-string v0, "honor"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    invoke-direct {v1, v0, v2, v3}, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->q:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
+    sput-object v1, Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;->q:Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
-    move-object/from16 v0, v17
+    move-object/from16 v2, v17
 
-    move-object/from16 v1, v18
+    move-object/from16 v3, v18
 
-    move-object/from16 v2, v19
+    move-object/from16 v17, v1
 
-    move-object/from16 v3, v20
+    move-object/from16 v1, v16
 
-    filled-new-array/range {v0 .. v16}, [Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
+    move-object/from16 v16, v19
+
+    filled-new-array/range {v1 .. v17}, [Lcom/xiaomi/onetrack/util/oaid/helpers/b$a;
 
     move-result-object v0
 

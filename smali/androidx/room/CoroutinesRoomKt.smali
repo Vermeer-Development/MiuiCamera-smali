@@ -10,9 +10,9 @@
     }
     d2 = {
         "Landroidx/room/RoomDatabase;",
-        "LSg/B;",
+        "LVg/B;",
         "getQueryDispatcher",
-        "(Landroidx/room/RoomDatabase;)LSg/B;",
+        "(Landroidx/room/RoomDatabase;)LVg/B;",
         "getTransactionDispatcher",
         "transactionDispatcher",
         "room-ktx_release"
@@ -28,7 +28,7 @@
 
 
 # direct methods
-.method public static final getQueryDispatcher(Landroidx/room/RoomDatabase;)LSg/B;
+.method public static final getQueryDispatcher(Landroidx/room/RoomDatabase;)LVg/B;
     .locals 3
     .annotation build Landroidx/annotation/RestrictTo;
         value = {
@@ -52,19 +52,19 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LA3/o2;->c(Ljava/util/concurrent/Executor;)LSg/B;
+    invoke-static {p0}, LGc/h;->f(Ljava/util/concurrent/Executor;)LVg/B;
 
     move-result-object v2
 
     invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_0
-    check-cast v2, LSg/B;
+    check-cast v2, LVg/B;
 
     return-object v2
 .end method
 
-.method public static final getTransactionDispatcher(Landroidx/room/RoomDatabase;)LSg/B;
+.method public static final getTransactionDispatcher(Landroidx/room/RoomDatabase;)LVg/B;
     .locals 3
 
     invoke-virtual {p0}, Landroidx/room/RoomDatabase;->getBackingFieldMap()Ljava/util/Map;
@@ -83,14 +83,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LA3/o2;->c(Ljava/util/concurrent/Executor;)LSg/B;
+    invoke-static {p0}, LGc/h;->f(Ljava/util/concurrent/Executor;)LVg/B;
 
     move-result-object v2
 
     invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_0
-    check-cast v2, LSg/B;
+    check-cast v2, LVg/B;
 
     return-object v2
 .end method

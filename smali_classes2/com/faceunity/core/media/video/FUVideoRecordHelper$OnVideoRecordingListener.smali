@@ -20,7 +20,7 @@
     d2 = {
         "Lcom/faceunity/core/media/video/FUVideoRecordHelper$OnVideoRecordingListener;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "onPrepared",
         "()V",
         "",

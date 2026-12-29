@@ -1,175 +1,106 @@
-.class public final enum LRe/a;
-.super Ljava/lang/Enum;
+.class public final synthetic LRe/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Enum<",
-        "LRe/a;",
-        ">;"
-    }
-.end annotation
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final enum a:LRe/a;
+# instance fields
+.field public final synthetic a:I
 
-.field public static final enum b:LRe/a;
-
-.field public static final enum c:LRe/a;
-
-.field public static final enum d:LRe/a;
-
-.field public static final enum e:LRe/a;
-
-.field public static final enum f:LRe/a;
-
-.field public static final enum g:LRe/a;
-
-.field public static final enum h:LRe/a;
-
-.field public static final enum i:LRe/a;
-
-.field public static final synthetic j:[LRe/a;
+.field public final synthetic b:LRe/h;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 11
+.method public synthetic constructor <init>(LRe/h;I)V
+    .locals 0
 
-    new-instance v0, LRe/a;
+    iput p2, p0, LRe/a;->a:I
 
-    const-string v1, "ANIMATION_NONE"
+    iput-object p1, p0, LRe/a;->b:LRe/h;
 
-    const/4 v2, 0x0
-
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v0, LRe/a;->a:LRe/a;
-
-    new-instance v1, LRe/a;
-
-    const-string v2, "ANIMATION_MODULE_SWITCH"
-
-    const/4 v3, 0x1
-
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v1, LRe/a;->b:LRe/a;
-
-    new-instance v2, LRe/a;
-
-    const-string v3, "ANIMATION_NORMAL_CAPTURE"
-
-    const/4 v4, 0x2
-
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v2, LRe/a;->c:LRe/a;
-
-    new-instance v3, LRe/a;
-
-    const-string v4, "ANIMATION_NIGHT_CAPTURE"
-
-    const/4 v5, 0x3
-
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v3, LRe/a;->d:LRe/a;
-
-    new-instance v4, LRe/a;
-
-    const-string v5, "ANIMATION_LONG_EXPOSURE_CAPTURE"
-
-    const/4 v6, 0x4
-
-    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v4, LRe/a;->e:LRe/a;
-
-    new-instance v5, LRe/a;
-
-    const-string v6, "ANIMATION_LAST_FRAME_BLUR"
-
-    const/4 v7, 0x5
-
-    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v5, LRe/a;->f:LRe/a;
-
-    new-instance v6, LRe/a;
-
-    const-string v7, "ANIMATION_REAL_TIME_BLUR"
-
-    const/4 v8, 0x6
-
-    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v6, LRe/a;->g:LRe/a;
-
-    new-instance v7, LRe/a;
-
-    const-string v8, "ANIMATION_JUMP_GALLERY"
-
-    const/4 v9, 0x7
-
-    invoke-direct {v7, v8, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v7, LRe/a;->h:LRe/a;
-
-    new-instance v8, LRe/a;
-
-    const-string v9, "ANIMATION_RECORD_CAPTURE"
-
-    const/16 v10, 0x8
-
-    invoke-direct {v8, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v8, LRe/a;->i:LRe/a;
-
-    filled-new-array/range {v0 .. v8}, [LRe/a;
-
-    move-result-object v0
-
-    sput-object v0, LRe/a;->j:[LRe/a;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 0
 
-    const/4 p0, 0x0
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    iget v0, p0, LRe/a;->a:I
+
+    packed-switch v0, :pswitch_data_0
+
+    iget-object p0, p0, LRe/a;->b:LRe/h;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const-string v0, "RenderEngine::setPreviewSize"
+
+    invoke-static {v0}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
+    iget-object v0, p0, LRe/h;->p:Ljava/lang/Object;
+
+    monitor-enter v0
+
+    :try_start_0
+    iget-boolean v1, p0, LRe/h;->Q:Z
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {p0}, LRe/h;->g()V
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_1
+
+    :cond_0
+    :goto_0
+    invoke-virtual {p0}, LRe/h;->f()V
+
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    return-void
+
+    :goto_1
+    :try_start_1
+    monitor-exit v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     throw p0
-.end method
 
-.method public static valueOf(Ljava/lang/String;)LRe/a;
-    .locals 1
+    :pswitch_0
+    iget-object p0, p0, LRe/a;->b:LRe/h;
 
-    const-class v0, LRe/a;
+    iget-object p0, p0, LRe/h;->G:Ldf/s;
 
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object p0
+    const-string v0, "setFrameCountThreshold:0"
 
-    check-cast p0, LRe/a;
+    const-string v1, "PreviewRenderer"
 
-    return-object p0
-.end method
+    invoke-static {v1, v0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-.method public static values()[LRe/a;
-    .locals 1
+    const/4 v0, 0x0
 
-    sget-object v0, LRe/a;->j:[LRe/a;
+    iput v0, p0, Ldf/s;->l:I
 
-    invoke-virtual {v0}, [LRe/a;->clone()Ljava/lang/Object;
+    return-void
 
-    move-result-object v0
-
-    check-cast v0, [LRe/a;
-
-    return-object v0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

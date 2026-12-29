@@ -40,7 +40,7 @@
 
     const-string p0, ""
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string v0, "["
@@ -48,11 +48,10 @@
     const-string v1, "] "
 
     .line 32
-    invoke-static {v0, p0, v1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -63,7 +62,7 @@
     const-string v0, ""
 
     .line 2
-    invoke-static {p1, v0}, LA/T;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LM4/w;->g(ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -100,26 +99,25 @@
     if-eqz p1, :cond_2
 
     .line 6
-    invoke-static {v3, p0, v2, v0, v1}, LFa/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, p0, v2, v0, v1}, LC3/A2;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     .line 7
     :cond_2
     const-string p1, "]["
 
     .line 8
-    invoke-static {v3, p0, v2, v0, p1}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, p0, v2, v0, p1}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
     .line 9
-    invoke-static {p0, p2, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method

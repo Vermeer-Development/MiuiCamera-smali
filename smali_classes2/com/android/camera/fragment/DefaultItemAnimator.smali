@@ -295,100 +295,112 @@
     return p0
 
     :cond_0
-    iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    move-object v0, p0
 
-    invoke-virtual {v0}, Landroid/view/View;->getTranslationX()F
+    move-object v1, p1
 
-    move-result v0
+    move v2, p3
 
-    iget-object v1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    move v3, p4
 
-    invoke-virtual {v1}, Landroid/view/View;->getTranslationY()F
+    move v4, p5
 
-    move-result v1
+    move v5, p6
 
-    iget-object v2, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object p0, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-virtual {v2}, Landroid/view/View;->getAlpha()F
+    invoke-virtual {p0}, Landroid/view/View;->getTranslationX()F
 
-    move-result v2
+    move-result p0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/DefaultItemAnimator;->c(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+    iget-object p1, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    sub-int v3, p5, p3
+    invoke-virtual {p1}, Landroid/view/View;->getTranslationY()F
 
-    int-to-float v3, v3
+    move-result p1
 
-    sub-float/2addr v3, v0
+    iget-object p3, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    float-to-int v3, v3
+    invoke-virtual {p3}, Landroid/view/View;->getAlpha()F
 
-    sub-int v4, p6, p4
+    move-result p3
 
-    int-to-float v4, v4
+    invoke-virtual {v0, v1}, Lcom/android/camera/fragment/DefaultItemAnimator;->c(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
-    sub-float/2addr v4, v1
+    sub-int p5, v4, v2
 
-    float-to-int v4, v4
+    int-to-float p4, p5
 
-    iget-object v5, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    sub-float/2addr p4, p0
 
-    invoke-virtual {v5, v0}, Landroid/view/View;->setTranslationX(F)V
+    float-to-int p4, p4
 
-    iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    sub-int p6, v5, v3
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setTranslationY(F)V
+    int-to-float p5, p6
 
-    iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    sub-float/2addr p5, p1
 
-    invoke-virtual {v0, v2}, Landroid/view/View;->setAlpha(F)V
+    float-to-int p5, p5
+
+    iget-object p6, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {p6, p0}, Landroid/view/View;->setTranslationX(F)V
+
+    iget-object p0, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationY(F)V
+
+    iget-object p0, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-virtual {p0, p3}, Landroid/view/View;->setAlpha(F)V
 
     if-eqz p2, :cond_1
 
-    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/DefaultItemAnimator;->c(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
+    invoke-virtual {v0, p2}, Lcom/android/camera/fragment/DefaultItemAnimator;->c(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
-    iget-object v0, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object p0, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    neg-int v1, v3
+    neg-int p1, p4
 
-    int-to-float v1, v1
+    int-to-float p1, p1
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setTranslationX(F)V
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationX(F)V
 
-    iget-object v0, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object p0, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    neg-int v1, v4
+    neg-int p1, p5
 
-    int-to-float v1, v1
+    int-to-float p1, p1
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setTranslationY(F)V
+    invoke-virtual {p0, p1}, Landroid/view/View;->setTranslationY(F)V
 
-    iget-object v0, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+    iget-object p0, p2, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    const/4 v1, 0x0
+    const/4 p1, 0x0
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
     :cond_1
-    iget-object p0, p0, Lcom/android/camera/fragment/DefaultItemAnimator;->d:Ljava/util/ArrayList;
+    iget-object p0, v0, Lcom/android/camera/fragment/DefaultItemAnimator;->d:Ljava/util/ArrayList;
 
-    new-instance v0, Lcom/android/camera/fragment/DefaultItemAnimator$d;
+    new-instance p1, Lcom/android/camera/fragment/DefaultItemAnimator$d;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, v0, Lcom/android/camera/fragment/DefaultItemAnimator$d;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    iput-object v1, p1, Lcom/android/camera/fragment/DefaultItemAnimator$d;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    iput-object p2, v0, Lcom/android/camera/fragment/DefaultItemAnimator$d;->b:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    iput-object p2, p1, Lcom/android/camera/fragment/DefaultItemAnimator$d;->b:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    iput p3, v0, Lcom/android/camera/fragment/DefaultItemAnimator$d;->c:I
+    iput v2, p1, Lcom/android/camera/fragment/DefaultItemAnimator$d;->c:I
 
-    iput p4, v0, Lcom/android/camera/fragment/DefaultItemAnimator$d;->d:I
+    iput v3, p1, Lcom/android/camera/fragment/DefaultItemAnimator$d;->d:I
 
-    iput p5, v0, Lcom/android/camera/fragment/DefaultItemAnimator$d;->e:I
+    iput v4, p1, Lcom/android/camera/fragment/DefaultItemAnimator$d;->e:I
 
-    iput p6, v0, Lcom/android/camera/fragment/DefaultItemAnimator$d;->f:I
+    iput v5, p1, Lcom/android/camera/fragment/DefaultItemAnimator$d;->f:I
 
-    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     const/4 p0, 0x1
 
@@ -611,13 +623,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1371,13 +1382,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1416,7 +1426,7 @@
 
     if-eqz v5, :cond_0
 
-    return-void
+    goto/16 :goto_6
 
     :cond_0
     invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
@@ -1460,9 +1470,9 @@
 
     move-result-object v12
 
-    new-instance v13, Lcom/android/camera/fragment/i;
+    new-instance v13, Lcom/android/camera/fragment/k;
 
-    invoke-direct {v13, v10, v11, v9, p0}, Lcom/android/camera/fragment/i;-><init>(Landroid/view/View;Landroid/view/ViewPropertyAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Lcom/android/camera/fragment/DefaultItemAnimator;)V
+    invoke-direct {v13, v10, v11, v9, p0}, Lcom/android/camera/fragment/k;-><init>(Landroid/view/View;Landroid/view/ViewPropertyAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Lcom/android/camera/fragment/DefaultItemAnimator;)V
 
     invoke-virtual {v12, v13}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
@@ -1592,7 +1602,7 @@
     :cond_6
     invoke-virtual {v4}, Lcom/android/camera/fragment/DefaultItemAnimator$c;->run()V
 
-    goto :goto_6
+    return-void
 
     :cond_7
     :goto_3

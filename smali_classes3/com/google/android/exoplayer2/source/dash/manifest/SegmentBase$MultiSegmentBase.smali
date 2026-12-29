@@ -44,7 +44,7 @@
 
 # direct methods
 .method public constructor <init>(Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;JJJJLjava/util/List;JJJ)V
-    .locals 3
+    .locals 0
     .param p1    # Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -64,33 +64,21 @@
         }
     .end annotation
 
-    move-object v0, p0
-
     invoke-direct/range {p0 .. p5}, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase;-><init>(Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;JJ)V
 
-    move-wide v1, p6
+    iput-wide p6, p0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->startNumber:J
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->startNumber:J
+    iput-wide p8, p0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->duration:J
 
-    move-wide v1, p8
+    iput-object p10, p0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->segmentTimeline:Ljava/util/List;
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->duration:J
+    iput-wide p11, p0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->availabilityTimeOffsetUs:J
 
-    move-object v1, p10
+    iput-wide p13, p0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->timeShiftBufferDepthUs:J
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->segmentTimeline:Ljava/util/List;
+    move-wide p1, p15
 
-    move-wide v1, p11
-
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->availabilityTimeOffsetUs:J
-
-    move-wide/from16 v1, p13
-
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->timeShiftBufferDepthUs:J
-
-    move-wide/from16 v1, p15
-
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->periodStartUnixTimeUs:J
+    iput-wide p1, p0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->periodStartUnixTimeUs:J
 
     return-void
 .end method
@@ -303,7 +291,7 @@
 
     sub-long/2addr p3, p0
 
-    goto :goto_0
+    return-wide p3
 
     :cond_1
     iget-wide p1, p0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->duration:J
@@ -312,10 +300,9 @@
 
     iget-wide p3, p0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase;->timescale:J
 
-    div-long p3, p1, p3
+    div-long/2addr p1, p3
 
-    :goto_0
-    return-wide p3
+    return-wide p1
 .end method
 
 .method public getSegmentNum(JJ)J
@@ -335,7 +322,7 @@
 
     if-nez v2, :cond_0
 
-    return-wide v0
+    goto :goto_0
 
     :cond_0
     iget-object v2, p0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->segmentTimeline:Ljava/util/List;
@@ -364,7 +351,8 @@
 
     if-gez p0, :cond_1
 
-    goto :goto_0
+    :goto_0
+    return-wide v0
 
     :cond_1
     const-wide/16 v5, -0x1
@@ -373,9 +361,7 @@
 
     if-nez p0, :cond_2
 
-    move-wide v0, p1
-
-    goto :goto_0
+    return-wide p1
 
     :cond_2
     add-long/2addr v0, p3
@@ -384,10 +370,9 @@
 
     invoke-static {p1, p2, v0, v1}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide v0
+    move-result-wide p0
 
-    :goto_0
-    return-wide v0
+    return-wide p0
 
     :cond_3
     add-long/2addr p3, v0
@@ -438,7 +423,7 @@
 
     if-nez p0, :cond_7
 
-    move-wide p3, v5
+    return-wide v5
 
     :cond_7
     return-wide p3
@@ -509,11 +494,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

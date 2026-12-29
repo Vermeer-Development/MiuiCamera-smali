@@ -28,7 +28,7 @@
         "registerCallback",
         "(Landroidx/room/IMultiInstanceInvalidationCallback;Ljava/lang/String;)I",
         "clientId",
-        "Lkf/A;",
+        "Lnf/x;",
         "unregisterCallback",
         "(Landroidx/room/IMultiInstanceInvalidationCallback;I)V",
         "",
@@ -232,7 +232,7 @@
 
     invoke-virtual {p0}, Landroid/os/RemoteCallbackList;->finishBroadcast()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_0
 

@@ -45,13 +45,13 @@
 
     invoke-virtual {v1, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
-    iget-object p0, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->H:Lq5/a;
+    iget-object p0, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->H:Ls5/a;
 
-    invoke-virtual {p0}, Lq5/a;->a()Lkf/j;
+    invoke-virtual {p0}, Ls5/a;->a()Lnf/h;
 
     move-result-object p0
 
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result v1
 
@@ -63,7 +63,7 @@
 
     if-nez v1, :cond_6
 
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result v1
 
@@ -72,7 +72,7 @@
     goto/16 :goto_3
 
     :cond_0
-    iget-object p0, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->H:Lq5/a;
+    iget-object p0, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->H:Ls5/a;
 
     invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
@@ -84,7 +84,7 @@
 
     check-cast v5, Landroid/app/Activity;
 
-    invoke-static {v5}, Ls0/e;->f(Landroid/app/Activity;)I
+    invoke-static {v5}, Lu0/d;->f(Landroid/app/Activity;)I
 
     move-result v5
 
@@ -96,14 +96,14 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance p0, Lkf/j;
+    new-instance p0, Lnf/h;
 
-    invoke-direct {p0, v6, v6}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p0, v6, v6}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     goto/16 :goto_2
 
     :cond_1
-    iget-object v1, p0, Lq5/a;->c:Landroid/graphics/Rect;
+    iget-object v1, p0, Ls5/a;->c:Landroid/graphics/Rect;
 
     if-eqz v5, :cond_5
 
@@ -126,7 +126,7 @@
     goto/16 :goto_1
 
     :cond_2
-    iget v5, p0, Lq5/a;->e:F
+    iget v5, p0, Ls5/a;->e:F
 
     invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
 
@@ -138,7 +138,7 @@
 
     float-to-int v5, v5
 
-    iget v6, p0, Lq5/a;->f:F
+    iget v6, p0, Ls5/a;->f:F
 
     invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
 
@@ -156,14 +156,14 @@
 
     sub-int/2addr v1, v6
 
-    iget p0, p0, Lq5/a;->g:I
+    iget p0, p0, Ls5/a;->g:I
 
     sub-int/2addr v1, p0
 
     goto :goto_1
 
     :cond_3
-    iget v5, p0, Lq5/a;->e:F
+    iget v5, p0, Ls5/a;->e:F
 
     invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
 
@@ -175,7 +175,7 @@
 
     float-to-int v5, v5
 
-    iget v6, p0, Lq5/a;->f:F
+    iget v6, p0, Ls5/a;->f:F
 
     invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
 
@@ -193,7 +193,7 @@
 
     sub-int/2addr v7, v5
 
-    iget v5, p0, Lq5/a;->g:I
+    iget v5, p0, Ls5/a;->g:I
 
     sub-int v5, v7, v5
 
@@ -203,7 +203,7 @@
 
     sub-int/2addr v1, v6
 
-    iget p0, p0, Lq5/a;->g:I
+    iget p0, p0, Ls5/a;->g:I
 
     sub-int p0, v1, p0
 
@@ -215,7 +215,7 @@
     goto :goto_1
 
     :cond_4
-    iget v5, p0, Lq5/a;->e:F
+    iget v5, p0, Ls5/a;->e:F
 
     invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
 
@@ -227,7 +227,7 @@
 
     float-to-int v5, v5
 
-    iget v6, p0, Lq5/a;->f:F
+    iget v6, p0, Ls5/a;->f:F
 
     invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
 
@@ -245,7 +245,7 @@
 
     sub-int/2addr v1, v5
 
-    iget p0, p0, Lq5/a;->g:I
+    iget p0, p0, Ls5/a;->g:I
 
     sub-int v5, v1, p0
 
@@ -254,7 +254,7 @@
     goto :goto_1
 
     :cond_5
-    iget v5, p0, Lq5/a;->e:F
+    iget v5, p0, Ls5/a;->e:F
 
     invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
 
@@ -266,7 +266,7 @@
 
     float-to-int v5, v5
 
-    iget p0, p0, Lq5/a;->f:F
+    iget p0, p0, Ls5/a;->f:F
 
     invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
 
@@ -281,7 +281,7 @@
     goto :goto_0
 
     :goto_1
-    new-instance p0, Lkf/j;
+    new-instance p0, Lnf/h;
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -291,10 +291,10 @@
 
     move-result-object v5
 
-    invoke-direct {p0, v1, v5}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p0, v1, v5}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     :goto_2
-    iget-object v1, p0, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v1, p0, Lnf/h;->a:Ljava/lang/Object;
 
     check-cast v1, Ljava/lang/Integer;
 
@@ -302,7 +302,7 @@
 
     move-result v1
 
-    iget-object v5, p0, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v5, p0, Lnf/h;->b:Ljava/lang/Object;
 
     check-cast v5, Ljava/lang/Integer;
 
@@ -330,7 +330,7 @@
 
     :cond_6
     :goto_3
-    iget-object v1, p0, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v1, p0, Lnf/h;->a:Ljava/lang/Object;
 
     check-cast v1, Ljava/lang/Integer;
 
@@ -338,7 +338,7 @@
 
     move-result v1
 
-    iget-object v5, p0, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v5, p0, Lnf/h;->b:Ljava/lang/Object;
 
     check-cast v5, Ljava/lang/Integer;
 
@@ -369,23 +369,23 @@
 
     if-eqz p0, :cond_8
 
-    invoke-static {}, Ls0/e;->t()Z
+    invoke-static {}, Lu0/d;->t()Z
 
     move-result p0
 
     if-eqz p0, :cond_7
 
-    iget-object p0, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->H:Lq5/a;
+    iget-object p0, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->H:Ls5/a;
 
-    invoke-virtual {p0}, Lq5/a;->d()V
+    invoke-virtual {p0}, Ls5/a;->d()V
 
-    iget-object p0, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->H:Lq5/a;
+    iget-object p0, v0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->H:Ls5/a;
 
-    invoke-virtual {p0}, Lq5/a;->a()Lkf/j;
+    invoke-virtual {p0}, Ls5/a;->a()Lnf/h;
 
     move-result-object p0
 
-    iget-object v1, p0, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v1, p0, Lnf/h;->a:Ljava/lang/Object;
 
     check-cast v1, Ljava/lang/Integer;
 
@@ -393,7 +393,7 @@
 
     move-result v1
 
-    iget-object p0, p0, Lkf/j;->b:Ljava/lang/Object;
+    iget-object p0, p0, Lnf/h;->b:Ljava/lang/Object;
 
     check-cast p0, Ljava/lang/Integer;
 
@@ -403,7 +403,7 @@
 
     invoke-virtual {v0, v1, p0}, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->n(II)V
 
-    goto :goto_5
+    return-void
 
     :cond_7
     const/4 p0, -0x1
@@ -415,6 +415,5 @@
     invoke-virtual {v0}, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->s()V
 
     :cond_8
-    :goto_5
     return-void
 .end method

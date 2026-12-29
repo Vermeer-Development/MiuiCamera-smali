@@ -100,7 +100,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception v0
@@ -118,6 +118,5 @@
     throw p0
 
     :cond_0
-    :goto_0
     return-void
 .end method

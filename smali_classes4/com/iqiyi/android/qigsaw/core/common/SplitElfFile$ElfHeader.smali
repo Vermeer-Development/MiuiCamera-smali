@@ -246,7 +246,7 @@
     const-string v2, "bad elf version: "
 
     .line 16
-    invoke-static {p1, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 

@@ -81,7 +81,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Lcom/google/android/exoplayer2/RenderersFactory;Lcom/google/android/exoplayer2/trackselection/TrackSelector;Lcom/google/android/exoplayer2/source/MediaSource$Factory;Lcom/google/android/exoplayer2/LoadControl;Lcom/google/android/exoplayer2/upstream/BandwidthMeter;Lcom/google/android/exoplayer2/analytics/AnalyticsCollector;)V
-    .locals 9
+    .locals 8
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
@@ -89,29 +89,25 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 10
-    new-instance v8, Lcom/google/android/exoplayer2/ExoPlayer$Builder;
-
-    move-object v0, v8
+    new-instance v0, Lcom/google/android/exoplayer2/ExoPlayer$Builder;
 
     move-object v1, p1
 
     move-object v2, p2
 
-    move-object v3, p4
-
     move-object v4, p3
+
+    move-object v3, p4
 
     move-object v5, p5
 
     move-object v6, p6
 
-    move-object/from16 v7, p7
+    move-object v7, p7
 
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/ExoPlayer$Builder;-><init>(Landroid/content/Context;Lcom/google/android/exoplayer2/RenderersFactory;Lcom/google/android/exoplayer2/source/MediaSource$Factory;Lcom/google/android/exoplayer2/trackselection/TrackSelector;Lcom/google/android/exoplayer2/LoadControl;Lcom/google/android/exoplayer2/upstream/BandwidthMeter;Lcom/google/android/exoplayer2/analytics/AnalyticsCollector;)V
 
-    move-object v0, p0
-
-    iput-object v8, v0, Lcom/google/android/exoplayer2/SimpleExoPlayer$Builder;->wrappedBuilder:Lcom/google/android/exoplayer2/ExoPlayer$Builder;
+    iput-object v0, p0, Lcom/google/android/exoplayer2/SimpleExoPlayer$Builder;->wrappedBuilder:Lcom/google/android/exoplayer2/ExoPlayer$Builder;
 
     return-void
 .end method

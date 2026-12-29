@@ -246,7 +246,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
@@ -257,7 +257,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -274,7 +273,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
@@ -285,7 +284,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -302,7 +300,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
@@ -313,6 +311,5 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method

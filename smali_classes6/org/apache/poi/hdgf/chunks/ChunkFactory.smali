@@ -146,7 +146,7 @@
     goto :goto_0
 
     :cond_3
-    const-string/jumbo v4, "start"
+    const-string v4, "start"
 
     invoke-virtual {v2, v4}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
@@ -201,7 +201,7 @@
 
     move-result v7
 
-    const-string/jumbo v8, "\uffff"
+    const-string v8, "\uffff"
 
     invoke-virtual {v6, v8}, Ljava/util/StringTokenizer;->nextToken(Ljava/lang/String;)Ljava/lang/String;
 
@@ -422,7 +422,7 @@
 
     const-string v7, " there\'s then no space for the trailer in the data ("
 
-    invoke-static {v2, v4, v7}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v4, v7}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v7
 
@@ -465,7 +465,7 @@
 
     const-string v8, " there\'s then no space for the separator in the data ("
 
-    invoke-static {v2, v4, v8}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v4, v8}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 

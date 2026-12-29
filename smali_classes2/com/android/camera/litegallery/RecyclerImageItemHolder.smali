@@ -25,7 +25,7 @@
 .end method
 
 .method public final c(Lcom/android/camera/litegallery/a;)V
-    .locals 2
+    .locals 1
 
     invoke-super {p0, p1}, Lcom/android/camera/litegallery/RecyclerBaseItemHolder;->c(Lcom/android/camera/litegallery/a;)V
 
@@ -35,40 +35,16 @@
 
     iget-object p0, p0, Lcom/android/camera/litegallery/RecyclerImageItemHolder;->g:Landroid/widget/ImageView;
 
-    iget p1, p1, Lcom/android/camera/litegallery/a;->b:I
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const/4 v0, 0x0
+    const/4 p1, 0x0
 
-    if-nez p1, :cond_0
+    sget-object v0, Lo3/l;->a:Ljava/lang/String;
 
-    sget-object p1, Lm3/l;->a:Ljava/lang/String;
-
-    goto :goto_0
-
-    :cond_0
-    sget-object v1, Lm3/l;->b:Landroid/util/SparseArray;
-
-    invoke-virtual {v1, p1, v0}, Landroid/util/SparseArray;->get(ILjava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    move-object v0, p1
-
-    check-cast v0, Landroid/graphics/drawable/Drawable;
-
-    :goto_0
-    invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    if-nez v0, :cond_1
+    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     const/4 p1, 0x4
 
-    goto :goto_1
-
-    :cond_1
-    const/4 p1, 0x0
-
-    :goto_1
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setVisibility(I)V
 
     return-void

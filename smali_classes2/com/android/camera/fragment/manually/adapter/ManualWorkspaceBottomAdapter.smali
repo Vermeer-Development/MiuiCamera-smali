@@ -31,7 +31,7 @@
 
     invoke-virtual {p1, v1}, Landroid/widget/TextView;->setSelected(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1, v1}, Landroid/widget/TextView;->setSingleLine(Z)V
@@ -46,7 +46,6 @@
 
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setSelected(Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -138,7 +137,7 @@
 
     check-cast p2, Landroidx/recyclerview/widget/RecyclerView$LayoutParams;
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v3
 
@@ -218,7 +217,7 @@
 
     move-result-object p0
 
-    invoke-static {v0, p0}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v0, p0}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -234,7 +233,7 @@
 
     invoke-virtual {v0, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    const p0, 0x7f140cde
+    const p0, 0x7f140dc4
 
     invoke-virtual {v1, p0}, Landroid/widget/TextView;->setText(I)V
 
@@ -482,7 +481,7 @@
 
     .line 11
     :cond_1
-    invoke-static {v0}, LM/i;->i(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->i(Landroid/view/View;)V
 
     .line 12
     new-instance p0, Lcom/android/camera/fragment/CommonRecyclerViewHolder;

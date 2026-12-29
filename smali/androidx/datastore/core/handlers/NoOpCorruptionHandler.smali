@@ -31,7 +31,7 @@
         "Landroidx/datastore/core/CorruptionException;",
         "ex",
         "handleCorruption",
-        "(Landroidx/datastore/core/CorruptionException;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/datastore/core/CorruptionException;Lrf/e;)Ljava/lang/Object;",
         "datastore-core_release"
     }
     k = 0x1
@@ -55,13 +55,13 @@
 
 
 # virtual methods
-.method public handleCorruption(Landroidx/datastore/core/CorruptionException;Lof/e;)Ljava/lang/Object;
+.method public handleCorruption(Landroidx/datastore/core/CorruptionException;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/datastore/core/CorruptionException;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }

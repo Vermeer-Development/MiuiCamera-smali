@@ -237,7 +237,7 @@
     :goto_0
     int-to-float p0, v0
 
-    goto :goto_1
+    return p0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/tooltip/TooltipDrawable;->displayFrame:Landroid/graphics/Rect;
@@ -287,7 +287,6 @@
     :cond_1
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 

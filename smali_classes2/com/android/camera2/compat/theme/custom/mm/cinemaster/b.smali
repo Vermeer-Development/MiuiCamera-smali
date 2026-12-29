@@ -7,20 +7,40 @@
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;
 
-.field public final synthetic b:Ljava/util/ArrayList;
+.field public final synthetic b:I
+
+.field public final synthetic c:I
+
+.field public final synthetic d:Z
+
+.field public final synthetic e:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/adapter/CineManuallyAdapter;
+
+.field public final synthetic f:Ljava/util/Optional;
+
+.field public final synthetic g:Lcom/android/camera/data/data/c;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/util/ArrayList;)V
+.method public synthetic constructor <init>(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;IIZLcom/android/camera2/compat/theme/custom/mm/cinemaster/adapter/CineManuallyAdapter;Ljava/util/Optional;Lcom/android/camera/data/data/c;)V
     .locals 0
 
-    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->a:I
-
-    iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->b:Ljava/util/ArrayList;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->a:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;
+
+    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->b:I
+
+    iput p3, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->c:I
+
+    iput-boolean p4, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->d:Z
+
+    iput-object p5, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->e:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/adapter/CineManuallyAdapter;
+
+    iput-object p6, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->f:Ljava/util/Optional;
+
+    iput-object p7, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->g:Lcom/android/camera/data/data/c;
 
     return-void
 .end method
@@ -28,33 +48,27 @@
 
 # virtual methods
 .method public final accept(Ljava/lang/Object;)V
-    .locals 1
+    .locals 8
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->a:I
+    move-object v7, p1
 
-    packed-switch v0, :pswitch_data_0
+    check-cast v7, LX3/d0;
 
-    check-cast p1, LV3/v0;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->a:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->b:Ljava/util/ArrayList;
+    iget-object v4, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->e:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/adapter/CineManuallyAdapter;
 
-    invoke-interface {p1, p0}, LV3/v0;->U4(Ljava/util/List;)V
+    iget-object v5, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->f:Ljava/util/Optional;
+
+    iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->b:I
+
+    iget v2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->c:I
+
+    iget-boolean v3, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->d:Z
+
+    iget-object v6, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->g:Lcom/android/camera/data/data/c;
+
+    invoke-static/range {v0 .. v7}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;->Xi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;IIZLcom/android/camera2/compat/theme/custom/mm/cinemaster/adapter/CineManuallyAdapter;Ljava/util/Optional;Lcom/android/camera/data/data/c;LX3/d0;)V
 
     return-void
-
-    :pswitch_0
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/b;->b:Ljava/util/ArrayList;
-
-    check-cast p1, LV3/v0;
-
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;->Oi(Ljava/util/ArrayList;LV3/v0;)V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

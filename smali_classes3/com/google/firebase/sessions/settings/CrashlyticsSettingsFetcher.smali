@@ -16,12 +16,12 @@
         "headerOptions",
         "Lkotlin/Function2;",
         "Lorg/json/JSONObject;",
-        "Lof/e;",
-        "Lkf/A;",
+        "Lrf/e;",
+        "Lnf/x;",
         "onSuccess",
         "onFailure",
         "doConfigFetch",
-        "(Ljava/util/Map;Lzf/p;Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/util/Map;LCf/p;LCf/p;Lrf/e;)Ljava/lang/Object;",
         "com.google.firebase-firebase-sessions"
     }
     k = 0x1
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public abstract doConfigFetch(Ljava/util/Map;Lzf/p;Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public abstract doConfigFetch(Ljava/util/Map;LCf/p;LCf/p;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -43,29 +43,29 @@
             "Ljava/lang/String;",
             "Ljava/lang/String;",
             ">;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Lorg/json/JSONObject;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Ljava/lang/String;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }

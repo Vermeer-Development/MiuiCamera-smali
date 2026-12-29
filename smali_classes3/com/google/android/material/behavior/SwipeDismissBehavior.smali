@@ -234,12 +234,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -325,7 +324,7 @@
     iput-boolean v0, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->interceptingEvents:Z
 
     :goto_0
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_2
 
     invoke-direct {p0, p1}, Lcom/google/android/material/behavior/SwipeDismissBehavior;->ensureViewDragHelper(Landroid/view/ViewGroup;)V
 
@@ -341,15 +340,9 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_1
-
-    :cond_2
-    move v2, v3
-
-    :goto_1
     return v2
 
-    :cond_3
+    :cond_2
     return v3
 .end method
 

@@ -1,9 +1,9 @@
 .class final Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
@@ -18,12 +18,12 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/p<",
-        "LSg/E;",
-        "Lof/e<",
+        "Ltf/i;",
+        "LCf/p<",
+        "LVg/E;",
+        "Lrf/e<",
         "-",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;",
         "Ljava/lang/Object;",
         ">;"
@@ -36,10 +36,10 @@
     }
     d2 = {
         "R",
-        "LSg/E;",
-        "Lkf/A;",
+        "LVg/E;",
+        "Lnf/x;",
         "<anonymous>",
-        "(LSg/E;)V"
+        "(LVg/E;)V"
     }
     k = 0x3
     mv = {
@@ -49,7 +49,7 @@
     }
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.room.CoroutinesRoom$Companion$createFlow$1$1"
     f = "CoroutinesRoom.kt"
     l = {
@@ -60,10 +60,10 @@
 
 
 # instance fields
-.field final synthetic $$this$flow:LVg/f;
+.field final synthetic $$this$flow:LYg/g;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LVg/f<",
+            "LYg/g<",
             "TR;>;"
         }
     .end annotation
@@ -90,18 +90,18 @@
 
 
 # direct methods
-.method public constructor <init>(ZLandroidx/room/RoomDatabase;LVg/f;[Ljava/lang/String;Ljava/util/concurrent/Callable;Lof/e;)V
+.method public constructor <init>(ZLandroidx/room/RoomDatabase;LYg/g;[Ljava/lang/String;Ljava/util/concurrent/Callable;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(Z",
             "Landroidx/room/RoomDatabase;",
-            "LVg/f<",
+            "LYg/g<",
             "TR;>;[",
             "Ljava/lang/String;",
             "Ljava/util/concurrent/Callable<",
             "TR;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;",
             ">;)V"
@@ -112,7 +112,7 @@
 
     iput-object p2, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$db:Landroidx/room/RoomDatabase;
 
-    iput-object p3, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$$this$flow:LVg/f;
+    iput-object p3, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$$this$flow:LYg/g;
 
     iput-object p4, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$tableNames:[Ljava/lang/String;
 
@@ -120,72 +120,70 @@
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p6}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, p1, p6}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lof/e;)Lof/e;
-    .locals 8
+.method public final create(Ljava/lang/Object;Lrf/e;)Lrf/e;
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lof/e<",
+            "Lrf/e<",
             "*>;)",
-            "Lof/e<",
-            "Lkf/A;",
+            "Lrf/e<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 
-    new-instance v7, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;
+    new-instance v0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;
 
     iget-boolean v1, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$inTransaction:Z
 
     iget-object v2, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$db:Landroidx/room/RoomDatabase;
 
-    iget-object v3, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$$this$flow:LVg/f;
+    iget-object v3, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$$this$flow:LYg/g;
 
     iget-object v4, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$tableNames:[Ljava/lang/String;
 
     iget-object v5, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$callable:Ljava/util/concurrent/Callable;
 
-    move-object v0, v7
-
     move-object v6, p2
 
-    invoke-direct/range {v0 .. v6}, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;-><init>(ZLandroidx/room/RoomDatabase;LVg/f;[Ljava/lang/String;Ljava/util/concurrent/Callable;Lof/e;)V
+    invoke-direct/range {v0 .. v6}, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;-><init>(ZLandroidx/room/RoomDatabase;LYg/g;[Ljava/lang/String;Ljava/util/concurrent/Callable;Lrf/e;)V
 
-    iput-object p1, v7, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->L$0:Ljava/lang/Object;
+    iput-object p1, v0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->L$0:Ljava/lang/Object;
 
-    return-object v7
+    return-object v0
 .end method
 
-.method public final invoke(LSg/E;Lof/e;)Ljava/lang/Object;
+.method public final invoke(LVg/E;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LSg/E;",
-            "Lof/e<",
+            "LVg/E;",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->create(Ljava/lang/Object;Lof/e;)Lof/e;
+    invoke-virtual {p0, p1, p2}, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->create(Ljava/lang/Object;Lrf/e;)Lrf/e;
 
     move-result-object p0
 
     check-cast p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -198,11 +196,11 @@
     .locals 0
 
     .line 2
-    check-cast p1, LSg/E;
+    check-cast p1, LVg/E;
 
-    check-cast p2, Lof/e;
+    check-cast p2, Lrf/e;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->invoke(LSg/E;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->invoke(LVg/E;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -210,9 +208,9 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 14
+    .locals 12
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v1, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->label:I
 
@@ -222,7 +220,7 @@
 
     if-ne v1, v2, :cond_0
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
@@ -236,11 +234,11 @@
     throw p0
 
     :cond_1
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object p1, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->L$0:Ljava/lang/Object;
 
-    check-cast p1, LSg/E;
+    check-cast p1, LVg/E;
 
     const/4 v1, -0x1
 
@@ -248,7 +246,7 @@
 
     const/4 v4, 0x0
 
-    invoke-static {v1, v4, v3}, LUg/m;->a(ILUg/a;I)LUg/c;
+    invoke-static {v1, v4, v3}, LXg/k;->a(ILXg/a;I)LXg/c;
 
     move-result-object v8
 
@@ -256,19 +254,19 @@
 
     iget-object v1, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$tableNames:[Ljava/lang/String;
 
-    invoke-direct {v7, v1, v8}, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1$observer$1;-><init>([Ljava/lang/String;LUg/j;)V
+    invoke-direct {v7, v1, v8}, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1$observer$1;-><init>([Ljava/lang/String;LXg/h;)V
 
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
 
-    invoke-interface {v8, v1}, LUg/A;->u(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v8, v1}, LXg/y;->p(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-interface {p1}, LSg/E;->getCoroutineContext()Lof/h;
+    invoke-interface {p1}, LVg/E;->getCoroutineContext()Lrf/g;
 
     move-result-object v3
 
     sget-object v5, Landroidx/room/TransactionElement;->Key:Landroidx/room/TransactionElement$Key;
 
-    invoke-interface {v3, v5}, Lof/h;->get(Lof/h$b;)Lof/h$a;
+    invoke-interface {v3, v5}, Lrf/g;->get(Lrf/g$b;)Lrf/g$a;
 
     move-result-object v3
 
@@ -276,7 +274,7 @@
 
     if-eqz v3, :cond_2
 
-    invoke-virtual {v3}, Landroidx/room/TransactionElement;->getTransactionDispatcher$room_ktx_release()Lof/f;
+    invoke-virtual {v3}, Landroidx/room/TransactionElement;->getTransactionDispatcher$room_ktx_release()Lrf/f;
 
     move-result-object v3
 
@@ -289,7 +287,7 @@
 
     iget-object v3, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$db:Landroidx/room/RoomDatabase;
 
-    invoke-static {v3}, Landroidx/room/CoroutinesRoomKt;->getTransactionDispatcher(Landroidx/room/RoomDatabase;)LSg/B;
+    invoke-static {v3}, Landroidx/room/CoroutinesRoomKt;->getTransactionDispatcher(Landroidx/room/RoomDatabase;)LVg/B;
 
     move-result-object v3
 
@@ -298,7 +296,7 @@
     :cond_3
     iget-object v3, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$db:Landroidx/room/RoomDatabase;
 
-    invoke-static {v3}, Landroidx/room/CoroutinesRoomKt;->getQueryDispatcher(Landroidx/room/RoomDatabase;)LSg/B;
+    invoke-static {v3}, Landroidx/room/CoroutinesRoomKt;->getQueryDispatcher(Landroidx/room/RoomDatabase;)LVg/B;
 
     move-result-object v3
 
@@ -308,11 +306,11 @@
 
     const/4 v6, 0x7
 
-    invoke-static {v5, v4, v6}, LUg/m;->a(ILUg/a;I)LUg/c;
+    invoke-static {v5, v4, v6}, LXg/k;->a(ILXg/a;I)LXg/c;
 
-    move-result-object v12
+    move-result-object v10
 
-    new-instance v13, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1$1;
+    new-instance v5, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1$1;
 
     iget-object v6, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$db:Landroidx/room/RoomDatabase;
 
@@ -320,21 +318,17 @@
 
     const/4 v11, 0x0
 
-    move-object v5, v13
+    invoke-direct/range {v5 .. v11}, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1$1;-><init>(Landroidx/room/RoomDatabase;Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1$observer$1;LXg/h;Ljava/util/concurrent/Callable;LXg/h;Lrf/e;)V
 
-    move-object v10, v12
+    const/4 v6, 0x2
 
-    invoke-direct/range {v5 .. v11}, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1$1;-><init>(Landroidx/room/RoomDatabase;Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1$observer$1;LUg/j;Ljava/util/concurrent/Callable;LUg/j;Lof/e;)V
+    invoke-static {p1, v3, v4, v5, v6}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
-    const/4 v5, 0x2
-
-    invoke-static {p1, v3, v4, v13, v5}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
-
-    iget-object p1, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$$this$flow:LVg/f;
+    iget-object p1, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->$$this$flow:LYg/g;
 
     iput v2, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1;->label:I
 
-    invoke-static {p1, v12, v2, p0}, LA/O2;->m(LVg/f;LUg/j;ZLqf/c;)Ljava/lang/Object;
+    invoke-static {p1, v10, v2, p0}, LYg/h;->a(LYg/g;LXg/x;ZLrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -349,7 +343,7 @@
 
     :cond_6
     :goto_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

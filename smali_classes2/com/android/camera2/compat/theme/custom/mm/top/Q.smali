@@ -3,40 +3,70 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lr2/f$c;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:I
-
 
 # direct methods
-.method public synthetic constructor <init>(II)V
+.method public synthetic constructor <init>(I)V
     .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Q;->a:I
 
-    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Q;->b:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final updateResource(I)Lr2/g;
-    .locals 1
+.method public final onClick(Landroid/view/View;)V
+    .locals 0
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Q;->a:I
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Q;->a:I
 
-    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/Q;->b:I
+    packed-switch p0, :pswitch_data_0
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->S(III)Lr2/g;
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->b2(Landroid/view/View;)V
 
-    move-result-object p0
+    return-void
 
-    return-object p0
+    :pswitch_0
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->o5(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_1
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->b4(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_2
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->G4(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_3
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->E(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_4
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->v0(Landroid/view/View;)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

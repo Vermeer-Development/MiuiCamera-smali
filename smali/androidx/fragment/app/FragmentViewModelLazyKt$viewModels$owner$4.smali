@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/fragment/app/FragmentViewModelLazyKt;->viewModels(Landroidx/fragment/app/Fragment;Lzf/a;Lzf/a;Lzf/a;)Lkf/f;
+    value = Landroidx/fragment/app/FragmentViewModelLazyKt;->viewModels(Landroidx/fragment/app/Fragment;LCf/a;LCf/a;LCf/a;)Lnf/e;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
+        "LCf/a<",
         "Landroidx/lifecycle/ViewModelStoreOwner;",
         ">;"
     }
@@ -47,10 +47,10 @@
 
 
 # instance fields
-.field final synthetic $ownerProducer:Lzf/a;
+.field final synthetic $ownerProducer:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
+            "LCf/a<",
             "Landroidx/lifecycle/ViewModelStoreOwner;",
             ">;"
         }
@@ -59,19 +59,19 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/a;)V
+.method public constructor <init>(LCf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelStoreOwner;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$4;->$ownerProducer:Lzf/a;
+    iput-object p1, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$4;->$ownerProducer:LCf/a;
 
     const/4 p1, 0x0
 
@@ -86,9 +86,9 @@
     .locals 0
 
     .line 1
-    iget-object p0, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$4;->$ownerProducer:Lzf/a;
+    iget-object p0, p0, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$4;->$ownerProducer:LCf/a;
 
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p0
 

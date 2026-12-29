@@ -19,7 +19,7 @@
         "cause",
         "newTimeoutException",
         "(Ljava/io/IOException;)Ljava/io/IOException;",
-        "Lkf/A;",
+        "Lnf/x;",
         "timedOut",
         "()V",
         "Ljava/net/Socket;",
@@ -43,7 +43,7 @@
 .method public constructor <init>(Ljava/net/Socket;)V
     .locals 1
 
-    const-string/jumbo v0, "socket"
+    const-string v0, "socket"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -61,7 +61,7 @@
 
     new-instance p0, Ljava/net/SocketTimeoutException;
 
-    const-string/jumbo v0, "timeout"
+    const-string v0, "timeout"
 
     invoke-direct {p0, v0}, Ljava/net/SocketTimeoutException;-><init>(Ljava/lang/String;)V
 
@@ -86,7 +86,7 @@
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/AssertionError; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :catch_0
     move-exception v1

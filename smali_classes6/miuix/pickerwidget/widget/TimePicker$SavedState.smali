@@ -45,6 +45,21 @@
     return-void
 .end method
 
+.method public constructor <init>(IILandroid/os/Parcelable;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p3}, Landroid/view/View$BaseSavedState;-><init>(Landroid/os/Parcelable;)V
+
+    .line 2
+    iput p1, p0, Lmiuix/pickerwidget/widget/TimePicker$SavedState;->a:I
+
+    .line 3
+    iput p2, p0, Lmiuix/pickerwidget/widget/TimePicker$SavedState;->b:I
+
+    return-void
+.end method
+
 .method public constructor <init>(Landroid/os/Parcel;)V
     .locals 1
 
@@ -64,21 +79,6 @@
     move-result p1
 
     iput p1, p0, Lmiuix/pickerwidget/widget/TimePicker$SavedState;->b:I
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcelable;II)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1}, Landroid/view/View$BaseSavedState;-><init>(Landroid/os/Parcelable;)V
-
-    .line 2
-    iput p2, p0, Lmiuix/pickerwidget/widget/TimePicker$SavedState;->a:I
-
-    .line 3
-    iput p3, p0, Lmiuix/pickerwidget/widget/TimePicker$SavedState;->b:I
 
     return-void
 .end method

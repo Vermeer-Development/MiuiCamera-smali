@@ -138,7 +138,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 10
+    .locals 9
 
     const/4 v0, 0x2
 
@@ -152,85 +152,79 @@
 
     invoke-static {v1, v1, v1, v1}, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->getArgbColorFromCeaColor(IIII)I
 
-    move-result v0
+    move-result v2
 
-    sput v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->COLOR_SOLID_BLACK:I
+    sput v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->COLOR_SOLID_BLACK:I
 
-    const/4 v2, 0x3
+    const/4 v0, 0x3
 
-    invoke-static {v1, v1, v1, v2}, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->getArgbColorFromCeaColor(IIII)I
+    invoke-static {v1, v1, v1, v0}, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->getArgbColorFromCeaColor(IIII)I
 
-    move-result v1
+    move-result v3
 
-    sput v1, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->COLOR_TRANSPARENT:I
+    sput v3, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->COLOR_TRANSPARENT:I
 
-    const/4 v9, 0x7
+    const/4 v0, 0x7
 
-    new-array v2, v9, [I
+    new-array v1, v0, [I
 
-    fill-array-data v2, :array_0
+    fill-array-data v1, :array_0
 
-    sput-object v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_JUSTIFICATION:[I
+    sput-object v1, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_JUSTIFICATION:[I
 
-    new-array v2, v9, [I
+    new-array v1, v0, [I
 
-    fill-array-data v2, :array_1
+    fill-array-data v1, :array_1
 
-    sput-object v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_PRINT_DIRECTION:[I
+    sput-object v1, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_PRINT_DIRECTION:[I
 
-    new-array v2, v9, [I
+    new-array v1, v0, [I
 
-    fill-array-data v2, :array_2
+    fill-array-data v1, :array_2
 
-    sput-object v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_SCROLL_DIRECTION:[I
+    sput-object v1, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_SCROLL_DIRECTION:[I
 
-    new-array v2, v9, [Z
+    new-array v1, v0, [Z
 
-    fill-array-data v2, :array_3
+    fill-array-data v1, :array_3
 
-    sput-object v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_WORD_WRAP:[Z
+    sput-object v1, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_WORD_WRAP:[Z
 
-    move v2, v0
+    move v4, v2
 
-    move v3, v1
+    move v5, v2
 
-    move v4, v0
+    move v6, v3
 
-    move v5, v0
+    move v7, v2
 
-    move v6, v1
-
-    move v7, v0
-
-    move v8, v0
+    move v8, v2
 
     filled-new-array/range {v2 .. v8}, [I
 
-    move-result-object v2
+    move-result-object v1
 
-    sput-object v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_FILL:[I
+    sput-object v1, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_FILL:[I
 
-    new-array v2, v9, [I
+    new-array v1, v0, [I
 
-    fill-array-data v2, :array_4
+    fill-array-data v1, :array_4
 
-    sput-object v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->PEN_STYLE_FONT_STYLE:[I
+    sput-object v1, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->PEN_STYLE_FONT_STYLE:[I
 
-    new-array v2, v9, [I
+    new-array v0, v0, [I
 
-    fill-array-data v2, :array_5
+    fill-array-data v0, :array_5
 
-    sput-object v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->PEN_STYLE_EDGE_TYPE:[I
+    sput-object v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->PEN_STYLE_EDGE_TYPE:[I
 
-    move v2, v0
+    move v7, v3
 
-    move v3, v0
+    move v3, v2
 
-    move v6, v0
+    move v6, v2
 
-    move v7, v1
-
-    move v8, v1
+    move v8, v7
 
     filled-new-array/range {v2 .. v8}, [I
 
@@ -239,8 +233,6 @@
     sput-object v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->PEN_STYLE_BACKGROUND:[I
 
     return-void
-
-    nop
 
     :array_0
     .array-data 4
@@ -433,7 +425,7 @@
 
     const/16 v0, 0xa
 
-    if-ne p1, v0, :cond_6
+    if-ne p1, v0, :cond_7
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rolledUpCaptions:Ljava/util/List;
 
@@ -503,7 +495,7 @@
 
     const/16 v0, 0xf
 
-    if-lt p1, v0, :cond_7
+    if-lt p1, v0, :cond_6
 
     :cond_5
     iget-object p1, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rolledUpCaptions:Ljava/util/List;
@@ -513,11 +505,13 @@
     goto :goto_0
 
     :cond_6
+    return-void
+
+    :cond_7
     iget-object p0, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->captionStringBuilder:Landroid/text/SpannableStringBuilder;
 
     invoke-virtual {p0, p1}, Landroid/text/SpannableStringBuilder;->append(C)Landroid/text/SpannableStringBuilder;
 
-    :cond_7
     return-void
 .end method
 
@@ -543,7 +537,7 @@
 .end method
 
 .method public build()Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$Cea708CueInfo;
-    .locals 14
+    .locals 12
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -702,20 +696,22 @@
 
     mul-float/2addr v8, v7
 
-    add-float v7, v8, v9
+    add-float/2addr v8, v9
 
-    iget v8, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->anchorId:I
+    iget v7, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->anchorId:I
 
-    div-int/lit8 v9, v8, 0x3
+    div-int/lit8 v9, v7, 0x3
 
     if-nez v9, :cond_7
 
-    move v9, v0
+    move v9, v5
+
+    move v5, v0
 
     goto :goto_4
 
     :cond_7
-    div-int/lit8 v9, v8, 0x3
+    div-int/lit8 v9, v7, 0x3
 
     if-ne v9, v5, :cond_8
 
@@ -724,28 +720,30 @@
     goto :goto_4
 
     :cond_8
-    move v9, v3
+    move v9, v5
+
+    move v5, v3
 
     :goto_4
-    rem-int/lit8 v10, v8, 0x3
+    rem-int/lit8 v10, v7, 0x3
 
     if-nez v10, :cond_9
 
-    move v8, v0
+    move v7, v0
 
     goto :goto_5
 
     :cond_9
-    rem-int/2addr v8, v4
+    rem-int/2addr v7, v4
 
-    if-ne v8, v5, :cond_a
+    if-ne v7, v9, :cond_a
 
-    move v8, v5
+    move v7, v9
 
     goto :goto_5
 
     :cond_a
-    move v8, v3
+    move v7, v3
 
     :goto_5
     iget v10, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->windowFillColor:I
@@ -754,39 +752,25 @@
 
     if-eq v10, v3, :cond_b
 
-    move v11, v5
-
     goto :goto_6
 
     :cond_b
-    move v11, v0
+    move v9, v0
 
     :goto_6
-    new-instance v12, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$Cea708CueInfo;
+    new-instance v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$Cea708CueInfo;
 
-    const v13, -0x800001
+    move v3, v8
 
-    iget p0, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->priority:I
+    const v8, -0x800001
+
+    iget v11, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->priority:I
 
     const/4 v4, 0x0
 
-    move-object v0, v12
-
-    move v3, v7
-
-    move v5, v9
-
-    move v7, v8
-
-    move v8, v13
-
-    move v9, v11
-
-    move v11, p0
-
     invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$Cea708CueInfo;-><init>(Ljava/lang/CharSequence;Landroid/text/Layout$Alignment;FIIFIFZII)V
 
-    return-object v12
+    return-object v0
 .end method
 
 .method public buildSpannableString()Landroid/text/SpannableString;
@@ -902,196 +886,186 @@
 .end method
 
 .method public defineWindow(ZZZIZIIIIIII)V
-    .locals 10
+    .locals 9
 
-    move-object v0, p0
+    move/from16 v1, p11
 
-    move v1, p2
+    move/from16 v2, p12
 
-    move/from16 v2, p11
+    const/4 v3, 0x1
 
-    move/from16 v3, p12
+    iput-boolean v3, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->defined:Z
 
-    const/4 v4, 0x1
+    iput-boolean p1, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->visible:Z
 
-    iput-boolean v4, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->defined:Z
+    iput-boolean p2, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rowLock:Z
 
-    move v5, p1
+    iput p4, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->priority:I
 
-    iput-boolean v5, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->visible:Z
+    iput-boolean p5, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->relativePositioning:Z
 
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rowLock:Z
+    move v4, p6
 
-    move v5, p4
+    iput v4, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->verticalAnchor:I
 
-    iput v5, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->priority:I
+    move/from16 v4, p7
 
-    move v5, p5
+    iput v4, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->horizontalAnchor:I
 
-    iput-boolean v5, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->relativePositioning:Z
+    move/from16 v4, p10
 
-    move/from16 v5, p6
+    iput v4, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->anchorId:I
 
-    iput v5, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->verticalAnchor:I
+    iget v4, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rowCount:I
 
-    move/from16 v5, p7
+    add-int/lit8 v5, p8, 0x1
 
-    iput v5, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->horizontalAnchor:I
+    if-eq v4, v5, :cond_2
 
-    move/from16 v5, p10
-
-    iput v5, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->anchorId:I
-
-    iget v5, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rowCount:I
-
-    add-int/lit8 v6, p8, 0x1
-
-    if-eq v5, v6, :cond_2
-
-    iput v6, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rowCount:I
+    iput v5, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rowCount:I
 
     :goto_0
-    if-eqz v1, :cond_0
+    if-eqz p2, :cond_0
 
-    iget-object v5, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rolledUpCaptions:Ljava/util/List;
+    iget-object v4, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rolledUpCaptions:Ljava/util/List;
 
-    invoke-interface {v5}, Ljava/util/List;->size()I
+    invoke-interface {v4}, Ljava/util/List;->size()I
 
-    move-result v5
+    move-result v4
 
-    iget v6, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rowCount:I
+    iget v5, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rowCount:I
 
-    if-ge v5, v6, :cond_1
+    if-ge v4, v5, :cond_1
 
     :cond_0
-    iget-object v5, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rolledUpCaptions:Ljava/util/List;
+    iget-object v4, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rolledUpCaptions:Ljava/util/List;
 
-    invoke-interface {v5}, Ljava/util/List;->size()I
+    invoke-interface {v4}, Ljava/util/List;->size()I
 
-    move-result v5
+    move-result v4
 
-    const/16 v6, 0xf
+    const/16 v5, 0xf
 
-    if-lt v5, v6, :cond_2
+    if-lt v4, v5, :cond_2
 
     :cond_1
-    iget-object v5, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rolledUpCaptions:Ljava/util/List;
+    iget-object v4, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->rolledUpCaptions:Ljava/util/List;
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
-    invoke-interface {v5, v6}, Ljava/util/List;->remove(I)Ljava/lang/Object;
+    invoke-interface {v4, v5}, Ljava/util/List;->remove(I)Ljava/lang/Object;
 
     goto :goto_0
 
     :cond_2
-    if-eqz v2, :cond_3
+    if-eqz v1, :cond_3
 
-    iget v1, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->windowStyleId:I
+    iget v0, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->windowStyleId:I
 
-    if-eq v1, v2, :cond_3
+    if-eq v0, v1, :cond_3
 
-    iput v2, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->windowStyleId:I
+    iput v1, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->windowStyleId:I
 
-    add-int/lit8 v1, v2, -0x1
+    add-int/lit8 v0, v1, -0x1
 
-    sget-object v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_FILL:[I
+    sget-object v1, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_FILL:[I
 
-    aget v2, v2, v1
+    aget v1, v1, v0
 
-    sget v5, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->COLOR_TRANSPARENT:I
+    sget v4, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->COLOR_TRANSPARENT:I
 
-    sget-object v6, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_WORD_WRAP:[Z
+    sget-object v5, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_WORD_WRAP:[Z
 
-    aget-boolean v6, v6, v1
+    aget-boolean v5, v5, v0
 
-    sget-object v7, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_PRINT_DIRECTION:[I
+    sget-object v6, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_PRINT_DIRECTION:[I
 
-    aget v7, v7, v1
+    aget v6, v6, v0
 
-    sget-object v8, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_SCROLL_DIRECTION:[I
+    sget-object v7, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_SCROLL_DIRECTION:[I
 
-    aget v8, v8, v1
+    aget v7, v7, v0
 
-    sget-object v9, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_JUSTIFICATION:[I
+    sget-object v8, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->WINDOW_STYLE_JUSTIFICATION:[I
 
-    aget v1, v9, v1
-
-    const/4 v9, 0x0
-
-    move-object p1, p0
-
-    move p2, v2
-
-    move p3, v5
-
-    move p4, v6
-
-    move p5, v9
-
-    move/from16 p6, v7
-
-    move/from16 p7, v8
-
-    move/from16 p8, v1
-
-    invoke-virtual/range {p1 .. p8}, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->setWindowAttributes(IIZIIII)V
-
-    :cond_3
-    if-eqz v3, :cond_4
-
-    iget v1, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->penStyleId:I
-
-    if-eq v1, v3, :cond_4
-
-    iput v3, v0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->penStyleId:I
-
-    add-int/lit8 v1, v3, -0x1
-
-    sget-object v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->PEN_STYLE_EDGE_TYPE:[I
-
-    aget v2, v2, v1
-
-    sget-object v3, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->PEN_STYLE_FONT_STYLE:[I
-
-    aget v3, v3, v1
-
-    const/4 v4, 0x0
-
-    const/4 v5, 0x1
-
-    const/4 v6, 0x1
-
-    const/4 v7, 0x0
+    aget v0, v8, v0
 
     const/4 v8, 0x0
 
     move-object p1, p0
 
-    move p2, v4
+    move/from16 p8, v0
 
-    move p3, v5
+    move p2, v1
 
-    move p4, v6
+    move p3, v4
 
-    move p5, v7
+    move p4, v5
 
-    move/from16 p6, v8
+    move p6, v6
 
-    move/from16 p7, v2
+    move/from16 p7, v7
 
-    move/from16 p8, v3
+    move p5, v8
+
+    invoke-virtual/range {p1 .. p8}, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->setWindowAttributes(IIZIIII)V
+
+    :cond_3
+    if-eqz v2, :cond_4
+
+    iget v0, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->penStyleId:I
+
+    if-eq v0, v2, :cond_4
+
+    iput v2, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->penStyleId:I
+
+    add-int/lit8 v0, v2, -0x1
+
+    sget-object v1, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->PEN_STYLE_EDGE_TYPE:[I
+
+    aget v1, v1, v0
+
+    sget-object v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->PEN_STYLE_FONT_STYLE:[I
+
+    aget v2, v2, v0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x1
+
+    const/4 v5, 0x1
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    move-object p1, p0
+
+    move/from16 p7, v1
+
+    move/from16 p8, v2
+
+    move p2, v3
+
+    move p3, v4
+
+    move p4, v5
+
+    move p5, v6
+
+    move p6, v7
 
     invoke-virtual/range {p1 .. p8}, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->setPenAttributes(IIIZZII)V
 
-    sget v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->COLOR_SOLID_WHITE:I
+    sget v1, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->COLOR_SOLID_WHITE:I
 
-    sget-object v3, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->PEN_STYLE_BACKGROUND:[I
+    sget-object v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->PEN_STYLE_BACKGROUND:[I
 
-    aget v1, v3, v1
+    aget v0, v2, v0
 
-    sget v3, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->COLOR_SOLID_BLACK:I
+    sget v2, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->COLOR_SOLID_BLACK:I
 
-    invoke-virtual {p0, v2, v1, v3}, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->setPenColor(III)V
+    invoke-virtual {p0, v1, v0, v2}, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->setPenColor(III)V
 
     :cond_4
     return-void
@@ -1135,13 +1109,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1275,7 +1248,7 @@
 
     iput p3, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->underlineStartPosition:I
 
-    goto :goto_1
+    return-void
 
     :cond_2
     if-eqz p5, :cond_3
@@ -1289,7 +1262,6 @@
     iput p1, p0, Lcom/google/android/exoplayer2/text/cea/Cea708Decoder$CueInfoBuilder;->underlineStartPosition:I
 
     :cond_3
-    :goto_1
     return-void
 .end method
 

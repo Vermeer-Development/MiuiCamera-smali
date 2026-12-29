@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Ljava/util/Map$Entry<",
         "Landroidx/datastore/preferences/core/Preferences$Key<",
         "*>;",
@@ -83,7 +83,7 @@
 
 # virtual methods
 .method public final invoke(Ljava/util/Map$Entry;)Ljava/lang/CharSequence;
-    .locals 7
+    .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -110,21 +110,15 @@
 
     if-eqz v0, :cond_0
 
-    move-object v1, p0
+    check-cast p0, [B
 
-    check-cast v1, [B
+    const-string v0, ", "
 
-    const-string v4, "]"
+    const/4 v1, 0x0
 
-    const/4 v5, 0x0
+    const/16 v2, 0x38
 
-    const-string v2, ", "
-
-    const-string v3, "["
-
-    const/16 v6, 0x38
-
-    invoke-static/range {v1 .. v6}, Llf/k;->L([BLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Lzf/l;I)Ljava/lang/String;
+    invoke-static {p0, v0, v1, v2}, Lof/l;->T([BLjava/lang/String;LCf/l;I)Ljava/lang/String;
 
     move-result-object p0
 

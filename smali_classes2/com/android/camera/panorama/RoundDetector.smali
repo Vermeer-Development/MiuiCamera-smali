@@ -328,7 +328,7 @@
 
     if-eq v0, v2, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object p1, p1, Landroid/hardware/SensorEvent;->values:[F

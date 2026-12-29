@@ -151,7 +151,7 @@
 
     move-result-object p1
 
-    const-string/jumbo v0, "toString(...)"
+    const-string v0, "toString(...)"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 

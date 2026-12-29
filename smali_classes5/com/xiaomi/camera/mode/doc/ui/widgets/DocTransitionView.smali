@@ -116,7 +116,7 @@
 
     const-wide/16 v1, 0x1f4
 
-    invoke-static {v0, v1, v2}, Lic/f;->f(Ljava/lang/String;J)J
+    invoke-static {v0, v1, v2}, Lkc/f;->f(Ljava/lang/String;J)J
 
     move-result-wide v3
 
@@ -124,7 +124,7 @@
 
     const-string v0, "camera.doc.duration.suspend"
 
-    invoke-static {v0, v1, v2}, Lic/f;->f(Ljava/lang/String;J)J
+    invoke-static {v0, v1, v2}, Lkc/f;->f(Ljava/lang/String;J)J
 
     move-result-wide v3
 
@@ -132,7 +132,7 @@
 
     const-string v0, "camera.doc.duration.exit"
 
-    invoke-static {v0, v1, v2}, Lic/f;->f(Ljava/lang/String;J)J
+    invoke-static {v0, v1, v2}, Lkc/f;->f(Ljava/lang/String;J)J
 
     move-result-wide v0
 
@@ -156,7 +156,7 @@
 
     move-result-object p1
 
-    sget p2, Leb/b;->document_preview_max_width:I
+    sget p2, Lgb/b;->document_preview_max_width:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -168,7 +168,7 @@
 
     move-result-object p1
 
-    sget p2, Leb/b;->document_preview_max_height:I
+    sget p2, Lgb/b;->document_preview_max_height:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -199,7 +199,7 @@
     return-void
 .end method
 
-.method public static final a(Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;LB3/a;)V
+.method public static final a(Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;LJ1/e;)V
     .locals 3
 
     iget-object v0, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView;->e:Landroid/graphics/Path;
@@ -214,43 +214,43 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-static {}, LV3/d;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/fragment/top/f;
+    new-instance v0, Lcom/xiaomi/milive/mode/e;
 
-    const/16 v1, 0x14
+    const/4 v1, 0x6
 
-    invoke-direct {v0, v1}, Lcom/android/camera/fragment/top/f;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/xiaomi/milive/mode/e;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     sget p0, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentDocShot;->c:I
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LO1/a;
+    new-instance v0, LQ1/a;
 
-    const/4 v1, 0x6
+    const/4 v1, 0x7
 
-    invoke-direct {v0, v1}, LO1/a;-><init>(I)V
+    invoke-direct {v0, v1}, LQ1/a;-><init>(I)V
 
-    new-instance v1, Lk3/u;
+    new-instance v1, Lnb/b;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x0
 
-    invoke-direct {v1, v0, v2}, Lk3/u;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, v2}, Lnb/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    iget-object p0, p1, LB3/a;->b:Ljava/lang/Object;
+    iget-object p0, p1, LJ1/e;->b:Ljava/lang/Object;
 
-    check-cast p0, Led/b;
+    check-cast p0, Lve/c;
 
-    invoke-virtual {p0}, Led/b;->run()V
+    invoke-virtual {p0}, Lve/c;->run()V
 
     return-void
 .end method
@@ -295,7 +295,7 @@
 
     invoke-virtual {p1, v1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -311,6 +311,5 @@
 
     invoke-virtual {p1, p0, v3, v2}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Matrix;Landroid/graphics/Paint;)V
 
-    :goto_0
     return-void
 .end method

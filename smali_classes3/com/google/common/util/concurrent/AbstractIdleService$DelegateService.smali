@@ -39,6 +39,70 @@
     return-void
 .end method
 
+.method public static synthetic a(Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService;->lambda$doStop$1()V
+
+    return-void
+.end method
+
+.method public static synthetic b(Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService;->lambda$doStart$0()V
+
+    return-void
+.end method
+
+.method private synthetic lambda$doStart$0()V
+    .locals 1
+
+    :try_start_0
+    iget-object v0, p0, Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService;->this$0:Lcom/google/common/util/concurrent/AbstractIdleService;
+
+    invoke-virtual {v0}, Lcom/google/common/util/concurrent/AbstractIdleService;->startUp()V
+
+    invoke-virtual {p0}, Lcom/google/common/util/concurrent/AbstractService;->notifyStarted()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    invoke-static {v0}, Lcom/google/common/util/concurrent/Platform;->restoreInterruptIfIsInterruptedException(Ljava/lang/Throwable;)V
+
+    invoke-virtual {p0, v0}, Lcom/google/common/util/concurrent/AbstractService;->notifyFailed(Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
+.method private synthetic lambda$doStop$1()V
+    .locals 1
+
+    :try_start_0
+    iget-object v0, p0, Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService;->this$0:Lcom/google/common/util/concurrent/AbstractIdleService;
+
+    invoke-virtual {v0}, Lcom/google/common/util/concurrent/AbstractIdleService;->shutDown()V
+
+    invoke-virtual {p0}, Lcom/google/common/util/concurrent/AbstractService;->notifyStopped()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    invoke-static {v0}, Lcom/google/common/util/concurrent/Platform;->restoreInterruptIfIsInterruptedException(Ljava/lang/Throwable;)V
+
+    invoke-virtual {p0, v0}, Lcom/google/common/util/concurrent/AbstractService;->notifyFailed(Ljava/lang/Throwable;)V
+
+    return-void
+.end method
+
 
 # virtual methods
 .method public final doStart()V
@@ -60,9 +124,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService$1;
+    new-instance v1, Lcom/google/common/util/concurrent/g;
 
-    invoke-direct {v1, p0}, Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService$1;-><init>(Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService;)V
+    invoke-direct {v1, p0}, Lcom/google/common/util/concurrent/g;-><init>(Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService;)V
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -88,9 +152,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService$2;
+    new-instance v1, Lcom/google/common/util/concurrent/f;
 
-    invoke-direct {v1, p0}, Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService$2;-><init>(Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService;)V
+    invoke-direct {v1, p0}, Lcom/google/common/util/concurrent/f;-><init>(Lcom/google/common/util/concurrent/AbstractIdleService$DelegateService;)V
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 

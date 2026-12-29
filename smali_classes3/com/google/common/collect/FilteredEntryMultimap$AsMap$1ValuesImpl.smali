@@ -42,10 +42,6 @@
 # virtual methods
 .method public remove(Ljava/lang/Object;)Z
     .locals 6
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Ljava/util/Collection;
 

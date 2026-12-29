@@ -77,9 +77,9 @@
     move-result-wide v2
 
     :goto_0
-    add-long/2addr v0, v2
+    add-long/2addr v2, v0
 
-    goto :goto_1
+    return-wide v2
 
     :cond_0
     invoke-virtual {p0, v2, v3}, Lcom/google/android/exoplayer2/PlaybackParameters;->getMediaTimeUsForPlayoutTimeMs(J)J
@@ -89,7 +89,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-wide v0
 .end method
 

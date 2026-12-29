@@ -115,12 +115,11 @@
 
     and-long/2addr p0, v0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     const-wide p0, -0x7fffffffffffffffL    # -4.9E-324
 
-    :goto_0
     return-wide p0
 .end method
 

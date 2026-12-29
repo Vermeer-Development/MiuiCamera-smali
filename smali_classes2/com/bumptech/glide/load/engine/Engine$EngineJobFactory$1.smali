@@ -44,7 +44,7 @@
 
 # virtual methods
 .method public create()Lcom/bumptech/glide/load/engine/EngineJob;
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -54,7 +54,7 @@
     .end annotation
 
     .line 2
-    new-instance v8, Lcom/bumptech/glide/load/engine/EngineJob;
+    new-instance v0, Lcom/bumptech/glide/load/engine/EngineJob;
 
     iget-object p0, p0, Lcom/bumptech/glide/load/engine/Engine$EngineJobFactory$1;->this$0:Lcom/bumptech/glide/load/engine/Engine$EngineJobFactory;
 
@@ -72,11 +72,9 @@
 
     iget-object v7, p0, Lcom/bumptech/glide/load/engine/Engine$EngineJobFactory;->pool:Landroidx/core/util/Pools$Pool;
 
-    move-object v0, v8
-
     invoke-direct/range {v0 .. v7}, Lcom/bumptech/glide/load/engine/EngineJob;-><init>(Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/executor/GlideExecutor;Lcom/bumptech/glide/load/engine/EngineJobListener;Lcom/bumptech/glide/load/engine/EngineResource$ResourceListener;Landroidx/core/util/Pools$Pool;)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public bridge synthetic create()Ljava/lang/Object;

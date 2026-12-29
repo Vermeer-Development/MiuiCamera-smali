@@ -15,23 +15,23 @@
 
 
 # virtual methods
-.method public abstract K5(I)V
+.method public abstract B9(Landroid/net/Uri;)V
+.end method
+
+.method public abstract F6(I)V
+.end method
+
+.method public abstract G9(IZ)V
+.end method
+
+.method public abstract N5(I)V
 .end method
 
 .method public abstract O0()V
 .end method
 
-.method public abstract V8(Landroid/net/Uri;)V
+.method public abstract p5()V
 .end method
 
-.method public abstract e5()V
-.end method
-
-.method public abstract e6(I)V
-.end method
-
-.method public abstract j4(IZ)V
-.end method
-
-.method public abstract j9(IZ)V
+.method public abstract s4(IZ)V
 .end method

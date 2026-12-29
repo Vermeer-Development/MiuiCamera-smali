@@ -18,7 +18,7 @@
         "builder",
         "",
         "count",
-        "Lkf/A;",
+        "Lnf/x;",
         "bindings",
         "(Ljava/lang/StringBuilder;I)V",
         "work-runtime_release"
@@ -70,7 +70,7 @@
 
     const/16 v5, 0x3e
 
-    invoke-static/range {v0 .. v5}, Llf/t;->V(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lzf/l;I)Ljava/lang/String;
+    invoke-static/range {v0 .. v5}, Lof/u;->X(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LCf/l;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -122,7 +122,7 @@
 
     new-instance v6, Ljava/util/ArrayList;
 
-    invoke-static {v2, v4}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v2, v4}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v7
 
@@ -200,7 +200,7 @@
 
     new-instance v7, Ljava/util/ArrayList;
 
-    invoke-static {v6, v4}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v6, v4}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v4
 

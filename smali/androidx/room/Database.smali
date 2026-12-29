@@ -34,7 +34,7 @@
         "Landroidx/room/Database;",
         "",
         "",
-        "LGf/d;",
+        "LJf/d;",
         "entities",
         "views",
         "",

@@ -149,9 +149,9 @@
 .end method
 
 .method private static correctMediaLoadData(Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;Lcom/google/android/exoplayer2/source/MediaLoadData;Lcom/google/android/exoplayer2/source/ads/AdPlaybackState;)Lcom/google/android/exoplayer2/source/MediaLoadData;
-    .locals 11
+    .locals 10
 
-    new-instance v10, Lcom/google/android/exoplayer2/source/MediaLoadData;
+    new-instance v0, Lcom/google/android/exoplayer2/source/MediaLoadData;
 
     iget v1, p1, Lcom/google/android/exoplayer2/source/MediaLoadData;->dataType:I
 
@@ -175,11 +175,9 @@
 
     move-result-wide v8
 
-    move-object v0, v10
-
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method private static correctMediaLoadDataPositionMs(JLcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;Lcom/google/android/exoplayer2/source/ads/AdPlaybackState;)J
@@ -256,7 +254,7 @@
 
     const-wide/16 p0, 0x0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     iget-object p1, p1, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->durationsUs:[J
@@ -265,7 +263,6 @@
 
     aget-wide p0, p1, p0
 
-    :goto_0
     return-wide p0
 
     :cond_1
@@ -290,13 +287,10 @@
 
     if-nez v0, :cond_3
 
-    goto :goto_1
+    return-wide v2
 
     :cond_3
-    move-wide v2, p0
-
-    :goto_1
-    return-wide v2
+    return-wide p0
 .end method
 
 .method private getMediaPeriodForEvent(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/source/MediaLoadData;Z)Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;
@@ -364,7 +358,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     invoke-static {p0}, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$SharedMediaPeriod;->access$200(Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$SharedMediaPeriod;)Ljava/util/List;
@@ -377,7 +371,6 @@
 
     check-cast p0, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;
 
-    :goto_0
     return-object p0
 
     :cond_3
@@ -385,7 +378,7 @@
 
     move p3, p1
 
-    :goto_1
+    :goto_0
     invoke-interface {p0}, Ljava/util/List;->size()I
 
     move-result v0
@@ -409,7 +402,7 @@
     :cond_4
     add-int/lit8 p3, p3, 0x1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_5
     invoke-interface {p0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
@@ -767,7 +760,7 @@
 
     invoke-virtual {p0, p3}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->downstreamFormatChanged(Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p2, p1, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;->sharedPeriod:Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$SharedMediaPeriod;
@@ -800,7 +793,6 @@
 
     invoke-virtual {p2, p0}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->downstreamFormatChanged(Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -825,14 +817,13 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;->drmKeysLoaded()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p1, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;->drmEventDispatcher:Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;->drmKeysLoaded()V
 
-    :goto_0
     return-void
 .end method
 
@@ -857,14 +848,13 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;->drmKeysRemoved()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p1, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;->drmEventDispatcher:Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;->drmKeysRemoved()V
 
-    :goto_0
     return-void
 .end method
 
@@ -889,14 +879,13 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;->drmKeysRestored()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p1, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;->drmEventDispatcher:Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;->drmKeysRestored()V
 
-    :goto_0
     return-void
 .end method
 
@@ -921,14 +910,13 @@
 
     invoke-virtual {p0, p3}, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;->drmSessionAcquired(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p1, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;->drmEventDispatcher:Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;
 
     invoke-virtual {p0, p3}, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;->drmSessionAcquired(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -953,14 +941,13 @@
 
     invoke-virtual {p0, p3}, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;->drmSessionManagerError(Ljava/lang/Exception;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p1, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;->drmEventDispatcher:Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;
 
     invoke-virtual {p0, p3}, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;->drmSessionManagerError(Ljava/lang/Exception;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -985,14 +972,13 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;->drmSessionReleased()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p1, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;->drmEventDispatcher:Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;->drmSessionReleased()V
 
-    :goto_0
     return-void
 .end method
 
@@ -1015,7 +1001,7 @@
 
     invoke-virtual {p0, p3, p4}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCanceled(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p2, p1, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;->sharedPeriod:Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$SharedMediaPeriod;
@@ -1048,7 +1034,6 @@
 
     invoke-virtual {p2, p3, p0}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCanceled(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1071,7 +1056,7 @@
 
     invoke-virtual {p0, p3, p4}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCompleted(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p2, p1, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;->sharedPeriod:Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$SharedMediaPeriod;
@@ -1104,7 +1089,6 @@
 
     invoke-virtual {p2, p3, p0}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCompleted(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1127,7 +1111,7 @@
 
     invoke-virtual {p0, p3, p4, p5, p6}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadError(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-eqz p6, :cond_1
@@ -1163,7 +1147,6 @@
 
     invoke-virtual {p2, p3, p0, p5, p6}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadError(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1186,7 +1169,7 @@
 
     invoke-virtual {p0, p3, p4}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadStarted(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p2, p1, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;->sharedPeriod:Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$SharedMediaPeriod;
@@ -1219,7 +1202,6 @@
 
     invoke-virtual {p2, p3, p0}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadStarted(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1274,7 +1256,7 @@
 
     invoke-virtual {p0, p3}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->upstreamDiscarded(Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p2, p1, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;->mediaSourceEventDispatcher:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
@@ -1303,7 +1285,6 @@
 
     invoke-virtual {p2, p0}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->upstreamDiscarded(Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1407,7 +1388,7 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource;->lastUsedMediaPeriod:Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$SharedMediaPeriod;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p1, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$MediaPeriodImpl;->sharedPeriod:Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$SharedMediaPeriod;
@@ -1417,7 +1398,6 @@
     invoke-virtual {p1, p0}, Lcom/google/android/exoplayer2/source/ads/ServerSideAdInsertionMediaSource$SharedMediaPeriod;->release(Lcom/google/android/exoplayer2/source/MediaSource;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1644,11 +1624,11 @@
     goto :goto_4
 
     :cond_6
-    new-instance v1, LAb/z;
+    new-instance v1, LA2/v;
 
-    const/16 v2, 0x8
+    const/16 v2, 0x9
 
-    invoke-direct {v1, v2, p0, p1}, LAb/z;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LA2/v;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 

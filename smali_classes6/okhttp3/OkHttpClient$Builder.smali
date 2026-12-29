@@ -43,7 +43,7 @@
         "Lokhttp3/Response;",
         "block",
         "-addInterceptor",
-        "(Lzf/l;)Lokhttp3/OkHttpClient$Builder;",
+        "(LCf/l;)Lokhttp3/OkHttpClient$Builder;",
         "networkInterceptors",
         "addNetworkInterceptor",
         "-addNetworkInterceptor",
@@ -513,7 +513,7 @@
 
     check-cast v1, Ljava/lang/Iterable;
 
-    invoke-static {v0, v1}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v0, v1}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     .line 27
     iget-object v0, p0, Lokhttp3/OkHttpClient$Builder;->networkInterceptors:Ljava/util/List;
@@ -526,7 +526,7 @@
 
     check-cast v1, Ljava/lang/Iterable;
 
-    invoke-static {v0, v1}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v0, v1}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     .line 28
     invoke-virtual {p1}, Lokhttp3/OkHttpClient;->eventListenerFactory()Lokhttp3/EventListener$Factory;
@@ -715,12 +715,12 @@
 
 
 # virtual methods
-.method public final -addInterceptor(Lzf/l;)Lokhttp3/OkHttpClient$Builder;
+.method public final -addInterceptor(LCf/l;)Lokhttp3/OkHttpClient$Builder;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Lokhttp3/Interceptor$Chain;",
             "Lokhttp3/Response;",
@@ -735,7 +735,7 @@
 
     new-instance v0, Lokhttp3/OkHttpClient$Builder$addInterceptor$2;
 
-    invoke-direct {v0, p1}, Lokhttp3/OkHttpClient$Builder$addInterceptor$2;-><init>(Lzf/l;)V
+    invoke-direct {v0, p1}, Lokhttp3/OkHttpClient$Builder$addInterceptor$2;-><init>(LCf/l;)V
 
     invoke-virtual {p0, v0}, Lokhttp3/OkHttpClient$Builder;->addInterceptor(Lokhttp3/Interceptor;)Lokhttp3/OkHttpClient$Builder;
 
@@ -744,12 +744,12 @@
     return-object p0
 .end method
 
-.method public final -addNetworkInterceptor(Lzf/l;)Lokhttp3/OkHttpClient$Builder;
+.method public final -addNetworkInterceptor(LCf/l;)Lokhttp3/OkHttpClient$Builder;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Lokhttp3/Interceptor$Chain;",
             "Lokhttp3/Response;",
@@ -764,7 +764,7 @@
 
     new-instance v0, Lokhttp3/OkHttpClient$Builder$addNetworkInterceptor$2;
 
-    invoke-direct {v0, p1}, Lokhttp3/OkHttpClient$Builder$addNetworkInterceptor$2;-><init>(Lzf/l;)V
+    invoke-direct {v0, p1}, Lokhttp3/OkHttpClient$Builder$addNetworkInterceptor$2;-><init>(LCf/l;)V
 
     invoke-virtual {p0, v0}, Lokhttp3/OkHttpClient$Builder;->addNetworkInterceptor(Lokhttp3/Interceptor;)Lokhttp3/OkHttpClient$Builder;
 
@@ -842,12 +842,12 @@
 .method public final callTimeout(JLjava/util/concurrent/TimeUnit;)Lokhttp3/OkHttpClient$Builder;
     .locals 1
 
-    const-string/jumbo v0, "unit"
+    const-string v0, "unit"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    const-string/jumbo v0, "timeout"
+    const-string v0, "timeout"
 
     invoke-static {v0, p1, p2, p3}, Lokhttp3/internal/Util;->checkDuration(Ljava/lang/String;JLjava/util/concurrent/TimeUnit;)I
 
@@ -909,12 +909,12 @@
 .method public final connectTimeout(JLjava/util/concurrent/TimeUnit;)Lokhttp3/OkHttpClient$Builder;
     .locals 1
 
-    const-string/jumbo v0, "unit"
+    const-string v0, "unit"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    const-string/jumbo v0, "timeout"
+    const-string v0, "timeout"
 
     invoke-static {v0, p1, p2, p3}, Lokhttp3/internal/Util;->checkDuration(Ljava/lang/String;JLjava/util/concurrent/TimeUnit;)I
 
@@ -1462,7 +1462,7 @@
 .method public final pingInterval(JLjava/util/concurrent/TimeUnit;)Lokhttp3/OkHttpClient$Builder;
     .locals 1
 
-    const-string/jumbo v0, "unit"
+    const-string v0, "unit"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1518,7 +1518,7 @@
 
     check-cast p1, Ljava/util/Collection;
 
-    invoke-static {p1}, Llf/t;->o0(Ljava/util/Collection;)Ljava/util/ArrayList;
+    invoke-static {p1}, Lof/u;->q0(Ljava/util/Collection;)Ljava/util/ArrayList;
 
     move-result-object p1
 
@@ -1631,7 +1631,7 @@
 
     move-result-object p1
 
-    const-string/jumbo v0, "unmodifiableList(protocolsCopy)"
+    const-string v0, "unmodifiableList(protocolsCopy)"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1746,12 +1746,12 @@
 .method public final readTimeout(JLjava/util/concurrent/TimeUnit;)Lokhttp3/OkHttpClient$Builder;
     .locals 1
 
-    const-string/jumbo v0, "unit"
+    const-string v0, "unit"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    const-string/jumbo v0, "timeout"
+    const-string v0, "timeout"
 
     invoke-static {v0, p1, p2, p3}, Lokhttp3/internal/Util;->checkDuration(Ljava/lang/String;JLjava/util/concurrent/TimeUnit;)I
 
@@ -2083,7 +2083,7 @@
 .method public final socketFactory(Ljavax/net/SocketFactory;)Lokhttp3/OkHttpClient$Builder;
     .locals 1
 
-    const-string/jumbo v0, "socketFactory"
+    const-string v0, "socketFactory"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2113,7 +2113,7 @@
     :cond_1
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string/jumbo p1, "socketFactory instanceof SSLSocketFactory"
+    const-string p1, "socketFactory instanceof SSLSocketFactory"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -2123,7 +2123,7 @@
 .method public final sslSocketFactory(Ljavax/net/ssl/SSLSocketFactory;)Lokhttp3/OkHttpClient$Builder;
     .locals 3
 
-    const-string/jumbo v0, "sslSocketFactory"
+    const-string v0, "sslSocketFactory"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2224,11 +2224,11 @@
 .method public final sslSocketFactory(Ljavax/net/ssl/SSLSocketFactory;Ljavax/net/ssl/X509TrustManager;)Lokhttp3/OkHttpClient$Builder;
     .locals 1
 
-    const-string/jumbo v0, "sslSocketFactory"
+    const-string v0, "sslSocketFactory"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "trustManager"
+    const-string v0, "trustManager"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2284,12 +2284,12 @@
 .method public final writeTimeout(JLjava/util/concurrent/TimeUnit;)Lokhttp3/OkHttpClient$Builder;
     .locals 1
 
-    const-string/jumbo v0, "unit"
+    const-string v0, "unit"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    const-string/jumbo v0, "timeout"
+    const-string v0, "timeout"
 
     invoke-static {v0, p1, p2, p3}, Lokhttp3/internal/Util;->checkDuration(Ljava/lang/String;JLjava/util/concurrent/TimeUnit;)I
 

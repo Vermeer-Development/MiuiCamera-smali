@@ -17,7 +17,7 @@
 .method public final Lg()Z
     .locals 1
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Q0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->P0:Z
 
     if-nez v0, :cond_0
 
@@ -29,12 +29,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

@@ -218,11 +218,11 @@
     .line 8
     new-instance v0, Landroidx/core/view/MenuHostHelper;
 
-    new-instance v1, LA/q0;
+    new-instance v1, LC/s1;
 
-    const/16 v2, 0x9
+    const/4 v2, 0x6
 
-    invoke-direct {v1, p0, v2}, LA/q0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/s1;-><init>(Ljava/lang/Object;I)V
 
     invoke-direct {v0, v1}, Landroidx/core/view/MenuHostHelper;-><init>(Ljava/lang/Runnable;)V
 
@@ -281,164 +281,164 @@
     invoke-static/range {v1 .. v7}, Landroidx/core/view/ViewCompat;->saveAttributeDataForStyleable(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
     .line 15
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_titleTextAppearance:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_titleTextAppearance:I
 
-    invoke-virtual {v0, p1, v8}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+    invoke-virtual {v0, p0, v8}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleTextAppearance:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mTitleTextAppearance:I
 
     .line 16
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_subtitleTextAppearance:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_subtitleTextAppearance:I
 
-    invoke-virtual {v0, p1, v8}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+    invoke-virtual {v0, p0, v8}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextAppearance:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextAppearance:I
 
     .line 17
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_android_gravity:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_android_gravity:I
 
-    iget p2, p0, Landroidx/appcompat/widget/Toolbar;->mGravity:I
+    iget p1, v1, Landroidx/appcompat/widget/Toolbar;->mGravity:I
 
-    invoke-virtual {v0, p1, p2}, Landroidx/appcompat/widget/TintTypedArray;->getInteger(II)I
+    invoke-virtual {v0, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getInteger(II)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mGravity:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mGravity:I
 
     .line 18
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_buttonGravity:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_buttonGravity:I
 
-    const/16 p2, 0x30
+    const/16 p1, 0x30
 
-    invoke-virtual {v0, p1, p2}, Landroidx/appcompat/widget/TintTypedArray;->getInteger(II)I
+    invoke-virtual {v0, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getInteger(II)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mButtonGravity:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mButtonGravity:I
 
     .line 19
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_titleMargin:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_titleMargin:I
 
-    invoke-virtual {v0, p1, v8}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {v0, p0, v8}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
 
-    move-result p1
+    move-result p0
 
     .line 20
-    sget p2, Landroidx/appcompat/R$styleable;->Toolbar_titleMargins:I
+    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_titleMargins:I
 
-    invoke-virtual {v0, p2}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
 
-    move-result p3
+    move-result p2
 
-    if-eqz p3, :cond_0
+    if-eqz p2, :cond_0
 
     .line 21
-    invoke-virtual {v0, p2, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {v0, p1, p0}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
 
-    move-result p1
+    move-result p0
 
     .line 22
     :cond_0
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginBottom:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mTitleMarginBottom:I
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginTop:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mTitleMarginTop:I
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginStart:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mTitleMarginStart:I
 
     .line 23
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_titleMarginStart:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_titleMarginStart:I
 
-    const/4 p2, -0x1
+    const/4 p1, -0x1
 
-    invoke-virtual {v0, p1, p2}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {v0, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
 
-    move-result p1
+    move-result p0
 
-    if-ltz p1, :cond_1
+    if-ltz p0, :cond_1
 
     .line 24
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginStart:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mTitleMarginStart:I
 
     .line 25
     :cond_1
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_titleMarginEnd:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_titleMarginEnd:I
 
-    invoke-virtual {v0, p1, p2}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {v0, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
 
-    move-result p1
+    move-result p0
 
-    if-ltz p1, :cond_2
+    if-ltz p0, :cond_2
 
     .line 26
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
 
     .line 27
     :cond_2
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_titleMarginTop:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_titleMarginTop:I
 
-    invoke-virtual {v0, p1, p2}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {v0, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
 
-    move-result p1
+    move-result p0
 
-    if-ltz p1, :cond_3
+    if-ltz p0, :cond_3
 
     .line 28
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginTop:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mTitleMarginTop:I
 
     .line 29
     :cond_3
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_titleMarginBottom:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_titleMarginBottom:I
 
-    invoke-virtual {v0, p1, p2}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {v0, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
 
-    move-result p1
+    move-result p0
 
-    if-ltz p1, :cond_4
+    if-ltz p0, :cond_4
 
     .line 30
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginBottom:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mTitleMarginBottom:I
 
     .line 31
     :cond_4
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_maxButtonHeight:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_maxButtonHeight:I
 
-    invoke-virtual {v0, p1, p2}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {v0, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mMaxButtonHeight:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mMaxButtonHeight:I
 
     .line 32
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_contentInsetStart:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_contentInsetStart:I
 
-    const/high16 p2, -0x80000000
+    const/high16 p1, -0x80000000
 
     .line 33
-    invoke-virtual {v0, p1, p2}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {v0, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
 
-    move-result p1
+    move-result p0
 
     .line 34
-    sget p3, Landroidx/appcompat/R$styleable;->Toolbar_contentInsetEnd:I
+    sget p2, Landroidx/appcompat/R$styleable;->Toolbar_contentInsetEnd:I
 
     .line 35
-    invoke-virtual {v0, p3, p2}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {v0, p2, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
 
-    move-result p3
+    move-result p2
 
     .line 36
-    sget v1, Landroidx/appcompat/R$styleable;->Toolbar_contentInsetLeft:I
+    sget p3, Landroidx/appcompat/R$styleable;->Toolbar_contentInsetLeft:I
 
     .line 37
-    invoke-virtual {v0, v1, v8}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {v0, p3, v8}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
 
-    move-result v1
+    move-result p3
 
     .line 38
     sget v2, Landroidx/appcompat/R$styleable;->Toolbar_contentInsetRight:I
@@ -449,223 +449,223 @@
     move-result v2
 
     .line 40
-    invoke-direct {p0}, Landroidx/appcompat/widget/Toolbar;->ensureContentInsets()V
+    invoke-direct {v1}, Landroidx/appcompat/widget/Toolbar;->ensureContentInsets()V
 
     .line 41
-    iget-object v3, p0, Landroidx/appcompat/widget/Toolbar;->mContentInsets:Landroidx/appcompat/widget/RtlSpacingHelper;
+    iget-object v3, v1, Landroidx/appcompat/widget/Toolbar;->mContentInsets:Landroidx/appcompat/widget/RtlSpacingHelper;
 
-    invoke-virtual {v3, v1, v2}, Landroidx/appcompat/widget/RtlSpacingHelper;->setAbsolute(II)V
+    invoke-virtual {v3, p3, v2}, Landroidx/appcompat/widget/RtlSpacingHelper;->setAbsolute(II)V
 
-    if-ne p1, p2, :cond_5
+    if-ne p0, p1, :cond_5
 
-    if-eq p3, p2, :cond_6
+    if-eq p2, p1, :cond_6
 
     .line 42
     :cond_5
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mContentInsets:Landroidx/appcompat/widget/RtlSpacingHelper;
+    iget-object p3, v1, Landroidx/appcompat/widget/Toolbar;->mContentInsets:Landroidx/appcompat/widget/RtlSpacingHelper;
 
-    invoke-virtual {v1, p1, p3}, Landroidx/appcompat/widget/RtlSpacingHelper;->setRelative(II)V
+    invoke-virtual {p3, p0, p2}, Landroidx/appcompat/widget/RtlSpacingHelper;->setRelative(II)V
 
     .line 43
     :cond_6
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_contentInsetStartWithNavigation:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_contentInsetStartWithNavigation:I
 
-    invoke-virtual {v0, p1, p2}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {v0, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mContentInsetStartWithNavigation:I
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mContentInsetStartWithNavigation:I
 
     .line 44
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_contentInsetEndWithActions:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_contentInsetEndWithActions:I
 
-    invoke-virtual {v0, p1, p2}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {v0, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelOffset(II)I
+
+    move-result p0
+
+    iput p0, v1, Landroidx/appcompat/widget/Toolbar;->mContentInsetEndWithActions:I
+
+    .line 45
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_collapseIcon:I
+
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    iput-object p0, v1, Landroidx/appcompat/widget/Toolbar;->mCollapseIcon:Landroid/graphics/drawable/Drawable;
+
+    .line 46
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_collapseContentDescription:I
+
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    iput-object p0, v1, Landroidx/appcompat/widget/Toolbar;->mCollapseDescription:Ljava/lang/CharSequence;
+
+    .line 47
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_title:I
+
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    .line 48
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result p1
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->mContentInsetEndWithActions:I
-
-    .line 45
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_collapseIcon:I
-
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
-
-    move-result-object p1
-
-    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->mCollapseIcon:Landroid/graphics/drawable/Drawable;
-
-    .line 46
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_collapseContentDescription:I
-
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
-
-    move-result-object p1
-
-    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->mCollapseDescription:Ljava/lang/CharSequence;
-
-    .line 47
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_title:I
-
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
-
-    move-result-object p1
-
-    .line 48
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result p2
-
-    if-nez p2, :cond_7
+    if-nez p1, :cond_7
 
     .line 49
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/Toolbar;->setTitle(Ljava/lang/CharSequence;)V
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setTitle(Ljava/lang/CharSequence;)V
 
     .line 50
     :cond_7
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_subtitle:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_subtitle:I
 
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
 
-    move-result-object p1
+    move-result-object p0
 
     .line 51
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    move-result p2
+    move-result p1
 
-    if-nez p2, :cond_8
+    if-nez p1, :cond_8
 
     .line 52
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/Toolbar;->setSubtitle(Ljava/lang/CharSequence;)V
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setSubtitle(Ljava/lang/CharSequence;)V
 
     .line 53
     :cond_8
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->mPopupContext:Landroid/content/Context;
+    iput-object p0, v1, Landroidx/appcompat/widget/Toolbar;->mPopupContext:Landroid/content/Context;
 
     .line 54
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_popupTheme:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_popupTheme:I
 
-    invoke-virtual {v0, p1, v8}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+    invoke-virtual {v0, p0, v8}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
 
-    move-result p1
+    move-result p0
 
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/Toolbar;->setPopupTheme(I)V
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setPopupTheme(I)V
 
     .line 55
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_navigationIcon:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_navigationIcon:I
 
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object p1
+    move-result-object p0
 
-    if-eqz p1, :cond_9
+    if-eqz p0, :cond_9
 
     .line 56
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/Toolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
 
     .line 57
     :cond_9
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_navigationContentDescription:I
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_navigationContentDescription:I
 
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
 
-    move-result-object p1
+    move-result-object p0
 
     .line 58
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result p2
-
-    if-nez p2, :cond_a
-
-    .line 59
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/Toolbar;->setNavigationContentDescription(Ljava/lang/CharSequence;)V
-
-    .line 60
-    :cond_a
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_logo:I
-
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_b
-
-    .line 61
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/Toolbar;->setLogo(Landroid/graphics/drawable/Drawable;)V
-
-    .line 62
-    :cond_b
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_logoDescription:I
-
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
-
-    move-result-object p1
-
-    .line 63
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
-
-    move-result p2
-
-    if-nez p2, :cond_c
-
-    .line 64
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/Toolbar;->setLogoDescription(Ljava/lang/CharSequence;)V
-
-    .line 65
-    :cond_c
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_titleTextColor:I
-
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_d
-
-    .line 66
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/Toolbar;->setTitleTextColor(Landroid/content/res/ColorStateList;)V
-
-    .line 67
-    :cond_d
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_subtitleTextColor:I
-
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_e
-
-    .line 68
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/Toolbar;->setSubtitleTextColor(Landroid/content/res/ColorStateList;)V
-
-    .line 69
-    :cond_e
-    sget p1, Landroidx/appcompat/R$styleable;->Toolbar_menu:I
-
-    invoke-virtual {v0, p1}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_f
-
-    .line 70
-    invoke-virtual {v0, p1, v8}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result p1
 
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/Toolbar;->inflateMenu(I)V
+    if-nez p1, :cond_a
+
+    .line 59
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setNavigationContentDescription(Ljava/lang/CharSequence;)V
+
+    .line 60
+    :cond_a
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_logo:I
+
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_b
+
+    .line 61
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setLogo(Landroid/graphics/drawable/Drawable;)V
+
+    .line 62
+    :cond_b
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_logoDescription:I
+
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    .line 63
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_c
+
+    .line 64
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setLogoDescription(Ljava/lang/CharSequence;)V
+
+    .line 65
+    :cond_c
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_titleTextColor:I
+
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_d
+
+    .line 66
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+
+    move-result-object p0
+
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setTitleTextColor(Landroid/content/res/ColorStateList;)V
+
+    .line 67
+    :cond_d
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_subtitleTextColor:I
+
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_e
+
+    .line 68
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+
+    move-result-object p0
+
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->setSubtitleTextColor(Landroid/content/res/ColorStateList;)V
+
+    .line 69
+    :cond_e
+    sget p0, Landroidx/appcompat/R$styleable;->Toolbar_menu:I
+
+    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/TintTypedArray;->hasValue(I)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_f
+
+    .line 70
+    invoke-virtual {v0, p0, v8}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+
+    move-result p0
+
+    invoke-virtual {v1, p0}, Landroidx/appcompat/widget/Toolbar;->inflateMenu(I)V
 
     .line 71
     :cond_f
@@ -850,12 +850,11 @@
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-virtual {p0, p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -1082,7 +1081,7 @@
 
     if-ne p0, v0, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -1455,13 +1454,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1904,12 +1902,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2046,12 +2043,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2070,12 +2066,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2310,12 +2305,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2332,12 +2326,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2352,12 +2345,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2370,15 +2362,14 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getContentInsetEnd()I
 
-    move-result v0
+    move-result p0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public getContentInsetLeft()I
@@ -2392,12 +2383,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2412,12 +2402,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2432,12 +2421,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2450,15 +2438,14 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getContentInsetStart()I
 
-    move-result v0
+    move-result p0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public getCurrentContentInsetEnd()I
@@ -2496,14 +2483,13 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getContentInsetEnd()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -2522,14 +2508,13 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getCurrentContentInsetStart()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -2548,14 +2533,13 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getCurrentContentInsetEnd()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -2584,14 +2568,13 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getContentInsetStart()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -2606,12 +2589,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2626,12 +2608,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2675,12 +2656,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2697,12 +2677,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2861,12 +2840,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2885,12 +2863,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2984,12 +2961,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3008,12 +2984,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3148,7 +3123,7 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getLayoutDirection()I
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutDirection()I
 
     move-result v1
 
@@ -3166,27 +3141,27 @@
     move v1, v2
 
     :goto_0
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v5
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
     move-result v6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
 
     move-result v7
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v8
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
 
     move-result v9
 
@@ -3198,7 +3173,7 @@
 
     aput v2, v11, v2
 
-    invoke-static/range {p0 .. p0}, Landroidx/core/view/ViewCompat;->getMinimumHeight(Landroid/view/View;)I
+    invoke-static {v0}, Landroidx/core/view/ViewCompat;->getMinimumHeight(Landroid/view/View;)I
 
     move-result v12
 
@@ -3310,13 +3285,15 @@
 
     :cond_7
     :goto_5
-    invoke-virtual/range {p0 .. p0}, Landroidx/appcompat/widget/Toolbar;->getCurrentContentInsetLeft()I
+    invoke-virtual {v0}, Landroidx/appcompat/widget/Toolbar;->getCurrentContentInsetLeft()I
 
     move-result v15
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/appcompat/widget/Toolbar;->getCurrentContentInsetRight()I
+    invoke-virtual {v0}, Landroidx/appcompat/widget/Toolbar;->getCurrentContentInsetRight()I
 
     move-result v16
+
+    move/from16 p1, v3
 
     sub-int v3, v15, v13
 
@@ -3334,9 +3311,7 @@
 
     move-result v3
 
-    const/16 v17, 0x1
-
-    aput v3, v11, v17
+    aput v3, v11, p1
 
     invoke-static {v13, v15}, Ljava/lang/Math;->max(II)I
 
@@ -3426,60 +3401,60 @@
 
     iget v2, v15, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    move/from16 p4, v7
+    move/from16 p4, v1
 
-    iget-object v7, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
 
-    invoke-virtual {v7}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v7
+    move-result v1
 
-    add-int/2addr v7, v2
+    add-int/2addr v1, v2
 
     iget v2, v15, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    add-int/2addr v2, v7
+    add-int/2addr v1, v2
 
     goto :goto_8
 
     :cond_c
-    move/from16 p4, v7
+    move/from16 p4, v1
 
-    const/4 v2, 0x0
+    const/4 v1, 0x0
 
     :goto_8
     if-eqz v14, :cond_d
 
-    iget-object v7, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
 
-    invoke-virtual {v7}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v7
+    move-result-object v2
 
-    check-cast v7, Landroidx/appcompat/widget/Toolbar$LayoutParams;
+    check-cast v2, Landroidx/appcompat/widget/Toolbar$LayoutParams;
 
-    iget v15, v7, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+    iget v15, v2, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    move/from16 v16, v4
+    move/from16 p3, v1
 
-    iget-object v4, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
 
-    invoke-virtual {v4}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v4
+    move-result v1
 
-    add-int/2addr v4, v15
+    add-int/2addr v1, v15
 
-    iget v7, v7, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    iget v2, v2, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    add-int/2addr v4, v7
+    add-int/2addr v1, v2
 
-    add-int/2addr v2, v4
+    add-int v1, v1, p3
 
     goto :goto_9
 
     :cond_d
-    move/from16 v16, v4
+    move/from16 p3, v1
 
     :goto_9
     if-nez v13, :cond_f
@@ -3489,127 +3464,125 @@
     goto :goto_b
 
     :cond_e
-    move/from16 v18, v6
-
-    move/from16 p3, v12
-
     :goto_a
     const/4 v2, 0x0
 
-    goto/16 :goto_19
+    goto/16 :goto_18
 
     :cond_f
     :goto_b
     if-eqz v13, :cond_10
 
-    iget-object v4, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
 
     goto :goto_c
 
     :cond_10
-    iget-object v4, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
 
     :goto_c
     if-eqz v14, :cond_11
 
-    iget-object v7, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
 
     goto :goto_d
 
     :cond_11
-    iget-object v7, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
 
     :goto_d
-    invoke-virtual {v4}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v4
+    move-result-object v2
 
-    check-cast v4, Landroidx/appcompat/widget/Toolbar$LayoutParams;
+    check-cast v2, Landroidx/appcompat/widget/Toolbar$LayoutParams;
 
-    invoke-virtual {v7}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v15}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v7
+    move-result-object v15
 
-    check-cast v7, Landroidx/appcompat/widget/Toolbar$LayoutParams;
+    check-cast v15, Landroidx/appcompat/widget/Toolbar$LayoutParams;
+
+    move/from16 p3, v1
 
     if-eqz v13, :cond_12
 
-    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
 
-    invoke-virtual {v15}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
-    move-result v15
+    move-result v1
 
-    if-gtz v15, :cond_13
+    if-gtz v1, :cond_13
 
     :cond_12
     if-eqz v14, :cond_14
 
-    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
 
-    invoke-virtual {v15}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
-    move-result v15
+    move-result v1
 
-    if-lez v15, :cond_14
+    if-lez v1, :cond_14
 
     :cond_13
-    const/16 v17, 0x1
+    move/from16 p5, p1
 
     goto :goto_e
 
     :cond_14
-    const/16 v17, 0x0
+    const/16 p5, 0x0
 
     :goto_e
-    iget v15, v0, Landroidx/appcompat/widget/Toolbar;->mGravity:I
+    iget v1, v0, Landroidx/appcompat/widget/Toolbar;->mGravity:I
 
-    and-int/lit8 v15, v15, 0x70
+    and-int/lit8 v1, v1, 0x70
 
-    move/from16 v18, v6
+    move/from16 v16, v3
 
-    const/16 v6, 0x30
+    const/16 v3, 0x30
 
-    if-eq v15, v6, :cond_18
+    if-eq v1, v3, :cond_18
 
-    const/16 v6, 0x50
+    const/16 v3, 0x50
 
-    if-eq v15, v6, :cond_17
+    if-eq v1, v3, :cond_17
 
-    sub-int v6, v5, v8
+    sub-int v1, v5, v8
 
-    sub-int/2addr v6, v9
+    sub-int/2addr v1, v9
 
-    sub-int/2addr v6, v2
+    sub-int v1, v1, p3
 
-    div-int/lit8 v6, v6, 0x2
+    div-int/lit8 v1, v1, 0x2
 
-    iget v15, v4, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+    iget v3, v2, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    move/from16 p3, v12
+    move/from16 v17, v3
 
-    iget v12, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginTop:I
+    iget v3, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginTop:I
 
-    move/from16 p5, v3
+    move/from16 v18, v3
 
-    add-int v3, v15, v12
+    add-int v3, v17, v18
 
-    if-ge v6, v3, :cond_15
+    if-ge v1, v3, :cond_15
 
-    add-int v6, v15, v12
+    add-int v1, v17, v18
 
     goto :goto_f
 
     :cond_15
     sub-int/2addr v5, v9
 
-    sub-int/2addr v5, v2
+    sub-int v5, v5, p3
 
-    sub-int/2addr v5, v6
+    sub-int/2addr v5, v1
 
     sub-int/2addr v5, v8
 
-    iget v2, v4, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    iget v2, v2, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
     iget v3, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginBottom:I
 
@@ -3617,99 +3590,86 @@
 
     if-ge v5, v2, :cond_16
 
-    iget v2, v7, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    iget v2, v15, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
     add-int/2addr v2, v3
 
     sub-int/2addr v2, v5
 
-    sub-int/2addr v6, v2
+    sub-int/2addr v1, v2
 
     const/4 v2, 0x0
 
-    invoke-static {v2, v6}, Ljava/lang/Math;->max(II)I
+    invoke-static {v2, v1}, Ljava/lang/Math;->max(II)I
 
-    move-result v6
+    move-result v1
 
     :cond_16
     :goto_f
-    add-int/2addr v8, v6
+    add-int/2addr v8, v1
 
     goto :goto_10
 
     :cond_17
-    move/from16 p5, v3
-
-    move/from16 p3, v12
-
     sub-int/2addr v5, v9
 
-    iget v3, v7, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
+    iget v1, v15, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    sub-int/2addr v5, v3
+    sub-int/2addr v5, v1
 
-    iget v3, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginBottom:I
+    iget v1, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginBottom:I
 
-    sub-int/2addr v5, v3
+    sub-int/2addr v5, v1
 
-    sub-int v8, v5, v2
+    sub-int v8, v5, p3
 
     goto :goto_10
 
     :cond_18
-    move/from16 p5, v3
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
-    move/from16 p3, v12
+    move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    iget v2, v2, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    move-result v2
+    add-int/2addr v1, v2
 
-    iget v3, v4, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+    iget v2, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginTop:I
 
-    add-int/2addr v2, v3
-
-    iget v3, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginTop:I
-
-    add-int v8, v2, v3
+    add-int v8, v1, v2
 
     :goto_10
-    if-eqz v1, :cond_1d
+    if-eqz p4, :cond_1d
 
-    if-eqz v17, :cond_19
+    if-eqz p5, :cond_19
 
     iget v1, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginStart:I
 
-    :goto_11
-    const/4 v2, 0x1
-
-    goto :goto_12
+    goto :goto_11
 
     :cond_19
     const/4 v1, 0x0
 
-    goto :goto_11
+    :goto_11
+    aget v2, v11, p1
 
-    :goto_12
-    aget v3, v11, v2
+    sub-int/2addr v1, v2
 
-    sub-int/2addr v1, v3
+    const/4 v2, 0x0
 
-    const/4 v3, 0x0
+    invoke-static {v2, v1}, Ljava/lang/Math;->max(II)I
 
-    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
+    move-result v3
 
-    move-result v4
-
-    sub-int/2addr v10, v4
+    sub-int/2addr v10, v3
 
     neg-int v1, v1
 
-    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
+    invoke-static {v2, v1}, Ljava/lang/Math;->max(II)I
 
     move-result v1
 
-    aput v1, v11, v2
+    aput v1, v11, p1
 
     if-eqz v13, :cond_1a
 
@@ -3737,24 +3697,24 @@
 
     add-int/2addr v3, v8
 
-    iget-object v4, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
 
-    invoke-virtual {v4, v2, v8, v10, v3}, Landroid/view/View;->layout(IIII)V
+    invoke-virtual {v5, v2, v8, v10, v3}, Landroid/view/View;->layout(IIII)V
 
-    iget v4, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
+    iget v5, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
 
-    sub-int/2addr v2, v4
+    sub-int/2addr v2, v5
 
     iget v1, v1, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
     add-int v8, v3, v1
 
-    goto :goto_13
+    goto :goto_12
 
     :cond_1a
     move v2, v10
 
-    :goto_13
+    :goto_12
     if-eqz v14, :cond_1b
 
     iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
@@ -3785,21 +3745,21 @@
 
     add-int/2addr v3, v8
 
-    iget-object v4, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
 
-    invoke-virtual {v4, v1, v8, v10, v3}, Landroid/view/View;->layout(IIII)V
+    invoke-virtual {v5, v1, v8, v10, v3}, Landroid/view/View;->layout(IIII)V
 
     iget v1, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
 
     sub-int v1, v10, v1
 
-    goto :goto_14
+    goto :goto_13
 
     :cond_1b
     move v1, v10
 
-    :goto_14
-    if-eqz v17, :cond_1c
+    :goto_13
+    if-eqz p5, :cond_1c
 
     invoke-static {v2, v1}, Ljava/lang/Math;->min(II)I
 
@@ -3808,28 +3768,28 @@
     move v10, v1
 
     :cond_1c
-    move/from16 v3, p5
+    move/from16 v3, v16
 
     goto/16 :goto_a
 
     :cond_1d
-    if-eqz v17, :cond_1e
+    if-eqz p5, :cond_1e
 
     iget v2, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginStart:I
 
     move v1, v2
 
-    :goto_15
+    :goto_14
     const/4 v2, 0x0
 
-    goto :goto_16
+    goto :goto_15
 
     :cond_1e
     const/4 v1, 0x0
 
-    goto :goto_15
+    goto :goto_14
 
-    :goto_16
+    :goto_15
     aget v3, v11, v2
 
     sub-int/2addr v1, v3
@@ -3838,7 +3798,7 @@
 
     move-result v3
 
-    add-int v3, v3, p5
+    add-int v3, v3, v16
 
     neg-int v1, v1
 
@@ -3858,40 +3818,40 @@
 
     check-cast v1, Landroidx/appcompat/widget/Toolbar$LayoutParams;
 
-    iget-object v4, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
-
-    invoke-virtual {v4}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v4
-
-    add-int/2addr v4, v3
-
     iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
 
-    invoke-virtual {v5}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v5}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v5
 
+    add-int/2addr v5, v3
+
+    iget-object v9, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+
+    invoke-virtual {v9}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v9
+
+    add-int/2addr v9, v8
+
+    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+
+    invoke-virtual {v13, v3, v8, v5, v9}, Landroid/view/View;->layout(IIII)V
+
+    iget v8, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
+
     add-int/2addr v5, v8
-
-    iget-object v6, v0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
-
-    invoke-virtual {v6, v3, v8, v4, v5}, Landroid/view/View;->layout(IIII)V
-
-    iget v6, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
-
-    add-int/2addr v4, v6
 
     iget v1, v1, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    add-int v8, v5, v1
+    add-int v8, v9, v1
 
-    goto :goto_17
+    goto :goto_16
 
     :cond_1f
-    move v4, v3
+    move v5, v3
 
-    :goto_17
+    :goto_16
     if-eqz v14, :cond_20
 
     iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
@@ -3914,41 +3874,41 @@
 
     add-int/2addr v1, v3
 
-    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+    iget-object v9, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
 
-    invoke-virtual {v5}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v9}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v5
+    move-result v9
 
-    add-int/2addr v5, v8
+    add-int/2addr v9, v8
 
-    iget-object v6, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
 
-    invoke-virtual {v6, v3, v8, v1, v5}, Landroid/view/View;->layout(IIII)V
+    invoke-virtual {v13, v3, v8, v1, v9}, Landroid/view/View;->layout(IIII)V
 
-    iget v5, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
+    iget v8, v0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
 
-    add-int/2addr v1, v5
+    add-int/2addr v1, v8
 
-    goto :goto_18
+    goto :goto_17
 
     :cond_20
     move v1, v3
 
-    :goto_18
-    if-eqz v17, :cond_21
+    :goto_17
+    if-eqz p5, :cond_21
 
-    invoke-static {v4, v1}, Ljava/lang/Math;->max(II)I
+    invoke-static {v5, v1}, Ljava/lang/Math;->max(II)I
 
     move-result v3
 
     :cond_21
-    :goto_19
+    :goto_18
     iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->mTempViews:Ljava/util/ArrayList;
 
-    const/4 v4, 0x3
+    const/4 v5, 0x3
 
-    invoke-direct {v0, v1, v4}, Landroidx/appcompat/widget/Toolbar;->addCustomViewsWithGravity(Ljava/util/List;I)V
+    invoke-direct {v0, v1, v5}, Landroidx/appcompat/widget/Toolbar;->addCustomViewsWithGravity(Ljava/util/List;I)V
 
     iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->mTempViews:Ljava/util/ArrayList;
 
@@ -3956,34 +3916,30 @@
 
     move-result v1
 
-    move v4, v3
+    move v5, v3
 
     move v3, v2
 
-    :goto_1a
+    :goto_19
     if-ge v3, v1, :cond_22
 
-    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->mTempViews:Ljava/util/ArrayList;
+    iget-object v8, v0, Landroidx/appcompat/widget/Toolbar;->mTempViews:Ljava/util/ArrayList;
 
-    invoke-virtual {v5, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v8, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v8
 
-    check-cast v5, Landroid/view/View;
+    check-cast v8, Landroid/view/View;
 
-    move/from16 v12, p3
+    invoke-direct {v0, v8, v5, v11, v12}, Landroidx/appcompat/widget/Toolbar;->layoutChildLeft(Landroid/view/View;I[II)I
 
-    invoke-direct {v0, v5, v4, v11, v12}, Landroidx/appcompat/widget/Toolbar;->layoutChildLeft(Landroid/view/View;I[II)I
-
-    move-result v4
+    move-result v5
 
     add-int/lit8 v3, v3, 0x1
 
-    goto :goto_1a
+    goto :goto_19
 
     :cond_22
-    move/from16 v12, p3
-
     iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->mTempViews:Ljava/util/ArrayList;
 
     const/4 v3, 0x5
@@ -3998,29 +3954,29 @@
 
     move v3, v2
 
-    :goto_1b
+    :goto_1a
     if-ge v3, v1, :cond_23
 
-    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->mTempViews:Ljava/util/ArrayList;
+    iget-object v8, v0, Landroidx/appcompat/widget/Toolbar;->mTempViews:Ljava/util/ArrayList;
 
-    invoke-virtual {v5, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v8, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v8
 
-    check-cast v5, Landroid/view/View;
+    check-cast v8, Landroid/view/View;
 
-    invoke-direct {v0, v5, v10, v11, v12}, Landroidx/appcompat/widget/Toolbar;->layoutChildRight(Landroid/view/View;I[II)I
+    invoke-direct {v0, v8, v10, v11, v12}, Landroidx/appcompat/widget/Toolbar;->layoutChildRight(Landroid/view/View;I[II)I
 
     move-result v10
 
     add-int/lit8 v3, v3, 0x1
 
-    goto :goto_1b
+    goto :goto_1a
 
     :cond_23
     iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->mTempViews:Ljava/util/ArrayList;
 
-    const/4 v3, 0x1
+    move/from16 v3, p1
 
     invoke-direct {v0, v1, v3}, Landroidx/appcompat/widget/Toolbar;->addCustomViewsWithGravity(Ljava/util/List;I)V
 
@@ -4030,44 +3986,44 @@
 
     move-result v1
 
-    sub-int v3, v16, v18
+    sub-int/2addr v4, v6
 
-    sub-int v3, v3, p4
+    sub-int/2addr v4, v7
 
-    div-int/lit8 v3, v3, 0x2
+    div-int/lit8 v4, v4, 0x2
 
-    add-int v3, v3, v18
+    add-int/2addr v4, v6
 
-    div-int/lit8 v5, v1, 0x2
+    div-int/lit8 v3, v1, 0x2
 
-    sub-int/2addr v3, v5
+    sub-int/2addr v4, v3
 
-    add-int/2addr v1, v3
+    add-int/2addr v1, v4
 
-    if-ge v3, v4, :cond_24
+    if-ge v4, v5, :cond_24
 
-    goto :goto_1c
+    goto :goto_1b
 
     :cond_24
     if-le v1, v10, :cond_25
 
     sub-int/2addr v1, v10
 
-    sub-int v4, v3, v1
+    sub-int v5, v4, v1
 
-    goto :goto_1c
+    goto :goto_1b
 
     :cond_25
-    move v4, v3
+    move v5, v4
 
-    :goto_1c
+    :goto_1b
     iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->mTempViews:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
     move-result v1
 
-    :goto_1d
+    :goto_1c
     if-ge v2, v1, :cond_26
 
     iget-object v3, v0, Landroidx/appcompat/widget/Toolbar;->mTempViews:Ljava/util/ArrayList;
@@ -4078,13 +4034,13 @@
 
     check-cast v3, Landroid/view/View;
 
-    invoke-direct {v0, v3, v4, v11, v12}, Landroidx/appcompat/widget/Toolbar;->layoutChildLeft(Landroid/view/View;I[II)I
+    invoke-direct {v0, v3, v5, v11, v12}, Landroidx/appcompat/widget/Toolbar;->layoutChildLeft(Landroid/view/View;I[II)I
 
-    move-result v4
+    move-result v5
 
     add-int/lit8 v2, v2, 0x1
 
-    goto :goto_1d
+    goto :goto_1c
 
     :cond_26
     iget-object v0, v0, Landroidx/appcompat/widget/Toolbar;->mTempViews:Ljava/util/ArrayList;
@@ -4095,705 +4051,686 @@
 .end method
 
 .method public onMeasure(II)V
-    .locals 16
+    .locals 14
 
-    move-object/from16 v7, p0
+    iget-object v7, p0, Landroidx/appcompat/widget/Toolbar;->mTempMargins:[I
 
-    iget-object v8, v7, Landroidx/appcompat/widget/Toolbar;->mTempMargins:[I
+    invoke-static {p0}, Landroidx/appcompat/widget/ViewUtils;->isLayoutRtl(Landroid/view/View;)Z
 
-    invoke-static/range {p0 .. p0}, Landroidx/appcompat/widget/ViewUtils;->isLayoutRtl(Landroid/view/View;)Z
+    move-result v8
 
-    move-result v9
+    const/4 v9, 0x0
 
-    const/4 v10, 0x0
+    xor-int/lit8 v10, v8, 0x1
 
-    xor-int/lit8 v11, v9, 0x1
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
 
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
+    invoke-direct {p0, v1}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
 
-    invoke-direct {v7, v0}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
+    move-result v1
 
-    move-result v0
+    const/4 v3, 0x0
 
-    const/4 v12, 0x0
+    if-eqz v1, :cond_0
 
-    if-eqz v0, :cond_0
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
 
     const/4 v5, 0x0
 
-    iget v6, v7, Landroidx/appcompat/widget/Toolbar;->mMaxButtonHeight:I
+    iget v6, p0, Landroidx/appcompat/widget/Toolbar;->mMaxButtonHeight:I
 
-    move-object/from16 v0, p0
+    move-object v0, p0
 
-    move/from16 v2, p1
-
-    move v3, v12
+    move v2, p1
 
     move/from16 v4, p2
 
     invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildConstrained(Landroid/view/View;IIIII)V
 
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
 
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v0
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
-
-    invoke-direct {v7, v1}, Landroidx/appcompat/widget/Toolbar;->getHorizontalMargins(Landroid/view/View;)I
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v1
 
-    add-int/2addr v0, v1
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
 
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
-
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v1
-
-    iget-object v2, v7, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
-
-    invoke-direct {v7, v2}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
+    invoke-direct {p0, v2}, Landroidx/appcompat/widget/Toolbar;->getHorizontalMargins(Landroid/view/View;)I
 
     move-result v2
 
     add-int/2addr v1, v2
 
-    invoke-static {v10, v1}, Ljava/lang/Math;->max(II)I
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
 
-    move-result v1
-
-    iget-object v2, v7, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
-
-    invoke-virtual {v2}, Landroid/view/View;->getMeasuredState()I
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v2
 
-    invoke-static {v10, v2}, Landroid/view/View;->combineMeasuredStates(II)I
+    iget-object v4, p0, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
+
+    invoke-direct {p0, v4}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
+
+    move-result v4
+
+    add-int/2addr v2, v4
+
+    invoke-static {v9, v2}, Ljava/lang/Math;->max(II)I
 
     move-result v2
 
-    move v13, v1
+    iget-object v4, p0, Landroidx/appcompat/widget/Toolbar;->mNavButtonView:Landroid/widget/ImageButton;
 
-    move v14, v2
+    invoke-virtual {v4}, Landroid/view/View;->getMeasuredState()I
+
+    move-result v4
+
+    invoke-static {v9, v4}, Landroid/view/View;->combineMeasuredStates(II)I
+
+    move-result v4
+
+    move v11, v2
+
+    move v12, v4
 
     goto :goto_0
 
     :cond_0
-    move v0, v10
+    move v1, v9
 
-    move v13, v0
+    move v11, v1
 
-    move v14, v13
+    move v12, v11
 
     :goto_0
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
 
-    invoke-direct {v7, v1}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
+    invoke-direct {p0, v2}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
 
-    move-result v1
+    move-result v2
 
-    if-eqz v1, :cond_1
+    if-eqz v2, :cond_1
 
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
 
     const/4 v5, 0x0
 
-    iget v6, v7, Landroidx/appcompat/widget/Toolbar;->mMaxButtonHeight:I
+    iget v6, p0, Landroidx/appcompat/widget/Toolbar;->mMaxButtonHeight:I
 
-    move-object/from16 v0, p0
+    move-object v0, p0
 
-    move/from16 v2, p1
-
-    move v3, v12
+    move v2, p1
 
     move/from16 v4, p2
 
     invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildConstrained(Landroid/view/View;IIIII)V
 
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
 
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v0
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
-
-    invoke-direct {v7, v1}, Landroidx/appcompat/widget/Toolbar;->getHorizontalMargins(Landroid/view/View;)I
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v1
 
-    add-int/2addr v0, v1
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
 
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
-
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v1
-
-    iget-object v2, v7, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
-
-    invoke-direct {v7, v2}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
+    invoke-direct {p0, v2}, Landroidx/appcompat/widget/Toolbar;->getHorizontalMargins(Landroid/view/View;)I
 
     move-result v2
 
     add-int/2addr v1, v2
 
-    invoke-static {v13, v1}, Ljava/lang/Math;->max(II)I
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
 
-    move-result v13
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
-
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredState()I
-
-    move-result v1
-
-    invoke-static {v14, v1}, Landroid/view/View;->combineMeasuredStates(II)I
-
-    move-result v14
-
-    :cond_1
-    invoke-virtual/range {p0 .. p0}, Landroidx/appcompat/widget/Toolbar;->getCurrentContentInsetStart()I
-
-    move-result v1
-
-    invoke-static {v1, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v12
-
-    sub-int/2addr v1, v0
-
-    invoke-static {v10, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    aput v0, v8, v9
-
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
-
-    invoke-direct {v7, v0}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
-
-    const/4 v5, 0x0
-
-    iget v6, v7, Landroidx/appcompat/widget/Toolbar;->mMaxButtonHeight:I
-
-    move-object/from16 v0, p0
-
-    move/from16 v2, p1
-
-    move v3, v12
-
-    move/from16 v4, p2
-
-    invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildConstrained(Landroid/view/View;IIIII)V
-
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v0
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
-
-    invoke-direct {v7, v1}, Landroidx/appcompat/widget/Toolbar;->getHorizontalMargins(Landroid/view/View;)I
-
-    move-result v1
-
-    add-int/2addr v0, v1
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
-
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v1
-
-    iget-object v2, v7, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
-
-    invoke-direct {v7, v2}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v2
 
-    add-int/2addr v1, v2
+    iget-object v3, p0, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
 
-    invoke-static {v13, v1}, Ljava/lang/Math;->max(II)I
+    invoke-direct {p0, v3}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
 
-    move-result v13
+    move-result v3
 
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
+    add-int/2addr v2, v3
 
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredState()I
-
-    move-result v1
-
-    invoke-static {v14, v1}, Landroid/view/View;->combineMeasuredStates(II)I
-
-    move-result v14
-
-    goto :goto_1
-
-    :cond_2
-    move v0, v10
-
-    :goto_1
-    invoke-virtual/range {p0 .. p0}, Landroidx/appcompat/widget/Toolbar;->getCurrentContentInsetEnd()I
-
-    move-result v1
-
-    invoke-static {v1, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v2
-
-    add-int v9, v2, v12
-
-    sub-int/2addr v1, v0
-
-    invoke-static {v10, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    aput v0, v8, v11
-
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mExpandedActionView:Landroid/view/View;
-
-    invoke-direct {v7, v0}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_3
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mExpandedActionView:Landroid/view/View;
-
-    const/4 v5, 0x0
-
-    move-object/from16 v0, p0
-
-    move/from16 v2, p1
-
-    move v3, v9
-
-    move/from16 v4, p2
-
-    move-object v6, v8
-
-    invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildCollapseMargins(Landroid/view/View;IIII[I)I
-
-    move-result v0
-
-    add-int/2addr v9, v0
-
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mExpandedActionView:Landroid/view/View;
-
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v0
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mExpandedActionView:Landroid/view/View;
-
-    invoke-direct {v7, v1}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
-
-    move-result v1
-
-    add-int/2addr v0, v1
-
-    invoke-static {v13, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v13
-
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mExpandedActionView:Landroid/view/View;
-
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredState()I
-
-    move-result v0
-
-    invoke-static {v14, v0}, Landroid/view/View;->combineMeasuredStates(II)I
-
-    move-result v14
-
-    :cond_3
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mLogoView:Landroid/widget/ImageView;
-
-    invoke-direct {v7, v0}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_4
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mLogoView:Landroid/widget/ImageView;
-
-    const/4 v5, 0x0
-
-    move-object/from16 v0, p0
-
-    move/from16 v2, p1
-
-    move v3, v9
-
-    move/from16 v4, p2
-
-    move-object v6, v8
-
-    invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildCollapseMargins(Landroid/view/View;IIII[I)I
-
-    move-result v0
-
-    add-int/2addr v9, v0
-
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mLogoView:Landroid/widget/ImageView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v0
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mLogoView:Landroid/widget/ImageView;
-
-    invoke-direct {v7, v1}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
-
-    move-result v1
-
-    add-int/2addr v0, v1
-
-    invoke-static {v13, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v13
-
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mLogoView:Landroid/widget/ImageView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredState()I
-
-    move-result v0
-
-    invoke-static {v14, v0}, Landroid/view/View;->combineMeasuredStates(II)I
-
-    move-result v14
-
-    :cond_4
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-static {v11, v2}, Ljava/lang/Math;->max(II)I
 
     move-result v11
 
-    move v12, v10
-
-    :goto_2
-    if-ge v12, v11, :cond_7
-
-    invoke-virtual {v7, v12}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v15
-
-    invoke-virtual {v15}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v0
-
-    check-cast v0, Landroidx/appcompat/widget/Toolbar$LayoutParams;
-
-    iget v0, v0, Landroidx/appcompat/widget/Toolbar$LayoutParams;->mViewType:I
-
-    if-nez v0, :cond_6
-
-    invoke-direct {v7, v15}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_5
-
-    goto :goto_3
-
-    :cond_5
-    const/4 v5, 0x0
-
-    move-object/from16 v0, p0
-
-    move-object v1, v15
-
-    move/from16 v2, p1
-
-    move v3, v9
-
-    move/from16 v4, p2
-
-    move-object v6, v8
-
-    invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildCollapseMargins(Landroid/view/View;IIII[I)I
-
-    move-result v0
-
-    add-int/2addr v9, v0
-
-    invoke-virtual {v15}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v0
-
-    invoke-direct {v7, v15}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
-
-    move-result v1
-
-    add-int/2addr v0, v1
-
-    invoke-static {v13, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    invoke-virtual {v15}, Landroid/view/View;->getMeasuredState()I
-
-    move-result v1
-
-    invoke-static {v14, v1}, Landroid/view/View;->combineMeasuredStates(II)I
-
-    move-result v1
-
-    move v13, v0
-
-    move v14, v1
-
-    :cond_6
-    :goto_3
-    add-int/lit8 v12, v12, 0x1
-
-    goto :goto_2
-
-    :cond_7
-    iget v0, v7, Landroidx/appcompat/widget/Toolbar;->mTitleMarginTop:I
-
-    iget v1, v7, Landroidx/appcompat/widget/Toolbar;->mTitleMarginBottom:I
-
-    add-int v11, v0, v1
-
-    iget v0, v7, Landroidx/appcompat/widget/Toolbar;->mTitleMarginStart:I
-
-    iget v1, v7, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
-
-    add-int v12, v0, v1
-
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
-
-    invoke-direct {v7, v0}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_8
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
-
-    add-int v3, v9, v12
-
-    move-object/from16 v0, p0
-
-    move/from16 v2, p1
-
-    move/from16 v4, p2
-
-    move v5, v11
-
-    move-object v6, v8
-
-    invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildCollapseMargins(Landroid/view/View;IIII[I)I
-
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v0
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
-
-    invoke-direct {v7, v1}, Landroidx/appcompat/widget/Toolbar;->getHorizontalMargins(Landroid/view/View;)I
-
-    move-result v1
-
-    add-int/2addr v0, v1
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
-
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v1
-
-    iget-object v2, v7, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
-
-    invoke-direct {v7, v2}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
-
-    move-result v2
-
-    add-int/2addr v1, v2
-
-    iget-object v2, v7, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mCollapseButtonView:Landroid/widget/ImageButton;
 
     invoke-virtual {v2}, Landroid/view/View;->getMeasuredState()I
 
     move-result v2
 
-    invoke-static {v14, v2}, Landroid/view/View;->combineMeasuredStates(II)I
+    invoke-static {v12, v2}, Landroid/view/View;->combineMeasuredStates(II)I
 
-    move-result v14
+    move-result v12
 
-    move v15, v1
-
-    move v6, v14
-
-    move v14, v0
-
-    goto :goto_4
-
-    :cond_8
-    move v15, v10
-
-    move v6, v14
-
-    move v14, v15
-
-    :goto_4
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
-
-    invoke-direct {v7, v0}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_9
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
-
-    add-int v3, v9, v12
-
-    add-int v5, v15, v11
-
-    move-object/from16 v0, p0
-
-    move/from16 v2, p1
-
-    move/from16 v4, p2
-
-    move v11, v6
-
-    move-object v6, v8
-
-    invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildCollapseMargins(Landroid/view/View;IIII[I)I
-
-    move-result v0
-
-    invoke-static {v14, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v14
-
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v0
-
-    iget-object v1, v7, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
-
-    invoke-direct {v7, v1}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
-
-    move-result v1
-
-    add-int/2addr v0, v1
-
-    add-int/2addr v15, v0
-
-    iget-object v0, v7, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredState()I
-
-    move-result v0
-
-    invoke-static {v11, v0}, Landroid/view/View;->combineMeasuredStates(II)I
-
-    move-result v6
-
-    goto :goto_5
-
-    :cond_9
-    move v11, v6
-
-    :goto_5
-    add-int/2addr v9, v14
-
-    invoke-static {v13, v15}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
-
-    move-result v1
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    :cond_1
+    invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getCurrentContentInsetStart()I
 
     move-result v2
 
-    add-int/2addr v2, v1
-
-    add-int/2addr v2, v9
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v1
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-static {v2, v1}, Ljava/lang/Math;->max(II)I
 
     move-result v3
 
-    add-int/2addr v3, v1
+    sub-int/2addr v2, v1
 
-    add-int/2addr v3, v0
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getSuggestedMinimumWidth()I
-
-    move-result v0
-
-    invoke-static {v2, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    const/high16 v1, -0x1000000
-
-    and-int/2addr v1, v6
-
-    move/from16 v2, p1
-
-    invoke-static {v0, v2, v1}, Landroid/view/View;->resolveSizeAndState(III)I
-
-    move-result v0
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getSuggestedMinimumHeight()I
+    invoke-static {v9, v2}, Ljava/lang/Math;->max(II)I
 
     move-result v1
 
-    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
+    aput v1, v7, v8
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
+
+    invoke-direct {p0, v1}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
 
     move-result v1
 
-    shl-int/lit8 v2, v6, 0x10
+    if-eqz v1, :cond_2
 
-    move/from16 v3, p2
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
 
-    invoke-static {v1, v3, v2}, Landroid/view/View;->resolveSizeAndState(III)I
+    const/4 v5, 0x0
+
+    iget v6, p0, Landroidx/appcompat/widget/Toolbar;->mMaxButtonHeight:I
+
+    move-object v0, p0
+
+    move v2, p1
+
+    move/from16 v4, p2
+
+    invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildConstrained(Landroid/view/View;IIIII)V
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v1
 
-    invoke-direct/range {p0 .. p0}, Landroidx/appcompat/widget/Toolbar;->shouldCollapse()Z
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
+
+    invoke-direct {p0, v2}, Landroidx/appcompat/widget/Toolbar;->getHorizontalMargins(Landroid/view/View;)I
 
     move-result v2
 
-    if-eqz v2, :cond_a
+    add-int/2addr v1, v2
+
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
+
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v2
+
+    iget-object v4, p0, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
+
+    invoke-direct {p0, v4}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
+
+    move-result v4
+
+    add-int/2addr v2, v4
+
+    invoke-static {v11, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v11
+
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
+
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredState()I
+
+    move-result v2
+
+    invoke-static {v12, v2}, Landroid/view/View;->combineMeasuredStates(II)I
+
+    move-result v12
+
+    goto :goto_1
+
+    :cond_2
+    move v1, v9
+
+    :goto_1
+    invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getCurrentContentInsetEnd()I
+
+    move-result v2
+
+    invoke-static {v2, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v4
+
+    add-int/2addr v3, v4
+
+    sub-int/2addr v2, v1
+
+    invoke-static {v9, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    aput v1, v7, v10
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mExpandedActionView:Landroid/view/View;
+
+    invoke-direct {p0, v1}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mExpandedActionView:Landroid/view/View;
+
+    const/4 v5, 0x0
+
+    move-object v0, p0
+
+    move v2, p1
+
+    move/from16 v4, p2
+
+    move-object v6, v7
+
+    invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildCollapseMargins(Landroid/view/View;IIII[I)I
+
+    move-result v1
+
+    add-int/2addr v3, v1
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mExpandedActionView:Landroid/view/View;
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v1
+
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mExpandedActionView:Landroid/view/View;
+
+    invoke-direct {p0, v2}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
+
+    move-result v2
+
+    add-int/2addr v1, v2
+
+    invoke-static {v11, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v11
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mExpandedActionView:Landroid/view/View;
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredState()I
+
+    move-result v1
+
+    invoke-static {v12, v1}, Landroid/view/View;->combineMeasuredStates(II)I
+
+    move-result v12
+
+    goto :goto_2
+
+    :cond_3
+    move-object v6, v7
+
+    :goto_2
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mLogoView:Landroid/widget/ImageView;
+
+    invoke-direct {p0, v1}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_4
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mLogoView:Landroid/widget/ImageView;
+
+    const/4 v5, 0x0
+
+    move-object v0, p0
+
+    move v2, p1
+
+    move/from16 v4, p2
+
+    invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildCollapseMargins(Landroid/view/View;IIII[I)I
+
+    move-result v1
+
+    add-int/2addr v3, v1
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mLogoView:Landroid/widget/ImageView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v1
+
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mLogoView:Landroid/widget/ImageView;
+
+    invoke-direct {p0, v2}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
+
+    move-result v2
+
+    add-int/2addr v1, v2
+
+    invoke-static {v11, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v11
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mLogoView:Landroid/widget/ImageView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredState()I
+
+    move-result v1
+
+    invoke-static {v12, v1}, Landroid/view/View;->combineMeasuredStates(II)I
+
+    move-result v12
+
+    :cond_4
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v7
+
+    move v8, v9
+
+    :goto_3
+    if-ge v8, v7, :cond_7
+
+    invoke-virtual {p0, v8}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v2
+
+    check-cast v2, Landroidx/appcompat/widget/Toolbar$LayoutParams;
+
+    iget v2, v2, Landroidx/appcompat/widget/Toolbar$LayoutParams;->mViewType:I
+
+    if-nez v2, :cond_5
+
+    invoke-direct {p0, v1}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_6
+
+    :cond_5
+    move v10, v3
+
+    goto :goto_4
+
+    :cond_6
+    const/4 v5, 0x0
+
+    move-object v0, p0
+
+    move v2, p1
+
+    move/from16 v4, p2
+
+    invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildCollapseMargins(Landroid/view/View;IIII[I)I
+
+    move-result v5
+
+    move v10, v3
+
+    add-int v3, v10, v5
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v2
+
+    invoke-direct {p0, v1}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
+
+    move-result v4
+
+    add-int/2addr v2, v4
+
+    invoke-static {v11, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredState()I
+
+    move-result v1
+
+    invoke-static {v12, v1}, Landroid/view/View;->combineMeasuredStates(II)I
+
+    move-result v1
+
+    move v12, v1
+
+    move v11, v2
+
+    goto :goto_5
+
+    :goto_4
+    move v3, v10
+
+    :goto_5
+    add-int/lit8 v8, v8, 0x1
+
+    goto :goto_3
+
+    :cond_7
+    move v10, v3
+
+    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginTop:I
+
+    iget v2, p0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginBottom:I
+
+    add-int v5, v1, v2
+
+    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginStart:I
+
+    iget v2, p0, Landroidx/appcompat/widget/Toolbar;->mTitleMarginEnd:I
+
+    add-int v7, v1, v2
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+
+    invoke-direct {p0, v1}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_8
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+
+    add-int v3, v10, v7
+
+    move-object v0, p0
+
+    move v2, p1
+
+    move/from16 v4, p2
+
+    invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildCollapseMargins(Landroid/view/View;IIII[I)I
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v1
+
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+
+    invoke-direct {p0, v2}, Landroidx/appcompat/widget/Toolbar;->getHorizontalMargins(Landroid/view/View;)I
+
+    move-result v2
+
+    add-int/2addr v1, v2
+
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v2
+
+    iget-object v3, p0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+
+    invoke-direct {p0, v3}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
+
+    move-result v3
+
+    add-int/2addr v2, v3
+
+    iget-object v3, p0, Landroidx/appcompat/widget/Toolbar;->mTitleTextView:Landroid/widget/TextView;
+
+    invoke-virtual {v3}, Landroid/view/View;->getMeasuredState()I
+
+    move-result v3
+
+    invoke-static {v12, v3}, Landroid/view/View;->combineMeasuredStates(II)I
+
+    move-result v12
+
+    move v8, v1
+
+    move v13, v12
+
+    move v12, v2
 
     goto :goto_6
 
-    :cond_a
-    move v10, v1
+    :cond_8
+    move v8, v9
+
+    move v13, v12
+
+    move v12, v8
 
     :goto_6
-    invoke-virtual {v7, v0, v10}, Landroid/view/View;->setMeasuredDimension(II)V
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+
+    invoke-direct {p0, v1}, Landroidx/appcompat/widget/Toolbar;->shouldLayout(Landroid/view/View;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_9
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+
+    add-int v3, v10, v7
+
+    add-int/2addr v5, v12
+
+    move-object v0, p0
+
+    move v2, p1
+
+    move/from16 v4, p2
+
+    invoke-direct/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->measureChildCollapseMargins(Landroid/view/View;IIII[I)I
+
+    move-result v1
+
+    invoke-static {v8, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v8
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v1
+
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+
+    invoke-direct {p0, v2}, Landroidx/appcompat/widget/Toolbar;->getVerticalMargins(Landroid/view/View;)I
+
+    move-result v2
+
+    add-int/2addr v1, v2
+
+    add-int/2addr v12, v1
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->mSubtitleTextView:Landroid/widget/TextView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredState()I
+
+    move-result v1
+
+    invoke-static {v13, v1}, Landroid/view/View;->combineMeasuredStates(II)I
+
+    move-result v13
+
+    :cond_9
+    add-int v3, v10, v8
+
+    invoke-static {v11, v12}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
+
+    move-result v2
+
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
+
+    move-result v4
+
+    add-int/2addr v4, v2
+
+    add-int/2addr v4, v3
+
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
+
+    move-result v2
+
+    invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
+
+    move-result v3
+
+    add-int/2addr v3, v2
+
+    add-int/2addr v3, v1
+
+    invoke-virtual {p0}, Landroid/view/View;->getSuggestedMinimumWidth()I
+
+    move-result v1
+
+    invoke-static {v4, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    const/high16 v2, -0x1000000
+
+    and-int/2addr v2, v13
+
+    invoke-static {v1, p1, v2}, Landroid/view/View;->resolveSizeAndState(III)I
+
+    move-result v1
+
+    invoke-virtual {p0}, Landroid/view/View;->getSuggestedMinimumHeight()I
+
+    move-result v2
+
+    invoke-static {v3, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    shl-int/lit8 v3, v13, 0x10
+
+    move/from16 v4, p2
+
+    invoke-static {v2, v4, v3}, Landroid/view/View;->resolveSizeAndState(III)I
+
+    move-result v2
+
+    invoke-direct {p0}, Landroidx/appcompat/widget/Toolbar;->shouldCollapse()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_a
+
+    goto :goto_7
+
+    :cond_a
+    move v9, v2
+
+    :goto_7
+    invoke-virtual {p0, v1, v9}, Landroid/view/View;->setMeasuredDimension(II)V
 
     return-void
 .end method
@@ -5139,7 +5076,7 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
@@ -5153,7 +5090,6 @@
     invoke-virtual {p1, p0}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -5394,7 +5330,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-direct {p0}, Landroidx/appcompat/widget/Toolbar;->ensureMenuView()V
@@ -5407,6 +5343,7 @@
 
     if-ne v0, p1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -5448,7 +5385,7 @@
 
     invoke-virtual {p1, v0, v1}, Landroidx/appcompat/view/menu/MenuBuilder;->addMenuPresenter(Landroidx/appcompat/view/menu/MenuPresenter;Landroid/content/Context;)V
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_4
     iget-object p1, p0, Landroidx/appcompat/widget/Toolbar;->mPopupContext:Landroid/content/Context;
@@ -5469,7 +5406,7 @@
 
     invoke-virtual {p1, v0}, Landroidx/appcompat/widget/Toolbar$ExpandedActionViewMenuPresenter;->updateMenuView(Z)V
 
-    :goto_0
+    :goto_1
     iget-object p1, p0, Landroidx/appcompat/widget/Toolbar;->mMenuView:Landroidx/appcompat/widget/ActionMenuView;
 
     iget v0, p0, Landroidx/appcompat/widget/Toolbar;->mPopupTheme:I
@@ -5719,7 +5656,7 @@
 
     iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->mPopupContext:Landroid/content/Context;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroid/view/ContextThemeWrapper;
@@ -5733,7 +5670,6 @@
     iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->mPopupContext:Landroid/content/Context;
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -6202,12 +6138,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -6260,11 +6195,11 @@
 
     if-nez v1, :cond_1
 
-    new-instance v1, LA/C2;
+    new-instance v1, LC3/u2;
 
-    const/16 v2, 0xe
+    const/4 v2, 0x5
 
-    invoke-direct {v1, p0, v2}, LA/C2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC3/u2;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {v1}, Landroidx/appcompat/widget/Toolbar$Api33Impl;->newOnBackInvokedCallback(Ljava/lang/Runnable;)Landroid/window/OnBackInvokedCallback;
 
@@ -6279,7 +6214,7 @@
 
     iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->mBackInvokedDispatcher:Landroid/window/OnBackInvokedDispatcher;
 
-    goto :goto_1
+    return-void
 
     :cond_2
     if-nez v1, :cond_3
@@ -6297,6 +6232,5 @@
     iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->mBackInvokedDispatcher:Landroid/window/OnBackInvokedDispatcher;
 
     :cond_3
-    :goto_1
     return-void
 .end method

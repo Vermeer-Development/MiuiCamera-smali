@@ -1,558 +1,1102 @@
 .class public final LX/b;
-.super Ljava/lang/Object;
+.super Landroid/graphics/drawable/Drawable;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:[Ljava/lang/String;
+# instance fields
+.field public a:Ljava/util/ArrayList;
 
-.field public static final b:[Ljava/lang/String;
+.field public b:Landroid/content/Context;
 
-.field public static final c:[Ljava/lang/String;
+.field public c:Landroid/graphics/Paint;
 
-.field public static final d:Ljava/util/List;
+.field public d:Landroid/graphics/Paint;
+
+.field public e:Landroid/graphics/Paint;
+
+.field public f:Landroid/graphics/Paint;
+
+.field public g:Ljava/util/HashMap;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljava/util/List<",
-            "Ljava/lang/String;",
+            "Ljava/util/HashMap<",
+            "Ljava/lang/Integer;",
+            "Ljava/lang/Float;",
             ">;"
         }
     .end annotation
 .end field
 
-.field public static final e:Ljava/util/List;
+.field public h:Ljava/util/HashMap;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljava/util/List<",
-            "Ljava/lang/String;",
+            "Ljava/util/HashMap<",
+            "Ljava/lang/Integer;",
+            "Landroid/graphics/Rect;",
             ">;"
         }
     .end annotation
 .end field
 
-.field public static final f:Ljava/util/List;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/List<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public i:F
 
-.field public static final g:Ljava/util/List;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/List<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public j:F
 
-.field public static final h:I
+.field public k:F
 
-.field public static final i:I
+.field public l:I
 
-.field public static final j:I
-
-.field public static final k:[Ljava/lang/String;
-
-.field public static final l:[Ljava/lang/String;
-
-.field public static final m:[Ljava/lang/String;
-
-.field public static final n:[Ljava/lang/String;
-
-.field public static final o:[Ljava/lang/String;
-
-.field public static final p:[Ljava/lang/String;
-
-.field public static final q:[Ljava/lang/String;
-
-.field public static final r:[Ljava/lang/String;
-
-.field public static final s:[Ljava/lang/String;
-
-.field public static final t:[Ljava/lang/String;
-
-.field public static final u:[Ljava/lang/String;
-
-.field public static final v:[Ljava/lang/String;
-
-.field public static final w:[Ljava/lang/String;
+.field public m:I
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 25
+# virtual methods
+.method public final a(Landroid/graphics/Canvas;Landroid/graphics/Rect;LX/g;)V
+    .locals 2
 
-    const-string v9, "11"
+    iget v0, p0, LX/b;->m:I
 
-    const-string v10, "10"
+    const/4 v1, 0x1
 
-    const-string v0, "0"
+    if-eq v0, v1, :cond_1
 
-    const-string v1, "6"
+    const/4 v1, 0x2
 
-    const-string v2, "2"
+    if-eq v0, v1, :cond_0
 
-    const-string v3, "4"
+    return-void
 
-    const-string v4, "5"
+    :cond_0
+    iget p3, p3, LX/g;->b:I
 
-    const-string v5, "1"
+    invoke-static {p3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    const-string v6, "7"
+    move-result-object p3
 
-    const-string v7, "8"
+    goto :goto_0
 
-    const-string v8, "9"
+    :cond_1
+    iget p3, p3, LX/g;->a:I
 
-    filled-new-array/range {v0 .. v10}, [Ljava/lang/String;
+    invoke-static {p3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object p3
+
+    :goto_0
+    iget v0, p2, Landroid/graphics/Rect;->left:I
+
+    int-to-float v0, v0
+
+    iget p2, p2, Landroid/graphics/Rect;->top:I
+
+    int-to-float p2, p2
+
+    iget-object p0, p0, LX/b;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {p1, p3, v0, p2, p0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final b(Landroid/graphics/Rect;Landroid/graphics/Rect;LX/g;)Landroid/graphics/Rect;
+    .locals 4
+
+    if-nez p1, :cond_0
+
+    move-object p1, p2
+
+    :cond_0
+    iget-object p0, p0, LX/b;->g:Ljava/util/HashMap;
+
+    iget v0, p3, LX/g;->a:I
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
 
-    sput-object v0, LX/b;->a:[Ljava/lang/String;
+    invoke-virtual {p0, v0}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
 
-    const-string v8, "11"
+    move-result v0
 
-    const-string v9, "10"
+    if-eqz v0, :cond_1
 
-    const-string v1, "0"
+    iget p3, p3, LX/g;->a:I
 
-    const-string v2, "6"
+    invoke-static {p3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    const-string v3, "2"
+    move-result-object p3
 
-    const-string v4, "4"
+    invoke-virtual {p0, p3}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string v5, "5"
+    move-result-object p0
 
-    const-string v6, "1"
+    check-cast p0, Ljava/lang/Float;
 
-    const-string v7, "9"
+    invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
 
-    filled-new-array/range {v1 .. v9}, [Ljava/lang/String;
+    move-result p0
 
-    move-result-object v0
+    goto :goto_0
 
-    sput-object v0, LX/b;->b:[Ljava/lang/String;
+    :cond_1
+    const/high16 p0, 0x3f800000    # 1.0f
 
-    const-string v5, "15"
+    :goto_0
+    iget p3, p1, Landroid/graphics/Rect;->left:I
 
-    const-string v6, "16"
+    int-to-float v0, p3
 
-    const-string v1, "0"
+    iget v1, p2, Landroid/graphics/Rect;->left:I
 
-    const-string v2, "12"
+    sub-int/2addr v1, p3
 
-    const-string v3, "13"
+    int-to-float p3, v1
 
-    const-string v4, "14"
+    mul-float/2addr p3, p0
 
-    filled-new-array/range {v1 .. v6}, [Ljava/lang/String;
+    add-float/2addr p3, v0
 
-    move-result-object v0
+    float-to-int p3, p3
 
-    sput-object v0, LX/b;->c:[Ljava/lang/String;
+    iget v0, p1, Landroid/graphics/Rect;->top:I
 
-    const-string v0, "KR"
+    int-to-float v1, v0
 
-    const-string v1, "JP"
+    iget v2, p2, Landroid/graphics/Rect;->top:I
 
-    const-string v2, "HK"
+    sub-int/2addr v2, v0
 
-    const-string v3, "MO"
+    int-to-float v0, v2
 
-    const-string v4, "TW"
+    mul-float/2addr v0, p0
 
-    filled-new-array {v2, v3, v4, v0, v1}, [Ljava/lang/String;
+    add-float/2addr v0, v1
 
-    move-result-object v0
+    float-to-int v0, v0
 
-    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    iget v1, p1, Landroid/graphics/Rect;->right:I
 
-    move-result-object v0
+    int-to-float v2, v1
 
-    sput-object v0, LX/b;->d:Ljava/util/List;
+    iget v3, p2, Landroid/graphics/Rect;->right:I
 
-    const-string v10, "PH"
+    sub-int/2addr v3, v1
 
-    const-string v11, "TL"
+    int-to-float v1, v3
 
-    const-string v1, "VN"
+    mul-float/2addr v1, p0
 
-    const-string v2, "LA"
+    add-float/2addr v1, v2
 
-    const-string v3, "KH"
+    float-to-int v1, v1
 
-    const-string v4, "TH"
+    iget p1, p1, Landroid/graphics/Rect;->bottom:I
 
-    const-string v5, "MM"
+    int-to-float v2, p1
 
-    const-string v6, "MY"
+    iget p2, p2, Landroid/graphics/Rect;->bottom:I
 
-    const-string v7, "SG"
+    sub-int/2addr p2, p1
 
-    const-string v8, "ID"
+    int-to-float p1, p2
 
-    const-string v9, "BN"
+    mul-float/2addr p1, p0
 
-    filled-new-array/range {v1 .. v11}, [Ljava/lang/String;
+    add-float/2addr p1, v2
 
-    move-result-object v0
+    float-to-int p0, p1
 
-    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    new-instance p1, Landroid/graphics/Rect;
 
-    move-result-object v0
+    invoke-direct {p1, p3, v0, v1, p0}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    sput-object v0, LX/b;->e:Ljava/util/List;
+    return-object p1
+.end method
 
-    const-string v0, "IN"
+.method public final c(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/Rect;FFFZ)V
+    .locals 31
 
-    filled-new-array {v0}, [Ljava/lang/String;
+    move-object/from16 v0, p0
 
-    move-result-object v0
+    move-object/from16 v1, p1
 
-    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    move-object/from16 v5, p2
 
-    move-result-object v0
+    move-object/from16 v2, p3
 
-    sput-object v0, LX/b;->f:Ljava/util/List;
+    move/from16 v3, p5
 
-    const-string v0, "RU"
+    const/4 v13, 0x0
 
-    const-string v1, "BY"
+    const/16 v14, 0x8
 
-    filled-new-array {v0, v1}, [Ljava/lang/String;
+    iget-object v4, v0, LX/b;->b:Landroid/content/Context;
 
-    move-result-object v2
+    invoke-virtual {v4}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    invoke-static {v2}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    move-result-object v15
 
-    move-result-object v2
+    const/16 v16, 0x7
 
-    sput-object v2, LX/b;->g:Ljava/util/List;
+    const v6, 0x7f070544
 
-    invoke-static {}, LG7/c;->b()Z
+    invoke-virtual {v15, v6}, Landroid/content/res/Resources;->getDimension(I)F
 
-    move-result v2
+    move-result v6
 
-    if-nez v2, :cond_1
+    invoke-virtual {v4}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    invoke-static {}, LG7/c;->e()Z
+    move-result-object v15
 
-    move-result v2
+    const/16 v17, 0x6
 
-    if-eqz v2, :cond_0
+    const v7, 0x7f070545
+
+    invoke-virtual {v15, v7}, Landroid/content/res/Resources;->getDimension(I)F
+
+    move-result v7
+
+    invoke-virtual {v4}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v4
+
+    const v15, 0x7f070546
+
+    invoke-virtual {v4, v15}, Landroid/content/res/Resources;->getDimension(I)F
+
+    move-result v4
+
+    invoke-virtual {v2}, Landroid/graphics/Rect;->height()I
+
+    move-result v15
+
+    int-to-float v15, v15
+
+    cmpg-float v15, v15, v4
+
+    if-ltz v15, :cond_1
+
+    invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
+
+    move-result v15
+
+    int-to-float v15, v15
+
+    cmpg-float v15, v15, v4
+
+    if-gez v15, :cond_0
 
     goto :goto_0
 
     :cond_0
-    const/16 v2, 0x14
+    const/4 v8, 0x2
+
+    const/4 v15, 0x4
+
+    const/16 v18, 0x5
+
+    const/16 v19, 0x3
+
+    const/16 v20, 0x1
 
     goto :goto_1
 
     :cond_1
     :goto_0
-    const/16 v2, 0x28
+    invoke-virtual {v2}, Landroid/graphics/Rect;->height()I
+
+    move-result v15
+
+    const/16 v18, 0x5
+
+    invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
+
+    move-result v8
+
+    invoke-static {v15, v8}, Ljava/lang/Math;->min(II)I
+
+    move-result v8
+
+    int-to-float v8, v8
+
+    div-float/2addr v8, v4
+
+    const/4 v15, 0x4
+
+    const/16 v19, 0x3
+
+    float-to-double v9, v8
+
+    float-to-double v7, v7
+
+    mul-double/2addr v7, v9
+
+    double-to-float v7, v7
+
+    const/4 v8, 0x2
+
+    const/16 v20, 0x1
+
+    float-to-double v11, v6
+
+    mul-double/2addr v11, v9
+
+    double-to-float v6, v11
 
     :goto_1
-    sput v2, LX/b;->h:I
+    if-eqz p7, :cond_2
 
-    invoke-static {}, LG7/c;->b()Z
+    sub-float v4, v7, p4
 
-    move-result v2
+    iget v0, v0, LX/b;->i:F
 
-    const/4 v3, 0x0
+    mul-float/2addr v4, v0
 
-    const/16 v4, 0x32
+    sub-float v4, v7, v4
 
-    if-eqz v2, :cond_2
+    invoke-static {v7, v3, v0, v7}, LC/H;->a(FFFF)F
 
-    move v2, v4
+    move-result v0
 
     goto :goto_2
 
     :cond_2
-    move v2, v3
+    sub-float v4, v7, p4
+
+    iget v0, v0, LX/b;->j:F
+
+    mul-float/2addr v4, v0
+
+    sub-float v4, v7, v4
+
+    invoke-static {v7, v3, v0, v7}, LC/H;->a(FFFF)F
+
+    move-result v0
 
     :goto_2
-    sput v2, LX/b;->i:I
+    add-float v7, v4, p6
 
-    invoke-static {}, LG7/c;->b()Z
+    add-float v9, v0, p6
 
-    move-result v2
+    iget v0, v2, Landroid/graphics/Rect;->top:I
 
-    if-eqz v2, :cond_3
+    int-to-float v10, v0
 
-    move v3, v4
+    iget v0, v2, Landroid/graphics/Rect;->bottom:I
 
-    :cond_3
-    sput v3, LX/b;->j:I
+    int-to-float v11, v0
 
-    const-string/jumbo v2, "pref_old_beautify_level_key_capture"
+    iget v0, v2, Landroid/graphics/Rect;->right:I
 
-    const-string v3, "pref_beautify_skin_smooth_ratio_key"
+    int-to-float v12, v0
 
-    filled-new-array {v2, v3}, [Ljava/lang/String;
+    iget v0, v2, Landroid/graphics/Rect;->left:I
 
-    move-result-object v2
+    int-to-float v0, v0
 
-    sput-object v2, LX/b;->k:[Ljava/lang/String;
+    add-float v21, v10, v9
 
-    const-string v2, "pref_beauty_body_slim_ratio"
+    add-float v22, v10, v6
 
-    const-string v4, "pref_beauty_shoulder_slim_ratio"
+    add-float v23, v0, v6
 
-    const-string v5, "pref_beauty_whole_body_slim_ratio"
+    add-float v24, v0, v7
 
-    const-string v6, "key_beauty_leg_slim_ratio"
+    new-array v2, v14, [F
 
-    const-string v7, "pref_beauty_head_slim_ratio"
+    aput v0, v2, v13
 
-    filled-new-array {v5, v6, v7, v2, v4}, [Ljava/lang/String;
+    aput v21, v2, v20
 
-    move-result-object v2
+    aput v0, v2, v8
 
-    sput-object v2, LX/b;->l:[Ljava/lang/String;
+    aput v22, v2, v19
 
-    const-string v12, "pref_beautify_slim_nose_ratio_key"
+    aput v23, v2, v15
 
-    const-string v13, "pref_beautify_hairline_ratio_key"
+    aput v10, v2, v18
 
-    const-string v4, "pref_beautify_slim_face_ratio_key"
+    aput v24, v2, v17
 
-    const-string v5, "pref_beautify_enlarge_eye_ratio_key"
+    aput v10, v2, v16
 
-    const-string v6, "pref_beautify_nose_ratio_key"
+    new-instance v3, Landroid/graphics/RectF;
 
-    const-string v7, "pref_beautify_chin_ratio_key"
+    const/high16 v4, 0x40000000    # 2.0f
 
-    const-string v8, "pref_beautify_lips_ratio_key"
+    mul-float v25, v6, v4
 
-    const-string v9, "pref_beautify_risorius_ratio_key"
+    add-float v4, v0, v25
 
-    const-string v10, "pref_beautify_neck_ratio_key"
+    move/from16 v26, v8
 
-    const-string v11, "pref_beautify_smile_ratio_key"
+    add-float v8, v10, v25
 
-    filled-new-array/range {v4 .. v13}, [Ljava/lang/String;
+    invoke-direct {v3, v0, v10, v4, v8}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    move-result-object v2
+    invoke-virtual {v1, v2, v5}, Landroid/graphics/Canvas;->drawLines([FLandroid/graphics/Paint;)V
 
-    sput-object v2, LX/b;->m:[Ljava/lang/String;
+    const/high16 v2, 0x43340000    # 180.0f
 
-    const-string v18, "pref_beautify_lips_ratio_key"
+    move-object v1, v3
 
-    const-string v19, "pref_beautify_hairline_ratio_key"
+    const/high16 v3, 0x42b40000    # 90.0f
 
-    const-string v4, "pref_beautify_skin_smooth_ratio_key"
+    move/from16 v27, v4
 
-    const-string v5, "pref_beautify_whiten_ratio_key"
+    const/4 v4, 0x0
 
-    const-string v6, "pref_beautify_solid_ratio_key"
+    move/from16 v28, v27
 
-    const-string v7, "pref_beautify_makeup_ratio_key"
+    move/from16 v27, v15
 
-    const-string v8, "pref_beautify_slim_face_ratio_key"
+    move/from16 v15, v28
 
-    const-string v9, "pref_beautify_down_head_narrow"
+    move/from16 v28, v13
 
-    const-string v10, "pref_beautify_hair_puffy_key"
+    move v13, v0
 
-    const-string v11, "pref_beautify_enlarge_eye_ratio_key"
+    move-object/from16 v0, p1
 
-    const-string v12, "pref_beautify_nose_ratio_key"
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
-    const-string v13, "pref_beautify_nose_tip"
+    sub-float v9, v11, v9
 
-    const-string v14, "pref_beautify_temple"
+    sub-float v29, v11, v6
 
-    const-string v15, "pref_beautify_cheekbone"
+    sub-float v6, v12, v6
 
-    const-string v16, "pref_beautify_jaw"
+    sub-float v7, v12, v7
 
-    const-string v17, "pref_beautify_chin_ratio_key"
+    new-array v1, v14, [F
 
-    filled-new-array/range {v4 .. v19}, [Ljava/lang/String;
+    aput v12, v1, v28
 
-    move-result-object v2
+    aput v9, v1, v20
 
-    sput-object v2, LX/b;->n:[Ljava/lang/String;
+    aput v12, v1, v26
 
-    const-string v17, "pref_beautify_hairline_ratio_key"
+    aput v29, v1, v19
 
-    const-string v18, "pref_beautify_makeup_ratio_key"
+    aput v6, v1, v27
 
-    const-string v4, "pref_beautify_skin_smooth_ratio_key"
+    aput v11, v1, v18
 
-    const-string v5, "pref_beautify_whiten_ratio_key"
+    aput v7, v1, v17
 
-    const-string v6, "pref_beautify_solid_ratio_key"
+    aput v11, v1, v16
 
-    const-string v7, "pref_beautify_slim_face_ratio_key"
+    new-instance v2, Landroid/graphics/RectF;
 
-    const-string v8, "pref_beautify_down_head_narrow"
+    sub-float v3, v12, v25
 
-    const-string v9, "pref_beautify_enlarge_eye_ratio_key"
+    sub-float v4, v11, v25
 
-    const-string v10, "pref_beautify_nose_ratio_key"
+    invoke-direct {v2, v3, v4, v12, v11}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    const-string v11, "pref_beautify_nose_tip"
+    invoke-virtual {v0, v1, v5}, Landroid/graphics/Canvas;->drawLines([FLandroid/graphics/Paint;)V
 
-    const-string v12, "pref_beautify_temple"
+    move-object v1, v2
 
-    const-string v13, "pref_beautify_cheekbone"
+    const/4 v2, 0x0
 
-    const-string v14, "pref_beautify_jaw"
+    move/from16 v25, v3
 
-    const-string v15, "pref_beautify_chin_ratio_key"
+    const/high16 v3, 0x42b40000    # 90.0f
 
-    const-string v16, "pref_beautify_lips_ratio_key"
+    move/from16 v30, v4
 
-    filled-new-array/range {v4 .. v18}, [Ljava/lang/String;
+    const/4 v4, 0x0
 
-    move-result-object v2
+    move/from16 p0, v6
 
-    sput-object v2, LX/b;->o:[Ljava/lang/String;
+    move/from16 p3, v7
 
-    const-string v9, "pref_beautify_gentleman_makeups_ratio_key"
+    move/from16 v6, v25
 
-    const-string v10, "pref_beautify_toughman_makeups_ratio_key"
+    move/from16 v7, v30
 
-    const-string v4, "pref_beautify_makeups_none"
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
-    const-string v5, "pref_beautify_solid_makeups_ratio_key"
+    new-array v1, v14, [F
 
-    const-string v6, "pref_beautify_nude_makeups_ratio_key"
+    aput v13, v1, v28
 
-    const-string v7, "pref_beautify_female_pink_makeups_ratio_key"
+    aput v9, v1, v20
 
-    const-string v8, "pref_beautify_female_blue_makeups_ratio_key"
+    aput v13, v1, v26
 
-    filled-new-array/range {v4 .. v10}, [Ljava/lang/String;
+    aput v29, v1, v19
 
-    move-result-object v2
+    aput v23, v1, v27
 
-    sput-object v2, LX/b;->p:[Ljava/lang/String;
+    aput v11, v1, v18
 
-    const-string v9, "pref_beautify_qianjin_makeups_ratio_key"
+    aput v24, v1, v17
 
-    const-string v10, "pref_beautify_yanku_makeups_ratio_key"
+    aput v11, v1, v16
 
-    const-string v4, "pref_beautify_makeups_none"
+    new-instance v2, Landroid/graphics/RectF;
 
-    const-string v5, "pref_beautify_danyan_makeups_ratio_key"
+    invoke-direct {v2, v13, v7, v15, v11}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    const-string v6, "pref_beautify_xiazhi_makeups_ratio_key"
+    invoke-virtual {v0, v1, v5}, Landroid/graphics/Canvas;->drawLines([FLandroid/graphics/Paint;)V
 
-    const-string v7, "pref_beautify_yuanqi_makeups_ratio_key"
+    move-object v1, v2
 
-    const-string v8, "pref_beautify_ruanmei_makeups_ratio_key"
+    const/high16 v2, 0x42b40000    # 90.0f
 
-    filled-new-array/range {v4 .. v10}, [Ljava/lang/String;
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
-    move-result-object v2
+    new-array v1, v14, [F
 
-    sput-object v2, LX/b;->q:[Ljava/lang/String;
+    aput v12, v1, v28
 
-    const-string v23, "pref_beautify_ny_makeups_ratio_key"
+    aput v21, v1, v20
 
-    const-string v24, "pref_beautify_tk_makeups_ratio_key"
+    aput v12, v1, v26
 
-    const-string v4, "pref_beautify_makeups_none"
+    aput v22, v1, v19
 
-    const-string v5, "pref_beautify_danyan_makeups_ratio_key"
+    aput p0, v1, v27
 
-    const-string v6, "pref_beautify_xiazhi_makeups_ratio_key"
+    aput v10, v1, v18
 
-    const-string v7, "pref_beautify_yuanqi_makeups_ratio_key"
+    aput p3, v1, v17
 
-    const-string v8, "pref_beautify_ruanmei_makeups_ratio_key"
+    aput v10, v1, v16
 
-    const-string v9, "pref_beautify_qianjin_makeups_ratio_key"
+    new-instance v2, Landroid/graphics/RectF;
 
-    const-string v10, "pref_beautify_yanku_makeups_ratio_key"
+    invoke-direct {v2, v6, v10, v12, v8}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    const-string v11, "pref_beautify_qcy_makeups_ratio_key"
+    invoke-virtual {v0, v1, v5}, Landroid/graphics/Canvas;->drawLines([FLandroid/graphics/Paint;)V
 
-    const-string v12, "pref_beautify_myq_makeups_ratio_key"
+    move-object v1, v2
 
-    const-string v13, "pref_beautify_xqc_makeups_ratio_key"
+    const/high16 v2, 0x43870000    # 270.0f
 
-    const-string v14, "pref_beautify_mll_makeups_ratio_key"
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
-    const-string v15, "pref_beautify_bms_makeups_ratio_key"
+    return-void
+.end method
 
-    const-string v16, "pref_beautify_lts_makeups_ratio_key"
+.method public final d(LX/g;)V
+    .locals 3
 
-    const-string v17, "pref_beautify_gz_makeups_ratio_key"
+    const/4 v0, 0x2
 
-    const-string v18, "pref_beautify_hh_makeups_ratio_key"
+    new-array v0, v0, [F
 
-    const-string v19, "pref_beautify_mhl_makeups_ratio_key"
+    fill-array-data v0, :array_0
 
-    const-string v20, "pref_beautify_jp_makeups_ratio_key"
-
-    const-string v21, "pref_beautify_rx_makeups_ratio_key"
-
-    const-string v22, "pref_beautify_rf_makeups_ratio_key"
-
-    filled-new-array/range {v4 .. v24}, [Ljava/lang/String;
-
-    move-result-object v2
-
-    sput-object v2, LX/b;->r:[Ljava/lang/String;
-
-    const-string v2, "pref_beautify_skin_color_ratio_key"
-
-    const-string v4, "pref_beautify_slim_face_ratio_key"
-
-    const-string v5, "pref_beautify_enlarge_eye_ratio_key"
-
-    filled-new-array {v3, v4, v5, v2}, [Ljava/lang/String;
-
-    move-result-object v2
-
-    sput-object v2, LX/b;->s:[Ljava/lang/String;
-
-    filled-new-array {v4, v5}, [Ljava/lang/String;
-
-    move-result-object v2
-
-    sput-object v2, LX/b;->t:[Ljava/lang/String;
-
-    filled-new-array {v3, v4, v5}, [Ljava/lang/String;
-
-    move-result-object v2
-
-    sput-object v2, LX/b;->u:[Ljava/lang/String;
-
-    const-string v7, "pref_ambient_lighting_clod"
-
-    const-string v8, "pref_ambient_lighting_warm"
-
-    const-string v3, "pref_ambient_lighting_none"
-
-    const-string v4, "pref_ambient_lighting_purple"
-
-    const-string v5, "pref_ambient_lighting_blue"
-
-    const-string v6, "pref_ambient_lighting_nature"
-
-    filled-new-array/range {v3 .. v8}, [Ljava/lang/String;
-
-    move-result-object v2
-
-    sput-object v2, LX/b;->v:[Ljava/lang/String;
-
-    filled-new-array {v0, v1}, [Ljava/lang/String;
+    invoke-static {v0}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
     move-result-object v0
 
-    sput-object v0, LX/b;->w:[Ljava/lang/String;
+    const-wide/16 v1, 0x12c
+
+    invoke-virtual {v0, v1, v2}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    new-instance v1, Landroid/view/animation/LinearInterpolator;
+
+    invoke-direct {v1}, Landroid/view/animation/LinearInterpolator;-><init>()V
+
+    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    new-instance v1, LX/a;
+
+    invoke-direct {v1, p0, p1}, LX/a;-><init>(LX/b;LX/g;)V
+
+    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    new-instance v1, LX/b$a;
+
+    invoke-direct {v1, p0, p1}, LX/b$a;-><init>(LX/b;LX/g;)V
+
+    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
+
+    return-void
+
+    nop
+
+    :array_0
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+.end method
+
+.method public final draw(Landroid/graphics/Canvas;)V
+    .locals 18
+    .param p1    # Landroid/graphics/Canvas;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p1
+
+    const/4 v8, 0x0
+
+    const/4 v9, 0x2
+
+    iget-object v2, v0, LX/b;->a:Ljava/util/ArrayList;
+
+    invoke-virtual {v2}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v10
+
+    :goto_0
+    invoke-interface {v10}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_9
+
+    invoke-interface {v10}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    move-object v11, v2
+
+    check-cast v11, LX/g;
+
+    iget v2, v11, LX/g;->c:I
+
+    iget-object v3, v0, LX/b;->h:Ljava/util/HashMap;
+
+    iget v4, v11, LX/g;->a:I
+
+    move-object v5, v3
+
+    iget-object v3, v11, LX/g;->d:Landroid/graphics/Rect;
+
+    const/4 v6, 0x1
+
+    if-eq v2, v6, :cond_7
+
+    iget-object v6, v0, LX/b;->e:Landroid/graphics/Paint;
+
+    const-wide/16 v12, 0x12c
+
+    const/high16 v14, 0x40000000    # 2.0f
+
+    if-eq v2, v9, :cond_4
+
+    const/4 v4, 0x3
+
+    if-eq v2, v4, :cond_1
+
+    const/4 v4, 0x4
+
+    if-eq v2, v4, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v2, v0, LX/b;->d:Landroid/graphics/Paint;
+
+    invoke-virtual {v1, v3, v2}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+
+    goto :goto_0
+
+    :cond_1
+    iget v4, v11, LX/g;->f:I
+
+    if-eq v2, v4, :cond_3
+
+    if-ne v4, v9, :cond_2
+
+    new-array v2, v9, [F
+
+    fill-array-data v2, :array_0
+
+    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v12, v13}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    new-instance v4, LX/c;
+
+    invoke-direct {v4, v0, v8}, LX/c;-><init>(Landroid/graphics/drawable/Drawable;I)V
+
+    invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    invoke-virtual {v2}, Landroid/animation/ValueAnimator;->start()V
+
+    :cond_2
+    new-array v2, v9, [F
+
+    fill-array-data v2, :array_1
+
+    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v12, v13}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    new-instance v4, LX/e;
+
+    invoke-direct {v4, v0, v8}, LX/e;-><init>(Landroid/graphics/drawable/Drawable;I)V
+
+    invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    invoke-virtual {v2}, Landroid/animation/ValueAnimator;->start()V
+
+    new-array v2, v9, [F
+
+    fill-array-data v2, :array_2
+
+    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v12, v13}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    new-instance v4, LX/f;
+
+    invoke-direct {v4, v0}, LX/f;-><init>(LX/b;)V
+
+    invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    const-wide/16 v4, 0x514
+
+    invoke-virtual {v2, v4, v5}, Landroid/animation/ValueAnimator;->setStartDelay(J)V
+
+    invoke-virtual {v2}, Landroid/animation/ValueAnimator;->start()V
+
+    :cond_3
+    invoke-virtual {v3}, Landroid/graphics/Rect;->width()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    div-float v4, v2, v14
+
+    invoke-virtual {v3}, Landroid/graphics/Rect;->height()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    div-float v5, v2, v14
+
+    move-object v2, v6
+
+    const/high16 v6, 0x3f000000    # 0.5f
+
+    const/4 v7, 0x1
+
+    invoke-virtual/range {v0 .. v7}, LX/b;->c(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/Rect;FFFZ)V
+
+    move-object v6, v0
+
+    move-object v5, v2
+
+    move-object v7, v3
+
+    iget v0, v7, Landroid/graphics/Rect;->left:I
+
+    int-to-float v12, v0
+
+    iget v0, v7, Landroid/graphics/Rect;->top:I
+
+    int-to-float v2, v0
+
+    iget v0, v7, Landroid/graphics/Rect;->right:I
+
+    int-to-float v13, v0
+
+    iget v0, v7, Landroid/graphics/Rect;->bottom:I
+
+    int-to-float v15, v0
+
+    add-float v0, v13, v12
+
+    div-float v1, v0, v14
+
+    iget v0, v6, LX/b;->l:I
+
+    int-to-float v0, v0
+
+    iget v3, v6, LX/b;->k:F
+
+    mul-float/2addr v3, v0
+
+    add-float v4, v3, v2
+
+    move v3, v1
+
+    move/from16 v16, v0
+
+    move-object/from16 v0, p1
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    move/from16 v17, v2
+
+    iget v0, v6, LX/b;->k:F
+
+    mul-float v0, v0, v16
+
+    sub-float v4, v15, v0
+
+    move-object/from16 v0, p1
+
+    move v2, v15
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    add-float v2, v17, v2
+
+    div-float/2addr v2, v14
+
+    iget v0, v6, LX/b;->k:F
+
+    mul-float v0, v0, v16
+
+    add-float v3, v0, v12
+
+    move v4, v2
+
+    move-object/from16 v0, p1
+
+    move v1, v12
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    iget v0, v6, LX/b;->k:F
+
+    mul-float v0, v0, v16
+
+    sub-float v3, v13, v0
+
+    move-object/from16 v0, p1
+
+    move v1, v13
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    invoke-virtual {v6, v0, v7, v11}, LX/b;->a(Landroid/graphics/Canvas;Landroid/graphics/Rect;LX/g;)V
+
+    move-object v1, v0
+
+    move-object v0, v6
+
+    goto/16 :goto_0
+
+    :cond_4
+    move-object v7, v3
+
+    move-object v2, v6
+
+    move-object v6, v0
+
+    move-object v0, v1
+
+    iget v1, v11, LX/g;->b:I
+
+    iget v3, v11, LX/g;->e:I
+
+    if-eq v1, v3, :cond_5
+
+    if-ltz v1, :cond_5
+
+    if-ltz v3, :cond_5
+
+    invoke-virtual {v6, v11}, LX/b;->d(LX/g;)V
+
+    :cond_5
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    invoke-virtual {v5, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/graphics/Rect;
+
+    invoke-virtual {v6, v1, v7, v11}, LX/b;->b(Landroid/graphics/Rect;Landroid/graphics/Rect;LX/g;)Landroid/graphics/Rect;
+
+    move-result-object v3
+
+    iget v1, v11, LX/g;->f:I
+
+    iget v4, v11, LX/g;->c:I
+
+    if-eq v4, v1, :cond_6
+
+    if-eqz v1, :cond_6
+
+    new-array v1, v9, [F
+
+    fill-array-data v1, :array_3
+
+    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v12, v13}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    new-instance v4, LX/d;
+
+    invoke-direct {v4, v6}, LX/d;-><init>(LX/b;)V
+
+    invoke-virtual {v1, v4}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->start()V
+
+    :cond_6
+    invoke-virtual {v3}, Landroid/graphics/Rect;->width()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    div-float v4, v1, v14
+
+    invoke-virtual {v3}, Landroid/graphics/Rect;->height()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    div-float v5, v1, v14
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x0
+
+    move-object v1, v0
+
+    move-object/from16 v0, p0
+
+    invoke-virtual/range {v0 .. v7}, LX/b;->c(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/Rect;FFFZ)V
+
+    invoke-virtual {v0, v1, v3, v11}, LX/b;->a(Landroid/graphics/Canvas;Landroid/graphics/Rect;LX/g;)V
+
+    goto/16 :goto_0
+
+    :cond_7
+    move-object v7, v3
+
+    iget v2, v11, LX/g;->b:I
+
+    iget v3, v11, LX/g;->e:I
+
+    if-eq v2, v3, :cond_8
+
+    if-ltz v2, :cond_8
+
+    if-ltz v3, :cond_8
+
+    invoke-virtual {v0, v11}, LX/b;->d(LX/g;)V
+
+    :cond_8
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-virtual {v5, v2}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/graphics/Rect;
+
+    invoke-virtual {v0, v2, v7, v11}, LX/b;->b(Landroid/graphics/Rect;Landroid/graphics/Rect;LX/g;)Landroid/graphics/Rect;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Landroid/graphics/Rect;->width()I
+
+    move-result v2
+
+    div-int/2addr v2, v9
+
+    int-to-float v4, v2
+
+    invoke-virtual {v3}, Landroid/graphics/Rect;->height()I
+
+    move-result v2
+
+    div-int/2addr v2, v9
+
+    int-to-float v5, v2
+
+    iget-object v2, v0, LX/b;->c:Landroid/graphics/Paint;
+
+    const v6, 0x3e99999a    # 0.3f
+
+    const/4 v7, 0x1
+
+    invoke-virtual/range {v0 .. v7}, LX/b;->c(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/Rect;FFFZ)V
+
+    invoke-virtual {v0, v1, v3, v11}, LX/b;->a(Landroid/graphics/Canvas;Landroid/graphics/Rect;LX/g;)V
+
+    goto/16 :goto_0
+
+    :cond_9
+    return-void
+
+    nop
+
+    :array_0
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+
+    :array_1
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+
+    :array_2
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+
+    :array_3
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+    .end array-data
+.end method
+
+.method public final getOpacity()I
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final setAlpha(I)V
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    return-void
+.end method
+
+.method public final setColorFilter(Landroid/graphics/ColorFilter;)V
+    .locals 0
+    .param p1    # Landroid/graphics/ColorFilter;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
 
     return-void
 .end method

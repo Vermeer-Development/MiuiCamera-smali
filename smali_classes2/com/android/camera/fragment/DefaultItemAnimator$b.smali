@@ -68,8 +68,6 @@
 
     check-cast v2, Lcom/android/camera/fragment/DefaultItemAnimator$d;
 
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     iget-object v4, v2, Lcom/android/camera/fragment/DefaultItemAnimator$d;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
     const/4 v5, 0x0
@@ -131,9 +129,9 @@
 
     invoke-virtual {v7, v8}, Landroid/view/ViewPropertyAnimator;->translationY(F)Landroid/view/ViewPropertyAnimator;
 
-    new-instance v8, Lcom/android/camera/fragment/l;
+    new-instance v8, Lcom/android/camera/fragment/n;
 
-    invoke-direct {v8, v3, v2, v7, v4}, Lcom/android/camera/fragment/l;-><init>(Lcom/android/camera/fragment/DefaultItemAnimator;Lcom/android/camera/fragment/DefaultItemAnimator$d;Landroid/view/ViewPropertyAnimator;Landroid/view/View;)V
+    invoke-direct {v8, v3, v2, v7, v4}, Lcom/android/camera/fragment/n;-><init>(Lcom/android/camera/fragment/DefaultItemAnimator;Lcom/android/camera/fragment/DefaultItemAnimator$d;Landroid/view/ViewPropertyAnimator;Landroid/view/View;)V
 
     invoke-virtual {v7, v8}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
@@ -170,9 +168,9 @@
 
     move-result-object v6
 
-    new-instance v7, Lcom/android/camera/fragment/m;
+    new-instance v7, Lcom/android/camera/fragment/o;
 
-    invoke-direct {v7, v3, v2, v4, v5}, Lcom/android/camera/fragment/m;-><init>(Lcom/android/camera/fragment/DefaultItemAnimator;Lcom/android/camera/fragment/DefaultItemAnimator$d;Landroid/view/ViewPropertyAnimator;Landroid/view/View;)V
+    invoke-direct {v7, v3, v2, v4, v5}, Lcom/android/camera/fragment/o;-><init>(Lcom/android/camera/fragment/DefaultItemAnimator;Lcom/android/camera/fragment/DefaultItemAnimator$d;Landroid/view/ViewPropertyAnimator;Landroid/view/View;)V
 
     invoke-virtual {v6, v7}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 

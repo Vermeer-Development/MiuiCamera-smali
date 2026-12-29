@@ -16,7 +16,7 @@
         "Lkotlin/Function0;",
         "block",
         "traced",
-        "(Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;)Ljava/lang/Object;",
+        "(Landroidx/work/Tracer;Ljava/lang/String;LCf/a;)Ljava/lang/Object;",
         "work-runtime_release"
     }
     k = 0x2
@@ -30,7 +30,7 @@
 
 
 # direct methods
-.method public static final traced(Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;)Ljava/lang/Object;
+.method public static final traced(Landroidx/work/Tracer;Ljava/lang/String;LCf/a;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -39,7 +39,7 @@
             ">(",
             "Landroidx/work/Tracer;",
             "Ljava/lang/String;",
-            "Lzf/a<",
+            "LCf/a<",
             "+TT;>;)TT;"
         }
     .end annotation
@@ -74,7 +74,7 @@
 
     :cond_0
     :goto_0
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p1
     :try_end_0

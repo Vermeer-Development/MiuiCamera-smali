@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback2;
+.implements Lcom/xiaomi/recordmediaprocess/EffectCameraNotifier;
 
 
 # annotations
@@ -34,14 +34,63 @@
 
 
 # virtual methods
-.method public final onExportCancel()V
-    .locals 0
+.method public final OnNeedStopRecording()V
+    .locals 4
+
+    iget-object v0, p0, LUc/h$a;->a:LUc/h;
+
+    iget-object v1, v0, LUc/h;->r:Landroid/os/Handler;
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const-string v2, "OnNeedStopRecording"
+
+    iget-object v3, v0, LUc/h;->a:Ljava/lang/String;
+
+    invoke-static {v3, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v0, v0, LUc/h;->r:Landroid/os/Handler;
+
+    new-instance v1, LB2/d;
+
+    const/16 v2, 0x9
+
+    invoke-direct {v1, p0, v2}, LB2/d;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    :cond_0
+    return-void
+.end method
+
+.method public final OnNotifyRender()V
+    .locals 2
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    iget-object p0, p0, LUc/h$a;->a:LUc/h;
+
+    iget-object p0, p0, LUc/h;->a:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const-string v1, "OnNotifyRender"
+
+    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public final onExportFail()V
+.method public final OnRecordFailed()V
     .locals 2
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
 
     iget-object p0, p0, LUc/h$a;->a:LUc/h;
 
@@ -57,155 +106,206 @@
 
     const/16 v0, 0x9
 
-    invoke-virtual {p0, v0}, LUc/h;->c(I)V
+    invoke-virtual {p0, v0}, LUc/h;->e(I)V
 
-    iget v1, p0, LUc/h;->s:I
+    iget v1, p0, LUc/h;->u:I
 
-    if-eq v1, v0, :cond_0
+    if-eq v1, v0, :cond_1
 
-    iget v0, p0, LUc/h;->s:I
+    iget v0, p0, LUc/h;->u:I
 
     const/16 v1, 0x8
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     const/4 v0, 0x1
 
-    invoke-virtual {p0, v0}, LUc/h;->c(I)V
+    invoke-virtual {p0, v0}, LUc/h;->e(I)V
 
-    :cond_1
     return-void
 .end method
 
-.method public final onExportProgress(I)V
+.method public final OnRecordFinish(Ljava/lang/String;)V
     .locals 0
-
-    return-void
-.end method
-
-.method public final onExportSuccess()V
-    .locals 0
-
-    .line 20
-    return-void
-.end method
-
-.method public final onExportSuccess(I)V
-    .locals 11
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
 
     .line 1
-    iget-object v0, p0, LUc/h$a;->a:LUc/h;
+    return-void
+.end method
 
-    iget-object v1, v0, LUc/h;->a:Ljava/lang/String;
-
-    const-string v2, "record success duration "
+.method public final OnRecordFinish(Ljava/lang/String;JJ)V
+    .locals 9
 
     .line 2
-    invoke-static {p1, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    iget-object v0, p0, LUc/h$a;->a:LUc/h;
 
-    move-result-object v2
+    iget-object v1, v0, LUc/h;->d:Ljava/util/Stack;
 
-    const/4 v3, 0x0
+    new-instance v2, LUc/h$c;
+
+    iget v8, v0, LUc/h;->n:F
+
+    move-object v3, p1
+
+    move-wide v4, p2
+
+    move-wide v6, p4
+
+    invoke-direct/range {v2 .. v8}, LUc/h$c;-><init>(Ljava/lang/String;JJF)V
+
+    iget-object p1, v0, LUc/h;->e:Lcom/android/camera/ActivityBase;
 
     .line 3
-    new-array v3, v3, [Ljava/lang/Object;
+    invoke-static {p1}, Lu0/d;->f(Landroid/app/Activity;)I
 
-    invoke-static {v1, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    move-result p1
 
     .line 4
-    iget-object v1, v0, LUc/h;->b:Ljava/lang/ref/WeakReference;
+    invoke-static {}, Lu0/d;->e()I
 
-    invoke-virtual {v1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    move-result p2
 
-    move-result-object v1
+    invoke-static {p1, p2}, Lu0/d;->l(II)I
 
-    check-cast v1, Lcom/android/camera/ActivityBase;
+    move-result p1
 
-    if-nez v1, :cond_0
+    .line 5
+    invoke-static {}, Lu0/d;->z()Z
+
+    move-result p2
+
+    if-eqz p2, :cond_0
+
+    .line 6
+    iput p1, v2, LUc/h$c;->e:I
+
+    .line 7
+    :cond_0
+    invoke-virtual {v1, v2}, Ljava/util/Stack;->push(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 8
+    iget-object p1, p0, LUc/h$a;->a:LUc/h;
+
+    iget-object p1, p1, LUc/h;->d:Ljava/util/Stack;
+
+    invoke-static {p1}, Lcom/xiaomi/microfilm/milive/b;->a(Ljava/util/List;)J
+
+    move-result-wide p1
+
+    const-wide/16 p3, 0x1f4
+
+    cmp-long p1, p1, p3
+
+    const/4 p2, 0x5
+
+    if-gtz p1, :cond_1
+
+    .line 9
+    iget-object p1, p0, LUc/h$a;->a:LUc/h;
+
+    iget p1, p1, LUc/h;->u:I
+
+    if-ne p1, p2, :cond_1
+
+    .line 10
+    iget-object p1, p0, LUc/h$a;->a:LUc/h;
+
+    iget-object p1, p1, LUc/h;->a:Ljava/lang/String;
+
+    const-string p2, "recording time = "
+
+    const-string p3, ", it\'s too short"
+
+    .line 11
+    invoke-static {v6, v7, p2, p3}, LAc/d0;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p2
+
+    const/4 p3, 0x0
+
+    .line 12
+    new-array p3, p3, [Ljava/lang/Object;
+
+    invoke-static {p1, p2, p3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 13
+    invoke-virtual {p0}, LUc/h$a;->OnRecordFailed()V
 
     return-void
 
-    :cond_0
-    int-to-float p1, p1
-
-    .line 5
-    iget v8, v0, LUc/h;->l:F
-
-    div-float/2addr p1, v8
-
-    float-to-int p1, p1
-
-    .line 6
-    iget-object v9, v0, LUc/h;->d:Ljava/util/Stack;
-
-    new-instance v10, LSc/g$c;
-
-    iget-object v3, v0, LUc/h;->D:Ljava/lang/String;
-
-    int-to-long v6, p1
-
-    const-wide/16 v4, 0x0
-
-    move-object v2, v10
-
-    invoke-direct/range {v2 .. v8}, LSc/g$c;-><init>(Ljava/lang/String;JJF)V
-
-    .line 7
-    invoke-static {v1}, Ls0/e;->f(Landroid/app/Activity;)I
-
-    move-result v1
-
-    .line 8
-    invoke-static {}, Ls0/e;->e()I
-
-    move-result v2
-
-    invoke-static {v1, v2}, Ls0/e;->l(II)I
-
-    move-result v1
-
-    .line 9
-    invoke-static {}, Ls0/e;->z()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    .line 10
-    iput v1, v10, LSc/g$c;->e:I
-
-    .line 11
-    :cond_1
-    invoke-virtual {v9, v10}, Ljava/util/Stack;->push(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 12
-    iget-object v1, v0, LUc/h;->d:Ljava/util/Stack;
-
-    invoke-static {v1}, Lcom/xiaomi/microfilm/milive/b;->a(Ljava/util/List;)J
-
-    move-result-wide v5
-
-    .line 13
-    sget-object v1, Lhf/a$a;->a:Lhf/a;
-
     .line 14
-    iget-object v4, v1, Lhf/a;->d:Lcom/xiaomi/milab/videosdk/XmsTimeline;
+    :cond_1
+    iget-object p1, p0, LUc/h$a;->a:LUc/h;
+
+    iget-object p1, p1, LUc/h;->a:Ljava/lang/String;
+
+    new-instance p3, Ljava/lang/StringBuilder;
+
+    const-string p4, "OnRecordFinish segments = "
+
+    invoke-direct {p3, p4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p4, p0, LUc/h$a;->a:LUc/h;
+
+    iget-object p4, p4, LUc/h;->d:Ljava/util/Stack;
+
+    invoke-virtual {p4}, Ljava/util/AbstractCollection;->toArray()[Ljava/lang/Object;
+
+    move-result-object p4
+
+    invoke-static {p4}, Ljava/util/Arrays;->toString([Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p4
+
+    invoke-virtual {p3, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p3
+
+    invoke-static {p1, p3}, Lcom/android/camera/log/LogK;->i(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 15
-    iget-object v0, v0, LUc/h;->c:Lo5/f;
+    iget-object p1, p0, LUc/h$a;->a:LUc/h;
 
-    new-instance v1, LUc/g;
+    iget p1, p1, LUc/h;->u:I
 
-    move-object v2, v1
+    const/4 p3, 0x6
 
-    move-object v3, p0
+    if-ne p1, p3, :cond_2
 
-    move v7, p1
+    .line 16
+    iget-object p0, p0, LUc/h$a;->a:LUc/h;
 
-    invoke-direct/range {v2 .. v7}, LUc/g;-><init>(LUc/h$a;Lcom/xiaomi/milab/videosdk/XmsTimeline;JI)V
+    const/4 p1, 0x3
 
-    invoke-virtual {v0, v1}, Lo5/f;->t(Ljava/lang/Runnable;)V
+    invoke-virtual {p0, p1}, LUc/h;->e(I)V
 
+    return-void
+
+    .line 17
+    :cond_2
+    iget-object p1, p0, LUc/h$a;->a:LUc/h;
+
+    iget p1, p1, LUc/h;->u:I
+
+    if-ne p1, p2, :cond_3
+
+    .line 18
+    iget-object p0, p0, LUc/h$a;->a:LUc/h;
+
+    const/16 p1, 0x8
+
+    invoke-virtual {p0, p1}, LUc/h;->e(I)V
+
+    :cond_3
     return-void
 .end method

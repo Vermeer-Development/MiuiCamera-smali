@@ -19,12 +19,12 @@
         "",
         "Landroidx/datastore/core/DataMigration;",
         "produceMigrations",
-        "LSg/E;",
+        "LVg/E;",
         "scope",
-        "LCf/b;",
+        "LFf/b;",
         "Landroidx/datastore/core/DataStore;",
         "preferencesDataStore",
-        "(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;)LCf/b;",
+        "(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;)LFf/b;",
         "datastore-preferences_release"
     }
     k = 0x2
@@ -38,7 +38,7 @@
 
 
 # direct methods
-.method public static final preferencesDataStore(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;)LCf/b;
+.method public static final preferencesDataStore(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;)LFf/b;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -47,7 +47,7 @@
             "Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler<",
             "Landroidx/datastore/preferences/core/Preferences;",
             ">;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/content/Context;",
             "+",
@@ -56,9 +56,9 @@
             "Landroidx/datastore/core/DataMigration<",
             "Landroidx/datastore/preferences/core/Preferences;",
             ">;>;>;",
-            "LSg/E;",
+            "LVg/E;",
             ")",
-            "LCf/b<",
+            "LFf/b<",
             "Landroid/content/Context;",
             "Landroidx/datastore/core/DataStore<",
             "Landroidx/datastore/preferences/core/Preferences;",
@@ -80,12 +80,12 @@
 
     new-instance v0, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;-><init>(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Landroidx/datastore/preferences/PreferenceDataStoreSingletonDelegate;-><init>(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;)V
 
     return-object v0
 .end method
 
-.method public static preferencesDataStore$default(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;ILjava/lang/Object;)LCf/b;
+.method public static preferencesDataStore$default(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;ILjava/lang/Object;)LFf/b;
     .locals 0
 
     and-int/lit8 p5, p4, 0x2
@@ -106,24 +106,24 @@
 
     if-eqz p4, :cond_2
 
-    sget-object p3, LSg/V;->a:LZg/c;
+    sget-object p3, LVg/T;->a:Ldh/c;
 
-    sget-object p3, LZg/b;->a:LZg/b;
+    sget-object p3, Ldh/b;->a:Ldh/b;
 
-    invoke-static {}, LF0/j;->b()LSg/D0;
+    invoke-static {}, Lpc/e;->a()LVg/B0;
 
     move-result-object p4
 
-    invoke-virtual {p3, p4}, Lof/a;->plus(Lof/h;)Lof/h;
+    invoke-virtual {p3, p4}, Lrf/a;->plus(Lrf/g;)Lrf/g;
 
     move-result-object p3
 
-    invoke-static {p3}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {p3}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object p3
 
     :cond_2
-    invoke-static {p0, p1, p2, p3}, Landroidx/datastore/preferences/PreferenceDataStoreDelegateKt;->preferencesDataStore(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;)LCf/b;
+    invoke-static {p0, p1, p2, p3}, Landroidx/datastore/preferences/PreferenceDataStoreDelegateKt;->preferencesDataStore(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;)LFf/b;
 
     move-result-object p0
 

@@ -11,7 +11,7 @@
 
     const-string v1, " of "
 
-    invoke-static {p1, p2, v0, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

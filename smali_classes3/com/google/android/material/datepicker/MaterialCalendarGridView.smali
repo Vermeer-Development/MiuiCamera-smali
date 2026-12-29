@@ -105,7 +105,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/android/material/datepicker/MaterialCalendarGridView;->setSelection(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 v0, 0x82
@@ -122,14 +122,13 @@
 
     invoke-virtual {p0, p1}, Lcom/google/android/material/datepicker/MaterialCalendarGridView;->setSelection(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 v0, 0x1
 
     invoke-super {p0, v0, p1, p2}, Landroid/widget/GridView;->onFocusChanged(ZILandroid/graphics/Rect;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -230,7 +229,9 @@
     goto :goto_0
 
     :cond_1
-    const/4 v0, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_2
     :goto_0
@@ -305,7 +306,7 @@
 
     invoke-super/range {p0 .. p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/material/datepicker/MaterialCalendarGridView;->getAdapter()Lcom/google/android/material/datepicker/MonthAdapter;
+    invoke-virtual {v0}, Lcom/google/android/material/datepicker/MaterialCalendarGridView;->getAdapter()Lcom/google/android/material/datepicker/MonthAdapter;
 
     move-result-object v1
 
@@ -317,7 +318,7 @@
 
     move-result v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/AdapterView;->getFirstVisiblePosition()I
+    invoke-virtual {v0}, Landroid/widget/AdapterView;->getFirstVisiblePosition()I
 
     move-result v5
 
@@ -329,7 +330,7 @@
 
     move-result v5
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/AdapterView;->getLastVisiblePosition()I
+    invoke-virtual {v0}, Landroid/widget/AdapterView;->getLastVisiblePosition()I
 
     move-result v6
 
@@ -400,7 +401,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static/range {p0 .. p0}, Lcom/google/android/material/internal/ViewUtils;->isLayoutRtl(Landroid/view/View;)Z
+    invoke-static {v0}, Lcom/google/android/material/internal/ViewUtils;->isLayoutRtl(Landroid/view/View;)Z
 
     move-result v8
 
@@ -495,7 +496,7 @@
 
     if-eqz v11, :cond_5
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v11
 
@@ -573,13 +574,13 @@
     :goto_5
     if-gt v13, v4, :cond_d
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/GridView;->getNumColumns()I
+    invoke-virtual {v0}, Landroid/widget/GridView;->getNumColumns()I
 
     move-result v5
 
     mul-int/2addr v5, v13
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/GridView;->getNumColumns()I
+    invoke-virtual {v0}, Landroid/widget/GridView;->getNumColumns()I
 
     move-result v17
 
@@ -680,29 +681,25 @@
 
     int-to-float v1, v1
 
-    move-object/from16 v17, v2
+    move/from16 v21, v0
 
-    iget-object v2, v3, Lcom/google/android/material/datepicker/CalendarStyle;->rangeFill:Landroid/graphics/Paint;
+    iget-object v0, v3, Lcom/google/android/material/datepicker/CalendarStyle;->rangeFill:Landroid/graphics/Paint;
 
     move-object/from16 v19, p1
 
-    move/from16 v20, v5
-
-    move/from16 v21, v0
-
-    move/from16 v22, v15
+    move-object/from16 v24, v0
 
     move/from16 v23, v1
 
-    move-object/from16 v24, v2
+    move/from16 v20, v5
+
+    move/from16 v22, v15
 
     invoke-virtual/range {v19 .. v24}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     add-int/lit8 v13, v13, 0x1
 
     move-object/from16 v0, p0
-
-    move-object/from16 v2, v17
 
     move-object/from16 v1, v18
 
@@ -733,14 +730,13 @@
 
     invoke-direct {p0, p2, p3}, Lcom/google/android/material/datepicker/MaterialCalendarGridView;->gainFocus(ILandroid/graphics/Rect;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
 
     invoke-super {p0, p1, p2, p3}, Landroid/widget/GridView;->onFocusChanged(ZILandroid/graphics/Rect;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -836,12 +832,11 @@
 
     iput p0, p1, Landroid/view/ViewGroup$LayoutParams;->height:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1, p2}, Landroid/widget/GridView;->onMeasure(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -926,11 +921,10 @@
 
     invoke-super {p0, p1}, Landroid/widget/GridView;->setSelection(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroid/widget/GridView;->setSelection(I)V
 
-    :goto_0
     return-void
 .end method

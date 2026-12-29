@@ -1,90 +1,101 @@
 .class public final LX5/b;
-.super LW5/g;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# virtual methods
-.method public final f1()V
-    .locals 8
+# static fields
+.field public static final a:Landroid/util/Range;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/util/Range<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-    iget v0, p0, LW5/g;->j:F
+.field public static final b:Landroid/util/Range;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/util/Range<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-    invoke-virtual {p0, v0}, LW5/g;->Q(F)F
+.field public static final c:Landroid/util/Range;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/util/Range<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-    move-result v0
+.field public static final d:Landroid/util/Range;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroid/util/Range<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-    iget-object p0, p0, LW5/g;->b:Ljava/lang/ref/WeakReference;
 
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
 
-    move-result-object p0
+    const/high16 v0, 0x3f800000    # 1.0f
 
-    check-cast p0, Lcom/android/camera/module/AmbilightModule;
-
-    const-string v1, "applyZoomRatio(): apply zoom ratio to device = "
-
-    invoke-static {v1, v0}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
-
-    move-result-object v1
-
-    const/4 v7, 0x0
-
-    new-array v2, v7, [Ljava/lang/Object;
-
-    const-string v3, "AmbilightZoomManager"
-
-    invoke-static {v3, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getCameraManager()Ls3/j;
-
-    move-result-object v1
-
-    invoke-interface {v1}, Ls3/j;->C0()LZ5/H;
-
-    move-result-object v1
-
-    invoke-virtual {v1, v0}, LZ5/H;->e0(F)V
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    div-float v4, v1, v0
-
-    invoke-virtual {p0, v4}, Lcom/android/camera/module/AmbilightModule;->setZoom(F)V
-
-    cmpl-float v1, v4, v1
-
-    if-eqz v1, :cond_0
-
-    const/high16 v2, 0x3f000000    # 0.5f
-
-    const/high16 v3, 0x3f000000    # 0.5f
-
-    const/4 v5, 0x0
-
-    const/4 v6, 0x0
-
-    move-object v1, p0
-
-    invoke-virtual/range {v1 .. v6}, Lcom/android/camera/module/AmbilightModule;->updateTransform(FFFFF)V
-
-    :cond_0
-    new-instance v1, Landroid/graphics/Rect;
-
-    invoke-virtual {p0}, Lcom/android/camera/module/AmbilightModule;->getAmbilightWidth()I
-
-    move-result v2
-
-    invoke-virtual {p0}, Lcom/android/camera/module/AmbilightModule;->getAmbilightHeight()I
-
-    move-result v3
-
-    invoke-direct {v1, v7, v7, v2, v3}, Landroid/graphics/Rect;-><init>(IIII)V
-
-    invoke-static {v1, v0}, Laa/D;->v(Landroid/graphics/Rect;F)Landroid/graphics/Rect;
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/module/AmbilightModule;->setCropRegion(Landroid/graphics/Rect;)V
+    invoke-static {v0, v0}, Landroid/util/Range;->create(Ljava/lang/Comparable;Ljava/lang/Comparable;)Landroid/util/Range;
+
+    move-result-object v1
+
+    sput-object v1, LX5/b;->a:Landroid/util/Range;
+
+    const/high16 v1, 0x40000000    # 2.0f
+
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroid/util/Range;->create(Ljava/lang/Comparable;Ljava/lang/Comparable;)Landroid/util/Range;
+
+    move-result-object v1
+
+    sput-object v1, LX5/b;->b:Landroid/util/Range;
+
+    const/high16 v1, 0x40a00000    # 5.0f
+
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroid/util/Range;->create(Ljava/lang/Comparable;Ljava/lang/Comparable;)Landroid/util/Range;
+
+    move-result-object v1
+
+    sput-object v1, LX5/b;->c:Landroid/util/Range;
+
+    const/high16 v1, 0x40c00000    # 6.0f
+
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroid/util/Range;->create(Ljava/lang/Comparable;Ljava/lang/Comparable;)Landroid/util/Range;
+
+    move-result-object v0
+
+    sput-object v0, LX5/b;->d:Landroid/util/Range;
 
     return-void
 .end method

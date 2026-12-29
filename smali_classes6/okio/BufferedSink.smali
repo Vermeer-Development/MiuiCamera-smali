@@ -65,7 +65,7 @@
         "writeLongLe",
         "writeDecimalLong",
         "writeHexadecimalUnsignedLong",
-        "Lkf/A;",
+        "Lnf/x;",
         "flush",
         "()V",
         "emit",

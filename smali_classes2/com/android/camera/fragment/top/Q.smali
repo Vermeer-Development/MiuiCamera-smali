@@ -1,314 +1,332 @@
-.class public final Lcom/android/camera/fragment/top/Q;
+.class public final synthetic Lcom/android/camera/fragment/top/Q;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/top/TopExpendView;
+.field public final synthetic a:Lcom/android/camera/fragment/top/W;
+
+.field public final synthetic b:Landroid/content/Context;
+
+.field public final synthetic c:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+.field public final synthetic d:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/fragment/top/TopExpendView;)V
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/top/W;Landroid/content/Context;Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/ArrayList;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/top/Q;->a:Lcom/android/camera/fragment/top/TopExpendView;
+    iput-object p1, p0, Lcom/android/camera/fragment/top/Q;->a:Lcom/android/camera/fragment/top/W;
+
+    iput-object p2, p0, Lcom/android/camera/fragment/top/Q;->b:Landroid/content/Context;
+
+    iput-object p3, p0, Lcom/android/camera/fragment/top/Q;->c:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    iput-object p4, p0, Lcom/android/camera/fragment/top/Q;->d:Ljava/util/ArrayList;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onGlobalLayout()V
-    .locals 11
+.method public final accept(Ljava/lang/Object;)V
+    .locals 9
 
-    const/4 v0, 0x0
+    check-cast p1, Ly9/C;
 
-    const/4 v1, 0x2
+    iget-object v1, p0, Lcom/android/camera/fragment/top/Q;->a:Lcom/android/camera/fragment/top/W;
 
-    const/4 v2, 0x1
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v3, p0, Lcom/android/camera/fragment/top/Q;->a:Lcom/android/camera/fragment/top/TopExpendView;
+    iget-object p1, p1, Ly9/C;->b:Ljava/util/ArrayList;
 
-    invoke-virtual {v3}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    move-result-object v3
-
-    invoke-virtual {v3, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/top/Q;->a:Lcom/android/camera/fragment/top/TopExpendView;
-
-    sget v3, Lcom/android/camera/fragment/top/TopExpendView;->i:I
-
-    move v3, v0
-
-    :goto_0
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v4
-
-    if-ge v3, v4, :cond_7
-
-    invoke-virtual {p0, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v4
-
-    iget v5, p0, Lcom/android/camera/fragment/top/TopExpendView;->g:I
-
-    int-to-float v5, v5
-
-    invoke-virtual {v4, v5}, Landroid/view/View;->setRotation(F)V
-
-    iget-boolean v5, p0, Lcom/android/camera/fragment/top/TopExpendView;->d:Z
-
-    if-eqz v5, :cond_4
-
-    invoke-virtual {v4}, Landroid/view/View;->animate()Landroid/view/ViewPropertyAnimator;
-
-    move-result-object v5
-
-    invoke-virtual {v5}, Landroid/view/ViewPropertyAnimator;->cancel()V
-
-    invoke-virtual {v4}, Landroid/view/View;->clearAnimation()V
-
-    const-wide/16 v5, 0xc8
-
-    sget-wide v7, Lt6/b;->n:J
-
-    mul-long/2addr v7, v5
-
-    new-array v5, v1, [F
-
-    fill-array-data v5, :array_0
-
-    const-string v6, "alpha"
-
-    invoke-static {v6, v5}, Landroid/animation/PropertyValuesHolder;->ofFloat(Ljava/lang/String;[F)Landroid/animation/PropertyValuesHolder;
-
-    move-result-object v5
-
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v6
-
-    invoke-static {v6}, Ljc/N;->b(Landroid/content/Context;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_0
-
-    invoke-virtual {v4}, Landroid/view/View;->getRight()I
-
-    move-result v6
-
-    iget-object v9, p0, Lcom/android/camera/fragment/top/TopExpendView;->a:Lcom/android/camera/fragment/top/TopExpandAdapter;
-
-    :goto_1
-    iget v9, v9, Lcom/android/camera/fragment/top/TopExpandAdapter;->f:I
-
-    sub-int/2addr v6, v9
-
-    neg-int v6, v6
-
-    int-to-float v6, v6
-
-    goto :goto_2
+    move-result-object p1
 
     :cond_0
-    invoke-virtual {v4}, Landroid/view/View;->getLeft()I
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v6
+    move-result v0
 
-    iget-object v9, p0, Lcom/android/camera/fragment/top/TopExpendView;->a:Lcom/android/camera/fragment/top/TopExpandAdapter;
+    if-eqz v0, :cond_b
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    move-object v2, v0
+
+    check-cast v2, Lcom/xiaomi/cam/watermark/b;
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->C()LMc/a;
+
+    move-result-object v0
+
+    iget-boolean v0, v0, LMc/a;->j:Z
+
+    if-eqz v0, :cond_0
+
+    invoke-static {v2}, LY9/o;->d(Lcom/xiaomi/cam/watermark/b;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    iget-boolean v0, v1, Lcom/android/camera/fragment/top/W;->k:Z
+
+    invoke-static {v2, v0}, Ld3/e;->a(Lcom/xiaomi/cam/watermark/b;Z)V
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v3, "initWmEffectedImage->isAllowShowLocation->"
+
+    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-boolean v3, v1, Lcom/android/camera/fragment/top/W;->k:Z
+
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v8, 0x0
+
+    new-array v3, v8, [Ljava/lang/Object;
+
+    const-string v6, "WatermarkTopMenu"
+
+    invoke-static {v6, v0, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->u()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v3, "location_address_list"
+
+    invoke-virtual {v0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    iget-object v3, p0, Lcom/android/camera/fragment/top/Q;->b:Landroid/content/Context;
+
+    if-nez v0, :cond_4
+
+    iget-boolean v0, v1, Lcom/android/camera/fragment/top/W;->k:Z
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->z0()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v4, "complete_address"
+
+    invoke-virtual {v0, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    iget-object v0, v1, Lcom/android/camera/fragment/top/W;->h:Ljava/lang/String;
+
+    iget-object v4, v1, Lcom/android/camera/fragment/top/W;->j:Ljava/lang/String;
+
+    invoke-virtual {v2, v3, v0, v4}, Lcom/xiaomi/cam/watermark/b;->l0(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_1
 
-    :goto_2
-    const-string/jumbo v9, "translationX"
-
-    new-array v10, v1, [F
-
-    aput v6, v10, v0
-
-    const/4 v6, 0x0
-
-    aput v6, v10, v2
-
-    invoke-static {v9, v10}, Landroid/animation/PropertyValuesHolder;->ofFloat(Ljava/lang/String;[F)Landroid/animation/PropertyValuesHolder;
-
-    move-result-object v6
-
-    move-object v9, v4
-
-    check-cast v9, Lcom/android/camera/fragment/top/LabelItemView;
-
-    iget-boolean v10, v9, Lcom/android/camera/fragment/top/LabelItemView;->d:Z
-
-    if-nez v10, :cond_1
-
-    iget-object v10, p0, Lcom/android/camera/fragment/top/TopExpendView;->a:Lcom/android/camera/fragment/top/TopExpandAdapter;
-
-    iget v10, v10, Lcom/android/camera/fragment/top/TopExpandAdapter;->h:I
-
-    if-ne v3, v10, :cond_1
-
-    new-array v5, v2, [Landroid/animation/PropertyValuesHolder;
-
-    aput-object v6, v5, v0
-
-    goto :goto_3
-
-    :cond_1
-    new-array v10, v1, [Landroid/animation/PropertyValuesHolder;
-
-    aput-object v5, v10, v0
-
-    aput-object v6, v10, v2
-
-    move-object v5, v10
-
-    :goto_3
-    invoke-static {v4, v5}, Landroid/animation/ObjectAnimator;->ofPropertyValuesHolder(Ljava/lang/Object;[Landroid/animation/PropertyValuesHolder;)Landroid/animation/ObjectAnimator;
-
-    move-result-object v5
-
-    iput-object v5, p0, Lcom/android/camera/fragment/top/TopExpendView;->h:Landroid/animation/ObjectAnimator;
-
-    invoke-virtual {v5, v7, v8}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
-
-    iget-object v5, p0, Lcom/android/camera/fragment/top/TopExpendView;->h:Landroid/animation/ObjectAnimator;
-
-    new-instance v6, Lij/j;
-
-    invoke-direct {v6}, Lij/j;-><init>()V
-
-    invoke-virtual {v5, v6}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    iget-object v5, p0, Lcom/android/camera/fragment/top/TopExpendView;->h:Landroid/animation/ObjectAnimator;
-
-    new-instance v6, Lcom/android/camera/fragment/top/S;
-
-    invoke-direct {v6, p0, v4}, Lcom/android/camera/fragment/top/S;-><init>(Lcom/android/camera/fragment/top/TopExpendView;Landroid/view/View;)V
-
-    invoke-virtual {v5, v6}, Landroid/animation/ObjectAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    sget-object v5, LY/d;->c:LY/d;
-
-    const v6, 0x7f060ab5
-
-    invoke-virtual {v5, v6, v2}, LY/d;->a(IZ)I
-
-    move-result v5
-
-    invoke-virtual {v9, v5}, Lcom/android/camera/fragment/top/LabelItemView;->setColorAndRefresh(I)V
-
-    invoke-static {v5, v2}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
-
-    move-result-object v5
-
-    invoke-virtual {v9, v5}, Lcom/android/camera/fragment/top/LabelItemView;->setColorFilter(Landroid/graphics/ColorFilter;)V
-
-    iget-object v5, p0, Lcom/android/camera/fragment/top/TopExpendView;->a:Lcom/android/camera/fragment/top/TopExpandAdapter;
-
-    iget v5, v5, Lcom/android/camera/fragment/top/TopExpandAdapter;->h:I
-
-    if-ne v3, v5, :cond_3
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/top/TopExpendView;->b()Z
-
-    move-result v5
-
-    if-nez v5, :cond_2
-
-    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v5
-
-    const v6, 0x7f060b0e
-
-    invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getColor(I)I
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result v5
-
-    invoke-virtual {v9, v5}, Lcom/android/camera/fragment/top/LabelItemView;->setColorAndRefresh(I)V
-
-    invoke-static {v5, v2}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
-
-    move-result-object v5
-
-    invoke-virtual {v9, v5}, Lcom/android/camera/fragment/top/LabelItemView;->setColorFilter(Landroid/graphics/ColorFilter;)V
-
-    goto :goto_4
-
     :cond_2
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
+    iget-object v0, v1, Lcom/android/camera/fragment/top/W;->h:Ljava/lang/String;
 
-    move-result v5
+    iget-object v4, v1, Lcom/android/camera/fragment/top/W;->i:Ljava/lang/String;
 
-    invoke-virtual {v9, v5}, Lcom/android/camera/fragment/top/LabelItemView;->setColorAndRefresh(I)V
+    invoke-virtual {v2, v3, v0, v4}, Lcom/xiaomi/cam/watermark/b;->l0(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result v5
-
-    invoke-static {v5, v2}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
-
-    move-result-object v5
-
-    invoke-virtual {v9, v5}, Lcom/android/camera/fragment/top/LabelItemView;->setColorFilter(Landroid/graphics/ColorFilter;)V
+    goto :goto_1
 
     :cond_3
-    :goto_4
-    iget-object v5, p0, Lcom/android/camera/fragment/top/TopExpendView;->h:Landroid/animation/ObjectAnimator;
+    invoke-virtual {v2, v8}, Lcom/xiaomi/cam/watermark/b;->k(Z)V
 
-    invoke-virtual {v5}, Landroid/animation/ObjectAnimator;->start()V
+    goto :goto_1
 
     :cond_4
-    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
+    invoke-static {v2}, Ld3/e;->d(Lcom/xiaomi/cam/watermark/b;)Ljava/lang/String;
 
-    move-result v5
+    move-result-object v0
 
-    sub-int/2addr v5, v2
+    iget-boolean v4, v1, Lcom/android/camera/fragment/top/W;->k:Z
 
-    if-ne v3, v5, :cond_5
+    if-eqz v4, :cond_5
 
-    invoke-virtual {v4}, Landroid/view/View;->getRight()I
+    invoke-virtual {v2, v3, v0}, Lcom/xiaomi/cam/watermark/b;->k0(Landroid/content/Context;Ljava/lang/String;)V
 
-    move-result v4
-
-    iput v4, p0, Lcom/android/camera/fragment/top/TopExpendView;->b:I
-
-    goto :goto_5
+    goto :goto_1
 
     :cond_5
-    if-nez v3, :cond_6
+    invoke-virtual {v2, v8}, Lcom/xiaomi/cam/watermark/b;->k(Z)V
 
-    invoke-virtual {v4}, Landroid/view/View;->getLeft()I
+    :goto_1
+    iget-object v0, v1, Lcom/android/camera/fragment/top/W;->d:Ld3/d$a;
 
-    move-result v4
+    if-eqz v0, :cond_6
 
-    iput v4, p0, Lcom/android/camera/fragment/top/TopExpendView;->c:I
+    const-string v4, "1/1000"
+
+    const/16 v5, 0xc8
+
+    iget v7, v0, Ld3/d$a;->a:I
+
+    iget v0, v0, Ld3/d$a;->b:F
+
+    invoke-virtual {v2, v7, v4, v0, v5}, Lcom/xiaomi/cam/watermark/b;->h0(ILjava/lang/String;FI)V
 
     :cond_6
-    :goto_5
-    add-int/2addr v3, v2
+    iget-object v0, v1, Lcom/android/camera/fragment/top/W;->e:Ljava/lang/String;
+
+    if-eqz v0, :cond_7
+
+    iget-object v4, v1, Lcom/android/camera/fragment/top/W;->f:Ljava/lang/String;
+
+    if-eqz v4, :cond_7
+
+    invoke-virtual {v2, v0, v4}, Lcom/xiaomi/cam/watermark/b;->t0(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_7
+    iget-wide v4, v1, Lcom/android/camera/fragment/top/W;->g:J
+
+    invoke-virtual {v2, v4, v5}, Lcom/xiaomi/cam/watermark/b;->w0(J)V
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->J()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_8
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ly9/M;->n()Ljava/util/LinkedHashMap;
+
+    move-result-object v0
+
+    new-instance v4, Lcom/android/camera/fragment/top/S;
+
+    invoke-direct {v4, v1, v2, v3}, Lcom/android/camera/fragment/top/S;-><init>(Lcom/android/camera/fragment/top/W;Lcom/xiaomi/cam/watermark/b;Landroid/content/Context;)V
+
+    invoke-virtual {v0, v4}, Ljava/util/LinkedHashMap;->forEach(Ljava/util/function/BiConsumer;)V
+
+    iget-object v4, v1, Lcom/android/camera/fragment/top/W;->h:Ljava/lang/String;
+
+    iget-object v5, v1, Lcom/android/camera/fragment/top/W;->i:Ljava/lang/String;
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ly9/M;->n()Ljava/util/LinkedHashMap;
+
+    move-result-object v7
+
+    new-instance v0, Lcom/android/camera/fragment/top/T;
+
+    invoke-direct/range {v0 .. v5}, Lcom/android/camera/fragment/top/T;-><init>(Lcom/android/camera/fragment/top/W;Lcom/xiaomi/cam/watermark/b;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v7, v0}, Ljava/util/LinkedHashMap;->forEach(Ljava/util/function/BiConsumer;)V
+
+    :cond_8
+    invoke-static {v2, v3}, Lcom/xiaomi/cam/watermark/b;->B(Lcom/xiaomi/cam/watermark/b;Landroid/content/Context;)Landroid/graphics/Bitmap;
+
+    move-result-object v3
+
+    if-nez v3, :cond_9
 
     goto/16 :goto_0
 
-    :cond_7
+    :cond_9
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->W()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v4, "initWatermarkAdapter: name > "
+
+    invoke-virtual {v4, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    new-array v4, v8, [Ljava/lang/Object;
+
+    invoke-static {v6, v0, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    move-object v7, v2
+
+    new-instance v2, LH2/h;
+
+    invoke-virtual {v7}, Lcom/xiaomi/cam/watermark/b;->W()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v7}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v7}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-direct/range {v2 .. v7}, LH2/h;-><init>(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/cam/watermark/b;)V
+
+    move-object v0, v2
+
+    move-object v2, v7
+
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
+
+    move-result-object v2
+
+    sget-object v3, Ly9/I;->m:Ly9/I;
+
+    invoke-virtual {v3}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_a
+
+    const/4 v2, 0x1
+
+    iput-boolean v2, v0, LH2/h;->a:Z
+
+    iget-object v2, p0, Lcom/android/camera/fragment/top/Q;->c:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {v2, v8}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+
+    :cond_a
+    iget-object v2, p0, Lcom/android/camera/fragment/top/Q;->d:Ljava/util/ArrayList;
+
+    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto/16 :goto_0
+
+    :cond_b
     return-void
-
-    nop
-
-    :array_0
-    .array-data 4
-        0x0
-        0x3f800000    # 1.0f
-    .end array-data
 .end method

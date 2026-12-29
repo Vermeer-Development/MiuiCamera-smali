@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lo9/a;
+.implements Lp9/a;
 
 
 # annotations
@@ -100,7 +100,7 @@
 
     move-result-object v0
 
-    invoke-static {p1, v0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -241,7 +241,7 @@
 
     move-result-object v0
 
-    invoke-static {p1, v0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -349,7 +349,7 @@
 
     const-string p1, "Vad2"
 
-    invoke-static {p1, p0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v1
 
@@ -454,50 +454,53 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/xiaomi/ai/android/vad/Vad2;->stopTask(JJ[I)Z
 
-    move-result v0
+    move-result p0
 
-    if-eqz v0, :cond_0
+    if-eqz p0, :cond_1
 
-    iget-object v0, p0, Lcom/xiaomi/ai/android/vad/Vad2;->c:[I
+    iget-object p0, v0, Lcom/xiaomi/ai/android/vad/Vad2;->c:[I
 
     const/4 v1, 0x0
 
-    aget v1, v0, v1
+    aget v1, p0, v1
 
     const/4 v1, 0x1
 
-    aget v1, v0, v1
+    aget v1, p0, v1
 
     const/4 v1, 0x2
 
-    aget v1, v0, v1
+    aget v1, p0, v1
 
     const/4 v1, 0x3
 
-    aget v1, v0, v1
+    aget v1, p0, v1
 
     const/4 v1, 0x4
 
-    aget v1, v0, v1
+    aget v1, p0, v1
 
     const/4 v1, 0x5
 
-    aget v1, v0, v1
+    aget v1, p0, v1
 
     const/4 v1, 0x6
 
-    aget v1, v0, v1
+    aget v1, p0, v1
 
     const/4 v1, 0x7
 
-    aget v0, v0, v1
+    aget p0, p0, v1
 
-    iput-wide v6, p0, Lcom/xiaomi/ai/android/vad/Vad2;->b:J
+    iput-wide v6, v0, Lcom/xiaomi/ai/android/vad/Vad2;->b:J
 
     return-void
 
     :cond_0
-    iput-wide v6, p0, Lcom/xiaomi/ai/android/vad/Vad2;->b:J
+    move-object v0, p0
+
+    :cond_1
+    iput-wide v6, v0, Lcom/xiaomi/ai/android/vad/Vad2;->b:J
 
     return-void
 .end method

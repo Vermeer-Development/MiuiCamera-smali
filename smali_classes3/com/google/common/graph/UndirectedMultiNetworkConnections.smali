@@ -32,9 +32,6 @@
             "TN;>;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 
@@ -106,10 +103,6 @@
 
 .method private static getReference(Ljava/lang/ref/Reference;)Ljava/lang/Object;
     .locals 0
-    .param p0    # Ljava/lang/ref/Reference;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -120,21 +113,17 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     if-nez p0, :cond_0
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -292,9 +281,6 @@
         value = {
             "(TE;Z)TN;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     if-nez p2, :cond_0

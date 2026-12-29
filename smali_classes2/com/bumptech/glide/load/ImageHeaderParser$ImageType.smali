@@ -70,77 +70,77 @@
 
     sput-object v1, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->JPEG:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
-    new-instance v4, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    move v4, v2
+
+    new-instance v2, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
     const-string v5, "RAW"
 
     const/4 v6, 0x2
 
-    invoke-direct {v4, v5, v6, v2}, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;-><init>(Ljava/lang/String;IZ)V
+    invoke-direct {v2, v5, v6, v4}, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;-><init>(Ljava/lang/String;IZ)V
 
-    sput-object v4, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->RAW:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    sput-object v2, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->RAW:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
-    new-instance v5, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    move v5, v3
+
+    new-instance v3, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
     const-string v6, "PNG_A"
 
     const/4 v7, 0x3
 
-    invoke-direct {v5, v6, v7, v3}, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;-><init>(Ljava/lang/String;IZ)V
+    invoke-direct {v3, v6, v7, v5}, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;-><init>(Ljava/lang/String;IZ)V
 
-    sput-object v5, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->PNG_A:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    sput-object v3, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->PNG_A:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
-    new-instance v6, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    move v6, v4
+
+    new-instance v4, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
     const-string v7, "PNG"
 
     const/4 v8, 0x4
 
-    invoke-direct {v6, v7, v8, v2}, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;-><init>(Ljava/lang/String;IZ)V
+    invoke-direct {v4, v7, v8, v6}, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;-><init>(Ljava/lang/String;IZ)V
 
-    sput-object v6, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->PNG:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    sput-object v4, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->PNG:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
-    new-instance v7, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    move v7, v5
+
+    new-instance v5, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
     const-string v8, "WEBP_A"
 
     const/4 v9, 0x5
 
-    invoke-direct {v7, v8, v9, v3}, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;-><init>(Ljava/lang/String;IZ)V
+    invoke-direct {v5, v8, v9, v7}, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;-><init>(Ljava/lang/String;IZ)V
 
-    sput-object v7, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->WEBP_A:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    sput-object v5, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->WEBP_A:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
-    new-instance v8, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    move v7, v6
 
-    const-string v3, "WEBP"
+    new-instance v6, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+
+    const-string v8, "WEBP"
 
     const/4 v9, 0x6
 
-    invoke-direct {v8, v3, v9, v2}, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;-><init>(Ljava/lang/String;IZ)V
+    invoke-direct {v6, v8, v9, v7}, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;-><init>(Ljava/lang/String;IZ)V
 
-    sput-object v8, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->WEBP:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    sput-object v6, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->WEBP:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
-    new-instance v9, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+    move v8, v7
 
-    const-string v3, "UNKNOWN"
+    new-instance v7, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
+
+    const-string v9, "UNKNOWN"
 
     const/4 v10, 0x7
 
-    invoke-direct {v9, v3, v10, v2}, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;-><init>(Ljava/lang/String;IZ)V
+    invoke-direct {v7, v9, v10, v8}, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;-><init>(Ljava/lang/String;IZ)V
 
-    sput-object v9, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->UNKNOWN:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
-
-    move-object v2, v4
-
-    move-object v3, v5
-
-    move-object v4, v6
-
-    move-object v5, v7
-
-    move-object v6, v8
-
-    move-object v7, v9
+    sput-object v7, Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;->UNKNOWN:Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 
     filled-new-array/range {v0 .. v7}, [Lcom/bumptech/glide/load/ImageHeaderParser$ImageType;
 

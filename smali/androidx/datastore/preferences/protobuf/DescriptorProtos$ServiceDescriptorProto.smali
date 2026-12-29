@@ -848,7 +848,7 @@
     :goto_1
     monitor-exit p1
 
-    goto :goto_3
+    return-object p0
 
     :goto_2
     monitor-exit p1
@@ -858,7 +858,6 @@
     throw p0
 
     :cond_2
-    :goto_3
     return-object p0
 
     :pswitch_3
@@ -875,7 +874,7 @@
 
     const-class p3, Landroidx/datastore/preferences/protobuf/DescriptorProtos$MethodDescriptorProto;
 
-    const-string v0, "options_"
+    const-string/jumbo v0, "options_"
 
     filled-new-array {p0, p1, p2, p3, v0}, [Ljava/lang/Object;
 
@@ -904,6 +903,8 @@
     invoke-direct {p0}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$ServiceDescriptorProto;-><init>()V
 
     return-object p0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -1036,13 +1037,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public hasOptions()Z
@@ -1056,11 +1056,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

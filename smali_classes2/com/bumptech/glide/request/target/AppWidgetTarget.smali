@@ -225,7 +225,7 @@
 
     invoke-virtual {v0, v1, p0}, Landroid/appwidget/AppWidgetManager;->updateAppWidget(Landroid/content/ComponentName;Landroid/widget/RemoteViews;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v1, p0, Lcom/bumptech/glide/request/target/AppWidgetTarget;->widgetIds:[I
@@ -234,7 +234,6 @@
 
     invoke-virtual {v0, v1, p0}, Landroid/appwidget/AppWidgetManager;->updateAppWidget([ILandroid/widget/RemoteViews;)V
 
-    :goto_0
     return-void
 .end method
 

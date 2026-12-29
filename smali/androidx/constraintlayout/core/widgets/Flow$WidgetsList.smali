@@ -508,7 +508,7 @@
 .end method
 
 .method public createConstraints(ZIZ)V
-    .locals 16
+    .locals 17
 
     move-object/from16 v0, p0
 
@@ -565,7 +565,7 @@
 
     if-nez v3, :cond_3
 
-    goto/16 :goto_16
+    goto/16 :goto_17
 
     :cond_3
     if-eqz p3, :cond_4
@@ -818,7 +818,7 @@
 
     if-lt v14, v15, :cond_12
 
-    goto/16 :goto_16
+    goto/16 :goto_17
 
     :cond_12
     iget-object v14, v0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
@@ -839,20 +839,27 @@
 
     move v9, v11
 
-    goto/16 :goto_f
+    goto/16 :goto_10
 
     :cond_13
     if-nez v10, :cond_14
 
     iget-object v15, v14, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mLeft:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
-    iget-object v11, v0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->mLeft:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
+    const/16 v16, 0x1
 
-    iget v3, v0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->mPaddingLeft:I
+    iget-object v3, v0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->mLeft:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
-    invoke-virtual {v14, v15, v11, v3}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)V
+    iget v11, v0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->mPaddingLeft:I
+
+    invoke-virtual {v14, v15, v3, v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)V
+
+    goto :goto_c
 
     :cond_14
+    const/16 v16, 0x1
+
+    :goto_c
     if-nez v13, :cond_1a
 
     iget-object v3, v0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
@@ -900,13 +907,13 @@
 
     move-result v13
 
-    :goto_c
+    :goto_d
     sub-float/2addr v11, v13
 
-    :goto_d
+    :goto_e
     move v13, v11
 
-    goto :goto_e
+    goto :goto_f
 
     :cond_16
     iget-object v11, v0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
@@ -915,7 +922,7 @@
 
     move-result v11
 
-    goto :goto_d
+    goto :goto_e
 
     :cond_17
     if-eqz p3, :cond_19
@@ -942,7 +949,7 @@
 
     move-result v13
 
-    goto :goto_c
+    goto :goto_d
 
     :cond_18
     iget-object v11, v0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
@@ -951,10 +958,10 @@
 
     move-result v11
 
-    goto :goto_d
+    goto :goto_e
 
     :cond_19
-    :goto_e
+    :goto_f
     invoke-virtual {v14, v3}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setHorizontalChainStyle(I)V
 
     invoke-virtual {v14, v13}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setHorizontalBiasPercent(F)V
@@ -1002,11 +1009,9 @@
 
     invoke-virtual {v3, v11, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    const/4 v3, 0x1
+    add-int/lit8 v3, v8, 0x1
 
-    add-int/lit8 v11, v8, 0x1
-
-    if-ne v10, v11, :cond_1d
+    if-ne v10, v3, :cond_1d
 
     iget-object v3, v9, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mRight:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
@@ -1047,7 +1052,7 @@
 
     invoke-virtual {v3, v11, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    goto :goto_f
+    goto :goto_10
 
     :cond_1e
     iget-object v3, v0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
@@ -1058,7 +1063,7 @@
 
     if-eqz v3, :cond_21
 
-    const/4 v11, 0x1
+    move/from16 v11, v16
 
     if-eq v3, v11, :cond_20
 
@@ -1080,7 +1085,7 @@
 
     invoke-virtual {v3, v11, v13}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    goto :goto_f
+    goto :goto_10
 
     :cond_1f
     iget-object v3, v14, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mTop:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
@@ -1095,7 +1100,7 @@
 
     invoke-virtual {v3, v11, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    goto :goto_f
+    goto :goto_10
 
     :cond_20
     iget-object v3, v14, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mBottom:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
@@ -1104,7 +1109,7 @@
 
     invoke-virtual {v3, v11, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    goto :goto_f
+    goto :goto_10
 
     :cond_21
     iget-object v3, v14, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mTop:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
@@ -1113,12 +1118,12 @@
 
     invoke-virtual {v3, v11, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    goto :goto_f
+    goto :goto_10
 
     :cond_22
     const/4 v9, 0x3
 
-    :goto_f
+    :goto_10
     add-int/lit8 v10, v10, 0x1
 
     move v11, v9
@@ -1182,7 +1187,7 @@
 
     invoke-virtual {v6, v10, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    goto :goto_10
+    goto :goto_11
 
     :cond_26
     iget-object v10, v3, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mLeft:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
@@ -1215,10 +1220,10 @@
     invoke-virtual {v6, v10, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
     :cond_28
-    :goto_10
+    :goto_11
     move v6, v2
 
-    :goto_11
+    :goto_12
     if-ge v6, v1, :cond_3a
 
     iget v10, v0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->mStartIndex:I
@@ -1233,7 +1238,7 @@
 
     if-lt v10, v11, :cond_29
 
-    goto/16 :goto_16
+    goto/16 :goto_17
 
     :cond_29
     iget-object v10, v0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
@@ -1252,7 +1257,7 @@
 
     const/4 v12, 0x1
 
-    goto/16 :goto_15
+    goto/16 :goto_16
 
     :cond_2a
     if-nez v6, :cond_2d
@@ -1301,7 +1306,7 @@
 
     move-result v12
 
-    goto :goto_12
+    goto :goto_13
 
     :cond_2b
     if-eqz p3, :cond_2c
@@ -1327,7 +1332,7 @@
     move-result v12
 
     :cond_2c
-    :goto_12
+    :goto_13
     invoke-virtual {v10, v11}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setVerticalChainStyle(I)V
 
     invoke-virtual {v10, v12}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setVerticalBiasPercent(F)V
@@ -1375,11 +1380,11 @@
 
     invoke-virtual {v11, v12, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    const/4 v11, 0x1
+    const/16 v16, 0x1
 
-    add-int/lit8 v12, v8, 0x1
+    add-int/lit8 v11, v8, 0x1
 
-    if-ne v6, v12, :cond_30
+    if-ne v6, v11, :cond_30
 
     iget-object v9, v9, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mBottom:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
@@ -1408,7 +1413,7 @@
 
     if-eq v11, v9, :cond_31
 
-    goto :goto_13
+    goto :goto_14
 
     :cond_31
     iget-object v9, v10, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mLeft:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
@@ -1423,7 +1428,7 @@
 
     invoke-virtual {v9, v11, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    goto :goto_13
+    goto :goto_14
 
     :cond_32
     iget-object v9, v10, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mLeft:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
@@ -1432,7 +1437,7 @@
 
     invoke-virtual {v9, v11, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    goto :goto_13
+    goto :goto_14
 
     :cond_33
     iget-object v9, v10, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mRight:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
@@ -1442,10 +1447,10 @@
     invoke-virtual {v9, v11, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
     :cond_34
-    :goto_13
+    :goto_14
     const/4 v12, 0x1
 
-    goto :goto_14
+    goto :goto_15
 
     :cond_35
     iget-object v11, v0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
@@ -1462,7 +1467,7 @@
 
     if-eq v11, v9, :cond_36
 
-    goto :goto_14
+    goto :goto_15
 
     :cond_36
     if-eqz v4, :cond_37
@@ -1483,7 +1488,7 @@
 
     invoke-virtual {v9, v11, v13}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    goto :goto_14
+    goto :goto_15
 
     :cond_37
     iget-object v9, v10, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mLeft:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
@@ -1498,7 +1503,7 @@
 
     invoke-virtual {v9, v11, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    goto :goto_14
+    goto :goto_15
 
     :cond_38
     iget-object v9, v10, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mRight:Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
@@ -1507,7 +1512,7 @@
 
     invoke-virtual {v9, v11, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    goto :goto_14
+    goto :goto_15
 
     :cond_39
     const/4 v12, 0x1
@@ -1518,16 +1523,16 @@
 
     invoke-virtual {v9, v11, v2}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->connect(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Z
 
-    :goto_14
+    :goto_15
     move-object v9, v10
 
-    :goto_15
+    :goto_16
     add-int/lit8 v6, v6, 0x1
 
-    goto/16 :goto_11
+    goto/16 :goto_12
 
     :cond_3a
-    :goto_16
+    :goto_17
     return-void
 .end method
 
@@ -1595,57 +1600,57 @@
     :cond_0
     iget v1, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->mCount:I
 
-    div-int/2addr p1, v0
+    div-int v5, p1, v0
 
-    const/4 v0, 0x0
+    const/4 p1, 0x0
 
     :goto_0
-    if-ge v0, v1, :cond_4
+    if-ge p1, v1, :cond_4
 
-    iget v2, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->mStartIndex:I
+    iget v0, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->mStartIndex:I
 
-    add-int/2addr v2, v0
+    add-int/2addr v0, p1
 
-    iget-object v3, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
+    iget-object v2, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
 
-    invoke-static {v3}, Landroidx/constraintlayout/core/widgets/Flow;->access$400(Landroidx/constraintlayout/core/widgets/Flow;)I
+    invoke-static {v2}, Landroidx/constraintlayout/core/widgets/Flow;->access$400(Landroidx/constraintlayout/core/widgets/Flow;)I
 
-    move-result v3
+    move-result v2
 
-    if-lt v2, v3, :cond_1
+    if-lt v0, v2, :cond_1
 
     goto :goto_2
 
     :cond_1
-    iget-object v2, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
+    iget-object v0, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
 
-    invoke-static {v2}, Landroidx/constraintlayout/core/widgets/Flow;->access$500(Landroidx/constraintlayout/core/widgets/Flow;)[Landroidx/constraintlayout/core/widgets/ConstraintWidget;
+    invoke-static {v0}, Landroidx/constraintlayout/core/widgets/Flow;->access$500(Landroidx/constraintlayout/core/widgets/Flow;)[Landroidx/constraintlayout/core/widgets/ConstraintWidget;
 
-    move-result-object v2
+    move-result-object v0
 
-    iget v3, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->mStartIndex:I
+    iget v2, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->mStartIndex:I
 
-    add-int/2addr v3, v0
+    add-int/2addr v2, p1
 
-    aget-object v3, v2, v3
+    aget-object v3, v0, v2
 
-    iget v2, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->mOrientation:I
+    iget v0, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->mOrientation:I
 
-    if-nez v2, :cond_2
+    if-nez v0, :cond_2
 
     if-eqz v3, :cond_3
 
     invoke-virtual {v3}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getHorizontalDimensionBehaviour()Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
 
-    move-result-object v2
+    move-result-object v0
 
-    sget-object v4, Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;->MATCH_CONSTRAINT:Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
+    sget-object v2, Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;->MATCH_CONSTRAINT:Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
 
-    if-ne v2, v4, :cond_3
+    if-ne v0, v2, :cond_3
 
-    iget v2, v3, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mMatchConstraintDefaultWidth:I
+    iget v0, v3, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mMatchConstraintDefaultWidth:I
 
-    if-nez v2, :cond_3
+    if-nez v0, :cond_3
 
     iget-object v2, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
 
@@ -1659,8 +1664,6 @@
 
     move-result v7
 
-    move v5, p1
-
     invoke-virtual/range {v2 .. v7}, Landroidx/constraintlayout/core/widgets/VirtualLayout;->measure(Landroidx/constraintlayout/core/widgets/ConstraintWidget;Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;ILandroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;I)V
 
     goto :goto_1
@@ -1670,15 +1673,15 @@
 
     invoke-virtual {v3}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getVerticalDimensionBehaviour()Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
 
-    move-result-object v2
+    move-result-object v0
 
-    sget-object v4, Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;->MATCH_CONSTRAINT:Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
+    sget-object v2, Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;->MATCH_CONSTRAINT:Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
 
-    if-ne v2, v4, :cond_3
+    if-ne v0, v2, :cond_3
 
-    iget v2, v3, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mMatchConstraintDefaultHeight:I
+    iget v0, v3, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->mMatchConstraintDefaultHeight:I
 
-    if-nez v2, :cond_3
+    if-nez v0, :cond_3
 
     iget-object v2, p0, Landroidx/constraintlayout/core/widgets/Flow$WidgetsList;->this$0:Landroidx/constraintlayout/core/widgets/Flow;
 
@@ -1686,19 +1689,21 @@
 
     move-result-object v4
 
+    move v7, v5
+
     invoke-virtual {v3}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getWidth()I
 
     move-result v5
 
     sget-object v6, Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;->FIXED:Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;
 
-    move v7, p1
-
     invoke-virtual/range {v2 .. v7}, Landroidx/constraintlayout/core/widgets/VirtualLayout;->measure(Landroidx/constraintlayout/core/widgets/ConstraintWidget;Landroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;ILandroidx/constraintlayout/core/widgets/ConstraintWidget$DimensionBehaviour;I)V
+
+    move v5, v7
 
     :cond_3
     :goto_1
-    add-int/lit8 v0, v0, 0x1
+    add-int/lit8 p1, p1, 0x1
 
     goto :goto_0
 

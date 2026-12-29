@@ -143,14 +143,13 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
 
     invoke-interface {p1, p0}, Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;->setException(Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -196,14 +195,13 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
 
     invoke-interface {p1, p0}, Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;->setException(Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -277,21 +275,19 @@
 .end method
 
 .method private synthetic lambda$scheduleAtFixedRate$8(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;)Ljava/util/concurrent/ScheduledFuture;
-    .locals 7
+    .locals 2
 
-    iget-object v0, p0, Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;->scheduler:Ljava/util/concurrent/ScheduledExecutorService;
+    move-object v0, p0
 
-    new-instance v1, Lcom/google/firebase/concurrent/e;
+    iget-object p0, v0, Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;->scheduler:Ljava/util/concurrent/ScheduledExecutorService;
 
-    invoke-direct {v1, p0, p1, p7}, Lcom/google/firebase/concurrent/e;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;Ljava/lang/Runnable;Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;)V
+    move-object v1, p1
 
-    move-wide v2, p2
+    new-instance p1, Lcom/google/firebase/concurrent/e;
 
-    move-wide v4, p4
+    invoke-direct {p1, v0, v1, p7}, Lcom/google/firebase/concurrent/e;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;Ljava/lang/Runnable;Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;)V
 
-    move-object v6, p6
-
-    invoke-interface/range {v0 .. v6}, Ljava/util/concurrent/ScheduledExecutorService;->scheduleAtFixedRate(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
+    invoke-interface/range {p0 .. p6}, Ljava/util/concurrent/ScheduledExecutorService;->scheduleAtFixedRate(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
 
     move-result-object p0
 
@@ -313,21 +309,19 @@
 .end method
 
 .method private synthetic lambda$scheduleWithFixedDelay$11(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;)Ljava/util/concurrent/ScheduledFuture;
-    .locals 7
+    .locals 2
 
-    iget-object v0, p0, Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;->scheduler:Ljava/util/concurrent/ScheduledExecutorService;
+    move-object v0, p0
 
-    new-instance v1, Lcom/google/firebase/concurrent/d;
+    iget-object p0, v0, Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;->scheduler:Ljava/util/concurrent/ScheduledExecutorService;
 
-    invoke-direct {v1, p0, p1, p7}, Lcom/google/firebase/concurrent/d;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;Ljava/lang/Runnable;Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;)V
+    move-object v1, p1
 
-    move-wide v2, p2
+    new-instance p1, Lcom/google/firebase/concurrent/d;
 
-    move-wide v4, p4
+    invoke-direct {p1, v0, v1, p7}, Lcom/google/firebase/concurrent/d;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;Ljava/lang/Runnable;Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;)V
 
-    move-object v6, p6
-
-    invoke-interface/range {v0 .. v6}, Ljava/util/concurrent/ScheduledExecutorService;->scheduleWithFixedDelay(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
+    invoke-interface/range {p0 .. p6}, Ljava/util/concurrent/ScheduledExecutorService;->scheduleWithFixedDelay(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
 
     move-result-object p0
 
@@ -342,14 +336,13 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
 
     invoke-interface {p1, p0}, Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;->setException(Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -540,7 +533,7 @@
 .end method
 
 .method public schedule(Ljava/lang/Runnable;JLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
-    .locals 8
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -556,9 +549,7 @@
     .line 1
     new-instance v0, Lcom/google/firebase/concurrent/DelegatingScheduledFuture;
 
-    new-instance v7, Lcom/google/firebase/concurrent/b;
-
-    move-object v1, v7
+    new-instance v1, Lcom/google/firebase/concurrent/b;
 
     move-object v2, p0
 
@@ -570,13 +561,13 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/google/firebase/concurrent/b;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;Ljava/lang/Runnable;JLjava/util/concurrent/TimeUnit;)V
 
-    invoke-direct {v0, v7}, Lcom/google/firebase/concurrent/DelegatingScheduledFuture;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Resolver;)V
+    invoke-direct {v0, v1}, Lcom/google/firebase/concurrent/DelegatingScheduledFuture;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Resolver;)V
 
     return-object v0
 .end method
 
 .method public schedule(Ljava/util/concurrent/Callable;JLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
-    .locals 8
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<V:",
@@ -594,9 +585,7 @@
     .line 2
     new-instance v0, Lcom/google/firebase/concurrent/DelegatingScheduledFuture;
 
-    new-instance v7, Lcom/google/firebase/concurrent/j;
-
-    move-object v1, v7
+    new-instance v1, Lcom/google/firebase/concurrent/j;
 
     move-object v2, p0
 
@@ -608,13 +597,13 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/google/firebase/concurrent/j;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;Ljava/util/concurrent/Callable;JLjava/util/concurrent/TimeUnit;)V
 
-    invoke-direct {v0, v7}, Lcom/google/firebase/concurrent/DelegatingScheduledFuture;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Resolver;)V
+    invoke-direct {v0, v1}, Lcom/google/firebase/concurrent/DelegatingScheduledFuture;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Resolver;)V
 
     return-object v0
 .end method
 
 .method public scheduleAtFixedRate(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
-    .locals 10
+    .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -629,9 +618,7 @@
 
     new-instance v0, Lcom/google/firebase/concurrent/DelegatingScheduledFuture;
 
-    new-instance v9, Lcom/google/firebase/concurrent/g;
-
-    move-object v1, v9
+    new-instance v1, Lcom/google/firebase/concurrent/g;
 
     move-object v2, p0
 
@@ -641,17 +628,17 @@
 
     move-wide v6, p4
 
-    move-object/from16 v8, p6
+    move-object v8, p6
 
     invoke-direct/range {v1 .. v8}, Lcom/google/firebase/concurrent/g;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)V
 
-    invoke-direct {v0, v9}, Lcom/google/firebase/concurrent/DelegatingScheduledFuture;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Resolver;)V
+    invoke-direct {v0, v1}, Lcom/google/firebase/concurrent/DelegatingScheduledFuture;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Resolver;)V
 
     return-object v0
 .end method
 
 .method public scheduleWithFixedDelay(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
-    .locals 10
+    .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -666,9 +653,7 @@
 
     new-instance v0, Lcom/google/firebase/concurrent/DelegatingScheduledFuture;
 
-    new-instance v9, Lcom/google/firebase/concurrent/i;
-
-    move-object v1, v9
+    new-instance v1, Lcom/google/firebase/concurrent/i;
 
     move-object v2, p0
 
@@ -678,11 +663,11 @@
 
     move-wide v6, p4
 
-    move-object/from16 v8, p6
+    move-object v8, p6
 
     invoke-direct/range {v1 .. v8}, Lcom/google/firebase/concurrent/i;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)V
 
-    invoke-direct {v0, v9}, Lcom/google/firebase/concurrent/DelegatingScheduledFuture;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Resolver;)V
+    invoke-direct {v0, v1}, Lcom/google/firebase/concurrent/DelegatingScheduledFuture;-><init>(Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Resolver;)V
 
     return-object v0
 .end method

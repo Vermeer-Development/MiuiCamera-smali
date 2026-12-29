@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <dimen name="b9h">15.0sp</dimen>
-    <dimen name="ba_">1.5999756dip</dimen>
-    <dimen name="bcx">112.28598dip</dimen>
-    <dimen name="bcy">68.94699dip</dimen>
-    <dimen name="bd_">2.8569946dip</dimen>
-    <dimen name="biy">12.856995dip</dimen>
-    <dimen name="biz">10.28598dip</dimen>
-    <dimen name="but">45.679993dip</dimen>
-    <dimen name="c19">60.179993dip</dimen>
-    <dimen name="ddl">135.0dip</dimen>
-    <dimen name="dwb">25.139984dip</dimen>
-    <dimen name="e5d">14.47998dip</dimen>
-    <dimen name="e5f">15.0dip</dimen>
-    <dimen name="e60">3.8099976dip</dimen>
+    <dimen name="b9l">15.0sp</dimen>
+    <dimen name="bad">1.5999756dip</dimen>
+    <dimen name="bd1">112.28598dip</dimen>
+    <dimen name="bd2">68.94699dip</dimen>
+    <dimen name="bdd">2.8569946dip</dimen>
+    <dimen name="bj2">12.856995dip</dimen>
+    <dimen name="bj3">10.28598dip</dimen>
+    <dimen name="bux">45.679993dip</dimen>
+    <dimen name="c1c">60.179993dip</dimen>
+    <dimen name="ddp">135.0dip</dimen>
+    <dimen name="dwf">25.139984dip</dimen>
+    <dimen name="e5h">14.47998dip</dimen>
+    <dimen name="e5j">15.0dip</dimen>
+    <dimen name="e64">3.8099976dip</dimen>
 </resources>

@@ -90,7 +90,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     if-eqz p4, :cond_1
@@ -112,6 +112,7 @@
     invoke-interface {p0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_2
+    :goto_1
     return-void
 .end method
 

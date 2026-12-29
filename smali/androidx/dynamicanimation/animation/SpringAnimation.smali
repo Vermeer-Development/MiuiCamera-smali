@@ -195,7 +195,7 @@
 
     iput p1, p0, Landroidx/dynamicanimation/animation/SpringAnimation;->mPendingPosition:F
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Landroidx/dynamicanimation/animation/SpringAnimation;->mSpring:Landroidx/dynamicanimation/animation/SpringForce;
@@ -215,7 +215,6 @@
 
     invoke-virtual {p0}, Landroidx/dynamicanimation/animation/SpringAnimation;->start()V
 
-    :goto_0
     return-void
 .end method
 
@@ -234,12 +233,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -468,21 +466,19 @@
     goto :goto_0
 
     :cond_2
-    iget-object v13, v0, Landroidx/dynamicanimation/animation/SpringAnimation;->mSpring:Landroidx/dynamicanimation/animation/SpringForce;
+    iget-object v5, v0, Landroidx/dynamicanimation/animation/SpringAnimation;->mSpring:Landroidx/dynamicanimation/animation/SpringForce;
 
     iget v1, v0, Landroidx/dynamicanimation/animation/DynamicAnimation;->mValue:F
 
-    float-to-double v14, v1
+    float-to-double v6, v1
 
     iget v1, v0, Landroidx/dynamicanimation/animation/DynamicAnimation;->mVelocity:F
 
-    float-to-double v5, v1
+    float-to-double v8, v1
 
-    move-wide/from16 v16, v5
+    move-wide/from16 v10, p1
 
-    move-wide/from16 v18, p1
-
-    invoke-virtual/range {v13 .. v19}, Landroidx/dynamicanimation/animation/SpringForce;->updateValues(DDJ)Landroidx/dynamicanimation/animation/DynamicAnimation$MassState;
+    invoke-virtual/range {v5 .. v11}, Landroidx/dynamicanimation/animation/SpringForce;->updateValues(DDJ)Landroidx/dynamicanimation/animation/DynamicAnimation$MassState;
 
     move-result-object v1
 

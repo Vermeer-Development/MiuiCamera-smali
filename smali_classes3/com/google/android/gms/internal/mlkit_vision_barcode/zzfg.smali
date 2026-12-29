@@ -48,7 +48,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v1, v0}, LA/O;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
+    invoke-static {v1, v0}, LL0/a;->c(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
 
     move-result-object v0
 
@@ -62,7 +62,7 @@
 
     const/4 v1, 0x2
 
-    invoke-static {v1, v0}, LA/O;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
+    invoke-static {v1, v0}, LL0/a;->c(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)Lcom/google/firebase/encoders/FieldDescriptor;
 
     move-result-object v0
 
@@ -1195,7 +1195,7 @@
 
     if-eqz p3, :cond_0
 
-    if-eqz p2, :cond_4
+    if-eqz p2, :cond_1
 
     :cond_0
     invoke-static {p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfg;->zzj(Lcom/google/firebase/encoders/FieldDescriptor;)Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfe;
@@ -1210,19 +1210,20 @@
 
     move-result p3
 
-    if-eqz p3, :cond_3
+    if-eqz p3, :cond_4
 
     const/4 v0, 0x1
 
-    if-eq p3, v0, :cond_2
+    if-eq p3, v0, :cond_3
 
     const/4 v0, 0x2
 
-    if-eq p3, v0, :cond_1
-
-    goto :goto_0
+    if-eq p3, v0, :cond_2
 
     :cond_1
+    return-object p0
+
+    :cond_2
     invoke-interface {p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfe;->zza()I
 
     move-result p1
@@ -1251,9 +1252,9 @@
 
     invoke-virtual {p1, p2}, Ljava/io/OutputStream;->write([B)V
 
-    goto :goto_0
+    return-object p0
 
-    :cond_2
+    :cond_3
     invoke-interface {p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfe;->zza()I
 
     move-result p1
@@ -1270,9 +1271,9 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfg;->zzn(I)V
 
-    goto :goto_0
+    return-object p0
 
-    :cond_3
+    :cond_4
     invoke-interface {p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfe;->zza()I
 
     move-result p1
@@ -1283,8 +1284,6 @@
 
     invoke-direct {p0, p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfg;->zzn(I)V
 
-    :cond_4
-    :goto_0
     return-object p0
 .end method
 
@@ -1306,7 +1305,7 @@
 
     cmp-long p4, p2, v0
 
-    if-eqz p4, :cond_4
+    if-eqz p4, :cond_1
 
     :cond_0
     invoke-static {p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfg;->zzj(Lcom/google/firebase/encoders/FieldDescriptor;)Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfe;
@@ -1321,19 +1320,20 @@
 
     move-result p4
 
-    if-eqz p4, :cond_3
+    if-eqz p4, :cond_4
 
     const/4 v0, 0x1
 
-    if-eq p4, v0, :cond_2
+    if-eq p4, v0, :cond_3
 
     const/4 v1, 0x2
 
-    if-eq p4, v1, :cond_1
-
-    goto :goto_0
+    if-eq p4, v1, :cond_2
 
     :cond_1
+    return-object p0
+
+    :cond_2
     invoke-interface {p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfe;->zza()I
 
     move-result p1
@@ -1362,9 +1362,9 @@
 
     invoke-virtual {p1, p2}, Ljava/io/OutputStream;->write([B)V
 
-    goto :goto_0
+    return-object p0
 
-    :cond_2
+    :cond_3
     invoke-interface {p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfe;->zza()I
 
     move-result p1
@@ -1383,9 +1383,9 @@
 
     invoke-direct {p0, p1, p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfg;->zzo(J)V
 
-    goto :goto_0
+    return-object p0
 
-    :cond_3
+    :cond_4
     invoke-interface {p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfe;->zza()I
 
     move-result p1
@@ -1396,8 +1396,6 @@
 
     invoke-direct {p0, p2, p3}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzfg;->zzo(J)V
 
-    :cond_4
-    :goto_0
     return-object p0
 .end method
 

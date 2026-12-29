@@ -193,7 +193,7 @@
 
     if-nez p3, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/material/timepicker/TimePickerView;->onPeriodChangeListener:Lcom/google/android/material/timepicker/TimePickerView$OnPeriodChangeListener;
@@ -215,6 +215,7 @@
     invoke-interface {p0, p1}, Lcom/google/android/material/timepicker/TimePickerView$OnPeriodChangeListener;->onPeriodChange(I)V
 
     :cond_2
+    :goto_1
     return-void
 .end method
 

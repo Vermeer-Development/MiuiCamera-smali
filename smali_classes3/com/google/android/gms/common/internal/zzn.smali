@@ -122,7 +122,7 @@
 
     move-object/from16 v0, p1
 
-    invoke-static/range {p1 .. p1}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->validateObjectHeader(Landroid/os/Parcel;)I
+    invoke-static {v0}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->validateObjectHeader(Landroid/os/Parcel;)I
 
     move-result v1
 
@@ -167,13 +167,13 @@
     move/from16 v20, v19
 
     :goto_0
-    invoke-virtual/range {p1 .. p1}, Landroid/os/Parcel;->dataPosition()I
+    invoke-virtual {v0}, Landroid/os/Parcel;->dataPosition()I
 
     move-result v2
 
     if-ge v2, v1, :cond_0
 
-    invoke-static/range {p1 .. p1}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->readHeader(Landroid/os/Parcel;)I
+    invoke-static {v0}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->readHeader(Landroid/os/Parcel;)I
 
     move-result v2
 
@@ -313,13 +313,13 @@
     :cond_0
     invoke-static {v0, v1}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->ensureAtEnd(Landroid/os/Parcel;I)V
 
-    new-instance v0, Lcom/google/android/gms/common/internal/GetServiceRequest;
-
-    move-object v7, v0
+    new-instance v7, Lcom/google/android/gms/common/internal/GetServiceRequest;
 
     invoke-direct/range {v7 .. v21}, Lcom/google/android/gms/common/internal/GetServiceRequest;-><init>(IIILjava/lang/String;Landroid/os/IBinder;[Lcom/google/android/gms/common/api/Scope;Landroid/os/Bundle;Landroid/accounts/Account;[Lcom/google/android/gms/common/Feature;[Lcom/google/android/gms/common/Feature;ZIZLjava/lang/String;)V
 
-    return-object v0
+    return-object v7
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1

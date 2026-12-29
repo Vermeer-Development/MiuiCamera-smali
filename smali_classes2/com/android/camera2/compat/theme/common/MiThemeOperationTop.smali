@@ -186,7 +186,7 @@
 .method public getTagHideInterpolator()Landroid/animation/TimeInterpolator;
     .locals 0
 
-    new-instance p0, Lij/g;
+    new-instance p0, Lmj/g;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -196,13 +196,13 @@
 .method public getTopConfigColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f0603ee
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -226,7 +226,7 @@
 .method public getTopConfigTint(Landroid/view/View;)V
     .locals 0
 
-    invoke-static {p1}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->n(Landroid/view/View;)V
 
     return-void
 .end method
@@ -234,7 +234,7 @@
 .method public getTopInterpolator()Landroid/animation/TimeInterpolator;
     .locals 0
 
-    new-instance p0, Lij/g;
+    new-instance p0, Lmj/g;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -347,7 +347,7 @@
 
     invoke-virtual {p4, p2, p3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    new-instance p2, Lij/g;
+    new-instance p2, Lmj/g;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 

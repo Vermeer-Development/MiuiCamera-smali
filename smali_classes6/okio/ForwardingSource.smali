@@ -26,7 +26,7 @@
         "Lokio/Timeout;",
         "timeout",
         "()Lokio/Timeout;",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "",
@@ -107,7 +107,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

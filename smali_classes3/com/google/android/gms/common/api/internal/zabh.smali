@@ -37,7 +37,7 @@
 
     const-string p1, "GACStateManager"
 
-    invoke-static {v0, p0, p1}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, p1}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
     return-void
 

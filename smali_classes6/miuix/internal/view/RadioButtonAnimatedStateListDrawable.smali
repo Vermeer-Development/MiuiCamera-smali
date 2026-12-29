@@ -48,7 +48,7 @@
     if-eqz p1, :cond_0
 
     .line 5
-    sget p2, LCh/a$f;->miuix_appcompat_radio_button_drawable_padding:I
+    sget p2, LGh/a$f;->miuix_appcompat_radio_button_drawable_padding:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -75,7 +75,7 @@
 .method public final b()I
     .locals 0
 
-    sget p0, LCh/a$l;->CheckWidgetDrawable_RadioButton:I
+    sget p0, LGh/a$l;->CheckWidgetDrawable_RadioButton:I
 
     return p0
 .end method

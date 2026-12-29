@@ -28,7 +28,7 @@
         "<init>",
         "(Lokhttp3/internal/http2/Http2Stream;Z)V",
         "outFinishedOnLastFrame",
-        "Lkf/A;",
+        "Lnf/x;",
         "emitFrame",
         "(Z)V",
         "Lokio/Buffer;",
@@ -92,7 +92,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -133,106 +133,108 @@
 .end method
 
 .method private final emitFrame(Z)V
-    .locals 11
+    .locals 12
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    iget-object v0, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
+    iget-object v1, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
 
-    monitor-enter v0
+    monitor-enter v1
 
     :try_start_0
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->getWriteTimeout$okhttp()Lokhttp3/internal/http2/Http2Stream$StreamTimeout;
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->getWriteTimeout$okhttp()Lokhttp3/internal/http2/Http2Stream$StreamTimeout;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Lokio/AsyncTimeout;->enter()V
+    invoke-virtual {v0}, Lokio/AsyncTimeout;->enter()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
     :goto_0
     :try_start_1
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->getWriteBytesTotal()J
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->getWriteBytesTotal()J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->getWriteBytesMaximum()J
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->getWriteBytesMaximum()J
 
-    move-result-wide v3
+    move-result-wide v4
 
-    cmp-long v1, v1, v3
+    cmp-long v0, v2, v4
 
-    if-ltz v1, :cond_0
+    if-ltz v0, :cond_0
 
     invoke-virtual {p0}, Lokhttp3/internal/http2/Http2Stream$FramingSink;->getFinished()Z
 
-    move-result v1
+    move-result v0
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
     invoke-virtual {p0}, Lokhttp3/internal/http2/Http2Stream$FramingSink;->getClosed()Z
 
-    move-result v1
+    move-result v0
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->getErrorCode$okhttp()Lokhttp3/internal/http2/ErrorCode;
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->getErrorCode$okhttp()Lokhttp3/internal/http2/ErrorCode;
 
-    move-result-object v1
+    move-result-object v0
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->waitForIo$okhttp()V
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->waitForIo$okhttp()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_3
 
     :cond_0
     :try_start_2
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->getWriteTimeout$okhttp()Lokhttp3/internal/http2/Http2Stream$StreamTimeout;
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->getWriteTimeout$okhttp()Lokhttp3/internal/http2/Http2Stream$StreamTimeout;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream$StreamTimeout;->exitAndThrowIfTimedOut()V
+    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream$StreamTimeout;->exitAndThrowIfTimedOut()V
 
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->checkOutNotClosed$okhttp()V
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->checkOutNotClosed$okhttp()V
 
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->getWriteBytesMaximum()J
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->getWriteBytesMaximum()J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->getWriteBytesTotal()J
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->getWriteBytesTotal()J
 
-    move-result-wide v3
+    move-result-wide v4
 
-    sub-long/2addr v1, v3
+    sub-long/2addr v2, v4
 
-    iget-object v3, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->sendBuffer:Lokio/Buffer;
+    iget-object v0, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->sendBuffer:Lokio/Buffer;
 
-    invoke-virtual {v3}, Lokio/Buffer;->size()J
+    invoke-virtual {v0}, Lokio/Buffer;->size()J
 
-    move-result-wide v3
+    move-result-wide v4
 
-    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide v9
+    move-result-wide v10
 
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->getWriteBytesTotal()J
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->getWriteBytesTotal()J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    add-long/2addr v1, v9
+    add-long/2addr v2, v10
 
-    invoke-virtual {v0, v1, v2}, Lokhttp3/internal/http2/Http2Stream;->setWriteBytesTotal$okhttp(J)V
+    invoke-virtual {v1, v2, v3}, Lokhttp3/internal/http2/Http2Stream;->setWriteBytesTotal$okhttp(J)V
 
     if-eqz p1, :cond_1
 
@@ -240,21 +242,23 @@
 
     invoke-virtual {p1}, Lokio/Buffer;->size()J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    cmp-long p1, v9, v1
+    cmp-long p1, v10, v2
 
     if-nez p1, :cond_1
 
     const/4 p1, 0x1
 
     :goto_1
-    move v7, p1
+    move v8, p1
 
     goto :goto_2
 
     :catchall_1
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_4
 
@@ -264,11 +268,11 @@
     goto :goto_1
 
     :goto_2
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    monitor-exit v0
+    monitor-exit v1
 
     iget-object p1, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
 
@@ -283,17 +287,17 @@
 
     invoke-virtual {p1}, Lokhttp3/internal/http2/Http2Stream;->getConnection()Lokhttp3/internal/http2/Http2Connection;
 
-    move-result-object v5
+    move-result-object v6
 
     iget-object p1, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
 
     invoke-virtual {p1}, Lokhttp3/internal/http2/Http2Stream;->getId()I
 
-    move-result v6
+    move-result v7
 
-    iget-object v8, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->sendBuffer:Lokio/Buffer;
+    iget-object v9, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->sendBuffer:Lokio/Buffer;
 
-    invoke-virtual/range {v5 .. v10}, Lokhttp3/internal/http2/Http2Connection;->writeData(IZLokio/Buffer;J)V
+    invoke-virtual/range {v6 .. v11}, Lokhttp3/internal/http2/Http2Connection;->writeData(IZLokio/Buffer;J)V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_2
 
@@ -308,7 +312,9 @@
     return-void
 
     :catchall_2
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     iget-object p0, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
 
@@ -322,7 +328,7 @@
 
     :goto_3
     :try_start_4
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->getWriteTimeout$okhttp()Lokhttp3/internal/http2/Http2Stream$StreamTimeout;
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->getWriteTimeout$okhttp()Lokhttp3/internal/http2/Http2Stream$StreamTimeout;
 
     move-result-object p1
 
@@ -333,7 +339,7 @@
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
     :goto_4
-    monitor-exit v0
+    monitor-exit v1
 
     throw p0
 .end method
@@ -397,77 +403,77 @@
 
     :cond_1
     :goto_0
-    iget-object v0, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
+    iget-object v1, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
 
-    monitor-enter v0
+    monitor-enter v1
 
     :try_start_0
     invoke-virtual {p0}, Lokhttp3/internal/http2/Http2Stream$FramingSink;->getClosed()Z
 
-    move-result v1
+    move-result v0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    if-eqz v1, :cond_2
+    if-eqz v0, :cond_2
 
-    monitor-exit v0
+    monitor-exit v1
 
     return-void
 
     :cond_2
     :try_start_1
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->getErrorCode$okhttp()Lokhttp3/internal/http2/ErrorCode;
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->getErrorCode$okhttp()Lokhttp3/internal/http2/ErrorCode;
 
-    move-result-object v1
+    move-result-object v0
 
     const/4 v2, 0x0
 
     const/4 v3, 0x1
 
-    if-nez v1, :cond_3
+    if-nez v0, :cond_3
 
-    move v1, v3
+    move v0, v3
 
     goto :goto_1
 
     :cond_3
-    move v1, v2
+    move v0, v2
 
     :goto_1
-    sget-object v4, Lkf/A;->a:Lkf/A;
+    sget-object v4, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    monitor-exit v0
+    monitor-exit v1
 
-    iget-object v0, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
+    iget-object v1, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
 
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->getSink$okhttp()Lokhttp3/internal/http2/Http2Stream$FramingSink;
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->getSink$okhttp()Lokhttp3/internal/http2/Http2Stream$FramingSink;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget-boolean v0, v0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->finished:Z
+    iget-boolean v1, v1, Lokhttp3/internal/http2/Http2Stream$FramingSink;->finished:Z
 
-    if-nez v0, :cond_8
+    if-nez v1, :cond_8
 
-    iget-object v0, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->sendBuffer:Lokio/Buffer;
+    iget-object v1, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->sendBuffer:Lokio/Buffer;
 
-    invoke-virtual {v0}, Lokio/Buffer;->size()J
+    invoke-virtual {v1}, Lokio/Buffer;->size()J
 
     move-result-wide v4
 
     const-wide/16 v6, 0x0
 
-    cmp-long v0, v4, v6
+    cmp-long v1, v4, v6
 
-    if-lez v0, :cond_4
+    if-lez v1, :cond_4
 
-    move v0, v3
+    move v1, v3
 
     goto :goto_2
 
     :cond_4
-    move v0, v2
+    move v1, v2
 
     :goto_2
     iget-object v4, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->trailers:Lokhttp3/Headers;
@@ -475,26 +481,26 @@
     if-eqz v4, :cond_6
 
     :goto_3
-    iget-object v0, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->sendBuffer:Lokio/Buffer;
+    iget-object v1, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->sendBuffer:Lokio/Buffer;
 
-    invoke-virtual {v0}, Lokio/Buffer;->size()J
+    invoke-virtual {v1}, Lokio/Buffer;->size()J
 
     move-result-wide v4
 
-    cmp-long v0, v4, v6
+    cmp-long v1, v4, v6
 
-    if-lez v0, :cond_5
+    if-lez v1, :cond_5
 
     invoke-direct {p0, v2}, Lokhttp3/internal/http2/Http2Stream$FramingSink;->emitFrame(Z)V
 
     goto :goto_3
 
     :cond_5
-    iget-object v0, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
+    iget-object v1, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
 
-    invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->getConnection()Lokhttp3/internal/http2/Http2Connection;
+    invoke-virtual {v1}, Lokhttp3/internal/http2/Http2Stream;->getConnection()Lokhttp3/internal/http2/Http2Connection;
 
-    move-result-object v0
+    move-result-object v1
 
     iget-object v2, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
 
@@ -510,12 +516,12 @@
 
     move-result-object v4
 
-    invoke-virtual {v0, v2, v1, v4}, Lokhttp3/internal/http2/Http2Connection;->writeHeaders$okhttp(IZLjava/util/List;)V
+    invoke-virtual {v1, v2, v0, v4}, Lokhttp3/internal/http2/Http2Connection;->writeHeaders$okhttp(IZLjava/util/List;)V
 
     goto :goto_5
 
     :cond_6
-    if-eqz v0, :cond_7
+    if-eqz v1, :cond_7
 
     :goto_4
     iget-object v0, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->sendBuffer:Lokio/Buffer;
@@ -533,7 +539,7 @@
     goto :goto_4
 
     :cond_7
-    if-eqz v1, :cond_8
+    if-eqz v0, :cond_8
 
     iget-object v0, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
 
@@ -557,18 +563,18 @@
 
     :cond_8
     :goto_5
-    iget-object v0, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
+    iget-object v1, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
 
-    monitor-enter v0
+    monitor-enter v1
 
     :try_start_2
     invoke-virtual {p0, v3}, Lokhttp3/internal/http2/Http2Stream$FramingSink;->setClosed(Z)V
 
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    monitor-exit v0
+    monitor-exit v1
 
     iget-object v0, p0, Lokhttp3/internal/http2/Http2Stream$FramingSink;->this$0:Lokhttp3/internal/http2/Http2Stream;
 
@@ -585,16 +591,20 @@
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
 
-    monitor-exit v0
+    move-object p0, v0
+
+    monitor-exit v1
 
     throw p0
 
     :catchall_1
-    move-exception p0
+    move-exception v0
 
-    monitor-exit v0
+    move-object p0, v0
+
+    monitor-exit v1
 
     throw p0
 .end method
@@ -663,7 +673,7 @@
     :try_start_0
     invoke-virtual {v0}, Lokhttp3/internal/http2/Http2Stream;->checkOutNotClosed$okhttp()V
 
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -775,7 +785,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

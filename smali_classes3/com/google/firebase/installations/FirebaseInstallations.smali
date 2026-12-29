@@ -177,11 +177,11 @@
 
     move-object v0, p0
 
+    move-object v3, p1
+
     move-object v1, p3
 
     move-object v2, p4
-
-    move-object v3, p1
 
     .line 4
     invoke-direct/range {v0 .. v8}, Lcom/google/firebase/installations/FirebaseInstallations;-><init>(Ljava/util/concurrent/ExecutorService;Ljava/util/concurrent/Executor;Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/installations/remote/FirebaseInstallationServiceClient;Lcom/google/firebase/installations/local/PersistedInstallation;Lcom/google/firebase/installations/Utils;Lcom/google/firebase/components/Lazy;Lcom/google/firebase/installations/RandomFidGenerator;)V
@@ -484,7 +484,7 @@
     :catch_0
     move-exception p1
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_2
     :goto_0
@@ -534,7 +534,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/firebase/installations/FirebaseInstallations;->triggerOnException(Ljava/lang/Exception;)V
 
-    goto :goto_3
+    return-void
 
     :cond_5
     invoke-virtual {p1}, Lcom/google/firebase/installations/local/PersistedInstallationEntry;->isNotGenerated()Z
@@ -551,15 +551,14 @@
 
     invoke-direct {p0, p1}, Lcom/google/firebase/installations/FirebaseInstallations;->triggerOnException(Ljava/lang/Exception;)V
 
-    goto :goto_3
+    return-void
 
     :cond_6
     invoke-direct {p0, p1}, Lcom/google/firebase/installations/FirebaseInstallations;->triggerOnStateReached(Lcom/google/firebase/installations/local/PersistedInstallationEntry;)V
 
-    :goto_3
     return-void
 
-    :goto_4
+    :goto_3
     invoke-direct {p0, p1}, Lcom/google/firebase/installations/FirebaseInstallations;->triggerOnException(Ljava/lang/Exception;)V
 
     return-void
@@ -583,11 +582,11 @@
 
     iget-object v0, p0, Lcom/google/firebase/installations/FirebaseInstallations;->networkExecutor:Ljava/util/concurrent/Executor;
 
-    new-instance v1, LW1/d;
+    new-instance v1, LCb/w;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x2
 
-    invoke-direct {v1, p0, p1, v2}, LW1/d;-><init>(Ljava/lang/Object;ZI)V
+    invoke-direct {v1, p0, p1, v2}, LCb/w;-><init>(Ljava/lang/Object;ZI)V
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -1181,7 +1180,9 @@
 
     invoke-virtual {p0}, Lcom/google/firebase/installations/RandomFidGenerator;->createRandomFid()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_3
     return-object p1
@@ -1564,11 +1565,11 @@
 
     iget-object v0, p0, Lcom/google/firebase/installations/FirebaseInstallations;->backgroundExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v1, Lcom/google/firebase/crashlytics/internal/common/g;
+    new-instance v1, Lcom/google/common/util/concurrent/o;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x2
 
-    invoke-direct {v1, p0, v2}, Lcom/google/firebase/crashlytics/internal/common/g;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lcom/google/common/util/concurrent/o;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {v0, v1}, Lcom/google/android/gms/tasks/Tasks;->call(Ljava/util/concurrent/Executor;Ljava/util/concurrent/Callable;)Lcom/google/android/gms/tasks/Task;
 
@@ -1648,11 +1649,11 @@
 
     iget-object v1, p0, Lcom/google/firebase/installations/FirebaseInstallations;->backgroundExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, LA/S1;
+    new-instance v2, LC/h;
 
-    const/16 v3, 0x17
+    const/16 v3, 0x19
 
-    invoke-direct {v2, p0, v3}, LA/S1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v3}, LC/h;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -1692,7 +1693,7 @@
 .end method
 
 .method public getToken(Z)Lcom/google/android/gms/tasks/Task;
-    .locals 3
+    .locals 4
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
@@ -1713,9 +1714,11 @@
 
     iget-object v1, p0, Lcom/google/firebase/installations/FirebaseInstallations;->backgroundExecutor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, Lcom/google/firebase/installations/b;
+    new-instance v2, La6/e;
 
-    invoke-direct {v2, p0, p1}, Lcom/google/firebase/installations/b;-><init>(Lcom/google/firebase/installations/FirebaseInstallations;Z)V
+    const/4 v3, 0x1
+
+    invoke-direct {v2, p0, p1, v3}, La6/e;-><init>(Ljava/lang/Object;ZI)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 

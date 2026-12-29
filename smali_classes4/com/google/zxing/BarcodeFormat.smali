@@ -53,199 +53,165 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 20
+    .locals 19
 
     new-instance v1, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v0, v1
+    const-string v0, "AZTEC"
 
-    const-string v2, "AZTEC"
+    const/4 v2, 0x0
 
-    const/4 v3, 0x0
-
-    invoke-direct {v1, v2, v3}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v0, v2}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v1, Lcom/google/zxing/BarcodeFormat;->AZTEC:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v2, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v1, v2
+    const-string v0, "CODABAR"
 
-    const-string v3, "CODABAR"
+    const/4 v3, 0x1
 
-    const/4 v4, 0x1
-
-    invoke-direct {v2, v3, v4}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v0, v3}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v2, Lcom/google/zxing/BarcodeFormat;->CODABAR:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v3, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v2, v3
+    const-string v0, "CODE_39"
 
-    const-string v4, "CODE_39"
+    const/4 v4, 0x2
 
-    const/4 v5, 0x2
-
-    invoke-direct {v3, v4, v5}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v3, v0, v4}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v3, Lcom/google/zxing/BarcodeFormat;->CODE_39:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v4, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v3, v4
+    const-string v0, "CODE_93"
 
-    const-string v5, "CODE_93"
+    const/4 v5, 0x3
 
-    const/4 v6, 0x3
-
-    invoke-direct {v4, v5, v6}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v4, v0, v5}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v4, Lcom/google/zxing/BarcodeFormat;->CODE_93:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v5, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v4, v5
+    const-string v0, "CODE_128"
 
-    const-string v6, "CODE_128"
+    const/4 v6, 0x4
 
-    const/4 v7, 0x4
-
-    invoke-direct {v5, v6, v7}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v5, v0, v6}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v5, Lcom/google/zxing/BarcodeFormat;->CODE_128:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v6, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v5, v6
+    const-string v0, "DATA_MATRIX"
 
-    const-string v7, "DATA_MATRIX"
+    const/4 v7, 0x5
 
-    const/4 v8, 0x5
-
-    invoke-direct {v6, v7, v8}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v6, v0, v7}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v6, Lcom/google/zxing/BarcodeFormat;->DATA_MATRIX:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v7, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v6, v7
+    const-string v0, "EAN_8"
 
-    const-string v8, "EAN_8"
+    const/4 v8, 0x6
 
-    const/4 v9, 0x6
-
-    invoke-direct {v7, v8, v9}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v7, v0, v8}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v7, Lcom/google/zxing/BarcodeFormat;->EAN_8:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v8, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v7, v8
+    const-string v0, "EAN_13"
 
-    const-string v9, "EAN_13"
+    const/4 v9, 0x7
 
-    const/4 v10, 0x7
-
-    invoke-direct {v8, v9, v10}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v8, v0, v9}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v8, Lcom/google/zxing/BarcodeFormat;->EAN_13:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v9, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v8, v9
+    const-string v0, "ITF"
 
-    const-string v10, "ITF"
+    const/16 v10, 0x8
 
-    const/16 v11, 0x8
-
-    invoke-direct {v9, v10, v11}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v9, v0, v10}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v9, Lcom/google/zxing/BarcodeFormat;->ITF:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v10, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v9, v10
+    const-string v0, "MAXICODE"
 
-    const-string v11, "MAXICODE"
+    const/16 v11, 0x9
 
-    const/16 v12, 0x9
-
-    invoke-direct {v10, v11, v12}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v10, v0, v11}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v10, Lcom/google/zxing/BarcodeFormat;->MAXICODE:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v11, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v10, v11
+    const-string v0, "PDF_417"
 
-    const-string v12, "PDF_417"
+    const/16 v12, 0xa
 
-    const/16 v13, 0xa
-
-    invoke-direct {v11, v12, v13}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v11, v0, v12}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v11, Lcom/google/zxing/BarcodeFormat;->PDF_417:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v12, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v11, v12
+    const-string v0, "QR_CODE"
 
-    const-string v13, "QR_CODE"
+    const/16 v13, 0xb
 
-    const/16 v14, 0xb
-
-    invoke-direct {v12, v13, v14}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v12, v0, v13}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v12, Lcom/google/zxing/BarcodeFormat;->QR_CODE:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v13, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v12, v13
+    const-string v0, "RSS_14"
 
-    const-string v14, "RSS_14"
+    const/16 v14, 0xc
 
-    const/16 v15, 0xc
-
-    invoke-direct {v13, v14, v15}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v13, v0, v14}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v13, Lcom/google/zxing/BarcodeFormat;->RSS_14:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v14, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v13, v14
+    const-string v0, "RSS_EXPANDED"
 
-    const-string v15, "RSS_EXPANDED"
+    const/16 v15, 0xd
 
-    move-object/from16 v17, v0
-
-    const/16 v0, 0xd
-
-    invoke-direct {v14, v15, v0}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v14, v0, v15}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
     sput-object v14, Lcom/google/zxing/BarcodeFormat;->RSS_EXPANDED:Lcom/google/zxing/BarcodeFormat;
 
-    new-instance v0, Lcom/google/zxing/BarcodeFormat;
+    new-instance v15, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v14, v0
+    const-string v0, "UPC_A"
 
-    const-string v15, "UPC_A"
-
-    move-object/from16 v18, v1
+    move-object/from16 v16, v1
 
     const/16 v1, 0xe
 
-    invoke-direct {v0, v15, v1}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v15, v0, v1}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
-    sput-object v0, Lcom/google/zxing/BarcodeFormat;->UPC_A:Lcom/google/zxing/BarcodeFormat;
+    sput-object v15, Lcom/google/zxing/BarcodeFormat;->UPC_A:Lcom/google/zxing/BarcodeFormat;
 
     new-instance v0, Lcom/google/zxing/BarcodeFormat;
 
-    move-object v15, v0
-
     const-string v1, "UPC_E"
 
-    move-object/from16 v19, v2
+    move-object/from16 v17, v2
 
     const/16 v2, 0xf
 
@@ -253,25 +219,27 @@
 
     sput-object v0, Lcom/google/zxing/BarcodeFormat;->UPC_E:Lcom/google/zxing/BarcodeFormat;
 
-    new-instance v0, Lcom/google/zxing/BarcodeFormat;
+    new-instance v1, Lcom/google/zxing/BarcodeFormat;
 
-    move-object/from16 v16, v0
+    const-string v2, "UPC_EAN_EXTENSION"
 
-    const-string v1, "UPC_EAN_EXTENSION"
+    move-object/from16 v18, v0
 
-    const/16 v2, 0x10
+    const/16 v0, 0x10
 
-    invoke-direct {v0, v1, v2}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v2, v0}, Lcom/google/zxing/BarcodeFormat;-><init>(Ljava/lang/String;I)V
 
-    sput-object v0, Lcom/google/zxing/BarcodeFormat;->UPC_EAN_EXTENSION:Lcom/google/zxing/BarcodeFormat;
+    sput-object v1, Lcom/google/zxing/BarcodeFormat;->UPC_EAN_EXTENSION:Lcom/google/zxing/BarcodeFormat;
 
-    move-object/from16 v0, v17
+    move-object/from16 v2, v17
 
-    move-object/from16 v1, v18
+    move-object/from16 v17, v1
 
-    move-object/from16 v2, v19
+    move-object/from16 v1, v16
 
-    filled-new-array/range {v0 .. v16}, [Lcom/google/zxing/BarcodeFormat;
+    move-object/from16 v16, v18
+
+    filled-new-array/range {v1 .. v17}, [Lcom/google/zxing/BarcodeFormat;
 
     move-result-object v0
 

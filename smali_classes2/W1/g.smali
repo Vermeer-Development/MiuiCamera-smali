@@ -3,30 +3,25 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lio/reactivex/functions/Predicate;
+.implements Landroidx/fragment/app/FragmentResultListener;
+.implements Lo8/d;
+.implements Lcom/google/firebase/crashlytics/internal/analytics/AnalyticsEventLogger;
+.implements Lio/reactivex/SingleOnSubscribe;
+.implements Lio/reactivex/ObservableOnSubscribe;
+.implements Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;
+.implements Lio/reactivex/FlowableOnSubscribe;
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:I
-
-.field public final synthetic c:Ljava/lang/Object;
-
-.field public final synthetic d:Ljava/lang/Object;
+.field public final synthetic a:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;IILjava/lang/Object;)V
+.method public synthetic constructor <init>(Ljava/lang/Object;)V
     .locals 0
 
-    iput p3, p0, LW1/g;->a:I
-
-    iput-object p1, p0, LW1/g;->c:Ljava/lang/Object;
-
-    iput p2, p0, LW1/g;->b:I
-
-    iput-object p4, p0, LW1/g;->d:Ljava/lang/Object;
+    iput-object p1, p0, LW1/g;->a:Ljava/lang/Object;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -35,180 +30,182 @@
 
 
 # virtual methods
-.method public final run()V
-    .locals 6
+.method public a(Ljava/lang/String;)V
+    .locals 0
 
-    iget v0, p0, LW1/g;->a:I
+    iget-object p0, p0, LW1/g;->a:Ljava/lang/Object;
 
-    packed-switch v0, :pswitch_data_0
+    check-cast p0, Lcom/android/camera/fragment/CommonRecyclerViewHolder;
 
-    iget-object v0, p0, LW1/g;->d:Ljava/lang/Object;
-
-    check-cast v0, Ljava/lang/String;
-
-    iget-object v1, p0, LW1/g;->c:Ljava/lang/Object;
-
-    check-cast v1, Ljava/lang/String;
-
-    iget p0, p0, LW1/g;->b:I
-
-    invoke-static {p0, v1, v0}, Lcom/android/camera/log/FileLogger;->g(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/WorkSpaceDetailManager$WorkSpaceDetailAdapter;->e(Lcom/android/camera/fragment/CommonRecyclerViewHolder;Ljava/lang/String;)V
 
     return-void
+.end method
 
-    :pswitch_0
-    iget-object v0, p0, LW1/g;->c:Ljava/lang/Object;
+.method public c7(IZLandroid/view/View;)V
+    .locals 0
 
-    check-cast v0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;
+    iget-object p0, p0, LW1/g;->a:Ljava/lang/Object;
 
-    iget v1, p0, LW1/g;->b:I
+    check-cast p0, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;
 
-    if-nez v1, :cond_3
+    invoke-virtual {p0, p1}, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->th(I)V
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    return-void
+.end method
 
-    sget-boolean v2, Lcom/xiaomi/fenshen/FenShenCam;->sIsEdit:Z
+.method public logEvent(Ljava/lang/String;Landroid/os/Bundle;)V
+    .locals 0
 
-    if-eqz v2, :cond_3
+    iget-object p0, p0, LW1/g;->a:Ljava/lang/Object;
 
-    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    check-cast p0, Lcom/google/firebase/crashlytics/AnalyticsDeferredProxy;
 
-    move-result-object v2
+    invoke-static {p0, p1, p2}, Lcom/google/firebase/crashlytics/AnalyticsDeferredProxy;->b(Lcom/google/firebase/crashlytics/AnalyticsDeferredProxy;Ljava/lang/String;Landroid/os/Bundle;)V
 
-    if-eqz v2, :cond_1
+    return-void
+.end method
 
-    invoke-virtual {v2}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+.method public onFragmentResult(Ljava/lang/String;Landroid/os/Bundle;)V
+    .locals 0
 
-    move-result-object v2
+    iget-object p0, p0, LW1/g;->a:Ljava/lang/Object;
 
-    const v3, 0x7f071363
+    check-cast p0, LCf/p;
 
-    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    invoke-static {p0, p1, p2}, Landroidx/fragment/app/FragmentKt;->a(LCf/p;Ljava/lang/String;Landroid/os/Bundle;)V
 
-    move-result v3
+    return-void
+.end method
 
-    const v4, 0x7f071362
+.method public subscribe(Lio/reactivex/FlowableEmitter;)V
+    .locals 1
 
-    invoke-virtual {v2, v4}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    iget-object p0, p0, LW1/g;->a:Ljava/lang/Object;
 
-    move-result v4
+    check-cast p0, Ljb/b;
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    .line 1
+    const-string v0, "it"
 
-    move-result-object v5
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-boolean v5, v5, Ld0/j;->j:Z
+    .line 2
+    invoke-interface {p1}, Lio/reactivex/FlowableEmitter;->serialize()Lio/reactivex/FlowableEmitter;
 
-    if-eqz v5, :cond_0
+    move-result-object p1
 
-    const v5, 0x7f07135e
+    iput-object p1, p0, Ljb/b;->j:Lio/reactivex/FlowableEmitter;
 
-    invoke-virtual {v2, v5}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    return-void
+.end method
 
-    move-result v2
+.method public subscribe(Lio/reactivex/ObservableEmitter;)V
+    .locals 1
 
-    goto :goto_0
+    .line 4
+    iget-object p0, p0, LW1/g;->a:Ljava/lang/Object;
 
-    :cond_0
-    const v5, 0x7f07135c
+    check-cast p0, Lcom/xiaomi/milive/music/FragmentMusicFavorite;
 
-    invoke-virtual {v2, v5}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
-    move-result v2
+    move-result-object v0
 
-    :goto_0
-    iget-object v5, v0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->u0:Landroid/widget/FrameLayout;
+    if-eqz v0, :cond_3
 
-    invoke-virtual {v0, v5, v3, v4, v2}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Ui(Landroid/view/View;III)V
+    .line 5
+    invoke-virtual {v0}, Landroidx/fragment/app/FragmentActivity;->getApplicationContext()Landroid/content/Context;
 
-    :cond_1
-    iget-object v2, v0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->k0:LW1/j;
+    move-result-object v0
 
-    sget-object v3, LW1/j;->d:LW1/j;
-
-    const/4 v4, 0x0
-
-    const-string v5, "FragmentTimeFreezeProcess"
-
-    if-eq v2, v3, :cond_2
-
-    const-string/jumbo v2, "showResetAndSaveEdit ignore, not stop"
-
-    new-array v3, v4, [Ljava/lang/Object;
-
-    invoke-static {v5, v2, v3}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    if-nez v0, :cond_0
 
     goto :goto_1
 
+    .line 6
+    :cond_0
+    invoke-static {}, Lfd/q;->b()V
+
+    .line 7
+    iget-object p0, p0, Lcom/xiaomi/milive/music/FragmentMusicFavorite;->m:Ljava/util/ArrayList;
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->clear()V
+
+    .line 8
+    sget-object v0, Lfd/q;->g:Lcom/xiaomi/milive/data/FavoriteMusicBean;
+
+    if-nez v0, :cond_1
+
+    .line 9
+    invoke-static {}, Lfd/q;->b()V
+
+    .line 10
+    :cond_1
+    sget-object v0, Lfd/q;->g:Lcom/xiaomi/milive/data/FavoriteMusicBean;
+
+    if-eqz v0, :cond_2
+
+    .line 11
+    invoke-virtual {v0}, Lcom/xiaomi/milive/data/FavoriteMusicBean;->getFavoriteList()Ljava/util/List;
+
+    move-result-object v0
+
+    goto :goto_0
+
+    .line 12
     :cond_2
-    const-string/jumbo v2, "showResetAndSaveEdit"
+    new-instance v0, Lcom/xiaomi/milive/data/FavoriteMusicBean;
 
-    new-array v3, v4, [Ljava/lang/Object;
+    invoke-direct {v0}, Lcom/xiaomi/milive/data/FavoriteMusicBean;-><init>()V
 
-    invoke-static {v5, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    sput-object v0, Lfd/q;->g:Lcom/xiaomi/milive/data/FavoriteMusicBean;
 
-    sget-object v2, LW1/j;->c:LW1/j;
+    .line 13
+    invoke-virtual {v0}, Lcom/xiaomi/milive/data/FavoriteMusicBean;->getFavoriteList()Ljava/util/List;
 
-    iput-object v2, v0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->k0:LW1/j;
+    move-result-object v0
 
-    iget-object v2, v0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->i:Landroid/widget/ImageView;
+    .line 14
+    :goto_0
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    const/4 v3, 0x4
+    .line 15
+    invoke-interface {p1, p0}, Lio/reactivex/Emitter;->onNext(Ljava/lang/Object;)V
 
-    invoke-virtual {v2, v3}, Landroid/widget/ImageView;->setVisibility(I)V
-
-    iget-object v2, v0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->l:Landroid/widget/ImageView;
-
-    invoke-static {v2}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->me(Landroid/view/View;)V
-
-    iget-object v2, v0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->h:Landroid/widget/ImageView;
-
-    invoke-static {v2}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->me(Landroid/view/View;)V
-
-    iget-object v2, v0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->w0:Lcom/android/camera/fragment/clone/DoubleSlideSeekBar;
-
-    invoke-static {v2}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->me(Landroid/view/View;)V
-
-    iget-object v2, v0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->p:Landroid/widget/ImageView;
-
-    invoke-static {v2}, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->me(Landroid/view/View;)V
-
-    iget-object v2, v0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->m:Lcom/airbnb/lottie/LottieAnimationView;
-
-    const/4 v3, 0x1
-
-    invoke-virtual {v2, v3}, Landroid/view/View;->setEnabled(Z)V
-
-    iget-object v2, v0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->i:Landroid/widget/ImageView;
-
-    invoke-virtual {v2, v3}, Landroid/view/View;->setEnabled(Z)V
-
-    iget-object v2, v0, Lcom/android/camera/fragment/clone/FragmentCloneProcess;->h:Landroid/widget/ImageView;
-
-    invoke-virtual {v2, v3}, Landroid/view/View;->setEnabled(Z)V
-
-    :goto_1
-    const/high16 v2, -0x40800000    # -1.0f
-
-    invoke-virtual {v0, v2}, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->H4(F)V
+    .line 16
+    invoke-interface {p1}, Lio/reactivex/Emitter;->onComplete()V
 
     :cond_3
-    iget-object v0, v0, Lcom/android/camera/fragment/clone/FragmentTimeFreezeProcess;->v0:[Landroid/widget/ImageView;
+    :goto_1
+    return-void
+.end method
 
-    aget-object v0, v0, v1
+.method public subscribe(Lio/reactivex/SingleEmitter;)V
+    .locals 0
 
-    iget-object p0, p0, LW1/g;->d:Ljava/lang/Object;
+    .line 3
+    iget-object p0, p0, LW1/g;->a:Ljava/lang/Object;
 
-    check-cast p0, Landroid/graphics/Bitmap;
+    check-cast p0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
 
-    invoke-virtual {v0, p0}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->hj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;Lio/reactivex/SingleEmitter;)V
 
     return-void
+.end method
 
-    nop
+.method public test(Ljava/lang/Object;)Z
+    .locals 0
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    check-cast p1, Lr2/g;
+
+    iget-object p0, p0, LW1/g;->a:Ljava/lang/Object;
+
+    check-cast p0, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->Gf(Lr2/a;)Z
+
+    move-result p0
+
+    return p0
 .end method

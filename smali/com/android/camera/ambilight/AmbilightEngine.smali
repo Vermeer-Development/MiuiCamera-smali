@@ -31,7 +31,7 @@
     const/4 v4, 0x0
 
     :try_start_0
-    sget-boolean v5, LG7/c;->i:Z
+    sget-boolean v5, LI7/d;->i:Z
 
     if-eqz v5, :cond_0
 
@@ -100,7 +100,7 @@
     :try_end_0
     .catch Ljava/lang/UnsatisfiedLinkError; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-void
 
     :goto_2
     new-instance v2, Ljava/lang/StringBuilder;
@@ -123,19 +123,18 @@
 
     invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/F0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/F0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/L0;
+    new-instance v1, LC/Z;
 
-    const/16 v2, 0x11
+    const/16 v2, 0x17
 
-    invoke-direct {v1, v2}, LA/L0;-><init>(I)V
+    invoke-direct {v1, v2}, LC/Z;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :goto_3
     return-void
 .end method
 
@@ -147,10 +146,10 @@
     return-void
 .end method
 
-.method public static synthetic a(LV3/F0;)V
+.method public static synthetic a(LX3/F0;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera/ambilight/AmbilightEngine;->lambda$static$0(LV3/F0;)V
+    invoke-static {p0}, Lcom/android/camera/ambilight/AmbilightEngine;->lambda$static$0(LX3/F0;)V
 
     return-void
 .end method
@@ -160,7 +159,7 @@
 
     const/4 v0, 0x1
 
-    if-eq p0, v0, :cond_1
+    if-eq p0, v0, :cond_3
 
     const/4 v1, 0x2
 
@@ -168,39 +167,39 @@
 
     const/4 v0, 0x3
 
-    if-eq p0, v0, :cond_0
+    if-eq p0, v0, :cond_1
 
     const/4 v1, 0x5
 
     const/4 v2, 0x4
 
-    if-eq p0, v2, :cond_0
+    if-eq p0, v2, :cond_1
 
-    if-eq p0, v1, :cond_2
+    if-eq p0, v1, :cond_0
 
-    move v0, v2
-
-    goto :goto_0
+    return v2
 
     :cond_0
-    move v0, v1
-
-    goto :goto_0
+    return v0
 
     :cond_1
-    const/4 v0, 0x0
+    return v1
 
     :cond_2
-    :goto_0
     return v0
+
+    :cond_3
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
-.method private static synthetic lambda$static$0(LV3/F0;)V
+.method private static synthetic lambda$static$0(LX3/F0;)V
     .locals 1
 
     const-string v0, "ambilight"
 
-    invoke-interface {p0, v0}, LV3/F0;->vg(Ljava/lang/String;)V
+    invoke-interface {p0, v0}, LX3/F0;->vg(Ljava/lang/String;)V
 
     return-void
 .end method

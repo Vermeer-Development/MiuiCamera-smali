@@ -45,7 +45,7 @@
 
     move-result-object p2
 
-    sget v0, Lf3/c;->circle_image_crop_radius:I
+    sget v0, Lh3/c;->circle_image_crop_radius:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -213,9 +213,9 @@
 
     iget p1, p1, Landroid/graphics/BitmapFactory$Options;->outWidth:I
 
-    sget v2, Ls0/e;->k:I
+    sget v2, Lu0/d;->k:I
 
-    sget v3, Ls0/e;->j:I
+    sget v3, Lu0/d;->j:I
 
     div-int/2addr p1, v3
 
@@ -227,24 +227,27 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_0
 
     :try_start_2
     invoke-virtual {p0}, Ljava/io/InputStream;->close()V
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_2
+    return v0
 
     :catch_0
     move-exception p0
 
     goto :goto_1
 
+    :cond_0
+    return v0
+
     :catchall_0
     move-exception p1
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_1
 
     :try_start_3
     invoke-virtual {p0}, Ljava/io/InputStream;->close()V
@@ -259,7 +262,7 @@
     :try_start_4
     invoke-virtual {p1, p0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
-    :cond_0
+    :cond_1
     :goto_0
     throw p1
     :try_end_4
@@ -272,7 +275,7 @@
 
     invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, p1}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p1}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -284,8 +287,6 @@
 
     invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :cond_1
-    :goto_2
     return v0
 .end method
 
@@ -306,7 +307,7 @@
 
     if-nez v3, :cond_0
 
-    return-object v4
+    goto :goto_0
 
     :cond_0
     new-instance v5, Ljava/io/File;
@@ -347,6 +348,7 @@
 
     if-nez v5, :cond_1
 
+    :goto_0
     return-object v4
 
     :cond_1
@@ -380,20 +382,20 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    goto :goto_1
 
     :catchall_0
     move-exception p0
 
-    goto :goto_3
+    goto :goto_4
 
     :catch_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_2
-    :goto_0
+    :goto_1
     if-eqz v4, :cond_3
 
     :try_start_1
@@ -401,7 +403,7 @@
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_2
+    return-object v5
 
     :catch_1
     move-exception p0
@@ -410,7 +412,7 @@
 
     invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v2}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v2}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -418,9 +420,9 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_2
+    goto :goto_3
 
-    :goto_1
+    :goto_2
     :try_start_2
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -443,7 +445,7 @@
     :try_end_3
     .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_2
 
-    goto :goto_2
+    goto :goto_3
 
     :catch_2
     move-exception p0
@@ -452,7 +454,7 @@
 
     invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v2}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v2}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -461,10 +463,10 @@
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_3
-    :goto_2
+    :goto_3
     return-object v5
 
-    :goto_3
+    :goto_4
     if-eqz v4, :cond_4
 
     :try_start_4
@@ -472,7 +474,7 @@
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_3
 
-    goto :goto_4
+    goto :goto_5
 
     :catch_3
     move-exception v2
@@ -481,7 +483,7 @@
 
     invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v2, v3}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v2, v3}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -490,7 +492,7 @@
     invoke-static {v1, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_4
-    :goto_4
+    :goto_5
     throw p0
 .end method
 
@@ -554,7 +556,7 @@
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 8
+    .locals 14
 
     invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
@@ -644,7 +646,7 @@
 
     invoke-virtual {p0, v0}, Lcom/github/chrisbanes/photoview/PhotoView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
 
-    new-instance v0, Lf3/a;
+    new-instance v0, Lh3/a;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -685,61 +687,67 @@
 
     invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
-    move-result v0
+    move-result p1
 
-    int-to-float v4, v0
+    int-to-float v11, p1
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
-    move-result v0
+    move-result p1
 
-    int-to-float v5, v0
+    int-to-float v12, p1
 
-    iget-object v6, p0, Lcom/android/camera/imagecrop/CropView;->g:Landroid/graphics/Paint;
+    iget-object v13, p0, Lcom/android/camera/imagecrop/CropView;->g:Landroid/graphics/Paint;
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    const/4 v9, 0x0
 
-    iget-object v0, p0, Lcom/android/camera/imagecrop/CropView;->e:Landroid/graphics/Paint;
+    const/4 v10, 0x0
 
-    iget-object v1, p0, Lcom/android/camera/imagecrop/CropView;->h:Landroid/graphics/PorterDuffXfermode;
+    move-object v8, v1
 
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
+    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    iget-object p1, p0, Lcom/android/camera/imagecrop/CropView;->e:Landroid/graphics/Paint;
+
+    iget-object v0, p0, Lcom/android/camera/imagecrop/CropView;->h:Landroid/graphics/PorterDuffXfermode;
+
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
+
+    iget-object p1, p0, Lcom/android/camera/imagecrop/CropView;->d:Landroid/graphics/RectF;
+
+    invoke-virtual {p1}, Landroid/graphics/RectF;->centerX()F
+
+    move-result p1
 
     iget-object v0, p0, Lcom/android/camera/imagecrop/CropView;->d:Landroid/graphics/RectF;
 
-    invoke-virtual {v0}, Landroid/graphics/RectF;->centerX()F
+    invoke-virtual {v0}, Landroid/graphics/RectF;->centerY()F
 
     move-result v0
-
-    iget-object v1, p0, Lcom/android/camera/imagecrop/CropView;->d:Landroid/graphics/RectF;
-
-    invoke-virtual {v1}, Landroid/graphics/RectF;->centerY()F
-
-    move-result v1
 
     iget v2, p0, Lcom/android/camera/imagecrop/CropView;->c:F
 
     iget-object v3, p0, Lcom/android/camera/imagecrop/CropView;->e:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, v0, v1, v2, v3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v1, p1, v0, v2, v3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    iget-object p1, p0, Lcom/android/camera/imagecrop/CropView;->d:Landroid/graphics/RectF;
+
+    invoke-virtual {p1}, Landroid/graphics/RectF;->centerX()F
+
+    move-result p1
 
     iget-object v0, p0, Lcom/android/camera/imagecrop/CropView;->d:Landroid/graphics/RectF;
 
-    invoke-virtual {v0}, Landroid/graphics/RectF;->centerX()F
+    invoke-virtual {v0}, Landroid/graphics/RectF;->centerY()F
 
     move-result v0
-
-    iget-object v1, p0, Lcom/android/camera/imagecrop/CropView;->d:Landroid/graphics/RectF;
-
-    invoke-virtual {v1}, Landroid/graphics/RectF;->centerY()F
-
-    move-result v1
 
     iget v2, p0, Lcom/android/camera/imagecrop/CropView;->c:F
 
     iget-object p0, p0, Lcom/android/camera/imagecrop/CropView;->f:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, v0, v1, v2, p0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v1, p1, v0, v2, p0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     :cond_1
     return-void

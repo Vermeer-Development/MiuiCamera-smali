@@ -16,7 +16,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lcom/android/camera/fragment/beauty/BaseImageTextAdapter<",
-        "LH/m;",
+        "LJ/m;",
         ">.BaseImageTextViewHolder;"
     }
 .end annotation
@@ -42,15 +42,15 @@
 .method public final setData(Ljava/lang/Object;I)V
     .locals 2
 
-    check-cast p1, LH/m;
+    check-cast p1, LJ/m;
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
 
-    iget v1, p1, LH/m;->h:I
+    iget v1, p1, LJ/m;->h:I
 
     invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    iget v0, p1, LH/m;->b:I
+    iget v0, p1, LJ/m;->b:I
 
     const/16 v1, 0xb
 
@@ -63,14 +63,14 @@
     :cond_0
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
 
-    const v1, 0x7f080dc2
+    const v1, 0x7f080dc6
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
     :cond_1
     iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    iget-object p1, p1, LH/m;->g:Ljava/lang/Integer;
+    iget-object p1, p1, LJ/m;->g:Ljava/lang/Integer;
 
     invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
 

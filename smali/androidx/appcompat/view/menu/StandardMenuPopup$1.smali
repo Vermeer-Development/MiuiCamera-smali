@@ -76,7 +76,7 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/ListPopupWindow;->show()V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -85,6 +85,5 @@
     invoke-virtual {p0}, Landroidx/appcompat/view/menu/StandardMenuPopup;->dismiss()V
 
     :cond_2
-    :goto_1
     return-void
 .end method

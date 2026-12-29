@@ -177,13 +177,15 @@
 
     shr-int v0, v1, v0
 
-    or-int/2addr v2, v0
+    or-int/2addr v0, v2
 
-    iget v0, p0, Lcom/google/zxing/common/BitSource;->bitOffset:I
+    iget v1, p0, Lcom/google/zxing/common/BitSource;->bitOffset:I
 
-    add-int/2addr v0, p1
+    add-int/2addr v1, p1
 
-    iput v0, p0, Lcom/google/zxing/common/BitSource;->bitOffset:I
+    iput v1, p0, Lcom/google/zxing/common/BitSource;->bitOffset:I
+
+    return v0
 
     :cond_3
     return v2

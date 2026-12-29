@@ -36,7 +36,7 @@
         "",
         "Lokhttp3/Protocol;",
         "protocols",
-        "Lkf/A;",
+        "Lnf/x;",
         "configureTlsExtensions",
         "(Ljavax/net/ssl/SSLSocket;Ljava/lang/String;Ljava/util/List;)V",
         "Companion",
@@ -111,7 +111,7 @@
         }
     .end annotation
 
-    const-string/jumbo p2, "sslSocket"
+    const-string p2, "sslSocket"
 
     invoke-static {p1, p2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -155,7 +155,7 @@
 
     invoke-interface {p1, p0}, Lorg/bouncycastle/jsse/BCSSLSocket;->setParameters(Lorg/bouncycastle/jsse/BCSSLParameters;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/NullPointerException;
@@ -167,14 +167,13 @@
     throw p0
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
 .method public getSelectedProtocol(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
     .locals 0
 
-    const-string/jumbo p0, "sslSocket"
+    const-string p0, "sslSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -193,7 +192,7 @@
     :cond_0
     const-string p1, ""
 
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     move-result p1
 
@@ -221,7 +220,7 @@
 .method public matchesSocket(Ljavax/net/ssl/SSLSocket;)Z
     .locals 0
 
-    const-string/jumbo p0, "sslSocket"
+    const-string p0, "sslSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -35,15 +35,15 @@
 
     move-result-object p1
 
-    sget v0, LCh/a$e;->miuix_default_color_on_surface_light:I
+    sget v0, LGh/a$e;->miuix_default_color_on_surface_light:I
 
-    sget v1, LWh/k;->a:I
+    sget v1, Lai/k;->a:I
 
     invoke-static {p1, v0}, Landroidx/core/content/ContextCompat;->getColor(Landroid/content/Context;I)I
 
     move-result p1
 
-    invoke-static {p1}, LWh/k;->l(I)Z
+    invoke-static {p1}, Lai/k;->l(I)Z
 
     move-result p1
 
@@ -69,7 +69,7 @@
 
     if-eqz v1, :cond_1
 
-    invoke-static {v1}, LWh/k;->d(Landroid/graphics/drawable/Drawable;)Ljava/lang/Integer;
+    invoke-static {v1}, Lai/k;->d(Landroid/graphics/drawable/Drawable;)Ljava/lang/Integer;
 
     move-result-object v1
 
@@ -79,7 +79,7 @@
 
     move-result v0
 
-    invoke-static {v0}, LWh/k;->l(I)Z
+    invoke-static {v0}, Lai/k;->l(I)Z
 
     move-result v0
 
@@ -87,7 +87,7 @@
 
     if-nez p0, :cond_0
 
-    move v2, v3
+    return v3
 
     :cond_0
     return v2
@@ -99,46 +99,60 @@
 
     move-result-object p0
 
-    sget v0, LCh/a$c;->isLightTheme:I
+    sget v0, LGh/a$c;->isLightTheme:I
 
-    invoke-static {p0, v0, v3}, Lni/d;->d(Landroid/content/Context;IZ)Z
+    invoke-static {p0, v0, v3}, Lri/d;->d(Landroid/content/Context;IZ)Z
 
     move-result p0
 
     if-eqz p0, :cond_2
 
-    move v2, v3
+    return v3
 
     :cond_2
     return v2
 .end method
 
-.method public final b(Z)LWh/f$b;
-    .locals 1
+.method public final b(Z)Lai/f$b;
+    .locals 2
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContainer$c;->b:Lmiuix/appcompat/internal/app/widget/ActionBarContainer;
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContainer;->q:LWh/g;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContainer;->q:Lai/g;
 
     const/4 v0, 0x0
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_3
 
-    invoke-virtual {p0, p1}, LWh/g;->b(Z)LWh/f;
+    iget-object v1, p0, Lai/g;->a:Lai/f;
 
-    move-result-object p0
+    iget-object p0, p0, Lai/g;->b:Lai/f;
 
     if-nez p0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, LWh/f;->c:LWh/f$b;
+    if-eqz p1, :cond_1
+
+    goto :goto_0
 
     :cond_1
+    move-object v1, p0
+
     :goto_0
+    if-nez v1, :cond_2
+
+    return-object v0
+
+    :cond_2
+    iget-object p0, v1, Lai/f;->c:Lai/f$b;
+
+    return-object p0
+
+    :cond_3
     return-object v0
 .end method
 
@@ -257,9 +271,9 @@
 
     move-result-object p0
 
-    sget v0, Ldj/a;->colorSurface:I
+    sget v0, Lhj/a;->colorSurface:I
 
-    invoke-static {p0, v0}, Lni/d;->b(Landroid/content/Context;I)Ljava/lang/Integer;
+    invoke-static {p0, v0}, Lri/d;->b(Landroid/content/Context;I)Ljava/lang/Integer;
 
     move-result-object p0
 
@@ -267,7 +281,9 @@
 
     invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_0
     return v1

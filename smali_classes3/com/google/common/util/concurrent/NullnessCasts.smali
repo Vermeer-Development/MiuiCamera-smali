@@ -22,10 +22,6 @@
 
 .method public static uncheckedCastNullableTToT(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .param p0    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation runtime Lcom/google/common/util/concurrent/ParametricNullness;
     .end annotation
 

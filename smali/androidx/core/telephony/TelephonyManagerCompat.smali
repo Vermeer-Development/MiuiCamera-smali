@@ -55,7 +55,7 @@
 .end method
 
 .method public static getSubscriptionId(Landroid/telephony/TelephonyManager;)I
-    .locals 3
+    .locals 4
     .param p0    # Landroid/telephony/TelephonyManager;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -90,7 +90,9 @@
 
     const-string v2, "getSubId"
 
-    invoke-virtual {v0, v2, v1}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v3, v1, [Ljava/lang/Class;
+
+    invoke-virtual {v0, v2, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v0
 
@@ -102,6 +104,8 @@
 
     :cond_1
     sget-object v0, Landroidx/core/telephony/TelephonyManagerCompat;->sGetSubIdMethod:Ljava/lang/reflect/Method;
+
+    new-array v1, v1, [Ljava/lang/Object;
 
     invoke-virtual {v0, p0, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 

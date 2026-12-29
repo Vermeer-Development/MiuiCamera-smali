@@ -17,7 +17,7 @@
         "Landroidx/lifecycle/LifecycleOwner;",
         "<init>",
         "()V",
-        "Lkf/A;",
+        "Lnf/x;",
         "onCreate",
         "Landroid/content/Intent;",
         "intent",

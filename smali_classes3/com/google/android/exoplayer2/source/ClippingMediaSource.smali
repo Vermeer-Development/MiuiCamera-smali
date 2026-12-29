@@ -172,31 +172,29 @@
 .end method
 
 .method private refreshClippedTimeline(Lcom/google/android/exoplayer2/Timeline;)V
-    .locals 15
+    .locals 14
 
-    move-object v1, p0
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->window:Lcom/google/android/exoplayer2/Timeline$Window;
 
-    iget-object v0, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->window:Lcom/google/android/exoplayer2/Timeline$Window;
+    const/4 v1, 0x0
 
-    const/4 v2, 0x0
+    move-object v3, p1
 
-    move-object/from16 v4, p1
+    invoke-virtual {p1, v1, v0}, Lcom/google/android/exoplayer2/Timeline;->getWindow(ILcom/google/android/exoplayer2/Timeline$Window;)Lcom/google/android/exoplayer2/Timeline$Window;
 
-    invoke-virtual {v4, v2, v0}, Lcom/google/android/exoplayer2/Timeline;->getWindow(ILcom/google/android/exoplayer2/Timeline$Window;)Lcom/google/android/exoplayer2/Timeline$Window;
-
-    iget-object v0, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->window:Lcom/google/android/exoplayer2/Timeline$Window;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->window:Lcom/google/android/exoplayer2/Timeline$Window;
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/Timeline$Window;->getPositionInFirstPeriodUs()J
 
-    move-result-wide v5
+    move-result-wide v4
 
-    iget-object v0, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->clippingTimeline:Lcom/google/android/exoplayer2/source/ClippingMediaSource$ClippingTimeline;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->clippingTimeline:Lcom/google/android/exoplayer2/source/ClippingMediaSource$ClippingTimeline;
 
-    const-wide/high16 v7, -0x8000000000000000L
+    const-wide/high16 v6, -0x8000000000000000L
 
     if-eqz v0, :cond_2
 
-    iget-object v0, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaPeriods:Ljava/util/ArrayList;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaPeriods:Ljava/util/ArrayList;
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
 
@@ -204,153 +202,149 @@
 
     if-nez v0, :cond_2
 
-    iget-boolean v0, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->allowDynamicClippingUpdates:Z
+    iget-boolean v0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->allowDynamicClippingUpdates:Z
 
     if-eqz v0, :cond_0
 
     goto :goto_1
 
     :cond_0
-    iget-wide v9, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodStartUs:J
+    iget-wide v8, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodStartUs:J
 
-    sub-long/2addr v9, v5
+    sub-long/2addr v8, v4
 
-    iget-wide v11, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->endUs:J
+    iget-wide v10, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->endUs:J
 
-    cmp-long v0, v11, v7
+    cmp-long v0, v10, v6
 
     if-nez v0, :cond_1
 
     goto :goto_0
 
     :cond_1
-    iget-wide v7, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodEndUs:J
+    iget-wide v6, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodEndUs:J
 
-    sub-long/2addr v7, v5
+    sub-long/2addr v6, v4
 
     :goto_0
-    move-wide v5, v9
+    move-wide v4, v8
 
     goto :goto_4
 
     :cond_2
     :goto_1
-    iget-wide v9, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->startUs:J
+    iget-wide v8, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->startUs:J
 
-    iget-wide v11, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->endUs:J
+    iget-wide v10, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->endUs:J
 
-    iget-boolean v0, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->relativeToDefaultPosition:Z
+    iget-boolean v0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->relativeToDefaultPosition:Z
 
     if-eqz v0, :cond_3
 
-    iget-object v0, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->window:Lcom/google/android/exoplayer2/Timeline$Window;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->window:Lcom/google/android/exoplayer2/Timeline$Window;
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/Timeline$Window;->getDefaultPositionUs()J
 
-    move-result-wide v13
+    move-result-wide v12
 
-    add-long/2addr v9, v13
+    add-long/2addr v8, v12
 
-    add-long/2addr v11, v13
+    add-long/2addr v10, v12
 
     :cond_3
-    add-long v13, v5, v9
+    add-long v12, v4, v8
 
-    iput-wide v13, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodStartUs:J
+    iput-wide v12, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodStartUs:J
 
-    iget-wide v13, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->endUs:J
+    iget-wide v12, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->endUs:J
 
-    cmp-long v0, v13, v7
+    cmp-long v0, v12, v6
 
     if-nez v0, :cond_4
 
     goto :goto_2
 
     :cond_4
-    add-long v7, v5, v11
+    add-long v6, v4, v10
 
     :goto_2
-    iput-wide v7, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodEndUs:J
+    iput-wide v6, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodEndUs:J
 
-    iget-object v0, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaPeriods:Ljava/util/ArrayList;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaPeriods:Ljava/util/ArrayList;
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v0
 
-    move v3, v2
+    move v2, v1
 
     :goto_3
-    if-ge v3, v0, :cond_5
+    if-ge v2, v0, :cond_5
 
-    iget-object v5, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaPeriods:Ljava/util/ArrayList;
+    iget-object v4, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaPeriods:Ljava/util/ArrayList;
 
-    invoke-virtual {v5, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v4, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v4
 
-    check-cast v5, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;
+    check-cast v4, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;
 
-    iget-wide v6, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodStartUs:J
+    iget-wide v5, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodStartUs:J
 
-    iget-wide v13, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodEndUs:J
+    iget-wide v12, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodEndUs:J
 
-    invoke-virtual {v5, v6, v7, v13, v14}, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;->updateClipping(JJ)V
+    invoke-virtual {v4, v5, v6, v12, v13}, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;->updateClipping(JJ)V
 
-    add-int/lit8 v3, v3, 0x1
+    add-int/lit8 v2, v2, 0x1
 
     goto :goto_3
 
     :cond_5
-    move-wide v5, v9
+    move-wide v6, v10
 
-    move-wide v7, v11
+    goto :goto_0
 
     :goto_4
     :try_start_0
-    new-instance v0, Lcom/google/android/exoplayer2/source/ClippingMediaSource$ClippingTimeline;
+    new-instance v2, Lcom/google/android/exoplayer2/source/ClippingMediaSource$ClippingTimeline;
 
-    move-object v3, v0
+    invoke-direct/range {v2 .. v7}, Lcom/google/android/exoplayer2/source/ClippingMediaSource$ClippingTimeline;-><init>(Lcom/google/android/exoplayer2/Timeline;JJ)V
 
-    move-object/from16 v4, p1
-
-    invoke-direct/range {v3 .. v8}, Lcom/google/android/exoplayer2/source/ClippingMediaSource$ClippingTimeline;-><init>(Lcom/google/android/exoplayer2/Timeline;JJ)V
-
-    iput-object v0, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->clippingTimeline:Lcom/google/android/exoplayer2/source/ClippingMediaSource$ClippingTimeline;
+    iput-object v2, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->clippingTimeline:Lcom/google/android/exoplayer2/source/ClippingMediaSource$ClippingTimeline;
     :try_end_0
     .catch Lcom/google/android/exoplayer2/source/ClippingMediaSource$IllegalClippingException; {:try_start_0 .. :try_end_0} :catch_0
 
-    invoke-virtual {p0, v0}, Lcom/google/android/exoplayer2/source/BaseMediaSource;->refreshSourceInfo(Lcom/google/android/exoplayer2/Timeline;)V
+    invoke-virtual {p0, v2}, Lcom/google/android/exoplayer2/source/BaseMediaSource;->refreshSourceInfo(Lcom/google/android/exoplayer2/Timeline;)V
 
     return-void
 
     :catch_0
     move-exception v0
 
-    iput-object v0, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->clippingError:Lcom/google/android/exoplayer2/source/ClippingMediaSource$IllegalClippingException;
+    iput-object v0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->clippingError:Lcom/google/android/exoplayer2/source/ClippingMediaSource$IllegalClippingException;
 
     :goto_5
-    iget-object v0, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaPeriods:Ljava/util/ArrayList;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaPeriods:Ljava/util/ArrayList;
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v0
 
-    if-ge v2, v0, :cond_6
+    if-ge v1, v0, :cond_6
 
-    iget-object v0, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaPeriods:Ljava/util/ArrayList;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaPeriods:Ljava/util/ArrayList;
 
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;
 
-    iget-object v3, v1, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->clippingError:Lcom/google/android/exoplayer2/source/ClippingMediaSource$IllegalClippingException;
+    iget-object v2, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->clippingError:Lcom/google/android/exoplayer2/source/ClippingMediaSource$IllegalClippingException;
 
-    invoke-virtual {v0, v3}, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;->setClippingError(Lcom/google/android/exoplayer2/source/ClippingMediaSource$IllegalClippingException;)V
+    invoke-virtual {v0, v2}, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;->setClippingError(Lcom/google/android/exoplayer2/source/ClippingMediaSource$IllegalClippingException;)V
 
-    add-int/lit8 v2, v2, 0x1
+    add-int/lit8 v1, v1, 0x1
 
     goto :goto_5
 
@@ -361,13 +355,13 @@
 
 # virtual methods
 .method public createPeriod(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/upstream/Allocator;J)Lcom/google/android/exoplayer2/source/MediaPeriod;
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;
+    new-instance v0, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaSource:Lcom/google/android/exoplayer2/source/MediaSource;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaSource:Lcom/google/android/exoplayer2/source/MediaSource;
 
-    invoke-interface {v0, p1, p2, p3, p4}, Lcom/google/android/exoplayer2/source/MediaSource;->createPeriod(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/upstream/Allocator;J)Lcom/google/android/exoplayer2/source/MediaPeriod;
+    invoke-interface {v1, p1, p2, p3, p4}, Lcom/google/android/exoplayer2/source/MediaSource;->createPeriod(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/upstream/Allocator;J)Lcom/google/android/exoplayer2/source/MediaPeriod;
 
     move-result-object v1
 
@@ -377,15 +371,13 @@
 
     iget-wide v5, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->periodEndUs:J
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;-><init>(Lcom/google/android/exoplayer2/source/MediaPeriod;ZJJ)V
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/ClippingMediaSource;->mediaPeriods:Ljava/util/ArrayList;
 
-    invoke-virtual {p0, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    return-object v7
+    return-object v0
 .end method
 
 .method public getMediaItem()Lcom/google/android/exoplayer2/MediaItem;

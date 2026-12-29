@@ -82,7 +82,7 @@
 
     const-string v0, " is not NULL-terminated"
 
-    invoke-static {p1, p2, v0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, v0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

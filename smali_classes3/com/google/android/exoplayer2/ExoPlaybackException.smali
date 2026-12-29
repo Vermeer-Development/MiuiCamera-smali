@@ -72,11 +72,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LA/c0;
+    new-instance v0, LC/T1;
 
-    const/16 v1, 0x10
+    const/16 v1, 0xe
 
-    invoke-direct {v0, v1}, LA/c0;-><init>(I)V
+    invoke-direct {v0, v1}, LC/T1;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/ExoPlaybackException;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -113,7 +113,7 @@
 .end method
 
 .method private constructor <init>(ILjava/lang/Throwable;Ljava/lang/String;ILjava/lang/String;ILcom/google/android/exoplayer2/Format;IZ)V
-    .locals 14
+    .locals 13
     .param p2    # Ljava/lang/Throwable;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -146,35 +146,35 @@
     .line 2
     invoke-static/range {v0 .. v5}, Lcom/google/android/exoplayer2/ExoPlaybackException;->deriveMessage(ILjava/lang/String;Ljava/lang/String;ILcom/google/android/exoplayer2/Format;I)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v1
 
-    const/4 v10, 0x0
+    const/4 v9, 0x0
 
     .line 3
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    move-result-wide v11
+    move-result-wide v10
 
-    move-object v1, p0
+    move-object v0, p0
 
-    move-object/from16 v3, p2
+    move v4, p1
 
-    move/from16 v4, p4
+    move-object v2, p2
 
-    move v5, p1
+    move/from16 v3, p4
 
-    move-object/from16 v6, p5
+    move-object/from16 v5, p5
 
-    move/from16 v7, p6
+    move/from16 v6, p6
 
-    move-object/from16 v8, p7
+    move-object/from16 v7, p7
 
-    move/from16 v9, p8
+    move/from16 v8, p8
 
-    move/from16 v13, p9
+    move/from16 v12, p9
 
     .line 4
-    invoke-direct/range {v1 .. v13}, Lcom/google/android/exoplayer2/ExoPlaybackException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;IILjava/lang/String;ILcom/google/android/exoplayer2/Format;ILcom/google/android/exoplayer2/source/MediaPeriodId;JZ)V
+    invoke-direct/range {v0 .. v12}, Lcom/google/android/exoplayer2/ExoPlaybackException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;IILjava/lang/String;ILcom/google/android/exoplayer2/Format;ILcom/google/android/exoplayer2/source/MediaPeriodId;JZ)V
 
     return-void
 .end method
@@ -298,7 +298,7 @@
 .end method
 
 .method private constructor <init>(Ljava/lang/String;Ljava/lang/Throwable;IILjava/lang/String;ILcom/google/android/exoplayer2/Format;ILcom/google/android/exoplayer2/source/MediaPeriodId;JZ)V
-    .locals 9
+    .locals 7
     .param p2    # Ljava/lang/Throwable;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -316,12 +316,6 @@
         .end annotation
     .end param
 
-    move-object v6, p0
-
-    move v7, p4
-
-    move/from16 v8, p12
-
     move-object v0, p0
 
     move-object v1, p1
@@ -332,75 +326,69 @@
 
     move-wide/from16 v4, p10
 
+    move/from16 v6, p12
+
     .line 15
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/PlaybackException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;IJ)V
 
-    const/4 v0, 0x0
+    const/4 p1, 0x0
 
-    const/4 v1, 0x1
+    const/4 p3, 0x1
 
-    if-eqz v8, :cond_1
+    if-eqz v6, :cond_1
 
-    if-ne v7, v1, :cond_0
+    if-ne p4, p3, :cond_0
 
     goto :goto_0
 
     :cond_0
-    move v2, v0
+    move v1, p1
 
     goto :goto_1
 
     :cond_1
     :goto_0
-    move v2, v1
+    move v1, p3
 
     .line 16
     :goto_1
-    invoke-static {v2}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
+    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
 
     if-nez p2, :cond_2
 
-    const/4 v2, 0x3
+    const/4 p2, 0x3
 
-    if-ne v7, v2, :cond_3
+    if-ne p4, p2, :cond_3
 
     :cond_2
-    move v0, v1
+    move p1, p3
 
     .line 17
     :cond_3
-    invoke-static {v0}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
+    invoke-static {p1}, Lcom/google/android/exoplayer2/util/Assertions;->checkArgument(Z)V
 
     .line 18
-    iput v7, v6, Lcom/google/android/exoplayer2/ExoPlaybackException;->type:I
-
-    move-object v0, p5
+    iput p4, p0, Lcom/google/android/exoplayer2/ExoPlaybackException;->type:I
 
     .line 19
-    iput-object v0, v6, Lcom/google/android/exoplayer2/ExoPlaybackException;->rendererName:Ljava/lang/String;
-
-    move v0, p6
+    iput-object p5, p0, Lcom/google/android/exoplayer2/ExoPlaybackException;->rendererName:Ljava/lang/String;
 
     .line 20
-    iput v0, v6, Lcom/google/android/exoplayer2/ExoPlaybackException;->rendererIndex:I
-
-    move-object/from16 v0, p7
+    iput p6, p0, Lcom/google/android/exoplayer2/ExoPlaybackException;->rendererIndex:I
 
     .line 21
-    iput-object v0, v6, Lcom/google/android/exoplayer2/ExoPlaybackException;->rendererFormat:Lcom/google/android/exoplayer2/Format;
-
-    move/from16 v0, p8
+    iput-object p7, p0, Lcom/google/android/exoplayer2/ExoPlaybackException;->rendererFormat:Lcom/google/android/exoplayer2/Format;
 
     .line 22
-    iput v0, v6, Lcom/google/android/exoplayer2/ExoPlaybackException;->rendererFormatSupport:I
+    iput p8, p0, Lcom/google/android/exoplayer2/ExoPlaybackException;->rendererFormatSupport:I
 
-    move-object/from16 v0, p9
+    move-object/from16 p1, p9
 
     .line 23
-    iput-object v0, v6, Lcom/google/android/exoplayer2/ExoPlaybackException;->mediaPeriodId:Lcom/google/android/exoplayer2/source/MediaPeriodId;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/ExoPlaybackException;->mediaPeriodId:Lcom/google/android/exoplayer2/source/MediaPeriodId;
 
     .line 24
-    iput-boolean v8, v6, Lcom/google/android/exoplayer2/ExoPlaybackException;->isRecoverable:Z
+    iput-boolean v6, p0, Lcom/google/android/exoplayer2/ExoPlaybackException;->isRecoverable:Z
 
     return-void
 .end method
@@ -416,9 +404,9 @@
 .end method
 
 .method public static createForRemote(Ljava/lang/String;)Lcom/google/android/exoplayer2/ExoPlaybackException;
-    .locals 11
+    .locals 10
 
-    new-instance v10, Lcom/google/android/exoplayer2/ExoPlaybackException;
+    new-instance v0, Lcom/google/android/exoplayer2/ExoPlaybackException;
 
     const/4 v8, 0x4
 
@@ -436,45 +424,34 @@
 
     const/4 v7, 0x0
 
-    move-object v0, v10
-
     move-object v3, p0
 
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/ExoPlaybackException;-><init>(ILjava/lang/Throwable;Ljava/lang/String;ILjava/lang/String;ILcom/google/android/exoplayer2/Format;IZ)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public static createForRenderer(Ljava/lang/Throwable;Ljava/lang/String;ILcom/google/android/exoplayer2/Format;IZI)Lcom/google/android/exoplayer2/ExoPlaybackException;
-    .locals 11
+    .locals 10
     .param p3    # Lcom/google/android/exoplayer2/Format;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
 
-    new-instance v10, Lcom/google/android/exoplayer2/ExoPlaybackException;
+    new-instance v0, Lcom/google/android/exoplayer2/ExoPlaybackException;
 
     if-nez p3, :cond_0
 
-    const/4 v0, 0x4
-
-    move v8, v0
-
-    goto :goto_0
+    const/4 p4, 0x4
 
     :cond_0
     move v8, p4
 
-    :goto_0
     const/4 v1, 0x1
 
     const/4 v3, 0x0
 
-    move-object v0, v10
-
     move-object v2, p0
-
-    move/from16 v4, p6
 
     move-object v5, p1
 
@@ -482,11 +459,13 @@
 
     move-object v7, p3
 
-    move/from16 v9, p5
+    move v9, p5
+
+    move/from16 v4, p6
 
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/ExoPlaybackException;-><init>(ILjava/lang/Throwable;Ljava/lang/String;ILjava/lang/String;ILcom/google/android/exoplayer2/Format;IZ)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public static createForSource(Ljava/io/IOException;I)Lcom/google/android/exoplayer2/ExoPlaybackException;
@@ -610,7 +589,7 @@
 
     const-string p2, ": "
 
-    invoke-static {p0, p2, p1}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2, p1}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -621,7 +600,7 @@
 
 # virtual methods
 .method public copyWithMediaPeriodId(Lcom/google/android/exoplayer2/source/MediaPeriodId;)Lcom/google/android/exoplayer2/ExoPlaybackException;
-    .locals 14
+    .locals 13
     .param p1    # Lcom/google/android/exoplayer2/source/MediaPeriodId;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -629,17 +608,15 @@
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
 
-    new-instance v13, Lcom/google/android/exoplayer2/ExoPlaybackException;
+    new-instance v0, Lcom/google/android/exoplayer2/ExoPlaybackException;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-static {v0}, Lcom/google/android/exoplayer2/util/Util;->castNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Util;->castNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v0
-
-    move-object v1, v0
+    move-result-object v1
 
     check-cast v1, Ljava/lang/String;
 
@@ -663,13 +640,11 @@
 
     iget-boolean v12, p0, Lcom/google/android/exoplayer2/ExoPlaybackException;->isRecoverable:Z
 
-    move-object v0, v13
-
     move-object v9, p1
 
     invoke-direct/range {v0 .. v12}, Lcom/google/android/exoplayer2/ExoPlaybackException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;IILjava/lang/String;ILcom/google/android/exoplayer2/Format;ILcom/google/android/exoplayer2/source/MediaPeriodId;JZ)V
 
-    return-object v13
+    return-object v0
 .end method
 
 .method public errorInfoEquals(Lcom/google/android/exoplayer2/PlaybackException;)Z
@@ -750,7 +725,9 @@
 
     if-ne p0, p1, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1

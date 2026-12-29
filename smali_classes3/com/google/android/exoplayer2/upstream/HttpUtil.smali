@@ -68,7 +68,7 @@
 
     const-string v3, "-"
 
-    invoke-static {p0, p1, v0, v3}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, p1, v0, v3}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -311,7 +311,9 @@
 
     invoke-static {p0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
-    move-result-wide v1
+    move-result-wide v0
+
+    return-wide v0
 
     :cond_1
     return-wide v1

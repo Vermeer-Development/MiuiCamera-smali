@@ -68,11 +68,11 @@
 
     sput-object v0, Lcom/xiaomi/camera/imagecodec/CaptureRequestVendorTags;->XIAOMI_JPEG_ORIENTATION:Lcom/xiaomi/camera/imagecodec/VendorTag;
 
-    new-instance v0, LO6/a;
+    new-instance v0, Lcom/xiaomi/camera/imagecodec/b;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, LO6/a;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/xiaomi/camera/imagecodec/b;-><init>(I)V
 
     const-class v1, Ljava/lang/String;
 
@@ -82,11 +82,11 @@
 
     sput-object v0, Lcom/xiaomi/camera/imagecodec/CaptureRequestVendorTags;->XIAOMI_IMAGE_NAME:Lcom/xiaomi/camera/imagecodec/VendorTag;
 
-    new-instance v0, LO6/c;
+    new-instance v0, Lcom/xiaomi/camera/imagecodec/c;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, LO6/c;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/xiaomi/camera/imagecodec/c;-><init>(I)V
 
     const-class v1, Ljava/lang/Byte;
 
@@ -228,15 +228,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
-    :goto_0
     sget-object v0, Lcom/xiaomi/camera/imagecodec/CaptureRequestVendorTags;->requestConstructor:Ljava/lang/reflect/Constructor;
 
     filled-new-array {p0, p1}, [Ljava/lang/Object;
@@ -256,7 +248,9 @@
 
     return-object p0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/StringBuilder;
 
     const-string v0, "Cannot find/call Key constructor: "
@@ -308,7 +302,7 @@
 
     if-nez v1, :cond_0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     :try_start_0
@@ -322,7 +316,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     new-instance p0, Ljava/lang/StringBuilder;
@@ -343,11 +337,10 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/engine/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 
     :cond_1
-    :goto_1
+    :goto_0
     const-string p0, "caution: failed to update capture request: <NULL>"
 
     invoke-static {v0, p0}, Lcom/xiaomi/engine/Log;->w(Ljava/lang/String;Ljava/lang/String;)I

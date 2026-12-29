@@ -12,10 +12,10 @@
         "Landroid/graphics/Bitmap;",
         "Lkotlin/Function1;",
         "Landroid/graphics/Canvas;",
-        "Lkf/A;",
+        "Lnf/x;",
         "block",
         "applyCanvas",
-        "(Landroid/graphics/Bitmap;Lzf/l;)Landroid/graphics/Bitmap;",
+        "(Landroid/graphics/Bitmap;LCf/l;)Landroid/graphics/Bitmap;",
         "",
         "x",
         "y",
@@ -57,16 +57,16 @@
 
 
 # direct methods
-.method public static final applyCanvas(Landroid/graphics/Bitmap;Lzf/l;)Landroid/graphics/Bitmap;
+.method public static final applyCanvas(Landroid/graphics/Bitmap;LCf/l;)Landroid/graphics/Bitmap;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Bitmap;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/graphics/Canvas;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/graphics/Bitmap;"
         }
@@ -76,7 +76,7 @@
 
     invoke-direct {v0, p0}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
 
-    invoke-interface {p1, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-object p0
 .end method
@@ -107,12 +107,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -156,12 +155,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

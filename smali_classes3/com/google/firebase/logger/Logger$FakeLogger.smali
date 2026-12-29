@@ -43,7 +43,7 @@
         "",
         "log",
         "(Lcom/google/firebase/logger/Logger$Level;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/Throwable;)I",
-        "Lkf/A;",
+        "Lnf/x;",
         "clearLogMessages",
         "()V",
         "message",
@@ -52,7 +52,7 @@
         "Lkotlin/Function1;",
         "predicate",
         "hasLogMessageThat",
-        "(Lzf/l;)Z",
+        "(LCf/l;)Z",
         "",
         "record",
         "Ljava/util/List;",
@@ -134,7 +134,7 @@
     :goto_0
     const/16 p0, 0x20
 
-    if-eqz p4, :cond_1
+    if-eqz p4, :cond_2
 
     new-instance p3, Ljava/lang/StringBuilder;
 
@@ -158,9 +158,15 @@
 
     move-result-object p3
 
-    if-nez p3, :cond_2
+    if-nez p3, :cond_1
+
+    goto :goto_1
 
     :cond_1
+    return-object p3
+
+    :cond_2
+    :goto_1
     new-instance p3, Ljava/lang/StringBuilder;
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
@@ -173,10 +179,9 @@
 
     invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object p3
+    move-result-object p0
 
-    :cond_2
-    return-object p3
+    return-object p0
 .end method
 
 
@@ -242,20 +247,22 @@
 
     check-cast v0, Ljava/lang/String;
 
-    invoke-static {v0, p1, v1}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {v0, p1, v1}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
     :goto_0
     return v1
 .end method
 
-.method public final hasLogMessageThat(Lzf/l;)Z
+.method public final hasLogMessageThat(LCf/l;)Z
     .locals 2
     .annotation build Landroidx/annotation/VisibleForTesting;
     .end annotation
@@ -263,7 +270,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/String;",
             "Ljava/lang/Boolean;",
@@ -295,7 +302,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -313,7 +320,7 @@
 
     move-result-object v0
 
-    invoke-interface {p1, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -325,10 +332,11 @@
 
     if-eqz v0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
-    :goto_0
     return v1
 .end method
 
@@ -353,7 +361,7 @@
 
     const-string p2, "Log: "
 
-    invoke-static {p2, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 

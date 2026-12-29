@@ -23,10 +23,10 @@
 
 .method public static drain(Ljava/util/concurrent/BlockingQueue;Ljava/util/Collection;IJLjava/util/concurrent/TimeUnit;)I
     .locals 3
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
@@ -94,7 +94,7 @@
 
     if-nez v0, :cond_1
 
-    goto :goto_1
+    return p5
 
     :cond_1
     invoke-interface {p1, v0}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
@@ -104,16 +104,15 @@
     goto :goto_0
 
     :cond_2
-    :goto_1
     return p5
 .end method
 
 .method public static drainUninterruptibly(Ljava/util/concurrent/BlockingQueue;Ljava/util/Collection;IJLjava/util/concurrent/TimeUnit;)I
     .locals 4
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
@@ -238,6 +237,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -320,6 +322,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -341,6 +346,9 @@
 .method public static newConcurrentLinkedQueue(Ljava/lang/Iterable;)Ljava/util/concurrent/ConcurrentLinkedQueue;
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -386,6 +394,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -409,6 +420,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -430,6 +444,9 @@
 .method public static newLinkedBlockingDeque(Ljava/lang/Iterable;)Ljava/util/concurrent/LinkedBlockingDeque;
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -475,6 +492,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -498,6 +518,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -519,6 +542,9 @@
 .method public static newLinkedBlockingQueue(Ljava/lang/Iterable;)Ljava/util/concurrent/LinkedBlockingQueue;
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -564,6 +590,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E::",
@@ -585,6 +614,9 @@
 .method public static newPriorityBlockingQueue(Ljava/lang/Iterable;)Ljava/util/concurrent/PriorityBlockingQueue;
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -688,6 +720,9 @@
 .method public static newSynchronousQueue()Ljava/util/concurrent/SynchronousQueue;
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;

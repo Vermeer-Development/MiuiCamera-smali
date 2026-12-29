@@ -157,7 +157,7 @@
 
     move-result-object v0
 
-    sget-boolean v1, Ls0/e;->n:Z
+    sget-boolean v1, Lu0/d;->n:Z
 
     const v2, 0x7f0b0958
 
@@ -185,13 +185,13 @@
 
     if-eqz v1, :cond_0
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v1
 
@@ -227,7 +227,7 @@
     :goto_0
     invoke-virtual {p1, v2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    sget-boolean p1, Ls0/e;->n:Z
+    sget-boolean p1, Lu0/d;->n:Z
 
     if-nez p1, :cond_1
 

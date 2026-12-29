@@ -53,7 +53,7 @@
 
     iput-object p1, p0, Lcom/google/zxing/common/reedsolomon/GenericGFPoly;->coefficients:[I
 
-    goto :goto_1
+    return-void
 
     :cond_1
     sub-int/2addr p1, v0
@@ -66,12 +66,11 @@
 
     invoke-static {p2, v0, p1, v1, p0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     iput-object p2, p0, Lcom/google/zxing/common/reedsolomon/GenericGFPoly;->coefficients:[I
 
-    :goto_1
     return-void
 
     :cond_3
@@ -438,7 +437,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0

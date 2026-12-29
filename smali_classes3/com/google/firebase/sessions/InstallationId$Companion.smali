@@ -26,7 +26,7 @@
         "firebaseInstallations",
         "Lcom/google/firebase/sessions/InstallationId;",
         "create",
-        "(Lcom/google/firebase/installations/FirebaseInstallationsApi;Lof/e;)Ljava/lang/Object;",
+        "(Lcom/google/firebase/installations/FirebaseInstallationsApi;Lrf/e;)Ljava/lang/Object;",
         "com.google.firebase-firebase-sessions"
     }
     k = 0x1
@@ -60,13 +60,13 @@
 
 
 # virtual methods
-.method public final create(Lcom/google/firebase/installations/FirebaseInstallationsApi;Lof/e;)Ljava/lang/Object;
+.method public final create(Lcom/google/firebase/installations/FirebaseInstallationsApi;Lrf/e;)Ljava/lang/Object;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/installations/FirebaseInstallationsApi;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Lcom/google/firebase/sessions/InstallationId;",
             ">;)",
@@ -99,12 +99,12 @@
     :cond_0
     new-instance v0, Lcom/google/firebase/sessions/InstallationId$Companion$create$1;
 
-    invoke-direct {v0, p0, p2}, Lcom/google/firebase/sessions/InstallationId$Companion$create$1;-><init>(Lcom/google/firebase/sessions/InstallationId$Companion;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Lcom/google/firebase/sessions/InstallationId$Companion$create$1;-><init>(Lcom/google/firebase/sessions/InstallationId$Companion;Lrf/e;)V
 
     :goto_0
     iget-object p0, v0, Lcom/google/firebase/sessions/InstallationId$Companion$create$1;->result:Ljava/lang/Object;
 
-    sget-object p2, Lpf/a;->a:Lpf/a;
+    sget-object p2, Lsf/a;->a:Lsf/a;
 
     iget v1, v0, Lcom/google/firebase/sessions/InstallationId$Companion$create$1;->label:I
 
@@ -127,16 +127,16 @@
     check-cast p1, Ljava/lang/String;
 
     :try_start_0
-    invoke-static {p0}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p0}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_4
+    goto :goto_5
 
     :catch_0
     move-exception p0
 
-    goto :goto_5
+    goto :goto_6
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -153,7 +153,7 @@
     check-cast p1, Lcom/google/firebase/installations/FirebaseInstallationsApi;
 
     :try_start_1
-    invoke-static {p0}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p0}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -165,7 +165,7 @@
     goto :goto_2
 
     :cond_3
-    invoke-static {p0}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p0}, Lnf/j;->b(Ljava/lang/Object;)V
 
     const/4 p0, 0x0
 
@@ -182,13 +182,13 @@
 
     iput v4, v0, Lcom/google/firebase/sessions/InstallationId$Companion$create$1;->label:I
 
-    invoke-static {p0, v0}, LA/i4;->b(Lcom/google/android/gms/tasks/Task;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, v0}, LVg/I;->b(Lcom/google/android/gms/tasks/Task;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     if-ne p0, p2, :cond_4
 
-    return-object p2
+    goto :goto_4
 
     :cond_4
     :goto_1
@@ -231,35 +231,36 @@
 
     iput v3, v0, Lcom/google/firebase/sessions/InstallationId$Companion$create$1;->label:I
 
-    invoke-static {p0, v0}, LA/i4;->b(Lcom/google/android/gms/tasks/Task;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, v0}, LVg/I;->b(Lcom/google/android/gms/tasks/Task;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     if-ne p0, p2, :cond_5
 
+    :goto_4
     return-object p2
 
     :cond_5
-    :goto_4
+    :goto_5
     check-cast p0, Ljava/lang/String;
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_0
 
     if-nez p0, :cond_6
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_6
     move-object v5, p0
 
-    goto :goto_6
+    goto :goto_7
 
-    :goto_5
+    :goto_6
     const-string p2, "Error getting Firebase installation id ."
 
     invoke-static {v2, p2, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_6
+    :goto_7
     new-instance p0, Lcom/google/firebase/sessions/InstallationId;
 
     const/4 p2, 0x0

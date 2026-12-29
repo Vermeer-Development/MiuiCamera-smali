@@ -8,9 +8,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
@@ -298,6 +295,26 @@
     return-object v0
 .end method
 
+.method private readObject(Ljava/io/ObjectInputStream;)V
+    .locals 0
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/InvalidObjectException;
+        }
+    .end annotation
+
+    new-instance p0, Ljava/io/InvalidObjectException;
+
+    const-string p1, "Use SerializedForm"
+
+    invoke-direct {p0, p1}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
 
 # virtual methods
 .method public asDescendingMapOfRanges()Lcom/google/common/collect/ImmutableMap;
@@ -452,10 +469,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/collect/RangeMap;
 
@@ -489,9 +502,6 @@
         value = {
             "(TK;)TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     iget-object v0, p0, Lcom/google/common/collect/ImmutableRangeMap;->ranges:Lcom/google/common/collect/ImmutableList;
@@ -539,7 +549,9 @@
 
     invoke-interface {p0, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v2
@@ -554,9 +566,6 @@
             "Lcom/google/common/collect/Range<",
             "TK;>;TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     iget-object v0, p0, Lcom/google/common/collect/ImmutableRangeMap;->ranges:Lcom/google/common/collect/ImmutableList;
@@ -608,7 +617,9 @@
 
     invoke-static {v1, p0}, Lcom/google/common/collect/Maps;->immutableEntry(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map$Entry;
 
-    move-result-object v2
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v2
@@ -662,7 +673,7 @@
         value = {
             "(",
             "Lcom/google/common/collect/RangeMap<",
-            "TK;TV;>;)V"
+            "TK;+TV;>;)V"
         }
     .end annotation
 
@@ -824,7 +835,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_3
+    if-nez v0, :cond_1
 
     invoke-virtual {p0}, Lcom/google/common/collect/ImmutableRangeMap;->span()Lcom/google/common/collect/Range;
 
@@ -834,12 +845,15 @@
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
+
+    :cond_1
+    move-object v4, p0
 
     goto :goto_0
 
     .line 5
-    :cond_1
+    :cond_2
     iget-object v0, p0, Lcom/google/common/collect/ImmutableRangeMap;->ranges:Lcom/google/common/collect/ImmutableList;
 
     .line 6
@@ -875,7 +889,7 @@
 
     move-result v1
 
-    if-lt v0, v1, :cond_2
+    if-lt v0, v1, :cond_3
 
     .line 11
     invoke-static {}, Lcom/google/common/collect/ImmutableRangeMap;->of()Lcom/google/common/collect/ImmutableRangeMap;
@@ -884,7 +898,7 @@
 
     return-object p0
 
-    :cond_2
+    :cond_3
     sub-int v2, v1, v0
 
     .line 12
@@ -893,29 +907,26 @@
     invoke-direct {v5, p0, v2, v0, p1}, Lcom/google/common/collect/ImmutableRangeMap$1;-><init>(Lcom/google/common/collect/ImmutableRangeMap;IILcom/google/common/collect/Range;)V
 
     .line 13
-    new-instance v2, Lcom/google/common/collect/ImmutableRangeMap$2;
+    new-instance v3, Lcom/google/common/collect/ImmutableRangeMap$2;
 
-    iget-object v3, p0, Lcom/google/common/collect/ImmutableRangeMap;->values:Lcom/google/common/collect/ImmutableList;
+    iget-object v2, p0, Lcom/google/common/collect/ImmutableRangeMap;->values:Lcom/google/common/collect/ImmutableList;
 
-    invoke-virtual {v3, v0, v1}, Lcom/google/common/collect/ImmutableList;->subList(II)Lcom/google/common/collect/ImmutableList;
+    invoke-virtual {v2, v0, v1}, Lcom/google/common/collect/ImmutableList;->subList(II)Lcom/google/common/collect/ImmutableList;
 
     move-result-object v6
 
-    move-object v3, v2
+    move-object v8, p0
 
     move-object v4, p0
 
     move-object v7, p1
 
-    move-object v8, p0
-
     invoke-direct/range {v3 .. v8}, Lcom/google/common/collect/ImmutableRangeMap$2;-><init>(Lcom/google/common/collect/ImmutableRangeMap;Lcom/google/common/collect/ImmutableList;Lcom/google/common/collect/ImmutableList;Lcom/google/common/collect/Range;Lcom/google/common/collect/ImmutableRangeMap;)V
 
-    return-object v2
+    return-object v3
 
-    :cond_3
     :goto_0
-    return-object p0
+    return-object v4
 .end method
 
 .method public bridge synthetic subRangeMap(Lcom/google/common/collect/Range;)Lcom/google/common/collect/RangeMap;

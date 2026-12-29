@@ -28,7 +28,7 @@
         "()J",
         "Lokio/BufferedSink;",
         "sink",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeTo",
         "(Lokio/BufferedSink;)V",
         "okhttp"
@@ -87,7 +87,7 @@
 .method public writeTo(Lokio/BufferedSink;)V
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -104,7 +104,7 @@
 
     const/4 p1, 0x0
 
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     return-void
 
@@ -119,7 +119,7 @@
     :catchall_1
     move-exception v0
 
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
 .end method

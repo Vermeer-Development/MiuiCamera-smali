@@ -1,117 +1,119 @@
 .class public final Lcom/android/camera/fragment/K;
-.super Landroidx/core/view/ViewPropertyAnimatorListenerAdapter;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # annotations
-.annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/FragmentTimerCapture;->resetTimerState(ZJZ)V
-.end annotation
-
-.annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x1
-    name = null
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/android/camera/fragment/K$a;
+    }
 .end annotation
 
 
 # instance fields
-.field public final synthetic a:Z
+.field public a:LC8/a;
 
-.field public final synthetic b:Lcom/android/camera/fragment/FragmentTimerCapture;
+.field public b:Ljava/util/HashSet;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/fragment/FragmentTimerCapture;Z)V
-    .locals 0
+.method public static a(Landroid/view/ViewGroup;Landroid/view/ViewGroup;)Z
+    .locals 8
 
-    iput-object p1, p0, Lcom/android/camera/fragment/K;->b:Lcom/android/camera/fragment/FragmentTimerCapture;
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
-    iput-boolean p2, p0, Lcom/android/camera/fragment/K;->a:Z
+    move-result v0
 
-    invoke-direct {p0}, Landroidx/core/view/ViewPropertyAnimatorListenerAdapter;-><init>()V
+    invoke-virtual {p1}, Landroid/view/ViewGroup;->getChildCount()I
 
-    return-void
-.end method
+    move-result v1
 
+    const/4 v2, 0x0
 
-# virtual methods
-.method public final onAnimationEnd(Landroid/view/View;)V
-    .locals 3
+    if-eq v0, v1, :cond_0
 
-    invoke-super {p0, p1}, Landroidx/core/view/ViewPropertyAnimatorListenerAdapter;->onAnimationEnd(Landroid/view/View;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/K;->b:Lcom/android/camera/fragment/FragmentTimerCapture;
-
-    iget-object v1, v0, Lcom/android/camera/fragment/FragmentTimerCapture;->a:Lcom/android/camera/ui/StrokeAdaptiveTextView;
-
-    const-string v2, ""
-
-    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    invoke-virtual {p1, v1}, Landroid/view/View;->setAlpha(F)V
-
-    iget-boolean p0, p0, Lcom/android/camera/fragment/K;->a:Z
-
-    if-eqz p0, :cond_0
-
-    invoke-static {}, LV3/P0;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, LV1/A;
-
-    const/16 v1, 0x8
-
-    invoke-direct {p1, v1}, LV1/A;-><init>(I)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, La4/d;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, LA3/z;
-
-    const/16 v1, 0x13
-
-    invoke-direct {p1, v1}, LA3/z;-><init>(I)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LV3/B1;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, LA/i3;
-
-    const/16 v1, 0xf
-
-    invoke-direct {p1, v1}, LA/i3;-><init>(I)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    return v2
 
     :cond_0
-    iget-object p0, v0, Lcom/android/camera/fragment/FragmentTimerCapture;->b:Landroid/view/View;
+    const/4 v0, 0x1
 
-    const/16 p1, 0x8
+    move v3, v0
 
-    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
+    move v1, v2
 
-    iget-object p0, v0, Lcom/android/camera/fragment/FragmentTimerCapture;->c:Landroid/view/View;
+    :goto_0
+    invoke-virtual {p1}, Landroid/view/ViewGroup;->getChildCount()I
 
-    const/4 p1, 0x0
+    move-result v4
 
-    invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundColor(I)V
+    if-ge v1, v4, :cond_3
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object p0
+    move-result-object v4
 
-    iput-boolean p1, p0, Lf0/q0;->z:Z
+    invoke-virtual {p1, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    iput-boolean p1, v0, Lcom/android/camera/fragment/FragmentTimerCapture;->r:Z
+    move-result-object v5
 
-    return-void
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v6
+
+    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v7
+
+    if-ne v6, v7, :cond_1
+
+    invoke-virtual {v4}, Landroid/view/View;->getId()I
+
+    move-result v6
+
+    invoke-virtual {v5}, Landroid/view/View;->getId()I
+
+    move-result v7
+
+    if-ne v6, v7, :cond_1
+
+    invoke-virtual {v5}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v6
+
+    invoke-virtual {v4, v6}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    move v6, v0
+
+    goto :goto_1
+
+    :cond_1
+    move v6, v2
+
+    :goto_1
+    and-int/2addr v3, v6
+
+    if-eqz v3, :cond_2
+
+    instance-of v6, v5, Landroid/view/ViewGroup;
+
+    if-eqz v6, :cond_2
+
+    instance-of v6, v4, Landroid/view/ViewGroup;
+
+    if-eqz v6, :cond_2
+
+    check-cast v4, Landroid/view/ViewGroup;
+
+    check-cast v5, Landroid/view/ViewGroup;
+
+    invoke-static {v4, v5}, Lcom/android/camera/fragment/K;->a(Landroid/view/ViewGroup;Landroid/view/ViewGroup;)Z
+
+    :cond_2
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_3
+    return v3
 .end method

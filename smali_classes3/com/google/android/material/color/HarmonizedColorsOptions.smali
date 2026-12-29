@@ -153,7 +153,9 @@
 
     invoke-virtual {p0}, Lcom/google/android/material/color/HarmonizedColorAttributes;->getThemeOverlay()I
 
-    move-result p1
+    move-result p0
+
+    return p0
 
     :cond_0
     return p1

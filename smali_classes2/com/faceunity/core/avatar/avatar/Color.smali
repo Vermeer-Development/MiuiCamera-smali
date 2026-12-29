@@ -35,7 +35,7 @@
         "color",
         "",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "setColor",
         "(Ljava/lang/String;Lcom/faceunity/core/entity/FUColorRGBData;Z)V",
         "intensity",
@@ -426,8 +426,8 @@
             "(",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;)V"
         }
     .end annotation

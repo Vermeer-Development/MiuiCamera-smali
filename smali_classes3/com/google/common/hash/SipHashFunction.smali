@@ -38,9 +38,9 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/google/common/hash/SipHashFunction;
+    new-instance v0, Lcom/google/common/hash/SipHashFunction;
 
     const-wide v3, 0x706050403020100L
 
@@ -50,11 +50,9 @@
 
     const/4 v2, 0x4
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Lcom/google/common/hash/SipHashFunction;-><init>(IIJJ)V
 
-    sput-object v7, Lcom/google/common/hash/SipHashFunction;->SIP_HASH_24:Lcom/google/common/hash/HashFunction;
+    sput-object v0, Lcom/google/common/hash/SipHashFunction;->SIP_HASH_24:Lcom/google/common/hash/HashFunction;
 
     return-void
 .end method
@@ -114,10 +112,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 6
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/hash/SipHashFunction;
 
@@ -155,7 +149,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -194,9 +190,9 @@
 .end method
 
 .method public newHasher()Lcom/google/common/hash/Hasher;
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/google/common/hash/SipHashFunction$SipHasher;
+    new-instance v0, Lcom/google/common/hash/SipHashFunction$SipHasher;
 
     iget v1, p0, Lcom/google/common/hash/SipHashFunction;->c:I
 
@@ -206,55 +202,49 @@
 
     iget-wide v5, p0, Lcom/google/common/hash/SipHashFunction;->k1:J
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Lcom/google/common/hash/SipHashFunction$SipHasher;-><init>(IIJJ)V
 
-    return-object v7
+    return-object v0
 .end method
 
 .method public toString()Ljava/lang/String;
-    .locals 7
+    .locals 3
 
-    iget v0, p0, Lcom/google/common/hash/SipHashFunction;->c:I
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Hashing.sipHash"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v1, p0, Lcom/google/common/hash/SipHashFunction;->c:I
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ""
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     iget v1, p0, Lcom/google/common/hash/SipHashFunction;->d:I
 
-    iget-wide v2, p0, Lcom/google/common/hash/SipHashFunction;->k0:J
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    iget-wide v4, p0, Lcom/google/common/hash/SipHashFunction;->k1:J
+    const-string v1, "("
 
-    new-instance p0, Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const/16 v6, 0x51
+    iget-wide v1, p0, Lcom/google/common/hash/SipHashFunction;->k0:J
 
-    invoke-direct {p0, v6}, Ljava/lang/StringBuilder;-><init>(I)V
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string v6, "Hashing.sipHash"
+    const-string v1, ", "
 
-    invoke-virtual {p0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    iget-wide v1, p0, Lcom/google/common/hash/SipHashFunction;->k1:J
 
-    invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const-string p0, ")"
 
-    const-string v0, "("
-
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v0, ", "
-
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v0, ")"
-
-    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v1, v2, p0, v0}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

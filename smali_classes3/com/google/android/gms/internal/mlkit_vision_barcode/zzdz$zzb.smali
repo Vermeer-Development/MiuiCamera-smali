@@ -5,23 +5,14 @@
 
 # static fields
 .field static final zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzb;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field static final zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzb;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # instance fields
 .field final zzc:Z
 
 .field final zzd:Ljava/lang/Throwable;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods
@@ -62,10 +53,6 @@
 
 .method public constructor <init>(ZLjava/lang/Throwable;)V
     .locals 0
-    .param p2    # Ljava/lang/Throwable;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 

@@ -51,11 +51,6 @@
 
     goto :goto_1
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
-
     :cond_1
     invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
 
@@ -65,7 +60,9 @@
 
     return-object p0
 
-    :goto_2
+    :catch_0
+    move-exception p0
+
     const-string p1, "IOUtils"
 
     invoke-static {p1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
@@ -95,7 +92,7 @@
     :try_start_0
     invoke-interface {p1}, Ljava/io/Closeable;->close()V
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p1
@@ -110,13 +107,12 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     .line 4
     :goto_0
     invoke-static {p0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_1
     return-void
 .end method
 
@@ -138,50 +134,48 @@
 
     invoke-static {p1, p0}, Lcom/xiaomi/milab/videosdk/utils/IOUtils;->readInputStreamToString(Ljava/lang/String;Ljava/io/InputStream;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p1
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    :goto_0
     invoke-static {p0}, Lcom/xiaomi/milab/videosdk/utils/IOUtils;->close(Ljava/io/Closeable;)V
 
-    goto :goto_2
+    return-object p1
 
     :catchall_0
     move-exception p1
 
     move-object v0, p0
 
-    goto :goto_3
+    goto :goto_1
 
     :catch_0
     move-exception p1
 
-    goto :goto_1
+    goto :goto_0
 
     :catchall_1
     move-exception p1
 
-    goto :goto_3
+    goto :goto_1
 
     :catch_1
     move-exception p1
 
     move-object p0, v0
 
-    :goto_1
+    :goto_0
     :try_start_2
     invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    goto :goto_0
+    invoke-static {p0}, Lcom/xiaomi/milab/videosdk/utils/IOUtils;->close(Ljava/io/Closeable;)V
 
-    :goto_2
     return-object v0
 
-    :goto_3
+    :goto_1
     invoke-static {v0}, Lcom/xiaomi/milab/videosdk/utils/IOUtils;->close(Ljava/io/Closeable;)V
 
     throw p1
@@ -419,14 +413,13 @@
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_0
+    return-object v1
 
     :catch_0
     move-exception p0
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_0
     return-object v1
 
     :catchall_0
@@ -434,38 +427,38 @@
 
     move-object v0, p0
 
-    goto :goto_5
+    goto :goto_4
 
     :catch_1
     move-exception p1
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_2
     move-exception p1
 
-    goto :goto_3
+    goto :goto_2
 
     :catchall_1
     move-exception p1
 
-    goto :goto_5
+    goto :goto_4
 
     :catch_3
     move-exception p1
 
     move-object p0, v0
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_4
     move-exception p1
 
     move-object p0, v0
 
-    goto :goto_3
+    goto :goto_2
 
-    :goto_1
+    :goto_0
     :try_start_3
     invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
     :try_end_3
@@ -476,17 +469,17 @@
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_5
 
-    goto :goto_2
+    goto :goto_1
 
     :catch_5
     move-exception p0
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_2
+    :goto_1
     return-object v0
 
-    :goto_3
+    :goto_2
     :try_start_5
     invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
     :try_end_5
@@ -497,30 +490,30 @@
     :try_end_6
     .catch Ljava/io/IOException; {:try_start_6 .. :try_end_6} :catch_6
 
-    goto :goto_4
+    goto :goto_3
 
     :catch_6
     move-exception p0
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_4
+    :goto_3
     return-object v0
 
-    :goto_5
+    :goto_4
     :try_start_7
     invoke-virtual {v0}, Ljava/io/InputStream;->close()V
     :try_end_7
     .catch Ljava/io/IOException; {:try_start_7 .. :try_end_7} :catch_7
 
-    goto :goto_6
+    goto :goto_5
 
     :catch_7
     move-exception p0
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_6
+    :goto_5
     throw p1
 .end method
 
@@ -571,7 +564,7 @@
     :catchall_0
     move-exception p2
 
-    goto :goto_3
+    goto :goto_2
 
     :catch_0
     move-exception p2
@@ -593,7 +586,7 @@
     .line 8
     invoke-static {p0, v0}, Lcom/xiaomi/milab/videosdk/utils/IOUtils;->close(Ljava/lang/String;Ljava/io/Closeable;)V
 
-    goto :goto_2
+    return-object p2
 
     .line 9
     :goto_1
@@ -608,13 +601,12 @@
     .line 11
     invoke-static {p0, v0}, Lcom/xiaomi/milab/videosdk/utils/IOUtils;->close(Ljava/lang/String;Ljava/io/Closeable;)V
 
-    const/4 p2, 0x0
+    const/4 p0, 0x0
 
-    :goto_2
-    return-object p2
+    return-object p0
 
     .line 12
-    :goto_3
+    :goto_2
     invoke-static {p0, p1}, Lcom/xiaomi/milab/videosdk/utils/IOUtils;->close(Ljava/lang/String;Ljava/io/Closeable;)V
 
     .line 13

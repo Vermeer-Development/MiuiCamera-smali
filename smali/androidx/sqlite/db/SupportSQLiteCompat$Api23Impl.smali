@@ -36,7 +36,7 @@
         "cursor",
         "Landroid/os/Bundle;",
         "extras",
-        "Lkf/A;",
+        "Lnf/x;",
         "setExtras",
         "(Landroid/database/Cursor;Landroid/os/Bundle;)V",
         "sqlite_release"

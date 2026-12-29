@@ -251,7 +251,7 @@
 
     invoke-virtual {p1, p0}, Ljava/net/DatagramSocket;->send(Ljava/net/DatagramPacket;)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     iget-object p1, p0, Lnet/majorkernelpanic/streaming/rtcp/SenderReport;->mOutputStream:Ljava/io/OutputStream;
@@ -281,17 +281,16 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     :catch_0
     :goto_0
     :try_start_1
     monitor-exit p1
 
-    :goto_1
     return-void
 
-    :goto_2
+    :goto_1
     monitor-exit p1
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0

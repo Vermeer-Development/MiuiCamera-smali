@@ -116,7 +116,7 @@
 
     iget-object p0, p0, Lcom/google/zxing/client/result/VINParsedResult;->sequentialNumber:Ljava/lang/String;
 
-    invoke-static {v0, p0, v2}, LE5/a;->i(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {v2, p0, v0}, LAc/N;->c(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

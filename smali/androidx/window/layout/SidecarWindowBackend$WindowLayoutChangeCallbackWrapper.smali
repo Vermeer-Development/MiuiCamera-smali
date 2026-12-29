@@ -30,7 +30,7 @@
         "<init>",
         "(Landroid/app/Activity;Ljava/util/concurrent/Executor;Landroidx/core/util/Consumer;)V",
         "newLayoutInfo",
-        "Lkf/A;",
+        "Lnf/x;",
         "accept",
         "(Landroidx/window/layout/WindowLayoutInfo;)V",
         "Landroid/app/Activity;",
@@ -151,11 +151,11 @@
 
     iget-object v0, p0, Landroidx/window/layout/SidecarWindowBackend$WindowLayoutChangeCallbackWrapper;->executor:Ljava/util/concurrent/Executor;
 
-    new-instance v1, LA/z;
+    new-instance v1, LA2/v;
 
-    const/16 v2, 0x8
+    const/4 v2, 0x5
 
-    invoke-direct {v1, v2, p0, p1}, LA/z;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LA2/v;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 

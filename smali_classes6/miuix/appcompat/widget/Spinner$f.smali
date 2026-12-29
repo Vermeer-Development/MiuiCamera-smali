@@ -26,7 +26,7 @@
 
     move-result p0
 
-    invoke-static {p1, p2, p0}, Lni/e;->a(ILandroid/view/View;I)V
+    invoke-static {p1, p2, p0}, Lri/e;->a(ILandroid/view/View;I)V
 
     return-object p2
 .end method

@@ -105,7 +105,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return p0
 
     .line 44
     :catchall_0
@@ -115,7 +115,6 @@
 
     invoke-static {p1, v0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return p0
 .end method
 
@@ -251,7 +250,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -277,7 +276,6 @@
     invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -377,138 +375,142 @@
 
     return-void
 
-    .line 8
     :cond_1
+    move-object v5, p0
+
+    move-object v8, p1
+
+    .line 8
     invoke-static {}, Lcom/xiaomi/onetrack/c/j;->b()Z
 
-    move-result v1
+    move-result p0
 
-    if-nez v1, :cond_2
+    if-nez p0, :cond_2
 
     .line 9
-    const-string v1, "onetrack_cta_status"
+    const-string p0, "onetrack_cta_status"
 
-    invoke-virtual {v1, p1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    invoke-virtual {p0, v8}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
-    move-result v1
+    move-result p0
 
-    if-nez v1, :cond_3
+    if-nez p0, :cond_3
 
     .line 10
-    invoke-static {p1, p2}, Lcom/xiaomi/onetrack/c/j;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v8, p2}, Lcom/xiaomi/onetrack/c/j;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 
     .line 11
     :cond_2
-    invoke-static {p0}, Lcom/xiaomi/onetrack/c/j;->a(Lcom/xiaomi/onetrack/api/ao;)V
+    invoke-static {v5}, Lcom/xiaomi/onetrack/c/j;->a(Lcom/xiaomi/onetrack/api/ao;)V
 
     .line 12
     :cond_3
-    sget-boolean v1, Lcom/xiaomi/onetrack/util/r;->a:Z
+    sget-boolean p0, Lcom/xiaomi/onetrack/util/r;->a:Z
 
-    if-eqz v1, :cond_4
+    if-eqz p0, :cond_4
 
     .line 13
-    const-string v1, "track name:"
+    const-string p0, "track name:"
 
-    const-string v5, " data :"
+    const-string p1, " data :"
 
-    const-string v6, " tid"
+    const-string v1, " tid"
 
     .line 14
-    invoke-static {v1, p1, v5, p2, v6}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, v8, p1, p2, v1}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v1
+    move-result-object p0
 
     .line 15
     invoke-static {}, Landroid/os/Process;->myTid()I
 
-    move-result v5
+    move-result p1
 
-    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p0
 
-    invoke-static {v2, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 16
     :cond_4
-    iget-object v1, p0, Lcom/xiaomi/onetrack/api/au;->f:Lcom/xiaomi/onetrack/Configuration;
-
-    invoke-virtual {v1}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
-
-    move-result-object v1
-
-    if-eqz v0, :cond_5
-
-    .line 17
-    iget-object v0, p0, Lcom/xiaomi/onetrack/api/au;->f:Lcom/xiaomi/onetrack/Configuration;
-
-    invoke-virtual {v0}, Lcom/xiaomi/onetrack/Configuration;->getAdEventAppId()Ljava/lang/String;
-
-    move-result-object v1
-
-    .line 18
-    :cond_5
-    iget-object v0, p0, Lcom/xiaomi/onetrack/api/au;->g:Lcom/xiaomi/onetrack/api/bd;
-
-    invoke-virtual {v0, p1, p2, v1}, Lcom/xiaomi/onetrack/api/bd;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_8
-
-    .line 19
-    sget-boolean v0, Lcom/xiaomi/onetrack/util/r;->a:Z
-
-    if-eqz v0, :cond_6
-
-    .line 20
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v5, "track mIOneTrackService is null! SystemImpCacheManager cache data:"
-
-    invoke-direct {v0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v2, v0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 21
-    :cond_6
-    const-string v0, "ot_failed"
-
-    invoke-virtual {v0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_7
-
-    .line 22
-    invoke-static {}, Lcom/xiaomi/onetrack/c/s;->a()Lcom/xiaomi/onetrack/c/s;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v1, p1, p2}, Lcom/xiaomi/onetrack/c/s;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 23
-    :cond_7
-    iget-object p0, p0, Lcom/xiaomi/onetrack/api/au;->f:Lcom/xiaomi/onetrack/Configuration;
+    iget-object p0, v5, Lcom/xiaomi/onetrack/api/au;->f:Lcom/xiaomi/onetrack/Configuration;
 
     invoke-virtual {p0}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
 
     move-result-object p0
 
-    const-string p2, "r2"
+    if-eqz v0, :cond_5
 
-    invoke-static {p0, p1, v4, p2, v3}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    .line 17
+    iget-object p0, v5, Lcom/xiaomi/onetrack/api/au;->f:Lcom/xiaomi/onetrack/Configuration;
+
+    invoke-virtual {p0}, Lcom/xiaomi/onetrack/Configuration;->getAdEventAppId()Ljava/lang/String;
+
+    move-result-object p0
+
+    .line 18
+    :cond_5
+    iget-object p1, v5, Lcom/xiaomi/onetrack/api/au;->g:Lcom/xiaomi/onetrack/api/bd;
+
+    invoke-virtual {p1, v8, p2, p0}, Lcom/xiaomi/onetrack/api/bd;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_8
+
+    .line 19
+    sget-boolean p1, Lcom/xiaomi/onetrack/util/r;->a:Z
+
+    if-eqz p1, :cond_6
+
+    .line 20
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v0, "track mIOneTrackService is null! SystemImpCacheManager cache data:"
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v2, p1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 21
+    :cond_6
+    const-string p1, "ot_failed"
+
+    invoke-virtual {p1, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_7
+
+    .line 22
+    invoke-static {}, Lcom/xiaomi/onetrack/c/s;->a()Lcom/xiaomi/onetrack/c/s;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p0, v8, p2}, Lcom/xiaomi/onetrack/c/s;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 23
+    :cond_7
+    iget-object p0, v5, Lcom/xiaomi/onetrack/api/au;->f:Lcom/xiaomi/onetrack/Configuration;
+
+    invoke-virtual {p0}, Lcom/xiaomi/onetrack/Configuration;->getAppId()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "r2"
+
+    invoke-static {p0, v8, v4, p1, v3}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
     :cond_8
     return-void

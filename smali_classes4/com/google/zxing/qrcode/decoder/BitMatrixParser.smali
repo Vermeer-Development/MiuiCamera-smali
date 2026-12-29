@@ -77,12 +77,11 @@
 
     or-int/lit8 p0, p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_1
     shl-int/lit8 p0, p3, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -161,11 +160,11 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/zxing/qrcode/decoder/BitMatrixParser;->readFormatInformation()Lcom/google/zxing/qrcode/decoder/FormatInformation;
+    invoke-virtual {v0}, Lcom/google/zxing/qrcode/decoder/BitMatrixParser;->readFormatInformation()Lcom/google/zxing/qrcode/decoder/FormatInformation;
 
     move-result-object v1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/zxing/qrcode/decoder/BitMatrixParser;->readVersion()Lcom/google/zxing/qrcode/decoder/Version;
+    invoke-virtual {v0}, Lcom/google/zxing/qrcode/decoder/BitMatrixParser;->readVersion()Lcom/google/zxing/qrcode/decoder/Version;
 
     move-result-object v2
 

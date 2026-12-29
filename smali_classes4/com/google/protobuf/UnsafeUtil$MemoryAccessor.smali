@@ -182,18 +182,12 @@
 .end method
 
 .method public final putLong(Ljava/lang/Object;JJ)V
-    .locals 6
+    .locals 0
 
     .line 1
-    iget-object v0, p0, Lcom/google/protobuf/UnsafeUtil$MemoryAccessor;->unsafe:Lsun/misc/Unsafe;
+    iget-object p0, p0, Lcom/google/protobuf/UnsafeUtil$MemoryAccessor;->unsafe:Lsun/misc/Unsafe;
 
-    move-object v1, p1
-
-    move-wide v2, p2
-
-    move-wide v4, p4
-
-    invoke-virtual/range {v0 .. v5}, Lsun/misc/Unsafe;->putLong(Ljava/lang/Object;JJ)V
+    invoke-virtual/range {p0 .. p5}, Lsun/misc/Unsafe;->putLong(Ljava/lang/Object;JJ)V
 
     return-void
 .end method

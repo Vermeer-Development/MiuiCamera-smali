@@ -76,6 +76,17 @@
 
 .method public static asImmutable(Ljava/util/EnumSet;)Lcom/google/common/collect/ImmutableSet;
     .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<E:",
+            "Ljava/lang/Enum<",
+            "TE;>;>(",
+            "Ljava/util/EnumSet<",
+            "TE;>;)",
+            "Lcom/google/common/collect/ImmutableSet<",
+            "TE;>;"
+        }
+    .end annotation
 
     invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
 
@@ -98,6 +109,8 @@
 
     move-result-object p0
 
+    check-cast p0, Ljava/lang/Enum;
+
     invoke-static {p0}, Lcom/google/common/collect/ImmutableSet;->of(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableSet;
 
     move-result-object p0
@@ -112,14 +125,30 @@
     return-object p0
 .end method
 
+.method private readObject(Ljava/io/ObjectInputStream;)V
+    .locals 0
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/InvalidObjectException;
+        }
+    .end annotation
+
+    new-instance p0, Ljava/io/InvalidObjectException;
+
+    const-string p1, "Use SerializedForm"
+
+    invoke-direct {p0, p1}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
 
 # virtual methods
 .method public contains(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/common/collect/ImmutableEnumSet;->delegate:Ljava/util/EnumSet;
 
@@ -160,10 +189,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-ne p1, p0, :cond_0
 
@@ -298,6 +323,8 @@
 
 .method public writeReplace()Ljava/lang/Object;
     .locals 1
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
 
     new-instance v0, Lcom/google/common/collect/ImmutableEnumSet$EnumSerializedForm;
 

@@ -60,7 +60,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     check-cast p0, Landroidx/preference/PreferenceGroupAdapter;
@@ -71,6 +71,7 @@
 
     if-nez p0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1

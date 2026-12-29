@@ -31,7 +31,7 @@
         "Landroidx/room/RawQuery;",
         "",
         "",
-        "LGf/d;",
+        "LJf/d;",
         "observedEntities",
         "<init>",
         "(Lkotlin/Array;)V",

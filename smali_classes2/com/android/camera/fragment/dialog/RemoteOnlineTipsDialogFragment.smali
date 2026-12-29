@@ -31,20 +31,20 @@
 
     invoke-direct {p1, v0}, Lmiuix/appcompat/app/AlertDialog$a;-><init>(Landroid/content/Context;)V
 
-    const v0, 0x7f140f85
+    const v0, 0x7f1410f8
 
     invoke-virtual {p1, v0}, Lmiuix/appcompat/app/AlertDialog$a;->J(I)V
 
-    sget-boolean v0, LG7/c;->m:Z
+    sget-boolean v0, LI7/d;->m:Z
 
     if-eqz v0, :cond_0
 
-    const v0, 0x7f140a6e
+    const v0, 0x7f140b3d
 
     goto :goto_0
 
     :cond_0
-    const v0, 0x7f140a6f
+    const v0, 0x7f140b3e
 
     :goto_0
     invoke-virtual {p1, v0}, Lmiuix/appcompat/app/AlertDialog$a;->p(I)V
@@ -53,7 +53,7 @@
 
     invoke-direct {v0, p0}, Lcom/android/camera/fragment/dialog/RemoteOnlineTipsDialogFragment$a;-><init>(Lcom/android/camera/fragment/dialog/RemoteOnlineTipsDialogFragment;)V
 
-    const p0, 0x7f14059e
+    const p0, 0x7f1405e7
 
     invoke-virtual {p1, p0, v0}, Lmiuix/appcompat/app/AlertDialog$a;->D(ILandroid/content/DialogInterface$OnClickListener;)V
 

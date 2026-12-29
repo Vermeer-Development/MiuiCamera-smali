@@ -1,5 +1,5 @@
 .class public final Landroidx/lifecycle/PausingDispatcher;
-.super LSg/B;
+.super LVg/B;
 .source "SourceFile"
 
 
@@ -10,20 +10,20 @@
     }
     d2 = {
         "Landroidx/lifecycle/PausingDispatcher;",
-        "LSg/B;",
+        "LVg/B;",
         "<init>",
         "()V",
-        "Lof/h;",
+        "Lrf/g;",
         "context",
         "",
         "isDispatchNeeded",
-        "(Lof/h;)Z",
+        "(Lrf/g;)Z",
         "Ljava/lang/Runnable;",
         "Lkotlinx/coroutines/Runnable;",
         "block",
-        "Lkf/A;",
+        "Lnf/x;",
         "dispatch",
-        "(Lof/h;Ljava/lang/Runnable;)V",
+        "(Lrf/g;Ljava/lang/Runnable;)V",
         "Landroidx/lifecycle/DispatchQueue;",
         "dispatchQueue",
         "Landroidx/lifecycle/DispatchQueue;",
@@ -47,7 +47,7 @@
 .method public constructor <init>()V
     .locals 1
 
-    invoke-direct {p0}, LSg/B;-><init>()V
+    invoke-direct {p0}, LVg/B;-><init>()V
 
     new-instance v0, Landroidx/lifecycle/DispatchQueue;
 
@@ -60,7 +60,7 @@
 
 
 # virtual methods
-.method public dispatch(Lof/h;Ljava/lang/Runnable;)V
+.method public dispatch(Lrf/g;Ljava/lang/Runnable;)V
     .locals 1
 
     const-string v0, "context"
@@ -73,27 +73,27 @@
 
     iget-object p0, p0, Landroidx/lifecycle/PausingDispatcher;->dispatchQueue:Landroidx/lifecycle/DispatchQueue;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/lifecycle/DispatchQueue;->dispatchAndEnqueue(Lof/h;Ljava/lang/Runnable;)V
+    invoke-virtual {p0, p1, p2}, Landroidx/lifecycle/DispatchQueue;->dispatchAndEnqueue(Lrf/g;Ljava/lang/Runnable;)V
 
     return-void
 .end method
 
-.method public isDispatchNeeded(Lof/h;)Z
+.method public isDispatchNeeded(Lrf/g;)Z
     .locals 1
 
     const-string v0, "context"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    sget-object v0, LXg/o;->a:LTg/f;
+    sget-object v0, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {v0}, LTg/f;->k()LTg/f;
+    invoke-virtual {v0}, LWg/f;->h()LWg/f;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, LSg/B;->isDispatchNeeded(Lof/h;)Z
+    invoke-virtual {v0, p1}, LVg/B;->isDispatchNeeded(Lrf/g;)Z
 
     move-result p1
 

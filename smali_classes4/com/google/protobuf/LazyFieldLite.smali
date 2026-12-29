@@ -159,13 +159,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -176,7 +175,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     monitor-enter p0
@@ -195,7 +194,7 @@
     :catchall_0
     move-exception p1
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_1
     :try_start_1
@@ -248,9 +247,10 @@
     :goto_0
     monitor-exit p0
 
+    :goto_1
     return-void
 
-    :goto_1
+    :goto_2
     monitor-exit p0
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
@@ -743,7 +743,7 @@
 
     invoke-interface {p1, p2, p0}, Lcom/google/protobuf/Writer;->writeBytes(ILcom/google/protobuf/ByteString;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/google/protobuf/LazyFieldLite;->delayedBytes:Lcom/google/protobuf/ByteString;
@@ -752,7 +752,7 @@
 
     invoke-interface {p1, p2, v0}, Lcom/google/protobuf/Writer;->writeBytes(ILcom/google/protobuf/ByteString;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object v0, p0, Lcom/google/protobuf/LazyFieldLite;->value:Lcom/google/protobuf/MessageLite;
@@ -763,13 +763,12 @@
 
     invoke-interface {p1, p2, p0}, Lcom/google/protobuf/Writer;->writeMessage(ILjava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     sget-object p0, Lcom/google/protobuf/ByteString;->EMPTY:Lcom/google/protobuf/ByteString;
 
     invoke-interface {p1, p2, p0}, Lcom/google/protobuf/Writer;->writeBytes(ILcom/google/protobuf/ByteString;)V
 
-    :goto_0
     return-void
 .end method

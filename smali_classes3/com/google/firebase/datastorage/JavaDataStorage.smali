@@ -35,10 +35,10 @@
         "()Ljava/util/Map;",
         "Lkotlin/Function1;",
         "Landroidx/datastore/preferences/core/MutablePreferences;",
-        "Lkf/A;",
+        "Lnf/x;",
         "transform",
         "editSync",
-        "(Lzf/l;)Landroidx/datastore/preferences/core/Preferences;",
+        "(LCf/l;)Landroidx/datastore/preferences/core/Preferences;",
         "Landroid/content/Context;",
         "getContext",
         "()Landroid/content/Context;",
@@ -50,7 +50,7 @@
         "Ljava/lang/ThreadLocal;",
         "Landroidx/datastore/core/DataStore;",
         "dataStore$delegate",
-        "LCf/b;",
+        "LFf/b;",
         "getDataStore",
         "(Landroid/content/Context;)Landroidx/datastore/core/DataStore;",
         "dataStore",
@@ -68,11 +68,11 @@
 
 
 # static fields
-.field static final synthetic $$delegatedProperties:[LGf/k;
+.field static final synthetic $$delegatedProperties:[LJf/k;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "[",
-            "LGf/k<",
+            "LJf/k<",
             "Ljava/lang/Object;",
             ">;"
         }
@@ -93,7 +93,7 @@
     .end annotation
 .end field
 
-.field private final dataStore$delegate:LCf/b;
+.field private final dataStore$delegate:LFf/b;
 
 .field private final editLock:Ljava/lang/ThreadLocal;
     .annotation system Ldalvik/annotation/Signature;
@@ -110,39 +110,37 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lkotlin/jvm/internal/x;
+    new-instance v0, Lkotlin/jvm/internal/x;
 
     sget-object v1, Lkotlin/jvm/internal/d;->NO_RECEIVER:Ljava/lang/Object;
-
-    const-class v2, Lcom/google/firebase/datastorage/JavaDataStorage;
-
-    const-string v3, "dataStore"
 
     const-string v4, "getDataStore(Landroid/content/Context;)Landroidx/datastore/core/DataStore;"
 
     const/4 v5, 0x0
 
-    move-object v0, v6
+    const-class v2, Lcom/google/firebase/datastorage/JavaDataStorage;
+
+    const-string v3, "dataStore"
 
     invoke-direct/range {v0 .. v5}, Lkotlin/jvm/internal/y;-><init>(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
-    sget-object v0, Lkotlin/jvm/internal/D;->a:Lkotlin/jvm/internal/E;
+    sget-object v1, Lkotlin/jvm/internal/D;->a:Lkotlin/jvm/internal/E;
 
-    invoke-virtual {v0, v6}, Lkotlin/jvm/internal/E;->g(Lkotlin/jvm/internal/w;)LGf/n;
+    invoke-virtual {v1, v0}, Lkotlin/jvm/internal/E;->g(Lkotlin/jvm/internal/w;)LJf/n;
 
     move-result-object v0
 
     const/4 v1, 0x1
 
-    new-array v1, v1, [LGf/k;
+    new-array v1, v1, [LJf/k;
 
     const/4 v2, 0x0
 
     aput-object v0, v1, v2
 
-    sput-object v1, Lcom/google/firebase/datastorage/JavaDataStorage;->$$delegatedProperties:[LGf/k;
+    sput-object v1, Lcom/google/firebase/datastorage/JavaDataStorage;->$$delegatedProperties:[LJf/k;
 
     return-void
 .end method
@@ -170,11 +168,11 @@
 
     iput-object v0, p0, Lcom/google/firebase/datastorage/JavaDataStorage;->editLock:Ljava/lang/ThreadLocal;
 
-    new-instance v3, LLa/h;
+    new-instance v3, LNa/h;
 
     const/4 v0, 0x3
 
-    invoke-direct {v3, p0, v0}, LLa/h;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p0, v0}, LNa/h;-><init>(Ljava/lang/Object;I)V
 
     const/4 v2, 0x0
 
@@ -186,11 +184,11 @@
 
     move-object v1, p2
 
-    invoke-static/range {v1 .. v6}, Landroidx/datastore/preferences/PreferenceDataStoreDelegateKt;->preferencesDataStore$default(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Lzf/l;LSg/E;ILjava/lang/Object;)LCf/b;
+    invoke-static/range {v1 .. v6}, Landroidx/datastore/preferences/PreferenceDataStoreDelegateKt;->preferencesDataStore$default(Ljava/lang/String;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;LCf/l;LVg/E;ILjava/lang/Object;)LFf/b;
 
     move-result-object p2
 
-    iput-object p2, p0, Lcom/google/firebase/datastorage/JavaDataStorage;->dataStore$delegate:LCf/b;
+    iput-object p2, p0, Lcom/google/firebase/datastorage/JavaDataStorage;->dataStore$delegate:LFf/b;
 
     invoke-direct {p0, p1}, Lcom/google/firebase/datastorage/JavaDataStorage;->getDataStore(Landroid/content/Context;)Landroidx/datastore/core/DataStore;
 
@@ -244,7 +242,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p0}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p0
 
@@ -264,15 +262,15 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/google/firebase/datastorage/JavaDataStorage;->dataStore$delegate:LCf/b;
+    iget-object p0, p0, Lcom/google/firebase/datastorage/JavaDataStorage;->dataStore$delegate:LFf/b;
 
-    sget-object v0, Lcom/google/firebase/datastorage/JavaDataStorage;->$$delegatedProperties:[LGf/k;
+    sget-object v0, Lcom/google/firebase/datastorage/JavaDataStorage;->$$delegatedProperties:[LJf/k;
 
     const/4 v1, 0x0
 
     aget-object v0, v0, v1
 
-    invoke-interface {p0, p1, v0}, LCf/b;->getValue(Ljava/lang/Object;LGf/k;)Ljava/lang/Object;
+    invoke-interface {p0, p1, v0}, LFf/b;->getValue(Ljava/lang/Object;LJf/k;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -303,11 +301,11 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, v1}, Lcom/google/firebase/datastorage/JavaDataStorage$contains$1;-><init>(Lcom/google/firebase/datastorage/JavaDataStorage;Landroidx/datastore/preferences/core/Preferences$Key;Lof/e;)V
+    invoke-direct {v0, p0, p1, v1}, Lcom/google/firebase/datastorage/JavaDataStorage$contains$1;-><init>(Lcom/google/firebase/datastorage/JavaDataStorage;Landroidx/datastore/preferences/core/Preferences$Key;Lrf/e;)V
 
-    sget-object p0, Lof/i;->a:Lof/i;
+    sget-object p0, Lrf/h;->a:Lrf/h;
 
-    invoke-static {p0, v0}, LSg/f;->b(Lof/h;Lzf/p;)Ljava/lang/Object;
+    invoke-static {p0, v0}, LVg/e;->b(Lrf/g;LCf/p;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -320,15 +318,15 @@
     return p0
 .end method
 
-.method public final editSync(Lzf/l;)Landroidx/datastore/preferences/core/Preferences;
+.method public final editSync(LCf/l;)Landroidx/datastore/preferences/core/Preferences;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/datastore/preferences/core/MutablePreferences;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroidx/datastore/preferences/core/Preferences;"
         }
@@ -342,11 +340,11 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, v1}, Lcom/google/firebase/datastorage/JavaDataStorage$editSync$1;-><init>(Lcom/google/firebase/datastorage/JavaDataStorage;Lzf/l;Lof/e;)V
+    invoke-direct {v0, p0, p1, v1}, Lcom/google/firebase/datastorage/JavaDataStorage$editSync$1;-><init>(Lcom/google/firebase/datastorage/JavaDataStorage;LCf/l;Lrf/e;)V
 
-    sget-object p0, Lof/i;->a:Lof/i;
+    sget-object p0, Lrf/h;->a:Lrf/h;
 
-    invoke-static {p0, v0}, LSg/f;->b(Lof/h;Lzf/p;)Ljava/lang/Object;
+    invoke-static {p0, v0}, LVg/e;->b(Lrf/g;LCf/p;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -372,11 +370,11 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, Lcom/google/firebase/datastorage/JavaDataStorage$getAllSync$1;-><init>(Lcom/google/firebase/datastorage/JavaDataStorage;Lof/e;)V
+    invoke-direct {v0, p0, v1}, Lcom/google/firebase/datastorage/JavaDataStorage$getAllSync$1;-><init>(Lcom/google/firebase/datastorage/JavaDataStorage;Lrf/e;)V
 
-    sget-object p0, Lof/i;->a:Lof/i;
+    sget-object p0, Lrf/h;->a:Lrf/h;
 
-    invoke-static {p0, v0}, LSg/f;->b(Lof/h;Lzf/p;)Ljava/lang/Object;
+    invoke-static {p0, v0}, LVg/e;->b(Lrf/g;LCf/p;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -421,11 +419,11 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, p2, v1}, Lcom/google/firebase/datastorage/JavaDataStorage$getSync$1;-><init>(Lcom/google/firebase/datastorage/JavaDataStorage;Landroidx/datastore/preferences/core/Preferences$Key;Ljava/lang/Object;Lof/e;)V
+    invoke-direct {v0, p0, p1, p2, v1}, Lcom/google/firebase/datastorage/JavaDataStorage$getSync$1;-><init>(Lcom/google/firebase/datastorage/JavaDataStorage;Landroidx/datastore/preferences/core/Preferences$Key;Ljava/lang/Object;Lrf/e;)V
 
-    sget-object p0, Lof/i;->a:Lof/i;
+    sget-object p0, Lrf/h;->a:Lrf/h;
 
-    invoke-static {p0, v0}, LSg/f;->b(Lof/h;Lzf/p;)Ljava/lang/Object;
+    invoke-static {p0, v0}, LVg/e;->b(Lrf/g;LCf/p;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -453,11 +451,11 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, p2, v1}, Lcom/google/firebase/datastorage/JavaDataStorage$putSync$1;-><init>(Lcom/google/firebase/datastorage/JavaDataStorage;Landroidx/datastore/preferences/core/Preferences$Key;Ljava/lang/Object;Lof/e;)V
+    invoke-direct {v0, p0, p1, p2, v1}, Lcom/google/firebase/datastorage/JavaDataStorage$putSync$1;-><init>(Lcom/google/firebase/datastorage/JavaDataStorage;Landroidx/datastore/preferences/core/Preferences$Key;Ljava/lang/Object;Lrf/e;)V
 
-    sget-object p0, Lof/i;->a:Lof/i;
+    sget-object p0, Lrf/h;->a:Lrf/h;
 
-    invoke-static {p0, v0}, LSg/f;->b(Lof/h;Lzf/p;)Ljava/lang/Object;
+    invoke-static {p0, v0}, LVg/e;->b(Lrf/g;LCf/p;)Ljava/lang/Object;
 
     move-result-object p0
 

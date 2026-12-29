@@ -32,15 +32,15 @@
 
 # virtual methods
 .method public final execute()Ljava/lang/Object;
-    .locals 3
+    .locals 4
 
-    iget-wide v0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/a;->c:J
+    iget-object v0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/a;->b:Lcom/google/android/datatransport/runtime/TransportContext;
 
-    iget-object v2, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/a;->a:Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;
+    iget-object v1, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/a;->a:Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;
 
-    iget-object p0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/a;->b:Lcom/google/android/datatransport/runtime/TransportContext;
+    iget-wide v2, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/a;->c:J
 
-    invoke-static {v2, p0, v0, v1}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->g(Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;Lcom/google/android/datatransport/runtime/TransportContext;J)Ljava/lang/Object;
+    invoke-static {v1, v0, v2, v3}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->g(Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;Lcom/google/android/datatransport/runtime/TransportContext;J)Ljava/lang/Object;
 
     move-result-object p0
 

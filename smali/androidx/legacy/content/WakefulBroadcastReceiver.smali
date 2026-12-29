@@ -163,14 +163,14 @@
 
     if-nez p1, :cond_1
 
-    monitor-exit v1
-
     const/4 p0, 0x0
+
+    monitor-exit v1
 
     return-object p0
 
     :cond_1
-    const-string v3, "power"
+    const-string/jumbo v3, "power"
 
     invoke-virtual {p0, v3}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 

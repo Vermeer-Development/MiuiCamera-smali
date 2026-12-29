@@ -52,14 +52,14 @@
 
     invoke-interface {p0, v0}, Lcom/xiaomi/mediacodec/MoviePlayer$PlayerFeedback;->playbackStopped(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p1, Ljava/lang/RuntimeException;
 
     const-string v0, "Unknown msg "
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -76,6 +76,5 @@
 
     invoke-interface {p0, p1}, Lcom/xiaomi/mediacodec/MoviePlayer$PlayerFeedback;->playbackStopped(I)V
 
-    :goto_0
     return-void
 .end method

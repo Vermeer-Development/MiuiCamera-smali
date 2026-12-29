@@ -84,12 +84,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -428,7 +427,9 @@
 
     invoke-virtual {p0}, Landroid/location/Location;->getExtras()Landroid/os/Bundle;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object v0
@@ -629,12 +630,11 @@
 
     invoke-static {p0}, Landroidx/core/location/LocationCompat$Api33Impl;->removeBearingAccuracy(Landroid/location/Location;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p0}, Landroidx/core/location/LocationCompat$Api29Impl;->removeBearingAccuracy(Landroid/location/Location;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -682,14 +682,13 @@
 
     invoke-static {p0}, Landroidx/core/location/LocationCompat$Api34Impl;->removeMslAltitude(Landroid/location/Location;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string v0, "androidx.core.location.extra.MSL_ALTITUDE"
 
     invoke-static {p0, v0}, Landroidx/core/location/LocationCompat;->removeExtra(Landroid/location/Location;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -708,14 +707,13 @@
 
     invoke-static {p0}, Landroidx/core/location/LocationCompat$Api34Impl;->removeMslAltitudeAccuracy(Landroid/location/Location;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string v0, "androidx.core.location.extra.MSL_ALTITUDE_ACCURACY"
 
     invoke-static {p0, v0}, Landroidx/core/location/LocationCompat;->removeExtra(Landroid/location/Location;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -734,12 +732,11 @@
 
     invoke-static {p0}, Landroidx/core/location/LocationCompat$Api33Impl;->removeSpeedAccuracy(Landroid/location/Location;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p0}, Landroidx/core/location/LocationCompat$Api29Impl;->removeSpeedAccuracy(Landroid/location/Location;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -758,12 +755,11 @@
 
     invoke-static {p0}, Landroidx/core/location/LocationCompat$Api33Impl;->removeVerticalAccuracy(Landroid/location/Location;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p0}, Landroidx/core/location/LocationCompat$Api29Impl;->removeVerticalAccuracy(Landroid/location/Location;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -815,26 +811,15 @@
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :catch_2
-    move-exception p0
-
-    goto :goto_2
-
-    :goto_0
     new-instance p1, Ljava/lang/RuntimeException;
 
     invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
 
     throw p1
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     new-instance p1, Ljava/lang/IllegalAccessError;
 
     invoke-direct {p1}, Ljava/lang/IllegalAccessError;-><init>()V
@@ -843,7 +828,9 @@
 
     throw p1
 
-    :goto_2
+    :catch_2
+    move-exception p0
+
     new-instance p1, Ljava/lang/NoSuchMethodError;
 
     invoke-direct {p1}, Ljava/lang/NoSuchMethodError;-><init>()V
@@ -873,7 +860,7 @@
 
     invoke-static {p0, p1}, Landroidx/core/location/LocationCompat$Api34Impl;->setMslAltitudeAccuracyMeters(Landroid/location/Location;F)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p0}, Landroidx/core/location/LocationCompat;->getOrCreateExtras(Landroid/location/Location;)Landroid/os/Bundle;
@@ -884,7 +871,6 @@
 
     invoke-virtual {p0, v0, p1}, Landroid/os/Bundle;->putFloat(Ljava/lang/String;F)V
 
-    :goto_0
     return-void
 .end method
 
@@ -903,7 +889,7 @@
 
     invoke-static {p0, p1, p2}, Landroidx/core/location/LocationCompat$Api34Impl;->setMslAltitudeMeters(Landroid/location/Location;D)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p0}, Landroidx/core/location/LocationCompat;->getOrCreateExtras(Landroid/location/Location;)Landroid/os/Bundle;
@@ -914,7 +900,6 @@
 
     invoke-virtual {p0, v0, p1, p2}, Landroid/os/Bundle;->putDouble(Ljava/lang/String;D)V
 
-    :goto_0
     return-void
 .end method
 

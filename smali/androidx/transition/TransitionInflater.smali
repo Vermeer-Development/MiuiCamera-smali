@@ -99,7 +99,7 @@
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    invoke-virtual {p3, v0}, Landroidx/collection/SimpleArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p3, v0}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -202,7 +202,7 @@
 
     const-string p1, " tag must have a \'class\' attribute"
 
-    invoke-static {p3, p1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -509,7 +509,7 @@
     throw p0
 
     :cond_11
-    const-string v5, "pathMotion"
+    const-string/jumbo v5, "pathMotion"
 
     invoke-virtual {v5, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -541,7 +541,7 @@
     throw p0
 
     :cond_13
-    const-string v5, "patternPathMotion"
+    const-string/jumbo v5, "patternPathMotion"
 
     invoke-virtual {v5, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -926,7 +926,7 @@
 
     const-string p2, "Could not create "
 
-    invoke-static {p2, v2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -1061,7 +1061,7 @@
 
     const-string p1, "No toScene for transition ID "
 
-    invoke-static {v0, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

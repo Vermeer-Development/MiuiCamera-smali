@@ -105,7 +105,7 @@
 
     invoke-direct {v0, p0}, Landroidx/appcompat/widget/LinearLayoutCompat$InspectionCompanion$1;-><init>(Landroidx/appcompat/widget/LinearLayoutCompat$InspectionCompanion;)V
 
-    const-string v1, "orientation"
+    const-string/jumbo v1, "orientation"
 
     const v2, 0x10100c4
 

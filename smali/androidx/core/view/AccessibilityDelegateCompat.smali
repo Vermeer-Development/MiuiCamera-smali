@@ -96,9 +96,7 @@
 
     if-nez p0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     :cond_0
     return-object p0
@@ -417,7 +415,9 @@
 
     invoke-direct {p0, p2, p1}, Landroidx/core/view/AccessibilityDelegateCompat;->performClickableSpanAction(ILandroid/view/View;)Z
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_3
     return v1

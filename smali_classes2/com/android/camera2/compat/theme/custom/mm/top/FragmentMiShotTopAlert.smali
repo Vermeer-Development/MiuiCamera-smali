@@ -46,7 +46,7 @@
 
 .field private mEisView:Landroid/widget/ImageView;
 
-.field private mExtraConfigContainer:LV1/q;
+.field private mExtraConfigContainer:LX1/s;
 
 .field private mHistogramView:Lcom/android/camera/ui/HistogramView;
 
@@ -103,7 +103,7 @@
 
     const-string v1, "/system/fonts/MiSansVF.ttf"
 
-    invoke-static {v0, v1}, Lic/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, Lkc/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -120,18 +120,10 @@
     return-void
 .end method
 
-.method public static synthetic Zj(Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;[F)V
+.method public static synthetic ak(Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;[F)V
     .locals 0
 
     invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->lambda$setAudioMapMoveVolumeValue$1([F)V
-
-    return-void
-.end method
-
-.method public static synthetic ak(Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;Landroid/view/ViewGroup;ILV3/m;)V
-    .locals 0
-
-    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->lambda$initRightPartConfigs$2(Landroid/view/ViewGroup;ILV3/m;)V
 
     return-void
 .end method
@@ -182,17 +174,25 @@
     return-void
 .end method
 
-.method public static synthetic bk(LV3/d0;)Ljava/lang/Boolean;
+.method public static synthetic bk(Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;Landroid/view/ViewGroup;ILX3/m;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->lambda$initTopAlertRotation$0(LV3/d0;)Ljava/lang/Boolean;
+    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->lambda$initRightPartConfigs$2(Landroid/view/ViewGroup;ILX3/m;)V
+
+    return-void
+.end method
+
+.method public static synthetic ck(LX3/d0;)Ljava/lang/Boolean;
+    .locals 0
+
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->lambda$initTopAlertRotation$0(LX3/d0;)Ljava/lang/Boolean;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static bridge synthetic ck(Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;)Lcom/android/camera/ui/BatteryView;
+.method public static bridge synthetic dk(Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;)Lcom/android/camera/ui/BatteryView;
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mBatteryView:Lcom/android/camera/ui/BatteryView;
@@ -200,7 +200,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic dk(Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;)Landroid/graphics/SurfaceTexture;
+.method public static bridge synthetic ek(Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;)Landroid/graphics/SurfaceTexture;
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mSurfaceTexture:Landroid/graphics/SurfaceTexture;
@@ -208,7 +208,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic ek(Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;Landroid/graphics/SurfaceTexture;)V
+.method public static bridge synthetic fk(Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;Landroid/graphics/SurfaceTexture;)V
     .locals 0
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mSurfaceTexture:Landroid/graphics/SurfaceTexture;
@@ -316,7 +316,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {}, Ls0/b;->H()I
+    invoke-static {}, Lu0/b;->H()I
 
     move-result v5
 
@@ -334,21 +334,21 @@
     move-result v5
 
     :goto_0
-    sget v6, Ls0/e;->g:I
+    sget v6, Lu0/d;->g:I
 
     const/4 v7, 0x1
 
     const/4 v8, 0x2
 
-    invoke-static {v7, v6, v8}, LJ/b;->d(III)I
+    invoke-static {v7, v6, v8}, LC/T1;->b(III)I
 
     move-result v6
 
-    sget-boolean v8, Ls0/e;->n:Z
+    sget-boolean v8, Lu0/d;->n:Z
 
     if-eqz v8, :cond_4
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     if-eqz v1, :cond_1
 
@@ -471,7 +471,7 @@
 
     if-eqz p1, :cond_3
 
-    invoke-static {}, Ls0/b;->G()I
+    invoke-static {}, Lu0/b;->G()I
 
     move-result p1
 
@@ -500,7 +500,7 @@
     :cond_4
     if-eqz p1, :cond_5
 
-    invoke-static {}, Ls0/b;->G()I
+    invoke-static {}, Lu0/b;->G()I
 
     move-result p1
 
@@ -523,7 +523,7 @@
     goto :goto_3
 
     :goto_4
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     if-eqz p1, :cond_6
 
@@ -703,7 +703,7 @@
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     if-eqz v0, :cond_0
 
@@ -712,11 +712,11 @@
     const/4 v1, 0x0
 
     :goto_0
-    iget v2, v0, LV1/q;->a:I
+    iget v2, v0, LX1/s;->a:I
 
     if-ge v1, v2, :cond_0
 
-    iget-object v2, v0, LV1/q;->d:Landroid/widget/LinearLayout;
+    iget-object v2, v0, LX1/s;->d:Landroid/widget/LinearLayout;
 
     invoke-virtual {v2, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
@@ -743,7 +743,7 @@
 
     if-eqz v1, :cond_14
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result v3
 
@@ -752,7 +752,7 @@
     goto/16 :goto_7
 
     :cond_0
-    invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v3
 
@@ -794,7 +794,7 @@
 
     check-cast v5, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->getToastTopTipLayout()Landroid/widget/LinearLayout;
+    invoke-virtual {v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->getToastTopTipLayout()Landroid/widget/LinearLayout;
 
     move-result-object v7
 
@@ -806,7 +806,7 @@
 
     check-cast v8, Landroid/widget/LinearLayout$LayoutParams;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v9
 
@@ -827,7 +827,7 @@
 
     move-result v7
 
-    invoke-static {v7}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v7}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v7
 
@@ -847,19 +847,19 @@
 
     if-eqz p1, :cond_b
 
-    iget-object v11, v0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object v11, v0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     if-eqz v11, :cond_4
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v11
 
-    new-instance v8, LA3/v0;
+    new-instance v8, LC/r;
 
-    const/16 v9, 0xb
+    const/16 v9, 0x14
 
-    invoke-direct {v8, v9}, LA3/v0;-><init>(I)V
+    invoke-direct {v8, v9}, LC/r;-><init>(I)V
 
     invoke-virtual {v11, v8}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -888,11 +888,11 @@
     goto :goto_0
 
     :cond_2
-    iget-object v8, v0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object v8, v0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     const/4 v9, 0x2
 
-    invoke-virtual {v8, v9, v13}, LV1/q;->b(IZ)V
+    invoke-virtual {v8, v9, v13}, LX1/s;->b(IZ)V
 
     goto :goto_0
 
@@ -903,7 +903,7 @@
     :goto_0
     iput v6, v4, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
@@ -948,7 +948,7 @@
 
     iget-object v6, v0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mRecordingLayout:Landroid/widget/LinearLayout;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v8
 
@@ -956,7 +956,7 @@
 
     move-result v8
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v9
 
@@ -971,7 +971,7 @@
     :cond_6
     iget-object v6, v0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mRecordingLayout:Landroid/widget/LinearLayout;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v8
 
@@ -979,7 +979,7 @@
 
     move-result v8
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v9
 
@@ -990,7 +990,7 @@
     invoke-virtual {v6, v8, v9, v15, v15}, Landroid/view/View;->setPadding(IIII)V
 
     :goto_1
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
@@ -1004,17 +1004,17 @@
 
     :cond_7
     :goto_2
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v4
 
-    sget-boolean v6, LG7/b;->i:Z
+    sget-boolean v6, LI7/c;->i:Z
 
-    sget-object v6, LG7/b$b;->a:LG7/b;
+    sget-object v6, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v6
 
@@ -1034,7 +1034,7 @@
 
     invoke-virtual {v5, v4}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginEnd(I)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v4
 
@@ -1054,7 +1054,7 @@
 
     if-eqz v4, :cond_9
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v4
 
@@ -1073,16 +1073,16 @@
     goto :goto_4
 
     :cond_9
-    sget v4, Ls0/e;->f:I
+    sget v4, Lu0/d;->f:I
 
-    sget v5, Ls0/e;->g:I
+    sget v5, Lu0/d;->g:I
 
     sub-int/2addr v4, v5
 
     invoke-virtual {v1, v15, v4, v15, v15}, Landroid/view/View;->setPadding(IIII)V
 
     :goto_4
-    invoke-static/range {p4 .. p4}, Lcom/android/camera/fragment/BaseFragment;->isLeftLandScape(I)Z
+    invoke-static {v2}, Lcom/android/camera/fragment/BaseFragment;->isLeftLandScape(I)Z
 
     move-result v2
 
@@ -1098,7 +1098,7 @@
     :goto_5
     invoke-direct {v0, v11}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->applyViewsRotate(I)V
 
-    sget v0, Ls0/e;->f:I
+    sget v0, Lu0/d;->f:I
 
     iput v0, v3, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
@@ -1114,10 +1114,10 @@
 
     invoke-virtual {v1, v0}, Landroid/view/View;->setRotation(F)V
 
-    goto/16 :goto_7
+    return-void
 
     :cond_b
-    iget-object v6, v0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object v6, v0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     if-eqz v6, :cond_c
 
@@ -1150,7 +1150,7 @@
 
     iput v6, v4, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
@@ -1185,7 +1185,7 @@
 
     iget-object v4, v0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mRecordingLayout:Landroid/widget/LinearLayout;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
@@ -1193,7 +1193,7 @@
 
     move-result v6
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v7
 
@@ -1208,7 +1208,7 @@
     :cond_10
     iget-object v4, v0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mRecordingLayout:Landroid/widget/LinearLayout;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
@@ -1216,7 +1216,7 @@
 
     move-result v6
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v7
 
@@ -1230,7 +1230,7 @@
     :goto_6
     invoke-virtual {v5, v15}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginEnd(I)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v4
 
@@ -1248,7 +1248,7 @@
 
     invoke-virtual {v1, v15, v15, v15, v15}, Landroid/view/View;->setPadding(IIII)V
 
-    sget v4, Ls0/e;->g:I
+    sget v4, Lu0/d;->g:I
 
     iput v4, v3, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
@@ -1271,14 +1271,14 @@
     :cond_12
     invoke-direct {v0, v15}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->applyViewsRotate(I)V
 
-    goto :goto_7
+    return-void
 
     :cond_13
-    const/16 v1, 0xb4
+    const/16 v4, 0xb4
 
-    if-ne v2, v1, :cond_14
+    if-ne v2, v4, :cond_14
 
-    invoke-direct {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->applyViewsRotate(I)V
+    invoke-direct {v0, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->applyViewsRotate(I)V
 
     :cond_14
     :goto_7
@@ -1293,13 +1293,13 @@
         type = 0x0
     .end annotation
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->P1()Z
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->P1()Z
 
     move-result v0
 
@@ -1333,24 +1333,24 @@
     return-void
 .end method
 
-.method private synthetic lambda$initRightPartConfigs$2(Landroid/view/ViewGroup;ILV3/m;)V
+.method private synthetic lambda$initRightPartConfigs$2(Landroid/view/ViewGroup;ILX3/m;)V
     .locals 0
 
-    invoke-interface {p3, p1, p2}, LV3/m;->og(Landroid/view/ViewGroup;I)LV1/q;
+    invoke-interface {p3, p1, p2}, LX3/m;->ng(Landroid/view/ViewGroup;I)LX1/s;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     return-void
 .end method
 
-.method private static synthetic lambda$initTopAlertRotation$0(LV3/d0;)Ljava/lang/Boolean;
+.method private static synthetic lambda$initTopAlertRotation$0(LX3/d0;)Ljava/lang/Boolean;
     .locals 1
 
     const/4 v0, 0x7
 
-    invoke-interface {p0, v0}, LV3/d0;->F9(I)Ljava/util/List;
+    invoke-interface {p0, v0}, LX3/d0;->C9(I)Ljava/util/List;
 
     move-result-object p0
 
@@ -1403,28 +1403,27 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->K()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->K()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0, p1}, LV1/q;->b(IZ)V
+    invoke-virtual {p0, v0, p1}, LX1/s;->b(IZ)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     const/4 v0, 0x1
 
-    invoke-virtual {p0, v0, p1}, LV1/q;->b(IZ)V
+    invoke-virtual {p0, v0, p1}, LX1/s;->b(IZ)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1451,10 +1450,10 @@
 
     if-ne p1, v0, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
-    if-nez p1, :cond_4
+    if-nez p1, :cond_5
 
     iget-object p3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mDolbyView:Landroid/widget/TextView;
 
@@ -1486,7 +1485,7 @@
 
     if-eqz p2, :cond_1
 
-    const v1, 0x7f1411af
+    const v1, 0x7f14133f
 
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1504,16 +1503,16 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mDolbyView:Landroid/widget/TextView;
 
-    const p1, 0x7f080743
+    const p1, 0x7f080744
 
     invoke-virtual {p0, v2, v2, p1, v2}, Landroid/widget/TextView;->setCompoundDrawablesWithIntrinsicBounds(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-eqz p2, :cond_2
 
-    const v1, 0x7f1411ff
+    const v1, 0x7f141390
 
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1543,7 +1542,7 @@
 
     invoke-virtual {p0, p2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const-string p1, "LOG"
@@ -1576,16 +1575,16 @@
 
     invoke-virtual {p0, v2, v2, v2, v2}, Landroid/widget/TextView;->setCompoundDrawablesWithIntrinsicBounds(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
-    if-eqz p2, :cond_5
+    if-eqz p2, :cond_4
 
     invoke-virtual {p2, p1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
     move-result p1
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_4
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mDolbyView:Landroid/widget/TextView;
 
@@ -1599,15 +1598,15 @@
 
     invoke-virtual {p0, v2, v2, v2, v2}, Landroid/widget/TextView;->setCompoundDrawablesWithIntrinsicBounds(IIII)V
 
-    goto :goto_0
-
     :cond_4
+    :goto_0
+    return-void
+
+    :cond_5
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mDolbyView:Landroid/widget/TextView;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    :cond_5
-    :goto_0
     return-void
 .end method
 
@@ -1725,7 +1724,7 @@
     return-object p0
 .end method
 
-.method public getVideoTag()Lcom/android/camera/ui/D0;
+.method public getVideoTag()Lcom/android/camera/ui/C0;
     .locals 0
 
     const/4 p0, 0x0
@@ -1755,15 +1754,15 @@
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, LV3/m1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/m1;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/p1;
+    new-instance v1, LC/Y0;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, v2}, LA/p1;-><init>(I)V
+    invoke-direct {v1, v2}, LC/Y0;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -1789,7 +1788,7 @@
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->showLeftPart(Z)V
 
     :cond_2
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     iget-boolean v1, p0, Lcom/android/camera/fragment/top/FragmentTopAlert;->mIsVideoRecording:Z
 
@@ -1819,7 +1818,7 @@
 
     if-nez p0, :cond_5
 
-    sget-boolean p0, Ls0/e;->n:Z
+    sget-boolean p0, Lu0/d;->n:Z
 
     if-eqz p0, :cond_6
 
@@ -1827,7 +1826,7 @@
     move v2, v3
 
     :cond_6
-    invoke-virtual {v0, p1, v2}, LV1/q;->b(IZ)V
+    invoke-virtual {v0, p1, v2}, LX1/s;->b(IZ)V
 
     return-void
 .end method
@@ -1835,7 +1834,7 @@
 .method public initRightPartConfigs(Landroid/view/ViewGroup;I)V
     .locals 2
 
-    invoke-static {}, LV3/m;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/m;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
@@ -1979,7 +1978,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    const v3, 0x7f140405
+    const v3, 0x7f14044c
 
     invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1991,7 +1990,7 @@
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const v3, 0x7f140073
+    const v3, 0x7f140075
 
     invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -2017,13 +2016,13 @@
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->initWaveformStatus()V
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v1
 
@@ -2047,7 +2046,7 @@
 
     if-nez v1, :cond_1
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v1
 
@@ -2169,9 +2168,9 @@
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
 
-    sget-object v1, LA/t2;->f:LA/t2;
+    sget-object v1, LC/a2;->f:LC/a2;
 
-    iget-boolean v1, v1, LA/t2;->d:Z
+    iget-boolean v1, v1, LC/a2;->d:Z
 
     if-eqz v1, :cond_4
 
@@ -2280,7 +2279,7 @@
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->audioMainLayout:Landroid/widget/FrameLayout;
 
-    sget-boolean v1, LG7/c;->c:Z
+    sget-boolean v1, LI7/d;->c:Z
 
     if-eqz v1, :cond_5
 
@@ -2345,18 +2344,18 @@
     move v0, v1
 
     :goto_1
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     if-eqz p0, :cond_4
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, LV1/q;->d:Landroid/widget/LinearLayout;
+    iget-object v0, p0, LX1/s;->d:Landroid/widget/LinearLayout;
 
     goto :goto_2
 
     :cond_2
-    iget-object v0, p0, LV1/q;->c:Landroid/widget/LinearLayout;
+    iget-object v0, p0, LX1/s;->c:Landroid/widget/LinearLayout;
 
     :goto_2
     if-eqz v0, :cond_4
@@ -2370,7 +2369,7 @@
     move v3, v2
 
     :goto_3
-    iget v4, p0, LV1/q;->a:I
+    iget v4, p0, LX1/s;->a:I
 
     if-ge v3, v4, :cond_4
 
@@ -2380,15 +2379,15 @@
 
     check-cast v4, Landroid/widget/ImageView;
 
-    iget-object v5, p0, LV1/q;->b:Ljava/util/ArrayList;
+    iget-object v5, p0, LX1/s;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v5, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v5
 
-    check-cast v5, Lr2/f;
+    check-cast v5, Lt2/e;
 
-    iget v5, v5, Lr2/f;->c:I
+    iget v5, v5, Lt2/e;->c:I
 
     if-ne v5, p1, :cond_3
 
@@ -2398,7 +2397,7 @@
 
     if-nez p0, :cond_4
 
-    goto :goto_4
+    return v1
 
     :cond_3
     add-int/lit8 v3, v3, 0x1
@@ -2406,10 +2405,7 @@
     goto :goto_3
 
     :cond_4
-    move v1, v2
-
-    :goto_4
-    return v1
+    return v2
 .end method
 
 .method public notifyAfterFrameAvailable(I)V
@@ -2417,18 +2413,18 @@
 
     invoke-super {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->notifyAfterFrameAvailable(I)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     if-eqz p0, :cond_0
 
     const/4 p1, 0x0
 
     :goto_0
-    iget v0, p0, LV1/q;->a:I
+    iget v0, p0, LX1/s;->a:I
 
     if-ge p1, v0, :cond_0
 
-    invoke-virtual {p0, p1}, LV1/q;->c(I)V
+    invoke-virtual {p0, p1}, LX1/s;->c(I)V
 
     add-int/lit8 p1, p1, 0x1
 
@@ -2473,7 +2469,7 @@
 
     move-result-object v5
 
-    const v6, 0x7f080d79
+    const v6, 0x7f080d7d
 
     invoke-virtual {v5, v6}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -2491,9 +2487,9 @@
 
     const-string p0, "attr_oscillogram"
 
-    invoke-static {p0, v2, v1, v0}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v2, v1, v0}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_2
     iput v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->currentComputeMode:I
@@ -2504,7 +2500,7 @@
 
     move-result-object v5
 
-    const v6, 0x7f080d7a
+    const v6, 0x7f080d7e
 
     invoke-virtual {v5, v6}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -2522,12 +2518,12 @@
 
     const-string p0, "attr_histogram"
 
-    invoke-static {p0, v2, v1, v0}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v2, v1, v0}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_3
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object p0
 
@@ -2535,7 +2531,7 @@
 
     const/16 p1, 0xd9
 
-    invoke-interface {p0, p1}, LV3/B;->b4(I)V
+    invoke-interface {p0, p1}, LX3/B;->Z3(I)V
 
     :cond_0
     :goto_0
@@ -2610,7 +2606,7 @@
 
     invoke-direct {v0, v1}, Landroid/content/IntentFilter;-><init>(Ljava/lang/String;)V
 
-    invoke-static {}, Lt6/a;->d()I
+    invoke-static {}, Lv6/a;->d()I
 
     move-result v1
 
@@ -2620,7 +2616,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -2679,7 +2675,7 @@
 
     if-eqz p1, :cond_1
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->K()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->K()Z
 
     move-result p1
 
@@ -2703,7 +2699,7 @@
 
     if-eqz p1, :cond_2
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->K()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->K()Z
 
     move-result p1
 
@@ -2745,13 +2741,13 @@
 
     sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v1, LA/l1;
+    new-instance v1, LD2/a;
 
     const/4 v2, 0x6
 
-    invoke-direct {v1, v2, p0, p1}, LA/l1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LD2/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method
@@ -2767,7 +2763,7 @@
 
     if-eq p1, p2, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
@@ -2782,14 +2778,13 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iput-boolean p2, p0, Lcom/android/camera/fragment/top/FragmentTopAlert;->mIsVideoRecording:Z
 
     invoke-virtual {p0, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->updateRecordingTimeStyle(Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2810,7 +2805,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->K()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->K()Z
 
     move-result v0
 
@@ -2837,13 +2832,13 @@
 
     invoke-virtual {p0, v2, p1, v3}, Lcom/android/camera/fragment/BaseFragment;->animateViews(IZLandroid/view/View;)V
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-boolean v2, LG7/c;->c:Z
+    sget-boolean v2, LI7/d;->c:Z
 
     if-nez v2, :cond_3
 
@@ -3012,18 +3007,18 @@
     const/4 v0, 0x1
 
     :goto_1
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     if-eqz p0, :cond_6
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, LV1/q;->d:Landroid/widget/LinearLayout;
+    iget-object v0, p0, LX1/s;->d:Landroid/widget/LinearLayout;
 
     goto :goto_2
 
     :cond_2
-    iget-object v0, p0, LV1/q;->c:Landroid/widget/LinearLayout;
+    iget-object v0, p0, LX1/s;->c:Landroid/widget/LinearLayout;
 
     :goto_2
     if-eqz v0, :cond_6
@@ -3040,7 +3035,7 @@
     move v2, v1
 
     :goto_3
-    iget v3, p0, LV1/q;->a:I
+    iget v3, p0, LX1/s;->a:I
 
     if-ge v2, v3, :cond_6
 
@@ -3050,15 +3045,15 @@
 
     check-cast v3, Landroid/widget/ImageView;
 
-    iget-object v4, p0, LV1/q;->b:Ljava/util/ArrayList;
+    iget-object v4, p0, LX1/s;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v4, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v4
 
-    check-cast v4, Lr2/f;
+    check-cast v4, Lt2/e;
 
-    iget v4, v4, Lr2/f;->c:I
+    iget v4, v4, Lt2/e;->c:I
 
     if-ne v4, p1, :cond_5
 
@@ -3099,10 +3094,10 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->showLeftPart(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     if-eqz v0, :cond_4
 
@@ -3119,9 +3114,9 @@
     move v1, v2
 
     :cond_1
-    invoke-virtual {v0, v1, v2}, LV1/q;->b(IZ)V
+    invoke-virtual {v0, v1, v2}, LX1/s;->b(IZ)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     if-eqz p1, :cond_3
@@ -3129,10 +3124,9 @@
     const/4 v1, 0x0
 
     :cond_3
-    invoke-virtual {v0, v1, v2}, LV1/q;->b(IZ)V
+    invoke-virtual {v0, v1, v2}, LX1/s;->b(IZ)V
 
     :cond_4
-    :goto_0
     return-void
 .end method
 
@@ -3159,9 +3153,9 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_0
 
@@ -3194,7 +3188,7 @@
 .method public updateConfigItem(I)V
     .locals 8
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     if-eqz p0, :cond_3
 
@@ -3214,19 +3208,19 @@
     move v1, v2
 
     :goto_0
-    iget v3, p0, LV1/q;->a:I
+    iget v3, p0, LX1/s;->a:I
 
     if-ge v2, v3, :cond_3
 
-    iget-object v3, p0, LV1/q;->b:Ljava/util/ArrayList;
+    iget-object v3, p0, LX1/s;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v3, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v3
 
-    check-cast v3, Lr2/f;
+    check-cast v3, Lt2/e;
 
-    iget v3, v3, Lr2/f;->c:I
+    iget v3, v3, Lt2/e;->c:I
 
     if-eqz v1, :cond_1
 
@@ -3234,7 +3228,7 @@
 
     if-ne v4, v3, :cond_1
 
-    iget-object v4, p0, LV1/q;->c:Landroid/widget/LinearLayout;
+    iget-object v4, p0, LX1/s;->c:Landroid/widget/LinearLayout;
 
     invoke-virtual {v4, v2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
@@ -3242,11 +3236,11 @@
 
     check-cast v4, Landroid/widget/ImageView;
 
-    sget-object v5, LY/d;->c:LY/d;
+    sget-object v5, La0/d;->c:La0/d;
 
     const v6, 0x7f060ab5
 
-    invoke-virtual {v5, v6, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v5, v6, v0}, La0/d;->a(IZ)I
 
     move-result v5
 
@@ -3254,7 +3248,7 @@
 
     invoke-virtual {v4, v5, v7}, Landroid/widget/ImageView;->setColorFilter(ILandroid/graphics/PorterDuff$Mode;)V
 
-    iget-object v4, p0, LV1/q;->d:Landroid/widget/LinearLayout;
+    iget-object v4, p0, LX1/s;->d:Landroid/widget/LinearLayout;
 
     invoke-virtual {v4, v2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
@@ -3262,9 +3256,9 @@
 
     check-cast v4, Landroid/widget/ImageView;
 
-    sget-object v5, LY/d;->c:LY/d;
+    sget-object v5, La0/d;->c:La0/d;
 
-    invoke-virtual {v5, v6, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v5, v6, v0}, La0/d;->a(IZ)I
 
     move-result v5
 
@@ -3273,9 +3267,9 @@
     :cond_1
     if-ne p1, v3, :cond_2
 
-    invoke-virtual {p0, v2}, LV1/q;->c(I)V
+    invoke-virtual {p0, v2}, LX1/s;->c(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     add-int/lit8 v2, v2, 0x1
@@ -3283,7 +3277,6 @@
     goto :goto_0
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
@@ -3315,9 +3308,9 @@
 
     invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_0
 
@@ -3344,7 +3337,7 @@
 .method public updateRecordingTimeStyle(Z)V
     .locals 5
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     const/4 v1, 0x1
 
@@ -3358,7 +3351,7 @@
 
     if-nez v3, :cond_1
 
-    sget-boolean v3, Ls0/e;->n:Z
+    sget-boolean v3, Lu0/d;->n:Z
 
     if-eqz v3, :cond_0
 
@@ -3374,7 +3367,7 @@
     move v3, v1
 
     :goto_1
-    invoke-virtual {v0, p1, v3}, LV1/q;->b(IZ)V
+    invoke-virtual {v0, p1, v3}, LX1/s;->b(IZ)V
 
     :cond_2
     const/4 v0, 0x0
@@ -3417,7 +3410,7 @@
 
     move-result-object p1
 
-    const v1, 0x7f080d86
+    const v1, 0x7f080d8a
 
     if-eqz p1, :cond_5
 
@@ -3449,7 +3442,7 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    goto :goto_3
+    return-void
 
     :cond_6
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mLeftTips:Landroid/widget/LinearLayout;
@@ -3462,7 +3455,7 @@
 
     if-eqz p1, :cond_7
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->K()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->K()Z
 
     move-result p1
 
@@ -3500,7 +3493,6 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/TextView;->setTextColor(I)V
 
-    :goto_3
     return-void
 .end method
 
@@ -3558,18 +3550,18 @@
     goto :goto_2
 
     :cond_2
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-boolean v0, LG7/c;->c:Z
+    sget-boolean v0, LI7/d;->c:Z
 
     invoke-direct {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->initPadOrFoldRotation(Z)V
 
     :goto_2
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LV1/q;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/FragmentMiShotTopAlert;->mExtraConfigContainer:LX1/s;
 
     if-eqz v0, :cond_5
 
@@ -3577,7 +3569,7 @@
 
     move-result-object v3
 
-    iget-object v4, v0, LV1/q;->c:Landroid/widget/LinearLayout;
+    iget-object v4, v0, LX1/s;->c:Landroid/widget/LinearLayout;
 
     if-eqz v4, :cond_5
 
@@ -3604,7 +3596,7 @@
     move-result v3
 
     :goto_3
-    iget v6, v0, LV1/q;->a:I
+    iget v6, v0, LX1/s;->a:I
 
     if-ge v1, v6, :cond_5
 
@@ -3612,7 +3604,7 @@
 
     const/4 v6, 0x5
 
-    invoke-static {v6}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v6}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object v7
 
@@ -3620,7 +3612,7 @@
 
     move-result v7
 
-    invoke-static {v6}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {v6}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object v6
 
@@ -3638,7 +3630,7 @@
 
     add-int v7, v4, v5
 
-    iget v8, v0, LV1/q;->a:I
+    iget v8, v0, LX1/s;->a:I
 
     div-int/lit8 v8, v8, 0x2
 
@@ -3665,7 +3657,7 @@
     move v6, v4
 
     :goto_4
-    iget-object v7, v0, LV1/q;->c:Landroid/widget/LinearLayout;
+    iget-object v7, v0, LX1/s;->c:Landroid/widget/LinearLayout;
 
     invoke-virtual {v7, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
@@ -3728,7 +3720,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->K()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->K()Z
 
     move-result p1
 
@@ -3754,7 +3746,7 @@
 
     if-eqz p1, :cond_1
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->K()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->K()Z
 
     move-result p1
 

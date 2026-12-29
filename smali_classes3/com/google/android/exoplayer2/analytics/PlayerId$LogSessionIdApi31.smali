@@ -32,7 +32,7 @@
 
     new-instance v0, Lcom/google/android/exoplayer2/analytics/PlayerId$LogSessionIdApi31;
 
-    invoke-static {}, Landroidx/core/view/j;->b()Landroid/media/metrics/LogSessionId;
+    invoke-static {}, Landroidx/appsearch/platformstorage/x;->b()Landroid/media/metrics/LogSessionId;
 
     move-result-object v1
 

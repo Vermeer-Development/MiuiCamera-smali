@@ -214,35 +214,35 @@
 
     invoke-direct/range {v2 .. v9}, Lcom/xiaomi/milab/videosdk/XmsAudioTrack;->nativeAppendAudioClipInAndOut(JLjava/lang/String;JJ)J
 
-    move-result-wide p1
+    move-result-wide p0
 
-    const-wide/16 p3, 0x0
+    const-wide/16 p2, 0x0
 
-    cmp-long p3, p1, p3
+    cmp-long p2, p0, p2
 
-    if-nez p3, :cond_1
+    if-nez p2, :cond_1
 
     return-object v1
 
     .line 8
     :cond_1
-    new-instance p3, Lcom/xiaomi/milab/videosdk/XmsAudioClip;
+    new-instance p2, Lcom/xiaomi/milab/videosdk/XmsAudioClip;
 
-    invoke-direct {p3, p0}, Lcom/xiaomi/milab/videosdk/XmsAudioClip;-><init>(Lcom/xiaomi/milab/videosdk/XmsAudioTrack;)V
+    invoke-direct {p2, v2}, Lcom/xiaomi/milab/videosdk/XmsAudioClip;-><init>(Lcom/xiaomi/milab/videosdk/XmsAudioTrack;)V
 
     .line 9
-    iput-wide p1, p3, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
+    iput-wide p0, p2, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
 
     .line 10
-    iget-object p0, p0, Lcom/xiaomi/milab/videosdk/XmsTrack;->clipHashMap:Ljava/util/HashMap;
+    iget-object p3, v2, Lcom/xiaomi/milab/videosdk/XmsTrack;->clipHashMap:Ljava/util/HashMap;
 
-    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p0, p1, p3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p3, p0, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    return-object p3
+    return-object p2
 
     :cond_2
     :goto_0
@@ -281,32 +281,32 @@
 
     invoke-direct/range {v2 .. v7}, Lcom/xiaomi/milab/videosdk/XmsAudioTrack;->nativeAppendAudioClipWithFps(JLjava/lang/String;D)J
 
-    move-result-wide p1
+    move-result-wide p0
 
-    const-wide/16 v2, 0x0
+    const-wide/16 p2, 0x0
 
-    cmp-long p3, p1, v2
+    cmp-long p2, p0, p2
 
-    if-nez p3, :cond_1
+    if-nez p2, :cond_1
 
     return-object v1
 
     :cond_1
-    new-instance p3, Lcom/xiaomi/milab/videosdk/XmsAudioClip;
+    new-instance p2, Lcom/xiaomi/milab/videosdk/XmsAudioClip;
 
-    invoke-direct {p3, p0}, Lcom/xiaomi/milab/videosdk/XmsAudioClip;-><init>(Lcom/xiaomi/milab/videosdk/XmsAudioTrack;)V
+    invoke-direct {p2, v2}, Lcom/xiaomi/milab/videosdk/XmsAudioClip;-><init>(Lcom/xiaomi/milab/videosdk/XmsAudioTrack;)V
 
-    iput-wide p1, p3, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
+    iput-wide p0, p2, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
 
-    iget-object p0, p0, Lcom/xiaomi/milab/videosdk/XmsTrack;->clipHashMap:Ljava/util/HashMap;
+    iget-object p3, v2, Lcom/xiaomi/milab/videosdk/XmsTrack;->clipHashMap:Ljava/util/HashMap;
 
-    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p0, p1, p3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p3, p0, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    return-object p3
+    return-object p2
 
     :cond_2
     :goto_0
@@ -345,32 +345,32 @@
 
     invoke-direct/range {v2 .. v7}, Lcom/xiaomi/milab/videosdk/XmsAudioTrack;->nativeAppendPreviewAudioClipWithFps(JLjava/lang/String;D)J
 
-    move-result-wide p1
+    move-result-wide p0
 
-    const-wide/16 v2, 0x0
+    const-wide/16 p2, 0x0
 
-    cmp-long p3, p1, v2
+    cmp-long p2, p0, p2
 
-    if-nez p3, :cond_1
+    if-nez p2, :cond_1
 
     return-object v1
 
     :cond_1
-    new-instance p3, Lcom/xiaomi/milab/videosdk/XmsAudioClip;
+    new-instance p2, Lcom/xiaomi/milab/videosdk/XmsAudioClip;
 
-    invoke-direct {p3, p0}, Lcom/xiaomi/milab/videosdk/XmsAudioClip;-><init>(Lcom/xiaomi/milab/videosdk/XmsAudioTrack;)V
+    invoke-direct {p2, v2}, Lcom/xiaomi/milab/videosdk/XmsAudioClip;-><init>(Lcom/xiaomi/milab/videosdk/XmsAudioTrack;)V
 
-    iput-wide p1, p3, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
+    iput-wide p0, p2, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
 
-    iget-object p0, p0, Lcom/xiaomi/milab/videosdk/XmsTrack;->clipHashMap:Ljava/util/HashMap;
+    iget-object p3, v2, Lcom/xiaomi/milab/videosdk/XmsTrack;->clipHashMap:Ljava/util/HashMap;
 
-    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p0, p1, p3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p3, p0, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    return-object p3
+    return-object p2
 
     :cond_2
     :goto_0
@@ -824,30 +824,30 @@
 
     invoke-direct/range {v2 .. v9}, Lcom/xiaomi/milab/videosdk/XmsAudioTrack;->nativeSetAudioTransition(JIJLjava/lang/String;Ljava/lang/String;)J
 
-    move-result-wide p1
+    move-result-wide p0
 
-    const-wide/16 p3, 0x0
+    const-wide/16 p2, 0x0
 
-    cmp-long p3, p1, p3
+    cmp-long p2, p0, p2
 
-    if-nez p3, :cond_3
+    if-nez p2, :cond_3
 
     return-object v1
 
     :cond_3
-    new-instance p3, Lcom/xiaomi/milab/videosdk/XmsAudioTransition;
+    new-instance p2, Lcom/xiaomi/milab/videosdk/XmsAudioTransition;
 
-    invoke-direct {p3, p0}, Lcom/xiaomi/milab/videosdk/XmsAudioTransition;-><init>(Lcom/xiaomi/milab/videosdk/XmsTrack;)V
+    invoke-direct {p2, v2}, Lcom/xiaomi/milab/videosdk/XmsAudioTransition;-><init>(Lcom/xiaomi/milab/videosdk/XmsTrack;)V
 
-    iput-wide p1, p3, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
+    iput-wide p0, p2, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
 
-    iget-object p0, p0, Lcom/xiaomi/milab/videosdk/XmsTrack;->audioTransitionHashMap:Ljava/util/HashMap;
+    iget-object p3, v2, Lcom/xiaomi/milab/videosdk/XmsTrack;->audioTransitionHashMap:Ljava/util/HashMap;
 
-    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {p0, p1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p0, p1, p3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p3, p0, p2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    return-object p3
+    return-object p2
 .end method

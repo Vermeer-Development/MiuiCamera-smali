@@ -83,7 +83,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_0
     :try_start_1
@@ -173,7 +173,7 @@
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_0
 
-    return-void
+    goto :goto_3
 
     :goto_2
     if-eqz p0, :cond_2
@@ -198,9 +198,10 @@
 
     monitor-exit v0
 
+    :goto_3
     return-void
 
-    :goto_3
+    :goto_4
     monitor-exit v0
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_0

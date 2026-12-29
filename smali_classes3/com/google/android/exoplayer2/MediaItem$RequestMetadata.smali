@@ -74,11 +74,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/MediaItem$RequestMetadata;->EMPTY:Lcom/google/android/exoplayer2/MediaItem$RequestMetadata;
 
-    new-instance v0, LVa/a;
+    new-instance v0, LC/P;
 
     const/16 v1, 0xb
 
-    invoke-direct {v0, v1}, LVa/a;-><init>(I)V
+    invoke-direct {v0, v1}, LC/P;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/MediaItem$RequestMetadata;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -263,13 +263,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public hashCode()I

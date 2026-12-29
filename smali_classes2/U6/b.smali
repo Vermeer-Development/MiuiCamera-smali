@@ -1,45 +1,65 @@
-.class public interface abstract annotation LU6/b;
+.class public final LU6/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/lang/annotation/Annotation;
+
+# static fields
+.field public static final a:LU6/o;
+
+.field public static final b:Ljava/lang/ThreadLocal;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/lang/ThreadLocal<",
+            "Ljava/lang/ref/SoftReference<",
+            "LU6/a;",
+            ">;>;"
+        }
+    .end annotation
+.end field
 
 
-# annotations
-.annotation system Ldalvik/annotation/AnnotationDefault;
-    value = .subannotation LU6/b;
-        attrs = {}
-        prepend = false
-        props = {}
-    .end subannotation
-.end annotation
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
 
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LU6/b$b;,
-        LU6/b$a;
-    }
-.end annotation
+    :try_start_0
+    const-string/jumbo v0, "true"
 
-.annotation runtime Ljava/lang/annotation/Retention;
-    value = .enum Ljava/lang/annotation/RetentionPolicy;->RUNTIME:Ljava/lang/annotation/RetentionPolicy;
-.end annotation
+    const-string v1, "com.fasterxml.jackson.core.util.BufferRecyclers.trackReusableBuffers"
 
-.annotation runtime Ljava/lang/annotation/Target;
-    value = {
-        .enum Ljava/lang/annotation/ElementType;->ANNOTATION_TYPE:Ljava/lang/annotation/ElementType;,
-        .enum Ljava/lang/annotation/ElementType;->TYPE:Ljava/lang/annotation/ElementType;
-    }
-.end annotation
+    invoke-static {v1}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
 
+    move-result-object v1
 
-# virtual methods
-.method public abstract attrs()[LU6/b$a;
-.end method
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-.method public abstract prepend()Z
-.end method
+    move-result v0
+    :try_end_0
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
 
-.method public abstract props()[LU6/b$b;
+    goto :goto_0
+
+    :catch_0
+    const/4 v0, 0x0
+
+    :goto_0
+    if-eqz v0, :cond_0
+
+    sget-object v0, LU6/o$a;->a:LU6/o;
+
+    goto :goto_1
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_1
+    sput-object v0, LU6/b;->a:LU6/o;
+
+    new-instance v0, Ljava/lang/ThreadLocal;
+
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
+
+    sput-object v0, LU6/b;->b:Ljava/lang/ThreadLocal;
+
+    return-void
 .end method

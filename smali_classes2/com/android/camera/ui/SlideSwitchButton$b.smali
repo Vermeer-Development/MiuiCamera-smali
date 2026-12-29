@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract Z5(ILjava/lang/String;Ljava/lang/String;)V
+.method public abstract g6(ILjava/lang/String;Ljava/lang/String;)V
 .end method
 
 .method public abstract s()Z

@@ -22,14 +22,8 @@
 
 # static fields
 .field private static zza:Lcom/google/android/gms/common/GoogleSignatureVerifier;
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
-.end field
 
 .field private static volatile zzb:Ljava/util/Set;
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
-.end field
 
 
 # instance fields
@@ -116,8 +110,6 @@
 
 .method public static final varargs zza(Landroid/content/pm/PackageInfo;[Lcom/google/android/gms/common/zzj;)Lcom/google/android/gms/common/zzj;
     .locals 3
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
 
     iget-object v0, p0, Landroid/content/pm/PackageInfo;->signatures:[Landroid/content/pm/Signature;
 
@@ -288,10 +280,6 @@
 
 .method private final zzc(Ljava/lang/String;ZZ)Lcom/google/android/gms/common/zzx;
     .locals 5
-    .param p1    # Ljava/lang/String;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "PackageManagerGetSignatures"
@@ -533,10 +521,6 @@
 
 .method public isPackageGoogleSigned(Ljava/lang/String;)Z
     .locals 1
-    .param p1    # Ljava/lang/String;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
     .annotation build Lcom/google/android/gms/common/annotation/KeepForSdk;
     .end annotation
 

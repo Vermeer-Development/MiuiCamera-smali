@@ -110,7 +110,7 @@
 .end method
 
 .method public final createRendererException(Ljava/lang/Throwable;Lcom/google/android/exoplayer2/Format;ZI)Lcom/google/android/exoplayer2/ExoPlaybackException;
-    .locals 9
+    .locals 8
     .param p2    # Lcom/google/android/exoplayer2/Format;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -128,43 +128,45 @@
     .line 3
     iput-boolean v0, p0, Lcom/google/android/exoplayer2/BaseRenderer;->throwRendererExceptionIsExecuting:Z
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     .line 4
     :try_start_0
     invoke-interface {p0, p2}, Lcom/google/android/exoplayer2/RendererCapabilities;->supportsFormat(Lcom/google/android/exoplayer2/Format;)I
 
-    move-result v1
+    move-result v0
 
-    invoke-static {v1}, Lcom/google/android/exoplayer2/RendererCapabilities;->getFormatSupport(I)I
+    invoke-static {v0}, Lcom/google/android/exoplayer2/RendererCapabilities;->getFormatSupport(I)I
 
-    move-result v1
+    move-result v0
     :try_end_0
     .catch Lcom/google/android/exoplayer2/ExoPlaybackException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 5
-    iput-boolean v0, p0, Lcom/google/android/exoplayer2/BaseRenderer;->throwRendererExceptionIsExecuting:Z
+    iput-boolean v1, p0, Lcom/google/android/exoplayer2/BaseRenderer;->throwRendererExceptionIsExecuting:Z
 
     :goto_0
-    move v6, v1
+    move v5, v0
 
     goto :goto_1
 
     :catchall_0
-    move-exception p1
+    move-exception v0
 
-    iput-boolean v0, p0, Lcom/google/android/exoplayer2/BaseRenderer;->throwRendererExceptionIsExecuting:Z
+    move-object p1, v0
+
+    iput-boolean v1, p0, Lcom/google/android/exoplayer2/BaseRenderer;->throwRendererExceptionIsExecuting:Z
 
     .line 6
     throw p1
 
     .line 7
     :catch_0
-    iput-boolean v0, p0, Lcom/google/android/exoplayer2/BaseRenderer;->throwRendererExceptionIsExecuting:Z
+    iput-boolean v1, p0, Lcom/google/android/exoplayer2/BaseRenderer;->throwRendererExceptionIsExecuting:Z
 
     :cond_0
-    const/4 v1, 0x4
+    const/4 v0, 0x4
 
     goto :goto_0
 
@@ -172,22 +174,22 @@
     :goto_1
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Renderer;->getName()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v2
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/BaseRenderer;->getIndex()I
 
-    move-result v4
+    move-result v3
 
-    move-object v2, p1
+    move-object v1, p1
 
-    move-object v5, p2
+    move-object v4, p2
 
-    move v7, p3
+    move v6, p3
 
-    move v8, p4
+    move v7, p4
 
     .line 9
-    invoke-static/range {v2 .. v8}, Lcom/google/android/exoplayer2/ExoPlaybackException;->createForRenderer(Ljava/lang/Throwable;Ljava/lang/String;ILcom/google/android/exoplayer2/Format;IZI)Lcom/google/android/exoplayer2/ExoPlaybackException;
+    invoke-static/range {v1 .. v7}, Lcom/google/android/exoplayer2/ExoPlaybackException;->createForRenderer(Ljava/lang/Throwable;Ljava/lang/String;ILcom/google/android/exoplayer2/Format;IZI)Lcom/google/android/exoplayer2/ExoPlaybackException;
 
     move-result-object p0
 
@@ -233,42 +235,34 @@
 .end method
 
 .method public final enable(Lcom/google/android/exoplayer2/RendererConfiguration;[Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/source/SampleStream;JZZJJ)V
-    .locals 9
+    .locals 7
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/ExoPlaybackException;
         }
     .end annotation
 
-    move-object v7, p0
+    iget v1, p0, Lcom/google/android/exoplayer2/BaseRenderer;->state:I
 
-    move v8, p6
+    const/4 v2, 0x1
 
-    iget v0, v7, Lcom/google/android/exoplayer2/BaseRenderer;->state:I
+    if-nez v1, :cond_0
 
-    const/4 v1, 0x1
-
-    if-nez v0, :cond_0
-
-    move v0, v1
+    move v1, v2
 
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     :goto_0
-    invoke-static {v0}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
+    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
-    move-object v0, p1
+    iput-object p1, p0, Lcom/google/android/exoplayer2/BaseRenderer;->configuration:Lcom/google/android/exoplayer2/RendererConfiguration;
 
-    iput-object v0, v7, Lcom/google/android/exoplayer2/BaseRenderer;->configuration:Lcom/google/android/exoplayer2/RendererConfiguration;
+    iput v2, p0, Lcom/google/android/exoplayer2/BaseRenderer;->state:I
 
-    iput v1, v7, Lcom/google/android/exoplayer2/BaseRenderer;->state:I
-
-    move/from16 v0, p7
-
-    invoke-virtual {p0, p6, v0}, Lcom/google/android/exoplayer2/BaseRenderer;->onEnabled(ZZ)V
+    invoke-virtual {p0, p6, p7}, Lcom/google/android/exoplayer2/BaseRenderer;->onEnabled(ZZ)V
 
     move-object v0, p0
 
@@ -276,13 +270,11 @@
 
     move-object v2, p3
 
-    move-wide/from16 v3, p8
+    move-wide v3, p8
 
     move-wide/from16 v5, p10
 
     invoke-virtual/range {v0 .. v6}, Lcom/google/android/exoplayer2/BaseRenderer;->replaceStream([Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/source/SampleStream;JJ)V
-
-    move-wide v0, p4
 
     invoke-direct {p0, p4, p5, p6}, Lcom/google/android/exoplayer2/BaseRenderer;->resetPosition(JZ)V
 
@@ -437,12 +429,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -475,7 +466,7 @@
 
     iget-boolean p0, p0, Lcom/google/android/exoplayer2/BaseRenderer;->streamIsFinal:Z
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/BaseRenderer;->stream:Lcom/google/android/exoplayer2/source/SampleStream;
@@ -490,7 +481,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -610,13 +600,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, -0x3
+    const/4 p0, -0x3
 
-    :goto_0
-    return v0
+    return p0
 
     :cond_1
     iget-wide v0, p2, Lcom/google/android/exoplayer2/decoder/DecoderInputBuffer;->timeUs:J
@@ -635,7 +624,7 @@
 
     iput-wide p1, p0, Lcom/google/android/exoplayer2/BaseRenderer;->readingPositionUs:J
 
-    goto :goto_1
+    return p3
 
     :cond_2
     const/4 p2, -0x5
@@ -679,7 +668,6 @@
     iput-object p0, p1, Lcom/google/android/exoplayer2/FormatHolder;->format:Lcom/google/android/exoplayer2/Format;
 
     :cond_3
-    :goto_1
     return p3
 .end method
 

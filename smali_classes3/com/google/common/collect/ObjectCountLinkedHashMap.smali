@@ -233,12 +233,11 @@
 
     iput p1, p0, Lcom/google/common/collect/ObjectCountLinkedHashMap;->lastEntry:I
 
-    goto :goto_1
+    return-void
 
     :cond_1
     invoke-direct {p0, p2, p1}, Lcom/google/common/collect/ObjectCountLinkedHashMap;->setPredecessor(II)V
 
-    :goto_1
     return-void
 .end method
 
@@ -409,7 +408,7 @@
 
     if-ne p1, p0, :cond_0
 
-    move p1, p2
+    return p2
 
     :cond_0
     return p1

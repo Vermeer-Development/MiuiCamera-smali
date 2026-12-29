@@ -3,34 +3,32 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroidx/core/view/KeyEventDispatcher$Component;
+.implements Landroid/window/OnBackInvokedCallback;
 
 
 # instance fields
-.field public final synthetic a:Landroidx/appcompat/app/AppCompatDialog;
+.field public final synthetic a:Landroidx/appcompat/app/AppCompatDelegateImpl;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/appcompat/app/AppCompatDialog;)V
+.method public synthetic constructor <init>(Landroidx/appcompat/app/AppCompatDelegateImpl;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/appcompat/app/g;->a:Landroidx/appcompat/app/AppCompatDialog;
+    iput-object p1, p0, Landroidx/appcompat/app/g;->a:Landroidx/appcompat/app/AppCompatDelegateImpl;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final superDispatchKeyEvent(Landroid/view/KeyEvent;)Z
+.method public final onBackInvoked()V
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/app/g;->a:Landroidx/appcompat/app/AppCompatDialog;
+    iget-object p0, p0, Landroidx/appcompat/app/g;->a:Landroidx/appcompat/app/AppCompatDelegateImpl;
 
-    invoke-virtual {p0, p1}, Landroidx/appcompat/app/AppCompatDialog;->superDispatchKeyEvent(Landroid/view/KeyEvent;)Z
+    invoke-virtual {p0}, Landroidx/appcompat/app/AppCompatDelegateImpl;->onBackPressed()Z
 
-    move-result p0
-
-    return p0
+    return-void
 .end method

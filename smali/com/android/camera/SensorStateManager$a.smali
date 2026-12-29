@@ -45,7 +45,7 @@
 
     iget-object p0, p0, Lcom/android/camera/SensorStateManager$a;->a:Lcom/android/camera/SensorStateManager;
 
-    iget-object p0, p0, Lcom/android/camera/SensorStateManager;->e0:Ljava/util/HashSet;
+    iget-object p0, p0, Lcom/android/camera/SensorStateManager;->d0:Ljava/util/HashSet;
 
     invoke-virtual {p0}, Ljava/util/HashSet;->iterator()Ljava/util/Iterator;
 

@@ -45,7 +45,7 @@
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 1
+    .locals 2
 
     .line 1
     const-string v0, "context"
@@ -54,13 +54,15 @@
 
     const/16 v0, 0xc
 
-    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmProviderPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    const/4 v1, 0x0
+
+    invoke-direct {p0, p1, p2, v0, v1}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmProviderPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 2
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .locals 0
 
     and-int/lit8 p3, p3, 0x2
 
@@ -68,18 +70,18 @@
 
     const/4 p2, 0x0
 
-    :cond_0
-    const p3, 0x7f04068e
-
-    const/4 v0, 0x0
-
     .line 2
-    const-string v1, "context"
+    :cond_0
+    const-string p3, "context"
 
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 p3, 0x0
+
+    const p4, 0x7f040690
 
     .line 3
-    invoke-direct {p0, p1, p2, v0, p3}, Lmiuix/preference/BasePreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lmiuix/preference/BasePreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     const p1, 0x7f0e0327
 
@@ -114,9 +116,9 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmProviderPreference;->f:Landroid/widget/TextView;
 
-    sget-object p1, Lx9/H;->a:Lx9/H;
+    sget-object p1, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {p1}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {p1}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p1
 
@@ -124,13 +126,15 @@
 
     if-eqz p1, :cond_2
 
-    invoke-virtual {p1}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {p1}, Lcom/xiaomi/cam/watermark/b;->p()LJc/a;
 
     move-result-object v1
 
-    iget-object v1, v1, LHc/a;->c:LKc/a;
+    invoke-virtual {v1}, LJc/a;->w()LMc/a;
 
-    iget-object v1, v1, LKc/a;->f:Ljava/lang/String;
+    move-result-object v1
+
+    iget-object v1, v1, LMc/a;->f:Ljava/lang/String;
 
     if-eqz v1, :cond_1
 
@@ -148,11 +152,11 @@
     goto :goto_1
 
     :cond_0
-    invoke-virtual {p1}, Lcom/xiaomi/cam/watermark/b;->D()Lx9/L;
+    invoke-virtual {p1}, Lcom/xiaomi/cam/watermark/b;->G()Ly9/K;
 
     move-result-object p1
 
-    invoke-virtual {p1, v1}, Lx9/L;->a(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p1, v1}, Ly9/K;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -184,7 +188,7 @@
 
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_3
+    return-void
 
     :cond_4
     :goto_2
@@ -197,6 +201,5 @@
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
     :cond_5
-    :goto_3
     return-void
 .end method

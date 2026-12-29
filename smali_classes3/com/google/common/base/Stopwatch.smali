@@ -94,7 +94,7 @@
     return-object p0
 
     :pswitch_3
-    const-string/jumbo p0, "s"
+    const-string p0, "s"
 
     return-object p0
 
@@ -112,6 +112,8 @@
     const-string p0, "ns"
 
     return-object p0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -286,12 +288,11 @@
 
     add-long/2addr v0, v2
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget-wide v0, p0, Lcom/google/common/base/Stopwatch;->elapsedNanos:J
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -424,27 +425,27 @@
 
     div-double/2addr v0, v2
 
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
     invoke-static {v0, v1}, Lcom/google/common/base/Platform;->formatCompact4Digits(D)Ljava/lang/String;
 
     move-result-object v0
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, " "
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-static {p0}, Lcom/google/common/base/Stopwatch;->abbreviate(Ljava/util/concurrent/TimeUnit;)Ljava/lang/String;
 
     move-result-object p0
 
-    const/4 v1, 0x1
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v1, v0}, LA/S;->d(ILjava/lang/String;)I
-
-    move-result v1
-
-    invoke-static {v1, p0}, LA/S;->d(ILjava/lang/String;)I
-
-    move-result v1
-
-    const-string v2, " "
-
-    invoke-static {v1, v0, v2, p0}, LA/H2;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

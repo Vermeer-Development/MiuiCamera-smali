@@ -1,107 +1,95 @@
 .class public final LO/e;
-.super LO/c;
+.super Landroid/animation/AnimatorListenerAdapter;
 .source "SourceFile"
 
 
 # instance fields
-.field public h:F
+.field public final synthetic a:I
 
-.field public i:F
+.field public final synthetic b:Ljava/util/ArrayList;
 
-.field public j:F
-
-.field public k:F
-
-.field public l:Lij/g;
+.field public final synthetic c:LO/f;
 
 
 # direct methods
-.method public constructor <init>(Landroid/widget/FrameLayout;)V
+.method public constructor <init>(LO/f;ILjava/util/ArrayList;)V
     .locals 0
 
-    invoke-direct {p0, p1}, LO/c;-><init>(Landroid/view/View;)V
+    iput-object p1, p0, LO/e;->c:LO/f;
 
-    const/high16 p1, -0x40800000    # -1.0f
+    iput p2, p0, LO/e;->a:I
 
-    iput p1, p0, LO/e;->h:F
+    iput-object p3, p0, LO/e;->b:Ljava/util/ArrayList;
 
-    iput p1, p0, LO/e;->i:F
-
-    iput p1, p0, LO/e;->j:F
-
-    iput p1, p0, LO/e;->k:F
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Landroidx/core/view/ViewPropertyAnimatorCompat;
-    .locals 5
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
+    .locals 2
 
-    iget-object v0, p0, LO/c;->a:Landroid/view/View;
+    invoke-virtual {p0, p1}, LO/e;->onAnimationEnd(Landroid/animation/Animator;)V
 
-    invoke-static {v0}, Landroidx/core/view/ViewCompat;->animate(Landroid/view/View;)Landroidx/core/view/ViewPropertyAnimatorCompat;
+    iget-object p1, p0, LO/e;->c:LO/f;
 
-    move-result-object v1
+    iget v0, p0, LO/e;->a:I
 
-    iget v2, p0, LO/e;->h:F
+    iput v0, p1, LO/f;->i:I
 
-    const/high16 v3, -0x40800000    # -1.0f
+    iget-object p0, p0, LO/e;->b:Ljava/util/ArrayList;
 
-    cmpl-float v4, v2, v3
+    invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    if-nez v4, :cond_0
-
-    iget v4, p0, LO/e;->i:F
-
-    cmpl-float v4, v4, v3
-
-    if-eqz v4, :cond_1
+    move-result-object p0
 
     :cond_0
-    invoke-virtual {v0, v2}, Landroid/view/View;->setScaleX(F)V
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
-    iget v2, p0, LO/e;->i:F
+    move-result p1
 
-    invoke-virtual {v1, v2}, Landroidx/core/view/ViewPropertyAnimatorCompat;->scaleX(F)Landroidx/core/view/ViewPropertyAnimatorCompat;
+    if-eqz p1, :cond_1
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/view/View;
+
+    if-eqz p1, :cond_0
+
+    int-to-float v1, v0
+
+    invoke-virtual {p1, v1}, Landroid/view/View;->setRotation(F)V
+
+    goto :goto_0
 
     :cond_1
-    iget v2, p0, LO/e;->j:F
+    return-void
+.end method
 
-    cmpl-float v4, v2, v3
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 0
 
-    if-nez v4, :cond_2
+    iget-object p0, p0, LO/e;->c:LO/f;
 
-    iget v4, p0, LO/e;->k:F
+    iget-object p1, p0, LO/f;->g:Landroid/animation/ValueAnimator;
 
-    cmpl-float v3, v4, v3
+    if-eqz p1, :cond_0
 
-    if-eqz v3, :cond_3
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->removeAllUpdateListeners()V
 
-    :cond_2
-    invoke-virtual {v0, v2}, Landroid/view/View;->setScaleY(F)V
+    iget-object p1, p0, LO/f;->g:Landroid/animation/ValueAnimator;
 
-    iget v0, p0, LO/e;->k:F
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->removeAllListeners()V
 
-    invoke-virtual {v1, v0}, Landroidx/core/view/ViewPropertyAnimatorCompat;->scaleY(F)Landroidx/core/view/ViewPropertyAnimatorCompat;
+    const/4 p1, 0x0
 
-    :cond_3
-    iget v0, p0, LO/c;->c:I
+    iput-object p1, p0, LO/f;->g:Landroid/animation/ValueAnimator;
 
-    if-lez v0, :cond_4
-
-    int-to-long v2, v0
-
-    invoke-virtual {v1, v2, v3}, Landroidx/core/view/ViewPropertyAnimatorCompat;->setDuration(J)Landroidx/core/view/ViewPropertyAnimatorCompat;
-
-    :cond_4
-    iget-object p0, p0, LO/e;->l:Lij/g;
-
-    if-eqz p0, :cond_5
-
-    invoke-virtual {v1, p0}, Landroidx/core/view/ViewPropertyAnimatorCompat;->setInterpolator(Landroid/view/animation/Interpolator;)Landroidx/core/view/ViewPropertyAnimatorCompat;
-
-    :cond_5
-    return-object v1
+    :cond_0
+    return-void
 .end method

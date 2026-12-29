@@ -37,9 +37,7 @@
     return-object p0
 
     :pswitch_0
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     return-object p0
 

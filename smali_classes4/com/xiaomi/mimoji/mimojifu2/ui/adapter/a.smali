@@ -1,5 +1,5 @@
 .class public final Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/a;
-.super LGd/a;
+.super LId/a;
 .source "SourceFile"
 
 
@@ -17,7 +17,7 @@
 
     iput p2, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/a;->c:I
 
-    invoke-direct {p0}, LGd/a;-><init>()V
+    invoke-direct {p0}, LId/a;-><init>()V
 
     return-void
 .end method
@@ -41,17 +41,17 @@
 
     invoke-virtual {v0, p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(I)V
 
-    iget-object p0, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/EmoticonAdapter;->e:LA3/g2;
+    iget-object p0, v0, Lcom/xiaomi/mimoji/mimojifu2/ui/adapter/EmoticonAdapter;->e:LAc/q;
 
     if-eqz p0, :cond_0
 
     sget-object v0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Emoticon;->C:Lio/reactivex/disposables/CompositeDisposable;
 
-    iget-object p0, p0, LA3/g2;->b:Ljava/lang/Object;
+    iget-object p0, p0, LAc/q;->a:Ljava/lang/Object;
 
     check-cast p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Emoticon;
 
-    invoke-virtual {p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Emoticon;->Pd()V
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Emoticon;->Rd()V
 
     :cond_0
     return-void

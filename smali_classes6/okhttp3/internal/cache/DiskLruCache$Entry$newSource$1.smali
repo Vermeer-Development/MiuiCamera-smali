@@ -20,7 +20,7 @@
     d2 = {
         "okhttp3/internal/cache/DiskLruCache$Entry$newSource$1",
         "Lokio/ForwardingSource;",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "",
@@ -116,13 +116,13 @@
 
     :cond_0
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     monitor-exit v0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit v0
@@ -130,6 +130,5 @@
     throw p0
 
     :cond_1
-    :goto_2
     return-void
 .end method

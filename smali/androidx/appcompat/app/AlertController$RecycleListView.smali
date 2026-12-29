@@ -73,45 +73,50 @@
 .method public setHasDecor(ZZ)V
     .locals 2
 
-    if-eqz p2, :cond_0
+    if-eqz p2, :cond_1
 
-    if-nez p1, :cond_3
+    if-nez p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-virtual {p0}, Landroid/view/View;->getPaddingLeft()I
 
     move-result v0
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_2
 
     invoke-virtual {p0}, Landroid/view/View;->getPaddingTop()I
 
     move-result p1
 
-    goto :goto_0
+    goto :goto_1
 
-    :cond_1
+    :cond_2
     iget p1, p0, Landroidx/appcompat/app/AlertController$RecycleListView;->mPaddingTopNoTitle:I
 
-    :goto_0
+    :goto_1
     invoke-virtual {p0}, Landroid/view/View;->getPaddingRight()I
 
     move-result v1
 
-    if-eqz p2, :cond_2
+    if-eqz p2, :cond_3
 
     invoke-virtual {p0}, Landroid/view/View;->getPaddingBottom()I
 
     move-result p2
 
-    goto :goto_1
-
-    :cond_2
-    iget p2, p0, Landroidx/appcompat/app/AlertController$RecycleListView;->mPaddingBottomNoButtons:I
-
-    :goto_1
-    invoke-virtual {p0, v0, p1, v1, p2}, Landroid/view/View;->setPadding(IIII)V
+    goto :goto_2
 
     :cond_3
+    iget p2, p0, Landroidx/appcompat/app/AlertController$RecycleListView;->mPaddingBottomNoButtons:I
+
+    :goto_2
+    invoke-virtual {p0, v0, p1, v1, p2}, Landroid/view/View;->setPadding(IIII)V
+
     return-void
 .end method

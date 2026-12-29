@@ -85,7 +85,7 @@
 
 # virtual methods
 .method public final createAndOpen(Ljava/lang/String;)Ljava/lang/Object;
-    .locals 2
+    .locals 3
 
     const-string v0, "closer"
 
@@ -97,8 +97,12 @@
 
     if-eqz v0, :cond_0
 
+    const/4 v2, 0x0
+
     :try_start_0
-    invoke-virtual {v0, v1, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v2, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -122,7 +126,9 @@
 .end method
 
 .method public final warnIfOpen(Ljava/lang/Object;)Z
-    .locals 1
+    .locals 2
+
+    const/4 v0, 0x0
 
     if-eqz p1, :cond_0
 
@@ -131,20 +137,17 @@
 
     invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    const/4 v0, 0x0
+    new-array v1, v0, [Ljava/lang/Object;
 
-    invoke-virtual {p0, p1, v0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :catch_0
     :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
+    return v0
 .end method

@@ -148,7 +148,7 @@
 
     const/4 v3, 0x1
 
-    invoke-static {v1, v2, v3}, LQg/l;->B(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v1, v2, v3}, LTg/l;->q(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v2
 
@@ -167,7 +167,7 @@
     :cond_0
     const-string v2, "Expires"
 
-    invoke-static {v1, v2, v3}, LQg/l;->B(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v1, v2, v3}, LTg/l;->q(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v2
 
@@ -184,7 +184,7 @@
     :cond_1
     const-string v2, "Last-Modified"
 
-    invoke-static {v1, v2, v3}, LQg/l;->B(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v1, v2, v3}, LTg/l;->q(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v2
 
@@ -203,7 +203,7 @@
     :cond_2
     const-string v2, "ETag"
 
-    invoke-static {v1, v2, v3}, LQg/l;->B(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v1, v2, v3}, LTg/l;->q(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v2
 
@@ -216,7 +216,7 @@
     :cond_3
     const-string v2, "Age"
 
-    invoke-static {v1, v2, v3}, LQg/l;->B(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v1, v2, v3}, LTg/l;->q(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v1
 
@@ -704,7 +704,7 @@
 
     if-lez p0, :cond_3
 
-    move-wide v2, v0
+    return-wide v0
 
     :cond_3
     return-wide v2
@@ -776,7 +776,9 @@
 
     int-to-long v2, p0
 
-    div-long v2, v0, v2
+    div-long/2addr v0, v2
+
+    return-wide v0
 
     :cond_7
     return-wide v2
@@ -806,13 +808,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -841,12 +842,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

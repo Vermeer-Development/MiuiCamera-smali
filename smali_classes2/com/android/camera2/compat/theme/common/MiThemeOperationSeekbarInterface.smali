@@ -104,10 +104,10 @@
     return p0
 .end method
 
-.method public static synthetic access$setSeekbarButtonBackground$jd(Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;Lcom/android/camera/ui/ColorImageView;Ls5/a;)V
+.method public static synthetic access$setSeekbarButtonBackground$jd(Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;Lcom/android/camera/ui/ColorImageView;Lu5/a;)V
     .locals 0
 
-    invoke-super {p0, p1, p2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->setSeekbarButtonBackground(Lcom/android/camera/ui/ColorImageView;Ls5/a;)V
+    invoke-super {p0, p1, p2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->setSeekbarButtonBackground(Lcom/android/camera/ui/ColorImageView;Lu5/a;)V
 
     return-void
 .end method
@@ -122,28 +122,28 @@
 
 
 # virtual methods
-.method public abstract getApertureSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)Lcom/android/camera/ui/M;
+.method public abstract getApertureSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)Lcom/android/camera/ui/M;
 .end method
 
-.method public abstract getApertureSeekbarAdapter1(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)Lcom/android/camera/ui/M;
+.method public abstract getApertureSeekbarAdapter1(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)Lcom/android/camera/ui/M;
 .end method
 
-.method public abstract getBeautyLevelSeekbarAdapter(Landroid/content/Context;Ljava/lang/String;Li2/l;)Lcom/android/camera/ui/M;
+.method public abstract getBeautyLevelSeekbarAdapter(Landroid/content/Context;Ljava/lang/String;Lk2/p;)Lcom/android/camera/ui/M;
 .end method
 
-.method public abstract getDepthSeekbarAdapter(Landroid/content/Context;Lb0/f0;ILi2/l;)Lcom/android/camera/ui/M;
+.method public abstract getDepthSeekbarAdapter(Landroid/content/Context;Ld0/d0;ILk2/p;)Lcom/android/camera/ui/M;
 .end method
 
-.method public abstract getExtraHorizontalSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)Lcom/android/camera/ui/M;
+.method public abstract getExtraHorizontalSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)Lcom/android/camera/ui/M;
 .end method
 
-.method public abstract getExtraSliderAudioAdapter(Landroid/content/Context;Ljava/lang/String;Li2/l;)Lcom/android/camera/ui/M;
+.method public abstract getExtraSliderAudioAdapter(Landroid/content/Context;Ljava/lang/String;Lk2/p;)Lcom/android/camera/ui/M;
 .end method
 
-.method public abstract getFnumberSeekbarAdapter(Landroid/content/Context;ILcom/android/camera/data/data/c;Ljava/lang/String;Li2/l;)Lcom/android/camera/ui/M;
+.method public abstract getFnumberSeekbarAdapter(Landroid/content/Context;ILcom/android/camera/data/data/c;Ljava/lang/String;Lk2/p;)Lcom/android/camera/ui/M;
 .end method
 
-.method public abstract getFocusSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)Lcom/android/camera/ui/M;
+.method public abstract getFocusSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)Lcom/android/camera/ui/M;
 .end method
 
 .method public getSeekbarAutoButtonGravity()I
@@ -169,27 +169,26 @@
 
     packed-switch p1, :pswitch_data_0
 
-    goto :goto_0
+    return p0
 
     :pswitch_0
     const p0, 0x7f080486
 
-    goto :goto_0
+    return p0
 
     :pswitch_1
     const p0, 0x7f080395
 
-    goto :goto_0
+    return p0
 
     :pswitch_2
     const p0, 0x7f0803ae
 
-    goto :goto_0
+    return p0
 
     :pswitch_3
     const p0, 0x7f0803ad
 
-    :goto_0
     :pswitch_4
     return p0
 
@@ -210,10 +209,10 @@
 .method public abstract getSeekbarDecoration(Landroid/content/Context;)Lcom/android/camera/ui/N;
 .end method
 
-.method public abstract getWBSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)Lcom/android/camera/ui/M;
+.method public abstract getWBSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)Lcom/android/camera/ui/M;
 .end method
 
-.method public setSeekbarButtonBackground(Lcom/android/camera/ui/ColorImageView;Ls5/a;)V
+.method public setSeekbarButtonBackground(Lcom/android/camera/ui/ColorImageView;Lu5/a;)V
     .locals 0
 
     const-string p0, "imageView"
@@ -224,7 +223,7 @@
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-boolean p0, p2, Ls5/a;->n:Z
+    iget-boolean p0, p2, Lu5/a;->n:Z
 
     if-eqz p0, :cond_0
 
@@ -232,14 +231,13 @@
 
     invoke-virtual {p1, p0}, Landroidx/appcompat/widget/AppCompatImageView;->setBackgroundResource(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget p0, p2, Ls5/a;->m:I
+    iget p0, p2, Lu5/a;->m:I
 
     invoke-virtual {p1, p0}, Landroidx/appcompat/widget/AppCompatImageView;->setBackgroundResource(I)V
 
-    :goto_0
     return-void
 .end method
 

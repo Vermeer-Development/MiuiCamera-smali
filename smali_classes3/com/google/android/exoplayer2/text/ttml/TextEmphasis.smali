@@ -89,7 +89,7 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/text/ttml/TextEmphasis;->SINGLE_STYLE_VALUES:Lcom/google/common/collect/ImmutableSet;
 
-    const-string/jumbo v0, "sesame"
+    const-string v0, "sesame"
 
     const-string v1, "circle"
 
@@ -480,7 +480,7 @@
     goto :goto_7
 
     :cond_f
-    const-string/jumbo v2, "sesame"
+    const-string v2, "sesame"
 
     invoke-virtual {p0, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

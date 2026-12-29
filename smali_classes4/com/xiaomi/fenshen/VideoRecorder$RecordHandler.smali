@@ -70,14 +70,14 @@
 
     if-eq v0, p0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string p0, "got msg: draw frame"
 
     invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const-string v0, "got msg: audio EOS"
@@ -90,7 +90,7 @@
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/fenshen/VideoRecorder;->stopRecorder(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const-string v0, "got msg: video EOS"
@@ -103,20 +103,19 @@
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/fenshen/VideoRecorder;->stopRecorder(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     const-string p0, "got msg: audio format"
 
     invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_0
+    return-void
 
     :cond_4
     const-string p0, "got msg: video format"
 
     invoke-static {v2, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method

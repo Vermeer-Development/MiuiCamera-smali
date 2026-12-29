@@ -4,10 +4,10 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
+.annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
-.annotation build Lcom/google/common/annotations/GwtIncompatible;
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
 .end annotation
 
 .annotation runtime Lcom/google/common/io/ElementTypesAreNonnullByDefault;
@@ -58,7 +58,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -73,7 +73,6 @@
 
     invoke-virtual {p1, v0, v1, p0}, Ljava/util/logging/Logger;->log(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 
     :cond_0
@@ -82,6 +81,8 @@
 
 .method public static flushQuietly(Ljava/io/Flushable;)V
     .locals 3
+    .annotation build Lcom/google/common/annotations/Beta;
+    .end annotation
 
     const/4 v0, 0x1
 
@@ -90,7 +91,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -103,6 +104,5 @@
 
     invoke-virtual {v0, v1, v2, p0}, Ljava/util/logging/Logger;->log(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method

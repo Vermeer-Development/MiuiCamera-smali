@@ -62,7 +62,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_5
 
     if-eq v0, v1, :cond_1
 
@@ -70,19 +70,19 @@
 
     if-eq v0, p1, :cond_0
 
-    goto/16 :goto_4
+    goto/16 :goto_1
 
     :cond_0
     iput-boolean v1, p0, Lcom/android/camera/module/AmbilightModule$e;->a:Z
 
-    goto/16 :goto_4
+    return-void
 
     :cond_1
     iput-boolean v2, p0, Lcom/android/camera/module/AmbilightModule$e;->a:Z
 
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
-    if-eqz v0, :cond_a
+    if-eqz v0, :cond_4
 
     iget-object p0, p0, Lcom/android/camera/module/AmbilightModule$e;->b:Ljava/lang/ref/WeakReference;
 
@@ -94,7 +94,7 @@
 
     if-eqz p0, :cond_2
 
-    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->fe(Lcom/android/camera/module/AmbilightModule;)Ljava/nio/ByteBuffer;
+    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->je(Lcom/android/camera/module/AmbilightModule;)Ljava/nio/ByteBuffer;
 
     move-result-object v0
 
@@ -102,7 +102,7 @@
 
     iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
-    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->fe(Lcom/android/camera/module/AmbilightModule;)Ljava/nio/ByteBuffer;
+    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->je(Lcom/android/camera/module/AmbilightModule;)Ljava/nio/ByteBuffer;
 
     move-result-object v1
 
@@ -141,7 +141,7 @@
 
     if-eqz p0, :cond_3
 
-    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->fe(Lcom/android/camera/module/AmbilightModule;)Ljava/nio/ByteBuffer;
+    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->je(Lcom/android/camera/module/AmbilightModule;)Ljava/nio/ByteBuffer;
 
     move-result-object v0
 
@@ -157,7 +157,7 @@
 
     invoke-virtual {v0}, Landroid/os/Message;->sendToTarget()V
 
-    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->fe(Lcom/android/camera/module/AmbilightModule;)Ljava/nio/ByteBuffer;
+    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->je(Lcom/android/camera/module/AmbilightModule;)Ljava/nio/ByteBuffer;
 
     move-result-object v0
 
@@ -170,26 +170,28 @@
     goto :goto_0
 
     :cond_3
-    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->Kf(Lcom/android/camera/module/AmbilightModule;)V
+    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->Lf(Lcom/android/camera/module/AmbilightModule;)V
 
     :goto_0
-    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->Ff(Lcom/android/camera/module/AmbilightModule;)V
+    invoke-static {p0}, Lcom/android/camera/module/AmbilightModule;->Gf(Lcom/android/camera/module/AmbilightModule;)V
 
     invoke-virtual {p1}, Lcom/android/camera/ambilight/AmbilightEngine;->destroy()V
 
     iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
-    new-instance p1, Lcom/android/camera/module/c;
+    new-instance p1, LWc/d;
 
-    const/4 v0, 0x0
+    const/4 v0, 0x2
 
-    invoke-direct {p1, v0}, Lcom/android/camera/module/c;-><init>(I)V
+    invoke-direct {p1, v0}, LWc/d;-><init>(I)V
 
     invoke-virtual {p0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    goto/16 :goto_4
-
     :cond_4
+    :goto_1
+    return-void
+
+    :cond_5
     iget-object v0, p0, Lcom/android/camera/module/AmbilightModule$e;->b:Ljava/lang/ref/WeakReference;
 
     invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
@@ -204,9 +206,9 @@
 
     iget-boolean p0, p0, Lcom/android/camera/module/AmbilightModule$e;->a:Z
 
-    if-eqz p0, :cond_9
+    if-eqz p0, :cond_a
 
-    if-eqz v0, :cond_9
+    if-eqz v0, :cond_a
 
     invoke-virtual {p1}, Landroid/media/Image;->getPlanes()[Landroid/media/Image$Plane;
 
@@ -218,11 +220,11 @@
 
     move-result-object p0
 
-    sget-boolean v3, LG7/c;->j:Z
+    sget-boolean v3, LI7/d;->j:Z
 
     const/4 v4, 0x0
 
-    if-eqz v3, :cond_5
+    if-eqz v3, :cond_6
 
     invoke-virtual {p1}, Landroid/media/Image;->getPlanes()[Landroid/media/Image$Plane;
 
@@ -234,12 +236,12 @@
 
     move-result-object v3
 
-    goto :goto_1
+    goto :goto_2
 
-    :cond_5
+    :cond_6
     move-object v3, v4
 
-    :goto_1
+    :goto_2
     const-string v5, "AmbilightModule"
 
     new-instance v6, Ljava/lang/StringBuilder;
@@ -258,7 +260,7 @@
 
     invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->ib(Lcom/android/camera/module/AmbilightModule;)Z
+    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->Jb(Lcom/android/camera/module/AmbilightModule;)Z
 
     move-result v7
 
@@ -272,17 +274,17 @@
 
     invoke-static {v5, v6, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->ib(Lcom/android/camera/module/AmbilightModule;)Z
+    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->Jb(Lcom/android/camera/module/AmbilightModule;)Z
 
     move-result v5
 
-    if-nez v5, :cond_6
+    if-nez v5, :cond_7
 
     const-string v5, "AmbilightModule"
 
     new-instance v6, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v7, "stride: "
+    const-string v7, "stride: "
 
     invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -306,7 +308,7 @@
 
     invoke-static {v5, v6, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->bb(Lcom/android/camera/module/AmbilightModule;)Lcom/android/camera/ambilight/AmbilightEngine;
+    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->hb(Lcom/android/camera/module/AmbilightModule;)Lcom/android/camera/ambilight/AmbilightEngine;
 
     move-result-object v5
 
@@ -322,16 +324,16 @@
 
     invoke-virtual {v5, v2}, Lcom/android/camera/ambilight/AmbilightEngine;->initData(I)V
 
-    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->Xe(Lcom/android/camera/module/AmbilightModule;)V
+    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->af(Lcom/android/camera/module/AmbilightModule;)V
 
-    :cond_6
-    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->bb(Lcom/android/camera/module/AmbilightModule;)Lcom/android/camera/ambilight/AmbilightEngine;
+    :cond_7
+    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->hb(Lcom/android/camera/module/AmbilightModule;)Lcom/android/camera/ambilight/AmbilightEngine;
 
     move-result-object v2
 
     invoke-virtual {v2, p0, v3, v4}, Lcom/android/camera/ambilight/AmbilightEngine;->prepareData(Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;)I
 
-    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->bb(Lcom/android/camera/module/AmbilightModule;)Lcom/android/camera/ambilight/AmbilightEngine;
+    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->hb(Lcom/android/camera/module/AmbilightModule;)Lcom/android/camera/ambilight/AmbilightEngine;
 
     move-result-object p0
 
@@ -339,7 +341,7 @@
 
     move-result p0
 
-    if-nez p0, :cond_7
+    if-nez p0, :cond_8
 
     iget-object p0, v0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
@@ -351,66 +353,66 @@
 
     invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
 
-    :cond_7
-    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->re(Lcom/android/camera/module/AmbilightModule;)Ljava/lang/Object;
+    :cond_8
+    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->ve(Lcom/android/camera/module/AmbilightModule;)Ljava/lang/Object;
 
     move-result-object p0
 
     monitor-enter p0
 
     :try_start_0
-    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->Ha(Lcom/android/camera/module/AmbilightModule;)I
+    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->Na(Lcom/android/camera/module/AmbilightModule;)I
 
     move-result v2
 
     const/4 v3, 0x4
 
-    if-gt v2, v3, :cond_8
+    if-gt v2, v3, :cond_9
 
-    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->Ha(Lcom/android/camera/module/AmbilightModule;)I
+    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->Na(Lcom/android/camera/module/AmbilightModule;)I
 
     move-result v2
 
     add-int/2addr v2, v1
 
-    invoke-static {v0, v2}, Lcom/android/camera/module/AmbilightModule;->Fe(Lcom/android/camera/module/AmbilightModule;I)V
+    invoke-static {v0, v2}, Lcom/android/camera/module/AmbilightModule;->Je(Lcom/android/camera/module/AmbilightModule;I)V
 
-    goto :goto_2
+    goto :goto_3
 
     :catchall_0
     move-exception p1
 
-    goto :goto_3
+    goto :goto_4
 
-    :cond_8
-    :goto_2
+    :cond_9
+    :goto_3
     monitor-exit p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     invoke-virtual {p1}, Landroid/media/Image;->close()V
 
-    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->oe(Lcom/android/camera/module/AmbilightModule;)Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->se(Lcom/android/camera/module/AmbilightModule;)Ljava/util/concurrent/atomic/AtomicInteger;
 
     move-result-object p0
 
     invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
 
-    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->Qa(Lcom/android/camera/module/AmbilightModule;)Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->ab(Lcom/android/camera/module/AmbilightModule;)Ljava/util/concurrent/atomic/AtomicInteger;
 
     move-result-object p0
 
     invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
 
-    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->oe(Lcom/android/camera/module/AmbilightModule;)Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-static {v0}, Lcom/android/camera/module/AmbilightModule;->se(Lcom/android/camera/module/AmbilightModule;)Ljava/util/concurrent/atomic/AtomicInteger;
 
     move-result-object p0
 
     invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
 
-    goto :goto_4
+    return-void
 
-    :goto_3
+    :goto_4
     :try_start_1
     monitor-exit p0
     :try_end_1
@@ -418,10 +420,8 @@
 
     throw p1
 
-    :cond_9
+    :cond_a
     invoke-virtual {p1}, Landroid/media/Image;->close()V
 
-    :cond_a
-    :goto_4
     return-void
 .end method

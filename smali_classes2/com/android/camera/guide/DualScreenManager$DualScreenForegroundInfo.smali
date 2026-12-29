@@ -65,7 +65,7 @@
 # instance fields
 .field public final a:I
 
-.field public b:LA/j2;
+.field public b:LAc/f;
 
 
 # direct methods
@@ -160,17 +160,17 @@
 
     invoke-static {v6, p1, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p1, LG0/b;->b:LG0/b$a;
+    sget-object p1, LI0/b;->b:LI0/b$a;
 
-    invoke-virtual {p1}, LG0/b$a;->a()LG0/b;
+    invoke-virtual {p1}, LI0/b$a;->a()LI0/b;
 
     move-result-object v5
 
-    iget-object v5, v5, LG0/b;->a:LG0/a;
+    iget-object v5, v5, LI0/b;->a:LI0/a;
 
     if-eqz v5, :cond_2
 
-    iget-boolean v5, v5, LG0/a;->a:Z
+    iget-boolean v5, v5, LI0/a;->a:Z
 
     goto :goto_2
 
@@ -185,13 +185,13 @@
     if-eqz v4, :cond_e
 
     :cond_3
-    invoke-virtual {p1}, LG0/b$a;->a()LG0/b;
+    invoke-virtual {p1}, LI0/b$a;->a()LI0/b;
 
     move-result-object p1
 
     const-string v0, "goHomeOrback"
 
-    invoke-virtual {p1, v0, v1}, LG0/b;->a(Ljava/lang/String;Z)V
+    invoke-virtual {p1, v0, v1}, LI0/b;->a(Ljava/lang/String;Z)V
 
     sget-object p1, Lcom/android/camera/guide/DualScreenManager;->e:Lcom/android/camera/guide/DualScreenManager$b;
 
@@ -201,32 +201,32 @@
 
     if-eqz v4, :cond_4
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LK4/w;
+    new-instance p1, LMa/r;
 
-    const/4 v0, 0x2
+    const/4 v0, 0x7
 
-    invoke-direct {p1, v0}, LK4/w;-><init>(I)V
+    invoke-direct {p1, v0}, LMa/r;-><init>(I)V
 
-    new-instance v0, Lcom/xiaomi/milive/mode/f;
+    new-instance v0, LC/z0;
 
-    const/4 v1, 0x1
+    const/16 v1, 0x1a
 
-    invoke-direct {v0, p1, v1}, Lcom/xiaomi/milive/mode/f;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LC/z0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto/16 :goto_9
+    return-void
 
     :cond_4
-    iget-object p0, p0, Lcom/android/camera/guide/DualScreenManager$DualScreenForegroundInfo;->b:LA/j2;
+    iget-object p0, p0, Lcom/android/camera/guide/DualScreenManager$DualScreenForegroundInfo;->b:LAc/f;
 
     if-eqz p0, :cond_e
 
-    iget-object p0, p0, LA/j2;->b:Ljava/lang/Object;
+    iget-object p0, p0, LAc/f;->b:Ljava/lang/Object;
 
     check-cast p0, Landroid/app/Activity;
 
@@ -293,7 +293,7 @@
 
     if-eqz v0, :cond_7
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->yj()Z
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->zj()Z
 
     move-result v5
 
@@ -393,7 +393,7 @@
 
     const-string v0, "mainscreen finishAndRemoveTask  "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -420,7 +420,6 @@
     invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
     :cond_e
-    :goto_9
     return-void
 .end method
 
@@ -451,7 +450,7 @@
 
     if-eq p1, p2, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Lcom/android/camera/foregroundinfo/ForegroundInfoListener;->v0()Lcom/android/camera/foregroundinfo/ForegroundInfoListener;
@@ -464,7 +463,7 @@
 
     invoke-virtual {p1, p0}, Ljava/util/HashSet;->remove(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/android/camera/foregroundinfo/ForegroundInfoListener;->v0()Lcom/android/camera/foregroundinfo/ForegroundInfoListener;
@@ -477,6 +476,5 @@
 
     invoke-virtual {p1, p0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    :goto_0
     return-void
 .end method

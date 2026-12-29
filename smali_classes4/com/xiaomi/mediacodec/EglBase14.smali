@@ -477,15 +477,15 @@
 .end method
 
 .method private static getEglConfig(Landroid/opengl/EGLDisplay;[I)Landroid/opengl/EGLConfig;
-    .locals 10
+    .locals 8
 
     const/4 v5, 0x1
 
-    new-array v8, v5, [Landroid/opengl/EGLConfig;
+    new-array v3, v5, [Landroid/opengl/EGLConfig;
 
     const/4 v0, 0x1
 
-    new-array v9, v0, [I
+    new-array v6, v0, [I
 
     const/4 v4, 0x0
 
@@ -497,10 +497,6 @@
 
     move-object v1, p1
 
-    move-object v3, v8
-
-    move-object v6, v9
-
     invoke-static/range {v0 .. v7}, Landroid/opengl/EGL14;->eglChooseConfig(Landroid/opengl/EGLDisplay;[II[Landroid/opengl/EGLConfig;II[II)Z
 
     move-result p0
@@ -509,11 +505,11 @@
 
     const/4 p0, 0x0
 
-    aget p1, v9, p0
+    aget p1, v6, p0
 
     if-ltz p1, :cond_1
 
-    aget-object p0, v8, p0
+    aget-object p0, v3, p0
 
     if-eqz p0, :cond_0
 
@@ -792,12 +788,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

@@ -71,7 +71,7 @@
 
     invoke-virtual {p2, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-static {p2}, LM/i;->e(Landroid/view/View;)V
+    invoke-static {p2}, LO/h;->e(Landroid/view/View;)V
 
     return-void
 .end method
@@ -102,9 +102,11 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->this$0:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/x;
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/v;
 
-    iget p0, p0, Lcom/android/camera/fragment/beauty/x;->a:I
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const p0, 0x7f0711c2
 
     invoke-virtual {v0, p0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -130,7 +132,7 @@
 
     iget p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mDataPosition:I
 
-    invoke-interface {v0, p0, p2, p1}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;->T6(IZLandroid/view/View;)V
+    invoke-interface {v0, p0, p2, p1}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;->c7(IZLandroid/view/View;)V
 
     :cond_0
     return-void
@@ -169,15 +171,16 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result p1
 
     if-eqz p1, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -224,14 +227,13 @@
 
     invoke-virtual {p0, v1}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->updateSelectedView(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->this$0:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;
 
     iput v1, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mSelectedIndex:I
 
-    :goto_0
     return-void
 .end method
 
@@ -287,9 +289,11 @@
 
     iget-object v1, v0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mContext:Landroid/content/Context;
 
-    iget-object v0, v0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/x;
+    iget-object v0, v0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/v;
 
-    iget v0, v0, Lcom/android/camera/fragment/beauty/x;->b:I
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const v0, 0x7f080255
 
     invoke-static {v1, v0}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
@@ -297,13 +301,13 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->this$0:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;
 
-    iget-object v4, v1, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/x;
+    iget-object v4, v1, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/v;
 
     iget-object v1, v1, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mContext:Landroid/content/Context;
 
-    sget-object v5, LY/a;->f:LY/a;
+    sget-object v5, La0/a;->f:La0/a;
 
-    invoke-virtual {v5}, LY/a;->h()Z
+    invoke-virtual {v5}, La0/a;->h()Z
 
     move-result v5
 
@@ -356,15 +360,15 @@
 
     if-eqz v0, :cond_5
 
-    invoke-static {}, Lcom/android/camera/features/mode/capture/w;->c()Z
+    invoke-static {}, Lcom/android/camera/features/mode/capture/E;->c()Z
 
     move-result v0
 
     if-eqz v0, :cond_4
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->h()Z
+    invoke-virtual {v0}, La0/a;->h()Z
 
     move-result v0
 
@@ -374,13 +378,11 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->this$0:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;
 
-    iget-object v1, v1, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/x;
+    iget-object v1, v1, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/v;
 
-    iget-object v1, v1, Lcom/android/camera/fragment/beauty/x;->c:Ljava/lang/Integer;
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
-
-    move-result v1
+    const v1, 0x7f0808bb
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -391,13 +393,11 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->this$0:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;
 
-    iget-object v1, v1, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/x;
+    iget-object v1, v1, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/v;
 
-    iget-object v1, v1, Lcom/android/camera/fragment/beauty/x;->d:Ljava/lang/Integer;
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
-
-    move-result v1
+    const v1, 0x7f0808b8
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -409,9 +409,9 @@
 
     if-eqz p1, :cond_7
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
-    invoke-virtual {p1}, LY/a;->h()Z
+    invoke-virtual {p1}, La0/a;->h()Z
 
     move-result p1
 
@@ -419,11 +419,11 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mNameTextView:Lcom/android/camera/ui/AdaptiveTextView;
 
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
     const v0, 0x7f060ab5
 
-    invoke-virtual {p2, v0, v3}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v0, v3}, La0/d;->a(IZ)I
 
     move-result p2
 
@@ -450,7 +450,7 @@
     :cond_6
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->this$0:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;
 
-    iget-object p1, p1, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/x;
+    iget-object p1, p1, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/v;
 
     iget-object p2, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mNameTextView:Lcom/android/camera/ui/AdaptiveTextView;
 
@@ -460,7 +460,7 @@
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p2}, Lcom/android/camera/fragment/beauty/x;->a(Landroid/widget/TextView;)V
+    invoke-static {p2}, Lcom/android/camera/fragment/beauty/v;->a(Landroid/widget/TextView;)V
 
     :goto_4
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->this$0:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;
@@ -517,7 +517,7 @@
     :cond_0
     const-string v4, "pre.mIndicator is null for position: "
 
-    invoke-static {p1, v4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -536,11 +536,11 @@
 
     iget-object v5, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->this$0:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;
 
-    iget-object v5, v5, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/x;
+    iget-object v5, v5, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/v;
 
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v4}, Lcom/android/camera/fragment/beauty/x;->a(Landroid/widget/TextView;)V
+    invoke-static {v4}, Lcom/android/camera/fragment/beauty/v;->a(Landroid/widget/TextView;)V
 
     :cond_1
     if-eqz v1, :cond_3
@@ -587,11 +587,11 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->this$0:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;
 
-    iget-object v2, v2, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/x;
+    iget-object v2, v2, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mPanelItemStyle:Lcom/android/camera/fragment/beauty/v;
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v1}, Lcom/android/camera/fragment/beauty/x;->a(Landroid/widget/TextView;)V
+    invoke-static {v1}, Lcom/android/camera/fragment/beauty/v;->a(Landroid/widget/TextView;)V
 
     :cond_3
     if-nez v0, :cond_4

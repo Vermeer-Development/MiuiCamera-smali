@@ -367,7 +367,7 @@
 
     invoke-direct {v0, v1, v4, v5, p0}, Ljava/awt/geom/Rectangle2D$Float;-><init>(FFFF)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance p0, Ljava/awt/geom/Rectangle2D$Float;
@@ -426,9 +426,7 @@
 
     invoke-direct {p0, v1, v4, v5, v0}, Ljava/awt/geom/Rectangle2D$Float;-><init>(FFFF)V
 
-    move-object v0, p0
-
-    goto :goto_0
+    return-object p0
 
     :cond_1
     iget-object p0, p0, Lorg/apache/poi/hslf/model/Shape;->_escherContainer:Lorg/apache/poi/ddf/EscherContainerRecord;
@@ -499,7 +497,6 @@
 
     invoke-direct {v0, v1, v4, v5, p0}, Ljava/awt/geom/Rectangle2D$Float;-><init>(FFFF)V
 
-    :goto_0
     return-object v0
 .end method
 
@@ -666,7 +663,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     .line 6
     :cond_0
@@ -674,7 +671,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -701,16 +697,15 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return p2
 
     .line 9
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherSimpleProperty;->getPropertyValue()I
 
-    move-result p2
+    move-result p0
 
-    :goto_0
-    return p2
+    return p0
 .end method
 
 .method public getFill()Lorg/apache/poi/hslf/model/Fill;
@@ -787,14 +782,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherSpRecord;->getShapeId()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -849,29 +843,27 @@
 .end method
 
 .method public moveTo(FF)V
-    .locals 10
+    .locals 9
 
     invoke-virtual {p0}, Lorg/apache/poi/hslf/model/Shape;->getAnchor2D()Ljava/awt/geom/Rectangle2D;
 
-    move-result-object v9
+    move-result-object v0
 
     float-to-double v1, p1
 
     float-to-double v3, p2
 
-    invoke-virtual {v9}, Ljava/awt/geom/Rectangle2D;->getWidth()D
+    invoke-virtual {v0}, Ljava/awt/geom/Rectangle2D;->getWidth()D
 
     move-result-wide v5
 
-    invoke-virtual {v9}, Ljava/awt/geom/Rectangle2D;->getHeight()D
+    invoke-virtual {v0}, Ljava/awt/geom/Rectangle2D;->getHeight()D
 
     move-result-wide v7
 
-    move-object v0, v9
-
     invoke-virtual/range {v0 .. v8}, Ljava/awt/geom/Rectangle2D;->setRect(DDDD)V
 
-    invoke-virtual {p0, v9}, Lorg/apache/poi/hslf/model/Shape;->setAnchor(Ljava/awt/geom/Rectangle2D;)V
+    invoke-virtual {p0, v0}, Lorg/apache/poi/hslf/model/Shape;->setAnchor(Ljava/awt/geom/Rectangle2D;)V
 
     return-void
 .end method
@@ -971,7 +963,7 @@
 
     invoke-virtual {p0, p1}, Lorg/apache/poi/ddf/EscherChildAnchorRecord;->setDy2(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lorg/apache/poi/hslf/model/Shape;->_escherContainer:Lorg/apache/poi/ddf/EscherContainerRecord;
@@ -1052,7 +1044,6 @@
 
     invoke-virtual {p0, p1}, Lorg/apache/poi/ddf/EscherClientAnchorRecord;->setRow1(S)V
 
-    :goto_0
     return-void
 .end method
 

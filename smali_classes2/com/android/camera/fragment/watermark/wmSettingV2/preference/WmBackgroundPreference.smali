@@ -67,14 +67,14 @@
 
 .field public b:Z
 
-.field public c:LI2/a;
+.field public c:LK2/a;
 
 .field public final d:Ljava/util/LinkedHashMap;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/Integer;",
-            "LLc/a$a;",
+            "LNc/a$a;",
             ">;"
         }
     .end annotation
@@ -86,12 +86,12 @@
 
 .field public final g:Landroid/os/Handler;
 
-.field public h:LA3/L0;
+.field public h:LC/N;
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 1
+    .locals 2
 
     .line 1
     const-string v0, "context"
@@ -100,13 +100,15 @@
 
     const/16 v0, 0xc
 
-    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmBackgroundPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    const/4 v1, 0x0
+
+    invoke-direct {p0, p1, p2, v0, v1}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmBackgroundPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 2
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .locals 0
 
     and-int/lit8 p3, p3, 0x2
 
@@ -114,18 +116,18 @@
 
     const/4 p2, 0x0
 
-    :cond_0
-    const p3, 0x7f04068e
-
-    const/4 v0, 0x0
-
     .line 2
-    const-string v1, "context"
+    :cond_0
+    const-string p3, "context"
 
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 p3, 0x0
+
+    const p4, 0x7f040690
 
     .line 3
-    invoke-direct {p0, p1, p2, v0, p3}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 4
     new-instance p1, Ljava/util/LinkedHashMap;
@@ -156,7 +158,7 @@
 
 # virtual methods
 .method public final onBindViewHolder(Landroidx/preference/PreferenceViewHolder;)V
-    .locals 16
+    .locals 17
 
     move-object/from16 v0, p0
 
@@ -172,18 +174,18 @@
 
     if-eqz v2, :cond_0
 
-    return-void
+    goto/16 :goto_8
 
     :cond_0
     const/4 v2, 0x1
 
     iput-boolean v2, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmBackgroundPreference;->b:Z
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
     move-result-object v3
 
-    invoke-static {v3}, Ljc/c;->w(Landroid/content/Context;)Z
+    invoke-static {v3}, LH7/a;->k(Landroid/content/Context;)Z
 
     move-result v3
 
@@ -215,7 +217,7 @@
 
     check-cast v4, Lmiuix/visual/check/VisualCheckGroup;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
 
     move-result-object v5
 
@@ -226,7 +228,7 @@
     goto :goto_2
 
     :cond_1
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
 
     move-result-object v5
 
@@ -241,7 +243,7 @@
     :goto_0
     if-ge v7, v5, :cond_3
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
 
     move-result-object v8
 
@@ -272,7 +274,7 @@
     const/4 v7, -0x1
 
     :goto_1
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
 
     move-result-object v5
 
@@ -298,22 +300,22 @@
     invoke-virtual {v5, v7}, Landroid/view/View;->setVisibility(I)V
 
     :cond_4
-    sget-object v5, Lx9/H;->a:Lx9/H;
+    sget-object v5, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v5}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v5}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v5
 
     if-nez v5, :cond_5
 
-    return-void
+    goto/16 :goto_8
 
     :cond_5
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
     move-result-object v7
 
-    const v8, 0x7f140f0f
+    const v8, 0x7f141077
 
     invoke-virtual {v7, v8}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -356,42 +358,48 @@
     move-result-object v7
 
     :cond_6
-    iget-object v8, v5, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {v5}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
 
-    invoke-virtual {v8}, Lx9/M;->i()Ljava/lang/String;
+    move-result-object v8
+
+    invoke-virtual {v8}, Ly9/M;->h()Ljava/lang/String;
 
     move-result-object v8
 
     if-nez v8, :cond_7
 
-    invoke-virtual {v5}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {v5}, Lcom/xiaomi/cam/watermark/b;->p()LJc/a;
 
     move-result-object v8
 
-    iget-object v8, v8, LHc/a;->b:LKc/e;
+    invoke-virtual {v8}, LJc/a;->x()LMc/e;
 
-    iget-object v8, v8, LKc/e;->a:LLc/a;
+    move-result-object v8
 
-    iget-object v8, v8, LLc/a;->b:Ljava/util/ArrayList;
+    iget-object v8, v8, LMc/e;->a:LNc/a;
+
+    iget-object v8, v8, LNc/a;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v8, v6}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v8
 
-    check-cast v8, LLc/a$a;
+    check-cast v8, LNc/a$a;
 
-    iget-object v8, v8, LLc/a$a;->a:Ljava/lang/String;
+    iget-object v8, v8, LNc/a$a;->a:Ljava/lang/String;
 
     :cond_7
-    invoke-virtual {v5}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {v5}, Lcom/xiaomi/cam/watermark/b;->p()LJc/a;
 
     move-result-object v9
 
-    iget-object v9, v9, LHc/a;->b:LKc/e;
+    invoke-virtual {v9}, LJc/a;->x()LMc/e;
 
-    iget-object v9, v9, LKc/e;->a:LLc/a;
+    move-result-object v9
 
-    iget-object v9, v9, LLc/a;->b:Ljava/util/ArrayList;
+    iget-object v9, v9, LMc/e;->a:LNc/a;
+
+    iget-object v9, v9, LNc/a;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v9}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -414,9 +422,9 @@
 
     if-ltz v10, :cond_c
 
-    check-cast v11, LLc/a$a;
+    check-cast v11, LNc/a$a;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
     move-result-object v10
 
@@ -448,46 +456,48 @@
 
     check-cast v14, Landroid/widget/ImageView;
 
-    iget-object v15, v11, LLc/a$a;->c:Ljava/lang/String;
+    iget-object v15, v11, LNc/a$a;->c:Ljava/lang/String;
 
-    invoke-static {v15}, LLc/a$b$a;->a(Ljava/lang/String;)LLc/a$b;
+    invoke-static {v15}, LNc/a$b$a;->a(Ljava/lang/String;)LNc/a$b;
 
     move-result-object v15
 
-    iget-boolean v3, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmBackgroundPreference;->f:Z
+    const/16 v16, 0x0
 
-    if-eqz v3, :cond_9
-
-    iget-object v3, v11, LLc/a$a;->d:Ljava/lang/String;
-
-    invoke-static {v3}, LLc/a$b$a;->a(Ljava/lang/String;)LLc/a$b;
-
-    move-result-object v12
-
-    iget-object v12, v12, LLc/a$b;->d:Ljava/lang/String;
+    iget-boolean v12, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmBackgroundPreference;->f:Z
 
     if-eqz v12, :cond_9
 
-    invoke-virtual {v12}, Ljava/lang/String;->length()I
+    iget-object v12, v11, LNc/a$a;->d:Ljava/lang/String;
 
-    move-result v12
+    invoke-static {v12}, LNc/a$b$a;->a(Ljava/lang/String;)LNc/a$b;
 
-    if-nez v12, :cond_8
+    move-result-object v3
+
+    iget-object v3, v3, LNc/a$b;->d:Ljava/lang/String;
+
+    if-eqz v3, :cond_9
+
+    invoke-virtual {v3}, Ljava/lang/String;->length()I
+
+    move-result v3
+
+    if-nez v3, :cond_8
 
     goto :goto_4
 
     :cond_8
-    invoke-static {v3}, LLc/a$b$a;->a(Ljava/lang/String;)LLc/a$b;
+    invoke-static {v12}, LNc/a$b$a;->a(Ljava/lang/String;)LNc/a$b;
 
     move-result-object v3
 
-    iget-object v3, v3, LLc/a$b;->d:Ljava/lang/String;
+    iget-object v3, v3, LNc/a$b;->d:Ljava/lang/String;
 
     goto :goto_5
 
     :cond_9
     :goto_4
-    iget-object v3, v15, LLc/a$b;->c:Ljava/lang/String;
+    iget-object v3, v15, LNc/a$b;->c:Ljava/lang/String;
 
     :goto_5
     iget-object v12, v5, Lcom/xiaomi/cam/watermark/b;->a:Ljava/nio/file/Path;
@@ -509,12 +519,12 @@
     goto :goto_6
 
     :cond_a
-    const/4 v12, 0x0
+    move-object/from16 v12, v16
 
     :goto_6
     invoke-virtual {v14, v12}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
     move-result-object v3
 
@@ -526,7 +536,7 @@
 
     move-result-object v12
 
-    const v15, 0x7f141291
+    const v15, 0x7f141427
 
     invoke-virtual {v3, v15, v12}, Landroid/content/Context;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
@@ -542,7 +552,7 @@
 
     invoke-virtual {v4, v10}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    iget-object v3, v11, LLc/a$a;->a:Ljava/lang/String;
+    iget-object v3, v11, LNc/a$a;->a:Ljava/lang/String;
 
     invoke-virtual {v3, v8}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
@@ -561,7 +571,7 @@
 
     const-string v12, "onBindViewHolder: "
 
-    invoke-static {v3, v12}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v12, v3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v3
 
@@ -590,22 +600,24 @@
     goto/16 :goto_3
 
     :cond_c
-    invoke-static {}, Llf/n;->z()V
+    const/16 v16, 0x0
 
-    const/4 v2, 0x0
+    invoke-static {}, Lof/o;->B()V
 
-    throw v2
+    throw v16
 
     :cond_d
-    const/4 v2, 0x0
+    move v2, v3
 
-    invoke-virtual {v1, v3}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
+    const/16 v16, 0x0
+
+    invoke-virtual {v1, v2}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
 
     move-result-object v1
 
-    instance-of v3, v1, Lmiuix/visual/check/VisualCheckGroup;
+    instance-of v2, v1, Lmiuix/visual/check/VisualCheckGroup;
 
-    if-eqz v3, :cond_e
+    if-eqz v2, :cond_e
 
     move-object v12, v1
 
@@ -614,16 +626,14 @@
     goto :goto_7
 
     :cond_e
-    move-object v12, v2
+    move-object/from16 v12, v16
 
     :goto_7
     if-eqz v12, :cond_f
 
-    new-instance v1, LA/j2;
+    new-instance v1, LN2/a;
 
-    const/4 v2, 0x2
-
-    invoke-direct {v1, v0, v2}, LA/j2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0}, LN2/a;-><init>(Ljava/lang/Object;)V
 
     invoke-virtual {v12, v1}, Lmiuix/visual/check/VisualCheckGroup;->setOnCheckedChangeListener(Lmiuix/visual/check/VisualCheckGroup$b;)V
 
@@ -643,6 +653,7 @@
     invoke-virtual {v2, v3}, Landroid/view/ViewTreeObserver;->addOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
     :cond_10
+    :goto_8
     return-void
 .end method
 
@@ -651,7 +662,7 @@
 
     invoke-super {p0}, Landroidx/preference/Preference;->onDetached()V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmBackgroundPreference;->h:LA3/L0;
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmBackgroundPreference;->h:LC/N;
 
     if-eqz v0, :cond_0
 

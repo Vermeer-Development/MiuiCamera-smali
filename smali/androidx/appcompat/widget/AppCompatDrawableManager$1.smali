@@ -844,12 +844,11 @@
 
     sget-object p0, Landroid/graphics/PorterDuff$Mode;->MULTIPLY:Landroid/graphics/PorterDuff$Mode;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1000,7 +999,7 @@
 .end method
 
 .method public tintDrawableUsingColorFilter(Landroid/content/Context;ILandroid/graphics/drawable/Drawable;)Z
-    .locals 6
+    .locals 5
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -1082,13 +1081,13 @@
 
     const p2, 0x1010030
 
-    move v1, v2
-
-    move v5, p2
+    move v1, p2
 
     move p2, p0
 
-    move p0, v5
+    move p0, v1
+
+    move v1, v2
 
     goto :goto_3
 

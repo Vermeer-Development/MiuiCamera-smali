@@ -292,185 +292,191 @@
 
 # virtual methods
 .method public final a(Landroid/graphics/Canvas;)V
-    .locals 9
+    .locals 8
 
-    iget-object v8, p0, Lmiuix/smooth/SmoothFrameLayout2;->f:Landroid/graphics/Path;
+    iget-object v0, p0, Lmiuix/smooth/SmoothFrameLayout2;->f:Landroid/graphics/Path;
 
-    invoke-virtual {v8}, Landroid/graphics/Path;->reset()V
+    invoke-virtual {v0}, Landroid/graphics/Path;->reset()V
 
-    iget v0, p0, Lmiuix/smooth/SmoothFrameLayout2;->d:I
+    iget v1, p0, Lmiuix/smooth/SmoothFrameLayout2;->d:I
 
-    int-to-float v0, v0
+    int-to-float v1, v1
 
-    const/high16 v1, 0x3f000000    # 0.5f
+    const/high16 v2, 0x3f000000    # 0.5f
 
-    mul-float/2addr v0, v1
+    mul-float/2addr v1, v2
 
-    iget-object v1, p0, Lmiuix/smooth/SmoothFrameLayout2;->g:[F
+    iget-object v2, p0, Lmiuix/smooth/SmoothFrameLayout2;->g:[F
 
-    iget-object v2, p0, Lmiuix/smooth/SmoothFrameLayout2;->a:Landroid/graphics/RectF;
+    iget-object v3, p0, Lmiuix/smooth/SmoothFrameLayout2;->a:Landroid/graphics/RectF;
 
-    if-nez v1, :cond_0
+    if-nez v2, :cond_0
 
-    iget v1, v2, Landroid/graphics/RectF;->left:F
+    iget v2, v3, Landroid/graphics/RectF;->left:F
 
-    add-float/2addr v1, v0
+    add-float/2addr v2, v1
 
-    iget v3, v2, Landroid/graphics/RectF;->top:F
+    iget v4, v3, Landroid/graphics/RectF;->top:F
 
-    add-float/2addr v3, v0
+    add-float/2addr v4, v1
 
-    iget v4, v2, Landroid/graphics/RectF;->right:F
+    iget v5, v3, Landroid/graphics/RectF;->right:F
 
-    sub-float/2addr v4, v0
+    sub-float/2addr v5, v1
 
-    iget v2, v2, Landroid/graphics/RectF;->bottom:F
+    iget v3, v3, Landroid/graphics/RectF;->bottom:F
 
-    sub-float v5, v2, v0
+    sub-float/2addr v3, v1
 
     iget p0, p0, Lmiuix/smooth/SmoothFrameLayout2;->b:F
 
-    sub-float v6, p0, v0
+    sub-float/2addr p0, v1
 
     sget-object v7, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 
-    move-object v0, v8
+    move v6, p0
 
-    move v2, v3
+    move v1, v2
 
-    move v3, v4
+    move v2, v4
 
-    move v4, v5
+    move v4, v3
 
-    move v5, v6
+    move v3, v5
+
+    move v5, p0
 
     invoke-virtual/range {v0 .. v7}, Landroid/graphics/Path;->addRoundRect(FFFFFFLandroid/graphics/Path$Direction;)V
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v1}, [F->clone()Ljava/lang/Object;
+    invoke-virtual {v2}, [F->clone()Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v2
 
-    move-object v5, v1
+    move-object v5, v2
 
     check-cast v5, [F
 
     iget-object p0, p0, Lmiuix/smooth/SmoothFrameLayout2;->g:[F
 
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
-    aget v3, p0, v1
+    aget v4, p0, v2
 
-    sub-float/2addr v3, v0
+    sub-float/2addr v4, v1
 
-    aput v3, v5, v1
+    aput v4, v5, v2
 
-    const/4 v1, 0x1
+    const/4 v2, 0x1
 
-    aget v3, p0, v1
+    aget v4, p0, v2
 
-    sub-float/2addr v3, v0
+    sub-float/2addr v4, v1
 
-    aput v3, v5, v1
+    aput v4, v5, v2
 
-    const/4 v1, 0x2
+    const/4 v2, 0x2
 
-    aget v3, p0, v1
+    aget v4, p0, v2
 
-    sub-float/2addr v3, v0
+    sub-float/2addr v4, v1
 
-    aput v3, v5, v1
+    aput v4, v5, v2
 
-    const/4 v1, 0x3
+    const/4 v2, 0x3
 
-    aget p0, p0, v1
+    aget p0, p0, v2
 
-    sub-float/2addr p0, v0
+    sub-float/2addr p0, v1
 
-    aput p0, v5, v1
+    aput p0, v5, v2
 
-    iget p0, v2, Landroid/graphics/RectF;->left:F
+    iget p0, v3, Landroid/graphics/RectF;->left:F
 
-    add-float v1, p0, v0
+    add-float/2addr p0, v1
 
-    iget p0, v2, Landroid/graphics/RectF;->top:F
+    iget v2, v3, Landroid/graphics/RectF;->top:F
 
-    add-float/2addr p0, v0
+    add-float/2addr v2, v1
 
-    iget v3, v2, Landroid/graphics/RectF;->right:F
+    iget v4, v3, Landroid/graphics/RectF;->right:F
 
-    sub-float/2addr v3, v0
+    sub-float/2addr v4, v1
 
-    iget v2, v2, Landroid/graphics/RectF;->bottom:F
+    iget v3, v3, Landroid/graphics/RectF;->bottom:F
 
-    sub-float v4, v2, v0
+    sub-float/2addr v3, v1
 
     sget-object v6, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 
-    move-object v0, v8
+    move v1, v4
 
-    move v2, p0
+    move v4, v3
+
+    move v3, v1
+
+    move v1, p0
 
     invoke-virtual/range {v0 .. v6}, Landroid/graphics/Path;->addRoundRect(FFFF[FLandroid/graphics/Path$Direction;)V
 
     :goto_0
-    invoke-virtual {p1, v8}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
+    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;)Z
 
     return-void
 .end method
 
 .method public final b(Landroid/graphics/Canvas;)V
-    .locals 9
+    .locals 8
 
-    iget-object v8, p0, Lmiuix/smooth/SmoothFrameLayout2;->f:Landroid/graphics/Path;
+    iget-object v0, p0, Lmiuix/smooth/SmoothFrameLayout2;->f:Landroid/graphics/Path;
 
-    invoke-virtual {v8}, Landroid/graphics/Path;->reset()V
+    invoke-virtual {v0}, Landroid/graphics/Path;->reset()V
 
-    iget v0, p0, Lmiuix/smooth/SmoothFrameLayout2;->d:I
+    iget v1, p0, Lmiuix/smooth/SmoothFrameLayout2;->d:I
 
-    int-to-float v0, v0
+    int-to-float v1, v1
 
-    const/high16 v1, 0x3f000000    # 0.5f
+    const/high16 v2, 0x3f000000    # 0.5f
 
-    mul-float/2addr v0, v1
+    mul-float/2addr v1, v2
 
-    iget-object v1, p0, Lmiuix/smooth/SmoothFrameLayout2;->g:[F
+    iget-object v2, p0, Lmiuix/smooth/SmoothFrameLayout2;->g:[F
 
-    iget-object v2, p0, Lmiuix/smooth/SmoothFrameLayout2;->a:Landroid/graphics/RectF;
+    iget-object v3, p0, Lmiuix/smooth/SmoothFrameLayout2;->a:Landroid/graphics/RectF;
 
-    if-nez v1, :cond_0
+    if-nez v2, :cond_0
 
-    iget v1, v2, Landroid/graphics/RectF;->left:F
+    iget v2, v3, Landroid/graphics/RectF;->left:F
 
-    add-float/2addr v1, v0
+    add-float/2addr v2, v1
 
-    iget v3, v2, Landroid/graphics/RectF;->top:F
+    iget v4, v3, Landroid/graphics/RectF;->top:F
 
-    add-float/2addr v3, v0
+    add-float/2addr v4, v1
 
-    iget v4, v2, Landroid/graphics/RectF;->right:F
+    iget v5, v3, Landroid/graphics/RectF;->right:F
 
-    sub-float/2addr v4, v0
+    sub-float/2addr v5, v1
 
-    iget v2, v2, Landroid/graphics/RectF;->bottom:F
+    iget v3, v3, Landroid/graphics/RectF;->bottom:F
 
-    sub-float v5, v2, v0
+    sub-float/2addr v3, v1
 
-    iget v2, p0, Lmiuix/smooth/SmoothFrameLayout2;->b:F
+    iget v6, p0, Lmiuix/smooth/SmoothFrameLayout2;->b:F
 
-    add-float v6, v2, v0
+    add-float/2addr v6, v1
 
     sget-object v7, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 
-    move-object v0, v8
+    move v1, v2
 
-    move v2, v3
+    move v2, v4
 
-    move v3, v4
+    move v4, v3
 
-    move v4, v5
+    move v3, v5
 
     move v5, v6
 
@@ -479,82 +485,80 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v1}, [F->clone()Ljava/lang/Object;
+    invoke-virtual {v2}, [F->clone()Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v2
 
-    move-object v5, v1
+    move-object v5, v2
 
     check-cast v5, [F
 
-    iget-object v1, p0, Lmiuix/smooth/SmoothFrameLayout2;->g:[F
+    iget-object v2, p0, Lmiuix/smooth/SmoothFrameLayout2;->g:[F
 
-    const/4 v3, 0x0
+    const/4 v4, 0x0
 
-    aget v4, v1, v3
+    aget v6, v2, v4
 
-    add-float/2addr v4, v0
+    add-float/2addr v6, v1
 
-    aput v4, v5, v3
+    aput v6, v5, v4
 
-    const/4 v3, 0x1
+    const/4 v4, 0x1
 
-    aget v4, v1, v3
+    aget v6, v2, v4
 
-    add-float/2addr v4, v0
+    add-float/2addr v6, v1
 
-    aput v4, v5, v3
+    aput v6, v5, v4
 
-    const/4 v3, 0x2
+    const/4 v4, 0x2
 
-    aget v4, v1, v3
+    aget v6, v2, v4
 
-    add-float/2addr v4, v0
+    add-float/2addr v6, v1
 
-    aput v4, v5, v3
+    aput v6, v5, v4
 
-    const/4 v3, 0x3
+    const/4 v4, 0x3
 
-    aget v1, v1, v3
+    aget v2, v2, v4
 
-    add-float/2addr v1, v0
+    add-float/2addr v2, v1
 
-    aput v1, v5, v3
+    aput v2, v5, v4
 
-    iget v1, v2, Landroid/graphics/RectF;->left:F
+    iget v2, v3, Landroid/graphics/RectF;->left:F
 
-    add-float/2addr v1, v0
+    add-float/2addr v2, v1
 
-    iget v3, v2, Landroid/graphics/RectF;->top:F
+    iget v4, v3, Landroid/graphics/RectF;->top:F
 
-    add-float/2addr v3, v0
+    add-float/2addr v4, v1
 
-    iget v4, v2, Landroid/graphics/RectF;->right:F
+    iget v6, v3, Landroid/graphics/RectF;->right:F
 
-    sub-float/2addr v4, v0
+    sub-float/2addr v6, v1
 
-    iget v2, v2, Landroid/graphics/RectF;->bottom:F
+    iget v3, v3, Landroid/graphics/RectF;->bottom:F
 
-    sub-float v6, v2, v0
+    sub-float/2addr v3, v1
 
-    sget-object v7, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
+    move v1, v2
 
-    move-object v0, v8
+    move v2, v4
 
-    move v2, v3
+    move v4, v3
 
-    move v3, v4
+    move v3, v6
 
-    move v4, v6
-
-    move-object v6, v7
+    sget-object v6, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 
     invoke-virtual/range {v0 .. v6}, Landroid/graphics/Path;->addRoundRect(FFFF[FLandroid/graphics/Path$Direction;)V
 
     :goto_0
     iget-object p0, p0, Lmiuix/smooth/SmoothFrameLayout2;->c:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, v8, p0}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    invoke-virtual {p1, v0, p0}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
     return-void
 .end method

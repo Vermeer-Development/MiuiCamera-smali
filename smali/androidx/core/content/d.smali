@@ -36,11 +36,7 @@
 
     packed-switch v0, :pswitch_data_0
 
-    check-cast p0, Ljava/util/function/Predicate;
-
-    check-cast p1, Landroid/content/ClipData$Item;
-
-    invoke-interface {p0, p1}, Ljava/util/function/Predicate;->test(Ljava/lang/Object;)Z
+    invoke-static {p0, p1}, Landroidx/core/util/Predicate;->d(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p0
 

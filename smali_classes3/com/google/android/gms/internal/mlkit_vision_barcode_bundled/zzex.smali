@@ -245,7 +245,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     monitor-enter p0
@@ -264,7 +264,7 @@
     :catchall_0
     move-exception p1
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_1
     :try_start_1
@@ -290,9 +290,10 @@
     :goto_0
     monitor-exit p0
 
+    :goto_1
     return-void
 
-    :goto_1
+    :goto_2
     monitor-exit p0
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0

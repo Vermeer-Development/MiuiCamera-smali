@@ -72,7 +72,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LWh/a;->e(Landroid/content/Context;)Landroid/graphics/Point;
+    invoke-static {p0}, Lai/a;->e(Landroid/content/Context;)Landroid/graphics/Point;
 
     move-result-object p0
 

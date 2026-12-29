@@ -189,6 +189,9 @@
 # virtual methods
 .method public allowsParallelEdges(Z)Lcom/google/common/graph/NetworkBuilder;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(Z)",
@@ -204,6 +207,9 @@
 
 .method public allowsSelfLoops(Z)Lcom/google/common/graph/NetworkBuilder;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(Z)",
@@ -263,6 +269,9 @@
 
 .method public expectedEdgeCount(I)Lcom/google/common/graph/NetworkBuilder;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I)",
@@ -290,6 +299,9 @@
 
 .method public expectedNodeCount(I)Lcom/google/common/graph/NetworkBuilder;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I)",

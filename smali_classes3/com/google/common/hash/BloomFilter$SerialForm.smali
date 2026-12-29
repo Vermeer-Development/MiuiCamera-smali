@@ -97,15 +97,15 @@
 
 # virtual methods
 .method public readResolve()Ljava/lang/Object;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/common/hash/BloomFilter;
+    new-instance v0, Lcom/google/common/hash/BloomFilter;
 
     new-instance v1, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;
 
-    iget-object v0, p0, Lcom/google/common/hash/BloomFilter$SerialForm;->data:[J
+    iget-object v2, p0, Lcom/google/common/hash/BloomFilter$SerialForm;->data:[J
 
-    invoke-direct {v1, v0}, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;-><init>([J)V
+    invoke-direct {v1, v2}, Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;-><init>([J)V
 
     iget v2, p0, Lcom/google/common/hash/BloomFilter$SerialForm;->numHashFunctions:I
 
@@ -115,9 +115,7 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/common/hash/BloomFilter;-><init>(Lcom/google/common/hash/BloomFilterStrategies$LockFreeBitArray;ILcom/google/common/hash/Funnel;Lcom/google/common/hash/BloomFilter$Strategy;Lcom/google/common/hash/BloomFilter$1;)V
 
-    return-object v6
+    return-object v0
 .end method

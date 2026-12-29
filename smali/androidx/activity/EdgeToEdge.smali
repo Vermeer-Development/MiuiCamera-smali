@@ -13,7 +13,7 @@
         "Landroidx/activity/SystemBarStyle;",
         "statusBarStyle",
         "navigationBarStyle",
-        "Lkf/A;",
+        "Lnf/x;",
         "enable",
         "(Landroidx/activity/ComponentActivity;Landroidx/activity/SystemBarStyle;Landroidx/activity/SystemBarStyle;)V",
         "enableEdgeToEdge",
@@ -116,7 +116,7 @@
 .end method
 
 .method public static final enable(Landroidx/activity/ComponentActivity;Landroidx/activity/SystemBarStyle;Landroidx/activity/SystemBarStyle;)V
-    .locals 9
+    .locals 8
 
     const-string v0, "<this>"
 
@@ -144,7 +144,7 @@
     invoke-static {v5, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
-    invoke-virtual {p1}, Landroidx/activity/SystemBarStyle;->getDetectDarkMode$activity_release()Lzf/l;
+    invoke-virtual {p1}, Landroidx/activity/SystemBarStyle;->getDetectDarkMode$activity_release()LCf/l;
 
     move-result-object v0
 
@@ -156,7 +156,7 @@
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {v0, v1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -167,7 +167,7 @@
     move-result v6
 
     .line 5
-    invoke-virtual {p2}, Landroidx/activity/SystemBarStyle;->getDetectDarkMode$activity_release()Lzf/l;
+    invoke-virtual {p2}, Landroidx/activity/SystemBarStyle;->getDetectDarkMode$activity_release()LCf/l;
 
     move-result-object v0
 
@@ -177,7 +177,7 @@
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {v0, v1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -211,18 +211,18 @@
 
     invoke-direct {v0}, Landroidx/activity/EdgeToEdgeApi29;-><init>()V
 
-    .line 9
     :cond_1
     :goto_0
+    move-object v1, v0
+
+    .line 9
     invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
 
     move-result-object v4
 
-    const-string/jumbo v8, "window"
+    const-string/jumbo v0, "window"
 
-    invoke-static {v4, v8}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    move-object v1, v0
+    invoke-static {v4, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     move-object v2, p1
 
@@ -236,9 +236,9 @@
 
     move-result-object p0
 
-    invoke-static {p0, v8}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {v0, p0}, Landroidx/activity/EdgeToEdgeImpl;->adjustLayoutInDisplayCutoutMode(Landroid/view/Window;)V
+    invoke-interface {v1, p0}, Landroidx/activity/EdgeToEdgeImpl;->adjustLayoutInDisplayCutoutMode(Landroid/view/Window;)V
 
     return-void
 .end method
@@ -262,7 +262,7 @@
 
     const/4 v3, 0x0
 
-    invoke-static/range {v0 .. v5}, Landroidx/activity/SystemBarStyle$Companion;->auto$default(Landroidx/activity/SystemBarStyle$Companion;IILzf/l;ILjava/lang/Object;)Landroidx/activity/SystemBarStyle;
+    invoke-static/range {v0 .. v5}, Landroidx/activity/SystemBarStyle$Companion;->auto$default(Landroidx/activity/SystemBarStyle$Companion;IILCf/l;ILjava/lang/Object;)Landroidx/activity/SystemBarStyle;
 
     move-result-object p1
 
@@ -283,7 +283,7 @@
 
     const/4 v3, 0x0
 
-    invoke-static/range {v0 .. v5}, Landroidx/activity/SystemBarStyle$Companion;->auto$default(Landroidx/activity/SystemBarStyle$Companion;IILzf/l;ILjava/lang/Object;)Landroidx/activity/SystemBarStyle;
+    invoke-static/range {v0 .. v5}, Landroidx/activity/SystemBarStyle$Companion;->auto$default(Landroidx/activity/SystemBarStyle$Companion;IILCf/l;ILjava/lang/Object;)Landroidx/activity/SystemBarStyle;
 
     move-result-object p2
 

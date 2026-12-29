@@ -2,1188 +2,450 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Lcom/faceunity/core/listener/OnExecuteListener;
+
 
 # instance fields
-.field public a:Ljava/util/ArrayList;
-
-.field public b:LH/m;
+.field public final a:Ljava/lang/Object;
 
 
 # direct methods
-.method public static a()Ljava/util/HashMap;
-    .locals 10
+.method public constructor <init>(Landroid/graphics/Bitmap;)V
+    .locals 1
 
-    new-instance v0, Ljava/util/HashMap;
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    .line 3
+    new-instance v0, Landroid/graphics/Canvas;
 
-    const v1, 0x7f1401ef
+    invoke-direct {v0, p1}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
 
-    const-string/jumbo v2, "taj_mahal"
+    iput-object v0, p0, LK/a;->a:Ljava/lang/Object;
 
-    const v3, 0x7f1401bc
+    return-void
+.end method
 
-    const-string/jumbo v4, "red_fort"
+.method public synthetic constructor <init>(Ljava/lang/Object;)V
+    .locals 0
 
-    invoke-static {v1, v0, v2, v3, v4}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
+    .line 1
+    iput-object p1, p0, LK/a;->a:Ljava/lang/Object;
 
-    const v1, 0x7f1401ab
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const-string v2, "gateway_mumbai"
-
-    const v3, 0x7f1401aa
-
-    const-string v4, "gateway_delhi"
-
-    invoke-static {v1, v0, v2, v3, v4}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v1, 0x7f14019c
-
-    const-string v2, "agra_fort"
-
-    const v3, 0x7f14019d
-
-    const-string v4, "amber_fort"
-
-    invoke-static {v1, v0, v2, v3, v4}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v1, 0x7f1401ce
-
-    const-string v2, "flower"
-
-    const v3, 0x7f1401e2
-
-    const-string v4, "fleshiness"
-
-    invoke-static {v1, v0, v2, v3, v4}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v1, 0x7f1401d5
-
-    const-string v2, "leafs"
-
-    const v3, 0x7f1401d0
-
-    const-string v4, "grassplot"
-
-    invoke-static {v1, v0, v2, v3, v4}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v1, 0x7f1401d1
-
-    const-string v2, "plants"
-
-    const v3, 0x7f1401c9
-
-    const-string v4, "cow"
-
-    invoke-static {v1, v0, v2, v3, v4}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v1, 0x7f1401cc
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    const-string v2, "dog"
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v2, 0x7f1401c5
-
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    const-string v3, "cat"
-
-    invoke-virtual {v0, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v3, 0x7f1401e0
-
-    const-string v4, "bluesky"
-
-    const v5, 0x7f1401da
-
-    const-string v6, "overcast"
-
-    invoke-static {v3, v0, v4, v5, v6}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v3, 0x7f1401c7
-
-    const-string v4, "cloudy"
-
-    const v5, 0x7f1401cf
-
-    const-string v6, "delicacy"
-
-    invoke-static {v3, v0, v4, v5, v6}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v3, 0x7f1401c1
-
-    const-string v4, "buddha"
-
-    const v5, 0x7f1401d8
-
-    const-string v6, "motorcycle"
-
-    invoke-static {v3, v0, v4, v5, v6}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v3, 0x7f1401e3
-
-    const-string/jumbo v4, "sunrise_sunset"
-
-    const v5, 0x7f1401d9
-
-    const-string v6, "nightscape"
-
-    invoke-static {v3, v0, v4, v5, v6}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v3, 0x7f1401c8
-
-    const-string v4, "coconut_tree"
-
-    const v5, 0x7f1401d6
-
-    const-string v6, "monkey"
-
-    invoke-static {v3, v0, v4, v5, v6}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v3, 0x7f140168
-
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v3
-
-    const-string/jumbo v4, "time"
-
-    invoke-virtual {v0, v4, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v4, 0x7f14019b
-
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v4
-
-    const-string v5, "ai_trigger"
-
-    invoke-virtual {v0, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v4, 0x7f1401a9
-
-    const-string v5, "happy_time"
-
-    const v6, 0x7f1401a0
-
-    const-string v7, "beauty_charm"
-
-    invoke-static {v4, v0, v5, v6, v7}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v4, 0x7f1401ba
-
-    const-string v5, "party_time"
-
-    const v6, 0x7f1401bd
-
-    const-string/jumbo v7, "republic_day"
-
-    invoke-static {v4, v0, v5, v6, v7}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v4, 0x7f1401b1
-
-    const-string v5, "holi"
-
-    const v6, 0x7f1401bb
-
-    const-string/jumbo v7, "rakhi"
-
-    invoke-static {v4, v0, v5, v6, v7}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v4, 0x7f1401a8
-
-    const-string v5, "elephant_god"
-
-    const v6, 0x7f1401a6
-
-    const-string v7, "diwali"
-
-    invoke-static {v4, v0, v5, v6, v7}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v4, 0x7f1401a7
-
-    const-string v5, "dussehra"
-
-    const v6, 0x7f1401a4
-
-    const-string v7, "1225"
-
-    invoke-static {v4, v0, v5, v6, v7}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v4, 0x7f1401ca
-
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v4
-
-    const-string v5, "curry"
-
-    invoke-virtual {v0, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v4, 0x7f1401a5
-
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v4
-
-    const-string v5, "coffee"
-
-    invoke-virtual {v0, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v5, 0x7f1401e6
-
-    const-string/jumbo v6, "tutuk"
-
-    const v7, 0x7f1401b6
-
-    const-string v8, "namaste"
-
-    invoke-static {v5, v0, v6, v7, v8}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v5, 0x7f14019e
-
-    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v5
-
-    const-string v6, "kids"
-
-    invoke-virtual {v0, v6, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v6, 0x7f1401ac
-
-    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v6
-
-    const-string v7, "great_wall"
-
-    invoke-virtual {v0, v7, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v6, 0x7f1401f1
-
-    const-string/jumbo v7, "the_palace_museum"
-
-    const v8, 0x7f1401f0
-
-    const-string/jumbo v9, "temple_of_heaven"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401f3
-
-    const-string/jumbo v7, "the_summer_palace"
-
-    const v8, 0x7f1401fa
-
-    const-string/jumbo v9, "west_lake"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401ee
-
-    const-string/jumbo v7, "suzhou_gardens"
-
-    const v8, 0x7f1401b5
-
-    const-string v9, "mount_huang"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401f4
-
-    const-string/jumbo v7, "the_terracotta_army"
-
-    const v8, 0x7f1401fc
-
-    const-string/jumbo v9, "zhang_jia_jie"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401af
-
-    const-string v7, "hang_ya_cave"
-
-    const v8, 0x7f1401ad
-
-    const-string v9, "gu_lang_island"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401f2
-
-    const-string/jumbo v7, "the_potala_palace"
-
-    const v8, 0x7f1401f8
-
-    const-string/jumbo v9, "victoria_harbor"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401ec
-
-    const-string v7, "0101_c"
-
-    const v8, 0x7f1401b4
-
-    const-string v9, "0815_c"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401b9
-
-    const-string v7, "0100_c"
-
-    const v8, 0x7f1401b3
-
-    const-string v9, "1208_c"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401b8
-
-    const-string v7, "0101"
-
-    const v8, 0x7f1401a2
-
-    const-string v9, "0601"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401f7
-
-    const-string v7, "0214"
-
-    const v8, 0x7f1401e1
-
-    const-string/jumbo v9, "snow"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401c6
-
-    const-string v7, "city"
-
-    const v8, 0x7f1401dd
-
-    const-string/jumbo v9, "water_edge"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401cd
-
-    const-string/jumbo v7, "underwater"
-
-    const v8, 0x7f1401c0
-
-    const-string v9, "beach"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401a3
-
-    const-string v7, "chongqing"
-
-    const v8, 0x7f14019f
-
-    const-string v9, "beijing"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401eb
-
-    const-string/jumbo v7, "shanghai"
-
-    const v8, 0x7f1401ae
-
-    const-string v9, "guangzhou"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401f5
-
-    const-string/jumbo v7, "tianjin"
-
-    const v8, 0x7f1401b0
-
-    const-string v9, "hangzhou"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401a1
-
-    const-string v7, "chengdu"
-
-    const v8, 0x7f1401fb
-
-    const-string/jumbo v9, "wuhan"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401ed
-
-    const-string/jumbo v7, "suzhou"
-
-    const v8, 0x7f1401b7
-
-    const-string v9, "nanjing"
-
-    invoke-static {v6, v0, v7, v8, v9}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v6, 0x7f1401b2
-
-    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v6
-
-    const-string v7, "huoguo"
-
-    invoke-virtual {v0, v7, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string v6, "coffee_c"
-
-    invoke-virtual {v0, v6, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string v4, "dog_c"
-
-    invoke-virtual {v0, v4, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string v1, "cat_c"
-
-    invoke-virtual {v0, v1, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string v1, "kids_c"
-
-    invoke-virtual {v0, v1, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v1, 0x7f1407a2
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    const-string/jumbo v2, "super_moon_reset"
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v1, 0x7f14104c
-
-    const-string/jumbo v2, "super_moon_airplane"
-
-    const v4, 0x7f14104d
-
-    const-string/jumbo v5, "super_moon_flying_bird"
-
-    invoke-static {v1, v0, v2, v4, v5}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v1, 0x7f141048
-
-    const-string/jumbo v2, "super_moon_black_cat"
-
-    const v4, 0x7f14104a
-
-    const-string/jumbo v5, "super_moon_cable_car"
-
-    invoke-static {v1, v0, v2, v4, v5}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v1, 0x7f14104b
-
-    const-string/jumbo v2, "super_moon_climb"
-
-    const v4, 0x7f141050
-
-    const-string/jumbo v5, "super_moon_leaf"
-
-    invoke-static {v1, v0, v2, v4, v5}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v1, 0x7f141049
-
-    const-string/jumbo v2, "super_moon_branch_bird"
-
-    const v4, 0x7f141054
-
-    const-string/jumbo v5, "super_moon_window"
-
-    invoke-static {v1, v0, v2, v4, v5}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v1, 0x7f14104f
-
-    const-string/jumbo v2, "super_moon_text_2"
-
-    const v4, 0x7f141053
-
-    const-string/jumbo v5, "super_moon_text_3"
-
-    invoke-static {v1, v0, v2, v4, v5}, LA/c0;->i(ILjava/util/HashMap;Ljava/lang/String;ILjava/lang/String;)V
-
-    const v1, 0x7f140a17
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    const-string/jumbo v2, "super_moon_text_5"
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v1, 0x7f141047
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    const-string/jumbo v2, "super_moon_text_6"
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string/jumbo v2, "super_moon_text_7"
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v1, 0x7f141051
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    const-string/jumbo v2, "super_moon_text_8"
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string/jumbo v1, "super_moon_text_1"
-
-    invoke-virtual {v0, v1, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v1, 0x7f14005e
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    const-string/jumbo v2, "super_moon_text_4"
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v1, 0x7f1401fe
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    const-string v2, "location"
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string v2, "location_time_1"
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const-string v2, "location_time_2"
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    const v1, 0x7f140d7c
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v1
-
-    const-string v2, "longitude_latitude"
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    return-object v0
+    return-void
 .end method
 
 
 # virtual methods
-.method public final b()Ljava/util/ArrayList;
-    .locals 22
+.method public a(II)V
+    .locals 1
 
-    move-object/from16 v0, p0
+    iget-object p0, p0, LK/a;->a:Ljava/lang/Object;
 
-    new-instance v1, Ljava/util/ArrayList;
+    check-cast p0, Landroid/graphics/Canvas;
 
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+    const/4 v0, 0x0
 
-    const-string v1, "AbstractParser"
+    invoke-virtual {p0, v0, v0, p1, p2}, Landroid/graphics/Canvas;->clipRect(IIII)Z
 
-    iget-object v2, v0, LK/a;->a:Ljava/util/ArrayList;
+    return-void
+.end method
 
-    const-string/jumbo v3, "start ... type ="
+.method public b(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+    .locals 1
 
-    :try_start_0
-    invoke-static {}, LK/a;->a()Ljava/util/HashMap;
+    const-string v0, "bitmap"
 
-    move-result-object v4
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
+    const-string v0, "dst"
 
-    move-result-object v5
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v5}, Landroid/app/Application;->getResources()Landroid/content/res/Resources;
+    iget-object p0, p0, LK/a;->a:Ljava/lang/Object;
 
-    move-result-object v5
+    check-cast p0, Landroid/graphics/Canvas;
 
-    const/high16 v6, 0x7f130000
+    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/RectF;Landroid/graphics/Paint;)V
 
-    invoke-virtual {v5, v6}, Landroid/content/res/Resources;->openRawResource(I)Ljava/io/InputStream;
+    return-void
+.end method
 
-    move-result-object v5
+.method public c(FFFFLandroid/graphics/Paint;)V
+    .locals 6
 
-    invoke-static {}, Lorg/xmlpull/v1/XmlPullParserFactory;->newInstance()Lorg/xmlpull/v1/XmlPullParserFactory;
+    const-string/jumbo v0, "paint"
 
-    move-result-object v6
+    invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v6}, Lorg/xmlpull/v1/XmlPullParserFactory;->newPullParser()Lorg/xmlpull/v1/XmlPullParser;
+    iget-object p0, p0, LK/a;->a:Ljava/lang/Object;
 
-    move-result-object v6
+    move-object v0, p0
 
-    new-instance v7, Ljava/io/InputStreamReader;
+    check-cast v0, Landroid/graphics/Canvas;
 
-    invoke-direct {v7, v5}, Ljava/io/InputStreamReader;-><init>(Ljava/io/InputStream;)V
+    move v1, p1
 
-    invoke-interface {v6, v7}, Lorg/xmlpull/v1/XmlPullParser;->setInput(Ljava/io/Reader;)V
+    move v2, p2
 
-    invoke-static {}, Lrc/d;->a()I
+    move v3, p3
 
-    move-result v5
+    move v4, p4
 
-    invoke-interface {v6}, Lorg/xmlpull/v1/XmlPullParser;->getEventType()I
+    move-object v5, p5
 
-    move-result v7
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    new-instance v8, Ljava/lang/StringBuilder;
+    return-void
+.end method
 
-    invoke-direct {v8, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+.method public d(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    .locals 1
 
-    invoke-virtual {v8, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const-string/jumbo v0, "text"
 
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-result-object v3
+    const-string/jumbo v0, "paint"
 
-    const/4 v8, 0x0
+    invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-array v9, v8, [Ljava/lang/Object;
+    iget-object p0, p0, LK/a;->a:Ljava/lang/Object;
 
-    invoke-static {v1, v3, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    check-cast p0, Landroid/graphics/Canvas;
 
-    new-instance v3, LI/a;
+    invoke-virtual {p0, p1, p2, p3, p4}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
+    return-void
+.end method
 
-    invoke-virtual {v3}, LI/a;->M()V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-    .catch Lorg/xmlpull/v1/XmlPullParserException; {:try_start_0 .. :try_end_0} :catch_0
+.method public e(I)Z
+    .locals 6
 
-    const/4 v9, 0x0
+    const-string/jumbo v0, "onASDChange spots = "
 
-    move/from16 v18, v8
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
-    move/from16 v19, v18
+    move-result-object v0
 
-    move/from16 v20, v19
+    const/4 v1, 0x0
 
-    move/from16 v21, v20
+    new-array v2, v1, [Ljava/lang/Object;
 
-    move-object/from16 v16, v9
+    const-string v3, "ASDHandler"
 
-    move-object/from16 v17, v16
+    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
-    const/4 v9, 0x1
+    iget-object p0, p0, LK/a;->a:Ljava/lang/Object;
 
-    if-eq v7, v9, :cond_d
+    check-cast p0, LK/b;
 
-    if-eqz v7, :cond_b
+    iget v0, p0, LK/b;->d:I
 
-    const/4 v10, -0x1
+    sget-object v2, LH/a;->a:Landroid/util/SparseArray;
 
-    const-string/jumbo v11, "watermark"
+    const-string v4, "negative"
 
-    const/4 v12, 0x4
+    invoke-virtual {v2, v0, v4}, Landroid/util/SparseArray;->get(ILjava/lang/Object;)Ljava/lang/Object;
 
-    const/4 v13, 0x3
+    move-result-object v0
 
-    const/4 v14, 0x2
+    check-cast v0, Ljava/lang/String;
 
-    if-eq v7, v14, :cond_7
+    const/4 v5, 0x1
 
-    if-eq v7, v13, :cond_0
+    if-ne v0, v4, :cond_1
 
-    if-eq v7, v12, :cond_7
+    invoke-virtual {v2, p1, v4}, Landroid/util/SparseArray;->get(ILjava/lang/Object;)Ljava/lang/Object;
 
-    goto/16 :goto_6
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/String;
+
+    if-eq v0, v4, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    :try_start_1
-    invoke-interface {v6}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-static {v11, v7}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_6
-
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v9, "ic_wp_"
-
-    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v9, v0, LK/a;->b:LH/m;
-
-    iget-object v9, v9, LH/m;->a:Ljava/lang/String;
-
-    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v7
-
-    iget-object v9, v3, LI/a;->a:Ljava/lang/Object;
-
-    check-cast v9, Ljava/util/HashMap;
-
-    invoke-virtual {v9, v7}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v7
-
-    check-cast v7, Ljava/lang/Integer;
-
-    if-eqz v7, :cond_1
-
-    invoke-virtual {v7}, Ljava/lang/Integer;->intValue()I
-
-    move-result v7
+    move v0, v1
 
     goto :goto_1
 
     :cond_1
-    move v7, v10
+    :goto_0
+    move v0, v5
 
     :goto_1
-    if-eq v7, v10, :cond_2
+    iput p1, p0, LK/b;->d:I
 
-    iget-object v9, v0, LK/a;->b:LH/m;
+    if-eqz v0, :cond_4
 
-    iput v7, v9, LH/m;->d:I
+    invoke-virtual {p0}, LK/b;->a()LJ/m;
 
-    goto :goto_2
+    move-result-object p0
 
-    :catch_0
-    move-exception v0
+    new-instance p1, Ljava/lang/StringBuilder;
 
-    goto/16 :goto_7
+    const-string v0, "item="
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    new-array v0, v1, [Ljava/lang/Object;
+
+    invoke-static {v3, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    if-eqz p0, :cond_3
+
+    invoke-static {}, LX3/a;->a()LX3/a;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_2
+
+    invoke-interface {p1, p0}, LX3/a;->t8(LJ/m;)V
 
     :cond_2
-    :goto_2
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v9, "ic_wr_"
-
-    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v9, v0, LK/a;->b:LH/m;
-
-    iget-object v9, v9, LH/m;->a:Ljava/lang/String;
-
-    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v7
-
-    iget-object v9, v3, LI/a;->a:Ljava/lang/Object;
-
-    check-cast v9, Ljava/util/HashMap;
-
-    invoke-virtual {v9, v7}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v7
-
-    check-cast v7, Ljava/lang/Integer;
-
-    if-eqz v7, :cond_3
-
-    invoke-virtual {v7}, Ljava/lang/Integer;->intValue()I
-
-    move-result v7
-
-    goto :goto_3
+    return v5
 
     :cond_3
-    move v7, v10
+    invoke-static {}, LX3/B;->a()LX3/B;
 
-    :goto_3
-    if-eq v7, v10, :cond_4
+    move-result-object p0
 
-    iget-object v9, v0, LK/a;->b:LH/m;
+    if-eqz p0, :cond_4
 
-    iput v7, v9, LH/m;->h:I
+    const/16 p1, 0x59
+
+    invoke-interface {p0, p1}, LX3/B;->findBestWatermarkItem(I)V
 
     :cond_4
-    iget-object v7, v0, LK/a;->b:LH/m;
+    return v1
+.end method
 
-    iget v9, v7, LH/m;->f:I
+.method public f(I)V
+    .locals 0
 
-    if-eq v5, v9, :cond_5
+    iget-object p0, p0, LK/a;->a:Ljava/lang/Object;
 
-    if-nez v9, :cond_c
+    check-cast p0, Landroid/graphics/Canvas;
+
+    invoke-virtual {p0, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
+
+    return-void
+.end method
+
+.method public g(FFF)V
+    .locals 0
+
+    iget-object p0, p0, LK/a;->a:Ljava/lang/Object;
+
+    check-cast p0, Landroid/graphics/Canvas;
+
+    invoke-virtual {p0, p1, p2, p3}, Landroid/graphics/Canvas;->rotate(FFF)V
+
+    return-void
+.end method
+
+.method public h(FF)V
+    .locals 0
+
+    iget-object p0, p0, LK/a;->a:Ljava/lang/Object;
+
+    check-cast p0, Landroid/graphics/Canvas;
+
+    invoke-virtual {p0, p1, p2}, Landroid/graphics/Canvas;->translate(FF)V
+
+    return-void
+.end method
+
+.method public onCompleted()V
+    .locals 12
+
+    iget-object p0, p0, LK/a;->a:Ljava/lang/Object;
+
+    check-cast p0, Lse/n;
+
+    iget-object v0, p0, Lse/n;->b:LUd/b;
+
+    const/4 v1, 0x0
+
+    const-string v2, "mEditorSourceRepo"
+
+    if-eqz v0, :cond_9
+
+    iget-object v0, v0, LUd/b;->k:Lorg/json/JSONObject;
+
+    sget-object v3, LNd/a;->a:Ljava/lang/String;
+
+    const-string v3, "animation_engine"
+
+    invoke-virtual {v0, v3}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
+
+    move-result v0
+
+    const/4 v3, 0x0
+
+    if-eqz v0, :cond_4
+
+    iget-object v0, p0, Lse/n;->t:LOd/e;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, LOd/e;->d()V
+
+    :cond_0
+    sget-object v0, Lse/n;->z:Lcom/faceunity/core/avatar/model/Avatar;
+
+    if-eqz v0, :cond_4
+
+    iget-object v4, p0, Lse/n;->b:LUd/b;
+
+    if-eqz v4, :cond_3
+
+    invoke-virtual {v4}, LUd/b;->d()Ljava/util/ArrayList;
+
+    move-result-object v4
+
+    iget-object v5, p0, Lse/n;->b:LUd/b;
+
+    if-eqz v5, :cond_2
+
+    invoke-virtual {v5}, LUd/b;->e()Ljava/util/HashMap;
+
+    move-result-object v5
+
+    iget-object v6, p0, Lse/n;->b:LUd/b;
+
+    if-eqz v6, :cond_1
+
+    invoke-virtual {v6}, LUd/b;->f()Ljava/util/ArrayList;
+
+    move-result-object v2
+
+    new-instance v6, LOd/e;
+
+    invoke-direct {v6, v0}, LOd/e;-><init>(Lcom/faceunity/core/avatar/model/Avatar;)V
+
+    invoke-virtual {v6, v4, v5, v2}, LOd/e;->a(Ljava/util/ArrayList;Ljava/util/HashMap;Ljava/util/ArrayList;)V
+
+    iput-object v6, p0, Lse/n;->t:LOd/e;
+
+    invoke-virtual {v4}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v2
+
+    :goto_0
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_4
+
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Lcom/faceunity/core/entity/FUAnimationBundleData;
+
+    iget-object v5, v0, Lcom/faceunity/core/avatar/model/Avatar;->animation:Lcom/faceunity/core/avatar/avatar/Animation;
+
+    invoke-virtual {v5, v4, v3}, Lcom/faceunity/core/avatar/avatar/Animation;->addAnimation(Lcom/faceunity/core/entity/FUAnimationBundleData;Z)V
+
+    goto :goto_0
+
+    :cond_1
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_2
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_3
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+
+    throw v1
+
+    :cond_4
+    iget-object v0, p0, Lse/n;->g:LPd/c;
+
+    if-eqz v0, :cond_5
+
+    iget-object v1, v0, LPd/c;->a:Ljava/lang/String;
 
     :cond_5
-    invoke-virtual {v2, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    const-string v0, "head"
 
-    goto/16 :goto_6
+    invoke-static {v1, v0, v3}, LTg/l;->q(Ljava/lang/String;Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_7
+
+    iget-object v0, p0, Lse/n;->t:LOd/e;
+
+    if-eqz v0, :cond_6
+
+    invoke-virtual {v0}, LOd/e;->d()V
 
     :cond_6
-    const-string/jumbo v7, "watermarks"
+    iget-object p0, p0, Lse/n;->t:LOd/e;
 
-    invoke-interface {v6}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
+    if-eqz p0, :cond_8
 
-    move-result-object v9
+    new-instance v0, Lcom/faceunity/core/entity/FUAnimationBundleData;
 
-    invoke-static {v7, v9}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+    const/4 v8, 0x0
 
-    move-result v7
+    const/4 v9, 0x0
 
-    if-eqz v7, :cond_c
+    const-string/jumbo v1, "pta/animation/ani_xiaomi_huxi.bundle"
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    const/4 v2, 0x0
 
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    const/4 v3, 0x0
 
-    const-string v3, "end this parser watermarkItems="
+    const/4 v4, 0x1
 
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/4 v5, 0x0
 
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+    const/4 v6, 0x0
 
-    move-result v3
+    const/4 v7, 0x0
 
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const/16 v10, 0x1f6
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const/4 v11, 0x0
 
-    move-result-object v0
+    invoke-direct/range {v0 .. v11}, Lcom/faceunity/core/entity/FUAnimationBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Boolean;ILjava/lang/String;Ljava/lang/Integer;Ljava/lang/Boolean;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    new-array v3, v8, [Ljava/lang/Object;
+    invoke-virtual {p0, v0}, LOd/e;->c(Lcom/faceunity/core/entity/FUAnimationBundleData;)V
 
-    invoke-static {v1, v0, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    goto/16 :goto_8
+    return-void
 
     :cond_7
-    invoke-interface {v6}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
+    iget-object p0, p0, Lse/n;->t:LOd/e;
 
-    move-result-object v7
+    if-eqz p0, :cond_8
 
-    if-nez v7, :cond_8
-
-    goto/16 :goto_6
+    invoke-virtual {p0}, LOd/e;->e()V
 
     :cond_8
-    invoke-interface {v6}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-virtual {v7}, Ljava/lang/String;->hashCode()I
-
-    move-result v15
-
-    sparse-switch v15, :sswitch_data_0
-
-    goto :goto_4
-
-    :sswitch_0
-    const-string v9, "location"
-
-    invoke-virtual {v7, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_9
-
-    move v9, v12
-
-    goto :goto_5
-
-    :sswitch_1
-    const-string v9, "country"
-
-    invoke-virtual {v7, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_9
-
-    const/4 v9, 0x5
-
-    goto :goto_5
-
-    :sswitch_2
-    const-string/jumbo v9, "type"
-
-    invoke-virtual {v7, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_9
-
-    move v9, v14
-
-    goto :goto_5
-
-    :sswitch_3
-    const-string/jumbo v9, "text"
-
-    invoke-virtual {v7, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_9
-
-    const/4 v9, 0x6
-
-    goto :goto_5
-
-    :sswitch_4
-    const-string v11, "key"
-
-    invoke-virtual {v7, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_9
-
-    goto :goto_5
-
-    :sswitch_5
-    const-string v9, "id"
-
-    invoke-virtual {v7, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_9
-
-    move v9, v13
-
-    goto :goto_5
-
-    :sswitch_6
-    invoke-virtual {v7, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_9
-
-    move v9, v8
-
-    goto :goto_5
+    return-void
 
     :cond_9
-    :goto_4
-    move v9, v10
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    :goto_5
-    packed-switch v9, :pswitch_data_0
-
-    goto/16 :goto_6
-
-    :pswitch_0
-    invoke-interface {v6}, Lorg/xmlpull/v1/XmlPullParser;->nextText()Ljava/lang/String;
-
-    move-result-object v7
-
-    iget-object v9, v0, LK/a;->b:LH/m;
-
-    iput-object v7, v9, LH/m;->c:Ljava/lang/String;
-
-    move-object/from16 v17, v7
-
-    goto/16 :goto_6
-
-    :pswitch_1
-    invoke-interface {v6}, Lorg/xmlpull/v1/XmlPullParser;->nextText()Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-static {v7}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
-
-    move-result v7
-
-    iget-object v9, v0, LK/a;->b:LH/m;
-
-    iput v7, v9, LH/m;->f:I
-
-    move/from16 v21, v7
-
-    goto :goto_6
-
-    :pswitch_2
-    invoke-interface {v6}, Lorg/xmlpull/v1/XmlPullParser;->nextText()Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-static {v7}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
-
-    move-result v7
-
-    iget-object v9, v0, LK/a;->b:LH/m;
-
-    iput v7, v9, LH/m;->e:I
-
-    move/from16 v20, v7
-
-    goto :goto_6
-
-    :pswitch_3
-    invoke-interface {v6}, Lorg/xmlpull/v1/XmlPullParser;->nextText()Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-static {v7}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
-
-    move-result v7
-
-    iget-object v9, v0, LK/a;->b:LH/m;
-
-    iput v7, v9, LH/m;->d:I
-
-    move/from16 v19, v7
-
-    goto :goto_6
-
-    :pswitch_4
-    invoke-interface {v6}, Lorg/xmlpull/v1/XmlPullParser;->nextText()Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-static {v7}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
-
-    move-result v7
-
-    iget-object v9, v0, LK/a;->b:LH/m;
-
-    iput v7, v9, LH/m;->b:I
-
-    move/from16 v18, v7
-
-    goto :goto_6
-
-    :pswitch_5
-    invoke-interface {v6}, Lorg/xmlpull/v1/XmlPullParser;->nextText()Ljava/lang/String;
-
-    move-result-object v7
-
-    iget-object v9, v0, LK/a;->b:LH/m;
-
-    iput-object v7, v9, LH/m;->a:Ljava/lang/String;
-
-    invoke-virtual {v4, v7}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v9
-
-    check-cast v9, Ljava/lang/Integer;
-
-    if-eqz v9, :cond_a
-
-    invoke-virtual {v9}, Ljava/lang/Integer;->intValue()I
-
-    move-result v10
-
-    if-eqz v10, :cond_a
-
-    iget-object v10, v0, LK/a;->b:LH/m;
-
-    iput-object v9, v10, LH/m;->g:Ljava/lang/Integer;
-
-    :cond_a
-    move-object/from16 v16, v7
-
-    goto :goto_6
-
-    :pswitch_6
-    new-instance v7, LH/m;
-
-    move-object v9, v7
-
-    move-object/from16 v10, v16
-
-    move/from16 v11, v18
-
-    move-object/from16 v12, v17
-
-    move/from16 v13, v19
-
-    move/from16 v14, v20
-
-    move/from16 v15, v21
-
-    invoke-direct/range {v9 .. v15}, LH/m;-><init>(Ljava/lang/String;ILjava/lang/String;III)V
-
-    iput-object v7, v0, LK/a;->b:LH/m;
-
-    goto :goto_6
-
-    :cond_b
-    invoke-virtual {v2}, Ljava/util/ArrayList;->clear()V
-
-    :cond_c
-    :goto_6
-    invoke-interface {v6}, Lorg/xmlpull/v1/XmlPullParser;->next()I
-
-    move-result v7
-    :try_end_1
-    .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
-    .catch Lorg/xmlpull/v1/XmlPullParserException; {:try_start_1 .. :try_end_1} :catch_0
-
-    goto/16 :goto_0
-
-    :goto_7
-    invoke-static {v1, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    :cond_d
-    :goto_8
-    return-object v2
-
-    nop
-
-    :sswitch_data_0
-    .sparse-switch
-        -0xcb8979c -> :sswitch_6
-        0xd1b -> :sswitch_5
-        0x19e5f -> :sswitch_4
-        0x36452d -> :sswitch_3
-        0x368f3a -> :sswitch_2
-        0x39175796 -> :sswitch_1
-        0x714f9fb5 -> :sswitch_0
-    .end sparse-switch
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    throw v1
 .end method

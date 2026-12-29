@@ -16,7 +16,7 @@
         "contains",
         "(Landroid/util/SparseBooleanArray;I)Z",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "set",
         "(Landroid/util/SparseBooleanArray;IZ)V",
         "other",
@@ -30,7 +30,7 @@
         "(Landroid/util/SparseBooleanArray;IZ)Z",
         "Lkotlin/Function0;",
         "getOrElse",
-        "(Landroid/util/SparseBooleanArray;ILzf/a;)Z",
+        "(Landroid/util/SparseBooleanArray;ILCf/a;)Z",
         "isEmpty",
         "(Landroid/util/SparseBooleanArray;)Z",
         "isNotEmpty",
@@ -40,13 +40,13 @@
         "Lkotlin/Function2;",
         "action",
         "forEach",
-        "(Landroid/util/SparseBooleanArray;Lzf/p;)V",
-        "Llf/A;",
+        "(Landroid/util/SparseBooleanArray;LCf/p;)V",
+        "Lof/C;",
         "keyIterator",
-        "(Landroid/util/SparseBooleanArray;)Llf/A;",
-        "Llf/m;",
+        "(Landroid/util/SparseBooleanArray;)Lof/C;",
+        "Lof/n;",
         "valueIterator",
-        "(Landroid/util/SparseBooleanArray;)Llf/m;",
+        "(Landroid/util/SparseBooleanArray;)Lof/n;",
         "getSize",
         "(Landroid/util/SparseBooleanArray;)I",
         "size",
@@ -74,12 +74,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -94,12 +93,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -114,27 +112,26 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public static final forEach(Landroid/util/SparseBooleanArray;Lzf/p;)V
+.method public static final forEach(Landroid/util/SparseBooleanArray;LCf/p;)V
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/util/SparseBooleanArray;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Ljava/lang/Integer;",
             "-",
             "Ljava/lang/Boolean;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -164,7 +161,7 @@
 
     move-result-object v3
 
-    invoke-interface {p1, v2, v3}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2, v3}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     add-int/lit8 v1, v1, 0x1
 
@@ -184,14 +181,14 @@
     return p0
 .end method
 
-.method public static final getOrElse(Landroid/util/SparseBooleanArray;ILzf/a;)Z
+.method public static final getOrElse(Landroid/util/SparseBooleanArray;ILCf/a;)Z
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/util/SparseBooleanArray;",
             "I",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/Boolean;",
             ">;)Z"
         }
@@ -207,10 +204,10 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -220,7 +217,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -245,12 +241,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -265,16 +260,15 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public static final keyIterator(Landroid/util/SparseBooleanArray;)Llf/A;
+.method public static final keyIterator(Landroid/util/SparseBooleanArray;)Lof/C;
     .locals 1
 
     new-instance v0, Landroidx/core/util/SparseBooleanArrayKt$keyIterator$1;
@@ -373,7 +367,7 @@
     return-void
 .end method
 
-.method public static final valueIterator(Landroid/util/SparseBooleanArray;)Llf/m;
+.method public static final valueIterator(Landroid/util/SparseBooleanArray;)Lof/n;
     .locals 1
 
     new-instance v0, Landroidx/core/util/SparseBooleanArrayKt$valueIterator$1;

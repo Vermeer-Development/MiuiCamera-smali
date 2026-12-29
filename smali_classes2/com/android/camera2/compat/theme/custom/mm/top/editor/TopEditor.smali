@@ -267,20 +267,20 @@
     return-void
 .end method
 
-.method public static synthetic a()Lkf/A;
+.method public static synthetic a()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->createBlankViews$lambda$3$lambda$1()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->createBlankViews$lambda$3$lambda$1()Lnf/x;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static final synthetic access$animScale(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;FLzf/a;)V
+.method public static final synthetic access$animScale(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;FLCf/a;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->animScale(Landroid/view/View;FLzf/a;)V
+    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->animScale(Landroid/view/View;FLCf/a;)V
 
     return-void
 .end method
@@ -317,47 +317,47 @@
     return-object p0
 .end method
 
-.method public static final synthetic access$hideFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+.method public static final synthetic access$hideFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->hideFill(Landroid/view/View;Lzf/a;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->hideFill(Landroid/view/View;LCf/a;)V
 
     return-void
 .end method
 
-.method public static final synthetic access$hideStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+.method public static final synthetic access$hideStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->hideStroke(Landroid/view/View;Lzf/a;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->hideStroke(Landroid/view/View;LCf/a;)V
 
     return-void
 .end method
 
-.method public static final synthetic access$showFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+.method public static final synthetic access$showFill(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->showFill(Landroid/view/View;Lzf/a;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->showFill(Landroid/view/View;LCf/a;)V
 
     return-void
 .end method
 
-.method public static final synthetic access$showStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;Lzf/a;)V
+.method public static final synthetic access$showStroke(Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;Landroid/view/View;LCf/a;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->showStroke(Landroid/view/View;Lzf/a;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->showStroke(Landroid/view/View;LCf/a;)V
 
     return-void
 .end method
 
-.method private final animAlpha(Landroid/view/View;FLzf/a;)V
+.method private final animAlpha(Landroid/view/View;FLCf/a;)V
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
             "F",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -374,7 +374,7 @@
 
     new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$animAlpha$1;
 
-    invoke-direct {v1, p3}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$animAlpha$1;-><init>(Lzf/a;)V
+    invoke-direct {v1, p3}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$animAlpha$1;-><init>(LCf/a;)V
 
     const/4 p3, 0x1
 
@@ -431,15 +431,15 @@
     return-void
 .end method
 
-.method private final animScale(Landroid/view/View;FLzf/a;)V
+.method private final animScale(Landroid/view/View;FLCf/a;)V
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
             "F",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -456,7 +456,7 @@
 
     new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$animScale$1;
 
-    invoke-direct {v1, p3}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$animScale$1;-><init>(Lzf/a;)V
+    invoke-direct {v1, p3}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$animScale$1;-><init>(LCf/a;)V
 
     const/4 p3, 0x1
 
@@ -519,10 +519,10 @@
     return-void
 .end method
 
-.method public static synthetic b()Lkf/A;
+.method public static synthetic b()Lnf/x;
     .locals 1
 
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->createBlankViews$lambda$3$lambda$2()Lkf/A;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->createBlankViews$lambda$3$lambda$2()Lnf/x;
 
     move-result-object v0
 
@@ -689,7 +689,7 @@
 
     new-instance v6, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v7, "tag = "
+    const-string v7, "tag = "
 
     invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -729,24 +729,24 @@
 
     if-eqz v4, :cond_1
 
-    new-instance v4, LK4/h;
+    new-instance v4, LL9/b;
 
-    const/4 v5, 0x4
+    const/4 v5, 0x5
 
-    invoke-direct {v4, v5}, LK4/h;-><init>(I)V
+    invoke-direct {v4, v5}, LL9/b;-><init>(I)V
 
-    invoke-direct {p0, v3, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->showStroke(Landroid/view/View;Lzf/a;)V
+    invoke-direct {p0, v3, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->showStroke(Landroid/view/View;LCf/a;)V
 
     goto :goto_1
 
     :cond_1
-    new-instance v4, LK4/i;
+    new-instance v4, LM4/r;
 
-    const/4 v5, 0x3
+    const/4 v5, 0x4
 
-    invoke-direct {v4, v5}, LK4/i;-><init>(I)V
+    invoke-direct {v4, v5}, LM4/r;-><init>(I)V
 
-    invoke-direct {p0, v3, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->showFill(Landroid/view/View;Lzf/a;)V
+    invoke-direct {p0, v3, v4}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->showFill(Landroid/view/View;LCf/a;)V
 
     :cond_2
     :goto_1
@@ -758,18 +758,18 @@
     return-void
 .end method
 
-.method private static final createBlankViews$lambda$3$lambda$1()Lkf/A;
+.method private static final createBlankViews$lambda$3$lambda$1()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
 
-.method private static final createBlankViews$lambda$3$lambda$2()Lkf/A;
+.method private static final createBlankViews$lambda$3$lambda$2()Lnf/x;
     .locals 1
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
     return-object v0
 .end method
@@ -808,14 +808,14 @@
     return-object p0
 .end method
 
-.method private final hideFill(Landroid/view/View;Lzf/a;)V
+.method private final hideFill(Landroid/view/View;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -832,7 +832,7 @@
 
     const/4 v0, 0x0
 
-    invoke-direct {p0, p1, v0, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->animAlpha(Landroid/view/View;FLzf/a;)V
+    invoke-direct {p0, p1, v0, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->animAlpha(Landroid/view/View;FLCf/a;)V
 
     :cond_0
     const/4 p0, 0x0
@@ -848,14 +848,14 @@
     return-void
 .end method
 
-.method private final hideStroke(Landroid/view/View;Lzf/a;)V
+.method private final hideStroke(Landroid/view/View;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -872,7 +872,7 @@
 
     const/4 v0, 0x0
 
-    invoke-direct {p0, p1, v0, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->animAlpha(Landroid/view/View;FLzf/a;)V
+    invoke-direct {p0, p1, v0, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->animAlpha(Landroid/view/View;FLCf/a;)V
 
     :cond_0
     const/4 p0, 0x0
@@ -953,14 +953,14 @@
     return-void
 .end method
 
-.method private final showFill(Landroid/view/View;Lzf/a;)V
+.method private final showFill(Landroid/view/View;LCf/a;)V
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -979,9 +979,9 @@
 
     const/high16 v1, 0x3f800000    # 1.0f
 
-    invoke-direct {p0, p1, v1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->animAlpha(Landroid/view/View;FLzf/a;)V
+    invoke-direct {p0, p1, v1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->animAlpha(Landroid/view/View;FLCf/a;)V
 
-    const-string/jumbo p0, "showFill"
+    const-string p0, "showFill"
 
     new-array p1, v0, [Ljava/lang/Object;
 
@@ -992,14 +992,14 @@
     return-void
 .end method
 
-.method private final showStroke(Landroid/view/View;Lzf/a;)V
+.method private final showStroke(Landroid/view/View;LCf/a;)V
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/View;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -1020,9 +1020,9 @@
 
     const/high16 v1, 0x3f800000    # 1.0f
 
-    invoke-direct {p0, p1, v1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->animAlpha(Landroid/view/View;FLzf/a;)V
+    invoke-direct {p0, p1, v1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->animAlpha(Landroid/view/View;FLCf/a;)V
 
-    const-string/jumbo p0, "showStroke"
+    const-string p0, "showStroke"
 
     new-array p1, v0, [Ljava/lang/Object;
 

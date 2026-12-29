@@ -40,13 +40,13 @@
 
     iget-object v0, p0, Lcom/google/android/material/sidesheet/b;->d:Landroid/view/View;
 
-    iget-object v1, p0, Lcom/google/android/material/sidesheet/b;->b:Landroid/view/ViewGroup$MarginLayoutParams;
+    iget-object v1, p0, Lcom/google/android/material/sidesheet/b;->a:Lcom/google/android/material/sidesheet/SideSheetBehavior;
 
-    iget-object v2, p0, Lcom/google/android/material/sidesheet/b;->a:Lcom/google/android/material/sidesheet/SideSheetBehavior;
+    iget-object v2, p0, Lcom/google/android/material/sidesheet/b;->b:Landroid/view/ViewGroup$MarginLayoutParams;
 
     iget p0, p0, Lcom/google/android/material/sidesheet/b;->c:I
 
-    invoke-static {v2, v1, p0, v0, p1}, Lcom/google/android/material/sidesheet/SideSheetBehavior;->c(Lcom/google/android/material/sidesheet/SideSheetBehavior;Landroid/view/ViewGroup$MarginLayoutParams;ILandroid/view/View;Landroid/animation/ValueAnimator;)V
+    invoke-static {v1, v2, p0, v0, p1}, Lcom/google/android/material/sidesheet/SideSheetBehavior;->c(Lcom/google/android/material/sidesheet/SideSheetBehavior;Landroid/view/ViewGroup$MarginLayoutParams;ILandroid/view/View;Landroid/animation/ValueAnimator;)V
 
     return-void
 .end method

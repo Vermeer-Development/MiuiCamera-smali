@@ -46,11 +46,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/Timeline;->EMPTY:Lcom/google/android/exoplayer2/Timeline;
 
-    new-instance v0, LA/Y;
+    new-instance v0, LB2/m;
 
-    const/16 v1, 0x8
+    const/16 v1, 0xd
 
-    invoke-direct {v0, v1}, LA/Y;-><init>(I)V
+    invoke-direct {v0, v1}, LB2/m;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/Timeline;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -386,12 +386,11 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -409,7 +408,7 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/Timeline;->getWindowCount()I
@@ -418,7 +417,6 @@
 
     add-int/lit8 p0, p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -487,13 +485,12 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    add-int/lit8 p0, p1, 0x1
+    add-int/2addr p1, v0
 
-    :goto_0
-    return p0
+    return p1
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -514,13 +511,12 @@
 
     const/4 p0, -0x1
 
-    goto :goto_1
+    return p0
 
     :cond_4
-    add-int/lit8 p0, p1, 0x1
+    add-int/2addr p1, v0
 
-    :goto_1
-    return p0
+    return p1
 .end method
 
 .method public final getPeriod(ILcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
@@ -824,13 +820,12 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    add-int/lit8 p0, p1, -0x1
+    sub-int/2addr p1, v0
 
-    :goto_0
-    return p0
+    return p1
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -851,13 +846,12 @@
 
     const/4 p0, -0x1
 
-    goto :goto_1
+    return p0
 
     :cond_4
-    add-int/lit8 p0, p1, -0x1
+    sub-int/2addr p1, v0
 
-    :goto_1
-    return p0
+    return p1
 .end method
 
 .method public abstract getUidOfPeriod(I)Ljava/lang/Object;
@@ -975,12 +969,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -997,12 +990,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

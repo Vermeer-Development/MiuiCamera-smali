@@ -39,7 +39,7 @@
 
     move-result-object p2
 
-    sget v0, LCh/a$f;->miuix_appcompat_action_end_menu_button_gap:I
+    sget v0, LGh/a$f;->miuix_appcompat_action_end_menu_button_gap:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -51,7 +51,7 @@
 
     move-result-object p2
 
-    sget v0, LCh/a$f;->miuix_appcompat_action_bar_title_view_padding_horizontal:I
+    sget v0, LGh/a$f;->miuix_appcompat_action_bar_title_view_padding_horizontal:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -63,7 +63,7 @@
 
     move-result-object p1
 
-    sget p2, LCh/a$f;->miuix_appcompat_action_button_max_width:I
+    sget p2, LGh/a$f;->miuix_appcompat_action_button_max_width:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -110,7 +110,7 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
@@ -118,7 +118,6 @@
 
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -136,7 +135,7 @@
     return p0
 .end method
 
-.method public bridge synthetic getCurrentMaterial()LWh/f;
+.method public bridge synthetic getCurrentMaterial()Lai/f;
     .locals 0
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -146,7 +145,7 @@
     return-object p0
 .end method
 
-.method public bridge synthetic getMaterial()LWh/g;
+.method public bridge synthetic getMaterial()Lai/g;
     .locals 0
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -215,54 +214,50 @@
 .end method
 
 .method public final onLayout(ZIIII)V
-    .locals 6
+    .locals 2
 
     sub-int/2addr p5, p3
 
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result p1
+    move-result v0
 
-    iget p2, p0, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->h:I
+    iget p1, p0, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->h:I
+
+    const/4 p2, 0x0
+
+    move v1, p2
+
+    move p2, p1
+
+    :goto_0
+    if-ge v1, v0, :cond_0
+
+    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result p3
+
+    add-int p4, p3, p2
 
     const/4 p3, 0x0
 
-    :goto_0
-    if-ge p3, p1, :cond_0
+    invoke-static/range {p0 .. p5}, Lri/h;->e(Landroid/view/ViewGroup;Landroid/view/View;IIII)V
 
-    invoke-virtual {p0, p3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
 
-    move-result-object p4
+    move-result p1
 
-    invoke-virtual {p4}, Landroid/view/View;->getMeasuredWidth()I
+    iget p3, p0, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->g:I
 
-    move-result v0
+    add-int/2addr p1, p3
 
-    add-int v4, v0, p2
+    add-int/2addr p2, p1
 
-    const/4 v3, 0x0
-
-    move-object v0, p0
-
-    move-object v1, p4
-
-    move v2, p2
-
-    move v5, p5
-
-    invoke-static/range {v0 .. v5}, Lni/h;->e(Landroid/view/ViewGroup;Landroid/view/View;IIII)V
-
-    invoke-virtual {p4}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result p4
-
-    iget v0, p0, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->g:I
-
-    add-int/2addr p4, v0
-
-    add-int/2addr p2, p4
-
-    add-int/lit8 p3, p3, 0x1
+    add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
@@ -271,133 +266,135 @@
 .end method
 
 .method public final onMeasure(II)V
-    .locals 16
+    .locals 12
 
-    move-object/from16 v6, p0
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v7
-
-    invoke-direct/range {p0 .. p0}, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->getActionMenuItemCount()I
+    invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v0
 
-    iput v0, v6, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->i:I
+    invoke-direct {p0}, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->getActionMenuItemCount()I
 
-    const/4 v8, 0x0
+    move-result v1
 
-    if-eqz v7, :cond_3
+    iput v1, p0, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->i:I
 
-    if-nez v0, :cond_0
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_0
+
+    if-nez v1, :cond_1
+
+    :cond_0
+    move-object v4, p0
 
     goto :goto_1
 
-    :cond_0
-    invoke-static/range {p1 .. p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
+    :cond_1
+    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
-    move-result v9
+    move-result p1
 
-    iget v0, v6, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->i:I
+    iget v1, p0, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->i:I
 
-    div-int v0, v9, v0
+    div-int v1, p1, v1
 
-    iget v1, v6, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->f:I
+    iget v3, p0, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->f:I
 
-    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
+    invoke-static {v1, v3}, Ljava/lang/Math;->min(II)I
 
-    move-result v10
+    move-result v1
 
-    const/high16 v0, -0x80000000
+    const/high16 v3, -0x80000000
 
-    invoke-static {v10, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-static {v1, v3}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v6
+
+    move v3, v2
+
+    move v10, v3
+
+    move v11, v10
+
+    :goto_0
+    if-ge v3, v0, :cond_2
+
+    invoke-virtual {p0, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v5
+
+    const/4 v7, 0x0
+
+    const/4 v9, 0x0
+
+    move-object v4, p0
+
+    move v8, p2
+
+    invoke-virtual/range {v4 .. v9}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
+
+    invoke-virtual {v5}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result p0
+
+    invoke-static {p0, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result p0
+
+    add-int/2addr v10, p0
+
+    invoke-virtual {v5}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result p0
+
+    invoke-static {v11, p0}, Ljava/lang/Math;->max(II)I
 
     move-result v11
 
-    move v12, v8
+    add-int/lit8 v3, v3, 0x1
 
-    move v13, v12
+    move-object p0, v4
 
-    move v14, v13
-
-    :goto_0
-    if-ge v12, v7, :cond_1
-
-    invoke-virtual {v6, v12}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v15
-
-    const/4 v3, 0x0
-
-    const/4 v5, 0x0
-
-    move-object/from16 v0, p0
-
-    move-object v1, v15
-
-    move v2, v11
-
-    move/from16 v4, p2
-
-    invoke-virtual/range {v0 .. v5}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
-
-    invoke-virtual {v15}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v0
-
-    invoke-static {v0, v10}, Ljava/lang/Math;->min(II)I
-
-    move-result v0
-
-    add-int/2addr v13, v0
-
-    invoke-virtual {v15}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v0
-
-    invoke-static {v14, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v14
-
-    add-int/lit8 v12, v12, 0x1
+    move p2, v8
 
     goto :goto_0
 
-    :cond_1
-    iget v0, v6, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->g:I
-
-    iget v1, v6, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->i:I
-
-    add-int/lit8 v1, v1, -0x1
-
-    mul-int/2addr v1, v0
-
-    iget v0, v6, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->h:I
-
-    add-int v2, v0, v13
-
-    add-int/2addr v2, v1
-
-    if-le v2, v9, :cond_2
-
-    iput v8, v6, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->g:I
-
     :cond_2
-    add-int/2addr v13, v1
+    move-object v4, p0
 
-    add-int/2addr v13, v0
+    iget p0, v4, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->g:I
 
-    iput v14, v6, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->e:I
+    iget p2, v4, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->i:I
 
-    invoke-virtual {v6, v13, v14}, Landroid/view/View;->setMeasuredDimension(II)V
+    add-int/lit8 p2, p2, -0x1
+
+    mul-int/2addr p2, p0
+
+    iget p0, v4, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->h:I
+
+    add-int v0, p0, v10
+
+    add-int/2addr v0, p2
+
+    if-le v0, p1, :cond_3
+
+    iput v2, v4, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->g:I
+
+    :cond_3
+    add-int/2addr v10, p2
+
+    add-int/2addr v10, p0
+
+    iput v11, v4, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->e:I
+
+    invoke-virtual {v4, v10, v11}, Landroid/view/View;->setMeasuredDimension(II)V
 
     return-void
 
-    :cond_3
     :goto_1
-    iput v8, v6, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->e:I
+    iput v2, v4, Lmiuix/appcompat/internal/view/menu/action/EndActionMenuView;->e:I
 
-    invoke-virtual {v6, v8, v8}, Landroid/view/View;->setMeasuredDimension(II)V
+    invoke-virtual {v4, v2, v2}, Landroid/view/View;->setMeasuredDimension(II)V
 
     return-void
 .end method
@@ -408,9 +405,9 @@
     return-void
 .end method
 
-.method public bridge synthetic setMaterial(LWh/f;)V
+.method public bridge synthetic setMaterial(Lai/f;)V
     .locals 0
-    .param p1    # LWh/f;
+    .param p1    # Lai/f;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
@@ -419,9 +416,9 @@
     return-void
 .end method
 
-.method public bridge synthetic setMaterial(LWh/g;)V
+.method public bridge synthetic setMaterial(Lai/g;)V
     .locals 0
-    .param p1    # LWh/g;
+    .param p1    # Lai/g;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param

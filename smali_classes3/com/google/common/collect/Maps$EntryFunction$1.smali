@@ -29,8 +29,6 @@
 # virtual methods
 .method public bridge synthetic apply(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     check-cast p1, Ljava/util/Map$Entry;
@@ -51,9 +49,6 @@
             "**>;)",
             "Ljava/lang/Object;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     .line 2

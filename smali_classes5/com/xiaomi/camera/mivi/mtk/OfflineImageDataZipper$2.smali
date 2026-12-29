@@ -124,7 +124,7 @@
 
     iget-wide v2, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$2;->val$timestamp:J
 
-    invoke-virtual {v1, v2, v3}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->getParallelTaskData(J)Laa/o;
+    invoke-virtual {v1, v2, v3}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->getParallelTaskData(J)Lca/n;
 
     move-result-object v1
 
@@ -132,7 +132,7 @@
 
     iget-object v2, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$2;->val$result:Landroid/hardware/camera2/TotalCaptureResult;
 
-    iput-object v2, v1, Laa/o;->h:Landroid/hardware/camera2/TotalCaptureResult;
+    iput-object v2, v1, Lca/n;->h:Landroid/hardware/camera2/TotalCaptureResult;
 
     new-instance v1, Ljava/lang/StringBuilder;
 

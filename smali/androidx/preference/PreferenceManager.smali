@@ -189,17 +189,23 @@
 
     move-result-object v2
 
-    if-nez p4, :cond_0
+    if-nez p4, :cond_1
 
     .line 5
     invoke-interface {v2, v0, v1}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
 
     move-result p4
 
-    if-nez p4, :cond_1
+    if-nez p4, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    return-void
 
     .line 6
-    :cond_0
+    :cond_1
+    :goto_0
     new-instance p4, Landroidx/preference/PreferenceManager;
 
     invoke-direct {p4, p0}, Landroidx/preference/PreferenceManager;-><init>(Landroid/content/Context;)V
@@ -230,7 +236,6 @@
     .line 12
     invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    :cond_1
     return-void
 .end method
 
@@ -574,12 +579,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -592,13 +596,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public setOnDisplayPreferenceDialogListener(Landroidx/preference/PreferenceManager$OnDisplayPreferenceDialogListener;)V

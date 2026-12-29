@@ -38,21 +38,19 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity$a;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    const-class v1, LX3/z1;
 
-    const-class v1, LV3/z1;
-
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/D;
+    new-instance v1, LA2/q;
 
-    const/16 v2, 0x18
+    const/16 v2, 0x17
 
-    invoke-direct {v1, v2}, LA/D;-><init>(I)V
+    invoke-direct {v1, v2}, LA2/q;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

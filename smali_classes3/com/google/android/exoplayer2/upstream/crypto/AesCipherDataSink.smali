@@ -78,7 +78,7 @@
 .end method
 
 .method public open(Lcom/google/android/exoplayer2/upstream/DataSpec;)V
-    .locals 7
+    .locals 9
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -89,25 +89,23 @@
 
     invoke-interface {v0, p1}, Lcom/google/android/exoplayer2/upstream/DataSink;->open(Lcom/google/android/exoplayer2/upstream/DataSpec;)V
 
-    new-instance v0, Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;
+    new-instance v1, Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;
 
     iget-object v3, p0, Lcom/google/android/exoplayer2/upstream/crypto/AesCipherDataSink;->secretKey:[B
 
     iget-object v4, p1, Lcom/google/android/exoplayer2/upstream/DataSpec;->key:Ljava/lang/String;
 
-    iget-wide v1, p1, Lcom/google/android/exoplayer2/upstream/DataSpec;->uriPositionOffset:J
+    iget-wide v5, p1, Lcom/google/android/exoplayer2/upstream/DataSpec;->uriPositionOffset:J
 
-    iget-wide v5, p1, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
+    iget-wide v7, p1, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    add-long/2addr v5, v1
+    add-long/2addr v5, v7
 
     const/4 v2, 0x1
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v6}, Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;-><init>(I[BLjava/lang/String;J)V
 
-    iput-object v0, p0, Lcom/google/android/exoplayer2/upstream/crypto/AesCipherDataSink;->cipher:Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;
+    iput-object v1, p0, Lcom/google/android/exoplayer2/upstream/crypto/AesCipherDataSink;->cipher:Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;
 
     return-void
 .end method
@@ -138,7 +136,7 @@
 
     invoke-interface {p0, p1, p2, p3}, Lcom/google/android/exoplayer2/upstream/DataSink;->write([BII)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     const/4 v0, 0x0
@@ -156,15 +154,15 @@
 
     invoke-static {v2, v3}, Ljava/lang/Math;->min(II)I
 
-    move-result v2
+    move-result v7
 
-    iget-object v3, p0, Lcom/google/android/exoplayer2/upstream/crypto/AesCipherDataSink;->cipher:Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;
+    iget-object v2, p0, Lcom/google/android/exoplayer2/upstream/crypto/AesCipherDataSink;->cipher:Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;
 
-    invoke-static {v3}, Lcom/google/android/exoplayer2/util/Util;->castNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v2}, Lcom/google/android/exoplayer2/util/Util;->castNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v2
 
-    move-object v4, v3
+    move-object v4, v2
 
     check-cast v4, Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;
 
@@ -176,21 +174,20 @@
 
     move-object v5, p1
 
-    move v7, v2
-
     invoke-virtual/range {v4 .. v9}, Lcom/google/android/exoplayer2/upstream/crypto/AesFlushingCipher;->update([BII[BI)V
 
-    iget-object v3, p0, Lcom/google/android/exoplayer2/upstream/crypto/AesCipherDataSink;->wrappedDataSink:Lcom/google/android/exoplayer2/upstream/DataSink;
+    iget-object p1, p0, Lcom/google/android/exoplayer2/upstream/crypto/AesCipherDataSink;->wrappedDataSink:Lcom/google/android/exoplayer2/upstream/DataSink;
 
-    iget-object v4, p0, Lcom/google/android/exoplayer2/upstream/crypto/AesCipherDataSink;->scratch:[B
+    iget-object v2, p0, Lcom/google/android/exoplayer2/upstream/crypto/AesCipherDataSink;->scratch:[B
 
-    invoke-interface {v3, v4, v0, v2}, Lcom/google/android/exoplayer2/upstream/DataSink;->write([BII)V
+    invoke-interface {p1, v2, v0, v7}, Lcom/google/android/exoplayer2/upstream/DataSink;->write([BII)V
 
-    add-int/2addr v1, v2
+    add-int/2addr v1, v7
+
+    move-object p1, v5
 
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
@@ -19,8 +19,8 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
-        "Lkf/A;",
+        "LCf/a<",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -30,7 +30,7 @@
         "\u0000\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0010\u0003\u001a\u00020\u0000H\n\u00a2\u0006\u0004\u0008\u0001\u0010\u0002"
     }
     d2 = {
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "()V",
         "<anonymous>"
@@ -45,14 +45,14 @@
 
 
 # instance fields
-.field final synthetic $disposeListener:LSg/X;
+.field final synthetic $disposeListener:LVg/V;
 
 
 # direct methods
-.method public constructor <init>(LSg/X;)V
+.method public constructor <init>(LVg/V;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1$1;->$disposeListener:LSg/X;
+    iput-object p1, p0, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1$1;->$disposeListener:LVg/V;
 
     const/4 p1, 0x0
 
@@ -69,7 +69,7 @@
     .line 1
     invoke-virtual {p0}, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1$1;->invoke()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -78,9 +78,9 @@
     .locals 0
 
     .line 2
-    iget-object p0, p0, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1$1;->$disposeListener:LSg/X;
+    iget-object p0, p0, Landroidx/datastore/core/MulticastFileObserver$Companion$observe$1$1;->$disposeListener:LVg/V;
 
-    invoke-interface {p0}, LSg/X;->dispose()V
+    invoke-interface {p0}, LVg/V;->dispose()V
 
     return-void
 .end method

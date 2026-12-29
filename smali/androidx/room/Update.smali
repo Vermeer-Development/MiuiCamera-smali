@@ -31,12 +31,12 @@
     d2 = {
         "Landroidx/room/Update;",
         "",
-        "LGf/d;",
+        "LJf/d;",
         "entity",
         "",
         "onConflict",
         "<init>",
-        "(LGf/d;I)V",
+        "(LJf/d;I)V",
         "()Ljava/lang/Class;",
         "()I",
         "room-common"

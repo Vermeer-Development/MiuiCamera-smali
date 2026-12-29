@@ -541,13 +541,13 @@
 
     move v5, p2
 
-    move v2, v1
-
-    move-object v1, p1
-
     move v3, p3
 
     move v4, p4
+
+    move v2, v1
+
+    move-object v1, p1
 
     .line 23
     invoke-static/range {v0 .. v6}, Lcom/google/zxing/pdf417/PDF417Writer;->bitMatrixFromEncoder(Lcom/google/zxing/pdf417/encoder/PDF417;Ljava/lang/String;IIIIZ)Lcom/google/zxing/common/BitMatrix;

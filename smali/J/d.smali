@@ -1,283 +1,703 @@
 .class public final LJ/d;
-.super LJ/o;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# virtual methods
-.method public final a(LH/m;)V
-    .locals 7
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LJ/d$c;
+    }
+.end annotation
 
-    new-instance p1, Ljava/text/SimpleDateFormat;
 
-    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+# static fields
+.field public static final d:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-    const-string v1, "dd-MMM"
 
-    invoke-direct {p1, v1, v0}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
+# instance fields
+.field public final a:Landroid/location/Geocoder;
 
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+.field public final b:LJ/d$a;
 
-    move-result-wide v1
+.field public final c:LJ/d$b;
 
-    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object v1
-
-    invoke-virtual {p1, v1}, Ljava/text/Format;->format(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    const-string v1, "-"
-
-    invoke-virtual {p1, v1}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
-
-    move-result-object p1
-
-    iget-object p0, p0, LJ/o;->a:Landroid/view/View;
-
-    const v1, 0x7f0b0317
-
-    invoke-virtual {p0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/widget/TextView;
-
-    const v2, 0x7f0b0321
-
-    invoke-virtual {p0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v2
-
-    check-cast v2, Landroid/widget/TextView;
-
-    sget-boolean v3, LG7/c;->m:Z
-
-    const/4 v4, 0x0
-
-    const/4 v5, 0x1
-
-    if-nez v3, :cond_0
-
-    sget-boolean p0, LG7/b;->i:Z
-
-    sget-object p0, LG7/b$b;->a:LG7/b;
-
-    invoke-virtual {p0}, LG7/b;->v()V
-
-    goto :goto_0
-
-    :cond_0
-    const-string/jumbo v3, "sans-serif-light"
-
-    invoke-static {v3, v5}, Landroid/graphics/Typeface;->create(Ljava/lang/String;I)Landroid/graphics/Typeface;
-
-    move-result-object v3
-
-    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p0
-
-    const v6, 0x7f070528
-
-    invoke-virtual {p0, v6}, Landroid/content/res/Resources;->getDimension(I)F
-
-    move-result p0
-
-    const v6, 0x3f59999a    # 0.85f
-
-    mul-float/2addr p0, v6
-
-    invoke-virtual {v1, v4, p0}, Landroid/widget/TextView;->setTextSize(IF)V
-
-    invoke-virtual {v1, v3}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
-
-    :goto_0
-    aget-object p0, p1, v4
-
-    invoke-virtual {v1, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    aget-object p0, p1, v5
-
-    invoke-virtual {p0, v0}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v2, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    return-void
-.end method
-
-.method public final e(FILH/m;Landroid/graphics/Rect;)V
-    .locals 3
-
-    new-instance p1, Landroid/graphics/Rect;
-
-    iget-object p2, p0, LJ/o;->a:Landroid/view/View;
-
-    invoke-virtual {p2}, Landroid/view/View;->getLeft()I
-
-    move-result p3
-
-    invoke-virtual {p2}, Landroid/view/View;->getTop()I
-
-    move-result v0
-
-    invoke-virtual {p2}, Landroid/view/View;->getRight()I
-
-    move-result v1
-
-    invoke-virtual {p2}, Landroid/view/View;->getBottom()I
-
-    move-result v2
-
-    invoke-direct {p1, p3, v0, v1, v2}, Landroid/graphics/Rect;-><init>(IIII)V
-
-    iput-object p1, p0, LJ/o;->d:Landroid/graphics/Rect;
-
-    invoke-virtual {p2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object p1
-
-    check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
-
-    iget p1, p1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
-
-    new-instance p2, Landroid/util/Size;
-
-    iget-object p3, p0, LJ/o;->d:Landroid/graphics/Rect;
-
-    invoke-virtual {p3}, Landroid/graphics/Rect;->width()I
-
-    move-result p3
-
-    iget-object v0, p0, LJ/o;->d:Landroid/graphics/Rect;
-
-    invoke-virtual {v0}, Landroid/graphics/Rect;->height()I
-
-    move-result v0
-
-    invoke-direct {p2, p3, v0}, Landroid/util/Size;-><init>(II)V
-
-    invoke-virtual {p0, p1, p4, p2}, LJ/d;->l(ILandroid/graphics/Rect;Landroid/util/Size;)V
-
-    return-void
-.end method
-
-.method public final f()I
-    .locals 0
-
-    const p0, 0x7f0b031e
-
-    return p0
-.end method
-
-.method public final getId()I
-    .locals 0
-
-    const p0, 0x7f0b031b
-
-    return p0
-.end method
-
-.method public final h(LH/m;)V
+# direct methods
+.method static constructor <clinit>()V
     .locals 2
 
-    new-instance p1, Ljava/text/SimpleDateFormat;
+    new-instance v0, Ljava/util/ArrayList;
 
-    const-string v0, "MM-dd"
+    const/16 v1, 0x10
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+
+    sput-object v0, LJ/d;->d:Ljava/util/ArrayList;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 3
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Landroid/location/Geocoder;
+
+    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
+
+    move-result-object v1
 
     invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
 
+    move-result-object v2
+
+    invoke-direct {v0, v1, v2}, Landroid/location/Geocoder;-><init>(Landroid/content/Context;Ljava/util/Locale;)V
+
+    iput-object v0, p0, LJ/d;->a:Landroid/location/Geocoder;
+
+    new-instance v0, LJ/d$a;
+
+    invoke-direct {v0, p0}, LJ/d$a;-><init>(LJ/d;)V
+
+    iput-object v0, p0, LJ/d;->b:LJ/d$a;
+
+    new-instance v0, LJ/d$b;
+
+    invoke-direct {v0, p0}, LJ/d$b;-><init>(LJ/d;)V
+
+    iput-object v0, p0, LJ/d;->c:LJ/d$b;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Landroid/location/Location;)V
+    .locals 13
+
+    iget-object v0, p0, LJ/d;->a:Landroid/location/Geocoder;
+
+    const-string p0, "ms"
+
+    const-string v6, "getDataFromGeocoder: getting location retry, time is "
+
+    const-string v7, "getDataFromGeocoder: getting location time is "
+
+    const-string v1, "[getDataFromGeocoder] start"
+
+    const-string v8, "GeocoderManager"
+
+    invoke-static {v8, v1}, Lcom/android/camera/log/LogK;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v9, Ljava/util/ArrayList;
+
+    const/16 v1, 0x10
+
+    invoke-direct {v9, v1}, Ljava/util/ArrayList;-><init>(I)V
+
+    const/4 v10, 0x0
+
+    :try_start_0
+    invoke-static {}, LX3/a;->impl()Ljava/util/Optional;
+
     move-result-object v1
 
-    invoke-direct {p1, v0, v1}, Ljava/text/SimpleDateFormat;-><init>(Ljava/lang/String;Ljava/util/Locale;)V
+    new-instance v2, LC/E0;
+
+    const/16 v3, 0x12
+
+    invoke-direct {v2, v3}, LC/E0;-><init>(I)V
+
+    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v11
+
+    invoke-virtual {p1}, Landroid/location/Location;->getLatitude()D
+
+    move-result-wide v1
+
+    invoke-virtual {p1}, Landroid/location/Location;->getLongitude()D
+
+    move-result-wide v3
+
+    const/16 v5, 0xa
+
+    invoke-virtual/range {v0 .. v5}, Landroid/location/Geocoder;->getFromLocation(DDI)Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    sub-long/2addr v2, v11
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    new-array v5, v10, [Ljava/lang/Object;
+
+    invoke-static {v8, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    goto :goto_0
+
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
+    goto/16 :goto_4
+
+    :cond_0
+    :goto_0
+    const-string v1, "getDataFromGeocoder: list empty, retry"
+
+    new-array v2, v10, [Ljava/lang/Object;
+
+    invoke-static {v8, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {p1}, Landroid/location/Location;->getLatitude()D
+
+    move-result-wide v1
+
+    invoke-virtual {p1}, Landroid/location/Location;->getLongitude()D
+
+    move-result-wide v3
+
+    const/16 v5, 0xa
+
+    invoke-virtual/range {v0 .. v5}, Landroid/location/Geocoder;->getFromLocation(DDI)Ljava/util/List;
+
+    move-result-object v1
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    sub-long/2addr v2, v11
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array p1, v10, [Ljava/lang/Object;
+
+    invoke-static {v8, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_1
+    const-wide/16 p0, 0x1f4
+
+    cmp-long v0, p0, v2
+
+    if-gez v0, :cond_2
+
+    const-wide/16 v4, 0x9c4
+
+    cmp-long v0, v2, v4
+
+    if-gez v0, :cond_2
+
+    invoke-static {}, LX3/a;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v4, LJ/c;
+
+    invoke-direct {v4, v2, v3}, LJ/c;-><init>(J)V
+
+    invoke-virtual {v0, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    goto :goto_1
+
+    :cond_2
+    invoke-static {}, LX3/a;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v4, LC/x;
+
+    const/16 v5, 0x12
+
+    invoke-direct {v4, v5}, LC/x;-><init>(I)V
+
+    invoke-virtual {v0, v4}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :goto_1
+    const-wide/16 v4, 0x157c
+
+    cmp-long v0, v2, v4
+
+    if-gez v0, :cond_5
+
+    if-eqz v1, :cond_3
+
+    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    :cond_3
+    cmp-long p0, v2, p0
+
+    if-gez p0, :cond_4
+
+    invoke-static {}, LX3/a;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, LA3/b;
+
+    const/16 v0, 0x17
+
+    invoke-direct {p1, v0}, LA3/b;-><init>(I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :cond_4
+    invoke-static {}, LX3/a;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, LA2/d;
+
+    const/16 v0, 0x10
+
+    invoke-direct {p1, v0}, LA2/d;-><init>(I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :cond_5
+    if-eqz v1, :cond_c
+
+    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
+
+    move-result p0
+
+    if-nez p0, :cond_c
+
+    invoke-interface {v1, v10}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/location/Address;
+
+    invoke-virtual {p0}, Landroid/location/Address;->getAdminArea()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Landroid/location/Address;->getLocality()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_7
+
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_7
+
+    invoke-static {p1, p0}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_6
+
+    goto :goto_2
+
+    :cond_6
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    goto :goto_2
+
+    :cond_7
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_8
+
+    move-object p1, p0
+
+    goto :goto_2
+
+    :cond_8
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_9
+
+    goto :goto_2
+
+    :cond_9
+    const/4 p1, 0x0
+
+    :goto_2
+    invoke-virtual {v9, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_a
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_c
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/location/Address;
+
+    move v0, v10
+
+    :goto_3
+    invoke-virtual {p1}, Landroid/location/Address;->getMaxAddressLineIndex()I
+
+    move-result v1
+
+    if-gt v0, v1, :cond_a
+
+    invoke-virtual {p1, v0}, Landroid/location/Address;->getAddressLine(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_b
+
+    invoke-virtual {v9, v1}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_b
+
+    invoke-virtual {v9, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :cond_b
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_3
+
+    :goto_4
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v0, "[getAddress] ex = "
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p0, p1}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array p1, v10, [Ljava/lang/Object;
+
+    invoke-static {v8, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_c
+    const-string p0, "[getDataFromGeocoder] end"
+
+    invoke-static {v8, p0}, Lcom/android/camera/log/LogK;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    sget-object p0, LJ/d;->d:Ljava/util/ArrayList;
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->clear()V
+
+    invoke-virtual {p0, v9}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object p0
+
+    const-class p1, Lh0/b;
+
+    invoke-virtual {p0, p1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lh0/b;
+
+    invoke-virtual {p0}, Lh0/b;->k()LJ/m;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_d
+
+    invoke-static {}, LX3/a;->impl()Ljava/util/Optional;
+
+    move-result-object p1
+
+    new-instance v0, LC3/l1;
+
+    const/4 v1, 0x2
+
+    invoke-direct {v0, p0, v1}, LC3/l1;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :cond_d
+    return-void
+.end method
+
+.method public final b(IILjava/lang/String;)Ljava/lang/String;
+    .locals 8
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v0
+
+    const-string v1, ""
+
+    invoke-virtual {v0, p3, v1}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p3
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v2
+
+    const-wide/16 v3, 0x0
+
+    const-string/jumbo v5, "timer"
+
+    invoke-virtual {v2, v5, v3, v4}, Lga/a;->j(Ljava/lang/String;J)J
+
+    move-result-wide v2
+
+    sub-long v2, v0, v2
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->abs(J)J
+
+    move-result-wide v2
+
+    const-wide/32 v6, 0x2bf20
+
+    cmp-long v2, v2, v6
+
+    sget-object v3, LJ/d;->d:Ljava/util/ArrayList;
+
+    const/4 v4, 0x0
+
+    if-gtz v2, :cond_1
+
+    invoke-virtual {v3}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {}, LX3/a;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, LC/C0;
+
+    const/16 v1, 0xf
+
+    invoke-direct {v0, v1}, LC/C0;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    new-array p0, v4, [Ljava/lang/Object;
+
+    const-string v0, "GeocoderManager"
+
+    const-string v1, "In 3 min do not fresh the location list"
+
+    invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lga/a;->f()Lga/a;
+
+    invoke-virtual {v2, v0, v1, v5}, Lga/a;->p(JLjava/lang/String;)Lga/a;
+
+    invoke-virtual {v2}, Lga/a;->b()V
+
+    invoke-virtual {v3}, Ljava/util/ArrayList;->clear()V
+
+    invoke-static {}, LX3/a;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    invoke-virtual {p1, v0}, Ljava/text/Format;->format(Ljava/lang/Object;)Ljava/lang/String;
+    new-instance v1, LB2/n;
 
-    move-result-object p1
+    const/16 v2, 0x13
 
-    iget-object p0, p0, LJ/o;->a:Landroid/view/View;
+    invoke-direct {v1, v2}, LB2/n;-><init>(I)V
 
-    invoke-virtual {p0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    return-void
-.end method
+    sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraWorkScheduler:Lio/reactivex/Scheduler;
 
-.method public final l(ILandroid/graphics/Rect;Landroid/util/Size;)V
-    .locals 3
+    iget-object p0, p0, LJ/d;->c:LJ/d$b;
 
-    iget-object p1, p0, LJ/o;->d:Landroid/graphics/Rect;
+    invoke-static {v0, p0}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
-    invoke-virtual {p2}, Landroid/graphics/Rect;->height()I
+    :goto_1
+    if-eqz v3, :cond_8
+
+    invoke-virtual {v3}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2
+
+    goto :goto_5
+
+    :cond_2
+    :goto_2
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    move-result p0
+
+    if-ge v4, p0, :cond_4
+
+    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/String;
+
+    invoke-static {p0, p3}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_3
+
+    goto :goto_5
+
+    :cond_3
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_2
+
+    :cond_4
+    if-ltz p1, :cond_7
+
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    move-result p0
+
+    if-lt p1, p0, :cond_5
+
+    goto :goto_4
+
+    :cond_5
+    :goto_3
+    if-ltz p1, :cond_8
+
+    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+
+    move-result p0
+
+    if-ge p1, p0, :cond_8
+
+    invoke-virtual {v3, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/String;
+
+    invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v0
 
-    iget-object v1, p0, LJ/o;->a:Landroid/view/View;
+    if-nez v0, :cond_6
 
-    const v2, 0x7f070531
+    return-object p0
 
-    invoke-static {v2, v1, v0}, LJ/b;->e(ILandroid/view/View;I)I
+    :cond_6
+    add-int/2addr p1, p2
 
-    move-result v0
+    goto :goto_3
 
-    iput v0, p1, Landroid/graphics/Rect;->bottom:I
+    :cond_7
+    :goto_4
+    const/4 p0, 0x1
 
-    iget-object p1, p0, LJ/o;->d:Landroid/graphics/Rect;
+    invoke-static {p0, v3}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
-    iget v0, p1, Landroid/graphics/Rect;->bottom:I
+    move-result-object p0
 
-    invoke-virtual {p3}, Landroid/util/Size;->getHeight()I
+    check-cast p0, Ljava/lang/String;
 
-    move-result v1
+    return-object p0
 
-    sub-int/2addr v0, v1
-
-    iput v0, p1, Landroid/graphics/Rect;->top:I
-
-    iget-object p1, p0, LJ/o;->d:Landroid/graphics/Rect;
-
-    invoke-virtual {p2}, Landroid/graphics/Rect;->width()I
-
-    move-result p2
-
-    invoke-virtual {p3}, Landroid/util/Size;->getWidth()I
-
-    move-result v0
-
-    sub-int/2addr p2, v0
-
-    int-to-float p2, p2
-
-    const/high16 v0, 0x40000000    # 2.0f
-
-    div-float/2addr p2, v0
-
-    invoke-static {p2}, Ljava/lang/Math;->round(F)I
-
-    move-result p2
-
-    iput p2, p1, Landroid/graphics/Rect;->left:I
-
-    iget-object p0, p0, LJ/o;->d:Landroid/graphics/Rect;
-
-    iget p1, p0, Landroid/graphics/Rect;->left:I
-
-    invoke-virtual {p3}, Landroid/util/Size;->getWidth()I
-
-    move-result p2
-
-    add-int/2addr p2, p1
-
-    iput p2, p0, Landroid/graphics/Rect;->right:I
-
-    return-void
+    :cond_8
+    :goto_5
+    return-object p3
 .end method

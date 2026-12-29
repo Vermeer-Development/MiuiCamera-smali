@@ -36,9 +36,9 @@
         "s",
         "sanitize",
         "(Ljava/lang/String;)Ljava/lang/String;",
-        "Lkf/A;",
+        "Lnf/x;",
         "updateSettings",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "",
         "isSettingsStale",
         "()Z",
@@ -49,15 +49,15 @@
         "Lcom/google/firebase/sessions/ApplicationInfo;",
         "Lcom/google/firebase/sessions/settings/CrashlyticsSettingsFetcher;",
         "Lcom/google/firebase/sessions/settings/SettingsCache;",
-        "Lbh/a;",
+        "Lfh/a;",
         "fetchInProgress",
-        "Lbh/a;",
+        "Lfh/a;",
         "getSessionEnabled",
         "()Ljava/lang/Boolean;",
         "sessionEnabled",
-        "LRg/a;",
+        "LUg/a;",
         "getSessionRestartTimeout-FghU774",
-        "()LRg/a;",
+        "()LUg/a;",
         "sessionRestartTimeout",
         "",
         "getSamplingRate",
@@ -81,7 +81,7 @@
 
 .field private static final defaultCacheDuration:I
 
-.field private static final sanitizeRegex:LQg/f;
+.field private static final sanitizeRegex:LTg/f;
 
 
 # instance fields
@@ -89,7 +89,7 @@
 
 .field private final configsFetcher:Lcom/google/firebase/sessions/settings/CrashlyticsSettingsFetcher;
 
-.field private final fetchInProgress:Lbh/a;
+.field private final fetchInProgress:Lfh/a;
 
 .field private final firebaseInstallationsApi:Lcom/google/firebase/installations/FirebaseInstallationsApi;
 
@@ -110,19 +110,19 @@
 
     sput-object v0, Lcom/google/firebase/sessions/settings/RemoteSettings;->Companion:Lcom/google/firebase/sessions/settings/RemoteSettings$Companion;
 
-    sget v0, LRg/a;->d:I
+    sget v0, LUg/a;->d:I
 
     const/16 v0, 0x18
 
-    sget-object v1, LRg/c;->f:LRg/c;
+    sget-object v1, LUg/c;->f:LUg/c;
 
-    invoke-static {v0, v1}, LA/i4;->s(ILRg/c;)J
+    invoke-static {v0, v1}, LR7/b;->n(ILUg/c;)J
 
     move-result-wide v0
 
-    sget-object v2, LRg/c;->d:LRg/c;
+    sget-object v2, LUg/c;->d:LUg/c;
 
-    invoke-static {v0, v1, v2}, LRg/a;->e(JLRg/c;)J
+    invoke-static {v0, v1, v2}, LUg/a;->f(JLUg/c;)J
 
     move-result-wide v0
 
@@ -130,13 +130,13 @@
 
     sput v0, Lcom/google/firebase/sessions/settings/RemoteSettings;->defaultCacheDuration:I
 
-    new-instance v0, LQg/f;
+    new-instance v0, LTg/f;
 
     const-string v1, "/"
 
-    invoke-direct {v0, v1}, LQg/f;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, LTg/f;-><init>(Ljava/lang/String;)V
 
-    sput-object v0, Lcom/google/firebase/sessions/settings/RemoteSettings;->sanitizeRegex:LQg/f;
+    sput-object v0, Lcom/google/firebase/sessions/settings/RemoteSettings;->sanitizeRegex:LTg/f;
 
     return-void
 .end method
@@ -176,11 +176,11 @@
 
     iput-object p5, p0, Lcom/google/firebase/sessions/settings/RemoteSettings;->settingsCache:Lcom/google/firebase/sessions/settings/SettingsCache;
 
-    invoke-static {}, Lbh/d;->a()Lbh/c;
+    invoke-static {}, Lfh/d;->a()Lfh/c;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/settings/RemoteSettings;->fetchInProgress:Lbh/a;
+    iput-object p1, p0, Lcom/google/firebase/sessions/settings/RemoteSettings;->fetchInProgress:Lfh/a;
 
     return-void
 .end method
@@ -201,10 +201,10 @@
     return v0
 .end method
 
-.method public static final synthetic access$getSanitizeRegex$cp()LQg/f;
+.method public static final synthetic access$getSanitizeRegex$cp()LTg/f;
     .locals 1
 
-    sget-object v0, Lcom/google/firebase/sessions/settings/RemoteSettings;->sanitizeRegex:LQg/f;
+    sget-object v0, Lcom/google/firebase/sessions/settings/RemoteSettings;->sanitizeRegex:LTg/f;
 
     return-object v0
 .end method
@@ -228,7 +228,7 @@
 .method private final sanitize(Ljava/lang/String;)Ljava/lang/String;
     .locals 1
 
-    sget-object p0, Lcom/google/firebase/sessions/settings/RemoteSettings;->sanitizeRegex:LQg/f;
+    sget-object p0, Lcom/google/firebase/sessions/settings/RemoteSettings;->sanitizeRegex:LTg/f;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -236,7 +236,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p0, p0, LQg/f;->a:Ljava/util/regex/Pattern;
+    iget-object p0, p0, LTg/f;->a:Ljava/util/regex/Pattern;
 
     invoke-virtual {p0, p1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
 
@@ -248,7 +248,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "replaceAll(...)"
+    const-string p1, "replaceAll(...)"
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -257,7 +257,7 @@
 
 
 # virtual methods
-.method public final clearCachedSettings$com_google_firebase_firebase_sessions(Lof/e;)Ljava/lang/Object;
+.method public final clearCachedSettings$com_google_firebase_firebase_sessions(Lrf/e;)Ljava/lang/Object;
     .locals 1
     .annotation build Landroidx/annotation/VisibleForTesting;
     .end annotation
@@ -265,9 +265,9 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -281,18 +281,18 @@
 
     move-result-object v0
 
-    invoke-interface {p0, v0, p1}, Lcom/google/firebase/sessions/settings/SettingsCache;->updateConfigs(Lcom/google/firebase/sessions/settings/SessionConfigs;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, v0, p1}, Lcom/google/firebase/sessions/settings/SettingsCache;->updateConfigs(Lcom/google/firebase/sessions/settings/SessionConfigs;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -321,7 +321,7 @@
     return-object p0
 .end method
 
-.method public getSessionRestartTimeout-FghU774()LRg/a;
+.method public getSessionRestartTimeout-FghU774()LUg/a;
     .locals 2
 
     iget-object p0, p0, Lcom/google/firebase/sessions/settings/RemoteSettings;->settingsCache:Lcom/google/firebase/sessions/settings/SettingsCache;
@@ -332,28 +332,27 @@
 
     if-eqz p0, :cond_0
 
-    sget v0, LRg/a;->d:I
+    sget v0, LUg/a;->d:I
 
     invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
 
     move-result p0
 
-    sget-object v0, LRg/c;->d:LRg/c;
+    sget-object v0, LUg/c;->d:LUg/c;
 
-    invoke-static {p0, v0}, LA/i4;->s(ILRg/c;)J
+    invoke-static {p0, v0}, LR7/b;->n(ILUg/c;)J
 
     move-result-wide v0
 
-    new-instance p0, LRg/a;
+    new-instance p0, LUg/a;
 
-    invoke-direct {p0, v0, v1}, LRg/a;-><init>(J)V
+    invoke-direct {p0, v0, v1}, LUg/a;-><init>(J)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -369,14 +368,14 @@
     return p0
 .end method
 
-.method public updateSettings(Lof/e;)Ljava/lang/Object;
+.method public updateSettings(Lrf/e;)Ljava/lang/Object;
     .locals 13
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -407,12 +406,12 @@
     :cond_0
     new-instance v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;-><init>(Lcom/google/firebase/sessions/settings/RemoteSettings;Lof/e;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;-><init>(Lcom/google/firebase/sessions/settings/RemoteSettings;Lrf/e;)V
 
     :goto_0
     iget-object p1, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;->label:I
 
@@ -436,19 +435,19 @@
 
     iget-object p0, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;->L$0:Ljava/lang/Object;
 
-    check-cast p0, Lbh/a;
+    check-cast p0, Lfh/a;
 
     :try_start_0
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto/16 :goto_3
+    goto/16 :goto_4
 
     :catchall_0
     move-exception p1
 
-    goto/16 :goto_4
+    goto/16 :goto_5
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -462,29 +461,29 @@
     :cond_2
     iget-object p0, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;->L$1:Ljava/lang/Object;
 
-    check-cast p0, Lbh/a;
+    check-cast p0, Lfh/a;
 
     iget-object v2, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;->L$0:Ljava/lang/Object;
 
     check-cast v2, Lcom/google/firebase/sessions/settings/RemoteSettings;
 
     :try_start_1
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    goto :goto_2
+    goto/16 :goto_2
 
     :cond_3
     iget-object p0, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;->L$1:Ljava/lang/Object;
 
-    check-cast p0, Lbh/a;
+    check-cast p0, Lfh/a;
 
     iget-object v2, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;->L$0:Ljava/lang/Object;
 
     check-cast v2, Lcom/google/firebase/sessions/settings/RemoteSettings;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     move-object p1, p0
 
@@ -493,11 +492,11 @@
     goto :goto_1
 
     :cond_4
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    iget-object p1, p0, Lcom/google/firebase/sessions/settings/RemoteSettings;->fetchInProgress:Lbh/a;
+    iget-object p1, p0, Lcom/google/firebase/sessions/settings/RemoteSettings;->fetchInProgress:Lfh/a;
 
-    invoke-interface {p1}, Lbh/a;->isLocked()Z
+    invoke-interface {p1}, Lfh/a;->isLocked()Z
 
     move-result p1
 
@@ -511,12 +510,12 @@
 
     if-nez p1, :cond_5
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 
     :cond_5
-    iget-object p1, p0, Lcom/google/firebase/sessions/settings/RemoteSettings;->fetchInProgress:Lbh/a;
+    iget-object p1, p0, Lcom/google/firebase/sessions/settings/RemoteSettings;->fetchInProgress:Lfh/a;
 
     iput-object p0, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;->L$0:Ljava/lang/Object;
 
@@ -524,13 +523,13 @@
 
     iput v5, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;->label:I
 
-    invoke-interface {p1, v0}, Lbh/a;->b(Lqf/c;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, Lfh/a;->b(Ltf/c;)Ljava/lang/Object;
 
     move-result-object v2
 
     if-ne v2, v1, :cond_6
 
-    return-object v1
+    goto/16 :goto_3
 
     :cond_6
     :goto_1
@@ -547,11 +546,11 @@
 
     invoke-static {v6, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    invoke-interface {p1, v7}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p1, v7}, Lfh/a;->c(Ljava/lang/Object;)V
 
     return-object p0
 
@@ -564,7 +563,7 @@
 
     move-object p0, v12
 
-    goto/16 :goto_4
+    goto/16 :goto_5
 
     :cond_7
     :try_start_3
@@ -578,7 +577,7 @@
 
     iput v4, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;->label:I
 
-    invoke-virtual {v2, v5, v0}, Lcom/google/firebase/sessions/InstallationId$Companion;->create(Lcom/google/firebase/installations/FirebaseInstallationsApi;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {v2, v5, v0}, Lcom/google/firebase/sessions/InstallationId$Companion;->create(Lcom/google/firebase/installations/FirebaseInstallationsApi;Lrf/e;)Ljava/lang/Object;
 
     move-result-object v2
     :try_end_3
@@ -586,7 +585,7 @@
 
     if-ne v2, v1, :cond_8
 
-    return-object v1
+    goto/16 :goto_3
 
     :cond_8
     move-object v12, v2
@@ -617,11 +616,11 @@
 
     invoke-static {v6, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    invoke-interface {p0, v7}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p0, v7}, Lfh/a;->c(Ljava/lang/Object;)V
 
     return-object p1
 
@@ -629,9 +628,9 @@
     :try_start_5
     const-string v4, "X-Crashlytics-Installation-ID"
 
-    new-instance v5, Lkf/j;
+    new-instance v5, Lnf/h;
 
-    invoke-direct {v5, v4, p1}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v5, v4, p1}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const-string p1, "X-Crashlytics-Device-Model"
 
@@ -655,9 +654,9 @@
 
     move-result-object v4
 
-    new-instance v8, Lkf/j;
+    new-instance v8, Lnf/h;
 
-    invoke-direct {v8, p1, v4}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v8, p1, v4}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const-string p1, "X-Crashlytics-OS-Build-Version"
 
@@ -671,9 +670,9 @@
 
     move-result-object v4
 
-    new-instance v9, Lkf/j;
+    new-instance v9, Lnf/h;
 
-    invoke-direct {v9, p1, v4}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v9, p1, v4}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const-string p1, "X-Crashlytics-OS-Display-Version"
 
@@ -687,9 +686,9 @@
 
     move-result-object v4
 
-    new-instance v10, Lkf/j;
+    new-instance v10, Lnf/h;
 
-    invoke-direct {v10, p1, v4}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v10, p1, v4}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const-string p1, "X-Crashlytics-API-Client-Version"
 
@@ -699,15 +698,15 @@
 
     move-result-object v4
 
-    new-instance v11, Lkf/j;
+    new-instance v11, Lnf/h;
 
-    invoke-direct {v11, p1, v4}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v11, p1, v4}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    filled-new-array {v5, v8, v9, v10, v11}, [Lkf/j;
+    filled-new-array {v5, v8, v9, v10, v11}, [Lnf/h;
 
     move-result-object p1
 
-    invoke-static {p1}, Llf/E;->s([Lkf/j;)Ljava/util/Map;
+    invoke-static {p1}, Lof/G;->D([Lnf/h;)Ljava/util/Map;
 
     move-result-object p1
 
@@ -719,11 +718,11 @@
 
     new-instance v5, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;
 
-    invoke-direct {v5, v2, v7}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;-><init>(Lcom/google/firebase/sessions/settings/RemoteSettings;Lof/e;)V
+    invoke-direct {v5, v2, v7}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$1;-><init>(Lcom/google/firebase/sessions/settings/RemoteSettings;Lrf/e;)V
 
     new-instance v2, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$2;
 
-    invoke-direct {v2, v7}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$2;-><init>(Lof/e;)V
+    invoke-direct {v2, v7}, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$2$2;-><init>(Lrf/e;)V
 
     iput-object p0, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;->L$0:Ljava/lang/Object;
 
@@ -731,28 +730,29 @@
 
     iput v3, v0, Lcom/google/firebase/sessions/settings/RemoteSettings$updateSettings$1;->label:I
 
-    invoke-interface {v4, p1, v5, v2, v0}, Lcom/google/firebase/sessions/settings/CrashlyticsSettingsFetcher;->doConfigFetch(Ljava/util/Map;Lzf/p;Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-interface {v4, p1, v5, v2, v0}, Lcom/google/firebase/sessions/settings/CrashlyticsSettingsFetcher;->doConfigFetch(Ljava/util/Map;LCf/p;LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p1
 
     if-ne p1, v1, :cond_a
 
+    :goto_3
     return-object v1
 
     :cond_a
-    :goto_3
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    :goto_4
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
-    invoke-interface {p0, v7}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p0, v7}, Lfh/a;->c(Ljava/lang/Object;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 
-    :goto_4
-    invoke-interface {p0, v7}, Lbh/a;->c(Ljava/lang/Object;)V
+    :goto_5
+    invoke-interface {p0, v7}, Lfh/a;->c(Ljava/lang/Object;)V
 
     throw p1
 .end method

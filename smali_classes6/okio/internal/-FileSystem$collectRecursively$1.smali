@@ -1,11 +1,11 @@
 .class final Lokio/internal/-FileSystem$collectRecursively$1;
-.super Lqf/c;
+.super Ltf/c;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lokio/internal/-FileSystem;->collectRecursively(LPg/j;Lokio/FileSystem;Llf/h;Lokio/Path;ZZLof/e;)Ljava/lang/Object;
+    value = Lokio/internal/-FileSystem;->collectRecursively(LSg/j;Lokio/FileSystem;Lof/h;Lokio/Path;ZZLrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -23,7 +23,7 @@
     xi = 0x30
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "okio.internal.-FileSystem"
     f = "FileSystem.kt"
     l = {
@@ -56,19 +56,19 @@
 
 
 # direct methods
-.method public constructor <init>(Lof/e;)V
+.method public constructor <init>(Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Lokio/internal/-FileSystem$collectRecursively$1;",
             ">;)V"
         }
     .end annotation
 
-    invoke-direct {p0, p1}, Lqf/c;-><init>(Lof/e;)V
+    invoke-direct {p0, p1}, Ltf/c;-><init>(Lrf/e;)V
 
     return-void
 .end method
@@ -102,7 +102,7 @@
 
     move-object v6, p0
 
-    invoke-static/range {v0 .. v6}, Lokio/internal/-FileSystem;->collectRecursively(LPg/j;Lokio/FileSystem;Llf/h;Lokio/Path;ZZLof/e;)Ljava/lang/Object;
+    invoke-static/range {v0 .. v6}, Lokio/internal/-FileSystem;->collectRecursively(LSg/j;Lokio/FileSystem;Lof/h;Lokio/Path;ZZLrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

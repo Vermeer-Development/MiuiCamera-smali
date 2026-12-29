@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lba/b;
+.implements Lda/b;
 
 
 # annotations
@@ -39,19 +39,19 @@
 
     iget-object p0, p0, Lcom/android/camera/base/activity/BaseActivity$b;->a:Lcom/android/camera/base/activity/BaseActivity;
 
-    iget-object p0, p0, Lcom/android/camera/base/activity/BaseActivity;->e:Lcom/android/camera/SensorStateManager;
-
     invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
     move-result-object v0
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-object v1, LG7/c;->a:Ljava/lang/String;
+    sget-object v1, LI7/d;->a:Ljava/lang/String;
+
+    iget-object p0, p0, Lcom/android/camera/base/activity/BaseActivity;->e:Lcom/android/camera/SensorStateManager;
 
     invoke-virtual {p0, v0}, Lcom/android/camera/SensorStateManager;->c(Landroid/os/Looper;)V
 

@@ -11,11 +11,11 @@
     d2 = {
         "Landroid/transition/Transition;",
         "Lkotlin/Function1;",
-        "Lkf/A;",
+        "Lnf/x;",
         "action",
         "Landroid/transition/Transition$TransitionListener;",
         "doOnEnd",
-        "(Landroid/transition/Transition;Lzf/l;)Landroid/transition/Transition$TransitionListener;",
+        "(Landroid/transition/Transition;LCf/l;)Landroid/transition/Transition$TransitionListener;",
         "doOnStart",
         "doOnCancel",
         "doOnResume",
@@ -26,7 +26,7 @@
         "onResume",
         "onPause",
         "addListener",
-        "(Landroid/transition/Transition;Lzf/l;Lzf/l;Lzf/l;Lzf/l;Lzf/l;)Landroid/transition/Transition$TransitionListener;",
+        "(Landroid/transition/Transition;LCf/l;LCf/l;LCf/l;LCf/l;LCf/l;)Landroid/transition/Transition$TransitionListener;",
         "core-ktx_release"
     }
     k = 0x2
@@ -40,64 +40,62 @@
 
 
 # direct methods
-.method public static final addListener(Landroid/transition/Transition;Lzf/l;Lzf/l;Lzf/l;Lzf/l;Lzf/l;)Landroid/transition/Transition$TransitionListener;
-    .locals 7
+.method public static final addListener(Landroid/transition/Transition;LCf/l;LCf/l;LCf/l;LCf/l;LCf/l;)Landroid/transition/Transition$TransitionListener;
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/transition/Transition;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/transition/Transition;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/transition/Transition;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/transition/Transition;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/transition/Transition;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/transition/Transition;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/transition/Transition$TransitionListener;"
         }
     .end annotation
 
-    new-instance v6, Landroidx/core/transition/TransitionKt$addListener$listener$1;
-
-    move-object v0, v6
+    new-instance v0, Landroidx/core/transition/TransitionKt$addListener$listener$1;
 
     move-object v1, p1
+
+    move-object v5, p2
+
+    move-object v4, p3
 
     move-object v2, p4
 
     move-object v3, p5
 
-    move-object v4, p3
+    invoke-direct/range {v0 .. v5}, Landroidx/core/transition/TransitionKt$addListener$listener$1;-><init>(LCf/l;LCf/l;LCf/l;LCf/l;LCf/l;)V
 
-    move-object v5, p2
+    invoke-virtual {p0, v0}, Landroid/transition/Transition;->addListener(Landroid/transition/Transition$TransitionListener;)Landroid/transition/Transition;
 
-    invoke-direct/range {v0 .. v5}, Landroidx/core/transition/TransitionKt$addListener$listener$1;-><init>(Lzf/l;Lzf/l;Lzf/l;Lzf/l;Lzf/l;)V
-
-    invoke-virtual {p0, v6}, Landroid/transition/Transition;->addListener(Landroid/transition/Transition$TransitionListener;)Landroid/transition/Transition;
-
-    return-object v6
+    return-object v0
 .end method
 
-.method public static synthetic addListener$default(Landroid/transition/Transition;Lzf/l;Lzf/l;Lzf/l;Lzf/l;Lzf/l;ILjava/lang/Object;)Landroid/transition/Transition$TransitionListener;
-    .locals 2
+.method public static synthetic addListener$default(Landroid/transition/Transition;LCf/l;LCf/l;LCf/l;LCf/l;LCf/l;ILjava/lang/Object;)Landroid/transition/Transition$TransitionListener;
+    .locals 0
 
     and-int/lit8 p7, p6, 0x1
 
@@ -122,8 +120,6 @@
     sget-object p3, Landroidx/core/transition/TransitionKt$addListener$3;->INSTANCE:Landroidx/core/transition/TransitionKt$addListener$3;
 
     :cond_2
-    move-object v0, p3
-
     and-int/lit8 p2, p6, 0x8
 
     if-eqz p2, :cond_3
@@ -138,31 +134,29 @@
     sget-object p5, Landroidx/core/transition/TransitionKt$addListener$5;->INSTANCE:Landroidx/core/transition/TransitionKt$addListener$5;
 
     :cond_4
-    new-instance v1, Landroidx/core/transition/TransitionKt$addListener$listener$1;
+    new-instance p2, Landroidx/core/transition/TransitionKt$addListener$listener$1;
 
-    move-object p2, v1
+    move-object p6, p3
 
     move-object p3, p1
 
-    move-object p6, v0
+    invoke-direct/range {p2 .. p7}, Landroidx/core/transition/TransitionKt$addListener$listener$1;-><init>(LCf/l;LCf/l;LCf/l;LCf/l;LCf/l;)V
 
-    invoke-direct/range {p2 .. p7}, Landroidx/core/transition/TransitionKt$addListener$listener$1;-><init>(Lzf/l;Lzf/l;Lzf/l;Lzf/l;Lzf/l;)V
+    invoke-virtual {p0, p2}, Landroid/transition/Transition;->addListener(Landroid/transition/Transition$TransitionListener;)Landroid/transition/Transition;
 
-    invoke-virtual {p0, v1}, Landroid/transition/Transition;->addListener(Landroid/transition/Transition$TransitionListener;)Landroid/transition/Transition;
-
-    return-object v1
+    return-object p2
 .end method
 
-.method public static final doOnCancel(Landroid/transition/Transition;Lzf/l;)Landroid/transition/Transition$TransitionListener;
+.method public static final doOnCancel(Landroid/transition/Transition;LCf/l;)Landroid/transition/Transition$TransitionListener;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/transition/Transition;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/transition/Transition;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/transition/Transition$TransitionListener;"
         }
@@ -170,23 +164,23 @@
 
     new-instance v0, Landroidx/core/transition/TransitionKt$doOnCancel$$inlined$addListener$default$1;
 
-    invoke-direct {v0, p1}, Landroidx/core/transition/TransitionKt$doOnCancel$$inlined$addListener$default$1;-><init>(Lzf/l;)V
+    invoke-direct {v0, p1}, Landroidx/core/transition/TransitionKt$doOnCancel$$inlined$addListener$default$1;-><init>(LCf/l;)V
 
     invoke-virtual {p0, v0}, Landroid/transition/Transition;->addListener(Landroid/transition/Transition$TransitionListener;)Landroid/transition/Transition;
 
     return-object v0
 .end method
 
-.method public static final doOnEnd(Landroid/transition/Transition;Lzf/l;)Landroid/transition/Transition$TransitionListener;
+.method public static final doOnEnd(Landroid/transition/Transition;LCf/l;)Landroid/transition/Transition$TransitionListener;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/transition/Transition;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/transition/Transition;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/transition/Transition$TransitionListener;"
         }
@@ -194,23 +188,23 @@
 
     new-instance v0, Landroidx/core/transition/TransitionKt$doOnEnd$$inlined$addListener$default$1;
 
-    invoke-direct {v0, p1}, Landroidx/core/transition/TransitionKt$doOnEnd$$inlined$addListener$default$1;-><init>(Lzf/l;)V
+    invoke-direct {v0, p1}, Landroidx/core/transition/TransitionKt$doOnEnd$$inlined$addListener$default$1;-><init>(LCf/l;)V
 
     invoke-virtual {p0, v0}, Landroid/transition/Transition;->addListener(Landroid/transition/Transition$TransitionListener;)Landroid/transition/Transition;
 
     return-object v0
 .end method
 
-.method public static final doOnPause(Landroid/transition/Transition;Lzf/l;)Landroid/transition/Transition$TransitionListener;
+.method public static final doOnPause(Landroid/transition/Transition;LCf/l;)Landroid/transition/Transition$TransitionListener;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/transition/Transition;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/transition/Transition;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/transition/Transition$TransitionListener;"
         }
@@ -218,23 +212,23 @@
 
     new-instance v0, Landroidx/core/transition/TransitionKt$doOnPause$$inlined$addListener$default$1;
 
-    invoke-direct {v0, p1}, Landroidx/core/transition/TransitionKt$doOnPause$$inlined$addListener$default$1;-><init>(Lzf/l;)V
+    invoke-direct {v0, p1}, Landroidx/core/transition/TransitionKt$doOnPause$$inlined$addListener$default$1;-><init>(LCf/l;)V
 
     invoke-virtual {p0, v0}, Landroid/transition/Transition;->addListener(Landroid/transition/Transition$TransitionListener;)Landroid/transition/Transition;
 
     return-object v0
 .end method
 
-.method public static final doOnResume(Landroid/transition/Transition;Lzf/l;)Landroid/transition/Transition$TransitionListener;
+.method public static final doOnResume(Landroid/transition/Transition;LCf/l;)Landroid/transition/Transition$TransitionListener;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/transition/Transition;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/transition/Transition;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/transition/Transition$TransitionListener;"
         }
@@ -242,23 +236,23 @@
 
     new-instance v0, Landroidx/core/transition/TransitionKt$doOnResume$$inlined$addListener$default$1;
 
-    invoke-direct {v0, p1}, Landroidx/core/transition/TransitionKt$doOnResume$$inlined$addListener$default$1;-><init>(Lzf/l;)V
+    invoke-direct {v0, p1}, Landroidx/core/transition/TransitionKt$doOnResume$$inlined$addListener$default$1;-><init>(LCf/l;)V
 
     invoke-virtual {p0, v0}, Landroid/transition/Transition;->addListener(Landroid/transition/Transition$TransitionListener;)Landroid/transition/Transition;
 
     return-object v0
 .end method
 
-.method public static final doOnStart(Landroid/transition/Transition;Lzf/l;)Landroid/transition/Transition$TransitionListener;
+.method public static final doOnStart(Landroid/transition/Transition;LCf/l;)Landroid/transition/Transition$TransitionListener;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/transition/Transition;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/transition/Transition;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/transition/Transition$TransitionListener;"
         }
@@ -266,7 +260,7 @@
 
     new-instance v0, Landroidx/core/transition/TransitionKt$doOnStart$$inlined$addListener$default$1;
 
-    invoke-direct {v0, p1}, Landroidx/core/transition/TransitionKt$doOnStart$$inlined$addListener$default$1;-><init>(Lzf/l;)V
+    invoke-direct {v0, p1}, Landroidx/core/transition/TransitionKt$doOnStart$$inlined$addListener$default$1;-><init>(LCf/l;)V
 
     invoke-virtual {p0, v0}, Landroid/transition/Transition;->addListener(Landroid/transition/Transition$TransitionListener;)Landroid/transition/Transition;
 

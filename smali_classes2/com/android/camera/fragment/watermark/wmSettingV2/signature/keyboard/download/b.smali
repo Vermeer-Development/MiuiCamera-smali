@@ -4,10 +4,10 @@
 
 
 # direct methods
-.method public static final a(LX2/a;)Ljava/io/File;
+.method public static final a(LZ2/a;)Ljava/io/File;
     .locals 2
 
-    iget-object v0, p0, LX2/a;->c:Ljava/lang/String;
+    iget-object v0, p0, LZ2/a;->c:Ljava/lang/String;
 
     invoke-virtual {v0}, Ljava/lang/String;->length()I
 
@@ -15,7 +15,7 @@
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, LX2/a;->b:Ljava/lang/String;
+    iget-object p0, p0, LZ2/a;->b:Ljava/lang/String;
 
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
@@ -66,7 +66,7 @@
 
     invoke-virtual {v0, v1, v2}, Ljava/io/RandomAccessFile;->setLength(J)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-void
 
@@ -109,7 +109,7 @@
 
     const-string v0, ".download"
 
-    invoke-static {p0, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -133,7 +133,7 @@
 
     const-string v0, ".tmp"
 
-    invoke-static {p0, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

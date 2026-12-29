@@ -331,7 +331,7 @@
 
     if-nez p0, :cond_9
 
-    move v5, v6
+    return v6
 
     :cond_9
     :goto_4

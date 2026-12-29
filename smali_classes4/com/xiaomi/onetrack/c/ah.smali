@@ -254,17 +254,17 @@
 
     if-eqz v1, :cond_0
 
-    goto :goto_0
+    return v4
 
     .line 28
     :cond_0
     invoke-direct {p0, p1}, Lcom/xiaomi/onetrack/c/ah;->b(Ljava/lang/String;)Z
 
-    move-result v4
+    move-result p0
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return p0
 
     :catch_0
     move-exception p0
@@ -274,7 +274,6 @@
 
     invoke-static {v0, p1, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return v4
 .end method
 
@@ -326,53 +325,52 @@
     .line 35
     invoke-virtual {v3}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
 
-    move-result-object v2
+    move-result-object p0
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     .line 36
-    :goto_0
     invoke-static {v3}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/OutputStream;)V
 
     .line 37
     invoke-static {v4}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/OutputStream;)V
 
-    goto :goto_3
+    return-object p0
 
     :catchall_0
     move-exception p0
 
-    :goto_1
+    :goto_0
     move-object v2, v3
 
-    goto :goto_4
+    goto :goto_2
 
     :catch_0
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     :catchall_1
     move-exception p0
 
     move-object v4, v2
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_1
     move-exception p0
 
     move-object v4, v2
 
-    goto :goto_2
+    goto :goto_1
 
     :catchall_2
     move-exception p0
 
     move-object v4, v2
 
-    goto :goto_4
+    goto :goto_2
 
     :catch_2
     move-exception p0
@@ -382,7 +380,7 @@
     move-object v4, v3
 
     .line 38
-    :goto_2
+    :goto_1
     :try_start_3
     const-string v0, "UploaderEngine"
 
@@ -404,19 +402,22 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    goto :goto_0
-
-    :goto_3
-    return-object v2
-
     .line 39
-    :goto_4
-    invoke-static {v2}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/OutputStream;)V
+    invoke-static {v3}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/OutputStream;)V
 
     .line 40
     invoke-static {v4}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/OutputStream;)V
 
+    return-object v2
+
     .line 41
+    :goto_2
+    invoke-static {v2}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/OutputStream;)V
+
+    .line 42
+    invoke-static {v4}, Lcom/xiaomi/onetrack/util/o;->a(Ljava/io/OutputStream;)V
+
+    .line 43
     throw p0
 .end method
 
@@ -425,7 +426,7 @@
 
     if-nez p0, :cond_0
 
-    .line 42
+    .line 44
     const-string p0, "UploaderEngine"
 
     const-string p1, "content is null"
@@ -436,13 +437,13 @@
 
     return-object p0
 
-    .line 43
+    .line 45
     :cond_0
     invoke-static {p1}, Lcom/xiaomi/onetrack/d/c;->a(Ljava/lang/String;)[B
 
     move-result-object p1
 
-    .line 44
+    .line 46
     invoke-static {p0, p1}, Lcom/xiaomi/onetrack/d/a;->a([B[B)[B
 
     move-result-object p0
@@ -568,11 +569,11 @@
 
     move-result-object p1
 
+    const/4 v0, 0x1
+
     invoke-virtual {p1, v2}, Lcom/xiaomi/onetrack/b/a;->a(Lorg/json/JSONObject;)V
 
-    const/4 v1, 0x1
-
-    goto :goto_1
+    return v0
 
     :catch_0
     move-exception p1
@@ -596,7 +597,7 @@
 
     invoke-virtual {p1}, Lcom/xiaomi/onetrack/d/f;->c()Lorg/json/JSONObject;
 
-    goto :goto_1
+    return v1
 
     .line 27
     :cond_1
@@ -614,7 +615,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return v1
 
     .line 28
     :goto_0
@@ -622,7 +623,6 @@
 
     invoke-static {p0, v0, p1}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_1
     return v1
 .end method
 
@@ -705,7 +705,7 @@
     .line 4
     new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v0, "\u6ee1\u8db3\u6761\u4ef6\u7684\u8bb0\u5f55\u4e3a\u7a7a\uff0c\u5373\u5c06\u8fd4\u56de, priority="
+    const-string v0, "\u6ee1\u8db3\u6761\u4ef6\u7684\u8bb0\u5f55\u4e3a\u7a7a\uff0c\u5373\u5c06\u8fd4\u56de, priority="
 
     invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -888,7 +888,7 @@
     .line 7
     invoke-virtual {p0, p1}, Lcom/xiaomi/onetrack/c/ae;->a(Z)V
 
-    goto :goto_0
+    return-void
 
     .line 8
     :cond_0
@@ -898,7 +898,6 @@
 
     invoke-static {p0, p1}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1054,7 +1053,7 @@
     .line 11
     :cond_7
     :goto_2
-    const-string/jumbo p0, "\u6ee1\u8db3\u6761\u4ef6\u7684\u8bb0\u5f55\u4e3a\u7a7a\uff0c\u5373\u5c06\u8fd4\u56de"
+    const-string p0, "\u6ee1\u8db3\u6761\u4ef6\u7684\u8bb0\u5f55\u4e3a\u7a7a\uff0c\u5373\u5c06\u8fd4\u56de"
 
     invoke-static {v4, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_1

@@ -58,9 +58,9 @@
 
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->i0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->h0:Z
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->j0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->i0:Z
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
@@ -78,9 +78,9 @@
 
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->i0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->h0:Z
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->j0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/HorizontalScopeZoomView;->i0:Z
 
     :cond_0
     return-void

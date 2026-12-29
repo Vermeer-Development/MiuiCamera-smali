@@ -441,7 +441,7 @@
 .method public final varargs tlsVersions([Ljava/lang/String;)Lokhttp3/ConnectionSpec$Builder;
     .locals 1
 
-    const-string/jumbo v0, "tlsVersions"
+    const-string v0, "tlsVersions"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -502,7 +502,7 @@
 .method public final varargs tlsVersions([Lokhttp3/TlsVersion;)Lokhttp3/ConnectionSpec$Builder;
     .locals 5
 
-    const-string/jumbo v0, "tlsVersions"
+    const-string v0, "tlsVersions"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

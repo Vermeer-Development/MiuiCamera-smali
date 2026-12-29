@@ -103,7 +103,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -202,11 +202,11 @@
     iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;->mHiddenViews:Ljava/util/List;
 
     .line 13
-    new-instance v1, LA2/b;
+    new-instance v1, LC/e0;
 
-    const/16 v2, 0x14
+    const/16 v2, 0x17
 
-    invoke-direct {v1, p0, v2}, LA2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/e0;-><init>(Ljava/lang/Object;I)V
 
     iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;->mItemAnimatorRunner:Ljava/lang/Runnable;
 
@@ -218,7 +218,7 @@
     iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;->mViewInfoProcessCallback:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/ViewInfoStore$ProcessCallback;
 
     .line 15
-    sget-object v1, LA/H3;->TopBarView:[I
+    sget-object v1, LC/g3;->TopBarView:[I
 
     invoke-virtual {p1, p2, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -359,7 +359,7 @@
 
     invoke-virtual {p0, v1, p1, v0}, Landroid/view/ViewGroup;->attachViewToParent(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     if-nez v3, :cond_2
@@ -373,7 +373,6 @@
     invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
     :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -524,7 +523,7 @@
 
     const-string v2, "dispatchLayoutStep1: ChildCount="
 
-    invoke-static {v1, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
@@ -765,7 +764,7 @@
 
     const-string v4, "dispatchLayoutStep3: ChildCount="
 
-    invoke-static {v0, v4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -882,7 +881,7 @@
 
     const-string v4, "dispatchLayoutStep3: Not Animations, ChildCount="
 
-    invoke-static {v0, v4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v4
 
@@ -1189,13 +1188,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1645,7 +1643,7 @@
 
     const-string v1, "TopBarView_inserted_item::TopBarView::offsetPositionRecordsForInsert: childCount="
 
-    invoke-static {v0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1689,7 +1687,7 @@
 
     invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3, v5}, LA/T;->f(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v3, v5}, LIg/v0;->k(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -1789,7 +1787,7 @@
 
     const-string v2, "TopBarView:offsetPositionRecordsForRemove,childCount:"
 
-    invoke-static {v1, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
@@ -1853,7 +1851,7 @@
 
     invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v4, v6}, LA/T;->f(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v4, v6}, LIg/v0;->k(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -2168,7 +2166,7 @@
 
     if-ne p1, v0, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     if-eqz v0, :cond_3
@@ -2240,6 +2238,7 @@
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;->requestLayout()V
 
     :cond_5
+    :goto_2
     return-void
 .end method
 
@@ -2254,7 +2253,7 @@
 
     const-string v1, "TopBarView:viewRangeUpdate,childCount:"
 
-    invoke-static {v0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2312,7 +2311,7 @@
 
     invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3, v5}, LA/T;->f(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v3, v5}, LIg/v0;->k(Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarViewHolder;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v3
 

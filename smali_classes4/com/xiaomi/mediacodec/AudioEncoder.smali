@@ -159,81 +159,80 @@
 
     sparse-switch p1, :sswitch_data_0
 
-    goto :goto_0
+    return p0
 
     :sswitch_0
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :sswitch_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :sswitch_2
     const/4 p0, 0x2
 
-    goto :goto_0
+    return p0
 
     :sswitch_3
     const/4 p0, 0x3
 
-    goto :goto_0
-
     :sswitch_4
-    const/4 p0, 0x5
-
-    goto :goto_0
+    return p0
 
     :sswitch_5
-    const/4 p0, 0x6
+    const/4 p0, 0x5
 
-    goto :goto_0
+    return p0
 
     :sswitch_6
-    const/4 p0, 0x7
+    const/4 p0, 0x6
 
-    goto :goto_0
+    return p0
 
     :sswitch_7
-    const/16 p0, 0x8
+    const/4 p0, 0x7
 
-    goto :goto_0
+    return p0
 
     :sswitch_8
-    const/16 p0, 0x9
+    const/16 p0, 0x8
 
-    goto :goto_0
+    return p0
 
     :sswitch_9
-    const/16 p0, 0xa
+    const/16 p0, 0x9
 
-    goto :goto_0
+    return p0
 
     :sswitch_a
-    const/16 p0, 0xb
+    const/16 p0, 0xa
 
-    goto :goto_0
+    return p0
 
     :sswitch_b
+    const/16 p0, 0xb
+
+    return p0
+
+    :sswitch_c
     const/16 p0, 0xc
 
-    :goto_0
-    :sswitch_c
     return p0
 
     :sswitch_data_0
     .sparse-switch
-        0x1cb6 -> :sswitch_b
-        0x1f40 -> :sswitch_a
-        0x2b11 -> :sswitch_9
-        0x2ee0 -> :sswitch_8
-        0x3e80 -> :sswitch_7
-        0x5622 -> :sswitch_6
-        0x5dc0 -> :sswitch_5
-        0x7d00 -> :sswitch_4
-        0xac44 -> :sswitch_c
+        0x1cb6 -> :sswitch_c
+        0x1f40 -> :sswitch_b
+        0x2b11 -> :sswitch_a
+        0x2ee0 -> :sswitch_9
+        0x3e80 -> :sswitch_8
+        0x5622 -> :sswitch_7
+        0x5dc0 -> :sswitch_6
+        0x7d00 -> :sswitch_5
+        0xac44 -> :sswitch_4
         0xbb80 -> :sswitch_3
         0xfa00 -> :sswitch_2
         0x15888 -> :sswitch_1
@@ -252,240 +251,238 @@
 .end method
 
 .method public encodecPcmToAAc(I[BD)Z
-    .locals 11
+    .locals 13
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     if-eqz p2, :cond_5
 
-    iget-object v1, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
+    iget-object v2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
 
-    if-eqz v1, :cond_5
+    if-eqz v2, :cond_5
 
-    const-wide/16 v2, 0x0
+    const-wide/16 v3, 0x0
 
-    invoke-virtual {v1, v2, v3}, Landroid/media/MediaCodec;->dequeueInputBuffer(J)I
+    invoke-virtual {v2, v3, v4}, Landroid/media/MediaCodec;->dequeueInputBuffer(J)I
 
-    move-result v1
+    move-result v6
 
-    if-ltz v1, :cond_0
+    if-ltz v6, :cond_0
 
-    iget-object v4, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
+    iget-object v2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
 
-    invoke-virtual {v4}, Landroid/media/MediaCodec;->getInputBuffers()[Ljava/nio/ByteBuffer;
+    invoke-virtual {v2}, Landroid/media/MediaCodec;->getInputBuffers()[Ljava/nio/ByteBuffer;
 
-    move-result-object v4
+    move-result-object v2
 
-    aget-object v4, v4, v1
+    aget-object v2, v2, v6
 
-    invoke-virtual {v4}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
+    invoke-virtual {v2}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
 
-    invoke-virtual {v4, p2, v0, p1}, Ljava/nio/ByteBuffer;->put([BII)Ljava/nio/ByteBuffer;
+    invoke-virtual {v2, p2, v1, p1}, Ljava/nio/ByteBuffer;->put([BII)Ljava/nio/ByteBuffer;
 
-    iget-object v4, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
+    iget-object v5, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
 
-    const-wide v5, 0x408f400000000000L    # 1000.0
+    const-wide v7, 0x408f400000000000L    # 1000.0
 
-    mul-double/2addr p3, v5
+    mul-double v7, v7, p3
 
-    double-to-long v8, p3
+    double-to-long v9, v7
 
-    const/4 v10, 0x0
+    const/4 v11, 0x0
 
-    const/4 v6, 0x0
+    const/4 v7, 0x0
 
-    move v5, v1
+    move v8, p1
 
-    move v7, p1
-
-    invoke-virtual/range {v4 .. v10}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
+    invoke-virtual/range {v5 .. v11}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
     :cond_0
     iget-object p1, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
 
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    const-wide/16 p3, 0x12c
+    const-wide/16 v7, 0x12c
 
-    invoke-virtual {p1, p2, p3, p4}, Landroid/media/MediaCodec;->dequeueOutputBuffer(Landroid/media/MediaCodec$BufferInfo;J)I
+    invoke-virtual {p1, v0, v7, v8}, Landroid/media/MediaCodec;->dequeueOutputBuffer(Landroid/media/MediaCodec$BufferInfo;J)I
 
     move-result p1
 
-    const/4 p2, -0x2
+    const/4 v0, -0x2
 
-    if-ne p1, p2, :cond_2
+    if-ne p1, v0, :cond_2
 
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encodercallback:Lcom/xiaomi/mediacodec/MiHWEncoder;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encodercallback:Lcom/xiaomi/mediacodec/MiHWEncoder;
 
-    if-eqz p2, :cond_1
+    if-eqz v0, :cond_1
 
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
 
-    invoke-virtual {p2}, Landroid/media/MediaCodec;->getOutputFormat()Landroid/media/MediaFormat;
+    invoke-virtual {v0}, Landroid/media/MediaCodec;->getOutputFormat()Landroid/media/MediaFormat;
 
-    move-result-object p2
+    move-result-object v0
 
-    iput-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->outputencoderFormat:Landroid/media/MediaFormat;
+    iput-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->outputencoderFormat:Landroid/media/MediaFormat;
 
-    iget-object p3, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encodercallback:Lcom/xiaomi/mediacodec/MiHWEncoder;
+    iget-object v2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encodercallback:Lcom/xiaomi/mediacodec/MiHWEncoder;
 
-    invoke-virtual {p3, p2}, Lcom/xiaomi/mediacodec/MiHWEncoder;->addAudioFormat(Ljava/lang/Object;)V
+    invoke-virtual {v2, v0}, Lcom/xiaomi/mediacodec/MiHWEncoder;->addAudioFormat(Ljava/lang/Object;)V
 
     goto :goto_0
 
     :cond_1
-    const-string p2, "MediaCodec.INFO_OUTPUT_FORMAT_CHANGED"
+    const-string v0, "MediaCodec.INFO_OUTPUT_FORMAT_CHANGED"
 
-    invoke-static {p2}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
     :cond_2
     :goto_0
     if-ltz p1, :cond_6
 
     :try_start_0
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
 
-    invoke-virtual {p2}, Landroid/media/MediaCodec;->getOutputBuffers()[Ljava/nio/ByteBuffer;
+    invoke-virtual {v0}, Landroid/media/MediaCodec;->getOutputBuffers()[Ljava/nio/ByteBuffer;
 
-    move-result-object p2
+    move-result-object v0
 
-    aget-object p2, p2, p1
+    aget-object v0, v0, p1
 
-    iget-object p3, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    iget p3, p3, Landroid/media/MediaCodec$BufferInfo;->offset:I
+    iget v2, v2, Landroid/media/MediaCodec$BufferInfo;->offset:I
 
-    invoke-virtual {p2, p3}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+    invoke-virtual {v0, v2}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
-    iget-object p3, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    iget p4, p3, Landroid/media/MediaCodec$BufferInfo;->offset:I
+    iget v5, v2, Landroid/media/MediaCodec$BufferInfo;->offset:I
 
-    iget p3, p3, Landroid/media/MediaCodec$BufferInfo;->size:I
+    iget v2, v2, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    add-int/2addr p4, p3
+    add-int/2addr v5, v2
 
-    invoke-virtual {p2, p4}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
+    invoke-virtual {v0, v5}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
 
-    invoke-virtual {p2}, Ljava/nio/Buffer;->capacity()I
+    invoke-virtual {v0}, Ljava/nio/Buffer;->capacity()I
 
-    move-result p3
+    move-result v2
 
-    invoke-static {p3}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
+    invoke-static {v2}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
 
-    move-result-object p3
+    move-result-object v2
 
-    invoke-virtual {p3}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
+    invoke-virtual {v2}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
 
-    iget-object p4, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v5, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    iget p4, p4, Landroid/media/MediaCodec$BufferInfo;->offset:I
+    iget v5, v5, Landroid/media/MediaCodec$BufferInfo;->offset:I
 
-    invoke-virtual {p3, p4}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+    invoke-virtual {v2, v5}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
-    iget-object p4, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v5, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    iget p4, p4, Landroid/media/MediaCodec$BufferInfo;->size:I
+    iget v5, v5, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    new-array v4, p4, [B
+    new-array v7, v5, [B
 
-    invoke-virtual {p2, v4, v0, p4}, Ljava/nio/ByteBuffer;->get([BII)Ljava/nio/ByteBuffer;
+    invoke-virtual {v0, v7, v1, v5}, Ljava/nio/ByteBuffer;->get([BII)Ljava/nio/ByteBuffer;
 
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    iget p2, p2, Landroid/media/MediaCodec$BufferInfo;->size:I
+    iget v0, v0, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    invoke-virtual {p3, v4, v0, p2}, Ljava/nio/ByteBuffer;->put([BII)Ljava/nio/ByteBuffer;
+    invoke-virtual {v2, v7, v1, v0}, Ljava/nio/ByteBuffer;->put([BII)Ljava/nio/ByteBuffer;
 
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    iget p2, p2, Landroid/media/MediaCodec$BufferInfo;->offset:I
+    iget v0, v0, Landroid/media/MediaCodec$BufferInfo;->offset:I
 
-    invoke-virtual {p3, p2}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+    invoke-virtual {v2, v0}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    iget p4, p2, Landroid/media/MediaCodec$BufferInfo;->offset:I
+    iget v5, v0, Landroid/media/MediaCodec$BufferInfo;->offset:I
 
-    iget p2, p2, Landroid/media/MediaCodec$BufferInfo;->size:I
+    iget v0, v0, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    add-int/2addr p4, p2
+    add-int/2addr v5, v0
 
-    invoke-virtual {p3, p4}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
+    invoke-virtual {v2, v5}, Ljava/nio/ByteBuffer;->limit(I)Ljava/nio/Buffer;
 
-    new-instance p2, Lcom/xiaomi/mediacodec/MoviePlayer;
+    new-instance v0, Lcom/xiaomi/mediacodec/MoviePlayer;
 
-    invoke-direct {p2}, Lcom/xiaomi/mediacodec/MoviePlayer;-><init>()V
+    invoke-direct {v0}, Lcom/xiaomi/mediacodec/MoviePlayer;-><init>()V
 
-    new-instance p4, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;
+    new-instance v5, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;
 
-    invoke-direct {p4, p2}, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;-><init>(Lcom/xiaomi/mediacodec/MoviePlayer;)V
+    invoke-direct {v5, v0}, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;-><init>(Lcom/xiaomi/mediacodec/MoviePlayer;)V
 
-    iput-object p3, p4, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;->buffer:Ljava/nio/ByteBuffer;
+    iput-object v2, v5, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;->buffer:Ljava/nio/ByteBuffer;
 
-    new-instance v4, Landroid/media/MediaCodec$BufferInfo;
+    new-instance v7, Landroid/media/MediaCodec$BufferInfo;
 
-    invoke-direct {v4}, Landroid/media/MediaCodec$BufferInfo;-><init>()V
+    invoke-direct {v7}, Landroid/media/MediaCodec$BufferInfo;-><init>()V
 
-    iput-object v4, p4, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;->info:Landroid/media/MediaCodec$BufferInfo;
+    iput-object v7, v5, Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    iget v5, p2, Landroid/media/MediaCodec$BufferInfo;->offset:I
+    iget v8, v0, Landroid/media/MediaCodec$BufferInfo;->offset:I
 
-    iget v6, p2, Landroid/media/MediaCodec$BufferInfo;->size:I
+    iget v9, v0, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    iget-wide v7, p2, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
+    iget-wide v10, v0, Landroid/media/MediaCodec$BufferInfo;->presentationTimeUs:J
 
-    iget v9, p2, Landroid/media/MediaCodec$BufferInfo;->flags:I
+    iget v12, v0, Landroid/media/MediaCodec$BufferInfo;->flags:I
 
-    invoke-virtual/range {v4 .. v9}, Landroid/media/MediaCodec$BufferInfo;->set(IIJI)V
+    invoke-virtual/range {v7 .. v12}, Landroid/media/MediaCodec$BufferInfo;->set(IIJI)V
 
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    iget p3, p2, Landroid/media/MediaCodec$BufferInfo;->flags:I
+    iget v2, v0, Landroid/media/MediaCodec$BufferInfo;->flags:I
 
-    and-int/lit8 p3, p3, 0x2
+    and-int/lit8 v2, v2, 0x2
 
-    if-eqz p3, :cond_3
+    if-eqz v2, :cond_3
 
-    iput v0, p2, Landroid/media/MediaCodec$BufferInfo;->size:I
+    iput v1, v0, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    const-string p2, "ignoring BUFFER_FLAG_CODEC_CONFIG"
+    const-string v0, "ignoring BUFFER_FLAG_CODEC_CONFIG"
 
-    invoke-static {p2}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
     goto :goto_1
 
     :catch_0
-    move-exception p2
+    move-exception v0
 
     goto :goto_2
 
     :cond_3
     :goto_1
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encodercallback:Lcom/xiaomi/mediacodec/MiHWEncoder;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encodercallback:Lcom/xiaomi/mediacodec/MiHWEncoder;
 
-    if-eqz p2, :cond_4
+    if-eqz v0, :cond_4
 
-    iget-object p3, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    iget p3, p3, Landroid/media/MediaCodec$BufferInfo;->size:I
+    iget v2, v2, Landroid/media/MediaCodec$BufferInfo;->size:I
 
-    if-eqz p3, :cond_4
+    if-eqz v2, :cond_4
 
-    invoke-virtual {p2, p4}, Lcom/xiaomi/mediacodec/MiHWEncoder;->addAudioFrame(Ljava/lang/Object;)V
+    invoke-virtual {v0, v5}, Lcom/xiaomi/mediacodec/MiHWEncoder;->addAudioFrame(Ljava/lang/Object;)V
 
     :cond_4
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
 
-    invoke-virtual {p2, p1, v0}, Landroid/media/MediaCodec;->releaseOutputBuffer(IZ)V
+    invoke-virtual {v0, p1, v1}, Landroid/media/MediaCodec;->releaseOutputBuffer(IZ)V
 
-    iget-object p2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
+    iget-object v0, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->encoder:Landroid/media/MediaCodec;
 
-    iget-object p3, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
+    iget-object v2, p0, Lcom/xiaomi/mediacodec/AudioEncoder;->info:Landroid/media/MediaCodec$BufferInfo;
 
-    invoke-virtual {p2, p3, v2, v3}, Landroid/media/MediaCodec;->dequeueOutputBuffer(Landroid/media/MediaCodec$BufferInfo;J)I
+    invoke-virtual {v0, v2, v3, v4}, Landroid/media/MediaCodec;->dequeueOutputBuffer(Landroid/media/MediaCodec$BufferInfo;J)I
 
     move-result p1
     :try_end_0
@@ -494,20 +491,20 @@
     goto/16 :goto_0
 
     :goto_2
-    invoke-virtual {p2}, Ljava/lang/Throwable;->printStackTrace()V
+    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
 
     goto/16 :goto_0
 
     :cond_5
-    move v1, v0
+    move v6, v1
 
     :cond_6
-    if-ltz v1, :cond_7
+    if-ltz v6, :cond_7
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
     :cond_7
-    return v0
+    return v1
 .end method
 
 .method public initMediacodec(I)V
@@ -525,11 +522,6 @@
     invoke-static {p0}, Lcom/xiaomi/mediacodec/Logg;->LogI(Ljava/lang/String;)V
 
     return-void
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
 
     :cond_0
     invoke-direct {p0, p1}, Lcom/xiaomi/mediacodec/AudioEncoder;->getADTSsamplerate(I)I
@@ -613,12 +605,13 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_1
     return-void
 .end method
 
@@ -629,7 +622,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const-wide/16 v1, 0x0
@@ -661,7 +654,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0

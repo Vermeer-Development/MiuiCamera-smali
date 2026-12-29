@@ -165,33 +165,33 @@
 
 .field public static c:Landroid/hardware/usb/UsbManager;
 
-.field public static d:LUa/b;
+.field public static d:LWa/b;
 
 .field public static e:Z
 
 .field public static f:Z
 
-.field public static final g:LXg/c;
+.field public static final g:Lbh/c;
 
-.field public static final h:LZg/b;
+.field public static final h:Ldh/b;
 
 .field public static i:Landroid/content/Context;
 
-.field public static final j:Lkf/n;
+.field public static final j:Lnf/l;
 
 .field public static k:Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;
 
-.field public static l:Lhj/b;
+.field public static l:LC5/b;
 
 .field public static final m:I
 
 .field public static final n:Lcom/android/camera/features/mode/polaroid/ImagePrinterManger$b;
 
-.field public static final o:Lbh/c;
+.field public static final o:Lfh/c;
 
 .field public static p:Landroid/os/Handler;
 
-.field public static q:LF1/f;
+.field public static q:LH1/h;
 
 
 # direct methods
@@ -204,45 +204,45 @@
 
     sput-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->a:Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;
 
-    new-instance v0, LXg/c;
+    new-instance v0, Lbh/c;
 
-    invoke-static {}, LF0/j;->b()LSg/D0;
-
-    move-result-object v1
-
-    sget-object v2, LSg/V;->a:LZg/c;
-
-    sget-object v2, LXg/o;->a:LTg/f;
-
-    invoke-static {v1, v2}, Lof/h$a$a;->d(Lof/h$a;Lof/h;)Lof/h;
+    invoke-static {}, Lpc/e;->a()LVg/B0;
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, LXg/c;-><init>(Lof/h;)V
+    sget-object v2, LVg/T;->a:Ldh/c;
 
-    sput-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->g:LXg/c;
+    sget-object v2, Lbh/o;->a:LWg/f;
 
-    sget-object v0, LZg/b;->a:LZg/b;
+    invoke-static {v1, v2}, Lrf/g$a$a;->d(Lrf/g$a;Lrf/g;)Lrf/g;
 
-    sput-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->h:LZg/b;
+    move-result-object v1
 
-    new-instance v0, LF1/g;
+    invoke-direct {v0, v1}, Lbh/c;-><init>(Lrf/g;)V
 
-    const/4 v1, 0x0
+    sput-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->g:Lbh/c;
 
-    invoke-direct {v0, v1}, LF1/g;-><init>(I)V
+    sget-object v0, Ldh/b;->a:Ldh/b;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    sput-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->h:Ldh/b;
+
+    new-instance v0, LE9/d;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, LE9/d;-><init>(I)V
+
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    sput-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->j:Lkf/n;
+    sput-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->j:Lnf/l;
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -256,11 +256,11 @@
 
     sput-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->n:Lcom/android/camera/features/mode/polaroid/ImagePrinterManger$b;
 
-    invoke-static {}, Lbh/d;->a()Lbh/c;
+    invoke-static {}, Lfh/d;->a()Lfh/c;
 
     move-result-object v0
 
-    sput-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->o:Lbh/c;
+    sput-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->o:Lfh/c;
 
     return-void
 .end method
@@ -346,7 +346,7 @@
 
     const/4 v2, 0x2
 
-    sget-object v4, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->g:LXg/c;
+    sget-object v4, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->g:Lbh/c;
 
     if-eq v1, p1, :cond_2
 
@@ -354,7 +354,7 @@
 
     if-eq v1, p1, :cond_0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     const-string p1, "finished"
@@ -365,29 +365,26 @@
 
     if-nez p0, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
-    invoke-static {}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->e()LF1/w;
+    invoke-static {}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->e()LH1/A;
 
     move-result-object p0
 
-    invoke-virtual {p0}, LF1/w;->e()V
+    invoke-virtual {p0}, LH1/A;->e()V
 
-    sget-object p0, LSg/V;->a:LZg/c;
+    sget-object p0, LVg/T;->a:Ldh/c;
 
-    sget-object p0, LXg/o;->a:LTg/f;
+    sget-object p0, Lbh/o;->a:LWg/f;
 
-    new-instance p1, LF1/i;
+    new-instance p1, LH1/k;
 
-    invoke-direct {p1, v2, p2}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p1, v2, p2}, Ltf/i;-><init>(ILrf/e;)V
 
-    invoke-static {v4, p0, p2, p1, v2}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v4, p0, p2, p1, v2}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
-    :goto_0
-    move v0, v3
-
-    goto :goto_1
+    return v3
 
     :cond_2
     const-string p1, "printing"
@@ -398,20 +395,20 @@
 
     if-nez p0, :cond_3
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_3
-    sget-object p0, LSg/V;->a:LZg/c;
+    sget-object p0, LVg/T;->a:Ldh/c;
 
-    sget-object p0, LXg/o;->a:LTg/f;
+    sget-object p0, Lbh/o;->a:LWg/f;
 
-    new-instance p1, LF1/j;
+    new-instance p1, LH1/l;
 
-    invoke-direct {p1, v2, p2}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p1, v2, p2}, Ltf/i;-><init>(ILrf/e;)V
 
-    invoke-static {v4, p0, p2, p1, v2}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v4, p0, p2, p1, v2}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
-    goto :goto_1
+    return v0
 
     :cond_4
     const-string v1, "aborted"
@@ -422,18 +419,18 @@
 
     if-nez p0, :cond_5
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_5
-    invoke-static {}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->e()LF1/w;
+    invoke-static {}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->e()LH1/A;
 
     move-result-object p0
 
-    iget-object p0, p0, LF1/w;->d:LF1/u;
+    iget-object p0, p0, LH1/A;->d:LH1/x;
 
-    iput v0, p0, LF1/u;->h:I
+    iput v0, p0, LH1/x;->h:I
 
-    invoke-static {}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->e()LF1/w;
+    invoke-static {}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->e()LH1/A;
 
     move-result-object p0
 
@@ -441,9 +438,9 @@
 
     const/16 v0, 0x100
 
-    invoke-virtual {p0, v0, p2}, LF1/w;->h(IZ)V
+    invoke-virtual {p0, v0, p2}, LH1/A;->h(IZ)V
 
-    invoke-virtual {p0}, LF1/w;->e()V
+    invoke-virtual {p0}, LH1/A;->e()V
 
     invoke-virtual {p1}, Lcom/xiaomi/camera/image_printer/hannto/bean/JobInfoBean;->getResult()Ljava/util/List;
 
@@ -463,10 +460,10 @@
 
     invoke-static {p0}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->f(Ljava/lang/String;)V
 
-    goto :goto_0
+    return v3
 
     :cond_6
-    :goto_1
+    :goto_0
     return v0
 .end method
 
@@ -475,11 +472,11 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->e()LF1/w;
+    invoke-static {}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->e()LH1/A;
 
     move-result-object p0
 
-    invoke-virtual {p0}, LF1/w;->c()I
+    invoke-virtual {p0}, LH1/A;->c()I
 
     move-result v0
 
@@ -487,25 +484,23 @@
 
     const/4 v2, 0x0
 
-    const/4 v3, 0x0
-
-    invoke-static {p0, p1, v2, v3, v1}, LF1/w;->b(LF1/w;Lcom/xiaomi/camera/image_printer/hannto/bean/StatusBean$Result;Z[II)LF1/C;
+    invoke-static {p0, p1, v2, v1}, LH1/A;->b(LH1/A;Lcom/xiaomi/camera/image_printer/hannto/bean/StatusBean$Result;[II)LH1/G;
 
     move-result-object p1
 
     sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    iget-object p1, p1, LF1/C;->a:Ljava/lang/Boolean;
+    iget-object p1, p1, LH1/G;->a:Ljava/lang/Boolean;
 
     invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v1
 
-    sget-object v4, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->a:Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;
+    sget-object v3, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->a:Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const-string v1, ""
 
@@ -520,11 +515,13 @@
 
     if-eqz p1, :cond_2
 
-    invoke-static {v0}, LF1/w;->d(I)Z
+    invoke-static {v0}, LH1/A;->d(I)Z
 
     move-result p1
 
-    const-string/jumbo v1, "}"
+    const/4 v1, 0x0
+
+    const-string/jumbo v4, "}"
 
     const-string v5, ", "
 
@@ -532,79 +529,79 @@
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p0}, LF1/w;->c()I
+    invoke-virtual {p0}, LH1/A;->c()I
 
     move-result p1
 
     const-string v7, "onLoopStateSuccess: "
 
-    invoke-static {v0, p1, v7, v5, v1}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, v7, v5, v4}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    new-array v7, v2, [Ljava/lang/Object;
+    new-array v7, v1, [Ljava/lang/Object;
 
     invoke-static {v6, p1, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_1
-    invoke-virtual {p0}, LF1/w;->c()I
+    invoke-virtual {p0}, LH1/A;->c()I
 
     move-result p1
 
-    invoke-static {p1}, LF1/w;->d(I)Z
+    invoke-static {p1}, LH1/A;->d(I)Z
 
     move-result p1
 
     if-nez p1, :cond_2
 
-    invoke-static {v0}, LF1/w;->a(I)Z
+    invoke-static {v0}, LH1/A;->a(I)Z
 
     move-result p1
 
     if-eqz p1, :cond_2
 
-    invoke-static {v0}, LF1/w;->d(I)Z
+    invoke-static {v0}, LH1/A;->d(I)Z
 
     move-result p1
 
     if-eqz p1, :cond_2
 
-    invoke-virtual {p0}, LF1/w;->c()I
+    invoke-virtual {p0}, LH1/A;->c()I
 
     move-result p1
 
     const-string v7, "handleAfterErrorFixed: "
 
-    invoke-static {v0, p1, v7, v5, v1}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, v7, v5, v4}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    new-array v0, v2, [Ljava/lang/Object;
+    new-array v0, v1, [Ljava/lang/Object;
 
     invoke-static {v6, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     const/4 p1, 0x2
 
-    invoke-virtual {p0, p1}, LF1/w;->f(I)V
+    invoke-virtual {p0, p1}, LH1/A;->f(I)V
 
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v0, LF1/k;
+    new-instance v0, LH1/m;
 
-    invoke-direct {v0, p1, v3}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {v0, p1, v2}, Ltf/i;-><init>(ILrf/e;)V
 
     const/4 p1, 0x3
 
-    sget-object v1, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->g:LXg/c;
+    sget-object v1, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->g:Lbh/c;
 
-    invoke-static {v1, v3, v3, v0, p1}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v1, v2, v2, v0, p1}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     :cond_2
-    invoke-virtual {p0}, LF1/w;->c()I
+    invoke-virtual {p0}, LH1/A;->c()I
 
     move-result p0
 
-    invoke-static {p0}, LF1/w;->d(I)Z
+    invoke-static {p0}, LH1/A;->d(I)Z
 
     move-result p0
 
@@ -614,20 +611,18 @@
 .end method
 
 .method public static c()Z
-    .locals 8
+    .locals 7
 
-    sget-boolean v0, Le0/n;->j:Z
-
-    const/4 v1, 0x1
+    sget-boolean v0, Lg0/r;->j:Z
 
     if-eqz v0, :cond_0
 
-    return v1
+    goto :goto_0
 
     :cond_0
     sget-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->c:Landroid/hardware/usb/UsbManager;
 
-    const/4 v2, 0x0
+    const/4 v1, 0x0
 
     if-eqz v0, :cond_2
 
@@ -639,9 +634,9 @@
 
     move-result-object v0
 
-    const-string v3, "<get-values>(...)"
+    const-string v2, "<get-values>(...)"
 
-    invoke-static {v0, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     check-cast v0, Ljava/lang/Iterable;
 
@@ -652,52 +647,55 @@
     :cond_1
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v3
+    move-result v2
 
-    if-eqz v3, :cond_2
+    if-eqz v2, :cond_2
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v2
 
-    check-cast v3, Landroid/hardware/usb/UsbDevice;
+    check-cast v2, Landroid/hardware/usb/UsbDevice;
 
-    invoke-virtual {v3}, Landroid/hardware/usb/UsbDevice;->getVendorId()I
-
-    move-result v4
-
-    invoke-virtual {v3}, Landroid/hardware/usb/UsbDevice;->getProductId()I
-
-    move-result v5
-
-    const-string v6, "device vid "
-
-    const-string v7, ", pid "
-
-    invoke-static {v4, v5, v6, v7}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    new-array v5, v2, [Ljava/lang/Object;
-
-    const-string v6, "ImagePrinterManger"
-
-    invoke-static {v6, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    sget-object v4, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->a:Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;
-
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {v3}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->g(Landroid/hardware/usb/UsbDevice;)Z
+    invoke-virtual {v2}, Landroid/hardware/usb/UsbDevice;->getVendorId()I
 
     move-result v3
 
-    if-eqz v3, :cond_1
+    invoke-virtual {v2}, Landroid/hardware/usb/UsbDevice;->getProductId()I
 
-    return v1
+    move-result v4
+
+    const-string v5, "device vid "
+
+    const-string v6, ", pid "
+
+    invoke-static {v3, v4, v5, v6}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    new-array v4, v1, [Ljava/lang/Object;
+
+    const-string v5, "ImagePrinterManger"
+
+    invoke-static {v5, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    sget-object v3, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->a:Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;
+
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v2}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->g(Landroid/hardware/usb/UsbDevice;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    :goto_0
+    const/4 v0, 0x1
+
+    return v0
 
     :cond_2
-    return v2
+    return v1
 .end method
 
 .method public static d()Z
@@ -796,7 +794,7 @@
 
     invoke-static {v6, v7, v5}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object v5, Lkf/A;->a:Lkf/A;
+    sget-object v5, Lnf/x;->a:Lnf/x;
 
     :goto_0
     invoke-virtual {v0, v3}, Landroid/hardware/usb/UsbManager;->hasPermission(Landroid/hardware/usb/UsbDevice;)Z
@@ -811,16 +809,16 @@
     return v1
 .end method
 
-.method public static e()LF1/w;
+.method public static e()LH1/A;
     .locals 1
 
-    sget-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->j:Lkf/n;
+    sget-object v0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->j:Lnf/l;
 
-    invoke-virtual {v0}, Lkf/n;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, Lnf/l;->getValue()Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, LF1/w;
+    check-cast v0, LH1/A;
 
     return-object v0
 .end method
@@ -832,13 +830,13 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger$a;-><init>(Ljava/lang/String;Lof/e;)V
+    invoke-direct {v0, p0, v1}, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger$a;-><init>(Ljava/lang/String;Lrf/e;)V
 
     const/4 p0, 0x3
 
-    sget-object v2, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->g:LXg/c;
+    sget-object v2, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->g:Lbh/c;
 
-    invoke-static {v2, v1, v1, v0, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v2, v1, v1, v0, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     return-void
 .end method
@@ -864,12 +862,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -880,13 +877,13 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v1, v0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->p:LF1/e;
+    iget-object v1, v0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->p:LH1/g;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v2, LF1/d;
+    new-instance v2, LH1/f;
 
-    invoke-direct {v2, v1}, LF1/d;-><init>(LF1/e;)V
+    invoke-direct {v2, v1}, LH1/f;-><init>(LH1/g;)V
 
     invoke-static {v2}, Ljava/util/concurrent/CompletableFuture;->supplyAsync(Ljava/util/function/Supplier;)Ljava/util/concurrent/CompletableFuture;
 
@@ -894,11 +891,11 @@
 
     iput-object v1, v0, Lcom/android/camera/features/mode/polaroid/ui/FragmentPolaroidReview;->o:Ljava/util/concurrent/CompletableFuture;
 
-    new-instance v2, LA/b2;
+    new-instance v2, LH1/e;
 
-    const/4 v3, 0x4
+    const/4 v3, 0x1
 
-    invoke-direct {v2, v0, v3}, LA/b2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v3}, LH1/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Ljava/util/concurrent/CompletableFuture;->thenAccept(Ljava/util/function/Consumer;)Ljava/util/concurrent/CompletableFuture;
 
@@ -933,7 +930,7 @@
 .end method
 
 .method public final onPause(Landroidx/lifecycle/LifecycleOwner;)V
-    .locals 2
+    .locals 1
 
     const-string v0, "owner"
 
@@ -943,21 +940,19 @@
 
     move-result-object p1
 
-    const-string/jumbo v0, "single(...)"
+    const-string v0, "single(...)"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, LA/k;
+    new-instance v0, LC3/C0;
 
-    const/4 v1, 0x6
+    invoke-direct {v0, p0}, LC3/C0;-><init>(Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;)V
 
-    invoke-direct {v0, p0, v1}, LA/k;-><init>(Ljava/lang/Object;I)V
-
-    invoke-static {p1, v0}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p1, v0}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     const/4 p0, 0x0
 
-    sput-object p0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->l:Lhj/b;
+    sput-object p0, Lcom/android/camera/features/mode/polaroid/ImagePrinterManger;->l:LC5/b;
 
     return-void
 .end method
@@ -973,17 +968,17 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "single(...)"
+    const-string p1, "single(...)"
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p1, LA/X0;
+    new-instance p1, LH1/i;
 
-    const/4 v0, 0x1
+    const/4 v0, 0x0
 
-    invoke-direct {p1, v0}, LA/X0;-><init>(I)V
+    invoke-direct {p1, v0}, LH1/i;-><init>(I)V
 
-    invoke-static {p0, p1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p0, p1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method

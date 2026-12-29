@@ -155,7 +155,7 @@
 .method public final checkParentMetrics(Landroid/view/WindowMetrics;)Z
     .locals 4
 
-    const-string v0, "parentMetrics"
+    const-string/jumbo v0, "parentMetrics"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -238,7 +238,7 @@
 
     if-eqz p0, :cond_5
 
-    move v2, v1
+    return v1
 
     :cond_5
     return v2

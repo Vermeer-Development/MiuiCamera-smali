@@ -119,9 +119,7 @@
     iput-object v0, p0, Landroidx/recyclerview/widget/AsyncListDiffer;->mListeners:Ljava/util/List;
 
     .line 6
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     iput-object v0, p0, Landroidx/recyclerview/widget/AsyncListDiffer;->mReadOnlyList:Ljava/util/List;
 
@@ -145,7 +143,7 @@
 
     iput-object p1, p0, Landroidx/recyclerview/widget/AsyncListDiffer;->mMainThreadExecutor:Ljava/util/concurrent/Executor;
 
-    goto :goto_0
+    return-void
 
     .line 11
     :cond_0
@@ -153,7 +151,6 @@
 
     iput-object p1, p0, Landroidx/recyclerview/widget/AsyncListDiffer;->mMainThreadExecutor:Ljava/util/concurrent/Executor;
 
-    :goto_0
     return-void
 .end method
 
@@ -379,7 +376,7 @@
 .end method
 
 .method public submitList(Ljava/util/List;Ljava/lang/Runnable;)V
-    .locals 8
+    .locals 7
     .param p1    # Ljava/util/List;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -437,9 +434,7 @@
     iput-object v2, p0, Landroidx/recyclerview/widget/AsyncListDiffer;->mList:Ljava/util/List;
 
     .line 8
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v2
+    sget-object v2, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     iput-object v2, p0, Landroidx/recyclerview/widget/AsyncListDiffer;->mReadOnlyList:Ljava/util/List;
 
@@ -488,9 +483,7 @@
 
     move-result-object v0
 
-    new-instance v7, Landroidx/recyclerview/widget/AsyncListDiffer$1;
-
-    move-object v1, v7
+    new-instance v1, Landroidx/recyclerview/widget/AsyncListDiffer$1;
 
     move-object v2, p0
 
@@ -500,7 +493,7 @@
 
     invoke-direct/range {v1 .. v6}, Landroidx/recyclerview/widget/AsyncListDiffer$1;-><init>(Landroidx/recyclerview/widget/AsyncListDiffer;Ljava/util/List;Ljava/util/List;ILjava/lang/Runnable;)V
 
-    invoke-interface {v0, v7}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+    invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
     return-void
 .end method

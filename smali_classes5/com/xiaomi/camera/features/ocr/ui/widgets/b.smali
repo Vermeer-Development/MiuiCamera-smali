@@ -67,8 +67,6 @@
 
     iget-object p1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/b;->a:Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRTransitionView$a;
 
-    if-eqz p1, :cond_0
-
     iget v0, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/b;->b:I
 
     int-to-float v0, v0
@@ -107,8 +105,7 @@
 
     invoke-direct {v1, v5, v4, v3, p0}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    invoke-interface {p1, v1}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRTransitionView$a;->d0(Landroid/graphics/RectF;)V
+    invoke-interface {p1, v1}, Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRTransitionView$a;->Y(Landroid/graphics/RectF;)V
 
-    :cond_0
     return-void
 .end method

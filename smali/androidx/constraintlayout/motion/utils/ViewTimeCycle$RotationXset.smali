@@ -26,23 +26,21 @@
 
 # virtual methods
 .method public setProperty(Landroid/view/View;FJLandroidx/constraintlayout/core/motion/utils/KeyCache;)Z
-    .locals 6
+    .locals 2
 
-    move-object v0, p0
+    move-wide v0, p3
 
-    move v1, p2
+    move-object p4, p1
 
-    move-wide v2, p3
+    move p1, p2
 
-    move-object v4, p1
+    move-wide p2, v0
 
-    move-object v5, p5
+    invoke-virtual/range {p0 .. p5}, Landroidx/constraintlayout/motion/utils/ViewTimeCycle;->get(FJLandroid/view/View;Landroidx/constraintlayout/core/motion/utils/KeyCache;)F
 
-    invoke-virtual/range {v0 .. v5}, Landroidx/constraintlayout/motion/utils/ViewTimeCycle;->get(FJLandroid/view/View;Landroidx/constraintlayout/core/motion/utils/KeyCache;)F
+    move-result p1
 
-    move-result p2
-
-    invoke-virtual {p1, p2}, Landroid/view/View;->setRotationX(F)V
+    invoke-virtual {p4, p1}, Landroid/view/View;->setRotationX(F)V
 
     iget-boolean p0, p0, Landroidx/constraintlayout/core/motion/utils/TimeCycleSplineSet;->mContinue:Z
 

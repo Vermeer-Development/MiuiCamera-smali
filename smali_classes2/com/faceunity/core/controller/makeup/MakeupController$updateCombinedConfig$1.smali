@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
@@ -19,9 +19,9 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Ljava/lang/Integer;",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -33,7 +33,7 @@
     d2 = {
         "",
         "controlHandle",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "(I)V",
         "<anonymous>"
@@ -94,7 +94,7 @@
 
     invoke-virtual {p0, p1}, Lcom/faceunity/core/controller/makeup/MakeupController$updateCombinedConfig$1;->invoke(I)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -171,7 +171,7 @@
     .line 9
     iget-object v1, p0, Lcom/faceunity/core/controller/makeup/MakeupController$updateCombinedConfig$1;->this$0:Lcom/faceunity/core/controller/makeup/MakeupController;
 
-    invoke-static {v0}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v0}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v2
 
@@ -188,7 +188,7 @@
     .line 11
     iget-object v1, p0, Lcom/faceunity/core/controller/makeup/MakeupController$updateCombinedConfig$1;->this$0:Lcom/faceunity/core/controller/makeup/MakeupController;
 
-    invoke-static {v0}, Llf/t;->m0(Ljava/util/Collection;)[I
+    invoke-static {v0}, Lof/u;->o0(Ljava/util/Collection;)[I
 
     move-result-object v0
 

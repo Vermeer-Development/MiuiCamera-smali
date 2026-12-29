@@ -115,7 +115,7 @@
 
     invoke-virtual {v0, p2, p0, p2, p0}, Landroid/view/View;->setPadding(IIII)V
 
-    const p0, 0x7f1409c6
+    const p0, 0x7f140a92
 
     invoke-virtual {p1, p0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -123,7 +123,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const p2, 0x7f070e70
@@ -134,7 +134,6 @@
 
     iput p1, p0, Lcom/android/camera/fragment/mode/more/ModeViewHolder;->d:I
 
-    :goto_0
     return-void
 .end method
 
@@ -147,14 +146,14 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
     invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_3
 
     iget-object p1, p0, Lcom/android/camera/fragment/mode/more/ModeViewHolder;->c:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -172,19 +171,19 @@
 
     const v1, 0x7f13006c
 
-    invoke-static {p1, v1}, Lm/e;->d(Landroid/content/Context;I)Lm/q;
+    invoke-static {p1, v1}, Lo/e;->d(Landroid/content/Context;I)Lo/q;
 
     move-result-object p1
 
-    iget-object p1, p1, Lm/q;->a:Ljava/lang/Object;
+    iget-object p1, p1, Lo/q;->a:Ljava/lang/Object;
 
     if-eqz p1, :cond_1
 
     iget-object v1, p0, Lcom/android/camera/fragment/mode/more/ModeViewHolder;->c:Lcom/airbnb/lottie/LottieAnimationView;
 
-    check-cast p1, Lm/d;
+    check-cast p1, Lo/d;
 
-    invoke-virtual {v1, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setComposition(Lm/d;)V
+    invoke-virtual {v1, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setComposition(Lo/d;)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/mode/more/ModeViewHolder;->c:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -192,19 +191,19 @@
 
     invoke-virtual {p1, v1}, Lcom/airbnb/lottie/LottieAnimationView;->setRepeatCount(I)V
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
-    invoke-virtual {p1}, LY/a;->h()Z
+    invoke-virtual {p1}, La0/a;->h()Z
 
     move-result p1
 
     new-instance v1, Landroid/graphics/PorterDuffColorFilter;
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060958
 
-    invoke-virtual {v2, v3, p1}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, p1}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -212,13 +211,13 @@
 
     invoke-direct {v1, p1, v2}, Landroid/graphics/PorterDuffColorFilter;-><init>(ILandroid/graphics/PorterDuff$Mode;)V
 
-    new-instance p1, Lz/c;
+    new-instance p1, LB/c;
 
-    invoke-direct {p1, v1}, Lz/c;-><init>(Landroid/graphics/PorterDuffColorFilter;)V
+    invoke-direct {p1, v1}, LB/c;-><init>(Landroid/graphics/PorterDuffColorFilter;)V
 
     iget-object v1, p0, Lcom/android/camera/fragment/mode/more/ModeViewHolder;->c:Lcom/airbnb/lottie/LottieAnimationView;
 
-    new-instance v2, Lr/e;
+    new-instance v2, Lt/e;
 
     const-string v3, "**"
 
@@ -226,16 +225,16 @@
 
     move-result-object v3
 
-    invoke-direct {v2, v3}, Lr/e;-><init>([Ljava/lang/String;)V
+    invoke-direct {v2, v3}, Lt/e;-><init>([Ljava/lang/String;)V
 
-    sget-object v3, Lm/p;->y:Landroid/graphics/ColorFilter;
+    sget-object v3, Lo/p;->y:Landroid/graphics/ColorFilter;
 
-    invoke-virtual {v1, v2, v3, p1}, Lcom/airbnb/lottie/LottieAnimationView;->addValueCallback(Lr/e;Ljava/lang/Object;Lz/c;)V
+    invoke-virtual {v1, v2, v3, p1}, Lcom/airbnb/lottie/LottieAnimationView;->addValueCallback(Lt/e;Ljava/lang/Object;LB/c;)V
 
     :cond_1
     iget-object p1, p0, Lcom/android/camera/fragment/mode/more/ModeViewHolder;->c:Lcom/airbnb/lottie/LottieAnimationView;
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Lcom/airbnb/lottie/LottieAnimationView;->cancelAnimation()V
 
@@ -297,17 +296,17 @@
 
     invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
-
     :cond_2
+    :goto_0
+    return-void
+
+    :cond_3
     iget-object p0, p0, Lcom/android/camera/fragment/mode/more/ModeViewHolder;->c:Lcom/airbnb/lottie/LottieAnimationView;
 
     const/16 p1, 0x8
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -322,7 +321,7 @@
 
     const/4 v2, 0x2
 
-    if-eqz v1, :cond_0
+    if-eqz v1, :cond_1
 
     invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
@@ -334,9 +333,15 @@
 
     move-result v1
 
-    if-eq v1, v2, :cond_1
+    if-eq v1, v2, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
@@ -347,7 +352,6 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera/fragment/mode/more/ModeViewHolder;->e(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -402,7 +406,7 @@
 
     const/4 v1, 0x1
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     invoke-virtual {p0}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
@@ -414,19 +418,24 @@
 
     move-result v0
 
-    if-eq v0, v1, :cond_1
+    if-eq v0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    const v0, 0x7f1405ef
+    const v0, 0x7f14063e
 
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->setText(I)V
 
-    :cond_1
     return-void
 .end method

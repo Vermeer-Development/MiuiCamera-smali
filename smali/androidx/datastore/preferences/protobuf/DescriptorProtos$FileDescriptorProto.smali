@@ -2040,7 +2040,7 @@
 
 # virtual methods
 .method public final dynamicMethod(Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$MethodToInvoke;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 20
+    .locals 21
 
     move-object/from16 v0, p0
 
@@ -2121,7 +2121,7 @@
     :goto_1
     monitor-exit v1
 
-    goto :goto_3
+    return-object v0
 
     :goto_2
     monitor-exit v1
@@ -2131,7 +2131,6 @@
     throw v0
 
     :cond_2
-    :goto_3
     return-object v0
 
     :pswitch_3
@@ -2140,47 +2139,47 @@
     return-object v0
 
     :pswitch_4
-    const-string v1, "bitField0_"
+    const-string v2, "bitField0_"
 
-    const-string v2, "name_"
+    const-string v3, "name_"
 
-    const-string v3, "package_"
+    const-string/jumbo v4, "package_"
 
-    const-string v4, "dependency_"
+    const-string v5, "dependency_"
 
-    const-string v5, "messageType_"
+    const-string v6, "messageType_"
 
-    const-class v6, Landroidx/datastore/preferences/protobuf/DescriptorProtos$DescriptorProto;
+    const-class v7, Landroidx/datastore/preferences/protobuf/DescriptorProtos$DescriptorProto;
 
-    const-string v7, "enumType_"
+    const-string v8, "enumType_"
 
-    const-class v8, Landroidx/datastore/preferences/protobuf/DescriptorProtos$EnumDescriptorProto;
+    const-class v9, Landroidx/datastore/preferences/protobuf/DescriptorProtos$EnumDescriptorProto;
 
-    const-string/jumbo v9, "service_"
+    const-string/jumbo v10, "service_"
 
-    const-class v10, Landroidx/datastore/preferences/protobuf/DescriptorProtos$ServiceDescriptorProto;
+    const-class v11, Landroidx/datastore/preferences/protobuf/DescriptorProtos$ServiceDescriptorProto;
 
-    const-string v11, "extension_"
+    const-string v12, "extension_"
 
-    const-class v12, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldDescriptorProto;
+    const-class v13, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldDescriptorProto;
 
-    const-string v13, "options_"
+    const-string/jumbo v14, "options_"
 
-    const-string/jumbo v14, "sourceCodeInfo_"
+    const-string/jumbo v15, "sourceCodeInfo_"
 
-    const-string/jumbo v15, "publicDependency_"
+    const-string/jumbo v16, "publicDependency_"
 
-    const-string/jumbo v16, "weakDependency_"
+    const-string/jumbo v17, "weakDependency_"
 
-    const-string/jumbo v17, "syntax_"
+    const-string/jumbo v18, "syntax_"
 
-    const-string v18, "edition_"
+    const-string v19, "edition_"
 
     invoke-static {}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$Edition;->internalGetVerifier()Landroidx/datastore/preferences/protobuf/Internal$EnumVerifier;
 
-    move-result-object v19
+    move-result-object v20
 
-    filled-new-array/range {v1 .. v19}, [Ljava/lang/Object;
+    filled-new-array/range {v2 .. v20}, [Ljava/lang/Object;
 
     move-result-object v0
 
@@ -2772,12 +2771,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2792,13 +2790,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public hasOptions()Z
@@ -2812,12 +2809,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2832,12 +2828,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2852,12 +2847,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2872,11 +2866,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

@@ -63,7 +63,7 @@
     .annotation build Lokhttp3/internal/SuppressSignatureCheck;
     .end annotation
 
-    const-string/jumbo p0, "trustManager"
+    const-string p0, "trustManager"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

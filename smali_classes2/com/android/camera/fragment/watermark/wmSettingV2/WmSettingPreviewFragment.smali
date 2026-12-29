@@ -86,7 +86,7 @@
 
 .field public b:Landroid/view/SurfaceView;
 
-.field public c:LJ5/e;
+.field public c:LL5/h;
 
 .field public final d:Landroid/os/Handler;
 
@@ -94,7 +94,7 @@
 
 .field public final f:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-.field public g:LS5/a;
+.field public g:LU5/a;
 
 .field public h:I
 
@@ -110,7 +110,7 @@
 
 .field public n:Z
 
-.field public o:LSg/C0;
+.field public o:LVg/A0;
 
 
 # direct methods
@@ -141,9 +141,9 @@
 
     iput v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->h:I
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
@@ -156,20 +156,20 @@
     return-void
 .end method
 
-.method public static final J9(Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;Ly9/a;)V
+.method public static final V9(Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;Lz9/a;)V
     .locals 9
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v0, LS5/a;
+    new-instance v0, LU5/a;
 
-    iget-object v1, p1, Ly9/a;->a:Landroid/util/Size;
+    iget-object v1, p1, Lz9/a;->a:Landroid/util/Size;
 
     new-instance v2, Ljava/util/ArrayList;
 
     invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    iget-object v3, p1, Ly9/a;->c:Ljava/lang/Object;
+    iget-object v3, p1, Lz9/a;->c:Ljava/lang/Object;
 
     invoke-interface {v3}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -187,131 +187,133 @@
 
     move-result-object v4
 
-    check-cast v4, Ly9/b;
+    check-cast v4, Lz9/b;
 
-    instance-of v5, v4, Ly9/c;
+    instance-of v5, v4, Lz9/c;
 
     if-eqz v5, :cond_1
 
-    new-instance v5, LS5/b;
+    new-instance v5, LU5/b;
 
-    check-cast v4, Ly9/c;
+    check-cast v4, Lz9/c;
 
-    iget-object v6, v4, Ly9/c;->c:Landroid/graphics/Bitmap;
+    iget-object v6, v4, Lz9/c;->c:Landroid/graphics/Bitmap;
 
-    iget-object v7, v4, Ly9/b;->a:Ljava/lang/String;
+    iget-object v7, v4, Lz9/b;->a:Ljava/lang/String;
 
-    iget-object v4, v4, Ly9/b;->b:Landroid/graphics/Rect;
+    iget-object v4, v4, Lz9/b;->b:Landroid/graphics/Rect;
 
-    invoke-direct {v5, v6, v7, v4}, LS5/b;-><init>(Landroid/graphics/Bitmap;Ljava/lang/String;Landroid/graphics/Rect;)V
+    invoke-direct {v5, v6, v7, v4}, LU5/b;-><init>(Landroid/graphics/Bitmap;Ljava/lang/String;Landroid/graphics/Rect;)V
 
     invoke-virtual {v2, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :cond_1
-    instance-of v5, v4, Ly9/d;
+    instance-of v5, v4, Lz9/d;
 
     if-eqz v5, :cond_2
 
-    new-instance v5, LS5/c;
+    new-instance v5, LU5/c;
 
-    check-cast v4, Ly9/d;
+    check-cast v4, Lz9/d;
 
     invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v6, v4, Ly9/b;->a:Ljava/lang/String;
+    iget-object v6, v4, Lz9/b;->a:Ljava/lang/String;
 
-    iget-object v4, v4, Ly9/b;->b:Landroid/graphics/Rect;
+    iget-object v4, v4, Lz9/b;->b:Landroid/graphics/Rect;
 
-    invoke-direct {v5, v4, v6}, LS5/e;-><init>(Landroid/graphics/Rect;Ljava/lang/String;)V
+    invoke-direct {v5, v4, v6}, LU5/e;-><init>(Landroid/graphics/Rect;Ljava/lang/String;)V
 
     invoke-virtual {v2, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :cond_2
-    instance-of v5, v4, Ly9/e;
+    instance-of v5, v4, Lz9/e;
 
     if-eqz v5, :cond_3
 
-    new-instance v5, LS5/d;
+    new-instance v5, LU5/d;
 
-    check-cast v4, Ly9/e;
+    check-cast v4, Lz9/e;
 
-    iget-object v6, v4, Ly9/e;->c:Ljava/lang/String;
+    iget-object v6, v4, Lz9/e;->c:Ljava/lang/String;
 
-    iget-object v7, v4, Ly9/b;->b:Landroid/graphics/Rect;
+    iget-object v7, v4, Lz9/b;->b:Landroid/graphics/Rect;
 
-    iget-object v8, v4, Ly9/e;->d:Landroid/util/Size;
+    iget-object v8, v4, Lz9/e;->d:Landroid/util/Size;
 
-    iget-object v4, v4, Ly9/b;->a:Ljava/lang/String;
+    iget-object v4, v4, Lz9/b;->a:Ljava/lang/String;
 
-    invoke-direct {v5, v7, v8, v6, v4}, LS5/d;-><init>(Landroid/graphics/Rect;Landroid/util/Size;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v5, v7, v8, v6, v4}, LU5/d;-><init>(Landroid/graphics/Rect;Landroid/util/Size;Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {v2, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :cond_3
-    instance-of v5, v4, Ly9/f;
+    instance-of v5, v4, Lz9/f;
 
     if-eqz v5, :cond_4
 
-    new-instance v5, LS5/f;
+    new-instance v5, LU5/f;
 
-    check-cast v4, Ly9/f;
+    check-cast v4, Lz9/f;
 
-    iget-object v6, v4, Ly9/f;->c:Ljava/lang/String;
+    iget-object v6, v4, Lz9/f;->c:Ljava/lang/String;
 
-    iget-object v7, v4, Ly9/b;->a:Ljava/lang/String;
+    iget-object v7, v4, Lz9/b;->a:Ljava/lang/String;
 
-    iget-object v4, v4, Ly9/b;->b:Landroid/graphics/Rect;
+    iget-object v4, v4, Lz9/b;->b:Landroid/graphics/Rect;
 
-    invoke-direct {v5, v6, v7, v4}, LS5/f;-><init>(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/Rect;)V
+    invoke-direct {v5, v6, v7, v4}, LU5/f;-><init>(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/Rect;)V
 
     invoke-virtual {v2, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :cond_4
-    instance-of v5, v4, Ly9/g;
+    instance-of v5, v4, Lz9/g;
 
     if-eqz v5, :cond_0
 
-    new-instance v5, LS5/g;
+    new-instance v5, LU5/g;
 
-    check-cast v4, Ly9/g;
+    check-cast v4, Lz9/g;
 
-    iget-object v6, v4, Ly9/b;->a:Ljava/lang/String;
+    iget-object v6, v4, Lz9/b;->a:Ljava/lang/String;
 
-    iget-object v4, v4, Ly9/b;->b:Landroid/graphics/Rect;
+    iget-object v4, v4, Lz9/b;->b:Landroid/graphics/Rect;
 
-    invoke-direct {v5, v4, v6}, LS5/e;-><init>(Landroid/graphics/Rect;Ljava/lang/String;)V
+    invoke-direct {v5, v4, v6}, LU5/e;-><init>(Landroid/graphics/Rect;Ljava/lang/String;)V
 
     invoke-virtual {v2, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :cond_5
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/4 v3, 0x0
 
-    iput-object v1, v0, LS5/a;->a:Landroid/util/Size;
+    invoke-direct {v0, v3}, LU5/a;-><init>(I)V
 
-    iget-object p1, p1, Ly9/a;->b:Landroid/graphics/Rect;
+    iput-object v1, v0, LU5/a;->b:Ljava/lang/Object;
 
-    iput-object p1, v0, LS5/a;->b:Landroid/graphics/Rect;
+    iget-object p1, p1, Lz9/a;->b:Landroid/graphics/Rect;
 
-    iput-object v2, v0, LS5/a;->c:Ljava/util/ArrayList;
+    iput-object p1, v0, LU5/a;->c:Ljava/lang/Object;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->g:LS5/a;
+    iput-object v2, v0, LU5/a;->d:Ljava/lang/Object;
+
+    iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->g:LU5/a;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final X9(Z)V
+.method public final Ga(Z)V
     .locals 2
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
@@ -371,13 +373,13 @@
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onDestroy()V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->o:LSg/C0;
+    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->o:LVg/A0;
 
     if-eqz p0, :cond_0
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0}, LSg/s0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {p0, v0}, LVg/q0;->a(Ljava/util/concurrent/CancellationException;)V
 
     :cond_0
     return-void
@@ -400,7 +402,7 @@
 
     move-result-object v1
 
-    invoke-static {v0, v1}, Lcom/xiaomi/cam/watermark/b;->y(Lcom/xiaomi/cam/watermark/b;Landroid/content/Context;)Landroid/graphics/Bitmap;
+    invoke-static {v0, v1}, Lcom/xiaomi/cam/watermark/b;->B(Lcom/xiaomi/cam/watermark/b;Landroid/content/Context;)Landroid/graphics/Bitmap;
 
     move-result-object v0
 
@@ -451,7 +453,7 @@
 
     move-result-object v0
 
-    invoke-static {p2, v0}, Lcom/xiaomi/cam/watermark/b;->y(Lcom/xiaomi/cam/watermark/b;Landroid/content/Context;)Landroid/graphics/Bitmap;
+    invoke-static {p2, v0}, Lcom/xiaomi/cam/watermark/b;->B(Lcom/xiaomi/cam/watermark/b;Landroid/content/Context;)Landroid/graphics/Bitmap;
 
     move-result-object v0
 
@@ -487,7 +489,7 @@
     :cond_2
     if-eqz p2, :cond_3
 
-    invoke-virtual {p2}, Lcom/xiaomi/cam/watermark/b;->E()Z
+    invoke-virtual {p2}, Lcom/xiaomi/cam/watermark/b;->I()Z
 
     move-result p1
 
@@ -499,19 +501,19 @@
     :goto_1
     iput-boolean p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->i:Z
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    iget-object p1, p1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p1, p1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->x2()Z
+    invoke-virtual {p1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->y2()Z
 
     move-result p1
 
     iput-boolean p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->j:Z
 
-    invoke-static {}, LBf/a;->q()Z
+    invoke-static {}, Llc/M;->a()Z
 
     move-result p1
 
@@ -527,11 +529,11 @@
 
     if-eqz p1, :cond_4
 
-    new-instance p1, LJ5/e;
+    new-instance p1, LL5/h;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->c:LJ5/e;
+    iput-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->c:LL5/h;
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->b:Landroid/view/SurfaceView;
 
@@ -549,7 +551,7 @@
 
     invoke-interface {p1, p2}, Landroid/view/SurfaceHolder;->addCallback(Landroid/view/SurfaceHolder$Callback;)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->b:Landroid/view/SurfaceView;
@@ -561,6 +563,5 @@
     invoke-virtual {p0, p1}, Landroid/view/SurfaceView;->setVisibility(I)V
 
     :cond_5
-    :goto_2
     return-void
 .end method

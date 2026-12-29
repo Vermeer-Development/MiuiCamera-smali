@@ -72,7 +72,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-static {p0, p1}, Lcom/google/android/material/color/ColorContrast;->getContrastThemeOverlayResourceId(Landroid/content/Context;Lcom/google/android/material/color/ColorContrastOptions;)I
@@ -84,11 +84,12 @@
     invoke-static {p0, p1}, Lcom/google/android/material/color/ThemeUtils;->applyThemeOverlay(Landroid/content/Context;I)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
 .method private static getContrastThemeOverlayResourceId(Landroid/content/Context;Lcom/google/android/material/color/ColorContrastOptions;)I
-    .locals 3
+    .locals 2
 
     const-string/jumbo v0, "uimode"
 
@@ -102,8 +103,6 @@
 
     move-result v0
 
-    const/4 v1, 0x0
-
     if-eqz v0, :cond_4
 
     if-nez p0, :cond_0
@@ -111,7 +110,7 @@
     goto :goto_1
 
     :cond_0
-    invoke-static {p0}, Lcom/google/android/material/color/a;->a(Landroid/app/UiModeManager;)F
+    invoke-static {p0}, Landroidx/appsearch/platformstorage/converter/t;->a(Landroid/app/UiModeManager;)F
 
     move-result p0
 
@@ -123,39 +122,37 @@
 
     move-result p1
 
-    const v2, 0x3f2aaaab
+    const v1, 0x3f2aaaab
 
-    cmpl-float v2, p0, v2
+    cmpl-float v1, p0, v1
 
-    if-ltz v2, :cond_2
+    if-ltz v1, :cond_1
 
-    if-nez p1, :cond_1
+    if-nez p1, :cond_2
 
     goto :goto_0
 
     :cond_1
-    move v0, p1
+    const v1, 0x3eaaaaab
 
-    :goto_0
-    return v0
-
-    :cond_2
-    const v2, 0x3eaaaaab
-
-    cmpl-float p0, p0, v2
+    cmpl-float p0, p0, v1
 
     if-ltz p0, :cond_4
 
     if-nez v0, :cond_3
 
-    move v0, p1
+    :cond_2
+    return p1
 
     :cond_3
+    :goto_0
     return v0
 
     :cond_4
     :goto_1
-    return v1
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public static isContrastAvailable()Z
@@ -172,12 +169,11 @@
 
     const/4 v0, 0x1
 
-    goto :goto_0
+    return v0
 
     :cond_0
     const/4 v0, 0x0
 
-    :goto_0
     return v0
 .end method
 
@@ -200,7 +196,7 @@
 
     if-nez v0, :cond_0
 
-    return-object p0
+    goto :goto_0
 
     :cond_0
     invoke-static {p0, p1}, Lcom/google/android/material/color/ColorContrast;->getContrastThemeOverlayResourceId(Landroid/content/Context;Lcom/google/android/material/color/ColorContrastOptions;)I
@@ -209,6 +205,7 @@
 
     if-nez p1, :cond_1
 
+    :goto_0
     return-object p0
 
     :cond_1

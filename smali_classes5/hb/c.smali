@@ -1,291 +1,228 @@
 .class public final Lhb/c;
-.super Lma/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Lhb/c$a;
-    }
-.end annotation
-
-
-# static fields
-.field public static final m:J
+# interfaces
+.implements Llc/H$a;
 
 
 # instance fields
-.field public final i:Lfb/c;
-
-.field public volatile j:Lio/reactivex/FlowableEmitter;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lio/reactivex/FlowableEmitter<",
-            "Lma/h;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public final k:Ljava/lang/String;
-
-.field public final l:J
+.field public final synthetic a:Lhb/d;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(Lhb/d;)V
+    .locals 0
 
-    const-string v0, "camera.doc.sample_time"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const-wide/16 v1, 0x190
-
-    invoke-static {v0, v1, v2}, Lic/f;->f(Ljava/lang/String;J)J
-
-    move-result-wide v0
-
-    sput-wide v0, Lhb/c;->m:J
-
-    return-void
-.end method
-
-.method public constructor <init>(Lhb/e;)V
-    .locals 2
-
-    invoke-direct {p0, p1}, Lma/a;-><init>(Lma/f;)V
-
-    iget-object p1, p1, Lhb/e;->e:Lfb/c;
-
-    iput-object p1, p0, Lhb/c;->i:Lfb/c;
-
-    const-string p1, "DocDecoder"
-
-    iput-object p1, p0, Lhb/c;->k:Ljava/lang/String;
-
-    sget-wide v0, Lhb/c;->m:J
-
-    iput-wide v0, p0, Lhb/c;->l:J
+    iput-object p1, p0, Lhb/c;->a:Lhb/d;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()J
-    .locals 2
+.method public final a()V
+    .locals 8
 
-    iget-wide v0, p0, Lhb/c;->l:J
+    iget-object p0, p0, Lhb/c;->a:Lhb/d;
 
-    return-wide v0
-.end method
+    iget-object v0, p0, Lhb/d;->a:Lua/a;
 
-.method public final e()Ljava/lang/String;
-    .locals 0
+    iget-object v0, v0, Lua/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
 
-    iget-object p0, p0, Lhb/c;->k:Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
 
-    return-object p0
-.end method
-
-.method public final h()Z
-    .locals 1
-
-    invoke-super {p0}, Lma/a;->h()Z
-
-    move-result v0
+    move-result-object v0
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Lhb/c;->i:Lfb/c;
+    return-void
 
-    iget-object p0, p0, Lfb/c;->a:Lsa/a;
+    :cond_0
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    invoke-virtual {p0}, Lsa/a;->c()Z
+    move-result-wide v0
 
-    move-result p0
+    iget-object v2, p0, Lhb/d;->a:Lua/a;
 
-    if-eqz p0, :cond_0
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const/4 p0, 0x1
+    invoke-static {}, Lcom/xiaomi/ocr/sdk/imgprocess/DocumentProcessJNI;->nativeIsAvailable()Z
+
+    move-result v3
+
+    const/4 v4, 0x0
+
+    const-string v5, "DocumentManager"
+
+    if-nez v3, :cond_1
+
+    const-string p0, "initProcessInternal: init failed!"
+
+    new-array v0, v4, [Ljava/lang/Object;
+
+    invoke-static {v5, p0, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+
+    :cond_1
+    iget-object v3, v2, Lua/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-virtual {v3}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object v6
+
+    if-eqz v6, :cond_2
 
     goto :goto_0
 
-    :cond_0
+    :cond_2
+    new-instance v6, Lxe/a;
+
+    iget-object p0, p0, Lhb/d;->c:Ljava/lang/String;
+
+    invoke-direct {v6, p0}, Lxe/a;-><init>(Ljava/lang/String;)V
+
+    :cond_3
     const/4 p0, 0x0
 
+    invoke-virtual {v3, p0, v6}, Ljava/util/concurrent/atomic/AtomicReference;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_4
+
+    goto :goto_0
+
+    :cond_4
+    invoke-virtual {v3}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_3
+
+    invoke-virtual {v6}, Lxe/a;->a()V
+
     :goto_0
-    return p0
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v3, "initProcessInternal: cost time "
+
+    invoke-direct {p0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide v6
+
+    sub-long/2addr v6, v0
+
+    invoke-virtual {p0, v6, v7}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v0, "ms"
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array v0, v4, [Ljava/lang/Object;
+
+    invoke-static {v5, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v0, "initProcessInternal: version "
+
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, Lcom/xiaomi/ocr/sdk/imgprocess/DocumentProcessJNI;->nativeGetVersion()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array v0, v4, [Ljava/lang/Object;
+
+    invoke-static {v5, p0, v0}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
 .end method
 
-.method public final j(Lma/h;)V
-    .locals 0
+.method public final b()V
+    .locals 4
 
-    invoke-virtual {p0}, Lma/a;->n()V
+    iget-object p0, p0, Lhb/c;->a:Lhb/d;
 
-    iget-object p0, p0, Lhb/c;->j:Lio/reactivex/FlowableEmitter;
+    iget-object v0, p0, Lhb/d;->a:Lua/a;
+
+    iget-object v0, v0, Lua/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide v0
+
+    iget-object p0, p0, Lhb/d;->a:Lua/a;
+
+    iget-object p0, p0, Lua/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p0, v2}, Ljava/util/concurrent/atomic/AtomicReference;->getAndSet(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lxe/a;
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0, p1}, Lio/reactivex/Emitter;->onNext(Ljava/lang/Object;)V
+    invoke-virtual {p0}, Lxe/a;->a()V
 
     :cond_0
-    return-void
-.end method
+    new-instance p0, Ljava/lang/StringBuilder;
 
-.method public final k()V
-    .locals 9
+    const-string v2, "releaseProcessInternal: cost time "
 
-    iget-object v0, p0, Lhb/c;->i:Lfb/c;
+    invoke-direct {p0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const/4 v1, 0x0
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    iput-object v1, v0, Lfb/c;->e:Landroid/util/Pair;
+    move-result-wide v2
 
-    iget-object v0, p0, Lhb/c;->i:Lfb/c;
+    sub-long/2addr v2, v0
 
-    const/4 v1, 0x0
+    invoke-virtual {p0, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    iput-boolean v1, v0, Lfb/c;->f:Z
+    const-string v0, "ms"
 
-    iget-object v0, v0, Lfb/c;->d:Ljc/I;
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object v2, Ljc/I$b;->a:Ljc/I$b;
-
-    invoke-virtual {v0, v2}, Ljc/I;->a(Ljc/I$b;)V
-
-    new-instance v0, LA/j2;
-
-    const/16 v2, 0x8
-
-    invoke-direct {v0, p0, v2}, LA/j2;-><init>(Ljava/lang/Object;I)V
-
-    sget-object v2, Lio/reactivex/BackpressureStrategy;->DROP:Lio/reactivex/BackpressureStrategy;
-
-    invoke-static {v0, v2}, Lio/reactivex/Flowable;->create(Lio/reactivex/FlowableOnSubscribe;Lio/reactivex/BackpressureStrategy;)Lio/reactivex/Flowable;
-
-    move-result-object v0
-
-    sget-object v2, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraWorkScheduler:Lio/reactivex/Scheduler;
-
-    const/4 v3, 0x1
-
-    invoke-virtual {v0, v2, v1, v3}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;ZI)Lio/reactivex/Flowable;
-
-    move-result-object v0
-
-    new-instance v1, LKa/k;
-
-    const/4 v2, 0x4
-
-    invoke-direct {v1, v2}, LKa/k;-><init>(I)V
-
-    new-instance v2, LA/k0;
-
-    const/4 v3, 0x6
-
-    invoke-direct {v2, v1, v3}, LA/k0;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v2}, Lio/reactivex/Flowable;->onBackpressureDrop(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
-
-    move-result-object v0
-
-    new-instance v1, LKa/m;
-
-    const/4 v2, 0x7
-
-    invoke-direct {v1, v2}, LKa/m;-><init>(I)V
-
-    new-instance v2, LJ8/d;
-
-    const/4 v3, 0x3
-
-    invoke-direct {v2, v1, v3}, LJ8/d;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v2}, Lio/reactivex/Flowable;->doAfterNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
-
-    move-result-object v0
-
-    new-instance v8, Lhb/c$b;
-
-    const-string v6, "decode(Lcom/xiaomi/camera/decoder/preview/PreviewImage;)Lcom/xiaomi/camera/mode/doc/model/decoder/DocDecoder$DocumentInfo;"
-
-    const/4 v7, 0x0
-
-    const/4 v2, 0x1
-
-    const-class v4, Lhb/c;
-
-    const-string v5, "decode"
-
-    move-object v1, v8
-
-    move-object v3, p0
-
-    invoke-direct/range {v1 .. v7}, Lkotlin/jvm/internal/k;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    new-instance p0, Lhb/a;
-
-    const/4 v1, 0x0
-
-    invoke-direct {p0, v8, v1}, Lhb/a;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, p0}, Lio/reactivex/Flowable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
-
-    sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
-
-    invoke-virtual {p0, v0}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
-
-    move-result-object p0
-
-    new-instance v0, LO1/c;
-
-    const/4 v1, 0x6
-
-    invoke-direct {v0, v1}, LO1/c;-><init>(I)V
-
-    new-instance v1, LA3/i2;
-
-    const/4 v2, 0x4
-
-    invoke-direct {v1, v0, v2}, LA3/i2;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {p0, v1}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
-
-    return-void
-.end method
-
-.method public final l()V
-    .locals 2
-
-    invoke-super {p0}, Lma/a;->l()V
-
-    iget-object v0, p0, Lhb/c;->j:Lio/reactivex/FlowableEmitter;
-
-    if-eqz v0, :cond_0
-
-    invoke-interface {v0}, Lio/reactivex/Emitter;->onComplete()V
-
-    :cond_0
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Lhb/c;->j:Lio/reactivex/FlowableEmitter;
-
-    iget-object v0, p0, Lhb/c;->i:Lfb/c;
-
-    invoke-virtual {v0}, Lfb/c;->a()V
-
-    iget-object p0, p0, Lhb/c;->k:Ljava/lang/String;
 
     const/4 v0, 0x0
 
     new-array v0, v0, [Ljava/lang/Object;
 
-    const-string v1, "quit: done"
+    const-string v1, "DocumentManager"
 
-    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
+    :cond_1
     return-void
 .end method

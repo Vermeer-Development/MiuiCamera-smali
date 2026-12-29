@@ -94,7 +94,7 @@
 
     move-object/from16 v1, p1
 
-    invoke-direct/range {p0 .. p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const-wide/16 v2, 0x0
 
@@ -114,7 +114,7 @@
 
     iput-wide v2, v0, Lcom/bumptech/glide/disklrucache/DiskLruCache;->nextSequenceNumber:J
 
-    new-instance v2, Ljava/util/concurrent/ThreadPoolExecutor;
+    new-instance v8, Ljava/util/concurrent/ThreadPoolExecutor;
 
     sget-object v13, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
 
@@ -124,9 +124,9 @@
 
     new-instance v15, Lcom/bumptech/glide/disklrucache/DiskLruCache$DiskLruCacheThreadFactory;
 
-    const/4 v3, 0x0
+    const/4 v2, 0x0
 
-    invoke-direct {v15, v3}, Lcom/bumptech/glide/disklrucache/DiskLruCache$DiskLruCacheThreadFactory;-><init>(Lcom/bumptech/glide/disklrucache/DiskLruCache$1;)V
+    invoke-direct {v15, v2}, Lcom/bumptech/glide/disklrucache/DiskLruCache$DiskLruCacheThreadFactory;-><init>(Lcom/bumptech/glide/disklrucache/DiskLruCache$1;)V
 
     const/4 v9, 0x0
 
@@ -134,11 +134,9 @@
 
     const-wide/16 v11, 0x3c
 
-    move-object v8, v2
-
     invoke-direct/range {v8 .. v15}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/ThreadFactory;)V
 
-    iput-object v2, v0, Lcom/bumptech/glide/disklrucache/DiskLruCache;->executorService:Ljava/util/concurrent/ThreadPoolExecutor;
+    iput-object v8, v0, Lcom/bumptech/glide/disklrucache/DiskLruCache;->executorService:Ljava/util/concurrent/ThreadPoolExecutor;
 
     new-instance v2, Lcom/bumptech/glide/disklrucache/DiskLruCache$1;
 
@@ -941,17 +939,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public static open(Ljava/io/File;IIJ)Lcom/bumptech/glide/disklrucache/DiskLruCache;
-    .locals 9
+    .locals 10
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -1001,9 +998,7 @@
 
     :cond_1
     :goto_0
-    new-instance v0, Lcom/bumptech/glide/disklrucache/DiskLruCache;
-
-    move-object v3, v0
+    new-instance v3, Lcom/bumptech/glide/disklrucache/DiskLruCache;
 
     move-object v4, p0
 
@@ -1015,78 +1010,78 @@
 
     invoke-direct/range {v3 .. v8}, Lcom/bumptech/glide/disklrucache/DiskLruCache;-><init>(Ljava/io/File;IIJ)V
 
-    iget-object v1, v0, Lcom/bumptech/glide/disklrucache/DiskLruCache;->journalFile:Ljava/io/File;
+    iget-object p0, v3, Lcom/bumptech/glide/disklrucache/DiskLruCache;->journalFile:Ljava/io/File;
 
-    invoke-virtual {v1}, Ljava/io/File;->exists()Z
+    invoke-virtual {p0}, Ljava/io/File;->exists()Z
 
-    move-result v1
+    move-result p0
 
-    if-eqz v1, :cond_2
+    if-eqz p0, :cond_2
 
     :try_start_0
-    invoke-direct {v0}, Lcom/bumptech/glide/disklrucache/DiskLruCache;->readJournal()V
+    invoke-direct {v3}, Lcom/bumptech/glide/disklrucache/DiskLruCache;->readJournal()V
 
-    invoke-direct {v0}, Lcom/bumptech/glide/disklrucache/DiskLruCache;->processJournal()V
+    invoke-direct {v3}, Lcom/bumptech/glide/disklrucache/DiskLruCache;->processJournal()V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    return-object v0
+    return-object v3
 
     :catch_0
-    move-exception v1
+    move-exception v0
 
-    sget-object v2, Ljava/lang/System;->out:Ljava/io/PrintStream;
+    move-object p0, v0
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    sget-object p1, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    const-string v4, "DiskLruCache "
+    new-instance p2, Ljava/lang/StringBuilder;
 
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string p3, "DiskLruCache "
 
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v4, " is corrupt: "
+    invoke-virtual {p2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string p3, " is corrupt: "
 
-    invoke-virtual {v1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+    invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v1
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object p0
 
-    const-string v1, ", removing"
+    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string p0, ", removing"
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v1
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v2, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    move-result-object p0
 
-    invoke-virtual {v0}, Lcom/bumptech/glide/disklrucache/DiskLruCache;->delete()V
+    invoke-virtual {p1, p0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    invoke-virtual {v3}, Lcom/bumptech/glide/disklrucache/DiskLruCache;->delete()V
 
     :cond_2
-    invoke-virtual {p0}, Ljava/io/File;->mkdirs()Z
+    invoke-virtual {v4}, Ljava/io/File;->mkdirs()Z
 
-    new-instance v0, Lcom/bumptech/glide/disklrucache/DiskLruCache;
+    move-wide v8, v7
 
-    move-object v3, v0
+    move v7, v6
 
-    move-object v4, p0
+    move v6, v5
 
-    move v5, p1
+    move-object v5, v4
 
-    move v6, p2
+    new-instance v4, Lcom/bumptech/glide/disklrucache/DiskLruCache;
 
-    move-wide v7, p3
+    invoke-direct/range {v4 .. v9}, Lcom/bumptech/glide/disklrucache/DiskLruCache;-><init>(Ljava/io/File;IIJ)V
 
-    invoke-direct/range {v3 .. v8}, Lcom/bumptech/glide/disklrucache/DiskLruCache;-><init>(Ljava/io/File;IIJ)V
+    invoke-direct {v4}, Lcom/bumptech/glide/disklrucache/DiskLruCache;->rebuildJournal()V
 
-    invoke-direct {v0}, Lcom/bumptech/glide/disklrucache/DiskLruCache;->rebuildJournal()V
-
-    return-object v0
+    return-object v4
 
     :cond_3
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -1527,7 +1522,7 @@
 
     invoke-static {v5, p1}, Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;->access$900(Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;[Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     if-ne v0, v3, :cond_4
@@ -1548,7 +1543,7 @@
 
     invoke-static {v5, p1}, Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;->access$802(Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;Lcom/bumptech/glide/disklrucache/DiskLruCache$Editor;)Lcom/bumptech/glide/disklrucache/DiskLruCache$Editor;
 
-    goto :goto_0
+    return-void
 
     :cond_4
     if-ne v0, v3, :cond_5
@@ -1565,7 +1560,6 @@
 
     if-eqz p0, :cond_5
 
-    :goto_0
     return-void
 
     :cond_5
@@ -2090,7 +2084,7 @@
 .end method
 
 .method public declared-synchronized get(Ljava/lang/String;)Lcom/bumptech/glide/disklrucache/DiskLruCache$Value;
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -2110,7 +2104,7 @@
 
     check-cast v0, Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;
     :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
     const/4 v1, 0x0
 
@@ -2126,7 +2120,7 @@
 
     move-result v2
     :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_2
 
     if-nez v2, :cond_1
 
@@ -2139,19 +2133,22 @@
     iget-object v2, v0, Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;->cleanFiles:[Ljava/io/File;
 
     array-length v3, v2
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
     const/4 v4, 0x0
 
     :goto_0
     if-ge v4, v3, :cond_3
 
+    :try_start_3
     aget-object v5, v2, v4
 
     invoke-virtual {v5}, Ljava/io/File;->exists()Z
 
     move-result v5
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     if-nez v5, :cond_2
 
@@ -2165,12 +2162,16 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
 
-    goto :goto_1
+    move-object p1, v0
+
+    move-object v1, p0
+
+    goto :goto_2
 
     :cond_3
-    :try_start_3
+    :try_start_4
     iget v1, p0, Lcom/bumptech/glide/disklrucache/DiskLruCache;->redundantOpCount:I
 
     add-int/lit8 v1, v1, 0x1
@@ -2202,49 +2203,73 @@
     invoke-direct {p0}, Lcom/bumptech/glide/disklrucache/DiskLruCache;->journalRebuildRequired()Z
 
     move-result v1
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
     if-eqz v1, :cond_4
 
+    :try_start_5
     iget-object v1, p0, Lcom/bumptech/glide/disklrucache/DiskLruCache;->executorService:Ljava/util/concurrent/ThreadPoolExecutor;
 
     iget-object v2, p0, Lcom/bumptech/glide/disklrucache/DiskLruCache;->cleanupCallable:Ljava/util/concurrent/Callable;
 
     invoke-virtual {v1, v2}, Ljava/util/concurrent/AbstractExecutorService;->submit(Ljava/util/concurrent/Callable;)Ljava/util/concurrent/Future;
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
     :cond_4
-    new-instance v8, Lcom/bumptech/glide/disklrucache/DiskLruCache$Value;
+    move-object v1, v0
 
-    invoke-static {v0}, Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;->access$1300(Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;)J
+    :try_start_6
+    new-instance v0, Lcom/bumptech/glide/disklrucache/DiskLruCache$Value;
+
+    invoke-static {v1}, Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;->access$1300(Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;)J
 
     move-result-wide v3
 
-    iget-object v5, v0, Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;->cleanFiles:[Ljava/io/File;
+    iget-object v5, v1, Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;->cleanFiles:[Ljava/io/File;
 
-    invoke-static {v0}, Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;->access$1100(Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;)[J
+    invoke-static {v1}, Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;->access$1100(Lcom/bumptech/glide/disklrucache/DiskLruCache$Entry;)[J
 
     move-result-object v6
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_2
 
     const/4 v7, 0x0
-
-    move-object v0, v8
 
     move-object v1, p0
 
     move-object v2, p1
 
+    :try_start_7
     invoke-direct/range {v0 .. v7}, Lcom/bumptech/glide/disklrucache/DiskLruCache$Value;-><init>(Lcom/bumptech/glide/disklrucache/DiskLruCache;Ljava/lang/String;J[Ljava/io/File;[JLcom/bumptech/glide/disklrucache/DiskLruCache$1;)V
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_1
 
-    monitor-exit p0
+    monitor-exit v1
 
-    return-object v8
+    return-object v0
+
+    :catchall_1
+    move-exception v0
 
     :goto_1
-    :try_start_4
-    monitor-exit p0
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+    move-object p1, v0
+
+    goto :goto_2
+
+    :catchall_2
+    move-exception v0
+
+    move-object v1, p0
+
+    goto :goto_1
+
+    :goto_2
+    :try_start_8
+    monitor-exit v1
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_1
 
     throw p1
 .end method

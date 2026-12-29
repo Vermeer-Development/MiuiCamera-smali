@@ -201,7 +201,7 @@
 
     const-string p1, "Bad character in input: ASCII value="
 
-    invoke-static {v3, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -229,7 +229,7 @@
 
     const-string p1, "Bad character in input for forced code set A: ASCII value="
 
-    invoke-static {v3, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -249,7 +249,7 @@
 
     const-string p1, "Bad character in input for forced code set B: ASCII value="
 
-    invoke-static {v3, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -292,7 +292,7 @@
 
     const-string p1, "Bad character in input for forced code set C: ASCII value="
 
-    invoke-static {v3, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -946,14 +946,13 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p1, p0}, Lcom/google/zxing/oned/Code128Writer;->encodeFast(Ljava/lang/String;I)[Z
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

@@ -24,7 +24,7 @@
         "fps",
         "Lcom/faceunity/core/camera/scheduler/CustomFpsScheduler$CustomFpsSchedulerListener;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "startRotation",
         "(ILcom/faceunity/core/camera/scheduler/CustomFpsScheduler$CustomFpsSchedulerListener;)V",
         "stopRotation",

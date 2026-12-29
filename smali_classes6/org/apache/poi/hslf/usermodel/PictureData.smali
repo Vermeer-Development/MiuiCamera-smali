@@ -81,7 +81,7 @@
 
     const-string v1, "Unsupported picture type: "
 
-    invoke-static {p0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -94,42 +94,41 @@
 
     invoke-direct {p0}, Lorg/apache/poi/hslf/blip/DIB;-><init>()V
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_1
     new-instance p0, Lorg/apache/poi/hslf/blip/PNG;
 
     invoke-direct {p0}, Lorg/apache/poi/hslf/blip/PNG;-><init>()V
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_2
     new-instance p0, Lorg/apache/poi/hslf/blip/JPEG;
 
     invoke-direct {p0}, Lorg/apache/poi/hslf/blip/JPEG;-><init>()V
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_3
     new-instance p0, Lorg/apache/poi/hslf/blip/PICT;
 
     invoke-direct {p0}, Lorg/apache/poi/hslf/blip/PICT;-><init>()V
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_4
     new-instance p0, Lorg/apache/poi/hslf/blip/WMF;
 
     invoke-direct {p0}, Lorg/apache/poi/hslf/blip/WMF;-><init>()V
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_5
     new-instance p0, Lorg/apache/poi/hslf/blip/EMF;
 
     invoke-direct {p0}, Lorg/apache/poi/hslf/blip/EMF;-><init>()V
 
-    :goto_0
     return-object p0
 
     nop
@@ -216,7 +215,7 @@
 
     invoke-interface {v0, p1, p0, p2}, Lorg/apache/poi/hslf/blip/ImagePainter;->paint(Ljava/awt/Graphics2D;Lorg/apache/poi/hslf/usermodel/PictureData;Lorg/apache/poi/hslf/model/Picture;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lorg/apache/poi/hslf/usermodel/PictureData;->logger:Lorg/apache/poi/util/POILogger;
@@ -239,7 +238,6 @@
 
     invoke-virtual {p1, p2, p0}, Lorg/apache/poi/util/POILogger;->log(ILjava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 

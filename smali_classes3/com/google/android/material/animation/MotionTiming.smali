@@ -82,7 +82,7 @@
 .end method
 
 .method public static createFromAnimator(Landroid/animation/ValueAnimator;)Lcom/google/android/material/animation/MotionTiming;
-    .locals 7
+    .locals 6
     .param p0    # Landroid/animation/ValueAnimator;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -90,7 +90,7 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v6, Lcom/google/android/material/animation/MotionTiming;
+    new-instance v0, Lcom/google/android/material/animation/MotionTiming;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->getStartDelay()J
 
@@ -104,23 +104,21 @@
 
     move-result-object v5
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/material/animation/MotionTiming;-><init>(JJLandroid/animation/TimeInterpolator;)V
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->getRepeatCount()I
 
-    move-result v0
+    move-result v1
 
-    iput v0, v6, Lcom/google/android/material/animation/MotionTiming;->repeatCount:I
+    iput v1, v0, Lcom/google/android/material/animation/MotionTiming;->repeatCount:I
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->getRepeatMode()I
 
     move-result p0
 
-    iput p0, v6, Lcom/google/android/material/animation/MotionTiming;->repeatMode:I
+    iput p0, v0, Lcom/google/android/material/animation/MotionTiming;->repeatMode:I
 
-    return-object v6
+    return-object v0
 .end method
 
 .method private static getInterpolatorCompat(Landroid/animation/ValueAnimator;)Landroid/animation/TimeInterpolator;
@@ -346,12 +344,11 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Lcom/google/android/material/animation/AnimationUtils;->FAST_OUT_SLOW_IN_INTERPOLATOR:Landroid/animation/TimeInterpolator;
 
-    :goto_0
     return-object p0
 .end method
 

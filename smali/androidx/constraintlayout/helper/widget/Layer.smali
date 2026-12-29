@@ -245,14 +245,14 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget v0, p0, Landroidx/constraintlayout/widget/ConstraintHelper;->mCount:I
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     iget-object v1, p0, Landroidx/constraintlayout/helper/widget/Layer;->mViews:[Landroid/view/View;
@@ -295,6 +295,7 @@
     goto :goto_0
 
     :cond_4
+    :goto_1
     return-void
 .end method
 
@@ -305,7 +306,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_2
 
     :cond_0
     iget-object v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mViews:[Landroid/view/View;
@@ -466,6 +467,7 @@
     goto :goto_1
 
     :cond_4
+    :goto_2
     return-void
 .end method
 
@@ -486,7 +488,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-boolean v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mNeedBounds:Z
@@ -509,6 +511,7 @@
 
     if-nez v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -528,7 +531,7 @@
 
     if-eqz v0, :cond_2
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_2
     iget v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mRotationCenterY:F
@@ -539,10 +542,10 @@
 
     iput v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mComputedCenterX:F
 
-    goto/16 :goto_3
+    return-void
 
     :cond_3
-    :goto_0
+    :goto_1
     iget-object v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mContainer:Landroidx/constraintlayout/widget/ConstraintLayout;
 
     invoke-virtual {p0, v0}, Landroidx/constraintlayout/widget/ConstraintHelper;->getViews(Landroidx/constraintlayout/widget/ConstraintLayout;)[Landroid/view/View;
@@ -575,7 +578,7 @@
 
     move-result v5
 
-    :goto_1
+    :goto_2
     iget v6, p0, Landroidx/constraintlayout/widget/ConstraintHelper;->mCount:I
 
     if-ge v1, v6, :cond_4
@@ -616,7 +619,7 @@
 
     add-int/lit8 v1, v1, 0x1
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_4
     int-to-float v0, v4
@@ -651,14 +654,14 @@
 
     iput v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mComputedCenterX:F
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_5
     iget v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mRotationCenterX:F
 
     iput v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mComputedCenterX:F
 
-    :goto_2
+    :goto_3
     iget v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mRotationCenterY:F
 
     invoke-static {v0}, Ljava/lang/Float;->isNaN(F)Z
@@ -675,14 +678,13 @@
 
     iput v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mComputedCenterY:F
 
-    goto :goto_3
+    return-void
 
     :cond_6
     iget v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mRotationCenterY:F
 
     iput v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mComputedCenterY:F
 
-    :goto_3
     return-void
 .end method
 
@@ -1010,7 +1012,7 @@
 
     cmpl-float v0, p1, v0
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     iget v0, p0, Landroidx/constraintlayout/helper/widget/Layer;->mGroupRotateAngle:F
 
@@ -1018,16 +1020,15 @@
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
 
     iput p1, p0, Landroidx/constraintlayout/helper/widget/Layer;->mGroupRotateAngle:F
-
-    goto :goto_0
 
     :cond_0
-    iput p1, p0, Landroidx/constraintlayout/helper/widget/Layer;->mGroupRotateAngle:F
+    return-void
 
     :cond_1
-    :goto_0
+    iput p1, p0, Landroidx/constraintlayout/helper/widget/Layer;->mGroupRotateAngle:F
+
     return-void
 .end method

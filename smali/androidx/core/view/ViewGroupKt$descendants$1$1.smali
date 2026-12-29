@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/view/ViewGroupKt;->getDescendants(Landroid/view/ViewGroup;)LPg/h;
+    value = Landroidx/core/view/ViewGroupKt;->getDescendants(Landroid/view/ViewGroup;)LSg/h;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Landroid/view/View;",
         "Ljava/util/Iterator<",
         "+",
@@ -121,15 +121,17 @@
     :goto_0
     if-eqz p1, :cond_1
 
-    invoke-static {p1}, Landroidx/core/view/ViewGroupKt;->getChildren(Landroid/view/ViewGroup;)LPg/h;
+    invoke-static {p1}, Landroidx/core/view/ViewGroupKt;->getChildren(Landroid/view/ViewGroup;)LSg/h;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    invoke-interface {p0}, LPg/h;->iterator()Ljava/util/Iterator;
+    invoke-interface {p0}, LSg/h;->iterator()Ljava/util/Iterator;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v0

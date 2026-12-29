@@ -18,7 +18,7 @@
 
 
 # virtual methods
-.method public final Ug()V
+.method public final fh()V
     .locals 1
 
     iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
@@ -28,160 +28,150 @@
     return-void
 .end method
 
-.method public final Wc()V
-    .locals 9
+.method public final id()V
+    .locals 8
 
     const-string v0, "category_photo_setting"
 
     const/4 v1, -0x1
 
-    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->jb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
+    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
 
-    move-result-object v0
+    move-result-object v3
 
-    iget-object v2, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
+    iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
-    invoke-virtual {v2, v0}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
+    invoke-virtual {v0, v3}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
 
     const-string v4, "pref_camera_tap_shoot_key"
 
     const/4 v5, 0x0
 
-    const v6, 0x7f140d37
+    const v6, 0x7f140e34
 
-    const v7, 0x7f140d36
+    const v7, 0x7f140e33
 
     move-object v2, p0
 
-    move-object v3, v0
+    invoke-virtual/range {v2 .. v7}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Tc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZII)Landroidx/preference/CheckBoxPreference;
 
-    invoke-virtual/range {v2 .. v7}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZII)Landroidx/preference/CheckBoxPreference;
-
-    invoke-static {}, Ls0/j;->c()Z
+    invoke-static {}, Lu0/i;->c()Z
 
     move-result v5
 
-    const v7, 0x7f140df9
+    const v7, 0x7f140f03
 
     const-string v4, "pref_hand_gesture"
 
-    const v6, 0x7f140745
+    const v6, 0x7f1407a2
 
-    move-object v2, p0
+    invoke-virtual/range {v2 .. v7}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Tc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZII)Landroidx/preference/CheckBoxPreference;
 
-    move-object v3, v0
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
-    invoke-virtual/range {v2 .. v7}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZII)Landroidx/preference/CheckBoxPreference;
+    move-result-object p0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    const-class v0, Lg0/k;
 
-    move-result-object v2
+    invoke-virtual {p0, v0}, Lga/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
 
-    const-class v3, Le0/f;
+    move-result-object p0
 
-    invoke-virtual {v2, v3}, Lea/b;->t(Ljava/lang/Class;)Ljava/util/Optional;
+    new-instance v0, LC/h1;
 
-    move-result-object v2
+    const/16 v4, 0xb
 
-    new-instance v3, LA/n;
+    invoke-direct {v0, v4}, LC/h1;-><init>(I)V
 
-    const/16 v4, 0x10
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
-    invoke-direct {v3, v4}, LA/n;-><init>(I)V
+    move-result-object p0
 
-    invoke-virtual {v2, v3}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    move-result-object v2
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
 
-    sget-object v8, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    move-result-object p0
 
-    invoke-virtual {v2, v8}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    check-cast p0, Ljava/lang/Boolean;
 
-    move-result-object v2
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
 
-    check-cast v2, Ljava/lang/Boolean;
+    move-result p0
 
-    invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_0
+    if-eqz p0, :cond_0
 
     const-string v4, "pref_speech_shutter"
 
     const/4 v5, 0x0
 
-    const v6, 0x7f140504
+    const v6, 0x7f14054d
 
-    const v7, 0x7f141010
+    const v7, 0x7f141197
 
-    move-object v2, p0
-
-    move-object v3, v0
-
-    invoke-virtual/range {v2 .. v7}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZII)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual/range {v2 .. v7}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Tc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZII)Landroidx/preference/CheckBoxPreference;
 
     :cond_0
-    iget-object v2, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lu2/f;
+    iget-object p0, v2, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->x:Lw2/e;
 
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    iget-object v2, v2, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->n8()Z
+    invoke-virtual {p0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->p8()Z
 
-    move-result v2
+    move-result p0
 
-    if-eqz v2, :cond_3
+    if-eqz p0, :cond_3
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
-    move-result v2
+    move-result p0
 
-    if-eqz v2, :cond_1
+    if-eqz p0, :cond_1
 
-    const v2, 0x7f140cb4
+    const p0, 0x7f140d99
 
     goto :goto_0
 
     :cond_1
-    const v2, 0x7f140d34
+    const p0, 0x7f140e26
 
     :goto_0
-    new-instance v3, Lcom/android/camera/preferences/SuspendShutterButtonPreference;
+    new-instance v4, Lcom/android/camera/preferences/SuspendShutterButtonPreference;
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/FragmentActivity;
+    invoke-virtual {v2}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/FragmentActivity;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-direct {v3, v4}, Lcom/android/camera/preferences/SuspendShutterButtonPreference;-><init>(Landroidx/fragment/app/FragmentActivity;)V
+    invoke-direct {v4, v5}, Lcom/android/camera/preferences/SuspendShutterButtonPreference;-><init>(Landroidx/fragment/app/FragmentActivity;)V
 
-    const-string v4, "pref_suspend_shutter_button"
+    const-string v5, "pref_suspend_shutter_button"
 
-    invoke-virtual {v3, v4}, Landroidx/preference/Preference;->setKey(Ljava/lang/String;)V
+    invoke-virtual {v4, v5}, Landroidx/preference/Preference;->setKey(Ljava/lang/String;)V
 
-    const v4, 0x7f140d35
+    const v5, 0x7f140e27
 
-    invoke-virtual {v3, v4}, Landroidx/preference/Preference;->setTitle(I)V
+    invoke-virtual {v4, v5}, Landroidx/preference/Preference;->setTitle(I)V
 
-    invoke-virtual {v3, v8}, Landroidx/preference/Preference;->setDefaultValue(Ljava/lang/Object;)V
+    invoke-virtual {v4, v0}, Landroidx/preference/Preference;->setDefaultValue(Ljava/lang/Object;)V
 
-    const/4 v4, 0x0
+    const/4 v0, 0x0
 
-    invoke-virtual {v3, v4}, Landroidx/preference/Preference;->setPersistent(Z)V
+    invoke-virtual {v4, v0}, Landroidx/preference/Preference;->setPersistent(Z)V
 
-    invoke-virtual {v0, v3}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
+    invoke-virtual {v3, v4}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
 
-    if-eq v2, v1, :cond_2
+    if-eq p0, v1, :cond_2
 
-    invoke-virtual {v3, v2}, Landroidx/preference/Preference;->setSummary(I)V
+    invoke-virtual {v4, p0}, Landroidx/preference/Preference;->setSummary(I)V
 
     :cond_2
-    iput-object v3, p0, Lcom/android/camera/fragment/settings/capture/CaptureMethodFragment;->Q:Lcom/android/camera/preferences/SuspendShutterButtonPreference;
+    iput-object v4, v2, Lcom/android/camera/fragment/settings/capture/CaptureMethodFragment;->Q:Lcom/android/camera/preferences/SuspendShutterButtonPreference;
 
     :cond_3
     return-void
@@ -231,19 +221,19 @@
 
     move-result p0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    const-class p2, Le0/d;
+    const-class p2, Lg0/f;
 
-    invoke-virtual {p1, p2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Le0/d;
+    check-cast p1, Lg0/f;
 
-    iput-boolean p0, p1, Le0/d;->b:Z
+    iput-boolean p0, p1, Lg0/f;->b:Z
 
     goto :goto_0
 
@@ -266,19 +256,19 @@
 
     move-result p0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    const-class p2, Le0/f;
+    const-class p2, Lg0/k;
 
-    invoke-virtual {p1, p2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Le0/f;
+    check-cast p1, Lg0/k;
 
-    iput-boolean p0, p1, Le0/f;->c:Z
+    iput-boolean p0, p1, Lg0/k;->c:Z
 
     :cond_1
     :goto_0
@@ -310,23 +300,23 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->C:Ljava/lang/String;
 
-    invoke-virtual {p0, v0}, Lmiuix/preference/PreferenceFragment;->Ha(Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Lmiuix/preference/PreferenceFragment;->Na(Ljava/lang/String;)V
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/settings/capture/CaptureMethodFragment;->Q:Lcom/android/camera/preferences/SuspendShutterButtonPreference;
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/android/camera/preferences/SuspendShutterButtonPreference;->i()V
+    invoke-virtual {p0}, Lcom/android/camera/preferences/SuspendShutterButtonPreference;->h()V
 
     :cond_1
     return-void
 .end method
 
-.method public final sf()I
+.method public final uf()I
     .locals 0
 
-    const p0, 0x7f140d17
+    const p0, 0x7f140e01
 
     return p0
 .end method

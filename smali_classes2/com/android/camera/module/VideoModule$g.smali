@@ -46,13 +46,13 @@
 .method public final apply(I)Ljava/lang/Object;
     .locals 4
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    iget v0, p1, Le0/o;->s:I
+    iget v0, p1, Lg0/s;->s:I
 
-    invoke-virtual {p1, v0}, Le0/o;->B(I)I
+    invoke-virtual {p1, v0}, Lg0/s;->B(I)I
 
     move-result p1
 
@@ -62,15 +62,15 @@
 
     if-ne p1, v0, :cond_1
 
-    invoke-static {}, LV3/A0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/A0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/x;
+    new-instance v0, LC3/C1;
 
-    const/16 v2, 0x11
+    const/16 v2, 0xb
 
-    invoke-direct {v0, v2}, LA/x;-><init>(I)V
+    invoke-direct {v0, v2}, LC3/C1;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -95,15 +95,15 @@
     :cond_0
     sget-object p1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v0, LA/l1;
+    new-instance v0, LC3/W1;
 
     iget-object v2, p0, Lcom/android/camera/module/VideoModule$g;->a:Landroid/view/View;
 
     const/4 v3, 0x5
 
-    invoke-direct {v0, v3, p0, v2}, LA/l1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v3, p0, v2}, LC3/W1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-static {p1, v0}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p1, v0}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_1
     :goto_0

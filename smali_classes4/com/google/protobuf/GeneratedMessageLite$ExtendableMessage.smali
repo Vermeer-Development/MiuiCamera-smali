@@ -93,9 +93,9 @@
 
     move-object v2, p1
 
-    move-object v3, p3
-
     move-object v4, p2
+
+    move-object v3, p3
 
     move v6, p4
 
@@ -272,13 +272,12 @@
 
     invoke-direct {p0, v2, p3, v3}, Lcom/google/protobuf/GeneratedMessageLite$ExtendableMessage;->mergeMessageSetExtensionFromBytes(Lcom/google/protobuf/ByteString;Lcom/google/protobuf/ExtensionRegistryLite;Lcom/google/protobuf/GeneratedMessageLite$GeneratedExtension;)V
 
-    goto :goto_2
+    return-void
 
     :cond_5
     invoke-virtual {p0, v0, v2}, Lcom/google/protobuf/GeneratedMessageLite;->mergeLengthDelimitedField(ILcom/google/protobuf/ByteString;)V
 
     :cond_6
-    :goto_2
     return-void
 .end method
 

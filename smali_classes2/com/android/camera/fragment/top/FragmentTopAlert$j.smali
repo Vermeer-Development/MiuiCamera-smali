@@ -39,7 +39,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$j;->a:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->wj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
+    invoke-static {v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->xj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
 
     move-result-object v1
 
@@ -57,7 +57,7 @@
 
     invoke-virtual {v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->initEndGravityTipLayout()V
 
-    invoke-static {v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Yj(Lcom/android/camera/fragment/top/FragmentTopAlert;)V
+    invoke-static {v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Zj(Lcom/android/camera/fragment/top/FragmentTopAlert;)V
 
     :cond_0
     return-void

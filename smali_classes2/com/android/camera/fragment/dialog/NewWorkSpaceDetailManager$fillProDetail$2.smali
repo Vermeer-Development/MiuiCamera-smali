@@ -75,11 +75,11 @@
 
     if-eq v0, v1, :cond_1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Lf0/q0;->F:Z
+    iget-boolean v0, v0, Lh0/w0;->F:Z
 
     if-eqz v0, :cond_1
 

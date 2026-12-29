@@ -24,7 +24,7 @@
         "sqlQuery",
         "",
         "bindArgs",
-        "Lkf/A;",
+        "Lnf/x;",
         "onQuery",
         "(Ljava/lang/String;Ljava/util/List;)V",
         "room-runtime_release"

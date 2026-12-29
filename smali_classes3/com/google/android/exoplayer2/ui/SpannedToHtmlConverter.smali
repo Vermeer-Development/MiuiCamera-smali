@@ -154,7 +154,7 @@
 
     const-string v5, "bg_"
 
-    invoke-static {v3, v5}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v5
 
@@ -353,7 +353,7 @@
 .end method
 
 .method private static findSpanTransitions(Landroid/text/Spanned;F)Landroid/util/SparseArray;
-    .locals 13
+    .locals 11
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -398,39 +398,33 @@
 
     invoke-interface {p0, v4}, Landroid/text/Spanned;->getSpanStart(Ljava/lang/Object;)I
 
-    move-result v11
+    move-result v6
 
     invoke-interface {p0, v4}, Landroid/text/Spanned;->getSpanEnd(Ljava/lang/Object;)I
 
-    move-result v4
+    move-result v7
 
     if-eqz v8, :cond_0
 
     invoke-static {v9}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v12, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$SpanInfo;
+    new-instance v5, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$SpanInfo;
 
     const/4 v10, 0x0
 
-    move-object v5, v12
-
-    move v6, v11
-
-    move v7, v4
-
     invoke-direct/range {v5 .. v10}, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$SpanInfo;-><init>(IILjava/lang/String;Ljava/lang/String;Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$1;)V
 
-    invoke-static {v0, v11}, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter;->getOrCreate(Landroid/util/SparseArray;I)Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$Transition;
+    invoke-static {v0, v6}, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter;->getOrCreate(Landroid/util/SparseArray;I)Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$Transition;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-static {v5}, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$Transition;->access$300(Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$Transition;)Ljava/util/List;
+    invoke-static {v4}, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$Transition;->access$300(Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$Transition;)Ljava/util/List;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-interface {v5, v12}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v4, v5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v0, v4}, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter;->getOrCreate(Landroid/util/SparseArray;I)Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$Transition;
+    invoke-static {v0, v7}, Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter;->getOrCreate(Landroid/util/SparseArray;I)Lcom/google/android/exoplayer2/ui/SpannedToHtmlConverter$Transition;
 
     move-result-object v4
 
@@ -438,7 +432,7 @@
 
     move-result-object v4
 
-    invoke-interface {v4, v12}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v4, v5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_0
     add-int/lit8 v3, v3, 0x1
@@ -484,7 +478,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_0
     instance-of v0, p0, Landroid/text/style/TypefaceSpan;
@@ -501,13 +495,10 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
+    return-object v1
 
     :cond_1
-    move-object v1, v2
-
-    :goto_0
-    return-object v1
+    return-object v2
 
     :cond_2
     instance-of v0, p0, Landroid/text/style/StyleSpan;
@@ -532,7 +523,7 @@
 
     if-eq p0, v0, :cond_3
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_3
     const-string p0, "</i></b>"
@@ -570,7 +561,7 @@
 
     const-string v1, "</rt></ruby>"
 
-    invoke-static {v0, p0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -586,11 +577,11 @@
     return-object p0
 
     :cond_8
-    :goto_1
+    :goto_0
     return-object v2
 
     :cond_9
-    :goto_2
+    :goto_1
     return-object v1
 .end method
 
@@ -771,7 +762,9 @@
 
     invoke-static {p1, p0}, Lcom/google/android/exoplayer2/util/Util;->formatInvariant(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_7
     return-object v0
@@ -990,7 +983,7 @@
     goto :goto_1
 
     :cond_2
-    const-string/jumbo p0, "sesame"
+    const-string p0, "sesame"
 
     invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

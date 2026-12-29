@@ -131,7 +131,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const-string p1, "name"
@@ -158,6 +158,7 @@
     invoke-direct {p0, p1, p2}, Lcom/google/firebase/crashlytics/CrashlyticsAnalyticsListener;->notifyEventReceivers(Ljava/lang/String;Landroid/os/Bundle;)V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 

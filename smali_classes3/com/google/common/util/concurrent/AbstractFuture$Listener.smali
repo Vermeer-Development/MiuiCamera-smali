@@ -20,19 +20,10 @@
 
 # instance fields
 .field final executor:Ljava/util/concurrent/Executor;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field next:Lcom/google/common/util/concurrent/AbstractFuture$Listener;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field final task:Ljava/lang/Runnable;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods

@@ -14,11 +14,11 @@
         "Landroidx/work/OneTimeWorkRequest$Builder;",
         "OneTimeWorkRequestBuilder",
         "()Landroidx/work/OneTimeWorkRequest$Builder;",
-        "LGf/d;",
+        "LJf/d;",
         "Landroidx/work/InputMerger;",
         "inputMerger",
         "setInputMerger",
-        "(Landroidx/work/OneTimeWorkRequest$Builder;LGf/d;)Landroidx/work/OneTimeWorkRequest$Builder;",
+        "(Landroidx/work/OneTimeWorkRequest$Builder;LJf/d;)Landroidx/work/OneTimeWorkRequest$Builder;",
         "work-runtime_release"
     }
     k = 0x2
@@ -50,9 +50,9 @@
     throw v0
 .end method
 
-.method public static final setInputMerger(Landroidx/work/OneTimeWorkRequest$Builder;LGf/d;)Landroidx/work/OneTimeWorkRequest$Builder;
+.method public static final setInputMerger(Landroidx/work/OneTimeWorkRequest$Builder;LJf/d;)Landroidx/work/OneTimeWorkRequest$Builder;
     .locals 1
-    .param p1    # LGf/d;
+    .param p1    # LJf/d;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
@@ -60,7 +60,7 @@
         value = {
             "(",
             "Landroidx/work/OneTimeWorkRequest$Builder;",
-            "LGf/d<",
+            "LJf/d<",
             "+",
             "Landroidx/work/InputMerger;",
             ">;)",
@@ -76,7 +76,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p1}, Lnc/f;->l(LGf/d;)Ljava/lang/Class;
+    invoke-static {p1}, LBf/a;->i(LJf/d;)Ljava/lang/Class;
 
     move-result-object p1
 

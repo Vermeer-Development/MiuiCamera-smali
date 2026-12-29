@@ -56,7 +56,7 @@
 
     move-result-object p1
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/cinemaster/CinemasterModule;->dk(Lcom/android/camera/features/mode/cinemaster/CinemasterModule;)Ljava/lang/Runnable;
+    invoke-static {p0}, Lcom/android/camera/features/mode/cinemaster/CinemasterModule;->ek(Lcom/android/camera/features/mode/cinemaster/CinemasterModule;)Ljava/lang/Runnable;
 
     move-result-object v0
 
@@ -70,7 +70,7 @@
 
     move-result-object p1
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/cinemaster/CinemasterModule;->dk(Lcom/android/camera/features/mode/cinemaster/CinemasterModule;)Ljava/lang/Runnable;
+    invoke-static {p0}, Lcom/android/camera/features/mode/cinemaster/CinemasterModule;->ek(Lcom/android/camera/features/mode/cinemaster/CinemasterModule;)Ljava/lang/Runnable;
 
     move-result-object p0
 
@@ -115,7 +115,7 @@
 
     move-result-object p1
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/cinemaster/CinemasterModule;->dk(Lcom/android/camera/features/mode/cinemaster/CinemasterModule;)Ljava/lang/Runnable;
+    invoke-static {p0}, Lcom/android/camera/features/mode/cinemaster/CinemasterModule;->ek(Lcom/android/camera/features/mode/cinemaster/CinemasterModule;)Ljava/lang/Runnable;
 
     move-result-object p0
 
@@ -125,7 +125,7 @@
 
     const/4 p0, 0x1
 
-    sput-boolean p0, Lf0/q0;->M:Z
+    sput-boolean p0, Lh0/w0;->M:Z
 
     return-void
 .end method

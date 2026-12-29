@@ -1,2 +1,2 @@
 <?xml version="1.0" encoding="utf-8"?>
-<miuix.appcompat.app.ButtonForegroundDrawable app:n4="@dimen/cnq" app:ni="@dimen/cna" app:a61="0.12" app:agb="@color/miuix_appcompat_tint_color_dark" app:aja="0.0" app:ani="0.14" xmlns:app="http://schemas.android.com/apk/res-auto" />
+<miuix.appcompat.app.ButtonForegroundDrawable app:n4="@dimen/cnu" app:ni="@dimen/cne" app:a63="0.12" app:agd="@color/miuix_appcompat_tint_color_dark" app:ajc="0.0" app:ank="0.14" xmlns:app="http://schemas.android.com/apk/res-auto" />

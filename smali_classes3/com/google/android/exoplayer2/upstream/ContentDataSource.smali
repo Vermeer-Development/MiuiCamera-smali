@@ -242,7 +242,7 @@
 .end method
 
 .method public open(Lcom/google/android/exoplayer2/upstream/DataSpec;)J
-    .locals 17
+    .locals 16
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/upstream/ContentDataSource$ContentDataSourceException;
@@ -254,8 +254,6 @@
     move-object/from16 v1, p1
 
     const-string v2, "Could not open file descriptor for: "
-
-    const/16 v3, 0x7d0
 
     :try_start_0
     iget-object v4, v1, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
@@ -301,12 +299,9 @@
     :catch_0
     move-exception v0
 
-    goto/16 :goto_5
+    const/16 v15, 0x7d0
 
-    :catch_1
-    move-exception v0
-
-    goto/16 :goto_6
+    goto/16 :goto_4
 
     :cond_0
     iget-object v5, v0, Lcom/google/android/exoplayer2/upstream/ContentDataSource;->resolver:Landroid/content/ContentResolver;
@@ -367,27 +362,27 @@
 
     move-result-wide v13
 
-    move-wide v15, v7
+    move v5, v4
 
-    iget-wide v6, v1, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
+    iget-wide v3, v1, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    add-long/2addr v6, v13
+    add-long/2addr v3, v13
 
-    invoke-virtual {v2, v6, v7}, Ljava/io/FileInputStream;->skip(J)J
+    invoke-virtual {v2, v3, v4}, Ljava/io/FileInputStream;->skip(J)J
 
-    move-result-wide v6
+    move-result-wide v3
 
-    sub-long/2addr v6, v13
+    sub-long/2addr v3, v13
 
     iget-wide v13, v1, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    cmp-long v8, v6, v13
+    cmp-long v13, v3, v13
 
-    if-nez v8, :cond_a
+    if-nez v13, :cond_a
 
     const-wide/16 v13, 0x0
 
-    if-nez v4, :cond_5
+    if-nez v5, :cond_5
 
     invoke-virtual {v2}, Ljava/io/FileInputStream;->getChannel()Ljava/nio/channels/FileChannel;
 
@@ -395,11 +390,11 @@
 
     invoke-virtual {v2}, Ljava/nio/channels/FileChannel;->size()J
 
-    move-result-wide v6
+    move-result-wide v3
 
-    cmp-long v4, v6, v13
+    cmp-long v5, v3, v13
 
-    if-nez v4, :cond_3
+    if-nez v5, :cond_3
 
     iput-wide v9, v0, Lcom/google/android/exoplayer2/upstream/ContentDataSource;->bytesRemaining:J
 
@@ -408,13 +403,13 @@
     :cond_3
     invoke-virtual {v2}, Ljava/nio/channels/FileChannel;->position()J
 
-    move-result-wide v15
+    move-result-wide v7
 
-    sub-long/2addr v6, v15
+    sub-long/2addr v3, v7
 
-    iput-wide v6, v0, Lcom/google/android/exoplayer2/upstream/ContentDataSource;->bytesRemaining:J
+    iput-wide v3, v0, Lcom/google/android/exoplayer2/upstream/ContentDataSource;->bytesRemaining:J
 
-    cmp-long v2, v6, v13
+    cmp-long v2, v3, v13
 
     if-ltz v2, :cond_4
 
@@ -428,11 +423,11 @@
     throw v0
 
     :cond_5
-    sub-long v7, v15, v6
+    sub-long/2addr v7, v3
 
     iput-wide v7, v0, Lcom/google/android/exoplayer2/upstream/ContentDataSource;->bytesRemaining:J
     :try_end_0
-    .catch Lcom/google/android/exoplayer2/upstream/ContentDataSource$ContentDataSourceException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Lcom/google/android/exoplayer2/upstream/ContentDataSource$ContentDataSourceException; {:try_start_0 .. :try_end_0} :catch_2
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     cmp-long v2, v7, v13
@@ -446,16 +441,16 @@
 
     if-eqz v4, :cond_7
 
-    iget-wide v6, v0, Lcom/google/android/exoplayer2/upstream/ContentDataSource;->bytesRemaining:J
+    iget-wide v4, v0, Lcom/google/android/exoplayer2/upstream/ContentDataSource;->bytesRemaining:J
 
-    cmp-long v4, v6, v9
+    cmp-long v7, v4, v9
 
-    if-nez v4, :cond_6
+    if-nez v7, :cond_6
 
     goto :goto_3
 
     :cond_6
-    invoke-static {v6, v7, v2, v3}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v4, v5, v2, v3}, Ljava/lang/Math;->min(JJ)J
 
     move-result-wide v2
 
@@ -463,9 +458,7 @@
     iput-wide v2, v0, Lcom/google/android/exoplayer2/upstream/ContentDataSource;->bytesRemaining:J
 
     :cond_7
-    const/4 v2, 0x1
-
-    iput-boolean v2, v0, Lcom/google/android/exoplayer2/upstream/ContentDataSource;->opened:Z
+    iput-boolean v6, v0, Lcom/google/android/exoplayer2/upstream/ContentDataSource;->opened:Z
 
     invoke-virtual/range {p0 .. p1}, Lcom/google/android/exoplayer2/upstream/BaseDataSource;->transferStarted(Lcom/google/android/exoplayer2/upstream/DataSpec;)V
 
@@ -475,13 +468,12 @@
 
     if-eqz v3, :cond_8
 
-    goto :goto_4
+    return-wide v1
 
     :cond_8
-    iget-wide v1, v0, Lcom/google/android/exoplayer2/upstream/ContentDataSource;->bytesRemaining:J
+    iget-wide v0, v0, Lcom/google/android/exoplayer2/upstream/ContentDataSource;->bytesRemaining:J
 
-    :goto_4
-    return-wide v1
+    return-wide v0
 
     :cond_9
     :try_start_1
@@ -503,26 +495,35 @@
 
     new-instance v1, Ljava/io/IOException;
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    invoke-direct {v5, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
 
     invoke-direct {v1, v2}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    invoke-direct {v0, v1, v3}, Lcom/google/android/exoplayer2/upstream/ContentDataSource$ContentDataSourceException;-><init>(Ljava/io/IOException;I)V
-
-    throw v0
     :try_end_1
-    .catch Lcom/google/android/exoplayer2/upstream/ContentDataSource$ContentDataSourceException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Lcom/google/android/exoplayer2/upstream/ContentDataSource$ContentDataSourceException; {:try_start_1 .. :try_end_1} :catch_2
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
 
-    :goto_5
+    const/16 v15, 0x7d0
+
+    :try_start_2
+    invoke-direct {v0, v1, v15}, Lcom/google/android/exoplayer2/upstream/ContentDataSource$ContentDataSourceException;-><init>(Ljava/io/IOException;I)V
+
+    throw v0
+    :try_end_2
+    .catch Lcom/google/android/exoplayer2/upstream/ContentDataSource$ContentDataSourceException; {:try_start_2 .. :try_end_2} :catch_2
+    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_1
+
+    :catch_1
+    move-exception v0
+
+    :goto_4
     new-instance v1, Lcom/google/android/exoplayer2/upstream/ContentDataSource$ContentDataSourceException;
 
     instance-of v2, v0, Ljava/io/FileNotFoundException;
@@ -531,12 +532,19 @@
 
     const/16 v3, 0x7d5
 
+    goto :goto_5
+
     :cond_c
+    move v3, v15
+
+    :goto_5
     invoke-direct {v1, v0, v3}, Lcom/google/android/exoplayer2/upstream/ContentDataSource$ContentDataSourceException;-><init>(Ljava/io/IOException;I)V
 
     throw v1
 
-    :goto_6
+    :catch_2
+    move-exception v0
+
     throw v0
 .end method
 

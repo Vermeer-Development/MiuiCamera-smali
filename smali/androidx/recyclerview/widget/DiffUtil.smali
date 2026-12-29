@@ -449,7 +449,7 @@
     invoke-static {v4, v0}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
 
     .line 31
-    new-instance v0, Landroidx/recyclerview/widget/DiffUtil$DiffResult;
+    new-instance v2, Landroidx/recyclerview/widget/DiffUtil$DiffResult;
 
     .line 32
     invoke-virtual {v1}, Landroidx/recyclerview/widget/DiffUtil$CenteredArray;->backingData()[I
@@ -460,15 +460,13 @@
 
     move-result-object v6
 
-    move-object v2, v0
-
     move-object v3, p0
 
     move v7, p1
 
     invoke-direct/range {v2 .. v7}, Landroidx/recyclerview/widget/DiffUtil$DiffResult;-><init>(Landroidx/recyclerview/widget/DiffUtil$Callback;Ljava/util/List;[I[IZ)V
 
-    return-object v0
+    return-object v2
 .end method
 
 .method private static forward(Landroidx/recyclerview/widget/DiffUtil$Range;Landroidx/recyclerview/widget/DiffUtil$Callback;Landroidx/recyclerview/widget/DiffUtil$CenteredArray;Landroidx/recyclerview/widget/DiffUtil$CenteredArray;I)Landroidx/recyclerview/widget/DiffUtil$Snake;

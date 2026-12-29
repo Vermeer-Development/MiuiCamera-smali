@@ -67,6 +67,10 @@
 
     const/4 v6, 0x0
 
+    move v7, p3
+
+    move v8, p4
+
     move-object v0, p0
 
     move-object v1, p1
@@ -76,10 +80,6 @@
     move v3, p3
 
     move v4, p4
-
-    move v7, p3
-
-    move v8, p4
 
     .line 1
     invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/media/video/encoder/MediaVideoEncoder;-><init>(Lcom/faceunity/core/media/video/encoder/MediaMuxerWrapper;Lcom/faceunity/core/media/video/encoder/MediaEncoder$MediaEncoderListener;IIIIII)V
@@ -417,7 +417,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -429,7 +429,6 @@
     invoke-static {p0, v1, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

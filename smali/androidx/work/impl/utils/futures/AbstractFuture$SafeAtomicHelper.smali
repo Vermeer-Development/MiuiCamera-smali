@@ -143,7 +143,7 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
@@ -154,7 +154,6 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -182,7 +181,7 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
@@ -193,7 +192,6 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -221,7 +219,7 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
@@ -232,7 +230,6 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

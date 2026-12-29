@@ -304,13 +304,12 @@
 
     invoke-virtual {p1, p3}, Landroid/view/View;->draw(Landroid/graphics/Canvas;)V
 
-    goto :goto_0
+    return-object p2
 
     :cond_3
-    const/4 p2, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object p2
+    return-object p0
 .end method
 
 .method public onCreateSnapshotView(Landroid/content/Context;Landroid/os/Parcelable;)Landroid/view/View;
@@ -320,7 +319,7 @@
 
     const/4 v0, 0x0
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_2
 
     check-cast p2, Landroid/os/Bundle;
 
@@ -361,7 +360,7 @@
 
     sget-object p1, Landroid/widget/ImageView$ScaleType;->MATRIX:Landroid/widget/ImageView$ScaleType;
 
-    if-ne p0, p1, :cond_2
+    if-ne p0, p1, :cond_1
 
     const-string/jumbo p0, "sharedElement:snapshot:imageMatrix"
 
@@ -377,23 +376,25 @@
 
     invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageMatrix(Landroid/graphics/Matrix;)V
 
-    goto :goto_0
-
     :cond_1
+    return-object v0
+
+    :cond_2
     instance-of p0, p2, Landroid/graphics/Bitmap;
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_3
 
     check-cast p2, Landroid/graphics/Bitmap;
 
-    new-instance v0, Landroid/widget/ImageView;
+    new-instance p0, Landroid/widget/ImageView;
 
-    invoke-direct {v0, p1}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0, p1}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {v0, p2}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+    invoke-virtual {p0, p2}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
 
-    :cond_2
-    :goto_0
+    return-object p0
+
+    :cond_3
     return-object v0
 .end method
 

@@ -105,11 +105,11 @@
     :cond_2
     invoke-static {p1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v1, Landroidx/core/content/d;
+    new-instance v1, Landroidx/core/content/h;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, p1, v2}, Landroidx/core/content/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p1, v2}, Landroidx/core/content/h;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {v0, v1}, Landroidx/core/view/ContentInfoCompat;->partition(Landroid/content/ClipData;Landroidx/core/util/Predicate;)Landroid/util/Pair;
 

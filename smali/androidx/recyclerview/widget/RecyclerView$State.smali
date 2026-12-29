@@ -199,13 +199,12 @@
 
     sub-int/2addr v0, p0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    iget v0, p0, Landroidx/recyclerview/widget/RecyclerView$State;->mItemCount:I
+    iget p0, p0, Landroidx/recyclerview/widget/RecyclerView$State;->mItemCount:I
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public getRemainingScrollHorizontal()I
@@ -243,12 +242,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -413,7 +411,7 @@
 
     const/16 v1, 0x7d
 
-    invoke-static {v0, p0, v1}, Landroidx/appcompat/app/h;->l(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LAc/d0;->j(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
 
     move-result-object p0
 

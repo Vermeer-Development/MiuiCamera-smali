@@ -25,13 +25,13 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const/4 v1, 0x1
 
     const v2, 0x7f060933
 
-    invoke-virtual {v0, v2, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v2, v1}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -235,7 +235,7 @@
 
     invoke-super {p0, p1, p2}, Landroid/view/View;->onMeasure(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
@@ -254,7 +254,6 @@
 
     invoke-virtual {p0, p2, p1}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    :goto_0
     return-void
 .end method
 

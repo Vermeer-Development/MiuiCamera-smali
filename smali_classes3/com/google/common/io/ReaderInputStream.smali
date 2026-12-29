@@ -7,6 +7,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/io/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -272,7 +275,7 @@
 
     iput-boolean v0, p0, Lcom/google/common/io/ReaderInputStream;->endOfInput:Z
 
-    goto :goto_1
+    return-void
 
     :cond_2
     iget-object p0, p0, Lcom/google/common/io/ReaderInputStream;->charBuffer:Ljava/nio/CharBuffer;
@@ -281,7 +284,6 @@
 
     invoke-static {p0, v0}, Lcom/google/common/io/Java8Compatibility;->limit(Ljava/nio/Buffer;I)V
 
-    :goto_1
     return-void
 .end method
 
@@ -316,14 +318,13 @@
 
     iput-object p1, p0, Lcom/google/common/io/ReaderInputStream;->byteBuffer:Ljava/nio/ByteBuffer;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x1
 
     iput-boolean p1, p0, Lcom/google/common/io/ReaderInputStream;->draining:Z
 
-    :goto_0
     return-void
 .end method
 
@@ -373,12 +374,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -444,23 +444,22 @@
 
     invoke-static {v3}, Lcom/google/common/io/Java8Compatibility;->clear(Ljava/nio/Buffer;)V
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_2
     :goto_1
     if-lez v2, :cond_3
 
-    goto :goto_2
+    return v2
 
     :cond_3
-    const/4 v2, -0x1
+    const/4 p0, -0x1
 
-    :goto_2
-    return v2
+    return p0
 
     .line 9
     :cond_4
-    :goto_3
+    :goto_2
     iget-boolean v3, p0, Lcom/google/common/io/ReaderInputStream;->doneFlushing:Z
 
     if-eqz v3, :cond_5
@@ -468,7 +467,7 @@
     .line 10
     sget-object v3, Ljava/nio/charset/CoderResult;->UNDERFLOW:Ljava/nio/charset/CoderResult;
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_5
     if-eqz v1, :cond_6
@@ -482,7 +481,7 @@
 
     move-result-object v3
 
-    goto :goto_4
+    goto :goto_3
 
     .line 12
     :cond_6
@@ -499,7 +498,7 @@
     move-result-object v3
 
     .line 13
-    :goto_4
+    :goto_3
     invoke-virtual {v3}, Ljava/nio/charset/CoderResult;->isOverflow()Z
 
     move-result v4
@@ -539,13 +538,13 @@
 
     move v1, v5
 
-    goto :goto_3
+    goto :goto_2
 
     .line 19
     :cond_9
     invoke-direct {p0}, Lcom/google/common/io/ReaderInputStream;->readMoreChars()V
 
-    goto :goto_3
+    goto :goto_2
 
     .line 20
     :cond_a

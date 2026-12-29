@@ -122,7 +122,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string v2, "content"
@@ -147,7 +147,7 @@
 
     invoke-static {p0}, Lcom/google/android/gms/internal/mlkit_common/zzi;->zzd(Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     new-instance p0, Ljava/io/FileNotFoundException;
@@ -183,22 +183,19 @@
     .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 
     :catch_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_1
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
-    :goto_1
+    :goto_0
     new-instance p1, Ljava/io/FileNotFoundException;
 
     const-string p2, "Validation failed."
@@ -211,7 +208,7 @@
 
     throw p1
 
-    :goto_2
+    :goto_1
     invoke-static {v0, p0}, Lcom/google/android/gms/internal/mlkit_common/zzi;->zzg(Landroid/content/res/AssetFileDescriptor;Ljava/io/FileNotFoundException;)V
 
     throw p0
@@ -258,7 +255,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string v2, "content"
@@ -283,7 +280,7 @@
 
     invoke-static {p0}, Lcom/google/android/gms/internal/mlkit_common/zzi;->zzd(Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     new-instance p0, Ljava/io/FileNotFoundException;
@@ -338,20 +335,19 @@
     .catch Ljava/io/FileNotFoundException; {:try_start_1 .. :try_end_1} :catch_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
 
-    :goto_0
     return-object p0
 
     :catch_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_1
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
-    :goto_1
+    :goto_0
     new-instance p1, Ljava/io/FileNotFoundException;
 
     const-string p2, "Validation failed."
@@ -364,7 +360,7 @@
 
     throw p1
 
-    :goto_2
+    :goto_1
     invoke-static {v0, p0}, Lcom/google/android/gms/internal/mlkit_common/zzi;->zzh(Landroid/os/ParcelFileDescriptor;Ljava/io/FileNotFoundException;)V
 
     throw p0
@@ -1059,20 +1055,14 @@
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :goto_0
     new-instance v0, Ljava/lang/RuntimeException;
 
     invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
 
     throw v0
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     throw p0
 .end method

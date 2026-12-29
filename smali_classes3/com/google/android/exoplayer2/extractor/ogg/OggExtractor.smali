@@ -87,13 +87,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNullIf;
-        expression = {
-            "streamReader"
-        }
-        result = true
-    .end annotation
-
     new-instance v0, Lcom/google/android/exoplayer2/extractor/ogg/OggPageHeader;
 
     invoke-direct {v0}, Lcom/google/android/exoplayer2/extractor/ogg/OggPageHeader;-><init>()V

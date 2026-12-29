@@ -28,7 +28,7 @@
         "()Z",
         "",
         "label",
-        "Lkf/A;",
+        "Lnf/x;",
         "beginSection",
         "(Ljava/lang/String;)V",
         "endSection",

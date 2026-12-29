@@ -102,7 +102,7 @@
 
     if-nez p2, :cond_0
 
-    return p1
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p2}, Lcom/google/zxing/pdf417/decoder/Codeword;->hasValidRowNumber()Z
@@ -119,9 +119,9 @@
 
     invoke-virtual {p2, p0}, Lcom/google/zxing/pdf417/decoder/Codeword;->setRowNumber(I)V
 
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     add-int/lit8 p1, p1, 0x1
@@ -391,7 +391,7 @@
 
     if-eqz p0, :cond_5
 
-    return-void
+    goto :goto_2
 
     :cond_5
     add-int/lit8 v4, v4, 0x1
@@ -399,6 +399,7 @@
     goto :goto_1
 
     :cond_6
+    :goto_2
     return-void
 .end method
 

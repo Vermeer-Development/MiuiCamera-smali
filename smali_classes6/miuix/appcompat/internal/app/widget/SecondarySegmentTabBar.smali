@@ -23,18 +23,18 @@
 
 .field public final l:I
 
-.field public m:Lcom/android/camera2/compat/theme/custom/mm/top/s;
+.field public m:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/j;
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;)V
     .locals 4
 
-    sget v0, LCh/a$c;->segmentTabBarStyle:I
+    sget v0, LGh/a$c;->segmentTabBarStyle:I
 
     invoke-direct {p0, p1, v0}, Lmiuix/miuixbasewidget/widget/FilterSortView;-><init>(Landroid/content/Context;I)V
 
-    sget-object v1, LCh/a$m;->SecondarySegmentTabBar:[I
+    sget-object v1, LGh/a$m;->SecondarySegmentTabBar:[I
 
     const/4 v2, 0x0
 
@@ -44,7 +44,7 @@
 
     move-result-object p1
 
-    sget v0, LCh/a$m;->SecondarySegmentTabBar_segmentTabBarLayoutConfig:I
+    sget v0, LGh/a$m;->SecondarySegmentTabBar_segmentTabBarLayoutConfig:I
 
     invoke-virtual {p1, v0, v3}, Landroid/content/res/TypedArray;->getInt(II)I
 
@@ -54,7 +54,7 @@
 
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
-    invoke-static {}, Lwi/b;->a()I
+    invoke-static {}, LAi/b;->a()I
 
     move-result p1
 
@@ -72,7 +72,7 @@
 
     if-gt p1, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
@@ -102,7 +102,6 @@
 
     iput p1, p0, Lmiuix/miuixbasewidget/widget/FilterSortView;->h:I
 
-    :goto_0
     return-void
 .end method
 
@@ -125,7 +124,7 @@
 
     move-result-object v1
 
-    sget v2, LCh/a$c;->segmentTabViewStyle:I
+    sget v2, LGh/a$c;->segmentTabViewStyle:I
 
     const/4 v3, 0x0
 
@@ -207,20 +206,20 @@
 
     invoke-virtual {v0, p1, p3}, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->d(Ljava/lang/String;Z)V
 
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SecondarySegmentTabBar;->m:Lcom/android/camera2/compat/theme/custom/mm/top/s;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SecondarySegmentTabBar;->m:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/j;
 
     if-nez p1, :cond_2
 
-    new-instance p1, Lcom/android/camera2/compat/theme/custom/mm/top/s;
+    new-instance p1, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/j;
 
-    const/16 p2, 0xa
+    const/16 p2, 0xd
 
-    invoke-direct {p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/s;-><init>(I)V
+    invoke-direct {p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/j;-><init>(I)V
 
-    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/SecondarySegmentTabBar;->m:Lcom/android/camera2/compat/theme/custom/mm/top/s;
+    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/SecondarySegmentTabBar;->m:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/j;
 
     :cond_2
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SecondarySegmentTabBar;->m:Lcom/android/camera2/compat/theme/custom/mm/top/s;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SecondarySegmentTabBar;->m:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/j;
 
     invoke-virtual {v0, p1}, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -319,7 +318,7 @@
 
     move-result-object v8
 
-    invoke-static {v8}, LWh/a;->e(Landroid/content/Context;)Landroid/graphics/Point;
+    invoke-static {v8}, Lai/a;->e(Landroid/content/Context;)Landroid/graphics/Point;
 
     move-result-object v8
 
@@ -352,7 +351,7 @@
 
     move-result-object v7
 
-    invoke-static {v7}, LWh/a;->e(Landroid/content/Context;)Landroid/graphics/Point;
+    invoke-static {v7}, Lai/a;->e(Landroid/content/Context;)Landroid/graphics/Point;
 
     move-result-object v7
 

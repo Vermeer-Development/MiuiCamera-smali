@@ -84,13 +84,11 @@
 
     invoke-virtual {p0, v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->skipBytes(I)V
 
-    new-instance p0, Lcom/google/android/exoplayer2/extractor/avi/AviStreamHeaderChunk;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/extractor/avi/AviStreamHeaderChunk;
 
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/extractor/avi/AviStreamHeaderChunk;-><init>(IIIIII)V
 
-    return-object p0
+    return-object v0
 .end method
 
 

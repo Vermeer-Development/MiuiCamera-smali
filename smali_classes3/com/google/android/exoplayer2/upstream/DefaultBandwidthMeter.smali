@@ -439,7 +439,7 @@
 
     invoke-virtual {p1, p2}, Lcom/google/android/exoplayer2/util/NetworkTypeObserver;->register(Lcom/google/android/exoplayer2/util/NetworkTypeObserver$Listener;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
@@ -454,7 +454,6 @@
 
     iput-wide p1, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->bitrateEstimate:J
 
-    :goto_0
     return-void
 .end method
 
@@ -7485,17 +7484,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method private maybeNotifyBandwidthSample(IJJ)V
-    .locals 7
+    .locals 2
 
     if-nez p1, :cond_0
 
@@ -7516,15 +7514,9 @@
     :cond_0
     iput-wide p4, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->lastReportedBitrateEstimate:J
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->eventDispatcher:Lcom/google/android/exoplayer2/upstream/BandwidthMeter$EventListener$EventDispatcher;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->eventDispatcher:Lcom/google/android/exoplayer2/upstream/BandwidthMeter$EventListener$EventDispatcher;
 
-    move v2, p1
-
-    move-wide v3, p2
-
-    move-wide v5, p4
-
-    invoke-virtual/range {v1 .. v6}, Lcom/google/android/exoplayer2/upstream/BandwidthMeter$EventListener$EventDispatcher;->bandwidthSample(IJJ)V
+    invoke-virtual/range {p0 .. p5}, Lcom/google/android/exoplayer2/upstream/BandwidthMeter$EventListener$EventDispatcher;->bandwidthSample(IJJ)V
 
     return-void
 .end method
@@ -7536,12 +7528,15 @@
 
     :try_start_0
     iget v0, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->networkType:I
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
     if-eqz v0, :cond_0
 
+    :try_start_1
     iget-boolean v1, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->resetOnNetworkTypeChange:Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     if-nez v1, :cond_0
 
@@ -7550,19 +7545,26 @@
     return-void
 
     :catchall_0
-    move-exception p1
+    move-exception v0
 
-    goto :goto_3
+    move-object p1, v0
+
+    move-object v2, p0
+
+    goto :goto_4
 
     :cond_0
-    :try_start_1
+    :try_start_2
     iget-boolean v1, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->networkTypeOverrideSet:Z
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
     if-eqz v1, :cond_1
 
+    :try_start_3
     iget p1, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->networkTypeOverride:I
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     :cond_1
     if-ne v0, p1, :cond_2
@@ -7572,22 +7574,25 @@
     return-void
 
     :cond_2
-    :try_start_2
+    :try_start_4
     iput p1, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->networkType:I
 
     const/4 v0, 0x1
 
-    if-eq p1, v0, :cond_5
+    if-eq p1, v0, :cond_3
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_3
 
     const/16 v0, 0x8
 
-    if-ne p1, v0, :cond_3
-
-    goto :goto_2
+    if-ne p1, v0, :cond_4
 
     :cond_3
+    move-object v2, p0
+
+    goto :goto_3
+
+    :cond_4
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->getInitialBitrateEstimateForNetworkType(I)J
 
     move-result-wide v0
@@ -7601,10 +7606,15 @@
     move-result-wide v0
 
     iget p1, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->streamCount:I
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
-    if-lez p1, :cond_4
+    if-lez p1, :cond_5
 
+    :try_start_5
     iget-wide v2, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->sampleStartTimeMs:J
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
     sub-long v2, v0, v2
 
@@ -7615,51 +7625,69 @@
 
     goto :goto_1
 
-    :cond_4
+    :cond_5
     const/4 p1, 0x0
 
     goto :goto_0
 
     :goto_1
+    :try_start_6
     iget-wide v4, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->sampleBytesTransferred:J
 
     iget-wide v6, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->bitrateEstimate:J
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_2
 
     move-object v2, p0
 
+    :try_start_7
     invoke-direct/range {v2 .. v7}, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->maybeNotifyBandwidthSample(IJJ)V
 
-    iput-wide v0, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->sampleStartTimeMs:J
+    iput-wide v0, v2, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->sampleStartTimeMs:J
 
-    const-wide/16 v0, 0x0
+    const-wide/16 p0, 0x0
 
-    iput-wide v0, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->sampleBytesTransferred:J
+    iput-wide p0, v2, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->sampleBytesTransferred:J
 
-    iput-wide v0, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->totalBytesTransferred:J
+    iput-wide p0, v2, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->totalBytesTransferred:J
 
-    iput-wide v0, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->totalElapsedTimeMs:J
+    iput-wide p0, v2, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->totalElapsedTimeMs:J
 
-    iget-object p1, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->slidingPercentile:Lcom/google/android/exoplayer2/upstream/SlidingPercentile;
+    iget-object p0, v2, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->slidingPercentile:Lcom/google/android/exoplayer2/upstream/SlidingPercentile;
 
-    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/SlidingPercentile;->reset()V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    invoke-virtual {p0}, Lcom/google/android/exoplayer2/upstream/SlidingPercentile;->reset()V
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_1
 
-    monitor-exit p0
+    monitor-exit v2
 
     return-void
 
-    :cond_5
+    :catchall_1
+    move-exception v0
+
     :goto_2
-    monitor-exit p0
+    move-object p1, v0
 
-    return-void
+    goto :goto_4
+
+    :catchall_2
+    move-exception v0
+
+    move-object v2, p0
+
+    goto :goto_2
 
     :goto_3
-    :try_start_3
-    monitor-exit p0
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+    monitor-exit v2
+
+    return-void
+
+    :goto_4
+    :try_start_8
+    monitor-exit v2
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_1
 
     throw p1
 .end method
@@ -7766,7 +7794,7 @@
 
     move-result p1
     :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
     if-nez p1, :cond_0
 
@@ -7845,6 +7873,8 @@
     invoke-virtual {p3, v2, p1}, Lcom/google/android/exoplayer2/upstream/SlidingPercentile;->addSample(IF)V
 
     iget-wide v2, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->totalElapsedTimeMs:J
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_2
 
     const-wide/16 v6, 0x7d0
 
@@ -7852,7 +7882,10 @@
 
     if-gez p1, :cond_2
 
+    :try_start_2
     iget-wide v2, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->totalBytesTransferred:J
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     const-wide/32 v6, 0x80000
 
@@ -7863,12 +7896,17 @@
     goto :goto_1
 
     :catchall_0
-    move-exception p1
+    move-exception v0
 
-    goto :goto_2
+    move-object p1, v0
+
+    move-object v4, p0
+
+    goto :goto_4
 
     :cond_2
     :goto_1
+    :try_start_3
     iget-object p1, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->slidingPercentile:Lcom/google/android/exoplayer2/upstream/SlidingPercentile;
 
     const/high16 p3, 0x3f000000    # 0.5f
@@ -7885,35 +7923,58 @@
     iget-wide v6, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->sampleBytesTransferred:J
 
     iget-wide v8, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->bitrateEstimate:J
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_2
 
     move-object v4, p0
 
+    :try_start_4
     invoke-direct/range {v4 .. v9}, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->maybeNotifyBandwidthSample(IJJ)V
 
-    iput-wide v0, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->sampleStartTimeMs:J
+    iput-wide v0, v4, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->sampleStartTimeMs:J
 
-    const-wide/16 v0, 0x0
+    const-wide/16 p0, 0x0
 
-    iput-wide v0, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->sampleBytesTransferred:J
+    iput-wide p0, v4, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->sampleBytesTransferred:J
+
+    goto :goto_3
+
+    :catchall_1
+    move-exception v0
+
+    :goto_2
+    move-object p1, v0
+
+    goto :goto_4
+
+    :catchall_2
+    move-exception v0
+
+    move-object v4, p0
+
+    goto :goto_2
 
     :cond_4
-    iget p1, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->streamCount:I
+    move-object v4, p0
 
-    sub-int/2addr p1, p2
+    :goto_3
+    iget p0, v4, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->streamCount:I
 
-    iput p1, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->streamCount:I
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    sub-int/2addr p0, p2
 
-    monitor-exit p0
+    iput p0, v4, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;->streamCount:I
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    monitor-exit v4
 
     return-void
 
-    :goto_2
-    :try_start_2
-    monitor-exit p0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    :goto_4
+    :try_start_5
+    monitor-exit v4
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
     throw p1
 .end method

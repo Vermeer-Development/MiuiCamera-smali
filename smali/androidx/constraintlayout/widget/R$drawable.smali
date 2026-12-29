@@ -179,33 +179,33 @@
 
 .field public static final btn_radio_on_to_off_mtrl_animation:I = 0x7f08018d
 
-.field public static final notification_action_background:I = 0x7f080cd7
+.field public static final notification_action_background:I = 0x7f080cdb
 
-.field public static final notification_bg:I = 0x7f080cd8
+.field public static final notification_bg:I = 0x7f080cdc
 
-.field public static final notification_bg_low:I = 0x7f080cd9
+.field public static final notification_bg_low:I = 0x7f080cdd
 
-.field public static final notification_bg_low_normal:I = 0x7f080cda
+.field public static final notification_bg_low_normal:I = 0x7f080cde
 
-.field public static final notification_bg_low_pressed:I = 0x7f080cdb
+.field public static final notification_bg_low_pressed:I = 0x7f080cdf
 
-.field public static final notification_bg_normal:I = 0x7f080cdc
+.field public static final notification_bg_normal:I = 0x7f080ce0
 
-.field public static final notification_bg_normal_pressed:I = 0x7f080cdd
+.field public static final notification_bg_normal_pressed:I = 0x7f080ce1
 
-.field public static final notification_icon_background:I = 0x7f080cde
+.field public static final notification_icon_background:I = 0x7f080ce2
 
-.field public static final notification_template_icon_bg:I = 0x7f080ce0
+.field public static final notification_template_icon_bg:I = 0x7f080ce4
 
-.field public static final notification_template_icon_low_bg:I = 0x7f080ce1
+.field public static final notification_template_icon_low_bg:I = 0x7f080ce5
 
-.field public static final notification_tile_bg:I = 0x7f080ce2
+.field public static final notification_tile_bg:I = 0x7f080ce6
 
-.field public static final notify_panel_notification_icon_bg:I = 0x7f080ce3
+.field public static final notify_panel_notification_icon_bg:I = 0x7f080ce7
 
-.field public static final tooltip_frame_dark:I = 0x7f080d77
+.field public static final tooltip_frame_dark:I = 0x7f080d7b
 
-.field public static final tooltip_frame_light:I = 0x7f080d78
+.field public static final tooltip_frame_light:I = 0x7f080d7c
 
 
 # direct methods

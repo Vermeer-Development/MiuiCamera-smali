@@ -20,19 +20,19 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 3
 
-    sget v0, LJi/t;->multiChoicePreferenceStyle:I
+    sget v0, LNi/t;->multiChoicePreferenceStyle:I
 
     const/4 v1, 0x0
 
     invoke-direct {p0, p1, p2, v0, v1}, Lmiuix/preference/BaseCheckBoxPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
-    sget-object v2, LJi/B;->ChoicePreference:[I
+    sget-object v2, LNi/B;->ChoicePreference:[I
 
     invoke-virtual {p1, p2, v2, v0, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, LJi/B;->ChoicePreference_android_value:I
+    sget p2, LNi/B;->ChoicePreference_android_value:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
@@ -241,9 +241,9 @@
     :cond_8
     iget-object p1, p0, Lmiuix/preference/MultiChoicePreference;->h:Landroid/view/View;
 
-    new-instance v2, LJi/e;
+    new-instance v2, LNi/e;
 
-    invoke-direct {v2, p0, v0, v1}, LJi/e;-><init>(Lmiuix/preference/MultiChoicePreference;Landroid/view/View;Landroid/view/View;)V
+    invoke-direct {v2, p0, v0, v1}, LNi/e;-><init>(Lmiuix/preference/MultiChoicePreference;Landroid/view/View;Landroid/view/View;)V
 
     invoke-static {p1, v2}, Landroidx/core/view/ViewCompat;->setAccessibilityDelegate(Landroid/view/View;Landroidx/core/view/AccessibilityDelegateCompat;)V
 

@@ -211,7 +211,7 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    goto :goto_4
+    return-object p0
 
     :catch_0
     move-exception p0
@@ -238,7 +238,7 @@
     new-instance p2, Ljava/lang/RuntimeException;
 
     .line 19
-    invoke-static {p1, v0}, LA/O;->e(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->d(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -252,7 +252,7 @@
     new-instance p2, Ljava/lang/RuntimeException;
 
     .line 22
-    invoke-static {p1, v0}, LA/O;->e(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->d(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -266,7 +266,7 @@
     new-instance p2, Ljava/lang/RuntimeException;
 
     .line 25
-    invoke-static {p1, v0}, LA/O;->e(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->d(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -280,7 +280,7 @@
     new-instance p2, Ljava/lang/RuntimeException;
 
     .line 28
-    invoke-static {p1, v0}, LA/O;->e(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->d(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -295,7 +295,6 @@
 
     move-result-object p0
 
-    :goto_4
     return-object p0
 .end method
 
@@ -386,7 +385,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 3
     :cond_0
@@ -405,7 +404,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 5
     :cond_1
@@ -422,7 +421,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 
     .line 7

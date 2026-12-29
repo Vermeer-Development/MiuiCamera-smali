@@ -29,7 +29,7 @@
         "headers",
         "",
         "i",
-        "Lkf/A;",
+        "Lnf/x;",
         "logHeader",
         "(Lokhttp3/Headers;I)V",
         "",
@@ -116,7 +116,7 @@
     iput-object p1, p0, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
     .line 4
-    sget-object p1, Llf/x;->a:Llf/x;
+    sget-object p1, Lof/y;->a:Lof/y;
 
     iput-object p1, p0, Lokhttp3/logging/HttpLoggingInterceptor;->headersToRedact:Ljava/util/Set;
 
@@ -177,7 +177,9 @@
 
     if-nez p0, :cond_1
 
-    const/4 p1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return p1
@@ -198,7 +200,7 @@
 
     if-eqz v0, :cond_0
 
-    const-string/jumbo v0, "\u2588\u2588"
+    const-string v0, "\u2588\u2588"
 
     goto :goto_0
 
@@ -271,7 +273,7 @@
 
     iget-object v2, v1, Lokhttp3/logging/HttpLoggingInterceptor;->level:Lokhttp3/logging/HttpLoggingInterceptor$Level;
 
-    invoke-interface/range {p1 .. p1}, Lokhttp3/Interceptor$Chain;->request()Lokhttp3/Request;
+    invoke-interface {v0}, Lokhttp3/Interceptor$Chain;->request()Lokhttp3/Request;
 
     move-result-object v3
 
@@ -317,7 +319,7 @@
 
     move-result-object v2
 
-    invoke-interface/range {p1 .. p1}, Lokhttp3/Interceptor$Chain;->connection()Lokhttp3/Connection;
+    invoke-interface {v0}, Lokhttp3/Interceptor$Chain;->connection()Lokhttp3/Connection;
 
     move-result-object v7
 
@@ -377,7 +379,7 @@
 
     if-eqz v2, :cond_5
 
-    invoke-static {v7, v12}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v7, v12}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v7
 
@@ -402,40 +404,44 @@
 
     const-string v13, "UTF_8"
 
-    if-eqz v6, :cond_c
+    const/16 v16, 0x0
+
+    if-eqz v6, :cond_12
 
     invoke-virtual {v3}, Lokhttp3/Request;->headers()Lokhttp3/Headers;
 
     move-result-object v5
 
+    const-wide/16 v17, -0x1
+
     if-eqz v2, :cond_8
 
     invoke-virtual {v2}, Lokhttp3/RequestBody;->contentType()Lokhttp3/MediaType;
 
-    move-result-object v9
+    move-result-object v14
 
-    if-nez v9, :cond_6
+    if-nez v14, :cond_6
 
     goto :goto_3
 
     :cond_6
-    const-string v14, "Content-Type"
+    const-string v15, "Content-Type"
 
-    invoke-virtual {v5, v14}, Lokhttp3/Headers;->get(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v5, v15}, Lokhttp3/Headers;->get(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v14
+    move-result-object v15
 
-    if-nez v14, :cond_7
+    if-nez v15, :cond_7
 
-    iget-object v14, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
+    iget-object v15, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
-    const-string v15, "Content-Type: "
+    const-string v9, "Content-Type: "
 
-    invoke-static {v9, v15}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v14, v9}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v9
 
-    invoke-interface {v14, v9}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
+    invoke-interface {v15, v9}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
 
     :cond_7
     :goto_3
@@ -443,9 +449,7 @@
 
     move-result-wide v14
 
-    const-wide/16 v16, -0x1
-
-    cmp-long v9, v14, v16
+    cmp-long v9, v14, v17
 
     if-eqz v9, :cond_8
 
@@ -503,7 +507,7 @@
     :cond_a
     move v15, v4
 
-    move-object/from16 v18, v13
+    move v14, v6
 
     goto/16 :goto_8
 
@@ -516,7 +520,7 @@
 
     move-result v9
 
-    if-eqz v9, :cond_d
+    if-eqz v9, :cond_c
 
     iget-object v2, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
@@ -540,21 +544,20 @@
 
     invoke-interface {v2, v5}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
 
-    :cond_c
     :goto_5
     move v15, v4
 
     :goto_6
-    move-object/from16 v18, v13
+    move v14, v6
 
     goto/16 :goto_9
 
-    :cond_d
+    :cond_c
     invoke-virtual {v2}, Lokhttp3/RequestBody;->isDuplex()Z
 
     move-result v9
 
-    if-eqz v9, :cond_e
+    if-eqz v9, :cond_d
 
     iget-object v2, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
@@ -580,12 +583,12 @@
 
     goto :goto_5
 
-    :cond_e
+    :cond_d
     invoke-virtual {v2}, Lokhttp3/RequestBody;->isOneShot()Z
 
     move-result v9
 
-    if-eqz v9, :cond_f
+    if-eqz v9, :cond_e
 
     iget-object v2, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
@@ -611,7 +614,7 @@
 
     goto :goto_5
 
-    :cond_f
+    :cond_e
     new-instance v9, Lokio/Buffer;
 
     invoke-direct {v9}, Lokio/Buffer;-><init>()V
@@ -622,13 +625,13 @@
 
     move-result-object v14
 
-    if-nez v14, :cond_10
+    if-nez v14, :cond_f
 
-    const/4 v14, 0x0
+    move-object/from16 v14, v16
 
     goto :goto_7
 
-    :cond_10
+    :cond_f
     sget-object v15, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
     invoke-virtual {v14, v15}, Lokhttp3/MediaType;->charset(Ljava/nio/charset/Charset;)Ljava/nio/charset/Charset;
@@ -636,13 +639,13 @@
     move-result-object v14
 
     :goto_7
-    if-nez v14, :cond_11
+    if-nez v14, :cond_10
 
     sget-object v14, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
     invoke-static {v14, v13}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :cond_11
+    :cond_10
     iget-object v15, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
     invoke-interface {v15, v11}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
@@ -651,7 +654,7 @@
 
     move-result v15
 
-    if-eqz v15, :cond_12
+    if-eqz v15, :cond_11
 
     iget-object v15, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
@@ -693,7 +696,7 @@
 
     goto/16 :goto_6
 
-    :cond_12
+    :cond_11
     move v15, v4
 
     iget-object v4, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
@@ -712,13 +715,13 @@
 
     invoke-virtual {v9, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-object/from16 v18, v13
+    move v14, v6
 
     invoke-virtual {v2}, Lokhttp3/RequestBody;->contentLength()J
 
-    move-result-wide v13
+    move-result-wide v5
 
-    invoke-virtual {v9, v13, v14}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     invoke-virtual {v9, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -743,6 +746,15 @@
 
     invoke-interface {v2, v4}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
 
+    goto :goto_9
+
+    :cond_12
+    move v15, v4
+
+    move v14, v6
+
+    const-wide/16 v17, -0x1
+
     :goto_9
     invoke-static {}, Ljava/lang/System;->nanoTime()J
 
@@ -759,11 +771,11 @@
 
     invoke-static {}, Ljava/lang/System;->nanoTime()J
 
-    move-result-wide v13
+    move-result-wide v19
 
-    sub-long/2addr v13, v4
+    sub-long v3, v19, v4
 
-    invoke-virtual {v2, v13, v14}, Ljava/util/concurrent/TimeUnit;->toMillis(J)J
+    invoke-virtual {v2, v3, v4}, Ljava/util/concurrent/TimeUnit;->toMillis(J)J
 
     move-result-wide v2
 
@@ -775,236 +787,236 @@
 
     invoke-virtual {v4}, Lokhttp3/ResponseBody;->contentLength()J
 
-    move-result-wide v13
+    move-result-wide v5
 
-    const-wide/16 v16, -0x1
+    cmp-long v9, v5, v17
 
-    cmp-long v5, v13, v16
+    if-eqz v9, :cond_13
 
-    if-eqz v5, :cond_13
+    new-instance v9, Ljava/lang/StringBuilder;
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {v9, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5, v13, v14}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    move-object/from16 p1, v0
 
-    const-string v9, "-byte"
+    const-string v0, "-byte"
 
-    invoke-virtual {v5, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v0
 
     goto :goto_a
 
     :cond_13
-    const-string/jumbo v5, "unknown-length"
+    move-object/from16 p1, v0
+
+    const-string v0, "unknown-length"
 
     :goto_a
     iget-object v9, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
-    move-object/from16 v16, v8
+    move-object/from16 v17, v4
 
-    new-instance v8, Ljava/lang/StringBuilder;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    move-wide/from16 v19, v13
+    move-wide/from16 v19, v5
 
-    const-string v13, "<-- "
+    const-string v5, "<-- "
 
-    invoke-direct {v8, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v0}, Lokhttp3/Response;->code()I
+    invoke-virtual/range {p1 .. p1}, Lokhttp3/Response;->code()I
 
-    move-result v13
+    move-result v5
 
-    invoke-virtual {v8, v13}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Lokhttp3/Response;->message()Ljava/lang/String;
+    invoke-virtual/range {p1 .. p1}, Lokhttp3/Response;->message()Ljava/lang/String;
 
-    move-result-object v13
+    move-result-object v5
 
-    invoke-interface {v13}, Ljava/lang/CharSequence;->length()I
+    invoke-interface {v5}, Ljava/lang/CharSequence;->length()I
 
-    move-result v13
+    move-result v5
 
-    if-nez v13, :cond_14
+    if-nez v5, :cond_14
 
-    move-object v10, v11
+    move-object v5, v11
 
     goto :goto_b
 
     :cond_14
-    invoke-virtual {v0}, Lokhttp3/Response;->message()Ljava/lang/String;
+    invoke-virtual/range {p1 .. p1}, Lokhttp3/Response;->message()Ljava/lang/String;
 
-    move-result-object v13
+    move-result-object v5
 
-    invoke-static {v10, v13}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v10, v5}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v5
 
     :goto_b
-    invoke-virtual {v8, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const/16 v10, 0x20
+    const/16 v5, 0x20
 
-    invoke-virtual {v8, v10}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Lokhttp3/Response;->request()Lokhttp3/Request;
+    invoke-virtual/range {p1 .. p1}, Lokhttp3/Response;->request()Lokhttp3/Request;
 
-    move-result-object v10
+    move-result-object v5
 
-    invoke-virtual {v10}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
+    invoke-virtual {v5}, Lokhttp3/Request;->url()Lokhttp3/HttpUrl;
 
-    move-result-object v10
+    move-result-object v5
 
-    invoke-virtual {v8, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     const-string v2, "ms"
 
-    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    if-nez v6, :cond_15
+    if-nez v14, :cond_15
 
     const-string v2, ", "
 
     const-string v3, " body"
 
-    invoke-static {v2, v5, v3}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0, v3}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v0
 
     goto :goto_c
 
     :cond_15
-    move-object v2, v11
+    move-object v0, v11
 
     :goto_c
-    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const/16 v2, 0x29
+    const/16 v0, 0x29
 
-    invoke-virtual {v8, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v0
 
-    invoke-interface {v9, v2}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
+    invoke-interface {v9, v0}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
 
-    if-eqz v6, :cond_20
+    if-eqz v14, :cond_20
 
-    invoke-virtual {v0}, Lokhttp3/Response;->headers()Lokhttp3/Headers;
+    invoke-virtual/range {p1 .. p1}, Lokhttp3/Response;->headers()Lokhttp3/Headers;
 
-    move-result-object v2
+    move-result-object v0
 
-    invoke-virtual {v2}, Lokhttp3/Headers;->size()I
+    invoke-virtual {v0}, Lokhttp3/Headers;->size()I
 
-    move-result v3
+    move-result v2
 
     const/4 v5, 0x0
 
     :goto_d
-    if-ge v5, v3, :cond_16
+    if-ge v5, v2, :cond_16
 
-    add-int/lit8 v6, v5, 0x1
+    add-int/lit8 v3, v5, 0x1
 
-    invoke-direct {v1, v2, v5}, Lokhttp3/logging/HttpLoggingInterceptor;->logHeader(Lokhttp3/Headers;I)V
+    invoke-direct {v1, v0, v5}, Lokhttp3/logging/HttpLoggingInterceptor;->logHeader(Lokhttp3/Headers;I)V
 
-    move v5, v6
+    move v5, v3
 
     goto :goto_d
 
     :cond_16
     if-eqz v15, :cond_1f
 
-    invoke-static {v0}, Lokhttp3/internal/http/HttpHeaders;->promisesBody(Lokhttp3/Response;)Z
-
-    move-result v3
-
-    if-nez v3, :cond_17
-
-    goto/16 :goto_10
-
-    :cond_17
-    invoke-virtual {v0}, Lokhttp3/Response;->headers()Lokhttp3/Headers;
-
-    move-result-object v3
-
-    invoke-direct {v1, v3}, Lokhttp3/logging/HttpLoggingInterceptor;->bodyHasUnknownEncoding(Lokhttp3/Headers;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_18
-
-    iget-object v1, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
-
-    const-string v2, "<-- END HTTP (encoded body omitted)"
-
-    invoke-interface {v1, v2}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
-
-    goto/16 :goto_11
-
-    :cond_18
-    invoke-virtual {v4}, Lokhttp3/ResponseBody;->source()Lokio/BufferedSource;
-
-    move-result-object v3
-
-    const-wide v5, 0x7fffffffffffffffL
-
-    invoke-interface {v3, v5, v6}, Lokio/BufferedSource;->request(J)Z
-
-    invoke-interface {v3}, Lokio/BufferedSource;->getBuffer()Lokio/Buffer;
-
-    move-result-object v3
-
-    const-string v5, "Content-Encoding"
-
-    invoke-virtual {v2, v5}, Lokhttp3/Headers;->get(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v2
-
-    const-string v5, "gzip"
-
-    invoke-virtual {v5, v2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+    invoke-static/range {p1 .. p1}, Lokhttp3/internal/http/HttpHeaders;->promisesBody(Lokhttp3/Response;)Z
 
     move-result v2
 
-    if-eqz v2, :cond_19
+    if-nez v2, :cond_17
 
-    invoke-virtual {v3}, Lokio/Buffer;->size()J
+    goto/16 :goto_11
 
-    move-result-wide v5
-
-    invoke-static {v5, v6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    :cond_17
+    invoke-virtual/range {p1 .. p1}, Lokhttp3/Response;->headers()Lokhttp3/Headers;
 
     move-result-object v2
 
-    new-instance v5, Lokio/GzipSource;
+    invoke-direct {v1, v2}, Lokhttp3/logging/HttpLoggingInterceptor;->bodyHasUnknownEncoding(Lokhttp3/Headers;)Z
 
-    invoke-virtual {v3}, Lokio/Buffer;->clone()Lokio/Buffer;
+    move-result v2
 
-    move-result-object v3
+    if-eqz v2, :cond_18
 
-    invoke-direct {v5, v3}, Lokio/GzipSource;-><init>(Lokio/Source;)V
+    iget-object v0, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
+
+    const-string v1, "<-- END HTTP (encoded body omitted)"
+
+    invoke-interface {v0, v1}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
+
+    return-object p1
+
+    :cond_18
+    invoke-virtual/range {v17 .. v17}, Lokhttp3/ResponseBody;->source()Lokio/BufferedSource;
+
+    move-result-object v2
+
+    const-wide v3, 0x7fffffffffffffffL
+
+    invoke-interface {v2, v3, v4}, Lokio/BufferedSource;->request(J)Z
+
+    invoke-interface {v2}, Lokio/BufferedSource;->getBuffer()Lokio/Buffer;
+
+    move-result-object v2
+
+    const-string v3, "Content-Encoding"
+
+    invoke-virtual {v0, v3}, Lokhttp3/Headers;->get(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v3, "gzip"
+
+    invoke-virtual {v3, v0}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_19
+
+    invoke-virtual {v2}, Lokio/Buffer;->size()J
+
+    move-result-wide v3
+
+    invoke-static {v3, v4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v0
+
+    new-instance v3, Lokio/GzipSource;
+
+    invoke-virtual {v2}, Lokio/Buffer;->clone()Lokio/Buffer;
+
+    move-result-object v2
+
+    invoke-direct {v3, v2}, Lokio/GzipSource;-><init>(Lokio/Source;)V
 
     :try_start_1
-    new-instance v3, Lokio/Buffer;
+    new-instance v2, Lokio/Buffer;
 
-    invoke-direct {v3}, Lokio/Buffer;-><init>()V
+    invoke-direct {v2}, Lokio/Buffer;-><init>()V
 
-    invoke-virtual {v3, v5}, Lokio/Buffer;->writeAll(Lokio/Source;)J
+    invoke-virtual {v2, v3}, Lokio/Buffer;->writeAll(Lokio/Source;)J
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    const/4 v6, 0x0
-
-    invoke-static {v5, v6}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {v3}, Ljava/io/Closeable;->close()V
 
     goto :goto_e
 
@@ -1021,83 +1033,80 @@
     :catchall_1
     move-exception v0
 
-    move-object v2, v0
+    invoke-static {v3, v1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    invoke-static {v5, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    throw v2
+    throw v0
 
     :cond_19
-    const/4 v6, 0x0
-
-    move-object v2, v6
+    move-object/from16 v0, v16
 
     :goto_e
-    invoke-virtual {v4}, Lokhttp3/ResponseBody;->contentType()Lokhttp3/MediaType;
+    invoke-virtual/range {v17 .. v17}, Lokhttp3/ResponseBody;->contentType()Lokhttp3/MediaType;
 
-    move-result-object v4
+    move-result-object v3
 
-    if-nez v4, :cond_1a
-
-    move-object v5, v6
+    if-nez v3, :cond_1a
 
     goto :goto_f
 
     :cond_1a
-    sget-object v5, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+    sget-object v4, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
-    invoke-virtual {v4, v5}, Lokhttp3/MediaType;->charset(Ljava/nio/charset/Charset;)Ljava/nio/charset/Charset;
+    invoke-virtual {v3, v4}, Lokhttp3/MediaType;->charset(Ljava/nio/charset/Charset;)Ljava/nio/charset/Charset;
 
-    move-result-object v5
+    move-result-object v16
 
     :goto_f
-    if-nez v5, :cond_1b
+    if-nez v16, :cond_1b
 
-    sget-object v5, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
+    sget-object v3, Ljava/nio/charset/StandardCharsets;->UTF_8:Ljava/nio/charset/Charset;
 
-    move-object/from16 v4, v18
+    invoke-static {v3, v13}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v5, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    goto :goto_10
 
     :cond_1b
-    invoke-static {v3}, Lokhttp3/logging/Utf8Kt;->isProbablyUtf8(Lokio/Buffer;)Z
+    move-object/from16 v3, v16
+
+    :goto_10
+    invoke-static {v2}, Lokhttp3/logging/Utf8Kt;->isProbablyUtf8(Lokio/Buffer;)Z
 
     move-result v4
 
     if-nez v4, :cond_1c
 
-    iget-object v2, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
+    iget-object v0, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
-    invoke-interface {v2, v11}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
+    invoke-interface {v0, v11}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
 
-    iget-object v1, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
+    iget-object v0, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v4, "<-- END HTTP (binary "
+    const-string v3, "<-- END HTTP (binary "
 
-    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v3}, Lokio/Buffer;->size()J
+    invoke-virtual {v2}, Lokio/Buffer;->size()J
 
-    move-result-wide v3
+    move-result-wide v2
 
-    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-interface {v1, v2}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
+    invoke-interface {v0, v1}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
 
-    return-object v0
+    return-object p1
 
     :cond_1c
-    const-wide/16 v6, 0x0
+    const-wide/16 v4, 0x0
 
-    cmp-long v4, v19, v6
+    cmp-long v4, v19, v4
 
     if-eqz v4, :cond_1d
 
@@ -1107,104 +1116,99 @@
 
     iget-object v4, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
-    invoke-virtual {v3}, Lokio/Buffer;->clone()Lokio/Buffer;
-
-    move-result-object v6
-
-    invoke-virtual {v6, v5}, Lokio/Buffer;->readString(Ljava/nio/charset/Charset;)Ljava/lang/String;
+    invoke-virtual {v2}, Lokio/Buffer;->clone()Lokio/Buffer;
 
     move-result-object v5
 
-    invoke-interface {v4, v5}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
+    invoke-virtual {v5, v3}, Lokio/Buffer;->readString(Ljava/nio/charset/Charset;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-interface {v4, v3}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
 
     :cond_1d
-    const-string v4, "<-- END HTTP ("
+    const-string v3, "<-- END HTTP ("
 
-    if-eqz v2, :cond_1e
+    if-eqz v0, :cond_1e
 
     iget-object v1, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    invoke-direct {v5, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v3}, Lokio/Buffer;->size()J
+    invoke-virtual {v2}, Lokio/Buffer;->size()J
 
-    move-result-wide v3
+    move-result-wide v2
 
-    invoke-virtual {v5, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string v3, "-byte, "
+    const-string v2, "-byte, "
 
-    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    const-string v2, "-gzipped-byte body)"
+    const-string v0, "-gzipped-byte body)"
 
-    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v0
 
-    invoke-interface {v1, v2}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
+    invoke-interface {v1, v0}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
 
-    goto :goto_11
+    return-object p1
 
     :cond_1e
-    iget-object v1, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v3}, Lokio/Buffer;->size()J
-
-    move-result-wide v3
-
-    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    move-object/from16 v3, v16
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-interface {v1, v2}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
-
-    goto :goto_11
-
-    :cond_1f
-    :goto_10
-    iget-object v1, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
-
-    const-string v2, "<-- END HTTP"
-
-    invoke-interface {v1, v2}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
-
-    :cond_20
-    :goto_11
-    return-object v0
-
-    :catch_0
-    move-exception v0
-
-    move-object v2, v0
-
     iget-object v0, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
 
-    const-string v1, "<-- HTTP FAILED: "
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-static {v2, v1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v2}, Lokio/Buffer;->size()J
+
+    move-result-wide v2
+
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
 
     invoke-interface {v0, v1}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
 
-    throw v2
+    return-object p1
+
+    :cond_1f
+    :goto_11
+    iget-object v0, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
+
+    const-string v1, "<-- END HTTP"
+
+    invoke-interface {v0, v1}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
+
+    :cond_20
+    return-object p1
+
+    :catch_0
+    move-exception v0
+
+    iget-object v1, v1, Lokhttp3/logging/HttpLoggingInterceptor;->logger:Lokhttp3/logging/HttpLoggingInterceptor$Logger;
+
+    const-string v2, "<-- HTTP FAILED: "
+
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-interface {v1, v2}, Lokhttp3/logging/HttpLoggingInterceptor$Logger;->log(Ljava/lang/String;)V
+
+    throw v0
 .end method
 
 .method public final level(Lokhttp3/logging/HttpLoggingInterceptor$Level;)V
@@ -1228,15 +1232,15 @@
 
     new-instance v0, Ljava/util/TreeSet;
 
-    invoke-static {}, LQg/l;->C()Ljava/util/Comparator;
+    invoke-static {}, LTg/l;->r()V
 
-    move-result-object v1
+    sget-object v1, Ljava/lang/String;->CASE_INSENSITIVE_ORDER:Ljava/util/Comparator;
 
     invoke-direct {v0, v1}, Ljava/util/TreeSet;-><init>(Ljava/util/Comparator;)V
 
     iget-object v1, p0, Lokhttp3/logging/HttpLoggingInterceptor;->headersToRedact:Ljava/util/Set;
 
-    invoke-static {v0, v1}, Llf/r;->C(Ljava/util/Collection;Ljava/lang/Iterable;)V
+    invoke-static {v0, v1}, Lof/s;->E(Ljava/util/Collection;Ljava/lang/Iterable;)V
 
     invoke-virtual {v0, p1}, Ljava/util/TreeSet;->add(Ljava/lang/Object;)Z
 

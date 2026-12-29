@@ -420,7 +420,7 @@
     throw v0
 
     :cond_c
-    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxf;
+    new-instance v2, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxf;
 
     iget v3, v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxd;->zza:I
 
@@ -448,11 +448,9 @@
 
     const/16 v17, 0x0
 
-    move-object v2, v1
-
     move/from16 v16, v0
 
     invoke-direct/range {v2 .. v17}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxf;-><init>(IIFFZFFJJZFFLcom/google/android/gms/internal/mlkit_vision_barcode/zzxe;)V
 
-    return-object v1
+    return-object v2
 .end method

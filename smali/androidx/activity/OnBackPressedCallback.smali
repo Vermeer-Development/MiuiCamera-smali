@@ -15,7 +15,7 @@
         "enabled",
         "<init>",
         "(Z)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "remove",
         "()V",
         "Landroidx/activity/BackEventCompat;",
@@ -40,11 +40,11 @@
         "Ljava/util/concurrent/CopyOnWriteArrayList;",
         "Lkotlin/Function0;",
         "enabledChangedCallback",
-        "Lzf/a;",
+        "LCf/a;",
         "getEnabledChangedCallback$activity_release",
-        "()Lzf/a;",
+        "()LCf/a;",
         "setEnabledChangedCallback$activity_release",
-        "(Lzf/a;)V",
+        "(LCf/a;)V",
         "activity_release"
     }
     k = 0x1
@@ -68,11 +68,11 @@
     .end annotation
 .end field
 
-.field private enabledChangedCallback:Lzf/a;
+.field private enabledChangedCallback:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -114,18 +114,18 @@
     return-void
 .end method
 
-.method public final getEnabledChangedCallback$activity_release()Lzf/a;
+.method public final getEnabledChangedCallback$activity_release()LCf/a;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/activity/OnBackPressedCallback;->enabledChangedCallback:Lzf/a;
+    iget-object p0, p0, Landroidx/activity/OnBackPressedCallback;->enabledChangedCallback:LCf/a;
 
     return-object p0
 .end method
@@ -230,28 +230,28 @@
 
     iput-boolean p1, p0, Landroidx/activity/OnBackPressedCallback;->isEnabled:Z
 
-    iget-object p0, p0, Landroidx/activity/OnBackPressedCallback;->enabledChangedCallback:Lzf/a;
+    iget-object p0, p0, Landroidx/activity/OnBackPressedCallback;->enabledChangedCallback:LCf/a;
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
 
     :cond_0
     return-void
 .end method
 
-.method public final setEnabledChangedCallback$activity_release(Lzf/a;)V
+.method public final setEnabledChangedCallback$activity_release(LCf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/activity/OnBackPressedCallback;->enabledChangedCallback:Lzf/a;
+    iput-object p1, p0, Landroidx/activity/OnBackPressedCallback;->enabledChangedCallback:LCf/a;
 
     return-void
 .end method

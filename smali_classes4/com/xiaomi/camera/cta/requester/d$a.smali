@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/app/Application$ActivityLifecycleCallbacks;
+.implements Landroidx/activity/result/ActivityResultCallback;
 
 
 # annotations
-.annotation system Ldalvik/annotation/EnclosingClass;
-    value = Lcom/xiaomi/camera/cta/requester/d;
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/xiaomi/camera/cta/requester/d;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -16,136 +16,99 @@
     name = null
 .end annotation
 
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<O:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Landroidx/activity/result/ActivityResultCallback;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Landroidx/fragment/app/FragmentActivity;
+
+.field public final synthetic b:Landroid/content/Intent;
+
+.field public final synthetic c:Lcom/android/camera2/compat/theme/custom/mm/top/j1;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/fragment/app/FragmentActivity;Landroid/content/Intent;Lcom/android/camera2/compat/theme/custom/mm/top/j1;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/xiaomi/camera/cta/requester/d$a;->a:Landroidx/fragment/app/FragmentActivity;
+
+    iput-object p2, p0, Lcom/xiaomi/camera/cta/requester/d$a;->b:Landroid/content/Intent;
+
+    iput-object p3, p0, Lcom/xiaomi/camera/cta/requester/d$a;->c:Lcom/android/camera2/compat/theme/custom/mm/top/j1;
+
+    return-void
+.end method
+
 
 # virtual methods
-.method public final onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
+.method public final onActivityResult(Ljava/lang/Object;)V
+    .locals 4
 
-    const-string p0, "activity"
+    check-cast p1, Landroidx/activity/result/ActivityResult;
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    instance-of p0, p1, Landroidx/fragment/app/FragmentActivity;
-
-    if-eqz p0, :cond_0
-
-    if-eqz p2, :cond_0
-
-    check-cast p1, Landroidx/fragment/app/FragmentActivity;
-
-    invoke-virtual {p1}, Landroidx/activity/ComponentActivity;->getActivityResultRegistry()Landroidx/activity/result/ActivityResultRegistry;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p2}, Landroidx/activity/result/ActivityResultRegistry;->onRestoreInstanceState(Landroid/os/Bundle;)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final onActivityDestroyed(Landroid/app/Activity;)V
-    .locals 0
-
-    const-string p0, "activity"
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public final onActivityPaused(Landroid/app/Activity;)V
-    .locals 0
-
-    const-string p0, "activity"
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public final onActivityPreSaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 1
-
-    const-string v0, "activity"
+    const-string v0, "it"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "outState"
+    iget-object v0, p0, Lcom/xiaomi/camera/cta/requester/d$a;->a:Landroidx/fragment/app/FragmentActivity;
 
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v0}, Landroid/app/Activity;->getApplication()Landroid/app/Application;
 
-    invoke-super {p0, p1, p2}, Landroid/app/Application$ActivityLifecycleCallbacks;->onActivityPreSaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
+    move-result-object v1
 
-    instance-of p0, p1, Landroidx/fragment/app/FragmentActivity;
+    sget-object v2, Lcom/xiaomi/camera/cta/requester/c;->a:Lcom/xiaomi/camera/cta/requester/c$a;
 
-    if-eqz p0, :cond_0
+    invoke-virtual {v1, v2}, Landroid/app/Application;->unregisterActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
 
-    check-cast p1, Landroidx/fragment/app/FragmentActivity;
+    invoke-virtual {p1}, Landroidx/activity/result/ActivityResult;->getResultCode()I
 
-    invoke-static {p1}, Lcom/xiaomi/camera/cta/requester/d;->a(Landroidx/fragment/app/FragmentActivity;)Lcom/xiaomi/camera/cta/requester/CtaViewModel;
+    move-result v1
 
-    move-result-object p0
+    iget-object v2, p0, Lcom/xiaomi/camera/cta/requester/d$a;->c:Lcom/android/camera2/compat/theme/custom/mm/top/j1;
 
-    iget-object p0, p0, Lcom/xiaomi/camera/cta/requester/CtaViewModel;->b:LVg/C;
+    const/4 v3, -0x3
 
-    invoke-virtual {p0}, LVg/C;->getValue()Ljava/lang/Object;
+    if-ne v1, v3, :cond_0
 
-    move-result-object p0
+    invoke-static {v0}, Landroidx/lifecycle/LifecycleOwnerKt;->getLifecycleScope(Landroidx/lifecycle/LifecycleOwner;)Landroidx/lifecycle/LifecycleCoroutineScope;
 
-    instance-of p0, p0, Lcom/xiaomi/camera/cta/requester/CtaViewModel$a$b;
+    move-result-object p1
 
-    if-eqz p0, :cond_0
+    new-instance v1, Lcom/xiaomi/camera/cta/requester/d;
 
-    invoke-virtual {p1}, Landroidx/activity/ComponentActivity;->getActivityResultRegistry()Landroidx/activity/result/ActivityResultRegistry;
+    iget-object p0, p0, Lcom/xiaomi/camera/cta/requester/d$a;->b:Landroid/content/Intent;
 
-    move-result-object p0
+    const/4 v3, 0x0
 
-    invoke-virtual {p0, p2}, Landroidx/activity/result/ActivityResultRegistry;->onSaveInstanceState(Landroid/os/Bundle;)V
+    invoke-direct {v1, v0, p0, v2, v3}, Lcom/xiaomi/camera/cta/requester/d;-><init>(Landroidx/fragment/app/FragmentActivity;Landroid/content/Intent;Lcom/android/camera2/compat/theme/custom/mm/top/j1;Lrf/e;)V
+
+    const/4 p0, 0x3
+
+    invoke-static {p1, v3, v3, v1, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
+
+    return-void
 
     :cond_0
-    return-void
-.end method
+    invoke-virtual {p1}, Landroidx/activity/result/ActivityResult;->getResultCode()I
 
-.method public final onActivityResumed(Landroid/app/Activity;)V
-    .locals 0
+    move-result p0
 
-    const-string p0, "activity"
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-result-object p0
 
-    return-void
-.end method
-
-.method public final onActivitySaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
-
-    const-string p0, "activity"
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string p0, "outState"
-
-    invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public final onActivityStarted(Landroid/app/Activity;)V
-    .locals 0
-
-    const-string p0, "activity"
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public final onActivityStopped(Landroid/app/Activity;)V
-    .locals 0
-
-    const-string p0, "activity"
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v2, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/j1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

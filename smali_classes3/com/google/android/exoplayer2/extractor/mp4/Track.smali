@@ -96,39 +96,35 @@
 
 # virtual methods
 .method public copyWithFormat(Lcom/google/android/exoplayer2/Format;)Lcom/google/android/exoplayer2/extractor/mp4/Track;
-    .locals 16
+    .locals 15
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/extractor/mp4/Track;
 
-    new-instance v15, Lcom/google/android/exoplayer2/extractor/mp4/Track;
+    iget v1, p0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->id:I
 
-    iget v1, v0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->id:I
+    iget v2, p0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->type:I
 
-    iget v2, v0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->type:I
+    iget-wide v3, p0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->timescale:J
 
-    iget-wide v3, v0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->timescale:J
+    iget-wide v5, p0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->movieTimescale:J
 
-    iget-wide v5, v0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->movieTimescale:J
+    iget-wide v7, p0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->durationUs:J
 
-    iget-wide v7, v0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->durationUs:J
+    iget v10, p0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->sampleTransformation:I
 
-    iget v10, v0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->sampleTransformation:I
+    iget-object v11, p0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->sampleDescriptionEncryptionBoxes:[Lcom/google/android/exoplayer2/extractor/mp4/TrackEncryptionBox;
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->sampleDescriptionEncryptionBoxes:[Lcom/google/android/exoplayer2/extractor/mp4/TrackEncryptionBox;
+    iget v12, p0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->nalUnitLengthFieldLength:I
 
-    iget v12, v0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->nalUnitLengthFieldLength:I
+    iget-object v13, p0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->editListDurations:[J
 
-    iget-object v13, v0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->editListDurations:[J
-
-    iget-object v14, v0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->editListMediaTimes:[J
-
-    move-object v0, v15
+    iget-object v14, p0, Lcom/google/android/exoplayer2/extractor/mp4/Track;->editListMediaTimes:[J
 
     move-object/from16 v9, p1
 
     invoke-direct/range {v0 .. v14}, Lcom/google/android/exoplayer2/extractor/mp4/Track;-><init>(IIJJJLcom/google/android/exoplayer2/Format;I[Lcom/google/android/exoplayer2/extractor/mp4/TrackEncryptionBox;I[J[J)V
 
-    return-object v15
+    return-object v0
 .end method
 
 .method public getSampleDescriptionEncryptionBox(I)Lcom/google/android/exoplayer2/extractor/mp4/TrackEncryptionBox;
@@ -142,11 +138,10 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     aget-object p0, p0, p1
 
-    :goto_0
     return-object p0
 .end method

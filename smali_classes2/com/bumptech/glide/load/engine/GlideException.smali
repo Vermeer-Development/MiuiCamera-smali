@@ -66,9 +66,7 @@
     .locals 1
 
     .line 1
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     invoke-direct {p0, p1, v0}, Lcom/bumptech/glide/load/engine/GlideException;-><init>(Ljava/lang/String;Ljava/util/List;)V
 
@@ -131,7 +129,7 @@
 
     instance-of v0, p1, Lcom/bumptech/glide/load/engine/GlideException;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     check-cast p1, Lcom/bumptech/glide/load/engine/GlideException;
 
@@ -148,7 +146,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -161,9 +159,11 @@
     goto :goto_0
 
     :cond_0
-    invoke-interface {p2, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    return-void
 
     :cond_1
+    invoke-interface {p2, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
     return-void
 .end method
 

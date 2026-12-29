@@ -85,12 +85,11 @@
 
     if-ltz v0, :cond_0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     const-wide p0, 0x7fffffffffffffffL
 
-    :goto_0
     return-wide p0
 .end method
 
@@ -217,23 +216,23 @@
 .end method
 
 .method public snapshot()Lcom/google/common/cache/CacheStats;
-    .locals 14
+    .locals 13
 
-    new-instance v13, Lcom/google/common/cache/CacheStats;
+    new-instance v0, Lcom/google/common/cache/CacheStats;
 
-    iget-object v0, p0, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;->hitCount:Lcom/google/common/cache/LongAddable;
+    iget-object v1, p0, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;->hitCount:Lcom/google/common/cache/LongAddable;
 
-    invoke-interface {v0}, Lcom/google/common/cache/LongAddable;->sum()J
-
-    move-result-wide v0
-
-    invoke-static {v0, v1}, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;->negativeToMaxValue(J)J
+    invoke-interface {v1}, Lcom/google/common/cache/LongAddable;->sum()J
 
     move-result-wide v1
 
-    iget-object v0, p0, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;->missCount:Lcom/google/common/cache/LongAddable;
+    invoke-static {v1, v2}, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;->negativeToMaxValue(J)J
 
-    invoke-interface {v0}, Lcom/google/common/cache/LongAddable;->sum()J
+    move-result-wide v1
+
+    iget-object v3, p0, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;->missCount:Lcom/google/common/cache/LongAddable;
+
+    invoke-interface {v3}, Lcom/google/common/cache/LongAddable;->sum()J
 
     move-result-wide v3
 
@@ -241,9 +240,9 @@
 
     move-result-wide v3
 
-    iget-object v0, p0, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;->loadSuccessCount:Lcom/google/common/cache/LongAddable;
+    iget-object v5, p0, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;->loadSuccessCount:Lcom/google/common/cache/LongAddable;
 
-    invoke-interface {v0}, Lcom/google/common/cache/LongAddable;->sum()J
+    invoke-interface {v5}, Lcom/google/common/cache/LongAddable;->sum()J
 
     move-result-wide v5
 
@@ -251,9 +250,9 @@
 
     move-result-wide v5
 
-    iget-object v0, p0, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;->loadExceptionCount:Lcom/google/common/cache/LongAddable;
+    iget-object v7, p0, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;->loadExceptionCount:Lcom/google/common/cache/LongAddable;
 
-    invoke-interface {v0}, Lcom/google/common/cache/LongAddable;->sum()J
+    invoke-interface {v7}, Lcom/google/common/cache/LongAddable;->sum()J
 
     move-result-wide v7
 
@@ -261,9 +260,9 @@
 
     move-result-wide v7
 
-    iget-object v0, p0, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;->totalLoadTime:Lcom/google/common/cache/LongAddable;
+    iget-object v9, p0, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;->totalLoadTime:Lcom/google/common/cache/LongAddable;
 
-    invoke-interface {v0}, Lcom/google/common/cache/LongAddable;->sum()J
+    invoke-interface {v9}, Lcom/google/common/cache/LongAddable;->sum()J
 
     move-result-wide v9
 
@@ -281,9 +280,7 @@
 
     move-result-wide v11
 
-    move-object v0, v13
-
     invoke-direct/range {v0 .. v12}, Lcom/google/common/cache/CacheStats;-><init>(JJJJJJ)V
 
-    return-object v13
+    return-object v0
 .end method

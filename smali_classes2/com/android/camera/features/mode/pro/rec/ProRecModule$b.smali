@@ -83,7 +83,7 @@
 
     move-result-object p1
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/pro/rec/ProRecModule;->gk(Lcom/android/camera/features/mode/pro/rec/ProRecModule;)Ljava/lang/Runnable;
+    invoke-static {p0}, Lcom/android/camera/features/mode/pro/rec/ProRecModule;->lk(Lcom/android/camera/features/mode/pro/rec/ProRecModule;)Ljava/lang/Runnable;
 
     move-result-object v1
 
@@ -97,14 +97,14 @@
 
     move-result-object p1
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/pro/rec/ProRecModule;->gk(Lcom/android/camera/features/mode/pro/rec/ProRecModule;)Ljava/lang/Runnable;
+    invoke-static {p0}, Lcom/android/camera/features/mode/pro/rec/ProRecModule;->lk(Lcom/android/camera/features/mode/pro/rec/ProRecModule;)Ljava/lang/Runnable;
 
     move-result-object v1
 
     invoke-virtual {p1, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
     :cond_1
-    invoke-static {p0, v0}, Lcom/android/camera/features/mode/pro/rec/ProRecModule;->hk(Lcom/android/camera/features/mode/pro/rec/ProRecModule;Z)V
+    invoke-static {p0, v0}, Lcom/android/camera/features/mode/pro/rec/ProRecModule;->mk(Lcom/android/camera/features/mode/pro/rec/ProRecModule;Z)V
 
     return-void
 .end method
@@ -159,7 +159,7 @@
 
     move-result-object p1
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/pro/rec/ProRecModule;->gk(Lcom/android/camera/features/mode/pro/rec/ProRecModule;)Ljava/lang/Runnable;
+    invoke-static {p0}, Lcom/android/camera/features/mode/pro/rec/ProRecModule;->lk(Lcom/android/camera/features/mode/pro/rec/ProRecModule;)Ljava/lang/Runnable;
 
     move-result-object v0
 
@@ -169,23 +169,28 @@
 
     const/4 p1, 0x1
 
-    sput-boolean p1, Lf0/q0;->M:Z
+    sput-boolean p1, Lh0/w0;->M:Z
 
     invoke-virtual {p0}, Lcom/android/camera/features/mode/pro/rec/ProRecModule;->isRecording()Z
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_2
 
     invoke-virtual {p0}, Lcom/android/camera/module/VideoModule;->isRecordingPaused()Z
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    invoke-static {p0, p1}, Lcom/android/camera/features/mode/pro/rec/ProRecModule;->hk(Lcom/android/camera/features/mode/pro/rec/ProRecModule;Z)V
+    return-void
 
     :cond_2
+    :goto_0
+    invoke-static {p0, p1}, Lcom/android/camera/features/mode/pro/rec/ProRecModule;->mk(Lcom/android/camera/features/mode/pro/rec/ProRecModule;Z)V
+
     return-void
 .end method

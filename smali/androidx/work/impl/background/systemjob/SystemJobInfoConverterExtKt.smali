@@ -17,7 +17,7 @@
         "builder",
         "Landroid/net/NetworkRequest;",
         "networkRequest",
-        "Lkf/A;",
+        "Lnf/x;",
         "setRequiredNetworkRequest",
         "(Landroid/app/job/JobInfo$Builder;Landroid/net/NetworkRequest;)V",
         "work-runtime_release"

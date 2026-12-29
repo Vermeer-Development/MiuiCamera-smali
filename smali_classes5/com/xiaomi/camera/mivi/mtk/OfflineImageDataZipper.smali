@@ -41,7 +41,7 @@
         value = {
             "Ljava/util/HashMap<",
             "Ljava/lang/Long;",
-            "Laa/o;",
+            "Lca/n;",
             ">;"
         }
     .end annotation
@@ -159,10 +159,10 @@
     return-void
 .end method
 
-.method public static synthetic a(Ljava/util/concurrent/atomic/AtomicInteger;Ljava/lang/Long;Laa/o;)V
+.method public static synthetic a(Ljava/util/concurrent/atomic/AtomicInteger;Ljava/lang/Long;Lca/n;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->lambda$getParallelTaskSize$0(Ljava/util/concurrent/atomic/AtomicInteger;Ljava/lang/Long;Laa/o;)V
+    invoke-static {p0, p1, p2}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->lambda$getParallelTaskSize$0(Ljava/util/concurrent/atomic/AtomicInteger;Ljava/lang/Long;Lca/n;)V
 
     return-void
 .end method
@@ -264,9 +264,9 @@
 
     move-result-object v5
 
-    check-cast v5, Laa/o;
+    check-cast v5, Lca/n;
 
-    iget-wide v6, v5, Laa/o;->f:J
+    iget-wide v6, v5, Lca/n;->f:J
 
     sub-long v6, v0, v6
 
@@ -280,7 +280,7 @@
 
     invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-wide v10, v5, Laa/o;->f:J
+    iget-wide v10, v5, Lca/n;->f:J
 
     invoke-virtual {v9, v10, v11}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
@@ -304,7 +304,7 @@
 
     if-lez v6, :cond_0
 
-    iget-wide v5, v5, Laa/o;->e:J
+    iget-wide v5, v5, Lca/n;->e:J
 
     invoke-direct {p0, v5, v6}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->handTimeoutTask(J)V
 
@@ -375,7 +375,7 @@
     return-object p0
 .end method
 
-.method private doJpeg(Laa/o;Landroid/media/Image;I)V
+.method private doJpeg(Lca/n;Landroid/media/Image;I)V
     .locals 9
 
     const-string v0, "doJpeg: "
@@ -392,9 +392,9 @@
 
     sget-object v2, Ljava/io/File;->separator:Ljava/lang/String;
 
-    invoke-static {v1, v2, p3}, LA/T;->k(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v1, v2, p3}, LA2/l;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
-    move-result-object p3
+    move-result-object v6
 
     sget v7, Lcom/xiaomi/camera/imagecodec/ReprocessData;->REPROCESS_FUNCTION_NONE:I
 
@@ -406,49 +406,48 @@
 
     move-object v5, p2
 
-    move-object v6, p3
+    invoke-direct/range {v3 .. v8}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->generateReprocessData(Lca/n;Landroid/media/Image;Ljava/lang/String;IZ)Lcom/xiaomi/camera/imagecodec/ReprocessData;
 
-    invoke-direct/range {v3 .. v8}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->generateReprocessData(Laa/o;Landroid/media/Image;Ljava/lang/String;IZ)Lcom/xiaomi/camera/imagecodec/ReprocessData;
-
-    move-result-object p1
+    move-result-object p0
 
     :try_start_0
-    const-string p2, "OfflineImageDataZipper"
+    const-string p1, "OfflineImageDataZipper"
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    new-instance p2, Ljava/lang/StringBuilder;
 
-    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v1, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {p2, v0}, Lcom/android/camera/log/LogK;->d(Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-static {}, Lcom/xiaomi/camera/mivi/mtk/MizoneReprocessorUtil;->getReprocessor()Lcom/xiaomi/camera/imagecodec/Reprocessor;
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p2
 
-    invoke-interface {p2, p1}, Lcom/xiaomi/camera/imagecodec/Reprocessor;->submit(Lcom/xiaomi/camera/imagecodec/ReprocessData;)V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-static {p1, p2}, Lcom/android/camera/log/LogK;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p1
-
-    iget-object p0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mJpegEncoderListener:Lcom/xiaomi/camera/imagecodec/ReprocessData$OnDataAvailableListener;
-
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+    invoke-static {}, Lcom/xiaomi/camera/mivi/mtk/MizoneReprocessorUtil;->getReprocessor()Lcom/xiaomi/camera/imagecodec/Reprocessor;
 
     move-result-object p1
 
-    invoke-interface {p0, p1, p3}, Lcom/xiaomi/camera/imagecodec/ReprocessData$OnDataAvailableListener;->onError(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-interface {p1, p0}, Lcom/xiaomi/camera/imagecodec/Reprocessor;->submit(Lcom/xiaomi/camera/imagecodec/ReprocessData;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
+    return-void
+
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
+    iget-object p1, v3, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mJpegEncoderListener:Lcom/xiaomi/camera/imagecodec/ReprocessData$OnDataAvailableListener;
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-interface {p1, p0, v6}, Lcom/xiaomi/camera/imagecodec/ReprocessData$OnDataAvailableListener;->onError(Ljava/lang/String;Ljava/lang/String;)V
+
     return-void
 .end method
 
@@ -476,8 +475,8 @@
     return-void
 .end method
 
-.method private generateReprocessData(Laa/o;Landroid/media/Image;Ljava/lang/String;IZ)Lcom/xiaomi/camera/imagecodec/ReprocessData;
-    .locals 18
+.method private generateReprocessData(Lca/n;Landroid/media/Image;Ljava/lang/String;IZ)Lcom/xiaomi/camera/imagecodec/ReprocessData;
+    .locals 17
 
     move-object/from16 v0, p0
 
@@ -487,11 +486,11 @@
 
     move/from16 v12, p4
 
-    iget-object v13, v1, Laa/o;->r:Laa/p;
+    iget-object v13, v1, Lca/n;->r:Lca/o;
 
-    iget-object v2, v1, Laa/o;->h:Landroid/hardware/camera2/TotalCaptureResult;
+    iget-object v2, v1, Lca/n;->h:Landroid/hardware/camera2/TotalCaptureResult;
 
-    iget-boolean v5, v1, Laa/o;->j0:Z
+    iget-boolean v5, v1, Lca/n;->j0:Z
 
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -539,178 +538,158 @@
 
     invoke-static {v15, v3, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-instance v11, Lcom/xiaomi/camera/imagecodec/ReprocessData;
+    new-instance v3, Lcom/xiaomi/camera/imagecodec/ReprocessData;
 
-    invoke-static {v2, v4}, LC9/a;->a(Landroid/hardware/camera2/CaptureResult;Ljava/lang/String;)Lcom/xiaomi/protocol/ICustomCaptureResult;
+    invoke-static {v2, v4}, LD9/a;->a(Landroid/hardware/camera2/CaptureResult;Ljava/lang/String;)Lcom/xiaomi/protocol/ICustomCaptureResult;
 
-    move-result-object v7
+    move-result-object v2
 
-    iget-boolean v8, v13, Laa/p;->J:Z
+    iget-boolean v7, v13, Lca/o;->J:Z
 
-    iget-object v2, v13, Laa/p;->M:Landroid/util/Size;
+    iget-object v8, v13, Lca/o;->M:Landroid/util/Size;
 
-    invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
+    invoke-virtual {v8}, Landroid/util/Size;->getWidth()I
+
+    move-result v8
+
+    iget-object v9, v13, Lca/o;->M:Landroid/util/Size;
+
+    invoke-virtual {v9}, Landroid/util/Size;->getHeight()I
 
     move-result v9
 
-    iget-object v2, v13, Laa/p;->M:Landroid/util/Size;
+    iget-object v11, v0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mJpegEncoderListener:Lcom/xiaomi/camera/imagecodec/ReprocessData$OnDataAvailableListener;
 
-    invoke-virtual {v2}, Landroid/util/Size;->getHeight()I
+    iget v10, v13, Lca/o;->N:I
 
-    move-result v10
+    move-object/from16 v16, v6
 
-    iget-object v3, v0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mJpegEncoderListener:Lcom/xiaomi/camera/imagecodec/ReprocessData$OnDataAvailableListener;
+    move-object v6, v2
 
-    iget v2, v13, Laa/p;->N:I
+    move-object v2, v3
 
-    move/from16 v16, v2
-
-    move-object v2, v11
-
-    move-object/from16 v17, v3
-
-    move-object/from16 v3, p2
-
-    move-object/from16 v4, p3
-
-    move-object v6, v7
-
-    move v7, v8
-
-    move v8, v9
-
-    move v9, v10
-
-    move/from16 v10, v16
-
-    move-object v14, v11
-
-    move-object/from16 v11, v17
+    move-object/from16 v3, v16
 
     invoke-direct/range {v2 .. v11}, Lcom/xiaomi/camera/imagecodec/ReprocessData;-><init>(Landroid/media/Image;Ljava/lang/String;ILcom/xiaomi/protocol/ICustomCaptureResult;ZIIILcom/xiaomi/camera/imagecodec/ReprocessData$OnDataAvailableListener;)V
 
-    invoke-virtual {v14, v12}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setReprocessFunctionType(I)V
+    invoke-virtual {v2, v12}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setReprocessFunctionType(I)V
 
-    iget v2, v13, Laa/p;->U:I
+    iget v3, v13, Lca/o;->U:I
 
-    invoke-virtual {v14, v2}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setJpegQuality(I)V
+    invoke-virtual {v2, v3}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setJpegQuality(I)V
 
-    move/from16 v2, p5
+    move/from16 v3, p5
 
-    invoke-virtual {v14, v2}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setImageFromPool(Z)V
+    invoke-virtual {v2, v3}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setImageFromPool(Z)V
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    const-string v3, "isRequireTuningData: "
+    const-string v4, "isRequireTuningData: "
 
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-boolean v3, v1, Laa/o;->J:Z
+    iget-boolean v4, v1, Lca/n;->J:Z
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v3
 
-    const/4 v3, 0x0
+    new-array v4, v14, [Ljava/lang/Object;
 
-    new-array v4, v3, [Ljava/lang/Object;
+    invoke-static {v15, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {v15, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    iget-boolean v3, v1, Lca/n;->J:Z
 
-    iget-boolean v2, v1, Laa/o;->J:Z
+    const/4 v4, 0x1
 
-    const/4 v3, 0x1
+    if-eqz v3, :cond_0
 
-    if-eqz v2, :cond_0
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    const-string v5, "isRequireTuningData: tuning image = "
 
-    const-string v4, "isRequireTuningData: tuning image = "
+    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iget-object v5, v1, Lca/n;->K:Landroid/media/Image;
 
-    iget-object v4, v1, Laa/o;->K:Landroid/media/Image;
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v3
 
-    move-result-object v2
+    new-array v5, v14, [Ljava/lang/Object;
 
-    const/4 v4, 0x0
+    invoke-static {v15, v3, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-array v4, v4, [Ljava/lang/Object;
+    iget-object v3, v1, Lca/n;->K:Landroid/media/Image;
 
-    invoke-static {v15, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v2, v3}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setTuningImage(Landroid/media/Image;)Ljava/util/ArrayList;
 
-    iget-object v2, v1, Laa/o;->K:Landroid/media/Image;
+    invoke-virtual {v2, v4}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setKeepTuningImage(Z)V
 
-    invoke-virtual {v14, v2}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setTuningImage(Landroid/media/Image;)Ljava/util/ArrayList;
-
-    invoke-virtual {v14, v3}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setKeepTuningImage(Z)V
-
-    invoke-virtual {v14, v3}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setTuningImageFromPool(Z)V
+    invoke-virtual {v2, v4}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setTuningImageFromPool(Z)V
 
     :cond_0
-    const v2, 0x48454946
+    const v3, 0x48454946
 
-    invoke-virtual {v14}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->getOutputFormat()I
+    invoke-virtual {v2}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->getOutputFormat()I
 
-    move-result v4
+    move-result v5
 
-    if-ne v2, v4, :cond_2
+    if-ne v3, v5, :cond_2
 
-    iget-boolean v2, v13, Laa/p;->C:Z
+    iget-boolean v3, v13, Lca/o;->C:Z
 
-    if-eqz v2, :cond_1
+    if-eqz v3, :cond_1
 
-    invoke-virtual {v14, v3}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setRotateOrientationToZero(Z)V
+    invoke-virtual {v2, v4}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setRotateOrientationToZero(Z)V
 
     :cond_1
-    iget-boolean v2, v13, Laa/p;->d0:Z
+    iget-boolean v3, v13, Lca/o;->d0:Z
 
-    if-eqz v2, :cond_2
+    if-eqz v3, :cond_2
 
-    iget v2, v13, Laa/p;->y:I
+    iget v3, v13, Lca/o;->y:I
 
-    invoke-virtual {v14, v2}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setOrientation(I)V
+    invoke-virtual {v2, v3}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setOrientation(I)V
 
     :cond_2
-    iget-byte v2, v13, Laa/p;->e0:B
+    iget-byte v3, v13, Lca/o;->e0:B
 
-    invoke-virtual {v14, v2}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setSiqeType(B)V
+    invoke-virtual {v2, v3}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setSiqeType(B)V
 
-    iget-object v2, v13, Laa/p;->l:Landroid/util/Size;
+    iget-object v3, v13, Lca/o;->l:Landroid/util/Size;
 
-    invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
-
-    move-result v2
-
-    iget-object v3, v13, Laa/p;->l:Landroid/util/Size;
-
-    invoke-virtual {v3}, Landroid/util/Size;->getHeight()I
+    invoke-virtual {v3}, Landroid/util/Size;->getWidth()I
 
     move-result v3
 
-    invoke-virtual {v14, v2, v3}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setYuvInputSize(II)V
+    iget-object v4, v13, Lca/o;->l:Landroid/util/Size;
 
-    iget v2, v1, Laa/o;->R:I
+    invoke-virtual {v4}, Landroid/util/Size;->getHeight()I
 
-    iget v3, v1, Laa/o;->S:I
+    move-result v4
 
-    invoke-virtual {v14, v2, v3}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setRawInputSize(II)V
+    invoke-virtual {v2, v3, v4}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setYuvInputSize(II)V
+
+    iget v3, v1, Lca/n;->R:I
+
+    iget v4, v1, Lca/n;->S:I
+
+    invoke-virtual {v2, v3, v4}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setRawInputSize(II)V
 
     iget-object v0, v0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mRawDataStatusCallback:Lcom/xiaomi/camera/imagecodec/ReprocessData$DataStatusCallback;
 
-    invoke-virtual {v14, v0}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setDataStatusCallback(Lcom/xiaomi/camera/imagecodec/ReprocessData$DataStatusCallback;)V
+    invoke-virtual {v2, v0}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setDataStatusCallback(Lcom/xiaomi/camera/imagecodec/ReprocessData$DataStatusCallback;)V
 
-    iget-object v0, v1, Laa/o;->W:Ljava/lang/String;
+    iget-object v0, v1, Lca/n;->W:Ljava/lang/String;
 
-    invoke-virtual {v14, v0}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setImageName(Ljava/lang/String;)V
+    invoke-virtual {v2, v0}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setImageName(Ljava/lang/String;)V
 
-    return-object v14
+    return-object v2
 .end method
 
 .method public static getInstance()Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;
@@ -766,7 +745,7 @@
 
     const-string v2, " imageName ="
 
-    invoke-static {p1, p2, v1, v2}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v2}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -843,28 +822,28 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->sendCheckTimeoutTaskMessage()V
 
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object p2
 
     const-string v0, "shot_device_capture"
 
-    invoke-virtual {p2, v0}, LL3/n;->c(Ljava/lang/String;)J
+    invoke-virtual {p2, v0}, LN3/m;->c(Ljava/lang/String;)J
 
     invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageData;->getTimestamp()J
 
     move-result-wide v0
 
-    invoke-virtual {p0, v0, v1}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->getParallelTaskData(J)Laa/o;
+    invoke-virtual {p0, v0, v1}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->getParallelTaskData(J)Lca/n;
 
     move-result-object p2
 
     if-nez p2, :cond_0
 
-    return-void
+    goto/16 :goto_2
 
     :cond_0
-    iget-boolean v0, p2, Laa/o;->G:Z
+    iget-boolean v0, p2, Lca/n;->G:Z
 
     if-eqz v0, :cond_1
 
@@ -883,11 +862,11 @@
     return-void
 
     :cond_1
-    iget-wide v0, p2, Laa/o;->b0:J
+    iget-wide v0, p2, Lca/n;->b0:J
 
-    iget-object v2, p2, Laa/o;->W:Ljava/lang/String;
+    iget-object v2, p2, Lca/n;->W:Ljava/lang/String;
 
-    iget-wide v3, p2, Laa/o;->e:J
+    iget-wide v3, p2, Lca/n;->e:J
 
     invoke-static {v0, v1, v2, v3, v4}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->notifyDataReady(JLjava/lang/String;J)V
 
@@ -913,7 +892,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LC9/e;->h(Landroid/media/Image;)[B
+    invoke-static {v0}, LD9/e;->h(Landroid/media/Image;)[B
 
     move-result-object v0
 
@@ -921,7 +900,7 @@
 
     const/4 v1, 0x2
 
-    invoke-virtual {p2, v1, v0}, Laa/o;->a(I[B)V
+    invoke-virtual {p2, v1, v0}, Lca/n;->a(I[B)V
 
     invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageData;->getDepthImage()Landroid/media/Image;
 
@@ -950,7 +929,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LC9/e;->h(Landroid/media/Image;)[B
+    invoke-static {v0}, LD9/e;->h(Landroid/media/Image;)[B
 
     move-result-object v0
 
@@ -972,7 +951,7 @@
 
     const/4 v3, 0x3
 
-    invoke-static {v1, v2, v3}, LA/T;->k(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v1, v2, v3}, LA2/l;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1005,7 +984,7 @@
 
     move-result-object v0
 
-    iput-object v0, p2, Laa/o;->K:Landroid/media/Image;
+    iput-object v0, p2, Lca/n;->K:Landroid/media/Image;
 
     :cond_4
     invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageData;->getReProcessImages()Landroid/util/SparseArray;
@@ -1025,9 +1004,9 @@
 
     move-result v1
 
-    iget-object v2, p2, Laa/o;->r:Laa/p;
+    iget-object v2, p2, Lca/n;->r:Lca/o;
 
-    iget-boolean v2, v2, Laa/p;->a:Z
+    iget-boolean v2, v2, Lca/o;->a:Z
 
     if-eqz v2, :cond_5
 
@@ -1039,7 +1018,7 @@
 
     check-cast v2, Landroid/media/Image;
 
-    invoke-direct {p0, v2, p2, v1}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->postCvWaterMark(Landroid/media/Image;Laa/o;I)V
+    invoke-direct {p0, v2, p2, v1}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->postCvWaterMark(Landroid/media/Image;Lca/n;I)V
 
     goto :goto_1
 
@@ -1061,7 +1040,7 @@
 
     move-result v2
 
-    invoke-direct {p0, p2, v1, v2}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->doJpeg(Laa/o;Landroid/media/Image;I)V
+    invoke-direct {p0, p2, v1, v2}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->doJpeg(Lca/n;Landroid/media/Image;I)V
 
     :cond_7
     :goto_1
@@ -1070,6 +1049,7 @@
     goto :goto_0
 
     :cond_8
+    :goto_2
     return-void
 .end method
 
@@ -1120,13 +1100,13 @@
 
     invoke-static {v3, v2}, Lcom/android/camera/log/LogK;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0, v0, v1}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->getParallelTaskData(J)Laa/o;
+    invoke-virtual {p0, v0, v1}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->getParallelTaskData(J)Lca/n;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0, p2, p1}, Laa/o;->a(I[B)V
+    invoke-virtual {p0, p2, p1}, Lca/n;->a(I[B)V
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1146,7 +1126,7 @@
 
     const-string p1, "RAW"
 
-    invoke-static {p0, p1}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->notifyFinish(Laa/o;Ljava/lang/String;)V
+    invoke-static {p0, p1}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->notifyFinish(Lca/n;Ljava/lang/String;)V
 
     :cond_0
     return-void
@@ -1168,10 +1148,10 @@
     return p0
 .end method
 
-.method private static synthetic lambda$getParallelTaskSize$0(Ljava/util/concurrent/atomic/AtomicInteger;Ljava/lang/Long;Laa/o;)V
+.method private static synthetic lambda$getParallelTaskSize$0(Ljava/util/concurrent/atomic/AtomicInteger;Ljava/lang/Long;Lca/n;)V
     .locals 0
 
-    invoke-virtual {p2}, Laa/o;->c()I
+    invoke-virtual {p2}, Lca/n;->c()I
 
     move-result p1
 
@@ -1180,24 +1160,24 @@
     return-void
 .end method
 
-.method private postCvWaterMark(Landroid/media/Image;Laa/o;I)V
+.method private postCvWaterMark(Landroid/media/Image;Lca/n;I)V
     .locals 4
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v0
 
-    invoke-static {}, LC9/e;->j()Z
+    invoke-static {}, LD9/e;->j()Z
 
     move-result v2
 
-    invoke-static {p1, v2}, LC9/e;->g(Landroid/media/Image;Z)[B
+    invoke-static {p1, v2}, LD9/e;->g(Landroid/media/Image;Z)[B
 
     move-result-object v2
 
     const-string v3, ""
 
-    invoke-static {p3, v3}, LA/T;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v3}, LM4/w;->g(ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -1211,7 +1191,7 @@
 
     const-string v3, "ms"
 
-    invoke-static {v0, v1, v3, p1}, LA/X;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v1, v3, p1}, LC/L;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1223,7 +1203,7 @@
 
     invoke-static {v3, p1, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-boolean v0, p2, Laa/o;->C:Z
+    iput-boolean v0, p2, Lca/n;->C:Z
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -1239,7 +1219,7 @@
 
     invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-wide v0, p2, Laa/o;->e:J
+    iget-wide v0, p2, Lca/n;->e:J
 
     invoke-virtual {p1, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
@@ -1253,13 +1233,13 @@
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-wide v0, p2, Laa/o;->e:J
+    iget-wide v0, p2, Lca/n;->e:J
 
     invoke-virtual {p1, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     sget-object p2, Ljava/io/File;->separator:Ljava/lang/String;
 
-    invoke-static {p1, p2, p3}, LA/T;->k(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p1, p2, p3}, LA2/l;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1285,9 +1265,7 @@
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageData;
-
-    move-object v1, v0
+    new-instance v1, Lcom/xiaomi/camera/mivi/mtk/OfflineImageData;
 
     move-wide v2, p1
 
@@ -1299,13 +1277,13 @@
 
     iget-object p0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mCaptureDataArray:Landroid/util/LongSparseArray;
 
-    invoke-virtual {p0, p1, p2, v0}, Landroid/util/LongSparseArray;->append(JLjava/lang/Object;)V
+    invoke-virtual {p0, v2, v3, v1}, Landroid/util/LongSparseArray;->append(JLjava/lang/Object;)V
 
     :cond_0
     return-void
 .end method
 
-.method public getParallelTaskData(J)Laa/o;
+.method public getParallelTaskData(J)Lca/n;
     .locals 3
 
     iget-object v0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mTaskLock:Ljava/lang/Object;
@@ -1323,7 +1301,7 @@
 
     move-result-object p0
 
-    check-cast p0, Laa/o;
+    check-cast p0, Lca/n;
 
     monitor-exit v0
     :try_end_0
@@ -1337,13 +1315,13 @@
 
     const-string v2, " is null.caller:"
 
-    invoke-static {p1, p2, v1, v2}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v2}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
     const/4 v2, 0x3
 
-    invoke-static {v2, v1}, LA/Q;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v2, v1}, LAc/N;->d(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1405,9 +1383,9 @@
     :try_start_0
     iget-object v3, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mParallelTaskHashMap:Ljava/util/HashMap;
 
-    new-instance v4, Lcom/xiaomi/camera/mivi/mtk/c;
+    new-instance v4, Lcom/xiaomi/camera/mivi/mtk/d;
 
-    invoke-direct {v4, v1}, Lcom/xiaomi/camera/mivi/mtk/c;-><init>(Ljava/util/concurrent/atomic/AtomicInteger;)V
+    invoke-direct {v4, v1}, Lcom/xiaomi/camera/mivi/mtk/d;-><init>(Ljava/util/concurrent/atomic/AtomicInteger;)V
 
     invoke-virtual {v3, v4}, Ljava/util/HashMap;->forEach(Ljava/util/function/BiConsumer;)V
 
@@ -1458,15 +1436,13 @@
 .end method
 
 .method public declared-synchronized join(Landroid/hardware/camera2/TotalCaptureResult;JLjava/lang/String;JZ)V
-    .locals 12
-
-    move-object v10, p0
+    .locals 10
 
     monitor-enter p0
 
     .line 1
     :try_start_0
-    iget-object v0, v10, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mWorkThread:Landroid/os/HandlerThread;
+    iget-object v0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mWorkThread:Landroid/os/HandlerThread;
 
     invoke-virtual {v0}, Ljava/lang/Thread;->isAlive()Z
 
@@ -1474,7 +1450,7 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, v10, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mHandler:Landroid/os/Handler;
+    iget-object v0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mHandler:Landroid/os/Handler;
 
     if-eqz v0, :cond_0
 
@@ -1484,6 +1460,8 @@
 
     :catchall_0
     move-exception v0
+
+    move-object p1, v0
 
     goto :goto_1
 
@@ -1496,27 +1474,25 @@
     invoke-direct {p0, v0, v1}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->assertCondition(ZLjava/lang/String;)V
 
     .line 2
-    iget-object v0, v10, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mHandler:Landroid/os/Handler;
+    iget-object v0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mHandler:Landroid/os/Handler;
 
-    new-instance v11, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$2;
-
-    move-object v1, v11
+    new-instance v1, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$2;
 
     move-object v2, p0
 
+    move-object v5, p1
+
     move-wide v3, p2
 
-    move-object v5, p1
+    move-object v7, p4
+
+    move-wide v8, p5
 
     move/from16 v6, p7
 
-    move-object/from16 v7, p4
-
-    move-wide/from16 v8, p5
-
     invoke-direct/range {v1 .. v9}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$2;-><init>(Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;JLandroid/hardware/camera2/TotalCaptureResult;ZLjava/lang/String;J)V
 
-    invoke-virtual {v0, v11}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1531,16 +1507,14 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    throw v0
+    throw p1
 .end method
 
 .method public join(Landroid/media/Image;ILjava/lang/String;JZ)V
-    .locals 10
-
-    move-object v1, p0
+    .locals 9
 
     .line 4
-    iget-object v0, v1, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mWorkThread:Landroid/os/HandlerThread;
+    iget-object v0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mWorkThread:Landroid/os/HandlerThread;
 
     invoke-virtual {v0}, Ljava/lang/Thread;->isAlive()Z
 
@@ -1548,7 +1522,7 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, v1, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mHandler:Landroid/os/Handler;
+    iget-object v0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mHandler:Landroid/os/Handler;
 
     if-eqz v0, :cond_0
 
@@ -1560,37 +1534,35 @@
     const/4 v0, 0x0
 
     :goto_0
-    const-string v2, "Thread already died!"
+    const-string v1, "Thread already died!"
 
-    invoke-direct {p0, v0, v2}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->assertCondition(ZLjava/lang/String;)V
+    invoke-direct {p0, v0, v1}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->assertCondition(ZLjava/lang/String;)V
 
     .line 5
-    iget-object v8, v1, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mHandler:Landroid/os/Handler;
+    iget-object v0, p0, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;->mHandler:Landroid/os/Handler;
 
-    new-instance v9, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$3;
+    new-instance v1, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$3;
 
-    move-object v0, v9
+    move-object v2, p0
 
-    move-object v1, p0
+    move-object v3, p1
 
-    move-object v2, p1
+    move v4, p2
 
-    move v3, p2
+    move-object v6, p3
 
-    move/from16 v4, p6
+    move-wide v7, p4
 
-    move-object v5, p3
+    move v5, p6
 
-    move-wide v6, p4
+    invoke-direct/range {v1 .. v8}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$3;-><init>(Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;Landroid/media/Image;IZLjava/lang/String;J)V
 
-    invoke-direct/range {v0 .. v7}, Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper$3;-><init>(Lcom/xiaomi/camera/mivi/mtk/OfflineImageDataZipper;Landroid/media/Image;IZLjava/lang/String;J)V
-
-    invoke-virtual {v8, v9}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
 
-.method public putParallelTaskData(JLaa/o;)V
+.method public putParallelTaskData(JLca/n;)V
     .locals 5
 
     const-string v0, "putParallelTaskData : timestamp = "
@@ -1665,7 +1637,7 @@
 
     invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-wide p1, p3, Laa/o;->e:J
+    iget-wide p1, p3, Lca/n;->e:J
 
     invoke-virtual {v3, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
@@ -1790,7 +1762,7 @@
 
     const-string v2, " size ="
 
-    invoke-static {p1, p2, v1, v2}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v2}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 

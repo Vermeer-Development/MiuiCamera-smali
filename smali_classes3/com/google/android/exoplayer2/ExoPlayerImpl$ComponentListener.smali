@@ -581,11 +581,11 @@
 
     move-result-object p0
 
-    new-instance p1, LA/l2;
+    new-instance p1, LC/g2;
 
-    const/4 p2, 0x6
+    const/16 p2, 0xc
 
-    invoke-direct {p1, p2}, LA/l2;-><init>(I)V
+    invoke-direct {p1, p2}, LC/g2;-><init>(I)V
 
     const/16 p2, 0x1a
 

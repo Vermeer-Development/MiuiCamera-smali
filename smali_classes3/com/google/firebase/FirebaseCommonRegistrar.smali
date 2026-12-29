@@ -220,12 +220,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, ""
 
-    :goto_0
     return-object p0
 .end method
 
@@ -344,11 +343,11 @@
 
     invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v0, LA/c0;
+    new-instance v0, LAc/u;
 
-    const/16 v1, 0x13
+    const/16 v1, 0xc
 
-    invoke-direct {v0, v1}, LA/c0;-><init>(I)V
+    invoke-direct {v0, v1}, LAc/u;-><init>(I)V
 
     const-string v1, "android-target-sdk"
 
@@ -358,11 +357,11 @@
 
     invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v0, LA/P2;
+    new-instance v0, LM4/w;
 
-    const/16 v1, 0xb
+    const/16 v1, 0x10
 
-    invoke-direct {v0, v1}, LA/P2;-><init>(I)V
+    invoke-direct {v0, v1}, LM4/w;-><init>(I)V
 
     const-string v1, "android-min-sdk"
 
@@ -372,11 +371,11 @@
 
     invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v0, Landroidx/appcompat/app/h;
+    new-instance v0, LL8/f;
 
-    const/16 v1, 0xd
+    const/4 v1, 0x5
 
-    invoke-direct {v0, v1}, Landroidx/appcompat/app/h;-><init>(I)V
+    invoke-direct {v0, v1}, LL8/f;-><init>(I)V
 
     const-string v1, "android-platform"
 
@@ -386,11 +385,11 @@
 
     invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v0, LA/y3;
+    new-instance v0, LC/P;
 
     const/16 v1, 0xe
 
-    invoke-direct {v0, v1}, LA/y3;-><init>(I)V
+    invoke-direct {v0, v1}, LC/P;-><init>(I)V
 
     const-string v1, "android-installer"
 

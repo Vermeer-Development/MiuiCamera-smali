@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/transition/TransitionKt;->doOnEnd(Landroid/transition/Transition;Lzf/l;)Landroid/transition/Transition$TransitionListener;
+    value = Landroidx/core/transition/TransitionKt;->doOnEnd(Landroid/transition/Transition;LCf/l;)Landroid/transition/Transition$TransitionListener;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -25,7 +25,7 @@
         "Landroid/transition/Transition$TransitionListener;",
         "Landroid/transition/Transition;",
         "transition",
-        "Lkf/A;",
+        "Lnf/x;",
         "onTransitionEnd",
         "(Landroid/transition/Transition;)V",
         "onTransitionResume",
@@ -45,14 +45,14 @@
 
 
 # instance fields
-.field final synthetic $onEnd:Lzf/l;
+.field final synthetic $onEnd:LCf/l;
 
 
 # direct methods
-.method public constructor <init>(Lzf/l;)V
+.method public constructor <init>(LCf/l;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/core/transition/TransitionKt$doOnEnd$$inlined$addListener$default$1;->$onEnd:Lzf/l;
+    iput-object p1, p0, Landroidx/core/transition/TransitionKt$doOnEnd$$inlined$addListener$default$1;->$onEnd:LCf/l;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -70,9 +70,9 @@
 .method public onTransitionEnd(Landroid/transition/Transition;)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/core/transition/TransitionKt$doOnEnd$$inlined$addListener$default$1;->$onEnd:Lzf/l;
+    iget-object p0, p0, Landroidx/core/transition/TransitionKt$doOnEnd$$inlined$addListener$default$1;->$onEnd:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

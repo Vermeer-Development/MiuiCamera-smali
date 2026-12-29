@@ -14,11 +14,11 @@
 
 .field public final h:Z
 
-.field public i:LJi/f;
+.field public i:LNi/f;
 
 .field public j:Landroid/view/View;
 
-.field public k:LA/r0;
+.field public k:LC/N;
 
 .field public l:Landroid/widget/CompoundButton;
 
@@ -33,11 +33,11 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 1
 
-    sget v0, LJi/t;->radioButtonPreferenceStyle:I
+    sget v0, LNi/t;->radioButtonPreferenceStyle:I
 
     invoke-direct {p0, p1, p2, v0}, Landroidx/preference/CheckBoxPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    invoke-virtual {p0, p2}, Lmiuix/preference/BaseCheckBoxPreference;->h(Landroid/util/AttributeSet;)V
+    invoke-virtual {p0, p2}, Lmiuix/preference/BaseCheckBoxPreference;->g(Landroid/util/AttributeSet;)V
 
     const/4 p1, 0x1
 
@@ -57,13 +57,13 @@
 .method public final callChangeListener(Ljava/lang/Object;)Z
     .locals 3
 
-    iget-object v0, p0, Lmiuix/preference/RadioButtonPreference;->i:LJi/f;
+    iget-object v0, p0, Lmiuix/preference/RadioButtonPreference;->i:LNi/f;
 
     const/4 v1, 0x1
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0, p0, p1}, LJi/f;->a(Lmiuix/preference/BaseCheckBoxPreference;Ljava/lang/Object;)Z
+    invoke-interface {v0, p0, p1}, LNi/f;->a(Lmiuix/preference/BaseCheckBoxPreference;Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -119,11 +119,11 @@
     :cond_0
     iput-boolean v1, p0, Lmiuix/preference/RadioButtonPreference;->m:Z
 
-    iget-object v0, p0, Lmiuix/preference/RadioButtonPreference;->i:LJi/f;
+    iget-object v0, p0, Lmiuix/preference/RadioButtonPreference;->i:LNi/f;
 
     if-eqz v0, :cond_1
 
-    invoke-interface {v0, p0}, LJi/f;->b(Lmiuix/preference/BaseCheckBoxPreference;)V
+    invoke-interface {v0, p0}, LNi/f;->b(Lmiuix/preference/BaseCheckBoxPreference;)V
 
     :cond_1
     return-void
@@ -146,18 +146,17 @@
 
     if-eqz v0, :cond_0
 
-    sget v0, LJi/y;->miuix_preference_flexible_radiobutton:I
+    sget v0, LNi/y;->miuix_preference_flexible_radiobutton:I
 
     invoke-virtual {p0, v0}, Landroidx/preference/Preference;->setLayoutResource(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    sget v0, LJi/y;->miuix_preference_radiobutton_two_state_background_flexible:I
+    sget v0, LNi/y;->miuix_preference_radiobutton_two_state_background_flexible:I
 
     invoke-virtual {p0, v0}, Landroidx/preference/Preference;->setLayoutResource(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -316,13 +315,13 @@
 
     invoke-virtual {v4}, Landroid/graphics/drawable/AnimatedVectorDrawable;->start()V
 
-    new-instance v3, LA/r0;
+    new-instance v3, LC/N;
 
     const/16 v5, 0x8
 
-    invoke-direct {v3, v4, v5}, LA/r0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, v4, v5}, LC/N;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v3, p0, Lmiuix/preference/RadioButtonPreference;->k:LA/r0;
+    iput-object v3, p0, Lmiuix/preference/RadioButtonPreference;->k:LC/N;
 
     invoke-virtual {v2, v3}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -356,9 +355,9 @@
     invoke-virtual {v1, v2}, Landroid/view/View;->setImportantForAccessibility(I)V
 
     :cond_9
-    new-instance v1, LJi/C;
+    new-instance v1, LNi/C;
 
-    invoke-direct {v1, p0, v0}, LJi/C;-><init>(Lmiuix/preference/RadioButtonPreference;Landroid/view/View;)V
+    invoke-direct {v1, p0, v0}, LNi/C;-><init>(Lmiuix/preference/RadioButtonPreference;Landroid/view/View;)V
 
     invoke-static {p1, v1}, Landroidx/core/view/ViewCompat;->setAccessibilityDelegate(Landroid/view/View;Landroidx/core/view/AccessibilityDelegateCompat;)V
 
@@ -439,14 +438,14 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v2, p0, Lmiuix/preference/RadioButtonPreference;->k:LA/r0;
+    iget-object v2, p0, Lmiuix/preference/RadioButtonPreference;->k:LC/N;
 
     invoke-virtual {v0, v2}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     iput-object v1, p0, Lmiuix/preference/RadioButtonPreference;->l:Landroid/widget/CompoundButton;
 
     :cond_1
-    iput-object v1, p0, Lmiuix/preference/RadioButtonPreference;->k:LA/r0;
+    iput-object v1, p0, Lmiuix/preference/RadioButtonPreference;->k:LC/N;
 
     return-void
 .end method

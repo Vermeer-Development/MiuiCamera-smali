@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="hs3" parent="@style/hoe">
-        <item name="android:textAppearance">@style/hd0</item>
-        <item name="android:textColor">?xz</item>
+    <style name="hs_" parent="@style/hol">
+        <item name="android:textAppearance">@style/hd7</item>
+        <item name="android:textColor">?y0</item>
         <item name="android:gravity">center</item>
-        <item name="android:fontFamily">@string/g41</item>
+        <item name="android:fontFamily">@string/g48</item>
         <item name="android:breakStrategy">balanced</item>
     </style>
 </resources>

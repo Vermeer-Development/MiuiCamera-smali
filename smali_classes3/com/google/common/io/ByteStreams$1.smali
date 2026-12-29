@@ -55,5 +55,12 @@
     .line 3
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
+    add-int/2addr p3, p2
+
+    .line 4
+    array-length p0, p1
+
+    invoke-static {p2, p3, p0}, Lcom/google/common/base/Preconditions;->checkPositionIndexes(III)V
+
     return-void
 .end method

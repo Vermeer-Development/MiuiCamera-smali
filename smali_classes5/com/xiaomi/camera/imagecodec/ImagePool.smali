@@ -343,11 +343,11 @@
 .end method
 
 .method private createImageQueue(Lcom/xiaomi/camera/imagecodec/ImagePool$ImageFormat;Z)Lcom/xiaomi/camera/imagecodec/ImageQueue;
-    .locals 8
+    .locals 7
 
     const-string v0, "Too much("
 
-    new-instance v7, Lcom/xiaomi/camera/imagecodec/ImageQueue;
+    new-instance v1, Lcom/xiaomi/camera/imagecodec/ImageQueue;
 
     iget-object v3, p0, Lcom/xiaomi/camera/imagecodec/ImagePool;->mImageReaderHandler:Landroid/os/Handler;
 
@@ -357,36 +357,34 @@
 
     iget v6, p0, Lcom/xiaomi/camera/imagecodec/ImagePool;->sMaxDequeueImageCount:I
 
-    move-object v1, v7
-
     move-object v2, p1
 
     invoke-direct/range {v1 .. v6}, Lcom/xiaomi/camera/imagecodec/ImageQueue;-><init>(Lcom/xiaomi/camera/imagecodec/ImagePool$ImageFormat;Landroid/os/Handler;Landroid/os/Handler;II)V
 
     if-eqz p2, :cond_1
 
-    iget-object p2, p0, Lcom/xiaomi/camera/imagecodec/ImagePool;->mImageQueueLock:Ljava/lang/Object;
+    iget-object p1, p0, Lcom/xiaomi/camera/imagecodec/ImagePool;->mImageQueueLock:Ljava/lang/Object;
 
-    monitor-enter p2
+    monitor-enter p1
 
     :try_start_0
-    iget-object v1, p0, Lcom/xiaomi/camera/imagecodec/ImagePool;->mImageQueueMap:Ljava/util/Map;
+    iget-object p2, p0, Lcom/xiaomi/camera/imagecodec/ImagePool;->mImageQueueMap:Ljava/util/Map;
 
-    invoke-interface {v1, p1, v7}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object p1, p0, Lcom/xiaomi/camera/imagecodec/ImagePool;->mImageQueueMap:Ljava/util/Map;
+    iget-object p2, p0, Lcom/xiaomi/camera/imagecodec/ImagePool;->mImageQueueMap:Ljava/util/Map;
 
-    invoke-interface {p1}, Ljava/util/Map;->size()I
+    invoke-interface {p2}, Ljava/util/Map;->size()I
 
-    move-result p1
+    move-result p2
 
-    const/16 v1, 0xa
+    const/16 v2, 0xa
 
-    if-le p1, v1, :cond_0
+    if-le p2, v2, :cond_0
 
-    iget-object p1, p0, Lcom/xiaomi/camera/imagecodec/ImagePool;->TAG:Ljava/lang/String;
+    iget-object p2, p0, Lcom/xiaomi/camera/imagecodec/ImagePool;->TAG:Ljava/lang/String;
 
-    sget-object v1, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+    sget-object v2, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
     iget-object p0, p0, Lcom/xiaomi/camera/imagecodec/ImagePool;->mImageQueueMap:Ljava/util/Map;
 
@@ -394,45 +392,46 @@
 
     move-result p0
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     const-string p0, ") ImageQueue are created"
 
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {p1, p0}, Lcom/xiaomi/engine/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {p2, p0}, Lcom/xiaomi/engine/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
     :cond_0
     :goto_0
-    monitor-exit p2
+    monitor-exit p1
 
-    goto :goto_2
+    return-object v1
 
     :goto_1
-    monitor-exit p2
+    monitor-exit p1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     throw p0
 
     :cond_1
-    :goto_2
-    return-object v7
+    return-object v1
 .end method
 
 .method private getAcquiredImageCountLocked(Lcom/xiaomi/camera/imagecodec/ImagePool$ImageFormat;)I
@@ -579,7 +578,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p2
 
     :catch_0
     const-string p2, "ImagePool"
@@ -590,10 +589,9 @@
 
     invoke-static {p0, p1}, Landroid/media/ImageWriter;->newInstance(Landroid/view/Surface;I)Landroid/media/ImageWriter;
 
-    move-result-object p2
+    move-result-object p0
 
-    :goto_0
-    return-object p2
+    return-object p0
 .end method
 
 .method private needTrimPoolBuffer()Z
@@ -1132,11 +1130,11 @@
 
     goto :goto_0
 
-    .line 6
     :cond_1
-    monitor-exit v0
-
     const/4 p0, 0x0
+
+    .line 6
+    monitor-exit v0
 
     return-object p0
 
@@ -1189,7 +1187,7 @@
     const-string v2, " and format "
 
     .line 12
-    invoke-static {p2, p3, v0, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p3, v0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
@@ -1427,7 +1425,7 @@
     const-string v0, ") should not be larger than 64"
 
     .line 5
-    invoke-static {p1, p1, p2, p3, v0}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p1, p2, p3, v0}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1484,7 +1482,7 @@
     const-string v2, " size="
 
     .line 13
-    invoke-static {p1, p2, v1, v0, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v0, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 

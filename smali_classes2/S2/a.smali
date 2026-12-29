@@ -1,57 +1,85 @@
-.class public final LS2/a;
-.super Ljava/lang/Object;
+.class public final enum LS2/a;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
 
 # annotations
-.annotation system Ldalvik/annotation/MemberClasses;
+.annotation system Ldalvik/annotation/Signature;
     value = {
-        LS2/a$b;,
-        LS2/a$a;,
-        LS2/a$c;
+        "Ljava/lang/Enum<",
+        "LS2/a;",
+        ">;"
     }
 .end annotation
 
 
-# instance fields
-.field public final a:Ljava/util/concurrent/PriorityBlockingQueue;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/concurrent/PriorityBlockingQueue<",
-            "LS2/a$a;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public final b:Ljava/util/concurrent/atomic/AtomicInteger;
-
-.field public final c:I
-
-.field public final d:Ljava/util/concurrent/ThreadPoolExecutor;
+# static fields
+.field public static final synthetic a:[LS2/a;
 
 
 # direct methods
-.method public constructor <init>(ILjava/util/concurrent/ThreadPoolExecutor;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 4
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, LS2/a;
 
-    new-instance v0, Ljava/util/concurrent/PriorityBlockingQueue;
+    const-string v1, "KEYBOARD"
 
-    invoke-direct {v0}, Ljava/util/concurrent/PriorityBlockingQueue;-><init>()V
+    const/4 v2, 0x0
 
-    iput-object v0, p0, LS2/a;->a:Ljava/util/concurrent/PriorityBlockingQueue;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;
+    new-instance v1, LS2/a;
 
-    invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
+    const-string v2, "FONT"
 
-    iput-object v0, p0, LS2/a;->b:Ljava/util/concurrent/atomic/AtomicInteger;
+    const/4 v3, 0x1
 
-    iput-object p2, p0, LS2/a;->d:Ljava/util/concurrent/ThreadPoolExecutor;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    iput p1, p0, LS2/a;->c:I
+    filled-new-array {v0, v1}, [LS2/a;
+
+    move-result-object v0
+
+    sput-object v0, LS2/a;->a:[LS2/a;
+
+    invoke-static {v0}, LLg/n;->f([Ljava/lang/Enum;)Luf/b;
 
     return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public static valueOf(Ljava/lang/String;)LS2/a;
+    .locals 1
+
+    const-class v0, LS2/a;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, LS2/a;
+
+    return-object p0
+.end method
+
+.method public static values()[LS2/a;
+    .locals 1
+
+    sget-object v0, LS2/a;->a:[LS2/a;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [LS2/a;
+
+    return-object v0
 .end method

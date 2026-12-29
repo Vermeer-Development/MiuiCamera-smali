@@ -18,13 +18,11 @@
 .end method
 
 .method public static create(JJJ)Lcom/google/firebase/StartupTime;
-    .locals 8
+    .locals 7
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v7, Lcom/google/firebase/AutoValue_StartupTime;
-
-    move-object v0, v7
+    new-instance v0, Lcom/google/firebase/AutoValue_StartupTime;
 
     move-wide v1, p0
 
@@ -34,7 +32,7 @@
 
     invoke-direct/range {v0 .. v6}, Lcom/google/firebase/AutoValue_StartupTime;-><init>(JJJ)V
 
-    return-object v7
+    return-object v0
 .end method
 
 .method public static now()Lcom/google/firebase/StartupTime;

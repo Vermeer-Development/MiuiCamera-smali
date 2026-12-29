@@ -44,7 +44,7 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase;->b:Landroid/widget/LinearLayout;
 
-    invoke-interface {v0, v1}, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase$a;->e(Landroid/view/ViewGroup;)Landroid/widget/TextView;
+    invoke-interface {v0, v1}, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase$a;->b(Landroid/view/ViewGroup;)Landroid/widget/TextView;
 
     move-result-object v0
 
@@ -52,19 +52,19 @@
 
     invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(I)V
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
-    invoke-virtual {p1}, LY/a;->h()Z
+    invoke-virtual {p1}, La0/a;->h()Z
 
     move-result p1
 
     iget-object v0, p0, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenu2;->e:Landroid/widget/TextView;
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
     const v2, 0x7f06093b
 
-    invoke-virtual {v1, v2, p1}, LY/d;->a(IZ)I
+    invoke-virtual {v1, v2, p1}, La0/d;->a(IZ)I
 
     move-result v1
 
@@ -76,13 +76,13 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setClickable(Z)V
 
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result v0
 
@@ -119,7 +119,7 @@
 
     const v0, 0x7f15028f
 
-    invoke-static {p1, v0}, LY/d;->e(Landroid/widget/TextView;I)V
+    invoke-static {p1, v0}, La0/d;->e(Landroid/widget/TextView;I)V
 
     goto :goto_0
 
@@ -128,7 +128,7 @@
 
     const v0, 0x7f15028c
 
-    invoke-static {p1, v0}, LY/d;->e(Landroid/widget/TextView;I)V
+    invoke-static {p1, v0}, La0/d;->e(Landroid/widget/TextView;I)V
 
     :goto_0
     iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -237,7 +237,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenu2;->e:Landroid/widget/TextView;
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -270,7 +270,7 @@
 
     check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p2
 
@@ -282,7 +282,7 @@
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    sget v0, Ls0/e;->f:I
+    sget v0, Lu0/d;->f:I
 
     div-int/lit8 v0, v0, 0x2
 
@@ -328,7 +328,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenu2;->e:Landroid/widget/TextView;
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -401,19 +401,19 @@
 
     iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result v4
 
     if-eqz v4, :cond_0
 
-    sget-boolean v4, LG7/b;->i:Z
+    sget-boolean v4, LI7/c;->i:Z
 
-    sget-object v4, LG7/b$b;->a:LG7/b;
+    sget-object v4, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-boolean v4, LG7/c;->c:Z
+    sget-boolean v4, LI7/d;->c:Z
 
     if-eqz v4, :cond_0
 
@@ -429,7 +429,7 @@
 
     const v4, 0x7f070159
 
-    invoke-static {v0, v4}, Lr5/a;->c(Landroid/content/Context;I)I
+    invoke-static {v0, v4}, Lt5/a;->c(Landroid/content/Context;I)I
 
     move-result v0
 
@@ -443,7 +443,7 @@
 
     const v0, 0x7f07045c
 
-    invoke-static {p1, v0}, Lr5/a;->e(Landroid/content/Context;I)I
+    invoke-static {p1, v0}, Lt5/a;->e(Landroid/content/Context;I)I
 
     move-result p1
 
@@ -452,17 +452,17 @@
     goto :goto_2
 
     :cond_0
-    invoke-static {}, Ls0/b;->d()Z
+    invoke-static {}, Lu0/b;->d()Z
 
     move-result p1
 
     if-eqz p1, :cond_2
 
-    sget-boolean p1, Ls0/e;->n:Z
+    sget-boolean p1, Lu0/d;->n:Z
 
     if-eqz p1, :cond_1
 
-    invoke-static {v2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -475,7 +475,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {v2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -486,7 +486,7 @@
     iput p1, p2, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
     :goto_0
-    invoke-static {v3}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v3}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -511,7 +511,7 @@
 
     iput v1, p2, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    sget-boolean p1, Ls0/e;->n:Z
+    sget-boolean p1, Lu0/d;->n:Z
 
     const v1, 0x7f0701d8
 
@@ -527,7 +527,7 @@
 
     iput p1, p2, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    invoke-static {v3}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v3}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -550,7 +550,7 @@
 
     const/4 p1, 0x4
 
-    invoke-static {p1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -582,25 +582,25 @@
 
     iput p1, p2, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result p1
 
     if-nez p1, :cond_5
 
-    sget-boolean p1, Ls0/e;->n:Z
+    sget-boolean p1, Lu0/d;->n:Z
 
     if-eqz p1, :cond_4
 
     iget-object p1, p0, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenu2;->e:Landroid/widget/TextView;
 
-    invoke-static {v2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
     iget p2, p2, Landroid/graphics/Rect;->top:I
 
-    invoke-static {v3}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v3}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -615,13 +615,13 @@
     :cond_4
     iget-object p1, p0, Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenu2;->e:Landroid/widget/TextView;
 
-    invoke-static {v2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
     iget p2, p2, Landroid/graphics/Rect;->left:I
 
-    invoke-static {v3}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v3}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 

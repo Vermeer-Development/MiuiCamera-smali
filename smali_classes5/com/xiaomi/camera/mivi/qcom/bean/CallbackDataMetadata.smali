@@ -37,7 +37,7 @@
 
     const-string v0, "callbackdata metadata = "
 
-    invoke-static {v0, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -53,11 +53,9 @@
 
     move-result v0
 
-    const/4 v2, 0x0
-
     if-eqz v0, :cond_0
 
-    return-object v2
+    goto :goto_2
 
     :cond_0
     const-string v0, "\\,"
@@ -132,7 +130,9 @@
 
     :cond_5
     :goto_2
-    return-object v2
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
 

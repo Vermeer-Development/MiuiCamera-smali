@@ -28,7 +28,7 @@
         "out",
         "<init>",
         "(IZLokio/Buffer;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "clearDynamicTable",
         "()V",
         "bytesToRecover",
@@ -231,7 +231,7 @@
 
     invoke-direct {p0}, Lokhttp3/internal/http2/Hpack$Writer;->clearDynamicTable()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sub-int/2addr v1, v0
@@ -239,7 +239,6 @@
     invoke-direct {p0, v1}, Lokhttp3/internal/http2/Hpack$Writer;->evictToRecoverBytes(I)I
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -250,7 +249,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, LFg/C;->l([Ljava/lang/Object;LG1/n;)V
+    invoke-static {v0, v1}, LIg/u;->x([Ljava/lang/Object;LEg/o;)V
 
     iget-object v0, p0, Lokhttp3/internal/http2/Hpack$Writer;->dynamicTable:[Lokhttp3/internal/http2/Header;
 
@@ -538,7 +537,7 @@
 
     invoke-virtual {p0, p1}, Lokio/Buffer;->write(Lokio/ByteString;)Lokio/Buffer;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Lokio/ByteString;->size()I
@@ -553,7 +552,6 @@
 
     invoke-virtual {p0, p1}, Lokio/Buffer;->write(Lokio/ByteString;)Lokio/Buffer;
 
-    :goto_0
     return-void
 .end method
 

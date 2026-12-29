@@ -1,0 +1,180 @@
+.class public final synthetic Lh2/c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/util/function/Consumer;
+
+
+# instance fields
+.field public final synthetic a:I
+
+
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    iput p1, p0, Lh2/c;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 3
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x2
+
+    const/4 v2, 0x0
+
+    iget p0, p0, Lh2/c;->a:I
+
+    packed-switch p0, :pswitch_data_0
+
+    check-cast p1, LX3/d0;
+
+    const/4 p0, 0x3
+
+    const/16 v0, 0x16
+
+    invoke-static {v0, v2, p0}, LAc/N;->i(III)Lq3/t;
+
+    move-result-object p0
+
+    new-instance v0, Lq3/B;
+
+    invoke-direct {v0}, Lq3/B;-><init>()V
+
+    iput-object v0, p0, Lq3/t;->c:Lq3/h;
+
+    invoke-interface {p1, p0}, LX3/d0;->Qa(Lq3/t;)V
+
+    return-void
+
+    :pswitch_0
+    check-cast p1, Landroid/animation/Animator;
+
+    sget p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->u0:I
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p1}, Landroid/animation/Animator;->cancel()V
+
+    invoke-virtual {p1}, Landroid/animation/Animator;->removeAllListeners()V
+
+    :cond_0
+    return-void
+
+    :pswitch_1
+    check-cast p1, LX3/f1;
+
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, Lcom/android/camera/features/mode/cinematic/i;
+
+    const/16 v1, 0x1c
+
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    invoke-interface {p1, v2, v2}, LX3/f1;->alertFlashFrontAdjustSwitchLayout(ZZ)V
+
+    return-void
+
+    :pswitch_2
+    check-cast p1, LX3/m1;
+
+    const/4 p0, 0x7
+
+    invoke-interface {p1, v1, p0}, LZ3/a;->dismiss(II)Z
+
+    return-void
+
+    :pswitch_3
+    check-cast p1, LX3/d;
+
+    invoke-interface {p1, v2}, LX3/d;->Vc(Z)V
+
+    return-void
+
+    :pswitch_4
+    check-cast p1, LX3/d0;
+
+    sget-object p0, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->q:Ljava/util/LinkedList;
+
+    invoke-interface {p1, v1}, LX3/d0;->C9(I)Ljava/util/List;
+
+    move-result-object p0
+
+    const/16 v2, 0xf2
+
+    invoke-static {v2, p0}, LX3/d0;->ni(ILjava/util/List;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_1
+
+    invoke-interface {p1, v1, v2, v0}, LX3/d0;->mb(III)V
+
+    :cond_1
+    return-void
+
+    :pswitch_5
+    check-cast p1, Lnd/g;
+
+    invoke-interface {p1, v0}, Lnd/g;->Hh(Z)V
+
+    return-void
+
+    :pswitch_6
+    check-cast p1, LX3/n1;
+
+    invoke-interface {p1}, LX3/n1;->refreshData()V
+
+    return-void
+
+    :pswitch_7
+    check-cast p1, Lgd/f;
+
+    invoke-interface {p1, v2}, Lgd/f;->k0(Z)V
+
+    return-void
+
+    :pswitch_8
+    check-cast p1, LX3/f1;
+
+    const/16 p0, 0x8
+
+    invoke-interface {p1, p0, v2}, LX3/f1;->alertTopMasterMusicHint(IZ)V
+
+    return-void
+
+    :pswitch_9
+    check-cast p1, LX3/o0;
+
+    invoke-interface {p1}, LX3/o0;->wg()V
+
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

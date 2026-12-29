@@ -95,13 +95,13 @@
 
     move-result-object v2
 
-    invoke-interface {v2}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LSg/B;
+    invoke-interface {v2}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LVg/B;
 
     move-result-object v2
 
     iget-object v4, p0, Landroidx/work/impl/foreground/SystemForegroundDispatcher$1;->this$0:Landroidx/work/impl/foreground/SystemForegroundDispatcher;
 
-    invoke-static {v3, v0, v2, v4}, Landroidx/work/impl/constraints/WorkConstraintsTrackerKt;->listen(Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;LSg/B;Landroidx/work/impl/constraints/OnConstraintsStateChangedListener;)LSg/n0;
+    invoke-static {v3, v0, v2, v4}, Landroidx/work/impl/constraints/WorkConstraintsTrackerKt;->listen(Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;LVg/B;Landroidx/work/impl/constraints/OnConstraintsStateChangedListener;)LVg/l0;
 
     move-result-object v2
 
@@ -117,7 +117,7 @@
 
     monitor-exit v1
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -129,6 +129,5 @@
     throw p0
 
     :cond_0
-    :goto_0
     return-void
 .end method

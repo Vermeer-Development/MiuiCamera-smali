@@ -64,11 +64,11 @@
     iput-object v0, p0, Lcom/xiaomi/camera/mivi/AidlBGServiceClient;->mRetryCount:Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 4
-    new-instance v0, LA/B2;
+    new-instance v0, LB2/k;
 
-    const/16 v1, 0x15
+    const/16 v1, 0x1c
 
-    invoke-direct {v0, p0, v1}, LA/B2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LB2/k;-><init>(Ljava/lang/Object;I)V
 
     iput-object v0, p0, Lcom/xiaomi/camera/mivi/AidlBGServiceClient;->mServiceBindTask:Ljava/lang/Runnable;
 
@@ -144,7 +144,7 @@
 
     invoke-direct {p0}, Lcom/xiaomi/camera/mivi/AidlBGServiceClient;->reBindService()V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     new-instance v3, Ljava/lang/StringBuilder;
@@ -165,7 +165,7 @@
 
     sget v3, Lvendor/xiaomi/hardware/aidlbgservice/a$a;->a:I
 
-    sget-object v3, Lvendor/xiaomi/hardware/aidlbgservice/a;->b0:Ljava/lang/String;
+    sget-object v3, Lvendor/xiaomi/hardware/aidlbgservice/a;->a0:Ljava/lang/String;
 
     invoke-interface {v0, v3}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
 
@@ -203,7 +203,7 @@
 
     invoke-direct {p0}, Lcom/xiaomi/camera/mivi/AidlBGServiceClient;->reBindService()V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-direct {p0}, Lcom/xiaomi/camera/mivi/AidlBGServiceClient;->registerServiceDiedListener()V
@@ -220,7 +220,6 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -273,13 +272,13 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/xiaomi/camera/mivi/b;
+    new-instance v1, LC/d0;
 
-    const/4 v2, 0x0
+    const/16 v2, 0x17
 
-    invoke-direct {v1, p0, v2}, Lcom/xiaomi/camera/mivi/b;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, p0, v2}, LC/d0;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method
@@ -348,11 +347,11 @@
 
     iget-object v0, p0, Lcom/xiaomi/camera/mivi/AidlBGServiceClient;->mHandler:Landroid/os/Handler;
 
-    new-instance v1, LA/r0;
+    new-instance v1, LC/e0;
 
     const/16 v2, 0x18
 
-    invoke-direct {v1, p0, v2}, LA/r0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/e0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -393,11 +392,11 @@
 
     invoke-static {v0, p0, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Ll0/b;->b()Lo0/b;
+    invoke-static {}, Ln0/b;->b()Lq0/b;
 
     move-result-object p0
 
-    invoke-virtual {p0}, LFg/l;->r()Ljava/util/ArrayList;
+    invoke-virtual {p0}, LIg/k;->q()Ljava/util/ArrayList;
 
     move-result-object p0
 
@@ -416,9 +415,9 @@
 
     move-result-object v4
 
-    check-cast v4, Lm0/b;
+    check-cast v4, Lo0/b;
 
-    iget-wide v5, v4, Lm0/b;->r:J
+    iget-wide v5, v4, Lo0/b;->r:J
 
     cmp-long v5, v5, v2
 
@@ -432,7 +431,7 @@
 
     invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v2, v4, Lm0/b;->d:Ljava/lang/String;
+    iget-object v2, v4, Lo0/b;->d:Ljava/lang/String;
 
     invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -446,13 +445,13 @@
 
     new-instance p0, Ljava/io/File;
 
-    iget-object v1, v4, Lm0/b;->j:Ljava/lang/String;
+    iget-object v1, v4, Lo0/b;->j:Ljava/lang/String;
 
     invoke-direct {p0, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
     const-string v1, "{\"smallPicture\":\"true\",\"type\":\"mivi\",\"reason\":\"big picture does still not back to app\",\"imageName\":\"%s\"}"
 
-    invoke-static {p0, v1}, Ll4/A;->C(Ljava/io/File;Ljava/lang/String;)V
+    invoke-static {p0, v1}, Ln4/C;->C(Ljava/io/File;Ljava/lang/String;)V
 
     invoke-static {}, Lcom/xiaomi/camera/mivi/MIVISDKConfig;->getInstance()Lcom/xiaomi/camera/mivi/MIVISDKConfig;
 
@@ -462,11 +461,11 @@
 
     move-result-object p0
 
-    invoke-static {p0, v4}, Lq0/a;->c(Landroid/content/Context;Lm0/b;)V
+    invoke-static {p0, v4}, Ls0/a;->c(Landroid/content/Context;Lo0/b;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -474,7 +473,6 @@
     invoke-static {v0, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -664,11 +662,11 @@
     invoke-static {}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->clearAllParallelTaskDataAndSaveTaskByProviderDied()V
 
     :cond_0
-    invoke-static {}, Ll4/B;->b()Ll4/B;
+    invoke-static {}, Ln4/D;->b()Ln4/D;
 
     move-result-object p0
 
-    iput v0, p0, Ll4/B;->b:I
+    iput v0, p0, Ln4/D;->b:I
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -676,7 +674,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget p0, p0, Ll4/B;->b:I
+    iget p0, p0, Ln4/D;->b:I
 
     invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -778,7 +776,7 @@
 
     invoke-direct {v5, p0, v2}, Lcom/xiaomi/camera/mivi/AidlBGServiceClient$1;-><init>(Lcom/xiaomi/camera/mivi/AidlBGServiceClient;I)V
 
-    invoke-interface {v3, v2, v5}, Lvendor/xiaomi/hardware/aidlbgservice/a;->n0(ILvendor/xiaomi/hardware/aidlbgservice/b;)I
+    invoke-interface {v3, v2, v5}, Lvendor/xiaomi/hardware/aidlbgservice/a;->m0(ILvendor/xiaomi/hardware/aidlbgservice/b;)I
 
     move-result v2
 
@@ -800,13 +798,13 @@
 
     invoke-static {v4, v0, v2}, Lcom/android/camera/log/Log;->i(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Ll4/B;->b()Ll4/B;
+    invoke-static {}, Ln4/D;->b()Ln4/D;
 
     move-result-object v0
 
     iget v2, p0, Lcom/xiaomi/camera/mivi/AidlBGServiceClient;->mMiviBgServiceId:I
 
-    iput v2, v0, Ll4/B;->b:I
+    iput v2, v0, Ln4/D;->b:I
 
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -814,7 +812,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v0, v0, Ll4/B;->b:I
+    iget v0, v0, Ln4/D;->b:I
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -836,7 +834,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -847,7 +845,6 @@
 
     invoke-static {v4, p0, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -871,7 +868,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -882,7 +879,6 @@
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -936,7 +932,7 @@
 .method public initMockCamera()V
     .locals 2
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     iget-boolean v0, p0, Lcom/xiaomi/camera/mivi/AidlBGServiceClient;->mIsInitCamera:Z
 
@@ -1013,7 +1009,7 @@
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Ll4/B;->b()Ll4/B;
+    invoke-static {}, Ln4/D;->b()Ln4/D;
 
     move-result-object p0
 
@@ -1023,19 +1019,19 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/xiaomi/idm/api/a;
+    new-instance v1, Ldd/h;
 
-    const/4 v2, 0x5
+    const/4 v2, 0x4
 
-    invoke-direct {v1, p0, v2}, Lcom/xiaomi/idm/api/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Ldd/h;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
-    invoke-static {}, Ll4/B;->b()Ll4/B;
+    invoke-static {}, Ln4/D;->b()Ln4/D;
 
     move-result-object p0
 
-    iget-boolean p0, p0, Ll4/B;->a:Z
+    iget-boolean p0, p0, Ln4/D;->a:Z
 
     if-eqz p0, :cond_0
 
@@ -1070,7 +1066,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -1116,7 +1112,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -1204,11 +1200,11 @@
 
     move-result v0
 
-    invoke-interface {p0, v0, p1, p2}, Lvendor/xiaomi/hardware/aidlbgservice/a;->j(IJ)V
+    invoke-interface {p0, v0, p1, p2}, Lvendor/xiaomi/hardware/aidlbgservice/a;->i(IJ)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -1218,7 +1214,6 @@
     invoke-static {v3, p1, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -1264,7 +1259,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -1274,7 +1269,6 @@
     invoke-static {v3, p1, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 

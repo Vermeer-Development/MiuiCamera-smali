@@ -1,3 +1,3 @@
 <?xml version="1.0" encoding="utf-8"?>
-<miuix.appcompat.internal.view.menu.ExpandedMenuView android:id="@id/expanded_menu" android:background="?abh" android:layout_width="fill_parent" android:layout_height="wrap_content"
+<com.xiaomi.mimoji.mimojifu2.faceunity.editor.widget.CustomCircleIcon android:orientation="vertical" android:id="@id/circle_view" android:layout_width="@dimen/cjt" android:layout_height="@dimen/cjt"
   xmlns:android="http://schemas.android.com/apk/res/android" />

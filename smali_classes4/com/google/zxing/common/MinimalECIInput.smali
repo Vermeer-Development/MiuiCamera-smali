@@ -42,7 +42,7 @@
 
     const/4 v1, 0x1
 
-    if-ne p2, v1, :cond_1
+    if-ne p2, v1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
@@ -59,7 +59,7 @@
 
     array-length v0, v0
 
-    if-ge p2, v0, :cond_2
+    if-ge p2, v0, :cond_1
 
     invoke-virtual {p1, p2}, Ljava/lang/String;->charAt(I)C
 
@@ -79,13 +79,15 @@
     goto :goto_0
 
     :cond_1
+    return-void
+
+    :cond_2
     invoke-static {p1, v0, p3}, Lcom/google/zxing/common/MinimalECIInput;->encodeMinimally(Ljava/lang/String;Lcom/google/zxing/common/ECIEncoderSet;I)[I
 
     move-result-object p1
 
     iput-object p1, p0, Lcom/google/zxing/common/MinimalECIInput;->bytes:[I
 
-    :cond_2
     return-void
 .end method
 
@@ -100,7 +102,7 @@
 
     aget-object v0, v0, v1
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     aget-object v0, p0, p1
 
@@ -118,9 +120,15 @@
 
     move-result v1
 
-    if-le v0, v1, :cond_1
+    if-le v0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     aget-object p0, p0, p1
 
     invoke-static {p2}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$000(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
@@ -129,114 +137,107 @@
 
     aput-object p2, p0, p1
 
-    :cond_1
     return-void
 .end method
 
 .method public static addEdges(Ljava/lang/String;Lcom/google/zxing/common/ECIEncoderSet;[[Lcom/google/zxing/common/MinimalECIInput$InputEdge;ILcom/google/zxing/common/MinimalECIInput$InputEdge;I)V
-    .locals 15
+    .locals 8
 
-    move-object/from16 v7, p1
+    invoke-virtual {p0, p3}, Ljava/lang/String;->charAt(I)C
 
-    move/from16 v8, p3
+    move-result v1
 
-    move-object v0, p0
+    invoke-virtual {p1}, Lcom/google/zxing/common/ECIEncoderSet;->length()I
 
-    move/from16 v9, p5
+    move-result p0
 
-    invoke-virtual {p0, v8}, Ljava/lang/String;->charAt(I)C
-
-    move-result v10
-
-    invoke-virtual/range {p1 .. p1}, Lcom/google/zxing/common/ECIEncoderSet;->length()I
+    invoke-virtual {p1}, Lcom/google/zxing/common/ECIEncoderSet;->getPriorityEncoderIndex()I
 
     move-result v0
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/zxing/common/ECIEncoderSet;->getPriorityEncoderIndex()I
+    if-ltz v0, :cond_1
 
-    move-result v1
+    if-eq v1, p5, :cond_0
 
-    if-ltz v1, :cond_1
+    invoke-virtual {p1}, Lcom/google/zxing/common/ECIEncoderSet;->getPriorityEncoderIndex()I
 
-    if-eq v10, v9, :cond_0
+    move-result v0
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/zxing/common/ECIEncoderSet;->getPriorityEncoderIndex()I
+    invoke-virtual {p1, v1, v0}, Lcom/google/zxing/common/ECIEncoderSet;->canEncode(CI)Z
 
-    move-result v1
+    move-result v0
 
-    invoke-virtual {v7, v10, v1}, Lcom/google/zxing/common/ECIEncoderSet;->canEncode(CI)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_1
+    if-eqz v0, :cond_1
 
     :cond_0
-    invoke-virtual/range {p1 .. p1}, Lcom/google/zxing/common/ECIEncoderSet;->getPriorityEncoderIndex()I
+    invoke-virtual {p1}, Lcom/google/zxing/common/ECIEncoderSet;->getPriorityEncoderIndex()I
 
-    move-result v0
+    move-result p0
 
-    add-int/lit8 v1, v0, 0x1
+    add-int/lit8 v0, p0, 0x1
 
-    move v11, v1
+    move v7, v0
 
     goto :goto_0
 
     :cond_1
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
-    move v11, v0
+    move v7, p0
 
-    move v0, v1
+    move p0, v0
 
     :goto_0
-    move v12, v0
+    move v3, p0
 
     :goto_1
-    if-ge v12, v11, :cond_4
+    if-ge v3, v7, :cond_4
 
-    if-eq v10, v9, :cond_3
+    if-eq v1, p5, :cond_3
 
-    invoke-virtual {v7, v10, v12}, Lcom/google/zxing/common/ECIEncoderSet;->canEncode(CI)Z
+    invoke-virtual {p1, v1, v3}, Lcom/google/zxing/common/ECIEncoderSet;->canEncode(CI)Z
 
-    move-result v0
+    move-result p0
 
-    if-eqz v0, :cond_2
+    if-eqz p0, :cond_2
 
     goto :goto_2
 
     :cond_2
-    move-object/from16 v0, p2
+    move-object v2, p1
+
+    move-object v4, p4
+
+    move v5, p5
 
     goto :goto_3
 
     :cond_3
     :goto_2
-    add-int/lit8 v13, v8, 0x1
+    add-int/lit8 p0, p3, 0x1
 
-    new-instance v14, Lcom/google/zxing/common/MinimalECIInput$InputEdge;
+    new-instance v0, Lcom/google/zxing/common/MinimalECIInput$InputEdge;
 
     const/4 v6, 0x0
 
-    move-object v0, v14
+    move-object v2, p1
 
-    move v1, v10
+    move-object v4, p4
 
-    move-object/from16 v2, p1
-
-    move v3, v12
-
-    move-object/from16 v4, p4
-
-    move/from16 v5, p5
+    move v5, p5
 
     invoke-direct/range {v0 .. v6}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;-><init>(CLcom/google/zxing/common/ECIEncoderSet;ILcom/google/zxing/common/MinimalECIInput$InputEdge;ILcom/google/zxing/common/MinimalECIInput$1;)V
 
-    move-object/from16 v0, p2
-
-    invoke-static {v0, v13, v14}, Lcom/google/zxing/common/MinimalECIInput;->addEdge([[Lcom/google/zxing/common/MinimalECIInput$InputEdge;ILcom/google/zxing/common/MinimalECIInput$InputEdge;)V
+    invoke-static {p2, p0, v0}, Lcom/google/zxing/common/MinimalECIInput;->addEdge([[Lcom/google/zxing/common/MinimalECIInput$InputEdge;ILcom/google/zxing/common/MinimalECIInput$InputEdge;)V
 
     :goto_3
-    add-int/lit8 v12, v12, 0x1
+    add-int/lit8 v3, v3, 0x1
+
+    move-object p1, v2
+
+    move-object p4, v4
+
+    move p5, v5
 
     goto :goto_1
 
@@ -245,7 +246,7 @@
 .end method
 
 .method public static encodeMinimally(Ljava/lang/String;Lcom/google/zxing/common/ECIEncoderSet;I)[I
-    .locals 12
+    .locals 11
 
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
@@ -275,7 +276,9 @@
 
     move-result-object v1
 
-    check-cast v1, [[Lcom/google/zxing/common/MinimalECIInput$InputEdge;
+    move-object v7, v1
+
+    check-cast v7, [[Lcom/google/zxing/common/MinimalECIInput$InputEdge;
 
     const/4 v8, 0x0
 
@@ -285,243 +288,231 @@
 
     move-object v6, p1
 
-    move-object v7, v1
-
     move v10, p2
 
     invoke-static/range {v5 .. v10}, Lcom/google/zxing/common/MinimalECIInput;->addEdges(Ljava/lang/String;Lcom/google/zxing/common/ECIEncoderSet;[[Lcom/google/zxing/common/MinimalECIInput$InputEdge;ILcom/google/zxing/common/MinimalECIInput$InputEdge;I)V
 
-    move v3, v4
+    move v8, v4
 
     :goto_0
-    if-gt v3, v0, :cond_3
+    if-gt v8, v0, :cond_3
 
-    move v11, v2
+    move p0, v2
 
     :goto_1
-    invoke-virtual {p1}, Lcom/google/zxing/common/ECIEncoderSet;->length()I
+    invoke-virtual {v6}, Lcom/google/zxing/common/ECIEncoderSet;->length()I
 
-    move-result v5
+    move-result p1
 
-    if-ge v11, v5, :cond_1
+    if-ge p0, p1, :cond_1
 
-    aget-object v5, v1, v3
+    aget-object p1, v7, v8
 
-    aget-object v9, v5, v11
+    aget-object v9, p1, p0
 
     if-eqz v9, :cond_0
 
-    if-ge v3, v0, :cond_0
-
-    move-object v5, p0
-
-    move-object v6, p1
-
-    move-object v7, v1
-
-    move v8, v3
-
-    move v10, p2
+    if-ge v8, v0, :cond_0
 
     invoke-static/range {v5 .. v10}, Lcom/google/zxing/common/MinimalECIInput;->addEdges(Ljava/lang/String;Lcom/google/zxing/common/ECIEncoderSet;[[Lcom/google/zxing/common/MinimalECIInput$InputEdge;ILcom/google/zxing/common/MinimalECIInput$InputEdge;I)V
 
     :cond_0
-    add-int/lit8 v11, v11, 0x1
+    add-int/lit8 p0, p0, 0x1
 
     goto :goto_1
 
     :cond_1
-    move v5, v2
+    move p0, v2
 
     :goto_2
-    invoke-virtual {p1}, Lcom/google/zxing/common/ECIEncoderSet;->length()I
+    invoke-virtual {v6}, Lcom/google/zxing/common/ECIEncoderSet;->length()I
 
-    move-result v6
+    move-result p1
 
-    if-ge v5, v6, :cond_2
+    if-ge p0, p1, :cond_2
 
-    add-int/lit8 v6, v3, -0x1
+    add-int/lit8 p1, v8, -0x1
 
-    aget-object v6, v1, v6
+    aget-object p1, v7, p1
 
-    const/4 v7, 0x0
+    const/4 p2, 0x0
 
-    aput-object v7, v6, v5
+    aput-object p2, p1, p0
 
-    add-int/lit8 v5, v5, 0x1
+    add-int/lit8 p0, p0, 0x1
 
     goto :goto_2
 
     :cond_2
-    add-int/lit8 v3, v3, 0x1
+    add-int/lit8 v8, v8, 0x1
 
     goto :goto_0
 
     :cond_3
-    const/4 p2, -0x1
+    const/4 p0, -0x1
 
-    const v3, 0x7fffffff
+    const p1, 0x7fffffff
 
-    move v5, v2
+    move p2, v2
 
     :goto_3
-    invoke-virtual {p1}, Lcom/google/zxing/common/ECIEncoderSet;->length()I
+    invoke-virtual {v6}, Lcom/google/zxing/common/ECIEncoderSet;->length()I
 
-    move-result v6
+    move-result v1
 
-    if-ge v5, v6, :cond_5
+    if-ge p2, v1, :cond_5
 
-    aget-object v6, v1, v0
+    aget-object v1, v7, v0
 
-    aget-object v6, v6, v5
+    aget-object v1, v1, p2
 
-    if-eqz v6, :cond_4
+    if-eqz v1, :cond_4
 
-    invoke-static {v6}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$100(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
+    invoke-static {v1}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$100(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
 
-    move-result v7
+    move-result v3
 
-    if-ge v7, v3, :cond_4
+    if-ge v3, p1, :cond_4
 
-    invoke-static {v6}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$100(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
+    invoke-static {v1}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$100(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
 
-    move-result p2
+    move-result p0
 
-    move v3, p2
+    move p1, p0
 
-    move p2, v5
+    move p0, p2
 
     :cond_4
-    add-int/lit8 v5, v5, 0x1
+    add-int/lit8 p2, p2, 0x1
 
     goto :goto_3
 
     :cond_5
-    if-ltz p2, :cond_c
+    if-ltz p0, :cond_c
 
-    new-instance p0, Ljava/util/ArrayList;
+    new-instance p1, Ljava/util/ArrayList;
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
-    aget-object v0, v1, v0
+    aget-object p2, v7, v0
 
-    aget-object p2, v0, p2
+    aget-object p0, p2, p0
 
     :goto_4
-    if-eqz p2, :cond_a
+    if-eqz p0, :cond_a
 
-    invoke-virtual {p2}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->isFNC1()Z
+    invoke-virtual {p0}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->isFNC1()Z
 
-    move-result v0
+    move-result p2
 
-    if-eqz v0, :cond_6
+    if-eqz p2, :cond_6
 
-    const/16 v0, 0x3e8
+    const/16 p2, 0x3e8
 
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v0
+    move-result-object p2
 
-    invoke-virtual {p0, v2, v0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+    invoke-virtual {p1, v2, p2}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
     goto :goto_6
 
     :cond_6
-    invoke-static {p2}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$300(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)C
+    invoke-static {p0}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$300(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)C
+
+    move-result p2
+
+    invoke-static {p0}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$000(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
 
     move-result v0
 
-    invoke-static {p2}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$000(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
+    invoke-virtual {v6, p2, v0}, Lcom/google/zxing/common/ECIEncoderSet;->encode(CI)[B
 
-    move-result v1
+    move-result-object p2
 
-    invoke-virtual {p1, v0, v1}, Lcom/google/zxing/common/ECIEncoderSet;->encode(CI)[B
+    array-length v0, p2
 
-    move-result-object v0
-
-    array-length v1, v0
-
-    sub-int/2addr v1, v4
+    sub-int/2addr v0, v4
 
     :goto_5
-    if-ltz v1, :cond_7
+    if-ltz v0, :cond_7
 
-    aget-byte v3, v0, v1
+    aget-byte v1, p2, v0
 
-    and-int/lit16 v3, v3, 0xff
+    and-int/lit16 v1, v1, 0xff
 
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-virtual {p0, v2, v3}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+    invoke-virtual {p1, v2, v1}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
-    add-int/lit8 v1, v1, -0x1
+    add-int/lit8 v0, v0, -0x1
 
     goto :goto_5
 
     :cond_7
     :goto_6
-    invoke-static {p2}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$400(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)Lcom/google/zxing/common/MinimalECIInput$InputEdge;
+    invoke-static {p0}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$400(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)Lcom/google/zxing/common/MinimalECIInput$InputEdge;
 
-    move-result-object v0
+    move-result-object p2
 
-    if-nez v0, :cond_8
+    if-nez p2, :cond_8
 
-    move v0, v2
+    move p2, v2
 
     goto :goto_7
 
     :cond_8
-    invoke-static {p2}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$400(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)Lcom/google/zxing/common/MinimalECIInput$InputEdge;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$000(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
-
-    move-result v0
-
-    :goto_7
-    invoke-static {p2}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$000(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
-
-    move-result v1
-
-    if-eq v0, v1, :cond_9
-
-    invoke-static {p2}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$000(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
-
-    move-result v0
-
-    invoke-virtual {p1, v0}, Lcom/google/zxing/common/ECIEncoderSet;->getECIValue(I)I
-
-    move-result v0
-
-    add-int/lit16 v0, v0, 0x100
-
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v0
-
-    invoke-virtual {p0, v2, v0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
-
-    :cond_9
-    invoke-static {p2}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$400(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)Lcom/google/zxing/common/MinimalECIInput$InputEdge;
+    invoke-static {p0}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$400(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)Lcom/google/zxing/common/MinimalECIInput$InputEdge;
 
     move-result-object p2
+
+    invoke-static {p2}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$000(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
+
+    move-result p2
+
+    :goto_7
+    invoke-static {p0}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$000(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
+
+    move-result v0
+
+    if-eq p2, v0, :cond_9
+
+    invoke-static {p0}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$000(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)I
+
+    move-result p2
+
+    invoke-virtual {v6, p2}, Lcom/google/zxing/common/ECIEncoderSet;->getECIValue(I)I
+
+    move-result p2
+
+    add-int/lit16 p2, p2, 0x100
+
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p2
+
+    invoke-virtual {p1, v2, p2}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+
+    :cond_9
+    invoke-static {p0}, Lcom/google/zxing/common/MinimalECIInput$InputEdge;->access$400(Lcom/google/zxing/common/MinimalECIInput$InputEdge;)Lcom/google/zxing/common/MinimalECIInput$InputEdge;
+
+    move-result-object p0
 
     goto :goto_4
 
     :cond_a
-    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
-    move-result p1
+    move-result p0
 
-    new-array p2, p1, [I
+    new-array p2, p0, [I
 
     :goto_8
-    if-ge v2, p1, :cond_b
+    if-ge v2, p0, :cond_b
 
-    invoke-virtual {p0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {p1, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -541,19 +532,19 @@
     return-object p2
 
     :cond_c
-    new-instance p1, Ljava/lang/IllegalStateException;
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string p2, "Failed to encode \""
+    const-string p1, "Failed to encode \""
 
-    const-string v0, "\""
+    const-string p2, "\""
 
-    invoke-static {p2, p0, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v5, p2}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object p1
 
-    invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    throw p1
+    throw p0
 .end method
 
 
@@ -586,7 +577,7 @@
     :goto_0
     int-to-char p0, p0
 
-    goto :goto_1
+    return p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/zxing/common/MinimalECIInput;->bytes:[I
@@ -595,9 +586,6 @@
 
     goto :goto_0
 
-    :goto_1
-    return p0
-
     :cond_1
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
@@ -605,7 +593,7 @@
 
     const-string v1, " is not a character but an ECI"
 
-    invoke-static {v0, p1, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -618,7 +606,7 @@
 
     const-string v0, ""
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -659,7 +647,7 @@
 
     const-string v1, " is not an ECI but a character"
 
-    invoke-static {v0, p1, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -672,7 +660,7 @@
 
     const-string v0, ""
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -758,12 +746,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 
     :cond_1
@@ -771,7 +758,7 @@
 
     const-string v0, ""
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -801,12 +788,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 
     :cond_1
@@ -814,7 +800,7 @@
 
     const-string v0, ""
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -876,7 +862,7 @@
 
     const-string v0, " is not a character but an ECI"
 
-    invoke-static {p2, p1, v0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -892,7 +878,7 @@
 
     const-string p2, ""
 
-    invoke-static {p1, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

@@ -37,9 +37,9 @@
         "<init>",
         "(Lokio/FileSystem;Lokio/Path;Landroidx/datastore/core/okio/OkioSerializer;)V",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeData",
-        "(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;",
         "datastore-core-okio"
     }
     k = 0x1
@@ -69,7 +69,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "path"
+    const-string/jumbo v0, "path"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -84,14 +84,14 @@
 
 
 # virtual methods
-.method public writeData(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public writeData(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -122,12 +122,12 @@
     :cond_0
     new-instance v0, Landroidx/datastore/core/okio/OkioWriteScope$writeData$1;
 
-    invoke-direct {v0, p0, p2}, Landroidx/datastore/core/okio/OkioWriteScope$writeData$1;-><init>(Landroidx/datastore/core/okio/OkioWriteScope;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Landroidx/datastore/core/okio/OkioWriteScope$writeData$1;-><init>(Landroidx/datastore/core/okio/OkioWriteScope;Lrf/e;)V
 
     :goto_0
     iget-object p2, v0, Landroidx/datastore/core/okio/OkioWriteScope$writeData$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Landroidx/datastore/core/okio/OkioWriteScope$writeData$1;->label:I
 
@@ -152,7 +152,7 @@
     check-cast v0, Ljava/io/Closeable;
 
     :try_start_0
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -173,7 +173,7 @@
     throw p0
 
     :cond_2
-    invoke-static {p2}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, Lnf/j;->b(Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Landroidx/datastore/core/okio/OkioReadScope;->checkClose()V
 
@@ -215,7 +215,7 @@
 
     iput v3, v0, Landroidx/datastore/core/okio/OkioWriteScope$writeData$1;->label:I
 
-    invoke-interface {p0, p1, v2, v0}, Landroidx/datastore/core/okio/OkioSerializer;->writeTo(Ljava/lang/Object;Lokio/BufferedSink;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, p1, v2, v0}, Landroidx/datastore/core/okio/OkioSerializer;->writeTo(Ljava/lang/Object;Lokio/BufferedSink;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
     :try_end_2
@@ -236,7 +236,7 @@
     :try_start_3
     invoke-virtual {p1}, Lokio/FileHandle;->flush()V
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
@@ -284,7 +284,7 @@
     move-exception p0
 
     :try_start_6
-    invoke-static {p1, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_4
 
@@ -301,9 +301,9 @@
     :goto_5
     move-object p0, p1
 
-    move-object p2, v0
-
     move-object p1, v4
+
+    goto :goto_3
 
     :goto_6
     if-nez p0, :cond_6
@@ -311,7 +311,7 @@
     :try_start_7
     invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_6
 
@@ -353,7 +353,7 @@
     :catchall_7
     move-exception p1
 
-    invoke-static {p0, p1}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     :cond_7
     :goto_8
@@ -369,7 +369,7 @@
 
     invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 

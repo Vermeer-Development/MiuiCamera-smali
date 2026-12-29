@@ -72,7 +72,7 @@
 
 
 # virtual methods
-.method public getApertureSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)Lcom/android/camera/ui/M;
+.method public getApertureSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)Lcom/android/camera/ui/M;
     .locals 0
 
     const-string p0, "context"
@@ -89,12 +89,12 @@
 
     new-instance p0, Lcom/android/camera/fragment/manually/adapter/e;
 
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/manually/adapter/e;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/manually/adapter/e;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)V
 
     return-object p0
 .end method
 
-.method public getApertureSeekbarAdapter1(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)Lcom/android/camera/ui/M;
+.method public getApertureSeekbarAdapter1(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)Lcom/android/camera/ui/M;
     .locals 0
 
     const-string p0, "context"
@@ -111,12 +111,12 @@
 
     new-instance p0, Lcom/android/camera/fragment/manually/adapter/d;
 
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/manually/adapter/d;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/manually/adapter/d;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)V
 
     return-object p0
 .end method
 
-.method public getBeautyLevelSeekbarAdapter(Landroid/content/Context;Ljava/lang/String;Li2/l;)Lcom/android/camera/ui/M;
+.method public getBeautyLevelSeekbarAdapter(Landroid/content/Context;Ljava/lang/String;Lk2/p;)Lcom/android/camera/ui/M;
     .locals 0
 
     const-string p0, "context"
@@ -133,12 +133,12 @@
 
     new-instance p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;-><init>(Landroid/content/Context;Ljava/lang/String;Li2/l;)V
+    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;-><init>(Landroid/content/Context;Ljava/lang/String;Lk2/p;)V
 
     return-object p0
 .end method
 
-.method public getDepthSeekbarAdapter(Landroid/content/Context;Lb0/f0;ILi2/l;)Lcom/android/camera/ui/M;
+.method public getDepthSeekbarAdapter(Landroid/content/Context;Ld0/d0;ILk2/p;)Lcom/android/camera/ui/M;
     .locals 0
 
     const-string p0, "context"
@@ -153,14 +153,14 @@
 
     invoke-static {p4, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, LO1/p;
+    new-instance p0, LQ1/p;
 
-    invoke-direct {p0, p1, p2, p3, p4}, LO1/p;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/l;)V
+    invoke-direct {p0, p1, p2, p3, p4}, LQ1/p;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/p;)V
 
     return-object p0
 .end method
 
-.method public getExtraHorizontalSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)Lcom/android/camera/ui/M;
+.method public getExtraHorizontalSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)Lcom/android/camera/ui/M;
     .locals 0
 
     const-string p0, "context"
@@ -177,12 +177,12 @@
 
     new-instance p0, Lcom/android/camera/fragment/manually/adapter/k;
 
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/manually/adapter/k;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/manually/adapter/k;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)V
 
     return-object p0
 .end method
 
-.method public getExtraSliderAudioAdapter(Landroid/content/Context;Ljava/lang/String;Li2/l;)Lcom/android/camera/ui/M;
+.method public getExtraSliderAudioAdapter(Landroid/content/Context;Ljava/lang/String;Lk2/p;)Lcom/android/camera/ui/M;
     .locals 0
 
     const-string p0, "context"
@@ -197,16 +197,16 @@
 
     invoke-static {p3, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, LY1/b;
+    new-instance p0, La2/b;
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;-><init>(Landroid/content/Context;Ljava/lang/String;Li2/l;)V
+    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;-><init>(Landroid/content/Context;Ljava/lang/String;Lk2/p;)V
 
-    invoke-virtual {p0, p1}, LY1/b;->initStyle(Landroid/content/Context;)V
+    invoke-virtual {p0, p1}, La2/b;->initStyle(Landroid/content/Context;)V
 
     return-object p0
 .end method
 
-.method public getFnumberSeekbarAdapter(Landroid/content/Context;ILcom/android/camera/data/data/c;Ljava/lang/String;Li2/l;)Lcom/android/camera/ui/M;
+.method public getFnumberSeekbarAdapter(Landroid/content/Context;ILcom/android/camera/data/data/c;Ljava/lang/String;Lk2/p;)Lcom/android/camera/ui/M;
     .locals 0
 
     const-string p0, "context"
@@ -221,14 +221,14 @@
 
     invoke-static {p5, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, Ld2/d;
+    new-instance p0, Lf2/c;
 
-    invoke-direct {p0, p1, p3, p4, p5}, Ld2/d;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;Ljava/lang/String;Li2/l;)V
+    invoke-direct {p0, p1, p3, p4, p5}, Lf2/c;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;Ljava/lang/String;Lk2/p;)V
 
     return-object p0
 .end method
 
-.method public getFocusSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)Lcom/android/camera/ui/M;
+.method public getFocusSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)Lcom/android/camera/ui/M;
     .locals 0
 
     const-string p0, "context"
@@ -245,7 +245,7 @@
 
     new-instance p0, Lcom/android/camera/fragment/manually/adapter/i;
 
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/manually/adapter/i;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/manually/adapter/i;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)V
 
     return-object p0
 .end method
@@ -330,7 +330,7 @@
     return-object p0
 .end method
 
-.method public getWBSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILi2/k;)Lcom/android/camera/ui/M;
+.method public getWBSeekbarAdapter(Landroid/content/Context;Lcom/android/camera/data/data/c;ILk2/o;)Lcom/android/camera/ui/M;
     .locals 0
 
     const-string p0, "context"
@@ -347,17 +347,17 @@
 
     new-instance p0, Lcom/android/camera/fragment/manually/adapter/f;
 
-    check-cast p2, Lb0/X0;
+    check-cast p2, Ld0/V0;
 
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/manually/adapter/f;-><init>(Landroid/content/Context;Lb0/X0;ILi2/k;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/manually/adapter/f;-><init>(Landroid/content/Context;Ld0/V0;ILk2/o;)V
 
     return-object p0
 .end method
 
-.method public setSeekbarButtonBackground(Lcom/android/camera/ui/ColorImageView;Ls5/a;)V
+.method public setSeekbarButtonBackground(Lcom/android/camera/ui/ColorImageView;Lu5/a;)V
     .locals 0
 
-    invoke-super {p0, p1, p2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->setSeekbarButtonBackground(Lcom/android/camera/ui/ColorImageView;Ls5/a;)V
+    invoke-super {p0, p1, p2}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->setSeekbarButtonBackground(Lcom/android/camera/ui/ColorImageView;Lu5/a;)V
 
     return-void
 .end method

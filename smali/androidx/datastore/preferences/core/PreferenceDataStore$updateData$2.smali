@@ -1,14 +1,14 @@
 .class final Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/datastore/preferences/core/PreferenceDataStore;->updateData(Lzf/p;Lof/e;)Ljava/lang/Object;
+    value = Landroidx/datastore/preferences/core/PreferenceDataStore;->updateData(LCf/p;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,10 +18,10 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/p<",
+        "Ltf/i;",
+        "LCf/p<",
         "Landroidx/datastore/preferences/core/Preferences;",
-        "Lof/e<",
+        "Lrf/e<",
         "-",
         "Landroidx/datastore/preferences/core/Preferences;",
         ">;",
@@ -48,7 +48,7 @@
     xi = 0x30
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.datastore.preferences.core.PreferenceDataStore$updateData$2"
     f = "PreferenceDataStoreFactory.kt"
     l = {
@@ -59,12 +59,12 @@
 
 
 # instance fields
-.field final synthetic $transform:Lzf/p;
+.field final synthetic $transform:LCf/p;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/p<",
+            "LCf/p<",
             "Landroidx/datastore/preferences/core/Preferences;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/preferences/core/Preferences;",
             ">;",
@@ -80,71 +80,71 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/p;Lof/e;)V
+.method public constructor <init>(LCf/p;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Landroidx/datastore/preferences/core/Preferences;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/preferences/core/Preferences;",
             ">;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->$transform:Lzf/p;
+    iput-object p1, p0, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->$transform:LCf/p;
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p2}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, p1, p2}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lof/e;)Lof/e;
+.method public final create(Ljava/lang/Object;Lrf/e;)Lrf/e;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lof/e<",
+            "Lrf/e<",
             "*>;)",
-            "Lof/e<",
-            "Lkf/A;",
+            "Lrf/e<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 
     new-instance v0, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;
 
-    iget-object p0, p0, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->$transform:Lzf/p;
+    iget-object p0, p0, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->$transform:LCf/p;
 
-    invoke-direct {v0, p0, p2}, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;-><init>(Lzf/p;Lof/e;)V
+    invoke-direct {v0, p0, p2}, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;-><init>(LCf/p;Lrf/e;)V
 
     iput-object p1, v0, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->L$0:Ljava/lang/Object;
 
     return-object v0
 .end method
 
-.method public final invoke(Landroidx/datastore/preferences/core/Preferences;Lof/e;)Ljava/lang/Object;
+.method public final invoke(Landroidx/datastore/preferences/core/Preferences;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/datastore/preferences/core/Preferences;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/preferences/core/Preferences;",
             ">;)",
@@ -153,13 +153,13 @@
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->create(Ljava/lang/Object;Lof/e;)Lof/e;
+    invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->create(Ljava/lang/Object;Lrf/e;)Lrf/e;
 
     move-result-object p0
 
     check-cast p0, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -174,9 +174,9 @@
     .line 2
     check-cast p1, Landroidx/datastore/preferences/core/Preferences;
 
-    check-cast p2, Lof/e;
+    check-cast p2, Lrf/e;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->invoke(Landroidx/datastore/preferences/core/Preferences;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->invoke(Landroidx/datastore/preferences/core/Preferences;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -186,7 +186,7 @@
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 3
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v1, p0, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->label:I
 
@@ -196,7 +196,7 @@
 
     if-ne v1, v2, :cond_0
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_0
 
@@ -210,17 +210,17 @@
     throw p0
 
     :cond_1
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object p1, p0, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->L$0:Ljava/lang/Object;
 
     check-cast p1, Landroidx/datastore/preferences/core/Preferences;
 
-    iget-object v1, p0, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->$transform:Lzf/p;
+    iget-object v1, p0, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->$transform:LCf/p;
 
     iput v2, p0, Landroidx/datastore/preferences/core/PreferenceDataStore$updateData$2;->label:I
 
-    invoke-interface {v1, p1, p0}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v1, p1, p0}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 

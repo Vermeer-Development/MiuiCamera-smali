@@ -1,360 +1,349 @@
-.class public final Lcf/a;
+.class public abstract Lcf/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # instance fields
-.field public final a:Ljava/lang/Object;
+.field public a:I
 
-.field public final b:Ljava/lang/Object;
+.field public b:I
 
-.field public final c:Landroid/graphics/SurfaceTexture;
+.field public c:I
 
-.field public final d:[F
+.field public d:I
 
-.field public final e:Landroid/graphics/PointF;
+.field public e:I
 
-.field public final f:Landroid/graphics/PointF;
+.field public f:I
 
 .field public g:I
 
-.field public final h:Lcf/b;
+.field public h:I
 
-.field public volatile i:J
+.field public i:I
+
+.field public j:I
+
+.field public k:I
+
+.field public l:I
+
+.field public m:I
+
+.field public n:I
+
+.field public o:I
+
+.field public p:I
+
+.field public q:Ljava/nio/FloatBuffer;
+
+.field public r:Ljava/nio/FloatBuffer;
+
+.field public s:[I
+
+.field public t:[I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;)V
-    .locals 2
+.method public constructor <init>()V
+    .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcf/a;->a:Ljava/lang/Object;
+    const/4 v0, 0x0
 
-    new-instance p1, Ljava/lang/Object;
-
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    new-instance v0, Landroid/graphics/SurfaceTexture;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1}, Landroid/graphics/SurfaceTexture;-><init>(I)V
-
-    iput-object v0, p0, Lcf/a;->c:Landroid/graphics/SurfaceTexture;
-
-    const/16 v0, 0x10
-
-    new-array v0, v0, [F
-
-    iput-object v0, p0, Lcf/a;->d:[F
-
-    new-instance v0, Landroid/graphics/PointF;
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    invoke-direct {v0, v1, v1}, Landroid/graphics/PointF;-><init>(FF)V
-
-    iput-object v0, p0, Lcf/a;->e:Landroid/graphics/PointF;
-
-    new-instance v0, Landroid/graphics/PointF;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1, v1}, Landroid/graphics/PointF;-><init>(FF)V
-
-    iput-object v0, p0, Lcf/a;->f:Landroid/graphics/PointF;
-
-    new-instance v0, Lcf/b;
-
-    invoke-direct {v0, p1}, Lcf/b;-><init>(Ljava/lang/Object;)V
-
-    iput-object v0, p0, Lcf/a;->h:Lcf/b;
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v0
-
-    iput-wide v0, p0, Lcf/a;->i:J
+    iput v0, p0, Lcf/a;->a:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Landroid/view/Surface;
-    .locals 2
+.method public final a(III)V
+    .locals 16
 
-    iget-object p0, p0, Lcf/a;->c:Landroid/graphics/SurfaceTexture;
+    move-object/from16 v0, p0
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object v1, v0, Lcf/a;->s:[I
 
-    const-string v1, "createSurface: surfaceTexture = "
+    aget v2, v1, p3
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-eqz v2, :cond_1
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget-object v2, v0, Lcf/a;->t:[I
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    aget v2, v2, p3
 
-    move-result-object v0
+    if-nez v2, :cond_0
 
-    const-string v1, "SurfaceTextureWrapper"
+    goto :goto_0
 
-    invoke-static {v1, v0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
-
-    new-instance v0, Landroid/view/Surface;
-
-    invoke-direct {v0, p0}, Landroid/view/Surface;-><init>(Landroid/graphics/SurfaceTexture;)V
-
-    return-object v0
-.end method
-
-.method public final b([F)V
-    .locals 1
-
-    const-string v0, "transformMatrix"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iget-object v0, p0, Lcf/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object p0, p0, Lcf/a;->c:Landroid/graphics/SurfaceTexture;
-
-    invoke-virtual {p0, p1}, Landroid/graphics/SurfaceTexture;->getTransformMatrix([F)V
-
-    sget-object p0, Lkf/A;->a:Lkf/A;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    monitor-exit v0
+    :cond_0
+    invoke-static {v2}, Lcom/xiaomi/gl/MIGL;->glBindFramebuffer(I)V
 
     return-void
-
-    :catchall_0
-    move-exception p0
-
-    monitor-exit v0
-
-    throw p0
-.end method
-
-.method public final c()Z
-    .locals 0
-
-    iget-object p0, p0, Lcf/a;->h:Lcf/b;
-
-    iget p0, p0, Lcf/b;->b:I
-
-    if-eqz p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
-.end method
-
-.method public final d(II)V
-    .locals 1
-
-    iget-object p0, p0, Lcf/a;->c:Landroid/graphics/SurfaceTexture;
-
-    invoke-virtual {p0, p1, p2}, Landroid/graphics/SurfaceTexture;->setDefaultBufferSize(II)V
-
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    const-string v0, "setDefaultBufferSize:"
-
-    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string p1, "x"
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    const-string p1, "SurfaceTextureWrapper"
-
-    invoke-static {p1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public final e()Z
-    .locals 0
-
-    iget-object p0, p0, Lcf/a;->h:Lcf/b;
-
-    iget p0, p0, Lcf/b;->b:I
-
-    if-nez p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
-.end method
-
-.method public final f()V
-    .locals 14
-
-    iget-object v0, p0, Lcf/a;->a:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v1, p0, Lcf/a;->c:Landroid/graphics/SurfaceTexture;
-
-    invoke-virtual {v1}, Landroid/graphics/SurfaceTexture;->updateTexImage()V
-
-    sget-object v1, Lkf/A;->a:Lkf/A;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    monitor-exit v0
-
-    iget-object v0, p0, Lcf/a;->c:Landroid/graphics/SurfaceTexture;
-
-    iget-object v1, p0, Lcf/a;->d:[F
-
-    invoke-virtual {v0, v1}, Landroid/graphics/SurfaceTexture;->getTransformMatrix([F)V
-
-    iget-object v0, p0, Lcf/a;->e:Landroid/graphics/PointF;
-
-    iget v1, v0, Landroid/graphics/PointF;->x:F
-
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    cmpg-float v1, v1, v2
-
-    if-nez v1, :cond_0
-
-    iget v1, v0, Landroid/graphics/PointF;->y:F
-
-    cmpg-float v1, v1, v2
-
-    if-nez v1, :cond_0
-
-    iget v1, p0, Lcf/a;->g:I
-
-    if-nez v1, :cond_0
-
-    goto :goto_2
-
-    :cond_0
-    iget-object v1, p0, Lcf/a;->f:Landroid/graphics/PointF;
-
-    iget v3, v1, Landroid/graphics/PointF;->x:F
-
-    const/4 v4, 0x0
-
-    cmpg-float v5, v3, v4
-
-    iget-object v6, p0, Lcf/a;->d:[F
-
-    const/4 v7, 0x0
-
-    if-nez v5, :cond_1
-
-    iget v5, v1, Landroid/graphics/PointF;->y:F
-
-    cmpg-float v5, v5, v4
-
-    if-nez v5, :cond_1
-
-    goto :goto_0
 
     :cond_1
-    iget v1, v1, Landroid/graphics/PointF;->y:F
-
-    invoke-static {v6, v7, v3, v1, v4}, Landroid/opengl/Matrix;->translateM([FIFFF)V
-
     :goto_0
-    const/high16 v1, 0x3f000000    # 0.5f
+    const-string v2, "BaseProgram"
 
-    invoke-static {v6, v7, v1, v1, v4}, Landroid/opengl/Matrix;->translateM([FIFFF)V
+    invoke-static {v2}, Lcom/xiaomi/gl/MIGL;->glGenTextures(Ljava/lang/String;)I
 
-    iget v1, p0, Lcf/a;->g:I
+    move-result v3
 
-    if-eqz v1, :cond_2
+    const/16 v4, 0xde1
 
-    int-to-float v10, v1
+    invoke-static {v4, v3}, Landroid/opengl/GLES20;->glBindTexture(II)V
 
-    iget-object v8, p0, Lcf/a;->d:[F
+    const/16 v5, 0x2802
 
-    const/4 v9, 0x0
+    const v6, 0x812f
 
-    const/4 v11, 0x0
+    invoke-static {v4, v5, v6}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+
+    const/16 v5, 0x2803
+
+    invoke-static {v4, v5, v6}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+
+    const/16 v5, 0x2801
+
+    const v6, 0x46180400    # 9729.0f
+
+    invoke-static {v4, v5, v6}, Landroid/opengl/GLES20;->glTexParameterf(IIF)V
+
+    const/16 v5, 0x2800
+
+    invoke-static {v4, v5, v6}, Landroid/opengl/GLES20;->glTexParameterf(IIF)V
+
+    const/16 v14, 0x1401
+
+    const/4 v15, 0x0
+
+    const/16 v7, 0xde1
+
+    const/4 v8, 0x0
+
+    const/16 v9, 0x1908
 
     const/4 v12, 0x0
 
-    const/high16 v13, 0x3f800000    # 1.0f
+    const/16 v13, 0x1908
 
-    invoke-static/range {v8 .. v13}, Landroid/opengl/Matrix;->rotateM([FIFFFF)V
+    move/from16 v10, p1
+
+    move/from16 v11, p2
+
+    invoke-static/range {v7 .. v15}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
+
+    const-string v5, "glTexture textureSize="
+
+    const-string v6, "x"
+
+    const-string v7, " id="
+
+    invoke-static {v10, v11, v5, v6, v7}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-static {v2, v5}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
+
+    aput v3, v1, p3
+
+    iget-object v1, v0, Lcf/a;->s:[I
+
+    aget v1, v1, p3
+
+    invoke-static {v1}, Landroid/opengl/GLES20;->glIsTexture(I)Z
+
+    move-result v1
+
+    const/4 v3, 0x0
+
+    if-nez v1, :cond_2
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v5, "texture is not available, id:"
+
+    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v5, v0, Lcf/a;->s:[I
+
+    aget v5, v5, p3
+
+    invoke-virtual {v1, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    new-array v5, v3, [Ljava/lang/Object;
+
+    invoke-static {v2, v1, v5}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_2
-    iget p0, v0, Landroid/graphics/PointF;->x:F
+    iget-object v1, v0, Lcf/a;->t:[I
 
-    cmpg-float v1, p0, v2
+    invoke-static {v2}, Lcom/xiaomi/gl/MIGL;->glGenFramebuffers(Ljava/lang/String;)I
 
-    if-nez v1, :cond_3
+    move-result v2
 
-    iget v1, v0, Landroid/graphics/PointF;->y:F
+    aput v2, v1, p3
 
-    cmpg-float v1, v1, v2
+    iget-object v1, v0, Lcf/a;->t:[I
 
-    if-nez v1, :cond_3
+    aget v1, v1, p3
 
-    goto :goto_1
+    invoke-static {v1}, Lcom/xiaomi/gl/MIGL;->glBindFramebuffer(I)V
 
-    :cond_3
-    iget v0, v0, Landroid/graphics/PointF;->y:F
+    iget-object v0, v0, Lcf/a;->s:[I
 
-    invoke-static {v6, v7, p0, v0, v2}, Landroid/opengl/Matrix;->scaleM([FIFFF)V
+    aget v0, v0, p3
 
-    :goto_1
-    const/high16 p0, -0x41000000    # -0.5f
+    const v1, 0x8d40
 
-    invoke-static {v6, v7, p0, p0, v4}, Landroid/opengl/Matrix;->translateM([FIFFF)V
+    const v2, 0x8ce0
 
-    :goto_2
+    invoke-static {v1, v2, v4, v0, v3}, Landroid/opengl/GLES20;->glFramebufferTexture2D(IIIII)V
+
     return-void
-
-    :catchall_0
-    move-exception p0
-
-    monitor-exit v0
-
-    throw p0
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 0
+.method public final b(LRe/i;II)V
+    .locals 1
 
-    iget-object p0, p0, Lcf/a;->c:Landroid/graphics/SurfaceTexture;
+    iget v0, p0, Lcf/a;->a:I
 
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-static {v0}, Landroid/opengl/GLES20;->glIsProgram(I)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string p2, "Invalid shader program. shaderProgram:"
+
+    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget p0, p0, Lcf/a;->a:I
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    return-object p0
+    const-string p1, "BaseProgram"
+
+    invoke-static {p1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->e(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+
+    :cond_0
+    iget-object v0, p1, LRe/i;->j:LWe/h;
+
+    invoke-virtual {v0}, LWe/h;->b()V
+
+    iget p0, p0, Lcf/a;->a:I
+
+    invoke-static {p0}, Landroid/opengl/GLES20;->glUseProgram(I)V
+
+    const/4 p0, 0x0
+
+    invoke-static {p0, p0, p2, p3}, Landroid/opengl/GLES20;->glViewport(IIII)V
+
+    iget-object p0, p1, LRe/i;->j:LWe/h;
+
+    int-to-float p2, p2
+
+    int-to-float p3, p3
+
+    invoke-virtual {p0, p2, p3}, LWe/h;->c(FF)V
+
+    iget-object p0, p1, LRe/i;->j:LWe/h;
+
+    invoke-virtual {p0, p2, p3}, LWe/h;->f(FF)V
+
+    return-void
+.end method
+
+.method public final c([I[I)V
+    .locals 1
+
+    invoke-virtual {p0}, Lcf/a;->d()V
+
+    iget-object v0, p0, Lcf/a;->q:Ljava/nio/FloatBuffer;
+
+    if-nez v0, :cond_0
+
+    sget-object v0, LWe/i;->b:[F
+
+    invoke-static {v0}, LWe/i;->b([F)Ljava/nio/FloatBuffer;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcf/a;->q:Ljava/nio/FloatBuffer;
+
+    :cond_0
+    iget-object v0, p0, Lcf/a;->r:Ljava/nio/FloatBuffer;
+
+    if-nez v0, :cond_1
+
+    sget-object v0, LWe/i;->d:[F
+
+    invoke-static {v0}, LWe/i;->b([F)Ljava/nio/FloatBuffer;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcf/a;->r:Ljava/nio/FloatBuffer;
+
+    :cond_1
+    iput-object p1, p0, Lcf/a;->s:[I
+
+    iput-object p2, p0, Lcf/a;->t:[I
+
+    return-void
+.end method
+
+.method public abstract d()V
+.end method
+
+.method public final e()V
+    .locals 3
+
+    iget-object v0, p0, Lcf/a;->s:[I
+
+    const-string v1, "BaseProgram"
+
+    invoke-static {v0, v1}, Lcom/xiaomi/gl/MIGL;->glDeleteTextures([ILjava/lang/String;)V
+
+    iget-object v0, p0, Lcf/a;->s:[I
+
+    const/4 v2, 0x0
+
+    invoke-static {v0, v2}, Ljava/util/Arrays;->fill([II)V
+
+    iget-object v0, p0, Lcf/a;->t:[I
+
+    invoke-static {v0, v1}, Lcom/xiaomi/gl/MIGL;->glDeleteFramebuffers([ILjava/lang/String;)V
+
+    iget-object v0, p0, Lcf/a;->t:[I
+
+    invoke-static {v0, v2}, Ljava/util/Arrays;->fill([II)V
+
+    iget v0, p0, Lcf/a;->a:I
+
+    invoke-static {v0, v1}, Lcom/xiaomi/gl/MIGL;->glDeleteProgram(ILjava/lang/String;)V
+
+    iput v2, p0, Lcf/a;->a:I
+
+    return-void
 .end method

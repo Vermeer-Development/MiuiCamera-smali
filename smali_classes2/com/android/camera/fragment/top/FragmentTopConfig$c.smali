@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/top/FragmentTopConfig;->me(IZZ)V
+    value = Lcom/android/camera/fragment/top/FragmentTopConfig;->qe(IZZ)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

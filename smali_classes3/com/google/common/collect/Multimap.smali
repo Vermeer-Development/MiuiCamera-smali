@@ -47,16 +47,10 @@
         .annotation build Lcom/google/errorprone/annotations/CompatibleWith;
             value = "K"
         .end annotation
-
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
     .end param
     .param p2    # Ljava/lang/Object;
         .annotation build Lcom/google/errorprone/annotations/CompatibleWith;
             value = "V"
-        .end annotation
-
-        .annotation runtime Ljavax/annotation/CheckForNull;
         .end annotation
     .end param
 .end method
@@ -66,9 +60,6 @@
         .annotation build Lcom/google/errorprone/annotations/CompatibleWith;
             value = "K"
         .end annotation
-
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
     .end param
 .end method
 
@@ -76,9 +67,6 @@
     .param p1    # Ljava/lang/Object;
         .annotation build Lcom/google/errorprone/annotations/CompatibleWith;
             value = "V"
-        .end annotation
-
-        .annotation runtime Ljavax/annotation/CheckForNull;
         .end annotation
     .end param
 .end method
@@ -95,10 +83,6 @@
 .end method
 
 .method public abstract equals(Ljava/lang/Object;)Z
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 .end method
 
 .method public abstract get(Ljava/lang/Object;)Ljava/util/Collection;
@@ -195,16 +179,10 @@
         .annotation build Lcom/google/errorprone/annotations/CompatibleWith;
             value = "K"
         .end annotation
-
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
     .end param
     .param p2    # Ljava/lang/Object;
         .annotation build Lcom/google/errorprone/annotations/CompatibleWith;
             value = "V"
-        .end annotation
-
-        .annotation runtime Ljavax/annotation/CheckForNull;
         .end annotation
     .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
@@ -215,9 +193,6 @@
     .param p1    # Ljava/lang/Object;
         .annotation build Lcom/google/errorprone/annotations/CompatibleWith;
             value = "K"
-        .end annotation
-
-        .annotation runtime Ljavax/annotation/CheckForNull;
         .end annotation
     .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;

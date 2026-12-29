@@ -360,14 +360,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherSimpleProperty;->getPropertyValue()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -415,17 +414,16 @@
 
     if-ne v1, v2, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     invoke-virtual {v0, p0, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
     :try_end_0
     .catch Ljava/io/UnsupportedEncodingException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
-    return-object v0
+    return-object p0
 
     :catch_0
     move-exception p0
@@ -512,7 +510,8 @@
 
     invoke-virtual {p0, v0}, Lorg/apache/poi/hslf/model/Shape;->setAnchor(Ljava/awt/geom/Rectangle2D;)V
 
-    goto :goto_1
+    :goto_1
+    return-void
 
     :cond_1
     new-instance v0, Ljava/awt/Rectangle;
@@ -523,7 +522,6 @@
 
     invoke-virtual {p0, v0}, Lorg/apache/poi/hslf/model/Shape;->setAnchor(Ljava/awt/geom/Rectangle2D;)V
 
-    :goto_1
     return-void
 .end method
 

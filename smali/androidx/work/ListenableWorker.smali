@@ -155,11 +155,11 @@
         }
     .end annotation
 
-    new-instance p0, LJ/b;
+    new-instance p0, LC/P;
 
-    const/4 v0, 0x4
+    const/4 v0, 0x5
 
-    invoke-direct {p0, v0}, LJ/b;-><init>(I)V
+    invoke-direct {p0, v0}, LC/P;-><init>(I)V
 
     invoke-static {p0}, Landroidx/concurrent/futures/CallbackToFutureAdapter;->getFuture(Landroidx/concurrent/futures/CallbackToFutureAdapter$Resolver;)Lcom/google/common/util/concurrent/ListenableFuture;
 
@@ -376,12 +376,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

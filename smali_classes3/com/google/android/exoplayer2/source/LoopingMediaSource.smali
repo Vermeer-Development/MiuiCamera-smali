@@ -181,7 +181,7 @@
 
     invoke-direct {v0, v1, p0}, Lcom/google/android/exoplayer2/source/LoopingMediaSource$LoopingTimeline;-><init>(Lcom/google/android/exoplayer2/Timeline;I)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/google/android/exoplayer2/source/LoopingMediaSource$InfinitelyLoopingTimeline;
@@ -194,7 +194,6 @@
 
     invoke-direct {v0, p0}, Lcom/google/android/exoplayer2/source/LoopingMediaSource$InfinitelyLoopingTimeline;-><init>(Lcom/google/android/exoplayer2/Timeline;)V
 
-    :goto_0
     return-object v0
 .end method
 
@@ -244,9 +243,9 @@
 
     move-result-object p0
 
-    move-object p2, p0
+    check-cast p0, Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    check-cast p2, Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    return-object p0
 
     :cond_0
     return-object p2

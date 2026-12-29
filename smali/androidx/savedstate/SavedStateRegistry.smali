@@ -34,7 +34,7 @@
         "(Ljava/lang/String;)Landroid/os/Bundle;",
         "Landroidx/savedstate/SavedStateRegistry$SavedStateProvider;",
         "provider",
-        "Lkf/A;",
+        "Lnf/x;",
         "registerSavedStateProvider",
         "(Ljava/lang/String;Landroidx/savedstate/SavedStateRegistry$SavedStateProvider;)V",
         "getSavedStateProvider",
@@ -186,7 +186,7 @@
 
     iput-boolean p1, p0, Landroidx/savedstate/SavedStateRegistry;->isAllowingSavingState:Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object p1, Landroidx/lifecycle/Lifecycle$Event;->ON_STOP:Landroidx/lifecycle/Lifecycle$Event;
@@ -198,7 +198,6 @@
     iput-boolean p1, p0, Landroidx/savedstate/SavedStateRegistry;->isAllowingSavingState:Z
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -252,12 +251,11 @@
 
     if-nez p1, :cond_2
 
-    goto :goto_1
+    return-object v0
 
     :cond_2
     iput-object v1, p0, Landroidx/savedstate/SavedStateRegistry;->restoredState:Landroid/os/Bundle;
 
-    :goto_1
     return-object v0
 
     :cond_3
@@ -321,13 +319,12 @@
 
     if-eqz v1, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_1
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public final isAllowingSavingState$savedstate_release()Z
@@ -349,7 +346,7 @@
 .end method
 
 .method public final performAttach$savedstate_release(Landroidx/lifecycle/Lifecycle;)V
-    .locals 1
+    .locals 2
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
 
@@ -361,9 +358,11 @@
 
     if-nez v0, :cond_0
 
-    new-instance v0, Landroidx/savedstate/a;
+    new-instance v0, LT/a;
 
-    invoke-direct {v0, p0}, Landroidx/savedstate/a;-><init>(Landroidx/savedstate/SavedStateRegistry;)V
+    const/4 v1, 0x2
+
+    invoke-direct {v0, p0, v1}, LT/a;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroidx/lifecycle/Lifecycle;->addObserver(Landroidx/lifecycle/LifecycleObserver;)V
 
@@ -442,7 +441,7 @@
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
 
-    const-string v0, "outBundle"
+    const-string/jumbo v0, "outBundle"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -587,6 +586,8 @@
     const/4 v0, 0x0
 
     :try_start_0
+    new-array v0, v0, [Ljava/lang/Class;
+
     invoke-virtual {p1, v0}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
     :try_end_0
     .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0

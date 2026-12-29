@@ -54,15 +54,15 @@
 
     invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    invoke-static {}, LT3/a;->impl()Ljava/util/Optional;
+    invoke-static {}, LV3/a;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/I0;
+    new-instance v1, LC/y0;
 
-    const/16 v2, 0x9
+    const/16 v2, 0xf
 
-    invoke-direct {v1, v2}, LA3/I0;-><init>(I)V
+    invoke-direct {v1, v2}, LC/y0;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -84,34 +84,34 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/subtitle/FragmentSubtitle;->b:Landroid/widget/TextView;
 
-    sget v1, Lza/e;->NoShadowStyle_light:I
+    sget v1, LBa/e;->NoShadowStyle_light:I
 
-    invoke-static {v0, v1}, LY/d;->e(Landroid/widget/TextView;I)V
+    invoke-static {v0, v1}, La0/d;->e(Landroid/widget/TextView;I)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/subtitle/FragmentSubtitle;->c:Landroid/widget/TextView;
 
-    invoke-static {v0, v1}, LY/d;->e(Landroid/widget/TextView;I)V
+    invoke-static {v0, v1}, La0/d;->e(Landroid/widget/TextView;I)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/subtitle/FragmentSubtitle;->a:Landroid/widget/TextView;
 
-    invoke-static {v0, v1}, LY/d;->e(Landroid/widget/TextView;I)V
+    invoke-static {v0, v1}, La0/d;->e(Landroid/widget/TextView;I)V
 
     goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/fragment/subtitle/FragmentSubtitle;->b:Landroid/widget/TextView;
 
-    sget v1, Lza/e;->NoShadowStyle:I
+    sget v1, LBa/e;->NoShadowStyle:I
 
-    invoke-static {v0, v1}, LY/d;->e(Landroid/widget/TextView;I)V
+    invoke-static {v0, v1}, La0/d;->e(Landroid/widget/TextView;I)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/subtitle/FragmentSubtitle;->c:Landroid/widget/TextView;
 
-    invoke-static {v0, v1}, LY/d;->e(Landroid/widget/TextView;I)V
+    invoke-static {v0, v1}, La0/d;->e(Landroid/widget/TextView;I)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/subtitle/FragmentSubtitle;->a:Landroid/widget/TextView;
 
-    invoke-static {v0, v1}, LY/d;->e(Landroid/widget/TextView;I)V
+    invoke-static {v0, v1}, La0/d;->e(Landroid/widget/TextView;I)V
 
     :goto_0
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
@@ -126,7 +126,7 @@
 
     move-result-object v0
 
-    sget v2, Lza/d;->hint_subtitle_prompt:I
+    sget v2, LBa/d;->hint_subtitle_prompt:I
 
     invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -158,7 +158,7 @@
 
     invoke-virtual {p0, v1, v2, v3}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object p1, p0, Lcom/android/camera/fragment/subtitle/FragmentSubtitle;->b:Landroid/widget/TextView;
@@ -181,6 +181,5 @@
 
     invoke-virtual {p0, v1, v2, v3}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
-    :goto_1
     return-void
 .end method

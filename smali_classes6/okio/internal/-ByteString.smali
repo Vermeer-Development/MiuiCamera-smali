@@ -44,7 +44,7 @@
         "(Lokio/ByteString;I[BII)Z",
         "target",
         "targetOffset",
-        "Lkf/A;",
+        "Lnf/x;",
         "commonCopyInto",
         "(Lokio/ByteString;I[BII)V",
         "prefix",
@@ -165,7 +165,7 @@
 .end method
 
 .method private static final codePointIndexToCharIndex([BI)I
-    .locals 18
+    .locals 19
 
     move-object/from16 v0, p0
 
@@ -209,7 +209,7 @@
 
     if-ne v7, v1, :cond_1
 
-    return v6
+    goto/16 :goto_d
 
     :cond_1
     if-eq v8, v14, :cond_3
@@ -307,53 +307,57 @@
     goto :goto_3
 
     :cond_b
+    const/16 v17, 0x2
+
     shr-int/lit8 v2, v8, 0x5
 
-    const/4 v15, -0x2
+    move/from16 v18, v3
 
-    const/16 v9, 0x80
+    const/4 v3, -0x2
 
-    if-ne v2, v15, :cond_17
+    const/16 v15, 0x80
 
-    add-int/lit8 v2, v5, 0x1
+    if-ne v2, v3, :cond_17
 
-    if-gt v4, v2, :cond_d
+    add-int/lit8 v3, v5, 0x1
+
+    if-gt v4, v3, :cond_d
 
     if-ne v7, v1, :cond_c
 
-    return v6
+    goto/16 :goto_d
 
     :cond_c
     return v16
 
     :cond_d
-    aget-byte v2, v0, v2
+    aget-byte v2, v0, v3
 
-    and-int/lit16 v15, v2, 0xc0
+    and-int/lit16 v3, v2, 0xc0
 
-    if-ne v15, v9, :cond_15
+    if-ne v3, v15, :cond_15
 
     xor-int/lit16 v2, v2, 0xf80
 
-    shl-int/lit8 v8, v8, 0x6
+    shl-int/lit8 v3, v8, 0x6
 
-    xor-int/2addr v2, v8
+    xor-int/2addr v2, v3
 
-    if-ge v2, v9, :cond_f
+    if-ge v2, v15, :cond_f
 
     if-ne v7, v1, :cond_e
 
-    return v6
+    goto/16 :goto_d
 
     :cond_e
     return v16
 
     :cond_f
-    add-int/lit8 v8, v7, 0x1
+    add-int/lit8 v3, v7, 0x1
 
     if-ne v7, v1, :cond_10
 
-    return v6
+    goto/16 :goto_d
 
     :cond_10
     if-eq v2, v14, :cond_12
@@ -374,9 +378,7 @@
     goto :goto_6
 
     :cond_12
-    const v7, 0xfffd
-
-    if-ne v2, v7, :cond_13
+    if-ne v2, v9, :cond_13
 
     :goto_6
     return v16
@@ -386,113 +388,111 @@
 
     if-ge v2, v7, :cond_14
 
-    move v2, v3
+    move/from16 v2, v18
 
     goto :goto_7
 
     :cond_14
-    const/4 v2, 0x2
+    move/from16 v2, v17
 
     :goto_7
     add-int/2addr v6, v2
 
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object v2, Lnf/x;->a:Lnf/x;
 
-    const/4 v2, 0x2
-
-    add-int/2addr v5, v2
+    add-int/lit8 v5, v5, 0x2
 
     :goto_8
-    move v7, v8
+    move v7, v3
+
+    move/from16 v3, v18
 
     goto/16 :goto_0
 
     :cond_15
     if-ne v7, v1, :cond_16
 
-    return v6
+    goto/16 :goto_d
 
     :cond_16
     return v16
 
     :cond_17
-    const/4 v2, 0x2
+    shr-int/lit8 v2, v8, 0x4
 
-    shr-int/lit8 v10, v8, 0x4
+    const v9, 0xe000
 
-    const v11, 0xe000
+    const v10, 0xd800
 
-    const v12, 0xd800
+    if-ne v2, v3, :cond_27
 
-    if-ne v10, v15, :cond_27
+    add-int/lit8 v2, v5, 0x2
 
-    add-int/lit8 v10, v5, 0x2
-
-    if-gt v4, v10, :cond_19
+    if-gt v4, v2, :cond_19
 
     if-ne v7, v1, :cond_18
 
-    return v6
+    goto/16 :goto_d
 
     :cond_18
     return v16
 
     :cond_19
-    add-int/lit8 v2, v5, 0x1
+    add-int/lit8 v3, v5, 0x1
+
+    aget-byte v3, v0, v3
+
+    and-int/lit16 v11, v3, 0xc0
+
+    if-ne v11, v15, :cond_25
 
     aget-byte v2, v0, v2
 
-    and-int/lit16 v15, v2, 0xc0
+    and-int/lit16 v11, v2, 0xc0
 
-    if-ne v15, v9, :cond_25
+    if-ne v11, v15, :cond_23
 
-    aget-byte v10, v0, v10
+    const v11, -0x1e080
 
-    and-int/lit16 v15, v10, 0xc0
+    xor-int/2addr v2, v11
 
-    if-ne v15, v9, :cond_23
+    shl-int/lit8 v3, v3, 0x6
 
-    const v9, -0x1e080
+    xor-int/2addr v2, v3
 
-    xor-int/2addr v9, v10
+    shl-int/lit8 v3, v8, 0xc
 
-    shl-int/lit8 v2, v2, 0x6
+    xor-int/2addr v2, v3
 
-    xor-int/2addr v2, v9
+    const/16 v3, 0x800
 
-    shl-int/lit8 v8, v8, 0xc
-
-    xor-int/2addr v2, v8
-
-    const/16 v8, 0x800
-
-    if-ge v2, v8, :cond_1b
+    if-ge v2, v3, :cond_1b
 
     if-ne v7, v1, :cond_1a
 
-    return v6
+    goto/16 :goto_d
 
     :cond_1a
     return v16
 
     :cond_1b
-    if-gt v12, v2, :cond_1d
+    if-gt v10, v2, :cond_1d
 
-    if-ge v2, v11, :cond_1d
+    if-ge v2, v9, :cond_1d
 
     if-ne v7, v1, :cond_1c
 
-    return v6
+    goto/16 :goto_d
 
     :cond_1c
     return v16
 
     :cond_1d
-    add-int/lit8 v8, v7, 0x1
+    add-int/lit8 v3, v7, 0x1
 
     if-ne v7, v1, :cond_1e
 
-    return v6
+    goto/16 :goto_d
 
     :cond_1e
     if-eq v2, v14, :cond_20
@@ -501,9 +501,7 @@
 
     if-ltz v2, :cond_1f
 
-    const/16 v7, 0x20
-
-    if-ge v2, v7, :cond_1f
+    if-ge v2, v12, :cond_1f
 
     goto :goto_9
 
@@ -531,17 +529,17 @@
 
     if-ge v2, v7, :cond_22
 
-    move v2, v3
+    move/from16 v2, v18
 
     goto :goto_a
 
     :cond_22
-    const/4 v2, 0x2
+    move/from16 v2, v17
 
     :goto_a
     add-int/2addr v6, v2
 
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object v2, Lnf/x;->a:Lnf/x;
 
     add-int/lit8 v5, v5, 0x3
 
@@ -550,7 +548,7 @@
     :cond_23
     if-ne v7, v1, :cond_24
 
-    return v6
+    goto/16 :goto_d
 
     :cond_24
     return v16
@@ -558,7 +556,7 @@
     :cond_25
     if-ne v7, v1, :cond_26
 
-    return v6
+    goto/16 :goto_d
 
     :cond_26
     return v16
@@ -566,7 +564,7 @@
     :cond_27
     shr-int/lit8 v2, v8, 0x3
 
-    if-ne v2, v15, :cond_3b
+    if-ne v2, v3, :cond_3b
 
     add-int/lit8 v2, v5, 0x3
 
@@ -574,100 +572,96 @@
 
     if-ne v7, v1, :cond_28
 
-    return v6
+    goto/16 :goto_d
 
     :cond_28
     return v16
 
     :cond_29
-    add-int/lit8 v10, v5, 0x1
+    add-int/lit8 v3, v5, 0x1
 
-    aget-byte v10, v0, v10
+    aget-byte v3, v0, v3
 
-    and-int/lit16 v15, v10, 0xc0
+    and-int/lit16 v11, v3, 0xc0
 
-    if-ne v15, v9, :cond_39
+    if-ne v11, v15, :cond_39
 
-    const/4 v15, 0x2
+    add-int/lit8 v11, v5, 0x2
 
-    add-int/lit8 v17, v5, 0x2
+    aget-byte v11, v0, v11
 
-    aget-byte v15, v0, v17
+    and-int/lit16 v12, v11, 0xc0
 
-    and-int/lit16 v13, v15, 0xc0
-
-    if-ne v13, v9, :cond_37
+    if-ne v12, v15, :cond_37
 
     aget-byte v2, v0, v2
 
-    and-int/lit16 v13, v2, 0xc0
+    and-int/lit16 v12, v2, 0xc0
 
-    if-ne v13, v9, :cond_35
+    if-ne v12, v15, :cond_35
 
-    const v9, 0x381f80
+    const v12, 0x381f80
 
-    xor-int/2addr v2, v9
+    xor-int/2addr v2, v12
 
-    shl-int/lit8 v9, v15, 0x6
+    shl-int/lit8 v11, v11, 0x6
 
-    xor-int/2addr v2, v9
+    xor-int/2addr v2, v11
 
-    shl-int/lit8 v9, v10, 0xc
+    shl-int/lit8 v3, v3, 0xc
 
-    xor-int/2addr v2, v9
+    xor-int/2addr v2, v3
 
-    shl-int/lit8 v8, v8, 0x12
+    shl-int/lit8 v3, v8, 0x12
 
-    xor-int/2addr v2, v8
+    xor-int/2addr v2, v3
 
-    const v8, 0x10ffff
+    const v3, 0x10ffff
 
-    if-le v2, v8, :cond_2b
+    if-le v2, v3, :cond_2b
 
     if-ne v7, v1, :cond_2a
 
-    return v6
+    goto :goto_d
 
     :cond_2a
     return v16
 
     :cond_2b
-    if-gt v12, v2, :cond_2d
+    if-gt v10, v2, :cond_2d
 
-    if-ge v2, v11, :cond_2d
+    if-ge v2, v9, :cond_2d
 
     if-ne v7, v1, :cond_2c
 
-    return v6
+    goto :goto_d
 
     :cond_2c
     return v16
 
     :cond_2d
-    const/high16 v8, 0x10000
+    const/high16 v3, 0x10000
 
-    if-ge v2, v8, :cond_2f
+    if-ge v2, v3, :cond_2f
 
     if-ne v7, v1, :cond_2e
 
-    return v6
+    goto :goto_d
 
     :cond_2e
     return v16
 
     :cond_2f
-    add-int/lit8 v8, v7, 0x1
+    add-int/lit8 v3, v7, 0x1
 
     if-ne v7, v1, :cond_30
 
-    return v6
+    goto :goto_d
 
     :cond_30
     if-eq v2, v14, :cond_32
 
-    const/16 v7, 0xd
-
-    if-eq v2, v7, :cond_32
+    if-eq v2, v13, :cond_32
 
     if-ltz v2, :cond_31
 
@@ -701,17 +695,17 @@
 
     if-ge v2, v7, :cond_34
 
-    move v2, v3
+    move/from16 v2, v18
 
     goto :goto_c
 
     :cond_34
-    const/4 v2, 0x2
+    move/from16 v2, v17
 
     :goto_c
     add-int/2addr v6, v2
 
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object v2, Lnf/x;->a:Lnf/x;
 
     add-int/lit8 v5, v5, 0x4
 
@@ -720,7 +714,7 @@
     :cond_35
     if-ne v7, v1, :cond_36
 
-    return v6
+    goto :goto_d
 
     :cond_36
     return v16
@@ -728,7 +722,7 @@
     :cond_37
     if-ne v7, v1, :cond_38
 
-    return v6
+    goto :goto_d
 
     :cond_38
     return v16
@@ -736,7 +730,7 @@
     :cond_39
     if-ne v7, v1, :cond_3a
 
-    return v6
+    goto :goto_d
 
     :cond_3a
     return v16
@@ -744,12 +738,13 @@
     :cond_3b
     if-ne v7, v1, :cond_3c
 
-    return v6
+    goto :goto_d
 
     :cond_3c
     return v16
 
     :cond_3d
+    :goto_d
     return v6
 .end method
 
@@ -852,13 +847,10 @@
     :cond_0
     if-ge v7, v8, :cond_1
 
-    goto :goto_1
+    return v5
 
     :cond_1
-    move v5, v6
-
-    :goto_1
-    return v5
+    return v6
 
     :cond_2
     if-ne v0, v1, :cond_3
@@ -868,13 +860,10 @@
     :cond_3
     if-ge v0, v1, :cond_4
 
-    goto :goto_2
+    return v5
 
     :cond_4
-    move v5, v6
-
-    :goto_2
-    return v5
+    return v6
 .end method
 
 .method public static final commonCopyInto(Lokio/ByteString;I[BII)V
@@ -884,7 +873,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "target"
+    const-string v0, "target"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -894,7 +883,7 @@
 
     add-int/2addr p4, p1
 
-    invoke-static {p0, p2, p3, p1, p4}, LFg/C;->d([B[BIII)V
+    invoke-static {p0, p2, p3, p1, p4}, LIg/u;->l([B[BIII)V
 
     return-void
 .end method
@@ -916,13 +905,12 @@
 
     invoke-direct {v0, p0}, Lokio/ByteString;-><init>([B)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public static final commonDecodeHex(Ljava/lang/String;)Lokio/ByteString;
@@ -1037,7 +1025,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "suffix"
+    const-string v0, "suffix"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1072,7 +1060,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "suffix"
+    const-string v0, "suffix"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1107,7 +1095,7 @@
 
     if-ne p1, p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     instance-of v1, p1, Lokio/ByteString;
@@ -1146,13 +1134,10 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public static final commonGetByte(Lokio/ByteString;I)B
@@ -1536,12 +1521,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1637,7 +1621,7 @@
 
     move-result-object p0
 
-    invoke-static {p0, p1, p2}, LFg/C;->f([BII)[B
+    invoke-static {p0, p1, p2}, LIg/u;->q([BII)[B
 
     move-result-object p0
 
@@ -1669,7 +1653,7 @@
 
     const/16 p2, 0x29
 
-    invoke-static {p1, p0, p2}, LA/S;->i(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {p1, p0, p2}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1942,7 +1926,7 @@
 
     add-int/2addr p2, p1
 
-    invoke-static {p0, p1, p2}, LFg/C;->f([BII)[B
+    invoke-static {p0, p1, p2}, LIg/u;->q([BII)[B
 
     move-result-object p0
 
@@ -1983,7 +1967,7 @@
 
     const/4 v2, -0x1
 
-    const-string/jumbo v3, "\u2026]"
+    const-string v3, "\u2026]"
 
     const/4 v4, 0x0
 
@@ -2019,7 +2003,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     new-instance v0, Ljava/lang/StringBuilder;
@@ -2069,7 +2053,7 @@
 
     move-result-object p0
 
-    invoke-static {p0, v4, v1}, LFg/C;->f([BII)[B
+    invoke-static {p0, v4, v1}, LIg/u;->q([BII)[B
 
     move-result-object p0
 
@@ -2090,7 +2074,6 @@
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
     :cond_3
@@ -2117,7 +2100,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, LA/S;->i(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2140,7 +2123,7 @@
 
     move-result-object v2
 
-    const-string/jumbo v4, "substring(...)"
+    const-string v4, "substring(...)"
 
     invoke-static {v2, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2148,7 +2131,7 @@
 
     const-string v7, "\\\\"
 
-    invoke-static {v2, v4, v7}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4, v7}, LTg/l;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2156,7 +2139,7 @@
 
     const-string v7, "\\n"
 
-    invoke-static {v2, v4, v7}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4, v7}, LTg/l;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2164,7 +2147,7 @@
 
     const-string v7, "\\r"
 
-    invoke-static {v2, v4, v7}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4, v7}, LTg/l;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2198,16 +2181,15 @@
 
     move-result-object p0
 
-    goto :goto_2
+    return-object p0
 
     :cond_6
     const-string p0, "[text="
 
-    invoke-static {v6, p0, v2}, LA/P;->b(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, p0, v2}, LC/H;->f(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_2
     return-object p0
 .end method
 
@@ -2271,7 +2253,7 @@
 
     sub-int/2addr p0, v0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/16 v0, 0x61
@@ -2284,7 +2266,7 @@
 
     add-int/lit8 p0, p0, -0x57
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/16 v0, 0x41
@@ -2297,7 +2279,6 @@
 
     add-int/lit8 p0, p0, -0x37
 
-    :goto_0
     return p0
 
     :cond_2

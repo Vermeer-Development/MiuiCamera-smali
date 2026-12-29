@@ -34,16 +34,18 @@
 
     iget-object p0, p0, Lcom/android/camera/module/c0;->b:Lcom/android/camera/module/VideoModule;
 
-    check-cast p1, LV3/P0;
-
     packed-switch v0, :pswitch_data_0
 
-    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->Hj(Lcom/android/camera/module/VideoModule;LV3/P0;)V
+    check-cast p1, LX3/P0;
+
+    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->rj(Lcom/android/camera/module/VideoModule;LX3/P0;)V
 
     return-void
 
     :pswitch_0
-    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->tj(Lcom/android/camera/module/VideoModule;LV3/P0;)V
+    check-cast p1, Landroidx/fragment/app/FragmentActivity;
+
+    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->se(Lcom/android/camera/module/VideoModule;Landroidx/fragment/app/FragmentActivity;)V
 
     return-void
 

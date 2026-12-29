@@ -16,9 +16,6 @@
 .field final zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzxk;
     .annotation build Landroidx/annotation/VisibleForTesting;
     .end annotation
-
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
 .end field
 
 .field private final zze:Z
@@ -275,7 +272,7 @@
 
     sget-object p0, Lcom/google/mlkit/common/sdkinternal/OptionalModuleUtils;->EMPTY_FEATURES:[Lcom/google/android/gms/common/Feature;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x1
@@ -288,7 +285,6 @@
 
     aput-object v1, p0, v0
 
-    :goto_0
     return-object p0
 .end method
 

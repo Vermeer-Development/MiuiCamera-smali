@@ -32,29 +32,29 @@
         "T",
         "Landroidx/datastore/core/Message;",
         "Lkotlin/Function2;",
-        "Lof/e;",
+        "Lrf/e;",
         "",
         "transform",
-        "LSg/q;",
+        "LVg/p;",
         "ack",
         "Landroidx/datastore/core/State;",
         "lastState",
-        "Lof/h;",
+        "Lrf/g;",
         "callerContext",
         "<init>",
-        "(Lzf/p;LSg/q;Landroidx/datastore/core/State;Lof/h;)V",
-        "Lzf/p;",
+        "(LCf/p;LVg/p;Landroidx/datastore/core/State;Lrf/g;)V",
+        "LCf/p;",
         "getTransform",
-        "()Lzf/p;",
-        "LSg/q;",
+        "()LCf/p;",
+        "LVg/p;",
         "getAck",
-        "()LSg/q;",
+        "()LVg/p;",
         "Landroidx/datastore/core/State;",
         "getLastState",
         "()Landroidx/datastore/core/State;",
-        "Lof/h;",
+        "Lrf/g;",
         "getCallerContext",
-        "()Lof/h;",
+        "()Lrf/g;",
         "datastore-core_release"
     }
     k = 0x1
@@ -68,16 +68,16 @@
 
 
 # instance fields
-.field private final ack:LSg/q;
+.field private final ack:LVg/p;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LSg/q<",
+            "LVg/p<",
             "TT;>;"
         }
     .end annotation
 .end field
 
-.field private final callerContext:Lof/h;
+.field private final callerContext:Lrf/g;
 
 .field private final lastState:Landroidx/datastore/core/State;
     .annotation system Ldalvik/annotation/Signature;
@@ -88,12 +88,12 @@
     .end annotation
 .end field
 
-.field private final transform:Lzf/p;
+.field private final transform:LCf/p;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/p<",
+            "LCf/p<",
             "TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;",
             "Ljava/lang/Object;",
             ">;"
@@ -103,22 +103,22 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/p;LSg/q;Landroidx/datastore/core/State;Lof/h;)V
+.method public constructor <init>(LCf/p;LVg/p;Landroidx/datastore/core/State;Lrf/g;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/p<",
+            "LCf/p<",
             "-TT;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "LSg/q<",
+            "LVg/p<",
             "TT;>;",
             "Landroidx/datastore/core/State<",
             "TT;>;",
-            "Lof/h;",
+            "Lrf/g;",
             ")V"
         }
     .end annotation
@@ -139,38 +139,38 @@
 
     invoke-direct {p0, v0}, Landroidx/datastore/core/Message;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    iput-object p1, p0, Landroidx/datastore/core/Message$Update;->transform:Lzf/p;
+    iput-object p1, p0, Landroidx/datastore/core/Message$Update;->transform:LCf/p;
 
-    iput-object p2, p0, Landroidx/datastore/core/Message$Update;->ack:LSg/q;
+    iput-object p2, p0, Landroidx/datastore/core/Message$Update;->ack:LVg/p;
 
     iput-object p3, p0, Landroidx/datastore/core/Message$Update;->lastState:Landroidx/datastore/core/State;
 
-    iput-object p4, p0, Landroidx/datastore/core/Message$Update;->callerContext:Lof/h;
+    iput-object p4, p0, Landroidx/datastore/core/Message$Update;->callerContext:Lrf/g;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final getAck()LSg/q;
+.method public final getAck()LVg/p;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LSg/q<",
+            "LVg/p<",
             "TT;>;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/datastore/core/Message$Update;->ack:LSg/q;
+    iget-object p0, p0, Landroidx/datastore/core/Message$Update;->ack:LVg/p;
 
     return-object p0
 .end method
 
-.method public final getCallerContext()Lof/h;
+.method public final getCallerContext()Lrf/g;
     .locals 0
 
-    iget-object p0, p0, Landroidx/datastore/core/Message$Update;->callerContext:Lof/h;
+    iget-object p0, p0, Landroidx/datastore/core/Message$Update;->callerContext:Lrf/g;
 
     return-object p0
 .end method
@@ -190,21 +190,21 @@
     return-object p0
 .end method
 
-.method public final getTransform()Lzf/p;
+.method public final getTransform()LCf/p;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lzf/p<",
+            "LCf/p<",
             "TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;",
             "Ljava/lang/Object;",
             ">;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/datastore/core/Message$Update;->transform:Lzf/p;
+    iget-object p0, p0, Landroidx/datastore/core/Message$Update;->transform:LCf/p;
 
     return-object p0
 .end method

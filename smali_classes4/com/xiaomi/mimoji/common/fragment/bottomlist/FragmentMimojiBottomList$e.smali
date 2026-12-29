@@ -38,7 +38,7 @@
 
 # virtual methods
 .method public final handleMessage(Landroid/os/Message;)V
-    .locals 3
+    .locals 2
     .param p1    # Landroid/os/Message;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -57,13 +57,13 @@
 
     if-ne v0, v1, :cond_2
 
-    invoke-static {}, Lld/b;->a()Lld/b;
+    invoke-static {}, Lnd/b;->a()Lnd/b;
 
     move-result-object v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object p1, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -74,9 +74,7 @@
 
     iget-object v1, p0, Lcom/xiaomi/mimoji/common/fragment/bottomlist/FragmentMimojiBottomList$e;->a:Lcom/xiaomi/mimoji/common/fragment/bottomlist/FragmentMimojiBottomList;
 
-    iget-boolean v2, v1, Lcom/xiaomi/mimoji/common/fragment/bottomlist/FragmentMimojiBottomList;->s:Z
-
-    invoke-interface {v0, p1}, Lld/b;->v2(Lcom/xiaomi/mimoji/common/bean/AvatarItem;)Z
+    invoke-interface {v0, p1}, Lnd/b;->v2(Lcom/xiaomi/mimoji/common/bean/AvatarItem;)Z
 
     iget-boolean p1, v1, Lcom/xiaomi/mimoji/common/fragment/bottomlist/FragmentMimojiBottomList;->s:Z
 
@@ -84,20 +82,20 @@
 
     iget-object p1, v1, Lcom/xiaomi/mimoji/common/fragment/bottomlist/FragmentMimojiBottomList;->f:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v0, LA3/P;
+    new-instance v0, LC/t1;
 
-    const/16 v1, 0x18
+    const/16 v1, 0x16
 
-    invoke-direct {v0, p0, v1}, LA3/P;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/t1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 p0, 0x0
 
-    invoke-interface {v0, p0}, Lld/b;->l3(Lcom/xiaomi/mimoji/common/bean/MimojiBgItem;)V
+    invoke-interface {v0, p0}, Lnd/b;->m3(Lcom/xiaomi/mimoji/common/bean/MimojiBgItem;)V
 
     throw p0
 

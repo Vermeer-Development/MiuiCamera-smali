@@ -77,7 +77,7 @@
 
     move-result-object v3
 
-    const p0, 0x7f140860
+    const p0, 0x7f14092c
 
     invoke-virtual {p2, p0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -177,11 +177,11 @@
 .method public getOfficialStatName(Landroid/content/Context;Ljava/lang/String;J)Ljava/lang/String;
     .locals 7
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lf0/q0;->H()Z
+    invoke-virtual {p0}, Lh0/w0;->H()Z
 
     move-result p0
 
@@ -244,7 +244,7 @@
 
     if-nez p0, :cond_5
 
-    const-string/jumbo p0, "soft_blues"
+    const-string p0, "soft_blues"
 
     return-object p0
 
@@ -274,23 +274,25 @@
 
     move-object/from16 v0, p0
 
-    move-object/from16 v11, p1
+    move-object/from16 v7, p1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lf0/q0;->H()Z
+    invoke-virtual {v1}, Lh0/w0;->H()Z
 
     move-result v1
 
-    const-string v12, "0"
+    const-string v11, "0"
 
-    const-string v14, "1"
+    const v12, 0x7f14092a
 
-    const-string v15, "2"
+    const-string v13, "1"
 
-    const/4 v10, 0x0
+    const-string v14, "2"
+
+    const/4 v15, 0x0
 
     if-eqz v1, :cond_3
 
@@ -302,7 +304,7 @@
 
     if-nez v1, :cond_0
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v7}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v1
 
@@ -310,23 +312,23 @@
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
 
-    move-result-object v16
+    move-result-object v10
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
 
     move-result-object v2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
 
     move-result-object v3
 
-    const v4, 0x7f140862
+    const v4, 0x7f14092e
 
-    invoke-virtual {v11, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v7, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v6
 
@@ -336,13 +338,7 @@
 
     const-string v5, "3"
 
-    move-object/from16 v7, p1
-
     move/from16 v8, p2
-
-    move v13, v10
-
-    move-object/from16 v10, v16
 
     invoke-static/range {v1 .. v10}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;->createOfficialItem(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Landroid/content/Context;IZ[Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
@@ -350,23 +346,18 @@
 
     check-cast v1, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspaceItem;
 
-    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v2, v13, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
-
-    goto :goto_0
+    invoke-interface {v2, v15, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     :cond_0
-    move v13, v10
-
-    :goto_0
-    invoke-virtual {v0, v15}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+    invoke-virtual {v0, v14}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
     move-result-object v1
 
     if-nez v1, :cond_1
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v7}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v1
 
@@ -376,21 +367,21 @@
 
     move-result-object v10
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
 
     move-result-object v2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
 
     move-result-object v3
 
-    const v4, 0x7f140861
+    const v4, 0x7f14092d
 
-    invoke-virtual {v11, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v7, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v6
 
@@ -400,8 +391,6 @@
 
     const-string v5, "2"
 
-    move-object/from16 v7, p1
-
     move/from16 v8, p2
 
     invoke-static/range {v1 .. v10}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;->createOfficialItem(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Landroid/content/Context;IZ[Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
@@ -410,18 +399,18 @@
 
     check-cast v1, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspaceItem;
 
-    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v2, v13, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v2, v15, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     :cond_1
-    invoke-virtual {v0, v14}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+    invoke-virtual {v0, v13}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
     move-result-object v1
 
     if-nez v1, :cond_2
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v7}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v1
 
@@ -431,21 +420,19 @@
 
     move-result-object v10
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
 
     move-result-object v2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
 
     move-result-object v3
 
-    const v4, 0x7f14085e
-
-    invoke-virtual {v11, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v7, v12}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v6
 
@@ -455,8 +442,6 @@
 
     const-string v5, "1"
 
-    move-object/from16 v7, p1
-
     move/from16 v8, p2
 
     invoke-static/range {v1 .. v10}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;->createOfficialItem(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Landroid/content/Context;IZ[Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
@@ -465,18 +450,18 @@
 
     check-cast v1, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspaceItem;
 
-    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v2, v13, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v2, v15, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     :cond_2
-    invoke-virtual {v0, v12}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+    invoke-virtual {v0, v11}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
     move-result-object v1
 
     if-nez v1, :cond_6
 
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v7}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v1
 
@@ -486,21 +471,21 @@
 
     move-result-object v10
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
 
     move-result-object v2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
 
     move-result-object v3
 
-    const v4, 0x7f140860
+    const v4, 0x7f14092c
 
-    invoke-virtual {v11, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v7, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v6
 
@@ -510,8 +495,6 @@
 
     const-string v5, "0"
 
-    move-object/from16 v7, p1
-
     move/from16 v8, p2
 
     invoke-static/range {v1 .. v10}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;->createOfficialItem(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Landroid/content/Context;IZ[Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
@@ -520,15 +503,13 @@
 
     check-cast v1, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspaceItem;
 
-    iget-object v0, v0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v0, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v0, v13, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v0, v15, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
-    goto/16 :goto_1
+    return-void
 
     :cond_3
-    move v13, v10
-
     const-string v1, "p_pref_qc_camera_style_color_tone_key_-25"
 
     const-string v2, "p_pref_qc_camera_style_color_temp_key_5"
@@ -559,27 +540,27 @@
 
     move-result-object v10
 
-    invoke-virtual {v0, v15}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+    invoke-virtual {v0, v14}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
     move-result-object v1
 
     if-nez v1, :cond_4
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
 
     move-result-object v2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
 
     move-result-object v3
 
-    const v4, 0x7f14085f
+    const v4, 0x7f14092b
 
-    invoke-virtual {v11, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v7, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v6
 
@@ -589,8 +570,6 @@
 
     const-string v5, "2"
 
-    move-object/from16 v7, p1
-
     move/from16 v8, p2
 
     invoke-static/range {v1 .. v10}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;->createOfficialItem(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Landroid/content/Context;IZ[Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
@@ -599,32 +578,32 @@
 
     check-cast v1, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspaceItem;
 
-    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v2, v13, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v2, v15, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     :cond_4
-    invoke-virtual {v0, v14}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+    invoke-virtual {v0, v13}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
     move-result-object v1
 
     if-nez v1, :cond_5
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
 
     move-result-object v2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
 
     move-result-object v3
 
-    const v4, 0x7f14085d
+    const v4, 0x7f140929
 
-    invoke-virtual {v11, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v7, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v6
 
@@ -633,8 +612,6 @@
     const/4 v4, 0x0
 
     const-string v5, "1"
-
-    move-object/from16 v7, p1
 
     move/from16 v8, p2
 
@@ -646,32 +623,30 @@
 
     check-cast v1, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspaceItem;
 
-    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v2, v13, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v2, v15, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     :cond_5
-    invoke-virtual {v0, v12}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+    invoke-virtual {v0, v11}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
     move-result-object v1
 
     if-nez v1, :cond_6
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getFolderName()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;->getItemClass()Ljava/lang/Class;
 
     move-result-object v2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getWorkspaceDir()Ljava/lang/String;
 
     move-result-object v3
 
-    const v4, 0x7f14085e
-
-    invoke-virtual {v11, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v7, v12}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v6
 
@@ -680,8 +655,6 @@
     const/4 v4, 0x0
 
     const-string v5, "0"
-
-    move-object/from16 v7, p1
 
     move/from16 v8, p2
 
@@ -693,12 +666,11 @@
 
     check-cast v1, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspaceItem;
 
-    iget-object v0, v0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v0, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v0, v13, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v0, v15, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     :cond_6
-    :goto_1
     return-void
 .end method
 

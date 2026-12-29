@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroidx/core/util/Consumer;
+.implements Landroidx/savedstate/SavedStateRegistry$SavedStateProvider;
 
 
 # instance fields
@@ -23,14 +23,14 @@
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
+.method public final saveState()Landroid/os/Bundle;
     .locals 0
 
     iget-object p0, p0, Landroidx/fragment/app/o;->a:Landroidx/fragment/app/FragmentManager;
 
-    check-cast p1, Landroidx/core/app/MultiWindowModeChangedInfo;
+    invoke-static {p0}, Landroidx/fragment/app/FragmentManager;->b(Landroidx/fragment/app/FragmentManager;)Landroid/os/Bundle;
 
-    invoke-static {p0, p1}, Landroidx/fragment/app/FragmentManager;->d(Landroidx/fragment/app/FragmentManager;Landroidx/core/app/MultiWindowModeChangedInfo;)V
+    move-result-object p0
 
-    return-void
+    return-object p0
 .end method

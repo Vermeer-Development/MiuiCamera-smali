@@ -129,7 +129,7 @@
 
     const-string p2, "; got: "
 
-    invoke-static {p1, p0, p2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p0, p2}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -153,11 +153,11 @@
 
 # virtual methods
 .method public init(IJ)V
-    .locals 9
+    .locals 8
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/wav/WavExtractor$PassthroughOutputWriter;->extractorOutput:Lcom/google/android/exoplayer2/extractor/ExtractorOutput;
 
-    new-instance v8, Lcom/google/android/exoplayer2/extractor/wav/WavSeekMap;
+    new-instance v1, Lcom/google/android/exoplayer2/extractor/wav/WavSeekMap;
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/extractor/wav/WavExtractor$PassthroughOutputWriter;->wavFormat:Lcom/google/android/exoplayer2/extractor/wav/WavFormat;
 
@@ -165,13 +165,11 @@
 
     int-to-long v4, p1
 
-    move-object v1, v8
-
     move-wide v6, p2
 
     invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/extractor/wav/WavSeekMap;-><init>(Lcom/google/android/exoplayer2/extractor/wav/WavFormat;IJJ)V
 
-    invoke-interface {v0, v8}, Lcom/google/android/exoplayer2/extractor/ExtractorOutput;->seekMap(Lcom/google/android/exoplayer2/extractor/SeekMap;)V
+    invoke-interface {v0, v1}, Lcom/google/android/exoplayer2/extractor/ExtractorOutput;->seekMap(Lcom/google/android/exoplayer2/extractor/SeekMap;)V
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/extractor/wav/WavExtractor$PassthroughOutputWriter;->trackOutput:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
@@ -295,7 +293,7 @@
 
     iget v1, v0, Lcom/google/android/exoplayer2/extractor/wav/WavExtractor$PassthroughOutputWriter;->pendingOutputBytes:I
 
-    sub-int/2addr v1, v15
+    sub-int v16, v1, v15
 
     iget-object v11, v0, Lcom/google/android/exoplayer2/extractor/wav/WavExtractor$PassthroughOutputWriter;->trackOutput:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
@@ -303,9 +301,9 @@
 
     const/16 v17, 0x0
 
-    move/from16 v16, v1
-
     invoke-interface/range {v11 .. v17}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleMetadata(JIIILcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;)V
+
+    move/from16 v1, v16
 
     iget-wide v7, v0, Lcom/google/android/exoplayer2/extractor/wav/WavExtractor$PassthroughOutputWriter;->outputFrameCount:J
 
@@ -320,11 +318,10 @@
     :cond_2
     if-gtz v5, :cond_3
 
-    goto :goto_1
+    return v6
 
     :cond_3
-    const/4 v6, 0x0
+    const/4 v0, 0x0
 
-    :goto_1
-    return v6
+    return v0
 .end method

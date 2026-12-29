@@ -7,32 +7,28 @@
 
 
 # instance fields
-.field public final synthetic a:Landroidx/work/Tracer;
+.field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/String;
+.field public final synthetic b:Ljava/lang/Object;
 
-.field public final synthetic c:Lzf/a;
+.field public final synthetic c:Ljava/lang/Object;
 
-.field public final synthetic d:Landroidx/lifecycle/MutableLiveData;
-
-.field public final synthetic e:Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;
+.field public final synthetic d:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)V
+.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
     .locals 0
 
+    iput p1, p0, Landroidx/work/c;->a:I
+
+    iput-object p2, p0, Landroidx/work/c;->b:Ljava/lang/Object;
+
+    iput-object p3, p0, Landroidx/work/c;->c:Ljava/lang/Object;
+
+    iput-object p4, p0, Landroidx/work/c;->d:Ljava/lang/Object;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Landroidx/work/c;->a:Landroidx/work/Tracer;
-
-    iput-object p2, p0, Landroidx/work/c;->b:Ljava/lang/String;
-
-    iput-object p3, p0, Landroidx/work/c;->c:Lzf/a;
-
-    iput-object p4, p0, Landroidx/work/c;->d:Landroidx/lifecycle/MutableLiveData;
-
-    iput-object p5, p0, Landroidx/work/c;->e:Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;
 
     return-void
 .end method
@@ -40,19 +36,49 @@
 
 # virtual methods
 .method public final run()V
-    .locals 4
+    .locals 2
 
-    iget-object v0, p0, Landroidx/work/c;->b:Ljava/lang/String;
+    iget v0, p0, Landroidx/work/c;->a:I
 
-    iget-object v1, p0, Landroidx/work/c;->c:Lzf/a;
+    packed-switch v0, :pswitch_data_0
 
-    iget-object v2, p0, Landroidx/work/c;->a:Landroidx/work/Tracer;
+    iget-object v0, p0, Landroidx/work/c;->b:Ljava/lang/Object;
 
-    iget-object v3, p0, Landroidx/work/c;->d:Landroidx/lifecycle/MutableLiveData;
+    check-cast v0, Lcom/xiaomi/camera/mivi/qcom/ICameraImageReceiver;
 
-    iget-object p0, p0, Landroidx/work/c;->e:Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;
+    iget-object v1, p0, Landroidx/work/c;->c:Ljava/lang/Object;
 
-    invoke-static {v2, v0, v1, v3, p0}, Landroidx/work/OperationKt;->b(Landroidx/work/Tracer;Ljava/lang/String;Lzf/a;Landroidx/lifecycle/MutableLiveData;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;)V
+    check-cast v1, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;
+
+    iget-object p0, p0, Landroidx/work/c;->d:Ljava/lang/Object;
+
+    check-cast p0, Ljava/lang/String;
+
+    invoke-static {v0, v1, p0}, Lcom/xiaomi/camera/mivi/qcom/ICameraImageReceiver;->b(Lcom/xiaomi/camera/mivi/qcom/ICameraImageReceiver;Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;Ljava/lang/String;)V
 
     return-void
+
+    :pswitch_0
+    iget-object v0, p0, Landroidx/work/c;->c:Ljava/lang/Object;
+
+    check-cast v0, Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;
+
+    iget-object v1, p0, Landroidx/work/c;->b:Ljava/lang/Object;
+
+    check-cast v1, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    iget-object p0, p0, Landroidx/work/c;->d:Ljava/lang/Object;
+
+    check-cast p0, LCf/a;
+
+    invoke-static {v1, v0, p0}, Landroidx/work/WorkerKt;->a(Ljava/util/concurrent/atomic/AtomicBoolean;Landroidx/concurrent/futures/CallbackToFutureAdapter$Completer;LCf/a;)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

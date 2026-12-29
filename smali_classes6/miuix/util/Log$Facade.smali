@@ -12,11 +12,11 @@
 
 
 # instance fields
-.field public a:LT0/b;
+.field public a:LU5/a;
 
 
 # virtual methods
-.method public final a(Lhi/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+.method public final a(Lli/a;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
     .locals 8
 
     invoke-static {}, Landroid/os/Process;->myTid()I
@@ -25,7 +25,7 @@
 
     int-to-long v3, v0
 
-    iget-object v1, p0, Lmiuix/util/Log$Facade;->a:LT0/b;
+    iget-object v1, p0, Lmiuix/util/Log$Facade;->a:LU5/a;
 
     move-object v2, p1
 
@@ -35,7 +35,7 @@
 
     move-object v7, p4
 
-    invoke-virtual/range {v1 .. v7}, LT0/b;->c(Lhi/a;JLjava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual/range {v1 .. v7}, LU5/a;->a(Lli/a;JLjava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     return-void
 .end method

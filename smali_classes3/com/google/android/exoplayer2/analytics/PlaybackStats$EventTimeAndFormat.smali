@@ -58,7 +58,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_4
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -68,7 +68,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/analytics/PlaybackStats$EventTimeAndFormat;
@@ -94,25 +94,19 @@
 
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/Format;->equals(Ljava/lang/Object;)Z
 
-    move-result v0
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_3
     iget-object p0, p1, Lcom/google/android/exoplayer2/analytics/PlaybackStats$EventTimeAndFormat;->format:Lcom/google/android/exoplayer2/Format;
 
     if-nez p0, :cond_4
 
-    goto :goto_0
-
-    :cond_4
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_5
-    :goto_1
+    :cond_4
+    :goto_0
     return v1
 .end method
 

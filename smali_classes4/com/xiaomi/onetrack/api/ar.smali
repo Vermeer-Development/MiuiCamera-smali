@@ -124,12 +124,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -282,7 +281,7 @@
 
     invoke-virtual {p1, p0}, Lcom/xiaomi/onetrack/api/ah;->a(Lcom/xiaomi/onetrack/api/ao;)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     const/4 p1, 0x0
@@ -344,7 +343,6 @@
 
     invoke-virtual {p1, p0}, Lcom/xiaomi/onetrack/api/ah;->a(Lcom/xiaomi/onetrack/api/ao;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -379,7 +377,7 @@
 
     if-eqz p0, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -404,7 +402,7 @@
 
     if-eqz p0, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1

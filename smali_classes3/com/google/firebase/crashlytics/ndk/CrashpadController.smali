@@ -64,7 +64,7 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Landroidx/core/view/K;->a(Landroid/app/ApplicationExitInfo;)I
+    invoke-static {p0}, LM2/l;->c(Landroid/app/ApplicationExitInfo;)I
 
     move-result v1
 
@@ -72,7 +72,7 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Landroidx/core/view/L;->c(Landroid/app/ApplicationExitInfo;)Ljava/lang/String;
+    invoke-static {p0}, Landroidx/core/view/x;->d(Landroid/app/ApplicationExitInfo;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -80,7 +80,7 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Landroidx/core/view/r;->b(Landroid/app/ApplicationExitInfo;)I
+    invoke-static {p0}, LH0/i;->a(Landroid/app/ApplicationExitInfo;)I
 
     move-result v1
 
@@ -88,7 +88,7 @@
 
     move-result-object v0
 
-    invoke-static {p0}, LA/U3;->b(Landroid/app/ApplicationExitInfo;)J
+    invoke-static {p0}, Landroidx/core/view/z;->a(Landroid/app/ApplicationExitInfo;)J
 
     move-result-wide v1
 
@@ -96,7 +96,7 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Landroidx/core/view/A;->a(Landroid/app/ApplicationExitInfo;)I
+    invoke-static {p0}, Landroidx/core/view/h;->b(Landroid/app/ApplicationExitInfo;)I
 
     move-result v1
 
@@ -104,7 +104,7 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Landroidx/core/view/B;->c(Landroid/app/ApplicationExitInfo;)J
+    invoke-static {p0}, Landroidx/core/view/i;->b(Landroid/app/ApplicationExitInfo;)J
 
     move-result-wide v1
 
@@ -112,7 +112,7 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Lcom/google/firebase/crashlytics/internal/common/i;->a(Landroid/app/ApplicationExitInfo;)J
+    invoke-static {p0}, Lcom/google/firebase/crashlytics/internal/common/h;->a(Landroid/app/ApplicationExitInfo;)J
 
     move-result-wide v1
 
@@ -205,12 +205,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -250,7 +249,7 @@
 
     check-cast v0, Landroid/app/ActivityManager;
 
-    invoke-static {v0}, Landroidx/core/view/F;->c(Landroid/app/ActivityManager;)Ljava/util/List;
+    invoke-static {v0}, LC/k0;->c(Landroid/app/ActivityManager;)Ljava/util/List;
 
     move-result-object v0
 
@@ -319,11 +318,11 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Landroidx/core/view/G;->b(Ljava/lang/Object;)Landroid/app/ApplicationExitInfo;
+    invoke-static {v0}, Landroidx/core/view/y;->a(Ljava/lang/Object;)Landroid/app/ApplicationExitInfo;
 
     move-result-object v0
 
-    invoke-static {v0}, Landroidx/core/view/r;->b(Landroid/app/ApplicationExitInfo;)I
+    invoke-static {v0}, LH0/i;->a(Landroid/app/ApplicationExitInfo;)I
 
     move-result v1
 
@@ -331,7 +330,7 @@
 
     if-ne v1, v2, :cond_0
 
-    invoke-static {v0}, LA/U3;->b(Landroid/app/ApplicationExitInfo;)J
+    invoke-static {v0}, Landroidx/core/view/z;->a(Landroid/app/ApplicationExitInfo;)J
 
     move-result-wide v1
 
@@ -355,7 +354,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_1
+    return-object p0
 
     :cond_3
     const/4 p1, 0x0
@@ -364,7 +363,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Landroidx/core/view/G;->b(Ljava/lang/Object;)Landroid/app/ApplicationExitInfo;
+    invoke-static {p0}, Landroidx/core/view/y;->a(Ljava/lang/Object;)Landroid/app/ApplicationExitInfo;
 
     move-result-object p0
 
@@ -372,7 +371,6 @@
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -429,7 +427,7 @@
     .end annotation
 
     :try_start_0
-    invoke-static {p0}, Landroidx/core/view/J;->c(Landroid/app/ApplicationExitInfo;)Ljava/io/InputStream;
+    invoke-static {p0}, Landroidx/core/view/v;->b(Landroid/app/ApplicationExitInfo;)Ljava/io/InputStream;
 
     move-result-object p0
 
@@ -514,7 +512,7 @@
 
     invoke-static {v2, p0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    goto :goto_2
+    return-void
 
     :catchall_0
     move-exception p1
@@ -560,7 +558,6 @@
 
     invoke-static {v1, p0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -771,7 +768,7 @@
 
     new-instance p1, Ljava/io/File;
 
-    const-string/jumbo v1, "session.json"
+    const-string v1, "session.json"
 
     invoke-direct {p1, v0, v1}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
@@ -834,12 +831,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -925,7 +921,7 @@
 
     iget-object p0, p0, Lcom/google/firebase/crashlytics/ndk/CrashpadController;->fileStore:Lcom/google/firebase/crashlytics/internal/persistence/FileStore;
 
-    const-string/jumbo p3, "session.json"
+    const-string p3, "session.json"
 
     invoke-static {p0, p1, p2, p3}, Lcom/google/firebase/crashlytics/ndk/CrashpadController;->writeSessionJsonFile(Lcom/google/firebase/crashlytics/internal/persistence/FileStore;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 

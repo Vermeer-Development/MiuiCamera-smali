@@ -152,9 +152,9 @@
 
     move-result-object p0
 
-    move-object v2, p0
+    check-cast p0, Lorg/apache/poi/hslf/model/Hyperlink;
 
-    check-cast v2, Lorg/apache/poi/hslf/model/Hyperlink;
+    return-object p0
 
     :cond_3
     return-object v2
@@ -321,10 +321,12 @@
 
     move-result p0
 
-    new-array v2, p0, [Lorg/apache/poi/hslf/model/Hyperlink;
+    new-array p0, p0, [Lorg/apache/poi/hslf/model/Hyperlink;
 
     .line 8
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    return-object p0
 
     :cond_2
     return-object v2
@@ -478,23 +480,23 @@
 
     iput p1, p0, Lorg/apache/poi/hslf/model/Hyperlink;->type:I
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_4
 
     const/4 v0, 0x1
 
-    if-eq p1, v0, :cond_2
+    if-eq p1, v0, :cond_3
 
     const/4 v0, 0x2
 
-    if-eq p1, v0, :cond_1
+    if-eq p1, v0, :cond_2
 
     const/4 v0, 0x3
 
-    if-eq p1, v0, :cond_0
+    if-eq p1, v0, :cond_1
 
     const/4 v0, 0x7
 
-    if-eq p1, v0, :cond_4
+    if-eq p1, v0, :cond_0
 
     const-string p1, ""
 
@@ -502,9 +504,10 @@
 
     iput-object p1, p0, Lorg/apache/poi/hslf/model/Hyperlink;->address:Ljava/lang/String;
 
-    goto :goto_0
-
     :cond_0
+    return-void
+
+    :cond_1
     const-string p1, "LAST"
 
     iput-object p1, p0, Lorg/apache/poi/hslf/model/Hyperlink;->title:Ljava/lang/String;
@@ -513,9 +516,9 @@
 
     iput-object p1, p0, Lorg/apache/poi/hslf/model/Hyperlink;->address:Ljava/lang/String;
 
-    goto :goto_0
+    return-void
 
-    :cond_1
+    :cond_2
     const-string p1, "FIRST"
 
     iput-object p1, p0, Lorg/apache/poi/hslf/model/Hyperlink;->title:Ljava/lang/String;
@@ -524,9 +527,9 @@
 
     iput-object p1, p0, Lorg/apache/poi/hslf/model/Hyperlink;->address:Ljava/lang/String;
 
-    goto :goto_0
+    return-void
 
-    :cond_2
+    :cond_3
     const-string p1, "PREV"
 
     iput-object p1, p0, Lorg/apache/poi/hslf/model/Hyperlink;->title:Ljava/lang/String;
@@ -535,9 +538,9 @@
 
     iput-object p1, p0, Lorg/apache/poi/hslf/model/Hyperlink;->address:Ljava/lang/String;
 
-    goto :goto_0
+    return-void
 
-    :cond_3
+    :cond_4
     const-string p1, "NEXT"
 
     iput-object p1, p0, Lorg/apache/poi/hslf/model/Hyperlink;->title:Ljava/lang/String;
@@ -546,7 +549,5 @@
 
     iput-object p1, p0, Lorg/apache/poi/hslf/model/Hyperlink;->address:Ljava/lang/String;
 
-    :cond_4
-    :goto_0
     return-void
 .end method

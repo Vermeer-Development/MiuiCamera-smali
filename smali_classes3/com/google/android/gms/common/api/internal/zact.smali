@@ -273,32 +273,32 @@
 
     move-result-object v6
 
-    move-object v7, p0
-
     move-object v8, p0
+
+    move-object v7, p0
 
     invoke-virtual/range {v2 .. v8}, Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;->buildClient(Landroid/content/Context;Landroid/os/Looper;Lcom/google/android/gms/common/internal/ClientSettings;Ljava/lang/Object;Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)Lcom/google/android/gms/common/api/Api$Client;
 
-    move-result-object v0
+    move-result-object p0
 
-    iput-object v0, p0, Lcom/google/android/gms/common/api/internal/zact;->zag:Lcom/google/android/gms/signin/zae;
+    iput-object p0, v7, Lcom/google/android/gms/common/api/internal/zact;->zag:Lcom/google/android/gms/signin/zae;
 
-    iput-object p1, p0, Lcom/google/android/gms/common/api/internal/zact;->zah:Lcom/google/android/gms/common/api/internal/zacs;
+    iput-object p1, v7, Lcom/google/android/gms/common/api/internal/zact;->zah:Lcom/google/android/gms/common/api/internal/zacs;
 
-    iget-object p1, p0, Lcom/google/android/gms/common/api/internal/zact;->zae:Ljava/util/Set;
+    iget-object p0, v7, Lcom/google/android/gms/common/api/internal/zact;->zae:Ljava/util/Set;
 
-    if-eqz p1, :cond_2
+    if-eqz p0, :cond_2
 
-    invoke-interface {p1}, Ljava/util/Set;->isEmpty()Z
+    invoke-interface {p0}, Ljava/util/Set;->isEmpty()Z
 
-    move-result p1
+    move-result p0
 
-    if-eqz p1, :cond_1
+    if-eqz p0, :cond_1
 
     goto :goto_0
 
     :cond_1
-    iget-object p0, p0, Lcom/google/android/gms/common/api/internal/zact;->zag:Lcom/google/android/gms/signin/zae;
+    iget-object p0, v7, Lcom/google/android/gms/common/api/internal/zact;->zag:Lcom/google/android/gms/signin/zae;
 
     invoke-interface {p0}, Lcom/google/android/gms/signin/zae;->zab()V
 
@@ -306,13 +306,13 @@
 
     :cond_2
     :goto_0
-    iget-object p1, p0, Lcom/google/android/gms/common/api/internal/zact;->zac:Landroid/os/Handler;
+    iget-object p0, v7, Lcom/google/android/gms/common/api/internal/zact;->zac:Landroid/os/Handler;
 
-    new-instance v0, Lcom/google/android/gms/common/api/internal/zacq;
+    new-instance p1, Lcom/google/android/gms/common/api/internal/zacq;
 
-    invoke-direct {v0, p0}, Lcom/google/android/gms/common/api/internal/zacq;-><init>(Lcom/google/android/gms/common/api/internal/zact;)V
+    invoke-direct {p1, v7}, Lcom/google/android/gms/common/api/internal/zacq;-><init>(Lcom/google/android/gms/common/api/internal/zact;)V
 
-    invoke-virtual {p1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {p0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method

@@ -1,72 +1,48 @@
 .class public final Lr9/d;
-.super Ljava/lang/Object;
+.super LCg/a;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/util/concurrent/ThreadFactory;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "LCg/a;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final a:I
-
-.field public final b:Ljava/util/concurrent/atomic/AtomicInteger;
-
-.field public final c:Ljava/lang/String;
+.field public d:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;I)V
+.method public constructor <init>()V
     .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, LCg/a;-><init>()V
 
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;
+    const/4 v0, 0x0
 
-    invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
-
-    iput-object v0, p0, Lr9/d;->b:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    iput-object p1, p0, Lr9/d;->c:Ljava/lang/String;
-
-    iput p2, p0, Lr9/d;->a:I
+    iput-object v0, p0, Lr9/d;->d:Ljava/util/ArrayList;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
-    .locals 3
+.method public final d()Ljava/lang/String;
+    .locals 0
 
-    new-instance v0, Lr9/d$a;
+    iget-object p0, p0, LCg/a;->b:Ljava/lang/Object;
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    check-cast p0, Lr9/h;
 
-    const-string v2, "AIVS-"
+    check-cast p0, Lr9/e;
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iget-object p0, p0, Lr9/e;->c:Ljava/lang/String;
 
-    iget-object v2, p0, Lr9/d;->c:Ljava/lang/String;
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const/16 v2, 0x2d
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    iget-object v2, p0, Lr9/d;->b:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
-
-    move-result v2
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-direct {v0, p0, p1, v1}, Lr9/d$a;-><init>(Lr9/d;Ljava/lang/Runnable;Ljava/lang/String;)V
-
-    return-object v0
+    return-object p0
 .end method

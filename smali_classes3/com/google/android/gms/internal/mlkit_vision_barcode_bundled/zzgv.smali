@@ -60,11 +60,9 @@
 
     move-result-object p0
 
-    move-object v3, p0
+    check-cast p0, Lsun/misc/Unsafe;
 
-    check-cast v3, Lsun/misc/Unsafe;
-
-    goto :goto_1
+    return-object p0
 
     :cond_0
     add-int/lit8 v2, v2, 0x1
@@ -72,6 +70,5 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-object v3
 .end method

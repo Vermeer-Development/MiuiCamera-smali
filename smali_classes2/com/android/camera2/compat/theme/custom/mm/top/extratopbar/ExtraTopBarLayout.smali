@@ -194,11 +194,11 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    new-instance v1, LA3/a0;
+    new-instance v1, LC3/J;
 
-    const/16 v2, 0x11
+    const/16 v2, 0x17
 
-    invoke-direct {v1, v0, v2}, LA3/a0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, v2}, LC3/J;-><init>(Ljava/lang/Object;I)V
 
     invoke-direct {p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/ExtraTopBarLayout;->handleExtraTopBar(Ljava/util/function/Consumer;)V
 
@@ -208,11 +208,11 @@
 .method public initView()V
     .locals 2
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/top/H0;
+    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/top/e1;
 
-    const/4 v1, 0x4
+    const/4 v1, 0x2
 
-    invoke-direct {v0, p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/H0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/e1;-><init>(Ljava/lang/Object;I)V
 
     invoke-direct {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/ExtraTopBarLayout;->handleExtraTopBar(Ljava/util/function/Consumer;)V
 
@@ -222,11 +222,11 @@
 .method public notifyExtraTopBarItemChanged(I)V
     .locals 2
 
-    new-instance v0, LA/z0;
+    new-instance v0, LC3/D;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x5
 
-    invoke-direct {v0, p1, v1}, LA/z0;-><init>(II)V
+    invoke-direct {v0, p1, v1}, LC3/D;-><init>(II)V
 
     invoke-direct {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/ExtraTopBarLayout;->handleExtraTopBar(Ljava/util/function/Consumer;)V
 
@@ -236,11 +236,11 @@
 .method public notifyThemeChanged()V
     .locals 2
 
-    new-instance v0, LV1/G;
+    new-instance v0, Lcom/android/camera/module/k;
 
-    const/16 v1, 0x18
+    const/16 v1, 0xe
 
-    invoke-direct {v0, v1}, LV1/G;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/module/k;-><init>(I)V
 
     invoke-direct {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/ExtraTopBarLayout;->handleExtraTopBar(Ljava/util/function/Consumer;)V
 
@@ -253,7 +253,7 @@
         value = {
             "(I",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;",
             "Landroid/view/View$OnClickListener;",
             "Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/IExtraTopBarUIConfig;",
@@ -273,11 +273,11 @@
 .method public updateLayout()V
     .locals 2
 
-    new-instance v0, Lcom/android/camera/module/t;
+    new-instance v0, Lcom/android/camera/features/mode/capture/h;
 
-    const/16 v1, 0x8
+    const/16 v1, 0x19
 
-    invoke-direct {v0, v1}, Lcom/android/camera/module/t;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/capture/h;-><init>(I)V
 
     invoke-direct {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/ExtraTopBarLayout;->handleExtraTopBar(Ljava/util/function/Consumer;)V
 

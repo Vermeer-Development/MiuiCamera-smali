@@ -1,11 +1,11 @@
 .class final Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$1;
-.super Lqf/c;
+.super Ltf/c;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/google/firebase/sessions/settings/SettingsCacheImpl;->removeConfigs$com_google_firebase_firebase_sessions(Lof/e;)Ljava/lang/Object;
+    value = Lcom/google/firebase/sessions/settings/SettingsCacheImpl;->removeConfigs$com_google_firebase_firebase_sessions(Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -23,7 +23,7 @@
     xi = 0x30
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "com.google.firebase.sessions.settings.SettingsCacheImpl"
     f = "SettingsCache.kt"
     l = {
@@ -42,13 +42,13 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/firebase/sessions/settings/SettingsCacheImpl;Lof/e;)V
+.method public constructor <init>(Lcom/google/firebase/sessions/settings/SettingsCacheImpl;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/sessions/settings/SettingsCacheImpl;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$1;",
             ">;)V"
@@ -57,7 +57,7 @@
 
     iput-object p1, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$1;->this$0:Lcom/google/firebase/sessions/settings/SettingsCacheImpl;
 
-    invoke-direct {p0, p2}, Lqf/c;-><init>(Lof/e;)V
+    invoke-direct {p0, p2}, Ltf/c;-><init>(Lrf/e;)V
 
     return-void
 .end method
@@ -79,7 +79,7 @@
 
     iget-object p1, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$1;->this$0:Lcom/google/firebase/sessions/settings/SettingsCacheImpl;
 
-    invoke-virtual {p1, p0}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl;->removeConfigs$com_google_firebase_firebase_sessions(Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p1, p0}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl;->removeConfigs$com_google_firebase_firebase_sessions(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

@@ -24,7 +24,7 @@
         "Lcom/faceunity/core/entity/FURenderOutputData;",
         "renderWithInput",
         "(Lcom/faceunity/core/entity/FURenderInputData;)Lcom/faceunity/core/entity/FURenderOutputData;",
-        "Lkf/A;",
+        "Lnf/x;",
         "release",
         "releaseSafe",
         "",
@@ -65,7 +65,7 @@
         "releaseModel",
         "Lcom/faceunity/core/support/FURenderBridge;",
         "mFURenderBridge$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMFURenderBridge",
         "()Lcom/faceunity/core/support/FURenderBridge;",
         "mFURenderBridge",
@@ -178,7 +178,7 @@
 
 
 # instance fields
-.field private final FUAIController$delegate:Lkf/f;
+.field private final FUAIController$delegate:Lnf/e;
 
 .field private actionRecognition:Lcom/faceunity/core/model/action/ActionRecognition;
 
@@ -196,15 +196,15 @@
 
 .field private lightMakeup:Lcom/faceunity/core/model/littleMakeup/LightMakeup;
 
-.field private final mFURenderBridge$delegate:Lkf/f;
+.field private final mFURenderBridge$delegate:Lnf/e;
 
 .field private makeup:Lcom/faceunity/core/model/makeup/SimpleMakeup;
 
 .field private musicFilter:Lcom/faceunity/core/model/musicFilter/MusicFilter;
 
-.field private final propContainer$delegate:Lkf/f;
+.field private final propContainer$delegate:Lnf/e;
 
-.field private final sceneManager$delegate:Lkf/f;
+.field private final sceneManager$delegate:Lnf/e;
 
 
 # direct methods
@@ -231,38 +231,38 @@
     .line 2
     sget-object v0, Lcom/faceunity/core/faceunity/FURenderKit$mFURenderBridge$2;->INSTANCE:Lcom/faceunity/core/faceunity/FURenderKit$mFURenderBridge$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->mFURenderBridge$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->mFURenderBridge$delegate:Lnf/e;
 
     .line 3
     sget-object v0, Lcom/faceunity/core/faceunity/FURenderKit$propContainer$2;->INSTANCE:Lcom/faceunity/core/faceunity/FURenderKit$propContainer$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->propContainer$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->propContainer$delegate:Lnf/e;
 
     .line 4
     sget-object v0, Lcom/faceunity/core/faceunity/FURenderKit$sceneManager$2;->INSTANCE:Lcom/faceunity/core/faceunity/FURenderKit$sceneManager$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->sceneManager$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->sceneManager$delegate:Lnf/e;
 
     .line 5
     sget-object v0, Lcom/faceunity/core/faceunity/FURenderKit$FUAIController$2;->INSTANCE:Lcom/faceunity/core/faceunity/FURenderKit$FUAIController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->FUAIController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->FUAIController$delegate:Lnf/e;
 
     return-void
 .end method
@@ -338,9 +338,9 @@
 .method private final getMFURenderBridge()Lcom/faceunity/core/support/FURenderBridge;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->mFURenderBridge$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->mFURenderBridge$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -548,9 +548,9 @@
 .method public final getFUAIController()Lcom/faceunity/core/faceunity/FUAIKit;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->FUAIController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->FUAIController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -614,9 +614,9 @@
 .method public final getPropContainer()Lcom/faceunity/core/model/prop/PropContainer;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->propContainer$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->propContainer$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -628,9 +628,9 @@
 .method public final getSceneManager()Lcom/faceunity/core/faceunity/FUSceneKit;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->sceneManager$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/faceunity/FURenderKit;->sceneManager$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -680,7 +680,7 @@
 .method public final recordMemoryUsage(Ljava/lang/String;)V
     .locals 0
 
-    const-string/jumbo p0, "tag"
+    const-string p0, "tag"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

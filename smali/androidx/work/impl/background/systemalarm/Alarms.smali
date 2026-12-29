@@ -199,7 +199,7 @@
 
     invoke-static {p0, p2, p1, p3, p4}, Landroidx/work/impl/background/systemalarm/Alarms;->setExactAlarm(Landroid/content/Context;Landroidx/work/impl/model/WorkGenerationalId;IJ)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v1, Landroidx/work/impl/utils/IdGenerator;
@@ -218,7 +218,6 @@
 
     invoke-static {p0, p2, p1, p3, p4}, Landroidx/work/impl/background/systemalarm/Alarms;->setExactAlarm(Landroid/content/Context;Landroidx/work/impl/model/WorkGenerationalId;IJ)V
 
-    :goto_0
     return-void
 .end method
 

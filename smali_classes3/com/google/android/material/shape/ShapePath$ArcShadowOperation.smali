@@ -82,13 +82,13 @@
 
     invoke-direct {v4, v0, v1, v2, p0}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    move-object v1, p2
-
-    move-object v2, p4
-
     move-object v3, p1
 
+    move-object v1, p2
+
     move v5, p3
+
+    move-object v2, p4
 
     invoke-virtual/range {v1 .. v7}, Lcom/google/android/material/shadow/ShadowRenderer;->drawCornerShadow(Landroid/graphics/Canvas;Landroid/graphics/Matrix;Landroid/graphics/RectF;IFF)V
 

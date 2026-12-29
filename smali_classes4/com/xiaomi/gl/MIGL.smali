@@ -20,7 +20,7 @@
 
 .field private static final TAG:Ljava/lang/String; = "MIGL"
 
-.field private static final mDataList:Ljava/util/List;
+.field private static final sDataList:Ljava/util/List;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
@@ -39,7 +39,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -49,12 +49,12 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    sput-object v0, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sput-object v0, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     return-void
 .end method
 
-.method public constructor <init>()V
+.method private constructor <init>()V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -70,18 +70,8 @@
     return-void
 .end method
 
-.method public static synthetic access$100()Ljava/lang/String;
-    .locals 1
-
-    invoke-static {}, Lcom/xiaomi/gl/MIGL;->getCurrentList()Ljava/lang/String;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
 .method public static addProgram(I)V
-    .locals 8
+    .locals 7
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -103,35 +93,33 @@
 
     if-eqz v0, :cond_0
 
-    sget-object v0, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object v0, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
-    new-instance v7, Lcom/xiaomi/gl/MIGL$b;
+    new-instance v1, Lcom/xiaomi/gl/MIGL$b;
 
     sget-object v2, Lcom/xiaomi/gl/MIGL$c;->c:Lcom/xiaomi/gl/MIGL$c;
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v1
+    move-result-object v3
 
-    invoke-virtual {v1}, Ljava/lang/Thread;->getId()J
+    invoke-virtual {v3}, Ljava/lang/Thread;->getId()J
 
     move-result-wide v4
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v1
+    move-result-object v3
 
-    invoke-virtual {v1}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/Thread;->getName()Ljava/lang/String;
 
     move-result-object v6
-
-    move-object v1, v7
 
     move v3, p0
 
     invoke-direct/range {v1 .. v6}, Lcom/xiaomi/gl/MIGL$b;-><init>(Lcom/xiaomi/gl/MIGL$c;IJLjava/lang/String;)V
 
-    invoke-interface {v0, v7}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_0
     return-void
@@ -167,7 +155,7 @@
 
     const-string v1, " glError 0x"
 
-    invoke-static {p0, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -221,7 +209,7 @@
     move-result v0
 
     .line 3
-    sget-boolean v1, LG7/c;->d:Z
+    sget-boolean v1, LI7/d;->d:Z
 
     if-nez v1, :cond_2
 
@@ -240,7 +228,7 @@
     :cond_0
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     .line 4
     :cond_1
@@ -249,7 +237,7 @@
     const-string v2, ": "
 
     .line 5
-    invoke-static {p0, v2, v0}, LA/P2;->e(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, p0, v2}, LC/L;->c(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -366,6 +354,16 @@
     return-void
 .end method
 
+.method public static bridge synthetic g()Ljava/lang/String;
+    .locals 1
+
+    invoke-static {}, Lcom/xiaomi/gl/MIGL;->getCurrentList()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
 .method private static getCurrentList()Ljava/lang/String;
     .locals 4
 
@@ -373,13 +371,13 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v1, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object v1, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
-    new-instance v2, LA/R1;
+    new-instance v2, LGc/d;
 
-    const/4 v3, 0x2
+    const/4 v3, 0x0
 
-    invoke-direct {v2, v0, v3}, LA/R1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v3, v0}, LGc/d;-><init>(ILjava/lang/StringBuilder;)V
 
     invoke-interface {v1, v2}, Ljava/lang/Iterable;->forEach(Ljava/util/function/Consumer;)V
 
@@ -429,11 +427,11 @@
 .end method
 
 .method public static glCreateProgram(Ljava/lang/String;)I
-    .locals 8
+    .locals 6
 
     invoke-static {}, Landroid/opengl/GLES20;->glCreateProgram()I
 
-    move-result v6
+    move-result v2
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -445,7 +443,7 @@
 
     invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -459,83 +457,75 @@
 
     if-eqz p0, :cond_0
 
-    sget-object p0, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p0, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
-    new-instance v7, Lcom/xiaomi/gl/MIGL$b;
+    new-instance v0, Lcom/xiaomi/gl/MIGL$b;
 
     sget-object v1, Lcom/xiaomi/gl/MIGL$c;->c:Lcom/xiaomi/gl/MIGL$c;
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v0
+    move-result-object v3
 
-    invoke-virtual {v0}, Ljava/lang/Thread;->getId()J
+    invoke-virtual {v3}, Ljava/lang/Thread;->getId()J
 
     move-result-wide v3
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v0
+    move-result-object v5
 
-    invoke-virtual {v0}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/Thread;->getName()Ljava/lang/String;
 
     move-result-object v5
 
-    move-object v0, v7
-
-    move v2, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/xiaomi/gl/MIGL$b;-><init>(Lcom/xiaomi/gl/MIGL$c;IJLjava/lang/String;)V
 
-    invoke-interface {p0, v7}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {p0, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_0
-    return v6
+    return v2
 .end method
 
 .method public static glCreateShader(ILjava/lang/String;)I
-    .locals 7
+    .locals 6
 
     invoke-static {p0}, Landroid/opengl/GLES20;->glCreateShader(I)I
 
-    move-result p0
+    move-result v2
 
-    sget-boolean p1, Lcom/xiaomi/gl/MIGL;->DEBUG:Z
+    sget-boolean p0, Lcom/xiaomi/gl/MIGL;->DEBUG:Z
 
-    if-eqz p1, :cond_0
+    if-eqz p0, :cond_0
 
-    sget-object p1, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p0, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
-    new-instance v6, Lcom/xiaomi/gl/MIGL$b;
+    new-instance v0, Lcom/xiaomi/gl/MIGL$b;
 
     sget-object v1, Lcom/xiaomi/gl/MIGL$c;->e:Lcom/xiaomi/gl/MIGL$c;
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-virtual {v0}, Ljava/lang/Thread;->getId()J
+    invoke-virtual {p1}, Ljava/lang/Thread;->getId()J
 
     move-result-wide v3
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-virtual {v0}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+    invoke-virtual {p1}, Ljava/lang/Thread;->getName()Ljava/lang/String;
 
     move-result-object v5
 
-    move-object v0, v6
-
-    move v2, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/xiaomi/gl/MIGL$b;-><init>(Lcom/xiaomi/gl/MIGL$c;IJLjava/lang/String;)V
 
-    invoke-interface {p1, v6}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {p0, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_0
-    return p0
+    return v2
 .end method
 
 .method public static glDeleteBuffer(ILjava/lang/String;)V
@@ -547,7 +537,7 @@
 
     const-string v1, "MIGL"
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_4
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -579,9 +569,9 @@
 
     sget-boolean p1, Lcom/xiaomi/gl/MIGL;->DEBUG:Z
 
-    if-eqz p1, :cond_4
+    if-eqz p1, :cond_3
 
-    sget-object p1, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p1, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -634,11 +624,11 @@
     :cond_1
     if-eqz v0, :cond_2
 
-    sget-object p0, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p0, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     invoke-interface {p0, v0}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_2
     new-instance p1, Ljava/lang/StringBuilder;
@@ -655,9 +645,10 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->e(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1
-
     :cond_3
+    return-void
+
+    :cond_4
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -676,8 +667,6 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_4
-    :goto_1
     return-void
 .end method
 
@@ -693,9 +682,9 @@
 
     move-result-object p0
 
-    new-instance v0, LEc/d;
+    new-instance v0, LGc/e;
 
-    invoke-direct {v0, p1}, LEc/d;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, p1}, LGc/e;-><init>(Ljava/lang/String;)V
 
     invoke-interface {p0, v0}, Ljava/util/stream/IntStream;->forEach(Ljava/util/function/IntConsumer;)V
 
@@ -707,7 +696,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     invoke-static {p0}, Landroid/opengl/GLES20;->glIsFramebuffer(I)Z
@@ -716,7 +705,7 @@
 
     const-string v1, "MIGL"
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_5
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -748,9 +737,9 @@
 
     sget-boolean p1, Lcom/xiaomi/gl/MIGL;->DEBUG:Z
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_4
 
-    sget-object p1, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p1, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -803,11 +792,11 @@
     :cond_2
     if-eqz v0, :cond_3
 
-    sget-object p0, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p0, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     invoke-interface {p0, v0}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_3
     new-instance p1, Ljava/lang/StringBuilder;
@@ -824,9 +813,11 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->e(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1
-
     :cond_4
+    :goto_1
+    return-void
+
+    :cond_5
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -845,8 +836,6 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_5
-    :goto_1
     return-void
 .end method
 
@@ -862,9 +851,9 @@
 
     move-result-object p0
 
-    new-instance v0, LEc/e;
+    new-instance v0, LGc/f;
 
-    invoke-direct {v0, p1}, LEc/e;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, p1}, LGc/f;-><init>(Ljava/lang/String;)V
 
     invoke-interface {p0, v0}, Ljava/util/stream/IntStream;->forEach(Ljava/util/function/IntConsumer;)V
 
@@ -881,7 +870,7 @@
 
     const-string v1, "MIGL"
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_4
 
     .line 2
     new-instance v0, Ljava/lang/StringBuilder;
@@ -908,10 +897,10 @@
     .line 4
     sget-boolean p1, Lcom/xiaomi/gl/MIGL;->DEBUG:Z
 
-    if-eqz p1, :cond_4
+    if-eqz p1, :cond_3
 
     .line 5
-    sget-object p1, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p1, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -966,11 +955,11 @@
     if-eqz v0, :cond_2
 
     .line 7
-    sget-object p0, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p0, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     invoke-interface {p0, v0}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-void
 
     .line 8
     :cond_2
@@ -988,10 +977,11 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->e(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1
+    :cond_3
+    return-void
 
     .line 9
-    :cond_3
+    :cond_4
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1010,8 +1000,6 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->w(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_4
-    :goto_1
     return-void
 .end method
 
@@ -1029,11 +1017,11 @@
     .end annotation
 
     .line 10
-    new-instance v0, LA3/Z0;
+    new-instance v0, LC3/x0;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, p1, v1}, LA3/Z0;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, p1, v1}, LC3/x0;-><init>(Ljava/lang/String;I)V
 
     invoke-interface {p0, v0}, Ljava/lang/Iterable;->forEach(Ljava/util/function/Consumer;)V
 
@@ -1077,7 +1065,7 @@
     if-eqz p1, :cond_3
 
     .line 5
-    sget-object p1, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p1, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -1132,7 +1120,7 @@
     if-eqz v0, :cond_2
 
     .line 7
-    sget-object p1, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p1, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     invoke-interface {p1, v0}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
@@ -1168,7 +1156,7 @@
     .line 10
     invoke-static {p1, p0, v0}, Landroid/opengl/GLES20;->glDeleteRenderbuffers(I[II)V
 
-    goto :goto_2
+    return-void
 
     .line 11
     :cond_4
@@ -1190,7 +1178,6 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -1207,9 +1194,9 @@
 
     move-result-object p0
 
-    new-instance v0, LEc/b;
+    new-instance v0, LGc/b;
 
-    invoke-direct {v0, p1}, LEc/b;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, p1}, LGc/b;-><init>(Ljava/lang/String;)V
 
     invoke-interface {p0, v0}, Ljava/util/stream/IntStream;->forEach(Ljava/util/function/IntConsumer;)V
 
@@ -1225,7 +1212,7 @@
 
     const-string v1, "MIGL"
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_4
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -1249,9 +1236,9 @@
 
     sget-boolean p1, Lcom/xiaomi/gl/MIGL;->DEBUG:Z
 
-    if-eqz p1, :cond_4
+    if-eqz p1, :cond_3
 
-    sget-object p1, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p1, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -1304,11 +1291,11 @@
     :cond_1
     if-eqz v0, :cond_2
 
-    sget-object p0, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p0, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     invoke-interface {p0, v0}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_2
     new-instance p1, Ljava/lang/StringBuilder;
@@ -1325,9 +1312,10 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->e(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1
-
     :cond_3
+    return-void
+
+    :cond_4
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1346,8 +1334,6 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->w(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_4
-    :goto_1
     return-void
 .end method
 
@@ -1356,7 +1342,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     invoke-static {p0}, Landroid/opengl/GLES20;->glIsTexture(I)Z
@@ -1365,7 +1351,7 @@
 
     const-string v1, "MIGL"
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_5
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -1397,9 +1383,9 @@
 
     sget-boolean p1, Lcom/xiaomi/gl/MIGL;->DEBUG:Z
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_4
 
-    sget-object p1, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p1, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -1452,11 +1438,11 @@
     :cond_2
     if-eqz v0, :cond_3
 
-    sget-object p0, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p0, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
     invoke-interface {p0, v0}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_3
     new-instance p1, Ljava/lang/StringBuilder;
@@ -1473,9 +1459,11 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->e(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1
-
     :cond_4
+    :goto_1
+    return-void
+
+    :cond_5
     new-instance v0, Ljava/lang/StringBuilder;
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
@@ -1494,23 +1482,19 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_5
-    :goto_1
     return-void
 .end method
 
 .method public static glDeleteTextures([ILjava/lang/String;)V
-    .locals 2
+    .locals 1
 
     invoke-static {p0}, Ljava/util/Arrays;->stream([I)Ljava/util/stream/IntStream;
 
     move-result-object p0
 
-    new-instance v0, LEc/c;
+    new-instance v0, LGc/c;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p1, v1}, LEc/c;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, p1}, LGc/c;-><init>(Ljava/lang/String;)V
 
     invoke-interface {p0, v0}, Ljava/util/stream/IntStream;->forEach(Ljava/util/function/IntConsumer;)V
 
@@ -1559,9 +1543,9 @@
     if-eqz p0, :cond_0
 
     .line 5
-    sget-object p0, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p0, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
-    new-instance v0, Lcom/xiaomi/gl/MIGL$b;
+    new-instance v3, Lcom/xiaomi/gl/MIGL$b;
 
     sget-object v4, Lcom/xiaomi/gl/MIGL$c;->a:Lcom/xiaomi/gl/MIGL$c;
 
@@ -1569,25 +1553,23 @@
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v3
+    move-result-object v0
 
-    invoke-virtual {v3}, Ljava/lang/Thread;->getId()J
+    invoke-virtual {v0}, Ljava/lang/Thread;->getId()J
 
     move-result-wide v6
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v3
+    move-result-object v0
 
-    invoke-virtual {v3}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/Thread;->getName()Ljava/lang/String;
 
     move-result-object v8
 
-    move-object v3, v0
-
     invoke-direct/range {v3 .. v8}, Lcom/xiaomi/gl/MIGL$b;-><init>(Lcom/xiaomi/gl/MIGL$c;IJLjava/lang/String;)V
 
-    invoke-interface {p0, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {p0, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     .line 6
     :cond_0
@@ -1664,9 +1646,9 @@
     if-eqz p0, :cond_0
 
     .line 5
-    sget-object p0, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p0, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
-    new-instance v0, Lcom/xiaomi/gl/MIGL$b;
+    new-instance v3, Lcom/xiaomi/gl/MIGL$b;
 
     sget-object v4, Lcom/xiaomi/gl/MIGL$c;->d:Lcom/xiaomi/gl/MIGL$c;
 
@@ -1674,25 +1656,23 @@
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v3
+    move-result-object v0
 
-    invoke-virtual {v3}, Ljava/lang/Thread;->getId()J
+    invoke-virtual {v0}, Ljava/lang/Thread;->getId()J
 
     move-result-wide v6
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v3
+    move-result-object v0
 
-    invoke-virtual {v3}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/Thread;->getName()Ljava/lang/String;
 
     move-result-object v8
 
-    move-object v3, v0
-
     invoke-direct/range {v3 .. v8}, Lcom/xiaomi/gl/MIGL$b;-><init>(Lcom/xiaomi/gl/MIGL$c;IJLjava/lang/String;)V
 
-    invoke-interface {p0, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {p0, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     .line 6
     :cond_0
@@ -1702,7 +1682,7 @@
 .end method
 
 .method public static glGenRenderbuffers(ILjava/lang/String;)[I
-    .locals 10
+    .locals 9
 
     .line 7
     new-array v0, p0, [I
@@ -1725,33 +1705,31 @@
     if-eqz v2, :cond_0
 
     .line 10
-    sget-object v8, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object v8, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
-    new-instance v9, Lcom/xiaomi/gl/MIGL$b;
+    new-instance v2, Lcom/xiaomi/gl/MIGL$b;
 
     sget-object v3, Lcom/xiaomi/gl/MIGL$c;->d:Lcom/xiaomi/gl/MIGL$c;
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v2
+    move-result-object v5
 
-    invoke-virtual {v2}, Ljava/lang/Thread;->getId()J
+    invoke-virtual {v5}, Ljava/lang/Thread;->getId()J
 
     move-result-wide v5
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v2
+    move-result-object v7
 
-    invoke-virtual {v2}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+    invoke-virtual {v7}, Ljava/lang/Thread;->getName()Ljava/lang/String;
 
     move-result-object v7
 
-    move-object v2, v9
-
     invoke-direct/range {v2 .. v7}, Lcom/xiaomi/gl/MIGL$b;-><init>(Lcom/xiaomi/gl/MIGL$c;IJLjava/lang/String;)V
 
-    invoke-interface {v8, v9}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v8, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
@@ -1804,9 +1782,9 @@
     if-eqz p0, :cond_0
 
     .line 5
-    sget-object p0, Lcom/xiaomi/gl/MIGL;->mDataList:Ljava/util/List;
+    sget-object p0, Lcom/xiaomi/gl/MIGL;->sDataList:Ljava/util/List;
 
-    new-instance v0, Lcom/xiaomi/gl/MIGL$b;
+    new-instance v3, Lcom/xiaomi/gl/MIGL$b;
 
     sget-object v4, Lcom/xiaomi/gl/MIGL$c;->b:Lcom/xiaomi/gl/MIGL$c;
 
@@ -1814,25 +1792,23 @@
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v3
+    move-result-object v0
 
-    invoke-virtual {v3}, Ljava/lang/Thread;->getId()J
+    invoke-virtual {v0}, Ljava/lang/Thread;->getId()J
 
     move-result-wide v6
 
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    move-result-object v3
+    move-result-object v0
 
-    invoke-virtual {v3}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/Thread;->getName()Ljava/lang/String;
 
     move-result-object v8
 
-    move-object v3, v0
-
     invoke-direct/range {v3 .. v8}, Lcom/xiaomi/gl/MIGL$b;-><init>(Lcom/xiaomi/gl/MIGL$c;IJLjava/lang/String;)V
 
-    invoke-interface {p0, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {p0, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     .line 6
     :cond_0

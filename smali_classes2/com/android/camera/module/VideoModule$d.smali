@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LY1/d;
+.implements La2/d;
 
 
 # annotations
@@ -39,15 +39,15 @@
 
     iget-object p0, p0, Lcom/android/camera/module/VideoModule$d;->a:Lcom/android/camera/module/VideoModule;
 
-    iget-object v0, p0, Lcom/android/camera/module/VideoBase;->mRecordRuntimeInfo:Lcom/android/camera/module/video/s;
+    iget-object v0, p0, Lcom/android/camera/module/VideoBase;->mRecordRuntimeInfo:Lcom/android/camera/module/video/t;
 
-    invoke-virtual {v0}, Lcom/android/camera/module/video/s;->a()Z
+    invoke-virtual {v0}, Lcom/android/camera/module/video/t;->a()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Kj(Lcom/android/camera/module/VideoModule;)Z
+    invoke-static {p0}, Lcom/android/camera/module/VideoModule;->Lj(Lcom/android/camera/module/VideoModule;)Z
 
     move-result v0
 
@@ -58,15 +58,15 @@
     :cond_0
     iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
-    new-instance v1, LR1/a;
+    new-instance v1, Lcom/android/camera/module/b;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x1
 
-    invoke-direct {v1, p1, v2}, LR1/a;-><init>(ZI)V
+    invoke-direct {v1, p1, v2}, Lcom/android/camera/module/b;-><init>(ZI)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->Nj(Lcom/android/camera/module/VideoModule;Z)V
+    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->Oj(Lcom/android/camera/module/VideoModule;Z)V
 
     :cond_1
     :goto_0

@@ -99,7 +99,7 @@
 .method public compareTo(Landroidx/room/util/TableInfo$ForeignKeyWithSequence;)I
     .locals 2
 
-    const-string v0, "other"
+    const-string/jumbo v0, "other"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -117,7 +117,9 @@
 
     iget p1, p1, Landroidx/room/util/TableInfo$ForeignKeyWithSequence;->sequence:I
 
-    sub-int v0, p0, p1
+    sub-int/2addr p0, p1
+
+    return p0
 
     :cond_0
     return v0

@@ -18,7 +18,7 @@
         "()Ljava/lang/Boolean;",
         "enable",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "setEnableExpressionBlend",
         "(ZZ)V",
         "",
@@ -229,8 +229,8 @@
             "(",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;)V"
         }
     .end annotation

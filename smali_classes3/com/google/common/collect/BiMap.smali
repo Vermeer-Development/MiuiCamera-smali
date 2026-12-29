@@ -45,9 +45,6 @@
             "(TK;TV;)TV;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end method
 
 .method public abstract inverse()Lcom/google/common/collect/BiMap;
@@ -76,9 +73,6 @@
         value = {
             "(TK;TV;)TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 

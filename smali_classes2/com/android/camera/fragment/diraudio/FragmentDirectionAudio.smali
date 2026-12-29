@@ -14,7 +14,7 @@
 
 .field public l:I
 
-.field public m:Lb0/d;
+.field public m:Ld0/d;
 
 
 # direct methods
@@ -29,27 +29,21 @@
 .method public static Nf(Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;IZ)V
     .locals 4
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "onItemSelected: index = "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    const-string v0, "onItemSelected: index = "
 
     const-string v1, ", DataRepository.dataItemGlobal().getCurrentMode() = "
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    move-result-object v0
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    iget v2, v1, Le0/o;->s:I
+    iget v2, v1, Lg0/s;->s:I
 
-    invoke-virtual {v1, v2}, Le0/o;->B(I)I
+    invoke-virtual {v1, v2}, Lg0/s;->B(I)I
 
     move-result v1
 
@@ -63,7 +57,7 @@
 
     invoke-static {v1, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object v0
 
@@ -77,14 +71,14 @@
 
     invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_0
     if-nez p2, :cond_6
 
     if-eqz p1, :cond_1
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->A()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->A()Z
 
     move-result p2
 
@@ -93,17 +87,17 @@
     goto/16 :goto_2
 
     :cond_1
-    iget-object p2, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Lb0/d;
+    iget-object p2, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Ld0/d;
 
-    invoke-virtual {p2}, Lb0/d;->i()I
+    invoke-virtual {p2}, Ld0/d;->i()I
 
     move-result p2
 
-    iget-object v1, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Lb0/d;
+    iget-object v1, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Ld0/d;
 
-    invoke-virtual {v1, p1}, Lb0/d;->n(I)V
+    invoke-virtual {v1, p1}, Ld0/d;->n(I)V
 
-    invoke-interface {v0}, LV3/B;->ph()V
+    invoke-interface {v0}, LX3/B;->qh()V
 
     const/4 v0, 0x1
 
@@ -121,7 +115,7 @@
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v1, v2}, LA/T3;->c(IZ)V
+    invoke-static {v1, v2}, LC/t3;->c(IZ)V
 
     goto :goto_0
 
@@ -144,16 +138,16 @@
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v1, v0}, LA/T3;->c(IZ)V
+    invoke-static {v1, v0}, LC/t3;->c(IZ)V
 
     :goto_0
-    sget-object v1, LA/t2;->f:LA/t2;
+    sget-object v1, LC/a2;->f:LC/a2;
 
-    iget-boolean v1, v1, LA/t2;->d:Z
+    iget-boolean v1, v1, LC/a2;->d:Z
 
     if-eqz v1, :cond_5
 
-    iget-object v1, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Lb0/d;
+    iget-object v1, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Ld0/d;
 
     if-eqz v1, :cond_5
 
@@ -165,7 +159,7 @@
 
     if-le p2, v2, :cond_4
 
-    invoke-virtual {v1}, Lb0/d;->getItems()Ljava/util/List;
+    invoke-virtual {v1}, Ld0/d;->getItems()Ljava/util/List;
 
     move-result-object v1
 
@@ -192,7 +186,7 @@
     goto :goto_1
 
     :cond_3
-    const v1, 0x7f1407a2
+    const v1, 0x7f14086c
 
     :goto_1
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
@@ -204,9 +198,9 @@
     :cond_4
     if-le p1, v2, :cond_5
 
-    iget-object p2, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Lb0/d;
+    iget-object p2, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Ld0/d;
 
-    invoke-virtual {p2}, Lb0/d;->getItems()Ljava/util/List;
+    invoke-virtual {p2}, Ld0/d;->getItems()Ljava/util/List;
 
     move-result-object p2
 
@@ -239,7 +233,7 @@
     invoke-virtual {p0, v1, p2, v0, v0}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->setAccessible(Landroid/view/View;IZZ)V
 
     :cond_5
-    invoke-static {p1}, LG4/a;->d(I)V
+    invoke-static {p1}, LI4/a;->d(I)V
 
     :cond_6
     :goto_2
@@ -248,14 +242,14 @@
 
 
 # virtual methods
-.method public final Ff(I)V
+.method public final Gf(I)V
     .locals 1
 
     const/16 v0, 0x40
 
     if-ne p1, v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/16 v0, 0x100
@@ -264,6 +258,7 @@
 
     if-ne p1, v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -291,7 +286,7 @@
 .end method
 
 .method public final initView(Landroid/view/View;)V
-    .locals 6
+    .locals 5
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -311,7 +306,7 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->i:Landroidx/recyclerview/widget/RecyclerView;
 
-    const v1, 0x7f140de3
+    const v1, 0x7f140eeb
 
     invoke-virtual {p0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -319,38 +314,38 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Lb0/d;
+    iget-object v0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Ld0/d;
 
     if-eqz v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/d;
+    const-class v1, Ld0/d;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/d;
+    check-cast v0, Ld0/d;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Lb0/d;
+    iput-object v0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Ld0/d;
 
     if-nez v0, :cond_1
 
     goto :goto_0
 
     :cond_1
-    invoke-virtual {v0}, Lb0/d;->initItems()Ljava/util/List;
+    invoke-virtual {v0}, Ld0/d;->initItems()Ljava/util/List;
 
     :goto_0
-    iget-object v0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Lb0/d;
+    iget-object v0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Ld0/d;
 
-    invoke-virtual {v0}, Lb0/d;->i()I
+    invoke-virtual {v0}, Ld0/d;->i()I
 
     move-result v0
 
@@ -370,17 +365,15 @@
 
     iget v2, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->l:I
 
-    iget-object v3, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Lb0/d;
+    iget-object v3, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Ld0/d;
 
-    invoke-virtual {v3}, Lb0/d;->getItems()Ljava/util/List;
+    invoke-virtual {v3}, Ld0/d;->getItems()Ljava/util/List;
 
     move-result-object v3
 
-    new-instance v4, LA/P1;
+    new-instance v4, LAc/o;
 
-    const/4 v5, 0x2
-
-    invoke-direct {v4, p0, v5}, LA/P1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v4, p0}, LAc/o;-><init>(Ljava/lang/Object;)V
 
     invoke-interface {v0, v1, v2, v3, v4}, Lcom/android/camera2/compat/theme/common/MiThemeOperationPopUpNewStyleInterface;->getDirectionAudioAdapter(Landroid/content/Context;ILjava/util/List;Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;)Lcom/android/camera/fragment/diraudio/DirectionAudioItemAdapter;
 
@@ -476,42 +469,42 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Lb0/d;
+    iget-object v0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Ld0/d;
 
     if-eqz v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/d;
+    const-class v1, Ld0/d;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/d;
+    check-cast v0, Ld0/d;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Lb0/d;
+    iput-object v0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Ld0/d;
 
     if-nez v0, :cond_1
 
     goto :goto_0
 
     :cond_1
-    invoke-virtual {v0}, Lb0/d;->initItems()Ljava/util/List;
+    invoke-virtual {v0}, Ld0/d;->initItems()Ljava/util/List;
 
     :goto_0
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Lb0/d;
+    iget-object p0, p0, Lcom/android/camera/fragment/diraudio/FragmentDirectionAudio;->m:Ld0/d;
 
-    invoke-virtual {p0}, Lb0/d;->getItems()Ljava/util/List;
+    invoke-virtual {p0}, Ld0/d;->getItems()Ljava/util/List;
 
     move-result-object p0
 
@@ -569,7 +562,7 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/diraudio/FragmentAudioGain;->d:Landroid/widget/LinearLayout;
@@ -578,7 +571,6 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -706,7 +698,7 @@
 
     invoke-direct {p1, p2, v0}, Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;-><init>(Landroid/content/Context;Ljava/lang/String;)V
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p2
 
@@ -847,7 +839,7 @@
 
     move-result v1
 
-    sget v2, Ls0/e;->g:I
+    sget v2, Lu0/d;->g:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -957,9 +949,9 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/diraudio/FragmentAudioGain;->b:Lcom/android/camera/ui/N;
 
-    sget-object p2, Lcom/android/camera/ui/c$b;->b:Lcom/android/camera/ui/c$b;
+    sget-object p2, Lcom/android/camera/ui/b$b;->b:Lcom/android/camera/ui/b$b;
 
-    invoke-interface {p1, p2}, Lcom/android/camera/ui/N;->h(Lcom/android/camera/ui/c$b;)V
+    invoke-interface {p1, p2}, Lcom/android/camera/ui/N;->h(Lcom/android/camera/ui/b$b;)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/diraudio/FragmentAudioGain;->c:Landroid/view/View;
 
@@ -1041,7 +1033,7 @@
 
     invoke-interface/range {v2 .. v7}, Lcom/android/camera2/compat/theme/common/MiThemeOperationSeekbarInterface;->setSlideViewPadding(Landroid/view/View;IIII)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/diraudio/FragmentAudioGain;->Kf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/diraudio/FragmentAudioGain;->Lf()V
 
     return-void
 .end method

@@ -163,7 +163,7 @@
 
     iput-object v1, p0, Landroidx/constraintlayout/core/LinearSystem;->mTempGoal:Landroidx/constraintlayout/core/LinearSystem$Row;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v1, Landroidx/constraintlayout/core/ArrayRow;
@@ -172,7 +172,6 @@
 
     iput-object v1, p0, Landroidx/constraintlayout/core/LinearSystem;->mTempGoal:Landroidx/constraintlayout/core/LinearSystem$Row;
 
-    :goto_0
     return-void
 .end method
 
@@ -564,7 +563,7 @@
 
     if-ge v1, v2, :cond_0
 
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -578,7 +577,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, v3}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v3}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -587,7 +586,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -629,7 +628,7 @@
 
     const-string v1, ")\n"
 
-    invoke-static {v0, v1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -641,7 +640,7 @@
 .end method
 
 .method private enforceBFS(Landroidx/constraintlayout/core/LinearSystem$Row;)I
-    .locals 19
+    .locals 20
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/lang/Exception;
@@ -655,7 +654,7 @@
     :goto_0
     iget v3, v0, Landroidx/constraintlayout/core/LinearSystem;->mNumRows:I
 
-    if-ge v2, v3, :cond_16
+    if-ge v2, v3, :cond_17
 
     iget-object v3, v0, Landroidx/constraintlayout/core/LinearSystem;->mRows:[Landroidx/constraintlayout/core/ArrayRow;
 
@@ -667,26 +666,28 @@
 
     sget-object v5, Landroidx/constraintlayout/core/SolverVariable$Type;->UNRESTRICTED:Landroidx/constraintlayout/core/SolverVariable$Type;
 
-    if-ne v4, v5, :cond_0
-
-    goto/16 :goto_b
+    if-ne v4, v5, :cond_1
 
     :cond_0
+    const/16 p1, 0x0
+
+    goto/16 :goto_c
+
+    :cond_1
     iget v3, v3, Landroidx/constraintlayout/core/ArrayRow;->constantValue:F
 
     const/4 v4, 0x0
 
     cmpg-float v3, v3, v4
 
-    if-gez v3, :cond_15
+    if-gez v3, :cond_0
 
     const/4 v2, 0x0
 
     const/4 v3, 0x0
 
-    :cond_1
     :goto_1
-    if-nez v2, :cond_14
+    if-nez v2, :cond_16
 
     sget-object v5, Landroidx/constraintlayout/core/LinearSystem;->sMetrics:Landroidx/constraintlayout/core/Metrics;
 
@@ -718,7 +719,7 @@
 
     const/4 v14, 0x1
 
-    if-ge v9, v13, :cond_11
+    if-ge v9, v13, :cond_12
 
     iget-object v13, v0, Landroidx/constraintlayout/core/LinearSystem;->mRows:[Landroidx/constraintlayout/core/ArrayRow;
 
@@ -728,31 +729,33 @@
 
     iget-object v15, v15, Landroidx/constraintlayout/core/SolverVariable;->mType:Landroidx/constraintlayout/core/SolverVariable$Type;
 
+    const/16 p1, 0x0
+
     sget-object v1, Landroidx/constraintlayout/core/SolverVariable$Type;->UNRESTRICTED:Landroidx/constraintlayout/core/SolverVariable$Type;
 
     if-ne v15, v1, :cond_3
 
-    goto/16 :goto_9
+    goto :goto_6
 
     :cond_3
     iget-boolean v1, v13, Landroidx/constraintlayout/core/ArrayRow;->isSimpleDefinition:Z
 
     if-eqz v1, :cond_4
 
-    goto/16 :goto_9
+    goto :goto_6
 
     :cond_4
     iget v1, v13, Landroidx/constraintlayout/core/ArrayRow;->constantValue:F
 
     cmpg-float v1, v1, v4
 
-    if-gez v1, :cond_10
+    if-gez v1, :cond_a
 
     sget-boolean v1, Landroidx/constraintlayout/core/LinearSystem;->SKIP_COLUMNS:Z
 
     const/16 v15, 0x9
 
-    if-eqz v1, :cond_a
+    if-eqz v1, :cond_b
 
     iget-object v1, v13, Landroidx/constraintlayout/core/ArrayRow;->variables:Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;
 
@@ -760,65 +763,67 @@
 
     move-result v1
 
-    const/4 v14, 0x0
+    move/from16 v14, p1
 
     :goto_3
-    if-ge v14, v1, :cond_10
+    if-ge v14, v1, :cond_a
+
+    move/from16 v16, v4
+
+    iget-object v4, v13, Landroidx/constraintlayout/core/ArrayRow;->variables:Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;
+
+    invoke-interface {v4, v14}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->getVariable(I)Landroidx/constraintlayout/core/SolverVariable;
+
+    move-result-object v4
+
+    move-wide/from16 v17, v6
 
     iget-object v6, v13, Landroidx/constraintlayout/core/ArrayRow;->variables:Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;
 
-    invoke-interface {v6, v14}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->getVariable(I)Landroidx/constraintlayout/core/SolverVariable;
+    invoke-interface {v6, v4}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->get(Landroidx/constraintlayout/core/SolverVariable;)F
 
-    move-result-object v6
+    move-result v6
 
-    iget-object v7, v13, Landroidx/constraintlayout/core/ArrayRow;->variables:Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;
+    cmpg-float v7, v6, v16
 
-    invoke-interface {v7, v6}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->get(Landroidx/constraintlayout/core/SolverVariable;)F
-
-    move-result v7
-
-    cmpg-float v16, v7, v4
-
-    if-gtz v16, :cond_5
+    if-gtz v7, :cond_5
 
     goto :goto_5
 
     :cond_5
-    const/4 v5, 0x0
+    move/from16 v7, p1
 
     :goto_4
-    if-ge v5, v15, :cond_9
+    if-ge v7, v15, :cond_9
 
-    iget-object v15, v6, Landroidx/constraintlayout/core/SolverVariable;->strengthVector:[F
+    iget-object v5, v4, Landroidx/constraintlayout/core/SolverVariable;->strengthVector:[F
 
-    aget v15, v15, v5
+    aget v5, v5, v7
 
-    div-float/2addr v15, v7
+    div-float/2addr v5, v6
 
-    cmpg-float v18, v15, v8
+    cmpg-float v19, v5, v8
 
-    if-gez v18, :cond_6
+    if-gez v19, :cond_6
 
-    if-eq v5, v12, :cond_7
+    if-eq v7, v12, :cond_7
 
     :cond_6
-    if-le v5, v12, :cond_8
+    if-le v7, v12, :cond_8
 
     :cond_7
-    iget v8, v6, Landroidx/constraintlayout/core/SolverVariable;->id:I
+    iget v8, v4, Landroidx/constraintlayout/core/SolverVariable;->id:I
 
-    move v12, v5
+    move v12, v7
 
     move v11, v8
 
     move v10, v9
 
-    move v8, v15
+    move v8, v5
 
     :cond_8
-    add-int/lit8 v5, v5, 0x1
-
-    const/16 v15, 0x9
+    add-int/lit8 v7, v7, 0x1
 
     goto :goto_4
 
@@ -826,17 +831,29 @@
     :goto_5
     add-int/lit8 v14, v14, 0x1
 
-    const-wide/16 v6, 0x1
+    move/from16 v4, v16
 
-    const/16 v15, 0x9
+    move-wide/from16 v6, v17
 
     goto :goto_3
 
     :cond_a
     :goto_6
+    move/from16 v16, v4
+
+    move-wide/from16 v17, v6
+
+    goto :goto_a
+
+    :cond_b
+    move/from16 v16, v4
+
+    move-wide/from16 v17, v6
+
+    :goto_7
     iget v1, v0, Landroidx/constraintlayout/core/LinearSystem;->mNumColumns:I
 
-    if-ge v14, v1, :cond_10
+    if-ge v14, v1, :cond_11
 
     iget-object v1, v0, Landroidx/constraintlayout/core/LinearSystem;->mCache:Landroidx/constraintlayout/core/Cache;
 
@@ -844,143 +861,144 @@
 
     aget-object v1, v1, v14
 
-    iget-object v5, v13, Landroidx/constraintlayout/core/ArrayRow;->variables:Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;
+    iget-object v4, v13, Landroidx/constraintlayout/core/ArrayRow;->variables:Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;
 
-    invoke-interface {v5, v1}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->get(Landroidx/constraintlayout/core/SolverVariable;)F
+    invoke-interface {v4, v1}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->get(Landroidx/constraintlayout/core/SolverVariable;)F
 
-    move-result v5
+    move-result v4
 
-    cmpg-float v6, v5, v4
+    cmpg-float v5, v4, v16
 
-    if-gtz v6, :cond_b
+    if-gtz v5, :cond_c
 
-    const/16 v6, 0x9
-
-    goto :goto_8
-
-    :cond_b
-    const/16 v6, 0x9
-
-    const/4 v7, 0x0
-
-    :goto_7
-    if-ge v7, v6, :cond_f
-
-    iget-object v15, v1, Landroidx/constraintlayout/core/SolverVariable;->strengthVector:[F
-
-    aget v15, v15, v7
-
-    div-float/2addr v15, v5
-
-    cmpg-float v17, v15, v8
-
-    if-gez v17, :cond_c
-
-    if-eq v7, v12, :cond_d
+    goto :goto_9
 
     :cond_c
-    if-le v7, v12, :cond_e
+    move/from16 v5, p1
+
+    :goto_8
+    if-ge v5, v15, :cond_10
+
+    iget-object v6, v1, Landroidx/constraintlayout/core/SolverVariable;->strengthVector:[F
+
+    aget v6, v6, v5
+
+    div-float/2addr v6, v4
+
+    cmpg-float v7, v6, v8
+
+    if-gez v7, :cond_d
+
+    if-eq v5, v12, :cond_e
 
     :cond_d
-    move v12, v7
+    if-le v5, v12, :cond_f
+
+    :cond_e
+    move v12, v5
+
+    move v8, v6
 
     move v10, v9
 
     move v11, v14
 
-    move v8, v15
-
-    :cond_e
-    add-int/lit8 v7, v7, 0x1
-
-    goto :goto_7
-
     :cond_f
-    :goto_8
-    add-int/lit8 v14, v14, 0x1
+    add-int/lit8 v5, v5, 0x1
 
-    goto :goto_6
+    goto :goto_8
 
     :cond_10
     :goto_9
+    add-int/lit8 v14, v14, 0x1
+
+    goto :goto_7
+
+    :cond_11
+    :goto_a
     add-int/lit8 v9, v9, 0x1
 
-    const-wide/16 v6, 0x1
+    move/from16 v4, v16
+
+    move-wide/from16 v6, v17
 
     goto/16 :goto_2
 
-    :cond_11
+    :cond_12
+    move/from16 v16, v4
+
+    move-wide/from16 v17, v6
+
+    const/16 p1, 0x0
+
     const/4 v1, -0x1
 
-    if-eq v10, v1, :cond_13
+    if-eq v10, v1, :cond_14
 
-    iget-object v5, v0, Landroidx/constraintlayout/core/LinearSystem;->mRows:[Landroidx/constraintlayout/core/ArrayRow;
+    iget-object v4, v0, Landroidx/constraintlayout/core/LinearSystem;->mRows:[Landroidx/constraintlayout/core/ArrayRow;
 
-    aget-object v5, v5, v10
+    aget-object v4, v4, v10
 
-    iget-object v6, v5, Landroidx/constraintlayout/core/ArrayRow;->variable:Landroidx/constraintlayout/core/SolverVariable;
+    iget-object v5, v4, Landroidx/constraintlayout/core/ArrayRow;->variable:Landroidx/constraintlayout/core/SolverVariable;
 
-    iput v1, v6, Landroidx/constraintlayout/core/SolverVariable;->definitionId:I
+    iput v1, v5, Landroidx/constraintlayout/core/SolverVariable;->definitionId:I
 
     sget-object v1, Landroidx/constraintlayout/core/LinearSystem;->sMetrics:Landroidx/constraintlayout/core/Metrics;
 
-    if-eqz v1, :cond_12
+    if-eqz v1, :cond_13
 
-    iget-wide v6, v1, Landroidx/constraintlayout/core/Metrics;->pivots:J
+    iget-wide v5, v1, Landroidx/constraintlayout/core/Metrics;->pivots:J
 
-    const-wide/16 v8, 0x1
+    add-long v5, v5, v17
 
-    add-long/2addr v6, v8
+    iput-wide v5, v1, Landroidx/constraintlayout/core/Metrics;->pivots:J
 
-    iput-wide v6, v1, Landroidx/constraintlayout/core/Metrics;->pivots:J
-
-    :cond_12
+    :cond_13
     iget-object v1, v0, Landroidx/constraintlayout/core/LinearSystem;->mCache:Landroidx/constraintlayout/core/Cache;
 
     iget-object v1, v1, Landroidx/constraintlayout/core/Cache;->mIndexedVariables:[Landroidx/constraintlayout/core/SolverVariable;
 
     aget-object v1, v1, v11
 
-    invoke-virtual {v5, v1}, Landroidx/constraintlayout/core/ArrayRow;->pivot(Landroidx/constraintlayout/core/SolverVariable;)V
+    invoke-virtual {v4, v1}, Landroidx/constraintlayout/core/ArrayRow;->pivot(Landroidx/constraintlayout/core/SolverVariable;)V
 
-    iget-object v1, v5, Landroidx/constraintlayout/core/ArrayRow;->variable:Landroidx/constraintlayout/core/SolverVariable;
+    iget-object v1, v4, Landroidx/constraintlayout/core/ArrayRow;->variable:Landroidx/constraintlayout/core/SolverVariable;
 
     iput v10, v1, Landroidx/constraintlayout/core/SolverVariable;->definitionId:I
 
-    invoke-virtual {v1, v0, v5}, Landroidx/constraintlayout/core/SolverVariable;->updateReferencesWithNewDefinition(Landroidx/constraintlayout/core/LinearSystem;Landroidx/constraintlayout/core/ArrayRow;)V
+    invoke-virtual {v1, v0, v4}, Landroidx/constraintlayout/core/SolverVariable;->updateReferencesWithNewDefinition(Landroidx/constraintlayout/core/LinearSystem;Landroidx/constraintlayout/core/ArrayRow;)V
 
-    goto :goto_a
+    goto :goto_b
 
-    :cond_13
+    :cond_14
     move v2, v14
 
-    :goto_a
+    :goto_b
     iget v1, v0, Landroidx/constraintlayout/core/LinearSystem;->mNumColumns:I
 
     div-int/lit8 v1, v1, 0x2
 
-    if-le v3, v1, :cond_1
+    if-le v3, v1, :cond_15
 
     move v2, v14
 
+    :cond_15
+    move/from16 v4, v16
+
     goto/16 :goto_1
 
-    :cond_14
-    move v1, v3
+    :cond_16
+    return v3
 
-    goto :goto_c
-
-    :cond_15
-    :goto_b
+    :goto_c
     add-int/lit8 v2, v2, 0x1
 
     goto/16 :goto_0
 
-    :cond_16
-    const/4 v1, 0x0
+    :cond_17
+    const/16 p1, 0x0
 
-    :goto_c
-    return v1
+    return p1
 .end method
 
 .method private getDisplaySize(I)Ljava/lang/String;
@@ -998,7 +1016,7 @@
 
     const-string p0, " Mb"
 
-    invoke-static {v1, v0, p0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1009,7 +1027,7 @@
 
     const-string p1, " Kb"
 
-    invoke-static {v1, p0, p1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v1, p1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1018,7 +1036,7 @@
     :cond_1
     const-string p0, " bytes"
 
-    invoke-static {v1, p1, p0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, p0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1240,7 +1258,7 @@
 
     if-lt v3, v4, :cond_4
 
-    return v3
+    goto :goto_2
 
     :cond_4
     invoke-interface {p1}, Landroidx/constraintlayout/core/LinearSystem$Row;->getKey()Landroidx/constraintlayout/core/SolverVariable;
@@ -1278,6 +1296,7 @@
 
     if-eqz v8, :cond_6
 
+    :goto_2
     return v3
 
     :cond_6
@@ -1294,7 +1313,7 @@
 
     move v8, v5
 
-    :goto_2
+    :goto_3
     iget v9, p0, Landroidx/constraintlayout/core/LinearSystem;->mNumRows:I
 
     if-ge v7, v9, :cond_b
@@ -1311,14 +1330,14 @@
 
     if-ne v10, v11, :cond_8
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_8
     iget-boolean v10, v9, Landroidx/constraintlayout/core/ArrayRow;->isSimpleDefinition:Z
 
     if-eqz v10, :cond_9
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_9
     invoke-virtual {v9, v4}, Landroidx/constraintlayout/core/ArrayRow;->hasVariable(Landroidx/constraintlayout/core/SolverVariable;)Z
@@ -1354,10 +1373,10 @@
     move v6, v9
 
     :cond_a
-    :goto_3
+    :goto_4
     add-int/lit8 v7, v7, 0x1
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_b
     if-le v8, v5, :cond_2
@@ -1551,100 +1570,92 @@
 
     move-result-object v11
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/constraintlayout/core/LinearSystem;->createRow()Landroidx/constraintlayout/core/ArrayRow;
+    invoke-virtual {v0}, Landroidx/constraintlayout/core/LinearSystem;->createRow()Landroidx/constraintlayout/core/ArrayRow;
 
-    move-result-object v2
+    move-result-object v7
 
-    move/from16 v4, p3
+    move/from16 v2, p3
 
-    float-to-double v4, v4
+    float-to-double v4, v2
 
     invoke-static {v4, v5}, Ljava/lang/Math;->sin(D)D
 
     move-result-wide v14
 
-    move/from16 v7, p4
+    move/from16 v2, p4
 
-    move-object/from16 p1, v3
+    move-object/from16 p1, v1
 
-    move-wide/from16 p2, v4
+    int-to-double v1, v2
 
-    int-to-double v3, v7
-
-    mul-double/2addr v14, v3
+    mul-double/2addr v14, v1
 
     double-to-float v12, v14
 
-    move-object v7, v2
-
     invoke-virtual/range {v7 .. v12}, Landroidx/constraintlayout/core/ArrayRow;->createRowWithAngle(Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;F)Landroidx/constraintlayout/core/ArrayRow;
 
-    invoke-virtual {v0, v2}, Landroidx/constraintlayout/core/LinearSystem;->addConstraint(Landroidx/constraintlayout/core/ArrayRow;)V
+    invoke-virtual {v0, v7}, Landroidx/constraintlayout/core/LinearSystem;->addConstraint(Landroidx/constraintlayout/core/ArrayRow;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/constraintlayout/core/LinearSystem;->createRow()Landroidx/constraintlayout/core/ArrayRow;
+    move-wide v7, v4
 
-    move-result-object v2
+    invoke-virtual {v0}, Landroidx/constraintlayout/core/LinearSystem;->createRow()Landroidx/constraintlayout/core/ArrayRow;
 
-    invoke-static/range {p2 .. p3}, Ljava/lang/Math;->cos(D)D
+    move-result-object v5
+
+    invoke-static {v7, v8}, Ljava/lang/Math;->cos(D)D
 
     move-result-wide v7
 
-    mul-double/2addr v7, v3
+    mul-double/2addr v7, v1
 
     double-to-float v10, v7
 
-    move-object v5, v2
+    move-object/from16 v8, p1
+
+    move-object v9, v3
 
     move-object v7, v13
 
-    move-object v8, v1
-
-    move-object/from16 v9, p1
-
     invoke-virtual/range {v5 .. v10}, Landroidx/constraintlayout/core/ArrayRow;->createRowWithAngle(Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;F)Landroidx/constraintlayout/core/ArrayRow;
 
-    invoke-virtual {v0, v2}, Landroidx/constraintlayout/core/LinearSystem;->addConstraint(Landroidx/constraintlayout/core/ArrayRow;)V
+    invoke-virtual {v0, v5}, Landroidx/constraintlayout/core/LinearSystem;->addConstraint(Landroidx/constraintlayout/core/ArrayRow;)V
 
     return-void
 .end method
 
 .method public addCentering(Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;IFLandroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;II)V
-    .locals 11
+    .locals 9
 
-    move-object v0, p0
-
-    move/from16 v1, p8
+    move/from16 v0, p8
 
     invoke-virtual {p0}, Landroidx/constraintlayout/core/LinearSystem;->createRow()Landroidx/constraintlayout/core/ArrayRow;
 
-    move-result-object v10
+    move-result-object v1
 
-    move-object v2, v10
+    move-object v2, p1
 
-    move-object v3, p1
+    move-object v3, p2
 
-    move-object v4, p2
+    move v4, p3
 
-    move v5, p3
+    move v5, p4
 
-    move v6, p4
+    move-object v6, p5
 
-    move-object/from16 v7, p5
+    move-object v7, p6
 
-    move-object/from16 v8, p6
+    move/from16 v8, p7
 
-    move/from16 v9, p7
+    invoke-virtual/range {v1 .. v8}, Landroidx/constraintlayout/core/ArrayRow;->createRowCentering(Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;IFLandroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;I)Landroidx/constraintlayout/core/ArrayRow;
 
-    invoke-virtual/range {v2 .. v9}, Landroidx/constraintlayout/core/ArrayRow;->createRowCentering(Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;IFLandroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;I)Landroidx/constraintlayout/core/ArrayRow;
+    const/16 p1, 0x8
 
-    const/16 v2, 0x8
+    if-eq v0, p1, :cond_0
 
-    if-eq v1, v2, :cond_0
-
-    invoke-virtual {v10, p0, v1}, Landroidx/constraintlayout/core/ArrayRow;->addError(Landroidx/constraintlayout/core/LinearSystem;I)Landroidx/constraintlayout/core/ArrayRow;
+    invoke-virtual {v1, p0, v0}, Landroidx/constraintlayout/core/ArrayRow;->addError(Landroidx/constraintlayout/core/LinearSystem;I)Landroidx/constraintlayout/core/ArrayRow;
 
     :cond_0
-    invoke-virtual {p0, v10}, Landroidx/constraintlayout/core/LinearSystem;->addConstraint(Landroidx/constraintlayout/core/ArrayRow;)V
+    invoke-virtual {p0, v1}, Landroidx/constraintlayout/core/LinearSystem;->addConstraint(Landroidx/constraintlayout/core/ArrayRow;)V
 
     return-void
 .end method
@@ -1654,7 +1665,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto/16 :goto_2
 
     :cond_0
     sget-object v0, Landroidx/constraintlayout/core/LinearSystem;->sMetrics:Landroidx/constraintlayout/core/Metrics;
@@ -1716,7 +1727,7 @@
 
     if-eqz v0, :cond_4
 
-    return-void
+    goto/16 :goto_2
 
     :cond_4
     invoke-virtual {p1}, Landroidx/constraintlayout/core/ArrayRow;->ensurePositiveConstant()V
@@ -1829,7 +1840,7 @@
 
     if-nez v0, :cond_b
 
-    return-void
+    goto :goto_2
 
     :cond_b
     move v4, v3
@@ -1840,6 +1851,7 @@
     invoke-direct {p0, p1}, Landroidx/constraintlayout/core/LinearSystem;->addRow(Landroidx/constraintlayout/core/ArrayRow;)V
 
     :cond_d
+    :goto_2
     return-void
 .end method
 
@@ -1986,7 +1998,7 @@
     .line 16
     iput p0, v0, Landroidx/constraintlayout/core/ArrayRow;->constantValue:F
 
-    goto :goto_1
+    return-void
 
     .line 17
     :cond_3
@@ -2006,7 +2018,7 @@
     .line 19
     iput p0, v0, Landroidx/constraintlayout/core/ArrayRow;->constantValue:F
 
-    goto :goto_1
+    return-void
 
     .line 20
     :cond_4
@@ -2020,7 +2032,7 @@
     .line 22
     invoke-virtual {p0, v0}, Landroidx/constraintlayout/core/LinearSystem;->addConstraint(Landroidx/constraintlayout/core/ArrayRow;)V
 
-    goto :goto_1
+    return-void
 
     .line 23
     :cond_5
@@ -2034,7 +2046,6 @@
     .line 25
     invoke-virtual {p0, v0}, Landroidx/constraintlayout/core/LinearSystem;->addConstraint(Landroidx/constraintlayout/core/ArrayRow;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -2165,13 +2176,11 @@
 .end method
 
 .method public addRatio(Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;FI)V
-    .locals 7
+    .locals 6
 
     invoke-virtual {p0}, Landroidx/constraintlayout/core/LinearSystem;->createRow()Landroidx/constraintlayout/core/ArrayRow;
 
-    move-result-object v6
-
-    move-object v0, v6
+    move-result-object v0
 
     move-object v1, p1
 
@@ -2189,10 +2198,10 @@
 
     if-eq p6, p1, :cond_0
 
-    invoke-virtual {v6, p0, p6}, Landroidx/constraintlayout/core/ArrayRow;->addError(Landroidx/constraintlayout/core/LinearSystem;I)Landroidx/constraintlayout/core/ArrayRow;
+    invoke-virtual {v0, p0, p6}, Landroidx/constraintlayout/core/ArrayRow;->addError(Landroidx/constraintlayout/core/LinearSystem;I)Landroidx/constraintlayout/core/ArrayRow;
 
     :cond_0
-    invoke-virtual {p0, v6}, Landroidx/constraintlayout/core/LinearSystem;->addConstraint(Landroidx/constraintlayout/core/ArrayRow;)V
+    invoke-virtual {p0, v0}, Landroidx/constraintlayout/core/LinearSystem;->addConstraint(Landroidx/constraintlayout/core/ArrayRow;)V
 
     return-void
 .end method
@@ -2249,21 +2258,20 @@
 
     aget-object p0, p0, p1
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 p3, 0x0
 
     invoke-virtual {p1, p0, p2, p3}, Landroidx/constraintlayout/core/SolverVariable;->setSynonym(Landroidx/constraintlayout/core/LinearSystem;Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const/16 v0, 0x8
 
     invoke-virtual {p0, p1, p2, p3, v0}, Landroidx/constraintlayout/core/LinearSystem;->addEquality(Landroidx/constraintlayout/core/SolverVariable;Landroidx/constraintlayout/core/SolverVariable;II)Landroidx/constraintlayout/core/ArrayRow;
 
-    :goto_0
     return-void
 .end method
 
@@ -2514,7 +2522,7 @@
     :cond_1
     instance-of v1, p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
-    if-eqz v1, :cond_5
+    if-eqz v1, :cond_6
 
     check-cast p1, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;
 
@@ -2530,20 +2538,18 @@
 
     invoke-virtual {p1}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->getSolverVariable()Landroidx/constraintlayout/core/SolverVariable;
 
-    move-result-object p1
-
-    move-object v0, p1
+    move-result-object v0
 
     :cond_2
     iget p1, v0, Landroidx/constraintlayout/core/SolverVariable;->id:I
 
     const/4 v1, -0x1
 
-    if-eq p1, v1, :cond_3
+    if-eq p1, v1, :cond_4
 
     iget v2, p0, Landroidx/constraintlayout/core/LinearSystem;->mVariablesID:I
 
-    if-gt p1, v2, :cond_3
+    if-gt p1, v2, :cond_4
 
     iget-object v2, p0, Landroidx/constraintlayout/core/LinearSystem;->mCache:Landroidx/constraintlayout/core/Cache;
 
@@ -2551,14 +2557,20 @@
 
     aget-object v2, v2, p1
 
-    if-nez v2, :cond_5
+    if-nez v2, :cond_3
+
+    goto :goto_0
 
     :cond_3
-    if-eq p1, v1, :cond_4
+    return-object v0
+
+    :cond_4
+    :goto_0
+    if-eq p1, v1, :cond_5
 
     invoke-virtual {v0}, Landroidx/constraintlayout/core/SolverVariable;->reset()V
 
-    :cond_4
+    :cond_5
     iget p1, p0, Landroidx/constraintlayout/core/LinearSystem;->mVariablesID:I
 
     add-int/lit8 p1, p1, 0x1
@@ -2583,7 +2595,7 @@
 
     aput-object v0, p0, p1
 
-    :cond_5
+    :cond_6
     return-object v0
 .end method
 
@@ -2736,7 +2748,7 @@
 
     const-string v2, "\n"
 
-    invoke-static {v0, v2, v1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v2, v1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2787,7 +2799,7 @@
 
     iget v0, v4, Landroidx/constraintlayout/core/SolverVariable;->computedValue:F
 
-    invoke-static {v7, v2, v0}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v7, v2, v0}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2797,7 +2809,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {v0, v2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2852,7 +2864,7 @@
 
     iget v0, v7, Landroidx/constraintlayout/core/SolverVariable;->synonymDelta:F
 
-    invoke-static {v8, v2, v0}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v8, v2, v0}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2864,7 +2876,7 @@
     :cond_3
     const-string v3, "\n\n #  "
 
-    invoke-static {v0, v3}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v3}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2873,7 +2885,7 @@
 
     if-ge v1, v3, :cond_4
 
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -2893,7 +2905,7 @@
 
     const-string v3, "\n #  "
 
-    invoke-static {v0, v3}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v3}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2908,7 +2920,7 @@
 
     const-string v1, "Goal: "
 
-    invoke-static {v0, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -3073,13 +3085,7 @@
 
     move-result-object p0
 
-    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v1, p0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-static {v4, p0, v1}, LC/S1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/io/PrintStream;)V
 
     return-void
 .end method
@@ -3112,7 +3118,7 @@
 
     if-ne v2, v4, :cond_0
 
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -3130,7 +3136,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, v3}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v3}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3140,7 +3146,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -3320,7 +3326,9 @@
 
     invoke-direct {p0, p1, p2}, Landroidx/constraintlayout/core/LinearSystem;->createVariable(Ljava/lang/String;Landroidx/constraintlayout/core/SolverVariable$Type;)Landroidx/constraintlayout/core/SolverVariable;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v0
@@ -3375,7 +3383,7 @@
 
     invoke-virtual {p0, v0}, Landroidx/constraintlayout/core/LinearSystem;->minimizeGoal(Landroidx/constraintlayout/core/LinearSystem$Row;)V
 
-    goto :goto_2
+    return-void
 
     :cond_3
     :goto_0
@@ -3409,7 +3417,7 @@
 
     invoke-virtual {p0, v0}, Landroidx/constraintlayout/core/LinearSystem;->minimizeGoal(Landroidx/constraintlayout/core/LinearSystem$Row;)V
 
-    goto :goto_2
+    return-void
 
     :cond_5
     add-int/lit8 v0, v0, 0x1
@@ -3430,7 +3438,6 @@
     :cond_7
     invoke-direct {p0}, Landroidx/constraintlayout/core/LinearSystem;->computeValues()V
 
-    :goto_2
     return-void
 .end method
 
@@ -3564,7 +3571,7 @@
 
     invoke-interface {p0, p1}, Landroidx/constraintlayout/core/Pools$Pool;->release(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    return-void
 
     :cond_4
     iget-object p0, p0, Landroidx/constraintlayout/core/LinearSystem;->mCache:Landroidx/constraintlayout/core/Cache;
@@ -3574,7 +3581,6 @@
     invoke-interface {p0, p1}, Landroidx/constraintlayout/core/Pools$Pool;->release(Ljava/lang/Object;)Z
 
     :cond_5
-    :goto_1
     return-void
 .end method
 
@@ -3678,7 +3684,7 @@
 
     iput-object v0, p0, Landroidx/constraintlayout/core/LinearSystem;->mTempGoal:Landroidx/constraintlayout/core/LinearSystem$Row;
 
-    goto :goto_2
+    return-void
 
     :cond_5
     new-instance v0, Landroidx/constraintlayout/core/ArrayRow;
@@ -3689,6 +3695,5 @@
 
     iput-object v0, p0, Landroidx/constraintlayout/core/LinearSystem;->mTempGoal:Landroidx/constraintlayout/core/LinearSystem$Row;
 
-    :goto_2
     return-void
 .end method

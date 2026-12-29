@@ -253,10 +253,6 @@
 
 .method private remove(Ljava/lang/Object;I)I
     .locals 8
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 2
     invoke-direct {p0}, Lcom/google/common/collect/ObjectCountHashMap;->hashTableMask()I
@@ -569,10 +565,6 @@
 
 .method public containsKey(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-virtual {p0, p1}, Lcom/google/common/collect/ObjectCountHashMap;->indexOf(Ljava/lang/Object;)I
 
@@ -584,12 +576,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -638,21 +629,16 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public get(Ljava/lang/Object;)I
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-virtual {p0, p1}, Lcom/google/common/collect/ObjectCountHashMap;->indexOf(Ljava/lang/Object;)I
 
@@ -664,14 +650,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/common/collect/ObjectCountHashMap;->values:[I
 
     aget p0, p0, p1
 
-    :goto_0
     return p0
 .end method
 
@@ -734,10 +719,6 @@
 
 .method public indexOf(Ljava/lang/Object;)I
     .locals 5
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-static {p1}, Lcom/google/common/collect/Hashing;->smearedHash(Ljava/lang/Object;)I
 
@@ -964,7 +945,7 @@
 
     aput p1, v2, v1
 
-    goto :goto_1
+    return-void
 
     :cond_0
     :goto_0
@@ -986,7 +967,7 @@
 
     aput-wide v0, p0, v3
 
-    goto :goto_1
+    return-void
 
     :cond_1
     move v3, v4
@@ -1006,7 +987,6 @@
 
     aput-wide v1, p0, p1
 
-    :goto_1
     return-void
 .end method
 
@@ -1019,13 +999,12 @@
 
     if-ge p1, p0, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, -0x1
+    const/4 p0, -0x1
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public nextIndexAfterRemove(II)I
@@ -1175,10 +1154,6 @@
 
 .method public remove(Ljava/lang/Object;)I
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 

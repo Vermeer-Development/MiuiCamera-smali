@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/lighting/FragmentLightView;->se(I)V
+    value = Lcom/android/camera/fragment/lighting/FragmentLightView;->we(I)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -54,7 +54,7 @@
 
     const/16 v1, 0xa0
 
-    invoke-virtual {v0, v1, p0}, Lcom/android/camera/fragment/lighting/FragmentLightView;->vd(II)V
+    invoke-virtual {v0, v1, p0}, Lcom/android/camera/fragment/lighting/FragmentLightView;->yd(II)V
 
     return-void
 .end method

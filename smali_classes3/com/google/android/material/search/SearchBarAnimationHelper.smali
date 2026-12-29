@@ -1089,9 +1089,7 @@
 
     invoke-virtual {p2, v0}, Landroid/view/View;->setVisibility(I)V
 
-    new-instance v0, Lcom/google/android/material/search/g;
-
-    move-object v1, v0
+    new-instance v1, Lcom/google/android/material/search/g;
 
     move-object v2, p0
 
@@ -1105,7 +1103,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/google/android/material/search/g;-><init>(Lcom/google/android/material/search/SearchBarAnimationHelper;Lcom/google/android/material/search/SearchBar;Landroid/view/View;Lcom/google/android/material/appbar/AppBarLayout;Z)V
 
-    invoke-virtual {p2, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v4, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
@@ -1164,7 +1162,7 @@
 
     invoke-interface {v1, p0}, Lcom/google/android/material/animation/AnimatableView;->startAnimation(Lcom/google/android/material/animation/AnimatableView$Listener;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-eqz v1, :cond_2
@@ -1189,12 +1187,11 @@
 
     invoke-virtual {p1}, Landroid/animation/Animator;->start()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {v2}, Landroid/animation/Animator;->start()V
 
-    :goto_0
     return-void
 .end method
 

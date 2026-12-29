@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final a:LZc/a;
+.field public final a:Lbd/a;
 
 .field public b:I
 
@@ -21,7 +21,7 @@
 
     invoke-direct {p0, p1, p2}, Landroid/view/View;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    new-instance p2, LZc/a;
+    new-instance p2, Lbd/a;
 
     invoke-direct {p2}, Landroid/graphics/drawable/Drawable;-><init>()V
 
@@ -29,7 +29,7 @@
 
     invoke-direct {v0}, Landroid/graphics/Paint;-><init>()V
 
-    iput-object v0, p2, LZc/a;->f:Landroid/graphics/Paint;
+    iput-object v0, p2, Lbd/a;->f:Landroid/graphics/Paint;
 
     const/4 v1, 0x1
 
@@ -51,7 +51,7 @@
 
     invoke-direct {v0}, Landroid/graphics/Paint;-><init>()V
 
-    iput-object v0, p2, LZc/a;->g:Landroid/graphics/Paint;
+    iput-object v0, p2, Lbd/a;->g:Landroid/graphics/Paint;
 
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
@@ -69,7 +69,7 @@
 
     invoke-direct {v0}, Landroid/graphics/Paint;-><init>()V
 
-    iput-object v0, p2, LZc/a;->h:Landroid/graphics/Paint;
+    iput-object v0, p2, Lbd/a;->h:Landroid/graphics/Paint;
 
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
@@ -97,7 +97,7 @@
 
     move-result v0
 
-    iput v0, p2, LZc/a;->i:I
+    iput v0, p2, Lbd/a;->i:I
 
     const v0, 0x1010095
 
@@ -161,9 +161,9 @@
 
     invoke-direct {p1}, Landroid/graphics/RectF;-><init>()V
 
-    iput-object p1, p2, LZc/a;->c:Landroid/graphics/RectF;
+    iput-object p1, p2, Lbd/a;->c:Landroid/graphics/RectF;
 
-    iput-object p2, p0, Lcom/xiaomi/microfilm/vlog/VVProgressView;->a:LZc/a;
+    iput-object p2, p0, Lcom/xiaomi/microfilm/vlog/VVProgressView;->a:Lbd/a;
 
     invoke-virtual {p2, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
@@ -177,7 +177,7 @@
 
     invoke-super {p0}, Landroid/view/View;->onDetachedFromWindow()V
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/VVProgressView;->a:LZc/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/VVProgressView;->a:Lbd/a;
 
     if-eqz p0, :cond_0
 
@@ -194,11 +194,11 @@
 
     invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/VVProgressView;->a:LZc/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/VVProgressView;->a:Lbd/a;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0, p1}, LZc/a;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {p0, p1}, Lbd/a;->draw(Landroid/graphics/Canvas;)V
 
     :cond_0
     return-void
@@ -217,7 +217,7 @@
 
     invoke-super {p0, p1, p2}, Landroid/view/View;->onMeasure(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
@@ -236,7 +236,7 @@
 
     invoke-virtual {p0, p2, p1}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlog/VVProgressView;->a:LZc/a;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlog/VVProgressView;->a:Lbd/a;
 
     if-eqz p1, :cond_1
 
@@ -248,18 +248,17 @@
 
     int-to-float p0, p0
 
-    iput p2, p1, LZc/a;->a:F
+    iput p2, p1, Lbd/a;->a:F
 
-    iput p0, p1, LZc/a;->b:F
+    iput p0, p1, Lbd/a;->b:F
 
-    iget-object p1, p1, LZc/a;->c:Landroid/graphics/RectF;
+    iget-object p1, p1, Lbd/a;->c:Landroid/graphics/RectF;
 
     const/4 v0, 0x0
 
     invoke-virtual {p1, v0, v0, p2, p0}, Landroid/graphics/RectF;->set(FFFF)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -274,13 +273,13 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/VVProgressView;->a:LZc/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/VVProgressView;->a:Lbd/a;
 
     const-wide/16 v0, 0x0
 
-    iput-wide v0, p0, LZc/a;->e:J
+    iput-wide v0, p0, Lbd/a;->e:J
 
-    iput-object p1, p0, LZc/a;->d:Ljava/util/List;
+    iput-object p1, p0, Lbd/a;->d:Ljava/util/List;
 
     invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -303,7 +302,7 @@
 
     move-result-wide v0
 
-    iget-wide v2, p0, LZc/a;->e:J
+    iget-wide v2, p0, Lbd/a;->e:J
 
     invoke-static {v0, v1}, Ljava/lang/Math;->abs(J)J
 
@@ -311,7 +310,7 @@
 
     add-long/2addr v0, v2
 
-    iput-wide v0, p0, LZc/a;->e:J
+    iput-wide v0, p0, Lbd/a;->e:J
 
     goto :goto_0
 

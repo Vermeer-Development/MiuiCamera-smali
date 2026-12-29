@@ -95,7 +95,7 @@
     iput v0, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM$FunctionItemPadding;->padding:I
 
     :cond_2
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -120,7 +120,7 @@
 
     invoke-virtual {p1, p3, p0, p3, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     if-nez p2, :cond_1
@@ -135,7 +135,6 @@
 
     invoke-virtual {p1, p4, p0, p3, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_1
     return-void
 .end method
 
@@ -152,7 +151,7 @@
 
     if-eqz p5, :cond_2
 
-    sget-boolean p5, Ls0/e;->n:Z
+    sget-boolean p5, Lu0/d;->n:Z
 
     if-eqz p5, :cond_2
 
@@ -192,7 +191,7 @@
     :goto_1
     invoke-virtual {p1, p4, p0, p3, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_3
+    return-void
 
     :cond_4
     invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM;->access$500()Z
@@ -201,7 +200,7 @@
 
     if-eqz p4, :cond_6
 
-    sget-boolean p4, Ls0/e;->n:Z
+    sget-boolean p4, Lu0/d;->n:Z
 
     if-eqz p4, :cond_6
 
@@ -226,7 +225,6 @@
 
     invoke-virtual {p1, p3, p0, p3, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_3
     return-void
 .end method
 
@@ -235,7 +233,7 @@
 
     invoke-virtual {p3, p2}, Landroidx/recyclerview/widget/RecyclerView;->getChildAdapterPosition(Landroid/view/View;)I
 
-    move-result p2
+    move-result v2
 
     iget v3, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM$FunctionItemPadding;->padding:I
 
@@ -246,28 +244,20 @@
     move-object v0, p0
 
     move-object v1, p1
-
-    move v2, p2
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM$FunctionItemPadding;->functionItemOutRectPosition(Landroid/graphics/Rect;IIIZ)V
 
     invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM;->access$300()Z
 
-    move-result p3
+    move-result p0
 
-    if-eqz p3, :cond_0
+    if-eqz p0, :cond_0
 
-    iget v3, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM$FunctionItemPadding;->padding:I
+    iget v3, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM$FunctionItemPadding;->padding:I
 
-    iget v4, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM$FunctionItemPadding;->marginStart:I
+    iget v4, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM$FunctionItemPadding;->marginStart:I
 
-    iget-boolean v5, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM$FunctionItemPadding;->mIsRTL:Z
-
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move v2, p2
+    iget-boolean v5, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM$FunctionItemPadding;->mIsRTL:Z
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM$FunctionItemPadding;->functionItemOutRectLaptopPosition(Landroid/graphics/Rect;IIIZ)V
 

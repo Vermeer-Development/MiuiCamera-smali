@@ -82,7 +82,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p0, p1, v0}, LQg/l;->A(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p0, p1, v0}, LTg/l;->p(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result p0
 
@@ -126,7 +126,7 @@
 
     move-result-object p1
 
-    invoke-static {p1, p2}, LQg/p;->W(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LTg/p;->L(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -134,7 +134,7 @@
 
     const/16 v0, 0x2f
 
-    invoke-static {p1, p2, v0}, LQg/l;->F(Ljava/lang/String;CC)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LTg/l;->u(Ljava/lang/String;CC)Ljava/lang/String;
 
     move-result-object p1
 

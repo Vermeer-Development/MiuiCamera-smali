@@ -19,7 +19,7 @@
         "()V",
         "Landroid/view/Window;",
         "window",
-        "Lkf/A;",
+        "Lnf/x;",
         "adjustLayoutInDisplayCutoutMode",
         "(Landroid/view/Window;)V",
         "activity_release"

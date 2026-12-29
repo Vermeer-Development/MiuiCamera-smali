@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <dimen name="bel">0.0dip</dimen>
-    <dimen name="bem">0.0dip</dimen>
-    <dimen name="bn0">6.0dip</dimen>
-    <dimen name="bn5">419.0dip</dimen>
-    <dimen name="d8e">79.0dip</dimen>
-    <dimen name="d8g">137.0dip</dimen>
-    <dimen name="d9b">35.0dip</dimen>
-    <dimen name="d9v">1378.0dip</dimen>
-    <dimen name="d9z">83.0dip</dimen>
+    <dimen name="bep">0.0dip</dimen>
+    <dimen name="beq">0.0dip</dimen>
+    <dimen name="bn4">6.0dip</dimen>
+    <dimen name="bn9">419.0dip</dimen>
+    <dimen name="d8i">79.0dip</dimen>
+    <dimen name="d8k">137.0dip</dimen>
+    <dimen name="d9f">35.0dip</dimen>
+    <dimen name="d9z">1378.0dip</dimen>
+    <dimen name="d_3">83.0dip</dimen>
 </resources>

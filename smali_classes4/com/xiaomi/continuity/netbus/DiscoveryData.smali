@@ -162,11 +162,10 @@
 
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    :goto_1
     return-void
 .end method

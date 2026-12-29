@@ -208,15 +208,15 @@
 
     invoke-direct {p0}, Landroid/os/PersistableBundle;-><init>()V
 
-    const-string/jumbo p1, "service_action"
+    const-string p1, "service_action"
 
     invoke-virtual {p0, p1, p3}, Landroid/os/PersistableBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    const-string/jumbo p1, "service_package"
+    const-string p1, "service_package"
 
     invoke-virtual {p0, p1, p4}, Landroid/os/PersistableBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    const-string/jumbo p1, "requirements"
+    const-string p1, "requirements"
 
     invoke-virtual {p2}, Lcom/google/android/exoplayer2/scheduler/Requirements;->getRequirements()I
 
@@ -282,11 +282,10 @@
 
     if-ne p0, p1, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p1
+    return p0
 .end method

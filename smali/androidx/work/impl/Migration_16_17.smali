@@ -15,7 +15,7 @@
         "()V",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "db",
-        "Lkf/A;",
+        "Lnf/x;",
         "migrate",
         "(Landroidx/sqlite/db/SupportSQLiteDatabase;)V",
         "work-runtime_release"
@@ -90,7 +90,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LQg/h;->u(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, LTg/h;->j(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

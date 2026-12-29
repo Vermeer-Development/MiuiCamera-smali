@@ -23,7 +23,7 @@
     d2 = {
         "com/faceunity/core/support/FUSchedulerManager$mOrdinaryTaskCallback$1",
         "Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;",
-        "Lkf/A;",
+        "Lnf/x;",
         "onFinish",
         "()V",
         "lib_core_release"
@@ -81,7 +81,7 @@
 
     invoke-static {p0}, Lcom/faceunity/core/support/FUSchedulerManager;->access$scheduleNext(Lcom/faceunity/core/support/FUSchedulerManager;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

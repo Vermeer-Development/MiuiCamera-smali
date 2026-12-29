@@ -34,71 +34,71 @@
 .method static constructor <clinit>()V
     .locals 33
 
-    const-string v30, "CTRL_DL"
+    const-string v31, "CTRL_DL"
 
-    const-string v31, "CTRL_BS"
+    const-string v32, "CTRL_BS"
 
-    const-string v0, "CTRL_PS"
+    const-string v1, "CTRL_PS"
 
-    const-string v1, " "
+    const-string v2, " "
 
-    const-string v2, "A"
+    const-string v3, "A"
 
-    const-string v3, "B"
+    const-string v4, "B"
 
-    const-string v4, "C"
+    const-string v5, "C"
 
-    const-string v5, "D"
+    const-string v6, "D"
 
-    const-string v6, "E"
+    const-string v7, "E"
 
-    const-string v7, "F"
+    const-string v8, "F"
 
-    const-string v8, "G"
+    const-string v9, "G"
 
-    const-string v9, "H"
+    const-string v10, "H"
 
-    const-string v10, "I"
+    const-string v11, "I"
 
-    const-string v11, "J"
+    const-string v12, "J"
 
-    const-string v12, "K"
+    const-string v13, "K"
 
-    const-string v13, "L"
+    const-string v14, "L"
 
-    const-string v14, "M"
+    const-string v15, "M"
 
-    const-string v15, "N"
+    const-string v16, "N"
 
-    const-string v16, "O"
+    const-string v17, "O"
 
-    const-string v17, "P"
+    const-string v18, "P"
 
-    const-string v18, "Q"
+    const-string v19, "Q"
 
-    const-string v19, "R"
+    const-string v20, "R"
 
-    const-string v20, "S"
+    const-string v21, "S"
 
-    const-string v21, "T"
+    const-string v22, "T"
 
-    const-string v22, "U"
+    const-string v23, "U"
 
-    const-string v23, "V"
+    const-string v24, "V"
 
-    const-string v24, "W"
+    const-string v25, "W"
 
-    const-string v25, "X"
+    const-string v26, "X"
 
-    const-string v26, "Y"
+    const-string v27, "Y"
 
-    const-string v27, "Z"
+    const-string v28, "Z"
 
-    const-string v28, "CTRL_LL"
+    const-string v29, "CTRL_LL"
 
-    const-string v29, "CTRL_ML"
+    const-string v30, "CTRL_ML"
 
-    filled-new-array/range {v0 .. v31}, [Ljava/lang/String;
+    filled-new-array/range {v1 .. v32}, [Ljava/lang/String;
 
     move-result-object v0
 
@@ -863,15 +863,15 @@
 
     sub-int v7, v12, v13
 
-    move/from16 v16, v2
+    move/from16 v16, v0
 
-    aget v2, v3, v7
+    aget v0, v3, v7
 
-    invoke-virtual {v1, v6, v2}, Lcom/google/zxing/common/BitMatrix;->get(II)Z
+    invoke-virtual {v1, v6, v0}, Lcom/google/zxing/common/BitMatrix;->get(II)Z
 
-    move-result v2
+    move-result v0
 
-    aput-boolean v2, v5, v0
+    aput-boolean v0, v5, v16
 
     mul-int/lit8 v0, v10, 0x6
 
@@ -881,19 +881,17 @@
 
     add-int/2addr v0, v15
 
-    aget v2, v3, v7
+    aget v6, v3, v7
 
-    aget v6, v3, v17
+    aget v7, v3, v17
 
-    invoke-virtual {v1, v2, v6}, Lcom/google/zxing/common/BitMatrix;->get(II)Z
+    invoke-virtual {v1, v6, v7}, Lcom/google/zxing/common/BitMatrix;->get(II)Z
 
-    move-result v2
+    move-result v6
 
-    aput-boolean v2, v5, v0
+    aput-boolean v6, v5, v0
 
     add-int/lit8 v15, v15, 0x1
-
-    move/from16 v2, v16
 
     move/from16 v0, v18
 
@@ -904,8 +902,6 @@
     :cond_4
     move/from16 v18, v0
 
-    move/from16 v16, v2
-
     add-int/lit8 v13, v13, 0x1
 
     const/4 v7, 0x2
@@ -914,8 +910,6 @@
 
     :cond_5
     move/from16 v18, v0
-
-    move/from16 v16, v2
 
     mul-int/lit8 v10, v10, 0x8
 

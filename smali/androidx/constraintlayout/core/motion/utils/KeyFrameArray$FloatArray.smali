@@ -133,6 +133,8 @@
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     const-string v1, "K: ["
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->print(Ljava/lang/String;)V

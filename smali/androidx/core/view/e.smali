@@ -2,40 +2,45 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroidx/lifecycle/LifecycleEventObserver;
+
+
+# instance fields
+.field public final synthetic a:Landroidx/core/view/MenuHostHelper;
+
+.field public final synthetic b:Landroidx/lifecycle/Lifecycle$State;
+
+.field public final synthetic c:Landroidx/core/view/MenuProvider;
+
 
 # direct methods
-.method public static bridge synthetic a(Landroid/media/metrics/MediaMetricsManager;)Landroid/media/metrics/PlaybackSession;
+.method public synthetic constructor <init>(Landroidx/core/view/MenuHostHelper;Landroidx/lifecycle/Lifecycle$State;Landroidx/core/view/MenuProvider;)V
     .locals 0
 
-    invoke-virtual {p0}, Landroid/media/metrics/MediaMetricsManager;->createPlaybackSession()Landroid/media/metrics/PlaybackSession;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result-object p0
+    iput-object p1, p0, Landroidx/core/view/e;->a:Landroidx/core/view/MenuHostHelper;
 
-    return-object p0
-.end method
+    iput-object p2, p0, Landroidx/core/view/e;->b:Landroidx/lifecycle/Lifecycle$State;
 
-.method public static synthetic b()V
-    .locals 1
-
-    new-instance v0, Landroid/view/ContentInfo$Builder;
+    iput-object p3, p0, Landroidx/core/view/e;->c:Landroidx/core/view/MenuProvider;
 
     return-void
 .end method
 
-.method public static bridge synthetic c(Landroid/media/MediaDrm$PlaybackComponent;Landroid/media/metrics/LogSessionId;)V
-    .locals 0
 
-    invoke-virtual {p0, p1}, Landroid/media/MediaDrm$PlaybackComponent;->setLogSessionId(Landroid/media/metrics/LogSessionId;)V
+# virtual methods
+.method public final onStateChanged(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+    .locals 2
 
-    return-void
-.end method
+    iget-object v0, p0, Landroidx/core/view/e;->a:Landroidx/core/view/MenuHostHelper;
 
-.method public static bridge synthetic d(Landroid/media/metrics/TrackChangeEvent$Builder;)V
-    .locals 1
+    iget-object v1, p0, Landroidx/core/view/e;->b:Landroidx/lifecycle/Lifecycle$State;
 
-    const/4 v0, 0x1
+    iget-object p0, p0, Landroidx/core/view/e;->c:Landroidx/core/view/MenuProvider;
 
-    invoke-virtual {p0, v0}, Landroid/media/metrics/TrackChangeEvent$Builder;->setTrackState(I)Landroid/media/metrics/TrackChangeEvent$Builder;
+    invoke-static {v0, v1, p0, p1, p2}, Landroidx/core/view/MenuHostHelper;->a(Landroidx/core/view/MenuHostHelper;Landroidx/lifecycle/Lifecycle$State;Landroidx/core/view/MenuProvider;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
 
     return-void
 .end method

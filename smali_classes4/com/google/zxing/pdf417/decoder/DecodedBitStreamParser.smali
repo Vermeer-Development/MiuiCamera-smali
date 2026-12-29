@@ -1194,21 +1194,18 @@
     :pswitch_5
     sget-object v4, Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;->PUNCT_SHIFT:Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;
 
-    :goto_7
-    move v9, v1
-
-    move-object v14, v4
+    move-object v9, v4
 
     move-object v4, v3
 
-    move-object v3, v14
+    move-object v3, v9
 
-    goto :goto_5
+    goto :goto_4
 
     :pswitch_6
     sget-object v2, Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;->LOWER:Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;
 
-    :goto_8
+    :goto_7
     move v9, v1
 
     move-object v3, v2
@@ -1218,7 +1215,7 @@
     :pswitch_7
     sget-object v2, Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;->PUNCT:Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;
 
-    goto :goto_8
+    goto :goto_7
 
     :cond_a
     aget v7, p1, v6
@@ -1233,14 +1230,14 @@
     :pswitch_8
     sget-object v2, Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;->ALPHA:Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;
 
-    goto :goto_8
+    goto :goto_7
 
     :pswitch_9
     if-ge v7, v10, :cond_c
 
     add-int/lit8 v7, v7, 0x61
 
-    :goto_9
+    :goto_8
     int-to-char v7, v7
 
     goto :goto_6
@@ -1257,17 +1254,24 @@
     :pswitch_a
     sget-object v4, Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;->PUNCT_SHIFT:Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;
 
-    goto :goto_7
+    :goto_9
+    move-object v9, v4
+
+    move-object v4, v3
+
+    move-object v3, v9
+
+    goto :goto_4
 
     :pswitch_b
     sget-object v2, Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;->MIXED:Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;
 
-    goto :goto_8
+    goto :goto_7
 
     :pswitch_c
     sget-object v4, Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;->ALPHA_SHIFT:Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;
 
-    goto :goto_7
+    goto :goto_9
 
     :cond_d
     aget v7, p1, v6
@@ -1281,14 +1285,14 @@
     :cond_e
     sget-object v2, Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;->ALPHA:Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;
 
-    goto :goto_8
+    goto :goto_7
 
     :pswitch_d
     if-ge v7, v10, :cond_f
 
     add-int/lit8 v7, v7, 0x41
 
-    goto :goto_9
+    goto :goto_8
 
     :cond_f
     if-eq v7, v13, :cond_11
@@ -1302,17 +1306,23 @@
     :pswitch_e
     sget-object v4, Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;->PUNCT_SHIFT:Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;
 
-    goto :goto_7
+    move-object v9, v4
+
+    move-object v4, v3
+
+    move-object v3, v9
+
+    goto/16 :goto_4
 
     :pswitch_f
     sget-object v2, Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;->MIXED:Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;
 
-    goto :goto_8
+    goto :goto_7
 
     :pswitch_10
     sget-object v2, Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;->LOWER:Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;
 
-    goto :goto_8
+    goto :goto_7
 
     :cond_10
     aget v7, p1, v6
@@ -1326,7 +1336,7 @@
     :cond_11
     sget-object v2, Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;->ALPHA:Lcom/google/zxing/pdf417/decoder/DecodedBitStreamParser$Mode;
 
-    goto :goto_8
+    goto :goto_7
 
     :goto_a
     if-eqz v3, :cond_12
@@ -1490,7 +1500,7 @@
 .end method
 
 .method private static textCompaction([IILcom/google/zxing/common/ECIStringBuilder;)I
-    .locals 11
+    .locals 10
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/zxing/FormatException;
@@ -1612,15 +1622,15 @@
 
     new-array v2, v2, [I
 
-    move v5, v0
-
-    move-object v10, v3
+    move-object v5, v3
 
     move-object v3, v1
 
     move-object v1, v2
 
-    move-object v2, v10
+    move-object v2, v5
+
+    move v5, v0
 
     goto :goto_0
 

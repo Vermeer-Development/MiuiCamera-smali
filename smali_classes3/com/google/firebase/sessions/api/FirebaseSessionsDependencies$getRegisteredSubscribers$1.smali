@@ -1,11 +1,11 @@
 .class final Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$getRegisteredSubscribers$1;
-.super Lqf/c;
+.super Ltf/c;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;->getRegisteredSubscribers$com_google_firebase_firebase_sessions(Lof/e;)Ljava/lang/Object;
+    value = Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;->getRegisteredSubscribers$com_google_firebase_firebase_sessions(Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -23,7 +23,7 @@
     xi = 0x30
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "com.google.firebase.sessions.api.FirebaseSessionsDependencies"
     f = "FirebaseSessionsDependencies.kt"
     l = {
@@ -54,13 +54,13 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;Lof/e;)V
+.method public constructor <init>(Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$getRegisteredSubscribers$1;",
             ">;)V"
@@ -69,7 +69,7 @@
 
     iput-object p1, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$getRegisteredSubscribers$1;->this$0:Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;
 
-    invoke-direct {p0, p2}, Lqf/c;-><init>(Lof/e;)V
+    invoke-direct {p0, p2}, Ltf/c;-><init>(Lrf/e;)V
 
     return-void
 .end method
@@ -91,7 +91,7 @@
 
     iget-object p1, p0, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies$getRegisteredSubscribers$1;->this$0:Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;
 
-    invoke-virtual {p1, p0}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;->getRegisteredSubscribers$com_google_firebase_firebase_sessions(Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p1, p0}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;->getRegisteredSubscribers$com_google_firebase_firebase_sessions(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

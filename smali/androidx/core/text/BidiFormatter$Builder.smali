@@ -78,12 +78,11 @@
 
     sget-object p0, Landroidx/core/text/BidiFormatter;->DEFAULT_RTL_INSTANCE:Landroidx/core/text/BidiFormatter;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Landroidx/core/text/BidiFormatter;->DEFAULT_LTR_INSTANCE:Landroidx/core/text/BidiFormatter;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -161,7 +160,7 @@
 
     iput p1, p0, Landroidx/core/text/BidiFormatter$Builder;->mFlags:I
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget p1, p0, Landroidx/core/text/BidiFormatter$Builder;->mFlags:I
@@ -170,6 +169,5 @@
 
     iput p1, p0, Landroidx/core/text/BidiFormatter$Builder;->mFlags:I
 
-    :goto_0
     return-object p0
 .end method

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<vector android:height="@dimen/drq" android:width="@dimen/drq" android:viewportWidth="124.0" android:viewportHeight="124.0"
+<vector android:height="@dimen/dru" android:width="@dimen/dru" android:viewportWidth="124.0" android:viewportHeight="124.0"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <group>
         <clip-path android:pathData="M40,35h44v52h-44zM48,55H76V59H48V55Z" />

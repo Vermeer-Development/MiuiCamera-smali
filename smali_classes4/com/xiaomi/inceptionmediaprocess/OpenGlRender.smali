@@ -54,7 +54,7 @@
 
     const-string v0, "SetCurrentGLContext, surface texture: "
 
-    invoke-static {p1, v0, p0}, LVa/a;->l(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, p0}, LC/P;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     invoke-static {p1}, Lcom/xiaomi/inceptionmediaprocess/OpenGlRender;->SetCurrentGLContextJni(I)V
 

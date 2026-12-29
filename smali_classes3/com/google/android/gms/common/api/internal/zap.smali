@@ -278,7 +278,7 @@
 
     iget-object p0, p0, Lcom/google/android/gms/common/api/internal/zap;->zab:Ljava/util/concurrent/atomic/AtomicReference;
 
-    const-string/jumbo v0, "resolving_error"
+    const-string v0, "resolving_error"
 
     const/4 v1, 0x0
 
@@ -348,7 +348,7 @@
     return-void
 
     :cond_0
-    const-string/jumbo v0, "resolving_error"
+    const-string v0, "resolving_error"
 
     const/4 v1, 0x1
 

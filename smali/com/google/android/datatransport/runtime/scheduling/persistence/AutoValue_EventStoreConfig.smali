@@ -73,7 +73,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_1
 
     check-cast p1, Lcom/google/android/datatransport/runtime/scheduling/persistence/EventStoreConfig;
 
@@ -121,15 +121,9 @@
 
     if-ne p0, p1, :cond_1
 
-    goto :goto_0
-
-    :cond_1
-    move v0, v2
-
-    :goto_0
     return v0
 
-    :cond_2
+    :cond_1
     return v2
 .end method
 
@@ -268,7 +262,7 @@
 
     const-string/jumbo v1, "}"
 
-    invoke-static {v0, v1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

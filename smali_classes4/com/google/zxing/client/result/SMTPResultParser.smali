@@ -113,7 +113,7 @@
 
     .line 11
     :goto_0
-    new-instance p1, Lcom/google/zxing/client/result/EmailAddressParsedResult;
+    new-instance v0, Lcom/google/zxing/client/result/EmailAddressParsedResult;
 
     filled-new-array {p0}, [Ljava/lang/String;
 
@@ -123,11 +123,9 @@
 
     const/4 v3, 0x0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v5}, Lcom/google/zxing/client/result/EmailAddressParsedResult;-><init>([Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method public bridge synthetic parse(Lcom/google/zxing/Result;)Lcom/google/zxing/client/result/ParsedResult;

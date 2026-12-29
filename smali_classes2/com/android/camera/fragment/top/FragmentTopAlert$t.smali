@@ -34,9 +34,9 @@
 .method public final a()V
     .locals 1
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_0
 
@@ -48,13 +48,13 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Mj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Nj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->xj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->yj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -64,11 +64,11 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Mj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Nj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
 
     move-result-object v0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->xj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->yj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Ljava/lang/String;
 
     move-result-object p0
 

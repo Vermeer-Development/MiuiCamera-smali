@@ -53,9 +53,7 @@
         }
     .end annotation
 
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     return-object p0
 .end method
@@ -74,9 +72,7 @@
         }
     .end annotation
 
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     return-object p0
 .end method
@@ -96,9 +92,6 @@
             "*>;)",
             "Ljava/lang/Object;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     const/4 p0, 0x0
@@ -122,16 +115,13 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     const/4 p0, 0x0
 
     return-object p0
 .end method
 
 .method public put(Lcom/google/common/collect/Range;Ljava/lang/Object;)V
-    .locals 2
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -147,21 +137,19 @@
 
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
-
-    move-result p2
-
-    add-int/lit8 p2, p2, 0x2e
+    new-instance p2, Ljava/lang/StringBuilder;
 
     const-string v0, "Cannot insert range "
 
-    const-string v1, " into an empty subRangeMap"
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p2, v0, p1, v1}, LA/H2;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p1, " into an empty subRangeMap"
+
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p1
 
@@ -177,7 +165,7 @@
             "(",
             "Lcom/google/common/collect/RangeMap<",
             "Ljava/lang/Comparable<",
-            "*>;",
+            "*>;+",
             "Ljava/lang/Object;",
             ">;)V"
         }
@@ -206,7 +194,7 @@
 .end method
 
 .method public putCoalescing(Lcom/google/common/collect/Range;Ljava/lang/Object;)V
-    .locals 2
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -222,21 +210,19 @@
 
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
-
-    move-result p2
-
-    add-int/lit8 p2, p2, 0x2e
+    new-instance p2, Ljava/lang/StringBuilder;
 
     const-string v0, "Cannot insert range "
 
-    const-string v1, " into an empty subRangeMap"
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p2, v0, p1, v1}, LA/H2;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p1, " into an empty subRangeMap"
+
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p1
 

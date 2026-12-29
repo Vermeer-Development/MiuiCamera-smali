@@ -13,22 +13,22 @@
         "",
         "T",
         "Lkotlin/Function1;",
-        "Lof/e;",
+        "Lrf/e;",
         "block",
         "lock",
-        "(Lzf/l;Lof/e;)Ljava/lang/Object;",
+        "(LCf/l;Lrf/e;)Ljava/lang/Object;",
         "Lkotlin/Function2;",
         "",
         "tryLock",
-        "(Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(LCf/p;Lrf/e;)Ljava/lang/Object;",
         "",
         "getVersion",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "incrementAndGetVersion",
-        "LVg/e;",
-        "Lkf/A;",
+        "LYg/f;",
+        "Lnf/x;",
         "getUpdateNotifications",
-        "()LVg/e;",
+        "()LYg/f;",
         "updateNotifications",
         "datastore-core_release"
     }
@@ -43,22 +43,22 @@
 
 
 # virtual methods
-.method public abstract getUpdateNotifications()LVg/e;
+.method public abstract getUpdateNotifications()LYg/f;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LVg/e<",
-            "Lkf/A;",
+            "LYg/f<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 .end method
 
-.method public abstract getVersion(Lof/e;)Ljava/lang/Object;
+.method public abstract getVersion(Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Ljava/lang/Integer;",
             ">;)",
@@ -67,11 +67,11 @@
     .end annotation
 .end method
 
-.method public abstract incrementAndGetVersion(Lof/e;)Ljava/lang/Object;
+.method public abstract incrementAndGetVersion(Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Ljava/lang/Integer;",
             ">;)",
@@ -80,40 +80,40 @@
     .end annotation
 .end method
 
-.method public abstract lock(Lzf/l;Lof/e;)Ljava/lang/Object;
+.method public abstract lock(LCf/l;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 .end method
 
-.method public abstract tryLock(Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public abstract tryLock(LCf/p;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Ljava/lang/Boolean;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }

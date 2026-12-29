@@ -1,12 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <androidx.cardview.widget.CardView android:layout_width="@dimen/c1y" android:layout_height="wrap_content" android:minHeight="@dimen/dfk" app:nw="@dimen/cny">
-        <LinearLayout android:orientation="vertical" android:background="#ff242424" android:layout_width="fill_parent" android:layout_height="fill_parent" android:contentDescription="@string/g8k">
-            <ImageView android:layout_width="fill_parent" android:layout_height="@dimen/c1v" android:src="@drawable/id_card_dark_drawable" />
-            <TextView android:textSize="18.0sp" android:textColor="#e6ffffff" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="@dimen/c1z" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c1w" android:text="@string/fuf" />
-            <TextView android:textSize="14.0sp" android:textColor="#ccffffff" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="@dimen/c1z" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c1x" android:layout_marginBottom="@dimen/c20" android:text="@string/fue" />
-        </LinearLayout>
-    </androidx.cardview.widget.CardView>
-    <ImageButton android:id="@id/btn_cancel" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/c1u" android:src="@drawable/ic_vector_dialog_cancel" android:contentDescription="@string/g8j" />
+<LinearLayout android:orientation="vertical" android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/description_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bn3" android:src="@drawable/ic_description_back" android:contentDescription="@string/fzw" android:layout_marginHorizontal="@dimen/bn9" />
+    <TextView android:textSize="@dimen/bnb" android:textColor="@color/white" android:id="@id/flm" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bna" android:layout_marginBottom="@dimen/bn_" android:layout_marginHorizontal="@dimen/bn9" />
+    <com.android.camera.description.ScrollableFilterSortView2 android:id="@id/description_filter_sort_view" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/bn9" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/view_pager2" android:layout_width="fill_parent" android:layout_height="fill_parent" />
 </LinearLayout>

@@ -552,7 +552,7 @@
 
     invoke-virtual {p3, p0, p1}, Landroid/graphics/PointF;->set(FF)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget p0, p2, Landroid/graphics/RectF;->left:F
@@ -561,7 +561,7 @@
 
     invoke-virtual {p3, p0, p1}, Landroid/graphics/PointF;->set(FF)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget p0, p2, Landroid/graphics/RectF;->left:F
@@ -570,7 +570,7 @@
 
     invoke-virtual {p3, p0, p1}, Landroid/graphics/PointF;->set(FF)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget p0, p2, Landroid/graphics/RectF;->right:F
@@ -579,7 +579,6 @@
 
     invoke-virtual {p3, p0, p1}, Landroid/graphics/PointF;->set(FF)V
 
-    :goto_0
     return-void
 .end method
 
@@ -883,7 +882,9 @@
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
     :goto_0
@@ -1088,9 +1089,7 @@
     invoke-virtual {v0, p3, v1}, Landroid/graphics/Path;->addRect(Landroid/graphics/RectF;Landroid/graphics/Path$Direction;)V
 
     .line 6
-    new-instance v0, Lcom/google/android/material/shape/ShapeAppearancePathProvider$ShapeAppearancePathSpec;
-
-    move-object v2, v0
+    new-instance v2, Lcom/google/android/material/shape/ShapeAppearancePathProvider$ShapeAppearancePathSpec;
 
     move-object v3, p1
 
@@ -1114,7 +1113,7 @@
     if-ge p2, p3, :cond_0
 
     .line 7
-    invoke-direct {p0, v0, p2}, Lcom/google/android/material/shape/ShapeAppearancePathProvider;->setCornerPathAndTransform(Lcom/google/android/material/shape/ShapeAppearancePathProvider$ShapeAppearancePathSpec;I)V
+    invoke-direct {p0, v2, p2}, Lcom/google/android/material/shape/ShapeAppearancePathProvider;->setCornerPathAndTransform(Lcom/google/android/material/shape/ShapeAppearancePathProvider$ShapeAppearancePathSpec;I)V
 
     .line 8
     invoke-direct {p0, p2}, Lcom/google/android/material/shape/ShapeAppearancePathProvider;->setEdgePathAndTransform(I)V
@@ -1128,10 +1127,10 @@
     if-ge p1, p3, :cond_1
 
     .line 9
-    invoke-direct {p0, v0, p1}, Lcom/google/android/material/shape/ShapeAppearancePathProvider;->appendCornerPath(Lcom/google/android/material/shape/ShapeAppearancePathProvider$ShapeAppearancePathSpec;I)V
+    invoke-direct {p0, v2, p1}, Lcom/google/android/material/shape/ShapeAppearancePathProvider;->appendCornerPath(Lcom/google/android/material/shape/ShapeAppearancePathProvider$ShapeAppearancePathSpec;I)V
 
     .line 10
-    invoke-direct {p0, v0, p1}, Lcom/google/android/material/shape/ShapeAppearancePathProvider;->appendEdgePath(Lcom/google/android/material/shape/ShapeAppearancePathProvider$ShapeAppearancePathSpec;I)V
+    invoke-direct {p0, v2, p1}, Lcom/google/android/material/shape/ShapeAppearancePathProvider;->appendEdgePath(Lcom/google/android/material/shape/ShapeAppearancePathProvider$ShapeAppearancePathSpec;I)V
 
     add-int/lit8 p1, p1, 0x1
 
@@ -1139,7 +1138,7 @@
 
     .line 11
     :cond_1
-    invoke-virtual {p5}, Landroid/graphics/Path;->close()V
+    invoke-virtual {v7}, Landroid/graphics/Path;->close()V
 
     .line 12
     iget-object p1, p0, Lcom/google/android/material/shape/ShapeAppearancePathProvider;->overlappedEdgePath:Landroid/graphics/Path;
@@ -1160,7 +1159,7 @@
 
     sget-object p1, Landroid/graphics/Path$Op;->UNION:Landroid/graphics/Path$Op;
 
-    invoke-virtual {p5, p0, p1}, Landroid/graphics/Path;->op(Landroid/graphics/Path;Landroid/graphics/Path$Op;)Z
+    invoke-virtual {v7, p0, p1}, Landroid/graphics/Path;->op(Landroid/graphics/Path;Landroid/graphics/Path$Op;)Z
 
     :cond_2
     return-void

@@ -1,439 +1,369 @@
-.class public final synthetic LA/h;
+.class public final LA/h;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/util/function/Consumer;
 
+# static fields
+.field public static final a:Landroid/graphics/PathMeasure;
 
-# instance fields
-.field public final synthetic a:I
+.field public static final b:Landroid/graphics/Path;
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public static final c:Landroid/graphics/Path;
+
+.field public static final d:[F
+
+.field public static final e:F
+
+.field public static f:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method static constructor <clinit>()V
+    .locals 4
+
+    new-instance v0, Landroid/graphics/PathMeasure;
+
+    invoke-direct {v0}, Landroid/graphics/PathMeasure;-><init>()V
+
+    sput-object v0, LA/h;->a:Landroid/graphics/PathMeasure;
+
+    new-instance v0, Landroid/graphics/Path;
+
+    invoke-direct {v0}, Landroid/graphics/Path;-><init>()V
+
+    sput-object v0, LA/h;->b:Landroid/graphics/Path;
+
+    new-instance v0, Landroid/graphics/Path;
+
+    invoke-direct {v0}, Landroid/graphics/Path;-><init>()V
+
+    sput-object v0, LA/h;->c:Landroid/graphics/Path;
+
+    const/4 v0, 0x4
+
+    new-array v0, v0, [F
+
+    sput-object v0, LA/h;->d:[F
+
+    const-wide/high16 v0, 0x4000000000000000L    # 2.0
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->sqrt(D)D
+
+    move-result-wide v2
+
+    div-double/2addr v2, v0
+
+    double-to-float v0, v2
+
+    sput v0, LA/h;->e:F
+
+    const/high16 v0, -0x40800000    # -1.0f
+
+    sput v0, LA/h;->f:F
+
+    return-void
+.end method
+
+.method public constructor <init>()V
     .locals 0
-
-    iput p2, p0, LA/h;->a:I
-
-    iput-object p1, p0, LA/h;->b:Ljava/lang/Object;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
+.method public static a(Landroid/graphics/Path;FFF)V
+    .locals 7
 
-# virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 4
-
-    const/4 v0, 0x1
+    sget-object v0, LA/h;->a:Landroid/graphics/PathMeasure;
 
     const/4 v1, 0x0
 
-    iget-object v2, p0, LA/h;->b:Ljava/lang/Object;
+    invoke-virtual {v0, p0, v1}, Landroid/graphics/PathMeasure;->setPath(Landroid/graphics/Path;Z)V
 
-    iget p0, p0, LA/h;->a:I
+    invoke-virtual {v0}, Landroid/graphics/PathMeasure;->getLength()F
 
-    packed-switch p0, :pswitch_data_0
+    move-result v1
 
-    check-cast p1, Lcom/android/camera/litegallery/a;
+    const/high16 v2, 0x3f800000    # 1.0f
 
-    sget-object p0, Lcom/android/camera/litegallery/GalleryContainerManager;->s:Ljava/lang/String;
+    cmpl-float v3, p1, v2
 
-    check-cast v2, Lcom/android/camera/litegallery/GalleryContainerManager;
+    const/4 v4, 0x0
 
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    if-nez v3, :cond_0
 
-    invoke-virtual {p1, v1}, Lcom/android/camera/litegallery/a;->f(Z)V
+    cmpl-float v3, p2, v4
 
-    invoke-virtual {v2, p1}, Lcom/android/camera/litegallery/GalleryContainerManager;->k(Lcom/android/camera/litegallery/a;)V
+    if-nez v3, :cond_0
 
-    return-void
-
-    :pswitch_0
-    check-cast p1, LV3/D;
-
-    check-cast v2, Landroid/view/InputDevice;
-
-    invoke-virtual {v2}, Landroid/view/InputDevice;->getId()I
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {}, Lo/c;->a()V
 
     return-void
 
-    :pswitch_1
-    check-cast v2, Lf0/j0;
+    :cond_0
+    cmpg-float v3, v1, v2
 
-    check-cast p1, LV3/d0;
+    if-ltz v3, :cond_9
 
-    invoke-static {v2, p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/FragmentFriendHost;->sh(Lf0/j0;LV3/d0;)V
+    sub-float v3, p2, p1
+
+    sub-float/2addr v3, v2
+
+    invoke-static {v3}, Ljava/lang/Math;->abs(F)F
+
+    move-result v2
+
+    float-to-double v2, v2
+
+    const-wide v5, 0x3f847ae147ae147bL    # 0.01
+
+    cmpg-double v2, v2, v5
+
+    if-gez v2, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    mul-float/2addr p1, v1
+
+    mul-float/2addr p2, v1
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->min(FF)F
+
+    move-result v2
+
+    invoke-static {p1, p2}, Ljava/lang/Math;->max(FF)F
+
+    move-result p1
+
+    mul-float/2addr p3, v1
+
+    add-float/2addr v2, p3
+
+    add-float/2addr p1, p3
+
+    cmpl-float p2, v2, v1
+
+    if-ltz p2, :cond_2
+
+    cmpl-float p2, p1, v1
+
+    if-ltz p2, :cond_2
+
+    invoke-static {v2, v1}, LA/g;->c(FF)I
+
+    move-result p2
+
+    int-to-float v2, p2
+
+    invoke-static {p1, v1}, LA/g;->c(FF)I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    :cond_2
+    cmpg-float p2, v2, v4
+
+    if-gez p2, :cond_3
+
+    invoke-static {v2, v1}, LA/g;->c(FF)I
+
+    move-result p2
+
+    int-to-float v2, p2
+
+    :cond_3
+    cmpg-float p2, p1, v4
+
+    if-gez p2, :cond_4
+
+    invoke-static {p1, v1}, LA/g;->c(FF)I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    :cond_4
+    cmpl-float p2, v2, p1
+
+    if-nez p2, :cond_5
+
+    invoke-virtual {p0}, Landroid/graphics/Path;->reset()V
+
+    invoke-static {}, Lo/c;->a()V
 
     return-void
 
-    :pswitch_2
-    check-cast p1, Led/f;
+    :cond_5
+    if-ltz p2, :cond_6
 
-    check-cast v2, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;
+    sub-float/2addr v2, v1
 
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :cond_6
+    sget-object p2, LA/h;->b:Landroid/graphics/Path;
 
-    invoke-interface {p1}, LX3/a;->isShowing()Z
+    invoke-virtual {p2}, Landroid/graphics/Path;->reset()V
 
-    move-result p0
+    const/4 p3, 0x1
 
-    if-eqz p0, :cond_0
+    invoke-virtual {v0, v2, p1, p2, p3}, Landroid/graphics/PathMeasure;->getSegment(FFLandroid/graphics/Path;Z)Z
 
-    invoke-virtual {v2}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->Pd()Ljava/lang/String;
+    cmpl-float v3, p1, v1
 
-    move-result-object p0
+    sget-object v5, LA/h;->c:Landroid/graphics/Path;
 
-    const-string p1, "pauseMusic"
+    if-lez v3, :cond_7
 
-    invoke-static {p0, p1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v5}, Landroid/graphics/Path;->reset()V
 
-    iget-object p0, v2, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->k:Ldd/r;
+    rem-float/2addr p1, v1
 
-    if-eqz p0, :cond_1
+    invoke-virtual {v0, v4, p1, v5, p3}, Landroid/graphics/PathMeasure;->getSegment(FFLandroid/graphics/Path;Z)Z
 
-    iget-object p1, v2, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->e:Landroid/os/Handler;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p1, v0}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
-
-    const/16 p1, 0xa
-
-    iput p1, p0, Ldd/r;->j:I
-
-    iget-object p0, p0, Ldd/r;->h:Landroid/os/Handler;
-
-    const/4 p1, 0x2
-
-    invoke-virtual {p0, p1}, Landroid/os/Handler;->obtainMessage(I)Landroid/os/Message;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Landroid/os/Message;->sendToTarget()V
-
-    iget-object p0, v2, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->h:Lcom/xiaomi/milive/data/MusicItem;
-
-    invoke-virtual {v2, p0, p1}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->Cf(Lcom/xiaomi/milive/data/MusicItem;I)V
+    invoke-virtual {p2, v5}, Landroid/graphics/Path;->addPath(Landroid/graphics/Path;)V
 
     goto :goto_0
 
-    :cond_0
-    invoke-virtual {v2}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->uf()V
+    :cond_7
+    cmpg-float p1, v2, v4
 
-    :cond_1
+    if-gez p1, :cond_8
+
+    invoke-virtual {v5}, Landroid/graphics/Path;->reset()V
+
+    add-float/2addr v2, v1
+
+    invoke-virtual {v0, v2, v1, v5, p3}, Landroid/graphics/PathMeasure;->getSegment(FFLandroid/graphics/Path;Z)Z
+
+    invoke-virtual {p2, v5}, Landroid/graphics/Path;->addPath(Landroid/graphics/Path;)V
+
+    :cond_8
     :goto_0
-    return-void
+    invoke-virtual {p0, p2}, Landroid/graphics/Path;->set(Landroid/graphics/Path;)V
 
-    :pswitch_3
-    check-cast v2, Lcom/xiaomi/mimoji/common/module/MimojiModule;
-
-    check-cast p1, Landroidx/fragment/app/FragmentActivity;
-
-    invoke-static {v2, p1}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->jb(Lcom/xiaomi/mimoji/common/module/MimojiModule;Landroidx/fragment/app/FragmentActivity;)V
+    invoke-static {}, Lo/c;->a()V
 
     return-void
 
-    :pswitch_4
-    check-cast v2, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
+    :cond_9
+    :goto_1
+    invoke-static {}, Lo/c;->a()V
 
-    check-cast p1, LZ5/a;
+    return-void
+.end method
 
-    invoke-static {v2, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->xj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LZ5/a;)V
+.method public static b(Ljava/io/Closeable;)V
+    .locals 0
+
+    if-eqz p0, :cond_0
+
+    :try_start_0
+    invoke-interface {p0}, Ljava/io/Closeable;->close()V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
 
     return-void
 
-    :pswitch_5
-    check-cast v2, LJ2/d;
+    :catch_0
+    move-exception p0
 
-    invoke-static {v2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->N2(LJ2/d;Ljava/lang/Object;)V
+    throw p0
+
+    :catch_1
+    :cond_0
+    return-void
+.end method
+
+.method public static c()F
+    .locals 2
+
+    sget v0, LA/h;->f:F
+
+    const/high16 v1, -0x40800000    # -1.0f
+
+    cmpl-float v0, v0, v1
+
+    if-nez v0, :cond_0
+
+    invoke-static {}, Landroid/content/res/Resources;->getSystem()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object v0
+
+    iget v0, v0, Landroid/util/DisplayMetrics;->density:F
+
+    sput v0, LA/h;->f:F
+
+    :cond_0
+    sget v0, LA/h;->f:F
+
+    return v0
+.end method
+
+.method public static d(Landroid/graphics/Matrix;)F
+    .locals 6
+
+    sget-object v0, LA/h;->d:[F
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    aput v2, v0, v1
+
+    const/4 v3, 0x1
+
+    aput v2, v0, v3
+
+    const/4 v2, 0x2
+
+    sget v4, LA/h;->e:F
+
+    aput v4, v0, v2
+
+    const/4 v5, 0x3
+
+    aput v4, v0, v5
+
+    invoke-virtual {p0, v0}, Landroid/graphics/Matrix;->mapPoints([F)V
+
+    aget p0, v0, v2
+
+    aget v1, v0, v1
+
+    sub-float/2addr p0, v1
+
+    aget v1, v0, v5
+
+    aget v0, v0, v3
+
+    sub-float/2addr v1, v0
+
+    float-to-double v2, p0
+
+    float-to-double v0, v1
+
+    invoke-static {v2, v3, v0, v1}, Ljava/lang/Math;->hypot(DD)D
+
+    move-result-wide v0
+
+    double-to-float p0, v0
+
+    return p0
+.end method
+
+.method public static e(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/RectF;)V
+    .locals 0
+
+    invoke-virtual {p0, p2, p1}, Landroid/graphics/Canvas;->saveLayer(Landroid/graphics/RectF;Landroid/graphics/Paint;)I
+
+    invoke-static {}, Lo/c;->a()V
 
     return-void
-
-    :pswitch_6
-    check-cast v2, LJ2/d;
-
-    invoke-static {v2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->s1(LJ2/d;Ljava/lang/Object;)V
-
-    return-void
-
-    :pswitch_7
-    check-cast v2, Lcom/android/camera2/compat/theme/custom/mm/top/a0;
-
-    invoke-static {v2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->J2(Lcom/android/camera2/compat/theme/custom/mm/top/a0;Ljava/lang/Object;)V
-
-    return-void
-
-    :pswitch_8
-    check-cast v2, LEa/f;
-
-    invoke-static {v2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->K6(LEa/f;Ljava/lang/Object;)V
-
-    return-void
-
-    :pswitch_9
-    check-cast v2, LV3/B;
-
-    check-cast p1, LV3/h1;
-
-    invoke-static {v2, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopAlertImp;->R(LV3/B;LV3/h1;)V
-
-    return-void
-
-    :pswitch_a
-    check-cast v2, Lcom/android/camera2/compat/theme/custom/mm/aid/FragmentFriendDisplay;
-
-    check-cast p1, LV3/Q0;
-
-    invoke-static {v2, p1}, Lcom/android/camera2/compat/theme/custom/mm/aid/FragmentFriendDisplay;->sh(Lcom/android/camera2/compat/theme/custom/mm/aid/FragmentFriendDisplay;LV3/Q0;)V
-
-    return-void
-
-    :pswitch_b
-    check-cast p1, LV3/h1;
-
-    invoke-interface {p1}, LV3/h1;->getDeviceDegree()I
-
-    move-result p0
-
-    check-cast v2, Ljava/util/concurrent/atomic/AtomicInteger;
-
-    invoke-virtual {v2, p0}, Ljava/util/concurrent/atomic/AtomicInteger;->set(I)V
-
-    return-void
-
-    :pswitch_c
-    check-cast v2, LV3/j0;
-
-    check-cast p1, LTc/b;
-
-    invoke-static {v2, p1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->gh(LV3/j0;LTc/b;)V
-
-    return-void
-
-    :pswitch_d
-    check-cast v2, Lb0/p;
-
-    invoke-virtual {v2, p1}, Lb0/p;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    return-void
-
-    :pswitch_e
-    check-cast v2, Lb0/p;
-
-    invoke-virtual {v2, p1}, Lb0/p;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    return-void
-
-    :pswitch_f
-    check-cast v2, Lcom/android/camera/fragment/dual/FragmentZoomToggle;
-
-    check-cast p1, Lcom/android/camera/module/BaseModule;
-
-    invoke-static {v2, p1}, Lcom/android/camera/fragment/dual/FragmentZoomToggle;->vd(Lcom/android/camera/fragment/dual/FragmentZoomToggle;Lcom/android/camera/module/BaseModule;)V
-
-    return-void
-
-    :pswitch_10
-    check-cast p1, LV9/a;
-
-    iget-object p0, p1, LV9/a;->a:Ljava/lang/String;
-
-    check-cast v2, Landroid/content/Context;
-
-    const-string/jumbo v3, "watermarks/"
-
-    invoke-static {v2, v3, p0}, LW9/k;->d(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Z
-
-    move-result p0
-
-    if-nez p0, :cond_2
-
-    sget-object p0, LW9/k;->a:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    invoke-virtual {p0, v0}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndAdd(I)I
-
-    :cond_2
-    new-instance p0, LW9/a;
-
-    invoke-direct {p0, v1, v2, p1}, LW9/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
-    iget-object p1, p1, LV9/a;->e:Ljava/util/ArrayList;
-
-    invoke-virtual {p1, p0}, Ljava/util/ArrayList;->forEach(Ljava/util/function/Consumer;)V
-
-    return-void
-
-    :pswitch_11
-    check-cast p1, LX3/f;
-
-    check-cast v2, Lf0/d0;
-
-    iget-boolean p0, v2, Lf0/d0;->e:Z
-
-    invoke-interface {p1, p0}, LX3/f;->h9(Z)V
-
-    return-void
-
-    :pswitch_12
-    check-cast p1, LV3/e;
-
-    check-cast v2, LU1/c;
-
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-interface {p1}, LV3/e;->getDuration()I
-
-    move-result p0
-
-    iput p0, v2, LU1/c;->g:I
-
-    invoke-interface {p1}, LV3/e;->shouldDisableStopButton()Z
-
-    move-result p0
-
-    xor-int/2addr p0, v0
-
-    iput-boolean p0, v2, LU1/c;->m:Z
-
-    invoke-interface {p1}, LV3/e;->getAutoFinish()Z
-
-    move-result p0
-
-    xor-int/2addr p0, v0
-
-    iput-boolean p0, v2, LU1/c;->d:Z
-
-    invoke-interface {p1}, LV3/e;->getAutoFinish()Z
-
-    move-result p0
-
-    iput-boolean p0, v2, LU1/c;->h:Z
-
-    return-void
-
-    :pswitch_13
-    check-cast p1, LV3/s0;
-
-    check-cast v2, LP/c;
-
-    iget-object p0, v2, LP/c;->e:Lf0/j;
-
-    invoke-virtual {p0}, Lf0/j;->getDisplayTitleString()I
-
-    move-result p0
-
-    const-string v0, "0"
-
-    invoke-interface {p1, v0, p0}, Li2/i;->refreshFragment(Ljava/lang/String;I)V
-
-    return-void
-
-    :pswitch_14
-    check-cast p1, LM0/g$a;
-
-    check-cast v2, LL0/s;
-
-    iget-object p0, v2, LL0/s;->a:Ljava/util/ArrayList;
-
-    iget-object p1, p1, LM0/g$a;->a:LL0/x;
-
-    invoke-virtual {v2, p1}, LL0/s;->a(LL0/x;)LL0/f;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    return-void
-
-    :pswitch_15
-    check-cast v2, LEa/f;
-
-    invoke-virtual {v2, p1}, LEa/f;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    return-void
-
-    :pswitch_16
-    check-cast p1, LV3/f1;
-
-    check-cast v2, Lcom/android/camera/fragment/subtitle/FragmentSubtitle;
-
-    invoke-virtual {v2}, Lcom/android/camera/fragment/BaseFragment;->isLandScape()Z
-
-    move-result p0
-
-    if-eqz p0, :cond_3
-
-    invoke-interface {p1, v1}, LV3/f1;->setAlertAnim(Z)V
-
-    :cond_3
-    const/16 p0, 0x8
-
-    sget v0, Lza/d;->pref_video_subtitle:I
-
-    invoke-interface {p1, p0, v0}, LV3/f1;->alertSubtitleHint(II)V
-
-    return-void
-
-    :pswitch_17
-    check-cast p1, LV3/Z;
-
-    sget p0, Lcom/android/camera/CameraPreferenceActivity;->i:I
-
-    check-cast v2, Lcom/android/camera/CameraPreferenceActivity;
-
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-interface {p1, v2}, LV3/Z;->ai(Lg3/f;)V
-
-    return-void
-
-    :pswitch_18
-    check-cast p1, LV3/Z;
-
-    sget p0, Lcom/android/camera/ActivityBase;->V0:I
-
-    check-cast v2, Lcom/android/camera/ActivityBase;
-
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-interface {p1, v2}, LV3/Z;->ai(Lg3/f;)V
-
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_18
-        :pswitch_17
-        :pswitch_16
-        :pswitch_15
-        :pswitch_14
-        :pswitch_13
-        :pswitch_12
-        :pswitch_11
-        :pswitch_10
-        :pswitch_f
-        :pswitch_e
-        :pswitch_d
-        :pswitch_c
-        :pswitch_b
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

@@ -128,7 +128,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p1, "person must have a non-empty a name"
+    const-string/jumbo p1, "person must have a non-empty a name"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -152,7 +152,7 @@
 .end method
 
 .method public static forIncomingCall(Landroidx/core/app/Person;Landroid/app/PendingIntent;Landroid/app/PendingIntent;)Landroidx/core/app/NotificationCompat$CallStyle;
-    .locals 7
+    .locals 6
     .param p0    # Landroidx/core/app/Person;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -168,21 +168,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v6, Landroidx/core/app/NotificationCompat$CallStyle;
+    new-instance v0, Landroidx/core/app/NotificationCompat$CallStyle;
 
-    const-string v0, "declineIntent is required"
+    const-string v1, "declineIntent is required"
 
-    invoke-static {p1, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    const-string v0, "answerIntent is required"
+    const-string v1, "answerIntent is required"
 
-    invoke-static {p2, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p2, v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     const/4 v1, 0x1
 
     const/4 v3, 0x0
-
-    move-object v0, v6
 
     move-object v2, p0
 
@@ -192,11 +190,11 @@
 
     invoke-direct/range {v0 .. v5}, Landroidx/core/app/NotificationCompat$CallStyle;-><init>(ILandroidx/core/app/Person;Landroid/app/PendingIntent;Landroid/app/PendingIntent;Landroid/app/PendingIntent;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static forOngoingCall(Landroidx/core/app/Person;Landroid/app/PendingIntent;)Landroidx/core/app/NotificationCompat$CallStyle;
-    .locals 7
+    .locals 6
     .param p0    # Landroidx/core/app/Person;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -208,11 +206,11 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v6, Landroidx/core/app/NotificationCompat$CallStyle;
+    new-instance v0, Landroidx/core/app/NotificationCompat$CallStyle;
 
-    const-string v0, "hangUpIntent is required"
+    const-string v1, "hangUpIntent is required"
 
-    invoke-static {p1, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     const/4 v4, 0x0
 
@@ -220,19 +218,17 @@
 
     const/4 v1, 0x2
 
-    move-object v0, v6
-
     move-object v2, p0
 
     move-object v3, p1
 
     invoke-direct/range {v0 .. v5}, Landroidx/core/app/NotificationCompat$CallStyle;-><init>(ILandroidx/core/app/Person;Landroid/app/PendingIntent;Landroid/app/PendingIntent;Landroid/app/PendingIntent;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static forScreeningCall(Landroidx/core/app/Person;Landroid/app/PendingIntent;Landroid/app/PendingIntent;)Landroidx/core/app/NotificationCompat$CallStyle;
-    .locals 7
+    .locals 6
     .param p0    # Landroidx/core/app/Person;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -248,21 +244,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v6, Landroidx/core/app/NotificationCompat$CallStyle;
+    new-instance v0, Landroidx/core/app/NotificationCompat$CallStyle;
 
-    const-string v0, "hangUpIntent is required"
+    const-string v1, "hangUpIntent is required"
 
-    invoke-static {p1, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    const-string v0, "answerIntent is required"
+    const-string v1, "answerIntent is required"
 
-    invoke-static {p2, v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p2, v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     const/4 v1, 0x3
 
     const/4 v4, 0x0
-
-    move-object v0, v6
 
     move-object v2, p0
 
@@ -272,7 +266,7 @@
 
     invoke-direct/range {v0 .. v5}, Landroidx/core/app/NotificationCompat$CallStyle;-><init>(ILandroidx/core/app/Person;Landroid/app/PendingIntent;Landroid/app/PendingIntent;Landroid/app/PendingIntent;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method private getDefaultText()Ljava/lang/String;
@@ -369,12 +363,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -486,7 +479,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_3
+    return-object p0
 
     :cond_0
     iget-boolean v2, p0, Landroidx/core/app/NotificationCompat$CallStyle;->mIsVideo:Z
@@ -526,7 +519,6 @@
 
     move-result-object p0
 
-    :goto_3
     return-object p0
 .end method
 
@@ -562,13 +554,13 @@
     return-object p0
 
     :cond_0
+    move-object v0, p0
+
     sget v2, Landroidx/core/R$string;->call_notification_decline_action:I
 
-    iget-object v3, p0, Landroidx/core/app/NotificationCompat$CallStyle;->mDeclineButtonColor:Ljava/lang/Integer;
+    iget-object v3, v0, Landroidx/core/app/NotificationCompat$CallStyle;->mDeclineButtonColor:Ljava/lang/Integer;
 
     sget v4, Landroidx/core/R$color;->call_notification_decline_color:I
-
-    move-object v0, p0
 
     invoke-direct/range {v0 .. v5}, Landroidx/core/app/NotificationCompat$CallStyle;->makeAction(IILjava/lang/Integer;ILandroid/app/PendingIntent;)Landroidx/core/app/NotificationCompat$Action;
 
@@ -710,7 +702,7 @@
 
     const/4 v2, 0x0
 
-    if-lt v0, v1, :cond_7
+    if-lt v0, v1, :cond_8
 
     iget v0, p0, Landroidx/core/app/NotificationCompat$CallStyle;->mCallType:I
 
@@ -805,13 +797,13 @@
 
     :cond_3
     :goto_0
-    if-eqz v2, :cond_d
+    if-eqz v2, :cond_7
 
     invoke-interface {p1}, Landroidx/core/app/NotificationBuilderWithBuilderAccessor;->getBuilder()Landroid/app/Notification$Builder;
 
     move-result-object p1
 
-    invoke-static {v2, p1}, Landroidx/core/app/b;->b(Landroid/app/Notification$CallStyle;Landroid/app/Notification$Builder;)V
+    invoke-static {v2, p1}, Landroidx/appsearch/platformstorage/o;->e(Landroid/app/Notification$CallStyle;Landroid/app/Notification$Builder;)V
 
     iget-object p1, p0, Landroidx/core/app/NotificationCompat$CallStyle;->mAnswerButtonColor:Ljava/lang/Integer;
 
@@ -858,16 +850,17 @@
 
     invoke-static {v2, p0}, Landroidx/core/app/NotificationCompat$CallStyle$Api31Impl;->setIsVideo(Landroid/app/Notification$CallStyle;Z)Landroid/app/Notification$CallStyle;
 
-    goto :goto_2
-
     :cond_7
+    return-void
+
+    :cond_8
     invoke-interface {p1}, Landroidx/core/app/NotificationBuilderWithBuilderAccessor;->getBuilder()Landroid/app/Notification$Builder;
 
     move-result-object p1
 
     iget-object v0, p0, Landroidx/core/app/NotificationCompat$CallStyle;->mPerson:Landroidx/core/app/Person;
 
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_9
 
     invoke-virtual {v0}, Landroidx/core/app/Person;->getName()Ljava/lang/CharSequence;
 
@@ -875,7 +868,7 @@
 
     goto :goto_1
 
-    :cond_8
+    :cond_9
     move-object v0, v2
 
     :goto_1
@@ -885,7 +878,7 @@
 
     iget-object v0, v0, Landroidx/core/app/NotificationCompat$Builder;->mExtras:Landroid/os/Bundle;
 
-    if-eqz v0, :cond_9
+    if-eqz v0, :cond_a
 
     const-string v1, "android.text"
 
@@ -893,7 +886,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_9
+    if-eqz v0, :cond_a
 
     iget-object v0, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
@@ -903,25 +896,25 @@
 
     move-result-object v2
 
-    :cond_9
-    if-nez v2, :cond_a
+    :cond_a
+    if-nez v2, :cond_b
 
     invoke-direct {p0}, Landroidx/core/app/NotificationCompat$CallStyle;->getDefaultText()Ljava/lang/String;
 
     move-result-object v2
 
-    :cond_a
+    :cond_b
     invoke-virtual {p1, v2}, Landroid/app/Notification$Builder;->setContentText(Ljava/lang/CharSequence;)Landroid/app/Notification$Builder;
 
     iget-object v0, p0, Landroidx/core/app/NotificationCompat$CallStyle;->mPerson:Landroidx/core/app/Person;
 
-    if-eqz v0, :cond_c
+    if-eqz v0, :cond_d
 
     invoke-virtual {v0}, Landroidx/core/app/Person;->getIcon()Landroidx/core/graphics/drawable/IconCompat;
 
     move-result-object v0
 
-    if-eqz v0, :cond_b
+    if-eqz v0, :cond_c
 
     iget-object v0, p0, Landroidx/core/app/NotificationCompat$CallStyle;->mPerson:Landroidx/core/app/Person;
 
@@ -939,7 +932,7 @@
 
     invoke-static {p1, v0}, Landroidx/core/app/NotificationCompat$CallStyle$Api23Impl;->setLargeIcon(Landroid/app/Notification$Builder;Landroid/graphics/drawable/Icon;)V
 
-    :cond_b
+    :cond_c
     iget-object p0, p0, Landroidx/core/app/NotificationCompat$CallStyle;->mPerson:Landroidx/core/app/Person;
 
     invoke-virtual {p0}, Landroidx/core/app/Person;->toAndroidPerson()Landroid/app/Person;
@@ -948,13 +941,11 @@
 
     invoke-static {p1, p0}, Landroidx/core/app/NotificationCompat$CallStyle$Api28Impl;->addPerson(Landroid/app/Notification$Builder;Landroid/app/Person;)Landroid/app/Notification$Builder;
 
-    :cond_c
+    :cond_d
     const-string p0, "call"
 
     invoke-static {p1, p0}, Landroidx/core/app/NotificationCompat$CallStyle$Api21Impl;->setCategory(Landroid/app/Notification$Builder;Ljava/lang/String;)Landroid/app/Notification$Builder;
 
-    :cond_d
-    :goto_2
     return-void
 .end method
 

@@ -347,7 +347,7 @@
 
     const-string v1, " (extended full ASCII mode)"
 
-    invoke-static {v0, p0, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -437,7 +437,7 @@
     :cond_4
     new-instance p1, Ljava/lang/IllegalArgumentException;
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

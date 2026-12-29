@@ -22,7 +22,7 @@
         "()Z",
         "Landroidx/window/layout/ExtensionInterfaceCompat$ExtensionCallbackInterface;",
         "extensionCallback",
-        "Lkf/A;",
+        "Lnf/x;",
         "setExtensionCallback",
         "(Landroidx/window/layout/ExtensionInterfaceCompat$ExtensionCallbackInterface;)V",
         "Landroid/app/Activity;",

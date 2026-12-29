@@ -26,7 +26,7 @@
         "data",
         "Landroid/hardware/Camera;",
         "<anonymous parameter 1>",
-        "Lkf/A;",
+        "Lnf/x;",
         "onPreviewFrame",
         "([BLandroid/hardware/Camera;)V",
         "<anonymous>"
@@ -58,7 +58,7 @@
 
 # virtual methods
 .method public final onPreviewFrame([BLandroid/hardware/Camera;)V
-    .locals 7
+    .locals 6
 
     iget-object p2, p0, Lcom/faceunity/core/camera/impl/FUCamera1Impl$mPreviewCallback$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera1Impl;
 
@@ -95,27 +95,27 @@
 
     if-eqz p2, :cond_1
 
-    new-instance v6, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;
+    new-instance v0, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;
 
-    const-string v0, "data"
+    const-string v1, "data"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v0, p0, Lcom/faceunity/core/camera/impl/FUCamera1Impl$mPreviewCallback$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera1Impl;
+    iget-object v1, p0, Lcom/faceunity/core/camera/impl/FUCamera1Impl$mPreviewCallback$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera1Impl;
 
-    invoke-virtual {v0}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraFacing()Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;
+    invoke-virtual {v1}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraFacing()Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;
 
     move-result-object v2
 
-    iget-object v0, p0, Lcom/faceunity/core/camera/impl/FUCamera1Impl$mPreviewCallback$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera1Impl;
+    iget-object v1, p0, Lcom/faceunity/core/camera/impl/FUCamera1Impl$mPreviewCallback$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera1Impl;
 
-    invoke-virtual {v0}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraOrientation()I
+    invoke-virtual {v1}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraOrientation()I
 
     move-result v3
 
-    iget-object v0, p0, Lcom/faceunity/core/camera/impl/FUCamera1Impl$mPreviewCallback$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera1Impl;
+    iget-object v1, p0, Lcom/faceunity/core/camera/impl/FUCamera1Impl$mPreviewCallback$1;->this$0:Lcom/faceunity/core/camera/impl/FUCamera1Impl;
 
-    invoke-virtual {v0}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraWidth()I
+    invoke-virtual {v1}, Lcom/faceunity/core/camera/base/FUAbstractCamera;->getMCameraWidth()I
 
     move-result v4
 
@@ -125,13 +125,11 @@
 
     move-result v5
 
-    move-object v0, v6
-
     move-object v1, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;-><init>([BLcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;III)V
 
-    invoke-interface {p2, v6}, Lcom/faceunity/core/camera/listener/OnFUCameraListener;->onPreviewFrame(Lcom/faceunity/core/camera/entity/FUCameraPreviewData;)V
+    invoke-interface {p2, v0}, Lcom/faceunity/core/camera/listener/OnFUCameraListener;->onPreviewFrame(Lcom/faceunity/core/camera/entity/FUCameraPreviewData;)V
 
     :cond_1
     return-void

@@ -36,7 +36,7 @@
 
     iget-boolean p0, p0, Lcom/xiaomi/microfilm/vlog/vv/d;->b:Z
 
-    invoke-static {v0, p0, p1}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;->Kf(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;ZLjava/lang/Throwable;)V
+    invoke-static {v0, p0, p1}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;->Lf(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;ZLjava/lang/Throwable;)V
 
     return-void
 .end method

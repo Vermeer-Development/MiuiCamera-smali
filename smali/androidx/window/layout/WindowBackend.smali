@@ -18,7 +18,7 @@
         "Landroidx/core/util/Consumer;",
         "Landroidx/window/layout/WindowLayoutInfo;",
         "callback",
-        "Lkf/A;",
+        "Lnf/x;",
         "registerLayoutChangeCallback",
         "(Landroid/app/Activity;Ljava/util/concurrent/Executor;Landroidx/core/util/Consumer;)V",
         "unregisterLayoutChangeCallback",

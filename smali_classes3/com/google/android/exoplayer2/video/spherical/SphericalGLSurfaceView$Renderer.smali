@@ -251,7 +251,9 @@
     return-void
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     :try_start_1
     monitor-exit p0
@@ -337,7 +339,9 @@
     return-void
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     :try_start_1
     monitor-exit p0

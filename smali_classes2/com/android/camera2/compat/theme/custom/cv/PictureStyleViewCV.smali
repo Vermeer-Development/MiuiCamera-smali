@@ -221,7 +221,7 @@
 
 # virtual methods
 .method public onDraw(Landroid/graphics/Canvas;)V
-    .locals 10
+    .locals 8
 
     iget-object v0, p0, Lcom/android/camera/ui/PictureStyleView;->mComponentData:Lcom/android/camera/data/data/c;
 
@@ -272,7 +272,9 @@
 
     invoke-virtual/range {v1 .. v7}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;I)I
 
-    move-result v0
+    move-result p1
+
+    move-object v0, v1
 
     iget-object v1, p0, Lcom/android/camera/ui/PictureStyleView;->mDrawBackgroundPaint:Landroid/graphics/Paint;
 
@@ -282,118 +284,74 @@
 
     iget v1, p0, Lcom/android/camera/ui/PictureStyleView;->mInnerMarginHorizontal:I
 
-    int-to-float v3, v1
-
-    iget v4, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsY:F
-
-    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
-
-    move-result v1
-
-    iget v2, p0, Lcom/android/camera/ui/PictureStyleView;->mInnerMarginHorizontal:I
-
-    sub-int/2addr v1, v2
-
-    int-to-float v5, v1
-
-    iget v6, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsY:F
-
-    iget-object v7, p0, Lcom/android/camera/ui/PictureStyleView;->mDrawBackgroundPaint:Landroid/graphics/Paint;
-
-    move-object v2, p1
-
-    invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    const/4 v1, 0x0
-
-    :goto_0
-    iget v2, p0, Lcom/android/camera/ui/PictureStyleView;->mPointCount:I
-
-    if-ge v1, v2, :cond_2
-
-    iget v2, p0, Lcom/android/camera/ui/PictureStyleView;->mCurrentPointIndex:I
-
-    if-ne v1, v2, :cond_1
-
-    iget-object v2, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsXList:Ljava/util/List;
-
-    invoke-interface {v2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Ljava/lang/Float;
-
-    invoke-virtual {v2}, Ljava/lang/Float;->floatValue()F
-
-    move-result v2
-
-    iget v3, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mNormalCircleRadius:F
-
-    sub-float/2addr v2, v3
-
-    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mSliderPaint:Landroid/graphics/Paint;
-
-    invoke-virtual {v3}, Landroid/graphics/Paint;->getStrokeWidth()F
-
-    move-result v3
-
-    sub-float/2addr v2, v3
-
-    iget v3, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mBreakpointWidth:I
-
-    int-to-float v3, v3
-
-    sub-float v5, v2, v3
+    int-to-float v1, v1
 
     iget v2, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsY:F
 
-    iget v3, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mNormalCircleRadius:F
-
-    sub-float/2addr v2, v3
-
-    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mSliderPaint:Landroid/graphics/Paint;
-
-    invoke-virtual {v3}, Landroid/graphics/Paint;->getStrokeWidth()F
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
     move-result v3
 
-    sub-float v6, v2, v3
+    iget v4, p0, Lcom/android/camera/ui/PictureStyleView;->mInnerMarginHorizontal:I
 
-    iget-object v2, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsXList:Ljava/util/List;
+    sub-int/2addr v3, v4
 
-    invoke-interface {v2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    int-to-float v3, v3
 
-    move-result-object v2
+    iget v4, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsY:F
 
-    check-cast v2, Ljava/lang/Float;
+    iget-object v5, p0, Lcom/android/camera/ui/PictureStyleView;->mDrawBackgroundPaint:Landroid/graphics/Paint;
 
-    invoke-virtual {v2}, Ljava/lang/Float;->floatValue()F
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    const/4 v1, 0x0
+
+    move v6, v1
+
+    :goto_0
+    iget v1, p0, Lcom/android/camera/ui/PictureStyleView;->mPointCount:I
+
+    if-ge v6, v1, :cond_2
+
+    iget v1, p0, Lcom/android/camera/ui/PictureStyleView;->mCurrentPointIndex:I
+
+    if-ne v6, v1, :cond_1
+
+    iget-object v1, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsXList:Ljava/util/List;
+
+    invoke-interface {v1, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/Float;
+
+    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
+
+    move-result v1
+
+    iget v2, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mNormalCircleRadius:F
+
+    sub-float/2addr v1, v2
+
+    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mSliderPaint:Landroid/graphics/Paint;
+
+    invoke-virtual {v2}, Landroid/graphics/Paint;->getStrokeWidth()F
 
     move-result v2
 
-    iget v3, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mNormalCircleRadius:F
-
-    add-float/2addr v2, v3
-
-    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mSliderPaint:Landroid/graphics/Paint;
-
-    invoke-virtual {v3}, Landroid/graphics/Paint;->getStrokeWidth()F
-
-    move-result v3
-
-    add-float/2addr v3, v2
+    sub-float/2addr v1, v2
 
     iget v2, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mBreakpointWidth:I
 
     int-to-float v2, v2
 
-    add-float v7, v3, v2
+    sub-float/2addr v1, v2
 
     iget v2, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsY:F
 
     iget v3, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mNormalCircleRadius:F
 
-    add-float/2addr v2, v3
+    sub-float/2addr v2, v3
 
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mSliderPaint:Landroid/graphics/Paint;
 
@@ -401,69 +359,111 @@
 
     move-result v3
 
-    add-float v8, v3, v2
+    sub-float/2addr v2, v3
 
-    iget-object v9, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mClearPaint:Landroid/graphics/Paint;
+    iget-object v3, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsXList:Ljava/util/List;
 
-    move-object v4, p1
+    invoke-interface {v3, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-result-object v3
 
-    iget-object v2, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsXList:Ljava/util/List;
+    check-cast v3, Ljava/lang/Float;
 
-    invoke-interface {v2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-virtual {v3}, Ljava/lang/Float;->floatValue()F
 
-    move-result-object v2
-
-    check-cast v2, Ljava/lang/Float;
-
-    invoke-virtual {v2}, Ljava/lang/Float;->floatValue()F
-
-    move-result v2
-
-    iget v3, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsY:F
+    move-result v3
 
     iget v4, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mNormalCircleRadius:F
 
+    add-float/2addr v3, v4
+
+    iget-object v4, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mSliderPaint:Landroid/graphics/Paint;
+
+    invoke-virtual {v4}, Landroid/graphics/Paint;->getStrokeWidth()F
+
+    move-result v4
+
+    add-float/2addr v4, v3
+
+    iget v3, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mBreakpointWidth:I
+
+    int-to-float v3, v3
+
+    add-float/2addr v3, v4
+
+    iget v4, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsY:F
+
+    iget v5, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mNormalCircleRadius:F
+
+    add-float/2addr v4, v5
+
     iget-object v5, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mSliderPaint:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v5}, Landroid/graphics/Paint;->getStrokeWidth()F
 
-    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    move-result v5
+
+    add-float/2addr v4, v5
+
+    iget-object v5, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mClearPaint:Landroid/graphics/Paint;
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    iget-object v1, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsXList:Ljava/util/List;
+
+    invoke-interface {v1, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Ljava/lang/Float;
+
+    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
+
+    move-result v1
+
+    iget v2, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsY:F
+
+    iget v3, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mNormalCircleRadius:F
+
+    iget-object v4, p0, Lcom/android/camera2/compat/theme/custom/cv/PictureStyleViewCV;->mSliderPaint:Landroid/graphics/Paint;
+
+    invoke-virtual {v0, v1, v2, v3, v4}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    invoke-virtual {v0, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     goto :goto_1
 
     :cond_1
-    iget-object v2, p0, Lcom/android/camera/ui/PictureStyleView;->mDrawBackgroundPaint:Landroid/graphics/Paint;
+    iget-object v1, p0, Lcom/android/camera/ui/PictureStyleView;->mDrawBackgroundPaint:Landroid/graphics/Paint;
 
-    iget v3, p0, Lcom/android/camera/ui/PictureStyleView;->mMiniSmallColor:I
+    iget v2, p0, Lcom/android/camera/ui/PictureStyleView;->mMiniSmallColor:I
 
-    invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget-object v2, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsXList:Ljava/util/List;
+    iget-object v1, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsXList:Ljava/util/List;
 
-    invoke-interface {v2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v1, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v1
 
-    check-cast v2, Ljava/lang/Float;
+    check-cast v1, Ljava/lang/Float;
 
-    invoke-virtual {v2}, Ljava/lang/Float;->floatValue()F
+    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
 
-    move-result v2
+    move-result v1
 
-    iget v3, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsY:F
+    iget v2, p0, Lcom/android/camera/ui/PictureStyleView;->mPointsY:F
 
-    iget v4, p0, Lcom/android/camera/ui/PictureStyleView;->mMiniSmallRadius:I
+    iget v3, p0, Lcom/android/camera/ui/PictureStyleView;->mMiniSmallRadius:I
 
-    int-to-float v4, v4
+    int-to-float v3, v3
 
-    iget-object v5, p0, Lcom/android/camera/ui/PictureStyleView;->mDrawBackgroundPaint:Landroid/graphics/Paint;
+    iget-object v4, p0, Lcom/android/camera/ui/PictureStyleView;->mDrawBackgroundPaint:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, v2, v3, v4, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v0, v1, v2, v3, v4}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     :goto_1
-    add-int/lit8 v1, v1, 0x1
+    add-int/lit8 v6, v6, 0x1
 
     goto/16 :goto_0
 
@@ -565,17 +565,17 @@
 .method public updateBackgroundColor()V
     .locals 2
 
-    invoke-static {}, Ls0/b;->f()Z
+    invoke-static {}, Lu0/b;->f()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->h0()V
+    invoke-virtual {v0}, LI7/c;->g0()V
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;

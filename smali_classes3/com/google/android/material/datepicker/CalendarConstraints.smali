@@ -372,13 +372,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public getDateValidator()Lcom/google/android/material/datepicker/CalendarConstraints$DateValidator;
@@ -446,7 +443,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-wide v0, p0, Lcom/google/android/material/datepicker/Month;->timeInMillis:J
@@ -455,7 +452,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -542,13 +538,12 @@
 
     if-gtz p0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method public setOpenAt(Lcom/google/android/material/datepicker/Month;)V

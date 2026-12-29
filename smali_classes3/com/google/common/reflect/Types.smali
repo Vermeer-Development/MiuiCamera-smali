@@ -24,27 +24,10 @@
 # static fields
 .field private static final COMMA_JOINER:Lcom/google/common/base/Joiner;
 
-.field private static final TYPE_NAME:Lcom/google/common/base/Function;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lcom/google/common/base/Function<",
-            "Ljava/lang/reflect/Type;",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
-
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 2
-
-    new-instance v0, Lcom/google/common/reflect/Types$1;
-
-    invoke-direct {v0}, Lcom/google/common/reflect/Types$1;-><init>()V
-
-    sput-object v0, Lcom/google/common/reflect/Types;->TYPE_NAME:Lcom/google/common/base/Function;
 
     const-string v0, ", "
 
@@ -99,15 +82,7 @@
     return-object p0
 .end method
 
-.method public static synthetic access$400()Lcom/google/common/base/Function;
-    .locals 1
-
-    sget-object v0, Lcom/google/common/reflect/Types;->TYPE_NAME:Lcom/google/common/base/Function;
-
-    return-object v0
-.end method
-
-.method public static synthetic access$500()Lcom/google/common/base/Joiner;
+.method public static synthetic access$400()Lcom/google/common/base/Joiner;
     .locals 1
 
     sget-object v0, Lcom/google/common/reflect/Types;->COMMA_JOINER:Lcom/google/common/base/Joiner;
@@ -115,7 +90,7 @@
     return-object v0
 .end method
 
-.method public static synthetic access$700(Ljava/lang/Iterable;)Ljava/lang/Iterable;
+.method public static synthetic access$600(Ljava/lang/Iterable;)Ljava/lang/Iterable;
     .locals 0
 
     invoke-static {p0}, Lcom/google/common/reflect/Types;->filterUpperBounds(Ljava/lang/Iterable;)Ljava/lang/Iterable;
@@ -220,8 +195,6 @@
 
 .method public static getComponentType(Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
     .locals 4
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     invoke-static {p0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -229,9 +202,9 @@
 
     invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
 
-    new-instance v1, Lcom/google/common/reflect/Types$2;
+    new-instance v1, Lcom/google/common/reflect/Types$1;
 
-    invoke-direct {v1, v0}, Lcom/google/common/reflect/Types$2;-><init>(Ljava/util/concurrent/atomic/AtomicReference;)V
+    invoke-direct {v1, v0}, Lcom/google/common/reflect/Types$1;-><init>(Ljava/util/concurrent/atomic/AtomicReference;)V
 
     const/4 v2, 0x1
 
@@ -408,10 +381,6 @@
 
 .method public static varargs newParameterizedTypeWithOwner(Ljava/lang/reflect/Type;Ljava/lang/Class;[Ljava/lang/reflect/Type;)Ljava/lang/reflect/ParameterizedType;
     .locals 2
-    .param p0    # Ljava/lang/reflect/Type;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -519,8 +488,6 @@
 
 .method private static subtypeOfComponentType([Ljava/lang/reflect/Type;)Ljava/lang/reflect/Type;
     .locals 3
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     array-length v0, p0
 
@@ -635,13 +602,12 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method

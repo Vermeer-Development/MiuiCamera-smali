@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/Y;
+.implements LX3/Y;
 
 
 # annotations
@@ -83,7 +83,7 @@
     return-void
 .end method
 
-.method public static Wc(Lcom/android/camera/guide/FragmentSecondScreenNewBieGuide;)V
+.method public static id(Lcom/android/camera/guide/FragmentSecondScreenNewBieGuide;)V
     .locals 2
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -136,7 +136,7 @@
 .end method
 
 .method public final initView(Landroid/view/View;)V
-    .locals 1
+    .locals 2
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "ClickableViewAccessibility"
@@ -167,7 +167,7 @@
 
     iput-object p1, p0, Lcom/android/camera/guide/FragmentSecondScreenNewBieGuide;->a:Lcom/android/camera/guide/Banner;
 
-    invoke-virtual {p0}, Lcom/android/camera/guide/FragmentSecondScreenNewBieGuide;->vd()V
+    invoke-virtual {p0}, Lcom/android/camera/guide/FragmentSecondScreenNewBieGuide;->yd()V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
 
@@ -182,7 +182,7 @@
 
     if-nez p1, :cond_1
 
-    invoke-virtual {p0}, Lcom/android/camera/guide/FragmentSecondScreenNewBieGuide;->vd()V
+    invoke-virtual {p0}, Lcom/android/camera/guide/FragmentSecondScreenNewBieGuide;->yd()V
 
     :cond_1
     iget-object p1, p0, Lcom/android/camera/guide/FragmentSecondScreenNewBieGuide;->a:Lcom/android/camera/guide/Banner;
@@ -196,9 +196,11 @@
 
     if-eqz p1, :cond_2
 
-    new-instance v0, Ld3/f;
+    new-instance v0, LY1/d;
 
-    invoke-direct {v0, p0}, Ld3/f;-><init>(Lcom/android/camera/guide/FragmentSecondScreenNewBieGuide;)V
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p0, v1}, LY1/d;-><init>(Lcom/android/camera/fragment/BaseFragment;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
@@ -242,30 +244,30 @@
 
     invoke-virtual {p0}, Lcom/android/camera/guide/DualScreenManager$b;->a()Lcom/android/camera/guide/DualScreenManager;
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
     const-string p1, "pref_second_screen_guide_shown_key"
 
-    invoke-virtual {p0, p1, v0}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    invoke-virtual {p0, p1, v0}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
 
     :cond_2
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LK4/w;
+    new-instance p1, LMa/r;
 
-    const/4 v1, 0x3
+    const/16 v1, 0x8
 
-    invoke-direct {p1, v1}, LK4/w;-><init>(I)V
+    invoke-direct {p1, v1}, LMa/r;-><init>(I)V
 
-    new-instance v1, Lcom/xiaomi/milive/mode/f;
+    new-instance v1, LC/z0;
 
-    const/4 v2, 0x2
+    const/16 v2, 0x1b
 
-    invoke-direct {v1, p1, v2}, Lcom/xiaomi/milive/mode/f;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p1, v2}, LC/z0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -297,30 +299,30 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
     const-string v0, "modeCoordinator"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
     const-string v0, "modeCoordinator"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
     return-void
 .end method
@@ -350,7 +352,7 @@
 
     check-cast p1, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-static {}, Ls0/b;->y()Landroid/graphics/Rect;
+    invoke-static {}, Lu0/b;->y()Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -376,7 +378,7 @@
     iput p0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
     :goto_1
-    sget p0, Ls0/e;->g:I
+    sget p0, Lu0/d;->g:I
 
     iget p2, p1, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
@@ -387,22 +389,22 @@
     return-void
 .end method
 
-.method public final vd()V
+.method public final yd()V
     .locals 5
 
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    new-instance v1, Ld3/g;
+    new-instance v1, Lf3/g;
 
     const v2, 0x7f0802d6
 
     const/4 v3, 0x0
 
-    const v4, 0x7f140fa2
+    const v4, 0x7f141116
 
-    invoke-direct {v1, v2, v3, v4}, Ld3/g;-><init>(III)V
+    invoke-direct {v1, v2, v3, v4}, Lf3/g;-><init>(III)V
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -414,7 +416,7 @@
 
     const-string v4, "initBanner: count = "
 
-    invoke-static {v2, v4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
@@ -452,21 +454,21 @@
 
     move-result v2
 
-    iget-object v3, v1, Lcom/android/camera/guide/BaseIndicator;->a:Ld3/j;
+    iget-object v3, v1, Lcom/android/camera/guide/BaseIndicator;->a:Lf3/j;
 
-    iput v2, v3, Ld3/j;->f:I
+    iput v2, v3, Lf3/j;->f:I
 
     const/4 v2, -0x1
 
-    iput v2, v3, Ld3/j;->g:I
+    iput v2, v3, Lf3/j;->g:I
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v2
 
-    iget-object v1, v1, Lcom/android/camera/guide/BaseIndicator;->a:Ld3/j;
+    iget-object v1, v1, Lcom/android/camera/guide/BaseIndicator;->a:Lf3/j;
 
-    iput v2, v1, Ld3/j;->c:I
+    iput v2, v1, Lf3/j;->c:I
 
     :cond_0
     iget-object v1, p0, Lcom/android/camera/guide/FragmentSecondScreenNewBieGuide;->a:Lcom/android/camera/guide/Banner;
@@ -483,9 +485,11 @@
 
     invoke-virtual {v1, v0}, Lcom/android/camera/guide/Banner;->e(Lcom/android/camera/guide/Indicator;)V
 
-    new-instance v0, LKa/a;
+    new-instance v0, LAc/m;
 
-    invoke-direct {v0, p0}, LKa/a;-><init>(Ljava/lang/Object;)V
+    const/16 v2, 0xc
+
+    invoke-direct {v0, p0, v2}, LAc/m;-><init>(Ljava/lang/Object;I)V
 
     iput-object v0, v1, Lcom/android/camera/guide/Banner;->h:Lcom/android/camera/guide/Banner$c;
 

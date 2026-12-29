@@ -39,9 +39,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     invoke-virtual {p1}, Ljava/lang/Class;->isLocalClass()Z
 
     move-result p0

@@ -43,7 +43,7 @@
 
     move-wide/from16 v11, p11
 
-    invoke-direct/range {p0 .. p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const-wide/16 v13, 0x0
 
@@ -166,7 +166,7 @@
 
     const-wide/16 v0, 0x0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget-wide v2, p0, Lcom/google/common/cache/CacheStats;->totalLoadTime:J
@@ -175,18 +175,13 @@
 
     long-to-double v0, v0
 
-    div-double v0, v2, v0
+    div-double/2addr v2, v0
 
-    :goto_0
-    return-wide v0
+    return-wide v2
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 6
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/cache/CacheStats;
 
@@ -244,7 +239,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -331,7 +328,7 @@
 
     const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget-wide v2, p0, Lcom/google/common/cache/CacheStats;->hitCount:J
@@ -340,10 +337,9 @@
 
     long-to-double v0, v0
 
-    div-double v0, v2, v0
+    div-double/2addr v2, v0
 
-    :goto_0
-    return-wide v0
+    return-wide v2
 .end method
 
 .method public loadCount()J
@@ -387,7 +383,7 @@
 
     const-wide/16 v0, 0x0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget-wide v2, p0, Lcom/google/common/cache/CacheStats;->loadExceptionCount:J
@@ -396,10 +392,9 @@
 
     long-to-double v0, v0
 
-    div-double v0, v2, v0
+    div-double/2addr v2, v0
 
-    :goto_0
-    return-wide v0
+    return-wide v2
 .end method
 
 .method public loadSuccessCount()J
@@ -417,101 +412,103 @@
 
     move-object/from16 v1, p1
 
-    new-instance v13, Lcom/google/common/cache/CacheStats;
+    new-instance v2, Lcom/google/common/cache/CacheStats;
 
-    iget-wide v2, v0, Lcom/google/common/cache/CacheStats;->hitCount:J
+    iget-wide v3, v0, Lcom/google/common/cache/CacheStats;->hitCount:J
 
-    iget-wide v4, v1, Lcom/google/common/cache/CacheStats;->hitCount:J
+    iget-wide v5, v1, Lcom/google/common/cache/CacheStats;->hitCount:J
 
-    invoke-static {v2, v3, v4, v5}, Lcom/google/common/math/LongMath;->saturatedSubtract(JJ)J
+    invoke-static {v3, v4, v5, v6}, Lcom/google/common/math/LongMath;->saturatedSubtract(JJ)J
+
+    move-result-wide v3
+
+    const-wide/16 v5, 0x0
+
+    invoke-static {v5, v6, v3, v4}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v3
+
+    iget-wide v7, v0, Lcom/google/common/cache/CacheStats;->missCount:J
+
+    iget-wide v9, v1, Lcom/google/common/cache/CacheStats;->missCount:J
+
+    invoke-static {v7, v8, v9, v10}, Lcom/google/common/math/LongMath;->saturatedSubtract(JJ)J
+
+    move-result-wide v7
+
+    invoke-static {v5, v6, v7, v8}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v7
+
+    iget-wide v9, v0, Lcom/google/common/cache/CacheStats;->loadSuccessCount:J
+
+    iget-wide v11, v1, Lcom/google/common/cache/CacheStats;->loadSuccessCount:J
+
+    invoke-static {v9, v10, v11, v12}, Lcom/google/common/math/LongMath;->saturatedSubtract(JJ)J
+
+    move-result-wide v9
+
+    invoke-static {v5, v6, v9, v10}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v9
+
+    iget-wide v11, v0, Lcom/google/common/cache/CacheStats;->loadExceptionCount:J
+
+    iget-wide v13, v1, Lcom/google/common/cache/CacheStats;->loadExceptionCount:J
+
+    invoke-static {v11, v12, v13, v14}, Lcom/google/common/math/LongMath;->saturatedSubtract(JJ)J
+
+    move-result-wide v11
+
+    invoke-static {v5, v6, v11, v12}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v11
+
+    iget-wide v13, v0, Lcom/google/common/cache/CacheStats;->totalLoadTime:J
+
+    move-object v15, v2
+
+    move-wide/from16 v16, v3
+
+    iget-wide v2, v1, Lcom/google/common/cache/CacheStats;->totalLoadTime:J
+
+    invoke-static {v13, v14, v2, v3}, Lcom/google/common/math/LongMath;->saturatedSubtract(JJ)J
 
     move-result-wide v2
 
-    const-wide/16 v4, 0x0
-
-    invoke-static {v4, v5, v2, v3}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v5, v6, v2, v3}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide v2
 
-    iget-wide v6, v0, Lcom/google/common/cache/CacheStats;->missCount:J
-
-    iget-wide v8, v1, Lcom/google/common/cache/CacheStats;->missCount:J
-
-    invoke-static {v6, v7, v8, v9}, Lcom/google/common/math/LongMath;->saturatedSubtract(JJ)J
-
-    move-result-wide v6
-
-    invoke-static {v4, v5, v6, v7}, Ljava/lang/Math;->max(JJ)J
-
-    move-result-wide v6
-
-    iget-wide v8, v0, Lcom/google/common/cache/CacheStats;->loadSuccessCount:J
-
-    iget-wide v10, v1, Lcom/google/common/cache/CacheStats;->loadSuccessCount:J
-
-    invoke-static {v8, v9, v10, v11}, Lcom/google/common/math/LongMath;->saturatedSubtract(JJ)J
-
-    move-result-wide v8
-
-    invoke-static {v4, v5, v8, v9}, Ljava/lang/Math;->max(JJ)J
-
-    move-result-wide v8
-
-    iget-wide v10, v0, Lcom/google/common/cache/CacheStats;->loadExceptionCount:J
-
-    iget-wide v14, v1, Lcom/google/common/cache/CacheStats;->loadExceptionCount:J
-
-    invoke-static {v10, v11, v14, v15}, Lcom/google/common/math/LongMath;->saturatedSubtract(JJ)J
-
-    move-result-wide v10
-
-    invoke-static {v4, v5, v10, v11}, Ljava/lang/Math;->max(JJ)J
-
-    move-result-wide v10
-
-    iget-wide v14, v0, Lcom/google/common/cache/CacheStats;->totalLoadTime:J
-
-    move-wide/from16 v16, v10
-
-    iget-wide v10, v1, Lcom/google/common/cache/CacheStats;->totalLoadTime:J
-
-    invoke-static {v14, v15, v10, v11}, Lcom/google/common/math/LongMath;->saturatedSubtract(JJ)J
-
-    move-result-wide v10
-
-    invoke-static {v4, v5, v10, v11}, Ljava/lang/Math;->max(JJ)J
-
-    move-result-wide v10
-
-    iget-wide v14, v0, Lcom/google/common/cache/CacheStats;->evictionCount:J
+    iget-wide v13, v0, Lcom/google/common/cache/CacheStats;->evictionCount:J
 
     iget-wide v0, v1, Lcom/google/common/cache/CacheStats;->evictionCount:J
 
-    invoke-static {v14, v15, v0, v1}, Lcom/google/common/math/LongMath;->saturatedSubtract(JJ)J
+    invoke-static {v13, v14, v0, v1}, Lcom/google/common/math/LongMath;->saturatedSubtract(JJ)J
 
     move-result-wide v0
 
-    invoke-static {v4, v5, v0, v1}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v5, v6, v0, v1}, Ljava/lang/Math;->max(JJ)J
 
-    move-result-wide v14
+    move-result-wide v0
 
-    move-object v0, v13
+    move-wide v5, v9
 
-    move-wide v1, v2
+    move-wide v9, v2
 
-    move-wide v3, v6
+    move-wide v3, v7
 
-    move-wide v5, v8
+    move-wide v7, v11
 
-    move-wide/from16 v7, v16
+    move-wide v11, v0
 
-    move-wide v9, v10
+    move-object v0, v15
 
-    move-wide v11, v14
+    move-wide/from16 v1, v16
 
     invoke-direct/range {v0 .. v12}, Lcom/google/common/cache/CacheStats;-><init>(JJJJJJ)V
 
-    return-object v13
+    return-object v15
 .end method
 
 .method public missCount()J
@@ -537,7 +534,7 @@
 
     const-wide/16 v0, 0x0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget-wide v2, p0, Lcom/google/common/cache/CacheStats;->missCount:J
@@ -546,22 +543,21 @@
 
     long-to-double v0, v0
 
-    div-double v0, v2, v0
+    div-double/2addr v2, v0
 
-    :goto_0
-    return-wide v0
+    return-wide v2
 .end method
 
 .method public plus(Lcom/google/common/cache/CacheStats;)Lcom/google/common/cache/CacheStats;
-    .locals 14
+    .locals 13
 
-    new-instance v13, Lcom/google/common/cache/CacheStats;
+    new-instance v0, Lcom/google/common/cache/CacheStats;
 
-    iget-wide v0, p0, Lcom/google/common/cache/CacheStats;->hitCount:J
+    iget-wide v1, p0, Lcom/google/common/cache/CacheStats;->hitCount:J
 
-    iget-wide v2, p1, Lcom/google/common/cache/CacheStats;->hitCount:J
+    iget-wide v3, p1, Lcom/google/common/cache/CacheStats;->hitCount:J
 
-    invoke-static {v0, v1, v2, v3}, Lcom/google/common/math/LongMath;->saturatedAdd(JJ)J
+    invoke-static {v1, v2, v3, v4}, Lcom/google/common/math/LongMath;->saturatedAdd(JJ)J
 
     move-result-wide v1
 
@@ -605,11 +601,9 @@
 
     move-result-wide v11
 
-    move-object v0, v13
-
     invoke-direct/range {v0 .. v12}, Lcom/google/common/cache/CacheStats;-><init>(JJJJJJ)V
 
-    return-object v13
+    return-object v0
 .end method
 
 .method public requestCount()J

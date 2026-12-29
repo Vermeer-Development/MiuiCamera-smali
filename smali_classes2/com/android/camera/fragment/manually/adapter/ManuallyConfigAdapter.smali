@@ -28,7 +28,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Li2/j;",
+            "Lk2/n;",
             ">;"
         }
     .end annotation
@@ -50,7 +50,7 @@
             "(I",
             "Landroid/view/View$OnClickListener;",
             "Ljava/util/List<",
-            "Li2/j;",
+            "Lk2/n;",
             ">;)V"
         }
     .end annotation
@@ -77,7 +77,7 @@
 
     if-eqz v0, :cond_e
 
-    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->isEmpty()Z
+    invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
 
     move-result v3
 
@@ -88,7 +88,7 @@
     :cond_0
     const v3, 0x7f071071
 
-    invoke-static {v3}, LA3/E2;->a(I)I
+    invoke-static {v3}, LB2/m;->d(I)I
 
     move-result v3
 
@@ -96,7 +96,7 @@
 
     const-string v5, ",recyclerviewMargin is "
 
-    invoke-static {v2, v3, v4, v5}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, v4, v5}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -115,7 +115,7 @@
     move v8, v6
 
     :goto_0
-    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v9
 
@@ -125,9 +125,9 @@
 
     move-result-object v9
 
-    check-cast v9, Li2/j;
+    check-cast v9, Lk2/n;
 
-    iget v9, v9, Li2/j;->a:I
+    iget v9, v9, Lk2/n;->a:I
 
     if-le v9, v6, :cond_1
 
@@ -157,13 +157,13 @@
 
     if-nez v1, :cond_7
 
-    invoke-static {v4, v0}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v4, v0}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     move-result-object v15
 
-    check-cast v15, Li2/j;
+    check-cast v15, Lk2/n;
 
-    iget v15, v15, Li2/j;->a:I
+    iget v15, v15, Lk2/n;->a:I
 
     sub-int v15, v6, v15
 
@@ -171,7 +171,7 @@
 
     sub-int/2addr v2, v15
 
-    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v15
 
@@ -181,11 +181,11 @@
 
     sget-object v4, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    invoke-static {v1, v6, v13, v12, v11}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v6, v13, v12, v11}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v4
 
-    invoke-static {v4, v8, v10, v2, v14}, LA3/h2;->h(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v8, v10, v2, v14}, LC/S1;->f(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -196,7 +196,7 @@
     move v4, v5
 
     :goto_1
-    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v8
 
@@ -206,9 +206,9 @@
 
     move-result-object v8
 
-    check-cast v8, Li2/j;
+    check-cast v8, Lk2/n;
 
-    iget v10, v8, Li2/j;->a:I
+    iget v10, v8, Lk2/n;->a:I
 
     sub-int v10, v6, v10
 
@@ -225,9 +225,9 @@
 
     move-result-object v11
 
-    check-cast v11, Li2/j;
+    check-cast v11, Lk2/n;
 
-    iget v11, v11, Li2/j;->a:I
+    iget v11, v11, Lk2/n;->a:I
 
     sub-int v11, v6, v11
 
@@ -245,25 +245,25 @@
     move v11, v5
 
     :cond_4
-    iput v5, v8, Li2/j;->g:I
+    iput v5, v8, Lk2/n;->g:I
 
-    iput v5, v8, Li2/j;->f:I
+    iput v5, v8, Lk2/n;->f:I
 
     if-eqz p0, :cond_5
 
-    iput v5, v8, Li2/j;->d:I
+    iput v5, v8, Lk2/n;->d:I
 
-    iput v11, v8, Li2/j;->e:I
+    iput v11, v8, Lk2/n;->e:I
 
     goto :goto_3
 
     :cond_5
-    iput v5, v8, Li2/j;->e:I
+    iput v5, v8, Lk2/n;->e:I
 
-    iput v11, v8, Li2/j;->d:I
+    iput v11, v8, Lk2/n;->d:I
 
     :goto_3
-    iput v6, v8, Li2/j;->c:I
+    iput v6, v8, Lk2/n;->c:I
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
@@ -279,23 +279,23 @@
 
     if-eqz v12, :cond_6
 
-    iput v6, v8, Li2/j;->b:I
+    iput v6, v8, Lk2/n;->b:I
 
     goto :goto_4
 
     :cond_6
     add-int v12, v6, v11
 
-    iput v12, v8, Li2/j;->b:I
+    iput v12, v8, Lk2/n;->b:I
 
     :goto_4
-    iput v1, v8, Li2/j;->h:I
+    iput v1, v8, Lk2/n;->h:I
 
     sget-object v8, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
     const-string v8, ", margin : "
 
-    invoke-static {v10, v11, v9, v8, v14}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v10, v11, v9, v8, v14}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -316,9 +316,9 @@
 
     move-result-object v3
 
-    check-cast v3, Li2/j;
+    check-cast v3, Lk2/n;
 
-    iget v3, v3, Li2/j;->a:I
+    iget v3, v3, Lk2/n;->a:I
 
     sub-int v3, v6, v3
 
@@ -326,7 +326,7 @@
 
     sub-int/2addr v2, v3
 
-    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v15
 
@@ -336,11 +336,11 @@
 
     sget-object v15, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    invoke-static {v1, v6, v13, v12, v11}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v6, v13, v12, v11}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v11
 
-    invoke-static {v11, v8, v10, v2, v14}, LA3/h2;->h(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v11, v8, v10, v2, v14}, LC/S1;->f(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -351,7 +351,7 @@
     move v8, v5
 
     :goto_5
-    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v10
 
@@ -361,13 +361,13 @@
 
     move-result-object v10
 
-    check-cast v10, Li2/j;
+    check-cast v10, Lk2/n;
 
-    iget v11, v10, Li2/j;->a:I
+    iget v11, v10, Lk2/n;->a:I
 
     sub-int v11, v6, v11
 
-    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v12
 
@@ -386,9 +386,9 @@
 
     move-result-object v12
 
-    check-cast v12, Li2/j;
+    check-cast v12, Lk2/n;
 
-    iget v12, v12, Li2/j;->a:I
+    iget v12, v12, Lk2/n;->a:I
 
     sub-int v12, v6, v12
 
@@ -399,13 +399,13 @@
     move-result v12
 
     :goto_6
-    iput v5, v10, Li2/j;->g:I
+    iput v5, v10, Lk2/n;->g:I
 
-    iput v5, v10, Li2/j;->d:I
+    iput v5, v10, Lk2/n;->d:I
 
-    iput v5, v10, Li2/j;->e:I
+    iput v5, v10, Lk2/n;->e:I
 
-    iput v6, v10, Li2/j;->c:I
+    iput v6, v10, Lk2/n;->c:I
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
@@ -423,23 +423,23 @@
 
     add-int/2addr v12, v6
 
-    iput v12, v10, Li2/j;->b:I
+    iput v12, v10, Lk2/n;->b:I
 
     goto :goto_7
 
     :cond_9
     add-int/2addr v12, v6
 
-    iput v12, v10, Li2/j;->b:I
+    iput v12, v10, Lk2/n;->b:I
 
     :goto_7
-    iput v5, v10, Li2/j;->f:I
+    iput v5, v10, Lk2/n;->f:I
 
-    iput v1, v10, Li2/j;->h:I
+    iput v1, v10, Lk2/n;->h:I
 
     sget-object v10, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    invoke-static {v9, v11, v14}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v11, v9, v14}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v10
 
@@ -452,7 +452,7 @@
     goto :goto_5
 
     :cond_a
-    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v3
 
@@ -460,7 +460,7 @@
 
     sub-int/2addr v2, v3
 
-    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v3
 
@@ -470,11 +470,11 @@
 
     sget-object v3, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    invoke-static {v1, v6, v13, v12, v11}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v6, v13, v12, v11}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
-    invoke-static {v3, v8, v10, v2, v14}, LA3/h2;->h(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v8, v10, v2, v14}, LC/S1;->f(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -485,7 +485,7 @@
     move v3, v5
 
     :goto_8
-    invoke-virtual/range {p1 .. p1}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
     move-result v4
 
@@ -495,15 +495,15 @@
 
     move-result-object v4
 
-    check-cast v4, Li2/j;
+    check-cast v4, Lk2/n;
 
-    iput v5, v4, Li2/j;->d:I
+    iput v5, v4, Lk2/n;->d:I
 
-    iput v5, v4, Li2/j;->e:I
+    iput v5, v4, Lk2/n;->e:I
 
-    iput v6, v4, Li2/j;->c:I
+    iput v6, v4, Lk2/n;->c:I
 
-    iput v6, v4, Li2/j;->b:I
+    iput v6, v4, Lk2/n;->b:I
 
     const/16 v8, 0x5a
 
@@ -516,21 +516,21 @@
     goto :goto_9
 
     :cond_b
-    invoke-static {}, Ls0/b;->A()I
+    invoke-static {}, Lu0/b;->A()I
 
     move-result v8
 
     sub-int/2addr v8, v6
 
     :goto_9
-    iput v8, v4, Li2/j;->g:I
+    iput v8, v4, Lk2/n;->g:I
 
     goto :goto_b
 
     :cond_c
     if-ne v1, v8, :cond_d
 
-    invoke-static {}, Ls0/b;->A()I
+    invoke-static {}, Lu0/b;->A()I
 
     move-result v8
 
@@ -542,18 +542,18 @@
     move v8, v5
 
     :goto_a
-    iput v8, v4, Li2/j;->g:I
+    iput v8, v4, Lk2/n;->g:I
 
     :goto_b
-    iput v2, v4, Li2/j;->f:I
+    iput v2, v4, Lk2/n;->f:I
 
-    iput v1, v4, Li2/j;->h:I
+    iput v1, v4, Lk2/n;->h:I
 
     sget-object v4, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
     const-string v4, "margin : "
 
-    invoke-static {v4, v2, v14}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4, v14}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -689,63 +689,62 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public final isProParamAutoMode(Lcom/android/camera/data/data/c;)Z
     .locals 1
 
-    instance-of v0, p1, Lb0/D0;
+    instance-of v0, p1, Ld0/C0;
 
     if-nez v0, :cond_4
 
-    instance-of v0, p1, Lb0/l0;
+    instance-of v0, p1, Ld0/k0;
 
     if-nez v0, :cond_4
 
-    instance-of v0, p1, Lb0/k0;
+    instance-of v0, p1, Ld0/j0;
 
     if-eqz v0, :cond_0
 
     goto :goto_1
 
     :cond_0
-    instance-of v0, p1, Lb0/F0;
+    instance-of v0, p1, Ld0/E0;
 
     if-eqz v0, :cond_1
 
-    check-cast p1, Lb0/F0;
+    check-cast p1, Ld0/E0;
 
-    invoke-virtual {p1}, Lb0/F0;->k()Z
+    invoke-virtual {p1}, Ld0/E0;->k()Z
 
     move-result p0
 
-    goto :goto_2
+    return p0
 
     :cond_1
-    instance-of v0, p1, Lb0/p0;
+    instance-of v0, p1, Ld0/o0;
 
     if-nez v0, :cond_3
 
-    instance-of v0, p1, Lb0/G0;
+    instance-of v0, p1, Ld0/F0;
 
     if-nez v0, :cond_3
 
-    instance-of v0, p1, Lb0/X0;
+    instance-of v0, p1, Ld0/V0;
 
     if-nez v0, :cond_3
 
-    instance-of v0, p1, Lb0/C0;
+    instance-of v0, p1, Ld0/B0;
 
     if-nez v0, :cond_3
 
-    instance-of v0, p1, Lb0/I0;
+    instance-of v0, p1, Ld0/G0;
 
     if-eqz v0, :cond_2
 
@@ -766,23 +765,22 @@
 
     move-result p0
 
-    goto :goto_2
+    return p0
 
     :cond_3
     :goto_0
     check-cast p1, Lcom/android/camera/data/data/v;
 
-    invoke-interface {p1}, Lcom/android/camera/data/data/v;->a()Z
+    invoke-interface {p1}, Lcom/android/camera/data/data/v;->b()Z
 
     move-result p0
 
-    goto :goto_2
+    return p0
 
     :cond_4
     :goto_1
     const/4 p0, 0x0
 
-    :goto_2
     return p0
 .end method
 
@@ -808,7 +806,7 @@
 
     move-result-object v2
 
-    check-cast v2, Li2/j;
+    check-cast v2, Lk2/n;
 
     iget-boolean v3, v0, Lcom/android/camera/fragment/manually/adapter/ManuallyConfigAdapter;->e:Z
 
@@ -820,19 +818,19 @@
 
     new-instance v5, Landroid/widget/FrameLayout$LayoutParams;
 
-    iget v6, v2, Li2/j;->b:I
+    iget v6, v2, Lk2/n;->b:I
 
-    iget v7, v2, Li2/j;->c:I
+    iget v7, v2, Lk2/n;->c:I
 
     invoke-direct {v5, v6, v7}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
-    iget v6, v2, Li2/j;->d:I
+    iget v6, v2, Lk2/n;->d:I
 
     invoke-virtual {v3}, Landroid/view/View;->getPaddingTop()I
 
     move-result v7
 
-    iget v8, v2, Li2/j;->e:I
+    iget v8, v2, Lk2/n;->e:I
 
     invoke-virtual {v3}, Landroid/view/View;->getPaddingBottom()I
 
@@ -842,24 +840,24 @@
 
     invoke-virtual {v5, v4}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
 
-    iget v6, v2, Li2/j;->g:I
+    iget v6, v2, Lk2/n;->g:I
 
     iput v6, v5, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    iget v6, v2, Li2/j;->f:I
+    iget v6, v2, Lk2/n;->f:I
 
     invoke-virtual {v5, v6}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginEnd(I)V
 
     invoke-virtual {v3, v5}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget v5, v2, Li2/j;->h:I
+    iget v5, v2, Lk2/n;->h:I
 
     int-to-float v5, v5
 
     invoke-virtual {v3, v5}, Landroid/view/View;->setRotation(F)V
 
     :cond_0
-    iget-object v2, v2, Li2/j;->i:Lcom/android/camera/data/data/c;
+    iget-object v2, v2, Lk2/n;->i:Lcom/android/camera/data/data/c;
 
     iget-object v3, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
@@ -869,7 +867,7 @@
 
     const v5, 0x3f7ae148    # 0.98f
 
-    invoke-static {v5, v3}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {v5, v3}, LO/h;->j(F[Landroid/view/View;)V
 
     iget-object v3, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
@@ -911,7 +909,7 @@
 
     move-result-object v5
 
-    invoke-static {v7, v5}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v7, v5}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     const v5, 0x7f0b0537
 
@@ -945,7 +943,7 @@
 
     move-result-object v5
 
-    invoke-static {v8, v5}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v8, v5}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     invoke-static {}, Lcom/android/camera/data/data/s;->x()I
 
@@ -957,7 +955,7 @@
 
     move-result-object v5
 
-    const v9, 0x7f0805e8
+    const v9, 0x7f0805e9
 
     invoke-static {v5, v9}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
@@ -987,7 +985,7 @@
 
     if-eqz v13, :cond_1
 
-    invoke-static {v12, v5}, LY/a;->e(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v12, v5}, La0/a;->e(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v9
 
@@ -1048,15 +1046,15 @@
 
     if-nez v9, :cond_5
 
-    instance-of v9, v2, Lb0/p0;
+    instance-of v9, v2, Ld0/o0;
 
     if-nez v9, :cond_4
 
-    instance-of v9, v2, Lb0/C0;
+    instance-of v9, v2, Ld0/B0;
 
     if-nez v9, :cond_4
 
-    instance-of v9, v2, Lb0/I0;
+    instance-of v9, v2, Ld0/G0;
 
     if-eqz v9, :cond_3
 
@@ -1081,7 +1079,7 @@
 
     invoke-static/range {v6 .. v14}, Lcom/android/camera/fragment/manually/adapter/ManuallyConfigAdapter;->f(Landroid/widget/ImageView;Landroid/widget/TextView;Landroid/widget/TextView;ZZZILandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
-    goto/16 :goto_8
+    return-void
 
     :cond_4
     :goto_1
@@ -1099,13 +1097,13 @@
 
     invoke-virtual {v7, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    invoke-interface {v2}, Lcom/android/camera/data/data/v;->a()Z
+    invoke-interface {v2}, Lcom/android/camera/data/data/v;->b()Z
 
     move-result v9
 
     invoke-static/range {v6 .. v14}, Lcom/android/camera/fragment/manually/adapter/ManuallyConfigAdapter;->f(Landroid/widget/ImageView;Landroid/widget/TextView;Landroid/widget/TextView;ZZZILandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
-    goto/16 :goto_8
+    return-void
 
     :cond_5
     iget-object v9, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
@@ -1155,7 +1153,7 @@
 
     move-result-object v3
 
-    const v5, 0x7f140e12
+    const v5, 0x7f140f28
 
     invoke-virtual {v3, v5}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1168,7 +1166,7 @@
 
     move-result-object v3
 
-    const v5, 0x7f140e14
+    const v5, 0x7f140f2a
 
     invoke-virtual {v3, v5}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -1179,11 +1177,11 @@
     :sswitch_1
     move-object v9, v2
 
-    check-cast v9, Lb0/C0;
+    check-cast v9, Ld0/B0;
 
     if-eqz v5, :cond_9
 
-    iget-boolean v5, v9, Lb0/C0;->e:Z
+    iget-boolean v5, v9, Ld0/B0;->e:Z
 
     if-eqz v5, :cond_9
 
@@ -1191,7 +1189,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v9, v15}, Lb0/C0;->c(I)Ljava/lang/String;
+    invoke-virtual {v9, v15}, Ld0/B0;->c(I)Ljava/lang/String;
 
     move-result-object v5
 
@@ -1214,7 +1212,7 @@
 
     move-result-object v3
 
-    invoke-virtual {v9, v15}, Lb0/C0;->getValueDisplayString(I)I
+    invoke-virtual {v9, v15}, Ld0/B0;->getValueDisplayString(I)I
 
     move-result v5
 
@@ -1234,9 +1232,9 @@
     :sswitch_2
     move-object v3, v2
 
-    check-cast v3, Lb0/X0;
+    check-cast v3, Ld0/V0;
 
-    iget-boolean v5, v3, Lb0/X0;->a:Z
+    iget-boolean v5, v3, Ld0/V0;->a:Z
 
     if-eqz v5, :cond_b
 
@@ -1244,7 +1242,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget v3, v3, Lb0/X0;->b:I
+    iget v3, v3, Ld0/V0;->b:I
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -1279,11 +1277,11 @@
     :sswitch_4
     move-object v9, v2
 
-    check-cast v9, Lb0/I0;
+    check-cast v9, Ld0/G0;
 
     if-eqz v5, :cond_c
 
-    iget-boolean v5, v9, Lb0/I0;->e:Z
+    iget-boolean v5, v9, Ld0/G0;->e:Z
 
     if-eqz v5, :cond_c
 
@@ -1291,7 +1289,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget v5, v9, Lb0/I0;->d:I
+    iget v5, v9, Ld0/G0;->d:I
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -1336,19 +1334,19 @@
     :sswitch_5
     move-object v9, v2
 
-    check-cast v9, Lb0/F0;
+    check-cast v9, Ld0/E0;
 
     if-eqz v5, :cond_e
 
-    invoke-virtual {v9}, Lb0/F0;->k()Z
+    invoke-virtual {v9}, Ld0/E0;->k()Z
 
     move-result v5
 
     if-eqz v5, :cond_e
 
-    iget-byte v3, v9, Lb0/F0;->k:B
+    iget-byte v3, v9, Ld0/E0;->k:B
 
-    invoke-virtual {v9, v3}, Lb0/F0;->i(I)Ljava/lang/String;
+    invoke-virtual {v9, v3}, Ld0/E0;->i(I)Ljava/lang/String;
 
     move-result-object v3
 
@@ -1383,15 +1381,15 @@
     :sswitch_6
     move-object v9, v2
 
-    check-cast v9, Lb0/p0;
+    check-cast v9, Ld0/o0;
 
     if-eqz v5, :cond_10
 
-    iget-boolean v5, v9, Lf0/j;->o0:Z
+    iget-boolean v5, v9, Lh0/k;->n0:Z
 
     if-eqz v5, :cond_10
 
-    invoke-virtual {v9, v15}, Lb0/p0;->c(I)Ljava/lang/String;
+    invoke-virtual {v9, v15}, Ld0/o0;->c(I)Ljava/lang/String;
 
     move-result-object v3
 
@@ -1417,7 +1415,7 @@
     goto :goto_2
 
     :cond_11
-    invoke-virtual {v9, v15}, Lb0/p0;->c(I)Ljava/lang/String;
+    invoke-virtual {v9, v15}, Ld0/o0;->c(I)Ljava/lang/String;
 
     move-result-object v3
 
@@ -1441,7 +1439,7 @@
 
     move-result v3
 
-    const v5, 0x7f140e48
+    const v5, 0x7f140f67
 
     if-ne v3, v5, :cond_14
 
@@ -1457,7 +1455,7 @@
 
     move-result-object v3
 
-    const v4, 0x7f140e13
+    const v4, 0x7f140f29
 
     invoke-virtual {v3, v4}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -1512,12 +1510,12 @@
 
     if-ne v4, v5, :cond_15
 
-    goto/16 :goto_8
+    goto/16 :goto_9
 
     :cond_15
-    const/4 v3, 0x0
+    const/4 v5, 0x0
 
-    invoke-virtual {v6, v3}, Landroid/widget/ImageView;->setVisibility(I)V
+    invoke-virtual {v6, v5}, Landroid/widget/ImageView;->setVisibility(I)V
 
     invoke-virtual {v6, v10}, Landroid/view/View;->setActivated(Z)V
 
@@ -1580,80 +1578,79 @@
 
     invoke-virtual {v5, v15}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
-    move-object/from16 v16, v13
+    move/from16 v16, v10
 
-    move-object/from16 p2, v14
+    move/from16 p2, v11
 
     :try_start_0
     invoke-static {v4}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
 
-    move-result-wide v13
+    move-result-wide v10
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_1
 
-    move/from16 v17, v12
+    move-object/from16 v17, v6
 
     :try_start_1
-    new-instance v12, Landroid/text/style/TtsSpan$CardinalBuilder;
+    new-instance v6, Landroid/text/style/TtsSpan$CardinalBuilder;
 
-    invoke-direct {v12}, Landroid/text/style/TtsSpan$CardinalBuilder;-><init>()V
+    invoke-direct {v6}, Landroid/text/style/TtsSpan$CardinalBuilder;-><init>()V
 
-    invoke-virtual {v12, v13, v14}, Landroid/text/style/TtsSpan$CardinalBuilder;->setNumber(J)Landroid/text/style/TtsSpan$CardinalBuilder;
+    invoke-virtual {v6, v10, v11}, Landroid/text/style/TtsSpan$CardinalBuilder;->setNumber(J)Landroid/text/style/TtsSpan$CardinalBuilder;
 
-    move-result-object v12
+    move-result-object v6
 
-    invoke-virtual {v12}, Landroid/text/style/TtsSpan$Builder;->build()Landroid/text/style/TtsSpan;
+    invoke-virtual {v6}, Landroid/text/style/TtsSpan$Builder;->build()Landroid/text/style/TtsSpan;
 
-    move-result-object v12
+    move-result-object v6
 
-    new-instance v13, Landroid/text/SpannableString;
+    new-instance v10, Landroid/text/SpannableString;
 
-    invoke-direct {v13, v4}, Landroid/text/SpannableString;-><init>(Ljava/lang/CharSequence;)V
+    invoke-direct {v10, v4}, Landroid/text/SpannableString;-><init>(Ljava/lang/CharSequence;)V
 
     invoke-virtual {v4}, Ljava/lang/String;->length()I
 
-    move-result v14
+    move-result v11
     :try_end_1
     .catch Ljava/lang/NumberFormatException; {:try_start_1 .. :try_end_1} :catch_0
 
-    move/from16 v18, v10
+    move/from16 v18, v12
 
-    const/16 v10, 0x21
+    const/16 v12, 0x21
 
-    move-object/from16 v19, v6
+    move-object/from16 v19, v13
 
-    const/4 v6, 0x0
+    const/4 v13, 0x0
 
     :try_start_2
-    invoke-virtual {v13, v12, v6, v14, v10}, Landroid/text/SpannableString;->setSpan(Ljava/lang/Object;III)V
+    invoke-virtual {v10, v6, v13, v11, v12}, Landroid/text/SpannableString;->setSpan(Ljava/lang/Object;III)V
 
-    invoke-virtual {v9, v13}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    invoke-virtual {v9, v10}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
-    invoke-virtual {v5, v13}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
+    invoke-virtual {v5, v10}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
     :try_end_2
     .catch Ljava/lang/NumberFormatException; {:try_start_2 .. :try_end_2} :catch_2
 
-    goto :goto_7
+    goto :goto_8
 
     :catch_0
-    move-object/from16 v19, v6
+    :goto_6
+    move/from16 v18, v12
 
-    move/from16 v18, v10
+    move-object/from16 v19, v13
+
+    goto :goto_7
+
+    :catch_1
+    move-object/from16 v17, v6
 
     goto :goto_6
 
-    :catch_1
-    move-object/from16 v19, v6
-
-    move/from16 v18, v10
-
-    move/from16 v17, v12
-
     :catch_2
-    :goto_6
+    :goto_7
     invoke-virtual {v5, v4}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
-    :goto_7
+    :goto_8
     invoke-virtual {v5, v15}, Landroid/text/SpannableStringBuilder;->append(Ljava/lang/CharSequence;)Landroid/text/SpannableStringBuilder;
 
     iget-object v4, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
@@ -1662,7 +1659,7 @@
 
     move-result-object v4
 
-    const v6, 0x7f1400b7
+    const v6, 0x7f1400b9
 
     invoke-virtual {v4, v6}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -1682,44 +1679,42 @@
 
     move-result v9
 
-    if-eqz v11, :cond_17
+    if-eqz p2, :cond_17
 
     iget-object v0, v1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    const/4 v1, 0x0
+    const/4 v5, 0x0
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->setEnabled(Z)V
+    invoke-virtual {v0, v5}, Landroid/view/View;->setEnabled(Z)V
 
     :cond_17
-    move-object/from16 v6, v19
+    move/from16 v11, p2
 
-    move/from16 v10, v18
+    move/from16 v10, v16
 
-    move/from16 v12, v17
+    move-object/from16 v6, v17
 
-    move-object/from16 v13, v16
+    move/from16 v12, v18
 
-    move-object/from16 v14, p2
+    move-object/from16 v13, v19
 
     invoke-static/range {v6 .. v14}, Lcom/android/camera/fragment/manually/adapter/ManuallyConfigAdapter;->f(Landroid/widget/ImageView;Landroid/widget/TextView;Landroid/widget/TextView;ZZZILandroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
     :cond_18
-    :goto_8
+    :goto_9
     return-void
-
-    nop
 
     :sswitch_data_0
     .sparse-switch
-        0x7f140b7b -> :sswitch_6
-        0x7f140be1 -> :sswitch_5
-        0x7f140c82 -> :sswitch_4
-        0x7f140ca5 -> :sswitch_3
-        0x7f140d5c -> :sswitch_3
-        0x7f140d5e -> :sswitch_3
-        0x7f140db1 -> :sswitch_2
-        0x7f140e11 -> :sswitch_1
-        0x7f140e48 -> :sswitch_0
+        0x7f140c57 -> :sswitch_6
+        0x7f140cc0 -> :sswitch_5
+        0x7f140d61 -> :sswitch_4
+        0x7f140d8a -> :sswitch_3
+        0x7f140e59 -> :sswitch_3
+        0x7f140e5b -> :sswitch_3
+        0x7f140eb0 -> :sswitch_2
+        0x7f140f27 -> :sswitch_1
+        0x7f140f67 -> :sswitch_0
     .end sparse-switch
 .end method
 
@@ -1730,7 +1725,7 @@
 
     const/4 p2, 0x0
 
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

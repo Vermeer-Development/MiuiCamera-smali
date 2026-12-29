@@ -13,7 +13,7 @@
 
 .field public c:Z
 
-.field public final d:LOh/b;
+.field public final d:LSh/b;
 
 
 # direct methods
@@ -24,15 +24,15 @@
 
     invoke-direct {p0, p1, p2, v0}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    sget-object v1, LCh/a$m;->ActionMenuItemView:[I
+    sget-object v1, LGh/a$m;->ActionMenuItemView:[I
 
-    sget v2, LCh/a$c;->actionButtonStyle:I
+    sget v2, LGh/a$c;->actionButtonStyle:I
 
     invoke-virtual {p1, p2, v1, v2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
-    sget v1, LCh/a$m;->ActionMenuItemView_largeFontAdaptationEnabled:I
+    sget v1, LGh/a$m;->ActionMenuItemView_largeFontAdaptationEnabled:I
 
     const/4 v2, 0x1
 
@@ -42,7 +42,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-static {p1}, LWh/k;->e(Landroid/content/Context;)I
+    invoke-static {p1}, Lai/k;->e(Landroid/content/Context;)I
 
     move-result p1
 
@@ -55,13 +55,13 @@
     :cond_0
     invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
-    new-instance p1, LOh/b;
+    new-instance p1, LSh/b;
 
-    invoke-direct {p1, p0}, LOh/b;-><init>(Landroid/widget/LinearLayout;)V
+    invoke-direct {p1, p0}, LSh/b;-><init>(Landroid/widget/LinearLayout;)V
 
-    iput-object p1, p0, Lmiuix/appcompat/internal/view/menu/action/ActionMenuItemView;->d:LOh/b;
+    iput-object p1, p0, Lmiuix/appcompat/internal/view/menu/action/ActionMenuItemView;->d:LSh/b;
 
-    invoke-virtual {p1, v0}, LOh/b;->b(Z)V
+    invoke-virtual {p1, v0}, LSh/b;->b(Z)V
 
     return-void
 .end method
@@ -111,9 +111,9 @@
 
     iget-object p1, p1, Lmiuix/appcompat/internal/view/menu/f;->g:Ljava/lang/CharSequence;
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/ActionMenuItemView;->d:LOh/b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/ActionMenuItemView;->d:LSh/b;
 
-    iget-object v0, p0, LOh/b;->d:Landroid/widget/LinearLayout;
+    iget-object v0, p0, LSh/b;->d:Landroid/widget/LinearLayout;
 
     if-eqz p1, :cond_1
 
@@ -128,11 +128,11 @@
     :cond_0
     invoke-virtual {v0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
-    iget-object p0, p0, LOh/b;->c:Landroid/widget/TextView;
+    iget-object p0, p0, LSh/b;->c:Landroid/widget/TextView;
 
     invoke-virtual {p0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
 
@@ -140,7 +140,6 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -157,9 +156,9 @@
 
     invoke-super {p0, p1}, Landroid/view/View;->onConfigurationChanged(Landroid/content/res/Configuration;)V
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/ActionMenuItemView;->d:LOh/b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/ActionMenuItemView;->d:LSh/b;
 
-    invoke-virtual {p0, p1}, LOh/b;->a(Landroid/content/res/Configuration;)V
+    invoke-virtual {p0, p1}, LSh/b;->a(Landroid/content/res/Configuration;)V
 
     return-void
 .end method
@@ -226,13 +225,13 @@
 
     invoke-super {p0, p1}, Landroid/view/View;->setEnabled(Z)V
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/ActionMenuItemView;->d:LOh/b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/ActionMenuItemView;->d:LSh/b;
 
-    iget-object v0, p0, LOh/b;->b:Landroid/widget/ImageView;
+    iget-object v0, p0, LSh/b;->b:Landroid/widget/ImageView;
 
     invoke-virtual {v0, p1}, Landroid/view/View;->setEnabled(Z)V
 
-    iget-object p0, p0, LOh/b;->c:Landroid/widget/TextView;
+    iget-object p0, p0, LSh/b;->c:Landroid/widget/TextView;
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setEnabled(Z)V
 
@@ -242,9 +241,9 @@
 .method public setIcon(Landroid/graphics/drawable/Drawable;)V
     .locals 1
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/ActionMenuItemView;->d:LOh/b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/ActionMenuItemView;->d:LSh/b;
 
-    iget-object p0, p0, LOh/b;->b:Landroid/widget/ImageView;
+    iget-object p0, p0, LSh/b;->b:Landroid/widget/ImageView;
 
     invoke-virtual {p0}, Landroid/widget/ImageView;->getDrawable()Landroid/graphics/drawable/Drawable;
 
@@ -269,9 +268,9 @@
 .method public setTitle(Ljava/lang/CharSequence;)V
     .locals 0
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/ActionMenuItemView;->d:LOh/b;
+    iget-object p0, p0, Lmiuix/appcompat/internal/view/menu/action/ActionMenuItemView;->d:LSh/b;
 
-    iget-object p0, p0, LOh/b;->c:Landroid/widget/TextView;
+    iget-object p0, p0, LSh/b;->c:Landroid/widget/TextView;
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 

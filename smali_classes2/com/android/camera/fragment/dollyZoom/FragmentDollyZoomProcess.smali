@@ -4,8 +4,8 @@
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
-.implements LV3/Y;
-.implements LV3/F;
+.implements LX3/Y;
+.implements LX3/F;
 .implements Lcom/android/camera/ui/m0;
 
 
@@ -38,9 +38,11 @@
 
 .field public c:Landroid/view/View;
 
+.field public c0:Z
+
 .field public d:Landroid/view/ViewGroup;
 
-.field public d0:Z
+.field public d0:I
 
 .field public e:Landroid/view/ViewGroup;
 
@@ -48,15 +50,13 @@
 
 .field public f:Landroid/view/ViewGroup;
 
-.field public f0:I
+.field public f0:Lr4/a;
 
 .field public g:Lcom/android/camera/ui/CameraSnapView;
 
-.field public g0:Lp4/a;
+.field public g0:Z
 
 .field public h:Landroid/widget/ImageView;
-
-.field public h0:Z
 
 .field public i:Landroid/widget/ImageView;
 
@@ -105,16 +105,16 @@
 
     const/4 v0, -0x1
 
-    iput v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->f0:I
+    iput v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->h0:Z
+    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Z
 
     return-void
 .end method
 
-.method public static synthetic Pd(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;LV3/p;)V
+.method public static synthetic Rd(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;LX3/p;)V
     .locals 1
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -125,13 +125,13 @@
 
     const/16 p0, 0xa
 
-    invoke-interface {p1, p0}, LV3/p;->onShutterButtonClick(I)Z
+    invoke-interface {p1, p0}, LX3/p;->onShutterButtonClick(I)Z
 
     :cond_0
     return-void
 .end method
 
-.method public static synthetic Wc(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;LV3/p;)V
+.method public static synthetic id(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;LX3/p;)V
     .locals 1
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -140,25 +140,25 @@
 
     if-ne p0, v0, :cond_0
 
-    invoke-interface {p1}, LV3/p;->onReviewDoneClicked()V
+    invoke-interface {p1}, LX3/p;->onReviewDoneClicked()V
 
     :cond_0
     return-void
 .end method
 
-.method public static synthetic fe(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;)V
+.method public static synthetic je(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;)V
     .locals 1
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v0, "showShareSheet onClick negative"
+    const-string v0, "showShareSheet onClick negative"
 
     invoke-static {p0, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
 
-.method public static me(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;Ljava/lang/String;)LE3/i;
+.method public static qe(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;Ljava/lang/String;)LG3/i;
     .locals 3
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -179,9 +179,9 @@
 
     move-result-object p1
 
-    new-instance v1, LE3/i;
+    new-instance v1, LG3/i;
 
-    invoke-direct {v1, p1}, LE3/i;-><init>(Landroid/graphics/Bitmap;)V
+    invoke-direct {v1, p1}, LG3/i;-><init>(Landroid/graphics/Bitmap;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -190,7 +190,7 @@
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_2
+    return-object v1
 
     :catch_0
     move-exception p1
@@ -225,22 +225,21 @@
 
     invoke-static {p0, v0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    new-instance v1, LE3/i;
+    new-instance p0, LG3/i;
 
-    const/4 p0, 0x0
+    const/4 p1, 0x0
 
-    invoke-direct {v1, p0}, LE3/i;-><init>(Landroid/graphics/Bitmap;)V
+    invoke-direct {p0, p1}, LG3/i;-><init>(Landroid/graphics/Bitmap;)V
 
-    :goto_2
-    return-object v1
+    return-object p0
 .end method
 
-.method public static synthetic vd(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;)V
+.method public static synthetic yd(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;)V
     .locals 1
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v0, "showExitConfirm onClick negative"
+    const-string v0, "showExitConfirm onClick negative"
 
     invoke-static {p0, v0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
@@ -249,38 +248,7 @@
 
 
 # virtual methods
-.method public final Ce()V
-    .locals 2
-
-    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Y:Z
-
-    if-eqz v0, :cond_0
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Z:Z
-
-    const/4 v0, 0x0
-
-    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Y:Z
-
-    iget-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->C:Lcom/android/camera/ui/TextureVideoView;
-
-    invoke-virtual {v1}, Lcom/android/camera/ui/TextureVideoView;->e()V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->H:Landroid/widget/ImageView;
-
-    invoke-virtual {v1, v0}, Landroid/widget/ImageView;->setVisibility(I)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->M:Landroid/widget/ImageView;
-
-    invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setVisibility(I)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final Cf()V
+.method public final Df()V
     .locals 6
 
     const/4 v0, 0x1
@@ -316,19 +284,19 @@
     move-result v3
 
     :cond_0
-    sget-boolean v4, Ls0/e;->n:Z
+    sget-boolean v4, Lu0/d;->n:Z
 
     const/4 v5, 0x0
 
     if-eqz v4, :cond_1
 
-    sget-boolean v4, LG7/b;->i:Z
+    sget-boolean v4, LI7/c;->i:Z
 
-    sget-object v4, LG7/b$b;->a:LG7/b;
+    sget-object v4, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v4
 
@@ -378,7 +346,7 @@
 
     invoke-virtual {v0, v3, v4}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
 
-    new-instance v1, LZ1/c;
+    new-instance v1, Lb2/b;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -391,106 +359,6 @@
     invoke-virtual {p0, v2}, Landroid/view/View;->setVisibility(I)V
 
     :cond_2
-    return-void
-.end method
-
-.method public final Df()V
-    .locals 10
-
-    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->h0:Z
-
-    if-eqz v0, :cond_0
-
-    return-void
-
-    :cond_0
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const/4 v1, 0x0
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    const-string/jumbo v3, "showExitConfirm"
-
-    invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual {p0, v1, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->uf(ZZ)V
-
-    sget-boolean v0, Ls0/e;->n:Z
-
-    if-eqz v0, :cond_1
-
-    :goto_0
-    move v3, v1
-
-    goto :goto_1
-
-    :cond_1
-    const/16 v1, 0x5a
-
-    goto :goto_0
-
-    :goto_1
-    new-instance v0, Lcom/android/camera/fragment/dialog/RotatableDialogFragment;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v5
-
-    new-instance v7, LA/o1;
-
-    const/16 v1, 0xb
-
-    invoke-direct {v7, p0, v1}, LA/o1;-><init>(Ljava/lang/Object;I)V
-
-    new-instance v8, LG1/c;
-
-    invoke-direct {v8, p0, v1}, LG1/c;-><init>(Ljava/lang/Object;I)V
-
-    new-instance v9, LA/B2;
-
-    const/16 v1, 0xa
-
-    invoke-direct {v9, p0, v1}, LA/B2;-><init>(Ljava/lang/Object;I)V
-
-    const/4 v6, 0x0
-
-    move-object v4, v0
-
-    invoke-direct/range {v4 .. v9}, Lcom/android/camera/fragment/dialog/RotatableDialogFragment;-><init>(Landroid/content/Context;Landroid/view/View;Ljava/lang/Runnable;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
-
-    const v6, 0x7f1407b0
-
-    const v7, 0x7f140fe2
-
-    const v4, 0x7f1407b1
-
-    const/4 v5, -0x1
-
-    move-object v2, v0
-
-    invoke-virtual/range {v2 .. v7}, Lcom/android/camera/fragment/dialog/RotatableDialogFragment;->X9(IIIII)V
-
-    new-instance v1, LV2/b;
-
-    const/4 v2, 0x1
-
-    invoke-direct {v1, v2, p0, v0}, LV2/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
-    invoke-virtual {v0, v1}, Lcom/android/camera/fragment/dialog/BaseDialogFragment;->setDismissCallback(Lcom/android/camera/fragment/dialog/BaseDialogFragment$a;)V
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getParentFragmentManager()Landroidx/fragment/app/FragmentManager;
-
-    move-result-object v1
-
-    const-string/jumbo v2, "tag_dialog_fragment_exit"
-
-    invoke-static {v1, v0, v2}, Ljc/z;->a(Landroidx/fragment/app/FragmentManager;Lcom/android/camera/fragment/dialog/RotatableDialogFragment;Ljava/lang/String;)V
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->h0:Z
-
     return-void
 .end method
 
@@ -513,7 +381,7 @@
 
     const-string v2, "onSaveFinish "
 
-    invoke-static {p1, v2}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v2}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -572,7 +440,7 @@
     :cond_2
     iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->o:Ljava/lang/String;
 
-    invoke-virtual {p0, p1, v3}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Kf(Ljava/lang/String;Z)V
+    invoke-virtual {p0, p1, v3}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Lf(Ljava/lang/String;Z)V
 
     :cond_3
     iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->l:Landroid/widget/ProgressBar;
@@ -587,212 +455,292 @@
 
     invoke-virtual {p1, v3}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Ff()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Gf()V
 
     return-void
 
     :cond_4
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Fe()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Je()V
 
     return-void
 .end method
 
-.method public final Fe()V
-    .locals 3
+.method public final Ef()V
+    .locals 10
 
+    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Z
+
+    if-eqz v0, :cond_0
+
+    return-void
+
+    :cond_0
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
     const/4 v1, 0x0
 
-    new-array v1, v1, [Ljava/lang/Object;
+    new-array v2, v1, [Ljava/lang/Object;
 
-    const-string v2, "resetToPreview"
+    const-string v3, "showExitConfirm"
 
-    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->l:Landroid/widget/ProgressBar;
+    invoke-virtual {p0, v1, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->wf(ZZ)V
 
-    if-eqz v0, :cond_0
+    sget-boolean v0, Lu0/d;->n:Z
 
-    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+    if-eqz v0, :cond_1
 
-    move-result v0
+    :goto_0
+    move v3, v1
 
-    if-nez v0, :cond_0
-
-    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->l:Landroid/widget/ProgressBar;
-
-    const/16 v1, 0x8
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    :cond_0
-    invoke-static {}, LV3/p;->impl()Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v1, LA3/r0;
-
-    const/4 v2, 0x7
-
-    invoke-direct {v1, p0, v2}, LA3/r0;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    return-void
-.end method
-
-.method public final Ff()V
-    .locals 11
-
-    const/4 v0, 0x0
-
-    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->m:Z
-
-    iget-boolean v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->r:Z
-
-    if-eqz v1, :cond_0
-
-    return-void
-
-    :cond_0
-    iget-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->p:Landroid/net/Uri;
-
-    const/4 v2, 0x1
-
-    invoke-static {v1, v2}, Ljc/a;->a(Landroid/net/Uri;Z)Landroid/content/Intent;
-
-    move-result-object v1
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v3
-
-    invoke-virtual {v3}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
-
-    move-result-object v6
-
-    const/high16 v3, 0x10000
-
-    invoke-virtual {v6, v1, v3}, Landroid/content/pm/PackageManager;->queryIntentActivities(Landroid/content/Intent;I)Ljava/util/List;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_7
-
-    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_1
-
-    goto/16 :goto_5
+    goto :goto_1
 
     :cond_1
-    iget-object v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->w:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v3
-
-    iget v3, v3, Landroid/view/ViewGroup$LayoutParams;->width:I
-
-    div-int/lit8 v9, v3, 0x4
-
-    iget-object v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->A:Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;
-
-    if-eqz v3, :cond_3
-
-    iget-object v3, v3, Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;->a:Ljava/util/List;
-
-    invoke-interface {v3}, Ljava/util/List;->size()I
-
-    move-result v3
-
-    invoke-interface {v1}, Ljava/util/List;->size()I
-
-    move-result v4
-
-    if-eq v3, v4, :cond_2
+    const/16 v1, 0x5a
 
     goto :goto_0
 
-    :cond_2
-    iget-object v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->A:Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;
-
-    iput-object v1, v3, Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;->a:Ljava/util/List;
-
-    invoke-virtual {v3}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
-
-    goto :goto_2
-
-    :cond_3
-    :goto_0
-    new-instance v3, Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;
+    :goto_1
+    new-instance v2, Lcom/android/camera/fragment/dialog/RotatableDialogFragment;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v5
 
-    move-object v4, v3
+    new-instance v7, LC/r1;
 
-    move-object v7, v1
+    const/16 v0, 0xc
 
-    move-object v8, p0
+    invoke-direct {v7, p0, v0}, LC/r1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct/range {v4 .. v9}, Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;-><init>(Landroid/content/Context;Landroid/content/pm/PackageManager;Ljava/util/List;Landroid/view/View$OnClickListener;I)V
+    new-instance v8, LC/w1;
 
-    iput-object v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->A:Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;
+    const/16 v0, 0xf
 
-    new-instance v3, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridLayoutManager;
+    invoke-direct {v8, p0, v0}, LC/w1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v3}, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridLayoutManager;-><init>()V
+    new-instance v9, LC/N;
 
-    new-instance v4, LZ1/f;
+    const/16 v0, 0xe
 
-    invoke-direct {v4, p0}, LZ1/f;-><init>(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;)V
+    invoke-direct {v9, p0, v0}, LC/N;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v4, v3, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridLayoutManager;->s:Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridLayoutManager$a;
+    const/4 v6, 0x0
 
-    invoke-interface {v1}, Ljava/util/List;->size()I
+    move-object v4, v2
+
+    invoke-direct/range {v4 .. v9}, Lcom/android/camera/fragment/dialog/RotatableDialogFragment;-><init>(Landroid/content/Context;Landroid/view/View;Ljava/lang/Runnable;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
+
+    const v6, 0x7f14087a
+
+    const v7, 0x7f141169
+
+    const v4, 0x7f14087b
+
+    const/4 v5, -0x1
+
+    invoke-virtual/range {v2 .. v7}, Lcom/android/camera/fragment/dialog/RotatableDialogFragment;->Ga(IIIII)V
+
+    new-instance v0, Lb2/c;
+
+    invoke-direct {v0, p0, v2}, Lb2/c;-><init>(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;Lcom/android/camera/fragment/dialog/RotatableDialogFragment;)V
+
+    invoke-virtual {v2, v0}, Lcom/android/camera/fragment/dialog/BaseDialogFragment;->setDismissCallback(Lcom/android/camera/fragment/dialog/BaseDialogFragment$a;)V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getParentFragmentManager()Landroidx/fragment/app/FragmentManager;
+
+    move-result-object v0
+
+    const-string v1, "tag_dialog_fragment_exit"
+
+    invoke-static {v0, v2, v1}, Llc/y;->a(Landroidx/fragment/app/FragmentManager;Lcom/android/camera/fragment/dialog/RotatableDialogFragment;Ljava/lang/String;)V
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Z
+
+    return-void
+.end method
+
+.method public final Ge()V
+    .locals 2
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Y:Z
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Z:Z
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Y:Z
+
+    iget-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->C:Lcom/android/camera/ui/TextureVideoView;
+
+    invoke-virtual {v1}, Lcom/android/camera/ui/TextureVideoView;->e()V
+
+    iget-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->H:Landroid/widget/ImageView;
+
+    invoke-virtual {v1, v0}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->M:Landroid/widget/ImageView;
+
+    invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final Gf()V
+    .locals 16
+
+    move-object/from16 v4, p0
+
+    const/4 v6, 0x0
+
+    iput-boolean v6, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->m:Z
+
+    iget-boolean v0, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->r:Z
+
+    if-eqz v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v0, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->p:Landroid/net/Uri;
+
+    const/4 v7, 0x1
+
+    invoke-static {v0, v7}, Llc/a;->a(Landroid/net/Uri;Z)Landroid/content/Intent;
+
+    move-result-object v0
+
+    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object v2
+
+    const/high16 v1, 0x10000
+
+    invoke-virtual {v2, v0, v1}, Landroid/content/pm/PackageManager;->queryIntentActivities(Landroid/content/Intent;I)Ljava/util/List;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_7
+
+    invoke-interface {v3}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    goto/16 :goto_5
+
+    :cond_1
+    iget-object v0, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->w:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    iget v0, v0, Landroid/view/ViewGroup$LayoutParams;->width:I
+
+    div-int/lit8 v5, v0, 0x4
+
+    iget-object v0, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->A:Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;
+
+    if-eqz v0, :cond_3
+
+    iget-object v0, v0, Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;->a:Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    invoke-interface {v3}, Ljava/util/List;->size()I
+
+    move-result v1
+
+    if-eq v0, v1, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    iget-object v0, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->A:Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;
+
+    iput-object v3, v0, Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;->a:Ljava/util/List;
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    goto :goto_2
+
+    :cond_3
+    :goto_0
+    new-instance v0, Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;
+
+    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-direct/range {v0 .. v5}, Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;-><init>(Landroid/content/Context;Landroid/content/pm/PackageManager;Ljava/util/List;Landroid/view/View$OnClickListener;I)V
+
+    iput-object v0, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->A:Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;
+
+    new-instance v0, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridLayoutManager;
+
+    invoke-direct {v0}, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridLayoutManager;-><init>()V
+
+    new-instance v1, Lb2/g;
+
+    invoke-direct {v1, v4}, Lb2/g;-><init>(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;)V
+
+    iput-object v1, v0, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridLayoutManager;->s:Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridLayoutManager$a;
+
+    invoke-interface {v3}, Ljava/util/List;->size()I
 
     move-result v1
 
     int-to-float v1, v1
 
-    const/high16 v4, 0x41000000    # 8.0f
+    const/high16 v2, 0x41000000    # 8.0f
 
-    div-float/2addr v1, v4
+    div-float/2addr v1, v2
 
-    float-to-double v4, v1
+    float-to-double v1, v1
 
-    invoke-static {v4, v5}, Ljava/lang/Math;->ceil(D)D
+    invoke-static {v1, v2}, Ljava/lang/Math;->ceil(D)D
 
-    move-result-wide v4
+    move-result-wide v1
 
-    double-to-int v1, v4
+    double-to-int v1, v1
 
-    iget-object v4, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->y:Lcom/xiaomi/microfilm/vlog/vv/page/PageIndicatorView;
+    iget-object v2, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->y:Lcom/xiaomi/microfilm/vlog/vv/page/PageIndicatorView;
 
-    invoke-virtual {v4, v1}, Lcom/xiaomi/microfilm/vlog/vv/page/PageIndicatorView;->a(I)V
+    invoke-virtual {v2, v1}, Lcom/xiaomi/microfilm/vlog/vv/page/PageIndicatorView;->a(I)V
 
-    if-gt v1, v2, :cond_4
+    if-gt v1, v7, :cond_4
 
-    iget-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->y:Lcom/xiaomi/microfilm/vlog/vv/page/PageIndicatorView;
+    iget-object v1, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->y:Lcom/xiaomi/microfilm/vlog/vv/page/PageIndicatorView;
 
-    const/16 v4, 0x8
+    const/16 v2, 0x8
 
-    invoke-virtual {v1, v4}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
 
     goto :goto_1
 
     :cond_4
-    iget-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->y:Lcom/xiaomi/microfilm/vlog/vv/page/PageIndicatorView;
+    iget-object v1, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->y:Lcom/xiaomi/microfilm/vlog/vv/page/PageIndicatorView;
 
-    invoke-virtual {v1, v0}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v1, v6}, Landroid/view/View;->setVisibility(I)V
 
     :goto_1
-    iget-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->x:Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridSnapHelper;
+    iget-object v1, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->x:Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridSnapHelper;
 
     if-nez v1, :cond_5
 
@@ -800,122 +748,120 @@
 
     invoke-direct {v1}, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridSnapHelper;-><init>()V
 
-    iput-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->x:Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridSnapHelper;
+    iput-object v1, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->x:Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridSnapHelper;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->w:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->w:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+    invoke-virtual {v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->x:Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridSnapHelper;
+    iget-object v0, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->x:Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridSnapHelper;
 
-    iget-object v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->w:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->w:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v1, v3}, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridSnapHelper;->attachToRecyclerView(Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-virtual {v0, v1}, Lcom/xiaomi/microfilm/vlog/vv/page/PagerGridSnapHelper;->attachToRecyclerView(Landroidx/recyclerview/widget/RecyclerView;)V
 
     :cond_5
-    iget-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->w:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v0, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->w:Landroidx/recyclerview/widget/RecyclerView;
 
-    iget-object v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->A:Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;
+    iget-object v1, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->A:Lcom/xiaomi/microfilm/vlog/vv/VVShareAdapter;
 
-    invoke-virtual {v1, v3}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
     :goto_2
-    sget-boolean v1, Ls0/e;->n:Z
+    sget-boolean v0, Lu0/d;->n:Z
 
-    if-eqz v1, :cond_6
+    if-eqz v0, :cond_6
 
     :goto_3
-    move v4, v0
+    move v9, v6
 
     goto :goto_4
 
     :cond_6
-    const/16 v0, 0x5a
+    const/16 v6, 0x5a
 
     goto :goto_3
 
     :goto_4
-    new-instance v0, Lcom/android/camera/fragment/dialog/RotatableDialogFragment;
+    new-instance v8, Lcom/android/camera/fragment/dialog/RotatableDialogFragment;
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v6
+    move-result-object v11
 
-    iget-object v7, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->u:Landroid/view/View;
+    iget-object v12, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->u:Landroid/view/View;
 
-    new-instance v9, LA/r0;
+    new-instance v14, LC/V;
 
-    const/16 v1, 0xf
+    const/16 v0, 0xb
 
-    invoke-direct {v9, p0, v1}, LA/r0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v14, v4, v0}, LC/V;-><init>(Ljava/lang/Object;I)V
 
-    new-instance v10, LA3/k2;
+    new-instance v15, LC/z1;
 
-    const/16 v1, 0xb
+    const/4 v0, 0x7
 
-    invoke-direct {v10, p0, v1}, LA3/k2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v15, v4, v0}, LC/z1;-><init>(Ljava/lang/Object;I)V
 
-    const/4 v8, 0x0
+    const/4 v13, 0x0
 
-    move-object v5, v0
+    move-object v10, v8
 
-    invoke-direct/range {v5 .. v10}, Lcom/android/camera/fragment/dialog/RotatableDialogFragment;-><init>(Landroid/content/Context;Landroid/view/View;Ljava/lang/Runnable;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
+    invoke-direct/range {v10 .. v15}, Lcom/android/camera/fragment/dialog/RotatableDialogFragment;-><init>(Landroid/content/Context;Landroid/view/View;Ljava/lang/Runnable;Ljava/lang/Runnable;Ljava/lang/Runnable;)V
 
-    const/4 v5, -0x1
+    const/4 v10, -0x1
 
-    const/4 v6, -0x1
+    const/4 v11, -0x1
 
-    const/4 v7, -0x1
+    const/4 v12, -0x1
 
-    const v8, 0x7f140fe2
+    const v13, 0x7f141169
 
-    move-object v3, v0
+    invoke-virtual/range {v8 .. v13}, Lcom/android/camera/fragment/dialog/RotatableDialogFragment;->Ga(IIIII)V
 
-    invoke-virtual/range {v3 .. v8}, Lcom/android/camera/fragment/dialog/RotatableDialogFragment;->X9(IIIII)V
+    new-instance v0, LAc/E;
 
-    new-instance v1, LAd/g;
+    const/4 v1, 0x2
 
-    const/4 v3, 0x2
+    invoke-direct {v0, v1, v4, v8}, LAc/E;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-direct {v1, v3, p0, v0}, LAd/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-virtual {v8, v0}, Lcom/android/camera/fragment/dialog/BaseDialogFragment;->setDismissCallback(Lcom/android/camera/fragment/dialog/BaseDialogFragment$a;)V
 
-    invoke-virtual {v0, v1}, Lcom/android/camera/fragment/dialog/BaseDialogFragment;->setDismissCallback(Lcom/android/camera/fragment/dialog/BaseDialogFragment$a;)V
+    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->getParentFragmentManager()Landroidx/fragment/app/FragmentManager;
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getParentFragmentManager()Landroidx/fragment/app/FragmentManager;
+    move-result-object v0
 
-    move-result-object v1
+    const-string v1, "tag_dialog_fragment_share"
 
-    const-string/jumbo v3, "tag_dialog_fragment_share"
+    invoke-static {v0, v8, v1}, Llc/y;->a(Landroidx/fragment/app/FragmentManager;Lcom/android/camera/fragment/dialog/RotatableDialogFragment;Ljava/lang/String;)V
 
-    invoke-static {v1, v0, v3}, Ljc/z;->a(Landroidx/fragment/app/FragmentManager;Lcom/android/camera/fragment/dialog/RotatableDialogFragment;Ljava/lang/String;)V
-
-    iput-boolean v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->h0:Z
+    iput-boolean v7, v4, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Z
 
     return-void
 
     :cond_7
     :goto_5
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+    iget-object v0, v4, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
     const-string v1, "no IntentActivities"
 
-    new-array v0, v0, [Ljava/lang/Object;
+    new-array v2, v6, [Ljava/lang/Object;
 
-    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public final Fh()V
+.method public final Gh()V
     .locals 6
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->c0:Z
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_7
 
-    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     const/4 v2, 0x2
 
@@ -926,7 +872,7 @@
     :cond_0
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v2, "showSaveAndGiveUp"
+    const-string v2, "showSaveAndGiveUp"
 
     new-array v3, v1, [Ljava/lang/Object;
 
@@ -944,20 +890,20 @@
 
     move-result v3
 
-    iput v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->f0:I
+    iput v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
 
     invoke-virtual {v0, v2}, Landroid/app/Activity;->setVolumeControlStream(I)V
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v3, "setVolumeControlStream 3"
+    const-string v3, "setVolumeControlStream 3"
 
     new-array v4, v1, [Ljava/lang/Object;
 
     invoke-static {v0, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_1
-    iput v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iput v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -967,7 +913,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -989,7 +935,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->j:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-static {v0}, LO/a;->d(Landroid/view/View;)V
+    invoke-static {v0}, LQ/a;->d(Landroid/view/View;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->j:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -1023,7 +969,7 @@
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->sf(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->uf(Z)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->i:Landroid/widget/ImageView;
 
@@ -1033,9 +979,9 @@
 
     if-eqz v2, :cond_2
 
-    new-instance v2, LO/a;
+    new-instance v2, LQ/a;
 
-    invoke-direct {v2, v0}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v2, v0}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {v2}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -1052,9 +998,9 @@
 
     if-eqz v2, :cond_3
 
-    new-instance v2, LO/a;
+    new-instance v2, LQ/a;
 
-    invoke-direct {v2, v0}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v2, v0}, LQ/a;-><init>(Landroid/view/View;)V
 
     invoke-static {v2}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -1063,25 +1009,25 @@
     invoke-virtual {v0}, Lio/reactivex/Completable;->subscribe()Lio/reactivex/disposables/Disposable;
 
     :cond_3
-    iput-boolean v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:Z
+    iput-boolean v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->c0:Z
 
     const/4 v0, 0x1
 
-    invoke-virtual {p0, v0, v0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->uf(ZZ)V
+    invoke-virtual {p0, v0, v0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->wf(ZZ)V
 
-    sget-object v1, LS3/g$a;->a:LS3/g;
+    sget-object v1, LU3/g$a;->a:LU3/g;
 
-    const-class v2, LV3/E;
+    const-class v2, LX3/E;
 
-    invoke-virtual {v1, v2}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {v1, v2}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
 
     move-result-object v1
 
-    check-cast v1, LV3/E;
+    check-cast v1, LX3/E;
 
     if-eqz v1, :cond_6
 
-    invoke-interface {v1}, LV3/E;->getSavePath()Ljava/lang/String;
+    invoke-interface {v1}, LX3/E;->getSavePath()Ljava/lang/String;
 
     move-result-object v2
 
@@ -1091,7 +1037,7 @@
 
     if-nez v3, :cond_5
 
-    invoke-static {v2}, Lq4/a;->a(Ljava/lang/String;)Z
+    invoke-static {v2}, Ls4/a;->a(Ljava/lang/String;)Z
 
     move-result v3
 
@@ -1104,9 +1050,11 @@
 
     move-result-object v3
 
-    new-instance v4, LZ1/a;
+    new-instance v4, Lb2/a;
 
-    invoke-direct {v4, p0}, LZ1/a;-><init>(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;)V
+    const/4 v5, 0x0
+
+    invoke-direct {v4, p0, v5}, Lb2/a;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v3, v4}, Lio/reactivex/Single;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Single;
 
@@ -1124,19 +1072,19 @@
 
     move-result-object v3
 
-    new-instance v4, LZ1/b;
+    new-instance v4, LC/j2;
 
-    const/4 v5, 0x0
+    const/4 v5, 0x3
 
-    invoke-direct {v4, p0, v5}, LZ1/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v4, p0, v5}, LC/j2;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v3, v4}, Lio/reactivex/Single;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
     :cond_5
     :goto_0
-    invoke-virtual {p0, v2, v0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Kf(Ljava/lang/String;Z)V
+    invoke-virtual {p0, v2, v0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Lf(Ljava/lang/String;Z)V
 
-    invoke-interface {v1, v0}, LV3/E;->setFinishProcessingState(Z)V
+    invoke-interface {v1, v0}, LX3/E;->setFinishProcessingState(Z)V
 
     :cond_6
     return-void
@@ -1154,7 +1102,52 @@
     return-void
 .end method
 
-.method public final Kf(Ljava/lang/String;Z)V
+.method public final Je()V
+    .locals 3
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const-string v2, "resetToPreview"
+
+    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->l:Landroid/widget/ProgressBar;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->l:Landroid/widget/ProgressBar;
+
+    const/16 v1, 0x8
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_0
+    invoke-static {}, LX3/p;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, LP0/f;
+
+    const/4 v2, 0x5
+
+    invoke-direct {v1, p0, v2}, LP0/f;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final Lf(Ljava/lang/String;Z)V
     .locals 2
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Y:Z
@@ -1189,18 +1182,10 @@
     return-void
 .end method
 
-.method public final M6(Lp4/a;)V
-    .locals 0
-
-    iput-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Lp4/a;
-
-    return-void
-.end method
-
-.method public final O6()Z
+.method public final Q6()Z
     .locals 1
 
-    iget p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     const/4 v0, 0x3
 
@@ -1208,35 +1193,34 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public final Y(IZ)V
+.method public final a0(IZ)V
     .locals 4
 
     const/4 p2, 0x1
 
-    const/4 v0, 0x0
+    const/4 v0, 0x2
 
-    const/4 v1, 0x2
+    const/4 v1, 0x0
 
-    iget v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     const/4 v3, 0x4
 
-    if-eq v2, v3, :cond_5
+    if-eq v2, v3, :cond_4
 
     const/4 v3, 0x3
 
-    if-eq v2, v3, :cond_5
+    if-eq v2, v3, :cond_4
 
-    if-eq v2, v1, :cond_5
+    if-eq v2, v0, :cond_4
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
 
@@ -1249,7 +1233,7 @@
     :cond_0
     const/4 v2, -0x1
 
-    if-ne p1, v2, :cond_3
+    if-ne p1, v2, :cond_2
 
     iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->s:Landroid/widget/TextView;
 
@@ -1257,21 +1241,21 @@
 
     move-result p1
 
-    if-nez p1, :cond_2
+    if-nez p1, :cond_4
 
-    sget-boolean p1, Ls0/e;->n:Z
+    sget-boolean p1, Lu0/d;->n:Z
 
     const/4 v2, 0x0
 
     if-eqz p1, :cond_1
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result p1
 
@@ -1287,15 +1271,15 @@
 
     int-to-float v3, v3
 
-    new-array v1, v1, [F
+    new-array v0, v0, [F
 
-    aput v2, v1, v0
+    aput v2, v0, v1
 
-    aput v3, v1, p2
+    aput v3, v0, p2
 
     const-string/jumbo p2, "translationY"
 
-    invoke-static {p1, p2, v1}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
+    invoke-static {p1, p2, v0}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
 
     move-result-object p1
 
@@ -1310,62 +1294,61 @@
 
     int-to-float v3, v3
 
-    new-array v1, v1, [F
+    new-array v0, v0, [F
 
-    aput v2, v1, v0
+    aput v2, v0, v1
 
-    aput v3, v1, p2
+    aput v3, v0, p2
 
     const-string/jumbo p2, "translationX"
 
-    invoke-static {p1, p2, v1}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
+    invoke-static {p1, p2, v0}, Landroid/animation/ObjectAnimator;->ofFloat(Ljava/lang/Object;Ljava/lang/String;[F)Landroid/animation/ObjectAnimator;
 
     move-result-object p1
 
     :goto_0
-    const-wide/16 v0, 0x258
+    const-wide/16 v2, 0x258
 
-    invoke-virtual {p1, v0, v1}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
+    invoke-virtual {p1, v2, v3}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
 
-    new-instance p2, LZ1/d;
+    new-instance p2, Lb2/d;
 
-    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p2, v1}, Lb2/d;-><init>(I)V
 
     invoke-virtual {p1, p2}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    new-instance p2, LZ1/e;
+    new-instance p2, Lb2/f;
 
-    invoke-direct {p2, p0}, LZ1/e;-><init>(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;)V
+    invoke-direct {p2, p0}, Lb2/f;-><init>(Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;)V
 
     invoke-virtual {p1, p2}, Landroid/animation/ObjectAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
     invoke-virtual {p1}, Landroid/animation/ObjectAnimator;->start()V
 
-    :cond_2
     return-void
 
-    :cond_3
+    :cond_2
     iget-object p2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->s:Landroid/widget/TextView;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v1
+    move-result-object v0
 
     const v2, 0x7f070668
 
-    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    move-result v1
+    move-result v0
 
-    int-to-float v1, v1
+    int-to-float v0, v0
 
-    invoke-virtual {p2, v0, v1}, Landroid/widget/TextView;->setTextSize(IF)V
+    invoke-virtual {p2, v1, v0}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -1383,7 +1366,7 @@
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v0, v1}, LY/d;->b(Landroid/graphics/drawable/Drawable;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, v1}, La0/d;->b(Landroid/graphics/drawable/Drawable;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p2
 
@@ -1391,16 +1374,16 @@
 
     invoke-virtual {v0, p2}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result p2
 
-    if-nez p2, :cond_4
+    if-nez p2, :cond_3
 
     goto :goto_1
 
-    :cond_4
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    :cond_3
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -1425,9 +1408,9 @@
 
     invoke-virtual {p2, p1}, Landroid/widget/TextView;->setText(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Cf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Df()V
 
-    :cond_5
+    :cond_4
     :goto_2
     return-void
 .end method
@@ -1443,19 +1426,19 @@
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v0, v1, v1, v1, v1}, LU1/c;->b(IZZZZ)LU1/c;
+    invoke-static {v0, v1, v1, v1, v1}, LW1/b;->b(IZZZZ)LW1/b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LU1/c;->a()V
+    invoke-virtual {v0}, LW1/b;->a()V
 
     iget-object v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {v2, v0}, Lcom/android/camera/ui/CameraSnapView;->t(LU1/c;)V
+    invoke-virtual {v2, v0}, Lcom/android/camera/ui/CameraSnapView;->t(LW1/b;)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_0
 
@@ -1467,7 +1450,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    const v2, 0x7f140043
+    const v2, 0x7f140045
 
     invoke-virtual {p0, v2}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1477,7 +1460,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    const v2, 0x7f140105
+    const v2, 0x7f140108
 
     invoke-virtual {p0, v2}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1518,7 +1501,7 @@
 
     invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     if-eqz v0, :cond_0
 
@@ -1541,29 +1524,29 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v1, v2, v1, v1}, LU1/c;->b(IZZZZ)LU1/c;
+    invoke-static {v0, v1, v2, v1, v1}, LW1/b;->b(IZZZZ)LW1/b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LU1/c;->a()V
+    invoke-virtual {v0}, LW1/b;->a()V
 
     const/16 v3, 0x3a98
 
-    invoke-virtual {v0, v3}, LU1/c;->d(I)V
+    invoke-virtual {v0, v3}, LW1/b;->d(I)V
 
     iget-object v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {v3, v0}, Lcom/android/camera/ui/CameraSnapView;->t(LU1/c;)V
+    invoke-virtual {v3, v0}, Lcom/android/camera/ui/CameraSnapView;->t(LW1/b;)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_1
 
     iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    const v3, 0x7f14010b
+    const v3, 0x7f14010e
 
     invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1580,7 +1563,7 @@
 
     if-eqz v0, :cond_5
 
-    invoke-static {v2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v3
 
@@ -1592,19 +1575,19 @@
 
     iget v0, v0, Lcom/android/camera/ActivityBase;->o:I
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result v5
 
     if-eqz v5, :cond_3
 
-    sget-boolean v5, LG7/b;->i:Z
+    sget-boolean v5, LI7/c;->i:Z
 
-    sget-object v5, LG7/b$b;->a:LG7/b;
+    sget-object v5, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v5
 
@@ -1685,7 +1668,7 @@
 
     const/4 v7, 0x2
 
-    invoke-static {v6, v5, v7, v3}, LFa/b;->b(IIII)I
+    invoke-static {v6, v5, v7, v3}, LC/g2;->c(IIII)I
 
     move-result v3
 
@@ -1734,7 +1717,7 @@
     invoke-static {v3, v0}, Landroidx/core/view/ViewCompat;->setRotation(Landroid/view/View;F)V
 
     :cond_5
-    iput v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iput v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -1744,7 +1727,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -1755,107 +1738,6 @@
     new-array v1, v1, [Ljava/lang/Object;
 
     invoke-static {v0, p0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public final c0(Z)V
-    .locals 4
-
-    iget-boolean p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:Z
-
-    const/4 v0, 0x0
-
-    if-nez p1, :cond_1
-
-    iget p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
-
-    const/4 v1, 0x1
-
-    if-eq p1, v1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string/jumbo v2, "stopCaptureToPreviewResult"
-
-    new-array v3, v0, [Ljava/lang/Object;
-
-    invoke-static {p1, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    const/4 p1, 0x2
-
-    iput p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
-
-    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    const-string/jumbo v3, "stopCaptureToPreviewResult mStatus = "
-
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
-
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    new-array v3, v0, [Ljava/lang/Object;
-
-    invoke-static {p1, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->s:Landroid/widget/TextView;
-
-    const/16 v2, 0x8
-
-    invoke-virtual {p1, v2}, Landroid/view/View;->setVisibility(I)V
-
-    sget-object p1, LS3/g$a;->a:LS3/g;
-
-    const-class v2, LV3/E;
-
-    invoke-virtual {p1, v2}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
-
-    move-result-object p1
-
-    new-instance v2, LX1/i;
-
-    const/4 v3, 0x2
-
-    invoke-direct {v2, v3}, LX1/i;-><init>(I)V
-
-    invoke-virtual {p1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    iput-boolean v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:Z
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Fh()V
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object p1
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
-
-    move-result p0
-
-    invoke-static {p0, v0, p1}, LA/b3;->b(IILandroidx/fragment/app/FragmentActivity;)V
-
-    return-void
-
-    :cond_1
-    :goto_0
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string/jumbo p1, "stopCaptureToPreviewResult ignore"
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -1881,7 +1763,7 @@
 .method public final canSnap()Z
     .locals 2
 
-    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     const/4 v1, 0x3
 
@@ -1899,19 +1781,18 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public final configFragmentData(LT/b;)V
+.method public final configFragmentData(LV/b;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/16 p0, 0xf1
 
@@ -1921,7 +1802,7 @@
 
     const/4 v0, 0x1
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
@@ -1943,15 +1824,116 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v1, v2, v1, v1}, LU1/c;->b(IZZZZ)LU1/c;
+    invoke-static {v0, v1, v2, v1, v1}, LW1/b;->b(IZZZZ)LW1/b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LU1/c;->a()V
+    invoke-virtual {v0}, LW1/b;->a()V
 
     iget-object p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/ui/CameraSnapView;->l(LU1/c;)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/ui/CameraSnapView;->l(LW1/b;)V
+
+    return-void
+.end method
+
+.method public final e0(Z)V
+    .locals 4
+
+    iget-boolean p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->c0:Z
+
+    const/4 v0, 0x0
+
+    if-nez p1, :cond_1
+
+    iget p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
+
+    const/4 v1, 0x1
+
+    if-eq p1, v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v2, "stopCaptureToPreviewResult"
+
+    new-array v3, v0, [Ljava/lang/Object;
+
+    invoke-static {p1, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    const/4 p1, 0x2
+
+    iput p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
+
+    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "stopCaptureToPreviewResult mStatus = "
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    new-array v3, v0, [Ljava/lang/Object;
+
+    invoke-static {p1, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->s:Landroid/widget/TextView;
+
+    const/16 v2, 0x8
+
+    invoke-virtual {p1, v2}, Landroid/view/View;->setVisibility(I)V
+
+    sget-object p1, LU3/g$a;->a:LU3/g;
+
+    const-class v2, LX3/E;
+
+    invoke-virtual {p1, v2}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object p1
+
+    new-instance v2, LA2/a;
+
+    const/16 v3, 0x1c
+
+    invoke-direct {v2, v3}, LA2/a;-><init>(I)V
+
+    invoke-virtual {p1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    iput-boolean v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->c0:Z
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Gh()V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+
+    move-result p0
+
+    invoke-static {p0, v0, p1}, LC/E2;->b(IILandroidx/fragment/app/FragmentActivity;)V
+
+    return-void
+
+    :cond_1
+    :goto_0
+    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string p1, "stopCaptureToPreviewResult ignore"
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -2087,7 +2069,7 @@
 
     move-result-object v3
 
-    const v4, 0x7f080698
+    const v4, 0x7f080699
 
     invoke-virtual {v3, v4}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -2109,7 +2091,7 @@
 
     move-result-object v3
 
-    const v4, 0x7f080722
+    const v4, 0x7f080723
 
     invoke-virtual {v3, v4}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -2145,7 +2127,7 @@
 
     iput-object v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->t:Landroid/view/View;
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result v1
 
@@ -2154,7 +2136,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -2195,7 +2177,7 @@
 
     invoke-virtual {v1, v2, v3}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -2213,7 +2195,7 @@
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v3, v4}, LY/d;->b(Landroid/graphics/drawable/Drawable;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v3, v4}, La0/d;->b(Landroid/graphics/drawable/Drawable;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v1
 
@@ -2277,9 +2259,9 @@
 
     move-result-object v3
 
-    const v4, 0x7f080706
+    const v4, 0x7f080707
 
-    const v5, 0x7f080707
+    const v5, 0x7f080708
 
     invoke-static {v4, v3, v5}, Lcom/android/camera/fragment/g;->d(ILandroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
@@ -2392,7 +2374,7 @@
 
     const v1, 0x3f7ae148    # 0.98f
 
-    invoke-static {v1, v5}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {v1, v5}, LO/h;->j(F[Landroid/view/View;)V
 
     iget-object v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->j:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -2400,7 +2382,7 @@
 
     aput-object v3, v0, v2
 
-    invoke-static {v1, v0}, LM/i;->j(F[Landroid/view/View;)V
+    invoke-static {v1, v0}, LO/h;->j(F[Landroid/view/View;)V
 
     const v0, 0x7f0b09fc
 
@@ -2507,7 +2489,7 @@
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v0}, Lf0/t0;->c(I)Lf0/t0;
+    invoke-static {v0}, Lh0/z0;->c(I)Lh0/z0;
 
     move-result-object v0
 
@@ -2515,75 +2497,75 @@
 
     const/4 v3, -0x1
 
-    invoke-static {v1, v3}, LGg/s;->g(II)I
+    invoke-static {v1, v3}, LC5/b;->o(II)I
 
     move-result v1
 
-    iput v1, v0, Lf0/t0;->e:I
+    iput v1, v0, Lh0/z0;->e:I
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v1}, LGg/s;->i(I)Z
+    invoke-static {v1}, LC5/b;->q(I)Z
 
     move-result v1
 
-    iput-boolean v1, v0, Lf0/t0;->d:Z
+    iput-boolean v1, v0, Lh0/z0;->d:Z
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v1}, LGg/s;->j(I)Z
+    invoke-static {v1}, LC5/b;->r(I)Z
 
     move-result v1
 
-    iput-boolean v1, v0, Lf0/t0;->f:Z
+    iput-boolean v1, v0, Lh0/z0;->f:Z
 
     const/4 v1, 0x1
 
-    iput v1, v0, Lf0/t0;->e:I
+    iput v1, v0, Lh0/z0;->e:I
 
     iget-object v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {v3, v0}, Lcom/android/camera/ui/CameraSnapView;->setParameters(Lf0/t0;)V
+    invoke-virtual {v3, v0}, Lcom/android/camera/ui/CameraSnapView;->setParameters(Lh0/z0;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v3, v0, Ll5/b;->c:Ll5/q;
+    iget-object v3, v0, Ln5/b;->c:Ln5/p;
 
-    iput v2, v3, Lh5/c;->e:I
+    iput v2, v3, Lj5/c;->e:I
 
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v3, v0, Ll5/b;->d:Ll5/v;
+    iget-object v3, v0, Ln5/b;->d:Ln5/u;
 
-    iput v2, v3, Lh5/c;->e:I
-
-    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
-
-    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
-
-    iget-object v3, v0, Ll5/b;->f:Ll5/o;
-
-    iput v2, v3, Lh5/c;->e:I
+    iput v2, v3, Lj5/c;->e:I
 
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
 
-    invoke-virtual {v0}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ll5/b;
+    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
+
+    iget-object v3, v0, Ln5/b;->f:Ln5/n;
+
+    iput v2, v3, Lj5/c;->e:I
+
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
+
+    invoke-virtual {v0}, Lcom/android/camera/ui/CameraSnapView;->getCameraSnapAnimateDrawable()Ln5/b;
 
     move-result-object v0
 
-    invoke-static {v0, v2, v2}, Lr5/c;->p(Ll5/b;ZZ)V
+    invoke-static {v0, v2, v2}, Lt5/c;->p(Ln5/b;ZZ)V
 
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->sf(Z)V
+    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->uf(Z)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->l:Landroid/widget/ProgressBar;
 
@@ -2632,27 +2614,27 @@
     :cond_0
     iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->s:Landroid/widget/TextView;
 
-    const v0, 0x7f1405c7
+    const v0, 0x7f140616
 
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Cf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Df()V
 
     :goto_0
-    invoke-static {}, LV3/h1;->a()LV3/h1;
+    invoke-static {}, LX3/h1;->a()LX3/h1;
 
     move-result-object p1
 
     if-eqz p1, :cond_1
 
-    invoke-interface {p1}, LV3/h1;->forceShowConfigMenu()V
+    invoke-interface {p1}, LX3/h1;->forceShowConfigMenu()V
 
     :cond_1
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->oe(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->se(Z)V
 
-    iput-boolean v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:Z
+    iput-boolean v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->c0:Z
 
-    invoke-virtual {p0, v1, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->uf(ZZ)V
+    invoke-virtual {p0, v1, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->wf(ZZ)V
 
     iget-boolean p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Y:Z
 
@@ -2680,7 +2662,7 @@
     invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
 
     :cond_3
-    iput v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iput v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -2693,10 +2675,65 @@
     return-void
 .end method
 
-.method public final mc()V
+.method public final kh(Lr4/a;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->f0:Lr4/a;
+
+    return-void
+.end method
+
+.method public final notifyAfterFrameAvailable(I)V
     .locals 2
 
-    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->notifyAfterFrameAvailable(I)V
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object p0
+
+    const-string p1, "first_show_dolly_zoom"
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, p1, v0}, Lga/a;->g(Ljava/lang/String;Z)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, Lb2/e;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lb2/e;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lga/a;->f()Lga/a;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, p1, v0}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
+
+    invoke-virtual {p0}, Lga/a;->b()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final oc()V
+    .locals 2
+
+    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     const/4 v1, 0x3
 
@@ -2708,85 +2745,7 @@
 
     const/4 v0, 0x2
 
-    iput v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
-
-    :cond_0
-    return-void
-.end method
-
-.method public final notifyAfterFrameAvailable(I)V
-    .locals 2
-
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->notifyAfterFrameAvailable(I)V
-
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object p0
-
-    const-string p1, "first_show_dolly_zoom"
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p0, p1, v0}, Lea/a;->g(Ljava/lang/String;Z)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance v0, LA/h1;
-
-    const/16 v1, 0x17
-
-    invoke-direct {v0, v1}, LA/h1;-><init>(I)V
-
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Lea/a;->f()Lea/a;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p0, p1, v0}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
-
-    invoke-virtual {p0}, Lea/a;->b()V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final oe(Z)V
-    .locals 2
-
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const/4 v0, 0x0
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    const-string v1, "enableUseGuideMenu"
-
-    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-static {}, LV3/h1;->a()LV3/h1;
-
-    move-result-object p0
-
-    if-eqz p0, :cond_0
-
-    const/16 v0, 0xb3
-
-    filled-new-array {v0}, [I
-
-    move-result-object v0
-
-    invoke-interface {p0, p1, v0}, LV3/h1;->enableTopBarItem(Z[I)V
+    iput v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     :cond_0
     return-void
@@ -2811,7 +2770,7 @@
 
     move-result-object p1
 
-    const-string/jumbo v1, "tag_dialog_fragment_exit"
+    const-string v1, "tag_dialog_fragment_exit"
 
     invoke-virtual {p1, v1}, Landroidx/fragment/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroidx/fragment/app/Fragment;
 
@@ -2825,9 +2784,9 @@
 
     invoke-virtual {p1}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
 
-    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->h0:Z
+    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Z
 
-    invoke-virtual {p0, v1, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->uf(ZZ)V
+    invoke-virtual {p0, v1, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->wf(ZZ)V
 
     move p1, v1
 
@@ -2854,7 +2813,7 @@
 
     move-result-object p1
 
-    const-string/jumbo v2, "tag_dialog_fragment_share"
+    const-string v2, "tag_dialog_fragment_share"
 
     invoke-virtual {p1, v2}, Landroidx/fragment/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroidx/fragment/app/Fragment;
 
@@ -2866,7 +2825,7 @@
 
     invoke-virtual {p1}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
 
-    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->h0:Z
+    iput-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Z
 
     return v1
 
@@ -2885,7 +2844,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -2899,7 +2858,7 @@
 
     invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     if-eqz v0, :cond_1
 
@@ -2915,17 +2874,16 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Df()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Ef()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Fe()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Je()V
 
-    :goto_0
     return-void
 .end method
 
@@ -2961,7 +2919,7 @@
 
     if-eq v0, v2, :cond_1
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->h0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Z
 
     if-eqz v0, :cond_1
 
@@ -3007,7 +2965,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v2, "tag_dialog_fragment_share"
+    const-string v2, "tag_dialog_fragment_share"
 
     invoke-virtual {v0, v2}, Landroidx/fragment/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroidx/fragment/app/Fragment;
 
@@ -3019,7 +2977,7 @@
 
     invoke-virtual {v0}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
 
-    iput-boolean v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->h0:Z
+    iput-boolean v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Z
 
     :cond_2
     invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
@@ -3044,14 +3002,14 @@
 
     const/4 v5, 0x1
 
-    invoke-static/range {v0 .. v5}, Ljc/a;->f(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;Landroid/net/Uri;Ljava/lang/String;Z)V
+    invoke-static/range {v0 .. v5}, Llc/a;->f(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;Landroid/net/Uri;Ljava/lang/String;Z)V
 
-    goto :goto_0
+    return-void
 
     :sswitch_1
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->re(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->ve(Z)V
 
-    goto :goto_0
+    return-void
 
     :sswitch_2
     iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->p:Landroid/net/Uri;
@@ -3062,16 +3020,16 @@
 
     if-eqz p1, :cond_3
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Ff()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Gf()V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iput-boolean v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->m:Z
 
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->re(Z)V
+    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->ve(Z)V
 
-    goto :goto_0
+    return-void
 
     :sswitch_3
     iget-boolean p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Z:Z
@@ -3121,22 +3079,22 @@
 
     invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :sswitch_4
     iget-boolean p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Z:Z
 
     if-nez p1, :cond_5
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Ce()V
-
-    goto :goto_0
-
-    :sswitch_5
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Df()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Ge()V
 
     :cond_5
     :goto_0
+    return-void
+
+    :sswitch_5
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Ef()V
+
     return-void
 
     :cond_6
@@ -3166,8 +3124,6 @@
     invoke-static {p1, p0, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
-
-    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -3269,7 +3225,7 @@
 
     move-result-object v2
 
-    const-string/jumbo v3, "tag_dialog_fragment_exit"
+    const-string v3, "tag_dialog_fragment_exit"
 
     invoke-virtual {v2, v3}, Landroidx/fragment/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroidx/fragment/app/Fragment;
 
@@ -3281,9 +3237,9 @@
 
     invoke-virtual {v2}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
 
-    iput-boolean v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->h0:Z
+    iput-boolean v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Z
 
-    invoke-virtual {p0, v0, v0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->uf(ZZ)V
+    invoke-virtual {p0, v0, v0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->wf(ZZ)V
 
     :cond_0
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -3298,7 +3254,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v2, "tag_dialog_fragment_share"
+    const-string v2, "tag_dialog_fragment_share"
 
     invoke-virtual {v0, v2}, Landroidx/fragment/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroidx/fragment/app/Fragment;
 
@@ -3310,23 +3266,23 @@
 
     invoke-virtual {v0}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
 
-    iput-boolean v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->h0:Z
+    iput-boolean v1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Z
 
     :cond_1
-    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     const/4 v1, 0x4
 
     if-ne v0, v1, :cond_2
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Fe()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Je()V
 
     :cond_2
     iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Z:Z
 
     if-nez v0, :cond_3
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Ce()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Ge()V
 
     :cond_3
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
@@ -3335,7 +3291,7 @@
 
     if-eqz v0, :cond_4
 
-    iget p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->f0:I
+    iget p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
 
     const/4 v1, -0x1
 
@@ -3358,7 +3314,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -3376,16 +3332,16 @@
 
     iput-boolean v2, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->r:Z
 
-    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     const/4 v1, 0x3
 
     if-ne v0, v1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result v0
 
@@ -3393,7 +3349,7 @@
 
     if-eqz v0, :cond_1
 
-    sget-boolean v0, Ls0/e;->n:Z
+    sget-boolean v0, Lu0/d;->n:Z
 
     if-eqz v0, :cond_2
 
@@ -3401,7 +3357,7 @@
     move v2, v3
 
     :cond_2
-    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
+    iget v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
 
     if-eq v0, v3, :cond_3
 
@@ -3410,21 +3366,22 @@
     invoke-virtual {p0, v2}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->k0(Z)V
 
     :cond_3
-    sget-object p0, LS3/g$a;->a:LS3/g;
+    sget-object p0, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/E;
+    const-class v0, LX3/E;
 
-    invoke-virtual {p0, v0}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {p0, v0}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
 
     move-result-object p0
 
-    check-cast p0, LV3/E;
+    check-cast p0, LX3/E;
 
     if-eqz p0, :cond_4
 
-    invoke-interface {p0}, LV3/E;->onFragmentResume()V
+    invoke-interface {p0}, LX3/E;->onFragmentResume()V
 
     :cond_4
+    :goto_0
     return-void
 .end method
 
@@ -3457,10 +3414,10 @@
 
     if-nez v0, :cond_0
 
-    goto/16 :goto_0
+    goto :goto_0
 
     :cond_0
-    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->h0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Z
 
     if-eqz v0, :cond_1
 
@@ -3472,7 +3429,7 @@
 
     invoke-static {p0, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
@@ -3483,32 +3440,32 @@
 
     if-nez v0, :cond_2
 
-    goto :goto_1
+    return-void
 
     :cond_2
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
     if-eqz v0, :cond_3
 
-    invoke-interface {v0}, Lcom/android/camera/module/M;->getUserEventMgr()Ls3/i;
+    invoke-interface {v0}, Lcom/android/camera/module/H;->getUserEventMgr()Lu3/j;
 
     move-result-object v2
 
-    invoke-interface {v2}, Ls3/i;->isIgnoreTouchEvent()Z
+    invoke-interface {v2}, Lu3/j;->isIgnoreTouchEvent()Z
 
     move-result v2
 
     if-eqz v2, :cond_3
 
-    invoke-interface {v0}, Lcom/android/camera/module/M;->getCameraManager()Ls3/j;
+    invoke-interface {v0}, Lcom/android/camera/module/H;->getCameraManager()Lu3/k;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/j;->K()Z
+    invoke-interface {v0}, Lu3/k;->K()Z
 
     move-result v0
 
@@ -3522,7 +3479,7 @@
 
     invoke-static {p0, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->j:Lcom/airbnb/lottie/LottieAnimationView;
@@ -3545,10 +3502,10 @@
 
     invoke-virtual {p0}, Landroid/view/View;->performClick()Z
 
-    goto :goto_1
+    return-void
 
     :cond_4
-    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->c0:Z
 
     if-eqz v0, :cond_5
 
@@ -3560,18 +3517,18 @@
 
     invoke-static {p0, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :cond_5
-    invoke-static {}, LV3/p;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/p;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LC3/c0;
+    new-instance v1, LC/w;
 
-    const/4 v2, 0x5
+    const/4 v2, 0x7
 
-    invoke-direct {v1, p0, v2}, LC3/c0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/w;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -3587,7 +3544,6 @@
 
     invoke-static {p0, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -3686,7 +3642,7 @@
 
     invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-boolean p3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:Z
+    iget-boolean p3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->c0:Z
 
     invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -3704,13 +3660,13 @@
 
     const/16 p2, 0xbd
 
-    if-ne p1, p2, :cond_0
+    if-ne p1, p2, :cond_1
 
-    iget-boolean p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->c0:Z
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_0
 
-    iput-boolean p3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:Z
+    iput-boolean p3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->c0:Z
 
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -3722,9 +3678,10 @@
 
     invoke-virtual {p0, p3}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->k0(Z)V
 
-    goto :goto_0
-
     :cond_0
+    return-void
+
+    :cond_1
     iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->s:Landroid/widget/TextView;
 
     const/16 p2, 0x8
@@ -3735,126 +3692,65 @@
 
     invoke-virtual {p0, p2}, Landroid/view/View;->setVisibility(I)V
 
-    :cond_1
-    :goto_0
     return-void
 .end method
 
-.method public final re(Z)V
-    .locals 4
-
-    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->a:Landroid/view/ViewGroup;
-
-    sget v1, LX/d;->a:I
-
-    int-to-long v1, v1
-
-    iget-object v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->b:Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess$a;
-
-    invoke-virtual {v0, v3, v1, v2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->p:Landroid/net/Uri;
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->o:Ljava/lang/String;
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Fe()V
-
-    return-void
-
-    :cond_0
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const/4 v1, 0x0
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    const-string v3, "onSaveButtonClick"
-
-    invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->m:Z
-
-    if-nez v0, :cond_1
-
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->oe(Z)V
-
-    :cond_1
-    const/16 v0, 0x8
-
-    if-eqz p1, :cond_2
-
-    iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->i:Landroid/widget/ImageView;
-
-    invoke-virtual {p1, v0}, Landroid/widget/ImageView;->setVisibility(I)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->l:Landroid/widget/ProgressBar;
-
-    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    goto :goto_0
-
-    :cond_2
-    const/4 p1, 0x4
-
-    iput p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->e0:I
-
-    iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->j:Lcom/airbnb/lottie/LottieAnimationView;
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
-
-    const/4 p1, 0x1
-
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->sf(Z)V
-
-    :goto_0
-    sget-object p0, LS3/g$a;->a:LS3/g;
-
-    const-class p1, LV3/E;
-
-    invoke-virtual {p0, p1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, LA/p;
-
-    const/16 v0, 0x1a
-
-    invoke-direct {p1, v0}, LA/p;-><init>(I)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    return-void
-.end method
-
-.method public final register(LS3/f;)V
-    .locals 1
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
-
-    const-class v0, LV3/F;
-
-    check-cast p1, LS3/g;
-
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
-
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
-
-    return-void
-.end method
-
-.method public final rg()Lp4/a;
+.method public final qg()Lr4/a;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g0:Lp4/a;
+    iget-object p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->f0:Lr4/a;
 
     return-object p0
 .end method
 
-.method public final sf(Z)V
+.method public final register(LU3/f;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
+
+    const-class v0, LX3/F;
+
+    check-cast p1, LU3/g;
+
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
+
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
+
+    return-void
+.end method
+
+.method public final se(Z)V
+    .locals 2
+
+    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const-string v1, "enableUseGuideMenu"
+
+    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-static {}, LX3/h1;->a()LX3/h1;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    const/16 v0, 0xb3
+
+    filled-new-array {v0}, [I
+
+    move-result-object v0
+
+    invoke-interface {p0, p1, v0}, LX3/h1;->enableTopBarItem(Z[I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final uf(Z)V
     .locals 8
 
     if-eqz p1, :cond_0
@@ -3899,7 +3795,7 @@
     invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     :cond_3
-    new-instance p1, Landroid/view/animation/RotateAnimation;
+    new-instance v1, Landroid/view/animation/RotateAnimation;
 
     const/4 v4, 0x1
 
@@ -3913,41 +3809,39 @@
 
     const/high16 v7, 0x3f000000    # 0.5f
 
-    move-object v1, p1
-
     invoke-direct/range {v1 .. v7}, Landroid/view/animation/RotateAnimation;-><init>(FFIFIF)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v0
+    move-result-object p1
 
-    const v1, 0x7f0c006f
+    const v0, 0x7f0c006f
 
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getInteger(I)I
+    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getInteger(I)I
 
-    move-result v0
+    move-result p1
 
-    int-to-long v0, v0
+    int-to-long v2, p1
 
-    invoke-virtual {p1, v0, v1}, Landroid/view/animation/Animation;->setDuration(J)V
+    invoke-virtual {v1, v2, v3}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    new-instance v0, Landroid/view/animation/LinearInterpolator;
+    new-instance p1, Landroid/view/animation/LinearInterpolator;
 
-    invoke-direct {v0}, Landroid/view/animation/LinearInterpolator;-><init>()V
+    invoke-direct {p1}, Landroid/view/animation/LinearInterpolator;-><init>()V
 
-    invoke-virtual {p1, v0}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
+    invoke-virtual {v1, p1}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
 
-    const/4 v0, 0x1
+    const/4 p1, 0x1
 
-    invoke-virtual {p1, v0}, Landroid/view/animation/Animation;->setRepeatMode(I)V
+    invoke-virtual {v1, p1}, Landroid/view/animation/Animation;->setRepeatMode(I)V
 
-    const/4 v0, -0x1
+    const/4 p1, -0x1
 
-    invoke-virtual {p1, v0}, Landroid/view/animation/Animation;->setRepeatCount(I)V
+    invoke-virtual {v1, p1}, Landroid/view/animation/Animation;->setRepeatCount(I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->k:Landroid/widget/ImageView;
+    iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->k:Landroid/widget/ImageView;
 
-    invoke-virtual {v0, p1}, Landroid/view/View;->setAnimation(Landroid/view/animation/Animation;)V
+    invoke-virtual {p1, v1}, Landroid/view/View;->setAnimation(Landroid/view/animation/Animation;)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->k:Landroid/widget/ImageView;
 
@@ -3955,7 +3849,7 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->k:Landroid/widget/ImageView;
@@ -3968,72 +3862,21 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
-.method public final uf(ZZ)V
-    .locals 3
-
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v1, "setSnapButtonEnable "
-
-    invoke-static {v1, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
-
-    move-result-object v1
-
-    const/4 v2, 0x0
-
-    new-array v2, v2, [Ljava/lang/Object;
-
-    invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
-
-    if-eqz v0, :cond_2
-
-    invoke-virtual {v0, p1}, Lcom/android/camera/ui/CameraSnapView;->setSnapClickEnable(Z)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
-
-    invoke-virtual {v0, p1}, Landroid/view/View;->setEnabled(Z)V
-
-    if-nez p1, :cond_0
-
-    if-eqz p2, :cond_2
-
-    :cond_0
-    iget-object p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
-
-    if-eqz p1, :cond_1
-
-    const/high16 p1, 0x3f800000    # 1.0f
-
-    goto :goto_0
-
-    :cond_1
-    const/high16 p1, 0x3f000000    # 0.5f
-
-    :goto_0
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
-
-    :cond_2
-    return-void
-.end method
-
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/F;
+    const-class v0, LX3/F;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
     return-void
 .end method
@@ -4063,9 +3906,9 @@
 
     check-cast v3, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    sget-boolean v4, Ls0/e;->n:Z
+    sget-boolean v4, Lu0/d;->n:Z
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result v5
 
@@ -4077,13 +3920,13 @@
 
     if-nez v5, :cond_0
 
-    invoke-static {}, Ls0/b;->v()I
+    invoke-static {}, Lu0/b;->v()I
 
     move-result v6
 
     invoke-virtual {v3, v6}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
 
-    invoke-static {}, Ls0/b;->u()I
+    invoke-static {}, Lu0/b;->u()I
 
     move-result v6
 
@@ -4098,19 +3941,19 @@
 
     check-cast v3, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-static {}, Ls0/b;->H()I
+    invoke-static {}, Lu0/b;->H()I
 
     move-result v6
 
     iput v6, v3, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v6
 
     iput v6, v3, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {v2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v3
 
@@ -4190,11 +4033,11 @@
 
     move-result v4
 
-    sget v6, Ls0/e;->g:I
+    sget v6, Lu0/d;->g:I
 
-    sget v7, Ls0/e;->f:I
+    sget v7, Lu0/d;->f:I
 
-    invoke-static {v7, v6, v0, v4}, LFa/b;->b(IIII)I
+    invoke-static {v7, v6, v0, v4}, LC/g2;->c(IIII)I
 
     move-result v4
 
@@ -4222,13 +4065,13 @@
 
     if-eqz v5, :cond_3
 
-    sget-boolean v5, LG7/b;->i:Z
+    sget-boolean v5, LI7/c;->i:Z
 
-    sget-object v5, LG7/b$b;->a:LG7/b;
+    sget-object v5, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v5
 
@@ -4244,19 +4087,19 @@
 
     invoke-virtual {v4, v5}, Landroid/view/View;->setBackgroundResource(I)V
 
-    invoke-static {}, Ls0/b;->C()I
+    invoke-static {}, Lu0/b;->C()I
 
     move-result v4
 
     iput v4, v3, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    invoke-static {}, Ls0/b;->B()I
+    invoke-static {}, Lu0/b;->B()I
 
     move-result v4
 
     invoke-virtual {v3, v4}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginEnd(I)V
 
-    sget v4, Ls0/e;->h:I
+    sget v4, Lu0/d;->h:I
 
     iget v5, v3, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
@@ -4288,7 +4131,7 @@
 
     invoke-virtual {p0, v3, v6}, Lcom/android/camera/fragment/BaseFragment;->alignSnapTop(I[Landroid/view/View;)V
 
-    sget-boolean v3, Ls0/e;->n:Z
+    sget-boolean v3, Lu0/d;->n:Z
 
     xor-int/2addr v3, v2
 
@@ -4312,7 +4155,7 @@
 
     invoke-static {v3, p2}, Lcom/android/camera/fragment/g;->f(Z[Landroid/view/View;)V
 
-    goto :goto_2
+    return-void
 
     :cond_3
     const/16 v5, 0x50
@@ -4325,13 +4168,13 @@
 
     invoke-virtual {v5, v6}, Landroid/view/View;->setBackgroundResource(I)V
 
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result v5
 
     iput v5, v3, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->h()I
+    invoke-static {}, Lu0/b;->h()I
 
     move-result v3
 
@@ -4347,13 +4190,13 @@
 
     iput v3, v4, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->j()I
+    invoke-static {}, Lu0/b;->j()I
 
     move-result v3
 
     iput v3, v4, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    invoke-static {}, Ls0/b;->h()I
+    invoke-static {}, Lu0/b;->h()I
 
     move-result v3
 
@@ -4369,17 +4212,17 @@
 
     iput v3, v4, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    invoke-static {}, Ls0/b;->f()Z
+    invoke-static {}, Lu0/b;->f()Z
 
     move-result v3
 
     if-eqz v3, :cond_4
 
-    sget-boolean v3, LG7/b;->i:Z
+    sget-boolean v3, LI7/c;->i:Z
 
-    sget-object v3, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v3}, LG7/b;->h0()V
+    invoke-virtual {v3}, LI7/c;->g0()V
 
     :cond_4
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
@@ -4392,7 +4235,7 @@
 
     aput-object v4, v5, v1
 
-    invoke-static {v3, v5}, Lr5/c;->d(Landroid/content/Context;[Landroid/view/View;)V
+    invoke-static {v3, v5}, Lt5/c;->d(Landroid/content/Context;[Landroid/view/View;)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -4408,7 +4251,7 @@
 
     aput-object v5, v6, v2
 
-    invoke-static {v3, v6}, Lr5/c;->e(Landroid/content/Context;[Landroid/view/View;)V
+    invoke-static {v3, v6}, Lt5/c;->e(Landroid/content/Context;[Landroid/view/View;)V
 
     iget-object v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->h:Landroid/widget/ImageView;
 
@@ -4430,6 +4273,145 @@
 
     invoke-static {v1, p2}, Lcom/android/camera/fragment/g;->f(Z[Landroid/view/View;)V
 
-    :goto_2
+    return-void
+.end method
+
+.method public final ve(Z)V
+    .locals 4
+
+    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->a:Landroid/view/ViewGroup;
+
+    sget v1, LZ/d;->a:I
+
+    int-to-long v1, v1
+
+    iget-object v3, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->b:Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess$a;
+
+    invoke-virtual {v0, v3, v1, v2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->p:Landroid/net/Uri;
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->o:Ljava/lang/String;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->Je()V
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    const-string v3, "onSaveButtonClick"
+
+    invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->m:Z
+
+    if-nez v0, :cond_1
+
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->se(Z)V
+
+    :cond_1
+    const/16 v0, 0x8
+
+    if-eqz p1, :cond_2
+
+    iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->i:Landroid/widget/ImageView;
+
+    invoke-virtual {p1, v0}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->l:Landroid/widget/ProgressBar;
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    goto :goto_0
+
+    :cond_2
+    const/4 p1, 0x4
+
+    iput p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->d0:I
+
+    iget-object p1, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->j:Lcom/airbnb/lottie/LottieAnimationView;
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
+
+    const/4 p1, 0x1
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->uf(Z)V
+
+    :goto_0
+    sget-object p0, LU3/g$a;->a:LU3/g;
+
+    const-class p1, LX3/E;
+
+    invoke-virtual {p0, p1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, LR/b;
+
+    const/4 v0, 0x4
+
+    invoke-direct {p1, v0}, LR/b;-><init>(I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final wf(ZZ)V
+    .locals 3
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v1, "setSnapButtonEnable "
+
+    invoke-static {v1, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    new-array v2, v2, [Ljava/lang/Object;
+
+    invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0, p1}, Lcom/android/camera/ui/CameraSnapView;->setSnapClickEnable(Z)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
+
+    invoke-virtual {v0, p1}, Landroid/view/View;->setEnabled(Z)V
+
+    if-nez p1, :cond_0
+
+    if-eqz p2, :cond_2
+
+    :cond_0
+    iget-object p0, p0, Lcom/android/camera/fragment/dollyZoom/FragmentDollyZoomProcess;->g:Lcom/android/camera/ui/CameraSnapView;
+
+    if-eqz p1, :cond_1
+
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    goto :goto_0
+
+    :cond_1
+    const/high16 p1, 0x3f000000    # 0.5f
+
+    :goto_0
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
+
+    :cond_2
     return-void
 .end method

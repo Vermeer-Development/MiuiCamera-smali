@@ -45,23 +45,21 @@
 
     sub-long v8, v0, p2
 
-    new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_common/zzmt;
-
-    move-object v2, v0
+    new-instance v2, Lcom/google/android/gms/internal/mlkit_vision_common/zzmt;
 
     move v3, p0
 
     move v4, p1
 
-    move/from16 v5, p6
-
     move v6, p4
 
     move/from16 v7, p5
+
+    move/from16 v5, p6
 
     move/from16 v10, p7
 
     invoke-direct/range {v2 .. v10}, Lcom/google/android/gms/internal/mlkit_vision_common/zzmt;-><init>(IIIIIJI)V
 
-    return-object v0
+    return-object v2
 .end method

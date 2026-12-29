@@ -93,9 +93,11 @@
 
     if-lt p2, v2, :cond_0
 
-    mul-int/lit8 v3, p2, 0x2
+    int-to-long v3, p2
 
-    int-to-long v3, v3
+    const-wide/16 v5, 0x2
+
+    mul-long/2addr v3, v5
 
     add-long v9, v3, v0
 
@@ -223,7 +225,7 @@
 
     int-to-long v2, p2
 
-    const-wide v4, -0x3c5a37a36834ced9L    # -7.8480313857871552E17
+    const-wide v4, -0x3c5a37a36834ced9L    # -7.848031385787155E17
 
     mul-long/2addr v2, v4
 
@@ -268,85 +270,87 @@
 .end method
 
 .method private static hashLength17to32([BII)J
-    .locals 17
+    .locals 16
 
     move-object/from16 v0, p0
 
-    mul-int/lit8 v1, p2, 0x2
+    move/from16 v1, p2
 
-    int-to-long v1, v1
+    int-to-long v2, v1
 
-    const-wide v3, -0x651e95c4d06fbfb1L    # -3.35749372464804E-179
+    const-wide/16 v4, 0x2
 
-    add-long v9, v1, v3
+    mul-long/2addr v2, v4
+
+    const-wide v4, -0x651e95c4d06fbfb1L    # -3.35749372464804E-179
+
+    add-long v10, v2, v4
 
     invoke-static/range {p0 .. p1}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    const-wide v5, -0x4b6d499041670d8dL    # -1.9079014105469082E-55
+    const-wide v6, -0x4b6d499041670d8dL    # -1.9079014105469082E-55
 
-    mul-long/2addr v1, v5
+    mul-long/2addr v2, v6
 
-    add-int/lit8 v5, p1, 0x8
+    add-int/lit8 v6, p1, 0x8
 
-    invoke-static {v0, v5}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+    invoke-static {v0, v6}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    move-result-wide v5
+    move-result-wide v6
 
-    add-int v7, p1, p2
+    add-int v1, p1, v1
 
-    add-int/lit8 v8, v7, -0x8
+    add-int/lit8 v8, v1, -0x8
 
     invoke-static {v0, v8}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    move-result-wide v11
+    move-result-wide v8
 
-    mul-long/2addr v11, v9
+    mul-long/2addr v8, v10
 
-    add-int/lit8 v7, v7, -0x10
+    add-int/lit8 v1, v1, -0x10
 
-    invoke-static {v0, v7}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+    invoke-static {v0, v1}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    move-result-wide v7
+    move-result-wide v0
 
-    mul-long/2addr v7, v3
+    mul-long/2addr v0, v4
 
-    add-long v13, v1, v5
+    add-long v12, v2, v6
 
-    const/16 v0, 0x2b
+    const/16 v14, 0x2b
 
-    invoke-static {v13, v14, v0}, Ljava/lang/Long;->rotateRight(JI)J
+    invoke-static {v12, v13, v14}, Ljava/lang/Long;->rotateRight(JI)J
 
-    move-result-wide v13
+    move-result-wide v12
 
-    const/16 v0, 0x1e
+    const/16 v14, 0x1e
 
-    invoke-static {v11, v12, v0}, Ljava/lang/Long;->rotateRight(JI)J
+    invoke-static {v8, v9, v14}, Ljava/lang/Long;->rotateRight(JI)J
 
-    move-result-wide v15
+    move-result-wide v14
 
-    add-long/2addr v15, v13
+    add-long/2addr v14, v12
 
-    add-long/2addr v7, v15
+    add-long/2addr v14, v0
 
-    add-long/2addr v5, v3
+    add-long/2addr v6, v4
 
     const/16 v0, 0x12
 
-    invoke-static {v5, v6, v0}, Ljava/lang/Long;->rotateRight(JI)J
+    invoke-static {v6, v7, v0}, Ljava/lang/Long;->rotateRight(JI)J
 
-    move-result-wide v3
+    move-result-wide v0
 
-    add-long/2addr v3, v1
+    add-long/2addr v0, v2
 
-    add-long v0, v3, v11
+    add-long/2addr v8, v0
 
-    move-wide v5, v7
+    move-wide v6, v14
 
-    move-wide v7, v0
-
-    invoke-static/range {v5 .. v10}, Lcom/google/common/hash/FarmHashFingerprint64;->hashLength16(JJJ)J
+    invoke-static/range {v6 .. v11}, Lcom/google/common/hash/FarmHashFingerprint64;->hashLength16(JJJ)J
 
     move-result-wide v0
 
@@ -358,149 +362,149 @@
 
     move-object/from16 v0, p0
 
-    mul-int/lit8 v1, p2, 0x2
+    move/from16 v1, p2
 
-    int-to-long v1, v1
+    int-to-long v2, v1
 
-    const-wide v3, -0x651e95c4d06fbfb1L    # -3.35749372464804E-179
+    const-wide/16 v4, 0x2
 
-    add-long/2addr v1, v3
+    mul-long/2addr v2, v4
+
+    const-wide v4, -0x651e95c4d06fbfb1L    # -3.35749372464804E-179
+
+    add-long v10, v2, v4
 
     invoke-static/range {p0 .. p1}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    move-result-wide v5
+    move-result-wide v2
 
-    mul-long v11, v5, v3
+    mul-long/2addr v2, v4
 
-    add-int/lit8 v5, p1, 0x8
+    add-int/lit8 v6, p1, 0x8
 
-    invoke-static {v0, v5}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+    invoke-static {v0, v6}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    move-result-wide v5
+    move-result-wide v6
 
-    add-int v13, p1, p2
+    add-int v1, p1, v1
 
-    add-int/lit8 v7, v13, -0x8
+    add-int/lit8 v8, v1, -0x8
 
-    invoke-static {v0, v7}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+    invoke-static {v0, v8}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    move-result-wide v7
+    move-result-wide v8
 
-    mul-long/2addr v7, v1
+    mul-long/2addr v8, v10
 
-    add-int/lit8 v9, v13, -0x10
+    add-int/lit8 v12, v1, -0x10
 
-    invoke-static {v0, v9}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+    invoke-static {v0, v12}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    move-result-wide v9
+    move-result-wide v12
 
-    mul-long/2addr v9, v3
+    mul-long/2addr v12, v4
 
-    add-long v14, v11, v5
+    add-long v14, v2, v6
 
-    const/16 v3, 0x2b
+    move-wide/from16 v16, v4
 
-    invoke-static {v14, v15, v3}, Ljava/lang/Long;->rotateRight(JI)J
+    const/16 v4, 0x2b
+
+    invoke-static {v14, v15, v4}, Ljava/lang/Long;->rotateRight(JI)J
 
     move-result-wide v14
 
-    const/16 v4, 0x1e
+    const/16 v5, 0x1e
 
-    invoke-static {v7, v8, v4}, Ljava/lang/Long;->rotateRight(JI)J
+    invoke-static {v8, v9, v5}, Ljava/lang/Long;->rotateRight(JI)J
 
     move-result-wide v18
 
     add-long v18, v18, v14
 
-    add-long v18, v18, v9
+    add-long v18, v18, v12
 
-    const-wide v9, -0x651e95c4d06fbfb1L    # -3.35749372464804E-179
+    add-long v6, v6, v16
 
-    add-long/2addr v5, v9
+    const/16 v12, 0x12
 
-    const/16 v14, 0x12
+    invoke-static {v6, v7, v12}, Ljava/lang/Long;->rotateRight(JI)J
 
-    invoke-static {v5, v6, v14}, Ljava/lang/Long;->rotateRight(JI)J
+    move-result-wide v6
 
-    move-result-wide v5
+    add-long/2addr v6, v2
 
-    add-long/2addr v5, v11
+    add-long/2addr v8, v6
 
-    add-long/2addr v7, v5
+    move-wide/from16 v6, v18
 
-    move-wide/from16 v5, v18
+    invoke-static/range {v6 .. v11}, Lcom/google/common/hash/FarmHashFingerprint64;->hashLength16(JJJ)J
 
-    move-wide v9, v1
+    move-result-wide v8
 
-    invoke-static/range {v5 .. v10}, Lcom/google/common/hash/FarmHashFingerprint64;->hashLength16(JJJ)J
+    add-int/lit8 v13, p1, 0x10
 
-    move-result-wide v5
+    invoke-static {v0, v13}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    add-int/lit8 v7, p1, 0x10
+    move-result-wide v13
 
-    invoke-static {v0, v7}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+    mul-long/2addr v13, v10
 
-    move-result-wide v7
-
-    mul-long/2addr v7, v1
-
-    add-int/lit8 v9, p1, 0x18
-
-    invoke-static {v0, v9}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
-
-    move-result-wide v9
-
-    add-int/lit8 v15, v13, -0x20
+    add-int/lit8 v15, p1, 0x18
 
     invoke-static {v0, v15}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
     move-result-wide v15
 
-    add-long v18, v18, v15
+    add-int/lit8 v12, v1, -0x20
 
-    mul-long v14, v18, v1
+    invoke-static {v0, v12}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    add-int/lit8 v13, v13, -0x18
+    move-result-wide v17
 
-    invoke-static {v0, v13}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+    add-long v18, v6, v17
 
-    move-result-wide v16
+    mul-long v6, v18, v10
 
-    add-long v5, v5, v16
+    add-int/lit8 v1, v1, -0x18
 
-    mul-long/2addr v5, v1
-
-    move-wide/from16 v16, v1
-
-    add-long v0, v7, v9
-
-    invoke-static {v0, v1, v3}, Ljava/lang/Long;->rotateRight(JI)J
+    invoke-static {v0, v1}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
     move-result-wide v0
 
-    invoke-static {v14, v15, v4}, Ljava/lang/Long;->rotateRight(JI)J
+    add-long/2addr v8, v0
 
-    move-result-wide v2
+    mul-long/2addr v8, v10
 
-    add-long/2addr v2, v0
+    add-long v0, v13, v15
 
-    add-long/2addr v5, v2
-
-    add-long/2addr v9, v11
-
-    const/16 v0, 0x12
-
-    invoke-static {v9, v10, v0}, Ljava/lang/Long;->rotateRight(JI)J
+    invoke-static {v0, v1, v4}, Ljava/lang/Long;->rotateRight(JI)J
 
     move-result-wide v0
 
-    add-long/2addr v0, v7
+    invoke-static {v6, v7, v5}, Ljava/lang/Long;->rotateRight(JI)J
 
-    add-long v7, v0, v14
+    move-result-wide v4
 
-    move-wide/from16 v9, v16
+    add-long/2addr v4, v0
 
-    invoke-static/range {v5 .. v10}, Lcom/google/common/hash/FarmHashFingerprint64;->hashLength16(JJJ)J
+    add-long/2addr v4, v8
+
+    add-long v0, v15, v2
+
+    const/16 v2, 0x12
+
+    invoke-static {v0, v1, v2}, Ljava/lang/Long;->rotateRight(JI)J
+
+    move-result-wide v0
+
+    add-long/2addr v0, v13
+
+    add-long v8, v0, v6
+
+    move-wide v6, v4
+
+    invoke-static/range {v6 .. v11}, Lcom/google/common/hash/FarmHashFingerprint64;->hashLength16(JJJ)J
 
     move-result-wide v0
 
@@ -508,359 +512,387 @@
 .end method
 
 .method private static hashLength65Plus([BII)J
-    .locals 26
+    .locals 32
 
-    move-object/from16 v7, p0
+    move-object/from16 v0, p0
 
-    const-wide v0, -0x6e6c7825ddf69423L    # -5.27643297140616E-224
+    const/16 v1, 0x51
 
-    invoke-static {v0, v1}, Lcom/google/common/hash/FarmHashFingerprint64;->shiftMix(J)J
+    int-to-long v1, v1
 
-    move-result-wide v0
+    const-wide v7, -0x4b6d499041670d8dL    # -1.9079014105469082E-55
 
-    const-wide v2, -0x651e95c4d06fbfb1L    # -3.35749372464804E-179
+    mul-long v3, v1, v7
 
-    mul-long/2addr v0, v2
+    const-wide/16 v5, 0x71
 
-    const/4 v2, 0x2
+    add-long/2addr v3, v5
 
-    new-array v8, v2, [J
+    const-wide v9, -0x651e95c4d06fbfb1L    # -3.35749372464804E-179
 
-    new-array v9, v2, [J
+    mul-long v11, v3, v9
 
-    const-wide v2, 0x1529cba0ca458ffL
+    add-long/2addr v11, v5
+
+    invoke-static {v11, v12}, Lcom/google/common/hash/FarmHashFingerprint64;->shiftMix(J)J
+
+    move-result-wide v5
+
+    mul-long/2addr v5, v9
+
+    const/4 v11, 0x2
+
+    move-wide v12, v5
+
+    new-array v6, v11, [J
+
+    new-array v11, v11, [J
+
+    mul-long/2addr v1, v9
 
     invoke-static/range {p0 .. p1}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    move-result-wide v4
+    move-result-wide v9
 
-    add-long/2addr v2, v4
+    add-long/2addr v1, v9
 
-    const/4 v10, 0x1
+    const/4 v9, 0x1
 
-    add-int/lit8 v4, p2, -0x1
+    add-int/lit8 v5, p2, -0x1
 
-    const/16 v5, 0x40
+    const/16 v10, 0x40
 
-    const/16 v11, 0x40
+    const/16 v14, 0x40
 
-    move/from16 v6, p1
+    move/from16 v15, p1
 
-    invoke-static {v4, v5, v11, v6}, LA/S;->c(IIII)I
+    invoke-static {v5, v10, v14, v15}, LM4/w;->c(IIII)I
 
-    move-result v12
+    move-result v10
 
-    and-int/lit8 v13, v4, 0x3f
+    and-int/lit8 v5, v5, 0x3f
 
-    add-int v14, v12, v13
+    add-int v16, v10, v5
 
-    add-int/lit8 v15, v14, -0x3f
+    add-int/lit8 v17, v16, -0x3f
 
-    const-wide v4, 0x226bb95b4e64b6d4L    # 7.104748899679321E-143
+    move-wide/from16 v18, v12
 
-    move/from16 v16, v6
+    move-wide v12, v3
+
+    move-wide v2, v1
+
+    move v1, v15
 
     :goto_0
-    add-long/2addr v2, v4
+    add-long/2addr v2, v12
 
-    const/16 v17, 0x0
+    const/4 v15, 0x0
 
-    aget-wide v18, v8, v17
+    aget-wide v20, v6, v15
 
-    add-long v2, v2, v18
+    add-long v2, v2, v20
 
-    add-int/lit8 v6, v16, 0x8
+    add-int/lit8 v4, v1, 0x8
 
-    invoke-static {v7, v6}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
-
-    move-result-wide v18
-
-    add-long v2, v2, v18
-
-    const/16 v6, 0x25
-
-    invoke-static {v2, v3, v6}, Ljava/lang/Long;->rotateRight(JI)J
-
-    move-result-wide v2
-
-    const-wide v18, -0x4b6d499041670d8dL    # -1.9079014105469082E-55
-
-    mul-long v2, v2, v18
-
-    aget-wide v20, v8, v10
-
-    add-long v4, v4, v20
-
-    add-int/lit8 v6, v16, 0x30
-
-    invoke-static {v7, v6}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+    invoke-static {v0, v4}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
     move-result-wide v20
 
-    add-long v4, v4, v20
+    add-long v2, v2, v20
 
-    const/16 v6, 0x2a
-
-    invoke-static {v4, v5, v6}, Ljava/lang/Long;->rotateRight(JI)J
-
-    move-result-wide v4
-
-    mul-long v4, v4, v18
-
-    aget-wide v20, v9, v10
-
-    xor-long v20, v2, v20
-
-    aget-wide v2, v8, v17
-
-    add-int/lit8 v6, v16, 0x28
-
-    invoke-static {v7, v6}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
-
-    move-result-wide v22
-
-    add-long v2, v2, v22
-
-    add-long v22, v2, v4
-
-    aget-wide v2, v9, v17
-
-    add-long/2addr v0, v2
-
-    const/16 v6, 0x21
-
-    invoke-static {v0, v1, v6}, Ljava/lang/Long;->rotateRight(JI)J
-
-    move-result-wide v0
-
-    mul-long v24, v0, v18
-
-    aget-wide v0, v8, v10
-
-    mul-long v2, v0, v18
-
-    aget-wide v0, v9, v17
-
-    add-long v4, v20, v0
-
-    move-object/from16 v0, p0
-
-    move/from16 v1, v16
-
-    move-object v6, v8
-
-    invoke-static/range {v0 .. v6}, Lcom/google/common/hash/FarmHashFingerprint64;->weakHashLength32WithSeeds([BIJJ[J)V
-
-    add-int/lit8 v1, v16, 0x20
-
-    aget-wide v2, v9, v10
-
-    add-long v2, v24, v2
-
-    add-int/lit8 v0, v16, 0x10
-
-    invoke-static {v7, v0}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
-
-    move-result-wide v4
-
-    add-long v4, v22, v4
-
-    move-object/from16 v0, p0
-
-    move-object v6, v9
-
-    invoke-static/range {v0 .. v6}, Lcom/google/common/hash/FarmHashFingerprint64;->weakHashLength32WithSeeds([BIJJ[J)V
-
-    add-int/lit8 v0, v16, 0x40
-
-    if-ne v0, v12, :cond_0
-
-    const-wide/16 v0, 0xff
-
-    and-long v0, v20, v0
-
-    shl-long/2addr v0, v10
-
-    add-long v11, v0, v18
-
-    aget-wide v0, v9, v17
-
-    int-to-long v2, v13
-
-    add-long/2addr v0, v2
-
-    aput-wide v0, v9, v17
-
-    aget-wide v2, v8, v17
-
-    add-long/2addr v2, v0
-
-    aput-wide v2, v8, v17
-
-    aget-wide v0, v9, v17
-
-    add-long/2addr v0, v2
-
-    aput-wide v0, v9, v17
-
-    add-long v24, v24, v22
-
-    aget-wide v0, v8, v17
-
-    add-long v24, v24, v0
-
-    add-int/lit8 v0, v14, -0x37
-
-    invoke-static {v7, v0}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
-
-    move-result-wide v0
-
-    add-long v0, v24, v0
-
-    const/16 v2, 0x25
-
-    invoke-static {v0, v1, v2}, Ljava/lang/Long;->rotateRight(JI)J
-
-    move-result-wide v0
-
-    mul-long/2addr v0, v11
-
-    aget-wide v2, v8, v10
-
-    add-long v22, v22, v2
-
-    add-int/lit8 v2, v14, -0xf
-
-    invoke-static {v7, v2}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
-
-    move-result-wide v2
-
-    add-long v2, v22, v2
-
-    const/16 v4, 0x2a
+    const/16 v4, 0x25
 
     invoke-static {v2, v3, v4}, Ljava/lang/Long;->rotateRight(JI)J
 
     move-result-wide v2
 
-    mul-long/2addr v2, v11
+    mul-long/2addr v2, v7
 
-    aget-wide v4, v9, v10
+    aget-wide v20, v6, v9
 
-    const-wide/16 v18, 0x9
+    add-long v12, v12, v20
 
-    mul-long v4, v4, v18
+    add-int/lit8 v4, v1, 0x30
 
-    xor-long v22, v0, v4
+    invoke-static {v0, v4}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    aget-wide v0, v8, v17
+    move-result-wide v20
 
-    mul-long v0, v0, v18
+    add-long v12, v12, v20
 
-    add-int/lit8 v4, v14, -0x17
+    const/16 v4, 0x2a
 
-    invoke-static {v7, v4}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+    invoke-static {v12, v13, v4}, Ljava/lang/Long;->rotateRight(JI)J
 
-    move-result-wide v4
+    move-result-wide v12
 
-    add-long/2addr v0, v4
+    mul-long/2addr v12, v7
 
-    add-long v18, v0, v2
+    aget-wide v20, v11, v9
 
-    aget-wide v0, v9, v17
+    xor-long v20, v2, v20
 
-    add-long v0, v20, v0
+    aget-wide v2, v6, v15
 
-    const/16 v2, 0x21
+    add-int/lit8 v4, v1, 0x28
 
-    invoke-static {v0, v1, v2}, Ljava/lang/Long;->rotateRight(JI)J
+    invoke-static {v0, v4}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
 
-    move-result-wide v0
+    move-result-wide v22
 
-    mul-long v20, v0, v11
+    add-long v2, v2, v22
 
-    aget-wide v0, v8, v10
+    add-long/2addr v12, v2
 
-    mul-long v2, v0, v11
+    aget-wide v2, v11, v15
 
-    aget-wide v0, v9, v17
+    add-long v2, v18, v2
 
-    add-long v4, v22, v0
+    const/16 v4, 0x21
 
-    move-object/from16 v0, p0
-
-    move v1, v15
-
-    move-object v6, v8
-
-    invoke-static/range {v0 .. v6}, Lcom/google/common/hash/FarmHashFingerprint64;->weakHashLength32WithSeeds([BIJJ[J)V
-
-    add-int/lit8 v1, v14, -0x1f
-
-    aget-wide v2, v9, v10
-
-    add-long v2, v20, v2
-
-    add-int/lit8 v14, v14, -0x2f
-
-    invoke-static {v7, v14}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
-
-    move-result-wide v4
-
-    add-long v4, v18, v4
-
-    move-object v6, v9
-
-    invoke-static/range {v0 .. v6}, Lcom/google/common/hash/FarmHashFingerprint64;->weakHashLength32WithSeeds([BIJJ[J)V
-
-    aget-wide v2, v8, v17
-
-    aget-wide v4, v9, v17
-
-    move-wide v6, v11
-
-    invoke-static/range {v2 .. v7}, Lcom/google/common/hash/FarmHashFingerprint64;->hashLength16(JJJ)J
-
-    move-result-wide v0
-
-    invoke-static/range {v18 .. v19}, Lcom/google/common/hash/FarmHashFingerprint64;->shiftMix(J)J
+    invoke-static {v2, v3, v4}, Ljava/lang/Long;->rotateRight(JI)J
 
     move-result-wide v2
 
-    const-wide v4, -0x3c5a37a36834ced9L    # -7.8480313857871552E17
+    mul-long v18, v2, v7
+
+    aget-wide v2, v6, v9
+
+    mul-long/2addr v2, v7
+
+    aget-wide v22, v11, v15
+
+    add-long v22, v20, v22
+
+    move-wide/from16 v24, v7
+
+    move/from16 p2, v14
+
+    const/16 v8, 0x25
+
+    move v14, v4
+
+    move v7, v5
+
+    move-wide/from16 v4, v22
+
+    move/from16 v22, v9
+
+    const/16 v9, 0x2a
+
+    invoke-static/range {v0 .. v6}, Lcom/google/common/hash/FarmHashFingerprint64;->weakHashLength32WithSeeds([BIJJ[J)V
+
+    move/from16 v26, v1
+
+    move-object/from16 v23, v6
+
+    add-int/lit8 v1, v26, 0x20
+
+    aget-wide v2, v11, v22
+
+    add-long v2, v18, v2
+
+    add-int/lit8 v4, v26, 0x10
+
+    invoke-static {v0, v4}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+
+    move-result-wide v4
+
+    add-long/2addr v4, v12
+
+    move-object v6, v11
+
+    invoke-static/range {v0 .. v6}, Lcom/google/common/hash/FarmHashFingerprint64;->weakHashLength32WithSeeds([BIJJ[J)V
+
+    add-int/lit8 v1, v26, 0x40
+
+    if-ne v1, v10, :cond_0
+
+    const-wide/16 v1, 0xff
+
+    and-long v1, v20, v1
+
+    shl-long v1, v1, v22
+
+    add-long v30, v1, v24
+
+    aget-wide v1, v11, v15
+
+    int-to-long v3, v7
+
+    add-long/2addr v1, v3
+
+    aput-wide v1, v11, v15
+
+    aget-wide v3, v23, v15
+
+    add-long/2addr v3, v1
+
+    aput-wide v3, v23, v15
+
+    aget-wide v1, v11, v15
+
+    add-long/2addr v1, v3
+
+    aput-wide v1, v11, v15
+
+    add-long v18, v18, v12
+
+    aget-wide v1, v23, v15
+
+    add-long v18, v18, v1
+
+    add-int/lit8 v1, v16, -0x37
+
+    invoke-static {v0, v1}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+
+    move-result-wide v1
+
+    add-long v1, v18, v1
+
+    invoke-static {v1, v2, v8}, Ljava/lang/Long;->rotateRight(JI)J
+
+    move-result-wide v1
+
+    mul-long v1, v1, v30
+
+    aget-wide v3, v23, v22
+
+    add-long/2addr v12, v3
+
+    add-int/lit8 v3, v16, -0xf
+
+    invoke-static {v0, v3}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+
+    move-result-wide v3
+
+    add-long/2addr v12, v3
+
+    invoke-static {v12, v13, v9}, Ljava/lang/Long;->rotateRight(JI)J
+
+    move-result-wide v3
+
+    mul-long v3, v3, v30
+
+    aget-wide v5, v11, v22
+
+    const-wide/16 v7, 0x9
+
+    mul-long/2addr v5, v7
+
+    xor-long v9, v1, v5
+
+    aget-wide v1, v23, v15
+
+    mul-long/2addr v1, v7
+
+    add-int/lit8 v5, v16, -0x17
+
+    invoke-static {v0, v5}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+
+    move-result-wide v5
+
+    add-long/2addr v1, v5
+
+    add-long v7, v1, v3
+
+    aget-wide v1, v11, v15
+
+    add-long v1, v20, v1
+
+    invoke-static {v1, v2, v14}, Ljava/lang/Long;->rotateRight(JI)J
+
+    move-result-wide v1
+
+    mul-long v12, v1, v30
+
+    aget-wide v1, v23, v22
+
+    mul-long v2, v1, v30
+
+    aget-wide v4, v11, v15
+
+    add-long/2addr v4, v9
+
+    move/from16 v1, v17
+
+    move-object/from16 v6, v23
+
+    invoke-static/range {v0 .. v6}, Lcom/google/common/hash/FarmHashFingerprint64;->weakHashLength32WithSeeds([BIJJ[J)V
+
+    add-int/lit8 v1, v16, -0x1f
+
+    aget-wide v2, v11, v22
+
+    add-long/2addr v2, v12
+
+    add-int/lit8 v4, v16, -0x2f
+
+    invoke-static {v0, v4}, Lcom/google/common/hash/LittleEndianByteArray;->load64([BI)J
+
+    move-result-wide v4
+
+    add-long/2addr v4, v7
+
+    move-object v6, v11
+
+    invoke-static/range {v0 .. v6}, Lcom/google/common/hash/FarmHashFingerprint64;->weakHashLength32WithSeeds([BIJJ[J)V
+
+    aget-wide v26, v23, v15
+
+    aget-wide v28, v6, v15
+
+    invoke-static/range {v26 .. v31}, Lcom/google/common/hash/FarmHashFingerprint64;->hashLength16(JJJ)J
+
+    move-result-wide v0
+
+    invoke-static {v7, v8}, Lcom/google/common/hash/FarmHashFingerprint64;->shiftMix(J)J
+
+    move-result-wide v2
+
+    const-wide v4, -0x3c5a37a36834ced9L    # -7.848031385787155E17
 
     mul-long/2addr v2, v4
 
     add-long/2addr v2, v0
 
-    add-long v0, v2, v22
+    add-long/2addr v2, v9
 
-    aget-wide v2, v8, v10
+    aget-wide v26, v23, v22
 
-    aget-wide v4, v9, v10
+    aget-wide v28, v6, v22
 
-    invoke-static/range {v2 .. v7}, Lcom/google/common/hash/FarmHashFingerprint64;->hashLength16(JJJ)J
+    invoke-static/range {v26 .. v31}, Lcom/google/common/hash/FarmHashFingerprint64;->hashLength16(JJJ)J
 
-    move-result-wide v2
+    move-result-wide v0
 
-    add-long v4, v2, v20
+    add-long v28, v0, v12
 
-    move-wide v2, v0
+    move-wide/from16 v26, v2
 
-    invoke-static/range {v2 .. v7}, Lcom/google/common/hash/FarmHashFingerprint64;->hashLength16(JJJ)J
+    invoke-static/range {v26 .. v31}, Lcom/google/common/hash/FarmHashFingerprint64;->hashLength16(JJJ)J
 
     move-result-wide v0
 
     return-wide v0
 
     :cond_0
-    move/from16 v16, v0
+    move-object/from16 v0, p0
 
-    move-wide/from16 v0, v20
+    move/from16 v14, p2
 
-    move-wide/from16 v4, v22
+    move v5, v7
 
-    move-wide/from16 v2, v24
+    move-wide/from16 v2, v18
+
+    move-wide/from16 v18, v20
+
+    move/from16 v9, v22
+
+    move-object/from16 v6, v23
+
+    move-wide/from16 v7, v24
 
     goto/16 :goto_0
 .end method

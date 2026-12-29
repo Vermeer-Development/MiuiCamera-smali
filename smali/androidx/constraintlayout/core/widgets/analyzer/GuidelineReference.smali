@@ -198,7 +198,7 @@
 
     invoke-direct {p0, v0}, Landroidx/constraintlayout/core/widgets/analyzer/GuidelineReference;->addDependency(Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;)V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_2
     if-eq v1, v3, :cond_3
@@ -324,7 +324,6 @@
 
     invoke-direct {p0, v0}, Landroidx/constraintlayout/core/widgets/analyzer/GuidelineReference;->addDependency(Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -351,7 +350,7 @@
 
     invoke-virtual {v0, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setX(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->widget:Landroidx/constraintlayout/core/widgets/ConstraintWidget;
@@ -362,7 +361,6 @@
 
     invoke-virtual {v0, p0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->setY(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -409,13 +407,14 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-boolean v0, p1, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->resolved:Z
 
     if-eqz v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1

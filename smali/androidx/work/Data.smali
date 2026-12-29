@@ -92,7 +92,7 @@
         "Lkotlin/Function1;",
         "constructor",
         "getTypedArray",
-        "(Ljava/lang/String;Lzf/p;)Ljava/lang/Object;",
+        "(Ljava/lang/String;LCf/p;)Ljava/lang/Object;",
         "Ljava/util/Map;",
         "getKeyValueMap",
         "()Ljava/util/Map;",
@@ -202,7 +202,7 @@
 .method public constructor <init>(Landroidx/work/Data;)V
     .locals 1
 
-    const-string v0, "other"
+    const-string/jumbo v0, "other"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -294,7 +294,7 @@
     throw p0
 .end method
 
-.method private final getTypedArray(Ljava/lang/String;Lzf/p;)Ljava/lang/Object;
+.method private final getTypedArray(Ljava/lang/String;LCf/p;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -304,11 +304,11 @@
             "Ljava/lang/Object;",
             ">(",
             "Ljava/lang/String;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Ljava/lang/Integer;",
             "-",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/lang/Integer;",
             "+TT;>;+TTArray;>;)TTArray;"
@@ -486,7 +486,7 @@
 
     check-cast v3, [Ljava/lang/Object;
 
-    invoke-static {v5, v3}, LFg/C;->c([Ljava/lang/Object;[Ljava/lang/Object;)Z
+    invoke-static {v5, v3}, LIg/u;->i([Ljava/lang/Object;[Ljava/lang/Object;)Z
 
     move-result v3
 
@@ -571,13 +571,13 @@
 
     instance-of p1, p0, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     move-object p1, p0
 
     check-cast p1, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     array-length p1, p1
 
@@ -590,13 +590,13 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, p1, :cond_1
+    if-ge v1, p1, :cond_0
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    invoke-interface {v0, v2}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v2}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -613,9 +613,11 @@
     goto :goto_0
 
     :cond_0
-    const/4 p0, 0x0
+    return-object p0
 
     :cond_1
+    const/4 p0, 0x0
+
     return-object p0
 .end method
 
@@ -667,13 +669,13 @@
 
     instance-of p1, p0, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     move-object p1, p0
 
     check-cast p1, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     array-length p1, p1
 
@@ -686,13 +688,13 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, p1, :cond_1
+    if-ge v1, p1, :cond_0
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    invoke-interface {v0, v2}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v2}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -709,9 +711,11 @@
     goto :goto_0
 
     :cond_0
-    const/4 p0, 0x0
+    return-object p0
 
     :cond_1
+    const/4 p0, 0x0
+
     return-object p0
 .end method
 
@@ -763,13 +767,13 @@
 
     instance-of p1, p0, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     move-object p1, p0
 
     check-cast p1, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     array-length p1, p1
 
@@ -782,13 +786,13 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, p1, :cond_1
+    if-ge v1, p1, :cond_0
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    invoke-interface {v0, v2}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v2}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -805,9 +809,11 @@
     goto :goto_0
 
     :cond_0
-    const/4 p0, 0x0
+    return-object p0
 
     :cond_1
+    const/4 p0, 0x0
+
     return-object p0
 .end method
 
@@ -859,13 +865,13 @@
 
     instance-of p1, p0, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     move-object p1, p0
 
     check-cast p1, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     array-length p1, p1
 
@@ -878,13 +884,13 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, p1, :cond_1
+    if-ge v1, p1, :cond_0
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    invoke-interface {v0, v2}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v2}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -901,9 +907,11 @@
     goto :goto_0
 
     :cond_0
-    const/4 p0, 0x0
+    return-object p0
 
     :cond_1
+    const/4 p0, 0x0
+
     return-object p0
 .end method
 
@@ -955,13 +963,13 @@
 
     instance-of p1, p0, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     move-object p1, p0
 
     check-cast p1, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     array-length p1, p1
 
@@ -974,13 +982,13 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, p1, :cond_1
+    if-ge v1, p1, :cond_0
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    invoke-interface {v0, v2}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v2}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -997,9 +1005,11 @@
     goto :goto_0
 
     :cond_0
-    const/4 p0, 0x0
+    return-object p0
 
     :cond_1
+    const/4 p0, 0x0
+
     return-object p0
 .end method
 
@@ -1076,13 +1086,13 @@
 
     instance-of p1, p0, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     move-object p1, p0
 
     check-cast p1, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     array-length p1, p1
 
@@ -1095,13 +1105,13 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, p1, :cond_1
+    if-ge v1, p1, :cond_0
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    invoke-interface {v0, v2}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v2}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -1118,9 +1128,11 @@
     goto :goto_0
 
     :cond_0
-    const/4 p0, 0x0
+    return-object p0
 
     :cond_1
+    const/4 p0, 0x0
+
     return-object p0
 .end method
 
@@ -1143,12 +1155,11 @@
 
     check-cast p0, Ljava/lang/String;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1167,13 +1178,13 @@
 
     instance-of p1, p0, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     move-object p1, p0
 
     check-cast p1, [Ljava/lang/Object;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     array-length p1, p1
 
@@ -1186,13 +1197,13 @@
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, p1, :cond_1
+    if-ge v1, p1, :cond_0
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    invoke-interface {v0, v2}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v2}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -1203,9 +1214,11 @@
     goto :goto_0
 
     :cond_0
-    const/4 p0, 0x0
+    return-object p0
 
     :cond_1
+    const/4 p0, 0x0
+
     return-object p0
 .end method
 
@@ -1273,12 +1286,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1409,7 +1421,7 @@
 
     const/16 v6, 0x1f
 
-    invoke-static/range {v1 .. v6}, Llf/t;->V(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lzf/l;I)Ljava/lang/String;
+    invoke-static/range {v1 .. v6}, Lof/u;->X(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LCf/l;I)Ljava/lang/String;
 
     move-result-object p0
 

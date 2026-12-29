@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LZ5/a$i;
+.implements Lb6/a$i;
 
 
 # annotations
@@ -55,7 +55,7 @@
 
     iget-object p0, p0, Lcom/android/camera/module/WideSelfieModule$a;->a:Lcom/android/camera/module/WideSelfieModule;
 
-    invoke-static {p0}, Lcom/android/camera/module/WideSelfieModule;->j9(Lcom/android/camera/module/WideSelfieModule;)V
+    invoke-static {p0}, Lcom/android/camera/module/WideSelfieModule;->B9(Lcom/android/camera/module/WideSelfieModule;)V
 
     return-void
 .end method
@@ -85,24 +85,24 @@
 
     iget-object p0, p0, Lcom/android/camera/module/WideSelfieModule$a;->a:Lcom/android/camera/module/WideSelfieModule;
 
-    invoke-static {p0}, Lcom/android/camera/module/WideSelfieModule;->q8(Lcom/android/camera/module/WideSelfieModule;)[B
+    invoke-static {p0}, Lcom/android/camera/module/WideSelfieModule;->e9(Lcom/android/camera/module/WideSelfieModule;)[B
 
     move-result-object v0
 
     if-nez v0, :cond_0
 
-    invoke-static {p1}, Lr6/a;->a(Landroid/media/Image;)[B
+    invoke-static {p1}, Lt6/a;->a(Landroid/media/Image;)[B
 
     move-result-object v0
 
-    invoke-static {p0, v0}, Lcom/android/camera/module/WideSelfieModule;->V8(Lcom/android/camera/module/WideSelfieModule;[B)V
+    invoke-static {p0, v0}, Lcom/android/camera/module/WideSelfieModule;->q9(Lcom/android/camera/module/WideSelfieModule;[B)V
 
     :cond_0
-    invoke-static {p0}, Lcom/android/camera/module/WideSelfieModule;->I8(Lcom/android/camera/module/WideSelfieModule;)LT5/d;
+    invoke-static {p0}, Lcom/android/camera/module/WideSelfieModule;->j9(Lcom/android/camera/module/WideSelfieModule;)LV5/d;
 
     move-result-object p0
 
-    iget-object v0, p0, LT5/d;->f:Ljava/util/concurrent/atomic/AtomicInteger;
+    iget-object v0, p0, LV5/d;->f:Ljava/util/concurrent/atomic/AtomicInteger;
 
     invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
 
@@ -125,11 +125,11 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {p1}, Lr6/a;->a(Landroid/media/Image;)[B
+    invoke-static {p1}, Lt6/a;->a(Landroid/media/Image;)[B
 
     move-result-object v0
 
-    iget-object p0, p0, LT5/d;->w:LT5/c;
+    iget-object p0, p0, LV5/d;->w:LV5/c;
 
     invoke-virtual {p0, p2, v0}, Landroid/os/Handler;->obtainMessage(ILjava/lang/Object;)Landroid/os/Message;
 

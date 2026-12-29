@@ -60,7 +60,7 @@
     .line 4
     iput-object v1, p0, Lmiuix/theme/token/MaterialDayNightToken;->b:Lmiuix/theme/token/MaterialToken;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-ne v0, v2, :cond_1
@@ -75,7 +75,7 @@
     .line 6
     iput-object v1, p0, Lmiuix/theme/token/MaterialDayNightToken;->b:Lmiuix/theme/token/MaterialToken;
 
-    goto :goto_0
+    return-void
 
     .line 7
     :cond_1
@@ -92,7 +92,6 @@
 
     iput-object v0, p0, Lmiuix/theme/token/MaterialDayNightToken;->b:Lmiuix/theme/token/MaterialToken;
 
-    :goto_0
     return-void
 .end method
 

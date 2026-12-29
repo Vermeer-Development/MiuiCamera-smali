@@ -73,7 +73,7 @@
 .method public onReceived(Landroid/content/Intent;)V
     .locals 3
 
-    const-string/jumbo v0, "session_state"
+    const-string v0, "session_state"
 
     invoke-virtual {p1, v0}, Landroid/content/Intent;->getBundleExtra(Ljava/lang/String;)Landroid/os/Bundle;
 
@@ -113,11 +113,10 @@
 
     invoke-interface {v0, v1, v2}, Lcom/google/android/play/core/splitinstall/SplitSessionLoader;->load(Ljava/util/List;Lcom/google/android/play/core/splitinstall/SplitSessionStatusChanger;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p1}, Lcom/google/android/play/core/listener/StateUpdateListenerRegister;->notifyListeners(Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method

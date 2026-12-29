@@ -134,7 +134,7 @@
 
     invoke-virtual {p0, p1}, Ljava/io/OutputStream;->write(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v1, Ljava/nio/ByteOrder;->BIG_ENDIAN:Ljava/nio/ByteOrder;
@@ -172,7 +172,6 @@
     invoke-virtual {p0, p1}, Ljava/io/OutputStream;->write(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -204,7 +203,7 @@
 
     invoke-virtual {p0, p1}, Ljava/io/OutputStream;->write(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v1, Ljava/nio/ByteOrder;->BIG_ENDIAN:Ljava/nio/ByteOrder;
@@ -226,7 +225,6 @@
     invoke-virtual {p0, p1}, Ljava/io/OutputStream;->write(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

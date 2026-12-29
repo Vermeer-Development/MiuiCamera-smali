@@ -1,125 +1,156 @@
-.class public abstract LX6/k;
+.class public final LX6/k;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/io/Serializable;
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LX6/k$b;,
-        LX6/k$d;,
-        LX6/k$c;,
-        LX6/k$a;
-    }
-.end annotation
+
+# static fields
+.field public static final f:[LY6/p;
+
+.field public static final g:[LY6/g;
+
+.field public static final h:[LIg/k;
+
+.field public static final i:[LY6/y;
+
+.field public static final j:[LY6/q;
+
+
+# instance fields
+.field public final a:[LY6/p;
+
+.field public final b:[LY6/q;
+
+.field public final c:[LY6/g;
+
+.field public final d:[LIg/k;
+
+.field public final e:[LY6/y;
 
 
 # direct methods
-.method public static a(Ljava/lang/Class;)LW6/x$a;
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 3
 
-    const-class v0, LJ6/g;
+    const/4 v0, 0x0
 
-    if-ne p0, v0, :cond_0
+    new-array v1, v0, [LY6/p;
 
-    new-instance p0, LY6/q;
+    sput-object v1, LX6/k;->f:[LY6/p;
 
-    const-class v0, LJ6/g;
+    new-array v1, v0, [LY6/g;
 
-    invoke-direct {p0, v0}, LW6/x$a;-><init>(Ljava/lang/Class;)V
+    sput-object v1, LX6/k;->g:[LY6/g;
 
-    return-object p0
+    new-array v1, v0, [LIg/k;
+
+    sput-object v1, LX6/k;->h:[LIg/k;
+
+    new-array v1, v0, [LY6/y;
+
+    sput-object v1, LX6/k;->i:[LY6/y;
+
+    new-instance v1, La7/D;
+
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    const/4 v2, 0x1
+
+    new-array v2, v2, [LY6/q;
+
+    aput-object v1, v2, v0
+
+    sput-object v2, LX6/k;->j:[LY6/q;
+
+    return-void
+.end method
+
+.method public constructor <init>([LY6/p;[LY6/q;[LY6/g;[LIg/k;[LY6/y;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    if-nez p1, :cond_0
+
+    sget-object p1, LX6/k;->f:[LY6/p;
 
     :cond_0
-    const-class v0, Ljava/util/Collection;
+    iput-object p1, p0, LX6/k;->a:[LY6/p;
 
-    invoke-virtual {v0, p0}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+    if-nez p2, :cond_1
 
-    move-result v0
-
-    if-eqz v0, :cond_3
-
-    const-class v0, Ljava/util/ArrayList;
-
-    if-ne p0, v0, :cond_1
-
-    sget-object p0, LX6/k$a;->b:LX6/k$a;
-
-    return-object p0
+    sget-object p2, LX6/k;->j:[LY6/q;
 
     :cond_1
-    sget-object v0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
+    iput-object p2, p0, LX6/k;->b:[LY6/q;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    if-nez p3, :cond_2
 
-    move-result-object v1
-
-    if-ne v1, p0, :cond_2
-
-    new-instance p0, LX6/k$b;
-
-    invoke-direct {p0, v0}, LX6/k$b;-><init>(Ljava/lang/Object;)V
-
-    return-object p0
+    sget-object p3, LX6/k;->g:[LY6/g;
 
     :cond_2
-    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+    iput-object p3, p0, LX6/k;->c:[LY6/g;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    if-nez p4, :cond_3
 
-    move-result-object v1
-
-    if-ne v1, p0, :cond_6
-
-    new-instance p0, LX6/k$b;
-
-    invoke-direct {p0, v0}, LX6/k$b;-><init>(Ljava/lang/Object;)V
-
-    return-object p0
+    sget-object p4, LX6/k;->h:[LIg/k;
 
     :cond_3
-    const-class v0, Ljava/util/Map;
+    iput-object p4, p0, LX6/k;->d:[LIg/k;
 
-    invoke-virtual {v0, p0}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+    if-nez p5, :cond_4
 
-    move-result v0
-
-    if-eqz v0, :cond_6
-
-    const-class v0, Ljava/util/LinkedHashMap;
-
-    if-ne p0, v0, :cond_4
-
-    sget-object p0, LX6/k$d;->b:LX6/k$d;
-
-    return-object p0
+    sget-object p5, LX6/k;->i:[LY6/y;
 
     :cond_4
-    const-class v0, Ljava/util/HashMap;
+    iput-object p5, p0, LX6/k;->e:[LY6/y;
 
-    if-ne p0, v0, :cond_5
+    return-void
+.end method
 
-    sget-object p0, LX6/k$c;->b:LX6/k$c;
 
-    return-object p0
+# virtual methods
+.method public final a()Ln7/e;
+    .locals 1
 
-    :cond_5
-    sget-object v0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
+    new-instance v0, Ln7/e;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object p0, p0, LX6/k;->c:[LY6/g;
 
-    move-result-object v1
+    invoke-direct {v0, p0}, Ln7/e;-><init>([Ljava/lang/Object;)V
 
-    if-ne v1, p0, :cond_6
+    return-object v0
+.end method
 
-    new-instance p0, LX6/k$b;
+.method public final b()Ln7/e;
+    .locals 1
 
-    invoke-direct {p0, v0}, LX6/k$b;-><init>(Ljava/lang/Object;)V
+    new-instance v0, Ln7/e;
 
-    return-object p0
+    iget-object p0, p0, LX6/k;->a:[LY6/p;
 
-    :cond_6
+    invoke-direct {v0, p0}, Ln7/e;-><init>([Ljava/lang/Object;)V
+
+    return-object v0
+.end method
+
+.method public final c()Z
+    .locals 0
+
+    iget-object p0, p0, LX6/k;->c:[LY6/g;
+
+    array-length p0, p0
+
+    if-lez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
     const/4 p0, 0x0
 
-    return-object p0
+    return p0
 .end method

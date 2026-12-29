@@ -43,7 +43,7 @@
         "Lokio/Sink;",
         "createRequestBody",
         "(Lokhttp3/Request;J)Lokio/Sink;",
-        "Lkf/A;",
+        "Lnf/x;",
         "cancel",
         "()V",
         "writeRequestHeaders",
@@ -183,11 +183,11 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -368,7 +368,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "state: "
+    const-string v0, "state: "
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
@@ -409,7 +409,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "state: "
+    const-string p1, "state: "
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
@@ -450,7 +450,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "state: "
+    const-string p1, "state: "
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
@@ -491,7 +491,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "state: "
+    const-string v0, "state: "
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
@@ -538,7 +538,7 @@
 
     move-result-object p0
 
-    const-string/jumbo v0, "state: "
+    const-string v0, "state: "
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
@@ -615,7 +615,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     const-wide/16 v0, -0x1
@@ -628,7 +628,6 @@
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
     :cond_3
@@ -680,12 +679,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -708,7 +706,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-direct {p0, p1}, Lokhttp3/internal/http1/Http1ExchangeCodec;->isChunked(Lokhttp3/Response;)Z
@@ -729,7 +727,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     invoke-static {p1}, Lokhttp3/internal/Util;->headersContentLength(Lokhttp3/Response;)J
@@ -746,14 +744,13 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     invoke-direct {p0}, Lokhttp3/internal/http1/Http1ExchangeCodec;->newUnknownLengthSource()Lokio/Source;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -781,7 +778,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "state: "
+    const-string p1, "state: "
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
@@ -852,14 +849,14 @@
 
     if-ne p1, v3, :cond_2
 
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    goto :goto_1
+    return-object p0
 
     :catch_0
     move-exception p1
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_2
     iget p1, v0, Lokhttp3/internal/http/StatusLine;->code:I
@@ -868,7 +865,7 @@
 
     iput v2, p0, Lokhttp3/internal/http1/Http1ExchangeCodec;->state:I
 
-    goto :goto_1
+    return-object v1
 
     :cond_3
     const/16 v0, 0x66
@@ -881,7 +878,7 @@
 
     iput v2, p0, Lokhttp3/internal/http1/Http1ExchangeCodec;->state:I
 
-    goto :goto_1
+    return-object v1
 
     :cond_4
     const/4 p1, 0x4
@@ -890,10 +887,9 @@
     :try_end_0
     .catch Ljava/io/EOFException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_1
     return-object v1
 
-    :goto_2
+    :goto_1
     invoke-virtual {p0}, Lokhttp3/internal/http1/Http1ExchangeCodec;->getConnection()Lokhttp3/internal/connection/RealConnection;
 
     move-result-object p0
@@ -916,7 +912,7 @@
 
     new-instance v0, Ljava/io/IOException;
 
-    const-string/jumbo v1, "unexpected end of stream on "
+    const-string v1, "unexpected end of stream on "
 
     invoke-static {p0, v1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
@@ -942,7 +938,7 @@
 
     const-wide/16 p0, 0x0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     invoke-direct {p0, p1}, Lokhttp3/internal/http1/Http1ExchangeCodec;->isChunked(Lokhttp3/Response;)Z
@@ -953,14 +949,13 @@
 
     const-wide/16 p0, -0x1
 
-    goto :goto_0
+    return-wide p0
 
     :cond_1
     invoke-static {p1}, Lokhttp3/internal/Util;->headersContentLength(Lokhttp3/Response;)J
 
     move-result-wide p0
 
-    :goto_0
     return-wide p0
 .end method
 
@@ -1020,7 +1015,7 @@
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo v0, "too early; can\'t read the trailers yet"
+    const-string v0, "too early; can\'t read the trailers yet"
 
     invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
@@ -1109,7 +1104,7 @@
 
     move-result-object p0
 
-    const-string/jumbo p1, "state: "
+    const-string p1, "state: "
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 

@@ -49,7 +49,7 @@
 
     iget-object p2, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    iget-object p2, p2, Lcom/android/camera/Camera;->W0:Ljava/lang/String;
+    iget-object p2, p2, Lcom/android/camera/Camera;->V0:Ljava/lang/String;
 
     const-string v0, "PureSurfaceCallback surfaceChanged"
 
@@ -61,13 +61,13 @@
 
     iget-object p2, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    invoke-virtual {p2}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {p2}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object p2
 
-    iget-object p2, p2, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object p2, p2, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
-    invoke-interface {p2}, Lcom/android/camera/module/M;->isPurePreview()Z
+    invoke-interface {p2}, Lcom/android/camera/module/H;->isPurePreview()Z
 
     move-result p2
 
@@ -75,17 +75,17 @@
 
     iget-object p2, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    invoke-virtual {p2}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {p2}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object p2
 
-    iget-object p2, p2, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object p2, p2, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
-    invoke-interface {p2}, Lcom/android/camera/module/M;->getCameraManager()Ls3/j;
+    invoke-interface {p2}, Lcom/android/camera/module/H;->getCameraManager()Lu3/k;
 
     move-result-object p2
 
-    invoke-interface {p2}, Ls3/j;->A()Landroid/util/Size;
+    invoke-interface {p2}, Lu3/k;->A()Landroid/util/Size;
 
     move-result-object p2
 
@@ -93,27 +93,27 @@
 
     iget-object p2, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    invoke-virtual {p2}, Lcom/android/camera/ActivityBase;->v9()I
+    invoke-virtual {p2}, Lcom/android/camera/ActivityBase;->q9()I
 
     move-result p2
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v2, Lb0/j0;
+    const-class v2, Ld0/i0;
 
-    invoke-virtual {v0, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/j0;
+    check-cast v0, Ld0/i0;
 
-    invoke-virtual {v0, p2}, Lb0/j0;->getPreferComponentValue(I)Ljava/lang/String;
+    invoke-virtual {v0, p2}, Ld0/i0;->getPreferComponentValue(I)Ljava/lang/String;
 
     move-result-object p2
 
-    invoke-static {p2}, Lb0/f1;->e(Ljava/lang/String;)I
+    invoke-static {p2}, Ld0/c1;->e(Ljava/lang/String;)I
 
     move-result p2
 
@@ -169,7 +169,7 @@
     invoke-direct {p2, v0, v2}, Landroid/util/Size;-><init>(II)V
 
     :goto_0
-    invoke-static {p2}, Lv3/m;->c(Landroid/util/Size;)Landroid/util/Size;
+    invoke-static {p2}, Lx3/o;->c(Landroid/util/Size;)Landroid/util/Size;
 
     move-result-object p2
 
@@ -191,7 +191,7 @@
     :cond_4
     iget-object p2, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    iget-object p2, p2, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object p2, p2, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
     if-eqz p2, :cond_6
 
@@ -199,7 +199,7 @@
 
     move-result-object p1
 
-    iput-object p1, p2, Lo5/f;->g:Landroid/view/Surface;
+    iput-object p1, p2, Lq5/f;->g:Landroid/view/Surface;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -223,9 +223,9 @@
 
     const/4 p1, 0x4
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/Camera;->i7(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/Camera;->j7(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_5
     :goto_1
@@ -241,7 +241,7 @@
 
     iget-object p0, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    iget-object p0, p0, Lcom/android/camera/Camera;->W0:Ljava/lang/String;
+    iget-object p0, p0, Lcom/android/camera/Camera;->V0:Ljava/lang/String;
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -272,7 +272,6 @@
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_6
-    :goto_2
     return-void
 .end method
 
@@ -285,7 +284,7 @@
 
     iget-object p0, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    iget-object p0, p0, Lcom/android/camera/Camera;->W0:Ljava/lang/String;
+    iget-object p0, p0, Lcom/android/camera/Camera;->V0:Ljava/lang/String;
 
     const/4 p1, 0x0
 
@@ -307,7 +306,7 @@
 
     iget-object v0, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    iget-object v0, v0, Lcom/android/camera/Camera;->W0:Ljava/lang/String;
+    iget-object v0, v0, Lcom/android/camera/Camera;->V0:Ljava/lang/String;
 
     const-string v1, "PureSurfaceCallback surfaceDestroyed"
 
@@ -319,23 +318,23 @@
 
     iget-object v0, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
     if-eqz v0, :cond_2
 
     iget-object v0, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
-    invoke-interface {v0}, Lcom/android/camera/module/M;->isPurePreview()Z
+    invoke-interface {v0}, Lcom/android/camera/module/H;->isPurePreview()Z
 
     move-result v0
 
@@ -343,37 +342,37 @@
 
     iget-object v0, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
-    invoke-interface {v0}, Lcom/android/camera/module/M;->getCameraManager()Ls3/j;
+    invoke-interface {v0}, Lcom/android/camera/module/H;->getCameraManager()Lu3/k;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
     if-eqz v0, :cond_2
 
-    invoke-static {}, LZ3/a;->h()Z
+    invoke-static {}, Lb4/a;->h()Z
 
     move-result v1
 
     if-nez v1, :cond_0
 
-    invoke-static {}, LV3/T0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/T0;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v3, LA/K;
+    new-instance v3, LC3/k;
 
-    const/16 v4, 0xb
+    const/16 v4, 0xa
 
-    invoke-direct {v3, v4}, LA/K;-><init>(I)V
+    invoke-direct {v3, v4}, LC3/k;-><init>(I)V
 
     invoke-virtual {v1, v3}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -402,7 +401,7 @@
 
     iget-object v1, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    iget-object v1, v1, Lcom/android/camera/Camera;->W0:Ljava/lang/String;
+    iget-object v1, v1, Lcom/android/camera/Camera;->V0:Ljava/lang/String;
 
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -410,7 +409,7 @@
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {}, LZ3/a;->h()Z
+    invoke-static {}, Lb4/a;->h()Z
 
     move-result v4
 
@@ -420,15 +419,15 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {}, LV3/T0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/T0;->impl()Ljava/util/Optional;
 
     move-result-object v4
 
-    new-instance v5, LA/K;
+    new-instance v5, LC3/k;
 
-    const/16 v6, 0xb
+    const/16 v6, 0xa
 
-    invoke-direct {v5, v6}, LA/K;-><init>(I)V
+    invoke-direct {v5, v6}, LC3/k;-><init>(I)V
 
     invoke-virtual {v4, v5}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -470,24 +469,24 @@
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, LZ5/a;->n0(Landroid/view/Surface;)V
+    invoke-virtual {v0, p1}, Lb6/a;->n0(Landroid/view/Surface;)V
 
     goto :goto_0
 
     :cond_1
-    invoke-virtual {v0}, LZ5/a;->j1()V
+    invoke-virtual {v0}, Lb6/a;->j1()V
 
     :cond_2
     :goto_0
     iget-object p1, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    iget-object p1, p1, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object p1, p1, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
     if-eqz p1, :cond_3
 
     const/4 v0, 0x0
 
-    iput-object v0, p1, Lo5/f;->g:Landroid/view/Surface;
+    iput-object v0, p1, Lq5/f;->g:Landroid/view/Surface;
 
     new-array p1, v2, [Ljava/lang/Object;
 
@@ -500,7 +499,7 @@
     :cond_3
     iget-object p0, p0, Lcom/android/camera/Camera$n;->a:Lcom/android/camera/Camera;
 
-    iget-object p0, p0, Lcom/android/camera/Camera;->W0:Ljava/lang/String;
+    iget-object p0, p0, Lcom/android/camera/Camera;->V0:Ljava/lang/String;
 
     const-string p1, "PureSurfaceCallback surfaceDestroyed X"
 

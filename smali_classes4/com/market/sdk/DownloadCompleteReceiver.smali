@@ -19,7 +19,7 @@
 
     const/4 p0, 0x1
 
-    invoke-static {}, LF7/b;->a()Ljava/lang/String;
+    invoke-static {}, LH7/b;->a()Ljava/lang/String;
 
     move-result-object v0
 
@@ -29,7 +29,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
@@ -66,29 +66,29 @@
 
     move-result-object v0
 
-    invoke-static {p2, v0}, LF7/f;->a(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, v0}, Llc/c;->h(Ljava/lang/String;Ljava/lang/String;)V
 
     cmp-long p2, v3, v1
 
     if-nez p2, :cond_1
 
-    return-void
+    goto/16 :goto_4
 
     :cond_1
-    const-class p2, LA7/b;
+    const-class p2, LC7/b;
 
     monitor-enter p2
 
     :try_start_0
-    sget-object v0, LA7/b;->f:LA7/b;
+    sget-object v0, LC7/b;->f:LC7/b;
 
     if-nez v0, :cond_2
 
-    new-instance v0, LA7/b;
+    new-instance v0, LC7/b;
 
-    invoke-direct {v0, p1}, LA7/b;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p1}, LC7/b;-><init>(Landroid/content/Context;)V
 
-    sput-object v0, LA7/b;->f:LA7/b;
+    sput-object v0, LC7/b;->f:LC7/b;
 
     goto :goto_0
 
@@ -99,7 +99,7 @@
 
     :cond_2
     :goto_0
-    sget-object p1, LA7/b;->f:LA7/b;
+    sget-object p1, LC7/b;->f:LC7/b;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -111,7 +111,7 @@
 
     if-ltz p2, :cond_7
 
-    iget-wide v0, p1, LA7/b;->c:J
+    iget-wide v0, p1, LC7/b;->c:J
 
     cmp-long p2, v0, v3
 
@@ -135,7 +135,7 @@
     const/4 v0, 0x0
 
     :try_start_1
-    sget-object v1, LA7/b;->g:Landroid/app/DownloadManager;
+    sget-object v1, LC7/b;->g:Landroid/app/DownloadManager;
 
     invoke-virtual {v1, p2}, Landroid/app/DownloadManager;->query(Landroid/app/DownloadManager$Query;)Landroid/database/Cursor;
 
@@ -152,7 +152,7 @@
 
     if-eqz v1, :cond_4
 
-    invoke-static {p2}, LA7/b$a;->a(Landroid/database/Cursor;)LA7/b$a;
+    invoke-static {p2}, LC7/b$a;->a(Landroid/database/Cursor;)LC7/b$a;
 
     move-result-object v0
     :try_end_2
@@ -196,19 +196,19 @@
 
     const-string v1, "MarketUpdateDownload"
 
-    invoke-static {v1, p2}, LF7/f;->c(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p2}, Llc/c;->j(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_5
     :goto_2
     if-eqz v0, :cond_8
 
-    iget p2, v0, LA7/b$a;->a:I
+    iget p2, v0, LC7/b$a;->a:I
 
     const/16 v1, 0x10
 
     if-eq p2, v1, :cond_8
 
-    iget-object p2, v0, LA7/b$a;->b:Ljava/lang/String;
+    iget-object p2, v0, LC7/b$a;->b:Ljava/lang/String;
 
     invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -219,11 +219,11 @@
     goto :goto_4
 
     :cond_6
-    iget-object p2, v0, LA7/b$a;->b:Ljava/lang/String;
+    iget-object p2, v0, LC7/b$a;->b:Ljava/lang/String;
 
-    iget-object v0, p1, LA7/b;->a:LA7/k$d;
+    iget-object v0, p1, LC7/b;->a:LC7/k$d;
 
-    iget-object v0, v0, LA7/k$d;->i:Ljava/lang/String;
+    iget-object v0, v0, LC7/k$d;->i:Ljava/lang/String;
 
     invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -231,13 +231,13 @@
 
     xor-int/2addr p0, v0
 
-    iget-object p1, p1, LA7/b;->d:LA7/b$b;
+    iget-object p1, p1, LC7/b;->d:LC7/b$b;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v0, LA7/c;
+    new-instance v0, LC7/c;
 
-    invoke-direct {v0, p1, p2, p0}, LA7/c;-><init>(LA7/b$b;Ljava/lang/String;Z)V
+    invoke-direct {v0, p1, p2, p0}, LC7/c;-><init>(LC7/b$b;Ljava/lang/String;Z)V
 
     invoke-virtual {p1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -246,7 +246,7 @@
     :cond_7
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    goto :goto_4
+    return-void
 
     :goto_3
     :try_start_3

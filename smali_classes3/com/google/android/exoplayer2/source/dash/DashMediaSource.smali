@@ -308,7 +308,7 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadErrorThrower:Lcom/google/android/exoplayer2/upstream/LoaderErrorThrower;
 
-    goto :goto_1
+    return-void
 
     .line 28
     :cond_1
@@ -326,24 +326,23 @@
     iput-object p1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadErrorThrower:Lcom/google/android/exoplayer2/upstream/LoaderErrorThrower;
 
     .line 30
-    new-instance p1, LA3/L0;
+    new-instance p1, LC/w1;
 
-    const/16 p2, 0x18
+    const/16 p2, 0x1a
 
-    invoke-direct {p1, p0, p2}, LA3/L0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LC/w1;-><init>(Ljava/lang/Object;I)V
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->refreshManifestRunnable:Ljava/lang/Runnable;
 
     .line 31
-    new-instance p1, LA/b4;
+    new-instance p1, LC/N;
 
     const/16 p2, 0x19
 
-    invoke-direct {p1, p0, p2}, LA/b4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, p2}, LC/N;-><init>(Ljava/lang/Object;I)V
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->simulateManifestRefreshRunnable:Ljava/lang/Runnable;
 
-    :goto_1
     return-void
 .end method
 
@@ -419,7 +418,7 @@
 
     move-result-wide v5
 
-    invoke-static/range {p0 .. p0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->hasVideoOrAudioAdaptationSets(Lcom/google/android/exoplayer2/source/dash/manifest/Period;)Z
+    invoke-static {v0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->hasVideoOrAudioAdaptationSets(Lcom/google/android/exoplayer2/source/dash/manifest/Period;)Z
 
     move-result v7
 
@@ -547,7 +546,7 @@
 
     move-result-wide v5
 
-    invoke-static/range {p0 .. p0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->hasVideoOrAudioAdaptationSets(Lcom/google/android/exoplayer2/source/dash/manifest/Period;)Z
+    invoke-static {v0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->hasVideoOrAudioAdaptationSets(Lcom/google/android/exoplayer2/source/dash/manifest/Period;)Z
 
     move-result v7
 
@@ -591,7 +590,7 @@
 
     if-eqz v12, :cond_1
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_1
     invoke-interface {v13, v8}, Ljava/util/List;->get(I)Ljava/lang/Object;
@@ -606,7 +605,7 @@
 
     if-nez v12, :cond_2
 
-    return-wide v5
+    goto :goto_1
 
     :cond_2
     invoke-interface {v12, v1, v2, v3, v4}, Lcom/google/android/exoplayer2/source/dash/DashSegmentIndex;->getAvailableSegmentCount(JJ)J
@@ -619,6 +618,7 @@
 
     if-nez v13, :cond_3
 
+    :goto_1
     return-wide v5
 
     :cond_3
@@ -637,7 +637,7 @@
     move-result-wide v10
 
     :cond_4
-    :goto_1
+    :goto_2
     add-int/lit8 v9, v9, 0x1
 
     goto :goto_0
@@ -651,7 +651,7 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriodCount()I
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriodCount()I
 
     move-result v1
 
@@ -963,7 +963,7 @@
 .end method
 
 .method private processManifest(Z)V
-    .locals 31
+    .locals 35
 
     move-object/from16 v0, p0
 
@@ -1107,103 +1107,98 @@
     move-result-wide v10
 
     :cond_3
-    sub-long v5, v6, v10
+    sub-long/2addr v6, v10
 
-    iget-object v7, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
+    iget-object v5, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    iget-boolean v14, v7, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->dynamic:Z
+    iget-boolean v14, v5, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->dynamic:Z
 
-    move-object/from16 v16, v2
+    move-wide/from16 v31, v12
 
     if-eqz v14, :cond_6
 
-    iget-wide v1, v7, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->availabilityStartTimeMs:J
+    iget-wide v14, v5, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->availabilityStartTimeMs:J
 
-    cmp-long v1, v1, v12
+    cmp-long v5, v14, v31
 
-    if-eqz v1, :cond_4
+    if-eqz v5, :cond_4
 
     move v1, v4
 
-    goto :goto_2
-
     :cond_4
-    const/4 v1, 0x0
-
-    :goto_2
     invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    iget-wide v1, v1, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->availabilityStartTimeMs:J
+    iget-wide v4, v1, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->availabilityStartTimeMs:J
 
-    invoke-static {v1, v2}, Lcom/google/android/exoplayer2/util/Util;->msToUs(J)J
+    invoke-static {v4, v5}, Lcom/google/android/exoplayer2/util/Util;->msToUs(J)J
 
-    move-result-wide v1
+    move-result-wide v4
 
-    sub-long/2addr v8, v1
+    sub-long/2addr v8, v4
 
     sub-long/2addr v8, v10
 
-    invoke-direct {v0, v8, v9, v5, v6}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->updateLiveConfiguration(JJ)V
+    invoke-direct {v0, v8, v9, v6, v7}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->updateLiveConfiguration(JJ)V
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    iget-wide v1, v1, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->availabilityStartTimeMs:J
+    iget-wide v4, v1, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->availabilityStartTimeMs:J
 
     invoke-static {v10, v11}, Lcom/google/android/exoplayer2/util/Util;->usToMs(J)J
 
     move-result-wide v14
 
-    add-long/2addr v14, v1
+    add-long/2addr v14, v4
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
 
-    iget-wide v1, v1, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->targetOffsetMs:J
+    iget-wide v4, v1, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->targetOffsetMs:J
 
-    invoke-static {v1, v2}, Lcom/google/android/exoplayer2/util/Util;->msToUs(J)J
+    invoke-static {v4, v5}, Lcom/google/android/exoplayer2/util/Util;->msToUs(J)J
 
-    move-result-wide v1
+    move-result-wide v4
 
-    sub-long/2addr v8, v1
+    sub-long/2addr v8, v4
 
-    const-wide/16 v1, 0x2
+    const-wide/16 v4, 0x2
 
-    div-long v1, v5, v1
+    div-long v4, v6, v4
+
+    const-wide/16 v33, 0x0
 
     const-wide/32 v12, 0x4c4b40
 
-    invoke-static {v12, v13, v1, v2}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v12, v13, v4, v5}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide v1
+    move-result-wide v4
 
-    cmp-long v4, v8, v1
+    cmp-long v1, v8, v4
 
-    if-gez v4, :cond_5
+    if-gez v1, :cond_5
 
-    move-wide/from16 v26, v1
+    move-wide/from16 v26, v4
 
-    :goto_3
+    :goto_2
     move-wide/from16 v17, v14
 
-    move-object/from16 v1, v16
-
-    goto :goto_4
+    goto :goto_3
 
     :cond_5
     move-wide/from16 v26, v8
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_6
-    move-object/from16 v1, v16
+    const-wide/16 v33, 0x0
 
-    const-wide v17, -0x7fffffffffffffffL    # -4.9E-324
+    move-wide/from16 v17, v31
 
-    const-wide/16 v26, 0x0
+    move-wide/from16 v26, v33
 
-    :goto_4
-    iget-wide v1, v1, Lcom/google/android/exoplayer2/source/dash/manifest/Period;->startMs:J
+    :goto_3
+    iget-wide v1, v2, Lcom/google/android/exoplayer2/source/dash/manifest/Period;->startMs:J
 
     invoke-static {v1, v2}, Lcom/google/android/exoplayer2/util/Util;->msToUs(J)J
 
@@ -1211,52 +1206,50 @@
 
     sub-long v22, v10, v1
 
-    new-instance v1, Lcom/google/android/exoplayer2/source/dash/DashMediaSource$DashTimeline;
+    new-instance v14, Lcom/google/android/exoplayer2/source/dash/DashMediaSource$DashTimeline;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    iget-wide v7, v2, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->availabilityStartTimeMs:J
+    iget-wide v4, v1, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->availabilityStartTimeMs:J
 
-    iget-wide v9, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->elapsedRealtimeOffsetMs:J
+    iget-wide v8, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->elapsedRealtimeOffsetMs:J
 
-    iget v4, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->firstPeriodId:I
+    iget v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->firstPeriodId:I
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
+    iget-object v10, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
 
-    iget-boolean v12, v2, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->dynamic:Z
+    iget-boolean v11, v1, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->dynamic:Z
 
-    if-eqz v12, :cond_7
+    if-eqz v11, :cond_7
 
-    iget-object v12, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
+    iget-object v11, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
 
-    :goto_5
-    move-object/from16 v30, v12
+    :goto_4
+    move-object/from16 v28, v1
 
-    goto :goto_6
+    move/from16 v21, v2
 
-    :cond_7
-    const/4 v12, 0x0
+    move-wide v15, v4
+
+    move-wide/from16 v24, v6
+
+    move-wide/from16 v19, v8
+
+    move-object/from16 v29, v10
+
+    move-object/from16 v30, v11
 
     goto :goto_5
 
-    :goto_6
-    move-object v14, v1
+    :cond_7
+    const/4 v11, 0x0
 
-    move-wide v15, v7
+    goto :goto_4
 
-    move-wide/from16 v19, v9
-
-    move/from16 v21, v4
-
-    move-wide/from16 v24, v5
-
-    move-object/from16 v28, v2
-
-    move-object/from16 v29, v11
-
+    :goto_5
     invoke-direct/range {v14 .. v30}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource$DashTimeline;-><init>(JJJIJJJLcom/google/android/exoplayer2/source/dash/manifest/DashManifest;Lcom/google/android/exoplayer2/MediaItem;Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;)V
 
-    invoke-virtual {v0, v1}, Lcom/google/android/exoplayer2/source/BaseMediaSource;->refreshSourceInfo(Lcom/google/android/exoplayer2/Timeline;)V
+    invoke-virtual {v0, v14}, Lcom/google/android/exoplayer2/source/BaseMediaSource;->refreshSourceInfo(Lcom/google/android/exoplayer2/Timeline;)V
 
     iget-boolean v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->sideloadedManifest:Z
 
@@ -1293,9 +1286,9 @@
 
     if-eqz v1, :cond_9
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->startLoadingManifest()V
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->startLoadingManifest()V
 
-    goto :goto_7
+    return-void
 
     :cond_9
     if-eqz p1, :cond_b
@@ -1308,39 +1301,36 @@
 
     iget-wide v1, v1, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->minUpdatePeriodMs:J
 
-    const-wide v3, -0x7fffffffffffffffL    # -4.9E-324
-
-    cmp-long v3, v1, v3
+    cmp-long v3, v1, v31
 
     if-eqz v3, :cond_b
 
-    const-wide/16 v3, 0x0
+    cmp-long v3, v1, v33
 
-    cmp-long v5, v1, v3
-
-    if-nez v5, :cond_a
+    if-nez v3, :cond_a
 
     const-wide/16 v1, 0x1388
 
     :cond_a
-    iget-wide v5, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadStartTimestampMs:J
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadStartTimestampMs:J
 
-    add-long/2addr v5, v1
+    add-long/2addr v3, v1
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
     move-result-wide v1
 
-    sub-long/2addr v5, v1
+    sub-long/2addr v3, v1
 
-    invoke-static {v3, v4, v5, v6}, Ljava/lang/Math;->max(JJ)J
+    move-wide/from16 v1, v33
+
+    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide v1
 
     invoke-direct {v0, v1, v2}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->scheduleManifestRefresh(J)V
 
     :cond_b
-    :goto_7
     return-void
 .end method
 
@@ -1433,13 +1423,13 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->onUtcTimestampResolutionError(Ljava/io/IOException;)V
 
-    goto :goto_4
+    return-void
 
     :cond_4
     :goto_0
     invoke-direct {p0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadNtpTimeOffset()V
 
-    goto :goto_4
+    return-void
 
     :cond_5
     :goto_1
@@ -1451,7 +1441,7 @@
 
     invoke-direct {p0, p1, v0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->resolveUtcTimingElementHttp(Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;Lcom/google/android/exoplayer2/upstream/ParsingLoadable$Parser;)V
 
-    goto :goto_4
+    return-void
 
     :cond_6
     :goto_2
@@ -1461,13 +1451,12 @@
 
     invoke-direct {p0, p1, v0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->resolveUtcTimingElementHttp(Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;Lcom/google/android/exoplayer2/upstream/ParsingLoadable$Parser;)V
 
-    goto :goto_4
+    return-void
 
     :cond_7
     :goto_3
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->resolveUtcTimingElementDirect(Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;)V
 
-    :goto_4
     return-void
 .end method
 
@@ -1489,14 +1478,13 @@
     :try_end_0
     .catch Lcom/google/android/exoplayer2/ParserException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p1
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->onUtcTimestampResolutionError(Ljava/io/IOException;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1574,19 +1562,17 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestEventDispatcher:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
 
-    new-instance p2, Lcom/google/android/exoplayer2/source/LoadEventInfo;
+    new-instance v1, Lcom/google/android/exoplayer2/source/LoadEventInfo;
 
     iget-wide v2, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
 
     iget-object v4, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    move-object v1, p2
-
     invoke-direct/range {v1 .. v6}, Lcom/google/android/exoplayer2/source/LoadEventInfo;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;J)V
 
     iget p1, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
 
-    invoke-virtual {p0, p2, p1}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadStarted(Lcom/google/android/exoplayer2/source/LoadEventInfo;I)V
+    invoke-virtual {p0, v1, p1}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadStarted(Lcom/google/android/exoplayer2/source/LoadEventInfo;I)V
 
     return-void
 .end method
@@ -1771,6 +1757,29 @@
 
     cmp-long v11, v1, v7
 
+    if-eqz v11, :cond_5
+
+    invoke-static/range {v1 .. v6}, Lcom/google/android/exoplayer2/util/Util;->constrainValue(JJJ)J
+
+    move-result-wide v3
+
+    :cond_4
+    :goto_2
+    move-wide v13, v3
+
+    goto :goto_3
+
+    :cond_5
+    iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
+
+    iget-object v1, v1, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->serviceDescription:Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;
+
+    if-eqz v1, :cond_4
+
+    iget-wide v1, v1, Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;->minOffsetMs:J
+
+    cmp-long v11, v1, v7
+
     if-eqz v11, :cond_4
 
     invoke-static/range {v1 .. v6}, Lcom/google/android/exoplayer2/util/Util;->constrainValue(JJJ)J
@@ -1779,41 +1788,28 @@
 
     goto :goto_2
 
-    :cond_4
-    iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
-
-    iget-object v1, v1, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->serviceDescription:Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;
-
-    if-eqz v1, :cond_5
-
-    iget-wide v1, v1, Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;->minOffsetMs:J
-
-    cmp-long v11, v1, v7
-
-    if-eqz v11, :cond_5
-
-    invoke-static/range {v1 .. v6}, Lcom/google/android/exoplayer2/util/Util;->constrainValue(JJJ)J
-
-    move-result-wide v3
-
-    :cond_5
-    :goto_2
-    cmp-long v1, v3, v9
+    :goto_3
+    cmp-long v1, v13, v9
 
     if-lez v1, :cond_6
 
-    move-wide v9, v3
+    move-wide v15, v13
+
+    goto :goto_4
 
     :cond_6
+    move-wide v15, v9
+
+    :goto_4
     iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
 
     iget-wide v1, v1, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->targetOffsetMs:J
 
-    cmp-long v5, v1, v7
+    cmp-long v3, v1, v7
 
-    if-eqz v5, :cond_7
+    if-eqz v3, :cond_7
 
-    goto :goto_3
+    goto :goto_5
 
     :cond_7
     iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
@@ -1822,47 +1818,47 @@
 
     if-eqz v2, :cond_8
 
-    iget-wide v5, v2, Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;->targetOffsetMs:J
+    iget-wide v2, v2, Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;->targetOffsetMs:J
 
-    cmp-long v2, v5, v7
+    cmp-long v4, v2, v7
 
-    if-eqz v2, :cond_8
+    if-eqz v4, :cond_8
 
-    move-wide v1, v5
+    move-wide v1, v2
 
-    goto :goto_3
+    goto :goto_5
 
     :cond_8
     iget-wide v1, v1, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->suggestedPresentationDelayMs:J
 
-    cmp-long v5, v1, v7
+    cmp-long v3, v1, v7
 
-    if-eqz v5, :cond_9
+    if-eqz v3, :cond_9
 
-    goto :goto_3
+    goto :goto_5
 
     :cond_9
     iget-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->fallbackTargetLiveOffsetMs:J
 
-    :goto_3
-    cmp-long v5, v1, v3
+    :goto_5
+    cmp-long v3, v1, v13
 
-    if-gez v5, :cond_a
+    if-gez v3, :cond_a
 
-    move-wide v1, v3
+    move-wide v1, v13
 
     :cond_a
-    cmp-long v5, v1, v9
+    cmp-long v3, v1, v15
 
-    if-lez v5, :cond_b
+    if-lez v3, :cond_b
 
     const-wide/16 v1, 0x2
 
     div-long v1, p3, v1
 
-    const-wide/32 v5, 0x4c4b40
+    const-wide/32 v3, 0x4c4b40
 
-    invoke-static {v5, v6, v1, v2}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v3, v4, v1, v2}, Ljava/lang/Math;->min(JJ)J
 
     move-result-wide v1
 
@@ -1872,102 +1868,100 @@
 
     move-result-wide v11
 
-    move-wide v13, v3
-
-    move-wide v15, v9
-
     invoke-static/range {v11 .. v16}, Lcom/google/android/exoplayer2/util/Util;->constrainValue(JJJ)J
 
     move-result-wide v1
 
     :cond_b
-    iget-object v5, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
+    move-wide v9, v15
 
-    iget-object v5, v5, Lcom/google/android/exoplayer2/MediaItem;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
 
-    iget v6, v5, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->minPlaybackSpeed:F
+    iget-object v3, v3, Lcom/google/android/exoplayer2/MediaItem;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
 
-    const v11, -0x800001
+    iget v4, v3, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->minPlaybackSpeed:F
 
-    cmpl-float v12, v6, v11
+    const v5, -0x800001
 
-    if-eqz v12, :cond_c
+    cmpl-float v6, v4, v5
 
-    goto :goto_4
+    if-eqz v6, :cond_c
+
+    goto :goto_6
 
     :cond_c
-    iget-object v6, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
+    iget-object v4, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    iget-object v6, v6, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->serviceDescription:Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;
+    iget-object v4, v4, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->serviceDescription:Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;
 
-    if-eqz v6, :cond_d
+    if-eqz v4, :cond_d
 
-    iget v6, v6, Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;->minPlaybackSpeed:F
+    iget v4, v4, Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;->minPlaybackSpeed:F
 
-    goto :goto_4
+    goto :goto_6
 
     :cond_d
-    move v6, v11
+    move v4, v5
 
-    :goto_4
-    iget v5, v5, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->maxPlaybackSpeed:F
+    :goto_6
+    iget v3, v3, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->maxPlaybackSpeed:F
 
-    cmpl-float v12, v5, v11
+    cmpl-float v6, v3, v5
 
-    if-eqz v12, :cond_e
+    if-eqz v6, :cond_e
 
-    goto :goto_5
+    goto :goto_7
 
     :cond_e
+    iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
+
+    iget-object v3, v3, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->serviceDescription:Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;
+
+    if-eqz v3, :cond_f
+
+    iget v3, v3, Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;->maxPlaybackSpeed:F
+
+    goto :goto_7
+
+    :cond_f
+    move v3, v5
+
+    :goto_7
+    cmpl-float v6, v4, v5
+
+    if-nez v6, :cond_11
+
+    cmpl-float v5, v3, v5
+
+    if-nez v5, :cond_11
+
     iget-object v5, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
     iget-object v5, v5, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->serviceDescription:Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;
 
-    if-eqz v5, :cond_f
+    if-eqz v5, :cond_10
 
-    iget v5, v5, Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;->maxPlaybackSpeed:F
+    iget-wide v5, v5, Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;->targetOffsetMs:J
 
-    goto :goto_5
+    cmp-long v5, v5, v7
 
-    :cond_f
-    move v5, v11
-
-    :goto_5
-    cmpl-float v12, v6, v11
-
-    if-nez v12, :cond_11
-
-    cmpl-float v11, v5, v11
-
-    if-nez v11, :cond_11
-
-    iget-object v11, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
-
-    iget-object v11, v11, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->serviceDescription:Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;
-
-    if-eqz v11, :cond_10
-
-    iget-wide v11, v11, Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;->targetOffsetMs:J
-
-    cmp-long v7, v11, v7
-
-    if-nez v7, :cond_11
+    if-nez v5, :cond_11
 
     :cond_10
-    const/high16 v6, 0x3f800000    # 1.0f
+    const/high16 v4, 0x3f800000    # 1.0f
 
-    move v5, v6
+    move v3, v4
 
     :cond_11
-    new-instance v7, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;
+    new-instance v5, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;
 
-    invoke-direct {v7}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;-><init>()V
+    invoke-direct {v5}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;-><init>()V
 
-    invoke-virtual {v7, v1, v2}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;->setTargetOffsetMs(J)Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;
+    invoke-virtual {v5, v1, v2}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;->setTargetOffsetMs(J)Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;
 
     move-result-object v1
 
-    invoke-virtual {v1, v3, v4}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;->setMinOffsetMs(J)Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;
+    invoke-virtual {v1, v13, v14}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;->setMinOffsetMs(J)Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;
 
     move-result-object v1
 
@@ -1975,11 +1969,11 @@
 
     move-result-object v1
 
-    invoke-virtual {v1, v6}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;->setMinPlaybackSpeed(F)Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;
+    invoke-virtual {v1, v4}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;->setMinPlaybackSpeed(F)Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;
 
     move-result-object v1
 
-    invoke-virtual {v1, v5}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;->setMaxPlaybackSpeed(F)Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;
+    invoke-virtual {v1, v3}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;->setMaxPlaybackSpeed(F)Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration$Builder;
 
     move-result-object v1
 
@@ -1995,13 +1989,11 @@
 
 # virtual methods
 .method public createPeriod(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/upstream/Allocator;J)Lcom/google/android/exoplayer2/source/MediaPeriod;
-    .locals 20
+    .locals 22
 
     move-object/from16 v0, p0
 
     move-object/from16 v1, p1
-
-    move-object/from16 v16, p2
 
     iget-object v2, v1, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
@@ -2013,75 +2005,75 @@
 
     iget v3, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->firstPeriodId:I
 
-    sub-int v3, v2, v3
-
-    move v6, v3
+    sub-int v8, v2, v3
 
     iget-object v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    invoke-virtual {v2, v3}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriod(I)Lcom/google/android/exoplayer2/source/dash/manifest/Period;
+    invoke-virtual {v2, v8}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriod(I)Lcom/google/android/exoplayer2/source/dash/manifest/Period;
 
     move-result-object v2
 
-    iget-wide v4, v2, Lcom/google/android/exoplayer2/source/dash/manifest/Period;->startMs:J
+    iget-wide v2, v2, Lcom/google/android/exoplayer2/source/dash/manifest/Period;->startMs:J
 
-    invoke-virtual {v0, v1, v4, v5}, Lcom/google/android/exoplayer2/source/BaseMediaSource;->createEventDispatcher(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;J)Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
+    invoke-virtual {v0, v1, v2, v3}, Lcom/google/android/exoplayer2/source/BaseMediaSource;->createEventDispatcher(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;J)Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
 
-    move-result-object v12
+    move-result-object v14
 
     invoke-virtual/range {p0 .. p1}, Lcom/google/android/exoplayer2/source/BaseMediaSource;->createDrmEventDispatcher(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;)Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;
 
-    move-result-object v10
+    move-result-object v12
 
-    new-instance v1, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod;
+    new-instance v4, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod;
 
-    move-object v2, v1
+    iget v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->firstPeriodId:I
 
-    iget v4, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->firstPeriodId:I
+    add-int v5, v1, v8
 
-    add-int/2addr v3, v4
+    iget-object v6, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    iget-object v4, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
+    iget-object v7, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->baseUrlExclusionList:Lcom/google/android/exoplayer2/source/dash/BaseUrlExclusionList;
 
-    iget-object v5, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->baseUrlExclusionList:Lcom/google/android/exoplayer2/source/dash/BaseUrlExclusionList;
+    iget-object v9, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->chunkSourceFactory:Lcom/google/android/exoplayer2/source/dash/DashChunkSource$Factory;
 
-    iget-object v7, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->chunkSourceFactory:Lcom/google/android/exoplayer2/source/dash/DashChunkSource$Factory;
+    iget-object v10, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->mediaTransferListener:Lcom/google/android/exoplayer2/upstream/TransferListener;
 
-    iget-object v8, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->mediaTransferListener:Lcom/google/android/exoplayer2/upstream/TransferListener;
+    iget-object v11, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->drmSessionManager:Lcom/google/android/exoplayer2/drm/DrmSessionManager;
 
-    iget-object v9, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->drmSessionManager:Lcom/google/android/exoplayer2/drm/DrmSessionManager;
+    iget-object v13, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
 
-    iget-object v11, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->elapsedRealtimeOffsetMs:J
 
-    iget-wide v13, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->elapsedRealtimeOffsetMs:J
+    iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadErrorThrower:Lcom/google/android/exoplayer2/upstream/LoaderErrorThrower;
 
-    iget-object v15, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadErrorThrower:Lcom/google/android/exoplayer2/upstream/LoaderErrorThrower;
+    iget-object v15, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->compositeSequenceableLoaderFactory:Lcom/google/android/exoplayer2/source/CompositeSequenceableLoaderFactory;
 
-    move-object/from16 p1, v1
-
-    iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->compositeSequenceableLoaderFactory:Lcom/google/android/exoplayer2/source/CompositeSequenceableLoaderFactory;
-
-    move-object/from16 v17, v1
+    move-wide/from16 v16, v1
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->playerEmsgCallback:Lcom/google/android/exoplayer2/source/dash/PlayerEmsgHandler$PlayerEmsgCallback;
 
-    move-object/from16 v18, v1
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/source/BaseMediaSource;->getPlayerId()Lcom/google/android/exoplayer2/analytics/PlayerId;
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/source/BaseMediaSource;->getPlayerId()Lcom/google/android/exoplayer2/analytics/PlayerId;
+    move-result-object v21
 
-    move-result-object v19
+    move-object/from16 v18, p2
 
-    invoke-direct/range {v2 .. v19}, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod;-><init>(ILcom/google/android/exoplayer2/source/dash/manifest/DashManifest;Lcom/google/android/exoplayer2/source/dash/BaseUrlExclusionList;ILcom/google/android/exoplayer2/source/dash/DashChunkSource$Factory;Lcom/google/android/exoplayer2/upstream/TransferListener;Lcom/google/android/exoplayer2/drm/DrmSessionManager;Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;JLcom/google/android/exoplayer2/upstream/LoaderErrorThrower;Lcom/google/android/exoplayer2/upstream/Allocator;Lcom/google/android/exoplayer2/source/CompositeSequenceableLoaderFactory;Lcom/google/android/exoplayer2/source/dash/PlayerEmsgHandler$PlayerEmsgCallback;Lcom/google/android/exoplayer2/analytics/PlayerId;)V
+    move-object/from16 v20, v1
+
+    move-object/from16 v19, v15
+
+    move-wide/from16 v15, v16
+
+    move-object/from16 v17, v3
+
+    invoke-direct/range {v4 .. v21}, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod;-><init>(ILcom/google/android/exoplayer2/source/dash/manifest/DashManifest;Lcom/google/android/exoplayer2/source/dash/BaseUrlExclusionList;ILcom/google/android/exoplayer2/source/dash/DashChunkSource$Factory;Lcom/google/android/exoplayer2/upstream/TransferListener;Lcom/google/android/exoplayer2/drm/DrmSessionManager;Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;JLcom/google/android/exoplayer2/upstream/LoaderErrorThrower;Lcom/google/android/exoplayer2/upstream/Allocator;Lcom/google/android/exoplayer2/source/CompositeSequenceableLoaderFactory;Lcom/google/android/exoplayer2/source/dash/PlayerEmsgHandler$PlayerEmsgCallback;Lcom/google/android/exoplayer2/analytics/PlayerId;)V
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->periodsById:Landroid/util/SparseArray;
 
-    move-object/from16 v1, p1
+    iget v1, v4, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod;->id:I
 
-    iget v2, v1, Lcom/google/android/exoplayer2/source/dash/DashMediaPeriod;->id:I
+    invoke-virtual {v0, v1, v4}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    invoke-virtual {v0, v2, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
-
-    return-object v1
+    return-object v4
 .end method
 
 .method public getMediaItem()Lcom/google/android/exoplayer2/MediaItem;
@@ -2116,16 +2108,21 @@
 
     cmp-long v2, v0, v2
 
-    if-eqz v2, :cond_0
+    if-eqz v2, :cond_1
 
     cmp-long v0, v0, p1
 
-    if-gez v0, :cond_1
+    if-gez v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    iput-wide p1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->expiredManifestPublishTimeUs:J
+    return-void
 
     :cond_1
+    :goto_0
+    iput-wide p1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->expiredManifestPublishTimeUs:J
+
     return-void
 .end method
 
@@ -2144,7 +2141,7 @@
 .end method
 
 .method public onLoadCanceled(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJ)V
-    .locals 15
+    .locals 12
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -2153,53 +2150,47 @@
         }
     .end annotation
 
-    move-object v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/source/LoadEventInfo;
 
-    move-object/from16 v1, p1
+    iget-wide v1, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
 
-    new-instance v14, Lcom/google/android/exoplayer2/source/LoadEventInfo;
+    iget-object v3, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    iget-wide v3, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getUri()Landroid/net/Uri;
 
-    iget-object v5, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
+    move-result-object v4
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getUri()Landroid/net/Uri;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResponseHeaders()Ljava/util/Map;
 
-    move-result-object v6
+    move-result-object v5
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResponseHeaders()Ljava/util/Map;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->bytesLoaded()J
 
-    move-result-object v7
+    move-result-wide v10
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->bytesLoaded()J
+    move-wide v6, p2
 
-    move-result-wide v12
+    move-wide/from16 v8, p4
 
-    move-object v2, v14
+    invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/source/LoadEventInfo;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JJJ)V
 
-    move-wide/from16 v8, p2
+    iget-object v1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
 
-    move-wide/from16 v10, p4
+    iget-wide v2, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
 
-    invoke-direct/range {v2 .. v13}, Lcom/google/android/exoplayer2/source/LoadEventInfo;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JJJ)V
+    invoke-interface {v1, v2, v3}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->onLoadTaskConcluded(J)V
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestEventDispatcher:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
 
-    iget-wide v3, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
+    iget p1, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
 
-    invoke-interface {v2, v3, v4}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->onLoadTaskConcluded(J)V
-
-    iget-object v0, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestEventDispatcher:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
-
-    iget v1, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
-
-    invoke-virtual {v0, v14, v1}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCanceled(Lcom/google/android/exoplayer2/source/LoadEventInfo;I)V
+    invoke-virtual {p0, v0, p1}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCanceled(Lcom/google/android/exoplayer2/source/LoadEventInfo;I)V
 
     return-void
 .end method
 
 .method public onManifestLoadCompleted(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJ)V
-    .locals 18
+    .locals 12
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -2209,319 +2200,305 @@
         }
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/source/LoadEventInfo;
 
-    move-object/from16 v1, p1
+    iget-wide v1, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
 
-    move-wide/from16 v14, p2
+    iget-object v3, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    new-instance v12, Lcom/google/android/exoplayer2/source/LoadEventInfo;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getUri()Landroid/net/Uri;
 
-    iget-wide v3, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
+    move-result-object v4
 
-    iget-object v5, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResponseHeaders()Ljava/util/Map;
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getUri()Landroid/net/Uri;
+    move-result-object v5
 
-    move-result-object v6
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->bytesLoaded()J
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResponseHeaders()Ljava/util/Map;
+    move-result-wide v10
 
-    move-result-object v7
+    move-wide v6, p2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->bytesLoaded()J
+    move-wide/from16 v8, p4
 
-    move-result-wide v16
+    invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/source/LoadEventInfo;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JJJ)V
 
-    move-object v2, v12
+    iget-object v1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
 
-    move-wide/from16 v8, p2
+    iget-wide v2, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
 
-    move-wide/from16 v10, p4
+    invoke-interface {v1, v2, v3}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->onLoadTaskConcluded(J)V
 
-    move-object v14, v12
+    iget-object v1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestEventDispatcher:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
 
-    move-wide/from16 v12, v16
+    iget v2, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
 
-    invoke-direct/range {v2 .. v13}, Lcom/google/android/exoplayer2/source/LoadEventInfo;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JJJ)V
+    invoke-virtual {v1, v0, v2}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCompleted(Lcom/google/android/exoplayer2/source/LoadEventInfo;I)V
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResult()Ljava/lang/Object;
 
-    iget-wide v3, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
+    move-result-object v0
 
-    invoke-interface {v2, v3, v4}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->onLoadTaskConcluded(J)V
+    check-cast v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestEventDispatcher:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    iget v3, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
+    const/4 v2, 0x0
 
-    invoke-virtual {v2, v14, v3}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCompleted(Lcom/google/android/exoplayer2/source/LoadEventInfo;I)V
+    if-nez v1, :cond_0
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResult()Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
-
-    iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
-
-    const/4 v4, 0x0
-
-    if-nez v3, :cond_0
-
-    move v3, v4
+    move v1, v2
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v3}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriodCount()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriodCount()I
 
-    move-result v3
+    move-result v1
 
     :goto_0
-    invoke-virtual {v2, v4}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriod(I)Lcom/google/android/exoplayer2/source/dash/manifest/Period;
+    invoke-virtual {v0, v2}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriod(I)Lcom/google/android/exoplayer2/source/dash/manifest/Period;
 
-    move-result-object v5
+    move-result-object v3
 
-    iget-wide v5, v5, Lcom/google/android/exoplayer2/source/dash/manifest/Period;->startMs:J
+    iget-wide v3, v3, Lcom/google/android/exoplayer2/source/dash/manifest/Period;->startMs:J
 
-    move v7, v4
+    move v5, v2
 
     :goto_1
-    if-ge v7, v3, :cond_1
+    if-ge v5, v1, :cond_1
 
-    iget-object v8, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
+    iget-object v8, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    invoke-virtual {v8, v7}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriod(I)Lcom/google/android/exoplayer2/source/dash/manifest/Period;
+    invoke-virtual {v8, v5}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriod(I)Lcom/google/android/exoplayer2/source/dash/manifest/Period;
 
     move-result-object v8
 
     iget-wide v8, v8, Lcom/google/android/exoplayer2/source/dash/manifest/Period;->startMs:J
 
-    cmp-long v8, v8, v5
+    cmp-long v8, v8, v3
 
     if-gez v8, :cond_1
 
-    add-int/lit8 v7, v7, 0x1
+    add-int/lit8 v5, v5, 0x1
 
     goto :goto_1
 
     :cond_1
-    iget-boolean v5, v2, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->dynamic:Z
+    iget-boolean v3, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->dynamic:Z
 
-    if-eqz v5, :cond_5
+    if-eqz v3, :cond_5
 
-    sub-int v5, v3, v7
+    sub-int v3, v1, v5
 
-    invoke-virtual {v2}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriodCount()I
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriodCount()I
 
-    move-result v6
+    move-result v4
 
-    if-le v5, v6, :cond_2
+    if-le v3, v4, :cond_2
 
-    const-string v2, "DashMediaSource"
+    const-string v0, "DashMediaSource"
 
-    const-string v3, "Loaded out of sync manifest"
+    const-string v1, "Loaded out of sync manifest"
 
-    invoke-static {v2, v3}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_2
 
     :cond_2
-    iget-wide v5, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->expiredManifestPublishTimeUs:J
+    iget-wide v3, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->expiredManifestPublishTimeUs:J
 
     const-wide v8, -0x7fffffffffffffffL    # -4.9E-324
 
-    cmp-long v8, v5, v8
+    cmp-long v8, v3, v8
 
     if-eqz v8, :cond_4
 
-    iget-wide v8, v2, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->publishTimeMs:J
+    iget-wide v8, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->publishTimeMs:J
 
     const-wide/16 v10, 0x3e8
 
     mul-long/2addr v8, v10
 
-    cmp-long v5, v8, v5
+    cmp-long v3, v8, v3
 
-    if-gtz v5, :cond_4
+    if-gtz v3, :cond_4
 
-    const-string v3, "DashMediaSource"
+    const-string v1, "DashMediaSource"
 
-    new-instance v4, Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v5, "Loaded stale dynamic manifest: "
+    const-string v3, "Loaded stale dynamic manifest: "
 
-    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-wide v5, v2, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->publishTimeMs:J
+    iget-wide v3, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->publishTimeMs:J
 
-    invoke-virtual {v4, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string v2, ", "
+    const-string v0, ", "
 
-    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-wide v5, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->expiredManifestPublishTimeUs:J
+    iget-wide v3, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->expiredManifestPublishTimeUs:J
 
-    invoke-virtual {v4, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v0
 
-    invoke-static {v3, v2}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v0}, Lcom/google/android/exoplayer2/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)V
 
     :goto_2
-    iget v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->staleManifestReloadAttempt:I
+    iget v0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->staleManifestReloadAttempt:I
 
-    add-int/lit8 v3, v2, 0x1
+    add-int/lit8 v1, v0, 0x1
 
-    iput v3, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->staleManifestReloadAttempt:I
+    iput v1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->staleManifestReloadAttempt:I
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
 
-    iget v1, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
+    iget p1, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
 
-    invoke-interface {v3, v1}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->getMinimumLoadableRetryCount(I)I
+    invoke-interface {v1, p1}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->getMinimumLoadableRetryCount(I)I
 
-    move-result v1
+    move-result p1
 
-    if-ge v2, v1, :cond_3
+    if-ge v0, p1, :cond_3
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->getManifestLoadRetryDelayMillis()J
+    invoke-direct {p0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->getManifestLoadRetryDelayMillis()J
 
-    move-result-wide v1
+    move-result-wide v0
 
-    invoke-direct {v0, v1, v2}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->scheduleManifestRefresh(J)V
+    invoke-direct {p0, v0, v1}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->scheduleManifestRefresh(J)V
 
-    goto :goto_3
+    return-void
 
     :cond_3
-    new-instance v1, Lcom/google/android/exoplayer2/source/dash/DashManifestStaleException;
+    new-instance p1, Lcom/google/android/exoplayer2/source/dash/DashManifestStaleException;
 
-    invoke-direct {v1}, Lcom/google/android/exoplayer2/source/dash/DashManifestStaleException;-><init>()V
+    invoke-direct {p1}, Lcom/google/android/exoplayer2/source/dash/DashManifestStaleException;-><init>()V
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestFatalError:Ljava/io/IOException;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestFatalError:Ljava/io/IOException;
 
-    :goto_3
     return-void
 
     :cond_4
-    iput v4, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->staleManifestReloadAttempt:I
+    iput v2, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->staleManifestReloadAttempt:I
 
     :cond_5
-    iput-object v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
+    iput-object v0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    iget-boolean v4, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadPending:Z
+    iget-boolean v2, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadPending:Z
 
-    iget-boolean v2, v2, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->dynamic:Z
+    iget-boolean v0, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->dynamic:Z
 
-    and-int/2addr v2, v4
+    and-int/2addr v0, v2
 
-    iput-boolean v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadPending:Z
+    iput-boolean v0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadPending:Z
 
-    move-wide/from16 v4, p2
+    sub-long v2, p2, p4
 
-    sub-long v8, v4, p4
+    iput-wide v2, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadStartTimestampMs:J
 
-    iput-wide v8, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadStartTimestampMs:J
+    iput-wide p2, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadEndTimestampMs:J
 
-    iput-wide v4, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestLoadEndTimestampMs:J
-
-    iget-object v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestUriLock:Ljava/lang/Object;
+    iget-object v2, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestUriLock:Ljava/lang/Object;
 
     monitor-enter v2
 
     :try_start_0
-    iget-object v4, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
+    iget-object v0, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    iget-object v4, v4, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
+    iget-object v0, v0, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
 
-    iget-object v5, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestUri:Landroid/net/Uri;
+    iget-object v3, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestUri:Landroid/net/Uri;
 
-    if-ne v4, v5, :cond_7
+    if-ne v0, v3, :cond_7
 
-    iget-object v4, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    iget-object v4, v4, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->location:Landroid/net/Uri;
+    iget-object v0, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->location:Landroid/net/Uri;
 
-    if-eqz v4, :cond_6
+    if-eqz v0, :cond_6
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_6
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getUri()Landroid/net/Uri;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getUri()Landroid/net/Uri;
 
-    move-result-object v4
+    move-result-object v0
 
-    :goto_4
-    iput-object v4, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestUri:Landroid/net/Uri;
+    :goto_3
+    iput-object v0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestUri:Landroid/net/Uri;
 
-    goto :goto_5
+    goto :goto_4
 
     :catchall_0
     move-exception v0
 
-    goto :goto_7
+    move-object p0, v0
+
+    goto :goto_5
 
     :cond_7
-    :goto_5
+    :goto_4
     monitor-exit v2
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    const/4 v1, 0x1
+    const/4 p1, 0x1
 
-    if-nez v3, :cond_a
+    if-nez v1, :cond_a
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifest:Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
-    iget-boolean v3, v2, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->dynamic:Z
+    iget-boolean v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->dynamic:Z
 
-    if-eqz v3, :cond_9
+    if-eqz v1, :cond_9
 
-    iget-object v1, v2, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->utcTiming:Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;
+    iget-object p1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->utcTiming:Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;
 
-    if-eqz v1, :cond_8
+    if-eqz p1, :cond_8
 
-    invoke-direct {v0, v1}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->resolveUtcTimingElement(Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;)V
+    invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->resolveUtcTimingElement(Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;)V
 
-    goto :goto_6
-
-    :cond_8
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadNtpTimeOffset()V
-
-    goto :goto_6
-
-    :cond_9
-    invoke-direct {v0, v1}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->processManifest(Z)V
-
-    goto :goto_6
-
-    :cond_a
-    iget v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->firstPeriodId:I
-
-    add-int/2addr v2, v7
-
-    iput v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->firstPeriodId:I
-
-    invoke-direct {v0, v1}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->processManifest(Z)V
-
-    :goto_6
     return-void
 
-    :goto_7
+    :cond_8
+    invoke-direct {p0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadNtpTimeOffset()V
+
+    return-void
+
+    :cond_9
+    invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->processManifest(Z)V
+
+    return-void
+
+    :cond_a
+    iget v0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->firstPeriodId:I
+
+    add-int/2addr v0, v5
+
+    iput v0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->firstPeriodId:I
+
+    invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->processManifest(Z)V
+
+    return-void
+
+    :goto_5
     :try_start_1
     monitor-exit v2
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    throw v0
+    throw p0
 .end method
 
 .method public onManifestLoadError(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJLjava/io/IOException;I)Lcom/google/android/exoplayer2/upstream/Loader$LoadErrorAction;
-    .locals 16
+    .locals 14
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -2534,41 +2511,35 @@
         }
     .end annotation
 
-    move-object/from16 v0, p0
+    move-object/from16 v1, p6
 
-    move-object/from16 v1, p1
+    new-instance v2, Lcom/google/android/exoplayer2/source/LoadEventInfo;
 
-    move-object/from16 v2, p6
+    iget-wide v3, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
 
-    new-instance v15, Lcom/google/android/exoplayer2/source/LoadEventInfo;
+    iget-object v5, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    iget-wide v4, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getUri()Landroid/net/Uri;
 
-    iget-object v6, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
+    move-result-object v6
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getUri()Landroid/net/Uri;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResponseHeaders()Ljava/util/Map;
 
     move-result-object v7
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResponseHeaders()Ljava/util/Map;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->bytesLoaded()J
 
-    move-result-object v8
+    move-result-wide v12
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->bytesLoaded()J
+    move-wide/from16 v8, p2
 
-    move-result-wide v13
+    move-wide/from16 v10, p4
 
-    move-object v3, v15
-
-    move-wide/from16 v9, p2
-
-    move-wide/from16 v11, p4
-
-    invoke-direct/range {v3 .. v14}, Lcom/google/android/exoplayer2/source/LoadEventInfo;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JJJ)V
+    invoke-direct/range {v2 .. v13}, Lcom/google/android/exoplayer2/source/LoadEventInfo;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JJJ)V
 
     new-instance v3, Lcom/google/android/exoplayer2/source/MediaLoadData;
 
-    iget v4, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
+    iget v4, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
 
     invoke-direct {v3, v4}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(I)V
 
@@ -2576,9 +2547,9 @@
 
     move/from16 v5, p7
 
-    invoke-direct {v4, v15, v3, v2, v5}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy$LoadErrorInfo;-><init>(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;I)V
+    invoke-direct {v4, v2, v3, v1, v5}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy$LoadErrorInfo;-><init>(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;I)V
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
+    iget-object v3, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
 
     invoke-interface {v3, v4}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->getRetryDelayMsFor(Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy$LoadErrorInfo;)J
 
@@ -2608,26 +2579,26 @@
 
     xor-int/lit8 v5, v4, 0x1
 
-    iget-object v6, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestEventDispatcher:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
+    iget-object v6, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestEventDispatcher:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
 
-    iget v7, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
+    iget v7, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
 
-    invoke-virtual {v6, v15, v7, v2, v5}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadError(Lcom/google/android/exoplayer2/source/LoadEventInfo;ILjava/io/IOException;Z)V
+    invoke-virtual {v6, v2, v7, v1, v5}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadError(Lcom/google/android/exoplayer2/source/LoadEventInfo;ILjava/io/IOException;Z)V
 
     if-nez v4, :cond_1
 
-    iget-object v0, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
 
-    iget-wide v1, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
+    iget-wide v0, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
 
-    invoke-interface {v0, v1, v2}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->onLoadTaskConcluded(J)V
+    invoke-interface {p0, v0, v1}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->onLoadTaskConcluded(J)V
 
     :cond_1
     return-object v3
 .end method
 
 .method public onUtcTimestampLoadCompleted(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJ)V
-    .locals 15
+    .locals 12
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -2637,67 +2608,61 @@
         }
     .end annotation
 
-    move-object v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/source/LoadEventInfo;
 
-    move-object/from16 v1, p1
+    iget-wide v1, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
 
-    new-instance v14, Lcom/google/android/exoplayer2/source/LoadEventInfo;
+    iget-object v3, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    iget-wide v3, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getUri()Landroid/net/Uri;
 
-    iget-object v5, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
+    move-result-object v4
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getUri()Landroid/net/Uri;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResponseHeaders()Ljava/util/Map;
 
-    move-result-object v6
+    move-result-object v5
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResponseHeaders()Ljava/util/Map;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->bytesLoaded()J
 
-    move-result-object v7
+    move-result-wide v10
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->bytesLoaded()J
+    move-wide v6, p2
 
-    move-result-wide v12
+    move-wide/from16 v8, p4
 
-    move-object v2, v14
+    invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/source/LoadEventInfo;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JJJ)V
 
-    move-wide/from16 v8, p2
+    iget-object v1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
 
-    move-wide/from16 v10, p4
+    iget-wide v2, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
 
-    invoke-direct/range {v2 .. v13}, Lcom/google/android/exoplayer2/source/LoadEventInfo;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JJJ)V
+    invoke-interface {v1, v2, v3}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->onLoadTaskConcluded(J)V
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestEventDispatcher:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
 
-    iget-wide v3, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
+    iget v2, p1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
 
-    invoke-interface {v2, v3, v4}, Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;->onLoadTaskConcluded(J)V
+    invoke-virtual {v1, v0, v2}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCompleted(Lcom/google/android/exoplayer2/source/LoadEventInfo;I)V
 
-    iget-object v2, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestEventDispatcher:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
+    invoke-virtual {p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResult()Ljava/lang/Object;
 
-    iget v3, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
+    move-result-object p1
 
-    invoke-virtual {v2, v14, v3}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCompleted(Lcom/google/android/exoplayer2/source/LoadEventInfo;I)V
+    check-cast p1, Ljava/lang/Long;
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResult()Ljava/lang/Object;
+    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
 
-    move-result-object v1
+    move-result-wide v0
 
-    check-cast v1, Ljava/lang/Long;
+    sub-long/2addr v0, p2
 
-    invoke-virtual {v1}, Ljava/lang/Long;->longValue()J
-
-    move-result-wide v1
-
-    sub-long v1, v1, p2
-
-    invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->onUtcTimestampResolved(J)V
+    invoke-direct {p0, v0, v1}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->onUtcTimestampResolved(J)V
 
     return-void
 .end method
 
 .method public onUtcTimestampLoadError(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJLjava/io/IOException;)Lcom/google/android/exoplayer2/upstream/Loader$LoadErrorAction;
-    .locals 17
+    .locals 16
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -2718,43 +2683,35 @@
 
     iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestEventDispatcher:Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
 
-    new-instance v14, Lcom/google/android/exoplayer2/source/LoadEventInfo;
+    new-instance v4, Lcom/google/android/exoplayer2/source/LoadEventInfo;
 
     iget-wide v5, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->loadTaskId:J
 
     iget-object v7, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getUri()Landroid/net/Uri;
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getUri()Landroid/net/Uri;
 
     move-result-object v8
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResponseHeaders()Ljava/util/Map;
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->getResponseHeaders()Ljava/util/Map;
 
     move-result-object v9
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->bytesLoaded()J
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->bytesLoaded()J
 
-    move-result-wide v15
-
-    move-object v4, v14
+    move-result-wide v14
 
     move-wide/from16 v10, p2
 
     move-wide/from16 v12, p4
 
-    move-object v0, v14
-
-    move-wide v14, v15
-
     invoke-direct/range {v4 .. v15}, Lcom/google/android/exoplayer2/source/LoadEventInfo;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;Landroid/net/Uri;Ljava/util/Map;JJJ)V
 
-    iget v4, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
+    iget v5, v1, Lcom/google/android/exoplayer2/upstream/ParsingLoadable;->type:I
 
-    const/4 v5, 0x1
+    const/4 v6, 0x1
 
-    invoke-virtual {v3, v0, v4, v2, v5}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadError(Lcom/google/android/exoplayer2/source/LoadEventInfo;ILjava/io/IOException;Z)V
-
-    move-object/from16 v0, p0
+    invoke-virtual {v3, v4, v5, v2, v6}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadError(Lcom/google/android/exoplayer2/source/LoadEventInfo;ILjava/io/IOException;Z)V
 
     iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->loadErrorHandlingPolicy:Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;
 
@@ -2802,7 +2759,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->processManifest(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->manifestDataSourceFactory:Lcom/google/android/exoplayer2/upstream/DataSource$Factory;
@@ -2829,7 +2786,6 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->startLoadingManifest()V
 
-    :goto_0
     return-void
 .end method
 

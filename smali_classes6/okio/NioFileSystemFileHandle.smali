@@ -19,7 +19,7 @@
         "(ZLjava/nio/channels/FileChannel;)V",
         "",
         "size",
-        "Lkf/A;",
+        "Lnf/x;",
         "protectedResize",
         "(J)V",
         "protectedSize",
@@ -200,52 +200,67 @@
     :try_start_0
     invoke-virtual {p0}, Lokio/FileHandle;->size()J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    sub-long v3, p1, v1
+    sub-long v0, p1, v2
 
-    const-wide/16 v5, 0x0
+    const-wide/16 v4, 0x0
 
-    cmp-long v0, v3, v5
+    cmp-long v4, v0, v4
 
-    if-lez v0, :cond_0
+    if-lez v4, :cond_0
 
-    long-to-int v5, v3
+    long-to-int v6, v0
 
-    new-array v3, v5, [B
+    new-array v4, v6, [B
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
-    move-object v0, p0
+    move-object v1, p0
 
-    invoke-virtual/range {v0 .. v5}, Lokio/NioFileSystemFileHandle;->protectedWrite(J[BII)V
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p1
+    :try_start_1
+    invoke-virtual/range {v1 .. v6}, Lokio/NioFileSystemFileHandle;->protectedWrite(J[BII)V
 
     goto :goto_1
 
-    :cond_0
-    iget-object v0, p0, Lokio/NioFileSystemFileHandle;->fileChannel:Ljava/nio/channels/FileChannel;
-
-    invoke-virtual {v0, p1, p2}, Ljava/nio/channels/FileChannel;->truncate(J)Ljava/nio/channels/FileChannel;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    :catchall_0
+    move-exception v0
 
     :goto_0
-    monitor-exit p0
+    move-object p0, v0
 
-    return-void
+    goto :goto_2
 
-    :goto_1
-    :try_start_1
-    monitor-exit p0
+    :catchall_1
+    move-exception v0
+
+    move-object v1, p0
+
+    goto :goto_0
+
+    :cond_0
+    move-object v1, p0
+
+    iget-object p0, v1, Lokio/NioFileSystemFileHandle;->fileChannel:Ljava/nio/channels/FileChannel;
+
+    invoke-virtual {p0, p1, p2}, Ljava/nio/channels/FileChannel;->truncate(J)Ljava/nio/channels/FileChannel;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    throw p1
+    :goto_1
+    monitor-exit v1
+
+    return-void
+
+    :goto_2
+    :try_start_2
+    monitor-exit v1
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    throw p0
 .end method
 
 .method public declared-synchronized protectedSize()J

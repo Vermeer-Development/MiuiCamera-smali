@@ -48,7 +48,7 @@
 
 .field public final o:Ljava/util/HashMap;
 
-.field public final p:Lb3/c$a;
+.field public final p:Ld3/d$a;
 
 .field public final q:Ljava/lang/String;
 
@@ -62,7 +62,7 @@
 
 .field public w:Landroid/os/HandlerThread;
 
-.field public x:LI2/l;
+.field public x:LK2/n;
 
 .field public y:I
 
@@ -81,7 +81,7 @@
 
     const/4 v0, 0x0
 
-    const v1, 0x7f04068e
+    const v1, 0x7f040690
 
     invoke-direct {p0, p1, p2, v0, v1}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
@@ -97,21 +97,21 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;->o:Ljava/util/HashMap;
 
-    invoke-static {}, Lb3/c;->a()Lb3/c$a;
+    invoke-static {}, Ld3/d;->a()Ld3/d$a;
 
     move-result-object p2
 
-    iput-object p2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;->p:Lb3/c$a;
+    iput-object p2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;->p:Ld3/d$a;
 
-    sget-object p2, LG7/b$b;->a:LG7/b;
+    sget-object p2, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p2}, LG7/b;->o()Ljava/lang/String;
+    invoke-virtual {p2}, LI7/c;->o()Ljava/lang/String;
 
     move-result-object v0
 
     iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;->q:Ljava/lang/String;
 
-    invoke-virtual {p2}, LG7/b;->p()Ljava/lang/String;
+    invoke-virtual {p2}, LI7/c;->p()Ljava/lang/String;
 
     move-result-object p2
 
@@ -160,7 +160,7 @@
     return-void
 .end method
 
-.method public static h(Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;Lcom/xiaomi/cam/watermark/b;ILjava/util/concurrent/TimeUnit;)V
+.method public static g(Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;Lcom/xiaomi/cam/watermark/b;ILjava/util/concurrent/TimeUnit;)V
     .locals 1
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -181,11 +181,11 @@
 
     move-result-wide p2
 
-    invoke-virtual {p1, p2, p3}, Lcom/xiaomi/cam/watermark/b;->k0(J)V
+    invoke-virtual {p1, p2, p3}, Lcom/xiaomi/cam/watermark/b;->w0(J)V
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;->l(Lcom/xiaomi/cam/watermark/b;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Ljava/util/concurrent/TimeUnit;->MINUTES:Ljava/util/concurrent/TimeUnit;
@@ -204,34 +204,35 @@
 
     move-result-wide p2
 
-    invoke-virtual {p1, p2, p3}, Lcom/xiaomi/cam/watermark/b;->k0(J)V
+    invoke-virtual {p1, p2, p3}, Lcom/xiaomi/cam/watermark/b;->w0(J)V
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;->l(Lcom/xiaomi/cam/watermark/b;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
 
 # virtual methods
-.method public final i()V
+.method public final h()V
     .locals 7
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;->a:Landroid/widget/LinearLayout;
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     const v1, 0x3e99999a    # 0.3f
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setAlpha(F)V
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->h()Ljava/util/List;
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Ly9/H;->h(Z)Ljava/util/List;
 
     move-result-object v0
 
@@ -316,6 +317,8 @@
 
     invoke-virtual {v5, v6}, Landroid/view/View;->setAlpha(F)V
 
+    invoke-virtual {v5, v0}, Landroid/view/View;->setClickable(Z)V
+
     :cond_4
     add-int/lit8 v4, v4, 0x1
 
@@ -361,9 +364,9 @@
 
     iput-object v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;->t:Landroid/os/Handler;
 
-    new-instance v3, LI2/d;
+    new-instance v3, LK2/e;
 
-    invoke-direct {v3, p0, v0, v1}, LI2/d;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;J)V
+    invoke-direct {v3, p0, v0, v1}, LK2/e;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;J)V
 
     invoke-virtual {v2, v3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -446,7 +449,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;->o:Ljava/util/HashMap;
 
-    invoke-virtual {p1}, Lcom/xiaomi/cam/watermark/b;->G()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
 
     move-result-object v1
 
@@ -458,7 +461,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;->Z:Ljava/util/concurrent/ExecutorService;
@@ -476,11 +479,11 @@
     :cond_1
     iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;->Z:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, LAb/s;
+    new-instance v2, LC/F1;
 
     const/4 v3, 0x1
 
-    invoke-direct {v2, v3, p0, p1, v0}, LAb/s;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p0, p1, v0}, LC/F1;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {v1, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -529,7 +532,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmGalleryPreference;->c:Landroid/content/Context;
 
-    invoke-static {p1}, Ljc/c;->w(Landroid/content/Context;)Z
+    invoke-static {p1}, LH7/a;->k(Landroid/content/Context;)Z
 
     move-result p1
 

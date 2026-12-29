@@ -22,7 +22,7 @@
         "Landroidx/lifecycle/EmptyActivityLifecycleCallbacks;",
         "Landroid/app/Activity;",
         "activity",
-        "Lkf/A;",
+        "Lnf/x;",
         "onActivityPostStarted",
         "(Landroid/app/Activity;)V",
         "onActivityPostResumed",

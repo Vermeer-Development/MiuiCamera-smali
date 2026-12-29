@@ -402,14 +402,14 @@
     return v6
 
     :cond_1
+    const/4 p0, -0x1
+
     :try_start_5
     invoke-virtual {v2}, Ljava/io/InputStream;->close()V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_3
 
     :catchall_3
-    const/4 p0, -0x1
-
     return p0
 
     :catchall_4
@@ -523,7 +523,7 @@
 
     const-string v1, " Rest bytes insufficient, expect to read "
 
-    invoke-static {p2, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
@@ -608,12 +608,11 @@
 
     sget-object p0, Ljava/nio/ByteOrder;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Ljava/nio/ByteOrder;->BIG_ENDIAN:Ljava/nio/ByteOrder;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -724,7 +723,7 @@
 
     const-string v2, ")."
 
-    invoke-static {v1, v2, p1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v1, v2, p1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -748,11 +747,10 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method

@@ -127,23 +127,11 @@
 .end method
 
 .method private static synthetic lambda$registerRescheduling$1(Ljava/util/concurrent/Executor;Ljava/util/List;Landroidx/work/Configuration;Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/model/WorkGenerationalId;Z)V
-    .locals 6
+    .locals 0
 
-    new-instance p5, LA3/j2;
+    new-instance p5, Landroidx/work/impl/d;
 
-    const/4 v1, 0x1
-
-    move-object v0, p5
-
-    move-object v2, p1
-
-    move-object v3, p4
-
-    move-object v4, p2
-
-    move-object v5, p3
-
-    invoke-direct/range {v0 .. v5}, LA3/j2;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p5, p1, p4, p2, p3}, Landroidx/work/impl/d;-><init>(Ljava/util/List;Landroidx/work/impl/model/WorkGenerationalId;Landroidx/work/Configuration;Landroidx/work/impl/WorkDatabase;)V
 
     invoke-interface {p0, p5}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -270,7 +258,7 @@
         }
     .end annotation
 
-    if-eqz p2, :cond_6
+    if-eqz p2, :cond_5
 
     invoke-interface {p2}, Ljava/util/List;->size()I
 
@@ -430,15 +418,12 @@
 
     goto :goto_2
 
-    :cond_5
-    return-void
-
     :goto_3
     invoke-virtual {p1}, Landroidx/room/RoomDatabase;->endTransaction()V
 
     throw p0
 
-    :cond_6
+    :cond_5
     :goto_4
     return-void
 .end method

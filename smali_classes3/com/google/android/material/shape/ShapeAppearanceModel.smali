@@ -613,7 +613,7 @@
 
     if-nez p1, :cond_0
 
-    return-object p2
+    goto :goto_0
 
     :cond_0
     iget v0, p1, Landroid/util/TypedValue;->type:I
@@ -662,6 +662,7 @@
     return-object p0
 
     :cond_2
+    :goto_0
     return-object p2
 .end method
 
@@ -943,7 +944,7 @@
 
     if-eqz p0, :cond_3
 
-    move v2, v3
+    return v3
 
     :cond_3
     return v2

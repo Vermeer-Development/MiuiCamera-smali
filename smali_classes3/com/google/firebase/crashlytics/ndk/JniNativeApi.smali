@@ -128,7 +128,7 @@
 
     const-string v3, "/verified-splits"
 
-    invoke-static {v2, p1, v3}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p1, v3}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -346,7 +346,7 @@
 
     if-eqz p0, :cond_1
 
-    move v3, v2
+    return v2
 
     :cond_1
     return v3
@@ -400,15 +400,7 @@
 
     invoke-static {v2, p0}, Lcom/google/firebase/crashlytics/ndk/JniNativeApi;->addSplitSourceDirs(Ljava/util/List;Landroid/content/pm/PackageInfo;)V
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto/16 :goto_3
-
     :cond_0
-    :goto_0
     iget-object v4, p0, Landroid/content/pm/PackageInfo;->applicationInfo:Landroid/content/pm/ApplicationInfo;
 
     iget-object v4, v4, Landroid/content/pm/ApplicationInfo;->sharedLibraryFiles:[Ljava/lang/String;
@@ -462,7 +454,7 @@
 
     invoke-virtual {v4, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_2
     invoke-virtual {p1, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
@@ -482,13 +474,13 @@
     invoke-virtual {v4, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_3
-    :goto_1
+    :goto_0
     invoke-virtual {v2}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
     :cond_4
-    :goto_2
+    :goto_1
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v1
@@ -527,7 +519,7 @@
 
     invoke-virtual {v4, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_5
     const-string p1, "java.library.path"
@@ -562,7 +554,9 @@
 
     return-object p0
 
-    :goto_3
+    :catch_0
+    move-exception p0
+
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
 
     move-result-object p1

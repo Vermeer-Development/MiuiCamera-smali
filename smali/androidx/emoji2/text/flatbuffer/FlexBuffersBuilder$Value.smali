@@ -134,13 +134,11 @@
 .end method
 
 .method public static blob(IIII)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
     int-to-long v4, p1
-
-    move-object v0, v6
 
     move v1, p0
 
@@ -150,25 +148,25 @@
 
     invoke-direct/range {v0 .. v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static bool(IZ)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
     if-eqz p1, :cond_0
 
-    const-wide/16 v0, 0x1
+    const-wide/16 v1, 0x1
 
     :goto_0
-    move-wide v4, v0
+    move-wide v4, v1
 
     goto :goto_1
 
     :cond_0
-    const-wide/16 v0, 0x0
+    const-wide/16 v1, 0x0
 
     goto :goto_0
 
@@ -177,13 +175,11 @@
 
     const/4 v3, 0x0
 
-    move-object v0, v6
-
     move v1, p0
 
     invoke-direct/range {v0 .. v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method private elemWidth(II)I
@@ -275,9 +271,9 @@
 .end method
 
 .method public static float32(IF)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
     const/4 v3, 0x2
 
@@ -285,25 +281,21 @@
 
     const/4 v2, 0x3
 
-    move-object v0, v6
-
     move v1, p0
 
     invoke-direct/range {v0 .. v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIID)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static float64(ID)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
     const/4 v2, 0x3
 
     const/4 v3, 0x3
-
-    move-object v0, v6
 
     move v1, p0
 
@@ -311,13 +303,13 @@
 
     invoke-direct/range {v0 .. v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIID)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static int16(II)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
     const/4 v3, 0x1
 
@@ -325,19 +317,17 @@
 
     const/4 v2, 0x1
 
-    move-object v0, v6
-
     move v1, p0
 
     invoke-direct/range {v0 .. v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static int32(II)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
     const/4 v3, 0x2
 
@@ -345,25 +335,21 @@
 
     const/4 v2, 0x1
 
-    move-object v0, v6
-
     move v1, p0
 
     invoke-direct/range {v0 .. v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static int64(IJ)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
     const/4 v2, 0x1
 
     const/4 v3, 0x3
-
-    move-object v0, v6
 
     move v1, p0
 
@@ -371,13 +357,13 @@
 
     invoke-direct/range {v0 .. v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static int8(II)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
     const/4 v3, 0x0
 
@@ -385,13 +371,11 @@
 
     const/4 v2, 0x1
 
-    move-object v0, v6
-
     move v1, p0
 
     invoke-direct/range {v0 .. v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method private static packedType(II)B
@@ -476,9 +460,9 @@
 .end method
 
 .method public static uInt16(II)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
     const/4 v3, 0x1
 
@@ -486,19 +470,17 @@
 
     const/4 v2, 0x2
 
-    move-object v0, v6
-
     move v1, p0
 
     invoke-direct/range {v0 .. v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static uInt32(II)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
     const/4 v3, 0x2
 
@@ -506,25 +488,21 @@
 
     const/4 v2, 0x2
 
-    move-object v0, v6
-
     move v1, p0
 
     invoke-direct/range {v0 .. v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static uInt64(IJ)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
     const/4 v2, 0x2
 
     const/4 v3, 0x3
-
-    move-object v0, v6
 
     move v1, p0
 
@@ -532,13 +510,13 @@
 
     invoke-direct/range {v0 .. v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static uInt8(II)Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
+    new-instance v0, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;
 
     const/4 v3, 0x0
 
@@ -546,11 +524,9 @@
 
     const/4 v2, 0x2
 
-    move-object v0, v6
-
     move v1, p0
 
     invoke-direct/range {v0 .. v5}, Landroidx/emoji2/text/flatbuffer/FlexBuffersBuilder$Value;-><init>(IIIJ)V
 
-    return-object v6
+    return-object v0
 .end method

@@ -30,7 +30,7 @@
         "(Landroid/content/Context;)Landroidx/work/WorkManager;",
         "Landroidx/work/Configuration;",
         "configuration",
-        "Lkf/A;",
+        "Lnf/x;",
         "initialize",
         "(Landroid/content/Context;Landroidx/work/Configuration;)V",
         "",

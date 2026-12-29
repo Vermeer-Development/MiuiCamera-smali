@@ -1,268 +1,702 @@
-.class public abstract LW1/b;
+.class public final LW1/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LB5/a;
-
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LW1/b$a;
-    }
-.end annotation
-
 
 # instance fields
-.field public final a:Landroid/graphics/Rect;
+.field public a:I
 
-.field public final b:Lv5/b;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lv5/b<",
-            "Ljh/o;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public b:Z
+
+.field public c:Z
+
+.field public d:Z
+
+.field public e:Z
+
+.field public f:Z
+
+.field public g:I
+
+.field public h:Z
+
+.field public i:Z
+
+.field public j:Z
+
+.field public k:Z
+
+.field public l:Z
+
+.field public m:Z
+
+.field public n:Z
+
+.field public o:Z
+
+.field public p:Z
 
 
 # direct methods
-.method public constructor <init>(Lv5/b;)V
+.method public static b(IZZZZ)LW1/b;
     .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lv5/b<",
-            "Ljh/o;",
-            ">;)V"
-        }
-    .end annotation
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, LW1/b;
 
-    new-instance v0, Landroid/graphics/Rect;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+    iput-boolean p1, v0, LW1/b;->c:Z
 
-    iput-object v0, p0, LW1/b;->a:Landroid/graphics/Rect;
+    iput p0, v0, LW1/b;->a:I
 
-    iput-object p1, p0, LW1/b;->b:Lv5/b;
+    iput-boolean p2, v0, LW1/b;->b:Z
 
-    return-void
+    iput-boolean p3, v0, LW1/b;->e:Z
+
+    const/4 p0, 0x1
+
+    iput-boolean p0, v0, LW1/b;->m:Z
+
+    iput-boolean p4, v0, LW1/b;->f:Z
+
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public abstract a()Ljava/lang/String;
-.end method
+.method public final a()V
+    .locals 10
 
-.method public abstract b(ILcom/android/camera/fragment/clone/VideoViewHolder;)V
-.end method
+    iget-boolean v0, p0, LW1/b;->e:Z
 
-.method public c(ILandroid/view/View;)V
-    .locals 3
+    const-class v1, Lid/s;
 
-    invoke-virtual {p2}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    const/16 v2, 0x7d0
 
-    move-result-object v0
+    const/4 v3, 0x1
 
-    check-cast v0, Lcom/android/camera/fragment/clone/VideoViewHolder;
+    if-eqz v0, :cond_0
 
-    new-instance v1, Ljh/o;
+    iput v2, p0, LW1/b;->g:I
 
-    invoke-direct {v1, p1, p2}, Ljh/o;-><init>(ILandroid/view/View;)V
-
-    iget-object p1, v0, Lcom/android/camera/fragment/clone/VideoViewHolder;->a:Ljava/lang/ref/WeakReference;
-
-    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Lcom/android/camera/videoplayer/ui/VideoPlayerView;
-
-    move-object p2, p0
-
-    check-cast p2, LW1/a;
-
-    iget-object p0, p0, LW1/b;->b:Lv5/b;
-
-    if-eqz p1, :cond_0
-
-    iget-object p2, p2, LW1/a;->c:Landroid/content/res/AssetFileDescriptor;
-
-    if-eqz p2, :cond_0
-
-    check-cast p0, Lv5/a;
-
-    invoke-virtual {p0, v1, p1, p2}, Lv5/a;->f(Ljh/o;Lcom/android/camera/videoplayer/ui/VideoPlayerView;Landroid/content/res/AssetFileDescriptor;)V
-
-    goto :goto_0
+    goto/16 :goto_0
 
     :cond_0
-    check-cast p0, Lv5/a;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
-    sget-boolean p1, Lv5/a;->f:Z
+    move-result-object v4
 
-    const-string p2, "a"
+    const-class v5, Lf0/a;
 
-    if-eqz p1, :cond_1
+    invoke-virtual {v4, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    move-result-object v4
 
-    const-string v1, ">> stopAnyPlayback, mCurrentPlayerState "
+    check-cast v4, Lf0/a;
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iget v5, p0, LW1/b;->a:I
 
-    iget-object v1, p0, Lv5/a;->e:Lu5/c;
+    invoke-virtual {v4, v5}, Lf0/a;->getComponentValue(I)Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-result-object v4
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    move-result-object v0
+    move-result-object v5
 
-    invoke-static {p2, v0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    const-class v6, Lh0/x0;
+
+    invoke-virtual {v5, v6}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lh0/x0;
+
+    iget v6, p0, LW1/b;->a:I
+
+    const-class v7, Ld0/f0;
+
+    const/16 v8, 0x3a98
+
+    const/16 v9, 0x2710
+
+    sparse-switch v6, :sswitch_data_0
+
+    iput v9, p0, LW1/b;->g:I
+
+    goto/16 :goto_0
+
+    :sswitch_0
+    const/16 v2, 0x27d8
+
+    iput v2, p0, LW1/b;->g:I
+
+    goto/16 :goto_0
+
+    :sswitch_1
+    iput v9, p0, LW1/b;->g:I
+
+    goto/16 :goto_0
+
+    :sswitch_2
+    invoke-static {}, Lb0/a;->d()Lj0/a;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v1}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
+
+    move-result-object v2
+
+    check-cast v2, Lid/s;
+
+    invoke-virtual {v2}, Lid/s;->f()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    const/16 v8, 0x1388
 
     :cond_1
-    iget-object v0, p0, Lv5/a;->a:Lu5/b;
+    iput v8, p0, LW1/b;->g:I
 
-    invoke-virtual {v0}, Lu5/b;->c()V
+    goto/16 :goto_0
 
-    if-eqz p1, :cond_2
+    :sswitch_3
+    invoke-static {v4}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    move-result v2
 
-    const-string/jumbo v2, "stopAnyPlayback, mCurrentPlayerState "
+    iput v2, p0, LW1/b;->g:I
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    goto/16 :goto_0
 
-    iget-object v2, p0, Lv5/a;->e:Lu5/c;
+    :sswitch_4
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-result-object v2
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2, v7}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-static {p2, v1}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    check-cast v2, Ld0/f0;
+
+    iget-object v2, v2, Ld0/f0;->n:Lq6/y;
+
+    if-eqz v2, :cond_7
+
+    iget-boolean v4, v2, Lq6/y;->f:Z
+
+    if-eqz v4, :cond_7
+
+    iput-boolean v3, p0, LW1/b;->l:Z
+
+    iget v2, v2, Lq6/y;->b:I
+
+    iput v2, p0, LW1/b;->g:I
+
+    goto/16 :goto_0
+
+    :sswitch_5
+    if-eqz v5, :cond_2
+
+    invoke-virtual {v5}, Lh0/x0;->c()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_2
+
+    invoke-virtual {v5}, Lh0/x0;->b()I
+
+    move-result v2
+
+    iput v2, p0, LW1/b;->g:I
+
+    iput-boolean v3, p0, LW1/b;->l:Z
+
+    goto/16 :goto_0
 
     :cond_2
-    invoke-virtual {v0}, Lu5/b;->b()V
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    invoke-virtual {p0}, Lv5/a;->i()V
+    move-result-object v4
 
-    invoke-virtual {v0}, Lu5/b;->d()V
+    invoke-virtual {v4}, Lh0/w0;->E()Z
 
-    if-eqz p1, :cond_3
+    move-result v4
 
-    new-instance p1, Ljava/lang/StringBuilder;
+    if-eqz v4, :cond_3
 
-    const-string v0, "<< stopAnyPlayback, mCurrentPlayerState "
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    move-result-object v2
 
-    iget-object p0, p0, Lv5/a;->e:Lu5/c;
+    iget v2, v2, Lh0/w0;->C:I
 
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iput v2, p0, LW1/b;->g:I
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {p2, p0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    goto/16 :goto_0
 
     :cond_3
-    :goto_0
-    return-void
-.end method
+    iput v2, p0, LW1/b;->g:I
 
-.method public final f(Landroid/view/View;)I
-    .locals 2
+    iput-boolean v3, p0, LW1/b;->l:Z
 
-    iget-object p0, p0, LW1/b;->a:Landroid/graphics/Rect;
+    goto/16 :goto_0
 
-    invoke-virtual {p1, p0}, Landroid/view/View;->getLocalVisibleRect(Landroid/graphics/Rect;)Z
+    :sswitch_6
+    if-eqz v5, :cond_7
 
-    sget-boolean v0, Ls0/e;->n:Z
+    iget-boolean v2, v5, Lh0/x0;->h:Z
 
-    const/16 v1, 0x64
+    if-eqz v2, :cond_7
 
-    if-eqz v0, :cond_2
+    iput-boolean v3, p0, LW1/b;->l:Z
 
-    sget-boolean v0, LG7/b;->i:Z
+    invoke-virtual {v5}, Lh0/x0;->b()I
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    move-result v2
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput v2, p0, LW1/b;->g:I
 
-    invoke-static {}, LG7/b;->R()Z
+    goto/16 :goto_0
 
-    move-result v0
+    :sswitch_7
+    invoke-virtual {p0}, LW1/b;->c()Z
 
-    if-eqz v0, :cond_2
+    move-result v2
 
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+    if-eqz v2, :cond_4
 
-    move-result p1
+    iput-boolean v3, p0, LW1/b;->l:Z
 
-    iget v0, p0, Landroid/graphics/Rect;->left:I
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    if-lez v0, :cond_0
+    move-result-object v2
 
-    sub-int p0, p1, v0
+    const-class v4, Ld0/B0;
 
-    mul-int/2addr p0, v1
+    invoke-virtual {v2, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    div-int v1, p0, p1
+    move-result-object v2
+
+    check-cast v2, Ld0/B0;
+
+    iget v4, p0, LW1/b;->a:I
+
+    invoke-virtual {v2, v4}, Ld0/B0;->getComponentValue(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v4
+
+    const-wide/32 v6, 0xf4240
+
+    div-long/2addr v4, v6
+
+    long-to-int v2, v4
+
+    iput v2, p0, LW1/b;->g:I
+
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
+
+    move-result-object v2
+
+    const-class v4, Ld0/X;
+
+    invoke-virtual {v2, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ld0/X;
+
+    iget v4, p0, LW1/b;->a:I
+
+    invoke-virtual {v2, v4}, Ld0/X;->m(I)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_7
+
+    iget v4, p0, LW1/b;->g:I
+
+    invoke-virtual {v2}, Ld0/X;->i()I
+
+    move-result v2
+
+    mul-int/2addr v2, v4
+
+    iput v2, p0, LW1/b;->g:I
+
+    goto/16 :goto_0
+
+    :cond_4
+    if-eqz v5, :cond_5
+
+    invoke-virtual {v5}, Lh0/x0;->c()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_5
+
+    invoke-virtual {v5}, Lh0/x0;->b()I
+
+    move-result v2
+
+    iput v2, p0, LW1/b;->g:I
+
+    iput-boolean v3, p0, LW1/b;->l:Z
 
     goto :goto_0
 
-    :cond_0
-    iget p0, p0, Landroid/graphics/Rect;->right:I
+    :cond_5
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    if-lez p0, :cond_1
+    move-result-object v2
 
-    if-ge p0, p1, :cond_1
+    invoke-virtual {v2, v7}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    mul-int/2addr p0, v1
+    move-result-object v2
 
-    div-int v1, p0, p1
+    check-cast v2, Ld0/f0;
 
-    :cond_1
+    iget-object v2, v2, Ld0/f0;->n:Lq6/y;
+
+    if-eqz v2, :cond_7
+
+    iget-boolean v4, v2, Lq6/y;->f:Z
+
+    if-eqz v4, :cond_7
+
+    iput-boolean v3, p0, LW1/b;->l:Z
+
+    iget v2, v2, Lq6/y;->b:I
+
+    iput v2, p0, LW1/b;->g:I
+
+    goto :goto_0
+
+    :sswitch_8
+    iput v8, p0, LW1/b;->g:I
+
+    if-eqz v5, :cond_6
+
+    iget-boolean v2, v5, Lh0/x0;->h:Z
+
+    if-eqz v2, :cond_6
+
+    iput-boolean v3, p0, LW1/b;->l:Z
+
+    invoke-virtual {v5}, Lh0/x0;->b()I
+
+    move-result v2
+
+    iput v2, p0, LW1/b;->g:I
+
+    :cond_6
+    invoke-static {}, LX3/T0;->impl()Ljava/util/Optional;
+
+    move-result-object v2
+
+    new-instance v4, LC3/T0;
+
+    const/4 v5, 0x7
+
+    invoke-direct {v4, v5}, LC3/T0;-><init>(I)V
+
+    invoke-virtual {v2, v4}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object v2
+
+    sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-virtual {v2, v4}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Boolean;
+
+    invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_7
+
+    iput-boolean v3, p0, LW1/b;->p:Z
+
+    goto :goto_0
+
+    :sswitch_9
+    invoke-static {v4}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v2
+
+    iput v2, p0, LW1/b;->g:I
+
+    sget-object v2, LU3/g$a;->a:LU3/g;
+
+    const-class v4, LX3/m0;
+
+    invoke-virtual {v2, v4}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
+
+    move-result-object v2
+
+    check-cast v2, LX3/m0;
+
+    if-eqz v2, :cond_7
+
+    iget v4, p0, LW1/b;->g:I
+
+    int-to-float v4, v4
+
+    invoke-interface {v2}, LX3/m0;->getRecordSpeed()F
+
+    move-result v2
+
+    div-float/2addr v4, v2
+
+    float-to-int v2, v4
+
+    iput v2, p0, LW1/b;->g:I
+
+    :cond_7
     :goto_0
-    return v1
+    iget v2, p0, LW1/b;->a:I
 
-    :cond_2
-    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
+    const/16 v4, 0xa3
 
-    move-result p1
+    const/16 v5, 0xcb
 
-    iget v0, p0, Landroid/graphics/Rect;->top:I
+    const/4 v6, 0x0
 
-    if-lez v0, :cond_3
+    if-eq v2, v4, :cond_8
 
-    sub-int p0, p1, v0
+    const/16 v4, 0xa1
 
-    mul-int/2addr p0, v1
+    if-eq v2, v4, :cond_8
 
-    div-int v1, p0, p1
+    if-eq v2, v5, :cond_8
+
+    const/16 v4, 0xad
+
+    if-eq v2, v4, :cond_8
+
+    if-nez v0, :cond_8
+
+    const/16 v4, 0xbd
+
+    if-eq v2, v4, :cond_8
+
+    const/16 v4, 0xd9
+
+    if-eq v2, v4, :cond_8
+
+    const/16 v4, 0xd4
+
+    if-eq v2, v4, :cond_8
+
+    move v2, v3
 
     goto :goto_1
 
-    :cond_3
-    iget p0, p0, Landroid/graphics/Rect;->bottom:I
+    :cond_8
+    move v2, v6
 
-    if-lez p0, :cond_4
-
-    if-ge p0, p1, :cond_4
-
-    mul-int/2addr p0, v1
-
-    div-int v1, p0, p1
-
-    :cond_4
     :goto_1
-    return v1
+    iput-boolean v2, p0, LW1/b;->d:Z
+
+    iput-boolean v6, p0, LW1/b;->h:Z
+
+    invoke-static {}, Lb0/a;->g()Lf0/j;
+
+    move-result-object v2
+
+    const-class v4, Lu4/c;
+
+    invoke-virtual {v2, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lu4/c;
+
+    invoke-virtual {v2}, Lu4/c;->b()Z
+
+    move-result v2
+
+    iput-boolean v2, p0, LW1/b;->k:Z
+
+    if-nez v2, :cond_9
+
+    iget-boolean v2, p0, LW1/b;->l:Z
+
+    if-eqz v2, :cond_a
+
+    :cond_9
+    iput-boolean v6, p0, LW1/b;->d:Z
+
+    :cond_a
+    if-eqz v0, :cond_b
+
+    iget-boolean v0, p0, LW1/b;->c:Z
+
+    if-nez v0, :cond_b
+
+    move v0, v3
+
+    goto :goto_2
+
+    :cond_b
+    move v0, v6
+
+    :goto_2
+    iput-boolean v0, p0, LW1/b;->i:Z
+
+    iput-boolean v3, p0, LW1/b;->m:Z
+
+    iget v0, p0, LW1/b;->a:I
+
+    const/16 v2, 0xbb
+
+    if-eq v0, v2, :cond_e
+
+    const/16 v2, 0xbf
+
+    if-eq v0, v2, :cond_f
+
+    if-eq v0, v5, :cond_d
+
+    const/16 v1, 0xd0
+
+    if-eq v0, v1, :cond_c
+
+    goto :goto_3
+
+    :cond_c
+    iput-boolean v6, p0, LW1/b;->m:Z
+
+    goto :goto_3
+
+    :cond_d
+    invoke-static {}, Lb0/a;->d()Lj0/a;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
+
+    move-result-object v0
+
+    check-cast v0, Lid/s;
+
+    invoke-virtual {v0}, Lid/s;->f()Z
+
+    move-result v0
+
+    xor-int/2addr v0, v3
+
+    iput-boolean v0, p0, LW1/b;->m:Z
+
+    goto :goto_3
+
+    :cond_e
+    iput-boolean v3, p0, LW1/b;->l:Z
+
+    :cond_f
+    invoke-static {}, LX3/e;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, LC/t0;
+
+    const/4 v2, 0x7
+
+    invoke-direct {v1, p0, v2}, LC/t0;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :goto_3
+    invoke-static {}, Lu0/b;->b()Z
+
+    move-result v0
+
+    iput-boolean v0, p0, LW1/b;->n:Z
+
+    return-void
+
+    nop
+
+    :sswitch_data_0
+    .sparse-switch
+        0xa1 -> :sswitch_9
+        0xa3 -> :sswitch_8
+        0xa7 -> :sswitch_7
+        0xab -> :sswitch_6
+        0xad -> :sswitch_5
+        0xaf -> :sswitch_4
+        0xb7 -> :sswitch_3
+        0xbe -> :sswitch_3
+        0xcb -> :sswitch_2
+        0xd4 -> :sswitch_1
+        0xd9 -> :sswitch_0
+        0xe1 -> :sswitch_8
+        0xe4 -> :sswitch_6
+    .end sparse-switch
+.end method
+
+.method public final c()Z
+    .locals 2
+
+    iget v0, p0, LW1/b;->a:I
+
+    const/16 v1, 0xbb
+
+    if-ne v0, v1, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/16 v1, 0xa7
+
+    if-eq v0, v1, :cond_1
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
+
+    move-result-object v0
+
+    const-class v1, Ld0/B0;
+
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ld0/B0;
+
+    iget p0, p0, LW1/b;->a:I
+
+    invoke-virtual {v0, p0}, Ld0/B0;->o(I)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final d(I)V
+    .locals 0
+
+    iput p1, p0, LW1/b;->g:I
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, LW1/b;->d:Z
+
+    return-void
 .end method

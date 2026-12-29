@@ -371,7 +371,9 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_2
 
@@ -532,11 +534,11 @@
 
     iput-object v0, p0, Lnet/majorkernelpanic/streaming/audio/AACStream;->mSampleBuffer:[B
 
-    new-instance v0, Landroid/media/AudioRecord;
+    new-instance v1, Landroid/media/AudioRecord;
 
-    iget-object v1, p0, Lnet/majorkernelpanic/streaming/audio/AudioStream;->mQuality:Lnet/majorkernelpanic/streaming/audio/AudioQuality;
+    iget-object v0, p0, Lnet/majorkernelpanic/streaming/audio/AudioStream;->mQuality:Lnet/majorkernelpanic/streaming/audio/AudioQuality;
 
-    iget v3, v1, Lnet/majorkernelpanic/streaming/audio/AudioQuality;->samplingRate:I
+    iget v3, v0, Lnet/majorkernelpanic/streaming/audio/AudioQuality;->samplingRate:I
 
     const/4 v5, 0x2
 
@@ -546,11 +548,9 @@
 
     const/16 v4, 0x10
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v6}, Landroid/media/AudioRecord;-><init>(IIIII)V
 
-    iput-object v0, p0, Lnet/majorkernelpanic/streaming/audio/AACStream;->mAudioRecord:Landroid/media/AudioRecord;
+    iput-object v1, p0, Lnet/majorkernelpanic/streaming/audio/AACStream;->mAudioRecord:Landroid/media/AudioRecord;
 
     invoke-direct {p0}, Lnet/majorkernelpanic/streaming/audio/AACStream;->createAudioFormat()Landroid/media/MediaFormat;
 
@@ -558,7 +558,7 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "startStreaming: "
+    const-string v2, "startStreaming: "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

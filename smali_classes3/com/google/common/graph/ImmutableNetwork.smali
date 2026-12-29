@@ -64,6 +64,16 @@
     return-void
 .end method
 
+.method public static synthetic a(Lcom/google/common/graph/Network;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/common/graph/ImmutableNetwork;->lambda$targetNodeFn$1(Lcom/google/common/graph/Network;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method private static adjacentNodeFn(Lcom/google/common/graph/Network;Ljava/lang/Object;)Lcom/google/common/base/Function;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
@@ -80,11 +90,31 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/google/common/graph/ImmutableNetwork$3;
+    new-instance v0, Lcom/google/common/graph/l;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/common/graph/ImmutableNetwork$3;-><init>(Lcom/google/common/graph/Network;Ljava/lang/Object;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/common/graph/l;-><init>(Lcom/google/common/graph/Network;Ljava/lang/Object;)V
 
     return-object v0
+.end method
+
+.method public static synthetic b(Lcom/google/common/graph/Network;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/google/common/graph/ImmutableNetwork;->lambda$sourceNodeFn$0(Lcom/google/common/graph/Network;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic c(Lcom/google/common/graph/Network;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-static {p0, p1, p2}, Lcom/google/common/graph/ImmutableNetwork;->lambda$adjacentNodeFn$2(Lcom/google/common/graph/Network;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 .method private static connectionsOf(Lcom/google/common/graph/Network;Ljava/lang/Object;)Lcom/google/common/graph/NetworkConnections;
@@ -151,14 +181,13 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {v0, v1, p1}, Lcom/google/common/graph/DirectedNetworkConnections;->ofImmutable(Ljava/util/Map;Ljava/util/Map;I)Lcom/google/common/graph/DirectedNetworkConnections;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 
     :cond_1
@@ -184,14 +213,13 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     invoke-static {p1}, Lcom/google/common/graph/UndirectedNetworkConnections;->ofImmutable(Ljava/util/Map;)Lcom/google/common/graph/UndirectedNetworkConnections;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -248,7 +276,7 @@
     .line 2
     check-cast p0, Lcom/google/common/graph/ImmutableNetwork;
 
-    goto :goto_0
+    return-object p0
 
     .line 3
     :cond_0
@@ -256,10 +284,7 @@
 
     invoke-direct {v0, p0}, Lcom/google/common/graph/ImmutableNetwork;-><init>(Lcom/google/common/graph/Network;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method private static getEdgeToReferenceNode(Lcom/google/common/graph/Network;)Ljava/util/Map;
@@ -314,7 +339,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->build()Lcom/google/common/collect/ImmutableMap;
+    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->buildOrThrow()Lcom/google/common/collect/ImmutableMap;
 
     move-result-object p0
 
@@ -371,7 +396,49 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->build()Lcom/google/common/collect/ImmutableMap;
+    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->buildOrThrow()Lcom/google/common/collect/ImmutableMap;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static synthetic lambda$adjacentNodeFn$2(Lcom/google/common/graph/Network;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-interface {p0, p2}, Lcom/google/common/graph/Network;->incidentNodes(Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    invoke-virtual {p0, p1}, Lcom/google/common/graph/EndpointPair;->adjacentNode(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static synthetic lambda$sourceNodeFn$0(Lcom/google/common/graph/Network;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-interface {p0, p1}, Lcom/google/common/graph/Network;->incidentNodes(Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lcom/google/common/graph/EndpointPair;->source()Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static synthetic lambda$targetNodeFn$1(Lcom/google/common/graph/Network;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-interface {p0, p1}, Lcom/google/common/graph/Network;->incidentNodes(Ljava/lang/Object;)Lcom/google/common/graph/EndpointPair;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lcom/google/common/graph/EndpointPair;->target()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -394,9 +461,9 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/google/common/graph/ImmutableNetwork$1;
+    new-instance v0, Lcom/google/common/graph/k;
 
-    invoke-direct {v0, p0}, Lcom/google/common/graph/ImmutableNetwork$1;-><init>(Lcom/google/common/graph/Network;)V
+    invoke-direct {v0, p0}, Lcom/google/common/graph/k;-><init>(Lcom/google/common/graph/Network;)V
 
     return-object v0
 .end method
@@ -417,9 +484,9 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/google/common/graph/ImmutableNetwork$2;
+    new-instance v0, Lcom/google/common/graph/m;
 
-    invoke-direct {v0, p0}, Lcom/google/common/graph/ImmutableNetwork$2;-><init>(Lcom/google/common/graph/Network;)V
+    invoke-direct {v0, p0}, Lcom/google/common/graph/m;-><init>(Lcom/google/common/graph/Network;)V
 
     return-object v0
 .end method

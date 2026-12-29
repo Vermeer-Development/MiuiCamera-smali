@@ -22,14 +22,14 @@
         "T",
         "",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "emit",
-        "(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;",
         "Landroidx/lifecycle/LiveData;",
         "source",
-        "LSg/X;",
+        "LVg/V;",
         "emitSource",
-        "(Landroidx/lifecycle/LiveData;Lof/e;)Ljava/lang/Object;",
+        "(Landroidx/lifecycle/LiveData;Lrf/e;)Ljava/lang/Object;",
         "getLatestValue",
         "()Ljava/lang/Object;",
         "latestValue",
@@ -46,28 +46,28 @@
 
 
 # virtual methods
-.method public abstract emit(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public abstract emit(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 .end method
 
-.method public abstract emitSource(Landroidx/lifecycle/LiveData;Lof/e;)Ljava/lang/Object;
+.method public abstract emitSource(Landroidx/lifecycle/LiveData;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/lifecycle/LiveData<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "LSg/X;",
+            "LVg/V;",
             ">;)",
             "Ljava/lang/Object;"
         }

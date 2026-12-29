@@ -20,7 +20,7 @@
         "source",
         "",
         "byteCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "write",
         "(Lokio/Buffer;J)V",
         "flush",

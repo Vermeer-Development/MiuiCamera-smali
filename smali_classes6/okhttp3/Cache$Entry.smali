@@ -42,7 +42,7 @@
         "Lokio/BufferedSink;",
         "sink",
         "certificates",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeCertList",
         "(Lokio/BufferedSink;Ljava/util/List;)V",
         "Lokhttp3/internal/cache/DiskLruCache$Editor;",
@@ -471,8 +471,6 @@
 
     move-result v1
 
-    const/4 v2, 0x0
-
     if-eqz v1, :cond_6
 
     .line 25
@@ -483,9 +481,9 @@
     .line 26
     invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
 
-    move-result v3
+    move-result v2
 
-    if-gtz v3, :cond_5
+    if-gtz v2, :cond_5
 
     .line 27
     invoke-interface {v0}, Lokio/BufferedSource;->readUtf8LineStrict()Ljava/lang/String;
@@ -493,37 +491,37 @@
     move-result-object v1
 
     .line 28
-    sget-object v3, Lokhttp3/CipherSuite;->Companion:Lokhttp3/CipherSuite$Companion;
+    sget-object v2, Lokhttp3/CipherSuite;->Companion:Lokhttp3/CipherSuite$Companion;
 
-    invoke-virtual {v3, v1}, Lokhttp3/CipherSuite$Companion;->forJavaName(Ljava/lang/String;)Lokhttp3/CipherSuite;
+    invoke-virtual {v2, v1}, Lokhttp3/CipherSuite$Companion;->forJavaName(Ljava/lang/String;)Lokhttp3/CipherSuite;
 
     move-result-object v1
 
     .line 29
     invoke-direct {p0, v0}, Lokhttp3/Cache$Entry;->readCertificateList(Lokio/BufferedSource;)Ljava/util/List;
 
-    move-result-object v3
+    move-result-object v2
 
     .line 30
     invoke-direct {p0, v0}, Lokhttp3/Cache$Entry;->readCertificateList(Lokio/BufferedSource;)Ljava/util/List;
 
-    move-result-object v4
+    move-result-object v3
 
     .line 31
     invoke-interface {v0}, Lokio/BufferedSource;->exhausted()Z
 
-    move-result v5
+    move-result v4
 
-    if-nez v5, :cond_4
+    if-nez v4, :cond_4
 
     .line 32
-    sget-object v5, Lokhttp3/TlsVersion;->Companion:Lokhttp3/TlsVersion$Companion;
+    sget-object v4, Lokhttp3/TlsVersion;->Companion:Lokhttp3/TlsVersion$Companion;
 
     invoke-interface {v0}, Lokio/BufferedSource;->readUtf8LineStrict()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {v5, v0}, Lokhttp3/TlsVersion$Companion;->forJavaName(Ljava/lang/String;)Lokhttp3/TlsVersion;
+    invoke-virtual {v4, v0}, Lokhttp3/TlsVersion$Companion;->forJavaName(Ljava/lang/String;)Lokhttp3/TlsVersion;
 
     move-result-object v0
 
@@ -535,9 +533,9 @@
 
     .line 34
     :goto_4
-    sget-object v5, Lokhttp3/Handshake;->Companion:Lokhttp3/Handshake$Companion;
+    sget-object v4, Lokhttp3/Handshake;->Companion:Lokhttp3/Handshake$Companion;
 
-    invoke-virtual {v5, v0, v1, v3, v4}, Lokhttp3/Handshake$Companion;->get(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;Ljava/util/List;)Lokhttp3/Handshake;
+    invoke-virtual {v4, v0, v1, v2, v3}, Lokhttp3/Handshake$Companion;->get(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;Ljava/util/List;)Lokhttp3/Handshake;
 
     move-result-object v0
 
@@ -571,18 +569,20 @@
 
     throw p0
 
-    .line 36
     :cond_6
-    iput-object v2, p0, Lokhttp3/Cache$Entry;->handshake:Lokhttp3/Handshake;
+    const/4 v0, 0x0
+
+    .line 36
+    iput-object v0, p0, Lokhttp3/Cache$Entry;->handshake:Lokhttp3/Handshake;
 
     .line 37
     :goto_5
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 38
-    invoke-static {p1, v2}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {p1}, Ljava/io/Closeable;->close()V
 
     return-void
 
@@ -627,7 +627,7 @@
     :catchall_1
     move-exception v0
 
-    invoke-static {p1, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
 .end method
@@ -679,7 +679,7 @@
 
     if-ne p0, v0, :cond_0
 
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
     return-object p0
 
@@ -734,15 +734,12 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_1
     return-object v1
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/io/IOException;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -841,15 +838,14 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
     return-void
 
-    :goto_1
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
     new-instance p1, Ljava/io/IOException;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -910,19 +906,18 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public final response(Lokhttp3/internal/cache/DiskLruCache$Snapshot;)Lokhttp3/Response;
     .locals 5
 
-    const-string/jumbo v0, "snapshot"
+    const-string v0, "snapshot"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1321,13 +1316,13 @@
     invoke-interface {p0, v2}, Lokio/BufferedSink;->writeByte(I)Lokio/BufferedSink;
 
     :cond_2
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     const/4 p0, 0x0
 
-    invoke-static {p1, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     return-void
 
@@ -1340,7 +1335,7 @@
     :catchall_1
     move-exception v0
 
-    invoke-static {p1, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
 .end method

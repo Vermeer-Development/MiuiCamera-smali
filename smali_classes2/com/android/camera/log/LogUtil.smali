@@ -47,13 +47,13 @@
 
     const-string v2, "LogUtil"
 
-    invoke-static {v0, v1, v2}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
     sput-object v0, Lcom/android/camera/log/LogUtil;->TAG:Ljava/lang/String;
 
-    sget-boolean v1, LG7/c;->d:Z
+    sget-boolean v1, LI7/d;->d:Z
 
     const/4 v2, 0x0
 
@@ -61,7 +61,7 @@
 
     if-eqz v1, :cond_0
 
-    sget-boolean v4, LG7/c;->b:Z
+    sget-boolean v4, LI7/d;->b:Z
 
     if-nez v4, :cond_0
 
@@ -79,7 +79,7 @@
 
     const-string v6, ""
 
-    invoke-static {v5, v6}, Lic/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v6}, Lkc/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -117,7 +117,7 @@
 
     const-string v6, "persist.sys.miui.cam.force_on"
 
-    invoke-static {v6, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v6, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v1
 
@@ -153,7 +153,7 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "stableLog="
+    const-string v2, "stableLog="
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -167,7 +167,7 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_1
+    return-void
 
     :cond_3
     const-string v1, "persist.sys.miui.cam.tmp_level"
@@ -196,7 +196,6 @@
 
     invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_1
     return-void
 .end method
 
@@ -303,7 +302,7 @@
         .end annotation
     .end param
 
-    invoke-static {p0}, Lic/f;->a(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Lkc/f;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -409,7 +408,7 @@
 
     const-string v4, "persist.logd.limit"
 
-    invoke-static {v4}, Lic/f;->a(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4}, Lkc/f;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -535,29 +534,21 @@
     goto :goto_1
 
     :pswitch_0
-    move p0, v3
-
-    goto :goto_1
+    return v3
 
     :pswitch_1
     const/4 p0, 0x6
 
-    goto :goto_1
+    return p0
 
     :pswitch_2
-    move p0, v2
-
-    goto :goto_1
+    return v2
 
     :pswitch_3
-    move p0, v0
-
-    goto :goto_1
+    return v0
 
     :pswitch_4
-    move p0, v1
-
-    goto :goto_1
+    return v1
 
     :pswitch_5
     const/4 p0, 0x7
@@ -661,13 +652,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 

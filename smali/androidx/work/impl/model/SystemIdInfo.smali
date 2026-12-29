@@ -254,7 +254,7 @@
 
     iget v2, p0, Landroidx/work/impl/model/SystemIdInfo;->generation:I
 
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
 
     move-result v0
 
@@ -298,7 +298,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, LA/S;->i(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 

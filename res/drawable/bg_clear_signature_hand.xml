@@ -2,5 +2,5 @@
 <shape
   xmlns:android="http://schemas.android.com/apk/res/android">
     <corners android:radius="4.0dip" />
-    <stroke android:width="@dimen/e2u" android:color="@color/signature_hand_clear_border_color" />
+    <stroke android:width="@dimen/e2y" android:color="@color/signature_hand_clear_border_color" />
 </shape>

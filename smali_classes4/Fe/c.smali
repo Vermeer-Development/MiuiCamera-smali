@@ -1,16 +1,23 @@
-.class public interface abstract LFe/c;
-.super Ljava/lang/Object;
+.class public LFe/c;
+.super Ljava/io/IOException;
 .source "SourceFile"
 
 
-# virtual methods
-.method public abstract b(LCe/f;)Lcom/xiaomi/okdownload/core/connection/a$a;
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
+# static fields
+.field public static final a:LFe/c$a;
 
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, LFe/c$a;
+
+    const-string v1, "Interrupted"
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    sput-object v0, LFe/c;->a:LFe/c$a;
+
+    return-void
 .end method

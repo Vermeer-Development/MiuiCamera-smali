@@ -130,199 +130,165 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 24
+    .locals 23
 
     new-instance v1, Lcom/google/protobuf/Field$Kind;
 
-    move-object v0, v1
+    const-string v0, "TYPE_UNKNOWN"
 
-    const-string v2, "TYPE_UNKNOWN"
+    const/4 v2, 0x0
 
-    const/4 v3, 0x0
-
-    invoke-direct {v1, v2, v3, v3}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v1, v0, v2, v2}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v1, Lcom/google/protobuf/Field$Kind;->TYPE_UNKNOWN:Lcom/google/protobuf/Field$Kind;
 
     new-instance v2, Lcom/google/protobuf/Field$Kind;
 
-    move-object v1, v2
+    const-string v0, "TYPE_DOUBLE"
 
-    const-string v3, "TYPE_DOUBLE"
+    const/4 v3, 0x1
 
-    const/4 v4, 0x1
-
-    invoke-direct {v2, v3, v4, v4}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v2, v0, v3, v3}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v2, Lcom/google/protobuf/Field$Kind;->TYPE_DOUBLE:Lcom/google/protobuf/Field$Kind;
 
     new-instance v3, Lcom/google/protobuf/Field$Kind;
 
-    move-object v2, v3
+    const-string v0, "TYPE_FLOAT"
 
-    const-string v4, "TYPE_FLOAT"
+    const/4 v4, 0x2
 
-    const/4 v5, 0x2
-
-    invoke-direct {v3, v4, v5, v5}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v3, v0, v4, v4}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v3, Lcom/google/protobuf/Field$Kind;->TYPE_FLOAT:Lcom/google/protobuf/Field$Kind;
 
     new-instance v4, Lcom/google/protobuf/Field$Kind;
 
-    move-object v3, v4
+    const-string v0, "TYPE_INT64"
 
-    const-string v5, "TYPE_INT64"
+    const/4 v5, 0x3
 
-    const/4 v6, 0x3
-
-    invoke-direct {v4, v5, v6, v6}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v4, v0, v5, v5}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v4, Lcom/google/protobuf/Field$Kind;->TYPE_INT64:Lcom/google/protobuf/Field$Kind;
 
     new-instance v5, Lcom/google/protobuf/Field$Kind;
 
-    move-object v4, v5
+    const-string v0, "TYPE_UINT64"
 
-    const-string v6, "TYPE_UINT64"
+    const/4 v6, 0x4
 
-    const/4 v7, 0x4
-
-    invoke-direct {v5, v6, v7, v7}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v5, v0, v6, v6}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v5, Lcom/google/protobuf/Field$Kind;->TYPE_UINT64:Lcom/google/protobuf/Field$Kind;
 
     new-instance v6, Lcom/google/protobuf/Field$Kind;
 
-    move-object v5, v6
+    const-string v0, "TYPE_INT32"
 
-    const-string v7, "TYPE_INT32"
+    const/4 v7, 0x5
 
-    const/4 v8, 0x5
-
-    invoke-direct {v6, v7, v8, v8}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v6, v0, v7, v7}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v6, Lcom/google/protobuf/Field$Kind;->TYPE_INT32:Lcom/google/protobuf/Field$Kind;
 
     new-instance v7, Lcom/google/protobuf/Field$Kind;
 
-    move-object v6, v7
+    const-string v0, "TYPE_FIXED64"
 
-    const-string v8, "TYPE_FIXED64"
+    const/4 v8, 0x6
 
-    const/4 v9, 0x6
-
-    invoke-direct {v7, v8, v9, v9}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v7, v0, v8, v8}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v7, Lcom/google/protobuf/Field$Kind;->TYPE_FIXED64:Lcom/google/protobuf/Field$Kind;
 
     new-instance v8, Lcom/google/protobuf/Field$Kind;
 
-    move-object v7, v8
+    const-string v0, "TYPE_FIXED32"
 
-    const-string v9, "TYPE_FIXED32"
+    const/4 v9, 0x7
 
-    const/4 v10, 0x7
-
-    invoke-direct {v8, v9, v10, v10}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v8, v0, v9, v9}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v8, Lcom/google/protobuf/Field$Kind;->TYPE_FIXED32:Lcom/google/protobuf/Field$Kind;
 
     new-instance v9, Lcom/google/protobuf/Field$Kind;
 
-    move-object v8, v9
+    const-string v0, "TYPE_BOOL"
 
-    const-string v10, "TYPE_BOOL"
+    const/16 v10, 0x8
 
-    const/16 v11, 0x8
-
-    invoke-direct {v9, v10, v11, v11}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v9, v0, v10, v10}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v9, Lcom/google/protobuf/Field$Kind;->TYPE_BOOL:Lcom/google/protobuf/Field$Kind;
 
     new-instance v10, Lcom/google/protobuf/Field$Kind;
 
-    move-object v9, v10
+    const-string v0, "TYPE_STRING"
 
-    const-string v11, "TYPE_STRING"
+    const/16 v11, 0x9
 
-    const/16 v12, 0x9
-
-    invoke-direct {v10, v11, v12, v12}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v10, v0, v11, v11}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v10, Lcom/google/protobuf/Field$Kind;->TYPE_STRING:Lcom/google/protobuf/Field$Kind;
 
     new-instance v11, Lcom/google/protobuf/Field$Kind;
 
-    move-object v10, v11
+    const-string v0, "TYPE_GROUP"
 
-    const-string v12, "TYPE_GROUP"
+    const/16 v12, 0xa
 
-    const/16 v13, 0xa
-
-    invoke-direct {v11, v12, v13, v13}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v0, v12, v12}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v11, Lcom/google/protobuf/Field$Kind;->TYPE_GROUP:Lcom/google/protobuf/Field$Kind;
 
     new-instance v12, Lcom/google/protobuf/Field$Kind;
 
-    move-object v11, v12
+    const-string v0, "TYPE_MESSAGE"
 
-    const-string v13, "TYPE_MESSAGE"
+    const/16 v13, 0xb
 
-    const/16 v14, 0xb
-
-    invoke-direct {v12, v13, v14, v14}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v12, v0, v13, v13}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v12, Lcom/google/protobuf/Field$Kind;->TYPE_MESSAGE:Lcom/google/protobuf/Field$Kind;
 
     new-instance v13, Lcom/google/protobuf/Field$Kind;
 
-    move-object v12, v13
+    const-string v0, "TYPE_BYTES"
 
-    const-string v14, "TYPE_BYTES"
+    const/16 v14, 0xc
 
-    const/16 v15, 0xc
-
-    invoke-direct {v13, v14, v15, v15}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v13, v0, v14, v14}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v13, Lcom/google/protobuf/Field$Kind;->TYPE_BYTES:Lcom/google/protobuf/Field$Kind;
 
     new-instance v14, Lcom/google/protobuf/Field$Kind;
 
-    move-object v13, v14
+    const-string v0, "TYPE_UINT32"
 
-    const-string v15, "TYPE_UINT32"
+    const/16 v15, 0xd
 
-    move-object/from16 v20, v0
-
-    const/16 v0, 0xd
-
-    invoke-direct {v14, v15, v0, v0}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v14, v0, v15, v15}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v14, Lcom/google/protobuf/Field$Kind;->TYPE_UINT32:Lcom/google/protobuf/Field$Kind;
 
-    new-instance v0, Lcom/google/protobuf/Field$Kind;
+    new-instance v15, Lcom/google/protobuf/Field$Kind;
 
-    move-object v14, v0
+    const-string v0, "TYPE_ENUM"
 
-    const-string v15, "TYPE_ENUM"
-
-    move-object/from16 v21, v1
+    move-object/from16 v16, v1
 
     const/16 v1, 0xe
 
-    invoke-direct {v0, v15, v1, v1}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v15, v0, v1, v1}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/google/protobuf/Field$Kind;->TYPE_ENUM:Lcom/google/protobuf/Field$Kind;
+    sput-object v15, Lcom/google/protobuf/Field$Kind;->TYPE_ENUM:Lcom/google/protobuf/Field$Kind;
 
     new-instance v0, Lcom/google/protobuf/Field$Kind;
 
-    move-object v15, v0
-
     const-string v1, "TYPE_SFIXED32"
 
-    move-object/from16 v22, v2
+    move-object/from16 v17, v2
 
     const/16 v2, 0xf
 
@@ -330,67 +296,75 @@
 
     sput-object v0, Lcom/google/protobuf/Field$Kind;->TYPE_SFIXED32:Lcom/google/protobuf/Field$Kind;
 
-    new-instance v0, Lcom/google/protobuf/Field$Kind;
+    new-instance v1, Lcom/google/protobuf/Field$Kind;
 
-    move-object/from16 v16, v0
-
-    const-string v1, "TYPE_SFIXED64"
-
-    const/16 v2, 0x10
-
-    invoke-direct {v0, v1, v2, v2}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/protobuf/Field$Kind;->TYPE_SFIXED64:Lcom/google/protobuf/Field$Kind;
-
-    new-instance v0, Lcom/google/protobuf/Field$Kind;
-
-    move-object/from16 v17, v0
-
-    const-string v1, "TYPE_SINT32"
-
-    const/16 v2, 0x11
-
-    invoke-direct {v0, v1, v2, v2}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/protobuf/Field$Kind;->TYPE_SINT32:Lcom/google/protobuf/Field$Kind;
-
-    new-instance v0, Lcom/google/protobuf/Field$Kind;
+    const-string v2, "TYPE_SFIXED64"
 
     move-object/from16 v18, v0
 
-    const-string v1, "TYPE_SINT64"
+    const/16 v0, 0x10
 
-    const/16 v2, 0x12
+    invoke-direct {v1, v2, v0, v0}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v1, v2, v2}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/google/protobuf/Field$Kind;->TYPE_SINT64:Lcom/google/protobuf/Field$Kind;
+    sput-object v1, Lcom/google/protobuf/Field$Kind;->TYPE_SFIXED64:Lcom/google/protobuf/Field$Kind;
 
     new-instance v0, Lcom/google/protobuf/Field$Kind;
 
-    move-object/from16 v19, v0
+    const-string v2, "TYPE_SINT32"
 
-    const/16 v1, 0x13
+    move-object/from16 v19, v1
 
-    const/4 v2, -0x1
+    const/16 v1, 0x11
 
-    move-object/from16 v23, v3
+    invoke-direct {v0, v2, v1, v1}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+
+    sput-object v0, Lcom/google/protobuf/Field$Kind;->TYPE_SINT32:Lcom/google/protobuf/Field$Kind;
+
+    new-instance v1, Lcom/google/protobuf/Field$Kind;
+
+    const-string v2, "TYPE_SINT64"
+
+    move-object/from16 v20, v0
+
+    const/16 v0, 0x12
+
+    invoke-direct {v1, v2, v0, v0}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+
+    sput-object v1, Lcom/google/protobuf/Field$Kind;->TYPE_SINT64:Lcom/google/protobuf/Field$Kind;
+
+    new-instance v0, Lcom/google/protobuf/Field$Kind;
+
+    const/16 v2, 0x13
+
+    move-object/from16 v21, v1
+
+    const/4 v1, -0x1
+
+    move-object/from16 v22, v3
 
     const-string v3, "UNRECOGNIZED"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v3, v2, v1}, Lcom/google/protobuf/Field$Kind;-><init>(Ljava/lang/String;II)V
 
     sput-object v0, Lcom/google/protobuf/Field$Kind;->UNRECOGNIZED:Lcom/google/protobuf/Field$Kind;
 
-    move-object/from16 v0, v20
+    move-object/from16 v1, v16
 
-    move-object/from16 v1, v21
+    move-object/from16 v2, v17
 
-    move-object/from16 v2, v22
+    move-object/from16 v16, v18
 
-    move-object/from16 v3, v23
+    move-object/from16 v17, v19
 
-    filled-new-array/range {v0 .. v19}, [Lcom/google/protobuf/Field$Kind;
+    move-object/from16 v18, v20
+
+    move-object/from16 v19, v21
+
+    move-object/from16 v3, v22
+
+    move-object/from16 v20, v0
+
+    filled-new-array/range {v1 .. v20}, [Lcom/google/protobuf/Field$Kind;
 
     move-result-object v0
 

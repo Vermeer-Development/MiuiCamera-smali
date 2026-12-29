@@ -112,7 +112,7 @@
 
     const/4 v7, 0x2
 
-    const-string v8, "parse "
+    const-string/jumbo v8, "parse "
 
     if-eq v6, v7, :cond_3
 

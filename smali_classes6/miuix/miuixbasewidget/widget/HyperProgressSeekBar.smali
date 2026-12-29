@@ -14,17 +14,15 @@
 
 
 # static fields
+.field public static final A0:Lmiuix/animation/property/IntValueProperty;
+
 .field public static final B0:Lmiuix/animation/property/IntValueProperty;
 
 .field public static final C0:Lmiuix/animation/property/IntValueProperty;
 
-.field public static final D0:Lmiuix/animation/property/IntValueProperty;
-
 
 # instance fields
 .field public A:I
-
-.field public final A0:Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;
 
 .field public C:I
 
@@ -40,17 +38,19 @@
 
 .field public final c:[F
 
+.field public final c0:I
+
 .field public final d:[F
 
-.field public final d0:I
+.field public d0:I
 
 .field public final e:[F
 
-.field public e0:I
+.field public e0:Z
 
 .field public final f:[F
 
-.field public f0:Z
+.field public f0:Landroid/graphics/drawable/Drawable;
 
 .field public g:F
 
@@ -58,11 +58,11 @@
 
 .field public h:Landroid/graphics/BitmapShader;
 
-.field public h0:Landroid/graphics/drawable/Drawable;
+.field public h0:Z
 
 .field public i:F
 
-.field public i0:Z
+.field public final i0:I
 
 .field public j:I
 
@@ -82,7 +82,7 @@
 
 .field public n:Landroid/widget/SeekBar$OnSeekBarChangeListener;
 
-.field public final n0:I
+.field public n0:F
 
 .field public o:Z
 
@@ -94,11 +94,11 @@
 
 .field public final q:I
 
-.field public q0:F
+.field public q0:I
 
 .field public r:I
 
-.field public r0:I
+.field public r0:F
 
 .field public final s:I
 
@@ -110,23 +110,23 @@
 
 .field public final u:I
 
-.field public u0:F
+.field public final u0:Landroid/graphics/RectF;
 
 .field public final v0:Landroid/graphics/RectF;
 
 .field public final w:I
 
-.field public final w0:Landroid/graphics/RectF;
+.field public final w0:Landroid/graphics/Path;
 
 .field public x:I
 
-.field public final x0:Landroid/graphics/Path;
+.field public final x0:F
 
 .field public y:I
 
-.field public final y0:F
+.field public final y0:I
 
-.field public final z0:I
+.field public final z0:Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;
 
 
 # direct methods
@@ -141,7 +141,7 @@
 
     invoke-direct {v0, v1, v2}, Lmiuix/animation/property/IntValueProperty;-><init>(Ljava/lang/String;F)V
 
-    sput-object v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->B0:Lmiuix/animation/property/IntValueProperty;
+    sput-object v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A0:Lmiuix/animation/property/IntValueProperty;
 
     new-instance v0, Lmiuix/animation/property/IntValueProperty;
 
@@ -151,7 +151,7 @@
 
     invoke-direct {v0, v1, v2}, Lmiuix/animation/property/IntValueProperty;-><init>(Ljava/lang/String;F)V
 
-    sput-object v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->C0:Lmiuix/animation/property/IntValueProperty;
+    sput-object v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->B0:Lmiuix/animation/property/IntValueProperty;
 
     new-instance v0, Lmiuix/animation/property/IntValueProperty;
 
@@ -159,7 +159,7 @@
 
     invoke-direct {v0, v1, v2}, Lmiuix/animation/property/IntValueProperty;-><init>(Ljava/lang/String;F)V
 
-    sput-object v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->D0:Lmiuix/animation/property/IntValueProperty;
+    sput-object v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->C0:Lmiuix/animation/property/IntValueProperty;
 
     return-void
 .end method
@@ -177,7 +177,7 @@
 
     const/4 v0, 0x2
 
-    sget v1, Lri/a;->miuixProgressSeekBarStyle:I
+    sget v1, Lvi/a;->miuixProgressSeekBarStyle:I
 
     invoke-direct {p0, p1, p2, v1}, Landroidx/appcompat/widget/AppCompatSeekBar;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
@@ -217,25 +217,25 @@
 
     iput v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j:I
 
-    iput v2, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->o0:F
+    iput v2, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->n0:F
 
-    iput v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iput v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     new-instance v5, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;
 
     invoke-direct {v5, p0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;-><init>(Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;)V
 
-    iput-object v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A0:Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;
+    iput-object v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;
 
-    sget-object v6, Lri/j;->HyperProgressSeekBar:[I
+    sget-object v6, Lvi/j;->HyperProgressSeekBar:[I
 
-    sget v7, Lri/i;->Widget_HyperProgressSeekBar_DayNight:I
+    sget v7, Lvi/i;->Widget_HyperProgressSeekBar_DayNight:I
 
     invoke-virtual {p1, p2, v6, v1, v7}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p2
 
-    sget v1, Lri/j;->HyperProgressSeekBar_progressBarMode:I
+    sget v1, Lvi/j;->HyperProgressSeekBar_progressBarMode:I
 
     const/4 v6, -0x1
 
@@ -247,7 +247,7 @@
 
     move-result-object v7
 
-    sget v8, Lri/b;->miuix_appcompat_hyper_progress_seekbar_shadow_default_color:I
+    sget v8, Lvi/b;->miuix_appcompat_hyper_progress_seekbar_shadow_default_color:I
 
     invoke-virtual {v7, v8}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -257,13 +257,21 @@
 
     move-result-object v8
 
-    sget v9, Lri/c;->miuix_appcompat_hyper_progress_seekbar_shadow_radius:I
+    sget v9, Lvi/c;->miuix_appcompat_hyper_progress_seekbar_shadow_radius:I
 
     invoke-virtual {v8, v9}, Landroid/content/res/Resources;->getDimension(I)F
 
     move-result v8
 
-    sget v9, Lri/j;->HyperProgressSeekBar_shadowDx:I
+    sget v9, Lvi/j;->HyperProgressSeekBar_shadowDx:I
+
+    invoke-virtual {p2, v9, v3}, Landroid/content/res/TypedArray;->getDimension(IF)F
+
+    move-result v9
+
+    iput v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->o0:F
+
+    sget v9, Lvi/j;->HyperProgressSeekBar_shadowDy:I
 
     invoke-virtual {p2, v9, v3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
@@ -271,15 +279,7 @@
 
     iput v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->p0:F
 
-    sget v9, Lri/j;->HyperProgressSeekBar_shadowDy:I
-
-    invoke-virtual {p2, v9, v3}, Landroid/content/res/TypedArray;->getDimension(IF)F
-
-    move-result v9
-
-    iput v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->q0:F
-
-    sget v9, Lri/j;->HyperProgressSeekBar_shadowHorizontalExtend:I
+    sget v9, Lvi/j;->HyperProgressSeekBar_shadowHorizontalExtend:I
 
     const/high16 v10, 0x40a00000    # 5.0f
 
@@ -287,49 +287,55 @@
 
     move-result v9
 
-    iput v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->u0:F
+    iput v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->t0:F
 
-    sget v9, Lri/j;->HyperProgressSeekBar_shadowVerticalExtend:I
+    sget v9, Lvi/j;->HyperProgressSeekBar_shadowVerticalExtend:I
 
     invoke-virtual {p2, v9, v3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
     move-result v9
 
-    iput v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->t0:F
+    iput v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->s0:F
 
-    sget v9, Lri/j;->HyperProgressSeekBar_shadowRadius:I
+    sget v9, Lvi/j;->HyperProgressSeekBar_shadowRadius:I
 
     invoke-virtual {p2, v9, v3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
     move-result v3
 
-    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->s0:F
+    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r0:F
 
-    sget v3, Lri/j;->HyperProgressSeekBar_shadowColor:I
+    sget v3, Lvi/j;->HyperProgressSeekBar_shadowColor:I
 
     invoke-virtual {p2, v3, v7}, Landroid/content/res/TypedArray;->getColor(II)I
 
     move-result v3
 
-    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r0:I
+    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->q0:I
 
     invoke-virtual {p2, v9, v8}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
     move-result v3
 
-    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->s0:F
+    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r0:F
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v3
 
-    sget v7, Lri/c;->miuix_appcompat_hyper_progress_seekbar_shadow_clip_radius:I
+    sget v7, Lvi/c;->miuix_appcompat_hyper_progress_seekbar_shadow_clip_radius:I
 
     invoke-virtual {v3, v7}, Landroid/content/res/Resources;->getDimension(I)F
 
     move-result v3
 
-    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:F
+    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->x0:F
+
+    new-instance v3, Landroid/graphics/RectF;
+
+    invoke-direct {v3}, Landroid/graphics/RectF;-><init>()V
+
+    iput-object v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->u0:Landroid/graphics/RectF;
 
     new-instance v3, Landroid/graphics/RectF;
 
@@ -337,17 +343,11 @@
 
     iput-object v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->v0:Landroid/graphics/RectF;
 
-    new-instance v3, Landroid/graphics/RectF;
-
-    invoke-direct {v3}, Landroid/graphics/RectF;-><init>()V
-
-    iput-object v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->w0:Landroid/graphics/RectF;
-
     new-instance v3, Landroid/graphics/Path;
 
     invoke-direct {v3}, Landroid/graphics/Path;-><init>()V
 
-    iput-object v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->x0:Landroid/graphics/Path;
+    iput-object v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->w0:Landroid/graphics/Path;
 
     new-instance v3, Landroid/graphics/Paint;
 
@@ -381,7 +381,19 @@
 
     move-result-object v3
 
-    sget v8, Lri/c;->miuix_appcompat_hyper_progress_seekbar_min_height:I
+    sget v8, Lvi/c;->miuix_appcompat_hyper_progress_seekbar_min_height:I
+
+    invoke-virtual {v3, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v3
+
+    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v3
+
+    sget v8, Lvi/c;->miuix_appcompat_hyper_progress_seekbar_height:I
 
     invoke-virtual {v3, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -389,19 +401,17 @@
 
     iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->k0:I
 
-    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    sget v3, Lvi/j;->HyperProgressSeekBar_progressSeekBarMinHeight:I
 
-    move-result-object v3
+    iget v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
 
-    sget v8, Lri/c;->miuix_appcompat_hyper_progress_seekbar_height:I
-
-    invoke-virtual {v3, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {p2, v3, v8}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result v3
 
-    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->l0:I
+    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->m0:I
 
-    sget v3, Lri/j;->HyperProgressSeekBar_progressSeekBarMinHeight:I
+    sget v3, Lvi/j;->HyperProgressSeekBar_progressSeekBarMaxHeight:I
 
     iget v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->k0:I
 
@@ -409,17 +419,7 @@
 
     move-result v3
 
-    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->n0:I
-
-    sget v3, Lri/j;->HyperProgressSeekBar_progressSeekBarMaxHeight:I
-
-    iget v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->l0:I
-
-    invoke-virtual {p2, v3, v8}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
-
-    move-result v3
-
-    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->m0:I
+    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->l0:I
 
     rem-int/lit8 v8, v3, 0x2
 
@@ -427,10 +427,10 @@
 
     sub-int/2addr v3, v7
 
-    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->m0:I
+    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->l0:I
 
     :cond_0
-    iget v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->n0:I
+    iget v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->m0:I
 
     rem-int/lit8 v8, v3, 0x2
 
@@ -438,10 +438,10 @@
 
     sub-int/2addr v3, v7
 
-    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->n0:I
+    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->m0:I
 
     :cond_1
-    iget v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->n0:I
+    iget v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->m0:I
 
     iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r:I
 
@@ -455,7 +455,7 @@
 
     iget-object v3, v3, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;->a:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
-    sget-object v8, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->B0:Lmiuix/animation/property/IntValueProperty;
+    sget-object v8, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A0:Lmiuix/animation/property/IntValueProperty;
 
     iget v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r:I
 
@@ -473,19 +473,19 @@
 
     move-result-object v3
 
-    sget v8, Lri/c;->miuix_appcompat_hyper_progress_seekbar_padding_offset:I
+    sget v8, Lvi/c;->miuix_appcompat_hyper_progress_seekbar_padding_offset:I
 
     invoke-virtual {v3, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v3
 
-    sget v8, Lri/j;->HyperProgressSeekBar_paddingOffset:I
+    sget v8, Lvi/j;->HyperProgressSeekBar_paddingOffset:I
 
     invoke-virtual {p2, v8, v3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result v3
 
-    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+    iput v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:I
 
     invoke-virtual {p0, v5}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->setOnSeekBarChangeListener(Landroid/widget/SeekBar$OnSeekBarChangeListener;)V
 
@@ -495,31 +495,31 @@
 
     if-ge v3, v5, :cond_2
 
-    iput v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iput v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     goto :goto_0
 
     :cond_2
     if-ne v1, v6, :cond_3
 
-    invoke-static {}, LZh/a;->b()I
+    invoke-static {}, Ldi/a;->b()I
 
     move-result v1
 
-    iput v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iput v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     if-ne v1, v6, :cond_4
 
-    iput v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iput v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     goto :goto_0
 
     :cond_3
-    iput v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iput v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     :cond_4
     :goto_0
-    iget v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     if-eqz v1, :cond_7
 
@@ -532,7 +532,7 @@
     :cond_5
     if-lt v3, v5, :cond_8
 
-    invoke-static {}, Landroidx/core/text/util/c;->b()V
+    invoke-static {}, Lwi/d;->a()V
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -542,13 +542,13 @@
 
     move-result-object v1
 
-    sget v3, Lri/g;->music_player_tracker:I
+    sget v3, Lvi/g;->music_player_tracker:I
 
     invoke-static {v1, v3}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->f(Landroid/content/res/Resources;I)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-static {v1}, LRh/g;->a(Ljava/lang/String;)Landroid/graphics/RuntimeShader;
+    invoke-static {v1}, Landroidx/appsearch/platformstorage/n;->b(Ljava/lang/String;)Landroid/graphics/RuntimeShader;
 
     move-result-object v1
 
@@ -563,7 +563,7 @@
 
     if-lt v3, v5, :cond_8
 
-    invoke-static {}, Landroidx/core/text/util/c;->b()V
+    invoke-static {}, Lwi/d;->a()V
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -573,13 +573,13 @@
 
     move-result-object v1
 
-    sget v3, Lri/g;->music_player_tracker_middle:I
+    sget v3, Lvi/g;->music_player_tracker_middle:I
 
     invoke-static {v1, v3}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->f(Landroid/content/res/Resources;I)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-static {v1}, LRh/g;->a(Ljava/lang/String;)Landroid/graphics/RuntimeShader;
+    invoke-static {v1}, Landroidx/appsearch/platformstorage/n;->b(Ljava/lang/String;)Landroid/graphics/RuntimeShader;
 
     move-result-object v1
 
@@ -594,7 +594,7 @@
 
     :cond_8
     :goto_1
-    iget v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     if-eqz v1, :cond_9
 
@@ -605,7 +605,7 @@
 
     move-result-object v1
 
-    sget v3, Lri/b;->miuix_appcompat_hyper_progress_seekbar_foreground_normal_color_light:I
+    sget v3, Lvi/b;->miuix_appcompat_hyper_progress_seekbar_foreground_normal_color_light:I
 
     invoke-virtual {v1, v3}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -617,7 +617,7 @@
 
     move-result-object v3
 
-    sget v4, Lri/b;->miuix_appcompat_hyper_progress_seekbar_background_disabled_color_light:I
+    sget v4, Lvi/b;->miuix_appcompat_hyper_progress_seekbar_background_disabled_color_light:I
 
     invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -629,7 +629,7 @@
 
     move-result-object v4
 
-    sget v5, Lri/b;->miuix_appcompat_hyper_progress_seekbar_background_normal_color_light:I
+    sget v5, Lvi/b;->miuix_appcompat_hyper_progress_seekbar_background_normal_color_light:I
 
     invoke-virtual {v4, v5}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -641,7 +641,7 @@
 
     move-result-object p1
 
-    sget v5, Lri/b;->miuix_appcompat_hyper_progress_seekbar_background_disabled_color_dark:I
+    sget v5, Lvi/b;->miuix_appcompat_hyper_progress_seekbar_background_disabled_color_dark:I
 
     invoke-virtual {p1, v5}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -649,7 +649,7 @@
 
     iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->w:I
 
-    sget v5, Lri/j;->HyperProgressSeekBar_foregroundPrimaryColor:I
+    sget v5, Lvi/j;->HyperProgressSeekBar_foregroundPrimaryColor:I
 
     invoke-virtual {p2, v5, v1}, Landroid/content/res/TypedArray;->getColor(II)I
 
@@ -657,7 +657,7 @@
 
     iput v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->x:I
 
-    sget v1, Lri/j;->HyperProgressSeekBar_foregroundPrimaryDisableColor:I
+    sget v1, Lvi/j;->HyperProgressSeekBar_foregroundPrimaryDisableColor:I
 
     invoke-virtual {p2, v1, v3}, Landroid/content/res/TypedArray;->getColor(II)I
 
@@ -665,7 +665,7 @@
 
     iput v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y:I
 
-    sget v1, Lri/j;->HyperProgressSeekBar_backgroundPrimaryColor:I
+    sget v1, Lvi/j;->HyperProgressSeekBar_backgroundPrimaryColor:I
 
     invoke-virtual {p2, v1, v4}, Landroid/content/res/TypedArray;->getColor(II)I
 
@@ -673,7 +673,7 @@
 
     iput v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A:I
 
-    sget v1, Lri/j;->HyperProgressSeekBar_backgroundPrimaryDisableColor:I
+    sget v1, Lvi/j;->HyperProgressSeekBar_backgroundPrimaryDisableColor:I
 
     invoke-virtual {p2, v1, p1}, Landroid/content/res/TypedArray;->getColor(II)I
 
@@ -681,7 +681,7 @@
 
     iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->C:I
 
-    sget p1, Lri/j;->HyperProgressSeekBar_progressAlpha:I
+    sget p1, Lvi/j;->HyperProgressSeekBar_progressAlpha:I
 
     const/16 v1, 0xff
 
@@ -691,13 +691,13 @@
 
     iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->Q:I
 
-    sget v3, Lri/j;->HyperProgressSeekBar_progressPressedAlpha:I
+    sget v3, Lvi/j;->HyperProgressSeekBar_progressPressedAlpha:I
 
     invoke-virtual {p2, v3, v1}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result v1
 
-    iput v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->d0:I
+    iput v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->c0:I
 
     new-instance v1, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;
 
@@ -709,7 +709,7 @@
 
     iget-object v1, v1, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;->a:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
-    sget-object v3, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->D0:Lmiuix/animation/property/IntValueProperty;
+    sget-object v3, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->C0:Lmiuix/animation/property/IntValueProperty;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -721,7 +721,7 @@
 
     invoke-virtual {v1, v3}, Lmiuix/animation/Folme$SimpleFolmeImpl;->setTo([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->e0:I
+    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->d0:I
 
     new-instance p1, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$h;
 
@@ -736,7 +736,7 @@
     invoke-virtual {p0, p1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     :cond_a
-    iget p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     if-eq p1, v0, :cond_b
 
@@ -753,7 +753,7 @@
 
     iget-object p0, p1, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;->a:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
-    sget-object p1, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->C0:Lmiuix/animation/property/IntValueProperty;
+    sget-object p1, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->B0:Lmiuix/animation/property/IntValueProperty;
 
     invoke-static {v2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -880,7 +880,7 @@
 
     iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->b:Landroid/graphics/RuntimeShader;
 
-    invoke-static {v0, v1}, Landroidx/core/text/util/e;->b(Landroid/graphics/RuntimeShader;[F)V
+    invoke-static {v0, v1}, Landroidx/appsearch/platformstorage/converter/n;->c(Landroid/graphics/RuntimeShader;[F)V
 
     iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->b:Landroid/graphics/RuntimeShader;
 
@@ -912,7 +912,7 @@
 
     div-float/2addr v1, v3
 
-    invoke-static {v0, v1}, Landroidx/core/text/util/f;->b(Landroid/graphics/RuntimeShader;F)V
+    invoke-static {v0, v1}, LBi/b;->d(Landroid/graphics/RuntimeShader;F)V
 
     :cond_0
     iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->c:[F
@@ -983,7 +983,7 @@
 
     if-eqz v5, :cond_1
 
-    iget v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+    iget v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:I
 
     int-to-float v5, v5
 
@@ -1011,7 +1011,7 @@
 
     div-float/2addr v8, v4
 
-    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:I
 
     mul-int/lit8 v4, v4, 0x2
 
@@ -1046,7 +1046,7 @@
 
     div-float/2addr v5, v4
 
-    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:I
 
     mul-int/lit8 v8, v4, 0x2
 
@@ -1067,7 +1067,7 @@
     add-float v5, v4, v8
 
     :goto_1
-    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->s0:F
+    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r0:F
 
     const/4 v8, 0x0
 
@@ -1075,15 +1075,15 @@
 
     if-lez v4, :cond_2
 
-    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     if-nez v4, :cond_2
 
     invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->w0:Landroid/graphics/RectF;
+    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->v0:Landroid/graphics/RectF;
 
-    iget v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+    iget v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:I
 
     int-to-float v8, v8
 
@@ -1103,11 +1103,11 @@
 
     invoke-virtual {v4, v8, v9, v10, v11}, Landroid/graphics/RectF;->set(FFFF)V
 
-    iget-object v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->x0:Landroid/graphics/Path;
+    iget-object v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->w0:Landroid/graphics/Path;
 
     invoke-virtual {v8}, Landroid/graphics/Path;->reset()V
 
-    iget v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:F
+    iget v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->x0:F
 
     sget-object v10, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 
@@ -1117,13 +1117,13 @@
 
     iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->a:Landroid/graphics/Paint;
 
-    iget v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->s0:F
+    iget v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r0:F
 
-    iget v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->p0:F
+    iget v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->o0:F
 
-    iget v10, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->q0:F
+    iget v10, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->p0:F
 
-    iget v11, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r0:I
+    iget v11, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->q0:I
 
     invoke-virtual {v4, v8, v9, v10, v11}, Landroid/graphics/Paint;->setShadowLayer(FFFI)V
 
@@ -1133,7 +1133,7 @@
 
     move-result-object v8
 
-    sget v9, Lri/b;->miuix_color_transparent:I
+    sget v9, Lvi/b;->miuix_color_transparent:I
 
     invoke-virtual {v8, v9}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -1145,25 +1145,25 @@
 
     move-result v4
 
-    iget v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->m0:I
+    iget v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->l0:I
 
     sub-int/2addr v4, v8
 
     div-int/lit8 v4, v4, 0x2
 
-    iget-object v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->v0:Landroid/graphics/RectF;
+    iget-object v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->u0:Landroid/graphics/RectF;
 
-    iget v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+    iget v9, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:I
 
     int-to-float v9, v9
 
-    iget v10, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->u0:F
+    iget v10, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->t0:F
 
     sub-float/2addr v9, v10
 
     int-to-float v10, v4
 
-    iget v11, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->t0:F
+    iget v11, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->s0:F
 
     sub-float/2addr v10, v11
 
@@ -1171,13 +1171,13 @@
 
     move-result v11
 
-    iget v12, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+    iget v12, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:I
 
     sub-int/2addr v11, v12
 
     int-to-float v11, v11
 
-    iget v12, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->u0:F
+    iget v12, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->t0:F
 
     add-float/2addr v11, v12
 
@@ -1189,7 +1189,7 @@
 
     int-to-float v4, v12
 
-    iget v12, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->t0:F
+    iget v12, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->s0:F
 
     add-float/2addr v4, v12
 
@@ -1202,7 +1202,7 @@
     invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
 
     :cond_2
-    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g0:Landroid/graphics/drawable/Drawable;
+    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->f0:Landroid/graphics/drawable/Drawable;
 
     if-eqz v4, :cond_3
 
@@ -1210,9 +1210,9 @@
 
     invoke-virtual {v4, v8}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
 
-    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g0:Landroid/graphics/drawable/Drawable;
+    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->f0:Landroid/graphics/drawable/Drawable;
 
-    iget v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+    iget v8, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:I
 
     float-to-int v9, v2
 
@@ -1226,12 +1226,12 @@
 
     invoke-virtual {v4, v8, v9, v10, v11}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g0:Landroid/graphics/drawable/Drawable;
+    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->f0:Landroid/graphics/drawable/Drawable;
 
     invoke-virtual {v4, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
     :cond_3
-    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->h0:Landroid/graphics/drawable/Drawable;
+    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g0:Landroid/graphics/drawable/Drawable;
 
     if-eqz v4, :cond_5
 
@@ -1241,7 +1241,7 @@
 
     if-ne v4, v6, :cond_4
 
-    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->h0:Landroid/graphics/drawable/Drawable;
+    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g0:Landroid/graphics/drawable/Drawable;
 
     div-float/2addr v1, v7
 
@@ -1251,7 +1251,7 @@
 
     float-to-int v2, v2
 
-    iget v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+    iget v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:I
 
     int-to-float v5, v5
 
@@ -1266,9 +1266,9 @@
     goto :goto_2
 
     :cond_4
-    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->h0:Landroid/graphics/drawable/Drawable;
+    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g0:Landroid/graphics/drawable/Drawable;
 
-    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:I
 
     float-to-int v2, v2
 
@@ -1283,13 +1283,13 @@
     invoke-virtual {v0, v4, v2, v1, v3}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
     :goto_2
-    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->h0:Landroid/graphics/drawable/Drawable;
+    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g0:Landroid/graphics/drawable/Drawable;
 
-    iget v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->e0:I
+    iget v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->d0:I
 
     invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
 
-    iget-object p0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->h0:Landroid/graphics/drawable/Drawable;
+    iget-object p0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g0:Landroid/graphics/drawable/Drawable;
 
     invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
@@ -1322,7 +1322,7 @@
 
     move-result-object v1
 
-    iput-object v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g0:Landroid/graphics/drawable/Drawable;
+    iput-object v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->f0:Landroid/graphics/drawable/Drawable;
 
     const v1, 0x102000d
 
@@ -1330,7 +1330,7 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->h0:Landroid/graphics/drawable/Drawable;
+    iput-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g0:Landroid/graphics/drawable/Drawable;
 
     :cond_0
     return-void
@@ -1341,18 +1341,23 @@
 
     invoke-super {p0}, Landroidx/appcompat/widget/AppCompatSeekBar;->drawableStateChanged()V
 
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     const/4 v1, 0x1
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g()V
+    return-void
 
     :cond_1
+    :goto_0
+    invoke-virtual {p0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g()V
+
     return-void
 .end method
 
@@ -1373,7 +1378,7 @@
 
     move-result-object v0
 
-    sget v1, Lri/d;->miuix_hyper_progressbar_light_head:I
+    sget v1, Lvi/d;->miuix_hyper_progressbar_light_head:I
 
     invoke-static {v0, v1}, Landroid/graphics/BitmapFactory;->decodeResource(Landroid/content/res/Resources;I)Landroid/graphics/Bitmap;
 
@@ -1419,17 +1424,17 @@
 
     iget-object v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->h:Landroid/graphics/BitmapShader;
 
-    invoke-static {v0, v1}, Laf/w;->b(Landroid/graphics/RuntimeShader;Landroid/graphics/BitmapShader;)V
+    invoke-static {v0, v1}, Landroidx/appsearch/platformstorage/converter/p;->c(Landroid/graphics/RuntimeShader;Landroid/graphics/BitmapShader;)V
 
     iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->b:Landroid/graphics/RuntimeShader;
 
-    invoke-static {v0, v2}, Laf/x;->c(Landroid/graphics/RuntimeShader;[F)V
+    invoke-static {v0, v2}, Landroidx/appsearch/platformstorage/converter/q;->d(Landroid/graphics/RuntimeShader;[F)V
 
     iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->b:Landroid/graphics/RuntimeShader;
 
     iget v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g:F
 
-    invoke-static {v0, v1}, Laf/y;->b(Landroid/graphics/RuntimeShader;F)V
+    invoke-static {v0, v1}, Landroidx/appsearch/platformstorage/l;->d(Landroid/graphics/RuntimeShader;F)V
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -1443,7 +1448,7 @@
 
     int-to-float v2, v2
 
-    invoke-static {v0, v2}, LWh/k;->c(Landroid/content/Context;F)I
+    invoke-static {v0, v2}, Lai/k;->c(Landroid/content/Context;F)I
 
     move-result v0
 
@@ -1451,7 +1456,7 @@
 
     aput v0, v1, v3
 
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:I
 
     int-to-float v0, v0
 
@@ -1467,7 +1472,7 @@
 
     int-to-float v2, v2
 
-    invoke-static {v0, v2}, LWh/k;->c(Landroid/content/Context;F)I
+    invoke-static {v0, v2}, Lai/k;->c(Landroid/content/Context;F)I
 
     move-result v0
 
@@ -1487,7 +1492,7 @@
 
     int-to-float v5, v5
 
-    invoke-static {v0, v5}, LWh/k;->c(Landroid/content/Context;F)I
+    invoke-static {v0, v5}, Lai/k;->c(Landroid/content/Context;F)I
 
     move-result v0
 
@@ -1505,7 +1510,7 @@
 
     int-to-float v3, v3
 
-    invoke-static {v0, v3}, LWh/k;->c(Landroid/content/Context;F)I
+    invoke-static {v0, v3}, Lai/k;->c(Landroid/content/Context;F)I
 
     move-result v0
 
@@ -1515,18 +1520,18 @@
 
     iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->b:Landroid/graphics/RuntimeShader;
 
-    invoke-static {v0, v1}, LRh/f;->c(Landroid/graphics/RuntimeShader;[F)V
+    invoke-static {v0, v1}, Landroidx/appsearch/platformstorage/m;->f(Landroid/graphics/RuntimeShader;[F)V
 
     iget-object p0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->b:Landroid/graphics/RuntimeShader;
 
-    invoke-static {p0, v2}, Landroidx/core/text/util/e;->b(Landroid/graphics/RuntimeShader;[F)V
+    invoke-static {p0, v2}, Landroidx/appsearch/platformstorage/converter/n;->c(Landroid/graphics/RuntimeShader;[F)V
 
     :cond_0
     return-void
 .end method
 
 .method public final g()V
-    .locals 7
+    .locals 8
 
     invoke-virtual {p0}, Landroid/widget/ProgressBar;->getProgressDrawable()Landroid/graphics/drawable/Drawable;
 
@@ -1552,60 +1557,60 @@
 
     const/4 v2, 0x0
 
-    const v3, -0x101009e
+    sget-object v3, Landroid/widget/SeekBar;->ENABLED_STATE_SET:[I
+
+    const v4, -0x101009e
 
     if-eqz v1, :cond_2
 
-    instance-of v4, v1, Landroid/graphics/drawable/GradientDrawable;
+    instance-of v5, v1, Landroid/graphics/drawable/GradientDrawable;
 
-    if-eqz v4, :cond_2
+    if-eqz v5, :cond_2
 
     check-cast v1, Landroid/graphics/drawable/GradientDrawable;
 
     invoke-virtual {v1}, Landroid/graphics/drawable/GradientDrawable;->getColor()Landroid/content/res/ColorStateList;
 
-    move-result-object v4
+    move-result-object v5
+
+    iget-object v6, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->H:Landroid/content/res/ColorStateList;
+
+    if-nez v6, :cond_0
+
+    if-eqz v5, :cond_0
+
+    iput-object v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->H:Landroid/content/res/ColorStateList;
+
+    :cond_0
+    iget-object v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->H:Landroid/content/res/ColorStateList;
+
+    if-eqz v5, :cond_2
+
+    filled-new-array {v4}, [I
+
+    move-result-object v6
+
+    iget v7, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->t:I
+
+    invoke-virtual {v5, v6, v7}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+
+    move-result v5
+
+    iget v6, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y:I
+
+    if-ne v5, v6, :cond_1
 
     iget-object v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->H:Landroid/content/res/ColorStateList;
 
-    if-nez v5, :cond_0
-
-    if-eqz v4, :cond_0
-
-    iput-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->H:Landroid/content/res/ColorStateList;
-
-    :cond_0
-    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->H:Landroid/content/res/ColorStateList;
-
-    if-eqz v4, :cond_2
-
-    filled-new-array {v3}, [I
-
-    move-result-object v5
-
-    iget v6, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->t:I
-
-    invoke-virtual {v4, v5, v6}, Landroid/content/res/ColorStateList;->getColorForState([II)I
-
-    move-result v4
-
-    iget v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y:I
-
-    if-ne v4, v5, :cond_1
-
-    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->H:Landroid/content/res/ColorStateList;
-
-    sget-object v5, Landroid/widget/SeekBar;->ENABLED_STATE_SET:[I
-
     iget v6, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->s:I
 
-    invoke-virtual {v4, v5, v6}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    invoke-virtual {v5, v3, v6}, Landroid/content/res/ColorStateList;->getColorForState([II)I
 
-    move-result v4
+    move-result v5
 
-    iget v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->x:I
+    iget v6, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->x:I
 
-    if-eq v4, v5, :cond_2
+    if-eq v5, v6, :cond_2
 
     :cond_1
     invoke-virtual {v1}, Landroid/graphics/drawable/GradientDrawable;->mutate()Landroid/graphics/drawable/Drawable;
@@ -1614,31 +1619,31 @@
 
     check-cast v1, Landroid/graphics/drawable/GradientDrawable;
 
-    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y:I
+    iget v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y:I
 
-    iget v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->x:I
+    iget v6, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->x:I
 
-    filled-new-array {v4, v5}, [I
-
-    move-result-object v4
-
-    filled-new-array {v3}, [I
+    filled-new-array {v5, v6}, [I
 
     move-result-object v5
 
-    new-array v6, v2, [I
+    filled-new-array {v4}, [I
 
-    filled-new-array {v5, v6}, [[I
+    move-result-object v6
 
-    move-result-object v5
+    new-array v7, v2, [I
 
-    new-instance v6, Landroid/content/res/ColorStateList;
+    filled-new-array {v6, v7}, [[I
 
-    invoke-direct {v6, v5, v4}, Landroid/content/res/ColorStateList;-><init>([[I[I)V
+    move-result-object v6
 
-    iput-object v6, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->H:Landroid/content/res/ColorStateList;
+    new-instance v7, Landroid/content/res/ColorStateList;
 
-    invoke-virtual {v1, v6}, Landroid/graphics/drawable/GradientDrawable;->setColor(Landroid/content/res/ColorStateList;)V
+    invoke-direct {v7, v6, v5}, Landroid/content/res/ColorStateList;-><init>([[I[I)V
+
+    iput-object v7, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->H:Landroid/content/res/ColorStateList;
+
+    invoke-virtual {v1, v7}, Landroid/graphics/drawable/GradientDrawable;->setColor(Landroid/content/res/ColorStateList;)V
 
     :cond_2
     if-eqz v0, :cond_5
@@ -1653,9 +1658,9 @@
 
     move-result-object v1
 
-    iget-object v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->H:Landroid/content/res/ColorStateList;
+    iget-object v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->H:Landroid/content/res/ColorStateList;
 
-    if-nez v4, :cond_3
+    if-nez v5, :cond_3
 
     if-eqz v1, :cond_3
 
@@ -1666,33 +1671,31 @@
 
     if-eqz v1, :cond_5
 
-    filled-new-array {v3}, [I
+    filled-new-array {v4}, [I
 
-    move-result-object v4
+    move-result-object v5
 
-    iget v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->w:I
+    iget v6, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->w:I
 
-    invoke-virtual {v1, v4, v5}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    invoke-virtual {v1, v5, v6}, Landroid/content/res/ColorStateList;->getColorForState([II)I
 
     move-result v1
 
-    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->C:I
+    iget v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->C:I
 
-    if-ne v1, v4, :cond_4
+    if-ne v1, v5, :cond_4
 
     iget-object v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->H:Landroid/content/res/ColorStateList;
 
-    sget-object v4, Landroid/widget/SeekBar;->ENABLED_STATE_SET:[I
-
     iget v5, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->u:I
 
-    invoke-virtual {v1, v4, v5}, Landroid/content/res/ColorStateList;->getColorForState([II)I
+    invoke-virtual {v1, v3, v5}, Landroid/content/res/ColorStateList;->getColorForState([II)I
 
     move-result v1
 
-    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A:I
+    iget v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A:I
 
-    if-eq v1, v4, :cond_5
+    if-eq v1, v3, :cond_5
 
     :cond_4
     invoke-virtual {v0}, Landroid/graphics/drawable/GradientDrawable;->mutate()Landroid/graphics/drawable/Drawable;
@@ -1703,13 +1706,13 @@
 
     iget v1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->C:I
 
-    iget v4, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A:I
+    iget v3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A:I
 
-    filled-new-array {v1, v4}, [I
+    filled-new-array {v1, v3}, [I
 
     move-result-object v1
 
-    filled-new-array {v3}, [I
+    filled-new-array {v4}, [I
 
     move-result-object v3
 
@@ -1742,7 +1745,7 @@
     monitor-enter p0
 
     :try_start_0
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     const/4 v1, 0x2
 
@@ -1795,7 +1798,7 @@
 
     invoke-super/range {p0 .. p5}, Landroid/view/View;->onLayout(ZIIII)V
 
-    iget p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     const/4 p2, 0x2
 
@@ -1836,7 +1839,7 @@
 
     iget-object p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->b:Landroid/graphics/RuntimeShader;
 
-    invoke-static {p1, p2}, Landroidx/core/text/util/e;->b(Landroid/graphics/RuntimeShader;[F)V
+    invoke-static {p1, p2}, Landroidx/appsearch/platformstorage/converter/n;->c(Landroid/graphics/RuntimeShader;[F)V
 
     iget-object p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->b:Landroid/graphics/RuntimeShader;
 
@@ -1852,7 +1855,7 @@
     move p3, p4
 
     :goto_0
-    invoke-static {p1, p3}, Landroidx/core/text/util/g;->b(Landroid/graphics/RuntimeShader;I)V
+    invoke-static {p1, p3}, Landroidx/appsearch/platformstorage/converter/o;->c(Landroid/graphics/RuntimeShader;I)V
 
     :cond_2
     return-void
@@ -1863,7 +1866,7 @@
 
     invoke-super {p0, p1, p2, p3, p4}, Landroid/view/View;->onSizeChanged(IIII)V
 
-    iget p3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget p3, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     const/4 p4, 0x2
 
@@ -1894,11 +1897,11 @@
 
     iget-object p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->b:Landroid/graphics/RuntimeShader;
 
-    invoke-static {p1, p3}, Landroidx/core/text/util/b;->a(Landroid/graphics/RuntimeShader;[F)V
+    invoke-static {p1, p3}, Lwi/c;->a(Landroid/graphics/RuntimeShader;[F)V
 
     iget-object p0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->b:Landroid/graphics/RuntimeShader;
 
-    invoke-static {p0, p3}, Landroidx/core/text/util/d;->b(Landroid/graphics/RuntimeShader;[F)V
+    invoke-static {p0, p3}, Landroidx/activity/k;->d(Landroid/graphics/RuntimeShader;[F)V
 
     :cond_1
     return-void
@@ -1909,19 +1912,19 @@
 
     move-object/from16 v0, p0
 
-    iget v1, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->m0:I
+    iget v1, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->l0:I
 
     iget-object v2, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->k:Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;
 
-    iget v3, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->n0:I
+    iget v3, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->m0:I
 
-    iget v4, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j0:I
+    iget v4, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:I
 
-    iget v5, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget v5, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
     const/4 v6, 0x1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->isEnabled()Z
+    invoke-virtual {v0}, Landroid/view/View;->isEnabled()Z
 
     move-result v7
 
@@ -1929,40 +1932,44 @@
 
     if-nez v7, :cond_0
 
-    return v8
+    move v3, v8
+
+    goto/16 :goto_6
 
     :cond_0
     invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
 
     move-result v7
 
-    sget-object v9, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->B0:Lmiuix/animation/property/IntValueProperty;
+    sget-object v9, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A0:Lmiuix/animation/property/IntValueProperty;
 
-    sget-object v10, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->D0:Lmiuix/animation/property/IntValueProperty;
+    sget-object v10, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->C0:Lmiuix/animation/property/IntValueProperty;
 
     iget-object v11, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->m:Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;
 
-    sget-object v12, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->C0:Lmiuix/animation/property/IntValueProperty;
+    sget-object v12, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->B0:Lmiuix/animation/property/IntValueProperty;
 
     iget-object v13, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->l:Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;
 
     const/4 v15, 0x2
 
+    const/16 v16, 0x0
+
     const v14, 0x3f733333    # 0.95f
 
-    if-eqz v7, :cond_e
+    if-eqz v7, :cond_d
 
-    iget-object v1, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A0:Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;
+    iget-object v1, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;
 
-    if-eq v7, v6, :cond_8
+    if-eq v7, v6, :cond_7
 
     if-eq v7, v15, :cond_1
 
     const/4 v4, 0x3
 
-    if-eq v7, v4, :cond_8
+    if-eq v7, v4, :cond_7
 
-    goto :goto_0
+    goto/16 :goto_3
 
     :cond_1
     iget-boolean v2, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->o:Z
@@ -1997,19 +2004,19 @@
 
     iput v1, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getProgress()I
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getProgress()I
 
     move-result v1
 
     iput v1, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->j:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v1
 
     if-eqz v1, :cond_2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
     move-result-object v1
 
@@ -2018,7 +2025,6 @@
     :cond_2
     iput-boolean v8, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->M:Z
 
-    :goto_0
     return v6
 
     :cond_3
@@ -2039,11 +2045,11 @@
 
     sub-float/2addr v1, v2
 
-    iget v2, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->o0:F
+    iget v2, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->n0:F
 
     mul-float/2addr v1, v2
 
-    invoke-static/range {p0 .. p0}, Landroidx/core/view/ViewCompat;->getLayoutDirection(Landroid/view/View;)I
+    invoke-static {v0}, Landroidx/core/view/ViewCompat;->getLayoutDirection(Landroid/view/View;)I
 
     move-result v2
 
@@ -2056,13 +2062,13 @@
 
     int-to-float v2, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v3
 
     if-lez v3, :cond_6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v3
 
@@ -2074,11 +2080,11 @@
 
     div-float/2addr v1, v3
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
     move-result v3
 
-    invoke-direct/range {p0 .. p0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->getMinWrapper()I
+    invoke-direct {v0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->getMinWrapper()I
 
     move-result v4
 
@@ -2088,17 +2094,17 @@
 
     mul-float v14, v1, v3
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_6
-    const/4 v14, 0x0
+    move/from16 v14, v16
 
-    :goto_1
+    :goto_0
     add-float/2addr v2, v14
 
     float-to-int v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getMax()I
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getMax()I
 
     move-result v2
 
@@ -2110,25 +2116,32 @@
 
     move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/widget/ProgressBar;->getProgress()I
+    invoke-virtual {v0}, Landroid/widget/ProgressBar;->getProgress()I
 
     move-result v2
 
-    if-eq v1, v2, :cond_7
+    if-eq v1, v2, :cond_c
 
     invoke-super {v0, v1}, Landroid/widget/ProgressBar;->setProgress(I)V
 
-    :cond_7
     return v6
 
-    :cond_8
+    :cond_7
     const/high16 v4, 0x3f800000    # 1.0f
 
     if-eq v5, v15, :cond_9
 
-    if-ne v5, v6, :cond_a
+    if-ne v5, v6, :cond_8
+
+    goto :goto_1
+
+    :cond_8
+    move/from16 v17, v8
+
+    goto :goto_2
 
     :cond_9
+    :goto_1
     iget-object v7, v13, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;->a:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
     invoke-static {v4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
@@ -2139,13 +2152,15 @@
 
     invoke-direct {v15}, Lmiuix/animation/base/AnimConfig;-><init>()V
 
-    const v4, 0x3eb33333    # 0.35f
+    move/from16 v17, v8
 
-    invoke-static {v14, v4}, Lmiuix/animation/FolmeEase;->spring(FF)Lmiuix/animation/utils/EaseManager$EaseStyle;
+    const v8, 0x3eb33333    # 0.35f
 
-    move-result-object v8
+    invoke-static {v14, v8}, Lmiuix/animation/FolmeEase;->spring(FF)Lmiuix/animation/utils/EaseManager$EaseStyle;
 
-    invoke-virtual {v15, v8}, Lmiuix/animation/base/AnimConfig;->setEase(Lmiuix/animation/utils/EaseManager$EaseStyle;)Lmiuix/animation/base/AnimConfig;
+    move-result-object v4
+
+    invoke-virtual {v15, v4}, Lmiuix/animation/base/AnimConfig;->setEase(Lmiuix/animation/utils/EaseManager$EaseStyle;)Lmiuix/animation/base/AnimConfig;
 
     move-result-object v4
 
@@ -2155,9 +2170,7 @@
 
     new-array v15, v6, [Lmiuix/animation/listener/TransitionListener;
 
-    const/16 v16, 0x0
-
-    aput-object v8, v15, v16
+    aput-object v8, v15, v17
 
     invoke-virtual {v4, v15}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
 
@@ -2169,12 +2182,12 @@
 
     invoke-virtual {v7, v4}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
+    :goto_2
+    if-eqz v5, :cond_a
+
+    if-ne v5, v6, :cond_b
+
     :cond_a
-    if-eqz v5, :cond_b
-
-    if-ne v5, v6, :cond_c
-
-    :cond_b
     iget-object v4, v11, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;->a:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
     iget v5, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->Q:I
@@ -2203,9 +2216,7 @@
 
     new-array v11, v6, [Lmiuix/animation/listener/TransitionListener;
 
-    const/4 v12, 0x0
-
-    aput-object v8, v11, v12
+    aput-object v8, v11, v17
 
     invoke-virtual {v7, v11}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
 
@@ -2217,7 +2228,7 @@
 
     invoke-virtual {v4, v5}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    :cond_c
+    :cond_b
     iget-object v2, v2, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;->a:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -2228,9 +2239,9 @@
 
     invoke-direct {v5}, Lmiuix/animation/base/AnimConfig;-><init>()V
 
-    const v7, 0x3eb33333    # 0.35f
+    const v8, 0x3eb33333    # 0.35f
 
-    invoke-static {v14, v7}, Lmiuix/animation/FolmeEase;->spring(FF)Lmiuix/animation/utils/EaseManager$EaseStyle;
+    invoke-static {v14, v8}, Lmiuix/animation/FolmeEase;->spring(FF)Lmiuix/animation/utils/EaseManager$EaseStyle;
 
     move-result-object v7
 
@@ -2244,9 +2255,7 @@
 
     new-array v3, v6, [Lmiuix/animation/listener/TransitionListener;
 
-    const/4 v8, 0x0
-
-    aput-object v7, v3, v8
+    aput-object v7, v3, v17
 
     invoke-virtual {v5, v3}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
 
@@ -2260,33 +2269,33 @@
 
     const/high16 v2, 0x3f800000    # 1.0f
 
-    iput v2, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->o0:F
+    iput v2, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->n0:F
 
-    iput-boolean v8, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->o:Z
+    move/from16 v2, v17
 
-    iget-boolean v2, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->M:Z
+    iput-boolean v2, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->o:Z
 
-    if-eqz v2, :cond_d
+    iget-boolean v3, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->M:Z
+
+    if-eqz v3, :cond_c
 
     invoke-virtual {v1, v0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;->onStopTrackingTouch(Landroid/widget/SeekBar;)V
 
-    iput-boolean v8, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->M:Z
+    iput-boolean v2, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->M:Z
 
-    :cond_d
+    :cond_c
+    :goto_3
     return v6
 
+    :cond_d
+    if-eq v5, v15, :cond_10
+
+    if-ne v5, v6, :cond_e
+
+    goto :goto_5
+
     :cond_e
-    if-eq v5, v15, :cond_f
-
-    if-ne v5, v6, :cond_10
-
-    :cond_f
-    const/4 v4, 0x0
-
-    goto :goto_2
-
-    :cond_10
-    if-nez v5, :cond_12
+    if-nez v5, :cond_11
 
     invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
 
@@ -2296,13 +2305,13 @@
 
     cmpg-float v7, v7, v8
 
-    if-ltz v7, :cond_11
+    if-ltz v7, :cond_f
 
     invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
 
     move-result v7
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v8
 
@@ -2312,57 +2321,57 @@
 
     cmpl-float v4, v7, v4
 
-    if-lez v4, :cond_12
+    if-lez v4, :cond_11
 
-    :cond_11
-    const/4 v4, 0x0
-
-    return v4
-
-    :goto_2
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
-
-    move-result v7
-
-    iget-object v8, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->d:[F
-
-    aget v17, v8, v4
-
-    cmpg-float v7, v7, v17
-
-    if-ltz v7, :cond_17
-
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
-
-    move-result v7
-
-    aget v8, v8, v4
-
-    iget-object v14, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->e:[F
-
-    aget v14, v14, v4
-
-    add-float/2addr v8, v14
-
-    cmpl-float v4, v7, v8
-
-    if-lez v4, :cond_12
-
+    :cond_f
+    :goto_4
     const/4 v3, 0x0
 
-    goto/16 :goto_3
+    goto/16 :goto_6
+
+    :cond_10
+    :goto_5
+    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
+
+    move-result v4
+
+    iget-object v7, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->d:[F
+
+    const/16 v17, 0x0
+
+    aget v8, v7, v17
+
+    cmpg-float v4, v4, v8
+
+    if-ltz v4, :cond_16
+
+    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
+
+    move-result v4
+
+    aget v7, v7, v17
+
+    iget-object v8, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->e:[F
+
+    aget v8, v8, v17
+
+    add-float/2addr v7, v8
+
+    cmpl-float v4, v4, v7
+
+    if-lez v4, :cond_11
+
+    goto :goto_4
+
+    :cond_11
+    if-eq v5, v15, :cond_12
+
+    if-ne v5, v6, :cond_13
 
     :cond_12
-    if-eq v5, v15, :cond_13
-
-    if-ne v5, v6, :cond_14
-
-    :cond_13
     iget-object v4, v13, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;->a:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
-    const/4 v7, 0x0
-
-    invoke-static {v7}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    invoke-static/range {v16 .. v16}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     move-result-object v7
 
@@ -2371,8 +2380,6 @@
     invoke-direct {v8}, Lmiuix/animation/base/AnimConfig;-><init>()V
 
     const v13, 0x3eb33333    # 0.35f
-
-    const v14, 0x3f733333    # 0.95f
 
     invoke-static {v14, v13}, Lmiuix/animation/FolmeEase;->spring(FF)Lmiuix/animation/utils/EaseManager$EaseStyle;
 
@@ -2386,13 +2393,13 @@
 
     invoke-direct {v13, v0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$a;-><init>(Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;)V
 
-    new-array v14, v6, [Lmiuix/animation/listener/TransitionListener;
+    new-array v15, v6, [Lmiuix/animation/listener/TransitionListener;
 
-    const/4 v15, 0x0
+    const/16 v17, 0x0
 
-    aput-object v13, v14, v15
+    aput-object v13, v15, v17
 
-    invoke-virtual {v8, v14}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
+    invoke-virtual {v8, v15}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
 
     move-result-object v8
 
@@ -2402,15 +2409,15 @@
 
     invoke-virtual {v4, v7}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
+    :cond_13
+    if-eqz v5, :cond_14
+
+    if-ne v5, v6, :cond_15
+
     :cond_14
-    if-eqz v5, :cond_15
-
-    if-ne v5, v6, :cond_16
-
-    :cond_15
     iget-object v4, v11, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;->a:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
-    iget v5, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->d0:I
+    iget v5, v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->c0:I
 
     invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -2422,13 +2429,11 @@
 
     const v8, 0x3eb33333    # 0.35f
 
-    const v11, 0x3f733333    # 0.95f
+    invoke-static {v14, v8}, Lmiuix/animation/FolmeEase;->spring(FF)Lmiuix/animation/utils/EaseManager$EaseStyle;
 
-    invoke-static {v11, v8}, Lmiuix/animation/FolmeEase;->spring(FF)Lmiuix/animation/utils/EaseManager$EaseStyle;
+    move-result-object v11
 
-    move-result-object v12
-
-    invoke-virtual {v7, v12}, Lmiuix/animation/base/AnimConfig;->setEase(Lmiuix/animation/utils/EaseManager$EaseStyle;)Lmiuix/animation/base/AnimConfig;
+    invoke-virtual {v7, v11}, Lmiuix/animation/base/AnimConfig;->setEase(Lmiuix/animation/utils/EaseManager$EaseStyle;)Lmiuix/animation/base/AnimConfig;
 
     move-result-object v7
 
@@ -2438,9 +2443,9 @@
 
     new-array v11, v6, [Lmiuix/animation/listener/TransitionListener;
 
-    const/4 v12, 0x0
+    const/16 v17, 0x0
 
-    aput-object v8, v11, v12
+    aput-object v8, v11, v17
 
     invoke-virtual {v7, v11}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
 
@@ -2452,7 +2457,7 @@
 
     invoke-virtual {v4, v5}, Lmiuix/animation/Folme$SimpleFolmeImpl;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    :cond_16
+    :cond_15
     iget-object v2, v2, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$j;->a:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -2463,11 +2468,9 @@
 
     invoke-direct {v5}, Lmiuix/animation/base/AnimConfig;-><init>()V
 
-    const v7, 0x3eb33333    # 0.35f
+    const v8, 0x3eb33333    # 0.35f
 
-    const v8, 0x3f733333    # 0.95f
-
-    invoke-static {v8, v7}, Lmiuix/animation/FolmeEase;->spring(FF)Lmiuix/animation/utils/EaseManager$EaseStyle;
+    invoke-static {v14, v8}, Lmiuix/animation/FolmeEase;->spring(FF)Lmiuix/animation/utils/EaseManager$EaseStyle;
 
     move-result-object v7
 
@@ -2505,10 +2508,10 @@
 
     return v6
 
-    :cond_17
-    move v3, v4
+    :cond_16
+    move/from16 v3, v17
 
-    :goto_3
+    :goto_6
     return v3
 .end method
 
@@ -2519,20 +2522,25 @@
         .end annotation
     .end param
 
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     const/4 v1, 0x1
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A:I
 
     invoke-virtual {p0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g()V
 
-    :cond_1
     return-void
 .end method
 
@@ -2543,27 +2551,32 @@
         .end annotation
     .end param
 
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     const/4 v1, 0x1
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->C:I
 
     invoke-virtual {p0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g()V
 
-    :cond_1
     return-void
 .end method
 
 .method public setDistanceScale(F)V
     .locals 0
 
-    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->o0:F
+    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->n0:F
 
     return-void
 .end method
@@ -2581,20 +2594,25 @@
         .end annotation
     .end param
 
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     const/4 v1, 0x1
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->x:I
 
     invoke-virtual {p0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g()V
 
-    :cond_1
     return-void
 .end method
 
@@ -2605,15 +2623,21 @@
         .end annotation
     .end param
 
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     const/4 v1, 0x1
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v0
@@ -2630,7 +2654,6 @@
 
     invoke-virtual {p0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g()V
 
-    :cond_1
     return-void
 .end method
 
@@ -2641,20 +2664,25 @@
         .end annotation
     .end param
 
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:I
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y0:I
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     const/4 v1, 0x1
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->y:I
 
     invoke-virtual {p0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g()V
 
-    :cond_1
     return-void
 .end method
 
@@ -2667,18 +2695,17 @@
 .method public setOnSeekBarChangeListener(Landroid/widget/SeekBar$OnSeekBarChangeListener;)V
     .locals 1
 
-    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A0:Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;
+    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->z0:Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar$g;
 
     if-ne p1, v0, :cond_0
 
     invoke-super {p0, v0}, Landroid/widget/SeekBar;->setOnSeekBarChangeListener(Landroid/widget/SeekBar$OnSeekBarChangeListener;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iput-object p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->n:Landroid/widget/SeekBar$OnSeekBarChangeListener;
 
-    :goto_0
     return-void
 .end method
 
@@ -2687,7 +2714,7 @@
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->i0:Z
+    iput-boolean v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->h0:Z
 
     invoke-super {p0, p1}, Landroid/widget/ProgressBar;->setProgress(I)V
 
@@ -2703,11 +2730,11 @@
 .method public setShadowColor(I)V
     .locals 1
 
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r0:I
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->q0:I
 
     if-eq v0, p1, :cond_0
 
-    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r0:I
+    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->q0:I
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
@@ -2716,40 +2743,6 @@
 .end method
 
 .method public setShadowHorizontalExtend(F)V
-    .locals 1
-
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->u0:F
-
-    cmpl-float v0, v0, p1
-
-    if-eqz v0, :cond_0
-
-    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->u0:F
-
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    :cond_0
-    return-void
-.end method
-
-.method public setShadowRadius(F)V
-    .locals 1
-
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->s0:F
-
-    cmpl-float v0, v0, p1
-
-    if-eqz v0, :cond_0
-
-    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->s0:F
-
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    :cond_0
-    return-void
-.end method
-
-.method public setShadowVerticalExtend(F)V
     .locals 1
 
     iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->t0:F
@@ -2766,16 +2759,50 @@
     return-void
 .end method
 
-.method public setShadowX(F)V
+.method public setShadowRadius(F)V
     .locals 1
 
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->p0:F
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r0:F
 
     cmpl-float v0, v0, p1
 
     if-eqz v0, :cond_0
 
-    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->p0:F
+    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->r0:F
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public setShadowVerticalExtend(F)V
+    .locals 1
+
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->s0:F
+
+    cmpl-float v0, v0, p1
+
+    if-eqz v0, :cond_0
+
+    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->s0:F
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public setShadowX(F)V
+    .locals 1
+
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->o0:F
+
+    cmpl-float v0, v0, p1
+
+    if-eqz v0, :cond_0
+
+    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->o0:F
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
@@ -2786,13 +2813,13 @@
 .method public setShadowY(F)V
     .locals 1
 
-    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->q0:F
+    iget v0, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->p0:F
 
     cmpl-float v0, v0, p1
 
     if-eqz v0, :cond_0
 
-    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->q0:F
+    iput p1, p0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->p0:F
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 

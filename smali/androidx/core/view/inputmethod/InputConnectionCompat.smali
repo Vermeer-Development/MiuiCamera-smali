@@ -118,9 +118,9 @@
 
     invoke-static {p0}, Landroidx/core/util/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v0, LFd/a;
+    new-instance v0, LAc/j;
 
-    invoke-direct {v0, p0}, LFd/a;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, p0}, LAc/j;-><init>(Ljava/lang/Object;)V
 
     return-object v0
 .end method
@@ -186,7 +186,7 @@
     invoke-static {p1, v0}, Landroidx/core/util/ObjectsCompat;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 3
-    const-string p1, "onCommitContentListener must be non-null"
+    const-string/jumbo p1, "onCommitContentListener must be non-null"
 
     invoke-static {p2, p1}, Landroidx/core/util/ObjectsCompat;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
@@ -219,7 +219,7 @@
 
     if-nez p1, :cond_0
 
-    return v0
+    goto/16 :goto_8
 
     :cond_0
     const-string v1, "androidx.core.view.inputmethod.InputConnectionCompat.COMMIT_CONTENT"
@@ -389,6 +389,7 @@
     throw p0
 
     :cond_b
+    :goto_8
     return v0
 .end method
 
@@ -493,11 +494,8 @@
 
     if-nez p0, :cond_2
 
-    goto :goto_2
+    return v0
 
     :cond_2
-    move v0, v1
-
-    :goto_2
-    return v0
+    return v1
 .end method

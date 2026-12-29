@@ -30,7 +30,7 @@
         "getTriggerName",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "database",
-        "Lkf/A;",
+        "Lnf/x;",
         "beginTransactionInternal$room_runtime_release",
         "(Landroidx/sqlite/db/SupportSQLiteDatabase;)V",
         "beginTransactionInternal",
@@ -110,12 +110,11 @@
 
     invoke-interface {p1}, Landroidx/sqlite/db/SupportSQLiteDatabase;->beginTransactionNonExclusive()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {p1}, Landroidx/sqlite/db/SupportSQLiteDatabase;->beginTransaction()V
 
-    :goto_0
     return-void
 .end method
 

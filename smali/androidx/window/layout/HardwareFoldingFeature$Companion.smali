@@ -24,7 +24,7 @@
         "()V",
         "Landroidx/window/core/Bounds;",
         "bounds",
-        "Lkf/A;",
+        "Lnf/x;",
         "validateFeatureBounds$window_release",
         "(Landroidx/window/core/Bounds;)V",
         "validateFeatureBounds",

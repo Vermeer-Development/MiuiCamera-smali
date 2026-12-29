@@ -137,12 +137,11 @@
 
     invoke-virtual {p0}, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;->mutateReverse()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;->mutateForward()V
 
-    :goto_0
     return-void
 .end method
 
@@ -278,16 +277,21 @@
 
     cmpg-float v1, v1, v6
 
-    if-ltz v1, :cond_5
+    if-ltz v1, :cond_6
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_5
+
+    goto :goto_2
 
     :cond_5
+    return-void
+
+    :cond_6
+    :goto_2
     iget-object p0, p0, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;->mVtController:Landroidx/constraintlayout/motion/widget/ViewTransitionController;
 
     invoke-virtual {p0}, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->invalidate()V
 
-    :cond_6
     return-void
 .end method
 
@@ -419,16 +423,21 @@
 
     cmpl-float v1, v1, v6
 
-    if-gtz v1, :cond_5
+    if-gtz v1, :cond_6
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_5
+
+    goto :goto_2
 
     :cond_5
+    return-void
+
+    :cond_6
+    :goto_2
     iget-object p0, p0, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;->mVtController:Landroidx/constraintlayout/motion/widget/ViewTransitionController;
 
     invoke-virtual {p0}, Landroidx/constraintlayout/motion/widget/ViewTransitionController;->invalidate()V
 
-    :cond_6
     return-void
 .end method
 
@@ -437,7 +446,7 @@
 
     const/4 v0, 0x1
 
-    if-eq p1, v0, :cond_2
+    if-eq p1, v0, :cond_1
 
     const/4 v1, 0x2
 
@@ -466,26 +475,25 @@
 
     move-result p1
 
-    if-nez p1, :cond_1
+    if-nez p1, :cond_2
 
     iget-boolean p1, p0, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;->reverse:Z
 
-    if-nez p1, :cond_1
+    if-nez p1, :cond_2
 
     invoke-virtual {p0, v0}, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;->reverse(Z)V
 
-    :cond_1
-    :goto_0
     return-void
 
-    :cond_2
+    :cond_1
     iget-boolean p1, p0, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;->reverse:Z
 
-    if-nez p1, :cond_3
+    if-nez p1, :cond_2
 
     invoke-virtual {p0, v0}, Landroidx/constraintlayout/motion/widget/ViewTransition$Animate;->reverse(Z)V
 
-    :cond_3
+    :cond_2
+    :goto_0
     return-void
 .end method
 

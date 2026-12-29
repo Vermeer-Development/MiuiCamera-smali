@@ -48,7 +48,7 @@
     .locals 5
 
     .line 1
-    invoke-static {p0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -134,15 +134,7 @@
     :catch_0
     move-exception p0
 
-    goto :goto_1
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_2
-
     .line 8
-    :goto_1
     new-instance v0, Ljava/lang/RuntimeException;
 
     const-string v1, "UnsupportedEncodingException"
@@ -151,8 +143,10 @@
 
     throw v0
 
+    :catch_1
+    move-exception p0
+
     .line 9
-    :goto_2
     new-instance v0, Ljava/lang/RuntimeException;
 
     const-string v1, "NoSuchAlgorithmException"
@@ -270,7 +264,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0

@@ -45,7 +45,7 @@
 
     int-to-float p1, p1
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 
@@ -55,7 +55,7 @@
 
     int-to-float p1, p1
 
-    invoke-static {p1}, Ls0/e;->b(F)I
+    invoke-static {p1}, Lu0/d;->b(F)I
 
     move-result p1
 

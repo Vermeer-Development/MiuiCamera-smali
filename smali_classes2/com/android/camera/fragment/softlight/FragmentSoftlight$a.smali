@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lq2/c;
+.implements Ls2/b;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/softlight/FragmentSoftlight;->Kf()V
+    value = Lcom/android/camera/fragment/softlight/FragmentSoftlight;->Lf()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -39,7 +39,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight$a;->a:Lcom/android/camera/fragment/softlight/FragmentSoftlight;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->Df(Lcom/android/camera/fragment/softlight/FragmentSoftlight;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->Ef(Lcom/android/camera/fragment/softlight/FragmentSoftlight;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -63,29 +63,29 @@
 
     invoke-static {v1, p1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, v0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lf0/d0;
+    iget-object p1, v0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lh0/i0;
 
-    invoke-virtual {p1}, Lf0/d0;->getItems()Ljava/util/List;
+    invoke-virtual {p1}, Lh0/i0;->getItems()Ljava/util/List;
 
     move-result-object p1
 
-    new-instance v1, LO/a;
+    new-instance v1, LQ/a;
 
     iget-object v2, v0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->e:Lcom/android/camera/ui/NoScrollViewPager;
 
-    invoke-direct {v1, v2}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v1, v2}, LQ/a;-><init>(Landroid/view/View;)V
 
     const v2, 0x3dcccccd    # 0.1f
 
-    iput v2, v1, LO/a;->i:F
+    iput v2, v1, LQ/a;->i:F
 
-    new-instance v2, Lcom/xiaomi/microfilm/vlog/vv/k;
+    new-instance v2, LB2/k;
 
-    const/4 v3, 0x6
+    const/4 v3, 0x0
 
-    invoke-direct {v2, p0, v3}, Lcom/xiaomi/microfilm/vlog/vv/k;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v3}, LB2/k;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v2, v1, LO/c;->f:Ljava/lang/Runnable;
+    iput-object v2, v1, LQ/c;->f:Ljava/lang/Runnable;
 
     invoke-static {v1}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -122,7 +122,7 @@
 
     invoke-virtual {p1, v1, p0}, Landroidx/viewpager/widget/ViewPager;->setCurrentItem(IZ)V
 
-    iget-object p0, v0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lf0/d0;
+    iget-object p0, v0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lh0/i0;
 
     const/16 p1, 0xa0
 
@@ -203,21 +203,21 @@
     :goto_3
     const/4 p1, 0x0
 
-    invoke-static {p0, p1, p1}, LG4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {p0, p1, p1}, LI4/a;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lk2/d;
+    new-instance p1, LA2/n;
 
-    const/4 p2, 0x7
+    const/4 p2, 0x1
 
-    invoke-direct {p1, p2}, Lk2/d;-><init>(I)V
+    invoke-direct {p1, p2}, LA2/n;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_4
+    return-void
 
     :cond_3
     add-int/lit8 v1, v1, 0x1
@@ -225,7 +225,6 @@
     goto :goto_0
 
     :cond_4
-    :goto_4
     return-void
 
     :pswitch_data_0

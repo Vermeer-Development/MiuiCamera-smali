@@ -44,13 +44,13 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$c;->c:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
-    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->T0:Z
+    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->S0:Z
 
     if-nez p1, :cond_0
 
     const/4 p1, 0x1
 
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->T0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->S0:Z
 
     :cond_0
     return-void
@@ -65,7 +65,7 @@
 
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->T0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView;->S0:Z
 
     return-void
 .end method

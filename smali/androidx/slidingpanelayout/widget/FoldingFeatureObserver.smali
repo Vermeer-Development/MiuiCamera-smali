@@ -30,7 +30,7 @@
         "(Landroidx/window/layout/WindowLayoutInfo;)Landroidx/window/layout/FoldingFeature;",
         "Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$OnFoldingFeatureChangeListener;",
         "onFoldingFeatureChangeListener",
-        "Lkf/A;",
+        "Lnf/x;",
         "setOnFoldingFeatureChangeListener",
         "(Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$OnFoldingFeatureChangeListener;)V",
         "Landroid/app/Activity;",
@@ -41,9 +41,9 @@
         "()V",
         "Landroidx/window/layout/WindowInfoTracker;",
         "Ljava/util/concurrent/Executor;",
-        "LSg/n0;",
+        "LVg/l0;",
         "job",
-        "LSg/n0;",
+        "LVg/l0;",
         "Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$OnFoldingFeatureChangeListener;",
         "OnFoldingFeatureChangeListener",
         "slidingpanelayout_release"
@@ -61,7 +61,7 @@
 # instance fields
 .field private final executor:Ljava/util/concurrent/Executor;
 
-.field private job:LSg/n0;
+.field private job:LVg/l0;
 
 .field private onFoldingFeatureChangeListener:Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$OnFoldingFeatureChangeListener;
 
@@ -159,9 +159,9 @@
 
     if-eqz p0, :cond_2
 
-    move-object v0, p1
+    check-cast p1, Landroidx/window/layout/FoldingFeature;
 
-    check-cast v0, Landroidx/window/layout/FoldingFeature;
+    return-object p1
 
     :cond_2
     return-object v0
@@ -176,7 +176,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v0, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;->job:LSg/n0;
+    iget-object v0, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;->job:LVg/l0;
 
     const/4 v1, 0x0
 
@@ -185,30 +185,30 @@
     goto :goto_0
 
     :cond_0
-    invoke-interface {v0, v1}, LSg/n0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {v0, v1}, LVg/l0;->a(Ljava/util/concurrent/CancellationException;)V
 
     :goto_0
     iget-object v0, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;->executor:Ljava/util/concurrent/Executor;
 
-    invoke-static {v0}, LA3/o2;->c(Ljava/util/concurrent/Executor;)LSg/B;
+    invoke-static {v0}, LGc/h;->f(Ljava/util/concurrent/Executor;)LVg/B;
 
     move-result-object v0
 
-    invoke-static {v0}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {v0}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object v0
 
     new-instance v2, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1;
 
-    invoke-direct {v2, p0, p1, v1}, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1;-><init>(Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;Landroid/app/Activity;Lof/e;)V
+    invoke-direct {v2, p0, p1, v1}, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1;-><init>(Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;Landroid/app/Activity;Lrf/e;)V
 
     const/4 p1, 0x3
 
-    invoke-static {v0, v1, v1, v2, p1}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v0, v1, v1, v2, p1}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;->job:LSg/n0;
+    iput-object p1, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;->job:LVg/l0;
 
     return-void
 .end method
@@ -216,7 +216,7 @@
 .method public final setOnFoldingFeatureChangeListener(Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$OnFoldingFeatureChangeListener;)V
     .locals 1
 
-    const-string v0, "onFoldingFeatureChangeListener"
+    const-string/jumbo v0, "onFoldingFeatureChangeListener"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -228,17 +228,16 @@
 .method public final unregisterLayoutStateChangeCallback()V
     .locals 1
 
-    iget-object p0, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;->job:LSg/n0;
+    iget-object p0, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;->job:LVg/l0;
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
 
-    invoke-interface {p0, v0}, LSg/n0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {p0, v0}, LVg/l0;->a(Ljava/util/concurrent/CancellationException;)V
 
-    :goto_0
     return-void
 .end method

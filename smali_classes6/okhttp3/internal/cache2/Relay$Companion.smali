@@ -83,7 +83,7 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "upstream"
+    const-string p0, "upstream"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -91,21 +91,17 @@
 
     invoke-static {p3, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, Ljava/io/RandomAccessFile;
+    new-instance v1, Ljava/io/RandomAccessFile;
 
-    const-string v0, "rw"
+    const-string p0, "rw"
 
-    invoke-direct {p0, p1, v0}, Ljava/io/RandomAccessFile;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    invoke-direct {v1, p1, p0}, Ljava/io/RandomAccessFile;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    new-instance p1, Lokhttp3/internal/cache2/Relay;
+    new-instance v0, Lokhttp3/internal/cache2/Relay;
 
     const-wide/16 v3, 0x0
 
     const/4 v8, 0x0
-
-    move-object v0, p1
-
-    move-object v1, p0
 
     move-object v2, p2
 
@@ -115,25 +111,25 @@
 
     invoke-direct/range {v0 .. v8}, Lokhttp3/internal/cache2/Relay;-><init>(Ljava/io/RandomAccessFile;Lokio/Source;JLokio/ByteString;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    const-wide/16 p2, 0x0
+    const-wide/16 p0, 0x0
 
-    invoke-virtual {p0, p2, p3}, Ljava/io/RandomAccessFile;->setLength(J)V
+    invoke-virtual {v1, p0, p1}, Ljava/io/RandomAccessFile;->setLength(J)V
 
-    sget-object v2, Lokhttp3/internal/cache2/Relay;->PREFIX_DIRTY:Lokio/ByteString;
+    sget-object v3, Lokhttp3/internal/cache2/Relay;->PREFIX_DIRTY:Lokio/ByteString;
 
-    const-wide/16 v3, -0x1
+    const-wide/16 v4, -0x1
 
-    const-wide/16 v5, -0x1
+    const-wide/16 v6, -0x1
 
-    move-object v1, p1
+    move-object v2, v0
 
-    invoke-static/range {v1 .. v6}, Lokhttp3/internal/cache2/Relay;->access$writeHeader(Lokhttp3/internal/cache2/Relay;Lokio/ByteString;JJ)V
+    invoke-static/range {v2 .. v7}, Lokhttp3/internal/cache2/Relay;->access$writeHeader(Lokhttp3/internal/cache2/Relay;Lokio/ByteString;JJ)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method public final read(Ljava/io/File;)Lokhttp3/internal/cache2/Relay;
-    .locals 10
+    .locals 9
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -150,98 +146,86 @@
 
     invoke-direct {v1, p1, p0}, Ljava/io/RandomAccessFile;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    new-instance p0, Lokhttp3/internal/cache2/FileOperator;
+    new-instance v2, Lokhttp3/internal/cache2/FileOperator;
 
     invoke-virtual {v1}, Ljava/io/RandomAccessFile;->getChannel()Ljava/nio/channels/FileChannel;
 
-    move-result-object p1
+    move-result-object p0
 
-    const-string v0, "randomAccessFile.channel"
+    const-string p1, "randomAccessFile.channel"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {p0, p1}, Lokhttp3/internal/cache2/FileOperator;-><init>(Ljava/nio/channels/FileChannel;)V
+    invoke-direct {v2, p0}, Lokhttp3/internal/cache2/FileOperator;-><init>(Ljava/nio/channels/FileChannel;)V
 
-    new-instance p1, Lokio/Buffer;
+    new-instance v5, Lokio/Buffer;
 
-    invoke-direct {p1}, Lokio/Buffer;-><init>()V
+    invoke-direct {v5}, Lokio/Buffer;-><init>()V
 
     const-wide/16 v3, 0x0
 
     const-wide/16 v6, 0x20
 
-    move-object v2, p0
-
-    move-object v5, p1
-
     invoke-virtual/range {v2 .. v7}, Lokhttp3/internal/cache2/FileOperator;->read(JLokio/Buffer;J)V
 
-    sget-object v0, Lokhttp3/internal/cache2/Relay;->PREFIX_CLEAN:Lokio/ByteString;
+    sget-object p0, Lokhttp3/internal/cache2/Relay;->PREFIX_CLEAN:Lokio/ByteString;
 
-    invoke-virtual {v0}, Lokio/ByteString;->size()I
+    invoke-virtual {p0}, Lokio/ByteString;->size()I
 
-    move-result v2
+    move-result p1
 
-    int-to-long v2, v2
+    int-to-long v3, p1
 
-    invoke-virtual {p1, v2, v3}, Lokio/Buffer;->readByteString(J)Lokio/ByteString;
+    invoke-virtual {v5, v3, v4}, Lokio/Buffer;->readByteString(J)Lokio/ByteString;
 
-    move-result-object v2
+    move-result-object p1
 
-    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v0
+    move-result p0
 
-    if-eqz v0, :cond_0
+    if-eqz p0, :cond_0
 
-    invoke-virtual {p1}, Lokio/Buffer;->readLong()J
+    invoke-virtual {v5}, Lokio/Buffer;->readLong()J
 
-    move-result-wide v8
+    move-result-wide p0
 
-    invoke-virtual {p1}, Lokio/Buffer;->readLong()J
+    invoke-virtual {v5}, Lokio/Buffer;->readLong()J
 
     move-result-wide v6
 
-    new-instance p1, Lokio/Buffer;
+    new-instance v5, Lokio/Buffer;
 
-    invoke-direct {p1}, Lokio/Buffer;-><init>()V
+    invoke-direct {v5}, Lokio/Buffer;-><init>()V
 
-    const-wide/16 v2, 0x20
+    const-wide/16 v3, 0x20
 
-    add-long v3, v8, v2
-
-    move-object v2, p0
-
-    move-object v5, p1
+    add-long/2addr v3, p0
 
     invoke-virtual/range {v2 .. v7}, Lokhttp3/internal/cache2/FileOperator;->read(JLokio/Buffer;J)V
 
-    invoke-virtual {p1}, Lokio/Buffer;->readByteString()Lokio/ByteString;
+    invoke-virtual {v5}, Lokio/Buffer;->readByteString()Lokio/ByteString;
 
     move-result-object v5
 
-    new-instance p0, Lokhttp3/internal/cache2/Relay;
+    new-instance v0, Lokhttp3/internal/cache2/Relay;
 
     const-wide/16 v6, 0x0
 
-    const/4 p1, 0x0
+    const/4 v8, 0x0
 
     const/4 v2, 0x0
 
-    move-object v0, p0
-
-    move-wide v3, v8
-
-    move-object v8, p1
+    move-wide v3, p0
 
     invoke-direct/range {v0 .. v8}, Lokhttp3/internal/cache2/Relay;-><init>(Ljava/io/RandomAccessFile;Lokio/Source;JLokio/ByteString;JLkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object p0
+    return-object v0
 
     :cond_0
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "unreadable cache file"
+    const-string p1, "unreadable cache file"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 

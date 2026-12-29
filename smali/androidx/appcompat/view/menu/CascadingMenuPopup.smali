@@ -484,7 +484,9 @@
 
     if-ne p0, v0, :cond_0
 
-    const/4 v0, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_0
     return v0
@@ -497,7 +499,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v1, v0}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, v0}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -643,7 +645,7 @@
 
     iget-object v1, p0, Landroidx/appcompat/view/menu/CascadingMenuPopup;->mShowingMenus:Ljava/util/List;
 
-    invoke-static {v3, v1}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v3, v1}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -834,14 +836,13 @@
 
     invoke-direct {p0, p1}, Landroidx/appcompat/view/menu/CascadingMenuPopup;->showMenu(Landroidx/appcompat/view/menu/MenuBuilder;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/appcompat/view/menu/CascadingMenuPopup;->mPendingMenus:Ljava/util/List;
 
     invoke-interface {p0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -923,14 +924,14 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Landroidx/appcompat/view/menu/CascadingMenuPopup;->mShowingMenus:Ljava/util/List;
 
     const/4 v0, 0x1
 
-    invoke-static {v0, p0}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v0, p0}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -940,7 +941,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -973,7 +973,9 @@
 
     if-eqz p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -988,7 +990,7 @@
 
     if-gez v0, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     add-int/lit8 v1, v0, 0x1
@@ -1122,7 +1124,7 @@
 
     invoke-interface {p0}, Landroid/widget/PopupWindow$OnDismissListener;->onDismiss()V
 
-    goto :goto_1
+    return-void
 
     :cond_7
     if-eqz p2, :cond_8
@@ -1415,7 +1417,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     iget-object v0, p0, Landroidx/appcompat/view/menu/CascadingMenuPopup;->mPendingMenus:Ljava/util/List;
@@ -1484,6 +1486,7 @@
     invoke-virtual {v0, p0}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
     :cond_4
+    :goto_2
     return-void
 .end method
 

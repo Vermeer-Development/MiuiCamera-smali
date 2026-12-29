@@ -195,11 +195,11 @@
 
     invoke-virtual {v0, v2, v1}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
 
-    new-instance v1, Lcom/google/android/material/datepicker/CalendarConstraints;
+    new-instance v3, Lcom/google/android/material/datepicker/CalendarConstraints;
 
-    iget-wide v3, p0, Lcom/google/android/material/datepicker/CalendarConstraints$Builder;->start:J
+    iget-wide v4, p0, Lcom/google/android/material/datepicker/CalendarConstraints$Builder;->start:J
 
-    invoke-static {v3, v4}, Lcom/google/android/material/datepicker/Month;->create(J)Lcom/google/android/material/datepicker/Month;
+    invoke-static {v4, v5}, Lcom/google/android/material/datepicker/Month;->create(J)Lcom/google/android/material/datepicker/Month;
 
     move-result-object v4
 
@@ -231,9 +231,9 @@
     :cond_0
     invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
 
-    move-result-wide v2
+    move-result-wide v0
 
-    invoke-static {v2, v3}, Lcom/google/android/material/datepicker/Month;->create(J)Lcom/google/android/material/datepicker/Month;
+    invoke-static {v0, v1}, Lcom/google/android/material/datepicker/Month;->create(J)Lcom/google/android/material/datepicker/Month;
 
     move-result-object v0
 
@@ -244,11 +244,9 @@
 
     const/4 v9, 0x0
 
-    move-object v3, v1
-
     invoke-direct/range {v3 .. v9}, Lcom/google/android/material/datepicker/CalendarConstraints;-><init>(Lcom/google/android/material/datepicker/Month;Lcom/google/android/material/datepicker/Month;Lcom/google/android/material/datepicker/CalendarConstraints$DateValidator;Lcom/google/android/material/datepicker/Month;ILcom/google/android/material/datepicker/CalendarConstraints$1;)V
 
-    return-object v1
+    return-object v3
 .end method
 
 .method public setEnd(J)Lcom/google/android/material/datepicker/CalendarConstraints$Builder;

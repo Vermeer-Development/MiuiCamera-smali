@@ -66,7 +66,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object p1, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoderWrapper$GifHardHandler;->this$0:Lcom/faceunity/pta_helper/gif/GifHardEncoderWrapper;
@@ -105,7 +105,7 @@
 
     invoke-static {p0, v0, v1}, Lcom/faceunity/pta_helper/gif/GifHardEncoderWrapper;->access$802(Lcom/faceunity/pta_helper/gif/GifHardEncoderWrapper;J)J
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p1, p0, Lcom/faceunity/pta_helper/gif/GifHardEncoderWrapper$GifHardHandler;->this$0:Lcom/faceunity/pta_helper/gif/GifHardEncoderWrapper;
@@ -128,7 +128,7 @@
 
     invoke-virtual {p1, v0, v1, p0}, Lcom/faceunity/pta_helper/gif/GifHardEncoder;->encodeFrame(JI)Z
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-static {}, Ljava/lang/System;->nanoTime()J

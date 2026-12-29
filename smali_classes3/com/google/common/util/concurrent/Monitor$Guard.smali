@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation system Ldalvik/annotation/EnclosingClass;
     value = Lcom/google/common/util/concurrent/Monitor;
 .end annotation
@@ -28,9 +25,6 @@
 .field next:Lcom/google/common/util/concurrent/Monitor$Guard;
     .annotation build Lcom/google/errorprone/annotations/concurrent/GuardedBy;
         value = "monitor.lock"
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 

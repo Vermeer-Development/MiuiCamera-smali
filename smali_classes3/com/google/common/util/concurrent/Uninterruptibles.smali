@@ -23,10 +23,10 @@
 
 .method public static awaitTerminationUninterruptibly(Ljava/util/concurrent/ExecutorService;)V
     .locals 3
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const-wide v0, 0x7fffffffffffffffL
@@ -45,10 +45,10 @@
 
 .method public static awaitTerminationUninterruptibly(Ljava/util/concurrent/ExecutorService;JLjava/util/concurrent/TimeUnit;)Z
     .locals 3
-    .annotation build Lcom/google/common/annotations/Beta;
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const/4 v0, 0x0
@@ -132,6 +132,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     const/4 v0, 0x0
 
     .line 1
@@ -180,7 +183,7 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const/4 v0, 0x0
@@ -262,6 +265,9 @@
 .method public static awaitUninterruptibly(Ljava/util/concurrent/locks/Condition;JLjava/util/concurrent/TimeUnit;)Z
     .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const/4 v0, 0x0
@@ -414,6 +420,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation runtime Lcom/google/common/util/concurrent/ParametricNullness;
     .end annotation
 
@@ -520,6 +529,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     const/4 v0, 0x0
 
     .line 1
@@ -566,6 +578,9 @@
 .method public static joinUninterruptibly(Ljava/lang/Thread;JLjava/util/concurrent/TimeUnit;)V
     .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .line 4
@@ -650,6 +665,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -703,6 +721,9 @@
 .method public static sleepUninterruptibly(JLjava/util/concurrent/TimeUnit;)V
     .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const/4 v0, 0x0
@@ -777,6 +798,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -832,6 +856,9 @@
 .method public static tryAcquireUninterruptibly(Ljava/util/concurrent/Semaphore;IJLjava/util/concurrent/TimeUnit;)Z
     .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const/4 v0, 0x0
@@ -915,6 +942,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     const/4 v0, 0x1
 
     .line 1
@@ -928,6 +958,9 @@
 .method public static tryLockUninterruptibly(Ljava/util/concurrent/locks/Lock;JLjava/util/concurrent/TimeUnit;)Z
     .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const/4 v0, 0x0

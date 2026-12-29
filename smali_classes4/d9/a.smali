@@ -1,28 +1,32 @@
-.class public final Ld9/a;
-.super LW6/p$a;
+.class public abstract Ld9/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Lio/reactivex/disposables/Disposable;
+
+
+# annotations
+.annotation build Landroidx/annotation/RestrictTo;
+    value = {
+        .enum Landroidx/annotation/RestrictTo$Scope;->LIBRARY_GROUP:Landroidx/annotation/RestrictTo$Scope;
+    }
+.end annotation
 
 
 # virtual methods
-.method public final a(Lk7/j;Le7/e;LT6/j;)LT6/j;
-    .locals 1
+.method public final dispose()V
+    .locals 0
 
-    const-class p0, Lsc/a;
+    const/4 p0, 0x0
 
-    invoke-virtual {p1, p0}, LT6/i;->u(Ljava/lang/Class;)Z
+    throw p0
+.end method
 
-    move-result p0
+.method public final isDisposed()Z
+    .locals 0
 
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    if-eqz p0, :cond_0
-
-    new-instance p0, Ld9/e;
-
-    invoke-direct {p0, p1, v0, p2, p3}, LY6/y;-><init>(Lk7/j;LW6/x;Le7/e;LT6/j;)V
-
-    return-object p0
-
-    :cond_0
-    return-object v0
+    throw p0
 .end method

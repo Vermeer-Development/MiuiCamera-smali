@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lz/e;
+.implements LB/e;
 
 
 # instance fields
@@ -23,12 +23,12 @@
 
 
 # virtual methods
-.method public final b(Lz/b;)Ljava/lang/Object;
+.method public final d(LB/b;)Ljava/lang/Object;
     .locals 0
 
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/a;->a:I
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->g(ILz/b;)Ljava/lang/Integer;
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarAdapter;->g(ILB/b;)Ljava/lang/Integer;
 
     move-result-object p0
 

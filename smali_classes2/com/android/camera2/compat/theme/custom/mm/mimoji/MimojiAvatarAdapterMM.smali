@@ -26,9 +26,9 @@
 
 .field private mLastSelectPosition:I
 
-.field private final mMimojiListData:Lld/e;
+.field private final mMimojiListData:Lnd/e;
 
-.field private final mMimojiProcessing:Lgd/s;
+.field private final mMimojiProcessing:Lid/s;
 
 
 # direct methods
@@ -54,9 +54,9 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->mLastSelectPosition:I
 
-    new-instance p1, Lgd/v;
+    new-instance p1, Lid/u;
 
-    invoke-direct {p1}, Lgd/v;-><init>()V
+    invoke-direct {p1}, Lid/u;-><init>()V
 
     invoke-static {p1}, Lcom/bumptech/glide/request/RequestOptions;->bitmapTransform(Lcom/bumptech/glide/load/Transformation;)Lcom/bumptech/glide/request/RequestOptions;
 
@@ -64,25 +64,25 @@
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->mGlideOptions:Lcom/bumptech/glide/request/RequestOptions;
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object p1
 
-    const-class p2, Lgd/s;
+    const-class p2, Lid/s;
 
-    invoke-virtual {p1, p2}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {p1, p2}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object p1
 
-    check-cast p1, Lgd/s;
+    check-cast p1, Lid/s;
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->mMimojiProcessing:Lgd/s;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->mMimojiProcessing:Lid/s;
 
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    const-class p2, Lld/e;
+    const-class p2, Lnd/e;
 
-    invoke-virtual {p1, p2}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p1, p2}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p1
 
@@ -90,9 +90,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lld/e;
+    check-cast p1, Lnd/e;
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->mMimojiListData:Lld/e;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->mMimojiListData:Lnd/e;
 
     return-void
 .end method
@@ -102,7 +102,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     array-length p0, p1
@@ -121,7 +121,7 @@
     goto :goto_1
 
     :cond_1
-    invoke-static {v2, v0}, Lr5/c;->o(Landroid/view/View;Z)V
+    invoke-static {v2, v0}, Lt5/c;->o(Landroid/view/View;Z)V
 
     :goto_1
     add-int/lit8 v1, v1, 0x1
@@ -129,6 +129,7 @@
     goto :goto_0
 
     :cond_2
+    :goto_2
     return-void
 .end method
 
@@ -137,7 +138,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     array-length p0, p1
@@ -172,7 +173,7 @@
     :cond_1
     const/4 v2, 0x1
 
-    invoke-static {v1, v2}, Lr5/c;->o(Landroid/view/View;Z)V
+    invoke-static {v1, v2}, Lt5/c;->o(Landroid/view/View;Z)V
 
     :cond_2
     :goto_1
@@ -181,6 +182,7 @@
     goto :goto_0
 
     :cond_3
+    :goto_2
     return-void
 .end method
 
@@ -192,18 +194,18 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic j(Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;)Lld/e;
+.method public static bridge synthetic j(Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;)Lnd/e;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->mMimojiListData:Lld/e;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->mMimojiListData:Lnd/e;
 
     return-object p0
 .end method
 
-.method public static bridge synthetic k(Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;)Lgd/s;
+.method public static bridge synthetic k(Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;)Lid/s;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->mMimojiProcessing:Lgd/s;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->mMimojiProcessing:Lid/s;
 
     return-object p0
 .end method

@@ -22,14 +22,14 @@
         "lastModifiedAtMillis",
         "lastAccessedAtMillis",
         "",
-        "LGf/d;",
+        "LJf/d;",
         "extras",
         "<init>",
         "(ZZLokio/Path;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/Map;)V",
         "T",
         "type",
         "extra",
-        "(LGf/d;)Ljava/lang/Object;",
+        "(LJf/d;)Ljava/lang/Object;",
         "copy",
         "(ZZLokio/Path;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/Map;)Lokio/FileMetadata;",
         "",
@@ -68,7 +68,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Map<",
-            "LGf/d<",
+            "LJf/d<",
             "*>;",
             "Ljava/lang/Object;",
             ">;"
@@ -132,7 +132,7 @@
             "Ljava/lang/Long;",
             "Ljava/lang/Long;",
             "Ljava/util/Map<",
-            "LGf/d<",
+            "LJf/d<",
             "*>;+",
             "Ljava/lang/Object;",
             ">;)V"
@@ -168,7 +168,7 @@
     iput-object p7, p0, Lokio/FileMetadata;->lastAccessedAtMillis:Ljava/lang/Long;
 
     .line 10
-    invoke-static {p8}, Llf/E;->x(Ljava/util/Map;)Ljava/util/Map;
+    invoke-static {p8}, Lof/G;->J(Ljava/util/Map;)Ljava/util/Map;
 
     move-result-object p1
 
@@ -238,7 +238,7 @@
     if-eqz p9, :cond_7
 
     .line 11
-    sget-object p8, Llf/w;->a:Llf/w;
+    sget-object p8, Lof/x;->a:Lof/x;
 
     .line 12
     :cond_7
@@ -248,135 +248,93 @@
 .end method
 
 .method public static synthetic copy$default(Lokio/FileMetadata;ZZLokio/Path;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/Map;ILjava/lang/Object;)Lokio/FileMetadata;
-    .locals 9
+    .locals 0
 
-    move-object v0, p0
+    and-int/lit8 p10, p9, 0x1
 
-    move/from16 v1, p9
+    if-eqz p10, :cond_0
 
-    and-int/lit8 v2, v1, 0x1
-
-    if-eqz v2, :cond_0
-
-    iget-boolean v2, v0, Lokio/FileMetadata;->isRegularFile:Z
-
-    goto :goto_0
+    iget-boolean p1, p0, Lokio/FileMetadata;->isRegularFile:Z
 
     :cond_0
-    move v2, p1
+    and-int/lit8 p10, p9, 0x2
 
-    :goto_0
-    and-int/lit8 v3, v1, 0x2
+    if-eqz p10, :cond_1
 
-    if-eqz v3, :cond_1
-
-    iget-boolean v3, v0, Lokio/FileMetadata;->isDirectory:Z
-
-    goto :goto_1
+    iget-boolean p2, p0, Lokio/FileMetadata;->isDirectory:Z
 
     :cond_1
-    move v3, p2
+    and-int/lit8 p10, p9, 0x4
 
-    :goto_1
-    and-int/lit8 v4, v1, 0x4
+    if-eqz p10, :cond_2
 
-    if-eqz v4, :cond_2
-
-    iget-object v4, v0, Lokio/FileMetadata;->symlinkTarget:Lokio/Path;
-
-    goto :goto_2
+    iget-object p3, p0, Lokio/FileMetadata;->symlinkTarget:Lokio/Path;
 
     :cond_2
-    move-object v4, p3
+    and-int/lit8 p10, p9, 0x8
 
-    :goto_2
-    and-int/lit8 v5, v1, 0x8
+    if-eqz p10, :cond_3
 
-    if-eqz v5, :cond_3
-
-    iget-object v5, v0, Lokio/FileMetadata;->size:Ljava/lang/Long;
-
-    goto :goto_3
+    iget-object p4, p0, Lokio/FileMetadata;->size:Ljava/lang/Long;
 
     :cond_3
-    move-object v5, p4
+    and-int/lit8 p10, p9, 0x10
 
-    :goto_3
-    and-int/lit8 v6, v1, 0x10
+    if-eqz p10, :cond_4
 
-    if-eqz v6, :cond_4
-
-    iget-object v6, v0, Lokio/FileMetadata;->createdAtMillis:Ljava/lang/Long;
-
-    goto :goto_4
+    iget-object p5, p0, Lokio/FileMetadata;->createdAtMillis:Ljava/lang/Long;
 
     :cond_4
-    move-object v6, p5
+    and-int/lit8 p10, p9, 0x20
 
-    :goto_4
-    and-int/lit8 v7, v1, 0x20
+    if-eqz p10, :cond_5
 
-    if-eqz v7, :cond_5
-
-    iget-object v7, v0, Lokio/FileMetadata;->lastModifiedAtMillis:Ljava/lang/Long;
-
-    goto :goto_5
+    iget-object p6, p0, Lokio/FileMetadata;->lastModifiedAtMillis:Ljava/lang/Long;
 
     :cond_5
-    move-object v7, p6
+    and-int/lit8 p10, p9, 0x40
 
-    :goto_5
-    and-int/lit8 v8, v1, 0x40
+    if-eqz p10, :cond_6
 
-    if-eqz v8, :cond_6
-
-    iget-object v8, v0, Lokio/FileMetadata;->lastAccessedAtMillis:Ljava/lang/Long;
-
-    goto :goto_6
+    iget-object p7, p0, Lokio/FileMetadata;->lastAccessedAtMillis:Ljava/lang/Long;
 
     :cond_6
-    move-object/from16 v8, p7
+    and-int/lit16 p9, p9, 0x80
 
-    :goto_6
-    and-int/lit16 v1, v1, 0x80
+    if-eqz p9, :cond_7
 
-    if-eqz v1, :cond_7
-
-    iget-object v1, v0, Lokio/FileMetadata;->extras:Ljava/util/Map;
-
-    goto :goto_7
+    iget-object p8, p0, Lokio/FileMetadata;->extras:Ljava/util/Map;
 
     :cond_7
-    move-object/from16 v1, p8
+    move-object p9, p7
 
-    :goto_7
-    move p1, v2
+    move-object p10, p8
 
-    move p2, v3
+    move-object p7, p5
 
-    move-object p3, v4
+    move-object p8, p6
 
-    move-object p4, v5
+    move-object p5, p3
 
-    move-object p5, v6
+    move-object p6, p4
 
-    move-object p6, v7
+    move p3, p1
 
-    move-object/from16 p7, v8
+    move p4, p2
 
-    move-object/from16 p8, v1
+    move-object p2, p0
 
-    invoke-virtual/range {p0 .. p8}, Lokio/FileMetadata;->copy(ZZLokio/Path;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/Map;)Lokio/FileMetadata;
+    invoke-virtual/range {p2 .. p10}, Lokio/FileMetadata;->copy(ZZLokio/Path;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/Map;)Lokio/FileMetadata;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 
 # virtual methods
 .method public final copy(ZZLokio/Path;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/Map;)Lokio/FileMetadata;
-    .locals 10
+    .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(ZZ",
@@ -386,7 +344,7 @@
             "Ljava/lang/Long;",
             "Ljava/lang/Long;",
             "Ljava/util/Map<",
-            "LGf/d<",
+            "LJf/d<",
             "*>;+",
             "Ljava/lang/Object;",
             ">;)",
@@ -394,48 +352,46 @@
         }
     .end annotation
 
-    const-string v0, "extras"
+    const-string p0, "extras"
 
-    move-object/from16 v9, p8
+    move-object/from16 v8, p8
 
-    invoke-static {v9, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v8, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance v0, Lokio/FileMetadata;
 
-    move-object v1, v0
+    move v1, p1
 
-    move v2, p1
+    move v2, p2
 
-    move v3, p2
+    move-object v3, p3
 
-    move-object v4, p3
+    move-object v4, p4
 
-    move-object v5, p4
+    move-object v5, p5
 
-    move-object v6, p5
+    move-object v6, p6
 
-    move-object/from16 v7, p6
+    move-object/from16 v7, p7
 
-    move-object/from16 v8, p7
-
-    invoke-direct/range {v1 .. v9}, Lokio/FileMetadata;-><init>(ZZLokio/Path;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/Map;)V
+    invoke-direct/range {v0 .. v8}, Lokio/FileMetadata;-><init>(ZZLokio/Path;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/lang/Long;Ljava/util/Map;)V
 
     return-object v0
 .end method
 
-.method public final extra(LGf/d;)Ljava/lang/Object;
+.method public final extra(LJf/d;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LGf/d<",
+            "LJf/d<",
             "+TT;>;)TT;"
         }
     .end annotation
 
-    const-string/jumbo v0, "type"
+    const-string v0, "type"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -452,7 +408,7 @@
     return-object p0
 
     :cond_0
-    invoke-interface {p1, p0}, LGf/d;->c(Ljava/lang/Object;)Z
+    invoke-interface {p1, p0}, LJf/d;->c(Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -469,7 +425,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-interface {p1}, LGf/d;->getQualifiedName()Ljava/lang/String;
+    invoke-interface {p1}, LJf/d;->getQualifiedName()Ljava/lang/String;
 
     move-result-object p1
 
@@ -498,7 +454,7 @@
         value = {
             "()",
             "Ljava/util/Map<",
-            "LGf/d<",
+            "LJf/d<",
             "*>;",
             "Ljava/lang/Object;",
             ">;"
@@ -702,7 +658,7 @@
 
     const/16 v5, 0x38
 
-    invoke-static/range {v0 .. v5}, Llf/t;->V(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lzf/l;I)Ljava/lang/String;
+    invoke-static/range {v0 .. v5}, Lof/u;->X(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LCf/l;I)Ljava/lang/String;
 
     move-result-object p0
 

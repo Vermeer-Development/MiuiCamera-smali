@@ -157,7 +157,7 @@
 
     sput-object v0, Landroidx/work/Constraints;->Companion:Landroidx/work/Constraints$Companion;
 
-    new-instance v0, Landroidx/work/Constraints;
+    new-instance v2, Landroidx/work/Constraints;
 
     const/16 v7, 0xf
 
@@ -171,11 +171,9 @@
 
     const/4 v6, 0x0
 
-    move-object v2, v0
-
     invoke-direct/range {v2 .. v8}, Landroidx/work/Constraints;-><init>(Landroidx/work/NetworkType;ZZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    sput-object v0, Landroidx/work/Constraints;->NONE:Landroidx/work/Constraints;
+    sput-object v2, Landroidx/work/Constraints;->NONE:Landroidx/work/Constraints;
 
     return-void
 .end method
@@ -188,7 +186,7 @@
         }
     .end annotation
 
-    const-string v0, "other"
+    const-string/jumbo v0, "other"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -333,8 +331,6 @@
 
     const-string/jumbo v0, "requiredNetworkType"
 
-    move-object v2, p1
-
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/16 v12, 0xc0
@@ -348,6 +344,8 @@
     const/4 v11, 0x0
 
     move-object v1, p0
+
+    move-object v2, p1
 
     move/from16 v3, p2
 
@@ -364,7 +362,7 @@
 .end method
 
 .method public synthetic constructor <init>(Landroidx/work/NetworkType;ZZZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 3
+    .locals 1
 
     and-int/lit8 p7, p6, 0x1
 
@@ -380,61 +378,56 @@
 
     if-eqz p7, :cond_1
 
+    move p2, v0
+
+    :cond_1
+    and-int/lit8 p7, p6, 0x4
+
+    if-eqz p7, :cond_2
+
+    move p3, v0
+
+    :cond_2
+    and-int/lit8 p7, p6, 0x8
+
+    if-eqz p7, :cond_3
+
+    move p4, v0
+
+    :cond_3
+    and-int/lit8 p6, p6, 0x10
+
+    if-eqz p6, :cond_4
+
     move p7, v0
+
+    move p5, p3
+
+    move p6, p4
+
+    move-object p3, p1
+
+    move p4, p2
+
+    move-object p2, p0
 
     goto :goto_0
 
-    :cond_1
-    move p7, p2
-
-    :goto_0
-    and-int/lit8 p2, p6, 0x4
-
-    if-eqz p2, :cond_2
-
-    move v1, v0
-
-    goto :goto_1
-
-    :cond_2
-    move v1, p3
-
-    :goto_1
-    and-int/lit8 p2, p6, 0x8
-
-    if-eqz p2, :cond_3
-
-    move v2, v0
-
-    goto :goto_2
-
-    :cond_3
-    move v2, p4
-
-    :goto_2
-    and-int/lit8 p2, p6, 0x10
-
-    if-eqz p2, :cond_4
-
-    goto :goto_3
-
     :cond_4
-    move v0, p5
+    move p7, p5
 
-    :goto_3
+    move p6, p4
+
+    move p4, p2
+
+    move p5, p3
+
     move-object p2, p0
 
     move-object p3, p1
 
-    move p4, p7
-
-    move p5, v1
-
-    move p6, v2
-
-    move p7, v0
-
     .line 5
+    :goto_0
     invoke-direct/range {p2 .. p7}, Landroidx/work/Constraints;-><init>(Landroidx/work/NetworkType;ZZZZ)V
 
     return-void
@@ -510,126 +503,90 @@
 .end method
 
 .method public synthetic constructor <init>(Landroidx/work/NetworkType;ZZZZJJLjava/util/Set;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 11
+    .locals 2
 
-    move/from16 v0, p11
+    and-int/lit8 p12, p11, 0x1
 
-    and-int/lit8 v1, v0, 0x1
-
-    if-eqz v1, :cond_0
+    if-eqz p12, :cond_0
 
     .line 7
-    sget-object v1, Landroidx/work/NetworkType;->NOT_REQUIRED:Landroidx/work/NetworkType;
-
-    goto :goto_0
+    sget-object p1, Landroidx/work/NetworkType;->NOT_REQUIRED:Landroidx/work/NetworkType;
 
     :cond_0
-    move-object v1, p1
+    and-int/lit8 p12, p11, 0x2
 
-    :goto_0
-    and-int/lit8 v2, v0, 0x2
+    const/4 v0, 0x0
 
-    const/4 v3, 0x0
+    if-eqz p12, :cond_1
 
-    if-eqz v2, :cond_1
-
-    move v2, v3
-
-    goto :goto_1
+    move p2, v0
 
     :cond_1
-    move v2, p2
+    and-int/lit8 p12, p11, 0x4
 
-    :goto_1
-    and-int/lit8 v4, v0, 0x4
+    if-eqz p12, :cond_2
 
-    if-eqz v4, :cond_2
-
-    move v4, v3
-
-    goto :goto_2
+    move p3, v0
 
     :cond_2
-    move v4, p3
+    and-int/lit8 p12, p11, 0x8
 
-    :goto_2
-    and-int/lit8 v5, v0, 0x8
+    if-eqz p12, :cond_3
 
-    if-eqz v5, :cond_3
-
-    move v5, v3
-
-    goto :goto_3
+    move p4, v0
 
     :cond_3
-    move v5, p4
+    and-int/lit8 p12, p11, 0x10
 
-    :goto_3
-    and-int/lit8 v6, v0, 0x10
+    if-eqz p12, :cond_4
 
-    if-eqz v6, :cond_4
-
-    goto :goto_4
+    move p5, v0
 
     :cond_4
-    move/from16 v3, p5
+    and-int/lit8 p12, p11, 0x20
 
-    :goto_4
-    and-int/lit8 v6, v0, 0x20
+    const-wide/16 v0, -0x1
 
-    const-wide/16 v7, -0x1
+    if-eqz p12, :cond_5
 
-    if-eqz v6, :cond_5
-
-    move-wide v9, v7
-
-    goto :goto_5
+    move-wide p6, v0
 
     :cond_5
-    move-wide/from16 v9, p6
+    and-int/lit8 p12, p11, 0x40
 
-    :goto_5
-    and-int/lit8 v6, v0, 0x40
+    if-eqz p12, :cond_6
 
-    if-eqz v6, :cond_6
-
-    goto :goto_6
+    move-wide p8, v0
 
     :cond_6
-    move-wide/from16 v7, p8
+    and-int/lit16 p11, p11, 0x80
 
-    :goto_6
-    and-int/lit16 v0, v0, 0x80
-
-    if-eqz v0, :cond_7
+    if-eqz p11, :cond_7
 
     .line 8
-    sget-object v0, Llf/x;->a:Llf/x;
-
-    goto :goto_7
+    sget-object p10, Lof/y;->a:Lof/y;
 
     :cond_7
-    move-object/from16 v0, p10
+    move-object p12, p10
 
-    :goto_7
-    move-object p1, v1
+    move-wide p10, p8
 
-    move p2, v2
+    move-wide p8, p6
 
-    move p3, v4
+    move p6, p4
 
-    move p4, v5
+    move p7, p5
 
-    move/from16 p5, v3
+    move p4, p2
 
-    move-wide/from16 p6, v9
+    move p5, p3
 
-    move-wide/from16 p8, v7
+    move-object p2, p0
 
-    move-object/from16 p10, v0
+    move-object p3, p1
 
     .line 9
-    invoke-direct/range {p0 .. p10}, Landroidx/work/Constraints;-><init>(Landroidx/work/NetworkType;ZZZZJJLjava/util/Set;)V
+    invoke-direct/range {p2 .. p12}, Landroidx/work/Constraints;-><init>(Landroidx/work/NetworkType;ZZZZJJLjava/util/Set;)V
 
     return-void
 .end method
@@ -788,12 +745,9 @@
     if-eqz v0, :cond_7
 
     .line 21
-    sget-object v0, Llf/x;->a:Llf/x;
+    sget-object v0, Lof/y;->a:Lof/y;
 
-    goto :goto_7
-
-    :cond_7
-    move-object/from16 v0, p11
+    move-object/from16 p13, v0
 
     :goto_7
     move-object p2, p0
@@ -804,19 +758,25 @@
 
     move/from16 p5, v2
 
+    move/from16 p8, v3
+
     move/from16 p6, v4
 
     move/from16 p7, v5
 
-    move/from16 p8, v3
+    move-wide/from16 p11, v7
 
     move-wide/from16 p9, v9
 
-    move-wide/from16 p11, v7
+    goto :goto_8
 
-    move-object/from16 p13, v0
+    :cond_7
+    move-object/from16 p13, p11
+
+    goto :goto_7
 
     .line 22
+    :goto_8
     invoke-direct/range {p2 .. p13}, Landroidx/work/Constraints;-><init>(Landroidx/work/impl/utils/NetworkRequestCompat;Landroidx/work/NetworkType;ZZZZJJLjava/util/Set;)V
 
     return-void
@@ -941,7 +901,7 @@
 
     if-eq v1, v2, :cond_9
 
-    goto :goto_0
+    return v0
 
     :cond_9
     iget-object p0, p0, Landroidx/work/Constraints;->contentUriTriggers:Ljava/util/Set;
@@ -950,7 +910,9 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result v0
+    move-result p0
+
+    return p0
 
     :cond_a
     :goto_0
@@ -1044,7 +1006,14 @@
 
     move-result p0
 
-    xor-int/lit8 p0, p0, 0x1
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
 
     return p0
 .end method

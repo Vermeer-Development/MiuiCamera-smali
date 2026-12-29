@@ -43,28 +43,22 @@
 
     move-result-object p0
 
-    goto :goto_2
+    return-object p0
 
     :catch_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :goto_0
     iget p0, p0, Lcom/google/android/gms/common/GooglePlayServicesNotAvailableException;->errorCode:I
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p0
 
-    goto :goto_2
+    goto :goto_0
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     invoke-virtual {p0}, Lcom/google/android/gms/common/GooglePlayServicesRepairableException;->getConnectionStatusCode()I
 
     move-result p0
@@ -73,7 +67,7 @@
 
     move-result-object p0
 
-    :goto_2
+    :goto_0
     return-object p0
 .end method
 

@@ -3,22 +3,18 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/Object;
-
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
-    iput p2, p0, LR1/d;->a:I
-
-    iput-object p1, p0, LR1/d;->b:Ljava/lang/Object;
+    iput p1, p0, LR1/d;->a:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -27,78 +23,94 @@
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 3
+.method public final onClick(Landroid/view/View;)V
+    .locals 2
 
-    iget v0, p0, LR1/d;->a:I
+    iget p0, p0, LR1/d;->a:I
 
-    packed-switch v0, :pswitch_data_0
+    packed-switch p0, :pswitch_data_0
 
-    const-string v0, "anim"
+    invoke-static {}, LJ1/c;->a()V
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    move-result-object p1
-
-    const-string v0, "null cannot be cast to non-null type kotlin.Float"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
-    check-cast p1, Ljava/lang/Float;
-
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    move-result p1
-
-    iget-object p0, p0, LR1/d;->b:Ljava/lang/Object;
-
-    check-cast p0, Lkc/a;
-
-    const-string v0, "<this>"
-
-    iget-object p0, p0, Lkc/a;->d:[Landroid/view/View;
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    array-length v0, p0
-
-    const/4 v1, 0x0
-
-    :goto_0
-    if-ge v1, v0, :cond_1
-
-    aget-object v2, p0, v1
-
-    if-eqz v2, :cond_0
-
-    invoke-virtual {v2, p1}, Landroid/view/View;->setAlpha(F)V
-
-    :cond_0
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_0
-
-    :cond_1
     return-void
 
     :pswitch_0
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->a7(Landroid/view/View;)V
 
-    move-result-object p1
+    return-void
 
-    check-cast p1, Ljava/lang/Integer;
+    :pswitch_1
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->z0(Landroid/view/View;)V
 
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    return-void
 
-    move-result p1
+    :pswitch_2
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->c0(Landroid/view/View;)V
 
-    iget-object p0, p0, LR1/d;->b:Ljava/lang/Object;
+    return-void
 
-    check-cast p0, Landroid/graphics/drawable/Drawable;
+    :pswitch_3
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->l8(Landroid/view/View;)V
 
-    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
+    return-void
+
+    :pswitch_4
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->T7(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_5
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->T0(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_6
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->k0(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_7
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->u0(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_8
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->N0(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_9
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object p0
+
+    const-class p1, Lh0/g0;
+
+    invoke-virtual {p0, p1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lh0/g0;
+
+    const/4 p1, 0x6
+
+    const-string v0, "2"
+
+    invoke-virtual {p0, p1, v0}, Lh0/g0;->M(ILjava/lang/String;)V
+
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, LR1/a;
+
+    const/16 v0, 0xfb
+
+    const/4 v1, 0x0
+
+    invoke-direct {p1, v0, v1}, LR1/a;-><init>(II)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 
@@ -106,6 +118,15 @@
 
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

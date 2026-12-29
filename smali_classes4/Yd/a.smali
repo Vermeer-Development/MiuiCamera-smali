@@ -3,53 +3,103 @@
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:Ljava/util/HashMap;
+# static fields
+.field public static final a:Ljava/lang/String;
 
-.field public final b:Ljava/util/HashMap;
+.field public static final b:Ljava/lang/String;
 
-.field public final c:Ljava/util/HashMap;
+.field public static final c:Ljava/lang/String;
+
+.field public static final d:Ljava/lang/String;
+
+.field public static final e:[Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 16
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    new-instance v0, Ljava/util/HashMap;
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    sget-object v1, Lid/q;->f:Ljava/lang/String;
 
-    iput-object v0, p0, LYd/a;->a:Ljava/util/HashMap;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    new-instance v0, Ljava/util/HashMap;
+    const-string v2, "avatar"
 
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iput-object v0, p0, LYd/a;->b:Ljava/util/HashMap;
+    sget-object v2, Ljava/io/File;->separator:Ljava/lang/String;
 
-    new-instance v0, LYd/b;
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-direct {v0}, LYd/b;-><init>()V
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    new-instance v0, Ljava/util/ArrayList;
+    move-result-object v0
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    sput-object v0, LYd/a;->a:Ljava/lang/String;
 
-    new-instance v0, Ljava/util/ArrayList;
+    const-string v0, "pta"
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-static {v0, v2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    new-instance v0, Ljava/util/ArrayList;
+    move-result-object v0
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    sput-object v0, LYd/a;->b:Ljava/lang/String;
 
-    new-instance v0, Ljava/util/HashMap;
+    const-string v0, "cache"
 
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    invoke-static {v1, v0, v2}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    iput-object v0, p0, LYd/a;->c:Ljava/util/HashMap;
+    move-result-object v0
+
+    sput-object v0, LYd/a;->c:Ljava/lang/String;
+
+    const-string v0, "image"
+
+    invoke-static {v1, v0, v2}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, LYd/a;->d:Ljava/lang/String;
+
+    const-string v14, "glasses"
+
+    const-string v15, "headwear"
+
+    const-string v1, "hair"
+
+    const-string v2, "face"
+
+    const-string v3, "eye"
+
+    const-string v4, "earring"
+
+    const-string v5, "ear"
+
+    const-string v6, "eyelid"
+
+    const-string v7, "eyelash"
+
+    const-string v8, "brow"
+
+    const-string v9, "nose"
+
+    const-string v10, "mouth"
+
+    const-string v11, "beard"
+
+    const-string v12, "nevus"
+
+    const-string v13, "freckle"
+
+    filled-new-array/range {v1 .. v15}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, LYd/a;->e:[Ljava/lang/String;
 
     return-void
 .end method

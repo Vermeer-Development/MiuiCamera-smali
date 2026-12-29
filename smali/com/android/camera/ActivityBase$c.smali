@@ -44,9 +44,9 @@
 
 # virtual methods
 .method public final handleMessage(Landroid/os/Message;)V
-    .locals 13
+    .locals 12
 
-    const/4 v0, 0x2
+    const/4 v0, 0x0
 
     iget-object p0, p0, Lcom/android/camera/ActivityBase$c;->a:Ljava/lang/ref/WeakReference;
 
@@ -58,7 +58,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     iget v1, p1, Landroid/os/Message;->what:I
@@ -67,11 +67,11 @@
 
     const-string v3, "CameraExitHint"
 
-    const-string v4, "ActivityBase"
+    const/4 v4, 0x2
 
-    const/4 v5, 0x1
+    const-string v5, "ActivityBase"
 
-    const/4 v6, 0x0
+    const/4 v6, 0x1
 
     packed-switch v1, :pswitch_data_0
 
@@ -79,11 +79,14 @@
     goto/16 :goto_1
 
     :pswitch_1
+    const p1, 0x7f140bcb
 
-    goto/16 :goto_1
+    invoke-static {p0, p1, v0}, LC/E3;->c(Landroid/content/Context;IZ)V
+
+    return-void
 
     :pswitch_2
-    iget-object p1, p0, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object p1, p0, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
     iget-boolean p0, p0, Lcom/android/camera/ActivityBase;->l:Z
 
@@ -91,25 +94,27 @@
 
     if-eqz p1, :cond_7
 
-    new-array p0, v6, [Ljava/lang/Object;
+    new-array p0, v0, [Ljava/lang/Object;
 
-    const-string v1, "RenderEngineV2"
+    const-string v0, "RenderEngineV2"
 
-    const-string/jumbo v2, "releaseWindowSurface"
+    const-string/jumbo v1, "releaseWindowSurface"
 
-    invoke-static {v1, v2, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, p1, Lo5/f;->p:LPe/g;
+    iget-object p0, p1, Lq5/f;->p:LRe/h;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance p1, LA/b4;
+    new-instance p1, LC/N;
 
-    invoke-direct {p1, p0, v0}, LA/b4;-><init>(Ljava/lang/Object;I)V
+    const/16 v0, 0x9
 
-    invoke-virtual {p0, p1}, LPe/g;->k(Ljava/lang/Runnable;)V
+    invoke-direct {p1, p0, v0}, LC/N;-><init>(Ljava/lang/Object;I)V
 
-    goto/16 :goto_1
+    invoke-virtual {p0, p1}, LRe/h;->k(Ljava/lang/Runnable;)V
+
+    return-void
 
     :pswitch_3
     new-instance p1, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;
@@ -120,7 +125,7 @@
 
     iput v1, p1, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->a:I
 
-    invoke-virtual {p1, v0, v2}, Landroidx/fragment/app/DialogFragment;->setStyle(II)V
+    invoke-virtual {p1, v4, v2}, Landroidx/fragment/app/DialogFragment;->setStyle(II)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentActivity;->getSupportFragmentManager()Landroidx/fragment/app/FragmentManager;
 
@@ -136,13 +141,13 @@
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitAllowingStateLoss()I
 
-    const-string p0, "on APK version error, finish activity after 3 seconds"
+    const-string/jumbo p0, "on APK version error, finish activity after 3 seconds"
 
-    new-array p1, v6, [Ljava/lang/Object;
+    new-array p1, v0, [Ljava/lang/Object;
 
-    invoke-static {v4, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_1
+    return-void
 
     :pswitch_4
     iget v1, p1, Landroid/os/Message;->arg1:I
@@ -163,9 +168,9 @@
 
     move-result-object p1
 
-    new-array v2, v6, [Ljava/lang/Object;
+    new-array v2, v0, [Ljava/lang/Object;
 
-    invoke-static {v4, p1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, p1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     const/16 p1, 0xe6
 
@@ -192,86 +197,86 @@
     goto/16 :goto_1
 
     :pswitch_5
-    const p1, 0x7f1402fc
+    const p1, 0x7f140302
 
-    invoke-virtual {p0, p1, v5}, Lcom/android/camera/ActivityBase;->X9(IZ)V
+    invoke-virtual {p0, p1, v6}, Lcom/android/camera/ActivityBase;->V9(IZ)V
 
-    iput-boolean v5, p0, Lcom/android/camera/ActivityBase;->u0:Z
+    iput-boolean v6, p0, Lcom/android/camera/ActivityBase;->t0:Z
 
-    goto/16 :goto_1
+    return-void
 
     :cond_1
-    const-wide/16 v3, 0x2710
+    const-wide/16 v7, 0x2710
 
-    invoke-static {v3, v4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {v7, v8}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object p1
 
     const-string v3, "camera_thread_stuck"
 
-    invoke-static {v3, p1}, Lcom/android/camera/ActivityBase;->Oj(Ljava/lang/String;Ljava/lang/Long;)V
+    invoke-static {v3, p1}, Lcom/android/camera/ActivityBase;->Pj(Ljava/lang/String;Ljava/lang/Long;)V
 
     :cond_2
     :pswitch_6
-    invoke-static {}, Lcom/android/camera/data/data/s;->E0()J
+    invoke-static {}, Lcom/android/camera/data/data/s;->H0()J
 
-    move-result-wide v3
+    move-result-wide v7
 
-    const-wide/16 v7, 0x1
+    const-wide/16 v9, 0x1
 
-    cmp-long p1, v3, v7
+    cmp-long p1, v7, v9
 
     if-lez p1, :cond_3
 
     goto :goto_0
 
     :cond_3
-    move v0, v5
+    move v4, v6
 
     :goto_0
     if-eq v1, v2, :cond_4
 
-    move v6, v5
+    move v0, v6
 
     :cond_4
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentActivity;->getSupportFragmentManager()Landroidx/fragment/app/FragmentManager;
 
     move-result-object p1
 
-    invoke-static {p1, v0, v6}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->ib(Landroidx/fragment/app/FragmentManager;IZ)V
+    invoke-static {p1, v4, v0}, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->Jb(Landroidx/fragment/app/FragmentManager;IZ)V
 
-    iput-boolean v5, p0, Lcom/android/camera/ActivityBase;->u0:Z
+    iput-boolean v6, p0, Lcom/android/camera/ActivityBase;->t0:Z
 
-    goto/16 :goto_1
+    return-void
 
     :pswitch_7
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->hj()V
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->ij()V
 
-    goto/16 :goto_1
+    return-void
 
     :pswitch_8
     iget-object p1, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
 
-    check-cast p1, LY/a$a;
+    check-cast p1, La0/a$a;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ActivityBase;->Aj(LY/a$a;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ActivityBase;->Bj(La0/a$a;)V
 
-    goto/16 :goto_1
+    return-void
 
     :pswitch_9
-    sget p1, Lcom/android/camera/ActivityBase;->V0:I
+    sget p1, Lcom/android/camera/ActivityBase;->U0:I
 
-    new-array p1, v6, [Ljava/lang/Object;
+    new-array p1, v0, [Ljava/lang/Object;
 
-    const-string v0, "giveUpRecoverFromCameraError"
+    const-string v1, "giveUpRecoverFromCameraError"
 
-    invoke-static {v4, v0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, v1, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-boolean v6, p0, Lcom/android/camera/ActivityBase;->E0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ActivityBase;->D0:Z
 
     const/4 p1, 0x0
 
-    iput-object p1, p0, Lcom/android/camera/ActivityBase;->F0:Ljava/lang/String;
+    iput-object p1, p0, Lcom/android/camera/ActivityBase;->E0:Ljava/lang/String;
 
     iget-boolean p1, p0, Lcom/android/camera/ActivityBase;->m:Z
 
@@ -279,9 +284,9 @@
 
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string v0, "giveUpRecoverFromCameraError: finish "
+    const-string v1, "giveUpRecoverFromCameraError: finish "
 
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -289,13 +294,13 @@
 
     move-result-object p1
 
-    new-array v0, v6, [Ljava/lang/Object;
+    new-array v0, v0, [Ljava/lang/Object;
 
-    invoke-static {v4, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Lmiuix/appcompat/app/AppCompatActivity;->finish()V
 
-    goto/16 :goto_1
+    return-void
 
     :pswitch_a
     iget-object p1, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -306,9 +311,9 @@
 
     move-result p1
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ActivityBase;->Tj(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ActivityBase;->Uj(I)V
 
-    goto/16 :goto_1
+    return-void
 
     :pswitch_b
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentActivity;->getSupportFragmentManager()Landroidx/fragment/app/FragmentManager;
@@ -329,39 +334,39 @@
 
     iput v1, p1, Lcom/android/camera/fragment/dialog/CameraExitHintDialogFragment;->a:I
 
-    invoke-virtual {p1, v0, v2}, Landroidx/fragment/app/DialogFragment;->setStyle(II)V
+    invoke-virtual {p1, v4, v2}, Landroidx/fragment/app/DialogFragment;->setStyle(II)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentActivity;->getSupportFragmentManager()Landroidx/fragment/app/FragmentManager;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v0}, Landroidx/fragment/app/FragmentManager;->beginTransaction()Landroidx/fragment/app/FragmentTransaction;
+    invoke-virtual {v1}, Landroidx/fragment/app/FragmentManager;->beginTransaction()Landroidx/fragment/app/FragmentTransaction;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v0, p1, v3}, Landroidx/fragment/app/FragmentTransaction;->add(Landroidx/fragment/app/Fragment;Ljava/lang/String;)Landroidx/fragment/app/FragmentTransaction;
+    invoke-virtual {v1, p1, v3}, Landroidx/fragment/app/FragmentTransaction;->add(Landroidx/fragment/app/Fragment;Ljava/lang/String;)Landroidx/fragment/app/FragmentTransaction;
 
     move-result-object p1
 
     invoke-virtual {p1}, Landroidx/fragment/app/FragmentTransaction;->commitAllowingStateLoss()I
 
-    sget-object p1, LB/b;->e:Ljava/lang/String;
+    sget-object p1, LD/b;->e:Ljava/lang/String;
 
-    sget-object v7, LB/b$b;->a:LB/b;
+    sget-object v6, LD/b$b;->a:LD/b;
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v11
+    move-result-wide v10
 
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->v9()I
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->q9()I
 
-    move-result v10
+    move-result v9
 
-    const/4 v9, -0x1
+    const/4 v8, -0x1
 
-    const/16 v8, 0xc
+    const/16 v7, 0xc
 
-    invoke-virtual/range {v7 .. v12}, LB/b;->a(IIIJ)V
+    invoke-virtual/range {v6 .. v11}, LD/b;->a(IIIJ)V
 
     const-wide/16 p0, 0x32
 
@@ -371,18 +376,18 @@
 
     const-string p1, "high_temp"
 
-    invoke-static {p1, p0}, Lcom/android/camera/ActivityBase;->Oj(Ljava/lang/String;Ljava/lang/Long;)V
+    invoke-static {p1, p0}, Lcom/android/camera/ActivityBase;->Pj(Ljava/lang/String;Ljava/lang/Long;)V
 
-    const-string p0, "onThermalNotification finish activity after 3 seconds"
+    const-string/jumbo p0, "onThermalNotification finish activity after 3 seconds"
 
-    new-array p1, v6, [Ljava/lang/Object;
+    new-array p1, v0, [Ljava/lang/Object;
 
-    invoke-static {v4, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :pswitch_c
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->v9()I
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->q9()I
 
     move-result p0
 
@@ -390,60 +395,60 @@
 
     if-ne p1, p0, :cond_5
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string p1, "key_common"
 
-    iput-object p1, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object p1, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p1, LUb/f;
-
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    new-instance v0, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v0, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
-
-    new-instance v0, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v0, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
-
-    new-instance v0, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v0, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
-
-    iput-object p1, p0, LUb/h;->b:LUb/f;
-
-    new-instance p1, LH4/b;
+    new-instance p1, LWb/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {p0, p1}, LUb/h;->b(LUb/e;)V
+    new-instance v1, Ljava/util/LinkedHashMap;
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    goto :goto_1
+    iput-object v1, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v1, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
+
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v1, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
+
+    iput-object p1, p0, LWb/h;->b:LWb/f;
+
+    new-instance p1, LJ4/b;
+
+    invoke-direct {p1, v0}, LJ4/b;-><init>(I)V
+
+    invoke-virtual {p0, p1}, LWb/h;->b(LWb/e;)V
+
+    invoke-virtual {p0}, LWb/h;->d()V
+
+    return-void
 
     :cond_5
     const/16 p1, 0xb3
 
     if-eq p1, p0, :cond_7
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result p0
 
@@ -453,42 +458,42 @@
 
     if-eqz p0, :cond_6
 
-    sget p0, Lcom/android/camera/module/O;->a:I
+    sget p0, Lcom/android/camera/module/J;->a:I
 
-    invoke-static {p0}, Lc5/a;->j(I)Ljava/lang/String;
+    invoke-static {p0}, Le5/a;->j(I)Ljava/lang/String;
 
     move-result-object p0
 
     const-string v1, "icon"
 
-    invoke-static {v0, p0, p1, v1}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, p1, v1}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :cond_6
-    sget p0, Lcom/android/camera/module/O;->a:I
+    sget p0, Lcom/android/camera/module/J;->a:I
 
-    invoke-static {p0}, Lc5/a;->j(I)Ljava/lang/String;
+    invoke-static {p0}, Le5/a;->j(I)Ljava/lang/String;
 
     move-result-object p0
 
     const-string v1, "none"
 
-    invoke-static {v0, p0, p1, v1}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, p1, v1}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1
+    :cond_7
+    :goto_1
+    return-void
 
     :pswitch_d
     const-string p1, "handleMessage:  set mIsFinishInKeyguard = true;"
 
-    new-array v0, v6, [Ljava/lang/Object;
+    new-array v0, v0, [Ljava/lang/Object;
 
-    invoke-static {v4, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-boolean v5, p0, Lcom/android/camera/ActivityBase;->w0:Z
+    iput-boolean v6, p0, Lcom/android/camera/ActivityBase;->v0:Z
 
-    :cond_7
-    :goto_1
     return-void
 
     :pswitch_data_0

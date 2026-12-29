@@ -3,163 +3,126 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lca/b;
+.implements Landroid/media/ImageReader$OnImageAvailableListener;
+
+
+# instance fields
+.field public final synthetic a:Lca/f;
+
+
+# direct methods
+.method public constructor <init>(Lca/f;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lca/c;->a:Lca/f;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a(Landroidx/fragment/app/FragmentActivity;Z)Landroid/content/Intent;
-    .locals 2
+.method public final onImageAvailable(Landroid/media/ImageReader;)V
+    .locals 6
 
-    new-instance p0, Landroid/content/Intent;
-
-    const-string p2, "miui.intent.action.APP_PERMISSION_USE"
-
-    invoke-direct {p0, p2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
-
-    new-instance p2, Ljava/util/ArrayList;
-
-    const/4 v0, 0x6
-
-    invoke-direct {p2, v0}, Ljava/util/ArrayList;-><init>(I)V
-
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    sget v1, Lba/c;->permission_camera:I
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {p2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x21
-
-    if-lt v0, v1, :cond_0
-
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    sget v1, Lba/c;->permission_storage_aural:I
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {p2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    sget v1, Lba/c;->permission_storage_visual:I
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {p2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    sget v1, Lba/c;->permission_storage:I
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {p2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    :goto_0
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    sget v1, Lba/c;->permission_microphone:I
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {p2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {p1}, Landroid/media/ImageReader;->acquireNextImage()Landroid/media/Image;
 
     move-result-object p1
 
-    sget v0, Lba/c;->permission_location:I
+    invoke-virtual {p1}, Landroid/media/Image;->getTimestamp()J
 
-    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+    move-result-wide v0
 
-    move-result-object p1
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    invoke-virtual {p2, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    const-string v3, "onImageAvailable: effectImage received: "
 
-    const-string p1, "extra_main_permission_groups"
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p0, p1, p2}, Landroid/content/Intent;->putStringArrayListExtra(Ljava/lang/String;Ljava/util/ArrayList;)Landroid/content/Intent;
+    invoke-virtual {v2, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string p1, "extra_pkgname"
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    const-string p2, "com.android.camera"
+    move-result-object v2
 
-    invoke-virtual {p0, p1, p2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+    const-string v3, "DualCameraProcessor"
 
-    return-object p0
-.end method
+    invoke-static {v3, v2}, Lcom/android/camera/log/LogK;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-.method public final b()Z
-    .locals 2
+    invoke-static {}, LN3/m;->g()LN3/m;
 
-    invoke-static {}, Lja/d;->a()Lja/a;
+    move-result-object v2
 
-    move-result-object p0
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+    const-string v4, "algo_process_"
 
-    const-string v1, "pref_camera_first_use_permission_shown_key"
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p0, v0, v1}, Lia/b;->a(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-virtual {v3, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    move-result-object p0
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    check-cast p0, Ljava/lang/Boolean;
+    move-result-object v3
 
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual {v2, v3}, LN3/m;->c(Ljava/lang/String;)J
 
-    move-result p0
+    invoke-static {}, LN3/m;->g()LN3/m;
 
-    xor-int/lit8 p0, p0, 0x1
+    move-result-object v2
 
-    return p0
-.end method
+    new-instance v3, Ljava/lang/StringBuilder;
 
-.method public final c(I)V
-    .locals 1
+    const-string v4, "algo_reprocess_"
 
-    const/16 p0, 0x904
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    if-ne p1, p0, :cond_0
+    invoke-virtual {v3, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-static {}, Lja/d;->a()Lja/a;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object v3
 
-    sget-object p1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    invoke-virtual {v2, v3}, LN3/m;->m(Ljava/lang/String;)V
 
-    const-string v0, "pref_camera_first_use_permission_shown_key"
+    invoke-static {}, Lcom/xiaomi/camera/imagecodec/ImagePool;->getInstance()Lcom/xiaomi/camera/imagecodec/ImagePool;
 
-    invoke-virtual {p0, v0, p1}, Lia/b;->b(Ljava/lang/String;Ljava/lang/Object;)V
+    move-result-object v2
 
-    :cond_0
+    iget-object p0, p0, Lca/c;->a:Lca/f;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 v3, 0x1
+
+    const/4 v4, 0x2
+
+    invoke-static {v2, p1, v4, v3}, LD9/e;->k(Lcom/xiaomi/camera/imagecodec/ImagePool;Landroid/media/Image;IZ)Landroid/media/Image;
+
+    move-result-object v2
+
+    invoke-virtual {p1}, Landroid/media/Image;->close()V
+
+    new-instance p1, LH9/c;
+
+    invoke-static {}, LD9/e;->j()Z
+
+    move-result v3
+
+    sget-object v4, LX0/c$a;->a:LX0/c;
+
+    invoke-virtual {v4}, LX0/c;->a()LX0/g;
+
+    move-result-object v4
+
+    const/4 v5, 0x0
+
+    invoke-direct {p1, v2, v5, v3, v4}, LH9/c;-><init>(Landroid/media/Image;IZLX0/g;)V
+
+    invoke-virtual {p0, p1}, Lca/k;->d(LH9/c;)V
+
+    invoke-virtual {p0, v0, v1}, Lca/a;->B(J)V
+
     return-void
 .end method

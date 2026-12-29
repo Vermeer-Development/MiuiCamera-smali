@@ -2,48 +2,145 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LH7/d;
 
-
-# instance fields
-.field public final b:Ljava/lang/String;
+# static fields
+.field public static final a:Ljava/util/concurrent/ConcurrentHashMap;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
+.method static constructor <clinit>()V
     .locals 1
 
-    const-string v0, "normalMarketName"
+    new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct {v0}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sput-object v0, LH7/g;->a:Ljava/util/concurrent/ConcurrentHashMap;
 
-    iput-object p1, p0, LH7/g;->b:Ljava/lang/String;
+    new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-direct {v0}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+
+    new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-direct {v0}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
     return-void
 .end method
 
+.method public static a(Ljava/lang/String;)LF7/b;
+    .locals 5
 
-# virtual methods
-.method public final a(Ljava/lang/StringBuilder;)Ljava/lang/StringBuilder;
-    .locals 1
+    const-string v0, "/setAccessFilename/"
 
-    sget-object v0, LG7/c;->h:Ljava/lang/String;
+    const-class v1, Landroid/app/DownloadManager;
 
-    iget-object p0, p0, LH7/g;->b:Ljava/lang/String;
+    const-string v2, "setAccessFilename"
 
-    invoke-static {v0, p0}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    :try_start_0
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    move-result p0
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    if-eqz p0, :cond_0
+    invoke-virtual {v1}, Ljava/lang/Class;->toString()Ljava/lang/String;
 
-    const-string p0, "_y"
+    move-result-object v4
 
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    sget-object v3, LH7/g;->a:Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-virtual {v3, v0}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, LF7/b;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    if-nez v4, :cond_0
+
+    :try_start_1
+    invoke-static {p0}, LF7/c;->a(Ljava/lang/String;)[Ljava/lang/Class;
+
+    move-result-object p0
+
+    invoke-virtual {v1, v2, p0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object p0
+
+    new-instance v1, LF7/b;
+
+    invoke-direct {v1, p0}, LF7/b;-><init>(Ljava/lang/reflect/Method;)V
+    :try_end_1
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :try_start_2
+    invoke-virtual {v3, v0, v1}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-object v1
+
+    :catch_0
+    move-exception p0
+
+    new-instance v0, Ljava/lang/NoSuchMethodException;
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/NoSuchMethodException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :catch_1
+    move-exception p0
+
+    new-instance v0, Ljava/lang/NoSuchMethodException;
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/NoSuchMethodException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     :cond_0
-    return-object p1
+    return-object v4
+
+    :catchall_0
+    move-exception p0
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Exception e: "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v0, "ReflectUtils"
+
+    invoke-static {v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    const/4 p0, 0x0
+
+    return-object p0
 .end method

@@ -135,9 +135,9 @@
 
     new-instance v1, Ljava/util/TreeSet;
 
-    invoke-static {}, LQg/l;->C()Ljava/util/Comparator;
+    invoke-static {}, LTg/l;->r()V
 
-    move-result-object v5
+    sget-object v5, Ljava/lang/String;->CASE_INSENSITIVE_ORDER:Ljava/util/Comparator;
 
     invoke-direct {v1, v5}, Ljava/util/TreeSet;-><init>(Ljava/util/Comparator;)V
 
@@ -148,7 +148,7 @@
 
     aput-char v6, v5, v2
 
-    invoke-static {v3, v5}, LQg/p;->Z(Ljava/lang/CharSequence;[C)Ljava/util/List;
+    invoke-static {v3, v5}, LTg/p;->O(Ljava/lang/CharSequence;[C)Ljava/util/List;
 
     move-result-object v3
 
@@ -169,7 +169,7 @@
 
     check-cast v5, Ljava/lang/String;
 
-    invoke-static {v5}, LQg/p;->g0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {v5}, LTg/p;->V(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object v5
 
@@ -184,7 +184,9 @@
     :cond_3
     if-nez v1, :cond_4
 
-    sget-object v1, Llf/x;->a:Llf/x;
+    sget-object p0, Lof/y;->a:Lof/y;
+
+    return-object p0
 
     :cond_4
     return-object v1
@@ -289,7 +291,7 @@
 .method public final key(Lokhttp3/HttpUrl;)Ljava/lang/String;
     .locals 0
 
-    const-string/jumbo p0, "url"
+    const-string p0, "url"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -324,7 +326,7 @@
 
     const-string p0, "expected an int but was \""
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -359,11 +361,6 @@
 
     return p0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_0
     new-instance v2, Ljava/io/IOException;
 
@@ -389,7 +386,9 @@
     :try_end_0
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/io/IOException;
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -469,7 +468,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -503,9 +502,10 @@
 
     if-nez v0, :cond_1
 
-    const/4 p1, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_2
-    :goto_0
     return p1
 .end method

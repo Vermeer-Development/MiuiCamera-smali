@@ -305,7 +305,7 @@
 
     const-string v2, "Error in parsing "
 
-    invoke-static {v2, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -563,7 +563,7 @@
 
     const-string v3, "\""
 
-    invoke-static {v2, p0, v3}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p0, v3}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -735,7 +735,7 @@
 
     if-eq v0, v1, :cond_1
 
-    return p1
+    goto :goto_1
 
     :cond_1
     add-int/lit8 p1, p1, 0x1
@@ -743,6 +743,7 @@
     goto :goto_0
 
     :cond_2
+    :goto_1
     return p1
 .end method
 

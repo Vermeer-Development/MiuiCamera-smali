@@ -19,7 +19,7 @@
         "(Ljava/lang/String;)Ljava/lang/String;",
         "logger",
         "tag",
-        "Lkf/A;",
+        "Lnf/x;",
         "enableLogging",
         "(Ljava/lang/String;Ljava/lang/String;)V",
         "",
@@ -161,7 +161,7 @@
 
     invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-static {v0}, Llf/E;->x(Ljava/util/Map;)Ljava/util/Map;
+    invoke-static {v0}, Lof/G;->J(Ljava/util/Map;)Ljava/util/Map;
 
     move-result-object v0
 
@@ -251,7 +251,7 @@
 
     const/16 p0, 0x17
 
-    invoke-static {p0, p1}, LQg/q;->j0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LTg/q;->Y(ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -262,7 +262,7 @@
 
 # virtual methods
 .method public final androidLog$okhttp(Ljava/lang/String;ILjava/lang/String;Ljava/lang/Throwable;)V
-    .locals 5
+    .locals 4
 
     const-string v0, "loggerName"
 
@@ -311,51 +311,49 @@
 
     const/4 v0, 0x0
 
-    move v1, v0
-
     :goto_0
-    if-ge v1, p4, :cond_3
+    if-ge v0, p4, :cond_3
 
-    const/4 v2, 0x4
+    const/4 v1, 0x4
 
-    invoke-static {p3, p1, v1, v0, v2}, LQg/p;->O(Ljava/lang/CharSequence;CIZI)I
+    invoke-static {p3, p1, v0, v1}, LTg/p;->D(Ljava/lang/CharSequence;CII)I
 
-    move-result v2
+    move-result v1
 
-    const/4 v3, -0x1
+    const/4 v2, -0x1
 
-    if-eq v2, v3, :cond_1
+    if-eq v1, v2, :cond_1
 
     goto :goto_1
 
     :cond_1
-    move v2, p4
+    move v1, p4
 
     :goto_1
-    add-int/lit16 v3, v1, 0xfa0
+    add-int/lit16 v2, v0, 0xfa0
 
-    invoke-static {v2, v3}, Ljava/lang/Math;->min(II)I
+    invoke-static {v1, v2}, Ljava/lang/Math;->min(II)I
 
-    move-result v3
+    move-result v2
 
-    invoke-virtual {p3, v1, v3}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+    invoke-virtual {p3, v0, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    const-string/jumbo v4, "this as java.lang.String\u2026ing(startIndex, endIndex)"
+    const-string v3, "this as java.lang.String\u2026ing(startIndex, endIndex)"
 
-    invoke-static {v1, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p2, p0, v1}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
+    invoke-static {p2, p0, v0}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
-    if-lt v3, v2, :cond_2
+    if-lt v2, v1, :cond_2
 
-    add-int/lit8 v1, v3, 0x1
+    add-int/lit8 v0, v2, 0x1
 
     goto :goto_0
 
     :cond_2
-    move v1, v3
+    move v0, v2
 
     goto :goto_1
 

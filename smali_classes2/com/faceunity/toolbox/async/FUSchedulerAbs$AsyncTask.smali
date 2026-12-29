@@ -41,7 +41,7 @@
         "FUAsyncTask",
         "<init>",
         "(Lcom/faceunity/toolbox/async/FUAsyncTask;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "run",
         "()V",
         "Lcom/faceunity/toolbox/async/FUAsyncTask;",

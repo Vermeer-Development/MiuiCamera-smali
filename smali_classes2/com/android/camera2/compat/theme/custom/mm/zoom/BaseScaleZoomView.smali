@@ -82,7 +82,7 @@
 
 .field protected mTotalDistance:F
 
-.field protected mTouchUpStateListener:Lcom/android/camera/ui/c$e;
+.field protected mTouchUpStateListener:Lcom/android/camera/ui/b$e;
 
 .field protected mVelocityTracker:Landroid/view/VelocityTracker;
 
@@ -221,12 +221,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -243,7 +242,9 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;->getPositionXY()[F
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object v0
@@ -263,7 +264,7 @@
     if-nez p0, :cond_1
 
     :cond_0
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result p0
 
@@ -272,12 +273,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -394,12 +394,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -563,7 +562,7 @@
 
     sub-float v4, v0, v1
 
-    invoke-static {v0, v1, v4, p1}, LA/y3;->a(FFFF)F
+    invoke-static {v0, v1, v4, p1}, LA2/l;->c(FFFF)F
 
     move-result p1
 
@@ -595,7 +594,7 @@
 
     if-gtz p0, :cond_1
 
-    move v3, v2
+    return v2
 
     :cond_1
     return v3
@@ -636,7 +635,7 @@
 
     sub-float v4, v0, v1
 
-    invoke-static {v0, v1, v4, p1}, LA/y3;->a(FFFF)F
+    invoke-static {v0, v1, v4, p1}, LA2/l;->c(FFFF)F
 
     move-result p1
 
@@ -652,7 +651,7 @@
 
     if-gtz p0, :cond_0
 
-    move v2, v3
+    return v3
 
     :cond_0
     return v2
@@ -712,7 +711,7 @@
 .method public onTouchEvent(Landroid/view/MotionEvent;)Z
     .locals 4
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/c$e;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/b$e;
 
     const/4 v1, 0x0
 
@@ -724,9 +723,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/c$e;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/b$e;
 
-    invoke-interface {v0}, Lcom/android/camera/ui/c$e;->onInterceptOtherAction()Z
+    invoke-interface {v0}, Lcom/android/camera/ui/b$e;->onInterceptOtherAction()Z
 
     move-result v0
 
@@ -740,7 +739,7 @@
 
     if-eqz v0, :cond_1
 
-    return v2
+    goto :goto_1
 
     :cond_1
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
@@ -770,13 +769,14 @@
 
     if-le p0, v2, :cond_3
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_3
+    :goto_1
     return v2
 
     :cond_4
-    :goto_1
+    :goto_2
     new-array p0, v1, [Ljava/lang/Object;
 
     const-string p1, "BaseScaleZoomView"
@@ -941,13 +941,13 @@
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mAnimator:Landroid/animation/ValueAnimator;
 
-    invoke-static {p1}, LA/c0;->j(Landroid/animation/ValueAnimator;)V
+    invoke-static {p1}, LC/P;->l(Landroid/animation/ValueAnimator;)V
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mAnimator:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mDrawAdapter:Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView$BaseScaleZoomDrawAdapter;
@@ -991,10 +991,10 @@
     return-void
 .end method
 
-.method public setTouchUpListener(Lcom/android/camera/ui/c$e;)V
+.method public setTouchUpListener(Lcom/android/camera/ui/b$e;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/c$e;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/zoom/BaseScaleZoomView;->mTouchUpStateListener:Lcom/android/camera/ui/b$e;
 
     return-void
 .end method

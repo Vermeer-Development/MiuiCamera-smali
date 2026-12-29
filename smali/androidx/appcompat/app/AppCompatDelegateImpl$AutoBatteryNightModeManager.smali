@@ -36,7 +36,7 @@
 
     move-result-object p1
 
-    const-string p2, "power"
+    const-string/jumbo p2, "power"
 
     invoke-virtual {p1, p2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
@@ -78,12 +78,11 @@
 
     const/4 p0, 0x2
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x1
 
-    :goto_0
     return p0
 .end method
 

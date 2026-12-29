@@ -1,171 +1,110 @@
-.class public final LC3/X;
-.super LB3/q;
+.class public final synthetic LC3/X;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/util/function/Consumer;
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "LB3/q<",
-        "Ljava/lang/Integer;",
-        "Lcom/android/camera/module/Camera2Module;",
-        ">;"
-    }
-.end annotation
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:LC3/J0;
+
+
+# direct methods
+.method public synthetic constructor <init>(LC3/J0;I)V
+    .locals 0
+
+    iput p2, p0, LC3/X;->a:I
+
+    iput-object p1, p0, LC3/X;->b:LC3/J0;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 5
+.method public final accept(Ljava/lang/Object;)V
+    .locals 2
 
-    const/4 v0, 0x0
+    iget v0, p0, LC3/X;->a:I
 
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    packed-switch v0, :pswitch_data_0
 
-    move-result-object v1
+    check-cast p1, Lb6/c;
 
-    invoke-virtual {p0, v1}, LB3/q;->u(Ljava/lang/Object;)Ljava/lang/Object;
+    const/4 p1, 0x1
 
-    move-result-object p0
+    iget-object p0, p0, LC3/X;->b:LC3/J0;
 
-    check-cast p0, Ljava/lang/Integer;
+    invoke-virtual {p0, p1}, LC3/J0;->id(Z)V
 
-    invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
+    return-void
+
+    :pswitch_0
+    check-cast p1, LX3/W0;
+
+    iget-object p0, p0, LC3/X;->b:LC3/J0;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v0
+
+    const-class v1, Lg0/k;
+
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lg0/k;
+
+    invoke-virtual {p0}, LC3/J0;->e8()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Lg0/k;->i(I)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const/4 p0, 0x0
+
+    invoke-interface {p1, p0}, LX3/W0;->We(Z)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p0}, LC3/J0;->X7()Z
 
     move-result p0
 
-    if-eqz p0, :cond_0
-
-    and-int/lit8 v1, p0, 0xf
-
-    const-wide/16 v2, 0x7d0
-
-    packed-switch v1, :pswitch_data_0
-
-    goto/16 :goto_0
-
-    :pswitch_0
-    invoke-static {}, LL3/n;->g()LL3/n;
-
-    move-result-object p0
-
-    sget-object v1, LL3/a;->E0:LL3/a;
-
-    new-array v0, v0, [Ljava/lang/String;
-
-    invoke-virtual {p0, v1, v2, v3, v0}, LL3/n;->a(LL3/a;J[Ljava/lang/String;)V
+    if-nez p0, :cond_1
 
     goto :goto_0
 
-    :pswitch_1
-    invoke-static {}, LL3/n;->g()LL3/n;
+    :cond_1
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    sget-object v1, LL3/a;->o0:LL3/a;
+    iget v0, p0, Lg0/s;->s:I
 
-    new-array v0, v0, [Ljava/lang/String;
+    invoke-virtual {p0, v0}, Lg0/s;->B(I)I
 
-    invoke-virtual {p0, v1, v2, v3, v0}, LL3/n;->a(LL3/a;J[Ljava/lang/String;)V
+    move-result p0
 
-    goto :goto_0
+    invoke-static {p0}, Lcom/android/camera/data/data/s;->d0(I)Z
 
-    :pswitch_2
-    invoke-static {}, LL3/n;->g()LL3/n;
+    move-result p0
 
-    move-result-object p0
+    invoke-interface {p1, p0}, LX3/W0;->We(Z)V
 
-    sget-object v1, LL3/a;->m0:LL3/a;
-
-    new-array v0, v0, [Ljava/lang/String;
-
-    invoke-virtual {p0, v1, v2, v3, v0}, LL3/n;->a(LL3/a;J[Ljava/lang/String;)V
-
-    goto :goto_0
-
-    :pswitch_3
-    invoke-static {}, LL3/n;->g()LL3/n;
-
-    move-result-object p0
-
-    sget-object v1, LL3/a;->k0:LL3/a;
-
-    new-array v0, v0, [Ljava/lang/String;
-
-    invoke-virtual {p0, v1, v2, v3, v0}, LL3/n;->a(LL3/a;J[Ljava/lang/String;)V
-
-    goto :goto_0
-
-    :pswitch_4
-    invoke-static {}, LL3/n;->g()LL3/n;
-
-    move-result-object p0
-
-    sget-object v1, LL3/a;->j0:LL3/a;
-
-    new-array v0, v0, [Ljava/lang/String;
-
-    invoke-virtual {p0, v1, v2, v3, v0}, LL3/n;->a(LL3/a;J[Ljava/lang/String;)V
-
-    goto :goto_0
-
-    :pswitch_5
-    invoke-static {}, LL3/n;->g()LL3/n;
-
-    move-result-object p0
-
-    sget-object v1, LL3/a;->i0:LL3/a;
-
-    new-array v0, v0, [Ljava/lang/String;
-
-    invoke-virtual {p0, v1, v2, v3, v0}, LL3/n;->a(LL3/a;J[Ljava/lang/String;)V
-
-    invoke-static {}, LL3/n;->g()LL3/n;
-
-    move-result-object p0
-
-    const-string v0, "CONTINUE_DROP_FRAME"
-
-    invoke-virtual {p0, v2, v3, v0}, LL3/n;->l(JLjava/lang/String;)V
-
-    sget p0, LD4/j;->i:I
-
-    add-int/lit8 p0, p0, 0x1
-
-    sput p0, LD4/j;->i:I
-
-    goto :goto_0
-
-    :pswitch_6
-    shr-int/lit8 p0, p0, 0x4
-
-    invoke-static {}, LL3/n;->g()LL3/n;
-
-    move-result-object v1
-
-    sget-object v2, LL3/a;->h0:LL3/a;
-
-    int-to-long v3, p0
-
-    new-array p0, v0, [Ljava/lang/String;
-
-    invoke-virtual {v1, v2, v3, v4, p0}, LL3/n;->a(LL3/a;J[Ljava/lang/String;)V
-
-    invoke-static {}, LL3/n;->g()LL3/n;
-
-    move-result-object p0
-
-    const-string v0, "DROP_FRAME"
-
-    invoke-virtual {p0, v3, v4, v0}, LL3/n;->l(JLjava/lang/String;)V
-
-    sget p0, LD4/j;->i:I
-
-    add-int/lit8 p0, p0, 0x1
-
-    sput p0, LD4/j;->i:I
-
-    :cond_0
     :goto_0
     return-void
 
@@ -173,105 +112,6 @@
 
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
-.end method
-
-.method public final b()V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final c()Z
-    .locals 0
-
-    const/4 p0, 0x1
-
-    return p0
-.end method
-
-.method public final d()I
-    .locals 0
-
-    const/16 p0, 0x1e
-
-    return p0
-.end method
-
-.method public final f()Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    const-string p0, "NeedPerformanceDumpSimpleASD"
-
-    return-object p0
-.end method
-
-.method public final g()Z
-    .locals 0
-
-    invoke-static {}, LL3/n;->k()Z
-
-    move-result p0
-
-    if-nez p0, :cond_1
-
-    sget-boolean p0, LL3/n;->s:Z
-
-    if-eqz p0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    const/4 p0, 0x1
-
-    :goto_1
-    return p0
-.end method
-
-.method public final h()Z
-    .locals 0
-
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final t()Landroid/hardware/camera2/CaptureResult$Key;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Landroid/hardware/camera2/CaptureResult$Key<",
-            "Ljava/lang/Integer;",
-            ">;"
-        }
-    .end annotation
-
-    sget-object p0, Ln6/J;->I1:Ln6/K;
-
-    invoke-virtual {p0}, Ln6/K;->a()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Landroid/hardware/camera2/CaptureResult$Key;
-
-    return-object p0
 .end method

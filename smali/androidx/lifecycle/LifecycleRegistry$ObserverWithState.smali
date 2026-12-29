@@ -30,7 +30,7 @@
         "owner",
         "Landroidx/lifecycle/Lifecycle$Event;",
         "event",
-        "Lkf/A;",
+        "Lnf/x;",
         "dispatchEvent",
         "(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V",
         "state",

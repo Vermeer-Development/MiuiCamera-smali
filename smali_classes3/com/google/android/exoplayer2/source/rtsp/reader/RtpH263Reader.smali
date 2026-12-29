@@ -183,11 +183,11 @@
 
     invoke-static {v3}, Lcom/google/android/exoplayer2/util/Assertions;->checkStateNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getPosition()I
 
     move-result v3
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
 
     move-result v4
 
@@ -226,7 +226,7 @@
     :cond_1
     if-eqz v5, :cond_3
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->peekUnsignedByte()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->peekUnsignedByte()I
 
     move-result v4
 
@@ -243,13 +243,13 @@
     return-void
 
     :cond_2
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v4
 
     aput-byte v7, v4, v3
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v4
 
@@ -274,7 +274,7 @@
 
     move-result-object v0
 
-    invoke-static/range {p4 .. p4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
 
@@ -355,7 +355,7 @@
     iput-boolean v6, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpH263Reader;->isOutputFormatSet:Z
 
     :cond_7
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
 
     move-result v3
 
@@ -377,18 +377,16 @@
 
     cmp-long v1, v3, v5
 
-    move-wide/from16 v3, p2
+    move-wide/from16 v10, p2
 
     if-nez v1, :cond_8
 
-    iput-wide v3, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpH263Reader;->firstReceivedTimestamp:J
+    iput-wide v10, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpH263Reader;->firstReceivedTimestamp:J
 
     :cond_8
     iget-wide v8, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpH263Reader;->startTimeOffsetUs:J
 
     iget-wide v12, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpH263Reader;->firstReceivedTimestamp:J
-
-    move-wide/from16 v10, p2
 
     invoke-static/range {v8 .. v13}, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpH263Reader;->toSampleUs(JJJ)J
 

@@ -73,15 +73,7 @@
 
     invoke-virtual {v0, v1}, Lcom/xiaomi/onetrack/a/a;->a(Lcom/xiaomi/onetrack/f/b;)V
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
-    :goto_0
     invoke-static {}, Lcom/xiaomi/onetrack/a/c/b;->a()Lcom/xiaomi/onetrack/a/c/b;
 
     move-result-object v0
@@ -104,15 +96,18 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
-    :goto_1
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
     const-string v0, "PubSubEventManager"
 
     const-string v1, "EventManager.addTrackMessage exception: "
 
     invoke-static {v0, v1, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_2
     return-void
 .end method

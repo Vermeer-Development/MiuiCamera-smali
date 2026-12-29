@@ -353,7 +353,7 @@
 
     const-string v1, "IconCompat"
 
-    invoke-static {v0, p0, v1}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, v1}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
@@ -366,7 +366,7 @@
 
     iput-object p0, v1, Landroidx/core/graphics/drawable/IconCompat;->mObj1:Ljava/lang/Object;
 
-    goto :goto_0
+    return-object v1
 
     :pswitch_2
     invoke-virtual {p0, v2}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
@@ -375,7 +375,7 @@
 
     iput-object p0, v1, Landroidx/core/graphics/drawable/IconCompat;->mObj1:Ljava/lang/Object;
 
-    goto :goto_0
+    return-object v1
 
     :pswitch_3
     invoke-virtual {p0, v2}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
@@ -384,7 +384,6 @@
 
     iput-object p0, v1, Landroidx/core/graphics/drawable/IconCompat;->mObj1:Ljava/lang/Object;
 
-    :goto_0
     return-object v1
 
     :pswitch_data_0
@@ -1505,7 +1504,7 @@
 
     if-nez v2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/4 v2, -0x1
@@ -1596,6 +1595,7 @@
     iput p1, p0, Landroidx/core/graphics/drawable/IconCompat;->mInt1:I
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
@@ -2052,7 +2052,7 @@
 
     iput-object v0, p0, Landroidx/core/graphics/drawable/IconCompat;->mObj1:Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :pswitch_2
     new-instance v0, Ljava/lang/String;
@@ -2073,11 +2073,11 @@
 
     const/4 v3, 0x2
 
-    if-ne v2, v3, :cond_1
+    if-ne v2, v3, :cond_0
 
     iget-object v2, p0, Landroidx/core/graphics/drawable/IconCompat;->mString1:Ljava/lang/String;
 
-    if-nez v2, :cond_1
+    if-nez v2, :cond_0
 
     const-string v2, ":"
 
@@ -2091,18 +2091,20 @@
 
     iput-object v0, p0, Landroidx/core/graphics/drawable/IconCompat;->mString1:Ljava/lang/String;
 
-    goto :goto_0
+    :cond_0
+    :goto_0
+    return-void
 
     :pswitch_3
     iget-object v0, p0, Landroidx/core/graphics/drawable/IconCompat;->mParcelable:Landroid/os/Parcelable;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     iput-object v0, p0, Landroidx/core/graphics/drawable/IconCompat;->mObj1:Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
-    :cond_0
+    :cond_1
     iget-object v0, p0, Landroidx/core/graphics/drawable/IconCompat;->mData:[B
 
     iput-object v0, p0, Landroidx/core/graphics/drawable/IconCompat;->mObj1:Ljava/lang/Object;
@@ -2117,7 +2119,7 @@
 
     iput v0, p0, Landroidx/core/graphics/drawable/IconCompat;->mInt2:I
 
-    goto :goto_0
+    return-void
 
     :pswitch_4
     iget-object v0, p0, Landroidx/core/graphics/drawable/IconCompat;->mParcelable:Landroid/os/Parcelable;
@@ -2126,8 +2128,6 @@
 
     iput-object v0, p0, Landroidx/core/graphics/drawable/IconCompat;->mObj1:Ljava/lang/Object;
 
-    :cond_1
-    :goto_0
     return-void
 
     :cond_2
@@ -2172,7 +2172,7 @@
     packed-switch v0, :pswitch_data_0
 
     :pswitch_0
-    goto :goto_0
+    return-void
 
     :pswitch_1
     iget-object p1, p0, Landroidx/core/graphics/drawable/IconCompat;->mObj1:Ljava/lang/Object;
@@ -2191,7 +2191,7 @@
 
     iput-object p1, p0, Landroidx/core/graphics/drawable/IconCompat;->mData:[B
 
-    goto :goto_0
+    return-void
 
     :pswitch_2
     iget-object p1, p0, Landroidx/core/graphics/drawable/IconCompat;->mObj1:Ljava/lang/Object;
@@ -2200,7 +2200,7 @@
 
     iput-object p1, p0, Landroidx/core/graphics/drawable/IconCompat;->mData:[B
 
-    goto :goto_0
+    return-void
 
     :pswitch_3
     iget-object p1, p0, Landroidx/core/graphics/drawable/IconCompat;->mObj1:Ljava/lang/Object;
@@ -2217,7 +2217,7 @@
 
     iput-object p1, p0, Landroidx/core/graphics/drawable/IconCompat;->mData:[B
 
-    goto :goto_0
+    return-void
 
     :pswitch_4
     if-eqz p1, :cond_0
@@ -2242,7 +2242,7 @@
 
     iput-object p1, p0, Landroidx/core/graphics/drawable/IconCompat;->mData:[B
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Landroidx/core/graphics/drawable/IconCompat;->mObj1:Ljava/lang/Object;
@@ -2251,7 +2251,7 @@
 
     iput-object p1, p0, Landroidx/core/graphics/drawable/IconCompat;->mParcelable:Landroid/os/Parcelable;
 
-    goto :goto_0
+    return-void
 
     :pswitch_5
     if-nez p1, :cond_1
@@ -2262,7 +2262,6 @@
 
     iput-object p1, p0, Landroidx/core/graphics/drawable/IconCompat;->mParcelable:Landroid/os/Parcelable;
 
-    :goto_0
     return-void
 
     :cond_1

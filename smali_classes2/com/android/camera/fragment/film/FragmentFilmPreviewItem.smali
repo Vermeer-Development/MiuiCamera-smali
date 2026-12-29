@@ -41,7 +41,7 @@
 
 
 # virtual methods
-.method public final Df()V
+.method public final Ef()V
     .locals 2
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->f:Z
@@ -76,7 +76,7 @@
     return-void
 .end method
 
-.method public final Ff()V
+.method public final Gf()V
     .locals 1
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->f:Z
@@ -325,16 +325,15 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->Ff()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->Gf()V
 
     iget-object p0, p0, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->c:Lcom/android/camera/fragment/film/FragmentFilmPreview;
 
     invoke-interface {p0, p1}, Landroid/view/View$OnClickListener;->onClick(Landroid/view/View;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -343,7 +342,7 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BasePanelFragment;->onPause()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->Ff()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->Gf()V
 
     return-void
 .end method
@@ -357,13 +356,13 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    iget v1, v0, Le0/o;->s:I
+    iget v1, v0, Lg0/s;->s:I
 
-    invoke-virtual {v0, v1}, Le0/o;->B(I)I
+    invoke-virtual {v0, v1}, Lg0/s;->B(I)I
 
     move-result v0
 
@@ -371,7 +370,7 @@
 
     if-ne v0, v1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->Df()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->Ef()V
 
     :cond_0
     return-void
@@ -386,7 +385,7 @@
 
     iput-boolean v0, p0, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->k:Z
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->Ff()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->Gf()V
 
     iget-object p0, p0, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->e:Landroid/widget/ImageView;
 
@@ -419,7 +418,7 @@
 
     invoke-virtual {p1, v0}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->Df()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/film/FragmentFilmPreviewItem;->Ef()V
 
     return-void
 .end method

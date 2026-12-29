@@ -46,7 +46,7 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Landroidx/loader/content/ModernAsyncTask$AsyncTaskResult;->mTask:Landroidx/loader/content/ModernAsyncTask;
@@ -55,7 +55,7 @@
 
     invoke-virtual {p1, p0}, Landroidx/loader/content/ModernAsyncTask;->onProgressUpdate([Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p1, p0, Landroidx/loader/content/ModernAsyncTask$AsyncTaskResult;->mTask:Landroidx/loader/content/ModernAsyncTask;
@@ -68,6 +68,5 @@
 
     invoke-virtual {p1, p0}, Landroidx/loader/content/ModernAsyncTask;->finish(Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method

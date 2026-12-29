@@ -21,11 +21,11 @@
 
 .field public static final colorScheme:I = 0x7f04021a
 
-.field public static final imageAspectRatio:I = 0x7f040405
+.field public static final imageAspectRatio:I = 0x7f040407
 
-.field public static final imageAspectRatioAdjust:I = 0x7f040406
+.field public static final imageAspectRatioAdjust:I = 0x7f040408
 
-.field public static final scopeUris:I = 0x7f0406e0
+.field public static final scopeUris:I = 0x7f0406e2
 
 
 # direct methods

@@ -107,256 +107,258 @@
 .end method
 
 .method public constructor <init>(IILjava/lang/String;Ljava/lang/String;Landroid/graphics/Bitmap;[FZ)V
-    .locals 13
-
-    move-object v0, p0
-
-    move v1, p1
-
-    move v2, p2
-
-    move-object/from16 v3, p3
+    .locals 9
 
     .line 4
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/16 v4, 0x3c0
+    const/16 v0, 0x3c0
 
     .line 5
-    iput v4, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mTargetFPS:I
+    iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mTargetFPS:I
 
-    const/16 v4, 0xf0
+    const/16 v0, 0xf0
 
     .line 6
-    iput v4, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mOriginFPS:I
+    iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mOriginFPS:I
 
-    const/16 v4, 0x20
+    const/16 v0, 0x20
 
     .line 7
-    iput v4, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeTarget2Normal:I
+    iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeTarget2Normal:I
 
-    const/4 v4, 0x4
+    const/4 v0, 0x4
 
     .line 8
-    iput v4, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeTarget2Origin:I
+    iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeTarget2Origin:I
 
-    const/16 v5, 0x8
+    const/16 v1, 0x8
 
     .line 9
-    iput v5, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeOrigin2Normal:I
+    iput v1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeOrigin2Normal:I
 
     .line 10
-    iput v4, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameSizeInterpolation:I
+    iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameSizeInterpolation:I
 
-    const/16 v4, 0x2d
+    const/16 v0, 0x2d
 
     .line 11
-    iput v4, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameIndexBeginInterpolation:I
+    iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameIndexBeginInterpolation:I
 
     .line 12
-    new-instance v5, Ljava/util/concurrent/LinkedBlockingQueue;
+    new-instance v1, Ljava/util/concurrent/LinkedBlockingQueue;
 
-    const/16 v6, 0xf
+    const/16 v2, 0xf
 
-    invoke-direct {v5, v6}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>(I)V
+    invoke-direct {v1, v2}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>(I)V
 
-    iput-object v5, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mQueue:Ljava/util/concurrent/BlockingQueue;
+    iput-object v1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mQueue:Ljava/util/concurrent/BlockingQueue;
 
-    const/16 v5, 0x12c
+    const/16 v1, 0x12c
 
     .line 13
-    new-array v5, v5, [I
+    new-array v1, v1, [I
 
-    iput-object v5, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameMapping:[I
+    iput-object v1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameMapping:[I
 
-    const/4 v5, 0x0
+    const/4 v1, 0x0
 
     .line 14
-    iput-boolean v5, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mNeedDump:Z
+    iput-boolean v1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mNeedDump:Z
 
-    const/4 v6, 0x0
+    const/4 v2, 0x0
 
     .line 15
-    iput-object v6, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mYuvFile:Ljava/io/File;
+    iput-object v2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mYuvFile:Ljava/io/File;
 
     .line 16
-    iput v1, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mOriginFPS:I
+    iput p1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mOriginFPS:I
 
     .line 17
-    iput v2, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mTargetFPS:I
+    iput p2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mTargetFPS:I
 
     .line 18
-    div-int/lit8 v6, v2, 0x1e
+    div-int/lit8 v2, p2, 0x1e
 
-    iput v6, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeTarget2Normal:I
+    iput v2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeTarget2Normal:I
 
     .line 19
-    div-int v6, v2, v1
+    div-int v2, p2, p1
 
-    iput v6, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeTarget2Origin:I
+    iput v2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeTarget2Origin:I
 
     .line 20
-    div-int/lit8 v1, v1, 0x1e
+    div-int/lit8 p1, p1, 0x1e
 
-    iput v1, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeOrigin2Normal:I
+    iput p1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeOrigin2Normal:I
 
     .line 21
-    iput v6, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameSizeInterpolation:I
+    iput v2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameSizeInterpolation:I
 
-    const/16 v1, 0x1e0
+    const/16 p1, 0x1e0
 
-    if-eq v2, v1, :cond_0
+    if-eq p2, p1, :cond_0
 
     .line 22
-    iput v4, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameIndexBeginInterpolation:I
+    iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameIndexBeginInterpolation:I
 
     goto :goto_0
 
     :cond_0
-    const/16 v1, 0x24
+    const/16 p1, 0x24
 
     .line 23
-    iput v1, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameIndexBeginInterpolation:I
+    iput p1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameIndexBeginInterpolation:I
 
     :goto_0
     if-eqz p5, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p1, 0x1
 
     goto :goto_1
 
     :cond_1
-    move v1, v5
+    move p1, v1
 
     .line 24
     :goto_1
-    iput-boolean v1, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSupportWatermark:Z
+    iput-boolean p1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSupportWatermark:Z
 
-    move/from16 v2, p7
+    move/from16 p2, p7
 
     .line 25
-    iput-boolean v2, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSupportEditor:Z
-
-    move-object/from16 v2, p4
+    iput-boolean p2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSupportEditor:Z
 
     .line 26
-    iput-object v2, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDstPath:Ljava/lang/String;
+    iput-object p4, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDstPath:Ljava/lang/String;
 
     .line 27
-    iput-object v3, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSrcPath:Ljava/lang/String;
+    iput-object p3, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSrcPath:Ljava/lang/String;
 
     .line 28
-    new-instance v4, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
+    new-instance p2, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
 
-    const-string v6, "DecodeThread"
+    const-string v0, "DecodeThread"
 
-    invoke-direct {v4, v6}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;-><init>(Ljava/lang/String;)V
+    invoke-direct {p2, v0}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;-><init>(Ljava/lang/String;)V
 
-    iput-object v4, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDecodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
+    iput-object p2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDecodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
 
     .line 29
-    new-instance v4, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
+    new-instance p2, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
 
-    const-string v6, "EncodeThread"
+    const-string v0, "EncodeThread"
 
-    invoke-direct {v4, v6}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;-><init>(Ljava/lang/String;)V
+    invoke-direct {p2, v0}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;-><init>(Ljava/lang/String;)V
 
-    iput-object v4, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
+    iput-object p2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
 
     .line 30
-    new-instance v4, Lcom/miui/extravideo/common/MediaDecoderAsync;
+    new-instance p2, Lcom/miui/extravideo/common/MediaDecoderAsync;
 
-    iget-object v6, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDecodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
+    iget-object v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDecodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
 
-    invoke-static {v6}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;->a(Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;)Landroid/os/Handler;
+    invoke-static {v0}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;->a(Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;)Landroid/os/Handler;
 
-    move-result-object v6
+    move-result-object v0
 
-    invoke-direct {v4, v3, v6}, Lcom/miui/extravideo/common/MediaDecoderAsync;-><init>(Ljava/lang/String;Landroid/os/Handler;)V
+    invoke-direct {p2, p3, v0}, Lcom/miui/extravideo/common/MediaDecoderAsync;-><init>(Ljava/lang/String;Landroid/os/Handler;)V
 
-    iput-object v4, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDecoder:Lcom/miui/extravideo/common/MediaDecoderAsync;
+    iput-object p2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDecoder:Lcom/miui/extravideo/common/MediaDecoderAsync;
 
     .line 31
-    invoke-virtual {v4}, Lcom/miui/extravideo/common/MediaDecoderAsync;->getMediaParamsHolder()Lcom/miui/extravideo/common/MediaParamsHolder;
+    invoke-virtual {p2}, Lcom/miui/extravideo/common/MediaDecoderAsync;->getMediaParamsHolder()Lcom/miui/extravideo/common/MediaParamsHolder;
 
-    move-result-object v3
+    move-result-object p2
 
     .line 32
-    iget v9, v3, Lcom/miui/extravideo/common/MediaParamsHolder;->videoDegree:I
+    iget v5, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->videoDegree:I
 
-    iput v9, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDegree:I
+    iput v5, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDegree:I
 
     .line 33
-    new-instance v4, Lcom/miui/extravideo/common/MediaEncoderAsync;
+    new-instance v2, Lcom/miui/extravideo/common/MediaEncoderAsync;
 
-    iget v7, v3, Lcom/miui/extravideo/common/MediaParamsHolder;->videoWidth:I
+    iget v3, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->videoWidth:I
 
-    iget v8, v3, Lcom/miui/extravideo/common/MediaParamsHolder;->videoHeight:I
+    iget v4, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->videoHeight:I
 
-    iget-object v10, v3, Lcom/miui/extravideo/common/MediaParamsHolder;->mimeType:Ljava/lang/String;
+    iget-object v6, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->mimeType:Ljava/lang/String;
 
-    iget-object v6, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
+    iget-object p3, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
 
-    invoke-static {v6}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;->a(Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;)Landroid/os/Handler;
+    invoke-static {p3}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;->a(Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;)Landroid/os/Handler;
 
-    move-result-object v12
+    move-result-object v8
 
-    move-object v6, v4
+    move-object v7, p4
 
-    move-object/from16 v11, p4
+    invoke-direct/range {v2 .. v8}, Lcom/miui/extravideo/common/MediaEncoderAsync;-><init>(IIILjava/lang/String;Ljava/lang/String;Landroid/os/Handler;)V
 
-    invoke-direct/range {v6 .. v12}, Lcom/miui/extravideo/common/MediaEncoderAsync;-><init>(IIILjava/lang/String;Ljava/lang/String;Landroid/os/Handler;)V
-
-    iput-object v4, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncoder:Lcom/miui/extravideo/common/MediaEncoderAsync;
+    iput-object v2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncoder:Lcom/miui/extravideo/common/MediaEncoderAsync;
 
     .line 34
-    iget-object v2, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDecoder:Lcom/miui/extravideo/common/MediaDecoderAsync;
+    iget-object p3, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDecoder:Lcom/miui/extravideo/common/MediaDecoderAsync;
 
-    new-instance v4, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$DecodeUpdateListener;
+    new-instance v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$DecodeUpdateListener;
 
-    invoke-direct {v4, p0, v3}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$DecodeUpdateListener;-><init>(Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;Lcom/miui/extravideo/common/MediaParamsHolder;)V
+    invoke-direct {v0, p0, p2}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$DecodeUpdateListener;-><init>(Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;Lcom/miui/extravideo/common/MediaParamsHolder;)V
 
-    invoke-virtual {v2, v4}, Lcom/miui/extravideo/common/MediaDecoderAsync;->setListener(Lcom/miui/extravideo/common/MediaDecoderAsync$DecodeUpdateListener;)V
+    invoke-virtual {p3, v0}, Lcom/miui/extravideo/common/MediaDecoderAsync;->setListener(Lcom/miui/extravideo/common/MediaDecoderAsync$DecodeUpdateListener;)V
 
     .line 35
-    iget-object v2, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncoder:Lcom/miui/extravideo/common/MediaEncoderAsync;
+    iget-object p3, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncoder:Lcom/miui/extravideo/common/MediaEncoderAsync;
 
-    new-instance v4, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$EncodeUpdateListener;
+    new-instance v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$EncodeUpdateListener;
 
-    invoke-direct {v4, p0, v5}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$EncodeUpdateListener;-><init>(Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;I)V
+    invoke-direct {v0, p0, v1}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$EncodeUpdateListener;-><init>(Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;I)V
 
-    invoke-virtual {v2, v4}, Lcom/miui/extravideo/common/MediaEncoderAsync;->setListener(Lcom/miui/extravideo/common/MediaEncoderAsync$EncodeUpdateListener;)V
+    invoke-virtual {p3, v0}, Lcom/miui/extravideo/common/MediaEncoderAsync;->setListener(Lcom/miui/extravideo/common/MediaEncoderAsync$EncodeUpdateListener;)V
 
     .line 36
-    new-instance v2, Lcom/miui/extravideo/interpolation/BufferPool;
+    iget p3, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->videoWidth:I
 
-    invoke-direct {v2}, Lcom/miui/extravideo/interpolation/BufferPool;-><init>()V
+    iget v0, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->videoHeight:I
 
-    iput-object v2, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mBufferPool:Lcom/miui/extravideo/interpolation/BufferPool;
+    mul-int/2addr p3, v0
 
-    if-eqz v1, :cond_2
+    mul-int/lit8 p3, p3, 0x3
+
+    div-int/lit8 p3, p3, 0x2
 
     .line 37
-    new-instance v6, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;
+    new-instance v0, Lcom/miui/extravideo/interpolation/BufferPool;
 
-    invoke-direct {v6}, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;-><init>()V
+    invoke-direct {v0}, Lcom/miui/extravideo/interpolation/BufferPool;-><init>()V
 
-    iput-object v6, v0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mWatermarkPipeline:Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;
+    iput-object v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mBufferPool:Lcom/miui/extravideo/interpolation/BufferPool;
 
     .line 38
-    iget v7, v3, Lcom/miui/extravideo/common/MediaParamsHolder;->videoWidth:I
+    invoke-virtual {v0, p3}, Lcom/miui/extravideo/interpolation/BufferPool;->warmup(I)V
 
-    iget v8, v3, Lcom/miui/extravideo/common/MediaParamsHolder;->videoHeight:I
-
-    iget v11, v3, Lcom/miui/extravideo/common/MediaParamsHolder;->videoDegree:I
-
-    move-object/from16 v9, p5
-
-    move-object/from16 v10, p6
-
-    invoke-virtual/range {v6 .. v11}, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->init(IILandroid/graphics/Bitmap;[FI)V
+    if-eqz p1, :cond_2
 
     .line 39
+    new-instance v1, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;
+
+    invoke-direct {v1}, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;-><init>()V
+
+    iput-object v1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mWatermarkPipeline:Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;
+
+    .line 40
+    iget v2, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->videoWidth:I
+
+    iget v3, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->videoHeight:I
+
+    iget v6, p2, Lcom/miui/extravideo/common/MediaParamsHolder;->videoDegree:I
+
+    move-object v4, p5
+
+    move-object v5, p6
+
+    invoke-virtual/range {v1 .. v6}, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->init(IILandroid/graphics/Bitmap;[FI)V
+
+    .line 41
     :cond_2
     invoke-direct {p0}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->initMapping()V
 
@@ -390,43 +392,43 @@
 .method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Landroid/graphics/Bitmap;[FZ)V
     .locals 9
 
-    .line 40
+    .line 42
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const/16 v0, 0x3c0
 
-    .line 41
+    .line 43
     iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mTargetFPS:I
 
     const/16 v0, 0xf0
 
-    .line 42
+    .line 44
     iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mOriginFPS:I
 
     const/16 v0, 0x20
 
-    .line 43
+    .line 45
     iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeTarget2Normal:I
 
     const/4 v0, 0x4
 
-    .line 44
+    .line 46
     iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeTarget2Origin:I
 
     const/16 v1, 0x8
 
-    .line 45
+    .line 47
     iput v1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeOrigin2Normal:I
 
-    .line 46
+    .line 48
     iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameSizeInterpolation:I
 
     const/16 v0, 0x2d
 
-    .line 47
+    .line 49
     iput v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameIndexBeginInterpolation:I
 
-    .line 48
+    .line 50
     new-instance v0, Ljava/util/concurrent/LinkedBlockingQueue;
 
     const/16 v1, 0xf
@@ -437,19 +439,19 @@
 
     const/16 v0, 0x12c
 
-    .line 49
+    .line 51
     new-array v0, v0, [I
 
     iput-object v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mFrameMapping:[I
 
     const/4 v0, 0x0
 
-    .line 50
+    .line 52
     iput-boolean v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mNeedDump:Z
 
     const/4 v1, 0x0
 
-    .line 51
+    .line 53
     iput-object v1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mYuvFile:Ljava/io/File;
 
     if-eqz p3, :cond_0
@@ -461,20 +463,20 @@
     :cond_0
     move v1, v0
 
-    .line 52
+    .line 54
     :goto_0
     iput-boolean v1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSupportWatermark:Z
 
-    .line 53
+    .line 55
     iput-boolean p5, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSupportEditor:Z
 
-    .line 54
+    .line 56
     iput-object p2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDstPath:Ljava/lang/String;
 
-    .line 55
+    .line 57
     iput-object p1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSrcPath:Ljava/lang/String;
 
-    .line 56
+    .line 58
     new-instance p5, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
 
     const-string v2, "DecodeThread"
@@ -483,7 +485,7 @@
 
     iput-object p5, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDecodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
 
-    .line 57
+    .line 59
     new-instance p5, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
 
     const-string v2, "EncodeThread"
@@ -492,7 +494,7 @@
 
     iput-object p5, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
 
-    .line 58
+    .line 60
     new-instance p5, Lcom/miui/extravideo/common/MediaDecoderAsync;
 
     iget-object v2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDecodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
@@ -505,18 +507,18 @@
 
     iput-object p5, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDecoder:Lcom/miui/extravideo/common/MediaDecoderAsync;
 
-    .line 59
+    .line 61
     invoke-virtual {p5}, Lcom/miui/extravideo/common/MediaDecoderAsync;->getMediaParamsHolder()Lcom/miui/extravideo/common/MediaParamsHolder;
 
     move-result-object p1
 
-    .line 60
+    .line 62
     iget v5, p1, Lcom/miui/extravideo/common/MediaParamsHolder;->videoDegree:I
 
     iput v5, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDegree:I
 
-    .line 61
-    new-instance p5, Lcom/miui/extravideo/common/MediaEncoderAsync;
+    .line 63
+    new-instance v2, Lcom/miui/extravideo/common/MediaEncoderAsync;
 
     iget v3, p1, Lcom/miui/extravideo/common/MediaParamsHolder;->videoWidth:I
 
@@ -524,21 +526,19 @@
 
     iget-object v6, p1, Lcom/miui/extravideo/common/MediaParamsHolder;->mimeType:Ljava/lang/String;
 
-    iget-object v2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
+    iget-object p5, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncodeThread:Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;
 
-    invoke-static {v2}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;->a(Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;)Landroid/os/Handler;
+    invoke-static {p5}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;->a(Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$MediaCodecHandlerThread;)Landroid/os/Handler;
 
     move-result-object v8
-
-    move-object v2, p5
 
     move-object v7, p2
 
     invoke-direct/range {v2 .. v8}, Lcom/miui/extravideo/common/MediaEncoderAsync;-><init>(IIILjava/lang/String;Ljava/lang/String;Landroid/os/Handler;)V
 
-    iput-object p5, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncoder:Lcom/miui/extravideo/common/MediaEncoderAsync;
+    iput-object v2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncoder:Lcom/miui/extravideo/common/MediaEncoderAsync;
 
-    .line 62
+    .line 64
     iget-object p2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mDecoder:Lcom/miui/extravideo/common/MediaDecoderAsync;
 
     new-instance p5, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$DecodeUpdateListener;
@@ -547,7 +547,7 @@
 
     invoke-virtual {p2, p5}, Lcom/miui/extravideo/common/MediaDecoderAsync;->setListener(Lcom/miui/extravideo/common/MediaDecoderAsync$DecodeUpdateListener;)V
 
-    .line 63
+    .line 65
     iget-object p2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncoder:Lcom/miui/extravideo/common/MediaEncoderAsync;
 
     new-instance p5, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp$EncodeUpdateListener;
@@ -556,16 +556,37 @@
 
     invoke-virtual {p2, p5}, Lcom/miui/extravideo/common/MediaEncoderAsync;->setListener(Lcom/miui/extravideo/common/MediaEncoderAsync$EncodeUpdateListener;)V
 
+    .line 66
+    iget p2, p1, Lcom/miui/extravideo/common/MediaParamsHolder;->videoWidth:I
+
+    iget p5, p1, Lcom/miui/extravideo/common/MediaParamsHolder;->videoHeight:I
+
+    mul-int/2addr p2, p5
+
+    mul-int/lit8 p2, p2, 0x3
+
+    div-int/lit8 p2, p2, 0x2
+
+    .line 67
+    new-instance p5, Lcom/miui/extravideo/interpolation/BufferPool;
+
+    invoke-direct {p5}, Lcom/miui/extravideo/interpolation/BufferPool;-><init>()V
+
+    iput-object p5, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mBufferPool:Lcom/miui/extravideo/interpolation/BufferPool;
+
+    .line 68
+    invoke-virtual {p5, p2}, Lcom/miui/extravideo/interpolation/BufferPool;->warmup(I)V
+
     if-eqz v1, :cond_1
 
-    .line 64
+    .line 69
     new-instance v2, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;
 
     invoke-direct {v2}, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;-><init>()V
 
     iput-object v2, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mWatermarkPipeline:Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;
 
-    .line 65
+    .line 70
     iget v3, p1, Lcom/miui/extravideo/common/MediaParamsHolder;->videoWidth:I
 
     iget v4, p1, Lcom/miui/extravideo/common/MediaParamsHolder;->videoHeight:I
@@ -578,7 +599,7 @@
 
     invoke-virtual/range {v2 .. v7}, Lcom/miui/extravideo/watermark/WatermarkRenderPipeline;->init(IILandroid/graphics/Bitmap;[FI)V
 
-    .line 66
+    .line 71
     :cond_1
     invoke-direct {p0}, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->initMapping()V
 
@@ -607,11 +628,11 @@
 
     invoke-direct {v2, v3}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v2}, LFj/d;->a(Ljava/io/File;)LFj/d;
+    invoke-static {v2}, LIj/d;->a(Ljava/io/File;)LIj/d;
 
     move-result-object v2
 
-    iget-object v3, v2, LFj/d;->a:Ljava/util/Map;
+    iget-object v3, v2, LIj/d;->a:Ljava/util/Map;
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -654,7 +675,7 @@
 
     :cond_0
     :goto_0
-    invoke-virtual {v2}, LFj/d;->b()V
+    invoke-virtual {v2}, LIj/d;->b()V
 
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -680,14 +701,13 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     const-string v1, "error \n"
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -750,14 +770,13 @@
 
     invoke-virtual {v1}, Ljava/io/File;->delete()Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {v0}, Ljava/io/File;->delete()Z
 
     invoke-virtual {v1, v0}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -843,7 +862,7 @@
 
     iget p0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mSkipSizeTarget2Normal:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     add-int/lit8 p0, v1, 0x8
@@ -878,13 +897,10 @@
 
     add-int/2addr p0, v2
 
-    goto :goto_0
+    return p0
 
     :cond_1
-    move p0, v2
-
-    :goto_0
-    return p0
+    return v2
 .end method
 
 .method private getBufferFromQueue()Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
@@ -901,7 +917,7 @@
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     move-exception p0
@@ -914,7 +930,6 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1059,7 +1074,6 @@
 
     iput-object v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncodeListener:Lcom/miui/extravideo/interpolation/EncodeListener;
 
-    :cond_0
     return-void
 
     :catch_0
@@ -1073,7 +1087,7 @@
 
     iget-object v1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncodeListener:Lcom/miui/extravideo/interpolation/EncodeListener;
 
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_0
 
     iget-object v1, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncodeListener:Lcom/miui/extravideo/interpolation/EncodeListener;
 
@@ -1081,7 +1095,7 @@
 
     iput-object v0, p0, Lcom/miui/extravideo/interpolation/VideoInterpolatorAsyncImp;->mEncodeListener:Lcom/miui/extravideo/interpolation/EncodeListener;
 
-    :cond_1
+    :cond_0
     return-void
 .end method
 
@@ -1144,7 +1158,7 @@
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -1155,9 +1169,6 @@
 
     invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
-
-    :goto_0
     return-void
 .end method
 
@@ -1179,7 +1190,7 @@
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -1190,7 +1201,6 @@
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1280,7 +1290,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -1314,7 +1324,6 @@
 
     invoke-virtual {p0}, Landroid/os/HandlerThread;->quitSafely()Z
 
-    :goto_0
     return-void
 .end method
 

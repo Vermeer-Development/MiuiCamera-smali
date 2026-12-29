@@ -34,7 +34,7 @@
         "length",
         "flags",
         "streamId",
-        "Lkf/A;",
+        "Lnf/x;",
         "readHeaders",
         "(Lokhttp3/internal/http2/Http2Reader$Handler;III)V",
         "padding",
@@ -131,7 +131,7 @@
 .method public constructor <init>(Lokio/BufferedSource;Z)V
     .locals 7
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -147,7 +147,7 @@
 
     iput-object v2, p0, Lokhttp3/internal/http2/Http2Reader;->continuation:Lokhttp3/internal/http2/Http2Reader$ContinuationSource;
 
-    new-instance p1, Lokhttp3/internal/http2/Hpack$Reader;
+    new-instance v1, Lokhttp3/internal/http2/Hpack$Reader;
 
     const/4 v5, 0x4
 
@@ -157,11 +157,9 @@
 
     const/4 v4, 0x0
 
-    move-object v1, p1
-
     invoke-direct/range {v1 .. v6}, Lokhttp3/internal/http2/Hpack$Reader;-><init>(Lokio/Source;IIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    iput-object p1, p0, Lokhttp3/internal/http2/Http2Reader;->hpackReader:Lokhttp3/internal/http2/Hpack$Reader;
+    iput-object v1, p0, Lokhttp3/internal/http2/Http2Reader;->hpackReader:Lokhttp3/internal/http2/Hpack$Reader;
 
     return-void
 .end method
@@ -646,7 +644,7 @@
     const-string p3, " != 5"
 
     .line 4
-    invoke-static {p1, p2, p3}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, p3}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -789,7 +787,7 @@
 
     const-string p3, " != 4"
 
-    invoke-static {p1, p2, p3}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, p3}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -840,21 +838,21 @@
 
     const/4 v0, 0x0
 
-    invoke-static {v0, p2}, LFf/e;->r(II)LFf/d;
+    invoke-static {v0, p2}, LIf/e;->I(II)LIf/d;
 
     move-result-object p2
 
     const/4 v1, 0x6
 
-    invoke-static {p2, v1}, LFf/e;->q(LFf/d;I)LFf/b;
+    invoke-static {p2, v1}, LIf/e;->H(LIf/d;I)LIf/b;
 
     move-result-object p2
 
-    iget v1, p2, LFf/b;->a:I
+    iget v1, p2, LIf/b;->a:I
 
-    iget v2, p2, LFf/b;->b:I
+    iget v2, p2, LIf/b;->b:I
 
-    iget p2, p2, LFf/b;->c:I
+    iget p2, p2, LIf/b;->c:I
 
     if-lez p2, :cond_2
 
@@ -1053,7 +1051,7 @@
     :cond_0
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "windowSizeIncrement was 0"
+    const-string p1, "windowSizeIncrement was 0"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -1095,7 +1093,7 @@
 .end method
 
 .method public final nextFrame(ZLokhttp3/internal/http2/Http2Reader$Handler;)Z
-    .locals 11
+    .locals 7
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -1119,49 +1117,49 @@
 
     invoke-static {v0}, Lokhttp3/internal/Util;->readMedium(Lokio/BufferedSource;)I
 
+    move-result v4
+
+    const/16 v0, 0x4000
+
+    if-gt v4, v0, :cond_3
+
+    iget-object v0, p0, Lokhttp3/internal/http2/Http2Reader;->source:Lokio/BufferedSource;
+
+    invoke-interface {v0}, Lokio/BufferedSource;->readByte()B
+
     move-result v0
 
-    const/16 v1, 0x4000
+    const/16 v1, 0xff
 
-    if-gt v0, v1, :cond_3
+    invoke-static {v0, v1}, Lokhttp3/internal/Util;->and(BI)I
 
-    iget-object v1, p0, Lokhttp3/internal/http2/Http2Reader;->source:Lokio/BufferedSource;
+    move-result v5
 
-    invoke-interface {v1}, Lokio/BufferedSource;->readByte()B
+    iget-object v0, p0, Lokhttp3/internal/http2/Http2Reader;->source:Lokio/BufferedSource;
 
-    move-result v1
+    invoke-interface {v0}, Lokio/BufferedSource;->readByte()B
 
-    const/16 v2, 0xff
+    move-result v0
 
-    invoke-static {v1, v2}, Lokhttp3/internal/Util;->and(BI)I
+    invoke-static {v0, v1}, Lokhttp3/internal/Util;->and(BI)I
 
-    move-result v7
+    move-result v6
 
-    iget-object v1, p0, Lokhttp3/internal/http2/Http2Reader;->source:Lokio/BufferedSource;
+    iget-object v0, p0, Lokhttp3/internal/http2/Http2Reader;->source:Lokio/BufferedSource;
 
-    invoke-interface {v1}, Lokio/BufferedSource;->readByte()B
+    invoke-interface {v0}, Lokio/BufferedSource;->readInt()I
 
-    move-result v1
+    move-result v0
 
-    invoke-static {v1, v2}, Lokhttp3/internal/Util;->and(BI)I
+    const v1, 0x7fffffff
 
-    move-result v8
+    and-int v3, v0, v1
 
-    iget-object v1, p0, Lokhttp3/internal/http2/Http2Reader;->source:Lokio/BufferedSource;
-
-    invoke-interface {v1}, Lokio/BufferedSource;->readInt()I
-
-    move-result v1
-
-    const v2, 0x7fffffff
-
-    and-int v9, v1, v2
-
-    sget-object v10, Lokhttp3/internal/http2/Http2Reader;->logger:Ljava/util/logging/Logger;
+    sget-object v0, Lokhttp3/internal/http2/Http2Reader;->logger:Ljava/util/logging/Logger;
 
     sget-object v1, Ljava/util/logging/Level;->FINE:Ljava/util/logging/Level;
 
-    invoke-virtual {v10, v1}, Ljava/util/logging/Logger;->isLoggable(Ljava/util/logging/Level;)Z
+    invoke-virtual {v0, v1}, Ljava/util/logging/Logger;->isLoggable(Ljava/util/logging/Level;)Z
 
     move-result v1
 
@@ -1171,26 +1169,18 @@
 
     const/4 v2, 0x1
 
-    move v3, v9
-
-    move v4, v0
-
-    move v5, v7
-
-    move v6, v8
-
     invoke-virtual/range {v1 .. v6}, Lokhttp3/internal/http2/Http2;->frameLog(ZIIII)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual {v10, v1}, Ljava/util/logging/Logger;->fine(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Ljava/util/logging/Logger;->fine(Ljava/lang/String;)V
 
     :cond_0
     if-eqz p1, :cond_2
 
     const/4 p1, 0x4
 
-    if-ne v7, p1, :cond_1
+    if-ne v5, p1, :cond_1
 
     goto :goto_0
 
@@ -1199,7 +1189,7 @@
 
     sget-object p1, Lokhttp3/internal/http2/Http2;->INSTANCE:Lokhttp3/internal/http2/Http2;
 
-    invoke-virtual {p1, v7}, Lokhttp3/internal/http2/Http2;->formattedType$okhttp(I)Ljava/lang/String;
+    invoke-virtual {p1, v5}, Lokhttp3/internal/http2/Http2;->formattedType$okhttp(I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1215,58 +1205,58 @@
 
     :cond_2
     :goto_0
-    packed-switch v7, :pswitch_data_0
+    packed-switch v5, :pswitch_data_0
 
     iget-object p0, p0, Lokhttp3/internal/http2/Http2Reader;->source:Lokio/BufferedSource;
 
-    int-to-long p1, v0
+    int-to-long p1, v4
 
     invoke-interface {p0, p1, p2}, Lokio/BufferedSource;->skip(J)V
 
     goto :goto_1
 
     :pswitch_0
-    invoke-direct {p0, p2, v0, v8, v9}, Lokhttp3/internal/http2/Http2Reader;->readWindowUpdate(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
+    invoke-direct {p0, p2, v4, v6, v3}, Lokhttp3/internal/http2/Http2Reader;->readWindowUpdate(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
 
     goto :goto_1
 
     :pswitch_1
-    invoke-direct {p0, p2, v0, v8, v9}, Lokhttp3/internal/http2/Http2Reader;->readGoAway(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
+    invoke-direct {p0, p2, v4, v6, v3}, Lokhttp3/internal/http2/Http2Reader;->readGoAway(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
 
     goto :goto_1
 
     :pswitch_2
-    invoke-direct {p0, p2, v0, v8, v9}, Lokhttp3/internal/http2/Http2Reader;->readPing(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
+    invoke-direct {p0, p2, v4, v6, v3}, Lokhttp3/internal/http2/Http2Reader;->readPing(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
 
     goto :goto_1
 
     :pswitch_3
-    invoke-direct {p0, p2, v0, v8, v9}, Lokhttp3/internal/http2/Http2Reader;->readPushPromise(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
+    invoke-direct {p0, p2, v4, v6, v3}, Lokhttp3/internal/http2/Http2Reader;->readPushPromise(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
 
     goto :goto_1
 
     :pswitch_4
-    invoke-direct {p0, p2, v0, v8, v9}, Lokhttp3/internal/http2/Http2Reader;->readSettings(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
+    invoke-direct {p0, p2, v4, v6, v3}, Lokhttp3/internal/http2/Http2Reader;->readSettings(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
 
     goto :goto_1
 
     :pswitch_5
-    invoke-direct {p0, p2, v0, v8, v9}, Lokhttp3/internal/http2/Http2Reader;->readRstStream(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
+    invoke-direct {p0, p2, v4, v6, v3}, Lokhttp3/internal/http2/Http2Reader;->readRstStream(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
 
     goto :goto_1
 
     :pswitch_6
-    invoke-direct {p0, p2, v0, v8, v9}, Lokhttp3/internal/http2/Http2Reader;->readPriority(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
+    invoke-direct {p0, p2, v4, v6, v3}, Lokhttp3/internal/http2/Http2Reader;->readPriority(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
 
     goto :goto_1
 
     :pswitch_7
-    invoke-direct {p0, p2, v0, v8, v9}, Lokhttp3/internal/http2/Http2Reader;->readHeaders(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
+    invoke-direct {p0, p2, v4, v6, v3}, Lokhttp3/internal/http2/Http2Reader;->readHeaders(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
 
     goto :goto_1
 
     :pswitch_8
-    invoke-direct {p0, p2, v0, v8, v9}, Lokhttp3/internal/http2/Http2Reader;->readData(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
+    invoke-direct {p0, p2, v4, v6, v3}, Lokhttp3/internal/http2/Http2Reader;->readData(Lokhttp3/internal/http2/Http2Reader$Handler;III)V
 
     :goto_1
     const/4 p0, 0x1
@@ -1276,7 +1266,7 @@
     :cond_3
     new-instance p0, Ljava/io/IOException;
 
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p1
 

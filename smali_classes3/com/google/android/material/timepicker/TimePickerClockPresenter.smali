@@ -194,12 +194,11 @@
 
     sget-object p0, Lcom/google/android/material/timepicker/TimePickerClockPresenter;->HOUR_CLOCK_24_VALUES:[Ljava/lang/String;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Lcom/google/android/material/timepicker/TimePickerClockPresenter;->HOUR_CLOCK_VALUES:[Ljava/lang/String;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -226,20 +225,25 @@
 
     iget v1, v0, Lcom/google/android/material/timepicker/TimeModel;->minute:I
 
-    if-ne v1, p2, :cond_0
+    if-ne v1, p2, :cond_1
 
     iget p2, v0, Lcom/google/android/material/timepicker/TimeModel;->hour:I
 
-    if-eq p2, p1, :cond_1
+    if-eq p2, p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iget-object p0, p0, Lcom/google/android/material/timepicker/TimePickerClockPresenter;->timePickerView:Lcom/google/android/material/timepicker/TimePickerView;
 
     const/4 p1, 0x4
 
     invoke-virtual {p0, p1}, Landroid/view/View;->performHapticFeedback(I)Z
 
-    :cond_1
     return-void
 .end method
 
@@ -554,7 +558,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/timepicker/TimePickerClockPresenter;->time:Lcom/google/android/material/timepicker/TimeModel;
@@ -645,6 +649,7 @@
     invoke-direct {p0, v1, v0}, Lcom/google/android/material/timepicker/TimePickerClockPresenter;->performHapticFeedback(II)V
 
     :cond_3
+    :goto_1
     return-void
 .end method
 

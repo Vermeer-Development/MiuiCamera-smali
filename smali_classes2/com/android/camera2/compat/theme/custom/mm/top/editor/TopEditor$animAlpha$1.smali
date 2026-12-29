@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->animAlpha(Landroid/view/View;FLzf/a;)V
+    value = Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor;->animAlpha(Landroid/view/View;FLCf/a;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -37,11 +37,11 @@
 
 
 # instance fields
-.field final synthetic $onComplete:Lzf/a;
+.field final synthetic $onComplete:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -49,18 +49,18 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/a;)V
+.method public constructor <init>(LCf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$animAlpha$1;->$onComplete:Lzf/a;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$animAlpha$1;->$onComplete:LCf/a;
 
     invoke-direct {p0}, Lmiuix/animation/listener/TransitionListener;-><init>()V
 
@@ -74,9 +74,9 @@
 
     invoke-super {p0, p1}, Lmiuix/animation/listener/TransitionListener;->onComplete(Ljava/lang/Object;)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$animAlpha$1;->$onComplete:Lzf/a;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditor$animAlpha$1;->$onComplete:LCf/a;
 
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
 
     return-void
 .end method

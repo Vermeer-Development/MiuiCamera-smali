@@ -5,19 +5,10 @@
 
 # instance fields
 .field zza:Ljava/lang/String;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field zzb:Ljava/lang/Object;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field zzc:Lcom/google/android/gms/internal/mlkit_common/zzo;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods

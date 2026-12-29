@@ -27,7 +27,7 @@
         "maxDynamicTableByteCount",
         "<init>",
         "(Lokio/Source;II)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "adjustDynamicTableByteCount",
         "()V",
         "clearDynamicTable",
@@ -120,7 +120,7 @@
     .locals 7
 
     .line 1
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -144,7 +144,7 @@
 .method public constructor <init>(Lokio/Source;II)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -217,7 +217,7 @@
 
     invoke-direct {p0}, Lokhttp3/internal/http2/Hpack$Reader;->clearDynamicTable()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sub-int/2addr v1, v0
@@ -225,7 +225,6 @@
     invoke-direct {p0, v1}, Lokhttp3/internal/http2/Hpack$Reader;->evictToRecoverBytes(I)I
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -236,7 +235,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, LFg/C;->l([Ljava/lang/Object;LG1/n;)V
+    invoke-static {v0, v1}, LIg/u;->x([Ljava/lang/Object;LEg/o;)V
 
     iget-object v0, p0, Lokhttp3/internal/http2/Hpack$Reader;->dynamicTable:[Lokhttp3/internal/http2/Header;
 
@@ -362,7 +361,7 @@
 
     iget-object p0, p0, Lokhttp3/internal/http2/Header;->name:Lokio/ByteString;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Lokhttp3/internal/http2/Hpack;->INSTANCE:Lokhttp3/internal/http2/Hpack;
@@ -393,7 +392,6 @@
 
     iget-object p0, p0, Lokhttp3/internal/http2/Header;->name:Lokio/ByteString;
 
-    :goto_0
     return-object p0
 
     :cond_1
@@ -560,13 +558,12 @@
 
     if-gt p1, p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private final readByte()I
@@ -618,7 +615,7 @@
 
     invoke-interface {p0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Lokhttp3/internal/http2/Hpack;->INSTANCE:Lokhttp3/internal/http2/Hpack;
@@ -653,7 +650,6 @@
 
     invoke-interface {p0, p1}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    :goto_0
     return-void
 
     :cond_1
@@ -813,7 +809,7 @@
 
     check-cast v0, Ljava/lang/Iterable;
 
-    invoke-static {v0}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v0}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object v0
 
@@ -882,7 +878,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     iget-object p0, p0, Lokhttp3/internal/http2/Hpack$Reader;->source:Lokio/BufferedSource;
@@ -891,7 +887,6 @@
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 

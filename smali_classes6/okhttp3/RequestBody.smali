@@ -27,7 +27,7 @@
         "()J",
         "Lokio/BufferedSink;",
         "sink",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeTo",
         "(Lokio/BufferedSink;)V",
         "",

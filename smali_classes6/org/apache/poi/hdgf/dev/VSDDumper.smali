@@ -28,7 +28,7 @@
 
     if-ge v2, p1, :cond_0
 
-    invoke-static {v3, v4}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v4}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -37,11 +37,11 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {v3, v4}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v4}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {v2, v4}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -53,7 +53,7 @@
 
     const-string v7, "Stream at\t"
 
-    invoke-static {v3, v7}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v7}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v7
 
@@ -83,15 +83,13 @@
 
     invoke-virtual {v6, v7}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v7, Ljava/lang/StringBuilder;
+    sget-object v6, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v7, "  Type is\t"
 
-    invoke-virtual {v7, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v7}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v9, "  Type is\t"
-
-    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v7
 
     invoke-virtual {v5}, Lorg/apache/poi/hdgf/pointers/Pointer;->getType()I
 
@@ -117,15 +115,13 @@
 
     invoke-virtual {v6, v7}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v7, Ljava/lang/StringBuilder;
+    sget-object v6, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v7, "  Format is\t"
 
-    invoke-virtual {v7, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v7}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v9, "  Format is\t"
-
-    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v7
 
     invoke-virtual {v5}, Lorg/apache/poi/hdgf/pointers/Pointer;->getFormat()S
 
@@ -151,15 +147,13 @@
 
     invoke-virtual {v6, v7}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v7, Ljava/lang/StringBuilder;
+    sget-object v6, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v7, "  Length is\t"
 
-    invoke-virtual {v7, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v7}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v9, "  Length is\t"
-
-    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v7
 
     invoke-virtual {v5}, Lorg/apache/poi/hdgf/pointers/Pointer;->getLength()I
 
@@ -187,13 +181,15 @@
 
     invoke-virtual {v5}, Lorg/apache/poi/hdgf/pointers/Pointer;->destinationCompressed()Z
 
-    move-result v7
+    move-result v6
 
-    if-eqz v7, :cond_1
+    if-eqz v6, :cond_1
 
     invoke-virtual {p0}, Lorg/apache/poi/hdgf/streams/Stream;->_getContentsLength()I
 
-    move-result v7
+    move-result v6
+
+    sget-object v7, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v9, Ljava/lang/StringBuilder;
 
@@ -205,26 +201,28 @@
 
     invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v9, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     invoke-virtual {v9, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v7}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+    invoke-static {v6}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v6
 
-    invoke-virtual {v9, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v6
 
-    invoke-virtual {v6, v7}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v7, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     :cond_1
+    sget-object v6, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     const-string v7, "  Compressed is\t"
 
-    invoke-static {v3, v7}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v7}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v7
 
@@ -240,15 +238,13 @@
 
     invoke-virtual {v6, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    sget-object v5, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v6, "  Stream is\t"
 
-    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v6}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v7, "  Stream is\t"
-
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v6
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -258,13 +254,13 @@
 
     move-result-object v7
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-virtual {v6, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v5, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     invoke-virtual {p0}, Lorg/apache/poi/hdgf/streams/Stream;->_getStore()Lorg/apache/poi/hdgf/streams/StreamStore;
 
@@ -291,12 +287,12 @@
 
     const-string v9, ", "
 
-    invoke-static {v8, v9}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v9}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
 
     :cond_2
-    invoke-static {v8}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v8}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v8
 
@@ -333,21 +329,23 @@
 
     invoke-virtual {v5, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    instance-of v6, p0, Lorg/apache/poi/hdgf/streams/PointerContainingStream;
+    instance-of v5, p0, Lorg/apache/poi/hdgf/streams/PointerContainingStream;
 
-    const-string v7, "  Has "
+    const-string v6, "  Has "
 
-    if-eqz v6, :cond_4
+    if-eqz v5, :cond_4
 
-    move-object v6, p0
+    move-object v5, p0
 
-    check-cast v6, Lorg/apache/poi/hdgf/streams/PointerContainingStream;
+    check-cast v5, Lorg/apache/poi/hdgf/streams/PointerContainingStream;
 
-    invoke-static {v3, v7}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    sget-object v7, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    invoke-static {v3, v6}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v8
 
-    invoke-virtual {v6}, Lorg/apache/poi/hdgf/streams/PointerContainingStream;->getPointedToStreams()[Lorg/apache/poi/hdgf/streams/Stream;
+    invoke-virtual {v5}, Lorg/apache/poi/hdgf/streams/PointerContainingStream;->getPointedToStreams()[Lorg/apache/poi/hdgf/streams/Stream;
 
     move-result-object v9
 
@@ -363,30 +361,30 @@
 
     move-result-object v8
 
-    invoke-virtual {v5, v8}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v7, v8}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    move v5, v1
+    move v7, v1
 
     :goto_2
-    invoke-virtual {v6}, Lorg/apache/poi/hdgf/streams/PointerContainingStream;->getPointedToStreams()[Lorg/apache/poi/hdgf/streams/Stream;
+    invoke-virtual {v5}, Lorg/apache/poi/hdgf/streams/PointerContainingStream;->getPointedToStreams()[Lorg/apache/poi/hdgf/streams/Stream;
 
     move-result-object v8
 
     array-length v8, v8
 
-    if-ge v5, v8, :cond_4
+    if-ge v7, v8, :cond_4
 
-    invoke-virtual {v6}, Lorg/apache/poi/hdgf/streams/PointerContainingStream;->getPointedToStreams()[Lorg/apache/poi/hdgf/streams/Stream;
+    invoke-virtual {v5}, Lorg/apache/poi/hdgf/streams/PointerContainingStream;->getPointedToStreams()[Lorg/apache/poi/hdgf/streams/Stream;
 
     move-result-object v8
 
-    aget-object v8, v8, v5
+    aget-object v8, v8, v7
 
     add-int/lit8 v9, p1, 0x1
 
     invoke-static {v8, v9}, Lorg/apache/poi/hdgf/dev/VSDDumper;->dumpStream(Lorg/apache/poi/hdgf/streams/Stream;I)V
 
-    add-int/lit8 v5, v5, 0x1
+    add-int/lit8 v7, v7, 0x1
 
     goto :goto_2
 
@@ -399,7 +397,7 @@
 
     sget-object p1, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-static {v3, v7}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v6}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
@@ -440,7 +438,7 @@
 
     sget-object v5, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-static {v2, v0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v6
 
@@ -456,15 +454,13 @@
 
     invoke-virtual {v5, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    sget-object v5, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v6, "  Length is "
 
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v6}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v7, "  Length is "
-
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v6
 
     invoke-virtual {v3}, Lorg/apache/poi/hdgf/chunks/Chunk;->_getContents()[B
 
@@ -500,15 +496,13 @@
 
     invoke-virtual {v5, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    sget-object v5, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v6, "  OD Size is "
 
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v6}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v9, "  OD Size is "
-
-    invoke-virtual {v6, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v6
 
     invoke-virtual {v3}, Lorg/apache/poi/hdgf/chunks/Chunk;->getOnDiskSize()I
 
@@ -536,15 +530,13 @@
 
     invoke-virtual {v5, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    sget-object v5, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v6, "  T / S is "
 
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v6}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v7, "  T / S is "
-
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v6
 
     invoke-virtual {v3}, Lorg/apache/poi/hdgf/chunks/Chunk;->getTrailer()Lorg/apache/poi/hdgf/chunks/ChunkTrailer;
 
@@ -568,15 +560,13 @@
 
     invoke-virtual {v5, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    sget-object v5, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v6, "  Holds "
 
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v6}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v7, "  Holds "
-
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v6
 
     invoke-virtual {v3}, Lorg/apache/poi/hdgf/chunks/Chunk;->getCommands()[Lorg/apache/poi/hdgf/chunks/Chunk$Command;
 
@@ -615,7 +605,7 @@
 
     sget-object v7, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-static {v4, v0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v8
 
@@ -676,6 +666,8 @@
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     const-string v1, "  VSDDumper <filename>"
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
@@ -711,29 +703,25 @@
 
     aget-object p0, p0, v3
 
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, p0, v1}, LC/S1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/io/PrintStream;)V
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    sget-object p0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    move-result-object p0
-
-    invoke-virtual {v1, p0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
-
-    new-instance p0, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "The document claims a size of "
 
-    invoke-direct {p0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v0}, Lorg/apache/poi/hdgf/HDGFDiagram;->getDocumentSize()J
 
     move-result-wide v4
 
-    invoke-virtual {p0, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     const-string v2, "   ("
 
-    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v0}, Lorg/apache/poi/hdgf/HDGFDiagram;->getDocumentSize()J
 
@@ -743,19 +731,21 @@
 
     move-result-object v2
 
-    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v2, ")"
 
-    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object v1
 
-    invoke-virtual {v1, p0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {p0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    invoke-virtual {v1}, Ljava/io/PrintStream;->println()V
+    sget-object p0, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    invoke-virtual {p0}, Ljava/io/PrintStream;->println()V
 
     invoke-virtual {v0}, Lorg/apache/poi/hdgf/HDGFDiagram;->getTrailerStream()Lorg/apache/poi/hdgf/streams/TrailerStream;
 

@@ -240,11 +240,9 @@
 .end method
 
 .method private createNewMenuItem(IIIILjava/lang/CharSequence;I)Landroidx/appcompat/view/menu/MenuItemImpl;
-    .locals 9
+    .locals 8
 
-    new-instance v8, Landroidx/appcompat/view/menu/MenuItemImpl;
-
-    move-object v0, v8
+    new-instance v0, Landroidx/appcompat/view/menu/MenuItemImpl;
 
     move-object v1, p0
 
@@ -262,7 +260,7 @@
 
     invoke-direct/range {v0 .. v7}, Landroidx/appcompat/view/menu/MenuItemImpl;-><init>(Landroidx/appcompat/view/menu/MenuBuilder;IIIILjava/lang/CharSequence;I)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method private dispatchPresenterUpdate(Z)V
@@ -633,7 +631,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string v0, "order does not contain a valid category."
+    const-string/jumbo v0, "order does not contain a valid category."
 
     invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -954,11 +952,11 @@
 .end method
 
 .method public addInternal(IIILjava/lang/CharSequence;)Landroid/view/MenuItem;
-    .locals 8
+    .locals 7
 
     invoke-static {p3}, Landroidx/appcompat/view/menu/MenuBuilder;->getOrdering(I)I
 
-    move-result v7
+    move-result v4
 
     iget v6, p0, Landroidx/appcompat/view/menu/MenuBuilder;->mDefaultShowAsAction:I
 
@@ -970,34 +968,32 @@
 
     move v3, p3
 
-    move v4, v7
-
     move-object v5, p4
 
     invoke-direct/range {v0 .. v6}, Landroidx/appcompat/view/menu/MenuBuilder;->createNewMenuItem(IIIILjava/lang/CharSequence;I)Landroidx/appcompat/view/menu/MenuItemImpl;
 
-    move-result-object p1
+    move-result-object p0
 
-    iget-object p2, p0, Landroidx/appcompat/view/menu/MenuBuilder;->mCurrentMenuInfo:Landroid/view/ContextMenu$ContextMenuInfo;
+    iget-object p1, v0, Landroidx/appcompat/view/menu/MenuBuilder;->mCurrentMenuInfo:Landroid/view/ContextMenu$ContextMenuInfo;
 
-    if-eqz p2, :cond_0
+    if-eqz p1, :cond_0
 
-    invoke-virtual {p1, p2}, Landroidx/appcompat/view/menu/MenuItemImpl;->setMenuInfo(Landroid/view/ContextMenu$ContextMenuInfo;)V
+    invoke-virtual {p0, p1}, Landroidx/appcompat/view/menu/MenuItemImpl;->setMenuInfo(Landroid/view/ContextMenu$ContextMenuInfo;)V
 
     :cond_0
-    iget-object p2, p0, Landroidx/appcompat/view/menu/MenuBuilder;->mItems:Ljava/util/ArrayList;
+    iget-object p1, v0, Landroidx/appcompat/view/menu/MenuBuilder;->mItems:Ljava/util/ArrayList;
 
-    invoke-static {p2, v7}, Landroidx/appcompat/view/menu/MenuBuilder;->findInsertIndex(Ljava/util/ArrayList;I)I
+    invoke-static {p1, v4}, Landroidx/appcompat/view/menu/MenuBuilder;->findInsertIndex(Ljava/util/ArrayList;I)I
 
-    move-result p3
+    move-result p2
 
-    invoke-virtual {p2, p3, p1}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+    invoke-virtual {p1, p2, p0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
-    const/4 p2, 0x1
+    const/4 p1, 0x1
 
-    invoke-virtual {p0, p2}, Landroidx/appcompat/view/menu/MenuBuilder;->onItemsChanged(Z)V
+    invoke-virtual {v0, p1}, Landroidx/appcompat/view/menu/MenuBuilder;->onItemsChanged(Z)V
 
-    return-object p1
+    return-object p0
 .end method
 
 .method public addMenuPresenter(Landroidx/appcompat/view/menu/MenuPresenter;)V
@@ -1364,12 +1360,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1755,7 +1750,7 @@
 
     if-eq p2, v4, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     iget-object v3, p0, Landroidx/appcompat/view/menu/MenuBuilder;->mItems:Ljava/util/ArrayList;
@@ -1867,6 +1862,7 @@
     goto :goto_0
 
     :cond_6
+    :goto_3
     return-void
 .end method
 
@@ -2281,12 +2277,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2340,7 +2335,7 @@
     :cond_0
     invoke-direct {p0, p1}, Landroidx/appcompat/view/menu/MenuBuilder;->dispatchPresenterUpdate(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iput-boolean v1, p0, Landroidx/appcompat/view/menu/MenuBuilder;->mItemsChangedWhileDispatchPrevented:Z
@@ -2350,7 +2345,6 @@
     iput-boolean v1, p0, Landroidx/appcompat/view/menu/MenuBuilder;->mStructureChangedWhileDispatchPrevented:Z
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -2389,7 +2383,7 @@
 
     const/4 v0, 0x0
 
-    if-eqz p1, :cond_9
+    if-eqz p1, :cond_b
 
     .line 3
     invoke-virtual {p1}, Landroidx/appcompat/view/menu/MenuItemImpl;->isEnabled()Z
@@ -2398,7 +2392,7 @@
 
     if-nez v1, :cond_0
 
-    goto :goto_3
+    goto :goto_2
 
     .line 4
     :cond_0
@@ -2435,60 +2429,62 @@
 
     move-result v5
 
-    if-eqz v5, :cond_2
+    if-eqz v5, :cond_3
 
     .line 8
     invoke-virtual {p1}, Landroidx/appcompat/view/menu/MenuItemImpl;->expandActionView()Z
 
     move-result p1
 
-    or-int/2addr v1, p1
+    or-int/2addr p1, v1
 
-    if-eqz v1, :cond_8
+    if-eqz p1, :cond_2
 
     .line 9
     invoke-virtual {p0, v3}, Landroidx/appcompat/view/menu/MenuBuilder;->close(Z)V
 
-    goto :goto_2
+    :cond_2
+    return p1
 
     .line 10
-    :cond_2
+    :cond_3
     invoke-virtual {p1}, Landroidx/appcompat/view/menu/MenuItemImpl;->hasSubMenu()Z
 
     move-result v5
 
-    if-nez v5, :cond_4
+    if-nez v5, :cond_6
 
-    if-eqz v4, :cond_3
+    if-eqz v4, :cond_4
 
     goto :goto_1
 
-    :cond_3
+    :cond_4
     and-int/lit8 p1, p3, 0x1
 
-    if-nez p1, :cond_8
+    if-nez p1, :cond_5
 
     .line 11
     invoke-virtual {p0, v3}, Landroidx/appcompat/view/menu/MenuBuilder;->close(Z)V
 
-    goto :goto_2
+    :cond_5
+    return v1
 
-    :cond_4
+    :cond_6
     :goto_1
     and-int/lit8 p3, p3, 0x4
 
-    if-nez p3, :cond_5
+    if-nez p3, :cond_7
 
     .line 12
     invoke-virtual {p0, v0}, Landroidx/appcompat/view/menu/MenuBuilder;->close(Z)V
 
     .line 13
-    :cond_5
+    :cond_7
     invoke-virtual {p1}, Landroidx/appcompat/view/menu/MenuItemImpl;->hasSubMenu()Z
 
     move-result p3
 
-    if-nez p3, :cond_6
+    if-nez p3, :cond_8
 
     .line 14
     new-instance p3, Landroidx/appcompat/view/menu/SubMenuBuilder;
@@ -2502,37 +2498,36 @@
     invoke-virtual {p1, p3}, Landroidx/appcompat/view/menu/MenuItemImpl;->setSubMenu(Landroidx/appcompat/view/menu/SubMenuBuilder;)V
 
     .line 15
-    :cond_6
+    :cond_8
     invoke-virtual {p1}, Landroidx/appcompat/view/menu/MenuItemImpl;->getSubMenu()Landroid/view/SubMenu;
 
     move-result-object p1
 
     check-cast p1, Landroidx/appcompat/view/menu/SubMenuBuilder;
 
-    if-eqz v4, :cond_7
+    if-eqz v4, :cond_9
 
     .line 16
     invoke-virtual {v2, p1}, Landroidx/core/view/ActionProvider;->onPrepareSubMenu(Landroid/view/SubMenu;)V
 
     .line 17
-    :cond_7
+    :cond_9
     invoke-direct {p0, p1, p2}, Landroidx/appcompat/view/menu/MenuBuilder;->dispatchSubMenuSelected(Landroidx/appcompat/view/menu/SubMenuBuilder;Landroidx/appcompat/view/menu/MenuPresenter;)Z
 
     move-result p1
 
-    or-int/2addr v1, p1
+    or-int/2addr p1, v1
 
-    if-nez v1, :cond_8
+    if-nez p1, :cond_a
 
     .line 18
     invoke-virtual {p0, v3}, Landroidx/appcompat/view/menu/MenuBuilder;->close(Z)V
 
-    :cond_8
-    :goto_2
-    return v1
+    :cond_a
+    return p1
 
-    :cond_9
-    :goto_3
+    :cond_b
+    :goto_2
     return v0
 .end method
 
@@ -2695,7 +2690,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-virtual {p0}, Landroidx/appcompat/view/menu/MenuBuilder;->getActionViewStatesKey()Ljava/lang/String;
@@ -2773,6 +2768,7 @@
     invoke-interface {p0}, Landroid/view/MenuItem;->expandActionView()Z
 
     :cond_4
+    :goto_1
     return-void
 .end method
 
@@ -3142,7 +3138,7 @@
     .line 2
     invoke-direct/range {v0 .. v5}, Landroidx/appcompat/view/menu/MenuBuilder;->setHeaderInternal(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public setHeaderIconInt(Landroid/graphics/drawable/Drawable;)Landroidx/appcompat/view/menu/MenuBuilder;
@@ -3163,7 +3159,7 @@
     .line 1
     invoke-direct/range {v0 .. v5}, Landroidx/appcompat/view/menu/MenuBuilder;->setHeaderInternal(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public setHeaderTitleInt(I)Landroidx/appcompat/view/menu/MenuBuilder;
@@ -3184,7 +3180,7 @@
     .line 2
     invoke-direct/range {v0 .. v5}, Landroidx/appcompat/view/menu/MenuBuilder;->setHeaderInternal(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public setHeaderTitleInt(Ljava/lang/CharSequence;)Landroidx/appcompat/view/menu/MenuBuilder;
@@ -3205,7 +3201,7 @@
     .line 1
     invoke-direct/range {v0 .. v5}, Landroidx/appcompat/view/menu/MenuBuilder;->setHeaderInternal(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public setHeaderViewInt(Landroid/view/View;)Landroidx/appcompat/view/menu/MenuBuilder;
@@ -3225,7 +3221,7 @@
 
     invoke-direct/range {v0 .. v5}, Landroidx/appcompat/view/menu/MenuBuilder;->setHeaderInternal(ILjava/lang/CharSequence;ILandroid/graphics/drawable/Drawable;Landroid/view/View;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public setOptionalIconsVisible(Z)V

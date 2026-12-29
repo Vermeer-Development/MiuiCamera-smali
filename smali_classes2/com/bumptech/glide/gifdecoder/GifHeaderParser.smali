@@ -85,12 +85,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -108,7 +107,7 @@
 
     and-int/lit16 p0, p0, 0xff
 
-    goto :goto_0
+    return p0
 
     :catch_0
     iget-object p0, p0, Lcom/bumptech/glide/gifdecoder/GifHeaderParser;->header:Lcom/bumptech/glide/gifdecoder/GifHeader;
@@ -119,7 +118,6 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -323,7 +321,7 @@
 
     const-string v6, " blockSize: "
 
-    invoke-static {v0, v1, v3, v5, v6}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v3, v5, v6}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -373,7 +371,7 @@
     move v3, v2
 
     :goto_0
-    if-ge v2, p1, :cond_1
+    if-ge v2, p1, :cond_0
 
     add-int/lit8 v4, v3, 0x1
 
@@ -418,6 +416,12 @@
     :catch_0
     move-exception p1
 
+    goto :goto_1
+
+    :cond_0
+    return-object v1
+
+    :goto_1
     const-string v0, "GifHeaderParser"
 
     const/4 v2, 0x3
@@ -426,20 +430,19 @@
 
     move-result v2
 
-    if-eqz v2, :cond_0
+    if-eqz v2, :cond_1
 
     const-string v2, "Format Error Reading Color Table"
 
     invoke-static {v0, v2, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :cond_0
+    :cond_1
     iget-object p0, p0, Lcom/bumptech/glide/gifdecoder/GifHeaderParser;->header:Lcom/bumptech/glide/gifdecoder/GifHeader;
 
     const/4 p1, 0x1
 
     iput p1, p0, Lcom/bumptech/glide/gifdecoder/GifHeader;->status:I
 
-    :cond_1
     return-object v1
 .end method
 
@@ -1039,13 +1042,12 @@
 
     if-le p0, v0, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public parseHeader()Lcom/bumptech/glide/gifdecoder/GifHeader;
@@ -1151,7 +1153,7 @@
 
     invoke-virtual {p0, p1}, Lcom/bumptech/glide/gifdecoder/GifHeaderParser;->setData(Ljava/nio/ByteBuffer;)Lcom/bumptech/glide/gifdecoder/GifHeaderParser;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p1, 0x0
@@ -1166,6 +1168,5 @@
 
     iput v0, p1, Lcom/bumptech/glide/gifdecoder/GifHeader;->status:I
 
-    :goto_0
     return-object p0
 .end method

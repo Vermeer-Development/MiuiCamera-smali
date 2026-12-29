@@ -34,13 +34,13 @@
 .method public final run()V
     .locals 2
 
-    iget-object v0, p0, Lcom/xiaomi/idm/api/v;->c:Lcom/xiaomi/idm/api/IDMService;
+    iget-object v0, p0, Lcom/xiaomi/idm/api/v;->a:Lcom/xiaomi/idm/api/IDMServer$2;
 
-    iget-object v1, p0, Lcom/xiaomi/idm/api/v;->a:Lcom/xiaomi/idm/api/IDMServer$2;
+    iget-object v1, p0, Lcom/xiaomi/idm/api/v;->b:Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMEvent;
 
-    iget-object p0, p0, Lcom/xiaomi/idm/api/v;->b:Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMEvent;
+    iget-object p0, p0, Lcom/xiaomi/idm/api/v;->c:Lcom/xiaomi/idm/api/IDMService;
 
-    invoke-static {v1, p0, v0}, Lcom/xiaomi/idm/api/IDMServer$2;->B0(Lcom/xiaomi/idm/api/IDMServer$2;Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMEvent;Lcom/xiaomi/idm/api/IDMService;)V
+    invoke-static {v0, v1, p0}, Lcom/xiaomi/idm/api/IDMServer$2;->B0(Lcom/xiaomi/idm/api/IDMServer$2;Lcom/xiaomi/idm/api/proto/IDMServiceProto$IDMEvent;Lcom/xiaomi/idm/api/IDMService;)V
 
     return-void
 .end method

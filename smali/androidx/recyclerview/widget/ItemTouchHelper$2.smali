@@ -221,13 +221,10 @@
 
     if-eqz p0, :cond_6
 
-    goto :goto_2
+    return v0
 
     :cond_6
-    move v0, v1
-
-    :goto_2
-    return v0
+    return v1
 .end method
 
 .method public onRequestDisallowInterceptTouchEvent(Z)V
@@ -283,7 +280,7 @@
 
     if-ne p1, v0, :cond_1
 
-    return-void
+    goto/16 :goto_0
 
     :cond_1
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getActionMasked()I
@@ -311,14 +308,14 @@
 
     if-nez v3, :cond_3
 
-    return-void
+    goto :goto_0
 
     :cond_3
     const/4 v4, 0x0
 
     const/4 v5, 0x1
 
-    if-eq p1, v5, :cond_8
+    if-eq p1, v5, :cond_9
 
     const/4 v6, 0x2
 
@@ -332,7 +329,7 @@
 
     if-eq p1, v0, :cond_4
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_4
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getActionIndex()I
@@ -347,7 +344,7 @@
 
     iget v2, v1, Landroidx/recyclerview/widget/ItemTouchHelper;->mActivePointerId:I
 
-    if-ne v0, v2, :cond_9
+    if-ne v0, v2, :cond_8
 
     if-nez p1, :cond_5
 
@@ -366,19 +363,19 @@
 
     invoke-virtual {p0, p2, v0, p1}, Landroidx/recyclerview/widget/ItemTouchHelper;->updateDxDy(Landroid/view/MotionEvent;II)V
 
-    goto :goto_1
+    return-void
 
     :cond_6
     iget-object p1, v2, Landroidx/recyclerview/widget/ItemTouchHelper;->mVelocityTracker:Landroid/view/VelocityTracker;
 
-    if-eqz p1, :cond_8
+    if-eqz p1, :cond_9
 
     invoke-virtual {p1}, Landroid/view/VelocityTracker;->clear()V
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_7
-    if-ltz v1, :cond_9
+    if-ltz v1, :cond_8
 
     iget p1, v2, Landroidx/recyclerview/widget/ItemTouchHelper;->mSelectedFlags:I
 
@@ -408,10 +405,12 @@
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    goto :goto_1
-
     :cond_8
     :goto_0
+    return-void
+
+    :cond_9
+    :goto_1
     iget-object p1, p0, Landroidx/recyclerview/widget/ItemTouchHelper$2;->this$0:Landroidx/recyclerview/widget/ItemTouchHelper;
 
     const/4 p2, 0x0
@@ -422,7 +421,5 @@
 
     iput v0, p0, Landroidx/recyclerview/widget/ItemTouchHelper;->mActivePointerId:I
 
-    :cond_9
-    :goto_1
     return-void
 .end method

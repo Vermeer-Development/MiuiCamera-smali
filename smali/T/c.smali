@@ -1,258 +1,146 @@
 .class public final LT/c;
-.super Ljava/lang/Object;
+.super Ltf/i;
 .source "SourceFile"
+
+# interfaces
+.implements LCf/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ltf/i;",
+        "LCf/p<",
+        "LVg/E;",
+        "Lrf/e<",
+        "-",
+        "Lnf/x;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Ltf/e;
+    c = "com.android.camera.base.activity.BaseActivity$checkStorageState$1"
+    f = "BaseActivity.kt"
+    l = {
+        0xbb
+    }
+    m = "invokeSuspend"
+.end annotation
 
 
 # instance fields
 .field public a:I
 
-.field public b:Z
-
-.field public c:LT/b;
-
-.field public d:LT/a;
+.field public final synthetic b:Lcom/android/camera/ActivityBase;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public constructor <init>(Lcom/android/camera/ActivityBase;Lrf/e;)V
+    .locals 0
 
-    const/16 v0, 0xf
+    iput-object p1, p0, LT/c;->b:Lcom/android/camera/ActivityBase;
 
-    const/4 v1, 0x0
+    const/4 p1, 0x2
 
-    .line 1
-    invoke-direct {p0, v1, v1, v0}, LT/c;-><init>(IZI)V
-
-    return-void
-.end method
-
-.method public constructor <init>(I)V
-    .locals 2
-
-    const/4 v0, 0x1
-
-    const/16 v1, 0xc
-
-    .line 2
-    invoke-direct {p0, p1, v0, v1}, LT/c;-><init>(IZI)V
-
-    return-void
-.end method
-
-.method public constructor <init>(IZI)V
-    .locals 8
-
-    and-int/lit8 v0, p3, 0x1
-
-    if-eqz v0, :cond_0
-
-    const/4 p1, 0x0
-
-    :cond_0
-    and-int/lit8 p3, p3, 0x2
-
-    if-eqz p3, :cond_1
-
-    const/4 p2, 0x1
-
-    .line 3
-    :cond_1
-    new-instance p3, LT/b;
-
-    invoke-direct {p3}, LT/b;-><init>()V
-
-    .line 4
-    new-instance v7, LT/a;
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x1
-
-    const/4 v5, 0x1
-
-    const/4 v6, 0x1
-
-    move-object v0, v7
-
-    move v1, v3
-
-    move v2, v3
-
-    invoke-direct/range {v0 .. v6}, LT/a;-><init>(IIIZZZ)V
-
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 6
-    iput p1, p0, LT/c;->a:I
-
-    .line 7
-    iput-boolean p2, p0, LT/c;->b:Z
-
-    .line 8
-    iput-object p3, p0, LT/c;->c:LT/b;
-
-    .line 9
-    iput-object v7, p0, LT/c;->d:LT/a;
+    invoke-direct {p0, p1, p2}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public final create(Ljava/lang/Object;Lrf/e;)Lrf/e;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lrf/e<",
+            "*>;)",
+            "Lrf/e<",
+            "Lnf/x;",
+            ">;"
+        }
+    .end annotation
 
-    const/4 v0, 0x1
+    new-instance p1, LT/c;
 
-    if-ne p0, p1, :cond_0
+    iget-object p0, p0, LT/c;->b:Lcom/android/camera/ActivityBase;
 
-    return v0
+    invoke-direct {p1, p0, p2}, LT/c;-><init>(Lcom/android/camera/ActivityBase;Lrf/e;)V
 
-    :cond_0
-    instance-of v1, p1, LT/c;
+    return-object p1
+.end method
 
-    const/4 v2, 0x0
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    if-nez v1, :cond_1
+    check-cast p1, LVg/E;
 
-    return v2
+    check-cast p2, Lrf/e;
 
-    :cond_1
-    check-cast p1, LT/c;
+    invoke-virtual {p0, p1, p2}, LT/c;->create(Ljava/lang/Object;Lrf/e;)Lrf/e;
+
+    move-result-object p0
+
+    check-cast p0, LT/c;
+
+    sget-object p1, Lnf/x;->a:Lnf/x;
+
+    invoke-virtual {p0, p1}, LT/c;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v1, p0, LT/c;->a:I
 
-    iget v3, p1, LT/c;->a:I
+    const/4 v2, 0x1
 
-    if-eq v1, v3, :cond_2
+    if-eqz v1, :cond_1
 
-    return v2
+    if-ne v1, v2, :cond_0
 
-    :cond_2
-    iget-boolean v1, p0, LT/c;->b:Z
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    iget-boolean v3, p1, LT/c;->b:Z
+    goto :goto_0
 
-    if-eq v1, v3, :cond_3
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    return v2
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
 
-    :cond_3
-    iget-object v1, p0, LT/c;->c:LT/b;
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    iget-object v3, p1, LT/c;->c:LT/b;
+    throw p0
 
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    :cond_1
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    move-result v1
+    iput v2, p0, LT/c;->a:I
 
-    if-nez v1, :cond_4
+    iget-object p1, p0, LT/c;->b:Lcom/android/camera/ActivityBase;
 
-    return v2
-
-    :cond_4
-    iget-object p0, p0, LT/c;->d:LT/a;
-
-    iget-object p1, p1, LT/c;->d:LT/a;
-
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-nez p0, :cond_5
-
-    return v2
-
-    :cond_5
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 3
-
-    iget v0, p0, LT/c;->a:I
-
-    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
-
-    move-result v0
-
-    const/16 v1, 0x1f
-
-    mul-int/2addr v0, v1
-
-    iget-boolean v2, p0, LT/c;->b:Z
-
-    invoke-static {v0, v1, v2}, LA/O;->c(IIZ)I
-
-    move-result v0
-
-    iget-object v2, p0, LT/c;->c:LT/b;
-
-    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
-
-    move-result v2
-
-    add-int/2addr v2, v0
-
-    mul-int/2addr v2, v1
-
-    iget-object p0, p0, LT/c;->d:LT/a;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    move-result p0
-
-    add-int/2addr p0, v2
-
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 5
-
-    iget v0, p0, LT/c;->a:I
-
-    iget-boolean v1, p0, LT/c;->b:Z
-
-    iget-object v2, p0, LT/c;->c:LT/b;
-
-    iget-object p0, p0, LT/c;->d:LT/a;
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    const-string v4, "FragmentInfo(fragmentId="
-
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v0, ", visible="
-
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string v0, ", exclusionUiDetail="
-
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v0, ", configItem="
-
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string p0, ")"
-
-    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {p1, p0}, Lcom/android/camera/base/activity/BaseActivity;->fj(Lcom/android/camera/base/activity/BaseActivity;Ltf/c;)Ljava/lang/Object;
 
     move-result-object p0
+
+    if-ne p0, v0, :cond_2
+
+    return-object v0
+
+    :cond_2
+    :goto_0
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

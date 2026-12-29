@@ -71,7 +71,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Lcom/google/android/exoplayer2/AbstractConcatenatedTimeline;->childCount:I
@@ -80,14 +80,13 @@
 
     if-ge p1, p0, :cond_1
 
-    add-int/lit8 p0, p1, 0x1
+    add-int/lit8 p1, p1, 0x1
 
-    goto :goto_0
+    return p1
 
     :cond_1
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -102,19 +101,18 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     if-lez p1, :cond_1
 
-    add-int/lit8 p0, p1, -0x1
+    add-int/lit8 p1, p1, -0x1
 
-    goto :goto_0
+    return p1
 
     :cond_1
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -243,17 +241,16 @@
 
     if-ne p1, v1, :cond_2
 
-    goto :goto_0
+    return v1
 
     :cond_2
     invoke-virtual {p0, v0}, Lcom/google/android/exoplayer2/AbstractConcatenatedTimeline;->getFirstPeriodIndexByChildIndex(I)I
 
     move-result p0
 
-    add-int v1, p0, p1
+    add-int/2addr p0, p1
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method public getLastWindowIndex(Z)I

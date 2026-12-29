@@ -63,12 +63,11 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -97,7 +96,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/extractor/SeekMap$SeekPoints;-><init>(Lcom/google/android/exoplayer2/extractor/SeekPoint;)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p2, Lcom/google/android/exoplayer2/extractor/SeekMap$SeekPoints;
@@ -118,10 +117,7 @@
 
     invoke-direct {p2, p1, p0}, Lcom/google/android/exoplayer2/extractor/SeekMap$SeekPoints;-><init>(Lcom/google/android/exoplayer2/extractor/SeekPoint;Lcom/google/android/exoplayer2/extractor/SeekPoint;)V
 
-    move-object p0, p2
-
-    :goto_0
-    return-object p0
+    return-object p2
 .end method
 
 .method public isSeekable()Z

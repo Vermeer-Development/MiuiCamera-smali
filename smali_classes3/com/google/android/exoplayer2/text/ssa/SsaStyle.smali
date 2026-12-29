@@ -196,60 +196,60 @@
 
     :cond_0
     :try_start_0
-    new-instance v3, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;
+    new-instance v7, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;
 
-    iget v4, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->nameIndex:I
+    iget v3, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->nameIndex:I
 
-    aget-object v4, v2, v4
+    aget-object v3, v2, v3
 
-    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
 
     move-result-object v8
 
-    iget v4, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->alignmentIndex:I
+    iget v3, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->alignmentIndex:I
 
-    const/4 v7, -0x1
+    const/4 v4, -0x1
 
-    if-eq v4, v7, :cond_1
+    if-eq v3, v4, :cond_1
 
-    aget-object v4, v2, v4
+    aget-object v3, v2, v3
 
-    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-static {v4}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseAlignment(Ljava/lang/String;)I
+    invoke-static {v3}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseAlignment(Ljava/lang/String;)I
 
-    move-result v4
+    move-result v3
 
-    move v9, v4
+    move v9, v3
 
     goto :goto_0
 
     :catch_0
     move-exception v0
 
-    goto/16 :goto_a
+    goto/16 :goto_9
 
     :cond_1
-    move v9, v7
+    move v9, v4
 
     :goto_0
-    iget v4, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->primaryColorIndex:I
+    iget v3, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->primaryColorIndex:I
 
-    if-eq v4, v7, :cond_2
+    if-eq v3, v4, :cond_2
 
-    aget-object v4, v2, v4
+    aget-object v3, v2, v3
 
-    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-static {v4}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseColor(Ljava/lang/String;)Ljava/lang/Integer;
+    invoke-static {v3}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseColor(Ljava/lang/String;)Ljava/lang/Integer;
 
-    move-result-object v4
+    move-result-object v3
 
-    move-object v10, v4
+    move-object v10, v3
 
     goto :goto_1
 
@@ -257,21 +257,21 @@
     move-object v10, v6
 
     :goto_1
-    iget v4, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->outlineColorIndex:I
+    iget v3, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->outlineColorIndex:I
 
-    if-eq v4, v7, :cond_3
+    if-eq v3, v4, :cond_3
 
-    aget-object v4, v2, v4
+    aget-object v3, v2, v3
 
-    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-static {v4}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseColor(Ljava/lang/String;)Ljava/lang/Integer;
+    invoke-static {v3}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseColor(Ljava/lang/String;)Ljava/lang/Integer;
 
-    move-result-object v4
+    move-result-object v3
 
-    move-object v11, v4
+    move-object v11, v3
 
     goto :goto_2
 
@@ -279,60 +279,64 @@
     move-object v11, v6
 
     :goto_2
-    iget v4, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->fontSizeIndex:I
+    iget v3, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->fontSizeIndex:I
 
-    if-eq v4, v7, :cond_4
+    if-eq v3, v4, :cond_4
 
-    aget-object v4, v2, v4
+    aget-object v3, v2, v3
 
-    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-static {v4}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseFontSize(Ljava/lang/String;)F
+    invoke-static {v3}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseFontSize(Ljava/lang/String;)F
 
-    move-result v4
+    move-result v3
 
     :goto_3
-    move v12, v4
+    move v12, v3
 
     goto :goto_4
 
     :cond_4
-    const v4, -0x800001
+    const v3, -0x800001
 
     goto :goto_3
 
     :goto_4
-    iget v4, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->boldIndex:I
+    iget v3, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->boldIndex:I
+
+    const/4 v13, 0x0
 
     const/4 v14, 0x1
 
-    if-eq v4, v7, :cond_5
+    if-eq v3, v4, :cond_5
 
-    aget-object v4, v2, v4
+    aget-object v3, v2, v3
 
-    invoke-virtual {v4}, Ljava/lang/String;->trim()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-static {v4}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseBooleanValue(Ljava/lang/String;)Z
+    invoke-static {v3}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseBooleanValue(Ljava/lang/String;)Z
 
-    move-result v4
+    move-result v3
 
-    if-eqz v4, :cond_5
+    if-eqz v3, :cond_5
 
-    move v4, v14
+    move v3, v13
+
+    move v13, v14
 
     goto :goto_5
 
     :cond_5
-    const/4 v4, 0x0
+    move v3, v13
 
     :goto_5
     iget v15, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->italicIndex:I
 
-    if-eq v15, v7, :cond_6
+    if-eq v15, v4, :cond_6
 
     aget-object v15, v2, v15
 
@@ -351,50 +355,50 @@
     goto :goto_6
 
     :cond_6
-    const/4 v15, 0x0
+    move v15, v14
+
+    move v14, v3
 
     :goto_6
-    iget v13, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->underlineIndex:I
+    iget v3, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->underlineIndex:I
 
-    if-eq v13, v7, :cond_7
+    if-eq v3, v4, :cond_7
 
-    aget-object v13, v2, v13
+    aget-object v3, v2, v3
 
-    invoke-virtual {v13}, Ljava/lang/String;->trim()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
 
-    move-result-object v13
+    move-result-object v3
 
-    invoke-static {v13}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseBooleanValue(Ljava/lang/String;)Z
+    invoke-static {v3}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseBooleanValue(Ljava/lang/String;)Z
 
-    move-result v13
+    move-result v3
 
-    if-eqz v13, :cond_7
-
-    move/from16 v17, v14
+    if-eqz v3, :cond_7
 
     goto :goto_7
 
     :cond_7
-    const/16 v17, 0x0
+    const/4 v15, 0x0
 
     :goto_7
-    iget v13, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->strikeoutIndex:I
+    iget v3, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->strikeoutIndex:I
 
-    if-eq v13, v7, :cond_8
+    if-eq v3, v4, :cond_8
 
-    aget-object v13, v2, v13
+    aget-object v3, v2, v3
 
-    invoke-virtual {v13}, Ljava/lang/String;->trim()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
 
-    move-result-object v13
+    move-result-object v3
 
-    invoke-static {v13}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseBooleanValue(Ljava/lang/String;)Z
+    invoke-static {v3}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseBooleanValue(Ljava/lang/String;)Z
 
-    move-result v13
+    move-result v3
 
-    if-eqz v13, :cond_8
+    if-eqz v3, :cond_8
 
-    move/from16 v16, v14
+    const/16 v16, 0x1
 
     goto :goto_8
 
@@ -404,7 +408,7 @@
     :goto_8
     iget v0, v0, Lcom/google/android/exoplayer2/text/ssa/SsaStyle$Format;->borderStyleIndex:I
 
-    if-eq v0, v7, :cond_9
+    if-eq v0, v4, :cond_9
 
     aget-object v0, v2, v0
 
@@ -414,31 +418,18 @@
 
     invoke-static {v0}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;->parseBorderStyle(Ljava/lang/String;)I
 
-    move-result v0
-
-    goto :goto_9
+    move-result v4
 
     :cond_9
-    move v0, v7
-
-    :goto_9
-    move-object v7, v3
-
-    move v13, v4
-
-    move v14, v15
-
-    move/from16 v15, v17
-
-    move/from16 v17, v0
+    move/from16 v17, v4
 
     invoke-direct/range {v7 .. v17}, Lcom/google/android/exoplayer2/text/ssa/SsaStyle;-><init>(Ljava/lang/String;ILjava/lang/Integer;Ljava/lang/Integer;FZZZZI)V
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    return-object v3
+    return-object v7
 
-    :goto_a
+    :goto_9
     new-instance v2, Ljava/lang/StringBuilder;
 
     const-string v3, "Skipping malformed \'Style:\' line: \'"
@@ -537,7 +528,7 @@
 
     const-string v1, "SsaStyle"
 
-    invoke-static {v0, p0, v1}, LA/N;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, v1}, LC/s2;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, -0x1
 
@@ -558,17 +549,20 @@
 
     const/4 v1, 0x1
 
-    if-eq p0, v1, :cond_0
+    if-eq p0, v1, :cond_1
 
     const/4 v2, -0x1
 
-    if-ne p0, v2, :cond_1
+    if-ne p0, v2, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    move v0, v1
+    return v0
 
     :cond_1
-    return v0
+    :goto_0
+    return v1
 
     :catch_0
     move-exception v1
@@ -624,7 +618,7 @@
 
     const-string v1, "SsaStyle"
 
-    invoke-static {v0, p0, v1}, LA/N;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p0, v1}, LC/s2;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     const/4 p0, -0x1
 

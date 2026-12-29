@@ -14,7 +14,7 @@
         "requestKey",
         "Landroid/os/Bundle;",
         "result",
-        "Lkf/A;",
+        "Lnf/x;",
         "setFragmentResult",
         "(Landroidx/fragment/app/Fragment;Ljava/lang/String;Landroid/os/Bundle;)V",
         "clearFragmentResult",
@@ -22,7 +22,7 @@
         "Lkotlin/Function2;",
         "listener",
         "setFragmentResultListener",
-        "(Landroidx/fragment/app/Fragment;Ljava/lang/String;Lzf/p;)V",
+        "(Landroidx/fragment/app/Fragment;Ljava/lang/String;LCf/p;)V",
         "clearFragmentResultListener",
         "fragment-ktx_release"
     }
@@ -37,10 +37,10 @@
 
 
 # direct methods
-.method public static synthetic a(Lzf/p;Ljava/lang/String;Landroid/os/Bundle;)V
+.method public static synthetic a(LCf/p;Ljava/lang/String;Landroid/os/Bundle;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Landroidx/fragment/app/FragmentKt;->setFragmentResultListener$lambda$0(Lzf/p;Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-static {p0, p1, p2}, Landroidx/fragment/app/FragmentKt;->setFragmentResultListener$lambda$0(LCf/p;Ljava/lang/String;Landroid/os/Bundle;)V
 
     return-void
 .end method
@@ -109,19 +109,19 @@
     return-void
 .end method
 
-.method public static final setFragmentResultListener(Landroidx/fragment/app/Fragment;Ljava/lang/String;Lzf/p;)V
-    .locals 3
+.method public static final setFragmentResultListener(Landroidx/fragment/app/Fragment;Ljava/lang/String;LCf/p;)V
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/fragment/app/Fragment;",
             "Ljava/lang/String;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Ljava/lang/String;",
             "-",
             "Landroid/os/Bundle;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -142,33 +142,31 @@
 
     move-result-object v0
 
-    new-instance v1, LH1/d;
+    new-instance v1, LW1/g;
 
-    const/4 v2, 0x1
-
-    invoke-direct {v1, p2, v2}, LH1/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p2}, LW1/g;-><init>(Ljava/lang/Object;)V
 
     invoke-virtual {v0, p1, p0, v1}, Landroidx/fragment/app/FragmentManager;->setFragmentResultListener(Ljava/lang/String;Landroidx/lifecycle/LifecycleOwner;Landroidx/fragment/app/FragmentResultListener;)V
 
     return-void
 .end method
 
-.method private static final setFragmentResultListener$lambda$0(Lzf/p;Ljava/lang/String;Landroid/os/Bundle;)V
+.method private static final setFragmentResultListener$lambda$0(LCf/p;Ljava/lang/String;Landroid/os/Bundle;)V
     .locals 1
 
     const-string v0, "$tmp0"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "p0"
+    const-string/jumbo v0, "p0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "p1"
+    const-string/jumbo v0, "p1"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0, p1, p2}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

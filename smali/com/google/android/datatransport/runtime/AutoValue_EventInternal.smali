@@ -143,7 +143,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_7
+    if-eqz v1, :cond_6
 
     check-cast p1, Lcom/google/android/datatransport/runtime/EventInternal;
 
@@ -323,15 +323,9 @@
 
     if-eqz p0, :cond_6
 
-    goto :goto_5
-
-    :cond_6
-    move v0, v2
-
-    :goto_5
     return v0
 
-    :cond_7
+    :cond_6
     return v2
 .end method
 

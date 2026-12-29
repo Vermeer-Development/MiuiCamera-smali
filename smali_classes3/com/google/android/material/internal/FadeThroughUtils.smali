@@ -49,7 +49,7 @@
 
     aput v1, p1, v2
 
-    goto :goto_0
+    return-void
 
     :cond_0
     aput v1, p1, v5
@@ -60,6 +60,5 @@
 
     aput p0, p1, v2
 
-    :goto_0
     return-void
 .end method

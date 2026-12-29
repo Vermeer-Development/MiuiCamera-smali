@@ -66,7 +66,7 @@
 .end method
 
 .method public onLoadCanceled(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJZ)V
-    .locals 6
+    .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -77,15 +77,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource$ManifestCallback;->this$0:Lcom/google/android/exoplayer2/source/dash/DashMediaSource;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource$ManifestCallback;->this$0:Lcom/google/android/exoplayer2/source/dash/DashMediaSource;
 
-    move-object v1, p1
-
-    move-wide v2, p2
-
-    move-wide v4, p4
-
-    invoke-virtual/range {v0 .. v5}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->onLoadCanceled(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJ)V
+    invoke-virtual/range {p0 .. p5}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->onLoadCanceled(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJ)V
 
     return-void
 .end method
@@ -102,7 +96,7 @@
 .end method
 
 .method public onLoadCompleted(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJ)V
-    .locals 6
+    .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -113,15 +107,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource$ManifestCallback;->this$0:Lcom/google/android/exoplayer2/source/dash/DashMediaSource;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource$ManifestCallback;->this$0:Lcom/google/android/exoplayer2/source/dash/DashMediaSource;
 
-    move-object v1, p1
-
-    move-wide v2, p2
-
-    move-wide v4, p4
-
-    invoke-virtual/range {v0 .. v5}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->onManifestLoadCompleted(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJ)V
+    invoke-virtual/range {p0 .. p5}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->onManifestLoadCompleted(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJ)V
 
     return-void
 .end method
@@ -140,7 +128,7 @@
 .end method
 
 .method public onLoadError(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJLjava/io/IOException;I)Lcom/google/android/exoplayer2/upstream/Loader$LoadErrorAction;
-    .locals 8
+    .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -154,19 +142,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource$ManifestCallback;->this$0:Lcom/google/android/exoplayer2/source/dash/DashMediaSource;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/source/dash/DashMediaSource$ManifestCallback;->this$0:Lcom/google/android/exoplayer2/source/dash/DashMediaSource;
 
-    move-object v1, p1
-
-    move-wide v2, p2
-
-    move-wide v4, p4
-
-    move-object v6, p6
-
-    move v7, p7
-
-    invoke-virtual/range {v0 .. v7}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->onManifestLoadError(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJLjava/io/IOException;I)Lcom/google/android/exoplayer2/upstream/Loader$LoadErrorAction;
+    invoke-virtual/range {p0 .. p7}, Lcom/google/android/exoplayer2/source/dash/DashMediaSource;->onManifestLoadError(Lcom/google/android/exoplayer2/upstream/ParsingLoadable;JJLjava/io/IOException;I)Lcom/google/android/exoplayer2/upstream/Loader$LoadErrorAction;
 
     move-result-object p0
 

@@ -58,12 +58,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -616,7 +615,7 @@
 
     if-ne p0, p1, :cond_4
 
-    move v2, v3
+    return v3
 
     :cond_4
     return v2

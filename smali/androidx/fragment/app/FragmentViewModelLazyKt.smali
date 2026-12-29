@@ -17,21 +17,21 @@
         "ownerProducer",
         "Landroidx/lifecycle/ViewModelProvider$Factory;",
         "factoryProducer",
-        "Lkf/f;",
+        "Lnf/e;",
         "viewModels",
-        "(Landroidx/fragment/app/Fragment;Lzf/a;Lzf/a;)Lkf/f;",
+        "(Landroidx/fragment/app/Fragment;LCf/a;LCf/a;)Lnf/e;",
         "Landroidx/lifecycle/viewmodel/CreationExtras;",
         "extrasProducer",
-        "(Landroidx/fragment/app/Fragment;Lzf/a;Lzf/a;Lzf/a;)Lkf/f;",
+        "(Landroidx/fragment/app/Fragment;LCf/a;LCf/a;LCf/a;)Lnf/e;",
         "activityViewModels",
-        "(Landroidx/fragment/app/Fragment;Lzf/a;)Lkf/f;",
-        "LGf/d;",
+        "(Landroidx/fragment/app/Fragment;LCf/a;)Lnf/e;",
+        "LJf/d;",
         "viewModelClass",
         "Landroidx/lifecycle/ViewModelStore;",
         "storeProducer",
         "createViewModelLazy",
-        "(Landroidx/fragment/app/Fragment;LGf/d;Lzf/a;Lzf/a;)Lkf/f;",
-        "(Landroidx/fragment/app/Fragment;LGf/d;Lzf/a;Lzf/a;Lzf/a;)Lkf/f;",
+        "(Landroidx/fragment/app/Fragment;LJf/d;LCf/a;LCf/a;)Lnf/e;",
+        "(Landroidx/fragment/app/Fragment;LJf/d;LCf/a;LCf/a;LCf/a;)Lnf/e;",
         "owner",
         "fragment-ktx_release"
     }
@@ -46,27 +46,27 @@
 
 
 # direct methods
-.method public static final synthetic access$viewModels$lambda-0(Lkf/f;)Landroidx/lifecycle/ViewModelStoreOwner;
+.method public static final synthetic access$viewModels$lambda-0(Lnf/e;)Landroidx/lifecycle/ViewModelStoreOwner;
     .locals 0
 
-    invoke-static {p0}, Landroidx/fragment/app/FragmentViewModelLazyKt;->viewModels$lambda-0(Lkf/f;)Landroidx/lifecycle/ViewModelStoreOwner;
+    invoke-static {p0}, Landroidx/fragment/app/FragmentViewModelLazyKt;->viewModels$lambda-0(Lnf/e;)Landroidx/lifecycle/ViewModelStoreOwner;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final synthetic access$viewModels$lambda-1(Lkf/f;)Landroidx/lifecycle/ViewModelStoreOwner;
+.method public static final synthetic access$viewModels$lambda-1(Lnf/e;)Landroidx/lifecycle/ViewModelStoreOwner;
     .locals 0
 
-    invoke-static {p0}, Landroidx/fragment/app/FragmentViewModelLazyKt;->viewModels$lambda-1(Lkf/f;)Landroidx/lifecycle/ViewModelStoreOwner;
+    invoke-static {p0}, Landroidx/fragment/app/FragmentViewModelLazyKt;->viewModels$lambda-1(Lnf/e;)Landroidx/lifecycle/ViewModelStoreOwner;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final activityViewModels(Landroidx/fragment/app/Fragment;Lzf/a;)Lkf/f;
+.method public static final activityViewModels(Landroidx/fragment/app/Fragment;LCf/a;)Lnf/e;
     .locals 0
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
@@ -77,11 +77,11 @@
             "Landroidx/lifecycle/ViewModel;",
             ">(",
             "Landroidx/fragment/app/Fragment;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelProvider$Factory;",
             ">;)",
-            "Lkf/f<",
+            "Lnf/e<",
             "TVM;>;"
         }
     .end annotation
@@ -98,7 +98,7 @@
     throw p0
 .end method
 
-.method public static final activityViewModels(Landroidx/fragment/app/Fragment;Lzf/a;Lzf/a;)Lkf/f;
+.method public static final activityViewModels(Landroidx/fragment/app/Fragment;LCf/a;LCf/a;)Lnf/e;
     .locals 0
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
@@ -109,15 +109,15 @@
             "Landroidx/lifecycle/ViewModel;",
             ">(",
             "Landroidx/fragment/app/Fragment;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelProvider$Factory;",
             ">;)",
-            "Lkf/f<",
+            "Lnf/e<",
             "TVM;>;"
         }
     .end annotation
@@ -134,7 +134,7 @@
     throw p0
 .end method
 
-.method public static activityViewModels$default(Landroidx/fragment/app/Fragment;Lzf/a;ILjava/lang/Object;)Lkf/f;
+.method public static activityViewModels$default(Landroidx/fragment/app/Fragment;LCf/a;ILjava/lang/Object;)Lnf/e;
     .locals 0
 
     .line 1
@@ -150,7 +150,7 @@
     throw p0
 .end method
 
-.method public static activityViewModels$default(Landroidx/fragment/app/Fragment;Lzf/a;Lzf/a;ILjava/lang/Object;)Lkf/f;
+.method public static activityViewModels$default(Landroidx/fragment/app/Fragment;LCf/a;LCf/a;ILjava/lang/Object;)Lnf/e;
     .locals 0
 
     .line 3
@@ -166,7 +166,7 @@
     throw p0
 .end method
 
-.method public static final synthetic createViewModelLazy(Landroidx/fragment/app/Fragment;LGf/d;Lzf/a;Lzf/a;)Lkf/f;
+.method public static final synthetic createViewModelLazy(Landroidx/fragment/app/Fragment;LJf/d;LCf/a;LCf/a;)Lnf/e;
     .locals 1
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
@@ -188,14 +188,14 @@
 
     invoke-direct {v0, p0}, Landroidx/fragment/app/FragmentViewModelLazyKt$createViewModelLazy$1;-><init>(Landroidx/fragment/app/Fragment;)V
 
-    invoke-static {p0, p1, p2, v0, p3}, Landroidx/fragment/app/FragmentViewModelLazyKt;->createViewModelLazy(Landroidx/fragment/app/Fragment;LGf/d;Lzf/a;Lzf/a;Lzf/a;)Lkf/f;
+    invoke-static {p0, p1, p2, v0, p3}, Landroidx/fragment/app/FragmentViewModelLazyKt;->createViewModelLazy(Landroidx/fragment/app/Fragment;LJf/d;LCf/a;LCf/a;LCf/a;)Lnf/e;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final createViewModelLazy(Landroidx/fragment/app/Fragment;LGf/d;Lzf/a;Lzf/a;Lzf/a;)Lkf/f;
+.method public static final createViewModelLazy(Landroidx/fragment/app/Fragment;LJf/d;LCf/a;LCf/a;LCf/a;)Lnf/e;
     .locals 1
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
@@ -206,21 +206,21 @@
             "Landroidx/lifecycle/ViewModel;",
             ">(",
             "Landroidx/fragment/app/Fragment;",
-            "LGf/d<",
+            "LJf/d<",
             "TVM;>;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelStore;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelProvider$Factory;",
             ">;)",
-            "Lkf/f<",
+            "Lnf/e<",
             "TVM;>;"
         }
     .end annotation
@@ -252,12 +252,12 @@
     :cond_0
     new-instance p0, Landroidx/lifecycle/ViewModelLazy;
 
-    invoke-direct {p0, p1, p2, p4, p3}, Landroidx/lifecycle/ViewModelLazy;-><init>(LGf/d;Lzf/a;Lzf/a;Lzf/a;)V
+    invoke-direct {p0, p1, p2, p4, p3}, Landroidx/lifecycle/ViewModelLazy;-><init>(LJf/d;LCf/a;LCf/a;LCf/a;)V
 
     return-object p0
 .end method
 
-.method public static synthetic createViewModelLazy$default(Landroidx/fragment/app/Fragment;LGf/d;Lzf/a;Lzf/a;ILjava/lang/Object;)Lkf/f;
+.method public static synthetic createViewModelLazy$default(Landroidx/fragment/app/Fragment;LJf/d;LCf/a;LCf/a;ILjava/lang/Object;)Lnf/e;
     .locals 0
 
     and-int/lit8 p4, p4, 0x4
@@ -268,14 +268,14 @@
 
     .line 1
     :cond_0
-    invoke-static {p0, p1, p2, p3}, Landroidx/fragment/app/FragmentViewModelLazyKt;->createViewModelLazy(Landroidx/fragment/app/Fragment;LGf/d;Lzf/a;Lzf/a;)Lkf/f;
+    invoke-static {p0, p1, p2, p3}, Landroidx/fragment/app/FragmentViewModelLazyKt;->createViewModelLazy(Landroidx/fragment/app/Fragment;LJf/d;LCf/a;LCf/a;)Lnf/e;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic createViewModelLazy$default(Landroidx/fragment/app/Fragment;LGf/d;Lzf/a;Lzf/a;Lzf/a;ILjava/lang/Object;)Lkf/f;
+.method public static synthetic createViewModelLazy$default(Landroidx/fragment/app/Fragment;LJf/d;LCf/a;LCf/a;LCf/a;ILjava/lang/Object;)Lnf/e;
     .locals 0
 
     and-int/lit8 p6, p5, 0x4
@@ -296,14 +296,14 @@
 
     .line 3
     :cond_1
-    invoke-static {p0, p1, p2, p3, p4}, Landroidx/fragment/app/FragmentViewModelLazyKt;->createViewModelLazy(Landroidx/fragment/app/Fragment;LGf/d;Lzf/a;Lzf/a;Lzf/a;)Lkf/f;
+    invoke-static {p0, p1, p2, p3, p4}, Landroidx/fragment/app/FragmentViewModelLazyKt;->createViewModelLazy(Landroidx/fragment/app/Fragment;LJf/d;LCf/a;LCf/a;LCf/a;)Lnf/e;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final viewModels(Landroidx/fragment/app/Fragment;Lzf/a;Lzf/a;)Lkf/f;
+.method public static final viewModels(Landroidx/fragment/app/Fragment;LCf/a;LCf/a;)Lnf/e;
     .locals 0
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
@@ -314,15 +314,15 @@
             "Landroidx/lifecycle/ViewModel;",
             ">(",
             "Landroidx/fragment/app/Fragment;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelStoreOwner;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelProvider$Factory;",
             ">;)",
-            "Lkf/f<",
+            "Lnf/e<",
             "TVM;>;"
         }
     .end annotation
@@ -331,18 +331,18 @@
 
     invoke-static {p0, p2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "ownerProducer"
+    const-string/jumbo p0, "ownerProducer"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    sget-object p0, Lkf/g;->c:Lkf/g;
+    sget-object p0, Lnf/f;->c:Lnf/f;
 
     new-instance p2, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$2;
 
-    invoke-direct {p2, p1}, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$2;-><init>(Lzf/a;)V
+    invoke-direct {p2, p1}, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$2;-><init>(LCf/a;)V
 
-    invoke-static {p0, p2}, LF2/a;->A(Lkf/g;Lzf/a;)Lkf/f;
+    invoke-static {p0, p2}, LG2/v;->v(Lnf/f;LCf/a;)Lnf/e;
 
     .line 2
     invoke-static {}, Lkotlin/jvm/internal/l;->m()V
@@ -352,7 +352,7 @@
     throw p0
 .end method
 
-.method public static final viewModels(Landroidx/fragment/app/Fragment;Lzf/a;Lzf/a;Lzf/a;)Lkf/f;
+.method public static final viewModels(Landroidx/fragment/app/Fragment;LCf/a;LCf/a;LCf/a;)Lnf/e;
     .locals 0
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
@@ -363,19 +363,19 @@
             "Landroidx/lifecycle/ViewModel;",
             ">(",
             "Landroidx/fragment/app/Fragment;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelStoreOwner;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelProvider$Factory;",
             ">;)",
-            "Lkf/f<",
+            "Lnf/e<",
             "TVM;>;"
         }
     .end annotation
@@ -384,18 +384,18 @@
 
     invoke-static {p0, p2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "ownerProducer"
+    const-string/jumbo p0, "ownerProducer"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 3
-    sget-object p0, Lkf/g;->c:Lkf/g;
+    sget-object p0, Lnf/f;->c:Lnf/f;
 
     new-instance p2, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$4;
 
-    invoke-direct {p2, p1}, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$4;-><init>(Lzf/a;)V
+    invoke-direct {p2, p1}, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$4;-><init>(LCf/a;)V
 
-    invoke-static {p0, p2}, LF2/a;->A(Lkf/g;Lzf/a;)Lkf/f;
+    invoke-static {p0, p2}, LG2/v;->v(Lnf/f;LCf/a;)Lnf/e;
 
     .line 4
     invoke-static {}, Lkotlin/jvm/internal/l;->m()V
@@ -405,7 +405,7 @@
     throw p0
 .end method
 
-.method public static viewModels$default(Landroidx/fragment/app/Fragment;Lzf/a;Lzf/a;ILjava/lang/Object;)Lkf/f;
+.method public static viewModels$default(Landroidx/fragment/app/Fragment;LCf/a;LCf/a;ILjava/lang/Object;)Lnf/e;
     .locals 0
 
     and-int/lit8 p2, p3, 0x1
@@ -423,18 +423,18 @@
 
     invoke-static {p0, p2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "ownerProducer"
+    const-string/jumbo p0, "ownerProducer"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 3
-    sget-object p0, Lkf/g;->c:Lkf/g;
+    sget-object p0, Lnf/f;->c:Lnf/f;
 
     new-instance p2, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$2;
 
-    invoke-direct {p2, p1}, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$2;-><init>(Lzf/a;)V
+    invoke-direct {p2, p1}, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$2;-><init>(LCf/a;)V
 
-    invoke-static {p0, p2}, LF2/a;->A(Lkf/g;Lzf/a;)Lkf/f;
+    invoke-static {p0, p2}, LG2/v;->v(Lnf/f;LCf/a;)Lnf/e;
 
     .line 4
     invoke-static {}, Lkotlin/jvm/internal/l;->m()V
@@ -444,7 +444,7 @@
     throw p0
 .end method
 
-.method public static viewModels$default(Landroidx/fragment/app/Fragment;Lzf/a;Lzf/a;Lzf/a;ILjava/lang/Object;)Lkf/f;
+.method public static viewModels$default(Landroidx/fragment/app/Fragment;LCf/a;LCf/a;LCf/a;ILjava/lang/Object;)Lnf/e;
     .locals 0
 
     and-int/lit8 p2, p4, 0x1
@@ -462,18 +462,18 @@
 
     invoke-static {p0, p2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "ownerProducer"
+    const-string/jumbo p0, "ownerProducer"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 7
-    sget-object p0, Lkf/g;->c:Lkf/g;
+    sget-object p0, Lnf/f;->c:Lnf/f;
 
     new-instance p2, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$4;
 
-    invoke-direct {p2, p1}, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$4;-><init>(Lzf/a;)V
+    invoke-direct {p2, p1}, Landroidx/fragment/app/FragmentViewModelLazyKt$viewModels$owner$4;-><init>(LCf/a;)V
 
-    invoke-static {p0, p2}, LF2/a;->A(Lkf/g;Lzf/a;)Lkf/f;
+    invoke-static {p0, p2}, LG2/v;->v(Lnf/f;LCf/a;)Lnf/e;
 
     .line 8
     invoke-static {}, Lkotlin/jvm/internal/l;->m()V
@@ -483,12 +483,12 @@
     throw p0
 .end method
 
-.method private static final viewModels$lambda-0(Lkf/f;)Landroidx/lifecycle/ViewModelStoreOwner;
+.method private static final viewModels$lambda-0(Lnf/e;)Landroidx/lifecycle/ViewModelStoreOwner;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lkf/f<",
+            "Lnf/e<",
             "+",
             "Landroidx/lifecycle/ViewModelStoreOwner;",
             ">;)",
@@ -496,7 +496,7 @@
         }
     .end annotation
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -505,12 +505,12 @@
     return-object p0
 .end method
 
-.method private static final viewModels$lambda-1(Lkf/f;)Landroidx/lifecycle/ViewModelStoreOwner;
+.method private static final viewModels$lambda-1(Lnf/e;)Landroidx/lifecycle/ViewModelStoreOwner;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lkf/f<",
+            "Lnf/e<",
             "+",
             "Landroidx/lifecycle/ViewModelStoreOwner;",
             ">;)",
@@ -518,7 +518,7 @@
         }
     .end annotation
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 

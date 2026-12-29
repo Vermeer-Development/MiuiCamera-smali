@@ -113,7 +113,7 @@
 
     invoke-interface {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/AdapterHelper$Callback;->offsetPositionsForMove(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -145,7 +145,7 @@
 
     invoke-interface {p0, v0, v1, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/AdapterHelper$Callback;->markViewHoldersUpdated(IILjava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/AdapterHelper;->mCallback:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/AdapterHelper$Callback;
@@ -156,7 +156,7 @@
 
     invoke-interface {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/AdapterHelper$Callback;->offsetPositionsForRemovingLaidOutOrNewView(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/AdapterHelper;->mCallback:Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/AdapterHelper$Callback;
@@ -167,7 +167,6 @@
 
     invoke-interface {p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/AdapterHelper$Callback;->offsetPositionsForAdd(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -186,12 +185,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -235,7 +233,7 @@
 
     if-ne p0, v1, :cond_1
 
-    move v0, v1
+    return v1
 
     :cond_1
     return v0
@@ -271,7 +269,7 @@
 
     if-ne p0, v1, :cond_1
 
-    move v0, v1
+    return v1
 
     :cond_1
     return v0
@@ -311,7 +309,7 @@
 
     if-ne p0, v1, :cond_1
 
-    move v0, v1
+    return v1
 
     :cond_1
     return v0
@@ -358,7 +356,7 @@
 
     if-ne p0, v1, :cond_1
 
-    move v0, v1
+    return v1
 
     :cond_1
     return v0
@@ -375,7 +373,7 @@
 
     const-string v1, "dispatchLayoutStep1::AdapterHelper::preProcess: mPendingUpdates.size="
 
-    invoke-static {v0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 

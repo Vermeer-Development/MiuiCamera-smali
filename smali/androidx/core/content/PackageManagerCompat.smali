@@ -93,17 +93,20 @@
     move p0, v1
 
     :goto_2
-    if-nez v4, :cond_3
+    if-nez v4, :cond_4
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_3
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_3
+
+    goto :goto_3
 
     :cond_3
-    move v1, v2
+    return v1
 
     :cond_4
-    return v1
+    :goto_3
+    return v2
 .end method
 
 .method public static getPermissionRevocationVerifierApp(Landroid/content/pm/PackageManager;)Ljava/lang/String;
@@ -127,7 +130,7 @@
 
     invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
-    const-string v1, "package"
+    const-string/jumbo v1, "package"
 
     const-string v2, "com.example"
 
@@ -306,7 +309,7 @@
 
     invoke-virtual {v0, p0}, Landroidx/concurrent/futures/ResolvableFuture;->set(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-object v0
 
     :cond_4
     invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -315,7 +318,6 @@
 
     invoke-virtual {v0, p0}, Landroidx/concurrent/futures/ResolvableFuture;->set(Ljava/lang/Object;)Z
 
-    :goto_0
     return-object v0
 
     :cond_5

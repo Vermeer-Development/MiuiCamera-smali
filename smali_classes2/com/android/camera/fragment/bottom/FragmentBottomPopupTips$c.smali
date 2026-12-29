@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->Nf(Lp2/a;Landroid/view/View;)V
+    value = Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->Nf(Lr2/a;Landroid/view/View;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,15 +18,15 @@
 
 
 # instance fields
-.field public final synthetic a:Lp2/a;
+.field public final synthetic a:Lr2/a;
 
-.field public final synthetic b:Lp2/a$b;
+.field public final synthetic b:Lr2/a$b;
 
 .field public final synthetic c:Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;Lp2/a;Lp2/a$b;)V
+.method public constructor <init>(Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;Lr2/a;Lr2/a$b;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -38,9 +38,9 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->c:Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;
 
-    iput-object p2, p0, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->a:Lp2/a;
+    iput-object p2, p0, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->a:Lr2/a;
 
-    iput-object p3, p0, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->b:Lp2/a$b;
+    iput-object p3, p0, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$c;->b:Lr2/a$b;
 
     return-void
 .end method

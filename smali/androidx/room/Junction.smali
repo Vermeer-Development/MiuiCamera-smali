@@ -29,13 +29,13 @@
     d2 = {
         "Landroidx/room/Junction;",
         "",
-        "LGf/d;",
+        "LJf/d;",
         "value",
         "",
         "parentColumn",
         "entityColumn",
         "<init>",
-        "(LGf/d;Ljava/lang/String;Ljava/lang/String;)V",
+        "(LJf/d;Ljava/lang/String;Ljava/lang/String;)V",
         "()Ljava/lang/Class;",
         "()Ljava/lang/String;",
         "room-common"

@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
@@ -134,10 +131,6 @@
 .end method
 
 .method public abstract equals(Ljava/lang/Object;)Z
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 .end method
 
 .method public abstract hashCode()I
@@ -163,9 +156,6 @@
             "Lcom/google/common/collect/Range<",
             "TC;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 

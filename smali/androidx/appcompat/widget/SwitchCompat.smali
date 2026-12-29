@@ -318,272 +318,272 @@
     invoke-static/range {v5 .. v11}, Landroidx/core/view/ViewCompat;->saveAttributeDataForStyleable(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
     .line 22
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_android_thumb:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_android_thumb:I
 
-    invoke-virtual {v3, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v3, p0}, Landroidx/appcompat/widget/TintTypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v4
+    move-result-object p0
 
-    iput-object v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mThumbDrawable:Landroid/graphics/drawable/Drawable;
+    iput-object p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mThumbDrawable:Landroid/graphics/drawable/Drawable;
 
-    if-eqz v4, :cond_0
+    if-eqz p0, :cond_0
 
     .line 23
-    invoke-virtual {v4, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
+    invoke-virtual {p0, v5}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
     .line 24
     :cond_0
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_track:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_track:I
 
-    invoke-virtual {v3, v4}, Landroidx/appcompat/widget/TintTypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v3, p0}, Landroidx/appcompat/widget/TintTypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v4
+    move-result-object p0
 
-    iput-object v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mTrackDrawable:Landroid/graphics/drawable/Drawable;
+    iput-object p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mTrackDrawable:Landroid/graphics/drawable/Drawable;
 
-    if-eqz v4, :cond_1
+    if-eqz p0, :cond_1
 
     .line 25
-    invoke-virtual {v4, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
+    invoke-virtual {p0, v5}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
     .line 26
     :cond_1
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_android_textOn:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_android_textOn:I
 
-    invoke-virtual {v3, v4}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
+    invoke-virtual {v3, p0}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
 
-    move-result-object v4
+    move-result-object p0
 
-    invoke-direct {p0, v4}, Landroidx/appcompat/widget/SwitchCompat;->setTextOnInternal(Ljava/lang/CharSequence;)V
+    invoke-direct {v5, p0}, Landroidx/appcompat/widget/SwitchCompat;->setTextOnInternal(Ljava/lang/CharSequence;)V
 
     .line 27
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_android_textOff:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_android_textOff:I
 
-    invoke-virtual {v3, v4}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
+    invoke-virtual {v3, p0}, Landroidx/appcompat/widget/TintTypedArray;->getText(I)Ljava/lang/CharSequence;
 
-    move-result-object v4
+    move-result-object p0
 
-    invoke-direct {p0, v4}, Landroidx/appcompat/widget/SwitchCompat;->setTextOffInternal(Ljava/lang/CharSequence;)V
+    invoke-direct {v5, p0}, Landroidx/appcompat/widget/SwitchCompat;->setTextOffInternal(Ljava/lang/CharSequence;)V
 
     .line 28
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_showText:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_showText:I
 
-    invoke-virtual {v3, v4, v2}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v3, p0, v2}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
 
-    move-result v4
+    move-result p0
 
-    iput-boolean v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mShowText:Z
+    iput-boolean p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mShowText:Z
 
     .line 29
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_thumbTextPadding:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_thumbTextPadding:I
 
-    invoke-virtual {v3, v4, v1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {v3, p0, v1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
 
-    move-result v4
+    move-result p0
 
-    iput v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mThumbTextPadding:I
+    iput p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mThumbTextPadding:I
 
     .line 30
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_switchMinWidth:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_switchMinWidth:I
 
-    invoke-virtual {v3, v4, v1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {v3, p0, v1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
 
-    move-result v4
+    move-result p0
 
-    iput v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mSwitchMinWidth:I
+    iput p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mSwitchMinWidth:I
 
     .line 31
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_switchPadding:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_switchPadding:I
 
-    invoke-virtual {v3, v4, v1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {v3, p0, v1}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
 
-    move-result v4
+    move-result p0
 
-    iput v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mSwitchPadding:I
+    iput p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mSwitchPadding:I
 
     .line 32
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_splitTrack:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_splitTrack:I
 
-    invoke-virtual {v3, v4, v1}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v3, p0, v1}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
 
-    move-result v4
+    move-result p0
 
-    iput-boolean v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mSplitTrack:Z
+    iput-boolean p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mSplitTrack:Z
 
     .line 33
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_thumbTint:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_thumbTint:I
 
-    invoke-virtual {v3, v4}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v3, p0}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v4
+    move-result-object p0
 
-    if-eqz v4, :cond_2
+    if-eqz p0, :cond_2
 
     .line 34
-    iput-object v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mThumbTintList:Landroid/content/res/ColorStateList;
+    iput-object p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mThumbTintList:Landroid/content/res/ColorStateList;
 
     .line 35
-    iput-boolean v2, p0, Landroidx/appcompat/widget/SwitchCompat;->mHasThumbTint:Z
+    iput-boolean v2, v5, Landroidx/appcompat/widget/SwitchCompat;->mHasThumbTint:Z
 
     .line 36
     :cond_2
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_thumbTintMode:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_thumbTintMode:I
 
-    const/4 v5, -0x1
+    const/4 p1, -0x1
 
     .line 37
-    invoke-virtual {v3, v4, v5}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
+    invoke-virtual {v3, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
 
-    move-result v4
+    move-result p0
 
     .line 38
-    invoke-static {v4, v0}, Landroidx/appcompat/widget/DrawableUtils;->parseTintMode(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
+    invoke-static {p0, v0}, Landroidx/appcompat/widget/DrawableUtils;->parseTintMode(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
 
-    move-result-object v4
+    move-result-object p0
 
     .line 39
-    iget-object v6, p0, Landroidx/appcompat/widget/SwitchCompat;->mThumbTintMode:Landroid/graphics/PorterDuff$Mode;
+    iget-object p2, v5, Landroidx/appcompat/widget/SwitchCompat;->mThumbTintMode:Landroid/graphics/PorterDuff$Mode;
 
-    if-eq v6, v4, :cond_3
+    if-eq p2, p0, :cond_3
 
     .line 40
-    iput-object v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mThumbTintMode:Landroid/graphics/PorterDuff$Mode;
+    iput-object p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mThumbTintMode:Landroid/graphics/PorterDuff$Mode;
 
     .line 41
-    iput-boolean v2, p0, Landroidx/appcompat/widget/SwitchCompat;->mHasThumbTintMode:Z
+    iput-boolean v2, v5, Landroidx/appcompat/widget/SwitchCompat;->mHasThumbTintMode:Z
 
     .line 42
     :cond_3
-    iget-boolean v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mHasThumbTint:Z
+    iget-boolean p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mHasThumbTint:Z
 
-    if-nez v4, :cond_4
+    if-nez p0, :cond_4
 
-    iget-boolean v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mHasThumbTintMode:Z
+    iget-boolean p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mHasThumbTintMode:Z
 
-    if-eqz v4, :cond_5
+    if-eqz p0, :cond_5
 
     .line 43
     :cond_4
-    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->applyThumbTint()V
+    invoke-direct {v5}, Landroidx/appcompat/widget/SwitchCompat;->applyThumbTint()V
 
     .line 44
     :cond_5
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_trackTint:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_trackTint:I
 
-    invoke-virtual {v3, v4}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v3, p0}, Landroidx/appcompat/widget/TintTypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v4
+    move-result-object p0
 
-    if-eqz v4, :cond_6
+    if-eqz p0, :cond_6
 
     .line 45
-    iput-object v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mTrackTintList:Landroid/content/res/ColorStateList;
+    iput-object p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mTrackTintList:Landroid/content/res/ColorStateList;
 
     .line 46
-    iput-boolean v2, p0, Landroidx/appcompat/widget/SwitchCompat;->mHasTrackTint:Z
+    iput-boolean v2, v5, Landroidx/appcompat/widget/SwitchCompat;->mHasTrackTint:Z
 
     .line 47
     :cond_6
-    sget v4, Landroidx/appcompat/R$styleable;->SwitchCompat_trackTintMode:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_trackTintMode:I
 
     .line 48
-    invoke-virtual {v3, v4, v5}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
+    invoke-virtual {v3, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
 
-    move-result v4
+    move-result p0
 
     .line 49
-    invoke-static {v4, v0}, Landroidx/appcompat/widget/DrawableUtils;->parseTintMode(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
+    invoke-static {p0, v0}, Landroidx/appcompat/widget/DrawableUtils;->parseTintMode(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
 
-    move-result-object v0
+    move-result-object p0
 
     .line 50
-    iget-object v4, p0, Landroidx/appcompat/widget/SwitchCompat;->mTrackTintMode:Landroid/graphics/PorterDuff$Mode;
+    iget-object p1, v5, Landroidx/appcompat/widget/SwitchCompat;->mTrackTintMode:Landroid/graphics/PorterDuff$Mode;
 
-    if-eq v4, v0, :cond_7
+    if-eq p1, p0, :cond_7
 
     .line 51
-    iput-object v0, p0, Landroidx/appcompat/widget/SwitchCompat;->mTrackTintMode:Landroid/graphics/PorterDuff$Mode;
+    iput-object p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mTrackTintMode:Landroid/graphics/PorterDuff$Mode;
 
     .line 52
-    iput-boolean v2, p0, Landroidx/appcompat/widget/SwitchCompat;->mHasTrackTintMode:Z
+    iput-boolean v2, v5, Landroidx/appcompat/widget/SwitchCompat;->mHasTrackTintMode:Z
 
     .line 53
     :cond_7
-    iget-boolean v0, p0, Landroidx/appcompat/widget/SwitchCompat;->mHasTrackTint:Z
+    iget-boolean p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mHasTrackTint:Z
 
-    if-nez v0, :cond_8
+    if-nez p0, :cond_8
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/SwitchCompat;->mHasTrackTintMode:Z
+    iget-boolean p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mHasTrackTintMode:Z
 
-    if-eqz v0, :cond_9
+    if-eqz p0, :cond_9
 
     .line 54
     :cond_8
-    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->applyTrackTint()V
+    invoke-direct {v5}, Landroidx/appcompat/widget/SwitchCompat;->applyTrackTint()V
 
     .line 55
     :cond_9
-    sget v0, Landroidx/appcompat/R$styleable;->SwitchCompat_switchTextAppearance:I
+    sget p0, Landroidx/appcompat/R$styleable;->SwitchCompat_switchTextAppearance:I
 
-    invoke-virtual {v3, v0, v1}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+    invoke-virtual {v3, p0, v1}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
 
-    move-result v0
+    move-result p0
 
-    if-eqz v0, :cond_a
+    if-eqz p0, :cond_a
 
     .line 56
-    invoke-virtual {p0, p1, v0}, Landroidx/appcompat/widget/SwitchCompat;->setSwitchTextAppearance(Landroid/content/Context;I)V
+    invoke-virtual {v5, v6, p0}, Landroidx/appcompat/widget/SwitchCompat;->setSwitchTextAppearance(Landroid/content/Context;I)V
 
     .line 57
     :cond_a
-    new-instance v0, Landroidx/appcompat/widget/AppCompatTextHelper;
+    new-instance p0, Landroidx/appcompat/widget/AppCompatTextHelper;
 
-    invoke-direct {v0, p0}, Landroidx/appcompat/widget/AppCompatTextHelper;-><init>(Landroid/widget/TextView;)V
+    invoke-direct {p0, v5}, Landroidx/appcompat/widget/AppCompatTextHelper;-><init>(Landroid/widget/TextView;)V
 
-    iput-object v0, p0, Landroidx/appcompat/widget/SwitchCompat;->mTextHelper:Landroidx/appcompat/widget/AppCompatTextHelper;
+    iput-object p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mTextHelper:Landroidx/appcompat/widget/AppCompatTextHelper;
 
     .line 58
-    invoke-virtual {v0, p2, p3}, Landroidx/appcompat/widget/AppCompatTextHelper;->loadFromAttributes(Landroid/util/AttributeSet;I)V
+    invoke-virtual {p0, v8, v10}, Landroidx/appcompat/widget/AppCompatTextHelper;->loadFromAttributes(Landroid/util/AttributeSet;I)V
 
     .line 59
     invoke-virtual {v3}, Landroidx/appcompat/widget/TintTypedArray;->recycle()V
 
     .line 60
-    invoke-static {p1}, Landroid/view/ViewConfiguration;->get(Landroid/content/Context;)Landroid/view/ViewConfiguration;
+    invoke-static {v6}, Landroid/view/ViewConfiguration;->get(Landroid/content/Context;)Landroid/view/ViewConfiguration;
 
-    move-result-object p1
+    move-result-object p0
 
     .line 61
-    invoke-virtual {p1}, Landroid/view/ViewConfiguration;->getScaledTouchSlop()I
+    invoke-virtual {p0}, Landroid/view/ViewConfiguration;->getScaledTouchSlop()I
 
-    move-result v0
+    move-result p1
 
-    iput v0, p0, Landroidx/appcompat/widget/SwitchCompat;->mTouchSlop:I
+    iput p1, v5, Landroidx/appcompat/widget/SwitchCompat;->mTouchSlop:I
 
     .line 62
-    invoke-virtual {p1}, Landroid/view/ViewConfiguration;->getScaledMinimumFlingVelocity()I
+    invoke-virtual {p0}, Landroid/view/ViewConfiguration;->getScaledMinimumFlingVelocity()I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Landroidx/appcompat/widget/SwitchCompat;->mMinFlingVelocity:I
+    iput p0, v5, Landroidx/appcompat/widget/SwitchCompat;->mMinFlingVelocity:I
 
     .line 63
-    invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Landroidx/appcompat/widget/AppCompatEmojiTextHelper;
+    invoke-direct {v5}, Landroidx/appcompat/widget/SwitchCompat;->getEmojiTextViewHelper()Landroidx/appcompat/widget/AppCompatEmojiTextHelper;
 
-    move-result-object p1
+    move-result-object p0
 
     .line 64
-    invoke-virtual {p1, p2, p3}, Landroidx/appcompat/widget/AppCompatEmojiTextHelper;->loadFromAttributes(Landroid/util/AttributeSet;I)V
+    invoke-virtual {p0, v8, v10}, Landroidx/appcompat/widget/AppCompatEmojiTextHelper;->loadFromAttributes(Landroid/util/AttributeSet;I)V
 
     .line 65
-    invoke-virtual {p0}, Landroid/view/View;->refreshDrawableState()V
+    invoke-virtual {v5}, Landroid/view/View;->refreshDrawableState()V
 
     .line 66
-    invoke-virtual {p0}, Landroid/widget/CompoundButton;->isChecked()Z
+    invoke-virtual {v5}, Landroid/widget/CompoundButton;->isChecked()Z
 
-    move-result p1
+    move-result p0
 
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/SwitchCompat;->setChecked(Z)V
+    invoke-virtual {v5, p0}, Landroidx/appcompat/widget/SwitchCompat;->setChecked(Z)V
 
     return-void
 .end method
@@ -802,19 +802,16 @@
 
     if-gez v0, :cond_0
 
-    move p0, p1
-
-    goto :goto_0
+    return p1
 
     :cond_0
     cmpl-float p1, p0, p2
 
     if-lez p1, :cond_1
 
-    move p0, p2
+    return p2
 
     :cond_1
-    :goto_0
     return p0
 .end method
 
@@ -841,7 +838,9 @@
 
     invoke-interface {v0, p1, p0}, Landroid/text/method/TransformationMethod;->getTransformation(Ljava/lang/CharSequence;Landroid/view/View;)Ljava/lang/CharSequence;
 
-    move-result-object p1
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object p1
@@ -881,12 +880,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1061,16 +1059,18 @@
 
     if-gez p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1
 .end method
 
 .method private makeLayout(Ljava/lang/CharSequence;)Landroid/text/Layout;
-    .locals 9
+    .locals 8
 
-    new-instance v8, Landroid/text/StaticLayout;
+    new-instance v0, Landroid/text/StaticLayout;
 
     iget-object v2, p0, Landroidx/appcompat/widget/SwitchCompat;->mTextPaint:Landroid/text/TextPaint;
 
@@ -1080,13 +1080,13 @@
 
     move-result p0
 
-    float-to-double v0, p0
+    float-to-double v3, p0
 
-    invoke-static {v0, v1}, Ljava/lang/Math;->ceil(D)D
+    invoke-static {v3, v4}, Ljava/lang/Math;->ceil(D)D
 
-    move-result-wide v0
+    move-result-wide v3
 
-    double-to-int p0, v0
+    double-to-int p0, v3
 
     :goto_0
     move v3, p0
@@ -1107,13 +1107,11 @@
 
     const/high16 v5, 0x3f800000    # 1.0f
 
-    move-object v0, v8
-
     move-object v1, p1
 
     invoke-direct/range {v0 .. v7}, Landroid/text/StaticLayout;-><init>(Ljava/lang/CharSequence;Landroid/text/TextPaint;ILandroid/text/Layout$Alignment;FFZ)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method private setOffStateDescriptionOnRAndAbove()V
@@ -2215,7 +2213,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     new-instance v1, Ljava/lang/StringBuilder;
@@ -2233,7 +2231,6 @@
     invoke-virtual {p1, v1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setText(Ljava/lang/CharSequence;)V
 
     :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -2924,7 +2921,7 @@
 
     invoke-direct {p0, p1}, Landroidx/appcompat/widget/SwitchCompat;->animateThumbToCheckedState(Z)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     invoke-direct {p0}, Landroidx/appcompat/widget/SwitchCompat;->cancelPositionAnimator()V
@@ -2941,7 +2938,6 @@
     :goto_1
     invoke-virtual {p0, p1}, Landroidx/appcompat/widget/SwitchCompat;->setThumbPosition(F)V
 
-    :goto_2
     return-void
 .end method
 
@@ -3296,7 +3292,7 @@
     :cond_3
     invoke-virtual {p0, v0}, Landroid/graphics/Paint;->setTextSkewX(F)V
 
-    goto :goto_2
+    return-void
 
     .line 7
     :cond_4
@@ -3312,7 +3308,6 @@
     .line 9
     invoke-virtual {p0, p1}, Landroidx/appcompat/widget/SwitchCompat;->setSwitchTypeface(Landroid/graphics/Typeface;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -3566,12 +3561,11 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method

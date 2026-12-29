@@ -157,20 +157,32 @@
     return-void
 .end method
 
-.method public static synthetic access$000(Lcom/google/common/util/concurrent/JdkFutureAdapters$ListenableFutureAdapter;)Ljava/util/concurrent/Future;
+.method public static synthetic a(Lcom/google/common/util/concurrent/JdkFutureAdapters$ListenableFutureAdapter;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/google/common/util/concurrent/JdkFutureAdapters$ListenableFutureAdapter;->delegate:Ljava/util/concurrent/Future;
+    invoke-direct {p0}, Lcom/google/common/util/concurrent/JdkFutureAdapters$ListenableFutureAdapter;->lambda$addListener$0()V
 
-    return-object p0
+    return-void
 .end method
 
-.method public static synthetic access$100(Lcom/google/common/util/concurrent/JdkFutureAdapters$ListenableFutureAdapter;)Lcom/google/common/util/concurrent/ExecutionList;
-    .locals 0
+.method private synthetic lambda$addListener$0()V
+    .locals 1
 
+    :try_start_0
+    iget-object v0, p0, Lcom/google/common/util/concurrent/JdkFutureAdapters$ListenableFutureAdapter;->delegate:Ljava/util/concurrent/Future;
+
+    invoke-static {v0}, Lcom/google/common/util/concurrent/Uninterruptibles;->getUninterruptibly(Ljava/util/concurrent/Future;)Ljava/lang/Object;
+    :try_end_0
+    .catch Ljava/util/concurrent/ExecutionException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Error; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
     iget-object p0, p0, Lcom/google/common/util/concurrent/JdkFutureAdapters$ListenableFutureAdapter;->executionList:Lcom/google/common/util/concurrent/ExecutionList;
 
-    return-object p0
+    invoke-virtual {p0}, Lcom/google/common/util/concurrent/ExecutionList;->execute()V
+
+    return-void
 .end method
 
 
@@ -211,9 +223,9 @@
     :cond_0
     iget-object p1, p0, Lcom/google/common/util/concurrent/JdkFutureAdapters$ListenableFutureAdapter;->adapterExecutor:Ljava/util/concurrent/Executor;
 
-    new-instance p2, Lcom/google/common/util/concurrent/JdkFutureAdapters$ListenableFutureAdapter$1;
+    new-instance p2, Lcom/google/common/util/concurrent/s;
 
-    invoke-direct {p2, p0}, Lcom/google/common/util/concurrent/JdkFutureAdapters$ListenableFutureAdapter$1;-><init>(Lcom/google/common/util/concurrent/JdkFutureAdapters$ListenableFutureAdapter;)V
+    invoke-direct {p2, p0}, Lcom/google/common/util/concurrent/s;-><init>(Lcom/google/common/util/concurrent/JdkFutureAdapters$ListenableFutureAdapter;)V
 
     invoke-interface {p1, p2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 

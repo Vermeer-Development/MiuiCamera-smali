@@ -15,9 +15,9 @@
         "\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u001a\u000f\u0010\u0001\u001a\u00020\u0000H\u0000\u00a2\u0006\u0004\u0008\u0001\u0010\u0002*\n\u0010\u0004\"\u00020\u00032\u00020\u0003\u00a8\u0006\u0005"
     }
     d2 = {
-        "LSg/B;",
+        "LVg/B;",
         "ioDispatcher",
-        "()LSg/B;",
+        "()LVg/B;",
         "Ljava/io/IOException;",
         "IOException",
         "datastore-core_release"
@@ -33,12 +33,12 @@
 
 
 # direct methods
-.method public static final ioDispatcher()LSg/B;
+.method public static final ioDispatcher()LVg/B;
     .locals 1
 
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    sget-object v0, LZg/b;->a:LZg/b;
+    sget-object v0, Ldh/b;->a:Ldh/b;
 
     return-object v0
 .end method

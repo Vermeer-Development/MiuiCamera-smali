@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/i1;
+.implements LX3/i1;
 
 
 # annotations
@@ -39,9 +39,9 @@
 
     iget-object p0, p0, Lcom/android/camera/module/Camera2Module$e;->a:Lcom/android/camera/module/Camera2Module;
 
-    iget-object p0, p0, Lcom/android/camera/module/Camera2Module;->mHdrManager:Ly3/a;
+    iget-object p0, p0, Lcom/android/camera/module/Camera2Module;->mHdrManager:LA3/c;
 
-    iget-boolean p0, p0, Ly3/a;->h:Z
+    iget-boolean p0, p0, LA3/c;->h:Z
 
     return p0
 .end method
@@ -53,27 +53,27 @@
 
     iget-object p0, p0, Lcom/android/camera/module/Camera2Module$e;->a:Lcom/android/camera/module/Camera2Module;
 
-    iget-object p1, p0, Lcom/android/camera/module/Camera2Module;->mAiSceneMgr:Lv3/b;
+    iget-object p1, p0, Lcom/android/camera/module/Camera2Module;->mAiSceneMgr:Lx3/b;
 
     const/4 v0, 0x0
 
-    iput v0, p1, Lv3/b;->b:I
+    iput v0, p1, Lx3/b;->b:I
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mFlashAsdManager:Ls3/g;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mFlashAsdManager:Lu3/h;
 
-    check-cast p0, Lw3/a;
+    check-cast p0, Ly3/a;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     sget-object p1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v0, Lhd/c;
+    new-instance v0, Lcom/uber/rxdogtag/t;
 
-    const/4 v1, 0x5
+    const/16 v1, 0xc
 
-    invoke-direct {v0, p0, v1}, Lhd/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lcom/uber/rxdogtag/t;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {p1, v0}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p1, v0}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_0
     return-void
@@ -82,11 +82,11 @@
 .method public final registerProtocol()V
     .locals 2
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/i1;
+    const-class v1, LX3/i1;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -94,11 +94,11 @@
 .method public final unRegisterProtocol()V
     .locals 2
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/i1;
+    const-class v1, LX3/i1;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method

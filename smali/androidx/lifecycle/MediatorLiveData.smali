@@ -135,7 +135,7 @@
     :goto_0
     if-eqz p1, :cond_2
 
-    return-void
+    goto :goto_1
 
     :cond_2
     invoke-virtual {p0}, Landroidx/lifecycle/LiveData;->hasActiveObservers()Z
@@ -147,6 +147,7 @@
     invoke-virtual {v0}, Landroidx/lifecycle/MediatorLiveData$Source;->plug()V
 
     :cond_3
+    :goto_1
     return-void
 
     :cond_4

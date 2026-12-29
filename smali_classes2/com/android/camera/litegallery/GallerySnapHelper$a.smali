@@ -36,7 +36,7 @@
 
     const/16 p0, 0x9
 
-    invoke-static {p0}, Ls0/b;->g(I)Landroid/graphics/Rect;
+    invoke-static {p0}, Lu0/b;->g(I)Landroid/graphics/Rect;
 
     move-result-object p0
 
@@ -56,7 +56,7 @@
 
     const-string v0, "calculateSpeedPerPixel speedPerPixel: "
 
-    invoke-static {v0, p1}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v0
 
@@ -78,7 +78,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
@@ -115,12 +115,13 @@
 
     if-lez p0, :cond_1
 
-    new-instance v0, Lij/g;
+    new-instance v0, Lmj/g;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     invoke-virtual {p3, p2, p1, p0, v0}, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller$Action;->update(IIILandroid/view/animation/Interpolator;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method

@@ -225,7 +225,7 @@
 .end method
 
 .method public onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 9
+    .locals 10
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Landroid/os/RemoteException;
@@ -417,17 +417,23 @@
     return v1
 
     :pswitch_8
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->abortInvitation(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->abortInvitation(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -438,17 +444,23 @@
     return v1
 
     :pswitch_9
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->acceptInvitation(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->acceptInvitation(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -459,17 +471,23 @@
     return v1
 
     :pswitch_a
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->inviteConnection(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->inviteConnection(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -480,17 +498,23 @@
     return v1
 
     :pswitch_b
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->clientRejectConnection(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->clientRejectConnection(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -501,17 +525,23 @@
     return v1
 
     :pswitch_c
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->clientAcceptConnection(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->clientAcceptConnection(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -522,17 +552,23 @@
     return v1
 
     :pswitch_d
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->disconnectService(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->disconnectService(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -543,20 +579,32 @@
     return v1
 
     :pswitch_e
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readLong()J
 
-    move-result-wide p1
+    move-result-wide p0
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->stopSap(J)V
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->stopSap(J)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     return v1
 
     :pswitch_f
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
@@ -572,9 +620,9 @@
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result p1
+    move-result p0
 
-    if-eqz p1, :cond_0
+    if-eqz p0, :cond_0
 
     move v6, v1
 
@@ -586,13 +634,11 @@
     :goto_0
     invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-static {p1}, Lcom/xiaomi/mi_connect_service/IApStateCallback$Stub;->asInterface(Landroid/os/IBinder;)Lcom/xiaomi/mi_connect_service/IApStateCallback;
+    invoke-static {p0}, Lcom/xiaomi/mi_connect_service/IApStateCallback$Stub;->asInterface(Landroid/os/IBinder;)Lcom/xiaomi/mi_connect_service/IApStateCallback;
 
     move-result-object v7
-
-    move-object v2, p0
 
     invoke-interface/range {v2 .. v7}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startSap(Ljava/lang/String;Ljava/lang/String;IZLcom/xiaomi/mi_connect_service/IApStateCallback;)J
 
@@ -605,17 +651,23 @@
     return v1
 
     :pswitch_10
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-static {p1}, Lcom/xiaomi/mi_connect_service/ISoundBoxWhiteNameCallBack$Stub;->asInterface(Landroid/os/IBinder;)Lcom/xiaomi/mi_connect_service/ISoundBoxWhiteNameCallBack;
+    invoke-static {p0}, Lcom/xiaomi/mi_connect_service/ISoundBoxWhiteNameCallBack$Stub;->asInterface(Landroid/os/IBinder;)Lcom/xiaomi/mi_connect_service/ISoundBoxWhiteNameCallBack;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-interface {p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->registerSoundBoxWhiteName(Lcom/xiaomi/mi_connect_service/ISoundBoxWhiteNameCallBack;)I
+    invoke-interface {v2, p0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->registerSoundBoxWhiteName(Lcom/xiaomi/mi_connect_service/ISoundBoxWhiteNameCallBack;)I
 
     move-result p0
 
@@ -626,25 +678,31 @@
     return v1
 
     :pswitch_11
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result p1
+    move-result p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
-    move-result-object p4
+    move-result-object p1
 
-    invoke-static {p4}, Lcom/xiaomi/mi_connect_service/IDeviceScannerCallback$Stub;->asInterface(Landroid/os/IBinder;)Lcom/xiaomi/mi_connect_service/IDeviceScannerCallback;
+    invoke-static {p1}, Lcom/xiaomi/mi_connect_service/IDeviceScannerCallback$Stub;->asInterface(Landroid/os/IBinder;)Lcom/xiaomi/mi_connect_service/IDeviceScannerCallback;
 
-    move-result-object p4
+    move-result-object p1
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object p2
 
-    invoke-interface {p0, p1, p4, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startScannerList(ILcom/xiaomi/mi_connect_service/IDeviceScannerCallback;Ljava/lang/String;)I
+    invoke-interface {v2, p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startScannerList(ILcom/xiaomi/mi_connect_service/IDeviceScannerCallback;Ljava/lang/String;)I
 
     move-result p0
 
@@ -655,17 +713,23 @@
     return v1
 
     :pswitch_12
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->stopAdvertisingIDM(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->stopAdvertisingIDM(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -676,17 +740,23 @@
     return v1
 
     :pswitch_13
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->stopDiscoveryIDM(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->stopDiscoveryIDM(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -697,9 +767,15 @@
     return v1
 
     :pswitch_14
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
 
-    invoke-interface {p0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->deviceInfoIDM()[B
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-interface {v2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->deviceInfoIDM()[B
 
     move-result-object p0
 
@@ -710,7 +786,13 @@
     return v1
 
     :pswitch_15
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
@@ -736,8 +818,6 @@
 
     move-result-object v8
 
-    move-object v2, p0
-
     invoke-interface/range {v2 .. v8}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startDiscoveryV2(I[BIII[I)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
@@ -745,13 +825,19 @@
     return v1
 
     :pswitch_16
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-interface {p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->unregisterProc(Ljava/lang/String;)I
+    invoke-interface {v2, p0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->unregisterProc(Ljava/lang/String;)I
 
     move-result p0
 
@@ -762,17 +848,23 @@
     return v1
 
     :pswitch_17
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->event(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->event(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -783,17 +875,23 @@
     return v1
 
     :pswitch_18
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->connectServiceStatusResponse(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->connectServiceStatusResponse(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -804,17 +902,23 @@
     return v1
 
     :pswitch_19
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->response(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->response(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -825,17 +929,23 @@
     return v1
 
     :pswitch_1a
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startAdvertisingIDM(Ljava/lang/String;[B)Ljava/lang/String;
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startAdvertisingIDM(Ljava/lang/String;[B)Ljava/lang/String;
 
     move-result-object p0
 
@@ -846,15 +956,21 @@
     return v1
 
     :pswitch_1b
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p4
+    move-result-object p1
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
@@ -864,7 +980,7 @@
 
     move-result-object p2
 
-    invoke-interface {p0, p1, p4, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->registerProc(Ljava/lang/String;[BLcom/xiaomi/mi_connect_service/IIDMServiceProcCallback;)I
+    invoke-interface {v2, p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->registerProc(Ljava/lang/String;[BLcom/xiaomi/mi_connect_service/IIDMServiceProcCallback;)I
 
     move-result p0
 
@@ -875,17 +991,23 @@
     return v1
 
     :pswitch_1c
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->connectService(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->connectService(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -896,13 +1018,19 @@
     return v1
 
     :pswitch_1d
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-interface {p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->unregisterIDMClient(Ljava/lang/String;)I
+    invoke-interface {v2, p0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->unregisterIDMClient(Ljava/lang/String;)I
 
     move-result p0
 
@@ -913,17 +1041,23 @@
     return v1
 
     :pswitch_1e
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->setEventCallback(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->setEventCallback(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -934,17 +1068,23 @@
     return v1
 
     :pswitch_1f
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startDiscoveryIDM(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startDiscoveryIDM(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -955,17 +1095,23 @@
     return v1
 
     :pswitch_20
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->request(Ljava/lang/String;[B)[B
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->request(Ljava/lang/String;[B)[B
 
     move-result-object p0
 
@@ -976,15 +1122,21 @@
     return v1
 
     :pswitch_21
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p4
+    move-result-object p1
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
@@ -994,7 +1146,7 @@
 
     move-result-object p2
 
-    invoke-interface {p0, p1, p4, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->registerIDMClient(Ljava/lang/String;[BLcom/xiaomi/mi_connect_service/IIDMClientCallback;)Ljava/lang/String;
+    invoke-interface {v2, p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->registerIDMClient(Ljava/lang/String;[BLcom/xiaomi/mi_connect_service/IIDMClientCallback;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1005,17 +1157,23 @@
     return v1
 
     :pswitch_22
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->destroyConnection(Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->destroyConnection(Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -1026,15 +1184,21 @@
     return v1
 
     :pswitch_23
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
-    move-result-object p4
+    move-result-object p1
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
@@ -1044,7 +1208,7 @@
 
     move-result-object p2
 
-    invoke-interface {p0, p1, p4, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->createConnection(Ljava/lang/String;[BLcom/xiaomi/mi_connect_service/IConnectionCallback;)I
+    invoke-interface {v2, p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->createConnection(Ljava/lang/String;[BLcom/xiaomi/mi_connect_service/IConnectionCallback;)I
 
     move-result p0
 
@@ -1055,19 +1219,25 @@
     return v1
 
     :pswitch_24
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result p1
+    move-result p0
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object p1
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object p4
-
-    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
@@ -1077,7 +1247,7 @@
 
     move-result-object p2
 
-    invoke-interface {p0, p1, p4, v0, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->subscribe(ILjava/lang/String;Ljava/lang/String;Lcom/xiaomi/mi_connect_service/IDpsMessageListener;)I
+    invoke-interface {v2, p0, p1, p4, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->subscribe(ILjava/lang/String;Ljava/lang/String;Lcom/xiaomi/mi_connect_service/IDpsMessageListener;)I
 
     move-result p0
 
@@ -1088,25 +1258,31 @@
     return v1
 
     :pswitch_25
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result p1
+    move-result p0
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
+    move-result-object p1
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
     move-result-object p4
 
-    invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    move-result-object v0
-
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
     move-result-object p2
 
-    invoke-interface {p0, p1, p4, v0, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->publish(ILjava/lang/String;Ljava/lang/String;[B)I
+    invoke-interface {v2, p0, p1, p4, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->publish(ILjava/lang/String;Ljava/lang/String;[B)I
 
     move-result p0
 
@@ -1117,15 +1293,21 @@
     return v1
 
     :pswitch_26
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result p1
+    move-result p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
-    move-result-object p4
+    move-result-object p1
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
@@ -1135,7 +1317,7 @@
 
     move-result-object p2
 
-    invoke-interface {p0, p1, p4, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->setIPCDataCallback(ILjava/lang/String;Lcom/xiaomi/mi_connect_service/IIPCDataCallback;)I
+    invoke-interface {v2, p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->setIPCDataCallback(ILjava/lang/String;Lcom/xiaomi/mi_connect_service/IIPCDataCallback;)I
 
     move-result p0
 
@@ -1146,9 +1328,15 @@
     return v1
 
     :pswitch_27
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
 
-    invoke-interface {p0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->getIdHash()[B
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-interface {v2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->getIdHash()[B
 
     move-result-object p0
 
@@ -1159,24 +1347,40 @@
     return v1
 
     :pswitch_28
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result p1
 
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
-    move-result p2
-
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->destroy(II)V
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->destroy(II)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     return v1
 
     :pswitch_29
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
@@ -1186,22 +1390,28 @@
 
     move-result p4
 
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
-    move-result v0
-
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
     move-result-object p2
 
-    invoke-interface {p0, p1, p4, v0, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->sendPayload(III[B)V
+    invoke-interface {v2, p0, p1, p4, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->sendPayload(III[B)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     return v1
 
     :pswitch_2a
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
@@ -1209,20 +1419,26 @@
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result p4
-
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
     move-result p2
 
-    invoke-interface {p0, p1, p4, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->disconnectFromEndPoint(III)V
+    invoke-interface {v2, p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->disconnectFromEndPoint(III)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     return v1
 
     :pswitch_2b
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
@@ -1230,20 +1446,26 @@
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result p4
-
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
     move-result p2
 
-    invoke-interface {p0, p1, p4, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->rejectConnection(III)V
+    invoke-interface {v2, p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->rejectConnection(III)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     return v1
 
     :pswitch_2c
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
@@ -1252,10 +1474,6 @@
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result p4
-
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
-    move-result v2
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
@@ -1266,37 +1484,49 @@
     move v0, v1
 
     :cond_1
-    invoke-interface {p0, p1, p4, v2, v0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->acceptConnection(IIIZ)V
+    invoke-interface {v2, p0, p1, p4, v0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->acceptConnection(IIIZ)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     return v1
 
     :pswitch_2d
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result p1
 
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
-    move-result p4
-
     invoke-virtual {p2}, Landroid/os/Parcel;->createByteArray()[B
 
     move-result-object p2
 
-    invoke-interface {p0, p1, p4, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->requestConnection(II[B)V
+    invoke-interface {v2, p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->requestConnection(II[B)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     return v1
 
     :pswitch_2e
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
 
-    invoke-interface {p0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->getServiceApiVersion()I
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-interface {v2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->getServiceApiVersion()I
 
     move-result p0
 
@@ -1307,20 +1537,32 @@
     return v1
 
     :pswitch_2f
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result p1
+    move-result p0
 
-    invoke-interface {p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->stopDiscovery(I)V
+    invoke-interface {v2, p0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->stopDiscovery(I)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     return v1
 
     :pswitch_30
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
@@ -1342,8 +1584,6 @@
 
     move-result v7
 
-    move-object v2, p0
-
     invoke-interface/range {v2 .. v7}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startDiscovery(I[BIII)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
@@ -1351,20 +1591,32 @@
     return v1
 
     :pswitch_31
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result p1
+    move-result p0
 
-    invoke-interface {p0, p1}, Lcom/xiaomi/mi_connect_service/IMiConnect;->stopAdvertising(I)V
+    invoke-interface {v2, p0}, Lcom/xiaomi/mi_connect_service/IMiConnect;->stopAdvertising(I)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     return v1
 
     :pswitch_32
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
@@ -1386,8 +1638,6 @@
 
     move-result-object v7
 
-    move-object v2, p0
-
     invoke-interface/range {v2 .. v7}, Lcom/xiaomi/mi_connect_service/IMiConnect;->startAdvertising(I[BII[B)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
@@ -1395,15 +1645,21 @@
     return v1
 
     :pswitch_33
-    invoke-virtual {p2, v2}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+    move-object v9, v2
+
+    move-object v2, p0
+
+    move-object p0, v9
+
+    invoke-virtual {p2, p0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+
+    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
+
+    move-result p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
     move-result p1
-
-    invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
-
-    move-result p4
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
 
@@ -1413,16 +1669,20 @@
 
     move-result-object p2
 
-    invoke-interface {p0, p1, p4, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->setCallback(IILcom/xiaomi/mi_connect_service/IMiConnectCallback;)V
+    invoke-interface {v2, p0, p1, p2}, Lcom/xiaomi/mi_connect_service/IMiConnect;->setCallback(IILcom/xiaomi/mi_connect_service/IMiConnectCallback;)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 
     return v1
 
     :cond_2
-    invoke-virtual {p3, v2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    move-object p0, v2
+
+    invoke-virtual {p3, p0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
     return v1
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1

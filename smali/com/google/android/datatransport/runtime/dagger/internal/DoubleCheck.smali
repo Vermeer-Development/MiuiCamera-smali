@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljf/a;
+.implements Lmf/a;
 .implements Lcom/google/android/datatransport/runtime/dagger/Lazy;
 
 
@@ -14,7 +14,7 @@
         "Ljava/lang/Object;",
         ">",
         "Ljava/lang/Object;",
-        "Ljf/a<",
+        "Lmf/a<",
         "TT;>;",
         "Lcom/google/android/datatransport/runtime/dagger/Lazy<",
         "TT;>;"
@@ -31,10 +31,10 @@
 # instance fields
 .field private volatile instance:Ljava/lang/Object;
 
-.field private volatile provider:Ljf/a;
+.field private volatile provider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "TT;>;"
         }
     .end annotation
@@ -54,12 +54,12 @@
     return-void
 .end method
 
-.method private constructor <init>(Ljf/a;)V
+.method private constructor <init>(Lmf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "TT;>;)V"
         }
     .end annotation
@@ -70,17 +70,17 @@
 
     iput-object v0, p0, Lcom/google/android/datatransport/runtime/dagger/internal/DoubleCheck;->instance:Ljava/lang/Object;
 
-    iput-object p1, p0, Lcom/google/android/datatransport/runtime/dagger/internal/DoubleCheck;->provider:Ljf/a;
+    iput-object p1, p0, Lcom/google/android/datatransport/runtime/dagger/internal/DoubleCheck;->provider:Lmf/a;
 
     return-void
 .end method
 
-.method public static lazy(Ljf/a;)Lcom/google/android/datatransport/runtime/dagger/Lazy;
+.method public static lazy(Lmf/a;)Lcom/google/android/datatransport/runtime/dagger/Lazy;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<P::",
-            "Ljf/a<",
+            "Lmf/a<",
             "TT;>;T:",
             "Ljava/lang/Object;",
             ">(TP;)",
@@ -104,23 +104,23 @@
 
     move-result-object p0
 
-    check-cast p0, Ljf/a;
+    check-cast p0, Lmf/a;
 
-    invoke-direct {v0, p0}, Lcom/google/android/datatransport/runtime/dagger/internal/DoubleCheck;-><init>(Ljf/a;)V
+    invoke-direct {v0, p0}, Lcom/google/android/datatransport/runtime/dagger/internal/DoubleCheck;-><init>(Lmf/a;)V
 
     return-object v0
 .end method
 
-.method public static provider(Ljf/a;)Ljf/a;
+.method public static provider(Lmf/a;)Lmf/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<P::",
-            "Ljf/a<",
+            "Lmf/a<",
             "TT;>;T:",
             "Ljava/lang/Object;",
             ">(TP;)",
-            "Ljf/a<",
+            "Lmf/a<",
             "TT;>;"
         }
     .end annotation
@@ -136,7 +136,7 @@
     :cond_0
     new-instance v0, Lcom/google/android/datatransport/runtime/dagger/internal/DoubleCheck;
 
-    invoke-direct {v0, p0}, Lcom/google/android/datatransport/runtime/dagger/internal/DoubleCheck;-><init>(Ljf/a;)V
+    invoke-direct {v0, p0}, Lcom/google/android/datatransport/runtime/dagger/internal/DoubleCheck;-><init>(Lmf/a;)V
 
     return-object v0
 .end method
@@ -150,7 +150,7 @@
 
     if-ne p0, p1, :cond_0
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     new-instance v0, Ljava/lang/IllegalStateException;
@@ -182,7 +182,6 @@
     throw v0
 
     :cond_1
-    :goto_0
     return-object p1
 .end method
 
@@ -209,9 +208,9 @@
 
     if-ne v0, v1, :cond_0
 
-    iget-object v0, p0, Lcom/google/android/datatransport/runtime/dagger/internal/DoubleCheck;->provider:Ljf/a;
+    iget-object v0, p0, Lcom/google/android/datatransport/runtime/dagger/internal/DoubleCheck;->provider:Lmf/a;
 
-    invoke-interface {v0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v0
 
@@ -225,7 +224,7 @@
 
     const/4 v1, 0x0
 
-    iput-object v1, p0, Lcom/google/android/datatransport/runtime/dagger/internal/DoubleCheck;->provider:Ljf/a;
+    iput-object v1, p0, Lcom/google/android/datatransport/runtime/dagger/internal/DoubleCheck;->provider:Lmf/a;
 
     goto :goto_0
 
@@ -238,7 +237,7 @@
     :goto_0
     monitor-exit p0
 
-    goto :goto_2
+    return-object v0
 
     :goto_1
     monitor-exit p0
@@ -248,6 +247,5 @@
     throw v0
 
     :cond_1
-    :goto_2
     return-object v0
 .end method

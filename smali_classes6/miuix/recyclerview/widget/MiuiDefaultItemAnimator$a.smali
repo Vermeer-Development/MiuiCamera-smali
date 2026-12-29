@@ -44,7 +44,7 @@
 
 # virtual methods
 .method public final run()V
-    .locals 11
+    .locals 10
 
     iget-object v0, p0, Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator$a;->a:Ljava/util/ArrayList;
 
@@ -68,8 +68,6 @@
     check-cast v2, Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator$g;
 
     iget-object v5, v2, Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator$g;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
-
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     iget-object v7, v5, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
@@ -125,13 +123,11 @@
 
     move-result-object v2
 
-    new-instance v10, LPi/a;
+    new-instance v3, LTi/a;
 
-    move-object v3, v10
+    invoke-direct/range {v3 .. v9}, LTi/a;-><init>(Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILandroid/view/View;ILandroid/view/ViewPropertyAnimator;)V
 
-    invoke-direct/range {v3 .. v9}, LPi/a;-><init>(Lmiuix/recyclerview/widget/MiuiDefaultItemAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILandroid/view/View;ILandroid/view/ViewPropertyAnimator;)V
-
-    invoke-virtual {v2, v10}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {v2, v3}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
     move-result-object v2
 

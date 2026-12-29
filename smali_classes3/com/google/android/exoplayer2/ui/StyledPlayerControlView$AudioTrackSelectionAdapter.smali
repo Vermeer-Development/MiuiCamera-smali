@@ -246,7 +246,7 @@
 
     invoke-virtual {p1, v2, p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$SettingsAdapter;->setSubTextAtPosition(ILjava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$AudioTrackSelectionAdapter;->hasSelectionOverride(Lcom/google/android/exoplayer2/trackselection/TrackSelectionParameters;)Z
@@ -275,7 +275,7 @@
 
     invoke-virtual {p1, v2, p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$SettingsAdapter;->setSubTextAtPosition(ILjava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     const/4 v0, 0x0
@@ -309,7 +309,7 @@
 
     invoke-virtual {p0, v2, p1}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$SettingsAdapter;->setSubTextAtPosition(ILjava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     add-int/lit8 v0, v0, 0x1
@@ -317,7 +317,6 @@
     goto :goto_0
 
     :cond_3
-    :goto_1
     return-void
 .end method
 

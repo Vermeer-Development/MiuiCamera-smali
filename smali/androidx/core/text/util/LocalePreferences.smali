@@ -104,12 +104,11 @@
 
     const-string p0, "h23"
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "h12"
 
-    :goto_0
     return-object p0
 .end method
 
@@ -260,16 +259,15 @@
 
     if-eqz p1, :cond_0
 
-    goto :goto_0
+    return-object p1
 
     .line 6
     :cond_0
     invoke-static {p0}, Landroidx/core/text/util/LocalePreferences;->getBaseFirstDayOfWeek(Ljava/util/Locale;)Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
-    :goto_0
-    return-object p1
+    return-object p0
 .end method
 
 .method public static getFirstDayOfWeek(Z)Ljava/lang/String;
@@ -421,12 +419,11 @@
 
     aget-object p0, v0, p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, ""
 
-    :goto_0
     return-object p0
 .end method
 
@@ -447,12 +444,11 @@
 
     const-string p0, "fahrenhe"
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "celsius"
 
-    :goto_0
     return-object p0
 .end method
 

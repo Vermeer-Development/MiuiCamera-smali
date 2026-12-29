@@ -20,16 +20,16 @@
     d2 = {
         "Landroidx/room/AmbiguousColumnResolver$Match;",
         "",
-        "LFf/d;",
+        "LIf/d;",
         "resultRange",
         "",
         "",
         "resultIndices",
         "<init>",
-        "(LFf/d;Ljava/util/List;)V",
-        "LFf/d;",
+        "(LIf/d;Ljava/util/List;)V",
+        "LIf/d;",
         "getResultRange",
-        "()LFf/d;",
+        "()LIf/d;",
         "Ljava/util/List;",
         "getResultIndices",
         "()Ljava/util/List;",
@@ -56,16 +56,16 @@
     .end annotation
 .end field
 
-.field private final resultRange:LFf/d;
+.field private final resultRange:LIf/d;
 
 
 # direct methods
-.method public constructor <init>(LFf/d;Ljava/util/List;)V
+.method public constructor <init>(LIf/d;Ljava/util/List;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LFf/d;",
+            "LIf/d;",
             "Ljava/util/List<",
             "Ljava/lang/Integer;",
             ">;)V"
@@ -82,7 +82,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/room/AmbiguousColumnResolver$Match;->resultRange:LFf/d;
+    iput-object p1, p0, Landroidx/room/AmbiguousColumnResolver$Match;->resultRange:LIf/d;
 
     iput-object p2, p0, Landroidx/room/AmbiguousColumnResolver$Match;->resultIndices:Ljava/util/List;
 
@@ -107,10 +107,10 @@
     return-object p0
 .end method
 
-.method public final getResultRange()LFf/d;
+.method public final getResultRange()LIf/d;
     .locals 0
 
-    iget-object p0, p0, Landroidx/room/AmbiguousColumnResolver$Match;->resultRange:LFf/d;
+    iget-object p0, p0, Landroidx/room/AmbiguousColumnResolver$Match;->resultRange:LIf/d;
 
     return-object p0
 .end method

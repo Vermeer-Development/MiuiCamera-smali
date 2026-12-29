@@ -42,7 +42,7 @@
 
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_1
 
     invoke-static {}, Lcom/iqiyi/android/qigsaw/core/splitload/SplitLoadManagerService;->getInstance()Lcom/iqiyi/android/qigsaw/core/splitload/SplitLoadManager;
 
@@ -56,14 +56,8 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
-
-    :cond_1
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_2
+    :cond_1
     return v1
 .end method

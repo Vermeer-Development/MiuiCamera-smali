@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LS3/j;
+.implements LU3/j;
 .implements Landroid/view/View$OnTouchListener;
 .implements Landroid/view/View$OnClickListener;
 
@@ -17,7 +17,7 @@
 
 
 # static fields
-.field public static k0:[I
+.field public static j0:[I
 
 
 # instance fields
@@ -41,9 +41,11 @@
 
 .field public final c:Landroid/graphics/PointF;
 
+.field public c0:Landroid/view/View;
+
 .field public final d:[I
 
-.field public d0:Landroid/view/View;
+.field public d0:Z
 
 .field public e:I
 
@@ -55,19 +57,17 @@
 
 .field public g:Landroid/text/Layout;
 
-.field public g0:Z
+.field public g0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
 
-.field public h:LE2/f;
+.field public h:LG2/e;
 
-.field public h0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
+.field public h0:Z
 
 .field public i:Landroid/widget/LinearLayout;
 
-.field public i0:Z
+.field public i0:I
 
 .field public j:Lio/reactivex/disposables/Disposable;
-
-.field public j0:I
 
 .field public k:Lio/reactivex/disposables/Disposable;
 
@@ -81,7 +81,7 @@
 
 .field public p:Landroid/widget/ImageView;
 
-.field public q:Lcom/android/camera/fragment/videoprompter/b;
+.field public q:Lcom/android/camera/fragment/videoprompter/a;
 
 .field public r:Landroid/text/SpannableStringBuilder;
 
@@ -128,31 +128,31 @@
 
     const/4 v1, 0x1
 
-    iput-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e0:Z
+    iput-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d0:Z
 
     sget-object v1, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;->a:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
 
-    iput-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
+    iput-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
 
-    iput-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:Z
+    iput-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h0:Z
 
-    iput v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:I
+    iput v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:I
 
     return-void
 .end method
 
-.method public static Df(Ljava/lang/String;Ljava/lang/String;)V
+.method public static Ef(Ljava/lang/String;Ljava/lang/String;)V
     .locals 3
 
-    new-instance v0, LUb/h;
+    new-instance v0, LWb/h;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const-string v1, "key_common"
 
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v1, LUb/f;
+    new-instance v1, LWb/f;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -160,42 +160,42 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v1, v0, LUb/h;->b:LUb/f;
+    iput-object v1, v0, LWb/h;->b:LWb/f;
 
     const-string v1, "attr_in_recording"
 
-    invoke-virtual {v0, p1, v1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v0, p1, v1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p1, LH4/d;
+    new-instance p1, LJ4/d;
 
     const-string v1, "click"
 
     const/4 v2, 0x0
 
-    invoke-direct {p1, p0, v2, v1, v2}, LH4/d;-><init>(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p1, p0, v2, v1, v2}, LJ4/d;-><init>(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v0, p1}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {v0, p1}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {v0}, LUb/h;->d()V
+    invoke-virtual {v0}, LWb/h;->d()V
 
     return-void
 .end method
 
-.method public static synthetic Wc(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;I)V
+.method public static synthetic id(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;I)V
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d:[I
@@ -204,7 +204,7 @@
 
     aput p1, v0, v1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Kf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Lf()V
 
     const/4 v2, 0x1
 
@@ -261,18 +261,117 @@
 
     invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iput-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->M:Z
 
-    :goto_0
     return-void
 .end method
 
 
 # virtual methods
-.method public final Ce(ZZ)V
+.method public final Bf()V
+    .locals 4
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "onChangeTextSizeAfter: mIsPlayingText ="
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-boolean v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    new-array v3, v2, [Ljava/lang/Object;
+
+    invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f:Landroid/widget/TextView;
+
+    new-instance v1, LC3/L0;
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, p0, v3}, LC3/L0;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
+    iput-boolean v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Z:Z
+
+    return-void
+.end method
+
+.method public final Df()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j:Lio/reactivex/disposables/Disposable;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->isDisposed()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j:Lio/reactivex/disposables/Disposable;
+
+    invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->dispose()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j:Lio/reactivex/disposables/Disposable;
+
+    :cond_0
+    return-void
+.end method
+
+.method public final Di(I)V
+    .locals 3
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string v1, "onTextSpeedChanged: textSpeed = "
+
+    invoke-static {v1, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const/4 v2, 0x0
+
+    new-array v2, v2, [Ljava/lang/Object;
+
+    invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iput p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e:I
+
+    iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->yd()V
+
+    return-void
+
+    :cond_0
+    const/4 p1, 0x1
+
+    invoke-virtual {p0, p1, p1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ge(ZZ)V
+
+    return-void
+.end method
+
+.method public final Ge(ZZ)V
     .locals 1
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->o:Lcom/airbnb/lottie/LottieAnimationView;
@@ -315,7 +414,7 @@
 
     iget-object p2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->o:Lcom/airbnb/lottie/LottieAnimationView;
 
-    const v0, 0x7f080753
+    const v0, 0x7f080754
 
     invoke-virtual {p2, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
 
@@ -329,7 +428,7 @@
 
     move-result-object p2
 
-    const v0, 0x7f14080b
+    const v0, 0x7f1408d5
 
     invoke-virtual {p2, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -337,9 +436,9 @@
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Fe()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Je()V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->o:Lcom/airbnb/lottie/LottieAnimationView;
@@ -348,7 +447,7 @@
 
     move-result-object p2
 
-    const v0, 0x7f1411e8
+    const v0, 0x7f141379
 
     invoke-virtual {p2, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -356,74 +455,59 @@
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Cf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Df()V
 
-    :goto_2
     return-void
 .end method
 
-.method public final Cf()V
+.method public final Gf(Z)V
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j:Lio/reactivex/disposables/Disposable;
-
-    if-eqz v0, :cond_0
-
-    invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->isDisposed()Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j:Lio/reactivex/disposables/Disposable;
-
-    invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->dispose()V
-
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j:Lio/reactivex/disposables/Disposable;
-
-    :cond_0
-    return-void
-.end method
-
-.method public final Ci(I)V
-    .locals 3
-
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v1, "onTextSpeedChanged: textSpeed = "
-
-    invoke-static {p1, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    const/4 v2, 0x0
-
-    new-array v2, v2, [Ljava/lang/Object;
-
-    invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iput p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e:I
-
-    iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
+    iput-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->y:Z
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->vd()V
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->p:Landroid/widget/ImageView;
 
-    goto :goto_0
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setAlpha(F)V
+
+    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->p:Landroid/widget/ImageView;
+
+    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setColorFilter(I)V
+
+    return-void
 
     :cond_0
-    const/4 p1, 0x1
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->p:Landroid/widget/ImageView;
 
-    invoke-virtual {p0, p1, p1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ce(ZZ)V
+    const v0, 0x3f333333    # 0.7f
 
-    :goto_0
+    invoke-virtual {p1, v0}, Landroid/view/View;->setAlpha(F)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->p:Landroid/widget/ImageView;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    const v0, 0x7f060b0e
+
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getColor(I)I
+
+    move-result p0
+
+    invoke-virtual {p1, p0}, Landroid/widget/ImageView;->setColorFilter(I)V
+
     return-void
 .end method
 
-.method public final Fe()V
+.method public final Je()V
     .locals 3
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -431,7 +515,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Cf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Df()V
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->M:Z
 
@@ -446,9 +530,9 @@
     iput-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->M:Z
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Kf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Lf()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->oe()I
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->se()I
 
     move-result v0
 
@@ -484,11 +568,11 @@
 
     move-result-object v0
 
-    new-instance v1, LE2/e;
+    new-instance v1, LC/Y;
 
-    const/4 v2, 0x0
+    const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2}, LE2/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/Y;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
@@ -499,55 +583,7 @@
     return-void
 .end method
 
-.method public final Ff(Z)V
-    .locals 1
-
-    iput-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->y:Z
-
-    if-eqz p1, :cond_0
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->p:Landroid/widget/ImageView;
-
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->setAlpha(F)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->p:Landroid/widget/ImageView;
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result p1
-
-    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setColorFilter(I)V
-
-    goto :goto_0
-
-    :cond_0
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->p:Landroid/widget/ImageView;
-
-    const v0, 0x3f333333    # 0.7f
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->setAlpha(F)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->p:Landroid/widget/ImageView;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object p0
-
-    const v0, 0x7f060b0e
-
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getColor(I)I
-
-    move-result p0
-
-    invoke-virtual {p1, p0}, Landroid/widget/ImageView;->setColorFilter(I)V
-
-    :goto_0
-    return-void
-.end method
-
-.method public final K6()V
+.method public final L6()V
     .locals 3
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -580,20 +616,34 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Cf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Df()V
 
     :cond_0
     return-void
 .end method
 
-.method public final Kf()V
+.method public final L8(F)V
+    .locals 2
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f:Landroid/widget/TextView;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1, p1}, Landroid/widget/TextView;->setTextSize(IF)V
+
+    iput-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Q:Z
+
+    return-void
+.end method
+
+.method public final Lf()V
     .locals 6
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Q:Z
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
@@ -622,7 +672,7 @@
 
     move-result-object v2
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->oe()I
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->se()I
 
     move-result v3
 
@@ -719,7 +769,7 @@
     :cond_4
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d:[I
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->oe()I
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->se()I
 
     move-result v1
 
@@ -734,6 +784,7 @@
     iput v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->t:I
 
     :cond_5
+    :goto_1
     return-void
 .end method
 
@@ -787,7 +838,7 @@
     :try_end_0
     .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -801,7 +852,6 @@
     invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -837,7 +887,7 @@
 
     move-result-object p1
 
-    new-instance p2, Lij/g;
+    new-instance p2, Lmj/g;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
@@ -854,7 +904,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setClickable(Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     if-eqz p1, :cond_2
@@ -872,25 +922,10 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setClickable(Z)V
 
-    :goto_1
     return-void
 .end method
 
-.method public final P8(F)V
-    .locals 2
-
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f:Landroid/widget/TextView;
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, v1, p1}, Landroid/widget/TextView;->setTextSize(IF)V
-
-    iput-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Q:Z
-
-    return-void
-.end method
-
-.method public final Pd()V
+.method public final Rd()V
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
@@ -903,13 +938,13 @@
 
     invoke-virtual {v0, v1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->setAnimating(Z)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->re()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ve()V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
 
-    invoke-virtual {v0}, Lcom/android/camera/fragment/videoprompter/b;->c()V
+    invoke-virtual {v0}, Lcom/android/camera/fragment/videoprompter/a;->c()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->fe()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->je()V
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
@@ -931,15 +966,15 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->re()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ve()V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
+    iget-object v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
     move-result v3
 
-    invoke-virtual {v2, v3}, Lcom/android/camera/fragment/videoprompter/b;->a(I)Landroid/graphics/Rect;
+    invoke-virtual {v2, v3}, Lcom/android/camera/fragment/videoprompter/a;->a(I)Landroid/graphics/Rect;
 
     move-result-object v2
 
@@ -957,12 +992,12 @@
 
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->d(Landroid/graphics/Rect;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
@@ -970,7 +1005,7 @@
 
     const-string v2, ""
 
-    invoke-virtual {v0, v1, v2}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v1, v2}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -982,27 +1017,26 @@
 
     invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->d(Landroid/graphics/Rect;Z)V
 
-    :goto_0
     return-void
 .end method
 
-.method public final Te()V
+.method public final Xe()V
     .locals 1
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v0}, Lcom/android/camera/data/data/A;->h0(I)Z
+    invoke-static {v0}, Lcom/android/camera/data/data/z;->h0(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     sget-object v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;->b:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
+    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
 
@@ -1010,13 +1044,90 @@
 
     const/4 v0, 0x1
 
-    invoke-virtual {p0, v0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ce(ZZ)V
+    invoke-virtual {p0, v0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ge(ZZ)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
-.method public final Ug(Z)V
+.method public final a8(Z)V
+    .locals 4
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
+
+    sget-object v1, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;->b:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
+
+    const/4 v2, 0x0
+
+    if-eq v0, v1, :cond_0
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
+
+    if-eqz v0, :cond_0
+
+    xor-int/lit8 v0, p1, 0x1
+
+    invoke-virtual {p0, v2, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ge(ZZ)V
+
+    :cond_0
+    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Gf(Z)V
+
+    sget-object v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:[I
+
+    const/16 v3, 0x8
+
+    aput v3, v0, v2
+
+    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
+
+    if-eq p0, v1, :cond_1
+
+    sget-object v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;->c:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
+
+    if-ne p0, v0, :cond_2
+
+    :cond_1
+    const/4 v2, 0x1
+
+    :cond_2
+    if-eqz p1, :cond_3
+
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, LC3/d;
+
+    const/4 v0, 0x1
+
+    invoke-direct {p1, v2, v0}, LC3/d;-><init>(ZI)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+
+    :cond_3
+    sget-object p0, LU3/g$a;->a:LU3/g;
+
+    const-class p1, LU3/i;
+
+    invoke-virtual {p0, p1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, LC3/V;
+
+    const/4 v0, 0x1
+
+    invoke-direct {p1, v2, v0}, LC3/V;-><init>(ZI)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final fh(Z)V
     .locals 9
 
     const/4 v0, 0x0
@@ -1070,7 +1181,7 @@
 
     if-eqz p1, :cond_4
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->uf(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->wf(Z)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
@@ -1260,7 +1371,7 @@
 
     move-result-object v0
 
-    const v2, 0x7f1411ea
+    const v2, 0x7f14137b
 
     invoke-virtual {v0, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -1270,7 +1381,7 @@
 
     const-string p1, "prompter_expand"
 
-    invoke-static {p1}, LG4/a;->i(Ljava/lang/String;)V
+    invoke-static {p1}, LI4/a;->i(Ljava/lang/String;)V
 
     goto/16 :goto_5
 
@@ -1279,7 +1390,7 @@
 
     if-eqz p1, :cond_5
 
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ce(ZZ)V
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ge(ZZ)V
 
     :cond_5
     iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
@@ -1347,11 +1458,11 @@
 
     move-result-object v6
 
-    new-instance v7, LE2/i;
+    new-instance v7, LG2/h;
 
     check-cast v3, Landroid/widget/ScrollView;
 
-    invoke-direct {v7, v3}, LE2/i;-><init>(Landroid/widget/ScrollView;)V
+    invoke-direct {v7, v3}, LG2/h;-><init>(Landroid/widget/ScrollView;)V
 
     new-array v3, v1, [Lmiuix/animation/listener/TransitionListener;
 
@@ -1390,7 +1501,7 @@
 
     move-result-object v0
 
-    const v2, 0x7f1411e7
+    const v2, 0x7f141378
 
     invoke-virtual {v0, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -1400,7 +1511,7 @@
 
     const-string p1, "prompter_shrink"
 
-    invoke-static {p1}, LG4/a;->i(Ljava/lang/String;)V
+    invoke-static {p1}, LI4/a;->i(Ljava/lang/String;)V
 
     :goto_5
     iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->C:Z
@@ -1414,87 +1525,10 @@
     return-void
 .end method
 
-.method public final e8(Z)V
-    .locals 4
-
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
-
-    sget-object v1, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;->b:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
-
-    const/4 v2, 0x0
-
-    if-eq v0, v1, :cond_0
-
-    iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
-
-    if-eqz v0, :cond_0
-
-    xor-int/lit8 v0, p1, 0x1
-
-    invoke-virtual {p0, v2, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ce(ZZ)V
-
-    :cond_0
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ff(Z)V
-
-    sget-object v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k0:[I
-
-    const/16 v3, 0x8
-
-    aput v3, v0, v2
-
-    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
-
-    if-eq p0, v1, :cond_1
-
-    sget-object v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;->c:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
-
-    if-ne p0, v0, :cond_2
-
-    :cond_1
-    const/4 v2, 0x1
-
-    :cond_2
-    if-eqz p1, :cond_3
-
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, LA3/k;
-
-    const/4 v0, 0x3
-
-    invoke-direct {p1, v2, v0}, LA3/k;-><init>(ZI)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    goto :goto_0
-
-    :cond_3
-    sget-object p0, LS3/g$a;->a:LS3/g;
-
-    const-class p1, LS3/i;
-
-    invoke-virtual {p0, p1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, LA3/w;
-
-    const/4 v0, 0x2
-
-    invoke-direct {p1, v2, v0}, LA3/w;-><init>(ZI)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    :goto_0
-    return-void
-.end method
-
-.method public final f3()Ljava/lang/String;
+.method public final g3()Ljava/lang/String;
     .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
+    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
 
     invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
 
@@ -1523,46 +1557,6 @@
     return-object p0
 .end method
 
-.method public final fe()V
-    .locals 3
-
-    invoke-static {}, Ls0/b;->U()Z
-
-    move-result v0
-
-    sget-object v1, Lcom/android/camera/fragment/videoprompter/b$b;->b:Lcom/android/camera/fragment/videoprompter/b$b;
-
-    if-nez v0, :cond_0
-
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-static {v0}, Lcom/android/camera/data/data/A;->O(I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    const v2, 0x7f0714e8
-
-    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v0
-
-    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->w9(Lcom/android/camera/fragment/videoprompter/b$b;I)V
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->z8(Lcom/android/camera/fragment/videoprompter/b$b;)V
-
-    :goto_0
-    return-void
-.end method
-
 .method public final getFragmentId()I
     .locals 0
 
@@ -1589,8 +1583,56 @@
     return-object p0
 .end method
 
+.method public final i4(I)V
+    .locals 3
+
+    iget v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:I
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:I
+
+    iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->y:Z
+
+    if-eqz p1, :cond_0
+
+    const/4 p1, 0x1
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a8(Z)V
+
+    :cond_0
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
+
+    if-eqz p1, :cond_1
+
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+
+    move-result p1
+
+    const/16 v0, 0x8
+
+    if-eq p1, v0, :cond_1
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p1, v0, v1, v2}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->x(ILandroid/graphics/Rect;Z)V
+
+    :cond_1
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->uf()V
+
+    return-void
+.end method
+
 .method public final initView(Landroid/view/View;)V
-    .locals 12
+    .locals 11
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -1609,104 +1651,100 @@
 
     const/4 v0, 0x1
 
-    const/4 v1, 0x2
+    const/4 v1, 0x7
 
-    const/4 v2, 0x0
+    const/4 v2, 0x6
 
-    const/4 v3, 0x7
-
-    const/4 v4, 0x6
+    const/4 v3, 0x0
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
-    sget-boolean v5, LG7/b;->i:Z
+    sget-boolean v4, LI7/c;->i:Z
 
-    sget-object v5, LG7/b$b;->a:LG7/b;
+    sget-object v4, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
-    move-result v6
+    move-result v5
 
-    iput-boolean v6, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g0:Z
+    iput-boolean v5, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f0:Z
 
-    sget-object v6, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k0:[I
+    sget-object v5, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:[I
 
-    if-nez v6, :cond_1
+    if-nez v5, :cond_1
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
-    move-result v6
+    move-result v5
 
-    if-eqz v6, :cond_0
+    if-eqz v5, :cond_0
 
-    new-array v3, v4, [I
+    new-array v1, v2, [I
 
-    fill-array-data v3, :array_0
+    fill-array-data v1, :array_0
 
-    sput-object v3, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k0:[I
+    sput-object v1, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:[I
 
     goto :goto_0
 
     :cond_0
-    new-array v3, v3, [I
+    new-array v1, v1, [I
 
-    fill-array-data v3, :array_1
+    fill-array-data v1, :array_1
 
-    sput-object v3, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k0:[I
+    sput-object v1, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:[I
 
     :cond_1
     :goto_0
-    move-object v3, p1
+    move-object v1, p1
 
-    check-cast v3, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
+    check-cast v1, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
-    iput-object v3, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
+    iput-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->re()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ve()V
 
-    iget-object v4, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
+    iget-object v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
-    move-result v6
+    move-result v5
 
-    invoke-virtual {v4, v6}, Lcom/android/camera/fragment/videoprompter/b;->a(I)Landroid/graphics/Rect;
+    invoke-virtual {v2, v5}, Lcom/android/camera/fragment/videoprompter/a;->a(I)Landroid/graphics/Rect;
 
-    move-result-object v4
+    move-result-object v2
 
-    iput-object v4, v3, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->o:Landroid/graphics/Rect;
+    iput-object v2, v1, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->o:Landroid/graphics/Rect;
 
-    new-instance v3, Landroid/text/style/TextAppearanceSpan;
+    new-instance v5, Landroid/text/style/TextAppearanceSpan;
 
-    const-string v4, "sans-serif-medium"
+    const-string v1, "sans-serif-medium"
 
-    invoke-static {v4, v0}, Landroid/graphics/Typeface;->create(Ljava/lang/String;I)Landroid/graphics/Typeface;
+    invoke-static {v1, v0}, Landroid/graphics/Typeface;->create(Ljava/lang/String;I)Landroid/graphics/Typeface;
 
     move-result-object v0
 
     invoke-virtual {v0}, Landroid/graphics/Typeface;->getStyle()I
 
-    move-result v8
+    move-result v7
 
     const/4 v0, -0x1
 
     invoke-static {v0}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
 
-    move-result-object v10
+    move-result-object v9
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
-    const/4 v9, 0x0
+    const/4 v8, 0x0
 
-    const/4 v11, 0x0
+    const/4 v10, 0x0
 
-    move-object v6, v3
+    invoke-direct/range {v5 .. v10}, Landroid/text/style/TextAppearanceSpan;-><init>(Ljava/lang/String;IILandroid/content/res/ColorStateList;Landroid/content/res/ColorStateList;)V
 
-    invoke-direct/range {v6 .. v11}, Landroid/text/style/TextAppearanceSpan;-><init>(Ljava/lang/String;IILandroid/content/res/ColorStateList;Landroid/content/res/ColorStateList;)V
-
-    iput-object v3, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->s:Landroid/text/style/TextAppearanceSpan;
+    iput-object v5, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->s:Landroid/text/style/TextAppearanceSpan;
 
     const v0, 0x7f0b0981
 
@@ -1718,113 +1756,113 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f:Landroid/widget/TextView;
 
-    new-instance v3, LE2/f;
+    new-instance v1, LG2/e;
 
-    invoke-direct {v3, p0}, LE2/f;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;)V
+    invoke-direct {v1, p0}, LG2/e;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;)V
 
-    iput-object v3, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h:LE2/f;
+    iput-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h:LG2/e;
 
-    new-instance v3, LE2/h;
+    new-instance v1, LG2/g;
 
-    invoke-direct {v3, p0}, LE2/h;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;)V
+    invoke-direct {v1, p0}, LG2/g;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;)V
 
-    invoke-virtual {v0, v3}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+    invoke-virtual {v0, v1}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f:Landroid/widget/TextView;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    move-result-object v3
+    move-result-object v1
 
-    const-class v4, Lf0/m0;
+    const-class v2, Lh0/s0;
 
-    invoke-virtual {v3, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v1
 
-    check-cast v3, Lf0/m0;
+    check-cast v1, Lh0/s0;
 
-    iget v3, v3, Lf0/m0;->b:F
+    iget v1, v1, Lh0/s0;->b:F
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v5
+
+    const v6, 0x7f0714b2
+
+    invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v5
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
-    const v7, 0x7f0714b2
+    const v7, 0x7f0714b1
 
     invoke-virtual {v6, v7}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v6
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    int-to-float v5, v5
 
-    move-result-object v7
+    cmpl-float v7, v5, v1
 
-    const v8, 0x7f0714b1
+    if-lez v7, :cond_2
 
-    invoke-virtual {v7, v8}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    move-result v7
+    move-result-object v1
 
-    int-to-float v6, v6
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    cmpl-float v8, v6, v3
+    move-result-object v1
 
-    if-lez v8, :cond_2
+    check-cast v1, Lh0/s0;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v3
-
-    invoke-virtual {v3, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Lf0/m0;
-
-    iput v6, v3, Lf0/m0;->b:F
+    iput v5, v1, Lh0/s0;->b:F
 
     :goto_1
-    move v3, v6
+    move v1, v5
 
     goto :goto_2
 
     :cond_2
-    int-to-float v6, v7
+    int-to-float v5, v6
 
-    cmpg-float v7, v6, v3
+    cmpg-float v6, v5, v1
 
-    if-gez v7, :cond_3
+    if-gez v6, :cond_3
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    move-result-object v3
+    move-result-object v1
 
-    invoke-virtual {v3, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v1
 
-    check-cast v3, Lf0/m0;
+    check-cast v1, Lh0/s0;
 
-    iput v6, v3, Lf0/m0;->b:F
+    iput v5, v1, Lh0/s0;->b:F
 
     goto :goto_1
 
     :cond_3
     :goto_2
-    invoke-virtual {v0, v2, v3}, Landroid/widget/TextView;->setTextSize(IF)V
+    invoke-virtual {v0, v3, v1}, Landroid/widget/TextView;->setTextSize(IF)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    check-cast v0, Lf0/m0;
+    invoke-virtual {v0, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    iget v0, v0, Lf0/m0;->c:I
+    move-result-object v0
+
+    check-cast v0, Lh0/s0;
+
+    iget v0, v0, Lh0/s0;->c:I
 
     iput v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e:I
 
@@ -1852,34 +1890,34 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
-    const/high16 v3, -0x40800000    # -1.0f
+    const/high16 v1, -0x40800000    # -1.0f
 
     if-eqz v0, :cond_4
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->b:Landroid/widget/ScrollView;
 
-    invoke-virtual {v0, v3}, Landroid/view/View;->setScaleX(F)V
+    invoke-virtual {v0, v1}, Landroid/view/View;->setScaleX(F)V
 
     :cond_4
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->b:Landroid/widget/ScrollView;
 
-    new-instance v4, LE2/c;
+    new-instance v2, LG2/c;
 
-    invoke-direct {v4, p0}, LE2/c;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;)V
+    invoke-direct {v2, p0}, LG2/c;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;)V
 
-    invoke-virtual {v0, v4}, Landroid/view/View;->setOnScrollChangeListener(Landroid/view/View$OnScrollChangeListener;)V
+    invoke-virtual {v0, v2}, Landroid/view/View;->setOnScrollChangeListener(Landroid/view/View$OnScrollChangeListener;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->b:Landroid/widget/ScrollView;
 
-    new-instance v4, LE2/d;
+    new-instance v2, LG2/d;
 
-    invoke-direct {v4, p0}, LE2/d;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;)V
+    invoke-direct {v2, p0, v3}, LG2/d;-><init>(Ljava/lang/Object;I)V
 
-    invoke-virtual {v0, v4}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
+    invoke-virtual {v0, v2}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
     const v0, 0x7f0b01ae
 
@@ -1903,11 +1941,11 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
 
-    sget-object v4, LA/t2;->f:LA/t2;
+    sget-object v2, LC/a2;->f:LC/a2;
 
-    iget-boolean v4, v4, LA/t2;->d:Z
+    iget-boolean v2, v2, LC/a2;->d:Z
 
-    if-eqz v4, :cond_5
+    if-eqz v2, :cond_5
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -1921,7 +1959,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -1929,21 +1967,23 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-virtual {v0, v3}, Landroid/view/View;->setScaleX(F)V
+    invoke-virtual {v0, v1}, Landroid/view/View;->setScaleX(F)V
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v3, LA3/a0;
+    new-instance v1, LC/l;
 
-    invoke-direct {v3, p0, v1}, LA3/a0;-><init>(Ljava/lang/Object;I)V
+    const/4 v2, 0x5
 
-    invoke-virtual {v0, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-direct {v1, p0, v2}, LC/l;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
-    iget-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:Z
+    iget-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h0:Z
 
     invoke-virtual {v0, v1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->setNeedReversal(Z)V
 
@@ -1982,7 +2022,7 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->p:Landroid/widget/ImageView;
 
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ff(Z)V
+    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Gf(Z)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->p:Landroid/widget/ImageView;
 
@@ -2012,9 +2052,9 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
-    iget-object p1, v5, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p1, v4, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->q6()Z
+    invoke-virtual {p1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->s6()Z
 
     move-result p1
 
@@ -2024,23 +2064,29 @@
 
     move-result p1
 
-    if-nez p1, :cond_8
+    if-nez p1, :cond_9
 
     :cond_7
     invoke-static {}, Lcom/android/camera/data/data/j;->v0()Z
 
     move-result p1
 
-    if-nez p1, :cond_8
+    if-nez p1, :cond_9
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->J()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->J()Z
 
     move-result p1
 
-    if-eqz p1, :cond_9
+    if-eqz p1, :cond_8
+
+    goto :goto_4
 
     :cond_8
-    sget-object p1, Lcom/android/camera/fragment/videoprompter/b$b;->a:Lcom/android/camera/fragment/videoprompter/b$b;
+    return-void
+
+    :cond_9
+    :goto_4
+    sget-object p1, Lcom/android/camera/fragment/videoprompter/a$b;->a:Lcom/android/camera/fragment/videoprompter/a$b;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -2056,12 +2102,9 @@
 
     move-result v0
 
-    invoke-virtual {p0, p1, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->w9(Lcom/android/camera/fragment/videoprompter/b$b;I)V
+    invoke-virtual {p0, p1, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->r9(Lcom/android/camera/fragment/videoprompter/a$b;I)V
 
-    :cond_9
     return-void
-
-    nop
 
     :array_0
     .array-data 4
@@ -2085,23 +2128,62 @@
     .end array-data
 .end method
 
-.method public final jf()V
+.method public final je()V
+    .locals 3
+
+    invoke-static {}, Lu0/b;->U()Z
+
+    move-result v0
+
+    sget-object v1, Lcom/android/camera/fragment/videoprompter/a$b;->b:Lcom/android/camera/fragment/videoprompter/a$b;
+
+    if-nez v0, :cond_0
+
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-static {v0}, Lcom/android/camera/data/data/z;->O(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    const v2, 0x7f0714e8
+
+    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->r9(Lcom/android/camera/fragment/videoprompter/a$b;I)V
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->u8(Lcom/android/camera/fragment/videoprompter/a$b;)V
+
+    return-void
+.end method
+
+.method public final lf()V
     .locals 2
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v0}, Lcom/android/camera/data/data/A;->h0(I)Z
+    invoke-static {v0}, Lcom/android/camera/data/data/z;->h0(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     sget-object v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;->c:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
+    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
 
@@ -2111,68 +2193,21 @@
 
     const/4 v1, 0x1
 
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ce(ZZ)V
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ge(ZZ)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
-.method public final k4(I)V
-    .locals 3
-
-    iget v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:I
-
-    or-int/2addr p1, v0
-
-    iput p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:I
-
-    iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->y:Z
-
-    if-eqz p1, :cond_0
-
-    const/4 p1, 0x1
-
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e8(Z)V
-
-    :cond_0
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
-
-    if-eqz p1, :cond_1
-
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
-
-    move-result p1
-
-    const/16 v0, 0x8
-
-    if-eq p1, v0, :cond_1
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x0
-
-    invoke-virtual {p1, v0, v1, v2}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->x(ILandroid/graphics/Rect;Z)V
-
-    :cond_1
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->sf()V
-
-    return-void
-.end method
-
-.method public final l1()V
+.method public final m1()V
     .locals 4
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->re()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ve()V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
 
-    iget-object v0, v0, Lcom/android/camera/fragment/videoprompter/b;->a:Ljava/util/EnumMap;
+    iget-object v0, v0, Lcom/android/camera/fragment/videoprompter/a;->a:Ljava/util/EnumMap;
 
     invoke-interface {v0}, Ljava/util/Map;->isEmpty()Z
 
@@ -2186,15 +2221,15 @@
 
     if-nez v1, :cond_2
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->re()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ve()V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
+    iget-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
     move-result v2
 
-    invoke-virtual {v1, v2}, Lcom/android/camera/fragment/videoprompter/b;->a(I)Landroid/graphics/Rect;
+    invoke-virtual {v1, v2}, Lcom/android/camera/fragment/videoprompter/a;->a(I)Landroid/graphics/Rect;
 
     move-result-object v1
 
@@ -2303,152 +2338,6 @@
     return-void
 .end method
 
-.method public final l5()V
-    .locals 4
-
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-static {v0}, Lcom/android/camera/data/data/A;->h0(I)Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    sget-object v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;->b:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
-
-    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
-
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->l:Landroid/widget/ImageView;
-
-    const/16 v1, 0x8
-
-    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v2
-
-    const v3, 0x7f1411ea
-
-    invoke-virtual {v2, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Nf(ZZ)V
-
-    iget-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
-
-    if-nez v1, :cond_1
-
-    invoke-virtual {p0, v0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ce(ZZ)V
-
-    :cond_1
-    return-void
-.end method
-
-.method public final me()V
-    .locals 3
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isPadOrFoldingPhone"
-        type = 0x0
-    .end annotation
-
-    invoke-static {}, Ls0/b;->P()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
-
-    iget-object v0, v0, Lcom/android/camera/fragment/videoprompter/b;->a:Ljava/util/EnumMap;
-
-    invoke-interface {v0}, Ljava/util/Map;->isEmpty()Z
-
-    move-result v1
-
-    sget-object v2, Lcom/android/camera/fragment/videoprompter/b$b;->c:Lcom/android/camera/fragment/videoprompter/b$b;
-
-    if-eqz v1, :cond_0
-
-    const/4 v0, 0x0
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {v0, v2}, Ljava/util/EnumMap;->containsKey(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    :goto_0
-    if-eqz v0, :cond_1
-
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->z8(Lcom/android/camera/fragment/videoprompter/b$b;)V
-
-    goto :goto_1
-
-    :cond_1
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Le0/o;->K()Z
-
-    move-result v1
-
-    invoke-static {v0, v1}, Lcom/android/camera/data/data/j;->W(IZ)LA/Q3;
-
-    move-result-object v0
-
-    iget-boolean v1, v0, LA/Q3;->a:Z
-
-    if-eqz v1, :cond_2
-
-    iget-boolean v0, v0, LA/Q3;->b:Z
-
-    if-nez v0, :cond_2
-
-    invoke-static {}, Lcom/android/camera/data/data/j;->k1()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    const v1, 0x7f0714c0
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v0
-
-    invoke-virtual {p0, v2, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->w9(Lcom/android/camera/fragment/videoprompter/b$b;I)V
-
-    :cond_2
-    :goto_1
-    return-void
-.end method
-
 .method public final notifyAfterFrameAvailable(I)V
     .locals 1
 
@@ -2456,7 +2345,7 @@
 
     iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {p1}, Lcom/android/camera/data/data/A;->h0(I)Z
+    invoke-static {p1}, Lcom/android/camera/data/data/z;->h0(I)Z
 
     move-result p1
 
@@ -2464,14 +2353,14 @@
 
     if-nez p1, :cond_0
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k4(I)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i4(I)V
 
-    iput v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:I
+    iput v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:I
+    iget p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:I
 
     if-nez p1, :cond_1
 
@@ -2483,14 +2372,13 @@
 
     if-nez p1, :cond_1
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->y0(I)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->x0(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
-.method public final notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+.method public final notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -2498,16 +2386,16 @@
         type = 0x0
     .end annotation
 
-    invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/AbstractFragment;->notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+    invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/AbstractFragment;->notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
 
-    iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g0:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f0:Z
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    sget-object p1, Lk3/o;->a:Lk3/o;
+    sget-object p1, Lm3/o;->a:Lm3/o;
 
     if-ne p4, p1, :cond_2
 
@@ -2536,16 +2424,16 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->setAlphaAnimating(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    sget-object p1, Lk3/o;->c:Lk3/o;
+    sget-object p1, Lm3/o;->c:Lm3/o;
 
     if-ne p4, p1, :cond_4
 
     iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {p1}, Lcom/android/camera/data/data/A;->h0(I)Z
+    invoke-static {p1}, Lcom/android/camera/data/data/z;->h0(I)Z
 
     move-result p1
 
@@ -2557,10 +2445,10 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->setAlphaAnimating(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
-    iget p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:I
+    iget p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:I
 
     if-nez p1, :cond_4
 
@@ -2576,7 +2464,7 @@
 
     invoke-static {p1}, Lmiuix/animation/Folme;->clean(Landroid/view/View;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Pd()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Rd()V
 
     iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
@@ -2587,32 +2475,63 @@
     return-void
 .end method
 
-.method public final oe()I
-    .locals 1
+.method public final o5()V
+    .locals 4
 
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f:Landroid/widget/TextView;
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {v0}, Landroid/widget/TextView;->getLineCount()I
+    invoke-static {v0}, Lcom/android/camera/data/data/z;->h0(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    const/4 p0, 0x0
-
     goto :goto_0
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f:Landroid/widget/TextView;
+    sget-object v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;->b:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
 
-    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
 
-    move-result p0
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->l:Landroid/widget/ImageView;
 
-    div-int/2addr p0, v0
+    const/16 v1, 0x8
 
+    invoke-virtual {v0, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v2
+
+    const v3, 0x7f14137b
+
+    invoke-virtual {v2, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Nf(ZZ)V
+
+    iget-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
+
+    if-nez v1, :cond_1
+
+    invoke-virtual {p0, v0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ge(ZZ)V
+
+    :cond_1
     :goto_0
-    return p0
+    return-void
 .end method
 
 .method public final onClick(Landroid/view/View;)V
@@ -2624,7 +2543,7 @@
         }
     .end annotation
 
-    iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e0:Z
 
     if-eqz v0, :cond_5
 
@@ -2648,19 +2567,19 @@
 
     if-nez v0, :cond_5
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LS3/i;
+    const-class v1, LU3/i;
 
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/u1;
+    new-instance v1, LC3/u0;
 
-    const/4 v2, 0x6
+    const/4 v2, 0x2
 
-    invoke-direct {v1, v2}, LA/u1;-><init>(I)V
+    invoke-direct {v1, v2}, LC3/u0;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -2680,10 +2599,10 @@
 
     if-eqz v0, :cond_0
 
-    goto/16 :goto_2
+    goto/16 :goto_1
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d0:Landroid/view/View;
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->c0:Landroid/view/View;
 
     if-eqz v0, :cond_1
 
@@ -2706,7 +2625,7 @@
 
     sparse-switch p1, :sswitch_data_0
 
-    goto/16 :goto_1
+    return-void
 
     :sswitch_0
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -2717,11 +2636,11 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-static {p1}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->n(Landroid/view/View;)V
 
-    sget-object p1, LA/t2;->f:LA/t2;
+    sget-object p1, LC/a2;->f:LC/a2;
 
-    iget-boolean p1, p1, LA/t2;->d:Z
+    iget-boolean p1, p1, LC/a2;->d:Z
 
     if-nez p1, :cond_2
 
@@ -2732,9 +2651,9 @@
     :cond_2
     iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->C:Z
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ug(Z)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->fh(Z)V
 
-    goto/16 :goto_1
+    return-void
 
     :sswitch_1
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -2745,38 +2664,38 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->o:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-static {p1}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->n(Landroid/view/View;)V
 
     iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
 
     xor-int/2addr p1, v0
 
-    invoke-virtual {p0, p1, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ce(ZZ)V
+    invoke-virtual {p0, p1, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ge(ZZ)V
 
     iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
 
     if-eqz p1, :cond_3
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f3()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g3()Ljava/lang/String;
 
     move-result-object p0
 
     const-string p1, "prompter_play"
 
-    invoke-static {p1, p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Df(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ef(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto/16 :goto_1
+    return-void
 
     :cond_3
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f3()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g3()Ljava/lang/String;
 
     move-result-object p0
 
     const-string p1, "prompter_pause"
 
-    invoke-static {p1, p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Df(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ef(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto/16 :goto_1
+    return-void
 
     :sswitch_2
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -2795,13 +2714,13 @@
 
     const-class v0, Lcom/android/camera/fragment/videoprompter/VideoPrompterEditActivity;
 
-    invoke-static {p0, v0, p1}, Ljc/a;->b(Landroid/app/Activity;Ljava/lang/Class;Lcom/android/camera/features/mode/pro/rec/c;)V
+    invoke-static {p0, v0, p1}, Llc/a;->b(Landroid/app/Activity;Ljava/lang/Class;Lcom/android/camera/ui/z;)V
 
     const-string p0, "prompter_text_edit"
 
-    invoke-static {p0}, LG4/a;->i(Ljava/lang/String;)V
+    invoke-static {p0}, LI4/a;->i(Ljava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :sswitch_3
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -2812,29 +2731,29 @@
 
     iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {p1, v1}, Lcom/android/camera/data/data/A;->z0(IZ)V
+    invoke-static {p1, v1}, Lcom/android/camera/data/data/z;->z0(IZ)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/g1;
+    new-instance v0, LB2/f;
 
-    const/16 v2, 0x12
+    const/16 v2, 0x13
 
-    invoke-direct {v0, v2}, LA/g1;-><init>(I)V
+    invoke-direct {v0, v2}, LB2/f;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/m1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/m1;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/D;
+    new-instance v0, LR/b;
 
-    const/16 v2, 0x1a
+    const/4 v2, 0x0
 
-    invoke-direct {v0, v2}, LA/D;-><init>(I)V
+    invoke-direct {v0, v2}, LR/b;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2844,13 +2763,13 @@
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k4(I)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i4(I)V
 
     const-string/jumbo p0, "video_prompter_close"
 
-    invoke-static {p0}, LG4/a;->i(Ljava/lang/String;)V
+    invoke-static {p0}, LI4/a;->i(Ljava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :sswitch_4
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -2861,49 +2780,48 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->p:Landroid/widget/ImageView;
 
-    invoke-static {p1}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->n(Landroid/view/View;)V
 
     iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->y:Z
 
     if-eqz p1, :cond_4
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e8(Z)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a8(Z)V
 
     goto :goto_0
 
     :cond_4
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ff(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Gf(Z)V
 
-    sget-object p1, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k0:[I
+    sget-object p1, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:[I
 
     aput v1, p1, v1
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/D;
+    new-instance v0, LB2/j;
 
-    const/16 v1, 0x15
+    const/16 v1, 0x12
 
-    invoke-direct {v0, v1}, LA/D;-><init>(I)V
+    invoke-direct {v0, v1}, LB2/j;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :goto_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f3()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g3()Ljava/lang/String;
 
     move-result-object p0
 
     const-string p1, "prompter_scrolling_edit"
 
-    invoke-static {p1, p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Df(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ef(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_1
     return-void
 
     :cond_5
-    :goto_2
+    :goto_1
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
     const-string p1, "onClick: two clicks time interval too short for video prompter"
@@ -2911,6 +2829,8 @@
     invoke-static {p0, p1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
+
+    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -2929,7 +2849,7 @@
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f0:Z
+    iput-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e0:Z
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->y:Z
 
@@ -2937,7 +2857,7 @@
 
     const/4 v0, 0x1
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e8(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a8(Z)V
 
     :cond_0
     return-void
@@ -2958,7 +2878,7 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->onResume()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->re()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ve()V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
@@ -2966,7 +2886,7 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v2}, LE2/w;->o(Landroidx/fragment/app/FragmentActivity;Z)Ljava/lang/String;
+    invoke-static {v0, v2}, LG2/v;->x(Landroidx/fragment/app/FragmentActivity;Z)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2992,9 +2912,9 @@
     iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->r:Landroid/text/SpannableStringBuilder;
 
     :cond_1
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e8(Z)V
+    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a8(Z)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->me()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->qe()V
 
     iput-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Q:Z
 
@@ -3004,9 +2924,9 @@
 
     iput v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->t:I
 
-    iput-boolean v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f0:Z
+    iput-boolean v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e0:Z
 
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->y0(I)V
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->x0(I)V
 
     return-void
 .end method
@@ -3016,7 +2936,7 @@
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStop()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->sf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->uf()V
 
     return-void
 .end method
@@ -3060,69 +2980,70 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d0:Landroid/view/View;
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->c0:Landroid/view/View;
 
     if-eq v0, p1, :cond_6
 
-    return v2
+    goto :goto_1
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d0:Landroid/view/View;
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->c0:Landroid/view/View;
 
     if-eq v0, p1, :cond_2
 
-    return v1
+    goto/16 :goto_3
 
     :cond_2
     if-eqz v0, :cond_3
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d0:Landroid/view/View;
+    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->c0:Landroid/view/View;
 
     :cond_3
-    iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d0:Z
 
     if-nez v0, :cond_6
 
-    iput-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e0:Z
+    iput-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d0:Z
 
     return v2
 
     :cond_4
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d0:Landroid/view/View;
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->c0:Landroid/view/View;
 
     if-eqz v0, :cond_5
 
     if-eq v0, p1, :cond_5
 
-    return v2
+    goto :goto_1
 
     :cond_5
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->re()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ve()V
 
-    iget-object v3, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
+    iget-object v3, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
     move-result v4
 
-    invoke-virtual {v3, v4}, Lcom/android/camera/fragment/videoprompter/b;->a(I)Landroid/graphics/Rect;
+    invoke-virtual {v3, v4}, Lcom/android/camera/fragment/videoprompter/a;->a(I)Landroid/graphics/Rect;
 
     move-result-object v3
 
     iput-object v3, v0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->o:Landroid/graphics/Rect;
 
-    iput-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d0:Landroid/view/View;
+    iput-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->c0:Landroid/view/View;
 
     :cond_6
     :goto_0
-    iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e0:Z
+    iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d0:Z
 
     if-nez v0, :cond_7
 
+    :goto_1
     return v2
 
     :cond_7
@@ -3132,7 +3053,7 @@
 
     sparse-switch v0, :sswitch_data_0
 
-    goto :goto_1
+    goto :goto_2
 
     :sswitch_0
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -3156,7 +3077,7 @@
     :cond_8
     iput-boolean v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Q:Z
 
-    goto :goto_1
+    goto :goto_2
 
     :sswitch_1
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -3180,7 +3101,7 @@
     :cond_9
     iput-boolean v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Q:Z
 
-    goto :goto_1
+    goto :goto_2
 
     :sswitch_2
     iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->C:Z
@@ -3189,7 +3110,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->onClick(Landroid/view/View;)V
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_a
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
@@ -3202,7 +3123,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->onClick(Landroid/view/View;)V
 
-    goto :goto_1
+    goto :goto_2
 
     :sswitch_3
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -3218,7 +3139,7 @@
     invoke-virtual {v0, p2}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->o(Landroid/view/MotionEvent;)Z
 
     :cond_b
-    :goto_1
+    :goto_2
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
 
     move-result p2
@@ -3241,31 +3162,33 @@
 
     if-eq p1, p2, :cond_c
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_c
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f3()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g3()Ljava/lang/String;
 
     move-result-object p0
 
     const-string p1, "prompter_size_adjust"
 
-    invoke-static {p1, p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Df(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ef(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_2
+    return v1
 
     :cond_d
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f3()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g3()Ljava/lang/String;
 
     move-result-object p0
 
     const-string p1, "prompter_position_adjust"
 
-    invoke-static {p1, p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Df(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ef(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_e
-    :goto_2
+    :goto_3
     return v1
+
+    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -3304,7 +3227,7 @@
 
     const/4 p1, 0x1
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e8(Z)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a8(Z)V
 
     :cond_1
     return-void
@@ -3327,7 +3250,7 @@
 
     const-string v0, "provideRotateItem: newDegree = "
 
-    invoke-static {p2, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3343,7 +3266,7 @@
 
     iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {p1}, Lcom/android/camera/data/data/A;->h0(I)Z
+    invoke-static {p1}, Lcom/android/camera/data/data/z;->h0(I)Z
 
     move-result p1
 
@@ -3364,20 +3287,20 @@
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d0:Landroid/view/View;
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->c0:Landroid/view/View;
 
     if-eqz p1, :cond_1
 
-    iput-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e0:Z
+    iput-boolean v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->d0:Z
 
     :cond_1
     iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->re()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ve()V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
 
-    invoke-virtual {v0, p2}, Lcom/android/camera/fragment/videoprompter/b;->a(I)Landroid/graphics/Rect;
+    invoke-virtual {v0, p2}, Lcom/android/camera/fragment/videoprompter/a;->a(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -3400,123 +3323,287 @@
     return-void
 .end method
 
-.method public final re()V
+.method public final qe()V
     .locals 3
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isPadOrFoldingPhone"
+        type = 0x0
+    .end annotation
 
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
-
-    if-nez v0, :cond_0
-
-    new-instance v0, Lcom/android/camera/fragment/videoprompter/b;
-
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
-
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
-
-    move-result-object v1
-
-    invoke-static {v1}, Ljc/N;->b(Landroid/content/Context;)Z
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v1, Ljava/util/EnumMap;
-
-    const-class v2, Lcom/android/camera/fragment/videoprompter/b$b;
-
-    invoke-direct {v1, v2}, Ljava/util/EnumMap;-><init>(Ljava/lang/Class;)V
-
-    iput-object v1, v0, Lcom/android/camera/fragment/videoprompter/b;->a:Ljava/util/EnumMap;
-
-    invoke-virtual {v0}, Lcom/android/camera/fragment/videoprompter/b;->c()V
-
-    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
-
-    :cond_0
-    return-void
-.end method
-
-.method public final register(LS3/f;)V
-    .locals 3
-
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const/4 v1, 0x0
-
-    new-array v1, v1, [Ljava/lang/Object;
-
-    const-string v2, "register: "
-
-    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
-
-    const-class v0, LS3/j;
-
-    check-cast p1, LS3/g;
-
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
-
-    return-void
-.end method
-
-.method public final sf()V
-    .locals 2
-
-    iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
-
-    const/4 v1, 0x0
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p0, v1, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ce(ZZ)V
-
-    :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k:Lio/reactivex/disposables/Disposable;
-
-    if-eqz v0, :cond_1
-
-    invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->isDisposed()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k:Lio/reactivex/disposables/Disposable;
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
 
-    invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->dispose()V
+    iget-object v0, v0, Lcom/android/camera/fragment/videoprompter/a;->a:Ljava/util/EnumMap;
+
+    invoke-interface {v0}, Ljava/util/Map;->isEmpty()Z
+
+    move-result v1
+
+    sget-object v2, Lcom/android/camera/fragment/videoprompter/a$b;->c:Lcom/android/camera/fragment/videoprompter/a$b;
+
+    if-eqz v1, :cond_0
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k:Lio/reactivex/disposables/Disposable;
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v0, v2}, Ljava/util/EnumMap;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    :goto_0
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->u8(Lcom/android/camera/fragment/videoprompter/a$b;)V
+
+    return-void
 
     :cond_1
-    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->b:Landroid/widget/ScrollView;
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    if-eqz p0, :cond_2
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
-    invoke-virtual {p0, v1, v1}, Landroid/widget/ScrollView;->scrollTo(II)V
+    move-result-object v1
+
+    invoke-virtual {v1}, Lg0/s;->K()Z
+
+    move-result v1
+
+    invoke-static {v0, v1}, Lcom/android/camera/data/data/j;->W(IZ)LC/q3;
+
+    move-result-object v0
+
+    iget-boolean v1, v0, LC/q3;->a:Z
+
+    if-eqz v1, :cond_2
+
+    iget-boolean v0, v0, LC/q3;->b:Z
+
+    if-nez v0, :cond_2
+
+    invoke-static {}, Lcom/android/camera/data/data/j;->k1()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    const v1, 0x7f0714c0
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    invoke-virtual {p0, v2, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->r9(Lcom/android/camera/fragment/videoprompter/a$b;I)V
 
     :cond_2
     return-void
 .end method
 
-.method public final ta(Z)V
+.method public final r9(Lcom/android/camera/fragment/videoprompter/a$b;I)V
+    .locals 11
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ve()V
+
+    iget-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+
+    move-result v2
+
+    iput v2, v1, Lcom/android/camera/fragment/videoprompter/a;->e:I
+
+    iget-object v3, v1, Lcom/android/camera/fragment/videoprompter/a;->a:Ljava/util/EnumMap;
+
+    invoke-virtual {v3, p1}, Ljava/util/EnumMap;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    const-string v5, "TipLocationManager"
+
+    const/4 v6, 0x0
+
+    if-nez v4, :cond_3
+
+    new-instance v4, Lcom/android/camera/fragment/videoprompter/a$a;
+
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+
+    new-instance v7, Landroid/graphics/Rect;
+
+    invoke-direct {v7}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object v7, v4, Lcom/android/camera/fragment/videoprompter/a$a;->a:Landroid/graphics/Rect;
+
+    new-instance v8, Landroid/graphics/Rect;
+
+    invoke-direct {v8}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object v8, v4, Lcom/android/camera/fragment/videoprompter/a$a;->b:Landroid/graphics/Rect;
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v8
+
+    const/4 v9, 0x1
+
+    if-eqz v8, :cond_2
+
+    if-eq v8, v9, :cond_1
+
+    const/4 v10, 0x2
+
+    if-eq v8, v10, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    iget v8, v1, Lcom/android/camera/fragment/videoprompter/a;->d:I
+
+    add-int/2addr v8, p2
+
+    iput v8, v7, Landroid/graphics/Rect;->left:I
+
+    iput v8, v7, Landroid/graphics/Rect;->right:I
+
+    goto :goto_0
+
+    :cond_1
+    iget v8, v1, Lcom/android/camera/fragment/videoprompter/a;->d:I
+
+    add-int/2addr v8, p2
+
+    iput v8, v7, Landroid/graphics/Rect;->bottom:I
+
+    iput-boolean v9, v4, Lcom/android/camera/fragment/videoprompter/a$a;->c:Z
+
+    goto :goto_0
+
+    :cond_2
+    iget v8, v1, Lcom/android/camera/fragment/videoprompter/a;->d:I
+
+    add-int/2addr v8, p2
+
+    iput v8, v7, Landroid/graphics/Rect;->top:I
+
+    iput-boolean v9, v4, Lcom/android/camera/fragment/videoprompter/a$a;->c:Z
+
+    :goto_0
+    invoke-virtual {v3, p1, v4}, Ljava/util/EnumMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "getCurrentLimitRect: add tip, type = "
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p1, ", orientation = "
+
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, ", location ="
+
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    new-array p2, v6, [Ljava/lang/Object;
+
+    invoke-static {v5, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {v1}, Lcom/android/camera/fragment/videoprompter/a;->b()V
+
+    goto :goto_1
+
+    :cond_3
+    move v9, v6
+
+    :goto_1
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string p2, "getCurrentLimitRect: mCurrentLimitRect = "
+
+    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p2, v1, Lcom/android/camera/fragment/videoprompter/a;->c:Landroid/graphics/Rect;
+
+    invoke-virtual {p2}, Landroid/graphics/Rect;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    new-array p2, v6, [Ljava/lang/Object;
+
+    invoke-static {v5, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object p1, v1, Lcom/android/camera/fragment/videoprompter/a;->c:Landroid/graphics/Rect;
+
+    invoke-virtual {v0, p1}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
+
+    if-eqz v9, :cond_4
+
+    iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-static {p1}, Lcom/android/camera/data/data/z;->h0(I)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_4
+
+    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
+
+    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->o:Landroid/graphics/Rect;
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->p()V
+
+    :cond_4
+    return-void
+.end method
+
+.method public final ra(Z)V
     .locals 3
 
     iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v0}, Lcom/android/camera/data/data/A;->h0(I)Z
+    invoke-static {v0}, Lcom/android/camera/data/data/z;->h0(I)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     sget-object v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;->d:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
+    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
 
     const/16 v0, 0x8
 
@@ -3533,7 +3620,7 @@
 
     if-eqz p1, :cond_2
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ug(Z)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->fh(Z)V
 
     :cond_2
     iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->l:Landroid/widget/ImageView;
@@ -3560,7 +3647,7 @@
 
     move-result-object p1
 
-    new-instance v1, Lij/g;
+    new-instance v1, Lmj/g;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -3592,7 +3679,7 @@
 
     if-eqz v1, :cond_3
 
-    invoke-virtual {p0, p1, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ce(ZZ)V
+    invoke-virtual {p0, p1, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ge(ZZ)V
 
     :cond_3
     iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->M:Z
@@ -3606,10 +3693,262 @@
     iput-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->M:Z
 
     :cond_4
+    :goto_0
     return-void
 .end method
 
-.method public final uf(Z)V
+.method public final register(LU3/f;)V
+    .locals 3
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const-string v2, "register: "
+
+    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
+
+    const-class v0, LU3/j;
+
+    check-cast p1, LU3/g;
+
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
+
+    return-void
+.end method
+
+.method public final se()I
+    .locals 1
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f:Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->getLineCount()I
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_0
+    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f:Landroid/widget/TextView;
+
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result p0
+
+    div-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public final u8(Lcom/android/camera/fragment/videoprompter/a$b;)V
+    .locals 3
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ve()V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
+
+    iget-object v0, v0, Lcom/android/camera/fragment/videoprompter/a;->a:Ljava/util/EnumMap;
+
+    invoke-virtual {v0, p1}, Ljava/util/EnumMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_0
+
+    const/4 p1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    :goto_0
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-static {v0}, Lcom/android/camera/data/data/z;->h0(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, LC/X0;
+
+    const/4 v2, 0x0
+
+    invoke-direct {v1, v2}, LC/X0;-><init>(I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object v0
+
+    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    if-eqz p1, :cond_2
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m1()V
+
+    :cond_2
+    :goto_1
+    return-void
+.end method
+
+.method public final uf()V
+    .locals 2
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0, v1, v1}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Ge(ZZ)V
+
+    :cond_0
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k:Lio/reactivex/disposables/Disposable;
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->isDisposed()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k:Lio/reactivex/disposables/Disposable;
+
+    invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->dispose()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k:Lio/reactivex/disposables/Disposable;
+
+    :cond_1
+    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->b:Landroid/widget/ScrollView;
+
+    if-eqz p0, :cond_2
+
+    invoke-virtual {p0, v1, v1}, Landroid/widget/ScrollView;->scrollTo(II)V
+
+    :cond_2
+    return-void
+.end method
+
+.method public final unRegister(LU3/f;)V
+    .locals 3
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const-string/jumbo v2, "unRegister: "
+
+    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
+
+    const-class v0, LU3/j;
+
+    check-cast p1, LU3/g;
+
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
+
+    return-void
+.end method
+
+.method public final updateView(Landroid/view/View;Landroid/os/Bundle;)V
+    .locals 0
+    .param p2    # Landroid/os/Bundle;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
+
+    iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-static {p1}, Lcom/android/camera/data/data/z;->h0(I)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->qe()V
+
+    iget p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:I
+
+    if-nez p1, :cond_0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Rd()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final ve()V
+    .locals 3
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Lcom/android/camera/fragment/videoprompter/a;
+
+    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
+
+    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
+
+    move-result-object v1
+
+    invoke-static {v1}, Llc/N;->b(Landroid/content/Context;)Z
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Ljava/util/EnumMap;
+
+    const-class v2, Lcom/android/camera/fragment/videoprompter/a$b;
+
+    invoke-direct {v1, v2}, Ljava/util/EnumMap;-><init>(Ljava/lang/Class;)V
+
+    iput-object v1, v0, Lcom/android/camera/fragment/videoprompter/a;->a:Ljava/util/EnumMap;
+
+    invoke-virtual {v0}, Lcom/android/camera/fragment/videoprompter/a;->c()V
+
+    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
+
+    :cond_0
+    return-void
+.end method
+
+.method public final wf(Z)V
     .locals 11
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
@@ -3622,14 +3961,14 @@
 
     const/4 v2, 0x0
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     move p1, v2
 
     :goto_0
     add-int/lit8 v3, v0, -0x1
 
-    if-ge p1, v3, :cond_2
+    if-ge p1, v3, :cond_0
 
     iget-object v3, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
@@ -3648,12 +3987,15 @@
     goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
     move p1, v2
 
     :goto_1
     add-int/lit8 v3, v0, -0x1
 
-    if-ge p1, v3, :cond_1
+    if-ge p1, v3, :cond_2
 
     iget-object v3, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
@@ -3671,7 +4013,7 @@
 
     goto :goto_1
 
-    :cond_1
+    :cond_2
     iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->b:Landroid/widget/ScrollView;
 
     new-array v0, v1, [Landroid/view/View;
@@ -3764,7 +4106,7 @@
 
     move-result-object p0
 
-    invoke-static {v3, v4, v5, v6}, LA/P;->h(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
+    invoke-static {v3, v4, v5, v6}, LM4/w;->j(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
 
     move-result-object p1
 
@@ -3794,64 +4136,228 @@
 
     invoke-interface {p0, p1, v0}, Lmiuix/animation/FolmeStyle;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    :cond_2
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
-    .locals 3
+.method public final x0(I)V
+    .locals 4
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "CheckResult"
+        }
+    .end annotation
 
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+    iget v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:I
 
-    const/4 v1, 0x0
+    and-int v1, v0, p1
 
-    new-array v1, v1, [Ljava/lang/Object;
+    if-eqz v1, :cond_0
 
-    const-string/jumbo v2, "unRegister: "
+    xor-int/2addr p1, v0
 
-    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    iput p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:I
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    :cond_0
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
-    const-class v0, LS3/j;
+    move-result-object p1
 
-    check-cast p1, LS3/g;
+    new-instance v0, LC3/k;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    const/4 v1, 0x5
 
-    return-void
-.end method
+    invoke-direct {v0, v1}, LC3/k;-><init>(I)V
 
-.method public final updateView(Landroid/view/View;Landroid/os/Bundle;)V
-    .locals 0
-    .param p2    # Landroid/os/Bundle;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
+    invoke-virtual {p1, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
-    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
+    move-result-object p1
 
-    iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    invoke-static {p1}, Lcom/android/camera/data/data/A;->h0(I)Z
+    invoke-virtual {p1, v0}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Boolean;
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result p1
 
-    if-eqz p1, :cond_0
+    if-nez p1, :cond_1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->me()V
+    iget p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:I
 
-    iget p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:I
+    and-int/lit8 v0, p1, 0x2
 
-    if-nez p1, :cond_0
+    if-eqz v0, :cond_1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Pd()V
+    xor-int/lit8 p1, p1, 0x2
 
-    :cond_0
+    iput p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:I
+
+    :cond_1
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
+
+    if-eqz p1, :cond_4
+
+    iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->e0:Z
+
+    if-eqz p1, :cond_4
+
+    iget p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->i0:I
+
+    if-nez p1, :cond_4
+
+    iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-static {p1}, Lcom/android/camera/data/data/z;->h0(I)Z
+
+    move-result p1
+
+    if-nez p1, :cond_2
+
+    goto/16 :goto_1
+
+    :cond_2
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
+
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+
+    move-result p1
+
+    if-eqz p1, :cond_4
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ve()V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
+
+    invoke-virtual {p1}, Lcom/android/camera/fragment/videoprompter/a;->c()V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->je()V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->ve()V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/a;
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Lcom/android/camera/fragment/videoprompter/a;->a(I)Landroid/graphics/Rect;
+
+    move-result-object v0
+
+    iput-object v0, p1, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->o:Landroid/graphics/Rect;
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+
+    move-result v0
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v1
+
+    const-string v2, "pref_video_prompter_location_key"
+
+    const-string v3, ""
+
+    invoke-virtual {v1, v2, v3}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Landroid/graphics/Rect;->unflattenFromString(Ljava/lang/String;)Landroid/graphics/Rect;
+
+    move-result-object v1
+
+    const/4 v2, 0x1
+
+    invoke-virtual {p1, v0, v1, v2}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->x(ILandroid/graphics/Rect;Z)V
+
+    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->wf(Z)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->g0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
+
+    sget-object v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;->b:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
+
+    const/16 v1, 0x8
+
+    const/4 v3, 0x0
+
+    if-ne p1, v0, :cond_3
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->l:Landroid/widget/ImageView;
+
+    invoke-virtual {p1, v1}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
+
+    invoke-virtual {p1, v3}, Landroid/view/View;->setVisibility(I)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    const v1, 0x7f14137b
+
+    invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    invoke-virtual {p0, v2, v3}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Nf(ZZ)V
+
+    goto :goto_0
+
+    :cond_3
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->l:Landroid/widget/ImageView;
+
+    invoke-virtual {p1, v3}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
+
+    invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
+
+    const v0, 0x7f080db7
+
+    invoke-virtual {p1, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
+
+    invoke-virtual {p0, v2, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Nf(ZZ)V
+
+    :goto_0
+    iput-boolean v3, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->C:Z
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->r:Landroid/text/SpannableStringBuilder;
+
+    invoke-virtual {p1}, Landroid/text/SpannableStringBuilder;->clearSpans()V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f:Landroid/widget/TextView;
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->r:Landroid/text/SpannableStringBuilder;
+
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    const/4 p1, -0x1
+
+    iput p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->w:I
+
+    iput-boolean v3, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Q:Z
+
+    :cond_4
+    :goto_1
     return-void
 .end method
 
-.method public final vd()V
+.method public final yd()V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k:Lio/reactivex/disposables/Disposable;
@@ -3887,522 +4393,17 @@
 
     move-result-object v0
 
-    new-instance v1, LE2/g;
+    new-instance v1, LG2/f;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, LE2/g;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LG2/f;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
     move-result-object v0
 
     iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->k:Lio/reactivex/disposables/Disposable;
-
-    return-void
-.end method
-
-.method public final w9(Lcom/android/camera/fragment/videoprompter/b$b;I)V
-    .locals 11
-
-    new-instance v0, Landroid/graphics/Rect;
-
-    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->re()V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
-
-    move-result v2
-
-    iput v2, v1, Lcom/android/camera/fragment/videoprompter/b;->e:I
-
-    iget-object v3, v1, Lcom/android/camera/fragment/videoprompter/b;->a:Ljava/util/EnumMap;
-
-    invoke-virtual {v3, p1}, Ljava/util/EnumMap;->containsKey(Ljava/lang/Object;)Z
-
-    move-result v4
-
-    const-string v5, "TipLocationManager"
-
-    const/4 v6, 0x0
-
-    if-nez v4, :cond_3
-
-    new-instance v4, Lcom/android/camera/fragment/videoprompter/b$a;
-
-    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
-
-    new-instance v7, Landroid/graphics/Rect;
-
-    invoke-direct {v7}, Landroid/graphics/Rect;-><init>()V
-
-    iput-object v7, v4, Lcom/android/camera/fragment/videoprompter/b$a;->a:Landroid/graphics/Rect;
-
-    new-instance v8, Landroid/graphics/Rect;
-
-    invoke-direct {v8}, Landroid/graphics/Rect;-><init>()V
-
-    iput-object v8, v4, Lcom/android/camera/fragment/videoprompter/b$a;->b:Landroid/graphics/Rect;
-
-    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
-
-    move-result v8
-
-    const/4 v9, 0x1
-
-    if-eqz v8, :cond_2
-
-    if-eq v8, v9, :cond_1
-
-    const/4 v10, 0x2
-
-    if-eq v8, v10, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    iget v8, v1, Lcom/android/camera/fragment/videoprompter/b;->d:I
-
-    add-int/2addr v8, p2
-
-    iput v8, v7, Landroid/graphics/Rect;->left:I
-
-    iput v8, v7, Landroid/graphics/Rect;->right:I
-
-    goto :goto_0
-
-    :cond_1
-    iget v8, v1, Lcom/android/camera/fragment/videoprompter/b;->d:I
-
-    add-int/2addr v8, p2
-
-    iput v8, v7, Landroid/graphics/Rect;->bottom:I
-
-    iput-boolean v9, v4, Lcom/android/camera/fragment/videoprompter/b$a;->c:Z
-
-    goto :goto_0
-
-    :cond_2
-    iget v8, v1, Lcom/android/camera/fragment/videoprompter/b;->d:I
-
-    add-int/2addr v8, p2
-
-    iput v8, v7, Landroid/graphics/Rect;->top:I
-
-    iput-boolean v9, v4, Lcom/android/camera/fragment/videoprompter/b$a;->c:Z
-
-    :goto_0
-    invoke-virtual {v3, p1, v4}, Ljava/util/EnumMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    const-string v4, "getCurrentLimitRect: add tip, type = "
-
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string p1, ", orientation = "
-
-    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string p1, ", location ="
-
-    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    new-array p2, v6, [Ljava/lang/Object;
-
-    invoke-static {v5, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual {v1}, Lcom/android/camera/fragment/videoprompter/b;->b()V
-
-    goto :goto_1
-
-    :cond_3
-    move v9, v6
-
-    :goto_1
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    const-string p2, "getCurrentLimitRect: mCurrentLimitRect = "
-
-    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-object p2, v1, Lcom/android/camera/fragment/videoprompter/b;->c:Landroid/graphics/Rect;
-
-    invoke-virtual {p2}, Landroid/graphics/Rect;->toString()Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    new-array p2, v6, [Ljava/lang/Object;
-
-    invoke-static {v5, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object p1, v1, Lcom/android/camera/fragment/videoprompter/b;->c:Landroid/graphics/Rect;
-
-    invoke-virtual {v0, p1}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
-
-    if-eqz v9, :cond_4
-
-    iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-static {p1}, Lcom/android/camera/data/data/A;->h0(I)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_4
-
-    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
-
-    iput-object v0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->o:Landroid/graphics/Rect;
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->p()V
-
-    :cond_4
-    return-void
-.end method
-
-.method public final y0(I)V
-    .locals 4
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "CheckResult"
-        }
-    .end annotation
-
-    iget v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:I
-
-    and-int v1, v0, p1
-
-    if-eqz v1, :cond_0
-
-    xor-int/2addr p1, v0
-
-    iput p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:I
-
-    :cond_0
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
-
-    move-result-object p1
-
-    new-instance v0, LA/t;
-
-    const/4 v1, 0x5
-
-    invoke-direct {v0, v1}, LA/t;-><init>(I)V
-
-    invoke-virtual {p1, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
-
-    move-result-object p1
-
-    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    invoke-virtual {p1, v0}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Boolean;
-
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result p1
-
-    if-nez p1, :cond_1
-
-    iget p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:I
-
-    and-int/lit8 v0, p1, 0x2
-
-    if-eqz v0, :cond_1
-
-    xor-int/lit8 p1, p1, 0x2
-
-    iput p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:I
-
-    :cond_1
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
-
-    if-eqz p1, :cond_4
-
-    iget-boolean p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f0:Z
-
-    if-eqz p1, :cond_4
-
-    iget p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->j0:I
-
-    if-nez p1, :cond_4
-
-    iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-static {p1}, Lcom/android/camera/data/data/A;->h0(I)Z
-
-    move-result p1
-
-    if-nez p1, :cond_2
-
-    goto/16 :goto_1
-
-    :cond_2
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
-
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
-
-    move-result p1
-
-    if-eqz p1, :cond_4
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->re()V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
-
-    invoke-virtual {p1}, Lcom/android/camera/fragment/videoprompter/b;->c()V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->fe()V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->re()V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Lcom/android/camera/fragment/videoprompter/b;->a(I)Landroid/graphics/Rect;
-
-    move-result-object v0
-
-    iput-object v0, p1, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->o:Landroid/graphics/Rect;
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
-
-    move-result v0
-
-    invoke-static {}, LZ/a;->g()Le0/o;
-
-    move-result-object v1
-
-    const-string v2, "pref_video_prompter_location_key"
-
-    const-string v3, ""
-
-    invoke-virtual {v1, v2, v3}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-static {v1}, Landroid/graphics/Rect;->unflattenFromString(Ljava/lang/String;)Landroid/graphics/Rect;
-
-    move-result-object v1
-
-    const/4 v2, 0x1
-
-    invoke-virtual {p1, v0, v1, v2}, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->x(ILandroid/graphics/Rect;Z)V
-
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->uf(Z)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->h0:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
-
-    sget-object v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;->b:Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter$c;
-
-    const/16 v1, 0x8
-
-    const/4 v3, 0x0
-
-    if-ne p1, v0, :cond_3
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->l:Landroid/widget/ImageView;
-
-    invoke-virtual {p1, v1}, Landroid/widget/ImageView;->setVisibility(I)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
-
-    invoke-virtual {p1, v3}, Landroid/view/View;->setVisibility(I)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
-
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    const v1, 0x7f1411ea
-
-    invoke-virtual {v0, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
-
-    invoke-virtual {p0, v2, v3}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Nf(ZZ)V
-
-    goto :goto_0
-
-    :cond_3
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->l:Landroid/widget/ImageView;
-
-    invoke-virtual {p1, v3}, Landroid/widget/ImageView;->setVisibility(I)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
-
-    invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->m:Lcom/airbnb/lottie/LottieAnimationView;
-
-    const v0, 0x7f080db3
-
-    invoke-virtual {p1, v0}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
-
-    invoke-virtual {p0, v2, v2}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Nf(ZZ)V
-
-    :goto_0
-    iput-boolean v3, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->C:Z
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->r:Landroid/text/SpannableStringBuilder;
-
-    invoke-virtual {p1}, Landroid/text/SpannableStringBuilder;->clearSpans()V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f:Landroid/widget/TextView;
-
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->r:Landroid/text/SpannableStringBuilder;
-
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    const/4 p1, -0x1
-
-    iput p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->w:I
-
-    iput-boolean v3, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Q:Z
-
-    :cond_4
-    :goto_1
-    return-void
-.end method
-
-.method public final z8(Lcom/android/camera/fragment/videoprompter/b$b;)V
-    .locals 3
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->re()V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->q:Lcom/android/camera/fragment/videoprompter/b;
-
-    iget-object v0, v0, Lcom/android/camera/fragment/videoprompter/b;->a:Ljava/util/EnumMap;
-
-    invoke-virtual {v0, p1}, Ljava/util/EnumMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_0
-
-    const/4 p1, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p1, 0x0
-
-    :goto_0
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-static {v0}, Lcom/android/camera/data/data/A;->h0(I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v1, LA/n;
-
-    const/4 v2, 0x1
-
-    invoke-direct {v1, v2}, LA/n;-><init>(I)V
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
-
-    move-result-object v0
-
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Boolean;
-
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    return-void
-
-    :cond_1
-    if-eqz p1, :cond_2
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->l1()V
-
-    :cond_2
-    return-void
-.end method
-
-.method public final zf()V
-    .locals 4
-
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v2, "onChangeTextSizeAfter: mIsPlayingText ="
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-boolean v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->A:Z
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    const/4 v2, 0x0
-
-    new-array v3, v2, [Ljava/lang/Object;
-
-    invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->f:Landroid/widget/TextView;
-
-    new-instance v1, LA/k;
-
-    const/4 v3, 0x5
-
-    invoke-direct {v1, p0, v3}, LA/k;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    iput-boolean v2, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompter;->Z:Z
 
     return-void
 .end method

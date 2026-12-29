@@ -40,7 +40,7 @@
         "()Z",
         "",
         "byteCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "require",
         "(J)V",
         "request",
@@ -282,11 +282,11 @@
     sub-long p4, p2, v2
 
     :cond_1
-    move-wide v4, p4
-
     move-object v0, p0
 
     move-object v1, p1
+
+    move-wide v4, p4
 
     .line 2
     invoke-virtual/range {v0 .. v5}, Lokio/Buffer;->copyTo(Ljava/io/OutputStream;JJ)Lokio/Buffer;
@@ -324,11 +324,11 @@
     const-wide/16 p2, 0x0
 
     :cond_0
-    move-wide v2, p2
-
     move-object v0, p0
 
     move-object v1, p1
+
+    move-wide v2, p2
 
     move-wide v4, p4
 
@@ -455,11 +455,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
     new-instance p0, Lokio/ByteString;
 
@@ -477,7 +472,9 @@
 
     return-object p0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/IllegalArgumentException;
 
     invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/Throwable;)V
@@ -517,17 +514,11 @@
 
     cmp-long v0, p2, v0
 
-    if-gtz v0, :cond_1
+    if-gtz v0, :cond_0
 
-    if-eqz p4, :cond_0
-
-    goto :goto_1
+    if-eqz p4, :cond_2
 
     :cond_0
-    return-void
-
-    :cond_1
-    :goto_1
     const/4 v0, 0x1
 
     .line 10
@@ -567,7 +558,7 @@
 
     iget p2, v0, Lokio/Segment;->limit:I
 
-    if-ne p1, p2, :cond_2
+    if-ne p1, p2, :cond_1
 
     .line 15
     invoke-virtual {v0}, Lokio/Segment;->pop()Lokio/Segment;
@@ -579,9 +570,10 @@
     .line 16
     invoke-static {v0}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
 
-    :cond_2
+    :cond_1
     if-eqz p4, :cond_3
 
+    :cond_2
     return-void
 
     .line 17
@@ -734,7 +726,7 @@
 
     if-nez v4, :cond_0
 
-    goto :goto_0
+    return-wide v2
 
     :cond_0
     iget-object p0, p0, Lokio/Buffer;->head:Lokio/Segment;
@@ -764,10 +756,7 @@
     sub-long/2addr v0, v2
 
     :cond_1
-    move-wide v2, v0
-
-    :goto_0
-    return-wide v2
+    return-wide v0
 .end method
 
 .method public final copy()Lokio/Buffer;
@@ -787,7 +776,7 @@
 
     if-nez v1, :cond_0
 
-    goto :goto_1
+    return-object v0
 
     :cond_0
     iget-object v1, p0, Lokio/Buffer;->head:Lokio/Segment;
@@ -832,7 +821,6 @@
 
     invoke-virtual {v0, v1, v2}, Lokio/Buffer;->setSize$okio(J)V
 
-    :goto_1
     return-object v0
 .end method
 
@@ -921,93 +909,98 @@
 
     invoke-static/range {v1 .. v6}, Lokio/-SegmentedByteString;->checkOffsetAndCount(JJJ)V
 
-    const-wide/16 v0, 0x0
+    const-wide/16 p2, 0x0
 
-    cmp-long v2, p4, v0
+    cmp-long p4, v5, p2
 
-    if-nez v2, :cond_0
+    if-nez p4, :cond_0
 
-    return-object p0
+    goto :goto_2
 
     .line 4
     :cond_0
-    iget-object v2, p0, Lokio/Buffer;->head:Lokio/Segment;
+    iget-object p4, p0, Lokio/Buffer;->head:Lokio/Segment;
 
     .line 5
     :goto_0
-    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {p4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget v3, v2, Lokio/Segment;->limit:I
+    iget p5, p4, Lokio/Segment;->limit:I
 
-    iget v4, v2, Lokio/Segment;->pos:I
+    iget v0, p4, Lokio/Segment;->pos:I
 
-    sub-int v5, v3, v4
+    sub-int v1, p5, v0
 
-    int-to-long v5, v5
+    int-to-long v1, v1
 
-    cmp-long v5, p2, v5
+    cmp-long v1, v3, v1
 
-    if-ltz v5, :cond_1
+    if-ltz v1, :cond_1
 
-    sub-int/2addr v3, v4
+    sub-int/2addr p5, v0
 
-    int-to-long v3, v3
+    int-to-long v0, p5
 
-    sub-long/2addr p2, v3
+    sub-long/2addr v3, v0
 
     .line 6
-    iget-object v2, v2, Lokio/Segment;->next:Lokio/Segment;
+    iget-object p4, p4, Lokio/Segment;->next:Lokio/Segment;
 
     goto :goto_0
 
     :cond_1
-    :goto_1
-    cmp-long v3, p4, v0
+    move-object v0, p4
 
-    if-lez v3, :cond_2
+    move-wide p4, v5
+
+    :goto_1
+    cmp-long v1, p4, p2
+
+    if-lez v1, :cond_2
 
     .line 7
-    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget v3, v2, Lokio/Segment;->pos:I
+    iget v1, v0, Lokio/Segment;->pos:I
 
-    int-to-long v3, v3
+    int-to-long v1, v1
 
-    add-long/2addr v3, p2
+    add-long/2addr v1, v3
 
-    long-to-int p2, v3
+    long-to-int v1, v1
 
     .line 8
-    iget p3, v2, Lokio/Segment;->limit:I
+    iget v2, v0, Lokio/Segment;->limit:I
 
-    sub-int/2addr p3, p2
+    sub-int/2addr v2, v1
 
-    int-to-long v3, p3
+    int-to-long v2, v2
 
     .line 9
-    invoke-static {v3, v4, p4, p5}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v2, v3, p4, p5}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide v3
+    move-result-wide v2
 
-    long-to-int p3, v3
+    long-to-int v2, v2
 
     .line 10
-    iget-object v3, v2, Lokio/Segment;->data:[B
+    iget-object v3, v0, Lokio/Segment;->data:[B
 
-    invoke-virtual {p1, v3, p2, p3}, Ljava/io/OutputStream;->write([BII)V
+    invoke-virtual {p1, v3, v1, v2}, Ljava/io/OutputStream;->write([BII)V
 
-    int-to-long p2, p3
+    int-to-long v1, v2
 
-    sub-long/2addr p4, p2
+    sub-long/2addr p4, v1
 
     .line 11
-    iget-object v2, v2, Lokio/Segment;->next:Lokio/Segment;
+    iget-object v0, v0, Lokio/Segment;->next:Lokio/Segment;
 
-    move-wide p2, v0
+    move-wide v3, p2
 
     goto :goto_1
 
     :cond_2
+    :goto_2
     return-object p0
 .end method
 
@@ -1054,11 +1047,11 @@
 
     invoke-static/range {v1 .. v6}, Lokio/-SegmentedByteString;->checkOffsetAndCount(JJJ)V
 
-    const-wide/16 v0, 0x0
+    const-wide/16 p2, 0x0
 
-    cmp-long v2, p4, v0
+    cmp-long p4, v5, p2
 
-    if-nez v2, :cond_0
+    if-nez p4, :cond_0
 
     goto :goto_3
 
@@ -1066,119 +1059,123 @@
     :cond_0
     invoke-virtual {p1}, Lokio/Buffer;->size()J
 
-    move-result-wide v2
+    move-result-wide p4
 
-    add-long/2addr v2, p4
+    add-long/2addr p4, v5
 
-    invoke-virtual {p1, v2, v3}, Lokio/Buffer;->setSize$okio(J)V
+    invoke-virtual {p1, p4, p5}, Lokio/Buffer;->setSize$okio(J)V
 
     .line 15
-    iget-object v2, p0, Lokio/Buffer;->head:Lokio/Segment;
+    iget-object p4, p0, Lokio/Buffer;->head:Lokio/Segment;
 
     .line 16
     :goto_0
-    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {p4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget v3, v2, Lokio/Segment;->limit:I
+    iget p5, p4, Lokio/Segment;->limit:I
 
-    iget v4, v2, Lokio/Segment;->pos:I
+    iget v0, p4, Lokio/Segment;->pos:I
 
-    sub-int v5, v3, v4
+    sub-int v1, p5, v0
 
-    int-to-long v5, v5
+    int-to-long v1, v1
 
-    cmp-long v5, p2, v5
+    cmp-long v1, v3, v1
 
-    if-ltz v5, :cond_1
+    if-ltz v1, :cond_1
 
-    sub-int/2addr v3, v4
+    sub-int/2addr p5, v0
 
-    int-to-long v3, v3
+    int-to-long v0, p5
 
-    sub-long/2addr p2, v3
+    sub-long/2addr v3, v0
 
     .line 17
-    iget-object v2, v2, Lokio/Segment;->next:Lokio/Segment;
+    iget-object p4, p4, Lokio/Segment;->next:Lokio/Segment;
 
     goto :goto_0
 
     :cond_1
-    :goto_1
-    cmp-long v3, p4, v0
+    move-object v0, p4
 
-    if-lez v3, :cond_3
+    move-wide p4, v5
+
+    :goto_1
+    cmp-long v1, p4, p2
+
+    if-lez v1, :cond_3
 
     .line 18
-    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v2}, Lokio/Segment;->sharedCopy()Lokio/Segment;
+    invoke-virtual {v0}, Lokio/Segment;->sharedCopy()Lokio/Segment;
 
-    move-result-object v3
+    move-result-object v1
 
     .line 19
-    iget v4, v3, Lokio/Segment;->pos:I
+    iget v2, v1, Lokio/Segment;->pos:I
 
-    long-to-int p2, p2
+    long-to-int v3, v3
 
-    add-int/2addr v4, p2
+    add-int/2addr v2, v3
 
-    iput v4, v3, Lokio/Segment;->pos:I
+    iput v2, v1, Lokio/Segment;->pos:I
 
-    long-to-int p2, p4
+    long-to-int v3, p4
 
-    add-int/2addr v4, p2
+    add-int/2addr v2, v3
 
     .line 20
-    iget p2, v3, Lokio/Segment;->limit:I
+    iget v3, v1, Lokio/Segment;->limit:I
 
-    invoke-static {v4, p2}, Ljava/lang/Math;->min(II)I
+    invoke-static {v2, v3}, Ljava/lang/Math;->min(II)I
 
-    move-result p2
+    move-result v2
 
-    iput p2, v3, Lokio/Segment;->limit:I
+    iput v2, v1, Lokio/Segment;->limit:I
 
     .line 21
-    iget-object p2, p1, Lokio/Buffer;->head:Lokio/Segment;
+    iget-object v2, p1, Lokio/Buffer;->head:Lokio/Segment;
 
-    if-nez p2, :cond_2
+    if-nez v2, :cond_2
 
     .line 22
-    iput-object v3, v3, Lokio/Segment;->prev:Lokio/Segment;
+    iput-object v1, v1, Lokio/Segment;->prev:Lokio/Segment;
 
     .line 23
-    iput-object v3, v3, Lokio/Segment;->next:Lokio/Segment;
+    iput-object v1, v1, Lokio/Segment;->next:Lokio/Segment;
 
     .line 24
-    iput-object v3, p1, Lokio/Buffer;->head:Lokio/Segment;
+    iput-object v1, p1, Lokio/Buffer;->head:Lokio/Segment;
 
     goto :goto_2
 
     .line 25
     :cond_2
-    invoke-static {p2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget-object p2, p2, Lokio/Segment;->prev:Lokio/Segment;
+    iget-object v2, v2, Lokio/Segment;->prev:Lokio/Segment;
 
-    invoke-static {p2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {p2, v3}, Lokio/Segment;->push(Lokio/Segment;)Lokio/Segment;
+    invoke-virtual {v2, v1}, Lokio/Segment;->push(Lokio/Segment;)Lokio/Segment;
 
     .line 26
     :goto_2
-    iget p2, v3, Lokio/Segment;->limit:I
+    iget v2, v1, Lokio/Segment;->limit:I
 
-    iget p3, v3, Lokio/Segment;->pos:I
+    iget v1, v1, Lokio/Segment;->pos:I
 
-    sub-int/2addr p2, p3
+    sub-int/2addr v2, v1
 
-    int-to-long p2, p2
+    int-to-long v1, v2
 
-    sub-long/2addr p4, p2
+    sub-long/2addr p4, v1
 
     .line 27
-    iget-object v2, v2, Lokio/Segment;->next:Lokio/Segment;
+    iget-object v0, v0, Lokio/Segment;->next:Lokio/Segment;
 
-    move-wide p2, v0
+    move-wide v3, p2
 
     goto :goto_1
 
@@ -1234,7 +1231,7 @@
 
     if-ne v0, v1, :cond_0
 
-    goto/16 :goto_3
+    return v2
 
     :cond_0
     instance-of v3, v1, Lokio/Buffer;
@@ -1243,13 +1240,10 @@
 
     if-nez v3, :cond_1
 
-    :goto_0
-    move v2, v4
-
-    goto/16 :goto_3
+    return v4
 
     :cond_1
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->size()J
+    invoke-virtual {v0}, Lokio/Buffer;->size()J
 
     move-result-wide v5
 
@@ -1263,10 +1257,10 @@
 
     if-eqz v3, :cond_2
 
-    goto :goto_0
+    return v4
 
     :cond_2
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->size()J
+    invoke-virtual {v0}, Lokio/Buffer;->size()J
 
     move-result-wide v5
 
@@ -1276,7 +1270,7 @@
 
     if-nez v3, :cond_3
 
-    goto :goto_3
+    return v2
 
     :cond_3
     iget-object v3, v0, Lokio/Buffer;->head:Lokio/Segment;
@@ -1293,8 +1287,8 @@
 
     move-wide v9, v7
 
-    :goto_1
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->size()J
+    :goto_0
+    invoke-virtual {v0}, Lokio/Buffer;->size()J
 
     move-result-wide v11
 
@@ -1318,7 +1312,7 @@
 
     move-wide v13, v7
 
-    :goto_2
+    :goto_1
     cmp-long v15, v13, v11
 
     if-gez v15, :cond_5
@@ -1337,7 +1331,7 @@
 
     if-eq v5, v6, :cond_4
 
-    goto :goto_0
+    return v4
 
     :cond_4
     const-wide/16 v5, 0x1
@@ -1348,7 +1342,7 @@
 
     move/from16 v6, v17
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_5
     iget v13, v3, Lokio/Segment;->limit:I
@@ -1375,10 +1369,9 @@
     :cond_7
     add-long/2addr v9, v11
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_8
-    :goto_3
     return v2
 .end method
 
@@ -1395,12 +1388,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1429,102 +1421,101 @@
 
     invoke-static/range {v0 .. v5}, Lokio/-SegmentedByteString;->checkOffsetAndCount(JJJ)V
 
-    iget-object v0, p0, Lokio/Buffer;->head:Lokio/Segment;
+    iget-object p1, p0, Lokio/Buffer;->head:Lokio/Segment;
 
-    if-eqz v0, :cond_3
-
-    invoke-virtual {p0}, Lokio/Buffer;->size()J
-
-    move-result-wide v1
-
-    sub-long/2addr v1, p1
-
-    cmp-long v1, v1, p1
-
-    if-gez v1, :cond_1
+    if-eqz p1, :cond_3
 
     invoke-virtual {p0}, Lokio/Buffer;->size()J
 
-    move-result-wide v1
+    move-result-wide v0
+
+    sub-long/2addr v0, v2
+
+    cmp-long p2, v0, v2
+
+    if-gez p2, :cond_1
+
+    invoke-virtual {p0}, Lokio/Buffer;->size()J
+
+    move-result-wide v0
 
     :goto_0
-    cmp-long p0, v1, p1
+    cmp-long p0, v0, v2
 
     if-lez p0, :cond_0
 
-    iget-object v0, v0, Lokio/Segment;->prev:Lokio/Segment;
+    iget-object p1, p1, Lokio/Segment;->prev:Lokio/Segment;
 
-    invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget p0, v0, Lokio/Segment;->limit:I
+    iget p0, p1, Lokio/Segment;->limit:I
 
-    iget v3, v0, Lokio/Segment;->pos:I
+    iget p2, p1, Lokio/Segment;->pos:I
 
-    sub-int/2addr p0, v3
+    sub-int/2addr p0, p2
 
-    int-to-long v3, p0
+    int-to-long v4, p0
 
-    sub-long/2addr v1, v3
+    sub-long/2addr v0, v4
 
     goto :goto_0
 
     :cond_0
-    iget-object p0, v0, Lokio/Segment;->data:[B
+    iget-object p0, p1, Lokio/Segment;->data:[B
 
-    iget v0, v0, Lokio/Segment;->pos:I
+    iget p1, p1, Lokio/Segment;->pos:I
 
-    int-to-long v3, v0
+    int-to-long p1, p1
 
-    add-long/2addr v3, p1
+    add-long/2addr p1, v2
 
-    sub-long/2addr v3, v1
+    sub-long/2addr p1, v0
 
-    long-to-int p1, v3
+    long-to-int p1, p1
 
     aget-byte p0, p0, p1
 
-    goto :goto_2
+    return p0
 
     :cond_1
-    const-wide/16 v1, 0x0
+    const-wide/16 v0, 0x0
 
     :goto_1
-    iget p0, v0, Lokio/Segment;->limit:I
+    iget p0, p1, Lokio/Segment;->limit:I
 
-    iget v3, v0, Lokio/Segment;->pos:I
+    iget p2, p1, Lokio/Segment;->pos:I
 
-    sub-int/2addr p0, v3
+    sub-int/2addr p0, p2
 
     int-to-long v4, p0
 
-    add-long/2addr v4, v1
+    add-long/2addr v4, v0
 
-    cmp-long p0, v4, p1
+    cmp-long p0, v4, v2
 
     if-gtz p0, :cond_2
 
-    iget-object v0, v0, Lokio/Segment;->next:Lokio/Segment;
+    iget-object p1, p1, Lokio/Segment;->next:Lokio/Segment;
 
-    invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    move-wide v1, v4
+    move-wide v0, v4
 
     goto :goto_1
 
     :cond_2
-    iget-object p0, v0, Lokio/Segment;->data:[B
+    iget-object p0, p1, Lokio/Segment;->data:[B
 
-    int-to-long v3, v3
+    int-to-long p1, p2
 
-    add-long/2addr v3, p1
+    add-long/2addr p1, v2
 
-    sub-long/2addr v3, v1
+    sub-long/2addr p1, v0
 
-    long-to-int p1, v3
+    long-to-int p1, p1
 
     aget-byte p0, p0, p1
 
-    :goto_2
     return p0
 
     :cond_3
@@ -1544,7 +1535,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_0
     const/4 v1, 0x1
@@ -1578,10 +1569,7 @@
 
     if-ne v0, v2, :cond_1
 
-    move p0, v1
-
-    :goto_1
-    return p0
+    return v1
 .end method
 
 .method public final hmacSha1(Lokio/ByteString;)Lokio/ByteString;
@@ -1677,11 +1665,11 @@
 
     cmp-long v2, v0, p2
 
-    if-gtz v2, :cond_b
+    if-gtz v2, :cond_c
 
     cmp-long v2, p2, p4
 
-    if-gtz v2, :cond_b
+    if-gtz v2, :cond_c
 
     .line 4
     invoke-virtual {p0}, Lokio/Buffer;->size()J
@@ -1703,7 +1691,7 @@
 
     if-nez v2, :cond_1
 
-    goto/16 :goto_7
+    return-wide v3
 
     .line 5
     :cond_1
@@ -1711,7 +1699,7 @@
 
     if-nez v2, :cond_2
 
-    goto/16 :goto_7
+    return-wide v3
 
     .line 6
     :cond_2
@@ -1723,7 +1711,7 @@
 
     cmp-long v5, v5, p2
 
-    if-gez v5, :cond_6
+    if-gez v5, :cond_7
 
     .line 7
     invoke-virtual {p0}, Lokio/Buffer;->size()J
@@ -1757,7 +1745,7 @@
     :goto_1
     cmp-long p0, v0, p4
 
-    if-gez p0, :cond_a
+    if-gez p0, :cond_6
 
     .line 10
     iget-object p0, v2, Lokio/Segment;->data:[B
@@ -1808,9 +1796,9 @@
 
     int-to-long p0, p2
 
-    add-long v3, p0, v0
+    add-long/2addr p0, v0
 
-    goto :goto_7
+    return-wide p0
 
     :cond_4
     add-int/lit8 p2, p2, 0x1
@@ -1838,8 +1826,11 @@
 
     goto :goto_1
 
-    .line 17
     :cond_6
+    return-wide v3
+
+    .line 17
+    :cond_7
     :goto_4
     iget p0, v2, Lokio/Segment;->limit:I
 
@@ -1853,7 +1844,7 @@
 
     cmp-long p0, v5, p2
 
-    if-gtz p0, :cond_7
+    if-gtz p0, :cond_8
 
     .line 18
     iget-object v2, v2, Lokio/Segment;->next:Lokio/Segment;
@@ -1864,11 +1855,11 @@
 
     goto :goto_4
 
-    :cond_7
+    :cond_8
     :goto_5
     cmp-long p0, v0, p4
 
-    if-gez p0, :cond_a
+    if-gez p0, :cond_b
 
     .line 19
     iget-object p0, v2, Lokio/Segment;->data:[B
@@ -1904,22 +1895,22 @@
     long-to-int p2, v6
 
     :goto_6
-    if-ge p2, v5, :cond_9
+    if-ge p2, v5, :cond_a
 
     .line 22
     aget-byte p3, p0, p2
 
-    if-ne p3, p1, :cond_8
+    if-ne p3, p1, :cond_9
 
     goto :goto_3
 
-    :cond_8
+    :cond_9
     add-int/lit8 p2, p2, 0x1
 
     goto :goto_6
 
     .line 23
-    :cond_9
+    :cond_a
     iget p0, v2, Lokio/Segment;->limit:I
 
     iget p2, v2, Lokio/Segment;->pos:I
@@ -1939,15 +1930,14 @@
 
     goto :goto_5
 
-    :cond_a
-    :goto_7
+    :cond_b
     return-wide v3
 
     .line 25
-    :cond_b
+    :cond_c
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v0, "size="
+    const-string v0, "size="
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1966,7 +1956,7 @@
     const-string p0, " toIndex="
 
     .line 26
-    invoke-static {p4, p5, p0, p1}, LA/c0;->b(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p4, p5, p0, p1}, LQ1/w;->c(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2005,7 +1995,7 @@
 .end method
 
 .method public indexOf(Lokio/ByteString;J)J
-    .locals 18
+    .locals 20
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -2021,33 +2011,32 @@
     invoke-static {v3, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 31
-    invoke-virtual/range {p1 .. p1}, Lokio/ByteString;->size()I
+    invoke-virtual {v3}, Lokio/ByteString;->size()I
 
     move-result v2
 
-    if-lez v2, :cond_b
+    if-lez v2, :cond_c
 
     const-wide/16 v4, 0x0
 
     cmp-long v2, v0, v4
 
-    if-ltz v2, :cond_a
+    if-ltz v2, :cond_b
 
     move-object/from16 v2, p0
 
     .line 32
     iget-object v6, v2, Lokio/Buffer;->head:Lokio/Segment;
 
-    if-nez v6, :cond_1
-
-    :cond_0
     const-wide/16 v7, -0x1
 
-    goto/16 :goto_7
+    if-nez v6, :cond_0
+
+    return-wide v7
 
     .line 33
-    :cond_1
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->size()J
+    :cond_0
+    invoke-virtual {v2}, Lokio/Buffer;->size()J
 
     move-result-wide v9
 
@@ -2064,14 +2053,14 @@
     if-gez v9, :cond_5
 
     .line 34
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->size()J
+    invoke-virtual {v2}, Lokio/Buffer;->size()J
 
     move-result-wide v4
 
     :goto_0
     cmp-long v9, v4, v0
 
-    if-lez v9, :cond_2
+    if-lez v9, :cond_1
 
     .line 35
     iget-object v6, v6, Lokio/Segment;->prev:Lokio/Segment;
@@ -2092,8 +2081,8 @@
     goto :goto_0
 
     .line 37
-    :cond_2
-    invoke-virtual/range {p1 .. p1}, Lokio/ByteString;->internalArray$okio()[B
+    :cond_1
+    invoke-virtual {v3}, Lokio/ByteString;->internalArray$okio()[B
 
     move-result-object v9
 
@@ -2101,14 +2090,16 @@
     aget-byte v12, v9, v12
 
     .line 39
-    invoke-virtual/range {p1 .. p1}, Lokio/ByteString;->size()I
+    invoke-virtual {v3}, Lokio/ByteString;->size()I
 
     move-result v3
 
     .line 40
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->size()J
+    invoke-virtual {v2}, Lokio/Buffer;->size()J
 
     move-result-wide v14
+
+    move-wide/from16 v16, v7
 
     int-to-long v7, v3
 
@@ -2119,7 +2110,7 @@
     :goto_1
     cmp-long v2, v4, v14
 
-    if-gez v2, :cond_0
+    if-gez v2, :cond_4
 
     .line 41
     iget-object v2, v6, Lokio/Segment;->data:[B
@@ -2156,12 +2147,12 @@
     long-to-int v0, v10
 
     :goto_2
-    if-ge v0, v7, :cond_4
+    if-ge v0, v7, :cond_3
 
     .line 45
     aget-byte v1, v2, v0
 
-    if-ne v1, v12, :cond_3
+    if-ne v1, v12, :cond_2
 
     add-int/lit8 v1, v0, 0x1
 
@@ -2169,7 +2160,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_3
+    if-eqz v1, :cond_2
 
     .line 46
     :goto_3
@@ -2179,17 +2170,17 @@
 
     int-to-long v0, v0
 
-    add-long v7, v0, v4
+    add-long/2addr v0, v4
 
-    goto/16 :goto_7
+    return-wide v0
 
-    :cond_3
+    :cond_2
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_2
 
     .line 47
-    :cond_4
+    :cond_3
     iget v0, v6, Lokio/Segment;->limit:I
 
     iget v1, v6, Lokio/Segment;->pos:I
@@ -2209,8 +2200,13 @@
 
     goto :goto_1
 
-    .line 49
+    :cond_4
+    return-wide v16
+
     :cond_5
+    move-wide/from16 v16, v7
+
+    .line 49
     :goto_4
     iget v7, v6, Lokio/Segment;->limit:I
 
@@ -2237,7 +2233,7 @@
 
     .line 51
     :cond_6
-    invoke-virtual/range {p1 .. p1}, Lokio/ByteString;->internalArray$okio()[B
+    invoke-virtual {v3}, Lokio/ByteString;->internalArray$okio()[B
 
     move-result-object v7
 
@@ -2245,29 +2241,27 @@
     aget-byte v8, v7, v12
 
     .line 53
-    invoke-virtual/range {p1 .. p1}, Lokio/ByteString;->size()I
+    invoke-virtual {v3}, Lokio/ByteString;->size()I
 
     move-result v3
 
     .line 54
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->size()J
+    invoke-virtual {v2}, Lokio/Buffer;->size()J
 
     move-result-wide v14
 
-    move-wide/from16 v16, v4
+    move-wide/from16 v18, v10
 
-    int-to-long v4, v3
+    int-to-long v10, v3
 
-    sub-long/2addr v14, v4
+    sub-long/2addr v14, v10
 
-    add-long/2addr v14, v10
-
-    move-wide/from16 v4, v16
+    add-long v14, v14, v18
 
     :goto_5
     cmp-long v2, v4, v14
 
-    if-gez v2, :cond_0
+    if-gez v2, :cond_a
 
     .line 55
     iget-object v2, v6, Lokio/Segment;->data:[B
@@ -2315,9 +2309,9 @@
 
     add-int/lit8 v1, v0, 0x1
 
-    const/4 v10, 0x1
+    const/4 v12, 0x1
 
-    invoke-static {v6, v1, v7, v10, v3}, Lokio/internal/-Buffer;->rangeEquals(Lokio/Segment;I[BII)Z
+    invoke-static {v6, v1, v7, v12, v3}, Lokio/internal/-Buffer;->rangeEquals(Lokio/Segment;I[BII)Z
 
     move-result v1
 
@@ -2326,7 +2320,7 @@
     goto :goto_3
 
     :cond_7
-    const/4 v10, 0x1
+    const/4 v12, 0x1
 
     :cond_8
     add-int/lit8 v0, v0, 0x1
@@ -2334,7 +2328,7 @@
     goto :goto_6
 
     :cond_9
-    const/4 v10, 0x1
+    const/4 v12, 0x1
 
     .line 60
     iget v0, v6, Lokio/Segment;->limit:I
@@ -2356,19 +2350,19 @@
 
     move-wide v0, v4
 
-    move v13, v10
+    move v13, v12
 
     goto :goto_5
 
-    :goto_7
-    return-wide v7
+    :cond_a
+    return-wide v16
 
     .line 62
-    :cond_a
+    :cond_b
     const-string v2, "fromIndex < 0: "
 
     .line 63
-    invoke-static {v0, v1, v2}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2384,7 +2378,7 @@
     throw v1
 
     .line 65
-    :cond_b
+    :cond_c
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
     const-string v1, "bytes is empty"
@@ -2397,7 +2391,7 @@
 .method public indexOfElement(Lokio/ByteString;)J
     .locals 2
 
-    const-string/jumbo v0, "targetBytes"
+    const-string v0, "targetBytes"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2414,7 +2408,7 @@
 .method public indexOfElement(Lokio/ByteString;J)J
     .locals 11
 
-    const-string/jumbo v0, "targetBytes"
+    const-string v0, "targetBytes"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2422,7 +2416,7 @@
 
     cmp-long v2, p2, v0
 
-    if-ltz v2, :cond_12
+    if-ltz v2, :cond_13
 
     .line 2
     iget-object v2, p0, Lokio/Buffer;->head:Lokio/Segment;
@@ -2431,7 +2425,7 @@
 
     if-nez v2, :cond_0
 
-    goto/16 :goto_f
+    return-wide v3
 
     .line 3
     :cond_0
@@ -2449,7 +2443,7 @@
 
     const/4 v8, 0x1
 
-    if-gez v5, :cond_9
+    if-gez v5, :cond_a
 
     .line 4
     invoke-virtual {p0}, Lokio/Buffer;->size()J
@@ -2505,7 +2499,7 @@
 
     cmp-long v6, v0, v6
 
-    if-gez v6, :cond_11
+    if-gez v6, :cond_9
 
     .line 11
     iget-object v6, v2, Lokio/Segment;->data:[B
@@ -2551,9 +2545,9 @@
 
     int-to-long p0, p2
 
-    add-long v3, p0, v0
+    add-long/2addr p0, v0
 
-    goto/16 :goto_f
+    return-wide p0
 
     .line 16
     :cond_4
@@ -2590,7 +2584,7 @@
 
     cmp-long v5, v0, v5
 
-    if-gez v5, :cond_11
+    if-gez v5, :cond_9
 
     .line 20
     iget-object v5, v2, Lokio/Segment;->data:[B
@@ -2664,8 +2658,11 @@
 
     goto :goto_5
 
-    .line 28
     :cond_9
+    return-wide v3
+
+    .line 28
+    :cond_a
     :goto_9
     iget v5, v2, Lokio/Segment;->limit:I
 
@@ -2679,7 +2676,7 @@
 
     cmp-long v5, v9, p2
 
-    if-gtz v5, :cond_a
+    if-gtz v5, :cond_b
 
     .line 29
     iget-object v2, v2, Lokio/Segment;->next:Lokio/Segment;
@@ -2691,12 +2688,12 @@
     goto :goto_9
 
     .line 30
-    :cond_a
+    :cond_b
     invoke-virtual {p1}, Lokio/ByteString;->size()I
 
     move-result v5
 
-    if-ne v5, v6, :cond_d
+    if-ne v5, v6, :cond_e
 
     .line 31
     invoke-virtual {p1, v7}, Lokio/ByteString;->getByte(I)B
@@ -2716,7 +2713,7 @@
 
     cmp-long v6, v0, v6
 
-    if-gez v6, :cond_11
+    if-gez v6, :cond_12
 
     .line 34
     iget-object v6, v2, Lokio/Segment;->data:[B
@@ -2736,24 +2733,24 @@
     iget p3, v2, Lokio/Segment;->limit:I
 
     :goto_b
-    if-ge p2, p3, :cond_c
+    if-ge p2, p3, :cond_d
 
     .line 37
     aget-byte v7, v6, p2
 
     if-eq v7, v5, :cond_3
 
-    if-ne v7, p1, :cond_b
+    if-ne v7, p1, :cond_c
 
     goto/16 :goto_3
 
-    :cond_b
+    :cond_c
     add-int/lit8 p2, p2, 0x1
 
     goto :goto_b
 
     .line 38
-    :cond_c
+    :cond_d
     iget p2, v2, Lokio/Segment;->limit:I
 
     iget p3, v2, Lokio/Segment;->pos:I
@@ -2774,7 +2771,7 @@
     goto :goto_a
 
     .line 40
-    :cond_d
+    :cond_e
     invoke-virtual {p1}, Lokio/ByteString;->internalArray$okio()[B
 
     move-result-object p1
@@ -2787,7 +2784,7 @@
 
     cmp-long v5, v0, v5
 
-    if-gez v5, :cond_11
+    if-gez v5, :cond_12
 
     .line 42
     iget-object v5, v2, Lokio/Segment;->data:[B
@@ -2807,7 +2804,7 @@
     iget p3, v2, Lokio/Segment;->limit:I
 
     :goto_d
-    if-ge p2, p3, :cond_10
+    if-ge p2, p3, :cond_11
 
     .line 45
     aget-byte v6, v5, p2
@@ -2818,26 +2815,26 @@
     move v9, v7
 
     :goto_e
-    if-ge v9, v8, :cond_f
+    if-ge v9, v8, :cond_10
 
     aget-byte v10, p1, v9
 
-    if-ne v6, v10, :cond_e
+    if-ne v6, v10, :cond_f
 
     goto/16 :goto_8
 
-    :cond_e
+    :cond_f
     add-int/lit8 v9, v9, 0x1
 
     goto :goto_e
 
-    :cond_f
+    :cond_10
     add-int/lit8 p2, p2, 0x1
 
     goto :goto_d
 
     .line 47
-    :cond_10
+    :cond_11
     iget p2, v2, Lokio/Segment;->limit:I
 
     iget p3, v2, Lokio/Segment;->pos:I
@@ -2857,16 +2854,15 @@
 
     goto :goto_c
 
-    :cond_11
-    :goto_f
+    :cond_12
     return-wide v3
 
     .line 49
-    :cond_12
+    :cond_13
     const-string p0, "fromIndex < 0: "
 
     .line 50
-    invoke-static {p2, p3, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3029,7 +3025,7 @@
 
     if-eq v2, v3, :cond_1
 
-    goto :goto_1
+    return v1
 
     :cond_1
     add-int/lit8 v0, v0, 0x1
@@ -3037,7 +3033,9 @@
     goto :goto_0
 
     :cond_2
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_3
     :goto_1
@@ -3052,7 +3050,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -3126,7 +3124,7 @@
 .method public read([B)I
     .locals 2
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -3145,7 +3143,7 @@
 .method public read([BII)I
     .locals 7
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -3167,7 +3165,7 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     .line 12
     :cond_0
@@ -3190,7 +3188,7 @@
     add-int v3, v2, p3
 
     .line 15
-    invoke-static {v1, p1, p2, v2, v3}, LFg/C;->d([B[BIII)V
+    invoke-static {v1, p1, p2, v2, v3}, LIg/u;->l([B[BIII)V
 
     .line 16
     iget p1, v0, Lokio/Segment;->pos:I
@@ -3228,16 +3226,13 @@
     invoke-static {v0}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
 
     :cond_1
-    move p0, p3
-
-    :goto_0
-    return p0
+    return p3
 .end method
 
 .method public read(Lokio/Buffer;J)J
     .locals 4
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -3258,7 +3253,7 @@
 
     const-wide/16 p0, -0x1
 
-    goto :goto_0
+    return-wide p0
 
     .line 22
     :cond_0
@@ -3278,17 +3273,14 @@
     :cond_1
     invoke-virtual {p1, p0, p2, p3}, Lokio/Buffer;->write(Lokio/Buffer;J)V
 
-    move-wide p0, p2
-
-    :goto_0
-    return-wide p0
+    return-wide p2
 
     .line 24
     :cond_2
     const-string p0, "byteCount < 0: "
 
     .line 25
-    invoke-static {p2, p3, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3312,7 +3304,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -3350,7 +3342,7 @@
 .method public final readAndWriteUnsafe(Lokio/Buffer$UnsafeCursor;)Lokio/Buffer$UnsafeCursor;
     .locals 1
 
-    const-string/jumbo v0, "unsafeCursor"
+    const-string v0, "unsafeCursor"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -3414,12 +3406,11 @@
 
     invoke-static {v0}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
 
-    goto :goto_0
+    return v1
 
     :cond_0
     iput v4, v0, Lokio/Segment;->pos:I
 
-    :goto_0
     return v1
 
     :cond_1
@@ -3497,7 +3488,7 @@
     const-string p0, "byteCount: "
 
     .line 7
-    invoke-static {p1, p2, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3572,7 +3563,7 @@
 
     invoke-virtual {p0, p1, p2}, Lokio/Buffer;->skip(J)V
 
-    goto :goto_0
+    return-object v0
 
     .line 4
     :cond_0
@@ -3584,7 +3575,6 @@
 
     invoke-direct {v0, p0}, Lokio/ByteString;-><init>([B)V
 
-    :goto_0
     return-object v0
 
     .line 5
@@ -3600,7 +3590,7 @@
     const-string p0, "byteCount: "
 
     .line 7
-    invoke-static {p1, p2, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3617,7 +3607,7 @@
 .end method
 
 .method public readDecimalLong()J
-    .locals 18
+    .locals 19
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/EOFException;
@@ -3626,7 +3616,7 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->size()J
+    invoke-virtual {v0}, Lokio/Buffer;->size()J
 
     move-result-wide v1
 
@@ -3679,6 +3669,8 @@
     cmp-long v16, v8, v16
 
     if-ltz v16, :cond_1
+
+    move-wide/from16 v17, v3
 
     if-nez v16, :cond_0
 
@@ -3743,6 +3735,8 @@
     throw v1
 
     :cond_3
+    move-wide/from16 v17, v3
+
     const/16 v3, 0x2d
 
     if-ne v15, v3, :cond_4
@@ -3760,14 +3754,19 @@
 
     add-int/lit8 v1, v1, 0x1
 
-    const-wide/16 v3, 0x0
+    move-wide/from16 v3, v17
 
     goto :goto_1
 
     :cond_4
     const/4 v5, 0x1
 
+    goto :goto_4
+
     :cond_5
+    move-wide/from16 v17, v3
+
+    :goto_4
     if-ne v12, v13, :cond_6
 
     invoke-virtual {v10}, Lokio/Segment;->pop()Lokio/Segment;
@@ -3778,28 +3777,28 @@
 
     invoke-static {v10}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_6
     iput v12, v10, Lokio/Segment;->pos:I
 
-    :goto_4
+    :goto_5
     if-nez v5, :cond_8
 
     iget-object v3, v0, Lokio/Buffer;->head:Lokio/Segment;
 
     if-nez v3, :cond_7
 
-    goto :goto_5
+    goto :goto_6
 
     :cond_7
-    const-wide/16 v3, 0x0
+    move-wide/from16 v3, v17
 
     goto/16 :goto_0
 
     :cond_8
-    :goto_5
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->size()J
+    :goto_6
+    invoke-virtual {v0}, Lokio/Buffer;->size()J
 
     move-result-wide v3
 
@@ -3813,21 +3812,19 @@
 
     const/4 v14, 0x2
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_9
     const/4 v14, 0x1
 
-    :goto_6
+    :goto_7
     if-ge v1, v14, :cond_c
 
-    invoke-virtual/range {p0 .. p0}, Lokio/Buffer;->size()J
+    invoke-virtual {v0}, Lokio/Buffer;->size()J
 
     move-result-wide v3
 
-    const-wide/16 v5, 0x0
-
-    cmp-long v1, v3, v5
+    cmp-long v1, v3, v17
 
     if-eqz v1, :cond_b
 
@@ -3835,21 +3832,23 @@
 
     const-string v1, "Expected a digit"
 
-    goto :goto_7
+    goto :goto_8
 
     :cond_a
     const-string v1, "Expected a digit or \'-\'"
 
-    :goto_7
+    :goto_8
     new-instance v2, Ljava/lang/NumberFormatException;
 
     const-string v3, " but was 0x"
 
-    invoke-static {v1, v3}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v3}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
-    invoke-virtual {v0, v5, v6}, Lokio/Buffer;->getByte(J)B
+    move-wide/from16 v3, v17
+
+    invoke-virtual {v0, v3, v4}, Lokio/Buffer;->getByte(J)B
 
     move-result v0
 
@@ -3877,13 +3876,12 @@
     :cond_c
     if-eqz v2, :cond_d
 
-    goto :goto_8
+    return-wide v8
 
     :cond_d
-    neg-long v8, v8
+    neg-long v0, v8
 
-    :goto_8
-    return-wide v8
+    return-wide v0
 
     :cond_e
     new-instance v0, Ljava/io/EOFException;
@@ -3945,7 +3943,7 @@
     const-string p0, "byteCount < 0: "
 
     .line 4
-    invoke-static {p2, p3, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3969,7 +3967,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -4011,7 +4009,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -4331,7 +4329,7 @@
 
     or-int/2addr p0, v0
 
-    goto :goto_1
+    return p0
 
     :cond_0
     iget-object v5, v0, Lokio/Segment;->data:[B
@@ -4390,16 +4388,12 @@
 
     invoke-static {v0}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
 
-    goto :goto_0
+    return v5
 
     :cond_1
     iput v1, v0, Lokio/Segment;->pos:I
 
-    :goto_0
-    move p0, v5
-
-    :goto_1
-    return p0
+    return v5
 
     :cond_2
     new-instance p0, Ljava/io/EOFException;
@@ -4486,7 +4480,7 @@
 
     or-long/2addr v0, v2
 
-    goto :goto_1
+    return-wide v0
 
     :cond_0
     iget-object v5, v0, Lokio/Segment;->data:[B
@@ -4615,16 +4609,12 @@
 
     invoke-static {v0}, Lokio/SegmentPool;->recycle(Lokio/Segment;)V
 
-    goto :goto_0
+    return-wide v5
 
     :cond_1
     iput v1, v0, Lokio/Segment;->pos:I
 
-    :goto_0
-    move-wide v0, v5
-
-    :goto_1
-    return-wide v0
+    return-wide v5
 
     :cond_2
     new-instance p0, Ljava/io/EOFException;
@@ -4703,7 +4693,7 @@
 
     int-to-short p0, p0
 
-    goto :goto_1
+    return p0
 
     :cond_0
     iget-object v5, v0, Lokio/Segment;->data:[B
@@ -4750,7 +4740,6 @@
     :goto_0
     int-to-short p0, v5
 
-    :goto_1
     return p0
 
     :cond_2
@@ -4905,7 +4894,7 @@
     const-string p0, "byteCount: "
 
     .line 15
-    invoke-static {p1, p2, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -4956,7 +4945,7 @@
 .method public final readUnsafe(Lokio/Buffer$UnsafeCursor;)Lokio/Buffer$UnsafeCursor;
     .locals 1
 
-    const-string/jumbo v0, "unsafeCursor"
+    const-string v0, "unsafeCursor"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -4974,7 +4963,7 @@
     .line 1
     iget-wide v0, p0, Lokio/Buffer;->size:J
 
-    sget-object v2, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object v2, LTg/a;->b:Ljava/nio/charset/Charset;
 
     invoke-virtual {p0, v0, v1, v2}, Lokio/Buffer;->readString(JLjava/nio/charset/Charset;)Ljava/lang/String;
 
@@ -4992,7 +4981,7 @@
     .end annotation
 
     .line 2
-    sget-object v0, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object v0, LTg/a;->b:Ljava/nio/charset/Charset;
 
     invoke-virtual {p0, p1, p2, v0}, Lokio/Buffer;->readString(JLjava/nio/charset/Charset;)Ljava/lang/String;
 
@@ -5123,7 +5112,7 @@
     :cond_3
     invoke-virtual {p0, v7, v8}, Lokio/Buffer;->skip(J)V
 
-    goto :goto_2
+    return v4
 
     :cond_4
     invoke-virtual {p0, v9, v10}, Lokio/Buffer;->skip(J)V
@@ -5132,7 +5121,7 @@
 
     if-le v1, p0, :cond_5
 
-    goto :goto_2
+    return v4
 
     :cond_5
     const p0, 0xd800
@@ -5143,26 +5132,24 @@
 
     if-ge v1, p0, :cond_6
 
-    goto :goto_2
+    return v4
 
     :cond_6
     if-ge v1, v6, :cond_7
 
-    goto :goto_2
+    return v4
 
     :cond_7
-    move v4, v1
-
-    goto :goto_2
+    return v1
 
     :cond_8
     new-instance v1, Ljava/io/EOFException;
 
-    const-string/jumbo v2, "size < "
+    const-string v2, "size < "
 
     const-string v3, ": "
 
-    invoke-static {v5, v2, v3}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v2, v3}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -5199,7 +5186,6 @@
 
     invoke-virtual {p0, v0, v1}, Lokio/Buffer;->skip(J)V
 
-    :goto_2
     return v4
 
     :cond_a
@@ -5234,7 +5220,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lokio/Buffer;->size()J
@@ -5255,12 +5241,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -5283,7 +5268,7 @@
 .end method
 
 .method public readUtf8LineStrict(J)Ljava/lang/String;
-    .locals 11
+    .locals 10
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/EOFException;
@@ -5300,105 +5285,105 @@
 
     cmp-long v2, p1, v0
 
-    const-wide/16 v3, 0x1
+    const-wide/16 v6, 0x1
 
     if-nez v2, :cond_0
 
-    goto :goto_0
-
-    :cond_0
-    add-long v0, p1, v3
-
     :goto_0
-    const/16 v6, 0xa
-
-    const-wide/16 v7, 0x0
-
-    move-object v5, p0
-
-    move-wide v9, v0
-
-    .line 2
-    invoke-virtual/range {v5 .. v10}, Lokio/Buffer;->indexOf(BJJ)J
-
-    move-result-wide v5
-
-    const-wide/16 v7, -0x1
-
-    cmp-long v2, v5, v7
-
-    if-eqz v2, :cond_1
-
-    .line 3
-    invoke-static {p0, v5, v6}, Lokio/internal/-Buffer;->readUtf8Line(Lokio/Buffer;J)Ljava/lang/String;
-
-    move-result-object p0
+    move-wide v4, v0
 
     goto :goto_1
+
+    :cond_0
+    add-long v0, p1, v6
+
+    goto :goto_0
+
+    :goto_1
+    const/16 v1, 0xa
+
+    const-wide/16 v2, 0x0
+
+    move-object v0, p0
+
+    .line 2
+    invoke-virtual/range {v0 .. v5}, Lokio/Buffer;->indexOf(BJJ)J
+
+    move-result-wide v1
+
+    const-wide/16 v8, -0x1
+
+    cmp-long v3, v1, v8
+
+    if-eqz v3, :cond_1
+
+    .line 3
+    invoke-static {p0, v1, v2}, Lokio/internal/-Buffer;->readUtf8Line(Lokio/Buffer;J)Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
 
     .line 4
     :cond_1
     invoke-virtual {p0}, Lokio/Buffer;->size()J
 
-    move-result-wide v5
+    move-result-wide v1
 
-    cmp-long v2, v0, v5
+    cmp-long v1, v4, v1
 
-    if-gez v2, :cond_2
+    if-gez v1, :cond_2
 
-    sub-long v2, v0, v3
+    sub-long v1, v4, v6
 
     .line 5
-    invoke-virtual {p0, v2, v3}, Lokio/Buffer;->getByte(J)B
+    invoke-virtual {p0, v1, v2}, Lokio/Buffer;->getByte(J)B
 
-    move-result v2
+    move-result v1
 
-    const/16 v3, 0xd
+    const/16 v2, 0xd
 
-    if-ne v2, v3, :cond_2
+    if-ne v1, v2, :cond_2
 
     .line 6
-    invoke-virtual {p0, v0, v1}, Lokio/Buffer;->getByte(J)B
+    invoke-virtual {p0, v4, v5}, Lokio/Buffer;->getByte(J)B
 
-    move-result v2
+    move-result v1
 
-    const/16 v3, 0xa
+    const/16 v2, 0xa
 
-    if-ne v2, v3, :cond_2
+    if-ne v1, v2, :cond_2
 
     .line 7
-    invoke-static {p0, v0, v1}, Lokio/internal/-Buffer;->readUtf8Line(Lokio/Buffer;J)Ljava/lang/String;
+    invoke-static {p0, v4, v5}, Lokio/internal/-Buffer;->readUtf8Line(Lokio/Buffer;J)Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object v0
 
-    :goto_1
-    return-object p0
+    return-object v0
 
     .line 8
     :cond_2
-    new-instance v6, Lokio/Buffer;
+    new-instance v1, Lokio/Buffer;
 
-    invoke-direct {v6}, Lokio/Buffer;-><init>()V
+    invoke-direct {v1}, Lokio/Buffer;-><init>()V
 
     .line 9
     invoke-virtual {p0}, Lokio/Buffer;->size()J
 
-    move-result-wide v0
+    move-result-wide v2
 
-    const/16 v2, 0x20
+    const/16 v4, 0x20
 
-    int-to-long v2, v2
+    int-to-long v4, v4
 
     .line 10
-    invoke-static {v2, v3, v0, v1}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v4, v5, v2, v3}, Ljava/lang/Math;->min(JJ)J
 
     move-result-wide v4
 
     const-wide/16 v2, 0x0
 
     move-object v0, p0
-
-    move-object v1, v6
 
     .line 11
     invoke-virtual/range {v0 .. v5}, Lokio/Buffer;->copyTo(Lokio/Buffer;JJ)Lokio/Buffer;
@@ -5407,74 +5392,74 @@
     new-instance v0, Ljava/io/EOFException;
 
     .line 13
-    new-instance v1, Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v2, "\\n not found: limit="
+    const-string v3, "\\n not found: limit="
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 14
     invoke-virtual {p0}, Lokio/Buffer;->size()J
 
-    move-result-wide v2
+    move-result-wide v3
 
-    invoke-static {v2, v3, p1, p2}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v3, v4, p1, p2}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide p0
+    move-result-wide v3
 
     .line 15
-    invoke-virtual {v1, p0, p1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 16
-    const-string p0, " content="
+    const-string v3, " content="
 
     .line 17
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 18
-    invoke-virtual {v6}, Lokio/Buffer;->readByteString()Lokio/ByteString;
+    invoke-virtual {v1}, Lokio/Buffer;->readByteString()Lokio/ByteString;
 
-    move-result-object p0
+    move-result-object v1
 
-    invoke-virtual {p0}, Lokio/ByteString;->hex()Ljava/lang/String;
+    invoke-virtual {v1}, Lokio/ByteString;->hex()Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object v1
 
     .line 19
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const/16 p0, 0x2026
+    const/16 v1, 0x2026
 
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object v1
 
     .line 20
-    invoke-direct {v0, p0}, Ljava/io/EOFException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Ljava/io/EOFException;-><init>(Ljava/lang/String;)V
 
     throw v0
 
     .line 21
     :cond_3
-    const-string p0, "limit < 0: "
+    const-string v0, "limit < 0: "
 
     .line 22
-    invoke-static {p1, p2, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object v0
 
     .line 23
-    new-instance p1, Ljava/lang/IllegalArgumentException;
+    new-instance v1, Ljava/lang/IllegalArgumentException;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object v0
 
-    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    throw p1
+    throw v1
 .end method
 
 .method public request(J)Z
@@ -5488,12 +5473,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -5542,9 +5526,7 @@
 
     if-ne v0, v1, :cond_0
 
-    move v0, v1
-
-    goto :goto_0
+    return v1
 
     :cond_0
     invoke-virtual {p1}, Lokio/Options;->getByteStrings$okio()[Lokio/ByteString;
@@ -5561,7 +5543,6 @@
 
     invoke-virtual {p0, v1, v2}, Lokio/Buffer;->skip(J)V
 
-    :goto_0
     return v0
 .end method
 
@@ -5725,7 +5706,7 @@
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "size > Int.MAX_VALUE: "
+    const-string v1, "size > Int.MAX_VALUE: "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -5758,7 +5739,7 @@
     .line 4
     sget-object p0, Lokio/ByteString;->EMPTY:Lokio/ByteString;
 
-    goto :goto_2
+    return-object p0
 
     .line 5
     :cond_0
@@ -5879,7 +5860,6 @@
 
     invoke-direct {p0, v0, v2}, Lokio/SegmentedByteString;-><init>([[B[I)V
 
-    :goto_2
     return-object p0
 .end method
 
@@ -5930,7 +5910,7 @@
 
     iput-object p1, p1, Lokio/Segment;->next:Lokio/Segment;
 
-    goto :goto_2
+    return-object p1
 
     :cond_0
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
@@ -5949,16 +5929,13 @@
 
     if-nez p1, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
-    :goto_0
-    move-object p1, p0
-
-    goto :goto_2
+    return-object p0
 
     :cond_2
-    :goto_1
+    :goto_0
     invoke-static {}, Lokio/SegmentPool;->take()Lokio/Segment;
 
     move-result-object p1
@@ -5967,15 +5944,12 @@
 
     move-result-object p0
 
-    goto :goto_0
-
-    :goto_2
-    return-object p1
+    return-object p0
 
     :cond_3
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string/jumbo p1, "unexpected capacity"
+    const-string p1, "unexpected capacity"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -5990,7 +5964,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -6092,7 +6066,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -6133,7 +6107,7 @@
 .method public write([B)Lokio/Buffer;
     .locals 2
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -6150,9 +6124,9 @@
 .end method
 
 .method public write([BII)Lokio/Buffer;
-    .locals 9
+    .locals 7
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -6163,9 +6137,7 @@
 
     int-to-long v3, p2
 
-    int-to-long v7, p3
-
-    move-wide v5, v7
+    int-to-long v5, p3
 
     invoke-static/range {v1 .. v6}, Lokio/-SegmentedByteString;->checkOffsetAndCount(JJJ)V
 
@@ -6201,7 +6173,7 @@
     add-int v4, p2, v1
 
     .line 21
-    invoke-static {p1, v2, v3, p2, v4}, LFg/C;->d([B[BIII)V
+    invoke-static {p1, v2, v3, p2, v4}, LIg/u;->l([B[BIII)V
 
     .line 22
     iget p2, v0, Lokio/Segment;->limit:I
@@ -6220,7 +6192,7 @@
 
     move-result-wide p1
 
-    add-long/2addr p1, v7
+    add-long/2addr p1, v5
 
     invoke-virtual {p0, p1, p2}, Lokio/Buffer;->setSize$okio(J)V
 
@@ -6285,7 +6257,7 @@
 .method public write(Lokio/Buffer;J)V
     .locals 7
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -6408,7 +6380,7 @@
 
     invoke-virtual {p0, v0, v1}, Lokio/Buffer;->setSize$okio(J)V
 
-    goto :goto_4
+    return-void
 
     .line 34
     :cond_2
@@ -6502,14 +6474,13 @@
     goto/16 :goto_0
 
     :cond_5
-    :goto_4
     return-void
 
     .line 47
     :cond_6
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string/jumbo p1, "source == this"
+    const-string p1, "source == this"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -6524,7 +6495,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -6615,7 +6586,7 @@
 
     move-result-object p0
 
-    goto/16 :goto_3
+    return-object p0
 
     :cond_0
     const/4 v3, 0x1
@@ -6635,7 +6606,7 @@
 
     move-result-object p0
 
-    goto/16 :goto_3
+    return-object p0
 
     :cond_1
     move v2, v3
@@ -6922,7 +6893,6 @@
 
     invoke-virtual {p0, p1, p2}, Lokio/Buffer;->setSize$okio(J)V
 
-    :goto_3
     return-object p0
 .end method
 
@@ -6953,7 +6923,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_0
     const/4 v0, 0x1
@@ -7107,7 +7077,6 @@
 
     invoke-virtual {p0, p1, p2}, Lokio/Buffer;->setSize$okio(J)V
 
-    :goto_1
     return-object p0
 .end method
 
@@ -7515,7 +7484,7 @@
 .method public writeString(Ljava/lang/String;IILjava/nio/charset/Charset;)Lokio/Buffer;
     .locals 1
 
-    const-string/jumbo v0, "string"
+    const-string v0, "string"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -7535,7 +7504,7 @@
     if-gt p3, v0, :cond_1
 
     .line 6
-    sget-object v0, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object v0, LTg/a;->b:Ljava/nio/charset/Charset;
 
     .line 7
     invoke-virtual {p4, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
@@ -7557,7 +7526,7 @@
 
     move-result-object p1
 
-    const-string/jumbo p2, "substring(...)"
+    const-string p2, "substring(...)"
 
     invoke-static {p1, p2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -7587,7 +7556,7 @@
     const-string p2, " > "
 
     .line 12
-    invoke-static {p3, p0, p2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p3, p0, p2}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -7619,7 +7588,7 @@
     const-string p1, " < "
 
     .line 15
-    invoke-static {p3, p2, p0, p1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p2, p0, p1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -7639,7 +7608,7 @@
     const-string p0, "beginIndex < 0: "
 
     .line 18
-    invoke-static {p2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -7658,7 +7627,7 @@
 .method public writeString(Ljava/lang/String;Ljava/nio/charset/Charset;)Lokio/Buffer;
     .locals 2
 
-    const-string/jumbo v0, "string"
+    const-string v0, "string"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -7755,7 +7724,11 @@
     invoke-static/range {v1 .. v6}, Lokio/-SegmentedByteString;->checkOffsetAndCount(JJJ)V
 
     .line 3
-    iget-object v0, p0, Lokio/Buffer;->head:Lokio/Segment;
+    iget-object p2, p0, Lokio/Buffer;->head:Lokio/Segment;
+
+    move-object v0, p2
+
+    move-wide p2, v5
 
     :cond_0
     :goto_0
@@ -7835,7 +7808,7 @@
 .method public writeUtf8(Ljava/lang/String;)Lokio/Buffer;
     .locals 2
 
-    const-string/jumbo v0, "string"
+    const-string v0, "string"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -7856,7 +7829,7 @@
 .method public writeUtf8(Ljava/lang/String;II)Lokio/Buffer;
     .locals 9
 
-    const-string/jumbo v0, "string"
+    const-string v0, "string"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -8232,7 +8205,7 @@
     const-string p2, " > "
 
     .line 37
-    invoke-static {p3, p0, p2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p3, p0, p2}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -8264,7 +8237,7 @@
     const-string p1, " < "
 
     .line 40
-    invoke-static {p3, p2, p0, p1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p2, p0, p1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -8284,7 +8257,7 @@
     const-string p0, "beginIndex < 0: "
 
     .line 43
-    invoke-static {p2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -8332,7 +8305,7 @@
     .line 2
     invoke-virtual {p0, p1}, Lokio/Buffer;->writeByte(I)Lokio/Buffer;
 
-    goto/16 :goto_0
+    return-object p0
 
     :cond_0
     const/16 v1, 0x800
@@ -8388,7 +8361,7 @@
 
     invoke-virtual {p0, v0, v1}, Lokio/Buffer;->setSize$okio(J)V
 
-    goto/16 :goto_0
+    return-object p0
 
     :cond_1
     const v1, 0xd800
@@ -8402,7 +8375,7 @@
     .line 8
     invoke-virtual {p0, v2}, Lokio/Buffer;->writeByte(I)Lokio/Buffer;
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     const/high16 v1, 0x10000
@@ -8469,7 +8442,7 @@
 
     invoke-virtual {p0, v0, v1}, Lokio/Buffer;->setSize$okio(J)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_3
     const v1, 0x10ffff
@@ -8549,7 +8522,6 @@
 
     invoke-virtual {p0, v0, v1}, Lokio/Buffer;->setSize$okio(J)V
 
-    :goto_0
     return-object p0
 
     .line 22

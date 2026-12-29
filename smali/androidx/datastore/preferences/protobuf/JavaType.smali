@@ -61,9 +61,9 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 26
+    .locals 21
 
-    new-instance v6, Landroidx/datastore/preferences/protobuf/JavaType;
+    new-instance v0, Landroidx/datastore/preferences/protobuf/JavaType;
 
     const-class v4, Ljava/lang/Void;
 
@@ -75,137 +75,127 @@
 
     const-class v3, Ljava/lang/Void;
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
 
-    sput-object v6, Landroidx/datastore/preferences/protobuf/JavaType;->VOID:Landroidx/datastore/preferences/protobuf/JavaType;
+    sput-object v0, Landroidx/datastore/preferences/protobuf/JavaType;->VOID:Landroidx/datastore/preferences/protobuf/JavaType;
 
     new-instance v1, Landroidx/datastore/preferences/protobuf/JavaType;
 
-    sget-object v0, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v12
+    move-result-object v6
 
-    const-string v8, "INT"
+    const-string v2, "INT"
 
-    const/4 v9, 0x1
+    const/4 v3, 0x1
 
-    const-class v11, Ljava/lang/Integer;
+    sget-object v4, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
-    move-object v7, v1
+    const-class v5, Ljava/lang/Integer;
 
-    move-object v10, v0
-
-    invoke-direct/range {v7 .. v12}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
+    invoke-direct/range {v1 .. v6}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
 
     sput-object v1, Landroidx/datastore/preferences/protobuf/JavaType;->INT:Landroidx/datastore/preferences/protobuf/JavaType;
 
     new-instance v2, Landroidx/datastore/preferences/protobuf/JavaType;
 
-    sget-object v16, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
+    const-wide/16 v5, 0x0
 
-    const-wide/16 v3, 0x0
+    invoke-static {v5, v6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    invoke-static {v3, v4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    move-result-object v10
 
-    move-result-object v18
+    const-string v6, "LONG"
 
-    const-string v14, "LONG"
+    const/4 v7, 0x2
 
-    const/4 v15, 0x2
+    sget-object v8, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
 
-    const-class v17, Ljava/lang/Long;
+    const-class v9, Ljava/lang/Long;
 
-    move-object v13, v2
+    move-object v5, v2
 
-    invoke-direct/range {v13 .. v18}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
+    invoke-direct/range {v5 .. v10}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
 
     sput-object v2, Landroidx/datastore/preferences/protobuf/JavaType;->LONG:Landroidx/datastore/preferences/protobuf/JavaType;
 
     new-instance v3, Landroidx/datastore/preferences/protobuf/JavaType;
 
-    sget-object v10, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
+    const/4 v5, 0x0
 
-    const/4 v4, 0x0
+    invoke-static {v5}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    invoke-static {v4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    move-result-object v10
 
-    move-result-object v12
+    const-string v6, "FLOAT"
 
-    const-string v8, "FLOAT"
+    const/4 v7, 0x3
 
-    const/4 v9, 0x3
+    sget-object v8, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
 
-    const-class v11, Ljava/lang/Float;
+    const-class v9, Ljava/lang/Float;
 
-    move-object v7, v3
+    move-object v5, v3
 
-    invoke-direct/range {v7 .. v12}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
+    invoke-direct/range {v5 .. v10}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
 
     sput-object v3, Landroidx/datastore/preferences/protobuf/JavaType;->FLOAT:Landroidx/datastore/preferences/protobuf/JavaType;
 
-    new-instance v4, Landroidx/datastore/preferences/protobuf/JavaType;
-
-    sget-object v16, Ljava/lang/Double;->TYPE:Ljava/lang/Class;
-
-    const-wide/16 v7, 0x0
-
-    invoke-static {v7, v8}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
-
-    move-result-object v18
-
-    const-string v14, "DOUBLE"
-
-    const/4 v15, 0x4
-
-    const-class v17, Ljava/lang/Double;
-
-    move-object v13, v4
-
-    invoke-direct/range {v13 .. v18}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
-
-    sput-object v4, Landroidx/datastore/preferences/protobuf/JavaType;->DOUBLE:Landroidx/datastore/preferences/protobuf/JavaType;
-
     new-instance v5, Landroidx/datastore/preferences/protobuf/JavaType;
 
-    sget-object v10, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+    const-wide/16 v6, 0x0
 
-    sget-object v12, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    invoke-static {v6, v7}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
-    const-string v8, "BOOLEAN"
+    move-result-object v10
 
-    const/4 v9, 0x5
+    const-string v6, "DOUBLE"
 
-    const-class v11, Ljava/lang/Boolean;
+    const/4 v7, 0x4
 
-    move-object v7, v5
+    sget-object v8, Ljava/lang/Double;->TYPE:Ljava/lang/Class;
+
+    const-class v9, Ljava/lang/Double;
+
+    invoke-direct/range {v5 .. v10}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
+
+    sput-object v5, Landroidx/datastore/preferences/protobuf/JavaType;->DOUBLE:Landroidx/datastore/preferences/protobuf/JavaType;
+
+    new-instance v6, Landroidx/datastore/preferences/protobuf/JavaType;
+
+    sget-object v11, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    const-string v7, "BOOLEAN"
+
+    const/4 v8, 0x5
+
+    sget-object v9, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
+    const-class v10, Ljava/lang/Boolean;
+
+    invoke-direct/range {v6 .. v11}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
+
+    sput-object v6, Landroidx/datastore/preferences/protobuf/JavaType;->BOOLEAN:Landroidx/datastore/preferences/protobuf/JavaType;
+
+    new-instance v7, Landroidx/datastore/preferences/protobuf/JavaType;
+
+    const-class v11, Ljava/lang/String;
+
+    const-string v12, ""
+
+    const-string v8, "STRING"
+
+    const/4 v9, 0x6
+
+    const-class v10, Ljava/lang/String;
 
     invoke-direct/range {v7 .. v12}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
 
-    sput-object v5, Landroidx/datastore/preferences/protobuf/JavaType;->BOOLEAN:Landroidx/datastore/preferences/protobuf/JavaType;
+    move-object v13, v7
 
-    new-instance v19, Landroidx/datastore/preferences/protobuf/JavaType;
+    sput-object v13, Landroidx/datastore/preferences/protobuf/JavaType;->STRING:Landroidx/datastore/preferences/protobuf/JavaType;
 
-    const-class v17, Ljava/lang/String;
-
-    const-string v18, ""
-
-    const-string v14, "STRING"
-
-    const/4 v15, 0x6
-
-    const-class v16, Ljava/lang/String;
-
-    move-object/from16 v13, v19
-
-    invoke-direct/range {v13 .. v18}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
-
-    sput-object v19, Landroidx/datastore/preferences/protobuf/JavaType;->STRING:Landroidx/datastore/preferences/protobuf/JavaType;
-
-    new-instance v13, Landroidx/datastore/preferences/protobuf/JavaType;
+    new-instance v7, Landroidx/datastore/preferences/protobuf/JavaType;
 
     const-class v11, Landroidx/datastore/preferences/protobuf/ByteString;
 
@@ -217,13 +207,13 @@
 
     const-class v10, Landroidx/datastore/preferences/protobuf/ByteString;
 
-    move-object v7, v13
-
     invoke-direct/range {v7 .. v12}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
 
-    sput-object v13, Landroidx/datastore/preferences/protobuf/JavaType;->BYTE_STRING:Landroidx/datastore/preferences/protobuf/JavaType;
+    move-object v14, v7
 
-    new-instance v14, Landroidx/datastore/preferences/protobuf/JavaType;
+    sput-object v14, Landroidx/datastore/preferences/protobuf/JavaType;->BYTE_STRING:Landroidx/datastore/preferences/protobuf/JavaType;
+
+    new-instance v7, Landroidx/datastore/preferences/protobuf/JavaType;
 
     const-class v11, Ljava/lang/Integer;
 
@@ -233,39 +223,39 @@
 
     const/16 v9, 0x8
 
-    move-object v7, v14
-
-    move-object v10, v0
+    move-object v10, v4
 
     invoke-direct/range {v7 .. v12}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
 
-    sput-object v14, Landroidx/datastore/preferences/protobuf/JavaType;->ENUM:Landroidx/datastore/preferences/protobuf/JavaType;
+    sput-object v7, Landroidx/datastore/preferences/protobuf/JavaType;->ENUM:Landroidx/datastore/preferences/protobuf/JavaType;
 
     new-instance v9, Landroidx/datastore/preferences/protobuf/JavaType;
 
-    const-class v24, Ljava/lang/Object;
+    const-class v19, Ljava/lang/Object;
 
-    const/16 v25, 0x0
+    const/16 v20, 0x0
 
-    const-string v21, "MESSAGE"
+    const-string v16, "MESSAGE"
 
-    const/16 v22, 0x9
+    const/16 v17, 0x9
 
-    const-class v23, Ljava/lang/Object;
+    const-class v18, Ljava/lang/Object;
 
-    move-object/from16 v20, v9
+    move-object v15, v9
 
-    invoke-direct/range {v20 .. v25}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
+    invoke-direct/range {v15 .. v20}, Landroidx/datastore/preferences/protobuf/JavaType;-><init>(Ljava/lang/String;ILjava/lang/Class;Ljava/lang/Class;Ljava/lang/Object;)V
 
     sput-object v9, Landroidx/datastore/preferences/protobuf/JavaType;->MESSAGE:Landroidx/datastore/preferences/protobuf/JavaType;
 
-    move-object v0, v6
+    move-object v4, v5
 
-    move-object/from16 v6, v19
+    move-object v5, v6
 
-    move-object v7, v13
+    move-object v8, v7
 
-    move-object v8, v14
+    move-object v6, v13
+
+    move-object v7, v14
 
     filled-new-array/range {v0 .. v9}, [Landroidx/datastore/preferences/protobuf/JavaType;
 

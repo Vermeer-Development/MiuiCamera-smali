@@ -19,7 +19,7 @@
         "isClick",
         "<init>",
         "(Lcom/faceunity/core/entity/FUBundleData;ZZZ)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "onClick",
         "()V",
         "Ljava/util/LinkedHashMap;",

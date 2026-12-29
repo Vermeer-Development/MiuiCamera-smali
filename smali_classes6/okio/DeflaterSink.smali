@@ -23,7 +23,7 @@
         "(Lokio/Sink;Ljava/util/zip/Deflater;)V",
         "",
         "syncFlush",
-        "Lkf/A;",
+        "Lnf/x;",
         "deflate",
         "(Z)V",
         "Lokio/Buffer;",
@@ -71,7 +71,7 @@
 .method public constructor <init>(Lokio/BufferedSink;Ljava/util/zip/Deflater;)V
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -93,7 +93,7 @@
 .method public constructor <init>(Lokio/Sink;Ljava/util/zip/Deflater;)V
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -146,11 +146,6 @@
     move-result v2
 
     goto :goto_1
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
 
     :cond_1
     iget-object v2, p0, Lokio/DeflaterSink;->deflater:Ljava/util/zip/Deflater;
@@ -218,7 +213,9 @@
     :cond_3
     return-void
 
-    :goto_2
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/io/IOException;
 
     const-string v0, "Deflater already closed"
@@ -242,7 +239,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     :try_start_0
@@ -300,6 +297,7 @@
 
     if-nez v0, :cond_3
 
+    :goto_3
     return-void
 
     :cond_3
@@ -383,7 +381,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

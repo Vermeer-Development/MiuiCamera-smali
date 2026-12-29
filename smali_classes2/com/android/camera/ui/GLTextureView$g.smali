@@ -15,5 +15,5 @@
 
 
 # virtual methods
-.method public abstract b()Ljavax/microedition/khronos/egl/EGLContext;
+.method public abstract d()Ljavax/microedition/khronos/egl/EGLContext;
 .end method

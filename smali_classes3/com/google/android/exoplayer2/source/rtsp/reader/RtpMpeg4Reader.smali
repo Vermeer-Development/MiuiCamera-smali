@@ -90,7 +90,7 @@
 
     if-nez p0, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -153,7 +153,7 @@
 
     move-result-object v2
 
-    invoke-static/range {p4 .. p4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v3
 
@@ -186,7 +186,7 @@
 
     if-nez v3, :cond_1
 
-    invoke-static/range {p1 .. p1}, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpMpeg4Reader;->getBufferFlagsFromVop(Lcom/google/android/exoplayer2/util/ParsableByteArray;)I
+    invoke-static {v4}, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpMpeg4Reader;->getBufferFlagsFromVop(Lcom/google/android/exoplayer2/util/ParsableByteArray;)I
 
     move-result v3
 
@@ -217,8 +217,6 @@
     iget-wide v3, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpMpeg4Reader;->startTimeOffsetUs:J
 
     iget-wide v7, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpMpeg4Reader;->firstReceivedTimestamp:J
-
-    move-wide/from16 v5, p2
 
     invoke-static/range {v3 .. v8}, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpMpeg4Reader;->toSampleUs(JJJ)J
 

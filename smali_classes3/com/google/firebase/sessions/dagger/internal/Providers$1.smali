@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/google/firebase/sessions/dagger/internal/Providers;->asDaggerProvider(Ljf/a;)Lcom/google/firebase/sessions/dagger/internal/Provider;
+    value = Lcom/google/firebase/sessions/dagger/internal/Providers;->asDaggerProvider(Lmf/a;)Lcom/google/firebase/sessions/dagger/internal/Provider;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -26,14 +26,14 @@
 
 
 # instance fields
-.field final synthetic val$provider:Ljf/a;
+.field final synthetic val$provider:Lmf/a;
 
 
 # direct methods
-.method public constructor <init>(Ljf/a;)V
+.method public constructor <init>(Lmf/a;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/dagger/internal/Providers$1;->val$provider:Ljf/a;
+    iput-object p1, p0, Lcom/google/firebase/sessions/dagger/internal/Providers$1;->val$provider:Lmf/a;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -50,9 +50,9 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/google/firebase/sessions/dagger/internal/Providers$1;->val$provider:Ljf/a;
+    iget-object p0, p0, Lcom/google/firebase/sessions/dagger/internal/Providers$1;->val$provider:Lmf/a;
 
-    invoke-interface {p0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {p0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object p0
 

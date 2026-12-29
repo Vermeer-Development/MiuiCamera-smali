@@ -30,7 +30,7 @@
 .end method
 
 .method public static a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -48,9 +48,11 @@
     .end annotation
 
     .line 2
-    new-instance v8, Lcom/xiaomi/onetrack/f/g;
+    new-instance v0, Lcom/xiaomi/onetrack/f/g;
 
-    move-object v0, v8
+    move-object v5, p0
+
+    move-object v6, p1
 
     move-object v1, p2
 
@@ -60,15 +62,11 @@
 
     move-object v4, p5
 
-    move-object v5, p0
-
-    move-object v6, p1
-
     move-object v7, p6
 
     invoke-direct/range {v0 .. v7}, Lcom/xiaomi/onetrack/f/g;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
 
-    invoke-static {v8}, Lcom/xiaomi/onetrack/util/j;->a(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lcom/xiaomi/onetrack/util/j;->a(Ljava/lang/Runnable;)V
 
     return-void
 .end method
@@ -87,7 +85,7 @@
 .end method
 
 .method public static b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -105,9 +103,11 @@
     .end annotation
 
     .line 2
-    new-instance v8, Lcom/xiaomi/onetrack/f/h;
+    new-instance v0, Lcom/xiaomi/onetrack/f/h;
 
-    move-object v0, v8
+    move-object v5, p0
+
+    move-object v6, p1
 
     move-object v1, p2
 
@@ -117,15 +117,11 @@
 
     move-object v4, p5
 
-    move-object v5, p0
-
-    move-object v6, p1
-
     move-object v7, p6
 
     invoke-direct/range {v0 .. v7}, Lcom/xiaomi/onetrack/f/h;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
 
-    invoke-static {v8}, Lcom/xiaomi/onetrack/util/j;->a(Ljava/lang/Runnable;)V
+    invoke-static {v0}, Lcom/xiaomi/onetrack/util/j;->a(Ljava/lang/Runnable;)V
 
     return-void
 .end method

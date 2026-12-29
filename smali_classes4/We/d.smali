@@ -1,55 +1,76 @@
 .class public final LWe/d;
-.super LPe/h;
+.super LWe/e;
 .source "SourceFile"
 
 
-# virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 6
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
+# annotations
+.annotation build Landroidx/annotation/WorkerThread;
+.end annotation
 
-    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    iget-object v0, p0, LPe/h;->c:LQe/b;
+# direct methods
+.method public constructor <init>(LWe/c;)V
+    .locals 5
+    .param p1    # LWe/c;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
 
-    invoke-virtual {v0}, LQe/b;->a()I
+    invoke-direct {p0, p1}, LWe/e;-><init>(LWe/c;)V
 
-    move-result v0
+    const/16 v0, 0x3057
 
-    iget-object v1, p0, LPe/h;->d:LQe/b;
+    const/16 v1, 0x3056
 
-    invoke-virtual {v1}, LQe/b;->a()I
+    const/4 v2, 0x1
 
-    move-result v1
+    const/16 v3, 0x3038
 
-    iget-object p0, p0, LPe/h;->f:Landroid/graphics/Rect;
-
-    invoke-virtual {p0}, Landroid/graphics/Rect;->width()I
-
-    move-result v2
-
-    invoke-virtual {p0}, Landroid/graphics/Rect;->height()I
-
-    move-result p0
-
-    const-string v3, "RenderParams: fboIn("
-
-    const-string v4, ") fboOut("
-
-    const-string v5, ") width("
-
-    invoke-static {v0, v1, v3, v4, v5}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    filled-new-array {v0, v2, v1, v2, v3}, [I
 
     move-result-object v0
 
-    const-string v1, ") height("
+    iget-object v1, p1, LWe/c;->a:Landroid/opengl/EGLDisplay;
 
-    const-string v3, ")"
+    iget-object p1, p1, LWe/c;->c:Landroid/opengl/EGLConfig;
 
-    invoke-static {v0, v2, v1, p0, v3}, LA3/h2;->h(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    const/4 v3, 0x0
 
-    move-result-object p0
+    invoke-static {v1, p1, v0, v3}, Landroid/opengl/EGL14;->eglCreatePbufferSurface(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLConfig;[II)Landroid/opengl/EGLSurface;
 
-    return-object p0
+    move-result-object p1
+
+    invoke-static {p1}, Lcom/xiaomi/gl/MIGLUtil;->checkEglSurface(Landroid/opengl/EGLSurface;)V
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "createOffscreenSurface "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, LWe/e;->a:LWe/c;
+
+    iget-object v1, v1, LWe/c;->a:Landroid/opengl/EGLDisplay;
+
+    invoke-virtual {v1}, Landroid/opengl/EGLObjectHandle;->getNativeHandle()J
+
+    move-result-wide v3
+
+    invoke-virtual {v0, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "EglOffscreenSurface"
+
+    invoke-static {v1, v0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    iput-object p1, p0, LWe/e;->b:Landroid/opengl/EGLSurface;
+
+    iput v2, p0, LWe/e;->c:I
+
+    iput v2, p0, LWe/e;->d:I
+
+    return-void
 .end method

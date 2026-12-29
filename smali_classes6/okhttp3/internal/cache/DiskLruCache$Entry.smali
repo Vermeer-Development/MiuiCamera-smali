@@ -34,7 +34,7 @@
         "Lokio/Source;",
         "newSource",
         "(I)Lokio/Source;",
-        "Lkf/A;",
+        "Lnf/x;",
         "setLengths$okhttp",
         "(Ljava/util/List;)V",
         "setLengths",
@@ -155,7 +155,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -288,7 +288,7 @@
 
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo v0, "unexpected journal line: "
+    const-string v0, "unexpected journal line: "
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->k(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
 
@@ -461,7 +461,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "strings"
+    const-string v0, "strings"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -515,7 +515,7 @@
     :catch_0
     invoke-direct {p0, p1}, Lokhttp3/internal/cache/DiskLruCache$Entry;->invalidLengths(Ljava/util/List;)Ljava/lang/Void;
 
-    new-instance p0, Lkf/c;
+    new-instance p0, LVg/v;
 
     invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
@@ -524,7 +524,7 @@
     :cond_1
     invoke-direct {p0, p1}, Lokhttp3/internal/cache/DiskLruCache$Entry;->invalidLengths(Ljava/util/List;)Ljava/lang/Void;
 
-    new-instance p0, Lkf/c;
+    new-instance p0, LVg/v;
 
     invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
@@ -564,7 +564,7 @@
 .end method
 
 .method public final snapshot$okhttp()Lokhttp3/internal/cache/DiskLruCache$Snapshot;
-    .locals 10
+    .locals 9
 
     iget-object v0, p0, Lokhttp3/internal/cache/DiskLruCache$Entry;->this$0:Lokhttp3/internal/cache/DiskLruCache;
 
@@ -644,46 +644,46 @@
     return-object v1
 
     :cond_4
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance v7, Ljava/util/ArrayList;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v7}, Ljava/util/ArrayList;-><init>()V
 
-    iget-object v2, p0, Lokhttp3/internal/cache/DiskLruCache$Entry;->lengths:[J
+    iget-object v0, p0, Lokhttp3/internal/cache/DiskLruCache$Entry;->lengths:[J
 
-    invoke-virtual {v2}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v0
 
-    move-object v8, v2
+    move-object v8, v0
 
     check-cast v8, [J
 
     :try_start_0
-    iget-object v2, p0, Lokhttp3/internal/cache/DiskLruCache$Entry;->this$0:Lokhttp3/internal/cache/DiskLruCache;
+    iget-object v0, p0, Lokhttp3/internal/cache/DiskLruCache$Entry;->this$0:Lokhttp3/internal/cache/DiskLruCache;
 
-    invoke-virtual {v2}, Lokhttp3/internal/cache/DiskLruCache;->getValueCount$okhttp()I
+    invoke-virtual {v0}, Lokhttp3/internal/cache/DiskLruCache;->getValueCount$okhttp()I
 
-    move-result v2
+    move-result v0
 
-    const/4 v3, 0x0
+    const/4 v2, 0x0
 
     :goto_1
-    if-ge v3, v2, :cond_5
+    if-ge v2, v0, :cond_5
 
-    add-int/lit8 v4, v3, 0x1
+    add-int/lit8 v3, v2, 0x1
 
-    invoke-direct {p0, v3}, Lokhttp3/internal/cache/DiskLruCache$Entry;->newSource(I)Lokio/Source;
+    invoke-direct {p0, v2}, Lokhttp3/internal/cache/DiskLruCache$Entry;->newSource(I)Lokio/Source;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-interface {v0, v3}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+    invoke-interface {v7, v2}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    move v3, v4
+    move v2, v3
 
     goto :goto_1
 
     :cond_5
-    new-instance v9, Lokhttp3/internal/cache/DiskLruCache$Snapshot;
+    new-instance v2, Lokhttp3/internal/cache/DiskLruCache$Snapshot;
 
     iget-object v3, p0, Lokhttp3/internal/cache/DiskLruCache$Entry;->this$0:Lokhttp3/internal/cache/DiskLruCache;
 
@@ -691,18 +691,14 @@
 
     iget-wide v5, p0, Lokhttp3/internal/cache/DiskLruCache$Entry;->sequenceNumber:J
 
-    move-object v2, v9
-
-    move-object v7, v0
-
     invoke-direct/range {v2 .. v8}, Lokhttp3/internal/cache/DiskLruCache$Snapshot;-><init>(Lokhttp3/internal/cache/DiskLruCache;Ljava/lang/String;JLjava/util/List;[J)V
     :try_end_0
     .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
-    return-object v9
+    return-object v2
 
     :catch_0
-    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+    invoke-interface {v7}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
@@ -743,7 +739,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "writer"
+    const-string v0, "writer"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

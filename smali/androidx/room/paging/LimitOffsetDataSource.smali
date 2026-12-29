@@ -170,7 +170,7 @@
 .end method
 
 .method public varargs constructor <init>(Landroidx/room/RoomDatabase;Landroidx/sqlite/db/SupportSQLiteQuery;ZZ[Ljava/lang/String;)V
-    .locals 6
+    .locals 0
     .param p1    # Landroidx/room/RoomDatabase;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -187,19 +187,9 @@
     .line 2
     invoke-static {p2}, Landroidx/room/RoomSQLiteQuery;->copyFrom(Landroidx/sqlite/db/SupportSQLiteQuery;)Landroidx/room/RoomSQLiteQuery;
 
-    move-result-object v2
+    move-result-object p2
 
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move v3, p3
-
-    move v4, p4
-
-    move-object v5, p5
-
-    invoke-direct/range {v0 .. v5}, Landroidx/room/paging/LimitOffsetDataSource;-><init>(Landroidx/room/RoomDatabase;Landroidx/room/RoomSQLiteQuery;ZZ[Ljava/lang/String;)V
+    invoke-direct/range {p0 .. p5}, Landroidx/room/paging/LimitOffsetDataSource;-><init>(Landroidx/room/RoomDatabase;Landroidx/room/RoomSQLiteQuery;ZZ[Ljava/lang/String;)V
 
     return-void
 .end method
@@ -435,9 +425,7 @@
 
     invoke-direct {p0}, Landroidx/room/paging/LimitOffsetDataSource;->registerObserverIfNecessary()V
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     iget-object v1, p0, Landroidx/room/paging/LimitOffsetDataSource;->mDb:Landroidx/room/RoomDatabase;
 

@@ -27,7 +27,7 @@
         "fps",
         "<init>",
         "(Lcom/faceunity/core/camera/scheduler/CustomFpsScheduler;I)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "rotationTimeControl",
         "()V",
         "run",

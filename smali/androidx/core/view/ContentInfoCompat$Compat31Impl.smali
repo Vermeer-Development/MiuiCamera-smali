@@ -42,7 +42,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Landroidx/core/view/a;->b(Ljava/lang/Object;)Landroid/view/ContentInfo;
+    invoke-static {p1}, LFh/a;->e(Ljava/lang/Object;)Landroid/view/ContentInfo;
 
     move-result-object p1
 
@@ -60,7 +60,7 @@
 
     iget-object p0, p0, Landroidx/core/view/ContentInfoCompat$Compat31Impl;->mWrapped:Landroid/view/ContentInfo;
 
-    invoke-static {p0}, Landroidx/core/view/f;->a(Landroid/view/ContentInfo;)Landroid/content/ClipData;
+    invoke-static {p0}, Landroidx/appsearch/platformstorage/w;->c(Landroid/view/ContentInfo;)Landroid/content/ClipData;
 
     move-result-object p0
 
@@ -74,7 +74,7 @@
 
     iget-object p0, p0, Landroidx/core/view/ContentInfoCompat$Compat31Impl;->mWrapped:Landroid/view/ContentInfo;
 
-    invoke-static {p0}, Landroidx/core/view/i;->c(Landroid/view/ContentInfo;)Landroid/os/Bundle;
+    invoke-static {p0}, Landroidx/appfunctions/b;->e(Landroid/view/ContentInfo;)Landroid/os/Bundle;
 
     move-result-object p0
 
@@ -86,7 +86,7 @@
 
     iget-object p0, p0, Landroidx/core/view/ContentInfoCompat$Compat31Impl;->mWrapped:Landroid/view/ContentInfo;
 
-    invoke-static {p0}, Landroidx/core/view/g;->a(Landroid/view/ContentInfo;)I
+    invoke-static {p0}, Landroidx/appsearch/platformstorage/o;->a(Landroid/view/ContentInfo;)I
 
     move-result p0
 
@@ -100,7 +100,7 @@
 
     iget-object p0, p0, Landroidx/core/view/ContentInfoCompat$Compat31Impl;->mWrapped:Landroid/view/ContentInfo;
 
-    invoke-static {p0}, Landroidx/core/view/h;->b(Landroid/view/ContentInfo;)Landroid/net/Uri;
+    invoke-static {p0}, Landroidx/appfunctions/a;->e(Landroid/view/ContentInfo;)Landroid/net/Uri;
 
     move-result-object p0
 
@@ -112,7 +112,7 @@
 
     iget-object p0, p0, Landroidx/core/view/ContentInfoCompat$Compat31Impl;->mWrapped:Landroid/view/ContentInfo;
 
-    invoke-static {p0}, Landroidx/core/view/j;->a(Landroid/view/ContentInfo;)I
+    invoke-static {p0}, Landroidx/appfunctions/c;->a(Landroid/view/ContentInfo;)I
 
     move-result p0
 

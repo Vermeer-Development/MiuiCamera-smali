@@ -80,14 +80,13 @@
 
     invoke-virtual {v0}, Lio/reactivex/internal/schedulers/NewThreadWorker;->shutdown()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lio/reactivex/Scheduler$DisposeTask;->w:Lio/reactivex/Scheduler$Worker;
 
     invoke-interface {p0}, Lio/reactivex/disposables/Disposable;->dispose()V
 
-    :goto_0
     return-void
 .end method
 

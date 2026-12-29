@@ -89,7 +89,7 @@
     .line 3
     instance-of v0, p0, Landroidx/datastore/preferences/protobuf/LazyStringList;
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_5
 
     .line 4
     check-cast p0, Landroidx/datastore/preferences/protobuf/LazyStringList;
@@ -118,7 +118,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_6
+    if-eqz v1, :cond_4
 
     invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -212,25 +212,26 @@
 
     goto :goto_0
 
-    .line 17
     :cond_4
+    return-void
+
+    .line 17
+    :cond_5
     instance-of v0, p0, Landroidx/datastore/preferences/protobuf/PrimitiveNonBoxingCollection;
 
-    if-eqz v0, :cond_5
+    if-eqz v0, :cond_6
 
     .line 18
     check-cast p0, Ljava/util/Collection;
 
     invoke-interface {p1, p0}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
 
-    goto :goto_2
+    return-void
 
     .line 19
-    :cond_5
+    :cond_6
     invoke-static {p0, p1}, Landroidx/datastore/preferences/protobuf/AbstractMessageLite$Builder;->addAllCheckingNulls(Ljava/lang/Iterable;Ljava/util/List;)V
 
-    :cond_6
-    :goto_2
     return-void
 .end method
 
@@ -540,15 +541,7 @@
     :catch_0
     move-exception p1
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
     .line 16
-    :goto_0
     new-instance v0, Ljava/lang/RuntimeException;
 
     const-string v1, "ByteString"
@@ -561,8 +554,10 @@
 
     throw v0
 
+    :catch_1
+    move-exception p0
+
     .line 17
-    :goto_1
     throw p0
 .end method
 
@@ -605,15 +600,7 @@
     :catch_0
     move-exception p1
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
     .line 21
-    :goto_0
     new-instance p2, Ljava/lang/RuntimeException;
 
     const-string v0, "ByteString"
@@ -626,8 +613,10 @@
 
     throw p2
 
+    :catch_1
+    move-exception p0
+
     .line 22
-    :goto_1
     throw p0
 .end method
 
@@ -848,15 +837,7 @@
     :catch_0
     move-exception p1
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
     .line 27
-    :goto_0
     new-instance p2, Ljava/lang/RuntimeException;
 
     const-string p3, "byte array"
@@ -869,8 +850,10 @@
 
     throw p2
 
+    :catch_1
+    move-exception p0
+
     .line 28
-    :goto_1
     throw p0
 .end method
 
@@ -912,15 +895,7 @@
     :catch_0
     move-exception p1
 
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
     .line 33
-    :goto_0
     new-instance p2, Ljava/lang/RuntimeException;
 
     const-string p3, "byte array"
@@ -933,8 +908,10 @@
 
     throw p2
 
+    :catch_1
+    move-exception p0
+
     .line 34
-    :goto_1
     throw p0
 .end method
 

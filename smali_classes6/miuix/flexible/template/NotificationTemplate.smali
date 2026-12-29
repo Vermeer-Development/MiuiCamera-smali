@@ -35,7 +35,7 @@
 
     sput-object v0, Lmiuix/flexible/template/NotificationTemplate;->NORMAL_PARAMS:Landroid/util/SparseArray;
 
-    sget v1, Lai/a;->area_head:I
+    sget v1, Lei/a;->area_head:I
 
     const/4 v2, 0x1
 
@@ -55,7 +55,7 @@
 
     invoke-virtual {v0, v1, v4}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v4, Lai/a;->view_auxiliary:I
+    sget v4, Lei/a;->view_auxiliary:I
 
     const/4 v7, 0x2
 
@@ -67,7 +67,7 @@
 
     invoke-virtual {v0, v4, v9}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v9, Lai/a;->area_title:I
+    sget v9, Lei/a;->area_title:I
 
     const/4 v10, 0x3
 
@@ -79,7 +79,7 @@
 
     invoke-virtual {v0, v9, v11}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v11, Lai/a;->area_title_comment:I
+    sget v11, Lei/a;->area_title_comment:I
 
     invoke-static {v10, v3, v3, v6, v10}, Lmiuix/flexible/template/AbstractMarkTemplate;->generateLayoutParams(IFFII)Lmiuix/flexible/view/HyperCellLayout$a;
 
@@ -93,7 +93,7 @@
 
     invoke-virtual {v0, v11, v12}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v12, Lai/a;->view_auxiliary2:I
+    sget v12, Lei/a;->view_auxiliary2:I
 
     const/4 v14, 0x4
 
@@ -103,7 +103,7 @@
 
     invoke-virtual {v0, v12, v15}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v15, Lai/a;->area_comment:I
+    sget v15, Lei/a;->area_comment:I
 
     const/4 v14, 0x5
 
@@ -117,7 +117,7 @@
 
     invoke-virtual {v0, v15, v8}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v8, Lai/a;->area_content:I
+    sget v8, Lei/a;->area_content:I
 
     const/4 v13, 0x6
 
@@ -131,7 +131,7 @@
 
     invoke-virtual {v0, v8, v14}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v14, Lai/a;->area_end:I
+    sget v14, Lei/a;->area_end:I
 
     const/16 v6, 0x11
 
@@ -143,7 +143,7 @@
 
     invoke-virtual {v7, v13, v5, v5}, Lmiuix/flexible/view/HyperCellLayout$a;->a(III)V
 
-    invoke-static {v0, v14, v7}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v14, v7}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -283,13 +283,10 @@
     :goto_0
     if-nez p0, :cond_1
 
-    goto :goto_1
+    return-object p1
 
     :cond_1
-    move-object p1, p0
-
-    :goto_1
-    return-object p1
+    return-object p0
 .end method
 
 .method public onAddAuxiliaryViews(Landroid/view/ViewGroup;)V
@@ -299,7 +296,7 @@
 
     iget-object v0, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mContext:Landroid/content/Context;
 
-    sget v1, Lai/a;->view_auxiliary:I
+    sget v1, Lei/a;->view_auxiliary:I
 
     const/4 v2, -0x1
 
@@ -309,7 +306,7 @@
 
     iget-object p0, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mContext:Landroid/content/Context;
 
-    sget v0, Lai/a;->view_auxiliary2:I
+    sget v0, Lei/a;->view_auxiliary2:I
 
     invoke-static {p1, p0, v0, v2, v3}, Lmiuix/flexible/template/AbstractMarkTemplate;->addAuxiliaryView(Landroid/view/ViewGroup;Landroid/content/Context;III)V
 

@@ -21,7 +21,7 @@
 
 
 # static fields
-.field public static final W:Ljava/lang/String;
+.field public static final V:Ljava/lang/String;
 
 
 # direct methods
@@ -38,7 +38,7 @@
 
     move-result-object v0
 
-    sput-object v0, Landroid/support/v4/app/a;->W:Ljava/lang/String;
+    sput-object v0, Landroid/support/v4/app/a;->V:Ljava/lang/String;
 
     return-void
 .end method

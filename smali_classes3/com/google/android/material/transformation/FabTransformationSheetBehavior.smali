@@ -58,7 +58,7 @@
 
     if-nez v1, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
     check-cast v0, Landroidx/coordinatorlayout/widget/CoordinatorLayout;
@@ -183,6 +183,7 @@
     iput-object p1, p0, Lcom/google/android/material/transformation/FabTransformationSheetBehavior;->importantForAccessibilityMap:Ljava/util/Map;
 
     :cond_7
+    :goto_3
     return-void
 .end method
 

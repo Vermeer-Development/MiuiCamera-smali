@@ -3,29 +3,51 @@
 .source "SourceFile"
 
 # interfaces
-.implements LS3/a;
-.implements LY3/b;
-.implements LY3/d;
-.implements LY3/c;
-.implements LY3/f;
-.implements LZ5/a$j;
+.implements LU3/a;
 
 
 # direct methods
-.method public static a()LY3/a;
+.method public static impl()Ljava/util/Optional;
     .locals 2
-    .annotation runtime Ljava/lang/Deprecated;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Optional<",
+            "LY3/a;",
+            ">;"
+        }
     .end annotation
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
     const-class v1, LY3/a;
 
-    invoke-virtual {v0, v1}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    check-cast v0, LY3/a;
-
     return-object v0
+.end method
+
+
+# virtual methods
+.method public abstract Gg()V
+.end method
+
+.method public abstract Q1()V
+.end method
+
+.method public abstract S0()Z
+.end method
+
+.method public abstract U4(F)Z
+.end method
+
+.method public abstract pa()V
+.end method
+
+.method public abstract v3()V
+.end method
+
+.method public abstract v7()V
 .end method

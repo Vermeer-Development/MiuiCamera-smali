@@ -4,19 +4,19 @@
 
 
 # static fields
+.field public static final o0:I
+
 .field public static final p0:I
 
-.field public static final q0:I
+.field public static final q0:F
 
-.field public static final r0:F
+.field public static final r0:I
 
 .field public static final s0:I
 
 .field public static final t0:I
 
 .field public static final u0:I
-
-.field public static final v0:I
 
 
 # instance fields
@@ -36,9 +36,11 @@
 
 .field public final c:Landroid/graphics/RectF;
 
+.field public final c0:Lmj/g;
+
 .field public final d:Landroid/graphics/RectF;
 
-.field public final d0:Lij/g;
+.field public d0:I
 
 .field public final e:Landroid/graphics/RectF;
 
@@ -50,23 +52,23 @@
 
 .field public g:F
 
-.field public g0:I
+.field public g0:Landroid/os/HandlerThread;
 
 .field public h:F
 
-.field public h0:Landroid/os/HandlerThread;
+.field public h0:Lcom/android/camera/ui/x0;
 
 .field public i:I
 
-.field public i0:Lcom/android/camera/ui/y0;
+.field public i0:Lcom/android/camera/ui/w0;
 
 .field public j:Z
 
-.field public j0:Lcom/android/camera/ui/x0;
+.field public j0:Z
 
 .field public k:Z
 
-.field public k0:Z
+.field public final k0:Landroid/animation/ObjectAnimator;
 
 .field public l:Z
 
@@ -74,15 +76,13 @@
 
 .field public final m:Landroid/graphics/Point;
 
-.field public final m0:Landroid/animation/ObjectAnimator;
+.field public m0:I
 
 .field public final n:Landroid/graphics/Point;
 
-.field public n0:I
+.field public n0:Landroid/graphics/PointF;
 
 .field public final o:Landroid/graphics/Point;
-
-.field public o0:Landroid/graphics/PointF;
 
 .field public final p:Landroid/graphics/PointF;
 
@@ -109,33 +109,33 @@
 
     const/high16 v0, 0x42800000    # 64.0f
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v0
 
-    sput v0, Lcom/android/camera/ui/V6EffectCropView;->p0:I
+    sput v0, Lcom/android/camera/ui/V6EffectCropView;->o0:I
 
     const/high16 v0, 0x41200000    # 10.0f
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v1
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v0
 
     mul-int/2addr v0, v1
 
-    sput v0, Lcom/android/camera/ui/V6EffectCropView;->q0:I
+    sput v0, Lcom/android/camera/ui/V6EffectCropView;->p0:I
 
     const/high16 v0, 0x41f00000    # 30.0f
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v1
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v0
 
@@ -143,39 +143,39 @@
 
     int-to-float v0, v0
 
-    sput v0, Lcom/android/camera/ui/V6EffectCropView;->r0:F
+    sput v0, Lcom/android/camera/ui/V6EffectCropView;->q0:F
 
     const/high16 v0, 0x41900000    # 18.0f
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
+
+    move-result v0
+
+    sput v0, Lcom/android/camera/ui/V6EffectCropView;->r0:I
+
+    const/high16 v0, 0x42100000    # 36.0f
+
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v0
 
     sput v0, Lcom/android/camera/ui/V6EffectCropView;->s0:I
 
-    const/high16 v0, 0x42100000    # 36.0f
+    const/high16 v0, 0x41a00000    # 20.0f
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v0
 
     sput v0, Lcom/android/camera/ui/V6EffectCropView;->t0:I
 
-    const/high16 v0, 0x41a00000    # 20.0f
+    const/high16 v0, 0x40a00000    # 5.0f
 
-    invoke-static {v0}, Ls0/e;->b(F)I
+    invoke-static {v0}, Lu0/d;->b(F)I
 
     move-result v0
 
     sput v0, Lcom/android/camera/ui/V6EffectCropView;->u0:I
-
-    const/high16 v0, 0x40a00000    # 5.0f
-
-    invoke-static {v0}, Ls0/e;->b(F)I
-
-    move-result v0
-
-    sput v0, Lcom/android/camera/ui/V6EffectCropView;->v0:I
 
     return-void
 .end method
@@ -257,15 +257,15 @@
 
     iput p2, p0, Lcom/android/camera/ui/V6EffectCropView;->w:I
 
-    new-instance v2, Lij/g;
+    new-instance v2, Lmj/g;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
-    iput-object v2, p0, Lcom/android/camera/ui/V6EffectCropView;->d0:Lij/g;
+    iput-object v2, p0, Lcom/android/camera/ui/V6EffectCropView;->c0:Lmj/g;
+
+    iput p2, p0, Lcom/android/camera/ui/V6EffectCropView;->d0:I
 
     iput p2, p0, Lcom/android/camera/ui/V6EffectCropView;->e0:I
-
-    iput p2, p0, Lcom/android/camera/ui/V6EffectCropView;->f0:I
 
     new-instance p2, Lcom/android/camera/ui/V6EffectCropView$a;
 
@@ -285,13 +285,13 @@
 
     invoke-virtual {v2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    sget-boolean v4, LG7/b;->i:Z
+    sget-boolean v4, LI7/c;->i:Z
 
-    sget-object v4, LG7/b$b;->a:LG7/b;
+    sget-object v4, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-boolean v4, LG7/c;->c:Z
+    sget-boolean v4, LI7/d;->c:Z
 
     if-eqz v4, :cond_0
 
@@ -343,7 +343,7 @@
 
     check-cast v2, Landroid/animation/ObjectAnimator;
 
-    iput-object v2, p0, Lcom/android/camera/ui/V6EffectCropView;->l0:Landroid/animation/ObjectAnimator;
+    iput-object v2, p0, Lcom/android/camera/ui/V6EffectCropView;->k0:Landroid/animation/ObjectAnimator;
 
     const v3, 0x7f020024
 
@@ -353,7 +353,7 @@
 
     check-cast p1, Landroid/animation/ObjectAnimator;
 
-    iput-object p1, p0, Lcom/android/camera/ui/V6EffectCropView;->m0:Landroid/animation/ObjectAnimator;
+    iput-object p1, p0, Lcom/android/camera/ui/V6EffectCropView;->l0:Landroid/animation/ObjectAnimator;
 
     invoke-static {}, Lcom/android/camera/effect/EffectController;->p()Lcom/android/camera/effect/EffectController;
 
@@ -445,7 +445,7 @@
 
     sub-float/2addr p2, p0
 
-    invoke-static {p3, p0, p2, v2}, LA/y3;->a(FFFF)F
+    invoke-static {p3, p0, p2, v2}, LA2/l;->c(FFFF)F
 
     move-result v2
 
@@ -498,7 +498,7 @@
 
     if-nez v3, :cond_0
 
-    return v1
+    goto :goto_2
 
     :cond_0
     iget v4, v3, Landroid/graphics/Point;->x:I
@@ -523,6 +523,7 @@
     return p0
 
     :cond_3
+    :goto_2
     return v1
 .end method
 
@@ -531,55 +532,56 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result v0
 
-    const/4 v1, 0x1
-
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ls0/e;->u()Z
+    invoke-static {}, Lu0/d;->u()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    return v1
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    return v1
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/s0;
+    const-class v1, Lh0/y0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/s0;
+    check-cast v0, Lh0/y0;
 
-    invoke-virtual {v0}, Lf0/s0;->b()I
+    invoke-virtual {v0}, Lh0/y0;->b()I
 
     move-result v0
 
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -597,17 +599,17 @@
 .method private getPreviewRect()Landroid/graphics/Rect;
     .locals 1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    const-class v0, Lf0/s0;
+    const-class v0, Lh0/y0;
 
-    invoke-virtual {p0, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lf0/s0;
+    check-cast p0, Lh0/y0;
 
     if-nez p0, :cond_0
 
@@ -616,7 +618,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lf0/s0;->b()I
+    invoke-virtual {p0}, Lh0/y0;->b()I
 
     move-result p0
 
@@ -627,18 +629,17 @@
 
     const/4 p0, 0x1
 
-    invoke-static {p0}, Ls0/b;->t(I)Landroid/graphics/Rect;
+    invoke-static {p0}, Lu0/b;->t(I)Landroid/graphics/Rect;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
-    invoke-static {}, Lcom/android/camera/data/data/A;->i()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->i()Landroid/graphics/Rect;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -691,7 +692,7 @@
 .method private getTiltParallelAnimStart()I
     .locals 0
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->i()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->i()Landroid/graphics/Rect;
 
     move-result-object p0
 
@@ -705,7 +706,7 @@
 .method private getTiltParallelDefaultWidth()I
     .locals 0
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->i()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->i()Landroid/graphics/Rect;
 
     move-result-object p0
 
@@ -751,11 +752,11 @@
 
     move-result v0
 
-    sget v1, Lcom/android/camera/ui/V6EffectCropView;->q0:I
+    sget v1, Lcom/android/camera/ui/V6EffectCropView;->p0:I
 
     if-ge v0, v1, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/ui/V6EffectCropView;->e:Landroid/graphics/RectF;
@@ -976,7 +977,7 @@
     :cond_7
     if-ne v2, v7, :cond_8
 
-    sget p1, Lcom/android/camera/ui/V6EffectCropView;->p0:I
+    sget p1, Lcom/android/camera/ui/V6EffectCropView;->o0:I
 
     mul-int/2addr p1, p1
 
@@ -1007,6 +1008,7 @@
     invoke-virtual {v4, p1, p0}, Landroid/graphics/Point;->set(II)V
 
     :cond_8
+    :goto_1
     return-void
 .end method
 
@@ -1029,23 +1031,23 @@
 
     move-result-object p0
 
-    iget-object v1, p0, Lcom/android/camera/effect/EffectController;->z:LP0/c;
+    iget-object v1, p0, Lcom/android/camera/effect/EffectController;->z:LR0/c;
 
-    iget-object v2, v1, LP0/c;->a:Landroid/graphics/RectF;
+    iget-object v2, v1, LR0/c;->a:Landroid/graphics/RectF;
 
     const/4 v3, 0x0
 
     invoke-virtual {v2, v3, v3, v3, v3}, Landroid/graphics/RectF;->set(FFFF)V
 
-    iget-object v2, v1, LP0/c;->b:Landroid/graphics/PointF;
+    iget-object v2, v1, LR0/c;->b:Landroid/graphics/PointF;
 
     invoke-virtual {v2, v3, v3}, Landroid/graphics/PointF;->set(FF)V
 
-    iget-object v2, v1, LP0/c;->c:Landroid/graphics/PointF;
+    iget-object v2, v1, LR0/c;->c:Landroid/graphics/PointF;
 
     invoke-virtual {v2, v3, v3}, Landroid/graphics/PointF;->set(FF)V
 
-    iput v3, v1, LP0/c;->e:F
+    iput v3, v1, LR0/c;->e:F
 
     iget-object v2, p0, Lcom/android/camera/effect/EffectController;->E:Ljava/lang/ref/WeakReference;
 
@@ -1065,13 +1067,13 @@
     :goto_0
     if-eqz v2, :cond_2
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v3
 
     const-class v4, Lcom/android/camera/data/data/runing/ComponentRunningTiltValue;
 
-    invoke-virtual {v3, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v3, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -1091,12 +1093,12 @@
 
     if-eqz v3, :cond_1
 
-    sget-object v3, LRe/d;->j:LRe/d;
+    sget-object v3, LTe/d;->j:LTe/d;
 
     goto :goto_1
 
     :cond_1
-    sget-object v3, LRe/d;->k:LRe/d;
+    sget-object v3, LTe/d;->k:LTe/d;
 
     :goto_1
     iget p0, p0, Lcom/android/camera/effect/EffectController;->y:F
@@ -1109,7 +1111,7 @@
 
     move-result-object p0
 
-    invoke-interface {v2, v3, p0}, Lcom/android/camera/ui/h0;->c(LRe/d;[Ljava/lang/Object;)V
+    invoke-interface {v2, v3, p0}, Lcom/android/camera/ui/h0;->g(LTe/d;[Ljava/lang/Object;)V
 
     :cond_2
     invoke-static {}, Lcom/android/camera/effect/EffectController;->p()Lcom/android/camera/effect/EffectController;
@@ -1125,7 +1127,7 @@
 .method public final d()V
     .locals 10
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->e0()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->e0()Z
 
     move-result v0
 
@@ -1133,7 +1135,7 @@
 
     xor-int/2addr v0, v1
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->e0()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->e0()Z
 
     move-result v2
 
@@ -1141,13 +1143,13 @@
 
     if-eqz v2, :cond_0
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v2
 
     const-class v4, Lcom/android/camera/data/data/runing/ComponentRunningTiltValue;
 
-    invoke-virtual {v2, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v2, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -1173,17 +1175,23 @@
     :goto_0
     iget-boolean v4, p0, Lcom/android/camera/ui/V6EffectCropView;->j:Z
 
-    if-eqz v4, :cond_1
+    if-eqz v4, :cond_2
 
     iget-boolean v4, p0, Lcom/android/camera/ui/V6EffectCropView;->k:Z
 
-    if-ne v4, v0, :cond_1
+    if-ne v4, v0, :cond_2
 
     iget-boolean v4, p0, Lcom/android/camera/ui/V6EffectCropView;->l:Z
 
-    if-eq v4, v2, :cond_6
+    if-eq v4, v2, :cond_1
+
+    goto :goto_1
 
     :cond_1
+    return-void
+
+    :cond_2
+    :goto_1
     iput-boolean v1, p0, Lcom/android/camera/ui/V6EffectCropView;->j:Z
 
     iput v3, p0, Lcom/android/camera/ui/V6EffectCropView;->i:I
@@ -1194,7 +1202,7 @@
 
     iput-boolean v2, p0, Lcom/android/camera/ui/V6EffectCropView;->l:Z
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->e0()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->e0()Z
 
     move-result v0
 
@@ -1202,7 +1210,7 @@
 
     const/4 v5, 0x2
 
-    if-eqz v0, :cond_5
+    if-eqz v0, :cond_6
 
     iget-object v0, p0, Lcom/android/camera/ui/V6EffectCropView;->m:Landroid/graphics/Point;
 
@@ -1266,7 +1274,7 @@
 
     sub-int/2addr v0, v6
 
-    iput v0, p0, Lcom/android/camera/ui/V6EffectCropView;->e0:I
+    iput v0, p0, Lcom/android/camera/ui/V6EffectCropView;->d0:I
 
     iput v6, p0, Lcom/android/camera/ui/V6EffectCropView;->H:I
 
@@ -1278,7 +1286,7 @@
 
     sub-int/2addr v0, v6
 
-    iput v0, p0, Lcom/android/camera/ui/V6EffectCropView;->f0:I
+    iput v0, p0, Lcom/android/camera/ui/V6EffectCropView;->e0:I
 
     iput v6, p0, Lcom/android/camera/ui/V6EffectCropView;->M:I
 
@@ -1306,30 +1314,30 @@
 
     invoke-virtual {v4, v8, v9, v6, v0}, Landroid/graphics/RectF;->set(FFFF)V
 
-    iget-object v0, p0, Lcom/android/camera/ui/V6EffectCropView;->j0:Lcom/android/camera/ui/x0;
+    iget-object v0, p0, Lcom/android/camera/ui/V6EffectCropView;->i0:Lcom/android/camera/ui/w0;
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->sendEmptyMessage(I)Z
 
-    :cond_2
-    iget-object v0, p0, Lcom/android/camera/ui/V6EffectCropView;->i0:Lcom/android/camera/ui/y0;
+    :cond_3
+    iget-object v0, p0, Lcom/android/camera/ui/V6EffectCropView;->h0:Lcom/android/camera/ui/x0;
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_5
 
-    if-eqz v2, :cond_3
+    if-eqz v2, :cond_4
 
     move v1, v5
 
-    :cond_3
+    :cond_4
     invoke-virtual {v0, v1}, Landroid/os/Handler;->sendEmptyMessage(I)Z
 
-    :cond_4
+    :cond_5
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    goto :goto_1
+    goto :goto_2
 
-    :cond_5
+    :cond_6
     iget-object v0, p0, Lcom/android/camera/ui/V6EffectCropView;->c:Landroid/graphics/RectF;
 
     invoke-virtual {v4, v0}, Landroid/graphics/RectF;->set(Landroid/graphics/RectF;)V
@@ -1338,7 +1346,7 @@
 
     invoke-virtual {p0, v5, v0}, Landroid/view/View;->setLayerType(ILandroid/graphics/Paint;)V
 
-    :goto_1
+    :goto_2
     invoke-static {}, Lcom/android/camera/effect/EffectController;->p()Lcom/android/camera/effect/EffectController;
 
     move-result-object v0
@@ -1347,7 +1355,6 @@
 
     invoke-virtual {p0}, Lcom/android/camera/ui/V6EffectCropView;->g()V
 
-    :cond_6
     return-void
 .end method
 
@@ -1547,21 +1554,21 @@
 
     iget v1, p0, Lcom/android/camera/ui/V6EffectCropView;->t:F
 
-    iget-object v2, v0, Lcom/android/camera/effect/EffectController;->z:LP0/c;
+    iget-object v2, v0, Lcom/android/camera/effect/EffectController;->z:LR0/c;
 
-    iget-object v5, v2, LP0/c;->a:Landroid/graphics/RectF;
+    iget-object v5, v2, LR0/c;->a:Landroid/graphics/RectF;
 
     invoke-virtual {v5, v3}, Landroid/graphics/RectF;->set(Landroid/graphics/RectF;)V
 
-    iget-object v3, v2, LP0/c;->b:Landroid/graphics/PointF;
+    iget-object v3, v2, LR0/c;->b:Landroid/graphics/PointF;
 
     invoke-virtual {v3, v4}, Landroid/graphics/PointF;->set(Landroid/graphics/PointF;)V
 
-    iget-object v3, v2, LP0/c;->c:Landroid/graphics/PointF;
+    iget-object v3, v2, LR0/c;->c:Landroid/graphics/PointF;
 
     invoke-virtual {v3, v6}, Landroid/graphics/PointF;->set(Landroid/graphics/PointF;)V
 
-    iput v1, v2, LP0/c;->e:F
+    iput v1, v2, LR0/c;->e:F
 
     iget-object v1, v0, Lcom/android/camera/effect/EffectController;->E:Ljava/lang/ref/WeakReference;
 
@@ -1581,13 +1588,13 @@
     :goto_1
     if-eqz v1, :cond_4
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v3
 
     const-class v4, Lcom/android/camera/data/data/runing/ComponentRunningTiltValue;
 
-    invoke-virtual {v3, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v3, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -1607,12 +1614,12 @@
 
     if-eqz v3, :cond_3
 
-    sget-object v3, LRe/d;->j:LRe/d;
+    sget-object v3, LTe/d;->j:LTe/d;
 
     goto :goto_2
 
     :cond_3
-    sget-object v3, LRe/d;->k:LRe/d;
+    sget-object v3, LTe/d;->k:LTe/d;
 
     :goto_2
     iget v0, v0, Lcom/android/camera/effect/EffectController;->y:F
@@ -1625,7 +1632,7 @@
 
     move-result-object v0
 
-    invoke-interface {v1, v3, v0}, Lcom/android/camera/ui/h0;->c(LRe/d;[Ljava/lang/Object;)V
+    invoke-interface {v1, v3, v0}, Lcom/android/camera/ui/h0;->g(LTe/d;[Ljava/lang/Object;)V
 
     :cond_4
     iget-boolean v0, p0, Lcom/android/camera/ui/V6EffectCropView;->k:Z
@@ -1645,7 +1652,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-boolean v0, p0, Lcom/android/camera/ui/V6EffectCropView;->k:Z
@@ -1662,7 +1669,7 @@
 
     iget v2, v0, Landroid/graphics/RectF;->top:F
 
-    sget v3, Lcom/android/camera/ui/V6EffectCropView;->v0:I
+    sget v3, Lcom/android/camera/ui/V6EffectCropView;->u0:I
 
     int-to-float v3, v3
 
@@ -1689,6 +1696,7 @@
     invoke-virtual {p1, v1, v0, v3, p0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -1699,13 +1707,13 @@
 
     move-result-object p1
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result p2
 
     if-eqz p2, :cond_3
 
-    invoke-static {}, Ls0/j;->g()Z
+    invoke-static {}, Lu0/i;->g()Z
 
     move-result p2
 
@@ -1717,11 +1725,11 @@
 
     check-cast p2, Landroid/app/Activity;
 
-    invoke-static {p2}, Ls0/e;->f(Landroid/app/Activity;)I
+    invoke-static {p2}, Lu0/d;->f(Landroid/app/Activity;)I
 
     move-result p2
 
-    iput p2, p0, Lcom/android/camera/ui/V6EffectCropView;->n0:I
+    iput p2, p0, Lcom/android/camera/ui/V6EffectCropView;->m0:I
 
     invoke-virtual {p1}, Landroid/graphics/Rect;->width()I
 
@@ -1731,13 +1739,13 @@
 
     move-result p1
 
-    invoke-static {}, Ls0/j;->g()Z
+    invoke-static {}, Lu0/i;->g()Z
 
     move-result p3
 
     if-eqz p3, :cond_2
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result p3
 
@@ -1882,7 +1890,7 @@
 
     div-int/lit8 p2, p2, 0x3
 
-    iput p2, p0, Lcom/android/camera/ui/V6EffectCropView;->g0:I
+    iput p2, p0, Lcom/android/camera/ui/V6EffectCropView;->f0:I
 
     iget-boolean p1, p0, Lcom/android/camera/ui/V6EffectCropView;->j:Z
 

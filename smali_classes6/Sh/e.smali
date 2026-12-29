@@ -2,72 +2,54 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/view/View$OnLayoutChangeListener;
+
+
+# instance fields
+.field public final synthetic a:Lmiuix/appcompat/internal/view/menu/action/ResponsiveActionMenuView;
+
 
 # direct methods
-.method public static bridge synthetic a(Landroid/view/WindowInsetsController;)I
+.method public synthetic constructor <init>(Lmiuix/appcompat/internal/view/menu/action/ResponsiveActionMenuView;)V
     .locals 0
 
-    invoke-interface {p0}, Landroid/view/WindowInsetsController;->getSystemBarsBehavior()I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result p0
-
-    return p0
-.end method
-
-.method public static bridge synthetic b(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
-    .locals 0
-
-    invoke-virtual {p0, p1}, Landroid/view/WindowInsets;->getInsetsIgnoringVisibility(I)Landroid/graphics/Insets;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static bridge synthetic c(Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;)Landroid/view/Display;
-    .locals 0
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;->getDisplay()Landroid/view/Display;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static bridge synthetic d(Landroid/view/WindowManager;)Landroid/view/WindowMetrics;
-    .locals 0
-
-    invoke-interface {p0}, Landroid/view/WindowManager;->getCurrentWindowMetrics()Landroid/view/WindowMetrics;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static bridge synthetic e(Landroid/view/WindowInsetsAnimation;)Landroid/view/animation/Interpolator;
-    .locals 0
-
-    invoke-virtual {p0}, Landroid/view/WindowInsetsAnimation;->getInterpolator()Landroid/view/animation/Interpolator;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static bridge synthetic f(Landroid/view/WindowInsetsAnimationController;)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    invoke-interface {p0, v0}, Landroid/view/WindowInsetsAnimationController;->finish(Z)V
+    iput-object p1, p0, LSh/e;->a:Lmiuix/appcompat/internal/view/menu/action/ResponsiveActionMenuView;
 
     return-void
 .end method
 
-.method public static bridge synthetic g(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/String;)V
+
+# virtual methods
+.method public final onLayoutChange(Landroid/view/View;IIIIIIII)V
     .locals 0
 
-    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setStateDescription(Ljava/lang/CharSequence;)V
+    iget-object p0, p0, LSh/e;->a:Lmiuix/appcompat/internal/view/menu/action/ResponsiveActionMenuView;
 
+    iget-object p1, p0, Lmiuix/appcompat/internal/view/menu/action/ResponsiveActionMenuView;->M:LQh/f;
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p0}, Landroid/view/View;->getLeft()I
+
+    move-result p2
+
+    invoke-virtual {p0}, Landroid/view/View;->getTop()I
+
+    move-result p3
+
+    invoke-virtual {p0}, Landroid/view/View;->getRight()I
+
+    move-result p4
+
+    invoke-virtual {p0}, Landroid/view/View;->getBottom()I
+
+    move-result p0
+
+    invoke-virtual {p1, p2, p3, p4, p0}, Landroid/view/View;->layout(IIII)V
+
+    :cond_0
     return-void
 .end method

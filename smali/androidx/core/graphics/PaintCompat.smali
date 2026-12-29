@@ -105,7 +105,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/ThreadLocal;->set(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-object v1
 
     :cond_0
     iget-object v0, v1, Landroidx/core/util/Pair;->first:Ljava/lang/Object;
@@ -120,7 +120,6 @@
 
     invoke-virtual {v0}, Landroid/graphics/Rect;->setEmpty()V
 
-    :goto_0
     return-object v1
 .end method
 

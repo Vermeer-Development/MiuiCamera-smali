@@ -907,13 +907,12 @@
     :cond_4
     if-ne v2, p1, :cond_5
 
-    goto :goto_1
+    return p2
 
     :cond_5
-    const/4 p2, -0x1
+    const/4 p0, -0x1
 
-    :goto_1
-    return p2
+    return p0
 .end method
 
 .method private static getCorrectedParameterData(JZ)Lcom/google/zxing/aztec/detector/Detector$CorrectedParameter;
@@ -1580,12 +1579,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1798,97 +1796,95 @@
 
     if-ne p0, p4, :cond_3
 
-    move v2, v4
+    return v4
 
     :cond_3
     return v2
 .end method
 
 .method private sampleGrid(Lcom/google/zxing/common/BitMatrix;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;)Lcom/google/zxing/common/BitMatrix;
-    .locals 20
+    .locals 21
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/zxing/NotFoundException;
         }
     .end annotation
 
-    move-object/from16 v1, p1
-
     invoke-static {}, Lcom/google/zxing/common/GridSampler;->getInstance()Lcom/google/zxing/common/GridSampler;
 
-    move-result-object v0
+    move-result-object v1
 
     invoke-direct/range {p0 .. p0}, Lcom/google/zxing/aztec/detector/Detector;->getDimension()I
 
-    move-result v4
+    move-result v3
 
-    move v3, v4
+    int-to-float v0, v3
 
-    move v2, v4
+    const/high16 v2, 0x40000000    # 2.0f
 
-    int-to-float v4, v4
+    div-float/2addr v0, v2
 
-    const/high16 v5, 0x40000000    # 2.0f
+    move-object/from16 v2, p0
 
-    div-float v6, v4, v5
+    iget v2, v2, Lcom/google/zxing/aztec/detector/Detector;->nbCenterLayers:I
 
-    move-object/from16 v4, p0
+    int-to-float v4, v2
 
-    iget v8, v4, Lcom/google/zxing/aztec/detector/Detector;->nbCenterLayers:I
+    sub-float v5, v0, v4
 
-    int-to-float v4, v8
+    int-to-float v2, v2
 
-    sub-float v5, v6, v4
-
-    move v7, v5
-
-    move v4, v5
-
-    move v10, v5
-
-    int-to-float v8, v8
-
-    add-float/2addr v6, v8
-
-    move v8, v6
-
-    move v9, v6
-
-    move v11, v6
+    add-float v7, v0, v2
 
     invoke-virtual/range {p2 .. p2}, Lcom/google/zxing/ResultPoint;->getX()F
 
-    move-result v12
+    move-result v13
 
     invoke-virtual/range {p2 .. p2}, Lcom/google/zxing/ResultPoint;->getY()F
 
-    move-result v13
+    move-result v14
 
     invoke-virtual/range {p3 .. p3}, Lcom/google/zxing/ResultPoint;->getX()F
 
-    move-result v14
+    move-result v15
 
     invoke-virtual/range {p3 .. p3}, Lcom/google/zxing/ResultPoint;->getY()F
 
-    move-result v15
+    move-result v16
 
     invoke-virtual/range {p4 .. p4}, Lcom/google/zxing/ResultPoint;->getX()F
 
-    move-result v16
+    move-result v17
 
     invoke-virtual/range {p4 .. p4}, Lcom/google/zxing/ResultPoint;->getY()F
 
-    move-result v17
+    move-result v18
 
     invoke-virtual/range {p5 .. p5}, Lcom/google/zxing/ResultPoint;->getX()F
 
-    move-result v18
+    move-result v19
 
     invoke-virtual/range {p5 .. p5}, Lcom/google/zxing/ResultPoint;->getY()F
 
-    move-result v19
+    move-result v20
 
-    invoke-virtual/range {v0 .. v19}, Lcom/google/zxing/common/GridSampler;->sampleGrid(Lcom/google/zxing/common/BitMatrix;IIFFFFFFFFFFFFFFFF)Lcom/google/zxing/common/BitMatrix;
+    move v4, v3
+
+    move v6, v5
+
+    move v8, v5
+
+    move v9, v7
+
+    move v10, v7
+
+    move v11, v5
+
+    move v12, v7
+
+    move-object/from16 v2, p1
+
+    invoke-virtual/range {v1 .. v20}, Lcom/google/zxing/common/GridSampler;->sampleGrid(Lcom/google/zxing/common/BitMatrix;IIFFFFFFFFFFFFFFFF)Lcom/google/zxing/common/BitMatrix;
 
     move-result-object v0
 
@@ -2089,22 +2085,20 @@
     move-result-object v5
 
     .line 9
-    invoke-direct {p0, v0}, Lcom/google/zxing/aztec/detector/Detector;->getMatrixCornerPoints([Lcom/google/zxing/ResultPoint;)[Lcom/google/zxing/ResultPoint;
+    invoke-direct {v1, v0}, Lcom/google/zxing/aztec/detector/Detector;->getMatrixCornerPoints([Lcom/google/zxing/ResultPoint;)[Lcom/google/zxing/ResultPoint;
 
     move-result-object v6
 
     .line 10
-    new-instance p1, Lcom/google/zxing/aztec/AztecDetectorResult;
+    new-instance v4, Lcom/google/zxing/aztec/AztecDetectorResult;
 
-    iget-boolean v7, p0, Lcom/google/zxing/aztec/detector/Detector;->compact:Z
+    iget-boolean v7, v1, Lcom/google/zxing/aztec/detector/Detector;->compact:Z
 
-    iget v8, p0, Lcom/google/zxing/aztec/detector/Detector;->nbDataBlocks:I
+    iget v8, v1, Lcom/google/zxing/aztec/detector/Detector;->nbDataBlocks:I
 
-    iget v9, p0, Lcom/google/zxing/aztec/detector/Detector;->nbLayers:I
-
-    move-object v4, p1
+    iget v9, v1, Lcom/google/zxing/aztec/detector/Detector;->nbLayers:I
 
     invoke-direct/range {v4 .. v10}, Lcom/google/zxing/aztec/AztecDetectorResult;-><init>(Lcom/google/zxing/common/BitMatrix;[Lcom/google/zxing/ResultPoint;ZIII)V
 
-    return-object p1
+    return-object v4
 .end method

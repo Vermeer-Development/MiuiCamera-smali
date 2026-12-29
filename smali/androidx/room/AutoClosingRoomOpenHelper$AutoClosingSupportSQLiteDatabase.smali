@@ -27,7 +27,7 @@
         "autoCloser",
         "<init>",
         "(Landroidx/room/AutoCloser;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "pokeOpen",
         "()V",
         "",
@@ -312,7 +312,7 @@
 
     invoke-direct {v0, p1, p2, p3}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$delete$1;-><init>(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -417,7 +417,7 @@
 
     invoke-direct {v0, p1}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$execSQL$1;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -445,7 +445,7 @@
 
     invoke-direct {v0, p1, p2}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$execSQL$2;-><init>(Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -467,7 +467,7 @@
 
     sget-object v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$attachedDbs$1;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$attachedDbs$1;
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -483,7 +483,7 @@
 
     sget-object v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$maximumSize$1;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$maximumSize$1;
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -503,7 +503,7 @@
 
     sget-object v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$pageSize$1;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$pageSize$1;
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -523,7 +523,7 @@
 
     sget-object v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$path$1;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$path$1;
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -539,7 +539,7 @@
 
     sget-object v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$version$1;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$version$1;
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -565,14 +565,14 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-object p0, p0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase;->autoCloser:Landroidx/room/AutoCloser;
 
     sget-object v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$inTransaction$1;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$inTransaction$1;
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -582,7 +582,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -608,7 +607,7 @@
 
     invoke-direct {v0, p1, p2, p3}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$insert$1;-><init>(Ljava/lang/String;ILandroid/content/ContentValues;)V
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -628,7 +627,7 @@
 
     sget-object v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$isDatabaseIntegrityOk$1;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$isDatabaseIntegrityOk$1;
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -654,14 +653,14 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-object p0, p0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase;->autoCloser:Landroidx/room/AutoCloser;
 
     sget-object v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$isDbLockedByCurrentThread$1;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$isDbLockedByCurrentThread$1;
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -671,7 +670,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -705,7 +703,7 @@
 
     sget-object v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$isReadOnly$1;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$isReadOnly$1;
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -728,7 +726,7 @@
 
     sget-object v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$isWriteAheadLoggingEnabled$1;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$isWriteAheadLoggingEnabled$1;
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -750,7 +748,7 @@
 
     invoke-direct {v0, p1}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$needUpgrade$1;-><init>(I)V
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -770,7 +768,7 @@
 
     sget-object v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$pokeOpen$1;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$pokeOpen$1;
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -962,7 +960,7 @@
 
     invoke-direct {v0, p1}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setForeignKeyConstraintsEnabled$1;-><init>(Z)V
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -980,7 +978,7 @@
 
     invoke-direct {v0, p1}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setLocale$1;-><init>(Ljava/util/Locale;)V
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -994,7 +992,7 @@
 
     invoke-direct {v0, p1}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setMaxSqlCacheSize$1;-><init>(I)V
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -1008,7 +1006,7 @@
 
     invoke-direct {v0, p1, p2}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setMaximumSize$1;-><init>(J)V
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1030,7 +1028,7 @@
 
     invoke-direct {v0, p1, p2}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$pageSize$2;-><init>(J)V
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -1048,7 +1046,7 @@
 
     invoke-interface {p0}, Landroidx/sqlite/db/SupportSQLiteDatabase;->setTransactionSuccessful()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     goto :goto_0
 
@@ -1079,13 +1077,13 @@
 
     invoke-direct {v0, p1}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$version$2;-><init>(I)V
 
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     return-void
 .end method
 
 .method public update(Ljava/lang/String;ILandroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/Object;)I
-    .locals 7
+    .locals 6
 
     const-string/jumbo v0, "table"
 
@@ -1097,9 +1095,7 @@
 
     iget-object p0, p0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase;->autoCloser:Landroidx/room/AutoCloser;
 
-    new-instance v6, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$update$1;
-
-    move-object v0, v6
+    new-instance v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$update$1;
 
     move-object v1, p1
 
@@ -1113,7 +1109,7 @@
 
     invoke-direct/range {v0 .. v5}, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$update$1;-><init>(Ljava/lang/String;ILandroid/content/ContentValues;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0, v6}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1136,7 +1132,7 @@
     sget-object v0, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$yieldIfContendedSafely$1;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$yieldIfContendedSafely$1;
 
     .line 3
-    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1159,7 +1155,7 @@
     sget-object p1, Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$yieldIfContendedSafely$2;->INSTANCE:Landroidx/room/AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$yieldIfContendedSafely$2;
 
     .line 6
-    invoke-virtual {p0, p1}, Landroidx/room/AutoCloser;->executeRefCountingFunction(Lzf/l;)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Landroidx/room/AutoCloser;->executeRefCountingFunction(LCf/l;)Ljava/lang/Object;
 
     move-result-object p0
 

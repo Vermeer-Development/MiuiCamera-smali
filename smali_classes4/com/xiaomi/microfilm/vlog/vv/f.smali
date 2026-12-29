@@ -3,131 +3,170 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroidx/viewpager/widget/ViewPager$OnPageChangeListener;
+.implements Landroid/view/View$OnTouchListener;
 
 
 # instance fields
-.field public final synthetic a:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;
+.field public a:I
+
+.field public final synthetic b:I
+
+.field public final synthetic c:I
+
+.field public final synthetic d:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;
 
 
 # direct methods
-.method public constructor <init>(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;)V
+.method public constructor <init>(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;II)V
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->a:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->d:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;
+
+    iput p2, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->b:I
+
+    iput p3, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->c:I
+
+    const/4 p1, -0x1
+
+    iput p1, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->a:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onPageScrollStateChanged(I)V
-    .locals 0
+.method public final onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
+    .locals 5
 
-    return-void
-.end method
+    invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
 
-.method public final onPageScrolled(IFI)V
-    .locals 0
+    move-result p1
 
-    return-void
-.end method
+    const/4 v0, -0x1
 
-.method public final onPageSelected(I)V
-    .locals 2
+    const/4 v1, 0x0
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->a:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->d:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->Wc(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;)Ljava/lang/String;
+    const/4 v3, 0x1
 
-    move-result-object v0
+    if-eqz p1, :cond_4
 
-    const-string v1, "onPageSelected position="
+    if-eq p1, v3, :cond_0
 
-    invoke-static {p1, v1, v0}, LB3/d;->d(ILjava/lang/String;Ljava/lang/String;)V
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->f:LVa/c;
-
-    if-eqz v0, :cond_0
-
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->e:Lcom/xiaomi/microfilm/vlog/vv/t;
-
-    invoke-virtual {v1, p1}, Lc4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
-
-    move-result-object v1
-
-    check-cast v1, Lcom/xiaomi/microfilm/vlog/vv/VVItem;
-
-    iget-object v0, v0, LVa/c;->a:Ljava/lang/Object;
-
-    check-cast v0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;
-
-    iput-object v1, v0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;->n:Lcom/xiaomi/microfilm/vlog/vv/VVItem;
-
-    invoke-static {v1}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;->Nf(Lcom/xiaomi/microfilm/vlog/vv/VVItem;)V
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->e:Lcom/xiaomi/microfilm/vlog/vv/t;
-
-    invoke-virtual {p0, p1}, Lc4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
-
-    move-result-object p0
-
-    check-cast p0, Lcom/xiaomi/microfilm/vlog/vv/VVItem;
-
-    new-instance p1, LUb/h;
-
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    const-string v0, "key_vlog"
-
-    iput-object v0, p1, LUb/h;->a:Ljava/lang/String;
-
-    new-instance v0, LUb/f;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v1, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v1, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
-
-    new-instance v1, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v1, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
-
-    new-instance v1, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v1, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
-
-    iput-object v0, p1, LUb/h;->b:LUb/f;
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "value_vv_click_play_template: "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/VVItem;->a:Ljava/lang/String;
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    const-string v0, "attr_vv_template_name_click"
-
-    invoke-virtual {p1, p0, v0}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual {p1}, LUb/h;->d()V
+    return v1
 
     :cond_0
-    return-void
+    iget-object p1, v2, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->b:Landroidx/viewpager/widget/ViewPager;
+
+    if-eqz p1, :cond_3
+
+    iget-object p2, v2, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->c:Lcom/android/camera/fragment/BaseFragmentPagerAdapter;
+
+    if-nez p2, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    iget p2, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->a:I
+
+    if-ltz p2, :cond_2
+
+    invoke-virtual {p1, p2}, Landroidx/viewpager/widget/ViewPager;->setCurrentItem(I)V
+
+    iput v0, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->a:I
+
+    :cond_2
+    return v3
+
+    :cond_3
+    :goto_0
+    return v1
+
+    :cond_4
+    iget-object p1, v2, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->b:Landroidx/viewpager/widget/ViewPager;
+
+    if-eqz p1, :cond_9
+
+    iget-object p1, v2, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->c:Lcom/android/camera/fragment/BaseFragmentPagerAdapter;
+
+    if-nez p1, :cond_5
+
+    goto :goto_2
+
+    :cond_5
+    invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
+
+    move-result p1
+
+    iget p2, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->b:I
+
+    int-to-float v4, p2
+
+    cmpg-float v4, p1, v4
+
+    if-gez v4, :cond_6
+
+    iget-object p1, v2, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->b:Landroidx/viewpager/widget/ViewPager;
+
+    invoke-virtual {p1}, Landroidx/viewpager/widget/ViewPager;->getCurrentItem()I
+
+    move-result p1
+
+    if-lez p1, :cond_8
+
+    add-int/2addr p1, v0
+
+    iput p1, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->a:I
+
+    goto :goto_1
+
+    :cond_6
+    iget v0, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->c:I
+
+    sub-int/2addr v0, p2
+
+    int-to-float p2, v0
+
+    cmpg-float p1, p1, p2
+
+    if-gez p1, :cond_7
+
+    return v1
+
+    :cond_7
+    iget-object p1, v2, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->b:Landroidx/viewpager/widget/ViewPager;
+
+    invoke-virtual {p1}, Landroidx/viewpager/widget/ViewPager;->getCurrentItem()I
+
+    move-result p1
+
+    iget-object p2, v2, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->c:Lcom/android/camera/fragment/BaseFragmentPagerAdapter;
+
+    invoke-virtual {p2}, Lcom/android/camera/fragment/BaseFragmentPagerAdapter;->getCount()I
+
+    move-result p2
+
+    sub-int/2addr p2, v3
+
+    if-ge p1, p2, :cond_8
+
+    add-int/2addr p1, v3
+
+    iput p1, p0, Lcom/xiaomi/microfilm/vlog/vv/f;->a:I
+
+    :cond_8
+    :goto_1
+    return v3
+
+    :cond_9
+    :goto_2
+    return v1
 .end method

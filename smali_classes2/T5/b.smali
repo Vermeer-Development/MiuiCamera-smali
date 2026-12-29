@@ -4,324 +4,494 @@
 
 
 # static fields
-.field public static final n:Ljava/util/concurrent/atomic/AtomicReference;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/concurrent/atomic/AtomicReference<",
-            "LT5/b;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public static final a:[F
 
+.field public static final b:[F
 
-# instance fields
-.field public a:I
-
-.field public b:I
-
-.field public c:I
-
-.field public d:I
-
-.field public e:I
-
-.field public f:I
-
-.field public g:I
-
-.field public h:I
-
-.field public i:I
-
-.field public j:I
-
-.field public k:I
-
-.field public l:I
-
-.field public m:I
+.field public static final c:[F
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicReference;
-
-    invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
-
-    sput-object v0, LT5/b;->n:Ljava/util/concurrent/atomic/AtomicReference;
-
-    return-void
-.end method
-
-.method public static a(Landroid/content/Context;)LT5/b;
-    .locals 3
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    :goto_0
-    sget-object v0, LT5/b;->n:Ljava/util/concurrent/atomic/AtomicReference;
-
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, LT5/b;
-
-    if-eqz v1, :cond_0
-
-    return-object v1
-
-    :cond_0
-    new-instance v1, LT5/b;
-
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
-    invoke-virtual {v1, p0}, LT5/b;->b(Landroid/content/Context;)V
-
-    :cond_1
-    const/4 v2, 0x0
-
-    invoke-virtual {v0, v2, v1}, Ljava/util/concurrent/atomic/AtomicReference;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_2
-
-    return-object v1
-
-    :cond_2
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_1
-
-    goto :goto_0
-.end method
-
-
-# virtual methods
-.method public final b(Landroid/content/Context;)V
-    .locals 5
-
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    const v1, 0x7f071678
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
-
-    move-result v1
-
-    iput v1, p0, LT5/b;->a:I
-
-    int-to-float v1, v1
-
-    const v2, 0x3faaaaab
-
-    mul-float/2addr v1, v2
-
-    float-to-int v1, v1
-
-    iput v1, p0, LT5/b;->b:I
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v2, "mStillPreviewWidth "
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v2, p0, LT5/b;->a:I
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v2, ", mStillPreviewHeight = "
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget v2, p0, LT5/b;->b:I
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    const/4 v2, 0x0
-
-    new-array v3, v2, [Ljava/lang/Object;
-
-    const-string v4, "WideSelfieConstants"
-
-    invoke-static {v4, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    const v1, 0x7f071674
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v1
-
-    add-int/lit8 v1, v1, 0x2
-
-    iput v1, p0, LT5/b;->c:I
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v3, "mThumbBgWidth "
-
-    invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v3, p0, LT5/b;->c:I
-
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v3, ", mStillPreviewWidth = "
-
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget v3, p0, LT5/b;->a:I
-
-    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    new-array v2, v2, [Ljava/lang/Object;
-
-    invoke-static {v4, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    const v1, 0x7f071671
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v1
-
-    add-int/lit8 v1, v1, 0x2
-
-    iput v1, p0, LT5/b;->d:I
-
-    const v1, 0x7f071675
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v1
-
-    add-int/lit8 v1, v1, 0x2
-
-    iput v1, p0, LT5/b;->f:I
-
-    const v1, 0x7f071672
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v0
-
-    add-int/lit8 v0, v0, 0x2
-
-    iput v0, p0, LT5/b;->g:I
-
-    iget v1, p0, LT5/b;->c:I
-
-    iget v2, p0, LT5/b;->a:I
-
-    add-int/2addr v1, v2
-
-    iput v1, p0, LT5/b;->h:I
-
-    iget v1, p0, LT5/b;->d:I
-
-    add-int/2addr v1, v2
-
-    iput v1, p0, LT5/b;->i:I
-
-    iget v1, p0, LT5/b;->f:I
-
-    iget v2, p0, LT5/b;->b:I
-
-    add-int/2addr v1, v2
-
-    iput v1, p0, LT5/b;->k:I
-
-    add-int/2addr v0, v2
-
-    iput v0, p0, LT5/b;->l:I
-
-    invoke-virtual {p0, p1}, LT5/b;->c(Landroid/content/Context;)V
-
-    return-void
-.end method
-
-.method public final c(Landroid/content/Context;)V
     .locals 2
 
-    invoke-static {}, Ls0/b;->P()Z
+    const/16 v0, 0x8
 
-    move-result v0
+    new-array v1, v0, [F
 
-    if-eqz v0, :cond_0
+    fill-array-data v1, :array_0
 
-    invoke-static {}, Ls0/b;->H()I
+    sput-object v1, LT5/b;->a:[F
 
-    move-result p1
+    new-array v1, v0, [F
 
-    add-int/lit8 p1, p1, -0x1
+    fill-array-data v1, :array_1
 
-    iput p1, p0, LT5/b;->e:I
+    sput-object v1, LT5/b;->b:[F
+
+    new-array v0, v0, [F
+
+    fill-array-data v0, :array_2
+
+    sput-object v0, LT5/b;->c:[F
+
+    return-void
+
+    :array_0
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+        0x3f800000    # 1.0f
+        0x3f800000    # 1.0f
+        0x0
+        0x0
+        0x3f800000    # 1.0f
+        0x0
+    .end array-data
+
+    :array_1
+    .array-data 4
+        0x0
+        0x0
+        0x3f800000    # 1.0f
+        0x0
+        0x0
+        0x3f800000    # 1.0f
+        0x3f800000    # 1.0f
+        0x3f800000    # 1.0f
+    .end array-data
+
+    :array_2
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+        0x3f800000    # 1.0f
+        0x3f800000    # 1.0f
+        0x0
+        0x0
+        0x3f800000    # 1.0f
+        0x0
+    .end array-data
+.end method
+
+.method public static a(IIII)V
+    .locals 11
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/IllegalStateException;
+        }
+    .end annotation
+
+    const/16 v0, 0xde1
+
+    invoke-static {v0, p1}, Landroid/opengl/GLES20;->glBindTexture(II)V
+
+    const-string v1, "glBindTexture"
+
+    invoke-static {v1}, LP5/b;->b(Ljava/lang/String;)V
+
+    invoke-static {p1}, LP5/b;->c(I)V
+
+    const/16 v9, 0x1401
+
+    const/4 v10, 0x0
+
+    const/16 v2, 0xde1
+
+    const/4 v3, 0x0
+
+    const/16 v4, 0x1908
+
+    const/4 v7, 0x0
+
+    const/16 v8, 0x1908
+
+    move v5, p2
+
+    move v6, p3
+
+    invoke-static/range {v2 .. v10}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
+
+    const-string p2, "glTexImage2D"
+
+    invoke-static {p2}, LP5/b;->b(Ljava/lang/String;)V
+
+    invoke-static {p0}, LP5/b;->e(I)V
+
+    const-string p2, "glBindFramebuffer"
+
+    invoke-static {p2}, LP5/b;->b(Ljava/lang/String;)V
+
+    invoke-static {p1}, LP5/b;->c(I)V
+
+    const p2, 0x8d40
+
+    const p3, 0x8ce0
+
+    const/4 v1, 0x0
+
+    invoke-static {p2, p3, v0, p1, v1}, Landroid/opengl/GLES20;->glFramebufferTexture2D(IIIII)V
+
+    invoke-static {p1}, LP5/b;->c(I)V
+
+    invoke-static {p2}, Landroid/opengl/GLES20;->glCheckFramebufferStatus(I)I
+
+    move-result p2
+
+    const/4 p3, 0x0
+
+    invoke-static {p3}, LP5/b;->a(Ljava/lang/String;)I
+
+    move-result p3
+
+    if-eqz p3, :cond_0
+
+    const/4 p3, 0x1
 
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    move p3, v1
 
-    invoke-static {v0}, Ls0/b;->t(I)Landroid/graphics/Rect;
+    :goto_0
+    const v0, 0x8cd5
 
-    move-result-object v0
+    if-eq p2, v0, :cond_2
 
-    iget v0, v0, Landroid/graphics/Rect;->top:I
+    if-nez p3, :cond_1
 
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    goto :goto_1
+
+    :cond_1
+    const-string p3, "fbo: "
+
+    const-string v0, " texture: "
+
+    const-string v1, " width: "
+
+    invoke-static {p0, p1, p3, v0, v1}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string p1, " height: "
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, v6}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "GLUtils"
+
+    invoke-static {p1, p0}, Llj/b;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string p1, "Failed to create frame buffers: status = "
+
+    const-string p3, "; gl error "
+
+    invoke-static {p2, p1, p3}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const v1, 0x7f071506
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p1, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    throw p0
 
-    move-result p1
-
-    add-int/2addr p1, v0
-
-    add-int/lit8 p1, p1, -0x1
-
-    iput p1, p0, LT5/b;->e:I
-
-    :goto_0
-    iget p1, p0, LT5/b;->e:I
-
-    add-int/lit8 v0, p1, 0x1
-
-    iget v1, p0, LT5/b;->a:I
-
-    div-int/lit8 v1, v1, 0x2
-
-    sub-int/2addr v0, v1
-
-    iput v0, p0, LT5/b;->j:I
-
-    add-int/lit8 p1, p1, 0x1
-
-    iget v0, p0, LT5/b;->b:I
-
-    div-int/lit8 v0, v0, 0x2
-
-    sub-int/2addr p1, v0
-
-    iput p1, p0, LT5/b;->m:I
+    :cond_2
+    :goto_1
+    invoke-static {v1}, LP5/b;->e(I)V
 
     return-void
+.end method
+
+.method public static b([F)Ljava/nio/FloatBuffer;
+    .locals 2
+
+    array-length v0, p0
+
+    mul-int/lit8 v0, v0, 0x4
+
+    invoke-static {v0}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
+
+    move-result-object v0
+
+    invoke-static {}, Ljava/nio/ByteOrder;->nativeOrder()Ljava/nio/ByteOrder;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->asFloatBuffer()Ljava/nio/FloatBuffer;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p0}, Ljava/nio/FloatBuffer;->put([F)Ljava/nio/FloatBuffer;
+
+    const/4 p0, 0x0
+
+    invoke-virtual {v0, p0}, Ljava/nio/FloatBuffer;->position(I)Ljava/nio/Buffer;
+
+    return-object v0
+.end method
+
+.method public static c(II[I[I)Z
+    .locals 5
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "AndroidLog"
+        }
+    .end annotation
+
+    const-string v0, "GLUtils glGenFramebuffers: "
+
+    array-length v1, p2
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x1
+
+    if-eq v1, v3, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/16 v1, 0xde1
+
+    :try_start_0
+    invoke-static {v1, p3}, LT5/b;->d(I[I)V
+
+    const-string v1, "createTextures2D"
+
+    invoke-static {v1}, LP5/b;->b(Ljava/lang/String;)V
+
+    aget v1, p3, v2
+
+    invoke-static {v1}, LP5/b;->c(I)V
+
+    new-array v1, v3, [I
+
+    invoke-static {v3, v1, v2}, Landroid/opengl/GLES20;->glGenFramebuffers(I[II)V
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    aget v0, v1, v2
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v4, "MIGL"
+
+    invoke-static {v4, v0}, Llj/b;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    aget v0, v1, v2
+
+    aput v0, p2, v2
+
+    aget v1, p3, v2
+
+    invoke-static {v0, v1, p0, p1}, LT5/b;->a(IIII)V
+    :try_end_0
+    .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return v3
+
+    :catch_0
+    move-exception p0
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v0, "createFrameBuffers: "
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p1, "GLUtils"
+
+    invoke-static {p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    const-string p0, "createFrameBuffers"
+
+    invoke-static {p3, p0}, LP5/b;->j([ILjava/lang/String;)V
+
+    invoke-static {p2}, Ljava/util/Arrays;->stream([I)Ljava/util/stream/IntStream;
+
+    move-result-object p1
+
+    new-instance p2, LC/S2;
+
+    const/4 p3, 0x1
+
+    invoke-direct {p2, p0, p3}, LC/S2;-><init>(Ljava/lang/Object;I)V
+
+    invoke-interface {p1, p2}, Ljava/util/stream/IntStream;->forEach(Ljava/util/function/IntConsumer;)V
+
+    :goto_0
+    return v2
+.end method
+
+.method public static d(I[I)V
+    .locals 4
+
+    const/4 v0, 0x0
+
+    :goto_0
+    array-length v1, p1
+
+    if-ge v0, v1, :cond_0
+
+    const-string v1, "GLUtils"
+
+    invoke-static {v1}, LP5/b;->k(Ljava/lang/String;)I
+
+    move-result v1
+
+    invoke-static {p0, v1}, Landroid/opengl/GLES20;->glBindTexture(II)V
+
+    const/16 v2, 0x2802
+
+    const v3, 0x812f
+
+    invoke-static {p0, v2, v3}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+
+    const/16 v2, 0x2803
+
+    invoke-static {p0, v2, v3}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+
+    const/16 v2, 0x2801
+
+    const/16 v3, 0x2601
+
+    invoke-static {p0, v2, v3}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+
+    const/16 v2, 0x2800
+
+    invoke-static {p0, v2, v3}, Landroid/opengl/GLES20;->glTexParameteri(III)V
+
+    aput v1, p1, v0
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    return-void
+.end method
+
+.method public static e(Ljava/lang/String;)Landroid/graphics/Bitmap;
+    .locals 3
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "AndroidLog"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    :try_start_0
+    new-array v2, v0, [Ljava/lang/String;
+
+    invoke-static {p0, v2}, Ljava/nio/file/Paths;->get(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+
+    move-result-object p0
+
+    new-array v0, v0, [Ljava/nio/file/OpenOption;
+
+    invoke-static {p0, v0}, Ljava/nio/file/Files;->newInputStream(Ljava/nio/file/Path;[Ljava/nio/file/OpenOption;)Ljava/io/InputStream;
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :try_start_1
+    invoke-static {p0}, Landroid/graphics/BitmapFactory;->decodeStream(Ljava/io/InputStream;)Landroid/graphics/Bitmap;
+
+    move-result-object v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    if-eqz p0, :cond_0
+
+    :try_start_2
+    invoke-virtual {p0}, Ljava/io/InputStream;->close()V
+    :try_end_2
+    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
+
+    return-object v1
+
+    :catch_0
+    move-exception p0
+
+    goto :goto_1
+
+    :cond_0
+    return-object v1
+
+    :catchall_0
+    move-exception v0
+
+    if-eqz p0, :cond_1
+
+    :try_start_3
+    invoke-virtual {p0}, Ljava/io/InputStream;->close()V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p0
+
+    :try_start_4
+    invoke-virtual {v0, p0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_1
+    :goto_0
+    throw v0
+    :try_end_4
+    .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
+
+    :goto_1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v2, "getImageFromPath: "
+
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v0, "GLUtils"
+
+    invoke-static {v0, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+
+    return-object v1
 .end method

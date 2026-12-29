@@ -92,7 +92,7 @@
 
     move-object v1, v2
 
-    goto :goto_3
+    goto :goto_2
 
     :catch_0
     move-exception p0
@@ -102,7 +102,7 @@
     :catchall_1
     move-exception p0
 
-    goto :goto_3
+    goto :goto_2
 
     :catch_1
     move-exception p0
@@ -129,9 +129,7 @@
     :goto_0
     invoke-static {v1, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    move-object v1, v3
-
-    goto :goto_2
+    return-object v3
 
     :goto_1
     :try_start_3
@@ -147,10 +145,9 @@
 
     invoke-static {v2, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    :goto_2
     return-object v1
 
-    :goto_3
+    :goto_2
     invoke-static {v1, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
     throw p0
@@ -203,7 +200,7 @@
 
     invoke-static {p1, v0}, Lcom/google/firebase/crashlytics/internal/common/CommonUtils;->closeOrLog(Ljava/io/Closeable;Ljava/lang/String;)V
 
-    goto :goto_2
+    return-void
 
     :catchall_0
     move-exception p0

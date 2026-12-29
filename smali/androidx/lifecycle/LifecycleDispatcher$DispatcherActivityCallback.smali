@@ -29,7 +29,7 @@
         "activity",
         "Landroid/os/Bundle;",
         "savedInstanceState",
-        "Lkf/A;",
+        "Lnf/x;",
         "onActivityCreated",
         "(Landroid/app/Activity;Landroid/os/Bundle;)V",
         "lifecycle-process_release"

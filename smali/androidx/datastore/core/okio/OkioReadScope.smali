@@ -35,8 +35,8 @@
         "<init>",
         "(Lokio/FileSystem;Lokio/Path;Landroidx/datastore/core/okio/OkioSerializer;)V",
         "readData",
-        "(Lof/e;)Ljava/lang/Object;",
-        "Lkf/A;",
+        "(Lrf/e;)Ljava/lang/Object;",
+        "Lnf/x;",
         "close",
         "()V",
         "checkClose",
@@ -98,7 +98,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "path"
+    const-string/jumbo v0, "path"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -125,7 +125,7 @@
     return-void
 .end method
 
-.method public static readData$suspendImpl(Landroidx/datastore/core/okio/OkioReadScope;Lof/e;)Ljava/lang/Object;
+.method public static readData$suspendImpl(Landroidx/datastore/core/okio/OkioReadScope;Lrf/e;)Ljava/lang/Object;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -134,7 +134,7 @@
             ">(",
             "Landroidx/datastore/core/okio/OkioReadScope<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -165,12 +165,12 @@
     :cond_0
     new-instance v0, Landroidx/datastore/core/okio/OkioReadScope$readData$1;
 
-    invoke-direct {v0, p0, p1}, Landroidx/datastore/core/okio/OkioReadScope$readData$1;-><init>(Landroidx/datastore/core/okio/OkioReadScope;Lof/e;)V
+    invoke-direct {v0, p0, p1}, Landroidx/datastore/core/okio/OkioReadScope$readData$1;-><init>(Landroidx/datastore/core/okio/OkioReadScope;Lrf/e;)V
 
     :goto_0
     iget-object p1, v0, Landroidx/datastore/core/okio/OkioReadScope$readData$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Landroidx/datastore/core/okio/OkioReadScope$readData$1;->label:I
 
@@ -191,16 +191,16 @@
     check-cast p0, Ljava/io/Closeable;
 
     :try_start_0
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto/16 :goto_7
+    goto/16 :goto_8
 
     :catchall_0
     move-exception p1
 
-    goto/16 :goto_8
+    goto/16 :goto_9
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -221,7 +221,7 @@
     check-cast v2, Landroidx/datastore/core/okio/OkioReadScope;
 
     :try_start_1
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -233,7 +233,7 @@
     goto :goto_3
 
     :cond_3
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Landroidx/datastore/core/okio/OkioReadScope;->checkClose()V
 
@@ -261,7 +261,7 @@
 
     iput v4, v0, Landroidx/datastore/core/okio/OkioReadScope$readData$1;->label:I
 
-    invoke-interface {v2, p1, v0}, Landroidx/datastore/core/okio/OkioSerializer;->readFrom(Lokio/BufferedSource;Lof/e;)Ljava/lang/Object;
+    invoke-interface {v2, p1, v0}, Landroidx/datastore/core/okio/OkioSerializer;->readFrom(Lokio/BufferedSource;Lrf/e;)Ljava/lang/Object;
 
     move-result-object v2
     :try_end_3
@@ -269,7 +269,7 @@
 
     if-ne v2, v1, :cond_4
 
-    return-object v1
+    goto :goto_7
 
     :cond_4
     move-object v6, v2
@@ -326,7 +326,7 @@
     move-exception p0
 
     :try_start_6
-    invoke-static {p1, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     goto :goto_4
 
@@ -346,7 +346,7 @@
 
     invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    goto :goto_b
+    goto :goto_c
 
     :cond_7
     throw p0
@@ -386,7 +386,7 @@
 
     iput v3, v0, Landroidx/datastore/core/okio/OkioReadScope$readData$1;->label:I
 
-    invoke-interface {p0, p1, v0}, Landroidx/datastore/core/okio/OkioSerializer;->readFrom(Lokio/BufferedSource;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, p1, v0}, Landroidx/datastore/core/okio/OkioSerializer;->readFrom(Lokio/BufferedSource;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
     :try_end_7
@@ -394,6 +394,7 @@
 
     if-ne p0, v1, :cond_8
 
+    :goto_7
     return-object v1
 
     :cond_8
@@ -403,7 +404,7 @@
 
     move-object p0, v6
 
-    :goto_7
+    :goto_8
     if-eqz p0, :cond_a
 
     :try_start_8
@@ -411,12 +412,12 @@
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_5
 
-    goto :goto_a
+    goto :goto_b
 
     :catchall_5
     move-exception v5
 
-    goto :goto_a
+    goto :goto_b
 
     :catchall_6
     move-exception p0
@@ -427,7 +428,7 @@
 
     move-object p0, v6
 
-    :goto_8
+    :goto_9
     if-eqz p0, :cond_9
 
     :try_start_9
@@ -435,15 +436,15 @@
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_7
 
-    goto :goto_9
+    goto :goto_a
 
     :catchall_7
     move-exception p0
 
-    invoke-static {p1, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     :cond_9
-    :goto_9
+    :goto_a
     move-object v6, v5
 
     move-object v5, p1
@@ -451,12 +452,12 @@
     move-object p1, v6
 
     :cond_a
-    :goto_a
+    :goto_b
     if-nez v5, :cond_b
 
     invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    goto :goto_b
+    goto :goto_c
 
     :cond_b
     throw v5
@@ -470,7 +471,7 @@
 
     move-object p1, p0
 
-    :goto_b
+    :goto_c
     return-object p1
 .end method
 
@@ -542,18 +543,18 @@
     return-object p0
 .end method
 
-.method public readData(Lof/e;)Ljava/lang/Object;
+.method public readData(Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
-    invoke-static {p0, p1}, Landroidx/datastore/core/okio/OkioReadScope;->readData$suspendImpl(Landroidx/datastore/core/okio/OkioReadScope;Lof/e;)Ljava/lang/Object;
+    invoke-static {p0, p1}, Landroidx/datastore/core/okio/OkioReadScope;->readData$suspendImpl(Landroidx/datastore/core/okio/OkioReadScope;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

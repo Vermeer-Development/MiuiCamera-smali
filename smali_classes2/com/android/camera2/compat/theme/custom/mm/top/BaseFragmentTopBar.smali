@@ -30,7 +30,7 @@
         value = {
             "()",
             "Ljava/util/Optional<",
-            "Lc1/n;",
+            "Le1/l;",
             ">;"
         }
     .end annotation

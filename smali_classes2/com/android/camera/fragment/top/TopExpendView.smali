@@ -44,7 +44,7 @@
 
 
 # virtual methods
-.method public final a(Landroid/view/View;ILA/o1;)V
+.method public final a(Landroid/view/View;ILC3/L0;)V
     .locals 8
 
     const/4 v0, 0x1
@@ -61,7 +61,7 @@
 
     invoke-virtual {p1}, Landroid/view/View;->clearAnimation()V
 
-    sget-wide v3, Lt6/b;->n:J
+    sget-wide v3, Lv6/b;->n:J
 
     const-wide/16 v5, 0xc8
 
@@ -71,7 +71,7 @@
 
     move-result-object v5
 
-    invoke-static {v5}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v5}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v5
 
@@ -120,15 +120,15 @@
 
     invoke-virtual {v5, v3, v4}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
 
-    new-instance v6, Lij/j;
+    new-instance v6, Lmj/j;
 
-    invoke-direct {v6}, Lij/j;-><init>()V
+    invoke-direct {v6}, Lmj/j;-><init>()V
 
     invoke-virtual {v5, v6}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    new-instance v6, Lcom/android/camera/fragment/top/T;
+    new-instance v6, Lcom/android/camera/fragment/top/O;
 
-    invoke-direct {v6, p0, p1, p3}, Lcom/android/camera/fragment/top/T;-><init>(Lcom/android/camera/fragment/top/TopExpendView;Landroid/view/View;LA/o1;)V
+    invoke-direct {v6, p0, p1, p3}, Lcom/android/camera/fragment/top/O;-><init>(Lcom/android/camera/fragment/top/TopExpendView;Landroid/view/View;LC3/L0;)V
 
     invoke-virtual {v5, v6}, Landroid/animation/ObjectAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
@@ -190,7 +190,7 @@
 
     invoke-virtual {p3, v3, v4}, Landroid/animation/ObjectAnimator;->setDuration(J)Landroid/animation/ObjectAnimator;
 
-    new-instance v1, Lij/g;
+    new-instance v1, Lmj/g;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -225,17 +225,17 @@
 
     invoke-static {}, Lcom/android/camera/data/data/s;->x()I
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const p2, 0x7f060ab5
 
-    invoke-virtual {p0, p2, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, p2, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
     invoke-virtual {p1, p0}, Lcom/android/camera/fragment/top/LabelItemView;->setColorAndRefresh(I)V
 
-    invoke-static {p0, v0}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {p0, v0}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object p0
 
@@ -268,7 +268,7 @@
 
     move-result p0
 
-    invoke-static {p0, v0}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {p0, v0}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object p0
 
@@ -288,15 +288,15 @@
 .end method
 
 .method public final b()Z
-    .locals 5
+    .locals 4
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/TopExpendView;->a:Lcom/android/camera/fragment/top/TopExpandAdapter;
 
-    if-eqz p0, :cond_5
+    if-eqz p0, :cond_4
 
     iget-object v0, p0, Lcom/android/camera/fragment/top/TopExpandAdapter;->a:Lcom/android/camera/data/data/c;
 
-    if-eqz v0, :cond_5
+    if-eqz v0, :cond_4
 
     iget-object v1, p0, Lcom/android/camera/fragment/top/TopExpandAdapter;->e:Ljava/util/ArrayList;
 
@@ -310,23 +310,21 @@
 
     check-cast p0, Lcom/android/camera/data/data/d;
 
-    instance-of v1, v0, Lb0/H;
+    instance-of v1, v0, Ld0/G;
 
     const-string v2, "normal"
 
-    const/4 v3, 0x1
-
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_0
 
     iget-object v1, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    const-string v4, "on"
+    const-string v3, "on"
 
-    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v1
 
-    if-nez v1, :cond_0
+    if-nez v1, :cond_3
 
     iget-object v1, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
@@ -334,90 +332,88 @@
 
     move-result v1
 
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    return v3
+    instance-of v1, v0, Ld0/E;
+
+    if-eqz v1, :cond_1
+
+    iget-object v1, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
+
+    const-string v3, "1"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    iget-object v1, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
+
+    const-string v3, "2"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    iget-object v1, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
+
+    const-string v3, "101"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    iget-object v1, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
+
+    const-string v3, "104"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    iget-object v1, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
+
+    const-string v3, "107"
+
+    invoke-virtual {v1, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    instance-of v1, v0, Lb0/F;
+    instance-of v1, v0, Lh0/E;
 
-    if-eqz v1, :cond_3
-
-    iget-object v1, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
-
-    const-string v4, "1"
-
-    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_2
-
-    iget-object v1, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
-
-    const-string v4, "2"
-
-    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_2
-
-    iget-object v1, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
-
-    const-string v4, "101"
-
-    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_2
-
-    iget-object v1, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
-
-    const-string v4, "104"
-
-    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_2
-
-    iget-object v1, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
-
-    const-string v4, "107"
-
-    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_3
-
-    :cond_2
-    return v3
-
-    :cond_3
-    instance-of v1, v0, Lf0/C;
-
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_2
 
     const-string v1, "off"
 
-    iget-object v4, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
+    iget-object v3, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-static {v1, v4}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
+    invoke-static {v1, v3}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
     move-result v1
 
-    if-nez v1, :cond_4
+    if-nez v1, :cond_2
 
-    return v3
+    goto :goto_0
 
-    :cond_4
-    instance-of v0, v0, Lf0/c;
+    :cond_2
+    instance-of v0, v0, Lh0/c;
 
-    if-eqz v0, :cond_5
+    if-eqz v0, :cond_4
 
     iget-object p0, p0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
@@ -425,11 +421,15 @@
 
     move-result p0
 
-    if-nez p0, :cond_5
+    if-nez p0, :cond_4
 
-    return v3
+    :cond_3
+    :goto_0
+    const/4 p0, 0x1
 
-    :cond_5
+    return p0
+
+    :cond_4
     const/4 p0, 0x0
 
     return p0
@@ -620,9 +620,9 @@
 
     move-result-object p1
 
-    new-instance v0, Lcom/android/camera/fragment/top/Q;
+    new-instance v0, Lcom/android/camera/fragment/top/M;
 
-    invoke-direct {v0, p0}, Lcom/android/camera/fragment/top/Q;-><init>(Lcom/android/camera/fragment/top/TopExpendView;)V
+    invoke-direct {v0, p0}, Lcom/android/camera/fragment/top/M;-><init>(Lcom/android/camera/fragment/top/TopExpendView;)V
 
     invoke-virtual {p1, v0}, Landroid/view/ViewTreeObserver;->addOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 

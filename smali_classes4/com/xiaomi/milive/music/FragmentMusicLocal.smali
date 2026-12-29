@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public final Pd()Ljava/lang/String;
+.method public final Rd()Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -38,14 +38,14 @@
     return p0
 .end method
 
-.method public final me()V
+.method public final qe()V
     .locals 3
 
-    new-instance v0, LA/P1;
+    new-instance v0, LC/X;
 
     const/4 v1, 0x7
 
-    invoke-direct {v0, p0, v1}, LA/P1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/X;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {v0}, Lio/reactivex/Observable;->create(Lio/reactivex/ObservableOnSubscribe;)Lio/reactivex/Observable;
 
@@ -65,11 +65,11 @@
 
     move-result-object v0
 
-    new-instance v1, LA3/W;
+    new-instance v1, LC/Y;
 
     const/4 v2, 0x4
 
-    invoke-direct {v1, p0, v2}, LA3/W;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/Y;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 

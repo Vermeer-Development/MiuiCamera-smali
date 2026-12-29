@@ -284,7 +284,7 @@
 
     if-eqz p2, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -310,10 +310,11 @@
 
     if-eqz p2, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
-    :goto_0
     return v1
 .end method
 
@@ -352,7 +353,7 @@
 
     if-eqz p2, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -378,10 +379,11 @@
 
     if-eqz p2, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
-    :goto_0
     return v1
 .end method
 
@@ -400,7 +402,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -430,10 +432,11 @@
 
     if-eqz v0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
-    :goto_0
     return v1
 .end method
 
@@ -452,7 +455,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -482,10 +485,11 @@
 
     if-eqz v0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
-    :goto_0
     return v1
 .end method
 
@@ -536,7 +540,7 @@
 
     const/16 v1, 0xa
 
-    invoke-static {p1, v1}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {p1, v1}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v1
 
@@ -598,7 +602,7 @@
 
     const/16 v1, 0xa
 
-    invoke-static {p1, v1}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {p1, v1}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v1
 
@@ -871,7 +875,7 @@
 
     .line 52
     :cond_3
-    invoke-static {v0}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {v0}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object p0
 
@@ -905,9 +909,9 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Landroidx/window/embedding/d;
+    new-instance v0, Landroidx/window/embedding/c;
 
-    invoke-direct {v0, p0, p1}, Landroidx/window/embedding/d;-><init>(Landroidx/window/embedding/EmbeddingAdapter;Ljava/util/Set;)V
+    invoke-direct {v0, p0, p1}, Landroidx/window/embedding/c;-><init>(Landroidx/window/embedding/EmbeddingAdapter;Ljava/util/Set;)V
 
     return-object v0
 .end method
@@ -939,9 +943,9 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Landroidx/window/embedding/c;
+    new-instance v0, Landroidx/window/embedding/b;
 
-    invoke-direct {v0, p0, p1}, Landroidx/window/embedding/c;-><init>(Landroidx/window/embedding/EmbeddingAdapter;Ljava/util/Set;)V
+    invoke-direct {v0, p0, p1}, Landroidx/window/embedding/b;-><init>(Landroidx/window/embedding/EmbeddingAdapter;Ljava/util/Set;)V
 
     return-object v0
 .end method
@@ -971,11 +975,11 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, LM0/c;
+    new-instance p0, Landroidx/window/embedding/d;
 
-    const/4 v0, 0x1
+    const/4 v0, 0x0
 
-    invoke-direct {p0, p1, v0}, LM0/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p0, p1, v0}, Landroidx/window/embedding/d;-><init>(Ljava/lang/Object;I)V
 
     return-object p0
 .end method
@@ -1005,11 +1009,11 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, Landroidx/window/embedding/a;
+    new-instance p0, LN0/k;
 
-    const/4 v0, 0x0
+    const/4 v0, 0x4
 
-    invoke-direct {p0, p1, v0}, Landroidx/window/embedding/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p0, p1, v0}, LN0/k;-><init>(Ljava/lang/Object;I)V
 
     return-object p0
 .end method
@@ -1038,9 +1042,9 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, Landroidx/window/embedding/b;
+    new-instance p0, Landroidx/window/embedding/a;
 
-    invoke-direct {p0, p1}, Landroidx/window/embedding/b;-><init>(Landroidx/window/embedding/SplitRule;)V
+    invoke-direct {p0, p1}, Landroidx/window/embedding/a;-><init>(Landroidx/window/embedding/SplitRule;)V
 
     return-object p0
 .end method

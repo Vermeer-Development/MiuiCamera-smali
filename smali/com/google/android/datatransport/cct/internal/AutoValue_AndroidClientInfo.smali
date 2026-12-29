@@ -156,7 +156,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_e
+    if-eqz v1, :cond_d
 
     check-cast p1, Lcom/google/android/datatransport/cct/internal/AndroidClientInfo;
 
@@ -447,15 +447,10 @@
 
     if-eqz p0, :cond_d
 
-    goto :goto_b
-
-    :cond_d
-    move v0, v2
-
     :goto_b
     return v0
 
-    :cond_e
+    :cond_d
     return v2
 .end method
 
@@ -902,7 +897,7 @@
 
     const-string/jumbo v1, "}"
 
-    invoke-static {v0, p0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

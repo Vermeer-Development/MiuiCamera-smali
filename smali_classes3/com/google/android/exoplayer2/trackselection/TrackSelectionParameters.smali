@@ -209,11 +209,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/trackselection/TrackSelectionParameters;->DEFAULT:Lcom/google/android/exoplayer2/trackselection/TrackSelectionParameters;
 
-    new-instance v0, LE5/a;
+    new-instance v0, LM4/w;
 
-    const/16 v1, 0x9
+    const/16 v1, 0xd
 
-    invoke-direct {v0, v1}, LE5/a;-><init>(I)V
+    invoke-direct {v0, v1}, LM4/w;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/trackselection/TrackSelectionParameters;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -460,7 +460,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -472,7 +472,7 @@
 
     if-eq v2, v3, :cond_1
 
-    goto/16 :goto_1
+    goto/16 :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/trackselection/TrackSelectionParameters;
@@ -657,16 +657,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 

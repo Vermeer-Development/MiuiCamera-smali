@@ -25,28 +25,28 @@
         "liveData",
         "Lkotlin/Function2;",
         "Landroidx/lifecycle/LiveDataScope;",
-        "Lof/e;",
-        "Lkf/A;",
+        "Lrf/e;",
+        "Lnf/x;",
         "block",
         "",
         "timeoutInMs",
-        "LSg/E;",
+        "LVg/E;",
         "scope",
         "Lkotlin/Function0;",
         "onDone",
         "<init>",
-        "(Landroidx/lifecycle/CoroutineLiveData;Lzf/p;JLSg/E;Lzf/a;)V",
+        "(Landroidx/lifecycle/CoroutineLiveData;LCf/p;JLVg/E;LCf/a;)V",
         "maybeRun",
         "()V",
         "cancel",
         "Landroidx/lifecycle/CoroutineLiveData;",
-        "Lzf/p;",
+        "LCf/p;",
         "J",
-        "LSg/E;",
-        "Lzf/a;",
-        "LSg/n0;",
+        "LVg/E;",
+        "LCf/a;",
+        "LVg/l0;",
         "runningJob",
-        "LSg/n0;",
+        "LVg/l0;",
         "cancellationJob",
         "lifecycle-livedata_release"
     }
@@ -61,15 +61,15 @@
 
 
 # instance fields
-.field private final block:Lzf/p;
+.field private final block:LCf/p;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/p<",
+            "LCf/p<",
             "Landroidx/lifecycle/LiveDataScope<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
             "Ljava/lang/Object;",
             ">;"
@@ -77,7 +77,7 @@
     .end annotation
 .end field
 
-.field private cancellationJob:LSg/n0;
+.field private cancellationJob:LVg/l0;
 
 .field private final liveData:Landroidx/lifecycle/CoroutineLiveData;
     .annotation system Ldalvik/annotation/Signature;
@@ -88,44 +88,44 @@
     .end annotation
 .end field
 
-.field private final onDone:Lzf/a;
+.field private final onDone:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private runningJob:LSg/n0;
+.field private runningJob:LVg/l0;
 
-.field private final scope:LSg/E;
+.field private final scope:LVg/E;
 
 .field private final timeoutInMs:J
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/CoroutineLiveData;Lzf/p;JLSg/E;Lzf/a;)V
+.method public constructor <init>(Landroidx/lifecycle/CoroutineLiveData;LCf/p;JLVg/E;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/lifecycle/CoroutineLiveData<",
             "TT;>;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Landroidx/lifecycle/LiveDataScope<",
             "TT;>;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;J",
-            "LSg/E;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LVg/E;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -142,7 +142,7 @@
 
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "onDone"
+    const-string/jumbo v0, "onDone"
 
     invoke-static {p6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -150,21 +150,21 @@
 
     iput-object p1, p0, Landroidx/lifecycle/BlockRunner;->liveData:Landroidx/lifecycle/CoroutineLiveData;
 
-    iput-object p2, p0, Landroidx/lifecycle/BlockRunner;->block:Lzf/p;
+    iput-object p2, p0, Landroidx/lifecycle/BlockRunner;->block:LCf/p;
 
     iput-wide p3, p0, Landroidx/lifecycle/BlockRunner;->timeoutInMs:J
 
-    iput-object p5, p0, Landroidx/lifecycle/BlockRunner;->scope:LSg/E;
+    iput-object p5, p0, Landroidx/lifecycle/BlockRunner;->scope:LVg/E;
 
-    iput-object p6, p0, Landroidx/lifecycle/BlockRunner;->onDone:Lzf/a;
+    iput-object p6, p0, Landroidx/lifecycle/BlockRunner;->onDone:LCf/a;
 
     return-void
 .end method
 
-.method public static final synthetic access$getBlock$p(Landroidx/lifecycle/BlockRunner;)Lzf/p;
+.method public static final synthetic access$getBlock$p(Landroidx/lifecycle/BlockRunner;)LCf/p;
     .locals 0
 
-    iget-object p0, p0, Landroidx/lifecycle/BlockRunner;->block:Lzf/p;
+    iget-object p0, p0, Landroidx/lifecycle/BlockRunner;->block:LCf/p;
 
     return-object p0
 .end method
@@ -177,18 +177,18 @@
     return-object p0
 .end method
 
-.method public static final synthetic access$getOnDone$p(Landroidx/lifecycle/BlockRunner;)Lzf/a;
+.method public static final synthetic access$getOnDone$p(Landroidx/lifecycle/BlockRunner;)LCf/a;
     .locals 0
 
-    iget-object p0, p0, Landroidx/lifecycle/BlockRunner;->onDone:Lzf/a;
+    iget-object p0, p0, Landroidx/lifecycle/BlockRunner;->onDone:LCf/a;
 
     return-object p0
 .end method
 
-.method public static final synthetic access$getRunningJob$p(Landroidx/lifecycle/BlockRunner;)LSg/n0;
+.method public static final synthetic access$getRunningJob$p(Landroidx/lifecycle/BlockRunner;)LVg/l0;
     .locals 0
 
-    iget-object p0, p0, Landroidx/lifecycle/BlockRunner;->runningJob:LSg/n0;
+    iget-object p0, p0, Landroidx/lifecycle/BlockRunner;->runningJob:LVg/l0;
 
     return-object p0
 .end method
@@ -201,10 +201,10 @@
     return-wide v0
 .end method
 
-.method public static final synthetic access$setRunningJob$p(Landroidx/lifecycle/BlockRunner;LSg/n0;)V
+.method public static final synthetic access$setRunningJob$p(Landroidx/lifecycle/BlockRunner;LVg/l0;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/lifecycle/BlockRunner;->runningJob:LSg/n0;
+    iput-object p1, p0, Landroidx/lifecycle/BlockRunner;->runningJob:LVg/l0;
 
     return-void
 .end method
@@ -216,17 +216,17 @@
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
 
-    iget-object v0, p0, Landroidx/lifecycle/BlockRunner;->cancellationJob:LSg/n0;
+    iget-object v0, p0, Landroidx/lifecycle/BlockRunner;->cancellationJob:LVg/l0;
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Landroidx/lifecycle/BlockRunner;->scope:LSg/E;
+    iget-object v0, p0, Landroidx/lifecycle/BlockRunner;->scope:LVg/E;
 
-    sget-object v1, LSg/V;->a:LZg/c;
+    sget-object v1, LVg/T;->a:Ldh/c;
 
-    sget-object v1, LXg/o;->a:LTg/f;
+    sget-object v1, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {v1}, LTg/f;->k()LTg/f;
+    invoke-virtual {v1}, LWg/f;->h()LWg/f;
 
     move-result-object v1
 
@@ -234,15 +234,15 @@
 
     const/4 v3, 0x0
 
-    invoke-direct {v2, p0, v3}, Landroidx/lifecycle/BlockRunner$cancel$1;-><init>(Landroidx/lifecycle/BlockRunner;Lof/e;)V
+    invoke-direct {v2, p0, v3}, Landroidx/lifecycle/BlockRunner$cancel$1;-><init>(Landroidx/lifecycle/BlockRunner;Lrf/e;)V
 
     const/4 v4, 0x2
 
-    invoke-static {v0, v1, v3, v2, v4}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v0, v1, v3, v2, v4}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/lifecycle/BlockRunner;->cancellationJob:LSg/n0;
+    iput-object v0, p0, Landroidx/lifecycle/BlockRunner;->cancellationJob:LVg/l0;
 
     return-void
 
@@ -261,37 +261,37 @@
     .annotation build Landroidx/annotation/MainThread;
     .end annotation
 
-    iget-object v0, p0, Landroidx/lifecycle/BlockRunner;->cancellationJob:LSg/n0;
+    iget-object v0, p0, Landroidx/lifecycle/BlockRunner;->cancellationJob:LVg/l0;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0, v1}, LSg/n0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {v0, v1}, LVg/l0;->a(Ljava/util/concurrent/CancellationException;)V
 
     :cond_0
-    iput-object v1, p0, Landroidx/lifecycle/BlockRunner;->cancellationJob:LSg/n0;
+    iput-object v1, p0, Landroidx/lifecycle/BlockRunner;->cancellationJob:LVg/l0;
 
-    iget-object v0, p0, Landroidx/lifecycle/BlockRunner;->runningJob:LSg/n0;
+    iget-object v0, p0, Landroidx/lifecycle/BlockRunner;->runningJob:LVg/l0;
 
     if-eqz v0, :cond_1
 
     return-void
 
     :cond_1
-    iget-object v0, p0, Landroidx/lifecycle/BlockRunner;->scope:LSg/E;
+    iget-object v0, p0, Landroidx/lifecycle/BlockRunner;->scope:LVg/E;
 
     new-instance v2, Landroidx/lifecycle/BlockRunner$maybeRun$1;
 
-    invoke-direct {v2, p0, v1}, Landroidx/lifecycle/BlockRunner$maybeRun$1;-><init>(Landroidx/lifecycle/BlockRunner;Lof/e;)V
+    invoke-direct {v2, p0, v1}, Landroidx/lifecycle/BlockRunner$maybeRun$1;-><init>(Landroidx/lifecycle/BlockRunner;Lrf/e;)V
 
     const/4 v3, 0x3
 
-    invoke-static {v0, v1, v1, v2, v3}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v0, v1, v1, v2, v3}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/lifecycle/BlockRunner;->runningJob:LSg/n0;
+    iput-object v0, p0, Landroidx/lifecycle/BlockRunner;->runningJob:LVg/l0;
 
     return-void
 .end method

@@ -3,52 +3,33 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
-
-
-# instance fields
-.field public final synthetic a:[F
-
-.field public final synthetic b:Lve/a$b;
-
-.field public final synthetic c:Landroid/util/Size;
-
-
-# direct methods
-.method public synthetic constructor <init>([FLve/a$b;Landroid/util/Size;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lhb/b;->a:[F
-
-    iput-object p2, p0, Lhb/b;->b:Lve/a$b;
-
-    iput-object p3, p0, Lhb/b;->c:Landroid/util/Size;
-
-    return-void
-.end method
+.implements Ljava/util/function/IntUnaryOperator;
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final applyAsInt(I)I
     .locals 2
 
-    check-cast p1, Lnb/a;
+    const/4 p0, 0x0
 
-    const-string v0, "it"
+    if-lez p1, :cond_0
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    add-int/lit8 p1, p1, -0x1
 
-    iget-object v0, p0, Lhb/b;->a:[F
+    const-string v0, "onShotEnd: decrease count to "
 
-    iget-object v1, p0, Lhb/b;->c:Landroid/util/Size;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
-    iget-object p0, p0, Lhb/b;->b:Lve/a$b;
+    move-result-object v0
 
-    invoke-interface {p1, v0, p0, v1}, Lnb/a;->ya([FLve/a$b;Landroid/util/Size;)V
+    new-array p0, p0, [Ljava/lang/Object;
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    const-string v1, "DocumentManager"
 
-    return-object p0
+    invoke-static {v1, v0, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return p1
+
+    :cond_0
+    return p0
 .end method

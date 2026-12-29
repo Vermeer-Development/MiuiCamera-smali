@@ -349,7 +349,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     rsub-int/lit8 v0, v0, 0x4
@@ -368,10 +368,7 @@
 
     invoke-static {p0, v2, v0, v2, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public static pad4(Ljava/lang/String;)[C
@@ -399,7 +396,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     rsub-int/lit8 v0, v0, 0x4
@@ -418,10 +415,7 @@
 
     invoke-static {p0, v2, v0, v2, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public static toString(Ljava/lang/Throwable;)Ljava/lang/String;

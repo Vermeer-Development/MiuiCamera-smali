@@ -216,13 +216,11 @@
 
     invoke-virtual {p0, v8, v9, v0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readBytes([BII)V
 
-    new-instance p0, Lcom/google/android/exoplayer2/metadata/flac/PictureFrame;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/metadata/flac/PictureFrame;
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/exoplayer2/metadata/flac/PictureFrame;-><init>(ILjava/lang/String;Ljava/lang/String;IIII[B)V
 
-    return-object p0
+    return-object v0
 .end method
 
 
@@ -251,7 +249,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -261,7 +259,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/metadata/flac/PictureFrame;
@@ -326,16 +324,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 
@@ -354,13 +346,13 @@
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/metadata/flac/PictureFrame;->mimeType:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/metadata/flac/PictureFrame;->description:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 

@@ -41,7 +41,7 @@
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->r0:Z
+    iput-boolean v0, p0, Lmiuix/pickerwidget/widget/NumberPicker;->q0:Z
 
     return-void
 .end method

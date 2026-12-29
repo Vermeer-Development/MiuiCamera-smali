@@ -34,18 +34,16 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/dualcam/mode/f;->b:Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
 
+    check-cast p1, Lb6/a;
+
     packed-switch v0, :pswitch_data_0
 
-    check-cast p1, LL0/Q;
-
-    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->aj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LL0/Q;)V
+    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Nf(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;Lb6/a;)V
 
     return-void
 
     :pswitch_0
-    check-cast p1, LS3/e;
-
-    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->Xe(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;LS3/e;)V
+    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->oj(Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;Lb6/a;)V
 
     return-void
 

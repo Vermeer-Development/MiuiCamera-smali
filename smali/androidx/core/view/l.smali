@@ -2,17 +2,42 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroidx/core/view/DifferentialMotionFlingController$DifferentialVelocityProvider;
 
+# direct methods
+.method public static bridge synthetic a()I
+    .locals 1
 
-# virtual methods
-.method public final getCurrentVelocity(Landroid/view/VelocityTracker;Landroid/view/MotionEvent;I)F
+    invoke-static {}, Landroid/view/WindowInsets$Type;->displayCutout()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public static bridge synthetic b(Landroid/view/WindowInsetsAnimationController;)Landroid/graphics/Insets;
     .locals 0
 
-    invoke-static {p1, p2, p3}, Landroidx/core/view/DifferentialMotionFlingController;->b(Landroid/view/VelocityTracker;Landroid/view/MotionEvent;I)F
+    invoke-interface {p0}, Landroid/view/WindowInsetsAnimationController;->getShownStateInsets()Landroid/graphics/Insets;
 
-    move-result p0
+    move-result-object p0
 
-    return p0
+    return-object p0
+.end method
+
+.method public static bridge synthetic c(Landroidx/fragment/app/FragmentActivity;)Landroid/view/Display;
+    .locals 0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/FragmentActivity;->getDisplay()Landroid/view/Display;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic d(Landroid/view/WindowInsetsController;I)V
+    .locals 0
+
+    invoke-interface {p0, p1}, Landroid/view/WindowInsetsController;->hide(I)V
+
+    return-void
 .end method

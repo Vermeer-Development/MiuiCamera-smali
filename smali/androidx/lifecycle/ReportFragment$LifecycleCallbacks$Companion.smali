@@ -24,7 +24,7 @@
         "()V",
         "Landroid/app/Activity;",
         "activity",
-        "Lkf/A;",
+        "Lnf/x;",
         "registerIn",
         "(Landroid/app/Activity;)V",
         "lifecycle-runtime_release"

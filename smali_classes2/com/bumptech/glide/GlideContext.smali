@@ -354,7 +354,9 @@
     :cond_1
     if-nez v0, :cond_2
 
-    sget-object v0, Lcom/bumptech/glide/GlideContext;->DEFAULT_TRANSITION_OPTIONS:Lcom/bumptech/glide/TransitionOptions;
+    sget-object p0, Lcom/bumptech/glide/GlideContext;->DEFAULT_TRANSITION_OPTIONS:Lcom/bumptech/glide/TransitionOptions;
+
+    return-object p0
 
     :cond_2
     return-object v0

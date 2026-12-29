@@ -107,7 +107,7 @@
 
     if-ne v0, v1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x0
@@ -138,7 +138,8 @@
 
     if-nez v2, :cond_2
 
-    goto :goto_1
+    :goto_1
+    return-void
 
     :cond_2
     add-int/lit8 v0, v0, 0x1
@@ -166,14 +167,11 @@
 
     aput v3, v0, p0
 
-    :goto_1
     return-void
 .end method
 
 .method public bridge synthetic computeNext()Ljava/lang/Object;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     invoke-virtual {p0}, Lcom/google/common/collect/Collections2$PermutationIterator;->computeNext()Ljava/util/List;
@@ -191,9 +189,6 @@
             "Ljava/util/List<",
             "TE;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     .line 2

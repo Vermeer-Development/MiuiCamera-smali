@@ -48,13 +48,13 @@
 
     iget-object v0, p0, Lcom/android/camera/Camera$e;->a:Lcom/android/camera/Camera;
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->Cf()Ljc/f;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->Df()Llc/f;
 
     move-result-object v0
 
-    iget-object v0, v0, Ljc/f;->a:Landroid/content/Intent;
+    iget-object v0, v0, Llc/f;->a:Landroid/content/Intent;
 
-    invoke-static {v0}, Ljc/f;->g(Landroid/content/Intent;)Ljava/lang/String;
+    invoke-static {v0}, Llc/f;->g(Landroid/content/Intent;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -66,11 +66,11 @@
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Le0/o;->z()I
+    invoke-virtual {v0}, Lg0/s;->z()I
 
     move-result v0
 
@@ -83,13 +83,13 @@
     const/4 v0, 0x1
 
     :cond_0
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    iget v2, v1, Le0/o;->s:I
+    iget v2, v1, Lg0/s;->s:I
 
-    invoke-virtual {v1, v2}, Le0/o;->B(I)I
+    invoke-virtual {v1, v2}, Lg0/s;->B(I)I
 
     move-result v1
 
@@ -99,32 +99,32 @@
 
     move-result-object v2
 
-    invoke-static {v1, v2, v0}, LF7/f;->i(ILandroid/content/Context;I)V
+    invoke-static {v1, v2, v0}, Llj/b;->p(ILandroid/content/Context;I)V
 
     :cond_1
     iget-object v0, p0, Lcom/android/camera/Camera$e;->a:Lcom/android/camera/Camera;
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
     if-eqz v0, :cond_2
 
     iget-object v0, p0, Lcom/android/camera/Camera$e;->a:Lcom/android/camera/Camera;
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object v0, v0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
-    invoke-interface {v0}, Lcom/android/camera/module/M;->getModuleState()Ls3/f;
+    invoke-interface {v0}, Lcom/android/camera/module/H;->getModuleState()Lu3/g;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/f;->isDeparted()Z
+    invoke-interface {v0}, Lu3/g;->isDeparted()Z
 
     move-result v0
 
@@ -132,13 +132,13 @@
 
     iget-object p0, p0, Lcom/android/camera/Camera$e;->a:Lcom/android/camera/Camera;
 
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->nj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->oj()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
 
     move-result-object p0
 
-    iget-object p0, p0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/M;
+    iget-object p0, p0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->i:Lcom/android/camera/module/H;
 
-    invoke-interface {p0, p1, p2}, Lcom/android/camera/module/M;->onBroadcastReceived(Landroid/content/Context;Landroid/content/Intent;)V
+    invoke-interface {p0, p1, p2}, Lcom/android/camera/module/H;->onBroadcastReceived(Landroid/content/Context;Landroid/content/Intent;)V
 
     :cond_2
     return-void

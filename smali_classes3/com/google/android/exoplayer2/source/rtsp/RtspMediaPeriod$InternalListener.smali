@@ -145,7 +145,7 @@
 
     cmp-long p2, p2, p4
 
-    if-nez p2, :cond_1
+    if-nez p2, :cond_0
 
     .line 3
     iget-object p1, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod$InternalListener;->this$0:Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;
@@ -154,7 +154,7 @@
 
     move-result p1
 
-    if-nez p1, :cond_0
+    if-nez p1, :cond_2
 
     .line 4
     iget-object p1, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod$InternalListener;->this$0:Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;
@@ -168,10 +168,9 @@
 
     invoke-static {p0, p1}, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;->access$602(Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;Z)Z
 
-    :cond_0
     return-void
 
-    :cond_1
+    :cond_0
     const/4 p2, 0x0
 
     .line 6
@@ -186,7 +185,7 @@
 
     move-result p3
 
-    if-ge p2, p3, :cond_3
+    if-ge p2, p3, :cond_2
 
     .line 7
     iget-object p3, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod$InternalListener;->this$0:Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;
@@ -208,20 +207,19 @@
 
     move-result-object p4
 
-    if-ne p4, p1, :cond_2
+    if-ne p4, p1, :cond_1
 
     .line 9
     invoke-virtual {p3}, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod$RtspLoaderWrapper;->cancelLoad()V
 
-    goto :goto_1
+    return-void
 
-    :cond_2
+    :cond_1
     add-int/lit8 p2, p2, 0x1
 
     goto :goto_0
 
-    :cond_3
-    :goto_1
+    :cond_2
     return-void
 .end method
 
@@ -571,7 +569,7 @@
 
     invoke-static {p0, v4, v5}, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;->access$1802(Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;J)J
 
-    goto :goto_4
+    return-void
 
     :cond_6
     iget-object p1, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod$InternalListener;->this$0:Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;
@@ -586,7 +584,7 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;->seekToUs(J)J
 
-    goto :goto_4
+    return-void
 
     :cond_7
     iget-object p1, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod$InternalListener;->this$0:Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;
@@ -612,7 +610,6 @@
     invoke-static {p0, v4, v5}, Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;->access$1902(Lcom/google/android/exoplayer2/source/rtsp/RtspMediaPeriod;J)J
 
     :cond_8
-    :goto_4
     return-void
 .end method
 

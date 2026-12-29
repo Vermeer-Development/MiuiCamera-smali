@@ -116,7 +116,7 @@
 
     const v0, 0x1010054
 
-    invoke-static {p0, v0}, Lni/d;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {p0, v0}, Lri/d;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p0
 
@@ -173,7 +173,7 @@
 
     aput p1, p2, p0
 
-    goto :goto_0
+    return-object p2
 
     :cond_1
     array-length p0, p2
@@ -194,10 +194,9 @@
 
     aput p1, v0, p0
 
-    move-object p2, v0
+    return-object v0
 
     :cond_2
-    :goto_0
     return-object p2
 .end method
 
@@ -210,14 +209,14 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-boolean v0, p0, Lmiuix/view/i;->f:Z
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget-boolean v0, p0, Lmiuix/view/i;->h:Z
@@ -230,23 +229,23 @@
 
     invoke-virtual {p0}, Lmiuix/view/i;->e()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p1, p0, Lmiuix/view/i;->b:Landroid/view/View;
 
     const/4 v0, 0x0
 
-    invoke-static {v0, p1}, LWh/i;->e(ILandroid/view/View;)Z
+    invoke-static {v0, p1}, Lai/i;->e(ILandroid/view/View;)Z
 
     move-result v1
 
     if-eqz v1, :cond_3
 
-    invoke-static {v0, p1}, LWh/i;->f(ILandroid/view/View;)Z
+    invoke-static {v0, p1}, Lai/i;->f(ILandroid/view/View;)Z
 
     :cond_3
-    invoke-static {p1}, LWh/i;->b(Landroid/view/View;)V
+    invoke-static {p1}, Lai/i;->b(Landroid/view/View;)V
 
     iget-object p0, p0, Lmiuix/view/i;->c:Lmiuix/view/i$a;
 
@@ -272,7 +271,7 @@
 
     iget-object v1, p0, Lmiuix/view/i;->a:Landroid/content/Context;
 
-    invoke-static {v1}, LWh/d;->a(Landroid/content/Context;)Z
+    invoke-static {v1}, Lai/d;->b(Landroid/content/Context;)Z
 
     move-result v2
 
@@ -280,18 +279,16 @@
 
     invoke-virtual {p0, v0}, Lmiuix/view/i;->g(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    sget-object v0, LWh/d;->a:Ljava/lang/Boolean;
-
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-static {}, Lai/d;->a()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    invoke-static {v1}, LWh/d;->a(Landroid/content/Context;)Z
+    invoke-static {v1}, Lai/d;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -306,7 +303,6 @@
     invoke-virtual {p0, v0}, Lmiuix/view/i;->g(Z)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -321,7 +317,7 @@
 .end method
 
 .method public final e()V
-    .locals 12
+    .locals 11
 
     iget-boolean v0, p0, Lmiuix/view/i;->h:Z
 
@@ -343,22 +339,22 @@
 
     if-eqz v1, :cond_0
 
-    invoke-static {v3, v5}, LWh/i;->e(ILandroid/view/View;)Z
+    invoke-static {v3, v5}, Lai/i;->e(ILandroid/view/View;)Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    invoke-static {v3, v5}, LWh/i;->f(ILandroid/view/View;)Z
+    invoke-static {v3, v5}, Lai/i;->f(ILandroid/view/View;)Z
 
     goto :goto_0
 
     :cond_0
-    invoke-static {v3, v5}, LWh/i;->f(ILandroid/view/View;)Z
+    invoke-static {v3, v5}, Lai/i;->f(ILandroid/view/View;)Z
 
     :cond_1
     :goto_0
-    invoke-static {v5}, LWh/i;->b(Landroid/view/View;)V
+    invoke-static {v5}, Lai/i;->b(Landroid/view/View;)V
 
     iget-boolean v0, p0, Lmiuix/view/i;->i:Z
 
@@ -373,7 +369,7 @@
 
     move-result v0
 
-    invoke-interface {v4, v0}, Lmiuix/view/i$a;->b(Z)LWh/f$b;
+    invoke-interface {v4, v0}, Lmiuix/view/i$a;->b(Z)Lai/f$b;
 
     move-result-object v0
 
@@ -387,15 +383,15 @@
 
     if-eqz v0, :cond_8
 
-    iget v8, v0, LWh/f$b;->a:I
+    iget v8, v0, Lai/f$b;->a:I
 
-    iget-object v0, v0, LWh/f$b;->b:LWh/f$c;
+    iget-object v0, v0, Lai/f$b;->b:Lai/f$c;
 
     if-eqz v0, :cond_7
 
-    iget-object v9, v0, LWh/f$c;->a:[I
+    iget-object v9, v0, Lai/f$c;->a:[I
 
-    iget-object v0, v0, LWh/f$c;->b:[I
+    iget-object v0, v0, Lai/f$c;->b:[I
 
     iget-object v10, p0, Lmiuix/view/i;->a:Landroid/content/Context;
 
@@ -410,7 +406,7 @@
     :cond_3
     if-eqz v6, :cond_5
 
-    invoke-static {v6}, LWh/k;->d(Landroid/graphics/drawable/Drawable;)Ljava/lang/Integer;
+    invoke-static {v6}, Lai/k;->d(Landroid/graphics/drawable/Drawable;)Ljava/lang/Integer;
 
     move-result-object v6
 
@@ -515,23 +511,23 @@
 
     float-to-int v0, v1
 
-    invoke-static {v0, v5, v4}, LWh/i;->d(ILandroid/view/View;I)Z
+    invoke-static {v0, v5, v4}, Lai/i;->d(ILandroid/view/View;I)Z
 
     goto :goto_5
 
     :cond_9
-    invoke-static {v3, v5}, LWh/i;->e(ILandroid/view/View;)Z
+    invoke-static {v3, v5}, Lai/i;->e(ILandroid/view/View;)Z
 
     move-result v0
 
     if-eqz v0, :cond_f
 
-    invoke-static {v3, v5}, LWh/i;->f(ILandroid/view/View;)Z
+    invoke-static {v3, v5}, Lai/i;->f(ILandroid/view/View;)Z
 
     goto :goto_5
 
     :cond_a
-    invoke-static {v4, v5}, LWh/i;->f(ILandroid/view/View;)Z
+    invoke-static {v4, v5}, Lai/i;->f(ILandroid/view/View;)Z
 
     iget v1, p0, Lmiuix/view/i;->l:I
 
@@ -545,9 +541,7 @@
 
     float-to-int v0, v1
 
-    sget-object v1, LWh/d;->a:Ljava/lang/Boolean;
-
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-static {}, Lai/d;->a()Z
 
     move-result v1
 
@@ -569,11 +563,11 @@
 
     :cond_d
     :try_start_1
-    sget-object v1, LWh/i;->b:Ljava/lang/reflect/Method;
+    sget-object v1, Lai/i;->b:Ljava/lang/reflect/Method;
 
     if-nez v1, :cond_e
 
-    const-string/jumbo v1, "setMiBackgroundBlurRadius"
+    const-string v1, "setMiBackgroundBlurRadius"
 
     sget-object v4, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
@@ -585,10 +579,10 @@
 
     move-result-object v1
 
-    sput-object v1, LWh/i;->b:Ljava/lang/reflect/Method;
+    sput-object v1, Lai/i;->b:Ljava/lang/reflect/Method;
 
     :cond_e
-    sget-object v1, LWh/i;->b:Ljava/lang/reflect/Method;
+    sget-object v1, Lai/i;->b:Ljava/lang/reflect/Method;
 
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -605,7 +599,7 @@
     goto :goto_5
 
     :catch_1
-    sput-object v6, LWh/i;->b:Ljava/lang/reflect/Method;
+    sput-object v6, Lai/i;->b:Ljava/lang/reflect/Method;
 
     :cond_f
     :goto_5
@@ -619,93 +613,91 @@
 
     if-eqz v5, :cond_17
 
-    sget-object v1, LWh/d;->a:Ljava/lang/Boolean;
+    invoke-static {}, Lai/d;->a()Z
 
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+    move-result v1
 
-    move-result v4
-
-    if-nez v4, :cond_10
+    if-nez v1, :cond_10
 
     goto/16 :goto_8
 
     :cond_10
-    invoke-static {}, LGg/s;->d()I
+    invoke-static {}, Llj/b;->f()I
 
-    move-result v4
+    move-result v1
 
-    if-le v4, v2, :cond_15
+    if-le v1, v2, :cond_15
 
-    array-length v2, v0
+    array-length v1, v0
 
-    array-length v4, p0
+    array-length v2, p0
 
-    if-eq v2, v4, :cond_11
+    if-eq v1, v2, :cond_11
 
-    array-length v2, v0
+    array-length v1, v0
 
-    array-length v4, p0
+    array-length v2, p0
 
-    new-instance v8, Ljava/lang/Throwable;
+    new-instance v4, Ljava/lang/Throwable;
 
-    invoke-direct {v8}, Ljava/lang/Throwable;-><init>()V
+    invoke-direct {v4}, Ljava/lang/Throwable;-><init>()V
 
-    invoke-static {v8}, Landroid/util/Log;->getStackTraceString(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {v4}, Landroid/util/Log;->getStackTraceString(Ljava/lang/Throwable;)Ljava/lang/String;
 
-    move-result-object v8
+    move-result-object v4
 
-    const-string/jumbo v9, "warning!! colorInts("
+    const-string v8, "warning!! colorInts("
 
-    const-string v10, ") and blendModes("
+    const-string v9, ") and blendModes("
 
-    const-string v11, ") size not match. "
+    const-string v10, ") size not match. "
 
-    invoke-static {v2, v4, v9, v10, v11}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v2, v8, v9, v10}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-virtual {v2, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v1
 
-    const-string v4, "MiuixBlur"
+    const-string v2, "MiuixBlur"
 
-    invoke-static {v4, v2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {v2, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_11
-    array-length v2, v0
+    array-length v1, v0
 
-    array-length v4, p0
+    array-length v2, p0
 
-    invoke-static {v2, v4}, Ljava/lang/Math;->min(II)I
+    invoke-static {v1, v2}, Ljava/lang/Math;->min(II)I
 
-    move-result v2
+    move-result v1
 
-    new-instance v4, Ljava/util/ArrayList;
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
     :goto_6
-    if-ge v3, v2, :cond_12
+    if-ge v3, v1, :cond_12
 
-    new-instance v8, Landroid/graphics/Point;
+    new-instance v4, Landroid/graphics/Point;
 
-    aget v9, v0, v3
+    aget v8, v0, v3
 
-    aget v10, p0, v3
+    aget v9, p0, v3
 
-    invoke-direct {v8, v9, v10}, Landroid/graphics/Point;-><init>(II)V
+    invoke-direct {v4, v8, v9}, Landroid/graphics/Point;-><init>(II)V
 
-    invoke-virtual {v4, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     add-int/lit8 v3, v3, 0x1
 
     goto :goto_6
 
     :cond_12
-    invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-static {}, Lai/d;->a()Z
 
     move-result p0
 
@@ -715,11 +707,11 @@
 
     :cond_13
     :try_start_2
-    sget-object p0, LWh/i;->d:Ljava/lang/reflect/Method;
+    sget-object p0, Lai/i;->d:Ljava/lang/reflect/Method;
 
     if-nez p0, :cond_14
 
-    const-string/jumbo p0, "setMiBackgroundBlendColors"
+    const-string p0, "setMiBackgroundBlendColors"
 
     const-class v0, Ljava/util/ArrayList;
 
@@ -731,12 +723,12 @@
 
     move-result-object p0
 
-    sput-object p0, LWh/i;->d:Ljava/lang/reflect/Method;
+    sput-object p0, Lai/i;->d:Ljava/lang/reflect/Method;
 
     :cond_14
-    sget-object p0, LWh/i;->d:Ljava/lang/reflect/Method;
+    sget-object p0, Lai/i;->d:Ljava/lang/reflect/Method;
 
-    filled-new-array {v4}, [Ljava/lang/Object;
+    filled-new-array {v2}, [Ljava/lang/Object;
 
     move-result-object v0
 
@@ -747,12 +739,12 @@
     goto :goto_8
 
     :catch_2
-    sput-object v6, LWh/i;->d:Ljava/lang/reflect/Method;
+    sput-object v6, Lai/i;->d:Ljava/lang/reflect/Method;
 
     goto :goto_8
 
     :cond_15
-    invoke-static {v5}, LWh/i;->b(Landroid/view/View;)V
+    invoke-static {v5}, Lai/i;->b(Landroid/view/View;)V
 
     array-length v1, v0
 
@@ -769,13 +761,13 @@
 
     aget v4, p0, v3
 
-    invoke-static {v2, v5, v4}, LWh/i;->a(ILandroid/view/View;I)Z
+    invoke-static {v2, v5, v4}, Lai/i;->a(ILandroid/view/View;I)Z
 
     move-result v2
 
     if-nez v2, :cond_16
 
-    invoke-static {v5}, LWh/i;->b(Landroid/view/View;)V
+    invoke-static {v5}, Lai/i;->b(Landroid/view/View;)V
 
     goto :goto_8
 
@@ -796,14 +788,14 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iput-boolean p1, p0, Lmiuix/view/i;->e:Z
 
     iget-object p1, p0, Lmiuix/view/i;->a:Landroid/content/Context;
 
-    invoke-static {p1}, LWh/d;->a(Landroid/content/Context;)Z
+    invoke-static {p1}, Lai/d;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -814,6 +806,7 @@
     invoke-virtual {p0, p1}, Lmiuix/view/i;->g(Z)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 

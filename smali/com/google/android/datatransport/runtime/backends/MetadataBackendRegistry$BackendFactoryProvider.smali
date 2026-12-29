@@ -70,9 +70,7 @@
 
     invoke-static {p0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     return-object p0
 
@@ -256,7 +254,7 @@
 
 # virtual methods
 .method public get(Ljava/lang/String;)Lcom/google/android/datatransport/runtime/backends/BackendFactory;
-    .locals 5
+    .locals 6
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
@@ -294,11 +292,17 @@
 
     move-result-object v3
 
-    invoke-virtual {v3, p1}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    const/4 v4, 0x0
+
+    new-array v5, v4, [Ljava/lang/Class;
+
+    invoke-virtual {v3, v5}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
     move-result-object v3
 
-    invoke-virtual {v3, p1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v4, v4, [Ljava/lang/Object;
+
+    invoke-virtual {v3, v4}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v3
 

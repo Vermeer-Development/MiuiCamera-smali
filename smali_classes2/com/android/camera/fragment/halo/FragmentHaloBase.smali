@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/X;
+.implements LX3/X;
 
 
 # instance fields
@@ -39,24 +39,177 @@
 
 
 # virtual methods
-.method public final Qe(Z)V
+.method public final Pa(Z)V
+    .locals 4
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isNeedIncreaseBrightnessWithHalo"
+        type = 0x0
+    .end annotation
+
+    iget-object v0, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->a:Lcom/android/camera/ui/FlashHaloView;
+
+    if-eqz v0, :cond_6
+
+    sget-object v0, La0/a;->f:La0/a;
+
+    iget-boolean v1, v0, La0/a;->a:Z
+
+    if-eqz v1, :cond_6
+
+    iget-boolean v1, v0, La0/a;->b:Z
+
+    if-nez v1, :cond_0
+
+    goto/16 :goto_2
+
+    :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v1
+
+    if-nez v1, :cond_1
+
+    goto :goto_2
+
+    :cond_1
+    invoke-virtual {v1}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
+    move-result-object v1
+
+    if-nez v1, :cond_2
+
+    goto :goto_2
+
+    :cond_2
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
+
+    move-result-object v1
+
+    const/4 v2, 0x1
+
+    if-eqz p1, :cond_3
+
+    const/4 v3, 0x0
+
+    invoke-static {v3}, LC/l2;->e(I)V
+
+    invoke-virtual {v0}, La0/a;->b()F
+
+    move-result v3
+
+    iput v3, v1, Landroid/view/WindowManager$LayoutParams;->screenBrightness:F
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
+    move-result-object v3
+
+    invoke-virtual {v3, v1}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
+
+    iget-object v1, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->a:Lcom/android/camera/ui/FlashHaloView;
+
+    const/16 v3, 0xff
+
+    invoke-virtual {v1, v3, v2}, Lcom/android/camera/ui/FlashHaloView;->i(II)V
+
+    goto :goto_0
+
+    :cond_3
+    invoke-virtual {v0}, La0/a;->a()F
+
+    move-result v3
+
+    iput v3, v1, Landroid/view/WindowManager$LayoutParams;->screenBrightness:F
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+
+    move-result-object v3
+
+    invoke-virtual {v3, v1}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
+
+    iget-object v1, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->a:Lcom/android/camera/ui/FlashHaloView;
+
+    const/16 v3, 0xcc
+
+    invoke-virtual {v1, v3, v2}, Lcom/android/camera/ui/FlashHaloView;->i(II)V
+
+    :goto_0
+    invoke-static {}, Lu0/b;->Y()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_5
+
+    if-eqz p1, :cond_4
+
+    invoke-virtual {v0}, La0/a;->b()F
+
+    move-result p1
+
+    goto :goto_1
+
+    :cond_4
+    invoke-virtual {v0}, La0/a;->a()F
+
+    move-result p1
+
+    :goto_1
+    sget-object v0, LU3/g$a;->a:LU3/g;
+
+    const-class v1, LX3/p0;
+
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, Lh2/b;
+
+    invoke-direct {v1, p1}, Lh2/b;-><init>(F)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :cond_5
+    invoke-virtual {p0}, Lcom/android/camera/fragment/halo/FragmentHaloBase;->wb()V
+
+    :cond_6
+    :goto_2
+    return-void
+.end method
+
+.method public final Ue(Z)V
     .locals 3
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/F;
+    const-class v1, Ld0/E;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/F;
+    check-cast v0, Ld0/E;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {v0, v1}, Lb0/F;->p(I)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ld0/E;->p(I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -87,33 +240,33 @@
 
     const-string v0, "0"
 
-    invoke-static {p1, v0}, Lcom/android/camera/data/data/l;->t0(ILjava/lang/String;)V
+    invoke-static {p1, v0}, Lcom/android/camera/data/data/k;->t0(ILjava/lang/String;)V
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getBaseModule()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/fragment/top/w;
+    new-instance p1, Lcom/xiaomi/microfilm/milive/mode/b;
 
-    const/16 v0, 0x13
+    const/4 v0, 0x5
 
-    invoke-direct {p1, v0}, Lcom/android/camera/fragment/top/w;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/xiaomi/microfilm/milive/mode/b;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/xiaomi/mimoji/common/module/g;
+    new-instance p1, Lf3/e;
 
     const/4 v0, 0x2
 
-    invoke-direct {p1, v0}, Lcom/xiaomi/mimoji/common/module/g;-><init>(I)V
+    invoke-direct {p1, v0}, Lf3/e;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-nez p1, :cond_2
@@ -128,7 +281,7 @@
 
     if-nez p1, :cond_2
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -136,169 +289,29 @@
 
     const/4 p1, 0x0
 
-    invoke-static {p0, p1, p1, p1, v2}, LY/a;->n(IZZZZ)V
+    invoke-static {p0, p1, p1, p1, v2}, La0/a;->n(IZZZZ)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
-.method public final Sa(Z)V
-    .locals 4
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isNeedIncreaseBrightnessWithHalo"
-        type = 0x0
-    .end annotation
+.method public final getFragmentId()I
+    .locals 0
 
-    iget-object v0, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->a:Lcom/android/camera/ui/FlashHaloView;
+    const/16 p0, 0xf8
 
-    if-eqz v0, :cond_6
-
-    sget-object v0, LY/a;->f:LY/a;
-
-    iget-boolean v1, v0, LY/a;->a:Z
-
-    if-eqz v1, :cond_6
-
-    iget-boolean v1, v0, LY/a;->b:Z
-
-    if-nez v1, :cond_0
-
-    goto/16 :goto_2
-
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v1
-
-    if-nez v1, :cond_1
-
-    return-void
-
-    :cond_1
-    invoke-virtual {v1}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    move-result-object v1
-
-    if-nez v1, :cond_2
-
-    return-void
-
-    :cond_2
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
-
-    move-result-object v1
-
-    const/4 v2, 0x1
-
-    if-eqz p1, :cond_3
-
-    const/4 v3, 0x0
-
-    invoke-static {v3}, LA/I2;->e(I)V
-
-    invoke-virtual {v0}, LY/a;->b()F
-
-    move-result v3
-
-    iput v3, v1, Landroid/view/WindowManager$LayoutParams;->screenBrightness:F
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v3
-
-    invoke-virtual {v3}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    move-result-object v3
-
-    invoke-virtual {v3, v1}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->a:Lcom/android/camera/ui/FlashHaloView;
-
-    const/16 v3, 0xff
-
-    invoke-virtual {v1, v3, v2}, Lcom/android/camera/ui/FlashHaloView;->i(II)V
-
-    goto :goto_0
-
-    :cond_3
-    invoke-virtual {v0}, LY/a;->a()F
-
-    move-result v3
-
-    iput v3, v1, Landroid/view/WindowManager$LayoutParams;->screenBrightness:F
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object v3
-
-    invoke-virtual {v3}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    move-result-object v3
-
-    invoke-virtual {v3, v1}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->a:Lcom/android/camera/ui/FlashHaloView;
-
-    const/16 v3, 0xcc
-
-    invoke-virtual {v1, v3, v2}, Lcom/android/camera/ui/FlashHaloView;->i(II)V
-
-    :goto_0
-    invoke-static {}, Ls0/b;->Y()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_5
-
-    if-eqz p1, :cond_4
-
-    invoke-virtual {v0}, LY/a;->b()F
-
-    move-result p1
-
-    goto :goto_1
-
-    :cond_4
-    invoke-virtual {v0}, LY/a;->a()F
-
-    move-result p1
-
-    :goto_1
-    sget-object v0, LS3/g$a;->a:LS3/g;
-
-    const-class v1, LV3/p0;
-
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v1, LW5/a;
-
-    const/4 v2, 0x1
-
-    invoke-direct {v1, p1, v2}, LW5/a;-><init>(FI)V
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    :cond_5
-    invoke-virtual {p0}, Lcom/android/camera/fragment/halo/FragmentHaloBase;->xb()V
-
-    :cond_6
-    :goto_2
-    return-void
+    return p0
 .end method
 
-.method public final Wc(I)V
+.method public final getLayoutResourceId()I
+    .locals 0
+
+    const p0, 0x7f0e00f0
+
+    return p0
+.end method
+
+.method public final id(I)V
     .locals 4
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
@@ -318,17 +331,17 @@
 
     move-result-object v1
 
-    sget-object v2, LY/a;->f:LY/a;
+    sget-object v2, La0/a;->f:La0/a;
 
-    iget-boolean v3, v2, LY/a;->b:Z
+    iget-boolean v3, v2, La0/a;->b:Z
 
     if-eqz v3, :cond_1
 
     const/4 v3, 0x0
 
-    invoke-static {v3}, LA/I2;->e(I)V
+    invoke-static {v3}, LC/l2;->e(I)V
 
-    invoke-virtual {v2}, LY/a;->a()F
+    invoke-virtual {v2}, La0/a;->a()F
 
     move-result v2
 
@@ -342,28 +355,28 @@
 
     invoke-virtual {v0, v1}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 
     if-eqz v0, :cond_2
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/p0;
+    const-class v1, LX3/p0;
 
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lf2/a;
+    new-instance v1, Lh2/a;
 
-    invoke-direct {v1, v2}, Lf2/a;-><init>(F)V
+    invoke-direct {v1, v2}, Lh2/a;-><init>(F)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_2
-    invoke-virtual {p0}, Lcom/android/camera/fragment/halo/FragmentHaloBase;->xb()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/halo/FragmentHaloBase;->wb()V
 
     iget-object v0, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->a:Lcom/android/camera/ui/FlashHaloView;
 
@@ -371,25 +384,9 @@
 
     invoke-virtual {v0, v1, p1}, Lcom/android/camera/ui/FlashHaloView;->i(II)V
 
-    invoke-interface {p0}, LV3/X;->Vd()V
+    invoke-interface {p0}, LX3/X;->Yd()V
 
     return-void
-.end method
-
-.method public final getFragmentId()I
-    .locals 0
-
-    const/16 p0, 0xf8
-
-    return p0
-.end method
-
-.method public final getLayoutResourceId()I
-    .locals 0
-
-    const p0, 0x7f0e00f0
-
-    return p0
 .end method
 
 .method public initView(Landroid/view/View;)V
@@ -411,11 +408,11 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->a:Lcom/android/camera/ui/FlashHaloView;
 
-    invoke-static {}, Lcom/android/camera/data/data/q;->q()Z
+    invoke-static {}, Lcom/android/camera/data/data/p;->q()Z
 
     move-result v0
 
-    iput-boolean v0, p1, Lcom/android/camera/ui/FlashHaloView;->g0:Z
+    iput-boolean v0, p1, Lcom/android/camera/ui/FlashHaloView;->f0:Z
 
     new-instance v1, Landroid/graphics/Paint;
 
@@ -431,7 +428,7 @@
 
     invoke-direct {v1}, Landroid/graphics/Path;-><init>()V
 
-    iput-object v1, p1, Lcom/android/camera/ui/FlashHaloView;->k0:Landroid/graphics/Path;
+    iput-object v1, p1, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Path;
 
     sget-object v3, Landroid/graphics/Path$FillType;->EVEN_ODD:Landroid/graphics/Path$FillType;
 
@@ -459,19 +456,19 @@
 
     invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
 
-    iput-object v0, p1, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Rect;
+    iput-object v0, p1, Lcom/android/camera/ui/FlashHaloView;->i0:Landroid/graphics/Rect;
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object v0, p1, Lcom/android/camera/ui/FlashHaloView;->g0:Landroid/graphics/Rect;
 
     new-instance v0, Landroid/graphics/Rect;
 
     invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
 
     iput-object v0, p1, Lcom/android/camera/ui/FlashHaloView;->h0:Landroid/graphics/Rect;
-
-    new-instance v0, Landroid/graphics/Rect;
-
-    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
-
-    iput-object v0, p1, Lcom/android/camera/ui/FlashHaloView;->i0:Landroid/graphics/Rect;
 
     goto :goto_0
 
@@ -492,13 +489,19 @@
 
     invoke-direct {v0}, Landroid/animation/ObjectAnimator;-><init>()V
 
-    iput-object v0, p1, Lcom/android/camera/ui/FlashHaloView;->m0:Landroid/animation/ObjectAnimator;
+    iput-object v0, p1, Lcom/android/camera/ui/FlashHaloView;->l0:Landroid/animation/ObjectAnimator;
 
     new-instance v0, Landroid/animation/ObjectAnimator;
 
     invoke-direct {v0}, Landroid/animation/ObjectAnimator;-><init>()V
 
-    iput-object v0, p1, Lcom/android/camera/ui/FlashHaloView;->n0:Landroid/animation/ObjectAnimator;
+    iput-object v0, p1, Lcom/android/camera/ui/FlashHaloView;->m0:Landroid/animation/ObjectAnimator;
+
+    new-instance v0, Landroid/animation/AnimatorSet;
+
+    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
+
+    iput-object v0, p1, Lcom/android/camera/ui/FlashHaloView;->n0:Landroid/animation/AnimatorSet;
 
     new-instance v0, Landroid/animation/AnimatorSet;
 
@@ -506,42 +509,12 @@
 
     iput-object v0, p1, Lcom/android/camera/ui/FlashHaloView;->o0:Landroid/animation/AnimatorSet;
 
-    new-instance v0, Landroid/animation/AnimatorSet;
-
-    invoke-direct {v0}, Landroid/animation/AnimatorSet;-><init>()V
-
-    iput-object v0, p1, Lcom/android/camera/ui/FlashHaloView;->p0:Landroid/animation/AnimatorSet;
-
     :goto_0
-    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/halo/FragmentHaloBase;->Wc(I)V
+    invoke-virtual {p0, v2}, Lcom/android/camera/fragment/halo/FragmentHaloBase;->id(I)V
 
-    invoke-interface {p0}, LV3/X;->K1()V
+    invoke-interface {p0}, LX3/X;->K1()V
 
     return-void
-.end method
-
-.method public final n5()Z
-    .locals 0
-
-    iget-object p0, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->a:Lcom/android/camera/ui/FlashHaloView;
-
-    if-eqz p0, :cond_0
-
-    sget-object p0, LY/a;->f:LY/a;
-
-    iget-boolean p0, p0, LY/a;->a:Z
-
-    if-eqz p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
 .end method
 
 .method public final notifyDataChanged(II)V
@@ -549,11 +522,11 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/BaseFragment;->notifyDataChanged(II)V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Le0/o;->z()I
+    invoke-virtual {p1}, Lg0/s;->z()I
 
     move-result p1
 
@@ -561,11 +534,11 @@
 
     if-eq p1, p2, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Le0/o;->z()I
+    invoke-virtual {p1}, Lg0/s;->z()I
 
     move-result p1
 
@@ -575,22 +548,22 @@
     return-void
 .end method
 
-.method public notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+.method public notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
     .locals 0
 
-    invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/AbstractFragment;->notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+    invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/fragment/AbstractFragment;->notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
 
-    invoke-interface {p1}, Lk3/g;->Q()Lk3/k;
+    invoke-interface {p1}, Lm3/g;->R()Lm3/k;
 
     move-result-object p1
 
-    sget-object p2, Lk3/k;->i:Lk3/k;
+    sget-object p2, Lm3/k;->i:Lm3/k;
 
     const/4 p3, 0x0
 
     if-eq p1, p2, :cond_1
 
-    sget-object p2, Lk3/k;->j:Lk3/k;
+    sget-object p2, Lm3/k;->j:Lm3/k;
 
     if-ne p1, p2, :cond_0
 
@@ -606,7 +579,7 @@
     const/4 p2, 0x1
 
     :goto_1
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result p4
 
@@ -615,24 +588,24 @@
     if-nez p2, :cond_3
 
     :cond_2
-    invoke-static {}, Ls0/b;->L()Z
+    invoke-static {}, Lu0/b;->L()Z
 
     move-result p2
 
     if-eqz p2, :cond_4
 
-    sget-object p2, Lk3/k;->b:Lk3/k;
+    sget-object p2, Lm3/k;->b:Lm3/k;
 
     if-ne p1, p2, :cond_4
 
     :cond_3
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p0, p3, p3, p3, p3}, LY/a;->n(IZZZZ)V
+    invoke-static {p0, p3, p3, p3, p3}, La0/a;->n(IZZZZ)V
 
     :cond_4
     return-void
@@ -654,22 +627,22 @@
 
     if-ne p2, p1, :cond_1
 
-    invoke-static {}, LSg/I;->r()V
+    invoke-static {}, Lpc/e;->i()V
 
     :cond_1
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/s0;
+    const-class v1, Lh0/y0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/s0;
+    check-cast v0, Lh0/y0;
 
-    invoke-virtual {v0}, Lf0/s0;->b()I
+    invoke-virtual {v0}, Lh0/y0;->b()I
 
     move-result v0
 
@@ -683,13 +656,13 @@
     :goto_0
     iput v0, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->c:I
 
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
     iput-object p2, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->d:Landroid/graphics/Rect;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/halo/FragmentHaloBase;->Wc(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/halo/FragmentHaloBase;->id(I)V
 
     return-void
 .end method
@@ -707,19 +680,19 @@
 
     invoke-super {p0, p1, p2, p3}, Lcom/android/camera/fragment/BaseFragment;->provideAnimateElement(ILjava/util/List;I)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class p2, Lf0/s0;
+    const-class p2, Lh0/y0;
 
-    invoke-virtual {p1, p2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/s0;
+    check-cast p1, Lh0/y0;
 
-    invoke-virtual {p1}, Lf0/s0;->b()I
+    invoke-virtual {p1}, Lh0/y0;->b()I
 
     move-result p2
 
@@ -736,7 +709,7 @@
     if-ne p3, p2, :cond_2
 
     :cond_0
-    iget-object p1, p1, Lf0/s0;->a:Lf0/t0;
+    iget-object p1, p1, Lh0/y0;->a:Lh0/z0;
 
     if-nez p1, :cond_1
 
@@ -745,7 +718,7 @@
     goto :goto_0
 
     :cond_1
-    iget p1, p1, Lf0/t0;->e:I
+    iget p1, p1, Lh0/z0;->e:I
 
     :goto_0
     iput p1, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->c:I
@@ -760,32 +733,32 @@
     if-ne p3, p2, :cond_4
 
     :cond_3
-    invoke-virtual {p0, p3}, Lcom/android/camera/fragment/halo/FragmentHaloBase;->Wc(I)V
+    invoke-virtual {p0, p3}, Lcom/android/camera/fragment/halo/FragmentHaloBase;->id(I)V
 
     :cond_4
     if-ne p3, p2, :cond_5
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p1
 
-    const-class p2, Lb0/F;
+    const-class p2, Ld0/E;
 
-    invoke-virtual {p1, p2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lb0/F;
+    check-cast p1, Ld0/E;
 
     iget p2, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-virtual {p1, p2}, Lb0/F;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {p1, p2}, Ld0/E;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object p2
 
-    sget-object p3, LY/a;->f:LY/a;
+    sget-object p3, La0/a;->f:La0/a;
 
-    iget-boolean p3, p3, LY/a;->b:Z
+    iget-boolean p3, p3, La0/a;->b:Z
 
     const-string v1, "105"
 
@@ -793,7 +766,7 @@
 
     move-result p2
 
-    iget-boolean p1, p1, Lb0/F;->i:Z
+    iget-boolean p1, p1, Ld0/E;->i:Z
 
     if-eqz p3, :cond_5
 
@@ -805,32 +778,55 @@
 
     const/4 p1, 0x1
 
-    invoke-static {p0, v0, v0, v0, p1}, LY/a;->n(IZZZZ)V
+    invoke-static {p0, v0, v0, v0, p1}, La0/a;->n(IZZZZ)V
 
     :cond_5
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final q5()Z
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/halo/FragmentHaloBase;->a:Lcom/android/camera/ui/FlashHaloView;
+
+    if-eqz p0, :cond_0
+
+    sget-object p0, La0/a;->f:La0/a;
+
+    iget-boolean p0, p0, La0/a;->a:Z
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/X;
+    const-class v0, LX3/X;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final th()V
+.method public final uh()V
     .locals 2
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    iget-boolean v0, v0, LY/a;->b:Z
+    iget-boolean v0, v0, La0/a;->b:Z
 
     if-eqz v0, :cond_0
 
@@ -840,27 +836,27 @@
 
     const/4 v1, 0x0
 
-    invoke-static {p0, v1, v1, v1, v0}, LY/a;->n(IZZZZ)V
+    invoke-static {p0, v1, v1, v1, v0}, La0/a;->n(IZZZZ)V
 
     :cond_0
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/X;
+    const-class v0, LX3/X;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final xb()V
+.method public final wb()V
     .locals 2
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
@@ -869,7 +865,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
@@ -878,14 +874,14 @@
 
     if-nez p0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    iget-boolean v0, v0, LY/a;->b:Z
+    iget-boolean v0, v0, La0/a;->b:Z
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 
@@ -895,11 +891,11 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setSystemUiVisibility(I)V
 
-    invoke-static {}, Lcom/android/camera/data/data/q;->q()Z
+    invoke-static {}, Lcom/android/camera/data/data/p;->q()Z
 
     move-result v0
 
-    if-nez v0, :cond_3
+    if-nez v0, :cond_2
 
     invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 
@@ -909,9 +905,11 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
 
-    goto :goto_0
-
     :cond_2
+    :goto_0
+    return-void
+
+    :cond_3
     invoke-virtual {p0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 
     move-result-object p0
@@ -920,7 +918,5 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setSystemUiVisibility(I)V
 
-    :cond_3
-    :goto_0
     return-void
 .end method

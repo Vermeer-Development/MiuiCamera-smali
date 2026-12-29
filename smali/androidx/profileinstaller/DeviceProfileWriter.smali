@@ -341,7 +341,7 @@
     .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-object p0
 
     :catch_0
     move-exception p1
@@ -372,7 +372,6 @@
     :goto_2
     const/4 p0, 0x0
 
-    :goto_3
     return-object p0
 .end method
 
@@ -408,7 +407,7 @@
     :try_end_0
     .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     move-exception p1
@@ -436,10 +435,7 @@
     invoke-interface {p0, p1, p2}, Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;->onDiagnosticReceived(ILjava/lang/Object;)V
 
     :cond_0
-    move-object p0, p2
-
-    :goto_0
-    return-object p0
+    return-object p2
 .end method
 
 .method private readProfileInternal(Ljava/io/InputStream;)[Landroidx/profileinstaller/DexProfileData;
@@ -594,7 +590,7 @@
 .end method
 
 .method private result(ILjava/lang/Object;)V
-    .locals 2
+    .locals 3
     .param p2    # Ljava/lang/Object;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -604,7 +600,9 @@
 
     new-instance v1, Landroidx/profileinstaller/a;
 
-    invoke-direct {v1, p0, p1, p2}, Landroidx/profileinstaller/a;-><init>(Landroidx/profileinstaller/DeviceProfileWriter;ILjava/lang/Object;)V
+    const/4 v2, 0x0
+
+    invoke-direct {v1, p0, p1, p2, v2}, Landroidx/profileinstaller/a;-><init>(Ljava/lang/Object;ILjava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -702,7 +700,7 @@
 
     if-nez v0, :cond_0
 
-    return-object p0
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Landroidx/profileinstaller/DeviceProfileWriter;->mAssetManager:Landroid/content/res/AssetManager;
@@ -741,6 +739,7 @@
     return-object v0
 
     :cond_2
+    :goto_0
     return-object p0
 .end method
 

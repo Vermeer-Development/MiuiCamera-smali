@@ -40,7 +40,7 @@
 
     const-string v2, " :0x"
 
-    invoke-static {p0, v2, v0}, LA/P2;->e(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, p0, v2}, LC/L;->c(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -63,7 +63,7 @@
 
     const-string v1, "\' in program"
 
-    invoke-static {v0, p1, v1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, v1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -342,7 +342,7 @@
     .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-object v0
 
     :catch_0
     move-exception p0

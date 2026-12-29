@@ -39,657 +39,807 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 109
+    .locals 108
 
     const/4 v0, 0x6
 
+    new-array v1, v0, [I
+
+    fill-array-data v1, :array_0
+
     new-array v2, v0, [I
 
-    move-object v1, v2
-
-    fill-array-data v2, :array_0
+    fill-array-data v2, :array_1
 
     new-array v3, v0, [I
 
-    move-object v2, v3
-
-    fill-array-data v3, :array_1
+    fill-array-data v3, :array_2
 
     new-array v4, v0, [I
 
-    move-object v3, v4
-
-    fill-array-data v4, :array_2
+    fill-array-data v4, :array_3
 
     new-array v5, v0, [I
 
-    move-object v4, v5
-
-    fill-array-data v5, :array_3
+    fill-array-data v5, :array_4
 
     new-array v6, v0, [I
 
-    move-object v5, v6
-
-    fill-array-data v6, :array_4
+    fill-array-data v6, :array_5
 
     new-array v7, v0, [I
 
-    move-object v6, v7
-
-    fill-array-data v7, :array_5
+    fill-array-data v7, :array_6
 
     new-array v8, v0, [I
 
-    move-object v7, v8
-
-    fill-array-data v8, :array_6
+    fill-array-data v8, :array_7
 
     new-array v9, v0, [I
 
-    move-object v8, v9
-
-    fill-array-data v9, :array_7
+    fill-array-data v9, :array_8
 
     new-array v10, v0, [I
 
-    move-object v9, v10
-
-    fill-array-data v10, :array_8
+    fill-array-data v10, :array_9
 
     new-array v11, v0, [I
 
-    move-object v10, v11
-
-    fill-array-data v11, :array_9
+    fill-array-data v11, :array_a
 
     new-array v12, v0, [I
 
-    move-object v11, v12
-
-    fill-array-data v12, :array_a
+    fill-array-data v12, :array_b
 
     new-array v13, v0, [I
 
-    move-object v12, v13
-
-    fill-array-data v13, :array_b
+    fill-array-data v13, :array_c
 
     new-array v14, v0, [I
 
-    move-object v13, v14
-
-    fill-array-data v14, :array_c
+    fill-array-data v14, :array_d
 
     new-array v15, v0, [I
 
-    move-object v14, v15
-
-    fill-array-data v15, :array_d
-
-    new-array v15, v0, [I
-
-    move-object/from16 v16, v15
-
-    fill-array-data v16, :array_e
-
-    move-object/from16 v108, v1
-
-    new-array v1, v0, [I
+    fill-array-data v15, :array_e
 
     move-object/from16 v16, v1
 
-    fill-array-data v1, :array_f
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_f
 
     move-object/from16 v17, v1
 
-    fill-array-data v1, :array_10
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_10
 
     move-object/from16 v18, v1
 
-    fill-array-data v1, :array_11
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_11
 
     move-object/from16 v19, v1
 
-    fill-array-data v1, :array_12
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_12
 
     move-object/from16 v20, v1
 
-    fill-array-data v1, :array_13
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_13
 
     move-object/from16 v21, v1
 
-    fill-array-data v1, :array_14
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_14
 
     move-object/from16 v22, v1
 
-    fill-array-data v1, :array_15
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_15
 
     move-object/from16 v23, v1
 
-    fill-array-data v1, :array_16
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_16
 
     move-object/from16 v24, v1
 
-    fill-array-data v1, :array_17
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_17
 
     move-object/from16 v25, v1
 
-    fill-array-data v1, :array_18
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_18
 
     move-object/from16 v26, v1
 
-    fill-array-data v1, :array_19
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_19
 
     move-object/from16 v27, v1
 
-    fill-array-data v1, :array_1a
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_1a
 
     move-object/from16 v28, v1
 
-    fill-array-data v1, :array_1b
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_1b
 
     move-object/from16 v29, v1
 
-    fill-array-data v1, :array_1c
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_1c
 
     move-object/from16 v30, v1
 
-    fill-array-data v1, :array_1d
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_1d
 
     move-object/from16 v31, v1
 
-    fill-array-data v1, :array_1e
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_1e
 
     move-object/from16 v32, v1
 
-    fill-array-data v1, :array_1f
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_1f
 
     move-object/from16 v33, v1
 
-    fill-array-data v1, :array_20
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_20
 
     move-object/from16 v34, v1
 
-    fill-array-data v1, :array_21
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_21
 
     move-object/from16 v35, v1
 
-    fill-array-data v1, :array_22
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_22
 
     move-object/from16 v36, v1
 
-    fill-array-data v1, :array_23
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_23
 
     move-object/from16 v37, v1
 
-    fill-array-data v1, :array_24
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_24
 
     move-object/from16 v38, v1
 
-    fill-array-data v1, :array_25
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_25
 
     move-object/from16 v39, v1
 
-    fill-array-data v1, :array_26
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_26
 
     move-object/from16 v40, v1
 
-    fill-array-data v1, :array_27
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_27
 
     move-object/from16 v41, v1
 
-    fill-array-data v1, :array_28
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_28
 
     move-object/from16 v42, v1
 
-    fill-array-data v1, :array_29
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_29
 
     move-object/from16 v43, v1
 
-    fill-array-data v1, :array_2a
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_2a
 
     move-object/from16 v44, v1
 
-    fill-array-data v1, :array_2b
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_2b
 
     move-object/from16 v45, v1
 
-    fill-array-data v1, :array_2c
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_2c
 
     move-object/from16 v46, v1
 
-    fill-array-data v1, :array_2d
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_2d
 
     move-object/from16 v47, v1
 
-    fill-array-data v1, :array_2e
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_2e
 
     move-object/from16 v48, v1
 
-    fill-array-data v1, :array_2f
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_2f
 
     move-object/from16 v49, v1
 
-    fill-array-data v1, :array_30
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_30
 
     move-object/from16 v50, v1
 
-    fill-array-data v1, :array_31
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_31
 
     move-object/from16 v51, v1
 
-    fill-array-data v1, :array_32
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_32
 
     move-object/from16 v52, v1
 
-    fill-array-data v1, :array_33
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_33
 
     move-object/from16 v53, v1
 
-    fill-array-data v1, :array_34
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_34
 
     move-object/from16 v54, v1
 
-    fill-array-data v1, :array_35
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_35
 
     move-object/from16 v55, v1
 
-    fill-array-data v1, :array_36
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_36
 
     move-object/from16 v56, v1
 
-    fill-array-data v1, :array_37
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_37
 
     move-object/from16 v57, v1
 
-    fill-array-data v1, :array_38
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_38
 
     move-object/from16 v58, v1
 
-    fill-array-data v1, :array_39
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_39
 
     move-object/from16 v59, v1
 
-    fill-array-data v1, :array_3a
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_3a
 
     move-object/from16 v60, v1
 
-    fill-array-data v1, :array_3b
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_3b
 
     move-object/from16 v61, v1
 
-    fill-array-data v1, :array_3c
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_3c
 
     move-object/from16 v62, v1
 
-    fill-array-data v1, :array_3d
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_3d
 
     move-object/from16 v63, v1
 
-    fill-array-data v1, :array_3e
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_3e
 
     move-object/from16 v64, v1
 
-    fill-array-data v1, :array_3f
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_3f
 
     move-object/from16 v65, v1
 
-    fill-array-data v1, :array_40
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_40
 
     move-object/from16 v66, v1
 
-    fill-array-data v1, :array_41
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_41
 
     move-object/from16 v67, v1
 
-    fill-array-data v1, :array_42
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_42
 
     move-object/from16 v68, v1
 
-    fill-array-data v1, :array_43
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_43
 
     move-object/from16 v69, v1
 
-    fill-array-data v1, :array_44
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_44
 
     move-object/from16 v70, v1
 
-    fill-array-data v1, :array_45
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_45
 
     move-object/from16 v71, v1
 
-    fill-array-data v1, :array_46
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_46
 
     move-object/from16 v72, v1
 
-    fill-array-data v1, :array_47
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_47
 
     move-object/from16 v73, v1
 
-    fill-array-data v1, :array_48
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_48
 
     move-object/from16 v74, v1
 
-    fill-array-data v1, :array_49
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_49
 
     move-object/from16 v75, v1
 
-    fill-array-data v1, :array_4a
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_4a
 
     move-object/from16 v76, v1
 
-    fill-array-data v1, :array_4b
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_4b
 
     move-object/from16 v77, v1
 
-    fill-array-data v1, :array_4c
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_4c
 
     move-object/from16 v78, v1
 
-    fill-array-data v1, :array_4d
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_4d
 
     move-object/from16 v79, v1
 
-    fill-array-data v1, :array_4e
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_4e
 
     move-object/from16 v80, v1
 
-    fill-array-data v1, :array_4f
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_4f
 
     move-object/from16 v81, v1
 
-    fill-array-data v1, :array_50
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_50
 
     move-object/from16 v82, v1
 
-    fill-array-data v1, :array_51
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_51
 
     move-object/from16 v83, v1
 
-    fill-array-data v1, :array_52
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_52
 
     move-object/from16 v84, v1
 
-    fill-array-data v1, :array_53
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_53
 
     move-object/from16 v85, v1
 
-    fill-array-data v1, :array_54
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_54
 
     move-object/from16 v86, v1
 
-    fill-array-data v1, :array_55
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_55
 
     move-object/from16 v87, v1
 
-    fill-array-data v1, :array_56
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_56
 
     move-object/from16 v88, v1
 
-    fill-array-data v1, :array_57
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_57
 
     move-object/from16 v89, v1
 
-    fill-array-data v1, :array_58
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_58
 
     move-object/from16 v90, v1
 
-    fill-array-data v1, :array_59
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_59
 
     move-object/from16 v91, v1
 
-    fill-array-data v1, :array_5a
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_5a
 
     move-object/from16 v92, v1
 
-    fill-array-data v1, :array_5b
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_5b
 
     move-object/from16 v93, v1
 
-    fill-array-data v1, :array_5c
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_5c
 
     move-object/from16 v94, v1
 
-    fill-array-data v1, :array_5d
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_5d
 
     move-object/from16 v95, v1
 
-    fill-array-data v1, :array_5e
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_5e
 
     move-object/from16 v96, v1
 
-    fill-array-data v1, :array_5f
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_5f
 
     move-object/from16 v97, v1
 
-    fill-array-data v1, :array_60
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_60
 
     move-object/from16 v98, v1
 
-    fill-array-data v1, :array_61
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_61
 
     move-object/from16 v99, v1
 
-    fill-array-data v1, :array_62
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_62
 
     move-object/from16 v100, v1
 
-    fill-array-data v1, :array_63
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_63
 
     move-object/from16 v101, v1
 
-    fill-array-data v1, :array_64
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_64
 
     move-object/from16 v102, v1
 
-    fill-array-data v1, :array_65
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_65
 
     move-object/from16 v103, v1
 
-    fill-array-data v1, :array_66
-
     new-array v1, v0, [I
+
+    fill-array-data v1, :array_66
 
     move-object/from16 v104, v1
 
-    fill-array-data v1, :array_67
-
     new-array v1, v0, [I
 
+    fill-array-data v1, :array_67
+
     move-object/from16 v105, v1
+
+    new-array v1, v0, [I
 
     fill-array-data v1, :array_68
 
     new-array v0, v0, [I
 
-    move-object/from16 v106, v0
-
     fill-array-data v0, :array_69
+
+    move-object/from16 v106, v0
 
     const/4 v0, 0x7
 
     new-array v0, v0, [I
 
-    move-object/from16 v107, v0
-
     fill-array-data v0, :array_6a
 
-    move-object/from16 v1, v108
+    move-object/from16 v107, v105
+
+    move-object/from16 v105, v1
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v17
+
+    move-object/from16 v17, v18
+
+    move-object/from16 v18, v19
+
+    move-object/from16 v19, v20
+
+    move-object/from16 v20, v21
+
+    move-object/from16 v21, v22
+
+    move-object/from16 v22, v23
+
+    move-object/from16 v23, v24
+
+    move-object/from16 v24, v25
+
+    move-object/from16 v25, v26
+
+    move-object/from16 v26, v27
+
+    move-object/from16 v27, v28
+
+    move-object/from16 v28, v29
+
+    move-object/from16 v29, v30
+
+    move-object/from16 v30, v31
+
+    move-object/from16 v31, v32
+
+    move-object/from16 v32, v33
+
+    move-object/from16 v33, v34
+
+    move-object/from16 v34, v35
+
+    move-object/from16 v35, v36
+
+    move-object/from16 v36, v37
+
+    move-object/from16 v37, v38
+
+    move-object/from16 v38, v39
+
+    move-object/from16 v39, v40
+
+    move-object/from16 v40, v41
+
+    move-object/from16 v41, v42
+
+    move-object/from16 v42, v43
+
+    move-object/from16 v43, v44
+
+    move-object/from16 v44, v45
+
+    move-object/from16 v45, v46
+
+    move-object/from16 v46, v47
+
+    move-object/from16 v47, v48
+
+    move-object/from16 v48, v49
+
+    move-object/from16 v49, v50
+
+    move-object/from16 v50, v51
+
+    move-object/from16 v51, v52
+
+    move-object/from16 v52, v53
+
+    move-object/from16 v53, v54
+
+    move-object/from16 v54, v55
+
+    move-object/from16 v55, v56
+
+    move-object/from16 v56, v57
+
+    move-object/from16 v57, v58
+
+    move-object/from16 v58, v59
+
+    move-object/from16 v59, v60
+
+    move-object/from16 v60, v61
+
+    move-object/from16 v61, v62
+
+    move-object/from16 v62, v63
+
+    move-object/from16 v63, v64
+
+    move-object/from16 v64, v65
+
+    move-object/from16 v65, v66
+
+    move-object/from16 v66, v67
+
+    move-object/from16 v67, v68
+
+    move-object/from16 v68, v69
+
+    move-object/from16 v69, v70
+
+    move-object/from16 v70, v71
+
+    move-object/from16 v71, v72
+
+    move-object/from16 v72, v73
+
+    move-object/from16 v73, v74
+
+    move-object/from16 v74, v75
+
+    move-object/from16 v75, v76
+
+    move-object/from16 v76, v77
+
+    move-object/from16 v77, v78
+
+    move-object/from16 v78, v79
+
+    move-object/from16 v79, v80
+
+    move-object/from16 v80, v81
+
+    move-object/from16 v81, v82
+
+    move-object/from16 v82, v83
+
+    move-object/from16 v83, v84
+
+    move-object/from16 v84, v85
+
+    move-object/from16 v85, v86
+
+    move-object/from16 v86, v87
+
+    move-object/from16 v87, v88
+
+    move-object/from16 v88, v89
+
+    move-object/from16 v89, v90
+
+    move-object/from16 v90, v91
+
+    move-object/from16 v91, v92
+
+    move-object/from16 v92, v93
+
+    move-object/from16 v93, v94
+
+    move-object/from16 v94, v95
+
+    move-object/from16 v95, v96
+
+    move-object/from16 v96, v97
+
+    move-object/from16 v97, v98
+
+    move-object/from16 v98, v99
+
+    move-object/from16 v99, v100
+
+    move-object/from16 v100, v101
+
+    move-object/from16 v101, v102
+
+    move-object/from16 v102, v103
+
+    move-object/from16 v103, v104
+
+    move-object/from16 v104, v107
+
+    move-object/from16 v107, v0
 
     filled-new-array/range {v1 .. v107}, [[I
 
@@ -1994,7 +2144,7 @@
 
 # virtual methods
 .method public decodeRow(ILcom/google/zxing/common/BitArray;Ljava/util/Map;)Lcom/google/zxing/Result;
-    .locals 25
+    .locals 27
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I",
@@ -2040,7 +2190,7 @@
     move v1, v3
 
     :goto_0
-    invoke-static/range {p2 .. p2}, Lcom/google/zxing/oned/Code128Reader;->findStartPattern(Lcom/google/zxing/common/BitArray;)[I
+    invoke-static {v0}, Lcom/google/zxing/oned/Code128Reader;->findStartPattern(Lcom/google/zxing/common/BitArray;)[I
 
     move-result-object v4
 
@@ -2094,13 +2244,25 @@
 
     const/4 v15, 0x6
 
-    new-array v9, v15, [I
+    move/from16 p0, v5
 
-    move/from16 v21, v2
+    new-array v5, v15, [I
 
-    move v5, v3
+    move v9, v12
 
-    move/from16 v16, v5
+    move v12, v8
+
+    move v8, v14
+
+    move v14, v9
+
+    move/from16 v20, v2
+
+    move v9, v3
+
+    move v10, v9
+
+    move/from16 v16, v10
 
     move/from16 v17, v16
 
@@ -2108,68 +2270,58 @@
 
     move/from16 v19, v18
 
-    move/from16 v20, v19
-
-    move/from16 v22, v20
-
-    move/from16 v24, v12
-
-    move v12, v8
-
-    move v8, v14
-
-    move/from16 v14, v24
+    move/from16 v21, v19
 
     :goto_2
     if-nez v16, :cond_21
 
-    invoke-static {v0, v9, v8}, Lcom/google/zxing/oned/Code128Reader;->decodeCode(Lcom/google/zxing/common/BitArray;[II)I
+    invoke-static {v0, v5, v8}, Lcom/google/zxing/oned/Code128Reader;->decodeCode(Lcom/google/zxing/common/BitArray;[II)I
 
-    move-result v12
+    move-result v9
 
-    int-to-byte v10, v12
+    int-to-byte v12, v9
 
-    invoke-static {v10}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+    invoke-static {v12}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
 
-    move-result-object v10
+    move-result-object v12
 
-    invoke-virtual {v7, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v7, v12}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    const/16 v10, 0x6a
+    const/16 v12, 0x6a
 
-    if-eq v12, v10, :cond_1
+    if-eq v9, v12, :cond_1
 
-    move/from16 v21, v2
+    move/from16 v20, v2
 
     :cond_1
-    if-eq v12, v10, :cond_2
+    if-eq v9, v12, :cond_2
 
     add-int/lit8 v19, v19, 0x1
 
-    mul-int v20, v19, v12
+    mul-int v23, v19, v9
 
-    add-int v20, v20, v6
+    add-int v23, v23, v6
 
-    move/from16 v6, v20
+    move/from16 v6, v23
 
     :cond_2
-    move/from16 v20, v8
+    move/from16 v24, v8
 
     const/4 v11, 0x0
 
     :goto_3
     if-ge v11, v15, :cond_3
 
-    aget v23, v9, v11
+    aget v25, v5, v11
 
-    add-int v20, v20, v23
+    add-int v24, v24, v25
 
     add-int/lit8 v11, v11, 0x1
 
     goto :goto_3
 
     :cond_3
-    packed-switch v12, :pswitch_data_1
+    packed-switch v9, :pswitch_data_1
 
     const/16 v11, 0x60
 
@@ -2184,11 +2336,11 @@
     :pswitch_3
     const/16 v2, 0x40
 
-    if-ge v12, v2, :cond_6
+    if-ge v9, v2, :cond_6
 
-    if-ne v3, v5, :cond_4
+    if-ne v3, v10, :cond_4
 
-    add-int/lit8 v2, v12, 0x20
+    add-int/lit8 v2, v9, 0x20
 
     int-to-char v2, v2
 
@@ -2197,7 +2349,7 @@
     goto :goto_4
 
     :cond_4
-    add-int/lit16 v2, v12, 0xa0
+    add-int/lit16 v2, v9, 0xa0
 
     int-to-char v2, v2
 
@@ -2210,16 +2362,16 @@
 
     :cond_5
     :goto_5
-    const/4 v10, 0x0
+    const/4 v11, 0x0
 
     goto/16 :goto_10
 
     :cond_6
-    if-ge v12, v11, :cond_8
+    if-ge v9, v11, :cond_8
 
-    if-ne v3, v5, :cond_7
+    if-ne v3, v10, :cond_7
 
-    add-int/lit8 v2, v12, -0x40
+    add-int/lit8 v2, v9, -0x40
 
     int-to-char v2, v2
 
@@ -2228,7 +2380,7 @@
     goto :goto_4
 
     :cond_7
-    add-int/lit8 v2, v12, 0x40
+    add-int/lit8 v2, v9, 0x40
 
     int-to-char v2, v2
 
@@ -2237,14 +2389,14 @@
     goto :goto_4
 
     :cond_8
-    if-eq v12, v10, :cond_9
+    if-eq v9, v12, :cond_9
 
-    const/16 v21, 0x0
+    const/16 v20, 0x0
 
     :cond_9
-    if-eq v12, v10, :cond_10
+    if-eq v9, v12, :cond_10
 
-    packed-switch v12, :pswitch_data_3
+    packed-switch v9, :pswitch_data_3
 
     :cond_a
     :goto_6
@@ -2259,7 +2411,7 @@
 
     if-nez v2, :cond_b
 
-    const/16 v22, 0x1
+    const/16 v21, 0x1
 
     goto :goto_7
 
@@ -2268,11 +2420,11 @@
 
     move-result v2
 
-    const/4 v10, 0x1
+    const/4 v11, 0x1
 
-    if-ne v2, v10, :cond_c
+    if-ne v2, v11, :cond_c
 
-    const/16 v22, 0x2
+    move/from16 v21, p0
 
     :cond_c
     :goto_7
@@ -2296,7 +2448,7 @@
     goto :goto_6
 
     :pswitch_5
-    if-nez v5, :cond_e
+    if-nez v10, :cond_e
 
     if-eqz v3, :cond_e
 
@@ -2305,12 +2457,12 @@
 
     const/4 v3, 0x0
 
-    const/4 v5, 0x1
+    const/4 v10, 0x1
 
     goto :goto_b
 
     :cond_e
-    if-eqz v5, :cond_f
+    if-eqz v10, :cond_f
 
     if-eqz v3, :cond_f
 
@@ -2319,7 +2471,7 @@
 
     const/4 v3, 0x0
 
-    const/4 v5, 0x0
+    const/4 v10, 0x0
 
     goto :goto_b
 
@@ -2353,7 +2505,7 @@
     :pswitch_9
     const/4 v2, 0x0
 
-    const/16 v22, 0x4
+    const/16 v21, 0x4
 
     goto :goto_b
 
@@ -2363,18 +2515,18 @@
     const/16 v16, 0x1
 
     :goto_b
-    move v10, v2
+    move v11, v2
 
     const/16 v2, 0x64
 
     goto/16 :goto_10
 
     :pswitch_a
-    if-ge v12, v11, :cond_12
+    if-ge v9, v11, :cond_12
 
-    if-ne v3, v5, :cond_11
+    if-ne v3, v10, :cond_11
 
-    add-int/lit8 v2, v12, 0x20
+    add-int/lit8 v2, v9, 0x20
 
     int-to-char v2, v2
 
@@ -2383,7 +2535,7 @@
     goto :goto_4
 
     :cond_11
-    add-int/lit16 v2, v12, 0xa0
+    add-int/lit16 v2, v9, 0xa0
 
     int-to-char v2, v2
 
@@ -2392,14 +2544,14 @@
     goto/16 :goto_4
 
     :cond_12
-    if-eq v12, v10, :cond_13
+    if-eq v9, v12, :cond_13
 
-    const/16 v21, 0x0
+    const/16 v20, 0x0
 
     :cond_13
-    if-eq v12, v10, :cond_10
+    if-eq v9, v12, :cond_10
 
-    packed-switch v12, :pswitch_data_4
+    packed-switch v9, :pswitch_data_4
 
     :goto_c
     goto :goto_6
@@ -2411,7 +2563,7 @@
 
     if-nez v2, :cond_14
 
-    const/16 v22, 0x1
+    const/16 v21, 0x1
 
     goto :goto_d
 
@@ -2420,11 +2572,11 @@
 
     move-result v2
 
-    const/4 v10, 0x1
+    const/4 v11, 0x1
 
-    if-ne v2, v10, :cond_15
+    if-ne v2, v11, :cond_15
 
-    const/16 v22, 0x2
+    move/from16 v21, p0
 
     :cond_15
     :goto_d
@@ -2456,14 +2608,14 @@
     goto :goto_b
 
     :pswitch_d
-    if-nez v5, :cond_17
+    if-nez v10, :cond_17
 
     if-eqz v3, :cond_17
 
     goto :goto_8
 
     :cond_17
-    if-eqz v5, :cond_f
+    if-eqz v10, :cond_f
 
     if-eqz v3, :cond_f
 
@@ -2477,54 +2629,54 @@
     :pswitch_f
     const/16 v2, 0x64
 
-    if-ge v12, v2, :cond_19
+    if-ge v9, v2, :cond_19
 
-    const/16 v10, 0xa
+    const/16 v11, 0xa
 
-    if-ge v12, v10, :cond_18
+    if-ge v9, v11, :cond_18
 
-    const/16 v10, 0x30
+    const/16 v11, 0x30
 
-    invoke-virtual {v13, v10}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v11}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     :cond_18
-    invoke-virtual {v13, v12}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     goto/16 :goto_5
 
     :cond_19
-    if-eq v12, v10, :cond_1a
+    if-eq v9, v12, :cond_1a
 
-    const/16 v21, 0x0
+    const/16 v20, 0x0
 
     :cond_1a
-    if-eq v12, v10, :cond_1e
+    if-eq v9, v12, :cond_1e
 
-    packed-switch v12, :pswitch_data_5
+    packed-switch v9, :pswitch_data_5
 
     goto/16 :goto_5
 
     :pswitch_10
     invoke-virtual {v13}, Ljava/lang/StringBuilder;->length()I
 
-    move-result v10
+    move-result v11
 
-    if-nez v10, :cond_1b
+    if-nez v11, :cond_1b
 
-    const/16 v22, 0x1
+    const/16 v21, 0x1
 
     goto :goto_f
 
     :cond_1b
     invoke-virtual {v13}, Ljava/lang/StringBuilder;->length()I
 
-    move-result v10
+    move-result v11
 
-    const/4 v11, 0x1
+    const/4 v12, 0x1
 
-    if-ne v10, v11, :cond_1c
+    if-ne v11, v12, :cond_1c
 
-    const/16 v22, 0x2
+    move/from16 v21, p0
 
     :cond_1c
     :goto_f
@@ -2532,23 +2684,23 @@
 
     invoke-virtual {v13}, Ljava/lang/StringBuilder;->length()I
 
-    move-result v10
+    move-result v11
 
-    if-nez v10, :cond_1d
+    if-nez v11, :cond_1d
 
     invoke-virtual {v13, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     goto/16 :goto_5
 
     :cond_1d
-    const/16 v10, 0x1d
+    const/16 v11, 0x1d
 
-    invoke-virtual {v13, v10}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v13, v11}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     goto/16 :goto_5
 
     :pswitch_11
-    const/4 v10, 0x0
+    const/4 v11, 0x0
 
     const/16 v14, 0x65
 
@@ -2560,41 +2712,41 @@
     goto/16 :goto_5
 
     :cond_1e
-    const/4 v10, 0x0
+    const/4 v11, 0x0
 
     const/16 v16, 0x1
 
     :goto_10
-    const/16 v11, 0x65
+    const/16 v12, 0x65
 
     if-eqz v17, :cond_20
 
-    if-ne v14, v11, :cond_1f
+    if-ne v14, v12, :cond_1f
 
     move v14, v2
 
     goto :goto_11
 
     :cond_1f
-    move v14, v11
+    move v14, v12
 
     :cond_20
     :goto_11
-    move/from16 v17, v10
+    move/from16 v2, v18
+
+    move/from16 v18, v9
+
+    move v9, v2
+
+    move v12, v8
+
+    move/from16 v17, v11
+
+    move/from16 v8, v24
 
     const/4 v2, 0x1
 
     const/4 v15, 0x6
-
-    move/from16 v24, v12
-
-    move v12, v8
-
-    move/from16 v8, v20
-
-    move/from16 v20, v18
-
-    move/from16 v18, v24
 
     goto/16 :goto_2
 
@@ -2612,15 +2764,13 @@
 
     move-result v2
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/zxing/common/BitArray;->getSize()I
+    invoke-virtual {v0}, Lcom/google/zxing/common/BitArray;->getSize()I
 
     move-result v3
 
     sub-int v5, v2, v12
 
-    const/4 v8, 0x2
-
-    div-int/2addr v5, v8
+    div-int/lit8 v5, v5, 0x2
 
     add-int/2addr v5, v2
 
@@ -2636,15 +2786,13 @@
 
     if-eqz v0, :cond_27
 
-    move/from16 v3, v20
-
-    mul-int v19, v19, v3
+    mul-int v19, v19, v9
 
     sub-int v6, v6, v19
 
     rem-int/lit8 v6, v6, 0x67
 
-    if-ne v6, v3, :cond_26
+    if-ne v6, v9, :cond_26
 
     invoke-virtual {v13}, Ljava/lang/StringBuilder;->length()I
 
@@ -2654,7 +2802,7 @@
 
     if-lez v0, :cond_22
 
-    if-eqz v21, :cond_22
+    if-eqz v20, :cond_22
 
     const/16 v2, 0x63
 
@@ -2666,7 +2814,7 @@
 
     :cond_22
     :goto_12
-    const/4 v0, 0x1
+    const/16 v26, 0x1
 
     goto :goto_13
 
@@ -2678,38 +2826,40 @@
     goto :goto_12
 
     :goto_13
-    aget v0, v4, v0
+    aget v0, v4, v26
 
-    const/4 v2, 0x0
+    const/16 v22, 0x0
 
-    aget v3, v4, v2
+    aget v2, v4, v22
 
-    add-int/2addr v0, v3
+    add-int/2addr v0, v2
 
     int-to-float v0, v0
 
-    const/high16 v3, 0x40000000    # 2.0f
+    const/high16 v2, 0x40000000    # 2.0f
 
-    div-float/2addr v0, v3
+    div-float/2addr v0, v2
 
-    int-to-float v4, v12
+    int-to-float v3, v12
 
     int-to-float v1, v1
 
-    div-float/2addr v1, v3
+    div-float/2addr v1, v2
 
-    add-float/2addr v1, v4
+    add-float/2addr v1, v3
 
     invoke-virtual {v7}, Ljava/util/ArrayList;->size()I
 
-    move-result v3
+    move-result v2
 
-    new-array v4, v3, [B
+    new-array v3, v2, [B
+
+    move/from16 v4, v22
 
     :goto_14
-    if-ge v2, v3, :cond_24
+    if-ge v4, v2, :cond_24
 
-    invoke-virtual {v7, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v7, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -2719,9 +2869,9 @@
 
     move-result v5
 
-    aput-byte v5, v4, v2
+    aput-byte v5, v3, v4
 
-    add-int/lit8 v2, v2, 0x1
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_14
 
@@ -2730,7 +2880,7 @@
 
     invoke-virtual {v13}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
     new-instance v5, Lcom/google/zxing/ResultPoint;
 
@@ -2750,7 +2900,7 @@
 
     sget-object v1, Lcom/google/zxing/BarcodeFormat;->CODE_128:Lcom/google/zxing/BarcodeFormat;
 
-    invoke-direct {v2, v3, v4, v0, v1}, Lcom/google/zxing/Result;-><init>(Ljava/lang/String;[B[Lcom/google/zxing/ResultPoint;Lcom/google/zxing/BarcodeFormat;)V
+    invoke-direct {v2, v4, v3, v0, v1}, Lcom/google/zxing/Result;-><init>(Ljava/lang/String;[B[Lcom/google/zxing/ResultPoint;Lcom/google/zxing/BarcodeFormat;)V
 
     sget-object v0, Lcom/google/zxing/ResultMetadataType;->SYMBOLOGY_IDENTIFIER:Lcom/google/zxing/ResultMetadataType;
 
@@ -2760,7 +2910,7 @@
 
     invoke-direct {v1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move/from16 v3, v22
+    move/from16 v3, v21
 
     invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LSg/E;
+.implements LVg/E;
 
 
 # annotations
@@ -13,17 +13,17 @@
     }
     d2 = {
         "Landroidx/lifecycle/LifecycleCoroutineScope;",
-        "LSg/E;",
+        "LVg/E;",
         "<init>",
         "()V",
         "Lkotlin/Function2;",
-        "Lof/e;",
-        "Lkf/A;",
+        "Lrf/e;",
+        "Lnf/x;",
         "",
         "block",
-        "LSg/n0;",
+        "LVg/l0;",
         "launchWhenCreated",
-        "(Lzf/p;)LSg/n0;",
+        "(LCf/p;)LVg/l0;",
         "launchWhenStarted",
         "launchWhenResumed",
         "Landroidx/lifecycle/Lifecycle;",
@@ -53,28 +53,28 @@
 
 
 # virtual methods
-.method public abstract synthetic getCoroutineContext()Lof/h;
+.method public abstract synthetic getCoroutineContext()Lrf/g;
 .end method
 
 .method public abstract getLifecycle$lifecycle_common()Landroidx/lifecycle/Lifecycle;
 .end method
 
-.method public final launchWhenCreated(Lzf/p;)LSg/n0;
+.method public final launchWhenCreated(LCf/p;)LVg/l0;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;)",
-            "LSg/n0;"
+            "LVg/l0;"
         }
     .end annotation
 
@@ -86,33 +86,33 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, v1}, Landroidx/lifecycle/LifecycleCoroutineScope$launchWhenCreated$1;-><init>(Landroidx/lifecycle/LifecycleCoroutineScope;Lzf/p;Lof/e;)V
+    invoke-direct {v0, p0, p1, v1}, Landroidx/lifecycle/LifecycleCoroutineScope$launchWhenCreated$1;-><init>(Landroidx/lifecycle/LifecycleCoroutineScope;LCf/p;Lrf/e;)V
 
     const/4 p1, 0x3
 
-    invoke-static {p0, v1, v1, v0, p1}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {p0, v1, v1, v0, p1}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final launchWhenResumed(Lzf/p;)LSg/n0;
+.method public final launchWhenResumed(LCf/p;)LVg/l0;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;)",
-            "LSg/n0;"
+            "LVg/l0;"
         }
     .end annotation
 
@@ -124,33 +124,33 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, v1}, Landroidx/lifecycle/LifecycleCoroutineScope$launchWhenResumed$1;-><init>(Landroidx/lifecycle/LifecycleCoroutineScope;Lzf/p;Lof/e;)V
+    invoke-direct {v0, p0, p1, v1}, Landroidx/lifecycle/LifecycleCoroutineScope$launchWhenResumed$1;-><init>(Landroidx/lifecycle/LifecycleCoroutineScope;LCf/p;Lrf/e;)V
 
     const/4 p1, 0x3
 
-    invoke-static {p0, v1, v1, v0, p1}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {p0, v1, v1, v0, p1}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final launchWhenStarted(Lzf/p;)LSg/n0;
+.method public final launchWhenStarted(LCf/p;)LVg/l0;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;)",
-            "LSg/n0;"
+            "LVg/l0;"
         }
     .end annotation
 
@@ -162,11 +162,11 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, v1}, Landroidx/lifecycle/LifecycleCoroutineScope$launchWhenStarted$1;-><init>(Landroidx/lifecycle/LifecycleCoroutineScope;Lzf/p;Lof/e;)V
+    invoke-direct {v0, p0, p1, v1}, Landroidx/lifecycle/LifecycleCoroutineScope$launchWhenStarted$1;-><init>(Landroidx/lifecycle/LifecycleCoroutineScope;LCf/p;Lrf/e;)V
 
     const/4 p1, 0x3
 
-    invoke-static {p0, v1, v1, v0, p1}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {p0, v1, v1, v0, p1}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     move-result-object p0
 

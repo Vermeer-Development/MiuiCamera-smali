@@ -113,12 +113,11 @@
 
     aget-object p0, p0, v0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 

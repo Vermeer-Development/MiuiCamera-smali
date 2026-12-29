@@ -36,7 +36,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     if-lez p1, :cond_1
@@ -45,14 +45,13 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     invoke-static {}, Lcom/google/common/collect/ComparisonChain;->access$300()Lcom/google/common/collect/ComparisonChain;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

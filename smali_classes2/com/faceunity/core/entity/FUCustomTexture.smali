@@ -239,76 +239,48 @@
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/entity/FUCustomTexture;-><init>(IIFFFF)V
 
     .line 13
-    iput p1, p0, Lcom/faceunity/core/entity/FUCustomTexture;->textureId:I
+    iput p1, v0, Lcom/faceunity/core/entity/FUCustomTexture;->textureId:I
 
     return-void
 .end method
 
 .method public synthetic constructor <init>(IIIFFFFILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 10
+    .locals 1
 
-    and-int/lit8 v0, p8, 0x8
+    and-int/lit8 p9, p8, 0x8
 
-    const/high16 v1, 0x3f800000    # 1.0f
+    const/high16 v0, 0x3f800000    # 1.0f
 
-    if-eqz v0, :cond_0
+    if-eqz p9, :cond_0
 
-    move v6, v1
-
-    goto :goto_0
+    move p4, v0
 
     :cond_0
-    move v6, p4
+    and-int/lit8 p9, p8, 0x10
 
-    :goto_0
-    and-int/lit8 v0, p8, 0x10
+    if-eqz p9, :cond_1
 
-    if-eqz v0, :cond_1
-
-    move v7, v1
-
-    goto :goto_1
+    move p5, v0
 
     :cond_1
-    move v7, p5
+    and-int/lit8 p9, p8, 0x20
 
-    :goto_1
-    and-int/lit8 v0, p8, 0x20
+    const/4 v0, 0x0
 
-    const/4 v1, 0x0
+    if-eqz p9, :cond_2
 
-    if-eqz v0, :cond_2
-
-    move v8, v1
-
-    goto :goto_2
+    move p6, v0
 
     :cond_2
-    move/from16 v8, p6
+    and-int/lit8 p8, p8, 0x40
 
-    :goto_2
-    and-int/lit8 v0, p8, 0x40
+    if-eqz p8, :cond_3
 
-    if-eqz v0, :cond_3
-
-    move v9, v1
-
-    goto :goto_3
-
-    :cond_3
-    move/from16 v9, p7
-
-    :goto_3
-    move-object v2, p0
-
-    move v3, p1
-
-    move v4, p2
-
-    move v5, p3
+    move p7, v0
 
     .line 11
-    invoke-direct/range {v2 .. v9}, Lcom/faceunity/core/entity/FUCustomTexture;-><init>(IIIFFFF)V
+    :cond_3
+    invoke-direct/range {p0 .. p7}, Lcom/faceunity/core/entity/FUCustomTexture;-><init>(IIIFFFF)V
 
     return-void
 .end method
@@ -430,100 +402,72 @@
 .end method
 
 .method public constructor <init>([BIIFFFF)V
-    .locals 7
+    .locals 8
 
     const-string v0, "imageData"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object v0, p0
+    move-object v1, p0
 
-    move v1, p2
+    move v2, p2
 
-    move v2, p3
+    move v3, p3
 
-    move v3, p4
+    move v4, p4
 
-    move v4, p5
+    move v5, p5
 
-    move v5, p6
+    move v6, p6
 
-    move v6, p7
+    move v7, p7
 
     .line 15
-    invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/entity/FUCustomTexture;-><init>(IIFFFF)V
+    invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/entity/FUCustomTexture;-><init>(IIFFFF)V
 
     .line 16
-    iput-object p1, p0, Lcom/faceunity/core/entity/FUCustomTexture;->imageData:[B
+    iput-object p1, v1, Lcom/faceunity/core/entity/FUCustomTexture;->imageData:[B
 
     return-void
 .end method
 
 .method public synthetic constructor <init>([BIIFFFFILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 10
+    .locals 1
 
-    and-int/lit8 v0, p8, 0x8
+    and-int/lit8 p9, p8, 0x8
 
-    const/high16 v1, 0x3f800000    # 1.0f
+    const/high16 v0, 0x3f800000    # 1.0f
 
-    if-eqz v0, :cond_0
+    if-eqz p9, :cond_0
 
-    move v6, v1
-
-    goto :goto_0
+    move p4, v0
 
     :cond_0
-    move v6, p4
+    and-int/lit8 p9, p8, 0x10
 
-    :goto_0
-    and-int/lit8 v0, p8, 0x10
+    if-eqz p9, :cond_1
 
-    if-eqz v0, :cond_1
-
-    move v7, v1
-
-    goto :goto_1
+    move p5, v0
 
     :cond_1
-    move v7, p5
+    and-int/lit8 p9, p8, 0x20
 
-    :goto_1
-    and-int/lit8 v0, p8, 0x20
+    const/4 v0, 0x0
 
-    const/4 v1, 0x0
+    if-eqz p9, :cond_2
 
-    if-eqz v0, :cond_2
-
-    move v8, v1
-
-    goto :goto_2
+    move p6, v0
 
     :cond_2
-    move/from16 v8, p6
+    and-int/lit8 p8, p8, 0x40
 
-    :goto_2
-    and-int/lit8 v0, p8, 0x40
+    if-eqz p8, :cond_3
 
-    if-eqz v0, :cond_3
-
-    move v9, v1
-
-    goto :goto_3
-
-    :cond_3
-    move/from16 v9, p7
-
-    :goto_3
-    move-object v2, p0
-
-    move-object v3, p1
-
-    move v4, p2
-
-    move v5, p3
+    move p7, v0
 
     .line 14
-    invoke-direct/range {v2 .. v9}, Lcom/faceunity/core/entity/FUCustomTexture;-><init>([BIIFFFF)V
+    :cond_3
+    invoke-direct/range {p0 .. p7}, Lcom/faceunity/core/entity/FUCustomTexture;-><init>([BIIFFFF)V
 
     return-void
 .end method
@@ -531,9 +475,9 @@
 
 # virtual methods
 .method public final clone()Lcom/faceunity/core/entity/FUCustomTexture;
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/faceunity/core/entity/FUCustomTexture;
+    new-instance v0, Lcom/faceunity/core/entity/FUCustomTexture;
 
     iget v1, p0, Lcom/faceunity/core/entity/FUCustomTexture;->width:I
 
@@ -547,13 +491,11 @@
 
     iget v6, p0, Lcom/faceunity/core/entity/FUCustomTexture;->yOffset:F
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Lcom/faceunity/core/entity/FUCustomTexture;-><init>(IIFFFF)V
 
-    iget v0, p0, Lcom/faceunity/core/entity/FUCustomTexture;->textureId:I
+    iget v1, p0, Lcom/faceunity/core/entity/FUCustomTexture;->textureId:I
 
-    iput v0, v7, Lcom/faceunity/core/entity/FUCustomTexture;->textureId:I
+    iput v1, v0, Lcom/faceunity/core/entity/FUCustomTexture;->textureId:I
 
     iget-object p0, p0, Lcom/faceunity/core/entity/FUCustomTexture;->imageData:[B
 
@@ -569,9 +511,9 @@
     const/4 p0, 0x0
 
     :goto_0
-    iput-object p0, v7, Lcom/faceunity/core/entity/FUCustomTexture;->imageData:[B
+    iput-object p0, v0, Lcom/faceunity/core/entity/FUCustomTexture;->imageData:[B
 
-    return-object v7
+    return-object v0
 .end method
 
 .method public final getHeight()I

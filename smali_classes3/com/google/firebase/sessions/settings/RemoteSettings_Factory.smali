@@ -28,50 +28,50 @@
 
 
 # instance fields
-.field private final appInfoProvider:Ljf/a;
+.field private final appInfoProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/ApplicationInfo;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final configsFetcherProvider:Ljf/a;
+.field private final configsFetcherProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/CrashlyticsSettingsFetcher;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final firebaseInstallationsApiProvider:Ljf/a;
+.field private final firebaseInstallationsApiProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/installations/FirebaseInstallationsApi;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final settingsCacheProvider:Ljf/a;
+.field private final settingsCacheProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/SettingsCache;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final timeProvider:Ljf/a;
+.field private final timeProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/TimeProvider;",
             ">;"
         }
@@ -80,24 +80,24 @@
 
 
 # direct methods
-.method public constructor <init>(Ljf/a;Ljf/a;Ljf/a;Ljf/a;Ljf/a;)V
+.method public constructor <init>(Lmf/a;Lmf/a;Lmf/a;Lmf/a;Lmf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/TimeProvider;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/installations/FirebaseInstallationsApi;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/ApplicationInfo;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/CrashlyticsSettingsFetcher;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/SettingsCache;",
             ">;)V"
         }
@@ -105,46 +105,44 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->timeProvider:Ljf/a;
+    iput-object p1, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->timeProvider:Lmf/a;
 
-    iput-object p2, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->firebaseInstallationsApiProvider:Ljf/a;
+    iput-object p2, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->firebaseInstallationsApiProvider:Lmf/a;
 
-    iput-object p3, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->appInfoProvider:Ljf/a;
+    iput-object p3, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->appInfoProvider:Lmf/a;
 
-    iput-object p4, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->configsFetcherProvider:Ljf/a;
+    iput-object p4, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->configsFetcherProvider:Lmf/a;
 
-    iput-object p5, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->settingsCacheProvider:Ljf/a;
+    iput-object p5, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->settingsCacheProvider:Lmf/a;
 
     return-void
 .end method
 
-.method public static create(Ljf/a;Ljf/a;Ljf/a;Ljf/a;Ljf/a;)Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;
-    .locals 7
+.method public static create(Lmf/a;Lmf/a;Lmf/a;Lmf/a;Lmf/a;)Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/TimeProvider;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/installations/FirebaseInstallationsApi;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/ApplicationInfo;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/CrashlyticsSettingsFetcher;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/SettingsCache;",
             ">;)",
             "Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;"
         }
     .end annotation
 
-    new-instance v6, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;
-
-    move-object v0, v6
+    new-instance v0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;
 
     move-object v1, p0
 
@@ -156,17 +154,15 @@
 
     move-object v5, p4
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;-><init>(Ljf/a;Ljf/a;Ljf/a;Ljf/a;Ljf/a;)V
+    invoke-direct/range {v0 .. v5}, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;-><init>(Lmf/a;Lmf/a;Lmf/a;Lmf/a;Lmf/a;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static newInstance(Lcom/google/firebase/sessions/TimeProvider;Lcom/google/firebase/installations/FirebaseInstallationsApi;Lcom/google/firebase/sessions/ApplicationInfo;Lcom/google/firebase/sessions/settings/CrashlyticsSettingsFetcher;Lcom/google/firebase/sessions/settings/SettingsCache;)Lcom/google/firebase/sessions/settings/RemoteSettings;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/firebase/sessions/settings/RemoteSettings;
-
-    move-object v0, v6
+    new-instance v0, Lcom/google/firebase/sessions/settings/RemoteSettings;
 
     move-object v1, p0
 
@@ -180,7 +176,7 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/firebase/sessions/settings/RemoteSettings;-><init>(Lcom/google/firebase/sessions/TimeProvider;Lcom/google/firebase/installations/FirebaseInstallationsApi;Lcom/google/firebase/sessions/ApplicationInfo;Lcom/google/firebase/sessions/settings/CrashlyticsSettingsFetcher;Lcom/google/firebase/sessions/settings/SettingsCache;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 
@@ -189,41 +185,41 @@
     .locals 4
 
     .line 2
-    iget-object v0, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->timeProvider:Ljf/a;
+    iget-object v0, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->timeProvider:Lmf/a;
 
-    invoke-interface {v0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Lcom/google/firebase/sessions/TimeProvider;
 
-    iget-object v1, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->firebaseInstallationsApiProvider:Ljf/a;
+    iget-object v1, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->firebaseInstallationsApiProvider:Lmf/a;
 
-    invoke-interface {v1}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v1}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, Lcom/google/firebase/installations/FirebaseInstallationsApi;
 
-    iget-object v2, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->appInfoProvider:Ljf/a;
+    iget-object v2, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->appInfoProvider:Lmf/a;
 
-    invoke-interface {v2}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v2}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Lcom/google/firebase/sessions/ApplicationInfo;
 
-    iget-object v3, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->configsFetcherProvider:Ljf/a;
+    iget-object v3, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->configsFetcherProvider:Lmf/a;
 
-    invoke-interface {v3}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v3}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v3
 
     check-cast v3, Lcom/google/firebase/sessions/settings/CrashlyticsSettingsFetcher;
 
-    iget-object p0, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->settingsCacheProvider:Ljf/a;
+    iget-object p0, p0, Lcom/google/firebase/sessions/settings/RemoteSettings_Factory;->settingsCacheProvider:Lmf/a;
 
-    invoke-interface {p0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {p0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object p0
 

@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
@@ -56,10 +53,6 @@
 .end method
 
 .method public abstract equals(Ljava/lang/Object;)Z
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 .end method
 
 .method public abstract get(Ljava/lang/Comparable;)Ljava/lang/Object;
@@ -67,9 +60,6 @@
         value = {
             "(TK;)TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 
@@ -81,9 +71,6 @@
             "Lcom/google/common/collect/Range<",
             "TK;>;TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 
@@ -105,7 +92,7 @@
         value = {
             "(",
             "Lcom/google/common/collect/RangeMap<",
-            "TK;TV;>;)V"
+            "TK;+TV;>;)V"
         }
     .end annotation
 .end method

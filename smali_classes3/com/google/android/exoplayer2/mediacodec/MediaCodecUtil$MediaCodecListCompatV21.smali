@@ -59,11 +59,6 @@
 
 .method private ensureMediaCodecInfosInitialized()V
     .locals 2
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "mediaCodecInfos"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/mediacodec/MediaCodecUtil$MediaCodecListCompatV21;->mediaCodecInfos:[Landroid/media/MediaCodecInfo;
 

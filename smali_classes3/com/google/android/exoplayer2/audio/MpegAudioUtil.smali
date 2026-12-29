@@ -421,7 +421,7 @@
 
     if-ne v0, v2, :cond_b
 
-    invoke-static {v5, v6, v1, p0}, LA/A2;->c(IIII)I
+    invoke-static {v5, v6, v1, p0}, LQ1/w;->a(IIII)I
 
     move-result p0
 
@@ -433,7 +433,7 @@
     const/16 v6, 0x48
 
     :cond_c
-    invoke-static {v6, v5, v1, p0}, LA/A2;->c(IIII)I
+    invoke-static {v6, v5, v1, p0}, LQ1/w;->a(IIII)I
 
     move-result p0
 
@@ -478,13 +478,12 @@
     :cond_2
     if-ne p0, v2, :cond_3
 
-    goto :goto_0
+    return v1
 
     :cond_3
-    const/16 v1, 0x240
+    const/16 p0, 0x240
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method private static isMagicPresent(I)Z
@@ -498,12 +497,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

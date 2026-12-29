@@ -64,13 +64,13 @@
 
     iget-object p0, p0, Lcom/android/camera/litegallery/FragmentGallery2$onScrollListener$1;->a:Lcom/android/camera/litegallery/FragmentGallery2;
 
-    invoke-static {p0}, Lcom/android/camera/litegallery/FragmentGallery2;->Wc(Lcom/android/camera/litegallery/FragmentGallery2;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/litegallery/FragmentGallery2;->id(Lcom/android/camera/litegallery/FragmentGallery2;)Ljava/lang/String;
 
     move-result-object p1
 
     const-string v0, "onScrollStateChanged newState: "
 
-    invoke-static {p2, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p2
 
@@ -80,11 +80,11 @@
 
     invoke-static {p1, p2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/litegallery/FragmentGallery2;->Pd()I
+    invoke-virtual {p0}, Lcom/android/camera/litegallery/FragmentGallery2;->Rd()I
 
     move-result p1
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/litegallery/FragmentGallery2;->oe(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/litegallery/FragmentGallery2;->se(I)V
 
     return-void
 .end method

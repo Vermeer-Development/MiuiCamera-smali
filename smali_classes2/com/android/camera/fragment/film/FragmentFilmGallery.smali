@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
-.implements LV3/l0;
+.implements LX3/l0;
 
 
 # instance fields
@@ -16,11 +16,11 @@
 
 .field public d:Lcom/android/camera/fragment/film/FilmGalleryAdapter;
 
-.field public e:Lc2/a;
+.field public e:Le2/a;
 
 .field public f:Landroid/view/View;
 
-.field public g:Lc2/f;
+.field public g:LX1/G;
 
 .field public h:I
 
@@ -54,7 +54,7 @@
     return-void
 .end method
 
-.method public static synthetic Df(Lcom/android/camera/fragment/film/FragmentFilmGallery;Ljava/lang/Throwable;)V
+.method public static synthetic Ef(Lcom/android/camera/fragment/film/FragmentFilmGallery;Ljava/lang/Throwable;)V
     .locals 2
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -65,7 +65,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA/T;->l(Ljava/lang/Throwable;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->h(Ljava/lang/Throwable;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -80,7 +80,7 @@
 
 
 # virtual methods
-.method public final Ff()V
+.method public final Gf()V
     .locals 7
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
@@ -92,13 +92,13 @@
     return-void
 
     :cond_0
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v0
 
     const-class v1, Lcom/android/camera/fragment/film/FilmItem;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -111,7 +111,7 @@
     iput v0, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->h:I
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->g:Lc2/f;
+    iget-object v0, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->g:LX1/G;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -121,9 +121,9 @@
 
     if-ltz v0, :cond_2
 
-    iget-object v2, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->e:Lc2/a;
+    iget-object v2, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->e:Le2/a;
 
-    iget-object v2, v2, Lc4/e;->b:Ljava/util/ArrayList;
+    iget-object v2, v2, Le4/e;->b:Ljava/util/ArrayList;
 
     invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
 
@@ -131,19 +131,19 @@
 
     if-ge v0, v2, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->g:Lc2/f;
+    iget-object v0, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->g:LX1/G;
 
-    iget-object v2, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->e:Lc2/a;
+    iget-object v2, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->e:Le2/a;
 
     iget v3, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->h:I
 
-    invoke-virtual {v2, v3}, Lc4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
+    invoke-virtual {v2, v3}, Le4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
 
     move-result-object v2
 
     check-cast v2, Lcom/android/camera/fragment/film/FilmItem;
 
-    iget-object v0, v0, Lc2/f;->a:Ljava/lang/Object;
+    iget-object v0, v0, LX1/G;->b:Ljava/lang/Object;
 
     check-cast v0, Lcom/android/camera/fragment/film/FragmentFilmGallery;
 
@@ -152,17 +152,17 @@
     goto :goto_0
 
     :cond_2
-    iget-object v0, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->g:Lc2/f;
+    iget-object v0, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->g:LX1/G;
 
-    iget-object v2, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->e:Lc2/a;
+    iget-object v2, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->e:Le2/a;
 
-    invoke-virtual {v2, v1}, Lc4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
+    invoke-virtual {v2, v1}, Le4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
 
     move-result-object v2
 
     check-cast v2, Lcom/android/camera/fragment/film/FilmItem;
 
-    iget-object v0, v0, Lc2/f;->a:Ljava/lang/Object;
+    iget-object v0, v0, LX1/G;->b:Ljava/lang/Object;
 
     check-cast v0, Lcom/android/camera/fragment/film/FragmentFilmGallery;
 
@@ -203,17 +203,17 @@
 
     new-instance v2, Lcom/android/camera/fragment/film/FilmGalleryAdapter;
 
-    iget-object v3, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->e:Lc2/a;
+    iget-object v3, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->e:Le2/a;
 
     iget-object v4, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->k:Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;
 
     iget v5, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->h:I
 
-    iget-object v6, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->g:Lc2/f;
+    iget-object v6, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->g:LX1/G;
 
     invoke-direct {v2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;-><init>()V
 
-    iput-object v3, v2, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->a:Lc2/a;
+    iput-object v3, v2, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->a:Le2/a;
 
     iput-object v4, v2, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->f:Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;
 
@@ -224,7 +224,7 @@
     :cond_3
     iput-object p0, v2, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->b:Lcom/android/camera/fragment/film/FragmentFilmGallery;
 
-    iput-object v6, v2, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->c:Lc2/f;
+    iput-object v6, v2, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->c:LX1/G;
 
     iput-object v0, v2, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->g:Lcom/android/camera2/compat/theme/custom/cv/EffectItemPaddingCV;
 
@@ -295,33 +295,33 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-static {p0}, Lcom/android/camera/features/mode/capture/w;->d(Landroidx/recyclerview/widget/RecyclerView;)V
+    invoke-static {p0}, Lcom/android/camera/features/mode/capture/E;->d(Landroidx/recyclerview/widget/RecyclerView;)V
 
     return-void
 .end method
 
-.method public final constructConfigItem()LT/a;
+.method public final constructConfigItem()LV/a;
     .locals 1
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LT/a$a;
+    new-instance p0, LV/a$a;
 
-    invoke-direct {p0}, LT/a$a;-><init>()V
+    invoke-direct {p0}, LV/a$a;-><init>()V
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, LT/a$a;->a:Z
+    iput-boolean v0, p0, LV/a$a;->a:Z
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, LT/a$a;->b:Z
+    iput-boolean v0, p0, LV/a$a;->b:Z
 
-    iput-boolean v0, p0, LT/a$a;->c:Z
+    iput-boolean v0, p0, LV/a$a;->c:Z
 
-    iput v0, p0, LT/a$a;->d:I
+    iput v0, p0, LV/a$a;->d:I
 
-    invoke-virtual {p0}, LT/a$a;->a()LT/a;
+    invoke-virtual {p0}, LV/a$a;->a()LV/a;
 
     move-result-object p0
 
@@ -355,37 +355,35 @@
 .end method
 
 .method public final initView(Landroid/view/View;)V
-    .locals 5
+    .locals 4
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
 
-    const/4 v0, 0x2
-
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
     iput-object p1, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->a:Landroid/view/View;
 
-    const v1, 0x7f0b0a1f
+    const v0, 0x7f0b0a1f
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v0
 
-    iput-object v1, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->f:Landroid/view/View;
+    iput-object v0, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->f:Landroid/view/View;
 
-    const v1, 0x7f0b09fa
+    const v0, 0x7f0b09fa
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v0
 
-    iput-object v1, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->b:Landroid/view/View;
+    iput-object v0, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->b:Landroid/view/View;
 
-    const v1, 0x7f0b09f9
+    const v0, 0x7f0b09f9
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object p1
 
@@ -393,9 +391,9 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->c:Landroidx/recyclerview/widget/RecyclerView;
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->setFocusable(Z)V
+    invoke-virtual {p1, v0}, Landroid/view/View;->setFocusable(Z)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -403,216 +401,110 @@
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-virtual {v2}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
-    move-result-object v2
+    move-result-object v1
 
-    iget v2, v2, Landroid/util/DisplayMetrics;->widthPixels:I
+    iget v1, v1, Landroid/util/DisplayMetrics;->widthPixels:I
 
-    iput v2, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->i:I
+    iput v1, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->i:I
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
 
-    const v2, 0x7f07158e
+    const v1, 0x7f07158e
 
-    invoke-virtual {p1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {p1, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p1
 
     iput p1, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->j:I
 
-    new-instance p1, Lc2/f;
+    new-instance p1, LX1/G;
 
-    invoke-direct {p1, p0}, Lc2/f;-><init>(Ljava/lang/Object;)V
+    const/4 v1, 0x1
 
-    iput-object p1, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->g:Lc2/f;
+    invoke-direct {p1, p0, v1}, LX1/G;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    iput-object p1, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->g:LX1/G;
 
-    move-result-object p1
-
-    const-class v2, Lh0/b;
-
-    invoke-virtual {p1, v2}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object p1
 
-    check-cast p1, Lh0/b;
+    const-class v1, Lj0/b;
 
-    iget-object p1, p1, Lh0/b;->a:Lc2/a;
+    invoke-virtual {p1, v1}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
-    iput-object p1, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->e:Lc2/a;
+    move-result-object p1
+
+    check-cast p1, Lj0/b;
+
+    iget-object p1, p1, Lj0/b;->a:Le2/a;
+
+    iput-object p1, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->e:Le2/a;
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/film/FragmentFilmGallery;->Ff()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/film/FragmentFilmGallery;->Gf()V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->b:Landroid/view/View;
 
-    const/16 v3, 0x8
+    const/16 v2, 0x8
 
-    invoke-virtual {p1, v3}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p1, v2}, Landroid/view/View;->setVisibility(I)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->f:Landroid/view/View;
 
-    invoke-virtual {p1, v1}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
-
-    move-result-object p1
-
-    invoke-virtual {p1, v2}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object p1
 
-    check-cast p1, Lh0/b;
+    invoke-virtual {p1, v1}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
+
+    move-result-object p1
+
+    check-cast p1, Lj0/b;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v1, Ljava/util/LinkedHashMap;
+    new-instance v0, Ljava/util/LinkedHashMap;
 
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v3, v2, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v2, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v2, v2, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->R3()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_1
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
-    sget-object v4, LA3/O0;->y:Ljava/lang/String;
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v4, "dollyzoom/"
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    const-string v4, "dollyzoom/info.json"
-
-    invoke-virtual {v1, v4, v3}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    :cond_1
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->v5()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_2
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
-    sget-object v4, LA3/O0;->y:Ljava/lang/String;
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string/jumbo v4, "slowshutter/"
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    const-string/jumbo v4, "slowshutter/info.json"
-
-    invoke-virtual {v1, v4, v3}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    :cond_2
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->I5()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_3
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
-    sget-object v4, LA3/O0;->y:Ljava/lang/String;
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string/jumbo v4, "timestop/"
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    const-string/jumbo v4, "timestop/info.json"
-
-    invoke-virtual {v1, v4, v3}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    :cond_3
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->z4()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_4
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
-
-    sget-object v4, LA3/O0;->y:Ljava/lang/String;
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v4, "longexposuredelay/"
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    const-string v4, "longexposuredelay/info.json"
-
-    invoke-virtual {v1, v4, v3}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    :cond_4
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->Y4()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->T3()Z
 
     move-result v2
 
-    if-eqz v2, :cond_5
+    if-eqz v2, :cond_1
 
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v3, LA3/O0;->y:Ljava/lang/String;
+    sget-object v3, LC3/O0;->y:Ljava/lang/String;
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v3, "paralleldream/"
+    const-string v3, "dollyzoom/"
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -620,58 +512,170 @@
 
     move-result-object v2
 
-    const-string v3, "paralleldream/info.json"
+    const-string v3, "dollyzoom/info.json"
 
-    invoke-virtual {v1, v3, v2}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v3, v2}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :cond_5
-    new-instance v2, Lc4/o;
+    :cond_1
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->x5()Z
 
-    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+    move-result v2
 
-    iput-object v1, v2, Lc4/o;->c:Ljava/util/LinkedHashMap;
+    if-eqz v2, :cond_2
 
-    const-class v1, Lc2/a;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    iput-object v1, v2, Lc4/o;->d:Ljava/lang/Class;
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v2, v1}, Lc4/a;->g(Ljava/lang/Class;)Lio/reactivex/Observable;
+    sget-object v3, LC3/O0;->y:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "slowshutter/"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v3, "slowshutter/info.json"
+
+    invoke-virtual {v0, v3, v2}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_2
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->K5()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_3
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    sget-object v3, LC3/O0;->y:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string/jumbo v3, "timestop/"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string/jumbo v3, "timestop/info.json"
+
+    invoke-virtual {v0, v3, v2}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_3
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->B4()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_4
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    sget-object v3, LC3/O0;->y:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v3, "longexposuredelay/"
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v3, "longexposuredelay/info.json"
+
+    invoke-virtual {v0, v3, v2}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_4
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->a5()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_5
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    sget-object v2, LC3/O0;->y:Ljava/lang/String;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "paralleldream/"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
 
-    new-instance v2, LB3/b;
+    const-string v2, "paralleldream/info.json"
 
-    const/4 v3, 0x3
+    invoke-virtual {v0, v2, v1}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-direct {v2, p1, v3}, LB3/b;-><init>(Ljava/lang/Object;I)V
+    :cond_5
+    new-instance v1, Le4/o;
 
-    invoke-virtual {v1, v2}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    iput-object v0, v1, Le4/o;->c:Ljava/util/LinkedHashMap;
+
+    const-class v0, Le2/a;
+
+    iput-object v0, v1, Le4/o;->d:Ljava/lang/Class;
+
+    invoke-virtual {v1, v0}, Le4/a;->g(Ljava/lang/Class;)Lio/reactivex/Observable;
+
+    move-result-object v0
+
+    new-instance v1, LL2/h;
+
+    const/4 v2, 0x3
+
+    invoke-direct {v1, p1, v2}, LL2/h;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
 
     move-result-object p1
 
     invoke-static {}, Lio/reactivex/schedulers/Schedulers;->io()Lio/reactivex/Scheduler;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {p1, v1}, Lio/reactivex/Observable;->subscribeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
-
-    move-result-object p1
-
-    sget-object v1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
-
-    invoke-virtual {p1, v1}, Lio/reactivex/Observable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
+    invoke-virtual {p1, v0}, Lio/reactivex/Observable;->subscribeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
 
     move-result-object p1
 
-    new-instance v1, LKa/b;
+    sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
 
-    invoke-direct {v1, p0, v0}, LKa/b;-><init>(Ljava/lang/Object;I)V
+    invoke-virtual {p1, v0}, Lio/reactivex/Observable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Observable;
 
-    new-instance v2, LI2/t;
+    move-result-object p1
 
-    invoke-direct {v2, p0, v0}, LI2/t;-><init>(Ljava/lang/Object;I)V
+    new-instance v0, LK2/d;
 
-    invoke-virtual {p1, v1, v2}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
+    const/4 v1, 0x5
+
+    invoke-direct {v0, p0, v1}, LK2/d;-><init>(Ljava/lang/Object;I)V
+
+    new-instance v1, LL2/c;
+
+    const/4 v2, 0x4
+
+    invoke-direct {v1, p0, v2}, LL2/c;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p1, v0, v1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
     move-result-object p1
 
@@ -679,22 +683,21 @@
 
     invoke-virtual {p0, p1}, Lio/reactivex/disposables/CompositeDisposable;->add(Lio/reactivex/disposables/Disposable;)Z
 
-    :goto_0
     return-void
 .end method
 
 .method public final n()V
     .locals 3
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/P0;
+    new-instance v1, LA2/k;
 
-    const/16 v2, 0xb
+    const/16 v2, 0x1c
 
-    invoke-direct {v1, p0, v2}, LA/P0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LA2/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -732,27 +735,27 @@
 
     invoke-direct {v1}, Lcom/android/camera/fragment/film/FragmentFilmPreview;-><init>()V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->e:Lc2/a;
+    iget-object v2, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->e:Le2/a;
 
     iput v0, v1, Lcom/android/camera/fragment/film/FragmentFilmPreview;->d:I
 
-    iput-object v2, v1, Lcom/android/camera/fragment/film/FragmentFilmPreview;->e:Lc2/a;
+    iput-object v2, v1, Lcom/android/camera/fragment/film/FragmentFilmPreview;->e:Le2/a;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->g:Lc2/f;
+    iget-object v0, p0, Lcom/android/camera/fragment/film/FragmentFilmGallery;->g:LX1/G;
 
-    iput-object v0, v1, Lcom/android/camera/fragment/film/FragmentFilmPreview;->f:Lc2/f;
+    iput-object v0, v1, Lcom/android/camera/fragment/film/FragmentFilmPreview;->f:LX1/G;
 
     invoke-virtual {v1}, Lcom/android/camera/fragment/AbstractFragment;->registerProtocol()V
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v2, LA/x;
+    new-instance v2, LC/Y0;
 
-    const/16 v3, 0xe
+    const/16 v3, 0x18
 
-    invoke-direct {v2, v3}, LA/x;-><init>(I)V
+    invoke-direct {v2, v3}, LC/Y0;-><init>(I)V
 
     invoke-virtual {v0, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -804,13 +807,13 @@
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitAllowingStateLoss()I
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/i3;
+    new-instance p1, Lcom/xiaomi/mimoji/common/module/i;
 
-    invoke-direct {p1, v1}, LA/i3;-><init>(Lcom/android/camera/fragment/film/FragmentFilmPreview;)V
+    invoke-direct {p1, v1}, Lcom/xiaomi/mimoji/common/module/i;-><init>(Lcom/android/camera/fragment/film/FragmentFilmPreview;)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -901,7 +904,7 @@
 
     move-result-object p3
 
-    invoke-static {p2, p3}, Ljc/z;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
+    invoke-static {p2, p3}, Llc/y;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getFragmentManager()Landroidx/fragment/app/FragmentManager;
 
@@ -913,7 +916,7 @@
 
     move-result-object p2
 
-    invoke-static {p0, p2}, Ljc/z;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
+    invoke-static {p0, p2}, Llc/y;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
 
     :cond_0
     const/16 p0, 0xd4
@@ -940,42 +943,42 @@
 
     if-eq p1, p0, :cond_1
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object p0
 
     const-class p1, Lcom/android/camera/fragment/film/FilmItem;
 
-    invoke-virtual {p0, p1}, Lea/b;->s(Ljava/lang/Class;)V
+    invoke-virtual {p0, p1}, Lga/b;->s(Ljava/lang/Class;)V
 
     :cond_1
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/l0;
+    const-class v0, LX3/l0;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/l0;
+    const-class v0, LX3/l0;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -989,7 +992,7 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-static {p1}, Lr5/c;->b(Landroid/view/View;)V
+    invoke-static {p1}, Lt5/c;->b(Landroid/view/View;)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 

@@ -165,13 +165,14 @@
 
     sub-int/2addr p1, p4
 
+    :goto_0
     add-int/2addr p4, p1
 
     move v5, p1
 
     move v7, p4
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_2
     iget p1, p2, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarLayoutManager$LayoutState;->mOffset:I
@@ -180,17 +181,13 @@
 
     move-result p4
 
-    add-int/2addr p4, p1
-
-    iget p1, p3, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarLayoutManager$LayoutChunkResult;->mConsumed:I
-
     add-int/2addr p1, p4
 
-    move v7, p1
+    iget p4, p3, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$TopBarLayoutManager$LayoutChunkResult;->mConsumed:I
 
-    move v5, p4
+    goto :goto_0
 
-    :goto_0
+    :goto_1
     sget-boolean p1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView;->DEBUG_LOG:Z
 
     if-eqz p1, :cond_3
@@ -223,13 +220,13 @@
 
     const-string p4, ",top="
 
-    invoke-static {p1, p2, p3, v5, p4}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {p1, p2, p3, v5, p4}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     const-string p2, ",right="
 
     const-string p3, ",bottom="
 
-    invoke-static {p1, v6, p2, v7, p3}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {p1, v6, p2, v7, p3}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     invoke-virtual {p1, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 

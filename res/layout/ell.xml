@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.google.android.material.button.MaterialButtonToggleGroup android:orientation="vertical" android:id="@id/ell" android:visibility="gone" android:layout_width="@dimen/cj0" android:layout_height="@dimen/cix" android:contentDescription="@string/fyz" app:pm="@id/material_clock_period_am_button" app:aqr="true" app:ast="true"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <com.google.android.material.button.MaterialButton android:id="@id/material_clock_period_am_button" android:layout_width="wrap_content" android:text="@string/fzc" android:insetTop="8.0dip" style="?acy" />
-    <com.google.android.material.button.MaterialButton android:id="@id/material_clock_period_pm_button" android:layout_width="wrap_content" android:text="@string/fzg" android:insetBottom="8.0dip" style="?acy" />
-</com.google.android.material.button.MaterialButtonToggleGroup>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="@dimen/cin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/text_edit_dialog_navigation_icon_iv" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_centerVertical="true" android:contentDescription="@null" android:layout_marginEnd="4.0dip" />
+        <TextView android:textSize="14.0dip" android:textColor="@color/mark_text_edit_dialog_tab_color_selector" android:gravity="center" android:layout_gravity="center" android:id="@id/text_edit_dialog_navigation_button" android:layout_width="wrap_content" android:layout_height="fill_parent" android:drawablePadding="@dimen/dp7" android:layout_centerVertical="true" android:fontFamily="sans-serif-medium" android:layout_toEndOf="@id/text_edit_dialog_navigation_icon_iv" />
+    </RelativeLayout>
+</RelativeLayout>

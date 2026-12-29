@@ -1,3 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<appwidget-provider android:description="@string/h4r" android:minWidth="@dimen/e5c" android:minHeight="@dimen/e5b" android:updatePeriodMillis="86400000" android:initialLayout="@layout/ejb" android:previewImage="@drawable/ic_widget_redvideo_preview" android:resizeMode="horizontal|vertical" android:widgetCategory="home_screen"
-  xmlns:android="http://schemas.android.com/apk/res/android" />
+<functionindex>
+    <items>
+        <item>
+            <id>1</id>
+            <resource_name>camera_setting</resource_name>
+            <package>com.android.camera</package>
+            <class>com.android.camera.CameraPreferenceActivity</class>
+            <keywords>search_settings</keywords>
+            <drawable>android.resource://com.android.settings/drawable/com_android_camera</drawable>
+            <path>path_settings</path>
+            <is_setting>true</is_setting>
+        </item>
+    </items>
+</functionindex>

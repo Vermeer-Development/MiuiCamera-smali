@@ -83,17 +83,22 @@
     move p3, v1
 
     :goto_0
-    if-nez p3, :cond_1
+    if-nez p3, :cond_2
 
     invoke-virtual {p0, p1, p2}, Lcom/google/android/binder/BinderWrapper;->dispatchTransact(ILandroid/os/Parcel;)Z
 
     move-result p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
+
+    goto :goto_1
 
     :cond_1
-    const/4 v1, 0x1
+    return v1
 
     :cond_2
-    return v1
+    :goto_1
+    const/4 p0, 0x1
+
+    return p0
 .end method

@@ -7,16 +7,20 @@
 
 
 # instance fields
-.field public final synthetic a:Landroidx/window/embedding/SplitRule;
+.field public final synthetic a:Landroidx/window/embedding/EmbeddingAdapter;
+
+.field public final synthetic b:Ljava/util/Set;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/window/embedding/SplitRule;)V
+.method public synthetic constructor <init>(Landroidx/window/embedding/EmbeddingAdapter;Ljava/util/Set;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/window/embedding/b;->a:Landroidx/window/embedding/SplitRule;
+    iput-object p1, p0, Landroidx/window/embedding/b;->a:Landroidx/window/embedding/EmbeddingAdapter;
+
+    iput-object p2, p0, Landroidx/window/embedding/b;->b:Ljava/util/Set;
 
     return-void
 .end method
@@ -24,13 +28,15 @@
 
 # virtual methods
 .method public final test(Ljava/lang/Object;)Z
-    .locals 0
+    .locals 1
 
-    iget-object p0, p0, Landroidx/window/embedding/b;->a:Landroidx/window/embedding/SplitRule;
+    iget-object v0, p0, Landroidx/window/embedding/b;->b:Ljava/util/Set;
 
-    check-cast p1, Landroid/view/WindowMetrics;
+    check-cast p1, Landroid/util/Pair;
 
-    invoke-static {p0, p1}, Landroidx/window/embedding/EmbeddingAdapter;->e(Landroidx/window/embedding/SplitRule;Landroid/view/WindowMetrics;)Z
+    iget-object p0, p0, Landroidx/window/embedding/b;->a:Landroidx/window/embedding/EmbeddingAdapter;
+
+    invoke-static {p0, v0, p1}, Landroidx/window/embedding/EmbeddingAdapter;->a(Landroidx/window/embedding/EmbeddingAdapter;Ljava/util/Set;Landroid/util/Pair;)Z
 
     move-result p0
 

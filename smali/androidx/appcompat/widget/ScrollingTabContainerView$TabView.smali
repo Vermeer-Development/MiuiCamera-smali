@@ -208,7 +208,7 @@
 
     const/4 v3, 0x0
 
-    if-eqz v1, :cond_3
+    if-eqz v1, :cond_4
 
     invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
 
@@ -237,7 +237,7 @@
     :cond_2
     iget-object v0, p0, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->mIconView:Landroid/widget/ImageView;
 
-    if-eqz v0, :cond_d
+    if-eqz v0, :cond_3
 
     invoke-virtual {v0, v2}, Landroid/widget/ImageView;->setVisibility(I)V
 
@@ -245,18 +245,19 @@
 
     invoke-virtual {p0, v3}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    goto/16 :goto_3
-
     :cond_3
+    return-void
+
+    :cond_4
     iget-object v1, p0, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->mCustomView:Landroid/view/View;
 
-    if-eqz v1, :cond_4
+    if-eqz v1, :cond_5
 
     invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
     iput-object v3, p0, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->mCustomView:Landroid/view/View;
 
-    :cond_4
+    :cond_5
     invoke-virtual {v0}, Landroidx/appcompat/app/ActionBar$Tab;->getIcon()Landroid/graphics/drawable/Drawable;
 
     move-result-object v1
@@ -271,11 +272,11 @@
 
     const/4 v7, -0x2
 
-    if-eqz v1, :cond_6
+    if-eqz v1, :cond_7
 
     iget-object v8, p0, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->mIconView:Landroid/widget/ImageView;
 
-    if-nez v8, :cond_5
+    if-nez v8, :cond_6
 
     new-instance v8, Landroidx/appcompat/widget/AppCompatImageView;
 
@@ -297,7 +298,7 @@
 
     iput-object v8, p0, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->mIconView:Landroid/widget/ImageView;
 
-    :cond_5
+    :cond_6
     iget-object v8, p0, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->mIconView:Landroid/widget/ImageView;
 
     invoke-virtual {v8, v1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
@@ -308,10 +309,10 @@
 
     goto :goto_0
 
-    :cond_6
+    :cond_7
     iget-object v1, p0, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->mIconView:Landroid/widget/ImageView;
 
-    if-eqz v1, :cond_7
+    if-eqz v1, :cond_8
 
     invoke-virtual {v1, v2}, Landroid/widget/ImageView;->setVisibility(I)V
 
@@ -319,17 +320,17 @@
 
     invoke-virtual {v1, v3}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    :cond_7
+    :cond_8
     :goto_0
     invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v1
 
-    if-nez v1, :cond_9
+    if-nez v1, :cond_a
 
     iget-object v2, p0, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->mTextView:Landroid/widget/TextView;
 
-    if-nez v2, :cond_8
+    if-nez v2, :cond_9
 
     new-instance v2, Landroidx/appcompat/widget/AppCompatTextView;
 
@@ -357,7 +358,7 @@
 
     iput-object v2, p0, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->mTextView:Landroid/widget/TextView;
 
-    :cond_8
+    :cond_9
     iget-object v2, p0, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->mTextView:Landroid/widget/TextView;
 
     invoke-virtual {v2, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
@@ -368,10 +369,10 @@
 
     goto :goto_1
 
-    :cond_9
+    :cond_a
     iget-object v4, p0, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->mTextView:Landroid/widget/TextView;
 
-    if-eqz v4, :cond_a
+    if-eqz v4, :cond_b
 
     invoke-virtual {v4, v2}, Landroid/view/View;->setVisibility(I)V
 
@@ -379,11 +380,11 @@
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :cond_a
+    :cond_b
     :goto_1
     iget-object v2, p0, Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;->mIconView:Landroid/widget/ImageView;
 
-    if-eqz v2, :cond_b
+    if-eqz v2, :cond_c
 
     invoke-virtual {v0}, Landroidx/appcompat/app/ActionBar$Tab;->getContentDescription()Ljava/lang/CharSequence;
 
@@ -391,12 +392,12 @@
 
     invoke-virtual {v2, v4}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :cond_b
-    if-nez v1, :cond_c
+    :cond_c
+    if-nez v1, :cond_d
 
     goto :goto_2
 
-    :cond_c
+    :cond_d
     invoke-virtual {v0}, Landroidx/appcompat/app/ActionBar$Tab;->getContentDescription()Ljava/lang/CharSequence;
 
     move-result-object v3
@@ -404,7 +405,5 @@
     :goto_2
     invoke-static {p0, v3}, Landroidx/appcompat/widget/TooltipCompat;->setTooltipText(Landroid/view/View;Ljava/lang/CharSequence;)V
 
-    :cond_d
-    :goto_3
     return-void
 .end method

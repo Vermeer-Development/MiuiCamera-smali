@@ -35,7 +35,7 @@
 
     sput-object v0, Lmiuix/flexible/template/SettingInfoMarkTemplate;->NORMAL_PARAMS:Landroid/util/SparseArray;
 
-    sget v1, Lai/a;->area_head:I
+    sget v1, Lei/a;->area_head:I
 
     const/16 v9, 0xa
 
@@ -61,7 +61,7 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v2, Lai/a;->area_content:I
+    sget v2, Lei/a;->area_content:I
 
     const/4 v3, 0x3
 
@@ -77,7 +77,7 @@
 
     invoke-virtual {v0, v2, v8}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v8, Lai/a;->view_auxiliary:I
+    sget v8, Lei/a;->view_auxiliary:I
 
     const/4 v9, 0x0
 
@@ -89,7 +89,7 @@
 
     invoke-virtual {v0, v8, v7}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v7, Lai/a;->area_comment:I
+    sget v7, Lei/a;->area_comment:I
 
     const/16 v18, 0x0
 
@@ -115,7 +115,7 @@
 
     invoke-virtual {v0, v7, v11}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    sget v11, Lai/a;->area_end:I
+    sget v11, Lei/a;->area_end:I
 
     const/16 v20, 0x0
 
@@ -133,7 +133,7 @@
 
     move-result-object v12
 
-    invoke-static {v0, v11, v12}, LA/Q;->b(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
+    invoke-static {v0, v11, v12}, LAc/d0;->f(Landroid/util/SparseArray;ILmiuix/flexible/view/HyperCellLayout$a;)Landroid/util/SparseArray;
 
     move-result-object v0
 
@@ -249,13 +249,10 @@
     :goto_0
     if-nez p0, :cond_1
 
-    goto :goto_1
+    return-object p1
 
     :cond_1
-    move-object p1, p0
-
-    :goto_1
-    return-object p1
+    return-object p0
 .end method
 
 .method public onAddAuxiliaryViews(Landroid/view/ViewGroup;)V
@@ -265,7 +262,7 @@
 
     iget-object p0, p0, Lmiuix/flexible/template/AbstractMarkTemplate;->mContext:Landroid/content/Context;
 
-    sget v0, Lai/a;->view_auxiliary:I
+    sget v0, Lei/a;->view_auxiliary:I
 
     invoke-static {p1, p0, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->addAuxiliaryView(Landroid/view/ViewGroup;Landroid/content/Context;I)V
 

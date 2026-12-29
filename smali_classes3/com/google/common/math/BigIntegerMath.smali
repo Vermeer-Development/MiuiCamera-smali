@@ -213,8 +213,6 @@
 
 .method public static ceilingPowerOfTwo(Ljava/math/BigInteger;)Ljava/math/BigInteger;
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     sget-object v0, Ljava/math/BigInteger;->ZERO:Ljava/math/BigInteger;
 
@@ -234,6 +232,9 @@
 .method public static divide(Ljava/math/BigInteger;Ljava/math/BigInteger;Ljava/math/RoundingMode;)Ljava/math/BigInteger;
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     new-instance v0, Ljava/math/BigDecimal;
@@ -258,7 +259,7 @@
 .end method
 
 .method public static factorial(I)Ljava/math/BigInteger;
-    .locals 17
+    .locals 19
 
     move/from16 v0, p0
 
@@ -336,36 +337,42 @@
 
     cmp-long v12, v10, v12
 
+    const-wide/16 v13, 0x1
+
     if-gtz v12, :cond_3
 
-    int-to-long v13, v2
+    move v12, v9
 
-    and-long v12, v10, v13
+    move-wide v15, v10
 
-    const-wide/16 v15, 0x0
+    int-to-long v9, v2
 
-    cmp-long v12, v12, v15
+    and-long/2addr v9, v15
 
-    if-eqz v12, :cond_1
+    const-wide/16 v17, 0x0
+
+    cmp-long v9, v9, v17
+
+    if-eqz v9, :cond_1
 
     shl-int/lit8 v2, v2, 0x1
 
     add-int/lit8 v7, v7, 0x1
 
     :cond_1
-    invoke-static {v10, v11}, Ljava/lang/Long;->numberOfTrailingZeros(J)I
+    invoke-static/range {v15 .. v16}, Ljava/lang/Long;->numberOfTrailingZeros(J)I
 
-    move-result v12
+    move-result v9
 
-    shr-long v13, v10, v12
+    shr-long v10, v15, v9
 
-    add-int/2addr v1, v12
+    add-int/2addr v1, v9
 
-    sub-int v12, v7, v12
+    sub-int v9, v7, v9
 
-    add-int/2addr v12, v8
+    add-int/2addr v9, v8
 
-    if-lt v12, v4, :cond_2
+    if-lt v9, v4, :cond_2
 
     invoke-static {v5, v6}, Ljava/math/BigInteger;->valueOf(J)Ljava/math/BigInteger;
 
@@ -373,10 +380,10 @@
 
     invoke-virtual {v3, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    const-wide/16 v5, 0x1
+    move-wide v5, v13
 
     :cond_2
-    mul-long/2addr v5, v13
+    mul-long/2addr v5, v10
 
     sget-object v8, Ljava/math/RoundingMode;->FLOOR:Ljava/math/RoundingMode;
 
@@ -384,18 +391,16 @@
 
     move-result v8
 
-    add-int/2addr v8, v9
+    add-int/2addr v8, v12
 
-    const-wide/16 v12, 0x1
+    add-long v10, v15, v13
 
-    add-long/2addr v10, v12
+    move v9, v12
 
     goto :goto_0
 
     :cond_3
-    const-wide/16 v12, 0x1
-
-    cmp-long v0, v5, v12
+    cmp-long v0, v5, v13
 
     if-lez v0, :cond_4
 
@@ -422,6 +427,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     invoke-virtual {p0}, Ljava/math/BigInteger;->bitLength()I
 
     move-result p0
@@ -432,19 +440,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public static floorPowerOfTwo(Ljava/math/BigInteger;)Ljava/math/BigInteger;
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     sget-object v0, Ljava/math/BigInteger;->ZERO:Ljava/math/BigInteger;
 
@@ -486,13 +491,12 @@
 
     if-ne v0, p0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method public static listProduct(Ljava/util/List;)Ljava/math/BigInteger;
@@ -642,8 +646,11 @@
 .end method
 
 .method public static log10(Ljava/math/BigInteger;Ljava/math/RoundingMode;)I
-    .locals 7
+    .locals 6
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const-string/jumbo v0, "x"
@@ -723,13 +730,13 @@
 
     move-result v4
 
+    :goto_0
     move v5, v4
 
     move v4, v3
 
     move v3, v5
 
-    :goto_0
     if-gtz v3, :cond_3
 
     add-int/lit8 v0, v0, 0x1
@@ -750,12 +757,6 @@
 
     move-object v1, v5
 
-    move v6, v4
-
-    move v4, v3
-
-    move v3, v6
-
     goto :goto_0
 
     :cond_3
@@ -769,6 +770,8 @@
     move-result p1
 
     aget p1, v3, p1
+
+    const/4 v3, 0x1
 
     packed-switch p1, :pswitch_data_0
 
@@ -804,9 +807,8 @@
     goto :goto_2
 
     :cond_4
-    add-int/lit8 v0, v0, 0x1
+    add-int/2addr v0, v3
 
-    :goto_2
     return v0
 
     :pswitch_1
@@ -816,35 +818,35 @@
 
     if-eqz p0, :cond_5
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_5
-    add-int/lit8 v0, v0, 0x1
+    add-int/2addr v0, v3
 
-    :goto_3
-    return v0
-
+    :goto_2
     :pswitch_2
-    if-nez v1, :cond_6
-
-    const/4 p0, 0x1
-
-    goto :goto_4
-
-    :cond_6
-    const/4 p0, 0x0
-
-    :goto_4
-    invoke-static {p0}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
+    return v0
 
     :pswitch_3
+    if-nez v1, :cond_6
+
+    goto :goto_3
+
+    :cond_6
+    const/4 v3, 0x0
+
+    :goto_3
+    invoke-static {v3}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
+
     return v0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
+        :pswitch_3
         :pswitch_2
-        :pswitch_3
-        :pswitch_3
+        :pswitch_2
         :pswitch_1
         :pswitch_1
         :pswitch_0
@@ -907,7 +909,7 @@
 
     if-gtz p0, :cond_0
 
-    return v1
+    goto :goto_0
 
     :cond_0
     return v0
@@ -931,7 +933,7 @@
 
     if-ge p0, p1, :cond_2
 
-    move v0, v1
+    goto :goto_0
 
     :cond_2
     return v0
@@ -943,26 +945,31 @@
 
     if-eqz p0, :cond_3
 
-    move v0, v1
+    goto :goto_0
 
     :cond_3
     return v0
 
+    :goto_0
     :pswitch_2
+    return v1
+
+    :pswitch_3
     invoke-static {p0}, Lcom/google/common/math/BigIntegerMath;->isPowerOfTwo(Ljava/math/BigInteger;)Z
 
     move-result p0
 
     invoke-static {p0}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
 
-    :pswitch_3
     return v1
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
+        :pswitch_3
         :pswitch_2
-        :pswitch_3
-        :pswitch_3
+        :pswitch_2
         :pswitch_1
         :pswitch_1
         :pswitch_0
@@ -974,6 +981,9 @@
 .method public static roundToDouble(Ljava/math/BigInteger;Ljava/math/RoundingMode;)D
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     sget-object v0, Lcom/google/common/math/BigIntegerMath$BigIntegerToDoubleRounder;->INSTANCE:Lcom/google/common/math/BigIntegerMath$BigIntegerToDoubleRounder;
@@ -988,6 +998,9 @@
 .method public static sqrt(Ljava/math/BigInteger;Ljava/math/RoundingMode;)Ljava/math/BigInteger;
     .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     const-string/jumbo v0, "x"
@@ -1052,17 +1065,16 @@
 
     if-ltz p0, :cond_1
 
-    goto :goto_0
+    return-object v0
 
     :cond_1
     sget-object p0, Ljava/math/BigInteger;->ONE:Ljava/math/BigInteger;
 
     invoke-virtual {v0, p0}, Ljava/math/BigInteger;->add(Ljava/math/BigInteger;)Ljava/math/BigInteger;
 
-    move-result-object v0
+    move-result-object p0
 
-    :goto_0
-    return-object v0
+    return-object p0
 
     :pswitch_1
     invoke-virtual {v0}, Ljava/math/BigInteger;->intValue()I
@@ -1087,19 +1099,21 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_1
+    return-object v0
 
     :cond_2
     sget-object p0, Ljava/math/BigInteger;->ONE:Ljava/math/BigInteger;
 
     invoke-virtual {v0, p0}, Ljava/math/BigInteger;->add(Ljava/math/BigInteger;)Ljava/math/BigInteger;
 
-    move-result-object v0
+    move-result-object p0
 
-    :goto_1
-    return-object v0
+    return-object p0
 
     :pswitch_2
+    return-object v0
+
+    :pswitch_3
     invoke-virtual {v0, v1}, Ljava/math/BigInteger;->pow(I)Ljava/math/BigInteger;
 
     move-result-object p1
@@ -1110,14 +1124,15 @@
 
     invoke-static {p0}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
 
-    :pswitch_3
     return-object v0
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
+        :pswitch_3
         :pswitch_2
-        :pswitch_3
-        :pswitch_3
+        :pswitch_2
         :pswitch_1
         :pswitch_1
         :pswitch_0
@@ -1129,6 +1144,9 @@
 .method private static sqrtApproxWithDoubles(Ljava/math/BigInteger;)Ljava/math/BigInteger;
     .locals 2
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     invoke-static {p0}, Lcom/google/common/math/DoubleUtils;->bigToDouble(Ljava/math/BigInteger;)D
@@ -1151,6 +1169,9 @@
 .method private static sqrtFloor(Ljava/math/BigInteger;)Ljava/math/BigInteger;
     .locals 4
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     sget-object v0, Ljava/math/RoundingMode;->FLOOR:Ljava/math/RoundingMode;

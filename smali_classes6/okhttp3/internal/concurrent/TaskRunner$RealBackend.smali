@@ -29,7 +29,7 @@
         "(Ljava/util/concurrent/ThreadFactory;)V",
         "Lokhttp3/internal/concurrent/TaskRunner;",
         "taskRunner",
-        "Lkf/A;",
+        "Lnf/x;",
         "beforeTask",
         "(Lokhttp3/internal/concurrent/TaskRunner;)V",
         "",
@@ -68,13 +68,13 @@
 .method public constructor <init>(Ljava/util/concurrent/ThreadFactory;)V
     .locals 9
 
-    const-string/jumbo v0, "threadFactory"
+    const-string v0, "threadFactory"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Ljava/util/concurrent/ThreadPoolExecutor;
+    new-instance v1, Ljava/util/concurrent/ThreadPoolExecutor;
 
     sget-object v6, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
 
@@ -88,13 +88,11 @@
 
     const-wide/16 v4, 0x3c
 
-    move-object v1, v0
-
     move-object v8, p1
 
     invoke-direct/range {v1 .. v8}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/ThreadFactory;)V
 
-    iput-object v0, p0, Lokhttp3/internal/concurrent/TaskRunner$RealBackend;->executor:Ljava/util/concurrent/ThreadPoolExecutor;
+    iput-object v1, p0, Lokhttp3/internal/concurrent/TaskRunner$RealBackend;->executor:Ljava/util/concurrent/ThreadPoolExecutor;
 
     return-void
 .end method
@@ -104,7 +102,7 @@
 .method public beforeTask(Lokhttp3/internal/concurrent/TaskRunner;)V
     .locals 0
 
-    const-string/jumbo p0, "taskRunner"
+    const-string p0, "taskRunner"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -114,7 +112,7 @@
 .method public coordinatorNotify(Lokhttp3/internal/concurrent/TaskRunner;)V
     .locals 0
 
-    const-string/jumbo p0, "taskRunner"
+    const-string p0, "taskRunner"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -131,7 +129,7 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "taskRunner"
+    const-string p0, "taskRunner"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -147,18 +145,23 @@
 
     cmp-long p0, v2, v4
 
-    if-gtz p0, :cond_0
+    if-gtz p0, :cond_1
 
     cmp-long p0, p2, v4
 
-    if-lez p0, :cond_1
+    if-lez p0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     long-to-int p0, v0
 
     invoke-virtual {p1, v2, v3, p0}, Ljava/lang/Object;->wait(JI)V
 
-    :cond_1
     return-void
 .end method
 

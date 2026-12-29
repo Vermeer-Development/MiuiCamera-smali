@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/room/RoomDatabaseKt;->startTransactionCoroutine(Landroidx/room/RoomDatabase;Lof/h;Lzf/p;Lof/e;)Ljava/lang/Object;
+    value = Landroidx/room/RoomDatabaseKt;->startTransactionCoroutine(Landroidx/room/RoomDatabase;Lrf/g;LCf/p;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -22,7 +22,7 @@
     }
     d2 = {
         "R",
-        "Lkf/A;",
+        "Lnf/x;",
         "run",
         "()V",
         "<anonymous>"
@@ -37,12 +37,12 @@
 
 
 # instance fields
-.field final synthetic $context:Lof/h;
+.field final synthetic $context:Lrf/g;
 
-.field final synthetic $continuation:LSg/i;
+.field final synthetic $continuation:LVg/h;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LSg/i<",
+            "LVg/h<",
             "TR;>;"
         }
     .end annotation
@@ -50,12 +50,12 @@
 
 .field final synthetic $this_startTransactionCoroutine:Landroidx/room/RoomDatabase;
 
-.field final synthetic $transactionBlock:Lzf/p;
+.field final synthetic $transactionBlock:LCf/p;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/p<",
-            "LSg/E;",
-            "Lof/e<",
+            "LCf/p<",
+            "LVg/E;",
+            "Lrf/e<",
             "-TR;>;",
             "Ljava/lang/Object;",
             ">;"
@@ -65,33 +65,33 @@
 
 
 # direct methods
-.method public constructor <init>(Lof/h;LSg/i;Landroidx/room/RoomDatabase;Lzf/p;)V
+.method public constructor <init>(Lrf/g;LVg/h;Landroidx/room/RoomDatabase;LCf/p;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/h;",
-            "LSg/i<",
+            "Lrf/g;",
+            "LVg/h<",
             "-TR;>;",
             "Landroidx/room/RoomDatabase;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
-            "LSg/E;",
+            "LVg/E;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TR;>;+",
             "Ljava/lang/Object;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$context:Lof/h;
+    iput-object p1, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$context:Lrf/g;
 
-    iput-object p2, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$continuation:LSg/i;
+    iput-object p2, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$continuation:LVg/h;
 
     iput-object p3, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$this_startTransactionCoroutine:Landroidx/room/RoomDatabase;
 
-    iput-object p4, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$transactionBlock:Lzf/p;
+    iput-object p4, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$transactionBlock:LCf/p;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -104,11 +104,11 @@
     .locals 6
 
     :try_start_0
-    iget-object v0, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$context:Lof/h;
+    iget-object v0, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$context:Lrf/g;
 
-    sget-object v1, Lof/f$a;->a:Lof/f$a;
+    sget-object v1, Lrf/f$a;->a:Lrf/f$a;
 
-    invoke-interface {v0, v1}, Lof/h;->minusKey(Lof/h$b;)Lof/h;
+    invoke-interface {v0, v1}, Lrf/g;->minusKey(Lrf/g$b;)Lrf/g;
 
     move-result-object v0
 
@@ -116,27 +116,26 @@
 
     iget-object v2, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$this_startTransactionCoroutine:Landroidx/room/RoomDatabase;
 
-    iget-object v3, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$continuation:LSg/i;
+    iget-object v3, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$continuation:LVg/h;
 
-    iget-object v4, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$transactionBlock:Lzf/p;
+    iget-object v4, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$transactionBlock:LCf/p;
 
     const/4 v5, 0x0
 
-    invoke-direct {v1, v2, v3, v4, v5}, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1$1;-><init>(Landroidx/room/RoomDatabase;LSg/i;Lzf/p;Lof/e;)V
+    invoke-direct {v1, v2, v3, v4, v5}, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1$1;-><init>(Landroidx/room/RoomDatabase;LVg/h;LCf/p;Lrf/e;)V
 
-    invoke-static {v0, v1}, LSg/f;->b(Lof/h;Lzf/p;)Ljava/lang/Object;
+    invoke-static {v0, v1}, LVg/e;->b(Lrf/g;LCf/p;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception v0
 
-    iget-object p0, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$continuation:LSg/i;
+    iget-object p0, p0, Landroidx/room/RoomDatabaseKt$startTransactionCoroutine$2$1;->$continuation:LVg/h;
 
-    invoke-interface {p0, v0}, LSg/i;->s(Ljava/lang/Throwable;)Z
+    invoke-interface {p0, v0}, LVg/h;->o(Ljava/lang/Throwable;)Z
 
-    :goto_0
     return-void
 .end method

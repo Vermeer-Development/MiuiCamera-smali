@@ -151,12 +151,11 @@
 
     sget p0, Lcom/google/android/material/transition/MaterialFade;->DEFAULT_THEMED_INCOMING_DURATION_ATTR:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     sget p0, Lcom/google/android/material/transition/MaterialFade;->DEFAULT_THEMED_OUTGOING_DURATION_ATTR:I
 
-    :goto_0
     return p0
 .end method
 
@@ -169,12 +168,11 @@
 
     sget p0, Lcom/google/android/material/transition/MaterialFade;->DEFAULT_THEMED_INCOMING_EASING_ATTR:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     sget p0, Lcom/google/android/material/transition/MaterialFade;->DEFAULT_THEMED_OUTGOING_EASING_ATTR:I
 
-    :goto_0
     return p0
 .end method
 

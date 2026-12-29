@@ -1,14 +1,14 @@
 .class final Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/google/firebase/sessions/settings/SettingsCacheImpl;->removeConfigs$com_google_firebase_firebase_sessions(Lof/e;)Ljava/lang/Object;
+    value = Lcom/google/firebase/sessions/settings/SettingsCacheImpl;->removeConfigs$com_google_firebase_firebase_sessions(Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,10 +18,10 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/p<",
+        "Ltf/i;",
+        "LCf/p<",
         "Lcom/google/firebase/sessions/settings/SessionConfigs;",
-        "Lof/e<",
+        "Lrf/e<",
         "-",
         "Lcom/google/firebase/sessions/settings/SessionConfigs;",
         ">;",
@@ -48,7 +48,7 @@
     xi = 0x30
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "com.google.firebase.sessions.settings.SettingsCacheImpl$removeConfigs$2"
     f = "SettingsCache.kt"
     l = {}
@@ -61,12 +61,12 @@
 
 
 # direct methods
-.method public constructor <init>(Lof/e;)V
+.method public constructor <init>(Lrf/e;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;",
             ">;)V"
@@ -75,41 +75,41 @@
 
     const/4 v0, 0x2
 
-    invoke-direct {p0, v0, p1}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, v0, p1}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lof/e;)Lof/e;
+.method public final create(Ljava/lang/Object;Lrf/e;)Lrf/e;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lof/e<",
+            "Lrf/e<",
             "*>;)",
-            "Lof/e<",
-            "Lkf/A;",
+            "Lrf/e<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 
     new-instance p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;
 
-    invoke-direct {p0, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;-><init>(Lof/e;)V
+    invoke-direct {p0, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;-><init>(Lrf/e;)V
 
     return-object p0
 .end method
 
-.method public final invoke(Lcom/google/firebase/sessions/settings/SessionConfigs;Lof/e;)Ljava/lang/Object;
+.method public final invoke(Lcom/google/firebase/sessions/settings/SessionConfigs;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
             ">;)",
@@ -118,13 +118,13 @@
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;->create(Ljava/lang/Object;Lof/e;)Lof/e;
+    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;->create(Ljava/lang/Object;Lrf/e;)Lrf/e;
 
     move-result-object p0
 
     check-cast p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -139,9 +139,9 @@
     .line 2
     check-cast p1, Lcom/google/firebase/sessions/settings/SessionConfigs;
 
-    check-cast p2, Lof/e;
+    check-cast p2, Lrf/e;
 
-    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;->invoke(Lcom/google/firebase/sessions/settings/SessionConfigs;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;->invoke(Lcom/google/firebase/sessions/settings/SessionConfigs;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -151,13 +151,13 @@
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget p0, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl$removeConfigs$2;->label:I
 
     if-nez p0, :cond_0
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     sget-object p0, Lcom/google/firebase/sessions/settings/SessionConfigsSerializer;->INSTANCE:Lcom/google/firebase/sessions/settings/SessionConfigsSerializer;
 

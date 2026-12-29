@@ -43,9 +43,9 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object v0, Lra/a;->a:Lkf/n;
+    sget-object v0, Lta/a;->a:Lnf/l;
 
-    invoke-virtual {v0}, Lkf/n;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, Lnf/l;->getValue()Ljava/lang/Object;
 
     move-result-object v0
 
@@ -66,9 +66,9 @@
 
     move-result-object v1
 
-    check-cast v1, Lra/c;
+    check-cast v1, Lta/c;
 
-    invoke-interface {v1, p1, p2, p3}, Lra/c;->call(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
+    invoke-interface {v1, p1, p2, p3}, Lta/c;->call(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
 
     move-result-object v1
 
@@ -155,7 +155,7 @@
 
     if-eqz v0, :cond_1
 
-    sget-object v2, Lra/a;->a:Lkf/n;
+    sget-object v2, Lta/a;->a:Lnf/l;
 
     const-string v2, "AppDistributor"
 
@@ -202,7 +202,7 @@
 
     if-eqz v3, :cond_0
 
-    invoke-static {v0, v3, p0}, Lra/a;->a(Landroid/content/Context;Landroid/os/Bundle;Lcom/xiaomi/camera/distribution/DistributionProvider;)V
+    invoke-static {v0, v3, p0}, Lta/a;->a(Landroid/content/Context;Landroid/os/Bundle;Lcom/xiaomi/camera/distribution/DistributionProvider;)V
 
     :cond_0
     const-string p0, "discoverAndInitialize: X"
@@ -216,18 +216,13 @@
 
     invoke-static {}, Landroidx/tracing/Trace;->endSection()V
 
-    goto :goto_1
-
-    :catchall_0
-    move-exception p0
-
     goto :goto_0
 
     :catch_0
     move-exception p0
 
     :try_start_1
-    new-instance v0, Lra/b;
+    new-instance v0, Lta/b;
 
     invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
 
@@ -235,7 +230,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    :goto_0
+    :catchall_0
+    move-exception p0
+
     invoke-static {}, Landroidx/tracing/Trace;->endSection()V
 
     throw p0
@@ -249,13 +246,13 @@
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
+    :goto_0
     const/4 p0, 0x1
 
     return p0
 
     :cond_2
-    new-instance p0, Lra/b;
+    new-instance p0, Lta/b;
 
     const-string v0, "Context cannot be null"
 

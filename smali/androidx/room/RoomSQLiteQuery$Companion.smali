@@ -33,7 +33,7 @@
         "argumentCount",
         "acquire",
         "(Ljava/lang/String;I)Landroidx/room/RoomSQLiteQuery;",
-        "Lkf/A;",
+        "Lnf/x;",
         "prunePoolLocked$room_runtime_release",
         "prunePoolLocked",
         "POOL_LIMIT",
@@ -156,7 +156,7 @@
 
     :cond_0
     :try_start_1
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 

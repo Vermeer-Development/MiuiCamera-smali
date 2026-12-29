@@ -65,11 +65,11 @@
     iput p5, p2, Lmiuix/preference/PreferenceFragment$c;->i:I
 
     :cond_1
-    iget-object p2, p0, Lmiuix/preference/PreferenceFragment;->k:LUh/b;
+    iget-object p2, p0, Lmiuix/preference/PreferenceFragment;->k:LYh/b;
 
     if-eqz p2, :cond_3
 
-    invoke-virtual {p0, p1, p2, p4, p5}, Lmiuix/preference/PreferenceFragment;->ib(Landroid/content/Context;LUh/b;II)Z
+    invoke-virtual {p0, p1, p2, p4, p5}, Lmiuix/preference/PreferenceFragment;->Jb(Landroid/content/Context;LYh/b;II)Z
 
     move-result p1
 
@@ -83,18 +83,18 @@
 
     if-eqz p2, :cond_3
 
-    iget-object p0, p0, Lmiuix/preference/PreferenceFragment;->e:LJi/l;
+    iget-object p0, p0, Lmiuix/preference/PreferenceFragment;->e:LNi/l;
 
     if-eqz p0, :cond_2
 
-    invoke-virtual {p0, p1}, LJi/l;->ic(I)V
+    invoke-virtual {p0, p1}, LNi/l;->lc(I)V
 
     :cond_2
-    new-instance p0, LG1/c;
+    new-instance p0, LC/g1;
 
-    const/4 p1, 0x3
+    const/16 p1, 0x9
 
-    invoke-direct {p0, p2, p1}, LG1/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p0, p2, p1}, LC/g1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 

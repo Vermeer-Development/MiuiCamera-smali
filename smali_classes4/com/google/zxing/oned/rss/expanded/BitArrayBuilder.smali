@@ -34,7 +34,7 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v2, p0}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, p0}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v3
 

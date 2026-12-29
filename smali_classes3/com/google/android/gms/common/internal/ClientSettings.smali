@@ -16,9 +16,6 @@
 
 # instance fields
 .field private final zaa:Landroid/accounts/Account;
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
-.end field
 
 .field private final zab:Ljava/util/Set;
 
@@ -29,9 +26,6 @@
 .field private final zae:I
 
 .field private final zaf:Landroid/view/View;
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
-.end field
 
 .field private final zag:Ljava/lang/String;
 
@@ -57,20 +51,12 @@
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
-    .param p5    # Landroid/view/View;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
     .param p6    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
     .param p7    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p8    # Lcom/google/android/gms/signin/SignInOptions;
-        .annotation runtime Ljavax/annotation/Nullable;
         .end annotation
     .end param
     .annotation build Lcom/google/android/gms/common/annotation/KeepForSdk;
@@ -124,20 +110,12 @@
 
 .method public constructor <init>(Landroid/accounts/Account;Ljava/util/Set;Ljava/util/Map;ILandroid/view/View;Ljava/lang/String;Ljava/lang/String;Lcom/google/android/gms/signin/SignInOptions;Z)V
     .locals 0
-    .param p1    # Landroid/accounts/Account;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
     .param p2    # Ljava/util/Set;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
     .param p3    # Ljava/util/Map;
         .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p5    # Landroid/view/View;
-        .annotation runtime Ljavax/annotation/Nullable;
         .end annotation
     .end param
     .param p6    # Ljava/lang/String;
@@ -148,10 +126,6 @@
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
-    .param p8    # Lcom/google/android/gms/signin/SignInOptions;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
 
     .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -160,9 +134,7 @@
 
     if-nez p2, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     goto :goto_0
 
@@ -177,9 +149,7 @@
     if-nez p3, :cond_1
 
     .line 3
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p3
+    sget-object p3, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     :cond_1
     iput-object p3, p0, Lcom/google/android/gms/common/internal/ClientSettings;->zad:Ljava/util/Map;

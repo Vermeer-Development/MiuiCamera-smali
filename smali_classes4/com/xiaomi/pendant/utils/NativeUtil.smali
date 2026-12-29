@@ -19,7 +19,7 @@
         "",
         "x",
         "y",
-        "Lkf/A;",
+        "Lnf/x;",
         "copyBitmap",
         "(Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;II)V",
         "pendant_release"

@@ -15,39 +15,39 @@
 
 
 # static fields
-.field public static final common_google_play_services_enable_button:I = 0x7f1404de
+.field public static final common_google_play_services_enable_button:I = 0x7f140525
 
-.field public static final common_google_play_services_enable_text:I = 0x7f1404df
+.field public static final common_google_play_services_enable_text:I = 0x7f140526
 
-.field public static final common_google_play_services_enable_title:I = 0x7f1404e0
+.field public static final common_google_play_services_enable_title:I = 0x7f140527
 
-.field public static final common_google_play_services_install_button:I = 0x7f1404e1
+.field public static final common_google_play_services_install_button:I = 0x7f140528
 
-.field public static final common_google_play_services_install_text:I = 0x7f1404e2
+.field public static final common_google_play_services_install_text:I = 0x7f140529
 
-.field public static final common_google_play_services_install_title:I = 0x7f1404e3
+.field public static final common_google_play_services_install_title:I = 0x7f14052a
 
-.field public static final common_google_play_services_notification_channel_name:I = 0x7f1404e4
+.field public static final common_google_play_services_notification_channel_name:I = 0x7f14052b
 
-.field public static final common_google_play_services_notification_ticker:I = 0x7f1404e5
+.field public static final common_google_play_services_notification_ticker:I = 0x7f14052c
 
-.field public static final common_google_play_services_unsupported_text:I = 0x7f1404e7
+.field public static final common_google_play_services_unsupported_text:I = 0x7f14052e
 
-.field public static final common_google_play_services_update_button:I = 0x7f1404e8
+.field public static final common_google_play_services_update_button:I = 0x7f14052f
 
-.field public static final common_google_play_services_update_text:I = 0x7f1404e9
+.field public static final common_google_play_services_update_text:I = 0x7f140530
 
-.field public static final common_google_play_services_update_title:I = 0x7f1404ea
+.field public static final common_google_play_services_update_title:I = 0x7f140531
 
-.field public static final common_google_play_services_updating_text:I = 0x7f1404eb
+.field public static final common_google_play_services_updating_text:I = 0x7f140532
 
-.field public static final common_google_play_services_wear_update_text:I = 0x7f1404ec
+.field public static final common_google_play_services_wear_update_text:I = 0x7f140533
 
-.field public static final common_open_on_phone:I = 0x7f1404ed
+.field public static final common_open_on_phone:I = 0x7f140534
 
-.field public static final common_signin_button_text:I = 0x7f1404ee
+.field public static final common_signin_button_text:I = 0x7f140535
 
-.field public static final common_signin_button_text_long:I = 0x7f1404ef
+.field public static final common_signin_button_text_long:I = 0x7f140536
 
 
 # direct methods

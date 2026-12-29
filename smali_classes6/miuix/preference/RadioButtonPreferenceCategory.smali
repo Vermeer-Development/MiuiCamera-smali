@@ -25,7 +25,7 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 1
 
-    sget v0, LJi/t;->preferenceCategoryRadioStyle:I
+    sget v0, LNi/t;->preferenceCategoryRadioStyle:I
 
     invoke-direct {p0, p1, p2, v0}, Landroidx/preference/PreferenceCategory;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
@@ -39,13 +39,13 @@
 
     iput-object v0, p0, Lmiuix/preference/RadioButtonPreferenceCategory;->c:Lmiuix/preference/RadioButtonPreferenceCategory$a;
 
-    sget-object v0, LJi/B;->RadioButtonPreferenceCategory:[I
+    sget-object v0, LNi/B;->RadioButtonPreferenceCategory:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, LJi/B;->RadioButtonPreferenceCategory_toCardGroup:I
+    sget p2, LNi/B;->RadioButtonPreferenceCategory_toCardGroup:I
 
     const/4 v0, 0x0
 
@@ -60,7 +60,7 @@
     return-void
 .end method
 
-.method public static h(Landroidx/preference/Preference;)Lmiuix/preference/RadioButtonPreferenceCategory$d;
+.method public static g(Landroidx/preference/Preference;)Lmiuix/preference/RadioButtonPreferenceCategory$d;
     .locals 1
 
     instance-of v0, p0, Lmiuix/preference/RadioButtonPreference;
@@ -126,7 +126,7 @@
 .method public final addPreference(Landroidx/preference/Preference;)Z
     .locals 2
 
-    invoke-static {p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->h(Landroidx/preference/Preference;)Lmiuix/preference/RadioButtonPreferenceCategory$d;
+    invoke-static {p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->g(Landroidx/preference/Preference;)Lmiuix/preference/RadioButtonPreferenceCategory$d;
 
     move-result-object v0
 
@@ -155,7 +155,7 @@
 
     iput-object v0, p0, Lmiuix/preference/RadioButtonPreferenceCategory;->a:Lmiuix/preference/RadioButtonPreferenceCategory$d;
 
-    goto :goto_0
+    return p1
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -167,11 +167,10 @@
     throw p0
 
     :cond_2
-    :goto_0
     return p1
 .end method
 
-.method public final i(Lmiuix/preference/RadioButtonPreferenceCategory$d;)V
+.method public final h(Lmiuix/preference/RadioButtonPreferenceCategory$d;)V
     .locals 4
 
     iget-object v0, p1, Lmiuix/preference/RadioButtonPreferenceCategory$d;->a:Landroidx/preference/Preference;
@@ -266,7 +265,7 @@
 .method public final removePreference(Landroidx/preference/Preference;)Z
     .locals 3
 
-    invoke-static {p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->h(Landroidx/preference/Preference;)Lmiuix/preference/RadioButtonPreferenceCategory$d;
+    invoke-static {p1}, Lmiuix/preference/RadioButtonPreferenceCategory;->g(Landroidx/preference/Preference;)Lmiuix/preference/RadioButtonPreferenceCategory$d;
 
     move-result-object v0
 

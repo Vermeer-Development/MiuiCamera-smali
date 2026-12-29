@@ -160,7 +160,7 @@
 
     if-eqz v2, :cond_0
 
-    new-instance v2, Lcom/google/android/exoplayer2/audio/Sonic;
+    new-instance v3, Lcom/google/android/exoplayer2/audio/Sonic;
 
     iget v4, v0, Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;->sampleRate:I
 
@@ -172,11 +172,9 @@
 
     iget v8, v1, Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;->sampleRate:I
 
-    move-object v3, v2
-
     invoke-direct/range {v3 .. v8}, Lcom/google/android/exoplayer2/audio/Sonic;-><init>(IIFFI)V
 
-    iput-object v2, p0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->sonic:Lcom/google/android/exoplayer2/audio/Sonic;
+    iput-object v3, p0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->sonic:Lcom/google/android/exoplayer2/audio/Sonic;
 
     goto :goto_0
 
@@ -207,90 +205,91 @@
 .end method
 
 .method public getMediaDuration(J)J
-    .locals 15
+    .locals 10
 
-    move-object v0, p0
+    iget-wide v0, p0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->outputBytes:J
 
-    iget-wide v1, v0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->outputBytes:J
+    const-wide/16 v2, 0x400
 
-    const-wide/16 v3, 0x400
+    cmp-long v0, v0, v2
 
-    cmp-long v1, v1, v3
+    if-ltz v0, :cond_1
 
-    if-ltz v1, :cond_1
+    iget-wide v0, p0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->inputBytes:J
 
-    iget-wide v1, v0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->inputBytes:J
+    iget-object v2, p0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->sonic:Lcom/google/android/exoplayer2/audio/Sonic;
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->sonic:Lcom/google/android/exoplayer2/audio/Sonic;
+    invoke-static {v2}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-static {v3}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v2
 
-    move-result-object v3
+    check-cast v2, Lcom/google/android/exoplayer2/audio/Sonic;
 
-    check-cast v3, Lcom/google/android/exoplayer2/audio/Sonic;
+    invoke-virtual {v2}, Lcom/google/android/exoplayer2/audio/Sonic;->getPendingInputBytes()I
 
-    invoke-virtual {v3}, Lcom/google/android/exoplayer2/audio/Sonic;->getPendingInputBytes()I
-
-    move-result v3
-
-    int-to-long v3, v3
-
-    sub-long v7, v1, v3
-
-    iget-object v1, v0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->outputAudioFormat:Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;
-
-    iget v1, v1, Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;->sampleRate:I
-
-    iget-object v2, v0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->inputAudioFormat:Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;
-
-    iget v2, v2, Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;->sampleRate:I
-
-    if-ne v1, v2, :cond_0
-
-    iget-wide v9, v0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->outputBytes:J
-
-    move-wide/from16 v5, p1
-
-    invoke-static/range {v5 .. v10}, Lcom/google/android/exoplayer2/util/Util;->scaleLargeTimestamp(JJJ)J
-
-    move-result-wide v0
-
-    goto :goto_0
-
-    :cond_0
-    int-to-long v3, v1
-
-    mul-long v11, v7, v3
-
-    iget-wide v0, v0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->outputBytes:J
+    move-result v2
 
     int-to-long v2, v2
 
-    mul-long v13, v0, v2
+    sub-long v6, v0, v2
 
-    move-wide/from16 v9, p1
+    iget-object v0, p0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->outputAudioFormat:Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;
 
-    invoke-static/range {v9 .. v14}, Lcom/google/android/exoplayer2/util/Util;->scaleLargeTimestamp(JJJ)J
+    iget v0, v0, Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;->sampleRate:I
 
-    move-result-wide v0
+    iget-object v1, p0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->inputAudioFormat:Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;
 
-    :goto_0
-    return-wide v0
+    iget v1, v1, Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;->sampleRate:I
+
+    if-ne v0, v1, :cond_0
+
+    iget-wide v8, p0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->outputBytes:J
+
+    move-wide v4, p1
+
+    invoke-static/range {v4 .. v9}, Lcom/google/android/exoplayer2/util/Util;->scaleLargeTimestamp(JJJ)J
+
+    move-result-wide p0
+
+    return-wide p0
+
+    :cond_0
+    move-wide v4, p1
+
+    int-to-long p1, v0
+
+    mul-long v2, v6, p1
+
+    iget-wide p0, p0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->outputBytes:J
+
+    int-to-long v0, v1
+
+    mul-long/2addr p0, v0
+
+    move-wide v0, v4
+
+    move-wide v4, p0
+
+    invoke-static/range {v0 .. v5}, Lcom/google/android/exoplayer2/util/Util;->scaleLargeTimestamp(JJJ)J
+
+    move-result-wide p0
+
+    return-wide p0
 
     :cond_1
-    iget v0, v0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->speed:F
+    move-wide v4, p1
 
-    float-to-double v0, v0
+    iget p0, p0, Lcom/google/android/exoplayer2/audio/SonicAudioProcessor;->speed:F
 
-    move-wide/from16 v2, p1
+    float-to-double p0, p0
 
-    long-to-double v2, v2
+    long-to-double v0, v4
 
-    mul-double/2addr v0, v2
+    mul-double/2addr p0, v0
 
-    double-to-long v0, v0
+    double-to-long p0, p0
 
-    return-wide v0
+    return-wide p0
 .end method
 
 .method public getOutput()Ljava/nio/ByteBuffer;
@@ -428,12 +427,11 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -457,12 +455,11 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

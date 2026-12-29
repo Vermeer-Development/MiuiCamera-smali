@@ -1,294 +1,175 @@
-.class public final LSe/a;
+.class public LSe/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # instance fields
-.field public final a:Landroid/content/Context;
+.field public a:LSe/b;
 
-.field public final b:LPe/h;
-
-.field public c:LYe/a;
-
-.field public d:LYe/a;
-
-.field public e:LQe/b;
-
-.field public f:LUe/h;
-
-.field public g:LPe/i;
-
-.field public final h:Landroid/graphics/Rect;
-
-.field public i:Landroid/util/Size;
-
-.field public final j:Ljava/util/HashMap;
+.field public b:LSe/b;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Landroid/os/Handler;)V
-    .locals 2
+.method public constructor <init>(II)V
+    .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, LPe/h;
+    new-instance v0, LSe/b;
 
-    invoke-direct {v0}, LPe/h;-><init>()V
+    invoke-direct {v0, p1, p2}, LSe/b;-><init>(II)V
 
-    iput-object v0, p0, LSe/a;->b:LPe/h;
+    iput-object v0, p0, LSe/a;->a:LSe/b;
 
-    sget-object v0, LPe/i;->a:LPe/i;
+    new-instance v0, LSe/b;
 
-    iput-object v0, p0, LSe/a;->g:LPe/i;
+    invoke-direct {v0, p1, p2}, LSe/b;-><init>(II)V
 
-    new-instance v0, Landroid/graphics/Rect;
+    iput-object v0, p0, LSe/a;->b:LSe/b;
 
-    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+    const-string p0, "DoubleBuffer"
 
-    iput-object v0, p0, LSe/a;->h:Landroid/graphics/Rect;
+    const-string p1, "New DoubleBuffer"
 
-    new-instance v0, Ljava/util/HashMap;
+    invoke-static {p0, p1}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    const/16 v1, 0x10
-
-    invoke-direct {v0, v1}, Ljava/util/HashMap;-><init>(I)V
-
-    iput-object v0, p0, LSe/a;->j:Ljava/util/HashMap;
-
-    const-string v0, "CoverRenderEngine"
-
-    const-string v1, "New CoverRenderEngine instance"
-
-    invoke-static {v0, v1}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
-
-    iput-object p1, p0, LSe/a;->a:Landroid/content/Context;
-
-    new-instance p1, LA3/L0;
-
-    const/4 v1, 0x5
-
-    invoke-direct {p1, p0, v1}, LA3/L0;-><init>(Ljava/lang/Object;I)V
-
-    if-nez p2, :cond_0
-
-    const-string p0, "postToGL: GL handler released!"
-
-    invoke-static {v0, p0}, Lcom/xiaomi/renderengine/log/LogRE;->w(Ljava/lang/String;Ljava/lang/String;)V
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {p2, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    :goto_0
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(LTe/b;)V
-    .locals 18
+.method public a()I
+    .locals 0
 
-    move-object/from16 v0, p0
+    iget-object p0, p0, LSe/a;->a:LSe/b;
 
-    move-object/from16 v1, p1
+    invoke-virtual {p0}, LSe/b;->b()I
 
-    const/4 v2, 0x0
+    move-result p0
 
-    invoke-static {v2}, Lcom/xiaomi/gl/MIGL;->glBindFramebuffer(I)V
+    return p0
+.end method
 
-    iget-boolean v3, v1, LTe/b;->h:Z
+.method public b()I
+    .locals 0
 
-    if-eqz v3, :cond_3
+    iget-object p0, p0, LSe/a;->a:LSe/b;
 
-    iget v2, v1, LTe/b;->a:I
+    invoke-virtual {p0}, LSe/b;->d()I
 
-    iget-object v3, v1, LTe/b;->u:LTe/c;
+    move-result p0
 
-    iget-object v4, v0, LSe/a;->j:Ljava/util/HashMap;
+    return p0
+.end method
 
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+.method public c()V
+    .locals 2
 
-    move-result-object v5
+    iget-object v0, p0, LSe/a;->a:LSe/b;
 
-    invoke-virtual {v4, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    const/4 v1, 0x0
 
-    move-result-object v5
+    if-eqz v0, :cond_0
 
-    check-cast v5, Laf/i;
+    invoke-virtual {v0}, LSe/b;->e()V
 
-    if-nez v5, :cond_0
+    iput-object v1, p0, LSe/a;->a:LSe/b;
 
-    new-instance v5, Laf/i;
+    :cond_0
+    iget-object v0, p0, LSe/a;->b:LSe/b;
 
-    invoke-direct {v5}, Laf/i;-><init>()V
+    if-eqz v0, :cond_1
 
-    iget-object v6, v0, LSe/a;->a:Landroid/content/Context;
+    invoke-virtual {v0}, LSe/b;->e()V
 
-    iput-object v6, v5, Laf/g;->d:Landroid/content/Context;
+    iput-object v1, p0, LSe/a;->b:LSe/b;
 
-    const/4 v6, 0x0
+    :cond_1
+    const-string p0, "DoubleBuffer"
 
-    invoke-virtual {v5, v6}, Laf/g;->b(LPe/g;)V
+    const-string v0, "Release DoubleBuffer"
 
-    iput-object v3, v5, Laf/g;->G:LTe/c;
+    invoke-static {p0, v0}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    return-void
+.end method
 
-    move-result-object v6
+.method public d()V
+    .locals 2
 
-    invoke-virtual {v4, v6, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object v0, p0, LSe/a;->a:LSe/b;
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    iget-object v1, p0, LSe/a;->b:LSe/b;
 
-    const-string v7, "add id: "
+    iput-object v1, p0, LSe/a;->a:LSe/b;
 
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iput-object v0, p0, LSe/a;->b:LSe/b;
 
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    return-void
+.end method
 
-    const-string v2, " to map, size:"
+.method public toString()Ljava/lang/String;
+    .locals 8
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
 
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    invoke-virtual {v4}, Ljava/util/HashMap;->size()I
+    iget-object v0, p0, LSe/a;->a:LSe/b;
+
+    invoke-virtual {v0}, LSe/b;->a()I
+
+    move-result v0
+
+    iget-object v1, p0, LSe/a;->a:LSe/b;
+
+    invoke-virtual {v1}, LSe/b;->c()I
+
+    move-result v1
+
+    iget-object v2, p0, LSe/a;->b:LSe/b;
+
+    invoke-virtual {v2}, LSe/b;->a()I
 
     move-result v2
 
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    iget-object v3, p0, LSe/a;->b:LSe/b;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    const-string v4, "CoverRenderEngine"
-
-    invoke-static {v4, v2}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
-
-    :cond_0
-    if-eqz v3, :cond_1
-
-    iget-boolean v2, v3, LTe/c;->l:Z
-
-    if-eqz v2, :cond_1
-
-    iput-object v3, v5, Laf/g;->G:LTe/c;
-
-    :cond_1
-    iget-object v2, v0, LSe/a;->b:LPe/h;
-
-    iget v3, v1, LTe/b;->s:I
-
-    iget v4, v1, LTe/b;->t:I
-
-    iget-object v6, v0, LSe/a;->i:Landroid/util/Size;
-
-    if-nez v6, :cond_2
-
-    new-instance v6, Landroid/util/Size;
-
-    invoke-direct {v6, v3, v4}, Landroid/util/Size;-><init>(II)V
-
-    iput-object v6, v0, LSe/a;->i:Landroid/util/Size;
-
-    :cond_2
-    iget-object v3, v0, LSe/a;->i:Landroid/util/Size;
-
-    iput-object v3, v2, LPe/h;->g:Landroid/util/Size;
-
-    iget-boolean v3, v1, LTe/b;->c:Z
-
-    iput-boolean v3, v5, Laf/g;->Q:Z
-
-    iget-object v8, v1, LTe/b;->k:LUe/a;
-
-    iget-object v9, v0, LSe/a;->e:LQe/b;
-
-    iget-object v11, v1, LTe/b;->l:LUe/a;
-
-    iget-object v3, v9, LQe/b;->d:Landroid/util/Size;
-
-    invoke-virtual {v3}, Landroid/util/Size;->getWidth()I
-
-    move-result v12
-
-    iget-object v3, v0, LSe/a;->e:LQe/b;
-
-    iget-object v3, v3, LQe/b;->d:Landroid/util/Size;
-
-    invoke-virtual {v3}, Landroid/util/Size;->getHeight()I
-
-    move-result v13
-
-    sget-object v14, LRe/a;->a:LRe/a;
-
-    iget-object v15, v1, LTe/b;->m:[F
-
-    iget-object v0, v0, LSe/a;->f:LUe/h;
-
-    const/4 v10, 0x0
-
-    const/16 v17, 0x0
-
-    const/4 v7, 0x0
-
-    move-object v6, v2
-
-    move-object/from16 v16, v0
-
-    invoke-virtual/range {v6 .. v17}, LPe/h;->b(Lcf/b;LUe/a;LQe/b;LQe/b;LUe/a;IILRe/a;[FLUe/h;Z)V
-
-    invoke-virtual {v5, v2}, Laf/g;->e(LPe/h;)I
-
-    goto :goto_0
-
-    :cond_3
-    iget-object v3, v0, LSe/a;->e:LQe/b;
-
-    iget-object v3, v3, LQe/b;->d:Landroid/util/Size;
-
-    invoke-virtual {v3}, Landroid/util/Size;->getWidth()I
+    invoke-virtual {v3}, LSe/b;->c()I
 
     move-result v3
 
-    iget-object v4, v0, LSe/a;->e:LQe/b;
-
-    iget-object v4, v4, LQe/b;->d:Landroid/util/Size;
-
-    invoke-virtual {v4}, Landroid/util/Size;->getHeight()I
+    invoke-virtual {p0}, LSe/a;->b()I
 
     move-result v4
 
-    iget-object v5, v0, LSe/a;->h:Landroid/graphics/Rect;
+    invoke-virtual {p0}, LSe/a;->a()I
 
-    invoke-virtual {v5, v2, v2, v3, v4}, Landroid/graphics/Rect;->set(IIII)V
+    move-result p0
 
-    iget-object v6, v0, LSe/a;->d:LYe/a;
+    const-string v5, "DoubleBuffer: fboIn("
 
-    iget-object v3, v0, LSe/a;->e:LQe/b;
+    const-string v6, ") texIn("
 
-    iget-object v3, v3, LQe/b;->b:[I
+    const-string v7, ") fboOut("
 
-    aget v7, v3, v2
+    invoke-static {v0, v1, v5, v6, v7}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v8, v1, LTe/b;->k:LUe/a;
+    move-result-object v0
 
-    iget-object v10, v1, LTe/b;->l:LUe/a;
+    const-string v1, ") texOut("
 
-    iget v11, v1, LTe/b;->s:I
+    const-string v5, ") width("
 
-    iget v12, v1, LTe/b;->t:I
+    invoke-static {v0, v2, v1, v3, v5}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
-    iget-object v13, v1, LTe/b;->m:[F
+    const-string v1, ") height("
 
-    iget-object v15, v0, LSe/a;->f:LUe/h;
+    const-string v2, ")"
 
-    const/4 v9, 0x0
+    invoke-static {v0, v4, v1, p0, v2}, LC/S1;->f(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
-    iget-object v14, v0, LSe/a;->h:Landroid/graphics/Rect;
+    move-result-object p0
 
-    invoke-virtual/range {v6 .. v15}, LYe/a;->a(ILUe/a;ILUe/a;II[FLandroid/graphics/Rect;LUe/h;)V
-
-    :goto_0
-    return-void
+    return-object p0
 .end method

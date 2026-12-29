@@ -412,7 +412,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p1, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
@@ -487,6 +487,7 @@
     invoke-virtual {p1, p0}, Landroid/graphics/drawable/Drawable;->setState([I)Z
 
     :cond_4
+    :goto_0
     return-void
 .end method
 
@@ -507,15 +508,21 @@
 
     move-result v0
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     invoke-direct {p0}, Lcom/google/android/material/chip/ChipDrawable;->showsCheckedIcon()Z
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iget v0, p0, Lcom/google/android/material/chip/ChipDrawable;->chipStartPadding:F
 
     iget v1, p0, Lcom/google/android/material/chip/ChipDrawable;->iconStartPadding:F
@@ -530,7 +537,7 @@
 
     move-result v2
 
-    if-nez v2, :cond_1
+    if-nez v2, :cond_2
 
     iget v2, p1, Landroid/graphics/Rect;->left:I
 
@@ -544,9 +551,9 @@
 
     iput v2, p2, Landroid/graphics/RectF;->right:F
 
-    goto :goto_0
+    goto :goto_1
 
-    :cond_1
+    :cond_2
     iget v2, p1, Landroid/graphics/Rect;->right:I
 
     int-to-float v2, v2
@@ -559,7 +566,7 @@
 
     iput v2, p2, Landroid/graphics/RectF;->left:F
 
-    :goto_0
+    :goto_1
     invoke-direct {p0}, Lcom/google/android/material/chip/ChipDrawable;->getCurrentChipIconHeight()F
 
     move-result p0
@@ -580,7 +587,6 @@
 
     iput p1, p2, Landroid/graphics/RectF;->bottom:F
 
-    :cond_2
     return-void
 .end method
 
@@ -635,7 +641,7 @@
 
     iput p0, p2, Landroid/graphics/RectF;->right:F
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget p0, p1, Landroid/graphics/Rect;->left:I
@@ -647,7 +653,6 @@
     iput p0, p2, Landroid/graphics/RectF;->left:F
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -965,12 +970,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1519,7 +1523,7 @@
 
     invoke-virtual {p1, p2, v0, v1, p0}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroid/graphics/RectF;
@@ -1540,7 +1544,6 @@
 
     invoke-super {p0, p1, p2, v0, v1}, Lcom/google/android/material/shape/MaterialShapeDrawable;->drawShape(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/Path;Landroid/graphics/RectF;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1623,63 +1626,68 @@
 
     invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
+    goto :goto_0
+
     :cond_2
+    move-object v3, p1
+
+    :goto_0
     invoke-direct {p0}, Lcom/google/android/material/chip/ChipDrawable;->showsCloseIcon()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_3
+
+    iget-object p1, p0, Lcom/google/android/material/chip/ChipDrawable;->rectF:Landroid/graphics/RectF;
+
+    invoke-direct {p0, p2, p1}, Lcom/google/android/material/chip/ChipDrawable;->calculateCloseIconBounds(Landroid/graphics/Rect;Landroid/graphics/RectF;)V
+
+    iget-object p1, p0, Lcom/google/android/material/chip/ChipDrawable;->rectF:Landroid/graphics/RectF;
+
+    iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->debugPaint:Landroid/graphics/Paint;
+
+    invoke-virtual {v3, p1, v0}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+
+    :cond_3
+    iget-object p1, p0, Lcom/google/android/material/chip/ChipDrawable;->debugPaint:Landroid/graphics/Paint;
+
+    const/high16 v0, -0x10000
+
+    invoke-static {v0, v2}, Landroidx/core/graphics/ColorUtils;->setAlphaComponent(II)I
 
     move-result v0
 
-    if-eqz v0, :cond_3
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->rectF:Landroid/graphics/RectF;
+    iget-object p1, p0, Lcom/google/android/material/chip/ChipDrawable;->rectF:Landroid/graphics/RectF;
 
-    invoke-direct {p0, p2, v0}, Lcom/google/android/material/chip/ChipDrawable;->calculateCloseIconBounds(Landroid/graphics/Rect;Landroid/graphics/RectF;)V
+    invoke-direct {p0, p2, p1}, Lcom/google/android/material/chip/ChipDrawable;->calculateChipTouchBounds(Landroid/graphics/Rect;Landroid/graphics/RectF;)V
 
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->rectF:Landroid/graphics/RectF;
-
-    iget-object v1, p0, Lcom/google/android/material/chip/ChipDrawable;->debugPaint:Landroid/graphics/Paint;
-
-    invoke-virtual {p1, v0, v1}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
-
-    :cond_3
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->debugPaint:Landroid/graphics/Paint;
-
-    const/high16 v1, -0x10000
-
-    invoke-static {v1, v2}, Landroidx/core/graphics/ColorUtils;->setAlphaComponent(II)I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
-
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->rectF:Landroid/graphics/RectF;
-
-    invoke-direct {p0, p2, v0}, Lcom/google/android/material/chip/ChipDrawable;->calculateChipTouchBounds(Landroid/graphics/Rect;Landroid/graphics/RectF;)V
-
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->rectF:Landroid/graphics/RectF;
-
-    iget-object v1, p0, Lcom/google/android/material/chip/ChipDrawable;->debugPaint:Landroid/graphics/Paint;
-
-    invoke-virtual {p1, v0, v1}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+    iget-object p1, p0, Lcom/google/android/material/chip/ChipDrawable;->rectF:Landroid/graphics/RectF;
 
     iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->debugPaint:Landroid/graphics/Paint;
 
-    const v1, -0xff0100
+    invoke-virtual {v3, p1, v0}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
 
-    invoke-static {v1, v2}, Landroidx/core/graphics/ColorUtils;->setAlphaComponent(II)I
+    iget-object p1, p0, Lcom/google/android/material/chip/ChipDrawable;->debugPaint:Landroid/graphics/Paint;
 
-    move-result v1
+    const v0, -0xff0100
 
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-static {v0, v2}, Landroidx/core/graphics/ColorUtils;->setAlphaComponent(II)I
 
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->rectF:Landroid/graphics/RectF;
+    move-result v0
 
-    invoke-direct {p0, p2, v0}, Lcom/google/android/material/chip/ChipDrawable;->calculateCloseIconTouchBounds(Landroid/graphics/Rect;Landroid/graphics/RectF;)V
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget-object p2, p0, Lcom/google/android/material/chip/ChipDrawable;->rectF:Landroid/graphics/RectF;
+    iget-object p1, p0, Lcom/google/android/material/chip/ChipDrawable;->rectF:Landroid/graphics/RectF;
+
+    invoke-direct {p0, p2, p1}, Lcom/google/android/material/chip/ChipDrawable;->calculateCloseIconTouchBounds(Landroid/graphics/Rect;Landroid/graphics/RectF;)V
+
+    iget-object p1, p0, Lcom/google/android/material/chip/ChipDrawable;->rectF:Landroid/graphics/RectF;
 
     iget-object p0, p0, Lcom/google/android/material/chip/ChipDrawable;->debugPaint:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, p2, p0}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
+    invoke-virtual {v3, p1, p0}, Landroid/graphics/Canvas;->drawRect(Landroid/graphics/RectF;Landroid/graphics/Paint;)V
 
     :cond_4
     return-void
@@ -1849,7 +1857,7 @@
 
     if-eqz p2, :cond_4
 
-    invoke-virtual {p1, v1}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v2, v1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     :cond_4
     return-void
@@ -1963,13 +1971,12 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->tintFilter:Landroid/graphics/PorterDuffColorFilter;
+    iget-object p0, p0, Lcom/google/android/material/chip/ChipDrawable;->tintFilter:Landroid/graphics/PorterDuffColorFilter;
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method private static hasState([II)Z
@@ -2032,12 +2039,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2059,12 +2065,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2097,12 +2102,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2137,209 +2141,209 @@
 
     invoke-static/range {v0 .. v5}, Lcom/google/android/material/internal/ThemeEnforcement;->obtainStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
+    move-result-object p1
+
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_shapeAppearance:I
+
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    move-result p2
+
+    iput-boolean p2, p0, Lcom/google/android/material/chip/ChipDrawable;->isShapeThemingEnabled:Z
+
+    iget-object p2, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+
+    sget p3, Lcom/google/android/material/R$styleable;->Chip_chipSurfaceColor:I
+
+    invoke-static {p2, p1, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+
     move-result-object p2
 
-    sget p3, Lcom/google/android/material/R$styleable;->Chip_shapeAppearance:I
+    invoke-direct {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setChipSurfaceColor(Landroid/content/res/ColorStateList;)V
 
-    invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    iget-object p2, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
 
-    move-result p3
+    sget p3, Lcom/google/android/material/R$styleable;->Chip_chipBackgroundColor:I
 
-    iput-boolean p3, p0, Lcom/google/android/material/chip/ChipDrawable;->isShapeThemingEnabled:Z
+    invoke-static {p2, p1, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    iget-object p3, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+    move-result-object p2
 
-    sget v0, Lcom/google/android/material/R$styleable;->Chip_chipSurfaceColor:I
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setChipBackgroundColor(Landroid/content/res/ColorStateList;)V
 
-    invoke-static {p3, p2, v0}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_chipMinHeight:I
 
-    move-result-object p3
+    const/4 p3, 0x0
 
-    invoke-direct {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setChipSurfaceColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    iget-object p3, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+    move-result p2
 
-    sget v0, Lcom/google/android/material/R$styleable;->Chip_chipBackgroundColor:I
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setChipMinHeight(F)V
 
-    invoke-static {p3, p2, v0}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_chipCornerRadius:I
 
-    move-result-object p3
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setChipBackgroundColor(Landroid/content/res/ColorStateList;)V
+    move-result v0
 
-    sget p3, Lcom/google/android/material/R$styleable;->Chip_chipMinHeight:I
+    if-eqz v0, :cond_0
 
-    const/4 v0, 0x0
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    move-result p2
 
-    move-result p3
-
-    invoke-virtual {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setChipMinHeight(F)V
-
-    sget p3, Lcom/google/android/material/R$styleable;->Chip_chipCornerRadius:I
-
-    invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
-
-    move-result p3
-
-    invoke-virtual {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setChipCornerRadius(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setChipCornerRadius(F)V
 
     :cond_0
-    iget-object p3, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+    iget-object p2, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
 
-    sget v1, Lcom/google/android/material/R$styleable;->Chip_chipStrokeColor:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_chipStrokeColor:I
 
-    invoke-static {p3, p2, v1}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {p2, p1, v0}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object p3
+    move-result-object p2
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setChipStrokeColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setChipStrokeColor(Landroid/content/res/ColorStateList;)V
 
-    sget p3, Lcom/google/android/material/R$styleable;->Chip_chipStrokeWidth:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_chipStrokeWidth:I
 
-    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result p3
+    move-result p2
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setChipStrokeWidth(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setChipStrokeWidth(F)V
 
-    iget-object p3, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+    iget-object p2, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
 
-    sget v1, Lcom/google/android/material/R$styleable;->Chip_rippleColor:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_rippleColor:I
 
-    invoke-static {p3, p2, v1}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {p2, p1, v0}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object p3
+    move-result-object p2
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setRippleColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setRippleColor(Landroid/content/res/ColorStateList;)V
 
-    sget p3, Lcom/google/android/material/R$styleable;->Chip_android_text:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_android_text:I
 
-    invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->getText(I)Ljava/lang/CharSequence;
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getText(I)Ljava/lang/CharSequence;
 
-    move-result-object p3
+    move-result-object p2
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object p3, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+    iget-object p2, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
 
-    sget v1, Lcom/google/android/material/R$styleable;->Chip_android_textAppearance:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_android_textAppearance:I
 
-    invoke-static {p3, p2, v1}, Lcom/google/android/material/resources/MaterialResources;->getTextAppearance(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lcom/google/android/material/resources/TextAppearance;
+    invoke-static {p2, p1, v0}, Lcom/google/android/material/resources/MaterialResources;->getTextAppearance(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lcom/google/android/material/resources/TextAppearance;
 
-    move-result-object p3
+    move-result-object p2
 
-    sget v1, Lcom/google/android/material/R$styleable;->Chip_android_textSize:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_android_textSize:I
 
-    invoke-virtual {p3}, Lcom/google/android/material/resources/TextAppearance;->getTextSize()F
+    invoke-virtual {p2}, Lcom/google/android/material/resources/TextAppearance;->getTextSize()F
 
     move-result v2
 
-    invoke-virtual {p2, v1, v2}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, v0, v2}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result v1
+    move-result v0
 
-    invoke-virtual {p3, v1}, Lcom/google/android/material/resources/TextAppearance;->setTextSize(F)V
+    invoke-virtual {p2, v0}, Lcom/google/android/material/resources/TextAppearance;->setTextSize(F)V
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setTextAppearance(Lcom/google/android/material/resources/TextAppearance;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setTextAppearance(Lcom/google/android/material/resources/TextAppearance;)V
 
-    sget p3, Lcom/google/android/material/R$styleable;->Chip_android_ellipsize:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_android_ellipsize:I
 
-    invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p1, p2, v6}, Landroid/content/res/TypedArray;->getInt(II)I
 
-    move-result p3
+    move-result p2
 
-    const/4 v1, 0x1
+    const/4 v0, 0x1
 
-    if-eq p3, v1, :cond_3
+    if-eq p2, v0, :cond_3
 
-    const/4 v1, 0x2
+    const/4 v0, 0x2
 
-    if-eq p3, v1, :cond_2
+    if-eq p2, v0, :cond_2
 
-    const/4 v1, 0x3
+    const/4 v0, 0x3
 
-    if-eq p3, v1, :cond_1
+    if-eq p2, v0, :cond_1
 
     goto :goto_0
 
     :cond_1
-    sget-object p3, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
+    sget-object p2, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
     goto :goto_0
 
     :cond_2
-    sget-object p3, Landroid/text/TextUtils$TruncateAt;->MIDDLE:Landroid/text/TextUtils$TruncateAt;
+    sget-object p2, Landroid/text/TextUtils$TruncateAt;->MIDDLE:Landroid/text/TextUtils$TruncateAt;
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
     goto :goto_0
 
     :cond_3
-    sget-object p3, Landroid/text/TextUtils$TruncateAt;->START:Landroid/text/TextUtils$TruncateAt;
+    sget-object p2, Landroid/text/TextUtils$TruncateAt;->START:Landroid/text/TextUtils$TruncateAt;
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
     :goto_0
-    sget p3, Lcom/google/android/material/R$styleable;->Chip_chipIconVisible:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_chipIconVisible:I
 
-    invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p1, p2, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result p3
+    move-result p2
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/chip/ChipDrawable;->setChipIconVisible(Z)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setChipIconVisible(Z)V
 
-    const-string p3, "http://schemas.android.com/apk/res-auto"
-
-    if-eqz p1, :cond_4
-
-    const-string v1, "chipIconEnabled"
-
-    invoke-interface {p1, p3, v1}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
+    const-string p2, "http://schemas.android.com/apk/res-auto"
 
     if-eqz v1, :cond_4
 
-    const-string v1, "chipIconVisible"
+    const-string v0, "chipIconEnabled"
 
-    invoke-interface {p1, p3, v1}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-interface {v1, p2, v0}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    if-nez v1, :cond_4
+    if-eqz v0, :cond_4
 
-    sget v1, Lcom/google/android/material/R$styleable;->Chip_chipIconEnabled:I
+    const-string v0, "chipIconVisible"
 
-    invoke-virtual {p2, v1, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-interface {v1, p2, v0}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result v1
+    move-result-object v0
 
-    invoke-virtual {p0, v1}, Lcom/google/android/material/chip/ChipDrawable;->setChipIconVisible(Z)V
+    if-nez v0, :cond_4
+
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_chipIconEnabled:I
+
+    invoke-virtual {p1, v0, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result v0
+
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/ChipDrawable;->setChipIconVisible(Z)V
 
     :cond_4
-    iget-object v1, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+    iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
 
     sget v2, Lcom/google/android/material/R$styleable;->Chip_chipIcon:I
 
-    invoke-static {v1, p2, v2}, Lcom/google/android/material/resources/MaterialResources;->getDrawable(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1, v2}, Lcom/google/android/material/resources/MaterialResources;->getDrawable(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {p0, v1}, Lcom/google/android/material/chip/ChipDrawable;->setChipIcon(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/ChipDrawable;->setChipIcon(Landroid/graphics/drawable/Drawable;)V
 
-    sget v1, Lcom/google/android/material/R$styleable;->Chip_chipIconTint:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_chipIconTint:I
 
-    invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     move-result v2
 
@@ -2347,251 +2351,251 @@
 
     iget-object v2, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
 
-    invoke-static {v2, p2, v1}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v2, p1, v0}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {p0, v1}, Lcom/google/android/material/chip/ChipDrawable;->setChipIconTint(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/ChipDrawable;->setChipIconTint(Landroid/content/res/ColorStateList;)V
 
     :cond_5
-    sget v1, Lcom/google/android/material/R$styleable;->Chip_chipIconSize:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_chipIconSize:I
 
     const/high16 v2, -0x40800000    # -1.0f
 
-    invoke-virtual {p2, v1, v2}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, v0, v2}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result v1
+    move-result v0
 
-    invoke-virtual {p0, v1}, Lcom/google/android/material/chip/ChipDrawable;->setChipIconSize(F)V
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/ChipDrawable;->setChipIconSize(F)V
 
-    sget v1, Lcom/google/android/material/R$styleable;->Chip_closeIconVisible:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_closeIconVisible:I
 
-    invoke-virtual {p2, v1, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p1, v0, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v1
+    move-result v0
 
-    invoke-virtual {p0, v1}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIconVisible(Z)V
-
-    if-eqz p1, :cond_6
-
-    const-string v1, "closeIconEnabled"
-
-    invoke-interface {p1, p3, v1}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIconVisible(Z)V
 
     if-eqz v1, :cond_6
 
-    const-string v1, "closeIconVisible"
+    const-string v0, "closeIconEnabled"
 
-    invoke-interface {p1, p3, v1}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-interface {v1, p2, v0}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    if-nez v1, :cond_6
+    if-eqz v0, :cond_6
 
-    sget v1, Lcom/google/android/material/R$styleable;->Chip_closeIconEnabled:I
+    const-string v0, "closeIconVisible"
 
-    invoke-virtual {p2, v1, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-interface {v1, p2, v0}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result v1
+    move-result-object v0
 
-    invoke-virtual {p0, v1}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIconVisible(Z)V
+    if-nez v0, :cond_6
+
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_closeIconEnabled:I
+
+    invoke-virtual {p1, v0, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result v0
+
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIconVisible(Z)V
 
     :cond_6
-    iget-object v1, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+    iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
 
     sget v2, Lcom/google/android/material/R$styleable;->Chip_closeIcon:I
 
-    invoke-static {v1, p2, v2}, Lcom/google/android/material/resources/MaterialResources;->getDrawable(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1, v2}, Lcom/google/android/material/resources/MaterialResources;->getDrawable(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {p0, v1}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIcon(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIcon(Landroid/graphics/drawable/Drawable;)V
 
-    iget-object v1, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+    iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
 
     sget v2, Lcom/google/android/material/R$styleable;->Chip_closeIconTint:I
 
-    invoke-static {v1, p2, v2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1, v2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {p0, v1}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIconTint(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIconTint(Landroid/content/res/ColorStateList;)V
 
-    sget v1, Lcom/google/android/material/R$styleable;->Chip_closeIconSize:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_closeIconSize:I
 
-    invoke-virtual {p2, v1, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, v0, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result v1
+    move-result v0
 
-    invoke-virtual {p0, v1}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIconSize(F)V
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIconSize(F)V
 
-    sget v1, Lcom/google/android/material/R$styleable;->Chip_android_checkable:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_android_checkable:I
 
-    invoke-virtual {p2, v1, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p1, v0, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v1
+    move-result v0
 
-    invoke-virtual {p0, v1}, Lcom/google/android/material/chip/ChipDrawable;->setCheckable(Z)V
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/ChipDrawable;->setCheckable(Z)V
 
-    sget v1, Lcom/google/android/material/R$styleable;->Chip_checkedIconVisible:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_checkedIconVisible:I
 
-    invoke-virtual {p2, v1, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p1, v0, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v1
+    move-result v0
 
-    invoke-virtual {p0, v1}, Lcom/google/android/material/chip/ChipDrawable;->setCheckedIconVisible(Z)V
-
-    if-eqz p1, :cond_7
-
-    const-string v1, "checkedIconEnabled"
-
-    invoke-interface {p1, p3, v1}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
+    invoke-virtual {p0, v0}, Lcom/google/android/material/chip/ChipDrawable;->setCheckedIconVisible(Z)V
 
     if-eqz v1, :cond_7
 
-    const-string v1, "checkedIconVisible"
+    const-string v0, "checkedIconEnabled"
 
-    invoke-interface {p1, p3, v1}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-interface {v1, p2, v0}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object v0
 
-    if-nez p1, :cond_7
+    if-eqz v0, :cond_7
 
-    sget p1, Lcom/google/android/material/R$styleable;->Chip_checkedIconEnabled:I
+    const-string v0, "checkedIconVisible"
 
-    invoke-virtual {p2, p1, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-interface {v1, p2, v0}, Landroid/util/AttributeSet;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result p1
+    move-result-object p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setCheckedIconVisible(Z)V
+    if-nez p2, :cond_7
+
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_checkedIconEnabled:I
+
+    invoke-virtual {p1, p2, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result p2
+
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setCheckedIconVisible(Z)V
 
     :cond_7
-    iget-object p1, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+    iget-object p2, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
 
-    sget p3, Lcom/google/android/material/R$styleable;->Chip_checkedIcon:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_checkedIcon:I
 
-    invoke-static {p1, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getDrawable(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {p2, p1, v0}, Lcom/google/android/material/resources/MaterialResources;->getDrawable(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object p1
+    move-result-object p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setCheckedIcon(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setCheckedIcon(Landroid/graphics/drawable/Drawable;)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Chip_checkedIconTint:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_checkedIconTint:I
 
-    invoke-virtual {p2, p1}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result p3
+    move-result v0
 
-    if-eqz p3, :cond_8
+    if-eqz v0, :cond_8
 
-    iget-object p3, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+    iget-object v0, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
 
-    invoke-static {p3, p2, p1}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1, p2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object p1
+    move-result-object p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setCheckedIconTint(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setCheckedIconTint(Landroid/content/res/ColorStateList;)V
 
     :cond_8
-    iget-object p1, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+    iget-object p2, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
 
-    sget p3, Lcom/google/android/material/R$styleable;->Chip_showMotionSpec:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_showMotionSpec:I
 
-    invoke-static {p1, p2, p3}, Lcom/google/android/material/animation/MotionSpec;->createFromAttribute(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lcom/google/android/material/animation/MotionSpec;
+    invoke-static {p2, p1, v0}, Lcom/google/android/material/animation/MotionSpec;->createFromAttribute(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lcom/google/android/material/animation/MotionSpec;
 
-    move-result-object p1
+    move-result-object p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setShowMotionSpec(Lcom/google/android/material/animation/MotionSpec;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setShowMotionSpec(Lcom/google/android/material/animation/MotionSpec;)V
 
-    iget-object p1, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
+    iget-object p2, p0, Lcom/google/android/material/chip/ChipDrawable;->context:Landroid/content/Context;
 
-    sget p3, Lcom/google/android/material/R$styleable;->Chip_hideMotionSpec:I
+    sget v0, Lcom/google/android/material/R$styleable;->Chip_hideMotionSpec:I
 
-    invoke-static {p1, p2, p3}, Lcom/google/android/material/animation/MotionSpec;->createFromAttribute(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lcom/google/android/material/animation/MotionSpec;
+    invoke-static {p2, p1, v0}, Lcom/google/android/material/animation/MotionSpec;->createFromAttribute(Landroid/content/Context;Landroid/content/res/TypedArray;I)Lcom/google/android/material/animation/MotionSpec;
 
-    move-result-object p1
+    move-result-object p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setHideMotionSpec(Lcom/google/android/material/animation/MotionSpec;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setHideMotionSpec(Lcom/google/android/material/animation/MotionSpec;)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Chip_chipStartPadding:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_chipStartPadding:I
 
-    invoke-virtual {p2, p1, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setChipStartPadding(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setChipStartPadding(F)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Chip_iconStartPadding:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_iconStartPadding:I
 
-    invoke-virtual {p2, p1, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setIconStartPadding(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setIconStartPadding(F)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Chip_iconEndPadding:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_iconEndPadding:I
 
-    invoke-virtual {p2, p1, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setIconEndPadding(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setIconEndPadding(F)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Chip_textStartPadding:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_textStartPadding:I
 
-    invoke-virtual {p2, p1, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setTextStartPadding(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setTextStartPadding(F)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Chip_textEndPadding:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_textEndPadding:I
 
-    invoke-virtual {p2, p1, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setTextEndPadding(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setTextEndPadding(F)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Chip_closeIconStartPadding:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_closeIconStartPadding:I
 
-    invoke-virtual {p2, p1, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIconStartPadding(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIconStartPadding(F)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Chip_closeIconEndPadding:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_closeIconEndPadding:I
 
-    invoke-virtual {p2, p1, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIconEndPadding(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setCloseIconEndPadding(F)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Chip_chipEndPadding:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_chipEndPadding:I
 
-    invoke-virtual {p2, p1, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setChipEndPadding(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setChipEndPadding(F)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Chip_android_maxWidth:I
+    sget p2, Lcom/google/android/material/R$styleable;->Chip_android_maxWidth:I
 
     const p3, 0x7fffffff
 
-    invoke-virtual {p2, p1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/chip/ChipDrawable;->setMaxWidth(I)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/chip/ChipDrawable;->setMaxWidth(I)V
 
-    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
     return-void
 .end method
@@ -3131,12 +3135,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3153,12 +3156,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3175,12 +3177,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3453,49 +3454,51 @@
 
     invoke-static/range {v2 .. v7}, Lcom/google/android/material/canvas/CanvasCompat;->saveLayerAlpha(Landroid/graphics/Canvas;FFFFI)I
 
-    move-result v2
+    move-result p1
 
     goto :goto_0
 
     :cond_1
-    const/4 v2, 0x0
+    move-object v2, p1
+
+    const/4 p1, 0x0
 
     :goto_0
-    invoke-direct {p0, p1, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawChipSurface(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
+    invoke-direct {p0, v2, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawChipSurface(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
 
-    invoke-direct {p0, p1, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawChipBackground(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
+    invoke-direct {p0, v2, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawChipBackground(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
 
     iget-boolean v3, p0, Lcom/google/android/material/chip/ChipDrawable;->isShapeThemingEnabled:Z
 
     if-eqz v3, :cond_2
 
-    invoke-super {p0, p1}, Lcom/google/android/material/shape/MaterialShapeDrawable;->draw(Landroid/graphics/Canvas;)V
+    invoke-super {p0, v2}, Lcom/google/android/material/shape/MaterialShapeDrawable;->draw(Landroid/graphics/Canvas;)V
 
     :cond_2
-    invoke-direct {p0, p1, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawChipStroke(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
+    invoke-direct {p0, v2, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawChipStroke(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
 
-    invoke-direct {p0, p1, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawCompatRipple(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
+    invoke-direct {p0, v2, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawCompatRipple(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
 
-    invoke-direct {p0, p1, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawChipIcon(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
+    invoke-direct {p0, v2, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawChipIcon(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
 
-    invoke-direct {p0, p1, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawCheckedIcon(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
+    invoke-direct {p0, v2, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawCheckedIcon(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
 
     iget-boolean v3, p0, Lcom/google/android/material/chip/ChipDrawable;->shouldDrawText:Z
 
     if-eqz v3, :cond_3
 
-    invoke-direct {p0, p1, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawText(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
+    invoke-direct {p0, v2, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawText(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
 
     :cond_3
-    invoke-direct {p0, p1, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawCloseIcon(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
+    invoke-direct {p0, v2, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawCloseIcon(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
 
-    invoke-direct {p0, p1, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawDebug(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
+    invoke-direct {p0, v2, v0}, Lcom/google/android/material/chip/ChipDrawable;->drawDebug(Landroid/graphics/Canvas;Landroid/graphics/Rect;)V
 
     iget p0, p0, Lcom/google/android/material/chip/ChipDrawable;->alpha:I
 
     if-ge p0, v1, :cond_4
 
-    invoke-virtual {p1, v2}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v2, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     :cond_4
     :goto_1
@@ -3551,12 +3554,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Lcom/google/android/material/chip/ChipDrawable;->chipCornerRadius:F
 
-    :goto_0
     return p0
 .end method
 
@@ -3581,12 +3583,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -3671,12 +3672,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -3913,6 +3913,8 @@
 
     invoke-virtual {p1, v0, v1}, Landroid/graphics/Outline;->setRoundRect(Landroid/graphics/Rect;F)V
 
+    move-object v2, p1
+
     goto :goto_0
 
     :cond_1
@@ -3941,11 +3943,11 @@
 
     int-to-float p0, p0
 
-    const/high16 v0, 0x437f0000    # 255.0f
+    const/high16 p1, 0x437f0000    # 255.0f
 
-    div-float/2addr p0, v0
+    div-float/2addr p0, p1
 
-    invoke-virtual {p1, p0}, Landroid/graphics/Outline;->setAlpha(F)V
+    invoke-virtual {v2, p0}, Landroid/graphics/Outline;->setAlpha(F)V
 
     return-void
 .end method
@@ -4221,13 +4223,12 @@
     :cond_1
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_2
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 

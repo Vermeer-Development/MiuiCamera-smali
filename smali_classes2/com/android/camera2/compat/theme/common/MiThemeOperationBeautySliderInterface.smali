@@ -16,7 +16,7 @@
 .method public abstract adjustRecyclerViewWidthHeight(Landroid/view/View;Landroid/content/Context;Z)V
 .end method
 
-.method public abstract createFilter(II)Lp2/g$a;
+.method public abstract createFilter(II)Lr2/g$a;
 .end method
 
 .method public abstract getBeautyBodyFragment()Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;
@@ -31,7 +31,7 @@
 .method public abstract getBeautySmoothLevelFragment()Lcom/android/camera/fragment/beauty/BeautySmoothLevelFragment;
 .end method
 
-.method public abstract getHorizontalZoomView(Landroid/content/Context;)Lcom/android/camera/ui/c;
+.method public abstract getHorizontalZoomView(Landroid/content/Context;)Lcom/android/camera/ui/b;
 .end method
 
 .method public abstract getItemWidthMM(Landroid/content/Context;)I
@@ -71,7 +71,7 @@
 .method public abstract getSlideMaskHeight()I
 .end method
 
-.method public abstract getSliderAdapter(Landroid/content/Context;Ljava/lang/String;Li2/l;)Lcom/android/camera/fragment/manually/adapter/b;
+.method public abstract getSliderAdapter(Landroid/content/Context;Ljava/lang/String;Lk2/p;)Lcom/android/camera/fragment/manually/adapter/b;
 .end method
 
 .method public abstract getTemplateMakeupsFragment()Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;
@@ -80,13 +80,13 @@
 .method public abstract getTsBeautyParamsFragment()Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;
 .end method
 
-.method public abstract getVerticalZoomView(Landroid/content/Context;)Lcom/android/camera/ui/c;
+.method public abstract getVerticalZoomView(Landroid/content/Context;)Lcom/android/camera/ui/b;
 .end method
 
 .method public abstract getVideoBokehLevelFragment()Lcom/android/camera/fragment/beauty/VideoBokehLevelFragment;
 .end method
 
-.method public abstract getZoomView(Landroid/content/Context;)Lcom/android/camera/ui/c;
+.method public abstract getZoomView(Landroid/content/Context;)Lcom/android/camera/ui/b;
 .end method
 
 .method public abstract initKaleidoscopeItems()Ljava/util/List;
@@ -100,7 +100,7 @@
     .end annotation
 .end method
 
-.method public abstract initSlideFNumberViewPro(Lcom/android/camera/fragment/manually/adapter/b;Lcom/android/camera/ui/c;)V
+.method public abstract initSlideFNumberViewPro(Lcom/android/camera/fragment/manually/adapter/b;Lcom/android/camera/ui/b;)V
 .end method
 
 .method public abstract initVideoMasterFilterInfoBack(Ljava/util/ArrayList;)Ljava/util/ArrayList;
@@ -108,10 +108,10 @@
         value = {
             "(",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;)",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;"
         }
     .end annotation
@@ -122,10 +122,10 @@
         value = {
             "(",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;)",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;"
         }
     .end annotation

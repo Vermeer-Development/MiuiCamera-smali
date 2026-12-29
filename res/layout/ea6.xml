@@ -1,3 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<view android:layout_gravity="start" android:id="@id/select_dialog_listview" android:scrollbars="vertical" android:fadingEdge="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="@null" android:divider="?abe" android:overScrollMode="ifContentScrolls" android:textAlignment="viewStart" app:ak5="@dimen/b8n" app:akf="@dimen/b8o" class="androidx.appcompat.app.AlertController$RecycleListView" style="@style/hql"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />
+<androidx.appcompat.widget.FitWindowsFrameLayout android:id="@id/action_bar_root" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/ea4" />
+    <androidx.appcompat.widget.ViewStubCompat android:id="@id/action_mode_bar_stub" android:layout="@layout/e_o" android:inflatedId="@id/action_mode_bar" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</androidx.appcompat.widget.FitWindowsFrameLayout>

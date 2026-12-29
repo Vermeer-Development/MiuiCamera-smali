@@ -4,10 +4,10 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
+.annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
-.annotation build Lcom/google/common/annotations/GwtIncompatible;
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
 .end annotation
 
 .annotation runtime Lcom/google/common/math/ElementTypesAreNonnullByDefault;
@@ -83,11 +83,9 @@
     :goto_0
     invoke-static {v0}, Lcom/google/common/base/Preconditions;->checkArgument(Z)V
 
-    new-instance v0, Lcom/google/common/math/LinearTransformation$LinearTransformationBuilder;
+    new-instance v1, Lcom/google/common/math/LinearTransformation$LinearTransformationBuilder;
 
     const/4 v6, 0x0
-
-    move-object v1, v0
 
     move-wide v2, p0
 
@@ -95,7 +93,7 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/google/common/math/LinearTransformation$LinearTransformationBuilder;-><init>(DDLcom/google/common/math/LinearTransformation$1;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public static vertical(D)Lcom/google/common/math/LinearTransformation;

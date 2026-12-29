@@ -41,7 +41,7 @@
 .method private getItemMarginHor()I
     .locals 1
 
-    invoke-static {}, Ls0/b;->M()Z
+    invoke-static {}, Lu0/b;->M()Z
 
     move-result v0
 
@@ -55,13 +55,13 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_land_item_start_margin:I
+    sget v0, Lo3/u;->gallery_land_item_start_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -72,20 +72,19 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_port_item_start_margin:I
+    sget v0, Lo3/u;->gallery_port_item_start_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
 .method private getItemMarginVer()I
     .locals 1
 
-    invoke-static {}, Ls0/b;->M()Z
+    invoke-static {}, Lu0/b;->M()Z
 
     move-result v0
 
@@ -99,13 +98,13 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_land_item_top_margin:I
+    sget v0, Lo3/u;->gallery_land_item_top_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -116,13 +115,12 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_port_item_top_margin:I
+    sget v0, Lo3/u;->gallery_port_item_top_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -137,7 +135,7 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_laptop_item_start_margin:I
+    sget v0, Lo3/u;->gallery_laptop_item_start_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -157,7 +155,7 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_laptop_item_top_margin:I
+    sget v0, Lo3/u;->gallery_laptop_item_top_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -177,7 +175,7 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_item_delete_button_end_margin:I
+    sget v0, Lo3/u;->gallery_item_delete_button_end_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -197,7 +195,7 @@
 
     move-result-object v0
 
-    sget v1, Lm3/x;->gallery_item_share_or_delete_button:I
+    sget v1, Lo3/u;->gallery_item_share_or_delete_button:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -213,7 +211,7 @@
 
     move-result-object v1
 
-    sget v2, Lm3/x;->gallery_item_share_button_end_margin:I
+    sget v2, Lo3/u;->gallery_item_share_button_end_margin:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -229,7 +227,7 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_item_delete_button_end_margin:I
+    sget v0, Lo3/u;->gallery_item_delete_button_end_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -243,7 +241,7 @@
 .method private getVideoButtonHeight()I
     .locals 1
 
-    invoke-static {}, Ls0/b;->M()Z
+    invoke-static {}, Lu0/b;->M()Z
 
     move-result v0
 
@@ -257,13 +255,13 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_land_video_playbutton_height:I
+    sget v0, Lo3/u;->gallery_land_video_playbutton_height:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -274,20 +272,19 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_port_video_playbutton_height:I
+    sget v0, Lo3/u;->gallery_port_video_playbutton_height:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
 .method private getVideoButtonMarginBottom()I
     .locals 1
 
-    invoke-static {}, Ls0/b;->M()Z
+    invoke-static {}, Lu0/b;->M()Z
 
     move-result v0
 
@@ -301,13 +298,13 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_land_video_playbutton_bottom_margin:I
+    sget v0, Lo3/u;->gallery_land_video_playbutton_bottom_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -318,20 +315,19 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_port_video_playbutton_bottom_margin:I
+    sget v0, Lo3/u;->gallery_port_video_playbutton_bottom_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
 .method private getVideoButtonMarginStart()I
     .locals 1
 
-    invoke-static {}, Ls0/b;->M()Z
+    invoke-static {}, Lu0/b;->M()Z
 
     move-result v0
 
@@ -345,13 +341,13 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_land_video_playbutton_start_margin:I
+    sget v0, Lo3/u;->gallery_land_video_playbutton_start_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -362,20 +358,19 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_port_video_playbutton_start_margin:I
+    sget v0, Lo3/u;->gallery_port_video_playbutton_start_margin:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
 .method private getVideoButtonWidth()I
     .locals 1
 
-    invoke-static {}, Ls0/b;->M()Z
+    invoke-static {}, Lu0/b;->M()Z
 
     move-result v0
 
@@ -389,13 +384,13 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_land_video_playbutton_width:I
+    sget v0, Lo3/u;->gallery_land_video_playbutton_width:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -406,13 +401,12 @@
 
     move-result-object p0
 
-    sget v0, Lm3/x;->gallery_port_video_playbutton_width:I
+    sget v0, Lo3/u;->gallery_port_video_playbutton_width:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -448,7 +442,7 @@
 
     move-result v3
 
-    sget v4, Lm3/z;->playerButton:I
+    sget v4, Lo3/w;->playerButton:I
 
     if-ne v3, v4, :cond_0
 
@@ -470,9 +464,9 @@
 
     if-le v0, p1, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_0
     add-int/lit8 v2, v2, 0x1
@@ -480,7 +474,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return v1
 .end method
 
@@ -497,7 +490,7 @@
 
     sub-int/2addr p5, p3
 
-    invoke-static {}, Ls0/b;->R()Z
+    invoke-static {}, Lu0/b;->R()Z
 
     move-result p2
 
@@ -575,7 +568,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {}, Ls0/b;->W()Z
+    invoke-static {}, Lu0/b;->W()Z
 
     move-result p2
 
@@ -723,22 +716,22 @@
 
     move-result p5
 
-    sget v1, Lm3/z;->imageView:I
+    sget v1, Lo3/w;->imageView:I
 
     if-eq p5, v1, :cond_9
 
-    sget v1, Lm3/z;->playerView:I
+    sget v1, Lo3/w;->playerView:I
 
     if-eq p5, v1, :cond_9
 
-    sget v1, Lm3/z;->cover:I
+    sget v1, Lo3/w;->cover:I
 
     if-ne p5, v1, :cond_4
 
     goto/16 :goto_3
 
     :cond_4
-    sget v1, Lm3/z;->logo:I
+    sget v1, Lo3/w;->logo:I
 
     if-ne p5, v1, :cond_5
 
@@ -757,7 +750,7 @@
     goto/16 :goto_4
 
     :cond_5
-    sget v1, Lm3/z;->share_and_delete:I
+    sget v1, Lo3/w;->share_and_delete:I
 
     if-ne p5, v1, :cond_6
 
@@ -797,7 +790,7 @@
 
     move-result-object v1
 
-    sget v5, Lm3/x;->gallery_item_share_or_delete_button_bottom_margin:I
+    sget v5, Lo3/u;->gallery_item_share_or_delete_button_bottom_margin:I
 
     invoke-virtual {v1, v5}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -842,7 +835,7 @@
     goto :goto_4
 
     :cond_6
-    sget v1, Lm3/z;->playerButton:I
+    sget v1, Lo3/w;->playerButton:I
 
     if-ne p5, v1, :cond_8
 
@@ -961,7 +954,7 @@
 
     move-result p2
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 

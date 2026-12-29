@@ -18,23 +18,23 @@
 
 
 # virtual methods
-.method public final Df()Ljava/util/ArrayList;
+.method public final Ef()Ljava/util/ArrayList;
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->b:LH/b;
+    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->b:LJ/b;
 
     if-nez v0, :cond_0
 
-    new-instance v0, LH/k;
+    new-instance v0, LJ/k;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->b:LH/b;
+    iput-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->b:LJ/b;
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->b:LH/b;
+    iget-object p0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentBaseWatermark;->b:LJ/b;
 
-    invoke-virtual {p0}, LH/b;->b()Ljava/util/ArrayList;
+    invoke-virtual {p0}, LJ/b;->b()Ljava/util/ArrayList;
 
     move-result-object p0
 

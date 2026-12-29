@@ -362,7 +362,7 @@
 
     invoke-static {p0, p1, p2}, Lcom/xiaomi/engine/Util;->assertOrNot(ILjava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-wide p0, p0, Lcom/xiaomi/engine/TaskSession;->mSessionHandle:J
@@ -377,6 +377,5 @@
 
     invoke-static {p0, p1, p2}, Lcom/xiaomi/engine/Util;->assertOrNot(ILjava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method

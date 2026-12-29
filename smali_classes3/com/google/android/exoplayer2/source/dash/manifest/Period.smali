@@ -56,9 +56,7 @@
     .end annotation
 
     .line 1
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v5
+    sget-object v5, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     const/4 v6, 0x0
 

@@ -213,9 +213,9 @@
     :try_start_2
     iput-boolean v3, p0, Lcom/xiaomi/milab/videosdk/utils/TextureDecoder;->mUpdate:Z
 
-    monitor-exit v1
-
     const/4 p0, 0x1
+
+    monitor-exit v1
 
     return p0
 

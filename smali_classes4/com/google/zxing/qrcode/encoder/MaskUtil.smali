@@ -505,7 +505,7 @@
 
     const-string p2, "Invalid mask pattern: "
 
-    invoke-static {p0, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -585,13 +585,12 @@
     :goto_1
     if-nez p0, :cond_0
 
-    goto :goto_2
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_2
-    return v0
+    return p0
 
     :pswitch_data_0
     .packed-switch 0x0

@@ -301,7 +301,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     iget-object v0, p0, Landroidx/appcompat/view/menu/BaseMenuPresenter;->mMenu:Landroidx/appcompat/view/menu/MenuBuilder;
@@ -408,5 +408,6 @@
     goto :goto_2
 
     :cond_7
+    :goto_3
     return-void
 .end method

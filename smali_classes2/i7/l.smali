@@ -1,70 +1,87 @@
-.class public abstract Li7/l;
+.class public final Li7/l;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        Li7/l$c;,
-        Li7/l$a;,
-        Li7/l$e;,
-        Li7/l$b;,
-        Li7/l$f;,
-        Li7/l$d;
-    }
-.end annotation
+# interfaces
+.implements Ljava/io/Serializable;
 
 
-# virtual methods
-.method public final a(LT6/i;LT6/C;LT6/c;)Li7/l$d;
-    .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            LT6/k;
-        }
-    .end annotation
+# static fields
+.field public static final a:Li7/l;
 
-    invoke-virtual {p2, p1, p3}, LT6/C;->p(LT6/i;LT6/c;)LT6/n;
 
-    move-result-object p2
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
 
-    new-instance p3, Li7/l$d;
+    new-instance v0, Li7/l;
 
-    iget-object p1, p1, LT6/i;->a:Ljava/lang/Class;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {p0, p1, p2}, Li7/l;->b(Ljava/lang/Class;LT6/n;)Li7/l;
+    sput-object v0, Li7/l;->a:Li7/l;
 
-    move-result-object p0
-
-    invoke-direct {p3, p2, p0}, Li7/l$d;-><init>(LT6/n;Li7/l;)V
-
-    return-object p3
+    return-void
 .end method
 
-.method public abstract b(Ljava/lang/Class;LT6/n;)Li7/l;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/Class<",
-            "*>;",
-            "LT6/n<",
-            "Ljava/lang/Object;",
-            ">;)",
-            "Li7/l;"
-        }
-    .end annotation
+.method public static a(I)Li7/j;
+    .locals 2
+
+    sget-object v0, Li7/j;->b:[Li7/j;
+
+    const/16 v0, 0xa
+
+    if-gt p0, v0, :cond_1
+
+    const/4 v0, -0x1
+
+    if-ge p0, v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    sget-object v1, Li7/j;->b:[Li7/j;
+
+    sub-int/2addr p0, v0
+
+    aget-object p0, v1, p0
+
+    return-object p0
+
+    :cond_1
+    :goto_0
+    new-instance v0, Li7/j;
+
+    invoke-direct {v0, p0}, Li7/j;-><init>(I)V
+
+    return-object v0
 .end method
 
-.method public abstract c(Ljava/lang/Class;)LT6/n;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/Class<",
-            "*>;)",
-            "LT6/n<",
-            "Ljava/lang/Object;",
-            ">;"
-        }
-    .end annotation
+.method public static b(Ljava/lang/String;)Li7/u;
+    .locals 1
+
+    sget-object v0, Li7/u;->b:Li7/u;
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/String;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    sget-object p0, Li7/u;->b:Li7/u;
+
+    return-object p0
+
+    :cond_1
+    new-instance v0, Li7/u;
+
+    invoke-direct {v0, p0}, Li7/u;-><init>(Ljava/lang/String;)V
+
+    return-object v0
 .end method

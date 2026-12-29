@@ -29,7 +29,7 @@
 
     const-string v2, "clone"
 
-    const-string v3, "panorama"
+    const-string/jumbo v3, "panorama"
 
     const-string v4, "ambilight"
 

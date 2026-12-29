@@ -724,7 +724,7 @@
 
     invoke-static {v0, p0}, Landroidx/appcompat/app/AppCompatDelegate$Api33Impl;->localeManagerSetApplicationLocales(Ljava/lang/Object;Landroid/os/LocaleList;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Landroidx/appcompat/app/AppCompatDelegate;->sRequestedAppLocales:Landroidx/core/os/LocaleListCompat;
@@ -746,7 +746,7 @@
 
     monitor-exit v0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -758,7 +758,6 @@
     throw p0
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -797,7 +796,7 @@
 
     invoke-static {p0, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget v0, Landroidx/appcompat/app/AppCompatDelegate;->sDefaultNightMode:I
@@ -809,7 +808,6 @@
     invoke-static {}, Landroidx/appcompat/app/AppCompatDelegate;->applyDayNightToActiveDelegates()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -902,32 +900,34 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     const/16 v1, 0x21
 
-    if-lt v0, v1, :cond_1
+    if-lt v0, v1, :cond_2
 
     sget-boolean v0, Landroidx/appcompat/app/AppCompatDelegate;->sIsFrameworkSyncChecked:Z
 
-    if-nez v0, :cond_6
+    if-nez v0, :cond_1
 
     sget-object v0, Landroidx/appcompat/app/AppCompatDelegate;->sSerialExecutorForLocalesStorage:Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;
 
-    new-instance v1, LA/K1;
+    new-instance v1, LC/m0;
 
-    const/16 v2, 0xe
+    const/16 v2, 0xd
 
-    invoke-direct {v1, p0, v2}, LA/K1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/m0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;->execute(Ljava/lang/Runnable;)V
 
-    goto :goto_2
-
     :cond_1
+    :goto_0
+    return-void
+
+    :cond_2
     sget-object v0, Landroidx/appcompat/app/AppCompatDelegate;->sAppLocalesStorageSyncLock:Ljava/lang/Object;
 
     monitor-enter v0
@@ -935,11 +935,11 @@
     :try_start_0
     sget-object v1, Landroidx/appcompat/app/AppCompatDelegate;->sRequestedAppLocales:Landroidx/core/os/LocaleListCompat;
 
-    if-nez v1, :cond_4
+    if-nez v1, :cond_5
 
     sget-object v1, Landroidx/appcompat/app/AppCompatDelegate;->sStoredAppLocales:Landroidx/core/os/LocaleListCompat;
 
-    if-nez v1, :cond_2
+    if-nez v1, :cond_3
 
     invoke-static {p0}, Landroidx/core/app/AppLocalesStorageHelper;->readLocales(Landroid/content/Context;)Ljava/lang/String;
 
@@ -951,42 +951,42 @@
 
     sput-object p0, Landroidx/appcompat/app/AppCompatDelegate;->sStoredAppLocales:Landroidx/core/os/LocaleListCompat;
 
-    goto :goto_0
+    goto :goto_1
 
     :catchall_0
     move-exception p0
 
     goto :goto_3
 
-    :cond_2
-    :goto_0
+    :cond_3
+    :goto_1
     sget-object p0, Landroidx/appcompat/app/AppCompatDelegate;->sStoredAppLocales:Landroidx/core/os/LocaleListCompat;
 
     invoke-virtual {p0}, Landroidx/core/os/LocaleListCompat;->isEmpty()Z
 
     move-result p0
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_4
 
     monitor-exit v0
 
     return-void
 
-    :cond_3
+    :cond_4
     sget-object p0, Landroidx/appcompat/app/AppCompatDelegate;->sStoredAppLocales:Landroidx/core/os/LocaleListCompat;
 
     sput-object p0, Landroidx/appcompat/app/AppCompatDelegate;->sRequestedAppLocales:Landroidx/core/os/LocaleListCompat;
 
-    goto :goto_1
+    goto :goto_2
 
-    :cond_4
+    :cond_5
     sget-object v2, Landroidx/appcompat/app/AppCompatDelegate;->sStoredAppLocales:Landroidx/core/os/LocaleListCompat;
 
     invoke-virtual {v1, v2}, Landroidx/core/os/LocaleListCompat;->equals(Ljava/lang/Object;)Z
 
     move-result v1
 
-    if-nez v1, :cond_5
+    if-nez v1, :cond_6
 
     sget-object v1, Landroidx/appcompat/app/AppCompatDelegate;->sRequestedAppLocales:Landroidx/core/os/LocaleListCompat;
 
@@ -998,12 +998,10 @@
 
     invoke-static {p0, v1}, Landroidx/core/app/AppLocalesStorageHelper;->persistLocales(Landroid/content/Context;Ljava/lang/String;)V
 
-    :cond_5
-    :goto_1
-    monitor-exit v0
-
     :cond_6
     :goto_2
+    monitor-exit v0
+
     return-void
 
     :goto_3
@@ -1035,11 +1033,11 @@
 
     sget-object p0, Landroidx/appcompat/app/AppCompatDelegate;->sSerialExecutorForLocalesStorage:Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;
 
-    new-instance v0, Landroidx/appcompat/app/a;
+    new-instance v0, LC/T0;
 
-    const/4 v1, 0x0
+    const/16 v1, 0xc
 
-    invoke-direct {v0, p1, v1}, Landroidx/appcompat/app/a;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v0, p1, v1}, LC/T0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;->execute(Ljava/lang/Runnable;)V
 

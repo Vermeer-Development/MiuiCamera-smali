@@ -72,7 +72,7 @@
 
     if-lez p0, :cond_0
 
-    move v4, v5
+    return v5
 
     :cond_0
     return v4
@@ -82,7 +82,7 @@
 
     if-gez p0, :cond_2
 
-    move v4, v5
+    return v5
 
     :cond_2
     return v4

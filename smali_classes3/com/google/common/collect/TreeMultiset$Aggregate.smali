@@ -141,10 +141,6 @@
 .end method
 
 .method public abstract treeAggregate(Lcom/google/common/collect/TreeMultiset$AvlNode;)J
-    .param p1    # Lcom/google/common/collect/TreeMultiset$AvlNode;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",

@@ -3,32 +3,44 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/widget/CompoundButton$OnCheckedChangeListener;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
 .field public final synthetic a:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;
 
+.field public final synthetic b:Z
+
+.field public final synthetic c:Z
+
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;)V
+.method public synthetic constructor <init>(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;ZZ)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/h;->a:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;
 
+    iput-boolean p2, p0, Lcom/xiaomi/microfilm/vlog/vv/h;->b:Z
+
+    iput-boolean p3, p0, Lcom/xiaomi/microfilm/vlog/vv/h;->c:Z
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final onCheckedChanged(Landroid/widget/CompoundButton;Z)V
-    .locals 0
+.method public final run()V
+    .locals 2
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/h;->a:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;
+    iget-boolean v0, p0, Lcom/xiaomi/microfilm/vlog/vv/h;->c:Z
 
-    invoke-static {p0, p2}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;->fe(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;Z)V
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/h;->a:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;
+
+    iget-boolean p0, p0, Lcom/xiaomi/microfilm/vlog/vv/h;->b:Z
+
+    invoke-static {v1, p0, v0}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;->se(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;ZZ)V
 
     return-void
 .end method

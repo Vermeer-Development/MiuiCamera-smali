@@ -48,7 +48,7 @@
 
     move-result-object v0
 
-    const-string v1, "onMenuKeyEvent"
+    const-string/jumbo v1, "onMenuKeyEvent"
 
     const-class v2, Landroid/view/KeyEvent;
 

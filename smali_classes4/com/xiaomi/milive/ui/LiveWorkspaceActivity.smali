@@ -41,22 +41,22 @@
 
 
 # virtual methods
-.method public final ej(Lcom/xiaomi/milive/data/LiveWorkspaceItem;)V
+.method public final fj(Lcom/xiaomi/milive/data/LiveWorkspaceItem;)V
     .locals 2
 
     const-string v0, "mi_live_click_continue"
 
     const-string v1, "draft_page"
 
-    invoke-static {v0, v1}, LT4/a;->c(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LV4/a;->c(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object v0
 
     const-class v1, Lcom/xiaomi/milive/data/LiveMasterProcessing;
 
-    invoke-virtual {v0, v1}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {v0, v1}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object v0
 
@@ -66,25 +66,25 @@
 
     invoke-virtual {v0, p1}, Lcom/xiaomi/milive/data/LiveMasterProcessing;->setCurrentWorkspaceItem(Lcom/xiaomi/milive/data/LiveWorkspaceItem;)V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
     const/16 v0, 0xbe
 
-    invoke-virtual {p1, v0}, Le0/o;->Y(I)V
+    invoke-virtual {p1, v0}, Lg0/s;->Y(I)V
 
     invoke-virtual {p0}, Lmiuix/appcompat/app/AppCompatActivity;->finish()V
 
     return-void
 .end method
 
-.method public final fj()Z
+.method public final gj()Z
     .locals 2
 
     iget-object v0, p0, Lcom/xiaomi/milive/ui/LiveWorkspaceActivity;->i:Lcom/xiaomi/milive/data/LiveWorkspace;
 
-    invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlog/vv/r;->isEmpty()Z
+    invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlog/vv/n;->isEmpty()Z
 
     move-result v0
 
@@ -121,11 +121,13 @@
 .end method
 
 .method public final onCreate(Landroid/os/Bundle;)V
-    .locals 2
+    .locals 3
     .param p1    # Landroid/os/Bundle;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
+
+    const/4 v0, 0x1
 
     invoke-super {p0, p1}, Lmiuix/appcompat/app/AppCompatActivity;->onCreate(Landroid/os/Bundle;)V
 
@@ -133,15 +135,15 @@
 
     move-result-object p1
 
-    const-string v0, "data"
+    const-string v1, "data"
 
-    invoke-virtual {p1, v0}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p1, v1}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
-    const-string v1, "vp"
+    const-string v2, "vp"
 
-    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p1
 
@@ -166,21 +168,21 @@
 
     move-result-object p1
 
-    invoke-virtual {p1, v0}, Landroid/content/Intent;->removeExtra(Ljava/lang/String;)V
+    invoke-virtual {p1, v1}, Landroid/content/Intent;->removeExtra(Ljava/lang/String;)V
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result p1
 
     if-eqz p1, :cond_1
 
-    invoke-static {p0}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p0}, Lu0/b;->I(Landroid/content/Context;)V
 
     :cond_1
     const p1, 0x7f0e0103
@@ -191,15 +193,13 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {p1}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result p1
 
     if-eqz p1, :cond_2
 
-    const/4 p1, 0x1
-
-    invoke-virtual {p0, p1}, Landroid/app/Activity;->setShowWhenLocked(Z)V
+    invoke-virtual {p0, v0}, Landroid/app/Activity;->setShowWhenLocked(Z)V
 
     :cond_2
     iget-object p1, p0, Lmiuix/appcompat/app/AppCompatActivity;->b:Lmiuix/appcompat/app/j;
@@ -213,9 +213,9 @@
     goto :goto_0
 
     :cond_3
-    const v0, 0x7f140809
+    const v1, 0x7f1408d3
 
-    invoke-virtual {p1, v0}, Landroidx/appcompat/app/ActionBar;->setTitle(I)V
+    invoke-virtual {p1, v1}, Landroidx/appcompat/app/ActionBar;->setTitle(I)V
 
     invoke-virtual {p1, p0}, Lmiuix/appcompat/app/ActionBar;->n(Lmiuix/appcompat/app/AppCompatActivity;)V
 
@@ -246,19 +246,17 @@
 
     invoke-static {}, Lio/reactivex/schedulers/Schedulers;->io()Lio/reactivex/Scheduler;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {p1, v0}, Lio/reactivex/Single;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Single;
+    invoke-virtual {p1, v1}, Lio/reactivex/Single;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Single;
 
     move-result-object p1
 
-    new-instance v0, LX2/j;
+    new-instance v1, Led/c;
 
-    const/4 v1, 0x2
+    invoke-direct {v1, p0, v0}, Led/c;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v0, p0, v1}, LX2/j;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {p1, v0}, Lio/reactivex/Single;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Single;
+    invoke-virtual {p1, v1}, Lio/reactivex/Single;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Single;
 
     move-result-object p1
 
@@ -268,11 +266,11 @@
 
     move-result-object p1
 
-    new-instance v0, LA/k0;
+    new-instance v0, LG2/f;
 
-    const/4 v1, 0x5
+    const/16 v1, 0xa
 
-    invoke-direct {v0, p0, v1}, LA/k0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LG2/f;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Lio/reactivex/Single;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 

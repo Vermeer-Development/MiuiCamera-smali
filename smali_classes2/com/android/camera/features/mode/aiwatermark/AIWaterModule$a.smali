@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:LH/m;
+.field public final synthetic a:LJ/m;
 
 .field public final synthetic b:Lcom/android/camera/features/mode/aiwatermark/AIWaterModule;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/features/mode/aiwatermark/AIWaterModule;LH/m;)V
+.method public constructor <init>(Lcom/android/camera/features/mode/aiwatermark/AIWaterModule;LJ/m;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -36,7 +36,7 @@
 
     iput-object p1, p0, Lcom/android/camera/features/mode/aiwatermark/AIWaterModule$a;->b:Lcom/android/camera/features/mode/aiwatermark/AIWaterModule;
 
-    iput-object p2, p0, Lcom/android/camera/features/mode/aiwatermark/AIWaterModule$a;->a:LH/m;
+    iput-object p2, p0, Lcom/android/camera/features/mode/aiwatermark/AIWaterModule$a;->a:LJ/m;
 
     return-void
 .end method
@@ -46,11 +46,11 @@
 .method public final run()V
     .locals 2
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/b;
+    const-class v1, LX3/b;
 
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
@@ -64,47 +64,48 @@
 
     move-result-object v0
 
-    check-cast v0, LV3/b;
+    check-cast v0, LX3/b;
 
-    invoke-interface {v0}, LV3/b;->s3()Z
+    invoke-interface {v0}, LX3/b;->t3()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/b;
+    const-class v1, Lh0/b;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/b;
+    check-cast v0, Lh0/b;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, Lf0/b;->h()Z
+    invoke-virtual {v0}, Lh0/b;->h()Z
 
     move-result v1
 
     if-eqz v1, :cond_1
 
-    iget-boolean v0, v0, Lf0/b;->e:Z
+    iget-boolean v0, v0, Lh0/b;->e:Z
 
     if-eqz v0, :cond_1
 
     iget-object v0, p0, Lcom/android/camera/features/mode/aiwatermark/AIWaterModule$a;->b:Lcom/android/camera/features/mode/aiwatermark/AIWaterModule;
 
-    iget-object p0, p0, Lcom/android/camera/features/mode/aiwatermark/AIWaterModule$a;->a:LH/m;
+    iget-object p0, p0, Lcom/android/camera/features/mode/aiwatermark/AIWaterModule$a;->a:LJ/m;
 
-    invoke-static {v0, p0}, Lcom/android/camera/features/mode/aiwatermark/AIWaterModule;->Zi(Lcom/android/camera/features/mode/aiwatermark/AIWaterModule;LH/m;)V
+    invoke-static {v0, p0}, Lcom/android/camera/features/mode/aiwatermark/AIWaterModule;->aj(Lcom/android/camera/features/mode/aiwatermark/AIWaterModule;LJ/m;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method

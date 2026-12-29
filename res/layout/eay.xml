@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout android:id="@id/flat_selfie_layout" android:focusable="false" android:layout_width="@dimen/bf_" android:layout_height="@dimen/bf_" android:layout_marginEnd="@dimen/bf9"
+<FrameLayout android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <com.airbnb.lottie.LottieAnimationView android:id="@id/v9_capture_flat_selfie" android:focusable="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/ic_vector_enter_flat_selfie" android:scaleType="center" />
+    <com.android.camera.ui.ColorImageView android:id="@id/second_base" android:focusable="false" android:layout_width="@dimen/bdi" android:layout_height="@dimen/bdi" android:src="@drawable/secondbase" android:scaleType="fitXY" />
+    <TextView android:textSize="@dimen/bcr" android:textColor="@android:color/white" android:layout_gravity="center" android:id="@id/second_text" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.android.camera.ui.ColorImageView android:layout_gravity="center" android:id="@id/second_image" android:focusable="false" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
 </FrameLayout>

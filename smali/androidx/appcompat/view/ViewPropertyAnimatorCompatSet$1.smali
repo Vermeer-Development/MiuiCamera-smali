@@ -84,7 +84,7 @@
 
     if-eqz p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/4 p1, 0x1
@@ -102,6 +102,7 @@
     invoke-interface {p0, p1}, Landroidx/core/view/ViewPropertyAnimatorListener;->onAnimationStart(Landroid/view/View;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 

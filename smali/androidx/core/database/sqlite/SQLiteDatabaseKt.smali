@@ -16,7 +16,7 @@
         "Lkotlin/Function1;",
         "body",
         "transaction",
-        "(Landroid/database/sqlite/SQLiteDatabase;ZLzf/l;)Ljava/lang/Object;",
+        "(Landroid/database/sqlite/SQLiteDatabase;ZLCf/l;)Ljava/lang/Object;",
         "core-ktx_release"
     }
     k = 0x2
@@ -30,7 +30,7 @@
 
 
 # direct methods
-.method public static final transaction(Landroid/database/sqlite/SQLiteDatabase;ZLzf/l;)Ljava/lang/Object;
+.method public static final transaction(Landroid/database/sqlite/SQLiteDatabase;ZLCf/l;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -39,7 +39,7 @@
             ">(",
             "Landroid/database/sqlite/SQLiteDatabase;",
             "Z",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/database/sqlite/SQLiteDatabase;",
             "+TT;>;)TT;"
@@ -57,7 +57,7 @@
 
     :goto_0
     :try_start_0
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -77,7 +77,7 @@
     throw p1
 .end method
 
-.method public static synthetic transaction$default(Landroid/database/sqlite/SQLiteDatabase;ZLzf/l;ILjava/lang/Object;)Ljava/lang/Object;
+.method public static synthetic transaction$default(Landroid/database/sqlite/SQLiteDatabase;ZLCf/l;ILjava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
     const/4 p4, 0x1
@@ -100,7 +100,7 @@
 
     :goto_0
     :try_start_0
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 

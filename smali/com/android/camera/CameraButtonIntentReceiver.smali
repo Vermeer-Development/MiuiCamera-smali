@@ -17,7 +17,7 @@
 .method public final onReceive(Landroid/content/Context;Landroid/content/Intent;)V
     .locals 0
 
-    invoke-static {}, LN3/d;->b()Z
+    invoke-static {}, LP3/d;->b()Z
 
     move-result p0
 

@@ -47,7 +47,7 @@
     goto :goto_0
 
     :cond_0
-    sget-object v0, Landroid/support/v4/os/a;->a0:Ljava/lang/String;
+    sget-object v0, Landroid/support/v4/os/a;->W:Ljava/lang/String;
 
     invoke-interface {p1, v0}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
 

@@ -14,7 +14,7 @@
 
     check-cast p2, Ljava/lang/Integer;
 
-    invoke-static {p1, p2}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;->c(Ljava/lang/Integer;Ljava/lang/Integer;)I
+    invoke-static {p1, p2}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;->d(Ljava/lang/Integer;Ljava/lang/Integer;)I
 
     move-result p0
 

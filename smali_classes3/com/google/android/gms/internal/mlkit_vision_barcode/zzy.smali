@@ -137,13 +137,13 @@
     :cond_0
     invoke-static {p1, p0}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->ensureAtEnd(Landroid/os/Parcel;I)V
 
-    new-instance p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;
-
-    move-object v1, p0
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;
 
     invoke-direct/range {v1 .. v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzl;-><init>(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzp;Ljava/lang/String;Ljava/lang/String;[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzq;[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzn;[Ljava/lang/String;[Lcom/google/android/gms/internal/mlkit_vision_barcode/zzi;)V
 
-    return-object p0
+    return-object v1
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x2

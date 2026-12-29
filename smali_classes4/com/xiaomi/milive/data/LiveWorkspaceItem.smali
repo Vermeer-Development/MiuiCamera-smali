@@ -30,7 +30,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Ld0/k;",
+            "Lf0/k;",
             ">;"
         }
     .end annotation
@@ -95,7 +95,7 @@
     iput-object v0, p0, Lcom/xiaomi/milive/data/LiveWorkspaceItem;->mItemId:Ljava/lang/String;
 
     .line 6
-    invoke-static {p1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -124,7 +124,7 @@
     const-string v1, "t"
 
     .line 9
-    invoke-static {p1, v0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -183,7 +183,7 @@
     const/4 v2, 0x0
 
     :try_start_0
-    invoke-static {p1}, Ljc/y;->m(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {p1}, Llc/x;->m(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object p1
     :try_end_0
@@ -200,7 +200,7 @@
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v3}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v3}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -213,7 +213,7 @@
     const/4 p1, 0x0
 
     :goto_0
-    invoke-static {p1}, LA/f3;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, LC/I2;->a(Ljava/lang/String;)Z
 
     move-result v3
 
@@ -221,7 +221,7 @@
 
     const-class v3, Lcom/xiaomi/milive/data/VideoSegmentBean;
 
-    invoke-static {v3, p1}, LA/f3;->b(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v3, p1}, LC/I2;->b(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -275,7 +275,7 @@
 
     if-nez p0, :cond_1
 
-    return-void
+    goto :goto_4
 
     :cond_1
     array-length p1, p0
@@ -339,11 +339,12 @@
 
     if-eqz v0, :cond_4
 
-    invoke-static {p1}, Lvf/j;->B(Ljava/io/File;)Z
+    invoke-static {p1}, Lyf/j;->u(Ljava/io/File;)Z
 
     goto :goto_3
 
     :cond_5
+    :goto_4
     return-void
 .end method
 
@@ -374,7 +375,7 @@
 
     const-string v3, "info.json"
 
-    invoke-static {v1, v2, v3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, v3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -405,7 +406,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-static {p1}, Lvf/j;->B(Ljava/io/File;)Z
+    invoke-static {p1}, Lyf/j;->u(Ljava/io/File;)Z
 
     :cond_1
     return-void
@@ -442,13 +443,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method private restoreFromFolder(Ljava/lang/String;)Z
@@ -526,7 +526,7 @@
 
     if-eqz v7, :cond_2
 
-    invoke-static {v6}, Lvf/j;->B(Ljava/io/File;)Z
+    invoke-static {v6}, Lyf/j;->u(Ljava/io/File;)Z
 
     goto :goto_1
 
@@ -539,11 +539,11 @@
     goto :goto_0
 
     :cond_3
-    new-instance v4, LL0/p;
+    new-instance v4, Lcom/google/android/material/color/utilities/n;
 
-    const/4 v5, 0x2
+    const/4 v5, 0x1
 
-    invoke-direct {v4, v5}, LL0/p;-><init>(I)V
+    invoke-direct {v4, v5}, Lcom/google/android/material/color/utilities/n;-><init>(I)V
 
     invoke-static {v2, v4}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
 
@@ -557,7 +557,7 @@
 
     const-string v6, "t"
 
-    invoke-static {v4, v5, v6}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v5, v6}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -586,7 +586,7 @@
     goto :goto_2
 
     :cond_4
-    invoke-static {v6, v2}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v6, v2}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -627,7 +627,7 @@
     if-eqz v7, :cond_5
 
     :try_start_1
-    invoke-static {v5}, Ljc/y;->m(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v5}, Llc/x;->m(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v5
     :try_end_1
@@ -671,7 +671,7 @@
     const/4 v5, 0x0
 
     :goto_4
-    invoke-static {v5}, LA/f3;->a(Ljava/lang/String;)Z
+    invoke-static {v5}, LC/I2;->a(Ljava/lang/String;)Z
 
     move-result v7
 
@@ -679,7 +679,7 @@
 
     const-class v7, Lcom/xiaomi/milive/data/VideoSegmentBean;
 
-    invoke-static {v7, v5}, LA/f3;->b(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v7, v5}, LC/I2;->b(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -781,12 +781,11 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return p0
 
     :catch_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -860,7 +859,7 @@
 
     const-string v1, "raw_info"
 
-    invoke-static {v0, p0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -873,7 +872,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Ld0/k;",
+            "Lf0/k;",
             ">;"
         }
     .end annotation
@@ -964,7 +963,7 @@
 
     const-string v1, "video_name"
 
-    invoke-static {v0, p0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -996,15 +995,17 @@
 .end method
 
 .method public removeSelf(Z)V
-    .locals 2
+    .locals 3
 
     sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraSetupScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v1, Lcom/xiaomi/milive/data/a;
+    new-instance v1, Lcom/android/camera/fragment/y;
 
-    invoke-direct {v1, p0, p1}, Lcom/xiaomi/milive/data/a;-><init>(Lcom/xiaomi/milive/data/LiveWorkspaceItem;Z)V
+    const/4 v2, 0x1
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-direct {v1, p0, p1, v2}, Lcom/android/camera/fragment/y;-><init>(Ljava/lang/Object;ZI)V
+
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method
@@ -1026,7 +1027,7 @@
 
     const-string v3, "info.json"
 
-    invoke-static {v1, v2, v3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, v3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1035,11 +1036,11 @@
     :try_start_0
     iget-object p0, p0, Lcom/xiaomi/milive/data/LiveWorkspaceItem;->mVideoSegment:Lcom/xiaomi/milive/data/VideoSegmentBean;
 
-    invoke-static {p0, v0}, LA/f3;->d(Ljava/lang/Object;Ljava/io/File;)V
+    invoke-static {p0, v0}, LC/I2;->d(Ljava/lang/Object;Ljava/io/File;)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -1050,7 +1051,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v0}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v0}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1062,7 +1063,6 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1080,7 +1080,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Ld0/k;",
+            "Lf0/k;",
             ">;)V"
         }
     .end annotation

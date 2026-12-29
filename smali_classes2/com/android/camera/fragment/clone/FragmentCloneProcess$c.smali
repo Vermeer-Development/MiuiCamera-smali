@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Wi()V
+    value = Lcom/android/camera/fragment/clone/FragmentCloneProcess;->Xi()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

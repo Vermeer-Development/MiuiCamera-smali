@@ -2,99 +2,75 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LN7/e;
-
 
 # instance fields
-.field public final synthetic a:Ljava/lang/String;
-
-.field public final synthetic b:LSg/k;
+.field public volatile a:Lcom/xiaomi/camera/cloudconfig/mivi/data/entity/MiviInfo4Entity;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;LSg/k;)V
+.method public constructor <init>()V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LU9/e;->a:Ljava/lang/String;
-
-    iput-object p2, p0, LU9/e;->b:LSg/k;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onRequestResult(LN7/h;)V
-    .locals 4
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "LN7/h<",
-            "LQ7/i;",
-            ">;)V"
-        }
-    .end annotation
+.method public final declared-synchronized a()Lcom/xiaomi/camera/cloudconfig/mivi/data/entity/MiviInfo4Entity;
+    .locals 3
 
-    invoke-virtual {p1}, LN7/h;->a()Z
-
-    move-result p1
-
-    iget-object v0, p0, LU9/e;->b:LSg/k;
-
-    const/4 v1, 0x0
-
-    const-string v2, "WMDataSource"
-
-    if-eqz p1, :cond_0
+    monitor-enter p0
 
     :try_start_0
-    iget-object p0, p0, LU9/e;->a:Ljava/lang/String;
+    iget-object v0, p0, LU9/e;->a:Lcom/xiaomi/camera/cloudconfig/mivi/data/entity/MiviInfo4Entity;
 
-    const-string p1, "model_config"
+    if-nez v0, :cond_1
 
-    const-class v3, Lcom/xiaomi/camera/cloudwatermark/entity/CloudWatermarkData;
+    new-instance v0, LU9/d;
 
-    invoke-static {v3, p0, p1}, LN7/b;->a(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+    const/4 v1, 0x2
 
-    move-result-object p0
+    const/4 v2, 0x0
 
-    check-cast p0, Lcom/xiaomi/camera/cloudwatermark/entity/CloudWatermarkData;
+    invoke-direct {v0, v1, v2}, Ltf/i;-><init>(ILrf/e;)V
 
-    const-string p1, "loadwatermarkModule success"
+    sget-object v1, Lrf/h;->a:Lrf/h;
 
-    invoke-static {v2, p1}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LVg/e;->b(Lrf/g;LCf/p;)Ljava/lang/Object;
 
-    invoke-virtual {v0, p0}, LSg/k;->resumeWith(Ljava/lang/Object;)V
+    move-result-object v0
+
+    check-cast v0, Lcom/xiaomi/camera/cloudconfig/mivi/data/entity/MiviInfo4Entity;
+
+    if-eqz v0, :cond_0
+
+    iput-object v0, p0, LU9/e;->a:Lcom/xiaomi/camera/cloudconfig/mivi/data/entity/MiviInfo4Entity;
     :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
+    :catchall_0
+    move-exception v0
 
-    const-string p1, "loadwatermarkModule exception "
-
-    invoke-static {v2, p1, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    invoke-virtual {v0, v1}, LSg/k;->resumeWith(Ljava/lang/Object;)V
-
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
-    const/4 p0, 0x0
+    move-object v0, v2
 
-    new-array p0, p0, [Ljava/lang/Object;
-
-    const-string p1, "loadwatermarkModule fail "
-
-    invoke-static {v2, p1, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual {v0, v1}, LSg/k;->resumeWith(Ljava/lang/Object;)V
-
+    :cond_1
     :goto_0
-    return-void
+    monitor-exit p0
+
+    return-object v0
+
+    :goto_1
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw v0
 .end method

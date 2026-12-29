@@ -102,7 +102,7 @@
 .method public final buffer(Lokio/Sink;)Lokio/BufferedSink;
     .locals 0
 
-    const-string/jumbo p0, "sink"
+    const-string p0, "sink"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -117,7 +117,7 @@
 .method public final buffer(Lokio/Source;)Lokio/BufferedSource;
     .locals 0
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -168,7 +168,7 @@
 .method public final sink(Ljava/net/Socket;)Lokio/Sink;
     .locals 0
 
-    const-string/jumbo p0, "socket"
+    const-string p0, "socket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -240,7 +240,7 @@
 .method public final source(Ljava/net/Socket;)Lokio/Source;
     .locals 0
 
-    const-string/jumbo p0, "socket"
+    const-string p0, "socket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

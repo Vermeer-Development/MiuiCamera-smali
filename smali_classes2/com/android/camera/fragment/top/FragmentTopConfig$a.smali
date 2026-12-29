@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/top/FragmentTopConfig;->Kf(Landroid/view/View;ILr2/g;)V
+    value = Lcom/android/camera/fragment/top/FragmentTopConfig;->Lf(Landroid/view/View;ILt2/f;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
+        "LCf/a<",
         "Ljava/lang/Integer;",
         ">;"
     }
@@ -78,17 +78,17 @@
     .locals 1
 
     .line 2
-    sget-object p0, LDf/c;->a:LDf/c$a;
+    sget-object p0, LGf/c;->a:LGf/c$a;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 3
-    sget-object p0, LDf/c;->b:LDf/a;
+    sget-object p0, LGf/c;->b:LGf/a;
 
     const/high16 v0, 0x7fff0000
 
     .line 4
-    invoke-virtual {p0, v0}, LDf/a;->c(I)I
+    invoke-virtual {p0, v0}, LGf/a;->c(I)I
 
     move-result p0
 

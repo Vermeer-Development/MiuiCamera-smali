@@ -13,9 +13,9 @@
         "JOB_KEY",
         "Ljava/lang/String;",
         "Landroidx/lifecycle/ViewModel;",
-        "LSg/E;",
+        "LVg/E;",
         "getViewModelScope",
-        "(Landroidx/lifecycle/ViewModel;)LSg/E;",
+        "(Landroidx/lifecycle/ViewModel;)LVg/E;",
         "viewModelScope",
         "lifecycle-viewmodel-ktx_release"
     }
@@ -34,7 +34,7 @@
 
 
 # direct methods
-.method public static final getViewModelScope(Landroidx/lifecycle/ViewModel;)LSg/E;
+.method public static final getViewModelScope(Landroidx/lifecycle/ViewModel;)LVg/E;
     .locals 4
 
     const-string v0, "androidx.lifecycle.ViewModelCoroutineScope.JOB_KEY"
@@ -43,7 +43,7 @@
 
     move-result-object v1
 
-    check-cast v1, LSg/E;
+    check-cast v1, LVg/E;
 
     if-eqz v1, :cond_0
 
@@ -52,29 +52,29 @@
     :cond_0
     new-instance v1, Landroidx/lifecycle/CloseableCoroutineScope;
 
-    invoke-static {}, LF0/j;->b()LSg/D0;
+    invoke-static {}, Lpc/e;->a()LVg/B0;
 
     move-result-object v2
 
-    sget-object v3, LSg/V;->a:LZg/c;
+    sget-object v3, LVg/T;->a:Ldh/c;
 
-    sget-object v3, LXg/o;->a:LTg/f;
+    sget-object v3, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {v3}, LTg/f;->k()LTg/f;
+    invoke-virtual {v3}, LWg/f;->h()LWg/f;
 
     move-result-object v3
 
-    invoke-static {v2, v3}, Lof/h$a$a;->d(Lof/h$a;Lof/h;)Lof/h;
+    invoke-static {v2, v3}, Lrf/g$a$a;->d(Lrf/g$a;Lrf/g;)Lrf/g;
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, Landroidx/lifecycle/CloseableCoroutineScope;-><init>(Lof/h;)V
+    invoke-direct {v1, v2}, Landroidx/lifecycle/CloseableCoroutineScope;-><init>(Lrf/g;)V
 
     invoke-virtual {p0, v0, v1}, Landroidx/lifecycle/ViewModel;->setTagIfAbsent(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, LSg/E;
+    check-cast p0, LVg/E;
 
     return-object p0
 .end method

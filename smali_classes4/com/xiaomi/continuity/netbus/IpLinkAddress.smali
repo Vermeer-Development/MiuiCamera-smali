@@ -86,7 +86,7 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Lcom/xiaomi/continuity/netbus/IpLinkAddress$Ip;
@@ -95,7 +95,6 @@
 
     iput-object v0, p0, Lcom/xiaomi/continuity/netbus/IpLinkAddress;->mIp:Lcom/xiaomi/continuity/netbus/IpLinkAddress$Ip;
 
-    :goto_0
     return-void
 .end method
 
@@ -199,13 +198,12 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/xiaomi/continuity/netbus/IpLinkAddress;->mIp:Lcom/xiaomi/continuity/netbus/IpLinkAddress$Ip;
 
     invoke-virtual {p0, p1, p2}, Lcom/xiaomi/continuity/netbus/IpLinkAddress$Ip;->writeToParcel(Landroid/os/Parcel;I)V
 
-    :goto_0
     return-void
 .end method

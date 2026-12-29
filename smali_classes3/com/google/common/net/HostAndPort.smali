@@ -7,9 +7,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtCompatible;
 .end annotation
 
@@ -106,7 +103,9 @@
 .end method
 
 .method public static fromString(Ljava/lang/String;)Lcom/google/common/net/HostAndPort;
-    .locals 8
+    .locals 7
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     invoke-static {p0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -179,20 +178,20 @@
     :goto_1
     const/4 v4, 0x0
 
-    move-object v5, p0
-
-    move-object v7, v4
+    move-object v5, v4
 
     move v4, v0
 
-    move-object v0, v7
+    move-object v0, v5
+
+    move-object v5, p0
 
     :goto_2
     invoke-static {v0}, Lcom/google/common/base/Strings;->isNullOrEmpty(Ljava/lang/String;)Z
 
     move-result v6
 
-    if-nez v6, :cond_5
+    if-nez v6, :cond_4
 
     const-string v1, "+"
 
@@ -237,37 +236,23 @@
 
     invoke-static {v0, v2, p0}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;Ljava/lang/Object;)V
 
-    goto :goto_5
+    goto :goto_4
 
     :catch_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
+    const-string v1, "Unparseable port number: "
 
-    move-result v1
-
-    const-string v2, "Unparseable port number: "
-
-    if-eqz v1, :cond_4
-
-    invoke-virtual {v2, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_4
-
-    :cond_4
-    new-instance p0, Ljava/lang/String;
-
-    invoke-direct {p0, v2}, Ljava/lang/String;-><init>(Ljava/lang/String;)V
-
-    :goto_4
     invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     throw v0
 
-    :cond_5
-    :goto_5
+    :cond_4
+    :goto_4
     new-instance p0, Lcom/google/common/net/HostAndPort;
 
     invoke-direct {p0, v5, v1, v4}, Lcom/google/common/net/HostAndPort;-><init>(Ljava/lang/String;IZ)V
@@ -416,12 +401,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -429,10 +413,6 @@
 # virtual methods
 .method public equals(Ljava/lang/Object;)Z
     .locals 4
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, 0x1
 
@@ -445,7 +425,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_1
 
     check-cast p1, Lcom/google/common/net/HostAndPort;
 
@@ -465,15 +445,9 @@
 
     if-ne p0, p1, :cond_1
 
-    goto :goto_0
-
-    :cond_1
-    move v0, v2
-
-    :goto_0
     return v0
 
-    :cond_2
+    :cond_1
     return v2
 .end method
 
@@ -508,7 +482,9 @@
 
     if-eqz v0, :cond_0
 
-    iget p1, p0, Lcom/google/common/net/HostAndPort;->port:I
+    iget p0, p0, Lcom/google/common/net/HostAndPort;->port:I
+
+    return p0
 
     :cond_0
     return p1
@@ -523,12 +499,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -556,6 +531,8 @@
 
 .method public requireBracketsForIPv6()Lcom/google/common/net/HostAndPort;
     .locals 3
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     iget-boolean v0, p0, Lcom/google/common/net/HostAndPort;->hasBracketlessColons:Z
 

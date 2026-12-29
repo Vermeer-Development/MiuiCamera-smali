@@ -1,44 +1,86 @@
-.class public final LOd/b;
+.class public final synthetic LOd/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/faceunity/pta_helper/encode/RecordListener;
+.implements LCf/a;
 
 
 # instance fields
-.field public a:Ljava/lang/Object;
+.field public final synthetic a:I
+
+.field public final synthetic b:Ljava/lang/Object;
 
 
-# virtual methods
-.method public onRecoreCancel()V
-    .locals 1
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+    .locals 0
 
-    iget-object p0, p0, LOd/b;->a:Ljava/lang/Object;
+    iput p2, p0, LOd/b;->a:I
 
-    check-cast p0, Lqe/q;
+    iput-object p1, p0, LOd/b;->b:Ljava/lang/Object;
 
-    const-string v0, "record gif Cancel"
-
-    invoke-virtual {p0, v0}, Lqe/q;->onError(Ljava/lang/String;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
-.method public onRecoreEnd(Ljava/lang/String;)V
-    .locals 1
 
-    const-string v0, "p0"
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    iget v0, p0, LOd/b;->a:I
 
-    iget-object p0, p0, LOd/b;->a:Ljava/lang/Object;
+    packed-switch v0, :pswitch_data_0
 
-    check-cast p0, Lqe/q;
+    iget-object p0, p0, LOd/b;->b:Ljava/lang/Object;
 
-    const/4 v0, 0x1
+    check-cast p0, Landroidx/appfunctions/internal/AggregatedAppFunctionInventory;
 
-    invoke-virtual {p0, p1, v0}, Lqe/q;->b(Ljava/lang/String;Z)V
+    invoke-static {p0}, Landroidx/appfunctions/internal/AggregatedAppFunctionInventory;->b(Landroidx/appfunctions/internal/AggregatedAppFunctionInventory;)Landroidx/appfunctions/metadata/AppFunctionComponentsMetadata;
 
-    return-void
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_0
+    new-instance v0, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper;
+
+    invoke-direct {v0}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper;-><init>()V
+
+    iget-object p0, p0, LOd/b;->b:Ljava/lang/Object;
+
+    check-cast p0, LTd/a;
+
+    iget-object p0, p0, LTd/a;->k:LTd/a$a;
+
+    invoke-virtual {v0, p0}, Lcom/faceunity/core/media/photo/FUPhotoRecordHelper;->bindListener(Lcom/faceunity/core/media/photo/FUPhotoRecordHelper$OnPhotoRecordingListener;)V
+
+    return-object v0
+
+    :pswitch_1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "onSubItemSelected   subKey:"
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, LOd/b;->b:Ljava/lang/Object;
+
+    check-cast p0, Ljava/lang/String;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

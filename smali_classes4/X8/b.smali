@@ -3,208 +3,85 @@
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:LX8/c;
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-.end field
+# instance fields
+.field public final a:I
+
+.field public final b:I
+
+.field public final c:I
+
+.field public final d:D
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(IIID)V
+    .locals 0
 
-    new-instance v0, LX8/c;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, LX8/c;-><init>()V
+    iput p1, p0, LX8/b;->a:I
 
-    sput-object v0, LX8/b;->a:LX8/c;
+    iput p2, p0, LX8/b;->b:I
+
+    iput p3, p0, LX8/b;->c:I
+
+    iput-wide p4, p0, LX8/b;->d:D
 
     return-void
 .end method
 
-.method public static a(Ljava/lang/String;)V
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
     .locals 3
-    .param p0    # Ljava/lang/String;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
 
-    sget-object v0, LX8/b;->a:LX8/c;
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    if-nez p0, :cond_0
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string p0, "null"
+    iget v1, p0, LX8/b;->a:I
 
-    goto/16 :goto_0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, "\u5e74"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, LX8/b;->b:I
+
+    if-gez v1, :cond_0
+
+    const-string v2, "\u95f0"
+
+    goto :goto_0
 
     :cond_0
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-string v2, ""
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :goto_0
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v1
+    sget-object v2, LY8/a;->d:[Ljava/lang/String;
 
-    invoke-virtual {v1}, Ljava/lang/Class;->isArray()Z
+    invoke-static {v1}, Ljava/lang/Math;->abs(I)I
 
     move-result v1
 
-    if-nez v1, :cond_1
+    aget-object v1, v2, v1
 
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object p0
+    const-string v1, "\u6708("
 
-    goto/16 :goto_0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    :cond_1
-    instance-of v1, p0, [Z
+    iget p0, p0, LX8/b;->c:I
 
-    if-eqz v1, :cond_2
+    const-string v1, "\u5929)"
 
-    check-cast p0, [Z
-
-    invoke-static {p0}, Ljava/util/Arrays;->toString([Z)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_0
-
-    :cond_2
-    instance-of v1, p0, [B
-
-    if-eqz v1, :cond_3
-
-    check-cast p0, [B
-
-    invoke-static {p0}, Ljava/util/Arrays;->toString([B)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_0
-
-    :cond_3
-    instance-of v1, p0, [C
-
-    if-eqz v1, :cond_4
-
-    check-cast p0, [C
-
-    invoke-static {p0}, Ljava/util/Arrays;->toString([C)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_0
-
-    :cond_4
-    instance-of v1, p0, [S
-
-    if-eqz v1, :cond_5
-
-    check-cast p0, [S
-
-    invoke-static {p0}, Ljava/util/Arrays;->toString([S)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_0
-
-    :cond_5
-    instance-of v1, p0, [I
-
-    if-eqz v1, :cond_6
-
-    check-cast p0, [I
-
-    invoke-static {p0}, Ljava/util/Arrays;->toString([I)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_0
-
-    :cond_6
-    instance-of v1, p0, [J
-
-    if-eqz v1, :cond_7
-
-    check-cast p0, [J
-
-    invoke-static {p0}, Ljava/util/Arrays;->toString([J)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_0
-
-    :cond_7
-    instance-of v1, p0, [F
-
-    if-eqz v1, :cond_8
-
-    check-cast p0, [F
-
-    invoke-static {p0}, Ljava/util/Arrays;->toString([F)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_0
-
-    :cond_8
-    instance-of v1, p0, [D
-
-    if-eqz v1, :cond_9
-
-    check-cast p0, [D
-
-    invoke-static {p0}, Ljava/util/Arrays;->toString([D)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_0
-
-    :cond_9
-    instance-of v1, p0, [Ljava/lang/Object;
-
-    if-eqz v1, :cond_a
-
-    check-cast p0, [Ljava/lang/Object;
-
-    invoke-static {p0}, Ljava/util/Arrays;->deepToString([Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p0
-
-    goto :goto_0
-
-    :cond_a
-    const-string p0, "Couldn\'t find a correct type for the object"
-
-    :goto_0
-    const/4 v1, 0x0
-
-    new-array v1, v1, [Ljava/lang/Object;
-
-    const/4 v2, 0x3
-
-    invoke-virtual {v0, v2, p0, v1}, LX8/c;->a(ILjava/lang/String;[Ljava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public static varargs b(Ljava/lang/String;[Ljava/lang/Object;)V
-    .locals 2
-    .param p0    # Ljava/lang/String;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p1    # [Ljava/lang/Object;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
-
-    const/4 v0, 0x6
-
-    sget-object v1, LX8/b;->a:LX8/c;
-
-    invoke-virtual {v1, v0, p0, p1}, LX8/c;->a(ILjava/lang/String;[Ljava/lang/Object;)V
-
-    return-void
+    return-object p0
 .end method

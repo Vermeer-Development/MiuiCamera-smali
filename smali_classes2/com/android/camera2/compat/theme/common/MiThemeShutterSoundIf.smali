@@ -9,7 +9,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "LY/b;",
+            "La0/b;",
             ">;"
         }
     .end annotation

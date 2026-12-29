@@ -158,7 +158,7 @@
 
     move-object/from16 v1, p1
 
-    invoke-virtual/range {p1 .. p1}, Ljava/util/HashMap;->keySet()Ljava/util/Set;
+    invoke-virtual {v1}, Ljava/util/HashMap;->keySet()Ljava/util/Set;
 
     move-result-object v2
 
@@ -523,7 +523,7 @@
 
     if-nez v0, :cond_7
 
-    const-string v0, "pathRotate"
+    const-string/jumbo v0, "pathRotate"
 
     invoke-virtual {p1, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
@@ -669,7 +669,7 @@
     goto/16 :goto_1
 
     :sswitch_2
-    const-string v0, "pathRotate"
+    const-string/jumbo v0, "pathRotate"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -701,7 +701,7 @@
     goto/16 :goto_1
 
     :sswitch_4
-    const-string v0, "phase"
+    const-string/jumbo v0, "phase"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -765,7 +765,7 @@
     goto/16 :goto_1
 
     :sswitch_8
-    const-string v0, "pivotY"
+    const-string/jumbo v0, "pivotY"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -781,7 +781,7 @@
     goto/16 :goto_1
 
     :sswitch_9
-    const-string v0, "pivotX"
+    const-string/jumbo v0, "pivotX"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -797,7 +797,7 @@
     goto/16 :goto_1
 
     :sswitch_a
-    const-string v0, "period"
+    const-string/jumbo v0, "period"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -829,7 +829,7 @@
     goto/16 :goto_1
 
     :sswitch_c
-    const-string v0, "offset"
+    const-string/jumbo v0, "offset"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -1147,7 +1147,7 @@
     goto/16 :goto_0
 
     :sswitch_0
-    const-string v1, "pathRotate"
+    const-string/jumbo v1, "pathRotate"
 
     invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -1163,7 +1163,7 @@
     goto/16 :goto_0
 
     :sswitch_1
-    const-string v1, "phase"
+    const-string/jumbo v1, "phase"
 
     invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -1259,7 +1259,7 @@
     goto :goto_0
 
     :sswitch_7
-    const-string v1, "offset"
+    const-string/jumbo v1, "offset"
 
     invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -1444,8 +1444,6 @@
     iget p0, p0, Landroidx/constraintlayout/core/motion/key/MotionKeyCycle;->mRotationX:F
 
     return p0
-
-    nop
 
     :sswitch_data_0
     .sparse-switch

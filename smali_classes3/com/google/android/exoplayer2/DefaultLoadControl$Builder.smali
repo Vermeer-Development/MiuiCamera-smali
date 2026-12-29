@@ -102,7 +102,7 @@
     iput-object v0, p0, Lcom/google/android/exoplayer2/DefaultLoadControl$Builder;->allocator:Lcom/google/android/exoplayer2/upstream/DefaultAllocator;
 
     :cond_0
-    new-instance v0, Lcom/google/android/exoplayer2/DefaultLoadControl;
+    new-instance v3, Lcom/google/android/exoplayer2/DefaultLoadControl;
 
     iget-object v4, p0, Lcom/google/android/exoplayer2/DefaultLoadControl$Builder;->allocator:Lcom/google/android/exoplayer2/upstream/DefaultAllocator;
 
@@ -122,11 +122,9 @@
 
     iget-boolean v12, p0, Lcom/google/android/exoplayer2/DefaultLoadControl$Builder;->retainBackBufferFromKeyframe:Z
 
-    move-object v3, v0
-
     invoke-direct/range {v3 .. v12}, Lcom/google/android/exoplayer2/DefaultLoadControl;-><init>(Lcom/google/android/exoplayer2/upstream/DefaultAllocator;IIIIIZIZ)V
 
-    return-object v0
+    return-object v3
 .end method
 
 .method public createDefaultLoadControl()Lcom/google/android/exoplayer2/DefaultLoadControl;

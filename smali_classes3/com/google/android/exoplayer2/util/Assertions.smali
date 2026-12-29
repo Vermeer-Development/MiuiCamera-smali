@@ -14,8 +14,6 @@
 
 .method public static checkArgument(Z)V
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     if-eqz p0, :cond_0
 
@@ -32,8 +30,6 @@
 
 .method public static checkArgument(ZLjava/lang/Object;)V
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     if-eqz p0, :cond_0
 
@@ -54,8 +50,6 @@
 
 .method public static checkIndex(III)I
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     if-lt p0, p1, :cond_0
 
@@ -73,8 +67,6 @@
 
 .method public static checkMainThread()V
     .locals 2
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
 
@@ -104,14 +96,6 @@
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "#1"
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     .line 1
     invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -137,14 +121,6 @@
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "#1"
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     .line 3
     invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -182,15 +158,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "#1"
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
-
     .line 1
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -213,15 +180,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "#1"
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
-
     if-eqz p0, :cond_0
 
     return-object p0
@@ -241,8 +199,6 @@
 
 .method public static checkState(Z)V
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     if-eqz p0, :cond_0
 
@@ -259,8 +215,6 @@
 
 .method public static checkState(ZLjava/lang/Object;)V
     .locals 0
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     if-eqz p0, :cond_0
 
@@ -293,15 +247,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "#1"
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
-
     if-eqz p0, :cond_0
 
     return-object p0
@@ -329,15 +274,6 @@
             "Ljava/lang/Object;",
             ")TT;"
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "#1"
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
     .end annotation
 
     if-eqz p0, :cond_0

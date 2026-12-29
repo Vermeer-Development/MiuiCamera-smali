@@ -28,20 +28,20 @@
 
 
 # instance fields
-.field private final applicationContextProvider:Ljf/a;
+.field private final applicationContextProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Landroid/content/Context;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final creationContextFactoryProvider:Ljf/a;
+.field private final creationContextFactoryProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/backends/CreationContextFactory;",
             ">;"
         }
@@ -50,15 +50,15 @@
 
 
 # direct methods
-.method public constructor <init>(Ljf/a;Ljf/a;)V
+.method public constructor <init>(Lmf/a;Lmf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Landroid/content/Context;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/backends/CreationContextFactory;",
             ">;)V"
         }
@@ -66,22 +66,22 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;->applicationContextProvider:Ljf/a;
+    iput-object p1, p0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;->applicationContextProvider:Lmf/a;
 
-    iput-object p2, p0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;->creationContextFactoryProvider:Ljf/a;
+    iput-object p2, p0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;->creationContextFactoryProvider:Lmf/a;
 
     return-void
 .end method
 
-.method public static create(Ljf/a;Ljf/a;)Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;
+.method public static create(Lmf/a;Lmf/a;)Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Landroid/content/Context;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/backends/CreationContextFactory;",
             ">;)",
             "Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;"
@@ -90,7 +90,7 @@
 
     new-instance v0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;-><init>(Ljf/a;Ljf/a;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;-><init>(Lmf/a;Lmf/a;)V
 
     return-object v0
 .end method
@@ -113,17 +113,17 @@
     .locals 1
 
     .line 2
-    iget-object v0, p0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;->applicationContextProvider:Ljf/a;
+    iget-object v0, p0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;->applicationContextProvider:Lmf/a;
 
-    invoke-interface {v0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Landroid/content/Context;
 
-    iget-object p0, p0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;->creationContextFactoryProvider:Ljf/a;
+    iget-object p0, p0, Lcom/google/android/datatransport/runtime/backends/MetadataBackendRegistry_Factory;->creationContextFactoryProvider:Lmf/a;
 
-    invoke-interface {p0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {p0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object p0
 

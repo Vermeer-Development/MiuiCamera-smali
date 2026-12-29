@@ -61,11 +61,11 @@
 
     move-result-object p0
 
-    new-instance v0, Lcom/xiaomi/milive/mode/f;
+    new-instance v0, LH1/b;
 
-    const/4 v1, 0x5
+    const/16 v1, 0x14
 
-    invoke-direct {v0, p1, v1}, Lcom/xiaomi/milive/mode/f;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LH1/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

@@ -34,7 +34,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     instance-of v0, p0, Ljava/io/Closeable;
@@ -48,7 +48,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :cond_1
     instance-of v0, p0, Ljava/lang/AutoCloseable;
@@ -62,7 +62,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :cond_2
     instance-of v0, p0, Ljava/util/zip/ZipFile;
@@ -285,7 +285,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v1}, LA3/E2;->e(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v1}, LC/X2;->c(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -304,7 +304,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v2}, LA3/E2;->e(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v2}, LC/X2;->c(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -681,7 +681,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v0}, LA3/E2;->e(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/X2;->c(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1031,11 +1031,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

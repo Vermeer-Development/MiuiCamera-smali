@@ -35,11 +35,11 @@
 
     invoke-virtual {p0, p2}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    sget p2, LCh/a$j;->miuix_appcompat_action_end_menu_item_child_layout:I
+    sget p2, LGh/a$j;->miuix_appcompat_action_end_menu_item_child_layout:I
 
     invoke-static {p1, p2, p0}, Landroid/view/View;->inflate(Landroid/content/Context;ILandroid/view/ViewGroup;)Landroid/view/View;
 
-    sget p1, LCh/a$h;->action_menu_item_child_icon:I
+    sget p1, LGh/a$h;->action_menu_item_child_icon:I
 
     invoke-virtual {p0, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -181,14 +181,13 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p1, Lmiuix/appcompat/internal/view/menu/f;->e:Ljava/lang/CharSequence;
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -260,7 +259,7 @@
 
     iget v2, v0, Lmiuix/appcompat/internal/view/menu/f;->a:I
 
-    sget v3, LCh/a$h;->more:I
+    sget v3, LGh/a$h;->more:I
 
     const/4 v4, 0x0
 

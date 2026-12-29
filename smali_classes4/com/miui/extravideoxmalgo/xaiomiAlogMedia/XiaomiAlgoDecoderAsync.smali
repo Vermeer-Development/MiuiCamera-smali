@@ -56,7 +56,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -303,7 +303,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-void
 
     :cond_1
     add-int/lit8 p1, p1, 0x1
@@ -315,7 +315,7 @@
     const-string p2, "mDecoder.Exception\uff1a   "
 
     .line 32
-    invoke-static {p1, p2}, LA/Q;->i(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LB2/m;->f(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -328,7 +328,6 @@
     iput-object p1, p0, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/XiaomiAlgoDecoderAsync;->mInitException:Ljava/lang/Exception;
 
     :cond_2
-    :goto_3
     return-void
 .end method
 
@@ -385,13 +384,13 @@
 
     const-string v5, "X"
 
-    invoke-static {v0, v1, v3, v4, v5}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v3, v4, v5}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
     const-string v1, ".yuv"
 
-    invoke-static {v0, v1, v2}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, v2}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -660,15 +659,15 @@
 
     iget-object v0, p0, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/XiaomiAlgoDecoderAsync;->mHandler:Landroid/os/Handler;
 
-    new-instance v1, LA/k;
+    new-instance v1, LC/T0;
 
-    const/16 v2, 0x1a
+    const/16 v2, 0x15
 
-    invoke-direct {v1, p0, v2}, LA/k;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/T0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/XiaomiAlgoDecoderAsync;->mListener:Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/XiaomiAlgoDecoderAsync$DecodeUpdateListener;
@@ -678,6 +677,5 @@
     invoke-interface {p0, v0}, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/XiaomiAlgoDecoderAsync$DecodeUpdateListener;->onDecodeStop(Z)V
 
     :cond_2
-    :goto_0
     return-void
 .end method

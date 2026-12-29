@@ -15,95 +15,95 @@
 
 
 # static fields
-.field public static final exo_controls_cc_disabled_description:I = 0x7f140640
+.field public static final exo_controls_cc_disabled_description:I = 0x7f140696
 
-.field public static final exo_controls_cc_enabled_description:I = 0x7f140641
+.field public static final exo_controls_cc_enabled_description:I = 0x7f140697
 
-.field public static final exo_controls_custom_playback_speed:I = 0x7f140642
+.field public static final exo_controls_custom_playback_speed:I = 0x7f140698
 
-.field public static final exo_controls_fastforward_description:I = 0x7f140643
+.field public static final exo_controls_fastforward_description:I = 0x7f140699
 
-.field public static final exo_controls_fullscreen_enter_description:I = 0x7f140644
+.field public static final exo_controls_fullscreen_enter_description:I = 0x7f14069a
 
-.field public static final exo_controls_fullscreen_exit_description:I = 0x7f140645
+.field public static final exo_controls_fullscreen_exit_description:I = 0x7f14069b
 
-.field public static final exo_controls_hide:I = 0x7f140646
+.field public static final exo_controls_hide:I = 0x7f14069c
 
-.field public static final exo_controls_next_description:I = 0x7f140647
+.field public static final exo_controls_next_description:I = 0x7f14069d
 
-.field public static final exo_controls_overflow_hide_description:I = 0x7f140648
+.field public static final exo_controls_overflow_hide_description:I = 0x7f14069e
 
-.field public static final exo_controls_overflow_show_description:I = 0x7f140649
+.field public static final exo_controls_overflow_show_description:I = 0x7f14069f
 
-.field public static final exo_controls_pause_description:I = 0x7f14064a
+.field public static final exo_controls_pause_description:I = 0x7f1406a0
 
-.field public static final exo_controls_play_description:I = 0x7f14064b
+.field public static final exo_controls_play_description:I = 0x7f1406a1
 
-.field public static final exo_controls_playback_speed:I = 0x7f14064c
+.field public static final exo_controls_playback_speed:I = 0x7f1406a2
 
-.field public static final exo_controls_previous_description:I = 0x7f14064d
+.field public static final exo_controls_previous_description:I = 0x7f1406a3
 
-.field public static final exo_controls_repeat_all_description:I = 0x7f14064e
+.field public static final exo_controls_repeat_all_description:I = 0x7f1406a4
 
-.field public static final exo_controls_repeat_off_description:I = 0x7f14064f
+.field public static final exo_controls_repeat_off_description:I = 0x7f1406a5
 
-.field public static final exo_controls_repeat_one_description:I = 0x7f140650
+.field public static final exo_controls_repeat_one_description:I = 0x7f1406a6
 
-.field public static final exo_controls_rewind_description:I = 0x7f140651
+.field public static final exo_controls_rewind_description:I = 0x7f1406a7
 
-.field public static final exo_controls_seek_bar_description:I = 0x7f140652
+.field public static final exo_controls_seek_bar_description:I = 0x7f1406a8
 
-.field public static final exo_controls_settings_description:I = 0x7f140653
+.field public static final exo_controls_settings_description:I = 0x7f1406a9
 
-.field public static final exo_controls_show:I = 0x7f140654
+.field public static final exo_controls_show:I = 0x7f1406aa
 
-.field public static final exo_controls_shuffle_off_description:I = 0x7f140655
+.field public static final exo_controls_shuffle_off_description:I = 0x7f1406ab
 
-.field public static final exo_controls_shuffle_on_description:I = 0x7f140656
+.field public static final exo_controls_shuffle_on_description:I = 0x7f1406ac
 
-.field public static final exo_controls_stop_description:I = 0x7f140657
+.field public static final exo_controls_stop_description:I = 0x7f1406ad
 
-.field public static final exo_controls_time_placeholder:I = 0x7f140658
+.field public static final exo_controls_time_placeholder:I = 0x7f1406ae
 
-.field public static final exo_controls_vr_description:I = 0x7f140659
+.field public static final exo_controls_vr_description:I = 0x7f1406af
 
-.field public static final exo_item_list:I = 0x7f140663
+.field public static final exo_item_list:I = 0x7f1406b9
 
-.field public static final exo_track_bitrate:I = 0x7f140664
+.field public static final exo_track_bitrate:I = 0x7f1406ba
 
-.field public static final exo_track_mono:I = 0x7f140665
+.field public static final exo_track_mono:I = 0x7f1406bb
 
-.field public static final exo_track_resolution:I = 0x7f140666
+.field public static final exo_track_resolution:I = 0x7f1406bc
 
-.field public static final exo_track_role_alternate:I = 0x7f140667
+.field public static final exo_track_role_alternate:I = 0x7f1406bd
 
-.field public static final exo_track_role_closed_captions:I = 0x7f140668
+.field public static final exo_track_role_closed_captions:I = 0x7f1406be
 
-.field public static final exo_track_role_commentary:I = 0x7f140669
+.field public static final exo_track_role_commentary:I = 0x7f1406bf
 
-.field public static final exo_track_role_supplementary:I = 0x7f14066a
+.field public static final exo_track_role_supplementary:I = 0x7f1406c0
 
-.field public static final exo_track_selection_auto:I = 0x7f14066b
+.field public static final exo_track_selection_auto:I = 0x7f1406c1
 
-.field public static final exo_track_selection_none:I = 0x7f14066c
+.field public static final exo_track_selection_none:I = 0x7f1406c2
 
-.field public static final exo_track_selection_title_audio:I = 0x7f14066d
+.field public static final exo_track_selection_title_audio:I = 0x7f1406c3
 
-.field public static final exo_track_selection_title_text:I = 0x7f14066e
+.field public static final exo_track_selection_title_text:I = 0x7f1406c4
 
-.field public static final exo_track_selection_title_video:I = 0x7f14066f
+.field public static final exo_track_selection_title_video:I = 0x7f1406c5
 
-.field public static final exo_track_stereo:I = 0x7f140670
+.field public static final exo_track_stereo:I = 0x7f1406c6
 
-.field public static final exo_track_surround:I = 0x7f140671
+.field public static final exo_track_surround:I = 0x7f1406c7
 
-.field public static final exo_track_surround_5_point_1:I = 0x7f140672
+.field public static final exo_track_surround_5_point_1:I = 0x7f1406c8
 
-.field public static final exo_track_surround_7_point_1:I = 0x7f140673
+.field public static final exo_track_surround_7_point_1:I = 0x7f1406c9
 
-.field public static final exo_track_unknown:I = 0x7f140674
+.field public static final exo_track_unknown:I = 0x7f1406ca
 
-.field public static final status_bar_notification_info_overflow:I = 0x7f141013
+.field public static final status_bar_notification_info_overflow:I = 0x7f14119a
 
 
 # direct methods

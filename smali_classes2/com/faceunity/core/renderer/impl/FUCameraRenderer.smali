@@ -17,7 +17,7 @@
         "cameraConfig",
         "bindCameraConfig",
         "(Lcom/faceunity/core/camera/entity/FUCameraConfig;)Lcom/faceunity/core/renderer/impl/FUCameraRenderer;",
-        "Lkf/A;",
+        "Lnf/x;",
         "pauseRender",
         "resumeRender",
         "Landroid/opengl/EGLConfig;",
@@ -60,7 +60,7 @@
         "mFUCameraPrepare",
         "Z",
         "mFUCameraInputData$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMFUCameraInputData",
         "mFUCameraInputData",
         "Ljava/lang/Object;",
@@ -103,7 +103,7 @@
 
 .field private mFUCameraConfig:Lcom/faceunity/core/camera/entity/FUCameraConfig;
 
-.field private final mFUCameraInputData$delegate:Lkf/f;
+.field private final mFUCameraInputData$delegate:Lnf/e;
 
 .field private final mFUCameraInputDataLock:Ljava/lang/Object;
 
@@ -115,11 +115,11 @@
 
 .field private mProgramTextureOES:Lcom/faceunity/toolbox/program/FUProgramTextureOES;
 
-.field private final mSensor$delegate:Lkf/f;
+.field private final mSensor$delegate:Lnf/e;
 
 .field private final mSensorEventListener:Lcom/faceunity/core/renderer/impl/FUCameraRenderer$mSensorEventListener$1;
 
-.field private final mSensorManager$delegate:Lkf/f;
+.field private final mSensorManager$delegate:Lnf/e;
 
 
 # direct methods
@@ -142,11 +142,11 @@
 
     invoke-direct {v0, p0}, Lcom/faceunity/core/renderer/impl/FUCameraRenderer$mFUCameraInputData$2;-><init>(Lcom/faceunity/core/renderer/impl/FUCameraRenderer;)V
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->mFUCameraInputData$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->mFUCameraInputData$delegate:Lnf/e;
 
     new-instance v0, Ljava/lang/Object;
 
@@ -156,21 +156,21 @@
 
     sget-object v0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer$mSensorManager$2;->INSTANCE:Lcom/faceunity/core/renderer/impl/FUCameraRenderer$mSensorManager$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->mSensorManager$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->mSensorManager$delegate:Lnf/e;
 
     new-instance v0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer$mSensor$2;
 
     invoke-direct {v0, p0}, Lcom/faceunity/core/renderer/impl/FUCameraRenderer$mSensor$2;-><init>(Lcom/faceunity/core/renderer/impl/FUCameraRenderer;)V
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->mSensor$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->mSensor$delegate:Lnf/e;
 
     new-instance v0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer$mOnFUCameraListener$1;
 
@@ -340,9 +340,9 @@
 .method private final getMFUCameraInputData()Lcom/faceunity/core/entity/FURenderInputData;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->mFUCameraInputData$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->mFUCameraInputData$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -354,9 +354,9 @@
 .method private final getMSensor()Landroid/hardware/Sensor;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->mSensor$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->mSensor$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -368,9 +368,9 @@
 .method private final getMSensorManager()Landroid/hardware/SensorManager;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->mSensorManager$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->mSensorManager$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -516,7 +516,7 @@
 
     invoke-virtual {v2, v1, p0, v0}, Lcom/faceunity/toolbox/program/FUProgramTexture2d;->drawFrame(I[F[F)V
 
-    goto :goto_2
+    return-void
 
     :cond_2
     if-eqz v2, :cond_4
@@ -570,7 +570,6 @@
     invoke-virtual {v2, p0, v1, v0}, Lcom/faceunity/toolbox/program/FUProgramTextureOES;->drawFrame(I[F[F)V
 
     :cond_4
-    :goto_2
     return-void
 .end method
 

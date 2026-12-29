@@ -1,11 +1,11 @@
 .class final Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;
-.super Lqf/c;
+.super Ltf/c;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;->updateData(Lzf/p;Lof/e;)Ljava/lang/Object;
+    value = Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;->updateData(LCf/p;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -23,7 +23,7 @@
     xi = 0x30
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.datastore.core.DataStoreImpl$InitDataStore$doRun$initData$1$api$1"
     f = "DataStoreImpl.kt"
     l = {
@@ -54,12 +54,12 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;Lof/e;)V
+.method public constructor <init>(Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;Lrf/e;)V
     .locals 0
 
     iput-object p1, p0, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1$updateData$1;->this$0:Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;
 
-    invoke-direct {p0, p2}, Lqf/c;-><init>(Lof/e;)V
+    invoke-direct {p0, p2}, Ltf/c;-><init>(Lrf/e;)V
 
     return-void
 .end method
@@ -83,7 +83,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0, p0}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;->updateData(Lzf/p;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, p0}, Landroidx/datastore/core/DataStoreImpl$InitDataStore$doRun$initData$1$api$1;->updateData(LCf/p;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

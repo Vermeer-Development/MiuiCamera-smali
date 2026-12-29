@@ -1,103 +1,239 @@
 .class public final Lcom/android/camera/ui/o0;
-.super Lmiuix/animation/listener/TransitionListener;
+.super Landroid/widget/LinearLayout;
 .source "SourceFile"
 
 
+# annotations
+.annotation build Landroid/annotation/SuppressLint;
+    value = {
+        "AppCompatCustomView"
+    }
+.end annotation
+
+
+# static fields
+.field public static final synthetic w:I
+
+
 # instance fields
-.field public final synthetic a:Lcom/android/camera/ui/p0;
+.field public a:Ljava/lang/String;
 
+.field public b:Ljava/lang/String;
 
-# direct methods
-.method public constructor <init>(Lcom/android/camera/ui/p0;)V
-    .locals 0
+.field public c:Ljava/lang/String;
 
-    iput-object p1, p0, Lcom/android/camera/ui/o0;->a:Lcom/android/camera/ui/p0;
+.field public d:F
 
-    invoke-direct {p0}, Lmiuix/animation/listener/TransitionListener;-><init>()V
+.field public e:F
 
-    return-void
-.end method
+.field public f:F
+
+.field public g:Landroid/graphics/Paint;
+
+.field public h:I
+
+.field public i:Landroid/content/Context;
+
+.field public j:Landroid/graphics/drawable/Drawable;
+
+.field public k:Z
+
+.field public l:F
+
+.field public m:F
+
+.field public n:F
+
+.field public o:F
+
+.field public p:F
+
+.field public q:F
+
+.field public r:F
+
+.field public s:Lcom/android/camera/ui/AdaptiveTextView;
+
+.field public t:Ljava/lang/String;
+
+.field public u:I
 
 
 # virtual methods
-.method public final onCancel(Ljava/lang/Object;)V
+.method public getCircle()Landroid/graphics/drawable/Drawable;
     .locals 0
 
-    invoke-super {p0, p1}, Lmiuix/animation/listener/TransitionListener;->onCancel(Ljava/lang/Object;)V
+    iget-object p0, p0, Lcom/android/camera/ui/o0;->j:Landroid/graphics/drawable/Drawable;
 
-    iget-object p0, p0, Lcom/android/camera/ui/o0;->a:Lcom/android/camera/ui/p0;
+    return-object p0
+.end method
 
-    const/4 p1, 0x1
+.method public getMaxLength()F
+    .locals 2
 
-    invoke-virtual {p0, p1}, Landroid/view/View;->setEnabled(Z)V
+    iget v0, p0, Lcom/android/camera/ui/o0;->r:F
+
+    iget v1, p0, Lcom/android/camera/ui/o0;->e:F
+
+    add-float/2addr v0, v1
+
+    iget v1, p0, Lcom/android/camera/ui/o0;->n:F
+
+    add-float/2addr v0, v1
+
+    iget p0, p0, Lcom/android/camera/ui/o0;->o:F
+
+    add-float/2addr v0, p0
+
+    return v0
+.end method
+
+.method public final onDraw(Landroid/graphics/Canvas;)V
+    .locals 19
+
+    move-object/from16 v0, p0
+
+    iget-object v1, v0, Lcom/android/camera/ui/o0;->g:Landroid/graphics/Paint;
+
+    iget v2, v0, Lcom/android/camera/ui/o0;->h:I
+
+    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setColor(I)V
+
+    iget-object v1, v0, Lcom/android/camera/ui/o0;->g:Landroid/graphics/Paint;
+
+    iget v2, v0, Lcom/android/camera/ui/o0;->q:F
+
+    float-to-int v2, v2
+
+    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setAlpha(I)V
+
+    iget-boolean v1, v0, Lcom/android/camera/ui/o0;->k:Z
+
+    const/high16 v2, 0x40000000    # 2.0f
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    move-result v1
+
+    int-to-float v4, v1
+
+    iget v7, v0, Lcom/android/camera/ui/o0;->f:F
+
+    div-float v8, v7, v2
+
+    div-float v9, v7, v2
+
+    iget-object v10, v0, Lcom/android/camera/ui/o0;->g:Landroid/graphics/Paint;
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    move-object/from16 v3, p1
+
+    invoke-virtual/range {v3 .. v10}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
+
+    move-result v1
+
+    int-to-float v14, v1
+
+    iget v15, v0, Lcom/android/camera/ui/o0;->f:F
+
+    div-float v16, v15, v2
+
+    div-float v17, v15, v2
+
+    iget-object v1, v0, Lcom/android/camera/ui/o0;->g:Landroid/graphics/Paint;
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    move-object/from16 v11, p1
+
+    move-object/from16 v18, v1
+
+    invoke-virtual/range {v11 .. v18}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+
+    :goto_0
+    invoke-super/range {p0 .. p1}, Landroid/widget/LinearLayout;->onDraw(Landroid/graphics/Canvas;)V
 
     return-void
 .end method
 
-.method public final onComplete(Ljava/lang/Object;)V
-    .locals 0
-
-    invoke-super {p0, p1}, Lmiuix/animation/listener/TransitionListener;->onComplete(Ljava/lang/Object;)V
-
-    iget-object p0, p0, Lcom/android/camera/ui/o0;->a:Lcom/android/camera/ui/p0;
-
-    const/4 p1, 0x1
-
-    invoke-virtual {p0, p1}, Landroid/view/View;->setEnabled(Z)V
-
-    return-void
-.end method
-
-.method public final onUpdate(Ljava/lang/Object;Ljava/util/Collection;)V
+.method public setCircleRes(I)V
     .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/Object;",
-            "Ljava/util/Collection<",
-            "Lmiuix/animation/listener/UpdateInfo;",
-            ">;)V"
-        }
-    .end annotation
+    .param p1    # I
+        .annotation build Landroidx/annotation/DrawableRes;
+        .end annotation
+    .end param
 
-    iget-object p0, p0, Lcom/android/camera/ui/o0;->a:Lcom/android/camera/ui/p0;
+    iget-object v0, p0, Lcom/android/camera/ui/o0;->i:Landroid/content/Context;
 
-    iget-object p1, p0, Lcom/android/camera/ui/p0;->c:Ljava/lang/String;
-
-    invoke-static {p2, p1}, Lmiuix/animation/listener/UpdateInfo;->findByName(Ljava/util/Collection;Ljava/lang/String;)Lmiuix/animation/listener/UpdateInfo;
+    invoke-virtual {v0, p1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
-    iget-object v0, p0, Lcom/android/camera/ui/p0;->b:Ljava/lang/String;
+    iput-object p1, p0, Lcom/android/camera/ui/o0;->j:Landroid/graphics/drawable/Drawable;
 
-    invoke-static {p2, v0}, Lmiuix/animation/listener/UpdateInfo;->findByName(Ljava/util/Collection;Ljava/lang/String;)Lmiuix/animation/listener/UpdateInfo;
+    return-void
+.end method
 
-    move-result-object p2
+.method public setCurrentBgAlphaValue(F)V
+    .locals 0
 
-    if-eqz p1, :cond_0
+    iput p1, p0, Lcom/android/camera/ui/o0;->q:F
 
-    if-eqz p2, :cond_0
+    return-void
+.end method
 
-    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+.method public setExpandAnimateLTR(Z)V
+    .locals 0
+
+    iput-boolean p1, p0, Lcom/android/camera/ui/o0;->k:Z
+
+    return-void
+.end method
+
+.method public setTextRes(I)V
+    .locals 1
+    .param p1    # I
+        .annotation build Landroidx/annotation/StringRes;
+        .end annotation
+    .end param
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
+    invoke-virtual {v0, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
-    invoke-virtual {p2}, Lmiuix/animation/listener/UpdateInfo;->getIntValue()I
+    move-result-object p1
 
-    move-result p2
+    iput-object p1, p0, Lcom/android/camera/ui/o0;->t:Ljava/lang/String;
 
-    invoke-virtual {v0, p2}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
+    return-void
+.end method
 
-    invoke-virtual {p1}, Lmiuix/animation/listener/UpdateInfo;->getIntValue()I
+.method public setmBackgroundColor(I)V
+    .locals 0
 
-    move-result p1
+    iput p1, p0, Lcom/android/camera/ui/o0;->h:I
 
-    iput p1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
+    return-void
+.end method
 
-    invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+.method public setmBgViewAlpha(F)V
+    .locals 0
 
-    :cond_0
+    iput p1, p0, Lcom/android/camera/ui/o0;->d:F
+
     return-void
 .end method

@@ -133,14 +133,14 @@
     return-object p0
 .end method
 
-.method public static concat(LHj/b;)Lio/reactivex/Flowable;
+.method public static concat(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/MaybeSource<",
             "+TT;>;>;)",
@@ -163,21 +163,21 @@
     const/4 v0, 0x2
 
     .line 15
-    invoke-static {p0, v0}, Lio/reactivex/Maybe;->concat(LHj/b;I)Lio/reactivex/Flowable;
+    invoke-static {p0, v0}, Lio/reactivex/Maybe;->concat(LKj/b;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static concat(LHj/b;I)Lio/reactivex/Flowable;
+.method public static concat(LKj/b;I)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/MaybeSource<",
             "+TT;>;>;I)",
@@ -219,7 +219,7 @@
 
     sget-object v2, Lio/reactivex/internal/util/ErrorMode;->IMMEDIATE:Lio/reactivex/internal/util/ErrorMode;
 
-    invoke-direct {v0, p0, v1, p1, v2}, Lio/reactivex/internal/operators/flowable/FlowableConcatMapPublisher;-><init>(LHj/b;Lio/reactivex/functions/Function;ILio/reactivex/internal/util/ErrorMode;)V
+    invoke-direct {v0, p0, v1, p1, v2}, Lio/reactivex/internal/operators/flowable/FlowableConcatMapPublisher;-><init>(LKj/b;Lio/reactivex/functions/Function;ILio/reactivex/internal/util/ErrorMode;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -671,14 +671,14 @@
     return-object p0
 .end method
 
-.method public static concatDelayError(LHj/b;)Lio/reactivex/Flowable;
+.method public static concatDelayError(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/MaybeSource<",
             "+TT;>;>;)",
@@ -699,7 +699,7 @@
     .end annotation
 
     .line 3
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -765,14 +765,14 @@
     return-object p0
 .end method
 
-.method public static concatEager(LHj/b;)Lio/reactivex/Flowable;
+.method public static concatEager(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/MaybeSource<",
             "+TT;>;>;)",
@@ -793,7 +793,7 @@
     .end annotation
 
     .line 2
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -1372,14 +1372,14 @@
     return-object p0
 .end method
 
-.method public static merge(LHj/b;)Lio/reactivex/Flowable;
+.method public static merge(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/MaybeSource<",
             "+TT;>;>;)",
@@ -1402,21 +1402,21 @@
     const v0, 0x7fffffff
 
     .line 2
-    invoke-static {p0, v0}, Lio/reactivex/Maybe;->merge(LHj/b;I)Lio/reactivex/Flowable;
+    invoke-static {p0, v0}, Lio/reactivex/Maybe;->merge(LKj/b;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static merge(LHj/b;I)Lio/reactivex/Flowable;
+.method public static merge(LKj/b;I)Lio/reactivex/Flowable;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/MaybeSource<",
             "+TT;>;>;I)",
@@ -1450,7 +1450,7 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableFlatMapPublisher;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableFlatMapPublisher;
 
     invoke-static {}, Lio/reactivex/internal/operators/maybe/MaybeToPublisher;->instance()Lio/reactivex/functions/Function;
 
@@ -1460,15 +1460,13 @@
 
     const/4 v6, 0x1
 
-    move-object v1, v0
-
     move-object v2, p0
 
     move v5, p1
 
-    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableFlatMapPublisher;-><init>(LHj/b;Lio/reactivex/functions/Function;ZII)V
+    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableFlatMapPublisher;-><init>(LKj/b;Lio/reactivex/functions/Function;ZII)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -1720,7 +1718,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lio/reactivex/Maybe;->merge(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Maybe;->merge(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -1904,14 +1902,14 @@
     return-object p0
 .end method
 
-.method public static mergeDelayError(LHj/b;)Lio/reactivex/Flowable;
+.method public static mergeDelayError(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/MaybeSource<",
             "+TT;>;>;)",
@@ -1934,21 +1932,21 @@
     const v0, 0x7fffffff
 
     .line 2
-    invoke-static {p0, v0}, Lio/reactivex/Maybe;->mergeDelayError(LHj/b;I)Lio/reactivex/Flowable;
+    invoke-static {p0, v0}, Lio/reactivex/Maybe;->mergeDelayError(LKj/b;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static mergeDelayError(LHj/b;I)Lio/reactivex/Flowable;
+.method public static mergeDelayError(LKj/b;I)Lio/reactivex/Flowable;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
             "Lio/reactivex/MaybeSource<",
             "+TT;>;>;I)",
@@ -1982,7 +1980,7 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableFlatMapPublisher;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableFlatMapPublisher;
 
     invoke-static {}, Lio/reactivex/internal/operators/maybe/MaybeToPublisher;->instance()Lio/reactivex/functions/Function;
 
@@ -1992,15 +1990,13 @@
 
     const/4 v6, 0x1
 
-    move-object v1, v0
-
     move-object v2, p0
 
     move v5, p1
 
-    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableFlatMapPublisher;-><init>(LHj/b;Lio/reactivex/functions/Function;ZII)V
+    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableFlatMapPublisher;-><init>(LKj/b;Lio/reactivex/functions/Function;ZII)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -4181,15 +4177,13 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 4
-    new-instance v0, Lio/reactivex/internal/operators/maybe/MaybeDelay;
+    new-instance v1, Lio/reactivex/internal/operators/maybe/MaybeDelay;
 
-    const-wide/16 v1, 0x0
+    const-wide/16 v2, 0x0
 
-    invoke-static {v1, v2, p1, p2}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v2, v3, p1, p2}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide v3
-
-    move-object v1, v0
 
     move-object v2, p0
 
@@ -4199,14 +4193,14 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/maybe/MaybeDelay;-><init>(Lio/reactivex/MaybeSource;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final delay(LHj/b;)Lio/reactivex/Maybe;
+.method public final delay(LKj/b;)Lio/reactivex/Maybe;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -4215,7 +4209,7 @@
             "V:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;)",
             "Lio/reactivex/Maybe<",
             "TT;>;"
@@ -4244,7 +4238,7 @@
     .line 6
     new-instance v0, Lio/reactivex/internal/operators/maybe/MaybeDelayOtherPublisher;
 
-    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/maybe/MaybeDelayOtherPublisher;-><init>(Lio/reactivex/MaybeSource;LHj/b;)V
+    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/maybe/MaybeDelayOtherPublisher;-><init>(Lio/reactivex/MaybeSource;LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 
@@ -4309,21 +4303,21 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lio/reactivex/Maybe;->delaySubscription(LHj/b;)Lio/reactivex/Maybe;
+    invoke-virtual {p0, p1}, Lio/reactivex/Maybe;->delaySubscription(LKj/b;)Lio/reactivex/Maybe;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final delaySubscription(LHj/b;)Lio/reactivex/Maybe;
+.method public final delaySubscription(LKj/b;)Lio/reactivex/Maybe;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<U:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;)",
             "Lio/reactivex/Maybe<",
             "TT;>;"
@@ -4352,7 +4346,7 @@
     .line 2
     new-instance v0, Lio/reactivex/internal/operators/maybe/MaybeDelaySubscriptionOtherPublisher;
 
-    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/maybe/MaybeDelaySubscriptionOtherPublisher;-><init>(Lio/reactivex/MaybeSource;LHj/b;)V
+    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/maybe/MaybeDelaySubscriptionOtherPublisher;-><init>(Lio/reactivex/MaybeSource;LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 
@@ -4399,7 +4393,7 @@
 .end method
 
 .method public final doAfterTerminate(Lio/reactivex/functions/Action;)Lio/reactivex/Maybe;
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -4420,7 +4414,7 @@
         value = "none"
     .end annotation
 
-    new-instance v8, Lio/reactivex/internal/operators/maybe/MaybePeek;
+    new-instance v0, Lio/reactivex/internal/operators/maybe/MaybePeek;
 
     invoke-static {}, Lio/reactivex/internal/functions/Functions;->emptyConsumer()Lio/reactivex/functions/Consumer;
 
@@ -4434,11 +4428,11 @@
 
     move-result-object v4
 
-    sget-object v7, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+    sget-object v5, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
 
-    const-string v0, "onAfterTerminate is null"
+    const-string v1, "onAfterTerminate is null"
 
-    invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v1}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -4446,15 +4440,13 @@
 
     check-cast v6, Lio/reactivex/functions/Action;
 
-    move-object v0, v8
+    move-object v7, v5
 
     move-object v1, p0
 
-    move-object v5, v7
-
     invoke-direct/range {v0 .. v7}, Lio/reactivex/internal/operators/maybe/MaybePeek;-><init>(Lio/reactivex/MaybeSource;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)V
 
-    invoke-static {v8}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 
     move-result-object p0
 
@@ -4499,7 +4491,7 @@
 .end method
 
 .method public final doOnComplete(Lio/reactivex/functions/Action;)Lio/reactivex/Maybe;
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -4520,7 +4512,7 @@
         value = "none"
     .end annotation
 
-    new-instance v8, Lio/reactivex/internal/operators/maybe/MaybePeek;
+    new-instance v0, Lio/reactivex/internal/operators/maybe/MaybePeek;
 
     invoke-static {}, Lio/reactivex/internal/functions/Functions;->emptyConsumer()Lio/reactivex/functions/Consumer;
 
@@ -4534,9 +4526,9 @@
 
     move-result-object v4
 
-    const-string v0, "onComplete is null"
+    const-string v1, "onComplete is null"
 
-    invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v1}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -4544,17 +4536,15 @@
 
     check-cast v5, Lio/reactivex/functions/Action;
 
-    sget-object v7, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+    sget-object v6, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
 
-    move-object v0, v8
+    move-object v7, v6
 
     move-object v1, p0
 
-    move-object v6, v7
-
     invoke-direct/range {v0 .. v7}, Lio/reactivex/internal/operators/maybe/MaybePeek;-><init>(Lio/reactivex/MaybeSource;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)V
 
-    invoke-static {v8}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 
     move-result-object p0
 
@@ -4562,7 +4552,7 @@
 .end method
 
 .method public final doOnDispose(Lio/reactivex/functions/Action;)Lio/reactivex/Maybe;
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -4583,7 +4573,7 @@
         value = "none"
     .end annotation
 
-    new-instance v8, Lio/reactivex/internal/operators/maybe/MaybePeek;
+    new-instance v0, Lio/reactivex/internal/operators/maybe/MaybePeek;
 
     invoke-static {}, Lio/reactivex/internal/functions/Functions;->emptyConsumer()Lio/reactivex/functions/Consumer;
 
@@ -4597,11 +4587,11 @@
 
     move-result-object v4
 
-    sget-object v6, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+    sget-object v5, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
 
-    const-string v0, "onDispose is null"
+    const-string v1, "onDispose is null"
 
-    invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v1}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -4609,15 +4599,13 @@
 
     check-cast v7, Lio/reactivex/functions/Action;
 
-    move-object v0, v8
+    move-object v6, v5
 
     move-object v1, p0
 
-    move-object v5, v6
-
     invoke-direct/range {v0 .. v7}, Lio/reactivex/internal/operators/maybe/MaybePeek;-><init>(Lio/reactivex/MaybeSource;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)V
 
-    invoke-static {v8}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 
     move-result-object p0
 
@@ -4625,7 +4613,7 @@
 .end method
 
 .method public final doOnError(Lio/reactivex/functions/Consumer;)Lio/reactivex/Maybe;
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -4648,7 +4636,7 @@
         value = "none"
     .end annotation
 
-    new-instance v8, Lio/reactivex/internal/operators/maybe/MaybePeek;
+    new-instance v0, Lio/reactivex/internal/operators/maybe/MaybePeek;
 
     invoke-static {}, Lio/reactivex/internal/functions/Functions;->emptyConsumer()Lio/reactivex/functions/Consumer;
 
@@ -4658,9 +4646,9 @@
 
     move-result-object v3
 
-    const-string v0, "onError is null"
+    const-string v1, "onError is null"
 
-    invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v1}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -4668,19 +4656,17 @@
 
     check-cast v4, Lio/reactivex/functions/Consumer;
 
-    sget-object v7, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+    sget-object v5, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
 
-    move-object v0, v8
+    move-object v6, v5
+
+    move-object v7, v5
 
     move-object v1, p0
 
-    move-object v5, v7
-
-    move-object v6, v7
-
     invoke-direct/range {v0 .. v7}, Lio/reactivex/internal/operators/maybe/MaybePeek;-><init>(Lio/reactivex/MaybeSource;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)V
 
-    invoke-static {v8}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 
     move-result-object p0
 
@@ -4724,7 +4710,7 @@
 .end method
 
 .method public final doOnSubscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/Maybe;
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -4747,11 +4733,11 @@
         value = "none"
     .end annotation
 
-    new-instance v8, Lio/reactivex/internal/operators/maybe/MaybePeek;
+    new-instance v0, Lio/reactivex/internal/operators/maybe/MaybePeek;
 
-    const-string v0, "onSubscribe is null"
+    const-string v1, "onSubscribe is null"
 
-    invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v1}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -4767,19 +4753,17 @@
 
     move-result-object v4
 
-    sget-object v7, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+    sget-object v5, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
 
-    move-object v0, v8
+    move-object v6, v5
+
+    move-object v7, v5
 
     move-object v1, p0
 
-    move-object v5, v7
-
-    move-object v6, v7
-
     invoke-direct/range {v0 .. v7}, Lio/reactivex/internal/operators/maybe/MaybePeek;-><init>(Lio/reactivex/MaybeSource;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)V
 
-    invoke-static {v8}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 
     move-result-object p0
 
@@ -4787,7 +4771,7 @@
 .end method
 
 .method public final doOnSuccess(Lio/reactivex/functions/Consumer;)Lio/reactivex/Maybe;
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -4808,15 +4792,15 @@
         value = "none"
     .end annotation
 
-    new-instance v8, Lio/reactivex/internal/operators/maybe/MaybePeek;
+    new-instance v0, Lio/reactivex/internal/operators/maybe/MaybePeek;
 
     invoke-static {}, Lio/reactivex/internal/functions/Functions;->emptyConsumer()Lio/reactivex/functions/Consumer;
 
     move-result-object v2
 
-    const-string v0, "onSuccess is null"
+    const-string v1, "onSuccess is null"
 
-    invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v1}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -4828,19 +4812,17 @@
 
     move-result-object v4
 
-    sget-object v7, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
+    sget-object v5, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
 
-    move-object v0, v8
+    move-object v6, v5
+
+    move-object v7, v5
 
     move-object v1, p0
 
-    move-object v5, v7
-
-    move-object v6, v7
-
     invoke-direct/range {v0 .. v7}, Lio/reactivex/internal/operators/maybe/MaybePeek;-><init>(Lio/reactivex/MaybeSource;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)V
 
-    invoke-static {v8}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 
     move-result-object p0
 
@@ -5170,7 +5152,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -6085,7 +6067,7 @@
             "Lio/reactivex/Flowable<",
             "Ljava/lang/Object;",
             ">;+",
-            "LHj/b<",
+            "LKj/b<",
             "*>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -6330,7 +6312,7 @@
             "Lio/reactivex/Flowable<",
             "Ljava/lang/Throwable;",
             ">;+",
-            "LHj/b<",
+            "LKj/b<",
             "*>;>;)",
             "Lio/reactivex/Maybe<",
             "TT;>;"
@@ -6710,14 +6692,14 @@
     return-object p0
 .end method
 
-.method public final takeUntil(LHj/b;)Lio/reactivex/Maybe;
+.method public final takeUntil(LKj/b;)Lio/reactivex/Maybe;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<U:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;)",
             "Lio/reactivex/Maybe<",
             "TT;>;"
@@ -6746,7 +6728,7 @@
     .line 4
     new-instance v0, Lio/reactivex/internal/operators/maybe/MaybeTakeUntilPublisher;
 
-    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/maybe/MaybeTakeUntilPublisher;-><init>(Lio/reactivex/MaybeSource;LHj/b;)V
+    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/maybe/MaybeTakeUntilPublisher;-><init>(Lio/reactivex/MaybeSource;LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 
@@ -7010,14 +6992,14 @@
     return-object p0
 .end method
 
-.method public final timeout(LHj/b;)Lio/reactivex/Maybe;
+.method public final timeout(LKj/b;)Lio/reactivex/Maybe;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<U:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;)",
             "Lio/reactivex/Maybe<",
             "TT;>;"
@@ -7048,7 +7030,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, v1}, Lio/reactivex/internal/operators/maybe/MaybeTimeoutPublisher;-><init>(Lio/reactivex/MaybeSource;LHj/b;Lio/reactivex/MaybeSource;)V
+    invoke-direct {v0, p0, p1, v1}, Lio/reactivex/internal/operators/maybe/MaybeTimeoutPublisher;-><init>(Lio/reactivex/MaybeSource;LKj/b;Lio/reactivex/MaybeSource;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 
@@ -7057,14 +7039,14 @@
     return-object p0
 .end method
 
-.method public final timeout(LHj/b;Lio/reactivex/MaybeSource;)Lio/reactivex/Maybe;
+.method public final timeout(LKj/b;Lio/reactivex/MaybeSource;)Lio/reactivex/Maybe;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<U:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;",
             "Lio/reactivex/MaybeSource<",
             "+TT;>;)",
@@ -7100,7 +7082,7 @@
     .line 16
     new-instance v0, Lio/reactivex/internal/operators/maybe/MaybeTimeoutPublisher;
 
-    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/maybe/MaybeTimeoutPublisher;-><init>(Lio/reactivex/MaybeSource;LHj/b;Lio/reactivex/MaybeSource;)V
+    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/maybe/MaybeTimeoutPublisher;-><init>(Lio/reactivex/MaybeSource;LKj/b;Lio/reactivex/MaybeSource;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 

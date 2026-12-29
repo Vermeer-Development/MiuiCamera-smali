@@ -40,7 +40,7 @@
 
     move-result v0
 
-    invoke-static {p1, v0}, Lni/d;->c(Landroid/content/Context;I)I
+    invoke-static {p1, v0}, Lri/d;->c(Landroid/content/Context;I)I
 
     move-result v0
 
@@ -50,7 +50,7 @@
 
     move-result v0
 
-    invoke-static {p1, v0}, Lni/d;->c(Landroid/content/Context;I)I
+    invoke-static {p1, v0}, Lri/d;->c(Landroid/content/Context;I)I
 
     move-result p1
 
@@ -81,7 +81,7 @@
     goto :goto_0
 
     :cond_0
-    iget-object v1, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2;->d:Lti/a;
+    iget-object v1, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2;->d:Lxi/a;
 
     invoke-virtual {v1, p1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
@@ -91,7 +91,7 @@
 
     if-eqz v1, :cond_1
 
-    iget-object v1, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2;->d:Lti/a;
+    iget-object v1, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2;->d:Lxi/a;
 
     invoke-virtual {v1, p1}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
@@ -271,7 +271,7 @@
 .method public getDefaultTabTextStyle()I
     .locals 0
 
-    sget p0, LCh/a$c;->actionBarTabTextSecondaryStyle:I
+    sget p0, LGh/a$c;->actionBarTabTextSecondaryStyle:I
 
     return p0
 .end method
@@ -279,7 +279,7 @@
 .method public getTabActivatedTextStyle()I
     .locals 0
 
-    sget p0, LCh/a$c;->actionBarTabActivatedTextSecondaryStyle:I
+    sget p0, LGh/a$c;->actionBarTabActivatedTextSecondaryStyle:I
 
     return p0
 .end method
@@ -295,7 +295,7 @@
 .method public final h()V
     .locals 2
 
-    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2;->d:Lti/a;
+    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView2;->d:Lxi/a;
 
     invoke-virtual {v0}, Landroid/view/ViewGroup;->removeAllViews()V
 
@@ -336,7 +336,7 @@
 
     move-result-object v0
 
-    sget v1, LCh/a$j;->miuix_appcompat_action_bar_filter_tab_view:I
+    sget v1, LGh/a$j;->miuix_appcompat_action_bar_filter_tab_view:I
 
     const/4 v2, 0x0
 

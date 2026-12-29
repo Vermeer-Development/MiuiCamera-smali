@@ -26,7 +26,7 @@
         "(Landroidx/fragment/app/DefaultSpecialEffectsController$AnimationInfo;)V",
         "Landroid/view/ViewGroup;",
         "container",
-        "Lkf/A;",
+        "Lnf/x;",
         "onCommit",
         "(Landroid/view/ViewGroup;)V",
         "onCancel",
@@ -215,7 +215,7 @@
 
     invoke-virtual {p1, p0}, Landroidx/fragment/app/SpecialEffectsController$Operation;->completeEffect(Landroidx/fragment/app/SpecialEffectsController$Effect;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p1, v2}, Landroid/view/ViewGroup;->startViewTransition(Landroid/view/View;)V
@@ -261,7 +261,6 @@
     invoke-static {p1, p0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_2
-    :goto_0
     return-void
 
     :cond_3

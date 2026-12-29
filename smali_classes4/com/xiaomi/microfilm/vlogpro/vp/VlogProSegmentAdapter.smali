@@ -51,7 +51,7 @@
 
     const-string v0, "moveNextSegmentItem next: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -91,7 +91,7 @@
 
     const-string v2, " mSelectIndex: "
 
-    invoke-static {v0, v1, v2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v2}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -163,7 +163,7 @@
 
     iget v1, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;->c:I
 
-    invoke-virtual {v0, v1, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ki(IZ)V
+    invoke-virtual {v0, v1, v2}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->vi(IZ)V
 
     :goto_2
     iget p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;->c:I
@@ -381,15 +381,15 @@
 
     iget-object p2, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter$DurationSegmentItemHolder;->c:Landroid/widget/ImageView;
 
-    const v0, 0x7f080db8
+    const v0, 0x7f080dbc
 
     invoke-virtual {p2, v0}, Landroid/widget/ImageView;->setImageResource(I)V
 
     iget-object p2, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter$DurationSegmentItemHolder;->g:Landroid/widget/TextView;
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
-    invoke-virtual {v0, v1, v3}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, v3}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -404,14 +404,14 @@
 
     iget-object p2, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter$DurationSegmentItemHolder;->g:Landroid/widget/TextView;
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     if-eqz v4, :cond_7
 
     const v1, 0x7f060aec
 
     :cond_7
-    invoke-virtual {v0, v1, v3}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, v3}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -432,15 +432,15 @@
 
     const v0, 0x7f15048c
 
-    invoke-static {p2, v0}, LY/d;->e(Landroid/widget/TextView;I)V
+    invoke-static {p2, v0}, La0/d;->e(Landroid/widget/TextView;I)V
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result p2
 
     if-eqz p2, :cond_b
 
-    sget-boolean p2, Ls0/e;->n:Z
+    sget-boolean p2, Lu0/d;->n:Z
 
     if-nez p2, :cond_9
 
@@ -466,7 +466,7 @@
     :goto_4
     invoke-virtual {p1, v2}, Landroid/view/View;->setBackgroundColor(I)V
 
-    goto :goto_6
+    return-void
 
     :cond_9
     iget-object p1, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter$DurationSegmentItemHolder;->h:Landroid/widget/FrameLayout;
@@ -492,7 +492,6 @@
     invoke-virtual {p1, v2}, Landroid/view/View;->setBackgroundColor(I)V
 
     :cond_b
-    :goto_6
     return-void
 .end method
 
@@ -556,7 +555,7 @@
     .line 5
     invoke-virtual {p0, p1, p2}, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;->g(Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter$DurationSegmentItemHolder;I)V
 
-    goto/16 :goto_4
+    return-void
 
     :cond_0
     const/4 v0, 0x0
@@ -667,7 +666,7 @@
     .line 17
     iget-object p0, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter$DurationSegmentItemHolder;->c:Landroid/widget/ImageView;
 
-    const p2, 0x7f080db8
+    const p2, 0x7f080dbc
 
     invoke-virtual {p0, p2}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -675,10 +674,10 @@
     iget-object p0, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter$DurationSegmentItemHolder;->g:Landroid/widget/TextView;
 
     .line 19
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
     .line 20
-    invoke-virtual {p2, v3, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v3, v2}, La0/d;->a(IZ)I
 
     move-result p2
 
@@ -709,7 +708,7 @@
     iget-object p0, p1, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter$DurationSegmentItemHolder;->g:Landroid/widget/TextView;
 
     .line 26
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
     if-eqz v1, :cond_5
 
@@ -717,7 +716,7 @@
 
     .line 27
     :cond_5
-    invoke-virtual {p2, v3, v2}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v3, v2}, La0/d;->a(IZ)I
 
     move-result p2
 
@@ -738,7 +737,6 @@
     invoke-virtual {p0, v4}, Landroid/widget/ImageView;->setVisibility(I)V
 
     :cond_6
-    :goto_4
     return-void
 .end method
 
@@ -755,7 +753,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p1, p2, p1, v0}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p2, p1, v0}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p1
 

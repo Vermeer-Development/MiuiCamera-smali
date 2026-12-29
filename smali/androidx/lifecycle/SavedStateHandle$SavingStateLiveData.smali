@@ -39,7 +39,7 @@
         "<init>",
         "(Landroidx/lifecycle/SavedStateHandle;Ljava/lang/String;Ljava/lang/Object;)V",
         "(Landroidx/lifecycle/SavedStateHandle;Ljava/lang/String;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "setValue",
         "(Ljava/lang/Object;)V",
         "detach",
@@ -153,14 +153,14 @@
 
     move-result-object v0
 
-    check-cast v0, LVg/y;
+    check-cast v0, LYg/B;
 
     if-nez v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    invoke-interface {v0, p1}, LVg/y;->setValue(Ljava/lang/Object;)V
+    invoke-interface {v0, p1}, LYg/B;->setValue(Ljava/lang/Object;)V
 
     :cond_1
     :goto_0

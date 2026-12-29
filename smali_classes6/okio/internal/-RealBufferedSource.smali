@@ -19,7 +19,7 @@
         "",
         "commonExhausted",
         "(Lokio/RealBufferedSource;)Z",
-        "Lkf/A;",
+        "Lnf/x;",
         "commonRequire",
         "(Lokio/RealBufferedSource;J)V",
         "commonRequest",
@@ -169,12 +169,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 
     :cond_1
@@ -209,70 +208,74 @@
 
     if-gtz v0, :cond_3
 
+    move-wide v3, p2
+
     :goto_0
-    cmp-long v0, p2, p4
+    cmp-long p2, v3, p4
 
     const-wide/16 v7, -0x1
 
-    if-gez v0, :cond_2
+    if-gez p2, :cond_2
 
     .line 2
     iget-object v1, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
     move v2, p1
 
-    move-wide v3, p2
-
     move-wide v5, p4
 
     .line 3
     invoke-virtual/range {v1 .. v6}, Lokio/Buffer;->indexOf(BJJ)J
 
-    move-result-wide v0
+    move-result-wide p1
 
-    cmp-long v2, v0, v7
+    cmp-long p3, p1, v7
 
-    if-eqz v2, :cond_0
+    if-eqz p3, :cond_0
 
-    return-wide v0
+    return-wide p1
 
     .line 4
     :cond_0
-    iget-object v0, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+    iget-object p1, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
     .line 5
-    invoke-virtual {v0}, Lokio/Buffer;->size()J
+    invoke-virtual {p1}, Lokio/Buffer;->size()J
 
-    move-result-wide v0
+    move-result-wide p1
 
-    cmp-long v2, v0, p4
+    cmp-long p3, p1, v5
 
-    if-gez v2, :cond_2
+    if-gez p3, :cond_2
 
     .line 6
-    iget-object v2, p0, Lokio/RealBufferedSource;->source:Lokio/Source;
+    iget-object p3, p0, Lokio/RealBufferedSource;->source:Lokio/Source;
 
     .line 7
-    iget-object v3, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+    iget-object p4, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
-    const-wide/16 v4, 0x2000
+    const-wide/16 v0, 0x2000
 
     .line 8
-    invoke-interface {v2, v3, v4, v5}, Lokio/Source;->read(Lokio/Buffer;J)J
+    invoke-interface {p3, p4, v0, v1}, Lokio/Source;->read(Lokio/Buffer;J)J
 
-    move-result-wide v2
+    move-result-wide p3
 
-    cmp-long v2, v2, v7
+    cmp-long p3, p3, v7
 
-    if-nez v2, :cond_1
+    if-nez p3, :cond_1
 
     goto :goto_1
 
     .line 9
     :cond_1
-    invoke-static {p2, p3, v0, v1}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v3, v4, p1, p2}, Ljava/lang/Math;->max(JJ)J
 
-    move-result-wide p2
+    move-result-wide v3
+
+    move p1, v2
+
+    move-wide p4, v5
 
     goto :goto_0
 
@@ -280,19 +283,21 @@
     :goto_1
     return-wide v7
 
-    .line 10
     :cond_3
+    move-wide v5, p4
+
+    .line 10
     const-string p0, "fromIndex="
 
     const-string p1, " toIndex="
 
     .line 11
-    invoke-static {p2, p3, p0, p1}, LA/X;->g(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p3, p0, p1}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
     .line 12
-    invoke-virtual {p0, p4, p5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -418,7 +423,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "targetBytes"
+    const-string v0, "targetBytes"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -600,13 +605,13 @@
 .end method
 
 .method public static final commonRead(Lokio/RealBufferedSource;[BII)I
-    .locals 9
+    .locals 7
 
     const-string v0, "<this>"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -617,9 +622,7 @@
 
     int-to-long v3, p2
 
-    int-to-long v7, p3
-
-    move-wide v5, v7
+    int-to-long v5, p3
 
     invoke-static/range {v1 .. v6}, Lokio/-SegmentedByteString;->checkOffsetAndCount(JJJ)V
 
@@ -670,7 +673,7 @@
     move-result-wide v0
 
     .line 27
-    invoke-static {v7, v8, v0, v1}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v5, v6, v0, v1}, Ljava/lang/Math;->min(JJ)J
 
     move-result-wide v0
 
@@ -694,7 +697,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -780,7 +783,7 @@
     const-string p0, "byteCount < 0: "
 
     .line 13
-    invoke-static {p2, p3, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -803,7 +806,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -864,15 +867,17 @@
 
     move-result-wide v0
 
-    add-long/2addr v2, v0
+    add-long/2addr v0, v2
 
     iget-object p0, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
     invoke-virtual {p0}, Lokio/Buffer;->size()J
 
-    move-result-wide v0
+    move-result-wide v2
 
-    invoke-interface {p1, p0, v0, v1}, Lokio/Sink;->write(Lokio/Buffer;J)V
+    invoke-interface {p1, p0, v2, v3}, Lokio/Sink;->write(Lokio/Buffer;J)V
+
+    return-wide v0
 
     :cond_2
     return-wide v2
@@ -1057,13 +1062,13 @@
 
     const/16 v0, 0x10
 
-    invoke-static {v0}, LF2/a;->d(I)V
+    invoke-static {v0}, LG2/v;->i(I)V
 
     invoke-static {v8, v0}, Ljava/lang/Integer;->toString(II)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string/jumbo v1, "toString(...)"
+    const-string v1, "toString(...)"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1095,7 +1100,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1133,7 +1138,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1286,13 +1291,13 @@
 
     const/16 v0, 0x10
 
-    invoke-static {v0}, LF2/a;->d(I)V
+    invoke-static {v0}, LG2/v;->i(I)V
 
     invoke-static {v2, v0}, Ljava/lang/Integer;->toString(II)Ljava/lang/String;
 
     move-result-object v0
 
-    const-string/jumbo v1, "toString(...)"
+    const-string v1, "toString(...)"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1591,12 +1596,12 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     iget-object p0, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
@@ -1605,7 +1610,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1630,12 +1634,14 @@
 
     if-nez v2, :cond_0
 
-    move-wide v5, v0
+    move-wide v11, v0
 
     goto :goto_0
 
     :cond_0
     add-long v5, p1, v3
+
+    move-wide v11, v5
 
     :goto_0
     const/16 v8, 0xa
@@ -1644,68 +1650,17 @@
 
     move-object v7, p0
 
-    move-wide v11, v5
-
     invoke-virtual/range {v7 .. v12}, Lokio/RealBufferedSource;->indexOf(BJJ)J
 
-    move-result-wide v7
+    move-result-wide v5
 
-    const-wide/16 v9, -0x1
+    const-wide/16 v8, -0x1
 
-    cmp-long v2, v7, v9
+    cmp-long p0, v5, v8
 
-    if-eqz v2, :cond_1
+    if-eqz p0, :cond_1
 
-    iget-object p0, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
-
-    invoke-static {p0, v7, v8}, Lokio/internal/-Buffer;->readUtf8Line(Lokio/Buffer;J)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-
-    :cond_1
-    cmp-long v0, v5, v0
-
-    if-gez v0, :cond_2
-
-    invoke-virtual {p0, v5, v6}, Lokio/RealBufferedSource;->request(J)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    iget-object v0, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
-
-    sub-long v1, v5, v3
-
-    invoke-virtual {v0, v1, v2}, Lokio/Buffer;->getByte(J)B
-
-    move-result v0
-
-    const/16 v1, 0xd
-
-    if-ne v0, v1, :cond_2
-
-    add-long/2addr v3, v5
-
-    invoke-virtual {p0, v3, v4}, Lokio/RealBufferedSource;->request(J)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    iget-object v0, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
-
-    invoke-virtual {v0, v5, v6}, Lokio/Buffer;->getByte(J)B
-
-    move-result v0
-
-    const/16 v1, 0xa
-
-    if-ne v0, v1, :cond_2
-
-    iget-object p0, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+    iget-object p0, v7, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
     invoke-static {p0, v5, v6}, Lokio/internal/-Buffer;->readUtf8Line(Lokio/Buffer;J)Ljava/lang/String;
 
@@ -1713,81 +1668,128 @@
 
     return-object p0
 
+    :cond_1
+    cmp-long p0, v11, v0
+
+    if-gez p0, :cond_2
+
+    invoke-virtual {v7, v11, v12}, Lokio/RealBufferedSource;->request(J)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2
+
+    iget-object p0, v7, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+
+    sub-long v0, v11, v3
+
+    invoke-virtual {p0, v0, v1}, Lokio/Buffer;->getByte(J)B
+
+    move-result p0
+
+    const/16 v0, 0xd
+
+    if-ne p0, v0, :cond_2
+
+    add-long v0, v11, v3
+
+    invoke-virtual {v7, v0, v1}, Lokio/RealBufferedSource;->request(J)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2
+
+    iget-object p0, v7, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+
+    invoke-virtual {p0, v11, v12}, Lokio/Buffer;->getByte(J)B
+
+    move-result p0
+
+    const/16 v0, 0xa
+
+    if-ne p0, v0, :cond_2
+
+    iget-object p0, v7, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+
+    invoke-static {p0, v11, v12}, Lokio/internal/-Buffer;->readUtf8Line(Lokio/Buffer;J)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
     :cond_2
-    new-instance v6, Lokio/Buffer;
+    new-instance v1, Lokio/Buffer;
 
-    invoke-direct {v6}, Lokio/Buffer;-><init>()V
+    invoke-direct {v1}, Lokio/Buffer;-><init>()V
 
-    iget-object v0, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+    iget-object v0, v7, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
     invoke-virtual {v0}, Lokio/Buffer;->size()J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    const/16 v3, 0x20
+    const/16 p0, 0x20
 
-    int-to-long v3, v3
+    int-to-long v4, p0
 
-    invoke-static {v3, v4, v1, v2}, Ljava/lang/Math;->min(JJ)J
+    invoke-static {v4, v5, v2, v3}, Ljava/lang/Math;->min(JJ)J
 
     move-result-wide v4
 
     const-wide/16 v2, 0x0
 
-    move-object v1, v6
-
     invoke-virtual/range {v0 .. v5}, Lokio/Buffer;->copyTo(Lokio/Buffer;JJ)Lokio/Buffer;
 
-    new-instance v0, Ljava/io/EOFException;
+    new-instance p0, Ljava/io/EOFException;
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v2, "\\n not found: limit="
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object p0, p0, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
+    iget-object v2, v7, Lokio/RealBufferedSource;->bufferField:Lokio/Buffer;
 
-    invoke-virtual {p0}, Lokio/Buffer;->size()J
+    invoke-virtual {v2}, Lokio/Buffer;->size()J
 
     move-result-wide v2
 
     invoke-static {v2, v3, p1, p2}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide p0
+    move-result-wide p1
 
-    invoke-virtual {v1, p0, p1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string p0, " content="
+    const-string p1, " content="
 
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Lokio/Buffer;->readByteString()Lokio/ByteString;
+    invoke-virtual {v1}, Lokio/Buffer;->readByteString()Lokio/ByteString;
 
-    move-result-object p0
+    move-result-object p1
 
-    invoke-virtual {p0}, Lokio/ByteString;->hex()Ljava/lang/String;
+    invoke-virtual {p1}, Lokio/ByteString;->hex()Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object p1
 
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const/16 p0, 0x2026
+    const/16 p1, 0x2026
 
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object p1
 
-    invoke-direct {v0, p0}, Ljava/io/EOFException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/io/EOFException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 
     :cond_3
     const-string p0, "limit < 0: "
 
-    invoke-static {p1, p2, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1867,7 +1869,7 @@
     :cond_3
     const-string p0, "byteCount < 0: "
 
-    invoke-static {p1, p2, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

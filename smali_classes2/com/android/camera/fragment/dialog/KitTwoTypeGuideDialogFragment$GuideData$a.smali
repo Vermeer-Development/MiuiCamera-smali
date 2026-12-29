@@ -34,21 +34,21 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment$GuideData;
+    new-instance v0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment$GuideData;
 
-    sget-object v0, Landroid/text/TextUtils;->CHAR_SEQUENCE_CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object p0, Landroid/text/TextUtils;->CHAR_SEQUENCE_CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-interface {v0, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, Ljava/lang/CharSequence;
 
-    invoke-interface {v0, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object p0
 
-    move-object v2, v0
+    move-object v2, p0
 
     check-cast v2, Ljava/lang/CharSequence;
 
@@ -62,34 +62,32 @@
 
     invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
-    move-result v0
+    move-result p0
 
-    if-nez v0, :cond_0
+    if-nez p0, :cond_0
 
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
     :goto_0
-    move-object v5, p1
+    move-object v5, p0
 
     goto :goto_1
 
     :cond_0
     invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
 
-    move-result p1
+    move-result p0
 
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object p1
+    move-result-object p0
 
     goto :goto_0
 
     :goto_1
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment$GuideData;-><init>(Ljava/lang/CharSequence;Ljava/lang/CharSequence;IILjava/lang/Integer;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final newArray(I)[Ljava/lang/Object;

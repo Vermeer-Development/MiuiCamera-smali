@@ -494,14 +494,13 @@
 
     iput-boolean v0, p0, Landroidx/core/widget/AutoScrollHelper;->mAnimating:Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/core/widget/AutoScrollHelper;->mScroller:Landroidx/core/widget/AutoScrollHelper$ClampedScroller;
 
     invoke-virtual {p0}, Landroidx/core/widget/AutoScrollHelper$ClampedScroller;->requestStop()V
 
-    :goto_0
     return-void
 .end method
 
@@ -567,7 +566,7 @@
 
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
-    move-result-wide v2
+    move-result-wide v0
 
     const/4 v6, 0x0
 
@@ -577,7 +576,7 @@
 
     const/4 v5, 0x0
 
-    move-wide v0, v2
+    move-wide v2, v0
 
     invoke-static/range {v0 .. v7}, Landroid/view/MotionEvent;->obtain(JJIFFI)Landroid/view/MotionEvent;
 
@@ -721,7 +720,7 @@
 
     if-eqz p0, :cond_5
 
-    move v1, v2
+    return v2
 
     :cond_5
     return v1
@@ -940,11 +939,10 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

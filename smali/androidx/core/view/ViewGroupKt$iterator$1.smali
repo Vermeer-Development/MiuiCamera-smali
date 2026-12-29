@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Ljava/util/Iterator;
-.implements LAf/a;
+.implements LDf/a;
 
 
 # annotations
@@ -23,7 +23,7 @@
         "Ljava/util/Iterator<",
         "Landroid/view/View;",
         ">;",
-        "LAf/a;"
+        "LDf/a;"
     }
 .end annotation
 
@@ -40,7 +40,7 @@
         "()Z",
         "next",
         "()Landroid/view/View;",
-        "Lkf/A;",
+        "Lnf/x;",
         "remove",
         "()V",
         "",
@@ -92,12 +92,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

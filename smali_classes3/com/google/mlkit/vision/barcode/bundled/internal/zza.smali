@@ -22,7 +22,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 38
+    .locals 37
 
     const/4 v0, 0x6
 
@@ -34,225 +34,235 @@
 
     const/4 v0, 0x2
 
+    new-array v1, v0, [D
+
+    fill-array-data v1, :array_1
+
     new-array v2, v0, [D
 
-    move-object v1, v2
-
-    fill-array-data v2, :array_1
+    fill-array-data v2, :array_2
 
     new-array v3, v0, [D
 
-    move-object v2, v3
-
-    fill-array-data v3, :array_2
+    fill-array-data v3, :array_3
 
     new-array v4, v0, [D
 
-    move-object v3, v4
-
-    fill-array-data v4, :array_3
+    fill-array-data v4, :array_4
 
     new-array v5, v0, [D
 
-    move-object v4, v5
-
-    fill-array-data v5, :array_4
+    fill-array-data v5, :array_5
 
     new-array v6, v0, [D
 
-    move-object v5, v6
-
-    fill-array-data v6, :array_5
+    fill-array-data v6, :array_6
 
     new-array v7, v0, [D
 
-    move-object v6, v7
-
-    fill-array-data v7, :array_6
+    fill-array-data v7, :array_7
 
     new-array v8, v0, [D
 
-    move-object v7, v8
-
-    fill-array-data v8, :array_7
+    fill-array-data v8, :array_8
 
     new-array v9, v0, [D
 
-    move-object v8, v9
-
-    fill-array-data v9, :array_8
+    fill-array-data v9, :array_9
 
     new-array v10, v0, [D
 
-    move-object v9, v10
-
-    fill-array-data v10, :array_9
+    fill-array-data v10, :array_a
 
     new-array v11, v0, [D
 
-    move-object v10, v11
-
-    fill-array-data v11, :array_a
+    fill-array-data v11, :array_b
 
     new-array v12, v0, [D
 
-    move-object v11, v12
-
-    fill-array-data v12, :array_b
+    fill-array-data v12, :array_c
 
     new-array v13, v0, [D
 
-    move-object v12, v13
-
-    fill-array-data v13, :array_c
+    fill-array-data v13, :array_d
 
     new-array v14, v0, [D
 
-    move-object v13, v14
-
-    fill-array-data v14, :array_d
+    fill-array-data v14, :array_e
 
     new-array v15, v0, [D
 
-    move-object v14, v15
-
-    fill-array-data v15, :array_e
-
-    new-array v15, v0, [D
-
-    move-object/from16 v16, v15
-
-    fill-array-data v16, :array_f
-
-    move-object/from16 v37, v1
-
-    new-array v1, v0, [D
+    fill-array-data v15, :array_f
 
     move-object/from16 v16, v1
 
-    fill-array-data v1, :array_10
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_10
 
     move-object/from16 v17, v1
 
-    fill-array-data v1, :array_11
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_11
 
     move-object/from16 v18, v1
 
-    fill-array-data v1, :array_12
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_12
 
     move-object/from16 v19, v1
 
-    fill-array-data v1, :array_13
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_13
 
     move-object/from16 v20, v1
 
-    fill-array-data v1, :array_14
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_14
 
     move-object/from16 v21, v1
 
-    fill-array-data v1, :array_15
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_15
 
     move-object/from16 v22, v1
 
-    fill-array-data v1, :array_16
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_16
 
     move-object/from16 v23, v1
 
-    fill-array-data v1, :array_17
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_17
 
     move-object/from16 v24, v1
 
-    fill-array-data v1, :array_18
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_18
 
     move-object/from16 v25, v1
 
-    fill-array-data v1, :array_19
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_19
 
     move-object/from16 v26, v1
 
-    fill-array-data v1, :array_1a
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_1a
 
     move-object/from16 v27, v1
 
-    fill-array-data v1, :array_1b
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_1b
 
     move-object/from16 v28, v1
 
-    fill-array-data v1, :array_1c
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_1c
 
     move-object/from16 v29, v1
 
-    fill-array-data v1, :array_1d
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_1d
 
     move-object/from16 v30, v1
 
-    fill-array-data v1, :array_1e
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_1e
 
     move-object/from16 v31, v1
 
-    fill-array-data v1, :array_1f
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_1f
 
     move-object/from16 v32, v1
 
-    fill-array-data v1, :array_20
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_20
 
     move-object/from16 v33, v1
 
-    fill-array-data v1, :array_21
-
     new-array v1, v0, [D
+
+    fill-array-data v1, :array_21
 
     move-object/from16 v34, v1
 
-    fill-array-data v1, :array_22
-
     new-array v1, v0, [D
 
+    fill-array-data v1, :array_22
+
     move-object/from16 v35, v1
+
+    new-array v1, v0, [D
 
     fill-array-data v1, :array_23
 
     new-array v0, v0, [D
 
-    move-object/from16 v36, v0
-
     fill-array-data v0, :array_24
 
-    move-object/from16 v1, v37
+    move-object/from16 v36, v35
+
+    move-object/from16 v35, v1
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v17
+
+    move-object/from16 v17, v18
+
+    move-object/from16 v18, v19
+
+    move-object/from16 v19, v20
+
+    move-object/from16 v20, v21
+
+    move-object/from16 v21, v22
+
+    move-object/from16 v22, v23
+
+    move-object/from16 v23, v24
+
+    move-object/from16 v24, v25
+
+    move-object/from16 v25, v26
+
+    move-object/from16 v26, v27
+
+    move-object/from16 v27, v28
+
+    move-object/from16 v28, v29
+
+    move-object/from16 v29, v30
+
+    move-object/from16 v30, v31
+
+    move-object/from16 v31, v32
+
+    move-object/from16 v32, v33
+
+    move-object/from16 v33, v34
+
+    move-object/from16 v34, v36
+
+    move-object/from16 v36, v0
 
     filled-new-array/range {v1 .. v36}, [[D
 
@@ -563,7 +573,7 @@
 
     move-result-object p1
 
-    new-instance p2, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzan;
+    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzan;
 
     invoke-virtual {p0}, Lcom/google/photos/vision/barhopper/zzl;->zzf()I
 
@@ -608,11 +618,9 @@
     :cond_1
     move-object v9, v0
 
-    move-object v1, p2
-
     invoke-direct/range {v1 .. v9}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzan;-><init>(IIIIIIZLjava/lang/String;)V
 
-    return-object p2
+    return-object v1
 
     :cond_2
     :goto_0
@@ -654,7 +662,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p1}, Ljava/nio/ByteBuffer;->hasArray()Z
@@ -685,7 +693,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     invoke-virtual {p1}, Ljava/nio/Buffer;->remaining()I
@@ -708,12 +716,11 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
 .method private final zzj(Lcom/google/android/gms/dynamic/IObjectWrapper;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;Lcom/google/android/libraries/barhopper/RecognitionOptions;)Ljava/util/List;
-    .locals 48
+    .locals 47
 
     move-object/from16 v0, p0
 
@@ -721,7 +728,7 @@
 
     move-object/from16 v2, p3
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;->zzb()I
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;->zzb()I
 
     move-result v3
 
@@ -748,13 +755,13 @@
     :cond_0
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;->zzb()I
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;->zzb()I
 
     move-result v1
 
     const-string v2, "Unsupported image format: "
 
-    invoke-static {v1, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -833,15 +840,15 @@
 
     move-result-object v3
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;->zzd()I
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;->zzd()I
 
     move-result v6
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;->zza()I
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;->zza()I
 
     move-result v7
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;->zzc()I
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;->zzc()I
 
     move-result v8
 
@@ -936,7 +943,7 @@
     :cond_4
     invoke-virtual {v3, v7}, Landroid/graphics/Matrix;->mapPoints([F)V
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;->zzc()I
+    invoke-virtual {v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzcc;->zzc()I
 
     move-result v10
 
@@ -961,554 +968,548 @@
 
     move-result-object v15
 
-    aget v8, v7, v14
+    move/from16 v16, v4
 
-    float-to-int v8, v8
+    aget v4, v7, v14
 
-    invoke-virtual {v15, v8}, Lcom/google/photos/vision/barhopper/zzae;->zza(I)Lcom/google/photos/vision/barhopper/zzae;
+    float-to-int v4, v4
+
+    invoke-virtual {v15, v4}, Lcom/google/photos/vision/barhopper/zzae;->zza(I)Lcom/google/photos/vision/barhopper/zzae;
 
     add-int/2addr v14, v9
 
-    aget v8, v7, v14
+    aget v4, v7, v14
 
-    float-to-int v8, v8
+    float-to-int v4, v4
 
-    invoke-virtual {v15, v8}, Lcom/google/photos/vision/barhopper/zzae;->zzb(I)Lcom/google/photos/vision/barhopper/zzae;
+    invoke-virtual {v15, v4}, Lcom/google/photos/vision/barhopper/zzae;->zzb(I)Lcom/google/photos/vision/barhopper/zzae;
 
     invoke-virtual {v15}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzeb;->zzh()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzeh;
 
-    move-result-object v8
+    move-result-object v4
 
-    check-cast v8, Lcom/google/photos/vision/barhopper/zzaf;
+    check-cast v4, Lcom/google/photos/vision/barhopper/zzaf;
 
-    invoke-virtual {v6, v13, v8}, Lcom/google/photos/vision/barhopper/zzb;->zza(ILcom/google/photos/vision/barhopper/zzaf;)Lcom/google/photos/vision/barhopper/zzb;
+    invoke-virtual {v6, v13, v4}, Lcom/google/photos/vision/barhopper/zzb;->zza(ILcom/google/photos/vision/barhopper/zzaf;)Lcom/google/photos/vision/barhopper/zzb;
 
     invoke-virtual {v6}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzeb;->zzh()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzeh;
 
-    move-result-object v6
+    move-result-object v4
+
+    move-object v6, v4
 
     check-cast v6, Lcom/google/photos/vision/barhopper/zzc;
 
     add-int/lit8 v12, v12, 0x1
 
-    const/16 v8, 0x8
+    move/from16 v4, v16
 
     goto :goto_4
 
     :cond_5
+    move/from16 v16, v4
+
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzt()Z
 
-    move-result v7
+    move-result v4
 
-    if-eqz v7, :cond_6
+    if-eqz v4, :cond_6
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzh()Lcom/google/photos/vision/barhopper/zzv;
 
-    move-result-object v7
+    move-result-object v4
 
     new-instance v10, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzv;->zzf()I
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzv;->zzf()I
 
     move-result v11
 
-    add-int/2addr v11, v4
+    add-int/lit8 v11, v11, -0x1
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzv;->zzc()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzv;->zzc()Ljava/lang/String;
 
     move-result-object v12
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzv;->zze()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzv;->zze()Ljava/lang/String;
 
     move-result-object v13
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzv;->zzd()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzv;->zzd()Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v4
 
-    invoke-direct {v10, v11, v12, v13, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v10, v11, v12, v13, v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    move-object/from16 v21, v10
+    move-object/from16 v24, v10
 
     goto :goto_5
 
     :cond_6
-    const/16 v21, 0x0
+    const/16 v24, 0x0
 
     :goto_5
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzv()Z
 
-    move-result v7
+    move-result v4
 
-    if-eqz v7, :cond_7
+    if-eqz v4, :cond_7
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzb()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzco;
 
-    move-result-object v7
+    move-result-object v4
 
     new-instance v10, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;
 
-    invoke-virtual {v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzco;->zzd()I
+    invoke-virtual {v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzco;->zzd()I
 
     move-result v11
 
-    add-int/2addr v11, v4
+    add-int/lit8 v11, v11, -0x1
 
-    invoke-virtual {v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzco;->zzc()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzco;->zzc()Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v4
 
-    invoke-direct {v10, v11, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;-><init>(ILjava/lang/String;)V
+    invoke-direct {v10, v11, v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;-><init>(ILjava/lang/String;)V
 
-    move-object/from16 v22, v10
+    move-object/from16 v25, v10
 
     goto :goto_6
 
     :cond_7
-    const/16 v22, 0x0
+    const/16 v25, 0x0
 
     :goto_6
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzw()Z
 
-    move-result v7
+    move-result v4
 
-    if-eqz v7, :cond_8
+    if-eqz v4, :cond_8
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzj()Lcom/google/photos/vision/barhopper/zzah;
 
-    move-result-object v7
+    move-result-object v4
 
     new-instance v10, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzav;
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzah;->zzc()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzah;->zzc()Ljava/lang/String;
 
     move-result-object v11
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzah;->zzd()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzah;->zzd()Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v4
 
-    invoke-direct {v10, v11, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzav;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v10, v11, v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzav;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    move-object/from16 v23, v10
+    move-object/from16 v26, v10
 
     goto :goto_7
 
     :cond_8
-    const/16 v23, 0x0
+    const/16 v26, 0x0
 
     :goto_7
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzy()Z
 
-    move-result v7
+    move-result v4
 
-    if-eqz v7, :cond_9
+    if-eqz v4, :cond_9
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzl()Lcom/google/photos/vision/barhopper/zzao;
 
-    move-result-object v7
+    move-result-object v4
 
     new-instance v10, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzax;
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzao;->zzd()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzao;->zzd()Ljava/lang/String;
 
     move-result-object v11
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzao;->zzc()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzao;->zzc()Ljava/lang/String;
 
     move-result-object v12
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzao;->zze()I
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzao;->zze()I
 
-    move-result v7
+    move-result v4
 
-    add-int/2addr v7, v4
+    add-int/lit8 v4, v4, -0x1
 
-    invoke-direct {v10, v11, v12, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzax;-><init>(Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v10, v11, v12, v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzax;-><init>(Ljava/lang/String;Ljava/lang/String;I)V
 
-    move-object/from16 v24, v10
+    move-object/from16 v27, v10
 
     goto :goto_8
 
     :cond_9
-    const/16 v24, 0x0
+    const/16 v27, 0x0
 
     :goto_8
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzx()Z
 
-    move-result v7
+    move-result v4
 
-    if-eqz v7, :cond_a
+    if-eqz v4, :cond_a
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzk()Lcom/google/photos/vision/barhopper/zzak;
 
-    move-result-object v7
+    move-result-object v4
 
     new-instance v10, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzaw;
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzak;->zzc()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzak;->zzc()Ljava/lang/String;
 
     move-result-object v11
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzak;->zzd()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzak;->zzd()Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v4
 
-    invoke-direct {v10, v11, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzaw;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v10, v11, v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzaw;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    move-object/from16 v25, v10
+    move-object/from16 v28, v10
 
     goto :goto_9
 
     :cond_a
-    const/16 v25, 0x0
+    const/16 v28, 0x0
 
     :goto_9
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzu()Z
 
-    move-result v7
+    move-result v4
 
-    if-eqz v7, :cond_b
+    if-eqz v4, :cond_b
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzi()Lcom/google/photos/vision/barhopper/zzz;
 
-    move-result-object v7
+    move-result-object v4
 
     new-instance v10, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzas;
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzz;->zza()D
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzz;->zza()D
 
     move-result-wide v11
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzz;->zzb()D
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzz;->zzb()D
 
     move-result-wide v13
 
     invoke-direct {v10, v11, v12, v13, v14}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzas;-><init>(DD)V
 
-    move-object/from16 v26, v10
+    move-object/from16 v29, v10
 
     goto :goto_a
 
     :cond_b
-    const/16 v26, 0x0
+    const/16 v29, 0x0
 
     :goto_a
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzq()Z
 
-    move-result v7
+    move-result v4
 
-    if-eqz v7, :cond_e
+    if-eqz v4, :cond_e
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzd()Lcom/google/photos/vision/barhopper/zzn;
 
-    move-result-object v7
+    move-result-object v4
 
-    new-instance v18, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzao;
+    new-instance v30, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzao;
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzn;->zzj()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzn;->zzj()Ljava/lang/String;
 
-    move-result-object v11
+    move-result-object v31
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzn;->zze()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzn;->zze()Ljava/lang/String;
 
-    move-result-object v12
+    move-result-object v32
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzn;->zzf()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzn;->zzf()Ljava/lang/String;
 
-    move-result-object v13
+    move-result-object v33
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzn;->zzh()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzn;->zzh()Ljava/lang/String;
 
-    move-result-object v14
+    move-result-object v34
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzn;->zzi()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzn;->zzi()Ljava/lang/String;
 
-    move-result-object v15
+    move-result-object v35
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzn;->zzb()Lcom/google/photos/vision/barhopper/zzl;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzn;->zzb()Lcom/google/photos/vision/barhopper/zzl;
 
     move-result-object v10
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzm()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;
 
-    move-result-object v16
+    move-result-object v11
 
-    invoke-virtual/range {v16 .. v16}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;->zzn()Z
+    invoke-virtual {v11}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;->zzn()Z
 
-    move-result v16
+    move-result v11
 
-    if-eqz v16, :cond_c
+    if-eqz v11, :cond_c
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzm()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;
 
-    move-result-object v16
+    move-result-object v11
 
-    invoke-virtual/range {v16 .. v16}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;->zzt()Ljava/lang/String;
+    invoke-virtual {v11}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;->zzt()Ljava/lang/String;
 
-    move-result-object v16
-
-    move-object/from16 v8, v16
+    move-result-object v11
 
     goto :goto_b
 
     :cond_c
-    const/4 v8, 0x0
+    const/4 v11, 0x0
 
     :goto_b
-    const-string v9, "DTSTART:([0-9TZ]*)"
+    const-string v12, "DTSTART:([0-9TZ]*)"
 
-    invoke-static {v10, v8, v9}, Lcom/google/mlkit/vision/barcode/bundled/internal/zza;->zzh(Lcom/google/photos/vision/barhopper/zzl;Ljava/lang/String;Ljava/lang/String;)Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzan;
+    invoke-static {v10, v11, v12}, Lcom/google/mlkit/vision/barcode/bundled/internal/zza;->zzh(Lcom/google/photos/vision/barhopper/zzl;Ljava/lang/String;Ljava/lang/String;)Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzan;
 
-    move-result-object v16
+    move-result-object v36
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzn;->zza()Lcom/google/photos/vision/barhopper/zzl;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzn;->zza()Lcom/google/photos/vision/barhopper/zzl;
 
-    move-result-object v7
-
-    invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzm()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;
-
-    move-result-object v8
-
-    invoke-virtual {v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;->zzn()Z
-
-    move-result v8
-
-    if-eqz v8, :cond_d
+    move-result-object v4
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzm()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;
 
-    move-result-object v8
+    move-result-object v10
 
-    invoke-virtual {v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;->zzt()Ljava/lang/String;
+    invoke-virtual {v10}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;->zzn()Z
 
-    move-result-object v8
+    move-result v10
+
+    if-eqz v10, :cond_d
+
+    invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzm()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;
+
+    move-result-object v10
+
+    invoke-virtual {v10}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;->zzt()Ljava/lang/String;
+
+    move-result-object v10
 
     goto :goto_c
 
     :cond_d
-    const/4 v8, 0x0
+    const/4 v10, 0x0
 
     :goto_c
-    const-string v9, "DTEND:([0-9TZ]*)"
+    const-string v11, "DTEND:([0-9TZ]*)"
 
-    invoke-static {v7, v8, v9}, Lcom/google/mlkit/vision/barcode/bundled/internal/zza;->zzh(Lcom/google/photos/vision/barhopper/zzl;Ljava/lang/String;Ljava/lang/String;)Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzan;
+    invoke-static {v4, v10, v11}, Lcom/google/mlkit/vision/barcode/bundled/internal/zza;->zzh(Lcom/google/photos/vision/barhopper/zzl;Ljava/lang/String;Ljava/lang/String;)Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzan;
 
-    move-result-object v17
+    move-result-object v37
 
-    move-object/from16 v10, v18
-
-    invoke-direct/range {v10 .. v17}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzao;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzan;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzan;)V
-
-    move-object/from16 v27, v18
+    invoke-direct/range {v30 .. v37}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzao;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzan;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzan;)V
 
     goto :goto_d
 
     :cond_e
-    const/16 v27, 0x0
+    const/16 v30, 0x0
 
     :goto_d
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzr()Z
 
-    move-result v7
+    move-result v4
 
-    if-eqz v7, :cond_16
+    if-eqz v4, :cond_16
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zze()Lcom/google/photos/vision/barhopper/zzp;
 
-    move-result-object v7
+    move-result-object v4
 
-    new-instance v16, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzap;
+    new-instance v31, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzap;
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzp;->zza()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzp;->zza()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;
 
-    move-result-object v8
+    move-result-object v10
 
-    if-eqz v8, :cond_f
+    if-eqz v10, :cond_f
 
-    new-instance v9, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzat;
+    new-instance v32, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzat;
 
-    invoke-virtual {v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zzd()Ljava/lang/String;
-
-    move-result-object v29
-
-    invoke-virtual {v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zzi()Ljava/lang/String;
-
-    move-result-object v30
-
-    invoke-virtual {v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zzh()Ljava/lang/String;
-
-    move-result-object v31
-
-    invoke-virtual {v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zzc()Ljava/lang/String;
-
-    move-result-object v32
-
-    invoke-virtual {v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zzf()Ljava/lang/String;
+    invoke-virtual {v10}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zzd()Ljava/lang/String;
 
     move-result-object v33
 
-    invoke-virtual {v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zze()Ljava/lang/String;
+    invoke-virtual {v10}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zzi()Ljava/lang/String;
 
     move-result-object v34
 
-    invoke-virtual {v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zzj()Ljava/lang/String;
+    invoke-virtual {v10}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zzh()Ljava/lang/String;
 
     move-result-object v35
 
-    move-object/from16 v28, v9
+    invoke-virtual {v10}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zzc()Ljava/lang/String;
 
-    invoke-direct/range {v28 .. v35}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzat;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    move-result-object v36
+
+    invoke-virtual {v10}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zzf()Ljava/lang/String;
+
+    move-result-object v37
+
+    invoke-virtual {v10}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zze()Ljava/lang/String;
+
+    move-result-object v38
+
+    invoke-virtual {v10}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzck;->zzj()Ljava/lang/String;
+
+    move-result-object v39
+
+    invoke-direct/range {v32 .. v39}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzat;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_e
 
     :cond_f
-    const/4 v9, 0x0
+    const/16 v32, 0x0
 
     :goto_e
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzp;->zzd()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzp;->zzd()Ljava/lang/String;
+
+    move-result-object v33
+
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzp;->zze()Ljava/lang/String;
+
+    move-result-object v34
+
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzp;->zzi()Ljava/util/List;
 
     move-result-object v10
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzp;->zze()Ljava/lang/String;
+    invoke-interface {v10}, Ljava/util/List;->isEmpty()Z
 
-    move-result-object v11
+    move-result v11
 
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzp;->zzi()Ljava/util/List;
+    if-eqz v11, :cond_10
 
-    move-result-object v8
-
-    invoke-interface {v8}, Ljava/util/List;->isEmpty()Z
-
-    move-result v12
-
-    if-eqz v12, :cond_10
-
-    const/4 v12, 0x0
+    const/16 v35, 0x0
 
     goto :goto_10
 
     :cond_10
-    invoke-interface {v8}, Ljava/util/List;->size()I
+    invoke-interface {v10}, Ljava/util/List;->size()I
 
-    move-result v12
+    move-result v11
 
-    new-array v12, v12, [Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;
+    new-array v11, v11, [Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;
 
-    move v13, v5
+    move v12, v5
 
     :goto_f
-    invoke-interface {v8}, Ljava/util/List;->size()I
+    invoke-interface {v10}, Ljava/util/List;->size()I
+
+    move-result v13
+
+    if-ge v12, v13, :cond_11
+
+    new-instance v13, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;
+
+    invoke-interface {v10, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v14
+
+    check-cast v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzco;
+
+    invoke-virtual {v14}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzco;->zzd()I
 
     move-result v14
 
-    if-ge v13, v14, :cond_11
+    add-int/lit8 v14, v14, -0x1
 
-    new-instance v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;
-
-    invoke-interface {v8, v13}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v10, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v15
 
     check-cast v15, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzco;
 
-    invoke-virtual {v15}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzco;->zzd()I
+    invoke-virtual {v15}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzco;->zzc()Ljava/lang/String;
 
-    move-result v15
+    move-result-object v15
 
-    add-int/2addr v15, v4
+    invoke-direct {v13, v14, v15}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;-><init>(ILjava/lang/String;)V
 
-    invoke-interface {v8, v13}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    aput-object v13, v11, v12
 
-    move-result-object v17
-
-    check-cast v17, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzco;
-
-    invoke-virtual/range {v17 .. v17}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzco;->zzc()Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-direct {v14, v15, v5}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;-><init>(ILjava/lang/String;)V
-
-    aput-object v14, v12, v13
-
-    add-int/lit8 v13, v13, 0x1
-
-    const/4 v5, 0x0
+    add-int/lit8 v12, v12, 0x1
 
     goto :goto_f
 
     :cond_11
+    move-object/from16 v35, v11
+
     :goto_10
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzp;->zzh()Ljava/util/List;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzp;->zzh()Ljava/util/List;
 
-    move-result-object v5
+    move-result-object v10
 
-    invoke-interface {v5}, Ljava/util/List;->isEmpty()Z
+    invoke-interface {v10}, Ljava/util/List;->isEmpty()Z
 
-    move-result v8
+    move-result v11
 
-    if-eqz v8, :cond_12
+    if-eqz v11, :cond_12
 
-    move-object/from16 v32, v0
-
-    const/4 v13, 0x0
+    const/16 v36, 0x0
 
     goto :goto_12
 
     :cond_12
-    invoke-interface {v5}, Ljava/util/List;->size()I
+    invoke-interface {v10}, Ljava/util/List;->size()I
 
-    move-result v8
+    move-result v11
 
-    new-array v8, v8, [Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;
+    new-array v11, v11, [Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;
 
-    const/4 v13, 0x0
+    move v12, v5
 
     :goto_11
-    invoke-interface {v5}, Ljava/util/List;->size()I
+    invoke-interface {v10}, Ljava/util/List;->size()I
+
+    move-result v13
+
+    if-ge v12, v13, :cond_13
+
+    new-instance v13, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;
+
+    invoke-interface {v10, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v14
+
+    check-cast v14, Lcom/google/photos/vision/barhopper/zzv;
+
+    invoke-virtual {v14}, Lcom/google/photos/vision/barhopper/zzv;->zzf()I
 
     move-result v14
 
-    if-ge v13, v14, :cond_13
+    add-int/lit8 v14, v14, -0x1
 
-    new-instance v14, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;
-
-    invoke-interface {v5, v13}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v10, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v15
 
     check-cast v15, Lcom/google/photos/vision/barhopper/zzv;
 
-    invoke-virtual {v15}, Lcom/google/photos/vision/barhopper/zzv;->zzf()I
+    invoke-virtual {v15}, Lcom/google/photos/vision/barhopper/zzv;->zzc()Ljava/lang/String;
 
-    move-result v15
+    move-result-object v15
 
-    add-int/2addr v15, v4
-
-    invoke-interface {v5, v13}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v10, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v17
 
     check-cast v17, Lcom/google/photos/vision/barhopper/zzv;
-
-    invoke-virtual/range {v17 .. v17}, Lcom/google/photos/vision/barhopper/zzv;->zzc()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-interface {v5, v13}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v17
-
-    check-cast v17, Lcom/google/photos/vision/barhopper/zzv;
-
-    move-object/from16 v32, v0
 
     invoke-virtual/range {v17 .. v17}, Lcom/google/photos/vision/barhopper/zzv;->zze()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v7
 
-    invoke-interface {v5, v13}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v10, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v17
 
@@ -1516,243 +1517,209 @@
 
     invoke-virtual/range {v17 .. v17}, Lcom/google/photos/vision/barhopper/zzv;->zzd()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v8
 
-    invoke-direct {v14, v15, v4, v0, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v13, v14, v15, v7, v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    aput-object v14, v8, v13
+    aput-object v13, v11, v12
 
-    add-int/lit8 v13, v13, 0x1
+    add-int/lit8 v12, v12, 0x1
 
-    move-object/from16 v1, p2
-
-    move-object/from16 v0, v32
-
-    const/4 v4, -0x1
+    const/16 v8, 0x8
 
     goto :goto_11
 
     :cond_13
-    move-object/from16 v32, v0
-
-    move-object v13, v8
+    move-object/from16 v36, v11
 
     :goto_12
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzp;->zzj()Ljava/util/List;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    new-array v4, v1, [Ljava/lang/String;
-
-    invoke-interface {v0, v4}, Ljava/util/List;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
-
-    move-result-object v0
-
-    move-object v14, v0
-
-    check-cast v14, [Ljava/lang/String;
-
-    invoke-virtual {v7}, Lcom/google/photos/vision/barhopper/zzp;->zzf()Ljava/util/List;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_15
-
-    const/4 v1, 0x0
-
-    :cond_14
-    const/4 v15, 0x0
-
-    goto :goto_14
-
-    :cond_15
-    invoke-interface {v0}, Ljava/util/List;->size()I
-
-    move-result v1
-
-    new-array v1, v1, [Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzam;
-
-    const/4 v4, 0x0
-
-    :goto_13
-    invoke-interface {v0}, Ljava/util/List;->size()I
-
-    move-result v5
-
-    if-ge v4, v5, :cond_14
-
-    new-instance v5, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzam;
-
-    invoke-interface {v0, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzp;->zzj()Ljava/util/List;
 
     move-result-object v7
 
-    check-cast v7, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzci;
+    new-array v8, v5, [Ljava/lang/String;
 
-    invoke-virtual {v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzci;->zzc()I
+    invoke-interface {v7, v8}, Ljava/util/List;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object v7
+
+    move-object/from16 v37, v7
+
+    check-cast v37, [Ljava/lang/String;
+
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzp;->zzf()Ljava/util/List;
+
+    move-result-object v4
+
+    invoke-interface {v4}, Ljava/util/List;->isEmpty()Z
 
     move-result v7
 
-    const/4 v8, -0x1
+    if-eqz v7, :cond_14
 
-    add-int/2addr v7, v8
+    const/16 v38, 0x0
 
-    invoke-interface {v0, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    goto :goto_14
 
-    move-result-object v8
+    :cond_14
+    invoke-interface {v4}, Ljava/util/List;->size()I
 
-    check-cast v8, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzci;
+    move-result v7
 
-    invoke-virtual {v8}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzci;->zzb()Ljava/util/List;
+    new-array v7, v7, [Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzam;
 
-    move-result-object v8
+    move v8, v5
 
-    move-object/from16 v17, v0
+    :goto_13
+    invoke-interface {v4}, Ljava/util/List;->size()I
 
-    const/4 v15, 0x0
+    move-result v10
 
-    new-array v0, v15, [Ljava/lang/String;
+    if-ge v8, v10, :cond_15
 
-    invoke-interface {v8, v0}, Ljava/util/List;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    new-instance v10, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzam;
 
-    move-result-object v0
+    invoke-interface {v4, v8}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    check-cast v0, [Ljava/lang/String;
+    move-result-object v11
 
-    invoke-direct {v5, v7, v0}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzam;-><init>(I[Ljava/lang/String;)V
+    check-cast v11, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzci;
 
-    aput-object v5, v1, v4
+    invoke-virtual {v11}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzci;->zzc()I
 
-    add-int/lit8 v4, v4, 0x1
+    move-result v11
 
-    move-object/from16 v0, v17
+    add-int/lit8 v11, v11, -0x1
+
+    invoke-interface {v4, v8}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzci;
+
+    invoke-virtual {v12}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzci;->zzb()Ljava/util/List;
+
+    move-result-object v12
+
+    new-array v13, v5, [Ljava/lang/String;
+
+    invoke-interface {v12, v13}, Ljava/util/List;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object v12
+
+    check-cast v12, [Ljava/lang/String;
+
+    invoke-direct {v10, v11, v12}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzam;-><init>(I[Ljava/lang/String;)V
+
+    aput-object v10, v7, v8
+
+    add-int/lit8 v8, v8, 0x1
 
     goto :goto_13
 
+    :cond_15
+    move-object/from16 v38, v7
+
     :goto_14
-    move-object/from16 v8, v16
-
-    move v0, v15
-
-    move-object v15, v1
-
-    invoke-direct/range {v8 .. v15}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzap;-><init>(Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzat;Ljava/lang/String;Ljava/lang/String;[Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;[Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;[Ljava/lang/String;[Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzam;)V
-
-    move-object/from16 v28, v16
+    invoke-direct/range {v31 .. v38}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzap;-><init>(Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzat;Ljava/lang/String;Ljava/lang/String;[Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;[Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;[Ljava/lang/String;[Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzam;)V
 
     goto :goto_15
 
     :cond_16
-    move-object/from16 v32, v0
-
-    move v0, v5
-
-    const/16 v28, 0x0
+    const/16 v31, 0x0
 
     :goto_15
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzs()Z
 
-    move-result v1
+    move-result v4
 
-    if-eqz v1, :cond_17
+    if-eqz v4, :cond_17
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzf()Lcom/google/photos/vision/barhopper/zzr;
 
-    move-result-object v1
+    move-result-object v4
 
-    new-instance v4, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzaq;
+    new-instance v32, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzaq;
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzi()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzi()Ljava/lang/String;
+
+    move-result-object v33
+
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzk()Ljava/lang/String;
 
     move-result-object v34
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzk()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzq()Ljava/lang/String;
 
     move-result-object v35
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzq()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzo()Ljava/lang/String;
 
     move-result-object v36
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzo()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzl()Ljava/lang/String;
 
     move-result-object v37
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzl()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zze()Ljava/lang/String;
 
     move-result-object v38
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zze()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzc()Ljava/lang/String;
 
     move-result-object v39
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzc()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzd()Ljava/lang/String;
 
     move-result-object v40
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzd()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzf()Ljava/lang/String;
 
     move-result-object v41
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzf()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzp()Ljava/lang/String;
 
     move-result-object v42
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzp()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzm()Ljava/lang/String;
 
     move-result-object v43
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzm()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzj()Ljava/lang/String;
 
     move-result-object v44
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzj()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzh()Ljava/lang/String;
 
     move-result-object v45
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzh()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/google/photos/vision/barhopper/zzr;->zzn()Ljava/lang/String;
 
     move-result-object v46
 
-    invoke-virtual {v1}, Lcom/google/photos/vision/barhopper/zzr;->zzn()Ljava/lang/String;
-
-    move-result-object v47
-
-    move-object/from16 v33, v4
-
-    invoke-direct/range {v33 .. v47}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzaq;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    move-object/from16 v29, v4
+    invoke-direct/range {v32 .. v46}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzaq;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_16
 
     :cond_17
-    const/16 v29, 0x0
+    const/16 v32, 0x0
 
     :goto_16
-    new-instance v1, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzay;
+    new-instance v17, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzay;
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzz()I
 
     move-result v4
 
-    const/4 v5, -0x1
+    add-int/lit8 v4, v4, -0x1
 
-    add-int/2addr v4, v5
+    const/4 v7, 0x2
 
-    const/4 v5, 0x2
-
-    const/4 v7, 0x4
+    const/4 v8, 0x4
 
     packed-switch v4, :pswitch_data_0
 
-    const/4 v15, -0x1
+    move/from16 v18, v16
 
     goto :goto_18
 
@@ -1760,7 +1727,7 @@
     const/16 v4, 0x1000
 
     :goto_17
-    move v15, v4
+    move/from16 v18, v4
 
     goto :goto_18
 
@@ -1805,32 +1772,32 @@
     goto :goto_17
 
     :pswitch_9
-    const/16 v15, 0x8
+    const/16 v18, 0x8
 
     goto :goto_18
 
     :pswitch_a
-    move v15, v7
+    move/from16 v18, v8
 
     goto :goto_18
 
     :pswitch_b
-    move v15, v5
+    move/from16 v18, v7
 
     goto :goto_18
 
     :pswitch_c
-    const/4 v15, 0x1
+    move/from16 v18, v9
 
     goto :goto_18
 
     :pswitch_d
-    move v15, v0
+    move/from16 v18, v5
 
     :goto_18
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzn()Ljava/lang/String;
 
-    move-result-object v16
+    move-result-object v19
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzm()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;
 
@@ -1850,12 +1817,12 @@
 
     move-result-object v4
 
-    move-object/from16 v17, v4
+    move-object/from16 v20, v4
 
     goto :goto_19
 
     :cond_18
-    const/16 v17, 0x0
+    const/16 v20, 0x0
 
     :goto_19
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzm()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;
@@ -1864,7 +1831,7 @@
 
     invoke-virtual {v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdf;->zzw()[B
 
-    move-result-object v18
+    move-result-object v21
 
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzo()Ljava/util/List;
 
@@ -1872,75 +1839,73 @@
 
     invoke-interface {v4}, Ljava/util/List;->isEmpty()Z
 
-    move-result v8
+    move-result v10
 
-    if-eqz v8, :cond_19
+    if-eqz v10, :cond_19
 
-    const/16 v19, 0x0
+    const/16 v22, 0x0
 
     goto :goto_1b
 
     :cond_19
     invoke-interface {v4}, Ljava/util/List;->size()I
 
-    move-result v8
+    move-result v10
 
-    new-array v8, v8, [Landroid/graphics/Point;
+    new-array v10, v10, [Landroid/graphics/Point;
 
-    move v9, v0
+    move v11, v5
 
     :goto_1a
     invoke-interface {v4}, Ljava/util/List;->size()I
 
-    move-result v10
-
-    if-ge v9, v10, :cond_1a
-
-    new-instance v10, Landroid/graphics/Point;
-
-    invoke-interface {v4, v9}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v11
-
-    check-cast v11, Lcom/google/photos/vision/barhopper/zzaf;
-
-    invoke-virtual {v11}, Lcom/google/photos/vision/barhopper/zzaf;->zza()I
-
-    move-result v11
-
-    invoke-interface {v4, v9}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v12
-
-    check-cast v12, Lcom/google/photos/vision/barhopper/zzaf;
-
-    invoke-virtual {v12}, Lcom/google/photos/vision/barhopper/zzaf;->zzb()I
-
     move-result v12
 
-    invoke-direct {v10, v11, v12}, Landroid/graphics/Point;-><init>(II)V
+    if-ge v11, v12, :cond_1a
 
-    aput-object v10, v8, v9
+    new-instance v12, Landroid/graphics/Point;
 
-    add-int/lit8 v9, v9, 0x1
+    invoke-interface {v4, v11}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v13
+
+    check-cast v13, Lcom/google/photos/vision/barhopper/zzaf;
+
+    invoke-virtual {v13}, Lcom/google/photos/vision/barhopper/zzaf;->zza()I
+
+    move-result v13
+
+    invoke-interface {v4, v11}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v14
+
+    check-cast v14, Lcom/google/photos/vision/barhopper/zzaf;
+
+    invoke-virtual {v14}, Lcom/google/photos/vision/barhopper/zzaf;->zzb()I
+
+    move-result v14
+
+    invoke-direct {v12, v13, v14}, Landroid/graphics/Point;-><init>(II)V
+
+    aput-object v12, v10, v11
+
+    add-int/lit8 v11, v11, 0x1
 
     goto :goto_1a
 
     :cond_1a
-    move-object/from16 v19, v8
+    move-object/from16 v22, v10
 
     :goto_1b
     invoke-virtual {v6}, Lcom/google/photos/vision/barhopper/zzc;->zzA()I
 
     move-result v4
 
-    const/4 v6, -0x1
-
-    add-int/2addr v4, v6
+    add-int/lit8 v4, v4, -0x1
 
     packed-switch v4, :pswitch_data_1
 
-    move/from16 v20, v0
+    move/from16 v23, v5
 
     goto :goto_1d
 
@@ -1948,49 +1913,45 @@
     const/16 v8, 0xc
 
     :goto_1c
-    move/from16 v20, v8
+    :pswitch_f
+    move/from16 v23, v8
 
     goto :goto_1d
 
-    :pswitch_f
+    :pswitch_10
     const/16 v8, 0xb
 
     goto :goto_1c
 
-    :pswitch_10
+    :pswitch_11
     const/16 v8, 0xa
 
     goto :goto_1c
 
-    :pswitch_11
+    :pswitch_12
     const/16 v8, 0x9
 
     goto :goto_1c
 
-    :pswitch_12
-    const/16 v20, 0x8
+    :pswitch_13
+    const/16 v23, 0x8
 
     goto :goto_1d
 
-    :pswitch_13
+    :pswitch_14
     const/4 v8, 0x7
 
     goto :goto_1c
 
-    :pswitch_14
+    :pswitch_15
     const/4 v8, 0x6
 
     goto :goto_1c
 
-    :pswitch_15
+    :pswitch_16
     const/4 v8, 0x5
 
     goto :goto_1c
-
-    :pswitch_16
-    move/from16 v20, v7
-
-    goto :goto_1d
 
     :pswitch_17
     const/4 v8, 0x3
@@ -1998,27 +1959,21 @@
     goto :goto_1c
 
     :pswitch_18
-    move/from16 v20, v5
+    move/from16 v23, v7
 
     goto :goto_1d
 
     :pswitch_19
-    const/16 v20, 0x1
+    move/from16 v23, v9
 
     :goto_1d
-    move-object v14, v1
+    invoke-direct/range {v17 .. v32}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzay;-><init>(ILjava/lang/String;Ljava/lang/String;[B[Landroid/graphics/Point;ILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzav;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzax;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzaw;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzas;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzao;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzap;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzaq;)V
 
-    invoke-direct/range {v14 .. v29}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzay;-><init>(ILjava/lang/String;Ljava/lang/String;[B[Landroid/graphics/Point;ILcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzar;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzau;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzav;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzax;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzaw;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzas;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzao;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzap;Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzaq;)V
+    move-object/from16 v4, v17
 
-    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    move-object/from16 v1, p2
-
-    move v5, v0
-
-    move v4, v6
-
-    move-object/from16 v0, v32
+    move/from16 v4, v16
 
     goto/16 :goto_2
 
@@ -2050,6 +2005,7 @@
         :pswitch_19
         :pswitch_18
         :pswitch_17
+        :pswitch_f
         :pswitch_16
         :pswitch_15
         :pswitch_14
@@ -2057,7 +2013,6 @@
         :pswitch_12
         :pswitch_11
         :pswitch_10
-        :pswitch_f
         :pswitch_e
     .end packed-switch
 .end method
@@ -2385,13 +2340,6 @@
     :try_end_6
     .catch Ljava/io/IOException; {:try_start_6 .. :try_end_6} :catch_0
 
-    return-void
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_a
-
     :cond_5
     :goto_4
     return-void
@@ -2464,7 +2412,9 @@
     :try_end_c
     .catch Ljava/io/IOException; {:try_start_c .. :try_end_c} :catch_0
 
-    :goto_a
+    :catch_0
+    move-exception p0
+
     new-instance v0, Ljava/lang/IllegalStateException;
 
     const-string v1, "Failed to open Barcode models"

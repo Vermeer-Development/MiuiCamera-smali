@@ -92,7 +92,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     move-object v0, p2
@@ -126,6 +126,7 @@
     goto :goto_1
 
     :cond_1
+    :goto_2
     return-void
 
     :cond_2

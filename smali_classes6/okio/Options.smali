@@ -1,5 +1,5 @@
 .class public final Lokio/Options;
-.super Llf/c;
+.super Lof/c;
 .source "SourceFile"
 
 # interfaces
@@ -15,7 +15,7 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Llf/c<",
+        "Lof/c<",
         "Lokio/ByteString;",
         ">;",
         "Ljava/util/RandomAccess;"
@@ -28,7 +28,7 @@
     }
     d2 = {
         "Lokio/Options;",
-        "Llf/c;",
+        "Lof/c;",
         "Lokio/ByteString;",
         "Ljava/util/RandomAccess;",
         "Lkotlin/collections/RandomAccess;",
@@ -93,7 +93,7 @@
     .locals 0
 
     .line 2
-    invoke-direct {p0}, Llf/c;-><init>()V
+    invoke-direct {p0}, Lof/c;-><init>()V
 
     .line 3
     iput-object p1, p0, Lokio/Options;->byteStrings:[Lokio/ByteString;
@@ -153,7 +153,7 @@
     .locals 0
 
     .line 2
-    invoke-super {p0, p1}, Llf/a;->contains(Ljava/lang/Object;)Z
+    invoke-super {p0, p1}, Lof/a;->contains(Ljava/lang/Object;)Z
 
     move-result p0
 
@@ -234,7 +234,7 @@
     .locals 0
 
     .line 2
-    invoke-super {p0, p1}, Llf/c;->indexOf(Ljava/lang/Object;)I
+    invoke-super {p0, p1}, Lof/c;->indexOf(Ljava/lang/Object;)I
 
     move-result p0
 
@@ -267,7 +267,7 @@
     .locals 0
 
     .line 2
-    invoke-super {p0, p1}, Llf/c;->lastIndexOf(Ljava/lang/Object;)I
+    invoke-super {p0, p1}, Lof/c;->lastIndexOf(Ljava/lang/Object;)I
 
     move-result p0
 

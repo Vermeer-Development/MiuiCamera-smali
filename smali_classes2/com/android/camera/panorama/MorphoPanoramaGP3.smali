@@ -63,7 +63,7 @@
     :try_end_0
     .catch Ljava/lang/UnsatisfiedLinkError; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -92,19 +92,18 @@
 
     invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/F0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/F0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, La2/c;
+    new-instance v1, Lcom/android/camera/features/mode/capture/o;
 
-    const/16 v2, 0x15
+    const/16 v2, 0xe
 
-    invoke-direct {v1, v2}, La2/c;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/capture/o;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -122,10 +121,10 @@
     return-void
 .end method
 
-.method public static synthetic a(LV3/F0;)V
+.method public static synthetic a(LX3/F0;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera/panorama/MorphoPanoramaGP3;->lambda$static$0(LV3/F0;)V
+    invoke-static {p0}, Lcom/android/camera/panorama/MorphoPanoramaGP3;->lambda$static$0(LX3/F0;)V
 
     return-void
 .end method
@@ -169,13 +168,13 @@
     goto :goto_0
 
     :cond_1
-    move v1, v0
-
-    goto :goto_1
+    return v0
 
     :cond_2
     :goto_0
-    const/4 v1, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_3
     :goto_1
@@ -204,12 +203,12 @@
     return-object v0
 .end method
 
-.method private static synthetic lambda$static$0(LV3/F0;)V
+.method private static synthetic lambda$static$0(LX3/F0;)V
     .locals 1
 
     const-string v0, "panorama"
 
-    invoke-interface {p0, v0}, LV3/F0;->vg(Ljava/lang/String;)V
+    invoke-interface {p0, v0}, LX3/F0;->vg(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -307,17 +306,17 @@
 
 # virtual methods
 .method public attach(Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;IIIIII[D[I)I
-    .locals 18
+    .locals 17
 
-    move-object/from16 v15, p0
+    move-object/from16 v0, p0
 
-    iget-wide v0, v15, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
+    iget-wide v1, v0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
 
-    const-wide/16 v2, 0x0
+    const-wide/16 v3, 0x0
 
-    cmp-long v0, v0, v2
+    cmp-long v1, v1, v3
 
-    if-nez v0, :cond_0
+    if-nez v1, :cond_0
 
     const v0, -0x7ffffffe
 
@@ -326,13 +325,11 @@
     :cond_0
     invoke-static {}, Ljava/lang/System;->nanoTime()J
 
-    move-result-wide v16
+    move-result-wide v15
 
-    iget-wide v1, v15, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
+    iget-wide v1, v0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
 
     const/4 v12, 0x0
-
-    move-object/from16 v0, p0
 
     move-object/from16 v3, p1
 
@@ -358,43 +355,43 @@
 
     invoke-direct/range {v0 .. v14}, Lcom/android/camera/panorama/MorphoPanoramaGP3;->nativeAttachYuv(JLjava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;IIIIIILjava/lang/String;[D[I)I
 
-    move-result v0
+    move-result v1
 
     invoke-static {}, Ljava/lang/System;->nanoTime()J
 
-    move-result-wide v1
+    move-result-wide v2
 
-    sget-object v3, Ljava/util/Locale;->US:Ljava/util/Locale;
+    sget-object v4, Ljava/util/Locale;->US:Ljava/util/Locale;
 
-    sub-long v1, v1, v16
+    sub-long/2addr v2, v15
 
-    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object v1
+    move-result-object v2
 
-    filled-new-array {v1}, [Ljava/lang/Object;
+    filled-new-array {v2}, [Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v2
 
-    const-string v2, "Performance.JNI %1$,3d nsec"
+    const-string v3, "Performance.JNI %1$,3d nsec"
 
-    invoke-static {v3, v2, v1}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v4, v3, v2}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v2
 
-    const-string v2, "MorphoPanoramaGP3"
+    const-string v3, "MorphoPanoramaGP3"
 
-    invoke-static {v2, v1}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v2}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-wide v1, v15, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mAttachCount:J
+    iget-wide v2, v0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mAttachCount:J
 
-    const-wide/16 v3, 0x1
+    const-wide/16 v4, 0x1
 
-    add-long/2addr v1, v3
+    add-long/2addr v2, v4
 
-    iput-wide v1, v15, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mAttachCount:J
+    iput-wide v2, v0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mAttachCount:J
 
-    return v0
+    return v1
 .end method
 
 .method public createNativeOutputInfo()I
@@ -414,12 +411,11 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -448,12 +444,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -492,12 +487,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -510,13 +504,13 @@
 
     cmp-long v4, v0, v2
 
-    if-eqz v4, :cond_0
+    if-eqz v4, :cond_1
 
     invoke-direct {p0, v0, v1}, Lcom/android/camera/panorama/MorphoPanoramaGP3;->nativeFinish(J)I
 
     move-result v0
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_0
 
     iget-wide v4, p0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
 
@@ -524,14 +518,13 @@
 
     iput-wide v2, p0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
 
-    goto :goto_0
-
     :cond_0
-    const v0, -0x7ffffffe
+    return v0
 
     :cond_1
-    :goto_0
-    return v0
+    const p0, -0x7ffffffe
+
+    return p0
 .end method
 
 .method public getAttachCount()J
@@ -625,7 +618,7 @@
 
     const-string v1, "MorphoPanoramaGP3.getDirection error. ret="
 
-    invoke-static {p0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -656,12 +649,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -688,7 +680,7 @@
 
     const p0, -0x7fffffff
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-wide v0, p0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
@@ -703,12 +695,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -728,25 +719,23 @@
     return p0
 
     :cond_0
+    move-wide v3, v2
+
     invoke-direct {p0}, Lcom/android/camera/panorama/MorphoPanoramaGP3;->createNativeObject()J
 
-    move-result-wide v4
+    move-result-wide v1
 
-    iput-wide v4, p0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
+    iput-wide v1, p0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
 
-    cmp-long v0, v4, v2
+    cmp-long v0, v1, v3
 
     if-eqz v0, :cond_1
 
-    iget-wide v6, p0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNativeOutputInfo:J
+    iget-wide v4, p0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNativeOutputInfo:J
 
     move-object v0, p0
 
-    move-wide v1, v4
-
     move-object v3, p1
-
-    move-wide v4, v6
 
     move-wide v6, p2
 
@@ -754,27 +743,24 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const p0, -0x7ffffffc
 
-    :goto_0
     return p0
 .end method
 
 .method public savePanorama360(IIIILjava/lang/String;Ljava/lang/String;ZLcom/android/camera/panorama/MorphoPanoramaGP3$GalleryInfoData;Z)I
     .locals 13
 
-    move-object v0, p0
-
-    iget-wide v1, v0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
+    iget-wide v1, p0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
 
     const-wide/16 v3, 0x0
 
-    cmp-long v3, v1, v3
+    cmp-long v0, v1, v3
 
-    if-eqz v3, :cond_1
+    if-eqz v0, :cond_1
 
     if-ltz p3, :cond_0
 
@@ -802,20 +788,19 @@
 
     invoke-direct/range {v0 .. v12}, Lcom/android/camera/panorama/MorphoPanoramaGP3;->nativeSavePanorama360(JIILjava/lang/String;IILjava/lang/String;Ljava/lang/String;ZLcom/android/camera/panorama/MorphoPanoramaGP3$GalleryInfoData;Z)I
 
-    move-result v0
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    const v0, -0x7ffffff0
+    const p0, -0x7ffffff0
 
-    goto :goto_0
+    return p0
 
     :cond_1
-    const v0, -0x7ffffffe
+    const p0, -0x7ffffffe
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public setAovGain(D)I
@@ -833,27 +818,24 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
 .method public setDistortionCorrectionParam(DDDD)I
     .locals 11
 
-    move-object v0, p0
-
-    iget-wide v1, v0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
+    iget-wide v1, p0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mNative:J
 
     const-wide/16 v3, 0x0
 
-    cmp-long v3, v1, v3
+    cmp-long v0, v1, v3
 
-    if-eqz v3, :cond_0
+    if-eqz v0, :cond_0
 
     move-object v0, p0
 
@@ -867,15 +849,14 @@
 
     invoke-direct/range {v0 .. v10}, Lcom/android/camera/panorama/MorphoPanoramaGP3;->nativeSetDistortionCorrectionParam(JDDDD)I
 
-    move-result v0
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    const v0, -0x7ffffffe
+    const p0, -0x7ffffffe
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public setDrawThreshold(D)I
@@ -893,12 +874,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -917,12 +897,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -941,12 +920,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -965,12 +943,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -989,12 +966,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -1011,14 +987,13 @@
 
     const p0, -0x7ffffffe
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-direct {p0, v0, v1, p1, p2}, Lcom/android/camera/panorama/MorphoPanoramaGP3;->nativeSetPreviewImage(JII)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -1037,12 +1012,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -1067,12 +1041,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -1091,12 +1064,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -1115,12 +1087,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -1139,12 +1110,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -1163,12 +1133,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -1187,12 +1156,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -1211,12 +1179,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -1235,12 +1202,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, -0x7ffffffe
 
-    :goto_0
     return p0
 .end method
 
@@ -1261,13 +1227,12 @@
 
     iput-wide v2, p0, Lcom/android/camera/panorama/MorphoPanoramaGP3;->mAttachCount:J
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const p1, -0x7ffffffe
+    const p0, -0x7ffffffe
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public updatePreviewImage(Landroid/graphics/Bitmap;)I
@@ -1283,13 +1248,12 @@
 
     const p0, -0x7ffffffe
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-direct {p0, v0, v1, p1}, Lcom/android/camera/panorama/MorphoPanoramaGP3;->nativeUpdatePreviewImage(JLandroid/graphics/Bitmap;)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method

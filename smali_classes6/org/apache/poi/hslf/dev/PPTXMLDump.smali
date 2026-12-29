@@ -289,24 +289,23 @@
 
     if-eq p0, p1, :cond_0
 
-    const-string/jumbo p0, "unknown"
+    const-string p0, "unknown"
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "png"
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const-string p0, "jpeg"
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
-    const-string/jumbo p0, "wmf"
+    const-string p0, "wmf"
 
-    :goto_0
     return-object p0
 .end method
 
@@ -385,13 +384,7 @@
 
     aget-object v6, p0, v0
 
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-static {v5, v6, v4}, LC/S1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/io/PrintStream;)V
 
     if-eqz v1, :cond_2
 
@@ -430,11 +423,13 @@
 
     invoke-virtual {v3, v2}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->dump(Ljava/io/Writer;)V
 
+    sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     invoke-virtual {v2}, Ljava/io/StringWriter;->toString()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-virtual {v4, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v3, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     :cond_3
     :goto_1
@@ -604,133 +599,129 @@
 .end method
 
 .method public dump([BIII)V
-    .locals 14
+    .locals 12
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    move-object v0, p0
+    move/from16 v6, p4
 
-    move-object v7, p1
-
-    move/from16 v8, p4
-
-    move/from16 v3, p2
+    move v2, p2
 
     :goto_0
-    add-int v1, p2, p3
+    add-int v0, p2, p3
 
-    add-int/lit8 v1, v1, -0x8
+    add-int/lit8 v0, v0, -0x8
 
-    if-gt v3, v1, :cond_3
+    if-gt v2, v0, :cond_3
 
-    if-gez v3, :cond_0
+    if-gez v2, :cond_0
 
     goto/16 :goto_2
 
     .line 11
     :cond_0
-    invoke-static {p1, v3}, Lorg/apache/poi/util/LittleEndian;->getUShort([BI)I
+    invoke-static {p1, v2}, Lorg/apache/poi/util/LittleEndian;->getUShort([BI)I
 
-    move-result v9
+    move-result v7
 
-    add-int/lit8 v1, v3, 0x2
+    add-int/lit8 v0, v2, 0x2
 
     .line 12
-    invoke-static {p1, v1}, Lorg/apache/poi/util/LittleEndian;->getUShort([BI)I
+    invoke-static {p1, v0}, Lorg/apache/poi/util/LittleEndian;->getUShort([BI)I
 
-    move-result v1
+    move-result v0
 
-    add-int/lit8 v2, v3, 0x4
+    add-int/lit8 v3, v2, 0x4
 
     .line 13
-    invoke-static {p1, v2}, Lorg/apache/poi/util/LittleEndian;->getUInt([BI)J
+    invoke-static {p1, v3}, Lorg/apache/poi/util/LittleEndian;->getUInt([BI)J
 
-    move-result-wide v4
+    move-result-wide v3
 
-    long-to-int v10, v4
+    long-to-int v8, v3
 
-    add-int/lit8 v11, v3, 0x8
+    add-int/lit8 v9, v2, 0x8
 
     .line 14
-    invoke-static {v1}, Lorg/apache/poi/hslf/record/RecordTypes;->recordName(I)Ljava/lang/String;
+    invoke-static {v0}, Lorg/apache/poi/hslf/record/RecordTypes;->recordName(I)Ljava/lang/String;
 
-    move-result-object v12
+    move-result-object v10
 
     .line 15
-    iget-object v2, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
+    iget-object v3, p0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
 
     const-string v4, "<"
 
     const-string v5, " info=\""
 
-    const-string v6, "\" type=\""
+    const-string v11, "\" type=\""
 
     .line 16
-    invoke-static {v4, v12, v5, v9, v6}, LA/N;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v4, v10, v5, v7, v11}, LB2/m;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v4
 
     .line 17
     const-string v5, "\" size=\""
 
-    const-string v6, "\" offset=\""
+    const-string v11, "\" offset=\""
 
     .line 18
-    invoke-static {v4, v1, v5, v10, v6}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {v4, v0, v5, v8, v11}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     .line 19
-    const-string v13, "\""
+    const-string v11, "\""
 
     .line 20
-    invoke-static {v4, v13, v3}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v4, v11, v2}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
     .line 21
-    invoke-static {v2, v1, v8}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
+    invoke-static {v3, v0, v6}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
 
     .line 22
-    iget-boolean v1, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->hexHeader:Z
+    iget-boolean v0, p0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->hexHeader:Z
 
-    if-eqz v1, :cond_1
+    if-eqz v0, :cond_1
 
     .line 23
-    iget-object v1, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
+    iget-object v0, p0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
 
-    const-string v2, " header=\""
+    const-string v3, " header=\""
 
-    invoke-virtual {v1, v2}, Ljava/io/Writer;->write(Ljava/lang/String;)V
+    invoke-virtual {v0, v3}, Ljava/io/Writer;->write(Ljava/lang/String;)V
 
     .line 24
-    iget-object v1, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
+    iget-object v0, p0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
+
+    const/4 v4, 0x0
 
     const/4 v5, 0x0
 
-    const/4 v6, 0x0
+    const/16 v3, 0x8
 
-    const/16 v4, 0x8
+    move-object v1, p1
 
-    move-object v2, p1
-
-    invoke-static/range {v1 .. v6}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->dump(Ljava/io/Writer;[BIIIZ)V
+    invoke-static/range {v0 .. v5}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->dump(Ljava/io/Writer;[BIIIZ)V
 
     .line 25
-    iget-object v1, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
+    iget-object v0, p0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
 
-    invoke-virtual {v1, v13}, Ljava/io/Writer;->write(Ljava/lang/String;)V
+    invoke-virtual {v0, v11}, Ljava/io/Writer;->write(Ljava/lang/String;)V
 
     .line 26
     :cond_1
-    iget-object v1, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
+    iget-object v0, p0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v13, ">"
+    const-string v11, ">"
 
-    invoke-direct {v2, v13}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     sget-object v3, Lorg/apache/poi/hslf/dev/PPTXMLDump;->CR:Ljava/lang/String;
 
@@ -740,64 +731,66 @@
 
     move-result-object v2
 
-    invoke-virtual {v1, v2}, Ljava/io/Writer;->write(Ljava/lang/String;)V
+    invoke-virtual {v0, v2}, Ljava/io/Writer;->write(Ljava/lang/String;)V
 
-    add-int/lit8 v5, v8, 0x1
+    add-int/lit8 v4, v6, 0x1
 
-    and-int/lit8 v1, v9, 0xf
+    and-int/lit8 v0, v7, 0xf
 
     const/16 v2, 0xf
 
-    if-ne v1, v2, :cond_2
+    if-ne v0, v2, :cond_2
 
     .line 27
-    invoke-virtual {p0, p1, v11, v10, v5}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->dump([BIII)V
+    invoke-virtual {p0, p1, v9, v8, v4}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->dump([BIII)V
+
+    move v2, v9
 
     goto :goto_1
 
     .line 28
     :cond_2
-    iget-object v1, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
+    iget-object v0, p0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
 
-    array-length v2, v7
+    array-length v2, p1
 
-    sub-int/2addr v2, v11
+    sub-int/2addr v2, v9
 
-    invoke-static {v10, v2}, Ljava/lang/Math;->min(II)I
+    invoke-static {v8, v2}, Ljava/lang/Math;->min(II)I
 
-    move-result v4
+    move-result v3
 
-    const/4 v6, 0x1
+    const/4 v5, 0x1
 
-    move-object v2, p1
+    move-object v1, p1
 
-    move v3, v11
+    move v2, v9
 
-    invoke-static/range {v1 .. v6}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->dump(Ljava/io/Writer;[BIIIZ)V
+    invoke-static/range {v0 .. v5}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->dump(Ljava/io/Writer;[BIIIZ)V
 
     .line 29
     :goto_1
-    iget-object v1, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
+    iget-object v0, p0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
 
-    const-string v2, "</"
+    const-string v1, "</"
 
     .line 30
-    invoke-static {v2, v12, v13}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v10, v11}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v2
+    move-result-object v1
 
     .line 31
     sget-object v3, Lorg/apache/poi/hslf/dev/PPTXMLDump;->CR:Ljava/lang/String;
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-static {v1, v2, v8}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
+    invoke-static {v0, v1, v6}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
 
-    add-int v3, v11, v10
+    add-int/2addr v2, v8
 
     goto/16 :goto_0
 
@@ -859,7 +852,7 @@
 
     const-string v9, "\" type=\""
 
-    invoke-static {v11, v7, v9}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v11, v7, v9}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v7
 
@@ -883,25 +876,25 @@
 
     invoke-static {v5, v7, v4}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
 
-    add-int/lit8 v4, p2, 0x2
+    add-int/lit8 v9, p2, 0x2
 
-    iget-object v5, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
+    iget-object v4, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
 
-    new-instance v7, Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    const-string v9, "<header>"
+    const-string v7, "<header>"
 
-    invoke-direct {v7, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    sget-object v9, Lorg/apache/poi/hslf/dev/PPTXMLDump;->CR:Ljava/lang/String;
+    sget-object v7, Lorg/apache/poi/hslf/dev/PPTXMLDump;->CR:Ljava/lang/String;
 
-    invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v5
 
-    invoke-static {v5, v7, v4}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
+    invoke-static {v4, v5, v9}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
 
     iget-object v5, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
 
@@ -909,51 +902,49 @@
 
     const/4 v10, 0x1
 
-    move v9, v4
-
     invoke-static/range {v5 .. v10}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->dump(Ljava/io/Writer;[BIIIZ)V
 
-    iget-object v5, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
+    iget-object v4, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    const-string v7, "</header>"
+    const-string v6, "</header>"
 
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    sget-object v7, Lorg/apache/poi/hslf/dev/PPTXMLDump;->CR:Ljava/lang/String;
+    sget-object v6, Lorg/apache/poi/hslf/dev/PPTXMLDump;->CR:Ljava/lang/String;
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v5
 
-    invoke-static {v5, v6, v4}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
+    invoke-static {v4, v5, v9}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
 
-    iget-object v5, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
+    iget-object v4, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    const-string v7, "<imgdata>"
+    const-string v6, "<imgdata>"
 
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    sget-object v7, Lorg/apache/poi/hslf/dev/PPTXMLDump;->CR:Ljava/lang/String;
+    sget-object v6, Lorg/apache/poi/hslf/dev/PPTXMLDump;->CR:Ljava/lang/String;
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v5
 
-    invoke-static {v5, v6, v4}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
+    invoke-static {v4, v5, v9}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
 
     iget-object v12, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
 
-    const/16 v5, 0x64
+    const/16 v4, 0x64
 
-    invoke-static {v11, v5}, Ljava/lang/Math;->min(II)I
+    invoke-static {v11, v4}, Ljava/lang/Math;->min(II)I
 
     move-result v15
 
@@ -961,27 +952,27 @@
 
     const/4 v14, 0x0
 
-    move/from16 v16, v4
+    move/from16 v16, v9
 
     invoke-static/range {v12 .. v17}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->dump(Ljava/io/Writer;[BIIIZ)V
 
-    iget-object v5, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
+    iget-object v4, v0, Lorg/apache/poi/hslf/dev/PPTXMLDump;->out:Ljava/io/Writer;
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    const-string v7, "</imgdata>"
+    const-string v6, "</imgdata>"
 
-    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    sget-object v7, Lorg/apache/poi/hslf/dev/PPTXMLDump;->CR:Ljava/lang/String;
+    sget-object v6, Lorg/apache/poi/hslf/dev/PPTXMLDump;->CR:Ljava/lang/String;
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v5
 
-    invoke-static {v5, v6, v4}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
+    invoke-static {v4, v5, v9}, Lorg/apache/poi/hslf/dev/PPTXMLDump;->write(Ljava/io/Writer;Ljava/lang/String;I)V
 
     add-int/lit8 v4, p2, 0x1
 

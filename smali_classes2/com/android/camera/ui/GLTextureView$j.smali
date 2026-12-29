@@ -223,9 +223,9 @@
     monitor-enter v2
 
     :try_start_2
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->g()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->g()V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->f()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->f()V
 
     monitor-exit v2
 
@@ -264,9 +264,9 @@
 
     if-eqz v2, :cond_3
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->g()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->g()V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->f()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->f()V
 
     const/4 v2, 0x0
 
@@ -277,9 +277,9 @@
     :cond_3
     if-eqz v3, :cond_4
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->g()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->g()V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->f()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->f()V
 
     const/4 v3, 0x0
 
@@ -290,7 +290,7 @@
 
     if-eqz v2, :cond_5
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->g()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->g()V
 
     :cond_5
     if-eqz v0, :cond_8
@@ -328,7 +328,7 @@
     if-eqz v2, :cond_8
 
     :cond_7
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->f()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->f()V
 
     :cond_8
     if-eqz v0, :cond_9
@@ -358,16 +358,16 @@
 
     if-eqz v0, :cond_a
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->g()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->g()V
 
     :cond_a
     const/4 v0, 0x1
 
     iput-boolean v0, v1, Lcom/android/camera/ui/GLTextureView$j;->g:Z
 
-    const/4 v0, 0x0
+    const/4 v2, 0x0
 
-    iput-boolean v0, v1, Lcom/android/camera/ui/GLTextureView$j;->f:Z
+    iput-boolean v2, v1, Lcom/android/camera/ui/GLTextureView$j;->f:Z
 
     sget-object v0, Lcom/android/camera/ui/GLTextureView;->n:Lcom/android/camera/ui/GLTextureView$k;
 
@@ -382,9 +382,9 @@
 
     if-eqz v0, :cond_c
 
-    const/4 v0, 0x0
+    const/4 v2, 0x0
 
-    iput-boolean v0, v1, Lcom/android/camera/ui/GLTextureView$j;->g:Z
+    iput-boolean v2, v1, Lcom/android/camera/ui/GLTextureView$j;->g:Z
 
     sget-object v0, Lcom/android/camera/ui/GLTextureView;->n:Lcom/android/camera/ui/GLTextureView$k;
 
@@ -406,7 +406,7 @@
     const/4 v11, 0x0
 
     :cond_d
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->c()Z
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->c()Z
 
     move-result v0
 
@@ -497,10 +497,10 @@
     .catch Ljava/lang/RuntimeException; {:try_start_4 .. :try_end_4} :catch_0
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    const/4 v2, 0x1
+    const/4 v3, 0x1
 
     :try_start_5
-    iput-boolean v2, v1, Lcom/android/camera/ui/GLTextureView$j;->h:Z
+    iput-boolean v3, v1, Lcom/android/camera/ui/GLTextureView$j;->h:Z
 
     invoke-virtual {v0}, Ljava/lang/Object;->notifyAll()V
 
@@ -571,9 +571,9 @@
 
     iget v13, v1, Lcom/android/camera/ui/GLTextureView$j;->m:I
 
-    const/4 v0, 0x0
+    const/4 v2, 0x0
 
-    iput-boolean v0, v1, Lcom/android/camera/ui/GLTextureView$j;->r:Z
+    iput-boolean v2, v1, Lcom/android/camera/ui/GLTextureView$j;->r:Z
 
     const/4 v8, 0x1
 
@@ -584,10 +584,10 @@
     goto :goto_9
 
     :cond_18
-    const/4 v0, 0x0
+    const/4 v2, 0x0
 
     :goto_9
-    iput-boolean v0, v1, Lcom/android/camera/ui/GLTextureView$j;->o:Z
+    iput-boolean v2, v1, Lcom/android/camera/ui/GLTextureView$j;->o:Z
 
     sget-object v0, Lcom/android/camera/ui/GLTextureView;->n:Lcom/android/camera/ui/GLTextureView$k;
 
@@ -928,9 +928,9 @@
     monitor-enter v2
 
     :try_start_10
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->g()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->g()V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->f()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->f()V
 
     monitor-exit v2
 
@@ -951,9 +951,9 @@
     monitor-enter v2
 
     :try_start_11
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->g()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->g()V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/GLTextureView$j;->f()V
+    invoke-virtual {v1}, Lcom/android/camera/ui/GLTextureView$j;->f()V
 
     monitor-exit v2
     :try_end_11
@@ -1068,42 +1068,41 @@
 
     iget-boolean v0, p0, Lcom/android/camera/ui/GLTextureView$j;->d:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     iget-boolean v0, p0, Lcom/android/camera/ui/GLTextureView$j;->e:Z
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     iget-boolean v0, p0, Lcom/android/camera/ui/GLTextureView$j;->f:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     iget v0, p0, Lcom/android/camera/ui/GLTextureView$j;->l:I
 
-    if-lez v0, :cond_0
+    if-lez v0, :cond_1
 
     iget v0, p0, Lcom/android/camera/ui/GLTextureView$j;->m:I
 
-    if-lez v0, :cond_0
+    if-lez v0, :cond_1
 
     iget-boolean v0, p0, Lcom/android/camera/ui/GLTextureView$j;->o:Z
 
     const/4 v1, 0x1
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
 
     iget p0, p0, Lcom/android/camera/ui/GLTextureView$j;->n:I
 
-    if-ne p0, v1, :cond_0
-
-    goto :goto_0
+    if-ne p0, v1, :cond_1
 
     :cond_0
-    const/4 v1, 0x0
+    return v1
 
     :cond_1
-    :goto_0
-    return v1
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public final d()V
@@ -1326,7 +1325,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "starting tid="
+    const-string v1, "starting tid="
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1354,12 +1353,11 @@
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    :goto_0
     sget-object v0, Lcom/android/camera/ui/GLTextureView;->n:Lcom/android/camera/ui/GLTextureView$k;
 
     invoke-virtual {v0, p0}, Lcom/android/camera/ui/GLTextureView$k;->d(Lcom/android/camera/ui/GLTextureView$j;)V
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception v0
@@ -1375,8 +1373,9 @@
     :catch_0
     sget-object v0, Lcom/android/camera/ui/GLTextureView;->n:Lcom/android/camera/ui/GLTextureView$k;
 
-    goto :goto_0
+    sget-object v0, Lcom/android/camera/ui/GLTextureView;->n:Lcom/android/camera/ui/GLTextureView$k;
 
-    :goto_1
+    invoke-virtual {v0, p0}, Lcom/android/camera/ui/GLTextureView$k;->d(Lcom/android/camera/ui/GLTextureView$j;)V
+
     return-void
 .end method

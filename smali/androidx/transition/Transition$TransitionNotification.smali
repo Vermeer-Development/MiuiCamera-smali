@@ -30,31 +30,31 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    new-instance v0, Landroidx/transition/c;
+    new-instance v0, Landroidx/transition/b;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     sput-object v0, Landroidx/transition/Transition$TransitionNotification;->ON_START:Landroidx/transition/Transition$TransitionNotification;
 
-    new-instance v0, Landroidx/transition/d;
+    new-instance v0, Landroidx/transition/c;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     sput-object v0, Landroidx/transition/Transition$TransitionNotification;->ON_END:Landroidx/transition/Transition$TransitionNotification;
 
-    new-instance v0, Landroidx/transition/e;
+    new-instance v0, Landroidx/transition/d;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     sput-object v0, Landroidx/transition/Transition$TransitionNotification;->ON_CANCEL:Landroidx/transition/Transition$TransitionNotification;
 
-    new-instance v0, Landroidx/transition/f;
+    new-instance v0, Landroidx/transition/e;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     sput-object v0, Landroidx/transition/Transition$TransitionNotification;->ON_PAUSE:Landroidx/transition/Transition$TransitionNotification;
 
-    new-instance v0, Landroidx/transition/g;
+    new-instance v0, Landroidx/transition/f;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 

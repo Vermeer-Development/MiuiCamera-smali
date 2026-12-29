@@ -45,7 +45,7 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/SearchView;->onSearchClicked()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Landroidx/appcompat/widget/SearchView;->mCloseButton:Landroid/widget/ImageView;
@@ -54,7 +54,7 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/SearchView;->onCloseClicked()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object v0, p0, Landroidx/appcompat/widget/SearchView;->mGoButton:Landroid/widget/ImageView;
@@ -63,7 +63,7 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/SearchView;->onSubmitQuery()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object v0, p0, Landroidx/appcompat/widget/SearchView;->mVoiceButton:Landroid/widget/ImageView;
@@ -72,7 +72,7 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/SearchView;->onVoiceClicked()V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-object v0, p0, Landroidx/appcompat/widget/SearchView;->mSearchSrcTextView:Landroidx/appcompat/widget/SearchView$SearchAutoComplete;
@@ -82,6 +82,5 @@
     invoke-virtual {p0}, Landroidx/appcompat/widget/SearchView;->forceSuggestionQuery()V
 
     :cond_4
-    :goto_0
     return-void
 .end method

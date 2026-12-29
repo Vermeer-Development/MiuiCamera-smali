@@ -102,7 +102,7 @@
 
     iput-object v0, p0, Lcom/google/gson/internal/$Gson$Types$WildcardTypeImpl;->upperBound:Ljava/lang/reflect/Type;
 
-    goto :goto_3
+    return-void
 
     :cond_3
     aget-object p2, p1, v1
@@ -125,7 +125,6 @@
 
     iput-object p1, p0, Lcom/google/gson/internal/$Gson$Types$WildcardTypeImpl;->upperBound:Ljava/lang/reflect/Type;
 
-    :goto_3
     return-void
 .end method
 
@@ -148,12 +147,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -172,13 +170,12 @@
 
     aput-object p0, v0, v1
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    sget-object v0, Lcom/google/gson/internal/$Gson$Types;->EMPTY_TYPE_ARRAY:[Ljava/lang/reflect/Type;
+    sget-object p0, Lcom/google/gson/internal/$Gson$Types;->EMPTY_TYPE_ARRAY:[Ljava/lang/reflect/Type;
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public getUpperBounds()[Ljava/lang/reflect/Type;

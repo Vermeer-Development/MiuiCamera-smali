@@ -282,7 +282,7 @@
     goto :goto_3
 
     :cond_6
-    move/from16 v19, v1
+    move/from16 v19, v3
 
     goto/16 :goto_c
 
@@ -300,7 +300,7 @@
 
     if-nez v7, :cond_9
 
-    move/from16 v19, v1
+    move/from16 v19, v3
 
     :cond_8
     :goto_4
@@ -312,25 +312,25 @@
     add-int/lit8 v10, v10, -0x1
 
     :cond_a
-    move/from16 v19, v1
+    move/from16 v19, v3
 
     goto :goto_6
 
     :cond_b
-    move/from16 v19, v1
+    move/from16 v19, v3
 
-    and-int/lit16 v1, v7, 0x80
+    and-int/lit16 v3, v7, 0x80
 
-    if-eqz v1, :cond_f
+    if-eqz v3, :cond_f
 
-    and-int/lit8 v1, v7, 0x40
+    and-int/lit8 v3, v7, 0x40
 
-    if-nez v1, :cond_c
+    if-nez v3, :cond_c
 
     goto :goto_4
 
     :cond_c
-    add-int/lit8 v1, v10, 0x1
+    add-int/lit8 v3, v10, 0x1
 
     and-int/lit8 v20, v7, 0x20
 
@@ -339,12 +339,12 @@
     add-int/lit8 v12, v12, 0x1
 
     :goto_5
-    move v10, v1
+    move v10, v3
 
     goto :goto_6
 
     :cond_d
-    add-int/lit8 v1, v10, 0x2
+    add-int/lit8 v3, v10, 0x2
 
     and-int/lit8 v20, v7, 0x10
 
@@ -357,63 +357,67 @@
     :cond_e
     add-int/lit8 v10, v10, 0x3
 
-    and-int/lit8 v1, v7, 0x8
+    and-int/lit8 v3, v7, 0x8
 
-    if-nez v1, :cond_8
+    if-nez v3, :cond_8
 
     add-int/lit8 v14, v14, 0x1
 
     :cond_f
     :goto_6
-    const/16 v1, 0xa0
+    const/16 v3, 0xa0
 
     const/16 v7, 0x7f
 
-    if-eqz v3, :cond_12
+    if-eqz v19, :cond_12
 
     if-le v0, v7, :cond_10
 
-    if-ge v0, v1, :cond_10
+    if-ge v0, v3, :cond_10
 
     const/4 v3, 0x0
 
     goto :goto_7
 
     :cond_10
-    const/16 v1, 0x9f
+    const/16 v3, 0x9f
 
-    if-le v0, v1, :cond_12
+    if-le v0, v3, :cond_12
 
-    const/16 v1, 0xc0
+    const/16 v3, 0xc0
 
-    if-lt v0, v1, :cond_11
+    if-lt v0, v3, :cond_11
 
-    const/16 v1, 0xd7
+    const/16 v3, 0xd7
 
-    if-eq v0, v1, :cond_11
+    if-eq v0, v3, :cond_11
 
-    const/16 v1, 0xf7
+    const/16 v3, 0xf7
 
-    if-ne v0, v1, :cond_12
+    if-ne v0, v3, :cond_12
 
     :cond_11
     add-int/lit8 v16, v16, 0x1
 
     :cond_12
+    move/from16 v3, v19
+
     :goto_7
     if-eqz v8, :cond_1b
 
     if-lez v11, :cond_15
 
-    const/16 v1, 0x40
+    move/from16 v19, v3
 
-    if-lt v0, v1, :cond_14
+    const/16 v3, 0x40
+
+    if-lt v0, v3, :cond_14
 
     if-eq v0, v7, :cond_14
 
-    const/16 v1, 0xfc
+    const/16 v3, 0xfc
 
-    if-le v0, v1, :cond_13
+    if-le v0, v3, :cond_13
 
     goto :goto_8
 
@@ -429,13 +433,15 @@
     goto :goto_b
 
     :cond_15
-    const/16 v1, 0x80
+    move/from16 v19, v3
 
-    if-eq v0, v1, :cond_14
+    const/16 v3, 0x80
 
-    const/16 v1, 0xa0
+    if-eq v0, v3, :cond_14
 
-    if-eq v0, v1, :cond_14
+    const/16 v3, 0xa0
+
+    if-eq v0, v3, :cond_14
 
     const/16 v7, 0xef
 
@@ -444,11 +450,11 @@
     goto :goto_8
 
     :cond_16
-    if-le v0, v1, :cond_18
+    if-le v0, v3, :cond_18
 
-    const/16 v1, 0xe0
+    const/16 v3, 0xe0
 
-    if-ge v0, v1, :cond_18
+    if-ge v0, v3, :cond_18
 
     add-int/lit8 v2, v2, 0x1
 
@@ -471,9 +477,9 @@
     goto :goto_9
 
     :cond_18
-    const/16 v1, 0x7f
+    const/16 v3, 0x7f
 
-    if-le v0, v1, :cond_1a
+    if-le v0, v3, :cond_1a
 
     add-int/lit8 v11, v11, 0x1
 
@@ -501,12 +507,14 @@
     goto :goto_a
 
     :cond_1b
+    move/from16 v19, v3
+
     :goto_b
     add-int/lit8 v9, v9, 0x1
 
     move-object/from16 v0, p0
 
-    move/from16 v1, v19
+    move/from16 v3, v19
 
     const/4 v7, 0x3
 
@@ -561,7 +569,7 @@
     return-object v0
 
     :cond_21
-    if-eqz v3, :cond_25
+    if-eqz v19, :cond_25
 
     if-eqz v8, :cond_25
 
@@ -574,23 +582,20 @@
     :cond_22
     mul-int/lit8 v0, v16, 0xa
 
-    move/from16 v1, v19
-
     if-lt v0, v1, :cond_24
 
     :cond_23
     sget-object v0, Lcom/google/zxing/common/StringUtils;->SHIFT_JIS_CHARSET:Ljava/nio/charset/Charset;
 
-    goto :goto_d
+    return-object v0
 
     :cond_24
     sget-object v0, Ljava/nio/charset/StandardCharsets;->ISO_8859_1:Ljava/nio/charset/Charset;
 
-    :goto_d
     return-object v0
 
     :cond_25
-    if-eqz v3, :cond_26
+    if-eqz v19, :cond_26
 
     sget-object v0, Ljava/nio/charset/StandardCharsets;->ISO_8859_1:Ljava/nio/charset/Charset;
 

@@ -398,7 +398,7 @@
 
     iput p1, p0, Landroidx/core/view/VelocityTrackerFallback;->mLastComputedVelocity:F
 
-    goto :goto_0
+    return-void
 
     .line 5
     :cond_0
@@ -420,7 +420,6 @@
     iput p1, p0, Landroidx/core/view/VelocityTrackerFallback;->mLastComputedVelocity:F
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

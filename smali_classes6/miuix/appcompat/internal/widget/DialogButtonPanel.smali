@@ -91,7 +91,7 @@
 
     move-result-object p1
 
-    sget p2, LCh/a$f;->miuix_appcompat_dialog_button_panel_horizontal_margin:I
+    sget p2, LGh/a$f;->miuix_appcompat_dialog_button_panel_horizontal_margin:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -99,7 +99,7 @@
 
     iput p2, p0, Lmiuix/appcompat/internal/widget/DialogButtonPanel;->b:I
 
-    sget p2, LCh/a$f;->miuix_appcompat_dialog_btn_margin_horizontal:I
+    sget p2, LGh/a$f;->miuix_appcompat_dialog_btn_margin_horizontal:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -107,7 +107,7 @@
 
     iput p2, p0, Lmiuix/appcompat/internal/widget/DialogButtonPanel;->e:I
 
-    sget p2, LCh/a$f;->miuix_appcompat_dialog_btn_margin_vertical:I
+    sget p2, LGh/a$f;->miuix_appcompat_dialog_btn_margin_vertical:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -115,7 +115,7 @@
 
     iput p2, p0, Lmiuix/appcompat/internal/widget/DialogButtonPanel;->f:I
 
-    sget p2, LCh/a$f;->miuix_appcompat_button_height:I
+    sget p2, LGh/a$f;->miuix_appcompat_button_height:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -171,12 +171,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -307,7 +306,7 @@
 
     iget-object p2, p0, Lmiuix/appcompat/internal/widget/DialogButtonPanel;->r:Landroid/content/Context;
 
-    invoke-static {p2}, LWh/a;->e(Landroid/content/Context;)Landroid/graphics/Point;
+    invoke-static {p2}, Lai/a;->e(Landroid/content/Context;)Landroid/graphics/Point;
 
     move-result-object p2
 
@@ -358,7 +357,7 @@
 
     if-eqz p2, :cond_3
 
-    sget p2, LCh/a$h;->contentPanel:I
+    sget p2, LGh/a$h;->contentPanel:I
 
     invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -602,7 +601,7 @@
     goto :goto_4
 
     :cond_9
-    invoke-static {}, LGg/s;->d()I
+    invoke-static {}, Llj/b;->f()I
 
     move-result v0
 
@@ -809,7 +808,7 @@
     :cond_14
     if-eqz v7, :cond_15
 
-    invoke-static {v9}, LWh/k;->n(Landroid/content/Context;)Z
+    invoke-static {v9}, Lai/k;->n(Landroid/content/Context;)Z
 
     move-result v7
 
@@ -856,7 +855,7 @@
     goto/16 :goto_1a
 
     :cond_18
-    invoke-static {}, LGg/s;->d()I
+    invoke-static {}, Llj/b;->f()I
 
     move-result v0
 
@@ -1059,7 +1058,7 @@
     iput v4, v8, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
     :goto_17
-    invoke-static {v9}, LWh/k;->n(Landroid/content/Context;)Z
+    invoke-static {v9}, Lai/k;->n(Landroid/content/Context;)Z
 
     move-result v8
 

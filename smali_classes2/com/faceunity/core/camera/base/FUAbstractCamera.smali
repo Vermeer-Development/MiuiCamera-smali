@@ -15,7 +15,7 @@
         "()V",
         "Lcom/faceunity/core/camera/listener/OnFUCameraListener;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "bindCameraListener",
         "(Lcom/faceunity/core/camera/listener/OnFUCameraListener;)V",
         "release",

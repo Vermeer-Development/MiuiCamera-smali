@@ -85,9 +85,7 @@
 
     if-ne p1, p2, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 
@@ -185,11 +183,10 @@
 
     if-ge p1, p0, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, -0x1
+    const/4 p0, -0x1
 
-    :goto_0
-    return p1
+    return p0
 .end method

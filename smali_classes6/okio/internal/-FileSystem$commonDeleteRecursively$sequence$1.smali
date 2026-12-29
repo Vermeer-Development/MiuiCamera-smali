@@ -1,9 +1,9 @@
 .class final Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;
-.super Lqf/h;
+.super Ltf/h;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
@@ -18,15 +18,15 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/h;",
-        "Lzf/p<",
-        "LPg/j<",
+        "Ltf/h;",
+        "LCf/p<",
+        "LSg/j<",
         "-",
         "Lokio/Path;",
         ">;",
-        "Lof/e<",
+        "Lrf/e<",
         "-",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;",
         "Ljava/lang/Object;",
         ">;"
@@ -38,11 +38,11 @@
         "\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\u0010\u0003\u001a\u00020\u0002*\u0008\u0012\u0004\u0012\u00020\u00010\u0000H\u008a@\u00a2\u0006\u0004\u0008\u0003\u0010\u0004"
     }
     d2 = {
-        "LPg/j;",
+        "LSg/j;",
         "Lokio/Path;",
-        "Lkf/A;",
+        "Lnf/x;",
         "<anonymous>",
-        "(LPg/j;)V"
+        "(LSg/j;)V"
     }
     k = 0x3
     mv = {
@@ -52,7 +52,7 @@
     }
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "okio.internal.-FileSystem$commonDeleteRecursively$sequence$1"
     f = "FileSystem.kt"
     l = {
@@ -73,14 +73,14 @@
 
 
 # direct methods
-.method public constructor <init>(Lokio/FileSystem;Lokio/Path;Lof/e;)V
+.method public constructor <init>(Lokio/FileSystem;Lokio/Path;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lokio/FileSystem;",
             "Lokio/Path;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;",
             ">;)V"
@@ -93,23 +93,23 @@
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p3}, Lqf/h;-><init>(ILof/e;)V
+    invoke-direct {p0, p1, p3}, Ltf/h;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lof/e;)Lof/e;
+.method public final create(Ljava/lang/Object;Lrf/e;)Lrf/e;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lof/e<",
+            "Lrf/e<",
             "*>;)",
-            "Lof/e<",
-            "Lkf/A;",
+            "Lrf/e<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -120,38 +120,38 @@
 
     iget-object p0, p0, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;->$fileOrDirectory:Lokio/Path;
 
-    invoke-direct {v0, v1, p0, p2}, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;-><init>(Lokio/FileSystem;Lokio/Path;Lof/e;)V
+    invoke-direct {v0, v1, p0, p2}, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;-><init>(Lokio/FileSystem;Lokio/Path;Lrf/e;)V
 
     iput-object p1, v0, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;->L$0:Ljava/lang/Object;
 
     return-object v0
 .end method
 
-.method public final invoke(LPg/j;Lof/e;)Ljava/lang/Object;
+.method public final invoke(LSg/j;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LPg/j<",
+            "LSg/j<",
             "-",
             "Lokio/Path;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;->create(Ljava/lang/Object;Lof/e;)Lof/e;
+    invoke-virtual {p0, p1, p2}, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;->create(Ljava/lang/Object;Lrf/e;)Lrf/e;
 
     move-result-object p0
 
     check-cast p0, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -164,11 +164,11 @@
     .locals 0
 
     .line 2
-    check-cast p1, LPg/j;
+    check-cast p1, LSg/j;
 
-    check-cast p2, Lof/e;
+    check-cast p2, Lrf/e;
 
-    invoke-virtual {p0, p1, p2}, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;->invoke(LPg/j;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;->invoke(LSg/j;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -178,7 +178,7 @@
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 10
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v1, p0, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;->label:I
 
@@ -188,7 +188,7 @@
 
     if-ne v1, v2, :cond_0
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_0
 
@@ -202,19 +202,19 @@
     throw p0
 
     :cond_1
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object p1, p0, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;->L$0:Ljava/lang/Object;
 
     move-object v3, p1
 
-    check-cast v3, LPg/j;
+    check-cast v3, LSg/j;
 
     iget-object v4, p0, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;->$this_commonDeleteRecursively:Lokio/FileSystem;
 
-    new-instance v5, Llf/h;
+    new-instance v5, Lof/h;
 
-    invoke-direct {v5}, Llf/h;-><init>()V
+    invoke-direct {v5}, Lof/h;-><init>()V
 
     iget-object v6, p0, Lokio/internal/-FileSystem$commonDeleteRecursively$sequence$1;->$fileOrDirectory:Lokio/Path;
 
@@ -226,7 +226,7 @@
 
     move-object v9, p0
 
-    invoke-static/range {v3 .. v9}, Lokio/internal/-FileSystem;->collectRecursively(LPg/j;Lokio/FileSystem;Llf/h;Lokio/Path;ZZLof/e;)Ljava/lang/Object;
+    invoke-static/range {v3 .. v9}, Lokio/internal/-FileSystem;->collectRecursively(LSg/j;Lokio/FileSystem;Lof/h;Lokio/Path;ZZLrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -236,7 +236,7 @@
 
     :cond_2
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

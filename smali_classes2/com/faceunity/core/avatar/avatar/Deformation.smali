@@ -23,7 +23,7 @@
         "intensity",
         "",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "setDeformation",
         "(Ljava/lang/String;FZ)V",
         "Ljava/util/LinkedHashMap;",
@@ -163,8 +163,8 @@
             "(",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;)V"
         }
     .end annotation

@@ -332,7 +332,7 @@
 .end method
 
 .method public static final commonToUtf8String([BII)Ljava/lang/String;
-    .locals 16
+    .locals 18
 
     move-object/from16 v0, p0
 
@@ -341,8 +341,6 @@
     move/from16 v2, p2
 
     const/4 v3, 0x4
-
-    const/4 v4, 0x3
 
     const/4 v5, 0x2
 
@@ -364,7 +362,9 @@
 
     new-array v7, v7, [C
 
-    const/4 v9, 0x0
+    const/4 v8, 0x0
+
+    move v9, v8
 
     :cond_0
     :goto_0
@@ -423,7 +423,7 @@
     aput-char v10, v7, v9
 
     :goto_2
-    sget-object v9, Lkf/A;->a:Lkf/A;
+    sget-object v9, Lnf/x;->a:Lnf/x;
 
     move v10, v6
 
@@ -454,7 +454,7 @@
     aput-char v10, v7, v9
 
     :goto_4
-    sget-object v9, Lkf/A;->a:Lkf/A;
+    sget-object v9, Lnf/x;->a:Lnf/x;
 
     goto :goto_5
 
@@ -505,7 +505,7 @@
 
     aput-char v3, v7, v9
 
-    sget-object v3, Lkf/A;->a:Lkf/A;
+    sget-object v3, Lnf/x;->a:Lnf/x;
 
     add-int/lit8 v3, v1, 0x1
 
@@ -522,7 +522,9 @@
     :goto_7
     move v9, v10
 
-    goto :goto_b
+    const/16 v16, 0x3
+
+    goto :goto_a
 
     :cond_6
     move v3, v6
@@ -534,81 +536,84 @@
 
     aget-byte v12, v0, v12
 
-    and-int/lit16 v8, v12, 0xc0
+    const/16 v16, 0x3
 
-    if-ne v8, v13, :cond_b
+    and-int/lit16 v4, v12, 0xc0
 
-    aget-byte v8, v0, v11
+    if-ne v4, v13, :cond_b
 
-    and-int/lit16 v11, v8, 0xc0
+    aget-byte v4, v0, v11
+
+    and-int/lit16 v11, v4, 0xc0
 
     if-ne v11, v13, :cond_a
 
     const v11, -0x1e080
 
-    xor-int/2addr v8, v11
+    xor-int/2addr v4, v11
 
     shl-int/lit8 v11, v12, 0x6
 
-    xor-int/2addr v8, v11
+    xor-int/2addr v4, v11
 
     shl-int/lit8 v10, v10, 0xc
 
-    xor-int/2addr v8, v10
+    xor-int/2addr v4, v10
 
     const/16 v10, 0x800
 
-    if-ge v8, v10, :cond_8
+    if-ge v4, v10, :cond_8
 
     int-to-char v3, v14
 
-    add-int/lit8 v8, v9, 0x1
+    add-int/lit8 v4, v9, 0x1
 
     aput-char v3, v7, v9
 
     :goto_8
-    sget-object v3, Lkf/A;->a:Lkf/A;
+    sget-object v3, Lnf/x;->a:Lnf/x;
 
     goto :goto_9
 
     :cond_8
-    if-gt v3, v8, :cond_9
+    if-gt v3, v4, :cond_9
 
-    if-ge v8, v15, :cond_9
+    if-ge v4, v15, :cond_9
 
     int-to-char v3, v14
 
-    add-int/lit8 v8, v9, 0x1
+    add-int/lit8 v4, v9, 0x1
 
     aput-char v3, v7, v9
 
     goto :goto_8
 
     :cond_9
-    int-to-char v3, v8
+    int-to-char v3, v4
 
-    add-int/lit8 v8, v9, 0x1
+    add-int/lit8 v4, v9, 0x1
 
     aput-char v3, v7, v9
 
     goto :goto_8
 
     :goto_9
-    move v3, v4
+    move v9, v4
 
-    :goto_a
-    move v9, v8
+    move/from16 v3, v16
 
-    goto :goto_b
+    goto :goto_a
 
     :cond_a
     int-to-char v3, v14
 
-    add-int/lit8 v8, v9, 0x1
+    add-int/lit8 v4, v9, 0x1
 
     aput-char v3, v7, v9
 
-    sget-object v3, Lkf/A;->a:Lkf/A;
+    sget-object v3, Lnf/x;->a:Lnf/x;
+
+    move v9, v4
 
     move v3, v5
 
@@ -617,75 +622,84 @@
     :cond_b
     int-to-char v3, v14
 
-    add-int/lit8 v8, v9, 0x1
+    add-int/lit8 v4, v9, 0x1
 
     aput-char v3, v7, v9
 
-    sget-object v3, Lkf/A;->a:Lkf/A;
+    sget-object v3, Lnf/x;->a:Lnf/x;
+
+    move v9, v4
 
     move v3, v6
 
-    goto :goto_a
-
-    :goto_b
+    :goto_a
     add-int/2addr v1, v3
 
+    :goto_b
     const/4 v3, 0x4
 
     goto/16 :goto_0
 
     :cond_c
-    shr-int/lit8 v8, v10, 0x3
+    const/16 v16, 0x3
 
-    if-ne v8, v12, :cond_17
+    shr-int/lit8 v4, v10, 0x3
 
-    add-int/lit8 v8, v1, 0x3
+    if-ne v4, v12, :cond_17
 
-    if-gt v2, v8, :cond_f
+    add-int/lit8 v4, v1, 0x3
+
+    if-gt v2, v4, :cond_f
 
     add-int/lit8 v3, v9, 0x1
 
     aput-char v14, v7, v9
 
-    sget-object v8, Lkf/A;->a:Lkf/A;
+    sget-object v4, Lnf/x;->a:Lnf/x;
 
-    add-int/lit8 v8, v1, 0x1
+    add-int/lit8 v4, v1, 0x1
 
-    if-le v2, v8, :cond_e
+    if-le v2, v4, :cond_e
 
-    aget-byte v8, v0, v8
+    aget-byte v4, v0, v4
 
-    and-int/lit16 v8, v8, 0xc0
+    and-int/lit16 v4, v4, 0xc0
 
-    if-ne v8, v13, :cond_e
+    if-ne v4, v13, :cond_e
 
-    add-int/lit8 v8, v1, 0x2
+    add-int/lit8 v4, v1, 0x2
 
-    if-le v2, v8, :cond_d
+    if-le v2, v4, :cond_d
 
-    aget-byte v8, v0, v8
+    aget-byte v4, v0, v4
 
-    and-int/lit16 v8, v8, 0xc0
+    and-int/lit16 v4, v4, 0xc0
 
-    if-ne v8, v13, :cond_d
+    if-ne v4, v13, :cond_d
 
     move v9, v3
+
+    move/from16 v17, v5
+
+    :goto_c
+    move/from16 v5, v16
 
     goto/16 :goto_10
 
     :cond_d
-    :goto_c
     move v9, v3
 
-    move v4, v5
+    move/from16 v17, v5
 
     goto/16 :goto_10
 
     :cond_e
-    :goto_d
     move v9, v3
 
-    move v4, v6
+    move/from16 v17, v5
+
+    :goto_d
+    move v5, v6
 
     goto/16 :goto_10
 
@@ -702,42 +716,44 @@
 
     aget-byte v12, v0, v12
 
-    and-int/lit16 v4, v12, 0xc0
+    move/from16 v17, v5
 
-    if-ne v4, v13, :cond_15
+    and-int/lit16 v5, v12, 0xc0
 
-    aget-byte v4, v0, v8
+    if-ne v5, v13, :cond_15
 
-    and-int/lit16 v8, v4, 0xc0
+    aget-byte v4, v0, v4
 
-    if-ne v8, v13, :cond_14
+    and-int/lit16 v5, v4, 0xc0
 
-    const v8, 0x381f80
+    if-ne v5, v13, :cond_14
 
-    xor-int/2addr v4, v8
+    const v5, 0x381f80
 
-    shl-int/lit8 v8, v12, 0x6
+    xor-int/2addr v4, v5
 
-    xor-int/2addr v4, v8
+    shl-int/lit8 v5, v12, 0x6
 
-    shl-int/lit8 v8, v11, 0xc
+    xor-int/2addr v4, v5
 
-    xor-int/2addr v4, v8
+    shl-int/lit8 v5, v11, 0xc
 
-    shl-int/lit8 v8, v10, 0x12
+    xor-int/2addr v4, v5
 
-    xor-int/2addr v4, v8
+    shl-int/lit8 v5, v10, 0x12
 
-    const v8, 0x10ffff
+    xor-int/2addr v4, v5
 
-    if-le v4, v8, :cond_10
+    const v5, 0x10ffff
+
+    if-le v4, v5, :cond_10
 
     add-int/lit8 v3, v9, 0x1
 
     aput-char v14, v7, v9
 
     :goto_e
-    sget-object v4, Lkf/A;->a:Lkf/A;
+    sget-object v4, Lnf/x;->a:Lnf/x;
 
     goto :goto_f
 
@@ -768,13 +784,13 @@
 
     ushr-int/lit8 v3, v4, 0xa
 
-    const v8, 0xd7c0
+    const v5, 0xd7c0
 
-    add-int/2addr v3, v8
+    add-int/2addr v3, v5
 
     int-to-char v3, v3
 
-    add-int/lit8 v8, v9, 0x1
+    add-int/lit8 v5, v9, 0x1
 
     aput-char v3, v7, v9
 
@@ -786,9 +802,9 @@
 
     int-to-char v3, v3
 
-    add-int/2addr v9, v5
+    add-int/lit8 v9, v9, 0x2
 
-    aput-char v3, v7, v8
+    aput-char v3, v7, v5
 
     move v3, v9
 
@@ -804,7 +820,7 @@
     :goto_f
     move v9, v3
 
-    const/4 v4, 0x4
+    const/4 v5, 0x4
 
     goto :goto_10
 
@@ -813,43 +829,48 @@
 
     aput-char v14, v7, v9
 
-    sget-object v4, Lkf/A;->a:Lkf/A;
+    sget-object v4, Lnf/x;->a:Lnf/x;
 
     move v9, v3
 
-    const/4 v4, 0x3
-
-    goto :goto_10
+    goto :goto_c
 
     :cond_15
     add-int/lit8 v3, v9, 0x1
 
     aput-char v14, v7, v9
 
-    sget-object v4, Lkf/A;->a:Lkf/A;
+    sget-object v4, Lnf/x;->a:Lnf/x;
 
-    goto :goto_c
+    move v9, v3
+
+    move/from16 v5, v17
+
+    goto :goto_10
 
     :cond_16
+    move/from16 v17, v5
+
     add-int/lit8 v3, v9, 0x1
 
     aput-char v14, v7, v9
 
-    sget-object v4, Lkf/A;->a:Lkf/A;
+    sget-object v4, Lnf/x;->a:Lnf/x;
 
-    goto :goto_d
+    move v9, v3
+
+    goto/16 :goto_d
 
     :goto_10
-    add-int/2addr v1, v4
+    add-int/2addr v1, v5
 
-    :goto_11
-    const/4 v3, 0x4
+    move/from16 v5, v17
 
-    const/4 v4, 0x3
-
-    goto/16 :goto_0
+    goto/16 :goto_b
 
     :cond_17
+    move/from16 v17, v5
+
     add-int/lit8 v3, v9, 0x1
 
     aput-char v14, v7, v9
@@ -858,12 +879,10 @@
 
     move v9, v3
 
-    goto :goto_11
+    goto/16 :goto_b
 
     :cond_18
-    const/4 v1, 0x0
-
-    invoke-static {v7, v1, v9}, LQg/l;->z([CII)Ljava/lang/String;
+    invoke-static {v7, v8, v9}, LTg/l;->o([CII)Ljava/lang/String;
 
     move-result-object v0
 
@@ -874,7 +893,7 @@
 
     new-instance v4, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v5, "size="
+    const-string v5, "size="
 
     invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -884,7 +903,7 @@
 
     const-string v6, " endIndex="
 
-    invoke-static {v4, v0, v5, v1, v6}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {v4, v0, v5, v1, v6}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 

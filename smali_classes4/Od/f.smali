@@ -4,54 +4,44 @@
 
 
 # instance fields
-.field public final a:I
+.field public final a:Ljava/util/LinkedList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/LinkedList<",
+            "Lcom/faceunity/core/entity/FUAnimationBundleData;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public final b:I
+.field public b:I
 
-.field public final c:Lcom/faceunity/core/entity/FUAnimationBundleData;
-
-.field public final d:Ljava/lang/String;
-
-.field public e:Lcom/faceunity/core/entity/FUCoordinate3DData;
-
-.field public f:Ljava/lang/Float;
-
-.field public g:Lcom/faceunity/core/entity/FUAnimationBundleData;
-
-.field public h:Lcom/faceunity/core/entity/FUBundleData;
-
-.field public i:I
-
-.field public j:I
-
-.field public k:Z
+.field public final c:Ljava/util/concurrent/locks/ReentrantLock;
 
 
 # direct methods
-.method public constructor <init>(IILcom/faceunity/core/entity/FUAnimationBundleData;Ljava/lang/String;)V
-    .locals 1
-
-    const-string v0, "animationBundle"
-
-    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "path"
-
-    invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+.method public constructor <init>()V
+    .locals 2
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, LOd/f;->a:I
+    new-instance v0, Ljava/util/LinkedList;
 
-    iput p2, p0, LOd/f;->b:I
+    invoke-direct {v0}, Ljava/util/LinkedList;-><init>()V
 
-    iput-object p3, p0, LOd/f;->c:Lcom/faceunity/core/entity/FUAnimationBundleData;
+    iput-object v0, p0, LOd/f;->a:Ljava/util/LinkedList;
 
-    iput-object p4, p0, LOd/f;->d:Ljava/lang/String;
+    const/4 v0, -0x1
 
-    const/16 p1, 0x28
+    iput v0, p0, LOd/f;->b:I
 
-    iput p1, p0, LOd/f;->i:I
+    new-instance v0, Ljava/util/concurrent/locks/ReentrantLock;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Ljava/util/concurrent/locks/ReentrantLock;-><init>(Z)V
+
+    iput-object v0, p0, LOd/f;->c:Ljava/util/concurrent/locks/ReentrantLock;
 
     return-void
 .end method

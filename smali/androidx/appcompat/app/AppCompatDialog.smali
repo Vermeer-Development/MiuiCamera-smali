@@ -43,9 +43,9 @@
     invoke-direct {p0, p1, v0}, Landroidx/activity/ComponentDialog;-><init>(Landroid/content/Context;I)V
 
     .line 3
-    new-instance v0, Landroidx/appcompat/app/g;
+    new-instance v0, Landroidx/appcompat/app/h;
 
-    invoke-direct {v0, p0}, Landroidx/appcompat/app/g;-><init>(Landroidx/appcompat/app/AppCompatDialog;)V
+    invoke-direct {v0, p0}, Landroidx/appcompat/app/h;-><init>(Landroidx/appcompat/app/AppCompatDialog;)V
 
     iput-object v0, p0, Landroidx/appcompat/app/AppCompatDialog;->mKeyDispatcher:Landroidx/core/view/KeyEventDispatcher$Component;
 
@@ -84,9 +84,9 @@
     invoke-direct {p0, p1}, Landroidx/activity/ComponentDialog;-><init>(Landroid/content/Context;)V
 
     .line 8
-    new-instance p1, Landroidx/appcompat/app/g;
+    new-instance p1, Landroidx/appcompat/app/h;
 
-    invoke-direct {p1, p0}, Landroidx/appcompat/app/g;-><init>(Landroidx/appcompat/app/AppCompatDialog;)V
+    invoke-direct {p1, p0}, Landroidx/appcompat/app/h;-><init>(Landroidx/appcompat/app/AppCompatDialog;)V
 
     iput-object p1, p0, Landroidx/appcompat/app/AppCompatDialog;->mKeyDispatcher:Landroidx/core/view/KeyEventDispatcher$Component;
 
@@ -118,7 +118,9 @@
 
     invoke-virtual {p0, v0, p1, v1}, Landroid/content/res/Resources$Theme;->resolveAttribute(ILandroid/util/TypedValue;Z)Z
 
-    iget p1, p1, Landroid/util/TypedValue;->resourceId:I
+    iget p0, p1, Landroid/util/TypedValue;->resourceId:I
+
+    return p0
 
     :cond_0
     return p1

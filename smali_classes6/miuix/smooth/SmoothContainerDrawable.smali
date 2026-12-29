@@ -22,7 +22,7 @@
 # instance fields
 .field public final a:Lmiuix/smooth/SmoothContainerDrawable$ContainerState;
 
-.field public final b:LYi/a;
+.field public final b:Lcj/a;
 
 
 # direct methods
@@ -47,11 +47,11 @@
     invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
 
     .line 3
-    new-instance v0, LYi/a;
+    new-instance v0, Lcj/a;
 
-    invoke-direct {v0}, LYi/a;-><init>()V
+    invoke-direct {v0}, Lcj/a;-><init>()V
 
-    iput-object v0, p0, Lmiuix/smooth/SmoothContainerDrawable;->b:LYi/a;
+    iput-object v0, p0, Lmiuix/smooth/SmoothContainerDrawable;->b:Lcj/a;
 
     .line 4
     new-instance v0, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;
@@ -70,11 +70,11 @@
     invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
 
     .line 6
-    new-instance v0, LYi/a;
+    new-instance v0, Lcj/a;
 
-    invoke-direct {v0}, LYi/a;-><init>()V
+    invoke-direct {v0}, Lcj/a;-><init>()V
 
-    iput-object v0, p0, Lmiuix/smooth/SmoothContainerDrawable;->b:LYi/a;
+    iput-object v0, p0, Lmiuix/smooth/SmoothContainerDrawable;->b:Lcj/a;
 
     .line 7
     new-instance v1, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;
@@ -87,25 +87,25 @@
     iget p0, p3, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mStrokeWidth:I
 
     .line 9
-    iput p0, v0, LYi/a;->a:I
+    iput p0, v0, Lcj/a;->a:I
 
     .line 10
     iget p0, p3, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mStrokeColor:I
 
     .line 11
-    iput p0, v0, LYi/a;->b:I
+    iput p0, v0, Lcj/a;->b:I
 
     .line 12
     iget-object p0, p3, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mRadii:[F
 
     .line 13
-    iput-object p0, v0, LYi/a;->c:[F
+    iput-object p0, v0, Lcj/a;->c:[F
 
     .line 14
     iget p0, p3, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mRadius:F
 
     .line 15
-    iput p0, v0, LYi/a;->d:F
+    iput p0, v0, Lcj/a;->d:F
 
     return-void
 .end method
@@ -164,12 +164,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -224,80 +223,82 @@
 
     invoke-virtual/range {v3 .. v9}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;I)I
 
-    move-result v1
+    move-result p1
 
     goto :goto_0
 
     :cond_0
-    const/4 v1, -0x1
+    move-object v3, p1
+
+    const/4 p1, -0x1
 
     :goto_0
-    iget-object v3, v0, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mChildDrawable:Lmiuix/smooth/SmoothContainerDrawable$ChildDrawable;
+    iget-object v1, v0, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mChildDrawable:Lmiuix/smooth/SmoothContainerDrawable$ChildDrawable;
 
-    iget-object v3, v3, Lmiuix/smooth/SmoothContainerDrawable$ChildDrawable;->mDrawable:Landroid/graphics/drawable/Drawable;
+    iget-object v1, v1, Lmiuix/smooth/SmoothContainerDrawable$ChildDrawable;->mDrawable:Landroid/graphics/drawable/Drawable;
 
-    invoke-virtual {v3, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v1, v3}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
-    sget-object v3, Lmiuix/smooth/SmoothContainerDrawable;->c:Landroid/graphics/PorterDuffXfermode;
+    sget-object v1, Lmiuix/smooth/SmoothContainerDrawable;->c:Landroid/graphics/PorterDuffXfermode;
 
-    iget-object p0, p0, Lmiuix/smooth/SmoothContainerDrawable;->b:LYi/a;
+    iget-object p0, p0, Lmiuix/smooth/SmoothContainerDrawable;->b:Lcj/a;
 
-    iget-object v4, p0, LYi/a;->g:Landroid/graphics/Paint;
+    iget-object v4, p0, Lcj/a;->g:Landroid/graphics/Paint;
 
-    invoke-virtual {v4, v3}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
+    invoke-virtual {v4, v1}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
 
-    iget-object v3, p0, LYi/a;->i:Landroid/graphics/Path;
+    iget-object v1, p0, Lcj/a;->i:Landroid/graphics/Path;
 
-    invoke-virtual {p1, v3, v4}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    invoke-virtual {v3, v1, v4}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
-    const/4 v3, 0x0
+    const/4 v1, 0x0
 
-    invoke-virtual {v4, v3}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
+    invoke-virtual {v4, v1}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
 
     iget v0, v0, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mLayerType:I
 
     if-eq v0, v2, :cond_1
 
-    invoke-virtual {p1, v1}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v3, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     :cond_1
-    iget v0, p0, LYi/a;->a:I
+    iget p1, p0, Lcj/a;->a:I
+
+    if-eqz p1, :cond_2
+
+    iget-object p1, p0, Lcj/a;->f:Landroid/graphics/Paint;
+
+    invoke-virtual {p1}, Landroid/graphics/Paint;->getAlpha()I
+
+    move-result v0
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, LYi/a;->f:Landroid/graphics/Paint;
+    iget v0, p0, Lcj/a;->b:I
 
-    invoke-virtual {v0}, Landroid/graphics/Paint;->getAlpha()I
+    invoke-static {v0}, Landroid/graphics/Color;->alpha(I)I
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_2
+    if-eqz v0, :cond_2
 
-    iget v1, p0, LYi/a;->b:I
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->save()I
 
-    invoke-static {v1}, Landroid/graphics/Color;->alpha(I)I
+    iget v0, p0, Lcj/a;->a:I
 
-    move-result v1
+    int-to-float v0, v0
 
-    if-eqz v1, :cond_2
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+    iget v0, p0, Lcj/a;->b:I
 
-    iget v1, p0, LYi/a;->a:I
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setColor(I)V
 
-    int-to-float v1, v1
+    iget-object p0, p0, Lcj/a;->h:Landroid/graphics/Path;
 
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+    invoke-virtual {v3, p0, p1}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
-    iget v1, p0, LYi/a;->b:I
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
-
-    iget-object p0, p0, LYi/a;->h:Landroid/graphics/Path;
-
-    invoke-virtual {p1, p0, v0}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
-
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->restore()V
 
     :cond_2
     return-void
@@ -388,15 +389,15 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Lmiuix/smooth/SmoothContainerDrawable;->b:LYi/a;
+    iget-object v1, p0, Lmiuix/smooth/SmoothContainerDrawable;->b:Lcj/a;
 
-    iget p0, v1, LYi/a;->a:I
+    iget p0, v1, Lcj/a;->a:I
 
     const/high16 v2, 0x3f000000    # 0.5f
 
     if-eqz p0, :cond_0
 
-    iget-object p0, v1, LYi/a;->f:Landroid/graphics/Paint;
+    iget-object p0, v1, Lcj/a;->f:Landroid/graphics/Paint;
 
     invoke-virtual {p0}, Landroid/graphics/Paint;->getAlpha()I
 
@@ -404,7 +405,7 @@
 
     if-eqz p0, :cond_0
 
-    iget p0, v1, LYi/a;->b:I
+    iget p0, v1, Lcj/a;->b:I
 
     invoke-static {p0}, Landroid/graphics/Color;->alpha(I)I
 
@@ -412,7 +413,7 @@
 
     if-eqz p0, :cond_0
 
-    iget p0, v1, LYi/a;->a:I
+    iget p0, v1, Lcj/a;->a:I
 
     int-to-float p0, p0
 
@@ -420,16 +421,11 @@
 
     div-float/2addr p0, v3
 
-    add-float/2addr p0, v2
-
-    move v7, p0
-
-    goto :goto_0
+    add-float/2addr v2, p0
 
     :cond_0
-    move v7, v2
+    move v6, v2
 
-    :goto_0
     new-instance v2, Landroid/graphics/Path;
 
     invoke-direct {v2}, Landroid/graphics/Path;-><init>()V
@@ -438,19 +434,19 @@
 
     invoke-direct {v3, v0}, Landroid/graphics/RectF;-><init>(Landroid/graphics/Rect;)V
 
-    iget-object v4, v1, LYi/a;->c:[F
+    iget-object v4, v1, Lcj/a;->c:[F
 
-    iget v5, v1, LYi/a;->d:F
+    iget v5, v1, Lcj/a;->d:F
 
-    move v6, v7
+    move v7, v6
 
-    invoke-virtual/range {v1 .. v7}, LYi/a;->a(Landroid/graphics/Path;Landroid/graphics/RectF;[FFFF)Landroid/graphics/Path;
+    invoke-virtual/range {v1 .. v7}, Lcj/a;->a(Landroid/graphics/Path;Landroid/graphics/RectF;[FFFF)Landroid/graphics/Path;
 
     move-result-object p0
 
-    invoke-static {p1, p0}, LF0/i;->d(Landroid/graphics/Outline;Landroid/graphics/Path;)V
+    invoke-static {p1, p0}, Lcom/google/android/material/drawable/a;->a(Landroid/graphics/Outline;Landroid/graphics/Path;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     invoke-virtual {v1}, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->getBounds()Landroid/graphics/Rect;
@@ -461,7 +457,6 @@
 
     invoke-virtual {p1, p0, v0}, Landroid/graphics/Outline;->setRoundRect(Landroid/graphics/Rect;F)V
 
-    :goto_1
     return-void
 .end method
 
@@ -482,7 +477,7 @@
 .end method
 
 .method public final inflate(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)V
-    .locals 16
+    .locals 17
     .param p1    # Landroid/content/res/Resources;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -554,7 +549,7 @@
 
     move-result v11
 
-    iget-object v12, v0, Lmiuix/smooth/SmoothContainerDrawable;->b:LYi/a;
+    iget-object v12, v0, Lmiuix/smooth/SmoothContainerDrawable;->b:Lcj/a;
 
     iget-object v13, v0, Lmiuix/smooth/SmoothContainerDrawable;->a:Lmiuix/smooth/SmoothContainerDrawable$ContainerState;
 
@@ -578,11 +573,11 @@
 
     iput-object v11, v13, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mRadii:[F
 
-    iput v10, v12, LYi/a;->d:F
+    iput v10, v12, Lcj/a;->d:F
 
-    iput-object v11, v12, LYi/a;->c:[F
+    iput-object v11, v12, Lcj/a;->c:[F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     :goto_1
     sget v10, Lmiuix/smooth/a;->MiuixSmoothContainerDrawable_android_topLeftRadius:I
@@ -591,7 +586,7 @@
 
     move-result v11
 
-    if-nez v11, :cond_3
+    if-nez v11, :cond_4
 
     sget v11, Lmiuix/smooth/a;->MiuixSmoothContainerDrawable_android_topRightRadius:I
 
@@ -599,7 +594,7 @@
 
     move-result v11
 
-    if-nez v11, :cond_3
+    if-nez v11, :cond_4
 
     sget v11, Lmiuix/smooth/a;->MiuixSmoothContainerDrawable_android_bottomRightRadius:I
 
@@ -607,7 +602,7 @@
 
     move-result v11
 
-    if-nez v11, :cond_3
+    if-nez v11, :cond_4
 
     sget v11, Lmiuix/smooth/a;->MiuixSmoothContainerDrawable_android_bottomLeftRadius:I
 
@@ -615,9 +610,17 @@
 
     move-result v11
 
-    if-eqz v11, :cond_4
+    if-eqz v11, :cond_3
+
+    goto :goto_2
 
     :cond_3
+    const/16 v16, 0x4
+
+    goto :goto_3
+
+    :cond_4
+    :goto_2
     invoke-virtual {v8, v10, v7}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result v10
@@ -648,6 +651,8 @@
 
     int-to-float v15, v15
 
+    const/16 v16, 0x4
+
     const/16 v3, 0x8
 
     new-array v3, v3, [F
@@ -660,9 +665,7 @@
 
     aput v11, v3, v4
 
-    const/4 v10, 0x4
-
-    aput v14, v3, v10
+    aput v14, v3, v16
 
     const/4 v10, 0x5
 
@@ -678,11 +681,11 @@
 
     iput-object v3, v13, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mRadii:[F
 
-    iput-object v3, v12, LYi/a;->c:[F
+    iput-object v3, v12, Lcj/a;->c:[F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
-    :cond_4
+    :goto_3
     sget v3, Lmiuix/smooth/a;->MiuixSmoothContainerDrawable_miuix_strokeWidth:I
 
     invoke-virtual {v8, v3, v7}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -695,9 +698,9 @@
 
     iput v3, v13, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mStrokeWidth:I
 
-    iput v3, v12, LYi/a;->a:I
+    iput v3, v12, Lcj/a;->a:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     :cond_5
     sget v3, Lmiuix/smooth/a;->MiuixSmoothContainerDrawable_miuix_strokeColor:I
@@ -712,9 +715,9 @@
 
     iput v3, v13, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mStrokeColor:I
 
-    iput v3, v12, LYi/a;->b:I
+    iput v3, v12, Lcj/a;->b:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     :cond_6
     sget v3, Lmiuix/smooth/a;->MiuixSmoothContainerDrawable_android_layerType:I
@@ -733,7 +736,7 @@
 
     iput v3, v13, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mLayerType:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     :cond_7
     invoke-virtual {v8}, Landroid/content/res/TypedArray;->recycle()V
@@ -745,7 +748,7 @@
     add-int/2addr v3, v6
 
     :cond_8
-    :goto_2
+    :goto_4
     invoke-interface/range {p2 .. p2}, Lorg/xmlpull/v1/XmlPullParser;->next()I
 
     move-result v7
@@ -763,7 +766,7 @@
     :cond_9
     if-eq v7, v5, :cond_a
 
-    goto :goto_2
+    goto :goto_4
 
     :cond_a
     if-gt v8, v3, :cond_8
@@ -780,19 +783,21 @@
 
     if-nez v7, :cond_b
 
-    goto :goto_2
+    goto :goto_4
 
     :cond_b
-    :goto_3
+    :goto_5
     invoke-interface/range {p2 .. p2}, Lorg/xmlpull/v1/XmlPullParser;->next()I
 
     move-result v3
 
-    const/4 v7, 0x4
+    move/from16 v7, v16
 
     if-ne v3, v7, :cond_c
 
-    goto :goto_3
+    move/from16 v16, v7
+
+    goto :goto_5
 
     :cond_c
     if-ne v3, v5, :cond_d
@@ -811,7 +816,7 @@
 
     iput-object v3, v13, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->mChildDrawable:Lmiuix/smooth/SmoothContainerDrawable$ChildDrawable;
 
-    goto :goto_4
+    return-void
 
     :cond_d
     new-instance v0, Lorg/xmlpull/v1/XmlPullParserException;
@@ -839,7 +844,6 @@
     throw v0
 
     :cond_e
-    :goto_4
     return-void
 
     :cond_f
@@ -893,123 +897,114 @@
 
     invoke-virtual {v0, p1}, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->onBoundsChange(Landroid/graphics/Rect;)V
 
-    iget-object p0, p0, Lmiuix/smooth/SmoothContainerDrawable;->b:LYi/a;
+    iget-object v1, p0, Lmiuix/smooth/SmoothContainerDrawable;->b:Lcj/a;
 
-    iget-object v0, p0, LYi/a;->e:Landroid/graphics/RectF;
+    iget-object v3, v1, Lcj/a;->e:Landroid/graphics/RectF;
 
-    iget v1, p1, Landroid/graphics/Rect;->left:I
+    iget p0, p1, Landroid/graphics/Rect;->left:I
 
-    int-to-float v1, v1
+    int-to-float p0, p0
 
-    const/high16 v2, 0x3f000000    # 0.5f
+    const/high16 v0, 0x3f000000    # 0.5f
 
-    sub-float/2addr v1, v2
+    sub-float/2addr p0, v0
 
-    iget v3, p1, Landroid/graphics/Rect;->top:I
+    iget v2, p1, Landroid/graphics/Rect;->top:I
 
-    int-to-float v3, v3
+    int-to-float v2, v2
 
-    sub-float/2addr v3, v2
+    sub-float/2addr v2, v0
 
     iget v4, p1, Landroid/graphics/Rect;->right:I
 
     int-to-float v4, v4
 
-    add-float/2addr v4, v2
+    add-float/2addr v4, v0
 
     iget p1, p1, Landroid/graphics/Rect;->bottom:I
 
     int-to-float p1, p1
 
-    add-float/2addr p1, v2
+    add-float/2addr p1, v0
 
-    invoke-virtual {v0, v1, v3, v4, p1}, Landroid/graphics/RectF;->set(FFFF)V
+    invoke-virtual {v3, p0, v2, v4, p1}, Landroid/graphics/RectF;->set(FFFF)V
 
-    iget p1, p0, LYi/a;->a:I
+    iget p0, v1, Lcj/a;->a:I
 
-    if-eqz p1, :cond_0
+    if-eqz p0, :cond_0
 
-    iget-object p1, p0, LYi/a;->f:Landroid/graphics/Paint;
+    iget-object p0, v1, Lcj/a;->f:Landroid/graphics/Paint;
 
-    invoke-virtual {p1}, Landroid/graphics/Paint;->getAlpha()I
+    invoke-virtual {p0}, Landroid/graphics/Paint;->getAlpha()I
 
-    move-result p1
+    move-result p0
 
-    if-eqz p1, :cond_0
+    if-eqz p0, :cond_0
 
-    iget p1, p0, LYi/a;->b:I
+    iget p0, v1, Lcj/a;->b:I
 
-    invoke-static {p1}, Landroid/graphics/Color;->alpha(I)I
+    invoke-static {p0}, Landroid/graphics/Color;->alpha(I)I
 
-    move-result p1
+    move-result p0
 
-    if-eqz p1, :cond_0
+    if-eqz p0, :cond_0
 
-    iget p1, p0, LYi/a;->a:I
+    iget p0, v1, Lcj/a;->a:I
 
-    int-to-float p1, p1
+    int-to-float p0, p0
 
-    const/high16 v1, 0x40000000    # 2.0f
+    const/high16 p1, 0x40000000    # 2.0f
 
-    div-float/2addr p1, v1
+    div-float/2addr p0, p1
 
-    add-float/2addr p1, v2
+    add-float/2addr v0, p0
 
-    move v7, p1
+    :cond_0
+    move v6, v0
+
+    iget-object v2, v1, Lcj/a;->h:Landroid/graphics/Path;
+
+    iget-object v4, v1, Lcj/a;->c:[F
+
+    iget v5, v1, Lcj/a;->d:F
+
+    move v7, v6
+
+    invoke-virtual/range {v1 .. v7}, Lcj/a;->a(Landroid/graphics/Path;Landroid/graphics/RectF;[FFFF)Landroid/graphics/Path;
+
+    move-result-object p0
+
+    iput-object p0, v1, Lcj/a;->h:Landroid/graphics/Path;
+
+    iget-object p0, v1, Lcj/a;->i:Landroid/graphics/Path;
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {p0}, Landroid/graphics/Path;->reset()V
 
     goto :goto_0
 
-    :cond_0
-    move v7, v2
+    :cond_1
+    new-instance p0, Landroid/graphics/Path;
+
+    invoke-direct {p0}, Landroid/graphics/Path;-><init>()V
+
+    iput-object p0, v1, Lcj/a;->i:Landroid/graphics/Path;
 
     :goto_0
-    iget-object v2, p0, LYi/a;->h:Landroid/graphics/Path;
+    iget-object p0, v1, Lcj/a;->i:Landroid/graphics/Path;
 
-    iget-object v4, p0, LYi/a;->c:[F
+    sget-object p1, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 
-    iget v5, p0, LYi/a;->d:F
+    invoke-virtual {p0, v3, p1}, Landroid/graphics/Path;->addRect(Landroid/graphics/RectF;Landroid/graphics/Path$Direction;)V
 
-    move-object v1, p0
+    iget-object p0, v1, Lcj/a;->i:Landroid/graphics/Path;
 
-    move-object v3, v0
-
-    move v6, v7
-
-    invoke-virtual/range {v1 .. v7}, LYi/a;->a(Landroid/graphics/Path;Landroid/graphics/RectF;[FFFF)Landroid/graphics/Path;
-
-    move-result-object p1
-
-    iput-object p1, p0, LYi/a;->h:Landroid/graphics/Path;
-
-    iget-object p1, p0, LYi/a;->i:Landroid/graphics/Path;
-
-    if-eqz p1, :cond_1
-
-    invoke-virtual {p1}, Landroid/graphics/Path;->reset()V
-
-    goto :goto_1
-
-    :cond_1
-    new-instance p1, Landroid/graphics/Path;
-
-    invoke-direct {p1}, Landroid/graphics/Path;-><init>()V
-
-    iput-object p1, p0, LYi/a;->i:Landroid/graphics/Path;
-
-    :goto_1
-    iget-object p1, p0, LYi/a;->i:Landroid/graphics/Path;
-
-    sget-object v1, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
-
-    invoke-virtual {p1, v0, v1}, Landroid/graphics/Path;->addRect(Landroid/graphics/RectF;Landroid/graphics/Path$Direction;)V
-
-    iget-object p1, p0, LYi/a;->i:Landroid/graphics/Path;
-
-    iget-object p0, p0, LYi/a;->h:Landroid/graphics/Path;
+    iget-object p1, v1, Lcj/a;->h:Landroid/graphics/Path;
 
     sget-object v0, Landroid/graphics/Path$Op;->DIFFERENCE:Landroid/graphics/Path$Op;
 
-    invoke-virtual {p1, p0, v0}, Landroid/graphics/Path;->op(Landroid/graphics/Path;Landroid/graphics/Path$Op;)Z
+    invoke-virtual {p0, p1, v0}, Landroid/graphics/Path;->op(Landroid/graphics/Path;Landroid/graphics/Path$Op;)Z
 
     return-void
 .end method
@@ -1049,9 +1044,9 @@
 
     invoke-virtual {v0, p1}, Lmiuix/smooth/SmoothContainerDrawable$ContainerState;->setAlpha(I)V
 
-    iget-object v0, p0, Lmiuix/smooth/SmoothContainerDrawable;->b:LYi/a;
+    iget-object v0, p0, Lmiuix/smooth/SmoothContainerDrawable;->b:Lcj/a;
 
-    iget-object v0, v0, LYi/a;->f:Landroid/graphics/Paint;
+    iget-object v0, v0, Lcj/a;->f:Landroid/graphics/Paint;
 
     invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setAlpha(I)V
 

@@ -68,14 +68,24 @@
 
     move-object v1, p1
 
+    goto :goto_0
+
+    :cond_1
+    move-object v0, p0
+
+    move-object v1, p1
+
+    goto :goto_1
+
+    :goto_0
     invoke-virtual/range {v0 .. v9}, Landroidx/recyclerview/widget/SimpleScaleItemAnimator;->animateMove(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIIIIIII)Z
 
     move-result p0
 
     return p0
 
-    :cond_1
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/SimpleItemAnimator;->animateAdd(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)Z
+    :goto_1
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/SimpleItemAnimator;->animateAdd(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)Z
 
     move-result p0
 
@@ -229,17 +239,27 @@
 
     move-result v10
 
-    if-nez v10, :cond_9
+    if-nez v10, :cond_8
 
-    if-ne v2, v4, :cond_8
+    if-ne v2, v4, :cond_9
 
-    if-ne v3, v5, :cond_8
+    if-ne v3, v5, :cond_9
 
-    if-ne v7, v9, :cond_8
+    if-ne v7, v9, :cond_9
 
-    if-eq v8, p3, :cond_9
+    if-eq v8, p3, :cond_8
+
+    goto :goto_a
 
     :cond_8
+    move-object v0, p0
+
+    move-object v1, p1
+
+    goto :goto_b
+
+    :cond_9
+    :goto_a
     invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result p3
@@ -282,8 +302,8 @@
 
     return p0
 
-    :cond_9
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/SimpleItemAnimator;->animateRemove(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)Z
+    :goto_b
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/SimpleItemAnimator;->animateRemove(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)Z
 
     move-result p0
 
@@ -298,14 +318,18 @@
 
     invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
-    move-result v7
+    move-result v6
 
     .line 2
     iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
     invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
-    move-result v9
+    move-result v8
+
+    move v7, v6
+
+    move v9, v8
 
     move-object v0, p0
 
@@ -318,10 +342,6 @@
     move v4, p4
 
     move v5, p5
-
-    move v6, v7
-
-    move v8, v9
 
     .line 3
     invoke-virtual/range {v0 .. v9}, Landroidx/recyclerview/widget/SimpleScaleItemAnimator;->animateMove(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIIIIIII)Z
@@ -373,29 +393,29 @@
 
     sub-int v9, p2, v5
 
-    if-ne v2, v4, :cond_1
+    if-ne v2, v4, :cond_0
 
-    if-ne v3, v5, :cond_1
+    if-ne v3, v5, :cond_0
 
-    if-ne v6, v7, :cond_1
+    if-ne v6, v7, :cond_0
 
-    if-eq v8, v9, :cond_0
+    if-eq v8, v9, :cond_1
+
+    :cond_0
+    move-object v0, p0
+
+    move-object v1, p1
 
     goto :goto_0
 
-    :cond_0
+    :cond_1
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/SimpleItemAnimator;->dispatchMoveFinished(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
     const/4 p0, 0x0
 
     return p0
 
-    :cond_1
     :goto_0
-    move-object v0, p0
-
-    move-object v1, p1
-
     invoke-virtual/range {v0 .. v9}, Landroidx/recyclerview/widget/SimpleScaleItemAnimator;->animateMove(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIIIIIII)Z
 
     move-result p0

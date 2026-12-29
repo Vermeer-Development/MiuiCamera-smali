@@ -79,15 +79,7 @@
 
     invoke-virtual {v0, v1}, Lcom/xiaomi/onetrack/b/a;->a(Ljava/lang/String;)V
 
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
-    :goto_0
     invoke-static {}, Lcom/xiaomi/onetrack/util/ac;->w()J
 
     move-result-wide v0
@@ -160,9 +152,11 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_2
+    return-void
 
-    :goto_1
+    :catchall_0
+    move-exception p0
+
     new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "init WorkerExecutor execute throwable:"
@@ -183,6 +177,5 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_2
     return-void
 .end method

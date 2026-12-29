@@ -65,11 +65,11 @@
 .end method
 
 .method public build()Lcom/google/android/gms/common/moduleinstall/ModuleInstallRequest;
-    .locals 7
+    .locals 6
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v6, Lcom/google/android/gms/common/moduleinstall/ModuleInstallRequest;
+    new-instance v0, Lcom/google/android/gms/common/moduleinstall/ModuleInstallRequest;
 
     iget-object v1, p0, Lcom/google/android/gms/common/moduleinstall/ModuleInstallRequest$Builder;->zaa:Ljava/util/List;
 
@@ -81,11 +81,9 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/common/moduleinstall/ModuleInstallRequest;-><init>(Ljava/util/List;Lcom/google/android/gms/common/moduleinstall/InstallStatusListener;Ljava/util/concurrent/Executor;ZLcom/google/android/gms/common/moduleinstall/zac;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public setListener(Lcom/google/android/gms/common/moduleinstall/InstallStatusListener;)Lcom/google/android/gms/common/moduleinstall/ModuleInstallRequest$Builder;

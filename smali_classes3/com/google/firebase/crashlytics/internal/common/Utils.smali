@@ -74,11 +74,11 @@
 
     sget-object v1, Lcom/google/firebase/crashlytics/internal/common/Utils;->TASK_CONTINUATION_EXECUTOR_SERVICE:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, LA/m3;
+    new-instance v2, LAc/l;
 
-    const/16 v3, 0x8
+    const/4 v3, 0x4
 
-    invoke-direct {v2, v0, v3}, LA/m3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v3}, LAc/l;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v1, v2}, Lcom/google/android/gms/tasks/Task;->continueWith(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/Continuation;)Lcom/google/android/gms/tasks/Task;
 

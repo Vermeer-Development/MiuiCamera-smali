@@ -4,11 +4,13 @@
 
 
 # static fields
-.field private static final REQUIRED_POOL_SIZE:I = 0xf
+.field private static final MAX_POOL_SIZE:I = 0xf
 
 
 # instance fields
 .field private final POOL_MARKER:Ljava/lang/Object;
+
+.field private bufferLength:I
 
 .field private final lock:Ljava/lang/Object;
 
@@ -47,13 +49,17 @@
 
     iput-object v0, p0, Lcom/miui/extravideo/interpolation/BufferPool;->POOL_MARKER:Ljava/lang/Object;
 
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/miui/extravideo/interpolation/BufferPool;->bufferLength:I
+
     return-void
 .end method
 
 
 # virtual methods
 .method public acquire(I)Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
-    .locals 3
+    .locals 4
 
     if-lez p1, :cond_1
 
@@ -61,65 +67,54 @@
 
     monitor-enter v0
 
-    :goto_0
     :try_start_0
     iget-object v1, p0, Lcom/miui/extravideo/interpolation/BufferPool;->pool:Ljava/util/Queue;
 
-    invoke-interface {v1}, Ljava/util/Collection;->size()I
+    invoke-interface {v1}, Ljava/util/Queue;->poll()Ljava/lang/Object;
 
-    move-result v1
+    move-result-object v1
 
-    const/16 v2, 0xf
+    check-cast v1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
 
-    if-ge v1, v2, :cond_0
+    if-eqz v1, :cond_0
 
-    new-instance v1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
+    const/4 p0, 0x0
 
-    invoke-direct {v1}, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;-><init>()V
+    iput p0, v1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->flag:I
 
-    new-array v2, p1, [B
+    const-wide/16 v2, 0x0
 
-    iput-object v2, v1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->data:[B
+    iput-wide v2, v1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->presentationTimeUs:J
 
-    iget-object v2, p0, Lcom/miui/extravideo/interpolation/BufferPool;->POOL_MARKER:Ljava/lang/Object;
+    iput p0, v1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->representativeIndex:I
 
-    invoke-virtual {v1, v2}, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->setPoolMarker(Ljava/lang/Object;)V
+    monitor-exit v0
 
-    iget-object v2, p0, Lcom/miui/extravideo/interpolation/BufferPool;->pool:Ljava/util/Queue;
-
-    invoke-interface {v2, v1}, Ljava/util/Queue;->offer(Ljava/lang/Object;)Z
-
-    goto :goto_0
+    return-object v1
 
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
-    iget-object p0, p0, Lcom/miui/extravideo/interpolation/BufferPool;->pool:Ljava/util/Queue;
+    new-instance v1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
 
-    invoke-interface {p0}, Ljava/util/Queue;->poll()Ljava/lang/Object;
+    invoke-direct {v1}, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;-><init>()V
 
-    move-result-object p0
+    new-array p1, p1, [B
 
-    check-cast p0, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
+    iput-object p1, v1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->data:[B
 
-    const/4 p1, 0x0
+    iget-object p0, p0, Lcom/miui/extravideo/interpolation/BufferPool;->POOL_MARKER:Ljava/lang/Object;
 
-    iput p1, p0, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->flag:I
-
-    const-wide/16 v1, 0x0
-
-    iput-wide v1, p0, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->presentationTimeUs:J
-
-    iput p1, p0, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->representativeIndex:I
+    invoke-virtual {v1, p0}, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->setPoolMarker(Ljava/lang/Object;)V
 
     monitor-exit v0
 
-    return-object p0
+    return-object v1
 
-    :goto_1
+    :goto_0
     monitor-exit v0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -191,17 +186,17 @@
 .end method
 
 .method public release(Lcom/miui/extravideo/interpolation/EncodeBufferHolder;)V
-    .locals 2
+    .locals 3
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_2
 
     iget-object v0, p1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->data:[B
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     array-length v0, v0
 
-    if-lez v0, :cond_1
+    if-lez v0, :cond_2
 
     invoke-virtual {p1}, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->getPoolMarker()Ljava/lang/Object;
 
@@ -211,7 +206,7 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    goto :goto_2
 
     :cond_0
     iget-object v0, p0, Lcom/miui/extravideo/interpolation/BufferPool;->lock:Ljava/lang/Object;
@@ -219,24 +214,111 @@
     monitor-enter v0
 
     :try_start_0
+    iget-object v1, p0, Lcom/miui/extravideo/interpolation/BufferPool;->pool:Ljava/util/Queue;
+
+    invoke-interface {v1}, Ljava/util/Collection;->size()I
+
+    move-result v1
+
+    const/16 v2, 0xf
+
+    if-ge v1, v2, :cond_1
+
     iget-object p0, p0, Lcom/miui/extravideo/interpolation/BufferPool;->pool:Ljava/util/Queue;
 
     invoke-interface {p0, p1}, Ljava/util/Queue;->offer(Ljava/lang/Object;)Z
 
-    monitor-exit v0
-
-    return-void
+    goto :goto_0
 
     :catchall_0
     move-exception p0
 
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    monitor-exit v0
+
+    return-void
+
+    :goto_1
     monitor-exit v0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     throw p0
 
-    :cond_1
+    :cond_2
+    :goto_2
+    return-void
+.end method
+
+.method public warmup(I)V
+    .locals 3
+
+    if-lez p1, :cond_2
+
+    iget v0, p0, Lcom/miui/extravideo/interpolation/BufferPool;->bufferLength:I
+
+    if-lez v0, :cond_0
+
+    goto :goto_2
+
+    :cond_0
+    iput p1, p0, Lcom/miui/extravideo/interpolation/BufferPool;->bufferLength:I
+
+    iget-object v0, p0, Lcom/miui/extravideo/interpolation/BufferPool;->lock:Ljava/lang/Object;
+
+    monitor-enter v0
+
     :goto_0
+    :try_start_0
+    iget-object v1, p0, Lcom/miui/extravideo/interpolation/BufferPool;->pool:Ljava/util/Queue;
+
+    invoke-interface {v1}, Ljava/util/Collection;->size()I
+
+    move-result v1
+
+    const/16 v2, 0xf
+
+    if-ge v1, v2, :cond_1
+
+    new-instance v1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;
+
+    invoke-direct {v1}, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;-><init>()V
+
+    new-array v2, p1, [B
+
+    iput-object v2, v1, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->data:[B
+
+    iget-object v2, p0, Lcom/miui/extravideo/interpolation/BufferPool;->POOL_MARKER:Ljava/lang/Object;
+
+    invoke-virtual {v1, v2}, Lcom/miui/extravideo/interpolation/EncodeBufferHolder;->setPoolMarker(Ljava/lang/Object;)V
+
+    iget-object v2, p0, Lcom/miui/extravideo/interpolation/BufferPool;->pool:Ljava/util/Queue;
+
+    invoke-interface {v2, v1}, Ljava/util/Queue;->offer(Ljava/lang/Object;)Z
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_1
+
+    :cond_1
+    monitor-exit v0
+
+    return-void
+
+    :goto_1
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p0
+
+    :cond_2
+    :goto_2
     return-void
 .end method

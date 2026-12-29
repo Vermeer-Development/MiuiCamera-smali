@@ -186,11 +186,6 @@
 
     return-object v1
 
-    :catchall_0
-    move-exception p0
-
-    goto/16 :goto_3
-
     :cond_0
     :try_start_1
     new-instance v0, Ljava/util/ArrayList;
@@ -315,7 +310,9 @@
 
     return-object v0
 
-    :goto_3
+    :catchall_0
+    move-exception p0
+
     invoke-static {}, Landroid/os/Trace;->endSection()V
 
     throw p0
@@ -447,7 +444,7 @@
 
     move-result v0
 
-    const-string v1, "paraIndex"
+    const-string/jumbo v1, "paraIndex"
 
     const/4 v2, 0x0
 
@@ -477,7 +474,7 @@
 
     move-result v0
 
-    const-string v1, "paraIndex"
+    const-string/jumbo v1, "paraIndex"
 
     const/4 v2, 0x0
 

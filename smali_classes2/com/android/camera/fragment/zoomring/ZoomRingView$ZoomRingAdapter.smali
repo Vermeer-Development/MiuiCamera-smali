@@ -68,7 +68,7 @@
 
     const/4 v0, 0x1
 
-    if-lt p1, v0, :cond_0
+    if-lt p1, v0, :cond_1
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/zoomring/ZoomRingView$ZoomRingAdapter;->getItemCount()I
 
@@ -76,13 +76,18 @@
 
     sub-int/2addr p0, v0
 
-    if-lt p1, p0, :cond_1
+    if-lt p1, p0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    return v0
 
     :cond_1
-    return v0
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public final onBindViewHolder(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
@@ -110,7 +115,7 @@
 
     invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_2
+    return-void
 
     :cond_0
     iget-object v1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
@@ -127,7 +132,7 @@
 
     if-eq p0, v3, :cond_1
 
-    goto/16 :goto_2
+    return-void
 
     :cond_1
     invoke-virtual {v1}, Landroid/view/View;->getRotation()F
@@ -228,7 +233,7 @@
 
     move-result-object p0
 
-    const p1, 0x7f14018f
+    const p1, 0x7f140193
 
     filled-new-array {v2}, [Ljava/lang/Object;
 
@@ -240,7 +245,7 @@
 
     invoke-virtual {v1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_2
+    return-void
 
     :cond_6
     new-instance p0, Landroidx/recyclerview/widget/RecyclerView$LayoutParams;
@@ -253,7 +258,6 @@
 
     invoke-virtual {v1, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -282,7 +286,7 @@
 
     invoke-direct {p1, p0}, Lcom/android/camera/fragment/zoomring/ZoomRingView$ZoomRingViewHolder;-><init>(Landroid/view/View;)V
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -301,11 +305,11 @@
 
     move-result-object p1
 
-    new-instance p2, LH1/g;
+    new-instance p2, Lcom/google/android/material/search/k;
 
-    const/4 v0, 0x3
+    const/4 v0, 0x1
 
-    invoke-direct {p2, p0, v0}, LH1/g;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, Lcom/google/android/material/search/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -313,8 +317,5 @@
 
     invoke-direct {p0, p1}, Lcom/android/camera/fragment/zoomring/ZoomRingView$ZoomRingViewHolder;-><init>(Landroid/view/View;)V
 
-    move-object p1, p0
-
-    :goto_0
-    return-object p1
+    return-object p0
 .end method

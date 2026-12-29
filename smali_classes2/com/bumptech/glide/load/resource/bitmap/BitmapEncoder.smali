@@ -226,7 +226,7 @@
 
     move-result v5
     :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
     const/4 v6, 0x0
 
@@ -237,7 +237,7 @@
     invoke-direct {v7, p2}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_2
-    .catchall {:try_start_1 .. :try_end_1} :catchall_2
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
     .line 9
     :try_start_2
@@ -264,14 +264,14 @@
 
     move-object v6, v7
 
-    goto/16 :goto_4
+    goto/16 :goto_3
 
     :catch_0
     move-exception p0
 
     move-object v6, v7
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_0
     move-object v6, v7
@@ -285,37 +285,29 @@
     invoke-virtual {v6}, Ljava/io/OutputStream;->close()V
     :try_end_3
     .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_2
-    .catchall {:try_start_3 .. :try_end_3} :catchall_2
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
     .line 13
     :try_start_4
     invoke-virtual {v6}, Ljava/io/OutputStream;->close()V
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_1
-    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+    .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
-    goto :goto_1
+    :catch_1
+    const/4 p0, 0x1
+
+    goto :goto_2
 
     :catchall_1
     move-exception p0
 
-    goto :goto_5
-
-    :catch_1
-    :goto_1
-    const/4 p0, 0x1
-
     goto :goto_3
-
-    :catchall_2
-    move-exception p0
-
-    goto :goto_4
 
     :catch_2
     move-exception p0
 
-    :goto_2
+    :goto_1
     const/4 p2, 0x3
 
     .line 14
@@ -331,7 +323,7 @@
 
     invoke-static {v0, p2, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
     :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_2
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
     :cond_1
     if-eqz v6, :cond_2
@@ -341,13 +333,13 @@
     invoke-virtual {v6}, Ljava/io/OutputStream;->close()V
     :try_end_6
     .catch Ljava/io/IOException; {:try_start_6 .. :try_end_6} :catch_3
-    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+    .catchall {:try_start_6 .. :try_end_6} :catchall_2
 
     :catch_3
     :cond_2
     const/4 p0, 0x0
 
-    :goto_3
+    :goto_2
     const/4 p2, 0x2
 
     .line 17
@@ -418,7 +410,7 @@
     .line 23
     invoke-static {v0, p1}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_7
-    .catchall {:try_start_7 .. :try_end_7} :catchall_1
+    .catchall {:try_start_7 .. :try_end_7} :catchall_2
 
     .line 24
     :cond_3
@@ -426,7 +418,7 @@
 
     return p0
 
-    :goto_4
+    :goto_3
     if-eqz v6, :cond_4
 
     .line 25
@@ -434,7 +426,7 @@
     invoke-virtual {v6}, Ljava/io/OutputStream;->close()V
     :try_end_8
     .catch Ljava/io/IOException; {:try_start_8 .. :try_end_8} :catch_4
-    .catchall {:try_start_8 .. :try_end_8} :catchall_1
+    .catchall {:try_start_8 .. :try_end_8} :catchall_2
 
     .line 26
     :catch_4
@@ -442,10 +434,12 @@
     :try_start_9
     throw p0
     :try_end_9
-    .catchall {:try_start_9 .. :try_end_9} :catchall_1
+    .catchall {:try_start_9 .. :try_end_9} :catchall_2
+
+    :catchall_2
+    move-exception p0
 
     .line 27
-    :goto_5
     invoke-static {}, Lcom/bumptech/glide/util/pool/GlideTrace;->endSection()V
 
     throw p0

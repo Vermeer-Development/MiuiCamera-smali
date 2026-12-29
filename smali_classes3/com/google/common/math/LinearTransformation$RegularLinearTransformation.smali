@@ -18,9 +18,6 @@
 .field inverse:Lcom/google/common/math/LinearTransformation;
     .annotation runtime Lcom/google/errorprone/annotations/concurrent/LazyInit;
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field final slope:D
@@ -78,11 +75,11 @@
 
     if-eqz v2, :cond_0
 
-    new-instance v2, Lcom/google/common/math/LinearTransformation$RegularLinearTransformation;
+    new-instance v3, Lcom/google/common/math/LinearTransformation$RegularLinearTransformation;
 
-    const-wide/high16 v3, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v4, 0x3ff0000000000000L    # 1.0
 
-    div-double v4, v3, v0
+    div-double/2addr v4, v0
 
     const-wide/high16 v6, -0x4010000000000000L    # -1.0
 
@@ -92,22 +89,22 @@
 
     div-double v6, v8, v0
 
-    move-object v3, v2
-
     move-object v8, p0
 
     invoke-direct/range {v3 .. v8}, Lcom/google/common/math/LinearTransformation$RegularLinearTransformation;-><init>(DDLcom/google/common/math/LinearTransformation;)V
 
-    return-object v2
+    return-object v3
 
     :cond_0
-    new-instance v0, Lcom/google/common/math/LinearTransformation$VerticalLinearTransformation;
+    move-object v8, p0
 
-    iget-wide v1, p0, Lcom/google/common/math/LinearTransformation$RegularLinearTransformation;->yIntercept:D
+    new-instance p0, Lcom/google/common/math/LinearTransformation$VerticalLinearTransformation;
 
-    invoke-direct {v0, v1, v2, p0}, Lcom/google/common/math/LinearTransformation$VerticalLinearTransformation;-><init>(DLcom/google/common/math/LinearTransformation;)V
+    iget-wide v0, v8, Lcom/google/common/math/LinearTransformation$RegularLinearTransformation;->yIntercept:D
 
-    return-object v0
+    invoke-direct {p0, v0, v1, v8}, Lcom/google/common/math/LinearTransformation$VerticalLinearTransformation;-><init>(DLcom/google/common/math/LinearTransformation;)V
+
+    return-object p0
 .end method
 
 
@@ -142,12 +139,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

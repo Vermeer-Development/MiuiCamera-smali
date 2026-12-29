@@ -30,11 +30,7 @@
 
 # direct methods
 .method public constructor <init>(Lcom/android/camera/ui/color/ColorPickerView;Z)V
-    .locals 1
-
-    const-string v0, "colorPickerView"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    .locals 0
 
     invoke-direct {p0}, Lmiuix/animation/listener/TransitionListener;-><init>()V
 
@@ -115,7 +111,7 @@
     :cond_1
     const-string p0, "selectorX = "
 
-    invoke-static {p0, v1}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {p0, v1}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p0
 
@@ -127,7 +123,7 @@
 
     invoke-virtual {v0}, Landroid/view/View;->invalidate()V
 
-    iget p0, v0, Lcom/android/camera/ui/color/ColorPickerView;->f0:F
+    iget p0, v0, Lcom/android/camera/ui/color/ColorPickerView;->e0:F
 
     iget v1, v0, Lcom/android/camera/ui/color/ColorPickerView;->Q:I
 
@@ -139,11 +135,11 @@
 
     add-float/2addr v1, p0
 
-    iget p0, v0, Lcom/android/camera/ui/color/ColorPickerView;->e0:I
+    iget p0, v0, Lcom/android/camera/ui/color/ColorPickerView;->d0:I
 
     int-to-float p0, p0
 
-    iget v5, v0, Lcom/android/camera/ui/color/ColorPickerView;->d0:I
+    iget v5, v0, Lcom/android/camera/ui/color/ColorPickerView;->c0:I
 
     int-to-float v5, v5
 

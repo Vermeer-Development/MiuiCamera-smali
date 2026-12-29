@@ -17,17 +17,17 @@
 
 
 # virtual methods
-.method public abstract apply(LHj/c;)LHj/c;
-    .param p1    # LHj/c;
+.method public abstract apply(LKj/c;)LKj/c;
+    .param p1    # LKj/c;
         .annotation build Lio/reactivex/annotations/NonNull;
         .end annotation
     .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/c<",
+            "LKj/c<",
             "-TDownstream;>;)",
-            "LHj/c<",
+            "LKj/c<",
             "-TUpstream;>;"
         }
     .end annotation

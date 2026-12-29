@@ -72,9 +72,9 @@
 
     iget p0, p0, Lmiuix/core/widget/NestedScrollView$SavedState;->a:I
 
-    const-string/jumbo v1, "}"
+    const-string v1, "}"
 
-    invoke-static {v0, v1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

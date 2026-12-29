@@ -14,6 +14,20 @@
 .method public synthetic constructor <init>(I)V
     .locals 0
 
+    .line 1
+    iput p1, p0, Lcom/xiaomi/microfilm/milive/mode/b;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/android/camera/data/data/d;)V
+    .locals 0
+
+    .line 2
+    const/4 p1, 0x2
+
     iput p1, p0, Lcom/xiaomi/microfilm/milive/mode/b;->a:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -24,223 +38,319 @@
 
 # virtual methods
 .method public final accept(Ljava/lang/Object;)V
-    .locals 2
+    .locals 6
+
+    const/4 v0, 0x0
+
+    const/16 v1, 0x8
+
+    const/4 v2, 0x1
 
     iget p0, p0, Lcom/xiaomi/microfilm/milive/mode/b;->a:I
 
     packed-switch p0, :pswitch_data_0
 
-    check-cast p1, LV3/M;
+    check-cast p1, LX3/M;
 
-    invoke-interface {p1}, LV3/M;->G9()V
+    invoke-interface {p1}, LX3/M;->D7()V
 
     return-void
 
     :pswitch_0
-    check-cast p1, LV3/X;
+    check-cast p1, LX3/f1;
 
-    invoke-interface {p1}, LV3/X;->n5()Z
+    invoke-interface {p1, v1}, LX3/f1;->alertUltraPixelTip(I)V
 
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    const/4 p0, 0x0
-
-    invoke-interface {p1, p0}, LV3/X;->Sa(Z)V
-
-    :cond_0
     return-void
 
     :pswitch_1
-    check-cast p1, LV3/d;
+    check-cast p1, LX3/d;
 
-    const/4 p0, 0x0
-
-    invoke-interface {p1, p0}, LV3/d;->X4(Z)V
+    invoke-interface {p1, v0}, LX3/d;->Z4(Z)V
 
     return-void
 
     :pswitch_2
-    check-cast p1, LV3/B;
+    check-cast p1, LX3/B;
 
-    const-string p0, "d"
+    new-array p0, v1, [I
 
-    invoke-interface {p1, p0}, LV3/B;->Zg(Ljava/lang/String;)V
+    fill-array-data p0, :array_0
+
+    const-string v0, "d"
+
+    invoke-interface {p1, v0, p0}, LX3/B;->w6(Ljava/lang/String;[I)V
 
     return-void
 
     :pswitch_3
-    check-cast p1, Lld/b;
+    check-cast p1, LX3/B0;
 
-    invoke-interface {p1}, Lld/b;->Cd()V
+    invoke-interface {p1, v2}, LX3/B0;->s0(Z)V
 
     return-void
 
     :pswitch_4
-    check-cast p1, LV3/m1;
+    check-cast p1, LX3/e1;
 
-    invoke-interface {p1}, LV3/m1;->n4()V
+    invoke-interface {p1, v2, v2, v2}, LX3/e1;->fb(ZZZ)V
 
     return-void
 
     :pswitch_5
-    check-cast p1, LV3/f1;
+    check-cast p1, LX3/f1;
 
-    const/4 p0, 0x0
+    const p0, 0x7f140dce
 
-    const/4 v0, 0x0
-
-    invoke-interface {p1, p0, p0, v0}, LV3/f1;->alertUpdateValue(IILjava/lang/String;)V
+    invoke-interface {p1, p0}, LX3/f1;->alertAiAudioMutexToastIfNeed(I)V
 
     return-void
 
     :pswitch_6
-    check-cast p1, LV3/d0;
+    check-cast p1, Lcom/android/camera/litegallery/GalleryContainerManager$a;
+
+    sget-object p0, Lcom/android/camera/litegallery/GalleryContainerManager;->s:Ljava/lang/String;
+
+    invoke-interface {p1}, Lcom/android/camera/litegallery/GalleryContainerManager$a;->p5()V
+
+    return-void
+
+    :pswitch_7
+    check-cast p1, LX3/d0;
 
     const/4 p0, 0x6
 
     const/16 v0, 0xca
 
-    invoke-interface {p1, p0, v0}, LV3/d0;->q6(II)Z
+    invoke-interface {p1, p0, v0}, LX3/d0;->r6(II)Z
 
     move-result v1
 
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_0
 
-    const/16 v1, 0x15
+    const/16 v1, 0x14
 
-    invoke-interface {p1, p0, v0, v1}, LV3/d0;->Na(III)V
+    invoke-interface {p1, p0, v0, v1}, LX3/d0;->La(III)V
 
-    :cond_1
-    return-void
-
-    :pswitch_7
-    check-cast p1, LV3/U;
-
-    const/4 p0, 0x1
-
-    invoke-interface {p1, p0}, LV3/U;->showOrHideFriendHostSign(Z)V
-
+    :cond_0
     return-void
 
     :pswitch_8
-    check-cast p1, LV3/F0;
+    check-cast p1, LX3/h1;
 
-    invoke-interface {p1}, LV3/F0;->init()V
+    sget-object p0, Lcom/android/camera/fragment/modeselector/FragmentModeSelector;->q:Ljava/util/LinkedList;
+
+    new-array p0, v0, [I
+
+    invoke-interface {p1, v2, p0}, LX3/h1;->showTopBar(Z[I)V
 
     return-void
 
     :pswitch_9
-    check-cast p1, LS3/j;
+    check-cast p1, LX3/o;
 
-    const/4 p0, 0x4
-
-    invoke-interface {p1, p0}, LS3/j;->k4(I)V
+    invoke-interface {p1}, LX3/o;->nc()V
 
     return-void
 
     :pswitch_a
-    check-cast p1, Lcom/android/camera/ui/DragLayout$c;
+    check-cast p1, LX3/d0;
 
-    if-eqz p1, :cond_2
+    const/4 p0, 0x7
 
-    invoke-interface {p1}, Lcom/android/camera/ui/DragLayout$c;->a8()V
+    const/16 v0, 0xfe
 
-    :cond_2
+    invoke-interface {p1, p0, v0}, LX3/d0;->r6(II)Z
+
+    move-result p0
+
+    if-nez p0, :cond_1
+
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, Lcom/android/camera/fragment/q;
+
+    const/16 v0, 0x1c
+
+    invoke-direct {p1, v0}, Lcom/android/camera/fragment/q;-><init>(I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :cond_1
     return-void
 
     :pswitch_b
-    check-cast p1, LV3/d0;
+    check-cast p1, LX3/B;
 
-    new-instance p0, Lo3/r;
+    const/16 p0, 0xeb
 
-    invoke-direct {p0}, Lo3/r;-><init>()V
-
-    const/4 v0, -0x1
-
-    const/16 v1, 0x18
-
-    invoke-virtual {p0, v0, v0, v1}, Lo3/r;->b(III)Lo3/q;
-
-    new-instance v0, Lo3/y;
-
-    invoke-direct {v0}, Lo3/y;-><init>()V
-
-    iput-object v0, p0, Lo3/r;->c:Lo3/i;
-
-    invoke-interface {p1, p0}, LV3/d0;->W6(Lo3/r;)V
+    invoke-interface {p1, p0}, LX3/B;->Z3(I)V
 
     return-void
 
     :pswitch_c
-    check-cast p1, Lh1/a;
+    check-cast p1, LX3/U;
 
-    invoke-static {p1}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->fj(Lh1/a;)V
+    invoke-interface {p1}, LX3/U;->tryStopFriendProcess()Z
 
     return-void
 
     :pswitch_d
-    check-cast p1, Led/a;
+    check-cast p1, Lj1/a;
 
-    invoke-interface {p1}, Led/a;->k()V
+    invoke-static {p1}, Lcom/android/camera/features/mode/cosmeticmirror/CosmeticMirrorModule;->mj(Lj1/a;)V
 
     return-void
 
     :pswitch_e
-    check-cast p1, LV3/d0;
+    check-cast p1, Lc4/d;
 
-    const/4 p0, 0x7
+    invoke-static {}, Lb4/a;->j()Z
 
-    const/4 v0, 0x0
+    move-result p0
 
-    const/4 v1, 0x4
+    if-eqz p0, :cond_2
 
-    invoke-interface {p1, p0, v0, v1}, LV3/d0;->ob(III)V
+    invoke-interface {p1}, Lc4/d;->fg()V
 
+    goto :goto_0
+
+    :cond_2
+    invoke-interface {p1}, Lc4/d;->Oc()V
+
+    :goto_0
     return-void
 
     :pswitch_f
-    check-cast p1, LV3/B;
+    check-cast p1, Lcom/android/camera/module/BaseModule;
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/friend/FragmentFriendHost;->re(LV3/B;)V
+    check-cast p1, Lcom/xiaomi/milive/mode/MiLiveMasterModule;
+
+    const-string p0, "quit"
+
+    const-string v0, "recording_page"
+
+    invoke-virtual {p1, p0, v0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->trackLiveVideoParams(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 
     :pswitch_10
-    check-cast p1, LV3/h1;
+    check-cast p1, Lcom/android/camera/module/BaseModule;
 
-    invoke-static {p1}, Lcom/xiaomi/mimoji/common/module/MimojiVideoModule;->v9(LV3/h1;)V
+    const/16 p0, 0xa
+
+    filled-new-array {p0}, [I
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Lcom/android/camera/module/BaseModule;->updatePreferenceInWorkThread([I)V
 
     return-void
 
     :pswitch_11
-    check-cast p1, Led/h;
+    check-cast p1, LO0/i;
 
-    invoke-interface {p1}, Led/h;->q0()V
+    iget-object p0, p1, LO0/i;->c:LO0/h;
 
+    sget-object v0, LO0/h;->c:LO0/h;
+
+    if-ne p0, v0, :cond_3
+
+    sget-object p0, LN0/B;->f:LN0/B;
+
+    iput-object p0, p1, LO0/i;->b:LN0/B;
+
+    goto :goto_1
+
+    :cond_3
+    sget-object v0, LO0/h;->d:LO0/h;
+
+    if-ne p0, v0, :cond_4
+
+    sget-object p0, LN0/B;->e:LN0/B;
+
+    iput-object p0, p1, LO0/i;->b:LN0/B;
+
+    :cond_4
+    :goto_1
     return-void
 
     :pswitch_12
-    check-cast p1, LV3/p;
+    check-cast p1, LX3/d0;
 
-    const/16 p0, 0xa
+    new-instance p0, Lq3/t;
 
-    invoke-interface {p1, p0}, LV3/p;->onShutterButtonClick(I)Z
+    invoke-direct {p0}, Lq3/t;-><init>()V
+
+    invoke-interface {p1, v1}, LX3/d0;->ec(I)I
+
+    move-result v0
+
+    invoke-interface {p1, v2}, LX3/d0;->ec(I)I
+
+    move-result v1
+
+    const/4 v3, 0x2
+
+    invoke-interface {p1, v3}, LX3/d0;->ec(I)I
+
+    move-result v4
+
+    if-le v1, v0, :cond_5
+
+    sub-int v0, v1, v0
+
+    goto :goto_2
+
+    :cond_5
+    move v0, v1
+
+    :goto_2
+    const/16 v5, 0x18
+
+    invoke-virtual {p0, v2, v0, v5}, Lq3/t;->b(III)Lq3/r;
+
+    add-int/2addr v1, v4
+
+    invoke-virtual {p0, v3, v1, v5}, Lq3/t;->b(III)Lq3/r;
+
+    new-instance v0, Lq3/B;
+
+    invoke-direct {v0}, Lq3/B;-><init>()V
+
+    iput-object v0, p0, Lq3/t;->c:Lq3/h;
+
+    invoke-interface {p1, p0}, LX3/d0;->Qa(Lq3/t;)V
 
     return-void
 
     :pswitch_13
-    check-cast p1, LZ5/a;
+    check-cast p1, LX3/n;
 
-    invoke-static {p1}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->s7(LZ5/a;)V
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     return-void
 
-    nop
+    :pswitch_14
+    check-cast p1, Lnd/f;
+
+    invoke-static {p1}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->lc(Lnd/f;)V
+
+    return-void
+
+    :pswitch_15
+    check-cast p1, LX3/o0;
+
+    invoke-static {p1}, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;->s7(LX3/o0;)V
+
+    return-void
 
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_15
+        :pswitch_14
         :pswitch_13
         :pswitch_12
         :pswitch_11
@@ -262,4 +372,16 @@
         :pswitch_1
         :pswitch_0
     .end packed-switch
+
+    :array_0
+    .array-data 4
+        0xc1
+        0xc2
+        0xb21
+        0xc4
+        0xef
+        0xc9
+        0xce
+        0x10b
+    .end array-data
 .end method

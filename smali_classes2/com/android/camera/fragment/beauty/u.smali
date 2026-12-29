@@ -1,91 +1,54 @@
-.class public final Lcom/android/camera/fragment/beauty/u;
-.super Landroid/view/animation/LinearInterpolator;
+.class public final synthetic Lcom/android/camera/fragment/beauty/u;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/ui/ColorImageView;
+.field public final synthetic a:I
 
-.field public final synthetic b:Landroid/widget/TextView;
-
-.field public final synthetic c:Landroid/widget/ImageView;
-
-.field public final synthetic d:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;
+.field public final synthetic b:Landroid/view/View;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;Lcom/android/camera/ui/ColorImageView;Landroid/widget/TextView;Landroid/widget/ImageView;)V
+.method public synthetic constructor <init>(Landroid/view/View;I)V
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/u;->d:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;
+    iput p2, p0, Lcom/android/camera/fragment/beauty/u;->a:I
 
-    iput-object p2, p0, Lcom/android/camera/fragment/beauty/u;->a:Lcom/android/camera/ui/ColorImageView;
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/u;->b:Landroid/view/View;
 
-    iput-object p3, p0, Lcom/android/camera/fragment/beauty/u;->b:Landroid/widget/TextView;
-
-    iput-object p4, p0, Lcom/android/camera/fragment/beauty/u;->c:Landroid/widget/ImageView;
-
-    invoke-direct {p0}, Landroid/view/animation/LinearInterpolator;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final getInterpolation(F)F
-    .locals 3
+.method public final run()V
+    .locals 1
 
-    invoke-super {p0, p1}, Landroid/view/animation/LinearInterpolator;->getInterpolation(F)F
+    iget v0, p0, Lcom/android/camera/fragment/beauty/u;->a:I
 
-    move-result p1
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/u;->b:Landroid/view/View;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/u;->d:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;
+    packed-switch v0, :pswitch_data_0
 
-    iget-object v0, v0, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter$b;->e:Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/adapter/DiverseAdapter;->e(Landroid/view/View;)V
 
-    iget-object v0, v0, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->g:Landroid/animation/ArgbEvaluator;
+    return-void
 
-    invoke-static {}, Lcom/android/camera/fragment/beauty/LevelBeautyAdapter;->e()I
+    :pswitch_0
+    invoke-static {p0}, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->e(Landroid/view/View;)V
 
-    move-result v1
+    return-void
 
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    nop
 
-    move-result-object v1
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->x()I
-
-    move-result v2
-
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    invoke-virtual {v0, p1, v1, v2}, Landroid/animation/ArgbEvaluator;->evaluate(FLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Integer;
-
-    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
-
-    move-result v0
-
-    iget-object v1, p0, Lcom/android/camera/fragment/beauty/u;->a:Lcom/android/camera/ui/ColorImageView;
-
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/ColorImageView;->setColorAndRefresh(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/u;->b:Landroid/widget/TextView;
-
-    const/high16 v1, -0x1000000
-
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTextColor(I)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/u;->c:Landroid/widget/ImageView;
-
-    check-cast p0, Lcom/android/camera/ui/ColorImageView;
-
-    invoke-virtual {p0, v1}, Lcom/android/camera/ui/ColorImageView;->setColorAndRefresh(I)V
-
-    return p1
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

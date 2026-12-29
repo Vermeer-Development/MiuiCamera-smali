@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Llj/b;
+.implements Lpj/b;
 
 
 # annotations
@@ -74,7 +74,7 @@
 
     move-result-object v2
 
-    sget v3, Lmj/a;->visual_check_textview_unchecked_text_color:I
+    sget v3, Lqj/a;->visual_check_textview_unchecked_text_color:I
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -96,7 +96,7 @@
 
     move-result-object v2
 
-    sget v3, Lmj/a;->visual_check_textview_checked_text_color:I
+    sget v3, Lqj/a;->visual_check_textview_checked_text_color:I
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -128,7 +128,7 @@
 
     iput-object v0, p0, Lmiuix/visual/check/VisualCheckedTextView;->e:Lmiuix/animation/property/ColorProperty;
 
-    const-string/jumbo v0, "text_color_checked"
+    const-string v0, "text_color_checked"
 
     filled-new-array {v0}, [Ljava/lang/String;
 
@@ -136,7 +136,7 @@
 
     invoke-static {v1}, Lmiuix/animation/Folme;->clean([Ljava/lang/Object;)V
 
-    const-string/jumbo v1, "text_color_unchecked"
+    const-string v1, "text_color_unchecked"
 
     filled-new-array {v1}, [Ljava/lang/String;
 
@@ -174,7 +174,7 @@
 
     iput-object v0, p0, Lmiuix/visual/check/VisualCheckedTextView;->d:Lmiuix/animation/IStateStyle;
 
-    sget-object p0, Lmj/c;->TextAppearance:[I
+    sget-object p0, Lqj/c;->TextAppearance:[I
 
     const/4 v0, 0x0
 
@@ -183,7 +183,7 @@
     move-result-object p0
 
     :try_start_0
-    sget p1, Lmj/c;->TextAppearance_android_textColor:I
+    sget p1, Lqj/c;->TextAppearance_android_textColor:I
 
     invoke-virtual {p0, p1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -241,14 +241,13 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget p1, p0, Lmiuix/visual/check/VisualCheckedTextView;->f:I
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setTextColor(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -299,7 +298,7 @@
 
     invoke-interface {p0, p1}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
@@ -327,6 +326,5 @@
     invoke-interface {p0, p1}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
 
     :cond_1
-    :goto_0
     return-void
 .end method

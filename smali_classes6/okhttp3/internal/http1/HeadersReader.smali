@@ -71,7 +71,7 @@
 .method public constructor <init>(Lokio/BufferedSource;)V
     .locals 2
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

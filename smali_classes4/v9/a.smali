@@ -3,295 +3,144 @@
 .source "SourceFile"
 
 
-# instance fields
-.field public a:Lg7/s;
-
-.field public b:LA5/a;
-
-.field public c:Z
+# static fields
+.field public static a:Lv9/b;
 
 
 # direct methods
-.method public constructor <init>(LA5/a;)V
+.method static constructor <clinit>()V
     .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lv9/a$a;
 
-    iput-object p1, p0, Lv9/a;->b:LA5/a;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    sget-object p1, Lq9/a;->a:LT6/t;
-
-    invoke-virtual {p1}, LT6/t;->k()Lg7/s;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lv9/a;->a:Lg7/s;
-
-    const-string p0, "type"
-
-    const-string v0, "client.perf.log.keep-alive"
-
-    invoke-virtual {p1, p0, v0}, Lg7/s;->F(Ljava/lang/String;Ljava/lang/String;)V
+    sput-object v0, Lv9/a;->a:Lv9/b;
 
     return-void
 .end method
 
+.method public static a(Ljava/lang/String;)Ljava/lang/String;
+    .locals 4
 
-# virtual methods
-.method public final a()V
-    .locals 3
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    const-string v0, "TrackData"
+    move-result-object v0
 
+    invoke-virtual {v0}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    move-result v1
+
+    const/16 v2, 0x40
+
+    if-le v1, v2, :cond_0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_0
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string v2, "finishTrack:mFinished="
+    const-string v2, "[AIVS "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-boolean v2, p0, Lv9/a;->c:Z
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/Thread;->getId()J
+
+    move-result-wide v2
+
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v2, "-"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, "] "
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p0
 
-    invoke-static {v0, v1}, Lu9/a;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    monitor-enter p0
-
-    :try_start_0
-    iget-boolean v0, p0, Lv9/a;->c:Z
-
-    if-nez v0, :cond_0
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, p0, Lv9/a;->c:Z
-
-    iget-object v0, p0, Lv9/a;->b:LA5/a;
-
-    invoke-virtual {v0, p0}, LA5/a;->b(Lv9/a;)V
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception v0
-
-    goto :goto_1
-
-    :cond_0
-    :goto_0
-    monitor-exit p0
-
-    return-void
-
-    :goto_1
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw v0
+    return-object p0
 .end method
 
-.method public final b(Ljava/lang/String;)J
+.method public static b(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    invoke-static {p0}, Lv9/a;->a(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    sget-object v0, Lv9/a;->a:Lv9/b;
+
+    invoke-interface {v0, p0, p1}, Lv9/b;->c(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static c(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    invoke-static {p0}, Lv9/a;->a(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    sget-object v0, Lv9/a;->a:Lv9/b;
+
+    invoke-interface {v0, p0, p1}, Lv9/b;->e(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static d(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    invoke-static {p0}, Lv9/a;->a(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    sget-object v0, Lv9/a;->a:Lv9/b;
+
+    invoke-interface {v0, p0, p1}, Lv9/b;->a(Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static e(Ljava/lang/Throwable;)Ljava/lang/String;
     .locals 2
 
-    monitor-enter p0
+    new-instance v0, Ljava/io/StringWriter;
 
-    :try_start_0
-    iget-object v0, p0, Lv9/a;->a:Lg7/s;
+    invoke-direct {v0}, Ljava/io/StringWriter;-><init>()V
 
-    const-string v1, "timestamps"
+    new-instance v1, Ljava/io/PrintWriter;
 
-    invoke-virtual {v0, v1}, Lg7/s;->A(Ljava/lang/String;)LT6/l;
+    invoke-direct {v1, v0}, Ljava/io/PrintWriter;-><init>(Ljava/io/Writer;)V
 
-    move-result-object v0
+    invoke-virtual {p0, v1}, Ljava/lang/Throwable;->printStackTrace(Ljava/io/PrintWriter;)V
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Ljava/io/StringWriter;->toString()Ljava/lang/String;
 
-    instance-of v0, v0, Lg7/s;
+    move-result-object p0
 
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lv9/a;->a:Lg7/s;
-
-    const-string v1, "timestamps"
-
-    invoke-virtual {v0, v1}, Lg7/s;->A(Ljava/lang/String;)LT6/l;
-
-    move-result-object v0
-
-    check-cast v0, Lg7/s;
-
-    invoke-virtual {v0, p1}, Lg7/s;->A(Ljava/lang/String;)LT6/l;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, LT6/l;->k()J
-
-    move-result-wide v0
-
-    monitor-exit p0
-
-    return-wide v0
-
-    :catchall_0
-    move-exception p1
-
-    goto :goto_0
-
-    :cond_0
-    monitor-exit p0
-
-    const-wide/16 p0, 0x0
-
-    return-wide p0
-
-    :goto_0
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p1
-.end method
-
-.method public final c(Ljava/lang/String;I)V
-    .locals 1
-
-    monitor-enter p0
-
-    :try_start_0
-    iget-object v0, p0, Lv9/a;->a:Lg7/s;
-
-    invoke-virtual {v0, p2, p1}, Lg7/s;->D(ILjava/lang/String;)V
-
-    monitor-exit p0
-
-    return-void
-
-    :catchall_0
-    move-exception p1
-
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p1
-.end method
-
-.method public final d(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 1
-
-    monitor-enter p0
-
-    :try_start_0
-    iget-object v0, p0, Lv9/a;->a:Lg7/s;
-
-    invoke-virtual {v0, p1, p2}, Lg7/s;->F(Ljava/lang/String;Ljava/lang/String;)V
-
-    monitor-exit p0
-
-    return-void
-
-    :catchall_0
-    move-exception p1
-
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p1
-.end method
-
-.method public final e(JLjava/lang/String;)V
-    .locals 3
-
-    monitor-enter p0
-
-    :try_start_0
-    iget-object v0, p0, Lv9/a;->a:Lg7/s;
-
-    const-string v1, "timestamps"
-
-    invoke-virtual {v0, v1}, Lg7/s;->A(Ljava/lang/String;)LT6/l;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    instance-of v0, v0, Lg7/s;
-
-    if-eqz v0, :cond_0
-
-    iget-object v0, p0, Lv9/a;->a:Lg7/s;
-
-    const-string v1, "timestamps"
-
-    invoke-virtual {v0, v1}, Lg7/s;->A(Ljava/lang/String;)LT6/l;
-
-    move-result-object v0
-
-    check-cast v0, Lg7/s;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p1
-
-    goto :goto_1
-
-    :cond_0
-    sget-object v0, Lq9/a;->a:LT6/t;
-
-    invoke-virtual {v0}, LT6/t;->k()Lg7/s;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lv9/a;->a:Lg7/s;
-
-    const-string v2, "timestamps"
-
-    invoke-virtual {v1, v2, v0}, Lg7/s;->I(Ljava/lang/String;LT6/l;)V
-
-    :goto_0
-    invoke-virtual {v0, p1, p2, p3}, Lg7/s;->E(JLjava/lang/String;)V
-
-    monitor-exit p0
-
-    return-void
-
-    :goto_1
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p1
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    monitor-enter p0
-
-    :try_start_0
-    iget-object v0, p0, Lv9/a;->b:LA5/a;
-
-    invoke-virtual {v0}, LA5/a;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    monitor-exit p0
-
-    return-object v0
-
-    :catchall_0
-    move-exception v0
-
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw v0
+    return-object p0
 .end method

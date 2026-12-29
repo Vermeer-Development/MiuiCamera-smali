@@ -16,23 +16,17 @@
 .field final zza:Z
 
 .field final zzb:Ljava/lang/String;
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
-.end field
 
 .field final zzc:Ljava/lang/Throwable;
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
-.end field
 
 .field final zzd:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/gms/common/zzx;
+    new-instance v0, Lcom/google/android/gms/common/zzx;
 
     const/4 v4, 0x0
 
@@ -44,25 +38,15 @@
 
     const/4 v3, 0x1
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/common/zzx;-><init>(ZIILjava/lang/String;Ljava/lang/Throwable;)V
 
-    sput-object v6, Lcom/google/android/gms/common/zzx;->zze:Lcom/google/android/gms/common/zzx;
+    sput-object v0, Lcom/google/android/gms/common/zzx;->zze:Lcom/google/android/gms/common/zzx;
 
     return-void
 .end method
 
 .method private constructor <init>(ZIILjava/lang/String;Ljava/lang/Throwable;)V
     .locals 0
-    .param p4    # Ljava/lang/String;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
-    .param p5    # Ljava/lang/Throwable;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -108,13 +92,13 @@
 .end method
 
 .method public static zzc(Ljava/lang/String;)Lcom/google/android/gms/common/zzx;
-    .locals 7
+    .locals 6
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
 
-    new-instance v6, Lcom/google/android/gms/common/zzx;
+    new-instance v0, Lcom/google/android/gms/common/zzx;
 
     const/4 v3, 0x5
 
@@ -124,17 +108,15 @@
 
     const/4 v2, 0x1
 
-    move-object v0, v6
-
     move-object v4, p0
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/common/zzx;-><init>(ZIILjava/lang/String;Ljava/lang/Throwable;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static zzd(Ljava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/gms/common/zzx;
-    .locals 7
+    .locals 6
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -144,7 +126,7 @@
         .end annotation
     .end param
 
-    new-instance v6, Lcom/google/android/gms/common/zzx;
+    new-instance v0, Lcom/google/android/gms/common/zzx;
 
     const/4 v2, 0x1
 
@@ -152,21 +134,19 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v6
-
     move-object v4, p0
 
     move-object v5, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/common/zzx;-><init>(ZIILjava/lang/String;Ljava/lang/Throwable;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static zzf(I)Lcom/google/android/gms/common/zzx;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/gms/common/zzx;
+    new-instance v0, Lcom/google/android/gms/common/zzx;
 
     const/4 v4, 0x0
 
@@ -176,31 +156,23 @@
 
     const/4 v3, 0x1
 
-    move-object v0, v6
-
     move v2, p0
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/common/zzx;-><init>(ZIILjava/lang/String;Ljava/lang/Throwable;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static zzg(IILjava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/gms/common/zzx;
-    .locals 7
+    .locals 6
     .param p2    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
-    .param p3    # Ljava/lang/Throwable;
-        .annotation runtime Ljavax/annotation/Nullable;
-        .end annotation
-    .end param
 
-    new-instance v6, Lcom/google/android/gms/common/zzx;
+    new-instance v0, Lcom/google/android/gms/common/zzx;
 
     const/4 v1, 0x0
-
-    move-object v0, v6
 
     move v2, p0
 
@@ -212,15 +184,13 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/gms/common/zzx;-><init>(ZIILjava/lang/String;Ljava/lang/Throwable;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 
 # virtual methods
 .method public zza()Ljava/lang/String;
     .locals 0
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
 
     iget-object p0, p0, Lcom/google/android/gms/common/zzx;->zzb:Ljava/lang/String;
 

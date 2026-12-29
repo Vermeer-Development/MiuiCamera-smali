@@ -170,7 +170,7 @@
     :cond_0
     const-string v1, "_VERTICAL"
 
-    invoke-static {v0, v1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -180,14 +180,14 @@
     :goto_0
     const-string v1, "_HORIZONTAL"
 
-    invoke-static {v0, v1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
     :goto_1
     const-string v1, ":"
 
-    invoke-static {v0, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -213,7 +213,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x1
@@ -246,6 +246,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 
@@ -357,7 +358,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_1
     const/4 p1, 0x1
@@ -419,21 +420,21 @@
     goto :goto_0
 
     :cond_5
-    if-eqz v1, :cond_8
+    if-eqz v1, :cond_7
 
-    if-ne v2, p1, :cond_8
+    if-ne v2, p1, :cond_7
 
     iget-boolean p1, v1, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->resolved:Z
 
-    if-eqz p1, :cond_8
+    if-eqz p1, :cond_7
 
     iget-object p1, p0, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->marginDependency:Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;
 
-    if-eqz p1, :cond_7
+    if-eqz p1, :cond_6
 
     iget-boolean v0, p1, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->resolved:Z
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_8
 
     iget v0, p0, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->marginFactor:I
 
@@ -443,13 +444,7 @@
 
     iput v0, p0, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->margin:I
 
-    goto :goto_1
-
     :cond_6
-    return-void
-
-    :cond_7
-    :goto_1
     iget p1, v1, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->value:I
 
     iget v0, p0, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->margin:I
@@ -458,13 +453,14 @@
 
     invoke-virtual {p0, p1}, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->resolve(I)V
 
-    :cond_8
+    :cond_7
     iget-object p1, p0, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->updateDelegate:Landroidx/constraintlayout/core/widgets/analyzer/Dependency;
 
-    if-eqz p1, :cond_9
+    if-eqz p1, :cond_8
 
     invoke-interface {p1, p0}, Landroidx/constraintlayout/core/widgets/analyzer/Dependency;->update(Landroidx/constraintlayout/core/widgets/analyzer/Dependency;)V
 
-    :cond_9
+    :cond_8
+    :goto_1
     return-void
 .end method

@@ -112,9 +112,9 @@
 
     move v10, v3
 
-    new-instance v0, Ljava/util/concurrent/CountDownLatch;
+    new-instance v11, Ljava/util/concurrent/CountDownLatch;
 
-    invoke-direct {v0, v1}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
+    invoke-direct {v11, v1}, Ljava/util/concurrent/CountDownLatch;-><init>(I)V
 
     iget-object v7, p0, Lcom/google/android/gms/common/images/zaa;->zaa:Lcom/google/android/gms/common/images/ImageManager;
 
@@ -122,20 +122,16 @@
 
     invoke-static {v7}, Lcom/google/android/gms/common/images/ImageManager;->zab(Lcom/google/android/gms/common/images/ImageManager;)Landroid/os/Handler;
 
-    move-result-object v1
+    move-result-object v0
 
-    new-instance v2, Lcom/google/android/gms/common/images/zac;
-
-    move-object v6, v2
-
-    move-object v11, v0
+    new-instance v6, Lcom/google/android/gms/common/images/zac;
 
     invoke-direct/range {v6 .. v11}, Lcom/google/android/gms/common/images/zac;-><init>(Lcom/google/android/gms/common/images/ImageManager;Landroid/net/Uri;Landroid/graphics/Bitmap;ZLjava/util/concurrent/CountDownLatch;)V
 
-    invoke-virtual {v1, v2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v6}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :try_start_2
-    invoke-virtual {v0}, Ljava/util/concurrent/CountDownLatch;->await()V
+    invoke-virtual {v11}, Ljava/util/concurrent/CountDownLatch;->await()V
     :try_end_2
     .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_2
 

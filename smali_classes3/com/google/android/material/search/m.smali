@@ -7,16 +7,28 @@
 
 
 # instance fields
-.field public final synthetic a:Landroidx/appcompat/graphics/drawable/DrawerArrowDrawable;
+.field public final synthetic a:Lcom/google/android/material/search/SearchViewAnimationHelper;
+
+.field public final synthetic b:F
+
+.field public final synthetic c:F
+
+.field public final synthetic d:Landroid/graphics/Rect;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/appcompat/graphics/drawable/DrawerArrowDrawable;)V
+.method public synthetic constructor <init>(Lcom/google/android/material/search/SearchViewAnimationHelper;FFLandroid/graphics/Rect;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/android/material/search/m;->a:Landroidx/appcompat/graphics/drawable/DrawerArrowDrawable;
+    iput-object p1, p0, Lcom/google/android/material/search/m;->a:Lcom/google/android/material/search/SearchViewAnimationHelper;
+
+    iput p2, p0, Lcom/google/android/material/search/m;->b:F
+
+    iput p3, p0, Lcom/google/android/material/search/m;->c:F
+
+    iput-object p4, p0, Lcom/google/android/material/search/m;->d:Landroid/graphics/Rect;
 
     return-void
 .end method
@@ -24,11 +36,17 @@
 
 # virtual methods
 .method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 0
+    .locals 3
 
-    iget-object p0, p0, Lcom/google/android/material/search/m;->a:Landroidx/appcompat/graphics/drawable/DrawerArrowDrawable;
+    iget-object v0, p0, Lcom/google/android/material/search/m;->d:Landroid/graphics/Rect;
 
-    invoke-static {p0, p1}, Lcom/google/android/material/search/SearchViewAnimationHelper;->c(Landroidx/appcompat/graphics/drawable/DrawerArrowDrawable;Landroid/animation/ValueAnimator;)V
+    iget-object v1, p0, Lcom/google/android/material/search/m;->a:Lcom/google/android/material/search/SearchViewAnimationHelper;
+
+    iget v2, p0, Lcom/google/android/material/search/m;->b:F
+
+    iget p0, p0, Lcom/google/android/material/search/m;->c:F
+
+    invoke-static {v1, v2, p0, v0, p1}, Lcom/google/android/material/search/SearchViewAnimationHelper;->b(Lcom/google/android/material/search/SearchViewAnimationHelper;FFLandroid/graphics/Rect;Landroid/animation/ValueAnimator;)V
 
     return-void
 .end method

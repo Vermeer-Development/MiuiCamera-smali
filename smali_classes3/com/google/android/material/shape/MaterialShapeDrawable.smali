@@ -620,7 +620,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     :goto_0
@@ -628,7 +628,6 @@
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -904,13 +903,12 @@
     .line 4
     invoke-virtual {p1, p5, p3, p3, p2}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
 
-    goto :goto_0
+    return-void
 
     .line 5
     :cond_0
     invoke-virtual {p1, p3, p2}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -976,30 +974,29 @@
 
     const/4 v2, 0x1
 
-    if-eq v1, v2, :cond_0
+    if-eq v1, v2, :cond_1
 
     iget v0, v0, Lcom/google/android/material/shape/MaterialShapeDrawable$MaterialShapeDrawableState;->shadowCompatRadius:I
 
-    if-lez v0, :cond_0
+    if-lez v0, :cond_1
 
     const/4 v0, 0x2
 
-    if-eq v1, v0, :cond_1
+    if-eq v1, v0, :cond_0
 
     invoke-virtual {p0}, Lcom/google/android/material/shape/MaterialShapeDrawable;->requiresCompatShadow()Z
 
     move-result p0
 
-    if-eqz p0, :cond_0
-
-    goto :goto_0
+    if-eqz p0, :cond_1
 
     :cond_0
-    const/4 v2, 0x0
+    return v2
 
     :cond_1
-    :goto_0
-    return v2
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method private hasFill()Z
@@ -1022,13 +1019,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1062,12 +1058,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1168,7 +1163,7 @@
 
     const/4 v4, 0x2
 
-    invoke-static {v3, v4, v2, v0}, LA/y3;->b(IIII)I
+    invoke-static {v3, v4, v2, v0}, LC/s2;->c(IIII)I
 
     move-result v2
 
@@ -1184,7 +1179,7 @@
 
     iget v5, v5, Lcom/google/android/material/shape/MaterialShapeDrawable$MaterialShapeDrawableState;->shadowCompatRadius:I
 
-    invoke-static {v5, v4, v3, v1}, LA/y3;->b(IIII)I
+    invoke-static {v5, v4, v3, v1}, LC/s2;->c(IIII)I
 
     move-result v3
 
@@ -1361,13 +1356,10 @@
 
     invoke-virtual {p0, p1}, Landroid/graphics/Paint;->setColor(I)V
 
-    goto :goto_1
+    return v1
 
     :cond_1
-    move v1, v0
-
-    :goto_1
-    return v1
+    return v0
 .end method
 
 .method private updateTintFilter()Z
@@ -1449,7 +1441,7 @@
     goto :goto_0
 
     :cond_1
-    move v5, v6
+    return v6
 
     :cond_2
     :goto_0
@@ -1524,15 +1516,13 @@
 
     iget-object v1, p0, Lcom/google/android/material/shape/MaterialShapeDrawable;->drawableState:Lcom/google/android/material/shape/MaterialShapeDrawable$MaterialShapeDrawableState;
 
-    iget-object v2, v1, Lcom/google/android/material/shape/MaterialShapeDrawable$MaterialShapeDrawableState;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
+    move-object v2, v1
 
-    iget v3, v1, Lcom/google/android/material/shape/MaterialShapeDrawable$MaterialShapeDrawableState;->interpolation:F
+    iget-object v1, v2, Lcom/google/android/material/shape/MaterialShapeDrawable$MaterialShapeDrawableState;->shapeAppearanceModel:Lcom/google/android/material/shape/ShapeAppearanceModel;
+
+    iget v2, v2, Lcom/google/android/material/shape/MaterialShapeDrawable$MaterialShapeDrawableState;->interpolation:F
 
     iget-object v4, p0, Lcom/google/android/material/shape/MaterialShapeDrawable;->pathShadowListener:Lcom/google/android/material/shape/ShapeAppearancePathProvider$PathListener;
-
-    move-object v1, v2
-
-    move v2, v3
 
     move-object v3, p1
 
@@ -1576,7 +1566,9 @@
 
     invoke-virtual {p0, p1, v1}, Lcom/google/android/material/elevation/ElevationOverlayProvider;->compositeOverlayIfNeeded(IF)I
 
-    move-result p1
+    move-result p0
+
+    return p0
 
     :cond_0
     return p1
@@ -2189,12 +2181,11 @@
 
     check-cast p0, Lcom/google/android/material/shape/ShapePathModel;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2399,12 +2390,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2419,12 +2409,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2485,13 +2474,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2560,13 +2548,12 @@
     :cond_3
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_4
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 

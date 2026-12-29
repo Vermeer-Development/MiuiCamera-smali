@@ -146,18 +146,13 @@
     :try_end_0
     .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
 
+    :cond_1
+    :goto_0
     return-void
 
     :catch_0
     move-exception p0
 
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    return-void
-
-    :goto_1
     const-string v0, "GooglePlayServicesUtil"
 
     const-string v1, "Suppressing Security Exception %s in cancelAvailabilityErrorNotifications."
@@ -934,7 +929,7 @@
     const-string v3, " but found "
 
     .line 32
-    invoke-static {v1, v5, v2, p1, v3}, LA/N;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v5, v2, p1, v3}, LB2/m;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -1159,7 +1154,7 @@
 
     const-string/jumbo v0, "true"
 
-    const-string/jumbo v1, "restricted_profile"
+    const-string v1, "restricted_profile"
 
     invoke-virtual {p0, v1}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 

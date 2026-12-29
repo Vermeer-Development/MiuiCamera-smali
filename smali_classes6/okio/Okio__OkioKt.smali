@@ -26,7 +26,7 @@
         "Lkotlin/Function1;",
         "block",
         "use",
-        "(Ljava/io/Closeable;Lzf/l;)Ljava/lang/Object;",
+        "(Ljava/io/Closeable;LCf/l;)Ljava/lang/Object;",
         "okio"
     }
     k = 0x5
@@ -81,7 +81,7 @@
     return-object v0
 .end method
 
-.method public static final use(Ljava/io/Closeable;Lzf/l;)Ljava/lang/Object;
+.method public static final use(Ljava/io/Closeable;LCf/l;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -90,7 +90,7 @@
             "R:",
             "Ljava/lang/Object;",
             ">(TT;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TT;+TR;>;)TR;"
         }
     .end annotation
@@ -102,7 +102,7 @@
     const/4 v0, 0x0
 
     :try_start_0
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
     :try_end_0
@@ -137,7 +137,7 @@
     :catchall_2
     move-exception p0
 
-    invoke-static {p1, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     :cond_0
     :goto_0

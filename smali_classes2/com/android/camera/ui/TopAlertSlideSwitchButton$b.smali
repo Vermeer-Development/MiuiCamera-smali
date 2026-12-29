@@ -56,44 +56,42 @@
 
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 3
-
-    const/4 v0, 0x0
+    .locals 2
 
     if-nez p1, :cond_0
 
-    return v0
+    goto :goto_0
 
     :cond_0
     check-cast p1, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;
 
-    iget v1, p1, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->a:I
+    iget v0, p1, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->a:I
 
-    iget v2, p0, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->a:I
+    iget v1, p0, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->a:I
 
-    if-ne v1, v2, :cond_1
+    if-ne v0, v1, :cond_1
 
-    iget-object v1, p1, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->b:Ljava/lang/String;
+    iget-object v0, p1, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->b:Ljava/lang/String;
 
-    iget-object v2, p0, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->b:Ljava/lang/String;
+    iget-object v1, p0, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->b:Ljava/lang/String;
 
-    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_1
+    if-eqz v0, :cond_1
 
-    iget v1, p1, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->c:I
+    iget v0, p1, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->c:I
 
-    iget v2, p0, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->c:I
+    iget v1, p0, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->c:I
 
-    if-ne v1, v2, :cond_1
+    if-ne v0, v1, :cond_1
 
-    iget v1, p1, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->e:I
+    iget v0, p1, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->e:I
 
-    iget v2, p0, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->e:I
+    iget v1, p0, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->e:I
 
-    if-ne v1, v2, :cond_1
+    if-ne v0, v1, :cond_1
 
     iget-boolean p1, p1, Lcom/android/camera/ui/TopAlertSlideSwitchButton$b;->g:Z
 
@@ -106,5 +104,8 @@
     return p0
 
     :cond_1
-    return v0
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
 .end method

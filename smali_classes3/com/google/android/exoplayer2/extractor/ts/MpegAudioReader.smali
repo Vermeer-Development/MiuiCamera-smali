@@ -205,11 +205,6 @@
 
 .method private readFrameRemainder(Lcom/google/android/exoplayer2/util/ParsableByteArray;)V
     .locals 7
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output"
-        }
-    .end annotation
 
     invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
 
@@ -280,11 +275,6 @@
 
 .method private readHeaderRemainder(Lcom/google/android/exoplayer2/util/ParsableByteArray;)V
     .locals 7
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output"
-        }
-    .end annotation
 
     invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
 

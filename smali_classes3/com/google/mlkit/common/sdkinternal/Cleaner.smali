@@ -86,7 +86,7 @@
 
 # virtual methods
 .method public register(Ljava/lang/Object;Ljava/lang/Runnable;)Lcom/google/mlkit/common/sdkinternal/Cleaner$Cleanable;
-    .locals 7
+    .locals 6
     .param p1    # Ljava/lang/Object;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -105,11 +105,9 @@
 
     iget-object v3, p0, Lcom/google/mlkit/common/sdkinternal/Cleaner;->zzb:Ljava/util/Set;
 
-    new-instance v6, Lcom/google/mlkit/common/sdkinternal/zzd;
+    new-instance v0, Lcom/google/mlkit/common/sdkinternal/zzd;
 
     const/4 v5, 0x0
-
-    move-object v0, v6
 
     move-object v1, p1
 
@@ -119,7 +117,7 @@
 
     iget-object p0, p0, Lcom/google/mlkit/common/sdkinternal/Cleaner;->zzb:Ljava/util/Set;
 
-    invoke-interface {p0, v6}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
+    invoke-interface {p0, v0}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
 
-    return-object v6
+    return-object v0
 .end method

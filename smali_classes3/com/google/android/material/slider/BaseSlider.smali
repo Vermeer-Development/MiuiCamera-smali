@@ -521,9 +521,7 @@
     iput-object v1, p0, Lcom/google/android/material/slider/BaseSlider;->defaultThumbDrawable:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
     .line 21
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v2
+    sget-object v2, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     iput-object v2, p0, Lcom/google/android/material/slider/BaseSlider;->customThumbDrawablesForValues:Ljava/util/List;
 
@@ -777,7 +775,7 @@
 
     invoke-virtual {p1, v2, v2, v0, p0}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget v3, p0, Lcom/google/android/material/slider/BaseSlider;->thumbWidth:I
@@ -812,7 +810,6 @@
 
     invoke-virtual {p1, v2, v2, v0, p0}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1354,7 +1351,7 @@
 
     iget p0, p0, Lcom/google/android/material/slider/BaseSlider;->valueTo:F
 
-    invoke-static {v0, p0, p1, v0}, LA/y3;->a(FFFF)F
+    invoke-static {v0, p0, p1, v0}, LA2/l;->c(FFFF)F
 
     move-result p0
 
@@ -1512,7 +1509,7 @@
 
     move-result p2
 
-    if-eqz p2, :cond_9
+    if-eqz p2, :cond_a
 
     sget-object p2, Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;->NONE:Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;
 
@@ -1545,7 +1542,7 @@
 
     move-result v0
 
-    if-ge v2, v0, :cond_a
+    if-ge v2, v0, :cond_9
 
     iget-object v0, p0, Lcom/google/android/material/slider/BaseSlider;->values:Ljava/util/ArrayList;
 
@@ -1717,6 +1714,9 @@
     goto/16 :goto_0
 
     :cond_9
+    return-void
+
+    :cond_a
     iget-object p2, p0, Lcom/google/android/material/slider/BaseSlider;->activeTrackPaint:Landroid/graphics/Paint;
 
     sget-object v0, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
@@ -1729,239 +1729,243 @@
 
     invoke-virtual {p2, v0}, Landroid/graphics/Paint;->setStrokeCap(Landroid/graphics/Paint$Cap;)V
 
-    int-to-float v9, p3
+    int-to-float v7, p3
 
     iget-object v10, p0, Lcom/google/android/material/slider/BaseSlider;->activeTrackPaint:Landroid/graphics/Paint;
 
-    move-object v5, p1
+    move v9, v7
 
-    move v7, v9
+    move-object v5, p1
 
     invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    :cond_a
     return-void
 .end method
 
 .method private drawInactiveTrack(Landroid/graphics/Canvas;II)V
-    .locals 11
+    .locals 13
     .param p1    # Landroid/graphics/Canvas;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
 
+    move/from16 v7, p3
+
     invoke-direct {p0}, Lcom/google/android/material/slider/BaseSlider;->getActiveRange()[F
 
-    move-result-object v0
+    move-result-object v8
 
-    iget v1, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
+    iget v3, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
 
-    int-to-float v2, v1
+    int-to-float v4, v3
 
-    const/4 v3, 0x1
+    const/4 v5, 0x1
 
-    aget v3, v0, v3
+    aget v5, v8, v5
 
-    int-to-float v4, p2
+    int-to-float v9, p2
 
-    mul-float/2addr v3, v4
+    mul-float/2addr v5, v9
 
-    add-float v6, v3, v2
+    add-float/2addr v5, v4
 
-    add-int/2addr v1, p2
-
-    int-to-float v1, v1
-
-    cmpg-float v1, v6, v1
-
-    const/high16 v2, 0x40000000    # 2.0f
-
-    if-gez v1, :cond_1
-
-    invoke-direct {p0}, Lcom/google/android/material/slider/BaseSlider;->hasGapBetweenThumbAndTrack()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    iget-object v1, p0, Lcom/google/android/material/slider/BaseSlider;->trackRect:Landroid/graphics/RectF;
-
-    iget v3, p0, Lcom/google/android/material/slider/BaseSlider;->thumbTrackGapSize:I
+    add-int/2addr v3, p2
 
     int-to-float v3, v3
 
-    add-float/2addr v6, v3
+    cmpg-float v3, v5, v3
 
-    int-to-float v3, p3
+    const/high16 v10, 0x40000000    # 2.0f
 
-    iget v5, p0, Lcom/google/android/material/slider/BaseSlider;->trackHeight:I
-
-    int-to-float v7, v5
-
-    div-float/2addr v7, v2
-
-    sub-float v7, v3, v7
-
-    iget v8, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
-
-    add-int/2addr v8, p2
-
-    int-to-float p2, v8
-
-    int-to-float v8, v5
-
-    div-float/2addr v8, v2
-
-    add-float/2addr v8, p2
-
-    int-to-float p2, v5
-
-    div-float/2addr p2, v2
-
-    add-float/2addr p2, v3
-
-    invoke-virtual {v1, v6, v7, v8, p2}, Landroid/graphics/RectF;->set(FFFF)V
-
-    iget-object p2, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
-
-    iget-object v1, p0, Lcom/google/android/material/slider/BaseSlider;->trackRect:Landroid/graphics/RectF;
-
-    sget-object v3, Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;->RIGHT:Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;
-
-    invoke-direct {p0, p1, p2, v1, v3}, Lcom/google/android/material/slider/BaseSlider;->updateTrack(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/RectF;Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;)V
-
-    goto :goto_0
-
-    :cond_0
-    iget-object v1, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
-
-    sget-object v3, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
-
-    invoke-virtual {v1, v3}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
-
-    iget-object v1, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
-
-    sget-object v3, Landroid/graphics/Paint$Cap;->ROUND:Landroid/graphics/Paint$Cap;
-
-    invoke-virtual {v1, v3}, Landroid/graphics/Paint;->setStrokeCap(Landroid/graphics/Paint$Cap;)V
-
-    int-to-float v9, p3
-
-    iget v1, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
-
-    add-int/2addr v1, p2
-
-    int-to-float v8, v1
-
-    iget-object v10, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
-
-    move-object v5, p1
-
-    move v7, v9
-
-    invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    :cond_1
-    :goto_0
-    iget p2, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
-
-    int-to-float v1, p2
-
-    const/4 v3, 0x0
-
-    aget v0, v0, v3
-
-    mul-float/2addr v0, v4
-
-    add-float v6, v0, v1
-
-    int-to-float p2, p2
-
-    cmpl-float p2, v6, p2
-
-    if-lez p2, :cond_3
+    if-gez v3, :cond_1
 
     invoke-direct {p0}, Lcom/google/android/material/slider/BaseSlider;->hasGapBetweenThumbAndTrack()Z
 
-    move-result p2
+    move-result v3
 
-    if-eqz p2, :cond_2
+    if-eqz v3, :cond_0
 
-    iget-object p2, p0, Lcom/google/android/material/slider/BaseSlider;->trackRect:Landroid/graphics/RectF;
-
-    iget v0, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
-
-    int-to-float v0, v0
-
-    iget v1, p0, Lcom/google/android/material/slider/BaseSlider;->trackHeight:I
-
-    int-to-float v3, v1
-
-    div-float/2addr v3, v2
-
-    sub-float/2addr v0, v3
-
-    int-to-float p3, p3
-
-    int-to-float v3, v1
-
-    div-float/2addr v3, v2
-
-    sub-float v3, p3, v3
+    iget-object v3, p0, Lcom/google/android/material/slider/BaseSlider;->trackRect:Landroid/graphics/RectF;
 
     iget v4, p0, Lcom/google/android/material/slider/BaseSlider;->thumbTrackGapSize:I
 
     int-to-float v4, v4
 
-    sub-float/2addr v6, v4
+    add-float/2addr v5, v4
 
-    int-to-float v1, v1
+    int-to-float v4, v7
 
-    div-float/2addr v1, v2
+    iget v6, p0, Lcom/google/android/material/slider/BaseSlider;->trackHeight:I
 
-    add-float/2addr v1, p3
+    int-to-float v11, v6
 
-    invoke-virtual {p2, v0, v3, v6, v1}, Landroid/graphics/RectF;->set(FFFF)V
+    div-float/2addr v11, v10
 
-    iget-object p2, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
+    sub-float v11, v4, v11
 
-    iget-object p3, p0, Lcom/google/android/material/slider/BaseSlider;->trackRect:Landroid/graphics/RectF;
+    iget v12, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
 
-    sget-object v0, Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;->LEFT:Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;
+    add-int/2addr v12, p2
 
-    invoke-direct {p0, p1, p2, p3, v0}, Lcom/google/android/material/slider/BaseSlider;->updateTrack(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/RectF;Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;)V
+    int-to-float v2, v12
 
-    goto :goto_1
+    int-to-float v12, v6
+
+    div-float/2addr v12, v10
+
+    add-float/2addr v12, v2
+
+    int-to-float v2, v6
+
+    div-float/2addr v2, v10
+
+    add-float/2addr v2, v4
+
+    invoke-virtual {v3, v5, v11, v12, v2}, Landroid/graphics/RectF;->set(FFFF)V
+
+    iget-object v2, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
+
+    iget-object v3, p0, Lcom/google/android/material/slider/BaseSlider;->trackRect:Landroid/graphics/RectF;
+
+    sget-object v4, Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;->RIGHT:Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;
+
+    invoke-direct {p0, p1, v2, v3, v4}, Lcom/google/android/material/slider/BaseSlider;->updateTrack(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/RectF;Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;)V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v3, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
+
+    sget-object v4, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
+
+    invoke-virtual {v3, v4}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+
+    iget-object v3, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
+
+    sget-object v4, Landroid/graphics/Paint$Cap;->ROUND:Landroid/graphics/Paint$Cap;
+
+    invoke-virtual {v3, v4}, Landroid/graphics/Paint;->setStrokeCap(Landroid/graphics/Paint$Cap;)V
+
+    int-to-float v3, v7
+
+    iget v4, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
+
+    add-int/2addr v4, p2
+
+    int-to-float v4, v4
+
+    iget-object v6, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
+
+    move v2, v5
+
+    move v5, v3
+
+    move-object v1, p1
+
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    :cond_1
+    :goto_0
+    iget v2, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
+
+    int-to-float v3, v2
+
+    const/4 v4, 0x0
+
+    aget v4, v8, v4
+
+    mul-float/2addr v4, v9
+
+    add-float/2addr v3, v4
+
+    int-to-float v2, v2
+
+    cmpl-float v2, v3, v2
+
+    if-lez v2, :cond_3
+
+    invoke-direct {p0}, Lcom/google/android/material/slider/BaseSlider;->hasGapBetweenThumbAndTrack()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    iget-object v2, p0, Lcom/google/android/material/slider/BaseSlider;->trackRect:Landroid/graphics/RectF;
+
+    iget v4, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
+
+    int-to-float v4, v4
+
+    iget v5, p0, Lcom/google/android/material/slider/BaseSlider;->trackHeight:I
+
+    int-to-float v6, v5
+
+    div-float/2addr v6, v10
+
+    sub-float/2addr v4, v6
+
+    int-to-float v6, v7
+
+    int-to-float v7, v5
+
+    div-float/2addr v7, v10
+
+    sub-float v7, v6, v7
+
+    iget v8, p0, Lcom/google/android/material/slider/BaseSlider;->thumbTrackGapSize:I
+
+    int-to-float v8, v8
+
+    sub-float/2addr v3, v8
+
+    int-to-float v5, v5
+
+    div-float/2addr v5, v10
+
+    add-float/2addr v5, v6
+
+    invoke-virtual {v2, v4, v7, v3, v5}, Landroid/graphics/RectF;->set(FFFF)V
+
+    iget-object v2, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
+
+    iget-object v3, p0, Lcom/google/android/material/slider/BaseSlider;->trackRect:Landroid/graphics/RectF;
+
+    sget-object v4, Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;->LEFT:Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;
+
+    invoke-direct {p0, p1, v2, v3, v4}, Lcom/google/android/material/slider/BaseSlider;->updateTrack(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/RectF;Lcom/google/android/material/slider/BaseSlider$FullCornerDirection;)V
+
+    return-void
 
     :cond_2
-    iget-object p2, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
+    iget-object v2, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
 
-    sget-object v0, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
+    sget-object v4, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
-    invoke-virtual {p2, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    invoke-virtual {v2, v4}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    iget-object p2, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
+    iget-object v2, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
 
-    sget-object v0, Landroid/graphics/Paint$Cap;->ROUND:Landroid/graphics/Paint$Cap;
+    sget-object v4, Landroid/graphics/Paint$Cap;->ROUND:Landroid/graphics/Paint$Cap;
 
-    invoke-virtual {p2, v0}, Landroid/graphics/Paint;->setStrokeCap(Landroid/graphics/Paint$Cap;)V
+    invoke-virtual {v2, v4}, Landroid/graphics/Paint;->setStrokeCap(Landroid/graphics/Paint$Cap;)V
 
-    iget p2, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
+    iget v2, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
 
-    int-to-float v4, p2
+    int-to-float v2, v2
 
-    int-to-float v7, p3
+    int-to-float v4, v7
 
-    iget-object v8, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
+    iget-object v5, p0, Lcom/google/android/material/slider/BaseSlider;->inactiveTrackPaint:Landroid/graphics/Paint;
 
-    move-object v3, p1
+    move v1, v2
 
-    move v5, v7
+    move v2, v4
 
-    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    move-object v0, p1
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
@@ -2082,24 +2086,6 @@
     goto :goto_1
 
     :cond_0
-    iget-object v1, p0, Lcom/google/android/material/slider/BaseSlider;->customThumbDrawablesForValues:Ljava/util/List;
-
-    invoke-interface {v1}, Ljava/util/List;->size()I
-
-    move-result v1
-
-    if-ge v0, v1, :cond_1
-
-    iget-object v1, p0, Lcom/google/android/material/slider/BaseSlider;->customThumbDrawablesForValues:Ljava/util/List;
-
-    invoke-interface {v1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v1
-
-    move-object v7, v1
-
-    check-cast v7, Landroid/graphics/drawable/Drawable;
-
     move-object v2, p0
 
     move-object v3, p1
@@ -2107,59 +2093,77 @@
     move v4, p2
 
     move v5, p3
+
+    iget-object p0, v2, Lcom/google/android/material/slider/BaseSlider;->customThumbDrawablesForValues:Ljava/util/List;
+
+    invoke-interface {p0}, Ljava/util/List;->size()I
+
+    move-result p0
+
+    if-ge v0, p0, :cond_1
+
+    iget-object p0, v2, Lcom/google/android/material/slider/BaseSlider;->customThumbDrawablesForValues:Ljava/util/List;
+
+    invoke-interface {p0, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    move-object v7, p0
+
+    check-cast v7, Landroid/graphics/drawable/Drawable;
 
     invoke-direct/range {v2 .. v7}, Lcom/google/android/material/slider/BaseSlider;->drawThumbDrawable(Landroid/graphics/Canvas;IIFLandroid/graphics/drawable/Drawable;)V
 
     goto :goto_1
 
     :cond_1
-    invoke-virtual {p0}, Landroid/view/View;->isEnabled()Z
+    invoke-virtual {v2}, Landroid/view/View;->isEnabled()Z
 
-    move-result v1
+    move-result p0
 
-    if-nez v1, :cond_2
+    if-nez p0, :cond_2
 
-    iget v1, p0, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
+    iget p0, v2, Lcom/google/android/material/slider/BaseSlider;->trackSidePadding:I
 
-    int-to-float v1, v1
+    int-to-float p0, p0
 
-    invoke-direct {p0, v6}, Lcom/google/android/material/slider/BaseSlider;->normalizeValue(F)F
+    invoke-direct {v2, v6}, Lcom/google/android/material/slider/BaseSlider;->normalizeValue(F)F
 
-    move-result v2
+    move-result p1
 
-    int-to-float v3, p2
+    int-to-float p2, v4
 
-    mul-float/2addr v2, v3
+    mul-float/2addr p1, p2
 
-    add-float/2addr v2, v1
+    add-float/2addr p1, p0
 
-    int-to-float v1, p3
+    int-to-float p0, v5
 
-    invoke-virtual {p0}, Lcom/google/android/material/slider/BaseSlider;->getThumbRadius()I
+    invoke-virtual {v2}, Lcom/google/android/material/slider/BaseSlider;->getThumbRadius()I
 
-    move-result v3
+    move-result p2
 
-    int-to-float v3, v3
+    int-to-float p2, p2
 
-    iget-object v4, p0, Lcom/google/android/material/slider/BaseSlider;->thumbPaint:Landroid/graphics/Paint;
+    iget-object p3, v2, Lcom/google/android/material/slider/BaseSlider;->thumbPaint:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, v2, v1, v3, v4}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    invoke-virtual {v3, p1, p0, p2, p3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
     :cond_2
-    iget-object v7, p0, Lcom/google/android/material/slider/BaseSlider;->defaultThumbDrawable:Lcom/google/android/material/shape/MaterialShapeDrawable;
-
-    move-object v2, p0
-
-    move-object v3, p1
-
-    move v4, p2
-
-    move v5, p3
+    iget-object v7, v2, Lcom/google/android/material/slider/BaseSlider;->defaultThumbDrawable:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
     invoke-direct/range {v2 .. v7}, Lcom/google/android/material/slider/BaseSlider;->drawThumbDrawable(Landroid/graphics/Canvas;IIFLandroid/graphics/drawable/Drawable;)V
 
     :goto_1
     add-int/lit8 v0, v0, 0x1
+
+    move-object p0, v2
+
+    move-object p1, v3
+
+    move p2, v4
+
+    move p3, v5
 
     goto :goto_0
 
@@ -2373,27 +2377,26 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, v2}, Lcom/google/android/material/slider/BaseSlider;->moveFocusInAbsoluteDirection(I)Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0, v1}, Lcom/google/android/material/slider/BaseSlider;->moveFocusInAbsoluteDirection(I)Z
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-direct {p0, v2}, Lcom/google/android/material/slider/BaseSlider;->moveFocus(I)Z
 
-    goto :goto_0
+    return-void
 
     :cond_3
     invoke-direct {p0, v1}, Lcom/google/android/material/slider/BaseSlider;->moveFocus(I)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -2467,7 +2470,7 @@
 
     const/4 v3, 0x1
 
-    invoke-static {v3, v2}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v3, v2}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -2510,7 +2513,7 @@
 
     aput v0, p0, v3
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     new-array p0, v4, [F
@@ -2519,7 +2522,6 @@
 
     aput v2, p0, v3
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2761,7 +2763,7 @@
 
     iget p0, p0, Lcom/google/android/material/slider/BaseSlider;->valueFrom:F
 
-    invoke-static {v1, p0, v0, p0}, LA/y3;->a(FFFF)F
+    invoke-static {v1, p0, v0, p0}, LA2/l;->c(FFFF)F
 
     move-result p0
 
@@ -2777,12 +2779,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2895,7 +2896,9 @@
 
     if-ne p0, v1, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0
@@ -2952,12 +2955,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2978,12 +2980,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3092,7 +3093,7 @@
 
     if-gtz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/material/slider/BaseSlider;->validateConfigurationIfDirty()V
@@ -3193,6 +3194,7 @@
     goto :goto_0
 
     :cond_3
+    :goto_1
     return-void
 .end method
 
@@ -3266,7 +3268,7 @@
 
     if-gtz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/material/slider/BaseSlider;->values:Ljava/util/ArrayList;
@@ -3281,7 +3283,7 @@
 
     iget-object v0, p0, Lcom/google/android/material/slider/BaseSlider;->values:Ljava/util/ArrayList;
 
-    invoke-static {v1, v0}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v1, v0}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -3347,6 +3349,7 @@
     invoke-virtual {p1, v0, p2, p0}, Landroid/graphics/Canvas;->drawPoint(FFLandroid/graphics/Paint;)V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
@@ -4021,101 +4024,101 @@
 
     invoke-static/range {v0 .. v5}, Lcom/google/android/material/internal/ThemeEnforcement;->obtainStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
-    move-result-object p2
+    move-result-object p1
 
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_labelStyle:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_labelStyle:I
 
-    sget v0, Lcom/google/android/material/R$style;->Widget_MaterialComponents_Tooltip:I
+    sget p3, Lcom/google/android/material/R$style;->Widget_MaterialComponents_Tooltip:I
 
-    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
-    move-result p3
+    move-result p2
 
-    iput p3, p0, Lcom/google/android/material/slider/BaseSlider;->labelStyle:I
+    iput p2, p0, Lcom/google/android/material/slider/BaseSlider;->labelStyle:I
 
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_android_valueFrom:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_android_valueFrom:I
 
-    const/4 v0, 0x0
+    const/4 p3, 0x0
 
-    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getFloat(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
-    move-result p3
+    move-result p2
 
-    iput p3, p0, Lcom/google/android/material/slider/BaseSlider;->valueFrom:F
+    iput p2, p0, Lcom/google/android/material/slider/BaseSlider;->valueFrom:F
 
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_android_valueTo:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_android_valueTo:I
 
     const/high16 v1, 0x3f800000    # 1.0f
 
-    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getFloat(IF)F
+    invoke-virtual {p1, p2, v1}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
-    move-result p3
+    move-result p2
 
-    iput p3, p0, Lcom/google/android/material/slider/BaseSlider;->valueTo:F
+    iput p2, p0, Lcom/google/android/material/slider/BaseSlider;->valueTo:F
 
-    iget p3, p0, Lcom/google/android/material/slider/BaseSlider;->valueFrom:F
+    iget p2, p0, Lcom/google/android/material/slider/BaseSlider;->valueFrom:F
 
-    invoke-static {p3}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    invoke-static {p2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    move-result-object p3
+    move-result-object p2
 
-    filled-new-array {p3}, [Ljava/lang/Float;
+    filled-new-array {p2}, [Ljava/lang/Float;
 
-    move-result-object p3
+    move-result-object p2
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/slider/BaseSlider;->setValues([Ljava/lang/Float;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setValues([Ljava/lang/Float;)V
 
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_android_stepSize:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_android_stepSize:I
 
-    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getFloat(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
-    move-result p3
+    move-result p2
 
-    iput p3, p0, Lcom/google/android/material/slider/BaseSlider;->stepSize:F
+    iput p2, p0, Lcom/google/android/material/slider/BaseSlider;->stepSize:F
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object p3
+    move-result-object p2
 
     const/16 v1, 0x30
 
-    invoke-static {p3, v1}, Lcom/google/android/material/internal/ViewUtils;->dpToPx(Landroid/content/Context;I)F
+    invoke-static {p2, v1}, Lcom/google/android/material/internal/ViewUtils;->dpToPx(Landroid/content/Context;I)F
 
-    move-result p3
+    move-result p2
 
-    float-to-double v1, p3
+    float-to-double v1, p2
 
     invoke-static {v1, v2}, Ljava/lang/Math;->ceil(D)D
 
     move-result-wide v1
 
-    double-to-float p3, v1
+    double-to-float p2, v1
 
     sget v1, Lcom/google/android/material/R$styleable;->Slider_minTouchTargetSize:I
 
-    invoke-virtual {p2, v1, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, v1, p2}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result p3
+    move-result p2
 
-    float-to-double v1, p3
+    float-to-double v1, p2
 
     invoke-static {v1, v2}, Ljava/lang/Math;->ceil(D)D
 
     move-result-wide v1
 
-    double-to-int p3, v1
+    double-to-int p2, v1
 
-    iput p3, p0, Lcom/google/android/material/slider/BaseSlider;->minTouchTargetSize:I
+    iput p2, p0, Lcom/google/android/material/slider/BaseSlider;->minTouchTargetSize:I
 
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_trackColor:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_trackColor:I
 
-    invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    move v2, p3
+    move v2, p2
 
     goto :goto_0
 
@@ -4128,10 +4131,10 @@
     goto :goto_1
 
     :cond_1
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_trackColorActive:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_trackColorActive:I
 
     :goto_1
-    invoke-static {p1, p2, v2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1, v2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object v1
 
@@ -4142,103 +4145,103 @@
     :cond_2
     sget v1, Lcom/google/android/material/R$color;->material_slider_inactive_track_color:I
 
-    invoke-static {p1, v1}, Landroidx/appcompat/content/res/AppCompatResources;->getColorStateList(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, v1}, Landroidx/appcompat/content/res/AppCompatResources;->getColorStateList(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
 
     move-result-object v1
 
     :goto_2
     invoke-virtual {p0, v1}, Lcom/google/android/material/slider/BaseSlider;->setTrackInactiveTintList(Landroid/content/res/ColorStateList;)V
 
-    invoke-static {p1, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1, p2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object p3
+    move-result-object p2
 
-    if-eqz p3, :cond_3
+    if-eqz p2, :cond_3
 
     goto :goto_3
 
     :cond_3
-    sget p3, Lcom/google/android/material/R$color;->material_slider_active_track_color:I
+    sget p2, Lcom/google/android/material/R$color;->material_slider_active_track_color:I
 
-    invoke-static {p1, p3}, Landroidx/appcompat/content/res/AppCompatResources;->getColorStateList(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2}, Landroidx/appcompat/content/res/AppCompatResources;->getColorStateList(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
 
-    move-result-object p3
+    move-result-object p2
 
     :goto_3
-    invoke-virtual {p0, p3}, Lcom/google/android/material/slider/BaseSlider;->setTrackActiveTintList(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setTrackActiveTintList(Landroid/content/res/ColorStateList;)V
 
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_thumbColor:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_thumbColor:I
 
-    invoke-static {p1, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1, p2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object p3
+    move-result-object p2
 
     iget-object v1, p0, Lcom/google/android/material/slider/BaseSlider;->defaultThumbDrawable:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
-    invoke-virtual {v1, p3}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setFillColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v1, p2}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setFillColor(Landroid/content/res/ColorStateList;)V
 
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_thumbStrokeColor:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_thumbStrokeColor:I
 
-    invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     move-result v1
 
     if-eqz v1, :cond_4
 
-    invoke-static {p1, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1, p2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object p3
+    move-result-object p2
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/slider/BaseSlider;->setThumbStrokeColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setThumbStrokeColor(Landroid/content/res/ColorStateList;)V
 
     :cond_4
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_thumbStrokeWidth:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_thumbStrokeWidth:I
 
-    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result p3
+    move-result p2
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/slider/BaseSlider;->setThumbStrokeWidth(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setThumbStrokeWidth(F)V
 
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_haloColor:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_haloColor:I
 
-    invoke-static {p1, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1, p2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object p3
+    move-result-object p2
 
-    if-eqz p3, :cond_5
+    if-eqz p2, :cond_5
 
     goto :goto_4
 
     :cond_5
-    sget p3, Lcom/google/android/material/R$color;->material_slider_halo_color:I
+    sget p2, Lcom/google/android/material/R$color;->material_slider_halo_color:I
 
-    invoke-static {p1, p3}, Landroidx/appcompat/content/res/AppCompatResources;->getColorStateList(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2}, Landroidx/appcompat/content/res/AppCompatResources;->getColorStateList(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
 
-    move-result-object p3
+    move-result-object p2
 
     :goto_4
-    invoke-virtual {p0, p3}, Lcom/google/android/material/slider/BaseSlider;->setHaloTintList(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setHaloTintList(Landroid/content/res/ColorStateList;)V
 
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_tickVisible:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_tickVisible:I
 
     const/4 v1, 0x1
 
-    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p1, p2, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result p3
+    move-result p2
 
-    iput-boolean p3, p0, Lcom/google/android/material/slider/BaseSlider;->tickVisible:Z
+    iput-boolean p2, p0, Lcom/google/android/material/slider/BaseSlider;->tickVisible:Z
 
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_tickColor:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_tickColor:I
 
-    invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     move-result v2
 
     if-eqz v2, :cond_6
 
-    move v3, p3
+    move v3, p2
 
     goto :goto_5
 
@@ -4251,10 +4254,10 @@
     goto :goto_6
 
     :cond_7
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_tickColorActive:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_tickColorActive:I
 
     :goto_6
-    invoke-static {p1, p2, v3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1, v3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object v2
 
@@ -4265,147 +4268,147 @@
     :cond_8
     sget v2, Lcom/google/android/material/R$color;->material_slider_inactive_tick_marks_color:I
 
-    invoke-static {p1, v2}, Landroidx/appcompat/content/res/AppCompatResources;->getColorStateList(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, v2}, Landroidx/appcompat/content/res/AppCompatResources;->getColorStateList(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
 
     move-result-object v2
 
     :goto_7
     invoke-virtual {p0, v2}, Lcom/google/android/material/slider/BaseSlider;->setTickInactiveTintList(Landroid/content/res/ColorStateList;)V
 
-    invoke-static {p1, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p1, p2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object p3
+    move-result-object p2
 
-    if-eqz p3, :cond_9
+    if-eqz p2, :cond_9
 
     goto :goto_8
 
     :cond_9
-    sget p3, Lcom/google/android/material/R$color;->material_slider_active_tick_marks_color:I
+    sget p2, Lcom/google/android/material/R$color;->material_slider_active_tick_marks_color:I
 
-    invoke-static {p1, p3}, Landroidx/appcompat/content/res/AppCompatResources;->getColorStateList(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2}, Landroidx/appcompat/content/res/AppCompatResources;->getColorStateList(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
 
-    move-result-object p3
+    move-result-object p2
 
     :goto_8
-    invoke-virtual {p0, p3}, Lcom/google/android/material/slider/BaseSlider;->setTickActiveTintList(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setTickActiveTintList(Landroid/content/res/ColorStateList;)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Slider_thumbTrackGapSize:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_thumbTrackGapSize:I
 
-    invoke-virtual {p2, p1, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p1, p2, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/slider/BaseSlider;->setThumbTrackGapSize(I)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setThumbTrackGapSize(I)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Slider_trackStopIndicatorSize:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_trackStopIndicatorSize:I
 
-    invoke-virtual {p2, p1, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p1, p2, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/slider/BaseSlider;->setTrackStopIndicatorSize(I)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setTrackStopIndicatorSize(I)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Slider_trackInsideCornerSize:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_trackInsideCornerSize:I
 
-    invoke-virtual {p2, p1, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p1, p2, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/slider/BaseSlider;->setTrackInsideCornerSize(I)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setTrackInsideCornerSize(I)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Slider_thumbRadius:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_thumbRadius:I
 
-    invoke-virtual {p2, p1, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p1, p2, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result p1
+    move-result p2
 
-    sget p3, Lcom/google/android/material/R$styleable;->Slider_thumbWidth:I
+    sget v0, Lcom/google/android/material/R$styleable;->Slider_thumbWidth:I
 
-    mul-int/lit8 p1, p1, 0x2
+    mul-int/lit8 p2, p2, 0x2
 
-    invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p1, v0, p2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result p3
+    move-result v0
 
     sget v2, Lcom/google/android/material/R$styleable;->Slider_thumbHeight:I
 
-    invoke-virtual {p2, v2, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p1, v2, p2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/slider/BaseSlider;->setThumbWidth(I)V
+    invoke-virtual {p0, v0}, Lcom/google/android/material/slider/BaseSlider;->setThumbWidth(I)V
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/slider/BaseSlider;->setThumbHeight(I)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setThumbHeight(I)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Slider_haloRadius:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_haloRadius:I
 
-    invoke-virtual {p2, p1, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p1, p2, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/slider/BaseSlider;->setHaloRadius(I)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setHaloRadius(I)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Slider_thumbElevation:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_thumbElevation:I
 
-    invoke-virtual {p2, p1, v0}, Landroid/content/res/TypedArray;->getDimension(IF)F
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimension(IF)F
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/slider/BaseSlider;->setThumbElevation(F)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setThumbElevation(F)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Slider_trackHeight:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_trackHeight:I
 
-    invoke-virtual {p2, p1, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p1, p2, v6}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/slider/BaseSlider;->setTrackHeight(I)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setTrackHeight(I)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Slider_tickRadiusActive:I
-
-    iget p3, p0, Lcom/google/android/material/slider/BaseSlider;->trackStopIndicatorSize:I
-
-    div-int/lit8 p3, p3, 0x2
-
-    invoke-virtual {p2, p1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
-
-    move-result p1
-
-    invoke-virtual {p0, p1}, Lcom/google/android/material/slider/BaseSlider;->setTickActiveRadius(I)V
-
-    sget p1, Lcom/google/android/material/R$styleable;->Slider_tickRadiusInactive:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_tickRadiusActive:I
 
     iget p3, p0, Lcom/google/android/material/slider/BaseSlider;->trackStopIndicatorSize:I
 
     div-int/lit8 p3, p3, 0x2
 
-    invoke-virtual {p2, p1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result p1
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/slider/BaseSlider;->setTickInactiveRadius(I)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setTickActiveRadius(I)V
 
-    sget p1, Lcom/google/android/material/R$styleable;->Slider_labelBehavior:I
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_tickRadiusInactive:I
 
-    invoke-virtual {p2, p1, v6}, Landroid/content/res/TypedArray;->getInt(II)I
+    iget p3, p0, Lcom/google/android/material/slider/BaseSlider;->trackStopIndicatorSize:I
 
-    move-result p1
+    div-int/lit8 p3, p3, 0x2
 
-    invoke-virtual {p0, p1}, Lcom/google/android/material/slider/BaseSlider;->setLabelBehavior(I)V
+    invoke-virtual {p1, p2, p3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    sget p1, Lcom/google/android/material/R$styleable;->Slider_android_enabled:I
+    move-result p2
 
-    invoke-virtual {p2, p1, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setTickInactiveRadius(I)V
 
-    move-result p1
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_labelBehavior:I
 
-    if-nez p1, :cond_a
+    invoke-virtual {p1, p2, v6}, Landroid/content/res/TypedArray;->getInt(II)I
+
+    move-result p2
+
+    invoke-virtual {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->setLabelBehavior(I)V
+
+    sget p2, Lcom/google/android/material/R$styleable;->Slider_android_enabled:I
+
+    invoke-virtual {p1, p2, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
+    move-result p2
+
+    if-nez p2, :cond_a
 
     invoke-virtual {p0, v6}, Lcom/google/android/material/slider/BaseSlider;->setEnabled(Z)V
 
     :cond_a
-    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
     return-void
 .end method
@@ -4551,12 +4554,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -4580,13 +4582,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -4822,12 +4823,12 @@
 
     invoke-direct {p0}, Lcom/google/android/material/slider/BaseSlider;->ensureLabelsAdded()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/material/slider/BaseSlider;->ensureLabelsRemoved()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     new-instance v0, Ljava/lang/IllegalArgumentException;
@@ -4853,7 +4854,7 @@
     :cond_2
     invoke-direct {p0}, Lcom/google/android/material/slider/BaseSlider;->ensureLabelsRemoved()V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget v0, p0, Lcom/google/android/material/slider/BaseSlider;->activeThumbIdx:I
@@ -4870,12 +4871,11 @@
 
     invoke-direct {p0}, Lcom/google/android/material/slider/BaseSlider;->ensureLabelsAdded()V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     invoke-direct {p0}, Lcom/google/android/material/slider/BaseSlider;->ensureLabelsRemoved()V
 
-    :goto_0
     return-void
 .end method
 
@@ -4977,7 +4977,7 @@
 
     invoke-virtual {p1, p0, p2}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
-    goto :goto_3
+    return-void
 
     :cond_3
     invoke-static {v1, v0}, Ljava/lang/Math;->min(FF)F
@@ -5071,7 +5071,6 @@
 
     invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
 
-    :goto_3
     return-void
 .end method
 
@@ -5112,7 +5111,7 @@
 
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-eqz v1, :cond_1
@@ -5120,7 +5119,6 @@
     invoke-virtual {p0}, Landroid/view/View;->postInvalidate()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -5209,11 +5207,11 @@
 
     const-string v6, ") when using stepSize("
 
-    invoke-static {v3, v0, v4, v2, v6}, LA/T;->m(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v0, v4, v2, v6}, LJ1/d;->h(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
-    invoke-static {v0, v5, p0}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v0, v5, p0}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5310,13 +5308,13 @@
 
     const-string v5, ")-valueTo("
 
-    invoke-static {v3, v1, v4, v2, v5}, LA/T;->m(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v1, v4, v2, v5}, LJ1/d;->h(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
     const-string v2, ") range"
 
-    invoke-static {v1, v2, p0}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v1, v2, p0}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5558,7 +5556,7 @@
 
     invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v4, v3, p0}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v4, v3, p0}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p0
 
@@ -5641,7 +5639,7 @@
 
     if-nez v1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     float-to-int v1, v0
@@ -5731,6 +5729,7 @@
     invoke-static {v0, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_3
+    :goto_0
     return-void
 .end method
 
@@ -5822,13 +5821,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -6372,12 +6370,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -6392,13 +6389,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public isTickVisible()Z
@@ -6540,7 +6536,7 @@
 
     const/4 v3, 0x1
 
-    invoke-static {v3, v2}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v3, v2}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -6643,7 +6639,7 @@
 
     invoke-virtual {p1, p0}, Landroidx/customview/widget/ExploreByTouchHelper;->clearKeyboardFocusForVirtualView(I)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p2}, Lcom/google/android/material/slider/BaseSlider;->focusThumbOnFocusGained(I)V
@@ -6654,7 +6650,6 @@
 
     invoke-virtual {p1, p0}, Landroidx/customview/widget/ExploreByTouchHelper;->requestKeyboardFocusForVirtualView(I)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -6709,14 +6704,13 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_2
     invoke-super {p0, p1, p2}, Landroid/view/View;->onKeyDown(ILandroid/view/KeyEvent;)Z
 
     move-result p0
 
-    :goto_0
     return p0
 
     :cond_3
@@ -7325,7 +7319,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/material/slider/BaseSlider;->labels:Ljava/util/List;
@@ -7352,6 +7346,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 
@@ -7541,13 +7536,10 @@
 
     if-eq p0, v2, :cond_8
 
-    goto :goto_5
+    return v1
 
     :cond_8
-    move v1, v4
-
-    :goto_5
-    return v1
+    return v4
 .end method
 
 .method public removeOnChangeListener(Lcom/google/android/material/slider/BaseOnChangeListener;)V
@@ -8003,13 +7995,13 @@
 
     const-string v4, ")-valueTo("
 
-    invoke-static {v2, p1, v3, v1, v4}, LA/T;->m(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, p1, v3, v1, v4}, LJ1/d;->h(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
     const-string v1, ") range"
 
-    invoke-static {p1, v1, p0}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {p1, v1, p0}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p0
 

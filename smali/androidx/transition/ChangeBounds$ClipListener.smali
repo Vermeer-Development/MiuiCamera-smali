@@ -154,7 +154,7 @@
 
     invoke-static {p1, p2, v0, v1, p0}, Landroidx/transition/ViewUtils;->setLeftTopRightBottom(Landroid/view/View;IIII)V
 
-    goto :goto_1
+    return-void
 
     .line 7
     :cond_4
@@ -170,7 +170,6 @@
 
     invoke-static {p1, p2, v0, v1, p0}, Landroidx/transition/ViewUtils;->setLeftTopRightBottom(Landroid/view/View;IIII)V
 
-    :goto_1
     return-void
 .end method
 

@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements LVg/f;
+.implements LYg/g;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/activity/PipHintTrackerKt;->trackPipAnimationHintView(Landroid/app/Activity;Landroid/view/View;Lof/e;)Ljava/lang/Object;
+    value = Landroidx/activity/PipHintTrackerKt;->trackPipAnimationHintView(Landroid/app/Activity;Landroid/view/View;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -22,7 +22,7 @@
         "Ljava/lang/Object;",
         ">",
         "Ljava/lang/Object;",
-        "LVg/f;"
+        "LYg/g;"
     }
 .end annotation
 
@@ -33,9 +33,9 @@
     d2 = {
         "Landroid/graphics/Rect;",
         "hint",
-        "Lkf/A;",
+        "Lnf/x;",
         "emit",
-        "(Landroid/graphics/Rect;Lof/e;)Ljava/lang/Object;",
+        "(Landroid/graphics/Rect;Lrf/e;)Ljava/lang/Object;",
         "<anonymous>"
     }
     k = 0x3
@@ -64,15 +64,15 @@
 
 
 # virtual methods
-.method public final emit(Landroid/graphics/Rect;Lof/e;)Ljava/lang/Object;
+.method public final emit(Landroid/graphics/Rect;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/graphics/Rect;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -86,18 +86,18 @@
     invoke-virtual {p2, p0, p1}, Landroidx/activity/Api26Impl;->setPipParamsSourceRectHint(Landroid/app/Activity;Landroid/graphics/Rect;)V
 
     .line 3
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method public bridge synthetic emit(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public bridge synthetic emit(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .locals 0
 
     .line 1
     check-cast p1, Landroid/graphics/Rect;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/activity/PipHintTrackerKt$trackPipAnimationHintView$2;->emit(Landroid/graphics/Rect;Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Landroidx/activity/PipHintTrackerKt$trackPipAnimationHintView$2;->emit(Landroid/graphics/Rect;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

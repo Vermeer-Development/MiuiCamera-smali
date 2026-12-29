@@ -45,7 +45,7 @@
         "put$okhttp",
         "(Lokhttp3/Response;)Lokhttp3/internal/cache/CacheRequest;",
         "put",
-        "Lkf/A;",
+        "Lnf/x;",
         "remove$okhttp",
         "(Lokhttp3/Request;)V",
         "remove",
@@ -187,7 +187,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    new-instance v0, Lokhttp3/internal/cache/DiskLruCache;
+    new-instance v1, Lokhttp3/internal/cache/DiskLruCache;
 
     const/4 v5, 0x2
 
@@ -196,18 +196,16 @@
 
     const v4, 0x31191
 
-    move-object v1, v0
-
-    move-object v2, p4
-
     move-object v3, p1
 
     move-wide v6, p2
 
+    move-object v2, p4
+
     .line 4
     invoke-direct/range {v1 .. v8}, Lokhttp3/internal/cache/DiskLruCache;-><init>(Lokhttp3/internal/io/FileSystem;Ljava/io/File;IIJLokhttp3/internal/concurrent/TaskRunner;)V
 
-    iput-object v0, p0, Lokhttp3/Cache;->cache:Lokhttp3/internal/cache/DiskLruCache;
+    iput-object v1, p0, Lokhttp3/Cache;->cache:Lokhttp3/internal/cache/DiskLruCache;
 
     return-void
 .end method
@@ -862,7 +860,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     :try_start_1
@@ -872,7 +870,7 @@
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_0
+    return-void
 
     :catch_0
     const/4 p1, 0x0

@@ -15,7 +15,7 @@
         "()V",
         "Ljava/lang/Runnable;",
         "runnable",
-        "Lkf/A;",
+        "Lnf/x;",
         "enqueue",
         "(Ljava/lang/Runnable;)V",
         "pause",
@@ -25,10 +25,10 @@
         "",
         "canRun",
         "()Z",
-        "Lof/h;",
+        "Lrf/g;",
         "context",
         "dispatchAndEnqueue",
-        "(Lof/h;Ljava/lang/Runnable;)V",
+        "(Lrf/g;Ljava/lang/Runnable;)V",
         "paused",
         "Z",
         "finished",
@@ -156,17 +156,16 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
-.method public final dispatchAndEnqueue(Lof/h;Ljava/lang/Runnable;)V
+.method public final dispatchAndEnqueue(Lrf/g;Ljava/lang/Runnable;)V
     .locals 3
     .annotation build Landroidx/annotation/AnyThread;
     .end annotation
@@ -179,15 +178,15 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    sget-object v0, LXg/o;->a:LTg/f;
+    sget-object v0, Lbh/o;->a:LWg/f;
 
-    invoke-virtual {v0}, LTg/f;->k()LTg/f;
+    invoke-virtual {v0}, LWg/f;->h()LWg/f;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, LSg/B;->isDispatchNeeded(Lof/h;)Z
+    invoke-virtual {v0, p1}, LVg/B;->isDispatchNeeded(Lrf/g;)Z
 
     move-result v1
 
@@ -204,19 +203,18 @@
     :cond_0
     invoke-direct {p0, p2}, Landroidx/lifecycle/DispatchQueue;->enqueue(Ljava/lang/Runnable;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
-    new-instance v1, LMi/a;
+    new-instance v1, LCb/t;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x4
 
-    invoke-direct {v1, v2, p0, p2}, LMi/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p2}, LCb/t;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-virtual {v0, p1, v1}, LSg/B;->dispatch(Lof/h;Ljava/lang/Runnable;)V
+    invoke-virtual {v0, p1, v1}, LVg/B;->dispatch(Lrf/g;Ljava/lang/Runnable;)V
 
-    :goto_1
     return-void
 .end method
 

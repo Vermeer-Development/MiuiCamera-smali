@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public final Bj()V
+.method public final Cj()V
     .locals 3
 
     const/4 v0, 0x0
@@ -23,16 +23,16 @@
 
     const-string v1, "OneShotLivephotoCamera"
 
-    const-string v2, "pauseActivity"
+    const-string/jumbo v2, "pauseActivity"
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-super {p0}, Lcom/android/camera/Camera;->Bj()V
+    invoke-super {p0}, Lcom/android/camera/Camera;->Cj()V
 
     return-void
 .end method
 
-.method public final Gj()V
+.method public final Hj()V
     .locals 3
 
     const/4 v0, 0x0
@@ -45,12 +45,12 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-super {p0}, Lcom/android/camera/Camera;->Gj()V
+    invoke-super {p0}, Lcom/android/camera/Camera;->Hj()V
 
     return-void
 .end method
 
-.method public final Kj()V
+.method public final Lj()V
     .locals 3
 
     const/4 v0, 0x0
@@ -63,12 +63,12 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-super {p0}, Lcom/android/camera/Camera;->Kj()V
+    invoke-super {p0}, Lcom/android/camera/Camera;->Lj()V
 
     return-void
 .end method
 
-.method public final Mj()V
+.method public final Nj()V
     .locals 3
 
     const/4 v0, 0x0
@@ -81,12 +81,12 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-super {p0}, Lcom/android/camera/Camera;->Mj()V
+    invoke-super {p0}, Lcom/android/camera/Camera;->Nj()V
 
     return-void
 .end method
 
-.method public final gj()Ljava/lang/String;
+.method public final hj()Ljava/lang/String;
     .locals 0
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
@@ -96,7 +96,7 @@
     return-object p0
 .end method
 
-.method public final kj(Landroid/os/Bundle;)V
+.method public final lj(Landroid/os/Bundle;)V
     .locals 3
 
     const/4 v0, 0x0
@@ -109,12 +109,12 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-super {p0, p1}, Lcom/android/camera/Camera;->kj(Landroid/os/Bundle;)V
+    invoke-super {p0, p1}, Lcom/android/camera/Camera;->lj(Landroid/os/Bundle;)V
 
     return-void
 .end method
 
-.method public final mj()V
+.method public final nj()V
     .locals 3
 
     const/4 v0, 0x0
@@ -127,7 +127,7 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-super {p0}, Lcom/android/camera/Camera;->mj()V
+    invoke-super {p0}, Lcom/android/camera/Camera;->nj()V
 
     return-void
 .end method

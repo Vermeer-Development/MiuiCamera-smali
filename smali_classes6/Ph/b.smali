@@ -1,38 +1,21 @@
 .class public final LPh/b;
-.super Ljava/lang/Object;
+.super Landroidx/core/view/AccessibilityDelegateCompat;
 .source "SourceFile"
-
-# interfaces
-.implements LRh/d$c;
-
-
-# instance fields
-.field public final synthetic a:LPh/c;
-
-
-# direct methods
-.method public constructor <init>(LPh/c;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LPh/b;->a:LPh/c;
-
-    return-void
-.end method
 
 
 # virtual methods
-.method public final onMenuItemClick(Landroid/view/MenuItem;)V
-    .locals 1
+.method public final onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;)V
+    .locals 0
 
-    iget-object p0, p0, LPh/b;->a:LPh/c;
+    invoke-super {p0, p1, p2}, Landroidx/core/view/AccessibilityDelegateCompat;->onInitializeAccessibilityNodeInfo(Landroid/view/View;Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;)V
 
-    iget-object p0, p0, LPh/c;->a:Lmiuix/appcompat/internal/view/menu/d;
+    const-class p0, Landroid/widget/Button;
 
-    const/4 v0, 0x0
+    invoke-virtual {p0}, Ljava/lang/Class;->getName()Ljava/lang/String;
 
-    invoke-virtual {p0, p1, v0}, Lmiuix/appcompat/internal/view/menu/d;->q(Landroid/view/MenuItem;I)Z
+    move-result-object p0
+
+    invoke-virtual {p2, p0}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setClassName(Ljava/lang/CharSequence;)V
 
     return-void
 .end method

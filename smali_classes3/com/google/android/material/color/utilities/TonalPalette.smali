@@ -54,132 +54,127 @@
 .method private static createKeyColor(DD)Lcom/google/android/material/color/utilities/Hct;
     .locals 15
 
-    const-wide/high16 v6, 0x4049000000000000L    # 50.0
+    const-wide/high16 v4, 0x4049000000000000L    # 50.0
 
     move-wide v0, p0
 
     move-wide/from16 v2, p2
 
-    move-wide v4, v6
-
     invoke-static/range {v0 .. v5}, Lcom/google/android/material/color/utilities/Hct;->from(DDD)Lcom/google/android/material/color/utilities/Hct;
 
-    move-result-object v0
+    move-result-object v6
 
-    invoke-virtual {v0}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
-
-    move-result-wide v1
-
-    sub-double v1, v1, p2
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->abs(D)D
-
-    move-result-wide v1
-
-    const-wide/high16 v8, 0x3ff0000000000000L    # 1.0
-
-    move-object v10, v0
-
-    move-wide v11, v1
-
-    move-wide v13, v8
-
-    :goto_0
-    const-wide/high16 v0, 0x4049000000000000L    # 50.0
-
-    cmpg-double v0, v13, v0
-
-    if-gez v0, :cond_3
-
-    invoke-static/range {p2 .. p3}, Ljava/lang/Math;->round(D)J
+    invoke-virtual {v6}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
 
     move-result-wide v0
 
-    invoke-virtual {v10}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
+    sub-double v0, v0, p2
 
-    move-result-wide v2
+    invoke-static {v0, v1}, Ljava/lang/Math;->abs(D)D
 
-    invoke-static {v2, v3}, Ljava/lang/Math;->round(D)J
+    move-result-wide v0
 
-    move-result-wide v2
+    const-wide/high16 v2, 0x3ff0000000000000L    # 1.0
 
-    cmp-long v0, v0, v2
+    move-wide v13, v2
 
-    if-nez v0, :cond_0
+    :goto_0
+    const-wide/high16 v7, 0x4049000000000000L    # 50.0
 
-    return-object v10
+    cmpg-double v7, v13, v7
+
+    if-gez v7, :cond_3
+
+    invoke-static/range {p2 .. p3}, Ljava/lang/Math;->round(D)J
+
+    move-result-wide v7
+
+    invoke-virtual {v6}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
+
+    move-result-wide v9
+
+    invoke-static {v9, v10}, Ljava/lang/Math;->round(D)J
+
+    move-result-wide v9
+
+    cmp-long v7, v7, v9
+
+    if-nez v7, :cond_0
+
+    goto :goto_1
 
     :cond_0
-    add-double v4, v6, v13
+    add-double v11, v4, v13
 
-    move-wide v0, p0
+    move-wide v7, p0
 
-    move-wide/from16 v2, p2
+    move-wide/from16 v9, p2
 
-    invoke-static/range {v0 .. v5}, Lcom/google/android/material/color/utilities/Hct;->from(DDD)Lcom/google/android/material/color/utilities/Hct;
+    invoke-static/range {v7 .. v12}, Lcom/google/android/material/color/utilities/Hct;->from(DDD)Lcom/google/android/material/color/utilities/Hct;
 
-    move-result-object v0
+    move-result-object v11
 
-    invoke-virtual {v0}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
+    invoke-virtual {v11}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
 
-    move-result-wide v1
+    move-result-wide v7
 
-    sub-double v1, v1, p2
+    sub-double v7, v7, p2
 
-    invoke-static {v1, v2}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v7, v8}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v1
+    move-result-wide v7
 
-    cmpg-double v3, v1, v11
+    cmpg-double v9, v7, v0
 
-    if-gez v3, :cond_1
+    if-gez v9, :cond_1
 
-    move-object v10, v0
+    move-wide v0, v7
 
-    move-wide v11, v1
+    move-object v6, v11
 
     :cond_1
-    sub-double v4, v6, v13
+    sub-double v11, v4, v13
 
-    move-wide v0, p0
+    move-wide v7, p0
 
-    move-wide/from16 v2, p2
+    move-wide/from16 v9, p2
 
-    invoke-static/range {v0 .. v5}, Lcom/google/android/material/color/utilities/Hct;->from(DDD)Lcom/google/android/material/color/utilities/Hct;
+    invoke-static/range {v7 .. v12}, Lcom/google/android/material/color/utilities/Hct;->from(DDD)Lcom/google/android/material/color/utilities/Hct;
 
-    move-result-object v0
+    move-result-object v11
 
-    invoke-virtual {v0}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
+    invoke-virtual {v11}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
 
-    move-result-wide v1
+    move-result-wide v7
 
-    sub-double v1, v1, p2
+    sub-double v7, v7, p2
 
-    invoke-static {v1, v2}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v7, v8}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v1
+    move-result-wide v7
 
-    cmpg-double v3, v1, v11
+    cmpg-double v9, v7, v0
 
-    if-gez v3, :cond_2
+    if-gez v9, :cond_2
 
-    move-object v10, v0
+    move-wide v0, v7
 
-    move-wide v11, v1
+    move-object v6, v11
 
     :cond_2
-    add-double/2addr v13, v8
+    add-double/2addr v13, v2
 
     goto :goto_0
 
     :cond_3
-    return-object v10
+    :goto_1
+    return-object v6
 .end method
 
 .method public static fromHct(Lcom/google/android/material/color/utilities/Hct;)Lcom/google/android/material/color/utilities/TonalPalette;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/material/color/utilities/TonalPalette;
+    new-instance v0, Lcom/google/android/material/color/utilities/TonalPalette;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/Hct;->getHue()D
 
@@ -189,25 +184,21 @@
 
     move-result-wide v3
 
-    move-object v0, v6
-
     move-object v5, p0
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/material/color/utilities/TonalPalette;-><init>(DDLcom/google/android/material/color/utilities/Hct;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static fromHueAndChroma(DD)Lcom/google/android/material/color/utilities/TonalPalette;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/material/color/utilities/TonalPalette;
+    new-instance v0, Lcom/google/android/material/color/utilities/TonalPalette;
 
     invoke-static {p0, p1, p2, p3}, Lcom/google/android/material/color/utilities/TonalPalette;->createKeyColor(DD)Lcom/google/android/material/color/utilities/Hct;
 
     move-result-object v5
-
-    move-object v0, v6
 
     move-wide v1, p0
 
@@ -215,7 +206,7 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/material/color/utilities/TonalPalette;-><init>(DDLcom/google/android/material/color/utilities/Hct;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static fromInt(I)Lcom/google/android/material/color/utilities/TonalPalette;

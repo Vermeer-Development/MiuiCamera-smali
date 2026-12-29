@@ -1,11 +1,11 @@
 .class final Landroidx/datastore/core/FileReadScope$readData$1;
-.super Lqf/c;
+.super Ltf/c;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/datastore/core/FileReadScope;->readData$suspendImpl(Landroidx/datastore/core/FileReadScope;Lof/e;)Ljava/lang/Object;
+    value = Landroidx/datastore/core/FileReadScope;->readData$suspendImpl(Landroidx/datastore/core/FileReadScope;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
         "<T:",
         "Ljava/lang/Object;",
         ">",
-        "Lqf/c;"
+        "Ltf/c;"
     }
 .end annotation
 
@@ -32,7 +32,7 @@
     xi = 0x30
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.datastore.core.FileReadScope"
     f = "FileStorage.kt"
     l = {
@@ -63,14 +63,14 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/datastore/core/FileReadScope;Lof/e;)V
+.method public constructor <init>(Landroidx/datastore/core/FileReadScope;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/datastore/core/FileReadScope<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/core/FileReadScope$readData$1;",
             ">;)V"
@@ -79,7 +79,7 @@
 
     iput-object p1, p0, Landroidx/datastore/core/FileReadScope$readData$1;->this$0:Landroidx/datastore/core/FileReadScope;
 
-    invoke-direct {p0, p2}, Lqf/c;-><init>(Lof/e;)V
+    invoke-direct {p0, p2}, Ltf/c;-><init>(Lrf/e;)V
 
     return-void
 .end method
@@ -101,7 +101,7 @@
 
     iget-object p1, p0, Landroidx/datastore/core/FileReadScope$readData$1;->this$0:Landroidx/datastore/core/FileReadScope;
 
-    invoke-static {p1, p0}, Landroidx/datastore/core/FileReadScope;->readData$suspendImpl(Landroidx/datastore/core/FileReadScope;Lof/e;)Ljava/lang/Object;
+    invoke-static {p1, p0}, Landroidx/datastore/core/FileReadScope;->readData$suspendImpl(Landroidx/datastore/core/FileReadScope;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

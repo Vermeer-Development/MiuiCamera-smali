@@ -278,17 +278,17 @@
 
     const/4 v1, -0x1
 
-    if-gt p0, v0, :cond_0
+    if-gt p0, v0, :cond_1
 
-    if-nez p0, :cond_1
+    if-nez p0, :cond_0
 
     return v1
 
     :cond_0
-    move p0, v1
+    return p0
 
     :cond_1
-    return p0
+    return v1
 .end method
 
 .method public getGeoPoint()Lcom/google/mlkit/vision/barcode/common/Barcode$GeoPoint;

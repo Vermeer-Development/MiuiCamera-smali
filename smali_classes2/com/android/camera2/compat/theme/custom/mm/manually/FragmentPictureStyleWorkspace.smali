@@ -49,7 +49,7 @@
 
     check-cast p4, Lcom/android/camera2/compat/theme/custom/mm/manually/PictureStyleWorkspace;
 
-    invoke-virtual {p4}, Lcom/xiaomi/microfilm/vlog/vv/r;->getList()Ljava/util/List;
+    invoke-virtual {p4}, Lcom/xiaomi/microfilm/vlog/vv/n;->getList()Ljava/util/List;
 
     move-result-object p4
 
@@ -107,7 +107,7 @@
 .method public getImportStringRes()I
     .locals 0
 
-    const p0, 0x7f14085c
+    const p0, 0x7f140928
 
     return p0
 .end method
@@ -141,7 +141,7 @@
 .method public getShareStringRes()I
     .locals 0
 
-    const p0, 0x7f140863
+    const p0, 0x7f14092f
 
     return p0
 .end method
@@ -149,19 +149,19 @@
 .method public getTargetOfficialIndex()Ljava/lang/String;
     .locals 2
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    iget-object p0, p0, Lf0/q0;->j:Ljava/lang/String;
+    iget-object p0, p0, Lh0/w0;->j:Ljava/lang/String;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
     const/4 v1, 0x0
 
-    iput-object v1, v0, Lf0/q0;->j:Ljava/lang/String;
+    iput-object v1, v0, Lh0/w0;->j:Ljava/lang/String;
 
     return-object p0
 .end method
@@ -283,7 +283,7 @@
 .method public onDataChanged()V
     .locals 0
 
-    invoke-static {}, LV3/v0;->a()LV3/v0;
+    invoke-static {}, LX3/v0;->a()LX3/v0;
 
     move-result-object p0
 
@@ -292,7 +292,7 @@
     return-void
 
     :cond_0
-    invoke-interface {p0}, LV3/v0;->s0()V
+    invoke-interface {p0}, LX3/v0;->r0()V
 
     return-void
 .end method
@@ -346,7 +346,7 @@
 
     const/16 p2, 0xa7
 
-    invoke-static {p2, p1, p0}, LG4/a;->e(ILjava/lang/String;Ljava/lang/Object;)V
+    invoke-static {p2, p0, p1}, LI4/a;->e(ILjava/lang/Object;Ljava/lang/String;)V
 
     return-void
 .end method

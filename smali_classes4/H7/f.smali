@@ -2,36 +2,73 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LH7/d;
 
+# direct methods
+.method public static a(Ljava/lang/String;)Z
+    .locals 6
 
-# virtual methods
-.method public final a(Ljava/lang/StringBuilder;)Ljava/lang/StringBuilder;
-    .locals 1
+    const-string v0, "PkgUtils"
 
-    sget-object p0, LH7/d;->a:LH7/d$a;
+    const-string v1, "state: "
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 v2, 0x0
 
-    sget-object p0, LH7/d$a;->b:Ljava/lang/String;
+    :try_start_0
+    sget-object v3, LH7/a;->a:Landroid/content/Context;
 
-    const-string v0, "NoMadrid"
+    invoke-virtual {v3}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
-    invoke-virtual {v0, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    move-result-object v3
 
-    move-result p0
+    invoke-virtual {v3, p0}, Landroid/content/pm/PackageManager;->getApplicationEnabledSetting(Ljava/lang/String;)I
 
-    if-eqz p0, :cond_0
+    move-result v4
 
-    sget-boolean p0, LG7/c;->m:Z
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    if-eqz p0, :cond_0
+    invoke-direct {v5, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string p0, "_m"
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Llc/c;->h(Ljava/lang/String;Ljava/lang/String;)V
+
+    if-eqz v4, :cond_1
+
+    const/4 p0, 0x1
+
+    if-eq v4, p0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    return-object p1
+    return p0
+
+    :cond_1
+    invoke-virtual {v3, p0, v2}, Landroid/content/pm/PackageManager;->getApplicationInfo(Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
+
+    move-result-object p0
+
+    iget-boolean p0, p0, Landroid/content/pm/ApplicationInfo;->enabled:Z
+    :try_end_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    return p0
+
+    :catch_0
+    move-exception p0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v0, v1, p0}, Llc/c;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Exception;)V
+
+    :catch_1
+    :goto_0
+    return v2
 .end method

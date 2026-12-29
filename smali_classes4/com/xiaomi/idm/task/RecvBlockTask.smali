@@ -32,7 +32,7 @@
         "len",
         "<init>",
         "(Ljava/lang/String;II)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "recordTimeConsumed",
         "()V",
         "offset",
@@ -134,7 +134,7 @@
 
     invoke-direct {p2, p0}, Lcom/xiaomi/idm/task/RecvBlockTask$1;-><init>(Lcom/xiaomi/idm/task/RecvBlockTask;)V
 
-    invoke-direct {p1, p2}, Lcom/xiaomi/idm/util/ResettableTimerTask;-><init>(Lzf/a;)V
+    invoke-direct {p1, p2}, Lcom/xiaomi/idm/util/ResettableTimerTask;-><init>(LCf/a;)V
 
     iput-object p1, p0, Lcom/xiaomi/idm/task/RecvBlockTask;->timeoutTimer:Lcom/xiaomi/idm/util/ResettableTimerTask;
 
@@ -204,7 +204,7 @@
 
     iget-wide v3, p0, Lcom/xiaomi/idm/task/RecvBlockTask;->initTime:J
 
-    invoke-static {v1, v2, v3, v4, v0}, LA/S;->f(JJLjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v2, v3, v4, v0}, LC/H;->h(JJLjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

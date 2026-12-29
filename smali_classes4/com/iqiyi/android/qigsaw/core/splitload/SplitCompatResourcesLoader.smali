@@ -129,7 +129,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p1
@@ -171,7 +171,6 @@
     throw v0
 
     :cond_2
-    :goto_1
     return-void
 
     :catchall_1
@@ -199,7 +198,7 @@
 .end method
 
 .method private static getLoadedResourcesDirs(Landroid/content/res/AssetManager;)Ljava/util/List;
-    .locals 6
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -231,7 +230,9 @@
 
     const/4 v2, 0x0
 
-    invoke-virtual {v1, p0, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v3, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v1, p0, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -239,7 +240,7 @@
 
     array-length v1, p0
 
-    const/4 v3, 0x0
+    move v3, v2
 
     :goto_0
     if-ge v3, v1, :cond_0
@@ -250,7 +251,9 @@
 
     move-result-object v5
 
-    invoke-virtual {v5, v4, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v6, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v5, v4, v6}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 

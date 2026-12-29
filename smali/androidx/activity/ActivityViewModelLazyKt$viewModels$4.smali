@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/activity/ActivityViewModelLazyKt;->viewModels(Landroidx/activity/ComponentActivity;Lzf/a;Lzf/a;)Lkf/f;
+    value = Landroidx/activity/ActivityViewModelLazyKt;->viewModels(Landroidx/activity/ComponentActivity;LCf/a;LCf/a;)Lnf/e;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
+        "LCf/a<",
         "Landroidx/lifecycle/viewmodel/CreationExtras;",
         ">;"
     }
@@ -47,10 +47,10 @@
 
 
 # instance fields
-.field final synthetic $extrasProducer:Lzf/a;
+.field final synthetic $extrasProducer:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
+            "LCf/a<",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             ">;"
         }
@@ -61,12 +61,12 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/a;Landroidx/activity/ComponentActivity;)V
+.method public constructor <init>(LCf/a;Landroidx/activity/ComponentActivity;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             ">;",
@@ -75,7 +75,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/activity/ActivityViewModelLazyKt$viewModels$4;->$extrasProducer:Lzf/a;
+    iput-object p1, p0, Landroidx/activity/ActivityViewModelLazyKt$viewModels$4;->$extrasProducer:LCf/a;
 
     iput-object p2, p0, Landroidx/activity/ActivityViewModelLazyKt$viewModels$4;->$this_viewModels:Landroidx/activity/ComponentActivity;
 
@@ -92,27 +92,32 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/activity/ActivityViewModelLazyKt$viewModels$4;->$extrasProducer:Lzf/a;
+    iget-object v0, p0, Landroidx/activity/ActivityViewModelLazyKt$viewModels$4;->$extrasProducer:LCf/a;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
-    invoke-interface {v0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v0}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Landroidx/lifecycle/viewmodel/CreationExtras;
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-object v0
+
+    :cond_1
+    :goto_0
     iget-object p0, p0, Landroidx/activity/ActivityViewModelLazyKt$viewModels$4;->$this_viewModels:Landroidx/activity/ComponentActivity;
 
     invoke-virtual {p0}, Landroidx/activity/ComponentActivity;->getDefaultViewModelCreationExtras()Landroidx/lifecycle/viewmodel/CreationExtras;
 
-    move-result-object v0
+    move-result-object p0
 
-    :cond_1
-    return-object v0
+    return-object p0
 .end method
 
 .method public bridge synthetic invoke()Ljava/lang/Object;

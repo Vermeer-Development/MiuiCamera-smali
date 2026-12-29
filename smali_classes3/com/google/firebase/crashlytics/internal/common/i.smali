@@ -2,14 +2,51 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;
+
+.field public final synthetic b:Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event;
+
+.field public final synthetic c:Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;
+
+.field public final synthetic d:Z
+
 
 # direct methods
-.method public static bridge synthetic a(Landroid/app/ApplicationExitInfo;)J
-    .locals 2
+.method public synthetic constructor <init>(Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event;Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;Z)V
+    .locals 0
 
-    invoke-virtual {p0}, Landroid/app/ApplicationExitInfo;->getRss()J
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result-wide v0
+    iput-object p1, p0, Lcom/google/firebase/crashlytics/internal/common/i;->a:Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;
 
-    return-wide v0
+    iput-object p2, p0, Lcom/google/firebase/crashlytics/internal/common/i;->b:Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event;
+
+    iput-object p3, p0, Lcom/google/firebase/crashlytics/internal/common/i;->c:Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;
+
+    iput-boolean p4, p0, Lcom/google/firebase/crashlytics/internal/common/i;->d:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    iget-object v0, p0, Lcom/google/firebase/crashlytics/internal/common/i;->c:Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;
+
+    iget-object v1, p0, Lcom/google/firebase/crashlytics/internal/common/i;->a:Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;
+
+    iget-object v2, p0, Lcom/google/firebase/crashlytics/internal/common/i;->b:Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event;
+
+    iget-boolean p0, p0, Lcom/google/firebase/crashlytics/internal/common/i;->d:Z
+
+    invoke-static {v1, v2, v0, p0}, Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;->a(Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Session$Event;Lcom/google/firebase/crashlytics/internal/metadata/EventMetadata;Z)V
+
+    return-void
 .end method

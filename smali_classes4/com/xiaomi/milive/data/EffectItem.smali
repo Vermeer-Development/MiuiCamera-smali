@@ -267,7 +267,7 @@
 
     const-string v0, "lut.png"
 
-    invoke-static {p1, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -281,7 +281,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {p1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -304,7 +304,7 @@
 
     if-nez v0, :cond_1
 
-    invoke-static {p1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -327,7 +327,7 @@
 
     if-eqz v0, :cond_2
 
-    invoke-static {p1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -335,7 +335,7 @@
 
     const-string v3, ".png"
 
-    invoke-static {v0, v2, v3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v2, v3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -394,7 +394,7 @@
 
     if-nez p2, :cond_0
 
-    sget-object p2, Lt6/b;->c0:Ljava/lang/String;
+    sget-object p2, Lv6/b;->c0:Ljava/lang/String;
 
     iget-object v1, p0, Lcom/xiaomi/milive/data/EffectItem;->excludeRegion:Ljava/lang/String;
 
@@ -423,7 +423,7 @@
 
     if-nez p2, :cond_1
 
-    sget-object p2, Lt6/b;->c0:Ljava/lang/String;
+    sget-object p2, Lv6/b;->c0:Ljava/lang/String;
 
     iget-object v1, p0, Lcom/xiaomi/milive/data/EffectItem;->includeRegion:Ljava/lang/String;
 
@@ -589,13 +589,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 

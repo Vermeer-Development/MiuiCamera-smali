@@ -95,11 +95,13 @@
 
     invoke-virtual {p1, p0}, Ljava/lang/String;->toLowerCase(Ljava/util/Locale;)Ljava/lang/String;
 
-    move-result-object p1
+    move-result-object p0
 
-    const-string/jumbo p0, "this as java.lang.String).toLowerCase(locale)"
+    const-string p1, "this as java.lang.String).toLowerCase(locale)"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-object p0
 
     :cond_0
     return-object p1
@@ -118,7 +120,7 @@
         }
     .end annotation
 
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
     :try_start_0
     invoke-virtual {p1}, Ljava/security/cert/X509Certificate;->getSubjectAlternativeNames()Ljava/util/Collection;
@@ -231,7 +233,9 @@
 
     if-ne p0, p1, :cond_0
 
-    const/4 v2, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v2
@@ -257,7 +261,7 @@
     :cond_0
     const-string v1, "."
 
-    invoke-static {p1, v1, v0}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, v1, v0}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v2
 
@@ -266,7 +270,7 @@
     .line 8
     const-string v2, ".."
 
-    invoke-static {p1, v2, v0}, LQg/l;->A(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, v2, v0}, LTg/l;->p(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v3
 
@@ -288,14 +292,14 @@
 
     .line 10
     :cond_2
-    invoke-static {p2, v1, v0}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p2, v1, v0}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v3
 
     if-nez v3, :cond_c
 
     .line 11
-    invoke-static {p2, v2, v0}, LQg/l;->A(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p2, v2, v0}, LTg/l;->p(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v2
 
@@ -305,7 +309,7 @@
 
     .line 12
     :cond_3
-    invoke-static {p1, v1, v0}, LQg/l;->A(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, v1, v0}, LTg/l;->p(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v2
 
@@ -318,7 +322,7 @@
 
     .line 14
     :cond_4
-    invoke-static {p2, v1, v0}, LQg/l;->A(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p2, v1, v0}, LTg/l;->p(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v2
 
@@ -338,7 +342,7 @@
     .line 17
     const-string p2, "*"
 
-    invoke-static {p0, p2, v0}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, p2, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result p2
 
@@ -355,7 +359,7 @@
     :cond_6
     const-string p2, "*."
 
-    invoke-static {p0, p2, v0}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p0, p2, v0}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v1
 
@@ -368,7 +372,7 @@
     const/4 v3, 0x4
 
     .line 20
-    invoke-static {p0, v1, v2, v0, v3}, LQg/p;->O(Ljava/lang/CharSequence;CIZI)I
+    invoke-static {p0, v1, v2, v3}, LTg/p;->D(Ljava/lang/CharSequence;CII)I
 
     move-result v1
 
@@ -390,7 +394,7 @@
 
     if-ge v1, v5, :cond_8
 
-    return v0
+    goto :goto_0
 
     .line 22
     :cond_8
@@ -400,7 +404,7 @@
 
     if-eqz p2, :cond_9
 
-    return v0
+    goto :goto_0
 
     .line 23
     :cond_9
@@ -408,18 +412,18 @@
 
     move-result-object p0
 
-    const-string/jumbo p2, "this as java.lang.String).substring(startIndex)"
+    const-string p2, "this as java.lang.String).substring(startIndex)"
 
     invoke-static {p0, p2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 24
-    invoke-static {p1, p0, v0}, LQg/l;->A(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, p0, v0}, LTg/l;->p(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result p2
 
     if-nez p2, :cond_a
 
-    return v0
+    goto :goto_0
 
     .line 25
     :cond_a
@@ -440,13 +444,13 @@
     const/16 p0, 0x2e
 
     .line 26
-    invoke-static {p1, p0, p2, v3}, LQg/p;->T(Ljava/lang/String;CII)I
+    invoke-static {p1, p0, p2, v3}, LTg/p;->I(Ljava/lang/String;CII)I
 
     move-result p0
 
     if-eq p0, v4, :cond_b
 
-    return v0
+    goto :goto_0
 
     :cond_b
     return v2
@@ -490,7 +494,7 @@
 
     if-eqz p2, :cond_0
 
-    goto :goto_0
+    return v0
 
     .line 4
     :cond_0
@@ -520,10 +524,11 @@
 
     if-eqz p2, :cond_1
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
-    :goto_0
     return v0
 .end method
 
@@ -558,7 +563,7 @@
 
     if-eqz p2, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -588,10 +593,11 @@
 
     if-eqz p2, :cond_1
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
-    :goto_0
     return v0
 .end method
 
@@ -630,7 +636,7 @@
 
     check-cast p0, Ljava/lang/Iterable;
 
-    invoke-static {v0, p0}, Llf/t;->c0(Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/ArrayList;
+    invoke-static {v0, p0}, Lof/u;->e0(Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/ArrayList;
 
     move-result-object p0
 
@@ -659,7 +665,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     .line 4
     :cond_0
@@ -667,7 +673,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -691,7 +696,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return v1
 
     .line 2
     :cond_0

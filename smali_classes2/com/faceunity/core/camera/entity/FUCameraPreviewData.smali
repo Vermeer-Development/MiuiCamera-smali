@@ -97,7 +97,7 @@
 .end method
 
 .method public static synthetic copy$default(Lcom/faceunity/core/camera/entity/FUCameraPreviewData;[BLcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;IIIILjava/lang/Object;)Lcom/faceunity/core/camera/entity/FUCameraPreviewData;
-    .locals 3
+    .locals 0
 
     and-int/lit8 p7, p6, 0x1
 
@@ -113,46 +113,38 @@
     iget-object p2, p0, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;->cameraFacing:Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;
 
     :cond_1
-    move-object p7, p2
+    and-int/lit8 p7, p6, 0x4
 
-    and-int/lit8 p2, p6, 0x4
-
-    if-eqz p2, :cond_2
+    if-eqz p7, :cond_2
 
     iget p3, p0, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;->cameraOrientation:I
 
     :cond_2
-    move v0, p3
+    and-int/lit8 p7, p6, 0x8
 
-    and-int/lit8 p2, p6, 0x8
-
-    if-eqz p2, :cond_3
+    if-eqz p7, :cond_3
 
     iget p4, p0, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;->width:I
 
     :cond_3
-    move v1, p4
+    and-int/lit8 p6, p6, 0x10
 
-    and-int/lit8 p2, p6, 0x10
-
-    if-eqz p2, :cond_4
+    if-eqz p6, :cond_4
 
     iget p5, p0, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;->height:I
 
     :cond_4
-    move v2, p5
+    move p6, p4
+
+    move p7, p5
+
+    move-object p4, p2
+
+    move p5, p3
 
     move-object p2, p0
 
     move-object p3, p1
-
-    move-object p4, p7
-
-    move p5, v0
-
-    move p6, v1
-
-    move p7, v2
 
     invoke-virtual/range {p2 .. p7}, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;->copy([BLcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;III)Lcom/faceunity/core/camera/entity/FUCameraPreviewData;
 
@@ -164,9 +156,9 @@
 
 # virtual methods
 .method public final clone()Lcom/faceunity/core/camera/entity/FUCameraPreviewData;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;
+    new-instance v0, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;
 
     iget-object v1, p0, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;->buffer:[B
 
@@ -178,11 +170,9 @@
 
     iget v5, p0, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;->height:I
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;-><init>([BLcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;III)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public final component1()[B
@@ -236,9 +226,7 @@
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;
-
-    move-object v0, p0
+    new-instance v0, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;
 
     move-object v1, p1
 
@@ -252,7 +240,7 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;-><init>([BLcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;III)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
@@ -484,7 +472,7 @@
 
     const-string v1, ")"
 
-    invoke-static {v0, v1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

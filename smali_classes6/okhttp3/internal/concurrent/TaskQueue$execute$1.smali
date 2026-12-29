@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lokhttp3/internal/concurrent/TaskQueue;->execute(Ljava/lang/String;JZLzf/a;)V
+    value = Lokhttp3/internal/concurrent/TaskQueue;->execute(Ljava/lang/String;JZLCf/a;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -35,11 +35,11 @@
 
 
 # instance fields
-.field final synthetic $block:Lzf/a;
+.field final synthetic $block:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -51,15 +51,15 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;ZLzf/a;)V
+.method public constructor <init>(Ljava/lang/String;ZLCf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
             "Z",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -68,7 +68,7 @@
 
     iput-boolean p2, p0, Lokhttp3/internal/concurrent/TaskQueue$execute$1;->$cancelable:Z
 
-    iput-object p3, p0, Lokhttp3/internal/concurrent/TaskQueue$execute$1;->$block:Lzf/a;
+    iput-object p3, p0, Lokhttp3/internal/concurrent/TaskQueue$execute$1;->$block:LCf/a;
 
     invoke-direct {p0, p1, p2}, Lokhttp3/internal/concurrent/Task;-><init>(Ljava/lang/String;Z)V
 
@@ -80,9 +80,9 @@
 .method public runOnce()J
     .locals 2
 
-    iget-object p0, p0, Lokhttp3/internal/concurrent/TaskQueue$execute$1;->$block:Lzf/a;
+    iget-object p0, p0, Lokhttp3/internal/concurrent/TaskQueue$execute$1;->$block:LCf/a;
 
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
 
     const-wide/16 v0, -0x1
 

@@ -2,5 +2,5 @@
 <shape android:shape="rectangle"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <solid android:color="@android:color/white" />
-    <size android:height="@dimen/c_1" />
+    <size android:height="@dimen/c_5" />
 </shape>

@@ -40,7 +40,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -54,37 +54,37 @@
 .method public final onPageScrollStateChanged(I)V
     .locals 5
 
-    const/4 v0, 0x2
+    iget-object v0, p0, Lcom/android/camera/guide/Banner$b;->d:Lcom/android/camera/guide/Banner;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x2
 
-    iget-object v2, p0, Lcom/android/camera/guide/Banner$b;->d:Lcom/android/camera/guide/Banner;
+    const/4 v2, 0x1
 
     if-eqz p1, :cond_2
 
-    if-eq p1, v1, :cond_0
+    if-eq p1, v2, :cond_0
 
-    if-eq p1, v0, :cond_1
+    if-eq p1, v1, :cond_1
 
     goto :goto_1
 
     :cond_0
-    invoke-virtual {v2}, Landroid/view/View;->getHandler()Landroid/os/Handler;
+    invoke-virtual {v0}, Landroid/view/View;->getHandler()Landroid/os/Handler;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget-object v3, v2, Lcom/android/camera/guide/Banner;->d:Lcom/android/camera/guide/Banner$a;
+    iget-object v3, v0, Lcom/android/camera/guide/Banner;->d:Lcom/android/camera/guide/Banner$a;
 
-    invoke-virtual {v0, v3}, Landroid/os/Handler;->hasCallbacks(Ljava/lang/Runnable;)Z
+    invoke-virtual {v1, v3}, Landroid/os/Handler;->hasCallbacks(Ljava/lang/Runnable;)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_1
+    if-eqz v1, :cond_1
 
-    invoke-virtual {v2}, Lcom/android/camera/guide/Banner;->h()V
+    invoke-virtual {v0}, Lcom/android/camera/guide/Banner;->h()V
 
     :cond_1
-    iput-boolean v1, p0, Lcom/android/camera/guide/Banner$b;->b:Z
+    iput-boolean v2, p0, Lcom/android/camera/guide/Banner$b;->b:Z
 
     goto :goto_1
 
@@ -99,38 +99,38 @@
 
     if-eq p0, v4, :cond_5
 
-    iget-object v4, v2, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v4, v0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean v4, v4, Ld3/b;->d:Z
+    iget-boolean v4, v4, Lf3/c;->d:Z
 
     if-eqz v4, :cond_5
 
     if-nez p0, :cond_3
 
-    invoke-virtual {v2}, Lcom/android/camera/guide/Banner;->getRealCount()I
+    invoke-virtual {v0}, Lcom/android/camera/guide/Banner;->getRealCount()I
 
     move-result p0
 
-    invoke-virtual {v2, p0, v3}, Lcom/android/camera/guide/Banner;->d(IZ)V
+    invoke-virtual {v0, p0, v3}, Lcom/android/camera/guide/Banner;->d(IZ)V
 
     goto :goto_1
 
     :cond_3
-    invoke-virtual {v2}, Lcom/android/camera/guide/Banner;->getItemCount()I
+    invoke-virtual {v0}, Lcom/android/camera/guide/Banner;->getItemCount()I
 
     move-result v4
 
-    sub-int/2addr v4, v1
+    sub-int/2addr v4, v2
 
     if-ne p0, v4, :cond_5
 
-    iget-object p0, v2, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object p0, v0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean p0, p0, Ld3/b;->d:Z
+    iget-boolean p0, p0, Lf3/c;->d:Z
 
     if-eqz p0, :cond_4
 
-    move p0, v0
+    move p0, v1
 
     goto :goto_0
 
@@ -138,13 +138,13 @@
     move p0, v3
 
     :goto_0
-    div-int/2addr p0, v0
+    div-int/2addr p0, v1
 
-    invoke-virtual {v2, p0, v3}, Lcom/android/camera/guide/Banner;->d(IZ)V
+    invoke-virtual {v0, p0, v3}, Lcom/android/camera/guide/Banner;->d(IZ)V
 
     :cond_5
     :goto_1
-    iget-object p0, v2, Lcom/android/camera/guide/Banner;->e:Ljava/util/ArrayList;
+    iget-object p0, v0, Lcom/android/camera/guide/Banner;->e:Ljava/util/ArrayList;
 
     invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -177,21 +177,21 @@
 .method public final onPageScrolled(IFI)V
     .locals 3
 
-    iget-boolean v0, p0, Lcom/android/camera/guide/Banner$b;->c:Z
+    iget-object v0, p0, Lcom/android/camera/guide/Banner$b;->d:Lcom/android/camera/guide/Banner;
 
-    iget-object p0, p0, Lcom/android/camera/guide/Banner$b;->d:Lcom/android/camera/guide/Banner;
+    iget-boolean p0, p0, Lcom/android/camera/guide/Banner$b;->c:Z
 
-    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v1, v0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean v1, v1, Ld3/b;->d:Z
+    iget-boolean v1, v1, Lf3/c;->d:Z
 
     const/4 v2, 0x1
 
     if-eqz v1, :cond_1
 
-    if-eqz v0, :cond_0
+    if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getCurrentItem()I
+    invoke-virtual {v0}, Lcom/android/camera/guide/Banner;->getCurrentItem()I
 
     move-result p1
 
@@ -200,27 +200,27 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getRealCount()I
+    invoke-virtual {v0}, Lcom/android/camera/guide/Banner;->getRealCount()I
 
     move-result v1
 
-    invoke-static {p1, v1, v2}, Ld3/b;->a(IIZ)I
+    invoke-static {p1, v1, v2}, Lf3/c;->a(IIZ)I
 
     move-result p1
 
     goto :goto_0
 
     :cond_1
-    invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getCurrentItem()I
+    invoke-virtual {v0}, Lcom/android/camera/guide/Banner;->getCurrentItem()I
 
     move-result p1
 
     :goto_0
-    iget-object v1, p0, Lcom/android/camera/guide/Banner;->e:Ljava/util/ArrayList;
+    iget-object v1, v0, Lcom/android/camera/guide/Banner;->e:Ljava/util/ArrayList;
 
     if-eqz v1, :cond_4
 
-    invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getCurrentItem()I
+    invoke-virtual {v0}, Lcom/android/camera/guide/Banner;->getCurrentItem()I
 
     move-result v1
 
@@ -228,10 +228,10 @@
 
     if-eq p1, v1, :cond_2
 
-    if-eqz v0, :cond_4
+    if-eqz p0, :cond_4
 
     :cond_2
-    iget-object p0, p0, Lcom/android/camera/guide/Banner;->e:Ljava/util/ArrayList;
+    iget-object p0, v0, Lcom/android/camera/guide/Banner;->e:Ljava/util/ArrayList;
 
     invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -290,9 +290,9 @@
 
     iget-object p0, p0, Lcom/android/camera/guide/Banner$b;->d:Lcom/android/camera/guide/Banner;
 
-    iget-object v3, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v3, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean v3, v3, Ld3/b;->d:Z
+    iget-boolean v3, v3, Lf3/c;->d:Z
 
     if-eqz v3, :cond_2
 
@@ -311,7 +311,7 @@
 
     move-result v2
 
-    invoke-static {p1, v2, v1}, Ld3/b;->a(IIZ)I
+    invoke-static {p1, v2, v1}, Lf3/c;->a(IIZ)I
 
     move-result v2
 
@@ -350,9 +350,9 @@
     goto :goto_2
 
     :cond_4
-    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
-    iget-boolean v1, v1, Ld3/b;->a:Z
+    iget-boolean v1, v1, Lf3/c;->a:Z
 
     if-eqz v1, :cond_5
 

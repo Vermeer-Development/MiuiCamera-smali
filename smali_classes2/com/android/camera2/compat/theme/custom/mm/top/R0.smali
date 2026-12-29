@@ -3,48 +3,73 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements Landroid/view/View$OnClickListener;
 
 
 # instance fields
-.field public final synthetic a:Lb0/c0;
-
-.field public final synthetic b:I
-
-.field public final synthetic c:I
+.field public final synthetic a:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lb0/c0;II)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
+    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/R0;->a:I
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/R0;->a:Lb0/c0;
-
-    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/R0;->b:I
-
-    iput p3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/R0;->c:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final onClick(Landroid/view/View;)V
+    .locals 1
 
-    check-cast p1, LV3/B;
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/R0;->a:I
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/R0;->a:Lb0/c0;
+    packed-switch p0, :pswitch_data_0
 
-    iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/R0;->b:I
+    invoke-static {}, Ll4/a;->g()Z
 
-    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/R0;->c:I
+    move-result p0
 
-    invoke-static {v0, v1, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->d0(Lb0/c0;IILV3/B;)Lkf/A;
+    if-eqz p0, :cond_0
+
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    return-object p0
+    new-instance p1, Lcom/xiaomi/microfilm/milive/mode/b;
+
+    const/16 v0, 0x10
+
+    invoke-direct {p1, v0}, Lcom/xiaomi/microfilm/milive/mode/b;-><init>(I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :cond_0
+    return-void
+
+    :pswitch_0
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->f1(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_1
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->N0(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_2
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->r3(Landroid/view/View;)V
+
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

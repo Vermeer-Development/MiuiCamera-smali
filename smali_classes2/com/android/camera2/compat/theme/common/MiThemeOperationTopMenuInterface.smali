@@ -25,7 +25,7 @@
 .method public abstract getColorCircleBackgroundView(Lcom/android/camera/ui/ColorCircleBackgroundView;)V
 .end method
 
-.method public abstract getConfigSelectColor(Landroid/content/Context;ZLcom/airbnb/lottie/LottieAnimationView;FLr2/a;Landroid/widget/TextView;Landroid/view/View;)V
+.method public abstract getConfigSelectColor(Landroid/content/Context;ZLcom/airbnb/lottie/LottieAnimationView;FLt2/a;Landroid/widget/TextView;Landroid/view/View;)V
 .end method
 
 .method public abstract getCvTypeComponentDataItems(Ljava/util/List;)V
@@ -102,13 +102,13 @@
 .method public getTimerBurstSeekBarInfinityColor()I
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060a59
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 

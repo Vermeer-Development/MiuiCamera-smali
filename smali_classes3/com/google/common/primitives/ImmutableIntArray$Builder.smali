@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
-.end annotation
-
 .annotation system Ldalvik/annotation/EnclosingClass;
     value = Lcom/google/common/primitives/ImmutableIntArray;
 .end annotation
@@ -112,6 +109,8 @@
 # virtual methods
 .method public add(I)Lcom/google/common/primitives/ImmutableIntArray$Builder;
     .locals 3
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     const/4 v0, 0x1
 
@@ -132,6 +131,8 @@
 
 .method public addAll(Lcom/google/common/primitives/ImmutableIntArray;)Lcom/google/common/primitives/ImmutableIntArray$Builder;
     .locals 5
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     .line 11
     invoke-virtual {p1}, Lcom/google/common/primitives/ImmutableIntArray;->length()I
@@ -175,6 +176,9 @@
 
 .method public addAll(Ljava/lang/Iterable;)Lcom/google/common/primitives/ImmutableIntArray$Builder;
     .locals 1
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -233,6 +237,9 @@
 
 .method public addAll(Ljava/util/Collection;)Lcom/google/common/primitives/ImmutableIntArray$Builder;
     .locals 4
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -291,6 +298,8 @@
 
 .method public addAll([I)Lcom/google/common/primitives/ImmutableIntArray$Builder;
     .locals 4
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     .line 1
     array-length v0, p1
@@ -322,8 +331,6 @@
 
 .method public build()Lcom/google/common/primitives/ImmutableIntArray;
     .locals 4
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
 
     iget v0, p0, Lcom/google/common/primitives/ImmutableIntArray$Builder;->count:I
 
@@ -333,7 +340,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Lcom/google/common/primitives/ImmutableIntArray;
@@ -348,8 +355,5 @@
 
     invoke-direct {v0, v1, v3, p0, v2}, Lcom/google/common/primitives/ImmutableIntArray;-><init>([IIILcom/google/common/primitives/ImmutableIntArray$1;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method

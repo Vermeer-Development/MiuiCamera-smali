@@ -246,7 +246,7 @@
 
     const-string v2, " but "
 
-    invoke-static {v1, p2, v2, v0}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p2, v2, v0}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -678,7 +678,7 @@
 
     const-string p1, "ms"
 
-    invoke-static {v0, v1, p1, v3}, LA/X;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v1, p1, v3}, LC/L;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -990,7 +990,7 @@
 
     const-string v7, "Result of oat file %s is "
 
-    invoke-static {v7, v6}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v7, v6}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v7
 
@@ -1012,7 +1012,7 @@
 
     invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3, p0}, LA3/E2;->e(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v3, p0}, LC/X2;->c(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

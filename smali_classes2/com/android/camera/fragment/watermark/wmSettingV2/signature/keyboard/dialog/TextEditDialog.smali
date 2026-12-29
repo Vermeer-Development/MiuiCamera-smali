@@ -143,7 +143,7 @@
 
 .field public i:I
 
-.field public j:LQ2/i;
+.field public j:LS2/h;
 
 .field public k:I
 
@@ -153,7 +153,7 @@
 
 .field public n:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;
 
-.field public final o:LQ2/h;
+.field public final o:LS2/g;
 
 
 # direct methods
@@ -184,27 +184,25 @@
 
     iput p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->g:I
 
-    new-instance p1, LQ2/h;
+    new-instance p1, LS2/g;
 
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p1, p0}, LS2/g;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;)V
 
-    iput-object p0, p1, LQ2/h;->b:Ljava/lang/Object;
-
-    iput-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->o:LQ2/h;
+    iput-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->o:LS2/g;
 
     return-void
 .end method
 
-.method public static bb(Landroid/graphics/Bitmap;Z)Landroid/net/Uri;
+.method public static hb(Landroid/graphics/Bitmap;Z)Landroid/net/Uri;
     .locals 7
 
     const/4 v0, 0x0
 
     if-eqz p0, :cond_9
 
-    sget-object v1, Lx9/H;->a:Lx9/H;
+    sget-object v1, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v1}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v1}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v2
 
@@ -255,19 +253,16 @@
 
     invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-static {p0, v2, v0, v0, v3}, Lb3/h;->b(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/net/Uri;
+    invoke-static {p0, v2, v0, v0, v3}, Ld3/i;->b(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/net/Uri;
 
     move-result-object p0
 
-    :goto_2
-    move-object v0, p0
-
-    goto/16 :goto_5
+    return-object p0
 
     :cond_3
     const/4 p1, -0x1
 
-    invoke-static {p0, p1, v3}, Lb3/h;->a(Landroid/graphics/Bitmap;IZ)Landroid/graphics/Bitmap;
+    invoke-static {p0, p1, v3}, Ld3/i;->a(Landroid/graphics/Bitmap;IZ)Landroid/graphics/Bitmap;
 
     move-result-object p1
 
@@ -278,18 +273,18 @@
     :cond_4
     const/high16 v4, -0x1000000
 
-    invoke-static {p0, v4, v3}, Lb3/h;->a(Landroid/graphics/Bitmap;IZ)Landroid/graphics/Bitmap;
+    invoke-static {p0, v4, v3}, Ld3/i;->a(Landroid/graphics/Bitmap;IZ)Landroid/graphics/Bitmap;
 
     move-result-object v3
 
     if-nez v3, :cond_5
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_5
     move-object p0, v3
 
-    :goto_3
+    :goto_2
     new-instance v3, Ljava/text/SimpleDateFormat;
 
     const-string/jumbo v5, "yyyyMMdd_HHmmss"
@@ -312,13 +307,13 @@
 
     const/4 v6, 0x0
 
-    invoke-static {p1, v2, v3, v5, v6}, Lb3/h;->b(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/net/Uri;
+    invoke-static {p1, v2, v3, v5, v6}, Ld3/i;->b(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/net/Uri;
 
     move-result-object p1
 
     const-string v5, "black"
 
-    invoke-static {p0, v2, v3, v5, v6}, Lb3/h;->b(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/net/Uri;
+    invoke-static {p0, v2, v3, v5, v6}, Ld3/i;->b(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/net/Uri;
 
     move-result-object p0
 
@@ -346,13 +341,13 @@
 
     invoke-static {v5, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {v1}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v1}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v1
 
     if-eqz v1, :cond_6
 
-    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->t()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->w()Ljava/lang/String;
 
     move-result-object v0
 
@@ -367,7 +362,7 @@
     :cond_6
     if-nez v0, :cond_7
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_7
     invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
@@ -376,204 +371,19 @@
 
     if-ne v4, v0, :cond_8
 
-    goto :goto_2
+    return-object p0
 
     :cond_8
-    :goto_4
-    move-object v0, p1
+    :goto_3
+    return-object p1
 
     :cond_9
-    :goto_5
     return-object v0
 .end method
 
 
 # virtual methods
-.method public final Ha()V
-    .locals 3
-
-    const/4 v0, 0x0
-
-    iput v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->l:I
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
-
-    move-result-object v1
-
-    const-string v2, "input_method"
-
-    invoke-virtual {v1, v2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    const-string v2, "null cannot be cast to non-null type android.view.inputmethod.InputMethodManager"
-
-    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
-    check-cast v1, Landroid/view/inputmethod/InputMethodManager;
-
-    iget-object v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
-
-    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
-
-    iget-object v2, v2, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->a:Landroid/widget/LinearLayout;
-
-    invoke-virtual {v2}, Landroid/view/View;->getWindowToken()Landroid/os/IBinder;
-
-    move-result-object v2
-
-    invoke-virtual {v1, v2, v0}, Landroid/view/inputmethod/InputMethodManager;->hideSoftInputFromWindow(Landroid/os/IBinder;I)Z
-
-    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
-
-    invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
-
-    iget-object p0, p0, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->b:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;
-
-    invoke-virtual {p0}, Landroid/view/View;->clearFocus()V
-
-    return-void
-.end method
-
-.method public final J9()V
-    .locals 6
-
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
-
-    invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
-
-    iget-object v0, v0, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->b:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;
-
-    invoke-virtual {v0}, Landroidx/appcompat/widget/AppCompatEditText;->getText()Landroid/text/Editable;
-
-    move-result-object v0
-
-    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_2
-
-    const-string v2, "checkContent: "
-
-    invoke-virtual {v2, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v2
-
-    const/4 v3, 0x0
-
-    new-array v4, v3, [Ljava/lang/Object;
-
-    const-string v5, "TextEditDialog"
-
-    invoke-static {v5, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-static {v0}, LQg/p;->R(Ljava/lang/CharSequence;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    iget-boolean v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/GalleryDialogFragment;->a:Z
-
-    if-eqz v0, :cond_0
-
-    iput-boolean v3, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/GalleryDialogFragment;->a:Z
-
-    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
-
-    :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Qa()V
-
-    return-void
-
-    :cond_1
-    sget-object v2, LSg/V;->a:LZg/c;
-
-    sget-object v2, LZg/b;->a:LZg/b;
-
-    invoke-static {v2}, LSg/F;->a(Lof/h;)LXg/c;
-
-    move-result-object v2
-
-    new-instance v3, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog$b;
-
-    const/4 v4, 0x0
-
-    invoke-direct {v3, v1, v0, p0, v4}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog$b;-><init>(Landroid/content/Context;Ljava/lang/String;Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;Lof/e;)V
-
-    const/4 p0, 0x3
-
-    invoke-static {v2, v4, v4, v3, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
-
-    :cond_2
-    return-void
-.end method
-
-.method public final Qa()V
-    .locals 4
-
-    sget-object v0, Lx9/H;->a:Lx9/H;
-
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_0
-
-    iget-object v1, v1, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {v1}, Lx9/M;->b()Ljava/lang/String;
-
-    move-result-object v1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v1, 0x0
-
-    :goto_0
-    if-eqz v1, :cond_3
-
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
-
-    move-result-object v2
-
-    const/4 v3, 0x1
-
-    if-eqz v2, :cond_1
-
-    invoke-virtual {v2, v3}, Lcom/xiaomi/cam/watermark/b;->f(Z)V
-
-    :cond_1
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_2
-
-    const/4 v2, 0x0
-
-    invoke-virtual {v0, v1, v2}, Lcom/xiaomi/cam/watermark/b;->T(Ljava/lang/String;Z)V
-
-    :cond_2
-    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->m:Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingActivity;
-
-    if-eqz p0, :cond_3
-
-    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingActivity;->Nb(Z)V
-
-    :cond_3
-    return-void
-.end method
-
-.method public final X9(Landroid/content/Context;)Landroid/graphics/Bitmap;
+.method public final Ga(Landroid/content/Context;)Landroid/graphics/Bitmap;
     .locals 6
 
     const/4 v0, 0x0
@@ -631,7 +441,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;->d()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/TextStyle;->e()Ljava/lang/String;
 
     move-result-object p0
 
@@ -756,7 +566,7 @@
     return-object v0
 .end method
 
-.method public final ib(I)V
+.method public final Jb(I)V
     .locals 10
 
     const/4 v0, 0x1
@@ -777,7 +587,7 @@
 
     if-ne v2, p1, :cond_0
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     :cond_0
     iput p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->g:I
@@ -805,9 +615,9 @@
 
     move-result-object v7
 
-    check-cast v7, LW2/d;
+    check-cast v7, LY2/f;
 
-    invoke-virtual {v7, v6}, LW2/d;->d(Z)V
+    invoke-virtual {v7, v6}, LY2/f;->d(Z)V
 
     if-eqz v6, :cond_2
 
@@ -827,9 +637,9 @@
 
     move-result-object v7
 
-    check-cast v7, LW2/d;
+    check-cast v7, LY2/f;
 
-    iget-object v7, v7, LW2/d;->c:Landroid/view/ViewGroup;
+    iget-object v7, v7, LY2/f;->c:Landroid/view/ViewGroup;
 
     new-instance v8, Landroid/widget/FrameLayout$LayoutParams;
 
@@ -847,7 +657,7 @@
     goto :goto_0
 
     :cond_3
-    sget-object v0, LQ2/a;->a:[LQ2/a;
+    sget-object v0, LS2/a;->a:[LS2/a;
 
     if-eqz p1, :cond_4
 
@@ -855,7 +665,7 @@
 
     const-string v1, "] selected"
 
-    invoke-static {v0, p1, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -863,9 +673,9 @@
 
     invoke-static {v3, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Ha()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Na()V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
@@ -900,11 +710,10 @@
 
     invoke-virtual {p1, p0, v4}, Landroid/view/inputmethod/InputMethodManager;->showSoftInput(Landroid/view/View;I)Z
 
-    :goto_2
     return-void
 
     :cond_5
-    :goto_3
+    :goto_2
     const-string p0, "out of subMenuList\'s size or currentTabIndex == index"
 
     new-array p1, v4, [Ljava/lang/Object;
@@ -914,20 +723,66 @@
     return-void
 .end method
 
-.method public final jb()V
+.method public final Na()V
+    .locals 3
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->l:I
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const-string v2, "input_method"
+
+    invoke-virtual {v1, v2}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    const-string v2, "null cannot be cast to non-null type android.view.inputmethod.InputMethodManager"
+
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast v1, Landroid/view/inputmethod/InputMethodManager;
+
+    iget-object v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
+
+    invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    iget-object v2, v2, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->a:Landroid/widget/LinearLayout;
+
+    invoke-virtual {v2}, Landroid/view/View;->getWindowToken()Landroid/os/IBinder;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2, v0}, Landroid/view/inputmethod/InputMethodManager;->hideSoftInputFromWindow(Landroid/os/IBinder;I)Z
+
+    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
+
+    invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    iget-object p0, p0, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->b:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;
+
+    invoke-virtual {p0}, Landroid/view/View;->clearFocus()V
+
+    return-void
+.end method
+
+.method public final Nb()V
     .locals 6
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->X9(Landroid/content/Context;)Landroid/graphics/Bitmap;
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Ga(Landroid/content/Context;)Landroid/graphics/Bitmap;
 
     move-result-object v0
 
     const/4 v1, 0x1
 
-    invoke-static {v0, v1}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->bb(Landroid/graphics/Bitmap;Z)Landroid/net/Uri;
+    invoke-static {v0, v1}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->hb(Landroid/graphics/Bitmap;Z)Landroid/net/Uri;
 
     move-result-object v0
 
@@ -953,7 +808,7 @@
 
     const/4 v5, 0x0
 
-    invoke-static {v0, v3, v5, v4}, LQg/p;->T(Ljava/lang/String;CII)I
+    invoke-static {v0, v3, v5, v4}, LTg/p;->I(Ljava/lang/String;CII)I
 
     move-result v3
 
@@ -963,7 +818,7 @@
 
     move-result-object v0
 
-    const-string/jumbo v3, "substring(...)"
+    const-string v3, "substring(...)"
 
     invoke-static {v0, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -973,24 +828,24 @@
     move-object v0, v2
 
     :goto_1
-    sget-object v3, Lx9/H;->a:Lx9/H;
+    sget-object v3, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v3}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v3}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v4
 
     if-eqz v4, :cond_2
 
-    invoke-virtual {v4, v1}, Lcom/xiaomi/cam/watermark/b;->f(Z)V
+    invoke-virtual {v4, v1}, Lcom/xiaomi/cam/watermark/b;->g(Z)V
 
     :cond_2
     const-string/jumbo v4, "userData/temp/signature/"
 
-    invoke-static {v4, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {v3}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v3}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v4
 
@@ -1007,7 +862,7 @@
     goto :goto_2
 
     :cond_3
-    invoke-virtual {v4}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {v4}, Lcom/xiaomi/cam/watermark/b;->p()LJc/a;
 
     move-result-object v4
 
@@ -1017,27 +872,27 @@
 
     move-result-object v5
 
-    invoke-virtual {v4, v5}, LHc/a;->x(Ljava/lang/String;)V
+    invoke-virtual {v4, v5}, LJc/a;->z(Ljava/lang/String;)V
 
     goto :goto_3
 
     :cond_4
     :goto_2
-    invoke-virtual {v4}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {v4}, Lcom/xiaomi/cam/watermark/b;->p()LJc/a;
 
     move-result-object v4
 
-    invoke-virtual {v4, v2}, LHc/a;->x(Ljava/lang/String;)V
+    invoke-virtual {v4, v2}, LJc/a;->z(Ljava/lang/String;)V
 
     :cond_5
     :goto_3
-    invoke-virtual {v3}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v3}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v4
 
     if-eqz v4, :cond_6
 
-    invoke-virtual {v4}, Lcom/xiaomi/cam/watermark/b;->t()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/xiaomi/cam/watermark/b;->w()Ljava/lang/String;
 
     move-result-object v4
 
@@ -1067,35 +922,30 @@
 
     if-eqz v4, :cond_a
 
-    invoke-virtual {v3}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v3}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v3
 
     if-eqz v3, :cond_8
 
-    iget-object v3, v3, Lcom/xiaomi/cam/watermark/b;->a:Ljava/nio/file/Path;
-
-    goto :goto_6
+    iget-object v2, v3, Lcom/xiaomi/cam/watermark/b;->a:Ljava/nio/file/Path;
 
     :cond_8
-    move-object v3, v2
+    invoke-static {v2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
-    :goto_6
-    invoke-static {v3}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    move-result-object v2
 
-    move-result-object v3
+    new-instance v3, Ljava/io/File;
 
-    new-instance v5, Ljava/io/File;
+    invoke-direct {v3, v2, v0}, Ljava/io/File;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-direct {v5, v3, v0}, Ljava/io/File;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-virtual {v5}, Ljava/io/File;->exists()Z
+    invoke-virtual {v3}, Ljava/io/File;->exists()Z
 
     move-result v0
 
     if-eqz v0, :cond_a
 
-    invoke-virtual {v5}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
 
     move-result-object v0
 
@@ -1107,39 +957,39 @@
 
     invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
 
-    move-result v3
+    move-result v2
 
-    invoke-static {v0, v3, v1}, Lb3/h;->a(Landroid/graphics/Bitmap;IZ)Landroid/graphics/Bitmap;
+    invoke-static {v0, v2, v1}, Ld3/i;->a(Landroid/graphics/Bitmap;IZ)Landroid/graphics/Bitmap;
 
     move-result-object v0
 
     if-nez v0, :cond_9
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_9
-    new-instance v3, Ljava/io/FileOutputStream;
+    new-instance v2, Ljava/io/FileOutputStream;
 
-    invoke-direct {v3, v5}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
+    invoke-direct {v2, v3}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;)V
 
     :try_start_0
-    invoke-static {}, LK2/n;->b()Landroid/graphics/Bitmap$CompressFormat;
+    invoke-static {}, LM2/l;->e()Landroid/graphics/Bitmap$CompressFormat;
 
-    move-result-object v4
+    move-result-object v3
 
-    const/16 v5, 0x64
+    const/16 v4, 0x64
 
-    invoke-virtual {v0, v4, v5, v3}, Landroid/graphics/Bitmap;->compress(Landroid/graphics/Bitmap$CompressFormat;ILjava/io/OutputStream;)Z
+    invoke-virtual {v0, v3, v4, v2}, Landroid/graphics/Bitmap;->compress(Landroid/graphics/Bitmap$CompressFormat;ILjava/io/OutputStream;)Z
 
-    invoke-virtual {v3}, Ljava/io/OutputStream;->flush()V
+    invoke-virtual {v2}, Ljava/io/OutputStream;->flush()V
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-static {v3, v2}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-virtual {v2}, Ljava/io/FileOutputStream;->close()V
 
-    goto :goto_7
+    goto :goto_6
 
     :catchall_0
     move-exception p0
@@ -1152,12 +1002,12 @@
     :catchall_1
     move-exception v0
 
-    invoke-static {v3, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v2, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
 
     :cond_a
-    :goto_7
+    :goto_6
     iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->m:Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingActivity;
 
     if-eqz p0, :cond_b
@@ -1165,6 +1015,144 @@
     invoke-virtual {p0, v1}, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingActivity;->Nb(Z)V
 
     :cond_b
+    return-void
+.end method
+
+.method public final V9()V
+    .locals 6
+
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
+
+    invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+
+    iget-object v0, v0, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->b:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;
+
+    invoke-virtual {v0}, Landroidx/appcompat/widget/AppCompatEditText;->getText()Landroid/text/Editable;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_2
+
+    const-string v2, "checkContent: "
+
+    invoke-virtual {v2, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    new-array v4, v3, [Ljava/lang/Object;
+
+    const-string v5, "TextEditDialog"
+
+    invoke-static {v5, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-static {v0}, LTg/p;->G(Ljava/lang/CharSequence;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    iget-boolean v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/GalleryDialogFragment;->a:Z
+
+    if-eqz v0, :cond_0
+
+    iput-boolean v3, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/GalleryDialogFragment;->a:Z
+
+    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->ab()V
+
+    return-void
+
+    :cond_1
+    sget-object v2, LVg/T;->a:Ldh/c;
+
+    sget-object v2, Ldh/b;->a:Ldh/b;
+
+    invoke-static {v2}, LVg/F;->a(Lrf/g;)Lbh/c;
+
+    move-result-object v2
+
+    new-instance v3, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog$b;
+
+    const/4 v4, 0x0
+
+    invoke-direct {v3, v1, v0, p0, v4}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog$b;-><init>(Landroid/content/Context;Ljava/lang/String;Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;Lrf/e;)V
+
+    const/4 p0, 0x3
+
+    invoke-static {v2, v4, v4, v3, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
+
+    :cond_2
+    return-void
+.end method
+
+.method public final ab()V
+    .locals 4
+
+    sget-object v0, Ly9/I;->m:Ly9/I;
+
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v1}, Ly9/M;->b()Ljava/lang/String;
+
+    move-result-object v1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    if-eqz v1, :cond_3
+
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
+
+    move-result-object v2
+
+    const/4 v3, 0x1
+
+    if-eqz v2, :cond_1
+
+    invoke-virtual {v2, v3}, Lcom/xiaomi/cam/watermark/b;->g(Z)V
+
+    :cond_1
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {v0, v1}, Lcom/xiaomi/cam/watermark/b;->e0(Ljava/lang/String;)V
+
+    :cond_2
+    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->m:Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingActivity;
+
+    if-eqz p0, :cond_3
+
+    invoke-virtual {p0, v3}, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingActivity;->Nb(Z)V
+
+    :cond_3
     return-void
 .end method
 
@@ -1197,7 +1185,7 @@
 
     iget p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->g:I
 
-    sget-object v1, LQ2/a;->a:[LQ2/a;
+    sget-object v1, LS2/a;->a:[LS2/a;
 
     if-nez p1, :cond_1
 
@@ -1207,9 +1195,9 @@
 
     invoke-static {v3, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Ha()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Na()V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->f:Ljava/util/ArrayList;
@@ -1229,14 +1217,13 @@
 
     move-result-object p1
 
-    check-cast p1, LW2/d;
+    check-cast p1, LY2/f;
 
-    invoke-virtual {p1}, LW2/d;->c()V
+    invoke-virtual {p1}, LY2/f;->c()V
 
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method
 
@@ -1345,23 +1332,21 @@
 
     if-eqz v7, :cond_0
 
-    new-instance p2, Lcom/android/camera/databinding/MarkTextEditDialogBinding;
-
-    check-cast p1, Landroid/widget/LinearLayout;
-
-    move-object v0, p2
+    new-instance v0, Lcom/android/camera/databinding/MarkTextEditDialogBinding;
 
     move-object v1, p1
 
+    check-cast v1, Landroid/widget/LinearLayout;
+
     invoke-direct/range {v0 .. v7}, Lcom/android/camera/databinding/MarkTextEditDialogBinding;-><init>(Landroid/widget/LinearLayout;Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;Landroidx/constraintlayout/widget/ConstraintLayout;Landroid/widget/ImageView;Landroid/widget/FrameLayout;Landroid/widget/FrameLayout;Landroid/widget/LinearLayout;)V
 
-    iput-object p2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
+    iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
 
     const-string p0, "getRoot(...)"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    return-object p1
+    return-object v1
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
@@ -1400,7 +1385,7 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->j:LQ2/i;
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->j:LS2/h;
 
     if-eqz v0, :cond_0
 
@@ -1413,7 +1398,7 @@
     invoke-virtual {v1, v0}, Landroid/widget/TextView;->removeTextChangedListener(Landroid/text/TextWatcher;)V
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Ha()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Na()V
 
     return-void
 .end method
@@ -1446,9 +1431,9 @@
     invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Qa()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->ab()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Ha()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Na()V
 
     return-void
 .end method
@@ -1462,7 +1447,7 @@
 
     if-ne p2, p1, :cond_1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Qa()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->ab()V
 
     iget-boolean p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/GalleryDialogFragment;->a:Z
 
@@ -1482,373 +1467,349 @@
 .end method
 
 .method public final onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
-    .locals 20
+    .locals 19
 
     move-object/from16 v0, p0
 
     const/4 v1, 0x1
 
-    const/4 v2, 0x0
+    const/4 v2, 0x2
 
-    const-string/jumbo v3, "view"
+    const/4 v3, 0x0
 
-    move-object/from16 v4, p1
+    const-string/jumbo v4, "view"
 
-    invoke-static {v4, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-object/from16 v5, p1
+
+    invoke-static {v5, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-super/range {p0 .. p2}, Landroidx/fragment/app/Fragment;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/DialogFragment;->getDialog()Landroid/app/Dialog;
+    invoke-virtual {v0}, Landroidx/fragment/app/DialogFragment;->getDialog()Landroid/app/Dialog;
 
-    move-result-object v3
+    move-result-object v4
 
-    if-eqz v3, :cond_4
+    if-eqz v4, :cond_4
 
-    invoke-virtual {v3}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
+    invoke-virtual {v4}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
 
-    move-result-object v3
+    move-result-object v4
 
-    if-eqz v3, :cond_4
+    if-eqz v4, :cond_4
 
-    invoke-static {v3, v2}, Landroidx/core/view/WindowCompat;->setDecorFitsSystemWindows(Landroid/view/Window;Z)V
+    invoke-static {v4, v3}, Landroidx/core/view/WindowCompat;->setDecorFitsSystemWindows(Landroid/view/Window;Z)V
 
-    const/4 v4, 0x4
+    const/4 v5, 0x4
 
-    invoke-virtual {v3, v4}, Landroid/view/Window;->setSoftInputMode(I)V
+    invoke-virtual {v4, v5}, Landroid/view/Window;->setSoftInputMode(I)V
 
-    sget-boolean v4, LG7/c;->m:Z
+    sget-boolean v5, LI7/d;->m:Z
 
-    if-eqz v4, :cond_0
+    if-eqz v5, :cond_0
 
-    iget-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
+    iget-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
 
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v5}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget-object v4, v4, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->e:Landroid/widget/FrameLayout;
+    iget-object v5, v5, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->e:Landroid/widget/FrameLayout;
 
-    const/16 v5, 0x8
+    const/16 v6, 0x8
 
-    invoke-virtual {v4, v5}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v5, v6}, Landroid/view/View;->setVisibility(I)V
 
     :cond_0
-    iget-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
+    iget-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
 
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v5}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget-object v4, v4, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->b:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;
+    iget-object v5, v5, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->b:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;
 
-    invoke-virtual {v4}, Landroid/view/View;->requestFocus()Z
+    invoke-virtual {v5}, Landroid/view/View;->requestFocus()Z
 
-    invoke-virtual {v3}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
+    invoke-virtual {v4}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
 
-    move-result-object v4
+    move-result-object v5
 
-    if-eqz v4, :cond_2
+    if-eqz v5, :cond_2
 
-    const v5, 0x7f15022d
+    const v6, 0x7f15022d
 
-    iput v5, v4, Landroid/view/WindowManager$LayoutParams;->windowAnimations:I
+    iput v6, v5, Landroid/view/WindowManager$LayoutParams;->windowAnimations:I
 
-    const/4 v5, -0x1
+    const/4 v6, -0x1
 
-    iput v5, v4, Landroid/view/WindowManager$LayoutParams;->width:I
+    iput v6, v5, Landroid/view/WindowManager$LayoutParams;->width:I
 
-    iput v5, v4, Landroid/view/WindowManager$LayoutParams;->height:I
+    iput v6, v5, Landroid/view/WindowManager$LayoutParams;->height:I
 
-    sget v5, Landroid/os/Build$VERSION;->SDK_INT:I
+    sget v6, Landroid/os/Build$VERSION;->SDK_INT:I
 
-    const/16 v6, 0x1e
+    const/16 v7, 0x1e
 
-    if-lt v5, v6, :cond_1
+    if-lt v6, v7, :cond_1
 
-    const/4 v5, 0x3
+    const/4 v6, 0x3
 
-    iput v5, v4, Landroid/view/WindowManager$LayoutParams;->layoutInDisplayCutoutMode:I
+    iput v6, v5, Landroid/view/WindowManager$LayoutParams;->layoutInDisplayCutoutMode:I
 
     :cond_1
-    invoke-virtual {v3, v4}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
+    invoke-virtual {v4, v5}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
 
-    invoke-virtual {v3, v4}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
+    invoke-virtual {v4, v5}, Landroid/view/Window;->setAttributes(Landroid/view/WindowManager$LayoutParams;)V
 
     :cond_2
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v4
+    move-result-object v5
 
-    if-eqz v4, :cond_3
+    if-eqz v5, :cond_3
 
-    new-instance v5, Landroid/graphics/drawable/ColorDrawable;
+    new-instance v6, Landroid/graphics/drawable/ColorDrawable;
 
-    const v6, 0x7f060b03
+    const v7, 0x7f060b03
 
-    invoke-virtual {v4, v6}, Landroid/content/Context;->getColor(I)I
+    invoke-virtual {v5, v7}, Landroid/content/Context;->getColor(I)I
 
-    move-result v4
+    move-result v5
 
-    invoke-direct {v5, v4}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
+    invoke-direct {v6, v5}, Landroid/graphics/drawable/ColorDrawable;-><init>(I)V
 
     goto :goto_0
 
     :cond_3
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
     :goto_0
-    invoke-virtual {v3, v5}, Landroid/view/Window;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v4, v6}, Landroid/view/Window;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/DialogFragment;->getDialog()Landroid/app/Dialog;
-
-    move-result-object v3
-
-    invoke-static {v3}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
-
-    invoke-virtual {v3, v0}, Landroid/app/Dialog;->setOnKeyListener(Landroid/content/DialogInterface$OnKeyListener;)V
-
-    :cond_4
-    new-instance v3, Landroid/widget/LinearLayout$LayoutParams;
-
-    const/4 v4, -0x2
-
-    invoke-direct {v3, v2, v4}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
-
-    const/high16 v4, 0x3f800000    # 1.0f
-
-    iput v4, v3, Landroid/widget/LinearLayout$LayoutParams;->weight:F
-
-    invoke-static {}, LQ2/a;->values()[LQ2/a;
+    invoke-virtual {v0}, Landroidx/fragment/app/DialogFragment;->getDialog()Landroid/app/Dialog;
 
     move-result-object v4
 
-    array-length v5, v4
+    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    move v6, v2
+    invoke-virtual {v4, v0}, Landroid/app/Dialog;->setOnKeyListener(Landroid/content/DialogInterface$OnKeyListener;)V
+
+    :cond_4
+    new-instance v4, Landroid/widget/LinearLayout$LayoutParams;
+
+    const/4 v5, -0x2
+
+    invoke-direct {v4, v3, v5}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
+    const/high16 v5, 0x3f800000    # 1.0f
+
+    iput v5, v4, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+
+    invoke-static {}, LS2/a;->values()[LS2/a;
+
+    move-result-object v5
+
+    array-length v6, v5
+
+    move v7, v3
 
     :goto_1
-    iget-object v7, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->f:Ljava/util/ArrayList;
+    iget-object v8, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->f:Ljava/util/ArrayList;
 
-    if-ge v6, v5, :cond_7
+    if-ge v7, v6, :cond_7
 
-    aget-object v8, v4, v6
+    aget-object v9, v5, v7
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/FragmentActivity;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/FragmentActivity;
 
-    move-result-object v15
+    move-result-object v11
 
-    const-string v9, "requireActivity(...)"
+    const-string v10, "requireActivity(...)"
 
-    invoke-static {v15, v9}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v11, v10}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getViewLifecycleOwner()Landroidx/lifecycle/LifecycleOwner;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getViewLifecycleOwner()Landroidx/lifecycle/LifecycleOwner;
 
-    move-result-object v14
+    move-result-object v12
 
-    const-string v9, "getViewLifecycleOwner(...)"
+    const-string v10, "getViewLifecycleOwner(...)"
 
-    invoke-static {v14, v9}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v12, v10}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v9, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
+    iget-object v10, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
 
-    invoke-static {v9}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v10}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget-object v12, v9, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->f:Landroid/widget/FrameLayout;
+    iget-object v13, v10, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->f:Landroid/widget/FrameLayout;
 
-    new-instance v13, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog$a;
+    new-instance v10, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog$a;
 
-    invoke-direct {v13, v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog$a;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;)V
+    invoke-direct {v10, v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog$a;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;)V
 
-    invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v9}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {v8}, Ljava/lang/Enum;->ordinal()I
+    invoke-virtual {v9}, Ljava/lang/Enum;->ordinal()I
 
-    move-result v9
+    move-result v14
 
-    if-eqz v9, :cond_6
+    if-eqz v14, :cond_6
 
-    if-ne v9, v1, :cond_5
+    if-ne v14, v1, :cond_5
 
-    new-instance v11, LW2/b;
+    move-object v14, v10
 
-    const v16, 0x7f141064
+    new-instance v10, LY2/c;
 
-    const v17, 0x7f080d6d
+    move-object v15, v14
 
-    const/16 v18, 0x0
+    const v14, 0x7f1411ec
 
-    move-object v9, v11
+    move-object/from16 v16, v15
 
-    move-object v10, v15
+    const v15, 0x7f080d71
 
-    move-object v2, v11
+    move-object/from16 v17, v16
 
-    move-object v11, v14
+    const/16 v16, 0x0
 
-    move-object v1, v13
+    move/from16 v18, v1
 
-    move/from16 v13, v16
+    move-object/from16 v1, v17
 
-    move-object/from16 v19, v14
+    invoke-direct/range {v10 .. v16}, LY2/f;-><init>(Landroidx/fragment/app/FragmentActivity;Landroidx/lifecycle/LifecycleOwner;Landroid/view/ViewGroup;IIZ)V
 
-    move/from16 v14, v17
+    iput-object v11, v10, LY2/c;->f:Landroidx/fragment/app/FragmentActivity;
 
-    move-object/from16 p1, v4
-
-    move-object v4, v15
-
-    move/from16 v15, v18
-
-    invoke-direct/range {v9 .. v15}, LW2/d;-><init>(Landroidx/fragment/app/FragmentActivity;Landroidx/lifecycle/LifecycleOwner;Landroid/view/ViewGroup;IIZ)V
-
-    iput-object v4, v2, LW2/b;->f:Landroidx/fragment/app/FragmentActivity;
-
-    iput-object v1, v2, LW2/b;->k:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog$a;
+    iput-object v1, v10, LY2/c;->k:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog$a;
 
     new-instance v1, Landroidx/lifecycle/ViewModelProvider;
 
     invoke-direct {v1, v0}, Landroidx/lifecycle/ViewModelProvider;-><init>(Landroidx/lifecycle/ViewModelStoreOwner;)V
 
-    const-class v9, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel;
+    const-class v13, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel;
 
-    invoke-virtual {v1, v9}, Landroidx/lifecycle/ViewModelProvider;->get(Ljava/lang/Class;)Landroidx/lifecycle/ViewModel;
+    invoke-virtual {v1, v13}, Landroidx/lifecycle/ViewModelProvider;->get(Ljava/lang/Class;)Landroidx/lifecycle/ViewModel;
 
     move-result-object v1
 
     check-cast v1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel;
 
-    iput-object v1, v2, LW2/b;->g:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel;
+    iput-object v1, v10, LY2/c;->g:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel;
 
     iget-object v1, v1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/menu/DialogFontMenuViewModel;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/UnStickLiveData;
 
-    new-instance v9, LA/M;
+    new-instance v13, LY2/a;
 
-    const/4 v10, 0x1
+    invoke-direct {v13, v10}, LY2/a;-><init>(LY2/c;)V
 
-    invoke-direct {v9, v2, v10}, LA/M;-><init>(Ljava/lang/Object;I)V
+    invoke-virtual {v1, v12, v13}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/UnStickLiveData;->observe(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Observer;)V
 
-    move-object/from16 v11, v19
-
-    invoke-virtual {v1, v11, v9}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/UnStickLiveData;->observe(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Observer;)V
-
-    invoke-virtual {v4}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v11}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object v1
 
-    const v9, 0x7f0c0075
+    const v12, 0x7f0c0075
 
-    invoke-virtual {v1, v9}, Landroid/content/res/Resources;->getInteger(I)I
+    invoke-virtual {v1, v12}, Landroid/content/res/Resources;->getInteger(I)I
 
     move-result v1
 
-    new-instance v9, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TextEditStyleItemDecoration;
+    new-instance v12, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TextEditStyleItemDecoration;
 
-    invoke-virtual {v4}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v11}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v10
+    move-result-object v13
 
-    const v11, 0x7f07133c
+    const v14, 0x7f07133c
 
-    invoke-virtual {v10, v11}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v13, v14}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    invoke-virtual {v4}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v11}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v10
+    move-result-object v13
 
-    invoke-virtual {v10, v11}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+    invoke-virtual {v13, v14}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
-    move-result v10
+    move-result v13
 
-    invoke-direct {v9}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;-><init>()V
+    invoke-direct {v12}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;-><init>()V
 
-    iput v1, v9, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TextEditStyleItemDecoration;->a:I
+    iput v1, v12, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TextEditStyleItemDecoration;->a:I
 
-    iput v10, v9, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TextEditStyleItemDecoration;->b:I
+    iput v13, v12, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TextEditStyleItemDecoration;->b:I
 
-    iput-object v9, v2, LW2/b;->j:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TextEditStyleItemDecoration;
+    iput-object v12, v10, LY2/c;->j:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TextEditStyleItemDecoration;
 
-    iget-object v10, v2, LW2/b;->h:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView;
+    iget-object v13, v10, LY2/c;->h:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView;
 
-    invoke-virtual {v10, v9}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
+    invoke-virtual {v13, v12}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
 
-    new-instance v9, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;
+    new-instance v12, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;
 
-    iget-object v10, v2, LW2/b;->l:Ljava/util/ArrayList;
+    iget-object v13, v10, LY2/c;->l:Ljava/util/ArrayList;
 
-    invoke-direct {v9}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter;-><init>()V
+    invoke-direct {v12}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter;-><init>()V
 
-    iput-object v10, v9, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;->d:Ljava/util/ArrayList;
+    iput-object v13, v12, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;->d:Ljava/util/ArrayList;
 
-    invoke-static {v4}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+    invoke-static {v11}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
-    move-result-object v10
+    move-result-object v13
 
-    iput-object v10, v9, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;->e:Landroid/view/LayoutInflater;
+    iput-object v13, v12, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;->e:Landroid/view/LayoutInflater;
 
-    iput-object v9, v2, LW2/b;->i:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;
+    iput-object v12, v10, LY2/c;->i:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;
 
-    iget-object v9, v2, LW2/b;->h:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView;
+    iget-object v12, v10, LY2/c;->h:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView;
 
-    new-instance v10, Landroidx/recyclerview/widget/GridLayoutManager;
+    new-instance v13, Landroidx/recyclerview/widget/GridLayoutManager;
 
-    invoke-direct {v10, v4, v1}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v13, v11, v1}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;I)V
 
-    invoke-virtual {v9, v10}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+    invoke-virtual {v12, v13}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
-    iget-object v1, v2, LW2/b;->h:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView;
+    iget-object v1, v10, LY2/c;->h:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView;
 
-    iget-object v4, v2, LW2/b;->i:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;
+    iget-object v11, v10, LY2/c;->i:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;
 
-    invoke-virtual {v1, v4}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+    invoke-virtual {v1, v11}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    iget-object v1, v2, LW2/b;->i:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;
+    iget-object v1, v10, LY2/c;->i:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TypeFaceAdapter;
 
-    new-instance v4, LW2/b$b;
+    new-instance v11, LY2/c$b;
 
-    invoke-direct {v4, v2}, LW2/b$b;-><init>(LW2/b;)V
+    invoke-direct {v11, v10}, LY2/c$b;-><init>(LY2/c;)V
 
-    iput-object v4, v1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter;->c:LW2/b$b;
-
-    move-object v11, v2
+    iput-object v11, v1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/recyclerview/SingleChoiceRecyclerView$SingleChoiceRecyclerViewAdapter;->c:LY2/c$b;
 
     goto :goto_2
 
     :cond_5
-    new-instance v0, Lkf/h;
+    new-instance v0, LCb/B;
 
     invoke-direct {v0}, Ljava/lang/RuntimeException;-><init>()V
 
     throw v0
 
     :cond_6
-    move-object/from16 p1, v4
+    move/from16 v18, v1
 
-    move-object v11, v14
+    new-instance v10, LY2/e;
 
-    move-object v4, v15
+    const/4 v13, 0x0
 
-    new-instance v1, LW2/c;
+    const v14, 0x7f1411ee
 
-    const/4 v12, 0x0
+    const v15, 0x7f080d72
 
-    const v13, 0x7f141066
+    const/16 v16, 0x0
 
-    const v14, 0x7f080d6e
-
-    const/4 v15, 0x0
-
-    move-object v9, v1
-
-    move-object v10, v4
-
-    invoke-direct/range {v9 .. v15}, LW2/d;-><init>(Landroidx/fragment/app/FragmentActivity;Landroidx/lifecycle/LifecycleOwner;Landroid/view/ViewGroup;IIZ)V
-
-    move-object v11, v1
+    invoke-direct/range {v10 .. v16}, LY2/f;-><init>(Landroidx/fragment/app/FragmentActivity;Landroidx/lifecycle/LifecycleOwner;Landroid/view/ViewGroup;IIZ)V
 
     :goto_2
-    new-instance v1, LQ2/g;
+    new-instance v1, LS2/f;
 
-    invoke-direct {v1, v0, v8}, LQ2/g;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;LQ2/a;)V
+    invoke-direct {v1, v3, v0, v9}, LS2/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    iget-object v2, v11, LW2/d;->b:Landroid/view/View;
+    iget-object v11, v10, LY2/f;->b:Landroid/view/View;
 
-    invoke-virtual {v2, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v11, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
 
@@ -1856,51 +1817,45 @@
 
     iget-object v1, v1, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->g:Landroid/widget/LinearLayout;
 
-    invoke-virtual {v1, v2, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {v1, v11, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    invoke-virtual {v8}, Ljava/lang/Enum;->ordinal()I
+    invoke-virtual {v9}, Ljava/lang/Enum;->ordinal()I
 
     move-result v1
 
-    invoke-virtual {v7, v1, v11}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+    invoke-virtual {v8, v1, v10}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
-    const/4 v1, 0x1
+    add-int/lit8 v7, v7, 0x1
 
-    add-int/2addr v6, v1
-
-    move-object/from16 v4, p1
-
-    const/4 v2, 0x0
+    move/from16 v1, v18
 
     goto/16 :goto_1
 
     :cond_7
-    sget-object v1, LQ2/a;->a:[LQ2/a;
+    sget-object v1, LS2/a;->a:[LS2/a;
 
-    const/4 v1, 0x0
+    invoke-virtual {v0, v3}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Jb(I)V
 
-    invoke-virtual {v0, v1}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->ib(I)V
-
-    invoke-virtual {v7}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v8}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
     :goto_3
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v2
+    move-result v4
 
-    if-eqz v2, :cond_8
+    if-eqz v4, :cond_8
 
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v4
 
-    check-cast v2, LW2/d;
+    check-cast v4, LY2/f;
 
-    iget-object v3, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->b:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/DialogStatusData;
+    iget-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->b:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/DialogStatusData;
 
-    invoke-virtual {v2, v3}, LW2/d;->b(Ljava/lang/Object;)V
+    invoke-virtual {v4, v5}, LY2/f;->b(Ljava/lang/Object;)V
 
     goto :goto_3
 
@@ -1909,77 +1864,73 @@
 
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    new-instance v2, LQ2/c;
+    new-instance v4, LS2/c;
 
-    const/4 v3, 0x0
-
-    invoke-direct {v2, v0, v3}, LQ2/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v4, v0, v3}, LS2/c;-><init>(Ljava/lang/Object;I)V
 
     iget-object v1, v1, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->d:Landroid/widget/ImageView;
 
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v1, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
 
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    new-instance v2, LQ2/d;
+    new-instance v4, LS2/d;
 
-    invoke-direct {v2, v0}, LQ2/d;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;)V
+    invoke-direct {v4, v0}, LS2/d;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;)V
 
     iget-object v1, v1, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->b:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;
 
-    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V
+    invoke-virtual {v1, v4}, Landroid/widget/TextView;->setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V
 
     iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
 
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    new-instance v2, LQ2/e;
+    new-instance v4, LS2/e;
 
-    invoke-direct {v2, v0}, LQ2/e;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;)V
+    invoke-direct {v4, v0}, LS2/e;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;)V
 
     iget-object v1, v1, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->b:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;
 
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnFocusChangeListener(Landroid/view/View$OnFocusChangeListener;)V
+    invoke-virtual {v1, v4}, Landroid/view/View;->setOnFocusChangeListener(Landroid/view/View$OnFocusChangeListener;)V
 
     iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
 
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    new-instance v2, LQ2/f;
+    new-instance v4, LJ1/g;
 
-    const/4 v3, 0x0
-
-    invoke-direct {v2, v0, v3}, LQ2/f;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v4, v0, v2}, LJ1/g;-><init>(Ljava/lang/Object;I)V
 
     iget-object v1, v1, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->a:Landroid/widget/LinearLayout;
 
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v1, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
 
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    new-instance v2, LO1/u;
+    new-instance v4, LJ1/f;
 
-    invoke-direct {v2, v3}, LO1/u;-><init>(I)V
+    invoke-direct {v4, v2}, LJ1/f;-><init>(I)V
 
     iget-object v1, v1, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->c:Landroidx/constraintlayout/widget/ConstraintLayout;
 
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v1, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
 
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    new-instance v2, LO1/u;
+    new-instance v4, LJ1/f;
 
-    invoke-direct {v2, v3}, LO1/u;-><init>(I)V
+    invoke-direct {v4, v2}, LJ1/f;-><init>(I)V
 
     iget-object v1, v1, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->f:Landroid/widget/FrameLayout;
 
-    invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
+    invoke-virtual {v1, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->c:Ljava/lang/String;
 
@@ -2011,8 +1962,6 @@
 
     move-result v1
 
-    const/4 v3, 0x0
-
     invoke-virtual {v2, v3, v1}, Landroid/widget/EditText;->setSelection(II)V
 
     goto :goto_4
@@ -2031,7 +1980,7 @@
     invoke-virtual {v2, v1}, Landroid/widget/EditText;->setSelection(I)V
 
     :goto_4
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->jb()V
+    invoke-virtual {v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->Nb()V
 
     :cond_a
     iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
@@ -2060,13 +2009,13 @@
 
     iget-object v1, v1, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->b:Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/StatefulEditText;
 
-    new-instance v2, LQ2/i;
+    new-instance v2, LS2/h;
 
-    invoke-direct {v2, v0}, LQ2/i;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;)V
+    invoke-direct {v2, v0}, LS2/h;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;)V
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 
-    iput-object v2, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->j:LQ2/i;
+    iput-object v2, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->j:LS2/h;
 
     new-instance v1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/RootViewDeferringInsetsCallback;
 
@@ -2078,9 +2027,9 @@
 
     move-result v3
 
-    iget-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->o:LQ2/h;
+    iget-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->o:LS2/g;
 
-    invoke-direct {v1, v2, v3, v4}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/RootViewDeferringInsetsCallback;-><init>(IILQ2/h;)V
+    invoke-direct {v1, v2, v3, v4}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/RootViewDeferringInsetsCallback;-><init>(IILS2/g;)V
 
     iget-object v2, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;->e:Lcom/android/camera/databinding/MarkTextEditDialogBinding;
 
@@ -2112,7 +2061,7 @@
 
     move-result v5
 
-    invoke-direct {v2, v3, v5, v4}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TranslateDeferringInsetsAnimationCallback;-><init>(IILQ2/h;)V
+    invoke-direct {v2, v3, v5, v4}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TranslateDeferringInsetsAnimationCallback;-><init>(IILS2/g;)V
 
     iget-object v1, v1, Lcom/android/camera/databinding/MarkTextEditDialogBinding;->c:Landroidx/constraintlayout/widget/ConstraintLayout;
 

@@ -142,13 +142,10 @@
 
     if-nez p0, :cond_2
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public getDurationMillis()J
@@ -322,7 +319,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Landroidx/core/location/t;->a(Ljava/lang/Object;)Landroid/location/LocationRequest;
+    invoke-static {p0}, Landroidx/appsearch/platformstorage/i;->f(Ljava/lang/Object;)Landroid/location/LocationRequest;
 
     move-result-object p0
 
@@ -336,7 +333,7 @@
 
     const-string v0, "Request["
 
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 

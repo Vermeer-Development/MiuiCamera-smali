@@ -85,7 +85,7 @@
 
 .field public m:Landroid/os/Handler;
 
-.field public n:LN2/e;
+.field public n:LM2/g;
 
 .field public final o:Lcom/xiaomi/cam/watermark/b;
 
@@ -96,9 +96,9 @@
 
     invoke-direct {p0}, Lmiuix/appcompat/app/AppCompatActivity;-><init>()V
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
@@ -109,7 +109,7 @@
 
 
 # virtual methods
-.method public final ej(Landroid/graphics/Bitmap;)V
+.method public final fj(Landroid/graphics/Bitmap;)V
     .locals 4
 
     new-instance v0, Landroid/os/Handler;
@@ -122,23 +122,23 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->m:Landroid/os/Handler;
 
-    new-instance v1, LN2/e;
+    new-instance v1, LM2/g;
 
-    const/4 v2, 0x0
+    const/4 v2, 0x1
 
-    invoke-direct {v1, v2, p0, p1}, LN2/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LM2/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    iput-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->n:LN2/e;
+    iput-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->n:LM2/g;
 
     const-wide/16 v2, 0x2710
 
     invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    new-instance v0, LHb/e;
+    new-instance v0, LM2/e;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, p1, v1}, LHb/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LM2/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {v0}, Lio/reactivex/Observable;->fromCallable(Ljava/util/concurrent/Callable;)Lio/reactivex/Observable;
 
@@ -160,27 +160,29 @@
 
     move-result-object v0
 
-    new-instance v1, LN2/c;
+    new-instance v1, LM2/f;
 
-    invoke-direct {v1, p0, p1}, LN2/c;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;Landroid/graphics/Bitmap;)V
+    const/4 v2, 0x1
 
-    new-instance v2, LN2/d;
+    invoke-direct {v1, v2, p0, p1}, LM2/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    const/4 v3, 0x0
-
-    invoke-direct {v2, v1, v3}, LN2/d;-><init>(Ljava/lang/Object;I)V
-
-    new-instance v1, LKa/g;
-
-    const/4 v3, 0x1
-
-    invoke-direct {v1, v3, p0, p1}, LKa/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
-    new-instance p1, LB3/e;
+    new-instance v2, LD3/c;
 
     const/4 v3, 0x3
 
-    invoke-direct {p1, v1, v3}, LB3/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v1, v3}, LD3/c;-><init>(Ljava/lang/Object;I)V
+
+    new-instance v1, LK2/b;
+
+    const/4 v3, 0x2
+
+    invoke-direct {v1, p0, p1, v3}, LK2/b;-><init>(Ljava/lang/Object;Landroid/os/Parcelable;I)V
+
+    new-instance p1, LC/Q2;
+
+    const/4 v3, 0x5
+
+    invoke-direct {p1, v1, v3}, LC/Q2;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v2, p1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
@@ -191,7 +193,7 @@
     return-void
 .end method
 
-.method public final fj()V
+.method public final gj()V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->j:Lio/reactivex/disposables/Disposable;
@@ -211,7 +213,7 @@
     invoke-interface {v0}, Lio/reactivex/disposables/Disposable;->dispose()V
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->n:LN2/e;
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->n:LM2/g;
 
     const/4 v1, 0x0
 
@@ -224,14 +226,14 @@
     invoke-virtual {v2, v0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
     :cond_1
-    iput-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->n:LN2/e;
+    iput-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->n:LM2/g;
 
     :cond_2
     iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->h:Lcom/xiaomi/camera/hand/signature/SignatureView;
 
     if-eqz p0, :cond_3
 
-    invoke-virtual {p0, v1}, Lcom/xiaomi/camera/hand/signature/SignatureView;->setSignatureStateListener(LPa/e;)V
+    invoke-virtual {p0, v1}, Lcom/xiaomi/camera/hand/signature/SignatureView;->setSignatureStateListener(LRa/e;)V
 
     return-void
 
@@ -243,12 +245,12 @@
     throw v1
 .end method
 
-.method public final gj(Landroid/graphics/Bitmap;)V
+.method public final hj(Landroid/graphics/Bitmap;)V
     .locals 10
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v1
 
@@ -291,7 +293,7 @@
 
     const/4 v4, 0x0
 
-    invoke-static {p1, v3, v4}, Lb3/h;->a(Landroid/graphics/Bitmap;IZ)Landroid/graphics/Bitmap;
+    invoke-static {p1, v3, v4}, Ld3/i;->a(Landroid/graphics/Bitmap;IZ)Landroid/graphics/Bitmap;
 
     move-result-object v5
 
@@ -302,7 +304,7 @@
     :cond_2
     const/high16 v6, -0x1000000
 
-    invoke-static {p1, v6, v4}, Lb3/h;->a(Landroid/graphics/Bitmap;IZ)Landroid/graphics/Bitmap;
+    invoke-static {p1, v6, v4}, Ld3/i;->a(Landroid/graphics/Bitmap;IZ)Landroid/graphics/Bitmap;
 
     move-result-object v7
 
@@ -334,13 +336,13 @@
 
     const-string/jumbo v8, "white"
 
-    invoke-static {v5, v1, v7, v8, v4}, Lb3/h;->b(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/net/Uri;
+    invoke-static {v5, v1, v7, v8, v4}, Ld3/i;->b(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/net/Uri;
 
     move-result-object v5
 
     const-string v8, "black"
 
-    invoke-static {p1, v1, v7, v8, v4}, Lb3/h;->b(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/net/Uri;
+    invoke-static {p1, v1, v7, v8, v4}, Ld3/i;->b(Landroid/graphics/Bitmap;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)Landroid/net/Uri;
 
     move-result-object p1
 
@@ -368,13 +370,13 @@
 
     invoke-static {v8, v1, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v1
 
     if-eqz v1, :cond_4
 
-    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->t()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->w()Ljava/lang/String;
 
     move-result-object v1
 
@@ -421,7 +423,7 @@
 
     const/16 v6, 0x2f
 
-    invoke-static {p1, v6, v4, v2}, LQg/p;->T(Ljava/lang/String;CII)I
+    invoke-static {p1, v6, v4, v2}, LTg/p;->I(Ljava/lang/String;CII)I
 
     move-result v2
 
@@ -431,21 +433,21 @@
 
     move-result-object v2
 
-    const-string/jumbo p1, "substring(...)"
+    const-string p1, "substring(...)"
 
     invoke-static {v2, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     :cond_7
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p1
 
     if-eqz p1, :cond_8
 
-    invoke-virtual {p1, v1}, Lcom/xiaomi/cam/watermark/b;->f(Z)V
+    invoke-virtual {p1, v1}, Lcom/xiaomi/cam/watermark/b;->g(Z)V
 
     :cond_8
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p1
 
@@ -453,9 +455,9 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v6, "userData/current/signature/"
+    const-string/jumbo v4, "userData/current/signature/"
 
-    invoke-direct {v1, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -463,16 +465,16 @@
 
     move-result-object v1
 
-    invoke-virtual {p1, v1, v4}, Lcom/xiaomi/cam/watermark/b;->T(Ljava/lang/String;Z)V
+    invoke-virtual {p1, v1}, Lcom/xiaomi/cam/watermark/b;->e0(Ljava/lang/String;)V
 
     :cond_9
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p1
 
     if-eqz p1, :cond_a
 
-    invoke-virtual {p1}, Lcom/xiaomi/cam/watermark/b;->P()V
+    invoke-virtual {p1}, Lcom/xiaomi/cam/watermark/b;->Y()V
 
     :cond_a
     new-instance p1, Landroid/content/Intent;
@@ -587,11 +589,11 @@
 
     if-eqz p1, :cond_5
 
-    new-instance v2, LN2/a;
+    new-instance v2, LP2/a;
 
     const/4 v3, 0x0
 
-    invoke-direct {v2, p0, v3}, LN2/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v3}, LP2/a;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -609,7 +611,7 @@
 
     const/16 v1, 0xc
 
-    invoke-static {p0, v1}, Ljc/c;->r(Landroid/content/Context;I)I
+    invoke-static {p0, v1}, LH7/a;->e(Landroid/content/Context;I)I
 
     move-result v1
 
@@ -625,17 +627,17 @@
 
     invoke-direct {v1, p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity$a;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;)V
 
-    invoke-virtual {p1, v1}, Lcom/xiaomi/camera/hand/signature/SignatureView;->setSignatureStateListener(LPa/e;)V
+    invoke-virtual {p1, v1}, Lcom/xiaomi/camera/hand/signature/SignatureView;->setSignatureStateListener(LRa/e;)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->f:Landroid/widget/ImageView;
 
     if-eqz p1, :cond_3
 
-    new-instance v1, LJ2/b;
+    new-instance v1, LP2/b;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, LJ2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LP2/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -643,11 +645,11 @@
 
     if-eqz p1, :cond_2
 
-    new-instance v0, LN2/b;
+    new-instance v0, LM2/d;
 
-    const/4 v1, 0x0
+    const/4 v1, 0x1
 
-    invoke-direct {v0, p0, v1}, LN2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LM2/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -700,7 +702,7 @@
 
     invoke-super {p0}, Lmiuix/appcompat/app/AppCompatActivity;->onDestroy()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->fj()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/SignatureByHandActivity;->gj()V
 
     return-void
 .end method
@@ -716,7 +718,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->G()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
 
     move-result-object v1
 
@@ -726,15 +728,15 @@
     move-object v1, v0
 
     :goto_0
-    sget-object v2, Lx9/H;->a:Lx9/H;
+    sget-object v2, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v2}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v2}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v2
 
     if-eqz v2, :cond_1
 
-    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->G()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
 
     move-result-object v0
 

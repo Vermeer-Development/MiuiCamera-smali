@@ -36,25 +36,25 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$u;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Nj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
+
+    move-result-object v0
+
+    invoke-static {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Xj(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/view/View;)V
+
     invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Mj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
 
     move-result-object v0
 
-    invoke-static {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Wj(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/view/View;)V
+    invoke-static {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Xj(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/view/View;)V
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Lj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/widget/LinearLayout;
-
-    move-result-object v0
-
-    invoke-static {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Wj(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/view/View;)V
-
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->yj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Z
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->zj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Ij(Lcom/android/camera/fragment/top/FragmentTopAlert;)V
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Jj(Lcom/android/camera/fragment/top/FragmentTopAlert;)V
 
     :cond_0
     return-void

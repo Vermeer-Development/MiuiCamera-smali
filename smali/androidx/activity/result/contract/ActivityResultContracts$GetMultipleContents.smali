@@ -245,11 +245,10 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
-    :goto_1
     return-object p0
 .end method

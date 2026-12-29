@@ -99,7 +99,7 @@
     const-string p2, "FileDescriptor is null for: "
 
     .line 4
-    invoke-static {p1, p2}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

@@ -119,14 +119,13 @@
 
     if-nez v2, :cond_0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget-wide v0, p0, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->mediaTimeOffsetMs:J
 
     add-long/2addr v0, p1
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -271,7 +270,7 @@
 .end method
 
 .method public downstreamFormatChanged(ILcom/google/android/exoplayer2/Format;ILjava/lang/Object;J)V
-    .locals 12
+    .locals 10
     .param p2    # Lcom/google/android/exoplayer2/Format;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -281,36 +280,32 @@
         .end annotation
     .end param
 
-    move-object v0, p0
-
     .line 1
-    new-instance v11, Lcom/google/android/exoplayer2/source/MediaLoadData;
+    new-instance v0, Lcom/google/android/exoplayer2/source/MediaLoadData;
 
-    move-wide/from16 v1, p5
+    move-wide v1, p5
 
     .line 2
     invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->adjustMediaTime(J)J
 
-    move-result-wide v7
+    move-result-wide v6
 
-    const-wide v9, -0x7fffffffffffffffL    # -4.9E-324
+    const-wide v8, -0x7fffffffffffffffL    # -4.9E-324
 
-    const/4 v2, 0x1
+    const/4 v1, 0x1
 
-    move-object v1, v11
+    move v2, p1
 
-    move v3, p1
+    move-object v3, p2
 
-    move-object v4, p2
+    move v4, p3
 
-    move v5, p3
+    move-object v5, p4
 
-    move-object/from16 v6, p4
-
-    invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
+    invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
 
     .line 3
-    invoke-virtual {p0, v11}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->downstreamFormatChanged(Lcom/google/android/exoplayer2/source/MediaLoadData;)V
+    invoke-virtual {p0, v0}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->downstreamFormatChanged(Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
     return-void
 .end method
@@ -344,11 +339,11 @@
     .line 6
     iget-object v1, v1, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher$ListenerAndHandler;->handler:Landroid/os/Handler;
 
-    new-instance v3, LA/J;
+    new-instance v3, LC/y;
 
-    const/4 v4, 0x3
+    const/4 v4, 0x2
 
-    invoke-direct {v3, v4, p0, v2, p1}, LA/J;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v4, p0, v2, p1}, LC/y;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-static {v1, v3}, Lcom/google/android/exoplayer2/util/Util;->postOrRun(Landroid/os/Handler;Ljava/lang/Runnable;)Z
 
@@ -386,7 +381,7 @@
 .end method
 
 .method public loadCanceled(Lcom/google/android/exoplayer2/source/LoadEventInfo;IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
-    .locals 12
+    .locals 10
     .param p4    # Lcom/google/android/exoplayer2/Format;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -396,43 +391,37 @@
         .end annotation
     .end param
 
-    move-object v0, p0
-
     .line 2
-    new-instance v11, Lcom/google/android/exoplayer2/source/MediaLoadData;
+    new-instance v0, Lcom/google/android/exoplayer2/source/MediaLoadData;
 
     move-wide/from16 v1, p7
 
     .line 3
     invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->adjustMediaTime(J)J
 
-    move-result-wide v7
+    move-result-wide v6
 
     move-wide/from16 v1, p9
 
     .line 4
     invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->adjustMediaTime(J)J
 
-    move-result-wide v9
+    move-result-wide v8
 
-    move-object v1, v11
+    move v1, p2
 
-    move v2, p2
+    move v2, p3
 
-    move v3, p3
+    move-object v3, p4
 
-    move-object/from16 v4, p4
+    move v4, p5
 
-    move/from16 v5, p5
+    move-object/from16 v5, p6
 
-    move-object/from16 v6, p6
-
-    invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
-
-    move-object v1, p1
+    invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
 
     .line 5
-    invoke-virtual {p0, p1, v11}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCanceled(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
+    invoke-virtual {p0, p1, v0}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCanceled(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
     return-void
 .end method
@@ -506,7 +495,7 @@
 .end method
 
 .method public loadCompleted(Lcom/google/android/exoplayer2/source/LoadEventInfo;IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
-    .locals 12
+    .locals 10
     .param p4    # Lcom/google/android/exoplayer2/Format;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -516,43 +505,37 @@
         .end annotation
     .end param
 
-    move-object v0, p0
-
     .line 2
-    new-instance v11, Lcom/google/android/exoplayer2/source/MediaLoadData;
+    new-instance v0, Lcom/google/android/exoplayer2/source/MediaLoadData;
 
     move-wide/from16 v1, p7
 
     .line 3
     invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->adjustMediaTime(J)J
 
-    move-result-wide v7
+    move-result-wide v6
 
     move-wide/from16 v1, p9
 
     .line 4
     invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->adjustMediaTime(J)J
 
-    move-result-wide v9
+    move-result-wide v8
 
-    move-object v1, v11
+    move v1, p2
 
-    move v2, p2
+    move v2, p3
 
-    move v3, p3
+    move-object v3, p4
 
-    move-object/from16 v4, p4
+    move v4, p5
 
-    move/from16 v5, p5
+    move-object/from16 v5, p6
 
-    move-object/from16 v6, p6
-
-    invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
-
-    move-object v1, p1
+    invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
 
     .line 5
-    invoke-virtual {p0, p1, v11}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCompleted(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
+    invoke-virtual {p0, p1, v0}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadCompleted(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
     return-void
 .end method
@@ -599,7 +582,7 @@
 .end method
 
 .method public loadError(Lcom/google/android/exoplayer2/source/LoadEventInfo;IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJLjava/io/IOException;Z)V
-    .locals 12
+    .locals 10
     .param p4    # Lcom/google/android/exoplayer2/Format;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -609,47 +592,41 @@
         .end annotation
     .end param
 
-    move-object v0, p0
-
     .line 2
-    new-instance v11, Lcom/google/android/exoplayer2/source/MediaLoadData;
+    new-instance v0, Lcom/google/android/exoplayer2/source/MediaLoadData;
 
     move-wide/from16 v1, p7
 
     .line 3
     invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->adjustMediaTime(J)J
 
-    move-result-wide v7
+    move-result-wide v6
 
     move-wide/from16 v1, p9
 
     .line 4
     invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->adjustMediaTime(J)J
 
-    move-result-wide v9
+    move-result-wide v8
 
-    move-object v1, v11
+    move v1, p2
 
-    move v2, p2
+    move v2, p3
 
-    move v3, p3
+    move-object v3, p4
 
-    move-object/from16 v4, p4
+    move v4, p5
 
-    move/from16 v5, p5
+    move-object/from16 v5, p6
 
-    move-object/from16 v6, p6
+    invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
 
-    invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
+    move-object/from16 p2, p11
 
-    move-object v1, p1
-
-    move-object/from16 v2, p11
-
-    move/from16 v3, p12
+    move/from16 p3, p12
 
     .line 5
-    invoke-virtual {p0, p1, v11, v2, v3}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadError(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;Z)V
+    invoke-virtual {p0, p1, v0, p2, p3}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadError(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;Z)V
 
     return-void
 .end method
@@ -686,7 +663,7 @@
 .end method
 
 .method public loadError(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;Z)V
-    .locals 10
+    .locals 9
 
     .line 6
     iget-object v0, p0, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->listenerAndHandlers:Ljava/util/concurrent/CopyOnWriteArrayList;
@@ -714,9 +691,7 @@
     .line 8
     iget-object v1, v1, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher$ListenerAndHandler;->handler:Landroid/os/Handler;
 
-    new-instance v9, Lcom/google/android/exoplayer2/source/j;
-
-    move-object v2, v9
+    new-instance v2, Lcom/google/android/exoplayer2/source/j;
 
     move-object v3, p0
 
@@ -730,7 +705,7 @@
 
     invoke-direct/range {v2 .. v8}, Lcom/google/android/exoplayer2/source/j;-><init>(Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;Lcom/google/android/exoplayer2/source/MediaSourceEventListener;Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;Z)V
 
-    invoke-static {v1, v9}, Lcom/google/android/exoplayer2/util/Util;->postOrRun(Landroid/os/Handler;Ljava/lang/Runnable;)Z
+    invoke-static {v1, v2}, Lcom/google/android/exoplayer2/util/Util;->postOrRun(Landroid/os/Handler;Ljava/lang/Runnable;)Z
 
     goto :goto_0
 
@@ -766,7 +741,7 @@
 .end method
 
 .method public loadStarted(Lcom/google/android/exoplayer2/source/LoadEventInfo;IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
-    .locals 12
+    .locals 10
     .param p4    # Lcom/google/android/exoplayer2/Format;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -776,49 +751,43 @@
         .end annotation
     .end param
 
-    move-object v0, p0
-
     .line 2
-    new-instance v11, Lcom/google/android/exoplayer2/source/MediaLoadData;
+    new-instance v0, Lcom/google/android/exoplayer2/source/MediaLoadData;
 
     move-wide/from16 v1, p7
 
     .line 3
     invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->adjustMediaTime(J)J
 
-    move-result-wide v7
+    move-result-wide v6
 
     move-wide/from16 v1, p9
 
     .line 4
     invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->adjustMediaTime(J)J
 
-    move-result-wide v9
+    move-result-wide v8
 
-    move-object v1, v11
+    move v1, p2
 
-    move v2, p2
+    move v2, p3
 
-    move v3, p3
+    move-object v3, p4
 
-    move-object/from16 v4, p4
+    move v4, p5
 
-    move/from16 v5, p5
+    move-object/from16 v5, p6
 
-    move-object/from16 v6, p6
-
-    invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
-
-    move-object v1, p1
+    invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
 
     .line 5
-    invoke-virtual {p0, p1, v11}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadStarted(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
+    invoke-virtual {p0, p1, v0}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->loadStarted(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
     return-void
 .end method
 
 .method public loadStarted(Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
-    .locals 9
+    .locals 4
 
     .line 6
     iget-object v0, p0, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->listenerAndHandlers:Ljava/util/concurrent/CopyOnWriteArrayList;
@@ -841,26 +810,16 @@
     check-cast v1, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher$ListenerAndHandler;
 
     .line 7
-    iget-object v5, v1, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher$ListenerAndHandler;->listener:Lcom/google/android/exoplayer2/source/MediaSourceEventListener;
+    iget-object v2, v1, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher$ListenerAndHandler;->listener:Lcom/google/android/exoplayer2/source/MediaSourceEventListener;
 
     .line 8
     iget-object v1, v1, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher$ListenerAndHandler;->handler:Landroid/os/Handler;
 
-    new-instance v8, LI2/g;
+    new-instance v3, Lcom/google/android/exoplayer2/source/l;
 
-    const/4 v3, 0x1
+    invoke-direct {v3, p0, v2, p1, p2}, Lcom/google/android/exoplayer2/source/l;-><init>(Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;Lcom/google/android/exoplayer2/source/MediaSourceEventListener;Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
-    move-object v2, v8
-
-    move-object v4, p0
-
-    move-object v6, p1
-
-    move-object v7, p2
-
-    invoke-direct/range {v2 .. v7}, LI2/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
-
-    invoke-static {v1, v8}, Lcom/google/android/exoplayer2/util/Util;->postOrRun(Landroid/os/Handler;Ljava/lang/Runnable;)Z
+    invoke-static {v1, v3}, Lcom/google/android/exoplayer2/util/Util;->postOrRun(Landroid/os/Handler;Ljava/lang/Runnable;)Z
 
     goto :goto_0
 
@@ -906,49 +865,41 @@
 .end method
 
 .method public upstreamDiscarded(IJJ)V
-    .locals 12
-
-    move-object v0, p0
+    .locals 10
 
     .line 1
-    new-instance v11, Lcom/google/android/exoplayer2/source/MediaLoadData;
-
-    move-wide v1, p2
+    new-instance v0, Lcom/google/android/exoplayer2/source/MediaLoadData;
 
     .line 2
     invoke-direct {p0, p2, p3}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->adjustMediaTime(J)J
 
-    move-result-wide v7
-
-    move-wide/from16 v1, p4
+    move-result-wide v6
 
     .line 3
-    invoke-direct {p0, v1, v2}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->adjustMediaTime(J)J
+    invoke-direct {p0, p4, p5}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->adjustMediaTime(J)J
 
-    move-result-wide v9
+    move-result-wide v8
 
-    const/4 v2, 0x1
+    const/4 v1, 0x1
 
-    const/4 v4, 0x0
+    const/4 v3, 0x0
 
-    const/4 v5, 0x3
+    const/4 v4, 0x3
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
-    move-object v1, v11
+    move v2, p1
 
-    move v3, p1
-
-    invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
+    invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
 
     .line 4
-    invoke-virtual {p0, v11}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->upstreamDiscarded(Lcom/google/android/exoplayer2/source/MediaLoadData;)V
+    invoke-virtual {p0, v0}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->upstreamDiscarded(Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
     return-void
 .end method
 
 .method public upstreamDiscarded(Lcom/google/android/exoplayer2/source/MediaLoadData;)V
-    .locals 10
+    .locals 5
 
     .line 5
     iget-object v0, p0, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->mediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
@@ -964,42 +915,32 @@
 
     invoke-virtual {v1}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
 
-    move-result-object v7
-
-    :goto_0
-    invoke-interface {v7}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    invoke-interface {v7}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
     move-result-object v1
 
-    check-cast v1, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher$ListenerAndHandler;
+    :goto_0
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher$ListenerAndHandler;
 
     .line 7
-    iget-object v4, v1, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher$ListenerAndHandler;->listener:Lcom/google/android/exoplayer2/source/MediaSourceEventListener;
+    iget-object v3, v2, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher$ListenerAndHandler;->listener:Lcom/google/android/exoplayer2/source/MediaSourceEventListener;
 
     .line 8
-    iget-object v8, v1, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher$ListenerAndHandler;->handler:Landroid/os/Handler;
+    iget-object v2, v2, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher$ListenerAndHandler;->handler:Landroid/os/Handler;
 
-    new-instance v9, Lcom/google/android/exoplayer2/source/l;
+    new-instance v4, Lcom/google/android/exoplayer2/source/m;
 
-    const/4 v2, 0x0
+    invoke-direct {v4, p0, v3, v0, p1}, Lcom/google/android/exoplayer2/source/m;-><init>(Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;Lcom/google/android/exoplayer2/source/MediaSourceEventListener;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
-    move-object v1, v9
-
-    move-object v3, p0
-
-    move-object v5, v0
-
-    move-object v6, p1
-
-    invoke-direct/range {v1 .. v6}, Lcom/google/android/exoplayer2/source/l;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
-
-    invoke-static {v8, v9}, Lcom/google/android/exoplayer2/util/Util;->postOrRun(Landroid/os/Handler;Ljava/lang/Runnable;)Z
+    invoke-static {v2, v4}, Lcom/google/android/exoplayer2/util/Util;->postOrRun(Landroid/os/Handler;Ljava/lang/Runnable;)Z
 
     goto :goto_0
 
@@ -1008,7 +949,7 @@
 .end method
 
 .method public withParameters(ILcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;J)Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
-    .locals 7
+    .locals 6
     .param p2    # Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -1016,11 +957,9 @@
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
 
-    new-instance v6, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
+    new-instance v0, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;->listenerAndHandlers:Ljava/util/concurrent/CopyOnWriteArrayList;
-
-    move-object v0, v6
 
     move v2, p1
 
@@ -1030,5 +969,5 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/source/MediaSourceEventListener$EventDispatcher;-><init>(Ljava/util/concurrent/CopyOnWriteArrayList;ILcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;J)V
 
-    return-object v6
+    return-object v0
 .end method

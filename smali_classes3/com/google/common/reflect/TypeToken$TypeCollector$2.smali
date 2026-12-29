@@ -115,9 +115,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     .line 2
     invoke-virtual {p1}, Ljava/lang/Class;->getSuperclass()Ljava/lang/Class;
 
@@ -128,8 +125,6 @@
 
 .method public bridge synthetic getSuperclass(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 1
     check-cast p1, Ljava/lang/Class;

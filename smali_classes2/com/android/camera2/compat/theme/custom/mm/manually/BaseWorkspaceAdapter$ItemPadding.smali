@@ -24,7 +24,7 @@
 
     invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;-><init>()V
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -66,7 +66,7 @@
     :cond_1
     invoke-virtual {p1, v0, v0, v0, v0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {p3}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
@@ -81,6 +81,5 @@
 
     invoke-virtual {p1, v0, v0, p0, v0}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_0
     return-void
 .end method

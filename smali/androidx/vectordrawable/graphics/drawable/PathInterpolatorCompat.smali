@@ -69,21 +69,19 @@
 .end method
 
 .method private initCubic(FFFF)V
-    .locals 8
+    .locals 7
 
-    new-instance v7, Landroid/graphics/Path;
+    new-instance v0, Landroid/graphics/Path;
 
-    invoke-direct {v7}, Landroid/graphics/Path;-><init>()V
+    invoke-direct {v0}, Landroid/graphics/Path;-><init>()V
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    invoke-virtual {v7, v0, v0}, Landroid/graphics/Path;->moveTo(FF)V
+    invoke-virtual {v0, v1, v1}, Landroid/graphics/Path;->moveTo(FF)V
 
     const/high16 v5, 0x3f800000    # 1.0f
 
     const/high16 v6, 0x3f800000    # 1.0f
-
-    move-object v0, v7
 
     move v1, p1
 
@@ -95,7 +93,7 @@
 
     invoke-virtual/range {v0 .. v6}, Landroid/graphics/Path;->cubicTo(FFFFFF)V
 
-    invoke-direct {p0, v7}, Landroidx/vectordrawable/graphics/drawable/PathInterpolatorCompat;->initPath(Landroid/graphics/Path;)V
+    invoke-direct {p0, v0}, Landroidx/vectordrawable/graphics/drawable/PathInterpolatorCompat;->initPath(Landroid/graphics/Path;)V
 
     return-void
 .end method
@@ -277,7 +275,7 @@
 
     const-string p1, "The Path cannot loop back on itself, x :"
 
-    invoke-static {p1, v3}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {p1, v3}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p1
 
@@ -361,7 +359,7 @@
 
     const-string v0, "The Path has a invalid length "
 
-    invoke-static {v0, p1}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p1
 
@@ -393,7 +391,7 @@
 .method private parseInterpolatorFromTypeArray(Landroid/content/res/TypedArray;Lorg/xmlpull/v1/XmlPullParser;)V
     .locals 7
 
-    const-string v0, "pathData"
+    const-string/jumbo v0, "pathData"
 
     invoke-static {p2, v0}, Landroidx/core/content/res/TypedArrayUtils;->hasAttribute(Lorg/xmlpull/v1/XmlPullParser;Ljava/lang/String;)Z
 
@@ -415,14 +413,14 @@
 
     invoke-direct {p0, p2}, Landroidx/vectordrawable/graphics/drawable/PathInterpolatorCompat;->initPath(Landroid/graphics/Path;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Landroid/view/InflateException;
 
     const-string p2, "The path is null, which is created from "
 
-    invoke-static {p2, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -479,7 +477,7 @@
 
     invoke-direct {p0, v0, v1}, Landroidx/vectordrawable/graphics/drawable/PathInterpolatorCompat;->initQuad(FF)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const/4 v4, 0x2
@@ -496,13 +494,12 @@
 
     invoke-direct {p0, v0, v1, v2, p1}, Landroidx/vectordrawable/graphics/drawable/PathInterpolatorCompat;->initCubic(FFFF)V
 
-    :goto_0
     return-void
 
     :cond_3
     new-instance p0, Landroid/view/InflateException;
 
-    const-string p1, "pathInterpolator requires both controlX2 and controlY2 for cubic Beziers."
+    const-string/jumbo p1, "pathInterpolator requires both controlX2 and controlY2 for cubic Beziers."
 
     invoke-direct {p0, p1}, Landroid/view/InflateException;-><init>(Ljava/lang/String;)V
 
@@ -511,7 +508,7 @@
     :cond_4
     new-instance p0, Landroid/view/InflateException;
 
-    const-string p1, "pathInterpolator requires the controlY1 attribute"
+    const-string/jumbo p1, "pathInterpolator requires the controlY1 attribute"
 
     invoke-direct {p0, p1}, Landroid/view/InflateException;-><init>(Ljava/lang/String;)V
 
@@ -520,7 +517,7 @@
     :cond_5
     new-instance p0, Landroid/view/InflateException;
 
-    const-string p1, "pathInterpolator requires the controlX1 attribute"
+    const-string/jumbo p1, "pathInterpolator requires the controlX1 attribute"
 
     invoke-direct {p0, p1}, Landroid/view/InflateException;-><init>(Ljava/lang/String;)V
 
@@ -616,7 +613,7 @@
 
     aget p0, p0, v1
 
-    invoke-static {p0, v0, p1, v0}, LA/y3;->a(FFFF)F
+    invoke-static {p0, v0, p1, v0}, LA2/l;->c(FFFF)F
 
     move-result p0
 

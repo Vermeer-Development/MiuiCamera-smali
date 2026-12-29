@@ -64,9 +64,9 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->f:Lcom/google/gson/Gson;
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
@@ -77,50 +77,6 @@
 
 
 # virtual methods
-.method public final Mi()V
-    .locals 3
-
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->h:Ljava/lang/String;
-
-    const-class v1, LV3/z1;
-
-    if-nez v0, :cond_0
-
-    sget-object p0, LS3/g$a;->a:LS3/g;
-
-    invoke-virtual {p0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance v0, LA/g1;
-
-    const/16 v1, 0x15
-
-    invoke-direct {v0, v1}, LA/g1;-><init>(I)V
-
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    goto :goto_0
-
-    :cond_0
-    sget-object v0, LS3/g$a;->a:LS3/g;
-
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v1, LA3/a0;
-
-    const/4 v2, 0x3
-
-    invoke-direct {v1, p0, v2}, LA3/a0;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    :goto_0
-    return-void
-.end method
-
 .method public final Nf(Ljava/lang/String;)V
     .locals 1
 
@@ -135,19 +91,62 @@
     return-void
 .end method
 
-.method public abstract ej()V
+.method public final Ni()V
+    .locals 3
+
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->h:Ljava/lang/String;
+
+    const-class v1, LX3/z1;
+
+    if-nez v0, :cond_0
+
+    sget-object p0, LU3/g$a;->a:LU3/g;
+
+    invoke-virtual {p0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, LC/Z;
+
+    const/16 v1, 0x15
+
+    invoke-direct {v0, v1}, LC/Z;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+
+    :cond_0
+    sget-object v0, LU3/g$a;->a:LU3/g;
+
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, LA2/k;
+
+    const/4 v2, 0x2
+
+    invoke-direct {v1, p0, v2}, LA2/k;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
 .end method
 
-.method public abstract fj()Ljava/lang/String;
+.method public abstract fj()V
 .end method
 
 .method public abstract gj()Ljava/lang/String;
 .end method
 
-.method public abstract hj(Ljava/lang/String;)Ljava/lang/String;
+.method public abstract hj()Ljava/lang/String;
 .end method
 
-.method public final ij()V
+.method public abstract ij(Ljava/lang/String;)Ljava/lang/String;
+.end method
+
+.method public final jj()V
     .locals 2
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->e:Ljava/util/LinkedList;
@@ -178,7 +177,7 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->j:Landroid/widget/TextView;
@@ -201,11 +200,10 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
-.method public abstract jj(Ljava/lang/String;)V
+.method public abstract kj(Ljava/lang/String;)V
 .end method
 
 .method public final onCreate(Landroid/os/Bundle;)V
@@ -262,7 +260,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->n:Lmiuix/appcompat/app/ActionBar;
 
-    const v2, 0x7f140f08
+    const v2, 0x7f141070
 
     invoke-virtual {p1, v2}, Landroidx/appcompat/app/ActionBar;->setTitle(I)V
 
@@ -272,13 +270,13 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->o:Landroid/widget/ImageView;
 
-    const v2, 0x7f0809d8
+    const v2, 0x7f0809dc
 
     invoke-virtual {p1, v2}, Landroid/widget/ImageView;->setImageResource(I)V
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->o:Landroid/widget/ImageView;
 
-    const v2, 0x7f141192
+    const v2, 0x7f141322
 
     invoke-virtual {p0, v2}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->getString(I)Ljava/lang/String;
 
@@ -293,32 +291,32 @@
     invoke-virtual {p1, v2}, Lmiuix/appcompat/app/ActionBar;->l(Landroid/widget/ImageView;)V
 
     :goto_0
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result p1
 
     if-eqz p1, :cond_1
 
-    invoke-static {p0}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p0}, Lu0/b;->I(Landroid/content/Context;)V
 
     :cond_1
     invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {p1}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result p1
 
     if-eqz p1, :cond_2
 
-    invoke-static {}, Lt6/g;->e()Z
+    invoke-static {}, Lv6/g;->d()Z
 
     move-result p1
 
@@ -373,7 +371,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->i:Landroid/widget/EditText;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->fj()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->gj()Ljava/lang/String;
 
     move-result-object v2
 
@@ -403,13 +401,13 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->i:Landroid/widget/EditText;
 
-    invoke-static {p1}, Lnc/d;->b(Landroid/widget/TextView;)Lnc/h;
+    invoke-static {p1}, Lpc/c;->b(Landroid/widget/TextView;)Lpc/g;
 
     move-result-object p1
 
     iget-object v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->o:Landroid/widget/ImageView;
 
-    invoke-static {v2}, Lnc/d;->a(Landroid/view/View;)Lnc/i;
+    invoke-static {v2}, Lpc/c;->a(Landroid/view/View;)Lpc/h;
 
     move-result-object v2
 
@@ -425,9 +423,9 @@
 
     move-result-object p1
 
-    new-instance v2, LJ2/a;
+    new-instance v2, LL2/a;
 
-    invoke-direct {v2, p0, v1}, LJ2/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v1}, LL2/a;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v2}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
 
@@ -441,9 +439,9 @@
 
     move-result-object p1
 
-    new-instance v2, LG3/a;
+    new-instance v2, LL2/b;
 
-    invoke-direct {v2, p0, v0}, LG3/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0}, LL2/b;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;)V
 
     invoke-virtual {p1, v2}, Lio/reactivex/Observable;->map(Lio/reactivex/functions/Function;)Lio/reactivex/Observable;
 
@@ -455,11 +453,9 @@
 
     move-result-object p1
 
-    new-instance v2, LA/F2;
+    new-instance v2, LL2/c;
 
-    const/4 v3, 0x2
-
-    invoke-direct {v2, p0, v3}, LA/F2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v1}, LL2/c;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v2}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
@@ -469,13 +465,13 @@
 
     new-array p1, v0, [Ljava/lang/reflect/Type;
 
-    const-class v0, Ljava/lang/String;
+    const-class v2, Ljava/lang/String;
 
-    aput-object v0, p1, v1
+    aput-object v2, p1, v1
 
-    const-class v0, Ljava/util/List;
+    const-class v1, Ljava/util/List;
 
-    invoke-static {v0, p1}, Lcom/google/gson/reflect/TypeToken;->getParameterized(Ljava/lang/reflect/Type;[Ljava/lang/reflect/Type;)Lcom/google/gson/reflect/TypeToken;
+    invoke-static {v1, p1}, Lcom/google/gson/reflect/TypeToken;->getParameterized(Ljava/lang/reflect/Type;[Ljava/lang/reflect/Type;)Lcom/google/gson/reflect/TypeToken;
 
     move-result-object p1
 
@@ -483,9 +479,9 @@
 
     move-result-object p1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->e:Ljava/util/LinkedList;
+    iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->e:Ljava/util/LinkedList;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->gj()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->hj()Ljava/lang/String;
 
     move-result-object v2
 
@@ -497,17 +493,17 @@
 
     check-cast p1, Ljava/util/Collection;
 
-    invoke-virtual {v0, p1}, Ljava/util/LinkedList;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {v1, p1}, Ljava/util/LinkedList;->addAll(Ljava/util/Collection;)Z
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->k:Landroid/widget/TextView;
 
-    new-instance v2, LJ2/b;
+    new-instance v2, LJ1/g;
 
-    invoke-direct {v2, p0, v1}, LJ2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v0}, LJ1/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->ij()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->jj()V
 
     new-instance p1, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;
 
@@ -517,7 +513,7 @@
 
     iput-object p0, p1, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;->a:Lmiuix/appcompat/app/AppCompatActivity;
 
-    invoke-virtual {p1, v0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;->submitList(Ljava/util/List;)V
+    invoke-virtual {p1, v1}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;->submitList(Ljava/util/List;)V
 
     const p1, 0x7f0b03e7
 
@@ -543,7 +539,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->i:Landroid/widget/EditText;
 
-    invoke-static {p1}, Ljc/N;->f(Landroid/widget/EditText;)V
+    invoke-static {p1}, Llc/N;->f(Landroid/widget/EditText;)V
 
     invoke-virtual {p0}, Landroidx/activity/ComponentActivity;->getOnBackPressedDispatcher()Landroidx/activity/OnBackPressedDispatcher;
 
@@ -588,13 +584,13 @@
     iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->m:Lio/reactivex/disposables/Disposable;
 
     :cond_0
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result v0
 
@@ -602,7 +598,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p0, v0}, LQ1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
+    invoke-static {p0, v0}, LS1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
 
     :cond_1
     return-void
@@ -623,7 +619,7 @@
 
     if-ne v0, v1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->Mi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->Ni()V
 
     const/4 v0, 0x1
 
@@ -646,17 +642,17 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->q:Lcom/xiaomi/cam/watermark/b;
 
-    invoke-virtual {v0}, Lcom/xiaomi/cam/watermark/b;->G()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
 
     move-result-object v0
 
-    sget-object v1, Lx9/H;->a:Lx9/H;
+    sget-object v1, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v1}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v1}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->G()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->K()Ljava/lang/String;
 
     move-result-object v1
 
@@ -681,7 +677,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->Mi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->Ni()V
 
     :cond_0
     return-void
@@ -690,7 +686,7 @@
 .method public final setRequestedOrientation(I)V
     .locals 1
 
-    sget v0, LQ1/a;->a:I
+    sget v0, LS1/a;->a:I
 
     if-ne p1, v0, :cond_0
 
@@ -702,7 +698,7 @@
     const/4 v0, 0x0
 
     :goto_0
-    invoke-static {p0, v0}, LQ1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
+    invoke-static {p0, v0}, LS1/a;->a(Lmiuix/appcompat/app/AppCompatActivity;Z)V
 
     invoke-super {p0, p1}, Landroid/app/Activity;->setRequestedOrientation(I)V
 

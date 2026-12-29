@@ -18,7 +18,7 @@
         "get",
         "()Z",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "set",
         "Ljava/util/concurrent/atomic/AtomicBoolean;",
         "delegate",

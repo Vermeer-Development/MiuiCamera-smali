@@ -284,7 +284,7 @@
 .end method
 
 .method public onValidateSchema(Landroidx/sqlite/db/SupportSQLiteDatabase;)Landroidx/room/RoomOpenHelper$ValidationResult;
-    .locals 28
+    .locals 23
     .param p1    # Landroidx/sqlite/db/SupportSQLiteDatabase;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -300,7 +300,7 @@
 
     invoke-direct {v1, v2}, Ljava/util/HashMap;-><init>(I)V
 
-    new-instance v10, Landroidx/room/util/TableInfo$Column;
+    new-instance v3, Landroidx/room/util/TableInfo$Column;
 
     const/4 v8, 0x0
 
@@ -314,57 +314,53 @@
 
     const/4 v7, 0x1
 
-    move-object v3, v10
-
     invoke-direct/range {v3 .. v9}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string/jumbo v3, "work_spec_id"
+    const-string/jumbo v4, "work_spec_id"
 
-    invoke-virtual {v1, v3, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v4, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v5, Landroidx/room/util/TableInfo$Column;
 
-    const/16 v16, 0x0
+    const/4 v10, 0x0
 
-    const/16 v17, 0x1
+    const/4 v11, 0x1
 
-    const-string/jumbo v12, "prerequisite_id"
+    const-string/jumbo v6, "prerequisite_id"
 
-    const-string v13, "TEXT"
+    const-string v7, "TEXT"
 
-    const/4 v14, 0x1
+    const/4 v8, 0x1
 
-    const/4 v15, 0x2
+    const/4 v9, 0x2
 
-    move-object v11, v4
+    invoke-direct/range {v5 .. v11}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    invoke-direct/range {v11 .. v17}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const-string/jumbo v3, "prerequisite_id"
 
-    const-string/jumbo v5, "prerequisite_id"
+    invoke-virtual {v1, v3, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    new-instance v5, Ljava/util/HashSet;
 
-    new-instance v4, Ljava/util/HashSet;
+    invoke-direct {v5, v2}, Ljava/util/HashSet;-><init>(I)V
 
-    invoke-direct {v4, v2}, Ljava/util/HashSet;-><init>(I)V
+    new-instance v6, Landroidx/room/util/TableInfo$ForeignKey;
 
-    new-instance v12, Landroidx/room/util/TableInfo$ForeignKey;
+    filled-new-array {v4}, [Ljava/lang/String;
 
-    filled-new-array {v3}, [Ljava/lang/String;
+    move-result-object v7
 
-    move-result-object v6
-
-    invoke-static {v6}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v7}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v10
 
-    const-string v13, "id"
+    const-string v12, "id"
 
-    filled-new-array {v13}, [Ljava/lang/String;
+    filled-new-array {v12}, [Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v7
 
-    invoke-static {v6}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v7}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v11
 
@@ -374,41 +370,37 @@
 
     const-string v9, "CASCADE"
 
-    move-object v6, v12
-
     invoke-direct/range {v6 .. v11}, Landroidx/room/util/TableInfo$ForeignKey;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;)V
 
-    invoke-virtual {v4, v12}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v6}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    new-instance v6, Landroidx/room/util/TableInfo$ForeignKey;
+    new-instance v13, Landroidx/room/util/TableInfo$ForeignKey;
 
-    filled-new-array {v5}, [Ljava/lang/String;
+    filled-new-array {v3}, [Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v6
 
-    invoke-static {v7}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v6}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v17
+
+    filled-new-array {v12}, [Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-static {v6}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v18
 
-    filled-new-array {v13}, [Ljava/lang/String;
+    const-string v14, "WorkSpec"
 
-    move-result-object v7
-
-    invoke-static {v7}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
-
-    move-result-object v19
-
-    const-string v15, "WorkSpec"
+    const-string v15, "CASCADE"
 
     const-string v16, "CASCADE"
 
-    const-string v17, "CASCADE"
+    invoke-direct/range {v13 .. v18}, Landroidx/room/util/TableInfo$ForeignKey;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;)V
 
-    move-object v14, v6
-
-    invoke-direct/range {v14 .. v19}, Landroidx/room/util/TableInfo$ForeignKey;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;)V
-
-    invoke-virtual {v4, v6}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v13}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     new-instance v6, Ljava/util/HashSet;
 
@@ -416,7 +408,7 @@
 
     new-instance v7, Landroidx/room/util/TableInfo$Index;
 
-    filled-new-array {v3}, [Ljava/lang/String;
+    filled-new-array {v4}, [Ljava/lang/String;
 
     move-result-object v8
 
@@ -436,21 +428,21 @@
 
     const-string v11, "index_Dependency_work_spec_id"
 
-    const/4 v12, 0x0
+    const/4 v13, 0x0
 
-    invoke-direct {v7, v11, v12, v8, v10}, Landroidx/room/util/TableInfo$Index;-><init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V
+    invoke-direct {v7, v11, v13, v8, v10}, Landroidx/room/util/TableInfo$Index;-><init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V
 
     invoke-virtual {v6, v7}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     new-instance v7, Landroidx/room/util/TableInfo$Index;
 
-    filled-new-array {v5}, [Ljava/lang/String;
+    filled-new-array {v3}, [Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v3
 
-    invoke-static {v5}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v3}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
-    move-result-object v5
+    move-result-object v3
 
     filled-new-array {v9}, [Ljava/lang/String;
 
@@ -462,37 +454,37 @@
 
     const-string v10, "index_Dependency_prerequisite_id"
 
-    invoke-direct {v7, v10, v12, v5, v8}, Landroidx/room/util/TableInfo$Index;-><init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V
+    invoke-direct {v7, v10, v13, v3, v8}, Landroidx/room/util/TableInfo$Index;-><init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V
 
     invoke-virtual {v6, v7}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    new-instance v5, Landroidx/room/util/TableInfo;
+    new-instance v3, Landroidx/room/util/TableInfo;
 
     const-string v7, "Dependency"
 
-    invoke-direct {v5, v7, v1, v4, v6}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
+    invoke-direct {v3, v7, v1, v5, v6}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
 
     invoke-static {v0, v7}, Landroidx/room/util/TableInfo;->read(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/lang/String;)Landroidx/room/util/TableInfo;
 
     move-result-object v1
 
-    invoke-virtual {v5, v1}, Landroidx/room/util/TableInfo;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v1}, Landroidx/room/util/TableInfo;->equals(Ljava/lang/Object;)Z
 
-    move-result v4
+    move-result v5
 
     const-string v6, "\n Found:\n"
 
-    if-nez v4, :cond_0
+    if-nez v5, :cond_0
 
     new-instance v0, Landroidx/room/RoomOpenHelper$ValidationResult;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v3, "Dependency(androidx.work.impl.model.Dependency).\n Expected:\n"
+    const-string v4, "Dependency(androidx.work.impl.model.Dependency).\n Expected:\n"
 
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -502,18 +494,18 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v12, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
+    invoke-direct {v0, v13, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
 
     return-object v0
 
     :cond_0
     new-instance v1, Ljava/util/HashMap;
 
-    const/16 v4, 0x20
+    const/16 v3, 0x20
 
-    invoke-direct {v1, v4}, Ljava/util/HashMap;-><init>(I)V
+    invoke-direct {v1, v3}, Ljava/util/HashMap;-><init>(I)V
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
 
     const/16 v19, 0x0
 
@@ -527,483 +519,631 @@
 
     const-string v16, "TEXT"
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    invoke-virtual {v1, v13, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v12, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const/16 v26, 0x0
+    const/16 v20, 0x0
 
-    const/16 v27, 0x1
+    const/16 v21, 0x1
 
-    const/16 v24, 0x1
+    const/16 v19, 0x0
 
-    const/16 v25, 0x0
+    const-string/jumbo v16, "state"
 
-    const-string/jumbo v22, "state"
+    const-string v17, "INTEGER"
 
-    const-string v23, "INTEGER"
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    move-object/from16 v21, v4
+    const-string/jumbo v3, "state"
 
-    invoke-direct/range {v21 .. v27}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    invoke-virtual {v1, v3, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v5, "state"
+    new-instance v16, Landroidx/room/util/TableInfo$Column;
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const/16 v21, 0x0
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    const/16 v22, 0x1
 
-    const/16 v18, 0x0
+    const/16 v19, 0x1
 
-    const-string/jumbo v15, "worker_class_name"
+    const/16 v20, 0x0
 
-    const-string v16, "TEXT"
+    const-string/jumbo v17, "worker_class_name"
 
-    move-object v14, v4
+    const-string v18, "TEXT"
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    invoke-direct/range {v16 .. v22}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+
+    move-object/from16 v3, v16
 
     const-string/jumbo v5, "worker_class_name"
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v5, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
+
+    const/16 v19, 0x0
+
+    const/16 v20, 0x1
+
+    const/16 v17, 0x1
+
+    const/16 v18, 0x0
 
     const-string v15, "input_merger_class_name"
 
     const-string v16, "TEXT"
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string v5, "input_merger_class_name"
+    const-string v3, "input_merger_class_name"
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v3, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const-string v15, "input"
+    const/16 v20, 0x0
 
-    const-string v16, "BLOB"
+    const/16 v21, 0x1
 
-    move-object v14, v4
+    const/16 v18, 0x1
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v19, 0x0
 
-    const-string v5, "input"
+    const-string v16, "input"
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const-string v17, "BLOB"
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string v15, "output"
+    const-string v3, "input"
 
-    const-string v16, "BLOB"
+    invoke-virtual {v1, v3, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-object v14, v4
+    new-instance v16, Landroidx/room/util/TableInfo$Column;
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v21, 0x0
 
-    const-string v5, "output"
+    const/16 v19, 0x1
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const/16 v20, 0x0
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    const-string/jumbo v17, "output"
+
+    const-string v18, "BLOB"
+
+    invoke-direct/range {v16 .. v22}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+
+    move-object/from16 v3, v16
+
+    const-string/jumbo v5, "output"
+
+    invoke-virtual {v1, v5, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
+
+    const/16 v19, 0x0
+
+    const/16 v20, 0x1
+
+    const/16 v17, 0x1
+
+    const/16 v18, 0x0
 
     const-string v15, "initial_delay"
 
     const-string v16, "INTEGER"
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string v5, "initial_delay"
+    const-string v3, "initial_delay"
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v3, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const-string v15, "interval_duration"
+    const/16 v20, 0x0
 
-    const-string v16, "INTEGER"
+    const/16 v21, 0x1
 
-    move-object v14, v4
+    const/16 v18, 0x1
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v19, 0x0
 
-    const-string v5, "interval_duration"
+    const-string v16, "interval_duration"
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const-string v17, "INTEGER"
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string v15, "flex_duration"
+    const-string v3, "interval_duration"
 
-    const-string v16, "INTEGER"
+    invoke-virtual {v1, v3, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-object v14, v4
+    new-instance v16, Landroidx/room/util/TableInfo$Column;
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v21, 0x0
+
+    const/16 v19, 0x1
+
+    const/16 v20, 0x0
+
+    const-string v17, "flex_duration"
+
+    const-string v18, "INTEGER"
+
+    invoke-direct/range {v16 .. v22}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+
+    move-object/from16 v3, v16
 
     const-string v5, "flex_duration"
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v5, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
+
+    const/16 v19, 0x0
+
+    const/16 v20, 0x1
+
+    const/16 v17, 0x1
+
+    const/16 v18, 0x0
 
     const-string/jumbo v15, "run_attempt_count"
 
     const-string v16, "INTEGER"
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string/jumbo v5, "run_attempt_count"
+    const-string/jumbo v3, "run_attempt_count"
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v3, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const-string v15, "backoff_policy"
+    const/16 v20, 0x0
 
-    const-string v16, "INTEGER"
+    const/16 v21, 0x1
 
-    move-object v14, v4
+    const/16 v18, 0x1
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v19, 0x0
 
-    const-string v5, "backoff_policy"
+    const-string v16, "backoff_policy"
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const-string v17, "INTEGER"
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string v15, "backoff_delay_duration"
+    const-string v3, "backoff_policy"
 
-    const-string v16, "INTEGER"
+    invoke-virtual {v1, v3, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-object v14, v4
+    new-instance v16, Landroidx/room/util/TableInfo$Column;
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v21, 0x0
+
+    const/16 v19, 0x1
+
+    const/16 v20, 0x0
+
+    const-string v17, "backoff_delay_duration"
+
+    const-string v18, "INTEGER"
+
+    invoke-direct/range {v16 .. v22}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+
+    move-object/from16 v3, v16
 
     const-string v5, "backoff_delay_duration"
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v5, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
 
     const-string v19, "-1"
+
+    const/16 v20, 0x1
+
+    const/16 v17, 0x1
+
+    const/16 v18, 0x0
 
     const-string v15, "last_enqueue_time"
 
     const-string v16, "INTEGER"
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string v5, "last_enqueue_time"
+    const-string v3, "last_enqueue_time"
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v3, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
+
+    const/16 v20, 0x0
+
+    const/16 v21, 0x1
+
+    const/16 v18, 0x1
 
     const/16 v19, 0x0
 
-    const-string v15, "minimum_retention_duration"
+    const-string v16, "minimum_retention_duration"
 
-    const-string v16, "INTEGER"
+    const-string v17, "INTEGER"
 
-    move-object v14, v4
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const-string v5, "minimum_retention_duration"
 
-    const-string v7, "minimum_retention_duration"
+    invoke-virtual {v1, v5, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v1, v7, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    new-instance v16, Landroidx/room/util/TableInfo$Column;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    const/16 v21, 0x0
 
-    const-string/jumbo v15, "schedule_requested_at"
+    const/16 v19, 0x1
 
-    const-string v16, "INTEGER"
+    const/16 v20, 0x0
 
-    move-object v14, v4
+    const-string/jumbo v17, "schedule_requested_at"
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const-string v18, "INTEGER"
+
+    invoke-direct/range {v16 .. v22}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+
+    move-object/from16 v5, v16
 
     const-string/jumbo v7, "schedule_requested_at"
 
-    invoke-virtual {v1, v7, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v7, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
+
+    const/16 v19, 0x0
+
+    const/16 v20, 0x1
+
+    const/16 v17, 0x1
+
+    const/16 v18, 0x0
 
     const-string/jumbo v15, "run_in_foreground"
 
     const-string v16, "INTEGER"
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string/jumbo v8, "run_in_foreground"
+    const-string/jumbo v5, "run_in_foreground"
 
-    invoke-virtual {v1, v8, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v5, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const-string v15, "out_of_quota_policy"
+    const/16 v20, 0x0
 
-    const-string v16, "INTEGER"
+    const/16 v21, 0x1
 
-    move-object v14, v4
+    const/16 v18, 0x1
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v19, 0x0
 
-    const-string v8, "out_of_quota_policy"
+    const-string/jumbo v16, "out_of_quota_policy"
 
-    invoke-virtual {v1, v8, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const-string v17, "INTEGER"
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+
+    const-string/jumbo v5, "out_of_quota_policy"
+
+    invoke-virtual {v1, v5, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v16, Landroidx/room/util/TableInfo$Column;
+
+    const-string v21, "0"
+
+    const/16 v19, 0x1
+
+    const/16 v20, 0x0
+
+    const-string/jumbo v17, "period_count"
+
+    const-string v18, "INTEGER"
+
+    invoke-direct/range {v16 .. v22}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+
+    move-object/from16 v5, v16
+
+    const-string/jumbo v8, "period_count"
+
+    invoke-virtual {v1, v8, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
 
     const-string v19, "0"
 
-    const-string v15, "period_count"
+    const/16 v20, 0x1
 
-    const-string v16, "INTEGER"
+    const/16 v17, 0x1
 
-    move-object v14, v4
-
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
-
-    const-string v8, "period_count"
-
-    invoke-virtual {v1, v8, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
-
-    const-string v19, "0"
+    const/16 v18, 0x0
 
     const-string v15, "generation"
 
     const-string v16, "INTEGER"
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string v8, "generation"
+    const-string v5, "generation"
 
-    invoke-virtual {v1, v8, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v5, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const-string v19, "9223372036854775807"
+    const-string v20, "9223372036854775807"
 
-    const-string v15, "next_schedule_time_override"
+    const/16 v21, 0x1
 
-    const-string v16, "INTEGER"
+    const/16 v18, 0x1
 
-    move-object v14, v4
+    const/16 v19, 0x0
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const-string v16, "next_schedule_time_override"
 
-    const-string v10, "next_schedule_time_override"
+    const-string v17, "INTEGER"
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    const-string v8, "next_schedule_time_override"
 
-    const-string v19, "0"
+    invoke-virtual {v1, v8, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string v15, "next_schedule_time_override_generation"
+    new-instance v16, Landroidx/room/util/TableInfo$Column;
 
-    const-string v16, "INTEGER"
+    const-string v21, "0"
 
-    move-object v14, v4
+    const/16 v19, 0x1
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v20, 0x0
+
+    const-string v17, "next_schedule_time_override_generation"
+
+    const-string v18, "INTEGER"
+
+    invoke-direct/range {v16 .. v22}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+
+    move-object/from16 v8, v16
 
     const-string v10, "next_schedule_time_override_generation"
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v10, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
 
     const-string v19, "-256"
+
+    const/16 v20, 0x1
+
+    const/16 v17, 0x1
+
+    const/16 v18, 0x0
 
     const-string/jumbo v15, "stop_reason"
 
     const-string v16, "INTEGER"
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string/jumbo v10, "stop_reason"
+    const-string/jumbo v8, "stop_reason"
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v8, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
+
+    const/16 v20, 0x0
+
+    const/16 v21, 0x1
 
     const/16 v19, 0x0
 
-    const/16 v17, 0x0
+    const-string/jumbo v16, "trace_tag"
 
-    const-string/jumbo v15, "trace_tag"
+    const-string v17, "TEXT"
 
-    const-string v16, "TEXT"
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    move-object v14, v4
+    const-string/jumbo v8, "trace_tag"
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    invoke-virtual {v1, v8, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v10, "trace_tag"
+    new-instance v16, Landroidx/room/util/TableInfo$Column;
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const/16 v21, 0x0
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    const/16 v19, 0x1
 
-    const/16 v17, 0x1
+    const/16 v20, 0x0
 
-    const-string/jumbo v15, "required_network_type"
+    const-string/jumbo v17, "required_network_type"
 
-    const-string v16, "INTEGER"
+    const-string v18, "INTEGER"
 
-    move-object v14, v4
+    invoke-direct/range {v16 .. v22}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    move-object/from16 v8, v16
 
     const-string/jumbo v10, "required_network_type"
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v10, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
 
     const-string/jumbo v19, "x\'\'"
+
+    const/16 v20, 0x1
+
+    const/16 v17, 0x1
+
+    const/16 v18, 0x0
 
     const-string/jumbo v15, "required_network_request"
 
     const-string v16, "BLOB"
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string/jumbo v10, "required_network_request"
+    const-string/jumbo v8, "required_network_request"
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v8, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
+
+    const/16 v20, 0x0
+
+    const/16 v21, 0x1
+
+    const/16 v18, 0x1
 
     const/16 v19, 0x0
 
-    const-string/jumbo v15, "requires_charging"
+    const-string/jumbo v16, "requires_charging"
 
-    const-string v16, "INTEGER"
+    const-string v17, "INTEGER"
 
-    move-object v14, v4
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const-string/jumbo v8, "requires_charging"
 
-    const-string/jumbo v10, "requires_charging"
+    invoke-virtual {v1, v8, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    new-instance v16, Landroidx/room/util/TableInfo$Column;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    const/16 v21, 0x0
 
-    const-string/jumbo v15, "requires_device_idle"
+    const/16 v19, 0x1
 
-    const-string v16, "INTEGER"
+    const/16 v20, 0x0
 
-    move-object v14, v4
+    const-string/jumbo v17, "requires_device_idle"
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const-string v18, "INTEGER"
+
+    invoke-direct/range {v16 .. v22}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+
+    move-object/from16 v8, v16
 
     const-string/jumbo v10, "requires_device_idle"
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v10, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
+
+    const/16 v19, 0x0
+
+    const/16 v20, 0x1
+
+    const/16 v17, 0x1
+
+    const/16 v18, 0x0
 
     const-string/jumbo v15, "requires_battery_not_low"
 
     const-string v16, "INTEGER"
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string/jumbo v10, "requires_battery_not_low"
+    const-string/jumbo v8, "requires_battery_not_low"
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v8, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const-string/jumbo v15, "requires_storage_not_low"
+    const/16 v20, 0x0
 
-    const-string v16, "INTEGER"
+    const/16 v21, 0x1
 
-    move-object v14, v4
+    const/16 v18, 0x1
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v19, 0x0
 
-    const-string/jumbo v10, "requires_storage_not_low"
+    const-string/jumbo v16, "requires_storage_not_low"
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const-string v17, "INTEGER"
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string/jumbo v15, "trigger_content_update_delay"
+    const-string/jumbo v8, "requires_storage_not_low"
 
-    const-string v16, "INTEGER"
+    invoke-virtual {v1, v8, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-object v14, v4
+    new-instance v16, Landroidx/room/util/TableInfo$Column;
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v21, 0x0
+
+    const/16 v19, 0x1
+
+    const/16 v20, 0x0
+
+    const-string/jumbo v17, "trigger_content_update_delay"
+
+    const-string v18, "INTEGER"
+
+    invoke-direct/range {v16 .. v22}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+
+    move-object/from16 v8, v16
 
     const-string/jumbo v10, "trigger_content_update_delay"
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v10, v8}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
+
+    const/16 v19, 0x0
+
+    const/16 v20, 0x1
+
+    const/16 v17, 0x1
+
+    const/16 v18, 0x0
 
     const-string/jumbo v15, "trigger_max_content_delay"
 
     const-string v16, "INTEGER"
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string/jumbo v10, "trigger_max_content_delay"
+    const-string/jumbo v8, "trigger_max_content_delay"
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v8, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const-string v15, "content_uri_triggers"
+    const/16 v20, 0x0
 
-    const-string v16, "BLOB"
+    const/16 v21, 0x1
 
-    move-object v14, v4
+    const/16 v18, 0x1
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v19, 0x0
 
-    const-string v10, "content_uri_triggers"
+    const-string v16, "content_uri_triggers"
 
-    invoke-virtual {v1, v10, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const-string v17, "BLOB"
 
-    new-instance v4, Ljava/util/HashSet;
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    invoke-direct {v4, v12}, Ljava/util/HashSet;-><init>(I)V
+    const-string v8, "content_uri_triggers"
+
+    invoke-virtual {v1, v8, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v8, Ljava/util/HashSet;
+
+    invoke-direct {v8, v13}, Ljava/util/HashSet;-><init>(I)V
 
     new-instance v10, Ljava/util/HashSet;
 
@@ -1029,19 +1169,19 @@
 
     const-string v15, "index_WorkSpec_schedule_requested_at"
 
-    invoke-direct {v11, v15, v12, v7, v14}, Landroidx/room/util/TableInfo$Index;-><init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V
+    invoke-direct {v11, v15, v13, v7, v14}, Landroidx/room/util/TableInfo$Index;-><init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V
 
     invoke-virtual {v10, v11}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     new-instance v7, Landroidx/room/util/TableInfo$Index;
 
-    filled-new-array {v5}, [Ljava/lang/String;
+    filled-new-array {v3}, [Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v3
 
-    invoke-static {v5}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v3}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
-    move-result-object v5
+    move-result-object v3
 
     filled-new-array {v9}, [Ljava/lang/String;
 
@@ -1053,35 +1193,35 @@
 
     const-string v14, "index_WorkSpec_last_enqueue_time"
 
-    invoke-direct {v7, v14, v12, v5, v11}, Landroidx/room/util/TableInfo$Index;-><init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V
+    invoke-direct {v7, v14, v13, v3, v11}, Landroidx/room/util/TableInfo$Index;-><init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V
 
     invoke-virtual {v10, v7}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    new-instance v5, Landroidx/room/util/TableInfo;
+    new-instance v3, Landroidx/room/util/TableInfo;
 
     const-string v7, "WorkSpec"
 
-    invoke-direct {v5, v7, v1, v4, v10}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
+    invoke-direct {v3, v7, v1, v8, v10}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
 
     invoke-static {v0, v7}, Landroidx/room/util/TableInfo;->read(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/lang/String;)Landroidx/room/util/TableInfo;
 
     move-result-object v1
 
-    invoke-virtual {v5, v1}, Landroidx/room/util/TableInfo;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v1}, Landroidx/room/util/TableInfo;->equals(Ljava/lang/Object;)Z
 
-    move-result v4
+    move-result v7
 
-    if-nez v4, :cond_1
+    if-nez v7, :cond_1
 
     new-instance v0, Landroidx/room/RoomOpenHelper$ValidationResult;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v3, "WorkSpec(androidx.work.impl.model.WorkSpec).\n Expected:\n"
+    const-string v4, "WorkSpec(androidx.work.impl.model.WorkSpec).\n Expected:\n"
 
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1091,7 +1231,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v12, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
+    invoke-direct {v0, v13, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
 
     return-object v0
 
@@ -1100,7 +1240,7 @@
 
     invoke-direct {v1, v2}, Ljava/util/HashMap;-><init>(I)V
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
 
     const/16 v19, 0x0
 
@@ -1114,49 +1254,49 @@
 
     const/16 v18, 0x1
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string/jumbo v5, "tag"
+    const-string/jumbo v3, "tag"
 
-    invoke-virtual {v1, v5, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v3, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const-string/jumbo v15, "work_spec_id"
+    const/16 v20, 0x0
 
-    const-string v16, "TEXT"
+    const/16 v21, 0x1
 
-    const/16 v18, 0x2
+    const-string/jumbo v16, "work_spec_id"
 
-    move-object v14, v4
+    const-string v17, "TEXT"
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v19, 0x2
 
-    invoke-virtual {v1, v3, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    new-instance v4, Ljava/util/HashSet;
+    invoke-virtual {v1, v4, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/4 v5, 0x1
+    new-instance v3, Ljava/util/HashSet;
 
-    invoke-direct {v4, v5}, Ljava/util/HashSet;-><init>(I)V
+    const/4 v7, 0x1
 
-    new-instance v7, Landroidx/room/util/TableInfo$ForeignKey;
+    invoke-direct {v3, v7}, Ljava/util/HashSet;-><init>(I)V
 
-    filled-new-array {v3}, [Ljava/lang/String;
+    new-instance v14, Landroidx/room/util/TableInfo$ForeignKey;
 
-    move-result-object v10
+    filled-new-array {v4}, [Ljava/lang/String;
 
-    invoke-static {v10}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    move-result-object v8
+
+    invoke-static {v8}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v18
 
-    filled-new-array {v13}, [Ljava/lang/String;
+    filled-new-array {v12}, [Ljava/lang/String;
 
-    move-result-object v10
+    move-result-object v8
 
-    invoke-static {v10}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v8}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v19
 
@@ -1166,19 +1306,17 @@
 
     const-string v17, "CASCADE"
 
-    move-object v14, v7
-
     invoke-direct/range {v14 .. v19}, Landroidx/room/util/TableInfo$ForeignKey;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;)V
 
-    invoke-virtual {v4, v7}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v14}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    new-instance v7, Ljava/util/HashSet;
+    new-instance v8, Ljava/util/HashSet;
 
-    invoke-direct {v7, v5}, Ljava/util/HashSet;-><init>(I)V
+    invoke-direct {v8, v7}, Ljava/util/HashSet;-><init>(I)V
 
     new-instance v10, Landroidx/room/util/TableInfo$Index;
 
-    filled-new-array {v3}, [Ljava/lang/String;
+    filled-new-array {v4}, [Ljava/lang/String;
 
     move-result-object v11
 
@@ -1196,15 +1334,15 @@
 
     const-string v15, "index_WorkTag_work_spec_id"
 
-    invoke-direct {v10, v15, v12, v11, v14}, Landroidx/room/util/TableInfo$Index;-><init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V
+    invoke-direct {v10, v15, v13, v11, v14}, Landroidx/room/util/TableInfo$Index;-><init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V
 
-    invoke-virtual {v7, v10}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v8, v10}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     new-instance v10, Landroidx/room/util/TableInfo;
 
     const-string v11, "WorkTag"
 
-    invoke-direct {v10, v11, v1, v4, v7}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
+    invoke-direct {v10, v11, v1, v3, v8}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
 
     invoke-static {v0, v11}, Landroidx/room/util/TableInfo;->read(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/lang/String;)Landroidx/room/util/TableInfo;
 
@@ -1212,9 +1350,9 @@
 
     invoke-virtual {v10, v1}, Landroidx/room/util/TableInfo;->equals(Ljava/lang/Object;)Z
 
-    move-result v4
+    move-result v3
 
-    if-nez v4, :cond_2
+    if-nez v3, :cond_2
 
     new-instance v0, Landroidx/room/RoomOpenHelper$ValidationResult;
 
@@ -1234,18 +1372,18 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v12, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
+    invoke-direct {v0, v13, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
 
     return-object v0
 
     :cond_2
     new-instance v1, Ljava/util/HashMap;
 
-    const/4 v4, 0x3
+    const/4 v3, 0x3
 
-    invoke-direct {v1, v4}, Ljava/util/HashMap;-><init>(I)V
+    invoke-direct {v1, v3}, Ljava/util/HashMap;-><init>(I)V
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
 
     const/16 v19, 0x0
 
@@ -1259,67 +1397,67 @@
 
     const/16 v18, 0x1
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    invoke-virtual {v1, v3, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v4, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const-string v26, "0"
+    const-string v20, "0"
 
-    const/16 v27, 0x1
+    const/16 v21, 0x1
 
-    const-string v22, "generation"
+    const-string v16, "generation"
 
-    const-string v23, "INTEGER"
+    const-string v17, "INTEGER"
 
-    const/16 v24, 0x1
+    const/16 v19, 0x2
 
-    const/16 v25, 0x2
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    move-object/from16 v21, v4
+    invoke-virtual {v1, v5, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-direct/range {v21 .. v27}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    new-instance v16, Landroidx/room/util/TableInfo$Column;
 
-    invoke-virtual {v1, v8, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const/16 v21, 0x0
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    const/16 v22, 0x1
 
-    const-string/jumbo v15, "system_id"
+    const-string/jumbo v17, "system_id"
 
-    const-string v16, "INTEGER"
+    const-string v18, "INTEGER"
 
-    const/16 v18, 0x0
+    const/16 v19, 0x1
 
-    move-object v14, v4
+    const/16 v20, 0x0
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    invoke-direct/range {v16 .. v22}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string/jumbo v7, "system_id"
+    move-object/from16 v3, v16
 
-    invoke-virtual {v1, v7, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const-string/jumbo v5, "system_id"
 
-    new-instance v4, Ljava/util/HashSet;
+    invoke-virtual {v1, v5, v3}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-direct {v4, v5}, Ljava/util/HashSet;-><init>(I)V
+    new-instance v3, Ljava/util/HashSet;
 
-    new-instance v7, Landroidx/room/util/TableInfo$ForeignKey;
+    invoke-direct {v3, v7}, Ljava/util/HashSet;-><init>(I)V
 
-    filled-new-array {v3}, [Ljava/lang/String;
+    new-instance v14, Landroidx/room/util/TableInfo$ForeignKey;
 
-    move-result-object v8
+    filled-new-array {v4}, [Ljava/lang/String;
 
-    invoke-static {v8}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    move-result-object v5
+
+    invoke-static {v5}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v18
 
-    filled-new-array {v13}, [Ljava/lang/String;
+    filled-new-array {v12}, [Ljava/lang/String;
 
-    move-result-object v8
+    move-result-object v5
 
-    invoke-static {v8}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v5}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v19
 
@@ -1329,21 +1467,19 @@
 
     const-string v17, "CASCADE"
 
-    move-object v14, v7
-
     invoke-direct/range {v14 .. v19}, Landroidx/room/util/TableInfo$ForeignKey;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;)V
 
-    invoke-virtual {v4, v7}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v14}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    new-instance v7, Ljava/util/HashSet;
+    new-instance v5, Ljava/util/HashSet;
 
-    invoke-direct {v7, v12}, Ljava/util/HashSet;-><init>(I)V
+    invoke-direct {v5, v13}, Ljava/util/HashSet;-><init>(I)V
 
     new-instance v8, Landroidx/room/util/TableInfo;
 
     const-string v10, "SystemIdInfo"
 
-    invoke-direct {v8, v10, v1, v4, v7}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
+    invoke-direct {v8, v10, v1, v3, v5}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
 
     invoke-static {v0, v10}, Landroidx/room/util/TableInfo;->read(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/lang/String;)Landroidx/room/util/TableInfo;
 
@@ -1351,9 +1487,9 @@
 
     invoke-virtual {v8, v1}, Landroidx/room/util/TableInfo;->equals(Ljava/lang/Object;)Z
 
-    move-result v4
+    move-result v3
 
-    if-nez v4, :cond_3
+    if-nez v3, :cond_3
 
     new-instance v0, Landroidx/room/RoomOpenHelper$ValidationResult;
 
@@ -1373,7 +1509,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v12, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
+    invoke-direct {v0, v13, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
 
     return-object v0
 
@@ -1382,7 +1518,7 @@
 
     invoke-direct {v1, v2}, Ljava/util/HashMap;-><init>(I)V
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
 
     const/16 v19, 0x0
 
@@ -1396,47 +1532,47 @@
 
     const/16 v18, 0x1
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string v7, "name"
+    const-string v3, "name"
 
-    invoke-virtual {v1, v7, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v3, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const-string/jumbo v15, "work_spec_id"
+    const/16 v20, 0x0
 
-    const-string v16, "TEXT"
+    const/16 v21, 0x1
 
-    const/16 v18, 0x2
+    const-string/jumbo v16, "work_spec_id"
 
-    move-object v14, v4
+    const-string v17, "TEXT"
 
-    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v19, 0x2
 
-    invoke-virtual {v1, v3, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    new-instance v4, Ljava/util/HashSet;
+    invoke-virtual {v1, v4, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-direct {v4, v5}, Ljava/util/HashSet;-><init>(I)V
+    new-instance v3, Ljava/util/HashSet;
 
-    new-instance v7, Landroidx/room/util/TableInfo$ForeignKey;
+    invoke-direct {v3, v7}, Ljava/util/HashSet;-><init>(I)V
 
-    filled-new-array {v3}, [Ljava/lang/String;
+    new-instance v14, Landroidx/room/util/TableInfo$ForeignKey;
 
-    move-result-object v8
+    filled-new-array {v4}, [Ljava/lang/String;
 
-    invoke-static {v8}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    move-result-object v5
+
+    invoke-static {v5}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v18
 
-    filled-new-array {v13}, [Ljava/lang/String;
+    filled-new-array {v12}, [Ljava/lang/String;
 
-    move-result-object v8
+    move-result-object v5
 
-    invoke-static {v8}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v5}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v19
 
@@ -1446,19 +1582,17 @@
 
     const-string v17, "CASCADE"
 
-    move-object v14, v7
-
     invoke-direct/range {v14 .. v19}, Landroidx/room/util/TableInfo$ForeignKey;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;)V
 
-    invoke-virtual {v4, v7}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v14}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    new-instance v7, Ljava/util/HashSet;
+    new-instance v5, Ljava/util/HashSet;
 
-    invoke-direct {v7, v5}, Ljava/util/HashSet;-><init>(I)V
+    invoke-direct {v5, v7}, Ljava/util/HashSet;-><init>(I)V
 
     new-instance v8, Landroidx/room/util/TableInfo$Index;
 
-    filled-new-array {v3}, [Ljava/lang/String;
+    filled-new-array {v4}, [Ljava/lang/String;
 
     move-result-object v10
 
@@ -1476,15 +1610,15 @@
 
     const-string v11, "index_WorkName_work_spec_id"
 
-    invoke-direct {v8, v11, v12, v10, v9}, Landroidx/room/util/TableInfo$Index;-><init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V
+    invoke-direct {v8, v11, v13, v10, v9}, Landroidx/room/util/TableInfo$Index;-><init>(Ljava/lang/String;ZLjava/util/List;Ljava/util/List;)V
 
-    invoke-virtual {v7, v8}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v8}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
     new-instance v8, Landroidx/room/util/TableInfo;
 
     const-string v9, "WorkName"
 
-    invoke-direct {v8, v9, v1, v4, v7}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
+    invoke-direct {v8, v9, v1, v3, v5}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
 
     invoke-static {v0, v9}, Landroidx/room/util/TableInfo;->read(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/lang/String;)Landroidx/room/util/TableInfo;
 
@@ -1492,9 +1626,9 @@
 
     invoke-virtual {v8, v1}, Landroidx/room/util/TableInfo;->equals(Ljava/lang/Object;)Z
 
-    move-result v4
+    move-result v3
 
-    if-nez v4, :cond_4
+    if-nez v3, :cond_4
 
     new-instance v0, Landroidx/room/RoomOpenHelper$ValidationResult;
 
@@ -1514,7 +1648,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v12, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
+    invoke-direct {v0, v13, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
 
     return-object v0
 
@@ -1523,7 +1657,7 @@
 
     invoke-direct {v1, v2}, Ljava/util/HashMap;-><init>(I)V
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
 
     const/16 v19, 0x0
 
@@ -1537,53 +1671,47 @@
 
     const/16 v18, 0x1
 
-    move-object v14, v4
-
     invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    invoke-virtual {v1, v3, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v4, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const/16 v26, 0x0
+    const/16 v20, 0x0
 
-    const/16 v27, 0x1
+    const/16 v21, 0x1
 
-    const-string/jumbo v22, "progress"
+    const-string/jumbo v16, "progress"
 
-    const-string v23, "BLOB"
+    const-string v17, "BLOB"
 
-    const/16 v24, 0x1
+    const/16 v19, 0x0
 
-    const/16 v25, 0x0
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    move-object/from16 v21, v4
+    const-string/jumbo v3, "progress"
 
-    invoke-direct/range {v21 .. v27}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    invoke-virtual {v1, v3, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v7, "progress"
+    new-instance v3, Ljava/util/HashSet;
 
-    invoke-virtual {v1, v7, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-direct {v3, v7}, Ljava/util/HashSet;-><init>(I)V
 
-    new-instance v4, Ljava/util/HashSet;
+    new-instance v14, Landroidx/room/util/TableInfo$ForeignKey;
 
-    invoke-direct {v4, v5}, Ljava/util/HashSet;-><init>(I)V
+    filled-new-array {v4}, [Ljava/lang/String;
 
-    new-instance v7, Landroidx/room/util/TableInfo$ForeignKey;
+    move-result-object v4
 
-    filled-new-array {v3}, [Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-static {v3}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v4}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v18
 
-    filled-new-array {v13}, [Ljava/lang/String;
+    filled-new-array {v12}, [Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    invoke-static {v3}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v4}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v19
 
@@ -1593,27 +1721,25 @@
 
     const-string v17, "CASCADE"
 
-    move-object v14, v7
-
     invoke-direct/range {v14 .. v19}, Landroidx/room/util/TableInfo$ForeignKey;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;)V
 
-    invoke-virtual {v4, v7}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v14}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    new-instance v3, Ljava/util/HashSet;
+    new-instance v4, Ljava/util/HashSet;
 
-    invoke-direct {v3, v12}, Ljava/util/HashSet;-><init>(I)V
+    invoke-direct {v4, v13}, Ljava/util/HashSet;-><init>(I)V
 
-    new-instance v7, Landroidx/room/util/TableInfo;
+    new-instance v5, Landroidx/room/util/TableInfo;
 
     const-string v8, "WorkProgress"
 
-    invoke-direct {v7, v8, v1, v4, v3}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
+    invoke-direct {v5, v8, v1, v3, v4}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
 
     invoke-static {v0, v8}, Landroidx/room/util/TableInfo;->read(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/lang/String;)Landroidx/room/util/TableInfo;
 
     move-result-object v1
 
-    invoke-virtual {v7, v1}, Landroidx/room/util/TableInfo;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v1}, Landroidx/room/util/TableInfo;->equals(Ljava/lang/Object;)Z
 
     move-result v3
 
@@ -1627,7 +1753,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v2, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1637,7 +1763,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v12, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
+    invoke-direct {v0, v13, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
 
     return-object v0
 
@@ -1646,61 +1772,61 @@
 
     invoke-direct {v1, v2}, Ljava/util/HashMap;-><init>(I)V
 
-    new-instance v2, Landroidx/room/util/TableInfo$Column;
+    new-instance v14, Landroidx/room/util/TableInfo$Column;
 
-    const/16 v18, 0x0
+    const/16 v19, 0x0
 
-    const/16 v19, 0x1
+    const/16 v20, 0x1
 
-    const-string v14, "key"
+    const-string v15, "key"
 
-    const-string v15, "TEXT"
-
-    const/16 v16, 0x1
+    const-string v16, "TEXT"
 
     const/16 v17, 0x1
 
-    move-object v13, v2
+    const/16 v18, 0x1
 
-    invoke-direct/range {v13 .. v19}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    invoke-direct/range {v14 .. v20}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    const-string v3, "key"
+    const-string v2, "key"
 
-    invoke-virtual {v1, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v2, v14}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v2, Landroidx/room/util/TableInfo$Column;
+    new-instance v15, Landroidx/room/util/TableInfo$Column;
 
-    const-string v14, "long_value"
+    const/16 v20, 0x0
 
-    const-string v15, "INTEGER"
+    const/16 v21, 0x1
 
-    const/16 v16, 0x0
+    const-string v16, "long_value"
 
-    const/16 v17, 0x0
+    const-string v17, "INTEGER"
 
-    move-object v13, v2
+    const/16 v18, 0x0
 
-    invoke-direct/range {v13 .. v19}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
+    const/16 v19, 0x0
 
-    const-string v3, "long_value"
+    invoke-direct/range {v15 .. v21}, Landroidx/room/util/TableInfo$Column;-><init>(Ljava/lang/String;Ljava/lang/String;ZILjava/lang/String;I)V
 
-    invoke-virtual {v1, v3, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    const-string v2, "long_value"
+
+    invoke-virtual {v1, v2, v15}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     new-instance v2, Ljava/util/HashSet;
 
-    invoke-direct {v2, v12}, Ljava/util/HashSet;-><init>(I)V
+    invoke-direct {v2, v13}, Ljava/util/HashSet;-><init>(I)V
 
     new-instance v3, Ljava/util/HashSet;
 
-    invoke-direct {v3, v12}, Ljava/util/HashSet;-><init>(I)V
+    invoke-direct {v3, v13}, Ljava/util/HashSet;-><init>(I)V
 
     new-instance v4, Landroidx/room/util/TableInfo;
 
-    const-string v7, "Preference"
+    const-string v5, "Preference"
 
-    invoke-direct {v4, v7, v1, v2, v3}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
+    invoke-direct {v4, v5, v1, v2, v3}, Landroidx/room/util/TableInfo;-><init>(Ljava/lang/String;Ljava/util/Map;Ljava/util/Set;Ljava/util/Set;)V
 
-    invoke-static {v0, v7}, Landroidx/room/util/TableInfo;->read(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/lang/String;)Landroidx/room/util/TableInfo;
+    invoke-static {v0, v5}, Landroidx/room/util/TableInfo;->read(Landroidx/sqlite/db/SupportSQLiteDatabase;Ljava/lang/String;)Landroidx/room/util/TableInfo;
 
     move-result-object v0
 
@@ -1728,7 +1854,7 @@
 
     move-result-object v0
 
-    invoke-direct {v1, v12, v0}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
+    invoke-direct {v1, v13, v0}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
 
     return-object v1
 
@@ -1737,7 +1863,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v5, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
+    invoke-direct {v0, v7, v1}, Landroidx/room/RoomOpenHelper$ValidationResult;-><init>(ZLjava/lang/String;)V
 
     return-object v0
 .end method

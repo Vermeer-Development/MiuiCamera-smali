@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LVg/f;
+.implements LYg/g;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LVg/f<",
+        "LYg/g<",
         "Landroidx/window/layout/FoldingFeature;",
         ">;"
     }
@@ -31,11 +31,11 @@
     }
     d2 = {
         "androidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1$invokeSuspend$$inlined$collect$1",
-        "LVg/f;",
+        "LYg/g;",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "emit",
-        "(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;",
         "kotlinx-coroutines-core"
     }
     k = 0x1
@@ -65,15 +65,15 @@
 
 
 # virtual methods
-.method public emit(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public emit(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/window/layout/FoldingFeature;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -96,17 +96,17 @@
     :cond_0
     invoke-interface {p0, p1}, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$OnFoldingFeatureChangeListener;->onFoldingFeatureChange(Landroidx/window/layout/FoldingFeature;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     :goto_0
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_1
 
     return-object p0
 
     :cond_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

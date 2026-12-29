@@ -410,12 +410,11 @@
 
     sget-object p0, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_RTL:Landroid/text/TextDirectionHeuristic;
 
-    goto :goto_2
+    return-object p0
 
     :cond_5
     sget-object p0, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_LTR:Landroid/text/TextDirectionHeuristic;
 
-    :goto_2
     return-object p0
 
     :pswitch_0
@@ -826,7 +825,7 @@
     .line 5
     invoke-static {p0, p1, p2}, Landroidx/core/widget/TextViewCompat$Api34Impl;->setLineHeight(Landroid/widget/TextView;IF)V
 
-    goto :goto_0
+    return-void
 
     .line 6
     :cond_0
@@ -850,7 +849,6 @@
 
     invoke-static {p0, p1}, Landroidx/core/widget/TextViewCompat;->setLineHeight(Landroid/widget/TextView;I)V
 
-    :goto_0
     return-void
 .end method
 

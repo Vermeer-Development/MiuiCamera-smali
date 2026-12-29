@@ -128,7 +128,7 @@
 .end method
 
 .method public static calculateNextSearchBytePosition(JJJJJJ)J
-    .locals 7
+    .locals 4
 
     const-wide/16 v0, 0x1
 
@@ -147,47 +147,41 @@
     goto :goto_0
 
     :cond_0
-    sub-long v2, p0, p2
+    sub-long/2addr p0, p2
 
-    sub-long v4, p8, p6
-
-    long-to-float v4, v4
-
-    sub-long v5, p4, p2
-
-    long-to-float v5, v5
-
-    div-float/2addr v4, v5
+    sub-long v2, p8, p6
 
     long-to-float v2, v2
 
-    mul-float/2addr v2, v4
+    sub-long/2addr p4, p2
 
-    float-to-long v2, v2
+    long-to-float p2, p4
 
-    const-wide/16 v4, 0x14
+    div-float/2addr v2, p2
 
-    div-long v4, v2, v4
+    long-to-float p0, p0
 
-    add-long/2addr v2, p6
+    mul-float/2addr p0, v2
 
-    sub-long v2, v2, p10
+    float-to-long p0, p0
 
-    sub-long/2addr v2, v4
+    const-wide/16 p2, 0x14
 
-    sub-long v0, p8, v0
+    div-long p2, p0, p2
 
-    move-wide p0, v2
+    add-long/2addr p0, p6
 
-    move-wide p2, p6
+    sub-long/2addr p0, p10
 
-    move-wide p4, v0
+    sub-long p4, p0, p2
 
-    invoke-static/range {p0 .. p5}, Lcom/google/android/exoplayer2/util/Util;->constrainValue(JJJ)J
+    sub-long/2addr p8, v0
 
-    move-result-wide v0
+    invoke-static/range {p4 .. p9}, Lcom/google/android/exoplayer2/util/Util;->constrainValue(JJJ)J
 
-    return-wide v0
+    move-result-wide p0
+
+    return-wide p0
 
     :cond_1
     :goto_0

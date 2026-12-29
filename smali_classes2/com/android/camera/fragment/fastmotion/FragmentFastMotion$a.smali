@@ -40,7 +40,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/fastmotion/FragmentFastMotion$a;->a:Lcom/android/camera/fragment/fastmotion/FragmentFastMotion;
 
-    if-eq p1, v0, :cond_1
+    if-eq p1, v0, :cond_2
 
     const/4 v0, 0x2
 
@@ -55,7 +55,7 @@
 
     move-result p1
 
-    if-nez p1, :cond_2
+    if-nez p1, :cond_1
 
     iget-object p1, p0, Lcom/android/camera/fragment/fastmotion/FragmentFastMotion;->b:Landroid/view/View;
 
@@ -63,12 +63,12 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->announceForAccessibility(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
-
     :cond_1
-    invoke-virtual {p0}, Lcom/android/camera/fragment/fastmotion/FragmentFastMotion;->Ug()V
+    :goto_0
+    return-void
 
     :cond_2
-    :goto_0
+    invoke-virtual {p0}, Lcom/android/camera/fragment/fastmotion/FragmentFastMotion;->fh()V
+
     return-void
 .end method

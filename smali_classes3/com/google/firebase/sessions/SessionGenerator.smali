@@ -82,7 +82,7 @@
 
     const-string v1, ""
 
-    invoke-static {p0, v0, v1}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, v1}, LTg/l;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -102,34 +102,26 @@
 
 # virtual methods
 .method public final generateNewSession(Lcom/google/firebase/sessions/SessionDetails;)Lcom/google/firebase/sessions/SessionDetails;
-    .locals 7
+    .locals 6
 
     invoke-direct {p0}, Lcom/google/firebase/sessions/SessionGenerator;->generateSessionId()Ljava/lang/String;
 
     move-result-object v1
 
-    new-instance v6, Lcom/google/firebase/sessions/SessionDetails;
+    new-instance v0, Lcom/google/firebase/sessions/SessionDetails;
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_0
 
     invoke-virtual {p1}, Lcom/google/firebase/sessions/SessionDetails;->getFirstSessionId()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v2
 
-    if-nez v0, :cond_0
-
-    goto :goto_0
+    if-nez v2, :cond_1
 
     :cond_0
-    move-object v2, v0
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
     move-object v2, v1
 
-    :goto_1
+    :cond_1
     if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Lcom/google/firebase/sessions/SessionDetails;->getSessionIndex()I
@@ -138,17 +130,17 @@
 
     add-int/lit8 p1, p1, 0x1
 
-    :goto_2
+    :goto_0
     move v3, p1
 
-    goto :goto_3
+    goto :goto_1
 
     :cond_2
     const/4 p1, 0x0
 
-    goto :goto_2
+    goto :goto_0
 
-    :goto_3
+    :goto_1
     iget-object p0, p0, Lcom/google/firebase/sessions/SessionGenerator;->timeProvider:Lcom/google/firebase/sessions/TimeProvider;
 
     invoke-interface {p0}, Lcom/google/firebase/sessions/TimeProvider;->currentTime()Lcom/google/firebase/sessions/Time;
@@ -159,9 +151,7 @@
 
     move-result-wide v4
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/firebase/sessions/SessionDetails;-><init>(Ljava/lang/String;Ljava/lang/String;IJ)V
 
-    return-object v6
+    return-object v0
 .end method

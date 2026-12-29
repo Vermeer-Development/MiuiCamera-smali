@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Landroidx/work/impl/model/WorkSpec;",
         "Ljava/lang/String;",
         ">;"
@@ -105,11 +105,10 @@
 
     const-string p0, "Periodic"
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "OneTime"
 
-    :goto_0
     return-object p0
 .end method

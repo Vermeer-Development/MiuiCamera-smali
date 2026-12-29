@@ -34,9 +34,5 @@
 .method public final onAnimationEnd(Landroid/animation/Animator;)V
     .locals 0
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContainer$b;->a:Lmiuix/appcompat/internal/app/widget/ActionBarContainer;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     return-void
 .end method

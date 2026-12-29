@@ -22,7 +22,7 @@
         "",
         "Landroidx/work/impl/model/WorkTag;",
         "workTag",
-        "Lkf/A;",
+        "Lnf/x;",
         "insert",
         "(Landroidx/work/impl/model/WorkTag;)V",
         "",

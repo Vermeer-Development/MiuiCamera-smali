@@ -335,7 +335,7 @@
 
     if-ne v1, v2, :cond_0
 
-    goto :goto_1
+    return-void
 
     :cond_0
     add-int/lit8 v0, v0, 0x1
@@ -350,6 +350,5 @@
     invoke-virtual {p0, p1, v0}, Landroidx/appcompat/widget/Toolbar$ExpandedActionViewMenuPresenter;->collapseItemActionView(Landroidx/appcompat/view/menu/MenuBuilder;Landroidx/appcompat/view/menu/MenuItemImpl;)Z
 
     :cond_2
-    :goto_1
     return-void
 .end method

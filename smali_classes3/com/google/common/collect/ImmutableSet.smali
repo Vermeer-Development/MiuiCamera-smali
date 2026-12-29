@@ -57,9 +57,6 @@
             "TE;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 
@@ -113,9 +110,6 @@
 
 .method public static builderWithExpectedSize(I)Lcom/google/common/collect/ImmutableSet$Builder;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -337,13 +331,11 @@
     :cond_5
     move-object v4, p1
 
-    new-instance p0, Lcom/google/common/collect/RegularImmutableSet;
-
-    move-object v3, p0
+    new-instance v3, Lcom/google/common/collect/RegularImmutableSet;
 
     invoke-direct/range {v3 .. v8}, Lcom/google/common/collect/RegularImmutableSet;-><init>([Ljava/lang/Object;I[Ljava/lang/Object;II)V
 
-    return-object p0
+    return-object v3
 
     :cond_6
     aget-object p0, p1, v0
@@ -390,7 +382,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 8
     :cond_0
@@ -402,7 +394,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -813,6 +804,26 @@
     return-object p0
 .end method
 
+.method private readObject(Ljava/io/ObjectInputStream;)V
+    .locals 0
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/InvalidObjectException;
+        }
+    .end annotation
+
+    new-instance p0, Ljava/io/InvalidObjectException;
+
+    const-string p1, "Use SerializedForm"
+
+    invoke-direct {p0, p1}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
 .method private static shouldTrim(II)Z
     .locals 1
 
@@ -826,12 +837,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -884,10 +894,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 2
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-ne p1, p0, :cond_0
 
@@ -979,6 +985,8 @@
 
 .method public writeReplace()Ljava/lang/Object;
     .locals 1
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
 
     new-instance v0, Lcom/google/common/collect/ImmutableSet$SerializedForm;
 

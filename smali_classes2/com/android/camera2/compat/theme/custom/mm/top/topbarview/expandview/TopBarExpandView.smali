@@ -270,7 +270,7 @@
 
     if-nez v2, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-virtual {v2, v1, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/expandview/TopBarExpandAdapter;->onBindView(Landroid/view/View;IZ)V
@@ -280,6 +280,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 

@@ -22,7 +22,7 @@
         "Landroid/hardware/camera2/CameraDevice$StateCallback;",
         "Landroid/hardware/camera2/CameraDevice;",
         "camera",
-        "Lkf/A;",
+        "Lnf/x;",
         "onOpened",
         "(Landroid/hardware/camera2/CameraDevice;)V",
         "onDisconnected",

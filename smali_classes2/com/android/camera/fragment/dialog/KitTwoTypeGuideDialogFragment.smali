@@ -108,7 +108,50 @@
 
 
 # virtual methods
-.method public final J9(Landroid/view/View;)V
+.method public final Ga()V
+    .locals 4
+
+    iget-object v0, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->g:Lmiuix/visual/check/VisualCheckedTextView;
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x1
+
+    if-eqz v0, :cond_1
+
+    iget v3, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->i:I
+
+    if-nez v3, :cond_0
+
+    move v3, v2
+
+    goto :goto_0
+
+    :cond_0
+    move v3, v1
+
+    :goto_0
+    invoke-virtual {v0, v3}, Landroid/view/View;->setSelected(Z)V
+
+    :cond_1
+    iget-object v0, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->h:Lmiuix/visual/check/VisualCheckedTextView;
+
+    if-eqz v0, :cond_3
+
+    iget p0, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->i:I
+
+    if-ne p0, v2, :cond_2
+
+    move v1, v2
+
+    :cond_2
+    invoke-virtual {v0, v1}, Landroid/view/View;->setSelected(Z)V
+
+    :cond_3
+    return-void
+.end method
+
+.method public final V9(Landroid/view/View;)V
     .locals 11
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireArguments()Landroid/os/Bundle;
@@ -207,7 +250,7 @@
     :cond_2
     iput-object v0, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->c:[Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment$GuideData;
 
-    sget v0, Lec/e;->two_type_guide_title:I
+    sget v0, Lgc/e;->two_type_guide_title:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -217,7 +260,7 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->d:Landroid/widget/TextView;
 
-    sget v0, Lec/e;->btn_confirm:I
+    sget v0, Lgc/e;->btn_confirm:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -231,7 +274,7 @@
 
     if-nez v3, :cond_3
 
-    sget v3, Lec/g;->kit_mode_confirm_text:I
+    sget v3, Lgc/g;->kit_mode_confirm_text:I
 
     invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -259,7 +302,7 @@
 
     if-nez v1, :cond_5
 
-    sget v1, Lec/e;->mode_logo_civi_left:I
+    sget v1, Lgc/e;->mode_logo_civi_left:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -274,7 +317,7 @@
     goto :goto_1
 
     :cond_5
-    sget v1, Lec/e;->mode_logo_civi_left:I
+    sget v1, Lgc/e;->mode_logo_civi_left:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -315,7 +358,7 @@
 
     if-nez v1, :cond_8
 
-    sget v1, Lec/e;->mode_logo_civi_right:I
+    sget v1, Lgc/e;->mode_logo_civi_right:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -330,7 +373,7 @@
     goto :goto_2
 
     :cond_8
-    sget v1, Lec/e;->mode_logo_civi_right:I
+    sget v1, Lgc/e;->mode_logo_civi_right:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -359,7 +402,7 @@
 
     :cond_a
     :goto_2
-    sget v1, Lec/e;->mode_checkbox_left:I
+    sget v1, Lgc/e;->mode_checkbox_left:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -369,7 +412,7 @@
 
     iput-object v1, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->e:Lmiuix/visual/check/VisualCheckBox;
 
-    sget v1, Lec/e;->mode_checkbox_right:I
+    sget v1, Lgc/e;->mode_checkbox_right:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -379,7 +422,7 @@
 
     iput-object v1, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->f:Lmiuix/visual/check/VisualCheckBox;
 
-    sget v1, Lec/e;->mode_item_left:I
+    sget v1, Lgc/e;->mode_item_left:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -389,7 +432,7 @@
 
     iput-object v1, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->g:Lmiuix/visual/check/VisualCheckedTextView;
 
-    sget v1, Lec/e;->mode_item_right:I
+    sget v1, Lgc/e;->mode_item_right:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -399,7 +442,7 @@
 
     iput-object v1, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->h:Lmiuix/visual/check/VisualCheckedTextView;
 
-    sget v1, Lec/e;->mode_img_left:I
+    sget v1, Lgc/e;->mode_img_left:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -428,7 +471,7 @@
 
     :cond_c
     :goto_3
-    sget v1, Lec/e;->mode_img_right:I
+    sget v1, Lgc/e;->mode_img_right:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -482,7 +525,7 @@
 
     if-nez v1, :cond_10
 
-    sget v1, Lec/e;->mode_title_left:I
+    sget v1, Lgc/e;->mode_title_left:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -497,7 +540,7 @@
     goto :goto_6
 
     :cond_10
-    sget v1, Lec/e;->mode_title_left:I
+    sget v1, Lgc/e;->mode_title_left:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -579,7 +622,7 @@
 
     if-nez v1, :cond_15
 
-    sget v1, Lec/e;->mode_title_right:I
+    sget v1, Lgc/e;->mode_title_right:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -594,7 +637,7 @@
     goto :goto_8
 
     :cond_15
-    sget v1, Lec/e;->mode_title_right:I
+    sget v1, Lgc/e;->mode_title_right:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -725,9 +768,9 @@
     invoke-virtual {v1, v6}, Lmiuix/visual/check/VisualCheckBox;->setChecked(Z)V
 
     :cond_1f
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->X9()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->Ga()V
 
-    sget v1, Lec/e;->two_type_guide_check_group:I
+    sget v1, Lgc/e;->two_type_guide_check_group:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -735,11 +778,9 @@
 
     check-cast v1, Lmiuix/visual/check/VisualCheckGroup;
 
-    new-instance v2, LA/P1;
+    new-instance v2, LAc/r;
 
-    const/4 v3, 0x1
-
-    invoke-direct {v2, p0, v3}, LA/P1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0}, LAc/r;-><init>(Ljava/lang/Object;)V
 
     invoke-virtual {v1, v2}, Lmiuix/visual/check/VisualCheckGroup;->setOnCheckedChangeListener(Lmiuix/visual/check/VisualCheckGroup$b;)V
 
@@ -751,11 +792,9 @@
 
     if-eqz p1, :cond_20
 
-    new-instance v0, LX1/e;
+    new-instance v0, LZ1/f;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p0, v1}, LX1/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0}, LZ1/f;-><init>(Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -783,49 +822,6 @@
     throw v4
 .end method
 
-.method public final X9()V
-    .locals 4
-
-    iget-object v0, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->g:Lmiuix/visual/check/VisualCheckedTextView;
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x1
-
-    if-eqz v0, :cond_1
-
-    iget v3, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->i:I
-
-    if-nez v3, :cond_0
-
-    move v3, v2
-
-    goto :goto_0
-
-    :cond_0
-    move v3, v1
-
-    :goto_0
-    invoke-virtual {v0, v3}, Landroid/view/View;->setSelected(Z)V
-
-    :cond_1
-    iget-object v0, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->h:Lmiuix/visual/check/VisualCheckedTextView;
-
-    if-eqz v0, :cond_3
-
-    iget p0, p0, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->i:I
-
-    if-ne p0, v2, :cond_2
-
-    move v1, v2
-
-    :cond_2
-    invoke-virtual {v0, v1}, Landroid/view/View;->setSelected(Z)V
-
-    :cond_3
-    return-void
-.end method
-
 .method public final onCreateDialog(Landroid/os/Bundle;)Landroid/app/Dialog;
     .locals 4
 
@@ -839,7 +835,7 @@
 
     move-result-object p1
 
-    sget v1, Lec/f;->fragment_dialog_two_type_guide:I
+    sget v1, Lgc/f;->fragment_dialog_two_type_guide:I
 
     const/4 v2, 0x0
 
@@ -851,7 +847,7 @@
 
     invoke-static {p1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->J9(Landroid/view/View;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dialog/KitTwoTypeGuideDialogFragment;->V9(Landroid/view/View;)V
 
     new-instance v1, Lmiuix/appcompat/app/AlertDialog$a;
 

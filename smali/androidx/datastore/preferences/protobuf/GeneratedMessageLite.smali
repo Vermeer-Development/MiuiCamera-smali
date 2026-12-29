@@ -400,7 +400,7 @@
 
     invoke-interface {v1, p0, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_1
+    return-object v0
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -410,7 +410,6 @@
     throw p0
 
     :cond_2
-    :goto_1
     return-object v0
 .end method
 
@@ -771,7 +770,7 @@
 .end method
 
 .method public static newRepeatedGeneratedExtension(Landroidx/datastore/preferences/protobuf/MessageLite;Landroidx/datastore/preferences/protobuf/MessageLite;Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;ILandroidx/datastore/preferences/protobuf/WireFormat$FieldType;ZLjava/lang/Class;)Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;
-    .locals 13
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<ContainingType::",
@@ -791,43 +790,39 @@
         }
     .end annotation
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+    move-object v1, p2
 
-    move-result-object v2
+    sget-object p2, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
-    new-instance v6, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;
+    move v2, p3
 
-    new-instance v4, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
+    move-object p3, p1
 
-    const/4 v11, 0x1
+    move-object p1, p0
 
-    move-object v7, v4
+    new-instance p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;
 
-    move-object v8, p2
+    new-instance v0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    move/from16 v9, p3
+    const/4 v4, 0x1
 
-    move-object/from16 v10, p4
+    move-object v3, p4
 
-    move/from16 v12, p5
+    move v5, p5
 
-    invoke-direct/range {v7 .. v12}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;-><init>(Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;ILandroidx/datastore/preferences/protobuf/WireFormat$FieldType;ZZ)V
+    invoke-direct/range {v0 .. v5}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;-><init>(Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;ILandroidx/datastore/preferences/protobuf/WireFormat$FieldType;ZZ)V
 
-    move-object v0, v6
+    move-object p5, p6
 
-    move-object v1, p0
+    move-object p4, v0
 
-    move-object v3, p1
+    invoke-direct/range {p0 .. p5}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;-><init>(Landroidx/datastore/preferences/protobuf/MessageLite;Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/MessageLite;Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;Ljava/lang/Class;)V
 
-    move-object/from16 v5, p6
-
-    invoke-direct/range {v0 .. v5}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;-><init>(Landroidx/datastore/preferences/protobuf/MessageLite;Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/MessageLite;Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;Ljava/lang/Class;)V
-
-    return-object v6
+    return-object p0
 .end method
 
 .method public static newSingularGeneratedExtension(Landroidx/datastore/preferences/protobuf/MessageLite;Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/MessageLite;Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;ILandroidx/datastore/preferences/protobuf/WireFormat$FieldType;Ljava/lang/Class;)Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;
-    .locals 8
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<ContainingType::",
@@ -846,17 +841,21 @@
         }
     .end annotation
 
-    new-instance v6, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;
+    move-object v1, p3
 
-    new-instance v7, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
+    move-object p3, p2
+
+    move-object p2, p1
+
+    move-object p1, p0
+
+    new-instance p0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;
+
+    new-instance v0, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
     const/4 v4, 0x0
 
     const/4 v5, 0x0
-
-    move-object v0, v7
-
-    move-object v1, p3
 
     move v2, p4
 
@@ -864,21 +863,13 @@
 
     invoke-direct/range {v0 .. v5}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;-><init>(Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;ILandroidx/datastore/preferences/protobuf/WireFormat$FieldType;ZZ)V
 
-    move-object v0, v6
+    move-object p5, p6
 
-    move-object v1, p0
+    move-object p4, v0
 
-    move-object v2, p1
+    invoke-direct/range {p0 .. p5}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;-><init>(Landroidx/datastore/preferences/protobuf/MessageLite;Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/MessageLite;Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;Ljava/lang/Class;)V
 
-    move-object v3, p2
-
-    move-object v4, v7
-
-    move-object v5, p6
-
-    invoke-direct/range {v0 .. v5}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;-><init>(Landroidx/datastore/preferences/protobuf/MessageLite;Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/MessageLite;Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;Ljava/lang/Class;)V
-
-    return-object v6
+    return-object p0
 .end method
 
 .method public static parseDelimitedFrom(Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;Ljava/io/InputStream;)Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
@@ -1366,21 +1357,15 @@
     :catch_1
     move-exception p0
 
-    goto :goto_0
-
-    :catch_2
-    move-exception p0
-
-    goto :goto_1
-
-    :goto_0
     new-instance p1, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
     invoke-direct {p1, p0}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;-><init>(Ljava/io/IOException;)V
 
     throw p1
 
-    :goto_1
+    :catch_2
+    move-exception p0
+
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->getThrownFromInputStream()Z
 
     move-result p1
@@ -1521,15 +1506,15 @@
     .line 4
     invoke-interface {v0, p0}, Landroidx/datastore/preferences/protobuf/Schema;->makeImmutable(Ljava/lang/Object;)V
     :try_end_0
-    .catch Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_3
-    .catch Landroidx/datastore/preferences/protobuf/UninitializedMessageException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Landroidx/datastore/preferences/protobuf/UninitializedMessageException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_3
 
     return-object p0
 
     :catch_0
-    move-exception p0
+    move-exception p1
 
     goto :goto_0
 
@@ -1544,12 +1529,9 @@
     goto :goto_2
 
     :catch_3
-    move-exception p1
-
-    goto :goto_3
+    move-exception p0
 
     .line 5
-    :goto_0
     invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
     move-result-object p1
@@ -1572,7 +1554,7 @@
     throw p0
 
     .line 8
-    :goto_1
+    :goto_0
     invoke-virtual {p1}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
     move-result-object p2
@@ -1603,7 +1585,7 @@
     throw p0
 
     .line 11
-    :goto_2
+    :goto_1
     invoke-virtual {p1}, Landroidx/datastore/preferences/protobuf/UninitializedMessageException;->asInvalidProtocolBufferException()Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
     move-result-object p1
@@ -1615,7 +1597,7 @@
     throw p0
 
     .line 12
-    :goto_3
+    :goto_2
     invoke-virtual {p1}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->getThrownFromInputStream()Z
 
     move-result p2
@@ -1639,7 +1621,7 @@
 .end method
 
 .method private static parsePartialFrom(Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;[BIILandroidx/datastore/preferences/protobuf/ExtensionRegistryLite;)Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -1664,17 +1646,17 @@
     :cond_0
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;->newMutableInstance()Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
 
-    move-result-object p0
+    move-result-object v1
 
     .line 16
     :try_start_0
     invoke-static {}, Landroidx/datastore/preferences/protobuf/Protobuf;->getInstance()Landroidx/datastore/preferences/protobuf/Protobuf;
 
+    move-result-object p0
+
+    invoke-virtual {p0, v1}, Landroidx/datastore/preferences/protobuf/Protobuf;->schemaFor(Ljava/lang/Object;)Landroidx/datastore/preferences/protobuf/Schema;
+
     move-result-object v0
-
-    invoke-virtual {v0, p0}, Landroidx/datastore/preferences/protobuf/Protobuf;->schemaFor(Ljava/lang/Object;)Landroidx/datastore/preferences/protobuf/Schema;
-
-    move-result-object v6
 
     add-int v4, p2, p3
 
@@ -1683,10 +1665,6 @@
 
     invoke-direct {v5, p4}, Landroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;-><init>(Landroidx/datastore/preferences/protobuf/ExtensionRegistryLite;)V
 
-    move-object v0, v6
-
-    move-object v1, p0
-
     move-object v2, p1
 
     move v3, p2
@@ -1694,27 +1672,33 @@
     invoke-interface/range {v0 .. v5}, Landroidx/datastore/preferences/protobuf/Schema;->mergeFrom(Ljava/lang/Object;[BIILandroidx/datastore/preferences/protobuf/ArrayDecoders$Registers;)V
 
     .line 18
-    invoke-interface {v6, p0}, Landroidx/datastore/preferences/protobuf/Schema;->makeImmutable(Ljava/lang/Object;)V
+    invoke-interface {v0, v1}, Landroidx/datastore/preferences/protobuf/Schema;->makeImmutable(Ljava/lang/Object;)V
     :try_end_0
     .catch Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_2
     .catch Landroidx/datastore/preferences/protobuf/UninitializedMessageException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_3
 
-    return-object p0
+    return-object v1
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_0
 
     :catch_1
-    move-exception p1
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
     :catch_2
-    move-exception p1
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_2
 
@@ -1722,9 +1706,9 @@
     :catch_3
     invoke-static {}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->truncatedMessage()Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p1, p0}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Landroidx/datastore/preferences/protobuf/MessageLite;)Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
+    invoke-virtual {p0, v1}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Landroidx/datastore/preferences/protobuf/MessageLite;)Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
     move-result-object p0
 
@@ -1732,16 +1716,16 @@
 
     .line 20
     :goto_0
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
-    move-result-object p2
+    move-result-object p1
 
-    instance-of p2, p2, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
+    instance-of p1, p1, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
-    if-eqz p2, :cond_1
+    if-eqz p1, :cond_1
 
     .line 21
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
     move-result-object p0
 
@@ -1751,11 +1735,11 @@
 
     .line 22
     :cond_1
-    new-instance p2, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
+    new-instance p1, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
-    invoke-direct {p2, p1}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;-><init>(Ljava/io/IOException;)V
+    invoke-direct {p1, p0}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;-><init>(Ljava/io/IOException;)V
 
-    invoke-virtual {p2, p0}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Landroidx/datastore/preferences/protobuf/MessageLite;)Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
+    invoke-virtual {p1, v1}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Landroidx/datastore/preferences/protobuf/MessageLite;)Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
     move-result-object p0
 
@@ -1763,11 +1747,11 @@
 
     .line 23
     :goto_1
-    invoke-virtual {p1}, Landroidx/datastore/preferences/protobuf/UninitializedMessageException;->asInvalidProtocolBufferException()Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/UninitializedMessageException;->asInvalidProtocolBufferException()Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p1, p0}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Landroidx/datastore/preferences/protobuf/MessageLite;)Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
+    invoke-virtual {p0, v1}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Landroidx/datastore/preferences/protobuf/MessageLite;)Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
     move-result-object p0
 
@@ -1775,22 +1759,22 @@
 
     .line 24
     :goto_2
-    invoke-virtual {p1}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->getThrownFromInputStream()Z
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->getThrownFromInputStream()Z
 
-    move-result p2
+    move-result p1
 
-    if-eqz p2, :cond_2
+    if-eqz p1, :cond_2
 
     .line 25
-    new-instance p2, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
+    new-instance p1, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
-    invoke-direct {p2, p1}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;-><init>(Ljava/io/IOException;)V
+    invoke-direct {p1, p0}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;-><init>(Ljava/io/IOException;)V
 
-    move-object p1, p2
+    move-object p0, p1
 
     .line 26
     :cond_2
-    invoke-virtual {p1, p0}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Landroidx/datastore/preferences/protobuf/MessageLite;)Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
+    invoke-virtual {p0, v1}, Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;->setUnfinishedMessage(Landroidx/datastore/preferences/protobuf/MessageLite;)Landroidx/datastore/preferences/protobuf/InvalidProtocolBufferException;
 
     move-result-object p0
 
@@ -2112,7 +2096,7 @@
     const-string/jumbo v0, "serialized size must be non-negative, was "
 
     .line 4
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2197,12 +2181,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2232,12 +2215,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2427,7 +2409,7 @@
 
     const-string/jumbo v0, "serialized size must be non-negative, was "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

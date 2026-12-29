@@ -384,6 +384,8 @@
 
     move-result v15
 
+    move/from16 p2, v8
+
     const/16 v8, 0x10
 
     .line 28
@@ -641,25 +643,25 @@
     .line 74
     invoke-virtual {v7, v1}, Landroid/graphics/Paint;->setColor(I)V
 
-    const v1, -0x33000001    # -1.3421772E8f
+    const v9, -0x33000001    # -1.3421772E8f
 
     .line 75
-    invoke-virtual {v3, v1}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v3, v9}, Landroid/graphics/Paint;->setColor(I)V
 
-    const v1, 0x33ffffff
+    const v10, 0x33ffffff
 
     .line 76
-    invoke-virtual {v4, v1}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v4, v10}, Landroid/graphics/Paint;->setColor(I)V
 
-    const v1, -0x4d000100
+    const v11, -0x4d000100
 
     .line 77
-    invoke-virtual {v5, v1}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v5, v11}, Landroid/graphics/Paint;->setColor(I)V
 
-    const v1, 0x33ffff00
+    const v12, 0x33ffff00
 
     .line 78
-    invoke-virtual {v6, v1}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v6, v12}, Landroid/graphics/Paint;->setColor(I)V
 
     const/4 v1, 0x0
 
@@ -704,9 +706,7 @@
 
     move-result v1
 
-    const/4 v2, 0x1
-
-    add-int/2addr v1, v2
+    add-int/lit8 v1, v1, 0x1
 
     div-int/lit8 v1, v1, 0x2
 
@@ -714,26 +714,24 @@
 
     goto :goto_3
 
-    :cond_2
-    const/4 v2, 0x1
-
     .line 85
+    :cond_2
     iget v1, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->scrubberDisabledSize:I
 
-    iget v3, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->scrubberEnabledSize:I
+    iget v2, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->scrubberEnabledSize:I
 
-    iget v4, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->scrubberDraggedSize:I
+    iget v3, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->scrubberDraggedSize:I
 
     .line 86
-    invoke-static {v3, v4}, Ljava/lang/Math;->max(II)I
+    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
 
-    move-result v3
+    move-result v2
 
-    invoke-static {v1, v3}, Ljava/lang/Math;->max(II)I
+    invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
 
     move-result v1
 
-    add-int/2addr v1, v2
+    add-int/lit8 v1, v1, 0x1
 
     div-int/lit8 v1, v1, 0x2
 
@@ -772,13 +770,13 @@
     .line 92
     iput v1, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->keyCountIncrement:I
 
-    const/4 v1, 0x1
+    move/from16 v1, p2
 
     .line 93
     invoke-virtual {v0, v1}, Landroid/view/View;->setFocusable(Z)V
 
     .line 94
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getImportantForAccessibility()I
+    invoke-virtual {v0}, Landroid/view/View;->getImportantForAccessibility()I
 
     move-result v2
 
@@ -916,7 +914,7 @@
 
     invoke-virtual {p1, v0, v1, v2, p0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     invoke-virtual {v2}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
@@ -965,12 +963,11 @@
 
     invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
-    :goto_2
     return-void
 .end method
 
 .method private drawTimeBar(Landroid/graphics/Canvas;)V
-    .locals 16
+    .locals 17
 
     move-object/from16 v0, p0
 
@@ -1051,19 +1048,21 @@
 
     if-ge v5, v6, :cond_1
 
-    int-to-float v8, v5
+    int-to-float v12, v5
 
-    int-to-float v9, v2
+    int-to-float v13, v2
 
-    int-to-float v10, v6
+    int-to-float v14, v6
 
-    int-to-float v11, v1
+    int-to-float v15, v1
 
-    iget-object v12, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->unplayedPaint:Landroid/graphics/Paint;
+    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->unplayedPaint:Landroid/graphics/Paint;
 
-    move-object/from16 v7, p1
+    move-object/from16 v11, p1
 
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v16, v5
+
+    invoke-virtual/range {v11 .. v16}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_1
     iget-object v5, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->scrubberBar:Landroid/graphics/Rect;
@@ -1076,19 +1075,21 @@
 
     if-le v3, v4, :cond_2
 
-    int-to-float v6, v4
+    int-to-float v12, v4
 
-    int-to-float v7, v2
+    int-to-float v13, v2
 
-    int-to-float v8, v3
+    int-to-float v14, v3
 
-    int-to-float v9, v1
+    int-to-float v15, v1
 
-    iget-object v10, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->bufferedPaint:Landroid/graphics/Paint;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->bufferedPaint:Landroid/graphics/Paint;
 
-    move-object/from16 v5, p1
+    move-object/from16 v11, p1
 
-    invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v16, v3
+
+    invoke-virtual/range {v11 .. v16}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_2
     iget-object v3, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->scrubberBar:Landroid/graphics/Rect;
@@ -1103,28 +1104,30 @@
 
     iget v4, v3, Landroid/graphics/Rect;->left:I
 
-    int-to-float v6, v4
+    int-to-float v12, v4
 
-    int-to-float v7, v2
+    int-to-float v13, v2
 
     iget v3, v3, Landroid/graphics/Rect;->right:I
 
-    int-to-float v8, v3
+    int-to-float v14, v3
 
-    int-to-float v9, v1
+    int-to-float v15, v1
 
-    iget-object v10, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->playedPaint:Landroid/graphics/Paint;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->playedPaint:Landroid/graphics/Paint;
 
-    move-object/from16 v5, p1
+    move-object/from16 v11, p1
 
-    invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v16, v3
+
+    invoke-virtual/range {v11 .. v16}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_3
     iget v3, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->adGroupCount:I
 
     if-nez v3, :cond_4
 
-    return-void
+    goto :goto_3
 
     :cond_4
     iget-object v3, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->adGroupTimesMs:[J
@@ -1213,7 +1216,7 @@
     iget-object v9, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->playedAdMarkerPaint:Landroid/graphics/Paint;
 
     :goto_1
-    move-object v15, v9
+    move-object/from16 v16, v9
 
     goto :goto_2
 
@@ -1223,27 +1226,28 @@
     goto :goto_1
 
     :goto_2
-    int-to-float v11, v8
+    int-to-float v12, v8
 
-    int-to-float v12, v2
+    int-to-float v13, v2
 
     iget v9, v0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->adMarkerWidth:I
 
     add-int/2addr v8, v9
 
-    int-to-float v13, v8
+    int-to-float v14, v8
 
-    int-to-float v14, v1
+    int-to-float v15, v1
 
-    move-object/from16 v10, p1
+    move-object/from16 v11, p1
 
-    invoke-virtual/range {v10 .. v15}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v11 .. v16}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     add-int/lit8 v7, v7, 0x1
 
     goto :goto_0
 
     :cond_6
+    :goto_3
     return-void
 .end method
 
@@ -1266,7 +1270,7 @@
 
     const-wide/16 v0, 0x0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     iget p0, p0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->keyCountIncrement:I
@@ -1276,7 +1280,6 @@
     div-long/2addr v0, v2
 
     :cond_1
-    :goto_0
     return-wide v0
 .end method
 
@@ -1544,12 +1547,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1571,12 +1573,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1888,7 +1889,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iput-wide p1, p0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->scrubPosition:J
@@ -1917,6 +1918,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 
@@ -1982,14 +1984,13 @@
 
     div-long/2addr v1, v3
 
-    goto :goto_1
+    return-wide v1
 
     :cond_1
     :goto_0
-    const-wide v1, 0x7fffffffffffffffL
+    const-wide v0, 0x7fffffffffffffffL
 
-    :goto_1
-    return-wide v1
+    return-wide v0
 .end method
 
 .method public hideScrubber(J)V
@@ -2201,7 +2202,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->addAction(Landroid/view/accessibility/AccessibilityNodeInfo$AccessibilityAction;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/16 p0, 0x1000
@@ -2212,7 +2213,6 @@
 
     invoke-virtual {p1, p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->addAction(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2537,7 +2537,7 @@
 
     iget p1, p0, Lcom/google/android/exoplayer2/ui/DefaultTimeBar;->lastCoarseScrubXPosition:I
 
-    invoke-static {v2, p1, v5, p1}, LFa/b;->b(IIII)I
+    invoke-static {v2, p1, v5, p1}, LC/g2;->c(IIII)I
 
     move-result p1
 

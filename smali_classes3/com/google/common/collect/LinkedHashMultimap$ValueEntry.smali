@@ -42,9 +42,6 @@
             "TK;TV;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field predecessorInMultimap:Lcom/google/common/collect/LinkedHashMultimap$ValueEntry;
@@ -54,9 +51,6 @@
             "TK;TV;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field predecessorInValueSet:Lcom/google/common/collect/LinkedHashMultimap$ValueSetLink;
@@ -65,9 +59,6 @@
             "Lcom/google/common/collect/LinkedHashMultimap$ValueSetLink<",
             "TK;TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -80,9 +71,6 @@
             "TK;TV;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field successorInValueSet:Lcom/google/common/collect/LinkedHashMultimap$ValueSetLink;
@@ -91,9 +79,6 @@
             "Lcom/google/common/collect/LinkedHashMultimap$ValueSetLink<",
             "TK;TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -107,10 +92,6 @@
     .end param
     .param p2    # Ljava/lang/Object;
         .annotation runtime Lcom/google/common/collect/ParametricNullness;
-        .end annotation
-    .end param
-    .param p4    # Lcom/google/common/collect/LinkedHashMultimap$ValueEntry;
-        .annotation runtime Ljavax/annotation/CheckForNull;
         .end annotation
     .end param
     .annotation system Ldalvik/annotation/Signature;
@@ -231,10 +212,6 @@
 
 .method public matchesValue(Ljava/lang/Object;I)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget v0, p0, Lcom/google/common/collect/LinkedHashMultimap$ValueEntry;->smearedValueHash:I
 
@@ -252,12 +229,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

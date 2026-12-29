@@ -36,26 +36,26 @@
     return-void
 .end method
 
-.method public static synthetic a(Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/content/Intent;LV3/B;)V
+.method public static synthetic a(Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/content/Intent;LX3/B;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/cv/widget/MiuiWidgetUtil;->lambda$setWidgetCameraMasterFilter$1(Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/content/Intent;LV3/B;)V
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/cv/widget/MiuiWidgetUtil;->lambda$setWidgetCameraMasterFilter$1(Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/content/Intent;LX3/B;)V
 
     return-void
 .end method
 
-.method public static synthetic b(ILjava/util/concurrent/atomic/AtomicBoolean;LV3/B;)V
+.method public static synthetic b(ILjava/util/concurrent/atomic/AtomicBoolean;LX3/B;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/cv/widget/MiuiWidgetUtil;->lambda$setWidgetCameraMasterFilter$0(ILjava/util/concurrent/atomic/AtomicBoolean;LV3/B;)V
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/cv/widget/MiuiWidgetUtil;->lambda$setWidgetCameraMasterFilter$0(ILjava/util/concurrent/atomic/AtomicBoolean;LX3/B;)V
 
     return-void
 .end method
 
-.method public static synthetic c(ILV3/B;)V
+.method public static synthetic c(ILX3/B;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/cv/widget/MiuiWidgetUtil;->lambda$setWidgetCameraFilter$2(ILV3/B;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/cv/widget/MiuiWidgetUtil;->lambda$setWidgetCameraFilter$2(ILX3/B;)V
 
     return-void
 .end method
@@ -66,7 +66,7 @@
         value = {
             "(",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;I)I"
         }
     .end annotation
@@ -86,13 +86,13 @@
 
     move-result-object v0
 
-    check-cast v0, LP0/d;
+    check-cast v0, LR0/d;
 
-    iget v1, v0, LP0/d;->c:I
+    iget v1, v0, LR0/d;->c:I
 
     if-ne v1, p1, :cond_0
 
-    iget p0, v0, LP0/d;->h:I
+    iget p0, v0, LR0/d;->h:I
 
     return p0
 
@@ -108,7 +108,7 @@
         value = {
             "(",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;I)I"
         }
     .end annotation
@@ -128,13 +128,13 @@
 
     move-result-object v0
 
-    check-cast v0, LP0/d;
+    check-cast v0, LR0/d;
 
-    iget v1, v0, LP0/d;->c:I
+    iget v1, v0, LR0/d;->c:I
 
     if-ne v1, p1, :cond_0
 
-    invoke-virtual {v0}, LP0/d;->a()I
+    invoke-virtual {v0}, LR0/d;->a()I
 
     move-result p0
 
@@ -152,40 +152,40 @@
         value = {
             "(I",
             "Ljava/util/ArrayList<",
-            "LP0/d;",
+            "LR0/d;",
             ">;)V"
         }
     .end annotation
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    iget v1, v0, Le0/o;->s:I
+    iget v1, v0, Lg0/s;->s:I
 
-    invoke-virtual {v0, v1}, Le0/o;->B(I)I
+    invoke-virtual {v0, v1}, Lg0/s;->B(I)I
 
     move-result v0
 
-    sget-object v1, Lb0/D;->e:Ljava/util/List;
+    sget-object v1, Ld0/C;->e:Ljava/util/List;
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object v1
-
-    const-class v2, Lb0/D;
-
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v1
 
-    check-cast v1, Lf0/K;
+    const-class v2, Ld0/C;
 
-    invoke-virtual {v1, p1, p0, v0}, Lf0/K;->m(Ljava/util/ArrayList;II)V
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lh0/O;
+
+    invoke-virtual {v1, p1, p0, v0}, Lh0/O;->m(Ljava/util/ArrayList;II)V
 
     const/4 p0, 0x0
 
-    invoke-virtual {v1, v0, p0}, Lf0/K;->n(IZ)V
+    invoke-virtual {v1, v0, p0}, Lh0/O;->n(IZ)V
 
     return-void
 .end method
@@ -193,7 +193,7 @@
 .method private static is75mmLensSupported()Z
     .locals 4
 
-    invoke-static {}, LZ5/e;->h()Ljava/util/HashMap;
+    invoke-static {}, Lb6/d;->h()Ljava/util/HashMap;
 
     move-result-object v0
 
@@ -227,27 +227,26 @@
 
     const/4 v0, 0x1
 
-    goto :goto_0
+    return v0
 
     :cond_0
     const/4 v0, 0x0
 
-    :goto_0
     return v0
 .end method
 
-.method private static synthetic lambda$setWidgetCameraFilter$2(ILV3/B;)V
+.method private static synthetic lambda$setWidgetCameraFilter$2(ILX3/B;)V
     .locals 0
 
-    invoke-interface {p1, p0}, LV3/B;->Q8(I)V
+    invoke-interface {p1, p0}, LX3/B;->M8(I)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$setWidgetCameraMasterFilter$0(ILjava/util/concurrent/atomic/AtomicBoolean;LV3/B;)V
+.method private static synthetic lambda$setWidgetCameraMasterFilter$0(ILjava/util/concurrent/atomic/AtomicBoolean;LX3/B;)V
     .locals 0
 
-    invoke-interface {p2, p0}, LV3/B;->J4(I)V
+    invoke-interface {p2, p0}, LX3/B;->K4(I)V
 
     const/4 p0, 0x1
 
@@ -256,7 +255,7 @@
     return-void
 .end method
 
-.method private static lambda$setWidgetCameraMasterFilter$1(Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/content/Intent;LV3/B;)V
+.method private static lambda$setWidgetCameraMasterFilter$1(Ljava/util/concurrent/atomic/AtomicBoolean;Landroid/content/Intent;LX3/B;)V
     .locals 0
 
     invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
@@ -281,13 +280,13 @@
 
     invoke-virtual {p1, p2}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
     const/4 p2, 0x0
 
-    iput-boolean p2, p1, Lf0/q0;->h:Z
+    iput-boolean p2, p1, Lh0/w0;->h:Z
 
     invoke-virtual {p0, p2}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
@@ -298,55 +297,55 @@
 .method private static mutexByCclockWidget(I)V
     .locals 4
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/j0;
+    const-class v1, Ld0/i0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/j0;
+    check-cast v0, Ld0/i0;
 
-    invoke-virtual {v0, p0}, Lb0/j0;->getPersistValue(I)Ljava/lang/String;
+    invoke-virtual {v0, p0}, Ld0/i0;->getPersistValue(I)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v2
 
-    const-class v3, Lb0/i;
+    const-class v3, Ld0/i;
 
-    invoke-virtual {v2, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v2, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v2
 
-    check-cast v2, Lb0/i;
+    check-cast v2, Ld0/i;
 
-    iget-object v3, v2, Lb0/i;->g:Ljava/util/ArrayList;
+    iget-object v3, v2, Ld0/i;->g:Ljava/util/ArrayList;
 
     if-eqz v3, :cond_0
 
-    invoke-interface {v3}, Ljava/util/List;->isEmpty()Z
+    invoke-virtual {v3}, Ljava/util/ArrayList;->isEmpty()Z
 
     move-result v3
 
     if-nez v3, :cond_0
 
-    invoke-static {v1}, Lb0/f1;->e(Ljava/lang/String;)I
+    invoke-static {v1}, Ld0/c1;->e(Ljava/lang/String;)I
 
     move-result v1
 
-    iget-object v2, v2, Lb0/i;->g:Ljava/util/ArrayList;
+    iget-object v2, v2, Ld0/i;->g:Ljava/util/ArrayList;
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
 
-    invoke-interface {v2, v1}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -386,30 +385,30 @@
 
     :cond_2
     :goto_0
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    const-class v2, Lf0/W;
+    const-class v2, Lh0/a0;
 
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lf0/S;
+    check-cast v1, Lh0/W;
 
-    invoke-virtual {v1, p0}, Lf0/S;->isSwitchOn(I)Z
+    invoke-virtual {v1, p0}, Lh0/W;->isSwitchOn(I)Z
 
     move-result v2
 
     if-eqz v2, :cond_3
 
-    invoke-virtual {v1, p0}, Lf0/S;->i(I)V
+    invoke-virtual {v1, p0}, Lh0/W;->i(I)V
 
     invoke-virtual {v0, p0}, Lcom/android/camera/data/data/c;->reset(I)V
 
     :cond_3
-    invoke-static {p0}, Lcom/android/camera/data/data/A;->P(I)Z
+    invoke-static {p0}, Lcom/android/camera/data/data/z;->P(I)Z
 
     move-result v1
 
@@ -417,12 +416,12 @@
 
     if-eqz v1, :cond_4
 
-    invoke-static {p0, v2}, Lcom/android/camera/data/data/A;->v0(IZ)V
+    invoke-static {p0, v2}, Lcom/android/camera/data/data/z;->v0(IZ)V
 
     invoke-virtual {v0, p0}, Lcom/android/camera/data/data/c;->reset(I)V
 
     :cond_4
-    invoke-static {p0, v2}, Lcom/android/camera/data/data/A;->u0(IZ)V
+    invoke-static {p0, v2}, Lcom/android/camera/data/data/z;->u0(IZ)V
 
     return-void
 .end method
@@ -438,27 +437,27 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    iget v0, p0, Le0/o;->s:I
+    iget v0, p0, Lg0/s;->s:I
 
-    invoke-virtual {p0, v0}, Le0/o;->B(I)I
+    invoke-virtual {p0, v0}, Lg0/s;->B(I)I
 
     move-result p0
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/Q;
+    const-class v1, Ld0/P;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/Q;
+    check-cast v0, Ld0/P;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -471,9 +470,9 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, Lcom/android/camera/data/data/l;->m0(IZ)V
+    invoke-static {p0, v0}, Lcom/android/camera/data/data/k;->m0(IZ)V
 
-    invoke-static {}, Lcom/android/camera/data/data/q;->a()I
+    invoke-static {}, Lcom/android/camera/data/data/p;->a()I
 
     move-result v0
 
@@ -481,31 +480,31 @@
 
     if-gt v0, v1, :cond_1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/K;
+    const-class v1, Lh0/O;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/K;
+    check-cast v0, Lh0/O;
 
     invoke-virtual {v0, p0}, Lcom/android/camera/data/data/c;->reset(I)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/D;
+    const-class v1, Lh0/G;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/D;
+    check-cast v0, Lh0/G;
 
     invoke-virtual {v0, p0}, Lcom/android/camera/data/data/c;->reset(I)V
 
@@ -516,21 +515,21 @@
 .method private static mutexByMasterFilterWidget(I)V
     .locals 2
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v1, Lf0/W;
+    const-class v1, Lh0/a0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/S;
+    check-cast v0, Lh0/W;
 
-    invoke-virtual {v0, p0}, Lf0/S;->i(I)V
+    invoke-virtual {v0, p0}, Lh0/W;->i(I)V
 
-    invoke-static {p0}, Lcom/android/camera/data/data/A;->P(I)Z
+    invoke-static {p0}, Lcom/android/camera/data/data/z;->P(I)Z
 
     move-result v0
 
@@ -538,20 +537,20 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, Lcom/android/camera/data/data/A;->v0(IZ)V
+    invoke-static {p0, v0}, Lcom/android/camera/data/data/z;->v0(IZ)V
 
     :cond_0
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p0
 
-    const-class v0, Lb0/H;
+    const-class v0, Ld0/G;
 
-    invoke-virtual {p0, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lb0/H;
+    check-cast p0, Ld0/G;
 
     invoke-virtual {p0}, Lcom/android/camera/data/data/c;->isEmpty()Z
 
@@ -561,7 +560,7 @@
 
     const/16 v0, 0xa2
 
-    invoke-virtual {p0, v0}, Lb0/H;->q(I)Z
+    invoke-virtual {p0, v0}, Ld0/G;->q(I)Z
 
     move-result v1
 
@@ -572,11 +571,11 @@
     :cond_1
     const-string v1, "off"
 
-    invoke-virtual {p0, v0, v1}, Lb0/H;->setComponentValue(ILjava/lang/String;)V
+    invoke-virtual {p0, v0, v1}, Ld0/G;->setComponentValue(ILjava/lang/String;)V
 
     const/4 v1, 0x1
 
-    invoke-virtual {p0, v0, v1}, Lb0/H;->u(IZ)V
+    invoke-virtual {p0, v0, v1}, Ld0/G;->u(IZ)V
 
     :cond_2
     :goto_0
@@ -586,13 +585,13 @@
 .method public static setCameraWidget(Landroid/content/pm/PackageManager;Landroid/content/Context;)V
     .locals 9
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->X5()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->Z5()Z
 
     move-result v1
 
@@ -602,7 +601,7 @@
 
     if-eqz v1, :cond_0
 
-    sget-boolean v1, LG7/c;->m:Z
+    sget-boolean v1, LI7/d;->m:Z
 
     if-nez v1, :cond_0
 
@@ -653,7 +652,7 @@
 
     invoke-direct {v1, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {}, Lcom/android/camera/data/data/q;->a()I
+    invoke-static {}, Lcom/android/camera/data/data/p;->a()I
 
     move-result v8
 
@@ -667,7 +666,7 @@
 
     invoke-static {v4, v1, v8}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Lcom/android/camera/data/data/q;->a()I
+    invoke-static {}, Lcom/android/camera/data/data/p;->a()I
 
     move-result v1
 
@@ -711,15 +710,15 @@
     invoke-virtual {p0, v1, v7, v3}, Landroid/content/pm/PackageManager;->setComponentEnabledSetting(Landroid/content/ComponentName;II)V
 
     :goto_2
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->l5()Z
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->n5()Z
 
     move-result v0
 
     if-eqz v0, :cond_4
 
-    sget-boolean v0, LG7/c;->m:Z
+    sget-boolean v0, LI7/d;->m:Z
 
     if-nez v0, :cond_4
 
@@ -745,7 +744,7 @@
     :try_end_0
     .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-void
 
     :catch_0
     move-exception p0
@@ -766,48 +765,47 @@
 
     invoke-static {v4, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_3
     return-void
 .end method
 
 .method private static setWidgetCameraCcLock(Landroid/content/Intent;)V
     .locals 2
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/i;
+    const-class v1, Ld0/i;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/i;
+    check-cast v0, Ld0/i;
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v1}, Lb0/i;->n(Z)V
+    invoke-virtual {v0, v1}, Ld0/i;->n(Z)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object v0
-
-    const-class v1, Lc0/d;
-
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    check-cast v0, Lc0/d;
+    const-class v1, Le0/c;
+
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Le0/c;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Lc0/d;->o(Z)V
+    invoke-virtual {v0, v1}, Le0/c;->o(Z)V
 
     const/16 v0, 0xa2
 
-    invoke-static {v0, v1}, Lcom/android/camera/data/data/l;->E0(IZ)V
+    invoke-static {v0, v1}, Lcom/android/camera/data/data/k;->E0(IZ)V
 
     invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/cv/widget/MiuiWidgetUtil;->mutexByCclockWidget(I)V
 
@@ -827,11 +825,11 @@
 
     invoke-virtual {p0, v0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    iput-boolean v1, p0, Lf0/q0;->h:Z
+    iput-boolean v1, p0, Lh0/w0;->h:Z
 
     return-void
 .end method
@@ -839,27 +837,27 @@
 .method private static setWidgetCameraCvType(Landroid/content/Intent;)V
     .locals 3
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/y;
+    const-class v1, Ld0/x;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/y;
+    check-cast v0, Ld0/x;
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lb0/y;->c:Z
+    iput-boolean v1, v0, Ld0/x;->c:Z
 
     const/16 v1, 0xab
 
     const-string v2, "0"
 
-    invoke-virtual {v0, v1, v2}, Lb0/y;->setComponentValue(ILjava/lang/String;)V
+    invoke-virtual {v0, v1, v2}, Ld0/x;->setComponentValue(ILjava/lang/String;)V
 
     const-string v0, "android.intent.extra.CAMERA_CV_TYPE"
 
@@ -877,19 +875,19 @@
 
     invoke-virtual {p0, v0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lf0/q0;->h:Z
+    iput-boolean v0, p0, Lh0/w0;->h:Z
 
     return-void
 .end method
 
 .method private static setWidgetCameraFilter(Ljava/lang/String;Landroid/content/Intent;)V
-    .locals 4
+    .locals 5
 
     const/4 v0, 0x2
 
@@ -977,22 +975,22 @@
     goto :goto_1
 
     :pswitch_0
-    const p0, 0x7f14048f
+    const p0, 0x7f1404d6
 
     goto :goto_1
 
     :pswitch_1
-    const p0, 0x7f14048d
+    const p0, 0x7f1404d4
 
     goto :goto_1
 
     :pswitch_2
-    const p0, 0x7f1404ae
+    const p0, 0x7f1404f5
 
     goto :goto_1
 
     :pswitch_3
-    const p0, 0x7f1404ad
+    const p0, 0x7f1404f4
 
     :goto_1
     invoke-static {}, Lcom/android/camera/effect/EffectController;->p()Lcom/android/camera/effect/EffectController;
@@ -1013,27 +1011,27 @@
 
     invoke-static {v3, v2}, Lcom/android/camera2/compat/theme/custom/cv/widget/MiuiWidgetUtil;->initFilterComponent(ILjava/util/ArrayList;)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v2
 
-    new-instance v3, LW5/c;
+    new-instance v3, LC/n0;
 
-    invoke-direct {v3, p0, v0}, LW5/c;-><init>(II)V
+    const/4 v4, 0x4
+
+    invoke-direct {v3, p0, v4}, LC/n0;-><init>(II)V
 
     invoke-virtual {v2, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/o;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/h1;
+    new-instance v2, Lcom/android/camera/features/mode/cinematic/i;
 
-    const/16 v2, 0x1d
+    invoke-direct {v2, v0}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
 
-    invoke-direct {v0, v2}, LA/h1;-><init>(I)V
-
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-virtual {p0, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     const-string p0, "none"
 
@@ -1043,7 +1041,7 @@
 
     const-string v3, "click"
 
-    invoke-static {v0, v2, v3, p0}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2, v3, p0}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_4
     const-string p0, "android.intent.extra.CAMERA_FILTER_MODE"
@@ -1062,16 +1060,14 @@
 
     invoke-virtual {p1, p0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    iput-boolean v1, p0, Lf0/q0;->h:Z
+    iput-boolean v1, p0, Lh0/w0;->h:Z
 
     :cond_5
     return-void
-
-    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -1097,7 +1093,7 @@
 
     if-eqz p0, :cond_4
 
-    invoke-static {}, LZ5/e;->J1()Z
+    invoke-static {}, Lb6/d;->G1()Z
 
     move-result v1
 
@@ -1201,7 +1197,7 @@
     const-string p0, "3"
 
     :goto_1
-    invoke-static {p0}, Lcom/android/camera/data/data/A;->p0(Ljava/lang/String;)V
+    invoke-static {p0}, Lcom/android/camera/data/data/z;->p0(Ljava/lang/String;)V
 
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/cv/widget/MiuiWidgetUtil;->mutexByCvLensWidget(Ljava/lang/String;)V
 
@@ -1213,7 +1209,7 @@
 
     const-string v3, "click"
 
-    invoke-static {v1, v2, v3, p0}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2, v3, p0}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_4
     const-string p0, "android.intent.extra.CAMERA_LENS_MODE"
@@ -1232,11 +1228,11 @@
 
     invoke-virtual {p1, p0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    iput-boolean v0, p0, Lf0/q0;->h:Z
+    iput-boolean v0, p0, Lh0/w0;->h:Z
 
     return-void
 
@@ -1285,12 +1281,12 @@
     goto :goto_0
 
     :cond_0
-    const p0, 0x7f14042f
+    const p0, 0x7f140476
 
     goto :goto_0
 
     :cond_1
-    const p0, 0x7f14042c
+    const p0, 0x7f140473
 
     :goto_0
     invoke-static {}, Lcom/android/camera/effect/EffectController;->p()Lcom/android/camera/effect/EffectController;
@@ -1317,38 +1313,38 @@
 
     invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/cv/widget/MiuiWidgetUtil;->mutexByMasterFilterWidget(I)V
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v2, Lcom/android/camera2/compat/theme/custom/cv/widget/a;
+    new-instance v2, LB2/c;
 
-    invoke-direct {v2, p0, v1}, Lcom/android/camera2/compat/theme/custom/cv/widget/a;-><init>(ILjava/util/concurrent/atomic/AtomicBoolean;)V
+    invoke-direct {v2, p0, v1}, LB2/c;-><init>(ILjava/util/concurrent/atomic/AtomicBoolean;)V
 
     invoke-virtual {v0, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/o;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/h1;
+    new-instance v0, Lcom/android/camera/features/mode/cinematic/i;
 
-    const/16 v2, 0x1d
+    const/4 v2, 0x2
 
-    invoke-direct {v0, v2}, LA/h1;-><init>(I)V
+    invoke-direct {v0, v2}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_2
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LV1/v;
+    new-instance v0, LU0/g;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x4
 
-    invoke-direct {v0, v2, v1, p1}, LV1/v;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v2, v1, p1}, LU0/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1360,7 +1356,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const-string v0, "android.intent.extra.CAMERA_FILTER_MODE"
@@ -1463,37 +1459,38 @@
     invoke-static {v5, p0}, Lcom/android/camera2/compat/theme/custom/cv/widget/MiuiWidgetUtil;->setWidgetCameraMasterFilter(Ljava/lang/String;Landroid/content/Intent;)V
 
     :cond_6
+    :goto_0
     return-void
 .end method
 
 .method private static setWidgetProStyleMode(Landroid/content/Intent;)V
     .locals 3
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/Z;
+    const-class v1, Ld0/X;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/Z;
+    check-cast v0, Ld0/X;
 
     const/16 v1, 0xa7
 
     const-string v2, "JPEG"
 
-    invoke-virtual {v0, v1, v2}, Lb0/Z;->setComponentValue(ILjava/lang/String;)V
+    invoke-virtual {v0, v1, v2}, Ld0/X;->setComponentValue(ILjava/lang/String;)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
     const-string v1, "0"
 
-    iput-object v1, v0, Lf0/q0;->j:Ljava/lang/String;
+    iput-object v1, v0, Lh0/w0;->j:Ljava/lang/String;
 
     const-string v0, "android.intent.extra.CAMERA_PRO_STYLE_MODE"
 
@@ -1511,13 +1508,13 @@
 
     invoke-virtual {p0, v0}, Landroid/content/Intent;->setAction(Ljava/lang/String;)Landroid/content/Intent;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lf0/q0;->h:Z
+    iput-boolean v0, p0, Lh0/w0;->h:Z
 
     return-void
 .end method
@@ -1533,23 +1530,23 @@
         }
     .end annotation
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->l5()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->n5()Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    sget-boolean v1, LG7/c;->m:Z
+    sget-boolean v1, LI7/d;->m:Z
 
     if-nez v1, :cond_0
 
-    goto :goto_1
+    return-void
 
     :cond_0
     new-instance v1, Landroid/content/ComponentName;
@@ -1586,15 +1583,15 @@
 
     invoke-virtual {v1, v3, v4}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->X5()Z
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->Z5()Z
 
     move-result v0
 
     if-eqz v0, :cond_3
 
-    sget-boolean v0, LG7/c;->m:Z
+    sget-boolean v0, LI7/d;->m:Z
 
     if-nez v0, :cond_3
 
@@ -1614,7 +1611,7 @@
 
     invoke-virtual {v0, v3, v1}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
 
-    invoke-static {}, Lcom/android/camera/data/data/q;->a()I
+    invoke-static {}, Lcom/android/camera/data/data/p;->a()I
 
     move-result v0
 
@@ -1645,7 +1642,7 @@
 
     invoke-virtual {p0, v3, v1}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     :goto_0
@@ -1664,6 +1661,5 @@
     invoke-virtual {p0, v3, v1}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
 
     :cond_3
-    :goto_1
     return-void
 .end method

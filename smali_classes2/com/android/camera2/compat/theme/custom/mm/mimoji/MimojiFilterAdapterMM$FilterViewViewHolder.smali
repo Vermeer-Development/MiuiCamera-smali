@@ -54,7 +54,7 @@
     invoke-static {p1, v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiFilterAdapterMM;->initMimojiFilterColor(Lcom/xiaomi/mimoji/common/bean/MimojiFilterItem;Landroid/content/Context;Landroid/widget/ImageView;)V
 
     .line 3
-    sget-object v0, Lwd/c;->a:[I
+    sget-object v0, Lyd/c;->a:[I
 
     aget p2, v0, p2
 
@@ -65,7 +65,7 @@
     iget-boolean v1, p1, Lcom/xiaomi/mimoji/common/bean/MimojiFilterItem;->d:Z
 
     .line 6
-    invoke-static {v0, v1}, Lr5/c;->o(Landroid/view/View;Z)V
+    invoke-static {v0, v1}, Lt5/c;->o(Landroid/view/View;Z)V
 
     .line 7
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiFilterAdapterMM$FilterViewViewHolder;->this$0:Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiFilterAdapterMM;

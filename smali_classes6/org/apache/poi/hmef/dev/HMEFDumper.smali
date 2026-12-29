@@ -43,7 +43,7 @@
 
     const-string p1, "TNEF signature not detected in file, expected 574529400 but got "
 
-    invoke-static {v0, v1, p1}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p1}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -103,19 +103,13 @@
 
     invoke-virtual {v4}, Ljava/io/PrintStream;->println()V
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    const-string v6, "Attachment # "
+    const-string v5, "Attachment # "
 
-    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-static {v5, v1, v4}, LAc/N;->k(Ljava/lang/String;ILjava/io/PrintStream;)V
 
-    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     invoke-virtual {v4}, Ljava/io/PrintStream;->println()V
 
@@ -126,7 +120,7 @@
 
     const-string v6, " : Type "
 
-    invoke-static {v2, v5, v6}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v5, v6}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -158,13 +152,15 @@
 
     instance-of v2, v3, Lorg/apache/poi/hmef/attribute/TNEFStringAttribute;
 
-    const-string v5, "      "
+    const-string v4, "      "
 
     if-eqz v2, :cond_3
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    sget-object v2, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v2, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     move-object v6, v3
 
@@ -174,45 +170,49 @@
 
     move-result-object v6
 
-    invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v5
 
-    invoke-virtual {v4, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v2, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     :cond_3
     instance-of v2, v3, Lorg/apache/poi/hmef/attribute/TNEFDateAttribute;
 
     if-eqz v2, :cond_4
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    sget-object v2, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v2, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    move-object v5, v3
+    invoke-direct {v5, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    check-cast v5, Lorg/apache/poi/hmef/attribute/TNEFDateAttribute;
+    move-object v4, v3
 
-    invoke-virtual {v5}, Lorg/apache/poi/hmef/attribute/TNEFDateAttribute;->getDate()Ljava/util/Date;
+    check-cast v4, Lorg/apache/poi/hmef/attribute/TNEFDateAttribute;
 
-    move-result-object v5
+    invoke-virtual {v4}, Lorg/apache/poi/hmef/attribute/TNEFDateAttribute;->getDate()Ljava/util/Date;
 
-    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-result-object v4
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    move-result-object v2
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v4, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    move-result-object v4
+
+    invoke-virtual {v2, v4}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     :cond_4
-    new-instance v2, Ljava/lang/StringBuilder;
+    sget-object v2, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    new-instance v4, Ljava/lang/StringBuilder;
 
     const-string v5, "  Data of length "
 
-    invoke-direct {v2, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v3}, Lorg/apache/poi/hmef/attribute/TNEFAttribute;->getData()[B
 
@@ -220,13 +220,13 @@
 
     array-length v5, v5
 
-    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v4
 
-    invoke-virtual {v4, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v2, v4}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     invoke-virtual {v3}, Lorg/apache/poi/hmef/attribute/TNEFAttribute;->getData()[B
 

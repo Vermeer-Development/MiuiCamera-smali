@@ -138,24 +138,24 @@
 
     invoke-direct {v0, v1, v1}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
-    invoke-static {}, LV3/B0;->isVerType()Z
+    invoke-static {}, LX3/B0;->isVerType()Z
 
     move-result v1
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_3
 
     if-eqz p1, :cond_0
 
     goto :goto_1
 
     :cond_0
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result p1
 
@@ -173,9 +173,9 @@
 
     move-result-object v1
 
-    sget-boolean v2, Ls0/e;->n:Z
+    sget-boolean v2, Lu0/d;->n:Z
 
-    invoke-static {v1, p1, v2}, LV1/g;->a(Landroid/content/Context;IZ)Landroid/widget/FrameLayout$LayoutParams;
+    invoke-static {v1, p1, v2}, LX1/h;->a(Landroid/content/Context;IZ)Landroid/widget/FrameLayout$LayoutParams;
 
     move-result-object p1
 
@@ -199,7 +199,7 @@
 
     iput p1, v0, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    sget v1, Ls0/e;->g:I
+    sget v1, Lu0/d;->g:I
 
     iget v2, v0, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
@@ -207,7 +207,7 @@
 
     iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    sget v1, Ls0/e;->f:I
+    sget v1, Lu0/d;->f:I
 
     sub-int/2addr v1, p1
 
@@ -227,11 +227,12 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_2
-
     :cond_2
+    return-void
+
+    :cond_3
     :goto_1
-    invoke-static {}, Ls0/b;->x()Landroid/graphics/Rect;
+    invoke-static {}, Lu0/b;->x()Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -241,7 +242,7 @@
 
     iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result v1
 
@@ -253,7 +254,5 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    :cond_3
-    :goto_2
     return-void
 .end method

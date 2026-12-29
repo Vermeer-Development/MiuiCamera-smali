@@ -31,9 +31,9 @@
 
     move-result-object v0
 
-    sget v1, LJi/t;->preferenceCardStyleEnable:I
+    sget v1, LNi/t;->preferenceCardStyleEnable:I
 
-    sget v2, LJi/t;->preferenceTraditionalCategoryBackground:I
+    sget v2, LNi/t;->preferenceTraditionalCategoryBackground:I
 
     filled-new-array {v1, v2}, [I
 
@@ -55,7 +55,7 @@
 
     if-eq v1, v3, :cond_1
 
-    invoke-static {}, LGg/s;->d()I
+    invoke-static {}, Llj/b;->f()I
 
     move-result v3
 

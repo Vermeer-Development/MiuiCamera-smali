@@ -69,10 +69,10 @@
     return-void
 .end method
 
-.method public bridge synthetic applyCustomAWB(Landroid/hardware/camera2/CaptureRequest$Builder;ILZ5/d;)V
+.method public bridge synthetic applyCustomAWB(Landroid/hardware/camera2/CaptureRequest$Builder;ILb6/c;)V
     .locals 0
 
-    invoke-super {p0, p1, p2, p3}, Lcom/android/camera2/compat/MiCameraCompatQcomImpl;->applyCustomAWB(Landroid/hardware/camera2/CaptureRequest$Builder;ILZ5/d;)V
+    invoke-super {p0, p1, p2, p3}, Lcom/android/camera2/compat/MiCameraCompatQcomImpl;->applyCustomAWB(Landroid/hardware/camera2/CaptureRequest$Builder;ILb6/c;)V
 
     return-void
 .end method
@@ -102,7 +102,7 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2, p4}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p0, p2, p4}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
     sget-object p0, Landroid/hardware/camera2/CaptureRequest;->CONTROL_AE_MODE:Landroid/hardware/camera2/CaptureRequest$Key;
 
@@ -110,9 +110,9 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2, p4}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p0, p2, p4}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object p0, Landroid/hardware/camera2/CaptureRequest;->SENSOR_EXPOSURE_TIME:Landroid/hardware/camera2/CaptureRequest$Key;
@@ -121,7 +121,7 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2, p4}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p0, p2, p4}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
     sget-object p0, Landroid/hardware/camera2/CaptureRequest;->CONTROL_AE_MODE:Landroid/hardware/camera2/CaptureRequest$Key;
 
@@ -131,9 +131,8 @@
 
     check-cast p2, Ljava/lang/Integer;
 
-    invoke-static {p1, p0, p2, p4}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p0, p2, p4}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -235,18 +234,18 @@
 
     move-result-object p2
 
-    invoke-static {p1, v1, p2, p0}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, v1, p2, p0}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
     sget-object p2, Landroid/hardware/camera2/CaptureRequest;->CONTROL_AE_MODE:Landroid/hardware/camera2/CaptureRequest$Key;
 
-    invoke-static {p1, p2, v0, p0}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p2, v0, p0}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object p2, Landroid/hardware/camera2/CaptureRequest;->SENSOR_SENSITIVITY:Landroid/hardware/camera2/CaptureRequest$Key;
 
-    invoke-static {p1, p2, v0, p0}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p2, v0, p0}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
     sget-object p2, Landroid/hardware/camera2/CaptureRequest;->CONTROL_AE_MODE:Landroid/hardware/camera2/CaptureRequest$Key;
 
@@ -256,9 +255,8 @@
 
     check-cast v0, Ljava/lang/Integer;
 
-    invoke-static {p1, p2, v0, p0}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p2, v0, p0}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -324,7 +322,7 @@
     return-void
 .end method
 
-.method public bridge synthetic applyPartialWBMode(Landroid/hardware/camera2/CaptureRequest$Builder;ILZ5/d;)V
+.method public bridge synthetic applyPartialWBMode(Landroid/hardware/camera2/CaptureRequest$Builder;ILb6/c;)V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -332,7 +330,7 @@
         type = 0x2
     .end annotation
 
-    invoke-super {p0, p1, p2, p3}, Lcom/android/camera2/compat/MiCameraCompatQcomImpl;->applyPartialWBMode(Landroid/hardware/camera2/CaptureRequest$Builder;ILZ5/d;)V
+    invoke-super {p0, p1, p2, p3}, Lcom/android/camera2/compat/MiCameraCompatQcomImpl;->applyPartialWBMode(Landroid/hardware/camera2/CaptureRequest$Builder;ILb6/c;)V
 
     return-void
 .end method

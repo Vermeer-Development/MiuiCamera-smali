@@ -110,10 +110,10 @@
 
 
 # virtual methods
-.method public final b()Ljava/lang/String;
+.method public final a()Ljava/lang/String;
     .locals 3
 
-    sget-object v0, LHh/c;->a:Ljava/lang/String;
+    sget-object v0, LLg/n;->a:Ljava/lang/String;
 
     sget-object v1, Ljava/io/File;->separator:Ljava/lang/String;
 
@@ -121,7 +121,7 @@
 
     const-string v2, "market_"
 
-    invoke-static {v0, v1, v2, p0}, Landroidx/appcompat/app/h;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2, p0}, LL0/a;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -312,9 +312,9 @@
 .method public final toString()Ljava/lang/String;
     .locals 6
 
-    iget-object v0, p0, LZ2/b;->a:Ljava/lang/String;
+    iget-object v0, p0, Lb3/b;->a:Ljava/lang/String;
 
-    iget-object v1, p0, LZ2/b;->b:Ljava/lang/String;
+    iget-object v1, p0, Lb3/b;->b:Ljava/lang/String;
 
     iget-object v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/textstyle/MarketTextStyle;->k:Ljava/lang/String;
 
@@ -326,15 +326,23 @@
 
     const-string v5, ", language="
 
-    invoke-static {v3, v0, v4, v1, v5}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v0, v4, v1, v5}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     const-string v1, ", sourceUrl="
 
-    const-string/jumbo v3, "}"
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v0, v2, v1, p0, v3}, LJ/b;->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string/jumbo p0, "}"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

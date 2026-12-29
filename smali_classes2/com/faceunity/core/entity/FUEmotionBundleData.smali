@@ -113,13 +113,9 @@
 
     const-string v0, "path"
 
-    move-object v2, p1
-
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "name"
-
-    move-object v3, p2
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -143,6 +139,10 @@
     const/4 v10, 0x0
 
     move-object v1, p0
+
+    move-object v2, p1
+
+    move-object v3, p2
 
     move/from16 v5, p3
 
@@ -324,11 +324,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

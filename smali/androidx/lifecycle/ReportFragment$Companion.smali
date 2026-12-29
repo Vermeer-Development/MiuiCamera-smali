@@ -24,7 +24,7 @@
         "()V",
         "Landroid/app/Activity;",
         "activity",
-        "Lkf/A;",
+        "Lnf/x;",
         "injectIfNeededIn",
         "(Landroid/app/Activity;)V",
         "Landroidx/lifecycle/Lifecycle$Event;",

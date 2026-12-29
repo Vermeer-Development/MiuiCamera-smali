@@ -1,79 +1,86 @@
-.class public final Lcom/xiaomi/mimoji/common/module/b;
-.super Lc1/d;
+.class public final synthetic Lcom/xiaomi/mimoji/common/module/b;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic b:I
+.field public final synthetic a:I
+
+.field public final synthetic b:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public synthetic constructor <init>(Ljava/lang/String;I)V
     .locals 0
 
-    iput p1, p0, Lcom/xiaomi/mimoji/common/module/b;->b:I
+    iput p2, p0, Lcom/xiaomi/mimoji/common/module/b;->a:I
 
-    invoke-direct {p0}, Lc1/d;-><init>()V
+    iput-object p1, p0, Lcom/xiaomi/mimoji/common/module/b;->b:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final getModuleId()I
-    .locals 0
+.method public final run()V
+    .locals 2
 
-    iget p0, p0, Lcom/xiaomi/mimoji/common/module/b;->b:I
+    iget v0, p0, Lcom/xiaomi/mimoji/common/module/b;->a:I
 
-    packed-switch p0, :pswitch_data_0
+    packed-switch v0, :pswitch_data_0
 
-    const/16 p0, 0xd4
+    sget-object v0, Lt0/i;->a:Ljava/lang/ref/WeakReference;
 
-    return p0
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lmiuix/appcompat/app/AlertDialog;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lmiuix/appcompat/app/AlertDialog;->g()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lga/a;->f()Lga/a;
+
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/module/b;->b:Ljava/lang/String;
+
+    invoke-virtual {v1, p0, v0}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
+
+    invoke-virtual {v1}, Lga/a;->b()V
+
+    return-void
 
     :pswitch_0
-    const/16 p0, 0xbd
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/module/b;->b:Ljava/lang/String;
 
-    return p0
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->D8(Ljava/lang/String;)V
 
-    :pswitch_1
-    const/16 p0, 0xb8
-
-    return p0
+    return-void
 
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final h(Lc1/q;)I
-    .locals 0
-
-    iget p0, p0, Lcom/xiaomi/mimoji/common/module/b;->b:I
-
-    packed-switch p0, :pswitch_data_0
-
-    const p0, 0x800c
-
-    return p0
-
-    :pswitch_0
-    const p0, 0x800e
-
-    return p0
-
-    :pswitch_1
-    const p0, 0x800b
-
-    return p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

@@ -10,7 +10,7 @@
 
 .field public c:Landroid/view/ViewGroup;
 
-.field public d:Lpi/b;
+.field public d:Lti/b;
 
 .field public final e:I
 
@@ -39,7 +39,7 @@
 
     move-result-object p2
 
-    sget v0, LCh/a$f;->miuix_appcompat_action_sheet_content_panel_radius:I
+    sget v0, LGh/a$f;->miuix_appcompat_action_sheet_content_panel_radius:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -47,7 +47,7 @@
 
     move-result-object p2
 
-    sget v0, LCh/a$f;->miuix_appcompat_action_sheet_arrow_icon_link_offset:I
+    sget v0, LGh/a$f;->miuix_appcompat_action_sheet_arrow_icon_link_offset:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -59,7 +59,7 @@
 
     move-result-object p2
 
-    sget v0, LCh/a$f;->miuix_appcompat_action_sheet_arrow_icon_long_side:I
+    sget v0, LGh/a$f;->miuix_appcompat_action_sheet_arrow_icon_long_side:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -67,7 +67,7 @@
 
     move-result-object p2
 
-    sget v0, LCh/a$f;->miuix_appcompat_action_sheet_arrow_icon_short_side:I
+    sget v0, LGh/a$f;->miuix_appcompat_action_sheet_arrow_icon_short_side:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -75,7 +75,7 @@
 
     move-result-object p1
 
-    sget p2, LCh/a$f;->miuix_appcompat_action_sheet_arrow_content_panel_max_height:I
+    sget p2, LGh/a$f;->miuix_appcompat_action_sheet_arrow_content_panel_max_height:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -93,7 +93,7 @@
 
     invoke-super {p0}, Landroid/view/View;->onFinishInflate()V
 
-    sget v0, LCh/a$h;->action_sheet_arrow_view:I
+    sget v0, LGh/a$h;->action_sheet_arrow_view:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -103,7 +103,7 @@
 
     iput-object v0, p0, Lmiuix/internal/widget/ArrowActionSheetPanel;->a:Landroidx/appcompat/widget/AppCompatImageView;
 
-    sget v0, LCh/a$h;->action_sheet_content:I
+    sget v0, LGh/a$h;->action_sheet_content:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -121,7 +121,7 @@
 
     invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
 
-    iget-object p1, p0, Lmiuix/internal/widget/ArrowActionSheetPanel;->d:Lpi/b;
+    iget-object p1, p0, Lmiuix/internal/widget/ArrowActionSheetPanel;->d:Lti/b;
 
     new-instance p2, Landroid/graphics/Point;
 
@@ -654,7 +654,7 @@
 
     invoke-virtual {p1, p3, v1, v2, v4}, Landroid/view/View;->layout(IIII)V
 
-    iget-object p1, p0, Lmiuix/internal/widget/ArrowActionSheetPanel;->d:Lpi/b;
+    iget-object p1, p0, Lmiuix/internal/widget/ArrowActionSheetPanel;->d:Lti/b;
 
     new-instance p3, Landroid/graphics/Point;
 
@@ -1457,15 +1457,15 @@
 
     if-nez v1, :cond_9
 
-    iget-object v1, v0, Lmiuix/internal/widget/ArrowActionSheetPanel;->d:Lpi/b;
+    iget-object v1, v0, Lmiuix/internal/widget/ArrowActionSheetPanel;->d:Lti/b;
 
     iget-object v2, v0, Lmiuix/internal/widget/ArrowActionSheetPanel;->b:Landroid/content/Context;
 
-    invoke-static {v2}, Lni/h;->d(Landroid/content/Context;)Z
+    invoke-static {v2}, Lri/h;->d(Landroid/content/Context;)Z
 
     move-result v3
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getLayoutDirection()I
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutDirection()I
 
     move-result v4
 
@@ -1494,12 +1494,12 @@
 
     if-eqz v3, :cond_1
 
-    sget v1, LCh/a$g;->miuix_appcompat_arrow_action_sheet_left_dark:I
+    sget v1, LGh/a$g;->miuix_appcompat_arrow_action_sheet_left_dark:I
 
     goto :goto_1
 
     :cond_1
-    sget v1, LCh/a$g;->miuix_appcompat_arrow_action_sheet_left_light:I
+    sget v1, LGh/a$g;->miuix_appcompat_arrow_action_sheet_left_light:I
 
     :goto_1
     invoke-static {v2, v1}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
@@ -1511,12 +1511,12 @@
     :cond_2
     if-eqz v3, :cond_3
 
-    sget v1, LCh/a$g;->miuix_appcompat_arrow_action_sheet_right_dark:I
+    sget v1, LGh/a$g;->miuix_appcompat_arrow_action_sheet_right_dark:I
 
     goto :goto_2
 
     :cond_3
-    sget v1, LCh/a$g;->miuix_appcompat_arrow_action_sheet_right_light:I
+    sget v1, LGh/a$g;->miuix_appcompat_arrow_action_sheet_right_light:I
 
     :goto_2
     invoke-static {v2, v1}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
@@ -1528,12 +1528,12 @@
     :pswitch_1
     if-eqz v3, :cond_4
 
-    sget v1, LCh/a$g;->miuix_appcompat_arrow_action_sheet_bottom_dark:I
+    sget v1, LGh/a$g;->miuix_appcompat_arrow_action_sheet_bottom_dark:I
 
     goto :goto_3
 
     :cond_4
-    sget v1, LCh/a$g;->miuix_appcompat_arrow_action_sheet_bottom_light:I
+    sget v1, LGh/a$g;->miuix_appcompat_arrow_action_sheet_bottom_light:I
 
     :goto_3
     invoke-static {v2, v1}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
@@ -1547,12 +1547,12 @@
 
     if-eqz v3, :cond_5
 
-    sget v1, LCh/a$g;->miuix_appcompat_arrow_action_sheet_right_dark:I
+    sget v1, LGh/a$g;->miuix_appcompat_arrow_action_sheet_right_dark:I
 
     goto :goto_4
 
     :cond_5
-    sget v1, LCh/a$g;->miuix_appcompat_arrow_action_sheet_right_light:I
+    sget v1, LGh/a$g;->miuix_appcompat_arrow_action_sheet_right_light:I
 
     :goto_4
     invoke-static {v2, v1}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
@@ -1564,12 +1564,12 @@
     :cond_6
     if-eqz v3, :cond_7
 
-    sget v1, LCh/a$g;->miuix_appcompat_arrow_action_sheet_left_dark:I
+    sget v1, LGh/a$g;->miuix_appcompat_arrow_action_sheet_left_dark:I
 
     goto :goto_5
 
     :cond_7
-    sget v1, LCh/a$g;->miuix_appcompat_arrow_action_sheet_left_light:I
+    sget v1, LGh/a$g;->miuix_appcompat_arrow_action_sheet_left_light:I
 
     :goto_5
     invoke-static {v2, v1}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
@@ -1581,12 +1581,12 @@
     :pswitch_3
     if-eqz v3, :cond_8
 
-    sget v1, LCh/a$g;->miuix_appcompat_arrow_action_sheet_top_dark:I
+    sget v1, LGh/a$g;->miuix_appcompat_arrow_action_sheet_top_dark:I
 
     goto :goto_6
 
     :cond_8
-    sget v1, LCh/a$g;->miuix_appcompat_arrow_action_sheet_top_light:I
+    sget v1, LGh/a$g;->miuix_appcompat_arrow_action_sheet_top_light:I
 
     :goto_6
     invoke-static {v2, v1}, Landroidx/appcompat/content/res/AppCompatResources;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
@@ -1625,35 +1625,35 @@
 
     move-result v4
 
-    iget-object v5, v0, Lmiuix/internal/widget/ArrowActionSheetPanel;->d:Lpi/b;
+    iget-object v5, v0, Lmiuix/internal/widget/ArrowActionSheetPanel;->d:Lti/b;
 
-    sget-object v6, Lpi/b;->b:Lpi/b;
+    sget-object v6, Lti/b;->b:Lti/b;
 
-    sget-object v7, Lpi/b;->j:Lpi/b;
+    sget-object v7, Lti/b;->j:Lti/b;
 
-    sget-object v8, Lpi/b;->i:Lpi/b;
+    sget-object v8, Lti/b;->i:Lti/b;
 
-    sget-object v9, Lpi/b;->e:Lpi/b;
+    sget-object v9, Lti/b;->e:Lti/b;
 
-    sget-object v10, Lpi/b;->d:Lpi/b;
+    sget-object v10, Lti/b;->d:Lti/b;
 
-    sget-object v11, Lpi/b;->l:Lpi/b;
+    sget-object v11, Lti/b;->l:Lti/b;
 
-    sget-object v12, Lpi/b;->k:Lpi/b;
+    sget-object v12, Lti/b;->k:Lti/b;
 
-    sget-object v13, Lpi/b;->f:Lpi/b;
+    sget-object v13, Lti/b;->f:Lti/b;
 
-    sget-object v14, Lpi/b;->a:Lpi/b;
+    sget-object v14, Lti/b;->a:Lti/b;
 
-    sget-object v15, Lpi/b;->h:Lpi/b;
+    sget-object v15, Lti/b;->h:Lti/b;
 
     move/from16 p1, v1
 
-    sget-object v1, Lpi/b;->g:Lpi/b;
+    sget-object v1, Lti/b;->g:Lti/b;
 
     move/from16 p2, v2
 
-    sget-object v2, Lpi/b;->c:Lpi/b;
+    sget-object v2, Lti/b;->c:Lti/b;
 
     move/from16 v16, v3
 
@@ -1761,52 +1761,56 @@
 
     :cond_e
     :goto_a
-    iget-object v3, v0, Lmiuix/internal/widget/ArrowActionSheetPanel;->d:Lpi/b;
+    iget-object v3, v0, Lmiuix/internal/widget/ArrowActionSheetPanel;->d:Lti/b;
 
-    if-eq v3, v6, :cond_11
+    if-eq v3, v6, :cond_12
 
-    if-eq v3, v2, :cond_11
+    if-eq v3, v2, :cond_12
 
-    if-eq v3, v1, :cond_11
+    if-eq v3, v1, :cond_12
 
-    if-eq v3, v15, :cond_11
+    if-eq v3, v15, :cond_12
 
-    if-eq v3, v14, :cond_11
+    if-eq v3, v14, :cond_12
 
     if-ne v3, v13, :cond_f
 
-    goto :goto_b
+    goto :goto_c
 
     :cond_f
-    if-eq v3, v12, :cond_10
+    if-eq v3, v12, :cond_11
 
-    if-eq v3, v11, :cond_10
+    if-eq v3, v11, :cond_11
 
-    if-eq v3, v10, :cond_10
+    if-eq v3, v10, :cond_11
 
-    if-eq v3, v9, :cond_10
+    if-eq v3, v9, :cond_11
 
-    if-eq v3, v8, :cond_10
+    if-eq v3, v8, :cond_11
 
     move-object/from16 v1, v16
 
-    if-ne v3, v1, :cond_12
+    if-ne v3, v1, :cond_10
+
+    goto :goto_b
 
     :cond_10
+    return-void
+
+    :cond_11
+    :goto_b
     add-int v1, p1, v5
 
     invoke-virtual {v0, v1, v4}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    goto :goto_c
+    return-void
 
-    :cond_11
-    :goto_b
+    :cond_12
+    :goto_c
     add-int v2, p2, v4
 
     invoke-virtual {v0, v5, v2}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    :cond_12
-    :goto_c
     return-void
 
     :pswitch_data_0
@@ -1826,10 +1830,10 @@
     .end packed-switch
 .end method
 
-.method public setArrowMode(Lpi/b;)V
+.method public setArrowMode(Lti/b;)V
     .locals 0
 
-    iput-object p1, p0, Lmiuix/internal/widget/ArrowActionSheetPanel;->d:Lpi/b;
+    iput-object p1, p0, Lmiuix/internal/widget/ArrowActionSheetPanel;->d:Lti/b;
 
     return-void
 .end method

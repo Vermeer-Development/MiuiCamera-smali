@@ -355,7 +355,7 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/hslf/model/TextRun;->getRichTextRuns()[Lorg/apache/poi/hslf/usermodel/RichTextRun;
@@ -370,7 +370,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -569,14 +568,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/hslf/model/TextRun;->getText()Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -605,14 +603,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherSimpleProperty;->getPropertyValue()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -727,7 +724,7 @@
 
     check-cast v0, Lorg/apache/poi/ddf/EscherSimpleProperty;
 
-    if-nez v0, :cond_2
+    if-nez v0, :cond_3
 
     invoke-virtual {p0}, Lorg/apache/poi/hslf/model/TextShape;->getTextRun()Lorg/apache/poi/hslf/model/TextRun;
 
@@ -747,42 +744,43 @@
 
     const/4 v1, 0x0
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_1
 
     invoke-virtual {p0, v0}, Lorg/apache/poi/hslf/model/Sheet;->getPlaceholderByTextType(I)Lorg/apache/poi/hslf/model/TextShape;
 
     move-result-object p0
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_0
 
     invoke-virtual {p0}, Lorg/apache/poi/hslf/model/TextShape;->getVerticalAlignment()I
 
-    move-result v1
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    if-eqz v0, :cond_1
+    return v1
+
+    :cond_1
+    if-eqz v0, :cond_2
 
     const/4 p0, 0x6
 
-    if-eq v0, p0, :cond_1
+    if-eq v0, p0, :cond_2
 
-    goto :goto_0
-
-    :cond_1
-    const/4 v1, 0x1
-
-    goto :goto_0
+    return v1
 
     :cond_2
-    invoke-virtual {v0}, Lorg/apache/poi/ddf/EscherSimpleProperty;->getPropertyValue()I
+    const/4 p0, 0x1
 
-    move-result v1
+    return p0
 
     :cond_3
-    :goto_0
-    return v1
+    invoke-virtual {v0}, Lorg/apache/poi/ddf/EscherSimpleProperty;->getPropertyValue()I
+
+    move-result p0
+
+    return p0
 .end method
 
 .method public getWordWrap()I
@@ -810,14 +808,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Lorg/apache/poi/ddf/EscherSimpleProperty;->getPropertyValue()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -917,11 +914,11 @@
 
     iget-object v2, p0, Lorg/apache/poi/hslf/model/Shape;->logger:Lorg/apache/poi/util/POILogger;
 
-    const-string/jumbo v4, "text run not found for OutlineTextRefAtom.TextIndex="
+    const-string v4, "text run not found for OutlineTextRefAtom.TextIndex="
 
     const/4 v5, 0x5
 
-    invoke-static {v4, v3, v2, v5}, LB3/d;->e(Ljava/lang/String;ILorg/apache/poi/util/POILogger;I)V
+    invoke-static {v4, v3, v2, v5}, LA2/l;->p(Ljava/lang/String;ILorg/apache/poi/util/POILogger;I)V
 
     goto :goto_5
 
@@ -1204,13 +1201,13 @@
 
     invoke-virtual {p0}, Lorg/apache/poi/hslf/model/Shape;->getAnchor2D()Ljava/awt/geom/Rectangle2D;
 
-    move-result-object v1
+    move-result-object v5
 
-    invoke-virtual {v1}, Ljava/awt/geom/Rectangle2D;->getX()D
+    invoke-virtual {v5}, Ljava/awt/geom/Rectangle2D;->getX()D
 
     move-result-wide v6
 
-    invoke-virtual {v1}, Ljava/awt/geom/Rectangle2D;->getY()D
+    invoke-virtual {v5}, Ljava/awt/geom/Rectangle2D;->getY()D
 
     move-result-wide v8
 
@@ -1218,13 +1215,11 @@
 
     float-to-double v12, v4
 
-    move-object v5, v1
-
     invoke-virtual/range {v5 .. v13}, Ljava/awt/geom/Rectangle2D;->setRect(DDDD)V
 
-    invoke-virtual {p0, v1}, Lorg/apache/poi/hslf/model/Shape;->setAnchor(Ljava/awt/geom/Rectangle2D;)V
+    invoke-virtual {p0, v5}, Lorg/apache/poi/hslf/model/Shape;->setAnchor(Ljava/awt/geom/Rectangle2D;)V
 
-    return-object v1
+    return-object v5
 
     :cond_4
     :goto_2

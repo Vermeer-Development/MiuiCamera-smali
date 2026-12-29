@@ -1,5 +1,5 @@
 .class public abstract Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;
-.super Lcom/xiaomi/microfilm/vlog/vv/r;
+.super Lcom/xiaomi/microfilm/vlog/vv/n;
 .source "SourceFile"
 
 
@@ -9,7 +9,7 @@
         "<W:",
         "Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;",
         ">",
-        "Lcom/xiaomi/microfilm/vlog/vv/r<",
+        "Lcom/xiaomi/microfilm/vlog/vv/n<",
         "TW;>;"
     }
 .end annotation
@@ -41,7 +41,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -53,13 +53,13 @@
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/vv/r;-><init>()V
+    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/vv/n;-><init>()V
 
     return-void
 .end method
 
 .method private generateDebugInfo(Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;)V
-    .locals 14
+    .locals 12
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TW;)V"
@@ -231,12 +231,16 @@
     goto :goto_3
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_2
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     :try_start_3
     invoke-virtual {v5}, Ljava/io/OutputStream;->close()V
@@ -263,7 +267,7 @@
 
     invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA/T;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -355,71 +359,75 @@
 
     move-result-object v2
 
-    new-instance v3, Landroid/graphics/Canvas;
+    new-instance v5, Landroid/graphics/Canvas;
 
-    invoke-direct {v3, v2}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
+    invoke-direct {v5, v2}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
 
-    new-instance v11, Landroid/graphics/Paint;
+    new-instance v10, Landroid/graphics/Paint;
 
-    invoke-direct {v11}, Landroid/graphics/Paint;-><init>()V
+    invoke-direct {v10}, Landroid/graphics/Paint;-><init>()V
 
-    move v12, v4
+    move v3, v4
 
     :goto_4
-    if-ge v12, v0, :cond_4
+    if-ge v3, v0, :cond_4
 
-    move v5, v4
+    move v6, v4
 
     :goto_5
-    if-ge v5, v1, :cond_3
+    if-ge v6, v1, :cond_3
 
-    invoke-virtual {p1, v12, v5}, Lcom/google/zxing/common/BitMatrix;->get(II)Z
+    invoke-virtual {p1, v3, v6}, Lcom/google/zxing/common/BitMatrix;->get(II)Z
 
-    move-result v6
+    move-result v7
 
-    if-eqz v6, :cond_2
+    if-eqz v7, :cond_2
 
-    const/high16 v6, -0x1000000
+    const/high16 v7, -0x1000000
 
     goto :goto_6
 
     :cond_2
-    const/4 v6, -0x1
+    const/4 v7, -0x1
 
     :goto_6
-    invoke-virtual {v11, v6}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v10, v7}, Landroid/graphics/Paint;->setColor(I)V
 
-    int-to-float v6, v12
+    move v7, v6
 
-    int-to-float v7, v5
+    int-to-float v6, v3
 
-    add-int/lit8 v8, v12, 0x1
+    move v8, v7
 
-    int-to-float v8, v8
+    int-to-float v7, v8
 
-    add-int/lit8 v13, v5, 0x1
+    add-int/lit8 v9, v3, 0x1
 
-    int-to-float v9, v13
+    int-to-float v9, v9
 
-    move-object v5, v3
+    add-int/lit8 v11, v8, 0x1
 
-    move-object v10, v11
+    move v8, v9
+
+    int-to-float v9, v11
 
     invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
     :try_end_5
     .catch Lcom/google/zxing/WriterException; {:try_start_5 .. :try_end_5} :catch_1
 
-    move v5, v13
+    move v6, v11
 
     goto :goto_5
 
     :catch_1
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_7
 
     :cond_3
-    add-int/lit8 v12, v12, 0x1
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_4
 
@@ -463,17 +471,17 @@
 
     const-string v0, "qrcode.png"
 
-    invoke-static {p1, p0, v0}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, v0}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
     invoke-static {v2, p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->saveBitmapToFile(Landroid/graphics/Bitmap;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/o0;->a()LV3/o0;
+    invoke-static {}, LX3/o0;->a()LX3/o0;
 
     move-result-object p0
 
-    invoke-interface {p0}, LV3/o0;->ne()Landroid/view/ViewGroup;
+    invoke-interface {p0}, LX3/o0;->re()Landroid/view/ViewGroup;
 
     move-result-object p0
 
@@ -498,7 +506,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     :try_start_0
@@ -522,12 +530,7 @@
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_2
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p0
@@ -550,14 +553,16 @@
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/StringBuilder;
 
     const-string v0, "saveBitmapToFile: "
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, p1}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, p1}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -569,7 +574,7 @@
 
     invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_2
+    :goto_1
     return-void
 .end method
 
@@ -592,7 +597,7 @@
     .end annotation
 
     .line 2
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {p0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -618,7 +623,7 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     const/4 v0, 0x0
 
@@ -658,7 +663,7 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -699,7 +704,7 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -754,7 +759,7 @@
 .method public getItemCount()I
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {p0}, Ljava/util/List;->size()I
 
@@ -766,13 +771,13 @@
 .method public getObservable(I)Lio/reactivex/Observable;
     .locals 1
 
-    new-instance v0, Lc4/v;
+    new-instance v0, Le4/v;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, v0, Lc4/v;->c:I
+    iput p1, v0, Le4/v;->c:I
 
-    invoke-virtual {v0, p0}, Lc4/a;->h(Ljava/lang/Object;)Lio/reactivex/Observable;
+    invoke-virtual {v0, p0}, Le4/a;->h(Ljava/lang/Object;)Lio/reactivex/Observable;
 
     move-result-object p0
 
@@ -837,13 +842,13 @@
     const-string v0, "_"
 
     .line 4
-    invoke-static {p1, v0, p2}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, p2}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
     .line 5
     :cond_0
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -909,7 +914,7 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -972,7 +977,7 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -1010,7 +1015,7 @@
 .method public getTodayItemCount(Ljava/lang/String;)I
     .locals 5
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -1170,7 +1175,7 @@
 
     const-string v3, "Workspace"
 
-    invoke-static {v0, v1, v2, v1, v3}, LA3/h2;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1, v2, v1, v3}, LAc/N;->n(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1205,7 +1210,7 @@
     const/4 v1, 0x0
 
     :goto_0
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/vv/r;->getList()Ljava/util/List;
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/vv/n;->getList()Ljava/util/List;
 
     move-result-object v2
 
@@ -1215,7 +1220,7 @@
 
     if-ge v1, v2, :cond_2
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/vv/r;->getList()Ljava/util/List;
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/vv/n;->getList()Ljava/util/List;
 
     move-result-object v2
 
@@ -1265,13 +1270,13 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->mFragmentHashcode:I
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    iget v0, p1, Le0/o;->s:I
+    iget v0, p1, Lg0/s;->s:I
 
-    invoke-virtual {p1, v0}, Le0/o;->B(I)I
+    invoke-virtual {p1, v0}, Lg0/s;->B(I)I
 
     move-result p1
 
@@ -1289,11 +1294,11 @@
 
     if-nez v1, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    invoke-virtual {v1, v0, v2}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {v1, v0, v2}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result v1
 
@@ -1304,7 +1309,7 @@
     :cond_0
     if-eqz v2, :cond_1
 
-    invoke-static {v0, v3}, LA/N;->i(Ljava/lang/String;Z)V
+    invoke-static {v0, v3}, LC/G;->f(Ljava/lang/String;Z)V
 
     goto :goto_0
 
@@ -1353,7 +1358,7 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -1393,7 +1398,7 @@
     invoke-virtual {v1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;->removeSelf()V
 
     .line 5
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {p0, v1}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
@@ -1428,7 +1433,7 @@
 .method public restoreWorkspace(I)Z
     .locals 9
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/vv/r;->validWorkspaceDir()V
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/vv/n;->validWorkspaceDir()V
 
     new-instance v0, Ljava/io/File;
 
@@ -1484,7 +1489,7 @@
 
     if-eqz v5, :cond_2
 
-    invoke-static {}, LZ/a;->k()Lg0/b;
+    invoke-static {}, Lb0/a;->j()Li0/b;
 
     move-result-object v6
 
@@ -1492,7 +1497,7 @@
 
     const/4 v8, -0x1
 
-    invoke-virtual {v6, v7, v8}, Lea/a;->i(Ljava/lang/String;I)I
+    invoke-virtual {v6, v7, v8}, Lga/a;->i(Ljava/lang/String;I)I
 
     move-result v6
 
@@ -1508,15 +1513,15 @@
 
     if-eqz v6, :cond_1
 
-    invoke-static {}, LZ/a;->k()Lg0/b;
+    invoke-static {}, Lb0/a;->j()Li0/b;
 
     move-result-object v6
 
-    invoke-virtual {v6}, Lea/a;->f()Lea/a;
+    invoke-virtual {v6}, Lga/a;->f()Lga/a;
 
-    invoke-virtual {v6, v3, v7}, Lea/a;->o(ILjava/lang/String;)Lea/a;
+    invoke-virtual {v6, v3, v7}, Lga/a;->o(ILjava/lang/String;)Lga/a;
 
-    invoke-virtual {v6}, Lea/a;->b()V
+    invoke-virtual {v6}, Lga/a;->b()V
 
     invoke-virtual {v5, v3}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;->setActiveAndSaveStatus(Z)V
 
@@ -1553,7 +1558,7 @@
 
     check-cast v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {v1}, Ljava/util/List;->size()I
 
@@ -1566,7 +1571,7 @@
     goto :goto_2
 
     :cond_4
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {v1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -1581,7 +1586,7 @@
 .method public rollbackData()V
     .locals 3
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     if-eqz v0, :cond_0
 
@@ -1595,7 +1600,7 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {p0}, Ljava/util/List;->clear()V
 
@@ -1640,7 +1645,7 @@
 
     const-string v4, ".zip"
 
-    invoke-static {v2, v3, v4}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, v4}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -1673,9 +1678,9 @@
 
     :cond_1
     :try_start_0
-    invoke-static {v1}, Lvf/j;->B(Ljava/io/File;)Z
+    invoke-static {v1}, Lyf/j;->u(Ljava/io/File;)Z
 
-    invoke-static {v1}, Ljc/y;->l(Ljava/io/File;)V
+    invoke-static {v1}, Llc/x;->l(Ljava/io/File;)V
 
     new-instance p0, Ljava/io/File;
 
@@ -1694,16 +1699,14 @@
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    invoke-static {p1, p0}, Ljc/O;->c(Ljava/util/zip/ZipOutputStream;Ljava/io/File;)V
+    invoke-static {p1, p0}, Llc/O;->c(Ljava/util/zip/ZipOutputStream;Ljava/io/File;)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    const/4 p0, 0x0
-
     :try_start_2
-    invoke-static {p1, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-virtual {p1}, Ljava/util/zip/ZipOutputStream;->close()V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
@@ -1721,7 +1724,7 @@
     move-exception v0
 
     :try_start_4
-    invoke-static {p1, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
     :try_end_4

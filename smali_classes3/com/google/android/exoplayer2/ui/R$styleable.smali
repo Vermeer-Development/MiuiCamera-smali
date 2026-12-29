@@ -402,7 +402,7 @@
 .method public static constructor <clinit>()V
     .locals 5
 
-    const v0, 0x7f0406d1
+    const v0, 0x7f0406d3
 
     filled-new-array {v0}, [I
 
@@ -410,9 +410,9 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/ui/R$styleable;->AspectRatioFrameLayout:[I
 
-    const v0, 0x7f0406b4
+    const v0, 0x7f0406b6
 
-    const v1, 0x7f04072d
+    const v1, 0x7f04072f
 
     filled-new-array {v0, v1}, [I
 
@@ -422,7 +422,7 @@
 
     const v0, 0x7f040098
 
-    const v1, 0x7f04045f
+    const v1, 0x7f040461
 
     const v2, 0x10101a5
 
@@ -523,26 +523,26 @@
         0x7f0400ea
         0x7f0400eb
         0x7f040123
-        0x7f040648
-        0x7f040649
-        0x7f0406e9
-        0x7f0406ea
+        0x7f04064a
+        0x7f04064b
         0x7f0406eb
         0x7f0406ec
         0x7f0406ed
-        0x7f0408f7
-        0x7f040935
+        0x7f0406ee
+        0x7f0406ef
+        0x7f0408f9
+        0x7f040937
     .end array-data
 
     :array_1
     .array-data 4
-        0x7f040395
-        0x7f040396
         0x7f040397
         0x7f040398
         0x7f040399
         0x7f04039a
         0x7f04039b
+        0x7f04039c
+        0x7f04039d
     .end array-data
 
     :array_2
@@ -552,11 +552,11 @@
         0x101053f
         0x101056f
         0x1010570
-        0x7f040393
-        0x7f04039c
-        0x7f04039d
+        0x7f040395
         0x7f04039e
-        0x7f040934
+        0x7f04039f
+        0x7f0403a0
+        0x7f040936
     .end array-data
 
     :array_3
@@ -583,23 +583,23 @@
         0x7f0400eb
         0x7f040123
         0x7f040260
-        0x7f040648
-        0x7f040649
-        0x7f0406cf
-        0x7f0406e9
-        0x7f0406ea
+        0x7f04064a
+        0x7f04064b
+        0x7f0406d1
         0x7f0406eb
         0x7f0406ec
         0x7f0406ed
-        0x7f040743
+        0x7f0406ee
+        0x7f0406ef
         0x7f040745
-        0x7f040746
         0x7f040747
         0x7f040748
+        0x7f040749
         0x7f04074a
-        0x7f0408c8
-        0x7f0408f7
-        0x7f040935
+        0x7f04074c
+        0x7f0408ca
+        0x7f0408f9
+        0x7f040937
     .end array-data
 
     :array_5
@@ -611,29 +611,29 @@
         0x7f040123
         0x7f040260
         0x7f040299
-        0x7f0403d9
-        0x7f0403da
-        0x7f04045a
-        0x7f040648
-        0x7f040649
+        0x7f0403db
+        0x7f0403dc
+        0x7f04045c
         0x7f04064a
-        0x7f0406cf
+        0x7f04064b
+        0x7f04064c
         0x7f0406d1
-        0x7f0406e9
-        0x7f0406ea
+        0x7f0406d3
         0x7f0406eb
         0x7f0406ec
         0x7f0406ed
-        0x7f040742
-        0x7f040748
+        0x7f0406ee
+        0x7f0406ef
+        0x7f040744
         0x7f04074a
-        0x7f04074d
-        0x7f040803
-        0x7f0408c8
-        0x7f0408f7
-        0x7f040935
-        0x7f04093e
-        0x7f04093f
+        0x7f04074c
+        0x7f04074f
+        0x7f040805
+        0x7f0408ca
+        0x7f0408f9
+        0x7f040937
+        0x7f040940
+        0x7f040941
     .end array-data
 
     :array_6
@@ -641,15 +641,15 @@
         0x10100c4
         0x10100eb
         0x10100f1
-        0x7f040352
-        0x7f040353
         0x7f040354
         0x7f040355
         0x7f040356
-        0x7f040472
-        0x7f0406d5
-        0x7f040773
-        0x7f0407c1
+        0x7f040357
+        0x7f040358
+        0x7f040474
+        0x7f0406d7
+        0x7f040775
+        0x7f0407c3
     .end array-data
 
     :array_7
@@ -661,25 +661,25 @@
         0x7f0400eb
         0x7f040123
         0x7f040260
-        0x7f040648
-        0x7f040649
-        0x7f0406cf
-        0x7f0406e9
-        0x7f0406ea
+        0x7f04064a
+        0x7f04064b
+        0x7f0406d1
         0x7f0406eb
         0x7f0406ec
         0x7f0406ed
-        0x7f040743
+        0x7f0406ee
+        0x7f0406ef
         0x7f040745
-        0x7f040746
         0x7f040747
         0x7f040748
         0x7f040749
         0x7f04074a
         0x7f04074b
-        0x7f0408c8
-        0x7f0408f7
-        0x7f040935
+        0x7f04074c
+        0x7f04074d
+        0x7f0408ca
+        0x7f0408f9
+        0x7f040937
     .end array-data
 
     :array_8
@@ -693,31 +693,31 @@
         0x7f040123
         0x7f040260
         0x7f040299
-        0x7f0403d9
-        0x7f0403da
-        0x7f04045a
-        0x7f040648
-        0x7f040649
+        0x7f0403db
+        0x7f0403dc
+        0x7f04045c
         0x7f04064a
-        0x7f0406cf
+        0x7f04064b
+        0x7f04064c
         0x7f0406d1
-        0x7f0406e9
-        0x7f0406ea
+        0x7f0406d3
         0x7f0406eb
         0x7f0406ec
         0x7f0406ed
-        0x7f040742
-        0x7f040748
-        0x7f040749
+        0x7f0406ee
+        0x7f0406ef
+        0x7f040744
         0x7f04074a
         0x7f04074b
+        0x7f04074c
         0x7f04074d
-        0x7f040803
-        0x7f0408c8
-        0x7f0408f7
-        0x7f040935
-        0x7f04093e
-        0x7f04093f
+        0x7f04074f
+        0x7f040805
+        0x7f0408ca
+        0x7f0408f9
+        0x7f040937
+        0x7f040940
+        0x7f040941
     .end array-data
 .end method
 

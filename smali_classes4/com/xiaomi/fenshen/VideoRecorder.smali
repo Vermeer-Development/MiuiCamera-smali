@@ -1091,11 +1091,6 @@
 
     invoke-static {v0, p0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_4
-
-    :catch_1
-    move-exception p0
-
     goto :goto_3
 
     :cond_1
@@ -1123,12 +1118,14 @@
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_4
+    goto :goto_3
 
-    :goto_3
+    :catch_1
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_4
+    :goto_3
     return-void
 .end method
 
@@ -1375,7 +1372,7 @@
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/fenshen/VideoRecorder;->notifySaved(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p1, p0, Lcom/xiaomi/fenshen/VideoRecorder;->videoEncoder:Landroid/media/MediaCodec;
@@ -1441,6 +1438,5 @@
     invoke-virtual {p0, p1}, Lcom/xiaomi/fenshen/VideoRecorder;->notifySaved(I)V
 
     :cond_3
-    :goto_0
     return-void
 .end method

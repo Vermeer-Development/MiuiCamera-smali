@@ -72,7 +72,7 @@
     :goto_0
     monitor-exit v0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit v0
@@ -82,7 +82,6 @@
     throw v1
 
     :cond_1
-    :goto_2
     return-void
 .end method
 
@@ -114,7 +113,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -128,6 +127,5 @@
 
     invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method

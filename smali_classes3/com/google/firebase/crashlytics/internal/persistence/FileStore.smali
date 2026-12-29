@@ -117,7 +117,7 @@
 
     new-instance v0, Ljava/io/File;
 
-    const-string/jumbo v1, "reports"
+    const-string v1, "reports"
 
     invoke-direct {v0, p1, v1}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
@@ -438,18 +438,15 @@
 
     if-nez p0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
-    move-result-object p0
-
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

@@ -149,7 +149,7 @@
     :goto_0
     const-string v2, "GLES30 error: "
 
-    invoke-static {v0, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -349,7 +349,7 @@
 
     const-string v1, " cropTop:"
 
-    invoke-static {p1, p2, p0, v0, v1}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, p0, v0, v1}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -357,7 +357,7 @@
 
     const-string p2, " cropBottom:"
 
-    invoke-static {p0, p3, p1, p4, p2}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {p0, p3, p1, p4, p2}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     invoke-virtual {p0, p5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 

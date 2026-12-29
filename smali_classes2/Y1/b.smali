@@ -1,650 +1,266 @@
-.class public final LY1/b;
-.super Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;
+.class public abstract LY1/b;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements LD5/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LY1/b$a;
+    }
+.end annotation
+
+
+# instance fields
+.field public final a:Landroid/graphics/Rect;
+
+.field public final b:Lx5/b;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lx5/b<",
+            "Ly5/a;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lx5/b;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lx5/b<",
+            "Ly5/a;",
+            ">;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object v0, p0, LY1/b;->a:Landroid/graphics/Rect;
+
+    iput-object p1, p0, LY1/b;->b:Lx5/b;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final d(Landroid/graphics/Canvas;FFILcom/android/camera/ui/c$a$a;)V
+.method public abstract a()Ljava/lang/String;
+.end method
+
+.method public abstract b(ILcom/android/camera/fragment/clone/VideoViewHolder;)V
+.end method
+
+.method public c(ILandroid/view/View;)V
     .locals 3
 
-    invoke-virtual {p0, p4}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->isFlagPosition(I)Z
+    invoke-virtual {p2}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
-    move-result p4
+    move-result-object v0
 
-    if-eqz p4, :cond_2
+    check-cast v0, Lcom/android/camera/fragment/clone/VideoViewHolder;
 
-    const/high16 p4, 0x40000000    # 2.0f
+    new-instance v1, Ly5/a;
 
-    const/4 v0, 0x0
+    invoke-direct {v1, p1, p2}, Ly5/a;-><init>(ILandroid/view/View;)V
 
-    if-eqz p5, :cond_0
+    iget-object p1, v0, Lcom/android/camera/fragment/clone/VideoViewHolder;->a:Ljava/lang/ref/WeakReference;
 
-    iget v1, p5, Lcom/android/camera/ui/c$a$a;->i:F
-
-    cmpl-float v2, v1, v0
-
-    if-lez v2, :cond_0
-
-    iget p5, p5, Lcom/android/camera/ui/c$a$a;->h:F
-
-    sub-float/2addr v1, p5
-
-    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
-
-    move-result p5
-
-    div-float/2addr p2, p4
-
-    cmpg-float p2, p5, p2
-
-    if-gtz p2, :cond_0
-
-    return-void
-
-    :cond_0
-    iget-object p2, p0, Lcom/android/camera/ui/c$a;->mLayoutType:Lcom/android/camera/ui/c$b;
-
-    sget-object p5, Lcom/android/camera/ui/c$b;->a:Lcom/android/camera/ui/c$b;
-
-    if-eq p2, p5, :cond_1
-
-    neg-float p2, p3
-
-    iget p3, p0, Lcom/android/camera/ui/c$a;->mPointLineGap:F
-
-    add-float/2addr p3, p2
-
-    iget p5, p0, Lcom/android/camera/ui/c$a;->mPointRadius:F
-
-    add-float/2addr p3, p5
-
-    iget v1, p0, Lcom/android/camera/ui/c$a;->mStrokeWidth:F
-
-    div-float/2addr v1, p4
-
-    add-float/2addr v1, p5
-
-    iget-object p4, p0, Lcom/android/camera/ui/c$a;->mStrokePaint:Landroid/graphics/Paint;
-
-    invoke-virtual {p1, p3, v0, v1, p4}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
-    iget p3, p0, Lcom/android/camera/ui/c$a;->mPointLineGap:F
-
-    add-float/2addr p2, p3
-
-    iget p3, p0, Lcom/android/camera/ui/c$a;->mPointRadius:F
-
-    add-float/2addr p2, p3
-
-    iget-object p0, p0, Lcom/android/camera/ui/c$a;->mPointPaint:Landroid/graphics/Paint;
-
-    invoke-virtual {p1, p2, v0, p3, p0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
-    goto :goto_0
-
-    :cond_1
-    iget p2, p0, Lcom/android/camera/ui/c$a;->mPointLineGap:F
-
-    sub-float p2, p3, p2
-
-    iget p5, p0, Lcom/android/camera/ui/c$a;->mPointRadius:F
-
-    sub-float/2addr p2, p5
-
-    iget v1, p0, Lcom/android/camera/ui/c$a;->mStrokeWidth:F
-
-    div-float/2addr v1, p4
-
-    add-float/2addr v1, p5
-
-    iget-object p4, p0, Lcom/android/camera/ui/c$a;->mStrokePaint:Landroid/graphics/Paint;
-
-    invoke-virtual {p1, v0, p2, v1, p4}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
-    iget p2, p0, Lcom/android/camera/ui/c$a;->mPointLineGap:F
-
-    sub-float/2addr p3, p2
-
-    iget p2, p0, Lcom/android/camera/ui/c$a;->mPointRadius:F
-
-    sub-float/2addr p3, p2
-
-    iget-object p0, p0, Lcom/android/camera/ui/c$a;->mPointPaint:Landroid/graphics/Paint;
-
-    invoke-virtual {p1, v0, p3, p2, p0}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
-
-    :cond_2
-    :goto_0
-    return-void
-.end method
-
-.method public final draw(Lcom/android/camera/ui/c$a$a;ILandroid/graphics/Canvas;ZIFI)V
-    .locals 16
-
-    move-object/from16 v0, p0
-
-    move/from16 v4, p2
-
-    move/from16 v1, p5
-
-    move/from16 v2, p6
-
-    iput v1, v0, Lcom/android/camera/ui/c$a;->mViewCurrentState:I
-
-    const/4 v3, 0x1
-
-    const/4 v5, 0x2
-
-    if-eqz v1, :cond_2
-
-    if-eq v1, v3, :cond_1
-
-    if-eq v1, v5, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    iget v1, v0, Lcom/android/camera/ui/c$a;->mLineSelectHalfHeight:F
-
-    iget v6, v0, Lcom/android/camera/ui/c$a;->mLineSelectMovingHalfHeight:F
-
-    invoke-static {v6, v1, v2, v1}, LA/y3;->a(FFFF)F
-
-    move-result v1
-
-    iput v1, v0, Lcom/android/camera/ui/c$a;->mCurrentLineSelectHalfHeight:F
-
-    iget v1, v0, Lcom/android/camera/ui/c$a;->mLineHalfHeight:F
-
-    iget v6, v0, Lcom/android/camera/ui/c$a;->mLineMovingHalfHeight:F
-
-    invoke-static {v6, v1, v2, v1}, LA/y3;->a(FFFF)F
-
-    move-result v1
-
-    iput v1, v0, Lcom/android/camera/ui/c$a;->mCurrentLineHalfHeight:F
-
-    goto :goto_0
-
-    :cond_1
-    iget v1, v0, Lcom/android/camera/ui/c$a;->mLineSelectHalfHeight:F
-
-    iget v6, v0, Lcom/android/camera/ui/c$a;->mLineSelectMovingHalfHeight:F
-
-    invoke-static {v6, v1, v2, v1}, LA/y3;->a(FFFF)F
-
-    move-result v1
-
-    iput v1, v0, Lcom/android/camera/ui/c$a;->mCurrentLineSelectHalfHeight:F
-
-    iget v1, v0, Lcom/android/camera/ui/c$a;->mLineHalfHeight:F
-
-    iput v1, v0, Lcom/android/camera/ui/c$a;->mCurrentLineHalfHeight:F
-
-    goto :goto_0
-
-    :cond_2
-    iget v1, v0, Lcom/android/camera/ui/c$a;->mLineSelectHalfHeight:F
-
-    iput v1, v0, Lcom/android/camera/ui/c$a;->mCurrentLineSelectHalfHeight:F
-
-    iget v1, v0, Lcom/android/camera/ui/c$a;->mLineHalfHeight:F
-
-    iput v1, v0, Lcom/android/camera/ui/c$a;->mCurrentLineHalfHeight:F
-
-    :goto_0
-    iget v1, v0, Lcom/android/camera/ui/c$a;->mCurrentLineHalfHeight:F
-
-    const/high16 v2, 0x40000000    # 2.0f
-
-    mul-float/2addr v1, v2
-
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->getCount()I
-
-    move-result v6
-
-    div-int/2addr v6, v5
-
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->getCount()I
-
-    move-result v7
-
-    div-int/2addr v7, v5
-
-    sub-int v7, v4, v7
-
-    invoke-static {v7}, Ljava/lang/Math;->abs(I)I
-
-    move-result v7
-
-    sub-int/2addr v6, v7
-
-    iget v7, v0, Lcom/android/camera/ui/c$a;->mCurrentLineHalfHeight:F
-
-    int-to-float v6, v6
-
-    div-float/2addr v6, v2
-
-    iget-object v8, v0, Lcom/android/camera/ui/c$a;->mContext:Landroid/content/Context;
-
-    invoke-virtual {v8}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v8
-
-    const v9, 0x7f07128d
-
-    invoke-virtual {v8, v9}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v8
-
-    int-to-float v8, v8
-
-    mul-float/2addr v6, v8
-
-    sub-float/2addr v7, v6
-
-    iput v7, v0, Lcom/android/camera/ui/c$a;->mCurrentLineHalfHeight:F
-
-    if-eqz p4, :cond_3
-
-    iget-object v6, v0, Lcom/android/camera/ui/c$a;->mCurrentValue:Ljava/lang/String;
-
-    move-object/from16 v13, p3
-
-    invoke-virtual {v0, v13, v3, v6}, Lcom/android/camera/ui/c$a;->drawText(Landroid/graphics/Canvas;ZLjava/lang/String;)V
-
-    iget v3, v0, Lcom/android/camera/ui/c$a;->mLineSelectWidth:F
-
-    goto :goto_1
-
-    :cond_3
-    move-object/from16 v13, p3
-
-    invoke-virtual {v0, v4}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->isStopPoint(I)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_4
-
-    iget v3, v0, Lcom/android/camera/ui/c$a;->mLineStopPointWidth:F
-
-    goto :goto_1
-
-    :cond_4
-    iget v3, v0, Lcom/android/camera/ui/c$a;->mLineWidth:F
-
-    :goto_1
-    iget v6, v0, Lcom/android/camera/ui/c$a;->mCurrentLineSelectHalfHeight:F
-
-    neg-float v7, v6
-
-    mul-float/2addr v7, v2
-
-    const v8, 0x3f266666    # 0.65f
-
-    mul-float v14, v7, v8
-
-    mul-float/2addr v6, v2
-
-    const v7, 0x3eb33333    # 0.35f
-
-    mul-float/2addr v6, v7
-
-    iget v7, v0, Lcom/android/camera/ui/c$a;->mCurrentLineHalfHeight:F
-
-    mul-float/2addr v7, v2
-
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->getCount()I
-
-    move-result v8
-
-    div-int/2addr v8, v5
-
-    if-gt v4, v8, :cond_5
-
-    sub-float v1, v6, v1
-
-    add-float/2addr v7, v1
-
-    move v5, v1
-
-    move v1, v7
-
-    goto :goto_2
-
-    :cond_5
-    add-float/2addr v1, v14
-
-    sub-float v5, v1, v7
-
-    :goto_2
-    sget-object v7, Lcom/android/camera/ui/c$b;->a:Lcom/android/camera/ui/c$b;
-
-    if-eqz p4, :cond_7
-
-    iget-object v1, v0, Lcom/android/camera/ui/c$a;->mLayoutType:Lcom/android/camera/ui/c$b;
-
-    if-eq v1, v7, :cond_6
-
-    invoke-virtual/range {p3 .. p3}, Landroid/graphics/Canvas;->save()I
-
-    neg-float v1, v6
-
-    iget v4, v0, Lcom/android/camera/ui/c$a;->mStrokeWidth:F
-
-    div-float/2addr v4, v2
-
-    sub-float v8, v1, v4
-
-    neg-float v5, v3
-
-    div-float/2addr v5, v2
-
-    sub-float v9, v5, v4
-
-    neg-float v6, v14
-
-    add-float v10, v4, v6
-
-    div-float v2, v3, v2
-
-    add-float v11, v4, v2
-
-    iget-object v12, v0, Lcom/android/camera/ui/c$a;->mStrokePaint:Landroid/graphics/Paint;
-
-    move-object/from16 v7, p3
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    iget-object v12, v0, Lcom/android/camera/ui/c$a;->mSelectPaint:Landroid/graphics/Paint;
-
-    move v8, v1
-
-    move v9, v5
-
-    move v10, v6
-
-    move v11, v2
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p3 .. p3}, Landroid/graphics/Canvas;->restore()V
-
-    goto/16 :goto_5
-
-    :cond_6
-    invoke-virtual/range {p3 .. p3}, Landroid/graphics/Canvas;->save()I
-
-    neg-float v1, v3
-
-    div-float/2addr v1, v2
-
-    iget v4, v0, Lcom/android/camera/ui/c$a;->mStrokeWidth:F
-
-    div-float/2addr v4, v2
-
-    sub-float v8, v1, v4
-
-    sub-float v9, v14, v4
-
-    div-float v2, v3, v2
-
-    add-float v10, v4, v2
-
-    add-float v11, v4, v6
-
-    iget-object v12, v0, Lcom/android/camera/ui/c$a;->mStrokePaint:Landroid/graphics/Paint;
-
-    move-object/from16 v7, p3
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    iget-object v12, v0, Lcom/android/camera/ui/c$a;->mSelectPaint:Landroid/graphics/Paint;
-
-    move v8, v1
-
-    move v9, v14
-
-    move v10, v2
-
-    move v11, v6
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p3 .. p3}, Landroid/graphics/Canvas;->restore()V
-
-    goto/16 :goto_5
-
-    :cond_7
-    invoke-virtual {v0, v4}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->isStopPoint(I)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_9
-
-    iget-object v6, v0, Lcom/android/camera/ui/c$a;->mLayoutType:Lcom/android/camera/ui/c$b;
-
-    if-eq v6, v7, :cond_8
-
-    neg-float v1, v1
-
-    iget v6, v0, Lcom/android/camera/ui/c$a;->mStrokeWidth:F
-
-    div-float/2addr v6, v2
-
-    sub-float v8, v1, v6
-
-    neg-float v7, v3
-
-    div-float v14, v7, v2
-
-    sub-float v9, v14, v6
-
-    neg-float v15, v5
-
-    add-float v10, v6, v15
-
-    div-float v2, v3, v2
-
-    add-float v11, v6, v2
-
-    iget-object v12, v0, Lcom/android/camera/ui/c$a;->mStrokePaint:Landroid/graphics/Paint;
-
-    move-object/from16 v7, p3
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    iget-object v12, v0, Lcom/android/camera/ui/c$a;->mStopPointPaint:Landroid/graphics/Paint;
-
-    move v8, v1
-
-    move v9, v14
-
-    move v10, v15
-
-    move v11, v2
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_3
-
-    :cond_8
-    neg-float v6, v3
-
-    div-float/2addr v6, v2
-
-    iget v7, v0, Lcom/android/camera/ui/c$a;->mStrokeWidth:F
-
-    div-float/2addr v7, v2
-
-    sub-float v8, v6, v7
-
-    sub-float v9, v5, v7
-
-    div-float v2, v3, v2
-
-    add-float v10, v7, v2
-
-    add-float v11, v7, v1
-
-    iget-object v12, v0, Lcom/android/camera/ui/c$a;->mStrokePaint:Landroid/graphics/Paint;
-
-    move-object/from16 v7, p3
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    iget-object v12, v0, Lcom/android/camera/ui/c$a;->mStopPointPaint:Landroid/graphics/Paint;
-
-    move v8, v6
-
-    move v9, v5
-
-    move v10, v2
-
-    move v11, v1
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    :goto_3
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p3
-
-    move v2, v3
-
-    move v3, v5
-
-    move/from16 v4, p2
-
-    move-object/from16 v5, p1
-
-    invoke-virtual/range {v0 .. v5}, LY1/b;->d(Landroid/graphics/Canvas;FFILcom/android/camera/ui/c$a$a;)V
-
-    goto :goto_5
-
-    :cond_9
-    iget-object v6, v0, Lcom/android/camera/ui/c$a;->mLayoutType:Lcom/android/camera/ui/c$b;
-
-    if-eq v6, v7, :cond_a
-
-    neg-float v1, v1
-
-    iget v6, v0, Lcom/android/camera/ui/c$a;->mStrokeWidth:F
-
-    div-float/2addr v6, v2
-
-    sub-float v8, v1, v6
-
-    neg-float v7, v3
-
-    div-float v14, v7, v2
-
-    sub-float v9, v14, v6
-
-    neg-float v15, v5
-
-    add-float v10, v6, v15
-
-    div-float v2, v3, v2
-
-    add-float v11, v6, v2
-
-    iget-object v12, v0, Lcom/android/camera/ui/c$a;->mStrokePaint:Landroid/graphics/Paint;
-
-    move-object/from16 v7, p3
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    iget-object v12, v0, Lcom/android/camera/ui/c$a;->mNormalPaint:Landroid/graphics/Paint;
-
-    move v8, v1
-
-    move v9, v14
-
-    move v10, v15
-
-    move v11, v2
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    goto :goto_4
-
-    :cond_a
-    neg-float v6, v3
-
-    div-float/2addr v6, v2
-
-    iget v7, v0, Lcom/android/camera/ui/c$a;->mStrokeWidth:F
-
-    div-float/2addr v7, v2
-
-    sub-float v8, v6, v7
-
-    sub-float v9, v5, v7
-
-    div-float v2, v3, v2
-
-    add-float v10, v7, v2
-
-    add-float v11, v7, v1
-
-    iget-object v12, v0, Lcom/android/camera/ui/c$a;->mStrokePaint:Landroid/graphics/Paint;
-
-    move-object/from16 v7, p3
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    iget-object v12, v0, Lcom/android/camera/ui/c$a;->mNormalPaint:Landroid/graphics/Paint;
-
-    move v8, v6
-
-    move v9, v5
-
-    move v10, v2
-
-    move v11, v1
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    :goto_4
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p3
-
-    move v2, v3
-
-    move v3, v5
-
-    move/from16 v4, p2
-
-    move-object/from16 v5, p1
-
-    invoke-virtual/range {v0 .. v5}, LY1/b;->d(Landroid/graphics/Canvas;FFILcom/android/camera/ui/c$a$a;)V
-
-    :goto_5
-    return-void
-.end method
-
-.method public final initStyle(Landroid/content/Context;)V
-    .locals 1
-
-    invoke-super {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/beauty/ExtraSliderBeautyLevelAdapterMM;->initStyle(Landroid/content/Context;)V
-
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     move-result-object p1
 
-    const v0, 0x7f07128c
+    check-cast p1, Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
-    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimension(I)F
+    move-object p2, p0
+
+    check-cast p2, LY1/a;
+
+    iget-object p0, p0, LY1/b;->b:Lx5/b;
+
+    if-eqz p1, :cond_0
+
+    iget-object p2, p2, LY1/a;->c:Landroid/content/res/AssetFileDescriptor;
+
+    if-eqz p2, :cond_0
+
+    check-cast p0, Lx5/a;
+
+    invoke-virtual {p0, v1, p1, p2}, Lx5/a;->f(Ly5/a;Lcom/android/camera/videoplayer/ui/VideoPlayerView;Landroid/content/res/AssetFileDescriptor;)V
+
+    return-void
+
+    :cond_0
+    check-cast p0, Lx5/a;
+
+    sget-boolean p1, Lx5/a;->f:Z
+
+    const-string p2, "a"
+
+    if-eqz p1, :cond_1
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, ">> stopAnyPlayback, mCurrentPlayerState "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lx5/a;->e:Lw5/c;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p2, v0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_1
+    iget-object v0, p0, Lx5/a;->a:Lw5/b;
+
+    invoke-virtual {v0}, Lw5/b;->c()V
+
+    if-eqz p1, :cond_2
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "stopAnyPlayback, mCurrentPlayerState "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v2, p0, Lx5/a;->e:Lw5/c;
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p2, v1}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_2
+    invoke-virtual {v0}, Lw5/b;->b()V
+
+    invoke-virtual {p0}, Lx5/a;->i()V
+
+    invoke-virtual {v0}, Lw5/b;->d()V
+
+    if-eqz p1, :cond_3
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v0, "<< stopAnyPlayback, mCurrentPlayerState "
+
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, Lx5/a;->e:Lw5/c;
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p2, p0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_3
+    return-void
+.end method
+
+.method public final f(Landroid/view/View;)I
+    .locals 2
+
+    iget-object p0, p0, LY1/b;->a:Landroid/graphics/Rect;
+
+    invoke-virtual {p1, p0}, Landroid/view/View;->getLocalVisibleRect(Landroid/graphics/Rect;)Z
+
+    sget-boolean v0, Lu0/d;->n:Z
+
+    const/16 v1, 0x64
+
+    if-eqz v0, :cond_1
+
+    sget-boolean v0, LI7/c;->i:Z
+
+    sget-object v0, LI7/c$b;->a:LI7/c;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, LI7/c;->R()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
 
     move-result p1
 
-    const/high16 v0, 0x40000000    # 2.0f
+    iget v0, p0, Landroid/graphics/Rect;->left:I
 
-    div-float/2addr p1, v0
+    if-lez v0, :cond_0
 
-    iput p1, p0, Lcom/android/camera/ui/c$a;->mLineHalfHeight:F
+    sub-int p0, p1, v0
 
-    return-void
+    mul-int/2addr p0, v1
+
+    div-int/2addr p0, p1
+
+    return p0
+
+    :cond_0
+    iget p0, p0, Landroid/graphics/Rect;->right:I
+
+    if-lez p0, :cond_3
+
+    if-ge p0, p1, :cond_3
+
+    mul-int/2addr p0, v1
+
+    div-int/2addr p0, p1
+
+    return p0
+
+    :cond_1
+    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
+
+    move-result p1
+
+    iget v0, p0, Landroid/graphics/Rect;->top:I
+
+    if-lez v0, :cond_2
+
+    sub-int p0, p1, v0
+
+    mul-int/2addr p0, v1
+
+    div-int/2addr p0, p1
+
+    return p0
+
+    :cond_2
+    iget p0, p0, Landroid/graphics/Rect;->bottom:I
+
+    if-lez p0, :cond_3
+
+    if-ge p0, p1, :cond_3
+
+    mul-int/2addr p0, v1
+
+    div-int/2addr p0, p1
+
+    return p0
+
+    :cond_3
+    return v1
 .end method

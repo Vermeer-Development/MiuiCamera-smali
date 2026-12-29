@@ -13,14 +13,14 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lcom/android/camera/fragment/beauty/BaseImageTextAdapter<",
-        "LH/m;",
+        "LJ/m;",
         ">;"
     }
 .end annotation
 
 
 # instance fields
-.field public final a:Lf0/b;
+.field public final a:Lh0/b;
 
 .field public final b:Landroidx/fragment/app/FragmentActivity;
 
@@ -36,7 +36,7 @@
             "Landroid/content/Context;",
             "I",
             "Ljava/util/List<",
-            "LH/m;",
+            "LJ/m;",
             ">;",
             "Landroidx/fragment/app/Fragment;",
             ")V"
@@ -53,19 +53,19 @@
 
     invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class p2, Lf0/b;
+    const-class p2, Lh0/b;
 
-    invoke-virtual {p1, p2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/b;
+    check-cast p1, Lh0/b;
 
-    iput-object p1, p0, Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;->a:Lf0/b;
+    iput-object p1, p0, Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;->a:Lh0/b;
 
     invoke-virtual {p4}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
@@ -94,7 +94,7 @@
     return p0
 .end method
 
-.method public final j(Ljava/lang/String;ILH/m;)V
+.method public final j(Ljava/lang/String;ILJ/m;)V
     .locals 6
 
     const-string v0, "ai_trigger"
@@ -103,11 +103,11 @@
 
     move-result v1
 
-    iget-object v2, p0, Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;->a:Lf0/b;
+    iget-object v2, p0, Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;->a:Lh0/b;
 
     if-nez v1, :cond_0
 
-    invoke-virtual {v2}, Lf0/b;->j()Ljava/lang/String;
+    invoke-virtual {v2}, Lh0/b;->j()Ljava/lang/String;
 
     move-result-object v1
 
@@ -118,25 +118,25 @@
     if-eqz v1, :cond_2
 
     :cond_0
-    invoke-static {}, LV3/b;->a()LV3/b;
+    invoke-static {}, LX3/b;->a()LX3/b;
 
     move-result-object v1
 
     if-eqz v1, :cond_1
 
-    invoke-interface {v1}, LV3/b;->N5()V
+    invoke-interface {v1}, LX3/b;->Q5()V
 
     :cond_1
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object v1
 
     if-eqz v1, :cond_2
 
-    invoke-interface {v1}, LV3/B;->u9()V
+    invoke-interface {v1}, LX3/B;->p9()V
 
     :cond_2
-    iget v1, v2, Lf0/b;->h:I
+    iget v1, v2, Lh0/b;->h:I
 
     const/16 v3, 0xbc
 
@@ -156,7 +156,7 @@
 
     if-eqz v1, :cond_5
 
-    iget-object v1, v2, Lf0/b;->a:Ljava/lang/String;
+    iget-object v1, v2, Lh0/b;->a:Ljava/lang/String;
 
     invoke-static {v3}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
@@ -168,17 +168,17 @@
 
     if-eqz v1, :cond_4
 
-    iput-object p1, v2, Lf0/b;->b:Ljava/lang/String;
+    iput-object p1, v2, Lh0/b;->b:Ljava/lang/String;
 
     goto :goto_1
 
     :cond_4
-    iput-object p1, v2, Lf0/b;->c:Ljava/lang/String;
+    iput-object p1, v2, Lh0/b;->c:Ljava/lang/String;
 
     goto :goto_1
 
     :cond_5
-    iput-object p1, v2, Lf0/b;->b:Ljava/lang/String;
+    iput-object p1, v2, Lh0/b;->b:Ljava/lang/String;
 
     :goto_1
     iget-object v1, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mList:Ljava/util/List;
@@ -187,46 +187,46 @@
 
     move-result-object v1
 
-    check-cast v1, LH/m;
+    check-cast v1, LJ/m;
 
-    iget-object v1, v1, LH/m;->a:Ljava/lang/String;
+    iget-object v1, v1, LJ/m;->a:Ljava/lang/String;
 
     invoke-static {v1, v0}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
     move-result v0
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    const-class v5, Lf0/b;
+    const-class v5, Lh0/b;
 
-    invoke-virtual {v1, v5}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lf0/b;
+    check-cast v1, Lh0/b;
 
-    iput-boolean v0, v1, Lf0/b;->e:Z
+    iput-boolean v0, v1, Lh0/b;->e:Z
 
     if-eqz v0, :cond_6
 
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object p3
 
-    invoke-interface {p3, v4}, LV3/B;->r9(Z)V
+    invoke-interface {p3, v4}, LX3/B;->m9(Z)V
 
     goto :goto_2
 
     :cond_6
-    invoke-static {}, LV3/a;->a()LV3/a;
+    invoke-static {}, LX3/a;->a()LX3/a;
 
     move-result-object v0
 
     if-eqz v0, :cond_7
 
-    invoke-interface {v0, p3}, LV3/a;->T2(LH/m;)V
+    invoke-interface {v0, p3}, LX3/a;->o4(LJ/m;)V
 
     :cond_7
     :goto_2
@@ -236,7 +236,7 @@
 
     invoke-virtual {p0, p2, v4}, Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;->k(IZ)V
 
-    iget-object p0, v2, Lf0/b;->a:Ljava/lang/String;
+    iget-object p0, v2, Lh0/b;->a:Ljava/lang/String;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(Ljava/lang/String;)Ljava/lang/Integer;
 
@@ -254,7 +254,7 @@
 
     const-string p0, "ai_watermark"
 
-    invoke-static {p0}, LUb/h$a;->a(Ljava/lang/String;)LUb/h;
+    invoke-static {p0}, LWb/h$a;->a(Ljava/lang/String;)LWb/h;
 
     move-result-object p2
 
@@ -262,19 +262,19 @@
 
     const-string v0, "ai_watermark_select"
 
-    invoke-virtual {p2, v0, p3}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p2, v0, p3}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p2}, LUb/h;->d()V
+    invoke-virtual {p2}, LWb/h;->d()V
 
-    invoke-static {p0}, LUb/h$a;->a(Ljava/lang/String;)LUb/h;
+    invoke-static {p0}, LWb/h$a;->a(Ljava/lang/String;)LWb/h;
 
     move-result-object p0
 
-    invoke-virtual {p0, p1, v0}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, p1, v0}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
-    goto :goto_3
+    return-void
 
     :cond_8
     const-string p0, "none"
@@ -283,9 +283,8 @@
 
     const-string p3, "click"
 
-    invoke-static {p2, p1, p3, p0}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p1, p3, p0}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_3
     return-void
 .end method
 
@@ -303,12 +302,11 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->scrollIfNeed(I)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    :goto_0
     return-void
 .end method
 
@@ -324,7 +322,7 @@
             "Landroid/view/View;",
             "I)",
             "Lcom/android/camera/fragment/beauty/BaseImageTextAdapter<",
-            "LH/m;",
+            "LJ/m;",
             ">.BaseImageTextViewHolder;"
         }
     .end annotation

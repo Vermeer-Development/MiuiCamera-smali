@@ -205,16 +205,17 @@
 
     if-nez p3, :cond_0
 
+    :goto_0
     move-wide v8, v0
+
+    goto :goto_1
+
+    :cond_0
+    sub-long v0, p0, v10
 
     goto :goto_0
 
-    :cond_0
-    sub-long/2addr p0, v10
-
-    move-wide v8, p0
-
-    :goto_0
+    :goto_1
     iget-object v5, p2, Lcom/google/android/exoplayer2/Timeline$Period;->id:Ljava/lang/Object;
 
     iget-object v6, p2, Lcom/google/android/exoplayer2/Timeline$Period;->uid:Ljava/lang/Object;

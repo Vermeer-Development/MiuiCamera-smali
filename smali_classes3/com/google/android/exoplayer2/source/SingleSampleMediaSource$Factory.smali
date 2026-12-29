@@ -62,9 +62,9 @@
 
 # virtual methods
 .method public createMediaSource(Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;J)Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;
-    .locals 11
+    .locals 10
 
-    new-instance v10, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;
+    new-instance v0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource$Factory;->trackId:Ljava/lang/String;
 
@@ -78,15 +78,13 @@
 
     const/4 v9, 0x0
 
-    move-object v0, v10
-
     move-object v2, p1
 
     move-wide v4, p2
 
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/SingleSampleMediaSource;-><init>(Ljava/lang/String;Lcom/google/android/exoplayer2/MediaItem$SubtitleConfiguration;Lcom/google/android/exoplayer2/upstream/DataSource$Factory;JLcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;ZLjava/lang/Object;Lcom/google/android/exoplayer2/source/SingleSampleMediaSource$1;)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public setLoadErrorHandlingPolicy(Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;)Lcom/google/android/exoplayer2/source/SingleSampleMediaSource$Factory;

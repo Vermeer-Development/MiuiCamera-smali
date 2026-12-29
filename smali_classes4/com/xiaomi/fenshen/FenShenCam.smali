@@ -255,7 +255,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/Runtime;->loadLibrary(Ljava/lang/String;)V
 
-    goto :goto_4
+    return-void
 
     :cond_6
     if-ne v1, v4, :cond_7
@@ -268,7 +268,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/Runtime;->loadLibrary(Ljava/lang/String;)V
 
-    goto :goto_4
+    return-void
 
     :cond_7
     new-instance v1, Ljava/lang/RuntimeException;
@@ -298,7 +298,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/Runtime;->loadLibrary(Ljava/lang/String;)V
 
-    goto :goto_4
+    return-void
 
     :cond_9
     new-instance v0, Ljava/lang/RuntimeException;
@@ -330,7 +330,6 @@
 
     invoke-static {v3, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_4
     return-void
 .end method
 
@@ -531,7 +530,9 @@
     return-void
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto/16 :goto_1
 
@@ -620,61 +621,53 @@
 
     invoke-virtual {v4}, Landroid/media/Image$Plane;->getBuffer()Ljava/nio/ByteBuffer;
 
+    move-result-object v4
+
+    invoke-virtual {p0}, Landroid/media/Image;->getPlanes()[Landroid/media/Image$Plane;
+
     move-result-object v7
 
-    invoke-virtual {p0}, Landroid/media/Image;->getPlanes()[Landroid/media/Image$Plane;
+    aget-object v6, v7, v6
 
-    move-result-object v4
+    invoke-virtual {v6}, Landroid/media/Image$Plane;->getRowStride()I
 
-    aget-object v4, v4, v6
-
-    invoke-virtual {v4}, Landroid/media/Image$Plane;->getRowStride()I
-
-    move-result v8
+    move-result v7
 
     invoke-virtual {p0}, Landroid/media/Image;->getPlanes()[Landroid/media/Image$Plane;
 
-    move-result-object v4
+    move-result-object v6
 
-    const/4 v6, 0x2
+    const/4 v8, 0x2
 
-    aget-object v4, v4, v6
+    aget-object v6, v6, v8
 
-    invoke-virtual {v4}, Landroid/media/Image$Plane;->getBuffer()Ljava/nio/ByteBuffer;
+    invoke-virtual {v6}, Landroid/media/Image$Plane;->getBuffer()Ljava/nio/ByteBuffer;
+
+    move-result-object v6
+
+    invoke-virtual {p0}, Landroid/media/Image;->getPlanes()[Landroid/media/Image$Plane;
 
     move-result-object v9
 
-    invoke-virtual {p0}, Landroid/media/Image;->getPlanes()[Landroid/media/Image$Plane;
+    aget-object v8, v9, v8
 
-    move-result-object v4
+    invoke-virtual {v8}, Landroid/media/Image$Plane;->getRowStride()I
 
-    aget-object v4, v4, v6
-
-    invoke-virtual {v4}, Landroid/media/Image$Plane;->getRowStride()I
-
-    move-result v10
+    move-result v9
 
     invoke-virtual {p0}, Landroid/media/Image;->getWidth()I
 
-    move-result v11
+    move-result v10
 
     invoke-virtual {p0}, Landroid/media/Image;->getHeight()I
 
-    move-result p0
+    move-result v11
+
+    move-object v8, v6
+
+    move-object v6, v4
 
     move-object v4, v0
-
-    move-object v6, v7
-
-    move v7, v8
-
-    move-object v8, v9
-
-    move v9, v10
-
-    move v10, v11
-
-    move v11, p0
 
     invoke-static/range {v2 .. v11}, Lcom/xiaomi/fenshen/FenShenCam;->nativeAddPreviewFrame(JLjava/nio/ByteBuffer;ILjava/nio/ByteBuffer;ILjava/nio/ByteBuffer;III)V
 
@@ -818,7 +811,7 @@
 
     const-string v1, "CloneSDK"
 
-    invoke-static {p0, v0, v1}, LVa/a;->l(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v0, v1}, LC/P;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     invoke-static {p0}, Lcom/xiaomi/fenshen/FenShenCam;->nativeGenerateThumbnails(I)V
 
@@ -1782,7 +1775,7 @@
 
     const-string v2, ", drawX = "
 
-    invoke-static {p0, p1, v0, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, p1, v0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -1790,7 +1783,7 @@
 
     const-string v2, ", drawW = "
 
-    invoke-static {v0, p2, v1, p3, v2}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {v0, p2, v1, p3, v2}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     invoke-virtual {v0, p4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -1925,23 +1918,13 @@
 .end method
 
 .method public static sendTouchEvent(Lcom/xiaomi/fenshen/FenShenCam$TEventType;FFFFF)V
-    .locals 6
+    .locals 0
 
     invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
 
-    move-result v0
+    move-result p0
 
-    move v1, p1
-
-    move v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move v5, p5
-
-    invoke-static/range {v0 .. v5}, Lcom/xiaomi/fenshen/FenShenCam;->nativeSendTouchEvent(IFFFFF)V
+    invoke-static/range {p0 .. p5}, Lcom/xiaomi/fenshen/FenShenCam;->nativeSendTouchEvent(IFFFFF)V
 
     return-void
 .end method

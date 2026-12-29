@@ -64,9 +64,9 @@
 .end method
 
 .method static constructor <clinit>()V
-    .locals 13
+    .locals 10
 
-    new-instance v6, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
+    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
 
     const v3, 0xff01
 
@@ -76,73 +76,65 @@
 
     const/4 v2, 0x0
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;-><init>(Ljava/lang/String;IIJ)V
 
-    sput-object v6, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_CANCEL_DISCOVERY:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
+    sput-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_CANCEL_DISCOVERY:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
 
-    const v10, 0xff02
+    const v4, 0xff02
 
-    const-wide/16 v11, 0x7530
+    const-wide/16 v5, 0x7530
 
-    const-string v8, "TIMER_TYPE_CANCEL_CONNECTION"
+    const-string v2, "TIMER_TYPE_CANCEL_CONNECTION"
 
-    const/4 v9, 0x1
-
-    move-object v7, v0
-
-    invoke-direct/range {v7 .. v12}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;-><init>(Ljava/lang/String;IIJ)V
-
-    sput-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_CANCEL_CONNECTION:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
-
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
-
-    const v4, 0xff03
-
-    const-wide/16 v5, 0x1388
-
-    const-string v2, "TIMER_TYPE_RESET_STATE"
-
-    const/4 v3, 0x2
-
-    move-object v1, v0
+    const/4 v3, 0x1
 
     invoke-direct/range {v1 .. v6}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;-><init>(Ljava/lang/String;IIJ)V
 
-    sput-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_RESET_STATE:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
+    sput-object v1, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_CANCEL_CONNECTION:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
+    new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
 
-    const v10, 0xff04
+    const v5, 0xff03
 
-    const-wide/32 v11, 0x88b8
+    const-wide/16 v6, 0x1388
 
-    const-string v8, "TIMER_TYPE_RESET_CONNECTION"
+    const-string v3, "TIMER_TYPE_RESET_STATE"
 
-    const/4 v9, 0x3
+    const/4 v4, 0x2
 
-    move-object v7, v0
+    invoke-direct/range {v2 .. v7}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;-><init>(Ljava/lang/String;IIJ)V
 
-    invoke-direct/range {v7 .. v12}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;-><init>(Ljava/lang/String;IIJ)V
+    sput-object v2, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_RESET_STATE:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
 
-    sput-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_RESET_CONNECTION:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
+    new-instance v3, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
+    const v6, 0xff04
 
-    const v4, 0xff05
+    const-wide/32 v7, 0x88b8
 
-    const-string v2, "TIMER_TYPE_CONNECT_ACK"
+    const-string v4, "TIMER_TYPE_RESET_CONNECTION"
 
-    const/4 v3, 0x4
+    const/4 v5, 0x3
 
-    move-object v1, v0
+    invoke-direct/range {v3 .. v8}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;-><init>(Ljava/lang/String;IIJ)V
 
-    invoke-direct/range {v1 .. v6}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;-><init>(Ljava/lang/String;IIJ)V
+    sput-object v3, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_RESET_CONNECTION:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
 
-    sput-object v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_CONNECT_ACK:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
+    new-instance v4, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
+
+    const v7, 0xff05
+
+    const-wide/16 v8, 0x1388
+
+    const-string v5, "TIMER_TYPE_CONNECT_ACK"
+
+    const/4 v6, 0x4
+
+    invoke-direct/range {v4 .. v9}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;-><init>(Ljava/lang/String;IIJ)V
+
+    sput-object v4, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->TIMER_TYPE_CONNECT_ACK:Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
 
     invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;->$values()[Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;
 

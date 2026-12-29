@@ -23,11 +23,11 @@
         "Landroid/net/ConnectivityManager$NetworkCallback;",
         "Lkotlin/Function1;",
         "Landroidx/work/impl/constraints/ConstraintsState;",
-        "Lkf/A;",
+        "Lnf/x;",
         "Landroidx/work/impl/constraints/OnConstraintState;",
         "onConstraintState",
         "<init>",
-        "(Lzf/l;)V",
+        "(LCf/l;)V",
         "Landroid/net/Network;",
         "network",
         "Landroid/net/NetworkCapabilities;",
@@ -36,7 +36,7 @@
         "(Landroid/net/Network;Landroid/net/NetworkCapabilities;)V",
         "onLost",
         "(Landroid/net/Network;)V",
-        "Lzf/l;",
+        "LCf/l;",
         "Companion",
         "work-runtime_release"
     }
@@ -55,12 +55,12 @@
 
 
 # instance fields
-.field private final onConstraintState:Lzf/l;
+.field private final onConstraintState:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroidx/work/impl/constraints/ConstraintsState;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -82,15 +82,15 @@
     return-void
 .end method
 
-.method private constructor <init>(Lzf/l;)V
+.method private constructor <init>(LCf/l;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/work/impl/constraints/ConstraintsState;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -99,16 +99,16 @@
     invoke-direct {p0}, Landroid/net/ConnectivityManager$NetworkCallback;-><init>()V
 
     .line 3
-    iput-object p1, p0, Landroidx/work/impl/constraints/IndividualNetworkCallback;->onConstraintState:Lzf/l;
+    iput-object p1, p0, Landroidx/work/impl/constraints/IndividualNetworkCallback;->onConstraintState:LCf/l;
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lzf/l;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+.method public synthetic constructor <init>(LCf/l;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Landroidx/work/impl/constraints/IndividualNetworkCallback;-><init>(Lzf/l;)V
+    invoke-direct {p0, p1}, Landroidx/work/impl/constraints/IndividualNetworkCallback;-><init>(LCf/l;)V
 
     return-void
 .end method
@@ -138,11 +138,11 @@
 
     invoke-virtual {p1, p2, v0}, Landroidx/work/Logger;->debug(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p0, p0, Landroidx/work/impl/constraints/IndividualNetworkCallback;->onConstraintState:Lzf/l;
+    iget-object p0, p0, Landroidx/work/impl/constraints/IndividualNetworkCallback;->onConstraintState:LCf/l;
 
     sget-object p1, Landroidx/work/impl/constraints/ConstraintsState$ConstraintsMet;->INSTANCE:Landroidx/work/impl/constraints/ConstraintsState$ConstraintsMet;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -166,7 +166,7 @@
 
     invoke-virtual {p1, v0, v1}, Landroidx/work/Logger;->debug(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p0, p0, Landroidx/work/impl/constraints/IndividualNetworkCallback;->onConstraintState:Lzf/l;
+    iget-object p0, p0, Landroidx/work/impl/constraints/IndividualNetworkCallback;->onConstraintState:LCf/l;
 
     new-instance p1, Landroidx/work/impl/constraints/ConstraintsState$ConstraintsNotMet;
 
@@ -174,7 +174,7 @@
 
     invoke-direct {p1, v0}, Landroidx/work/impl/constraints/ConstraintsState$ConstraintsNotMet;-><init>(I)V
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

@@ -26,6 +26,9 @@
 .field static final FLOATING_POINT_PATTERN:Ljava/util/regex/Pattern;
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
 .end field
 
 
@@ -85,9 +88,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 
@@ -165,8 +166,6 @@
 
 .method public static constrainToRange(DDD)D
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     cmpg-double v0, p2, p4
 
@@ -284,63 +283,17 @@
 .end method
 
 .method private static fpPattern()Ljava/util/regex/Pattern;
-    .locals 5
+    .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    const-string v0, "(?:\\d+#(?:\\.\\d*#)?|\\.\\d+#)"
+    const-string v0, "#"
 
-    const-string v1, "(?:[eE][+-]?\\d+#)?[fFdD]?"
+    const-string v1, "+"
 
-    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    const-string v2, "[+-]?(?:NaN|Infinity|(?:\\d+#(?:\\.\\d*#)?|\\.\\d+#)(?:[eE][+-]?\\d+#)?[fFdD]?|0[xX](?:[0-9a-fA-F]+#(?:\\.[0-9a-fA-F]*#)?|\\.[0-9a-fA-F]+#)[pP][+-]?\\d+#[fFdD]?)"
 
-    move-result-object v0
-
-    const-string v1, "(?:[0-9a-fA-F]+#(?:\\.[0-9a-fA-F]*#)?|\\.[0-9a-fA-F]+#)"
-
-    invoke-virtual {v1}, Ljava/lang/String;->length()I
-
-    move-result v1
-
-    add-int/lit8 v1, v1, 0x19
-
-    const-string v2, "0[xX](?:[0-9a-fA-F]+#(?:\\.[0-9a-fA-F]*#)?|\\.[0-9a-fA-F]+#)[pP][+-]?\\d+#[fFdD]?"
-
-    invoke-static {v1, v2}, LA/X;->e(ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    const/16 v2, 0x17
-
-    invoke-static {v2, v0}, LA/S;->d(ILjava/lang/String;)I
-
-    move-result v2
-
-    invoke-static {v2, v1}, LA/S;->d(ILjava/lang/String;)I
-
-    move-result v2
-
-    const-string v3, "[+-]?(?:NaN|Infinity|"
-
-    const-string/jumbo v4, "|"
-
-    invoke-static {v3, v0, v4, v2, v1}, LA/l2;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    const-string v1, ")"
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const-string v1, "#"
-
-    const-string v2, "+"
-
-    invoke-virtual {v0, v1, v2}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
+    invoke-virtual {v2, v0, v1}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -497,12 +450,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -760,6 +712,72 @@
     return-void
 .end method
 
+.method public static rotate([DI)V
+    .locals 2
+
+    .line 1
+    array-length v0, p0
+
+    const/4 v1, 0x0
+
+    invoke-static {p0, p1, v1, v0}, Lcom/google/common/primitives/Doubles;->rotate([DIII)V
+
+    return-void
+.end method
+
+.method public static rotate([DIII)V
+    .locals 2
+
+    .line 2
+    invoke-static {p0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 3
+    array-length v0, p0
+
+    invoke-static {p2, p3, v0}, Lcom/google/common/base/Preconditions;->checkPositionIndexes(III)V
+
+    .line 4
+    array-length v0, p0
+
+    const/4 v1, 0x1
+
+    if-gt v0, v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    sub-int v0, p3, p2
+
+    neg-int p1, p1
+
+    .line 5
+    rem-int/2addr p1, v0
+
+    if-gez p1, :cond_1
+
+    add-int/2addr p1, v0
+
+    :cond_1
+    add-int/2addr p1, p2
+
+    if-ne p1, p2, :cond_2
+
+    :goto_0
+    return-void
+
+    .line 6
+    :cond_2
+    invoke-static {p0, p2, p1}, Lcom/google/common/primitives/Doubles;->reverse([DII)V
+
+    .line 7
+    invoke-static {p0, p1, p3}, Lcom/google/common/primitives/Doubles;->reverse([DII)V
+
+    .line 8
+    invoke-static {p0, p2, p3}, Lcom/google/common/primitives/Doubles;->reverse([DII)V
+
+    return-void
+.end method
+
 .method public static sortDescending([D)V
     .locals 2
 
@@ -798,9 +816,6 @@
 
 .method public static stringConverter()Lcom/google/common/base/Converter;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -878,13 +893,10 @@
 
 .method public static tryParse(Ljava/lang/String;)Ljava/lang/Double;
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     sget-object v0, Lcom/google/common/primitives/Doubles;->FLOATING_POINT_PATTERN:Ljava/util/regex/Pattern;

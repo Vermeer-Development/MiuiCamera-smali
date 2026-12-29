@@ -34,7 +34,7 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/drm/c;->b:Lcom/google/android/exoplayer2/Format;
 
-    invoke-static {v0, p0}, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager$PreacquiredSessionReference;->a(Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager$PreacquiredSessionReference;Lcom/google/android/exoplayer2/Format;)V
+    invoke-static {v0, p0}, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager$PreacquiredSessionReference;->b(Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager$PreacquiredSessionReference;Lcom/google/android/exoplayer2/Format;)V
 
     return-void
 .end method

@@ -36,7 +36,7 @@
 
 .field private mOutputSize:Landroid/util/Size;
 
-.field private mParallelTaskData:Laa/o;
+.field private mParallelTaskData:Lca/n;
 
 .field private mPictureName:Ljava/lang/String;
 
@@ -113,11 +113,11 @@
 
     iput v0, p0, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;->mClientId:I
 
-    invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getParallelTaskData()Laa/o;
+    invoke-virtual {p1}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getParallelTaskData()Lca/n;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;->mParallelTaskData:Laa/o;
+    iput-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;->mParallelTaskData:Lca/n;
 
     return-void
 .end method
@@ -188,7 +188,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -200,7 +200,7 @@
 
     if-eq v2, v3, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;
@@ -239,16 +239,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 
@@ -308,10 +302,10 @@
     return-object p0
 .end method
 
-.method public getParallelTaskData()Laa/o;
+.method public getParallelTaskData()Lca/n;
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;->mParallelTaskData:Laa/o;
+    iget-object p0, p0, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;->mParallelTaskData:Lca/n;
 
     return-object p0
 .end method
@@ -432,7 +426,7 @@
 
     if-eqz p0, :cond_4
 
-    move v1, v3
+    return v3
 
     :cond_4
     return v1
@@ -449,12 +443,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -473,7 +466,7 @@
 
     if-eq v2, v3, :cond_0
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_0
     iget p0, p0, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;->mType:I
@@ -488,7 +481,7 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_1
     array-length p0, v0
@@ -506,9 +499,7 @@
 
     if-ne v4, v5, :cond_2
 
-    move v1, v3
-
-    goto :goto_1
+    return v3
 
     :cond_2
     add-int/lit8 v2, v2, 0x1
@@ -516,15 +507,14 @@
     goto :goto_0
 
     :cond_3
-    :goto_1
     return v1
 
     :cond_4
-    :goto_2
+    :goto_1
     return v3
 
     :cond_5
-    :goto_3
+    :goto_2
     return v1
 .end method
 
@@ -539,13 +529,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public setCaptureResult(Landroid/hardware/camera2/TotalCaptureResult;)V
@@ -572,10 +561,10 @@
     return-void
 .end method
 
-.method public setParallelTaskData(Laa/o;)V
+.method public setParallelTaskData(Lca/n;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;->mParallelTaskData:Laa/o;
+    iput-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;->mParallelTaskData:Lca/n;
 
     return-void
 .end method
@@ -641,7 +630,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;->mParallelTaskData:Laa/o;
+    iget-object v1, p0, Lcom/xiaomi/camera/mivi/qcom/bean/ResultOutputData;->mParallelTaskData:Lca/n;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -653,7 +642,7 @@
 
     const/16 v1, 0x7d
 
-    invoke-static {v0, p0, v1}, LA/S;->i(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 

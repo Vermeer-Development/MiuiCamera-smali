@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final a:Lh5/a;
+.field public final a:Lj5/a;
 
 
 # direct methods
@@ -13,7 +13,7 @@
 
     invoke-direct {p0, p1, p2}, Landroid/view/View;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    new-instance p1, Lh5/a;
+    new-instance p1, Lj5/a;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -23,9 +23,9 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lh5/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {p1, p2}, Lj5/a;-><init>(Landroid/content/Context;)V
 
-    iput-object p1, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lh5/a;
+    iput-object p1, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lj5/a;
 
     invoke-virtual {p1, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
@@ -51,13 +51,13 @@
 
     invoke-super {p0}, Landroid/view/View;->onDetachedFromWindow()V
 
-    iget-object v0, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lh5/a;
+    iget-object v0, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lj5/a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lh5/a;->a()V
+    invoke-virtual {v0}, Lj5/a;->a()V
 
-    iget-object p0, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lh5/a;
+    iget-object p0, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lj5/a;
 
     const/4 v0, 0x0
 
@@ -76,11 +76,11 @@
 
     invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
-    iget-object p0, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lh5/a;
+    iget-object p0, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lj5/a;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0, p1}, Lh5/a;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {p0, p1}, Lj5/a;->draw(Landroid/graphics/Canvas;)V
 
     :cond_0
     return-void
@@ -95,7 +95,7 @@
 
     const/high16 v1, 0x40000000    # 2.0f
 
-    if-ne v0, v1, :cond_0
+    if-ne v0, v1, :cond_1
 
     invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
@@ -107,9 +107,9 @@
 
     invoke-virtual {p0, p1, p2}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    iget-object p0, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lh5/a;
+    iget-object p0, p0, Lcom/android/camera/ui/AutoHibernationView;->a:Lj5/a;
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_0
 
     int-to-float p1, p1
 
@@ -119,11 +119,11 @@
 
     div-float v1, p1, v0
 
-    iput v1, p0, Lh5/a;->a:F
+    iput v1, p0, Lj5/a;->a:F
 
     div-float v1, p2, v0
 
-    iput v1, p0, Lh5/a;->b:F
+    iput v1, p0, Lj5/a;->b:F
 
     invoke-static {p1, p2}, Ljava/lang/Math;->min(FF)F
 
@@ -131,14 +131,13 @@
 
     div-float/2addr p1, v0
 
-    iput p1, p0, Lh5/a;->c:F
-
-    goto :goto_0
+    iput p1, p0, Lj5/a;->c:F
 
     :cond_0
-    invoke-super {p0, p1, p2}, Landroid/view/View;->onMeasure(II)V
+    return-void
 
     :cond_1
-    :goto_0
+    invoke-super {p0, p1, p2}, Landroid/view/View;->onMeasure(II)V
+
     return-void
 .end method

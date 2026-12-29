@@ -28,6 +28,8 @@
 
 .field public c:F
 
+.field public c0:F
+
 .field public d:F
 
 .field public d0:F
@@ -66,19 +68,17 @@
 
 .field public final m:F
 
-.field public m0:F
+.field public m0:Z
 
 .field public final n:F
 
-.field public n0:Z
+.field public n0:Lcom/android/camera/AudioMapMove$a;
 
 .field public final o:F
 
-.field public o0:Lcom/android/camera/AudioMapMove$a;
+.field public o0:J
 
 .field public final p:F
-
-.field public p0:J
 
 .field public final q:F
 
@@ -105,11 +105,11 @@
 
     const/4 v0, 0x0
 
+    iput v0, p0, Lcom/android/camera/AudioMapMove;->k0:F
+
     iput v0, p0, Lcom/android/camera/AudioMapMove;->l0:F
 
-    iput v0, p0, Lcom/android/camera/AudioMapMove;->m0:F
-
-    sget-object v0, LA/H3;->AudioMap:[I
+    sget-object v0, LC/g3;->AudioMap:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -371,7 +371,7 @@
 
     int-to-float p2, p2
 
-    iput p2, p0, Lcom/android/camera/AudioMapMove;->h0:F
+    iput p2, p0, Lcom/android/camera/AudioMapMove;->g0:F
 
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
@@ -383,7 +383,7 @@
 
     int-to-float p2, p2
 
-    iput p2, p0, Lcom/android/camera/AudioMapMove;->i0:F
+    iput p2, p0, Lcom/android/camera/AudioMapMove;->h0:F
 
     invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
 
@@ -431,13 +431,13 @@
 
     move-result-wide v0
 
-    iget-wide v2, p0, Lcom/android/camera/AudioMapMove;->p0:J
+    iget-wide v2, p0, Lcom/android/camera/AudioMapMove;->o0:J
 
     const-wide/16 v4, 0x0
 
     cmp-long v4, v2, v4
 
-    if-eqz v4, :cond_0
+    if-eqz v4, :cond_1
 
     sub-long v2, v0, v2
 
@@ -445,14 +445,19 @@
 
     cmp-long v2, v2, v4
 
-    if-ltz v2, :cond_1
+    if-ltz v2, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    iput-wide v0, p0, Lcom/android/camera/AudioMapMove;->p0:J
+    return-void
+
+    :cond_1
+    :goto_0
+    iput-wide v0, p0, Lcom/android/camera/AudioMapMove;->o0:J
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    :cond_1
     return-void
 .end method
 
@@ -463,7 +468,7 @@
 
     const/4 v0, 0x2
 
-    iget-boolean v1, p0, Lcom/android/camera/AudioMapMove;->n0:Z
+    iget-boolean v1, p0, Lcom/android/camera/AudioMapMove;->m0:Z
 
     const/high16 v2, 0x42c80000    # 100.0f
 
@@ -494,13 +499,13 @@
 
     move-result-object p1
 
+    iget p2, p0, Lcom/android/camera/AudioMapMove;->g0:F
+
+    iput p2, p0, Lcom/android/camera/AudioMapMove;->k0:F
+
     iget p2, p0, Lcom/android/camera/AudioMapMove;->h0:F
 
     iput p2, p0, Lcom/android/camera/AudioMapMove;->l0:F
-
-    iget p2, p0, Lcom/android/camera/AudioMapMove;->i0:F
-
-    iput p2, p0, Lcom/android/camera/AudioMapMove;->m0:F
 
     iget p2, p0, Lcom/android/camera/AudioMapMove;->H:F
 
@@ -512,7 +517,7 @@
 
     add-float v2, p2, v1
 
-    iput v2, p0, Lcom/android/camera/AudioMapMove;->j0:F
+    iput v2, p0, Lcom/android/camera/AudioMapMove;->i0:F
 
     const/4 v2, 0x1
 
@@ -522,17 +527,17 @@
 
     add-float/2addr p2, p1
 
-    iput p2, p0, Lcom/android/camera/AudioMapMove;->k0:F
+    iput p2, p0, Lcom/android/camera/AudioMapMove;->j0:F
+
+    iget p2, p0, Lcom/android/camera/AudioMapMove;->c0:F
+
+    iput p2, p0, Lcom/android/camera/AudioMapMove;->e0:F
+
+    iput v1, p0, Lcom/android/camera/AudioMapMove;->M:F
 
     iget p2, p0, Lcom/android/camera/AudioMapMove;->d0:F
 
     iput p2, p0, Lcom/android/camera/AudioMapMove;->f0:F
-
-    iput v1, p0, Lcom/android/camera/AudioMapMove;->M:F
-
-    iget p2, p0, Lcom/android/camera/AudioMapMove;->e0:F
-
-    iput p2, p0, Lcom/android/camera/AudioMapMove;->g0:F
 
     iput p1, p0, Lcom/android/camera/AudioMapMove;->Q:F
 
@@ -571,13 +576,13 @@
 
     iget-object p1, p0, Lcom/android/camera/AudioMapMove;->g:Landroid/animation/ValueAnimator;
 
-    invoke-static {p1}, LA/c0;->j(Landroid/animation/ValueAnimator;)V
+    invoke-static {p1}, LC/P;->l(Landroid/animation/ValueAnimator;)V
 
     iget-object p1, p0, Lcom/android/camera/AudioMapMove;->g:Landroid/animation/ValueAnimator;
 
-    new-instance p2, LA/d0;
+    new-instance p2, LC/Q;
 
-    invoke-direct {p2, p0}, LA/d0;-><init>(Lcom/android/camera/AudioMapMove;)V
+    invoke-direct {p2, p0}, LC/Q;-><init>(Lcom/android/camera/AudioMapMove;)V
 
     invoke-virtual {p1, p2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
@@ -621,7 +626,7 @@
 
     iget-object p1, p0, Lcom/android/camera/AudioMapMove;->h:Landroid/animation/ValueAnimator;
 
-    new-instance p2, Lij/e;
+    new-instance p2, Lmj/e;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
@@ -629,9 +634,9 @@
 
     iget-object p1, p0, Lcom/android/camera/AudioMapMove;->h:Landroid/animation/ValueAnimator;
 
-    new-instance p2, LA/e0;
+    new-instance p2, LC/S;
 
-    invoke-direct {p2, p0}, LA/e0;-><init>(Lcom/android/camera/AudioMapMove;)V
+    invoke-direct {p2, p0}, LC/S;-><init>(Lcom/android/camera/AudioMapMove;)V
 
     invoke-virtual {p1, p2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
@@ -658,35 +663,35 @@
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 18
+    .locals 16
 
     move-object/from16 v0, p0
 
     invoke-super/range {p0 .. p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
-    iget-boolean v1, v0, Lcom/android/camera/AudioMapMove;->n0:Z
+    iget-boolean v1, v0, Lcom/android/camera/AudioMapMove;->m0:Z
 
     if-eqz v1, :cond_4
 
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    new-instance v1, Landroid/graphics/LinearGradient;
+    new-instance v2, Landroid/graphics/LinearGradient;
 
-    iget v6, v0, Lcom/android/camera/AudioMapMove;->H:F
+    iget v3, v0, Lcom/android/camera/AudioMapMove;->H:F
 
     iget v4, v0, Lcom/android/camera/AudioMapMove;->x:F
 
     iget v5, v0, Lcom/android/camera/AudioMapMove;->a:F
 
-    iget v2, v0, Lcom/android/camera/AudioMapMove;->t:I
+    iget v1, v0, Lcom/android/camera/AudioMapMove;->t:I
 
-    iget v3, v0, Lcom/android/camera/AudioMapMove;->s:I
+    iget v6, v0, Lcom/android/camera/AudioMapMove;->s:I
 
     iget v7, v0, Lcom/android/camera/AudioMapMove;->u:I
 
     iget v8, v0, Lcom/android/camera/AudioMapMove;->w:I
 
-    filled-new-array {v2, v3, v7, v8}, [I
+    filled-new-array {v1, v6, v7, v8}, [I
 
     move-result-object v7
 
@@ -694,17 +699,15 @@
 
     const/4 v8, 0x0
 
-    move-object v2, v1
-
-    move v3, v6
+    move v6, v3
 
     move-object v9, v15
 
     invoke-direct/range {v2 .. v9}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    iget-object v2, v0, Lcom/android/camera/AudioMapMove;->i:Landroid/graphics/Paint;
+    iget-object v1, v0, Lcom/android/camera/AudioMapMove;->i:Landroid/graphics/Paint;
 
-    invoke-virtual {v2, v1}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
     iget v1, v0, Lcom/android/camera/AudioMapMove;->M:F
 
@@ -759,160 +762,164 @@
 
     invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    new-instance v1, Landroid/graphics/LinearGradient;
+    new-instance v8, Landroid/graphics/LinearGradient;
 
-    iget v12, v0, Lcom/android/camera/AudioMapMove;->H:F
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->H:F
 
     iget v10, v0, Lcom/android/camera/AudioMapMove;->x:F
 
     iget v11, v0, Lcom/android/camera/AudioMapMove;->a:F
 
-    iget v2, v0, Lcom/android/camera/AudioMapMove;->t:I
+    iget v1, v0, Lcom/android/camera/AudioMapMove;->t:I
 
-    iget v3, v0, Lcom/android/camera/AudioMapMove;->s:I
+    iget v2, v0, Lcom/android/camera/AudioMapMove;->s:I
 
-    iget v4, v0, Lcom/android/camera/AudioMapMove;->u:I
+    iget v3, v0, Lcom/android/camera/AudioMapMove;->u:I
 
-    iget v5, v0, Lcom/android/camera/AudioMapMove;->w:I
+    iget v4, v0, Lcom/android/camera/AudioMapMove;->w:I
 
-    filled-new-array {v2, v3, v4, v5}, [I
+    filled-new-array {v1, v2, v3, v4}, [I
 
     move-result-object v13
 
     const/4 v14, 0x0
 
-    move-object v8, v1
-
-    move v9, v12
+    move v12, v9
 
     invoke-direct/range {v8 .. v15}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    iget-object v2, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
+    iget-object v1, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
 
-    invoke-virtual {v2, v1}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-virtual {v1, v8}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    iget v6, v0, Lcom/android/camera/AudioMapMove;->d0:F
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->c0:F
 
-    iget v10, v0, Lcom/android/camera/AudioMapMove;->M:F
+    move v1, v9
 
-    cmpg-float v1, v6, v10
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->M:F
 
-    if-gtz v1, :cond_2
+    cmpg-float v2, v1, v9
 
-    iput v10, v0, Lcom/android/camera/AudioMapMove;->f0:F
+    if-gtz v2, :cond_2
 
-    iget v9, v0, Lcom/android/camera/AudioMapMove;->x:F
+    iput v9, v0, Lcom/android/camera/AudioMapMove;->e0:F
 
-    iget v11, v0, Lcom/android/camera/AudioMapMove;->y:F
+    iget v10, v0, Lcom/android/camera/AudioMapMove;->x:F
 
-    iget-object v12, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
+    iget v12, v0, Lcom/android/camera/AudioMapMove;->y:F
 
-    move-object/from16 v7, p1
+    iget-object v13, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
 
-    move v8, v10
+    move v11, v9
 
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v8, p1
+
+    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     goto :goto_1
 
     :cond_2
-    iget v5, v0, Lcom/android/camera/AudioMapMove;->x:F
+    iget v10, v0, Lcom/android/camera/AudioMapMove;->x:F
 
-    iget v7, v0, Lcom/android/camera/AudioMapMove;->y:F
+    iget v12, v0, Lcom/android/camera/AudioMapMove;->y:F
 
-    iget-object v8, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
+    iget-object v13, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
 
-    move-object/from16 v3, p1
+    move v11, v1
 
-    move v4, v6
+    move-object/from16 v8, p1
 
-    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    move v9, v1
+
+    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     :goto_1
-    iget v12, v0, Lcom/android/camera/AudioMapMove;->e0:F
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->d0:F
 
-    iget v3, v0, Lcom/android/camera/AudioMapMove;->Q:F
+    move v1, v9
 
-    cmpg-float v1, v12, v3
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->Q:F
 
-    if-gtz v1, :cond_3
+    cmpg-float v2, v1, v9
 
-    iput v3, v0, Lcom/android/camera/AudioMapMove;->g0:F
+    if-gtz v2, :cond_3
 
-    iget v2, v0, Lcom/android/camera/AudioMapMove;->A:F
+    iput v9, v0, Lcom/android/camera/AudioMapMove;->f0:F
 
-    iget v4, v0, Lcom/android/camera/AudioMapMove;->C:F
+    iget v10, v0, Lcom/android/camera/AudioMapMove;->A:F
 
-    iget-object v5, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
+    iget v12, v0, Lcom/android/camera/AudioMapMove;->C:F
 
-    move-object/from16 v0, p1
+    iget-object v13, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
 
-    move v1, v3
+    move v11, v9
 
-    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v8, p1
+
+    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     goto :goto_2
 
     :cond_3
-    iget v11, v0, Lcom/android/camera/AudioMapMove;->A:F
+    iget v10, v0, Lcom/android/camera/AudioMapMove;->A:F
 
-    iget v13, v0, Lcom/android/camera/AudioMapMove;->C:F
+    iget v12, v0, Lcom/android/camera/AudioMapMove;->C:F
 
-    iget-object v14, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
+    iget-object v13, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
 
-    move-object/from16 v9, p1
+    move v11, v1
 
-    move v10, v12
+    move-object/from16 v8, p1
 
-    invoke-virtual/range {v9 .. v14}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    move v9, v1
+
+    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     :goto_2
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
 
-    goto/16 :goto_6
+    return-void
 
     :cond_4
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    new-instance v9, Landroid/graphics/LinearGradient;
+    new-instance v1, Landroid/graphics/LinearGradient;
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->n:F
 
     iget v3, v0, Lcom/android/camera/AudioMapMove;->o:F
 
-    iget v1, v0, Lcom/android/camera/AudioMapMove;->p:F
+    iget v4, v0, Lcom/android/camera/AudioMapMove;->p:F
 
-    add-float v4, v2, v1
+    add-float/2addr v4, v2
 
-    iget v1, v0, Lcom/android/camera/AudioMapMove;->q:F
+    iget v5, v0, Lcom/android/camera/AudioMapMove;->q:F
 
-    add-float v5, v3, v1
+    add-float/2addr v5, v3
 
-    iget v1, v0, Lcom/android/camera/AudioMapMove;->w:I
+    iget v6, v0, Lcom/android/camera/AudioMapMove;->w:I
 
-    iget v6, v0, Lcom/android/camera/AudioMapMove;->u:I
+    iget v7, v0, Lcom/android/camera/AudioMapMove;->u:I
 
-    iget v7, v0, Lcom/android/camera/AudioMapMove;->s:I
+    iget v8, v0, Lcom/android/camera/AudioMapMove;->s:I
 
-    iget v8, v0, Lcom/android/camera/AudioMapMove;->t:I
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->t:I
 
-    filled-new-array {v1, v6, v7, v8}, [I
+    filled-new-array {v6, v7, v8, v9}, [I
 
     move-result-object v6
 
-    sget-object v17, Landroid/graphics/Shader$TileMode;->REPEAT:Landroid/graphics/Shader$TileMode;
+    sget-object v14, Landroid/graphics/Shader$TileMode;->REPEAT:Landroid/graphics/Shader$TileMode;
 
     const/4 v7, 0x0
 
-    move-object v1, v9
-
-    move-object/from16 v8, v17
+    move-object v8, v14
 
     invoke-direct/range {v1 .. v8}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    iget-object v1, v0, Lcom/android/camera/AudioMapMove;->i:Landroid/graphics/Paint;
+    iget-object v2, v0, Lcom/android/camera/AudioMapMove;->i:Landroid/graphics/Paint;
 
-    invoke-virtual {v1, v9}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-virtual {v2, v1}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
     iget v1, v0, Lcom/android/camera/AudioMapMove;->M:F
 
@@ -941,9 +948,9 @@
     :goto_3
     iput v2, v0, Lcom/android/camera/AudioMapMove;->Q:F
 
-    iget v4, v0, Lcom/android/camera/AudioMapMove;->n:F
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->n:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
@@ -951,27 +958,27 @@
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->M:F
 
-    sub-float v5, v1, v2
+    sub-float v10, v1, v2
 
     iget v1, v0, Lcom/android/camera/AudioMapMove;->o:F
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->n:F
 
-    add-float v6, v1, v2
+    add-float v11, v1, v2
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->q:F
 
-    add-float v7, v1, v2
+    add-float v12, v1, v2
 
-    iget-object v8, v0, Lcom/android/camera/AudioMapMove;->i:Landroid/graphics/Paint;
+    iget-object v13, v0, Lcom/android/camera/AudioMapMove;->i:Landroid/graphics/Paint;
 
-    move-object/from16 v3, p1
+    move-object/from16 v8, p1
 
-    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    iget v10, v0, Lcom/android/camera/AudioMapMove;->r:F
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->r:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
@@ -979,63 +986,59 @@
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->Q:F
 
-    sub-float v11, v1, v2
+    sub-float v10, v1, v2
 
     iget v1, v0, Lcom/android/camera/AudioMapMove;->n:F
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->p:F
 
-    add-float v12, v1, v2
+    add-float v11, v1, v2
 
     iget v1, v0, Lcom/android/camera/AudioMapMove;->o:F
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->q:F
 
-    add-float v13, v1, v2
+    add-float v12, v1, v2
 
-    iget-object v14, v0, Lcom/android/camera/AudioMapMove;->i:Landroid/graphics/Paint;
+    iget-object v13, v0, Lcom/android/camera/AudioMapMove;->i:Landroid/graphics/Paint;
 
-    move-object/from16 v9, p1
+    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual/range {v9 .. v14}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    new-instance v7, Landroid/graphics/LinearGradient;
 
-    new-instance v1, Landroid/graphics/LinearGradient;
+    iget v8, v0, Lcom/android/camera/AudioMapMove;->n:F
 
-    iget v11, v0, Lcom/android/camera/AudioMapMove;->n:F
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->o:F
 
-    iget v12, v0, Lcom/android/camera/AudioMapMove;->o:F
+    iget v1, v0, Lcom/android/camera/AudioMapMove;->p:F
 
-    iget v2, v0, Lcom/android/camera/AudioMapMove;->p:F
+    add-float v10, v8, v1
 
-    add-float v13, v11, v2
+    iget v1, v0, Lcom/android/camera/AudioMapMove;->q:F
 
-    iget v2, v0, Lcom/android/camera/AudioMapMove;->q:F
+    add-float v11, v9, v1
 
-    add-float v14, v12, v2
+    iget v1, v0, Lcom/android/camera/AudioMapMove;->w:I
 
-    iget v2, v0, Lcom/android/camera/AudioMapMove;->w:I
+    iget v2, v0, Lcom/android/camera/AudioMapMove;->u:I
 
-    iget v3, v0, Lcom/android/camera/AudioMapMove;->u:I
+    iget v3, v0, Lcom/android/camera/AudioMapMove;->s:I
 
-    iget v4, v0, Lcom/android/camera/AudioMapMove;->s:I
+    iget v4, v0, Lcom/android/camera/AudioMapMove;->t:I
 
-    iget v5, v0, Lcom/android/camera/AudioMapMove;->t:I
+    filled-new-array {v1, v2, v3, v4}, [I
 
-    filled-new-array {v2, v3, v4, v5}, [I
+    move-result-object v12
 
-    move-result-object v15
+    const/4 v13, 0x0
 
-    const/16 v16, 0x0
+    invoke-direct/range {v7 .. v14}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    move-object v10, v1
+    iget-object v1, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
 
-    invoke-direct/range {v10 .. v17}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
+    invoke-virtual {v1, v7}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
-    iget-object v2, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
-
-    invoke-virtual {v2, v1}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
-
-    iget v1, v0, Lcom/android/camera/AudioMapMove;->d0:F
+    iget v1, v0, Lcom/android/camera/AudioMapMove;->c0:F
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->M:F
 
@@ -1043,11 +1046,11 @@
 
     if-gtz v1, :cond_7
 
-    iput v2, v0, Lcom/android/camera/AudioMapMove;->f0:F
+    iput v2, v0, Lcom/android/camera/AudioMapMove;->e0:F
 
-    iget v4, v0, Lcom/android/camera/AudioMapMove;->n:F
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->n:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
@@ -1055,15 +1058,15 @@
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->M:F
 
-    sub-float v5, v1, v2
+    sub-float v10, v1, v2
 
     iget v1, v0, Lcom/android/camera/AudioMapMove;->o:F
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->n:F
 
-    add-float v6, v1, v2
+    add-float v11, v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
@@ -1071,53 +1074,53 @@
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->M:F
 
-    sub-float v7, v1, v2
+    sub-float v12, v1, v2
 
-    iget-object v8, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
+    iget-object v13, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
 
-    move-object/from16 v3, p1
+    move-object/from16 v8, p1
 
-    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     goto :goto_4
 
     :cond_7
-    iget v10, v0, Lcom/android/camera/AudioMapMove;->n:F
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->n:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
     int-to-float v1, v1
 
-    iget v2, v0, Lcom/android/camera/AudioMapMove;->d0:F
+    iget v2, v0, Lcom/android/camera/AudioMapMove;->c0:F
 
-    sub-float v11, v1, v2
+    sub-float v10, v1, v2
 
     iget v1, v0, Lcom/android/camera/AudioMapMove;->o:F
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->n:F
 
-    add-float v12, v1, v2
+    add-float v11, v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
     int-to-float v1, v1
 
-    iget v2, v0, Lcom/android/camera/AudioMapMove;->d0:F
+    iget v2, v0, Lcom/android/camera/AudioMapMove;->c0:F
 
-    sub-float v13, v1, v2
+    sub-float v12, v1, v2
 
-    iget-object v14, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
+    iget-object v13, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
 
-    move-object/from16 v9, p1
+    move-object/from16 v8, p1
 
-    invoke-virtual/range {v9 .. v14}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     :goto_4
-    iget v1, v0, Lcom/android/camera/AudioMapMove;->e0:F
+    iget v1, v0, Lcom/android/camera/AudioMapMove;->d0:F
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->Q:F
 
@@ -1125,11 +1128,11 @@
 
     if-gtz v1, :cond_8
 
-    iput v2, v0, Lcom/android/camera/AudioMapMove;->g0:F
+    iput v2, v0, Lcom/android/camera/AudioMapMove;->f0:F
 
-    iget v4, v0, Lcom/android/camera/AudioMapMove;->r:F
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->r:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
@@ -1137,15 +1140,15 @@
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->Q:F
 
-    sub-float v5, v1, v2
+    sub-float v10, v1, v2
 
     iget v1, v0, Lcom/android/camera/AudioMapMove;->n:F
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->p:F
 
-    add-float v6, v1, v2
+    add-float v11, v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
@@ -1153,55 +1156,54 @@
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->Q:F
 
-    sub-float v7, v1, v2
+    sub-float v12, v1, v2
 
-    iget-object v8, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
+    iget-object v13, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
 
-    move-object/from16 v3, p1
+    move-object/from16 v8, p1
 
-    invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     goto :goto_5
 
     :cond_8
-    iget v10, v0, Lcom/android/camera/AudioMapMove;->r:F
+    iget v9, v0, Lcom/android/camera/AudioMapMove;->r:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
     int-to-float v1, v1
 
-    iget v2, v0, Lcom/android/camera/AudioMapMove;->e0:F
+    iget v2, v0, Lcom/android/camera/AudioMapMove;->d0:F
 
-    sub-float v11, v1, v2
+    sub-float v10, v1, v2
 
     iget v1, v0, Lcom/android/camera/AudioMapMove;->n:F
 
     iget v2, v0, Lcom/android/camera/AudioMapMove;->p:F
 
-    add-float v12, v1, v2
+    add-float v11, v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v1
 
     int-to-float v1, v1
 
-    iget v2, v0, Lcom/android/camera/AudioMapMove;->e0:F
+    iget v2, v0, Lcom/android/camera/AudioMapMove;->d0:F
 
-    sub-float v13, v1, v2
+    sub-float v12, v1, v2
 
-    iget-object v14, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
+    iget-object v13, v0, Lcom/android/camera/AudioMapMove;->j:Landroid/graphics/Paint;
 
-    move-object/from16 v9, p1
+    move-object/from16 v8, p1
 
-    invoke-virtual/range {v9 .. v14}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v8 .. v13}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     :goto_5
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
 
-    :goto_6
     return-void
 .end method
 
@@ -1261,11 +1263,11 @@
 
     iput v1, p0, Lcom/android/camera/AudioMapMove;->l:F
 
-    iget-object v1, p0, Lcom/android/camera/AudioMapMove;->o0:Lcom/android/camera/AudioMapMove$a;
+    iget-object v1, p0, Lcom/android/camera/AudioMapMove;->n0:Lcom/android/camera/AudioMapMove$a;
 
     if-eqz v1, :cond_3
 
-    iget-boolean v3, p0, Lcom/android/camera/AudioMapMove;->n0:Z
+    iget-boolean v3, p0, Lcom/android/camera/AudioMapMove;->m0:Z
 
     if-eqz v3, :cond_1
 
@@ -1280,7 +1282,7 @@
     goto :goto_1
 
     :cond_2
-    iget-object v0, p0, Lcom/android/camera/AudioMapMove;->o0:Lcom/android/camera/AudioMapMove$a;
+    iget-object v0, p0, Lcom/android/camera/AudioMapMove;->n0:Lcom/android/camera/AudioMapMove$a;
 
     if-eqz v0, :cond_3
 
@@ -1299,7 +1301,7 @@
 
     iput v1, p0, Lcom/android/camera/AudioMapMove;->l:F
 
-    iget-object p0, p0, Lcom/android/camera/AudioMapMove;->o0:Lcom/android/camera/AudioMapMove$a;
+    iget-object p0, p0, Lcom/android/camera/AudioMapMove;->n0:Lcom/android/camera/AudioMapMove$a;
 
     if-eqz p0, :cond_5
 
@@ -1312,7 +1314,7 @@
 .method public setIsHorizontal(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lcom/android/camera/AudioMapMove;->n0:Z
+    iput-boolean p1, p0, Lcom/android/camera/AudioMapMove;->m0:Z
 
     return-void
 .end method
@@ -1330,7 +1332,7 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-object p1, p0, Lcom/android/camera/AudioMapMove;->o0:Lcom/android/camera/AudioMapMove$a;
+    iput-object p1, p0, Lcom/android/camera/AudioMapMove;->n0:Lcom/android/camera/AudioMapMove$a;
 
     return-void
 .end method

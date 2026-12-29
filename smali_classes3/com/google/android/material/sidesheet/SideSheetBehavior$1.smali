@@ -241,7 +241,7 @@
 
     if-ne p0, p1, :cond_1
 
-    move v0, v1
+    return v1
 
     :cond_1
     return v0

@@ -251,7 +251,7 @@
 
     invoke-virtual {p0, p2, p3}, Lcom/faceunity/pta_helper/texture/TextureReader;->releaseReadBuffer(J)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Ljava/lang/System;->nanoTime()J
@@ -293,7 +293,6 @@
 
     iput-wide v0, p0, Lcom/faceunity/pta_helper/encode/helper/AbsEncoderHelper;->lastEncodeTime:J
 
-    :goto_0
     return-void
 .end method
 
@@ -516,13 +515,13 @@
 
     sget-object v0, Lcom/faceunity/pta_helper/encode/helper/AbsEncoderHelper;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "startRecord : resultPath = "
+    const-string v1, "startRecord : resultPath = "
 
     const-string v2, ", width = "
 
     const-string v3, ",height = "
 
-    invoke-static {v1, p1, v2, p2, v3}, LA/N;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, p1, v2, p2, v3}, LB2/m;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -578,7 +577,7 @@
     .line 1
     sget-object v0, Lcom/faceunity/pta_helper/encode/helper/AbsEncoderHelper;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "staskEnd : task end"
+    const-string v1, "staskEnd : task end"
 
     invoke-static {v0, v1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
@@ -681,7 +680,7 @@
     :goto_1
     sget-object p0, Lcom/faceunity/pta_helper/encode/helper/AbsEncoderHelper;->TAG:Ljava/lang/String;
 
-    const-string/jumbo p1, "staskEnd : sequenceFrame or encoderPartner is null"
+    const-string p1, "staskEnd : sequenceFrame or encoderPartner is null"
 
     invoke-static {p0, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
@@ -692,7 +691,7 @@
     :goto_2
     sget-object p0, Lcom/faceunity/pta_helper/encode/helper/AbsEncoderHelper;->TAG:Ljava/lang/String;
 
-    const-string/jumbo p1, "staskEnd : encoderPartnerDeque is empty"
+    const-string p1, "staskEnd : encoderPartnerDeque is empty"
 
     invoke-static {p0, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 

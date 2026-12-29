@@ -72,14 +72,13 @@
 
     if-nez v4, :cond_0
 
-    goto :goto_0
+    return-wide v2
 
     :cond_0
     iget-wide v2, p0, Lcom/google/android/exoplayer2/video/FixedFrameRateEstimator$Matcher;->matchingFrameDurationSumNs:J
 
     div-long/2addr v2, v0
 
-    :goto_0
     return-wide v2
 .end method
 
@@ -139,12 +138,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

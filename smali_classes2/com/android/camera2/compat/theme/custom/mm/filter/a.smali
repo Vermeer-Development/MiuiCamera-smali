@@ -3,22 +3,26 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Predicate;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic b:I
+
+.field public final synthetic c:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(Ljava/lang/Object;II)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->a:I
+    iput p3, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->a:I
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->b:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->c:Ljava/lang/Object;
+
+    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->b:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -27,60 +31,58 @@
 
 
 # virtual methods
-.method public final test(Ljava/lang/Object;)Z
-    .locals 1
+.method public final accept(Ljava/lang/Object;)V
+    .locals 2
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->b:Ljava/lang/Object;
+    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->a:I
 
-    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->a:I
+    packed-switch v0, :pswitch_data_0
 
-    packed-switch p0, :pswitch_data_0
+    check-cast p1, LX3/A0;
 
-    check-cast p1, Lcom/android/camera/litegallery/GalleryContainerManager$a;
+    sget v0, Lgb/h;->pref_document_mode:I
 
-    check-cast v0, Lcom/android/camera/litegallery/GalleryContainerManager;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->c:Ljava/lang/Object;
 
-    iget-object p0, v0, Lcom/android/camera/litegallery/GalleryContainerManager;->a:Ljava/util/LinkedList;
+    check-cast v1, Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentIDCard;
 
-    invoke-virtual {p0}, Ljava/util/LinkedList;->size()I
+    invoke-virtual {v1, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
-    move-result p0
+    move-result-object v0
 
-    if-nez p0, :cond_0
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->b:I
 
-    const/4 p0, 0x1
+    invoke-interface {p1, p0, v0}, LX3/A0;->b6(ILjava/lang/String;)V
 
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
+    return-void
 
     :pswitch_0
-    check-cast p1, Ljava/lang/String;
+    check-cast p1, LX3/L;
 
-    sget-object p0, Lcom/xiaomi/utils/OpenGl3dUtils;->a:[Ljava/lang/String;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->c:Ljava/lang/Object;
 
-    check-cast v0, Ljava/lang/String;
+    check-cast v0, Lf2/d;
 
-    invoke-virtual {p1, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+    iget v0, v0, Lf2/d;->f:I
 
-    move-result p0
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->b:I
 
-    return p0
+    invoke-interface {p1, p0, v0}, LX3/L;->f8(II)V
+
+    return-void
 
     :pswitch_1
-    check-cast v0, Lcom/android/camera/data/data/d;
+    check-cast p1, LX3/n;
 
-    check-cast p1, Lcom/xiaomi/camera/cloudfilter/entity/FilterData;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->c:Ljava/lang/Object;
 
-    invoke-static {v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->sh(Lcom/android/camera/data/data/d;Lcom/xiaomi/camera/cloudfilter/entity/FilterData;)Z
+    check-cast v0, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;
 
-    move-result p0
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/filter/a;->b:I
 
-    return p0
+    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;->fh(Lcom/android/camera2/compat/theme/custom/mm/filter/BaseFilterFragment;ILX3/n;)V
+
+    return-void
 
     nop
 

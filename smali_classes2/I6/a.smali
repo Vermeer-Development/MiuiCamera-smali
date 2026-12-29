@@ -1,18 +1,41 @@
-.class public interface abstract annotation LI6/a;
-.super Ljava/lang/Object;
+.class public final LI6/a;
+.super LC5/a;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/lang/annotation/Annotation;
 
 
 # annotations
-.annotation runtime Ljava/lang/annotation/Retention;
-    value = .enum Ljava/lang/annotation/RetentionPolicy;->RUNTIME:Ljava/lang/annotation/RetentionPolicy;
+.annotation build Landroid/annotation/TargetApi;
+    value = 0x10
 .end annotation
 
-.annotation runtime Ljava/lang/annotation/Target;
-    value = {
-        .enum Ljava/lang/annotation/ElementType;->ANNOTATION_TYPE:Ljava/lang/annotation/ElementType;
-    }
-.end annotation
+
+# instance fields
+.field public final c:Landroid/view/Choreographer;
+
+.field public final d:LI6/a$a;
+
+.field public e:Z
+
+.field public f:J
+
+
+# direct methods
+.method public constructor <init>(Landroid/view/Choreographer;)V
+    .locals 2
+
+    const/4 v0, 0x3
+
+    const/4 v1, 0x0
+
+    invoke-direct {p0, v0, v1}, LC5/a;-><init>(IZ)V
+
+    iput-object p1, p0, LI6/a;->c:Landroid/view/Choreographer;
+
+    new-instance p1, LI6/a$a;
+
+    invoke-direct {p1, p0}, LI6/a$a;-><init>(LI6/a;)V
+
+    iput-object p1, p0, LI6/a;->d:LI6/a$a;
+
+    return-void
+.end method

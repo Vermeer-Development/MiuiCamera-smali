@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final a:LEh/a;
+.field public final a:LIh/a;
 
 .field public b:Z
 
@@ -25,15 +25,15 @@
 
     invoke-direct {p0, p1, p2}, Landroidx/constraintlayout/widget/ConstraintLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    new-instance v0, LEh/a;
+    new-instance v0, LIh/a;
 
-    invoke-direct {v0, p1, p2}, LEh/a;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-direct {v0, p1, p2}, LIh/a;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    iput-object v0, p0, Lmiuix/internal/widget/DialogParentPanel;->a:LEh/a;
+    iput-object v0, p0, Lmiuix/internal/widget/DialogParentPanel;->a:LIh/a;
 
     const/4 p0, 0x1
 
-    iput-boolean p0, v0, LEh/a;->d:Z
+    iput-boolean p0, v0, LIh/a;->d:Z
 
     return-void
 .end method
@@ -74,9 +74,9 @@
 
     invoke-super {p0, p1}, Landroid/view/View;->onConfigurationChanged(Landroid/content/res/Configuration;)V
 
-    iget-object p1, p0, Lmiuix/internal/widget/DialogParentPanel;->a:LEh/a;
+    iget-object p1, p0, Lmiuix/internal/widget/DialogParentPanel;->a:LIh/a;
 
-    invoke-virtual {p1}, LEh/a;->b()V
+    invoke-virtual {p1}, LIh/a;->b()V
 
     iget-object p1, p0, Lmiuix/internal/widget/DialogParentPanel;->f:Landroid/view/View;
 
@@ -132,7 +132,7 @@
 
     iput v6, v1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->endToEnd:I
 
-    sget v4, LCh/a$h;->topPanel:I
+    sget v4, LGh/a$h;->topPanel:I
 
     iput v4, v1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->topToBottom:I
 
@@ -146,7 +146,7 @@
 
     iput v5, v2, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->startToStart:I
 
-    sget v4, LCh/a$h;->contentPanel:I
+    sget v4, LGh/a$h;->contentPanel:I
 
     iput v4, v2, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->topToBottom:I
 
@@ -213,7 +213,7 @@
 
     iput v5, v2, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->endToEnd:I
 
-    sget v4, LCh/a$h;->buttonPanel:I
+    sget v4, LGh/a$h;->buttonPanel:I
 
     iput v4, v2, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->bottomToTop:I
 
@@ -227,7 +227,7 @@
 
     iput v6, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->topToTop:I
 
-    sget v3, LCh/a$h;->customPanel:I
+    sget v3, LGh/a$h;->customPanel:I
 
     iput v3, p1, Landroidx/constraintlayout/widget/ConstraintLayout$LayoutParams;->topToBottom:I
 
@@ -258,7 +258,7 @@
 
     invoke-super {p0}, Landroid/view/View;->onFinishInflate()V
 
-    sget v0, LCh/a$h;->buttonPanel:I
+    sget v0, LGh/a$h;->buttonPanel:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -266,7 +266,7 @@
 
     iput-object v0, p0, Lmiuix/internal/widget/DialogParentPanel;->f:Landroid/view/View;
 
-    sget v0, LCh/a$h;->topPanel:I
+    sget v0, LGh/a$h;->topPanel:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -274,7 +274,7 @@
 
     iput-object v0, p0, Lmiuix/internal/widget/DialogParentPanel;->c:Landroid/view/View;
 
-    sget v0, LCh/a$h;->contentPanel:I
+    sget v0, LGh/a$h;->contentPanel:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -282,7 +282,7 @@
 
     iput-object v0, p0, Lmiuix/internal/widget/DialogParentPanel;->d:Landroid/view/View;
 
-    sget v0, LCh/a$h;->customPanel:I
+    sget v0, LGh/a$h;->customPanel:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -290,7 +290,7 @@
 
     iput-object v0, p0, Lmiuix/internal/widget/DialogParentPanel;->e:Landroid/view/View;
 
-    sget v0, LCh/a$h;->buttonGroup:I
+    sget v0, LGh/a$h;->buttonGroup:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -304,58 +304,54 @@
 .end method
 
 .method public final onMeasure(II)V
-    .locals 8
+    .locals 7
 
-    iget-object v7, p0, Lmiuix/internal/widget/DialogParentPanel;->a:LEh/a;
+    iget-object v0, p0, Lmiuix/internal/widget/DialogParentPanel;->a:LIh/a;
 
-    iget-object v3, v7, LEh/a;->h:Landroid/util/TypedValue;
+    iget-object v3, v0, LIh/a;->h:Landroid/util/TypedValue;
 
-    iget-object v4, v7, LEh/a;->f:Landroid/util/TypedValue;
+    iget-object v4, v0, LIh/a;->f:Landroid/util/TypedValue;
 
-    iget-object v5, v7, LEh/a;->k:Landroid/util/TypedValue;
+    iget-object v5, v0, LIh/a;->k:Landroid/util/TypedValue;
 
-    iget-object v6, v7, LEh/a;->l:Landroid/util/TypedValue;
+    iget-object v6, v0, LIh/a;->l:Landroid/util/TypedValue;
 
     const/4 v2, 0x0
 
-    move-object v0, v7
-
     move v1, p2
 
-    invoke-virtual/range {v0 .. v6}, LEh/a;->a(IZLandroid/util/TypedValue;Landroid/util/TypedValue;Landroid/util/TypedValue;Landroid/util/TypedValue;)I
+    invoke-virtual/range {v0 .. v6}, LIh/a;->a(IZLandroid/util/TypedValue;Landroid/util/TypedValue;Landroid/util/TypedValue;Landroid/util/TypedValue;)I
 
     move-result p2
 
-    iget-boolean v0, p0, Lmiuix/internal/widget/DialogParentPanel;->b:Z
+    iget-boolean v1, p0, Lmiuix/internal/widget/DialogParentPanel;->b:Z
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
     invoke-static {p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
     move-result p2
 
-    const/high16 v0, 0x40000000    # 2.0f
+    const/high16 v1, 0x40000000    # 2.0f
 
-    invoke-static {p2, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-static {p2, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
     move-result p2
 
     :cond_0
-    iget-object v3, v7, LEh/a;->e:Landroid/util/TypedValue;
+    iget-object v3, v0, LIh/a;->e:Landroid/util/TypedValue;
 
-    iget-object v4, v7, LEh/a;->g:Landroid/util/TypedValue;
+    iget-object v4, v0, LIh/a;->g:Landroid/util/TypedValue;
 
-    iget-object v5, v7, LEh/a;->i:Landroid/util/TypedValue;
+    iget-object v5, v0, LIh/a;->i:Landroid/util/TypedValue;
 
-    iget-object v6, v7, LEh/a;->j:Landroid/util/TypedValue;
+    iget-object v6, v0, LIh/a;->j:Landroid/util/TypedValue;
 
     const/4 v2, 0x1
 
-    move-object v0, v7
-
     move v1, p1
 
-    invoke-virtual/range {v0 .. v6}, LEh/a;->a(IZLandroid/util/TypedValue;Landroid/util/TypedValue;Landroid/util/TypedValue;Landroid/util/TypedValue;)I
+    invoke-virtual/range {v0 .. v6}, LIh/a;->a(IZLandroid/util/TypedValue;Landroid/util/TypedValue;Landroid/util/TypedValue;Landroid/util/TypedValue;)I
 
     move-result p1
 

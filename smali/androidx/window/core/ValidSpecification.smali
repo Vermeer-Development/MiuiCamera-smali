@@ -37,7 +37,7 @@
         "",
         "condition",
         "require",
-        "(Ljava/lang/String;Lzf/l;)Landroidx/window/core/SpecificationComputer;",
+        "(Ljava/lang/String;LCf/l;)Landroidx/window/core/SpecificationComputer;",
         "compute",
         "()Ljava/lang/Object;",
         "Ljava/lang/Object;",
@@ -173,13 +173,13 @@
     return-object p0
 .end method
 
-.method public require(Ljava/lang/String;Lzf/l;)Landroidx/window/core/SpecificationComputer;
+.method public require(Ljava/lang/String;LCf/l;)Landroidx/window/core/SpecificationComputer;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TT;",
             "Ljava/lang/Boolean;",
             ">;)",
@@ -198,7 +198,7 @@
 
     iget-object v0, p0, Landroidx/window/core/ValidSpecification;->value:Ljava/lang/Object;
 
-    invoke-interface {p2, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p2
 
@@ -210,10 +210,10 @@
 
     if-eqz p2, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    new-instance p2, Landroidx/window/core/FailedSpecification;
+    new-instance v0, Landroidx/window/core/FailedSpecification;
 
     iget-object v1, p0, Landroidx/window/core/ValidSpecification;->value:Ljava/lang/Object;
 
@@ -223,14 +223,9 @@
 
     iget-object v5, p0, Landroidx/window/core/ValidSpecification;->verificationMode:Landroidx/window/core/SpecificationComputer$VerificationMode;
 
-    move-object v0, p2
-
     move-object v3, p1
 
     invoke-direct/range {v0 .. v5}, Landroidx/window/core/FailedSpecification;-><init>(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;Landroidx/window/core/Logger;Landroidx/window/core/SpecificationComputer$VerificationMode;)V
 
-    move-object p0, p2
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method

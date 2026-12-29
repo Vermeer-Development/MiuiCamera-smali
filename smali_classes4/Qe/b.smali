@@ -1,259 +1,196 @@
-.class public LQe/b;
+.class public final LQe/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:Z
+# static fields
+.field public static final a:Ljava/lang/String;
 
-.field public final b:[I
+.field public static final b:Landroidx/collection/ArrayMap;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroidx/collection/ArrayMap<",
+            "Ljava/lang/String;",
+            "Landroid/graphics/Typeface;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public final c:[I
-
-.field public final d:Landroid/util/Size;
+.field public static final c:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>()V
+.method static constructor <clinit>()V
     .locals 2
 
-    .line 25
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "ro.miui.ui.font.mi_font_path"
 
-    const/4 v0, 0x1
+    const-string v1, "system/fonts/MiSansVF.ttf"
 
-    .line 26
-    new-array v1, v0, [I
+    invoke-static {v0, v1}, Lkc/f;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    iput-object v1, p0, LQe/b;->b:[I
+    move-result-object v0
 
-    .line 27
-    new-array v0, v0, [I
+    sput-object v0, LQe/b;->a:Ljava/lang/String;
 
-    iput-object v0, p0, LQe/b;->c:[I
+    new-instance v0, Landroidx/collection/ArrayMap;
 
-    const/4 v0, 0x0
+    invoke-direct {v0}, Landroidx/collection/ArrayMap;-><init>()V
 
-    .line 28
-    iput-object v0, p0, LQe/b;->d:Landroid/util/Size;
+    sput-object v0, LQe/b;->b:Landroidx/collection/ArrayMap;
+
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LQe/b;->c:Ljava/lang/Object;
 
     return-void
 .end method
 
-.method public constructor <init>(II)V
-    .locals 6
+.method public static a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/graphics/Typeface;
+    .locals 1
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "fontPath"
 
-    const/4 v0, 0x1
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 2
-    new-array v1, v0, [I
+    invoke-static {p0, p1, p2, p3}, LQe/b;->b(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/graphics/Typeface;
 
-    iput-object v1, p0, LQe/b;->b:[I
+    move-result-object p0
 
-    .line 3
-    new-array v2, v0, [I
+    return-object p0
+.end method
 
-    iput-object v2, p0, LQe/b;->c:[I
+.method public static b(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/graphics/Typeface;
+    .locals 4
 
-    .line 4
-    iput-boolean v0, p0, LQe/b;->a:Z
+    const-string v0, "fontPath"
 
-    .line 5
-    new-instance v0, Landroid/util/Size;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {v0, p1, p2}, Landroid/util/Size;-><init>(II)V
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    iput-object v0, p0, LQe/b;->d:Landroid/util/Size;
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    .line 6
-    invoke-static {p1, p2, v2, v1}, LUe/i;->c(II[I[I)Z
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result p0
+    const-string v1, "-"
 
-    if-nez p0, :cond_0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 7
-    invoke-static {p1, p2, v2, v1}, LUe/i;->c(II[I[I)Z
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 8
+    const-string v1, "--1-false-0"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "sb.toString()"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    sget-object v1, LQe/b;->c:Ljava/lang/Object;
+
+    monitor-enter v1
+
+    :try_start_0
+    sget-object v2, LQe/b;->b:Landroidx/collection/ArrayMap;
+
+    invoke-virtual {v2, v0}, Landroidx/collection/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/graphics/Typeface;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    if-eqz v3, :cond_0
+
+    monitor-exit v1
+
+    return-object v3
+
     :cond_0
-    sget-object p0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+    :try_start_1
+    new-instance v3, Landroid/graphics/Typeface$Builder;
 
+    invoke-direct {v3, p1}, Landroid/graphics/Typeface$Builder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, p2}, Landroid/graphics/Typeface$Builder;->setFontVariationSettings(Ljava/lang/String;)Landroid/graphics/Typeface$Builder;
+
+    move-result-object p1
+
+    const/4 p2, 0x0
+
+    invoke-virtual {p1, p2}, Landroid/graphics/Typeface$Builder;->setItalic(Z)Landroid/graphics/Typeface$Builder;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p2}, Landroid/graphics/Typeface$Builder;->setTtcIndex(I)Landroid/graphics/Typeface$Builder;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/graphics/Typeface$Builder;->build()Landroid/graphics/Typeface;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_1
+
+    invoke-interface {v2, v0, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    monitor-exit v1
+
+    return-object p1
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_0
+
+    :cond_1
+    :try_start_2
+    invoke-static {p3, p0}, Landroid/graphics/Typeface;->create(Ljava/lang/String;I)Landroid/graphics/Typeface;
+
+    move-result-object p0
+
+    const-string p1, "create(family, style)"
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    monitor-exit v1
+
+    return-object p0
+
+    :goto_0
+    monitor-exit v1
+
+    throw p0
+.end method
+
+.method public static synthetic c(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/graphics/Typeface;
+    .locals 0
+
+    and-int/lit8 p0, p0, 0x2
+
+    if-eqz p0, :cond_0
+
+    const/4 p2, 0x0
+
+    :cond_0
     const/4 p0, 0x0
 
-    aget v0, v2, p0
-
-    .line 9
-    aget p0, v1, p0
-
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/lang/Thread;->getId()J
-
-    move-result-wide v1
-
-    .line 10
-    const-string v3, "New FrameBuffer: fbo="
-
-    const-string v4, " tex="
-
-    const-string v5, " "
-
-    .line 11
-    invoke-static {v0, p0, v3, v4, v5}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, p1, p2, p3}, LQe/b;->b(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/graphics/Typeface;
 
     move-result-object p0
 
-    .line 12
-    const-string v0, "*"
-
-    const-string v3, " tid="
-
-    .line 13
-    invoke-static {p0, p1, v0, p2, v3}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
-
-    .line 14
-    invoke-virtual {p0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    const-string p1, "FrameBuffer"
-
-    invoke-static {p1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->v(Ljava/lang/String;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public a()I
-    .locals 1
-
-    iget-object p0, p0, LQe/b;->c:[I
-
-    const/4 v0, 0x0
-
-    aget p0, p0, v0
-
-    return p0
-.end method
-
-.method public b()I
-    .locals 0
-
-    iget-object p0, p0, LQe/b;->d:Landroid/util/Size;
-
-    invoke-virtual {p0}, Landroid/util/Size;->getHeight()I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public c()I
-    .locals 1
-
-    iget-object p0, p0, LQe/b;->b:[I
-
-    const/4 v0, 0x0
-
-    aget p0, p0, v0
-
-    return p0
-.end method
-
-.method public d()I
-    .locals 0
-
-    iget-object p0, p0, LQe/b;->d:Landroid/util/Size;
-
-    invoke-virtual {p0}, Landroid/util/Size;->getWidth()I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public e()V
-    .locals 10
-
-    iget-boolean v0, p0, LQe/b;->a:Z
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
-
-    iget-object v0, p0, LQe/b;->c:[I
-
-    const/4 v1, 0x0
-
-    aget v2, v0, v1
-
-    iget-object v3, p0, LQe/b;->b:[I
-
-    aget v1, v3, v1
-
-    invoke-virtual {p0}, LQe/b;->d()I
-
-    move-result v4
-
-    invoke-virtual {p0}, LQe/b;->b()I
-
-    move-result p0
-
-    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
-
-    move-result-object v5
-
-    invoke-virtual {v5}, Ljava/lang/Thread;->getId()J
-
-    move-result-wide v5
-
-    const-string v7, "Release FrameBuffer: fbo="
-
-    const-string v8, " tex="
-
-    const-string v9, " "
-
-    invoke-static {v2, v1, v7, v8, v9}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    const-string v2, "*"
-
-    const-string v7, " tid="
-
-    invoke-static {v1, v4, v2, p0, v7}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
-
-    invoke-virtual {v1, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    const-string v1, "FrameBuffer"
-
-    invoke-static {v1, p0}, Lcom/xiaomi/renderengine/log/LogRE;->v(Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-static {v0, v1}, Lcom/xiaomi/gl/MIGL;->glDeleteFramebuffers([ILjava/lang/String;)V
-
-    invoke-static {v3, v1}, Lcom/xiaomi/gl/MIGL;->glDeleteTextures([ILjava/lang/String;)V
-
-    filled-new-array {v0, v3}, [[I
-
-    move-result-object p0
-
-    invoke-static {p0}, Lcom/xiaomi/gl/MIGLUtil;->resetArray([[I)V
-
-    return-void
+    return-object p0
 .end method

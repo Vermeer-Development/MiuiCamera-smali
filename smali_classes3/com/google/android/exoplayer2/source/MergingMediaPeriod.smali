@@ -749,13 +749,13 @@
     :goto_0
     array-length v7, v1
 
-    const/4 v8, 0x0
-
     if-ge v6, v7, :cond_4
 
     aget-object v7, v2, v6
 
     if-nez v7, :cond_0
+
+    const/4 v8, 0x0
 
     goto :goto_1
 
@@ -858,71 +858,73 @@
 
     array-length v9, v1
 
-    new-array v9, v9, [Lcom/google/android/exoplayer2/source/SampleStream;
+    new-array v13, v9, [Lcom/google/android/exoplayer2/source/SampleStream;
 
-    array-length v10, v1
+    array-length v9, v1
 
-    new-array v15, v10, [Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;
+    new-array v11, v9, [Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;
 
-    new-instance v14, Ljava/util/ArrayList;
+    new-instance v9, Ljava/util/ArrayList;
 
     iget-object v10, v0, Lcom/google/android/exoplayer2/source/MergingMediaPeriod;->periods:[Lcom/google/android/exoplayer2/source/MediaPeriod;
 
     array-length v10, v10
 
-    invoke-direct {v14, v10}, Ljava/util/ArrayList;-><init>(I)V
+    invoke-direct {v9, v10}, Ljava/util/ArrayList;-><init>(I)V
 
-    move-wide/from16 v17, p5
-
-    const/4 v13, 0x0
-
-    :goto_5
-    iget-object v10, v0, Lcom/google/android/exoplayer2/source/MergingMediaPeriod;->periods:[Lcom/google/android/exoplayer2/source/MediaPeriod;
-
-    array-length v10, v10
-
-    if-ge v13, v10, :cond_f
+    move-wide/from16 v15, p5
 
     const/4 v10, 0x0
 
+    :goto_5
+    iget-object v12, v0, Lcom/google/android/exoplayer2/source/MergingMediaPeriod;->periods:[Lcom/google/android/exoplayer2/source/MediaPeriod;
+
+    array-length v12, v12
+
+    if-ge v10, v12, :cond_f
+
+    const/4 v12, 0x0
+
     :goto_6
-    array-length v11, v1
+    array-length v14, v1
 
-    if-ge v10, v11, :cond_7
+    if-ge v12, v14, :cond_7
 
-    aget v11, v3, v10
+    aget v14, v3, v12
 
-    if-ne v11, v13, :cond_5
+    if-ne v14, v10, :cond_5
 
-    aget-object v11, v2, v10
+    aget-object v14, v2, v12
 
     goto :goto_7
 
     :cond_5
-    move-object v11, v8
+    const/4 v14, 0x0
 
     :goto_7
-    aput-object v11, v9, v10
+    aput-object v14, v13, v12
 
-    aget v11, v4, v10
+    aget v14, v4, v12
 
-    if-ne v11, v13, :cond_6
+    if-ne v14, v10, :cond_6
 
-    aget-object v11, v1, v10
+    aget-object v14, v1, v12
 
-    invoke-static {v11}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v14}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v11
+    move-result-object v14
 
-    check-cast v11, Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;
+    check-cast v14, Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;
 
-    invoke-interface {v11}, Lcom/google/android/exoplayer2/trackselection/TrackSelection;->getTrackGroup()Lcom/google/android/exoplayer2/source/TrackGroup;
+    const/16 v17, 0x0
 
-    move-result-object v12
+    invoke-interface {v14}, Lcom/google/android/exoplayer2/trackselection/TrackSelection;->getTrackGroup()Lcom/google/android/exoplayer2/source/TrackGroup;
+
+    move-result-object v8
 
     iget-object v5, v0, Lcom/google/android/exoplayer2/source/MergingMediaPeriod;->childTrackGroupByMergedTrackGroup:Ljava/util/HashMap;
 
-    invoke-virtual {v5, v12}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v5, v8}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -934,85 +936,81 @@
 
     check-cast v5, Lcom/google/android/exoplayer2/source/TrackGroup;
 
-    new-instance v12, Lcom/google/android/exoplayer2/source/MergingMediaPeriod$ForwardingTrackSelection;
+    new-instance v8, Lcom/google/android/exoplayer2/source/MergingMediaPeriod$ForwardingTrackSelection;
 
-    invoke-direct {v12, v11, v5}, Lcom/google/android/exoplayer2/source/MergingMediaPeriod$ForwardingTrackSelection;-><init>(Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;Lcom/google/android/exoplayer2/source/TrackGroup;)V
+    invoke-direct {v8, v14, v5}, Lcom/google/android/exoplayer2/source/MergingMediaPeriod$ForwardingTrackSelection;-><init>(Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;Lcom/google/android/exoplayer2/source/TrackGroup;)V
 
-    aput-object v12, v15, v10
+    aput-object v8, v11, v12
 
     goto :goto_8
 
     :cond_6
-    aput-object v8, v15, v10
+    const/16 v17, 0x0
+
+    aput-object v17, v11, v12
 
     :goto_8
-    add-int/lit8 v10, v10, 0x1
+    add-int/lit8 v12, v12, 0x1
 
     goto :goto_6
 
     :cond_7
+    const/16 v17, 0x0
+
     iget-object v5, v0, Lcom/google/android/exoplayer2/source/MergingMediaPeriod;->periods:[Lcom/google/android/exoplayer2/source/MediaPeriod;
 
-    aget-object v10, v5, v13
+    aget-object v5, v5, v10
 
-    move-object v11, v15
+    move v12, v10
+
+    move-object v10, v5
+
+    move v5, v12
 
     move-object/from16 v12, p2
 
-    move v5, v13
-
-    move-object v13, v9
-
-    move-object v8, v14
-
     move-object/from16 v14, p4
-
-    move-object/from16 v19, v15
-
-    move-wide/from16 v15, v17
 
     invoke-interface/range {v10 .. v16}, Lcom/google/android/exoplayer2/source/MediaPeriod;->selectTracks([Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;[Z[Lcom/google/android/exoplayer2/source/SampleStream;[ZJ)J
 
-    move-result-wide v10
+    move-result-wide v18
 
     if-nez v5, :cond_8
 
-    move-wide/from16 v17, v10
+    move-wide/from16 v15, v18
 
     goto :goto_9
 
     :cond_8
-    cmp-long v10, v10, v17
+    cmp-long v8, v18, v15
 
-    if-nez v10, :cond_e
+    if-nez v8, :cond_e
 
     :goto_9
-    const/4 v10, 0x0
+    const/4 v8, 0x0
 
-    const/4 v11, 0x0
+    const/4 v10, 0x0
 
     :goto_a
     array-length v12, v1
 
-    if-ge v10, v12, :cond_c
+    if-ge v8, v12, :cond_c
 
-    aget v12, v4, v10
-
-    const/4 v13, 0x1
+    aget v12, v4, v8
 
     if-ne v12, v5, :cond_9
 
-    aget-object v11, v9, v10
+    aget-object v10, v13, v8
 
-    invoke-static {v11}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v10}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v11
+    move-result-object v10
 
-    check-cast v11, Lcom/google/android/exoplayer2/source/SampleStream;
+    check-cast v10, Lcom/google/android/exoplayer2/source/SampleStream;
 
-    aget-object v12, v9, v10
+    aget-object v12, v13, v8
 
-    aput-object v12, v7, v10
+    aput-object v12, v7, v8
 
     iget-object v12, v0, Lcom/google/android/exoplayer2/source/MergingMediaPeriod;->streamPeriodIndices:Ljava/util/IdentityHashMap;
 
@@ -1020,52 +1018,48 @@
 
     move-result-object v14
 
-    invoke-virtual {v12, v11, v14}, Ljava/util/IdentityHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v12, v10, v14}, Ljava/util/IdentityHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move v11, v13
+    const/4 v10, 0x1
 
     goto :goto_c
 
     :cond_9
-    aget v12, v3, v10
+    aget v12, v3, v8
 
     if-ne v12, v5, :cond_b
 
-    aget-object v12, v9, v10
+    aget-object v12, v13, v8
 
     if-nez v12, :cond_a
+
+    const/4 v14, 0x1
 
     goto :goto_b
 
     :cond_a
-    const/4 v13, 0x0
+    const/4 v14, 0x0
 
     :goto_b
-    invoke-static {v13}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
+    invoke-static {v14}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
     :cond_b
     :goto_c
-    add-int/lit8 v10, v10, 0x1
+    add-int/lit8 v8, v8, 0x1
 
     goto :goto_a
 
     :cond_c
-    if-eqz v11, :cond_d
+    if-eqz v10, :cond_d
 
-    iget-object v10, v0, Lcom/google/android/exoplayer2/source/MergingMediaPeriod;->periods:[Lcom/google/android/exoplayer2/source/MediaPeriod;
+    iget-object v8, v0, Lcom/google/android/exoplayer2/source/MergingMediaPeriod;->periods:[Lcom/google/android/exoplayer2/source/MediaPeriod;
 
-    aget-object v10, v10, v5
+    aget-object v8, v8, v5
 
-    invoke-virtual {v8, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v9, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_d
-    add-int/lit8 v13, v5, 0x1
-
-    move-object v14, v8
-
-    move-object/from16 v15, v19
-
-    const/4 v8, 0x0
+    add-int/lit8 v10, v5, 0x1
 
     goto/16 :goto_5
 
@@ -1079,15 +1073,13 @@
     throw v0
 
     :cond_f
-    move-object v8, v14
-
     const/4 v1, 0x0
 
     invoke-static {v7, v1, v2, v1, v6}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     new-array v1, v1, [Lcom/google/android/exoplayer2/source/MediaPeriod;
 
-    invoke-virtual {v8, v1}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {v9, v1}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
     move-result-object v1
 
@@ -1103,5 +1095,5 @@
 
     iput-object v1, v0, Lcom/google/android/exoplayer2/source/MergingMediaPeriod;->compositeSequenceableLoader:Lcom/google/android/exoplayer2/source/SequenceableLoader;
 
-    return-wide v17
+    return-wide v15
 .end method

@@ -93,9 +93,9 @@
 
     move-object v2, p1
 
-    move-object v3, p3
-
     move-object v4, p2
+
+    move-object v3, p3
 
     move v6, p4
 
@@ -272,13 +272,12 @@
 
     invoke-direct {p0, v2, p3, v3}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtendableMessage;->mergeMessageSetExtensionFromBytes(Landroidx/datastore/preferences/protobuf/ByteString;Landroidx/datastore/preferences/protobuf/ExtensionRegistryLite;Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;)V
 
-    goto :goto_2
+    return-void
 
     :cond_5
     invoke-virtual {p0, v0, v2}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;->mergeLengthDelimitedField(ILandroidx/datastore/preferences/protobuf/ByteString;)V
 
     :cond_6
-    :goto_2
     return-void
 .end method
 

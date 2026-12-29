@@ -2,66 +2,39 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;
+
+
+# instance fields
+.field public final synthetic a:Landroidx/core/view/WindowInsetsControllerCompat$Impl30;
+
+.field public final synthetic b:Landroidx/core/view/WindowInsetsControllerCompat$OnControllableInsetsChangedListener;
+
 
 # direct methods
-.method public static bridge synthetic a(Landroid/app/ApplicationExitInfo;)I
+.method public synthetic constructor <init>(Landroidx/core/view/WindowInsetsControllerCompat$Impl30;Landroidx/core/view/WindowInsetsControllerCompat$OnControllableInsetsChangedListener;)V
     .locals 0
 
-    invoke-virtual {p0}, Landroid/app/ApplicationExitInfo;->getPid()I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result p0
+    iput-object p1, p0, Landroidx/core/view/A;->a:Landroidx/core/view/WindowInsetsControllerCompat$Impl30;
 
-    return p0
+    iput-object p2, p0, Landroidx/core/view/A;->b:Landroidx/core/view/WindowInsetsControllerCompat$OnControllableInsetsChangedListener;
+
+    return-void
 .end method
 
-.method public static bridge synthetic b(Landroid/widget/TextView;)I
-    .locals 0
 
-    invoke-virtual {p0}, Landroid/widget/TextView;->getTextSizeUnit()I
+# virtual methods
+.method public final onControllableInsetsChanged(Landroid/view/WindowInsetsController;I)V
+    .locals 1
 
-    move-result p0
+    iget-object v0, p0, Landroidx/core/view/A;->a:Landroidx/core/view/WindowInsetsControllerCompat$Impl30;
 
-    return p0
-.end method
+    iget-object p0, p0, Landroidx/core/view/A;->b:Landroidx/core/view/WindowInsetsControllerCompat$OnControllableInsetsChangedListener;
 
-.method public static bridge synthetic c(Landroid/view/WindowInsetsAnimation;)J
-    .locals 2
-
-    invoke-virtual {p0}, Landroid/view/WindowInsetsAnimation;->getDurationMillis()J
-
-    move-result-wide v0
-
-    return-wide v0
-.end method
-
-.method public static bridge synthetic d(Landroid/view/WindowInsetsAnimationController;)Landroid/graphics/Insets;
-    .locals 0
-
-    invoke-interface {p0}, Landroid/view/WindowInsetsAnimationController;->getHiddenStateInsets()Landroid/graphics/Insets;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static bridge synthetic e()Ljava/io/FileDescriptor;
-    .locals 2
-
-    const-string/jumbo v0, "temp.arsc"
-
-    const/4 v1, 0x0
-
-    invoke-static {v0, v1}, Landroid/system/Os;->memfd_create(Ljava/lang/String;I)Ljava/io/FileDescriptor;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public static bridge synthetic f(Landroid/view/WindowInsetsController;IJLandroid/view/animation/Interpolator;Landroid/os/CancellationSignal;Landroid/view/WindowInsetsAnimationControlListener;)V
-    .locals 0
-
-    invoke-interface/range {p0 .. p6}, Landroid/view/WindowInsetsController;->controlWindowInsetsAnimation(IJLandroid/view/animation/Interpolator;Landroid/os/CancellationSignal;Landroid/view/WindowInsetsAnimationControlListener;)V
+    invoke-static {v0, p0, p1, p2}, Landroidx/core/view/WindowInsetsControllerCompat$Impl30;->a(Landroidx/core/view/WindowInsetsControllerCompat$Impl30;Landroidx/core/view/WindowInsetsControllerCompat$OnControllableInsetsChangedListener;Landroid/view/WindowInsetsController;I)V
 
     return-void
 .end method

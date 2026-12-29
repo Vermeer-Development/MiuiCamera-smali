@@ -266,7 +266,7 @@
 
     const/16 v7, 0x8
 
-    invoke-static {v5, v7, v2, v4}, LA/y3;->b(IIII)I
+    invoke-static {v5, v7, v2, v4}, LC/s2;->c(IIII)I
 
     move-result v7
 
@@ -318,7 +318,7 @@
 
     const/16 v7, 0xc
 
-    invoke-static {v5, v7, v2, v4}, LA/y3;->b(IIII)I
+    invoke-static {v5, v7, v2, v4}, LC/s2;->c(IIII)I
 
     move-result v7
 
@@ -457,7 +457,7 @@
 
     const/4 v8, 0x2
 
-    invoke-static {v1, v7, v8, v3}, LA/y3;->b(IIII)I
+    invoke-static {v1, v7, v8, v3}, LC/s2;->c(IIII)I
 
     move-result v7
 

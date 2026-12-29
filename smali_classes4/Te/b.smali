@@ -1,57 +1,103 @@
-.class public final LTe/b;
-.super Ljava/lang/Object;
+.class public final enum LTe/b;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
 
 # annotations
-.annotation system Ldalvik/annotation/MemberClasses;
+.annotation system Ldalvik/annotation/Signature;
     value = {
-        LTe/b$a;
+        "Ljava/lang/Enum<",
+        "LTe/b;",
+        ">;"
     }
 .end annotation
 
 
-# instance fields
-.field public a:I
+# static fields
+.field public static final enum a:LTe/b;
 
-.field public b:I
+.field public static final enum b:LTe/b;
 
-.field public c:Z
+.field public static final enum c:LTe/b;
 
-.field public d:Z
+.field public static final synthetic d:[LTe/b;
 
-.field public e:Z
 
-.field public f:Z
+# direct methods
+.method static constructor <clinit>()V
+    .locals 5
 
-.field public g:Z
+    new-instance v0, LTe/b;
 
-.field public h:Z
+    const-string v1, "MIRROR_TYPE_DEFAULT"
 
-.field public i:Z
+    const/4 v2, 0x0
 
-.field public j:Z
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-.field public k:LUe/a;
+    sput-object v0, LTe/b;->a:LTe/b;
 
-.field public l:LUe/a;
+    new-instance v1, LTe/b;
 
-.field public m:[F
+    const-string v2, "MIRROR_TYPE_X"
 
-.field public n:I
+    const/4 v3, 0x1
 
-.field public o:Ljava/util/ArrayList;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-.field public p:Ljava/util/ArrayList;
+    sput-object v1, LTe/b;->b:LTe/b;
 
-.field public q:Z
+    new-instance v2, LTe/b;
 
-.field public r:Z
+    const-string v3, "MIRROR_TYPE_Y"
 
-.field public s:I
+    const/4 v4, 0x2
 
-.field public t:I
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-.field public u:LTe/c;
+    sput-object v2, LTe/b;->c:LTe/b;
 
-.field public v:LTe/c;
+    filled-new-array {v0, v1, v2}, [LTe/b;
+
+    move-result-object v0
+
+    sput-object v0, LTe/b;->d:[LTe/b;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public static valueOf(Ljava/lang/String;)LTe/b;
+    .locals 1
+
+    const-class v0, LTe/b;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, LTe/b;
+
+    return-object p0
+.end method
+
+.method public static values()[LTe/b;
+    .locals 1
+
+    sget-object v0, LTe/b;->d:[LTe/b;
+
+    invoke-virtual {v0}, [LTe/b;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [LTe/b;
+
+    return-object v0
+.end method

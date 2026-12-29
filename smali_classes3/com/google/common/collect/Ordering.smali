@@ -70,6 +70,9 @@
 
 .method public static arbitrary()Lcom/google/common/collect/Ordering;
     .locals 1
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -223,7 +226,7 @@
     .line 2
     check-cast p0, Lcom/google/common/collect/Ordering;
 
-    goto :goto_0
+    return-object p0
 
     .line 3
     :cond_0
@@ -231,10 +234,7 @@
 
     invoke-direct {v0, p0}, Lcom/google/common/collect/ComparatorOrdering;-><init>(Ljava/util/Comparator;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public static natural()Lcom/google/common/collect/Ordering;
@@ -313,9 +313,6 @@
         .annotation runtime Lcom/google/common/collect/ParametricNullness;
         .end annotation
     .end param
-    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;TT;)I"
@@ -706,9 +703,7 @@
     .line 22
     :cond_3
     :goto_0
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 .end method
@@ -786,13 +781,10 @@
 
     if-ltz p0, :cond_0
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
-    move-object p1, p2
-
-    :goto_0
-    return-object p1
+    return-object p2
 .end method
 
 .method public varargs max(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
@@ -942,13 +934,10 @@
 
     if-gtz p0, :cond_0
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
-    move-object p1, p2
-
-    :goto_0
-    return-object p1
+    return-object p2
 .end method
 
 .method public varargs min(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;

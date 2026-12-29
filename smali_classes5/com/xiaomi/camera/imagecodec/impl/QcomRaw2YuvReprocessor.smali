@@ -473,7 +473,7 @@
 .end method
 
 .method private createCaptureSessionIfNeed(Lcom/xiaomi/camera/imagecodec/ReprocessData;)Z
-    .locals 16
+    .locals 17
     .param p1    # Lcom/xiaomi/camera/imagecodec/ReprocessData;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -876,9 +876,9 @@
     :goto_8
     monitor-exit v3
 
-    const/4 v0, 0x1
+    const/16 v16, 0x1
 
-    return v0
+    return v16
 
     :goto_9
     monitor-exit v3
@@ -996,17 +996,17 @@
 
     const-string v8, "@"
 
-    invoke-static {v0, v1, v6, v7, v8}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v6, v7, v8}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
     const-string v1, "] output["
 
-    invoke-static {v0, v2, v1, v3, v7}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {v0, v2, v1, v3, v7}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     const-string v1, "]"
 
-    invoke-static {v0, v4, v8, v5, v1}, LA3/h2;->h(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v4, v8, v5, v1}, LC/S1;->f(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1093,7 +1093,9 @@
     goto :goto_0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_3
 
@@ -1579,7 +1581,7 @@
     :try_end_0
     .catch Landroid/hardware/camera2/CameraAccessException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -1588,7 +1590,6 @@
 
     invoke-static {v1, p1, p0}, Lcom/xiaomi/engine/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -1926,7 +1927,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_1
     monitor-exit v0
@@ -1967,7 +1968,7 @@
     :catchall_1
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_2
     iget-object v0, p0, Lcom/xiaomi/camera/imagecodec/impl/QcomRaw2YuvReprocessor;->mReprocessHandler:Landroid/os/Handler;
@@ -2003,7 +2004,7 @@
 
     invoke-static {p0, v0}, Lcom/xiaomi/engine/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_0
+    return-void
 
     :cond_4
     const-string v0, "QcomRaw2YuvReprocessor"
@@ -2018,10 +2019,9 @@
 
     invoke-virtual {p0, v1, v2, v3}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
-    :goto_0
     return-void
 
-    :goto_1
+    :goto_0
     :try_start_2
     monitor-exit v1
     :try_end_2
@@ -2029,7 +2029,7 @@
 
     throw p0
 
-    :goto_2
+    :goto_1
     :try_start_3
     monitor-exit v0
     :try_end_3

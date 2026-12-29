@@ -29,7 +29,7 @@
         "Landroidx/annotation/experimental/UseExperimental;",
         "",
         "",
-        "LGf/d;",
+        "LJf/d;",
         "markerClass",
         "<init>",
         "(Lkotlin/Array;)V",

@@ -89,7 +89,7 @@
 .end method
 
 .method public schedulePeriodically(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Lio/reactivex/disposables/Disposable;
-    .locals 17
+    .locals 14
     .param p1    # Ljava/lang/Runnable;
         .annotation build Lio/reactivex/annotations/NonNull;
         .end annotation
@@ -101,70 +101,58 @@
     .annotation build Lio/reactivex/annotations/NonNull;
     .end annotation
 
-    move-object/from16 v10, p0
+    move-wide/from16 v0, p2
 
-    move-wide/from16 v11, p2
+    move-object/from16 v2, p6
 
-    move-object/from16 v13, p6
+    new-instance v3, Lio/reactivex/internal/disposables/SequentialDisposable;
 
-    new-instance v14, Lio/reactivex/internal/disposables/SequentialDisposable;
+    invoke-direct {v3}, Lio/reactivex/internal/disposables/SequentialDisposable;-><init>()V
 
-    invoke-direct {v14}, Lio/reactivex/internal/disposables/SequentialDisposable;-><init>()V
+    new-instance v11, Lio/reactivex/internal/disposables/SequentialDisposable;
 
-    new-instance v15, Lio/reactivex/internal/disposables/SequentialDisposable;
+    invoke-direct {v11, v3}, Lio/reactivex/internal/disposables/SequentialDisposable;-><init>(Lio/reactivex/disposables/Disposable;)V
 
-    invoke-direct {v15, v14}, Lio/reactivex/internal/disposables/SequentialDisposable;-><init>(Lio/reactivex/disposables/Disposable;)V
+    invoke-static {p1}, Lio/reactivex/plugins/RxJavaPlugins;->onSchedule(Ljava/lang/Runnable;)Ljava/lang/Runnable;
 
-    invoke-static/range {p1 .. p1}, Lio/reactivex/plugins/RxJavaPlugins;->onSchedule(Ljava/lang/Runnable;)Ljava/lang/Runnable;
+    move-result-object v8
 
-    move-result-object v4
+    move-wide/from16 v4, p4
 
-    move-wide/from16 v0, p4
+    invoke-virtual {v2, v4, v5}, Ljava/util/concurrent/TimeUnit;->toNanos(J)J
 
-    invoke-virtual {v13, v0, v1}, Ljava/util/concurrent/TimeUnit;->toNanos(J)J
+    move-result-wide v12
 
-    move-result-wide v8
+    sget-object p1, Ljava/util/concurrent/TimeUnit;->NANOSECONDS:Ljava/util/concurrent/TimeUnit;
 
-    sget-object v0, Ljava/util/concurrent/TimeUnit;->NANOSECONDS:Ljava/util/concurrent/TimeUnit;
+    invoke-virtual {p0, p1}, Lio/reactivex/Scheduler$Worker;->now(Ljava/util/concurrent/TimeUnit;)J
 
-    invoke-virtual {v10, v0}, Lio/reactivex/Scheduler$Worker;->now(Ljava/util/concurrent/TimeUnit;)J
+    move-result-wide v9
 
-    move-result-wide v5
+    invoke-virtual {v2, v0, v1}, Ljava/util/concurrent/TimeUnit;->toNanos(J)J
 
-    invoke-virtual {v13, v11, v12}, Ljava/util/concurrent/TimeUnit;->toNanos(J)J
+    move-result-wide v4
 
-    move-result-wide v0
+    add-long v6, v4, v9
 
-    add-long v2, v0, v5
+    new-instance v4, Lio/reactivex/Scheduler$Worker$PeriodicTask;
 
-    new-instance v7, Lio/reactivex/Scheduler$Worker$PeriodicTask;
+    move-object v5, p0
 
-    move-object v0, v7
+    invoke-direct/range {v4 .. v13}, Lio/reactivex/Scheduler$Worker$PeriodicTask;-><init>(Lio/reactivex/Scheduler$Worker;JLjava/lang/Runnable;JLio/reactivex/internal/disposables/SequentialDisposable;J)V
 
-    move-object/from16 v1, p0
+    invoke-virtual {p0, v4, v0, v1, v2}, Lio/reactivex/Scheduler$Worker;->schedule(Ljava/lang/Runnable;JLjava/util/concurrent/TimeUnit;)Lio/reactivex/disposables/Disposable;
 
-    move-object/from16 v16, v14
+    move-result-object p0
 
-    move-object v14, v7
+    sget-object p1, Lio/reactivex/internal/disposables/EmptyDisposable;->INSTANCE:Lio/reactivex/internal/disposables/EmptyDisposable;
 
-    move-object v7, v15
+    if-ne p0, p1, :cond_0
 
-    invoke-direct/range {v0 .. v9}, Lio/reactivex/Scheduler$Worker$PeriodicTask;-><init>(Lio/reactivex/Scheduler$Worker;JLjava/lang/Runnable;JLio/reactivex/internal/disposables/SequentialDisposable;J)V
-
-    invoke-virtual {v10, v14, v11, v12, v13}, Lio/reactivex/Scheduler$Worker;->schedule(Ljava/lang/Runnable;JLjava/util/concurrent/TimeUnit;)Lio/reactivex/disposables/Disposable;
-
-    move-result-object v0
-
-    sget-object v1, Lio/reactivex/internal/disposables/EmptyDisposable;->INSTANCE:Lio/reactivex/internal/disposables/EmptyDisposable;
-
-    if-ne v0, v1, :cond_0
-
-    return-object v0
+    return-object p0
 
     :cond_0
-    move-object/from16 v1, v16
+    invoke-virtual {v3, p0}, Lio/reactivex/internal/disposables/SequentialDisposable;->replace(Lio/reactivex/disposables/Disposable;)Z
 
-    invoke-virtual {v1, v0}, Lio/reactivex/internal/disposables/SequentialDisposable;->replace(Lio/reactivex/disposables/Disposable;)Z
-
-    return-object v15
+    return-object v11
 .end method

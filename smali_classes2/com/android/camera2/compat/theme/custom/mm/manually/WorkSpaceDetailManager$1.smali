@@ -42,15 +42,14 @@
 
     const/4 p0, 0x2
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p1, 0x6
 
     add-int/lit8 p0, p0, -0x3
 
-    div-int p0, p1, p0
+    div-int/2addr p1, p0
 
-    :goto_0
-    return p0
+    return p1
 .end method

@@ -38,7 +38,7 @@
 
     iget-object p0, p0, Lcom/android/camera/ui/V6EffectCropView$a;->a:Lcom/android/camera/ui/V6EffectCropView;
 
-    iget-object p1, p0, Lcom/android/camera/ui/V6EffectCropView;->m0:Landroid/animation/ObjectAnimator;
+    iget-object p1, p0, Lcom/android/camera/ui/V6EffectCropView;->l0:Landroid/animation/ObjectAnimator;
 
     invoke-virtual {p1}, Landroid/animation/ObjectAnimator;->isRunning()Z
 
@@ -48,7 +48,7 @@
 
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/V6EffectCropView;->k0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/V6EffectCropView;->j0:Z
 
     :cond_0
     return-void

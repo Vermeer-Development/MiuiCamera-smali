@@ -69,7 +69,7 @@
 
     invoke-virtual {v0, p0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lnet/majorkernelpanic/streaming/Session$9;->this$0:Lnet/majorkernelpanic/streaming/Session;
@@ -78,6 +78,5 @@
 
     invoke-static {p0, v0, v1}, Lnet/majorkernelpanic/streaming/Session;->d(Lnet/majorkernelpanic/streaming/Session;J)V
 
-    :goto_0
     return-void
 .end method

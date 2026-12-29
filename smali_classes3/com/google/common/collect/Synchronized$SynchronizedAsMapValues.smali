@@ -32,10 +32,6 @@
 # direct methods
 .method public constructor <init>(Ljava/util/Collection;Ljava/lang/Object;)V
     .locals 1
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",

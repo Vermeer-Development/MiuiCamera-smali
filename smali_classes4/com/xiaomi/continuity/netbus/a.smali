@@ -23,7 +23,7 @@
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;)V
-    .locals 7
+    .locals 6
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -33,7 +33,7 @@
 
     invoke-direct {v2}, Landroid/content/Intent;-><init>()V
 
-    sget-boolean v0, Lyc/t;->a:Z
+    sget-boolean v0, LAc/e0;->a:Z
 
     const-string v0, "com.xiaomi.mi_connect_service"
 
@@ -41,27 +41,27 @@
 
     invoke-virtual {v2, v0, v1}, Landroid/content/Intent;->setClassName(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 
-    new-instance v6, Lcom/xiaomi/continuity/netbus/d;
+    new-instance v0, Lcom/xiaomi/continuity/netbus/d;
 
-    new-instance v4, LA/O;
+    new-instance v4, LAc/u;
 
-    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x0
 
-    new-instance v5, Lyc/g;
+    invoke-direct {v4, v1}, LAc/u;-><init>(I)V
+
+    new-instance v5, LAc/v;
 
     invoke-direct {v5}, Ljava/lang/Object;-><init>()V
 
     const-string v3, "NetBusDeviceManager"
 
-    move-object v0, v6
-
     move-object v1, p1
 
-    invoke-direct/range {v0 .. v5}, Lcom/xiaomi/continuity/netbus/d;-><init>(Landroid/content/Context;Landroid/content/Intent;Ljava/lang/String;Lcom/xiaomi/continuity/netbus/d$b;Lyc/f;)V
+    invoke-direct/range {v0 .. v5}, Lcom/xiaomi/continuity/netbus/d;-><init>(Landroid/content/Context;Landroid/content/Intent;Ljava/lang/String;Lcom/xiaomi/continuity/netbus/d$b;LAc/t;)V
 
-    iput-object v6, p0, Lcom/xiaomi/continuity/netbus/a;->a:Lcom/xiaomi/continuity/netbus/d;
+    iput-object v0, p0, Lcom/xiaomi/continuity/netbus/a;->a:Lcom/xiaomi/continuity/netbus/d;
 
-    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+    invoke-virtual {v1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
     move-result-object p1
 
@@ -118,18 +118,20 @@
 
 
 # virtual methods
-.method public final a(ILjava/lang/String;)Lyc/c;
+.method public final a(ILjava/lang/String;)LAc/c;
     .locals 4
 
     invoke-static {p2}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v0, Lyc/c;
+    new-instance v0, LAc/c;
 
-    invoke-direct {v0}, Lyc/c;-><init>()V
+    invoke-direct {v0}, LAc/c;-><init>()V
 
-    new-instance v1, LA/A2;
+    new-instance v1, LC/g2;
 
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x0
+
+    invoke-direct {v1, v2}, LC/g2;-><init>(I)V
 
     new-instance v2, Ljava/lang/Throwable;
 
@@ -149,15 +151,15 @@
 
     new-instance v3, Lcom/xiaomi/continuity/netbus/DeviceManager$1;
 
-    invoke-direct {v3, v2, v0, v1}, Lcom/xiaomi/continuity/netbus/DeviceManager$1;-><init>(Ljava/lang/String;Lyc/c;LA/A2;)V
+    invoke-direct {v3, v2, v0, v1}, Lcom/xiaomi/continuity/netbus/DeviceManager$1;-><init>(Ljava/lang/String;LAc/c;LC/g2;)V
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/A;
+    new-instance v1, LAc/w;
 
-    invoke-direct {v1, p0, p2, p1, v3}, Lcom/google/android/exoplayer2/analytics/A;-><init>(Lcom/xiaomi/continuity/netbus/a;Ljava/lang/String;ILandroid/os/ResultReceiver;)V
+    invoke-direct {v1, p0, p2, p1, v3}, LAc/w;-><init>(Lcom/xiaomi/continuity/netbus/a;Ljava/lang/String;ILandroid/os/ResultReceiver;)V
 
-    new-instance p1, LL2/h;
+    new-instance p1, LAc/x;
 
-    invoke-direct {p1, v0}, LL2/h;-><init>(Ljava/lang/Object;)V
+    invoke-direct {p1, v0}, LAc/x;-><init>(Ljava/lang/Object;)V
 
     iget-object p0, p0, Lcom/xiaomi/continuity/netbus/a;->a:Lcom/xiaomi/continuity/netbus/d;
 

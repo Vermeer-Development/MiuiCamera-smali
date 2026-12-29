@@ -43,7 +43,7 @@
         "<init>",
         "(Landroidx/window/embedding/EmbeddingInterfaceCompat$EmbeddingCallbackInterface;Landroidx/window/embedding/EmbeddingAdapter;)V",
         "splitInfoList",
-        "Lkf/A;",
+        "Lnf/x;",
         "accept",
         "(Ljava/util/List;)V",
         "Landroidx/window/embedding/EmbeddingInterfaceCompat$EmbeddingCallbackInterface;",

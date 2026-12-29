@@ -40,7 +40,7 @@
 
     if-eqz p2, :cond_0
 
-    sget-object v3, LA/H3;->BlurBackgroundView:[I
+    sget-object v3, LC/g3;->BlurBackgroundView:[I
 
     invoke-virtual {p1, p2, v3}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -69,37 +69,35 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setClipToOutline(Z)V
 
-    new-instance p2, Lcom/android/camera/ui/d;
+    new-instance p2, Lcom/android/camera/ui/c;
 
-    invoke-direct {p2, p0}, Lcom/android/camera/ui/d;-><init>(Lcom/android/camera/ui/BlurBackgroundView;)V
+    invoke-direct {p2, p0}, Lcom/android/camera/ui/c;-><init>(Lcom/android/camera/ui/BlurBackgroundView;)V
 
     invoke-virtual {p0, p2}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
 
-    new-instance p2, Lmiuix/view/i;
+    new-instance v0, Lmiuix/view/i;
 
-    new-instance v5, Lcom/android/camera/ui/e;
+    new-instance v5, Lcom/android/camera/ui/d;
 
-    invoke-direct {v5, p0}, Lcom/android/camera/ui/e;-><init>(Lcom/android/camera/ui/BlurBackgroundView;)V
+    invoke-direct {v5, p0}, Lcom/android/camera/ui/d;-><init>(Lcom/android/camera/ui/BlurBackgroundView;)V
 
     const/4 v3, 0x1
 
     const/4 v4, 0x1
 
-    move-object v0, p2
+    move-object v2, p0
 
     move-object v1, p1
 
-    move-object v2, p0
-
     invoke-direct/range {v0 .. v5}, Lmiuix/view/i;-><init>(Landroid/content/Context;Landroid/view/View;ZZLmiuix/view/i$a;)V
 
-    iput-object p2, p0, Lcom/android/camera/ui/BlurBackgroundView;->j:Lmiuix/view/i;
+    iput-object v0, v2, Lcom/android/camera/ui/BlurBackgroundView;->j:Lmiuix/view/i;
 
-    new-instance p1, Lcom/android/camera/ui/f;
+    new-instance p0, Lcom/android/camera/ui/e;
 
-    invoke-direct {p1, p0}, Lcom/android/camera/ui/f;-><init>(Lcom/android/camera/ui/BlurBackgroundView;)V
+    invoke-direct {p0, v2}, Lcom/android/camera/ui/e;-><init>(Lcom/android/camera/ui/BlurBackgroundView;)V
 
-    invoke-virtual {p0, p1}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+    invoke-virtual {v2, p0}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
     return-void
 .end method
@@ -116,7 +114,7 @@
     return-void
 .end method
 
-.method public bridge synthetic getCurrentMaterial()LWh/f;
+.method public bridge synthetic getCurrentMaterial()Lai/f;
     .locals 0
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -126,7 +124,7 @@
     return-object p0
 .end method
 
-.method public bridge synthetic getMaterial()LWh/g;
+.method public bridge synthetic getMaterial()Lai/g;
     .locals 0
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -162,12 +160,11 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/BlurBackgroundView;->k:Landroid/graphics/drawable/Drawable;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -223,7 +220,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p1, p0, v0}, LWh/i;->d(ILandroid/view/View;I)Z
+    invoke-static {p1, p0, v0}, Lai/i;->d(ILandroid/view/View;I)Z
 
     return-void
 .end method
@@ -243,11 +240,9 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v0, p0}, LWh/i;->e(ILandroid/view/View;)Z
+    invoke-static {v0, p0}, Lai/i;->e(ILandroid/view/View;)Z
 
-    sget-object v0, LWh/d;->a:Ljava/lang/Boolean;
-
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-static {}, Lai/d;->a()Z
 
     move-result v0
 
@@ -328,7 +323,7 @@
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v3}, LA/T;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v3}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -343,7 +338,7 @@
 
     const-string v4, " setPassWindowBlurEnable result: "
 
-    invoke-static {v3, v4, p1, v0}, LA/N;->e(Ljava/lang/String;Ljava/lang/String;ZZ)Ljava/lang/String;
+    invoke-static {v3, v4, p1, v0}, LC/F;->f(Ljava/lang/String;Ljava/lang/String;ZZ)Ljava/lang/String;
 
     move-result-object v0
 
@@ -358,9 +353,9 @@
     return-void
 .end method
 
-.method public bridge synthetic setMaterial(LWh/f;)V
+.method public bridge synthetic setMaterial(Lai/f;)V
     .locals 0
-    .param p1    # LWh/f;
+    .param p1    # Lai/f;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
@@ -369,9 +364,9 @@
     return-void
 .end method
 
-.method public bridge synthetic setMaterial(LWh/g;)V
+.method public bridge synthetic setMaterial(Lai/g;)V
     .locals 0
-    .param p1    # LWh/g;
+    .param p1    # Lai/g;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param

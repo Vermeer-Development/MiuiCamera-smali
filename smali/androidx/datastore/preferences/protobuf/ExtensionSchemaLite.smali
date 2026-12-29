@@ -210,21 +210,19 @@
     throw p0
 
     :pswitch_0
-    new-instance p0, Ljava/util/ArrayList;
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readEnumList(Ljava/util/List;)V
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readEnumList(Ljava/util/List;)V
 
-    iget-object p2, p3, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
+    iget-object p0, p3, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    invoke-virtual {p2}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getEnumType()Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;
+    invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getEnumType()Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;
 
     move-result-object v3
 
     move-object v0, p1
-
-    move-object v2, p0
 
     move-object v4, p6
 
@@ -237,153 +235,185 @@
     goto/16 :goto_0
 
     :pswitch_1
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readSInt64List(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readSInt64List(Ljava/util/List;)V
 
     goto/16 :goto_0
 
     :pswitch_2
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readSInt32List(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    goto :goto_0
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readSInt32List(Ljava/util/List;)V
+
+    goto/16 :goto_0
 
     :pswitch_3
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readSFixed64List(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    goto :goto_0
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readSFixed64List(Ljava/util/List;)V
+
+    goto/16 :goto_0
 
     :pswitch_4
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readSFixed32List(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readSFixed32List(Ljava/util/List;)V
 
     goto :goto_0
 
     :pswitch_5
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readUInt32List(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readUInt32List(Ljava/util/List;)V
 
     goto :goto_0
 
     :pswitch_6
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readBoolList(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readBoolList(Ljava/util/List;)V
 
     goto :goto_0
 
     :pswitch_7
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readFixed32List(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readFixed32List(Ljava/util/List;)V
 
     goto :goto_0
 
     :pswitch_8
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readFixed64List(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readFixed64List(Ljava/util/List;)V
 
     goto :goto_0
 
     :pswitch_9
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readInt32List(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readInt32List(Ljava/util/List;)V
 
     goto :goto_0
 
     :pswitch_a
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readUInt64List(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readUInt64List(Ljava/util/List;)V
 
     goto :goto_0
 
     :pswitch_b
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readInt64List(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readInt64List(Ljava/util/List;)V
 
     goto :goto_0
 
     :pswitch_c
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readFloatList(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readFloatList(Ljava/util/List;)V
 
     goto :goto_0
 
     :pswitch_d
-    new-instance p0, Ljava/util/ArrayList;
+    move-object v4, p6
 
-    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
+    new-instance v2, Ljava/util/ArrayList;
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Reader;->readDoubleList(Ljava/util/List;)V
+    invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
+
+    invoke-interface {p2, v2}, Landroidx/datastore/preferences/protobuf/Reader;->readDoubleList(Ljava/util/List;)V
 
     :goto_0
-    iget-object p1, p3, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
+    iget-object p0, p3, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    invoke-virtual {p5, p1, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
+    invoke-virtual {p5, p0, v2}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto/16 :goto_3
+    return-object p6
 
     :cond_0
+    move-object v0, p1
+
+    move-object v4, p6
+
+    move-object v5, p7
+
     invoke-virtual {p3}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->getLiteType()Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;
 
     move-result-object p0
 
-    sget-object v0, Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;->ENUM:Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;
+    sget-object p1, Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;->ENUM:Landroidx/datastore/preferences/protobuf/WireFormat$FieldType;
 
-    if-ne p0, v0, :cond_2
+    if-ne p0, p1, :cond_2
 
     invoke-interface {p2}, Landroidx/datastore/preferences/protobuf/Reader;->readInt32()I
 
     move-result p0
 
-    iget-object p2, p3, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
+    iget-object p1, p3, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    invoke-virtual {p2}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getEnumType()Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;
+    invoke-virtual {p1}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getEnumType()Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;
 
-    move-result-object p2
+    move-result-object p1
 
-    invoke-interface {p2, p0}, Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;->findValueByNumber(I)Landroidx/datastore/preferences/protobuf/Internal$EnumLite;
+    invoke-interface {p1, p0}, Landroidx/datastore/preferences/protobuf/Internal$EnumLiteMap;->findValueByNumber(I)Landroidx/datastore/preferences/protobuf/Internal$EnumLite;
 
-    move-result-object p2
+    move-result-object p1
 
-    if-nez p2, :cond_1
+    if-nez p1, :cond_1
 
-    invoke-static {p1, v1, p0, p6, p7}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->storeUnknownEnum(Ljava/lang/Object;IILjava/lang/Object;Landroidx/datastore/preferences/protobuf/UnknownFieldSchema;)Ljava/lang/Object;
+    invoke-static {v0, v1, p0, v4, v5}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->storeUnknownEnum(Ljava/lang/Object;IILjava/lang/Object;Landroidx/datastore/preferences/protobuf/UnknownFieldSchema;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -440,32 +470,32 @@
 
     move-result-object p1
 
-    move-object p7, p0
+    move-object p6, p0
 
-    check-cast p7, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+    check-cast p6, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
 
-    invoke-virtual {p7}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;->isMutable()Z
+    invoke-virtual {p6}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;->isMutable()Z
 
-    move-result p7
+    move-result p6
 
-    if-nez p7, :cond_3
+    if-nez p6, :cond_3
 
     invoke-interface {p1}, Landroidx/datastore/preferences/protobuf/Schema;->newInstance()Ljava/lang/Object;
 
-    move-result-object p7
+    move-result-object p6
 
-    invoke-interface {p1, p7, p0}, Landroidx/datastore/preferences/protobuf/Schema;->mergeFrom(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p6, p0}, Landroidx/datastore/preferences/protobuf/Schema;->mergeFrom(Ljava/lang/Object;Ljava/lang/Object;)V
 
     iget-object p0, p3, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    invoke-virtual {p5, p0, p7}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
+    invoke-virtual {p5, p0, p6}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    move-object p0, p7
+    move-object p0, p6
 
     :cond_3
     invoke-interface {p2, p0, p1, p4}, Landroidx/datastore/preferences/protobuf/Reader;->mergeMessageField(Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/Schema;Landroidx/datastore/preferences/protobuf/ExtensionRegistryLite;)V
 
-    return-object p6
+    return-object v4
 
     :cond_4
     invoke-virtual {p3}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->getMessageDefaultInstance()Landroidx/datastore/preferences/protobuf/MessageLite;
@@ -507,32 +537,32 @@
 
     move-result-object p1
 
-    move-object p7, p0
+    move-object p6, p0
 
-    check-cast p7, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
+    check-cast p6, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
 
-    invoke-virtual {p7}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;->isMutable()Z
+    invoke-virtual {p6}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;->isMutable()Z
 
-    move-result p7
+    move-result p6
 
-    if-nez p7, :cond_5
+    if-nez p6, :cond_5
 
     invoke-interface {p1}, Landroidx/datastore/preferences/protobuf/Schema;->newInstance()Ljava/lang/Object;
 
-    move-result-object p7
+    move-result-object p6
 
-    invoke-interface {p1, p7, p0}, Landroidx/datastore/preferences/protobuf/Schema;->mergeFrom(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-interface {p1, p6, p0}, Landroidx/datastore/preferences/protobuf/Schema;->mergeFrom(Ljava/lang/Object;Ljava/lang/Object;)V
 
     iget-object p0, p3, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->descriptor:Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;
 
-    invoke-virtual {p5, p0, p7}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
+    invoke-virtual {p5, p0, p6}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    move-object p0, p7
+    move-object p0, p6
 
     :cond_5
     invoke-interface {p2, p0, p1, p4}, Landroidx/datastore/preferences/protobuf/Reader;->mergeGroupField(Ljava/lang/Object;Landroidx/datastore/preferences/protobuf/Schema;Landroidx/datastore/preferences/protobuf/ExtensionRegistryLite;)V
 
-    return-object p6
+    return-object v4
 
     :cond_6
     invoke-virtual {p3}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$GeneratedExtension;->getMessageDefaultInstance()Landroidx/datastore/preferences/protobuf/MessageLite;
@@ -724,7 +754,7 @@
 
     invoke-virtual {p5, p1, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->addRepeatedField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    goto :goto_3
+    return-object v4
 
     :cond_7
     sget-object p1, Landroidx/datastore/preferences/protobuf/ExtensionSchemaLite$1;->$SwitchMap$com$google$protobuf$WireFormat$FieldType:[I
@@ -768,8 +798,7 @@
 
     invoke-virtual {p5, p1, p0}, Landroidx/datastore/preferences/protobuf/FieldSet;->setField(Landroidx/datastore/preferences/protobuf/FieldSet$FieldDescriptorLite;Ljava/lang/Object;)V
 
-    :goto_3
-    return-object p6
+    return-object v4
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -994,7 +1023,7 @@
 
     invoke-static {p0, p2, p1, v0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeMessageList(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Landroidx/datastore/preferences/protobuf/Schema;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1
     invoke-interface {p2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
@@ -1039,7 +1068,7 @@
 
     invoke-static {p0, p2, p1, v0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeGroupList(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Landroidx/datastore/preferences/protobuf/Schema;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_2
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1054,7 +1083,7 @@
 
     invoke-static {p0, p2, p1}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeStringList(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_3
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1069,7 +1098,7 @@
 
     invoke-static {p0, p2, p1}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeBytesList(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_4
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1088,7 +1117,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeInt32List(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_5
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1107,7 +1136,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeSInt64List(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_6
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1126,7 +1155,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeSInt32List(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_7
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1145,7 +1174,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeSFixed64List(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_8
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1164,7 +1193,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeSFixed32List(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_9
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1183,7 +1212,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeUInt32List(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_a
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1202,7 +1231,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeBoolList(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_b
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1221,7 +1250,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeFixed32List(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_c
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1240,7 +1269,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeFixed64List(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_d
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1259,7 +1288,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeInt32List(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_e
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1278,7 +1307,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeUInt64List(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_f
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1297,7 +1326,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeInt64List(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_10
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1316,7 +1345,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeFloatList(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_11
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1335,7 +1364,7 @@
 
     invoke-static {v0, p2, p1, p0}, Landroidx/datastore/preferences/protobuf/SchemaUtil;->writeDoubleList(ILjava/util/List;Landroidx/datastore/preferences/protobuf/Writer;Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Landroidx/datastore/preferences/protobuf/ExtensionSchemaLite$1;->$SwitchMap$com$google$protobuf$WireFormat$FieldType:[I
@@ -1352,7 +1381,9 @@
 
     packed-switch v0, :pswitch_data_1
 
-    goto/16 :goto_0
+    :cond_1
+    :goto_0
+    return-void
 
     :pswitch_12
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1381,7 +1412,7 @@
 
     invoke-interface {p1, p0, v0, p2}, Landroidx/datastore/preferences/protobuf/Writer;->writeMessage(ILjava/lang/Object;Landroidx/datastore/preferences/protobuf/Schema;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_13
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1410,7 +1441,7 @@
 
     invoke-interface {p1, p0, v0, p2}, Landroidx/datastore/preferences/protobuf/Writer;->writeGroup(ILjava/lang/Object;Landroidx/datastore/preferences/protobuf/Schema;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_14
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1425,7 +1456,7 @@
 
     invoke-interface {p1, p0, p2}, Landroidx/datastore/preferences/protobuf/Writer;->writeString(ILjava/lang/String;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_15
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1440,7 +1471,7 @@
 
     invoke-interface {p1, p0, p2}, Landroidx/datastore/preferences/protobuf/Writer;->writeBytes(ILandroidx/datastore/preferences/protobuf/ByteString;)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_16
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1459,7 +1490,7 @@
 
     invoke-interface {p1, p0, p2}, Landroidx/datastore/preferences/protobuf/Writer;->writeInt32(II)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_17
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1478,7 +1509,7 @@
 
     invoke-interface {p1, p0, v0, v1}, Landroidx/datastore/preferences/protobuf/Writer;->writeSInt64(IJ)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_18
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1497,7 +1528,7 @@
 
     invoke-interface {p1, p0, p2}, Landroidx/datastore/preferences/protobuf/Writer;->writeSInt32(II)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_19
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1516,7 +1547,7 @@
 
     invoke-interface {p1, p0, v0, v1}, Landroidx/datastore/preferences/protobuf/Writer;->writeSFixed64(IJ)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1a
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1535,7 +1566,7 @@
 
     invoke-interface {p1, p0, p2}, Landroidx/datastore/preferences/protobuf/Writer;->writeSFixed32(II)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1b
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1554,7 +1585,7 @@
 
     invoke-interface {p1, p0, p2}, Landroidx/datastore/preferences/protobuf/Writer;->writeUInt32(II)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1c
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1573,7 +1604,7 @@
 
     invoke-interface {p1, p0, p2}, Landroidx/datastore/preferences/protobuf/Writer;->writeBool(IZ)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1d
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1592,7 +1623,7 @@
 
     invoke-interface {p1, p0, p2}, Landroidx/datastore/preferences/protobuf/Writer;->writeFixed32(II)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_1e
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1611,7 +1642,7 @@
 
     invoke-interface {p1, p0, v0, v1}, Landroidx/datastore/preferences/protobuf/Writer;->writeFixed64(IJ)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_1f
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1630,7 +1661,7 @@
 
     invoke-interface {p1, p0, p2}, Landroidx/datastore/preferences/protobuf/Writer;->writeInt32(II)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_20
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1649,7 +1680,7 @@
 
     invoke-interface {p1, p0, v0, v1}, Landroidx/datastore/preferences/protobuf/Writer;->writeUInt64(IJ)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_21
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1668,7 +1699,7 @@
 
     invoke-interface {p1, p0, v0, v1}, Landroidx/datastore/preferences/protobuf/Writer;->writeInt64(IJ)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_22
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1687,7 +1718,7 @@
 
     invoke-interface {p1, p0, p2}, Landroidx/datastore/preferences/protobuf/Writer;->writeFloat(IF)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_23
     invoke-virtual {p0}, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$ExtensionDescriptor;->getNumber()I
@@ -1706,8 +1737,6 @@
 
     invoke-interface {p1, p0, v0, v1}, Landroidx/datastore/preferences/protobuf/Writer;->writeDouble(ID)V
 
-    :cond_1
-    :goto_0
     return-void
 
     :pswitch_data_0

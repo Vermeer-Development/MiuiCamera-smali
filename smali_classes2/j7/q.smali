@@ -1,171 +1,251 @@
-.class public final Lj7/q;
-.super Lj7/P;
+.class public abstract Lj7/q;
+.super Lj7/c;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lj7/P<",
-        "Ljava/net/InetSocketAddress;",
-        ">;"
-    }
-.end annotation
-
-
 # direct methods
-.method public static o(Ljava/net/InetSocketAddress;LJ6/f;)V
-    .locals 4
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+.method public constructor <init>()V
+    .locals 0
 
-    invoke-virtual {p0}, Ljava/net/InetSocketAddress;->getAddress()Ljava/net/InetAddress;
-
-    move-result-object v0
-
-    if-nez v0, :cond_0
-
-    invoke-virtual {p0}, Ljava/net/InetSocketAddress;->getHostName()Ljava/lang/String;
-
-    move-result-object v1
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {v0}, Ljava/net/InetAddress;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Ljava/lang/String;->trim()Ljava/lang/String;
-
-    move-result-object v1
-
-    :goto_0
-    const/16 v2, 0x2f
-
-    invoke-virtual {v1, v2}, Ljava/lang/String;->indexOf(I)I
-
-    move-result v2
-
-    if-ltz v2, :cond_3
-
-    if-nez v2, :cond_2
-
-    instance-of v0, v0, Ljava/net/Inet6Address;
-
-    const/4 v2, 0x1
-
-    if-eqz v0, :cond_1
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v3, "["
-
-    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v1, v2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v1, "]"
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    :goto_1
-    move-object v1, v0
-
-    goto :goto_2
-
-    :cond_1
-    invoke-virtual {v1, v2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
-
-    move-result-object v0
-
-    goto :goto_1
-
-    :cond_2
-    const/4 v0, 0x0
-
-    invoke-virtual {v1, v0, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
-    move-result-object v1
-
-    :cond_3
-    :goto_2
-    const-string v0, ":"
-
-    invoke-static {v1, v0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v0
-
-    invoke-virtual {p0}, Ljava/net/InetSocketAddress;->getPort()I
-
-    move-result p0
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {p1, p0}, LJ6/f;->P(Ljava/lang/String;)V
+    invoke-direct {p0}, Lj7/c;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final bridge synthetic f(Ljava/lang/Object;LJ6/f;LT6/C;)V
-    .locals 0
+.method public final j(Ljava/lang/Object;LL6/f;LV6/C;)V
+    .locals 4
     .annotation system Ldalvik/annotation/Throws;
         value = {
-            Ljava/io/IOException;
+            Ljava/lang/Exception;
         }
     .end annotation
 
-    check-cast p1, Ljava/net/InetSocketAddress;
+    invoke-virtual {p0, p3}, Lj7/q;->m(LV6/C;)Ljava/lang/Object;
 
-    invoke-static {p1, p2}, Lj7/q;->o(Ljava/net/InetSocketAddress;LJ6/f;)V
+    move-result-object v0
+
+    if-nez v0, :cond_1
+
+    iget-object p0, p0, Lj7/c;->l:LV6/n;
+
+    if-eqz p0, :cond_0
+
+    const/4 p1, 0x0
+
+    invoke-virtual {p0, p1, p2, p3}, LV6/n;->f(Ljava/lang/Object;LL6/f;LV6/C;)V
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p2}, LL6/f;->p()V
+
+    return-void
+
+    :cond_1
+    iget-object v1, p0, Lj7/c;->k:LV6/n;
+
+    if-nez v1, :cond_3
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lj7/c;->n:Lk7/l;
+
+    invoke-virtual {v2, v1}, Lk7/l;->c(Ljava/lang/Class;)LV6/n;
+
+    move-result-object v3
+
+    if-nez v3, :cond_2
+
+    invoke-virtual {p0, v2, v1, p3}, Lj7/c;->c(Lk7/l;Ljava/lang/Class;LV6/C;)LV6/n;
+
+    move-result-object v1
+
+    goto :goto_0
+
+    :cond_2
+    move-object v1, v3
+
+    :cond_3
+    :goto_0
+    iget-object v2, p0, Lj7/c;->p:Ljava/lang/Object;
+
+    if-eqz v2, :cond_5
+
+    sget-object v3, LK6/r$a;->d:LK6/r$a;
+
+    if-ne v3, v2, :cond_4
+
+    invoke-virtual {v1, p3, v0}, LV6/n;->d(LV6/C;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_5
+
+    invoke-virtual {p0, p2, p3}, Lj7/c;->l(LL6/f;LV6/C;)V
+
+    return-void
+
+    :cond_4
+    invoke-virtual {v2, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_5
+
+    invoke-virtual {p0, p2, p3}, Lj7/c;->l(LL6/f;LV6/C;)V
+
+    return-void
+
+    :cond_5
+    if-ne v0, p1, :cond_6
+
+    invoke-virtual {p0, p2, p3, v1}, Lj7/c;->e(LL6/f;LV6/C;LV6/n;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_6
+
+    return-void
+
+    :cond_6
+    iget-object p0, p0, Lj7/c;->m:Lg7/g;
+
+    if-nez p0, :cond_7
+
+    invoke-virtual {v1, v0, p2, p3}, LV6/n;->f(Ljava/lang/Object;LL6/f;LV6/C;)V
+
+    return-void
+
+    :cond_7
+    invoke-virtual {v1, v0, p2, p3, p0}, LV6/n;->g(Ljava/lang/Object;LL6/f;LV6/C;Lg7/g;)V
 
     return-void
 .end method
 
-.method public final g(Ljava/lang/Object;LJ6/f;LT6/C;Le7/h;)V
-    .locals 0
+.method public final k(Ljava/lang/Object;LL6/f;LV6/C;)V
+    .locals 5
     .annotation system Ldalvik/annotation/Throws;
         value = {
-            Ljava/io/IOException;
+            Ljava/lang/Exception;
         }
     .end annotation
 
-    check-cast p1, Ljava/net/InetSocketAddress;
+    invoke-virtual {p0, p3}, Lj7/q;->m(LV6/C;)Ljava/lang/Object;
 
-    sget-object p0, LJ6/l;->p:LJ6/l;
+    move-result-object v0
 
-    invoke-virtual {p4, p0, p1}, Le7/h;->d(LJ6/l;Ljava/lang/Object;)LR6/c;
+    iget-object v1, p0, Lj7/c;->c:LO6/j;
 
-    move-result-object p0
+    if-nez v0, :cond_0
 
-    const-class p3, Ljava/net/InetSocketAddress;
+    iget-object p1, p0, Lj7/c;->l:LV6/n;
 
-    iput-object p3, p0, LR6/c;->b:Ljava/lang/Class;
+    if-eqz p1, :cond_5
 
-    invoke-virtual {p4, p2, p0}, Le7/h;->e(LJ6/f;LR6/c;)LR6/c;
+    invoke-virtual {p2, v1}, LL6/f;->n(LL6/o;)V
 
-    move-result-object p0
+    iget-object p0, p0, Lj7/c;->l:LV6/n;
 
-    invoke-static {p1, p2}, Lj7/q;->o(Ljava/net/InetSocketAddress;LJ6/f;)V
+    const/4 p1, 0x0
 
-    invoke-virtual {p4, p2, p0}, Le7/h;->f(LJ6/f;LR6/c;)LR6/c;
+    invoke-virtual {p0, p1, p2, p3}, LV6/n;->f(Ljava/lang/Object;LL6/f;LV6/C;)V
 
     return-void
+
+    :cond_0
+    iget-object v2, p0, Lj7/c;->k:LV6/n;
+
+    if-nez v2, :cond_2
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v2
+
+    iget-object v3, p0, Lj7/c;->n:Lk7/l;
+
+    invoke-virtual {v3, v2}, Lk7/l;->c(Ljava/lang/Class;)LV6/n;
+
+    move-result-object v4
+
+    if-nez v4, :cond_1
+
+    invoke-virtual {p0, v3, v2, p3}, Lj7/c;->c(Lk7/l;Ljava/lang/Class;LV6/C;)LV6/n;
+
+    move-result-object v2
+
+    goto :goto_0
+
+    :cond_1
+    move-object v2, v4
+
+    :cond_2
+    :goto_0
+    iget-object v3, p0, Lj7/c;->p:Ljava/lang/Object;
+
+    if-eqz v3, :cond_4
+
+    sget-object v4, LK6/r$a;->d:LK6/r$a;
+
+    if-ne v4, v3, :cond_3
+
+    invoke-virtual {v2, p3, v0}, LV6/n;->d(LV6/C;Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_4
+
+    goto :goto_1
+
+    :cond_3
+    invoke-virtual {v3, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_4
+
+    goto :goto_1
+
+    :cond_4
+    if-ne v0, p1, :cond_6
+
+    invoke-virtual {p0, p2, p3, v2}, Lj7/c;->e(LL6/f;LV6/C;LV6/n;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_6
+
+    :cond_5
+    :goto_1
+    return-void
+
+    :cond_6
+    invoke-virtual {p2, v1}, LL6/f;->n(LL6/o;)V
+
+    iget-object p0, p0, Lj7/c;->m:Lg7/g;
+
+    if-nez p0, :cond_7
+
+    invoke-virtual {v2, v0, p2, p3}, LV6/n;->f(Ljava/lang/Object;LL6/f;LV6/C;)V
+
+    return-void
+
+    :cond_7
+    invoke-virtual {v2, v0, p2, p3, p0}, LV6/n;->g(Ljava/lang/Object;LL6/f;LV6/C;Lg7/g;)V
+
+    return-void
+.end method
+
+.method public abstract m(LV6/C;)Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
+.end method
+
+.method public abstract n()Lj7/q;
 .end method

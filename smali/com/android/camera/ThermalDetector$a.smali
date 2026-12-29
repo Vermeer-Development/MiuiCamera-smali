@@ -36,7 +36,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
@@ -51,7 +51,7 @@
 
     if-nez p1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     const-string/jumbo p1, "temp_state"
@@ -62,9 +62,9 @@
 
     move-result p1
 
-    const-string p2, "onReceive stage = "
+    const-string/jumbo p2, "onReceive stage = "
 
-    invoke-static {p1, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p2
 
@@ -78,11 +78,11 @@
 
     rem-int/lit8 p1, p1, 0xa
 
-    sget-boolean p2, Lt6/b;->j:Z
+    sget-boolean p2, Lv6/b;->j:Z
 
     if-eqz p2, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     iget-object p2, p0, Lcom/android/camera/ThermalDetector$a;->a:Lcom/android/camera/ThermalDetector;
@@ -99,8 +99,9 @@
 
     iget p1, p0, Lcom/android/camera/ThermalDetector;->c:I
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ThermalDetector;->b(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ThermalDetector;->a(I)V
 
     :cond_3
+    :goto_0
     return-void
 .end method

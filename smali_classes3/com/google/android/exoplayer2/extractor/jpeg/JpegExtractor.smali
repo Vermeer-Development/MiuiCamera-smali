@@ -323,12 +323,12 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/jpeg/JpegExtractor;->state:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/exoplayer2/extractor/jpeg/JpegExtractor;->endReadingWithImageTrack()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const v0, 0xffd0
@@ -349,7 +349,6 @@
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/jpeg/JpegExtractor;->state:I
 
     :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -500,7 +499,7 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/extractor/jpeg/JpegExtractor;->endReadingWithImageTrack()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {p1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->resetPeekPosition()V
@@ -552,12 +551,11 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/extractor/jpeg/JpegExtractor;->startReadingMotionPhoto()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-direct {p0}, Lcom/google/android/exoplayer2/extractor/jpeg/JpegExtractor;->endReadingWithImageTrack()V
 
-    :goto_0
     return-void
 .end method
 
@@ -758,7 +756,7 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/extractor/jpeg/JpegExtractor;->mp4Extractor:Lcom/google/android/exoplayer2/extractor/mp4/Mp4Extractor;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget v0, p0, Lcom/google/android/exoplayer2/extractor/jpeg/JpegExtractor;->state:I
@@ -778,7 +776,6 @@
     invoke-virtual {p0, p1, p2, p3, p4}, Lcom/google/android/exoplayer2/extractor/mp4/Mp4Extractor;->seek(JJ)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -869,7 +866,9 @@
 
     if-nez p0, :cond_3
 
-    const/4 v2, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_3
     return v2

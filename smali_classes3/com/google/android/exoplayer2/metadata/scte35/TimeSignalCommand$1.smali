@@ -41,7 +41,7 @@
     .locals 6
 
     .line 2
-    new-instance p0, Lcom/google/android/exoplayer2/metadata/scte35/TimeSignalCommand;
+    new-instance v0, Lcom/google/android/exoplayer2/metadata/scte35/TimeSignalCommand;
 
     invoke-virtual {p1}, Landroid/os/Parcel;->readLong()J
 
@@ -53,11 +53,9 @@
 
     const/4 v5, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/metadata/scte35/TimeSignalCommand;-><init>(JJLcom/google/android/exoplayer2/metadata/scte35/TimeSignalCommand$1;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public bridge synthetic createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;

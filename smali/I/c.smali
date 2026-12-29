@@ -1,66 +1,37 @@
-.class public abstract LI/c;
-.super Ljava/lang/Object;
+.class public final LI/c;
+.super LI/a;
 .source "SourceFile"
 
 
-# static fields
-.field public static c:Ljava/lang/Boolean;
-
-
-# instance fields
-.field public a:LI/c;
-
-.field public b:LH/b;
-
-
-# direct methods
-.method public constructor <init>()V
-    .locals 1
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const/4 v0, 0x0
-
-    iput-object v0, p0, LI/c;->b:LH/b;
-
-    return-void
-.end method
-
-
 # virtual methods
-.method public abstract a()LH/m;
+.method public final a(Landroid/content/Context;)LK/c;
+    .locals 0
+
+    new-instance p0, LK/m;
+
+    invoke-direct {p0}, LK/o;-><init>()V
+
+    return-object p0
 .end method
 
-.method public final b()LH/m;
-    .locals 1
+.method public final b(Landroid/content/Context;I)LK/c;
+    .locals 0
 
-    invoke-virtual {p0}, LI/c;->a()LH/m;
+    new-instance p0, LK/l;
 
-    move-result-object v0
+    invoke-direct {p0}, LK/n;-><init>()V
 
-    if-eqz v0, :cond_0
+    new-instance p1, LK/k;
 
-    goto :goto_1
+    invoke-direct {p1, p2}, LK/b;-><init>(I)V
 
-    :cond_0
-    iget-object p0, p0, LI/c;->a:LI/c;
+    new-instance p2, LK/m;
 
-    if-eqz p0, :cond_1
+    invoke-direct {p2}, LK/o;-><init>()V
 
-    invoke-virtual {p0}, LI/c;->b()LH/m;
+    iput-object p1, p0, LK/c;->a:LK/c;
 
-    move-result-object p0
+    iput-object p2, p1, LK/c;->a:LK/c;
 
-    :goto_0
-    move-object v0, p0
-
-    goto :goto_1
-
-    :cond_1
-    const/4 p0, 0x0
-
-    goto :goto_0
-
-    :goto_1
-    return-object v0
+    return-object p0
 .end method

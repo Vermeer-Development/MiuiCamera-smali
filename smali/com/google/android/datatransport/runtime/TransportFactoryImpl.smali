@@ -78,13 +78,11 @@
     if-eqz p2, :cond_0
 
     .line 3
-    new-instance p2, Lcom/google/android/datatransport/runtime/TransportImpl;
+    new-instance v0, Lcom/google/android/datatransport/runtime/TransportImpl;
 
     iget-object v1, p0, Lcom/google/android/datatransport/runtime/TransportFactoryImpl;->transportContext:Lcom/google/android/datatransport/runtime/TransportContext;
 
     iget-object v5, p0, Lcom/google/android/datatransport/runtime/TransportFactoryImpl;->transportInternal:Lcom/google/android/datatransport/runtime/TransportInternal;
-
-    move-object v0, p2
 
     move-object v2, p1
 
@@ -94,15 +92,17 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/runtime/TransportImpl;-><init>(Lcom/google/android/datatransport/runtime/TransportContext;Ljava/lang/String;Lcom/google/android/datatransport/Encoding;Lcom/google/android/datatransport/Transformer;Lcom/google/android/datatransport/runtime/TransportInternal;)V
 
-    return-object p2
+    return-object v0
+
+    :cond_0
+    move-object v3, p3
 
     .line 4
-    :cond_0
     new-instance p1, Ljava/lang/IllegalArgumentException;
 
     iget-object p0, p0, Lcom/google/android/datatransport/runtime/TransportFactoryImpl;->supportedPayloadEncodings:Ljava/util/Set;
 
-    filled-new-array {p3, p0}, [Ljava/lang/Object;
+    filled-new-array {v3, p0}, [Ljava/lang/Object;
 
     move-result-object p0
 

@@ -69,9 +69,9 @@
 
 # virtual methods
 .method public build()Lcom/google/android/exoplayer2/offline/DownloadRequest;
-    .locals 10
+    .locals 9
 
-    new-instance v9, Lcom/google/android/exoplayer2/offline/DownloadRequest;
+    new-instance v0, Lcom/google/android/exoplayer2/offline/DownloadRequest;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/offline/DownloadRequest$Builder;->id:Ljava/lang/String;
 
@@ -79,23 +79,18 @@
 
     iget-object v3, p0, Lcom/google/android/exoplayer2/offline/DownloadRequest$Builder;->mimeType:Ljava/lang/String;
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/offline/DownloadRequest$Builder;->streamKeys:Ljava/util/List;
+    iget-object v4, p0, Lcom/google/android/exoplayer2/offline/DownloadRequest$Builder;->streamKeys:Ljava/util/List;
 
-    if-eqz v0, :cond_0
+    if-eqz v4, :cond_0
 
-    :goto_0
-    move-object v4, v0
-
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     invoke-static {}, Lcom/google/common/collect/ImmutableList;->of()Lcom/google/common/collect/ImmutableList;
 
-    move-result-object v0
+    move-result-object v4
 
-    goto :goto_0
-
-    :goto_1
+    :goto_0
     iget-object v5, p0, Lcom/google/android/exoplayer2/offline/DownloadRequest$Builder;->keySetId:[B
 
     iget-object v6, p0, Lcom/google/android/exoplayer2/offline/DownloadRequest$Builder;->customCacheKey:Ljava/lang/String;
@@ -104,11 +99,9 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/exoplayer2/offline/DownloadRequest;-><init>(Ljava/lang/String;Landroid/net/Uri;Ljava/lang/String;Ljava/util/List;[BLjava/lang/String;[BLcom/google/android/exoplayer2/offline/DownloadRequest$1;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public setCustomCacheKey(Ljava/lang/String;)Lcom/google/android/exoplayer2/offline/DownloadRequest$Builder;

@@ -40,13 +40,13 @@
 
     iget-object p0, p0, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut$b;->a:Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;
 
-    invoke-static {p0}, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;->vd(Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;->yd(Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;)Ljava/lang/String;
 
     move-result-object p1
 
     const-string v0, "onScrollStateChanged newState = "
 
-    invoke-static {p2, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -146,7 +146,7 @@
 
     const-string v5, " , trimOut: "
 
-    invoke-static {v0, v3, v4, v5}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v3, v4, v5}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -231,13 +231,13 @@
 
     iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;->d:Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;
 
-    iget-object p1, p1, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->h:Ldd/b;
+    iget-object p1, p1, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->h:Lfd/b;
 
-    invoke-virtual {p1, v1}, Ldd/b;->setScrollStateXChanged(I)V
+    invoke-virtual {p1, v1}, Lfd/b;->setScrollStateXChanged(I)V
 
     iput v1, p0, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;->h:I
 
-    invoke-virtual {p0}, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;->fe()V
+    invoke-virtual {p0}, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;->je()V
 
     iget-object p1, p0, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;->i:Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut$c;
 
@@ -247,7 +247,7 @@
 
     check-cast p1, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;
 
-    invoke-virtual {p1, p2, v0, v1}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->oe(Lcom/xiaomi/milive/data/MusicItem;J)V
+    invoke-virtual {p1, p2, v0, v1}, Lcom/xiaomi/milive/music/FragmentLiveBaseMusic;->se(Lcom/xiaomi/milive/data/MusicItem;J)V
 
     :cond_5
     return-void
@@ -272,9 +272,9 @@
 
     iget-object p0, p0, Lcom/xiaomi/milive/music/FragmentLiveMasterMusicCut;->d:Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;
 
-    iget-object p0, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->h:Ldd/b;
+    iget-object p0, p0, Lcom/xiaomi/milive/music/LiveMusicFrameAdapter;->h:Lfd/b;
 
-    invoke-virtual {p0, p2}, Ldd/b;->setScrollStateXChanged(I)V
+    invoke-virtual {p0, p2}, Lfd/b;->setScrollStateXChanged(I)V
 
     return-void
 .end method

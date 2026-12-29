@@ -78,7 +78,7 @@
 
     if-eqz v1, :cond_1
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
@@ -87,6 +87,5 @@
 
     if-eqz v1, :cond_0
 
-    :goto_0
     return-void
 .end method

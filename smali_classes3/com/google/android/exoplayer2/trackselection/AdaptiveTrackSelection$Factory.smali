@@ -168,7 +168,7 @@
 
 # virtual methods
 .method public createAdaptiveTrackSelection(Lcom/google/android/exoplayer2/source/TrackGroup;[IILcom/google/android/exoplayer2/upstream/BandwidthMeter;Lcom/google/common/collect/ImmutableList;)Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection;
-    .locals 19
+    .locals 17
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -184,47 +184,47 @@
 
     move-object/from16 v0, p0
 
-    move-object/from16 v2, p1
+    new-instance v1, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection;
 
-    move-object/from16 v3, p2
+    iget v2, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->minDurationForQualityIncreaseMs:I
 
-    move/from16 v4, p3
+    int-to-long v5, v2
 
-    move-object/from16 v5, p4
+    iget v2, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->maxDurationForQualityDecreaseMs:I
 
-    move-object/from16 v16, p5
+    int-to-long v7, v2
 
-    new-instance v18, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection;
+    iget v2, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->minDurationToRetainAfterDiscardMs:I
 
-    move-object/from16 v1, v18
+    int-to-long v9, v2
 
-    iget v6, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->minDurationForQualityIncreaseMs:I
+    iget v11, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->maxWidthToDiscard:I
 
-    int-to-long v6, v6
+    iget v12, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->maxHeightToDiscard:I
 
-    iget v8, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->maxDurationForQualityDecreaseMs:I
+    iget v13, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->bandwidthFraction:F
 
-    int-to-long v8, v8
-
-    iget v10, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->minDurationToRetainAfterDiscardMs:I
-
-    int-to-long v10, v10
-
-    iget v12, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->maxWidthToDiscard:I
-
-    iget v13, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->maxHeightToDiscard:I
-
-    iget v14, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->bandwidthFraction:F
-
-    iget v15, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->bufferedFractionToLiveEdgeForQualityIncrease:F
+    iget v14, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->bufferedFractionToLiveEdgeForQualityIncrease:F
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->clock:Lcom/google/android/exoplayer2/util/Clock;
 
-    move-object/from16 v17, v0
+    move-object/from16 v2, p2
 
-    invoke-direct/range {v1 .. v17}, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection;-><init>(Lcom/google/android/exoplayer2/source/TrackGroup;[IILcom/google/android/exoplayer2/upstream/BandwidthMeter;JJJIIFFLjava/util/List;Lcom/google/android/exoplayer2/util/Clock;)V
+    move/from16 v3, p3
 
-    return-object v18
+    move-object/from16 v4, p4
+
+    move-object/from16 v15, p5
+
+    move-object/from16 v16, v0
+
+    move-object v0, v1
+
+    move-object/from16 v1, p1
+
+    invoke-direct/range {v0 .. v16}, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection;-><init>(Lcom/google/android/exoplayer2/source/TrackGroup;[IILcom/google/android/exoplayer2/upstream/BandwidthMeter;JJJIIFFLjava/util/List;Lcom/google/android/exoplayer2/util/Clock;)V
+
+    return-object v0
 .end method
 
 .method public final createTrackSelections([Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection$Definition;Lcom/google/android/exoplayer2/upstream/BandwidthMeter;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/Timeline;)[Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection;
@@ -249,22 +249,27 @@
 
     aget-object v2, p1, v1
 
-    if-eqz v2, :cond_2
+    if-eqz v2, :cond_0
 
     iget-object v5, v2, Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection$Definition;->tracks:[I
 
     array-length v3, v5
 
-    if-nez v3, :cond_0
+    if-nez v3, :cond_1
+
+    :cond_0
+    move-object v3, p0
+
+    move-object v7, p2
 
     goto :goto_2
 
-    :cond_0
+    :cond_1
     array-length v3, v5
 
     const/4 v4, 0x1
 
-    if-ne v3, v4, :cond_1
+    if-ne v3, v4, :cond_2
 
     new-instance v3, Lcom/google/android/exoplayer2/trackselection/FixedTrackSelection;
 
@@ -276,9 +281,17 @@
 
     invoke-direct {v3, v4, v5, v2}, Lcom/google/android/exoplayer2/trackselection/FixedTrackSelection;-><init>(Lcom/google/android/exoplayer2/source/TrackGroup;II)V
 
+    move-object v7, v3
+
+    move-object v3, p0
+
+    move-object p0, v7
+
+    move-object v7, p2
+
     goto :goto_1
 
-    :cond_1
+    :cond_2
     iget-object v4, v2, Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection$Definition;->group:Lcom/google/android/exoplayer2/source/TrackGroup;
 
     iget v6, v2, Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection$Definition;->type:I
@@ -297,14 +310,17 @@
 
     invoke-virtual/range {v3 .. v8}, Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection$Factory;->createAdaptiveTrackSelection(Lcom/google/android/exoplayer2/source/TrackGroup;[IILcom/google/android/exoplayer2/upstream/BandwidthMeter;Lcom/google/common/collect/ImmutableList;)Lcom/google/android/exoplayer2/trackselection/AdaptiveTrackSelection;
 
-    move-result-object v3
+    move-result-object p0
 
     :goto_1
-    aput-object v3, p4, v1
+    aput-object p0, p4, v1
 
-    :cond_2
     :goto_2
     add-int/lit8 v1, v1, 0x1
+
+    move-object p0, v3
+
+    move-object p2, v7
 
     goto :goto_0
 

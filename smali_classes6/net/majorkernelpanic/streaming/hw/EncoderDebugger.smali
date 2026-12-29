@@ -232,7 +232,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "x"
+    const-string v1, "x"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -240,7 +240,7 @@
 
     const-string v2, "-"
 
-    invoke-static {v0, v2, v1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v2, v1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -326,7 +326,7 @@
     goto :goto_0
 
     :cond_1
-    move v2, v5
+    return v5
 
     :cond_2
     :goto_0
@@ -455,7 +455,9 @@
 
     if-gt v2, p0, :cond_7
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_7
     return v0
@@ -550,7 +552,9 @@
 
     if-gt v2, p0, :cond_5
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_5
     return v0
@@ -622,7 +626,7 @@
 
     iget v5, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mHeight:I
 
-    const-string/jumbo v6, "video/avc"
+    const-string v6, "video/avc"
 
     invoke-static {v6, v2, v5}, Landroid/media/MediaFormat;->createVideoFormat(Ljava/lang/String;II)Landroid/media/MediaFormat;
 
@@ -690,7 +694,7 @@
 
     move-result v10
 
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
+    invoke-direct {v0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
 
     move-result-wide v11
 
@@ -738,7 +742,7 @@
 
     move-result v18
 
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
+    invoke-direct {v0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
 
     move-result-wide v19
 
@@ -748,15 +752,16 @@
 
     invoke-virtual/range {v15 .. v21}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     new-array v0, v1, [Ljava/lang/Object;
 
     invoke-static {v14, v4, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-void
+
+    nop
 
     :array_0
     .array-data 1
@@ -803,7 +808,7 @@
 
     iget v1, p0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mHeight:I
 
-    const-string/jumbo v2, "video/avc"
+    const-string v2, "video/avc"
 
     invoke-static {v2, v0, v1}, Landroid/media/MediaFormat;->createVideoFormat(Ljava/lang/String;II)Landroid/media/MediaFormat;
 
@@ -885,7 +890,7 @@
 
     if-eqz v5, :cond_2
 
-    const-string/jumbo v6, "slice-height"
+    const-string v6, "slice-height"
 
     invoke-virtual {v5, v6}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
 
@@ -904,7 +909,7 @@
     move v3, v6
 
     :cond_0
-    const-string/jumbo v6, "stride"
+    const-string v6, "stride"
 
     invoke-virtual {v5, v6}, Landroid/media/MediaFormat;->containsKey(Ljava/lang/String;)Z
 
@@ -1016,7 +1021,7 @@
 
     if-nez v9, :cond_6
 
-    invoke-static {v2, v8, v1, v4}, LFa/b;->b(IIII)I
+    invoke-static {v2, v8, v1, v4}, LC/g2;->c(IIII)I
 
     move-result v4
 
@@ -1073,7 +1078,7 @@
 
     if-nez v9, :cond_8
 
-    invoke-static {v2, v8, v1, v4}, LFa/b;->b(IIII)I
+    invoke-static {v2, v8, v1, v4}, LC/g2;->c(IIII)I
 
     move-result v4
 
@@ -1102,7 +1107,7 @@
 
     const/4 v9, 0x4
 
-    invoke-static {v11, v8, v9, v4}, LA/A2;->c(IIII)I
+    invoke-static {v11, v8, v9, v4}, LQ1/w;->a(IIII)I
 
     move-result v8
 
@@ -1280,13 +1285,13 @@
     move-object/from16 v1, p0
 
     .line 6
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->checkTestNeeded()Z
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->checkTestNeeded()Z
 
     move-result v0
 
     const-string v2, ")"
 
-    const-string/jumbo v3, "x"
+    const-string v3, "x"
 
     const/4 v4, 0x0
 
@@ -1308,7 +1313,7 @@
     const-string v6, "-"
 
     .line 8
-    invoke-static {v0, v6, v5}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v6, v5}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1323,7 +1328,7 @@
 
     invoke-virtual {v6, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v8, "success"
+    const-string v8, "success"
 
     invoke-virtual {v6, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1357,7 +1362,7 @@
 
     invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v6, "sliceHeight"
+    const-string v6, "sliceHeight"
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1382,7 +1387,7 @@
 
     invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v6, "stride"
+    const-string v6, "stride"
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1551,7 +1556,7 @@
 
     invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v0, "sps"
+    const-string v0, "sps"
 
     invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1586,7 +1591,7 @@
     iget v1, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mHeight:I
 
     .line 21
-    invoke-static {v4, v2, v1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v4, v2, v1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1624,7 +1629,7 @@
     invoke-static {v6, v0, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 24
-    const-string/jumbo v0, "video/avc"
+    const-string v0, "video/avc"
 
     invoke-static {v0}, Lnet/majorkernelpanic/streaming/hw/CodecManager;->findEncodersForMimeType(Ljava/lang/String;)[Lnet/majorkernelpanic/streaming/hw/CodecManager$Codec;
 
@@ -1686,15 +1691,13 @@
     if-nez v13, :cond_5
 
     :cond_4
-    move-object/from16 v16, v5
+    move-object/from16 v17, v5
 
-    move-object/from16 v17, v7
-
-    move/from16 v18, v8
+    move-object/from16 v18, v7
 
     const/4 v4, 0x1
 
-    goto/16 :goto_f
+    goto/16 :goto_e
 
     :cond_5
     move v13, v4
@@ -1708,7 +1711,7 @@
     if-ge v13, v14, :cond_4
 
     .line 32
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->reset()V
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->reset()V
 
     .line 33
     iget-object v14, v12, Lnet/majorkernelpanic/streaming/hw/CodecManager$Codec;->name:Ljava/lang/String;
@@ -1817,7 +1820,7 @@
     invoke-virtual {v4, v10}, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->setEncoderColorFormat(I)V
 
     .line 41
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->createTestImage()V
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->createTestImage()V
 
     .line 42
     iget-object v4, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mNV21:Lnet/majorkernelpanic/streaming/hw/NV21Convertor;
@@ -1832,10 +1835,10 @@
 
     .line 43
     :try_start_0
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->configureEncoder()V
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->configureEncoder()V
 
     .line 44
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->searchSPSandPPS()J
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->searchSPSandPPS()J
 
     .line 45
     new-instance v4, Ljava/lang/StringBuilder;
@@ -1865,7 +1868,7 @@
     invoke-static {v6, v4}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 46
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->encode()J
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->encode()J
 
     const/4 v4, 0x0
 
@@ -1874,111 +1877,107 @@
     .line 47
     :goto_4
     array-length v14, v7
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_6
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     if-ge v4, v14, :cond_7
 
     if-nez v10, :cond_7
 
-    move-object/from16 v16, v5
+    move/from16 v16, v4
 
     const/4 v14, 0x0
 
     .line 48
     :goto_5
+    aget-object v4, v7, v16
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_4
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    move-object/from16 v17, v5
+
     :try_start_1
-    aget-object v5, v7, v4
+    iget-object v5, v4, Lnet/majorkernelpanic/streaming/hw/CodecManager$Codec;->formats:[Ljava/lang/Integer;
     :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_4
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_3
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    move-object/from16 v17, v7
+    move-object/from16 v18, v7
 
     :try_start_2
-    iget-object v7, v5, Lnet/majorkernelpanic/streaming/hw/CodecManager$Codec;->formats:[Ljava/lang/Integer;
-    :try_end_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_3
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    array-length v7, v5
 
-    move/from16 v18, v8
-
-    :try_start_3
-    array-length v8, v7
-
-    if-ge v14, v8, :cond_6
+    if-ge v14, v7, :cond_6
 
     if-nez v10, :cond_6
 
     .line 49
-    iget-object v5, v5, Lnet/majorkernelpanic/streaming/hw/CodecManager$Codec;->name:Ljava/lang/String;
+    iget-object v4, v4, Lnet/majorkernelpanic/streaming/hw/CodecManager$Codec;->name:Ljava/lang/String;
 
-    iput-object v5, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderName:Ljava/lang/String;
+    iput-object v4, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderName:Ljava/lang/String;
 
     .line 50
-    aget-object v5, v7, v14
+    aget-object v4, v5, v14
 
-    invoke-virtual {v5}, Ljava/lang/Integer;->intValue()I
+    invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
 
-    move-result v5
+    move-result v4
 
-    iput v5, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderColorFormat:I
-    :try_end_3
-    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_0
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+    iput v4, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderColorFormat:I
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     .line 51
-    :try_start_4
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->configureDecoder()V
-    :try_end_4
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_2
-    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+    :try_start_3
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->configureDecoder()V
+    :try_end_3
+    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_2
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    const/4 v5, 0x1
+    const/4 v4, 0x1
 
     .line 52
-    :try_start_5
-    invoke-direct {v1, v5}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->decode(Z)J
+    :try_start_4
+    invoke-direct {v1, v4}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->decode(Z)J
 
     .line 53
-    new-instance v5, Ljava/lang/StringBuilder;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v7, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderName:Ljava/lang/String;
+    iget-object v5, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderName:Ljava/lang/String;
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v7, " successfully decoded the NALs (color format "
+    const-string v5, " successfully decoded the NALs (color format "
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v7, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderColorFormat:I
+    iget v5, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderColorFormat:I
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v4
 
-    const/4 v7, 0x0
+    const/4 v5, 0x0
 
-    new-array v8, v7, [Ljava/lang/Object;
+    new-array v7, v5, [Ljava/lang/Object;
 
-    invoke-static {v6, v5, v8}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-    :try_end_5
-    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_1
-    .catchall {:try_start_5 .. :try_end_5} :catchall_1
+    invoke-static {v6, v4, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    :try_end_4
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_1
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
     .line 54
-    :try_start_6
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseDecoder()V
-    :try_end_6
-    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_0
-    .catchall {:try_start_6 .. :try_end_6} :catchall_0
+    :try_start_5
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseDecoder()V
+    :try_end_5
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_0
+    .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
     const/4 v10, 0x1
 
@@ -1987,7 +1986,7 @@
     :catchall_0
     move-exception v0
 
-    goto/16 :goto_e
+    goto/16 :goto_d
 
     :catch_0
     move-exception v0
@@ -1995,7 +1994,7 @@
     :goto_6
     const/4 v4, 0x1
 
-    goto/16 :goto_d
+    goto/16 :goto_c
 
     :catchall_1
     move-exception v0
@@ -2004,101 +2003,99 @@
 
     .line 55
     :catch_1
-    :try_start_7
-    new-instance v5, Ljava/lang/StringBuilder;
+    :try_start_6
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v7, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderName:Ljava/lang/String;
+    iget-object v5, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderName:Ljava/lang/String;
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v7, " failed to decode the NALs"
+    const-string v5, " failed to decode the NALs"
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v4
 
-    const/4 v7, 0x0
+    const/4 v5, 0x0
 
-    new-array v8, v7, [Ljava/lang/Object;
+    new-array v7, v5, [Ljava/lang/Object;
 
-    invoke-static {v6, v5, v8}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-    :try_end_7
-    .catchall {:try_start_7 .. :try_end_7} :catchall_1
+    invoke-static {v6, v4, v7}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_1
 
     .line 56
-    :try_start_8
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseDecoder()V
+    :try_start_7
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseDecoder()V
 
     :goto_7
     add-int/lit8 v14, v14, 0x1
 
-    move-object/from16 v7, v17
+    move-object/from16 v5, v17
 
-    move/from16 v8, v18
+    move-object/from16 v7, v18
 
     goto :goto_5
 
     :goto_8
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseDecoder()V
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseDecoder()V
 
     .line 57
     throw v0
 
     .line 58
     :catch_2
-    new-instance v5, Ljava/lang/StringBuilder;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v7, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderName:Ljava/lang/String;
+    iget-object v5, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderName:Ljava/lang/String;
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v7, " can\'t be used with "
+    const-string v5, " can\'t be used with "
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v7, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderColorFormat:I
+    iget v5, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoderColorFormat:I
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v7, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mWidth:I
+    iget v5, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mWidth:I
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v7, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mHeight:I
+    iget v5, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mHeight:I
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v4
 
-    const/4 v7, 0x0
+    const/4 v5, 0x0
 
-    new-array v8, v7, [Ljava/lang/Object;
+    new-array v7, v5, [Ljava/lang/Object;
 
-    invoke-static {v6, v5, v8}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v6, v4, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 59
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseDecoder()V
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseDecoder()V
 
     :cond_6
-    add-int/lit8 v4, v4, 0x1
+    add-int/lit8 v4, v16, 0x1
 
-    move-object/from16 v5, v16
+    move-object/from16 v5, v17
 
-    move-object/from16 v7, v17
-
-    move/from16 v8, v18
+    move-object/from16 v7, v18
 
     goto/16 :goto_4
 
@@ -2106,32 +2103,29 @@
     move-exception v0
 
     :goto_9
-    move/from16 v18, v8
+    move-object/from16 v18, v7
 
     goto :goto_6
 
     :catch_4
     move-exception v0
 
-    :goto_a
-    move-object/from16 v17, v7
+    move-object/from16 v17, v5
 
     goto :goto_9
 
     :cond_7
-    move-object/from16 v16, v5
+    move-object/from16 v17, v5
 
-    move-object/from16 v17, v7
-
-    move/from16 v18, v8
+    move-object/from16 v18, v7
 
     if-eqz v10, :cond_c
 
     .line 60
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->compareLumaPanes()Z
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->compareLumaPanes()Z
 
     .line 61
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->checkPaddingNeeded()I
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->checkPaddingNeeded()I
 
     move-result v0
 
@@ -2168,7 +2162,7 @@
     invoke-virtual {v4, v0}, Lnet/majorkernelpanic/streaming/hw/NV21Convertor;->setYPadding(I)V
 
     .line 64
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->createTestImage()V
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->createTestImage()V
 
     .line 65
     iget-object v0, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mNV21:Lnet/majorkernelpanic/streaming/hw/NV21Convertor;
@@ -2182,9 +2176,9 @@
     iput-object v0, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mData:[B
 
     .line 66
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->encodeDecode()V
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->encodeDecode()V
 
-    goto :goto_b
+    goto :goto_a
 
     .line 67
     :cond_8
@@ -2198,13 +2192,13 @@
 
     .line 68
     :cond_9
-    :goto_b
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->createTestImage()V
+    :goto_a
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->createTestImage()V
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
     .line 69
-    invoke-direct {v1, v4}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->compareChromaPanes(Z)Z
+    invoke-direct {v1, v5}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->compareChromaPanes(Z)Z
 
     move-result v0
 
@@ -2227,16 +2221,16 @@
     .line 72
     const-string v0, "U and V pane are reversed"
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
-    new-array v5, v4, [Ljava/lang/Object;
+    new-array v4, v5, [Ljava/lang/Object;
 
-    invoke-static {v6, v0, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v6, v0, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_a
     const/4 v4, 0x1
 
-    goto :goto_c
+    goto :goto_b
 
     .line 73
     :cond_b
@@ -2247,13 +2241,13 @@
     invoke-direct {v0, v4}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
     throw v0
-    :try_end_8
-    .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_8} :catch_0
-    .catchall {:try_start_8 .. :try_end_8} :catchall_0
+    :try_end_7
+    .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_0
+    .catchall {:try_start_7 .. :try_end_7} :catchall_0
 
     .line 74
-    :goto_c
-    :try_start_9
+    :goto_b
+    :try_start_8
     invoke-direct {v1, v4}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->saveTestResult(Z)V
 
     .line 75
@@ -2288,25 +2282,25 @@
     move-result-object v0
 
     invoke-static {v6, v0}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_9
-    .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_9} :catch_5
-    .catchall {:try_start_9 .. :try_end_9} :catchall_0
+    :try_end_8
+    .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_8} :catch_5
+    .catchall {:try_start_8 .. :try_end_8} :catchall_0
 
     .line 76
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseEncoder()V
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseEncoder()V
 
     return-void
 
     :catch_5
     move-exception v0
 
-    goto :goto_d
+    goto :goto_c
 
     :cond_c
     const/4 v4, 0x1
 
     .line 77
-    :try_start_a
+    :try_start_9
     new-instance v0, Ljava/lang/RuntimeException;
 
     const-string v5, "Failed to decode NALs from the encoder."
@@ -2314,20 +2308,13 @@
     invoke-direct {v0, v5}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
     throw v0
-    :try_end_a
-    .catch Ljava/lang/Exception; {:try_start_a .. :try_end_a} :catch_5
-    .catchall {:try_start_a .. :try_end_a} :catchall_0
-
-    :catch_6
-    move-exception v0
-
-    move-object/from16 v16, v5
-
-    goto/16 :goto_a
+    :try_end_9
+    .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_9} :catch_5
+    .catchall {:try_start_9 .. :try_end_9} :catchall_0
 
     .line 78
-    :goto_d
-    :try_start_b
+    :goto_c
+    :try_start_a
     new-instance v5, Ljava/io/StringWriter;
 
     invoke-direct {v5}, Ljava/io/StringWriter;-><init>()V
@@ -2342,21 +2329,21 @@
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v8, "Encoder "
+    const-string v10, "Encoder "
 
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v8, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mEncoderName:Ljava/lang/String;
+    iget-object v10, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mEncoderName:Ljava/lang/String;
 
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v8, " cannot be used with color format "
+    const-string v10, " cannot be used with color format "
 
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v8, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mEncoderColorFormat:I
+    iget v10, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mEncoderColorFormat:I
 
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v7, v10}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
@@ -2370,9 +2357,9 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v8, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mErrorLog:Ljava/lang/String;
+    iget-object v10, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mErrorLog:Ljava/lang/String;
 
-    invoke-virtual {v0, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -2387,40 +2374,36 @@
     move-result-object v0
 
     iput-object v0, v1, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mErrorLog:Ljava/lang/String;
-    :try_end_b
-    .catchall {:try_start_b .. :try_end_b} :catchall_0
+    :try_end_a
+    .catchall {:try_start_a .. :try_end_a} :catchall_0
 
     .line 83
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseEncoder()V
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseEncoder()V
 
     add-int/lit8 v13, v13, 0x1
 
     move v0, v15
 
-    move-object/from16 v5, v16
+    move-object/from16 v5, v17
 
-    move-object/from16 v7, v17
-
-    move/from16 v8, v18
+    move-object/from16 v7, v18
 
     const/4 v4, 0x0
 
     goto/16 :goto_3
 
-    :goto_e
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseEncoder()V
+    :goto_d
+    invoke-direct {v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->releaseEncoder()V
 
     .line 84
     throw v0
 
-    :goto_f
+    :goto_e
     add-int/lit8 v11, v11, 0x1
 
-    move-object/from16 v5, v16
+    move-object/from16 v5, v17
 
-    move-object/from16 v7, v17
-
-    move/from16 v8, v18
+    move-object/from16 v7, v18
 
     const/4 v4, 0x0
 
@@ -2461,11 +2444,11 @@
 .end method
 
 .method private decode(Z)J
-    .locals 27
+    .locals 28
 
     move-object/from16 v0, p0
 
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
+    invoke-direct {v0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
 
     move-result-wide v3
 
@@ -2504,7 +2487,9 @@
 
     const-string v15, "EncoderDebugger"
 
-    move-wide/from16 v16, v3
+    move-wide/from16 v17, v3
+
+    const/16 v16, 0x1
 
     const-wide/32 v2, 0xc350
 
@@ -2514,11 +2499,11 @@
 
     invoke-virtual {v4, v2, v3}, Landroid/media/MediaCodec;->dequeueInputBuffer(J)I
 
-    move-result v19
+    move-result v20
 
-    if-ltz v19, :cond_8
+    if-ltz v20, :cond_8
 
-    aget-object v4, v5, v19
+    aget-object v4, v5, v20
 
     invoke-virtual {v4}, Ljava/nio/Buffer;->capacity()I
 
@@ -2530,13 +2515,15 @@
 
     array-length v14, v14
 
-    aget-object v18, v5, v19
+    aget-object v19, v5, v20
 
-    invoke-virtual/range {v18 .. v18}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
+    invoke-virtual/range {v19 .. v19}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
 
     const-string v2, ")."
 
     const-string v3, ", capacity="
+
+    const/16 v26, 0x4
 
     const-string v1, "The decoder input buffer is not big enough (nal="
 
@@ -2553,7 +2540,7 @@
     if-nez v8, :cond_1
 
     :cond_0
-    if-nez p1, :cond_4
+    if-nez p1, :cond_3
 
     iget-object v8, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mVideo:[[B
 
@@ -2563,12 +2550,12 @@
 
     move-result v8
 
-    if-nez v8, :cond_4
+    if-nez v8, :cond_3
 
     :cond_1
     if-lt v4, v14, :cond_2
 
-    const/4 v8, 0x1
+    move/from16 v8, v16
 
     goto :goto_1
 
@@ -2576,13 +2563,13 @@
     const/4 v8, 0x0
 
     :goto_1
-    invoke-static {v14, v4, v1, v3, v2}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v14, v4, v1, v3, v2}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
     invoke-direct {v0, v8, v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->check(ZLjava/lang/String;)V
 
-    aget-object v1, v5, v19
+    aget-object v1, v5, v20
 
     iget-object v2, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mVideo:[[B
 
@@ -2594,15 +2581,13 @@
 
     invoke-virtual {v1, v2, v4, v3}, Ljava/nio/ByteBuffer;->put([BII)Ljava/nio/ByteBuffer;
 
-    move-wide/from16 v25, v9
+    move-object/from16 v27, v5
+
+    move/from16 v5, v26
+
+    goto :goto_4
 
     :cond_3
-    :goto_2
-    const/4 v8, 0x4
-
-    goto :goto_5
-
-    :cond_4
     if-eqz p1, :cond_6
 
     iget-object v8, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mVideo:[[B
@@ -2615,37 +2600,37 @@
 
     if-nez v8, :cond_6
 
-    move-wide/from16 v25, v9
+    add-int/lit8 v8, v14, 0x4
 
-    const/4 v8, 0x4
+    move-object/from16 v27, v5
 
-    add-int/lit8 v9, v14, 0x4
+    if-lt v4, v8, :cond_4
 
-    if-lt v4, v9, :cond_5
+    move/from16 v5, v16
 
-    const/4 v10, 0x1
+    goto :goto_2
 
-    goto :goto_3
+    :cond_4
+    const/4 v5, 0x0
 
-    :cond_5
-    const/4 v10, 0x0
-
-    :goto_3
-    invoke-static {v9, v4, v1, v3, v2}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    :goto_2
+    invoke-static {v8, v4, v1, v3, v2}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-direct {v0, v10, v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->check(ZLjava/lang/String;)V
+    invoke-direct {v0, v5, v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->check(ZLjava/lang/String;)V
 
-    aget-object v1, v5, v19
+    aget-object v1, v27, v20
 
-    new-array v2, v8, [B
+    move/from16 v2, v26
 
-    fill-array-data v2, :array_0
+    new-array v3, v2, [B
 
-    invoke-virtual {v1, v2}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
+    fill-array-data v3, :array_0
 
-    aget-object v1, v5, v19
+    invoke-virtual {v1, v3}, Ljava/nio/ByteBuffer;->put([B)Ljava/nio/ByteBuffer;
+
+    aget-object v1, v27, v20
 
     iget-object v2, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mVideo:[[B
 
@@ -2657,44 +2642,49 @@
 
     invoke-virtual {v1, v2, v4, v3}, Ljava/nio/ByteBuffer;->put([BII)Ljava/nio/ByteBuffer;
 
-    goto :goto_2
-
-    :cond_6
-    move-wide/from16 v25, v9
-
-    if-nez p1, :cond_3
-
-    iget-object v8, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mVideo:[[B
-
-    aget-object v8, v8, v11
-
-    invoke-direct {v0, v8}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->hasPrefix([B)Z
-
-    move-result v8
-
-    if-eqz v8, :cond_3
-
-    const/4 v8, 0x4
-
-    add-int/lit8 v9, v14, -0x4
-
-    if-lt v4, v9, :cond_7
-
-    const/4 v10, 0x1
+    :cond_5
+    const/4 v5, 0x4
 
     goto :goto_4
 
-    :cond_7
-    const/4 v10, 0x0
+    :cond_6
+    move-object/from16 v27, v5
 
-    :goto_4
-    invoke-static {v9, v4, v1, v3, v2}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    if-nez p1, :cond_5
+
+    iget-object v5, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mVideo:[[B
+
+    aget-object v5, v5, v11
+
+    invoke-direct {v0, v5}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->hasPrefix([B)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_5
+
+    const/4 v5, 0x4
+
+    add-int/lit8 v8, v14, -0x4
+
+    move/from16 v26, v5
+
+    if-lt v4, v8, :cond_7
+
+    move/from16 v5, v16
+
+    goto :goto_3
+
+    :cond_7
+    const/4 v5, 0x0
+
+    :goto_3
+    invoke-static {v8, v4, v1, v3, v2}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-direct {v0, v10, v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->check(ZLjava/lang/String;)V
+    invoke-direct {v0, v5, v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->check(ZLjava/lang/String;)V
 
-    aget-object v1, v5, v19
+    aget-object v1, v27, v20
 
     iget-object v2, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mVideo:[[B
 
@@ -2702,54 +2692,54 @@
 
     array-length v3, v2
 
-    sub-int/2addr v3, v8
+    add-int/lit8 v3, v3, -0x4
 
-    invoke-virtual {v1, v2, v8, v3}, Ljava/nio/ByteBuffer;->put([BII)Ljava/nio/ByteBuffer;
+    move/from16 v5, v26
 
-    :goto_5
+    invoke-virtual {v1, v2, v5, v3}, Ljava/nio/ByteBuffer;->put([BII)Ljava/nio/ByteBuffer;
+
+    :goto_4
     iget-object v1, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoder:Landroid/media/MediaCodec;
 
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
+    invoke-direct {v0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
 
-    move-result-wide v22
+    move-result-wide v23
 
-    const/16 v24, 0x0
+    const/16 v25, 0x0
 
-    const/16 v20, 0x0
+    const/16 v21, 0x0
 
-    move-object/from16 v18, v1
+    move-object/from16 v19, v1
 
-    move/from16 v21, v14
+    move/from16 v22, v14
 
-    invoke-virtual/range {v18 .. v24}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
+    invoke-virtual/range {v19 .. v25}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
-    const/4 v1, 0x1
+    add-int/lit8 v11, v11, 0x1
 
-    add-int/2addr v11, v1
-
-    goto :goto_6
+    goto :goto_5
 
     :cond_8
-    move-wide/from16 v25, v9
+    move-object/from16 v27, v5
 
-    const/4 v8, 0x4
+    const/4 v5, 0x4
 
     const-string v1, "No buffer available !"
 
-    const/4 v2, 0x0
+    const/4 v4, 0x0
 
-    new-array v3, v2, [Ljava/lang/Object;
+    new-array v2, v4, [Ljava/lang/Object;
 
-    invoke-static {v15, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v15, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_9
-    move-wide/from16 v25, v9
+    move-object/from16 v27, v5
 
-    const/4 v8, 0x4
+    const/4 v5, 0x4
 
-    :goto_6
+    :goto_5
     iget-object v1, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoder:Landroid/media/MediaCodec;
 
     const-wide/32 v2, 0xc350
@@ -2771,12 +2761,10 @@
     move-object v6, v1
 
     :cond_a
-    :goto_7
-    const/4 v2, 0x1
-
+    :goto_6
     const/4 v4, 0x0
 
-    goto :goto_9
+    goto :goto_7
 
     :cond_b
     const/4 v2, -0x2
@@ -2791,7 +2779,7 @@
 
     iput-object v1, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecOutputFormat:Landroid/media/MediaFormat;
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_c
     if-ltz v1, :cond_a
@@ -2818,9 +2806,9 @@
 
     aget-object v4, v4, v13
 
-    const/4 v9, 0x0
+    const/4 v8, 0x0
 
-    invoke-virtual {v3, v4, v9, v2}, Ljava/nio/ByteBuffer;->get([BII)Ljava/nio/ByteBuffer;
+    invoke-virtual {v3, v4, v8, v2}, Ljava/nio/ByteBuffer;->get([BII)Ljava/nio/ByteBuffer;
 
     invoke-direct {v0, v13}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->convertToNV21(I)V
 
@@ -2836,15 +2824,15 @@
 
     const-string v1, " frames took "
 
-    invoke-static {v12, v0, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v12, v0, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
     const-wide/16 v1, 0x3e8
 
-    div-long v9, v25, v1
+    div-long v1, v9, v1
 
-    invoke-virtual {v0, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     const-string v1, " ms"
 
@@ -2856,35 +2844,30 @@
 
     invoke-static {v15, v0}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    return-wide v25
+    return-wide v9
 
     :cond_d
-    const/4 v2, 0x1
-
-    add-int/2addr v13, v2
-
-    goto :goto_8
+    add-int/lit8 v13, v13, 0x1
 
     :cond_e
-    const/4 v2, 0x1
-
-    :goto_8
-    iget-object v3, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoder:Landroid/media/MediaCodec;
+    iget-object v2, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mDecoder:Landroid/media/MediaCodec;
 
     const/4 v4, 0x0
 
-    invoke-virtual {v3, v1, v4}, Landroid/media/MediaCodec;->releaseOutputBuffer(IZ)V
+    invoke-virtual {v2, v1, v4}, Landroid/media/MediaCodec;->releaseOutputBuffer(IZ)V
 
-    add-int/2addr v12, v2
+    add-int/lit8 v12, v12, 0x1
 
-    :goto_9
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
+    :goto_7
+    invoke-direct {v0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
 
-    move-result-wide v9
+    move-result-wide v1
 
-    sub-long v9, v9, v16
+    sub-long v9, v1, v17
 
-    move-wide/from16 v3, v16
+    move-wide/from16 v3, v17
+
+    move-object/from16 v5, v27
 
     goto/16 :goto_0
 
@@ -2896,6 +2879,8 @@
     invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
     throw v0
+
+    nop
 
     :array_0
     .array-data 1
@@ -2911,7 +2896,7 @@
 
     move-object/from16 v0, p0
 
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
+    invoke-direct {v0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
 
     move-result-wide v1
 
@@ -2996,7 +2981,7 @@
 
     array-length v10, v10
 
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
+    invoke-direct {v0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
 
     move-result-wide v17
 
@@ -3084,7 +3069,7 @@
 
     :cond_4
     :goto_3
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
+    invoke-direct {v0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
 
     move-result-wide v7
 
@@ -3193,7 +3178,7 @@
 
     if-ne p1, v0, :cond_0
 
-    move p0, v0
+    return v0
 
     :cond_0
     return p0
@@ -3294,7 +3279,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "x"
+    const-string v1, "x"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -3302,7 +3287,7 @@
 
     const-string v2, "-"
 
-    invoke-static {v0, v2, v1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v2, v1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3320,7 +3305,7 @@
 
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v4, "success"
+    const-string v4, "success"
 
     invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -3334,7 +3319,7 @@
 
     const-string p1, "lastSdk"
 
-    invoke-static {v3, v0, p1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v0, p1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -3364,9 +3349,9 @@
 
     invoke-direct {p1, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string/jumbo v2, "sliceHeight"
+    const-string v2, "sliceHeight"
 
-    invoke-static {p1, v0, v2}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v2}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -3384,7 +3369,7 @@
 
     invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "stride"
+    const-string v2, "stride"
 
     invoke-virtual {p1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -3542,7 +3527,7 @@
 
     invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v0, "sps"
+    const-string v0, "sps"
 
     invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -3561,7 +3546,7 @@
 .end method
 
 .method private searchSPSandPPS()J
-    .locals 24
+    .locals 27
 
     move-object/from16 v0, p0
 
@@ -3585,7 +3570,7 @@
 
     new-array v5, v4, [B
 
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
+    invoke-direct {v0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
 
     move-result-wide v6
 
@@ -3600,6 +3585,8 @@
 
     cmp-long v13, v9, v13
 
+    const/16 v16, 0x2
+
     const/4 v14, 0x0
 
     if-gez v13, :cond_0
@@ -3612,33 +3599,34 @@
 
     if-nez v13, :cond_0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_0
-    :goto_1
-    const/4 v2, 0x1
+    const/16 v25, 0x1
 
-    goto/16 :goto_a
+    goto/16 :goto_9
 
     :cond_1
-    :goto_2
+    :goto_1
     iget-object v13, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mEncoder:Landroid/media/MediaCodec;
 
-    move-object/from16 v16, v5
+    move-object/from16 v17, v5
 
     const-wide/32 v4, 0xc350
 
     invoke-virtual {v13, v4, v5}, Landroid/media/MediaCodec;->dequeueInputBuffer(J)I
 
-    move-result v18
+    move-result v19
 
-    if-ltz v18, :cond_3
+    if-ltz v19, :cond_3
 
-    aget-object v13, v1, v18
+    aget-object v13, v1, v19
 
     invoke-virtual {v13}, Ljava/nio/Buffer;->capacity()I
 
     move-result v13
+
+    const/16 v25, 0x1
 
     iget-object v15, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mData:[B
 
@@ -3646,25 +3634,27 @@
 
     if-lt v13, v15, :cond_2
 
-    const/4 v13, 0x1
+    move/from16 v13, v25
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_2
     move v13, v14
 
-    :goto_3
+    :goto_2
     const-string v15, "The input buffer is not big enough."
 
     invoke-direct {v0, v13, v15}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->check(ZLjava/lang/String;)V
 
-    aget-object v13, v1, v18
+    aget-object v13, v1, v19
 
     invoke-virtual {v13}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
 
-    aget-object v13, v1, v18
+    aget-object v13, v1, v19
 
     iget-object v15, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mData:[B
+
+    const/16 v26, 0x4
 
     array-length v8, v15
 
@@ -3676,23 +3666,27 @@
 
     array-length v13, v13
 
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
+    invoke-direct {v0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
 
-    move-result-wide v21
+    move-result-wide v22
 
-    const/16 v23, 0x0
+    const/16 v24, 0x0
 
-    const/16 v19, 0x0
+    const/16 v20, 0x0
 
-    move-object/from16 v17, v8
+    move-object/from16 v18, v8
 
-    move/from16 v20, v13
+    move/from16 v21, v13
 
-    invoke-virtual/range {v17 .. v23}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
+    invoke-virtual/range {v18 .. v24}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_3
+    const/16 v25, 0x1
+
+    const/16 v26, 0x4
+
     const-string v8, "No buffer available !"
 
     new-array v13, v14, [Ljava/lang/Object;
@@ -3701,7 +3695,7 @@
 
     invoke-static {v15, v8, v13}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_4
+    :goto_3
     iget-object v8, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mEncoder:Landroid/media/MediaCodec;
 
     invoke-virtual {v8, v3, v4, v5}, Landroid/media/MediaCodec;->dequeueOutputBuffer(Landroid/media/MediaCodec$BufferInfo;J)I
@@ -3734,13 +3728,13 @@
 
     move-result v3
 
-    const/4 v5, 0x4
-
-    sub-int/2addr v3, v5
+    add-int/lit8 v3, v3, -0x4
 
     new-array v3, v3, [B
 
     iput-object v3, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mSPS:[B
+
+    move/from16 v5, v26
 
     invoke-virtual {v2, v5}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
 
@@ -3768,10 +3762,10 @@
 
     invoke-virtual {v1, v2, v14, v3}, Ljava/nio/ByteBuffer;->get([BII)Ljava/nio/ByteBuffer;
 
-    goto/16 :goto_1
+    goto/16 :goto_9
 
     :cond_4
-    const/4 v5, 0x4
+    move/from16 v5, v26
 
     const/4 v8, -0x3
 
@@ -3784,11 +3778,11 @@
     move-result-object v2
 
     :cond_5
-    move-object/from16 v15, v16
+    move-object/from16 v15, v17
 
     const/16 v13, 0x80
 
-    goto/16 :goto_9
+    goto/16 :goto_8
 
     :cond_6
     if-ltz v4, :cond_5
@@ -3801,7 +3795,7 @@
 
     aget-object v9, v2, v4
 
-    move-object/from16 v15, v16
+    move-object/from16 v15, v17
 
     invoke-virtual {v9, v15, v14, v8}, Ljava/nio/ByteBuffer;->get([BII)Ljava/nio/ByteBuffer;
 
@@ -3811,28 +3805,26 @@
 
     if-nez v9, :cond_c
 
-    const/4 v9, 0x1
+    aget-byte v9, v15, v25
 
-    aget-byte v10, v15, v9
+    if-nez v9, :cond_c
 
-    if-nez v10, :cond_c
+    aget-byte v9, v15, v16
 
-    const/4 v10, 0x2
+    if-nez v9, :cond_c
 
-    aget-byte v10, v15, v10
+    const/4 v9, 0x3
 
-    if-nez v10, :cond_c
+    aget-byte v9, v15, v9
 
-    const/4 v10, 0x3
+    move/from16 v10, v25
 
-    aget-byte v10, v15, v10
+    if-ne v9, v10, :cond_c
 
-    if-ne v10, v9, :cond_c
-
-    :goto_5
+    :goto_4
     if-ge v11, v8, :cond_c
 
-    :goto_6
+    :goto_5
     aget-byte v9, v15, v11
 
     if-nez v9, :cond_7
@@ -3857,19 +3849,19 @@
 
     if-eq v9, v10, :cond_8
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_7
     const/4 v10, 0x1
 
-    :goto_7
+    :goto_6
     add-int/lit8 v9, v11, 0x3
 
     if-ge v9, v8, :cond_8
 
     add-int/lit8 v11, v11, 0x1
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_8
     add-int/lit8 v9, v11, 0x3
@@ -3895,7 +3887,7 @@
 
     invoke-static {v15, v12, v9, v14, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    goto :goto_8
+    goto :goto_7
 
     :cond_a
     sub-int v5, v11, v12
@@ -3906,25 +3898,25 @@
 
     invoke-static {v15, v12, v9, v14, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    :goto_8
+    :goto_7
     add-int/lit8 v12, v11, 0x4
 
     move v11, v12
 
     const/4 v5, 0x4
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_b
-    move-object/from16 v15, v16
+    move-object/from16 v15, v17
 
     :cond_c
     iget-object v5, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mEncoder:Landroid/media/MediaCodec;
 
     invoke-virtual {v5, v4, v14}, Landroid/media/MediaCodec;->releaseOutputBuffer(IZ)V
 
-    :goto_9
-    invoke-direct/range {p0 .. p0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
+    :goto_8
+    invoke-direct {v0}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->timestamp()J
 
     move-result-wide v4
 
@@ -3936,7 +3928,7 @@
 
     goto/16 :goto_0
 
-    :goto_a
+    :goto_9
     iget-object v1, v0, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->mPPS:[B
 
     if-eqz v1, :cond_d
@@ -3945,14 +3937,14 @@
 
     if-eqz v1, :cond_d
 
-    move v15, v2
+    move/from16 v15, v25
 
-    goto :goto_b
+    goto :goto_a
 
     :cond_d
     move v15, v14
 
-    :goto_b
+    :goto_a
     const-string v1, "Could not determine the SPS & PPS."
 
     invoke-direct {v0, v15, v1}, Lnet/majorkernelpanic/streaming/hw/EncoderDebugger;->check(ZLjava/lang/String;)V
@@ -3961,7 +3953,7 @@
 
     array-length v2, v1
 
-    const/4 v3, 0x2
+    move/from16 v3, v16
 
     invoke-static {v1, v14, v2, v3}, Landroid/util/Base64;->encodeToString([BIII)Ljava/lang/String;
 

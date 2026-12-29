@@ -108,17 +108,47 @@
 
     if-nez p0, :cond_2
 
-    goto :goto_0
+    return v1
 
     :cond_2
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 
 # virtual methods
+.method public getAnnotatedParameterTypes()[Ljava/lang/reflect/AnnotatedType;
+    .locals 0
+    .annotation build Lcom/google/common/reflect/IgnoreJRERequirement;
+    .end annotation
+
+    iget-object p0, p0, Lcom/google/common/reflect/Invokable$ConstructorInvokable;->constructor:Ljava/lang/reflect/Constructor;
+
+    invoke-virtual {p0}, Ljava/lang/reflect/Constructor;->getAnnotatedParameterTypes()[Ljava/lang/reflect/AnnotatedType;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getAnnotatedReturnType()Ljava/lang/reflect/AnnotatedType;
+    .locals 0
+    .annotation build Lcom/google/common/reflect/IgnoreJRERequirement;
+    .end annotation
+
+    .annotation build Lcom/google/errorprone/annotations/DoNotCall;
+    .end annotation
+
+    iget-object p0, p0, Lcom/google/common/reflect/Invokable$ConstructorInvokable;->constructor:Ljava/lang/reflect/Constructor;
+
+    invoke-virtual {p0}, Ljava/lang/reflect/Constructor;->getAnnotatedReturnType()Ljava/lang/reflect/AnnotatedType;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method public getGenericExceptionTypes()[Ljava/lang/reflect/Type;
     .locals 0
 
@@ -275,11 +305,7 @@
 .end method
 
 .method public final invokeInternal(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
+    .locals 1
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/lang/reflect/InvocationTargetException;,
@@ -303,21 +329,19 @@
 
     new-instance p2, Ljava/lang/RuntimeException;
 
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
     iget-object p0, p0, Lcom/google/common/reflect/Invokable$ConstructorInvokable;->constructor:Ljava/lang/reflect/Constructor;
 
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    move-result-object p0
+    const-string p0, " failed."
 
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result v0
-
-    add-int/lit8 v0, v0, 0x8
-
-    const-string v1, " failed."
-
-    invoke-static {v0, p0, v1}, LB3/d;->a(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

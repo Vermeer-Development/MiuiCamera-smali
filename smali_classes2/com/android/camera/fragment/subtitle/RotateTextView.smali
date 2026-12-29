@@ -15,14 +15,14 @@
 
     invoke-direct {p0, p1, p2, v0}, Landroidx/appcompat/widget/AppCompatTextView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    sget-object v0, Lza/f;->RotateTextView:[I
+    sget-object v0, LBa/f;->RotateTextView:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
     :try_start_0
-    sget p2, Lza/f;->RotateTextView_degree:I
+    sget p2, LBa/f;->RotateTextView_degree:I
 
     const/4 v0, 0x0
 

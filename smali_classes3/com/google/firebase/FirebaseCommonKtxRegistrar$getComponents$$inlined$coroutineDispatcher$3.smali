@@ -71,7 +71,7 @@
 
 
 # virtual methods
-.method public final create(Lcom/google/firebase/components/ComponentContainer;)LSg/B;
+.method public final create(Lcom/google/firebase/components/ComponentContainer;)LVg/B;
     .locals 1
 
     .line 2
@@ -93,7 +93,7 @@
 
     check-cast p0, Ljava/util/concurrent/Executor;
 
-    invoke-static {p0}, LA3/o2;->c(Ljava/util/concurrent/Executor;)LSg/B;
+    invoke-static {p0}, LGc/h;->f(Ljava/util/concurrent/Executor;)LVg/B;
 
     move-result-object p0
 
@@ -104,7 +104,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Lcom/google/firebase/FirebaseCommonKtxRegistrar$getComponents$$inlined$coroutineDispatcher$3;->create(Lcom/google/firebase/components/ComponentContainer;)LSg/B;
+    invoke-virtual {p0, p1}, Lcom/google/firebase/FirebaseCommonKtxRegistrar$getComponents$$inlined$coroutineDispatcher$3;->create(Lcom/google/firebase/components/ComponentContainer;)LVg/B;
 
     move-result-object p0
 

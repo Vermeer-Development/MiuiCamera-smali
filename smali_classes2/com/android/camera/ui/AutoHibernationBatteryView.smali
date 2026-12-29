@@ -63,7 +63,7 @@
 
     move-result-object v0
 
-    sget v1, LAa/b;->auto_hibernation_battery_view_width:I
+    sget v1, LCa/b;->auto_hibernation_battery_view_width:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -75,7 +75,7 @@
 
     move-result-object v0
 
-    sget v1, LAa/b;->auto_hibernation_battery_view_height:I
+    sget v1, LCa/b;->auto_hibernation_battery_view_height:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -87,7 +87,7 @@
 
     move-result-object v0
 
-    sget v1, LAa/b;->auto_hibernation_battery_view_gap:I
+    sget v1, LCa/b;->auto_hibernation_battery_view_gap:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -99,7 +99,7 @@
 
     move-result-object v0
 
-    sget v1, LAa/b;->auto_hibernation_battery_view_content_margin_left:I
+    sget v1, LCa/b;->auto_hibernation_battery_view_content_margin_left:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -111,7 +111,7 @@
 
     move-result-object v0
 
-    sget v1, LAa/b;->auto_hibernation_battery_view_content_margin_right:I
+    sget v1, LCa/b;->auto_hibernation_battery_view_content_margin_right:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -123,7 +123,7 @@
 
     move-result-object v0
 
-    sget v1, LAa/b;->auto_hibernation_battery_view_content_height:I
+    sget v1, LCa/b;->auto_hibernation_battery_view_content_height:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -135,7 +135,7 @@
 
     move-result-object v0
 
-    sget v1, LAa/a;->auto_hibernation_battery_nornal:I
+    sget v1, LCa/a;->auto_hibernation_battery_nornal:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -147,7 +147,7 @@
 
     move-result-object v0
 
-    sget v1, LAa/a;->auto_hibernation_battery_low:I
+    sget v1, LCa/a;->auto_hibernation_battery_low:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -159,7 +159,7 @@
 
     move-result-object v0
 
-    sget v1, LAa/a;->auto_hibernation_battery_charging:I
+    sget v1, LCa/a;->auto_hibernation_battery_charging:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getColor(I)I
 
@@ -181,7 +181,7 @@
 
     move-result-object v0
 
-    sget v2, LAa/b;->auto_hibernation_battery_view_number_text_size:I
+    sget v2, LCa/b;->auto_hibernation_battery_view_number_text_size:I
 
     invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -201,7 +201,7 @@
 
     iget-object v0, p0, Lcom/android/camera/ui/AutoHibernationBatteryView;->f:Landroid/text/TextPaint;
 
-    sget-object v2, Lq6/a;->a:Ljava/util/HashMap;
+    sget-object v2, Ls6/a;->a:Ljava/util/HashMap;
 
     const-string v2, "mipro-regular"
 
@@ -215,7 +215,7 @@
 
     move-result-object p2
 
-    sget v0, LAa/c;->ic_vector_fastmotion_auto_hibernation_battery:I
+    sget v0, LCa/c;->ic_vector_fastmotion_auto_hibernation_battery:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -227,7 +227,7 @@
 
     move-result-object p1
 
-    sget p2, LAa/c;->ic_vector_fastmotion_auto_hibernation_battery_charging:I
+    sget p2, LCa/c;->ic_vector_fastmotion_auto_hibernation_battery_charging:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 

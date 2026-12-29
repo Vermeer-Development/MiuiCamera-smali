@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lmiuix/preference/flexible/AbstractBaseTemplate;->createLevelSupplier()Lci/a;
+    value = Lmiuix/preference/flexible/AbstractBaseTemplate;->createLevelSupplier()Lgi/a;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

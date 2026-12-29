@@ -273,7 +273,7 @@
 
     iget-object p0, p0, Landroidx/core/app/NotificationCompat$MessagingStyle;->mMessages:Ljava/util/List;
 
-    invoke-static {v1, p0}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, p0}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -345,7 +345,7 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Landroid/text/style/TextAppearanceSpan;
+    new-instance v0, Landroid/text/style/TextAppearanceSpan;
 
     invoke-static {p1}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
 
@@ -359,11 +359,9 @@
 
     const/4 v3, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v5}, Landroid/text/style/TextAppearanceSpan;-><init>(Ljava/lang/String;IILandroid/content/res/ColorStateList;Landroid/content/res/ColorStateList;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method private makeMessageLine(Landroidx/core/app/NotificationCompat$MessagingStyle$Message;)Ljava/lang/CharSequence;
@@ -1026,7 +1024,9 @@
 
     if-eqz p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -1038,7 +1038,9 @@
 
     invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_2
     return v1

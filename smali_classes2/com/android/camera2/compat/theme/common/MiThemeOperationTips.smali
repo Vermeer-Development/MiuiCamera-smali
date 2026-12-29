@@ -34,7 +34,7 @@
 
     move-result-object v0
 
-    new-instance v3, Lij/v;
+    new-instance v3, Lmj/v;
 
     invoke-direct {v3}, Ljava/lang/Object;-><init>()V
 
@@ -48,7 +48,7 @@
 
     move-result-object v1
 
-    new-instance v2, Lij/v;
+    new-instance v2, Lmj/v;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
@@ -112,7 +112,7 @@
 
     move-result-object v0
 
-    new-instance v3, Lij/v;
+    new-instance v3, Lmj/v;
 
     invoke-direct {v3}, Ljava/lang/Object;-><init>()V
 
@@ -126,7 +126,7 @@
 
     move-result-object v1
 
-    new-instance v2, Lij/v;
+    new-instance v2, Lmj/v;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 

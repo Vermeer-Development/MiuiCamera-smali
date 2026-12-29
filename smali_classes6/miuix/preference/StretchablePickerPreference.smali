@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final o:LAi/a;
+.field public final o:LEi/a;
 
 .field public final p:Lmiuix/pickerwidget/widget/DateTimePicker$b;
 
@@ -19,15 +19,15 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 3
 
-    sget v0, LJi/t;->stretchablePickerPreferenceStyle:I
+    sget v0, LNi/t;->stretchablePickerPreferenceStyle:I
 
     invoke-direct {p0, p1, p2, v0}, Lmiuix/preference/StretchableWidgetPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    new-instance v1, LAi/a;
+    new-instance v1, LEi/a;
 
-    invoke-direct {v1}, LAi/a;-><init>()V
+    invoke-direct {v1}, LEi/a;-><init>()V
 
-    iput-object v1, p0, Lmiuix/preference/StretchablePickerPreference;->o:LAi/a;
+    iput-object v1, p0, Lmiuix/preference/StretchablePickerPreference;->o:LEi/a;
 
     iput-object p1, p0, Lmiuix/preference/StretchablePickerPreference;->q:Landroid/content/Context;
 
@@ -43,7 +43,7 @@
 
     iput-object v1, p0, Lmiuix/preference/StretchablePickerPreference;->p:Lmiuix/pickerwidget/widget/DateTimePicker$b;
 
-    sget-object v1, LJi/B;->StretchablePickerPreference:[I
+    sget-object v1, LNi/B;->StretchablePickerPreference:[I
 
     const/4 v2, 0x0
 
@@ -51,7 +51,7 @@
 
     move-result-object p1
 
-    sget p2, LJi/B;->StretchablePickerPreference_show_lunar:I
+    sget p2, LNi/B;->StretchablePickerPreference_show_lunar:I
 
     invoke-virtual {p1, p2, v2}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
@@ -66,30 +66,30 @@
 
 
 # virtual methods
-.method public final i(JZ)V
+.method public final h(JZ)V
     .locals 4
 
     iget-object v0, p0, Lmiuix/preference/StretchablePickerPreference;->q:Landroid/content/Context;
 
     if-eqz p3, :cond_0
 
-    iget-object p3, p0, Lmiuix/preference/StretchablePickerPreference;->o:LAi/a;
+    iget-object p3, p0, Lmiuix/preference/StretchablePickerPreference;->o:LEi/a;
 
     const/4 v1, 0x1
 
-    invoke-virtual {p3, v1}, LAi/a;->w(I)I
+    invoke-virtual {p3, v1}, LEi/a;->w(I)I
 
     move-result v1
 
     const/4 v2, 0x5
 
-    invoke-virtual {p3, v2}, LAi/a;->w(I)I
+    invoke-virtual {p3, v2}, LEi/a;->w(I)I
 
     move-result v2
 
     const/16 v3, 0x9
 
-    invoke-virtual {p3, v3}, LAi/a;->w(I)I
+    invoke-virtual {p3, v3}, LEi/a;->w(I)I
 
     move-result p3
 
@@ -101,13 +101,13 @@
 
     const/16 v1, 0xc
 
-    invoke-static {v0, p1, p2, v1}, LAi/c;->a(Landroid/content/Context;JI)Ljava/lang/String;
+    invoke-static {v0, p1, p2, v1}, LEi/c;->a(Landroid/content/Context;JI)Ljava/lang/String;
 
     move-result-object p1
 
     const-string p2, " "
 
-    invoke-static {p3, p2, p1}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p2, p1}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -115,12 +115,12 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 p3, 0x38c
 
-    invoke-static {v0, p1, p2, p3}, LAi/c;->a(Landroid/content/Context;JI)Ljava/lang/String;
+    invoke-static {v0, p1, p2, p3}, LEi/c;->a(Landroid/content/Context;JI)Ljava/lang/String;
 
     move-result-object p1
 
@@ -128,7 +128,6 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -137,7 +136,7 @@
 
     iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    sget v1, LJi/x;->lunar_layout:I
+    sget v1, LNi/x;->lunar_layout:I
 
     invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -145,7 +144,7 @@
 
     check-cast v1, Landroid/widget/FrameLayout;
 
-    sget v2, LJi/x;->datetime_picker:I
+    sget v2, LNi/x;->datetime_picker:I
 
     invoke-virtual {v0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -153,7 +152,7 @@
 
     check-cast v2, Lmiuix/pickerwidget/widget/DateTimePicker;
 
-    sget v3, LJi/x;->lunar_button:I
+    sget v3, LNi/x;->lunar_button:I
 
     invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -161,7 +160,7 @@
 
     check-cast v3, Lmiuix/slidingwidget/widget/SlidingButton;
 
-    sget v4, LJi/x;->lunar_text:I
+    sget v4, LNi/x;->lunar_text:I
 
     invoke-virtual {v0, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -210,9 +209,9 @@
 
     if-eqz v6, :cond_2
 
-    new-instance v4, LJi/E;
+    new-instance v4, LNi/E;
 
-    invoke-direct {v4, p0, v3, v2}, LJi/E;-><init>(Lmiuix/preference/StretchablePickerPreference;Lmiuix/slidingwidget/widget/SlidingButton;Lmiuix/pickerwidget/widget/DateTimePicker;)V
+    invoke-direct {v4, p0, v3, v2}, LNi/E;-><init>(Lmiuix/preference/StretchablePickerPreference;Lmiuix/slidingwidget/widget/SlidingButton;Lmiuix/pickerwidget/widget/DateTimePicker;)V
 
     invoke-virtual {v1, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -245,9 +244,9 @@
 
     invoke-super {p0, p1}, Lmiuix/preference/StretchableWidgetPreference;->onBindViewHolder(Landroidx/preference/PreferenceViewHolder;)V
 
-    new-instance p1, LJi/G;
+    new-instance p1, LNi/G;
 
-    invoke-direct {p1, p0, v2}, LJi/G;-><init>(Lmiuix/preference/StretchablePickerPreference;Lmiuix/pickerwidget/widget/DateTimePicker;)V
+    invoke-direct {p1, p0, v2}, LNi/G;-><init>(Lmiuix/preference/StretchablePickerPreference;Lmiuix/pickerwidget/widget/DateTimePicker;)V
 
     invoke-virtual {v3, p1}, Lmiuix/slidingwidget/widget/SlidingButton;->setOnPerformCheckedChangeListener(Landroid/widget/CompoundButton$OnCheckedChangeListener;)V
 
@@ -257,11 +256,11 @@
 
     move-result-wide v0
 
-    invoke-virtual {p0, v0, v1, p1}, Lmiuix/preference/StretchablePickerPreference;->i(JZ)V
+    invoke-virtual {p0, v0, v1, p1}, Lmiuix/preference/StretchablePickerPreference;->h(JZ)V
 
-    new-instance p1, LJi/F;
+    new-instance p1, LNi/F;
 
-    invoke-direct {p1, p0}, LJi/F;-><init>(Lmiuix/preference/StretchablePickerPreference;)V
+    invoke-direct {p1, p0}, LNi/F;-><init>(Lmiuix/preference/StretchablePickerPreference;)V
 
     invoke-virtual {v2, p1}, Lmiuix/pickerwidget/widget/DateTimePicker;->setOnTimeChangedListener(Lmiuix/pickerwidget/widget/DateTimePicker$c;)V
 

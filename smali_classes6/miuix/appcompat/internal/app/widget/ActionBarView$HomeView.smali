@@ -36,7 +36,7 @@
 
     move-result-object p1
 
-    sget p2, LCh/a$f;->miuix_appcompat_action_bar_title_view_padding_horizontal:I
+    sget p2, LGh/a$f;->miuix_appcompat_action_bar_title_view_padding_horizontal:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -136,7 +136,7 @@
 
     invoke-super {p0}, Landroid/view/View;->onFinishInflate()V
 
-    sget v2, LCh/a$h;->up:I
+    sget v2, LGh/a$h;->up:I
 
     invoke-virtual {p0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -146,7 +146,7 @@
 
     iput-object v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
 
-    sget v2, LCh/a$h;->home:I
+    sget v2, LGh/a$h;->home:I
 
     invoke-virtual {p0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -215,160 +215,183 @@
 .end method
 
 .method public final onLayout(ZIIII)V
-    .locals 8
+    .locals 9
 
-    sub-int/2addr p5, p3
+    sub-int v1, p5, p3
 
-    div-int/lit8 p5, p5, 0x2
+    div-int/lit8 v6, v1, 0x2
 
     invoke-virtual {p0}, Landroid/view/View;->getLayoutDirection()I
 
-    move-result p1
+    move-result v1
 
-    const/4 p3, 0x0
+    const/4 v2, 0x0
 
-    const/4 v0, 0x1
+    const/4 v3, 0x1
 
-    if-ne p1, v0, :cond_0
+    if-ne v1, v3, :cond_0
+
+    move v7, v3
 
     goto :goto_0
 
     :cond_0
-    move v0, p3
+    move v7, v2
 
     :goto_0
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
 
-    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+    invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
 
-    move-result p1
+    move-result v1
 
-    const/16 v1, 0x8
+    const/16 v3, 0x8
 
-    if-eq p1, v1, :cond_2
-
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
-
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object p1
-
-    check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
-
-    iget-object p3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
-
-    invoke-virtual {p3}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result p3
+    if-eq v1, v3, :cond_2
 
     iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
 
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v1
+
+    move-object v8, v1
+
+    check-cast v8, Landroid/widget/FrameLayout$LayoutParams;
+
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v1
 
-    div-int/lit8 v2, p3, 0x2
+    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
 
-    sub-int v5, p5, v2
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
-    iget-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
-
-    const/4 v4, 0x0
-
-    add-int v7, v5, p3
-
-    move-object v2, p0
-
-    move v6, v1
-
-    invoke-static/range {v2 .. v7}, Lni/h;->e(Landroid/view/ViewGroup;Landroid/view/View;IIII)V
-
-    iget p3, p1, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
-
-    add-int/2addr p3, v1
-
-    iget p1, p1, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
-
-    add-int/2addr p3, p1
-
-    if-eqz v0, :cond_1
-
-    sub-int/2addr p4, p3
-
-    goto :goto_1
-
-    :cond_1
-    add-int/2addr p2, p3
-
-    :cond_2
-    :goto_1
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
-
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object p1
-
-    check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
-
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v0
-
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
-
-    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v1
-
-    sub-int/2addr p4, p2
-
-    iget p2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->e:I
-
-    sub-int/2addr p4, p2
-
-    div-int/lit8 p4, p4, 0x2
-
-    invoke-virtual {p1}, Landroid/view/ViewGroup$MarginLayoutParams;->getMarginStart()I
-
-    move-result p2
+    move-result v4
 
     div-int/lit8 v2, v1, 0x2
 
-    sub-int/2addr p4, v2
+    sub-int v3, v6, v2
 
-    invoke-static {p2, p4}, Ljava/lang/Math;->max(II)I
+    move v2, v1
 
-    move-result p2
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
 
-    add-int v4, p2, p3
+    move v5, v2
 
-    iget p1, p1, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+    const/4 v2, 0x0
 
-    div-int/lit8 p2, v0, 0x2
+    add-int/2addr v5, v3
 
-    sub-int/2addr p5, p2
+    move-object v0, p0
 
-    invoke-static {p1, p5}, Ljava/lang/Math;->max(II)I
+    invoke-static/range {v0 .. v5}, Lri/h;->e(Landroid/view/ViewGroup;Landroid/view/View;IIII)V
+
+    iget v1, v8, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
+
+    add-int/2addr v1, v4
+
+    iget v2, v8, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
+
+    add-int/2addr v2, v1
+
+    if-eqz v7, :cond_1
+
+    sub-int v1, p4, v2
+
+    move v3, v2
+
+    move v2, v1
+
+    move v1, p2
+
+    goto :goto_2
+
+    :cond_1
+    add-int v1, p2, v2
+
+    :goto_1
+    move v3, v2
+
+    move v2, p4
+
+    goto :goto_2
+
+    :cond_2
+    move v1, p2
+
+    goto :goto_1
+
+    :goto_2
+    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
+
+    invoke-virtual {v4}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v4
+
+    check-cast v4, Landroid/widget/FrameLayout$LayoutParams;
+
+    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
+
+    invoke-virtual {v5}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v5
 
-    iget-object v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
+    iget-object v7, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
 
-    add-int v6, v4, v1
+    invoke-virtual {v7}, Landroid/view/View;->getMeasuredWidth()I
 
-    add-int v7, v5, v0
+    move-result v7
 
-    move-object v2, p0
+    sub-int/2addr v2, v1
 
-    invoke-static/range {v2 .. v7}, Lni/h;->e(Landroid/view/ViewGroup;Landroid/view/View;IIII)V
+    iget v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->e:I
+
+    sub-int/2addr v2, v1
+
+    div-int/lit8 v2, v2, 0x2
+
+    invoke-virtual {v4}, Landroid/view/ViewGroup$MarginLayoutParams;->getMarginStart()I
+
+    move-result v1
+
+    div-int/lit8 v8, v7, 0x2
+
+    sub-int/2addr v2, v8
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    add-int v2, v1, v3
+
+    iget v1, v4, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    div-int/lit8 v3, v5, 0x2
+
+    sub-int/2addr v6, v3
+
+    invoke-static {v1, v6}, Ljava/lang/Math;->max(II)I
+
+    move-result v3
+
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
+
+    add-int v4, v2, v7
+
+    add-int/2addr v5, v3
+
+    move-object v0, p0
+
+    invoke-static/range {v0 .. v5}, Lri/h;->e(Landroid/view/ViewGroup;Landroid/view/View;IIII)V
 
     return-void
 .end method
 
 .method public final onMeasure(II)V
-    .locals 11
+    .locals 12
 
     iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
 
@@ -384,187 +407,192 @@
 
     invoke-virtual/range {v0 .. v5}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
+    iget-object p0, v0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
 
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v0
+    move-result-object p0
 
-    check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
+    check-cast p0, Landroid/widget/FrameLayout$LayoutParams;
 
-    iget v1, v0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
+    iget p1, p0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
 
-    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
+    iget-object p2, v0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
 
-    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v2
-
-    add-int/2addr v2, v1
-
-    iget v1, v0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
-
-    add-int/2addr v2, v1
-
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
-
-    invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
-
-    move-result v1
-
-    const/16 v4, 0x8
-
-    if-ne v1, v4, :cond_0
-
-    move v2, v3
-
-    :cond_0
-    iget v1, v0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
-
-    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
-
-    invoke-virtual {v5}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v5
-
-    add-int/2addr v5, v1
-
-    iget v0, v0, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr v0, v5
-
-    iget-object v6, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
-
-    const/4 v10, 0x0
-
-    move-object v5, p0
-
-    move v7, p1
-
-    move v8, v2
-
-    move v9, p2
-
-    invoke-virtual/range {v5 .. v10}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
-
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
-
-    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
-
-    iget v5, v1, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
-
-    iget-object v6, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
-
-    invoke-virtual {v6}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v6
-
-    add-int/2addr v6, v5
-
-    iget v5, v1, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
-
-    add-int/2addr v6, v5
-
-    iget-object v5, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
-
-    invoke-virtual {v5}, Landroid/view/View;->getVisibility()I
-
-    move-result v5
-
-    if-ne v5, v4, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    move v3, v6
-
-    :goto_0
-    add-int/2addr v2, v3
-
-    if-lez v2, :cond_2
-
-    iget v3, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->e:I
-
-    add-int/2addr v2, v3
-
-    :cond_2
-    iget v3, v1, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
-
-    iget-object v4, p0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
-
-    invoke-virtual {v4}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v4
-
-    add-int/2addr v4, v3
-
-    iget v1, v1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr v4, v1
-
-    invoke-static {v0, v4}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getMode(I)I
-
-    move-result v1
-
-    invoke-static {p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
-
-    move-result v3
-
-    invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
-
-    move-result p1
-
-    invoke-static {p2}, Landroid/view/View$MeasureSpec;->getSize(I)I
+    invoke-virtual {p2}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result p2
 
-    const/high16 v4, 0x40000000    # 2.0f
+    add-int/2addr p2, p1
 
-    const/high16 v5, -0x80000000
+    iget p1, p0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
 
-    if-eq v1, v5, :cond_4
+    add-int/2addr p2, p1
 
-    if-eq v1, v4, :cond_3
+    iget-object p1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
+
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+
+    move-result p1
+
+    const/4 v1, 0x0
+
+    const/16 v3, 0x8
+
+    if-ne p1, v3, :cond_0
+
+    move v9, v1
+
+    goto :goto_0
+
+    :cond_0
+    move v9, p2
+
+    :goto_0
+    iget p1, p0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    iget-object p2, v0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->a:Landroid/widget/ImageView;
+
+    invoke-virtual {p2}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result p2
+
+    add-int/2addr p2, p1
+
+    iget p0, p0, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
+
+    add-int/2addr p2, p0
+
+    iget-object v7, v0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
+
+    const/4 v11, 0x0
+
+    move-object v6, v0
+
+    move v8, v2
+
+    move v10, v4
+
+    invoke-virtual/range {v6 .. v11}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
+
+    iget-object p0, v0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
+
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/widget/FrameLayout$LayoutParams;
+
+    iget p1, p0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
+
+    iget-object v5, v0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
+
+    invoke-virtual {v5}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v5
+
+    add-int/2addr v5, p1
+
+    iget p1, p0, Landroid/widget/FrameLayout$LayoutParams;->rightMargin:I
+
+    add-int/2addr v5, p1
+
+    iget-object p1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
+
+    invoke-virtual {p1}, Landroid/view/View;->getVisibility()I
+
+    move-result p1
+
+    if-ne p1, v3, :cond_1
 
     goto :goto_1
 
-    :cond_3
-    move v2, p1
+    :cond_1
+    move v1, v5
 
-    goto :goto_1
+    :goto_1
+    add-int/2addr v9, v1
 
-    :cond_4
-    invoke-static {v2, p1}, Ljava/lang/Math;->min(II)I
+    if-lez v9, :cond_2
+
+    iget p1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->e:I
+
+    add-int/2addr v9, p1
+
+    :cond_2
+    iget p1, p0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarView$HomeView;->b:Landroid/widget/ImageView;
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v1
+
+    add-int/2addr v1, p1
+
+    iget p0, p0, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
+
+    add-int/2addr v1, p0
+
+    invoke-static {p2, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result p0
+
+    invoke-static {v2}, Landroid/view/View$MeasureSpec;->getMode(I)I
+
+    move-result p1
+
+    invoke-static {v4}, Landroid/view/View$MeasureSpec;->getMode(I)I
+
+    move-result p2
+
+    invoke-static {v2}, Landroid/view/View$MeasureSpec;->getSize(I)I
+
+    move-result v1
+
+    invoke-static {v4}, Landroid/view/View$MeasureSpec;->getSize(I)I
 
     move-result v2
 
-    :goto_1
-    if-eq v3, v5, :cond_6
+    const/high16 v3, 0x40000000    # 2.0f
 
-    if-eq v3, v4, :cond_5
+    const/high16 v4, -0x80000000
 
-    goto :goto_2
+    if-eq p1, v4, :cond_4
 
-    :cond_5
-    move v0, p2
+    if-eq p1, v3, :cond_3
 
     goto :goto_2
 
-    :cond_6
-    invoke-static {v0, p2}, Ljava/lang/Math;->min(II)I
+    :cond_3
+    move v9, v1
 
-    move-result v0
+    goto :goto_2
+
+    :cond_4
+    invoke-static {v9, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result v9
 
     :goto_2
-    invoke-virtual {p0, v2, v0}, Landroid/view/View;->setMeasuredDimension(II)V
+    if-eq p2, v4, :cond_6
+
+    if-eq p2, v3, :cond_5
+
+    goto :goto_3
+
+    :cond_5
+    move p0, v2
+
+    goto :goto_3
+
+    :cond_6
+    invoke-static {p0, v2}, Ljava/lang/Math;->min(II)I
+
+    move-result p0
+
+    :goto_3
+    invoke-virtual {v0, v9, p0}, Landroid/view/View;->setMeasuredDimension(II)V
 
     return-void
 .end method

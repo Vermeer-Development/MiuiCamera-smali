@@ -95,12 +95,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -123,12 +122,11 @@
 
     iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
 
-    :goto_0
     return p0
 
     :cond_1

@@ -3,4 +3,4 @@
 .source "SourceFile"
 
 # interfaces
-.implements LS3/a;
+.implements LU3/a;

@@ -89,7 +89,7 @@
 
     iput-object v0, p0, Lcom/google/zxing/common/ECIStringBuilder;->currentBytes:Ljava/lang/StringBuilder;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v1, p0, Lcom/google/zxing/common/ECIStringBuilder;->currentBytes:Ljava/lang/StringBuilder;
@@ -102,7 +102,7 @@
 
     iput-object v0, p0, Lcom/google/zxing/common/ECIStringBuilder;->currentBytes:Ljava/lang/StringBuilder;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object v0, p0, Lcom/google/zxing/common/ECIStringBuilder;->currentBytes:Ljava/lang/StringBuilder;
@@ -145,7 +145,7 @@
 
     iput-object v1, p0, Lcom/google/zxing/common/ECIStringBuilder;->result:Ljava/lang/StringBuilder;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     new-instance v2, Ljava/lang/String;
@@ -157,7 +157,6 @@
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -285,12 +284,11 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -319,13 +317,12 @@
 
     const-string p0, ""
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method

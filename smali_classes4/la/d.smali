@@ -4,66 +4,84 @@
 
 
 # static fields
-.field public static final a:Le3/a;
+.field public static a:Landroid/app/Application;
 
-.field public static final b:Lkf/n;
+.field public static final b:Lnf/l;
 
-.field public static final c:Ljava/util/concurrent/atomic/AtomicInteger;
-
-.field public static final d:Ljava/io/File;
-
-.field public static final e:Lla/d$a;
+.field public static final c:Lnf/l;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 2
 
-    new-instance v0, Le3/a;
+    new-instance v0, LM4/n;
 
-    invoke-direct {v0}, Le3/a;-><init>()V
+    const/4 v1, 0x7
 
-    sput-object v0, Lla/d;->a:Le3/a;
+    invoke-direct {v0, v1}, LM4/n;-><init>(I)V
 
-    new-instance v0, LK4/g;
-
-    const/4 v1, 0x5
-
-    invoke-direct {v0, v1}, LK4/g;-><init>(I)V
-
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    sput-object v0, Lla/d;->b:Lkf/n;
+    sput-object v0, Lla/d;->b:Lnf/l;
 
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;
+    new-instance v0, LM4/o;
 
-    invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>()V
+    const/4 v1, 0x6
 
-    sput-object v0, Lla/d;->c:Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-direct {v0, v1}, LM4/o;-><init>(I)V
 
-    new-instance v0, Ljava/io/File;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
-    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getContext()Landroid/content/Context;
+    new-instance v0, LI7/a;
 
-    move-result-object v1
+    const/4 v1, 0x5
 
-    invoke-virtual {v1}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+    invoke-direct {v0, v1}, LI7/a;-><init>(I)V
 
-    move-result-object v1
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
-    const-string v2, "hand_gesture_model"
+    new-instance v0, LM4/p;
 
-    invoke-direct {v0, v1, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    const/4 v1, 0x7
 
-    sput-object v0, Lla/d;->d:Ljava/io/File;
+    invoke-direct {v0, v1}, LM4/p;-><init>(I)V
 
-    new-instance v0, Lla/d$a;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    move-result-object v0
 
-    sput-object v0, Lla/d;->e:Lla/d$a;
+    sput-object v0, Lla/d;->c:Lnf/l;
 
     return-void
+.end method
+
+.method public static final a()Lla/a;
+    .locals 1
+
+    sget-object v0, Lla/d;->c:Lnf/l;
+
+    invoke-virtual {v0}, Lnf/l;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lla/a;
+
+    return-object v0
+.end method
+
+.method public static final b()Lla/b;
+    .locals 1
+
+    sget-object v0, Lla/d;->b:Lnf/l;
+
+    invoke-virtual {v0}, Lnf/l;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lla/b;
+
+    return-object v0
 .end method

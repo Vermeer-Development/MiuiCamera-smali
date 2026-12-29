@@ -25,7 +25,7 @@
 # instance fields
 .field public a:Ljava/util/ArrayList;
 
-.field public b:LL2/h;
+.field public b:LAc/x;
 
 
 # direct methods
@@ -108,11 +108,9 @@
 
     new-instance v0, Lcom/android/camera/fragment/E;
 
-    iget-object p0, p0, Lcom/android/camera/fragment/FragmentPanelDemo$DemoAdapter;->b:LL2/h;
+    iget-object p0, p0, Lcom/android/camera/fragment/FragmentPanelDemo$DemoAdapter;->b:LAc/x;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1, p0, p2}, Lcom/android/camera/fragment/E;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, p0, p2}, Lcom/android/camera/fragment/E;-><init>(LAc/x;Lcom/android/camera/fragment/FragmentPanelDemo$a;)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -132,7 +130,7 @@
 
     const/4 p2, 0x0
 
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

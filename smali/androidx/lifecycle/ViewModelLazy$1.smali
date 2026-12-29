@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/lifecycle/ViewModelLazy;-><init>(LGf/d;Lzf/a;Lzf/a;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    value = Landroidx/lifecycle/ViewModelLazy;-><init>(LJf/d;LCf/a;LCf/a;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
+        "LCf/a<",
         "Landroidx/lifecycle/viewmodel/CreationExtras$Empty;",
         ">;"
     }

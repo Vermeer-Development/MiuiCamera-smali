@@ -24,7 +24,7 @@
         "combinedBundle",
         "",
         "isReset",
-        "Lkf/A;",
+        "Lnf/x;",
         "setCombinedConfig",
         "(Lcom/faceunity/core/entity/FUBundleData;Z)V",
         "Lcom/faceunity/core/entity/FUColorRGBData;",
@@ -429,7 +429,7 @@
 
 # direct methods
 .method public constructor <init>(Lcom/faceunity/core/entity/FUBundleData;)V
-    .locals 20
+    .locals 19
 
     move-object/from16 v0, p0
 
@@ -447,7 +447,7 @@
 
     iput-wide v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mCurrentFilterScale:D
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v3, Lcom/faceunity/core/entity/FUColorRGBData;
 
     const-wide/16 v8, 0x0
 
@@ -457,17 +457,15 @@
 
     const-wide/16 v6, 0x0
 
-    move-object v3, v1
-
     invoke-direct/range {v3 .. v11}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mLipColor:Lcom/faceunity/core/entity/FUColorRGBData;
+    iput-object v3, v0, Lcom/faceunity/core/model/makeup/Makeup;->mLipColor:Lcom/faceunity/core/entity/FUColorRGBData;
 
     sget-object v1, Lcom/faceunity/core/model/makeup/Makeup$VersionFlagEnum;->V1:Lcom/faceunity/core/model/makeup/Makeup$VersionFlagEnum;
 
     iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mLipColorVersion:Lcom/faceunity/core/model/makeup/Makeup$VersionFlagEnum;
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
 
     const-wide/16 v7, 0x0
 
@@ -477,123 +475,191 @@
 
     const-wide/16 v5, 0x0
 
-    move-object v2, v1
-
     invoke-direct/range {v2 .. v10}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mLipColor2:Lcom/faceunity/core/entity/FUColorRGBData;
+    iput-object v2, v0, Lcom/faceunity/core/model/makeup/Makeup;->mLipColor2:Lcom/faceunity/core/entity/FUColorRGBData;
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v3, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    const-wide/16 v16, 0x0
+    const-wide/16 v8, 0x0
 
-    const-wide/16 v18, 0x0
+    const-wide/16 v10, 0x0
+
+    const-wide/16 v4, 0x0
+
+    const-wide/16 v6, 0x0
+
+    invoke-direct/range {v3 .. v11}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    iput-object v3, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeLinerColor:Lcom/faceunity/core/entity/FUColorRGBData;
+
+    new-instance v4, Lcom/faceunity/core/entity/FUColorRGBData;
+
+    const-wide/16 v9, 0x0
+
+    const-wide/16 v11, 0x0
+
+    const-wide/16 v5, 0x0
+
+    const-wide/16 v7, 0x0
+
+    invoke-direct/range {v4 .. v12}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    iput-object v4, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeLashColor:Lcom/faceunity/core/entity/FUColorRGBData;
+
+    new-instance v5, Lcom/faceunity/core/entity/FUColorRGBData;
+
+    const-wide/16 v10, 0x0
+
+    const-wide/16 v12, 0x0
+
+    const-wide/16 v6, 0x0
+
+    const-wide/16 v8, 0x0
+
+    invoke-direct/range {v5 .. v13}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    iput-object v5, v0, Lcom/faceunity/core/model/makeup/Makeup;->mBlusherColor:Lcom/faceunity/core/entity/FUColorRGBData;
+
+    new-instance v6, Lcom/faceunity/core/entity/FUColorRGBData;
+
+    const-wide/16 v11, 0x0
+
+    const-wide/16 v13, 0x0
+
+    const-wide/16 v7, 0x0
+
+    const-wide/16 v9, 0x0
+
+    invoke-direct/range {v6 .. v14}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    iput-object v6, v0, Lcom/faceunity/core/model/makeup/Makeup;->mBlusherColor2:Lcom/faceunity/core/entity/FUColorRGBData;
+
+    new-instance v7, Lcom/faceunity/core/entity/FUColorRGBData;
 
     const-wide/16 v12, 0x0
 
     const-wide/16 v14, 0x0
 
-    move-object v11, v1
+    const-wide/16 v8, 0x0
 
-    invoke-direct/range {v11 .. v19}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v10, 0x0
 
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeLinerColor:Lcom/faceunity/core/entity/FUColorRGBData;
+    invoke-direct/range {v7 .. v15}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
+    iput-object v7, v0, Lcom/faceunity/core/model/makeup/Makeup;->mFoundationColor:Lcom/faceunity/core/entity/FUColorRGBData;
 
-    move-object v2, v1
+    new-instance v8, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    invoke-direct/range {v2 .. v10}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v13, 0x0
 
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeLashColor:Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v15, 0x0
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v9, 0x0
 
-    move-object v11, v1
+    const-wide/16 v11, 0x0
 
-    invoke-direct/range {v11 .. v19}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    invoke-direct/range {v8 .. v16}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mBlusherColor:Lcom/faceunity/core/entity/FUColorRGBData;
+    iput-object v8, v0, Lcom/faceunity/core/model/makeup/Makeup;->mHighLightColor:Lcom/faceunity/core/entity/FUColorRGBData;
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v9, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    move-object v2, v1
+    const-wide/16 v14, 0x0
 
-    invoke-direct/range {v2 .. v10}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v16, 0x0
 
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mBlusherColor2:Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v10, 0x0
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v12, 0x0
 
-    move-object v11, v1
+    invoke-direct/range {v9 .. v17}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    invoke-direct/range {v11 .. v19}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    iput-object v9, v0, Lcom/faceunity/core/model/makeup/Makeup;->mShadowColor:Lcom/faceunity/core/entity/FUColorRGBData;
 
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mFoundationColor:Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v10, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v15, 0x0
 
-    move-object v2, v1
+    const-wide/16 v17, 0x0
 
-    invoke-direct/range {v2 .. v10}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v11, 0x0
 
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mHighLightColor:Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v13, 0x0
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
+    invoke-direct/range {v10 .. v18}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    move-object v11, v1
-
-    invoke-direct/range {v11 .. v19}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
-
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mShadowColor:Lcom/faceunity/core/entity/FUColorRGBData;
+    iput-object v10, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeBrowColor:Lcom/faceunity/core/entity/FUColorRGBData;
 
     new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    move-object v2, v1
+    const-wide/16 v6, 0x0
 
-    invoke-direct/range {v2 .. v10}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v8, 0x0
 
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeBrowColor:Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v2, 0x0
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v4, 0x0
 
-    move-object v11, v1
-
-    invoke-direct/range {v11 .. v19}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    invoke-direct/range {v1 .. v9}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
     iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mPupilColor:Lcom/faceunity/core/entity/FUColorRGBData;
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    move-object v2, v1
+    const-wide/16 v7, 0x0
 
-    invoke-direct/range {v2 .. v10}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v9, 0x0
 
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeShadowColor:Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v3, 0x0
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
-
-    move-object v11, v1
-
-    invoke-direct/range {v11 .. v19}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
-
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeShadowColor2:Lcom/faceunity/core/entity/FUColorRGBData;
-
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
-
-    move-object v2, v1
+    const-wide/16 v5, 0x0
 
     invoke-direct/range {v2 .. v10}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeShadowColor3:Lcom/faceunity/core/entity/FUColorRGBData;
+    iput-object v2, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeShadowColor:Lcom/faceunity/core/entity/FUColorRGBData;
 
-    new-instance v1, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v3, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    move-object v11, v1
+    const-wide/16 v8, 0x0
 
-    invoke-direct/range {v11 .. v19}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v10, 0x0
 
-    iput-object v1, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeShadowColor4:Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v4, 0x0
+
+    const-wide/16 v6, 0x0
+
+    invoke-direct/range {v3 .. v11}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    iput-object v3, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeShadowColor2:Lcom/faceunity/core/entity/FUColorRGBData;
+
+    new-instance v4, Lcom/faceunity/core/entity/FUColorRGBData;
+
+    const-wide/16 v9, 0x0
+
+    const-wide/16 v11, 0x0
+
+    const-wide/16 v5, 0x0
+
+    const-wide/16 v7, 0x0
+
+    invoke-direct/range {v4 .. v12}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    iput-object v4, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeShadowColor3:Lcom/faceunity/core/entity/FUColorRGBData;
+
+    new-instance v5, Lcom/faceunity/core/entity/FUColorRGBData;
+
+    const-wide/16 v10, 0x0
+
+    const-wide/16 v12, 0x0
+
+    const-wide/16 v6, 0x0
+
+    const-wide/16 v8, 0x0
+
+    invoke-direct/range {v5 .. v13}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    iput-object v5, v0, Lcom/faceunity/core/model/makeup/Makeup;->mEyeShadowColor4:Lcom/faceunity/core/entity/FUColorRGBData;
 
     return-void
 .end method
@@ -1215,7 +1281,7 @@
 .end method
 
 .method private final resetMakeup()V
-    .locals 21
+    .locals 20
 
     move-object/from16 v0, p0
 
@@ -1293,7 +1359,7 @@
 
     invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setShadowBundle(Lcom/faceunity/core/entity/FUBundleData;)V
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v3, Lcom/faceunity/core/entity/FUColorRGBData;
 
     const-wide/16 v8, 0x0
 
@@ -1303,131 +1369,205 @@
 
     const-wide/16 v6, 0x0
 
-    move-object v3, v2
-
     invoke-direct/range {v3 .. v11}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setLipColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    invoke-virtual {v0, v3}, Lcom/faceunity/core/model/makeup/Makeup;->setLipColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v4, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    const-wide/16 v17, 0x0
+    const-wide/16 v9, 0x0
 
-    const-wide/16 v19, 0x0
+    const-wide/16 v11, 0x0
+
+    const-wide/16 v5, 0x0
+
+    const-wide/16 v7, 0x0
+
+    invoke-direct/range {v4 .. v12}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    invoke-virtual {v0, v4}, Lcom/faceunity/core/model/makeup/Makeup;->setLipColor2(Lcom/faceunity/core/entity/FUColorRGBData;)V
+
+    new-instance v5, Lcom/faceunity/core/entity/FUColorRGBData;
+
+    const-wide/16 v10, 0x0
+
+    const-wide/16 v12, 0x0
+
+    const-wide/16 v6, 0x0
+
+    const-wide/16 v8, 0x0
+
+    invoke-direct/range {v5 .. v13}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    invoke-virtual {v0, v5}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeLinerColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
+
+    new-instance v6, Lcom/faceunity/core/entity/FUColorRGBData;
+
+    const-wide/16 v11, 0x0
+
+    const-wide/16 v13, 0x0
+
+    const-wide/16 v7, 0x0
+
+    const-wide/16 v9, 0x0
+
+    invoke-direct/range {v6 .. v14}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    invoke-virtual {v0, v6}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeLashColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
+
+    new-instance v7, Lcom/faceunity/core/entity/FUColorRGBData;
+
+    const-wide/16 v12, 0x0
+
+    const-wide/16 v14, 0x0
+
+    const-wide/16 v8, 0x0
+
+    const-wide/16 v10, 0x0
+
+    invoke-direct/range {v7 .. v15}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    invoke-virtual {v0, v7}, Lcom/faceunity/core/model/makeup/Makeup;->setBlusherColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
+
+    new-instance v8, Lcom/faceunity/core/entity/FUColorRGBData;
 
     const-wide/16 v13, 0x0
 
     const-wide/16 v15, 0x0
 
-    move-object v12, v2
+    const-wide/16 v9, 0x0
 
-    invoke-direct/range {v12 .. v20}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v11, 0x0
 
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setLipColor2(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    invoke-direct/range {v8 .. v16}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
+    invoke-virtual {v0, v8}, Lcom/faceunity/core/model/makeup/Makeup;->setBlusherColor2(Lcom/faceunity/core/entity/FUColorRGBData;)V
 
-    move-object v3, v2
+    new-instance v9, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    invoke-direct/range {v3 .. v11}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v14, 0x0
 
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeLinerColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    const-wide/16 v16, 0x0
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v10, 0x0
 
-    move-object v12, v2
+    const-wide/16 v12, 0x0
 
-    invoke-direct/range {v12 .. v20}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    invoke-direct/range {v9 .. v17}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeLashColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    invoke-virtual {v0, v9}, Lcom/faceunity/core/model/makeup/Makeup;->setFoundationColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v10, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    move-object v3, v2
+    const-wide/16 v15, 0x0
 
-    invoke-direct/range {v3 .. v11}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v17, 0x0
 
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setBlusherColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    const-wide/16 v11, 0x0
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v13, 0x0
 
-    move-object v12, v2
+    invoke-direct/range {v10 .. v18}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    invoke-direct/range {v12 .. v20}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    invoke-virtual {v0, v10}, Lcom/faceunity/core/model/makeup/Makeup;->setHighLightColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
 
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setBlusherColor2(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    new-instance v11, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v16, 0x0
 
-    move-object v3, v2
+    const-wide/16 v18, 0x0
 
-    invoke-direct/range {v3 .. v11}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v12, 0x0
 
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setFoundationColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    const-wide/16 v14, 0x0
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
+    invoke-direct/range {v11 .. v19}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    move-object v12, v2
-
-    invoke-direct/range {v12 .. v20}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
-
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setHighLightColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    invoke-virtual {v0, v11}, Lcom/faceunity/core/model/makeup/Makeup;->setShadowColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
 
     new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    move-object v3, v2
+    const-wide/16 v7, 0x0
 
-    invoke-direct/range {v3 .. v11}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v9, 0x0
 
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setShadowColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    const-wide/16 v3, 0x0
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v5, 0x0
 
-    move-object v12, v2
-
-    invoke-direct/range {v12 .. v20}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    invoke-direct/range {v2 .. v10}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
     invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeBrowColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v3, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    move-object v3, v2
+    const-wide/16 v8, 0x0
 
-    invoke-direct/range {v3 .. v11}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v10, 0x0
 
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setPupilColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    const-wide/16 v4, 0x0
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
-
-    move-object v12, v2
-
-    invoke-direct/range {v12 .. v20}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
-
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeShadowColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
-
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
-
-    move-object v3, v2
+    const-wide/16 v6, 0x0
 
     invoke-direct/range {v3 .. v11}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeShadowColor2(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    invoke-virtual {v0, v3}, Lcom/faceunity/core/model/makeup/Makeup;->setPupilColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v4, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    move-object v12, v2
+    const-wide/16 v9, 0x0
 
-    invoke-direct/range {v12 .. v20}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    const-wide/16 v11, 0x0
 
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeShadowColor3(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    const-wide/16 v5, 0x0
 
-    new-instance v2, Lcom/faceunity/core/entity/FUColorRGBData;
+    const-wide/16 v7, 0x0
 
-    move-object v3, v2
+    invoke-direct/range {v4 .. v12}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    invoke-direct/range {v3 .. v11}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+    invoke-virtual {v0, v4}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeShadowColor(Lcom/faceunity/core/entity/FUColorRGBData;)V
 
-    invoke-virtual {v0, v2}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeShadowColor4(Lcom/faceunity/core/entity/FUColorRGBData;)V
+    new-instance v5, Lcom/faceunity/core/entity/FUColorRGBData;
+
+    const-wide/16 v10, 0x0
+
+    const-wide/16 v12, 0x0
+
+    const-wide/16 v6, 0x0
+
+    const-wide/16 v8, 0x0
+
+    invoke-direct/range {v5 .. v13}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    invoke-virtual {v0, v5}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeShadowColor2(Lcom/faceunity/core/entity/FUColorRGBData;)V
+
+    new-instance v6, Lcom/faceunity/core/entity/FUColorRGBData;
+
+    const-wide/16 v11, 0x0
+
+    const-wide/16 v13, 0x0
+
+    const-wide/16 v7, 0x0
+
+    const-wide/16 v9, 0x0
+
+    invoke-direct/range {v6 .. v14}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    invoke-virtual {v0, v6}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeShadowColor3(Lcom/faceunity/core/entity/FUColorRGBData;)V
+
+    new-instance v7, Lcom/faceunity/core/entity/FUColorRGBData;
+
+    const-wide/16 v12, 0x0
+
+    const-wide/16 v14, 0x0
+
+    const-wide/16 v8, 0x0
+
+    const-wide/16 v10, 0x0
+
+    invoke-direct/range {v7 .. v15}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
+
+    invoke-virtual {v0, v7}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeShadowColor4(Lcom/faceunity/core/entity/FUColorRGBData;)V
 
     invoke-virtual {v0, v1}, Lcom/faceunity/core/model/makeup/Makeup;->setEyeShadowTexBlend(I)V
 
@@ -1484,7 +1624,7 @@
 
 # virtual methods
 .method public buildFUFeaturesData$lib_core_release()Lcom/faceunity/core/entity/FUFeaturesData;
-    .locals 11
+    .locals 10
 
     invoke-direct {p0}, Lcom/faceunity/core/model/makeup/Makeup;->getFieldParams()Ljava/util/LinkedHashMap;
 
@@ -1509,7 +1649,7 @@
 
     invoke-virtual {p0, v0}, Lcom/faceunity/core/model/BaseSingleModel;->setHasLoaded$lib_core_release(Z)V
 
-    new-instance v10, Lcom/faceunity/core/entity/FUFeaturesData;
+    new-instance v0, Lcom/faceunity/core/entity/FUFeaturesData;
 
     invoke-virtual {p0}, Lcom/faceunity/core/model/BaseSingleModel;->getMModelId$lib_core_release()J
 
@@ -1527,11 +1667,9 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v10
-
     invoke-direct/range {v0 .. v9}, Lcom/faceunity/core/entity/FUFeaturesData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public final getBlusherBundle()Lcom/faceunity/core/entity/FUBundleData;
@@ -2153,7 +2291,7 @@
 
     if-nez p1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     if-eqz v0, :cond_2
@@ -2167,6 +2305,7 @@
 
     if-eqz v0, :cond_2
 
+    :goto_0
     return-void
 
     .line 15
@@ -2219,7 +2358,7 @@
 
     if-nez p1, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     if-eqz v4, :cond_2
@@ -2233,6 +2372,7 @@
 
     if-eqz v0, :cond_2
 
+    :goto_0
     return-void
 
     :cond_2
@@ -2252,7 +2392,9 @@
     .line 6
     invoke-direct {p0}, Lcom/faceunity/core/model/makeup/Makeup;->resetMakeup()V
 
-    goto :goto_0
+    move-object v5, p1
+
+    goto :goto_1
 
     .line 7
     :cond_3
@@ -2279,8 +2421,8 @@
     invoke-virtual/range {v1 .. v7}, Lcom/faceunity/core/controller/makeup/MakeupController;->updateCombinedConfig(JLcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;)V
 
     .line 10
-    :goto_0
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/model/makeup/SimpleMakeup;->setMCombinedBundle$lib_core_release(Lcom/faceunity/core/entity/FUBundleData;)V
+    :goto_1
+    invoke-virtual {p0, v5}, Lcom/faceunity/core/model/makeup/SimpleMakeup;->setMCombinedBundle$lib_core_release(Lcom/faceunity/core/entity/FUBundleData;)V
 
     return-void
 .end method

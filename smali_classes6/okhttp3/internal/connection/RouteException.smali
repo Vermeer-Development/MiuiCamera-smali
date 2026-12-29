@@ -17,7 +17,7 @@
         "<init>",
         "(Ljava/io/IOException;)V",
         "e",
-        "Lkf/A;",
+        "Lnf/x;",
         "addConnectException",
         "Ljava/io/IOException;",
         "getFirstConnectException",
@@ -71,7 +71,7 @@
 
     iget-object v0, p0, Lokhttp3/internal/connection/RouteException;->firstConnectException:Ljava/io/IOException;
 
-    invoke-static {v0, p1}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {v0, p1}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     iput-object p1, p0, Lokhttp3/internal/connection/RouteException;->lastConnectException:Ljava/io/IOException;
 

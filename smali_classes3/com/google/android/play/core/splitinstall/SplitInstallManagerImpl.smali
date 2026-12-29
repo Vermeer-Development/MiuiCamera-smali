@@ -284,9 +284,11 @@
 
     if-eqz p0, :cond_0
 
-    iget-object v0, p0, Landroid/content/pm/PackageInfo;->splitNames:[Ljava/lang/String;
+    iget-object p0, p0, Landroid/content/pm/PackageInfo;->splitNames:[Ljava/lang/String;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object p0
 
     :cond_0
     return-object v0

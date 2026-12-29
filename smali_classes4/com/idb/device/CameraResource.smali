@@ -103,14 +103,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p0}, Lcom/idb/device/CameraResource$CameraControl;->access$100(Lcom/idb/device/CameraResource$CameraControl;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -262,7 +261,8 @@
     :try_end_0
     .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    :cond_0
+    return-object v0
 
     :catch_0
     move-exception p0
@@ -273,11 +273,9 @@
 
     invoke-static {v0, v1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :cond_0
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public toJsonString()Ljava/lang/String;
@@ -291,13 +289,12 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method

@@ -11,7 +11,7 @@
     d2 = {
         "Landroidx/activity/Cancellable;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "cancel",
         "()V",
         "activity_release"

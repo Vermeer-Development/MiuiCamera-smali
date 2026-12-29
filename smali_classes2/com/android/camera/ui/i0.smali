@@ -114,7 +114,7 @@
 
     invoke-virtual {v1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    goto/16 :goto_2
+    return-void
 
     :cond_0
     iget-object v2, p0, Lcom/android/camera/ui/i0;->b:Lcom/android/camera/ui/RotateLayout;
@@ -167,7 +167,7 @@
 
     iput p1, p0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    sget p1, Ls0/e;->f:I
+    sget p1, Lu0/d;->f:I
 
     div-int/lit8 p1, p1, 0x6
 
@@ -194,7 +194,7 @@
 
     iput p1, p0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    sget p1, Ls0/e;->f:I
+    sget p1, Lu0/d;->f:I
 
     div-int/lit8 p1, p1, 0x6
 
@@ -221,7 +221,7 @@
 
     iput p1, p0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    sget p1, Ls0/e;->g:I
+    sget p1, Lu0/d;->g:I
 
     div-int/lit8 p1, p1, 0x6
 
@@ -248,7 +248,7 @@
 
     iput p1, p0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    sget p1, Ls0/e;->g:I
+    sget p1, Lu0/d;->g:I
 
     div-int/lit8 p1, p1, 0x6
 
@@ -280,6 +280,5 @@
 
     invoke-virtual {v1, v0, p4, p5}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    :goto_2
     return-void
 .end method

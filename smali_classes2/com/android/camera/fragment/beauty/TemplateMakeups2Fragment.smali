@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public C:LU5/a;
+.field public C:LW5/a;
 
 
 # direct methods
@@ -16,7 +16,7 @@
     return-void
 .end method
 
-.method public static aj(Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;Landroid/view/View;)V
+.method public static bj(Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;Landroid/view/View;)V
     .locals 8
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -25,7 +25,7 @@
 
     move-result-object v0
 
-    instance-of v0, v0, Lcom/android/camera/data/data/B;
+    instance-of v0, v0, Lcom/android/camera/data/data/A;
 
     if-eqz v0, :cond_3
 
@@ -33,9 +33,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/android/camera/data/data/B;
+    check-cast p1, Lcom/android/camera/data/data/A;
 
-    iget-boolean p1, p1, Lcom/android/camera/data/data/B;->g:Z
+    iget-boolean p1, p1, Lcom/android/camera/data/data/A;->g:Z
 
     if-eqz p1, :cond_3
 
@@ -43,19 +43,19 @@
 
     move-result-object p1
 
-    const v0, 0x7f140b4c
+    const v0, 0x7f140c23
 
     invoke-virtual {p1, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object p1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LU5/a;
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LW5/a;
 
     if-eqz v0, :cond_0
 
     invoke-virtual {v0}, Landroid/widget/Toast;->show()V
 
-    goto/16 :goto_1
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
@@ -68,7 +68,7 @@
 
     move-result v0
 
-    invoke-static {}, Ls0/e;->v()Z
+    invoke-static {}, Lu0/d;->v()Z
 
     move-result v1
 
@@ -103,7 +103,7 @@
 
     check-cast p1, [Landroid/text/style/URLSpan;
 
-    new-instance v3, LU5/a;
+    new-instance v3, LW5/a;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -123,7 +123,7 @@
 
     move-result-object v5
 
-    invoke-static {v5}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {v5}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result v5
 
@@ -133,21 +133,21 @@
     move v5, v2
 
     :goto_0
-    invoke-direct {v3, v4, v5}, LU5/a;-><init>(Landroid/content/Context;Z)V
+    invoke-direct {v3, v4, v5}, LW5/a;-><init>(Landroid/content/Context;Z)V
 
-    iput-object v3, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LU5/a;
+    iput-object v3, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LW5/a;
 
     const/4 v4, 0x1
 
     invoke-virtual {v3, v4}, Landroid/widget/Toast;->setDuration(I)V
 
-    iget-object v3, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LU5/a;
+    iget-object v3, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LW5/a;
 
-    invoke-virtual {v3, v1}, LU5/a;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v3, v1}, LW5/a;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object v3, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LU5/a;
+    iget-object v3, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LW5/a;
 
-    iget-object v3, v3, LU5/a;->b:Landroid/widget/TextView;
+    iget-object v3, v3, LW5/a;->b:Landroid/widget/TextView;
 
     new-instance v4, Landroid/text/SpannableStringBuilder;
 
@@ -165,15 +165,15 @@
 
     move-result-object p1
 
-    new-instance v7, Lcom/android/camera/fragment/beauty/H;
+    new-instance v7, Lcom/android/camera/fragment/beauty/F;
 
-    invoke-direct {v7, v4, v5, v1, v6}, Lcom/android/camera/fragment/beauty/H;-><init>(Landroid/text/SpannableStringBuilder;Ljava/util/concurrent/atomic/AtomicInteger;Landroid/text/Spanned;Ljava/util/concurrent/atomic/AtomicInteger;)V
+    invoke-direct {v7, v4, v5, v1, v6}, Lcom/android/camera/fragment/beauty/F;-><init>(Landroid/text/SpannableStringBuilder;Ljava/util/concurrent/atomic/AtomicInteger;Landroid/text/Spanned;Ljava/util/concurrent/atomic/AtomicInteger;)V
 
     invoke-interface {p1, v7}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
-    new-instance p1, Lcom/android/camera/fragment/beauty/I;
+    new-instance p1, Lcom/android/camera/fragment/beauty/G;
 
-    invoke-direct {p1, p0}, Lcom/android/camera/fragment/beauty/I;-><init>(Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;)V
+    invoke-direct {p1, p0}, Lcom/android/camera/fragment/beauty/G;-><init>(Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;)V
 
     invoke-virtual {v5}, Ljava/util/concurrent/atomic/AtomicInteger;->get()I
 
@@ -195,13 +195,13 @@
 
     invoke-virtual {v3, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LU5/a;
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LW5/a;
 
     const/16 v1, 0x50
 
     invoke-virtual {p1, v1, v2, v0}, Landroid/widget/Toast;->setGravity(III)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LU5/a;
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LW5/a;
 
     invoke-virtual {p1}, Landroid/widget/Toast;->show()V
 
@@ -211,14 +211,13 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0}, Lv4/a;->c(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1, v0}, Lx4/a;->c(ILjava/lang/String;Ljava/lang/String;)V
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
-.method public static synthetic bj(Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;Lcom/android/camera/data/data/B;)V
+.method public static synthetic cj(Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;Lcom/android/camera/data/data/A;)V
     .locals 3
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -229,7 +228,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, p1, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object v1, p1, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -243,12 +242,12 @@
 
     invoke-static {p0, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-boolean v1, p1, Lcom/android/camera/data/data/B;->g:Z
+    iput-boolean v1, p1, Lcom/android/camera/data/data/A;->g:Z
 
     return-void
 .end method
 
-.method public static synthetic cj(Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;)I
+.method public static synthetic dj(Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;)I
     .locals 0
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -258,7 +257,7 @@
 
 
 # virtual methods
-.method public final Mi()V
+.method public final Ni()V
     .locals 3
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -266,17 +265,17 @@
         type = 0x2
     .end annotation
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/S;
+    const-class v1, Ld0/Q;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/S;
+    check-cast v0, Ld0/Q;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -296,11 +295,11 @@
 
     if-eqz p0, :cond_0
 
-    new-instance v1, LA3/o;
+    new-instance v1, LC3/h0;
 
-    const/4 v2, 0x3
+    const/4 v2, 0x6
 
-    invoke-direct {v1, v0, v2}, LA3/o;-><init>(ZI)V
+    invoke-direct {v1, v0, v2}, LC3/h0;-><init>(ZI)V
 
     invoke-interface {p0, v1}, Ljava/lang/Iterable;->forEach(Ljava/util/function/Consumer;)V
 
@@ -308,19 +307,19 @@
     return-void
 .end method
 
-.method public final Ni()Ljava/lang/String;
+.method public final Oi()Ljava/lang/String;
     .locals 0
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {p0}, Lcom/android/camera/data/data/l;->q(I)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/data/data/k;->q(I)Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final Pi()Ljava/lang/String;
+.method public final Qi()Ljava/lang/String;
     .locals 0
 
     const-string p0, "pref_beautify_makeups_none"
@@ -328,7 +327,7 @@
     return-object p0
 .end method
 
-.method public final Ri()Ljava/lang/String;
+.method public final Si()Ljava/lang/String;
     .locals 0
 
     const-string p0, "FrontMakeupsCapture"
@@ -336,39 +335,39 @@
     return-object p0
 .end method
 
-.method public final Si()Ljava/lang/String;
+.method public final Ti()Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseTemplateFragment;->y:Ljava/lang/String;
 
     if-nez p0, :cond_0
 
-    const-string/jumbo p0, "sub_makeup"
+    const-string p0, "sub_makeup"
 
     :cond_0
     return-object p0
 .end method
 
-.method public final Ui()Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;
+.method public final Vi()Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;
     .locals 2
 
-    new-instance v0, LA3/g2;
+    new-instance v0, LAc/p;
 
-    const/16 v1, 0x8
+    const/4 v1, 0x6
 
-    invoke-direct {v0, p0, v1}, LA3/g2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LAc/p;-><init>(Ljava/lang/Object;I)V
 
     return-object v0
 .end method
 
-.method public final Xi(I)V
+.method public final Yi(I)V
     .locals 1
 
     const-string v0, "pref_beautify_makeups_none"
 
     iput-object v0, p0, Lcom/android/camera/fragment/beauty/BaseTemplateFragment;->x:Ljava/lang/String;
 
-    invoke-static {p1, v0}, Lcom/android/camera/data/data/l;->p0(ILjava/lang/String;)V
+    invoke-static {p1, v0}, Lcom/android/camera/data/data/k;->p0(ILjava/lang/String;)V
 
     return-void
 .end method
@@ -383,7 +382,7 @@
     return-object p0
 .end method
 
-.method public final n0()[Ljava/lang/String;
+.method public final i0()[Ljava/lang/String;
     .locals 8
 
     const-string v6, "7"
@@ -414,7 +413,7 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/beauty/BaseSlideViewPagerFragment;->onPause()V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LU5/a;
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LW5/a;
 
     if-eqz v0, :cond_0
 
@@ -422,20 +421,20 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LU5/a;
+    iput-object v0, p0, Lcom/android/camera/fragment/beauty/TemplateMakeups2Fragment;->C:LW5/a;
 
     :cond_0
     return-void
 .end method
 
-.method public final r2(I)V
+.method public final q2(I)V
     .locals 0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/beauty/BaseTemplateFragment;->Yi(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/beauty/BaseTemplateFragment;->Zi(I)V
 
     const/4 p0, 0x0
 
-    invoke-static {p0}, Lcom/android/camera/fragment/beauty/D;->b(Z)V
+    invoke-static {p0}, Lcom/android/camera/fragment/beauty/B;->b(Z)V
 
     return-void
 .end method

@@ -110,9 +110,9 @@
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/c;
+    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/b;
 
-    invoke-direct {v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/c;-><init>(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$3;)V
+    invoke-direct {v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/b;-><init>(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$3;)V
 
     invoke-virtual {p1, v0}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 

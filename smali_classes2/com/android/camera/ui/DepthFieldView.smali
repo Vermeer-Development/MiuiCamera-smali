@@ -227,13 +227,13 @@
 
     invoke-virtual {p2, p1}, Landroid/graphics/Paint;->setColor(I)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p1
 
-    const-class p2, Lb0/f0;
+    const-class p2, Ld0/d0;
 
-    invoke-virtual {p1, p2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -463,37 +463,55 @@
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 13
+    .locals 18
 
-    const/4 v0, 0x0
+    move-object/from16 v0, p0
 
-    iget v1, p0, Lcom/android/camera/ui/DepthFieldView;->h:I
+    const/4 v1, 0x0
 
-    invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
+    iget v2, v0, Lcom/android/camera/ui/DepthFieldView;->h:I
 
-    iget-object v2, p0, Lcom/android/camera/ui/DepthFieldView;->d:Lcom/android/camera/data/data/c;
+    invoke-super/range {p0 .. p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
-    const/16 v3, 0xe1
+    iget-object v3, v0, Lcom/android/camera/ui/DepthFieldView;->d:Lcom/android/camera/data/data/c;
 
-    invoke-virtual {v2, v3}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
+    const/16 v4, 0xe1
 
-    move-result-object v2
+    invoke-virtual {v3, v4}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
 
-    iput-object v2, p0, Lcom/android/camera/ui/DepthFieldView;->e:Ljava/lang/String;
+    move-result-object v3
 
-    invoke-static {v2}, Ljava/lang/Float;->valueOf(Ljava/lang/String;)Ljava/lang/Float;
+    iput-object v3, v0, Lcom/android/camera/ui/DepthFieldView;->e:Ljava/lang/String;
 
-    move-result-object v2
+    invoke-static {v3}, Ljava/lang/Float;->valueOf(Ljava/lang/String;)Ljava/lang/Float;
 
-    invoke-virtual {v2}, Ljava/lang/Float;->floatValue()F
+    move-result-object v3
 
-    move-result v2
+    invoke-virtual {v3}, Ljava/lang/Float;->floatValue()F
 
-    invoke-static {v2}, Lb0/f0;->h(F)Landroid/util/Range;
+    move-result v3
 
-    move-result-object v2
+    invoke-static {v3}, Ld0/d0;->h(F)Landroid/util/Range;
 
-    invoke-virtual {v2}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
+    move-result-object v3
+
+    invoke-virtual {v3}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/Float;
+
+    invoke-virtual {v4}, Ljava/lang/Float;->floatValue()F
+
+    move-result v4
+
+    const/high16 v5, 0x42c80000    # 100.0f
+
+    mul-float/2addr v4, v5
+
+    float-to-int v4, v4
+
+    invoke-virtual {v3}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
 
     move-result-object v3
 
@@ -503,37 +521,13 @@
 
     move-result v3
 
-    const/high16 v4, 0x42c80000    # 100.0f
-
-    mul-float/2addr v3, v4
+    mul-float/2addr v3, v5
 
     float-to-int v3, v3
 
-    invoke-virtual {v2}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
+    new-instance v5, Landroid/util/Range;
 
-    move-result-object v2
-
-    check-cast v2, Ljava/lang/Float;
-
-    invoke-virtual {v2}, Ljava/lang/Float;->floatValue()F
-
-    move-result v2
-
-    mul-float/2addr v2, v4
-
-    float-to-int v2, v2
-
-    new-instance v4, Landroid/util/Range;
-
-    invoke-virtual {p0, v2}, Lcom/android/camera/ui/DepthFieldView;->a(I)I
-
-    move-result v2
-
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    invoke-virtual {p0, v3}, Lcom/android/camera/ui/DepthFieldView;->a(I)I
+    invoke-virtual {v0, v3}, Lcom/android/camera/ui/DepthFieldView;->a(I)I
 
     move-result v3
 
@@ -541,41 +535,37 @@
 
     move-result-object v3
 
-    invoke-direct {v4, v2, v3}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
+    invoke-virtual {v0, v4}, Lcom/android/camera/ui/DepthFieldView;->a(I)I
 
-    iput-object v4, p0, Lcom/android/camera/ui/DepthFieldView;->f:Landroid/util/Range;
+    move-result v4
 
-    int-to-float v8, v1
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    iget v2, p0, Lcom/android/camera/ui/DepthFieldView;->g:I
+    move-result-object v4
+
+    invoke-direct {v5, v3, v4}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
+
+    iput-object v5, v0, Lcom/android/camera/ui/DepthFieldView;->f:Landroid/util/Range;
 
     int-to-float v9, v2
 
-    iget-object v10, p0, Lcom/android/camera/ui/DepthFieldView;->a:Landroid/graphics/Paint;
+    iget v3, v0, Lcom/android/camera/ui/DepthFieldView;->g:I
 
-    const/4 v6, 0x0
+    int-to-float v10, v3
+
+    iget-object v11, v0, Lcom/android/camera/ui/DepthFieldView;->a:Landroid/graphics/Paint;
 
     const/4 v7, 0x0
 
-    move-object v5, p1
+    const/4 v8, 0x0
 
-    invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v6, p1
 
-    iget-object v2, p0, Lcom/android/camera/ui/DepthFieldView;->f:Landroid/util/Range;
+    invoke-virtual/range {v6 .. v11}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual {v2}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
+    iget-object v3, v0, Lcom/android/camera/ui/DepthFieldView;->f:Landroid/util/Range;
 
-    move-result-object v2
-
-    check-cast v2, Ljava/lang/Integer;
-
-    invoke-virtual {v2}, Ljava/lang/Integer;->intValue()I
-
-    move-result v2
-
-    iget-object v3, p0, Lcom/android/camera/ui/DepthFieldView;->f:Landroid/util/Range;
-
-    invoke-virtual {v3}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
+    invoke-virtual {v3}, Landroid/util/Range;->getLower()Ljava/lang/Comparable;
 
     move-result-object v3
 
@@ -585,180 +575,200 @@
 
     move-result v3
 
-    iget-object v4, p0, Lcom/android/camera/ui/DepthFieldView;->e:Ljava/lang/String;
+    iget-object v4, v0, Lcom/android/camera/ui/DepthFieldView;->f:Landroid/util/Range;
 
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v4}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
 
-    const/4 v5, -0x1
+    move-result-object v4
 
-    invoke-virtual {v4}, Ljava/lang/String;->hashCode()I
+    check-cast v4, Ljava/lang/Integer;
 
-    move-result v6
+    invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
 
-    sparse-switch v6, :sswitch_data_0
+    move-result v4
+
+    iget-object v5, v0, Lcom/android/camera/ui/DepthFieldView;->e:Ljava/lang/String;
+
+    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 v6, -0x1
+
+    invoke-virtual {v5}, Ljava/lang/String;->hashCode()I
+
+    move-result v7
+
+    sparse-switch v7, :sswitch_data_0
 
     goto :goto_0
 
     :sswitch_0
-    const-string v6, "0.6"
+    const-string v7, "0.6"
 
-    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v4
+    move-result v5
 
-    if-nez v4, :cond_0
+    if-nez v5, :cond_0
 
     goto :goto_0
 
     :cond_0
-    const/4 v5, 0x4
+    const/4 v6, 0x4
 
     goto :goto_0
 
     :sswitch_1
-    const-string v6, "5"
+    const-string v7, "5"
 
-    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v4
+    move-result v5
 
-    if-nez v4, :cond_1
+    if-nez v5, :cond_1
 
     goto :goto_0
 
     :cond_1
-    const/4 v5, 0x3
+    const/4 v6, 0x3
 
     goto :goto_0
 
     :sswitch_2
-    const-string v6, "3"
+    const-string v7, "3"
 
-    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v4
+    move-result v5
 
-    if-nez v4, :cond_2
+    if-nez v5, :cond_2
 
     goto :goto_0
 
     :cond_2
-    const/4 v5, 0x2
+    const/4 v6, 0x2
 
     goto :goto_0
 
     :sswitch_3
-    const-string v6, "2"
+    const-string v7, "2"
 
-    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v4
+    move-result v5
 
-    if-nez v4, :cond_3
+    if-nez v5, :cond_3
 
     goto :goto_0
 
     :cond_3
-    const/4 v5, 0x1
+    const/4 v6, 0x1
 
     goto :goto_0
 
     :sswitch_4
-    const-string v6, "1"
+    const-string v7, "1"
 
-    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v4
+    move-result v5
 
-    if-nez v4, :cond_4
+    if-nez v5, :cond_4
 
     goto :goto_0
 
     :cond_4
-    move v5, v0
+    move v6, v1
 
     :goto_0
-    packed-switch v5, :pswitch_data_0
+    packed-switch v6, :pswitch_data_0
 
     goto :goto_1
 
     :pswitch_0
-    iget v0, p0, Lcom/android/camera/ui/DepthFieldView;->j:I
+    iget v1, v0, Lcom/android/camera/ui/DepthFieldView;->j:I
 
     goto :goto_1
 
     :pswitch_1
-    iget v0, p0, Lcom/android/camera/ui/DepthFieldView;->n:I
+    iget v1, v0, Lcom/android/camera/ui/DepthFieldView;->n:I
 
     goto :goto_1
 
     :pswitch_2
-    iget v0, p0, Lcom/android/camera/ui/DepthFieldView;->m:I
+    iget v1, v0, Lcom/android/camera/ui/DepthFieldView;->m:I
 
     goto :goto_1
 
     :pswitch_3
-    iget v0, p0, Lcom/android/camera/ui/DepthFieldView;->l:I
+    iget v1, v0, Lcom/android/camera/ui/DepthFieldView;->l:I
 
     goto :goto_1
 
     :pswitch_4
-    iget v0, p0, Lcom/android/camera/ui/DepthFieldView;->k:I
+    iget v1, v0, Lcom/android/camera/ui/DepthFieldView;->k:I
 
     :goto_1
-    int-to-float v6, v0
+    int-to-float v5, v1
 
-    iget v4, p0, Lcom/android/camera/ui/DepthFieldView;->i:I
+    iget v6, v0, Lcom/android/camera/ui/DepthFieldView;->i:I
 
-    int-to-float v5, v4
+    int-to-float v7, v6
 
-    const/high16 v7, 0x40000000    # 2.0f
+    const/high16 v8, 0x40000000    # 2.0f
 
-    mul-float/2addr v5, v7
+    mul-float/2addr v7, v8
 
-    add-float/2addr v5, v6
+    add-float/2addr v7, v5
 
-    float-to-int v5, v5
+    float-to-int v7, v7
 
-    if-lt v2, v0, :cond_5
+    if-lt v3, v1, :cond_5
 
-    add-int/lit8 v2, v0, -0xa
+    add-int/lit8 v3, v1, -0xa
 
     :cond_5
-    if-gt v3, v5, :cond_6
+    if-gt v4, v7, :cond_6
 
-    add-int/lit8 v3, v3, 0xa
+    add-int/lit8 v4, v4, 0xa
 
     :cond_6
-    int-to-float v8, v4
+    int-to-float v13, v6
 
-    int-to-float v9, v2
+    int-to-float v14, v3
 
-    int-to-float v0, v1
+    int-to-float v1, v2
 
-    int-to-float v2, v4
+    int-to-float v3, v6
 
-    sub-float v10, v0, v2
+    sub-float v15, v1, v3
 
-    int-to-float v11, v3
+    int-to-float v1, v4
 
-    iget-object v12, p0, Lcom/android/camera/ui/DepthFieldView;->c:Landroid/graphics/Paint;
+    iget-object v3, v0, Lcom/android/camera/ui/DepthFieldView;->c:Landroid/graphics/Paint;
 
-    move-object v7, p1
+    move-object/from16 v12, p1
 
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move/from16 v16, v1
 
-    int-to-float v7, v1
+    move-object/from16 v17, v3
 
-    int-to-float v8, v5
+    invoke-virtual/range {v12 .. v17}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    iget-object v9, p0, Lcom/android/camera/ui/DepthFieldView;->b:Landroid/graphics/Paint;
+    int-to-float v15, v2
 
-    const/4 v5, 0x0
+    int-to-float v1, v7
 
-    move-object v4, p1
+    iget-object v0, v0, Lcom/android/camera/ui/DepthFieldView;->b:Landroid/graphics/Paint;
 
-    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    const/4 v13, 0x0
+
+    move-object/from16 v17, v0
+
+    move/from16 v16, v1
+
+    move v14, v5
+
+    invoke-virtual/range {v12 .. v17}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     return-void
 

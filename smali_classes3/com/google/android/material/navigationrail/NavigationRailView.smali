@@ -92,7 +92,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
-    .locals 7
+    .locals 6
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -133,16 +133,14 @@
     .line 10
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object p1
+    move-result-object v0
 
     .line 11
     sget-object v2, Lcom/google/android/material/R$styleable;->NavigationRailView:[I
 
-    const/4 v6, 0x0
+    const/4 p1, 0x0
 
-    new-array v5, v6, [I
-
-    move-object v0, p1
+    new-array v5, p1, [I
 
     move-object v1, p2
 
@@ -158,7 +156,7 @@
     .line 13
     sget p3, Lcom/google/android/material/R$styleable;->NavigationRailView_headerLayout:I
 
-    invoke-virtual {p2, p3, v6}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
+    invoke-virtual {p2, p3, p1}, Landroidx/appcompat/widget/TintTypedArray;->getResourceId(II)I
 
     move-result p3
 
@@ -211,7 +209,7 @@
     if-eqz p4, :cond_2
 
     .line 22
-    invoke-virtual {p2, p3, v6}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, p3, p1}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
 
     move-result p3
 
@@ -232,7 +230,7 @@
     if-eqz p4, :cond_3
 
     .line 24
-    invoke-virtual {p2, p3, v6}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, p3, p1}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
 
     move-result p3
 
@@ -253,89 +251,89 @@
     if-eqz p4, :cond_4
 
     .line 26
-    invoke-virtual {p2, p3, v6}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, p3, p1}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
 
-    move-result p3
+    move-result p1
 
-    invoke-static {p3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
-    move-result-object p3
+    move-result-object p1
 
-    iput-object p3, p0, Lcom/google/android/material/navigationrail/NavigationRailView;->paddingStartSystemWindowInsets:Ljava/lang/Boolean;
+    iput-object p1, p0, Lcom/google/android/material/navigationrail/NavigationRailView;->paddingStartSystemWindowInsets:Ljava/lang/Boolean;
 
     .line 27
     :cond_4
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object p3
+    move-result-object p1
 
-    sget p4, Lcom/google/android/material/R$dimen;->m3_navigation_rail_item_padding_top_with_large_font:I
+    sget p3, Lcom/google/android/material/R$dimen;->m3_navigation_rail_item_padding_top_with_large_font:I
 
     .line 28
-    invoke-virtual {p3, p4}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    invoke-virtual {p1, p3}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
-    move-result p3
+    move-result p1
 
     .line 29
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object p4
+    move-result-object p3
 
-    sget v0, Lcom/google/android/material/R$dimen;->m3_navigation_rail_item_padding_bottom_with_large_font:I
+    sget p4, Lcom/google/android/material/R$dimen;->m3_navigation_rail_item_padding_bottom_with_large_font:I
 
     .line 30
-    invoke-virtual {p4, v0}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+    invoke-virtual {p3, p4}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
+
+    move-result p3
+
+    .line 31
+    invoke-static {v0}, Lcom/google/android/material/resources/MaterialResources;->getFontScale(Landroid/content/Context;)F
 
     move-result p4
 
-    .line 31
-    invoke-static {p1}, Lcom/google/android/material/resources/MaterialResources;->getFontScale(Landroid/content/Context;)F
-
-    move-result p1
-
     const/high16 v0, 0x3f800000    # 1.0f
 
-    sub-float/2addr p1, v0
+    sub-float/2addr p4, v0
 
     const/4 v1, 0x0
 
     const v2, 0x3e99999a    # 0.3f
 
-    invoke-static {v1, v0, v2, v0, p1}, Lcom/google/android/material/animation/AnimationUtils;->lerp(FFFFF)F
+    invoke-static {v1, v0, v2, v0, p4}, Lcom/google/android/material/animation/AnimationUtils;->lerp(FFFFF)F
 
-    move-result p1
+    move-result p4
 
     .line 32
     invoke-virtual {p0}, Lcom/google/android/material/navigation/NavigationBarView;->getItemPaddingTop()I
 
     move-result v0
 
-    invoke-static {v0, p3, p1}, Lcom/google/android/material/animation/AnimationUtils;->lerp(IIF)I
+    invoke-static {v0, p1, p4}, Lcom/google/android/material/animation/AnimationUtils;->lerp(IIF)I
 
-    move-result p3
+    move-result p1
 
-    int-to-float p3, p3
+    int-to-float p1, p1
 
     .line 33
     invoke-virtual {p0}, Lcom/google/android/material/navigation/NavigationBarView;->getItemPaddingBottom()I
 
     move-result v0
 
-    invoke-static {v0, p4, p1}, Lcom/google/android/material/animation/AnimationUtils;->lerp(IIF)I
-
-    move-result p1
-
-    int-to-float p1, p1
-
-    .line 34
-    invoke-static {p3}, Ljava/lang/Math;->round(F)I
+    invoke-static {v0, p3, p4}, Lcom/google/android/material/animation/AnimationUtils;->lerp(IIF)I
 
     move-result p3
 
-    invoke-virtual {p0, p3}, Lcom/google/android/material/navigation/NavigationBarView;->setItemPaddingTop(I)V
+    int-to-float p3, p3
+
+    .line 34
+    invoke-static {p1}, Ljava/lang/Math;->round(F)I
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Lcom/google/android/material/navigation/NavigationBarView;->setItemPaddingTop(I)V
 
     .line 35
-    invoke-static {p1}, Ljava/lang/Math;->round(F)I
+    invoke-static {p3}, Ljava/lang/Math;->round(F)I
 
     move-result p1
 
@@ -425,12 +423,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -490,14 +487,13 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-static {p0}, Landroidx/core/view/ViewCompat;->getFitsSystemWindows(Landroid/view/View;)Z
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 

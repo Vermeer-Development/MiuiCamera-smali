@@ -15,7 +15,7 @@
         "configuration",
         "Landroidx/work/impl/WorkContinuationImpl;",
         "continuation",
-        "Lkf/A;",
+        "Lnf/x;",
         "checkContentUriTriggerWorkerLimits",
         "(Landroidx/work/impl/WorkDatabase;Landroidx/work/Configuration;Landroidx/work/impl/WorkContinuationImpl;)V",
         "Landroidx/work/impl/model/WorkSpec;",
@@ -80,7 +80,7 @@
 
     move-result-object p2
 
-    invoke-static {p2}, Llf/n;->x([Ljava/lang/Object;)Ljava/util/ArrayList;
+    invoke-static {p2}, Lof/o;->z([Ljava/lang/Object;)Ljava/util/ArrayList;
 
     move-result-object p2
 
@@ -90,13 +90,13 @@
 
     :cond_0
     :goto_0
-    invoke-interface {p2}, Ljava/util/Collection;->isEmpty()Z
+    invoke-virtual {p2}, Ljava/util/ArrayList;->isEmpty()Z
 
     move-result v2
 
     if-nez v2, :cond_5
 
-    invoke-static {p2}, Llf/r;->F(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {p2}, Lof/s;->H(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -190,14 +190,14 @@
 
     check-cast v2, Ljava/util/Collection;
 
-    invoke-interface {p2, v2}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {p2, v2}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
     goto :goto_0
 
     :cond_5
     if-nez v1, :cond_6
 
-    return-void
+    goto :goto_3
 
     :cond_6
     invoke-virtual {p0}, Landroidx/work/impl/WorkDatabase;->workSpecDao()Landroidx/work/impl/model/WorkSpecDao;
@@ -216,6 +216,7 @@
 
     if-gt p2, p1, :cond_7
 
+    :goto_3
     return-void
 
     :cond_7
@@ -227,13 +228,13 @@
 
     const-string v3, ";\ncurrent enqueue operation count: "
 
-    invoke-static {p1, p0, v0, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p0, v0, v2, v3}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
     const-string p1, ".\nTo address this issue you can: \n1. enqueue less workers or batch some of workers with content uri triggers together;\n2. increase limit via Configuration.Builder.setContentUriTriggerWorkersLimit;\nPlease beware that workers with content uri triggers immediately occupy slots in JobScheduler so no updates to content uris are missed."
 
-    invoke-static {p0, p1, v1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p0, p1, v1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -243,17 +244,17 @@
 .end method
 
 .method public static final tryDelegateConstrainedWorkSpec(Landroidx/work/impl/model/WorkSpec;)Landroidx/work/impl/model/WorkSpec;
-    .locals 35
+    .locals 36
 
-    move-object/from16 v0, p0
+    move-object/from16 v1, p0
 
-    const-string/jumbo v1, "workSpec"
+    const-string/jumbo v0, "workSpec"
 
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v1, v0, Landroidx/work/impl/model/WorkSpec;->constraints:Landroidx/work/Constraints;
+    iget-object v0, v1, Landroidx/work/impl/model/WorkSpec;->constraints:Landroidx/work/Constraints;
 
-    iget-object v2, v0, Landroidx/work/impl/model/WorkSpec;->workerClassName:Ljava/lang/String;
+    iget-object v2, v1, Landroidx/work/impl/model/WorkSpec;->workerClassName:Ljava/lang/String;
 
     const-class v3, Landroidx/work/impl/workers/ConstraintTrackingWorker;
 
@@ -267,76 +268,74 @@
 
     if-nez v4, :cond_1
 
-    invoke-virtual {v1}, Landroidx/work/Constraints;->requiresBatteryNotLow()Z
+    invoke-virtual {v0}, Landroidx/work/Constraints;->requiresBatteryNotLow()Z
 
     move-result v4
 
     if-nez v4, :cond_0
 
-    invoke-virtual {v1}, Landroidx/work/Constraints;->requiresStorageNotLow()Z
+    invoke-virtual {v0}, Landroidx/work/Constraints;->requiresStorageNotLow()Z
 
-    move-result v1
+    move-result v0
 
-    if-eqz v1, :cond_1
+    if-eqz v0, :cond_1
 
     :cond_0
-    new-instance v1, Landroidx/work/Data$Builder;
+    new-instance v0, Landroidx/work/Data$Builder;
 
-    invoke-direct {v1}, Landroidx/work/Data$Builder;-><init>()V
+    invoke-direct {v0}, Landroidx/work/Data$Builder;-><init>()V
 
-    iget-object v4, v0, Landroidx/work/impl/model/WorkSpec;->input:Landroidx/work/Data;
+    iget-object v4, v1, Landroidx/work/impl/model/WorkSpec;->input:Landroidx/work/Data;
 
-    invoke-virtual {v1, v4}, Landroidx/work/Data$Builder;->putAll(Landroidx/work/Data;)Landroidx/work/Data$Builder;
+    invoke-virtual {v0, v4}, Landroidx/work/Data$Builder;->putAll(Landroidx/work/Data;)Landroidx/work/Data$Builder;
 
-    move-result-object v1
+    move-result-object v0
 
     const-string v4, "androidx.work.impl.workers.ConstraintTrackingWorker.ARGUMENT_CLASS_NAME"
 
-    invoke-virtual {v1, v4, v2}, Landroidx/work/Data$Builder;->putString(Ljava/lang/String;Ljava/lang/String;)Landroidx/work/Data$Builder;
+    invoke-virtual {v0, v4, v2}, Landroidx/work/Data$Builder;->putString(Ljava/lang/String;Ljava/lang/String;)Landroidx/work/Data$Builder;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Landroidx/work/Data$Builder;->build()Landroidx/work/Data;
+    invoke-virtual {v0}, Landroidx/work/Data$Builder;->build()Landroidx/work/Data;
 
-    move-result-object v5
+    move-result-object v6
 
     invoke-virtual {v3}, Ljava/lang/Class;->getName()Ljava/lang/String;
 
-    move-result-object v3
+    move-result-object v4
 
-    const v33, 0xffffeb
+    const v34, 0xffffeb
 
-    const/16 v34, 0x0
-
-    const/4 v1, 0x0
+    const/16 v35, 0x0
 
     const/4 v2, 0x0
 
-    const/4 v4, 0x0
+    const/4 v3, 0x0
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
-    const-wide/16 v7, 0x0
+    const/4 v7, 0x0
 
-    const-wide/16 v9, 0x0
+    const-wide/16 v8, 0x0
 
-    const-wide/16 v11, 0x0
+    const-wide/16 v10, 0x0
 
-    const/4 v13, 0x0
+    const-wide/16 v12, 0x0
 
     const/4 v14, 0x0
 
     const/4 v15, 0x0
 
-    const-wide/16 v16, 0x0
+    const/16 v16, 0x0
 
-    const-wide/16 v18, 0x0
+    const-wide/16 v17, 0x0
 
-    const-wide/16 v20, 0x0
+    const-wide/16 v19, 0x0
 
-    const-wide/16 v22, 0x0
+    const-wide/16 v21, 0x0
 
-    const/16 v24, 0x0
+    const-wide/16 v23, 0x0
 
     const/16 v25, 0x0
 
@@ -344,46 +343,48 @@
 
     const/16 v27, 0x0
 
-    const-wide/16 v28, 0x0
+    const/16 v28, 0x0
 
-    const/16 v30, 0x0
+    const-wide/16 v29, 0x0
 
     const/16 v31, 0x0
 
     const/16 v32, 0x0
 
-    move-object/from16 v0, p0
+    const/16 v33, 0x0
 
-    invoke-static/range {v0 .. v34}, Landroidx/work/impl/model/WorkSpec;->copy$default(Landroidx/work/impl/model/WorkSpec;Ljava/lang/String;Landroidx/work/WorkInfo$State;Ljava/lang/String;Ljava/lang/String;Landroidx/work/Data;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJJJZLandroidx/work/OutOfQuotaPolicy;IIJIILjava/lang/String;ILjava/lang/Object;)Landroidx/work/impl/model/WorkSpec;
+    invoke-static/range {v1 .. v35}, Landroidx/work/impl/model/WorkSpec;->copy$default(Landroidx/work/impl/model/WorkSpec;Ljava/lang/String;Landroidx/work/WorkInfo$State;Ljava/lang/String;Ljava/lang/String;Landroidx/work/Data;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJJJZLandroidx/work/OutOfQuotaPolicy;IIJIILjava/lang/String;ILjava/lang/Object;)Landroidx/work/impl/model/WorkSpec;
 
     move-result-object v0
 
-    :cond_1
     return-object v0
+
+    :cond_1
+    return-object p0
 .end method
 
 .method public static final tryDelegateRemoteListenableWorker(Landroidx/work/impl/model/WorkSpec;)Landroidx/work/impl/model/WorkSpec;
-    .locals 35
+    .locals 36
     .annotation build Landroidx/annotation/VisibleForTesting;
     .end annotation
 
-    move-object/from16 v0, p0
+    move-object/from16 v1, p0
 
-    const-string/jumbo v1, "workSpec"
+    const-string/jumbo v0, "workSpec"
 
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v1, v0, Landroidx/work/impl/model/WorkSpec;->input:Landroidx/work/Data;
+    iget-object v0, v1, Landroidx/work/impl/model/WorkSpec;->input:Landroidx/work/Data;
 
     const-string v2, "androidx.work.multiprocess.RemoteListenableDelegatingWorker.ARGUMENT_REMOTE_LISTENABLE_WORKER_NAME"
 
     const-class v3, Ljava/lang/String;
 
-    invoke-virtual {v1, v2, v3}, Landroidx/work/Data;->hasKeyWithValueOfType(Ljava/lang/String;Ljava/lang/Class;)Z
+    invoke-virtual {v0, v2, v3}, Landroidx/work/Data;->hasKeyWithValueOfType(Ljava/lang/String;Ljava/lang/Class;)Z
 
-    move-result v1
+    move-result v0
 
-    iget-object v4, v0, Landroidx/work/impl/model/WorkSpec;->input:Landroidx/work/Data;
+    iget-object v4, v1, Landroidx/work/impl/model/WorkSpec;->input:Landroidx/work/Data;
 
     const-string v5, "androidx.work.impl.workers.RemoteListenableWorker.ARGUMENT_PACKAGE_NAME"
 
@@ -391,7 +392,7 @@
 
     move-result v4
 
-    iget-object v5, v0, Landroidx/work/impl/model/WorkSpec;->input:Landroidx/work/Data;
+    iget-object v5, v1, Landroidx/work/impl/model/WorkSpec;->input:Landroidx/work/Data;
 
     const-string v6, "androidx.work.impl.workers.RemoteListenableWorker.ARGUMENT_CLASS_NAME"
 
@@ -399,67 +400,65 @@
 
     move-result v3
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
     if-eqz v4, :cond_0
 
     if-eqz v3, :cond_0
 
-    iget-object v1, v0, Landroidx/work/impl/model/WorkSpec;->workerClassName:Ljava/lang/String;
+    iget-object v0, v1, Landroidx/work/impl/model/WorkSpec;->workerClassName:Ljava/lang/String;
 
     new-instance v3, Landroidx/work/Data$Builder;
 
     invoke-direct {v3}, Landroidx/work/Data$Builder;-><init>()V
 
-    iget-object v4, v0, Landroidx/work/impl/model/WorkSpec;->input:Landroidx/work/Data;
+    iget-object v4, v1, Landroidx/work/impl/model/WorkSpec;->input:Landroidx/work/Data;
 
     invoke-virtual {v3, v4}, Landroidx/work/Data$Builder;->putAll(Landroidx/work/Data;)Landroidx/work/Data$Builder;
 
     move-result-object v3
 
-    invoke-virtual {v3, v2, v1}, Landroidx/work/Data$Builder;->putString(Ljava/lang/String;Ljava/lang/String;)Landroidx/work/Data$Builder;
+    invoke-virtual {v3, v2, v0}, Landroidx/work/Data$Builder;->putString(Ljava/lang/String;Ljava/lang/String;)Landroidx/work/Data$Builder;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Landroidx/work/Data$Builder;->build()Landroidx/work/Data;
+    invoke-virtual {v0}, Landroidx/work/Data$Builder;->build()Landroidx/work/Data;
 
-    move-result-object v5
+    move-result-object v6
 
-    const v33, 0xffffeb
+    const v34, 0xffffeb
 
-    const/16 v34, 0x0
-
-    const/4 v1, 0x0
+    const/16 v35, 0x0
 
     const/4 v2, 0x0
 
-    const-string v3, "androidx.work.multiprocess.RemoteListenableDelegatingWorker"
+    const/4 v3, 0x0
 
-    const/4 v4, 0x0
+    const-string v4, "androidx.work.multiprocess.RemoteListenableDelegatingWorker"
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
-    const-wide/16 v7, 0x0
+    const/4 v7, 0x0
 
-    const-wide/16 v9, 0x0
+    const-wide/16 v8, 0x0
 
-    const-wide/16 v11, 0x0
+    const-wide/16 v10, 0x0
 
-    const/4 v13, 0x0
+    const-wide/16 v12, 0x0
 
     const/4 v14, 0x0
 
     const/4 v15, 0x0
 
-    const-wide/16 v16, 0x0
+    const/16 v16, 0x0
 
-    const-wide/16 v18, 0x0
+    const-wide/16 v17, 0x0
 
-    const-wide/16 v20, 0x0
+    const-wide/16 v19, 0x0
 
-    const-wide/16 v22, 0x0
+    const-wide/16 v21, 0x0
 
-    const/16 v24, 0x0
+    const-wide/16 v23, 0x0
 
     const/16 v25, 0x0
 
@@ -467,22 +466,24 @@
 
     const/16 v27, 0x0
 
-    const-wide/16 v28, 0x0
+    const/16 v28, 0x0
 
-    const/16 v30, 0x0
+    const-wide/16 v29, 0x0
 
     const/16 v31, 0x0
 
     const/16 v32, 0x0
 
-    move-object/from16 v0, p0
+    const/16 v33, 0x0
 
-    invoke-static/range {v0 .. v34}, Landroidx/work/impl/model/WorkSpec;->copy$default(Landroidx/work/impl/model/WorkSpec;Ljava/lang/String;Landroidx/work/WorkInfo$State;Ljava/lang/String;Ljava/lang/String;Landroidx/work/Data;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJJJZLandroidx/work/OutOfQuotaPolicy;IIJIILjava/lang/String;ILjava/lang/Object;)Landroidx/work/impl/model/WorkSpec;
+    invoke-static/range {v1 .. v35}, Landroidx/work/impl/model/WorkSpec;->copy$default(Landroidx/work/impl/model/WorkSpec;Ljava/lang/String;Landroidx/work/WorkInfo$State;Ljava/lang/String;Ljava/lang/String;Landroidx/work/Data;Landroidx/work/Data;JJJLandroidx/work/Constraints;ILandroidx/work/BackoffPolicy;JJJJZLandroidx/work/OutOfQuotaPolicy;IIJIILjava/lang/String;ILjava/lang/Object;)Landroidx/work/impl/model/WorkSpec;
 
     move-result-object v0
 
-    :cond_0
     return-object v0
+
+    :cond_0
+    return-object p0
 .end method
 
 .method private static final usesScheduler(Ljava/util/List;Ljava/lang/String;)Z
@@ -522,7 +523,7 @@
 
     if-eqz v1, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -554,11 +555,12 @@
 
     if-eqz v1, :cond_1
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :catch_0
     :cond_2
-    :goto_0
     return v0
 .end method
 

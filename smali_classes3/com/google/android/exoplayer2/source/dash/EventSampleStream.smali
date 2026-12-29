@@ -298,7 +298,7 @@
 
     invoke-virtual {p0, v5, v6}, Lcom/google/android/exoplayer2/source/dash/EventSampleStream;->seekToUs(J)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     cmp-long p2, v3, v1
@@ -314,6 +314,5 @@
     iput p1, p0, Lcom/google/android/exoplayer2/source/dash/EventSampleStream;->currentIndex:I
 
     :cond_2
-    :goto_1
     return-void
 .end method

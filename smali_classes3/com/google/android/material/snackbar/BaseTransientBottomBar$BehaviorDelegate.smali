@@ -106,7 +106,7 @@
 
     invoke-virtual {p1, p0}, Lcom/google/android/material/snackbar/SnackbarManager;->restoreTimeoutIfPaused(Lcom/google/android/material/snackbar/SnackbarManager$Callback;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p3}, Landroid/view/MotionEvent;->getX()F

@@ -65,9 +65,9 @@
 
     invoke-direct {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;-><init>()V
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
@@ -106,7 +106,7 @@
 
 
 # virtual methods
-.method public final ej()V
+.method public final fj()V
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->e:Ljava/util/LinkedList;
@@ -117,7 +117,7 @@
 
     invoke-virtual {v1, v0}, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/EditHistoryAdapter;->submitList(Ljava/util/List;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->ij()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->jj()V
 
     new-instance v0, Ljava/io/File;
 
@@ -143,23 +143,16 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    const/4 v0, 0x0
-
     :try_start_2
-    invoke-static {v1, v0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {v1}, Ljava/io/Closeable;->close()V
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_1
-
-    :catch_0
-    move-exception v0
-
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception v0
@@ -173,13 +166,15 @@
     move-exception v2
 
     :try_start_4
-    invoke-static {v1, v0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v2
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
-    :goto_0
+    :catch_0
+    move-exception v0
+
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "clearHistory->clear file data fail: "
@@ -199,11 +194,10 @@
     invoke-static {v1, v0, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_0
-    :goto_1
     return-void
 .end method
 
-.method public final fj()Ljava/lang/String;
+.method public final gj()Ljava/lang/String;
     .locals 2
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->h:Ljava/lang/String;
@@ -212,35 +206,41 @@
 
     if-nez v0, :cond_1
 
-    sget-object p0, Lx9/H;->a:Lx9/H;
+    sget-object p0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {p0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {p0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    iget-object p0, p0, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lx9/M;->c()Ljava/lang/String;
+    invoke-virtual {p0}, Ly9/M;->c()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object v1
 
     :cond_1
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
     if-eqz v0, :cond_2
 
-    iget-object v0, v0, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {v0}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v0
 
     if-eqz v0, :cond_2
 
@@ -250,15 +250,17 @@
 
     invoke-static {p0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0, p0}, Lx9/M;->n(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, p0}, Ly9/M;->m(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p0
+
+    return-object p0
 
     :cond_2
     return-object v1
 .end method
 
-.method public final gj()Ljava/lang/String;
+.method public final hj()Ljava/lang/String;
     .locals 5
 
     const/4 v0, 0x0
@@ -293,42 +295,42 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    new-instance v2, Lvf/k;
+    new-instance v2, Lyf/k;
 
-    invoke-direct {v2, v3}, Lvf/k;-><init>(Ljava/io/BufferedReader;)V
+    invoke-direct {v2, v3}, Lyf/k;-><init>(Ljava/io/BufferedReader;)V
 
-    invoke-static {v2}, LPg/m;->G(LPg/h;)LPg/h;
+    new-instance v4, LSg/a;
 
-    move-result-object v2
+    invoke-direct {v4, v2}, LSg/a;-><init>(LSg/h;)V
 
-    new-instance v4, LJ2/c;
+    new-instance v2, LL2/d;
 
-    invoke-direct {v4, v0}, LJ2/c;-><init>(I)V
+    invoke-direct {v2, v0}, LL2/d;-><init>(I)V
 
-    invoke-static {v2, v4}, LPg/r;->Q(LPg/h;Lzf/l;)LPg/t;
-
-    move-result-object v2
-
-    new-instance v4, LJ2/d;
-
-    invoke-direct {v4, v0}, LJ2/d;-><init>(I)V
-
-    invoke-static {v2, v4}, LPg/r;->M(LPg/h;Lzf/l;)LPg/e;
+    invoke-static {v4, v2}, LSg/r;->D(LSg/h;LCf/l;)LSg/t;
 
     move-result-object v2
 
-    new-instance v4, LPg/e$a;
+    new-instance v4, LL2/e;
 
-    invoke-direct {v4, v2}, LPg/e$a;-><init>(LPg/e;)V
+    invoke-direct {v4, v0}, LL2/e;-><init>(I)V
+
+    invoke-static {v2, v4}, LSg/r;->y(LSg/h;LCf/l;)LSg/e;
+
+    move-result-object v2
+
+    new-instance v4, LSg/e$a;
+
+    invoke-direct {v4, v2}, LSg/e$a;-><init>(LSg/e;)V
 
     :goto_0
-    invoke-virtual {v4}, LPg/e$a;->hasNext()Z
+    invoke-virtual {v4}, LSg/e$a;->hasNext()Z
 
     move-result v2
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v4}, LPg/e$a;->next()Ljava/lang/Object;
+    invoke-virtual {v4}, LSg/e$a;->next()Ljava/lang/Object;
 
     move-result-object v2
 
@@ -344,21 +346,14 @@
     goto :goto_1
 
     :cond_0
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object v2, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    const/4 v2, 0x0
-
     :try_start_2
-    invoke-static {v3, v2}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-virtual {v3}, Ljava/io/BufferedReader;->close()V
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
-
-    goto :goto_3
-
-    :catch_0
-    move-exception v2
 
     goto :goto_2
 
@@ -372,13 +367,15 @@
     move-exception v4
 
     :try_start_4
-    invoke-static {v3, v2}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v3, v2}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v4
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
-    :goto_2
+    :catch_0
+    move-exception v2
+
     new-instance v3, Ljava/lang/StringBuilder;
 
     const-string v4, "getStoredHistoryList->BufferedReader error: "
@@ -398,7 +395,7 @@
     invoke-static {v3, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_1
-    :goto_3
+    :goto_2
     iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->f:Lcom/google/gson/Gson;
 
     invoke-virtual {p0, v1}, Lcom/google/gson/Gson;->toJson(Ljava/lang/Object;)Ljava/lang/String;
@@ -412,10 +409,10 @@
     return-object p0
 .end method
 
-.method public final hj(Ljava/lang/String;)Ljava/lang/String;
+.method public final ij(Ljava/lang/String;)Ljava/lang/String;
     .locals 5
 
-    invoke-static {p1}, LQg/p;->g0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {p1}, LTg/p;->V(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object p1
 
@@ -434,7 +431,7 @@
     move-object p1, v1
 
     :cond_0
-    invoke-static {p1}, LQg/p;->g0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {p1}, LTg/p;->V(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object v0
 
@@ -450,15 +447,15 @@
 
     if-nez v0, :cond_6
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v3
 
     invoke-static {v3}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v3}, Lcom/xiaomi/cam/watermark/b;->L()Z
+    invoke-virtual {v3}, Lcom/xiaomi/cam/watermark/b;->T()Z
 
     move-result v3
 
@@ -468,18 +465,18 @@
 
     if-nez v3, :cond_1
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v0, p0, v1}, Lcom/xiaomi/cam/watermark/b;->U(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-virtual {v0, p0, v1}, Lcom/xiaomi/cam/watermark/b;->f0(Landroid/content/Context;Ljava/lang/String;)V
 
     goto/16 :goto_1
 
     :cond_1
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
@@ -489,7 +486,7 @@
 
     invoke-static {v3, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0, p0, v3, v1}, Lcom/xiaomi/cam/watermark/b;->b0(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, p0, v3, v1}, Lcom/xiaomi/cam/watermark/b;->n0(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     goto/16 :goto_1
 
@@ -498,15 +495,17 @@
 
     if-nez v1, :cond_4
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v1
 
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget-object v1, v1, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
 
-    invoke-virtual {v1}, Lx9/M;->c()Ljava/lang/String;
+    move-result-object v1
+
+    invoke-virtual {v1}, Ly9/M;->c()Ljava/lang/String;
 
     move-result-object v1
 
@@ -518,45 +517,49 @@
 
     if-nez v1, :cond_3
 
-    return-object p1
+    goto/16 :goto_3
 
     :cond_3
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v1
 
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget-object v0, v0, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
-
-    invoke-virtual {v0}, Lx9/M;->c()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
 
     move-result-object v0
 
-    invoke-virtual {v1, p0, v0}, Lcom/xiaomi/cam/watermark/b;->U(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-virtual {v0}, Ly9/M;->c()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, p0, v0}, Lcom/xiaomi/cam/watermark/b;->f0(Landroid/content/Context;Ljava/lang/String;)V
 
     goto :goto_0
 
     :cond_4
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v1
 
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v1
+
     iget-object v3, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->h:Ljava/lang/String;
 
     invoke-static {v3, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v1, v1, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
-
-    invoke-virtual {v1, v3}, Lx9/M;->n(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v3}, Ly9/M;->m(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -566,10 +569,10 @@
 
     if-nez v1, :cond_5
 
-    return-object p1
+    goto :goto_3
 
     :cond_5
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v1
 
@@ -579,30 +582,32 @@
 
     invoke-static {v3, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
+    invoke-virtual {v0}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v0
+
     iget-object v4, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->h:Ljava/lang/String;
 
     invoke-static {v4, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v0, v0, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
-
-    invoke-virtual {v0, v4}, Lx9/M;->n(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v4}, Ly9/M;->m(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {v1, p0, v3, v0}, Lcom/xiaomi/cam/watermark/b;->b0(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v1, p0, v3, v0}, Lcom/xiaomi/cam/watermark/b;->n0(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     :goto_0
     const/4 v0, 0x0
 
-    const v1, 0x7f140f4d
+    const v1, 0x7f1410b7
 
-    invoke-static {p0, v1, v0}, LA/g4;->c(Landroid/content/Context;IZ)V
+    invoke-static {p0, v1, v0}, LC/E3;->c(Landroid/content/Context;IZ)V
 
     goto :goto_1
 
@@ -611,22 +616,22 @@
 
     if-nez v0, :cond_7
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v0, p0, p1}, Lcom/xiaomi/cam/watermark/b;->U(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-virtual {v0, p0, p1}, Lcom/xiaomi/cam/watermark/b;->f0(Landroid/content/Context;Ljava/lang/String;)V
 
     goto :goto_1
 
     :cond_7
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
@@ -636,26 +641,24 @@
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0, p0, v1, p1}, Lcom/xiaomi/cam/watermark/b;->b0(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, p0, v1, p1}, Lcom/xiaomi/cam/watermark/b;->n0(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     :goto_1
-    sget-object p0, Lx9/H;->a:Lx9/H;
+    sget-object p0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {p0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {p0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p0
 
     if-eqz p0, :cond_9
 
-    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->C()LMc/a;
 
     move-result-object p0
 
-    iget-object p0, p0, LHc/a;->c:LKc/a;
-
     if-eqz p0, :cond_9
 
-    invoke-virtual {p0}, LKc/a;->a()Ljava/lang/String;
+    invoke-virtual {p0}, LMc/a;->a()Ljava/lang/String;
 
     move-result-object p0
 
@@ -673,14 +676,15 @@
     const-string v0, "customize_none"
 
     :goto_2
-    invoke-static {v0, p0}, LG4/a;->j(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p0}, LI4/a;->j(Ljava/lang/Object;Ljava/lang/String;)V
 
     :cond_9
+    :goto_3
     return-object p1
 .end method
 
-.method public final jj(Ljava/lang/String;)V
-    .locals 7
+.method public final kj(Ljava/lang/String;)V
+    .locals 6
 
     const-string v0, "editText"
 
@@ -692,7 +696,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_7
 
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
@@ -715,18 +719,16 @@
 
     const/4 v3, 0x0
 
-    const/4 v4, 0x0
-
     if-eqz p0, :cond_3
 
     :try_start_0
     new-instance p0, Ljava/io/BufferedReader;
 
-    new-instance v5, Ljava/io/FileReader;
+    new-instance v4, Ljava/io/FileReader;
 
-    invoke-direct {v5, v1}, Ljava/io/FileReader;-><init>(Ljava/io/File;)V
+    invoke-direct {v4, v1}, Ljava/io/FileReader;-><init>(Ljava/io/File;)V
 
-    invoke-direct {p0, v5}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;)V
+    invoke-direct {p0, v4}, Ljava/io/BufferedReader;-><init>(Ljava/io/Reader;)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -735,92 +737,89 @@
     :try_start_1
     invoke-virtual {p0}, Ljava/io/BufferedReader;->readLine()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v4
 
-    if-eqz v5, :cond_2
+    if-eqz v4, :cond_2
 
-    invoke-static {v5}, LQg/p;->g0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {v4}, LTg/p;->V(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-virtual {v5}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v4
 
-    if-eqz v5, :cond_1
+    if-eqz v4, :cond_1
 
-    invoke-interface {v5}, Ljava/lang/CharSequence;->length()I
+    invoke-interface {v4}, Ljava/lang/CharSequence;->length()I
 
-    move-result v6
+    move-result v5
 
-    if-lez v6, :cond_1
+    if-lez v5, :cond_1
 
-    invoke-static {v5}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-interface {v0, v5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v0, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :catchall_0
-    move-exception v5
+    move-exception v4
 
     goto :goto_1
 
     :cond_2
-    sget-object v5, Lkf/A;->a:Lkf/A;
+    sget-object v4, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :try_start_2
-    invoke-static {p0, v3}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {p0}, Ljava/io/Closeable;->close()V
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
-
-    goto :goto_3
-
-    :catch_0
-    move-exception p0
 
     goto :goto_2
 
     :goto_1
     :try_start_3
-    throw v5
+    throw v4
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
     :catchall_1
-    move-exception v6
+    move-exception v5
 
     :try_start_4
-    invoke-static {p0, v5}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, v4}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    throw v6
+    throw v5
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
-    :goto_2
-    new-instance v5, Ljava/lang/StringBuilder;
+    :catch_0
+    move-exception p0
 
-    const-string/jumbo v6, "updateHistory->BufferedReader error: "
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string/jumbo v5, "updateHistory->BufferedReader error: "
 
-    invoke-virtual {v5, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    new-array v5, v4, [Ljava/lang/Object;
+    new-array v4, v3, [Ljava/lang/Object;
 
-    invoke-static {v2, p0, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, p0, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_3
-    :goto_3
+    :goto_2
     invoke-interface {v0, p1}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    invoke-interface {v0, v4, p1}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v0, v3, p1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     invoke-interface {v0}, Ljava/util/List;->size()I
 
@@ -830,7 +829,7 @@
 
     if-le p0, p1, :cond_4
 
-    invoke-interface {v0, v4, p1}, Ljava/util/List;->subList(II)Ljava/util/List;
+    invoke-interface {v0, v3, p1}, Ljava/util/List;->subList(II)Ljava/util/List;
 
     move-result-object v0
 
@@ -862,15 +861,15 @@
 
     invoke-virtual {p0}, Ljava/io/File;->mkdirs()Z
 
-    goto :goto_4
+    goto :goto_3
 
     :catch_1
     move-exception p0
 
-    goto :goto_7
+    goto :goto_6
 
     :cond_5
-    :goto_4
+    :goto_3
     new-instance p0, Ljava/io/BufferedWriter;
 
     new-instance p1, Ljava/io/FileWriter;
@@ -888,7 +887,7 @@
 
     move-result-object p1
 
-    :goto_5
+    :goto_4
     invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v0
@@ -905,26 +904,26 @@
 
     invoke-virtual {p0}, Ljava/io/BufferedWriter;->newLine()V
 
-    goto :goto_5
+    goto :goto_4
 
     :catchall_2
     move-exception p1
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_6
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_2
 
     :try_start_7
-    invoke-static {p0, v3}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {p0}, Ljava/io/Closeable;->close()V
     :try_end_7
     .catch Ljava/io/IOException; {:try_start_7 .. :try_end_7} :catch_1
 
-    goto :goto_8
+    goto :goto_7
 
-    :goto_6
+    :goto_5
     :try_start_8
     throw p1
     :try_end_8
@@ -934,13 +933,13 @@
     move-exception v0
 
     :try_start_9
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
     :try_end_9
     .catch Ljava/io/IOException; {:try_start_9 .. :try_end_9} :catch_1
 
-    :goto_7
+    :goto_6
     new-instance p1, Ljava/lang/StringBuilder;
 
     const-string/jumbo v0, "updateHistory->BufferedWriter error: "
@@ -953,11 +952,11 @@
 
     move-result-object p0
 
-    new-array p1, v4, [Ljava/lang/Object;
+    new-array p1, v3, [Ljava/lang/Object;
 
     invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_7
-    :goto_8
+    :goto_7
     return-void
 .end method

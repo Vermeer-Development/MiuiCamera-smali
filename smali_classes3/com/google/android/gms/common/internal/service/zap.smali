@@ -27,7 +27,7 @@
 
     invoke-direct/range {v0 .. v6}, Lcom/google/android/gms/common/internal/GmsClient;-><init>(Landroid/content/Context;Landroid/os/Looper;ILcom/google/android/gms/common/internal/ClientSettings;Lcom/google/android/gms/common/api/internal/ConnectionCallbacks;Lcom/google/android/gms/common/api/internal/OnConnectionFailedListener;)V
 
-    iput-object p4, p0, Lcom/google/android/gms/common/internal/service/zap;->zaa:Lcom/google/android/gms/common/internal/TelemetryLoggingOptions;
+    iput-object p4, v0, Lcom/google/android/gms/common/internal/service/zap;->zaa:Lcom/google/android/gms/common/internal/TelemetryLoggingOptions;
 
     return-void
 .end method
@@ -43,7 +43,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "com.google.android.gms.common.internal.service.IClientTelemetryService"
@@ -58,14 +58,13 @@
 
     check-cast p0, Lcom/google/android/gms/common/internal/service/zai;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     new-instance p0, Lcom/google/android/gms/common/internal/service/zai;
 
     invoke-direct {p0, p1}, Lcom/google/android/gms/common/internal/service/zai;-><init>(Landroid/os/IBinder;)V
 
-    :goto_0
     return-object p0
 .end method
 

@@ -1,184 +1,81 @@
-.class public final LC3/T;
-.super LC3/U;
+.class public final synthetic LC3/T;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Lio/reactivex/functions/Consumer;
 
 
 # instance fields
-.field public l:LB3/h;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "LB3/h<",
-            "Ljava/lang/Byte;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final synthetic a:I
+
+.field public final synthetic b:Ljava/lang/Object;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+    .locals 0
+
+    iput p2, p0, LC3/T;->a:I
+
+    iput-object p1, p0, LC3/T;->b:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final b()V
-    .locals 3
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    iget-object v0, p0, LB3/i;->a:Lcom/android/camera/module/BaseModule;
-
-    iget-object v1, p0, LC3/U;->j:[Lo6/i$a;
-
-    const/4 v2, 0x2
-
-    invoke-virtual {p0, v2, v0, v1}, LC3/U;->v(ILcom/android/camera/module/BaseModule;[Lo6/i$a;)V
-
-    iget-object v0, p0, LB3/i;->a:Lcom/android/camera/module/BaseModule;
-
-    check-cast v0, Lcom/android/camera/module/LongExposureModule;
-
-    invoke-virtual {v0}, Lcom/android/camera/module/LongExposureModule;->getIsButtonEnable()Z
-
-    move-result v0
-
-    iget-object v1, p0, LC3/T;->l:LB3/h;
-
-    iget-object v1, v1, LB3/h;->a:Ljava/lang/Object;
-
-    check-cast v1, Ljava/lang/Byte;
-
-    invoke-virtual {v1}, Ljava/lang/Byte;->byteValue()B
-
-    move-result v1
-
-    sget-object v2, Lcom/android/camera/module/LongExposureModule;->LONG_EXPOSURE_SHOOTING:Ljava/lang/Byte;
-
-    invoke-virtual {v2}, Ljava/lang/Byte;->byteValue()B
-
-    move-result v2
-
-    if-ne v1, v2, :cond_0
-
-    if-nez v0, :cond_0
-
-    iget-object v0, p0, LB3/i;->a:Lcom/android/camera/module/BaseModule;
-
-    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->isRecording()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget-object p0, p0, LB3/i;->a:Lcom/android/camera/module/BaseModule;
-
-    check-cast p0, Lcom/android/camera/module/LongExposureModule;
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p0, v0}, Lcom/android/camera/module/LongExposureModule;->setIsButtonEnable(Z)V
-
-    invoke-static {}, LV3/P0;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance v0, LV1/G;
-
-    const/16 v1, 0x11
-
-    invoke-direct {v0, v1}, LV1/G;-><init>(I)V
-
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final c()Z
-    .locals 0
-
-    const/4 p0, 0x1
-
-    return p0
-.end method
-
-.method public final g()Z
-    .locals 3
-
-    iget-object v0, p0, LB3/i;->a:Lcom/android/camera/module/BaseModule;
-
-    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getModuleIndex()I
-
-    move-result v0
-
-    const/16 v1, 0xbf
-
-    const/4 v2, 0x0
-
-    if-eq v0, v1, :cond_0
-
-    return v2
-
-    :cond_0
-    iget-object p0, p0, LB3/i;->b:LZ5/d;
-
-    invoke-static {p0}, LZ5/e;->y(LZ5/d;)F
-
-    move-result p0
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "mi algo asd version:"
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, LC3/U;->t(Ljava/lang/String;)V
-
-    const/high16 v0, 0x40000000    # 2.0f
-
-    cmpl-float p0, p0, v0
-
-    if-ltz p0, :cond_1
-
-    const/4 v2, 0x1
-
-    :cond_1
-    return v2
-.end method
-
-.method public final l()Z
-    .locals 0
-
-    const/4 p0, 0x1
-
-    return p0
-.end method
-
-.method public final q()V
+.method public final accept(Ljava/lang/Object;)V
     .locals 1
 
-    invoke-super {p0}, LC3/U;->q()V
+    iget v0, p0, LC3/T;->a:I
 
-    sget-object v0, Ln6/J;->B2:Ln6/K;
+    packed-switch v0, :pswitch_data_0
 
-    invoke-virtual {v0}, Ln6/K;->a()Ljava/lang/Object;
+    iget-object p0, p0, LC3/T;->b:Ljava/lang/Object;
 
-    move-result-object v0
+    check-cast p0, LSg/l;
 
-    check-cast v0, Landroid/hardware/camera2/CaptureResult$Key;
-
-    invoke-virtual {p0, v0}, LB3/o;->m(Landroid/hardware/camera2/CaptureResult$Key;)LB3/h;
-
-    move-result-object v0
-
-    iput-object v0, p0, LC3/T;->l:LB3/h;
+    invoke-virtual {p0, p1}, LSg/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
+
+    :pswitch_0
+    iget-object p0, p0, LC3/T;->b:Ljava/lang/Object;
+
+    check-cast p0, Lcom/android/camera/module/VideoModule;
+
+    check-cast p1, Ljava/lang/Throwable;
+
+    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->cj(Lcom/android/camera/module/VideoModule;Ljava/lang/Throwable;)V
+
+    return-void
+
+    :pswitch_1
+    check-cast p1, Ljava/lang/Boolean;
+
+    iget-object p0, p0, LC3/T;->b:Ljava/lang/Object;
+
+    check-cast p0, LC3/J0;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p0}, LC3/J0;->Na()V
+
+    :cond_0
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

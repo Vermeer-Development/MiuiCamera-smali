@@ -23,7 +23,7 @@
         "(Landroidx/lifecycle/LifecycleOwner;)V",
         "Landroidx/lifecycle/Lifecycle$Event;",
         "event",
-        "Lkf/A;",
+        "Lnf/x;",
         "postDispatchRunnable",
         "(Landroidx/lifecycle/Lifecycle$Event;)V",
         "onServicePreSuperOnCreate",

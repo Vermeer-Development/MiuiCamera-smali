@@ -68,7 +68,7 @@
 
     const-string v2, " eventUptimeMs"
 
-    invoke-static {v1, v2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -79,7 +79,7 @@
 
     const-string v2, " timezoneOffsetSeconds"
 
-    invoke-static {v1, v2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -90,11 +90,11 @@
 
     if-eqz v2, :cond_3
 
-    new-instance v1, Lcom/google/android/datatransport/cct/internal/AutoValue_LogEvent;
+    new-instance v3, Lcom/google/android/datatransport/cct/internal/AutoValue_LogEvent;
 
-    iget-object v2, v0, Lcom/google/android/datatransport/cct/internal/AutoValue_LogEvent$Builder;->eventTimeMs:Ljava/lang/Long;
+    iget-object v1, v0, Lcom/google/android/datatransport/cct/internal/AutoValue_LogEvent$Builder;->eventTimeMs:Ljava/lang/Long;
 
-    invoke-virtual {v2}, Ljava/lang/Long;->longValue()J
+    invoke-virtual {v1}, Ljava/lang/Long;->longValue()J
 
     move-result-wide v4
 
@@ -102,9 +102,9 @@
 
     iget-object v7, v0, Lcom/google/android/datatransport/cct/internal/AutoValue_LogEvent$Builder;->complianceData:Lcom/google/android/datatransport/cct/internal/ComplianceData;
 
-    iget-object v2, v0, Lcom/google/android/datatransport/cct/internal/AutoValue_LogEvent$Builder;->eventUptimeMs:Ljava/lang/Long;
+    iget-object v1, v0, Lcom/google/android/datatransport/cct/internal/AutoValue_LogEvent$Builder;->eventUptimeMs:Ljava/lang/Long;
 
-    invoke-virtual {v2}, Ljava/lang/Long;->longValue()J
+    invoke-virtual {v1}, Ljava/lang/Long;->longValue()J
 
     move-result-wide v8
 
@@ -112,9 +112,9 @@
 
     iget-object v11, v0, Lcom/google/android/datatransport/cct/internal/AutoValue_LogEvent$Builder;->sourceExtensionJsonProto3:Ljava/lang/String;
 
-    iget-object v2, v0, Lcom/google/android/datatransport/cct/internal/AutoValue_LogEvent$Builder;->timezoneOffsetSeconds:Ljava/lang/Long;
+    iget-object v1, v0, Lcom/google/android/datatransport/cct/internal/AutoValue_LogEvent$Builder;->timezoneOffsetSeconds:Ljava/lang/Long;
 
-    invoke-virtual {v2}, Ljava/lang/Long;->longValue()J
+    invoke-virtual {v1}, Ljava/lang/Long;->longValue()J
 
     move-result-wide v12
 
@@ -124,11 +124,9 @@
 
     const/16 v16, 0x0
 
-    move-object v3, v1
-
     invoke-direct/range {v3 .. v16}, Lcom/google/android/datatransport/cct/internal/AutoValue_LogEvent;-><init>(JLjava/lang/Integer;Lcom/google/android/datatransport/cct/internal/ComplianceData;J[BLjava/lang/String;JLcom/google/android/datatransport/cct/internal/NetworkConnectionInfo;Lcom/google/android/datatransport/cct/internal/ExperimentIds;Lcom/google/android/datatransport/cct/internal/AutoValue_LogEvent$1;)V
 
-    return-object v1
+    return-object v3
 
     :cond_3
     new-instance v0, Ljava/lang/IllegalStateException;

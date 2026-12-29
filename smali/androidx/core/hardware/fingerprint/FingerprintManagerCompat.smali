@@ -156,9 +156,9 @@
 
     move-result-object v4
 
-    move-object v2, p3
-
     move v3, p2
+
+    move-object v2, p3
 
     move-object v5, p5
 
@@ -210,7 +210,17 @@
     check-cast p3, Landroid/os/CancellationSignal;
 
     :goto_0
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move v2, p2
+
     move-object v3, p3
+
+    move-object v4, p4
+
+    move-object v5, p5
 
     goto :goto_1
 
@@ -219,18 +229,8 @@
 
     goto :goto_0
 
-    :goto_1
-    move-object v0, p0
-
-    move-object v1, p1
-
-    move v2, p2
-
-    move-object v4, p4
-
-    move-object v5, p5
-
     .line 2
+    :goto_1
     invoke-virtual/range {v0 .. v5}, Landroidx/core/hardware/fingerprint/FingerprintManagerCompat;->authenticate(Landroidx/core/hardware/fingerprint/FingerprintManagerCompat$CryptoObject;ILandroid/os/CancellationSignal;Landroidx/core/hardware/fingerprint/FingerprintManagerCompat$AuthenticationCallback;Landroid/os/Handler;)V
 
     return-void
@@ -258,12 +258,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -289,11 +288,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

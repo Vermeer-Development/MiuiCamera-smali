@@ -94,13 +94,10 @@
 
     if-lez p0, :cond_0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
-    move-wide v0, v2
-
-    :goto_0
-    return-wide v0
+    return-wide v2
 .end method
 
 .method public push(J)V
@@ -179,7 +176,7 @@
 
     iput p1, p0, Lnet/majorkernelpanic/streaming/rtp/RtpSocket$Statistics;->m:F
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget v0, p0, Lnet/majorkernelpanic/streaming/rtp/RtpSocket$Statistics;->m:F
@@ -213,6 +210,5 @@
     iput v1, p0, Lnet/majorkernelpanic/streaming/rtp/RtpSocket$Statistics;->q:F
 
     :cond_4
-    :goto_0
     return-void
 .end method

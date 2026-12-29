@@ -26,13 +26,13 @@
 .method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
     .locals 0
 
-    check-cast p1, Lbi/d;
+    check-cast p1, Lfi/d;
 
-    check-cast p2, Lbi/d;
+    check-cast p2, Lfi/d;
 
     iget-object p0, p0, Lmiuix/flexible/template/a;->a:Lmiuix/flexible/template/AbstractMarkTemplate;
 
-    invoke-static {p0, p1, p2}, Lmiuix/flexible/template/AbstractMarkTemplate;->a(Lmiuix/flexible/template/AbstractMarkTemplate;Lbi/d;Lbi/d;)I
+    invoke-static {p0, p1, p2}, Lmiuix/flexible/template/AbstractMarkTemplate;->a(Lmiuix/flexible/template/AbstractMarkTemplate;Lfi/d;Lfi/d;)I
 
     move-result p0
 

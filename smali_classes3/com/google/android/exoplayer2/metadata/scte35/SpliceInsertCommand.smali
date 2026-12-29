@@ -73,7 +73,7 @@
 .end method
 
 .method private constructor <init>(JZZZZJJLjava/util/List;ZJIII)V
-    .locals 3
+    .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(JZZZZJJ",
@@ -83,77 +83,55 @@
         }
     .end annotation
 
-    move-object v0, p0
-
     .line 2
     invoke-direct {p0}, Lcom/google/android/exoplayer2/metadata/scte35/SpliceCommand;-><init>()V
 
-    move-wide v1, p1
-
     .line 3
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->spliceEventId:J
-
-    move v1, p3
+    iput-wide p1, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->spliceEventId:J
 
     .line 4
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->spliceEventCancelIndicator:Z
-
-    move v1, p4
+    iput-boolean p3, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->spliceEventCancelIndicator:Z
 
     .line 5
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->outOfNetworkIndicator:Z
-
-    move v1, p5
+    iput-boolean p4, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->outOfNetworkIndicator:Z
 
     .line 6
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->programSpliceFlag:Z
-
-    move v1, p6
+    iput-boolean p5, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->programSpliceFlag:Z
 
     .line 7
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->spliceImmediateFlag:Z
-
-    move-wide v1, p7
+    iput-boolean p6, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->spliceImmediateFlag:Z
 
     .line 8
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->programSplicePts:J
-
-    move-wide v1, p9
+    iput-wide p7, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->programSplicePts:J
 
     .line 9
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->programSplicePlaybackPositionUs:J
+    iput-wide p9, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->programSplicePlaybackPositionUs:J
 
     .line 10
     invoke-static {p11}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
 
-    move-result-object v1
+    move-result-object p1
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->componentSpliceList:Ljava/util/List;
-
-    move v1, p12
+    iput-object p1, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->componentSpliceList:Ljava/util/List;
 
     .line 11
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->autoReturn:Z
-
-    move-wide/from16 v1, p13
+    iput-boolean p12, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->autoReturn:Z
 
     .line 12
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->breakDurationUs:J
-
-    move/from16 v1, p15
+    iput-wide p13, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->breakDurationUs:J
 
     .line 13
-    iput v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->uniqueProgramId:I
+    iput p15, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->uniqueProgramId:I
 
-    move/from16 v1, p16
+    move/from16 p1, p16
 
     .line 14
-    iput v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->availNum:I
+    iput p1, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->availNum:I
 
-    move/from16 v1, p17
+    move/from16 p1, p17
 
     .line 15
-    iput v1, v0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->availsExpected:I
+    iput p1, p0, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;->availsExpected:I
 
     return-void
 .end method
@@ -344,35 +322,35 @@
 .end method
 
 .method public static parseFromSection(Lcom/google/android/exoplayer2/util/ParsableByteArray;JLcom/google/android/exoplayer2/util/TimestampAdjuster;)Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;
-    .locals 27
+    .locals 25
 
     move-object/from16 v0, p3
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedInt()J
 
-    move-result-wide v2
+    move-result-wide v1
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
-    move-result v1
+    move-result v3
 
-    and-int/lit16 v1, v1, 0x80
+    and-int/lit16 v3, v3, 0x80
 
-    if-eqz v1, :cond_0
+    if-eqz v3, :cond_0
 
-    const/4 v6, 0x1
+    const/4 v3, 0x1
 
     goto :goto_0
 
     :cond_0
-    const/4 v6, 0x0
+    const/4 v3, 0x0
 
     :goto_0
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+    sget-object v6, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
-    move-result-object v1
+    const-wide v7, -0x7fffffffffffffffL    # -4.9E-324
 
-    if-nez v6, :cond_b
+    if-nez v3, :cond_b
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
@@ -437,23 +415,23 @@
     goto :goto_5
 
     :cond_5
-    const-wide v13, -0x7fffffffffffffffL    # -4.9E-324
+    move-wide v13, v7
 
     :goto_5
     if-nez v11, :cond_8
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
-    move-result v1
+    move-result v6
 
     new-instance v15, Ljava/util/ArrayList;
 
-    invoke-direct {v15, v1}, Ljava/util/ArrayList;-><init>(I)V
+    invoke-direct {v15, v6}, Ljava/util/ArrayList;-><init>(I)V
 
     const/4 v4, 0x0
 
     :goto_6
-    if-ge v4, v1, :cond_7
+    if-ge v4, v6, :cond_7
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
@@ -465,36 +443,42 @@
 
     move-result-wide v19
 
-    move-wide/from16 v7, v19
+    move/from16 v24, v6
+
+    move-wide/from16 v5, v19
 
     goto :goto_7
 
     :cond_6
-    const-wide v7, -0x7fffffffffffffffL    # -4.9E-324
+    move/from16 v24, v6
+
+    move-wide v5, v7
 
     :goto_7
-    new-instance v5, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand$ComponentSplice;
+    new-instance v17, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand$ComponentSplice;
 
-    invoke-virtual {v0, v7, v8}, Lcom/google/android/exoplayer2/util/TimestampAdjuster;->adjustTsTimestamp(J)J
+    invoke-virtual {v0, v5, v6}, Lcom/google/android/exoplayer2/util/TimestampAdjuster;->adjustTsTimestamp(J)J
 
     move-result-wide v21
 
     const/16 v23, 0x0
 
-    move-object/from16 v17, v5
-
-    move-wide/from16 v19, v7
+    move-wide/from16 v19, v5
 
     invoke-direct/range {v17 .. v23}, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand$ComponentSplice;-><init>(IJJLcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand$1;)V
+
+    move-object/from16 v5, v17
 
     invoke-virtual {v15, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     add-int/lit8 v4, v4, 0x1
 
+    move/from16 v6, v24
+
     goto :goto_6
 
     :cond_7
-    move-object v1, v15
+    move-object v6, v15
 
     :cond_8
     if-eqz v12, :cond_a
@@ -552,8 +536,6 @@
     :cond_a
     const/4 v5, 0x0
 
-    const-wide v7, -0x7fffffffffffffffL    # -4.9E-324
-
     :goto_9
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedShort()I
 
@@ -567,67 +549,63 @@
 
     move-result v15
 
-    move/from16 v16, v4
+    move-wide/from16 v16, v13
 
-    move/from16 v24, v11
+    move-wide v13, v7
 
-    move/from16 v17, v12
+    move-wide/from16 v7, v16
 
-    move/from16 v18, v15
+    move/from16 v16, v12
 
-    move-object v12, v1
+    move/from16 v17, v15
 
-    move-wide/from16 v25, v13
+    move v15, v4
 
-    move v13, v5
+    move v12, v5
 
-    move-wide v14, v7
+    move v4, v10
 
-    move v7, v9
+    move v5, v11
 
-    move v5, v10
+    move-object v11, v6
 
-    move-wide/from16 v8, v25
+    move v6, v9
 
     goto :goto_a
 
     :cond_b
-    move-object v12, v1
+    move-object v11, v6
+
+    move-wide v13, v7
+
+    const/4 v4, 0x0
 
     const/4 v5, 0x0
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
-    const-wide v8, -0x7fffffffffffffffL    # -4.9E-324
+    const/4 v12, 0x0
 
-    const/4 v13, 0x0
-
-    const-wide v14, -0x7fffffffffffffffL    # -4.9E-324
+    const/4 v15, 0x0
 
     const/16 v16, 0x0
 
     const/16 v17, 0x0
 
-    const/16 v18, 0x0
-
-    const/16 v24, 0x0
-
     :goto_a
-    new-instance v19, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;
+    new-instance v9, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;
 
-    move-object/from16 v1, v19
+    invoke-virtual {v0, v7, v8}, Lcom/google/android/exoplayer2/util/TimestampAdjuster;->adjustTsTimestamp(J)J
 
-    invoke-virtual {v0, v8, v9}, Lcom/google/android/exoplayer2/util/TimestampAdjuster;->adjustTsTimestamp(J)J
+    move-result-wide v18
 
-    move-result-wide v10
+    move-object v0, v9
 
-    move v4, v6
+    move-wide/from16 v9, v18
 
-    move/from16 v6, v24
+    invoke-direct/range {v0 .. v17}, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;-><init>(JZZZZJJLjava/util/List;ZJIII)V
 
-    invoke-direct/range {v1 .. v18}, Lcom/google/android/exoplayer2/metadata/scte35/SpliceInsertCommand;-><init>(JZZZZJJLjava/util/List;ZJIII)V
-
-    return-object v19
+    return-object v0
 .end method
 
 

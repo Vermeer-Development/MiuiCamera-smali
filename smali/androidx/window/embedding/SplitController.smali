@@ -25,7 +25,7 @@
         "",
         "Landroidx/window/embedding/EmbeddingRule;",
         "staticRules",
-        "Lkf/A;",
+        "Lnf/x;",
         "setStaticSplitRules",
         "(Ljava/util/Set;)V",
         "getSplitRules",
@@ -130,7 +130,7 @@
     iput-object v0, p0, Landroidx/window/embedding/SplitController;->embeddingBackend:Landroidx/window/embedding/EmbeddingBackend;
 
     .line 4
-    sget-object v0, Llf/x;->a:Llf/x;
+    sget-object v0, Lof/y;->a:Lof/y;
 
     iput-object v0, p0, Landroidx/window/embedding/SplitController;->staticSplitRules:Ljava/util/Set;
 
@@ -285,7 +285,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {p0}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object p0
 

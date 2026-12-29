@@ -157,7 +157,7 @@
 
     iput-object p1, p0, Landroidx/preference/EditTextPreferenceDialogFragment;->mText:Ljava/lang/CharSequence;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string v0, "EditTextPreferenceDialogFragment.text"
@@ -168,7 +168,6 @@
 
     iput-object p1, p0, Landroidx/preference/EditTextPreferenceDialogFragment;->mText:Ljava/lang/CharSequence;
 
-    :goto_0
     return-void
 .end method
 

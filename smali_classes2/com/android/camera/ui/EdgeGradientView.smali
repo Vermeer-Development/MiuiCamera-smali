@@ -33,7 +33,7 @@
 
     if-eqz p2, :cond_0
 
-    sget-object v1, LA/H3;->EdgeSpringBackLayout:[I
+    sget-object v1, LC/g3;->EdgeSpringBackLayout:[I
 
     invoke-virtual {p1, p2, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -52,7 +52,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -74,7 +74,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Lr5/c;->k(Landroid/content/Context;)I
+    invoke-static {p1}, Lt5/c;->k(Landroid/content/Context;)I
 
     move-result p1
 
@@ -108,23 +108,23 @@
 
     iget-object p1, p0, Lcom/android/camera/ui/EdgeGradientView;->b:Landroid/graphics/Paint;
 
-    new-instance p2, Landroid/graphics/LinearGradient;
+    new-instance v1, Landroid/graphics/LinearGradient;
 
-    iget v1, p0, Lcom/android/camera/ui/EdgeGradientView;->c:I
+    iget p2, p0, Lcom/android/camera/ui/EdgeGradientView;->c:I
 
-    int-to-float v5, v1
+    int-to-float v5, p2
 
-    const/high16 v1, -0x1000000
+    const/high16 p2, -0x1000000
 
     const/high16 v2, -0x67000000
 
-    filled-new-array {v1, v2, v0}, [I
+    filled-new-array {p2, v2, v0}, [I
 
     move-result-object v6
 
-    const/4 v1, 0x3
+    const/4 p2, 0x3
 
-    new-array v7, v1, [F
+    new-array v7, p2, [F
 
     fill-array-data v7, :array_0
 
@@ -136,17 +136,13 @@
 
     const/4 v2, 0x0
 
-    move-object v1, p2
-
     invoke-direct/range {v1 .. v8}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-virtual {p1, v1}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setFocusable(Z)V
 
     return-void
-
-    nop
 
     :array_0
     .array-data 4
@@ -159,55 +155,49 @@
 
 # virtual methods
 .method public final drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z
-    .locals 16
+    .locals 14
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v8, p1
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
-
-    move-result v9
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
-
-    move-result v10
-
-    invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getWidth()I
-
-    move-result v1
-
-    invoke-static {v9, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v1
-
-    int-to-float v4, v1
-
-    int-to-float v11, v10
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
-
-    const/4 v6, 0x0
-
-    const/16 v7, 0x1f
-
-    move-object/from16 v1, p1
-
-    move v5, v11
-
-    invoke-virtual/range {v1 .. v7}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;I)I
+    invoke-virtual {p0}, Landroid/view/View;->getWidth()I
 
     move-result v7
 
+    invoke-virtual {p0}, Landroid/view/View;->getHeight()I
+
+    move-result v8
+
+    invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getWidth()I
+
+    move-result v0
+
+    invoke-static {v7, v0}, Ljava/lang/Math;->max(II)I
+
+    move-result v0
+
+    int-to-float v3, v0
+
+    int-to-float v4, v8
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v5, 0x0
+
+    const/16 v6, 0x1f
+
+    move-object v0, p1
+
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;I)I
+
+    move-result v6
+
     invoke-super/range {p0 .. p4}, Landroid/view/ViewGroup;->drawChild(Landroid/graphics/Canvas;Landroid/view/View;J)Z
 
-    move-result v12
+    move-result v9
 
-    iget-boolean v1, v0, Lcom/android/camera/ui/EdgeGradientView;->a:Z
+    iget-boolean v1, p0, Lcom/android/camera/ui/EdgeGradientView;->a:Z
 
-    const/4 v13, 0x0
+    const/4 v10, 0x0
 
     if-eqz v1, :cond_0
 
@@ -215,7 +205,7 @@
 
     move-result v1
 
-    sub-int/2addr v1, v9
+    sub-int/2addr v1, v7
 
     const/4 v2, 0x0
 
@@ -228,26 +218,26 @@
     goto :goto_0
 
     :cond_0
-    move v1, v13
+    move v1, v10
 
     :goto_0
-    invoke-virtual {v8, v1, v13}, Landroid/graphics/Canvas;->translate(FF)V
+    invoke-virtual {p1, v1, v10}, Landroid/graphics/Canvas;->translate(FF)V
 
-    int-to-float v14, v9
+    int-to-float v11, v7
 
     const/high16 v1, 0x40000000    # 2.0f
 
-    div-float v15, v14, v1
+    div-float v12, v11, v1
 
-    div-float/2addr v11, v1
+    div-float v13, v4, v1
 
-    sub-int/2addr v10, v9
+    sub-int/2addr v8, v7
 
-    int-to-float v2, v10
+    int-to-float v2, v8
 
-    div-float v9, v2, v1
+    div-float v7, v2, v1
 
-    iget v1, v0, Lcom/android/camera/ui/EdgeGradientView;->d:I
+    iget v1, p0, Lcom/android/camera/ui/EdgeGradientView;->d:I
 
     const/4 v2, 0x1
 
@@ -255,36 +245,36 @@
 
     if-ne v1, v2, :cond_1
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    move-result v10
+    move-result v8
 
     const/high16 v1, 0x42b40000    # 90.0f
 
-    invoke-virtual {v8, v1, v15, v11}, Landroid/graphics/Canvas;->rotate(FFF)V
+    invoke-virtual {p1, v1, v12, v13}, Landroid/graphics/Canvas;->rotate(FFF)V
 
-    invoke-virtual {v8, v13, v9}, Landroid/graphics/Canvas;->translate(FF)V
+    invoke-virtual {p1, v10, v7}, Landroid/graphics/Canvas;->translate(FF)V
 
-    sub-float v2, v13, v9
+    sub-float v1, v10, v7
 
-    add-float v4, v14, v9
+    add-float v3, v11, v7
 
-    iget v1, v0, Lcom/android/camera/ui/EdgeGradientView;->e:I
+    iget v2, p0, Lcom/android/camera/ui/EdgeGradientView;->e:I
 
-    int-to-float v5, v1
+    int-to-float v4, v2
 
-    iget-object v6, v0, Lcom/android/camera/ui/EdgeGradientView;->b:Landroid/graphics/Paint;
+    iget-object v5, p0, Lcom/android/camera/ui/EdgeGradientView;->b:Landroid/graphics/Paint;
 
-    const/4 v3, 0x0
+    const/4 v2, 0x0
 
-    move-object/from16 v1, p1
+    move-object v0, p1
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual {v8, v10}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {p1, v8}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     :cond_1
-    iget v1, v0, Lcom/android/camera/ui/EdgeGradientView;->d:I
+    iget v1, p0, Lcom/android/camera/ui/EdgeGradientView;->d:I
 
     const/4 v2, 0x4
 
@@ -292,36 +282,36 @@
 
     if-ne v1, v2, :cond_2
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    move-result v10
+    move-result v8
 
     const/high16 v1, -0x3d4c0000    # -90.0f
 
-    invoke-virtual {v8, v1, v15, v11}, Landroid/graphics/Canvas;->rotate(FFF)V
+    invoke-virtual {p1, v1, v12, v13}, Landroid/graphics/Canvas;->rotate(FFF)V
 
-    invoke-virtual {v8, v13, v9}, Landroid/graphics/Canvas;->translate(FF)V
+    invoke-virtual {p1, v10, v7}, Landroid/graphics/Canvas;->translate(FF)V
 
-    sub-float v2, v13, v9
+    sub-float v1, v10, v7
 
-    add-float v4, v14, v9
+    add-float v3, v11, v7
 
-    iget v1, v0, Lcom/android/camera/ui/EdgeGradientView;->e:I
+    iget v2, p0, Lcom/android/camera/ui/EdgeGradientView;->e:I
 
-    int-to-float v5, v1
+    int-to-float v4, v2
 
-    iget-object v6, v0, Lcom/android/camera/ui/EdgeGradientView;->b:Landroid/graphics/Paint;
+    iget-object v5, p0, Lcom/android/camera/ui/EdgeGradientView;->b:Landroid/graphics/Paint;
 
-    const/4 v3, 0x0
+    const/4 v2, 0x0
 
-    move-object/from16 v1, p1
+    move-object v0, p1
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual {v8, v10}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {p1, v8}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     :cond_2
-    iget v1, v0, Lcom/android/camera/ui/EdgeGradientView;->d:I
+    iget v1, p0, Lcom/android/camera/ui/EdgeGradientView;->d:I
 
     const/4 v2, 0x2
 
@@ -329,30 +319,35 @@
 
     if-ne v1, v2, :cond_3
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    move-result v9
+    move-result v7
 
-    iget v1, v0, Lcom/android/camera/ui/EdgeGradientView;->c:I
+    iget v1, p0, Lcom/android/camera/ui/EdgeGradientView;->c:I
 
-    int-to-float v5, v1
+    int-to-float v4, v1
 
-    iget-object v6, v0, Lcom/android/camera/ui/EdgeGradientView;->b:Landroid/graphics/Paint;
+    iget-object v5, p0, Lcom/android/camera/ui/EdgeGradientView;->b:Landroid/graphics/Paint;
+
+    const/4 v1, 0x0
 
     const/4 v2, 0x0
 
-    const/4 v3, 0x0
+    move-object v0, p1
 
-    move-object/from16 v1, p1
+    move v3, v11
 
-    move v4, v14
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual {p1, v7}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    invoke-virtual {v8, v9}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    goto :goto_1
 
     :cond_3
-    iget v1, v0, Lcom/android/camera/ui/EdgeGradientView;->d:I
+    move v3, v11
+
+    :goto_1
+    iget v1, p0, Lcom/android/camera/ui/EdgeGradientView;->d:I
 
     const/16 v2, 0x8
 
@@ -360,36 +355,34 @@
 
     if-ne v1, v2, :cond_4
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    move-result v6
+    move-result v7
 
     const/high16 v1, 0x43340000    # 180.0f
 
-    invoke-virtual {v8, v1, v15, v11}, Landroid/graphics/Canvas;->rotate(FFF)V
+    invoke-virtual {p1, v1, v12, v13}, Landroid/graphics/Canvas;->rotate(FFF)V
 
-    iget v1, v0, Lcom/android/camera/ui/EdgeGradientView;->c:I
+    iget v1, p0, Lcom/android/camera/ui/EdgeGradientView;->c:I
 
     int-to-float v4, v1
 
-    iget-object v5, v0, Lcom/android/camera/ui/EdgeGradientView;->b:Landroid/graphics/Paint;
+    iget-object v5, p0, Lcom/android/camera/ui/EdgeGradientView;->b:Landroid/graphics/Paint;
 
     const/4 v1, 0x0
 
     const/4 v2, 0x0
 
-    move-object/from16 v0, p1
-
-    move v3, v14
+    move-object v0, p1
 
     invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    invoke-virtual {v8, v6}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {p1, v7}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     :cond_4
-    invoke-virtual {v8, v7}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {p1, v6}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    return v12
+    return v9
 .end method
 
 .method public getEdgeFlags()I
@@ -409,13 +402,13 @@
 .end method
 
 .method public setEdgeHeight(I)V
-    .locals 9
+    .locals 8
 
     iput p1, p0, Lcom/android/camera/ui/EdgeGradientView;->c:I
 
     iget-object p1, p0, Lcom/android/camera/ui/EdgeGradientView;->b:Landroid/graphics/Paint;
 
-    new-instance v8, Landroid/graphics/LinearGradient;
+    new-instance v0, Landroid/graphics/LinearGradient;
 
     iget p0, p0, Lcom/android/camera/ui/EdgeGradientView;->c:I
 
@@ -423,11 +416,11 @@
 
     const/high16 p0, -0x67000000
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    const/high16 v1, -0x1000000
+    const/high16 v2, -0x1000000
 
-    filled-new-array {v1, p0, v0}, [I
+    filled-new-array {v2, p0, v1}, [I
 
     move-result-object v5
 
@@ -445,15 +438,11 @@
 
     const/4 v3, 0x0
 
-    move-object v0, v8
-
     invoke-direct/range {v0 .. v7}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    invoke-virtual {p1, v8}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
     return-void
-
-    nop
 
     :array_0
     .array-data 4

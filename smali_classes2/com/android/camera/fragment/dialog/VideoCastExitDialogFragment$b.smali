@@ -37,15 +37,15 @@
 .method public final onClick(Landroid/content/DialogInterface;I)V
     .locals 2
 
-    new-instance p1, LUb/h;
+    new-instance p1, LWb/h;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     const-string p2, "key_video_cast"
 
-    iput-object p2, p1, LUb/h;->a:Ljava/lang/String;
+    iput-object p2, p1, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p2, LUb/f;
+    new-instance p2, LWb/f;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
@@ -53,29 +53,29 @@
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p2, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v0, p2, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p2, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v0, p2, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p2, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v0, p2, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p2, p1, LUb/h;->b:LUb/f;
+    iput-object p2, p1, LWb/h;->b:LWb/f;
 
     const-string p2, "attr_vic_activity"
 
     const-string v0, "exit"
 
-    invoke-virtual {p1, v0, p2}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p1, v0, p2}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p1}, LUb/h;->d()V
+    invoke-virtual {p1}, LWb/h;->d()V
 
     iget-object p0, p0, Lcom/android/camera/fragment/dialog/VideoCastExitDialogFragment$b;->a:Lcom/android/camera/fragment/dialog/VideoCastExitDialogFragment;
 

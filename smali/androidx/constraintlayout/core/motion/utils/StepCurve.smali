@@ -297,6 +297,8 @@
     invoke-virtual {v1, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     .line 19
+    sget-object v1, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     new-instance v2, Ljava/lang/StringBuilder;
 
     const-string v3, " 1 "

@@ -35,23 +35,21 @@
 
 # virtual methods
 .method public final run()V
-    .locals 2
+    .locals 1
 
     iget-object p0, p0, Lmiuix/appcompat/internal/widget/DialogRootView$a$a;->a:Lmiuix/appcompat/internal/widget/DialogRootView$a;
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/widget/DialogRootView$a;->a:Lmiuix/appcompat/internal/widget/DialogRootView;
+    iget-object p0, p0, Lmiuix/appcompat/internal/widget/DialogRootView$a;->a:Lmiuix/appcompat/internal/widget/DialogRootView;
 
-    iget-boolean v1, v0, Lmiuix/appcompat/internal/widget/DialogRootView;->a:Z
+    iget-boolean v0, p0, Lmiuix/appcompat/internal/widget/DialogRootView;->a:Z
 
-    if-eqz v1, :cond_0
+    if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Landroid/view/View;->isAttachedToWindow()Z
+    invoke-virtual {p0}, Landroid/view/View;->isAttachedToWindow()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
-
-    iget-object p0, p0, Lmiuix/appcompat/internal/widget/DialogRootView$a;->a:Lmiuix/appcompat/internal/widget/DialogRootView;
 
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 

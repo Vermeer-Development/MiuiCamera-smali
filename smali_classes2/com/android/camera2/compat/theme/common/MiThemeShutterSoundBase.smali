@@ -23,14 +23,12 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "LY/b;",
+            "La0/b;",
             ">;"
         }
     .end annotation
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 .end method

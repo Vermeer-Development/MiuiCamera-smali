@@ -15,7 +15,7 @@
         "()V",
         "Lcom/faceunity/core/entity/FUFeaturesData;",
         "fuFeaturesData",
-        "Lkf/A;",
+        "Lnf/x;",
         "applyAddProp",
         "(Lcom/faceunity/core/entity/FUFeaturesData;)V",
         "applyRemoveProp",
@@ -611,7 +611,7 @@
 
     invoke-virtual {p0, p1, v0, p2}, Lcom/faceunity/core/controller/prop/BasePropController;->itemSetParam$lib_core_release(ILjava/lang/String;Ljava/lang/Object;)V
 
-    goto/16 :goto_3
+    return-void
 
     :cond_0
     invoke-virtual {v0, v1}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
@@ -728,7 +728,7 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/prop/BasePropController;->itemSetParam$lib_core_release(ILjava/lang/String;Ljava/lang/Object;)V
 
-    goto :goto_3
+    return-void
 
     :cond_5
     new-instance p0, Ljava/lang/NullPointerException;
@@ -787,7 +787,6 @@
     goto :goto_2
 
     :cond_8
-    :goto_3
     return-void
 .end method
 
@@ -831,19 +830,19 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p1}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->getUnit()Lzf/a;
+    invoke-virtual {p1}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->getUnit()LCf/a;
 
     move-result-object p0
 
     if-eqz p0, :cond_4
 
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lkf/A;
+    check-cast p0, Lnf/x;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p1}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->getData()Lcom/faceunity/core/entity/FUFeaturesData;
@@ -860,7 +859,7 @@
 
     invoke-direct {p0, v0, p1}, Lcom/faceunity/core/controller/prop/PropController;->applyReplaceProp(Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {p1}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->getData()Lcom/faceunity/core/entity/FUFeaturesData;
@@ -871,7 +870,7 @@
 
     invoke-direct {p0, p1}, Lcom/faceunity/core/controller/prop/PropController;->applyRemoveProp(Lcom/faceunity/core/entity/FUFeaturesData;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     invoke-virtual {p1}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->getData()Lcom/faceunity/core/entity/FUFeaturesData;
@@ -898,9 +897,7 @@
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lcom/faceunity/core/controller/prop/PropController$createItemTex$unit$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/controller/prop/PropController$createItemTex$unit$1;
 
     move-object v2, p0
 
@@ -916,25 +913,23 @@
 
     invoke-direct/range {v1 .. v8}, Lcom/faceunity/core/controller/prop/PropController$createItemTex$unit$1;-><init>(Lcom/faceunity/core/controller/prop/PropController;JLjava/lang/String;[BII)V
 
-    new-instance p1, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
+    move-object p4, v1
 
-    sget-object v2, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;->UNIT:Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;
+    new-instance p0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
 
-    const/4 v6, 0x6
+    sget-object p1, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;->UNIT:Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;
 
-    const/4 v7, 0x0
+    const/4 p5, 0x6
 
-    const/4 v3, 0x0
+    const/4 p6, 0x0
 
-    const/4 v4, 0x0
+    const/4 p2, 0x0
 
-    move-object v1, p1
+    const/4 p3, 0x0
 
-    move-object v5, v0
+    invoke-direct/range {p0 .. p6}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/controller/prop/BasePropController;->doBackgroundAction(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
+    invoke-virtual {v2, p0}, Lcom/faceunity/core/controller/prop/BasePropController;->doBackgroundAction(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
 
     return-void
 .end method
@@ -950,7 +945,7 @@
 
     invoke-direct {v5, p0, p1, p2, p3}, Lcom/faceunity/core/controller/prop/PropController$deleteItemTex$unit$1;-><init>(Lcom/faceunity/core/controller/prop/PropController;JLjava/lang/String;)V
 
-    new-instance p1, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
+    new-instance v1, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
 
     sget-object v2, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;->UNIT:Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;
 
@@ -962,11 +957,9 @@
 
     const/4 v4, 0x0
 
-    move-object v1, p1
+    invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/controller/prop/BasePropController;->doBackgroundAction(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
+    invoke-virtual {p0, v1}, Lcom/faceunity/core/controller/prop/BasePropController;->doBackgroundAction(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
 
     return-void
 .end method
@@ -996,26 +989,28 @@
 
     move-result-object p1
 
-    move-object v6, p1
+    move-object v4, p1
 
     goto :goto_1
 
     :cond_1
-    move-object v6, v0
+    move-object v4, v0
 
     :goto_1
     if-nez v3, :cond_2
 
-    if-nez v6, :cond_2
+    if-nez v4, :cond_2
 
-    return-void
+    goto :goto_4
 
     :cond_2
     if-nez v3, :cond_3
 
-    if-eqz v6, :cond_3
+    if-eqz v4, :cond_3
 
-    new-instance v0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
+    move-object v6, v4
+
+    new-instance v4, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
 
     sget-object v5, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;->ADD:Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;
 
@@ -1027,18 +1022,20 @@
 
     const/4 v8, 0x0
 
-    move-object v4, v0
+    invoke-direct/range {v4 .. v10}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-direct/range {v4 .. v10}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    move-object v0, v4
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_3
+    move-object v6, v4
+
     if-eqz v3, :cond_4
 
     if-nez v6, :cond_4
 
-    new-instance v0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
+    new-instance v1, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
 
     sget-object v2, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;->REMOVE:Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;
 
@@ -1050,42 +1047,42 @@
 
     const/4 v5, 0x0
 
-    move-object v1, v0
+    invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    :goto_2
+    move-object v0, v1
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_4
     if-eqz v3, :cond_5
 
     if-eqz v6, :cond_5
 
-    new-instance v0, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
+    new-instance v1, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
 
     sget-object v2, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;->REPLACE:Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;
 
-    const/16 p1, 0x8
+    move-object v4, v6
+
+    const/16 v6, 0x8
 
     const/4 v7, 0x0
 
     const/4 v5, 0x0
 
-    move-object v1, v0
+    invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    move-object v4, v6
-
-    move v6, p1
-
-    invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    goto :goto_2
 
     :cond_5
-    :goto_2
+    :goto_3
     if-eqz v0, :cond_6
 
     invoke-virtual {p0, v0}, Lcom/faceunity/core/controller/prop/BasePropController;->doBackgroundAction(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
 
     :cond_6
+    :goto_4
     return-void
 .end method
 
@@ -1124,7 +1121,7 @@
 
     invoke-direct {v6, p0, p1, p2, p3}, Lcom/faceunity/core/controller/prop/PropController$setBundleEnable$unit$1;-><init>(Lcom/faceunity/core/controller/prop/PropController;JZ)V
 
-    new-instance p1, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
+    new-instance v2, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
 
     sget-object v3, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;->UNIT:Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;
 
@@ -1136,11 +1133,9 @@
 
     const/4 v5, 0x0
 
-    move-object v2, p1
+    invoke-direct/range {v2 .. v8}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-direct/range {v2 .. v8}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/controller/prop/BasePropController;->doBackgroundAction(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
+    invoke-virtual {p0, v2}, Lcom/faceunity/core/controller/prop/BasePropController;->doBackgroundAction(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
 
     return-void
 .end method
@@ -1156,9 +1151,7 @@
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lcom/faceunity/core/controller/prop/PropController$setItemParam$unit$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/controller/prop/PropController$setItemParam$unit$1;
 
     move-object v2, p0
 
@@ -1182,13 +1175,13 @@
 
     const/4 v4, 0x0
 
+    move-object v5, v1
+
     move-object v1, p1
 
-    move-object v5, v0
+    invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-direct/range {v1 .. v7}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/controller/prop/BasePropController;->doBackgroundAction(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
+    invoke-virtual {p0, v1}, Lcom/faceunity/core/controller/prop/BasePropController;->doBackgroundAction(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
 
     return-void
 .end method

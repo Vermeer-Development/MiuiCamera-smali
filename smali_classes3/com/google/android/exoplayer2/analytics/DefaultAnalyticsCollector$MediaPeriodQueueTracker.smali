@@ -100,7 +100,7 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p2, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
@@ -115,7 +115,7 @@
 
     invoke-virtual {p1, p2, p3}, Lcom/google/common/collect/ImmutableMap$Builder;->put(Ljava/lang/Object;Ljava/lang/Object;)Lcom/google/common/collect/ImmutableMap$Builder;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector$MediaPeriodQueueTracker;->mediaPeriodTimelines:Lcom/google/common/collect/ImmutableMap;
@@ -174,7 +174,7 @@
 
     if-eqz v2, :cond_0
 
-    move-object v2, v3
+    move-object v5, v3
 
     goto :goto_0
 
@@ -183,20 +183,22 @@
 
     move-result-object v2
 
+    move-object v5, v2
+
     :goto_0
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Player;->isPlayingAd()Z
 
-    move-result v4
+    move-result v2
 
-    if-nez v4, :cond_2
+    if-nez v2, :cond_2
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
-    move-result v4
+    move-result v2
 
-    if-eqz v4, :cond_1
+    if-eqz v2, :cond_1
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_1
     invoke-virtual {v0, v1, p3}, Lcom/google/android/exoplayer2/Timeline;->getPeriod(ILcom/google/android/exoplayer2/Timeline$Period;)Lcom/google/android/exoplayer2/Timeline$Period;
@@ -205,43 +207,50 @@
 
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Player;->getCurrentPosition()J
 
-    move-result-wide v4
+    move-result-wide v1
 
-    invoke-static {v4, v5}, Lcom/google/android/exoplayer2/util/Util;->msToUs(J)J
+    invoke-static {v1, v2}, Lcom/google/android/exoplayer2/util/Util;->msToUs(J)J
 
-    move-result-wide v4
+    move-result-wide v1
 
     invoke-virtual {p3}, Lcom/google/android/exoplayer2/Timeline$Period;->getPositionInWindowUs()J
 
     move-result-wide v6
 
-    sub-long/2addr v4, v6
+    sub-long/2addr v1, v6
 
-    invoke-virtual {v0, v4, v5}, Lcom/google/android/exoplayer2/Timeline$Period;->getAdGroupIndexAfterPositionUs(J)I
+    invoke-virtual {v0, v1, v2}, Lcom/google/android/exoplayer2/Timeline$Period;->getAdGroupIndexAfterPositionUs(J)I
 
     move-result p3
 
-    goto :goto_2
+    :goto_1
+    move v9, p3
+
+    goto :goto_3
 
     :cond_2
-    :goto_1
+    :goto_2
     const/4 p3, -0x1
 
-    :goto_2
-    const/4 v0, 0x0
+    goto :goto_1
 
     :goto_3
+    const/4 p3, 0x0
+
+    :goto_4
     invoke-virtual {p1}, Ljava/util/AbstractCollection;->size()I
 
-    move-result v1
+    move-result v0
 
-    if-ge v0, v1, :cond_4
+    if-ge p3, v0, :cond_4
 
-    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {p1, p3}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
+    move-object v4, v0
+
+    check-cast v4, Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
     invoke-interface {p0}, Lcom/google/android/exoplayer2/Player;->isPlayingAd()Z
 
@@ -255,24 +264,18 @@
 
     move-result v8
 
-    move-object v4, v1
-
-    move-object v5, v2
-
-    move v9, p3
-
     invoke-static/range {v4 .. v9}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector$MediaPeriodQueueTracker;->isMatchingMediaPeriod(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Ljava/lang/Object;ZIII)Z
 
-    move-result v4
+    move-result v0
 
-    if-eqz v4, :cond_3
+    if-eqz v0, :cond_3
 
-    return-object v1
+    return-object v4
 
     :cond_3
-    add-int/lit8 v0, v0, 0x1
+    add-int/lit8 p3, p3, 0x1
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_4
     invoke-virtual {p1}, Ljava/util/AbstractCollection;->isEmpty()Z
@@ -297,17 +300,13 @@
 
     move-object v4, p2
 
-    move-object v5, v2
-
-    move v9, p3
-
     invoke-static/range {v4 .. v9}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector$MediaPeriodQueueTracker;->isMatchingMediaPeriod(Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Ljava/lang/Object;ZIII)Z
 
     move-result p0
 
     if-eqz p0, :cond_5
 
-    return-object p2
+    return-object v4
 
     :cond_5
     return-object v3
@@ -357,7 +356,9 @@
     if-ne p0, p5, :cond_3
 
     :cond_2
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_3
     return v0
@@ -502,7 +503,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector$MediaPeriodQueueTracker;->mediaPeriodQueue:Lcom/google/common/collect/ImmutableList;
@@ -513,7 +514,6 @@
 
     check-cast p0, Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
-    :goto_0
     return-object p0
 .end method
 

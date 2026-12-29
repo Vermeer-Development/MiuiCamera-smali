@@ -272,141 +272,132 @@
 .end method
 
 .method public onDraw(Landroid/graphics/Canvas;)V
-    .locals 23
-
-    move-object/from16 v6, p0
-
-    const/4 v7, 0x5
-
-    const/4 v8, 0x1
-
-    invoke-super/range {p0 .. p1}, Landroidx/constraintlayout/utils/widget/MockView;->onDraw(Landroid/graphics/Canvas;)V
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getMatrix()Landroid/graphics/Matrix;
-
-    move-result-object v0
-
-    iget-object v1, v6, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mInvertMatrix:Landroid/graphics/Matrix;
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Matrix;->invert(Landroid/graphics/Matrix;)Z
-
-    iget-object v0, v6, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
-
-    if-nez v0, :cond_1
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object v0
-
-    instance-of v1, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;
-
-    if-eqz v1, :cond_0
-
-    check-cast v0, Landroidx/constraintlayout/motion/widget/MotionLayout;
-
-    iput-object v0, v6, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
-
-    :cond_0
-    return-void
-
-    :cond_1
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
-
-    move-result v9
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
-
-    move-result v10
-
-    new-array v11, v7, [F
-
-    fill-array-data v11, :array_0
-
-    const/4 v12, 0x0
-
-    move v13, v12
-
-    :goto_0
-    if-ge v13, v7, :cond_3
-
-    aget v14, v11, v13
-
-    move v15, v12
-
-    :goto_1
-    if-ge v15, v7, :cond_2
-
-    aget v16, v11, v15
-
-    iget-object v0, v6, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
-
-    iget-object v4, v6, Landroidx/constraintlayout/utils/widget/MotionTelltales;->velocity:[F
-
-    iget v5, v6, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mVelocityMode:I
+    .locals 20
 
     move-object/from16 v1, p0
 
-    move/from16 v2, v16
+    const/4 v6, 0x5
 
-    move v3, v14
+    const/4 v7, 0x1
+
+    invoke-super/range {p0 .. p1}, Landroidx/constraintlayout/utils/widget/MockView;->onDraw(Landroid/graphics/Canvas;)V
+
+    invoke-virtual {v1}, Landroid/view/View;->getMatrix()Landroid/graphics/Matrix;
+
+    move-result-object v0
+
+    iget-object v2, v1, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mInvertMatrix:Landroid/graphics/Matrix;
+
+    invoke-virtual {v0, v2}, Landroid/graphics/Matrix;->invert(Landroid/graphics/Matrix;)Z
+
+    iget-object v0, v1, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
+
+    if-nez v0, :cond_0
+
+    invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    move-result-object v0
+
+    instance-of v2, v0, Landroidx/constraintlayout/motion/widget/MotionLayout;
+
+    if-eqz v2, :cond_2
+
+    check-cast v0, Landroidx/constraintlayout/motion/widget/MotionLayout;
+
+    iput-object v0, v1, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
+
+    return-void
+
+    :cond_0
+    invoke-virtual {v1}, Landroid/view/View;->getWidth()I
+
+    move-result v8
+
+    invoke-virtual {v1}, Landroid/view/View;->getHeight()I
+
+    move-result v9
+
+    new-array v10, v6, [F
+
+    fill-array-data v10, :array_0
+
+    const/4 v11, 0x0
+
+    move v12, v11
+
+    :goto_0
+    if-ge v12, v6, :cond_2
+
+    aget v3, v10, v12
+
+    move v13, v11
+
+    :goto_1
+    if-ge v13, v6, :cond_1
+
+    aget v2, v10, v13
+
+    iget-object v0, v1, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mMotionLayout:Landroidx/constraintlayout/motion/widget/MotionLayout;
+
+    iget-object v4, v1, Landroidx/constraintlayout/utils/widget/MotionTelltales;->velocity:[F
+
+    iget v5, v1, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mVelocityMode:I
 
     invoke-virtual/range {v0 .. v5}, Landroidx/constraintlayout/motion/widget/MotionLayout;->getViewVelocity(Landroid/view/View;FF[FI)V
 
-    iget-object v0, v6, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mInvertMatrix:Landroid/graphics/Matrix;
+    iget-object v0, v1, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mInvertMatrix:Landroid/graphics/Matrix;
 
-    iget-object v1, v6, Landroidx/constraintlayout/utils/widget/MotionTelltales;->velocity:[F
+    iget-object v4, v1, Landroidx/constraintlayout/utils/widget/MotionTelltales;->velocity:[F
 
-    invoke-virtual {v0, v1}, Landroid/graphics/Matrix;->mapVectors([F)V
+    invoke-virtual {v0, v4}, Landroid/graphics/Matrix;->mapVectors([F)V
+
+    int-to-float v0, v8
+
+    mul-float v15, v0, v2
 
     int-to-float v0, v9
 
-    mul-float v18, v0, v16
+    mul-float v16, v0, v3
 
-    int-to-float v0, v10
+    iget-object v0, v1, Landroidx/constraintlayout/utils/widget/MotionTelltales;->velocity:[F
 
-    mul-float v19, v0, v14
+    aget v2, v0, v11
 
-    iget-object v0, v6, Landroidx/constraintlayout/utils/widget/MotionTelltales;->velocity:[F
+    iget v4, v1, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mTailScale:F
 
-    aget v1, v0, v12
+    mul-float/2addr v2, v4
 
-    iget v2, v6, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mTailScale:F
+    sub-float v17, v15, v2
 
-    mul-float/2addr v1, v2
+    aget v2, v0, v7
 
-    sub-float v20, v18, v1
+    mul-float/2addr v2, v4
 
-    aget v1, v0, v8
+    sub-float v18, v16, v2
 
-    mul-float/2addr v1, v2
+    iget-object v2, v1, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mInvertMatrix:Landroid/graphics/Matrix;
 
-    sub-float v21, v19, v1
+    invoke-virtual {v2, v0}, Landroid/graphics/Matrix;->mapVectors([F)V
 
-    iget-object v1, v6, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mInvertMatrix:Landroid/graphics/Matrix;
+    iget-object v0, v1, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mPaintTelltales:Landroid/graphics/Paint;
 
-    invoke-virtual {v1, v0}, Landroid/graphics/Matrix;->mapVectors([F)V
+    move-object/from16 v14, p1
 
-    iget-object v0, v6, Landroidx/constraintlayout/utils/widget/MotionTelltales;->mPaintTelltales:Landroid/graphics/Paint;
+    move-object/from16 v19, v0
 
-    move-object/from16 v17, p1
+    invoke-virtual/range {v14 .. v19}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    move-object/from16 v22, v0
-
-    invoke-virtual/range {v17 .. v22}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    add-int/2addr v15, v8
+    add-int/2addr v13, v7
 
     goto :goto_1
 
-    :cond_2
-    add-int/2addr v13, v8
+    :cond_1
+    add-int/2addr v12, v7
 
     goto :goto_0
 
-    :cond_3
+    :cond_2
     return-void
-
-    nop
 
     :array_0
     .array-data 4

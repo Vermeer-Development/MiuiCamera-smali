@@ -87,7 +87,7 @@
     :try_start_0
     check-cast p2, Lorg/xmlpull/v1/XmlPullParser;
 
-    const-string v0, "patternPathData"
+    const-string/jumbo v0, "patternPathData"
 
     const/4 v1, 0x0
 
@@ -122,7 +122,7 @@
     :try_start_1
     new-instance p0, Ljava/lang/RuntimeException;
 
-    const-string p2, "pathData must be supplied for patternPathMotion"
+    const-string/jumbo p2, "pathData must be supplied for patternPathMotion"
 
     invoke-direct {p0, p2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
@@ -304,7 +304,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p1, "pattern must not end at the starting point"
+    const-string/jumbo p1, "pattern must not end at the starting point"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 

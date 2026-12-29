@@ -26,7 +26,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Landroid/util/SparseArray<",
-            "LI7/a;",
+            "LK7/a;",
             ">;"
         }
     .end annotation
@@ -84,11 +84,11 @@
 
     if-gez v2, :cond_1
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v2}, LG7/b;->h()I
+    invoke-virtual {v2}, LI7/c;->h()I
 
     move-result v2
 
@@ -101,7 +101,7 @@
 
     const-string v3, " res = "
 
-    invoke-static {p1, v2, p0, v3}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v2, p0, v3}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -170,7 +170,7 @@
 
     if-ne v0, v2, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget-object v0, p0, Lcom/android/camera/fragment/zoomring/ZoomRingAdapter;->c:Lcom/android/camera/features/mode/street/ui/BaseFragmentStreetZoomRing;
@@ -179,14 +179,14 @@
 
     iput p1, p0, Lcom/android/camera/fragment/zoomring/ZoomRingAdapter;->d:I
 
-    invoke-virtual {v0, p1, p1, p2, p4}, Lcom/android/camera/features/mode/street/ui/BaseFragmentStreetZoomRing;->me(IIIZ)V
+    invoke-virtual {v0, p1, p1, p2, p4}, Lcom/android/camera/features/mode/street/ui/BaseFragmentStreetZoomRing;->qe(IIIZ)V
 
     :cond_2
     if-eqz p3, :cond_3
 
     const-string/jumbo p0, "updateSelectedFocalLength vibrate focal length = "
 
-    invoke-static {p1, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -194,19 +194,20 @@
 
     invoke-static {v3, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LZ3/a;->h()Z
+    invoke-static {}, Lb4/a;->h()Z
 
     move-result p0
 
     if-nez p0, :cond_3
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Loc/c;->j()V
+    invoke-virtual {p0}, Lqc/c;->h()V
 
     :cond_3
+    :goto_0
     return-void
 .end method
 
@@ -215,7 +216,7 @@
 
     const-string v0, "moveToPosition focalLength = "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -231,7 +232,7 @@
 
     if-ne v0, p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/zoomring/ZoomRingAdapter;->e(I)I
@@ -269,6 +270,7 @@
     invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(I)V
 
     :cond_3
+    :goto_0
     return-void
 .end method
 
@@ -283,12 +285,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -315,7 +316,7 @@
 
     invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_3
+    return-void
 
     :cond_0
     iget-object v2, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
@@ -365,7 +366,7 @@
 
     move-result-object v6
 
-    invoke-static {v5, v6}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v5, v6}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
@@ -381,7 +382,7 @@
 
     iget-object p1, p1, Lcom/android/camera/fragment/zoomring/ZoomRingAdapter$a;->b:Landroid/widget/TextView;
 
-    invoke-static {p1, v6}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {p1, v6}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     iget v6, p0, Lcom/android/camera/fragment/zoomring/ZoomRingAdapter;->g:I
 
@@ -409,11 +410,11 @@
     move p2, v1
 
     :goto_0
-    sget-boolean v3, LG7/b;->i:Z
+    sget-boolean v3, LI7/c;->i:Z
 
-    sget-object v3, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v3}, LG7/b;->C()V
+    invoke-virtual {v3}, LI7/c;->C()V
 
     if-eqz p2, :cond_3
 
@@ -427,7 +428,7 @@
 
     move-result v6
 
-    invoke-static {v6, v11}, LY/a;->e(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v6, v11}, La0/a;->e(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v6
 
@@ -526,7 +527,7 @@
 
     invoke-virtual {v2, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    const p1, 0x7f14018f
+    const p1, 0x7f140193
 
     filled-new-array {v4}, [Ljava/lang/Object;
 
@@ -538,7 +539,6 @@
 
     invoke-virtual {v2, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :goto_3
     return-void
 .end method
 
@@ -571,7 +571,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p1, p0}, LM/i;->f(Landroid/view/View;Lmiuix/animation/listener/TransitionListener;)V
+    invoke-static {p1, p0}, LO/h;->f(Landroid/view/View;Lmiuix/animation/listener/TransitionListener;)V
 
     new-instance p0, Lcom/android/camera/fragment/zoomring/ZoomRingAdapter$a;
 

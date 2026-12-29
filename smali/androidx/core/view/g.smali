@@ -2,42 +2,33 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic a:Landroid/view/View;
+
 
 # direct methods
-.method public static bridge synthetic a(Landroid/view/ContentInfo;)I
+.method public synthetic constructor <init>(Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0}, Landroid/view/ContentInfo;->getFlags()I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result p0
+    iput-object p1, p0, Landroidx/core/view/g;->a:Landroid/view/View;
 
-    return p0
+    return-void
 .end method
 
-.method public static bridge synthetic b(Ljava/lang/Object;)Landroid/media/metrics/PlaybackMetrics$Builder;
+
+# virtual methods
+.method public final run()V
     .locals 0
 
-    check-cast p0, Landroid/media/metrics/PlaybackMetrics$Builder;
+    iget-object p0, p0, Landroidx/core/view/g;->a:Landroid/view/View;
 
-    return-object p0
-.end method
+    invoke-static {p0}, Landroidx/core/view/SoftwareKeyboardControllerCompat$Impl20;->a(Landroid/view/View;)V
 
-.method public static bridge synthetic c(Landroid/media/metrics/PlaybackStateEvent$Builder;I)Landroid/media/metrics/PlaybackStateEvent$Builder;
-    .locals 0
-
-    invoke-virtual {p0, p1}, Landroid/media/metrics/PlaybackStateEvent$Builder;->setState(I)Landroid/media/metrics/PlaybackStateEvent$Builder;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static bridge synthetic d(Landroid/media/metrics/PlaybackStateEvent$Builder;)Landroid/media/metrics/PlaybackStateEvent;
-    .locals 0
-
-    invoke-virtual {p0}, Landroid/media/metrics/PlaybackStateEvent$Builder;->build()Landroid/media/metrics/PlaybackStateEvent;
-
-    move-result-object p0
-
-    return-object p0
+    return-void
 .end method

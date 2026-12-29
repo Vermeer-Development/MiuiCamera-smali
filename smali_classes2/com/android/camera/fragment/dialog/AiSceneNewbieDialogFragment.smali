@@ -93,13 +93,13 @@
 .method public onDestroyView()V
     .locals 1
 
-    invoke-static {}, LV3/h;->a()LV3/h;
+    invoke-static {}, LX3/h;->a()LX3/h;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0, p0}, LV3/h;->a2(LV3/Y;)V
+    invoke-interface {v0, p0}, LX3/h;->f4(LX3/Y;)V
 
     :cond_0
     invoke-super {p0}, Landroidx/fragment/app/DialogFragment;->onDestroyView()V
@@ -174,13 +174,13 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/dialog/BaseDialogFragment;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-static {}, LV3/h;->a()LV3/h;
+    invoke-static {}, LX3/h;->a()LX3/h;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-interface {p1, p0}, LV3/h;->kc(LV3/Y;)V
+    invoke-interface {p1, p0}, LX3/h;->u5(LX3/Y;)V
 
     :cond_0
     return-void

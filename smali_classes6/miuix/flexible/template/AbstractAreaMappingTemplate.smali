@@ -13,7 +13,7 @@
 
 .field private mLevelCallback:Lmiuix/flexible/view/HyperCellLayout$b;
 
-.field private mLevelSupplier:Lci/a;
+.field private mLevelSupplier:Lgi/a;
 
 .field private mRoot:Landroid/view/ViewGroup;
 
@@ -71,12 +71,11 @@
 
     invoke-virtual {p3, p1, p0, p2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p3, p1, p0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -88,7 +87,7 @@
     return-void
 .end method
 
-.method public createLevelSupplier()Lci/a;
+.method public createLevelSupplier()Lgi/a;
     .locals 1
 
     new-instance v0, Lmiuix/flexible/template/level/FontLevelSupplier;
@@ -124,9 +123,9 @@
 .method public getLevel()I
     .locals 0
 
-    iget-object p0, p0, Lmiuix/flexible/template/AbstractAreaMappingTemplate;->mLevelSupplier:Lci/a;
+    iget-object p0, p0, Lmiuix/flexible/template/AbstractAreaMappingTemplate;->mLevelSupplier:Lgi/a;
 
-    invoke-interface {p0}, Lci/a;->getLevel()I
+    invoke-interface {p0}, Lgi/a;->getLevel()I
 
     move-result p0
 
@@ -145,7 +144,7 @@
 
     if-eqz p3, :cond_2
 
-    sget-object v1, Lai/c;->HyperCellLayout:[I
+    sget-object v1, Lei/c;->HyperCellLayout:[I
 
     invoke-virtual {p2, p3, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -164,7 +163,7 @@
 
     move-result v3
 
-    sget v4, Lai/c;->HyperCellLayout_viewStub:I
+    sget v4, Lei/c;->HyperCellLayout_viewStub:I
 
     if-ne v3, v4, :cond_0
 
@@ -183,11 +182,11 @@
     invoke-virtual {p3}, Landroid/content/res/TypedArray;->recycle()V
 
     :cond_2
-    invoke-virtual {p0}, Lmiuix/flexible/template/AbstractAreaMappingTemplate;->createLevelSupplier()Lci/a;
+    invoke-virtual {p0}, Lmiuix/flexible/template/AbstractAreaMappingTemplate;->createLevelSupplier()Lgi/a;
 
     move-result-object p3
 
-    iput-object p3, p0, Lmiuix/flexible/template/AbstractAreaMappingTemplate;->mLevelSupplier:Lci/a;
+    iput-object p3, p0, Lmiuix/flexible/template/AbstractAreaMappingTemplate;->mLevelSupplier:Lgi/a;
 
     invoke-static {p2}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
@@ -361,13 +360,15 @@
 
     if-ne p4, v0, :cond_0
 
+    move v3, v0
+
     goto :goto_0
 
     :cond_0
-    move v0, p6
+    move v3, p6
 
     :goto_0
-    sub-int/2addr p5, p3
+    sub-int v4, p5, p3
 
     :goto_1
     if-ge p6, p2, :cond_1
@@ -397,10 +398,6 @@
     add-int v8, p3, v6
 
     move-object v1, p0
-
-    move v3, v0
-
-    move v4, p5
 
     invoke-direct/range {v1 .. v8}, Lmiuix/flexible/template/AbstractAreaMappingTemplate;->layoutChildView(Landroid/view/View;ZIIIII)V
 

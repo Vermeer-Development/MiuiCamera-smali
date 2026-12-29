@@ -143,7 +143,7 @@
 
     :cond_1
     :goto_0
-    new-instance v0, Lcom/google/android/gms/common/zzab;
+    new-instance v1, Lcom/google/android/gms/common/zzab;
 
     iget-object v2, p0, Lcom/google/android/gms/common/zzz;->zza:Ljava/lang/String;
 
@@ -155,11 +155,9 @@
 
     const/4 v7, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v7}, Lcom/google/android/gms/common/zzab;-><init>(Ljava/lang/String;JLcom/google/android/gms/internal/common/zzag;Lcom/google/android/gms/internal/common/zzag;Lcom/google/android/gms/common/zzaa;)V
 
-    return-object v0
+    return-object v1
 
     :cond_2
     new-instance p0, Ljava/lang/IllegalStateException;

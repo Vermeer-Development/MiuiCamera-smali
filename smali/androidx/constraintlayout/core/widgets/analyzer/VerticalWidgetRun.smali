@@ -427,7 +427,7 @@
 
     invoke-virtual {p0, v0, v1, v2}, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->addTarget(Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;I)V
 
-    goto/16 :goto_5
+    return-void
 
     :cond_8
     if-eqz v8, :cond_9
@@ -482,7 +482,7 @@
 
     invoke-virtual {p0, v0, v1, v2}, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->addTarget(Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;I)V
 
-    goto/16 :goto_5
+    return-void
 
     :cond_9
     aget-object v1, v0, v6
@@ -546,7 +546,7 @@
 
     invoke-virtual {p0, v0, v1, v2}, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->addTarget(Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;I)V
 
-    goto/16 :goto_5
+    return-void
 
     :cond_b
     aget-object v0, v0, v3
@@ -589,7 +589,7 @@
 
     invoke-virtual {p0, v0, v1, v2}, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->addTarget(Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;I)V
 
-    goto/16 :goto_5
+    return-void
 
     :cond_c
     instance-of v0, v7, Landroidx/constraintlayout/core/widgets/Helper;
@@ -664,7 +664,7 @@
 
     invoke-virtual {p0, v0, v1, v2}, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->addTarget(Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;I)V
 
-    goto/16 :goto_5
+    return-void
 
     :cond_d
     if-nez v1, :cond_12
@@ -1209,7 +1209,6 @@
     iput-boolean v5, p0, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->readyToSolve:Z
 
     :cond_1e
-    :goto_5
     return-void
 .end method
 
@@ -1589,7 +1588,7 @@
 
     if-eqz p1, :cond_a
 
-    return-void
+    goto/16 :goto_5
 
     :cond_a
     iget-object p1, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->dimension:Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;
@@ -1762,7 +1761,7 @@
 
     if-nez p1, :cond_e
 
-    return-void
+    goto :goto_5
 
     :cond_e
     iget-object p1, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->start:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;

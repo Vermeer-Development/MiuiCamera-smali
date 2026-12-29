@@ -17,7 +17,7 @@
         "webSocket",
         "Lokhttp3/Response;",
         "response",
-        "Lkf/A;",
+        "Lnf/x;",
         "onOpen",
         "(Lokhttp3/WebSocket;Lokhttp3/Response;)V",
         "",
@@ -63,7 +63,7 @@
 .method public onClosed(Lokhttp3/WebSocket;ILjava/lang/String;)V
     .locals 0
 
-    const-string/jumbo p0, "webSocket"
+    const-string p0, "webSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -77,7 +77,7 @@
 .method public onClosing(Lokhttp3/WebSocket;ILjava/lang/String;)V
     .locals 0
 
-    const-string/jumbo p0, "webSocket"
+    const-string p0, "webSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -91,11 +91,11 @@
 .method public onFailure(Lokhttp3/WebSocket;Ljava/lang/Throwable;Lokhttp3/Response;)V
     .locals 0
 
-    const-string/jumbo p0, "webSocket"
+    const-string p0, "webSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "t"
+    const-string p0, "t"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -106,11 +106,11 @@
     .locals 0
 
     .line 1
-    const-string/jumbo p0, "webSocket"
+    const-string p0, "webSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "text"
+    const-string p0, "text"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -121,7 +121,7 @@
     .locals 0
 
     .line 2
-    const-string/jumbo p0, "webSocket"
+    const-string p0, "webSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -135,7 +135,7 @@
 .method public onOpen(Lokhttp3/WebSocket;Lokhttp3/Response;)V
     .locals 0
 
-    const-string/jumbo p0, "webSocket"
+    const-string p0, "webSocket"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

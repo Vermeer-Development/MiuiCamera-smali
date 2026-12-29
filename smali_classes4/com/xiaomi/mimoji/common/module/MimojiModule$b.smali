@@ -34,15 +34,15 @@
 .method public final a(D)V
     .locals 7
 
-    invoke-static {}, LV3/o0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/C0;
+    new-instance v1, LC3/u0;
 
-    const/16 v2, 0x11
+    const/16 v2, 0x14
 
-    invoke-direct {v1, v2}, LA3/C0;-><init>(I)V
+    invoke-direct {v1, v2}, LC3/u0;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -64,11 +64,11 @@
 
     iget-object p0, p0, Lcom/xiaomi/mimoji/common/module/MimojiModule$b;->a:Lcom/xiaomi/mimoji/common/module/MimojiModule;
 
-    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$200(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$200(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Lu3/g;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/f;->isPaused()Z
+    invoke-interface {v0}, Lu3/g;->isPaused()Z
 
     move-result v0
 
@@ -78,37 +78,37 @@
 
     move-result-wide v1
 
-    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->Wc(Lcom/xiaomi/mimoji/common/module/MimojiModule;)J
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->Zc(Lcom/xiaomi/mimoji/common/module/MimojiModule;)J
 
     move-result-wide v3
 
     const-wide/16 v5, 0xbb8
 
-    invoke-static/range {v1 .. v6}, LE2/w;->m(JJJ)Z
+    invoke-static/range {v1 .. v6}, LH7/a;->l(JJJ)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$300(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Ls3/j;
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$300(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Lu3/k;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$400(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Ls3/j;
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$400(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Lu3/k;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
-    invoke-interface {v0}, LF3/t;->B0()Z
+    invoke-interface {v0}, LH3/r;->B0()Z
 
     move-result v0
 
@@ -130,30 +130,30 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$600(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Ls3/b;
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$600(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Lu3/b;
 
     move-result-object p1
 
-    check-cast p1, Ls3/a;
+    check-cast p1, Lu3/a;
 
-    iget p1, p1, Ls3/a;->c:I
+    iget p1, p1, Lu3/a;->c:I
 
     int-to-float p1, p1
 
     :goto_0
-    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$700(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Ls3/b;
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$700(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Lu3/b;
 
     move-result-object p2
 
-    check-cast p2, Ls3/a;
+    check-cast p2, Lu3/a;
 
-    iput p1, p2, Ls3/a;->d:F
+    iput p1, p2, Lu3/a;->d:F
 
-    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$800(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$800(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Lu3/g;
 
     move-result-object p1
 
-    invoke-interface {p1}, Ls3/f;->t()Z
+    invoke-interface {p1}, Lu3/g;->t()Z
 
     move-result p1
 
@@ -163,13 +163,13 @@
 
     move-result-object p1
 
-    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$900(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Ls3/b;
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$900(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Lu3/b;
 
     move-result-object p2
 
-    check-cast p2, Ls3/a;
+    check-cast p2, Lu3/a;
 
-    iget p2, p2, Ls3/a;->d:F
+    iget p2, p2, Lu3/a;->d:F
 
     invoke-static {p0, p2}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$1000(Lcom/xiaomi/mimoji/common/module/MimojiModule;F)F
 
@@ -186,11 +186,11 @@
 
     iget-object p0, p0, Lcom/xiaomi/mimoji/common/module/MimojiModule$b;->a:Lcom/xiaomi/mimoji/common/module/MimojiModule;
 
-    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$1100(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$1100(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Lu3/g;
 
     move-result-object p0
 
-    invoke-interface {p0}, Ls3/f;->isPaused()Z
+    invoke-interface {p0}, Lu3/g;->isPaused()Z
 
     move-result p0
 
@@ -217,21 +217,21 @@
 
     iget-object p0, p0, Lcom/xiaomi/mimoji/common/module/MimojiModule$b;->a:Lcom/xiaomi/mimoji/common/module/MimojiModule;
 
-    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$000(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$000(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Lu3/g;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/f;->D()Z
+    invoke-interface {v0}, Lu3/g;->D()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$100(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Ls3/j;
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->access$100(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Lu3/k;
 
     move-result-object p0
 
-    invoke-interface {p0}, Ls3/j;->q()I
+    invoke-interface {p0}, Lu3/k;->p()I
 
     move-result p0
 
@@ -239,11 +239,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

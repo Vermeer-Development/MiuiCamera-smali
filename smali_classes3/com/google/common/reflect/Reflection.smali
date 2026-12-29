@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation runtime Lcom/google/common/reflect/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -58,7 +55,7 @@
     .line 3
     const-string p0, ""
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 v1, 0x0
@@ -67,7 +64,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

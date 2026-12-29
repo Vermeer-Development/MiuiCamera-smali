@@ -29,7 +29,7 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/xiaomi/onetrack/util/f;->a:Lcom/xiaomi/onetrack/util/e;
@@ -46,6 +46,5 @@
 
     invoke-static {p0, p1}, Lcom/xiaomi/onetrack/util/e;->a(Lcom/xiaomi/onetrack/util/e;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method

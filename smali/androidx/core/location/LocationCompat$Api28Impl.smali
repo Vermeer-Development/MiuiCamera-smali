@@ -34,98 +34,98 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasBearingAccuracy()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasBearingAccuracy()Z
 
     move-result v1
 
     if-nez v1, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getProvider()Ljava/lang/String;
+    invoke-virtual {v0}, Landroid/location/Location;->getProvider()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getTime()J
+    invoke-virtual {v0}, Landroid/location/Location;->getTime()J
 
     move-result-wide v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getElapsedRealtimeNanos()J
+    invoke-virtual {v0}, Landroid/location/Location;->getElapsedRealtimeNanos()J
 
     move-result-wide v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getLatitude()D
+    invoke-virtual {v0}, Landroid/location/Location;->getLatitude()D
 
     move-result-wide v6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getLongitude()D
+    invoke-virtual {v0}, Landroid/location/Location;->getLongitude()D
 
     move-result-wide v8
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasAltitude()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasAltitude()Z
 
     move-result v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getAltitude()D
+    invoke-virtual {v0}, Landroid/location/Location;->getAltitude()D
 
     move-result-wide v11
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasSpeed()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasSpeed()Z
 
     move-result v13
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getSpeed()F
+    invoke-virtual {v0}, Landroid/location/Location;->getSpeed()F
 
     move-result v14
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasBearing()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasBearing()Z
 
     move-result v15
 
-    move/from16 v16, v15
+    move/from16 v16, v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getBearing()F
+    invoke-virtual {v0}, Landroid/location/Location;->getBearing()F
 
-    move-result v15
+    move-result v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasAccuracy()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasAccuracy()Z
 
     move-result v17
 
-    move/from16 v18, v15
+    move/from16 v18, v13
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getAccuracy()F
+    invoke-virtual {v0}, Landroid/location/Location;->getAccuracy()F
 
-    move-result v15
+    move-result v13
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasVerticalAccuracy()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasVerticalAccuracy()Z
 
     move-result v19
 
     move/from16 v20, v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getVerticalAccuracyMeters()F
+    invoke-virtual {v0}, Landroid/location/Location;->getVerticalAccuracyMeters()F
 
     move-result v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasSpeedAccuracy()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasSpeedAccuracy()Z
 
     move-result v21
 
     move/from16 v22, v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getSpeedAccuracyMetersPerSecond()F
+    invoke-virtual {v0}, Landroid/location/Location;->getSpeedAccuracyMetersPerSecond()F
 
     move-result v15
 
     move/from16 v23, v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getExtras()Landroid/os/Bundle;
+    invoke-virtual {v0}, Landroid/location/Location;->getExtras()Landroid/os/Bundle;
 
     move-result-object v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->reset()V
+    invoke-virtual {v0}, Landroid/location/Location;->reset()V
 
     invoke-virtual {v0, v1}, Landroid/location/Location;->setProvider(Ljava/lang/String;)V
 
@@ -137,28 +137,24 @@
 
     invoke-virtual {v0, v8, v9}, Landroid/location/Location;->setLongitude(D)V
 
-    if-eqz v10, :cond_1
+    if-eqz v16, :cond_1
 
     invoke-virtual {v0, v11, v12}, Landroid/location/Location;->setAltitude(D)V
 
     :cond_1
-    if-eqz v13, :cond_2
+    if-eqz v18, :cond_2
 
     invoke-virtual {v0, v14}, Landroid/location/Location;->setSpeed(F)V
 
     :cond_2
-    if-eqz v16, :cond_3
+    if-eqz v20, :cond_3
 
-    move/from16 v1, v18
-
-    invoke-virtual {v0, v1}, Landroid/location/Location;->setBearing(F)V
+    invoke-virtual {v0, v10}, Landroid/location/Location;->setBearing(F)V
 
     :cond_3
     if-eqz v17, :cond_4
 
-    move/from16 v1, v20
-
-    invoke-virtual {v0, v1}, Landroid/location/Location;->setAccuracy(F)V
+    invoke-virtual {v0, v13}, Landroid/location/Location;->setAccuracy(F)V
 
     :cond_4
     if-eqz v19, :cond_5
@@ -180,6 +176,7 @@
     invoke-virtual {v0, v15}, Landroid/location/Location;->setExtras(Landroid/os/Bundle;)V
 
     :cond_7
+    :goto_0
     return-void
 .end method
 
@@ -190,98 +187,98 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasSpeedAccuracy()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasSpeedAccuracy()Z
 
     move-result v1
 
     if-nez v1, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getProvider()Ljava/lang/String;
+    invoke-virtual {v0}, Landroid/location/Location;->getProvider()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getTime()J
+    invoke-virtual {v0}, Landroid/location/Location;->getTime()J
 
     move-result-wide v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getElapsedRealtimeNanos()J
+    invoke-virtual {v0}, Landroid/location/Location;->getElapsedRealtimeNanos()J
 
     move-result-wide v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getLatitude()D
+    invoke-virtual {v0}, Landroid/location/Location;->getLatitude()D
 
     move-result-wide v6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getLongitude()D
+    invoke-virtual {v0}, Landroid/location/Location;->getLongitude()D
 
     move-result-wide v8
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasAltitude()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasAltitude()Z
 
     move-result v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getAltitude()D
+    invoke-virtual {v0}, Landroid/location/Location;->getAltitude()D
 
     move-result-wide v11
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasSpeed()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasSpeed()Z
 
     move-result v13
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getSpeed()F
+    invoke-virtual {v0}, Landroid/location/Location;->getSpeed()F
 
     move-result v14
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasBearing()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasBearing()Z
 
     move-result v15
 
-    move/from16 v16, v15
+    move/from16 v16, v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getBearing()F
+    invoke-virtual {v0}, Landroid/location/Location;->getBearing()F
 
-    move-result v15
+    move-result v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasAccuracy()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasAccuracy()Z
 
     move-result v17
 
-    move/from16 v18, v15
+    move/from16 v18, v13
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getAccuracy()F
+    invoke-virtual {v0}, Landroid/location/Location;->getAccuracy()F
 
-    move-result v15
+    move-result v13
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasVerticalAccuracy()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasVerticalAccuracy()Z
 
     move-result v19
 
     move/from16 v20, v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getVerticalAccuracyMeters()F
+    invoke-virtual {v0}, Landroid/location/Location;->getVerticalAccuracyMeters()F
 
     move-result v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasBearingAccuracy()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasBearingAccuracy()Z
 
     move-result v21
 
     move/from16 v22, v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getBearingAccuracyDegrees()F
+    invoke-virtual {v0}, Landroid/location/Location;->getBearingAccuracyDegrees()F
 
     move-result v15
 
     move/from16 v23, v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getExtras()Landroid/os/Bundle;
+    invoke-virtual {v0}, Landroid/location/Location;->getExtras()Landroid/os/Bundle;
 
     move-result-object v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->reset()V
+    invoke-virtual {v0}, Landroid/location/Location;->reset()V
 
     invoke-virtual {v0, v1}, Landroid/location/Location;->setProvider(Ljava/lang/String;)V
 
@@ -293,28 +290,24 @@
 
     invoke-virtual {v0, v8, v9}, Landroid/location/Location;->setLongitude(D)V
 
-    if-eqz v10, :cond_1
+    if-eqz v16, :cond_1
 
     invoke-virtual {v0, v11, v12}, Landroid/location/Location;->setAltitude(D)V
 
     :cond_1
-    if-eqz v13, :cond_2
+    if-eqz v18, :cond_2
 
     invoke-virtual {v0, v14}, Landroid/location/Location;->setSpeed(F)V
 
     :cond_2
-    if-eqz v16, :cond_3
+    if-eqz v20, :cond_3
 
-    move/from16 v1, v18
-
-    invoke-virtual {v0, v1}, Landroid/location/Location;->setBearing(F)V
+    invoke-virtual {v0, v10}, Landroid/location/Location;->setBearing(F)V
 
     :cond_3
     if-eqz v17, :cond_4
 
-    move/from16 v1, v20
-
-    invoke-virtual {v0, v1}, Landroid/location/Location;->setAccuracy(F)V
+    invoke-virtual {v0, v13}, Landroid/location/Location;->setAccuracy(F)V
 
     :cond_4
     if-eqz v19, :cond_5
@@ -336,6 +329,7 @@
     invoke-virtual {v0, v15}, Landroid/location/Location;->setExtras(Landroid/os/Bundle;)V
 
     :cond_7
+    :goto_0
     return-void
 .end method
 
@@ -346,98 +340,98 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasVerticalAccuracy()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasVerticalAccuracy()Z
 
     move-result v1
 
     if-nez v1, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getProvider()Ljava/lang/String;
+    invoke-virtual {v0}, Landroid/location/Location;->getProvider()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getTime()J
+    invoke-virtual {v0}, Landroid/location/Location;->getTime()J
 
     move-result-wide v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getElapsedRealtimeNanos()J
+    invoke-virtual {v0}, Landroid/location/Location;->getElapsedRealtimeNanos()J
 
     move-result-wide v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getLatitude()D
+    invoke-virtual {v0}, Landroid/location/Location;->getLatitude()D
 
     move-result-wide v6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getLongitude()D
+    invoke-virtual {v0}, Landroid/location/Location;->getLongitude()D
 
     move-result-wide v8
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasAltitude()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasAltitude()Z
 
     move-result v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getAltitude()D
+    invoke-virtual {v0}, Landroid/location/Location;->getAltitude()D
 
     move-result-wide v11
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasSpeed()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasSpeed()Z
 
     move-result v13
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getSpeed()F
+    invoke-virtual {v0}, Landroid/location/Location;->getSpeed()F
 
     move-result v14
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasBearing()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasBearing()Z
 
     move-result v15
 
-    move/from16 v16, v15
+    move/from16 v16, v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getBearing()F
+    invoke-virtual {v0}, Landroid/location/Location;->getBearing()F
 
-    move-result v15
+    move-result v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasAccuracy()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasAccuracy()Z
 
     move-result v17
 
-    move/from16 v18, v15
+    move/from16 v18, v13
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getAccuracy()F
+    invoke-virtual {v0}, Landroid/location/Location;->getAccuracy()F
 
-    move-result v15
+    move-result v13
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasSpeedAccuracy()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasSpeedAccuracy()Z
 
     move-result v19
 
     move/from16 v20, v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getSpeedAccuracyMetersPerSecond()F
+    invoke-virtual {v0}, Landroid/location/Location;->getSpeedAccuracyMetersPerSecond()F
 
     move-result v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->hasBearingAccuracy()Z
+    invoke-virtual {v0}, Landroid/location/Location;->hasBearingAccuracy()Z
 
     move-result v21
 
     move/from16 v22, v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getBearingAccuracyDegrees()F
+    invoke-virtual {v0}, Landroid/location/Location;->getBearingAccuracyDegrees()F
 
     move-result v15
 
     move/from16 v23, v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->getExtras()Landroid/os/Bundle;
+    invoke-virtual {v0}, Landroid/location/Location;->getExtras()Landroid/os/Bundle;
 
     move-result-object v15
 
-    invoke-virtual/range {p0 .. p0}, Landroid/location/Location;->reset()V
+    invoke-virtual {v0}, Landroid/location/Location;->reset()V
 
     invoke-virtual {v0, v1}, Landroid/location/Location;->setProvider(Ljava/lang/String;)V
 
@@ -449,28 +443,24 @@
 
     invoke-virtual {v0, v8, v9}, Landroid/location/Location;->setLongitude(D)V
 
-    if-eqz v10, :cond_1
+    if-eqz v16, :cond_1
 
     invoke-virtual {v0, v11, v12}, Landroid/location/Location;->setAltitude(D)V
 
     :cond_1
-    if-eqz v13, :cond_2
+    if-eqz v18, :cond_2
 
     invoke-virtual {v0, v14}, Landroid/location/Location;->setSpeed(F)V
 
     :cond_2
-    if-eqz v16, :cond_3
+    if-eqz v20, :cond_3
 
-    move/from16 v1, v18
-
-    invoke-virtual {v0, v1}, Landroid/location/Location;->setBearing(F)V
+    invoke-virtual {v0, v10}, Landroid/location/Location;->setBearing(F)V
 
     :cond_3
     if-eqz v17, :cond_4
 
-    move/from16 v1, v20
-
-    invoke-virtual {v0, v1}, Landroid/location/Location;->setAccuracy(F)V
+    invoke-virtual {v0, v13}, Landroid/location/Location;->setAccuracy(F)V
 
     :cond_4
     if-eqz v19, :cond_5
@@ -492,5 +482,6 @@
     invoke-virtual {v0, v15}, Landroid/location/Location;->setExtras(Landroid/os/Bundle;)V
 
     :cond_7
+    :goto_0
     return-void
 .end method

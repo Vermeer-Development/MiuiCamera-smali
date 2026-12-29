@@ -59,7 +59,7 @@
 
     if-ne p2, p1, :cond_1
 
-    invoke-static {p0}, Lcom/android/camera/fragment/presentation/MainScreenSelfieFragment;->Wc(Lcom/android/camera/fragment/presentation/MainScreenSelfieFragment;)V
+    invoke-static {p0}, Lcom/android/camera/fragment/presentation/MainScreenSelfieFragment;->id(Lcom/android/camera/fragment/presentation/MainScreenSelfieFragment;)V
 
     return v0
 

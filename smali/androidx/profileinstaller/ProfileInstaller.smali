@@ -177,7 +177,7 @@
 .end method
 
 .method public static diagnostic(Ljava/util/concurrent/Executor;Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;ILjava/lang/Object;)V
-    .locals 2
+    .locals 1
     .param p0    # Ljava/util/concurrent/Executor;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -191,11 +191,9 @@
         .end annotation
     .end param
 
-    new-instance v0, LDb/i;
+    new-instance v0, Landroidx/profileinstaller/b;
 
-    const/4 v1, 0x1
-
-    invoke-direct {v0, p1, p2, v1, p3}, LDb/i;-><init>(Ljava/lang/Object;IILjava/lang/Object;)V
+    invoke-direct {v0, p1, p2, p3}, Landroidx/profileinstaller/b;-><init>(Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;ILjava/lang/Object;)V
 
     invoke-interface {p0, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -359,7 +357,7 @@
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p0
@@ -383,12 +381,11 @@
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
     :catch_0
-    :goto_1
     return-void
 .end method
 
 .method public static result(Ljava/util/concurrent/Executor;Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;ILjava/lang/Object;)V
-    .locals 1
+    .locals 2
     .param p0    # Ljava/util/concurrent/Executor;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -402,9 +399,11 @@
         .end annotation
     .end param
 
-    new-instance v0, Landroidx/profileinstaller/c;
+    new-instance v0, LFb/i;
 
-    invoke-direct {v0, p1, p2, p3}, Landroidx/profileinstaller/c;-><init>(Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;ILjava/lang/Object;)V
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p1, p2, p3, v1}, LFb/i;-><init>(Ljava/lang/Object;ILjava/lang/Object;I)V
 
     invoke-interface {p0, v0}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
@@ -454,25 +453,23 @@
 
     invoke-direct {v7, v0, p1}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    new-instance p1, Landroidx/profileinstaller/DeviceProfileWriter;
+    new-instance v0, Landroidx/profileinstaller/DeviceProfileWriter;
 
     const-string v5, "dexopt/baseline.prof"
 
     const-string v6, "dexopt/baseline.profm"
 
-    move-object v0, p1
-
     move-object v1, p0
+
+    move-object v4, p4
 
     move-object v2, p5
 
     move-object v3, p6
 
-    move-object v4, p4
-
     invoke-direct/range {v0 .. v7}, Landroidx/profileinstaller/DeviceProfileWriter;-><init>(Landroid/content/res/AssetManager;Ljava/util/concurrent/Executor;Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/io/File;)V
 
-    invoke-virtual {p1}, Landroidx/profileinstaller/DeviceProfileWriter;->deviceAllowsProfileInstallerAotWrites()Z
+    invoke-virtual {v0}, Landroidx/profileinstaller/DeviceProfileWriter;->deviceAllowsProfileInstallerAotWrites()Z
 
     move-result p0
 
@@ -483,7 +480,7 @@
     return p0
 
     :cond_0
-    invoke-virtual {p1}, Landroidx/profileinstaller/DeviceProfileWriter;->read()Landroidx/profileinstaller/DeviceProfileWriter;
+    invoke-virtual {v0}, Landroidx/profileinstaller/DeviceProfileWriter;->read()Landroidx/profileinstaller/DeviceProfileWriter;
 
     move-result-object p0
 
@@ -513,7 +510,7 @@
     .end annotation
 
     .line 1
-    new-instance v0, Landroidx/profileinstaller/b;
+    new-instance v0, Landroidx/appfunctions/internal/b;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -654,7 +651,7 @@
     .line 14
     invoke-static {p0, v8}, Landroidx/profileinstaller/ProfileVerifier;->writeProfileVerification(Landroid/content/Context;Z)Landroidx/profileinstaller/ProfileVerifier$CompilationStatus;
 
-    goto :goto_1
+    return-void
 
     .line 15
     :cond_1
@@ -677,11 +674,11 @@
 
     invoke-static {v1, v6}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    move-object v1, v0
-
     move-object v6, p1
 
     move-object v7, p2
+
+    move-object v1, v0
 
     .line 16
     invoke-static/range {v1 .. v7}, Landroidx/profileinstaller/ProfileInstaller;->transcodeAndWrite(Landroid/content/res/AssetManager;Ljava/lang/String;Landroid/content/pm/PackageInfo;Ljava/io/File;Ljava/lang/String;Ljava/util/concurrent/Executor;Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;)Z
@@ -698,16 +695,19 @@
     :cond_2
     invoke-static {p0, v8}, Landroidx/profileinstaller/ProfileVerifier;->writeProfileVerification(Landroid/content/Context;Z)Landroidx/profileinstaller/ProfileVerifier$CompilationStatus;
 
-    :goto_1
     return-void
 
     :catch_0
-    move-exception p1
+    move-exception v0
 
-    const/4 p3, 0x7
+    move-object v7, p2
+
+    move-object p1, v0
+
+    const/4 p2, 0x7
 
     .line 18
-    invoke-interface {p2, p3, p1}, Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;->onResultReceived(ILjava/lang/Object;)V
+    invoke-interface {v7, p2, p1}, Landroidx/profileinstaller/ProfileInstaller$DiagnosticsCallback;->onResultReceived(ILjava/lang/Object;)V
 
     .line 19
     invoke-static {p0, v8}, Landroidx/profileinstaller/ProfileVerifier;->writeProfileVerification(Landroid/content/Context;Z)Landroidx/profileinstaller/ProfileVerifier$CompilationStatus;

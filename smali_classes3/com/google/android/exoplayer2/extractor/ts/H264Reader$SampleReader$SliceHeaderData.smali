@@ -127,19 +127,19 @@
 
     iget v5, p1, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->frameNum:I
 
-    if-ne v4, v5, :cond_6
+    if-ne v4, v5, :cond_7
 
     iget v4, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->picParameterSetId:I
 
     iget v5, p1, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->picParameterSetId:I
 
-    if-ne v4, v5, :cond_6
+    if-ne v4, v5, :cond_7
 
     iget-boolean v4, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->fieldPicFlag:Z
 
     iget-boolean v5, p1, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->fieldPicFlag:Z
 
-    if-ne v4, v5, :cond_6
+    if-ne v4, v5, :cond_7
 
     iget-boolean v4, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->bottomFieldFlagPresent:Z
 
@@ -153,7 +153,7 @@
 
     iget-boolean v5, p1, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->bottomFieldFlag:Z
 
-    if-ne v4, v5, :cond_6
+    if-ne v4, v5, :cond_7
 
     :cond_2
     iget v4, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->nalRefIdc:I
@@ -162,9 +162,9 @@
 
     if-eq v4, v5, :cond_3
 
-    if-eqz v4, :cond_6
+    if-eqz v4, :cond_7
 
-    if-eqz v5, :cond_6
+    if-eqz v5, :cond_7
 
     :cond_3
     iget v0, v0, Lcom/google/android/exoplayer2/util/NalUnitUtil$SpsData;->picOrderCountType:I
@@ -179,13 +179,13 @@
 
     iget v5, p1, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->picOrderCntLsb:I
 
-    if-ne v4, v5, :cond_6
+    if-ne v4, v5, :cond_7
 
     iget v4, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->deltaPicOrderCntBottom:I
 
     iget v5, p1, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->deltaPicOrderCntBottom:I
 
-    if-ne v4, v5, :cond_6
+    if-ne v4, v5, :cond_7
 
     :cond_4
     if-ne v0, v2, :cond_5
@@ -198,34 +198,37 @@
 
     iget v3, p1, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->deltaPicOrderCnt0:I
 
-    if-ne v0, v3, :cond_6
+    if-ne v0, v3, :cond_7
 
     iget v0, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->deltaPicOrderCnt1:I
 
     iget v3, p1, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->deltaPicOrderCnt1:I
 
-    if-ne v0, v3, :cond_6
+    if-ne v0, v3, :cond_7
 
     :cond_5
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->idrPicFlag:Z
 
     iget-boolean v3, p1, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->idrPicFlag:Z
 
-    if-ne v0, v3, :cond_6
+    if-ne v0, v3, :cond_7
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_6
 
     iget p0, p0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->idrPicId:I
 
     iget p1, p1, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->idrPicId:I
 
-    if-eq p0, p1, :cond_7
+    if-eq p0, p1, :cond_6
+
+    goto :goto_0
 
     :cond_6
-    move v1, v2
+    return v1
 
     :cond_7
-    return v1
+    :goto_0
+    return v2
 .end method
 
 
@@ -262,12 +265,11 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

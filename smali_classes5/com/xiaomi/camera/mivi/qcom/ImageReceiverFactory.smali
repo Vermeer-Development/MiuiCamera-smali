@@ -788,7 +788,7 @@
 
     monitor-exit p2
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -800,6 +800,5 @@
     throw p0
 
     :cond_0
-    :goto_0
     return-void
 .end method

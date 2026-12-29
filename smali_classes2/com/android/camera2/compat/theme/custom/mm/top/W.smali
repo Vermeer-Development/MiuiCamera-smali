@@ -3,26 +3,18 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements Lt2/e$c;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Landroid/view/View;
-
-.field public final synthetic c:Lcom/android/camera/data/data/c;
-
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/data/data/c;Landroid/view/View;I)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
-    iput p3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/W;->a:I
-
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/W;->c:Lcom/android/camera/data/data/c;
-
-    iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/W;->b:Landroid/view/View;
+    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/W;->a:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -31,41 +23,73 @@
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final updateResource(I)Lt2/f;
+    .locals 4
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/W;->a:I
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/W;->a:I
 
-    check-cast p1, LV3/m1;
+    packed-switch p0, :pswitch_data_0
 
-    packed-switch v0, :pswitch_data_0
+    const/4 p0, 0x2
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/W;->c:Lcom/android/camera/data/data/c;
+    new-array p1, p0, [I
 
-    check-cast v0, Lf0/j0;
+    new-array p0, p0, [Ljava/lang/String;
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/W;->b:Landroid/view/View;
+    const v0, 0x7f080451
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->X4(Lf0/j0;Landroid/view/View;LV3/m1;)Lkf/A;
+    invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->getBackgroundResourceId(I)I
 
-    move-result-object p0
+    move-result v1
 
-    return-object p0
+    new-instance v2, Lt2/f;
+
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    iput v0, v2, Lt2/f;->a:I
+
+    iput v1, v2, Lt2/f;->d:I
+
+    const/4 v0, 0x0
+
+    iput v0, v2, Lt2/f;->e:I
+
+    const v1, 0x7f140975
+
+    iput v1, v2, Lt2/f;->f:I
+
+    const/4 v1, 0x0
+
+    iput-object v1, v2, Lt2/f;->g:Ljava/lang/String;
+
+    iput-boolean v0, v2, Lt2/f;->h:Z
+
+    const/4 v3, 0x1
+
+    iput-boolean v3, v2, Lt2/f;->i:Z
+
+    iput v0, v2, Lt2/f;->j:I
+
+    iput-object v1, v2, Lt2/f;->k:Ljava/lang/String;
+
+    iput-boolean v0, v2, Lt2/f;->l:Z
+
+    iput-boolean v3, v2, Lt2/f;->m:Z
+
+    iput-boolean v3, v2, Lt2/f;->n:Z
+
+    iput-object p1, v2, Lt2/f;->b:[I
+
+    iput-object p0, v2, Lt2/f;->c:[Ljava/lang/String;
+
+    return-object v2
 
     :pswitch_0
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/W;->c:Lcom/android/camera/data/data/c;
-
-    check-cast v0, Lb0/h;
-
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/W;->b:Landroid/view/View;
-
-    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->a6(Lb0/h;Landroid/view/View;LV3/m1;)Lkf/A;
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->O(I)Lt2/f;
 
     move-result-object p0
 
     return-object p0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x0

@@ -35,7 +35,7 @@
     d2 = {
         "Landroidx/room/Relation;",
         "",
-        "LGf/d;",
+        "LJf/d;",
         "entity",
         "",
         "parentColumn",
@@ -45,7 +45,7 @@
         "",
         "projection",
         "<init>",
-        "(LGf/d;Ljava/lang/String;Ljava/lang/String;Landroidx/room/Junction;Lkotlin/Array;)V",
+        "(LJf/d;Ljava/lang/String;Ljava/lang/String;Landroidx/room/Junction;Lkotlin/Array;)V",
         "()Ljava/lang/Class;",
         "()Ljava/lang/String;",
         "()Landroidx/room/Junction;",

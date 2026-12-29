@@ -59,40 +59,34 @@
 
     if-nez p1, :cond_0
 
-    move-object v0, p0
-
-    move-object v1, p3
-
-    move-wide v2, p4
-
-    move v4, p6
-
-    move v5, p7
+    move-object p2, p0
 
     .line 7
-    invoke-virtual/range {v0 .. v5}, Lorg/apache/poi/hpsf/Property;->readDictionary([BJII)Ljava/util/Map;
+    invoke-virtual/range {p2 .. p7}, Lorg/apache/poi/hpsf/Property;->readDictionary([BJII)Ljava/util/Map;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Lorg/apache/poi/hpsf/Property;->value:Ljava/lang/Object;
+    iput-object p0, p2, Lorg/apache/poi/hpsf/Property;->value:Ljava/lang/Object;
 
     return-void
 
     :cond_0
-    long-to-int p1, p4
+    move-object p2, p0
+
+    long-to-int p0, p4
 
     .line 8
-    invoke-static {p3, p1}, Lorg/apache/poi/util/LittleEndian;->getUInt([BI)J
+    invoke-static {p3, p0}, Lorg/apache/poi/util/LittleEndian;->getUInt([BI)J
 
     move-result-wide p4
 
-    iput-wide p4, p0, Lorg/apache/poi/hpsf/Property;->type:J
+    iput-wide p4, p2, Lorg/apache/poi/hpsf/Property;->type:J
 
-    add-int/lit8 v1, p1, 0x4
+    add-int/lit8 v1, p0, 0x4
 
-    long-to-int p1, p4
+    long-to-int p0, p4
 
-    int-to-long v3, p1
+    int-to-long v3, p0
 
     move-object v0, p3
 
@@ -104,28 +98,29 @@
     :try_start_0
     invoke-static/range {v0 .. v5}, Lorg/apache/poi/hpsf/VariantSupport;->read([BIIJI)Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Lorg/apache/poi/hpsf/Property;->value:Ljava/lang/Object;
+    iput-object p0, p2, Lorg/apache/poi/hpsf/Property;->value:Ljava/lang/Object;
     :try_end_0
     .catch Lorg/apache/poi/hpsf/UnsupportedVariantTypeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p0, v0
 
     .line 10
-    invoke-static {p1}, Lorg/apache/poi/hpsf/VariantSupport;->writeUnsupportedTypeMessage(Lorg/apache/poi/hpsf/UnsupportedVariantTypeException;)V
+    invoke-static {p0}, Lorg/apache/poi/hpsf/VariantSupport;->writeUnsupportedTypeMessage(Lorg/apache/poi/hpsf/UnsupportedVariantTypeException;)V
 
     .line 11
-    invoke-virtual {p1}, Lorg/apache/poi/hpsf/VariantTypeException;->getValue()Ljava/lang/Object;
+    invoke-virtual {p0}, Lorg/apache/poi/hpsf/VariantTypeException;->getValue()Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
 
-    iput-object p1, p0, Lorg/apache/poi/hpsf/Property;->value:Ljava/lang/Object;
+    iput-object p0, p2, Lorg/apache/poi/hpsf/Property;->value:Ljava/lang/Object;
 
-    :goto_0
     return-void
 .end method
 
@@ -315,7 +310,7 @@
 
     if-ltz v0, :cond_0
 
-    return v0
+    goto :goto_0
 
     :cond_0
     const/4 v1, -0x2
@@ -353,7 +348,7 @@
     :cond_1
     add-int/2addr v0, p0
 
-    goto :goto_0
+    return v0
 
     :cond_2
     new-instance v0, Lorg/apache/poi/hpsf/WritingNotSupportedException;
@@ -430,7 +425,7 @@
 .end method
 
 .method public readDictionary([BJII)Ljava/util/Map;
-    .locals 19
+    .locals 18
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "([BJII)",
@@ -481,7 +476,9 @@
 
     invoke-direct {v2, v6, v7}, Ljava/util/LinkedHashMap;-><init>(IF)V
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
+
+    move v7, v6
 
     :goto_0
     int-to-long v8, v7
@@ -513,8 +510,6 @@
 
     const/4 v12, -0x1
 
-    const-wide/16 v13, 0x2
-
     const/16 v15, 0x4b0
 
     if-eq v3, v12, :cond_2
@@ -523,19 +518,17 @@
 
     new-instance v12, Ljava/lang/String;
 
-    long-to-int v15, v9
+    const-wide/16 p2, 0x2
 
-    invoke-static/range {p5 .. p5}, Lorg/apache/poi/hpsf/VariantSupport;->codepageToEncoding(I)Ljava/lang/String;
+    long-to-int v13, v9
 
-    move-result-object v6
+    invoke-static {v3}, Lorg/apache/poi/hpsf/VariantSupport;->codepageToEncoding(I)Ljava/lang/String;
 
-    invoke-direct {v12, v0, v1, v15, v6}, Ljava/lang/String;-><init>([BIILjava/lang/String;)V
+    move-result-object v14
+
+    invoke-direct {v12, v0, v1, v13, v14}, Ljava/lang/String;-><init>([BIILjava/lang/String;)V
 
     invoke-virtual {v11, v12}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
-
-    move-wide v15, v4
-
-    const/4 v13, 0x0
 
     goto :goto_2
 
@@ -545,141 +538,133 @@
     goto/16 :goto_4
 
     :cond_0
-    move-wide v15, v4
+    const-wide/16 p2, 0x2
 
-    mul-long v4, v9, v13
+    mul-long v13, v9, p2
 
-    long-to-int v4, v4
+    long-to-int v12, v13
 
-    new-array v5, v4, [B
+    new-array v13, v12, [B
 
-    const/4 v6, 0x0
+    move v14, v6
 
     :goto_1
-    if-ge v6, v4, :cond_1
+    if-ge v14, v12, :cond_1
 
-    add-int v12, v1, v6
+    add-int v16, v1, v14
 
-    add-int/lit8 v17, v12, 0x1
+    add-int/lit8 v17, v16, 0x1
 
     aget-byte v17, v0, v17
 
-    aput-byte v17, v5, v6
+    aput-byte v17, v13, v14
 
-    add-int/lit8 v17, v6, 0x1
+    add-int/lit8 v17, v14, 0x1
 
-    aget-byte v12, v0, v12
+    aget-byte v16, v0, v16
 
-    aput-byte v12, v5, v17
+    aput-byte v16, v13, v17
 
-    add-int/lit8 v6, v6, 0x2
+    add-int/lit8 v14, v14, 0x2
 
     goto :goto_1
 
     :cond_1
-    new-instance v6, Ljava/lang/String;
+    new-instance v14, Ljava/lang/String;
 
-    invoke-static/range {p5 .. p5}, Lorg/apache/poi/hpsf/VariantSupport;->codepageToEncoding(I)Ljava/lang/String;
+    invoke-static {v3}, Lorg/apache/poi/hpsf/VariantSupport;->codepageToEncoding(I)Ljava/lang/String;
 
-    move-result-object v12
+    move-result-object v15
 
-    const/4 v13, 0x0
+    invoke-direct {v14, v13, v6, v12, v15}, Ljava/lang/String;-><init>([BIILjava/lang/String;)V
 
-    invoke-direct {v6, v5, v13, v4, v12}, Ljava/lang/String;-><init>([BIILjava/lang/String;)V
-
-    invoke-virtual {v11, v6}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v11, v14}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
     goto :goto_2
 
     :cond_2
-    move-wide v15, v4
+    const-wide/16 p2, 0x2
 
-    const/4 v13, 0x0
+    new-instance v12, Ljava/lang/String;
 
-    new-instance v4, Ljava/lang/String;
+    long-to-int v13, v9
 
-    long-to-int v5, v9
+    invoke-direct {v12, v0, v1, v13}, Ljava/lang/String;-><init>([BII)V
 
-    invoke-direct {v4, v0, v1, v5}, Ljava/lang/String;-><init>([BII)V
-
-    invoke-virtual {v11, v4}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
     :goto_2
     invoke-virtual {v11}, Ljava/lang/StringBuffer;->length()I
 
-    move-result v4
+    move-result v12
 
-    if-lez v4, :cond_3
-
-    invoke-virtual {v11}, Ljava/lang/StringBuffer;->length()I
-
-    move-result v4
-
-    add-int/lit8 v4, v4, -0x1
-
-    invoke-virtual {v11, v4}, Ljava/lang/StringBuffer;->charAt(I)C
-
-    move-result v4
-
-    if-nez v4, :cond_3
+    if-lez v12, :cond_3
 
     invoke-virtual {v11}, Ljava/lang/StringBuffer;->length()I
 
-    move-result v4
+    move-result v12
 
-    add-int/lit8 v4, v4, -0x1
+    add-int/lit8 v12, v12, -0x1
 
-    invoke-virtual {v11, v4}, Ljava/lang/StringBuffer;->setLength(I)V
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuffer;->charAt(I)C
+
+    move-result v12
+
+    if-nez v12, :cond_3
+
+    invoke-virtual {v11}, Ljava/lang/StringBuffer;->length()I
+
+    move-result v12
+
+    add-int/lit8 v12, v12, -0x1
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuffer;->setLength(I)V
 
     goto :goto_2
 
     :cond_3
-    const/16 v4, 0x4b0
+    const/16 v12, 0x4b0
 
-    if-ne v3, v4, :cond_5
+    if-ne v3, v12, :cond_5
 
-    const-wide/16 v4, 0x2
+    rem-long v12, v9, p2
 
-    rem-long v4, v9, v4
+    const-wide/16 v14, 0x1
 
-    const-wide/16 v17, 0x1
+    cmp-long v12, v12, v14
 
-    cmp-long v4, v4, v17
+    if-nez v12, :cond_4
 
-    if-nez v4, :cond_4
-
-    add-long v9, v9, v17
+    add-long/2addr v9, v14
 
     :cond_4
-    int-to-long v4, v1
+    int-to-long v12, v1
 
     add-long/2addr v9, v9
 
-    add-long/2addr v9, v4
+    add-long/2addr v9, v12
 
     long-to-int v1, v9
 
     goto :goto_3
 
     :cond_5
-    int-to-long v4, v1
+    int-to-long v12, v1
 
-    add-long/2addr v4, v9
+    add-long/2addr v12, v9
 
-    long-to-int v1, v4
+    long-to-int v1, v12
 
     :goto_3
     invoke-virtual {v11}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v9
 
-    invoke-interface {v2, v8, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v2, v8, v9}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
     add-int/lit8 v7, v7, 0x1
-
-    move-wide v4, v15
 
     goto/16 :goto_0
 
@@ -704,7 +689,7 @@
 
     const-string v6, " will be ignored."
 
-    invoke-static {v4, v5, v6, v3}, LA/Q;->g(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v4, v5, v6, v3}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v3
 

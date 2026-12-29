@@ -31,14 +31,14 @@
         "",
         "Ljava/security/cert/Certificate;",
         "peerCertificates",
-        "Lkf/A;",
+        "Lnf/x;",
         "check",
         "(Ljava/lang/String;Ljava/util/List;)V",
         "Lkotlin/Function0;",
         "Ljava/security/cert/X509Certificate;",
         "cleanedPeerCertificatesFn",
         "check$okhttp",
-        "(Ljava/lang/String;Lzf/a;)V",
+        "(Ljava/lang/String;LCf/a;)V",
         "",
         "(Ljava/lang/String;[Ljava/security/cert/Certificate;)V",
         "findMatchingPins",
@@ -234,7 +234,7 @@
 
     invoke-direct {v0, p0, p2, p1}, Lokhttp3/CertificatePinner$check$1;-><init>(Lokhttp3/CertificatePinner;Ljava/util/List;Ljava/lang/String;)V
 
-    invoke-virtual {p0, p1, v0}, Lokhttp3/CertificatePinner;->check$okhttp(Ljava/lang/String;Lzf/a;)V
+    invoke-virtual {p0, p1, v0}, Lokhttp3/CertificatePinner;->check$okhttp(Ljava/lang/String;LCf/a;)V
 
     return-void
 .end method
@@ -256,7 +256,7 @@
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    invoke-static {p2}, Llf/k;->S([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p2}, Lof/l;->a0([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p2
 
@@ -265,13 +265,13 @@
     return-void
 .end method
 
-.method public final check$okhttp(Ljava/lang/String;Lzf/a;)V
+.method public final check$okhttp(Ljava/lang/String;LCf/a;)V
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Ljava/util/List<",
             "+",
@@ -298,10 +298,10 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p2
 
@@ -349,7 +349,7 @@
 
     move-result-object v6
 
-    const-string/jumbo v7, "sha256"
+    const-string v7, "sha256"
 
     invoke-static {v6, v7}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -376,10 +376,10 @@
 
     if-eqz v5, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_4
-    const-string/jumbo v7, "sha1"
+    const-string v7, "sha1"
 
     invoke-static {v6, v7}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -406,12 +406,13 @@
 
     if-eqz v5, :cond_2
 
+    :goto_0
     return-void
 
     :cond_6
     new-instance p0, Ljava/lang/AssertionError;
 
-    const-string/jumbo p1, "unsupported hashAlgorithm: "
+    const-string p1, "unsupported hashAlgorithm: "
 
     invoke-virtual {v5}, Lokhttp3/CertificatePinner$Pin;->getHashAlgorithm()Ljava/lang/String;
 
@@ -436,7 +437,7 @@
 
     move-result-object p2
 
-    :goto_0
+    :goto_1
     invoke-interface {p2}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v1
@@ -475,7 +476,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_8
     const-string p2, "\n  Pinned certificates for "
@@ -492,7 +493,7 @@
 
     move-result-object p0
 
-    :goto_1
+    :goto_2
     invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
     move-result p1
@@ -509,7 +510,7 @@
 
     invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_9
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
@@ -558,12 +559,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -586,7 +586,7 @@
 
     iget-object p0, p0, Lokhttp3/CertificatePinner;->pins:Ljava/util/Set;
 
-    sget-object v0, Llf/v;->a:Llf/v;
+    sget-object v0, Lof/w;->a:Lof/w;
 
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
@@ -712,7 +712,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Lokhttp3/CertificatePinner;
@@ -721,8 +721,5 @@
 
     invoke-direct {v0, p0, p1}, Lokhttp3/CertificatePinner;-><init>(Ljava/util/Set;Lokhttp3/internal/tls/CertificateChainCleaner;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method

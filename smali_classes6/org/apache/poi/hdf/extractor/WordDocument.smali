@@ -254,9 +254,11 @@
 
     goto :goto_0
 
-    .line 22
     :cond_0
-    iget-object p0, p0, Lorg/apache/poi/hdf/extractor/WordDocument;->istream:Ljava/io/InputStream;
+    move-object v5, p0
+
+    .line 22
+    iget-object p0, v5, Lorg/apache/poi/hdf/extractor/WordDocument;->istream:Ljava/io/InputStream;
 
     invoke-virtual {p0}, Ljava/io/InputStream;->close()V
 
@@ -313,9 +315,9 @@
 
     move v5, p2
 
-    move-object v7, p5
-
     move-object v8, p3
+
+    move-object v7, p5
 
     invoke-direct/range {v3 .. v8}, Lorg/apache/poi/hdf/extractor/WordDocument;->createParagraph(IILorg/apache/poi/hdf/extractor/util/PapxNode;Lorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/util/BTreeSet;)V
 
@@ -376,7 +378,7 @@
 
     const-string v0, "\"\r\n"
 
-    invoke-static {p0, p3, p2, v1, v0}, LFa/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p3, p2, v1, v0}, LC3/A2;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -507,7 +509,7 @@
 
     iget-object v0, p1, Lorg/apache/poi/hdf/extractor/CHP;->_brc:[S
 
-    const-string/jumbo v2, "top"
+    const-string v2, "top"
 
     invoke-direct {p0, p2, v0, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBorder(Ljava/lang/StringBuffer;[SLjava/lang/String;)V
 
@@ -560,7 +562,7 @@
 
     if-eqz v0, :cond_3
 
-    const-string/jumbo v0, "text-transform=\"uppercase\" "
+    const-string v0, "text-transform=\"uppercase\" "
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
@@ -574,7 +576,7 @@
     if-eqz v0, :cond_5
 
     :cond_4
-    const-string/jumbo v0, "text-decoration=\"line-through\" "
+    const-string v0, "text-decoration=\"line-through\" "
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
@@ -589,7 +591,7 @@
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v3, "text-shadow=\""
+    const-string v3, "text-shadow=\""
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -610,7 +612,7 @@
 
     if-eqz v0, :cond_7
 
-    const-string/jumbo v0, "text-transform=\"lowercase\" "
+    const-string v0, "text-transform=\"lowercase\" "
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
@@ -619,7 +621,7 @@
 
     if-lez v0, :cond_8
 
-    const-string/jumbo v0, "text-decoration=\"underline\" "
+    const-string v0, "text-decoration=\"underline\" "
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
@@ -1137,7 +1139,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "text-align=\""
+    const-string v1, "text-align=\""
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1163,7 +1165,7 @@
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    const-string/jumbo v0, "white-space-collapse=\"false\" "
+    const-string v0, "white-space-collapse=\"false\" "
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
@@ -1220,7 +1222,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v3, "start-indent=\""
+    const-string v3, "start-indent=\""
 
     invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1274,7 +1276,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v3, "text-indent=\""
+    const-string v3, "text-indent=\""
 
     invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1303,7 +1305,7 @@
 
     iget-object v0, p1, Lorg/apache/poi/hdf/extractor/PAP;->_brcTop:[S
 
-    const-string/jumbo v1, "top"
+    const-string v1, "top"
 
     invoke-direct {p0, p2, v0, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBorder(Ljava/lang/StringBuffer;[SLjava/lang/String;)V
 
@@ -1373,7 +1375,7 @@
 
     invoke-direct/range {v1 .. v6}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBlockContent(IILorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/util/BTreeSet;)V
 
-    iget-object p0, p0, Lorg/apache/poi/hdf/extractor/WordDocument;->_bodyBuffer:Ljava/lang/StringBuffer;
+    iget-object p0, v1, Lorg/apache/poi/hdf/extractor/WordDocument;->_bodyBuffer:Ljava/lang/StringBuffer;
 
     const-string p1, "</fo:static-content>"
 
@@ -1487,7 +1489,7 @@
     .line 9
     iput-object p1, p0, Lorg/apache/poi/hdf/extractor/WordDocument;->_cellBuffer:Ljava/lang/StringBuffer;
 
-    goto :goto_1
+    return-void
 
     :cond_5
     if-ge v0, v1, :cond_6
@@ -1508,14 +1510,13 @@
     .line 12
     invoke-virtual {p2, p0}, Ljava/lang/StringBuffer;->append(C)Ljava/lang/StringBuffer;
 
-    goto :goto_1
+    return-void
 
     .line 13
     :cond_7
     :goto_0
     invoke-virtual {p2, p1}, Ljava/lang/StringBuffer;->append(C)Ljava/lang/StringBuffer;
 
-    :goto_1
     return-void
 .end method
 
@@ -1698,6 +1699,8 @@
 
     move-result v14
 
+    move/from16 v16, v1
+
     iget-object v1, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_text:Lorg/apache/poi/hdf/extractor/util/BTreeSet;
 
     iget-object v1, v1, Lorg/apache/poi/hdf/extractor/util/BTreeSet;->root:Lorg/apache/poi/hdf/extractor/util/BTreeSet$BTreeNode;
@@ -1706,26 +1709,26 @@
 
     move-result-object v1
 
-    move-object/from16 v18, v3
+    move/from16 v18, v2
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
-    move-result v3
+    move-result v2
 
-    move/from16 v19, v4
+    move-object/from16 v19, v3
 
-    new-instance v4, Ljava/lang/StringBuffer;
+    new-instance v3, Ljava/lang/StringBuffer;
 
-    invoke-direct {v4}, Ljava/lang/StringBuffer;-><init>()V
+    invoke-direct {v3}, Ljava/lang/StringBuffer;-><init>()V
 
-    move-object/from16 v20, v8
+    move/from16 v20, v4
 
-    const/4 v8, 0x0
+    const/4 v4, 0x0
 
     :goto_2
-    if-ge v8, v3, :cond_1
+    if-ge v4, v2, :cond_1
 
-    invoke-virtual {v1, v8}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v1, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v21
 
@@ -1741,15 +1744,15 @@
 
     move-result v1
 
-    move/from16 v23, v3
+    move/from16 v23, v2
 
     invoke-virtual/range {v21 .. v21}, Lorg/apache/poi/hdf/extractor/util/PropertyNode;->getEnd()I
 
-    move-result v3
+    move-result v2
 
-    invoke-static {v3, v14}, Ljava/lang/Math;->min(II)I
+    invoke-static {v2, v14}, Ljava/lang/Math;->min(II)I
 
-    move-result v3
+    move-result v2
 
     invoke-virtual/range {v21 .. v21}, Lorg/apache/poi/hdf/extractor/TextPiece;->usesUnicode()Z
 
@@ -1757,24 +1760,24 @@
 
     if-eqz v21, :cond_0
 
-    invoke-direct {v0, v1, v3, v4}, Lorg/apache/poi/hdf/extractor/WordDocument;->addUnicodeText(IILjava/lang/StringBuffer;)V
+    invoke-direct {v0, v1, v2, v3}, Lorg/apache/poi/hdf/extractor/WordDocument;->addUnicodeText(IILjava/lang/StringBuffer;)V
 
     goto :goto_3
 
     :cond_0
-    invoke-direct {v0, v1, v3, v4}, Lorg/apache/poi/hdf/extractor/WordDocument;->addText(IILjava/lang/StringBuffer;)V
+    invoke-direct {v0, v1, v2, v3}, Lorg/apache/poi/hdf/extractor/WordDocument;->addText(IILjava/lang/StringBuffer;)V
 
     :goto_3
-    add-int/lit8 v8, v8, 0x1
+    add-int/lit8 v4, v4, 0x1
 
     move-object/from16 v1, v22
 
-    move/from16 v3, v23
+    move/from16 v2, v23
 
     goto :goto_2
 
     :cond_1
-    invoke-virtual {v4}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
 
     move-result-object v1
 
@@ -1782,17 +1785,15 @@
 
     move-result v1
 
-    const/16 v3, 0xa
-
-    mul-int/2addr v1, v3
+    mul-int/lit8 v1, v1, 0xa
 
     add-int/2addr v1, v15
 
-    move/from16 v3, p3
+    move/from16 v2, p3
 
-    if-le v1, v3, :cond_2
+    if-le v1, v2, :cond_2
 
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static/range {v18 .. v18}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v1
 
@@ -1807,7 +1808,7 @@
     :cond_2
     move v15, v1
 
-    move v14, v2
+    move/from16 v14, v18
 
     :goto_4
     add-int/lit8 v13, v13, 0x1
@@ -1816,22 +1817,20 @@
 
     move/from16 v2, p2
 
-    move-object/from16 v3, v18
+    move-object/from16 v3, v19
 
-    move/from16 v4, v19
-
-    move-object/from16 v8, v20
+    move/from16 v4, v20
 
     const/4 v6, 0x0
 
     goto/16 :goto_1
 
     :cond_3
-    move-object/from16 v18, v3
+    move/from16 v2, p3
 
-    move/from16 v19, v4
+    move-object/from16 v19, v3
 
-    move/from16 v3, p3
+    move/from16 v20, v4
 
     invoke-static {v14}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -1844,8 +1843,6 @@
     move/from16 v1, p1
 
     move/from16 v2, p2
-
-    move-object/from16 v3, v18
 
     const/4 v6, 0x0
 
@@ -1932,7 +1929,7 @@
 
     const-string v0, "my-sequence"
 
-    invoke-static {p4, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p4}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p4
 
@@ -2184,7 +2181,7 @@
 
     const-string v7, "-page"
 
-    invoke-static {p2, v7, p3}, LA/P2;->e(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p3, p2, v7}, LC/L;->c(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -2264,7 +2261,7 @@
 
     const-string v7, "in "
 
-    invoke-static {v2, v5, v7, v4, v7}, LA/T;->m(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v5, v7, v4, v7}, LJ1/d;->h(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -2286,7 +2283,7 @@
 
     iget-object v0, p1, Lorg/apache/poi/hdf/extractor/SEP;->_brcTop:[S
 
-    const-string/jumbo v2, "top"
+    const-string v2, "top"
 
     invoke-direct {p0, p3, v0, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBorder(Ljava/lang/StringBuffer;[SLjava/lang/String;)V
 
@@ -2419,7 +2416,7 @@
 
     const-string v0, "my-sequence"
 
-    invoke-static {p3, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p3
 
@@ -2487,13 +2484,12 @@
 
     invoke-virtual {p0, p1}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    goto :goto_0
+    return-object p3
 
     :cond_0
-    const/4 p3, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object p3
+    return-object p0
 .end method
 
 .method private createParagraph(IILorg/apache/poi/hdf/extractor/util/PapxNode;Lorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/util/BTreeSet;)V
@@ -2515,25 +2511,27 @@
 
     invoke-virtual {v1, v0}, Lorg/apache/poi/hdf/extractor/StyleSheet;->getStyleDescription(I)Lorg/apache/poi/hdf/extractor/StyleDescription;
 
+    move-result-object v8
+
+    invoke-virtual {v8}, Lorg/apache/poi/hdf/extractor/StyleDescription;->getPAP()Lorg/apache/poi/hdf/extractor/PAP;
+
     move-result-object v0
 
-    invoke-virtual {v0}, Lorg/apache/poi/hdf/extractor/StyleDescription;->getPAP()Lorg/apache/poi/hdf/extractor/PAP;
+    iget-object v1, p0, Lorg/apache/poi/hdf/extractor/WordDocument;->_styleSheet:Lorg/apache/poi/hdf/extractor/StyleSheet;
 
-    move-result-object v1
+    invoke-static {p5, v0, v1}, Lorg/apache/poi/hdf/extractor/StyleSheet;->uncompressProperty([BLjava/lang/Object;Lorg/apache/poi/hdf/extractor/StyleSheet;)Ljava/lang/Object;
 
-    iget-object v2, p0, Lorg/apache/poi/hdf/extractor/WordDocument;->_styleSheet:Lorg/apache/poi/hdf/extractor/StyleSheet;
+    move-result-object v0
 
-    invoke-static {p5, v1, v2}, Lorg/apache/poi/hdf/extractor/StyleSheet;->uncompressProperty([BLjava/lang/Object;Lorg/apache/poi/hdf/extractor/StyleSheet;)Ljava/lang/Object;
+    move-object v4, v0
 
-    move-result-object v1
+    check-cast v4, Lorg/apache/poi/hdf/extractor/PAP;
 
-    check-cast v1, Lorg/apache/poi/hdf/extractor/PAP;
+    iget-byte v0, v4, Lorg/apache/poi/hdf/extractor/PAP;->_fInTable:B
 
-    iget-byte v2, v1, Lorg/apache/poi/hdf/extractor/PAP;->_fInTable:B
+    if-lez v0, :cond_3
 
-    if-lez v2, :cond_3
-
-    iget-byte p4, v1, Lorg/apache/poi/hdf/extractor/PAP;->_fTtp:B
+    iget-byte p4, v4, Lorg/apache/poi/hdf/extractor/PAP;->_fTtp:B
 
     if-nez p4, :cond_1
 
@@ -2550,7 +2548,10 @@
     :cond_0
     iget-object p4, p0, Lorg/apache/poi/hdf/extractor/WordDocument;->_cellBuffer:Ljava/lang/StringBuffer;
 
-    goto :goto_0
+    :goto_0
+    move-object v3, p4
+
+    goto :goto_1
 
     :cond_1
     iget-object p1, p0, Lorg/apache/poi/hdf/extractor/WordDocument;->_table:Ljava/util/ArrayList;
@@ -2595,55 +2596,52 @@
     :cond_3
     invoke-direct {p0}, Lorg/apache/poi/hdf/extractor/WordDocument;->printTable()V
 
-    :goto_0
-    iget p5, v1, Lorg/apache/poi/hdf/extractor/PAP;->_ilfo:I
+    goto :goto_0
 
-    if-lez p5, :cond_4
+    :goto_1
+    iget p4, v4, Lorg/apache/poi/hdf/extractor/PAP;->_ilfo:I
 
-    iget-object v2, p0, Lorg/apache/poi/hdf/extractor/WordDocument;->_listTables:Lorg/apache/poi/hdf/extractor/data/ListTables;
+    if-lez p4, :cond_4
 
-    iget-byte v3, v1, Lorg/apache/poi/hdf/extractor/PAP;->_ilvl:B
+    iget-object p5, p0, Lorg/apache/poi/hdf/extractor/WordDocument;->_listTables:Lorg/apache/poi/hdf/extractor/data/ListTables;
 
-    invoke-virtual {v2, p5, v3}, Lorg/apache/poi/hdf/extractor/data/ListTables;->getLevel(II)Lorg/apache/poi/hdf/extractor/data/LVL;
+    iget-byte v0, v4, Lorg/apache/poi/hdf/extractor/PAP;->_ilvl:B
 
-    move-result-object v3
+    invoke-virtual {p5, p4, v0}, Lorg/apache/poi/hdf/extractor/data/ListTables;->getLevel(II)Lorg/apache/poi/hdf/extractor/data/LVL;
+
+    move-result-object p4
 
     move-object v2, p0
-
-    move-object v4, p4
-
-    move-object v5, v1
-
-    move-object v6, p3
 
     move v7, p1
 
+    move-object v6, p3
+
+    move-object v5, v4
+
+    move-object v9, v8
+
     move v8, p2
 
-    move-object v9, v0
-
-    invoke-direct/range {v2 .. v9}, Lorg/apache/poi/hdf/extractor/WordDocument;->addListParagraphContent(Lorg/apache/poi/hdf/extractor/data/LVL;Ljava/lang/StringBuffer;Lorg/apache/poi/hdf/extractor/PAP;Lorg/apache/poi/hdf/extractor/util/PapxNode;IILorg/apache/poi/hdf/extractor/StyleDescription;)V
-
-    goto :goto_1
-
-    :cond_4
-    move-object v2, p0
+    move-object v4, v3
 
     move-object v3, p4
 
-    move-object v4, v1
+    invoke-direct/range {v2 .. v9}, Lorg/apache/poi/hdf/extractor/WordDocument;->addListParagraphContent(Lorg/apache/poi/hdf/extractor/data/LVL;Ljava/lang/StringBuffer;Lorg/apache/poi/hdf/extractor/PAP;Lorg/apache/poi/hdf/extractor/util/PapxNode;IILorg/apache/poi/hdf/extractor/StyleDescription;)V
 
-    move-object v5, p3
+    return-void
+
+    :cond_4
+    move-object v2, p0
 
     move v6, p1
 
     move v7, p2
 
-    move-object v8, v0
+    move-object v5, p3
 
     invoke-direct/range {v2 .. v8}, Lorg/apache/poi/hdf/extractor/WordDocument;->addParagraphContent(Ljava/lang/StringBuffer;Lorg/apache/poi/hdf/extractor/PAP;Lorg/apache/poi/hdf/extractor/util/PapxNode;IILorg/apache/poi/hdf/extractor/StyleDescription;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -2658,7 +2656,7 @@
     const-string v1, "\"/>"
 
     .line 24
-    invoke-static {p0, p1, v0, p2, v1}, LFa/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0, p2, v1}, LC3/A2;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2686,7 +2684,7 @@
     const-string v2, "\""
 
     .line 3
-    invoke-static {v0, p4, v2}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p4, v2}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2776,7 +2774,7 @@
     const-string v0, "\" extent=\""
 
     .line 10
-    invoke-static {p3, p0, p4, p1, v0}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p3, p0, p4, p1, v0}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -3246,7 +3244,7 @@
 
     invoke-virtual {v0, p0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    goto :goto_2
+    return-object v0
 
     :cond_2
     if-eqz v3, :cond_3
@@ -3264,7 +3262,6 @@
     goto :goto_0
 
     :cond_4
-    :goto_2
     return-object v0
 .end method
 
@@ -3337,7 +3334,7 @@
 
     invoke-virtual {v0, p0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    goto :goto_2
+    return-object v0
 
     :cond_3
     if-eqz v3, :cond_4
@@ -3355,7 +3352,6 @@
     goto :goto_0
 
     :cond_5
-    :goto_2
     return-object v0
 .end method
 
@@ -3465,12 +3461,12 @@
 
     invoke-direct {p0, p1, p2}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
 
-    move-result-object v1
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v1
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -3627,7 +3623,7 @@
     packed-switch p1, :pswitch_data_0
 
     :pswitch_0
-    const-string/jumbo p0, "solid"
+    const-string p0, "solid"
 
     return-object p0
 
@@ -3658,8 +3654,6 @@
 
     :pswitch_8
     return-object v0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x3
@@ -3705,12 +3699,12 @@
     return-object p0
 
     :cond_0
-    const-string/jumbo p0, "thin"
+    const-string p0, "thin"
 
     return-object p0
 
     :cond_1
-    const-string/jumbo p0, "thick"
+    const-string p0, "thick"
 
     return-object p0
 .end method
@@ -3840,12 +3834,12 @@
     return-object p0
 
     :pswitch_8
-    const-string/jumbo p0, "white"
+    const-string p0, "white"
 
     return-object p0
 
     :pswitch_9
-    const-string/jumbo p0, "yellow"
+    const-string p0, "yellow"
 
     return-object p0
 
@@ -3933,7 +3927,7 @@
     return-object p0
 
     :cond_3
-    const-string/jumbo p0, "start"
+    const-string p0, "start"
 
     return-object p0
 .end method
@@ -4266,14 +4260,14 @@
 
     if-eqz p1, :cond_e
 
-    if-ne p1, p0, :cond_17
+    if-ne p1, p0, :cond_16
 
     :cond_e
     iget-object p0, p6, Lorg/apache/poi/hdf/extractor/TAP;->_brcVertical:[S
 
     iput-object p0, p5, Lorg/apache/poi/hdf/extractor/TC;->_brcRight:[S
 
-    goto :goto_1
+    return-void
 
     :cond_f
     add-int/lit8 p4, p4, -0x1
@@ -4300,14 +4294,14 @@
 
     if-eqz p1, :cond_12
 
-    if-ne p1, p0, :cond_17
+    if-ne p1, p0, :cond_16
 
     :cond_12
     iget-object p0, p6, Lorg/apache/poi/hdf/extractor/TAP;->_brcRight:[S
 
     iput-object p0, p5, Lorg/apache/poi/hdf/extractor/TC;->_brcRight:[S
 
-    goto :goto_1
+    return-void
 
     :cond_13
     iget-object p1, p5, Lorg/apache/poi/hdf/extractor/TC;->_brcLeft:[S
@@ -4328,359 +4322,323 @@
 
     aget-short p1, p1, v0
 
-    if-eqz p1, :cond_16
+    if-eqz p1, :cond_17
 
-    if-ne p1, p0, :cond_17
+    if-ne p1, p0, :cond_16
+
+    goto :goto_1
 
     :cond_16
+    return-void
+
+    :cond_17
+    :goto_1
     iget-object p0, p6, Lorg/apache/poi/hdf/extractor/TAP;->_brcVertical:[S
 
     iput-object p0, p5, Lorg/apache/poi/hdf/extractor/TC;->_brcRight:[S
 
-    :cond_17
-    :goto_1
     return-void
 .end method
 
 .method private printTable()V
-    .locals 20
+    .locals 18
 
-    move-object/from16 v7, p0
+    move-object/from16 v0, p0
 
-    iget-object v0, v7, Lorg/apache/poi/hdf/extractor/WordDocument;->_table:Ljava/util/ArrayList;
+    iget-object v1, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_table:Ljava/util/ArrayList;
 
-    if-eqz v0, :cond_6
+    if-eqz v1, :cond_6
 
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
-    move-result v8
+    move-result v3
 
-    new-instance v9, Ljava/lang/StringBuffer;
+    new-instance v7, Ljava/lang/StringBuffer;
 
-    invoke-direct {v9}, Ljava/lang/StringBuffer;-><init>()V
+    invoke-direct {v7}, Ljava/lang/StringBuffer;-><init>()V
 
-    new-instance v10, Ljava/lang/StringBuffer;
+    new-instance v8, Ljava/lang/StringBuffer;
 
-    invoke-direct {v10}, Ljava/lang/StringBuffer;-><init>()V
+    invoke-direct {v8}, Ljava/lang/StringBuffer;-><init>()V
 
-    const/4 v12, 0x0
+    const/4 v9, 0x0
+
+    move v1, v9
 
     :goto_0
-    if-ge v12, v8, :cond_4
+    if-ge v1, v3, :cond_4
 
-    iget-object v0, v7, Lorg/apache/poi/hdf/extractor/WordDocument;->_table:Ljava/util/ArrayList;
+    iget-object v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_table:Ljava/util/ArrayList;
 
-    invoke-virtual {v0, v12}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v2, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v2
 
-    check-cast v0, Lorg/apache/poi/hdf/extractor/TableRow;
+    check-cast v2, Lorg/apache/poi/hdf/extractor/TableRow;
 
-    invoke-virtual {v0}, Lorg/apache/poi/hdf/extractor/TableRow;->getTAP()Lorg/apache/poi/hdf/extractor/TAP;
+    invoke-virtual {v2}, Lorg/apache/poi/hdf/extractor/TableRow;->getTAP()Lorg/apache/poi/hdf/extractor/TAP;
 
-    move-result-object v13
+    move-result-object v6
 
-    invoke-virtual {v0}, Lorg/apache/poi/hdf/extractor/TableRow;->getCells()Ljava/util/ArrayList;
+    invoke-virtual {v2}, Lorg/apache/poi/hdf/extractor/TableRow;->getCells()Ljava/util/ArrayList;
 
-    move-result-object v14
+    move-result-object v10
 
-    iget-boolean v0, v13, Lorg/apache/poi/hdf/extractor/TAP;->_fTableHeader:Z
+    iget-boolean v2, v6, Lorg/apache/poi/hdf/extractor/TAP;->_fTableHeader:Z
 
-    if-eqz v0, :cond_0
+    if-eqz v2, :cond_0
 
-    move-object v15, v9
+    move-object v11, v7
 
     goto :goto_1
 
     :cond_0
-    move-object v15, v10
+    move-object v11, v8
 
     :goto_1
-    const-string v0, "<fo:table-row "
+    const-string v2, "<fo:table-row "
 
-    invoke-virtual {v15, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v11, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    iget v0, v13, Lorg/apache/poi/hdf/extractor/TAP;->_dyaRowHeight:I
+    iget v2, v6, Lorg/apache/poi/hdf/extractor/TAP;->_dyaRowHeight:I
 
-    const-string v6, "in\" "
+    const-string v12, "in\" "
 
-    const/high16 v16, 0x44b40000    # 1440.0f
+    const/high16 v13, 0x44b40000    # 1440.0f
 
-    if-lez v0, :cond_1
+    if-lez v2, :cond_1
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v1, "height=\""
+    const-string v4, "height=\""
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v1, v13, Lorg/apache/poi/hdf/extractor/TAP;->_dyaRowHeight:I
+    iget v4, v6, Lorg/apache/poi/hdf/extractor/TAP;->_dyaRowHeight:I
 
-    int-to-float v1, v1
+    int-to-float v4, v4
 
-    div-float v1, v1, v16
+    div-float/2addr v4, v13
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v2
 
-    invoke-virtual {v15, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v11, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
     :cond_1
-    iget-boolean v0, v13, Lorg/apache/poi/hdf/extractor/TAP;->_fCantSplit:Z
+    iget-boolean v2, v6, Lorg/apache/poi/hdf/extractor/TAP;->_fCantSplit:Z
 
-    if-eqz v0, :cond_2
+    if-eqz v2, :cond_2
 
-    const-string v0, "keep-together=\"always\" "
+    const-string v2, "keep-together=\"always\" "
 
-    invoke-virtual {v15, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v11, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
     :cond_2
-    const-string v5, ">"
+    const-string v14, ">"
 
-    invoke-virtual {v15, v5}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v11, v14}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    const/4 v4, 0x0
+    move v2, v9
 
     :goto_2
-    iget-short v3, v13, Lorg/apache/poi/hdf/extractor/TAP;->_itcMac:S
+    iget-short v4, v6, Lorg/apache/poi/hdf/extractor/TAP;->_itcMac:S
 
-    if-ge v4, v3, :cond_3
+    if-ge v2, v4, :cond_3
 
-    iget-object v0, v13, Lorg/apache/poi/hdf/extractor/TAP;->_rgtc:[Lorg/apache/poi/hdf/extractor/TC;
+    iget-object v5, v6, Lorg/apache/poi/hdf/extractor/TAP;->_rgtc:[Lorg/apache/poi/hdf/extractor/TC;
 
-    aget-object v2, v0, v4
-
-    move-object/from16 v0, p0
-
-    move v1, v12
-
-    move-object/from16 v17, v2
-
-    move v2, v4
-
-    move/from16 v18, v3
-
-    move v3, v8
-
-    move v11, v4
-
-    move/from16 v4, v18
-
-    move/from16 v18, v8
-
-    move-object v8, v5
-
-    move-object/from16 v5, v17
-
-    move-object/from16 v19, v10
-
-    move-object v10, v6
-
-    move-object v6, v13
+    aget-object v5, v5, v2
 
     invoke-direct/range {v0 .. v6}, Lorg/apache/poi/hdf/extractor/WordDocument;->overrideCellBorder(IIIILorg/apache/poi/hdf/extractor/TC;Lorg/apache/poi/hdf/extractor/TAP;)V
 
-    const-string v0, "<fo:table-cell "
+    const-string v4, "<fo:table-cell "
 
-    invoke-virtual {v15, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v11, v4}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "width=\""
+    const-string v15, "width=\""
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, v13, Lorg/apache/poi/hdf/extractor/TAP;->_rgdxaCenter:[S
+    iget-object v15, v6, Lorg/apache/poi/hdf/extractor/TAP;->_rgdxaCenter:[S
 
-    add-int/lit8 v4, v11, 0x1
+    add-int/lit8 v16, v2, 0x1
 
-    aget-short v2, v1, v4
+    aget-short v17, v15, v16
 
-    aget-short v1, v1, v11
+    aget-short v15, v15, v2
 
-    sub-int/2addr v2, v1
+    sub-int v15, v17, v15
 
-    int-to-float v1, v2
+    int-to-float v15, v15
 
-    div-float v1, v1, v16
+    div-float/2addr v15, v13
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v15}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v4
 
-    invoke-virtual {v15, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v11, v4}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    const-string v1, "padding-start=\""
+    const-string v15, "padding-start=\""
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v1, v13, Lorg/apache/poi/hdf/extractor/TAP;->_dxaGapHalf:I
+    iget v15, v6, Lorg/apache/poi/hdf/extractor/TAP;->_dxaGapHalf:I
 
-    int-to-float v1, v1
+    int-to-float v15, v15
 
-    div-float v1, v1, v16
+    div-float/2addr v15, v13
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v15}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v4
 
-    invoke-virtual {v15, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v11, v4}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    const-string v1, "padding-end=\""
+    const-string v15, "padding-end=\""
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v1, v13, Lorg/apache/poi/hdf/extractor/TAP;->_dxaGapHalf:I
+    iget v15, v6, Lorg/apache/poi/hdf/extractor/TAP;->_dxaGapHalf:I
 
-    int-to-float v1, v1
+    int-to-float v15, v15
 
-    div-float v1, v1, v16
+    div-float/2addr v15, v13
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v15}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v4
 
-    invoke-virtual {v15, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v11, v4}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    move-object/from16 v0, v17
+    iget-object v4, v5, Lorg/apache/poi/hdf/extractor/TC;->_brcTop:[S
 
-    iget-object v1, v0, Lorg/apache/poi/hdf/extractor/TC;->_brcTop:[S
+    const-string v15, "top"
 
-    const-string/jumbo v2, "top"
+    invoke-direct {v0, v11, v4, v15}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBorder(Ljava/lang/StringBuffer;[SLjava/lang/String;)V
 
-    invoke-direct {v7, v15, v1, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBorder(Ljava/lang/StringBuffer;[SLjava/lang/String;)V
+    iget-object v4, v5, Lorg/apache/poi/hdf/extractor/TC;->_brcLeft:[S
 
-    iget-object v1, v0, Lorg/apache/poi/hdf/extractor/TC;->_brcLeft:[S
+    const-string v15, "left"
 
-    const-string v2, "left"
+    invoke-direct {v0, v11, v4, v15}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBorder(Ljava/lang/StringBuffer;[SLjava/lang/String;)V
 
-    invoke-direct {v7, v15, v1, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBorder(Ljava/lang/StringBuffer;[SLjava/lang/String;)V
+    iget-object v4, v5, Lorg/apache/poi/hdf/extractor/TC;->_brcBottom:[S
 
-    iget-object v1, v0, Lorg/apache/poi/hdf/extractor/TC;->_brcBottom:[S
+    const-string v15, "bottom"
 
-    const-string v2, "bottom"
+    invoke-direct {v0, v11, v4, v15}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBorder(Ljava/lang/StringBuffer;[SLjava/lang/String;)V
 
-    invoke-direct {v7, v15, v1, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBorder(Ljava/lang/StringBuffer;[SLjava/lang/String;)V
+    iget-object v4, v5, Lorg/apache/poi/hdf/extractor/TC;->_brcRight:[S
 
-    iget-object v0, v0, Lorg/apache/poi/hdf/extractor/TC;->_brcRight:[S
+    const-string v5, "right"
 
-    const-string v1, "right"
+    invoke-direct {v0, v11, v4, v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBorder(Ljava/lang/StringBuffer;[SLjava/lang/String;)V
 
-    invoke-direct {v7, v15, v0, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBorder(Ljava/lang/StringBuffer;[SLjava/lang/String;)V
+    invoke-virtual {v11, v14}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    invoke-virtual {v15, v8}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v10, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    invoke-virtual {v14, v11}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    move-result-object v2
 
-    move-result-object v0
+    check-cast v2, Ljava/lang/String;
 
-    check-cast v0, Ljava/lang/String;
+    invoke-virtual {v11, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    invoke-virtual {v15, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    const-string v2, "</fo:table-cell>"
 
-    const-string v0, "</fo:table-cell>"
+    invoke-virtual {v11, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    invoke-virtual {v15, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
-
-    move-object v5, v8
-
-    move-object v6, v10
-
-    move/from16 v8, v18
-
-    move-object/from16 v10, v19
+    move/from16 v2, v16
 
     goto/16 :goto_2
 
     :cond_3
-    move/from16 v18, v8
+    const-string v2, "</fo:table-row>"
 
-    move-object/from16 v19, v10
+    invoke-virtual {v11, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    const-string v0, "</fo:table-row>"
-
-    invoke-virtual {v15, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
-
-    add-int/lit8 v12, v12, 0x1
+    add-int/lit8 v1, v1, 0x1
 
     goto/16 :goto_0
 
     :cond_4
-    move-object/from16 v19, v10
+    new-instance v1, Ljava/lang/StringBuffer;
 
-    new-instance v0, Ljava/lang/StringBuffer;
+    const-string v2, "<fo:table>"
 
-    const-string v1, "<fo:table>"
+    invoke-direct {v1, v2}, Ljava/lang/StringBuffer;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuffer;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v7}, Ljava/lang/StringBuffer;->length()I
 
-    invoke-virtual {v9}, Ljava/lang/StringBuffer;->length()I
+    move-result v2
 
-    move-result v1
+    if-lez v2, :cond_5
 
-    if-lez v1, :cond_5
+    const-string v2, "<fo:table-header>"
 
-    const-string v1, "<fo:table-header>"
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v7}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
 
-    invoke-virtual {v9}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
+    move-result-object v2
 
-    move-result-object v1
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    const-string v2, "</fo:table-header>"
 
-    const-string v1, "</fo:table-header>"
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
     :cond_5
-    const-string v1, "<fo:table-body>"
+    const-string v2, "<fo:table-body>"
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    invoke-virtual/range {v19 .. v19}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
+    invoke-virtual {v8}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+
+    const-string v2, "</fo:table-body></fo:table>"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+
+    iget-object v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_bodyBuffer:Ljava/lang/StringBuffer;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
 
-    const-string v1, "</fo:table-body></fo:table>"
+    const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
-
-    iget-object v1, v7, Lorg/apache/poi/hdf/extractor/WordDocument;->_bodyBuffer:Ljava/lang/StringBuffer;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuffer;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuffer;->append(Ljava/lang/String;)Ljava/lang/StringBuffer;
-
-    const/4 v0, 0x0
-
-    iput-object v0, v7, Lorg/apache/poi/hdf/extractor/WordDocument;->_table:Ljava/util/ArrayList;
+    iput-object v1, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_table:Ljava/util/ArrayList;
 
     :cond_6
     return-void
@@ -4876,6 +4834,8 @@
     const/4 v0, 0x1
 
     :goto_0
+    move-object v3, p0
+
     move v4, v0
 
     goto :goto_1
@@ -4886,8 +4846,6 @@
     goto :goto_0
 
     :goto_1
-    move-object v3, p0
-
     invoke-direct/range {v3 .. v8}, Lorg/apache/poi/hdf/extractor/WordDocument;->processComplexFile(ZIIII)V
 
     return-void
@@ -4945,14 +4903,13 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_0
     return-void
 .end method
 
@@ -5079,631 +5036,573 @@
 .end method
 
 .method public writeSection(IILorg/apache/poi/hdf/extractor/SEP;Lorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/StyleSheet;)V
-    .locals 25
-
-    move-object/from16 v6, p0
-
-    move-object/from16 v7, p3
-
-    const/4 v0, 0x5
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-direct {v6, v0, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
-
-    move-result-object v8
-
-    const/4 v0, 0x6
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-direct {v6, v0, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
-
-    move-result-object v9
-
-    const/4 v0, 0x2
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-direct {v6, v0, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
-
-    move-result-object v10
-
-    iget v0, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    const/4 v11, 0x1
-
-    invoke-direct {v6, v11, v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
-
-    move-result-object v12
-
-    const/4 v0, 0x4
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-direct {v6, v0, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
-
-    move-result-object v13
-
-    const/4 v0, 0x3
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-direct {v6, v0, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
-
-    move-result-object v14
-
-    iget-object v0, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_docProps:Lorg/apache/poi/hdf/extractor/data/DOP;
-
-    iget-boolean v0, v0, Lorg/apache/poi/hdf/extractor/data/DOP;->_fFacingPages:Z
-
-    const-string v15, "reference"
-
-    const-string/jumbo v5, "title-footer"
-
-    const-string/jumbo v4, "title-header"
-
-    const/4 v3, 0x0
-
-    const/4 v1, 0x0
-
-    if-eqz v0, :cond_7
-
-    iget-boolean v0, v7, Lorg/apache/poi/hdf/extractor/SEP;->_fTitlePage:Z
-
-    if-eqz v0, :cond_0
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v11, v8, v7, v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v16
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v3, v9, v7, v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v17
-
-    const-string v2, "first"
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+    .locals 22
 
     move-object/from16 v0, p0
 
-    move/from16 v18, v1
-
     move-object/from16 v1, p3
 
-    move/from16 v3, v18
+    const/4 v2, 0x5
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-direct {v0, v2, v3}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
+
+    move-result-object v6
+
+    const/4 v2, 0x6
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-direct {v0, v2, v3}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
+
+    move-result-object v7
+
+    const/4 v2, 0x2
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-direct {v0, v2, v3}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
+
+    move-result-object v8
+
+    iget v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    const/4 v9, 0x1
+
+    invoke-direct {v0, v9, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
+
+    move-result-object v10
+
+    const/4 v2, 0x4
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-direct {v0, v2, v3}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
+
+    move-result-object v11
+
+    const/4 v2, 0x3
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-direct {v0, v2, v3}, Lorg/apache/poi/hdf/extractor/WordDocument;->findSectionHdrFtr(II)Lorg/apache/poi/hdf/extractor/HeaderFooter;
+
+    move-result-object v12
+
+    iget-object v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_docProps:Lorg/apache/poi/hdf/extractor/data/DOP;
+
+    iget-boolean v2, v2, Lorg/apache/poi/hdf/extractor/data/DOP;->_fFacingPages:Z
+
+    const-string v13, "reference"
+
+    const-string v14, "title-footer"
+
+    const-string v15, "title-header"
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    if-eqz v2, :cond_7
+
+    iget-boolean v2, v1, Lorg/apache/poi/hdf/extractor/SEP;->_fTitlePage:Z
+
+    if-eqz v2, :cond_0
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v4, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v0, v9, v6, v1, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v5, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v0, v3, v7, v1, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v2, "first"
+
+    move/from16 v16, v3
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->createPageMaster(Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    :cond_0
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string v3, "even-header"
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v5, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v0, v9, v10, v1, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    const-string v9, "even-footer"
+
+    invoke-direct {v5, v9}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    move-object/from16 v16, v2
+
+    iget v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v5, 0x0
+
+    invoke-direct {v0, v5, v12, v1, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    move/from16 v17, v5
+
+    move-object v5, v2
+
+    const-string v2, "even"
+
+    move-object/from16 v18, v3
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
 
     move-object/from16 v20, v4
 
+    move-object/from16 v19, v12
+
     move-object/from16 v4, v16
 
-    move-object/from16 v21, v5
+    move/from16 v12, v17
 
-    move-object/from16 v5, v17
+    move-object/from16 v21, v18
+
+    invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->createPageMaster(Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "odd-header"
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v5, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    const/4 v5, 0x1
+
+    invoke-direct {v0, v5, v8, v1, v3}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    const-string v12, "odd-footer"
+
+    invoke-direct {v5, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    move-object/from16 v17, v2
+
+    iget v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v5, 0x0
+
+    invoke-direct {v0, v5, v11, v1, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v2, "odd"
+
+    move-object/from16 v16, v4
+
+    move-object v4, v3
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    move-object/from16 v18, v16
+
+    move-object/from16 v16, v10
+
+    move-object/from16 v10, v18
+
+    move-object/from16 v18, v9
+
+    move-object/from16 v9, v17
+
+    invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->createPageMaster(Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    move-object/from16 v4, v20
+
+    invoke-direct {v0, v4, v9, v2, v3}, Lorg/apache/poi/hdf/extractor/WordDocument;->createEvenOddPageSequence(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-direct {v0, v2, v13}, Lorg/apache/poi/hdf/extractor/WordDocument;->openPage(Ljava/lang/String;Ljava/lang/String;)V
+
+    iget-boolean v1, v1, Lorg/apache/poi/hdf/extractor/SEP;->_fTitlePage:Z
+
+    if-eqz v1, :cond_2
+
+    invoke-virtual {v6}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1, v6}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
+
+    :cond_1
+    invoke-virtual {v7}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1, v7}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
+
+    :cond_2
+    invoke-virtual {v8}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1, v8}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
+
+    :cond_3
+    invoke-virtual {v11}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_4
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1, v11}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
+
+    :cond_4
+    invoke-virtual/range {v16 .. v16}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_5
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    move-object/from16 v2, v21
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    move-object/from16 v2, v16
+
+    invoke-direct {v0, v1, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
+
+    :cond_5
+    invoke-virtual/range {v19 .. v19}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_6
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    move-object/from16 v2, v18
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    move-object/from16 v2, v19
+
+    invoke-direct {v0, v1, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
+
+    :cond_6
+    invoke-direct {v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->openFlow()V
+
+    move/from16 v1, p1
+
+    move/from16 v2, p2
+
+    move-object/from16 v3, p4
+
+    move-object/from16 v4, p5
+
+    move-object/from16 v5, p6
+
+    invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBlockContent(IILorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/util/BTreeSet;)V
+
+    invoke-direct {v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->closeFlow()V
+
+    invoke-direct {v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->closePage()V
+
+    goto/16 :goto_1
+
+    :cond_7
+    move v5, v9
+
+    invoke-direct {v0, v5, v8, v1, v4}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v5, 0x0
+
+    invoke-direct {v0, v5, v11, v1, v4}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    move-object v4, v2
+
+    const-string v2, "page"
+
+    move-object v5, v3
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->createPageMaster(Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
+    iget-boolean v2, v1, Lorg/apache/poi/hdf/extractor/SEP;->_fTitlePage:Z
+
+    if-eqz v2, :cond_9
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v5, 0x1
+
+    invoke-direct {v0, v5, v6, v1, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v5, 0x0
+
+    invoke-direct {v0, v5, v7, v1, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    const-string v2, "first"
+
+    iget v3, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
 
     invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->createPageMaster(Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    :goto_0
-    move-object v5, v1
+    iget v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
 
-    goto :goto_1
+    invoke-direct {v0, v1, v9, v2}, Lorg/apache/poi/hdf/extractor/WordDocument;->createPageSequence(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
 
-    :cond_0
-    move-object/from16 v20, v4
+    move-result-object v1
 
-    move-object/from16 v21, v5
+    invoke-direct {v0, v1, v13}, Lorg/apache/poi/hdf/extractor/WordDocument;->openPage(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v6}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_8
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v15}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1, v6}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
+
+    :cond_8
+    invoke-virtual {v7}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
+
+    move-result v1
+
+    if-nez v1, :cond_a
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v2, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1, v7}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
 
     goto :goto_0
 
-    :goto_1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v4, "even-header"
-
-    invoke-direct {v0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v11, v12, v7, v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v16
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v3, "even-footer"
-
-    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const/4 v2, 0x0
-
-    invoke-direct {v6, v2, v14, v7, v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v17
-
-    const-string v18, "even"
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    move-object/from16 v0, p0
-
-    move/from16 v19, v1
-
-    move-object/from16 v1, p3
-
-    move-object/from16 v2, v18
-
-    move-object/from16 v22, v3
-
-    move/from16 v3, v19
-
-    move-object/from16 v23, v4
-
-    move-object/from16 v4, v16
-
-    move-object/from16 v24, v5
-
-    move-object/from16 v5, v17
-
-    invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->createPageMaster(Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v5
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v4, "odd-header"
-
-    invoke-direct {v0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v11, v10, v7, v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v16
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v3, "odd-footer"
-
-    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const/4 v2, 0x0
-
-    invoke-direct {v6, v2, v13, v7, v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v17
-
-    const-string v2, "odd"
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    move-object/from16 v0, p0
-
-    move/from16 v18, v1
-
-    move-object/from16 v1, p3
-
-    move-object v11, v3
-
-    move/from16 v3, v18
-
-    move-object/from16 v18, v14
-
-    move-object v14, v4
-
-    move-object/from16 v4, v16
-
-    move-object/from16 v16, v12
-
-    move-object v12, v5
-
-    move-object/from16 v5, v17
-
-    invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->createPageMaster(Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    move-object/from16 v2, v24
-
-    invoke-direct {v6, v2, v12, v0, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->createEvenOddPageSequence(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v0, v15}, Lorg/apache/poi/hdf/extractor/WordDocument;->openPage(Ljava/lang/String;Ljava/lang/String;)V
-
-    iget-boolean v0, v7, Lorg/apache/poi/hdf/extractor/SEP;->_fTitlePage:Z
-
-    if-eqz v0, :cond_2
-
-    invoke-virtual {v8}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    move-object/from16 v12, v20
-
-    invoke-direct {v0, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v0, v8}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
-
-    :cond_1
-    invoke-virtual {v9}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
-
-    move-result v0
-
-    if-nez v0, :cond_2
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    move-object/from16 v5, v21
-
-    invoke-direct {v0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v0, v9}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
-
-    :cond_2
-    invoke-virtual {v10}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
-
-    move-result v0
-
-    if-nez v0, :cond_3
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v0, v10}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
-
-    :cond_3
-    invoke-virtual {v13}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
-
-    move-result v0
-
-    if-nez v0, :cond_4
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v0, v13}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
-
-    :cond_4
-    invoke-virtual/range {v16 .. v16}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
-
-    move-result v0
-
-    if-nez v0, :cond_5
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    move-object/from16 v1, v23
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    move-object/from16 v1, v16
-
-    invoke-direct {v6, v0, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
-
-    :cond_5
-    invoke-virtual/range {v18 .. v18}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
-
-    move-result v0
-
-    if-nez v0, :cond_6
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    move-object/from16 v1, v22
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    move-object/from16 v1, v18
-
-    invoke-direct {v6, v0, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
-
-    :cond_6
-    invoke-direct/range {p0 .. p0}, Lorg/apache/poi/hdf/extractor/WordDocument;->openFlow()V
-
-    move-object/from16 v0, p0
-
-    move/from16 v1, p1
-
-    move/from16 v2, p2
-
-    move-object/from16 v3, p4
-
-    move-object/from16 v4, p5
-
-    move-object/from16 v5, p6
-
-    invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBlockContent(IILorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/util/BTreeSet;)V
-
-    invoke-direct/range {p0 .. p0}, Lorg/apache/poi/hdf/extractor/WordDocument;->closeFlow()V
-
-    invoke-direct/range {p0 .. p0}, Lorg/apache/poi/hdf/extractor/WordDocument;->closePage()V
-
-    goto/16 :goto_3
-
-    :cond_7
-    move v2, v3
-
-    move-object v12, v4
-
-    move v0, v11
-
-    invoke-direct {v6, v0, v10, v7, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-direct {v6, v2, v13, v7, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v11
-
-    const-string v3, "page"
-
-    iget v14, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p3
-
-    move-object/from16 v16, v13
-
-    move v13, v2
-
-    move-object v2, v3
-
-    move v3, v14
-
-    move-object v14, v5
-
-    move-object v5, v11
-
-    invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->createPageMaster(Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v11
-
-    iget-boolean v0, v7, Lorg/apache/poi/hdf/extractor/SEP;->_fTitlePage:Z
-
-    if-eqz v0, :cond_9
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const/4 v1, 0x1
-
-    invoke-direct {v6, v1, v8, v7, v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v13, v9, v7, v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->createRegion(ZLorg/apache/poi/hdf/extractor/HeaderFooter;Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v5
-
-    const-string v2, "first"
-
-    iget v3, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p3
-
-    invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->createPageMaster(Lorg/apache/poi/hdf/extractor/SEP;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-direct {v6, v0, v11, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->createPageSequence(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v0, v15}, Lorg/apache/poi/hdf/extractor/WordDocument;->openPage(Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-virtual {v8}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
-
-    move-result v0
-
-    if-nez v0, :cond_8
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v0, v8}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
-
-    :cond_8
-    invoke-virtual {v9}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
-
-    move-result v0
-
-    if-nez v0, :cond_a
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-direct {v6, v0, v9}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
-
-    goto :goto_2
-
     :cond_9
-    const-string v0, "name"
+    const-string v1, "name"
 
-    invoke-direct {v6, v11, v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->openPage(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v9, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->openPage(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_a
-    :goto_2
-    invoke-virtual {v10}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
+    :goto_0
+    invoke-virtual {v8}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
 
-    move-result v0
+    move-result v1
 
-    if-nez v0, :cond_b
+    if-nez v1, :cond_b
 
-    const-string/jumbo v0, "xsl-region-before"
+    const-string v1, "xsl-region-before"
 
-    invoke-direct {v6, v0, v10}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
+    invoke-direct {v0, v1, v8}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
 
     :cond_b
-    invoke-virtual/range {v16 .. v16}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
+    invoke-virtual {v11}, Lorg/apache/poi/hdf/extractor/HeaderFooter;->isEmpty()Z
 
-    move-result v0
+    move-result v1
 
-    if-nez v0, :cond_c
+    if-nez v1, :cond_c
 
-    const-string/jumbo v0, "xsl-region-after"
+    const-string v1, "xsl-region-after"
 
-    move-object/from16 v1, v16
-
-    invoke-direct {v6, v0, v1}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
+    invoke-direct {v0, v1, v11}, Lorg/apache/poi/hdf/extractor/WordDocument;->addStaticContent(Ljava/lang/String;Lorg/apache/poi/hdf/extractor/HeaderFooter;)V
 
     :cond_c
-    invoke-direct/range {p0 .. p0}, Lorg/apache/poi/hdf/extractor/WordDocument;->openFlow()V
-
-    move-object/from16 v0, p0
+    invoke-direct {v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->openFlow()V
 
     move/from16 v1, p1
 
@@ -5717,18 +5616,18 @@
 
     invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hdf/extractor/WordDocument;->addBlockContent(IILorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/util/BTreeSet;Lorg/apache/poi/hdf/extractor/util/BTreeSet;)V
 
-    invoke-direct/range {p0 .. p0}, Lorg/apache/poi/hdf/extractor/WordDocument;->closeFlow()V
+    invoke-direct {v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->closeFlow()V
 
-    invoke-direct/range {p0 .. p0}, Lorg/apache/poi/hdf/extractor/WordDocument;->closePage()V
+    invoke-direct {v0}, Lorg/apache/poi/hdf/extractor/WordDocument;->closePage()V
 
-    :goto_3
-    iget v0, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+    :goto_1
+    iget v1, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
 
-    const/4 v1, 0x1
+    const/4 v5, 0x1
 
-    add-int/2addr v0, v1
+    add-int/2addr v1, v5
 
-    iput v0, v6, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
+    iput v1, v0, Lorg/apache/poi/hdf/extractor/WordDocument;->_sectionCounter:I
 
     return-void
 .end method

@@ -692,7 +692,7 @@
 
     invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/common/internal/Objects$ToStringHelper;->add(Ljava/lang/String;Ljava/lang/Object;)Lcom/google/android/gms/common/internal/Objects$ToStringHelper;
 
-    const-string/jumbo v1, "resolution"
+    const-string v1, "resolution"
 
     iget-object p0, p0, Lcom/google/android/gms/common/api/Status;->zzd:Landroid/app/PendingIntent;
 

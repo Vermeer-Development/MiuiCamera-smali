@@ -1,58 +1,72 @@
-.class public final LY5/b;
-.super Lmiuix/animation/listener/TransitionListener;
+.class public final synthetic LY5/b;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public final synthetic a:LY5/c;
+.field public final synthetic a:I
+
+.field public final synthetic b:I
 
 
 # direct methods
-.method public constructor <init>(LY5/c;)V
+.method public synthetic constructor <init>(II)V
     .locals 0
 
-    iput-object p1, p0, LY5/b;->a:LY5/c;
+    iput p2, p0, LY5/b;->a:I
 
-    invoke-direct {p0}, Lmiuix/animation/listener/TransitionListener;-><init>()V
+    iput p1, p0, LY5/b;->b:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onUpdate(Ljava/lang/Object;Ljava/util/Collection;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/Object;",
-            "Ljava/util/Collection<",
-            "Lmiuix/animation/listener/UpdateInfo;",
-            ">;)V"
-        }
-    .end annotation
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
 
-    const-string p1, "TARGET_Y_TAG"
+    iget v0, p0, LY5/b;->a:I
 
-    invoke-static {p2, p1}, Lmiuix/animation/listener/UpdateInfo;->findByName(Ljava/util/Collection;Ljava/lang/String;)Lmiuix/animation/listener/UpdateInfo;
+    packed-switch v0, :pswitch_data_0
 
-    move-result-object p1
+    check-cast p1, LX3/o0;
 
-    invoke-virtual {p1}, Lmiuix/animation/listener/UpdateInfo;->getIntValue()I
+    iget p0, p0, LY5/b;->b:I
 
-    move-result p1
-
-    iget-object p0, p0, LY5/b;->a:LY5/c;
-
-    iput p1, p0, LY5/c;->d:I
-
-    iget-object p1, p0, LY5/c;->i:Landroid/view/View;
-
-    iget p0, p0, LY5/c;->d:I
-
-    int-to-float p0, p0
-
-    invoke-virtual {p1, p0}, Landroid/view/View;->setTranslationY(F)V
+    invoke-interface {p1, p0}, LX3/o0;->Fh(I)V
 
     return-void
+
+    :pswitch_0
+    check-cast p1, LX3/s0;
+
+    const-string v0, "0"
+
+    iget p0, p0, LY5/b;->b:I
+
+    invoke-interface {p1, v0, p0}, Lk2/m;->refreshFragment(Ljava/lang/String;I)V
+
+    return-void
+
+    :pswitch_1
+    check-cast p1, Lc4/b;
+
+    const/4 v0, 0x1
+
+    iget p0, p0, LY5/b;->b:I
+
+    invoke-interface {p1, p0, v0}, Lc4/b;->r7(IZ)V
+
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -99,7 +99,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p2, v0}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, p2, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result v1
 
@@ -107,7 +107,7 @@
 
     if-eqz v1, :cond_1
 
-    invoke-static {p0, p2, v0, v0, v2}, LQg/p;->P(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
+    invoke-static {p0, p2, v0, v0, v2}, LTg/p;->E(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
 
     move-result v1
 
@@ -132,13 +132,13 @@
 
     :cond_1
     :goto_0
-    invoke-static {p1, p2, v0}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p1, p2, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result p0
 
     if-eqz p0, :cond_3
 
-    invoke-static {p1, p2, v0, v0, v2}, LQg/p;->P(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
+    invoke-static {p1, p2, v0, v0, v2}, LTg/p;->E(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
 
     move-result p0
 
@@ -328,12 +328,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -360,12 +359,12 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     iget-object p0, p0, Landroidx/window/embedding/ActivityFilter;->intentAction:Ljava/lang/String;
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_2
 
     invoke-virtual {p1}, Landroid/content/Intent;->getAction()Ljava/lang/String;
 
@@ -375,14 +374,18 @@
 
     move-result p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    const/4 v1, 0x1
+    return v1
 
     :cond_2
     :goto_0
-    return v1
+    const/4 p0, 0x1
+
+    return p0
 .end method
 
 .method public toString()Ljava/lang/String;

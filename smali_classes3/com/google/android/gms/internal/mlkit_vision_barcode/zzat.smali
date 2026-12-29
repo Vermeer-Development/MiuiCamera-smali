@@ -5,14 +5,8 @@
 
 # instance fields
 .field zza:Ljava/lang/Object;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field zzb:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzat;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods

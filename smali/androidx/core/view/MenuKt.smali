@@ -19,7 +19,7 @@
         "",
         "contains",
         "(Landroid/view/Menu;Landroid/view/MenuItem;)Z",
-        "Lkf/A;",
+        "Lnf/x;",
         "minusAssign",
         "(Landroid/view/Menu;Landroid/view/MenuItem;)V",
         "isEmpty",
@@ -28,10 +28,10 @@
         "Lkotlin/Function1;",
         "action",
         "forEach",
-        "(Landroid/view/Menu;Lzf/l;)V",
+        "(Landroid/view/Menu;LCf/l;)V",
         "Lkotlin/Function2;",
         "forEachIndexed",
-        "(Landroid/view/Menu;Lzf/p;)V",
+        "(Landroid/view/Menu;LCf/p;)V",
         "",
         "iterator",
         "(Landroid/view/Menu;)Ljava/util/Iterator;",
@@ -40,9 +40,9 @@
         "getSize",
         "(Landroid/view/Menu;)I",
         "size",
-        "LPg/h;",
+        "LSg/h;",
         "getChildren",
-        "(Landroid/view/Menu;)LPg/h;",
+        "(Landroid/view/Menu;)LSg/h;",
         "children",
         "core-ktx_release"
     }
@@ -94,16 +94,16 @@
     return v1
 .end method
 
-.method public static final forEach(Landroid/view/Menu;Lzf/l;)V
+.method public static final forEach(Landroid/view/Menu;LCf/l;)V
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/Menu;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/view/MenuItem;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -121,7 +121,7 @@
 
     move-result-object v2
 
-    invoke-interface {p1, v2}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     add-int/lit8 v1, v1, 0x1
 
@@ -131,18 +131,18 @@
     return-void
 .end method
 
-.method public static final forEachIndexed(Landroid/view/Menu;Lzf/p;)V
+.method public static final forEachIndexed(Landroid/view/Menu;LCf/p;)V
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/Menu;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Ljava/lang/Integer;",
             "-",
             "Landroid/view/MenuItem;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -164,7 +164,7 @@
 
     move-result-object v3
 
-    invoke-interface {p1, v2, v3}, Lzf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v2, v3}, LCf/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     add-int/lit8 v1, v1, 0x1
 
@@ -184,14 +184,14 @@
     return-object p0
 .end method
 
-.method public static final getChildren(Landroid/view/Menu;)LPg/h;
+.method public static final getChildren(Landroid/view/Menu;)LSg/h;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/view/Menu;",
             ")",
-            "LPg/h<",
+            "LSg/h<",
             "Landroid/view/MenuItem;",
             ">;"
         }
@@ -225,12 +225,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -245,12 +244,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -301,7 +299,7 @@
 
     invoke-interface {p0, p1}, Landroid/view/Menu;->removeItem(I)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     goto :goto_0
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lof/h$a;
+.implements Lrf/g$a;
 
 
 # annotations
@@ -25,24 +25,24 @@
     }
     d2 = {
         "Landroidx/room/TransactionElement;",
-        "Lof/h$a;",
-        "Lof/f;",
+        "Lrf/g$a;",
+        "Lrf/f;",
         "transactionDispatcher",
         "<init>",
-        "(Lof/f;)V",
-        "Lkf/A;",
+        "(Lrf/f;)V",
+        "Lnf/x;",
         "acquire",
         "()V",
         "release",
-        "Lof/f;",
+        "Lrf/f;",
         "getTransactionDispatcher$room_ktx_release",
-        "()Lof/f;",
+        "()Lrf/f;",
         "Ljava/util/concurrent/atomic/AtomicInteger;",
         "referenceCount",
         "Ljava/util/concurrent/atomic/AtomicInteger;",
-        "Lof/h$b;",
+        "Lrf/g$b;",
         "getKey",
-        "()Lof/h$b;",
+        "()Lrf/g$b;",
         "key",
         "Key",
         "room-ktx_release"
@@ -64,7 +64,7 @@
 # instance fields
 .field private final referenceCount:Ljava/util/concurrent/atomic/AtomicInteger;
 
-.field private final transactionDispatcher:Lof/f;
+.field private final transactionDispatcher:Lrf/f;
 
 
 # direct methods
@@ -82,12 +82,12 @@
     return-void
 .end method
 
-.method public constructor <init>(Lof/f;)V
+.method public constructor <init>(Lrf/f;)V
     .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/room/TransactionElement;->transactionDispatcher:Lof/f;
+    iput-object p1, p0, Landroidx/room/TransactionElement;->transactionDispatcher:Lrf/f;
 
     new-instance p1, Ljava/util/concurrent/atomic/AtomicInteger;
 
@@ -112,52 +112,52 @@
     return-void
 .end method
 
-.method public fold(Ljava/lang/Object;Lzf/p;)Ljava/lang/Object;
+.method public fold(Ljava/lang/Object;LCf/p;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
             "Ljava/lang/Object;",
             ">(TR;",
-            "Lzf/p<",
+            "LCf/p<",
             "-TR;-",
-            "Lof/h$a;",
+            "Lrf/g$a;",
             "+TR;>;)TR;"
         }
     .end annotation
 
-    invoke-static {p0, p1, p2}, Lof/h$a$a;->a(Lof/h$a;Ljava/lang/Object;Lzf/p;)Ljava/lang/Object;
+    invoke-static {p0, p1, p2}, Lrf/g$a$a;->a(Lrf/g$a;Ljava/lang/Object;LCf/p;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public get(Lof/h$b;)Lof/h$a;
+.method public get(Lrf/g$b;)Lrf/g$a;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E::",
-            "Lof/h$a;",
+            "Lrf/g$a;",
             ">(",
-            "Lof/h$b<",
+            "Lrf/g$b<",
             "TE;>;)TE;"
         }
     .end annotation
 
-    invoke-static {p0, p1}, Lof/h$a$a;->b(Lof/h$a;Lof/h$b;)Lof/h$a;
+    invoke-static {p0, p1}, Lrf/g$a$a;->b(Lrf/g$a;Lrf/g$b;)Lrf/g$a;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public getKey()Lof/h$b;
+.method public getKey()Lrf/g$b;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lof/h$b<",
+            "Lrf/g$b<",
             "Landroidx/room/TransactionElement;",
             ">;"
         }
@@ -168,36 +168,36 @@
     return-object p0
 .end method
 
-.method public final getTransactionDispatcher$room_ktx_release()Lof/f;
+.method public final getTransactionDispatcher$room_ktx_release()Lrf/f;
     .locals 0
 
-    iget-object p0, p0, Landroidx/room/TransactionElement;->transactionDispatcher:Lof/f;
+    iget-object p0, p0, Landroidx/room/TransactionElement;->transactionDispatcher:Lrf/f;
 
     return-object p0
 .end method
 
-.method public minusKey(Lof/h$b;)Lof/h;
+.method public minusKey(Lrf/g$b;)Lrf/g;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/h$b<",
+            "Lrf/g$b<",
             "*>;)",
-            "Lof/h;"
+            "Lrf/g;"
         }
     .end annotation
 
-    invoke-static {p0, p1}, Lof/h$a$a;->c(Lof/h$a;Lof/h$b;)Lof/h;
+    invoke-static {p0, p1}, Lrf/g$a$a;->c(Lrf/g$a;Lrf/g$b;)Lrf/g;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public plus(Lof/h;)Lof/h;
+.method public plus(Lrf/g;)Lrf/g;
     .locals 0
 
-    invoke-static {p0, p1}, Lof/h$a$a;->d(Lof/h$a;Lof/h;)Lof/h;
+    invoke-static {p0, p1}, Lrf/g$a$a;->d(Lrf/g$a;Lrf/g;)Lrf/g;
 
     move-result-object p0
 

@@ -175,7 +175,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA/T;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -427,7 +427,7 @@
 
     invoke-direct {p0, p1}, Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;->sendCheckTimeout(Landroid/hardware/camera2/CameraOfflineSession;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -438,7 +438,6 @@
 
     invoke-interface {p6, p0}, Lio/reactivex/Emitter;->onError(Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -567,7 +566,7 @@
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;->setSwitchToOffline(Z)V
 
-    goto/16 :goto_1
+    return-void
 
     :cond_2
     new-instance v1, Ljava/lang/StringBuilder;
@@ -600,7 +599,7 @@
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;->setSwitchToOffline(Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     new-instance v1, Ljava/lang/StringBuilder;
@@ -633,7 +632,7 @@
 
     invoke-virtual {p0, p1}, Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;->setSwitchToOffline(Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     new-instance p0, Ljava/lang/StringBuilder;
@@ -650,7 +649,7 @@
 
     invoke-static {v4, p0}, Lcom/android/camera/log/LogK;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :cond_5
     new-instance p1, Ljava/lang/StringBuilder;
@@ -844,12 +843,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -875,13 +873,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -969,7 +966,7 @@
 .end method
 
 .method public switchToOffline(Landroid/hardware/camera2/CameraCaptureSession;Ljava/util/List;Ljava/util/concurrent/Executor;J)Lio/reactivex/Flowable;
-    .locals 8
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -985,9 +982,7 @@
         }
     .end annotation
 
-    new-instance v7, Lcom/xiaomi/camera/mivi/mtk/d;
-
-    move-object v0, v7
+    new-instance v0, Lcom/xiaomi/camera/mivi/mtk/e;
 
     move-object v1, p0
 
@@ -999,23 +994,23 @@
 
     move-wide v5, p4
 
-    invoke-direct/range {v0 .. v6}, Lcom/xiaomi/camera/mivi/mtk/d;-><init>(Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;Landroid/hardware/camera2/CameraCaptureSession;Ljava/util/List;Ljava/util/concurrent/Executor;J)V
+    invoke-direct/range {v0 .. v6}, Lcom/xiaomi/camera/mivi/mtk/e;-><init>(Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;Landroid/hardware/camera2/CameraCaptureSession;Ljava/util/List;Ljava/util/concurrent/Executor;J)V
 
-    sget-object p1, Lio/reactivex/BackpressureStrategy;->BUFFER:Lio/reactivex/BackpressureStrategy;
+    sget-object p0, Lio/reactivex/BackpressureStrategy;->BUFFER:Lio/reactivex/BackpressureStrategy;
 
-    invoke-static {v7, p1}, Lio/reactivex/Flowable;->create(Lio/reactivex/FlowableOnSubscribe;Lio/reactivex/BackpressureStrategy;)Lio/reactivex/Flowable;
-
-    move-result-object p1
-
-    new-instance p2, Lcom/xiaomi/camera/mivi/mtk/e;
-
-    invoke-direct {p2, p0}, Lcom/xiaomi/camera/mivi/mtk/e;-><init>(Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;)V
-
-    invoke-virtual {p1, p2}, Lio/reactivex/Flowable;->doOnNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
+    invoke-static {v0, p0}, Lio/reactivex/Flowable;->create(Lio/reactivex/FlowableOnSubscribe;Lio/reactivex/BackpressureStrategy;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     new-instance p1, Lcom/xiaomi/camera/mivi/mtk/f;
+
+    invoke-direct {p1, v1}, Lcom/xiaomi/camera/mivi/mtk/f;-><init>(Lcom/xiaomi/camera/mivi/mtk/OfflineSessionManager;)V
+
+    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->doOnNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
+
+    move-result-object p0
+
+    new-instance p1, Lcom/xiaomi/camera/mivi/mtk/g;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -1119,7 +1114,7 @@
 
     invoke-direct {v1, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v1}, LA/T;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 

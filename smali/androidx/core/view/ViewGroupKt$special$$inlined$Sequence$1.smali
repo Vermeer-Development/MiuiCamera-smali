@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements LPg/h;
+.implements LSg/h;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/view/ViewGroupKt;->getDescendants(Landroid/view/ViewGroup;)LPg/h;
+    value = Landroidx/core/view/ViewGroupKt;->getDescendants(Landroid/view/ViewGroup;)LSg/h;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LPg/h<",
+        "LSg/h<",
         "Landroid/view/View;",
         ">;"
     }
@@ -31,7 +31,7 @@
     }
     d2 = {
         "androidx/core/view/ViewGroupKt$special$$inlined$Sequence$1",
-        "LPg/h;",
+        "LSg/h;",
         "",
         "iterator",
         "()Ljava/util/Iterator;",
@@ -79,17 +79,17 @@
 
     iget-object p0, p0, Landroidx/core/view/ViewGroupKt$special$$inlined$Sequence$1;->$this_descendants$inlined:Landroid/view/ViewGroup;
 
-    invoke-static {p0}, Landroidx/core/view/ViewGroupKt;->getChildren(Landroid/view/ViewGroup;)LPg/h;
+    invoke-static {p0}, Landroidx/core/view/ViewGroupKt;->getChildren(Landroid/view/ViewGroup;)LSg/h;
 
     move-result-object p0
 
-    invoke-interface {p0}, LPg/h;->iterator()Ljava/util/Iterator;
+    invoke-interface {p0}, LSg/h;->iterator()Ljava/util/Iterator;
 
     move-result-object p0
 
     sget-object v1, Landroidx/core/view/ViewGroupKt$descendants$1$1;->INSTANCE:Landroidx/core/view/ViewGroupKt$descendants$1$1;
 
-    invoke-direct {v0, p0, v1}, Landroidx/core/view/TreeIterator;-><init>(Ljava/util/Iterator;Lzf/l;)V
+    invoke-direct {v0, p0, v1}, Landroidx/core/view/TreeIterator;-><init>(Ljava/util/Iterator;LCf/l;)V
 
     return-object v0
 .end method

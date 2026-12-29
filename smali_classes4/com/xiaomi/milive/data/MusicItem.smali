@@ -473,7 +473,7 @@
 
     iput-object p1, p0, Lcom/android/camera/resource/BaseResourceItem;->baseArchivesFolder:Ljava/lang/String;
 
-    invoke-static {p1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -481,7 +481,7 @@
 
     iget-object v2, p0, Lcom/xiaomi/milive/data/MusicItem;->format:Ljava/lang/String;
 
-    invoke-static {v1, v2}, Ljc/y;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Llc/x;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -493,19 +493,19 @@
 
     iput-object v0, p0, Lcom/xiaomi/milive/data/MusicItem;->musicPath:Ljava/lang/String;
 
-    invoke-static {p1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
     iget-object v1, p0, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
 
-    sget-object v2, Ljc/x;->a:Ljc/x;
+    sget-object v2, Llc/w;->a:Llc/w;
 
-    invoke-virtual {v2}, Ljc/x;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Llc/w;->toString()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {v1, v2}, Ljc/y;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Llc/x;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -517,19 +517,19 @@
 
     iput-object v0, p0, Lcom/xiaomi/milive/data/MusicItem;->thumbnailPath:Ljava/lang/String;
 
-    invoke-static {p1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
     iget-object v1, p0, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
 
-    sget-object v2, Ljc/x;->g:Ljc/x;
+    sget-object v2, Llc/w;->g:Llc/w;
 
-    invoke-virtual {v2}, Ljc/x;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Llc/w;->toString()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {v1, v2}, Ljc/y;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Llc/x;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -570,7 +570,7 @@
 
     if-nez v0, :cond_0
 
-    sget-object v0, LG7/c;->a:Ljava/lang/String;
+    sget-object v0, LI7/d;->a:Ljava/lang/String;
 
     invoke-virtual {v0, p2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -595,7 +595,7 @@
 
     if-nez v0, :cond_1
 
-    sget-object v0, LG7/c;->a:Ljava/lang/String;
+    sget-object v0, LI7/d;->a:Ljava/lang/String;
 
     invoke-virtual {v0, p2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -644,7 +644,7 @@
 
     const/16 v0, 0x2e
 
-    invoke-static {v0, p2, p2}, LQg/p;->d0(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p2, p2}, LTg/p;->S(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -806,7 +806,7 @@
 
     iget-object v2, p0, Lcom/xiaomi/milive/data/MusicItem;->format:Ljava/lang/String;
 
-    invoke-static {v1, v2}, Ljc/y;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, Llc/x;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -816,13 +816,13 @@
 
     iget-object p0, p0, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
 
-    sget-object v2, Ljc/x;->a:Ljc/x;
+    sget-object v2, Llc/w;->a:Llc/w;
 
-    invoke-virtual {v2}, Ljc/x;->toString()Ljava/lang/String;
+    invoke-virtual {v2}, Llc/w;->toString()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {p0, v2}, Ljc/y;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v2}, Llc/x;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -842,12 +842,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

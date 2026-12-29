@@ -62,7 +62,7 @@
 
     iput-object p1, p0, Lorg/apache/poi/hmef/attribute/TNEFDateAttribute;->data:Ljava/util/Date;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     array-length p2, p1
@@ -145,7 +145,6 @@
 
     iput-object p1, p0, Lorg/apache/poi/hmef/attribute/TNEFDateAttribute;->data:Ljava/util/Date;
 
-    :goto_0
     return-void
 
     :cond_1
@@ -161,7 +160,7 @@
 
     const-string p3, " bytes"
 
-    invoke-static {p2, p3, p1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p2, p3, p1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

@@ -7,7 +7,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceAdapter<",
-        "LO1/F;",
+        "LQ1/F;",
         ">;"
     }
 .end annotation

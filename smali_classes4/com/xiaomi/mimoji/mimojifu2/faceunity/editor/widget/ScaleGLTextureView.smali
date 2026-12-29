@@ -62,17 +62,13 @@
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 2
+    .locals 1
 
     const-string v0, "context"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v0, 0x0
-
-    const-string v1, "context"
-
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0, p1, p2, v0}, Lcom/faceunity/core/weight/GLTextureView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
@@ -122,7 +118,7 @@
 
     iput p0, v1, Landroid/graphics/PointF;->y:F
 
-    goto/16 :goto_0
+    return v2
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
@@ -175,7 +171,7 @@
 
     invoke-static {p0, p1}, Ljava/lang/Math;->sqrt(D)D
 
-    goto/16 :goto_0
+    return v2
 
     :cond_1
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
@@ -226,23 +222,23 @@
 
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
-    check-cast p1, Lte/c;
+    check-cast p1, Lve/d;
 
-    iget-object p0, p1, Lte/c;->a:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;
+    iget-object p0, p1, Lve/d;->a:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lqe/l;
+    iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit;->a:Lse/n;
 
-    iget-object p1, p0, Lqe/l;->c:LSd/a;
+    iget-object p1, p0, Lse/n;->c:LUd/a;
 
     const/4 v0, 0x0
 
     if-eqz p1, :cond_4
 
-    iget-object p0, p0, Lqe/l;->n:Lcom/faceunity/core/avatar/model/Scene;
+    iget-object p0, p0, Lse/n;->n:Lcom/faceunity/core/avatar/model/Scene;
 
     if-eqz p0, :cond_3
 
-    invoke-static {p0}, LSd/a;->b(Lcom/faceunity/core/avatar/model/Scene;)Lcom/faceunity/core/avatar/model/Avatar;
+    invoke-static {p0}, LUd/a;->b(Lcom/faceunity/core/avatar/model/Scene;)Lcom/faceunity/core/avatar/model/Avatar;
 
     move-result-object p0
 
@@ -261,7 +257,7 @@
 
     invoke-static {p0, v4, v6, v3, v0}, Lcom/faceunity/core/avatar/avatar/TransForm;->setRotDelta$default(Lcom/faceunity/core/avatar/avatar/TransForm;FZILjava/lang/Object;)V
 
-    goto :goto_0
+    return v2
 
     :cond_3
     const-string p0, "mPreviewScene"

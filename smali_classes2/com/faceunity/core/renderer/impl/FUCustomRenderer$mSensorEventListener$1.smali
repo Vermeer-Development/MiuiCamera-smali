@@ -27,7 +27,7 @@
         "sensor",
         "",
         "accuracy",
-        "Lkf/A;",
+        "Lnf/x;",
         "onAccuracyChanged",
         "(Landroid/hardware/Sensor;I)V",
         "Landroid/hardware/SensorEvent;",

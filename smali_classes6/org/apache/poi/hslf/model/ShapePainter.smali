@@ -225,11 +225,11 @@
 
     sget-object v4, Lorg/apache/poi/hslf/model/ShapePainter;->logger:Lorg/apache/poi/util/POILogger;
 
-    const-string/jumbo v6, "unsupported dashing: "
+    const-string v6, "unsupported dashing: "
 
     const/4 v7, 0x5
 
-    invoke-static {v6, p0, v4, v7}, LB3/d;->e(Ljava/lang/String;ILorg/apache/poi/util/POILogger;I)V
+    invoke-static {v6, p0, v4, v7}, LA2/l;->p(Ljava/lang/String;ILorg/apache/poi/util/POILogger;I)V
 
     new-array p0, v3, [F
 
@@ -274,7 +274,7 @@
     goto :goto_0
 
     :goto_1
-    new-instance p0, Ljava/awt/BasicStroke;
+    new-instance v4, Ljava/awt/BasicStroke;
 
     const/high16 v8, 0x41200000    # 10.0f
 
@@ -284,11 +284,9 @@
 
     const/4 v7, 0x0
 
-    move-object v4, p0
-
     invoke-direct/range {v4 .. v10}, Ljava/awt/BasicStroke;-><init>(FIIF[FF)V
 
-    invoke-virtual {p1, p0}, Ljava/awt/Graphics2D;->setStroke(Ljava/awt/Stroke;)V
+    invoke-virtual {p1, v4}, Ljava/awt/Graphics2D;->setStroke(Ljava/awt/Stroke;)V
 
     invoke-virtual {p1, v1}, Ljava/awt/Graphics2D;->draw(Ljava/awt/Shape;)V
 

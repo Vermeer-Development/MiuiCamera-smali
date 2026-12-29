@@ -33,7 +33,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/parser/CLParsingException;->mLineNumber:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string/jumbo p1, "unknown"
@@ -44,7 +44,6 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/parser/CLParsingException;->mLineNumber:I
 
-    :goto_0
     return-void
 .end method
 
@@ -77,7 +76,7 @@
 
     const-string v1, ")"
 
-    invoke-static {v0, v1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

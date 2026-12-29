@@ -37,7 +37,7 @@
         "(Landroidx/room/DatabaseConfiguration;Landroidx/room/RoomOpenHelper$Delegate;Ljava/lang/String;)V",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "db",
-        "Lkf/A;",
+        "Lnf/x;",
         "checkIdentity",
         "(Landroidx/sqlite/db/SupportSQLiteDatabase;)V",
         "updateIdentity",
@@ -169,7 +169,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_3
 
     new-instance v0, Landroidx/sqlite/db/SimpleSQLiteQuery;
 
@@ -209,13 +209,13 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_0
     move-object v0, v2
 
     :goto_0
-    invoke-static {p1, v2}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p1, v2}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     iget-object p1, p0, Landroidx/room/RoomOpenHelper;->identityHash:Ljava/lang/String;
 
@@ -223,7 +223,7 @@
 
     move-result p1
 
-    if-nez p1, :cond_3
+    if-nez p1, :cond_2
 
     iget-object p1, p0, Landroidx/room/RoomOpenHelper;->legacyHash:Ljava/lang/String;
 
@@ -233,7 +233,7 @@
 
     if-eqz p1, :cond_1
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_1
     new-instance p1, Ljava/lang/IllegalStateException;
@@ -248,7 +248,7 @@
 
     const-string v2, ", found: "
 
-    invoke-static {v1, p0, v2, v0}, Landroidx/appcompat/app/h;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v2, v0}, LIg/v0;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -256,7 +256,11 @@
 
     throw p1
 
+    :cond_2
     :goto_1
+    return-void
+
+    :goto_2
     :try_start_1
     throw p0
     :try_end_1
@@ -265,11 +269,11 @@
     :catchall_1
     move-exception v0
 
-    invoke-static {p1, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p1, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
 
-    :cond_2
+    :cond_3
     iget-object v0, p0, Landroidx/room/RoomOpenHelper;->delegate:Landroidx/room/RoomOpenHelper$Delegate;
 
     invoke-virtual {v0, p1}, Landroidx/room/RoomOpenHelper$Delegate;->onValidateSchema(Landroidx/sqlite/db/SupportSQLiteDatabase;)Landroidx/room/RoomOpenHelper$ValidationResult;
@@ -286,8 +290,6 @@
 
     invoke-direct {p0, p1}, Landroidx/room/RoomOpenHelper;->updateIdentity(Landroidx/sqlite/db/SupportSQLiteDatabase;)V
 
-    :cond_3
-    :goto_2
     return-void
 
     :cond_4
@@ -512,7 +514,7 @@
 
     invoke-direct {p0, p1}, Landroidx/room/RoomOpenHelper;->updateIdentity(Landroidx/sqlite/db/SupportSQLiteDatabase;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -554,7 +556,6 @@
 
     invoke-virtual {p0, p1}, Landroidx/room/RoomOpenHelper$Delegate;->createAllTables(Landroidx/sqlite/db/SupportSQLiteDatabase;)V
 
-    :goto_1
     return-void
 
     :cond_3
@@ -566,7 +567,7 @@
 
     const-string v1, " was required but not found. Please provide the necessary Migration path via RoomDatabase.Builder.addMigration(Migration ...) or allow for destructive migrations via one of the RoomDatabase.Builder.fallbackToDestructiveMigration* methods."
 
-    invoke-static {p2, p3, p1, v0, v1}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p1, v0, v1}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

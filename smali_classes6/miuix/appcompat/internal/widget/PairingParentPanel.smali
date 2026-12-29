@@ -55,7 +55,7 @@
 
     move-result-object p2
 
-    sget v0, LCh/a$f;->miuix_appcompat_pairing_dialog_icon_position_margin_top:I
+    sget v0, LGh/a$f;->miuix_appcompat_pairing_dialog_icon_position_margin_top:I
 
     invoke-virtual {p2, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -67,7 +67,7 @@
 
     move-result-object p1
 
-    sget p2, LCh/a$f;->miuix_appcompat_pairing_dialog_icon_position_margin_horizontal:I
+    sget p2, LGh/a$f;->miuix_appcompat_pairing_dialog_icon_position_margin_horizontal:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -113,7 +113,7 @@
 
     invoke-static {p1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    const-string/jumbo p1, "true"
+    const-string p1, "true"
 
     invoke-static {p1, p2}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
@@ -180,7 +180,7 @@
     :cond_2
     if-eqz v1, :cond_7
 
-    sget v0, LCh/a$h;->pairingCheckboxContainer:I
+    sget v0, LGh/a$h;->pairingCheckboxContainer:I
 
     invoke-virtual {v1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -212,7 +212,7 @@
 
     move-result v3
 
-    sget v4, LCh/a$h;->buttonPanel:I
+    sget v4, LGh/a$h;->buttonPanel:I
 
     invoke-virtual {v1, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -244,7 +244,7 @@
     move v4, v2
 
     :goto_3
-    sget v6, LCh/a$h;->pairingDialogFeedback:I
+    sget v6, LGh/a$h;->pairingDialogFeedback:I
 
     invoke-virtual {v1, v6}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -350,7 +350,7 @@
 
     invoke-super {p0}, Landroid/view/View;->onFinishInflate()V
 
-    sget v0, LCh/a$h;->pairingClosable:I
+    sget v0, LGh/a$h;->pairingClosable:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -360,7 +360,7 @@
 
     iput-object v0, p0, Lmiuix/appcompat/internal/widget/PairingParentPanel;->a:Landroidx/appcompat/widget/AppCompatImageView;
 
-    sget v0, LCh/a$h;->pairingScrollView:I
+    sget v0, LGh/a$h;->pairingScrollView:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -382,7 +382,7 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_2
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getLayoutDirection()I
@@ -443,7 +443,6 @@
 
     invoke-virtual {p3, p2, p1, p4, p0}, Landroid/view/View;->layout(IIII)V
 
-    :goto_2
     return-void
 .end method
 
@@ -555,7 +554,7 @@
 
     const-string v3, ", paddingBottom = "
 
-    invoke-static {p1, p2, v1, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v1, v2, v3}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 

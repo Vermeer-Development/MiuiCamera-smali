@@ -1,17 +1,36 @@
-.class public final Lbj/a;
+.class public final synthetic Lbj/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Lmiuix/animation/physics/DynamicAnimation$OnAnimationUpdateListener;
+
 
 # instance fields
-.field public a:I
+.field public final synthetic a:Lbj/b;
 
-.field public b:F
 
-.field public c:F
+# direct methods
+.method public synthetic constructor <init>(Lbj/b;)V
+    .locals 0
 
-.field public d:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.field public e:I
+    iput-object p1, p0, Lbj/a;->a:Lbj/b;
 
-.field public f:Lmiuix/springback/view/SpringBackLayout;
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onAnimationUpdate(Lmiuix/animation/physics/DynamicAnimation;FF)V
+    .locals 0
+
+    iget-object p0, p0, Lbj/a;->a:Lbj/b;
+
+    iget-object p0, p0, Lbj/b;->y:Landroid/widget/CompoundButton;
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    return-void
+.end method

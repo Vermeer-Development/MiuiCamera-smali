@@ -44,7 +44,7 @@
         "(ILokio/BufferedSource;IZ)Z",
         "Lokhttp3/internal/http2/ErrorCode;",
         "errorCode",
-        "Lkf/A;",
+        "Lnf/x;",
         "onReset",
         "(ILokhttp3/internal/http2/ErrorCode;)V",
         "okhttp"
@@ -78,7 +78,7 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "source"
+    const-string p0, "source"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -172,14 +172,14 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {v1, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
     :goto_0
     const-string v0, "Firebase options used while communicating with Firebase server APIs: "
 
-    invoke-static {v0, p1, v1, p2, p0}, LFa/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, v1, p2, p0}, LC3/A2;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -216,7 +216,7 @@
 
     invoke-virtual {v0, p0, p1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    const-string/jumbo p0, "sdkVersion"
+    const-string p0, "sdkVersion"
 
     const-string p1, "a:19.0.0"
 
@@ -244,7 +244,7 @@
 
     invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
 
-    const-string/jumbo v1, "sdkVersion"
+    const-string v1, "sdkVersion"
 
     const-string v2, "a:19.0.0"
 
@@ -433,12 +433,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -684,13 +683,12 @@
 
     move-result-wide v0
 
-    goto :goto_1
+    return-wide v0
 
     :cond_1
     :goto_0
     const-wide/16 v0, 0x0
 
-    :goto_1
     return-wide v0
 .end method
 
@@ -1247,7 +1245,7 @@
 
     const-string v2, "/installations"
 
-    invoke-static {v0, p3, v2}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p3, v2}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1447,7 +1445,7 @@
 
     const-string v1, "/installations/"
 
-    invoke-static {v0, p3, v1, p2}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p3, v1, p2}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -1632,7 +1630,7 @@
 
     const-string v3, "/authTokens:generate"
 
-    invoke-static {v0, p3, v2, p2, v3}, LFa/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p3, v2, p2, v3}, LC3/A2;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 

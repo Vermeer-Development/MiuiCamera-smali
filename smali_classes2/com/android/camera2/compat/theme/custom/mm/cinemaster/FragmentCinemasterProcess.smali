@@ -3,8 +3,8 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/u;
-.implements Lcom/android/camera/fragment/N;
+.implements LX3/u;
+.implements Lcom/android/camera/fragment/I;
 
 
 # static fields
@@ -38,9 +38,9 @@
     .end annotation
 .end field
 
-.field private final mNetworkStateCallback:LDb/j;
+.field private final mNetworkStateCallback:LFb/j;
 
-.field private mNetworkStateManager:LDb/g;
+.field private mNetworkStateManager:LFb/f;
 
 .field private final mRejectedRemoteDeviceSet:Ljava/util/Set;
     .annotation system Ldalvik/annotation/Signature;
@@ -57,7 +57,7 @@
         value = {
             "Ljava/util/Map<",
             "Ljava/lang/String;",
-            "LI0/c;",
+            "LK0/c;",
             ">;"
         }
     .end annotation
@@ -74,7 +74,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -118,20 +118,12 @@
 
     invoke-direct {v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess$1;-><init>(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)V
 
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateCallback:LDb/j;
+    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateCallback:LFb/j;
 
     return-void
 .end method
 
-.method public static synthetic Ce(LV3/M0;)V
-    .locals 0
-
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hideClient$9(LV3/M0;)V
-
-    return-void
-.end method
-
-.method public static synthetic Cf(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;Landroid/view/View;)V
+.method public static synthetic Df(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;Landroid/view/View;)V
     .locals 0
 
     invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$initView$1(Landroid/view/View;)V
@@ -139,23 +131,23 @@
     return-void
 .end method
 
-.method public static synthetic Df(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LI0/c;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
+.method public static synthetic Ef(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LK0/c;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$handleEndpointLost$22(LI0/c;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$handleEndpointLost$22(LK0/c;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
 
     return-void
 .end method
 
-.method public static synthetic Fe(LV3/B;)V
+.method public static synthetic Ge(LX3/M0;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showExitDialog$24(LV3/B;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hideClient$9(LX3/M0;)V
 
     return-void
 .end method
 
-.method public static synthetic Ff(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;Z)V
+.method public static synthetic Gf(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;Z)V
     .locals 0
 
     invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showExitDialog$25(Z)V
@@ -163,18 +155,18 @@
     return-void
 .end method
 
-.method public static synthetic Kf(Landroid/content/DialogInterface;I)V
+.method public static synthetic Je(LX3/B;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showVideoCastDialog$3(Landroid/content/DialogInterface;I)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showExitDialog$24(LX3/B;)V
 
     return-void
 .end method
 
-.method public static synthetic Ki(LV3/d0;)V
+.method public static synthetic Lf(Landroid/content/DialogInterface;I)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showClient$6(LV3/d0;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showVideoCastDialog$3(Landroid/content/DialogInterface;I)V
 
     return-void
 .end method
@@ -187,10 +179,10 @@
     return-void
 .end method
 
-.method public static synthetic Mi(Lcom/android/camera/module/M;)V
+.method public static synthetic Li(LX3/d0;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hideClient$11(Lcom/android/camera/module/M;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showClient$6(LX3/d0;)V
 
     return-void
 .end method
@@ -203,23 +195,39 @@
     return-void
 .end method
 
-.method public static synthetic Ni(LV3/d0;)V
+.method public static synthetic Ni(Lcom/android/camera/module/H;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hideClient$10(LV3/d0;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hideClient$11(Lcom/android/camera/module/H;)V
 
     return-void
 .end method
 
-.method public static synthetic Oi(LV3/o0;)V
+.method public static synthetic Oi(LX3/d0;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$startConnectManager$18(LV3/o0;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hideClient$10(LX3/d0;)V
 
     return-void
 .end method
 
-.method public static synthetic Pd(Landroidx/fragment/app/FragmentActivity;)Lcom/android/camera/ActivityBase;
+.method public static synthetic Pi(LX3/o0;)V
+    .locals 0
+
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$startConnectManager$18(LX3/o0;)V
+
+    return-void
+.end method
+
+.method public static synthetic Qi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$onRemoteCameraStateChanged$17(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
+
+    return-void
+.end method
+
+.method public static synthetic Rd(Landroidx/fragment/app/FragmentActivity;)Lcom/android/camera/ActivityBase;
     .locals 0
 
     invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$getStreamingController$28(Landroidx/fragment/app/FragmentActivity;)Lcom/android/camera/ActivityBase;
@@ -229,15 +237,7 @@
     return-object p0
 .end method
 
-.method public static synthetic Pi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
-    .locals 0
-
-    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$onRemoteCameraStateChanged$17(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
-
-    return-void
-.end method
-
-.method public static synthetic Qi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;Ljava/lang/String;)V
+.method public static synthetic Ri(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;Ljava/lang/String;)V
     .locals 0
 
     invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showRotateToast$23(Ljava/lang/String;)V
@@ -245,15 +245,23 @@
     return-void
 .end method
 
-.method public static synthetic Ri(LV3/f1;)V
+.method public static synthetic Si(LX3/f1;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$onResume$0(LV3/f1;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$onResume$0(LX3/f1;)V
 
     return-void
 .end method
 
-.method public static synthetic Si(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;IZZZ)V
+.method public static synthetic Th(Lcom/android/camera/module/H;)V
+    .locals 0
+
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showClient$5(Lcom/android/camera/module/H;)V
+
+    return-void
+.end method
+
+.method public static synthetic Ti(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;IZZZ)V
     .locals 0
 
     invoke-direct {p0, p1, p2, p3, p4}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$initListener$2(IZZZ)V
@@ -261,23 +269,15 @@
     return-void
 .end method
 
-.method public static synthetic Ti(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LI0/c;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
+.method public static synthetic Ui(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LK0/c;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$handleEndpointFound$20(LI0/c;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$handleEndpointFound$20(LK0/c;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
 
     return-void
 .end method
 
-.method public static synthetic Ug(LV3/d0;)V
-    .locals 0
-
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showPopupBottom$12(LV3/d0;)V
-
-    return-void
-.end method
-
-.method public static bridge synthetic Ui(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
+.method public static bridge synthetic Vi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
@@ -285,23 +285,15 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic Vi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)LDb/g;
+.method public static bridge synthetic Wi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)LFb/f;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
     return-object p0
 .end method
 
-.method public static synthetic Wc(LV3/h1;)V
-    .locals 0
-
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showClient$4(LV3/h1;)V
-
-    return-void
-.end method
-
-.method public static bridge synthetic Wi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)Ljava/util/Map;
+.method public static bridge synthetic Xi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)Ljava/util/Map;
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mRemoteDeviceCache:Ljava/util/Map;
@@ -309,28 +301,20 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic Xi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)LA/W3;
+.method public static bridge synthetic Yi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)LC/w3;
     .locals 0
 
-    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getStreamingController()LA/W3;
+    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getStreamingController()LC/w3;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static bridge synthetic Yi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LI0/c;)V
+.method public static bridge synthetic Zi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LK0/c;)V
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->handleEndpointFound(LI0/c;)V
-
-    return-void
-.end method
-
-.method public static bridge synthetic Zi(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LI0/c;)V
-    .locals 0
-
-    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->handleEndpointLost(LI0/c;)V
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->handleEndpointFound(LK0/c;)V
 
     return-void
 .end method
@@ -367,10 +351,10 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic aj(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)V
+.method public static bridge synthetic aj(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LK0/c;)V
     .locals 0
 
-    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->showBindSuccessToast()V
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->handleEndpointLost(LK0/c;)V
 
     return-void
 .end method
@@ -378,7 +362,7 @@
 .method public static bridge synthetic bj(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)V
     .locals 0
 
-    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->showErrorToast()V
+    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->showBindSuccessToast()V
 
     return-void
 .end method
@@ -386,12 +370,20 @@
 .method public static bridge synthetic cj(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)V
     .locals 0
 
+    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->showErrorToast()V
+
+    return-void
+.end method
+
+.method public static bridge synthetic dj(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)V
+    .locals 0
+
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->stopConnectManager()V
 
     return-void
 .end method
 
-.method public static bridge synthetic dj()Z
+.method public static bridge synthetic ej()Z
     .locals 1
 
     sget-boolean v0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->IGNORE_ENDPOINT_LOST_EVENT:Z
@@ -399,14 +391,12 @@
     return v0
 .end method
 
-.method public static synthetic fe(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LI0/c;)Z
+.method public static synthetic fh(LX3/d0;)V
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$handleEndpointLost$21(LI0/c;)Z
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showPopupBottom$12(LX3/d0;)V
 
-    move-result p0
-
-    return p0
+    return-void
 .end method
 
 .method private getModule()Ljava/util/Optional;
@@ -415,7 +405,7 @@
         value = {
             "()",
             "Ljava/util/Optional<",
-            "Lcom/android/camera/module/M;",
+            "Lcom/android/camera/module/H;",
             ">;"
         }
     .end annotation
@@ -430,11 +420,11 @@
 
     move-result-object p0
 
-    new-instance v0, LA3/x1;
+    new-instance v0, LC/f;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x5
 
-    invoke-direct {v0, v1}, LA3/x1;-><init>(I)V
+    invoke-direct {v0, v1}, LC/f;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -443,7 +433,7 @@
     return-object p0
 .end method
 
-.method private getStreamingController()LA/W3;
+.method private getStreamingController()LC/w3;
     .locals 2
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -456,21 +446,21 @@
 
     move-result-object p0
 
-    new-instance v0, LA/n0;
+    new-instance v0, LC3/u0;
 
-    const/16 v1, 0x11
+    const/16 v1, 0xb
 
-    invoke-direct {v0, v1}, LA/n0;-><init>(I)V
+    invoke-direct {v0, v1}, LC3/u0;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/t;
+    new-instance v0, LC3/C1;
 
-    const/16 v1, 0x13
+    const/16 v1, 0xd
 
-    invoke-direct {v0, v1}, LA/t;-><init>(I)V
+    invoke-direct {v0, v1}, LC3/C1;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -482,24 +472,14 @@
 
     move-result-object p0
 
-    check-cast p0, LA/W3;
+    check-cast p0, LC/w3;
 
     return-object p0
 .end method
 
-.method public static synthetic gh(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LI0/c;)Z
-    .locals 0
-
-    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$onRemoteCameraStateChanged$16(LI0/c;)Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method private handleEndpointFound(LI0/c;)V
+.method private handleEndpointFound(LK0/c;)V
     .locals 3
-    .param p1    # LI0/c;
+    .param p1    # LK0/c;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
@@ -508,20 +488,20 @@
 
     move-result-object v0
 
-    new-instance v1, LW9/f;
+    new-instance v1, Lcom/android/camera/module/M;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x1
 
-    invoke-direct {v1, v2, p0, p1}, LW9/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, Lcom/android/camera/module/M;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 .end method
 
-.method private handleEndpointLost(LI0/c;)V
+.method private handleEndpointLost(LK0/c;)V
     .locals 3
-    .param p1    # LI0/c;
+    .param p1    # LK0/c;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
@@ -530,19 +510,19 @@
 
     move-result-object v0
 
-    new-instance v1, LS0/f;
+    new-instance v1, LN0/F;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x4
 
-    invoke-direct {v1, v2, p0, p1}, LS0/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LN0/F;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, LDb/g;->p()V
+    invoke-virtual {p0}, LFb/f;->p()V
 
     :cond_0
     return-void
@@ -555,29 +535,36 @@
 
     if-ne p1, v0, :cond_1
 
-    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getStreamingController()LA/W3;
+    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getStreamingController()LC/w3;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1, v0}, LA/W3;->Q(Z)V
+    invoke-virtual {p1, v0}, LC/w3;->P(Z)V
 
     invoke-direct {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->startConnectManager(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->showErrorToast()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 p1, 0x0
 
     invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->startConnectManager(Z)V
 
-    :goto_0
+    return-void
+.end method
+
+.method public static synthetic id(LX3/h1;)V
+    .locals 0
+
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showClient$4(LX3/h1;)V
+
     return-void
 .end method
 
@@ -586,27 +573,37 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
 
-    new-instance v1, LCa/a;
+    new-instance v1, LAc/n;
 
-    invoke-direct {v1, p0}, LCa/a;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v1, p0}, LAc/n;-><init>(Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->setClickEventListener(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView$ClickEventListener;)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$changeCaptureViewViewAccessibility$29(ZLV3/o0;)V
+.method public static synthetic je(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LK0/c;)Z
     .locals 0
 
-    invoke-interface {p1, p0}, LV3/c;->changeViewAccessibility(Z)V
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$handleEndpointLost$21(LK0/c;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private static synthetic lambda$changeCaptureViewViewAccessibility$29(ZLX3/o0;)V
+    .locals 0
+
+    invoke-interface {p1, p0}, LX3/c;->changeViewAccessibility(Z)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$changeCaptureViewViewAccessibility$30(ZLV3/u0;)V
+.method private static synthetic lambda$changeCaptureViewViewAccessibility$30(ZLX3/u0;)V
     .locals 0
 
-    invoke-interface {p1, p0}, LV3/c;->changeViewAccessibility(Z)V
+    invoke-interface {p1, p0}, LX3/c;->changeViewAccessibility(Z)V
 
     return-void
 .end method
@@ -619,12 +616,12 @@
     return-object p0
 .end method
 
-.method private synthetic lambda$handleEndpointFound$19(LI0/c;)Z
+.method private synthetic lambda$handleEndpointFound$19(LK0/c;)Z
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mRejectedRemoteDeviceSet:Ljava/util/Set;
 
-    iget-object p1, p1, LI0/c;->e:Ljava/lang/String;
+    iget-object p1, p1, LK0/c;->e:Ljava/lang/String;
 
     invoke-interface {p0, p1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
 
@@ -633,10 +630,10 @@
     return p0
 .end method
 
-.method private synthetic lambda$handleEndpointFound$20(LI0/c;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
+.method private synthetic lambda$handleEndpointFound$20(LK0/c;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
     .locals 1
 
-    invoke-interface {p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;->handleEndpointFound(LI0/c;)V
+    invoke-interface {p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;->handleEndpointFound(LK0/c;)V
 
     invoke-interface {p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;->getCameraDeviceList()Ljava/util/Set;
 
@@ -656,64 +653,11 @@
 
     if-nez p2, :cond_0
 
-    new-instance p2, LC3/u0;
-
-    const/4 v0, 0x2
-
-    invoke-direct {p2, p0, v0}, LC3/u0;-><init>(Ljava/lang/Object;I)V
-
-    invoke-interface {p1, p2}, Ljava/util/Collection;->removeIf(Ljava/util/function/Predicate;)Z
-
-    :cond_0
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
-
-    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->refreshCameraDeviceList(Ljava/util/Set;)V
-
-    return-void
-.end method
-
-.method private synthetic lambda$handleEndpointLost$21(LI0/c;)Z
-    .locals 0
-
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mRejectedRemoteDeviceSet:Ljava/util/Set;
-
-    iget-object p1, p1, LI0/c;->e:Ljava/lang/String;
-
-    invoke-interface {p0, p1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method private synthetic lambda$handleEndpointLost$22(LI0/c;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
-    .locals 1
-
-    invoke-interface {p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;->handleEndpointLost(LI0/c;)V
-
-    invoke-interface {p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;->getCameraDeviceList()Ljava/util/Set;
-
-    move-result-object p1
-
-    invoke-interface {p1}, Ljava/util/Set;->isEmpty()Z
-
-    move-result p2
-
-    if-nez p2, :cond_0
-
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mRejectedRemoteDeviceSet:Ljava/util/Set;
-
-    invoke-interface {p2}, Ljava/util/Set;->isEmpty()Z
-
-    move-result p2
-
-    if-nez p2, :cond_0
-
-    new-instance p2, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/j;
+    new-instance p2, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/k;
 
     const/4 v0, 0x0
 
-    invoke-direct {p2, p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/j;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {p1, p2}, Ljava/util/Collection;->removeIf(Ljava/util/function/Predicate;)Z
 
@@ -725,14 +669,67 @@
     return-void
 .end method
 
-.method private static synthetic lambda$hideClient$10(LV3/d0;)V
+.method private synthetic lambda$handleEndpointLost$21(LK0/c;)Z
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mRejectedRemoteDeviceSet:Ljava/util/Set;
+
+    iget-object p1, p1, LK0/c;->e:Ljava/lang/String;
+
+    invoke-interface {p0, p1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private synthetic lambda$handleEndpointLost$22(LK0/c;Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
+    .locals 1
+
+    invoke-interface {p2, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;->handleEndpointLost(LK0/c;)V
+
+    invoke-interface {p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;->getCameraDeviceList()Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ljava/util/Set;->isEmpty()Z
+
+    move-result p2
+
+    if-nez p2, :cond_0
+
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mRejectedRemoteDeviceSet:Ljava/util/Set;
+
+    invoke-interface {p2}, Ljava/util/Set;->isEmpty()Z
+
+    move-result p2
+
+    if-nez p2, :cond_0
+
+    new-instance p2, LI1/g;
+
+    const/4 v0, 0x3
+
+    invoke-direct {p2, p0, v0}, LI1/g;-><init>(Ljava/lang/Object;I)V
+
+    invoke-interface {p1, p2}, Ljava/util/Collection;->removeIf(Ljava/util/function/Predicate;)Z
+
+    :cond_0
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
+
+    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->refreshCameraDeviceList(Ljava/util/Set;)V
+
+    return-void
+.end method
+
+.method private static synthetic lambda$hideClient$10(LX3/d0;)V
     .locals 3
 
     const/4 v0, -0x8
 
     const/4 v1, 0x7
 
-    invoke-interface {p0, v1, v0}, LV3/d0;->q6(II)Z
+    invoke-interface {p0, v1, v0}, LX3/d0;->r6(II)Z
 
     move-result v0
 
@@ -742,13 +739,13 @@
 
     const/16 v2, 0x14
 
-    invoke-interface {p0, v1, v0, v2}, LV3/d0;->Na(III)V
+    invoke-interface {p0, v1, v0, v2}, LX3/d0;->La(III)V
 
     :cond_0
     return-void
 .end method
 
-.method private static synthetic lambda$hideClient$11(Lcom/android/camera/module/M;)V
+.method private static synthetic lambda$hideClient$11(Lcom/android/camera/module/H;)V
     .locals 1
 
     instance-of v0, p0, Lcom/android/camera/module/VideoModule;
@@ -775,7 +772,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$hideClient$8(LV3/h1;)V
+.method private static synthetic lambda$hideClient$8(LX3/h1;)V
     .locals 2
 
     const/4 v0, 0x0
@@ -784,17 +781,17 @@
 
     const/4 v1, 0x1
 
-    invoke-interface {p0, v1, v0}, LV3/h1;->showTopBar(Z[I)V
+    invoke-interface {p0, v1, v0}, LX3/h1;->showTopBar(Z[I)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$hideClient$9(LV3/M0;)V
+.method private static synthetic lambda$hideClient$9(LX3/M0;)V
     .locals 1
 
     const/4 v0, 0x1
 
-    invoke-interface {p0, v0}, LV3/M0;->hc(I)V
+    invoke-interface {p0, v0}, LX3/M0;->kc(I)V
 
     return-void
 .end method
@@ -809,36 +806,36 @@
     return-void
 .end method
 
-.method private static lambda$hidePopupBottom$13(LV3/d0;)V
+.method private static lambda$hidePopupBottom$13(LX3/d0;)V
     .locals 3
 
-    new-instance v0, Lo3/r;
+    new-instance v0, Lq3/t;
 
-    invoke-direct {v0}, Lo3/r;-><init>()V
+    invoke-direct {v0}, Lq3/t;-><init>()V
 
     const/4 v1, -0x1
 
     const/16 v2, 0x18
 
-    invoke-virtual {v0, v1, v1, v2}, Lo3/r;->b(III)Lo3/q;
+    invoke-virtual {v0, v1, v1, v2}, Lq3/t;->b(III)Lq3/r;
 
-    new-instance v1, Lo3/y;
+    new-instance v1, Lq3/B;
 
-    invoke-direct {v1}, Lo3/y;-><init>()V
+    invoke-direct {v1}, Lq3/B;-><init>()V
 
-    iput-object v1, v0, Lo3/r;->c:Lo3/i;
+    iput-object v1, v0, Lq3/t;->c:Lq3/h;
 
-    invoke-interface {p0, v0}, LV3/d0;->W6(Lo3/r;)V
+    invoke-interface {p0, v0}, LX3/d0;->Qa(Lq3/t;)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$hidePopupBottom$14(LV3/B;)V
+.method private static synthetic lambda$hidePopupBottom$14(LX3/B;)V
     .locals 1
 
     const/4 v0, 0x0
 
-    invoke-interface {p0, v0}, LV3/B;->xh(Z)V
+    invoke-interface {p0, v0}, LX3/B;->yh(Z)V
 
     return-void
 .end method
@@ -852,10 +849,10 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, LK3/a;->r()Z
+    invoke-static {}, Llc/c;->r()Z
 
     move-result v0
 
@@ -872,6 +869,7 @@
     invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->showResultStatue(Z)V
 
     :cond_1
+    :goto_0
     return-void
 
     :cond_2
@@ -885,29 +883,27 @@
 
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object p3
+    sget-object p3, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     invoke-virtual {p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->refreshCameraDeviceList(Ljava/util/Set;)V
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->stopMonitorConnect()V
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_3
     invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->handleStartIDM(I)V
 
-    :goto_0
-    invoke-static {}, LV3/o;->impl()Ljava/util/Optional;
+    :goto_1
+    invoke-static {}, LX3/o;->impl()Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance p3, LA/h1;
+    new-instance p3, Lcom/android/camera/features/mode/cinematic/i;
 
-    const/16 p4, 0x1d
+    const/4 p4, 0x2
 
-    invoke-direct {p3, p4}, LA/h1;-><init>(I)V
+    invoke-direct {p3, p4}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
 
     invoke-virtual {p2, p3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -917,35 +913,35 @@
 
     const-string p3, "camera"
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_4
     const-string p3, "monitor"
 
-    :goto_1
+    :goto_2
     if-ne p1, p2, :cond_5
 
     const-string p0, "null"
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_5
     iget-boolean p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mIsRemoteControl:Z
 
-    invoke-static {p0}, LK3/a;->g(Z)Ljava/lang/String;
+    invoke-static {p0}, LH2/a;->j(Z)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_2
-    new-instance p1, LUb/h;
+    :goto_3
+    new-instance p1, LWb/h;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     const-string p2, "key_multi_link_click"
 
-    iput-object p2, p1, LUb/h;->a:Ljava/lang/String;
+    iput-object p2, p1, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p2, LUb/f;
+    new-instance p2, LWb/f;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
@@ -953,31 +949,31 @@
 
     invoke-direct {p4}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p4, p2, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object p4, p2, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance p4, Ljava/util/LinkedHashMap;
 
     invoke-direct {p4}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p4, p2, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object p4, p2, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance p4, Ljava/util/LinkedHashMap;
 
     invoke-direct {p4}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p4, p2, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object p4, p2, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p2, p1, LUb/h;->b:LUb/f;
+    iput-object p2, p1, LWb/h;->b:LWb/f;
 
-    new-instance p2, LZb/a;
+    new-instance p2, Lbc/a;
 
-    const-string/jumbo p4, "start"
+    const-string p4, "start"
 
-    invoke-direct {p2, p4, p3, p0}, LZb/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p2, p4, p3, p0}, Lbc/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p1, p2}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {p1, p2}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {p1}, LUb/h;->d()V
+    invoke-virtual {p1}, LWb/h;->d()V
 
     return-void
 .end method
@@ -990,12 +986,12 @@
     return-void
 .end method
 
-.method private synthetic lambda$onRemoteCameraStateChanged$16(LI0/c;)Z
+.method private synthetic lambda$onRemoteCameraStateChanged$16(LK0/c;)Z
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mRejectedRemoteDeviceSet:Ljava/util/Set;
 
-    iget-object p1, p1, LI0/c;->e:Ljava/lang/String;
+    iget-object p1, p1, LK0/c;->e:Ljava/lang/String;
 
     invoke-interface {p0, p1}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
 
@@ -1025,11 +1021,11 @@
 
     if-nez v0, :cond_0
 
-    new-instance v0, LL0/L;
+    new-instance v0, LYa/o;
 
-    const/4 v1, 0x3
+    const/4 v1, 0x1
 
-    invoke-direct {v0, p0, v1}, LL0/L;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LYa/o;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {p1, v0}, Ljava/util/Collection;->removeIf(Ljava/util/function/Predicate;)Z
 
@@ -1041,7 +1037,7 @@
     return-void
 .end method
 
-.method private static synthetic lambda$onResume$0(LV3/f1;)V
+.method private static synthetic lambda$onResume$0(LX3/f1;)V
     .locals 4
 
     const/4 v0, 0x0
@@ -1050,24 +1046,24 @@
 
     const/16 v3, 0x8
 
-    invoke-interface {p0, v3, v0, v1, v2}, LV3/f1;->alertAiDetectTipHint(ILjava/lang/String;J)V
+    invoke-interface {p0, v3, v0, v1, v2}, LX3/f1;->alertAiDetectTipHint(ILjava/lang/String;J)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$showClient$4(LV3/h1;)V
+.method private static synthetic lambda$showClient$4(LX3/h1;)V
     .locals 2
 
     const/4 v0, 0x0
 
     new-array v1, v0, [I
 
-    invoke-interface {p0, v0, v1}, LV3/h1;->hideTopBar(Z[I)V
+    invoke-interface {p0, v0, v1}, LX3/h1;->hideTopBar(Z[I)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$showClient$5(Lcom/android/camera/module/M;)V
+.method private static synthetic lambda$showClient$5(Lcom/android/camera/module/H;)V
     .locals 1
 
     instance-of v0, p0, Lcom/android/camera/module/VideoModule;
@@ -1084,14 +1080,14 @@
     return-void
 .end method
 
-.method private static synthetic lambda$showClient$6(LV3/d0;)V
+.method private static synthetic lambda$showClient$6(LX3/d0;)V
     .locals 3
 
     const/4 v0, -0x8
 
     const/4 v1, 0x7
 
-    invoke-interface {p0, v1, v0}, LV3/d0;->q6(II)Z
+    invoke-interface {p0, v1, v0}, LX3/d0;->r6(II)Z
 
     move-result v0
 
@@ -1101,18 +1097,18 @@
 
     const/16 v2, 0x15
 
-    invoke-interface {p0, v1, v0, v2}, LV3/d0;->Na(III)V
+    invoke-interface {p0, v1, v0, v2}, LX3/d0;->La(III)V
 
     :cond_0
     return-void
 .end method
 
-.method private static synthetic lambda$showExitDialog$24(LV3/B;)V
+.method private static synthetic lambda$showExitDialog$24(LX3/B;)V
     .locals 1
 
     const/4 v0, 0x0
 
-    invoke-interface {p0, v0}, LV3/B;->xh(Z)V
+    invoke-interface {p0, v0}, LX3/B;->yh(Z)V
 
     return-void
 .end method
@@ -1122,9 +1118,7 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object v1
+    sget-object v1, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->refreshCameraDeviceList(Ljava/util/Set;)V
 
@@ -1132,15 +1126,15 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {}, LV3/A0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/A0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/s1;
+    new-instance v0, LA2/q;
 
     const/16 v1, 0x1c
 
-    invoke-direct {v0, v1}, LA/s1;-><init>(I)V
+    invoke-direct {v0, v1}, LA2/q;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1152,15 +1146,15 @@
     invoke-virtual {p0}, Lmiuix/appcompat/app/AlertDialog;->dismiss()V
 
     :cond_1
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, La2/c;
+    new-instance p1, Lcom/android/camera/features/mode/capture/o;
 
-    const/16 v0, 0x16
+    const/16 v0, 0xf
 
-    invoke-direct {p1, v0}, La2/c;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/android/camera/features/mode/capture/o;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1190,22 +1184,22 @@
     return-void
 .end method
 
-.method private static lambda$showPopupBottom$12(LV3/d0;)V
+.method private static lambda$showPopupBottom$12(LX3/d0;)V
     .locals 4
 
-    new-instance v0, Lo3/r;
+    new-instance v0, Lq3/t;
 
-    invoke-direct {v0}, Lo3/r;-><init>()V
+    invoke-direct {v0}, Lq3/t;-><init>()V
 
     const/16 v1, 0x8
 
-    invoke-interface {p0, v1}, LV3/d0;->bc(I)I
+    invoke-interface {p0, v1}, LX3/d0;->ec(I)I
 
     move-result v2
 
     const/16 v3, 0x9
 
-    invoke-interface {p0, v3}, LV3/d0;->bc(I)I
+    invoke-interface {p0, v3}, LX3/d0;->ec(I)I
 
     move-result v3
 
@@ -1213,15 +1207,15 @@
 
     const/16 v2, 0x18
 
-    invoke-virtual {v0, v1, v3, v2}, Lo3/r;->b(III)Lo3/q;
+    invoke-virtual {v0, v1, v3, v2}, Lq3/t;->b(III)Lq3/r;
 
-    new-instance v1, Lo3/y;
+    new-instance v1, Lq3/B;
 
-    invoke-direct {v1}, Lo3/y;-><init>()V
+    invoke-direct {v1}, Lq3/B;-><init>()V
 
-    iput-object v1, v0, Lo3/r;->c:Lo3/i;
+    iput-object v1, v0, Lq3/t;->c:Lq3/h;
 
-    invoke-interface {p0, v0}, LV3/d0;->W6(Lo3/r;)V
+    invoke-interface {p0, v0}, LX3/d0;->Qa(Lq3/t;)V
 
     return-void
 .end method
@@ -1251,60 +1245,36 @@
     return-void
 .end method
 
-.method private static synthetic lambda$startConnectManager$18(LV3/o0;)V
+.method private static synthetic lambda$startConnectManager$18(LX3/o0;)V
     .locals 0
 
-    invoke-interface {p0}, LV3/o0;->Ob()V
+    invoke-interface {p0}, LX3/o0;->Ob()V
 
     return-void
 .end method
 
-.method public static synthetic me(ZLV3/u0;)V
+.method public static synthetic oh(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LK0/c;)Z
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$changeCaptureViewViewAccessibility$30(ZLV3/u0;)V
-
-    return-void
-.end method
-
-.method public static synthetic nh(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
-    .locals 0
-
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hideClient$7(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
-
-    return-void
-.end method
-
-.method public static synthetic oe(LV3/B;)V
-    .locals 0
-
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hidePopupBottom$14(LV3/B;)V
-
-    return-void
-.end method
-
-.method public static synthetic re(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)V
-    .locals 0
-
-    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showExitDialog$26()V
-
-    return-void
-.end method
-
-.method public static synthetic sf(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LI0/c;)Z
-    .locals 0
-
-    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$handleEndpointFound$19(LI0/c;)Z
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$onRemoteCameraStateChanged$16(LK0/c;)Z
 
     move-result p0
 
     return p0
 .end method
 
-.method public static synthetic sh(Lcom/android/camera/module/M;)V
+.method public static synthetic qe(ZLX3/u0;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showClient$5(Lcom/android/camera/module/M;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$changeCaptureViewViewAccessibility$30(ZLX3/u0;)V
+
+    return-void
+.end method
+
+.method public static synthetic se(LX3/B;)V
+    .locals 0
+
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hidePopupBottom$14(LX3/B;)V
 
     return-void
 .end method
@@ -1316,7 +1286,7 @@
 
     if-nez v0, :cond_0
 
-    const v0, 0x7f14052b
+    const v0, 0x7f140574
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1327,7 +1297,7 @@
     goto :goto_0
 
     :cond_0
-    const v0, 0x7f14052a
+    const v0, 0x7f140573
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1364,7 +1334,7 @@
 
     if-nez v0, :cond_0
 
-    const v0, 0x7f140529
+    const v0, 0x7f140572
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1375,7 +1345,7 @@
     goto :goto_0
 
     :cond_0
-    const v0, 0x7f140528
+    const v0, 0x7f140571
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -1410,9 +1380,9 @@
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "showExitDialog: "
+    const-string v1, "showExitDialog: "
 
-    invoke-static {v1, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v1, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1504,35 +1474,35 @@
 
     move-result-object v3
 
-    const v0, 0x7f1403ff
+    const v0, 0x7f140446
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     move-result-object v5
 
-    const v0, 0x7f1403fe
+    const v0, 0x7f140445
 
     invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     move-result-object v6
 
-    new-instance v7, Lbd/c;
+    new-instance v7, LRe/c;
 
     const/4 v0, 0x1
 
-    invoke-direct {v7, p0, p1, v0}, Lbd/c;-><init>(Ljava/lang/Object;ZI)V
+    invoke-direct {v7, p0, p1, v0}, LRe/c;-><init>(Ljava/lang/Object;ZI)V
 
-    const p1, 0x7f1403fd
+    const p1, 0x7f140444
 
     invoke-virtual {p0, p1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     move-result-object v10
 
-    new-instance v11, LA3/P;
+    new-instance v11, LC/B2;
 
-    const/16 p1, 0x13
+    const/16 p1, 0xf
 
-    invoke-direct {v11, p0, p1}, LA3/P;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v11, p0, p1}, LC/B2;-><init>(Ljava/lang/Object;I)V
 
     const/4 v8, 0x0
 
@@ -1540,17 +1510,17 @@
 
     const/4 v4, 0x0
 
-    invoke-static/range {v3 .. v11}, Ljc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
+    invoke-static/range {v3 .. v11}, Llc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
 
     move-result-object p1
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mExitDialog:Lmiuix/appcompat/app/AlertDialog;
 
-    new-instance v0, Lcom/android/camera/ui/k;
+    new-instance v0, LK2/t;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x3
 
-    invoke-direct {v0, p0, v1}, Lcom/android/camera/ui/k;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LK2/t;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/app/Dialog;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
 
@@ -1578,7 +1548,7 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "showRotateToast: mDegree = "
+    const-string v2, "showRotateToast: mDegree = "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1661,27 +1631,27 @@
     invoke-virtual/range {v1 .. v6}, Lcom/android/camera/ui/i0;->b(IILjava/lang/String;J)V
 
     .line 6
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
+
+    if-eqz p1, :cond_3
+
+    .line 7
+    sget-object v0, LC/a2;->f:LC/a2;
+
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_3
 
-    .line 7
-    sget-object v1, LA/t2;->f:LA/t2;
-
-    iget-boolean v1, v1, LA/t2;->d:Z
-
-    if-eqz v1, :cond_3
-
     .line 8
-    new-instance v1, LAb/z;
+    new-instance v0, LD2/a;
 
-    const/4 v2, 0x6
+    const/4 v1, 0x4
 
-    invoke-direct {v1, v2, p0, p1}, LAb/z;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p0, v4}, LD2/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    const-wide/16 p0, 0x1f4
+    const-wide/16 v1, 0x1f4
 
-    invoke-virtual {v0, v1, p0, p1}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+    invoke-virtual {p1, v0, v1, v2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
     :cond_3
     return-void
@@ -1696,7 +1666,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mVideoCastDialog:Lmiuix/appcompat/app/AlertDialog;
@@ -1709,6 +1679,7 @@
 
     if-eqz v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -1720,29 +1691,31 @@
 
     invoke-direct {v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;-><init>(Landroid/content/Context;)V
 
-    const v1, 0x7f140527
+    const v1, 0x7f140570
 
     invoke-virtual {v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->J(I)V
 
-    sget-boolean v1, LG7/c;->m:Z
+    sget-boolean v1, LI7/d;->m:Z
 
     if-eqz v1, :cond_2
 
-    const v1, 0x7f140400
+    const v1, 0x7f140447
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_2
-    const v1, 0x7f140401
+    const v1, 0x7f140448
 
-    :goto_0
+    :goto_1
     invoke-virtual {v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->p(I)V
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/k;
+    new-instance v1, LK2/r;
 
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x2
 
-    const v2, 0x7f14059e
+    invoke-direct {v1, v2}, LK2/r;-><init>(I)V
+
+    const v2, 0x7f1405e7
 
     invoke-virtual {v0, v2, v1}, Lmiuix/appcompat/app/AlertDialog$a;->D(ILandroid/content/DialogInterface$OnClickListener;)V
 
@@ -1770,21 +1743,21 @@
 
     move-result v0
 
-    invoke-static {v0}, Lcom/android/camera/data/data/A;->n0(I)V
+    invoke-static {v0}, Lcom/android/camera/data/data/z;->n0(I)V
 
-    invoke-static {}, LV3/o0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera/module/t;
+    new-instance v1, Lcom/android/camera/features/mode/cinematic/k;
 
-    const/4 v2, 0x4
+    const/16 v2, 0x12
 
-    invoke-direct {v1, v2}, Lcom/android/camera/module/t;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/cinematic/k;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LBb/b;->a()Ljava/lang/String;
+    invoke-static {}, LDb/b;->a()Ljava/lang/String;
 
     move-result-object v0
 
@@ -1800,11 +1773,11 @@
 
     const/4 v1, 0x1
 
-    invoke-static {p1, v1, v0}, LDb/g;->o(Landroid/app/Application;IB)LDb/g;
+    invoke-static {p1, v1, v0}, LFb/f;->o(Landroid/app/Application;IB)LFb/f;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
     goto :goto_0
 
@@ -1817,28 +1790,28 @@
 
     int-to-byte v1, v0
 
-    invoke-static {p1, v0, v1}, LDb/g;->o(Landroid/app/Application;IB)LDb/g;
+    invoke-static {p1, v0, v1}, LFb/f;->o(Landroid/app/Application;IB)LFb/f;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
     :goto_0
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateCallback:LDb/j;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateCallback:LFb/j;
 
-    invoke-virtual {p1, v0}, LDb/g;->n(LDb/j;)V
+    invoke-virtual {p1, v0}, LFb/f;->n(LFb/j;)V
 
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
-    invoke-virtual {p1}, LDb/g;->i()V
+    invoke-virtual {p1}, LFb/f;->i()V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
     const p1, 0xbabe
 
-    invoke-virtual {p0, p1}, Lic/e;->e(I)V
+    invoke-virtual {p0, p1}, Lkc/e;->e(I)V
 
     return-void
 .end method
@@ -1846,7 +1819,7 @@
 .method private stopConnectManager()V
     .locals 4
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
@@ -1854,7 +1827,7 @@
 
     const/4 v2, 0x0
 
-    invoke-virtual {v0, v1, v2}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    invoke-virtual {v0, v1, v2}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mRemoteDeviceCache:Ljava/util/Map;
 
@@ -1864,31 +1837,31 @@
 
     invoke-interface {v0}, Ljava/util/Set;->clear()V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
     if-eqz v0, :cond_0
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "stopIDMManager"
+    const-string v1, "stopIDMManager"
 
     new-array v3, v2, [Ljava/lang/Object;
 
     invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateCallback:LDb/j;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateCallback:LFb/j;
 
-    invoke-virtual {v0, v1}, LDb/g;->q(LDb/j;)V
+    invoke-virtual {v0, v1}, LFb/f;->q(LFb/j;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
-    invoke-virtual {v0}, LDb/g;->u()V
+    invoke-virtual {v0}, LFb/f;->u()V
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
     :cond_0
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCheckType:I
@@ -1913,13 +1886,13 @@
 
     move-result-object p0
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->X1()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->X1()Z
 
     move-result v1
 
@@ -1933,7 +1906,7 @@
 
     invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {p0, v0}, LJ9/j;->b(Landroid/app/Application;I)V
+    invoke-static {p0, v0}, LK9/j;->b(Landroid/app/Application;I)V
 
     :cond_2
     return-void
@@ -1950,7 +1923,7 @@
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v2, "stopMonitorConnect: role = monitor"
+    const-string v2, "stopMonitorConnect: role = monitor"
 
     new-array v1, v1, [Ljava/lang/Object;
 
@@ -1968,20 +1941,22 @@
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/module/K;
+    new-instance v0, LX3/l1;
 
-    const/16 v1, 0x8
+    const/16 v1, 0x13
 
-    invoke-direct {v0, v1}, Lcom/android/camera/module/K;-><init>(I)V
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, LX3/l1;-><init>(IB)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v2, "stopMonitorConnect: role = camera"
+    const-string v2, "stopMonitorConnect: role = camera"
 
     new-array v3, v1, [Ljava/lang/Object;
 
@@ -1993,21 +1968,21 @@
 
     move-result-object v0
 
-    new-instance v2, LV1/B;
+    new-instance v2, LR/b;
 
     const/16 v3, 0x17
 
-    invoke-direct {v2, v3}, LV1/B;-><init>(I)V
+    invoke-direct {v2, v3}, LR/b;-><init>(I)V
 
     invoke-virtual {v0, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getStreamingController()LA/W3;
+    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getStreamingController()LC/w3;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, LA/W3;->R()V
+    invoke-virtual {v0}, LC/w3;->R()V
 
     :cond_1
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
@@ -2021,41 +1996,48 @@
 
     invoke-interface {p0}, Ljava/util/List;->clear()V
 
-    invoke-static {}, LZ3/a;->i()Z
+    invoke-static {}, Lb4/a;->i()Z
 
     move-result p0
 
     if-nez p0, :cond_3
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LW5/e;
+    new-instance v0, LR/d;
 
     const/16 v1, 0x8
 
-    invoke-direct {v0, v1}, LW5/e;-><init>(I)V
+    invoke-direct {v0, v1}, LR/d;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_3
-    :goto_0
+    return-void
+.end method
+
+.method public static synthetic th(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
+    .locals 0
+
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hideClient$7(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;)V
+
     return-void
 .end method
 
 .method private static trackClickMiShotStartState(Ljava/lang/String;Ljava/lang/String;)V
     .locals 3
 
-    new-instance v0, LUb/h;
+    new-instance v0, LWb/h;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const-string v1, "key_multi_link_click"
 
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v1, LUb/f;
+    new-instance v1, LWb/f;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -2063,61 +2045,79 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v1, v0, LUb/h;->b:LUb/f;
+    iput-object v1, v0, LWb/h;->b:LWb/f;
 
-    new-instance v1, LZb/a;
+    new-instance v1, Lbc/a;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p1, p0, v2}, LZb/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, p1, p0, v2}, Lbc/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {v0, v1}, LWb/h;->a(Ljava/lang/Object;)V
 
     const-string p0, "attr_module_name"
 
     const-string p1, "M_cinemaster_"
 
-    invoke-virtual {v0, p1, p0}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v0, p1, p0}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0}, LUb/h;->d()V
-
-    return-void
-.end method
-
-.method public static synthetic uf(LV3/h1;)V
-    .locals 0
-
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hideClient$8(LV3/h1;)V
+    invoke-virtual {v0}, LWb/h;->d()V
 
     return-void
 .end method
 
-.method public static synthetic ui(ZLV3/o0;)V
+.method public static synthetic uf(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;LK0/c;)Z
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$changeCaptureViewViewAccessibility$29(ZLV3/o0;)V
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$handleEndpointFound$19(LK0/c;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static synthetic ve(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$showExitDialog$26()V
 
     return-void
 .end method
 
-.method public static synthetic vd(LV3/d0;)V
+.method public static synthetic vi(ZLX3/o0;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hidePopupBottom$13(LV3/d0;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$changeCaptureViewViewAccessibility$29(ZLX3/o0;)V
+
+    return-void
+.end method
+
+.method public static synthetic wf(LX3/h1;)V
+    .locals 0
+
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hideClient$8(LX3/h1;)V
+
+    return-void
+.end method
+
+.method public static synthetic yd(LX3/d0;)V
+    .locals 0
+
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->lambda$hidePopupBottom$13(LX3/d0;)V
 
     return-void
 .end method
@@ -2127,29 +2127,29 @@
 .method public changeCaptureViewViewAccessibility(Z)V
     .locals 2
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/N;->changeCaptureViewViewAccessibility(Z)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/I;->changeCaptureViewViewAccessibility(Z)V
 
-    invoke-static {}, LV3/o0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA3/o;
+    new-instance v0, LC3/l;
 
-    const/4 v1, 0x5
+    const/4 v1, 0x3
 
-    invoke-direct {v0, p1, v1}, LA3/o;-><init>(ZI)V
+    invoke-direct {v0, p1, v1}, LC3/l;-><init>(ZI)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/u0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/u0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA3/k;
+    new-instance v0, LC3/p;
 
-    const/16 v1, 0x9
+    const/4 v1, 0x5
 
-    invoke-direct {v0, p1, v1}, LA3/k;-><init>(ZI)V
+    invoke-direct {v0, p1, v1}, LC3/p;-><init>(ZI)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2215,7 +2215,7 @@
 
     invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
     if-eqz v0, :cond_0
 
@@ -2230,114 +2230,112 @@
 .end method
 
 .method public hideClient()V
-    .locals 4
+    .locals 5
 
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+    const/16 v0, 0x17
 
-    const/4 v1, 0x0
+    iget-object v1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    new-array v2, v1, [Ljava/lang/Object;
+    const/4 v2, 0x0
 
-    const-string v3, "hideClient"
+    new-array v3, v2, [Ljava/lang/Object;
 
-    invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    const-string v4, "hideClient"
+
+    invoke-static {v1, v4, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
 
-    move-result v0
+    move-result v1
 
-    if-nez v0, :cond_0
+    if-nez v1, :cond_0
 
     return-void
 
     :cond_0
-    iput-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mIsClientShow:Z
+    iput-boolean v2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mIsClientShow:Z
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->stopConnectManager()V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
 
-    if-eqz v0, :cond_1
+    if-eqz v1, :cond_1
 
-    invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->showResultStatue(Z)V
+    invoke-virtual {v1, v2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->showResultStatue(Z)V
 
     :cond_1
     invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/CinemasterClient;->impl()Ljava/util/Optional;
 
-    move-result-object v0
+    move-result-object v1
 
-    new-instance v1, Lcom/android/camera/module/K;
+    new-instance v3, LX3/l1;
 
-    const/16 v2, 0x9
+    const/16 v4, 0x14
 
-    invoke-direct {v1, v2}, Lcom/android/camera/module/K;-><init>(I)V
+    invoke-direct {v3, v4, v2}, LX3/l1;-><init>(IB)V
 
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-virtual {v1, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
-    move-result-object v0
+    move-result-object v1
 
-    new-instance v1, Lcom/android/camera/fragment/J;
+    new-instance v2, LR/d;
 
-    const/16 v2, 0xf
+    invoke-direct {v2, v0}, LR/d;-><init>(I)V
 
-    invoke-direct {v1, v2}, Lcom/android/camera/fragment/J;-><init>(I)V
+    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->f5()Z
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->d5()Z
+    move-result v1
 
-    move-result v0
+    if-eqz v1, :cond_2
 
-    if-eqz v0, :cond_2
+    invoke-static {}, Lcom/android/camera/data/data/k;->L()Z
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->L()Z
+    move-result v1
 
-    move-result v0
+    if-eqz v1, :cond_2
 
-    if-eqz v0, :cond_2
+    invoke-static {}, LX3/M0;->impl()Ljava/util/Optional;
 
-    invoke-static {}, LV3/M0;->impl()Ljava/util/Optional;
+    move-result-object v1
 
-    move-result-object v0
+    new-instance v2, Lcom/android/camera/features/mode/cinematic/i;
 
-    new-instance v1, Lad/e;
+    const/16 v3, 0xc
 
-    const/16 v2, 0x10
+    invoke-direct {v2, v3}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
 
-    invoke-direct {v1, v2}, Lad/e;-><init>(I)V
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_2
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
-    move-result-object v0
+    move-result-object v1
 
-    new-instance v1, Lcom/android/camera/features/mode/capture/i;
+    new-instance v2, Lad/e;
 
-    const/16 v2, 0x18
+    invoke-direct {v2, v0}, Lad/e;-><init>(I)V
 
-    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/capture/i;-><init>(I)V
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getModule()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera/fragment/top/w;
+    new-instance v1, LXe/b;
 
-    const/16 v2, 0xa
+    const/16 v2, 0x12
 
-    invoke-direct {v1, v2}, Lcom/android/camera/fragment/top/w;-><init>(I)V
+    invoke-direct {v1, v2}, LXe/b;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2351,7 +2349,7 @@
 
     move-result-object v0
 
-    invoke-static {p0, v0}, Ljc/z;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
+    invoke-static {p0, v0}, Llc/y;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
 
     return-void
 .end method
@@ -2380,7 +2378,7 @@
 
     move-result-object v1
 
-    invoke-static {v0, v1}, Ljc/z;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
+    invoke-static {v0, v1}, Llc/y;->c(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)Z
 
     move-result v0
 
@@ -2411,52 +2409,52 @@
 
     invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->hideView()V
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LW5/e;
+    new-instance v1, Lb2/e;
 
-    const/16 v2, 0x17
+    const/16 v2, 0x15
 
-    invoke-direct {v1, v2}, LW5/e;-><init>(I)V
+    invoke-direct {v1, v2}, Lb2/e;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_0
-    invoke-static {}, Lcom/android/camera/data/data/A;->v()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->v()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera/fragment/top/e;
+    new-instance v1, Lcom/android/camera/features/mode/cinematic/j;
 
-    const/16 v2, 0xa
+    const/16 v2, 0xd
 
-    invoke-direct {v1, v2}, Lcom/android/camera/fragment/top/e;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/cinematic/j;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2506,11 +2504,11 @@
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/m;
+    new-instance v0, LM2/d;
 
-    const/4 v1, 0x0
+    const/4 v1, 0x3
 
-    invoke-direct {v0, p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/m;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LM2/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -2558,12 +2556,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2611,7 +2608,9 @@
 
     if-eqz p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1
@@ -2632,11 +2631,11 @@
 
     move-result-object p0
 
-    new-instance v0, LA3/v0;
+    new-instance v0, LC/b3;
 
-    const/16 v1, 0xa
+    const/16 v1, 0xb
 
-    invoke-direct {v0, v1}, LA3/v0;-><init>(I)V
+    invoke-direct {v0, v1}, LC/b3;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -2733,13 +2732,13 @@
     :cond_0
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->stopConnectManager()V
 
-    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getStreamingController()LA/W3;
+    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getStreamingController()LC/w3;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, LA/W3;->R()V
+    invoke-virtual {p0}, LC/w3;->R()V
 
     :cond_1
     return-void
@@ -2776,7 +2775,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1}, LFb/b;->d(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {p1}, LHb/b;->d(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2810,15 +2809,15 @@
 
     move-result-object p1
 
-    new-instance p2, LA3/H;
+    new-instance p2, LC/I1;
 
-    const/16 v0, 0xf
+    const/16 v0, 0x11
 
-    invoke-direct {p2, p0, v0}, LA3/H;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LC/I1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     if-nez p2, :cond_3
@@ -2844,11 +2843,11 @@
 
     move-result-object v0
 
-    check-cast v0, LI0/c;
+    check-cast v0, LK0/c;
 
     if-eqz v0, :cond_1
 
-    iget-object v1, v0, LI0/c;->e:Ljava/lang/String;
+    iget-object v1, v0, LK0/c;->e:Ljava/lang/String;
 
     invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -2864,10 +2863,9 @@
     :goto_0
     if-eqz v0, :cond_3
 
-    invoke-direct {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->handleEndpointLost(LI0/c;)V
+    invoke-direct {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->handleEndpointLost(LK0/c;)V
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
@@ -2882,7 +2880,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1}, LFb/b;->d(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {p1}, LHb/b;->d(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2904,11 +2902,11 @@
 
     invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
     if-eqz v0, :cond_5
 
-    invoke-virtual {v0}, LBb/c;->k()I
+    invoke-virtual {v0}, LDb/c;->k()I
 
     move-result v0
 
@@ -2925,7 +2923,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     if-ne p2, v1, :cond_3
@@ -2982,13 +2980,13 @@
 
     invoke-interface {p2, p1}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    invoke-static {}, LK3/a;->r()Z
+    invoke-static {}, Llc/c;->r()Z
 
     move-result p1
 
     if-eqz p1, :cond_4
 
-    const p1, 0x7f14040c
+    const p1, 0x7f140453
 
     invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->showRotateToast(I)V
 
@@ -3033,34 +3031,34 @@
     invoke-virtual {p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->changeCaptureViewViewAccessibility(Z)V
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LDb/g;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mNetworkStateManager:LFb/f;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, LBb/c;->k()I
+    invoke-virtual {v0}, LDb/c;->k()I
 
     move-result v0
 
     if-ne v0, v1, :cond_1
 
-    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getStreamingController()LA/W3;
+    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getStreamingController()LC/w3;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0, v1}, LA/W3;->Q(Z)V
+    invoke-virtual {p0, v1}, LC/w3;->P(Z)V
 
     :cond_1
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LV1/A;
+    new-instance v0, Lcom/android/camera/features/mode/capture/h;
 
-    const/16 v1, 0x15
+    const/16 v1, 0x14
 
-    invoke-direct {v0, v1}, LV1/A;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/capture/h;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -3081,7 +3079,7 @@
     :cond_0
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->stopMonitorConnect()V
 
-    const v0, 0x7f140406
+    const v0, 0x7f14044d
 
     invoke-direct {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->showRotateToast(I)V
 
@@ -3103,7 +3101,7 @@
 
     invoke-super {p0, p1, p2, p3}, Lcom/android/camera/fragment/BaseFragment;->provideAnimateElement(ILjava/util/List;I)V
 
-    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getStreamingController()LA/W3;
+    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->getStreamingController()LC/w3;
 
     move-result-object p2
 
@@ -3140,7 +3138,7 @@
 
     if-eqz p2, :cond_2
 
-    invoke-virtual {p2}, LA/W3;->R()V
+    invoke-virtual {p2}, LC/w3;->R()V
 
     :cond_2
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -3154,7 +3152,7 @@
     goto :goto_1
 
     :cond_3
-    invoke-static {}, Lcom/android/camera/data/data/A;->v()Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->v()Z
 
     move-result p1
 
@@ -3164,7 +3162,7 @@
 
     if-eqz p2, :cond_4
 
-    invoke-virtual {p2, v2}, LA/W3;->Q(Z)V
+    invoke-virtual {p2, v2}, LC/w3;->P(Z)V
 
     invoke-direct {p0, v2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->startConnectManager(Z)V
 
@@ -3216,10 +3214,10 @@
     return-void
 .end method
 
-.method public register(LS3/f;)V
+.method public register(LU3/f;)V
     .locals 3
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -3231,11 +3229,11 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    const-class v0, LV3/u;
+    const-class v0, LX3/u;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -3258,7 +3256,7 @@
 
     new-array v2, v0, [Ljava/lang/Object;
 
-    const-string/jumbo v3, "showClient"
+    const-string v3, "showClient"
 
     invoke-static {v1, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -3283,43 +3281,43 @@
     return-void
 
     :cond_1
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LV1/B;
+    new-instance v2, LR/b;
 
     const/16 v3, 0x16
 
-    invoke-direct {v2, v3}, LV1/B;-><init>(I)V
+    invoke-direct {v2, v3}, LR/b;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->d5()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_2
-
-    invoke-static {}, Lcom/android/camera/data/data/l;->L()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->f5()Z
 
     move-result v1
 
     if-eqz v1, :cond_2
 
-    invoke-static {}, LV3/M0;->impl()Ljava/util/Optional;
+    invoke-static {}, Lcom/android/camera/data/data/k;->L()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    invoke-static {}, LX3/M0;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LA/S0;
+    new-instance v2, LC/C0;
 
-    invoke-direct {v2, v0}, LA/S0;-><init>(I)V
+    invoke-direct {v2, v0}, LC/C0;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -3332,23 +3330,23 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera/features/mode/cinematic/d;
+    new-instance v1, Lcom/android/camera/features/mode/capture/d;
 
-    const/16 v2, 0xd
+    const/16 v2, 0x12
 
-    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/cinematic/d;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/capture/d;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LX1/i;
+    new-instance v1, LYa/h;
 
     const/16 v2, 0x18
 
-    invoke-direct {v1, v2}, LX1/i;-><init>(I)V
+    invoke-direct {v1, v2}, LYa/h;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -3372,7 +3370,7 @@
 
     move-result-object v2
 
-    invoke-static {p0, v1, v0, v2}, Ljc/z;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
+    invoke-static {p0, v1, v0, v2}, Llc/y;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -3386,7 +3384,7 @@
 
     new-array v2, v1, [Ljava/lang/Object;
 
-    const-string/jumbo v3, "showPopupBottom"
+    const-string v3, "showPopupBottom"
 
     invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
@@ -3398,33 +3396,33 @@
 
     invoke-virtual {v0, v2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->setIpAddress(Ljava/lang/String;)V
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v2, Lcom/android/camera/features/mode/capture/o;
+    new-instance v2, Lcom/android/camera/module/k;
 
-    const/16 v3, 0x10
+    const/16 v3, 0x9
 
-    invoke-direct {v2, v3}, Lcom/android/camera/features/mode/capture/o;-><init>(I)V
+    invoke-direct {v2, v3}, Lcom/android/camera/module/k;-><init>(I)V
 
     invoke-virtual {v0, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -3441,9 +3439,9 @@
 
     invoke-virtual {v0, v2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->setDegree(I)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_1
 
@@ -3459,7 +3457,7 @@
     return-void
 .end method
 
-.method public unRegister(LS3/f;)V
+.method public unRegister(LU3/f;)V
     .locals 3
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -3472,13 +3470,13 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/u;
+    const-class v0, LX3/u;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -3500,25 +3498,25 @@
 
     invoke-static {p1, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result p1
 
     if-eqz p1, :cond_5
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result p1
 
     if-eqz p1, :cond_5
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result p1
 
@@ -3526,11 +3524,11 @@
 
     if-eqz p1, :cond_1
 
-    sget-boolean p1, LG7/c;->c:Z
+    sget-boolean p1, LI7/d;->c:Z
 
     if-eqz p1, :cond_1
 
-    sget-boolean p1, Ls0/e;->n:Z
+    sget-boolean p1, Lu0/d;->n:Z
 
     if-eqz p1, :cond_0
 
@@ -3546,7 +3544,7 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->setShowDirection(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -3561,10 +3559,10 @@
 
     invoke-virtual {p0, p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->setShowDirection(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    invoke-static {}, Ls0/b;->d()Z
+    invoke-static {}, Lu0/b;->d()Z
 
     move-result p1
 
@@ -3578,10 +3576,10 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result p1
 
@@ -3601,10 +3599,10 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
-    sget-boolean p1, Ls0/e;->n:Z
+    sget-boolean p1, Lu0/d;->n:Z
 
     if-eqz p1, :cond_4
 
@@ -3620,7 +3618,7 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCinemasterProcess;->mCinePopupView:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;
@@ -3635,20 +3633,20 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
-    invoke-static {}, Ls0/b;->f()Z
+    invoke-static {}, Lu0/b;->f()Z
 
     move-result p1
 
     if-eqz p1, :cond_6
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p1}, LG7/b;->h0()V
+    invoke-virtual {p1}, LI7/c;->g0()V
 
     :cond_6
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -3663,6 +3661,5 @@
 
     invoke-virtual {p0, p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/CinePopupView;->setShowDirection(I)V
 
-    :goto_0
     return-void
 .end method

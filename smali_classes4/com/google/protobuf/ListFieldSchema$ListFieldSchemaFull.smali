@@ -29,9 +29,7 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     invoke-static {v0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
 
@@ -144,9 +142,7 @@
 
     invoke-interface {v0, p3}, Lcom/google/protobuf/Internal$ProtobufList;->mutableCopyWithCapacity(I)Lcom/google/protobuf/Internal$ProtobufList;
 
-    move-result-object p3
-
-    move-object v0, p3
+    move-result-object v0
 
     goto :goto_0
 
@@ -160,7 +156,7 @@
     :goto_0
     invoke-static {p0, p1, p2, v0}, Lcom/google/protobuf/UnsafeUtil;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V
 
-    goto :goto_2
+    return-object v0
 
     .line 10
     :cond_2
@@ -193,10 +189,7 @@
     .line 13
     invoke-static {p0, p1, p2, v1}, Lcom/google/protobuf/UnsafeUtil;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V
 
-    :goto_1
-    move-object v0, v1
-
-    goto :goto_2
+    return-object v1
 
     .line 14
     :cond_3
@@ -223,7 +216,7 @@
     .line 17
     invoke-static {p0, p1, p2, v1}, Lcom/google/protobuf/UnsafeUtil;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V
 
-    goto :goto_1
+    return-object v1
 
     .line 18
     :cond_4
@@ -255,13 +248,14 @@
 
     invoke-interface {v1, v0}, Lcom/google/protobuf/Internal$ProtobufList;->mutableCopyWithCapacity(I)Lcom/google/protobuf/Internal$ProtobufList;
 
-    move-result-object v0
+    move-result-object p3
 
     .line 21
-    invoke-static {p0, p1, p2, v0}, Lcom/google/protobuf/UnsafeUtil;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V
+    invoke-static {p0, p1, p2, p3}, Lcom/google/protobuf/UnsafeUtil;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V
+
+    return-object p3
 
     :cond_5
-    :goto_2
     return-object v0
 .end method
 
@@ -286,7 +280,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     sget-object v0, Lcom/google/protobuf/ListFieldSchema$ListFieldSchemaFull;->UNMODIFIABLE_LIST_CLASS:Ljava/lang/Class;
@@ -301,7 +295,7 @@
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     instance-of v0, p0, Lcom/google/protobuf/PrimitiveNonBoxingCollection;
@@ -323,6 +317,7 @@
     invoke-interface {p0}, Lcom/google/protobuf/Internal$ProtobufList;->makeImmutable()V
 
     :cond_2
+    :goto_0
     return-void
 
     :cond_3
@@ -330,7 +325,7 @@
 
     move-result-object p0
 
-    :goto_0
+    :goto_1
     invoke-static {p1, p2, p3, p0}, Lcom/google/protobuf/UnsafeUtil;->putObject(Ljava/lang/Object;JLjava/lang/Object;)V
 
     return-void

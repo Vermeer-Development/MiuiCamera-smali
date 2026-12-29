@@ -1,86 +1,230 @@
-.class public final synthetic LW/a;
+.class public final LW/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/util/function/Function;
-
-
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Ljava/lang/Object;
-
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
-    .locals 0
+.method public static a(I)Z
+    .locals 6
 
-    iput p2, p0, LW/a;->a:I
+    sget-boolean v0, LI7/c;->i:Z
 
-    iput-object p1, p0, LW/a;->b:Ljava/lang/Object;
+    sget-object v0, LI7/c$b;->a:LI7/c;
+
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->H3()Z
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    const-string v2, "BluetoothScoManager"
+
+    const/4 v3, 0x0
+
+    if-nez v0, :cond_0
+
+    const-string/jumbo v0, "support_bluetooth_mic"
+
+    invoke-static {v0, v3}, Lkc/f;->c(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    new-array v0, v3, [Ljava/lang/Object;
+
+    const-string v4, "(stopBluetoothSco)not supported bluetooth headset mic!"
+
+    invoke-static {v2, v4, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    move v0, v3
+
+    goto :goto_0
+
+    :cond_0
+    move v0, v1
+
+    :goto_0
+    if-eqz v0, :cond_5
+
+    invoke-static {}, LP3/d;->a()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v0
+
+    const-string/jumbo v4, "pref_earphone_key"
+
+    invoke-virtual {v0, v4, v3}, Lga/a;->g(Ljava/lang/String;Z)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/app/Application;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v0
+
+    const-string v4, "miui_bluetooth_sco_state"
+
+    invoke-static {v0, v4, v3}, Landroid/provider/Settings$Secure;->getInt(Landroid/content/ContentResolver;Ljava/lang/String;I)I
+
+    move-result v0
+
+    const-string/jumbo v4, "system bluetooth sco state:"
+
+    invoke-static {v4, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object v4
+
+    new-array v5, v3, [Ljava/lang/Object;
+
+    invoke-static {v2, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    if-ne v0, v1, :cond_3
+
+    goto :goto_1
+
+    :cond_3
+    invoke-static {}, Landroid/bluetooth/BluetoothAdapter;->getDefaultAdapter()Landroid/bluetooth/BluetoothAdapter;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Landroid/bluetooth/BluetoothAdapter;->getProfileConnectionState(I)I
+
+    move-result v0
+
+    const/4 v1, 0x2
+
+    if-eq v0, v1, :cond_4
+
+    const-string p0, "bluetooth headset no connect:"
+
+    new-array v0, v3, [Ljava/lang/Object;
+
+    invoke-static {v2, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return v3
+
+    :cond_4
+    invoke-static {p0}, LC/t3;->a(I)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_5
+    :goto_1
+    return v3
+.end method
+
+.method public static b(I)V
+    .locals 2
+
+    invoke-static {p0}, LW/a;->a(I)Z
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {}, Ll4/a;->a()Landroid/media/AudioManager;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/media/AudioManager;->isBluetoothScoAvailableOffCall()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p0}, Landroid/media/AudioManager;->isBluetoothScoOn()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    invoke-virtual {p0}, Landroid/media/AudioManager;->startBluetoothSco()V
+
+    const/4 p0, 0x0
+
+    new-array p0, p0, [Ljava/lang/Object;
+
+    const-string v0, "AudioManagerProxy"
+
+    const-string/jumbo v1, "startBluetoothSco"
+
+    invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    const-string v0, "key_common"
+
+    iput-object v0, p0, LWb/h;->a:Ljava/lang/String;
+
+    new-instance v0, LWb/f;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v1, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v1, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
+
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v1, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
+
+    iput-object v0, p0, LWb/h;->b:LWb/f;
+
+    const/4 v0, 0x1
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    const-string v1, "attr_bluetooth_sco"
+
+    invoke-virtual {p0, v0, v1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v0, LJ4/f;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    invoke-virtual {p0, v0}, LWb/h;->b(LWb/e;)V
+
+    invoke-virtual {p0}, LWb/h;->d()V
+
+    :cond_1
+    :goto_0
     return-void
-.end method
-
-
-# virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    iget v0, p0, LW/a;->a:I
-
-    packed-switch v0, :pswitch_data_0
-
-    iget-object p0, p0, LW/a;->b:Ljava/lang/Object;
-
-    check-cast p0, Lx9/j;
-
-    const-string v0, "$tmp0"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual {p0, p1}, Lx9/j;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/String;
-
-    return-object p0
-
-    :pswitch_0
-    iget-object p0, p0, LW/a;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/google/android/material/color/utilities/MaterialDynamicColors;
-
-    check-cast p1, Lcom/google/android/material/color/utilities/DynamicScheme;
-
-    invoke-static {p0, p1}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->J1(Lcom/google/android/material/color/utilities/MaterialDynamicColors;Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/DynamicColor;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_1
-    iget-object p0, p0, LW/a;->b:Ljava/lang/Object;
-
-    check-cast p0, LC3/c;
-
-    invoke-virtual {p0, p1}, LC3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/Boolean;
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

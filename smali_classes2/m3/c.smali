@@ -1,93 +1,105 @@
-.class public final synthetic Lm3/c;
-.super Lkotlin/jvm/internal/k;
+.class public final Lm3/c;
+.super Lm3/a;
 .source "SourceFile"
 
-# interfaces
-.implements Lzf/a;
 
+# instance fields
+.field public m:Landroid/graphics/Rect;
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lkotlin/jvm/internal/k;",
-        "Lzf/a<",
-        "Lkf/A;",
-        ">;"
-    }
-.end annotation
+.field public n:Landroid/graphics/Rect;
+
+.field public o:Landroid/graphics/Rect;
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 3
+.method public final R()Lm3/k;
+    .locals 0
 
-    iget-object p0, p0, Lkotlin/jvm/internal/d;->receiver:Ljava/lang/Object;
+    sget-object p0, Lm3/k;->i:Lm3/k;
 
-    check-cast p0, Lcom/android/camera/litegallery/FragmentGallery2;
+    return-object p0
+.end method
 
-    iget-object v0, p0, Lcom/android/camera/litegallery/FragmentGallery2;->a:Landroidx/recyclerview/widget/RecyclerView;
+.method public final b()Landroid/graphics/Rect;
+    .locals 0
 
-    invoke-virtual {p0}, Lcom/android/camera/litegallery/FragmentGallery2;->Pd()I
+    iget-object p0, p0, Lm3/c;->m:Landroid/graphics/Rect;
 
-    move-result v1
+    return-object p0
+.end method
 
-    invoke-static {v0, v1}, Lm3/g;->c(Landroidx/recyclerview/widget/RecyclerView;I)Z
+.method public final d()Landroid/graphics/Rect;
+    .locals 2
 
-    move-result v0
+    iget-object v0, p0, Lm3/c;->n:Landroid/graphics/Rect;
 
-    if-eqz v0, :cond_1
+    if-nez v0, :cond_0
 
-    invoke-static {}, Lcom/android/camera/litegallery/GalleryContainerManager;->d()Lcom/android/camera/litegallery/GalleryContainerManager;
+    new-instance v0, Landroid/graphics/Rect;
 
-    move-result-object v0
+    iget-object v1, p0, Lm3/a;->a:Landroid/graphics/Rect;
 
-    invoke-virtual {p0}, Lcom/android/camera/litegallery/FragmentGallery2;->Pd()I
+    invoke-direct {v0, v1}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
 
-    move-result v1
+    iput-object v0, p0, Lm3/c;->n:Landroid/graphics/Rect;
 
-    const/4 v2, -0x1
+    :cond_0
+    iget-object p0, p0, Lm3/c;->n:Landroid/graphics/Rect;
 
-    if-eq v1, v2, :cond_0
+    return-object p0
+.end method
 
-    iget-object v1, p0, Lcom/android/camera/litegallery/FragmentGallery2;->g:Lcom/android/camera/litegallery/GalleryAdapter;
+.method public final f()Landroid/graphics/Rect;
+    .locals 0
 
-    invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    iget-object p0, p0, Lm3/c;->o:Landroid/graphics/Rect;
 
-    invoke-virtual {p0}, Lcom/android/camera/litegallery/FragmentGallery2;->Pd()I
+    return-object p0
+.end method
 
-    move-result v2
+.method public final g()Ln3/a;
+    .locals 1
 
-    invoke-virtual {v1, v2}, Lcom/android/camera/litegallery/GalleryAdapter;->e(I)Lcom/android/camera/litegallery/a;
+    new-instance v0, Ln3/b;
 
-    move-result-object v1
+    invoke-direct {v0, p0}, Ln3/a;-><init>(Lm3/a;)V
+
+    return-object v0
+.end method
+
+.method public final m(Lcom/android/camera/ActivityBase;)V
+    .locals 5
+
+    iget-object v0, p0, Lm3/a;->f:[I
+
+    array-length v1, v0
+
+    const/4 v2, 0x0
+
+    :goto_0
+    if-ge v2, v1, :cond_1
+
+    aget v3, v0, v2
+
+    invoke-virtual {p0, v3}, Lm3/a;->i(I)I
+
+    move-result v3
+
+    invoke-virtual {p1, v3}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_0
+
+    const/16 v4, 0x8
+
+    invoke-virtual {v3, v4}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_0
+    add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    :cond_0
-    const/4 v1, 0x0
-
-    :goto_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object p0
-
-    invoke-virtual {v0, v1, p0}, Lcom/android/camera/litegallery/GalleryContainerManager;->n(Lcom/android/camera/litegallery/a;Landroidx/fragment/app/FragmentActivity;)V
-
-    goto :goto_1
-
     :cond_1
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object p0
-
-    sget v0, Lm3/B;->gallery_item_processing_toast:I
-
-    const/4 v1, 0x0
-
-    invoke-static {p0, v0, v1}, LA/g4;->c(Landroid/content/Context;IZ)V
-
-    :goto_1
-    sget-object p0, Lkf/A;->a:Lkf/A;
-
-    return-object p0
+    return-void
 .end method

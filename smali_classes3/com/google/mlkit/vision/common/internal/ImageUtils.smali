@@ -109,7 +109,7 @@
 
     const-string v0, "Unsupported image format: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -213,7 +213,7 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_0
     invoke-virtual {p1}, Lcom/google/mlkit/vision/common/InputImage;->getFormat()I
@@ -245,9 +245,7 @@
 
     if-eq p0, v0, :cond_2
 
-    move p0, v1
-
-    goto :goto_1
+    return v1
 
     :cond_2
     invoke-virtual {p1}, Lcom/google/mlkit/vision/common/InputImage;->getPlanes()[Landroid/media/Image$Plane;
@@ -292,7 +290,6 @@
 
     move-result p0
 
-    :goto_1
     return p0
 .end method
 
@@ -388,51 +385,53 @@
 
     const-string p0, "MLKitImageUtils"
 
-    const-class v0, Ljava/lang/Throwable;
+    const-class v1, Ljava/lang/Throwable;
 
     :try_start_0
     invoke-static {p1, p2}, Landroid/provider/MediaStore$Images$Media;->getBitmap(Landroid/content/ContentResolver;Landroid/net/Uri;)Landroid/graphics/Bitmap;
 
-    move-result-object v8
+    move-result-object v2
 
-    if-eqz v8, :cond_5
+    if-eqz v2, :cond_5
 
-    const-string v1, "content"
+    const-string v0, "content"
 
     invoke-virtual {p2}, Landroid/net/Uri;->getScheme()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-virtual {v1, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v1
-
-    const/4 v2, 0x0
+    move-result v0
 
     const/4 v3, 0x0
 
-    if-nez v1, :cond_0
+    const/4 v4, 0x0
 
-    const-string v1, "file"
+    if-nez v0, :cond_0
+
+    const-string v0, "file"
 
     invoke-virtual {p2}, Landroid/net/Uri;->getScheme()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {v1, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v1
+    move-result v0
     :try_end_0
     .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
-    if-nez v1, :cond_0
+    if-nez v0, :cond_0
 
     goto :goto_5
 
     :catch_0
-    move-exception p1
+    move-exception v0
 
-    goto/16 :goto_8
+    move-object p1, v0
+
+    goto/16 :goto_9
 
     :cond_0
     :try_start_1
@@ -445,16 +444,20 @@
     if-eqz p1, :cond_1
 
     :try_start_2
-    new-instance v1, Landroidx/exifinterface/media/ExifInterface;
+    new-instance v0, Landroidx/exifinterface/media/ExifInterface;
 
-    invoke-direct {v1, p1}, Landroidx/exifinterface/media/ExifInterface;-><init>(Ljava/io/InputStream;)V
+    invoke-direct {v0, p1}, Landroidx/exifinterface/media/ExifInterface;-><init>(Ljava/io/InputStream;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    move-object v1, v0
 
     goto :goto_1
 
     :catchall_0
-    move-exception v1
+    move-exception v0
+
+    move-object v5, v0
 
     :try_start_3
     invoke-virtual {p1}, Ljava/io/InputStream;->close()V
@@ -464,16 +467,18 @@
     goto :goto_0
 
     :catchall_1
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     :try_start_4
-    const-string v4, "addSuppressed"
+    const-string v0, "addSuppressed"
 
-    filled-new-array {v0}, [Ljava/lang/Class;
+    filled-new-array {v1}, [Ljava/lang/Class;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-virtual {v0, v4, v5}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v1, v0, v6}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v0
 
@@ -481,24 +486,26 @@
 
     move-result-object p1
 
-    invoke-virtual {v0, v1, p1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v5, p1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_1
 
     :catch_1
     :goto_0
     :try_start_5
-    throw v1
+    throw v5
     :try_end_5
     .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_2
 
     :catch_2
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_2
 
     :cond_1
-    move-object v1, v3
+    move-object v1, v4
 
     :goto_1
     if-eqz p1, :cond_2
@@ -511,12 +518,14 @@
     goto :goto_4
 
     :catch_3
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_3
 
     :goto_2
-    move-object v1, v3
+    move-object v1, v4
 
     :goto_3
     :try_start_7
@@ -524,15 +533,15 @@
 
     invoke-static {p2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v5
 
-    const-string v5, "failed to open file to read rotation meta data: "
+    const-string v6, "failed to open file to read rotation meta data: "
 
-    invoke-virtual {v5, v4}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v6, v5}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {v0, p0, v4, p1}, Lcom/google/android/gms/common/internal/GmsLogger;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p0, v5, p1}, Lcom/google/android/gms/common/internal/GmsLogger;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_2
     :goto_4
@@ -547,106 +556,105 @@
 
     invoke-virtual {v1, p1, v0}, Landroidx/exifinterface/media/ExifInterface;->getAttributeInt(Ljava/lang/String;I)I
 
-    move-result v2
+    move-result v3
 
     :goto_5
     new-instance p1, Landroid/graphics/Matrix;
 
     invoke-direct {p1}, Landroid/graphics/Matrix;-><init>()V
 
-    invoke-virtual {v8}, Landroid/graphics/Bitmap;->getWidth()I
-
-    move-result v4
-
-    invoke-virtual {v8}, Landroid/graphics/Bitmap;->getHeight()I
+    invoke-virtual {v2}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v5
+
+    invoke-virtual {v2}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v6
 
     const/high16 v0, 0x42b40000    # 90.0f
 
     const/high16 v1, -0x3d4c0000    # -90.0f
 
-    const/high16 v6, 0x3f800000    # 1.0f
+    const/high16 v7, 0x3f800000    # 1.0f
 
-    const/high16 v7, -0x40800000    # -1.0f
+    const/high16 v8, -0x40800000    # -1.0f
 
-    packed-switch v2, :pswitch_data_0
+    packed-switch v3, :pswitch_data_0
 
-    move-object v6, v3
+    :goto_6
+    move-object v7, v4
 
-    goto :goto_7
+    goto :goto_8
 
     :pswitch_0
     invoke-virtual {p1, v1}, Landroid/graphics/Matrix;->postRotate(F)Z
 
-    goto :goto_6
+    goto :goto_7
 
     :pswitch_1
     invoke-virtual {p1, v1}, Landroid/graphics/Matrix;->postRotate(F)Z
 
-    invoke-virtual {p1, v7, v6}, Landroid/graphics/Matrix;->postScale(FF)Z
+    invoke-virtual {p1, v8, v7}, Landroid/graphics/Matrix;->postScale(FF)Z
 
-    goto :goto_6
+    goto :goto_7
 
     :pswitch_2
     invoke-virtual {p1, v0}, Landroid/graphics/Matrix;->postRotate(F)Z
 
-    goto :goto_6
+    goto :goto_7
 
     :pswitch_3
     invoke-virtual {p1, v0}, Landroid/graphics/Matrix;->postRotate(F)Z
 
-    invoke-virtual {p1, v7, v6}, Landroid/graphics/Matrix;->postScale(FF)Z
+    invoke-virtual {p1, v8, v7}, Landroid/graphics/Matrix;->postScale(FF)Z
 
-    goto :goto_6
+    goto :goto_7
 
     :pswitch_4
-    invoke-virtual {p1, v6, v7}, Landroid/graphics/Matrix;->postScale(FF)Z
+    invoke-virtual {p1, v7, v8}, Landroid/graphics/Matrix;->postScale(FF)Z
 
-    goto :goto_6
+    goto :goto_7
 
     :pswitch_5
     const/high16 v0, 0x43340000    # 180.0f
 
     invoke-virtual {p1, v0}, Landroid/graphics/Matrix;->postRotate(F)Z
 
-    :goto_6
-    move-object v6, p1
+    :goto_7
+    move-object v7, p1
 
-    goto :goto_7
+    goto :goto_8
 
     :pswitch_6
-    new-instance p1, Landroid/graphics/Matrix;
+    new-instance v4, Landroid/graphics/Matrix;
 
-    invoke-direct {p1}, Landroid/graphics/Matrix;-><init>()V
+    invoke-direct {v4}, Landroid/graphics/Matrix;-><init>()V
 
-    invoke-virtual {p1, v7, v6}, Landroid/graphics/Matrix;->postScale(FF)Z
+    invoke-virtual {v4, v8, v7}, Landroid/graphics/Matrix;->postScale(FF)Z
 
     goto :goto_6
 
-    :goto_7
-    if-eqz v6, :cond_4
+    :goto_8
+    if-eqz v7, :cond_4
+
+    const/4 v4, 0x0
+
+    const/4 v8, 0x1
 
     const/4 v3, 0x0
 
-    const/4 v7, 0x1
-
-    const/4 v2, 0x0
-
-    move-object v1, v8
-
-    invoke-static/range {v1 .. v7}, Landroid/graphics/Bitmap;->createBitmap(Landroid/graphics/Bitmap;IIIILandroid/graphics/Matrix;Z)Landroid/graphics/Bitmap;
+    invoke-static/range {v2 .. v8}, Landroid/graphics/Bitmap;->createBitmap(Landroid/graphics/Bitmap;IIIILandroid/graphics/Matrix;Z)Landroid/graphics/Bitmap;
 
     move-result-object p1
 
-    if-eq v8, p1, :cond_4
+    if-eq v2, p1, :cond_4
 
-    invoke-virtual {v8}, Landroid/graphics/Bitmap;->recycle()V
+    invoke-virtual {v2}, Landroid/graphics/Bitmap;->recycle()V
 
-    move-object v8, p1
+    move-object v2, p1
 
     :cond_4
-    return-object v8
+    return-object v2
 
     :cond_5
     new-instance p1, Ljava/io/IOException;
@@ -659,7 +667,7 @@
     :try_end_7
     .catch Ljava/io/FileNotFoundException; {:try_start_7 .. :try_end_7} :catch_0
 
-    :goto_8
+    :goto_9
     sget-object v0, Lcom/google/mlkit/vision/common/internal/ImageUtils;->zza:Lcom/google/android/gms/common/internal/GmsLogger;
 
     invoke-static {p2}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
@@ -675,6 +683,8 @@
     invoke-virtual {v0, p0, p2, p1}, Lcom/google/android/gms/common/internal/GmsLogger;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     throw p1
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x2

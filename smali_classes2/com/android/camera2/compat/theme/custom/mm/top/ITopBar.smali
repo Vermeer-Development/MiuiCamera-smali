@@ -3,9 +3,9 @@
 .source "SourceFile"
 
 # interfaces
-.implements LS3/a;
+.implements LU3/a;
 .implements Lcom/android/camera/fragment/a;
-.implements Lk3/j;
+.implements Lm3/j;
 
 
 # virtual methods
@@ -48,7 +48,7 @@
 .method public abstract synthetic notifyDataChanged(II)V
 .end method
 
-.method public abstract synthetic notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+.method public abstract synthetic notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
 .end method
 
 .method public abstract synthetic notifyThemeChanged(II)V
@@ -60,10 +60,10 @@
 .method public abstract onDetach()V
 .end method
 
-.method public abstract synthetic onLayoutChange(Lk3/g;Lk3/g;)V
+.method public abstract synthetic onLayoutChange(Lm3/g;Lm3/g;)V
 .end method
 
-.method public abstract synthetic onShot(LX/h;)V
+.method public abstract synthetic onShot(LZ/h;)V
 .end method
 
 .method public abstract onStop()V

@@ -3,9 +3,9 @@
 .source "SourceFile"
 
 # interfaces
-.implements LZ5/a$f;
-.implements LV3/p;
-.implements LZ5/a$i;
+.implements Lb6/a$f;
+.implements LX3/p;
+.implements Lb6/a$i;
 
 
 # static fields
@@ -15,11 +15,11 @@
 # instance fields
 .field private mBaseFileName:Ljava/lang/String;
 
-.field protected mBeautyValues:Lcom/android/camera/fragment/beauty/o;
+.field protected mBeautyValues:Lcom/android/camera/fragment/beauty/k;
 
 .field private mIsPreviewing:Z
 
-.field private mLiveConfigChanges:LY3/a;
+.field private mLiveConfigChanges:La4/a;
 
 .field private mOldOriginVolumeStream:I
 
@@ -51,55 +51,39 @@
     return-void
 .end method
 
-.method public static synthetic B7(Landroidx/fragment/app/FragmentActivity;Landroid/content/DialogInterface;I)V
+.method public static synthetic A7(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;La4/g;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$showAuthError$0(Landroidx/fragment/app/FragmentActivity;Landroid/content/DialogInterface;I)V
+    invoke-direct {p0, p1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$startSaveToLocal$11(La4/g;)V
 
     return-void
 .end method
 
-.method public static bridge synthetic Ha(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)J
-    .locals 2
-
-    iget-wide v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mTouchFocusStartingTime:J
-
-    return-wide v0
-.end method
-
-.method public static synthetic I7(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;Landroidx/fragment/app/FragmentActivity;)V
+.method public static synthetic B9(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)V
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$startVideoRecording$6(Landroidx/fragment/app/FragmentActivity;)V
+    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$showAuthError$3()V
 
     return-void
 .end method
 
-.method public static synthetic I8(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;Landroidx/fragment/app/FragmentActivity;)V
+.method public static synthetic D8(Ljava/lang/String;Landroid/net/Uri;La4/g;)V
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$onReviewCancelClicked$8(Landroidx/fragment/app/FragmentActivity;)V
+    invoke-static {p0, p1, p2}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$onNewUriArrived$12(Ljava/lang/String;Landroid/net/Uri;La4/g;)V
 
     return-void
 .end method
 
-.method public static synthetic J9(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)V
+.method public static synthetic G9(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;Lcom/android/camera/data/observeable/RxData$c;)V
     .locals 0
 
-    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$setFrameAvailable$5()V
+    invoke-direct {p0, p1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$setFrameAvailable$4(Lcom/android/camera/data/observeable/RxData$c;)V
 
     return-void
 .end method
 
-.method public static synthetic V8(Landroid/view/Window;)V
-    .locals 0
-
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$handleMessage$16(Landroid/view/Window;)V
-
-    return-void
-.end method
-
-.method public static synthetic X9(Landroid/view/Window;)V
+.method public static synthetic Ga(Landroid/view/Window;)V
     .locals 0
 
     invoke-static {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$handleMessage$15(Landroid/view/Window;)V
@@ -107,42 +91,74 @@
     return-void
 .end method
 
-.method public static synthetic Y7(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)V
+.method public static synthetic H7(LX3/o0;)V
     .locals 0
 
-    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$notifyFirstFrameArrived$14()V
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$onSingleTapUp$10(LX3/o0;)V
 
     return-void
 .end method
 
-.method public static synthetic a8(Landroid/net/Uri;Ljava/lang/String;)V
+.method public static synthetic H9(Landroidx/fragment/app/FragmentActivity;)V
     .locals 0
 
-    invoke-static {p1, p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$onNewUriArrived$13(Ljava/lang/String;Landroid/net/Uri;)V
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$showAuthError$2(Landroidx/fragment/app/FragmentActivity;)V
 
     return-void
 .end method
 
-.method public static synthetic access$000(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Ls3/f;
+.method public static bridge synthetic Na(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)J
+    .locals 2
+
+    iget-wide v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mTouchFocusStartingTime:J
+
+    return-wide v0
+.end method
+
+.method public static synthetic V9(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$setFrameAvailable$5()V
+
+    return-void
+.end method
+
+.method public static synthetic W7(Landroidx/fragment/app/FragmentActivity;Landroid/content/DialogInterface;I)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$showAuthError$0(Landroidx/fragment/app/FragmentActivity;Landroid/content/DialogInterface;I)V
+
+    return-void
+.end method
+
+.method public static synthetic X7(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;Landroidx/fragment/app/FragmentActivity;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$startVideoRecording$6(Landroidx/fragment/app/FragmentActivity;)V
+
+    return-void
+.end method
+
+.method public static synthetic access$000(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Lu3/g;
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
     return-object p0
 .end method
 
-.method public static synthetic access$100(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Ls3/j;
+.method public static synthetic access$100(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Lu3/k;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     return-object p0
 .end method
 
-.method public static synthetic access$1000(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Ls3/b;
+.method public static synthetic access$1000(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Lu3/b;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
     return-object p0
 .end method
@@ -157,34 +173,34 @@
     return p0
 .end method
 
-.method public static synthetic access$1200(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Ls3/f;
+.method public static synthetic access$1200(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Lu3/g;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
     return-object p0
 .end method
 
-.method public static synthetic access$200(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Ls3/f;
+.method public static synthetic access$200(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Lu3/g;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
     return-object p0
 .end method
 
-.method public static synthetic access$300(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Ls3/j;
+.method public static synthetic access$300(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Lu3/k;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     return-object p0
 .end method
 
-.method public static synthetic access$400(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Ls3/j;
+.method public static synthetic access$400(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Lu3/k;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     return-object p0
 .end method
@@ -199,34 +215,34 @@
     return p0
 .end method
 
-.method public static synthetic access$600(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Ls3/b;
+.method public static synthetic access$600(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Lu3/b;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
     return-object p0
 .end method
 
-.method public static synthetic access$700(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Ls3/b;
+.method public static synthetic access$700(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Lu3/b;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
     return-object p0
 .end method
 
-.method public static synthetic access$800(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Ls3/j;
+.method public static synthetic access$800(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Lu3/k;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     return-object p0
 .end method
 
-.method public static synthetic access$900(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Ls3/f;
+.method public static synthetic access$900(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)Lu3/g;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
     return-object p0
 .end method
@@ -246,7 +262,7 @@
 
     move-result-object p2
 
-    const v0, 0x7f1411cc
+    const v0, 0x7f14135c
 
     invoke-virtual {p2, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -273,30 +289,47 @@
 .method private doLaterReleaseIfNeed()V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-interface {v0}, Lcom/android/camera/module/N;->isActivityPaused()Z
+    invoke-interface {v0}, Lcom/android/camera/module/I;->isActivityPaused()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {v0}, Lcom/android/camera/module/N;->M0()V
+    invoke-interface {v0}, Lcom/android/camera/module/I;->M0()V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
     const/4 v1, 0x1
 
-    invoke-interface {v0, p0, v1}, Lcom/android/camera/module/N;->a8(Lcom/android/camera/module/M;Z)V
+    invoke-interface {v0, p0, v1}, Lcom/android/camera/module/I;->X7(Lcom/android/camera/module/H;Z)V
 
     :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public static synthetic e8(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$notifyFirstFrameArrived$14()V
+
+    return-void
+.end method
+
+.method public static synthetic e9(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;Landroidx/fragment/app/FragmentActivity;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$onReviewDoneClicked$7(Landroidx/fragment/app/FragmentActivity;)V
+
     return-void
 .end method
 
@@ -317,16 +350,16 @@
 
     const-string v1, "_"
 
-    invoke-static {p2, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p2
 
-    invoke-static {v0, p2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
     :cond_0
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
@@ -352,7 +385,7 @@
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v2, Ll4/A;->i:Ljava/lang/String;
+    sget-object v2, Ln4/C;->i:Ljava/lang/String;
 
     invoke-virtual {p3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -366,7 +399,7 @@
 
     new-instance v1, Ljava/io/File;
 
-    invoke-static {v2}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -374,13 +407,13 @@
 
     const-string v4, ".nomedia"
 
-    invoke-static {v2, v3, v4}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, v4}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
     invoke-direct {v1, v2}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v1}, Ljc/y;->l(Ljava/io/File;)V
+    invoke-static {v1}, Llc/x;->l(Ljava/io/File;)V
 
     goto :goto_0
 
@@ -389,7 +422,7 @@
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v2, Ll4/A;->f:Ljava/lang/String;
+    sget-object v2, Ln4/C;->f:Ljava/lang/String;
 
     invoke-virtual {p3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -444,9 +477,9 @@
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object p2, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p2, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p2}, Ls3/j;->A()Landroid/util/Size;
+    invoke-interface {p2}, Lu3/k;->A()Landroid/util/Size;
 
     move-result-object p2
 
@@ -464,9 +497,9 @@
 
     invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Ls3/j;->A()Landroid/util/Size;
+    invoke-interface {p0}, Lu3/k;->A()Landroid/util/Size;
 
     move-result-object p0
 
@@ -488,13 +521,13 @@
 
     invoke-virtual {v1, p1, p0}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, Lq3/b;->j()Lq3/b;
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
     move-result-object p0
 
-    iget-object p0, p0, Lq3/b;->a:Lq3/a;
+    iget-object p0, p0, Ls3/b;->a:Ls3/a;
 
-    invoke-interface {p0}, Lq3/a;->c()Landroid/location/Location;
+    invoke-interface {p0}, Ls3/a;->c()Landroid/location/Location;
 
     move-result-object p0
 
@@ -553,7 +586,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lj3/b$a;",
+            "Ll3/b$a;",
             ">;"
         }
     .end annotation
@@ -562,11 +595,11 @@
 
     invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
 
-    new-instance v0, Lj3/b$a;
+    new-instance v0, Ll3/b$a;
 
     const/16 v1, 0x1e
 
-    invoke-static {v1}, Lj3/b;->b(I)[B
+    invoke-static {v1}, Ll3/b;->b(I)[B
 
     move-result-object v1
 
@@ -574,62 +607,54 @@
 
     const-string v3, "com.xiaomi.live_vv"
 
-    invoke-direct {v0, v3, v2, v1}, Lj3/b$a;-><init>(Ljava/lang/String;Ljava/lang/String;[B)V
+    invoke-direct {v0, v3, v2, v1}, Ll3/b$a;-><init>(Ljava/lang/String;Ljava/lang/String;[B)V
 
     invoke-virtual {p0, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     return-object p0
 .end method
 
-.method public static synthetic i8(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)V
-    .locals 0
-
-    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$setOrientationParameter$9()V
-
-    return-void
-.end method
-
 .method private initLiveConfig()I
     .locals 2
 
-    invoke-static {}, LY3/a;->a()LY3/a;
+    invoke-static {}, La4/a;->a()La4/a;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
     if-nez v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getModuleCallback()Lcom/android/camera/module/N;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getModuleCallback()Lcom/android/camera/module/I;
 
     move-result-object v0
 
-    invoke-interface {v0}, Lcom/android/camera/module/N;->K2()Lz3/b;
+    invoke-interface {v0}, Lcom/android/camera/module/I;->K2()LB3/b;
 
     move-result-object v0
 
-    const-class v1, LY3/a;
+    const-class v1, La4/a;
 
     filled-new-array {v1}, [Ljava/lang/Class;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lz3/b;->f([Ljava/lang/Class;)V
+    invoke-virtual {v0, v1}, LB3/b;->f([Ljava/lang/Class;)V
 
-    invoke-static {}, LY3/a;->a()LY3/a;
+    invoke-static {}, La4/a;->a()La4/a;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iput-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
-    invoke-interface {v0}, LY3/b;->F()V
+    invoke-interface {v0}, La4/b;->prepare()V
 
     :cond_0
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
-    invoke-interface {v0}, LY3/b;->Zc()V
+    invoke-interface {v0}, La4/b;->ad()V
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -638,18 +663,26 @@
     return p0
 .end method
 
-.method public static synthetic j7(Landroid/content/DialogInterface;I)V
+.method public static synthetic j8(Landroid/net/Uri;Ljava/lang/String;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$showAuthError$1(Landroid/content/DialogInterface;I)V
+    invoke-static {p1, p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$onNewUriArrived$13(Ljava/lang/String;Landroid/net/Uri;)V
 
     return-void
 .end method
 
-.method public static synthetic j9(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)V
+.method public static synthetic j9(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;Landroidx/fragment/app/FragmentActivity;)V
     .locals 0
 
-    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$showAuthError$3()V
+    invoke-direct {p0, p1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$onReviewCancelClicked$8(Landroidx/fragment/app/FragmentActivity;)V
+
+    return-void
+.end method
+
+.method public static synthetic k8(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$setOrientationParameter$9()V
 
     return-void
 .end method
@@ -688,16 +721,16 @@
     return-void
 .end method
 
-.method private static synthetic lambda$onNewUriArrived$12(Ljava/lang/String;Landroid/net/Uri;LY3/g;)V
+.method private static synthetic lambda$onNewUriArrived$12(Ljava/lang/String;Landroid/net/Uri;La4/g;)V
     .locals 5
 
-    invoke-interface {p2}, LY3/g;->i()Landroid/content/ContentValues;
+    invoke-interface {p2}, La4/g;->i()Landroid/content/ContentValues;
 
     move-result-object v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const-string v1, "title"
@@ -716,7 +749,7 @@
 
     const-string v3, " | "
 
-    invoke-static {v2, p0, v3, v1}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p0, v3, v1}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -734,10 +767,11 @@
 
     if-nez p0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
-    invoke-interface {p2, p1, v0}, LY3/g;->g(Landroid/net/Uri;Ljava/lang/String;)V
+    invoke-interface {p2, p1, v0}, La4/g;->g(Landroid/net/Uri;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -745,19 +779,19 @@
 .method private static lambda$onNewUriArrived$13(Ljava/lang/String;Landroid/net/Uri;)V
     .locals 3
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LY3/g;
+    const-class v1, La4/g;
 
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LS0/d;
+    new-instance v1, LU0/d;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x2
 
-    invoke-direct {v1, p0, p1, v2}, LS0/d;-><init>(Ljava/io/Serializable;Ljava/lang/Comparable;I)V
+    invoke-direct {v1, v2, p0, p1}, LU0/d;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -784,12 +818,12 @@
     return-void
 .end method
 
-.method private static synthetic lambda$onSingleTapUp$10(LV3/o0;)V
+.method private static synthetic lambda$onSingleTapUp$10(LX3/o0;)V
     .locals 1
 
     const/4 v0, 0x1
 
-    invoke-interface {p0, v0}, LV3/o0;->f5(Z)V
+    invoke-interface {p0, v0}, LX3/o0;->i5(Z)V
 
     return-void
 .end method
@@ -822,11 +856,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, LKa/b;
+    new-instance v1, LG2/f;
 
-    const/4 v2, 0x5
+    const/4 v2, 0x6
 
-    invoke-direct {v1, p0, v2}, LKa/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LG2/f;-><init>(Ljava/lang/Object;I)V
 
     iget-object v0, v0, Lcom/android/camera/data/observeable/c;->a:Lcom/android/camera/data/observeable/RxData;
 
@@ -843,19 +877,19 @@
 .method private lambda$setOrientationParameter$9()V
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->C0()LZ5/H;
+    invoke-interface {v0}, Lu3/k;->C0()Lb6/F;
 
     move-result-object v0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
-    check-cast p0, Ls3/a;
+    check-cast p0, Lu3/a;
 
-    iget p0, p0, Ls3/a;->c:I
+    iget p0, p0, Lu3/a;->c:I
 
-    invoke-virtual {v0, p0}, LZ5/H;->y(I)V
+    invoke-virtual {v0, p0}, Lb6/F;->y(I)V
 
     return-void
 .end method
@@ -887,11 +921,11 @@
 
     invoke-direct {v0, p0}, Lmiuix/appcompat/app/AlertDialog$a;-><init>(Landroid/content/Context;)V
 
-    const v1, 0x7f1407b6
+    const v1, 0x7f140880
 
     invoke-virtual {v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->J(I)V
 
-    const v1, 0x7f1407b5
+    const v1, 0x7f14087f
 
     invoke-virtual {v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->p(I)V
 
@@ -899,23 +933,21 @@
 
     invoke-virtual {v0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->f(Z)V
 
-    new-instance v1, LA/L3;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/manually/F;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2}, LA/L3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lcom/android/camera2/compat/theme/custom/mm/manually/F;-><init>(Ljava/lang/Object;I)V
 
-    const p0, 0x7f1407b4
+    const p0, 0x7f14087e
 
     invoke-virtual {v0, p0, v1}, Lmiuix/appcompat/app/AlertDialog$a;->D(ILandroid/content/DialogInterface$OnClickListener;)V
 
-    new-instance p0, LA/M3;
+    new-instance p0, Lcom/xiaomi/microfilm/vlog/mode/a;
 
-    const/4 v1, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, v1}, LA/M3;-><init>(I)V
-
-    const v1, 0x7f140fe2
+    const v1, 0x7f141169
 
     invoke-virtual {v0, v1, p0}, Lmiuix/appcompat/app/AlertDialog$a;->u(ILandroid/content/DialogInterface$OnClickListener;)V
 
@@ -931,25 +963,25 @@
 
     move-result-object p0
 
-    new-instance v0, LV1/I;
+    new-instance v0, Lcom/android/camera/features/mode/cinematic/i;
 
-    const/16 v1, 0x1b
+    const/16 v1, 0x13
 
-    invoke-direct {v0, v1}, LV1/I;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 .end method
 
-.method private lambda$startSaveToLocal$11(LY3/g;)V
+.method private lambda$startSaveToLocal$11(La4/g;)V
     .locals 4
 
-    invoke-interface {p1}, LY3/g;->i()Landroid/content/ContentValues;
+    invoke-interface {p1}, La4/g;->i()Landroid/content/ContentValues;
 
     move-result-object v0
 
-    invoke-interface {p1}, LY3/g;->v()Lp4/a;
+    invoke-interface {p1}, La4/g;->v()Lr4/a;
 
     move-result-object p1
 
@@ -964,7 +996,7 @@
 
     move-result-wide v1
 
-    invoke-virtual {p1, v1, v2}, Lp4/a;->j(J)V
+    invoke-virtual {p1, v1, v2}, Lr4/a;->j(J)V
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -978,13 +1010,13 @@
 
     invoke-virtual {v0, v2, v1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Long;)V
 
-    invoke-static {}, Lq3/b;->j()Lq3/b;
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
     move-result-object v0
 
-    iget-object v0, v0, Lq3/b;->a:Lq3/a;
+    iget-object v0, v0, Ls3/b;->a:Ls3/a;
 
-    invoke-interface {v0}, Lq3/a;->c()Landroid/location/Location;
+    invoke-interface {v0}, Ls3/a;->c()Landroid/location/Location;
 
     move-result-object v0
 
@@ -993,68 +1025,68 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {}, Lq3/b;->j()Lq3/b;
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
     move-result-object v0
 
-    iget-object v0, v0, Lq3/b;->a:Lq3/a;
+    iget-object v0, v0, Ls3/b;->a:Ls3/a;
 
-    invoke-interface {v0}, Lq3/a;->d()Landroid/location/Location;
+    invoke-interface {v0}, Ls3/a;->d()Landroid/location/Location;
 
     move-result-object v0
 
     :goto_0
-    invoke-static {}, LC9/d;->b()I
+    invoke-static {}, LD9/d;->b()I
 
     move-result v1
 
-    new-instance v2, Ll4/C$a;
+    new-instance v2, Ln4/E$a;
 
-    invoke-direct {v2}, Ll4/b$a;-><init>()V
+    invoke-direct {v2}, Ln4/b$a;-><init>()V
 
-    iget-object v3, p1, Lp4/a;->a:Landroid/net/Uri;
+    iget-object v3, p1, Lr4/a;->a:Landroid/net/Uri;
 
-    iput-object v3, v2, Ll4/b$a;->a:Landroid/net/Uri;
+    iput-object v3, v2, Ln4/b$a;->a:Landroid/net/Uri;
 
     const/4 v3, 0x0
 
-    iput-object v3, v2, Ll4/C$a;->r:Ljava/lang/String;
+    iput-object v3, v2, Ln4/E$a;->r:Ljava/lang/String;
 
-    iget-object p1, p1, Lp4/a;->d:Landroid/content/ContentValues;
+    iget-object p1, p1, Lr4/a;->d:Landroid/content/ContentValues;
 
-    iput-object p1, v2, Ll4/C$a;->t:Landroid/content/ContentValues;
+    iput-object p1, v2, Ln4/E$a;->t:Landroid/content/ContentValues;
 
     const/4 p1, 0x1
 
-    iput-boolean p1, v2, Ll4/C$a;->u:Z
+    iput-boolean p1, v2, Ln4/E$a;->u:Z
 
     const/4 p1, 0x0
 
-    iput-boolean p1, v2, Ll4/C$a;->v:Z
+    iput-boolean p1, v2, Ln4/E$a;->v:Z
 
-    iput-object v0, v2, Ll4/b$a;->l:Landroid/location/Location;
+    iput-object v0, v2, Ln4/b$a;->l:Landroid/location/Location;
 
-    iput v1, v2, Ll4/C$a;->w:I
+    iput v1, v2, Ln4/E$a;->w:I
 
-    iput-object v3, v2, Ll4/C$a;->s:Ljava/lang/String;
+    iput-object v3, v2, Ln4/E$a;->s:Ljava/lang/String;
 
     invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->getLiveVVTags()Ljava/util/List;
 
     move-result-object v0
 
-    iput-object v0, v2, Ll4/C$a;->x:Ljava/util/List;
+    iput-object v0, v2, Ln4/E$a;->x:Ljava/util/List;
 
-    invoke-virtual {v2}, Ll4/C$a;->a()Ll4/C;
+    invoke-virtual {v2}, Ln4/E$a;->a()Ln4/E;
 
     move-result-object v0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {p0}, Lcom/android/camera/module/N;->Qa()Ll4/j;
+    invoke-interface {p0}, Lcom/android/camera/module/I;->Na()Ln4/k;
 
     move-result-object p0
 
-    invoke-virtual {p0, v0, p1}, Ll4/j;->e(Ll4/C;Z)Landroid/net/Uri;
+    invoke-virtual {p0, v0, p1}, Ln4/k;->e(Ln4/E;Z)Landroid/net/Uri;
 
     :cond_2
     :goto_1
@@ -1077,30 +1109,6 @@
     return-void
 .end method
 
-.method public static synthetic n7(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;LY3/g;)V
-    .locals 0
-
-    invoke-direct {p0, p1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$startSaveToLocal$11(LY3/g;)V
-
-    return-void
-.end method
-
-.method public static synthetic o8(Ljava/lang/String;Landroid/net/Uri;LY3/g;)V
-    .locals 0
-
-    invoke-static {p0, p1, p2}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$onNewUriArrived$12(Ljava/lang/String;Landroid/net/Uri;LY3/g;)V
-
-    return-void
-.end method
-
-.method public static synthetic o9(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;Lcom/android/camera/data/observeable/RxData$c;)V
-    .locals 0
-
-    invoke-direct {p0, p1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$setFrameAvailable$4(Lcom/android/camera/data/observeable/RxData$c;)V
-
-    return-void
-.end method
-
 .method private onProcessingSateChanged(I)V
     .locals 1
 
@@ -1108,43 +1116,42 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->pausePreview()V
 
-    :goto_0
     return-void
 .end method
 
 .method private previewWhenSessionSuccess()V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     const/4 v1, 0x1
 
-    invoke-interface {v0, v1}, Ls3/j;->e(I)V
+    invoke-interface {v0, v1}, Lu3/k;->e(I)V
 
-    sget-object v0, LX/j;->k:[I
+    sget-object v0, LZ/j;->k:[I
 
     invoke-virtual {p0, v0}, Lcom/android/camera/module/BaseModule;->updatePreferenceInWorkThread([I)V
 
     return-void
 .end method
 
-.method public static synthetic q8(Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;Landroidx/fragment/app/FragmentActivity;)V
+.method public static synthetic q9(Landroid/view/Window;)V
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$onReviewDoneClicked$7(Landroidx/fragment/app/FragmentActivity;)V
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$handleMessage$16(Landroid/view/Window;)V
 
     return-void
 .end method
 
-.method public static synthetic s7(LV3/o0;)V
+.method public static synthetic s7(Landroid/content/DialogInterface;I)V
     .locals 0
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$onSingleTapUp$10(LV3/o0;)V
+    invoke-static {p0, p1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$showAuthError$1(Landroid/content/DialogInterface;I)V
 
     return-void
 .end method
@@ -1156,34 +1163,35 @@
 
     if-ne p1, v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
-    check-cast v0, Ls3/a;
+    check-cast v0, Lu3/a;
 
-    iput p1, v0, Ls3/a;->c:I
+    iput p1, v0, Lu3/a;->c:I
 
     invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->checkActivityOrientation()V
 
-    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
     move-object v0, p1
 
-    check-cast v0, Ls3/a;
+    check-cast v0, Lu3/a;
 
-    iget v0, v0, Ls3/a;->b:I
+    iget v0, v0, Lu3/a;->b:I
 
     if-eq v0, p2, :cond_1
 
-    check-cast p1, Ls3/a;
+    check-cast p1, Lu3/a;
 
-    iput p2, p1, Ls3/a;->b:I
+    iput p2, p1, Lu3/a;->b:I
 
     invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->setOrientationParameter()V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -1196,38 +1204,38 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
-    check-cast v0, Ls3/a;
+    check-cast v0, Lu3/a;
 
-    iget v0, v0, Ls3/a;->c:I
+    iget v0, v0, Lu3/a;->c:I
 
     const/4 v1, -0x1
 
     if-eq v0, v1, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->K()Z
+    invoke-interface {v0}, Lu3/k;->K()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->q()I
+    invoke-interface {v0}, Lu3/k;->p()I
 
     move-result v0
 
@@ -1243,18 +1251,18 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera/module/BaseModule;->updatePreferenceInWorkThread([I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraSetupScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v1, LA3/L0;
+    new-instance v1, LC/k1;
 
-    const/16 v2, 0x1d
+    const/16 v2, 0x13
 
-    invoke-direct {v1, p0, v2}, LA3/L0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/k1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_2
     :goto_0
@@ -1268,11 +1276,11 @@
 
     iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
-    new-instance v1, LA/j3;
+    new-instance v1, LC/s1;
 
     const/16 v2, 0x16
 
-    invoke-direct {v1, p0, v2}, LA/j3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/s1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1286,48 +1294,48 @@
 
     invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->keepScreenOn()V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     const/4 v1, 0x1
 
-    invoke-interface {v0, v1}, Ls3/j;->c1(Z)V
+    invoke-interface {v0, v1}, Lu3/k;->c1(Z)V
 
-    invoke-static {}, LV3/P0;->a()LV3/P0;
+    invoke-static {}, LX3/P0;->a()LX3/P0;
 
     move-result-object v0
 
-    invoke-interface {v0, p0}, LV3/P0;->Ng(Lcom/android/camera/module/M;)V
+    invoke-interface {v0, p0}, LX3/P0;->Ng(Lcom/android/camera/module/H;)V
 
-    iget-object v2, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
     if-eqz v2, :cond_0
 
-    invoke-interface {v2}, LY3/d;->k2()V
+    invoke-interface {v2}, La4/d;->j2()V
 
     invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getActivityOpt()Ljava/util/Optional;
 
     move-result-object v2
 
-    new-instance v3, LA3/a2;
+    new-instance v3, LP0/f;
 
-    const/16 v4, 0x12
+    const/16 v4, 0x16
 
-    invoke-direct {v3, p0, v4}, LA3/a2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p0, v4}, LP0/f;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v2, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_0
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Loc/c;->q()V
+    invoke-virtual {v2}, Lqc/c;->o()V
 
-    invoke-interface {v0}, LV3/P0;->onStart()V
+    invoke-interface {v0}, LX3/P0;->onStart()V
 
     invoke-virtual {p0, v1}, Lcom/android/camera/module/BaseModule;->listenPhoneState(Z)V
 
-    iget-object v5, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mBeautyValues:Lcom/android/camera/fragment/beauty/o;
+    iget-object v5, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mBeautyValues:Lcom/android/camera/fragment/beauty/k;
 
     sget-object v8, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
@@ -1339,7 +1347,7 @@
 
     move-object v3, p0
 
-    invoke-virtual/range {v3 .. v8}, Lcom/android/camera/module/BaseModule;->trackGeneralInfo(ZLcom/android/camera/fragment/beauty/o;ZILjava/lang/Boolean;)V
+    invoke-virtual/range {v3 .. v8}, Lcom/android/camera/module/BaseModule;->trackGeneralInfo(ZLcom/android/camera/fragment/beauty/k;ZILjava/lang/Boolean;)V
 
     return-void
 .end method
@@ -1355,9 +1363,9 @@
 .method private trackLiveVideoParams()V
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
-    invoke-interface {p0}, LY3/c;->w1()V
+    invoke-interface {p0}, La4/c;->w1()V
 
     return-void
 .end method
@@ -1365,19 +1373,19 @@
 .method private updateDeviceOrientation()V
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->C0()LZ5/H;
+    invoke-interface {v0}, Lu3/k;->C0()Lb6/F;
 
     move-result-object v0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Ls3/b;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mAppStateMgr:Lu3/b;
 
-    check-cast p0, Ls3/a;
+    check-cast p0, Lu3/a;
 
-    iget p0, p0, Ls3/a;->c:I
+    iget p0, p0, Lu3/a;->c:I
 
-    invoke-virtual {v0, p0}, LZ5/H;->y(I)V
+    invoke-virtual {v0, p0}, Lb6/F;->y(I)V
 
     return-void
 .end method
@@ -1421,9 +1429,9 @@
 .method private updateFocusMode()V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
@@ -1431,13 +1439,13 @@
 
     move-result v1
 
-    invoke-interface {v0, v1}, LF3/t;->j0(I)I
+    invoke-interface {v0, v1}, LH3/r;->j0(I)I
 
     move-result v0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0, v0}, Ls3/j;->j0(I)V
+    invoke-interface {p0, v0}, Lu3/k;->j0(I)V
 
     return-void
 .end method
@@ -1445,9 +1453,9 @@
 .method private updateFpsRange()V
     .locals 2
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Ls3/j;->C0()LZ5/H;
+    invoke-interface {p0}, Lu3/k;->C0()Lb6/F;
 
     move-result-object p0
 
@@ -1461,7 +1469,7 @@
 
     invoke-direct {v0, v1, v1}, Landroid/util/Range;-><init>(Ljava/lang/Comparable;Ljava/lang/Comparable;)V
 
-    invoke-virtual {p0, v0}, LZ5/H;->J(Landroid/util/Range;)V
+    invoke-virtual {p0, v0}, Lb6/F;->J(Landroid/util/Range;)V
 
     return-void
 .end method
@@ -1469,25 +1477,25 @@
 .method private updatePictureAndPreviewSize()V
     .locals 7
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->getCapabilities()LZ5/d;
+    invoke-interface {v0}, Lu3/k;->getCapabilities()Lb6/c;
 
     move-result-object v0
 
-    iget v1, v0, LZ5/d;->b:I
+    iget v1, v0, Lb6/c;->b:I
 
     const-class v2, Landroid/graphics/SurfaceTexture;
 
-    invoke-virtual {v0, v1, v2}, LZ5/d;->c0(ILjava/lang/Class;)Ljava/util/List;
+    invoke-virtual {v0, v1, v2}, Lb6/c;->c0(ILjava/lang/Class;)Ljava/util/List;
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     new-instance v2, Landroid/util/Size;
 
@@ -1497,7 +1505,7 @@
 
     invoke-direct {v2, v3, v4}, Landroid/util/Size;-><init>(II)V
 
-    invoke-interface {v1, v2}, Ls3/j;->N(Landroid/util/Size;)V
+    invoke-interface {v1, v2}, Lu3/k;->N(Landroid/util/Size;)V
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -1505,9 +1513,9 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v2, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v2, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v2}, Ls3/j;->A()Landroid/util/Size;
+    invoke-interface {v2}, Lu3/k;->A()Landroid/util/Size;
 
     move-result-object v2
 
@@ -1529,31 +1537,31 @@
 
     invoke-static {v4, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     const/4 v3, 0x0
 
-    invoke-interface {v1, v3}, Ls3/j;->F0(Landroid/util/Size;)V
+    invoke-interface {v1, v3}, Lu3/k;->F0(Landroid/util/Size;)V
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v1}, Ls3/j;->getCapabilities()LZ5/d;
+    invoke-interface {v1}, Lu3/k;->getCapabilities()Lb6/c;
 
     move-result-object v1
 
     const v3, 0x3fe38e38
 
-    invoke-static {v3, v1}, Lcom/android/camera/data/data/j;->I(FLZ5/d;)F
+    invoke-static {v3, v1}, Lcom/android/camera/data/data/j;->I(FLb6/c;)F
 
     move-result v1
 
     float-to-double v5, v1
 
-    sget v1, Ls0/e;->f:I
+    sget v1, Lu0/d;->f:I
 
-    sget v3, Ls0/e;->g:I
+    sget v3, Lu0/d;->g:I
 
-    invoke-static {v0, v5, v6, v1, v3}, Lv3/m;->e(Ljava/util/List;DII)Landroid/util/Size;
+    invoke-static {v0, v5, v6, v1, v3}, Lx3/o;->e(Ljava/util/List;DII)Landroid/util/Size;
 
     move-result-object v0
 
@@ -1599,12 +1607,12 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->S()Z
+    invoke-interface {v0}, Lu3/k;->S()Z
 
     move-result v0
 
@@ -1614,19 +1622,19 @@
 
     const/4 v3, 0x0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->getCapabilities()LZ5/d;
+    invoke-interface {v0}, Lu3/k;->getCapabilities()Lb6/c;
 
     move-result-object v0
 
-    invoke-static {v0}, LZ5/e;->N0(LZ5/d;)Z
+    invoke-static {v0}, Lb6/d;->N0(Lb6/c;)Z
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     const-string v0, "videoStabilization: EIS"
 
@@ -1634,88 +1642,80 @@
 
     invoke-static {v2, v0, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->C0()LZ5/H;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v3}, LZ5/H;->C(Z)V
-
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
-
-    invoke-interface {v0}, Ls3/j;->C0()LZ5/H;
+    invoke-interface {v0}, Lu3/k;->C0()Lb6/F;
 
     move-result-object v0
 
-    invoke-virtual {v0, v1}, LZ5/H;->B(Z)V
+    invoke-virtual {v0, v3}, Lb6/F;->C(Z)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->getCapabilities()LZ5/d;
+    invoke-interface {v0}, Lu3/k;->C0()Lb6/F;
 
     move-result-object v0
 
-    invoke-static {v0}, LZ5/e;->N0(LZ5/d;)Z
+    invoke-virtual {v0, v1}, Lb6/F;->B(Z)V
+
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
+
+    invoke-interface {v0}, Lu3/k;->getCapabilities()Lb6/c;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lb6/d;->N0(Lb6/c;)Z
 
     move-result v0
 
-    if-nez v0, :cond_2
+    if-nez v0, :cond_1
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {p0}, Lcom/android/camera/module/N;->i8()Lo5/f;
+    invoke-interface {p0}, Lcom/android/camera/module/I;->e8()Lq5/f;
 
     move-result-object p0
 
     const v0, 0x3f4ccccd    # 0.8f
 
-    invoke-virtual {p0, v0, v0}, Lo5/f;->m(FF)V
-
-    goto :goto_0
+    invoke-virtual {p0, v0, v0}, Lq5/f;->m(FF)V
 
     :cond_1
+    :goto_0
+    return-void
+
+    :cond_2
     const-string v0, "videoStabilization: OIS"
 
     new-array v4, v3, [Ljava/lang/Object;
 
     invoke-static {v2, v0, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->C0()LZ5/H;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v3}, LZ5/H;->B(Z)V
-
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
-
-    invoke-interface {v0}, Ls3/j;->C0()LZ5/H;
+    invoke-interface {v0}, Lu3/k;->C0()Lb6/F;
 
     move-result-object v0
 
-    invoke-virtual {v0, v1}, LZ5/H;->C(Z)V
+    invoke-virtual {v0, v3}, Lb6/F;->B(Z)V
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Lcom/android/camera/module/N;->i8()Lo5/f;
+    invoke-interface {v0}, Lu3/k;->C0()Lb6/F;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Lb6/F;->C(Z)V
+
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
+
+    invoke-interface {p0}, Lcom/android/camera/module/I;->e8()Lq5/f;
 
     move-result-object p0
 
     const/high16 v0, 0x3f800000    # 1.0f
 
-    invoke-virtual {p0, v0, v0}, Lo5/f;->m(FF)V
-
-    :cond_2
-    :goto_0
-    return-void
-.end method
-
-.method public static synthetic v9(Landroidx/fragment/app/FragmentActivity;)V
-    .locals 0
-
-    invoke-static {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->lambda$showAuthError$2(Landroidx/fragment/app/FragmentActivity;)V
+    invoke-virtual {p0, v0, v0}, Lq5/f;->m(FF)V
 
     return-void
 .end method
@@ -1747,34 +1747,35 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-super {p0}, Lcom/android/camera/module/BaseModule;->checkDisplayOrientation()V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Ls3/j;->r0()I
+    invoke-interface {p0}, Lu3/k;->r0()I
 
     move-result p0
 
-    invoke-interface {v0, p0}, LF3/t;->H0(I)V
+    invoke-interface {v0, p0}, LH3/r;->H0(I)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -1797,80 +1798,80 @@
 .method public closeCamera()V
     .locals 3
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, LZ5/a;->C0(LZ5/a$f;)V
+    invoke-virtual {v0, v1}, Lb6/a;->C0(Lb6/a$f;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
-
-    move-result-object v0
-
-    iput-object v1, v0, LZ5/a;->b:LA/J2;
-
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
-
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
-    invoke-virtual {v0, v1}, LZ5/a;->I0(LZ5/a$c;)V
+    iput-object v1, v0, Lb6/a;->b:LC/m2;
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Lb6/a;->I0(Lb6/a$c;)V
+
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
+
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
     const/4 v2, 0x1
 
-    invoke-virtual {v0, v2}, LZ5/a;->k1(Z)V
+    invoke-virtual {v0, v2}, Lb6/a;->k1(Z)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0, v1}, Ls3/j;->j(LZ5/a;)V
+    invoke-interface {v0, v1}, Lu3/k;->Y(Lb6/a;)V
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
     const/4 v1, 0x0
 
-    invoke-interface {v0, v1}, LF3/t;->m0(Z)V
+    invoke-interface {v0, v1}, LH3/r;->n0(Z)V
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {p0}, Lu3/k;->Z()LH3/r;
 
     move-result-object p0
 
-    invoke-interface {p0}, LF3/t;->destroy()V
+    invoke-interface {p0}, LH3/r;->destroy()V
 
     :cond_1
     return-void
@@ -1995,9 +1996,9 @@
     goto/16 :goto_0
 
     :pswitch_1
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Ls3/j;->e0()V
+    invoke-interface {p0}, Lu3/k;->f0()V
 
     goto/16 :goto_0
 
@@ -2036,20 +2037,20 @@
     goto :goto_0
 
     :cond_3
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getExposureModeManager()LP/g;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getExposureModeManager()LR/h;
 
     move-result-object p0
 
-    invoke-interface {p0}, LP/g;->l()V
+    invoke-interface {p0}, LR/h;->l()V
 
     goto :goto_0
 
     :cond_4
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getApertureManager()LP/f;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getApertureManager()LR/g;
 
     move-result-object p0
 
-    invoke-interface {p0}, LP/f;->s()V
+    invoke-interface {p0}, LR/g;->s()V
 
     goto :goto_0
 
@@ -2074,11 +2075,11 @@
     goto :goto_0
 
     :cond_9
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getZoomManager()LV5/a;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getZoomManager()LX5/a;
 
     move-result-object p0
 
-    invoke-interface {p0}, LV5/a;->f1()V
+    invoke-interface {p0}, LX5/a;->g1()V
 
     goto :goto_0
 
@@ -2094,13 +2095,13 @@
     goto :goto_0
 
     :cond_c
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getCameraManager()Ls3/j;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getCameraManager()Lu3/k;
 
     move-result-object p0
 
     const/4 p1, 0x0
 
-    invoke-interface {p0, p1}, Ls3/j;->A0(Z)V
+    invoke-interface {p0, p1}, Lu3/k;->A0(Z)V
 
     goto :goto_0
 
@@ -2135,11 +2136,11 @@
 .method public doReverse()V
     .locals 2
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, LY3/d;->isRecording()Z
+    invoke-interface {v0}, La4/d;->isRecording()Z
 
     move-result v0
 
@@ -2151,9 +2152,9 @@
 
     invoke-static {v0, v1}, Lcom/android/camera/log/LogK;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
-    invoke-interface {p0}, LY3/d;->w()V
+    invoke-interface {p0}, La4/d;->w()V
 
     :cond_0
     return-void
@@ -2167,12 +2168,12 @@
     return-wide v0
 .end method
 
-.method public getColorSpaceDescriptionInner()LUe/a$j;
+.method public getColorSpaceDescriptionInner()LWe/a$j;
     .locals 0
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    sget-object p0, LUe/a$j;->c:LUe/a$j;
+    sget-object p0, LWe/a$j;->c:LWe/a$j;
 
     return-object p0
 .end method
@@ -2185,7 +2186,7 @@
     return-wide v0
 .end method
 
-.method public bridge synthetic getModuleDeviceParam()Lc1/q;
+.method public bridge synthetic getModuleDeviceParam()Le1/o;
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -2263,11 +2264,11 @@
 
     move-result-object p1
 
-    new-instance p2, La2/c;
+    new-instance p2, Lb2/e;
 
-    const/16 v1, 0x1c
+    const/16 v1, 0x1b
 
-    invoke-direct {p2, v1}, La2/c;-><init>(I)V
+    invoke-direct {p2, v1}, Lb2/e;-><init>(I)V
 
     invoke-virtual {p1, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2313,11 +2314,11 @@
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/features/mode/cinematic/d;
+    new-instance p1, LXe/b;
 
-    const/16 p2, 0x14
+    const/16 p2, 0x1c
 
-    invoke-direct {p1, p2}, Lcom/android/camera/features/mode/cinematic/d;-><init>(I)V
+    invoke-direct {p1, p2}, LXe/b;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2353,9 +2354,9 @@
 
     if-nez v0, :cond_1
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Ls3/j;->q()I
+    invoke-interface {p0}, Lu3/k;->p()I
 
     move-result p0
 
@@ -2368,13 +2369,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2449,11 +2449,11 @@
 .method public isRecording()Z
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0}, LY3/d;->isRecording()Z
+    invoke-interface {p0}, La4/d;->isRecording()Z
 
     move-result p0
 
@@ -2461,12 +2461,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2560,13 +2559,13 @@
 
     sget-object p1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sASDScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v0, LA/d4;
+    new-instance v0, LC/a1;
 
-    const/16 v1, 0x19
+    const/16 v1, 0x15
 
-    invoke-direct {v0, p0, v1}, LA/d4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/a1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {p1, v0}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p1, v0}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method
@@ -2607,9 +2606,9 @@
 
     invoke-super {p0}, Lcom/android/camera/module/BaseModule;->onActive()V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {v0}, Lcom/android/camera/module/N;->ui()Lcom/android/camera/SensorStateManager;
+    invoke-interface {v0}, Lcom/android/camera/module/I;->vi()Lcom/android/camera/SensorStateManager;
 
     move-result-object v0
 
@@ -2631,9 +2630,9 @@
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->sendEmptyMessage(I)Z
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {v0}, Lcom/android/camera/module/N;->ui()Lcom/android/camera/SensorStateManager;
+    invoke-interface {v0}, Lcom/android/camera/module/I;->vi()Lcom/android/camera/SensorStateManager;
 
     move-result-object v0
 
@@ -2646,7 +2645,7 @@
     return-void
 .end method
 
-.method public bridge synthetic onActivityResult(Lcom/android/camera/module/N;IILandroid/content/Intent;)V
+.method public bridge synthetic onActivityResult(Lcom/android/camera/module/I;IILandroid/content/Intent;)V
     .locals 0
 
     return-void
@@ -2661,7 +2660,7 @@
 .method public onBackPressed()Z
     .locals 2
 
-    invoke-static {}, LY3/g;->a()LY3/g;
+    invoke-static {}, La4/g;->a()La4/g;
 
     move-result-object v0
 
@@ -2679,7 +2678,7 @@
 
     if-eq p0, v1, :cond_0
 
-    invoke-interface {v0}, LY3/g;->p()V
+    invoke-interface {v0}, La4/g;->p()V
 
     :cond_0
     const/4 p0, 0x1
@@ -2694,7 +2693,7 @@
     return p0
 .end method
 
-.method public bridge synthetic onButtonStatusFocused(LG9/a;)V
+.method public bridge synthetic onButtonStatusFocused(LH9/a;)V
     .locals 0
 
     return-void
@@ -2705,7 +2704,7 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    invoke-static {}, Ljc/L;->c()Z
+    invoke-static {}, Llc/L;->c()Z
 
     move-result v0
 
@@ -2748,19 +2747,19 @@
 
     invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->initializeFocusManager()V
 
-    sget-object v0, LX/j;->j:[I
+    sget-object v0, LZ/j;->j:[I
 
     invoke-virtual {p0, v0}, Lcom/android/camera/module/BaseModule;->updatePreferenceTrampoline([I)V
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->startPreview()V
 
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object v0
 
     const-class v2, Lcom/android/camera/data/observeable/c;
 
-    invoke-virtual {v0, v2}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {v0, v2}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object v0
 
@@ -2806,13 +2805,13 @@
     return-void
 .end method
 
-.method public bridge synthetic onCaptureProgress(LZ5/W0;Landroid/hardware/camera2/CaptureResult;)V
+.method public bridge synthetic onCaptureProgress(Lb6/W0;Landroid/hardware/camera2/CaptureResult;)V
     .locals 0
 
     return-void
 .end method
 
-.method public bridge synthetic onCaptureShutter(LZ5/W0;)V
+.method public bridge synthetic onCaptureShutter(Lb6/W0;)V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -2823,7 +2822,7 @@
     return-void
 .end method
 
-.method public onCaptureStart(Laa/o;LZ5/O;)Laa/o;
+.method public onCaptureStart(Lca/n;Lb6/M;)Lca/n;
     .locals 0
 
     return-object p1
@@ -2898,7 +2897,7 @@
 
     sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    invoke-virtual {p1}, Lcom/android/camera/module/loader/camera2/FocusTask;->b()J
+    invoke-virtual {p1}, Lcom/android/camera/module/loader/camera2/FocusTask;->a()J
 
     move-result-wide v4
 
@@ -2929,7 +2928,7 @@
 
     if-eqz v0, :cond_3
 
-    return-void
+    goto :goto_1
 
     :cond_3
     invoke-virtual {p1}, Lcom/android/camera/module/loader/camera2/FocusTask;->c()Z
@@ -2946,7 +2945,7 @@
     const/4 v0, 0x0
 
     :goto_0
-    sget-boolean v1, Lt6/b;->b:Z
+    sget-boolean v1, Lv6/b;->b:Z
 
     if-eqz v1, :cond_5
 
@@ -2955,9 +2954,9 @@
     invoke-static {v2, v0}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_5
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->q()I
+    invoke-interface {v0}, Lu3/k;->p()I
 
     move-result v0
 
@@ -2968,20 +2967,20 @@
     if-ne v0, v3, :cond_9
 
     :cond_6
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {p0}, Lu3/k;->Z()LH3/r;
 
     move-result-object p0
 
-    invoke-interface {p0, p1}, LF3/t;->o0(Lcom/android/camera/module/loader/camera2/FocusTask;)V
+    invoke-interface {p0, p1}, LH3/r;->p0(Lcom/android/camera/module/loader/camera2/FocusTask;)V
 
-    goto :goto_1
+    return-void
 
     :cond_7
     sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    invoke-virtual {p1}, Lcom/android/camera/module/loader/camera2/FocusTask;->b()J
+    invoke-virtual {p1}, Lcom/android/camera/module/loader/camera2/FocusTask;->a()J
 
     move-result-wide v4
 
@@ -3007,42 +3006,42 @@
 
     invoke-static {v2, v0}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
-    invoke-interface {v0}, LF3/t;->A0()Z
+    invoke-interface {v0}, LH3/r;->A0()Z
 
     move-result v0
 
     if-nez v0, :cond_8
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->q()I
+    invoke-interface {v0}, Lu3/k;->p()I
 
     move-result v0
 
     if-eq v0, v3, :cond_8
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0, v1}, Ls3/j;->e(I)V
+    invoke-interface {v0, v1}, Lu3/k;->e(I)V
 
     :cond_8
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
-    invoke-interface {v0, p1}, LF3/t;->o0(Lcom/android/camera/module/loader/camera2/FocusTask;)V
+    invoke-interface {v0, p1}, LH3/r;->p0(Lcom/android/camera/module/loader/camera2/FocusTask;)V
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {p0}, Lcom/android/camera/module/N;->ui()Lcom/android/camera/SensorStateManager;
+    invoke-interface {p0}, Lcom/android/camera/module/I;->vi()Lcom/android/camera/SensorStateManager;
 
     move-result-object p0
 
@@ -3068,26 +3067,26 @@
 
     invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v1}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v1}, Lu3/k;->Z()LH3/r;
 
     move-result-object v1
 
     if-eqz v1, :cond_0
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v1}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v1}, Lu3/k;->Z()LH3/r;
 
     move-result-object v1
 
-    invoke-interface {v1}, LF3/t;->Y0()V
+    invoke-interface {v1}, LH3/r;->Y0()V
 
     :cond_0
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {v1}, Lcom/android/camera/module/N;->ui()Lcom/android/camera/SensorStateManager;
+    invoke-interface {v1}, Lcom/android/camera/module/I;->vi()Lcom/android/camera/SensorStateManager;
 
     move-result-object v1
 
@@ -3106,9 +3105,9 @@
     invoke-virtual {v1, v2}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
 
     :cond_1
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {p0}, Lcom/android/camera/module/N;->ui()Lcom/android/camera/SensorStateManager;
+    invoke-interface {p0}, Lcom/android/camera/module/I;->vi()Lcom/android/camera/SensorStateManager;
 
     move-result-object p0
 
@@ -3122,9 +3121,9 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {v0}, Ls3/f;->isPaused()Z
+    invoke-interface {v0}, Lu3/g;->isPaused()Z
 
     move-result v0
 
@@ -3132,12 +3131,12 @@
 
     if-eqz v0, :cond_0
 
-    return v1
+    goto/16 :goto_2
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->K()Z
+    invoke-interface {v0}, Lu3/k;->K()Z
 
     move-result v0
 
@@ -3152,11 +3151,11 @@
 
     const/16 v3, 0x18
 
-    if-eq p1, v3, :cond_5
+    if-eq p1, v3, :cond_4
 
     const/16 v4, 0x19
 
-    if-eq p1, v4, :cond_5
+    if-eq p1, v4, :cond_4
 
     const/16 v4, 0x1b
 
@@ -3168,9 +3167,9 @@
 
     const/16 v4, 0x57
 
-    if-eq p1, v4, :cond_5
+    if-eq p1, v4, :cond_4
 
-    if-eq p1, v0, :cond_5
+    if-eq p1, v0, :cond_4
 
     goto :goto_3
 
@@ -3185,15 +3184,15 @@
 
     if-eqz p1, :cond_3
 
-    invoke-static {}, LY3/g;->a()LY3/g;
+    invoke-static {}, La4/g;->a()La4/g;
 
     move-result-object p0
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_9
 
-    invoke-interface {p0}, LY3/g;->X()V
+    invoke-interface {p0}, La4/g;->Z()V
 
-    goto :goto_0
+    return v1
 
     :cond_3
     invoke-virtual {p0, p2}, Lcom/android/camera/module/BaseModule;->parseKeyCameraTriggerMode(Landroid/view/KeyEvent;)I
@@ -3204,7 +3203,7 @@
 
     move-result-object v0
 
-    const v2, 0x7f140d6c
+    const v2, 0x7f140e69
 
     invoke-virtual {v0, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -3212,47 +3211,45 @@
 
     invoke-virtual {p0, p1, v0, p2, v1}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->performKeyClicked(ILjava/lang/String;Landroid/view/KeyEvent;Z)V
 
-    :cond_4
-    :goto_0
     return v1
 
-    :cond_5
-    iget-object v4, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    :cond_4
+    iget-object v4, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
-    invoke-interface {v4}, LY3/d;->O()Z
+    invoke-interface {v4}, La4/d;->N()Z
 
     move-result v4
 
     iget-boolean v5, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mIsPreviewing:Z
 
-    if-eqz v5, :cond_6
+    if-eqz v5, :cond_5
 
-    if-eqz v4, :cond_6
+    if-eqz v4, :cond_5
 
     goto :goto_3
 
-    :cond_6
-    if-eq p1, v3, :cond_8
+    :cond_5
+    if-eq p1, v3, :cond_7
 
-    if-ne p1, v0, :cond_7
+    if-ne p1, v0, :cond_6
+
+    goto :goto_0
+
+    :cond_6
+    move v0, v2
 
     goto :goto_1
 
     :cond_7
-    move v0, v2
-
-    goto :goto_2
-
-    :cond_8
-    :goto_1
+    :goto_0
     move v0, v1
 
-    :goto_2
+    :goto_1
     invoke-virtual {p2}, Landroid/view/KeyEvent;->getDevice()Landroid/view/InputDevice;
 
     move-result-object v3
 
-    if-eqz v3, :cond_9
+    if-eqz v3, :cond_8
 
     invoke-virtual {p2}, Landroid/view/KeyEvent;->getDevice()Landroid/view/InputDevice;
 
@@ -3262,13 +3259,15 @@
 
     move-result v2
 
-    :cond_9
+    :cond_8
     invoke-virtual {p0, v0, v1, p2, v2}, Lcom/android/camera/module/BaseModule;->handleVolumeKeyEvent(ZZLandroid/view/KeyEvent;Z)Z
 
     move-result v0
 
     if-eqz v0, :cond_a
 
+    :cond_9
+    :goto_2
     return v1
 
     :cond_a
@@ -3305,11 +3304,11 @@
     return v1
 
     :cond_1
-    invoke-static {}, LV3/h;->a()LV3/h;
+    invoke-static {}, LX3/h;->a()LX3/h;
 
     move-result-object v0
 
-    invoke-interface {v0}, LV3/h;->X0()Z
+    invoke-interface {v0}, LX3/h;->Y0()Z
 
     move-result v0
 
@@ -3337,9 +3336,9 @@
 
     invoke-super {p0, p1, p2, p3, p4}, Lcom/android/camera/module/BaseModule;->onNewUriArrived(Landroid/net/Uri;ZLjava/lang/String;Z)V
 
-    iget-object p2, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object p2, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {p2}, Ls3/f;->D()Z
+    invoke-interface {p2}, Lu3/g;->D()Z
 
     move-result p2
 
@@ -3350,11 +3349,9 @@
     :cond_0
     iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mHandler:Landroid/os/Handler;
 
-    new-instance p2, LDb/f;
+    new-instance p2, LD2/a;
 
-    const/4 p4, 0x4
-
-    invoke-direct {p2, p4, p3, p1}, LDb/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p2, p3, p1}, LD2/a;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
 
     invoke-virtual {p0, p2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -3366,35 +3363,40 @@
 
     invoke-direct {p0, p1, p2}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->setOrientation(II)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0, p1, p2, p3}, LY3/b;->onOrientationChanged(III)V
+    invoke-interface {v0, p1, p2, p3}, La4/b;->onOrientationChanged(III)V
 
     :cond_0
-    iget-object p3, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object p3, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {p3}, Ls3/f;->t()Z
+    invoke-interface {p3}, Lu3/g;->t()Z
 
     move-result p3
 
-    if-eqz p3, :cond_1
+    if-eqz p3, :cond_2
 
-    iget-object p3, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object p3, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {p3}, Lcom/android/camera/module/N;->ui()Lcom/android/camera/SensorStateManager;
+    invoke-interface {p3}, Lcom/android/camera/module/I;->vi()Lcom/android/camera/SensorStateManager;
 
     move-result-object p3
 
     iget-boolean p3, p3, Lcom/android/camera/SensorStateManager;->d:Z
 
-    if-eqz p3, :cond_2
+    if-eqz p3, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    invoke-direct {p0, p1, p2}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->setOrientation(II)V
+    return-void
 
     :cond_2
+    :goto_0
+    invoke-direct {p0, p1, p2}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->setOrientation(II)V
+
     return-void
 .end method
 
@@ -3403,13 +3405,13 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    invoke-static {}, LV3/P0;->a()LV3/P0;
+    invoke-static {}, LX3/P0;->a()LX3/P0;
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
-    invoke-interface {v1}, LY3/d;->isRecording()Z
+    invoke-interface {v1}, La4/d;->isRecording()Z
 
     move-result v1
 
@@ -3417,9 +3419,9 @@
 
     if-eqz v1, :cond_0
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
-    invoke-interface {p0}, LY3/d;->W4()V
+    invoke-interface {p0}, La4/d;->Y4()V
 
     if-eqz v0, :cond_1
 
@@ -3427,16 +3429,16 @@
 
     invoke-static {v2, p0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {v0}, LV3/P0;->onPause()V
+    invoke-interface {v0}, LX3/P0;->onPause()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->trackLiveRecordingParams()V
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
-    invoke-interface {p0}, LY3/d;->R0()V
+    invoke-interface {p0}, La4/d;->R0()V
 
     if-eqz v0, :cond_1
 
@@ -3444,10 +3446,9 @@
 
     invoke-static {v2, p0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {v0}, LV3/P0;->onResume()V
+    invoke-interface {v0}, LX3/P0;->onResume()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -3490,9 +3491,9 @@
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {p1}, Lcom/android/camera/module/N;->Fe()Z
+    invoke-interface {p1}, Lcom/android/camera/module/I;->Je()Z
 
     move-result p1
 
@@ -3525,9 +3526,9 @@
 
     if-eqz p1, :cond_1
 
-    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {p1}, Ls3/f;->D()Z
+    invoke-interface {p1}, Lu3/g;->D()Z
 
     move-result p1
 
@@ -3556,25 +3557,25 @@
 
     move-result-object v0
 
-    new-instance v1, LA3/D;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/b1;
 
-    const/16 v2, 0x1d
+    const/4 v2, 0x6
 
-    invoke-direct {v1, p0, v2}, LA3/D;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lcom/android/camera2/compat/theme/custom/mm/top/b1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/P0;->a()LV3/P0;
+    invoke-static {}, LX3/P0;->a()LX3/P0;
 
     move-result-object v0
 
-    invoke-interface {v0}, LV3/P0;->onFinish()V
+    invoke-interface {v0}, LX3/P0;->onFinish()V
 
     const/4 v0, 0x0
 
     iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mIsPreviewing:Z
 
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object v1
 
@@ -3582,7 +3583,7 @@
 
     const/4 v2, 0x0
 
-    invoke-interface {v1, v2, v0, v0}, LV3/B;->r1(Lcom/xiaomi/microfilm/vlog/vv/VVItem;ZZ)V
+    invoke-interface {v1, v2, v0, v0}, LX3/B;->r1(Lcom/xiaomi/microfilm/vlog/vv/VVItem;ZZ)V
 
     :cond_0
     invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->doLaterReleaseIfNeed()V
@@ -3597,25 +3598,25 @@
 
     move-result-object v0
 
-    new-instance v1, LA/R1;
+    new-instance v1, LH1/b;
 
-    const/16 v2, 0x1c
+    const/16 v2, 0x11
 
-    invoke-direct {v1, p0, v2}, LA/R1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LH1/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/P0;->a()LV3/P0;
+    invoke-static {}, LX3/P0;->a()LX3/P0;
 
     move-result-object v0
 
-    invoke-interface {v0}, LV3/P0;->onFinish()V
+    invoke-interface {v0}, LX3/P0;->onFinish()V
 
     const/4 v0, 0x0
 
     iput-boolean v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mIsPreviewing:Z
 
-    invoke-static {}, LV3/B;->a()LV3/B;
+    invoke-static {}, LX3/B;->a()LX3/B;
 
     move-result-object v1
 
@@ -3625,7 +3626,7 @@
 
     const/4 v3, 0x0
 
-    invoke-interface {v1, v3, v0, v2}, LV3/B;->r1(Lcom/xiaomi/microfilm/vlog/vv/VVItem;ZZ)V
+    invoke-interface {v1, v3, v0, v2}, LX3/B;->r1(Lcom/xiaomi/microfilm/vlog/vv/VVItem;ZZ)V
 
     :cond_0
     invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->doLaterReleaseIfNeed()V
@@ -3646,7 +3647,7 @@
 
     if-ne p1, p0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/RuntimeException;
@@ -3666,7 +3667,6 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/module/BaseModule;->updatePreferenceInWorkThread([I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -3679,9 +3679,9 @@
 .method public onShutterButtonClick(I)Z
     .locals 4
 
-    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object p1, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {p1}, Ls3/f;->D()Z
+    invoke-interface {p1}, Lu3/g;->D()Z
 
     move-result p1
 
@@ -3698,13 +3698,13 @@
 
     invoke-static {p1, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
     const/4 v2, 0x1
 
     if-eqz v1, :cond_1
 
-    invoke-interface {v1}, LY3/d;->rc()I
+    invoke-interface {v1}, La4/d;->tc()I
 
     move-result v1
 
@@ -3731,7 +3731,7 @@
 
     invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->stopVideoRecording(Z)V
 
-    goto :goto_1
+    return v2
 
     :cond_3
     invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->checkCallingState()Z
@@ -3746,13 +3746,13 @@
 
     invoke-static {p1, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/P0;->a()LV3/P0;
+    invoke-static {}, LX3/P0;->a()LX3/P0;
 
     move-result-object p1
 
-    invoke-interface {p1, p0}, LV3/P0;->Ng(Lcom/android/camera/module/M;)V
+    invoke-interface {p1, p0}, LX3/P0;->Ng(Lcom/android/camera/module/H;)V
 
-    invoke-interface {p1}, LV3/P0;->N7()V
+    invoke-interface {p1}, LX3/P0;->H4()V
 
     return v0
 
@@ -3763,13 +3763,13 @@
 
     invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->startVideoRecording()V
 
-    invoke-static {}, LV3/h;->a()LV3/h;
+    invoke-static {}, LX3/h;->a()LX3/h;
 
     move-result-object p0
 
     if-eqz p0, :cond_5
 
-    invoke-interface {p0}, LV3/h;->bf()V
+    invoke-interface {p0}, LX3/h;->ef()V
 
     :cond_5
     :goto_1
@@ -3807,37 +3807,37 @@
 .method public onSingleTapUp(IIZ)V
     .locals 3
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {v0}, Ls3/f;->isPaused()Z
+    invoke-interface {v0}, Lu3/g;->isPaused()Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LZ5/a;->Y()Z
+    invoke-virtual {v0}, Lb6/a;->Y()Z
 
     move-result v0
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->q()I
+    invoke-interface {v0}, Lu3/k;->p()I
 
     move-result v0
 
@@ -3845,17 +3845,17 @@
 
     if-eq v0, v1, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->q()I
+    invoke-interface {v0}, Lu3/k;->p()I
 
     move-result v0
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->K()Z
+    invoke-interface {v0}, Lu3/k;->K()Z
 
     move-result v0
 
@@ -3870,18 +3870,18 @@
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
-    invoke-static {}, LV3/o0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera/module/K;
+    new-instance v1, Lcom/android/camera/features/mode/capture/j;
 
-    const/16 v2, 0xe
+    const/16 v2, 0x11
 
-    invoke-direct {v1, v2}, Lcom/android/camera/module/K;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/capture/j;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -3967,9 +3967,9 @@
     return v1
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {p0}, Ls3/f;->D()Z
+    invoke-interface {p0}, Lu3/g;->D()Z
 
     move-result p0
 
@@ -3996,45 +3996,45 @@
 .method public pausePreview()V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->C0()LZ5/H;
+    invoke-interface {v0}, Lu3/k;->C0()Lb6/F;
 
     move-result-object v0
 
-    iget-object v0, v0, LZ5/H;->a:LZ5/I;
+    iget-object v0, v0, Lb6/F;->a:Lb6/G;
 
-    iget v0, v0, LZ5/I;->h0:I
+    iget v0, v0, Lb6/G;->h0:I
 
     const/4 v1, 0x2
 
     if-ne v0, v1, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LZ5/a;->j()V
+    invoke-virtual {v0}, Lb6/a;->j()V
 
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LZ5/a;->i0()V
+    invoke-virtual {v0}, Lb6/a;->i0()V
 
     :goto_0
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     const/4 v0, 0x0
 
-    invoke-interface {p0, v0}, Ls3/j;->e(I)V
+    invoke-interface {p0, v0}, Lu3/k;->e(I)V
 
     return-void
 .end method
@@ -4094,62 +4094,62 @@
 
     invoke-super {p0}, Lcom/android/camera/module/BaseModule;->registerProtocol()V
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/p;
+    const-class v1, LX3/p;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
-    const-class v1, LV3/T0;
+    const-class v1, LX3/T0;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
-    const-class v1, LV3/I;
+    const-class v1, LX3/I;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->t()Z
+    invoke-static {}, LI7/c;->t()Z
 
     move-result v0
 
-    const-class v1, LV3/P0;
+    const-class v1, LX3/P0;
 
-    const-class v2, LV3/G0;
+    const-class v2, LX3/G0;
 
-    const-class v3, LV3/B;
+    const-class v3, LX3/B;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getModuleCallback()Lcom/android/camera/module/N;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getModuleCallback()Lcom/android/camera/module/I;
 
     move-result-object p0
 
-    invoke-interface {p0}, Lcom/android/camera/module/N;->K2()Lz3/b;
+    invoke-interface {p0}, Lcom/android/camera/module/I;->K2()LB3/b;
 
     move-result-object p0
 
-    const-class v0, LV3/v0;
+    const-class v0, LX3/v0;
 
     filled-new-array {v3, v0, v2, v1}, [Ljava/lang/Class;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lz3/b;->d([Ljava/lang/Class;)V
+    invoke-virtual {p0, v0}, LB3/b;->d([Ljava/lang/Class;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getModuleCallback()Lcom/android/camera/module/N;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getModuleCallback()Lcom/android/camera/module/I;
 
     move-result-object p0
 
-    invoke-interface {p0}, Lcom/android/camera/module/N;->K2()Lz3/b;
+    invoke-interface {p0}, Lcom/android/camera/module/I;->K2()LB3/b;
 
     move-result-object p0
 
@@ -4157,9 +4157,8 @@
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lz3/b;->d([Ljava/lang/Class;)V
+    invoke-virtual {p0, v0}, LB3/b;->d([Ljava/lang/Class;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4189,11 +4188,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance p1, LA/r0;
+    new-instance p1, LC/e0;
 
     const/16 v1, 0x1a
 
-    invoke-direct {p1, p0, v1}, LA/r0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v1}, LC/e0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -4221,13 +4220,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -4242,7 +4240,7 @@
 
     move-result-object v0
 
-    invoke-static {}, LY3/g;->a()LY3/g;
+    invoke-static {}, La4/g;->a()La4/g;
 
     move-result-object v1
 
@@ -4256,7 +4254,7 @@
 
     invoke-virtual {v0, v4, v3}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
 
-    invoke-interface {v1, v0}, LY3/g;->m(Landroid/content/ContentValues;)V
+    invoke-interface {v1, v0}, La4/g;->m(Landroid/content/ContentValues;)V
 
     iput-boolean v2, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mIsPreviewing:Z
 
@@ -4272,48 +4270,48 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
-
-    move-result-object v0
-
-    invoke-virtual {v0, p0}, LZ5/a;->C0(LZ5/a$f;)V
-
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
-
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
-    invoke-virtual {v0, p0}, LZ5/a;->I0(LZ5/a$c;)V
+    invoke-virtual {v0, p0}, Lb6/a;->C0(Lb6/a$f;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->C0()LZ5/H;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    invoke-virtual {v0, p0}, Lb6/a;->I0(Lb6/a$c;)V
 
-    invoke-interface {v1}, Ls3/j;->A()Landroid/util/Size;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
+
+    invoke-interface {v0}, Lu3/k;->C0()Lb6/F;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
+
+    invoke-interface {v1}, Lu3/k;->A()Landroid/util/Size;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, LZ5/H;->R(Landroid/util/Size;)V
+    invoke-virtual {v0, v1}, Lb6/F;->R(Landroid/util/Size;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {v1}, Lcom/android/camera/module/N;->n0()J
+    invoke-interface {v1}, Lcom/android/camera/module/I;->n0()J
 
     move-result-wide v1
 
-    invoke-interface {v0, v1, v2}, Ls3/f;->x(J)V
+    invoke-interface {v0, v1, v2}, Lu3/g;->x(J)V
 
     const/4 v0, 0x0
 
@@ -4327,11 +4325,11 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->checkDisplayOrientation()V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v1}, Ls3/j;->A()Landroid/util/Size;
+    invoke-interface {v1}, Lu3/k;->A()Landroid/util/Size;
 
     move-result-object v1
 
@@ -4339,9 +4337,9 @@
 
     move-result v1
 
-    iget-object v2, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v2, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v2}, Ls3/j;->A()Landroid/util/Size;
+    invoke-interface {v2}, Lu3/k;->A()Landroid/util/Size;
 
     move-result-object v2
 
@@ -4349,13 +4347,13 @@
 
     move-result v2
 
-    iget-object v3, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v3, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v3}, Ls3/j;->X()I
+    invoke-interface {v3}, Lu3/k;->X()I
 
     move-result v3
 
-    invoke-interface {v0, v1, v2, v3}, LY3/c;->Md(III)V
+    invoke-interface {v0, v1, v2, v3}, La4/c;->Od(III)V
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->isSelectingCapturedResult()Z
 
@@ -4365,17 +4363,17 @@
 
     new-instance v2, Landroid/view/Surface;
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
-    invoke-interface {v0}, LY3/c;->Wa()Landroid/graphics/SurfaceTexture;
+    invoke-interface {v0}, La4/c;->Ua()Landroid/graphics/SurfaceTexture;
 
     move-result-object v0
 
     invoke-direct {v2, v0}, Landroid/view/Surface;-><init>(Landroid/graphics/SurfaceTexture;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v0}, Ls3/j;->v0()LZ5/a;
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
 
     move-result-object v1
 
@@ -4389,28 +4387,29 @@
 
     move-object v7, p0
 
-    invoke-virtual/range {v1 .. v7}, LZ5/a;->c1(Landroid/view/Surface;ILandroid/view/Surface;IZLZ5/a$d;)V
+    invoke-virtual/range {v1 .. v7}, Lb6/a;->c1(Landroid/view/Surface;ILandroid/view/Surface;IZLb6/a$d;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
 .method public startSaveToLocal()V
     .locals 3
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LY3/g;
+    const-class v1, La4/g;
 
-    invoke-virtual {v0, v1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/I0;
+    new-instance v1, LC3/d2;
 
-    const/16 v2, 0x1c
+    const/16 v2, 0x11
 
-    invoke-direct {v1, p0, v2}, LA/I0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC3/d2;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -4436,13 +4435,13 @@
 
     invoke-static {v0, p1}, Lcom/android/camera/log/LogK;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LV3/P0;->a()LV3/P0;
+    invoke-static {}, LX3/P0;->a()LX3/P0;
 
     move-result-object p1
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {v0}, Ls3/f;->D()Z
+    invoke-interface {v0}, Lu3/g;->D()Z
 
     move-result v0
 
@@ -4453,23 +4452,23 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
     const/4 v1, 0x0
 
-    invoke-interface {v0, v1}, Ls3/j;->c1(Z)V
+    invoke-interface {v0, v1}, Lu3/k;->c1(Z)V
 
     invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->keepScreenOnAwhile()V
 
-    invoke-interface {p1}, LV3/P0;->onPause()V
+    invoke-interface {p1}, LX3/P0;->onPause()V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
-    invoke-interface {v0}, LY3/d;->W4()V
+    invoke-interface {v0}, La4/d;->Y4()V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:LY3/a;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->mLiveConfigChanges:La4/a;
 
-    invoke-interface {v0}, LY3/d;->O()Z
+    invoke-interface {v0}, La4/d;->N()Z
 
     move-result v0
 
@@ -4479,7 +4478,7 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/mode/LiveModuleSubVV;->showPreview()V
 
-    invoke-interface {p1}, LV3/P0;->onFinish()V
+    invoke-interface {p1}, LX3/P0;->onFinish()V
 
     :cond_1
     invoke-virtual {p0, v1}, Lcom/android/camera/module/BaseModule;->listenPhoneState(Z)V
@@ -4530,33 +4529,33 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, Lcom/android/camera/module/N;->i8()Lo5/f;
+    invoke-interface {v0}, Lcom/android/camera/module/I;->e8()Lq5/f;
 
     move-result-object v0
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Lo5/f;->C(LA/U2;)V
+    invoke-virtual {v0, v1}, Lq5/f;->C(LC/x2;)V
 
-    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object v0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {v0}, Lcom/android/camera/module/N;->i8()Lo5/f;
+    invoke-interface {v0}, Lcom/android/camera/module/I;->e8()Lq5/f;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lo5/f;->requestRender()V
+    invoke-virtual {v0}, Lq5/f;->requestRender()V
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {p0}, Lcom/android/camera/module/N;->K2()Lz3/b;
+    invoke-interface {p0}, Lcom/android/camera/module/I;->K2()LB3/b;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lz3/b;->a()V
+    invoke-virtual {p0}, LB3/b;->a()V
 
     :cond_0
     return-void
@@ -4567,27 +4566,27 @@
 
     invoke-super {p0}, Lcom/android/camera/module/BaseModule;->unRegisterProtocol()V
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/p;
+    const-class v1, LX3/p;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
-    const-class v1, LV3/T0;
+    const-class v1, LX3/T0;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
-    const-class v1, LV3/I;
+    const-class v1, LX3/I;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/N;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCallback:Lcom/android/camera/module/I;
 
-    invoke-interface {p0}, Lcom/android/camera/module/N;->K2()Lz3/b;
+    invoke-interface {p0}, Lcom/android/camera/module/I;->K2()LB3/b;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lz3/b;->c()V
+    invoke-virtual {p0}, LB3/b;->c()V
 
     return-void
 .end method
@@ -4605,35 +4604,35 @@
 
     invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v1}, Ls3/j;->g()Z
+    invoke-interface {v1}, Lu3/k;->g()Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object v1, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {v1}, Ls3/j;->C0()LZ5/H;
+    invoke-interface {v1}, Lu3/k;->C0()Lb6/F;
 
     move-result-object v1
 
-    invoke-virtual {v1, v0}, LZ5/H;->d(Z)V
+    invoke-virtual {v1, v0}, Lb6/F;->d(Z)V
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Ls3/j;
+    iget-object p0, p0, Lcom/android/camera/module/BaseModule;->mCameraManager:Lu3/k;
 
-    invoke-interface {p0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {p0}, Lu3/k;->Z()LH3/r;
 
     move-result-object p0
 
-    invoke-interface {p0, v0}, LF3/t;->m0(Z)V
+    invoke-interface {p0, v0}, LH3/r;->n0(Z)V
 
     return-void
 .end method
 
-.method public bridge synthetic updateColorSpace(LUe/a$j;)V
+.method public bridge synthetic updateColorSpace(LWe/a$j;)V
     .locals 0
 
     return-void
@@ -4642,21 +4641,21 @@
 .method public updateFlashPreference()V
     .locals 2
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/F;
+    const-class v1, Ld0/E;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/F;
+    check-cast v0, Ld0/E;
 
     iget v1, p0, Lcom/android/camera/module/BaseModule;->mModuleIndex:I
 
-    invoke-virtual {v0, v1}, Lb0/F;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ld0/E;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object v0
 

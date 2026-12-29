@@ -309,11 +309,11 @@
 
     move-result-object v0
 
-    new-instance v1, LA3/D;
+    new-instance v1, LA2/g;
 
-    const/16 v2, 0x1a
+    const/16 v2, 0x16
 
-    invoke-direct {v1, p1, v2}, LA3/D;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p1, v2}, LA2/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -321,11 +321,11 @@
 
     move-result-object v0
 
-    new-instance v1, LA3/z0;
+    new-instance v1, LC/l;
 
-    const/16 v2, 0x18
+    const/16 v2, 0x19
 
-    invoke-direct {v1, p1, v2}, LA3/z0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p1, v2}, LC/l;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -355,11 +355,11 @@
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/aid/a;
+    new-instance v0, LC3/n;
 
-    const/4 v1, 0x1
+    const/16 v1, 0xa
 
-    invoke-direct {v0, p1, v1}, Lcom/android/camera2/compat/theme/custom/mm/aid/a;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, p1, v1}, LC3/n;-><init>(Ljava/lang/String;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -378,11 +378,11 @@
 
     move-result-object p0
 
-    new-instance v0, LP1/a;
+    new-instance v0, LC3/y;
 
-    const/16 v1, 0x8
+    const/4 v1, 0x6
 
-    invoke-direct {v0, p1, v1}, LP1/a;-><init>(II)V
+    invoke-direct {v0, p1, v1}, LC3/y;-><init>(II)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -405,11 +405,11 @@
 
     move-result-object p0
 
-    new-instance v0, LA3/T;
+    new-instance v0, LC3/x;
 
-    const/16 v1, 0x8
+    const/4 v1, 0x5
 
-    invoke-direct {v0, p1, v1}, LA3/T;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, p1, v1}, LC3/x;-><init>(Ljava/lang/String;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -428,11 +428,11 @@
 
     move-result-object p0
 
-    new-instance v0, LA3/d0;
+    new-instance v0, Lcom/android/camera/features/mode/capture/p;
 
-    const/4 v1, 0x3
+    const/4 v1, 0x1
 
-    invoke-direct {v0, p1, v1}, LA3/d0;-><init>(II)V
+    invoke-direct {v0, p1, v1}, Lcom/android/camera/features/mode/capture/p;-><init>(II)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

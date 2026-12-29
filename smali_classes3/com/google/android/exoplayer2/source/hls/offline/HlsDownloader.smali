@@ -39,7 +39,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Landroidx/profileinstaller/b;
+    new-instance v0, Landroidx/appfunctions/internal/b;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -159,21 +159,19 @@
 
     move-result-object v3
 
-    new-instance p0, Lcom/google/android/exoplayer2/upstream/DataSpec;
+    new-instance v2, Lcom/google/android/exoplayer2/upstream/DataSpec;
 
     iget-wide v4, p2, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->byteRangeOffset:J
 
     iget-wide v6, p2, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->byteRangeLength:J
 
-    move-object v2, p0
-
     invoke-direct/range {v2 .. v7}, Lcom/google/android/exoplayer2/upstream/DataSpec;-><init>(Landroid/net/Uri;JJ)V
 
-    new-instance p1, Lcom/google/android/exoplayer2/offline/SegmentDownloader$Segment;
+    new-instance p0, Lcom/google/android/exoplayer2/offline/SegmentDownloader$Segment;
 
-    invoke-direct {p1, v0, v1, p0}, Lcom/google/android/exoplayer2/offline/SegmentDownloader$Segment;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;)V
+    invoke-direct {p0, v0, v1, v2}, Lcom/google/android/exoplayer2/offline/SegmentDownloader$Segment;-><init>(JLcom/google/android/exoplayer2/upstream/DataSpec;)V
 
-    invoke-virtual {p4, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p4, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     return-void
 .end method

@@ -7,38 +7,23 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
-.annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
 .end annotation
 
-.annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+.annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
 .end annotation
 
 
 # instance fields
 .field private backingThreadFactory:Ljava/util/concurrent/ThreadFactory;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private daemon:Ljava/lang/Boolean;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private nameFormat:Ljava/lang/String;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private priority:Ljava/lang/Integer;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private uncaughtExceptionHandler:Ljava/lang/Thread$UncaughtExceptionHandler;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods
@@ -119,13 +104,11 @@
     goto :goto_2
 
     :goto_3
-    new-instance p0, Lcom/google/common/util/concurrent/ThreadFactoryBuilder$1;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/common/util/concurrent/ThreadFactoryBuilder$1;
 
     invoke-direct/range {v0 .. v6}, Lcom/google/common/util/concurrent/ThreadFactoryBuilder$1;-><init>(Ljava/util/concurrent/ThreadFactory;Ljava/lang/String;Ljava/util/concurrent/atomic/AtomicLong;Ljava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/Thread$UncaughtExceptionHandler;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method private static varargs format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
@@ -144,8 +127,6 @@
 # virtual methods
 .method public build()Ljava/util/concurrent/ThreadFactory;
     .locals 0
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
 
     invoke-static {p0}, Lcom/google/common/util/concurrent/ThreadFactoryBuilder;->doBuild(Lcom/google/common/util/concurrent/ThreadFactoryBuilder;)Ljava/util/concurrent/ThreadFactory;
 
@@ -156,6 +137,8 @@
 
 .method public setDaemon(Z)Lcom/google/common/util/concurrent/ThreadFactoryBuilder;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
@@ -168,6 +151,8 @@
 
 .method public setNameFormat(Ljava/lang/String;)Lcom/google/common/util/concurrent/ThreadFactoryBuilder;
     .locals 1
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     const/4 v0, 0x0
 
@@ -188,6 +173,8 @@
 
 .method public setPriority(I)Lcom/google/common/util/concurrent/ThreadFactoryBuilder;
     .locals 4
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     const/4 v0, 0x0
 
@@ -229,6 +216,8 @@
 
 .method public setThreadFactory(Ljava/util/concurrent/ThreadFactory;)Lcom/google/common/util/concurrent/ThreadFactoryBuilder;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -243,6 +232,8 @@
 
 .method public setUncaughtExceptionHandler(Ljava/lang/Thread$UncaughtExceptionHandler;)Lcom/google/common/util/concurrent/ThreadFactoryBuilder;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
 
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 

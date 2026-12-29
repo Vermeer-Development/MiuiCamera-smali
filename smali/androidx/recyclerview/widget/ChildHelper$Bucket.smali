@@ -63,19 +63,20 @@
 
     const/16 v0, 0x40
 
-    if-lt p1, v0, :cond_0
+    if-lt p1, v0, :cond_1
 
     iget-object p0, p0, Landroidx/recyclerview/widget/ChildHelper$Bucket;->mNext:Landroidx/recyclerview/widget/ChildHelper$Bucket;
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_0
 
     sub-int/2addr p1, v0
 
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/ChildHelper$Bucket;->clear(I)V
 
-    goto :goto_0
-
     :cond_0
+    return-void
+
+    :cond_1
     iget-wide v0, p0, Landroidx/recyclerview/widget/ChildHelper$Bucket;->mData:J
 
     const-wide/16 v2, 0x1
@@ -88,8 +89,6 @@
 
     iput-wide v0, p0, Landroidx/recyclerview/widget/ChildHelper$Bucket;->mData:J
 
-    :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -200,12 +199,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -224,7 +222,7 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/recyclerview/widget/ChildHelper$Bucket;->insert(IZ)V
 
-    goto :goto_2
+    return-void
 
     :cond_0
     iget-wide v0, p0, Landroidx/recyclerview/widget/ChildHelper$Bucket;->mData:J
@@ -279,21 +277,25 @@
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/ChildHelper$Bucket;->clear(I)V
 
     :goto_1
-    if-nez v2, :cond_3
+    if-nez v2, :cond_4
 
     iget-object p1, p0, Landroidx/recyclerview/widget/ChildHelper$Bucket;->mNext:Landroidx/recyclerview/widget/ChildHelper$Bucket;
 
-    if-eqz p1, :cond_4
+    if-eqz p1, :cond_3
+
+    goto :goto_2
 
     :cond_3
+    return-void
+
+    :cond_4
+    :goto_2
     invoke-direct {p0}, Landroidx/recyclerview/widget/ChildHelper$Bucket;->ensureNext()V
 
     iget-object p0, p0, Landroidx/recyclerview/widget/ChildHelper$Bucket;->mNext:Landroidx/recyclerview/widget/ChildHelper$Bucket;
 
     invoke-virtual {p0, v3, v2}, Landroidx/recyclerview/widget/ChildHelper$Bucket;->insert(IZ)V
 
-    :cond_4
-    :goto_2
     return-void
 .end method
 
@@ -420,7 +422,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/ChildHelper$Bucket;->set(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-wide v0, p0, Landroidx/recyclerview/widget/ChildHelper$Bucket;->mData:J
@@ -433,7 +435,6 @@
 
     iput-wide v0, p0, Landroidx/recyclerview/widget/ChildHelper$Bucket;->mData:J
 
-    :goto_0
     return-void
 .end method
 
@@ -450,7 +451,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -481,6 +482,5 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method

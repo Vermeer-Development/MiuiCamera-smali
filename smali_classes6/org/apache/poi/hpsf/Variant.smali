@@ -924,11 +924,10 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    const-string/jumbo p0, "unknown variant type"
+    const-string p0, "unknown variant type"
 
-    :goto_0
     return-object p0
 .end method

@@ -1,4 +1,4 @@
-.class public interface abstract Lia/a$a;
+.class public final Lia/a$a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
@@ -9,23 +9,6 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x609
+    accessFlags = 0x19
     name = "a"
 .end annotation
-
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "<T:",
-        "Ljava/lang/Object;",
-        ">",
-        "Ljava/lang/Object;"
-    }
-.end annotation
-
-
-# virtual methods
-.method public abstract a(Ljava/lang/Object;Ljava/lang/String;)Lia/a$a;
-.end method
-
-.method public abstract apply()V
-.end method

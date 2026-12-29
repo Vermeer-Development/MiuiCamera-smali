@@ -169,7 +169,7 @@
 
     iget-boolean p2, p0, Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher$NetworkCallback;->receivedCapabilitiesChange:Z
 
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_2
 
     iget-boolean p2, p0, Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher$NetworkCallback;->networkValidated:Z
 
@@ -178,13 +178,14 @@
     goto :goto_0
 
     :cond_0
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_1
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher$NetworkCallback;->postRecheckNotMetNetworkRequirements()V
 
-    goto :goto_1
-
     :cond_1
+    return-void
+
+    :cond_2
     :goto_0
     const/4 p2, 0x1
 
@@ -194,8 +195,6 @@
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/scheduler/RequirementsWatcher$NetworkCallback;->postCheckRequirements()V
 
-    :cond_2
-    :goto_1
     return-void
 .end method
 

@@ -209,14 +209,13 @@
 
     sput p0, Lcom/xiaomi/onetrack/OneTrack;->c:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x1
 
     sput p0, Lcom/xiaomi/onetrack/OneTrack;->c:I
 
-    :goto_0
     return-void
 .end method
 
@@ -711,9 +710,7 @@
 .method public trackException(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;J)V
     .locals 10
 
-    move-object v0, p0
-
-    iget-object v0, v0, Lcom/xiaomi/onetrack/OneTrack;->g:Lcom/xiaomi/onetrack/api/ar;
+    iget-object v0, p0, Lcom/xiaomi/onetrack/OneTrack;->g:Lcom/xiaomi/onetrack/api/ar;
 
     const/4 v8, 0x0
 

@@ -282,7 +282,7 @@
     :goto_3
     if-nez v2, :cond_d
 
-    return-void
+    goto :goto_4
 
     :cond_d
     iget v0, p0, Landroidx/constraintlayout/core/state/helpers/ChainReference;->mBias:F
@@ -318,23 +318,23 @@
 
     if-eq p0, v0, :cond_f
 
-    goto :goto_4
+    :goto_4
+    return-void
 
     :cond_f
     invoke-virtual {v2, v1}, Landroidx/constraintlayout/core/state/ConstraintReference;->setHorizontalChainStyle(I)V
 
-    goto :goto_4
+    return-void
 
     :cond_10
     invoke-virtual {v2, v0}, Landroidx/constraintlayout/core/state/ConstraintReference;->setHorizontalChainStyle(I)V
 
-    goto :goto_4
+    return-void
 
     :cond_11
     const/4 p0, 0x0
 
     invoke-virtual {v2, p0}, Landroidx/constraintlayout/core/state/ConstraintReference;->setHorizontalChainStyle(I)V
 
-    :goto_4
     return-void
 .end method

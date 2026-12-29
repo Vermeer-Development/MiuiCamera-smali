@@ -153,13 +153,13 @@
 .end method
 
 .method public getOutline()Ljava/awt/Shape;
-    .locals 12
+    .locals 11
 
     invoke-virtual {p0}, Lorg/apache/poi/hslf/model/SimpleShape;->getLogicalAnchor2D()Ljava/awt/geom/Rectangle2D;
 
     move-result-object p0
 
-    new-instance v9, Ljava/awt/geom/Line2D$Double;
+    new-instance v0, Ljava/awt/geom/Line2D$Double;
 
     invoke-virtual {p0}, Ljava/awt/geom/Rectangle2D;->getX()D
 
@@ -185,13 +185,11 @@
 
     invoke-virtual {p0}, Ljava/awt/geom/Rectangle2D;->getHeight()D
 
-    move-result-wide v10
+    move-result-wide v9
 
-    add-double/2addr v7, v10
-
-    move-object v0, v9
+    add-double/2addr v7, v9
 
     invoke-direct/range {v0 .. v8}, Ljava/awt/geom/Line2D$Double;-><init>(DDDD)V
 
-    return-object v9
+    return-object v0
 .end method

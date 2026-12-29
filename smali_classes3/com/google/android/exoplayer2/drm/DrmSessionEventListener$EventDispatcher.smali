@@ -261,11 +261,11 @@
 
     iget-object v1, v1, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher$ListenerAndHandler;->handler:Landroid/os/Handler;
 
-    new-instance v3, LAb/y;
+    new-instance v3, LD2/a;
 
     const/16 v4, 0x8
 
-    invoke-direct {v3, v4, p0, v2}, LAb/y;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v4, p0, v2}, LD2/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-static {v1, v3}, Lcom/google/android/exoplayer2/util/Util;->postOrRun(Landroid/os/Handler;Ljava/lang/Runnable;)Z
 
@@ -301,11 +301,11 @@
 
     iget-object v1, v1, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher$ListenerAndHandler;->handler:Landroid/os/Handler;
 
-    new-instance v3, LJ0/b;
+    new-instance v3, LN2/i;
 
-    const/4 v4, 0x5
+    const/16 v4, 0x8
 
-    invoke-direct {v3, v4, p0, v2}, LJ0/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v4, p0, v2}, LN2/i;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-static {v1, v3}, Lcom/google/android/exoplayer2/util/Util;->postOrRun(Landroid/os/Handler;Ljava/lang/Runnable;)Z
 
@@ -341,11 +341,11 @@
 
     iget-object v1, v1, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher$ListenerAndHandler;->handler:Landroid/os/Handler;
 
-    new-instance v3, LA/i1;
+    new-instance v3, LHd/b;
 
-    const/16 v4, 0x8
+    const/4 v4, 0x6
 
-    invoke-direct {v3, v4, p0, v2}, LA/i1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v4, p0, v2}, LHd/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-static {v1, v3}, Lcom/google/android/exoplayer2/util/Util;->postOrRun(Landroid/os/Handler;Ljava/lang/Runnable;)Z
 
@@ -419,11 +419,11 @@
 
     iget-object v1, v1, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher$ListenerAndHandler;->handler:Landroid/os/Handler;
 
-    new-instance v3, LF3/d;
+    new-instance v3, LCb/r;
 
-    const/4 v4, 0x1
+    const/4 v4, 0x3
 
-    invoke-direct {v3, v4, p1, p0, v2}, LF3/d;-><init>(ILjava/io/Serializable;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v4, p0, v2, p1}, LCb/r;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-static {v1, v3}, Lcom/google/android/exoplayer2/util/Util;->postOrRun(Landroid/os/Handler;Ljava/lang/Runnable;)Z
 
@@ -459,11 +459,11 @@
 
     iget-object v1, v1, Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher$ListenerAndHandler;->handler:Landroid/os/Handler;
 
-    new-instance v3, LA/l1;
+    new-instance v3, LCb/t;
 
     const/4 v4, 0x7
 
-    invoke-direct {v3, v4, p0, v2}, LA/l1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v4, p0, v2}, LCb/t;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-static {v1, v3}, Lcom/google/android/exoplayer2/util/Util;->postOrRun(Landroid/os/Handler;Ljava/lang/Runnable;)Z
 

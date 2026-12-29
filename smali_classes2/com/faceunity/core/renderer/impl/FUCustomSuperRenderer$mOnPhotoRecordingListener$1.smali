@@ -27,7 +27,7 @@
         "bitmap",
         "",
         "tag",
-        "Lkf/A;",
+        "Lnf/x;",
         "onRecordSuccess",
         "(Landroid/graphics/Bitmap;Ljava/lang/String;)V",
         "lib_core_release"
@@ -66,7 +66,7 @@
 .method public onRecordSuccess(Landroid/graphics/Bitmap;Ljava/lang/String;)V
     .locals 1
 
-    const-string/jumbo v0, "tag"
+    const-string v0, "tag"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

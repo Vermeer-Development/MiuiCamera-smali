@@ -24,7 +24,7 @@
         "Lokio/Sink;",
         "createRequestBody",
         "(Lokhttp3/Request;J)Lokio/Sink;",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeRequestHeaders",
         "(Lokhttp3/Request;)V",
         "flushRequest",

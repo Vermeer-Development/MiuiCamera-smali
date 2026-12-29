@@ -28,9 +28,9 @@
 
     iget-object p0, p0, Landroidx/fragment/app/m;->a:Landroidx/fragment/app/FragmentManager;
 
-    check-cast p1, Landroid/content/res/Configuration;
+    check-cast p1, Ljava/lang/Integer;
 
-    invoke-static {p0, p1}, Landroidx/fragment/app/FragmentManager;->e(Landroidx/fragment/app/FragmentManager;Landroid/content/res/Configuration;)V
+    invoke-static {p0, p1}, Landroidx/fragment/app/FragmentManager;->a(Landroidx/fragment/app/FragmentManager;Ljava/lang/Integer;)V
 
     return-void
 .end method

@@ -19,7 +19,7 @@
         "startFrozen",
         "<init>",
         "(Ljava/util/Map;Z)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "checkNotFrozen$datastore_preferences_core",
         "()V",
         "checkNotFrozen",
@@ -193,11 +193,11 @@
 
     const/16 v0, 0xa
 
-    invoke-static {p0, v0}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {p0, v0}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v0
 
-    invoke-static {v0}, Llf/D;->o(I)I
+    invoke-static {v0}, Lof/F;->z(I)I
 
     move-result v0
 
@@ -237,7 +237,7 @@
 
     if-eqz v3, :cond_1
 
-    new-instance v3, Lkf/j;
+    new-instance v3, Lnf/h;
 
     invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
@@ -255,12 +255,12 @@
 
     invoke-static {v2, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {v3, v0, v2}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v0, v2}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     goto :goto_1
 
     :cond_1
-    new-instance v3, Lkf/j;
+    new-instance v3, Lnf/h;
 
     invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
@@ -270,12 +270,12 @@
 
     move-result-object v0
 
-    invoke-direct {v3, v2, v0}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v2, v0}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     :goto_1
-    iget-object v0, v3, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v0, v3, Lnf/h;->a:Ljava/lang/Object;
 
-    iget-object v2, v3, Lkf/j;->b:Ljava/lang/Object;
+    iget-object v2, v3, Lnf/h;->b:Ljava/lang/Object;
 
     invoke-interface {v1, v0, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -395,14 +395,11 @@
 
     move-result v0
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_3
+
+    return v3
 
     :cond_3
-    move v1, v3
-
-    goto :goto_1
-
-    :cond_4
     invoke-interface {p1}, Ljava/util/Map;->entrySet()Ljava/util/Set;
 
     move-result-object p1
@@ -411,12 +408,12 @@
 
     move-result-object p1
 
-    :cond_5
+    :cond_4
     invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v0
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_7
 
     invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -434,7 +431,7 @@
 
     move-result-object v2
 
-    if-eqz v2, :cond_7
+    if-eqz v2, :cond_6
 
     invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
@@ -442,11 +439,11 @@
 
     instance-of v4, v0, [B
 
-    if-eqz v4, :cond_6
+    if-eqz v4, :cond_5
 
     instance-of v4, v2, [B
 
-    if-eqz v4, :cond_7
+    if-eqz v4, :cond_6
 
     check-cast v0, [B
 
@@ -456,27 +453,29 @@
 
     move-result v0
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_6
 
     move v0, v3
 
     goto :goto_0
 
-    :cond_6
+    :cond_5
     invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v0
 
     goto :goto_0
 
-    :cond_7
+    :cond_6
     move v0, v1
 
     :goto_0
-    if-nez v0, :cond_5
+    if-nez v0, :cond_4
 
-    :goto_1
     return v1
+
+    :cond_7
+    return v3
 .end method
 
 .method public final freeze$datastore_preferences_core()V
@@ -640,7 +639,7 @@
         }
     .end annotation
 
-    const-string v0, "pair"
+    const-string/jumbo v0, "pair"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -689,7 +688,7 @@
         }
     .end annotation
 
-    const-string v0, "pairs"
+    const-string/jumbo v0, "pairs"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -792,7 +791,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/core/MutablePreferences;->remove(Landroidx/datastore/preferences/core/Preferences$Key;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     instance-of v0, p2, Ljava/util/Set;
@@ -809,7 +808,7 @@
 
     invoke-interface {p0, p1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     instance-of v0, p2, [B
@@ -832,14 +831,13 @@
 
     invoke-interface {p0, p1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object p0, p0, Landroidx/datastore/preferences/core/MutablePreferences;->preferencesMap:Ljava/util/Map;
 
     invoke-interface {p0, p1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :goto_0
     return-void
 .end method
 
@@ -862,7 +860,7 @@
 
     const/16 v5, 0x18
 
-    invoke-static/range {v0 .. v5}, Llf/t;->V(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lzf/l;I)Ljava/lang/String;
+    invoke-static/range {v0 .. v5}, Lof/u;->X(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LCf/l;I)Ljava/lang/String;
 
     move-result-object p0
 

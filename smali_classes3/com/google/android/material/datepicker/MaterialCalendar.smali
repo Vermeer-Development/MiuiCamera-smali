@@ -726,7 +726,7 @@
 .end method
 
 .method public onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
-    .locals 11
+    .locals 10
     .param p1    # Landroid/view/LayoutInflater;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -748,9 +748,9 @@
 
     move-result-object v0
 
-    iget v1, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->themeResId:I
+    iget v2, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->themeResId:I
 
-    invoke-direct {v6, v0, v1}, Landroid/view/ContextThemeWrapper;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v6, v0, v2}, Landroid/view/ContextThemeWrapper;-><init>(Landroid/content/Context;I)V
 
     new-instance v0, Lcom/google/android/material/datepicker/CalendarStyle;
 
@@ -762,35 +762,35 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->calendarConstraints:Lcom/google/android/material/datepicker/CalendarConstraints;
+    iget-object v2, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->calendarConstraints:Lcom/google/android/material/datepicker/CalendarConstraints;
 
-    invoke-virtual {v1}, Lcom/google/android/material/datepicker/CalendarConstraints;->getStart()Lcom/google/android/material/datepicker/Month;
+    invoke-virtual {v2}, Lcom/google/android/material/datepicker/CalendarConstraints;->getStart()Lcom/google/android/material/datepicker/Month;
 
-    move-result-object v1
+    move-result-object v2
 
     invoke-static {v6}, Lcom/google/android/material/datepicker/MaterialDatePicker;->isFullscreen(Landroid/content/Context;)Z
 
-    move-result v2
+    move-result v3
 
     const/4 v7, 0x1
 
     const/4 v8, 0x0
 
-    if-eqz v2, :cond_0
+    if-eqz v3, :cond_0
 
-    sget v2, Lcom/google/android/material/R$layout;->mtrl_calendar_vertical:I
+    sget v3, Lcom/google/android/material/R$layout;->mtrl_calendar_vertical:I
 
     move v5, v7
 
     goto :goto_0
 
     :cond_0
-    sget v2, Lcom/google/android/material/R$layout;->mtrl_calendar_horizontal:I
+    sget v3, Lcom/google/android/material/R$layout;->mtrl_calendar_horizontal:I
 
     move v5, v8
 
     :goto_0
-    invoke-virtual {v0, v2, p2, v8}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-virtual {v0, v3, p2, v8}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object v9
 
@@ -812,35 +812,35 @@
 
     check-cast v0, Landroid/widget/GridView;
 
-    new-instance v2, Lcom/google/android/material/datepicker/MaterialCalendar$1;
+    new-instance v3, Lcom/google/android/material/datepicker/MaterialCalendar$1;
 
-    invoke-direct {v2, p0}, Lcom/google/android/material/datepicker/MaterialCalendar$1;-><init>(Lcom/google/android/material/datepicker/MaterialCalendar;)V
+    invoke-direct {v3, p0}, Lcom/google/android/material/datepicker/MaterialCalendar$1;-><init>(Lcom/google/android/material/datepicker/MaterialCalendar;)V
 
-    invoke-static {v0, v2}, Landroidx/core/view/ViewCompat;->setAccessibilityDelegate(Landroid/view/View;Landroidx/core/view/AccessibilityDelegateCompat;)V
+    invoke-static {v0, v3}, Landroidx/core/view/ViewCompat;->setAccessibilityDelegate(Landroid/view/View;Landroidx/core/view/AccessibilityDelegateCompat;)V
 
-    iget-object v2, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->calendarConstraints:Lcom/google/android/material/datepicker/CalendarConstraints;
+    iget-object v3, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->calendarConstraints:Lcom/google/android/material/datepicker/CalendarConstraints;
 
-    invoke-virtual {v2}, Lcom/google/android/material/datepicker/CalendarConstraints;->getFirstDayOfWeek()I
+    invoke-virtual {v3}, Lcom/google/android/material/datepicker/CalendarConstraints;->getFirstDayOfWeek()I
 
-    move-result v2
+    move-result v3
 
-    new-instance v3, Lcom/google/android/material/datepicker/DaysOfWeekAdapter;
+    new-instance v4, Lcom/google/android/material/datepicker/DaysOfWeekAdapter;
 
-    if-lez v2, :cond_1
+    if-lez v3, :cond_1
 
-    invoke-direct {v3, v2}, Lcom/google/android/material/datepicker/DaysOfWeekAdapter;-><init>(I)V
+    invoke-direct {v4, v3}, Lcom/google/android/material/datepicker/DaysOfWeekAdapter;-><init>(I)V
 
     goto :goto_1
 
     :cond_1
-    invoke-direct {v3}, Lcom/google/android/material/datepicker/DaysOfWeekAdapter;-><init>()V
+    invoke-direct {v4}, Lcom/google/android/material/datepicker/DaysOfWeekAdapter;-><init>()V
 
     :goto_1
-    invoke-virtual {v0, v3}, Landroid/widget/GridView;->setAdapter(Landroid/widget/ListAdapter;)V
+    invoke-virtual {v0, v4}, Landroid/widget/GridView;->setAdapter(Landroid/widget/ListAdapter;)V
 
-    iget v1, v1, Lcom/google/android/material/datepicker/Month;->daysInWeek:I
+    iget v2, v2, Lcom/google/android/material/datepicker/Month;->daysInWeek:I
 
-    invoke-virtual {v0, v1}, Landroid/widget/GridView;->setNumColumns(I)V
+    invoke-virtual {v0, v2}, Landroid/widget/GridView;->setNumColumns(I)V
 
     invoke-virtual {v0, v8}, Landroid/view/View;->setEnabled(Z)V
 
@@ -854,7 +854,7 @@
 
     iput-object v0, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v10, Lcom/google/android/material/datepicker/MaterialCalendar$2;
+    new-instance v0, Lcom/google/android/material/datepicker/MaterialCalendar$2;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -862,17 +862,15 @@
 
     const/4 v4, 0x0
 
-    move-object v0, v10
+    move v3, v5
 
     move-object v1, p0
 
-    move v3, v5
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/material/datepicker/MaterialCalendar$2;-><init>(Lcom/google/android/material/datepicker/MaterialCalendar;Landroid/content/Context;IZI)V
 
-    iget-object v0, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v0, v10}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+    invoke-virtual {v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
     iget-object v0, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -880,7 +878,7 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    new-instance v10, Lcom/google/android/material/datepicker/MonthsPagerAdapter;
+    new-instance v0, Lcom/google/android/material/datepicker/MonthsPagerAdapter;
 
     iget-object v2, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->dateSelector:Lcom/google/android/material/datepicker/DateSelector;
 
@@ -892,100 +890,98 @@
 
     invoke-direct {v5, p0}, Lcom/google/android/material/datepicker/MaterialCalendar$3;-><init>(Lcom/google/android/material/datepicker/MaterialCalendar;)V
 
-    move-object v0, v10
-
     move-object v1, v6
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/material/datepicker/MonthsPagerAdapter;-><init>(Landroid/content/Context;Lcom/google/android/material/datepicker/DateSelector;Lcom/google/android/material/datepicker/CalendarConstraints;Lcom/google/android/material/datepicker/DayViewDecorator;Lcom/google/android/material/datepicker/MaterialCalendar$OnDayClickListener;)V
 
-    iget-object v0, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v0, v10}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+    invoke-virtual {v2, v0}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    invoke-virtual {v6}, Landroid/view/ContextThemeWrapper;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v1}, Landroid/view/ContextThemeWrapper;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v0
+    move-result-object v2
 
-    sget v1, Lcom/google/android/material/R$integer;->mtrl_calendar_year_selector_span:I
+    sget v3, Lcom/google/android/material/R$integer;->mtrl_calendar_year_selector_span:I
 
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getInteger(I)I
+    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getInteger(I)I
 
-    move-result v0
+    move-result v2
 
-    sget v1, Lcom/google/android/material/R$id;->mtrl_calendar_year_selector_frame:I
+    sget v3, Lcom/google/android/material/R$id;->mtrl_calendar_year_selector_frame:I
 
-    invoke-virtual {v9, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v9, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v1
+    move-result-object v3
 
-    check-cast v1, Landroidx/recyclerview/widget/RecyclerView;
+    check-cast v3, Landroidx/recyclerview/widget/RecyclerView;
 
-    iput-object v1, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->yearSelector:Landroidx/recyclerview/widget/RecyclerView;
+    iput-object v3, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->yearSelector:Landroidx/recyclerview/widget/RecyclerView;
 
-    if-eqz v1, :cond_2
+    if-eqz v3, :cond_2
 
-    invoke-virtual {v1, v7}, Landroidx/recyclerview/widget/RecyclerView;->setHasFixedSize(Z)V
+    invoke-virtual {v3, v7}, Landroidx/recyclerview/widget/RecyclerView;->setHasFixedSize(Z)V
 
-    iget-object v1, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->yearSelector:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v3, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->yearSelector:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v2, Landroidx/recyclerview/widget/GridLayoutManager;
+    new-instance v4, Landroidx/recyclerview/widget/GridLayoutManager;
 
-    invoke-direct {v2, v6, v0, v7, v8}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;IIZ)V
+    invoke-direct {v4, v1, v2, v7, v8}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>(Landroid/content/Context;IIZ)V
 
-    invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+    invoke-virtual {v3, v4}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
-    iget-object v0, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->yearSelector:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->yearSelector:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v1, Lcom/google/android/material/datepicker/YearGridAdapter;
+    new-instance v3, Lcom/google/android/material/datepicker/YearGridAdapter;
 
-    invoke-direct {v1, p0}, Lcom/google/android/material/datepicker/YearGridAdapter;-><init>(Lcom/google/android/material/datepicker/MaterialCalendar;)V
+    invoke-direct {v3, p0}, Lcom/google/android/material/datepicker/YearGridAdapter;-><init>(Lcom/google/android/material/datepicker/MaterialCalendar;)V
 
-    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+    invoke-virtual {v2, v3}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    iget-object v0, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->yearSelector:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v2, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->yearSelector:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-direct {p0}, Lcom/google/android/material/datepicker/MaterialCalendar;->createItemDecoration()Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;
 
-    move-result-object v1
+    move-result-object v3
 
-    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
+    invoke-virtual {v2, v3}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
 
     :cond_2
-    sget v0, Lcom/google/android/material/R$id;->month_navigation_fragment_toggle:I
+    sget v2, Lcom/google/android/material/R$id;->month_navigation_fragment_toggle:I
 
-    invoke-virtual {v9, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v9, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    move-result-object v0
+    move-result-object v2
 
-    if-eqz v0, :cond_3
+    if-eqz v2, :cond_3
 
-    invoke-direct {p0, v9, v10}, Lcom/google/android/material/datepicker/MaterialCalendar;->addActionsToMonthNavigation(Landroid/view/View;Lcom/google/android/material/datepicker/MonthsPagerAdapter;)V
+    invoke-direct {p0, v9, v0}, Lcom/google/android/material/datepicker/MaterialCalendar;->addActionsToMonthNavigation(Landroid/view/View;Lcom/google/android/material/datepicker/MonthsPagerAdapter;)V
 
     :cond_3
-    invoke-static {v6}, Lcom/google/android/material/datepicker/MaterialDatePicker;->isFullscreen(Landroid/content/Context;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_4
-
-    new-instance v0, Landroidx/recyclerview/widget/PagerSnapHelper;
-
-    invoke-direct {v0}, Landroidx/recyclerview/widget/PagerSnapHelper;-><init>()V
-
-    iget-object v1, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/SnapHelper;->attachToRecyclerView(Landroidx/recyclerview/widget/RecyclerView;)V
-
-    :cond_4
-    iget-object v0, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
-
-    iget-object v1, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->current:Lcom/google/android/material/datepicker/Month;
-
-    invoke-virtual {v10, v1}, Lcom/google/android/material/datepicker/MonthsPagerAdapter;->getPosition(Lcom/google/android/material/datepicker/Month;)I
+    invoke-static {v1}, Lcom/google/android/material/datepicker/MaterialDatePicker;->isFullscreen(Landroid/content/Context;)Z
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->scrollToPosition(I)V
+    if-nez v1, :cond_4
+
+    new-instance v1, Landroidx/recyclerview/widget/PagerSnapHelper;
+
+    invoke-direct {v1}, Landroidx/recyclerview/widget/PagerSnapHelper;-><init>()V
+
+    iget-object v2, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+
+    invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/SnapHelper;->attachToRecyclerView(Landroidx/recyclerview/widget/RecyclerView;)V
+
+    :cond_4
+    iget-object v1, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->recyclerView:Landroidx/recyclerview/widget/RecyclerView;
+
+    iget-object v2, p0, Lcom/google/android/material/datepicker/MaterialCalendar;->current:Lcom/google/android/material/datepicker/Month;
+
+    invoke-virtual {v0, v2}, Lcom/google/android/material/datepicker/MonthsPagerAdapter;->getPosition(Lcom/google/android/material/datepicker/Month;)I
+
+    move-result v0
+
+    invoke-virtual {v1, v0}, Landroidx/recyclerview/widget/RecyclerView;->scrollToPosition(I)V
 
     invoke-direct {p0}, Lcom/google/android/material/datepicker/MaterialCalendar;->setUpForAccessibility()V
 
@@ -1096,7 +1092,7 @@
 
     invoke-direct {p0, v1}, Lcom/google/android/material/datepicker/MaterialCalendar;->postSmoothRecyclerViewScroll(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     if-eqz v2, :cond_3
@@ -1109,12 +1105,11 @@
 
     invoke-direct {p0, v1}, Lcom/google/android/material/datepicker/MaterialCalendar;->postSmoothRecyclerViewScroll(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-direct {p0, v1}, Lcom/google/android/material/datepicker/MaterialCalendar;->postSmoothRecyclerViewScroll(I)V
 
-    :goto_1
     return-void
 .end method
 
@@ -1171,7 +1166,7 @@
 
     invoke-virtual {p0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Lcom/google/android/material/datepicker/MaterialCalendar$CalendarSelector;->DAY:Lcom/google/android/material/datepicker/MaterialCalendar$CalendarSelector;
@@ -1199,7 +1194,6 @@
     invoke-virtual {p0, p1}, Lcom/google/android/material/datepicker/MaterialCalendar;->setCurrentMonth(Lcom/google/android/material/datepicker/Month;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1216,7 +1210,7 @@
 
     invoke-virtual {p0, v0}, Lcom/google/android/material/datepicker/MaterialCalendar;->setSelector(Lcom/google/android/material/datepicker/MaterialCalendar$CalendarSelector;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v2, Lcom/google/android/material/datepicker/MaterialCalendar$CalendarSelector;->DAY:Lcom/google/android/material/datepicker/MaterialCalendar$CalendarSelector;
@@ -1226,6 +1220,5 @@
     invoke-virtual {p0, v1}, Lcom/google/android/material/datepicker/MaterialCalendar;->setSelector(Lcom/google/android/material/datepicker/MaterialCalendar$CalendarSelector;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

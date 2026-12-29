@@ -51,7 +51,7 @@
 
     iput p1, p0, Landroidx/datastore/preferences/protobuf/RawMessageInfo;->flags:I
 
-    goto :goto_1
+    return-void
 
     :cond_0
     and-int/lit16 p1, p1, 0x1fff
@@ -88,7 +88,6 @@
 
     iput p1, p0, Landroidx/datastore/preferences/protobuf/RawMessageInfo;->flags:I
 
-    :goto_1
     return-void
 .end method
 
@@ -161,11 +160,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

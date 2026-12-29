@@ -78,7 +78,7 @@
     return-void
 .end method
 
-.method public static opt(LRj/a;)Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;
+.method public static opt(LUj/a;)Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;
     .locals 7
 
     .line 18
@@ -87,27 +87,27 @@
     invoke-direct {v0}, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;-><init>()V
 
     .line 19
-    iget v1, p0, LRj/a;->b:I
+    iget v1, p0, LUj/a;->b:I
 
     iput v1, v0, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;->mType:I
 
     .line 20
-    iget-wide v1, p0, LRj/a;->e:J
+    iget-wide v1, p0, LUj/a;->e:J
 
     iput-wide v1, v0, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;->mTimestampUs:J
 
     .line 21
-    iget-object v1, p0, LRj/a;->g:Ljava/lang/String;
+    iget-object v1, p0, LUj/a;->g:Ljava/lang/String;
 
     iput-object v1, v0, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;->mMetadata:Ljava/lang/String;
 
     .line 22
-    iget v1, p0, LRj/a;->a:I
+    iget v1, p0, LUj/a;->a:I
 
     iput v1, v0, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;->mCameraId:I
 
     .line 23
-    iget-object v1, p0, LRj/a;->h:Ljava/util/ArrayList;
+    iget-object v1, p0, LUj/a;->h:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -124,18 +124,18 @@
 
     move-result-object v2
 
-    check-cast v2, LRj/d;
+    check-cast v2, LUj/d;
 
     .line 24
     iget-object v3, v0, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;->mImages:Ljava/util/ArrayList;
 
     new-instance v4, Lcom/xiaomi/camera/mivi/qcom/bean/ImageData;
 
-    iget v5, v2, LRj/d;->b:I
+    iget v5, v2, LUj/d;->b:I
 
-    iget v6, v2, LRj/d;->c:I
+    iget v6, v2, LUj/d;->c:I
 
-    iget v2, v2, LRj/d;->a:I
+    iget v2, v2, LUj/d;->a:I
 
     invoke-static {v2}, Lcom/xiaomi/camera/mivi/util/ImageFormatUtil;->imageFormatToPublic(I)I
 
@@ -149,12 +149,12 @@
 
     .line 25
     :cond_0
-    iget v1, p0, LRj/a;->d:I
+    iget v1, p0, LUj/a;->d:I
 
     iput v1, v0, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;->mSessionId:I
 
     .line 26
-    iget p0, p0, LRj/a;->c:I
+    iget p0, p0, LUj/a;->c:I
 
     iput p0, v0, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;->mFrameNumber:I
 
@@ -583,11 +583,11 @@
     :cond_0
     const/4 v0, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     if-nez p2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
@@ -612,16 +612,10 @@
 
     if-eqz p1, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move p0, v0
-
-    :goto_0
     return p0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v0
 .end method
 
@@ -790,7 +784,7 @@
 
     const/16 v1, 0x7d
 
-    invoke-static {v0, p0, v1}, LA/S;->i(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 

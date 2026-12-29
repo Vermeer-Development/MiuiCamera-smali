@@ -37,10 +37,10 @@
         "executor",
         "setExecutor",
         "(Ljava/util/concurrent/Executor;)Landroidx/work/Configuration$Builder;",
-        "Lof/h;",
+        "Lrf/g;",
         "context",
         "setWorkerCoroutineContext",
-        "(Lof/h;)Landroidx/work/Configuration$Builder;",
+        "(Lrf/g;)Landroidx/work/Configuration$Builder;",
         "taskExecutor",
         "setTaskExecutor",
         "Landroidx/work/Clock;",
@@ -94,11 +94,11 @@
         "setExecutor$work_runtime_release",
         "(Ljava/util/concurrent/Executor;)V",
         "workerContext",
-        "Lof/h;",
+        "Lrf/g;",
         "getWorkerContext$work_runtime_release",
-        "()Lof/h;",
+        "()Lrf/g;",
         "setWorkerContext$work_runtime_release",
-        "(Lof/h;)V",
+        "(Lrf/g;)V",
         "Landroidx/work/WorkerFactory;",
         "getWorkerFactory$work_runtime_release",
         "()Landroidx/work/WorkerFactory;",
@@ -224,7 +224,7 @@
 
 .field private tracer:Landroidx/work/Tracer;
 
-.field private workerContext:Lof/h;
+.field private workerContext:Lrf/g;
 
 .field private workerExecutionExceptionHandler:Landroidx/core/util/Consumer;
     .annotation system Ldalvik/annotation/Signature;
@@ -603,10 +603,10 @@
     return-object p0
 .end method
 
-.method public final getWorkerContext$work_runtime_release()Lof/h;
+.method public final getWorkerContext$work_runtime_release()Lrf/g;
     .locals 0
 
-    iget-object p0, p0, Landroidx/work/Configuration$Builder;->workerContext:Lof/h;
+    iget-object p0, p0, Landroidx/work/Configuration$Builder;->workerContext:Lrf/g;
 
     return-object p0
 .end method
@@ -1002,22 +1002,22 @@
     return-void
 .end method
 
-.method public final setWorkerContext$work_runtime_release(Lof/h;)V
+.method public final setWorkerContext$work_runtime_release(Lrf/g;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/work/Configuration$Builder;->workerContext:Lof/h;
+    iput-object p1, p0, Landroidx/work/Configuration$Builder;->workerContext:Lrf/g;
 
     return-void
 .end method
 
-.method public final setWorkerCoroutineContext(Lof/h;)Landroidx/work/Configuration$Builder;
+.method public final setWorkerCoroutineContext(Lrf/g;)Landroidx/work/Configuration$Builder;
     .locals 1
 
     const-string v0, "context"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput-object p1, p0, Landroidx/work/Configuration$Builder;->workerContext:Lof/h;
+    iput-object p1, p0, Landroidx/work/Configuration$Builder;->workerContext:Lrf/g;
 
     return-object p0
 .end method

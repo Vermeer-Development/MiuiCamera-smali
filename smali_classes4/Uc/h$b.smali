@@ -15,30 +15,26 @@
 
 
 # instance fields
-.field public a:Ljava/lang/ref/WeakReference;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/lang/ref/WeakReference<",
-            "Lcom/android/camera/ActivityBase;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public a:Lcom/android/camera/ActivityBase;
 
 .field public b:I
 
-.field public c:Ljava/lang/String;
+.field public c:I
 
-.field public d:LUc/c$a;
+.field public d:Ljava/lang/String;
 
-.field public e:Ljava/util/List;
+.field public e:LUc/g;
+
+.field public f:LUc/g$a;
+
+.field public g:Ljava/util/List;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Ld0/k;",
+            "Lf0/k;",
             ">;"
         }
     .end annotation
 .end field
 
-.field public f:Landroid/os/Handler;
+.field public h:Landroid/os/Handler;

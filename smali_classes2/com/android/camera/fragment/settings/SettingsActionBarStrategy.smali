@@ -20,18 +20,18 @@
 
 
 # virtual methods
-.method public config(Lmiuix/appcompat/app/ActionBar;LHh/b;)LHh/a;
+.method public config(Lmiuix/appcompat/app/ActionBar;LLh/b;)LLh/a;
     .locals 0
 
-    invoke-super {p0, p1, p2}, Lmiuix/appcompat/app/strategy/CommonActionBarStrategy;->config(Lmiuix/appcompat/app/ActionBar;LHh/b;)LHh/a;
+    invoke-super {p0, p1, p2}, Lmiuix/appcompat/app/strategy/CommonActionBarStrategy;->config(Lmiuix/appcompat/app/ActionBar;LLh/b;)LLh/a;
 
     move-result-object p0
 
     if-nez p0, :cond_0
 
-    new-instance p0, LHh/a;
+    new-instance p0, LLh/a;
 
-    invoke-direct {p0}, LHh/a;-><init>()V
+    invoke-direct {p0}, LLh/a;-><init>()V
 
     :cond_0
     if-eqz p1, :cond_3
@@ -41,7 +41,7 @@
     goto :goto_0
 
     :cond_1
-    iget p1, p2, LHh/b;->g:I
+    iget p1, p2, LLh/b;->g:I
 
     const/16 p2, 0x230
 
@@ -49,9 +49,9 @@
 
     const/4 p1, 0x0
 
-    iput p1, p0, LHh/a;->a:I
+    iput p1, p0, LLh/a;->a:I
 
-    iput-boolean p1, p0, LHh/a;->b:Z
+    iput-boolean p1, p0, LLh/a;->b:Z
 
     :cond_2
     return-object p0

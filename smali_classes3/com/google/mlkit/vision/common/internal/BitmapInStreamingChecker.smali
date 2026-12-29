@@ -72,7 +72,7 @@
 
     if-eq p1, v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J

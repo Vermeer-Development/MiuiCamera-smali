@@ -1041,7 +1041,7 @@
 .end method
 
 .method public static findDesiredChromaByTone(DDDZ)D
-    .locals 11
+    .locals 8
 
     invoke-static/range {p0 .. p5}, Lcom/google/android/material/color/utilities/Hct;->from(DDD)Lcom/google/android/material/color/utilities/Hct;
 
@@ -1053,128 +1053,107 @@
 
     cmpg-double v1, v1, p2
 
-    if-gez v1, :cond_5
+    if-gez v1, :cond_4
 
     invoke-virtual {v0}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
 
     move-result-wide v1
 
-    move-object v6, v0
-
-    move-wide v7, v1
-
-    move-wide v0, p4
-
     :goto_0
-    invoke-virtual {v6}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
+    invoke-virtual {v0}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
 
-    move-result-wide v2
+    move-result-wide v3
 
-    cmpg-double v2, v2, p2
+    cmpg-double v3, v3, p2
 
-    if-gez v2, :cond_4
+    if-gez v3, :cond_4
 
     if-eqz p6, :cond_0
 
-    const-wide/high16 v2, -0x4010000000000000L    # -1.0
+    const-wide/high16 v3, -0x4010000000000000L    # -1.0
 
     goto :goto_1
 
     :cond_0
-    const-wide/high16 v2, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v3, 0x3ff0000000000000L    # 1.0
 
     :goto_1
-    add-double v9, v0, v2
+    add-double/2addr p4, v3
 
-    move-wide v0, p0
+    invoke-static/range {p0 .. p5}, Lcom/google/android/material/color/utilities/Hct;->from(DDD)Lcom/google/android/material/color/utilities/Hct;
 
-    move-wide v2, p2
+    move-result-object v3
 
-    move-wide v4, v9
+    invoke-virtual {v3}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
 
-    invoke-static/range {v0 .. v5}, Lcom/google/android/material/color/utilities/Hct;->from(DDD)Lcom/google/android/material/color/utilities/Hct;
+    move-result-wide v4
 
-    move-result-object v0
+    cmpl-double v4, v1, v4
 
-    invoke-virtual {v0}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
-
-    move-result-wide v1
-
-    cmpl-double v1, v7, v1
-
-    if-lez v1, :cond_1
+    if-lez v4, :cond_1
 
     goto :goto_2
 
     :cond_1
-    invoke-virtual {v0}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
+    invoke-virtual {v3}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
 
-    move-result-wide v1
+    move-result-wide v4
 
-    sub-double/2addr v1, p2
+    sub-double/2addr v4, p2
 
-    invoke-static {v1, v2}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v4, v5}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v1
+    move-result-wide v4
 
-    const-wide v3, 0x3fd999999999999aL    # 0.4
+    const-wide v6, 0x3fd999999999999aL    # 0.4
 
-    cmpg-double v1, v1, v3
+    cmpg-double v4, v4, v6
 
-    if-gez v1, :cond_2
+    if-gez v4, :cond_2
 
-    goto :goto_2
+    :goto_2
+    return-wide p4
 
     :cond_2
+    invoke-virtual {v3}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
+
+    move-result-wide v4
+
+    sub-double/2addr v4, p2
+
+    invoke-static {v4, v5}, Ljava/lang/Math;->abs(D)D
+
+    move-result-wide v4
+
     invoke-virtual {v0}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
 
-    move-result-wide v1
+    move-result-wide v6
 
-    sub-double/2addr v1, p2
+    sub-double/2addr v6, p2
 
-    invoke-static {v1, v2}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v6, v7}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v1
+    move-result-wide v6
 
-    invoke-virtual {v6}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
+    cmpg-double v4, v4, v6
 
-    move-result-wide v3
+    if-gez v4, :cond_3
 
-    sub-double/2addr v3, p2
-
-    invoke-static {v3, v4}, Ljava/lang/Math;->abs(D)D
-
-    move-result-wide v3
-
-    cmpg-double v1, v1, v3
-
-    if-gez v1, :cond_3
-
-    move-object v6, v0
+    move-object v0, v3
 
     :cond_3
-    invoke-virtual {v0}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
+    invoke-virtual {v3}, Lcom/google/android/material/color/utilities/Hct;->getChroma()D
 
-    move-result-wide v0
+    move-result-wide v3
 
-    invoke-static {v7, v8, v0, v1}, Ljava/lang/Math;->max(DD)D
+    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->max(DD)D
 
-    move-result-wide v7
-
-    move-wide v0, v9
+    move-result-wide v1
 
     goto :goto_0
 
     :cond_4
-    move-wide v9, v0
-
-    goto :goto_2
-
-    :cond_5
-    move-wide v9, p4
-
-    :goto_2
-    return-wide v9
+    return-wide p4
 .end method
 
 .method public static synthetic g(Lcom/google/android/material/color/utilities/DynamicScheme;)Ljava/lang/Double;
@@ -1285,13 +1264,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1306,12 +1284,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1580,7 +1557,7 @@
 .method private synthetic lambda$error$93(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->errorContainer()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -1596,11 +1573,9 @@
 
     const-wide/high16 v3, 0x402e000000000000L    # 15.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$errorContainer$97(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -1636,7 +1611,7 @@
 .method private synthetic lambda$errorContainer$99(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->errorContainer()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -1652,11 +1627,9 @@
 
     const-wide/high16 v3, 0x402e000000000000L    # 15.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$inverseOnSurface$39(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -2885,7 +2858,7 @@
 .method private synthetic lambda$primary$54(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->primaryContainer()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -2901,11 +2874,9 @@
 
     const-wide/high16 v3, 0x402e000000000000L    # 15.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$primaryContainer$58(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -2985,7 +2956,7 @@
 .method private synthetic lambda$primaryContainer$60(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->primaryContainer()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -3001,11 +2972,9 @@
 
     const-wide/high16 v3, 0x402e000000000000L    # 15.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$primaryFixed$103(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -3043,7 +3012,7 @@
 .method private synthetic lambda$primaryFixed$105(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->primaryFixed()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -3059,11 +3028,9 @@
 
     const-wide/high16 v3, 0x4024000000000000L    # 10.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$primaryFixedDim$106(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -3101,7 +3068,7 @@
 .method private synthetic lambda$primaryFixedDim$108(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->primaryFixed()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -3117,11 +3084,9 @@
 
     const-wide/high16 v3, 0x4024000000000000L    # 10.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$primaryPaletteKeyColor$0(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -3205,7 +3170,7 @@
 .method private synthetic lambda$secondary$69(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->secondaryContainer()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -3221,11 +3186,9 @@
 
     const-wide/high16 v3, 0x402e000000000000L    # 15.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$secondaryContainer$73(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -3331,7 +3294,7 @@
 .method private synthetic lambda$secondaryContainer$75(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->secondaryContainer()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -3347,11 +3310,9 @@
 
     const-wide/high16 v3, 0x402e000000000000L    # 15.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$secondaryFixed$117(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -3389,7 +3350,7 @@
 .method private synthetic lambda$secondaryFixed$119(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->secondaryFixed()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -3405,11 +3366,9 @@
 
     const-wide/high16 v3, 0x4024000000000000L    # 10.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$secondaryFixedDim$120(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -3447,7 +3406,7 @@
 .method private synthetic lambda$secondaryFixedDim$122(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->secondaryFixed()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -3463,11 +3422,9 @@
 
     const-wide/high16 v3, 0x4024000000000000L    # 10.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$secondaryPaletteKeyColor$2(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -3876,7 +3833,7 @@
 .method private synthetic lambda$tertiary$81(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->tertiaryContainer()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -3892,11 +3849,9 @@
 
     const-wide/high16 v3, 0x402e000000000000L    # 15.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$tertiaryContainer$85(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -4000,7 +3955,7 @@
 .method private synthetic lambda$tertiaryContainer$87(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->tertiaryContainer()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -4016,11 +3971,9 @@
 
     const-wide/high16 v3, 0x402e000000000000L    # 15.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$tertiaryFixed$131(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -4058,7 +4011,7 @@
 .method private synthetic lambda$tertiaryFixed$133(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->tertiaryFixed()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -4074,11 +4027,9 @@
 
     const-wide/high16 v3, 0x4024000000000000L    # 10.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$tertiaryFixedDim$134(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -4116,7 +4067,7 @@
 .method private synthetic lambda$tertiaryFixedDim$136(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/ToneDeltaPair;
     .locals 7
 
-    new-instance p1, Lcom/google/android/material/color/utilities/ToneDeltaPair;
+    new-instance v0, Lcom/google/android/material/color/utilities/ToneDeltaPair;
 
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->tertiaryFixed()Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -4132,11 +4083,9 @@
 
     const-wide/high16 v3, 0x4024000000000000L    # 10.0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/material/color/utilities/ToneDeltaPair;-><init>(Lcom/google/android/material/color/utilities/DynamicColor;Lcom/google/android/material/color/utilities/DynamicColor;DLcom/google/android/material/color/utilities/TonePolarity;Z)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method private static synthetic lambda$tertiaryPaletteKeyColor$4(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -4819,19 +4768,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/n;
+    new-instance v2, LC3/k;
 
-    const/16 v0, 0x16
+    const/16 p0, 0x14
 
-    invoke-direct {v2, v0}, LA/n;-><init>(I)V
+    invoke-direct {v2, p0}, LC3/k;-><init>(I)V
 
-    new-instance v3, LA/p1;
+    new-instance v3, LC/h1;
 
-    const/16 v0, 0x10
+    const/16 p0, 0x17
 
-    invoke-direct {v3, v0}, LA/p1;-><init>(I)V
+    invoke-direct {v3, p0}, LC/h1;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -4845,11 +4794,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public controlActivated()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -4857,17 +4804,17 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LA3/j;
+    new-instance p0, LC/y0;
 
-    const/16 v0, 0xf
+    const/16 v0, 0xc
 
-    invoke-direct {p0, v0}, LA3/j;-><init>(I)V
+    invoke-direct {p0, v0}, LC/y0;-><init>(I)V
 
-    new-instance v0, LA/g;
+    new-instance v0, LC/r;
 
     const/16 v1, 0x17
 
-    invoke-direct {v0, v1}, LA/g;-><init>(I)V
+    invoke-direct {v0, v1}, LC/r;-><init>(I)V
 
     const-string v1, "control_activated"
 
@@ -4883,25 +4830,25 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/g;
+    new-instance v2, LC/r;
 
-    const/16 v0, 0x18
+    const/16 p0, 0x18
 
-    invoke-direct {v2, v0}, LA/g;-><init>(I)V
+    invoke-direct {v2, p0}, LC/r;-><init>(I)V
 
-    new-instance v3, LA3/v0;
+    new-instance v3, LC/s;
 
-    const/16 v0, 0xf
+    const/16 p0, 0x18
 
-    invoke-direct {v3, v0}, LA3/v0;-><init>(I)V
+    invoke-direct {v3, p0}, LC/s;-><init>(I)V
 
-    new-instance v9, LA3/I0;
+    new-instance v9, LC/e1;
 
-    const/16 v0, 0x15
+    const/16 p0, 0x16
 
-    invoke-direct {v9, v0}, LA3/I0;-><init>(I)V
+    invoke-direct {v9, p0}, LC/e1;-><init>(I)V
 
     const-string v1, "control_highlight"
 
@@ -4915,11 +4862,9 @@
 
     const/4 v8, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v9}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public controlNormal()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -4927,17 +4872,17 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LA/m;
+    new-instance p0, LC/f;
 
-    const/16 v0, 0x15
+    const/16 v0, 0x19
 
-    invoke-direct {p0, v0}, LA/m;-><init>(I)V
+    invoke-direct {p0, v0}, LC/f;-><init>(I)V
 
-    new-instance v0, LA/x;
+    new-instance v0, LC/B;
 
-    const/16 v1, 0x16
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1}, LA/x;-><init>(I)V
+    invoke-direct {v0, v1}, LC/B;-><init>(I)V
 
     const-string v1, "control_normal"
 
@@ -4949,123 +4894,113 @@
 .end method
 
 .method public error()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC3/d0;
 
-    new-instance v2, LA/l;
+    const/16 v1, 0x14
 
-    const/16 v1, 0x15
+    invoke-direct {v2, v1}, LC3/d0;-><init>(I)V
 
-    invoke-direct {v2, v1}, LA/l;-><init>(I)V
+    new-instance v3, LC3/k;
 
-    new-instance v3, LA/n;
+    const/16 v1, 0x13
 
-    const/16 v1, 0x15
-
-    invoke-direct {v3, v1}, LA/n;-><init>(I)V
+    invoke-direct {v3, v1}, LC3/k;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4008000000000000L    # 3.0
+    const-wide/high16 v7, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v13, 0x4012000000000000L    # 4.5
+    const-wide/high16 v9, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v15, 0x401c000000000000L    # 7.0
+    const-wide/high16 v11, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v17, 0x4026000000000000L    # 11.0
+    const-wide/high16 v13, 0x4026000000000000L    # 11.0
 
-    move-object v10, v7
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    new-instance v8, LQ1/c;
 
-    new-instance v8, LF3/m;
-
-    const/4 v1, 0x3
-
-    invoke-direct {v8, v0, v1}, LF3/m;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v8, p0, v1}, LQ1/c;-><init>(Ljava/lang/Object;I)V
 
     const/4 v4, 0x1
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
     const-string v1, "error"
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public errorContainer()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC/s;
 
-    new-instance v2, LA3/v0;
+    const/16 v1, 0x16
 
-    const/16 v1, 0xd
+    invoke-direct {v2, v1}, LC/s;-><init>(I)V
 
-    invoke-direct {v2, v1}, LA3/v0;-><init>(I)V
+    new-instance v3, LC/e1;
 
-    new-instance v3, LA3/I0;
+    const/16 v1, 0x14
 
-    const/16 v1, 0x13
-
-    invoke-direct {v3, v1}, LA3/I0;-><init>(I)V
+    invoke-direct {v3, v1}, LC/e1;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v15, 0x4008000000000000L    # 3.0
+    const-wide/high16 v11, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     new-instance v8, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x1
 
-    invoke-direct {v8, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v8, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     const/4 v4, 0x1
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
     const-string v1, "error_container"
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public highestSurface(Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/DynamicColor;
@@ -5085,59 +5020,56 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/android/material/color/utilities/MaterialDynamicColors;->surfaceDim()Lcom/google/android/material/color/utilities/DynamicColor;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
 .method public inverseOnSurface()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/t;
+    new-instance v2, LC/k;
 
-    const/16 v0, 0x14
+    const/16 v1, 0xd
 
-    invoke-direct {v2, v0}, LA/t;-><init>(I)V
+    invoke-direct {v2, v1}, LC/k;-><init>(I)V
 
-    new-instance v3, LA/K0;
+    new-instance v3, LC/X0;
 
-    const/16 v0, 0x12
+    const/16 v1, 0xf
 
-    invoke-direct {v3, v0}, LA/K0;-><init>(I)V
+    invoke-direct {v3, v1}, LC/X0;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/b;
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    move-object/from16 v1, p0
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/b;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    invoke-direct {v5, v1, v0}, Lcom/google/android/material/color/utilities/b;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v7, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v9, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v11, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v13, 0x4035000000000000L    # 21.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
-
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -5145,55 +5077,51 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public inversePrimary()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/g;
+    new-instance v2, LC/r;
 
-    const/16 v0, 0x19
+    const/16 v1, 0x19
 
-    invoke-direct {v2, v0}, LA/g;-><init>(I)V
+    invoke-direct {v2, v1}, LC/r;-><init>(I)V
 
-    new-instance v3, LA3/v0;
+    new-instance v3, LC/s;
 
-    const/16 v0, 0x10
+    const/16 v1, 0x19
 
-    invoke-direct {v3, v0}, LA3/v0;-><init>(I)V
+    invoke-direct {v3, v1}, LC/s;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/m;
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    move-object/from16 v1, p0
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/m;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    invoke-direct {v5, v1, v0}, Lcom/google/android/material/color/utilities/m;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v7, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v11, 0x4008000000000000L    # 3.0
+    const-wide/high16 v9, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v13, 0x4012000000000000L    # 4.5
+    const-wide/high16 v11, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v15, 0x401c000000000000L    # 7.0
+    const-wide/high16 v13, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v17, 0x4026000000000000L    # 11.0
-
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -5201,11 +5129,9 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public inverseSurface()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -5213,19 +5139,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/u1;
+    new-instance v2, LC/Y0;
 
-    const/16 v0, 0x14
+    const/16 p0, 0x11
 
-    invoke-direct {v2, v0}, LA/u1;-><init>(I)V
+    invoke-direct {v2, p0}, LC/Y0;-><init>(I)V
 
-    new-instance v3, LA/w;
+    new-instance v3, LA2/j;
 
-    const/16 v0, 0x13
+    const/16 p0, 0x10
 
-    invoke-direct {v3, v0}, LA/w;-><init>(I)V
+    invoke-direct {v3, p0}, LA2/j;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -5239,11 +5165,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public neutralPaletteKeyColor()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -5251,17 +5175,17 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LA/m;
+    new-instance p0, LC/f;
 
-    const/16 v0, 0x13
+    const/16 v0, 0x17
 
-    invoke-direct {p0, v0}, LA/m;-><init>(I)V
+    invoke-direct {p0, v0}, LC/f;-><init>(I)V
 
-    new-instance v0, LA/x;
+    new-instance v0, LC/B;
 
-    const/16 v1, 0x14
+    const/16 v1, 0xf
 
-    invoke-direct {v0, v1}, LA/x;-><init>(I)V
+    invoke-direct {v0, v1}, LC/B;-><init>(I)V
 
     const-string v1, "neutral_palette_key_color"
 
@@ -5277,17 +5201,17 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LA/n;
+    new-instance p0, LC3/k;
 
-    const/16 v0, 0x18
+    const/16 v0, 0x16
 
-    invoke-direct {p0, v0}, LA/n;-><init>(I)V
+    invoke-direct {p0, v0}, LC3/k;-><init>(I)V
 
-    new-instance v0, LA/p1;
+    new-instance v0, LC/h1;
 
-    const/16 v1, 0x12
+    const/16 v1, 0x19
 
-    invoke-direct {v0, v1}, LA/p1;-><init>(I)V
+    invoke-direct {v0, v1}, LC/h1;-><init>(I)V
 
     const-string v1, "neutral_variant_palette_key_color"
 
@@ -5299,47 +5223,45 @@
 .end method
 
 .method public onBackground()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/K;
+    new-instance v2, LC/i;
 
-    const/16 v0, 0x14
+    const/16 v1, 0x17
 
-    invoke-direct {v2, v0}, LA/K;-><init>(I)V
+    invoke-direct {v2, v1}, LC/i;-><init>(I)V
 
-    new-instance v3, LA/n0;
+    new-instance v3, LC/j;
 
-    const/16 v0, 0x15
+    const/16 v1, 0xf
 
-    invoke-direct {v3, v0}, LA/n0;-><init>(I)V
+    invoke-direct {v3, v1}, LC/j;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/l;
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    move-object/from16 v1, p0
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/l;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    invoke-direct {v5, v1, v0}, Lcom/google/android/material/color/utilities/l;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v7, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v11, 0x4008000000000000L    # 3.0
+    const-wide/high16 v9, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v13, 0x4008000000000000L    # 3.0
+    const-wide/high16 v11, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v15, 0x4012000000000000L    # 4.5
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
-
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -5347,55 +5269,51 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onError()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/u1;
+    new-instance v2, LC/Y0;
 
-    const/16 v0, 0x16
+    const/16 v1, 0x13
 
-    invoke-direct {v2, v0}, LA/u1;-><init>(I)V
+    invoke-direct {v2, v1}, LC/Y0;-><init>(I)V
 
-    new-instance v3, LA/w;
+    new-instance v3, LA2/j;
 
-    const/16 v0, 0x16
+    const/16 v1, 0x13
 
-    invoke-direct {v3, v0}, LA/w;-><init>(I)V
+    invoke-direct {v3, v1}, LA2/j;-><init>(I)V
 
-    new-instance v5, LW/a;
+    new-instance v5, LW1/h;
 
-    const/4 v0, 0x1
+    const/4 v1, 0x2
 
-    move-object/from16 v1, p0
+    invoke-direct {v5, p0, v1}, LW1/h;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v5, v1, v0}, LW/a;-><init>(Ljava/lang/Object;I)V
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v7, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v9, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v11, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v13, 0x4035000000000000L    # 21.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
-
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -5403,55 +5321,51 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onErrorContainer()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA3/x1;
+    new-instance v2, LC/a0;
 
-    const/16 v0, 0x15
+    const/16 v1, 0x14
 
-    invoke-direct {v2, v0}, LA3/x1;-><init>(I)V
+    invoke-direct {v2, v1}, LC/a0;-><init>(I)V
 
-    new-instance v3, LA3/o1;
+    new-instance v3, LC/p;
 
-    const/16 v0, 0xc
+    const/16 v1, 0x11
 
-    invoke-direct {v3, v0}, LA3/o1;-><init>(I)V
+    invoke-direct {v3, v1}, LC/p;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/a;
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
-    move-object/from16 v1, p0
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/a;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    invoke-direct {v5, v1, v0}, Lcom/google/android/material/color/utilities/a;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v7, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v9, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v11, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v13, 0x4035000000000000L    # 21.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
-
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -5459,55 +5373,51 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onPrimary()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA3/o1;
+    new-instance v2, LC/p;
 
-    const/16 v0, 0xe
+    const/16 v1, 0x13
 
-    invoke-direct {v2, v0}, LA3/o1;-><init>(I)V
+    invoke-direct {v2, v1}, LC/p;-><init>(I)V
 
-    new-instance v3, LA3/t;
+    new-instance v3, LC/b3;
 
-    const/16 v0, 0x15
+    const/16 v1, 0xe
 
-    invoke-direct {v3, v0}, LA3/t;-><init>(I)V
+    invoke-direct {v3, v1}, LC/b3;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/e;
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
-    move-object/from16 v1, p0
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/e;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    invoke-direct {v5, v1, v0}, Lcom/google/android/material/color/utilities/e;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v7, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v9, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v11, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v13, 0x4035000000000000L    # 21.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
-
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -5515,55 +5425,51 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onPrimaryContainer()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC/b3;
 
-    new-instance v2, LA3/t;
+    const/16 v1, 0xf
 
-    const/16 v1, 0x16
-
-    invoke-direct {v2, v1}, LA3/t;-><init>(I)V
+    invoke-direct {v2, v1}, LC/b3;-><init>(I)V
 
     new-instance v3, Lcom/google/android/material/color/utilities/e;
 
     const/4 v1, 0x2
 
-    invoke-direct {v3, v0, v1}, Lcom/google/android/material/color/utilities/e;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v3, p0, v1}, Lcom/google/android/material/color/utilities/e;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/f;
 
     const/4 v1, 0x1
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/f;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/f;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v7, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v9, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v11, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
+    const-wide/high16 v13, 0x4035000000000000L    # 21.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -5571,115 +5477,111 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onPrimaryFixed()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 16
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
     move-object/from16 v0, p0
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v1, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA3/v0;
+    new-instance v2, LC/s;
 
-    const/16 v1, 0xc
+    const/16 v3, 0x15
 
-    invoke-direct {v2, v1}, LA3/v0;-><init>(I)V
+    invoke-direct {v2, v3}, LC/s;-><init>(I)V
 
-    new-instance v3, LA3/I0;
+    new-instance v3, LC/e1;
 
-    const/16 v1, 0x12
+    const/16 v4, 0x13
 
-    invoke-direct {v3, v1}, LA3/I0;-><init>(I)V
+    invoke-direct {v3, v4}, LC/e1;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
-    const/4 v1, 0x0
+    const/4 v4, 0x0
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, v0, v4}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     new-instance v6, Lcom/google/android/material/color/utilities/h;
 
-    invoke-direct {v6, v0, v1}, Lcom/google/android/material/color/utilities/h;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v6, v0, v4}, Lcom/google/android/material/color/utilities/h;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v8, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v10, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v12, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
+    const-wide/high16 v14, 0x4035000000000000L    # 21.0
 
-    move-object v10, v7
+    invoke-direct/range {v7 .. v15}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    move-object v0, v1
 
     const-string v1, "on_primary_fixed"
 
-    const/4 v4, 0x0
-
     const/4 v8, 0x0
-
-    move-object v0, v9
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onPrimaryFixedVariant()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 16
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
     move-object/from16 v0, p0
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v1, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/n;
+    new-instance v2, LC3/k;
 
-    const/16 v1, 0x17
+    const/16 v3, 0x15
 
-    invoke-direct {v2, v1}, LA/n;-><init>(I)V
+    invoke-direct {v2, v3}, LC3/k;-><init>(I)V
 
-    new-instance v3, LA/p1;
+    new-instance v3, LC/h1;
 
-    const/16 v1, 0x11
+    const/16 v4, 0x18
 
-    invoke-direct {v3, v1}, LA/p1;-><init>(I)V
+    invoke-direct {v3, v4}, LC/h1;-><init>(I)V
 
-    new-instance v5, LKa/l;
+    new-instance v5, LMa/i;
 
-    const/4 v1, 0x1
+    const/4 v4, 0x2
 
-    invoke-direct {v5, v0, v1}, LKa/l;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v5, v0, v4}, LMa/i;-><init>(Ljava/lang/Object;I)V
 
     new-instance v6, Lcom/google/android/material/color/utilities/j;
 
-    invoke-direct {v6, v0, v1}, Lcom/google/android/material/color/utilities/j;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    const/4 v4, 0x1
+
+    invoke-direct {v6, v0, v4}, Lcom/google/android/material/color/utilities/j;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4008000000000000L    # 3.0
+    const-wide/high16 v8, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v13, 0x4012000000000000L    # 4.5
+    const-wide/high16 v10, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v15, 0x401c000000000000L    # 7.0
+    const-wide/high16 v12, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v17, 0x4026000000000000L    # 11.0
+    const-wide/high16 v14, 0x4026000000000000L    # 11.0
 
-    move-object v10, v7
+    invoke-direct/range {v7 .. v15}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    move-object v0, v1
 
     const-string v1, "on_primary_fixed_variant"
 
@@ -5687,55 +5589,51 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onSecondary()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA3/x1;
+    new-instance v2, LC/a0;
 
-    const/16 v0, 0x14
+    const/16 v1, 0x13
 
-    invoke-direct {v2, v0}, LA3/x1;-><init>(I)V
+    invoke-direct {v2, v1}, LC/a0;-><init>(I)V
 
-    new-instance v3, LA3/o1;
+    new-instance v3, LC/p;
 
-    const/16 v0, 0xb
+    const/16 v1, 0x10
 
-    invoke-direct {v3, v0}, LA3/o1;-><init>(I)V
+    invoke-direct {v3, v1}, LC/p;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/a;
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    move-object/from16 v1, p0
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/a;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    invoke-direct {v5, v1, v0}, Lcom/google/android/material/color/utilities/a;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v7, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v9, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v11, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v13, 0x4035000000000000L    # 21.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
-
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -5743,53 +5641,49 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onSecondaryContainer()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC/b3;
 
-    new-instance v2, LA3/t;
+    const/16 v1, 0xc
 
-    const/16 v1, 0x13
-
-    invoke-direct {v2, v1}, LA3/t;-><init>(I)V
+    invoke-direct {v2, v1}, LC/b3;-><init>(I)V
 
     new-instance v3, Lcom/google/android/material/color/utilities/e;
 
     const/4 v1, 0x0
 
-    invoke-direct {v3, v0, v1}, Lcom/google/android/material/color/utilities/e;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v3, p0, v1}, Lcom/google/android/material/color/utilities/e;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/f;
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/f;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/f;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v7, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v9, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v11, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
+    const-wide/high16 v13, 0x4035000000000000L    # 21.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -5797,57 +5691,57 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onSecondaryFixed()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 16
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
     move-object/from16 v0, p0
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v1, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/C3;
+    new-instance v2, LC3/u0;
 
-    const/16 v1, 0x10
+    const/16 v3, 0xe
 
-    invoke-direct {v2, v1}, LA/C3;-><init>(I)V
+    invoke-direct {v2, v3}, LC3/u0;-><init>(I)V
 
-    new-instance v3, LA/V1;
+    new-instance v3, LC3/C1;
 
-    const/16 v1, 0x11
+    const/16 v4, 0xe
 
-    invoke-direct {v3, v1}, LA/V1;-><init>(I)V
+    invoke-direct {v3, v4}, LC3/C1;-><init>(I)V
 
-    new-instance v5, LKa/n;
+    new-instance v5, LC3/v1;
 
-    const/4 v1, 0x5
+    const/4 v4, 0x3
 
-    invoke-direct {v5, v0, v1}, LKa/n;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v5, v0, v4}, LC3/v1;-><init>(Ljava/lang/Object;I)V
 
-    new-instance v6, LA/r1;
+    new-instance v6, LC3/p1;
 
-    invoke-direct {v6, v0, v1}, LA/r1;-><init>(Ljava/lang/Object;I)V
+    const/4 v4, 0x7
+
+    invoke-direct {v6, v0, v4}, LC3/p1;-><init>(Ljava/lang/Object;I)V
 
     new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v8, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v10, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v12, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
+    const-wide/high16 v14, 0x4035000000000000L    # 21.0
 
-    move-object v10, v7
+    invoke-direct/range {v7 .. v15}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    move-object v0, v1
 
     const-string v1, "on_secondary_fixed"
 
@@ -5855,59 +5749,57 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onSecondaryFixedVariant()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 16
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
     move-object/from16 v0, p0
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v1, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/t;
+    new-instance v2, LC/k;
 
-    const/16 v1, 0x16
+    const/16 v3, 0xf
 
-    invoke-direct {v2, v1}, LA/t;-><init>(I)V
+    invoke-direct {v2, v3}, LC/k;-><init>(I)V
 
-    new-instance v3, LA/K0;
+    new-instance v3, LC/X0;
 
-    const/16 v1, 0x14
+    const/16 v4, 0x11
 
-    invoke-direct {v3, v1}, LA/K0;-><init>(I)V
+    invoke-direct {v3, v4}, LC/X0;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/b;
 
-    const/4 v1, 0x1
+    const/4 v4, 0x1
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/b;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, v0, v4}, Lcom/google/android/material/color/utilities/b;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v6, LN0/d;
+    new-instance v6, Lcom/android/camera/fragment/top/x;
 
-    const/4 v1, 0x6
+    const/4 v4, 0x2
 
-    invoke-direct {v6, v0, v1}, LN0/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v6, v0, v4}, Lcom/android/camera/fragment/top/x;-><init>(Ljava/lang/Object;I)V
 
     new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4008000000000000L    # 3.0
+    const-wide/high16 v8, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v13, 0x4012000000000000L    # 4.5
+    const-wide/high16 v10, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v15, 0x401c000000000000L    # 7.0
+    const-wide/high16 v12, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v17, 0x4026000000000000L    # 11.0
+    const-wide/high16 v14, 0x4026000000000000L    # 11.0
 
-    move-object v10, v7
+    invoke-direct/range {v7 .. v15}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    move-object v0, v1
 
     const-string v1, "on_secondary_fixed_variant"
 
@@ -5915,55 +5807,51 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onSurface()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA3/C0;
+    new-instance v2, LC/h3;
 
-    const/16 v0, 0x10
+    const/16 v1, 0x12
 
-    invoke-direct {v2, v0}, LA3/C0;-><init>(I)V
+    invoke-direct {v2, v1}, LC/h3;-><init>(I)V
 
-    new-instance v3, LA/K0;
+    new-instance v3, LC/X0;
 
-    const/16 v0, 0x17
+    const/16 v1, 0x14
 
-    invoke-direct {v3, v0}, LA/K0;-><init>(I)V
+    invoke-direct {v3, v1}, LC/X0;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
-    const/4 v0, 0x2
+    const/4 v1, 0x2
 
-    move-object/from16 v1, p0
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    invoke-direct {v5, v1, v0}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v7, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v9, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v11, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v13, 0x4035000000000000L    # 21.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
-
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -5971,55 +5859,51 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onSurfaceVariant()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/t;
+    new-instance v2, LC/k;
 
-    const/16 v0, 0x15
+    const/16 v1, 0xe
 
-    invoke-direct {v2, v0}, LA/t;-><init>(I)V
+    invoke-direct {v2, v1}, LC/k;-><init>(I)V
 
-    new-instance v3, LA/K0;
+    new-instance v3, LC/X0;
 
-    const/16 v0, 0x13
+    const/16 v1, 0x10
 
-    invoke-direct {v3, v0}, LA/K0;-><init>(I)V
+    invoke-direct {v3, v1}, LC/X0;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
-    const/4 v0, 0x2
+    const/4 v1, 0x2
 
-    move-object/from16 v1, p0
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    invoke-direct {v5, v1, v0}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v7, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v11, 0x4008000000000000L    # 3.0
+    const-wide/high16 v9, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v13, 0x4012000000000000L    # 4.5
+    const-wide/high16 v11, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v15, 0x401c000000000000L    # 7.0
+    const-wide/high16 v13, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v17, 0x4026000000000000L    # 11.0
-
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -6027,55 +5911,51 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onTertiary()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/K0;
+    new-instance v2, LC/X0;
 
-    const/16 v0, 0x16
+    const/16 v1, 0x13
 
-    invoke-direct {v2, v0}, LA/K0;-><init>(I)V
+    invoke-direct {v2, v1}, LC/X0;-><init>(I)V
 
-    new-instance v3, LA3/C0;
+    new-instance v3, LC/h3;
 
-    const/16 v0, 0xf
+    const/16 v1, 0x11
 
-    invoke-direct {v3, v0}, LA3/C0;-><init>(I)V
+    invoke-direct {v3, v1}, LC/h3;-><init>(I)V
 
-    new-instance v5, LO1/d;
+    new-instance v5, LC3/e0;
 
-    const/4 v0, 0x2
+    const/4 v1, 0x2
 
-    move-object/from16 v1, p0
+    invoke-direct {v5, p0, v1}, LC3/e0;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v5, v1, v0}, LO1/d;-><init>(Ljava/lang/Object;I)V
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v7, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v9, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v11, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v13, 0x4035000000000000L    # 21.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
-
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -6083,53 +5963,49 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onTertiaryContainer()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LA2/j;
 
-    new-instance v2, LA/w;
+    const/16 v1, 0xf
 
-    const/16 v1, 0x12
-
-    invoke-direct {v2, v1}, LA/w;-><init>(I)V
+    invoke-direct {v2, v1}, LA2/j;-><init>(I)V
 
     new-instance v3, Lcom/google/android/material/color/utilities/c;
 
     const/4 v1, 0x0
 
-    invoke-direct {v3, v0, v1}, Lcom/google/android/material/color/utilities/c;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v3, p0, v1}, Lcom/google/android/material/color/utilities/c;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/d;
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/d;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/d;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v7, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v9, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v11, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
+    const-wide/high16 v13, 0x4035000000000000L    # 21.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -6137,57 +6013,55 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onTertiaryFixed()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 16
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
     move-object/from16 v0, p0
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v1, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/w;
+    new-instance v2, LA2/j;
 
-    const/16 v1, 0x14
+    const/16 v3, 0x11
 
-    invoke-direct {v2, v1}, LA/w;-><init>(I)V
+    invoke-direct {v2, v3}, LA2/j;-><init>(I)V
 
-    new-instance v3, LA/x;
+    new-instance v3, LC/B;
 
-    const/16 v1, 0x17
+    const/16 v4, 0x12
 
-    invoke-direct {v3, v1}, LA/x;-><init>(I)V
+    invoke-direct {v3, v4}, LC/B;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/c;
 
-    const/4 v1, 0x1
+    const/4 v4, 0x1
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/c;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, v0, v4}, Lcom/google/android/material/color/utilities/c;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     new-instance v6, Lcom/google/android/material/color/utilities/d;
 
-    invoke-direct {v6, v0, v1}, Lcom/google/android/material/color/utilities/d;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v6, v0, v4}, Lcom/google/android/material/color/utilities/d;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4012000000000000L    # 4.5
+    const-wide/high16 v8, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v13, 0x401c000000000000L    # 7.0
+    const-wide/high16 v10, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v15, 0x4026000000000000L    # 11.0
+    const-wide/high16 v12, 0x4026000000000000L    # 11.0
 
-    const-wide/high16 v17, 0x4035000000000000L    # 21.0
+    const-wide/high16 v14, 0x4035000000000000L    # 21.0
 
-    move-object v10, v7
+    invoke-direct/range {v7 .. v15}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    move-object v0, v1
 
     const-string v1, "on_tertiary_fixed"
 
@@ -6195,59 +6069,57 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public onTertiaryFixedVariant()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 16
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
     move-object/from16 v0, p0
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v1, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/B1;
+    new-instance v2, LC3/T0;
 
-    const/16 v1, 0x12
+    const/16 v3, 0xe
 
-    invoke-direct {v2, v1}, LA/B1;-><init>(I)V
+    invoke-direct {v2, v3}, LC3/T0;-><init>(I)V
 
-    new-instance v3, LA/l;
+    new-instance v3, LC3/d0;
 
-    const/16 v1, 0x17
+    const/16 v4, 0x16
 
-    invoke-direct {v3, v1}, LA/l;-><init>(I)V
+    invoke-direct {v3, v4}, LC3/d0;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/k;
 
-    const/4 v1, 0x0
+    const/4 v4, 0x0
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/k;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, v0, v4}, Lcom/google/android/material/color/utilities/k;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     new-instance v6, Lcom/google/android/material/color/utilities/i;
 
-    const/4 v1, 0x1
+    const/4 v4, 0x1
 
-    invoke-direct {v6, v0, v1}, Lcom/google/android/material/color/utilities/i;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v6, v0, v4}, Lcom/google/android/material/color/utilities/i;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4008000000000000L    # 3.0
+    const-wide/high16 v8, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v13, 0x4012000000000000L    # 4.5
+    const-wide/high16 v10, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v15, 0x401c000000000000L    # 7.0
+    const-wide/high16 v12, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v17, 0x4026000000000000L    # 11.0
+    const-wide/high16 v14, 0x4026000000000000L    # 11.0
 
-    move-object v10, v7
+    invoke-direct/range {v7 .. v15}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    move-object v0, v1
 
     const-string v1, "on_tertiary_fixed_variant"
 
@@ -6255,55 +6127,51 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public outline()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/B1;
+    new-instance v2, LC3/T0;
 
-    const/16 v0, 0x10
+    const/16 v1, 0xc
 
-    invoke-direct {v2, v0}, LA/B1;-><init>(I)V
+    invoke-direct {v2, v1}, LC3/T0;-><init>(I)V
 
-    new-instance v3, LA/l;
+    new-instance v3, LC3/d0;
 
-    const/16 v0, 0x14
+    const/16 v1, 0x13
 
-    invoke-direct {v3, v0}, LA/l;-><init>(I)V
+    invoke-direct {v3, v1}, LC3/d0;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
-    const/4 v0, 0x2
+    const/4 v1, 0x2
 
-    move-object/from16 v1, p0
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    invoke-direct {v5, v1, v0}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v7, 0x3ff8000000000000L    # 1.5
 
-    const-wide/high16 v11, 0x3ff8000000000000L    # 1.5
+    const-wide/high16 v9, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v13, 0x4008000000000000L    # 3.0
+    const-wide/high16 v11, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v15, 0x4012000000000000L    # 4.5
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
-
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -6311,55 +6179,51 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public outlineVariant()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/u1;
+    new-instance v2, LC/Y0;
 
-    const/16 v0, 0x15
+    const/16 v1, 0x12
 
-    invoke-direct {v2, v0}, LA/u1;-><init>(I)V
+    invoke-direct {v2, v1}, LC/Y0;-><init>(I)V
 
-    new-instance v3, LA/w;
+    new-instance v3, LA2/j;
 
-    const/16 v0, 0x15
+    const/16 v1, 0x12
 
-    invoke-direct {v3, v0}, LA/w;-><init>(I)V
+    invoke-direct {v3, v1}, LA2/j;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
-    const/4 v0, 0x2
+    const/4 v1, 0x2
 
-    move-object/from16 v1, p0
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    invoke-direct {v5, v1, v0}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v11, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v15, 0x4008000000000000L    # 3.0
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
-
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     const/4 v4, 0x0
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
@@ -6367,249 +6231,231 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public primary()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC/h1;
 
-    new-instance v2, LA/p1;
+    const/16 v1, 0x15
 
-    const/16 v1, 0xe
+    invoke-direct {v2, v1}, LC/h1;-><init>(I)V
 
-    invoke-direct {v2, v1}, LA/p1;-><init>(I)V
+    new-instance v3, LC3/u0;
 
-    new-instance v3, LA/C3;
+    const/16 v1, 0x10
 
-    const/16 v1, 0x12
-
-    invoke-direct {v3, v1}, LA/C3;-><init>(I)V
+    invoke-direct {v3, v1}, LC3/u0;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4008000000000000L    # 3.0
+    const-wide/high16 v7, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v13, 0x4012000000000000L    # 4.5
+    const-wide/high16 v9, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v15, 0x401c000000000000L    # 7.0
+    const-wide/high16 v11, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v17, 0x4026000000000000L    # 11.0
+    const-wide/high16 v13, 0x4026000000000000L    # 11.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     new-instance v8, Lcom/google/android/material/color/utilities/j;
 
     const/4 v1, 0x0
 
-    invoke-direct {v8, v0, v1}, Lcom/google/android/material/color/utilities/j;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v8, p0, v1}, Lcom/google/android/material/color/utilities/j;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     const/4 v4, 0x1
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
     const-string v1, "primary"
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public primaryContainer()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC3/T0;
 
-    new-instance v2, LA/B1;
+    const/16 v1, 0xf
 
-    const/16 v1, 0x13
+    invoke-direct {v2, v1}, LC3/T0;-><init>(I)V
 
-    invoke-direct {v2, v1}, LA/B1;-><init>(I)V
+    new-instance v3, LC3/d0;
 
-    new-instance v3, LA/l;
+    const/16 v1, 0x17
 
-    const/16 v1, 0x18
-
-    invoke-direct {v3, v1}, LA/l;-><init>(I)V
+    invoke-direct {v3, v1}, LC3/d0;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v15, 0x4008000000000000L    # 3.0
+    const-wide/high16 v11, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     new-instance v8, Lcom/google/android/material/color/utilities/k;
 
     const/4 v1, 0x1
 
-    invoke-direct {v8, v0, v1}, Lcom/google/android/material/color/utilities/k;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v8, p0, v1}, Lcom/google/android/material/color/utilities/k;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     const/4 v4, 0x1
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
     const-string v1, "primary_container"
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public primaryFixed()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LA2/j;
 
-    new-instance v2, LA/w;
+    const/16 v1, 0x14
 
-    const/16 v1, 0x17
+    invoke-direct {v2, v1}, LA2/j;-><init>(I)V
 
-    invoke-direct {v2, v1}, LA/w;-><init>(I)V
+    new-instance v3, LC/B;
 
-    new-instance v3, LA/x;
+    const/16 v1, 0x14
 
-    const/16 v1, 0x19
-
-    invoke-direct {v3, v1}, LA/x;-><init>(I)V
+    invoke-direct {v3, v1}, LC/B;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v15, 0x4008000000000000L    # 3.0
+    const-wide/high16 v11, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     new-instance v8, Lcom/google/android/material/color/utilities/c;
 
-    invoke-direct {v8, v0, v1}, Lcom/google/android/material/color/utilities/c;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v8, p0, v1}, Lcom/google/android/material/color/utilities/c;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     const/4 v4, 0x1
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
     const-string v1, "primary_fixed"
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public primaryFixedDim()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC/p;
 
-    new-instance v2, LA3/o1;
+    const/16 v1, 0x15
+
+    invoke-direct {v2, v1}, LC/p;-><init>(I)V
+
+    new-instance v3, LC/b3;
 
     const/16 v1, 0x10
 
-    invoke-direct {v2, v1}, LA3/o1;-><init>(I)V
-
-    new-instance v3, LA3/t;
-
-    const/16 v1, 0x17
-
-    invoke-direct {v3, v1}, LA3/t;-><init>(I)V
+    invoke-direct {v3, v1}, LC/b3;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v15, 0x4008000000000000L    # 3.0
+    const-wide/high16 v11, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     new-instance v8, Lcom/google/android/material/color/utilities/e;
 
     const/4 v1, 0x3
 
-    invoke-direct {v8, v0, v1}, Lcom/google/android/material/color/utilities/e;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v8, p0, v1}, Lcom/google/android/material/color/utilities/e;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     const/4 v4, 0x1
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
     const-string v1, "primary_fixed_dim"
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public primaryPaletteKeyColor()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -6617,17 +6463,17 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LA3/v0;
+    new-instance p0, LC/s;
 
-    const/16 v0, 0xe
+    const/16 v0, 0x17
 
-    invoke-direct {p0, v0}, LA3/v0;-><init>(I)V
+    invoke-direct {p0, v0}, LC/s;-><init>(I)V
 
-    new-instance v0, LA3/I0;
+    new-instance v0, LC/e1;
 
-    const/16 v1, 0x14
+    const/16 v1, 0x15
 
-    invoke-direct {v0, v1}, LA3/I0;-><init>(I)V
+    invoke-direct {v0, v1}, LC/e1;-><init>(I)V
 
     const-string v1, "primary_palette_key_color"
 
@@ -6643,25 +6489,25 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/K;
+    new-instance v2, LC/i;
 
-    const/16 v0, 0x12
+    const/16 p0, 0x15
 
-    invoke-direct {v2, v0}, LA/K;-><init>(I)V
+    invoke-direct {v2, p0}, LC/i;-><init>(I)V
 
-    new-instance v3, LA/n0;
+    new-instance v3, LC/j;
 
-    const/16 v0, 0x13
+    const/16 p0, 0xd
 
-    invoke-direct {v3, v0}, LA/n0;-><init>(I)V
+    invoke-direct {v3, p0}, LC/j;-><init>(I)V
 
     const/4 v7, 0x0
 
     const/4 v8, 0x0
 
-    const-string/jumbo v1, "scrim"
+    const-string v1, "scrim"
 
     const/4 v4, 0x0
 
@@ -6669,245 +6515,229 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public secondary()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC/y0;
 
-    new-instance v2, LA3/j;
+    const/16 v1, 0xa
 
-    const/16 v1, 0xd
+    invoke-direct {v2, v1}, LC/y0;-><init>(I)V
 
-    invoke-direct {v2, v1}, LA3/j;-><init>(I)V
-
-    new-instance v3, LA/g;
+    new-instance v3, LC/r;
 
     const/16 v1, 0x15
 
-    invoke-direct {v3, v1}, LA/g;-><init>(I)V
+    invoke-direct {v3, v1}, LC/r;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4008000000000000L    # 3.0
+    const-wide/high16 v7, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v13, 0x4012000000000000L    # 4.5
+    const-wide/high16 v9, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v15, 0x401c000000000000L    # 7.0
+    const-wide/high16 v11, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v17, 0x4026000000000000L    # 11.0
+    const-wide/high16 v13, 0x4026000000000000L    # 11.0
 
-    move-object v10, v7
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    new-instance v8, LQ1/g;
 
-    new-instance v8, LL0/G;
+    const/4 v1, 0x3
 
-    invoke-direct {v8, v0, v1}, LL0/G;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v8, p0, v1}, LQ1/g;-><init>(Ljava/lang/Object;I)V
 
     const/4 v4, 0x1
 
+    move-object v7, v6
+
     const/4 v6, 0x0
 
-    const-string/jumbo v1, "secondary"
-
-    move-object v0, v9
+    const-string v1, "secondary"
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public secondaryContainer()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC/j;
 
-    new-instance v2, LA/n0;
+    const/16 v1, 0xe
 
-    const/16 v1, 0x14
+    invoke-direct {v2, v1}, LC/j;-><init>(I)V
 
-    invoke-direct {v2, v1}, LA/n0;-><init>(I)V
+    new-instance v3, LC/k;
 
-    new-instance v3, LA/t;
+    const/16 v1, 0x10
 
-    const/16 v1, 0x17
-
-    invoke-direct {v3, v1}, LA/t;-><init>(I)V
+    invoke-direct {v3, v1}, LC/k;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v15, 0x4008000000000000L    # 3.0
+    const-wide/high16 v11, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     new-instance v8, Lcom/google/android/material/color/utilities/b;
 
-    invoke-direct {v8, v0, v1}, Lcom/google/android/material/color/utilities/b;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v8, p0, v1}, Lcom/google/android/material/color/utilities/b;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     const/4 v4, 0x1
 
+    move-object v7, v6
+
     const/4 v6, 0x0
 
-    const-string/jumbo v1, "secondary_container"
-
-    move-object v0, v9
+    const-string v1, "secondary_container"
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public secondaryFixed()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC3/T0;
 
-    new-instance v2, LA/B1;
+    const/16 v1, 0x10
 
-    const/16 v1, 0x14
+    invoke-direct {v2, v1}, LC3/T0;-><init>(I)V
 
-    invoke-direct {v2, v1}, LA/B1;-><init>(I)V
+    new-instance v3, LC3/d0;
 
-    new-instance v3, LA/l;
+    const/16 v1, 0x18
 
-    const/16 v1, 0x19
-
-    invoke-direct {v3, v1}, LA/l;-><init>(I)V
+    invoke-direct {v3, v1}, LC3/d0;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v15, 0x4008000000000000L    # 3.0
+    const-wide/high16 v11, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     new-instance v8, Lcom/google/android/material/color/utilities/k;
 
-    invoke-direct {v8, v0, v1}, Lcom/google/android/material/color/utilities/k;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v8, p0, v1}, Lcom/google/android/material/color/utilities/k;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     const/4 v4, 0x1
 
+    move-object v7, v6
+
     const/4 v6, 0x0
 
-    const-string/jumbo v1, "secondary_fixed"
-
-    move-object v0, v9
+    const-string v1, "secondary_fixed"
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public secondaryFixedDim()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC/s;
 
-    new-instance v2, LA3/v0;
+    const/16 v1, 0x1a
 
-    const/16 v1, 0x11
+    invoke-direct {v2, v1}, LC/s;-><init>(I)V
 
-    invoke-direct {v2, v1}, LA3/v0;-><init>(I)V
+    new-instance v3, LC/e1;
 
-    new-instance v3, LA3/I0;
+    const/16 v1, 0x17
 
-    const/16 v1, 0x16
-
-    invoke-direct {v3, v1}, LA3/I0;-><init>(I)V
+    invoke-direct {v3, v1}, LC/e1;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v15, 0x4008000000000000L    # 3.0
+    const-wide/high16 v11, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     new-instance v8, Lcom/google/android/material/color/utilities/h;
 
     const/4 v1, 0x1
 
-    invoke-direct {v8, v0, v1}, Lcom/google/android/material/color/utilities/h;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v8, p0, v1}, Lcom/google/android/material/color/utilities/h;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     const/4 v4, 0x1
 
+    move-object v7, v6
+
     const/4 v6, 0x0
 
-    const-string/jumbo v1, "secondary_fixed_dim"
-
-    move-object v0, v9
+    const-string v1, "secondary_fixed_dim"
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public secondaryPaletteKeyColor()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -6915,19 +6745,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LA/p1;
+    new-instance p0, LC/h1;
 
-    const/16 v0, 0xf
+    const/16 v0, 0x16
 
-    invoke-direct {p0, v0}, LA/p1;-><init>(I)V
+    invoke-direct {p0, v0}, LC/h1;-><init>(I)V
 
-    new-instance v0, LA/C3;
+    new-instance v0, LC3/u0;
 
-    const/16 v1, 0x13
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1}, LA/C3;-><init>(I)V
+    invoke-direct {v0, v1}, LC3/u0;-><init>(I)V
 
-    const-string/jumbo v1, "secondary_palette_key_color"
+    const-string v1, "secondary_palette_key_color"
 
     invoke-static {v1, p0, v0}, Lcom/google/android/material/color/utilities/DynamicColor;->fromPalette(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;)Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -6941,19 +6771,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/K;
+    new-instance v2, LC/i;
 
-    const/16 v0, 0x16
+    const/16 p0, 0x19
 
-    invoke-direct {v2, v0}, LA/K;-><init>(I)V
+    invoke-direct {v2, p0}, LC/i;-><init>(I)V
 
-    new-instance v3, LA/n0;
+    new-instance v3, LC/j;
 
-    const/16 v0, 0x17
+    const/16 p0, 0x11
 
-    invoke-direct {v3, v0}, LA/n0;-><init>(I)V
+    invoke-direct {v3, p0}, LC/j;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -6967,11 +6797,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public surface()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -6979,19 +6807,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/x;
+    new-instance v2, LC/B;
 
-    const/16 v0, 0x13
+    const/16 p0, 0xe
 
-    invoke-direct {v2, v0}, LA/x;-><init>(I)V
+    invoke-direct {v2, p0}, LC/B;-><init>(I)V
 
-    new-instance v3, LA3/C0;
+    new-instance v3, LC/h3;
 
-    const/16 v0, 0xd
+    const/16 p0, 0xf
 
-    invoke-direct {v3, v0}, LA3/C0;-><init>(I)V
+    invoke-direct {v3, p0}, LC/h3;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -7005,11 +6833,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public surfaceBright()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -7017,19 +6843,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/x;
+    new-instance v2, LC/B;
 
-    const/16 v0, 0x18
+    const/16 p0, 0x13
 
-    invoke-direct {v2, v0}, LA/x;-><init>(I)V
+    invoke-direct {v2, p0}, LC/B;-><init>(I)V
 
-    new-instance v3, LA3/x1;
+    new-instance v3, LC/a0;
 
-    const/16 v0, 0x17
+    const/16 p0, 0x16
 
-    invoke-direct {v3, v0}, LA3/x1;-><init>(I)V
+    invoke-direct {v3, p0}, LC/a0;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -7043,11 +6869,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public surfaceContainer()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -7055,19 +6879,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/K;
+    new-instance v2, LC/i;
 
-    const/16 v0, 0x11
+    const/16 p0, 0x14
 
-    invoke-direct {v2, v0}, LA/K;-><init>(I)V
+    invoke-direct {v2, p0}, LC/i;-><init>(I)V
 
-    new-instance v3, LA/n0;
+    new-instance v3, LC/j;
 
-    const/16 v0, 0x12
+    const/16 p0, 0xc
 
-    invoke-direct {v3, v0}, LA/n0;-><init>(I)V
+    invoke-direct {v3, p0}, LC/j;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -7081,11 +6905,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public surfaceContainerHigh()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -7093,19 +6915,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/C3;
+    new-instance v2, LC3/u0;
 
-    const/16 v0, 0x14
+    const/16 p0, 0x12
 
-    invoke-direct {v2, v0}, LA/C3;-><init>(I)V
+    invoke-direct {v2, p0}, LC3/u0;-><init>(I)V
 
-    new-instance v3, LA/V1;
+    new-instance v3, LC3/C1;
 
-    const/16 v0, 0x14
+    const/16 p0, 0x11
 
-    invoke-direct {v3, v0}, LA/V1;-><init>(I)V
+    invoke-direct {v3, p0}, LC3/C1;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -7119,11 +6941,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public surfaceContainerHighest()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -7131,19 +6951,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/t;
+    new-instance v2, LC/k;
 
-    const/16 v0, 0x18
+    const/16 p0, 0x11
 
-    invoke-direct {v2, v0}, LA/t;-><init>(I)V
+    invoke-direct {v2, p0}, LC/k;-><init>(I)V
 
-    new-instance v3, LA/u1;
+    new-instance v3, LC/Y0;
 
-    const/16 v0, 0x17
+    const/16 p0, 0x14
 
-    invoke-direct {v3, v0}, LA/u1;-><init>(I)V
+    invoke-direct {v3, p0}, LC/Y0;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -7157,11 +6977,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public surfaceContainerLow()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -7169,19 +6987,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/V1;
+    new-instance v2, LC3/C1;
 
-    const/16 v0, 0x13
+    const/16 p0, 0x10
 
-    invoke-direct {v2, v0}, LA/V1;-><init>(I)V
+    invoke-direct {v2, p0}, LC3/C1;-><init>(I)V
 
-    new-instance v3, LA/K;
+    new-instance v3, LC/i;
 
-    const/16 v0, 0x13
+    const/16 p0, 0x16
 
-    invoke-direct {v3, v0}, LA/K;-><init>(I)V
+    invoke-direct {v3, p0}, LC/i;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -7195,11 +7013,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public surfaceContainerLowest()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -7207,19 +7023,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA3/I0;
+    new-instance v2, LC/e1;
 
-    const/16 v0, 0x11
+    const/16 p0, 0x12
 
-    invoke-direct {v2, v0}, LA3/I0;-><init>(I)V
+    invoke-direct {v2, p0}, LC/e1;-><init>(I)V
 
-    new-instance v3, LA3/C0;
+    new-instance v3, LC/h3;
 
-    const/16 v0, 0xc
+    const/16 p0, 0xe
 
-    invoke-direct {v3, v0}, LA3/C0;-><init>(I)V
+    invoke-direct {v3, p0}, LC/h3;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -7233,11 +7049,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public surfaceDim()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -7245,19 +7059,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/m;
+    new-instance v2, LC/f;
 
-    const/16 v0, 0x14
+    const/16 p0, 0x18
 
-    invoke-direct {v2, v0}, LA/m;-><init>(I)V
+    invoke-direct {v2, p0}, LC/f;-><init>(I)V
 
-    new-instance v3, LA/x;
+    new-instance v3, LC/B;
 
-    const/16 v0, 0x15
+    const/16 p0, 0x10
 
-    invoke-direct {v3, v0}, LA/x;-><init>(I)V
+    invoke-direct {v3, p0}, LC/B;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -7271,11 +7085,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public surfaceTint()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -7283,19 +7095,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/n;
+    new-instance v2, LC3/k;
 
-    const/16 v0, 0x14
+    const/16 p0, 0x12
 
-    invoke-direct {v2, v0}, LA/n;-><init>(I)V
+    invoke-direct {v2, p0}, LC3/k;-><init>(I)V
 
-    new-instance v3, LA/p1;
+    new-instance v3, LC/h1;
 
-    const/16 v0, 0xd
+    const/16 p0, 0x14
 
-    invoke-direct {v3, v0}, LA/p1;-><init>(I)V
+    invoke-direct {v3, p0}, LC/h1;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -7309,11 +7121,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public surfaceVariant()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -7321,19 +7131,19 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v2, LA/l;
+    new-instance v2, LC3/d0;
 
-    const/16 v0, 0x1a
+    const/16 p0, 0x19
 
-    invoke-direct {v2, v0}, LA/l;-><init>(I)V
+    invoke-direct {v2, p0}, LC3/d0;-><init>(I)V
 
-    new-instance v3, LA/m;
+    new-instance v3, LC/f;
 
-    const/16 v0, 0x16
+    const/16 p0, 0x1a
 
-    invoke-direct {v3, v0}, LA/m;-><init>(I)V
+    invoke-direct {v3, p0}, LC/f;-><init>(I)V
 
     const/4 v7, 0x0
 
@@ -7347,249 +7157,231 @@
 
     const/4 v6, 0x0
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public tertiary()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC/a0;
 
-    new-instance v2, LA3/x1;
+    const/16 v1, 0x15
 
-    const/16 v1, 0x16
+    invoke-direct {v2, v1}, LC/a0;-><init>(I)V
 
-    invoke-direct {v2, v1}, LA3/x1;-><init>(I)V
+    new-instance v3, LC/p;
 
-    new-instance v3, LA3/o1;
+    const/16 v1, 0x12
 
-    const/16 v1, 0xd
-
-    invoke-direct {v3, v1}, LA3/o1;-><init>(I)V
+    invoke-direct {v3, v1}, LC/p;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x4008000000000000L    # 3.0
+    const-wide/high16 v7, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v13, 0x4012000000000000L    # 4.5
+    const-wide/high16 v9, 0x4012000000000000L    # 4.5
 
-    const-wide/high16 v15, 0x401c000000000000L    # 7.0
+    const-wide/high16 v11, 0x401c000000000000L    # 7.0
 
-    const-wide/high16 v17, 0x4026000000000000L    # 11.0
+    const-wide/high16 v13, 0x4026000000000000L    # 11.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     new-instance v8, Lcom/google/android/material/color/utilities/a;
 
-    invoke-direct {v8, v0, v1}, Lcom/google/android/material/color/utilities/a;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v8, p0, v1}, Lcom/google/android/material/color/utilities/a;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     const/4 v4, 0x1
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
     const-string/jumbo v1, "tertiary"
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public tertiaryContainer()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
-
-    new-instance v2, LA/g;
+    new-instance v2, LC/r;
 
     const/16 v1, 0x1a
 
-    invoke-direct {v2, v1}, LA/g;-><init>(I)V
+    invoke-direct {v2, v1}, LC/r;-><init>(I)V
 
-    new-instance v3, LA3/v0;
+    new-instance v3, LC/s;
 
-    const/16 v1, 0x12
+    const/16 v1, 0x1b
 
-    invoke-direct {v3, v1}, LA3/v0;-><init>(I)V
+    invoke-direct {v3, v1}, LC/s;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v15, 0x4008000000000000L    # 3.0
+    const-wide/high16 v11, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     new-instance v8, Lcom/google/android/material/color/utilities/m;
 
     const/4 v1, 0x1
 
-    invoke-direct {v8, v0, v1}, Lcom/google/android/material/color/utilities/m;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v8, p0, v1}, Lcom/google/android/material/color/utilities/m;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     const/4 v4, 0x1
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
     const-string/jumbo v1, "tertiary_container"
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public tertiaryFixed()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC3/T0;
 
-    new-instance v2, LA/B1;
+    const/16 v1, 0xd
 
-    const/16 v1, 0x11
+    invoke-direct {v2, v1}, LC3/T0;-><init>(I)V
 
-    invoke-direct {v2, v1}, LA/B1;-><init>(I)V
+    new-instance v3, LC3/d0;
 
-    new-instance v3, LA/l;
+    const/16 v1, 0x15
 
-    const/16 v1, 0x16
-
-    invoke-direct {v3, v1}, LA/l;-><init>(I)V
+    invoke-direct {v3, v1}, LC3/d0;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v15, 0x4008000000000000L    # 3.0
+    const-wide/high16 v11, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     new-instance v8, Lcom/google/android/material/color/utilities/i;
 
     const/4 v1, 0x0
 
-    invoke-direct {v8, v0, v1}, Lcom/google/android/material/color/utilities/i;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v8, p0, v1}, Lcom/google/android/material/color/utilities/i;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     const/4 v4, 0x1
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
     const-string/jumbo v1, "tertiary_fixed"
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public tertiaryFixedDim()Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 19
+    .locals 15
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    move-object/from16 v0, p0
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v2, LC/i;
 
-    new-instance v2, LA/K;
+    const/16 v1, 0x18
 
-    const/16 v1, 0x15
+    invoke-direct {v2, v1}, LC/i;-><init>(I)V
 
-    invoke-direct {v2, v1}, LA/K;-><init>(I)V
+    new-instance v3, LC/j;
 
-    new-instance v3, LA/n0;
+    const/16 v1, 0x10
 
-    const/16 v1, 0x16
-
-    invoke-direct {v3, v1}, LA/n0;-><init>(I)V
+    invoke-direct {v3, v1}, LC/j;-><init>(I)V
 
     new-instance v5, Lcom/google/android/material/color/utilities/g;
 
     const/4 v1, 0x2
 
-    invoke-direct {v5, v0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v5, p0, v1}, Lcom/google/android/material/color/utilities/g;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
-    new-instance v7, Lcom/google/android/material/color/utilities/ContrastCurve;
+    new-instance v6, Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    const-wide/high16 v11, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v7, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v13, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
-    const-wide/high16 v15, 0x4008000000000000L    # 3.0
+    const-wide/high16 v11, 0x4008000000000000L    # 3.0
 
-    const-wide/high16 v17, 0x401c000000000000L    # 7.0
+    const-wide/high16 v13, 0x401c000000000000L    # 7.0
 
-    move-object v10, v7
-
-    invoke-direct/range {v10 .. v18}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
+    invoke-direct/range {v6 .. v14}, Lcom/google/android/material/color/utilities/ContrastCurve;-><init>(DDDD)V
 
     new-instance v8, Lcom/google/android/material/color/utilities/l;
 
     const/4 v1, 0x1
 
-    invoke-direct {v8, v0, v1}, Lcom/google/android/material/color/utilities/l;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
+    invoke-direct {v8, p0, v1}, Lcom/google/android/material/color/utilities/l;-><init>(Lcom/google/android/material/color/utilities/MaterialDynamicColors;I)V
 
     const/4 v4, 0x1
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
     const-string/jumbo v1, "tertiary_fixed_dim"
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public tertiaryPaletteKeyColor()Lcom/google/android/material/color/utilities/DynamicColor;
@@ -7597,17 +7389,17 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LA3/t;
+    new-instance p0, LC/b3;
 
-    const/16 v0, 0x14
+    const/16 v0, 0xd
 
-    invoke-direct {p0, v0}, LA3/t;-><init>(I)V
+    invoke-direct {p0, v0}, LC/b3;-><init>(I)V
 
-    new-instance v0, LA3/j;
+    new-instance v0, LC/y0;
 
-    const/16 v1, 0x10
+    const/16 v1, 0xd
 
-    invoke-direct {v0, v1}, LA3/j;-><init>(I)V
+    invoke-direct {v0, v1}, LC/y0;-><init>(I)V
 
     const-string/jumbo v1, "tertiary_palette_key_color"
 
@@ -7623,17 +7415,17 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LA/C3;
+    new-instance p0, LC3/u0;
 
-    const/16 v0, 0x15
+    const/16 v0, 0x13
 
-    invoke-direct {p0, v0}, LA/C3;-><init>(I)V
+    invoke-direct {p0, v0}, LC3/u0;-><init>(I)V
 
-    new-instance v0, LA/V1;
+    new-instance v0, LC3/C1;
 
-    const/16 v1, 0x15
+    const/16 v1, 0x12
 
-    invoke-direct {v0, v1}, LA/V1;-><init>(I)V
+    invoke-direct {v0, v1}, LC3/C1;-><init>(I)V
 
     const-string/jumbo v1, "text_hint_inverse"
 
@@ -7649,17 +7441,17 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LA/C3;
+    new-instance p0, LC3/u0;
 
-    const/16 v0, 0x11
+    const/16 v0, 0xf
 
-    invoke-direct {p0, v0}, LA/C3;-><init>(I)V
+    invoke-direct {p0, v0}, LC3/u0;-><init>(I)V
 
-    new-instance v0, LA/V1;
+    new-instance v0, LC3/C1;
 
-    const/16 v1, 0x12
+    const/16 v1, 0xf
 
-    invoke-direct {v0, v1}, LA/V1;-><init>(I)V
+    invoke-direct {v0, v1}, LC3/C1;-><init>(I)V
 
     const-string/jumbo v1, "text_primary_inverse"
 
@@ -7675,17 +7467,17 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LA3/x1;
+    new-instance p0, LC/a0;
 
-    const/16 v0, 0x18
+    const/16 v0, 0x17
 
-    invoke-direct {p0, v0}, LA3/x1;-><init>(I)V
+    invoke-direct {p0, v0}, LC/a0;-><init>(I)V
 
-    new-instance v0, LA3/o1;
+    new-instance v0, LC/p;
 
-    const/16 v1, 0xf
+    const/16 v1, 0x14
 
-    invoke-direct {v0, v1}, LA3/o1;-><init>(I)V
+    invoke-direct {v0, v1}, LC/p;-><init>(I)V
 
     const-string/jumbo v1, "text_primary_inverse_disable_only"
 
@@ -7701,17 +7493,17 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LA3/j;
+    new-instance p0, LC/y0;
 
-    const/16 v0, 0xe
+    const/16 v0, 0xb
 
-    invoke-direct {p0, v0}, LA3/j;-><init>(I)V
+    invoke-direct {p0, v0}, LC/y0;-><init>(I)V
 
-    new-instance v0, LA/g;
+    new-instance v0, LC/r;
 
     const/16 v1, 0x16
 
-    invoke-direct {v0, v1}, LA/g;-><init>(I)V
+    invoke-direct {v0, v1}, LC/r;-><init>(I)V
 
     const-string/jumbo v1, "text_secondary_and_tertiary_inverse"
 
@@ -7727,17 +7519,17 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance p0, LA/K0;
+    new-instance p0, LC/X0;
 
-    const/16 v0, 0x15
+    const/16 v0, 0x12
 
-    invoke-direct {p0, v0}, LA/K0;-><init>(I)V
+    invoke-direct {p0, v0}, LC/X0;-><init>(I)V
 
-    new-instance v0, LA3/C0;
+    new-instance v0, LC/h3;
 
-    const/16 v1, 0xe
+    const/16 v1, 0x10
 
-    invoke-direct {v0, v1}, LA3/C0;-><init>(I)V
+    invoke-direct {v0, v1}, LC/h3;-><init>(I)V
 
     const-string/jumbo v1, "text_secondary_and_tertiary_inverse_disabled"
 

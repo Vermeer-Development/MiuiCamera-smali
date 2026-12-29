@@ -30,14 +30,14 @@
         "",
         "Landroidx/datastore/core/DataMigration;",
         "migrations",
-        "LSg/E;",
+        "LVg/E;",
         "scope",
         "Lkotlin/Function0;",
         "Ljava/io/File;",
         "produceFile",
         "Landroidx/datastore/core/DataStore;",
         "createDataStore",
-        "(Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LSg/E;Lzf/a;)Landroidx/datastore/core/DataStore;",
+        "(Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LVg/E;LCf/a;)Landroidx/datastore/core/DataStore;",
         "",
         "loadDataStoreSharedCounter",
         "()Z",
@@ -54,16 +54,16 @@
         "(Lcom/google/firebase/FirebaseApp;)Lcom/google/firebase/sessions/ApplicationInfo;",
         "Landroid/content/Context;",
         "appContext",
-        "Lof/h;",
+        "Lrf/g;",
         "blockingDispatcher",
         "Lcom/google/firebase/sessions/settings/SessionConfigs;",
         "sessionConfigsDataStore",
-        "(Landroid/content/Context;Lof/h;)Landroidx/datastore/core/DataStore;",
+        "(Landroid/content/Context;Lrf/g;)Landroidx/datastore/core/DataStore;",
         "Lcom/google/firebase/sessions/SessionDataSerializer;",
         "sessionDataSerializer",
         "Lcom/google/firebase/sessions/SessionData;",
         "sessionDataStore",
-        "(Landroid/content/Context;Lof/h;Lcom/google/firebase/sessions/SessionDataSerializer;)Landroidx/datastore/core/DataStore;",
+        "(Landroid/content/Context;Lrf/g;Lcom/google/firebase/sessions/SessionDataSerializer;)Landroidx/datastore/core/DataStore;",
         "com.google.firebase-firebase-sessions"
     }
     k = 0x1
@@ -131,7 +131,7 @@
     return-object p0
 .end method
 
-.method private final createDataStore(Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LSg/E;Lzf/a;)Landroidx/datastore/core/DataStore;
+.method private final createDataStore(Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LVg/E;LCf/a;)Landroidx/datastore/core/DataStore;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -146,8 +146,8 @@
             "+",
             "Landroidx/datastore/core/DataMigration<",
             "TT;>;>;",
-            "LSg/E;",
-            "Lzf/a<",
+            "LVg/E;",
+            "LCf/a<",
             "+",
             "Ljava/io/File;",
             ">;)",
@@ -174,15 +174,13 @@
 
     move-object v5, p5
 
-    invoke-virtual/range {v0 .. v5}, Landroidx/datastore/core/MultiProcessDataStoreFactory;->create(Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LSg/E;Lzf/a;)Landroidx/datastore/core/DataStore;
+    invoke-virtual/range {v0 .. v5}, Landroidx/datastore/core/MultiProcessDataStoreFactory;->create(Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LVg/E;LCf/a;)Landroidx/datastore/core/DataStore;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    sget-object v0, Landroidx/datastore/core/DataStoreFactory;->INSTANCE:Landroidx/datastore/core/DataStoreFactory;
-
     move-object v1, p1
 
     move-object v2, p2
@@ -193,37 +191,38 @@
 
     move-object v5, p5
 
-    invoke-virtual/range {v0 .. v5}, Landroidx/datastore/core/DataStoreFactory;->create(Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LSg/E;Lzf/a;)Landroidx/datastore/core/DataStore;
+    sget-object v0, Landroidx/datastore/core/DataStoreFactory;->INSTANCE:Landroidx/datastore/core/DataStoreFactory;
+
+    invoke-virtual/range {v0 .. v5}, Landroidx/datastore/core/DataStoreFactory;->create(Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LVg/E;LCf/a;)Landroidx/datastore/core/DataStore;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
-.method public static synthetic createDataStore$default(Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LSg/E;Lzf/a;ILjava/lang/Object;)Landroidx/datastore/core/DataStore;
+.method public static synthetic createDataStore$default(Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LVg/E;LCf/a;ILjava/lang/Object;)Landroidx/datastore/core/DataStore;
     .locals 6
 
     and-int/lit8 p6, p6, 0x4
 
     if-eqz p6, :cond_0
 
-    sget-object p3, Llf/v;->a:Llf/v;
+    sget-object p3, Lof/w;->a:Lof/w;
 
     :cond_0
-    move-object v3, p3
-
     move-object v0, p0
 
     move-object v1, p1
 
     move-object v2, p2
 
+    move-object v3, p3
+
     move-object v4, p4
 
     move-object v5, p5
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;->createDataStore(Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LSg/E;Lzf/a;)Landroidx/datastore/core/DataStore;
+    invoke-direct/range {v0 .. v5}, Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;->createDataStore(Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LVg/E;LCf/a;)Landroidx/datastore/core/DataStore;
 
     move-result-object p0
 
@@ -241,21 +240,23 @@
 .end method
 
 .method private final loadDataStoreSharedCounter()Z
-    .locals 1
-
-    const/4 p0, 0x0
+    .locals 0
 
     :try_start_0
-    const-string v0, "datastore_shared_counter"
+    const-string p0, "datastore_shared_counter"
 
-    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+    invoke-static {p0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/UnsatisfiedLinkError; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
 
     const/4 p0, 0x1
 
+    return p0
+
     :catch_0
+    const/4 p0, 0x0
+
     return p0
 .end method
 
@@ -345,9 +346,9 @@
     return-object p0
 .end method
 
-.method public final sessionConfigsDataStore(Landroid/content/Context;Lof/h;)Landroidx/datastore/core/DataStore;
+.method public final sessionConfigsDataStore(Landroid/content/Context;Lrf/g;)Landroidx/datastore/core/DataStore;
     .locals 9
-    .param p2    # Lof/h;
+    .param p2    # Lrf/g;
         .annotation runtime Lcom/google/firebase/annotations/concurrent/Blocking;
         .end annotation
     .end param
@@ -358,7 +359,7 @@
         value = {
             "(",
             "Landroid/content/Context;",
-            "Lof/h;",
+            "Lrf/g;",
             ")",
             "Landroidx/datastore/core/DataStore<",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
@@ -378,23 +379,23 @@
 
     new-instance v3, Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;
 
-    new-instance v0, LO1/e;
+    new-instance v0, LL2/d;
 
-    const/4 v1, 0x3
+    const/16 v1, 0x8
 
-    invoke-direct {v0, v1}, LO1/e;-><init>(I)V
+    invoke-direct {v0, v1}, LL2/d;-><init>(I)V
 
-    invoke-direct {v3, v0}, Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;-><init>(Lzf/l;)V
+    invoke-direct {v3, v0}, Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;-><init>(LCf/l;)V
 
-    invoke-static {p2}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {p2}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object v5
 
-    new-instance v6, LAd/e;
+    new-instance v6, Lcom/google/firebase/sessions/b;
 
-    const/4 p2, 0x3
+    const/4 p2, 0x0
 
-    invoke-direct {v6, p1, p2}, LAd/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v6, p1, p2}, Lcom/google/firebase/sessions/b;-><init>(Ljava/lang/Object;I)V
 
     const/4 v8, 0x0
 
@@ -404,16 +405,16 @@
 
     move-object v1, p0
 
-    invoke-static/range {v1 .. v8}, Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;->createDataStore$default(Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LSg/E;Lzf/a;ILjava/lang/Object;)Landroidx/datastore/core/DataStore;
+    invoke-static/range {v1 .. v8}, Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;->createDataStore$default(Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LVg/E;LCf/a;ILjava/lang/Object;)Landroidx/datastore/core/DataStore;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final sessionDataStore(Landroid/content/Context;Lof/h;Lcom/google/firebase/sessions/SessionDataSerializer;)Landroidx/datastore/core/DataStore;
+.method public final sessionDataStore(Landroid/content/Context;Lrf/g;Lcom/google/firebase/sessions/SessionDataSerializer;)Landroidx/datastore/core/DataStore;
     .locals 9
-    .param p2    # Lof/h;
+    .param p2    # Lrf/g;
         .annotation runtime Lcom/google/firebase/annotations/concurrent/Blocking;
         .end annotation
     .end param
@@ -424,7 +425,7 @@
         value = {
             "(",
             "Landroid/content/Context;",
-            "Lof/h;",
+            "Lrf/g;",
             "Lcom/google/firebase/sessions/SessionDataSerializer;",
             ")",
             "Landroidx/datastore/core/DataStore<",
@@ -441,29 +442,29 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sessionDataSerializer"
+    const-string v0, "sessionDataSerializer"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance v3, Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/top/S0;
+    new-instance v0, LGa/e;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x7
 
-    invoke-direct {v0, p3, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/S0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p3, v1}, LGa/e;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v3, v0}, Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;-><init>(Lzf/l;)V
+    invoke-direct {v3, v0}, Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;-><init>(LCf/l;)V
 
-    invoke-static {p2}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {p2}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object v5
 
-    new-instance v6, LK4/y;
+    new-instance v6, LE9/a;
 
-    const/4 p2, 0x1
+    const/4 p2, 0x3
 
-    invoke-direct {v6, p1, p2}, LK4/y;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v6, p1, p2}, LE9/a;-><init>(Ljava/lang/Object;I)V
 
     const/4 v8, 0x0
 
@@ -475,7 +476,7 @@
 
     move-object v2, p3
 
-    invoke-static/range {v1 .. v8}, Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;->createDataStore$default(Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LSg/E;Lzf/a;ILjava/lang/Object;)Landroidx/datastore/core/DataStore;
+    invoke-static/range {v1 .. v8}, Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;->createDataStore$default(Lcom/google/firebase/sessions/FirebaseSessionsComponent$MainModule$Companion;Landroidx/datastore/core/Serializer;Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;Ljava/util/List;LVg/E;LCf/a;ILjava/lang/Object;)Landroidx/datastore/core/DataStore;
 
     move-result-object p0
 

@@ -17,27 +17,27 @@
 # static fields
 .field public static final alpha:I = 0x7f040098
 
-.field public static final font:I = 0x7f040393
+.field public static final font:I = 0x7f040395
 
-.field public static final fontProviderAuthority:I = 0x7f040395
+.field public static final fontProviderAuthority:I = 0x7f040397
 
-.field public static final fontProviderCerts:I = 0x7f040396
+.field public static final fontProviderCerts:I = 0x7f040398
 
-.field public static final fontProviderFetchStrategy:I = 0x7f040397
+.field public static final fontProviderFetchStrategy:I = 0x7f040399
 
-.field public static final fontProviderFetchTimeout:I = 0x7f040398
+.field public static final fontProviderFetchTimeout:I = 0x7f04039a
 
-.field public static final fontProviderPackage:I = 0x7f040399
+.field public static final fontProviderPackage:I = 0x7f04039b
 
-.field public static final fontProviderQuery:I = 0x7f04039a
+.field public static final fontProviderQuery:I = 0x7f04039c
 
-.field public static final fontStyle:I = 0x7f04039c
+.field public static final fontStyle:I = 0x7f04039e
 
-.field public static final fontVariationSettings:I = 0x7f04039d
+.field public static final fontVariationSettings:I = 0x7f04039f
 
-.field public static final fontWeight:I = 0x7f04039e
+.field public static final fontWeight:I = 0x7f0403a0
 
-.field public static final ttcIndex:I = 0x7f040934
+.field public static final ttcIndex:I = 0x7f040936
 
 
 # direct methods

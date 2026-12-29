@@ -66,21 +66,20 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/video/spherical/ProjectionRenderer$MeshData;->drawMode:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x6
 
     iput p1, p0, Lcom/google/android/exoplayer2/video/spherical/ProjectionRenderer$MeshData;->drawMode:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 p1, 0x5
 
     iput p1, p0, Lcom/google/android/exoplayer2/video/spherical/ProjectionRenderer$MeshData;->drawMode:I
 
-    :goto_0
     return-void
 .end method
 

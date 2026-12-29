@@ -163,7 +163,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x0
@@ -203,6 +203,7 @@
     goto :goto_0
 
     :cond_2
+    :goto_1
     return-void
 .end method
 
@@ -213,7 +214,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x0
@@ -245,7 +246,7 @@
 
     invoke-virtual {p0, v0}, Landroidx/collection/SimpleArrayMap;->removeAt(I)Ljava/lang/Object;
 
-    goto :goto_1
+    return-void
 
     :cond_1
     add-int/lit8 v0, v0, 0x1

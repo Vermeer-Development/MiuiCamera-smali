@@ -21,7 +21,7 @@
         "()V",
         "Landroid/content/Context;",
         "context",
-        "Lkf/A;",
+        "Lnf/x;",
         "migrateDatabase",
         "(Landroid/content/Context;)V",
         "Ljava/io/File;",
@@ -328,7 +328,7 @@
 
     array-length v1, p1
 
-    invoke-static {v1}, Llf/D;->o(I)I
+    invoke-static {v1}, Lof/F;->z(I)I
 
     move-result v1
 
@@ -399,9 +399,9 @@
     goto :goto_0
 
     :cond_1
-    new-instance p1, Lkf/j;
+    new-instance p1, Lnf/h;
 
-    invoke-direct {p1, v0, p0}, Lkf/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p1, v0, p0}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {v2}, Ljava/util/Map;->isEmpty()Z
 
@@ -409,11 +409,11 @@
 
     if-eqz v1, :cond_2
 
-    invoke-static {p1}, Llf/D;->p(Lkf/j;)Ljava/util/Map;
+    invoke-static {p1}, Lof/F;->A(Lnf/h;)Ljava/util/Map;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     new-instance p1, Ljava/util/LinkedHashMap;
@@ -422,8 +422,5 @@
 
     invoke-virtual {p1, v0, p0}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-object p0, p1
-
-    :goto_1
-    return-object p0
+    return-object p1
 .end method

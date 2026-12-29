@@ -22,7 +22,7 @@
 # instance fields
 .field public a:Lcom/android/camera/guide/DualScreenManager$DualScreenForegroundInfo;
 
-.field public b:Lt2/j;
+.field public b:Lv2/i;
 
 .field public c:Ljava/lang/Boolean;
 
@@ -49,16 +49,16 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {}, Ls0/j;->c()Z
+    invoke-static {}, Lu0/i;->c()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
-    invoke-static {}, LF9/d;->a()Ljava/util/Stack;
+    invoke-static {}, LG9/d;->a()Ljava/util/Stack;
 
     move-result-object v0
 
@@ -173,22 +173,23 @@
     goto :goto_2
 
     :cond_6
+    :goto_3
     return-void
 .end method
 
 .method public static b()V
     .locals 4
 
-    invoke-static {}, Ls0/j;->c()Z
+    invoke-static {}, Lu0/i;->c()Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
-    invoke-static {}, LF9/d;->a()Ljava/util/Stack;
+    invoke-static {}, LG9/d;->a()Ljava/util/Stack;
 
     move-result-object v0
 
@@ -296,30 +297,31 @@
 
     const/4 v2, 0x0
 
-    invoke-static {v1, v2}, Lt6/d;->b(Landroid/content/ContextWrapper;I)V
+    invoke-static {v1, v2}, Lv6/d;->b(Landroid/content/ContextWrapper;I)V
 
     goto :goto_2
 
     :cond_6
+    :goto_3
     return-void
 .end method
 
 .method public static c(I)V
     .locals 10
 
-    sget-object v0, LG0/b;->b:LG0/b$a;
+    sget-object v0, LI0/b;->b:LI0/b$a;
 
-    invoke-virtual {v0}, LG0/b$a;->a()LG0/b;
+    invoke-virtual {v0}, LI0/b$a;->a()LI0/b;
 
     move-result-object v0
 
-    iget-object v0, v0, LG0/b;->a:LG0/a;
+    iget-object v0, v0, LI0/b;->a:LI0/a;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    iget-boolean v0, v0, LG0/a;->a:Z
+    iget-boolean v0, v0, LI0/a;->a:Z
 
     goto :goto_0
 
@@ -329,10 +331,10 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    return-void
+    goto/16 :goto_8
 
     :cond_1
-    invoke-static {}, LF9/d;->a()Ljava/util/Stack;
+    invoke-static {}, LG9/d;->a()Ljava/util/Stack;
 
     move-result-object v0
 
@@ -418,7 +420,7 @@
 
     check-cast v2, Lcom/android/camera/ActivityBase;
 
-    invoke-static {v2}, LA/a;->a(Lcom/android/camera/ActivityBase;)Landroid/view/Display;
+    invoke-static {v2}, LC/a;->b(Lcom/android/camera/ActivityBase;)Landroid/view/Display;
 
     move-result-object v3
 
@@ -496,7 +498,7 @@
 
     check-cast v3, Lcom/android/camera/Camera;
 
-    invoke-virtual {v3}, Lcom/android/camera/Camera;->kk()V
+    invoke-virtual {v3}, Lcom/android/camera/Camera;->lk()V
 
     new-array v4, v1, [Ljava/lang/Object;
 
@@ -506,7 +508,7 @@
 
     invoke-static {v6, v7, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-boolean v5, v3, Lcom/android/camera/Camera;->T1:Z
+    iput-boolean v5, v3, Lcom/android/camera/Camera;->S1:Z
 
     :cond_9
     invoke-virtual {v2}, Landroid/app/Activity;->finishAndRemoveTask()V
@@ -583,6 +585,7 @@
     goto :goto_6
 
     :cond_d
+    :goto_8
     return-void
 .end method
 
@@ -593,7 +596,7 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p0}, LSh/d;->b(Landroid/app/Activity;)Landroid/view/Display;
+    invoke-static {p0}, Landroidx/core/view/y;->c(Landroid/app/Activity;)Landroid/view/Display;
 
     move-result-object p0
 
@@ -613,7 +616,9 @@
     :goto_0
     if-nez p0, :cond_1
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v0
@@ -636,7 +641,7 @@
 
     if-nez v2, :cond_0
 
-    return v3
+    goto :goto_0
 
     :cond_0
     invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
@@ -690,17 +695,16 @@
     move v3, v0
 
     :cond_1
-    :goto_0
     invoke-virtual {v6}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v4}, Landroid/os/Parcel;->recycle()V
 
-    goto :goto_1
+    return v3
 
     :catchall_0
     move-exception v0
 
-    goto :goto_2
+    goto :goto_1
 
     :catch_0
     :try_start_1
@@ -712,12 +716,14 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    goto :goto_0
+    invoke-virtual {v6}, Landroid/os/Parcel;->recycle()V
 
-    :goto_1
+    invoke-virtual {v4}, Landroid/os/Parcel;->recycle()V
+
+    :goto_0
     return v3
 
-    :goto_2
+    :goto_1
     invoke-virtual {v6}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v4}, Landroid/os/Parcel;->recycle()V
@@ -728,9 +734,9 @@
 .method public static f(IZ)V
     .locals 6
 
-    const-string/jumbo v0, "start camera display id is : "
+    const-string v0, "start camera display id is : "
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -742,7 +748,7 @@
 
     invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LF9/d;->a()Ljava/util/Stack;
+    invoke-static {}, LG9/d;->a()Ljava/util/Stack;
 
     move-result-object v0
 
@@ -837,7 +843,7 @@
 
     if-nez v4, :cond_4
 
-    invoke-static {v2}, LA/x0;->b(Lcom/android/camera/Camera;)Landroid/view/Display;
+    invoke-static {v2}, LC/k0;->b(Lcom/android/camera/Camera;)Landroid/view/Display;
 
     move-result-object v2
 
@@ -870,7 +876,7 @@
 
     invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    invoke-static {}, Lt6/d;->a()I
+    invoke-static {}, Lv6/d;->a()I
 
     move-result v1
 
@@ -909,9 +915,9 @@
 .method public static i(I)V
     .locals 6
 
-    const-string/jumbo v0, "stop camera display id is : "
+    const-string v0, "stop camera display id is : "
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -923,7 +929,7 @@
 
     invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LF9/d;->a()Ljava/util/Stack;
+    invoke-static {}, LG9/d;->a()Ljava/util/Stack;
 
     move-result-object v0
 
@@ -1013,7 +1019,7 @@
 
     if-eqz v4, :cond_4
 
-    invoke-static {v2}, LA/x0;->b(Lcom/android/camera/Camera;)Landroid/view/Display;
+    invoke-static {v2}, LC/k0;->b(Lcom/android/camera/Camera;)Landroid/view/Display;
 
     move-result-object v4
 
@@ -1029,7 +1035,7 @@
 
     if-nez v4, :cond_4
 
-    const-string/jumbo v4, "stop camera"
+    const-string v4, "stop camera"
 
     new-array v5, v1, [Ljava/lang/Object;
 
@@ -1037,7 +1043,7 @@
 
     const/4 v4, 0x1
 
-    iput-boolean v4, v2, Lcom/android/camera/Camera;->S1:Z
+    iput-boolean v4, v2, Lcom/android/camera/Camera;->R1:Z
 
     invoke-virtual {v2}, Lcom/android/camera/Camera;->finishAndRemoveTask()V
 
@@ -1050,9 +1056,9 @@
 .method public static j(IZ)V
     .locals 6
 
-    const-string/jumbo v0, "stop selfie display id is : "
+    const-string v0, "stop selfie display id is : "
 
-    invoke-static {p0, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1064,7 +1070,7 @@
 
     invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LF9/d;->a()Ljava/util/Stack;
+    invoke-static {}, LG9/d;->a()Ljava/util/Stack;
 
     move-result-object v0
 
@@ -1150,7 +1156,7 @@
 
     check-cast v2, Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;
 
-    invoke-static {v2}, LSh/e;->c(Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;)Landroid/view/Display;
+    invoke-static {v2}, LH0/i;->d(Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;)Landroid/view/Display;
 
     move-result-object v4
 
@@ -1168,14 +1174,14 @@
 
     if-nez p0, :cond_4
 
-    invoke-static {}, Lt6/g;->d()Z
+    invoke-static {}, Lv6/g;->c()Z
 
     move-result v4
 
     if-eqz v4, :cond_4
 
     :cond_5
-    const-string/jumbo v4, "stop selfie"
+    const-string v4, "stop selfie"
 
     new-array v5, v1, [Ljava/lang/Object;
 
@@ -1200,7 +1206,7 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "start selfie display id is : "
+    const-string v2, "start selfie display id is : "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -1238,7 +1244,7 @@
 
     invoke-virtual {v0, v1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    invoke-static {}, Lt6/d;->a()I
+    invoke-static {}, Lv6/d;->a()I
 
     move-result v1
 
@@ -1287,7 +1293,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {}, LF9/d;->a()Ljava/util/Stack;
+    invoke-static {}, LG9/d;->a()Ljava/util/Stack;
 
     move-result-object v0
 
@@ -1382,7 +1388,7 @@
 
     if-nez v2, :cond_4
 
-    invoke-static {p1}, LSh/d;->b(Landroid/app/Activity;)Landroid/view/Display;
+    invoke-static {p1}, Landroidx/core/view/y;->c(Landroid/app/Activity;)Landroid/view/Display;
 
     move-result-object v2
 
@@ -1390,7 +1396,7 @@
 
     move-result v2
 
-    invoke-static {v1}, LSh/e;->c(Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;)Landroid/view/Display;
+    invoke-static {v1}, LH0/i;->d(Lcom/android/camera/fragment/presentation/MainScreenSelfieActivity;)Landroid/view/Display;
 
     move-result-object v1
 
@@ -1400,10 +1406,10 @@
 
     if-eq v2, v1, :cond_4
 
-    return-void
+    goto/16 :goto_6
 
     :cond_5
-    invoke-static {}, LF9/d;->a()Ljava/util/Stack;
+    invoke-static {}, LG9/d;->a()Ljava/util/Stack;
 
     move-result-object v0
 
@@ -1541,18 +1547,18 @@
 
     invoke-static {v1, v0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p1, p0, Lcom/android/camera/guide/DualScreenManager;->b:Lt2/j;
+    iget-object p1, p0, Lcom/android/camera/guide/DualScreenManager;->b:Lv2/i;
 
     if-eqz p1, :cond_d
 
     goto :goto_5
 
     :cond_d
-    new-instance p1, Lt2/j;
+    new-instance p1, Lv2/i;
 
     invoke-direct {p1}, Landroid/content/BroadcastReceiver;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/guide/DualScreenManager;->b:Lt2/j;
+    iput-object p1, p0, Lcom/android/camera/guide/DualScreenManager;->b:Lv2/i;
 
     new-instance p1, Landroid/content/IntentFilter;
 
@@ -1570,16 +1576,16 @@
 
     move-result-object v0
 
-    iget-object v2, p0, Lcom/android/camera/guide/DualScreenManager;->b:Lt2/j;
+    iget-object v2, p0, Lcom/android/camera/guide/DualScreenManager;->b:Lv2/i;
 
-    invoke-static {}, Lt6/a;->d()I
+    invoke-static {}, Lv6/a;->d()I
 
     move-result v4
 
     invoke-virtual {v0, v2, p1, v4}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;I)Landroid/content/Intent;
 
     :goto_5
-    invoke-static {}, Lcom/android/camera/data/data/l;->L()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->L()Z
 
     move-result p1
 
@@ -1605,15 +1611,15 @@
 
     invoke-direct {p1, v0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    new-instance v0, LA/f2;
+    new-instance v0, LB2/d;
 
-    const/16 v1, 0x1a
+    const/16 v1, 0x1c
 
-    invoke-direct {v0, p0, v1}, LA/f2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LB2/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_6
+    return-void
 
     :cond_e
     invoke-static {p1}, Lcom/android/camera/guide/DualScreenManager;->d(Landroid/app/Activity;)Z
@@ -1669,11 +1675,11 @@
 
     invoke-direct {p3, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
-    new-instance v0, LA/E1;
+    new-instance v0, LC3/K0;
 
-    const/16 v1, 0x9
+    const/4 v1, 0x6
 
-    invoke-direct {v0, v1, p3, p0}, LA/E1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p3, p0}, LC3/K0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const-string p3, "FragmentSecondScreenAuthorize"
 
@@ -1716,11 +1722,11 @@
 
     invoke-virtual {v1, v2, v3}, Landroidx/fragment/app/DialogFragment;->setStyle(II)V
 
-    new-instance v2, LJa/a;
+    new-instance v2, LHd/a;
 
-    const/4 v3, 0x5
+    const/4 v3, 0x6
 
-    invoke-direct {v2, v3, p0, p1}, LJa/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p0, p1}, LHd/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     iput-object v2, v1, Lcom/android/camera/fragment/dialog/FragmentSecondScreenAuthorize;->a:Lcom/android/camera/guide/DualScreenManager$a;
 
@@ -1734,14 +1740,14 @@
 
     invoke-virtual {p0}, Landroidx/fragment/app/FragmentTransaction;->commitAllowingStateLoss()I
 
-    invoke-virtual {v0}, LA/E1;->run()V
+    invoke-virtual {v0}, LC3/K0;->run()V
 
-    goto :goto_1
+    return-void
 
     :cond_3
-    sget-object p2, LG0/b;->b:LG0/b$a;
+    sget-object p2, LI0/b;->b:LI0/b$a;
 
-    invoke-virtual {p2}, LG0/b$a;->a()LG0/b;
+    invoke-virtual {p2}, LI0/b$a;->a()LI0/b;
 
     move-result-object p2
 
@@ -1749,9 +1755,9 @@
 
     const-string v0, "secondScreen_finish"
 
-    invoke-virtual {p2, v0, p3}, LG0/b;->a(Ljava/lang/String;Z)V
+    invoke-virtual {p2, v0, p3}, LI0/b;->a(Ljava/lang/String;Z)V
 
-    invoke-static {p1}, LSh/d;->b(Landroid/app/Activity;)Landroid/view/Display;
+    invoke-static {p1}, Landroidx/core/view/y;->c(Landroid/app/Activity;)Landroid/view/Display;
 
     move-result-object p2
 
@@ -1766,75 +1772,74 @@
     :cond_4
     invoke-virtual {p0, p1}, Lcom/android/camera/guide/DualScreenManager;->h(Landroid/app/Activity;)V
 
-    invoke-static {}, Ld3/i;->b()I
+    invoke-static {}, Lf3/i;->b()I
 
     move-result p0
 
     if-gez p0, :cond_5
 
-    invoke-static {}, Ld3/k;->impl()Ljava/util/Optional;
+    invoke-static {}, Lf3/k;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LKa/m;
+    new-instance p1, LQ1/t;
 
-    const/4 p2, 0x6
+    const/4 p2, 0x5
 
-    invoke-direct {p1, p2}, LKa/m;-><init>(I)V
+    invoke-direct {p1, p2}, LQ1/t;-><init>(I)V
 
-    new-instance p2, LA/m0;
+    new-instance p2, Lcom/android/camera2/compat/theme/custom/mm/top/e1;
 
-    const/16 p3, 0x1b
+    const/4 p3, 0x6
 
-    invoke-direct {p2, p1, p3}, LA/m0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p1, p3}, Lcom/android/camera2/compat/theme/custom/mm/top/e1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_5
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LO1/r;
+    new-instance p1, LE3/b;
 
     const/4 p2, 0x4
 
-    invoke-direct {p1, p2}, LO1/r;-><init>(I)V
+    invoke-direct {p1, p2}, LE3/b;-><init>(I)V
 
-    new-instance p2, LA3/a0;
+    new-instance p2, LA2/b;
 
-    const/16 p3, 0x14
+    const/16 p3, 0x1c
 
-    invoke-direct {p2, p1, p3}, LA3/a0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p1, p3}, LA2/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/A0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/A0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LJ2/c;
+    new-instance p1, LE3/c;
 
-    const/4 p2, 0x7
+    const/4 p2, 0x6
 
-    invoke-direct {p1, p2}, LJ2/c;-><init>(I)V
+    invoke-direct {p1, p2}, LE3/c;-><init>(I)V
 
     new-instance p2, Lcom/xiaomi/milive/mode/d;
 
-    const/4 p3, 0x3
+    const/4 p3, 0x2
 
     invoke-direct {p2, p1, p3}, Lcom/xiaomi/milive/mode/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :goto_1
     return-void
 .end method
 
 .method public final l(Lcom/android/camera/Camera;)V
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/guide/DualScreenManager;->b:Lt2/j;
+    iget-object v0, p0, Lcom/android/camera/guide/DualScreenManager;->b:Lv2/i;
 
     if-nez v0, :cond_0
 
@@ -1864,13 +1869,13 @@
 
     move-result-object p1
 
-    iget-object v0, p0, Lcom/android/camera/guide/DualScreenManager;->b:Lt2/j;
+    iget-object v0, p0, Lcom/android/camera/guide/DualScreenManager;->b:Lv2/i;
 
     invoke-virtual {p1, v0}, Landroid/content/Context;->unregisterReceiver(Landroid/content/BroadcastReceiver;)V
 
     const/4 p1, 0x0
 
-    iput-object p1, p0, Lcom/android/camera/guide/DualScreenManager;->b:Lt2/j;
+    iput-object p1, p0, Lcom/android/camera/guide/DualScreenManager;->b:Lv2/i;
 
     return-void
 .end method

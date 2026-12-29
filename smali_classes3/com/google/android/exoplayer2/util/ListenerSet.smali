@@ -138,9 +138,9 @@
     iput-object p1, p0, Lcom/google/android/exoplayer2/util/ListenerSet;->queuedEvents:Ljava/util/ArrayDeque;
 
     .line 8
-    new-instance p1, Lcom/google/android/exoplayer2/util/b;
+    new-instance p1, Lcom/google/android/exoplayer2/util/a;
 
-    invoke-direct {p1, p0}, Lcom/google/android/exoplayer2/util/b;-><init>(Lcom/google/android/exoplayer2/util/ListenerSet;)V
+    invoke-direct {p1, p0}, Lcom/google/android/exoplayer2/util/a;-><init>(Lcom/google/android/exoplayer2/util/ListenerSet;)V
 
     invoke-interface {p3, p2, p1}, Lcom/google/android/exoplayer2/util/Clock;->createHandler(Landroid/os/Looper;Landroid/os/Handler$Callback;)Lcom/google/android/exoplayer2/util/HandlerWrapper;
 
@@ -344,7 +344,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/util/ListenerSet;->handler:Lcom/google/android/exoplayer2/util/HandlerWrapper;
@@ -384,7 +384,7 @@
 
     if-nez v0, :cond_2
 
-    return-void
+    goto :goto_1
 
     :cond_2
     :goto_0
@@ -413,11 +413,12 @@
     goto :goto_0
 
     :cond_3
+    :goto_1
     return-void
 .end method
 
 .method public queueEvent(ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
-    .locals 2
+    .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I",
@@ -434,9 +435,11 @@
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/util/ListenerSet;->queuedEvents:Ljava/util/ArrayDeque;
 
-    new-instance v1, Lcom/google/android/exoplayer2/util/a;
+    new-instance v1, Landroidx/profileinstaller/a;
 
-    invoke-direct {v1, v0, p1, p2}, Lcom/google/android/exoplayer2/util/a;-><init>(Ljava/util/concurrent/CopyOnWriteArraySet;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
+    const/4 v2, 0x1
+
+    invoke-direct {v1, v0, p1, p2, v2}, Landroidx/profileinstaller/a;-><init>(Ljava/lang/Object;ILjava/lang/Object;I)V
 
     invoke-virtual {p0, v1}, Ljava/util/ArrayDeque;->add(Ljava/lang/Object;)Z
 

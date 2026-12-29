@@ -46,9 +46,9 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
+    new-instance v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
 
     const/4 v5, -0x1
 
@@ -62,11 +62,9 @@
 
     const/4 v4, 0x0
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;-><init>(IIIIILandroid/graphics/Typeface;)V
 
-    sput-object v7, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->DEFAULT:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
+    sput-object v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->DEFAULT:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
 
     return-void
 .end method
@@ -122,12 +120,12 @@
 .end method
 
 .method private static createFromCaptionStyleV19(Landroid/view/accessibility/CaptioningManager$CaptionStyle;)Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
-    .locals 8
+    .locals 7
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x13
     .end annotation
 
-    new-instance v7, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
+    new-instance v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
 
     iget v1, p0, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->foregroundColor:I
 
@@ -143,133 +141,104 @@
 
     const/4 v3, 0x0
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;-><init>(IIIIILandroid/graphics/Typeface;)V
 
-    return-object v7
+    return-object v0
 .end method
 
 .method private static createFromCaptionStyleV21(Landroid/view/accessibility/CaptioningManager$CaptionStyle;)Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
-    .locals 8
+    .locals 7
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x15
     .end annotation
 
-    new-instance v7, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
+    new-instance v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
 
     invoke-virtual {p0}, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->hasForegroundColor()Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
-    iget v0, p0, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->foregroundColor:I
-
-    :goto_0
-    move v1, v0
-
-    goto :goto_1
-
-    :cond_0
-    sget-object v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->DEFAULT:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
-
-    iget v0, v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->foregroundColor:I
+    iget v1, p0, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->foregroundColor:I
 
     goto :goto_0
 
-    :goto_1
+    :cond_0
+    sget-object v1, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->DEFAULT:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
+
+    iget v1, v1, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->foregroundColor:I
+
+    :goto_0
     invoke-virtual {p0}, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->hasBackgroundColor()Z
 
-    move-result v0
+    move-result v2
 
-    if-eqz v0, :cond_1
+    if-eqz v2, :cond_1
 
-    iget v0, p0, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->backgroundColor:I
+    iget v2, p0, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->backgroundColor:I
 
-    :goto_2
-    move v2, v0
-
-    goto :goto_3
+    goto :goto_1
 
     :cond_1
-    sget-object v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->DEFAULT:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
+    sget-object v2, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->DEFAULT:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
 
-    iget v0, v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->backgroundColor:I
+    iget v2, v2, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->backgroundColor:I
+
+    :goto_1
+    invoke-virtual {p0}, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->hasWindowColor()Z
+
+    move-result v3
+
+    if-eqz v3, :cond_2
+
+    iget v3, p0, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->windowColor:I
 
     goto :goto_2
 
-    :goto_3
-    invoke-virtual {p0}, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->hasWindowColor()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
-
-    iget v0, p0, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->windowColor:I
-
-    :goto_4
-    move v3, v0
-
-    goto :goto_5
-
     :cond_2
-    sget-object v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->DEFAULT:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
+    sget-object v3, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->DEFAULT:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
 
-    iget v0, v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->windowColor:I
+    iget v3, v3, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->windowColor:I
+
+    :goto_2
+    invoke-virtual {p0}, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->hasEdgeType()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_3
+
+    iget v4, p0, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->edgeType:I
+
+    goto :goto_3
+
+    :cond_3
+    sget-object v4, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->DEFAULT:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
+
+    iget v4, v4, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->edgeType:I
+
+    :goto_3
+    invoke-virtual {p0}, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->hasEdgeColor()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_4
+
+    iget v5, p0, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->edgeColor:I
 
     goto :goto_4
 
-    :goto_5
-    invoke-virtual {p0}, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->hasEdgeType()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_3
-
-    iget v0, p0, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->edgeType:I
-
-    :goto_6
-    move v4, v0
-
-    goto :goto_7
-
-    :cond_3
-    sget-object v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->DEFAULT:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
-
-    iget v0, v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->edgeType:I
-
-    goto :goto_6
-
-    :goto_7
-    invoke-virtual {p0}, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->hasEdgeColor()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_4
-
-    iget v0, p0, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->edgeColor:I
-
-    :goto_8
-    move v5, v0
-
-    goto :goto_9
-
     :cond_4
-    sget-object v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->DEFAULT:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
+    sget-object v5, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->DEFAULT:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
 
-    iget v0, v0, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->edgeColor:I
+    iget v5, v5, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;->edgeColor:I
 
-    goto :goto_8
-
-    :goto_9
+    :goto_4
     invoke-virtual {p0}, Landroid/view/accessibility/CaptioningManager$CaptionStyle;->getTypeface()Landroid/graphics/Typeface;
 
     move-result-object v6
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;-><init>(IIIIILandroid/graphics/Typeface;)V
 
-    return-object v7
+    return-object v0
 .end method

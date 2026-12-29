@@ -43,7 +43,7 @@
 
     const-string p2, "onActivityResult: uri"
 
-    invoke-static {p1, p2}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -72,7 +72,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f14086f
+    const v1, 0x7f14093b
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -80,13 +80,13 @@
 
     const/4 v1, 0x1
 
-    invoke-static {p2, p3, v1, v0}, Ljc/u;->a(Landroid/content/Context;IZLjava/lang/String;)Lmiuix/appcompat/app/ProgressDialog;
+    invoke-static {p2, p3, v1, v0}, Llc/u;->a(Landroid/content/Context;IZLjava/lang/String;)Lmiuix/appcompat/app/ProgressDialog;
 
     move-result-object p3
 
-    new-instance v0, LE2/p;
+    new-instance v0, LG2/o;
 
-    invoke-direct {v0, p0, p1, p2}, LE2/p;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;Landroid/net/Uri;Landroid/content/Context;)V
+    invoke-direct {v0, p0, p1, p2}, LG2/o;-><init>(Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;Landroid/net/Uri;Landroid/content/Context;)V
 
     invoke-static {v0}, Lio/reactivex/Observable;->fromCallable(Ljava/util/concurrent/Callable;)Lio/reactivex/Observable;
 
@@ -108,21 +108,21 @@
 
     move-result-object p1
 
-    new-instance p2, LA/E2;
+    new-instance p2, LC/W0;
 
     const/4 v0, 0x1
 
-    invoke-direct {p2, p3, v0}, LA/E2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p3, v0}, LC/W0;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Lio/reactivex/Observable;->doFinally(Lio/reactivex/functions/Action;)Lio/reactivex/Observable;
 
     move-result-object p1
 
-    new-instance p2, LA/F2;
+    new-instance p2, LC/Q2;
 
     const/4 p3, 0x1
 
-    invoke-direct {p2, p0, p3}, LA/F2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, p3}, LC/Q2;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
@@ -149,7 +149,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->re()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterEdit;->ve()V
 
     :cond_0
     return-void
@@ -164,22 +164,22 @@
 
     invoke-super {p0, p1}, Lmiuix/appcompat/app/AppCompatActivity;->onCreate(Landroid/os/Bundle;)V
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result p1
 
     if-eqz p1, :cond_0
 
-    invoke-static {p0}, Ls0/b;->I(Landroid/content/Context;)V
+    invoke-static {p0}, Lu0/b;->I(Landroid/content/Context;)V
 
     :cond_0
-    invoke-static {p0}, Lr5/c;->f(Landroid/app/Activity;)Z
+    invoke-static {p0}, Lt5/c;->f(Landroid/app/Activity;)Z
 
     move-result p1
 
@@ -192,7 +192,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {p1}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result p1
 
@@ -249,11 +249,11 @@
 
     invoke-super {p0}, Landroidx/fragment/app/FragmentActivity;->onPause()V
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Le0/o;->V()V
+    invoke-virtual {p0}, Lg0/s;->V()V
 
     return-void
 .end method

@@ -84,9 +84,6 @@
         getter = "getCallingPackages"
         id = 0x6
     .end annotation
-
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
 .end field
 
 .field private final zzi:Ljava/lang/String;
@@ -153,7 +150,7 @@
 .end method
 
 .method public constructor <init>(IJILjava/lang/String;ILjava/util/List;Ljava/lang/String;JILjava/lang/String;Ljava/lang/String;FJLjava/lang/String;Z)V
-    .locals 3
+    .locals 0
     .param p1    # I
         .annotation build Lcom/google/android/gms/common/internal/safeparcel/SafeParcelable$Param;
             id = 0x1
@@ -182,9 +179,6 @@
     .param p7    # Ljava/util/List;
         .annotation build Lcom/google/android/gms/common/internal/safeparcel/SafeParcelable$Param;
             id = 0x6
-        .end annotation
-
-        .annotation runtime Ljavax/annotation/Nullable;
         .end annotation
     .end param
     .param p8    # Ljava/lang/String;
@@ -235,69 +229,43 @@
     .annotation build Lcom/google/android/gms/common/internal/safeparcel/SafeParcelable$Constructor;
     .end annotation
 
-    move-object v0, p0
-
     invoke-direct {p0}, Lcom/google/android/gms/common/stats/StatsEvent;-><init>()V
 
-    move v1, p1
+    iput p1, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zza:I
 
-    iput v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zza:I
+    iput-wide p2, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzb:J
 
-    move-wide v1, p2
+    iput p4, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzc:I
 
-    iput-wide v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzb:J
+    iput-object p5, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzd:Ljava/lang/String;
 
-    move v1, p4
+    iput-object p12, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zze:Ljava/lang/String;
 
-    iput v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzc:I
+    move-object/from16 p1, p17
 
-    move-object v1, p5
+    iput-object p1, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzf:Ljava/lang/String;
 
-    iput-object v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzd:Ljava/lang/String;
+    iput p6, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzg:I
 
-    move-object v1, p12
+    iput-object p7, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzh:Ljava/util/List;
 
-    iput-object v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zze:Ljava/lang/String;
+    iput-object p8, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzi:Ljava/lang/String;
 
-    move-object/from16 v1, p17
+    iput-wide p9, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzj:J
 
-    iput-object v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzf:Ljava/lang/String;
+    iput p11, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzk:I
 
-    move v1, p6
+    iput-object p13, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzl:Ljava/lang/String;
 
-    iput v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzg:I
+    iput p14, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzm:F
 
-    move-object v1, p7
+    move-wide p1, p15
 
-    iput-object v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzh:Ljava/util/List;
+    iput-wide p1, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzn:J
 
-    move-object v1, p8
+    move/from16 p1, p18
 
-    iput-object v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzi:Ljava/lang/String;
-
-    move-wide v1, p9
-
-    iput-wide v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzj:J
-
-    move v1, p11
-
-    iput v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzk:I
-
-    move-object/from16 v1, p13
-
-    iput-object v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzl:Ljava/lang/String;
-
-    move/from16 v1, p14
-
-    iput v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzm:F
-
-    move-wide/from16 v1, p15
-
-    iput-wide v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzn:J
-
-    move/from16 v1, p18
-
-    iput-boolean v1, v0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzo:Z
+    iput-boolean p1, p0, Lcom/google/android/gms/common/stats/WakeLockEvent;->zzo:Z
 
     return-void
 .end method
@@ -469,7 +437,7 @@
 
     const-string v9, "\t"
 
-    invoke-static {v9, v8, v9, v7, v9}, LA/N;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v9, v8, v9, v7, v9}, LB2/m;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v7
 

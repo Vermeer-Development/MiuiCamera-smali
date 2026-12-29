@@ -103,7 +103,7 @@
 
     if-eq v0, v2, :cond_1
 
-    goto :goto_3
+    return v0
 
     :cond_1
     move v0, v1
@@ -150,22 +150,14 @@
 
     invoke-virtual {v0, p1, p2}, Lcom/google/android/gms/common/GoogleApiAvailabilityLight;->isGooglePlayServicesAvailable(Landroid/content/Context;I)I
 
-    move-result p1
-
-    move v0, p1
-
-    goto :goto_2
+    move-result v1
 
     :cond_4
-    move v0, v1
-
-    :goto_2
     iget-object p0, p0, Lcom/google/android/gms/common/internal/zal;->zaa:Landroid/util/SparseIntArray;
 
-    invoke-virtual {p0, p2, v0}, Landroid/util/SparseIntArray;->put(II)V
+    invoke-virtual {p0, p2, v1}, Landroid/util/SparseIntArray;->put(II)V
 
-    :goto_3
-    return v0
+    return v1
 .end method
 
 .method public final zac()V

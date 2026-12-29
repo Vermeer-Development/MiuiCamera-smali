@@ -33,7 +33,7 @@
     :cond_0
     new-instance p0, Ljava/lang/NullPointerException;
 
-    const-string p1, "out"
+    const-string/jumbo p1, "out"
 
     invoke-direct {p0, p1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
 
@@ -171,7 +171,7 @@
 
     iput p1, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStream$AbstractBufferedEncoder;->totalBytesWritten:I
 
-    goto :goto_1
+    return-void
 
     :cond_0
     sub-int/2addr v1, v2
@@ -250,7 +250,6 @@
 
     iput p1, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStream$AbstractBufferedEncoder;->totalBytesWritten:I
 
-    :goto_1
     return-void
 .end method
 
@@ -290,7 +289,7 @@
 
     iput p1, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStream$AbstractBufferedEncoder;->totalBytesWritten:I
 
-    goto :goto_1
+    return-void
 
     :cond_0
     sub-int/2addr v0, v1
@@ -350,7 +349,6 @@
 
     iput p1, p0, Landroidx/datastore/preferences/protobuf/CodedOutputStream$AbstractBufferedEncoder;->totalBytesWritten:I
 
-    :goto_1
     return-void
 .end method
 
@@ -597,14 +595,13 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$OutputStreamEncoder;->writeUInt32NoTag(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     int-to-long v0, p1
 
     invoke-virtual {p0, v0, v1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$OutputStreamEncoder;->writeUInt64NoTag(J)V
 
-    :goto_0
     return-void
 .end method
 
@@ -777,7 +774,7 @@
 
     invoke-virtual {p0, v0, v1, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$OutputStreamEncoder;->write([BII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Ljava/nio/ByteBuffer;->duplicate()Ljava/nio/ByteBuffer;
@@ -788,7 +785,6 @@
 
     invoke-virtual {p0, p1}, Landroidx/datastore/preferences/protobuf/CodedOutputStream$OutputStreamEncoder;->write(Ljava/nio/ByteBuffer;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -968,7 +964,7 @@
     .catch Landroidx/datastore/preferences/protobuf/Utf8$UnpairedSurrogateException; {:try_start_1 .. :try_end_1} :catch_2
     .catch Ljava/lang/ArrayIndexOutOfBoundsException; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_4
+    return-void
 
     :goto_1
     :try_start_2
@@ -998,7 +994,6 @@
     :goto_3
     invoke-virtual {p0, p1, v0}, Landroidx/datastore/preferences/protobuf/CodedOutputStream;->inefficientWriteStringNoTag(Ljava/lang/String;Landroidx/datastore/preferences/protobuf/Utf8$UnpairedSurrogateException;)V
 
-    :goto_4
     return-void
 .end method
 

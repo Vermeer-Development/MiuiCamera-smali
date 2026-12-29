@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout android:paddingBottom="@dimen/d0u" android:layout_width="fill_parent" android:layout_height="wrap_content"
-  xmlns:android="http://schemas.android.com/apk/res/android">
-    <ImageView android:id="@id/item_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_vector_cine_monitor" android:layout_centerHorizontal="true" />
-    <TextView android:textSize="@dimen/d0o" android:textColor="#ccffffff" android:ellipsize="end" android:id="@id/item_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/d0v" android:maxLines="1" android:layout_below="@id/item_iv" android:layout_centerHorizontal="true" />
-</RelativeLayout>
+<FrameLayout android:layout_gravity="bottom|center" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/bcz"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.camera.ui.TopAlertSlideSwitchButton android:layout_gravity="bottom|center" android:id="@id/beauty_mode_switch" android:layout_width="wrap_content" android:layout_height="@dimen/dpg" android:layout_marginBottom="@dimen/bd0" app:q9="@dimen/dpc" app:a7e="#ffffffff" app:a81="true" app:b1d="@dimen/dml" app:b1q="@dimen/dpi" />
+    <View android:id="@id/focus_area_cl" android:background="@color/transparent" android:layout_width="@dimen/dml" android:layout_height="@dimen/bcz" />
+    <View android:id="@id/focus_area_or" android:background="@color/transparent" android:layout_width="@dimen/dml" android:layout_height="@dimen/bcz" android:layout_marginStart="@dimen/dml" />
+</FrameLayout>

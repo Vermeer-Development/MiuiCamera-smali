@@ -13,17 +13,17 @@
         "",
         "<init>",
         "()V",
-        "Lkf/A;",
+        "Lnf/x;",
         "doRun",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "awaitComplete",
         "runIfNeeded",
-        "Lbh/a;",
+        "Lfh/a;",
         "runMutex",
-        "Lbh/a;",
-        "LSg/q;",
+        "Lfh/a;",
+        "LVg/p;",
         "didRun",
-        "LSg/q;",
+        "LVg/p;",
         "datastore-core_release"
     }
     k = 0x1
@@ -37,17 +37,17 @@
 
 
 # instance fields
-.field private final didRun:LSg/q;
+.field private final didRun:LVg/p;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LSg/q<",
-            "Lkf/A;",
+            "LVg/p<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final runMutex:Lbh/a;
+.field private final runMutex:Lfh/a;
 
 
 # direct methods
@@ -56,75 +56,75 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {}, Lbh/d;->a()Lbh/c;
+    invoke-static {}, Lfh/d;->a()Lfh/c;
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/datastore/core/RunOnce;->runMutex:Lbh/a;
+    iput-object v0, p0, Landroidx/datastore/core/RunOnce;->runMutex:Lfh/a;
 
-    invoke-static {}, LA/O2;->e()LSg/r;
+    invoke-static {}, LVg/r;->a()LVg/q;
 
     move-result-object v0
 
-    iput-object v0, p0, Landroidx/datastore/core/RunOnce;->didRun:LSg/q;
+    iput-object v0, p0, Landroidx/datastore/core/RunOnce;->didRun:LVg/p;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final awaitComplete(Lof/e;)Ljava/lang/Object;
+.method public final awaitComplete(Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/datastore/core/RunOnce;->didRun:LSg/q;
+    iget-object p0, p0, Landroidx/datastore/core/RunOnce;->didRun:LVg/p;
 
-    invoke-interface {p0, p1}, LSg/L;->w(Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LVg/p;->t(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
-.method public abstract doRun(Lof/e;)Ljava/lang/Object;
+.method public abstract doRun(Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 .end method
 
-.method public final runIfNeeded(Lof/e;)Ljava/lang/Object;
+.method public final runIfNeeded(Lrf/e;)Ljava/lang/Object;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -155,12 +155,12 @@
     :cond_0
     new-instance v0, Landroidx/datastore/core/RunOnce$runIfNeeded$1;
 
-    invoke-direct {v0, p0, p1}, Landroidx/datastore/core/RunOnce$runIfNeeded$1;-><init>(Landroidx/datastore/core/RunOnce;Lof/e;)V
+    invoke-direct {v0, p0, p1}, Landroidx/datastore/core/RunOnce$runIfNeeded$1;-><init>(Landroidx/datastore/core/RunOnce;Lrf/e;)V
 
     :goto_0
     iget-object p1, v0, Landroidx/datastore/core/RunOnce$runIfNeeded$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Landroidx/datastore/core/RunOnce$runIfNeeded$1;->label:I
 
@@ -178,23 +178,23 @@
 
     iget-object p0, v0, Landroidx/datastore/core/RunOnce$runIfNeeded$1;->L$1:Ljava/lang/Object;
 
-    check-cast p0, Lbh/a;
+    check-cast p0, Lfh/a;
 
     iget-object v0, v0, Landroidx/datastore/core/RunOnce$runIfNeeded$1;->L$0:Ljava/lang/Object;
 
     check-cast v0, Landroidx/datastore/core/RunOnce;
 
     :try_start_0
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_2
+    goto :goto_3
 
     :catchall_0
     move-exception p1
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -208,13 +208,13 @@
     :cond_2
     iget-object p0, v0, Landroidx/datastore/core/RunOnce$runIfNeeded$1;->L$1:Ljava/lang/Object;
 
-    check-cast p0, Lbh/a;
+    check-cast p0, Lfh/a;
 
     iget-object v2, v0, Landroidx/datastore/core/RunOnce$runIfNeeded$1;->L$0:Ljava/lang/Object;
 
     check-cast v2, Landroidx/datastore/core/RunOnce;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     move-object p1, p0
 
@@ -223,22 +223,22 @@
     goto :goto_1
 
     :cond_3
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    iget-object p1, p0, Landroidx/datastore/core/RunOnce;->didRun:LSg/q;
+    iget-object p1, p0, Landroidx/datastore/core/RunOnce;->didRun:LVg/p;
 
-    invoke-interface {p1}, LSg/n0;->n()Z
+    invoke-interface {p1}, LVg/l0;->i()Z
 
     move-result p1
 
     if-eqz p1, :cond_4
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 
     :cond_4
-    iget-object p1, p0, Landroidx/datastore/core/RunOnce;->runMutex:Lbh/a;
+    iget-object p1, p0, Landroidx/datastore/core/RunOnce;->runMutex:Lfh/a;
 
     iput-object p0, v0, Landroidx/datastore/core/RunOnce$runIfNeeded$1;->L$0:Ljava/lang/Object;
 
@@ -246,30 +246,30 @@
 
     iput v4, v0, Landroidx/datastore/core/RunOnce$runIfNeeded$1;->label:I
 
-    invoke-interface {p1, v0}, Lbh/a;->b(Lqf/c;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, Lfh/a;->b(Ltf/c;)Ljava/lang/Object;
 
     move-result-object v2
 
     if-ne v2, v1, :cond_5
 
-    return-object v1
+    goto :goto_2
 
     :cond_5
     :goto_1
     :try_start_1
-    iget-object v2, p0, Landroidx/datastore/core/RunOnce;->didRun:LSg/q;
+    iget-object v2, p0, Landroidx/datastore/core/RunOnce;->didRun:LVg/p;
 
-    invoke-interface {v2}, LSg/n0;->n()Z
+    invoke-interface {v2}, LVg/l0;->i()Z
 
     move-result v2
 
     if-eqz v2, :cond_6
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    invoke-interface {p1, v5}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p1, v5}, Lfh/a;->c(Ljava/lang/Object;)V
 
     return-object p0
 
@@ -282,7 +282,7 @@
 
     move-object p0, v6
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_6
     :try_start_2
@@ -292,7 +292,7 @@
 
     iput v3, v0, Landroidx/datastore/core/RunOnce$runIfNeeded$1;->label:I
 
-    invoke-virtual {p0, v0}, Landroidx/datastore/core/RunOnce;->doRun(Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/datastore/core/RunOnce;->doRun(Lrf/e;)Ljava/lang/Object;
 
     move-result-object v0
     :try_end_2
@@ -300,6 +300,7 @@
 
     if-ne v0, v1, :cond_7
 
+    :goto_2
     return-object v1
 
     :cond_7
@@ -307,22 +308,22 @@
 
     move-object p0, p1
 
-    :goto_2
+    :goto_3
     :try_start_3
-    iget-object p1, v0, Landroidx/datastore/core/RunOnce;->didRun:LSg/q;
+    iget-object p1, v0, Landroidx/datastore/core/RunOnce;->didRun:LVg/p;
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
 
-    invoke-interface {p1, v0}, LSg/q;->e(Ljava/lang/Object;)Z
+    invoke-interface {p1, v0}, LVg/p;->d(Ljava/lang/Object;)Z
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    invoke-interface {p0, v5}, Lbh/a;->c(Ljava/lang/Object;)V
+    invoke-interface {p0, v5}, Lfh/a;->c(Ljava/lang/Object;)V
 
     return-object v0
 
-    :goto_3
-    invoke-interface {p0, v5}, Lbh/a;->c(Ljava/lang/Object;)V
+    :goto_4
+    invoke-interface {p0, v5}, Lfh/a;->c(Ljava/lang/Object;)V
 
     throw p1
 .end method

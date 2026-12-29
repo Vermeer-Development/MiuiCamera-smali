@@ -28,17 +28,19 @@
 
 .field public final c:I
 
+.field public c0:Z
+
 .field public final d:F
 
 .field public d0:Z
 
 .field public final e:F
 
-.field public e0:Z
+.field public e0:Lmiuix/animation/IStateStyle;
 
 .field public final f:F
 
-.field public f0:Lmiuix/animation/IStateStyle;
+.field public f0:Z
 
 .field public final g:F
 
@@ -54,15 +56,15 @@
 
 .field public final j:F
 
-.field public j0:Z
+.field public final j0:Z
 
 .field public k:I
 
-.field public final k0:Z
+.field public k0:Z
 
 .field public l:I
 
-.field public l0:Z
+.field public l0:Landroid/graphics/drawable/Drawable;
 
 .field public m:I
 
@@ -70,19 +72,19 @@
 
 .field public n:I
 
-.field public n0:Landroid/graphics/drawable/Drawable;
+.field public n0:Lr5/c;
 
 .field public o:F
 
-.field public o0:Lp5/c;
+.field public o0:Lr5/a;
 
 .field public p:F
 
-.field public p0:Lp5/a;
+.field public p0:Lr5/d;
 
 .field public q:I
 
-.field public q0:Lp5/d;
+.field public final q0:I
 
 .field public r:I
 
@@ -90,28 +92,26 @@
 
 .field public s:I
 
-.field public final s0:I
+.field public s0:I
 
 .field public t:I
 
-.field public t0:I
+.field public t0:Z
 
 .field public u:I
 
-.field public u0:Z
-
-.field public v0:I
+.field public u0:I
     .annotation build Landroidx/annotation/StyleRes;
     .end annotation
 .end field
 
+.field public final v0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$a;
+
 .field public w:I
 
-.field public final w0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$a;
+.field public final w0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$b;
 
 .field public x:I
-
-.field public final x0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$b;
 
 .field public final y:Landroid/graphics/Paint;
 
@@ -130,35 +130,35 @@
 
     iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->x:I
 
+    iput-boolean v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->f0:Z
+
     iput-boolean v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g0:Z
 
     iput-boolean v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
 
     iput-boolean v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i0:Z
 
-    iput-boolean v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->j0:Z
-
     const/4 p2, 0x1
+
+    iput-boolean p2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->j0:Z
 
     iput-boolean p2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k0:Z
 
-    iput-boolean p2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->l0:Z
+    sget v0, Lgc/h;->CameraSeekBar:I
 
-    sget v0, Lec/h;->CameraSeekBar:I
-
-    iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
     new-instance v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$a;
 
     invoke-direct {v0, p0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$a;-><init>(Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;)V
 
-    iput-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->w0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$a;
+    iput-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$a;
 
     new-instance v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$b;
 
     invoke-direct {v0, p0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$b;-><init>(Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;)V
 
-    iput-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->x0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$b;
+    iput-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->w0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$b;
 
     iput-object p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
 
@@ -166,7 +166,7 @@
 
     move-result-object v0
 
-    sget v1, Lec/c;->seek_bar_timer_rl_seek_scale:I
+    sget v1, Lgc/c;->seek_bar_timer_rl_seek_scale:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -176,7 +176,7 @@
 
     move-result-object v1
 
-    sget v2, Lec/c;->seek_bar_timer_rl_seek_container_height:I
+    sget v2, Lgc/c;->seek_bar_timer_rl_seek_container_height:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -192,7 +192,7 @@
 
     move-result-object v0
 
-    sget v1, Lec/c;->seek_bar_timer_circle_low_cv:I
+    sget v1, Lgc/c;->seek_bar_timer_circle_low_cv:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -210,7 +210,7 @@
 
     move-result-object v0
 
-    sget v1, Lec/c;->seek_bar_timer_inner_low_height:I
+    sget v1, Lgc/c;->seek_bar_timer_inner_low_height:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -236,7 +236,7 @@
 
     move-result-object v0
 
-    sget v1, Lec/c;->seek_bar_timer_inner_high_height:I
+    sget v1, Lgc/c;->seek_bar_timer_inner_high_height:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -264,13 +264,13 @@
 
     iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
 
-    sget v0, Lec/b;->white_alpha_12:I
+    sget v0, Lgc/b;->white_alpha_12:I
 
     invoke-virtual {p1, v0}, Landroid/content/Context;->getColor(I)I
 
     move-result v0
 
-    iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t0:I
+    iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s0:I
 
     iget-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
 
@@ -278,27 +278,27 @@
 
     move-result-object v0
 
-    sget v1, Lec/c;->timer_menu_csb_slide_margin_top:I
+    sget v1, Lgc/c;->timer_menu_csb_slide_margin_top:I
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q0:I
+
+    iget-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
+
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    sget v1, Lgc/c;->timer_menu_csb_slide_inner_radius:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v0
 
     iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r0:I
-
-    iget-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
-
-    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    sget v1, Lec/c;->timer_menu_csb_slide_inner_radius:I
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v0
-
-    iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s0:I
 
     iget v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
 
@@ -310,7 +310,7 @@
 
     move-result-object v0
 
-    sget v1, Lec/c;->seek_bar_timer_infinity_height:I
+    sget v1, Lgc/c;->seek_bar_timer_infinity_height:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -326,7 +326,7 @@
 
     move-result-object v0
 
-    sget v1, Lec/c;->seek_bar_timer_infinity_width:I
+    sget v1, Lgc/c;->seek_bar_timer_infinity_width:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -342,7 +342,7 @@
 
     move-result-object v0
 
-    sget v1, Lec/c;->seek_bar_timer_between_infinity_and_number_height_delta:I
+    sget v1, Lgc/c;->seek_bar_timer_between_infinity_and_number_height_delta:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -368,7 +368,7 @@
 
     move-result-object v1
 
-    sget v2, Lec/c;->camera_seek_bar_default_text_size:I
+    sget v2, Lgc/c;->camera_seek_bar_default_text_size:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -426,7 +426,7 @@
 
     move-result-object v1
 
-    sget v2, Lec/c;->slide_switch_button_back_ground:I
+    sget v2, Lgc/c;->slide_switch_button_back_ground:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -456,11 +456,11 @@
 
     invoke-virtual {p2, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p1
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
 
     const/high16 p2, 0x40000000    # 2.0f
 
@@ -555,6 +555,33 @@
 .method private getInfinityNormalDrawable()Landroid/graphics/drawable/Drawable;
     .locals 3
 
+    iget-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->l0:Landroid/graphics/drawable/Drawable;
+
+    if-nez v0, :cond_0
+
+    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    sget v1, Lgc/d;->ic_timerburst_infinity_config_normal:I
+
+    const/4 v2, 0x0
+
+    invoke-static {v0, v1, v2}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->l0:Landroid/graphics/drawable/Drawable;
+
+    :cond_0
+    iget-object p0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->l0:Landroid/graphics/drawable/Drawable;
+
+    return-object p0
+.end method
+
+.method private getInfinitySelectedDrawable()Landroid/graphics/drawable/Drawable;
+    .locals 3
+
     iget-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->m0:Landroid/graphics/drawable/Drawable;
 
     if-nez v0, :cond_0
@@ -563,7 +590,7 @@
 
     move-result-object v0
 
-    sget v1, Lec/d;->ic_timerburst_infinity_config_normal:I
+    sget v1, Lgc/d;->ic_timerburst_infinity_config_selected:I
 
     const/4 v2, 0x0
 
@@ -575,33 +602,6 @@
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->m0:Landroid/graphics/drawable/Drawable;
-
-    return-object p0
-.end method
-
-.method private getInfinitySelectedDrawable()Landroid/graphics/drawable/Drawable;
-    .locals 3
-
-    iget-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n0:Landroid/graphics/drawable/Drawable;
-
-    if-nez v0, :cond_0
-
-    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    sget v1, Lec/d;->ic_timerburst_infinity_config_selected:I
-
-    const/4 v2, 0x0
-
-    invoke-static {v0, v1, v2}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n0:Landroid/graphics/drawable/Drawable;
-
-    :cond_0
-    iget-object p0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n0:Landroid/graphics/drawable/Drawable;
 
     return-object p0
 .end method
@@ -1056,13 +1056,13 @@
 .end method
 
 .method public final c(FLcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;)I
-    .locals 18
+    .locals 19
 
     move-object/from16 v0, p0
 
     move-object/from16 v1, p2
 
-    iget-boolean v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i0:Z
+    iget-boolean v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
 
     const v3, 0x3cf5c28f    # 0.03f
 
@@ -1121,7 +1121,7 @@
 
     iget v0, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r:I
 
-    goto :goto_2
+    return v0
 
     :cond_2
     sub-float/2addr v11, v2
@@ -1132,7 +1132,7 @@
 
     iget v0, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
 
-    goto :goto_2
+    return v0
 
     :cond_3
     cmpg-float v1, v10, v6
@@ -1204,11 +1204,12 @@
 
     move-result v0
 
-    :goto_2
     return v0
 
     :cond_6
-    iget-boolean v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
+    iget-boolean v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
+
+    const v10, 0x3f733334    # 0.95000005f
 
     const v11, 0x3f4ccccc    # 0.79999995f
 
@@ -1226,17 +1227,19 @@
 
     sub-float v16, p1, v2
 
-    iget v10, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
+    move/from16 v17, v3
 
-    int-to-float v10, v10
+    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
+
+    int-to-float v3, v3
 
     mul-float/2addr v9, v2
 
-    sub-float v9, v10, v9
+    sub-float v9, v3, v9
 
     div-float v9, v16, v9
 
-    sub-float v16, v10, v2
+    sub-float v16, v3, v2
 
     cmpl-float v16, p1, v16
 
@@ -1246,7 +1249,7 @@
 
     if-lez v16, :cond_7
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_7
     cmpl-float v16, p1, v2
@@ -1259,27 +1262,27 @@
 
     if-nez v16, :cond_8
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_8
     const v14, 0x3e34022c
 
     cmpg-float v14, v9, v14
 
-    const v17, 0x3d967720
+    const v18, 0x3d967720
 
     if-gez v14, :cond_9
 
-    cmpl-float v14, v9, v17
+    cmpl-float v14, v9, v18
 
     if-lez v14, :cond_9
 
     iput v5, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_9
-    cmpg-float v5, v9, v17
+    cmpg-float v5, v9, v18
 
     if-gez v5, :cond_a
 
@@ -1287,42 +1290,42 @@
 
     iput v15, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_a
     iput v4, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_b
-    :goto_3
+    :goto_2
     iput v14, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
-    goto :goto_5
+    goto :goto_4
 
     :cond_c
-    :goto_4
+    :goto_3
     iput v7, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
-    :goto_5
+    :goto_4
     cmpl-float v1, p1, v2
 
     if-nez v1, :cond_d
 
     iget v0, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->w:I
 
-    goto :goto_7
+    return v0
 
     :cond_d
-    sub-float/2addr v10, v2
+    sub-float/2addr v3, v2
 
-    cmpl-float v1, p1, v10
+    cmpl-float v1, p1, v3
 
     if-nez v1, :cond_e
 
     iget v0, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r:I
 
-    goto :goto_7
+    return v0
 
     :cond_e
     cmpg-float v1, v9, v6
@@ -1331,33 +1334,31 @@
 
     div-float/2addr v9, v6
 
-    mul-float/2addr v9, v3
+    mul-float v9, v9, v17
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_f
     cmpl-float v1, v9, v8
 
     if-lez v1, :cond_10
 
-    invoke-static {v9, v8, v13, v12}, LA/y3;->a(FFFF)F
+    invoke-static {v9, v8, v13, v12}, LA2/l;->c(FFFF)F
 
     move-result v9
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_10
     sub-float/2addr v9, v6
 
     div-float/2addr v9, v11
 
-    const v1, 0x3f733334    # 0.95000005f
+    mul-float/2addr v9, v10
 
-    mul-float/2addr v9, v1
+    add-float v9, v9, v17
 
-    add-float/2addr v9, v3
-
-    :goto_6
+    :goto_5
     iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->w:I
 
     iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r:I
@@ -1390,36 +1391,39 @@
 
     move-result v0
 
-    :goto_7
     return v0
 
     :cond_11
+    move/from16 v17, v3
+
     iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
 
-    sub-float v10, p1, v2
+    sub-float v3, p1, v2
 
-    iget v11, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
+    move/from16 v16, v6
 
-    int-to-float v11, v11
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
+
+    int-to-float v6, v6
 
     mul-float/2addr v9, v2
 
-    sub-float v9, v11, v9
+    sub-float v9, v6, v9
 
-    div-float/2addr v10, v9
+    div-float/2addr v3, v9
 
     cmpl-float v9, p1, v2
 
     if-eqz v9, :cond_17
 
-    cmpg-float v9, v10, v6
+    cmpg-float v9, v3, v16
 
     if-gez v9, :cond_12
 
-    goto :goto_9
+    goto :goto_7
 
     :cond_12
-    sub-float v9, v11, v2
+    sub-float v9, v6, v2
 
     cmpl-float v9, p1, v9
 
@@ -1427,113 +1431,109 @@
 
     const/high16 v9, 0x3f800000    # 1.0f
 
-    cmpl-float v17, v10, v9
+    cmpl-float v18, v3, v9
 
-    if-nez v17, :cond_13
+    if-nez v18, :cond_13
 
-    goto :goto_8
+    goto :goto_6
 
     :cond_13
     const v14, 0x3f52ff75
 
-    cmpl-float v14, v10, v14
+    cmpl-float v14, v3, v14
 
-    const v17, 0x3f6d311c
+    const v18, 0x3f6d311c
 
     if-lez v14, :cond_14
 
-    cmpg-float v14, v10, v17
+    cmpg-float v14, v3, v18
 
     if-gez v14, :cond_14
 
     iput v5, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
-    goto :goto_a
+    goto :goto_8
 
     :cond_14
-    cmpl-float v5, v10, v17
+    cmpl-float v5, v3, v18
 
     if-lez v5, :cond_15
 
-    cmpg-float v5, v10, v9
+    cmpg-float v5, v3, v9
 
     if-gez v5, :cond_15
 
     iput v15, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
-    goto :goto_a
+    goto :goto_8
 
     :cond_15
     iput v4, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
-    goto :goto_a
+    goto :goto_8
 
     :cond_16
-    :goto_8
+    :goto_6
     iput v14, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
-    goto :goto_a
+    goto :goto_8
 
     :cond_17
-    :goto_9
+    :goto_7
     iput v7, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
-    :goto_a
+    :goto_8
     cmpl-float v1, p1, v2
 
     if-nez v1, :cond_18
 
     iget v0, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r:I
 
-    goto :goto_c
+    return v0
 
     :cond_18
-    sub-float/2addr v11, v2
+    sub-float/2addr v6, v2
 
-    cmpl-float v1, p1, v11
+    cmpl-float v1, p1, v6
 
     if-nez v1, :cond_19
 
     iget v0, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->w:I
 
-    goto :goto_c
+    return v0
 
     :cond_19
-    cmpg-float v1, v10, v6
+    cmpg-float v1, v3, v16
 
     if-gez v1, :cond_1a
 
-    div-float/2addr v10, v6
+    div-float v3, v3, v16
 
-    mul-float/2addr v10, v3
+    mul-float v3, v3, v17
 
-    goto :goto_b
+    goto :goto_9
 
     :cond_1a
-    cmpl-float v1, v10, v8
+    cmpl-float v1, v3, v8
 
     if-lez v1, :cond_1b
 
-    invoke-static {v10, v8, v13, v12}, LA/y3;->a(FFFF)F
+    invoke-static {v3, v8, v13, v12}, LA2/l;->c(FFFF)F
 
-    move-result v10
+    move-result v3
 
-    goto :goto_b
+    goto :goto_9
 
     :cond_1b
-    sub-float/2addr v10, v6
+    sub-float v3, v3, v16
 
-    const v1, 0x3f4ccccc    # 0.79999995f
+    div-float/2addr v3, v11
 
-    div-float/2addr v10, v1
+    mul-float/2addr v3, v10
 
-    const v1, 0x3f733334    # 0.95000005f
+    add-float v3, v3, v17
 
-    mul-float/2addr v10, v1
-
-    add-float/2addr v10, v3
-
-    :goto_b
+    :goto_9
     iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r:I
 
     iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->w:I
@@ -1542,9 +1542,9 @@
 
     int-to-float v2, v2
 
-    mul-float/2addr v10, v2
+    mul-float/2addr v3, v2
 
-    invoke-static {v10}, Ljava/lang/Math;->round(F)I
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
 
     move-result v2
 
@@ -1562,7 +1562,6 @@
 
     move-result v0
 
-    :goto_c
     return v0
 .end method
 
@@ -1574,11 +1573,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q0:Lp5/d;
+    iget-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p0:Lr5/d;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0, p1}, Lp5/d;->f(I)Ljava/lang/String;
+    invoke-interface {v0, p1}, Lr5/d;->c(I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1613,11 +1612,11 @@
 
     iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
 
-    iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
-    sget v3, Lec/a;->normalTextColor:I
+    sget v3, Lgc/a;->normalTextColor:I
 
-    invoke-static {v1, v2, v3}, Lr4/a;->a(Landroid/content/Context;II)I
+    invoke-static {v1, v2, v3}, Lt4/a;->a(Landroid/content/Context;II)I
 
     move-result v1
 
@@ -1627,11 +1626,11 @@
 
     iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
 
-    iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
-    sget v3, Lec/a;->currentTextColor:I
+    sget v3, Lgc/a;->currentTextColor:I
 
-    invoke-static {v1, v2, v3}, Lr4/a;->a(Landroid/content/Context;II)I
+    invoke-static {v1, v2, v3}, Lt4/a;->a(Landroid/content/Context;II)I
 
     move-result v1
 
@@ -1641,11 +1640,11 @@
 
     iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
 
-    iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
-    sget v3, Lec/a;->backgroundColor:I
+    sget v3, Lgc/a;->backgroundColor:I
 
-    invoke-static {v1, v2, v3}, Lr4/a;->a(Landroid/content/Context;II)I
+    invoke-static {v1, v2, v3}, Lt4/a;->a(Landroid/content/Context;II)I
 
     move-result v1
 
@@ -1661,11 +1660,11 @@
 
     iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
 
-    iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
-    sget v3, Lec/a;->overPinCircleColor:I
+    sget v3, Lgc/a;->overPinCircleColor:I
 
-    invoke-static {v1, v2, v3}, Lr4/a;->a(Landroid/content/Context;II)I
+    invoke-static {v1, v2, v3}, Lt4/a;->a(Landroid/content/Context;II)I
 
     move-result v1
 
@@ -1674,11 +1673,11 @@
     :cond_0
     iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
 
-    iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
-    sget v3, Lec/a;->pinCircleColor:I
+    sget v3, Lgc/a;->pinCircleColor:I
 
-    invoke-static {v1, v2, v3}, Lr4/a;->a(Landroid/content/Context;II)I
+    invoke-static {v1, v2, v3}, Lt4/a;->a(Landroid/content/Context;II)I
 
     move-result v1
 
@@ -1691,11 +1690,11 @@
 
     iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
 
-    iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
-    sget v3, Lec/a;->infinityConfigColor:I
+    sget v3, Lgc/a;->infinityConfigColor:I
 
-    invoke-static {v1, v2, v3}, Lr4/a;->a(Landroid/content/Context;II)I
+    invoke-static {v1, v2, v3}, Lt4/a;->a(Landroid/content/Context;II)I
 
     move-result v1
 
@@ -1707,11 +1706,11 @@
 
     iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
 
-    iget p0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iget p0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
-    sget v2, Lec/a;->infinityConfigSelectedColor:I
+    sget v2, Lgc/a;->infinityConfigSelectedColor:I
 
-    invoke-static {v1, p0, v2}, Lr4/a;->a(Landroid/content/Context;II)I
+    invoke-static {v1, p0, v2}, Lt4/a;->a(Landroid/content/Context;II)I
 
     move-result p0
 
@@ -1739,7 +1738,7 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->x0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$b;
+    iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->w0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$b;
 
     iget p0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->o:F
 
@@ -1797,9 +1796,9 @@
 .method public final g(IZ)V
     .locals 0
 
-    iput-boolean p2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:Z
+    iput-boolean p2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t0:Z
 
-    iput p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t0:I
+    iput p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s0:I
 
     iget-object p0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->A:Landroid/graphics/Paint;
 
@@ -1815,49 +1814,47 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p0:Lp5/a;
+    iput-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->o0:Lr5/a;
 
-    iput-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->o0:Lp5/c;
+    iput-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n0:Lr5/c;
 
-    iput-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q0:Lp5/d;
+    iput-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p0:Lr5/d;
 
     return-void
 .end method
 
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 18
+    .locals 17
 
     move-object/from16 v0, p0
 
-    move-object/from16 v9, p1
+    iget-boolean v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
 
-    iget-boolean v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->e0:Z
+    const v9, 0x3f666666    # 0.9f
 
-    const v10, 0x3f666666    # 0.9f
+    const/4 v10, 0x2
 
-    const/4 v11, 0x2
+    const/4 v11, 0x0
 
-    const/4 v12, 0x0
+    const/high16 v12, 0x40000000    # 2.0f
 
-    const/high16 v13, 0x40000000    # 2.0f
+    const/4 v13, 0x1
 
-    const/4 v14, 0x1
-
-    const/4 v15, 0x0
+    const/4 v14, 0x0
 
     if-eqz v1, :cond_b
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
 
     move-result v2
 
     sub-int/2addr v1, v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingEnd()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingEnd()I
 
     move-result v2
 
@@ -1871,7 +1868,7 @@
 
     iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p:F
 
-    cmpl-float v3, v2, v12
+    cmpl-float v3, v2, v11
 
     if-eqz v3, :cond_0
 
@@ -1886,7 +1883,7 @@
     :cond_0
     iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u:I
 
-    iget-boolean v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i0:Z
+    iget-boolean v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
 
     if-nez v3, :cond_7
 
@@ -1912,21 +1909,21 @@
 
     if-gez v7, :cond_1
 
-    iput v14, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
+    iput v13, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
     goto :goto_0
 
     :cond_1
-    cmpl-float v16, v4, v8
+    cmpl-float v15, v4, v8
 
-    if-lez v16, :cond_2
+    if-lez v15, :cond_2
 
-    iput v11, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
+    iput v10, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
     goto :goto_0
 
     :cond_2
-    iput v15, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
+    iput v14, v1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
     :goto_0
     if-ne v2, v3, :cond_3
@@ -1970,7 +1967,7 @@
 
     mul-float/2addr v4, v2
 
-    add-float/2addr v4, v10
+    add-float/2addr v4, v9
 
     goto :goto_1
 
@@ -1994,7 +1991,7 @@
 
     int-to-float v3, v3
 
-    mul-float v5, v2, v13
+    mul-float v5, v2, v12
 
     sub-float v5, v3, v5
 
@@ -2017,7 +2014,7 @@
     goto :goto_2
 
     :cond_7
-    iget-boolean v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
+    iget-boolean v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
 
     if-eqz v3, :cond_8
 
@@ -2036,11 +2033,11 @@
     iput v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p:F
 
     :cond_9
-    iget-boolean v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
+    iget-boolean v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
 
     if-eqz v2, :cond_a
 
-    iget-boolean v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i0:Z
+    iget-boolean v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
 
     if-nez v2, :cond_a
 
@@ -2059,16 +2056,16 @@
 
     iput v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q:I
 
-    iput-boolean v15, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->e0:Z
+    iput-boolean v14, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
 
     :cond_b
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r0:I
+    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q0:I
 
-    int-to-float v7, v1
+    int-to-float v6, v1
 
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
 
     move-result v1
 
@@ -2076,63 +2073,57 @@
 
     const/high16 v2, 0x40400000    # 3.0f
 
-    add-float v3, v1, v2
+    add-float/2addr v1, v2
 
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c:I
+    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c:I
 
-    int-to-float v1, v1
+    int-to-float v3, v3
 
     iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
 
-    mul-float/2addr v4, v13
+    mul-float/2addr v4, v12
 
-    sub-float/2addr v1, v4
+    sub-float/2addr v3, v4
 
-    add-float/2addr v1, v2
+    add-float/2addr v3, v2
 
-    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r0:I
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q0:I
 
     int-to-float v4, v4
 
-    sub-float v4, v1, v4
+    sub-float/2addr v3, v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
 
-    move-result v1
+    move-result v4
 
     iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
 
-    add-int/2addr v1, v5
+    add-int/2addr v4, v5
 
-    int-to-float v1, v1
+    int-to-float v4, v4
 
-    sub-float v5, v1, v2
+    sub-float/2addr v4, v2
 
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c:I
+    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c:I
 
-    int-to-float v1, v1
+    int-to-float v5, v5
 
-    sub-float/2addr v1, v2
+    sub-float/2addr v5, v2
 
-    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r0:I
+    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q0:I
 
     int-to-float v2, v2
 
-    sub-float v6, v1, v2
+    sub-float/2addr v5, v2
 
     iget-object v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->y:Landroid/graphics/Paint;
 
+    move v7, v6
+
+    move v2, v1
+
     move-object/from16 v1, p1
-
-    move v2, v3
-
-    move v3, v4
-
-    move v4, v5
-
-    move v5, v6
-
-    move v6, v7
 
     invoke-virtual/range {v1 .. v8}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
@@ -2148,28 +2139,28 @@
 
     mul-float/2addr v3, v2
 
-    const/high16 v16, 0x42c80000    # 100.0f
+    const/high16 v15, 0x42c80000    # 100.0f
 
-    div-float v3, v3, v16
+    div-float/2addr v3, v15
 
-    add-float v17, v3, v1
+    add-float v16, v3, v1
 
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s0:I
+    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r0:I
 
-    int-to-float v7, v1
+    int-to-float v6, v1
 
     invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
 
-    iget-boolean v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
+    iget-boolean v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
 
     if-eqz v1, :cond_c
 
     iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p:F
 
     :goto_3
-    sub-float v1, v1, v17
+    sub-float v1, v1, v16
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
 
     move-result v2
 
@@ -2195,276 +2186,271 @@
 
     sub-float/2addr v1, v3
 
-    sub-float v1, v1, v17
+    sub-float v1, v1, v16
 
-    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r0:I
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q0:I
 
     int-to-float v4, v4
 
-    sub-float v4, v1, v4
+    sub-float/2addr v1, v4
 
-    iget-boolean v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
+    iget-boolean v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
 
-    if-eqz v1, :cond_d
+    if-eqz v4, :cond_d
 
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
 
-    int-to-float v1, v1
+    int-to-float v4, v4
 
-    sub-float/2addr v1, v3
+    sub-float/2addr v4, v3
 
-    :goto_5
-    add-float v1, v1, v17
+    add-float v4, v4, v16
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
 
     move-result v3
 
     int-to-float v3, v3
 
-    add-float/2addr v1, v3
-
-    move v5, v1
-
-    goto :goto_6
-
-    :cond_d
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p:F
+    add-float/2addr v4, v3
 
     goto :goto_5
 
-    :goto_6
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c:I
-
-    int-to-float v1, v1
-
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
-
-    sub-float/2addr v1, v3
-
-    add-float v1, v1, v17
-
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r0:I
-
-    int-to-float v3, v3
-
-    sub-float v6, v1, v3
-
-    iget-object v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->A:Landroid/graphics/Paint;
-
-    move-object/from16 v1, p1
-
-    move v3, v4
-
-    move v4, v5
-
-    move v5, v6
-
-    move v6, v7
-
-    invoke-virtual/range {v1 .. v8}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
-
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->x:I
-
-    const/4 v2, 0x3
-
-    if-lez v1, :cond_12
-
-    iget-boolean v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
-
-    const/high16 v4, 0x40800000    # 4.0f
-
-    const/4 v5, 0x0
-
-    if-eqz v3, :cond_f
-
-    invoke-virtual {v0, v1, v5}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b(ILcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;)F
-
-    move-result v1
-
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g:F
-
-    mul-float/2addr v3, v4
-
-    add-float/2addr v3, v1
-
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p:F
-
-    cmpl-float v1, v3, v1
-
-    if-lez v1, :cond_e
-
-    :goto_7
-    move v1, v14
-
-    goto :goto_8
-
-    :cond_e
-    move v1, v15
-
-    goto :goto_8
-
-    :cond_f
-    invoke-virtual {v0, v1, v5}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a(ILcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;)F
-
-    move-result v1
-
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g:F
-
-    mul-float/2addr v3, v4
-
-    sub-float/2addr v1, v3
-
+    :cond_d
     iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p:F
 
-    cmpg-float v1, v1, v3
+    add-float v3, v3, v16
 
-    if-gez v1, :cond_e
-
-    goto :goto_7
-
-    :goto_8
-    iput-boolean v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->Q:Z
-
-    iget-boolean v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
-
-    if-eqz v1, :cond_10
-
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->x:I
-
-    invoke-virtual {v0, v1, v5}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b(ILcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;)F
-
-    move-result v1
-
-    goto :goto_9
-
-    :cond_10
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->x:I
-
-    invoke-virtual {v0, v1, v5}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a(ILcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;)F
-
-    move-result v1
-
-    :goto_9
-    invoke-direct/range {p0 .. p0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->getPinPointPaint()Landroid/graphics/Paint;
-
-    move-result-object v3
-
-    iget-boolean v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->Q:Z
-
-    if-eqz v4, :cond_11
-
-    iget-object v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
-
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
-
-    sget v6, Lec/a;->overPinCircleColor:I
-
-    invoke-static {v4, v5, v6}, Lr4/a;->a(Landroid/content/Context;II)I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
 
     move-result v4
 
-    goto :goto_a
+    int-to-float v4, v4
 
-    :cond_11
-    iget-object v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
+    add-float/2addr v4, v3
 
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
-
-    sget v6, Lec/a;->pinCircleColor:I
-
-    invoke-static {v4, v5, v6}, Lr4/a;->a(Landroid/content/Context;II)I
-
-    move-result v4
-
-    :goto_a
-    invoke-virtual {v3, v4}, Landroid/graphics/Paint;->setColor(I)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
-
-    move-result v3
-
-    int-to-float v3, v3
-
-    add-float/2addr v1, v3
-
+    :goto_5
     iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c:I
 
     int-to-float v3, v3
 
-    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
+    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
 
-    sub-float/2addr v3, v4
+    sub-float/2addr v3, v5
 
-    div-float v17, v17, v13
+    add-float v3, v3, v16
 
-    sub-float v3, v3, v17
+    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q0:I
 
-    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r0:I
+    int-to-float v5, v5
 
-    div-int/2addr v4, v2
+    sub-float v5, v3, v5
 
-    int-to-float v4, v4
+    iget-object v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->A:Landroid/graphics/Paint;
 
-    add-float/2addr v3, v4
+    move v7, v6
+
+    move v3, v1
+
+    move-object/from16 v1, p1
+
+    invoke-virtual/range {v1 .. v8}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
+
+    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->x:I
+
+    const/4 v3, 0x3
+
+    if-lez v2, :cond_12
+
+    iget-boolean v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
+
+    const/high16 v5, 0x40800000    # 4.0f
+
+    const/4 v6, 0x0
+
+    if-eqz v4, :cond_f
+
+    invoke-virtual {v0, v2, v6}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b(ILcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;)F
+
+    move-result v2
 
     iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g:F
 
-    invoke-direct/range {p0 .. p0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->getPinPointPaint()Landroid/graphics/Paint;
+    mul-float/2addr v4, v5
 
-    move-result-object v5
+    add-float/2addr v4, v2
 
-    invoke-virtual {v9, v1, v3, v4, v5}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p:F
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
+    cmpl-float v2, v4, v2
 
-    :cond_12
-    new-instance v1, Landroid/graphics/Rect;
+    if-lez v2, :cond_e
 
-    invoke-direct {v1}, Landroid/graphics/Rect;-><init>()V
+    :goto_6
+    move v2, v13
 
-    const/high16 v3, -0x3ee00000    # -10.0f
+    goto :goto_7
 
-    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->o:F
+    :cond_e
+    move v2, v14
 
-    mul-float/2addr v4, v3
+    goto :goto_7
 
-    div-float v4, v4, v16
+    :cond_f
+    invoke-virtual {v0, v2, v6}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a(ILcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;)F
 
-    const/high16 v3, 0x41200000    # 10.0f
+    move-result v2
 
-    add-float/2addr v4, v3
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g:F
 
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q:I
+    mul-float/2addr v4, v5
 
-    if-eq v3, v14, :cond_15
+    sub-float/2addr v2, v4
 
-    iget-boolean v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p:F
 
-    if-eqz v3, :cond_13
+    cmpg-float v2, v2, v4
 
-    goto :goto_c
+    if-gez v2, :cond_e
 
-    :cond_13
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    goto :goto_6
 
-    iget-object v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+    :goto_7
+    iput-boolean v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->Q:Z
 
-    invoke-virtual {v3}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
+    iget-boolean v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
 
-    move-result-object v3
+    if-eqz v2, :cond_10
 
-    iget-object v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->x:I
 
-    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r:I
+    invoke-virtual {v0, v2, v6}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b(ILcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;)F
 
-    invoke-virtual {v0, v6}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+    move-result v2
+
+    goto :goto_8
+
+    :cond_10
+    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->x:I
+
+    invoke-virtual {v0, v2, v6}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a(ILcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;)F
+
+    move-result v2
+
+    :goto_8
+    invoke-direct {v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->getPinPointPaint()Landroid/graphics/Paint;
+
+    move-result-object v4
+
+    iget-boolean v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->Q:Z
+
+    if-eqz v5, :cond_11
+
+    iget-object v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
+
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
+
+    sget v7, Lgc/a;->overPinCircleColor:I
+
+    invoke-static {v5, v6, v7}, Lt4/a;->a(Landroid/content/Context;II)I
+
+    move-result v5
+
+    goto :goto_9
+
+    :cond_11
+    iget-object v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
+
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
+
+    sget v7, Lgc/a;->pinCircleColor:I
+
+    invoke-static {v5, v6, v7}, Lt4/a;->a(Landroid/content/Context;II)I
+
+    move-result v5
+
+    :goto_9
+    invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setColor(I)V
+
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
+
+    move-result v4
+
+    int-to-float v4, v4
+
+    add-float/2addr v2, v4
+
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c:I
+
+    int-to-float v4, v4
+
+    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
+
+    sub-float/2addr v4, v5
+
+    div-float v16, v16, v12
+
+    sub-float v4, v4, v16
+
+    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q0:I
+
+    div-int/2addr v5, v3
+
+    int-to-float v5, v5
+
+    add-float/2addr v4, v5
+
+    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g:F
+
+    invoke-direct {v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->getPinPointPaint()Landroid/graphics/Paint;
 
     move-result-object v6
+
+    invoke-virtual {v1, v2, v4, v5, v6}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
+
+    :cond_12
+    new-instance v2, Landroid/graphics/Rect;
+
+    invoke-direct {v2}, Landroid/graphics/Rect;-><init>()V
+
+    const/high16 v4, -0x3ee00000    # -10.0f
+
+    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->o:F
+
+    mul-float/2addr v5, v4
+
+    div-float/2addr v5, v15
+
+    const/high16 v4, 0x41200000    # 10.0f
+
+    add-float/2addr v5, v4
+
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q:I
+
+    if-eq v4, v13, :cond_15
+
+    iget-boolean v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g0:Z
+
+    if-eqz v4, :cond_13
+
+    goto :goto_b
+
+    :cond_13
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
+
+    iget-object v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+
+    invoke-virtual {v4}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
+
+    move-result-object v4
+
+    iget-object v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
 
     iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r:I
 
@@ -2472,140 +2458,7 @@
 
     move-result-object v7
 
-    invoke-virtual {v7}, Ljava/lang/String;->length()I
-
-    move-result v7
-
-    invoke-virtual {v5, v6, v15, v7, v1}, Landroid/graphics/Paint;->getTextBounds(Ljava/lang/String;IILandroid/graphics/Rect;)V
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
-
-    move-result v5
-
-    int-to-float v5, v5
-
-    div-float/2addr v5, v13
-
-    iget v6, v3, Landroid/graphics/Paint$FontMetrics;->bottom:F
-
-    iget v3, v3, Landroid/graphics/Paint$FontMetrics;->top:F
-
-    sub-float v3, v6, v3
-
-    div-float/2addr v3, v13
-
-    add-float/2addr v3, v5
-
-    sub-float/2addr v3, v6
-
-    iget-boolean v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
-
-    if-eqz v5, :cond_14
-
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r:I
-
-    invoke-virtual {v0, v5}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
-
-    move-result v6
-
-    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
-
-    add-int/2addr v6, v7
-
-    int-to-float v6, v6
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
-
-    move-result v7
-
-    int-to-float v7, v7
-
-    div-float/2addr v7, v13
-
-    sub-float/2addr v6, v7
-
-    add-float/2addr v3, v4
-
-    iget-object v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
-
-    invoke-virtual {v9, v5, v6, v3, v7}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    goto :goto_b
-
-    :cond_14
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r:I
-
-    invoke-virtual {v0, v5}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
-
-    move-result v6
-
-    int-to-float v6, v6
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
-
-    move-result v7
-
-    int-to-float v7, v7
-
-    div-float/2addr v7, v13
-
-    add-float/2addr v7, v6
-
-    add-float/2addr v3, v4
-
-    iget-object v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
-
-    invoke-virtual {v9, v5, v7, v3, v6}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    :goto_b
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
-
-    :cond_15
-    :goto_c
-    iget-boolean v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->l0:Z
-
-    const/4 v5, 0x4
-
-    if-eqz v3, :cond_1a
-
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q:I
-
-    if-eq v3, v11, :cond_1a
-
-    if-eq v3, v5, :cond_1a
-
-    iget-boolean v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
-
-    if-eqz v3, :cond_16
-
-    goto/16 :goto_e
-
-    :cond_16
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget-object v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
-
-    invoke-virtual {v3}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
-
-    move-result-object v3
-
-    iget-object v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
-
-    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
-
-    invoke-virtual {v0, v7}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
-
-    move-result-object v7
-
-    iget v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+    iget v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r:I
 
     invoke-virtual {v0, v8}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
 
@@ -2615,142 +2468,39 @@
 
     move-result v8
 
-    invoke-virtual {v6, v7, v15, v8, v1}, Landroid/graphics/Paint;->getTextBounds(Ljava/lang/String;IILandroid/graphics/Rect;)V
+    invoke-virtual {v6, v7, v14, v8, v2}, Landroid/graphics/Paint;->getTextBounds(Ljava/lang/String;IILandroid/graphics/Rect;)V
 
-    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
+    invoke-virtual {v2}, Landroid/graphics/Rect;->height()I
 
     move-result v6
 
     int-to-float v6, v6
 
-    div-float/2addr v6, v13
+    div-float/2addr v6, v12
 
-    iget v7, v3, Landroid/graphics/Paint$FontMetrics;->bottom:F
+    iget v7, v4, Landroid/graphics/Paint$FontMetrics;->bottom:F
 
-    iget v3, v3, Landroid/graphics/Paint$FontMetrics;->top:F
+    iget v4, v4, Landroid/graphics/Paint$FontMetrics;->top:F
 
-    sub-float v3, v7, v3
+    sub-float v4, v7, v4
 
-    div-float/2addr v3, v13
+    div-float/2addr v4, v12
 
-    add-float/2addr v3, v6
+    add-float/2addr v4, v6
 
-    sub-float/2addr v3, v7
+    sub-float/2addr v4, v7
 
-    iget-boolean v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i0:Z
+    iget-boolean v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
 
-    if-eqz v6, :cond_18
+    if-eqz v6, :cond_14
 
-    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
-
-    int-to-float v6, v6
-
-    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
-
-    mul-float v8, v7, v13
-
-    sub-float/2addr v6, v8
-
-    mul-float/2addr v6, v10
-
-    add-float/2addr v6, v7
-
-    iget-boolean v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
-
-    if-eqz v7, :cond_17
-
-    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
-
-    invoke-virtual {v0, v7}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
-
-    move-result v8
-
-    iget v10, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
-
-    add-int/2addr v8, v10
-
-    int-to-float v8, v8
-
-    sub-float/2addr v8, v6
-
-    add-float/2addr v3, v4
-
-    iget-object v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
-
-    invoke-virtual {v9, v7, v8, v3, v6}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    goto :goto_d
-
-    :cond_17
-    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
-
-    invoke-virtual {v0, v7}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
-
-    move-result-object v7
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
-
-    move-result v8
-
-    int-to-float v8, v8
-
-    add-float/2addr v8, v6
-
-    add-float/2addr v3, v4
-
-    iget-object v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
-
-    invoke-virtual {v9, v7, v8, v3, v6}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    goto :goto_d
-
-    :cond_18
-    iget-boolean v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
-
-    if-eqz v6, :cond_19
-
-    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r:I
 
     invoke-virtual {v0, v6}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
 
     move-result-object v6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
-
-    move-result v7
-
-    int-to-float v7, v7
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
-
-    move-result v8
-
-    int-to-float v8, v8
-
-    div-float/2addr v8, v13
-
-    add-float/2addr v8, v7
-
-    add-float/2addr v3, v4
-
-    iget-object v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
-
-    invoke-virtual {v9, v6, v8, v3, v7}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    goto :goto_d
-
-    :cond_19
-    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
-
-    invoke-virtual {v0, v6}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
 
     move-result v7
 
@@ -2760,61 +2510,521 @@
 
     int-to-float v7, v7
 
-    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
+    invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
 
     move-result v8
 
     int-to-float v8, v8
 
-    div-float/2addr v8, v13
+    div-float/2addr v8, v12
 
     sub-float/2addr v7, v8
 
-    add-float/2addr v3, v4
+    add-float/2addr v4, v5
 
     iget-object v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
 
-    invoke-virtual {v9, v6, v7, v3, v8}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+    invoke-virtual {v1, v6, v7, v4, v8}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
 
-    :goto_d
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
+    goto :goto_a
+
+    :cond_14
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->r:I
+
+    invoke-virtual {v0, v6}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
+
+    move-result v7
+
+    int-to-float v7, v7
+
+    invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
+
+    move-result v8
+
+    int-to-float v8, v8
+
+    div-float/2addr v8, v12
+
+    add-float/2addr v8, v7
+
+    add-float/2addr v4, v5
+
+    iget-object v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+
+    invoke-virtual {v1, v6, v8, v4, v7}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    :goto_a
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
+
+    :cond_15
+    :goto_b
+    iget-boolean v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k0:Z
+
+    const/4 v6, 0x4
+
+    if-eqz v4, :cond_1a
+
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q:I
+
+    if-eq v4, v10, :cond_1a
+
+    if-eq v4, v6, :cond_1a
+
+    iget-boolean v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g0:Z
+
+    if-eqz v4, :cond_16
+
+    goto/16 :goto_d
+
+    :cond_16
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
+
+    iget-object v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+
+    invoke-virtual {v4}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
+
+    move-result-object v4
+
+    iget-object v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+
+    iget v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+
+    invoke-virtual {v0, v8}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v8
+
+    iget v13, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+
+    invoke-virtual {v0, v13}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v13
+
+    invoke-virtual {v13}, Ljava/lang/String;->length()I
+
+    move-result v13
+
+    invoke-virtual {v7, v8, v14, v13, v2}, Landroid/graphics/Paint;->getTextBounds(Ljava/lang/String;IILandroid/graphics/Rect;)V
+
+    invoke-virtual {v2}, Landroid/graphics/Rect;->height()I
+
+    move-result v7
+
+    int-to-float v7, v7
+
+    div-float/2addr v7, v12
+
+    iget v8, v4, Landroid/graphics/Paint$FontMetrics;->bottom:F
+
+    iget v4, v4, Landroid/graphics/Paint$FontMetrics;->top:F
+
+    sub-float v4, v8, v4
+
+    div-float/2addr v4, v12
+
+    add-float/2addr v4, v7
+
+    sub-float/2addr v4, v8
+
+    iget-boolean v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
+
+    if-eqz v7, :cond_18
+
+    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
+
+    int-to-float v7, v7
+
+    iget v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
+
+    mul-float v13, v8, v12
+
+    sub-float/2addr v7, v13
+
+    mul-float/2addr v7, v9
+
+    add-float/2addr v7, v8
+
+    iget-boolean v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
+
+    if-eqz v8, :cond_17
+
+    iget v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+
+    invoke-virtual {v0, v8}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
+
+    move-result v9
+
+    iget v13, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
+
+    add-int/2addr v9, v13
+
+    int-to-float v9, v9
+
+    sub-float/2addr v9, v7
+
+    add-float/2addr v4, v5
+
+    iget-object v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+
+    invoke-virtual {v1, v8, v9, v4, v7}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    goto :goto_c
+
+    :cond_17
+    iget v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+
+    invoke-virtual {v0, v8}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
+
+    move-result v9
+
+    int-to-float v9, v9
+
+    add-float/2addr v9, v7
+
+    add-float/2addr v4, v5
+
+    iget-object v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+
+    invoke-virtual {v1, v8, v9, v4, v7}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    goto :goto_c
+
+    :cond_18
+    iget-boolean v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
+
+    if-eqz v7, :cond_19
+
+    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+
+    invoke-virtual {v0, v7}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
+
+    move-result v8
+
+    int-to-float v8, v8
+
+    invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
+
+    move-result v9
+
+    int-to-float v9, v9
+
+    div-float/2addr v9, v12
+
+    add-float/2addr v9, v8
+
+    add-float/2addr v4, v5
+
+    iget-object v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+
+    invoke-virtual {v1, v7, v9, v4, v8}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    goto :goto_c
+
+    :cond_19
+    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+
+    invoke-virtual {v0, v7}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
+
+    move-result v8
+
+    iget v9, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
+
+    add-int/2addr v8, v9
+
+    int-to-float v8, v8
+
+    invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
+
+    move-result v9
+
+    int-to-float v9, v9
+
+    div-float/2addr v9, v12
+
+    sub-float/2addr v8, v9
+
+    add-float/2addr v4, v5
+
+    iget-object v9, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+
+    invoke-virtual {v1, v7, v8, v4, v9}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    :goto_c
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
 
     :cond_1a
-    :goto_e
-    iget-boolean v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i0:Z
+    :goto_d
+    iget-boolean v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
 
-    if-eqz v3, :cond_1d
+    if-eqz v4, :cond_1d
 
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q:I
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q:I
 
-    if-eq v3, v2, :cond_1d
+    if-eq v4, v3, :cond_1d
 
-    if-eq v3, v5, :cond_1d
+    if-eq v4, v6, :cond_1d
 
-    iget-boolean v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
+    iget-boolean v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g0:Z
 
-    if-eqz v2, :cond_1b
+    if-eqz v3, :cond_1b
 
-    goto/16 :goto_11
+    goto/16 :goto_10
 
     :cond_1b
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget-object v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
-
-    invoke-virtual {v2}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
-
-    move-result-object v2
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
 
     iget-object v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
 
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+    invoke-virtual {v3}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
 
-    invoke-virtual {v0, v5}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+    move-result-object v3
 
-    move-result-object v5
+    iget-object v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
 
     iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+
+    invoke-virtual {v0, v6}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v6
+
+    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+
+    invoke-virtual {v0, v7}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Ljava/lang/String;->length()I
+
+    move-result v7
+
+    invoke-virtual {v4, v6, v14, v7, v2}, Landroid/graphics/Paint;->getTextBounds(Ljava/lang/String;IILandroid/graphics/Rect;)V
+
+    invoke-virtual {v2}, Landroid/graphics/Rect;->height()I
+
+    move-result v4
+
+    int-to-float v4, v4
+
+    div-float/2addr v4, v12
+
+    iget v6, v3, Landroid/graphics/Paint$FontMetrics;->bottom:F
+
+    iget v3, v3, Landroid/graphics/Paint$FontMetrics;->top:F
+
+    sub-float v3, v6, v3
+
+    div-float/2addr v3, v12
+
+    add-float/2addr v3, v4
+
+    sub-float/2addr v3, v6
+
+    iget-boolean v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
+
+    if-eqz v4, :cond_1c
+
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
+
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i:F
+
+    div-float/2addr v6, v12
+
+    :goto_e
+    sub-float/2addr v4, v6
+
+    invoke-static {v4}, Ljava/lang/Math;->round(F)I
+
+    move-result v4
+
+    goto :goto_f
+
+    :cond_1c
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
+
+    int-to-float v4, v4
+
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i:F
+
+    goto :goto_e
+
+    :goto_f
+    iput v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
+
+    move-result v6
+
+    add-int/2addr v6, v4
+
+    iput v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
+
+    add-float/2addr v3, v5
+
+    iget-object v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+
+    invoke-virtual {v4}, Landroid/graphics/Paint;->getTextSize()F
+
+    move-result v4
+
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h:F
+
+    sub-float/2addr v4, v6
+
+    div-float/2addr v4, v12
+
+    sub-float/2addr v3, v4
+
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->j:F
+
+    add-float/2addr v3, v4
+
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
+
+    move-result v3
+
+    iput v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->m:I
+
+    int-to-float v3, v3
+
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h:F
+
+    sub-float/2addr v3, v4
+
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
+
+    move-result v3
+
+    iput v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->l:I
+
+    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
+
+    int-to-float v3, v3
+
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i:F
+
+    add-float/2addr v3, v4
+
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
+
+    move-result v3
+
+    iput v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n:I
+
+    invoke-direct {v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->getInfinityNormalDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v3
+
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
+
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->l:I
+
+    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n:I
+
+    iget v8, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->m:I
+
+    invoke-virtual {v3, v4, v6, v7, v8}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+
+    invoke-direct {v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->getInfinityNormalDrawable()Landroid/graphics/drawable/Drawable;
+
+    move-result-object v3
+
+    invoke-virtual {v3, v1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
+
+    :cond_1d
+    :goto_10
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
+
+    iget-object v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+
+    invoke-virtual {v3}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
+
+    move-result-object v3
+
+    iget-object v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+
+    invoke-virtual {v0, v6}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v6
+
+    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
+
+    invoke-virtual {v0, v7}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-virtual {v7}, Ljava/lang/String;->length()I
+
+    move-result v7
+
+    invoke-virtual {v4, v6, v14, v7, v2}, Landroid/graphics/Paint;->getTextBounds(Ljava/lang/String;IILandroid/graphics/Rect;)V
+
+    invoke-virtual {v2}, Landroid/graphics/Rect;->height()I
+
+    move-result v4
+
+    int-to-float v4, v4
+
+    div-float/2addr v4, v12
+
+    iget v6, v3, Landroid/graphics/Paint$FontMetrics;->bottom:F
+
+    iget v3, v3, Landroid/graphics/Paint$FontMetrics;->top:F
+
+    sub-float v3, v6, v3
+
+    div-float/2addr v3, v12
+
+    add-float/2addr v3, v4
+
+    sub-float/2addr v3, v6
+
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u:I
+
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->w:I
+
+    if-eq v4, v6, :cond_21
+
+    const v6, 0x7fffffff
+
+    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t:I
+
+    div-int/2addr v6, v7
+
+    if-ne v4, v6, :cond_1e
+
+    goto :goto_12
+
+    :cond_1e
+    iget-object v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->H:Landroid/text/TextPaint;
+
+    invoke-virtual {v0, v4}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v4
+
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u:I
 
     invoke-virtual {v0, v6}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
 
@@ -2824,88 +3034,185 @@
 
     move-result v6
 
-    invoke-virtual {v3, v5, v15, v6, v1}, Landroid/graphics/Paint;->getTextBounds(Ljava/lang/String;IILandroid/graphics/Rect;)V
+    invoke-virtual {v3, v4, v14, v6, v2}, Landroid/graphics/Paint;->getTextBounds(Ljava/lang/String;IILandroid/graphics/Rect;)V
 
-    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
+    iget-object v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->H:Landroid/text/TextPaint;
 
-    move-result v3
+    invoke-virtual {v3}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
 
-    int-to-float v3, v3
+    move-result-object v3
 
-    div-float/2addr v3, v13
+    invoke-virtual {v2}, Landroid/graphics/Rect;->height()I
 
-    iget v5, v2, Landroid/graphics/Paint$FontMetrics;->bottom:F
+    move-result v4
 
-    iget v2, v2, Landroid/graphics/Paint$FontMetrics;->top:F
+    div-int/2addr v4, v10
 
-    sub-float v2, v5, v2
+    int-to-float v4, v4
 
-    div-float/2addr v2, v13
+    iget v6, v3, Landroid/graphics/Paint$FontMetrics;->bottom:F
 
-    add-float/2addr v2, v3
+    iget v3, v3, Landroid/graphics/Paint$FontMetrics;->top:F
 
-    sub-float/2addr v2, v5
+    sub-float v3, v6, v3
 
-    iget-boolean v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
+    div-float/2addr v3, v12
 
-    if-eqz v3, :cond_1c
+    add-float/2addr v3, v4
 
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
+    sub-float/2addr v3, v6
 
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i:F
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p:F
 
-    div-float/2addr v5, v13
+    invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
 
-    :goto_f
-    sub-float/2addr v3, v5
+    move-result v6
 
-    invoke-static {v3}, Ljava/lang/Math;->round(F)I
+    int-to-float v6, v6
 
-    move-result v3
+    div-float/2addr v6, v12
 
-    goto :goto_10
+    sub-float v6, v4, v6
 
-    :cond_1c
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
+    cmpg-float v6, v6, v11
 
-    int-to-float v3, v3
+    if-gez v6, :cond_1f
 
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i:F
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
 
-    goto :goto_f
+    sub-float/2addr v4, v6
 
-    :goto_10
-    iput v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
+    invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
+    move-result v2
 
-    move-result v5
+    int-to-float v2, v2
 
-    add-int/2addr v5, v3
+    div-float/2addr v2, v12
 
-    iput v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
+    add-float/2addr v4, v2
 
-    add-float/2addr v2, v4
+    goto :goto_11
 
-    iget-object v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+    :cond_1f
+    invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
 
-    invoke-virtual {v3}, Landroid/graphics/Paint;->getTextSize()F
+    move-result v6
 
-    move-result v3
+    int-to-float v6, v6
 
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h:F
+    div-float/2addr v6, v12
 
-    sub-float/2addr v3, v5
+    add-float/2addr v6, v4
 
-    div-float/2addr v3, v13
+    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
 
-    sub-float/2addr v2, v3
+    int-to-float v7, v7
 
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->j:F
+    cmpl-float v6, v6, v7
 
-    add-float/2addr v2, v3
+    if-lez v6, :cond_20
+
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
+
+    add-float/2addr v4, v6
+
+    invoke-virtual {v2}, Landroid/graphics/Rect;->width()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    div-float/2addr v2, v12
+
+    sub-float/2addr v4, v2
+
+    :cond_20
+    :goto_11
+    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u:I
+
+    invoke-virtual {v0, v2}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
+
+    move-result v6
+
+    int-to-float v6, v6
+
+    add-float/2addr v6, v4
+
+    add-float/2addr v3, v5
+
+    iget-object v0, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->H:Landroid/text/TextPaint;
+
+    invoke-virtual {v1, v2, v6, v3, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
+
+    goto :goto_15
+
+    :cond_21
+    :goto_12
+    iget-boolean v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
+
+    if-eqz v2, :cond_22
+
+    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
+
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i:F
+
+    div-float/2addr v4, v12
+
+    :goto_13
+    sub-float/2addr v2, v4
 
     invoke-static {v2}, Ljava/lang/Math;->round(F)I
+
+    move-result v2
+
+    goto :goto_14
+
+    :cond_22
+    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
+
+    int-to-float v2, v2
+
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i:F
+
+    goto :goto_13
+
+    :goto_14
+    iput v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingStart()I
+
+    move-result v4
+
+    add-int/2addr v4, v2
+
+    iput v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
+
+    add-float/2addr v3, v5
+
+    iget-object v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
+
+    invoke-virtual {v2}, Landroid/graphics/Paint;->getTextSize()F
+
+    move-result v2
+
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h:F
+
+    sub-float/2addr v2, v4
+
+    div-float/2addr v2, v12
+
+    sub-float/2addr v3, v2
+
+    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->j:F
+
+    add-float/2addr v3, v2
+
+    invoke-static {v3}, Ljava/lang/Math;->round(F)I
 
     move-result v2
 
@@ -2937,343 +3244,28 @@
 
     iput v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n:I
 
-    invoke-direct/range {p0 .. p0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->getInfinityNormalDrawable()Landroid/graphics/drawable/Drawable;
+    invoke-direct {v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->getInfinitySelectedDrawable()Landroid/graphics/drawable/Drawable;
 
     move-result-object v2
 
     iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
 
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->l:I
+    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->l:I
 
-    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n:I
+    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n:I
 
-    iget v7, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->m:I
+    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->m:I
 
-    invoke-virtual {v2, v3, v5, v6, v7}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+    invoke-virtual {v2, v3, v4, v5, v6}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    invoke-direct/range {p0 .. p0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->getInfinityNormalDrawable()Landroid/graphics/drawable/Drawable;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v9}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
-
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
-
-    :cond_1d
-    :goto_11
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
-
-    iget-object v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
-
-    invoke-virtual {v2}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
-
-    move-result-object v2
-
-    iget-object v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
-
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
-
-    invoke-virtual {v0, v5}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
-
-    move-result-object v5
-
-    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
-
-    invoke-virtual {v0, v6}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v6}, Ljava/lang/String;->length()I
-
-    move-result v6
-
-    invoke-virtual {v3, v5, v15, v6, v1}, Landroid/graphics/Paint;->getTextBounds(Ljava/lang/String;IILandroid/graphics/Rect;)V
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
-
-    move-result v3
-
-    int-to-float v3, v3
-
-    div-float/2addr v3, v13
-
-    iget v5, v2, Landroid/graphics/Paint$FontMetrics;->bottom:F
-
-    iget v2, v2, Landroid/graphics/Paint$FontMetrics;->top:F
-
-    sub-float v2, v5, v2
-
-    div-float/2addr v2, v13
-
-    add-float/2addr v2, v3
-
-    sub-float/2addr v2, v5
-
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u:I
-
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->w:I
-
-    if-eq v3, v5, :cond_21
-
-    const v5, 0x7fffffff
-
-    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t:I
-
-    div-int/2addr v5, v6
-
-    if-ne v3, v5, :cond_1e
-
-    goto :goto_13
-
-    :cond_1e
-    iget-object v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->H:Landroid/text/TextPaint;
-
-    invoke-virtual {v0, v3}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
-
-    move-result-object v3
-
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u:I
-
-    invoke-virtual {v0, v5}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-virtual {v5}, Ljava/lang/String;->length()I
-
-    move-result v5
-
-    invoke-virtual {v2, v3, v15, v5, v1}, Landroid/graphics/Paint;->getTextBounds(Ljava/lang/String;IILandroid/graphics/Rect;)V
-
-    iget-object v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->H:Landroid/text/TextPaint;
-
-    invoke-virtual {v2}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
-
-    move-result-object v2
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
-
-    move-result v3
-
-    div-int/2addr v3, v11
-
-    int-to-float v3, v3
-
-    iget v5, v2, Landroid/graphics/Paint$FontMetrics;->bottom:F
-
-    iget v2, v2, Landroid/graphics/Paint$FontMetrics;->top:F
-
-    sub-float v2, v5, v2
-
-    div-float/2addr v2, v13
-
-    add-float/2addr v2, v3
-
-    sub-float/2addr v2, v5
-
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p:F
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
-
-    move-result v5
-
-    int-to-float v5, v5
-
-    div-float/2addr v5, v13
-
-    sub-float v5, v3, v5
-
-    cmpg-float v5, v5, v12
-
-    if-gez v5, :cond_1f
-
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
-
-    sub-float/2addr v3, v5
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
-
-    move-result v1
-
-    int-to-float v1, v1
-
-    div-float/2addr v1, v13
-
-    add-float/2addr v3, v1
-
-    goto :goto_12
-
-    :cond_1f
-    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
-
-    move-result v5
-
-    int-to-float v5, v5
-
-    div-float/2addr v5, v13
-
-    add-float/2addr v5, v3
-
-    iget v6, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
-
-    int-to-float v6, v6
-
-    cmpl-float v5, v5, v6
-
-    if-lez v5, :cond_20
-
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
-
-    add-float/2addr v3, v5
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
-
-    move-result v1
-
-    int-to-float v1, v1
-
-    div-float/2addr v1, v13
-
-    sub-float/2addr v3, v1
-
-    :cond_20
-    :goto_12
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u:I
-
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d(I)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
-
-    move-result v5
-
-    int-to-float v5, v5
-
-    add-float/2addr v5, v3
-
-    add-float/2addr v2, v4
-
-    iget-object v0, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->H:Landroid/text/TextPaint;
-
-    invoke-virtual {v9, v1, v5, v2, v0}, Landroid/graphics/Canvas;->drawText(Ljava/lang/String;FFLandroid/graphics/Paint;)V
-
-    goto :goto_16
-
-    :cond_21
-    :goto_13
-    iget-boolean v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
-
-    if-eqz v1, :cond_22
-
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d:F
-
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i:F
-
-    div-float/2addr v3, v13
-
-    :goto_14
-    sub-float/2addr v1, v3
-
-    invoke-static {v1}, Ljava/lang/Math;->round(F)I
-
-    move-result v1
-
-    goto :goto_15
-
-    :cond_22
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->b:I
-
-    int-to-float v1, v1
-
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i:F
-
-    goto :goto_14
-
-    :goto_15
-    iput v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingStart()I
-
-    move-result v3
-
-    add-int/2addr v3, v1
-
-    iput v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
-
-    add-float/2addr v2, v4
-
-    iget-object v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->C:Landroid/text/TextPaint;
-
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getTextSize()F
-
-    move-result v1
-
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h:F
-
-    sub-float/2addr v1, v3
-
-    div-float/2addr v1, v13
-
-    sub-float/2addr v2, v1
-
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->j:F
-
-    add-float/2addr v2, v1
-
-    invoke-static {v2}, Ljava/lang/Math;->round(F)I
-
-    move-result v1
-
-    iput v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->m:I
-
-    int-to-float v1, v1
-
-    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h:F
-
-    sub-float/2addr v1, v2
-
-    invoke-static {v1}, Ljava/lang/Math;->round(F)I
-
-    move-result v1
-
-    iput v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->l:I
-
-    iget v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
-
-    int-to-float v1, v1
-
-    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i:F
-
-    add-float/2addr v1, v2
-
-    invoke-static {v1}, Ljava/lang/Math;->round(F)I
-
-    move-result v1
-
-    iput v1, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n:I
-
-    invoke-direct/range {p0 .. p0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->getInfinitySelectedDrawable()Landroid/graphics/drawable/Drawable;
-
-    move-result-object v1
-
-    iget v2, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k:I
-
-    iget v3, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->l:I
-
-    iget v4, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n:I
-
-    iget v5, v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->m:I
-
-    invoke-virtual {v1, v2, v3, v4, v5}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
-    invoke-direct/range {p0 .. p0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->getInfinitySelectedDrawable()Landroid/graphics/drawable/Drawable;
+    invoke-direct {v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->getInfinitySelectedDrawable()Landroid/graphics/drawable/Drawable;
 
     move-result-object v0
 
-    invoke-virtual {v0, v9}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
-    :goto_16
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->restore()V
+    :goto_15
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
 
     return-void
 .end method
@@ -3298,7 +3290,7 @@
 
     if-nez v2, :cond_0
 
-    return v3
+    goto :goto_1
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
@@ -3323,7 +3315,7 @@
 
     move-result v2
 
-    iget-object v4, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->w0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$a;
+    iget-object v4, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$a;
 
     if-eqz v2, :cond_3
 
@@ -3338,35 +3330,35 @@
     goto :goto_0
 
     :cond_1
-    iget-boolean v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g0:Z
+    iget-boolean v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->f0:Z
 
     if-nez v2, :cond_5
 
     invoke-virtual {p0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->f()V
 
-    iput-boolean v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->f0:Z
 
     goto :goto_0
 
     :cond_2
     invoke-virtual {p0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->f()V
 
-    iput-boolean v3, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g0:Z
+    iput-boolean v3, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->f0:Z
 
-    iget-object v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p0:Lp5/a;
+    iget-object v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->o0:Lr5/a;
 
     if-eqz v2, :cond_5
 
-    invoke-interface {v2}, Lp5/a;->a()V
+    invoke-interface {v2}, Lr5/a;->d()V
 
     goto :goto_0
 
     :cond_3
-    iget-object v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p0:Lp5/a;
+    iget-object v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->o0:Lr5/a;
 
     if-eqz v2, :cond_4
 
-    invoke-interface {v2}, Lp5/a;->b()V
+    invoke-interface {v2}, Lr5/a;->f()V
 
     :cond_4
     new-array v2, v0, [Landroid/view/View;
@@ -3395,21 +3387,20 @@
 
     move-result-object v2
 
-    iput-object v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->f0:Lmiuix/animation/IStateStyle;
+    iput-object v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->e0:Lmiuix/animation/IStateStyle;
 
     :cond_5
     :goto_0
-    iget-boolean v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k0:Z
+    iget-boolean v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->j0:Z
 
     if-eqz v2, :cond_6
 
-    iget-boolean v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:Z
+    iget-boolean v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t0:Z
 
     if-nez v2, :cond_6
 
-    move v0, v3
-
-    goto/16 :goto_3
+    :goto_1
+    return v3
 
     :cond_6
     new-instance v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;
@@ -3436,11 +3427,11 @@
 
     move-result v5
 
-    iget-boolean v6, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
+    iget-boolean v6, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
 
     if-eqz v6, :cond_8
 
-    iget-boolean v6, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i0:Z
+    iget-boolean v6, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
 
     if-nez v6, :cond_8
 
@@ -3458,7 +3449,7 @@
 
     iput v1, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_7
     if-ne v6, v1, :cond_8
@@ -3466,26 +3457,26 @@
     iput v0, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
     :cond_8
-    :goto_1
+    :goto_2
     iget v6, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u:I
 
     if-eq v5, v6, :cond_9
 
     move v6, v0
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_9
     move v6, v3
 
-    :goto_2
+    :goto_3
     iput v5, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u:I
 
     iget v2, v2, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar$c;->a:I
 
     iput v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q:I
 
-    iget-object v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->f0:Lmiuix/animation/IStateStyle;
+    iget-object v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->e0:Lmiuix/animation/IStateStyle;
 
     if-eqz v2, :cond_f
 
@@ -3515,7 +3506,7 @@
 
     if-eqz v6, :cond_f
 
-    iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p0:Lp5/a;
+    iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->o0:Lr5/a;
 
     if-eqz v1, :cond_c
 
@@ -3526,11 +3517,11 @@
     if-eq v2, v5, :cond_b
 
     :cond_a
-    iget-boolean v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i0:Z
+    iget-boolean v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
 
     if-eqz v2, :cond_c
 
-    iget-boolean v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->j0:Z
+    iget-boolean v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i0:Z
 
     if-eqz v2, :cond_c
 
@@ -3539,7 +3530,7 @@
     if-ne v2, v5, :cond_c
 
     :cond_b
-    invoke-interface {v1}, Lp5/a;->c()V
+    invoke-interface {v1}, Lr5/a;->g()V
 
     :cond_c
     iget v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s:I
@@ -3549,7 +3540,7 @@
     move v3, v0
 
     :cond_d
-    iput-boolean v3, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->j0:Z
+    iput-boolean v3, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i0:Z
 
     iget v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->w:I
 
@@ -3562,14 +3553,13 @@
     div-int v5, v1, v2
 
     :cond_e
-    iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->o0:Lp5/c;
+    iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n0:Lr5/c;
 
     iget v2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t:I
 
-    invoke-interface {v1, p0, p1, v5, v2}, Lp5/c;->i8(Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;FII)V
+    invoke-interface {v1, p0, p1, v5, v2}, Lr5/c;->D8(Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;FII)V
 
     :cond_f
-    :goto_3
     return v0
 
     nop
@@ -3597,15 +3587,15 @@
 .method public setForceHideEdgeValue(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g0:Z
 
     return-void
 .end method
 
-.method public setMoveStateListener(Lp5/a;)V
+.method public setMoveStateListener(Lr5/a;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p0:Lp5/a;
+    iput-object p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->o0:Lr5/a;
 
     return-void
 .end method
@@ -3613,7 +3603,7 @@
 .method public setNeedDrawMax(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->l0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->k0:Z
 
     return-void
 .end method
@@ -3639,18 +3629,18 @@
     return-void
 .end method
 
-.method public setSeekBarConfig(Lp5/b;)V
+.method public setSeekBarConfig(Lr5/b;)V
     .locals 3
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->e0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
 
-    iget v1, p1, Lp5/b;->d:F
+    iget v1, p1, Lr5/b;->d:F
 
     iput v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p:F
 
-    iget-object v1, p1, Lp5/b;->a:[I
+    iget-object v1, p1, Lr5/b;->a:[I
 
     const/4 v2, 0x0
 
@@ -3668,53 +3658,53 @@
 
     iget-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->a:Landroid/content/Context;
 
-    invoke-static {v1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v1
 
-    iput-boolean v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
+    iput-boolean v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->c0:Z
 
-    iget v1, p1, Lp5/b;->b:I
+    iget v1, p1, Lr5/b;->b:I
 
     iput v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u:I
 
-    iget v1, p1, Lp5/b;->c:I
+    iget v1, p1, Lr5/b;->c:I
 
     invoke-virtual {p0, v1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setPinValue(I)V
 
-    iget v1, p1, Lp5/b;->e:I
+    iget v1, p1, Lr5/b;->e:I
 
     iput v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t:I
 
-    iget-object v1, p1, Lp5/b;->f:Lp5/d;
+    iget-object v1, p1, Lr5/b;->f:Lr5/d;
 
-    iput-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->q0:Lp5/d;
+    iput-object v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->p0:Lr5/d;
 
-    iget-boolean v1, p1, Lp5/b;->g:Z
+    iget-boolean v1, p1, Lr5/b;->g:Z
 
-    iput-boolean v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i0:Z
+    iput-boolean v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->h0:Z
 
-    iput-boolean v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->j0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->i0:Z
 
-    iget v0, p1, Lp5/b;->h:I
+    iget v0, p1, Lr5/b;->h:I
 
-    iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
-    iget v0, p1, Lp5/b;->j:I
+    iget v0, p1, Lr5/b;->j:I
 
-    iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t0:I
+    iput v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s0:I
 
     invoke-virtual {p0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->e()V
 
     iget-object v0, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->A:Landroid/graphics/Paint;
 
-    iget v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->t0:I
+    iget v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->s0:I
 
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    iget-object v0, p1, Lp5/b;->i:Landroid/graphics/Typeface;
+    iget-object v0, p1, Lr5/b;->i:Landroid/graphics/Typeface;
 
     if-nez v0, :cond_0
 
@@ -3730,27 +3720,27 @@
     invoke-virtual {v1, v0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
 
     :goto_0
-    iget-boolean v0, p1, Lp5/b;->l:Z
+    iget-boolean v0, p1, Lr5/b;->l:Z
 
     invoke-virtual {p0, v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setForceHideEdgeValue(Z)V
 
-    iget-object v0, p1, Lp5/b;->m:LF7/a;
+    iget-object v0, p1, Lr5/b;->m:LH2/a;
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setMoveStateListener(Lp5/a;)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setMoveStateListener(Lr5/a;)V
 
-    iget-object p1, p1, Lp5/b;->n:Lp5/c;
+    iget-object p1, p1, Lr5/b;->n:Lr5/c;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setSeekBarValueListener(Lp5/c;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setSeekBarValueListener(Lr5/c;)V
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     return-void
 .end method
 
-.method public setSeekBarValueListener(Lp5/c;)V
+.method public setSeekBarValueListener(Lr5/c;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->o0:Lp5/c;
+    iput-object p1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->n0:Lr5/c;
 
     return-void
 .end method

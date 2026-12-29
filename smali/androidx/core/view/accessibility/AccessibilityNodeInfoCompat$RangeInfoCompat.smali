@@ -47,7 +47,7 @@
 
     iput-object p1, p0, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$RangeInfoCompat;->mInfo:Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     .line 6
     :cond_0
@@ -57,7 +57,6 @@
 
     iput-object p1, p0, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$RangeInfoCompat;->mInfo:Ljava/lang/Object;
 
-    :goto_0
     return-void
 .end method
 

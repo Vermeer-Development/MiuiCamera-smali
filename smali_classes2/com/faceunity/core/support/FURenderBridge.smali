@@ -20,10 +20,10 @@
         "<init>",
         "()V",
         "Lkotlin/Function0;",
-        "Lkf/A;",
+        "Lnf/x;",
         "unit",
         "doGLThreadAction$lib_core_release",
-        "(Lzf/a;)V",
+        "(LCf/a;)V",
         "doGLThreadAction",
         "",
         "threadId",
@@ -70,7 +70,7 @@
         "resetFrameCache",
         "Lcom/faceunity/core/controller/BaseSingleController;",
         "mActionRecognitionController$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMActionRecognitionController$lib_core_release",
         "()Lcom/faceunity/core/controller/BaseSingleController;",
         "mActionRecognitionController",
@@ -187,17 +187,17 @@
 
 
 # instance fields
-.field private final mActionRecognitionController$delegate:Lkf/f;
+.field private final mActionRecognitionController$delegate:Lnf/e;
 
-.field private final mAnimationFilterController$delegate:Lkf/f;
+.field private final mAnimationFilterController$delegate:Lnf/e;
 
-.field private final mAntialiasingController$delegate:Lkf/f;
+.field private final mAntialiasingController$delegate:Lnf/e;
 
-.field private final mAvatarController$delegate:Lkf/f;
+.field private final mAvatarController$delegate:Lnf/e;
 
-.field private final mBgSegGreenController$delegate:Lkf/f;
+.field private final mBgSegGreenController$delegate:Lnf/e;
 
-.field private final mBodyBeautyController$delegate:Lkf/f;
+.field private final mBodyBeautyController$delegate:Lnf/e;
 
 .field private mCameraFacing:Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;
 
@@ -205,11 +205,11 @@
 
 .field private mExternalInputType:Lcom/faceunity/core/enumeration/FUExternalInputEnum;
 
-.field private final mFUBundleManager$delegate:Lkf/f;
+.field private final mFUBundleManager$delegate:Lnf/e;
 
-.field private final mFURenderKit$delegate:Lkf/f;
+.field private final mFURenderKit$delegate:Lnf/e;
 
-.field private final mFaceBeautyController$delegate:Lkf/f;
+.field private final mFaceBeautyController$delegate:Lnf/e;
 
 .field private mFrameId:I
 
@@ -217,8 +217,8 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;"
         }
     .end annotation
@@ -226,7 +226,7 @@
 
 .field private mGLThreadId:J
 
-.field private final mHairBeautyController$delegate:Lkf/f;
+.field private final mHairBeautyController$delegate:Lnf/e;
 
 .field private mInputBufferMatrix:Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;
 
@@ -236,17 +236,17 @@
 
 .field private mLastFrameTextureFlag:Z
 
-.field private final mLightMakeupController$delegate:Lkf/f;
+.field private final mLightMakeupController$delegate:Lnf/e;
 
-.field private final mMakeupController$delegate:Lkf/f;
+.field private final mMakeupController$delegate:Lnf/e;
 
-.field private final mMusicFilterController$delegate:Lkf/f;
+.field private final mMusicFilterController$delegate:Lnf/e;
 
 .field private mOutputMatrix:Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;
 
-.field private final mPosterController$delegate:Lkf/f;
+.field private final mPosterController$delegate:Lnf/e;
 
-.field private final mPropContainerController$delegate:Lkf/f;
+.field private final mPropContainerController$delegate:Lnf/e;
 
 .field private final mRenderLock:Ljava/util/concurrent/locks/ReentrantLock;
 
@@ -277,119 +277,119 @@
     .line 2
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mActionRecognitionController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mActionRecognitionController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mActionRecognitionController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mActionRecognitionController$delegate:Lnf/e;
 
     .line 3
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mFaceBeautyController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mFaceBeautyController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFaceBeautyController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFaceBeautyController$delegate:Lnf/e;
 
     .line 4
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mMakeupController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mMakeupController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mMakeupController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mMakeupController$delegate:Lnf/e;
 
     .line 5
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mAnimationFilterController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mAnimationFilterController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mAnimationFilterController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mAnimationFilterController$delegate:Lnf/e;
 
     .line 6
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mAntialiasingController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mAntialiasingController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mAntialiasingController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mAntialiasingController$delegate:Lnf/e;
 
     .line 7
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mBgSegGreenController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mBgSegGreenController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mBgSegGreenController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mBgSegGreenController$delegate:Lnf/e;
 
     .line 8
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mBodyBeautyController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mBodyBeautyController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mBodyBeautyController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mBodyBeautyController$delegate:Lnf/e;
 
     .line 9
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mHairBeautyController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mHairBeautyController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mHairBeautyController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mHairBeautyController$delegate:Lnf/e;
 
     .line 10
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mLightMakeupController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mLightMakeupController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mLightMakeupController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mLightMakeupController$delegate:Lnf/e;
 
     .line 11
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mMusicFilterController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mMusicFilterController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mMusicFilterController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mMusicFilterController$delegate:Lnf/e;
 
     .line 12
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mPropContainerController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mPropContainerController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mPropContainerController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mPropContainerController$delegate:Lnf/e;
 
     .line 13
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mPosterController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mPosterController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mPosterController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mPosterController$delegate:Lnf/e;
 
     .line 14
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mAvatarController$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mAvatarController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mAvatarController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mAvatarController$delegate:Lnf/e;
 
     .line 15
     new-instance v0, Ljava/util/concurrent/locks/ReentrantLock;
@@ -403,20 +403,20 @@
     .line 16
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mFUBundleManager$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mFUBundleManager$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFUBundleManager$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFUBundleManager$delegate:Lnf/e;
 
     .line 17
     sget-object v0, Lcom/faceunity/core/support/FURenderBridge$mFURenderKit$2;->INSTANCE:Lcom/faceunity/core/support/FURenderBridge$mFURenderKit$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFURenderKit$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFURenderKit$delegate:Lnf/e;
 
     const/4 v0, -0x1
 
@@ -569,9 +569,9 @@
 
     rem-int/lit16 v0, v0, 0x168
 
-    div-int/lit8 v3, v0, 0x5a
+    div-int/2addr v0, v2
 
-    goto :goto_1
+    return v0
 
     :cond_1
     iget v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mInputOrientation:I
@@ -584,9 +584,9 @@
 
     rem-int/lit16 v0, v0, 0x168
 
-    div-int/lit8 v3, v0, 0x5a
+    div-int/2addr v0, v2
 
-    goto :goto_1
+    return v0
 
     :cond_2
     iget p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mInputOrientation:I
@@ -599,30 +599,27 @@
 
     if-eq p0, v1, :cond_3
 
-    goto :goto_1
+    return v3
 
     :cond_3
-    move v3, v4
-
-    goto :goto_1
+    return v4
 
     :cond_4
-    move v3, v5
-
-    goto :goto_1
+    return v5
 
     :cond_5
-    const/4 v3, 0x3
+    const/4 p0, 0x3
+
+    return p0
 
     :cond_6
-    :goto_1
     return v3
 .end method
 
 .method private final drawFrameBeautify(Lcom/faceunity/core/entity/FURenderInputData;Z)Lcom/faceunity/core/entity/FURenderOutputData;
-    .locals 8
+    .locals 7
 
-    sget-object v7, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object v0, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     invoke-virtual {p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
@@ -634,9 +631,9 @@
 
     iget v3, p0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
 
-    add-int/lit8 v0, v3, 0x1
+    add-int/lit8 v4, v3, 0x1
 
-    iput v0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
+    iput v4, p0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
 
     invoke-direct {p0}, Lcom/faceunity/core/support/FURenderBridge;->getMFUBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
 
@@ -670,15 +667,13 @@
 
     move-result v6
 
-    move-object v0, v7
-
     invoke-virtual/range {v0 .. v6}, Lcom/faceunity/core/support/FUSDKController;->fuRenderBeautifyOnly(III[III)I
 
     move-result p0
 
     if-gtz p0, :cond_0
 
-    invoke-virtual {v7}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
 
     :cond_0
     if-eqz p2, :cond_1
@@ -725,7 +720,7 @@
 .end method
 
 .method private final drawFrameDualInput(Lcom/faceunity/core/entity/FURenderInputData;ZZ)Lcom/faceunity/core/entity/FURenderOutputData;
-    .locals 19
+    .locals 16
 
     move-object/from16 v0, p0
 
@@ -763,68 +758,77 @@
 
     move-result v3
 
-    goto :goto_2
+    :goto_2
+    move v14, v3
+
+    goto :goto_3
 
     :cond_2
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
 
     move-result v3
 
-    :goto_2
+    goto :goto_2
+
+    :goto_3
     if-eqz p2, :cond_3
 
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
 
-    move-result v4
+    move-result v3
 
-    :goto_3
-    move/from16 v16, v4
+    :goto_4
+    move v13, v3
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_3
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
-    move-result v4
+    move-result v3
 
-    goto :goto_3
+    goto :goto_4
 
-    :goto_4
+    :goto_5
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getRenderConfig()Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-virtual {v4}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->isNeedBufferReturn()Z
+    invoke-virtual {v3}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->isNeedBufferReturn()Z
 
-    move-result v4
+    move-result v3
 
-    const/4 v15, 0x0
+    const/4 v4, 0x0
 
-    if-eqz v4, :cond_4
+    if-eqz v3, :cond_4
 
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getImageBuffer()Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v3}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v4}, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;->getBuffer()[B
+    invoke-virtual {v3}, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;->getBuffer()[B
 
-    move-result-object v4
+    move-result-object v3
 
-    array-length v4, v4
+    array-length v3, v3
 
-    new-array v4, v4, [B
+    new-array v3, v3, [B
 
-    move-object/from16 v17, v4
+    move-object v15, v3
 
-    goto :goto_5
+    move-object v3, v4
+
+    goto :goto_6
 
     :cond_4
-    move-object/from16 v17, v15
+    move-object v3, v4
 
-    :goto_5
-    sget-object v18, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    move-object v15, v3
+
+    :goto_6
+    sget-object v4, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
@@ -836,11 +840,11 @@
 
     iget v7, v0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
 
-    add-int/lit8 v4, v7, 0x1
+    add-int/lit8 v8, v7, 0x1
 
-    iput v4, v0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
+    iput v8, v0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
 
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/support/FURenderBridge;->getMFUBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
+    invoke-direct {v0}, Lcom/faceunity/core/support/FURenderBridge;->getMFUBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
 
     move-result-object v0
 
@@ -896,44 +900,40 @@
 
     move-result v12
 
-    move-object/from16 v4, v18
-
-    move/from16 v13, v16
-
-    move v14, v3
-
-    move-object v0, v15
-
-    move-object/from16 v15, v17
-
     invoke-virtual/range {v4 .. v15}, Lcom/faceunity/core/support/FUSDKController;->fuRenderDualInput(III[III[BIII[B)I
 
-    move-result v4
+    move-result v0
 
-    if-gtz v4, :cond_5
+    if-gtz v0, :cond_5
 
-    invoke-virtual/range {v18 .. v18}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
 
     :cond_5
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getRenderConfig()Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-virtual {v5}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->isNeedBufferReturn()Z
+    invoke-virtual {v4}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->isNeedBufferReturn()Z
 
-    move-result v5
+    move-result v4
 
-    if-eqz v5, :cond_6
+    if-eqz v4, :cond_6
 
-    new-instance v0, Lcom/faceunity/core/entity/FURenderOutputData;
+    new-instance v3, Lcom/faceunity/core/entity/FURenderOutputData;
 
-    new-instance v15, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;
+    new-instance v4, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;
 
-    invoke-direct {v15, v4, v2, v1}, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;-><init>(III)V
+    invoke-direct {v4, v0, v2, v1}, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;-><init>(III)V
 
-    new-instance v1, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;
+    move-object v0, v4
+
+    new-instance v4, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;
+
+    move v5, v13
 
     const/16 v13, 0xf8
+
+    move v6, v14
 
     const/4 v14, 0x0
 
@@ -947,39 +947,30 @@
 
     const/4 v12, 0x0
 
-    move-object v4, v1
-
-    move/from16 v5, v16
-
-    move v6, v3
-
-    move-object/from16 v7, v17
+    move-object v7, v15
 
     invoke-direct/range {v4 .. v14}, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;-><init>(II[B[B[BIIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-direct {v0, v15, v1}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;)V
+    invoke-direct {v3, v0, v4}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;)V
 
-    goto :goto_6
+    return-object v3
 
     :cond_6
-    new-instance v3, Lcom/faceunity/core/entity/FURenderOutputData;
+    new-instance v4, Lcom/faceunity/core/entity/FURenderOutputData;
 
     new-instance v5, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;
 
-    invoke-direct {v5, v4, v2, v1}, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;-><init>(III)V
+    invoke-direct {v5, v0, v2, v1}, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;-><init>(III)V
 
-    const/4 v1, 0x2
+    const/4 v0, 0x2
 
-    invoke-direct {v3, v5, v0, v1, v0}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct {v4, v5, v3, v0, v3}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    move-object v0, v3
-
-    :goto_6
-    return-object v0
+    return-object v4
 .end method
 
 .method private final drawFrameForPoster(Lcom/faceunity/core/entity/FURenderInputData;Z)Lcom/faceunity/core/entity/FURenderOutputData;
-    .locals 11
+    .locals 10
 
     if-eqz p2, :cond_0
 
@@ -1009,7 +1000,7 @@
     move-result p2
 
     :goto_1
-    sget-object v10, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object v1, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     invoke-virtual {p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
@@ -1021,9 +1012,9 @@
 
     iget v4, p0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
 
-    add-int/lit8 v1, v4, 0x1
+    add-int/lit8 v5, v4, 0x1
 
-    iput v1, p0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
+    iput v5, p0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
 
     invoke-direct {p0}, Lcom/faceunity/core/support/FURenderBridge;->getMFUBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
 
@@ -1081,15 +1072,13 @@
 
     move-result v9
 
-    move-object v1, v10
-
     invoke-virtual/range {v1 .. v9}, Lcom/faceunity/core/support/FUSDKController;->fuRenderDualInput(III[III[BI)I
 
     move-result p0
 
     if-gtz p0, :cond_2
 
-    invoke-virtual {v10}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
 
     :cond_2
     new-instance p1, Lcom/faceunity/core/entity/FURenderOutputData;
@@ -1108,7 +1097,7 @@
 .end method
 
 .method private final drawFrameImg(Lcom/faceunity/core/entity/FURenderInputData;ZZ)Lcom/faceunity/core/entity/FURenderOutputData;
-    .locals 18
+    .locals 16
 
     move-object/from16 v0, p0
 
@@ -1146,68 +1135,73 @@
 
     move-result v3
 
-    goto :goto_2
+    :goto_2
+    move v13, v3
+
+    goto :goto_3
 
     :cond_2
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
 
     move-result v3
 
-    :goto_2
+    goto :goto_2
+
+    :goto_3
     if-eqz p2, :cond_3
 
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
 
-    move-result v4
+    move-result v3
 
-    :goto_3
-    move v15, v4
+    :goto_4
+    move v12, v3
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_3
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
-    move-result v4
+    move-result v3
 
-    goto :goto_3
+    goto :goto_4
 
-    :goto_4
+    :goto_5
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getRenderConfig()Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-virtual {v4}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->isNeedBufferReturn()Z
+    invoke-virtual {v3}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->isNeedBufferReturn()Z
 
-    move-result v4
+    move-result v3
 
-    const/4 v14, 0x0
+    const/4 v15, 0x0
 
-    if-eqz v4, :cond_4
+    if-eqz v3, :cond_4
 
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getImageBuffer()Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v3}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v4}, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;->getBuffer()[B
+    invoke-virtual {v3}, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;->getBuffer()[B
 
-    move-result-object v4
+    move-result-object v3
 
-    array-length v4, v4
+    array-length v3, v3
 
-    new-array v4, v4, [B
+    new-array v3, v3, [B
 
-    move-object/from16 v16, v4
+    move-object v14, v3
 
-    goto :goto_5
+    goto :goto_6
 
     :cond_4
-    move-object/from16 v16, v14
+    move-object v14, v15
 
-    :goto_5
-    sget-object v17, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    :goto_6
+    sget-object v4, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
@@ -1219,11 +1213,11 @@
 
     iget v7, v0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
 
-    add-int/lit8 v4, v7, 0x1
+    add-int/lit8 v3, v7, 0x1
 
-    iput v4, v0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
+    iput v3, v0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
 
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/support/FURenderBridge;->getMFUBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
+    invoke-direct {v0}, Lcom/faceunity/core/support/FURenderBridge;->getMFUBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
 
     move-result-object v0
 
@@ -1257,46 +1251,40 @@
 
     const/4 v9, 0x0
 
-    move-object/from16 v4, v17
-
-    move v12, v15
-
-    move v13, v3
-
-    move-object v0, v14
-
-    move-object/from16 v14, v16
-
     invoke-virtual/range {v4 .. v14}, Lcom/faceunity/core/support/FUSDKController;->fuRenderImg(III[II[BIII[B)I
 
-    move-result v4
+    move-result v0
 
-    if-gtz v4, :cond_5
+    if-gtz v0, :cond_5
 
-    invoke-virtual/range {v17 .. v17}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
 
     :cond_5
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getRenderConfig()Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
 
-    move-result-object v5
+    move-result-object v3
 
-    invoke-virtual {v5}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->isNeedBufferReturn()Z
+    invoke-virtual {v3}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->isNeedBufferReturn()Z
 
-    move-result v5
+    move-result v3
 
-    if-eqz v5, :cond_6
+    if-eqz v3, :cond_6
 
-    new-instance v0, Lcom/faceunity/core/entity/FURenderOutputData;
+    new-instance v3, Lcom/faceunity/core/entity/FURenderOutputData;
 
-    new-instance v14, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;
+    new-instance v15, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;
 
-    invoke-direct {v14, v4, v2, v1}, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;-><init>(III)V
+    invoke-direct {v15, v0, v2, v1}, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;-><init>(III)V
 
-    new-instance v1, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;
+    new-instance v4, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;
+
+    move v6, v13
 
     const/16 v13, 0xf8
 
-    const/4 v2, 0x0
+    move-object v7, v14
+
+    const/4 v14, 0x0
 
     const/4 v8, 0x0
 
@@ -1306,45 +1294,32 @@
 
     const/4 v11, 0x0
 
+    move v5, v12
+
     const/4 v12, 0x0
-
-    move-object v4, v1
-
-    move v5, v15
-
-    move v6, v3
-
-    move-object/from16 v7, v16
-
-    move-object v3, v14
-
-    move-object v14, v2
 
     invoke-direct/range {v4 .. v14}, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;-><init>(II[B[B[BIIIILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-direct {v0, v3, v1}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;)V
+    invoke-direct {v3, v15, v4}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;)V
 
-    goto :goto_6
+    return-object v3
 
     :cond_6
     new-instance v3, Lcom/faceunity/core/entity/FURenderOutputData;
 
-    new-instance v5, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;
+    new-instance v4, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;
 
-    invoke-direct {v5, v4, v2, v1}, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;-><init>(III)V
+    invoke-direct {v4, v0, v2, v1}, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;-><init>(III)V
 
-    const/4 v1, 0x2
+    const/4 v0, 0x2
 
-    invoke-direct {v3, v5, v0, v1, v0}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct {v3, v4, v15, v0, v15}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    move-object v0, v3
-
-    :goto_6
-    return-object v0
+    return-object v3
 .end method
 
 .method private final drawFrameTexture(Lcom/faceunity/core/entity/FURenderInputData;Z)Lcom/faceunity/core/entity/FURenderOutputData;
-    .locals 9
+    .locals 8
 
     if-eqz p2, :cond_0
 
@@ -1374,7 +1349,7 @@
     move-result p2
 
     :goto_1
-    sget-object v8, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    sget-object v1, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
     invoke-virtual {p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
@@ -1386,9 +1361,9 @@
 
     iget v4, p0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
 
-    add-int/lit8 v1, v4, 0x1
+    add-int/lit8 v5, v4, 0x1
 
-    iput v1, p0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
+    iput v5, p0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
 
     invoke-direct {p0}, Lcom/faceunity/core/support/FURenderBridge;->getMFUBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
 
@@ -1422,15 +1397,13 @@
 
     move-result v7
 
-    move-object v1, v8
-
     invoke-virtual/range {v1 .. v7}, Lcom/faceunity/core/support/FUSDKController;->fuRenderTexture(III[III)I
 
     move-result p0
 
     if-gtz p0, :cond_2
 
-    invoke-virtual {v8}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
 
     :cond_2
     new-instance p1, Lcom/faceunity/core/entity/FURenderOutputData;
@@ -1449,7 +1422,7 @@
 .end method
 
 .method private final drawFrameYUV(Lcom/faceunity/core/entity/FURenderInputData;ZZ)Lcom/faceunity/core/entity/FURenderOutputData;
-    .locals 23
+    .locals 24
 
     move-object/from16 v0, p0
 
@@ -1457,175 +1430,174 @@
 
     move-result-object v1
 
+    const/4 v2, 0x0
+
     if-eqz v1, :cond_0
 
     invoke-virtual {v1}, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;->getBuffer()[B
 
     move-result-object v1
 
+    move-object v9, v1
+
     goto :goto_0
 
     :cond_0
-    const/4 v1, 0x0
+    move-object v9, v2
 
     :goto_0
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getImageBuffer()Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;
 
-    move-result-object v3
+    move-result-object v1
 
-    if-eqz v3, :cond_1
+    if-eqz v1, :cond_1
 
-    invoke-virtual {v3}, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;->getBuffer1()[B
+    invoke-virtual {v1}, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;->getBuffer1()[B
 
-    move-result-object v3
+    move-result-object v1
 
-    move-object/from16 v16, v3
+    move-object v10, v1
 
     goto :goto_1
 
     :cond_1
-    const/16 v16, 0x0
+    move-object v10, v2
 
     :goto_1
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getImageBuffer()Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;
 
-    move-result-object v3
+    move-result-object v1
 
-    if-eqz v3, :cond_2
+    if-eqz v1, :cond_2
 
-    invoke-virtual {v3}, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;->getBuffer2()[B
+    invoke-virtual {v1}, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;->getBuffer2()[B
 
-    move-result-object v3
+    move-result-object v1
 
-    move-object/from16 v17, v3
+    move-object v11, v1
 
     goto :goto_2
 
     :cond_2
-    const/16 v17, 0x0
+    move-object v11, v2
 
     :goto_2
-    const/4 v3, 0x1
+    const/4 v1, 0x1
 
-    if-eqz v1, :cond_3
+    if-eqz v9, :cond_a
 
-    if-eqz v16, :cond_3
+    if-eqz v10, :cond_a
 
-    if-nez v17, :cond_4
+    if-nez v11, :cond_3
+
+    goto/16 :goto_9
 
     :cond_3
-    move-object/from16 v22, v1
-
-    goto/16 :goto_c
-
-    :cond_4
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
-
-    move-result v4
-
-    shr-int/lit8 v14, v4, 0x1
-
-    if-eqz p3, :cond_5
-
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
     move-result v3
 
+    shr-int/lit8 v13, v3, 0x1
+
+    if-eqz p3, :cond_4
+
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
+
+    move-result v1
+
+    goto :goto_3
+
+    :cond_4
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
+
+    move-result v1
+
     :goto_3
-    move v15, v3
+    if-eqz p3, :cond_5
+
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
+
+    move-result v3
 
     goto :goto_4
 
     :cond_5
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
     move-result v3
-
-    goto :goto_3
 
     :goto_4
-    if-eqz p3, :cond_6
+    if-eqz p2, :cond_6
 
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
-    move-result v3
+    move-result v4
 
     :goto_5
-    move v13, v3
+    move/from16 v16, v4
 
     goto :goto_6
 
     :cond_6
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
 
-    move-result v3
+    move-result v4
 
     goto :goto_5
 
     :goto_6
     if-eqz p2, :cond_7
 
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
 
-    move-result v3
+    move-result v4
 
     :goto_7
-    move/from16 v18, v3
+    move/from16 v17, v4
 
     goto :goto_8
 
     :cond_7
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
+    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
-    move-result v3
+    move-result v4
 
     goto :goto_7
 
     :goto_8
-    if-eqz p2, :cond_8
+    shr-int/lit8 v21, v17, 0x1
 
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
+    move v4, v3
 
-    move-result v3
+    sget-object v3, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
 
-    :goto_9
-    move/from16 v19, v3
-
-    goto :goto_a
-
-    :cond_8
-    invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
-
-    move-result v3
-
-    goto :goto_9
-
-    :goto_a
-    shr-int/lit8 v20, v19, 0x1
-
-    sget-object v21, Lcom/faceunity/core/support/FUSDKController;->INSTANCE:Lcom/faceunity/core/support/FUSDKController;
+    move v5, v4
 
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
     move-result v4
 
+    move v6, v5
+
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getHeight()I
 
     move-result v5
 
+    move v7, v6
+
     iget v6, v0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
 
-    add-int/lit8 v3, v6, 0x1
+    add-int/lit8 v8, v6, 0x1
 
-    iput v3, v0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
+    iput v8, v0, Lcom/faceunity/core/support/FURenderBridge;->mFrameId:I
 
-    invoke-direct/range {p0 .. p0}, Lcom/faceunity/core/support/FURenderBridge;->getMFUBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
+    invoke-direct {v0}, Lcom/faceunity/core/support/FURenderBridge;->getMFUBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
 
     move-result-object v0
 
     invoke-virtual {v0}, Lcom/faceunity/core/bundle/FUBundleManager;->getRenderBindBundles$lib_core_release()[I
 
-    move-result-object v7
+    move-result-object v0
 
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getWidth()I
 
@@ -1633,41 +1605,31 @@
 
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getRenderConfig()Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
 
-    move-result-object v0
+    move-result-object v8
 
-    invoke-virtual {v0}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->isNeedBufferReturn()Z
+    invoke-virtual {v8}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->isNeedBufferReturn()Z
 
-    move-result v0
+    move-result v15
 
     const/4 v8, 0x0
 
-    move-object/from16 v3, v21
+    move v14, v13
 
-    move-object v9, v1
+    move/from16 v23, v7
 
-    move-object/from16 v10, v16
+    move-object v7, v0
 
-    move-object/from16 v11, v17
-
-    move v2, v13
-
-    move v13, v14
-
-    move-object/from16 v22, v1
-
-    move v1, v15
-
-    move v15, v0
+    move/from16 v0, v23
 
     invoke-virtual/range {v3 .. v15}, Lcom/faceunity/core/support/FUSDKController;->fuRenderYUV(III[II[B[B[BIIIZ)I
 
-    move-result v0
+    move-result v4
 
-    if-gtz v0, :cond_9
+    if-gtz v4, :cond_8
 
-    invoke-virtual/range {v21 .. v21}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
+    invoke-virtual {v3}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
 
-    :cond_9
+    :cond_8
     invoke-virtual/range {p1 .. p1}, Lcom/faceunity/core/entity/FURenderInputData;->getRenderConfig()Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
 
     move-result-object v3
@@ -1676,112 +1638,104 @@
 
     move-result v3
 
-    if-eqz v3, :cond_a
+    if-eqz v3, :cond_9
 
+    new-instance v2, Lcom/faceunity/core/entity/FURenderOutputData;
+
+    new-instance v3, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;
+
+    invoke-direct {v3, v4, v0, v1}, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;-><init>(III)V
+
+    new-instance v14, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;
+
+    move/from16 v15, v17
+
+    invoke-static {v9}, Lcom/faceunity/toolbox/utils/FUDecimalUtils;->copyArray([B)[B
+
+    move-result-object v17
+
+    invoke-static {v10}, Lcom/faceunity/toolbox/utils/FUDecimalUtils;->copyArray([B)[B
+
+    move-result-object v18
+
+    invoke-static {v11}, Lcom/faceunity/toolbox/utils/FUDecimalUtils;->copyArray([B)[B
+
+    move-result-object v19
+
+    move/from16 v20, v15
+
+    move/from16 v22, v21
+
+    invoke-direct/range {v14 .. v22}, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;-><init>(II[B[B[BIII)V
+
+    invoke-direct {v2, v3, v14}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;)V
+
+    return-object v2
+
+    :cond_9
     new-instance v3, Lcom/faceunity/core/entity/FURenderOutputData;
 
-    new-instance v13, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;
+    new-instance v5, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;
 
-    invoke-direct {v13, v0, v2, v1}, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;-><init>(III)V
-
-    new-instance v0, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;
-
-    invoke-static/range {v22 .. v22}, Lcom/faceunity/toolbox/utils/FUDecimalUtils;->copyArray([B)[B
-
-    move-result-object v7
-
-    invoke-static/range {v16 .. v16}, Lcom/faceunity/toolbox/utils/FUDecimalUtils;->copyArray([B)[B
-
-    move-result-object v8
-
-    invoke-static/range {v17 .. v17}, Lcom/faceunity/toolbox/utils/FUDecimalUtils;->copyArray([B)[B
-
-    move-result-object v9
-
-    move-object v4, v0
-
-    move/from16 v5, v19
-
-    move/from16 v6, v18
-
-    move/from16 v10, v19
-
-    move/from16 v11, v20
-
-    move/from16 v12, v20
-
-    invoke-direct/range {v4 .. v12}, Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;-><init>(II[B[B[BIII)V
-
-    invoke-direct {v3, v13, v0}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;)V
-
-    goto :goto_b
-
-    :cond_a
-    new-instance v3, Lcom/faceunity/core/entity/FURenderOutputData;
-
-    new-instance v4, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;
-
-    invoke-direct {v4, v0, v2, v1}, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;-><init>(III)V
+    invoke-direct {v5, v4, v0, v1}, Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;-><init>(III)V
 
     const/4 v0, 0x2
 
-    const/4 v1, 0x0
+    invoke-direct {v3, v5, v2, v0, v2}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-direct {v3, v4, v1, v0, v1}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-
-    :goto_b
     return-object v3
 
-    :goto_c
+    :cond_a
+    :goto_9
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "drawFrameYUV data is illegal  y_buffer:"
+    const-string v3, "drawFrameYUV data is illegal  y_buffer:"
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const/4 v1, 0x0
+    const/4 v3, 0x0
 
-    if-nez v22, :cond_b
+    if-nez v9, :cond_b
 
-    move v2, v3
+    move v4, v1
 
-    goto :goto_d
+    goto :goto_a
 
     :cond_b
-    move v2, v1
+    move v4, v3
 
-    :goto_d
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    :goto_a
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
-    const-string v2, "  u_buffer:"
+    const-string v4, "  u_buffer:"
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    if-nez v16, :cond_c
+    if-nez v10, :cond_c
 
-    move v2, v3
+    move v4, v1
 
-    goto :goto_e
+    goto :goto_b
 
     :cond_c
-    move v2, v1
+    move v4, v3
 
-    :goto_e
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    :goto_b
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
-    const-string v2, " v_buffer:"
+    const-string v4, " v_buffer:"
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    if-nez v17, :cond_d
+    if-nez v11, :cond_d
 
-    goto :goto_f
+    goto :goto_c
 
     :cond_d
-    move v3, v1
+    move v1, v3
 
-    :goto_f
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    :goto_c
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
     const/16 v1, 0x20
 
@@ -1798,8 +1752,6 @@
     new-instance v0, Lcom/faceunity/core/entity/FURenderOutputData;
 
     const/4 v1, 0x3
-
-    const/4 v2, 0x0
 
     invoke-direct {v0, v2, v2, v1, v2}, Lcom/faceunity/core/entity/FURenderOutputData;-><init>(Lcom/faceunity/core/entity/FURenderOutputData$FUTexture;Lcom/faceunity/core/entity/FURenderOutputData$FUImageBuffer;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
@@ -1821,9 +1773,9 @@
 .method private final getMFUBundleManager()Lcom/faceunity/core/bundle/FUBundleManager;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFUBundleManager$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFUBundleManager$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1835,9 +1787,9 @@
 .method private final getMFURenderKit()Lcom/faceunity/core/faceunity/FURenderKit;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFURenderKit$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFURenderKit$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1873,9 +1825,9 @@
 
     move-result-object v0
 
-    check-cast v0, Lzf/a;
+    check-cast v0, LCf/a;
 
-    invoke-interface {v0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v0}, LCf/a;->invoke()Ljava/lang/Object;
 
     goto :goto_0
 
@@ -2484,13 +2436,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2504,13 +2455,13 @@
     return-void
 .end method
 
-.method public final doGLThreadAction$lib_core_release(Lzf/a;)V
+.method public final doGLThreadAction$lib_core_release(LCf/a;)V
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -2537,25 +2488,24 @@
 
     if-nez v0, :cond_0
 
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mGLEventQueue:Ljava/util/List;
 
     invoke-interface {p0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    :goto_0
     return-void
 .end method
 
 .method public final getMActionRecognitionController$lib_core_release()Lcom/faceunity/core/controller/BaseSingleController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mActionRecognitionController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mActionRecognitionController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2567,9 +2517,9 @@
 .method public final getMAnimationFilterController$lib_core_release()Lcom/faceunity/core/controller/BaseSingleController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mAnimationFilterController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mAnimationFilterController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2581,9 +2531,9 @@
 .method public final getMAntialiasingController$lib_core_release()Lcom/faceunity/core/controller/BaseSingleController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mAntialiasingController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mAntialiasingController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2595,9 +2545,9 @@
 .method public final getMAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mAvatarController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mAvatarController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2609,9 +2559,9 @@
 .method public final getMBgSegGreenController$lib_core_release()Lcom/faceunity/core/controller/bgSegGreen/BgSegGreenController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mBgSegGreenController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mBgSegGreenController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2623,9 +2573,9 @@
 .method public final getMBodyBeautyController$lib_core_release()Lcom/faceunity/core/controller/BaseSingleController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mBodyBeautyController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mBodyBeautyController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2653,9 +2603,9 @@
 .method public final getMFaceBeautyController$lib_core_release()Lcom/faceunity/core/controller/BaseSingleController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFaceBeautyController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mFaceBeautyController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2667,9 +2617,9 @@
 .method public final getMHairBeautyController$lib_core_release()Lcom/faceunity/core/controller/BaseSingleController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mHairBeautyController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mHairBeautyController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2681,9 +2631,9 @@
 .method public final getMLightMakeupController$lib_core_release()Lcom/faceunity/core/controller/BaseSingleController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mLightMakeupController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mLightMakeupController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2695,9 +2645,9 @@
 .method public final getMMakeupController$lib_core_release()Lcom/faceunity/core/controller/makeup/MakeupController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mMakeupController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mMakeupController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2709,9 +2659,9 @@
 .method public final getMMusicFilterController$lib_core_release()Lcom/faceunity/core/controller/BaseSingleController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mMusicFilterController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mMusicFilterController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2723,9 +2673,9 @@
 .method public final getMPosterController$lib_core_release()Lcom/faceunity/core/controller/poster/PosterController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mPosterController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mPosterController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2737,9 +2687,9 @@
 .method public final getMPropContainerController$lib_core_release()Lcom/faceunity/core/controller/prop/PropController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mPropContainerController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/support/FURenderBridge;->mPropContainerController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 

@@ -289,7 +289,7 @@
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/TimerBurstView;->mContext:Landroid/content/Context;
 
-    const v3, 0x7f080613
+    const v3, 0x7f080614
 
     invoke-static {v1, v3}, Landroidx/core/content/ContextCompat;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
@@ -561,11 +561,11 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/TimerBurstView;->mStrikethroughDrawable:Ljava/util/Optional;
 
-    new-instance v1, LA3/s;
+    new-instance v1, LU0/a;
 
-    const/4 v2, 0x3
+    const/4 v2, 0x2
 
-    invoke-direct {v1, v2, p1, v0}, LA3/s;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p1, v0}, LU0/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {p0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -579,11 +579,11 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/TimerBurstView;->mStrikethroughDrawable:Ljava/util/Optional;
 
-    new-instance v0, Lad/e;
+    new-instance v0, LXe/b;
 
-    const/16 v1, 0x13
+    const/16 v1, 0x16
 
-    invoke-direct {v0, v1}, Lad/e;-><init>(I)V
+    invoke-direct {v0, v1}, LXe/b;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -603,11 +603,11 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/TimerBurstView;->mStrikethroughDrawable:Ljava/util/Optional;
 
-    new-instance v0, Lcom/android/camera/fragment/top/w;
+    new-instance v0, Lcom/android/camera/features/mode/cinematic/j;
 
-    const/16 v1, 0xc
+    const/16 v1, 0xe
 
-    invoke-direct {v0, v1}, Lcom/android/camera/fragment/top/w;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/j;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -691,7 +691,7 @@
 
     move-result-object v2
 
-    const v3, 0x7f1410b3
+    const v3, 0x7f14123b
 
     invoke-virtual {v2, v3}, Landroid/app/Application;->getString(I)Ljava/lang/String;
 
@@ -794,11 +794,11 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/TimerBurstView;->mStrikethroughDrawable:Ljava/util/Optional;
 
-    new-instance v0, LP/a;
+    new-instance v0, LP0/i;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x2
 
-    invoke-direct {v0, p1, p2, v1}, LP/a;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v0, p1, p2, v1}, LP0/i;-><init>(Ljava/lang/Object;II)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

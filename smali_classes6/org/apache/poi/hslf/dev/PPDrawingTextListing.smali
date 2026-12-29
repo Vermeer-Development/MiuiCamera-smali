@@ -87,7 +87,7 @@
 
     const-string v7, " ("
 
-    invoke-static {v3, v0, v5, v6, v7}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v0, v5, v6, v7}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -109,13 +109,15 @@
 
     invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    aget-object v5, v2, v3
+    aget-object v4, v2, v3
 
-    check-cast v5, Lorg/apache/poi/hslf/record/PPDrawing;
+    check-cast v4, Lorg/apache/poi/hslf/record/PPDrawing;
 
-    invoke-virtual {v5}, Lorg/apache/poi/hslf/record/PPDrawing;->getTextboxWrappers()[Lorg/apache/poi/hslf/record/EscherTextboxWrapper;
+    invoke-virtual {v4}, Lorg/apache/poi/hslf/record/PPDrawing;->getTextboxWrappers()[Lorg/apache/poi/hslf/record/EscherTextboxWrapper;
 
-    move-result-object v5
+    move-result-object v4
+
+    sget-object v5, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v6, Ljava/lang/StringBuilder;
 
@@ -123,7 +125,7 @@
 
     invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    array-length v7, v5
+    array-length v7, v4
 
     invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -135,16 +137,16 @@
 
     move-result-object v6
 
-    invoke-virtual {v4, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v5, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    move v4, v1
+    move v5, v1
 
     :goto_2
-    array-length v6, v5
+    array-length v6, v4
 
-    if-ge v4, v6, :cond_5
+    if-ge v5, v6, :cond_5
 
-    aget-object v6, v5, v4
+    aget-object v6, v4, v5
 
     sget-object v7, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
@@ -152,7 +154,7 @@
 
     const-string v9, " has "
 
-    invoke-static {v4, v8, v9}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v8, v9}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v8
 
@@ -252,7 +254,7 @@
     goto :goto_3
 
     :cond_4
-    add-int/lit8 v4, v4, 0x1
+    add-int/lit8 v5, v5, 0x1
 
     goto :goto_2
 

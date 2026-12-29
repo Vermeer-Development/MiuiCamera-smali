@@ -26,20 +26,20 @@
         "seen0",
         "us",
         "seconds",
-        "Lhh/t;",
+        "Llh/u;",
         "serializationConstructorMarker",
-        "(IJJJLhh/t;)V",
+        "(IJJJLlh/u;)V",
         "self",
-        "Lgh/a;",
+        "Lkh/a;",
         "output",
-        "Lfh/d;",
+        "Ljh/d;",
         "serialDesc",
-        "Lkf/A;",
+        "Lnf/x;",
         "write$Self$com_google_firebase_firebase_sessions",
-        "(Lcom/google/firebase/sessions/Time;Lgh/a;Lfh/d;)V",
+        "(Lcom/google/firebase/sessions/Time;Lkh/a;Ljh/d;)V",
         "write$Self",
         "time",
-        "LRg/a;",
+        "LUg/a;",
         "minus-5sfh64U",
         "(Lcom/google/firebase/sessions/Time;)J",
         "minus",
@@ -101,7 +101,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(IJJJLhh/t;)V
+.method public synthetic constructor <init>(IJJJLlh/u;)V
     .locals 1
 
     and-int/lit8 p8, p1, 0x1
@@ -140,22 +140,21 @@
     .line 3
     iput-wide p2, p0, Lcom/google/firebase/sessions/Time;->seconds:J
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iput-wide p6, p0, Lcom/google/firebase/sessions/Time;->seconds:J
 
-    :goto_0
     return-void
 
     :cond_2
     sget-object p0, Lcom/google/firebase/sessions/Time$$serializer;->INSTANCE:Lcom/google/firebase/sessions/Time$$serializer;
 
-    invoke-virtual {p0}, Lcom/google/firebase/sessions/Time$$serializer;->getDescriptor()Lfh/d;
+    invoke-virtual {p0}, Lcom/google/firebase/sessions/Time$$serializer;->getDescriptor()Ljh/d;
 
     move-result-object p0
 
-    invoke-static {p1, v0, p0}, LSg/I;->p(IILfh/d;)V
+    invoke-static {p1, v0, p0}, Llc/c;->C(IILjh/d;)V
 
     const/4 p0, 0x0
 
@@ -204,16 +203,16 @@
     return-object p0
 .end method
 
-.method public static final synthetic write$Self$com_google_firebase_firebase_sessions(Lcom/google/firebase/sessions/Time;Lgh/a;Lfh/d;)V
+.method public static final synthetic write$Self$com_google_firebase_firebase_sessions(Lcom/google/firebase/sessions/Time;Lkh/a;Ljh/d;)V
     .locals 8
 
     iget-wide v0, p0, Lcom/google/firebase/sessions/Time;->ms:J
 
     const/4 v2, 0x0
 
-    invoke-interface {p1, p2, v2, v0, v1}, Lgh/a;->g(Lfh/d;IJ)V
+    invoke-interface {p1, p2, v2, v0, v1}, Lkh/a;->k(Ljh/d;IJ)V
 
-    invoke-interface {p1, p2}, Lgh/a;->f(Lfh/d;)Z
+    invoke-interface {p1, p2}, Lkh/a;->c(Ljh/d;)Z
 
     move-result v0
 
@@ -241,10 +240,10 @@
 
     const/4 v0, 0x1
 
-    invoke-interface {p1, p2, v0, v2, v3}, Lgh/a;->g(Lfh/d;IJ)V
+    invoke-interface {p1, p2, v0, v2, v3}, Lkh/a;->k(Ljh/d;IJ)V
 
     :cond_1
-    invoke-interface {p1, p2}, Lgh/a;->f(Lfh/d;)Z
+    invoke-interface {p1, p2}, Lkh/a;->c(Ljh/d;)Z
 
     move-result v0
 
@@ -270,7 +269,7 @@
 
     const/4 p0, 0x2
 
-    invoke-interface {p1, p2, p0, v0, v1}, Lgh/a;->g(Lfh/d;IJ)V
+    invoke-interface {p1, p2, p0, v0, v1}, Lkh/a;->k(Ljh/d;IJ)V
 
     :cond_3
     return-void
@@ -374,7 +373,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget v0, LRg/a;->d:I
+    sget v0, LUg/a;->d:I
 
     iget-wide v0, p0, Lcom/google/firebase/sessions/Time;->ms:J
 
@@ -382,9 +381,9 @@
 
     sub-long/2addr v0, p0
 
-    sget-object p0, LRg/c;->c:LRg/c;
+    sget-object p0, LUg/c;->c:LUg/c;
 
-    invoke-static {v0, v1, p0}, LA/i4;->t(JLRg/c;)J
+    invoke-static {v0, v1, p0}, LR7/b;->o(JLUg/c;)J
 
     move-result-wide p0
 

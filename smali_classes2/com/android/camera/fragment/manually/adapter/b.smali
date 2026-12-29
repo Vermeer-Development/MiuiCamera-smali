@@ -1,9 +1,9 @@
 .class public abstract Lcom/android/camera/fragment/manually/adapter/b;
-.super Lcom/android/camera/ui/c$a;
+.super Lcom/android/camera/ui/b$a;
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/android/camera/ui/c$c;
+.implements Lcom/android/camera/ui/b$c;
 
 
 # annotations
@@ -12,21 +12,21 @@
         "<T:",
         "Ljava/lang/Object;",
         ">",
-        "Lcom/android/camera/ui/c$a;",
-        "Lcom/android/camera/ui/c$c;"
+        "Lcom/android/camera/ui/b$a;",
+        "Lcom/android/camera/ui/b$c;"
     }
 .end annotation
 
 
 # instance fields
-.field protected mZoomValueListener:Li2/l;
+.field protected mZoomValueListener:Lk2/p;
 
 
 # direct methods
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lcom/android/camera/ui/c$a;-><init>()V
+    invoke-direct {p0}, Lcom/android/camera/ui/b$a;-><init>()V
 
     return-void
 .end method

@@ -1,72 +1,86 @@
-.class public final synthetic Lk1/a;
-.super Ljava/lang/Object;
+.class public final Lk1/a;
+.super LO/h$b;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/util/function/IntSupplier;
 
 
 # instance fields
-.field public final synthetic a:Lk1/b;
-
-.field public final synthetic b:Ljava/util/ArrayList;
+.field public final synthetic a:Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lk1/b;Ljava/util/ArrayList;)V
+.method public constructor <init>(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lk1/a;->a:Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;
 
-    iput-object p1, p0, Lk1/a;->a:Lk1/b;
-
-    iput-object p2, p0, Lk1/a;->b:Ljava/util/ArrayList;
+    invoke-direct {p0}, Lmiuix/animation/listener/TransitionListener;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final getAsInt()I
-    .locals 3
+.method public final onBegin(Ljava/lang/Object;Ljava/util/Collection;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Ljava/util/Collection<",
+            "Lmiuix/animation/listener/UpdateInfo;",
+            ">;)V"
+        }
+    .end annotation
 
-    iget-object v0, p0, Lk1/a;->b:Ljava/util/ArrayList;
+    invoke-super {p0, p1, p2}, Lmiuix/animation/listener/TransitionListener;->onBegin(Ljava/lang/Object;Ljava/util/Collection;)V
 
-    iget-object p0, p0, Lk1/a;->a:Lk1/b;
+    iget-object p1, p0, Lk1/a;->a:Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object p1, p1, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->e:Landroid/view/View;
 
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    sget-object p2, La0/d;->c:La0/d;
+
+    const/4 v0, 0x1
+
+    const v1, 0x7f060ac5
+
+    invoke-virtual {p2, v1, v0}, La0/d;->a(IZ)I
+
+    move-result p2
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->setBackgroundColor(I)V
+
+    iget-object p0, p0, Lk1/a;->a:Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;
+
+    iget-object p0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->f:Landroid/widget/ImageView;
+
+    const/4 p1, 0x0
+
+    invoke-virtual {p0, p1}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    invoke-static {}, LX3/p;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    :cond_0
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+    new-instance p1, Le2/h;
 
-    move-result v0
+    const/16 p2, 0x8
 
-    const/4 v1, 0x1
+    invoke-direct {p1, p2}, Le2/h;-><init>(I)V
 
-    if-eqz v0, :cond_1
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-static {}, Lj1/a;->impl()Ljava/util/Optional;
 
-    move-result-object v0
+    move-result-object p0
 
-    check-cast v0, Lp2/a;
+    new-instance p1, Lcom/android/camera/fragment/top/o;
 
-    iget-object v2, v0, Lp2/a;->b:Ljava/util/function/IntSupplier;
+    const/16 p2, 0x19
 
-    if-nez v2, :cond_0
+    invoke-direct {p1, p2}, Lcom/android/camera/fragment/top/o;-><init>(I)V
 
-    invoke-virtual {v0}, Lp2/a;->a()I
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    move-result v0
-
-    if-ne v0, v1, :cond_0
-
-    const/4 v1, 0x2
-
-    :cond_1
-    return v1
+    return-void
 .end method

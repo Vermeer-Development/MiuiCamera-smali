@@ -31,7 +31,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {p1}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result p1
 
@@ -70,9 +70,9 @@
 
     iget-object p1, p0, Lcom/android/camera/WebViewActivity;->e:Landroid/webkit/WebView;
 
-    new-instance v0, LA/j4;
+    new-instance v0, LC/G3;
 
-    invoke-direct {v0, p0}, LA/j4;-><init>(Lcom/android/camera/WebViewActivity;)V
+    invoke-direct {v0, p0}, LC/G3;-><init>(Lcom/android/camera/WebViewActivity;)V
 
     invoke-virtual {p1, v0}, Landroid/webkit/WebView;->setWebViewClient(Landroid/webkit/WebViewClient;)V
 
@@ -148,11 +148,11 @@
 
     invoke-super {p0}, Landroidx/fragment/app/FragmentActivity;->onPause()V
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->q1()Z
+    invoke-virtual {v0}, LI7/c;->q1()Z
 
     move-result v0
 
@@ -164,7 +164,7 @@
 
     move-result-object p0
 
-    invoke-static {p0, v0}, LA/Z3;->b(Landroid/app/Application;Z)V
+    invoke-static {p0, v0}, LC/z3;->b(Landroid/app/Application;Z)V
 
     :cond_0
     return-void
@@ -175,11 +175,11 @@
 
     invoke-super {p0}, Landroidx/fragment/app/FragmentActivity;->onResume()V
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->q1()Z
+    invoke-virtual {v0}, LI7/c;->q1()Z
 
     move-result v0
 
@@ -191,7 +191,7 @@
 
     move-result-object p0
 
-    invoke-static {p0, v0}, LA/Z3;->b(Landroid/app/Application;Z)V
+    invoke-static {p0, v0}, LC/z3;->b(Landroid/app/Application;Z)V
 
     :cond_0
     return-void

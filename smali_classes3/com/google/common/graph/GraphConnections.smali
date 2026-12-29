@@ -37,9 +37,6 @@
             "(TN;TV;)TV;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end method
 
 .method public abstract adjacentNodes()Ljava/util/Set;
@@ -90,9 +87,6 @@
             "(TN;)TV;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end method
 
 .method public abstract successors()Ljava/util/Set;
@@ -110,8 +104,5 @@
         value = {
             "(TN;)TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method

@@ -85,9 +85,9 @@
         .end annotation
     .end param
 
-    const-string v0, "MediaDecoderAsync"
+    const-string v1, "MediaDecoderAsync"
 
-    const-string v1, "input  decode index : "
+    const-string v0, "input  decode index : "
 
     :try_start_0
     invoke-virtual {p1, p2}, Landroid/media/MediaCodec;->getInputBuffer(I)Ljava/nio/ByteBuffer;
@@ -136,43 +136,43 @@
 
     new-instance v3, Ljava/lang/StringBuilder;
 
-    invoke-direct {v3, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const-string v1, " time : "
+    const-string v0, " time : "
 
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v3, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string v1, " simple size : "
+    const-string v0, " simple size : "
 
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v3, v8}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
     new-array v2, v4, [Ljava/lang/Object;
 
-    invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, p0, Lcom/miui/extravideo/common/MediaDecoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaDecoderAsync;
+    iget-object v0, p0, Lcom/miui/extravideo/common/MediaDecoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaDecoderAsync;
 
-    invoke-static {v1}, Lcom/miui/extravideo/common/MediaDecoderAsync;->b(Lcom/miui/extravideo/common/MediaDecoderAsync;)Lcom/miui/extravideo/common/MediaDecoderAsync$DecodeUpdateListener;
+    invoke-static {v0}, Lcom/miui/extravideo/common/MediaDecoderAsync;->b(Lcom/miui/extravideo/common/MediaDecoderAsync;)Lcom/miui/extravideo/common/MediaDecoderAsync$DecodeUpdateListener;
 
-    move-result-object v1
+    move-result-object v0
 
-    if-eqz v1, :cond_0
+    if-eqz v0, :cond_0
 
-    iget-object v1, p0, Lcom/miui/extravideo/common/MediaDecoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaDecoderAsync;
+    iget-object v0, p0, Lcom/miui/extravideo/common/MediaDecoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaDecoderAsync;
 
-    invoke-static {v1}, Lcom/miui/extravideo/common/MediaDecoderAsync;->b(Lcom/miui/extravideo/common/MediaDecoderAsync;)Lcom/miui/extravideo/common/MediaDecoderAsync$DecodeUpdateListener;
+    invoke-static {v0}, Lcom/miui/extravideo/common/MediaDecoderAsync;->b(Lcom/miui/extravideo/common/MediaDecoderAsync;)Lcom/miui/extravideo/common/MediaDecoderAsync$DecodeUpdateListener;
 
-    move-result-object v1
+    move-result-object v0
 
     iget-object v2, p0, Lcom/miui/extravideo/common/MediaDecoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaDecoderAsync;
 
@@ -180,12 +180,14 @@
 
     move-result v2
 
-    invoke-interface {v1, v2, v9, v10}, Lcom/miui/extravideo/common/MediaDecoderAsync$DecodeUpdateListener;->onFrameDecodeBegin(IJ)V
+    invoke-interface {v0, v2, v9, v10}, Lcom/miui/extravideo/common/MediaDecoderAsync$DecodeUpdateListener;->onFrameDecodeBegin(IJ)V
 
     goto :goto_0
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_2
 
@@ -193,30 +195,34 @@
     :goto_0
     if-gez v8, :cond_1
 
-    const/4 v3, 0x0
-
     const/4 v4, 0x0
 
-    const-wide/16 v5, 0x0
+    const/4 v5, 0x0
 
-    const/4 v7, 0x4
+    const-wide/16 v6, 0x0
 
-    move-object v1, p1
+    const/4 v8, 0x4
 
-    move v2, p2
+    move-object v2, p1
 
-    invoke-virtual/range {v1 .. v7}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
+    move v3, p2
 
-    goto :goto_3
+    invoke-virtual/range {v2 .. v8}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
+
+    return-void
 
     :cond_1
+    move-object v2, p1
+
+    move v3, p2
+
     const/4 v7, 0x0
 
     const/4 v11, 0x0
 
-    move-object v5, p1
+    move-object v5, v2
 
-    move v6, p2
+    move v6, v3
 
     invoke-virtual/range {v5 .. v11}, Landroid/media/MediaCodec;->queueInputBuffer(IIIJI)V
 
@@ -246,10 +252,9 @@
     :goto_2
     const-string p1, "onInputBufferAvailable exception"
 
-    invoke-static {v0, p1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v1, p1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_2
-    :goto_3
     return-void
 .end method
 
@@ -374,7 +379,7 @@
 
     invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_3
+    return-void
 
     :cond_2
     iget-object p1, p0, Lcom/miui/extravideo/common/MediaDecoderAsync$CustomCallback;->this$0:Lcom/miui/extravideo/common/MediaDecoderAsync;
@@ -401,7 +406,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_3
+    return-void
 
     :goto_2
     const-string p1, "onOutputBufferAvailable exception"
@@ -409,7 +414,6 @@
     invoke-static {v0, p1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_3
-    :goto_3
     return-void
 .end method
 

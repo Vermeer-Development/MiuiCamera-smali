@@ -42,7 +42,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess$b;->a:Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Df()Z
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ef()Z
 
     return-void
 .end method

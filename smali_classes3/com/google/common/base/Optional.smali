@@ -63,10 +63,6 @@
 
 .method public static fromNullable(Ljava/lang/Object;)Lcom/google/common/base/Optional;
     .locals 1
-    .param p0    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -83,17 +79,14 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Lcom/google/common/base/Present;
 
     invoke-direct {v0, p0}, Lcom/google/common/base/Present;-><init>(Ljava/lang/Object;)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method public static of(Ljava/lang/Object;)Lcom/google/common/base/Optional;
@@ -121,9 +114,6 @@
 
 .method public static presentInstances(Ljava/lang/Iterable;)Ljava/lang/Iterable;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -160,10 +150,6 @@
 .end method
 
 .method public abstract equals(Ljava/lang/Object;)Z
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 .end method
 
 .method public abstract get()Ljava/lang/Object;
@@ -193,9 +179,6 @@
 .end method
 
 .method public abstract or(Lcom/google/common/base/Supplier;)Ljava/lang/Object;
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -218,9 +201,6 @@
         value = {
             "()TT;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 

@@ -28,12 +28,11 @@
 
     iput-object p1, p0, Lcom/android/camera/module/entry/BaseModuleEntry;->mContext:Landroid/content/Context;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iput-object p1, p0, Lcom/android/camera/module/entry/BaseModuleEntry;->mContext:Landroid/content/Context;
 
-    :goto_0
     return-void
 .end method
 
@@ -58,13 +57,13 @@
 
     if-ne v5, v6, :cond_4
 
-    sget-boolean v5, LG7/b;->i:Z
+    sget-boolean v5, LI7/c;->i:Z
 
-    sget-object v5, LG7/b$b;->a:LG7/b;
+    sget-object v5, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->e1()Z
+    invoke-static {}, LI7/c;->d1()Z
 
     move-result v6
 
@@ -75,15 +74,15 @@
     goto :goto_0
 
     :cond_0
-    iget-object v5, v5, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v5, v5, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const v5, -0x3265b10
+    const v5, 0x6fcb1d49
 
-    const-string/jumbo v6, "\ua494\ua495\ua496\ua491\ua485\ua49c\ua484"
+    const-string/jumbo v6, "\u1d2d\u1d2c\u1d2f\u1d28\u1d3c\u1d25\u1d3d"
 
-    invoke-static {v5, v6}, LHh/c;->o(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v6}, Lpc/e;->f(ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -235,7 +234,7 @@
 .method public abstract synthetic getEntryName()Ljava/lang/String;
 .end method
 
-.method public getModeItem()Lo2/a;
+.method public getModeItem()Lq2/a;
     .locals 0
 
     const/4 p0, 0x0
@@ -243,13 +242,13 @@
     return-object p0
 .end method
 
-.method public abstract synthetic getModeUI()Lc1/n;
+.method public abstract synthetic getModeUI()Le1/l;
 .end method
 
-.method public abstract synthetic getModule()Lcom/android/camera/module/M;
+.method public abstract synthetic getModule()Lcom/android/camera/module/H;
 .end method
 
-.method public bridge synthetic getModuleDevice()Lc1/o;
+.method public bridge synthetic getModuleDevice()Le1/m;
     .locals 0
 
     const/4 p0, 0x0

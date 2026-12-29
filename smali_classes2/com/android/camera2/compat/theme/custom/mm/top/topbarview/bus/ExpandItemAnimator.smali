@@ -28,7 +28,7 @@
 
     const-wide/16 v1, 0x12c
 
-    invoke-static {v0, v1, v2}, Lic/f;->f(Ljava/lang/String;J)J
+    invoke-static {v0, v1, v2}, Lkc/f;->f(Ljava/lang/String;J)J
 
     move-result-wide v0
 

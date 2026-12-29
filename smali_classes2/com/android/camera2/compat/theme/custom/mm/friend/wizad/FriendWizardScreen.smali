@@ -23,7 +23,7 @@
 
     const-string v0, "FriendWizardScreen"
 
-    invoke-static {v0}, LFb/b;->a(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, LHb/b;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -44,15 +44,15 @@
     return-void
 .end method
 
-.method public static synthetic a(LV3/d0;)V
+.method public static synthetic a(LX3/d0;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->lambda$removeFragment$0(LV3/d0;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->lambda$removeFragment$0(LX3/d0;)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$removeFragment$0(LV3/d0;)V
+.method private static synthetic lambda$removeFragment$0(LX3/d0;)V
     .locals 3
 
     const/4 v0, -0x4
@@ -61,7 +61,7 @@
 
     const/16 v2, 0x8
 
-    invoke-interface {p0, v2, v0, v1}, LV3/d0;->ob(III)V
+    invoke-interface {p0, v2, v0, v1}, LX3/d0;->mb(III)V
 
     sget-object p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->TAG:Ljava/lang/String;
 
@@ -114,13 +114,13 @@
     return-object p0
 .end method
 
-.method public onAvailabilityStateChanged(LI0/c;)V
+.method public onAvailabilityStateChanged(LK0/c;)V
     .locals 0
 
     return-void
 .end method
 
-.method public onConnectivityStateChanged(LI0/c;)V
+.method public onConnectivityStateChanged(LK0/c;)V
     .locals 0
 
     return-void
@@ -145,15 +145,15 @@
 .method public removeFragment()V
     .locals 2
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LV1/A;
+    new-instance v0, Lcom/android/camera/features/mode/capture/h;
 
-    const/16 v1, 0x16
+    const/16 v1, 0x15
 
-    invoke-direct {v0, v1}, LV1/A;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/capture/h;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

@@ -28,12 +28,12 @@
         "networkRequest",
         "Lkotlin/Function1;",
         "Landroidx/work/impl/constraints/ConstraintsState;",
-        "Lkf/A;",
+        "Lnf/x;",
         "Landroidx/work/impl/constraints/OnConstraintState;",
         "onConstraintState",
         "Lkotlin/Function0;",
         "addCallback",
-        "(Landroid/net/ConnectivityManager;Landroid/net/NetworkRequest;Lzf/l;)Lzf/a;",
+        "(Landroid/net/ConnectivityManager;Landroid/net/NetworkRequest;LCf/l;)LCf/a;",
         "work-runtime_release"
     }
     k = 0x1
@@ -67,20 +67,20 @@
 
 
 # virtual methods
-.method public final addCallback(Landroid/net/ConnectivityManager;Landroid/net/NetworkRequest;Lzf/l;)Lzf/a;
+.method public final addCallback(Landroid/net/ConnectivityManager;Landroid/net/NetworkRequest;LCf/l;)LCf/a;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/net/ConnectivityManager;",
             "Landroid/net/NetworkRequest;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/work/impl/constraints/ConstraintsState;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -93,7 +93,7 @@
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "onConstraintState"
+    const-string/jumbo p0, "onConstraintState"
 
     invoke-static {p3, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -101,7 +101,7 @@
 
     const/4 v0, 0x0
 
-    invoke-direct {p0, p3, v0}, Landroidx/work/impl/constraints/IndividualNetworkCallback;-><init>(Lzf/l;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct {p0, p3, v0}, Landroidx/work/impl/constraints/IndividualNetworkCallback;-><init>(LCf/l;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     new-instance v0, Lkotlin/jvm/internal/z;
 
@@ -145,7 +145,7 @@
 
     const-string v3, "TooManyRequestsException"
 
-    invoke-static {v1, v3, v2}, LQg/l;->A(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v1, v3, v2}, LTg/l;->p(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v1
 
@@ -169,7 +169,7 @@
 
     invoke-direct {p2, v1}, Landroidx/work/impl/constraints/ConstraintsState$ConstraintsNotMet;-><init>(I)V
 
-    invoke-interface {p3, p2}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p2}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     :goto_0
     new-instance p2, Landroidx/work/impl/constraints/IndividualNetworkCallback$Companion$addCallback$1;

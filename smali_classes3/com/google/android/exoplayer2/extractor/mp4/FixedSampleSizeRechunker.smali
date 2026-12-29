@@ -131,13 +131,11 @@
 
     mul-long v12, p3, v0
 
-    new-instance v0, Lcom/google/android/exoplayer2/extractor/mp4/FixedSampleSizeRechunker$Results;
+    new-instance v6, Lcom/google/android/exoplayer2/extractor/mp4/FixedSampleSizeRechunker$Results;
 
     const/4 v14, 0x0
 
-    move-object v6, v0
-
     invoke-direct/range {v6 .. v14}, Lcom/google/android/exoplayer2/extractor/mp4/FixedSampleSizeRechunker$Results;-><init>([J[II[J[IJLcom/google/android/exoplayer2/extractor/mp4/FixedSampleSizeRechunker$1;)V
 
-    return-object v0
+    return-object v6
 .end method

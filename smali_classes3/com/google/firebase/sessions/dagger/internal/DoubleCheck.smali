@@ -114,12 +114,12 @@
     return-object v0
 .end method
 
-.method public static lazy(Ljf/a;)Lcom/google/firebase/sessions/dagger/Lazy;
+.method public static lazy(Lmf/a;)Lcom/google/firebase/sessions/dagger/Lazy;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<P::",
-            "Ljf/a<",
+            "Lmf/a<",
             "TT;>;T:",
             "Ljava/lang/Object;",
             ">(TP;)",
@@ -129,7 +129,7 @@
     .end annotation
 
     .line 4
-    invoke-static {p0}, Lcom/google/firebase/sessions/dagger/internal/Providers;->asDaggerProvider(Ljf/a;)Lcom/google/firebase/sessions/dagger/internal/Provider;
+    invoke-static {p0}, Lcom/google/firebase/sessions/dagger/internal/Providers;->asDaggerProvider(Lmf/a;)Lcom/google/firebase/sessions/dagger/internal/Provider;
 
     move-result-object p0
 
@@ -173,16 +173,16 @@
     return-object v0
 .end method
 
-.method public static provider(Ljf/a;)Ljf/a;
+.method public static provider(Lmf/a;)Lmf/a;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<P::",
-            "Ljf/a<",
+            "Lmf/a<",
             "TT;>;T:",
             "Ljava/lang/Object;",
             ">(TP;)",
-            "Ljf/a<",
+            "Lmf/a<",
             "TT;>;"
         }
     .end annotation
@@ -191,7 +191,7 @@
     .end annotation
 
     .line 4
-    invoke-static {p0}, Lcom/google/firebase/sessions/dagger/internal/Providers;->asDaggerProvider(Ljf/a;)Lcom/google/firebase/sessions/dagger/internal/Provider;
+    invoke-static {p0}, Lcom/google/firebase/sessions/dagger/internal/Providers;->asDaggerProvider(Lmf/a;)Lcom/google/firebase/sessions/dagger/internal/Provider;
 
     move-result-object p0
 
@@ -211,7 +211,7 @@
 
     if-ne p0, p1, :cond_0
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     new-instance v0, Ljava/lang/IllegalStateException;
@@ -243,7 +243,6 @@
     throw v0
 
     :cond_1
-    :goto_0
     return-object p1
 .end method
 
@@ -299,7 +298,7 @@
     :goto_0
     monitor-exit p0
 
-    goto :goto_2
+    return-object v0
 
     :goto_1
     monitor-exit p0
@@ -309,6 +308,5 @@
     throw v0
 
     :cond_1
-    :goto_2
     return-object v0
 .end method

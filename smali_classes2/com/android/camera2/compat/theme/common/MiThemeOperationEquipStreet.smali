@@ -96,7 +96,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p2, v0}, LY/a;->e(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {p2, v0}, La0/a;->e(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object p2
 
@@ -105,13 +105,12 @@
     :cond_0
     invoke-virtual {p1, p0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 p0, 0x0
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_0
     return-void
 .end method

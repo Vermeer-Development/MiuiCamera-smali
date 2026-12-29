@@ -45,11 +45,9 @@
         }
     .end annotation
 
-    new-instance p0, Lcom/bumptech/glide/load/engine/EngineResource;
+    new-instance v0, Lcom/bumptech/glide/load/engine/EngineResource;
 
     const/4 v3, 0x1
-
-    move-object v0, p0
 
     move-object v1, p1
 
@@ -61,5 +59,5 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/bumptech/glide/load/engine/EngineResource;-><init>(Lcom/bumptech/glide/load/engine/Resource;ZZLcom/bumptech/glide/load/Key;Lcom/bumptech/glide/load/engine/EngineResource$ResourceListener;)V
 
-    return-object p0
+    return-object v0
 .end method

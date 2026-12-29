@@ -28,8 +28,6 @@
 .method public static i(Lcom/xiaomi/milive/ui/LiveEffectAdapter;Lcom/xiaomi/milive/ui/LiveEffectAdapter$EffectItemHolder;Lcom/xiaomi/milive/data/EffectItem;I)V
     .locals 8
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     const v0, 0x7f0b049c
 
     invoke-virtual {p1, v0}, Lcom/android/camera/fragment/CommonRecyclerViewHolder;->getView(I)Landroid/view/View;
@@ -46,23 +44,23 @@
 
     check-cast p1, Landroid/widget/ProgressBar;
 
-    sget-object v1, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
-    invoke-virtual {v1}, LY/a;->h()Z
+    invoke-virtual {v1}, La0/a;->h()Z
 
     move-result v1
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060ab5
 
-    invoke-virtual {v2, v3, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v1}, La0/d;->a(IZ)I
 
     move-result v1
 
     const/4 v2, 0x1
 
-    invoke-static {v1, v2}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v1, v2}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v3
 
@@ -78,23 +76,23 @@
 
     const/4 v4, 0x0
 
-    const v5, 0x7f0806c1
+    const v5, 0x7f0806c2
 
     const/16 v6, 0x8
 
-    if-eqz v3, :cond_5
+    if-eqz v3, :cond_6
 
     const/4 v7, 0x2
 
-    if-eq v3, v7, :cond_3
+    if-eq v3, v7, :cond_4
 
     const/4 v1, 0x7
 
-    if-eq v3, v1, :cond_2
+    if-eq v3, v1, :cond_3
 
     const/4 v2, 0x4
 
-    if-eq v3, v2, :cond_1
+    if-eq v3, v2, :cond_2
 
     const/4 v2, 0x5
 
@@ -108,7 +106,7 @@
 
     invoke-static {p1, p2, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1, v6}, Landroid/view/View;->setVisibility(I)V
@@ -119,19 +117,20 @@
 
     move-result p1
 
-    if-eqz p1, :cond_6
+    if-eqz p1, :cond_1
 
     invoke-virtual {p2, v1}, Lcom/android/camera/resource/BaseResourceItem;->setState(I)V
 
-    new-instance p1, Lfd/j;
+    new-instance p1, Lhd/i;
 
-    invoke-direct {p1, p0, p3, p2}, Lfd/j;-><init>(Lcom/xiaomi/milive/ui/LiveEffectAdapter;ILcom/xiaomi/milive/data/EffectItem;)V
+    invoke-direct {p1, p0, p3, p2}, Lhd/i;-><init>(Lcom/xiaomi/milive/ui/LiveEffectAdapter;ILcom/xiaomi/milive/data/EffectItem;)V
 
     invoke-virtual {v0, p1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
-
     :cond_1
+    return-void
+
+    :cond_2
     invoke-virtual {v0, v4}, Landroid/view/View;->setVisibility(I)V
 
     invoke-virtual {v0, v5}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
@@ -140,20 +139,20 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mContext:Landroid/content/Context;
 
-    const p1, 0x7f1407e1
+    const p1, 0x7f1408ab
 
-    invoke-static {p0, p1, v4}, LA/g4;->c(Landroid/content/Context;IZ)V
+    invoke-static {p0, p1, v4}, LC/E3;->c(Landroid/content/Context;IZ)V
 
-    goto :goto_0
+    return-void
 
-    :cond_2
+    :cond_3
     invoke-virtual {p1, v6}, Landroid/view/View;->setVisibility(I)V
 
     invoke-virtual {v0, v6}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
-    :cond_3
+    :cond_4
     invoke-virtual {v0, v6}, Landroid/view/View;->setVisibility(I)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mContext:Landroid/content/Context;
@@ -162,7 +161,7 @@
 
     move-result-object p0
 
-    const p2, 0x7f080dba
+    const p2, 0x7f080dbe
 
     const/4 p3, 0x0
 
@@ -170,9 +169,9 @@
 
     move-result-object p0
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_5
 
-    invoke-static {v1, v2}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v1, v2}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object p2
 
@@ -180,20 +179,18 @@
 
     invoke-virtual {p1, p0}, Landroid/widget/ProgressBar;->setIndeterminateDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    :cond_4
+    :cond_5
     invoke-virtual {p1, v4}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
-    :cond_5
+    :cond_6
     invoke-virtual {v0, v4}, Landroid/view/View;->setVisibility(I)V
 
     invoke-virtual {v0, v5}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
 
     invoke-virtual {p1, v6}, Landroid/view/View;->setVisibility(I)V
 
-    :cond_6
-    :goto_0
     return-void
 .end method
 
@@ -312,7 +309,7 @@
 
     invoke-virtual {p0, p1}, Lcom/bumptech/glide/RequestBuilder;->into(Landroid/widget/ImageView;)Lcom/bumptech/glide/request/target/ViewTarget;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->mContext:Landroid/content/Context;
@@ -351,7 +348,6 @@
 
     invoke-virtual {p0, p1}, Lcom/bumptech/glide/RequestBuilder;->into(Landroid/widget/ImageView;)Lcom/bumptech/glide/request/target/ViewTarget;
 
-    :goto_0
     return-void
 .end method
 

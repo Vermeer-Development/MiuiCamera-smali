@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->re(IZLandroid/view/View;)V
+    value = Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->ve(IZLandroid/view/View;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

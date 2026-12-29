@@ -34,7 +34,7 @@
         "Lokio/Timeout;",
         "timeout",
         "()Lokio/Timeout;",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "Lokio/Timeout;",
@@ -74,7 +74,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -125,7 +125,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x0
@@ -168,7 +168,7 @@
 
     :cond_1
     :goto_0
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -176,12 +176,12 @@
 
     if-nez v0, :cond_2
 
-    goto :goto_1
+    :goto_1
+    return-void
 
     :cond_2
     invoke-static {v0}, Lokhttp3/internal/Util;->closeQuietly(Ljava/io/Closeable;)V
 
-    :goto_1
     return-void
 
     :goto_2
@@ -202,7 +202,7 @@
 
     move-wide/from16 v2, p2
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     move-object/from16 v5, p1
 
@@ -267,7 +267,7 @@
 
     invoke-static {v2, v3, v6, v7}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide v11
+    move-result-wide v6
 
     invoke-virtual {v8}, Lokhttp3/internal/cache2/Relay;->getBuffer()Lokio/Buffer;
 
@@ -275,19 +275,19 @@
 
     iget-wide v3, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->sourcePos:J
 
-    sub-long v6, v3, v9
+    sub-long/2addr v3, v9
 
-    move-object/from16 v3, p1
+    move-wide/from16 v19, v3
 
-    move-wide v4, v6
+    move-object v3, v5
 
-    move-wide v6, v11
+    move-wide/from16 v4, v19
 
     invoke-virtual/range {v2 .. v7}, Lokio/Buffer;->copyTo(Lokio/Buffer;JJ)Lokio/Buffer;
 
     iget-wide v2, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->sourcePos:J
 
-    add-long/2addr v2, v11
+    add-long/2addr v2, v6
 
     iput-wide v2, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->sourcePos:J
     :try_end_0
@@ -295,7 +295,7 @@
 
     monitor-exit v8
 
-    return-wide v11
+    return-wide v6
 
     :catchall_0
     move-exception v0
@@ -328,6 +328,8 @@
 
     invoke-virtual {v0, v8}, Lokio/Timeout;->waitUntilNotified(Ljava/lang/Object;)V
 
+    move-object/from16 v5, p1
+
     goto :goto_0
 
     :cond_3
@@ -352,15 +354,15 @@
 
     invoke-virtual {v0}, Lokhttp3/internal/cache2/Relay;->getUpstreamPos()J
 
+    move-result-wide v4
+
+    iget-wide v6, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->sourcePos:J
+
+    sub-long/2addr v4, v6
+
+    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->min(JJ)J
+
     move-result-wide v6
-
-    iget-wide v10, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->sourcePos:J
-
-    sub-long/2addr v6, v10
-
-    invoke-static {v2, v3, v6, v7}, Ljava/lang/Math;->min(JJ)J
-
-    move-result-wide v10
 
     iget-object v2, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->fileOperator:Lokhttp3/internal/cache2/FileOperator;
 
@@ -372,17 +374,15 @@
 
     move-object/from16 v5, p1
 
-    move-wide v6, v10
-
     invoke-virtual/range {v2 .. v7}, Lokhttp3/internal/cache2/FileOperator;->read(JLokio/Buffer;J)V
 
     iget-wide v2, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->sourcePos:J
 
-    add-long/2addr v2, v10
+    add-long/2addr v2, v6
 
     iput-wide v2, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->sourcePos:J
 
-    return-wide v10
+    return-wide v6
 
     :cond_4
     const/4 v10, 0x0
@@ -402,9 +402,9 @@
 
     move-result-object v4
 
-    iget-object v11, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->this$0:Lokhttp3/internal/cache2/Relay;
+    iget-object v5, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->this$0:Lokhttp3/internal/cache2/Relay;
 
-    invoke-virtual {v11}, Lokhttp3/internal/cache2/Relay;->getBufferMaxSize()J
+    invoke-virtual {v5}, Lokhttp3/internal/cache2/Relay;->getBufferMaxSize()J
 
     move-result-wide v11
 
@@ -435,7 +435,7 @@
 
     invoke-virtual {v1}, Ljava/lang/Object;->notifyAll()V
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
@@ -459,7 +459,7 @@
     :try_start_5
     invoke-static {v11, v12, v2, v3}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide v19
+    move-result-wide v6
 
     iget-object v0, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->this$0:Lokhttp3/internal/cache2/Relay;
 
@@ -467,19 +467,15 @@
 
     move-result-object v2
 
-    const-wide/16 v6, 0x0
+    const-wide/16 v4, 0x0
 
     move-object/from16 v3, p1
-
-    move-wide v4, v6
-
-    move-wide/from16 v6, v19
 
     invoke-virtual/range {v2 .. v7}, Lokio/Buffer;->copyTo(Lokio/Buffer;JJ)Lokio/Buffer;
 
     iget-wide v2, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->sourcePos:J
 
-    add-long v2, v2, v19
+    add-long/2addr v2, v6
 
     iput-wide v2, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->sourcePos:J
 
@@ -509,58 +505,60 @@
 
     invoke-virtual/range {v13 .. v18}, Lokhttp3/internal/cache2/FileOperator;->write(JLokio/Buffer;J)V
 
-    iget-object v2, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->this$0:Lokhttp3/internal/cache2/Relay;
+    move-wide/from16 v2, v17
 
-    monitor-enter v2
+    iget-object v4, v1, Lokhttp3/internal/cache2/Relay$RelaySource;->this$0:Lokhttp3/internal/cache2/Relay;
+
+    monitor-enter v4
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_2
 
     :try_start_6
-    invoke-virtual {v2}, Lokhttp3/internal/cache2/Relay;->getBuffer()Lokio/Buffer;
+    invoke-virtual {v4}, Lokhttp3/internal/cache2/Relay;->getBuffer()Lokio/Buffer;
 
     move-result-object v0
 
-    invoke-virtual {v2}, Lokhttp3/internal/cache2/Relay;->getUpstreamBuffer()Lokio/Buffer;
+    invoke-virtual {v4}, Lokhttp3/internal/cache2/Relay;->getUpstreamBuffer()Lokio/Buffer;
 
-    move-result-object v3
+    move-result-object v5
 
-    invoke-virtual {v0, v3, v11, v12}, Lokio/Buffer;->write(Lokio/Buffer;J)V
+    invoke-virtual {v0, v5, v2, v3}, Lokio/Buffer;->write(Lokio/Buffer;J)V
 
-    invoke-virtual {v2}, Lokhttp3/internal/cache2/Relay;->getBuffer()Lokio/Buffer;
+    invoke-virtual {v4}, Lokhttp3/internal/cache2/Relay;->getBuffer()Lokio/Buffer;
 
     move-result-object v0
 
     invoke-virtual {v0}, Lokio/Buffer;->size()J
 
-    move-result-wide v3
+    move-result-wide v8
 
-    invoke-virtual {v2}, Lokhttp3/internal/cache2/Relay;->getBufferMaxSize()J
+    invoke-virtual {v4}, Lokhttp3/internal/cache2/Relay;->getBufferMaxSize()J
 
-    move-result-wide v5
+    move-result-wide v11
 
-    cmp-long v0, v3, v5
+    cmp-long v0, v8, v11
 
     if-lez v0, :cond_6
 
-    invoke-virtual {v2}, Lokhttp3/internal/cache2/Relay;->getBuffer()Lokio/Buffer;
+    invoke-virtual {v4}, Lokhttp3/internal/cache2/Relay;->getBuffer()Lokio/Buffer;
 
     move-result-object v0
 
-    invoke-virtual {v2}, Lokhttp3/internal/cache2/Relay;->getBuffer()Lokio/Buffer;
+    invoke-virtual {v4}, Lokhttp3/internal/cache2/Relay;->getBuffer()Lokio/Buffer;
 
-    move-result-object v3
+    move-result-object v5
 
-    invoke-virtual {v3}, Lokio/Buffer;->size()J
+    invoke-virtual {v5}, Lokio/Buffer;->size()J
 
-    move-result-wide v3
+    move-result-wide v8
 
-    invoke-virtual {v2}, Lokhttp3/internal/cache2/Relay;->getBufferMaxSize()J
+    invoke-virtual {v4}, Lokhttp3/internal/cache2/Relay;->getBufferMaxSize()J
 
-    move-result-wide v5
+    move-result-wide v11
 
-    sub-long/2addr v3, v5
+    sub-long/2addr v8, v11
 
-    invoke-virtual {v0, v3, v4}, Lokio/Buffer;->skip(J)V
+    invoke-virtual {v0, v8, v9}, Lokio/Buffer;->skip(J)V
 
     goto :goto_2
 
@@ -571,20 +569,20 @@
 
     :cond_6
     :goto_2
-    invoke-virtual {v2}, Lokhttp3/internal/cache2/Relay;->getUpstreamPos()J
+    invoke-virtual {v4}, Lokhttp3/internal/cache2/Relay;->getUpstreamPos()J
 
-    move-result-wide v3
+    move-result-wide v8
 
-    add-long/2addr v3, v11
+    add-long/2addr v8, v2
 
-    invoke-virtual {v2, v3, v4}, Lokhttp3/internal/cache2/Relay;->setUpstreamPos(J)V
+    invoke-virtual {v4, v8, v9}, Lokhttp3/internal/cache2/Relay;->setUpstreamPos(J)V
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_3
 
     :try_start_7
-    monitor-exit v2
+    monitor-exit v4
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_2
 
@@ -601,7 +599,7 @@
 
     monitor-exit v1
 
-    return-wide v19
+    return-wide v6
 
     :catchall_4
     move-exception v0
@@ -612,7 +610,7 @@
 
     :goto_3
     :try_start_9
-    monitor-exit v2
+    monitor-exit v4
 
     throw v0
     :try_end_9
@@ -628,7 +626,7 @@
 
     invoke-virtual {v1}, Ljava/lang/Object;->notifyAll()V
 
-    sget-object v2, Lkf/A;->a:Lkf/A;
+    sget-object v2, Lnf/x;->a:Lnf/x;
     :try_end_a
     .catchall {:try_start_a .. :try_end_a} :catchall_5
 

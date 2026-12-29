@@ -4,10 +4,10 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
+.annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
-.annotation build Lcom/google/common/annotations/GwtIncompatible;
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
 .end annotation
 
 .annotation runtime Lcom/google/common/math/ElementTypesAreNonnullByDefault;
@@ -116,7 +116,7 @@
 
     iput-wide v9, v0, Lcom/google/common/math/StatsAccumulator;->max:D
 
-    goto :goto_1
+    return-void
 
     :cond_0
     add-long/2addr v11, v1
@@ -131,7 +131,7 @@
 
     if-eqz v11, :cond_1
 
-    invoke-static/range {p3 .. p4}, Lcom/google/common/primitives/Doubles;->isFinite(D)Z
+    invoke-static {v3, v4}, Lcom/google/common/primitives/Doubles;->isFinite(D)Z
 
     move-result v11
 
@@ -145,29 +145,31 @@
 
     mul-double v15, v13, v1
 
-    iget-wide v9, v0, Lcom/google/common/math/StatsAccumulator;->count:J
+    move-wide/from16 p1, v1
 
-    long-to-double v9, v9
+    iget-wide v1, v0, Lcom/google/common/math/StatsAccumulator;->count:J
 
-    div-double/2addr v15, v9
+    long-to-double v1, v1
 
-    add-double v9, v15, v11
+    div-double/2addr v15, v1
 
-    iput-wide v9, v0, Lcom/google/common/math/StatsAccumulator;->mean:D
+    add-double v1, v15, v11
+
+    iput-wide v1, v0, Lcom/google/common/math/StatsAccumulator;->mean:D
 
     iget-wide v11, v0, Lcom/google/common/math/StatsAccumulator;->sumOfSquaresOfDeltas:D
 
-    sub-double/2addr v3, v9
+    sub-double v1, v3, v1
 
-    mul-double/2addr v3, v13
+    mul-double/2addr v1, v13
 
-    mul-double/2addr v3, v1
+    mul-double v1, v1, p1
 
-    add-double/2addr v3, v5
+    add-double/2addr v1, v5
 
-    add-double/2addr v3, v11
+    add-double/2addr v1, v11
 
-    iput-wide v3, v0, Lcom/google/common/math/StatsAccumulator;->sumOfSquaresOfDeltas:D
+    iput-wide v1, v0, Lcom/google/common/math/StatsAccumulator;->sumOfSquaresOfDeltas:D
 
     goto :goto_0
 
@@ -195,15 +197,12 @@
 
     iget-wide v1, v0, Lcom/google/common/math/StatsAccumulator;->max:D
 
-    move-wide/from16 v3, p9
-
-    invoke-static {v1, v2, v3, v4}, Ljava/lang/Math;->max(DD)D
+    invoke-static {v1, v2, v9, v10}, Ljava/lang/Math;->max(DD)D
 
     move-result-wide v1
 
     iput-wide v1, v0, Lcom/google/common/math/StatsAccumulator;->max:D
 
-    :goto_1
     return-void
 .end method
 
@@ -222,7 +221,7 @@
 
     const-wide/16 v5, 0x1
 
-    if-nez v2, :cond_0
+    if-nez v2, :cond_1
 
     iput-wide v5, p0, Lcom/google/common/math/StatsAccumulator;->count:J
 
@@ -236,13 +235,14 @@
 
     move-result p1
 
-    if-nez p1, :cond_2
+    if-nez p1, :cond_0
 
     iput-wide v3, p0, Lcom/google/common/math/StatsAccumulator;->sumOfSquaresOfDeltas:D
 
-    goto :goto_1
-
     :cond_0
+    return-void
+
+    :cond_1
     add-long/2addr v0, v5
 
     iput-wide v0, p0, Lcom/google/common/math/StatsAccumulator;->count:J
@@ -251,7 +251,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     iget-wide v0, p0, Lcom/google/common/math/StatsAccumulator;->mean:D
 
@@ -259,7 +259,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     iget-wide v0, p0, Lcom/google/common/math/StatsAccumulator;->mean:D
 
@@ -279,44 +279,46 @@
 
     move-wide v2, p1
 
-    invoke-static/range {v2 .. v9}, LA/N;->a(DDDD)D
+    invoke-static/range {v2 .. v9}, LAc/u;->a(DDDD)D
 
-    move-result-wide v0
+    move-result-wide p1
 
-    iput-wide v0, p0, Lcom/google/common/math/StatsAccumulator;->sumOfSquaresOfDeltas:D
+    move-wide v0, v2
+
+    iput-wide p1, p0, Lcom/google/common/math/StatsAccumulator;->sumOfSquaresOfDeltas:D
 
     goto :goto_0
 
-    :cond_1
-    iget-wide v0, p0, Lcom/google/common/math/StatsAccumulator;->mean:D
+    :cond_2
+    move-wide v0, p1
 
-    invoke-static {v0, v1, p1, p2}, Lcom/google/common/math/StatsAccumulator;->calculateNewMeanNonFinite(DD)D
+    iget-wide p1, p0, Lcom/google/common/math/StatsAccumulator;->mean:D
 
-    move-result-wide v0
+    invoke-static {p1, p2, v0, v1}, Lcom/google/common/math/StatsAccumulator;->calculateNewMeanNonFinite(DD)D
 
-    iput-wide v0, p0, Lcom/google/common/math/StatsAccumulator;->mean:D
+    move-result-wide p1
+
+    iput-wide p1, p0, Lcom/google/common/math/StatsAccumulator;->mean:D
 
     iput-wide v3, p0, Lcom/google/common/math/StatsAccumulator;->sumOfSquaresOfDeltas:D
 
     :goto_0
-    iget-wide v0, p0, Lcom/google/common/math/StatsAccumulator;->min:D
+    iget-wide p1, p0, Lcom/google/common/math/StatsAccumulator;->min:D
 
-    invoke-static {v0, v1, p1, p2}, Ljava/lang/Math;->min(DD)D
+    invoke-static {p1, p2, v0, v1}, Ljava/lang/Math;->min(DD)D
 
-    move-result-wide v0
+    move-result-wide p1
 
-    iput-wide v0, p0, Lcom/google/common/math/StatsAccumulator;->min:D
+    iput-wide p1, p0, Lcom/google/common/math/StatsAccumulator;->min:D
 
-    iget-wide v0, p0, Lcom/google/common/math/StatsAccumulator;->max:D
+    iget-wide p1, p0, Lcom/google/common/math/StatsAccumulator;->max:D
 
-    invoke-static {v0, v1, p1, p2}, Ljava/lang/Math;->max(DD)D
+    invoke-static {p1, p2, v0, v1}, Ljava/lang/Math;->max(DD)D
 
     move-result-wide p1
 
     iput-wide p1, p0, Lcom/google/common/math/StatsAccumulator;->max:D
 
-    :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -796,9 +798,9 @@
 .end method
 
 .method public snapshot()Lcom/google/common/math/Stats;
-    .locals 12
+    .locals 11
 
-    new-instance v11, Lcom/google/common/math/Stats;
+    new-instance v0, Lcom/google/common/math/Stats;
 
     iget-wide v1, p0, Lcom/google/common/math/StatsAccumulator;->count:J
 
@@ -810,11 +812,9 @@
 
     iget-wide v9, p0, Lcom/google/common/math/StatsAccumulator;->max:D
 
-    move-object v0, v11
-
     invoke-direct/range {v0 .. v10}, Lcom/google/common/math/Stats;-><init>(JDDDD)V
 
-    return-object v11
+    return-object v0
 .end method
 
 .method public final sum()D

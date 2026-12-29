@@ -182,7 +182,7 @@
 
     if-eqz p0, :cond_0
 
-    return-object v3
+    goto :goto_1
 
     :cond_0
     const/4 p0, 0x0
@@ -196,7 +196,7 @@
 
     if-nez p1, :cond_2
 
-    return-object v8
+    goto :goto_0
 
     :cond_2
     invoke-direct {p0, v5, v8}, Lcom/google/zxing/datamatrix/detector/Detector;->transitionsBetween(Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;)I
@@ -221,9 +221,11 @@
 
     if-le p1, v0, :cond_3
 
+    :goto_0
     return-object v8
 
     :cond_3
+    :goto_1
     return-object v3
 .end method
 
@@ -370,7 +372,7 @@
 
     aput-object v7, p1, v6
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     aput-object v3, p1, v0
@@ -381,7 +383,6 @@
 
     aput-object v1, p1, v6
 
-    :goto_0
     return-object p1
 .end method
 
@@ -444,13 +445,12 @@
 
     if-gtz p0, :cond_0
 
-    goto :goto_0
+    return v3
 
     :cond_0
-    const/4 v3, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v3
+    return p0
 .end method
 
 .method private static moveAway(Lcom/google/zxing/ResultPoint;FF)Lcom/google/zxing/ResultPoint;
@@ -498,80 +498,78 @@
 .end method
 
 .method private static sampleGrid(Lcom/google/zxing/common/BitMatrix;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;II)Lcom/google/zxing/common/BitMatrix;
-    .locals 20
+    .locals 21
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/zxing/NotFoundException;
         }
     .end annotation
 
-    move-object/from16 v1, p0
-
-    move/from16 v2, p5
-
-    move/from16 v3, p6
-
     invoke-static {}, Lcom/google/zxing/common/GridSampler;->getInstance()Lcom/google/zxing/common/GridSampler;
 
-    move-result-object v0
+    move-result-object v1
 
-    move/from16 v4, p5
+    move/from16 v3, p5
 
-    int-to-float v4, v4
+    int-to-float v0, v3
 
-    const/high16 v5, 0x3f000000    # 0.5f
+    const/high16 v2, 0x3f000000    # 0.5f
 
-    sub-float v6, v4, v5
-
-    move v8, v6
+    sub-float v7, v0, v2
 
     move/from16 v4, p6
 
-    int-to-float v4, v4
+    int-to-float v0, v4
 
-    sub-float v11, v4, v5
-
-    move v9, v11
+    sub-float v10, v0, v2
 
     invoke-virtual/range {p1 .. p1}, Lcom/google/zxing/ResultPoint;->getX()F
 
-    move-result v12
+    move-result v13
 
     invoke-virtual/range {p1 .. p1}, Lcom/google/zxing/ResultPoint;->getY()F
 
-    move-result v13
+    move-result v14
 
     invoke-virtual/range {p4 .. p4}, Lcom/google/zxing/ResultPoint;->getX()F
 
-    move-result v14
+    move-result v15
 
     invoke-virtual/range {p4 .. p4}, Lcom/google/zxing/ResultPoint;->getY()F
 
-    move-result v15
+    move-result v16
 
     invoke-virtual/range {p3 .. p3}, Lcom/google/zxing/ResultPoint;->getX()F
 
-    move-result v16
+    move-result v17
 
     invoke-virtual/range {p3 .. p3}, Lcom/google/zxing/ResultPoint;->getY()F
 
-    move-result v17
+    move-result v18
 
     invoke-virtual/range {p2 .. p2}, Lcom/google/zxing/ResultPoint;->getX()F
 
-    move-result v18
+    move-result v19
 
     invoke-virtual/range {p2 .. p2}, Lcom/google/zxing/ResultPoint;->getY()F
 
-    move-result v19
+    move-result v20
 
-    const/high16 v4, 0x3f000000    # 0.5f
+    const/high16 v5, 0x3f000000    # 0.5f
 
-    const/high16 v7, 0x3f000000    # 0.5f
+    const/high16 v6, 0x3f000000    # 0.5f
 
-    const/high16 v10, 0x3f000000    # 0.5f
+    const/high16 v8, 0x3f000000    # 0.5f
 
-    invoke-virtual/range {v0 .. v19}, Lcom/google/zxing/common/GridSampler;->sampleGrid(Lcom/google/zxing/common/BitMatrix;IIFFFFFFFFFFFFFFFF)Lcom/google/zxing/common/BitMatrix;
+    const/high16 v11, 0x3f000000    # 0.5f
+
+    move v9, v7
+
+    move v12, v10
+
+    move-object/from16 v2, p0
+
+    invoke-virtual/range {v1 .. v20}, Lcom/google/zxing/common/GridSampler;->sampleGrid(Lcom/google/zxing/common/BitMatrix;IIFFFFFFFFFFFFFFFF)Lcom/google/zxing/common/BitMatrix;
 
     move-result-object v0
 
@@ -807,7 +805,7 @@
 .end method
 
 .method private transitionsBetween(Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;)I
-    .locals 18
+    .locals 17
 
     move-object/from16 v0, p0
 
@@ -881,11 +879,11 @@
 
     move/from16 v1, v16
 
-    move/from16 v17, v4
+    move/from16 v16, v4
 
     move v4, v3
 
-    move/from16 v3, v17
+    move/from16 v3, v16
 
     :cond_1
     sub-int v7, v3, v1
@@ -992,7 +990,7 @@
 
     if-ne v2, v4, :cond_9
 
-    goto :goto_8
+    return v8
 
     :cond_9
     add-int/2addr v2, v12
@@ -1005,14 +1003,13 @@
     goto :goto_5
 
     :cond_b
-    :goto_8
     return v8
 .end method
 
 
 # virtual methods
 .method public detect()Lcom/google/zxing/common/DetectorResult;
-    .locals 12
+    .locals 11
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/zxing/NotFoundException;
@@ -1049,57 +1046,57 @@
 
     const/4 v1, 0x0
 
-    aget-object v1, v0, v1
+    aget-object v4, v0, v1
 
-    const/4 v3, 0x1
+    const/4 v1, 0x1
 
-    aget-object v10, v0, v3
+    aget-object v5, v0, v1
 
-    const/4 v4, 0x2
+    const/4 v3, 0x2
 
-    aget-object v11, v0, v4
+    aget-object v6, v0, v3
 
-    aget-object v0, v0, v2
+    aget-object v7, v0, v2
 
-    invoke-direct {p0, v1, v0}, Lcom/google/zxing/datamatrix/detector/Detector;->transitionsBetween(Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;)I
+    invoke-direct {p0, v4, v7}, Lcom/google/zxing/datamatrix/detector/Detector;->transitionsBetween(Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;)I
 
-    move-result v2
+    move-result v0
 
-    add-int/lit8 v5, v2, 0x1
+    add-int/lit8 v2, v0, 0x1
 
-    invoke-direct {p0, v11, v0}, Lcom/google/zxing/datamatrix/detector/Detector;->transitionsBetween(Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;)I
+    invoke-direct {p0, v6, v7}, Lcom/google/zxing/datamatrix/detector/Detector;->transitionsBetween(Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;)I
 
-    move-result v6
+    move-result v8
 
-    add-int/lit8 v7, v6, 0x1
+    add-int/lit8 v9, v8, 0x1
 
-    and-int/lit8 v8, v5, 0x1
+    and-int/lit8 v10, v2, 0x1
 
-    if-ne v8, v3, :cond_0
+    if-ne v10, v1, :cond_0
 
-    add-int/lit8 v5, v2, 0x2
+    add-int/lit8 v2, v0, 0x2
 
     :cond_0
-    and-int/lit8 v2, v7, 0x1
+    and-int/lit8 v0, v9, 0x1
 
-    if-ne v2, v3, :cond_1
+    if-ne v0, v1, :cond_1
 
-    add-int/lit8 v7, v6, 0x2
+    add-int/lit8 v9, v8, 0x2
 
     :cond_1
-    mul-int/lit8 v2, v5, 0x4
+    mul-int/lit8 v0, v2, 0x4
 
-    mul-int/lit8 v3, v7, 0x6
+    mul-int/lit8 v1, v9, 0x6
 
-    if-ge v2, v3, :cond_2
+    if-ge v0, v1, :cond_2
 
-    mul-int/lit8 v2, v7, 0x4
+    mul-int/lit8 v0, v9, 0x4
 
-    mul-int/lit8 v3, v5, 0x6
+    mul-int/lit8 v1, v2, 0x6
 
-    if-ge v2, v3, :cond_2
+    if-ge v0, v1, :cond_2
 
-    invoke-static {v5, v7}, Ljava/lang/Math;->max(II)I
+    invoke-static {v2, v9}, Ljava/lang/Math;->max(II)I
 
     move-result v2
 
@@ -1110,34 +1107,24 @@
     goto :goto_0
 
     :cond_2
-    move v8, v5
-
-    move v9, v7
+    move v8, v2
 
     :goto_0
     iget-object v3, p0, Lcom/google/zxing/datamatrix/detector/Detector;->image:Lcom/google/zxing/common/BitMatrix;
-
-    move-object v4, v1
-
-    move-object v5, v10
-
-    move-object v6, v11
-
-    move-object v7, v0
 
     invoke-static/range {v3 .. v9}, Lcom/google/zxing/datamatrix/detector/Detector;->sampleGrid(Lcom/google/zxing/common/BitMatrix;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;Lcom/google/zxing/ResultPoint;II)Lcom/google/zxing/common/BitMatrix;
 
     move-result-object p0
 
-    new-instance v2, Lcom/google/zxing/common/DetectorResult;
+    new-instance v0, Lcom/google/zxing/common/DetectorResult;
 
-    filled-new-array {v1, v10, v11, v0}, [Lcom/google/zxing/ResultPoint;
+    filled-new-array {v4, v5, v6, v7}, [Lcom/google/zxing/ResultPoint;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-direct {v2, p0, v0}, Lcom/google/zxing/common/DetectorResult;-><init>(Lcom/google/zxing/common/BitMatrix;[Lcom/google/zxing/ResultPoint;)V
+    invoke-direct {v0, p0, v1}, Lcom/google/zxing/common/DetectorResult;-><init>(Lcom/google/zxing/common/BitMatrix;[Lcom/google/zxing/ResultPoint;)V
 
-    return-object v2
+    return-object v0
 
     :cond_3
     invoke-static {}, Lcom/google/zxing/NotFoundException;->getNotFoundInstance()Lcom/google/zxing/NotFoundException;

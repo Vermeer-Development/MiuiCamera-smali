@@ -273,11 +273,11 @@
         }
     .end annotation
 
-    new-instance v0, LA/i;
+    new-instance v0, LC/D0;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x2
 
-    invoke-direct {v0, v1}, LA/i;-><init>(I)V
+    invoke-direct {v0, v1}, LC/D0;-><init>(I)V
 
     invoke-virtual {p0, v0}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;->submit(Ljava/lang/Runnable;)Lcom/google/android/gms/tasks/Task;
 
@@ -315,7 +315,7 @@
 .end method
 
 .method public submit(Ljava/lang/Runnable;)Lcom/google/android/gms/tasks/Task;
-    .locals 5
+    .locals 4
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -341,11 +341,9 @@
 
     iget-object v2, p0, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;->executor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v3, LU1/a;
+    new-instance v3, LAc/n;
 
-    const/4 v4, 0x2
-
-    invoke-direct {v3, p1, v4}, LU1/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p1}, LAc/n;-><init>(Ljava/lang/Object;)V
 
     .line 8
     invoke-virtual {v1, v2, v3}, Lcom/google/android/gms/tasks/Task;->continueWithTask(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/Continuation;)Lcom/google/android/gms/tasks/Task;
@@ -372,7 +370,7 @@
 .end method
 
 .method public submit(Ljava/util/concurrent/Callable;)Lcom/google/android/gms/tasks/Task;
-    .locals 5
+    .locals 4
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -399,11 +397,9 @@
 
     iget-object v2, p0, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;->executor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v3, LA/z1;
+    new-instance v3, LAc/o;
 
-    const/4 v4, 0x5
-
-    invoke-direct {v3, p1, v4}, LA/z1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p1}, LAc/o;-><init>(Ljava/lang/Object;)V
 
     invoke-virtual {v1, v2, v3}, Lcom/google/android/gms/tasks/Task;->continueWithTask(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/Continuation;)Lcom/google/android/gms/tasks/Task;
 
@@ -429,7 +425,7 @@
 .end method
 
 .method public submitTask(Ljava/util/concurrent/Callable;)Lcom/google/android/gms/tasks/Task;
-    .locals 5
+    .locals 4
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -457,11 +453,9 @@
 
     iget-object v2, p0, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;->executor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v3, LA/P1;
+    new-instance v3, LAc/q;
 
-    const/4 v4, 0x6
-
-    invoke-direct {v3, p1, v4}, LA/P1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p1}, LAc/q;-><init>(Ljava/lang/Object;)V
 
     invoke-virtual {v1, v2, v3}, Lcom/google/android/gms/tasks/Task;->continueWithTask(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/Continuation;)Lcom/google/android/gms/tasks/Task;
 
@@ -521,9 +515,9 @@
 
     iget-object v2, p0, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;->executor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v3, LL2/l;
+    new-instance v3, LAc/r;
 
-    invoke-direct {v3, p1}, LL2/l;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v3, p1}, LAc/r;-><init>(Ljava/lang/Object;)V
 
     .line 8
     invoke-virtual {v1, v2, v3}, Lcom/google/android/gms/tasks/Task;->continueWithTask(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/Continuation;)Lcom/google/android/gms/tasks/Task;
@@ -587,9 +581,9 @@
 
     iget-object v2, p0, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;->executor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v3, LFd/a;
+    new-instance v3, LN2/a;
 
-    invoke-direct {v3, p1}, LFd/a;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v3, p1}, LN2/a;-><init>(Ljava/lang/Object;)V
 
     invoke-virtual {v1, v2, v3}, Lcom/google/android/gms/tasks/Task;->continueWithTask(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/Continuation;)Lcom/google/android/gms/tasks/Task;
 
@@ -597,9 +591,11 @@
 
     iget-object v1, p0, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;->executor:Ljava/util/concurrent/ExecutorService;
 
-    new-instance v2, LCa/a;
+    new-instance v2, LC/i1;
 
-    invoke-direct {v2, p2}, LCa/a;-><init>(Ljava/lang/Object;)V
+    const/4 v3, 0x4
+
+    invoke-direct {v2, p2, v3}, LC/i1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v1, v2}, Lcom/google/android/gms/tasks/Task;->continueWithTask(Ljava/util/concurrent/Executor;Lcom/google/android/gms/tasks/Continuation;)Lcom/google/android/gms/tasks/Task;
 

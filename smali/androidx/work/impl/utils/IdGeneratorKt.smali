@@ -16,7 +16,7 @@
         "nextId",
         "(Landroidx/work/impl/WorkDatabase;Ljava/lang/String;)I",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "updatePreference",
         "(Landroidx/work/impl/WorkDatabase;Ljava/lang/String;I)V",
         "Landroid/content/Context;",
@@ -99,15 +99,21 @@
 
     move-result v3
 
-    if-nez v3, :cond_0
+    if-nez v3, :cond_1
 
     invoke-interface {p0, v1}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_1
+    if-eqz v3, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-interface {p0, v1, v2}, Landroid/content/SharedPreferences;->getInt(Ljava/lang/String;I)I
 
     move-result v3
@@ -157,7 +163,6 @@
 
     invoke-interface {p1}, Landroidx/sqlite/db/SupportSQLiteDatabase;->endTransaction()V
 
-    :cond_1
     return-void
 
     :catchall_0

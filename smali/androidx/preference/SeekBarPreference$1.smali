@@ -52,7 +52,7 @@
     :cond_0
     invoke-virtual {p3, p1}, Landroidx/preference/SeekBarPreference;->syncValueInternal(Landroid/widget/SeekBar;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Landroidx/preference/SeekBarPreference$1;->this$0:Landroidx/preference/SeekBarPreference;
@@ -63,7 +63,6 @@
 
     invoke-virtual {p0, p2}, Landroidx/preference/SeekBarPreference;->updateLabelValue(I)V
 
-    :goto_0
     return-void
 .end method
 

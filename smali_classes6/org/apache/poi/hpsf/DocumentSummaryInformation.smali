@@ -84,7 +84,7 @@
 
     const-string v0, " is not yet implemented."
 
-    invoke-static {p1, v0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -144,7 +144,7 @@
 
     const/4 v1, 0x2
 
-    if-lt v0, v1, :cond_2
+    if-lt v0, v1, :cond_3
 
     new-instance v0, Lorg/apache/poi/hpsf/CustomProperties;
 
@@ -231,18 +231,17 @@
 
     move-result p0
 
-    if-eq p0, v4, :cond_3
+    if-eq p0, v4, :cond_2
 
     invoke-virtual {v0, v2}, Lorg/apache/poi/hpsf/CustomProperties;->setPure(Z)V
 
-    goto :goto_1
-
     :cond_2
-    const/4 v0, 0x0
+    return-object v0
 
     :cond_3
-    :goto_1
-    return-object v0
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
 .method public getDocparts()[B

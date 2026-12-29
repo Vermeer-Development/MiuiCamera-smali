@@ -22,7 +22,7 @@
     return-void
 .end method
 
-.method public static a(LS8/a;)V
+.method public static a(LU8/a;)V
     .locals 5
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -31,7 +31,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v1, p0, LS8/a;->a:I
+    iget v1, p0, LU8/a;->a:I
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -49,7 +49,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v1, p0, LS8/a;->a:I
+    iget v1, p0, LU8/a;->a:I
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -71,9 +71,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p0, p0, LS8/a;->b:Ljava/lang/Object;
-
-    check-cast p0, Lorg/json/JSONObject;
+    iget-object p0, p0, LU8/a;->b:Lorg/json/JSONObject;
 
     if-nez p0, :cond_0
 

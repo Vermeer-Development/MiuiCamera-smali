@@ -4,56 +4,52 @@
 
 
 # direct methods
-.method public static synthetic a()Landroid/media/metrics/PlaybackErrorEvent$Builder;
+.method public static bridge synthetic a()I
     .locals 1
 
-    new-instance v0, Landroid/media/metrics/PlaybackErrorEvent$Builder;
+    invoke-static {}, Landroid/view/WindowInsets$Type;->navigationBars()I
 
-    invoke-direct {v0}, Landroid/media/metrics/PlaybackErrorEvent$Builder;-><init>()V
+    move-result v0
 
-    return-object v0
+    return v0
 .end method
 
-.method public static bridge synthetic b(Landroid/view/ContentInfo;)Landroid/net/Uri;
+.method public static bridge synthetic b(Landroid/app/ApplicationExitInfo;)I
     .locals 0
 
-    invoke-virtual {p0}, Landroid/view/ContentInfo;->getLinkUri()Landroid/net/Uri;
+    invoke-virtual {p0}, Landroid/app/ApplicationExitInfo;->getPid()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static bridge synthetic c(Landroid/view/WindowInsetsAnimation$Bounds;)Landroid/graphics/Insets;
+    .locals 0
+
+    invoke-virtual {p0}, Landroid/view/WindowInsetsAnimation$Bounds;->getLowerBound()Landroid/graphics/Insets;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static bridge synthetic c(Landroid/media/metrics/PlaybackMetrics$Builder;J)V
-    .locals 0
-
-    invoke-virtual {p0, p1, p2}, Landroid/media/metrics/PlaybackMetrics$Builder;->setNetworkBytesRead(J)Landroid/media/metrics/PlaybackMetrics$Builder;
-
-    return-void
-.end method
-
-.method public static bridge synthetic d(Landroid/media/metrics/TrackChangeEvent$Builder;Ljava/lang/String;)V
-    .locals 0
-
-    invoke-virtual {p0, p1}, Landroid/media/metrics/TrackChangeEvent$Builder;->setContainerMimeType(Ljava/lang/String;)Landroid/media/metrics/TrackChangeEvent$Builder;
-
-    return-void
-.end method
-
-.method public static bridge synthetic e(Landroid/telephony/TelephonyManager;Ljava/util/concurrent/Executor;Landroid/telephony/TelephonyCallback;)V
-    .locals 0
-
-    invoke-virtual {p0, p1, p2}, Landroid/telephony/TelephonyManager;->registerTelephonyCallback(Ljava/util/concurrent/Executor;Landroid/telephony/TelephonyCallback;)V
-
-    return-void
-.end method
-
-.method public static bridge synthetic f(Landroid/view/TextureView;)V
+.method public static synthetic d(Landroid/graphics/PointF;)Landroid/graphics/PointF;
     .locals 1
 
-    const/4 v0, 0x0
+    new-instance v0, Landroid/graphics/PointF;
 
-    invoke-virtual {p0, v0}, Landroid/view/TextureView;->setRenderEffect(Landroid/graphics/RenderEffect;)V
+    invoke-direct {v0, p0}, Landroid/graphics/PointF;-><init>(Landroid/graphics/PointF;)V
 
-    return-void
+    return-object v0
+.end method
+
+.method public static bridge synthetic e(Landroid/view/View;)Landroid/view/WindowInsetsController;
+    .locals 0
+
+    invoke-virtual {p0}, Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController;
+
+    move-result-object p0
+
+    return-object p0
 .end method

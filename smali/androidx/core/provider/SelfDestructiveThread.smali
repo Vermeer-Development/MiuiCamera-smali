@@ -352,7 +352,7 @@
 .end method
 
 .method public postAndWait(Ljava/util/concurrent/Callable;I)Ljava/lang/Object;
-    .locals 12
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -369,65 +369,57 @@
         }
     .end annotation
 
-    new-instance v7, Ljava/util/concurrent/locks/ReentrantLock;
+    new-instance v4, Ljava/util/concurrent/locks/ReentrantLock;
 
-    invoke-direct {v7}, Ljava/util/concurrent/locks/ReentrantLock;-><init>()V
+    invoke-direct {v4}, Ljava/util/concurrent/locks/ReentrantLock;-><init>()V
 
-    invoke-virtual {v7}, Ljava/util/concurrent/locks/ReentrantLock;->newCondition()Ljava/util/concurrent/locks/Condition;
+    invoke-virtual {v4}, Ljava/util/concurrent/locks/ReentrantLock;->newCondition()Ljava/util/concurrent/locks/Condition;
 
-    move-result-object v8
+    move-result-object v6
 
-    new-instance v9, Ljava/util/concurrent/atomic/AtomicReference;
+    new-instance v2, Ljava/util/concurrent/atomic/AtomicReference;
 
-    invoke-direct {v9}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
+    invoke-direct {v2}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
 
-    new-instance v10, Ljava/util/concurrent/atomic/AtomicBoolean;
+    new-instance v5, Ljava/util/concurrent/atomic/AtomicBoolean;
 
     const/4 v0, 0x1
 
-    invoke-direct {v10, v0}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
+    invoke-direct {v5, v0}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
 
-    new-instance v11, Landroidx/core/provider/SelfDestructiveThread$3;
-
-    move-object v0, v11
+    new-instance v0, Landroidx/core/provider/SelfDestructiveThread$3;
 
     move-object v1, p0
 
-    move-object v2, v9
-
     move-object v3, p1
-
-    move-object v4, v7
-
-    move-object v5, v10
-
-    move-object v6, v8
 
     invoke-direct/range {v0 .. v6}, Landroidx/core/provider/SelfDestructiveThread$3;-><init>(Landroidx/core/provider/SelfDestructiveThread;Ljava/util/concurrent/atomic/AtomicReference;Ljava/util/concurrent/Callable;Ljava/util/concurrent/locks/ReentrantLock;Ljava/util/concurrent/atomic/AtomicBoolean;Ljava/util/concurrent/locks/Condition;)V
 
-    invoke-direct {p0, v11}, Landroidx/core/provider/SelfDestructiveThread;->post(Ljava/lang/Runnable;)V
+    invoke-direct {v1, v0}, Landroidx/core/provider/SelfDestructiveThread;->post(Ljava/lang/Runnable;)V
 
-    invoke-virtual {v7}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
+    invoke-virtual {v4}, Ljava/util/concurrent/locks/ReentrantLock;->lock()V
 
     :try_start_0
-    invoke-virtual {v10}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+    invoke-virtual {v5}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
     move-result p0
 
     if-nez p0, :cond_0
 
-    invoke-virtual {v9}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
 
     move-result-object p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-virtual {v7}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+    invoke-virtual {v4}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
 
     return-object p0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
@@ -445,7 +437,7 @@
 
     :goto_0
     :try_start_2
-    invoke-interface {v8, p0, p1}, Ljava/util/concurrent/locks/Condition;->awaitNanos(J)J
+    invoke-interface {v6, p0, p1}, Ljava/util/concurrent/locks/Condition;->awaitNanos(J)J
 
     move-result-wide p0
     :try_end_2
@@ -454,19 +446,19 @@
 
     :catch_0
     :try_start_3
-    invoke-virtual {v10}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
+    invoke-virtual {v5}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
 
     move-result p2
 
     if-nez p2, :cond_1
 
-    invoke-virtual {v9}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
 
     move-result-object p0
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
-    invoke-virtual {v7}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+    invoke-virtual {v4}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
 
     return-object p0
 
@@ -492,7 +484,7 @@
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
     :goto_1
-    invoke-virtual {v7}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
+    invoke-virtual {v4}, Ljava/util/concurrent/locks/ReentrantLock;->unlock()V
 
     throw p0
 .end method

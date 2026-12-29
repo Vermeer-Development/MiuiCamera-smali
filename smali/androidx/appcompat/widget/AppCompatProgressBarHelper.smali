@@ -133,7 +133,7 @@
     :cond_0
     invoke-virtual {v1, v3}, Landroid/graphics/drawable/Drawable;->setLevel(I)Z
 
-    move-object p1, v1
+    return-object v1
 
     :cond_1
     return-object p1
@@ -228,7 +228,7 @@
 
     invoke-interface {v0, p0}, Landroidx/core/graphics/drawable/WrappedDrawable;->setWrappedDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    goto/16 :goto_4
+    return-object p1
 
     :cond_0
     instance-of v0, p1, Landroid/graphics/drawable/LayerDrawable;
@@ -375,12 +375,11 @@
 
     invoke-direct {p0, v2, p1, v1}, Landroid/graphics/drawable/ClipDrawable;-><init>(Landroid/graphics/drawable/Drawable;II)V
 
-    move-object v2, p0
+    return-object p0
 
     :cond_7
     return-object v2
 
     :cond_8
-    :goto_4
     return-object p1
 .end method

@@ -1077,7 +1077,7 @@
 
     iput p1, p0, Landroid/app/Notification;->flags:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/core/app/NotificationCompat$Builder;->mNotification:Landroid/app/Notification;
@@ -1090,7 +1090,6 @@
 
     iput p1, p0, Landroid/app/Notification;->flags:I
 
-    :goto_0
     return-void
 .end method
 
@@ -1112,13 +1111,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1190,13 +1188,12 @@
 
     iput-object v0, p0, Landroidx/core/app/NotificationCompat$Builder;->mExtras:Landroid/os/Bundle;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {v0, p1}, Landroid/os/Bundle;->putAll(Landroid/os/Bundle;)V
 
     :cond_1
-    :goto_0
     return-object p0
 .end method
 
@@ -1725,12 +1722,11 @@
 
     iget-wide v0, p0, Landroid/app/Notification;->when:J
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     const-wide/16 v0, 0x0
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -2373,7 +2369,7 @@
 
     if-nez p1, :cond_0
 
-    return-object p0
+    goto :goto_1
 
     :cond_0
     invoke-virtual {p1}, Landroidx/core/content/pm/ShortcutInfoCompat;->getId()Ljava/lang/String;
@@ -2430,6 +2426,7 @@
     invoke-virtual {p0, p1}, Landroidx/core/app/NotificationCompat$Builder;->setContentTitle(Ljava/lang/CharSequence;)Landroidx/core/app/NotificationCompat$Builder;
 
     :cond_3
+    :goto_1
     return-object p0
 .end method
 

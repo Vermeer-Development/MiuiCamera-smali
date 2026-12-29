@@ -112,7 +112,7 @@
     .line 5
     invoke-direct {p0, p1, v2, v3}, Lcom/xiaomi/onetrack/a/c/b$a;->a(IJ)V
 
-    goto :goto_0
+    return-void
 
     .line 6
     :cond_0
@@ -130,7 +130,6 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 

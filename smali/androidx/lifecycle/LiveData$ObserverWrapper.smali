@@ -64,7 +64,7 @@
 
     if-ne p1, v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iput-boolean p1, p0, Landroidx/lifecycle/LiveData$ObserverWrapper;->mActive:Z
@@ -92,6 +92,7 @@
     invoke-virtual {p1, p0}, Landroidx/lifecycle/LiveData;->dispatchingValue(Landroidx/lifecycle/LiveData$ObserverWrapper;)V
 
     :cond_2
+    :goto_1
     return-void
 .end method
 

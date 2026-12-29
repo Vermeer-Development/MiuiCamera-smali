@@ -120,7 +120,7 @@
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_3
 
-    goto :goto_2
+    return-void
 
     :catchall_0
     move-exception p0
@@ -160,7 +160,6 @@
 
     :catch_3
     :cond_1
-    :goto_2
     return-void
 .end method
 
@@ -214,7 +213,7 @@
     .line 7
     invoke-virtual {v0, p0}, Landroid/media/MediaExtractor;->selectTrack(I)V
 
-    goto :goto_1
+    return-object v0
 
     :cond_0
     add-int/lit8 p0, p0, 0x1
@@ -222,7 +221,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-object v0
 .end method
 
@@ -373,7 +371,7 @@
 
     invoke-virtual {v0}, Landroid/media/MediaExtractor;->release()V
 
-    goto :goto_3
+    return p2
 
     :catchall_0
     move-exception p1
@@ -383,7 +381,7 @@
     :goto_0
     move-object v0, v1
 
-    goto :goto_4
+    goto :goto_3
 
     :catch_0
     move-exception p1
@@ -420,7 +418,7 @@
 
     move-object p2, p0
 
-    goto :goto_4
+    goto :goto_3
 
     :catch_2
     move-exception p1
@@ -452,15 +450,14 @@
     invoke-virtual {p2}, Landroid/media/MediaExtractor;->release()V
 
     :cond_2
-    const/4 p2, -0x1
+    const/4 p0, -0x1
 
-    :goto_3
-    return p2
+    return p0
 
     :catchall_3
     move-exception p1
 
-    :goto_4
+    :goto_3
     if-eqz v0, :cond_3
 
     invoke-virtual {v0}, Landroid/media/MediaMuxer;->stop()V

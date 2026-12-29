@@ -12,10 +12,10 @@
         "Landroid/util/AtomicFile;",
         "Lkotlin/Function1;",
         "Ljava/io/FileOutputStream;",
-        "Lkf/A;",
+        "Lnf/x;",
         "block",
         "tryWrite",
-        "(Landroid/util/AtomicFile;Lzf/l;)V",
+        "(Landroid/util/AtomicFile;LCf/l;)V",
         "",
         "array",
         "writeBytes",
@@ -74,7 +74,7 @@
 
     if-eqz p2, :cond_0
 
-    sget-object p1, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object p1, LTg/a;->b:Ljava/nio/charset/Charset;
 
     :cond_0
     invoke-static {p0, p1}, Landroidx/core/util/AtomicFileKt;->readText(Landroid/util/AtomicFile;Ljava/nio/charset/Charset;)Ljava/lang/String;
@@ -84,16 +84,16 @@
     return-object p0
 .end method
 
-.method public static final tryWrite(Landroid/util/AtomicFile;Lzf/l;)V
+.method public static final tryWrite(Landroid/util/AtomicFile;LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/util/AtomicFile;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Ljava/io/FileOutputStream;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -103,7 +103,7 @@
     move-result-object v0
 
     :try_start_0
-    invoke-interface {p1, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -166,7 +166,7 @@
 
     if-eqz p3, :cond_0
 
-    sget-object p2, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object p2, LTg/a;->b:Ljava/nio/charset/Charset;
 
     :cond_0
     invoke-static {p0, p1, p2}, Landroidx/core/util/AtomicFileKt;->writeText(Landroid/util/AtomicFile;Ljava/lang/String;Ljava/nio/charset/Charset;)V

@@ -22,18 +22,18 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LJ/b;
+    new-instance v0, LC/S1;
 
-    const/16 v1, 0xd
+    const/16 v1, 0xe
 
-    invoke-direct {v0, v1}, LJ/b;-><init>(I)V
+    invoke-direct {v0, v1}, LC/S1;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/drm/DrmSessionManager$DrmSessionReference;->EMPTY:Lcom/google/android/exoplayer2/drm/DrmSessionManager$DrmSessionReference;
 
     return-void
 .end method
 
-.method public static synthetic c()V
+.method public static synthetic a()V
     .locals 0
 
     invoke-static {}, Lcom/google/android/exoplayer2/drm/DrmSessionManager$DrmSessionReference;->lambda$static$0()V

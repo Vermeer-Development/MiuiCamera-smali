@@ -4,160 +4,113 @@
 
 
 # instance fields
-.field public a:Ljava/lang/String;
-
-.field public final b:Lua/f;
-
-.field public final c:I
-
-.field public final d:Landroid/graphics/Bitmap;
-
-.field public final e:LIc/b;
-
-.field public f:S
-
-.field public g:F
-
-.field public h:J
-
-.field public i:I
-
-.field public j:J
-
-.field public k:Landroid/location/Location;
-
-.field public l:Ljava/lang/String;
-
-.field public m:Ljava/lang/String;
-
-.field public n:Z
-
-.field public o:[B
-
-.field public p:Ljava/lang/String;
-
-.field public q:I
-
-.field public r:Lcom/xiaomi/cam/watermark/WatermarkRemover$b;
-
-.field public s:Lua/f;
-
-.field public t:Z
-
-.field public u:[F
-
-.field public v:I
-
-.field public w:Z
+.field public final a:Ljava/util/concurrent/atomic/AtomicReference;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/concurrent/atomic/AtomicReference<",
+            "Lxe/a;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(Landroid/graphics/Bitmap;LIc/b;I)V
+.method public constructor <init>()V
     .locals 2
 
-    .line 11
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 12
-    const-string v0, ""
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicReference;
 
-    iput-object v0, p0, Lua/a;->a:Ljava/lang/String;
+    const/4 v1, 0x0
 
-    .line 13
-    iput-object v0, p0, Lua/a;->l:Ljava/lang/String;
+    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
 
-    .line 14
-    iput-object v0, p0, Lua/a;->m:Ljava/lang/String;
-
-    const/4 v0, 0x0
-
-    .line 15
-    iput-object v0, p0, Lua/a;->s:Lua/f;
-
-    const/4 v1, 0x2
-
-    .line 16
-    new-array v1, v1, [F
-
-    fill-array-data v1, :array_0
-
-    iput-object v1, p0, Lua/a;->u:[F
-
-    .line 17
-    iput-object v0, p0, Lua/a;->b:Lua/f;
-
-    .line 18
-    iput p3, p0, Lua/a;->c:I
-
-    .line 19
-    iput-object p1, p0, Lua/a;->d:Landroid/graphics/Bitmap;
-
-    .line 20
-    iput-object p2, p0, Lua/a;->e:LIc/b;
+    iput-object v0, p0, Lua/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
 
     return-void
-
-    nop
-
-    :array_0
-    .array-data 4
-        0x3f800000    # 1.0f
-        0x3f800000    # 1.0f
-    .end array-data
 .end method
 
-.method public constructor <init>(Lua/f;I)V
+.method public static a(Ljava/lang/String;)Lxe/a$a;
     .locals 2
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    :try_start_0
+    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
 
-    .line 2
-    const-string v0, ""
+    invoke-virtual {p0, v0}, Ljava/lang/String;->toUpperCase(Ljava/util/Locale;)Ljava/lang/String;
 
-    iput-object v0, p0, Lua/a;->a:Ljava/lang/String;
+    move-result-object p0
 
-    .line 3
-    iput-object v0, p0, Lua/a;->l:Ljava/lang/String;
+    invoke-static {p0}, Lxe/a$a;->valueOf(Ljava/lang/String;)Lxe/a$a;
 
-    .line 4
-    iput-object v0, p0, Lua/a;->m:Ljava/lang/String;
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p0
+
+    :catch_0
+    move-exception p0
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "getEnhanceType: "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
 
     const/4 v0, 0x0
 
-    .line 5
-    iput-object v0, p0, Lua/a;->s:Lua/f;
+    new-array v0, v0, [Ljava/lang/Object;
 
-    const/4 v1, 0x2
+    const-string v1, "DocumentProcessWrapper"
 
-    .line 6
-    new-array v1, v1, [F
+    invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    fill-array-data v1, :array_0
+    sget-object p0, Lxe/a$a;->a:Lxe/a$a;
 
-    iput-object v1, p0, Lua/a;->u:[F
+    return-object p0
+.end method
 
-    .line 7
-    iput-object p1, p0, Lua/a;->b:Lua/f;
+.method public static b(I)Lxe/a$c;
+    .locals 1
 
-    .line 8
-    iput p2, p0, Lua/a;->c:I
+    if-eqz p0, :cond_2
 
-    .line 9
-    iput-object v0, p0, Lua/a;->d:Landroid/graphics/Bitmap;
+    const/16 v0, 0xb4
 
-    .line 10
-    sget-object p1, LIc/b;->a:LIc/b;
+    if-eq p0, v0, :cond_1
 
-    iput-object p1, p0, Lua/a;->e:LIc/b;
+    const/16 v0, 0x10e
 
-    return-void
+    if-eq p0, v0, :cond_0
 
-    nop
+    sget-object p0, Lxe/a$c;->b:Lxe/a$c;
 
-    :array_0
-    .array-data 4
-        0x3f800000    # 1.0f
-        0x3f800000    # 1.0f
-    .end array-data
+    return-object p0
+
+    :cond_0
+    sget-object p0, Lxe/a$c;->d:Lxe/a$c;
+
+    return-object p0
+
+    :cond_1
+    sget-object p0, Lxe/a$c;->c:Lxe/a$c;
+
+    return-object p0
+
+    :cond_2
+    sget-object p0, Lxe/a$c;->a:Lxe/a$c;
+
+    return-object p0
 .end method

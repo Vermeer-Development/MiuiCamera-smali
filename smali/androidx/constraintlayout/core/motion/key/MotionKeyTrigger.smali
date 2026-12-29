@@ -469,7 +469,7 @@
     goto/16 :goto_1
 
     :sswitch_1
-    const-string v0, "postLayout"
+    const-string/jumbo v0, "postLayout"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -613,7 +613,7 @@
     goto :goto_1
 
     :sswitch_a
-    const-string v0, "positiveCross"
+    const-string/jumbo v0, "positiveCross"
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 

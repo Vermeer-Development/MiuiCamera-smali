@@ -93,7 +93,7 @@
 
     move-result v0
 
-    const-string/jumbo v2, "scale"
+    const-string v2, "scale"
 
     invoke-virtual {p0, v2, v1}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
@@ -146,17 +146,22 @@
     :cond_0
     const/4 v1, 0x2
 
-    if-eq p0, v1, :cond_1
+    if-eq p0, v1, :cond_2
 
     const/4 v1, 0x5
 
-    if-ne p0, v1, :cond_2
+    if-ne p0, v1, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    const/4 v0, 0x1
+    return v0
 
     :cond_2
-    return v0
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
 .end method
 
 

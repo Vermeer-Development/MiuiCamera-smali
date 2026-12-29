@@ -28,9 +28,7 @@
 .method public final synthetic zzb()Ljava/util/Collection;
     .locals 0
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 .end method
@@ -75,10 +73,6 @@
 
 .method public final zzf(Ljava/lang/Object;)Ljava/util/List;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-virtual {p0, p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzbr;->zzk(Ljava/lang/Object;)Ljava/util/Collection;
 

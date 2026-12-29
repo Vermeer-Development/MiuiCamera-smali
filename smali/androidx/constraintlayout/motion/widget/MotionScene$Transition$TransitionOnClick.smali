@@ -321,13 +321,10 @@
 
     if-eq p0, p1, :cond_1
 
-    goto :goto_0
+    return v1
 
     :cond_1
-    move v1, v2
-
-    :goto_0
-    return v1
+    return v2
 
     :cond_2
     iget p2, p2, Landroidx/constraintlayout/motion/widget/MotionLayout;->mCurrentState:I
@@ -336,13 +333,13 @@
 
     if-ne p2, p1, :cond_3
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_3
-    move v1, v2
+    return v2
 
     :cond_4
-    :goto_1
+    :goto_0
     return v1
 .end method
 
@@ -365,7 +362,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_5
 
     :cond_0
     iget-object v0, p0, Landroidx/constraintlayout/motion/widget/MotionScene$Transition$TransitionOnClick;->mTransition:Landroidx/constraintlayout/motion/widget/MotionScene$Transition;
@@ -547,7 +544,7 @@
 
     invoke-virtual {p1}, Landroidx/constraintlayout/motion/widget/MotionLayout;->transitionToEnd()V
 
-    goto :goto_5
+    return-void
 
     :cond_b
     if-eqz v1, :cond_c
@@ -564,7 +561,7 @@
 
     invoke-virtual {p1}, Landroidx/constraintlayout/motion/widget/MotionLayout;->transitionToStart()V
 
-    goto :goto_5
+    return-void
 
     :cond_c
     if-eqz v3, :cond_d
@@ -583,7 +580,7 @@
 
     invoke-virtual {p1, p0}, Landroidx/constraintlayout/motion/widget/MotionLayout;->setProgress(F)V
 
-    goto :goto_5
+    return-void
 
     :cond_d
     if-eqz v1, :cond_e

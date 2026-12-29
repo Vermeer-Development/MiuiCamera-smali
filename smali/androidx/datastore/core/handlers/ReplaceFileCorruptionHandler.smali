@@ -30,11 +30,11 @@
         "Landroidx/datastore/core/CorruptionException;",
         "produceNewData",
         "<init>",
-        "(Lzf/l;)V",
+        "(LCf/l;)V",
         "ex",
         "handleCorruption",
-        "(Landroidx/datastore/core/CorruptionException;Lof/e;)Ljava/lang/Object;",
-        "Lzf/l;",
+        "(Landroidx/datastore/core/CorruptionException;Lrf/e;)Ljava/lang/Object;",
+        "LCf/l;",
         "datastore-core_release"
     }
     k = 0x1
@@ -48,10 +48,10 @@
 
 
 # instance fields
-.field private final produceNewData:Lzf/l;
+.field private final produceNewData:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroidx/datastore/core/CorruptionException;",
             "TT;>;"
         }
@@ -60,12 +60,12 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/l;)V
+.method public constructor <init>(LCf/l;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/datastore/core/CorruptionException;",
             "+TT;>;)V"
@@ -78,20 +78,20 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;->produceNewData:Lzf/l;
+    iput-object p1, p0, Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;->produceNewData:LCf/l;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public handleCorruption(Landroidx/datastore/core/CorruptionException;Lof/e;)Ljava/lang/Object;
+.method public handleCorruption(Landroidx/datastore/core/CorruptionException;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/datastore/core/CorruptionException;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -103,9 +103,9 @@
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;->produceNewData:Lzf/l;
+    iget-object p0, p0, Landroidx/datastore/core/handlers/ReplaceFileCorruptionHandler;->produceNewData:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 

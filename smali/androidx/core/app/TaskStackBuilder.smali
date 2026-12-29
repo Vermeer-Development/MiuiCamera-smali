@@ -255,16 +255,13 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
     return-object p0
 
+    :catch_0
+    move-exception p0
+
     .line 13
-    :goto_1
     const-string p1, "TaskStackBuilder"
 
     const-string v0, "Bad ComponentName while traversing activity parent metadata"
@@ -366,7 +363,7 @@
 
     if-nez v0, :cond_0
 
-    return-object v1
+    goto :goto_1
 
     :cond_0
     new-instance v2, Landroid/content/Intent;
@@ -415,6 +412,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-object v1
 .end method
 

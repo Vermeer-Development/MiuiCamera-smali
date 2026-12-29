@@ -34,75 +34,59 @@
 
 # direct methods
 .method public constructor <init>(Lcom/faceunity/core/weight/GLTextureView;IIIIII)V
-    .locals 15
+    .locals 13
 
-    move-object v0, p0
+    iput-object p1, p0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->this$0:Lcom/faceunity/core/weight/GLTextureView;
 
-    move-object/from16 v1, p1
+    const/16 v10, 0x3026
 
-    iput-object v1, v0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->this$0:Lcom/faceunity/core/weight/GLTextureView;
+    const/16 v12, 0x3038
 
-    const/16 v12, 0x3026
+    const/16 v0, 0x3024
 
-    const/16 v14, 0x3038
+    const/16 v2, 0x3023
 
-    const/16 v2, 0x3024
+    const/16 v4, 0x3022
 
-    const/16 v4, 0x3023
+    const/16 v6, 0x3021
 
-    const/16 v6, 0x3022
+    const/16 v8, 0x3025
 
-    const/16 v8, 0x3021
+    move v1, p2
 
-    const/16 v10, 0x3025
+    move/from16 v3, p3
 
-    move/from16 v3, p2
+    move/from16 v5, p4
 
-    move/from16 v5, p3
+    move/from16 v7, p5
 
-    move/from16 v7, p4
+    move/from16 v9, p6
 
-    move/from16 v9, p5
+    move/from16 v11, p7
 
-    move/from16 v11, p6
+    filled-new-array/range {v0 .. v12}, [I
 
-    move/from16 v13, p7
+    move-result-object v0
 
-    filled-new-array/range {v2 .. v14}, [I
+    invoke-direct {p0, p1, v0}, Lcom/faceunity/core/weight/GLTextureView$BaseConfigChooser;-><init>(Lcom/faceunity/core/weight/GLTextureView;[I)V
 
-    move-result-object v2
+    const/4 p1, 0x1
 
-    invoke-direct {p0, v1, v2}, Lcom/faceunity/core/weight/GLTextureView$BaseConfigChooser;-><init>(Lcom/faceunity/core/weight/GLTextureView;[I)V
+    new-array p1, p1, [I
 
-    const/4 v1, 0x1
+    iput-object p1, p0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->value:[I
 
-    new-array v1, v1, [I
+    iput p2, p0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->redSize:I
 
-    iput-object v1, v0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->value:[I
+    iput v3, p0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->greenSize:I
 
-    move/from16 v1, p2
+    iput v5, p0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->blueSize:I
 
-    iput v1, v0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->redSize:I
+    iput v7, p0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->alphaSize:I
 
-    move/from16 v1, p3
+    iput v9, p0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->depthSize:I
 
-    iput v1, v0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->greenSize:I
-
-    move/from16 v1, p4
-
-    iput v1, v0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->blueSize:I
-
-    move/from16 v1, p5
-
-    iput v1, v0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->alphaSize:I
-
-    move/from16 v1, p6
-
-    iput v1, v0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->depthSize:I
-
-    move/from16 v1, p7
-
-    iput v1, v0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->stencilSize:I
+    iput v11, p0, Lcom/faceunity/core/weight/GLTextureView$ComponentSizeChooser;->stencilSize:I
 
     return-void
 .end method

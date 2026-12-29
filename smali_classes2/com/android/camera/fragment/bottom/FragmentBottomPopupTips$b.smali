@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Lio/reactivex/Observer<",
-        "Lp2/g;",
+        "Lr2/g;",
         ">;"
     }
 .end annotation
@@ -77,7 +77,7 @@
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    invoke-static {v1}, LO/b;->e(Landroid/view/View;)V
+    invoke-static {v1}, LQ/b;->e(Landroid/view/View;)V
 
     goto :goto_0
 
@@ -133,7 +133,7 @@
         .end annotation
     .end param
 
-    check-cast p1, Lp2/g;
+    check-cast p1, Lr2/g;
 
     iget-object v0, p0, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips$b;->b:Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;
 
@@ -149,10 +149,10 @@
 
     iget-object v1, v0, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->a:Landroid/widget/FrameLayout;
 
-    invoke-static {v1}, LO/a;->d(Landroid/view/View;)V
+    invoke-static {v1}, LQ/a;->d(Landroid/view/View;)V
 
     :cond_0
-    invoke-virtual {p1}, Lp2/a;->a()I
+    invoke-virtual {p1}, Lr2/a;->a()I
 
     move-result v1
 
@@ -164,15 +164,15 @@
 
     invoke-virtual {p0, v1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v0, p1}, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->fe(Lp2/a;)Landroid/widget/ImageView;
+    invoke-virtual {v0, p1}, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->je(Lr2/a;)Landroid/widget/ImageView;
 
-    iget-object p0, p1, Lp2/g;->t:Lp2/g$b;
+    iget-object p0, p1, Lr2/g;->t:Lr2/g$b;
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {v0, p1}, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->sf(Lp2/a;)Landroid/widget/ImageView;
+    invoke-virtual {v0, p1}, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;->uf(Lr2/a;)Landroid/widget/ImageView;
 
-    invoke-interface {p0}, Lp2/g$b;->onUpdate()V
+    invoke-interface {p0}, Lr2/g$b;->onUpdate()V
 
     :cond_1
     return-void

@@ -1,0 +1,55 @@
+.class public final Lwg/w;
+.super Lwg/g;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lwg/g<",
+        "Ljava/lang/String;",
+        ">;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public final a(LSf/C;)LIg/F;
+    .locals 0
+
+    const-string p0, "module"
+
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-interface {p1}, LSf/C;->i()LPf/j;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, LPf/j;->u()LIg/N;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "\""
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, Lwg/g;->a:Ljava/lang/Object;
+
+    check-cast p0, Ljava/lang/String;
+
+    const/16 v1, 0x22
+
+    invoke-static {v1, p0, v0}, LAc/N;->c(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

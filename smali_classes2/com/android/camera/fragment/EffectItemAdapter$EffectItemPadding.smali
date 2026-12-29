@@ -48,7 +48,7 @@
 
     iput v0, p0, Lcom/android/camera/fragment/EffectItemAdapter$EffectItemPadding;->a:I
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -127,7 +127,7 @@
     :goto_1
     invoke-virtual {p1, p0, v2, v0, v2}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_3
+    return-void
 
     :cond_2
     if-nez p4, :cond_3
@@ -149,6 +149,5 @@
     :cond_4
     invoke-virtual {p1, v0, v2, p2, v2}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_3
     return-void
 .end method

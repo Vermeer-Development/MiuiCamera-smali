@@ -1,5 +1,5 @@
 .class Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV$1;
-.super Lij/j;
+.super Lmj/j;
 .source "SourceFile"
 
 
@@ -24,7 +24,7 @@
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV$1;->this$0:Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV;
 
-    invoke-direct {p0}, Lij/j;-><init>()V
+    invoke-direct {p0}, Lmj/j;-><init>()V
 
     return-void
 .end method
@@ -36,7 +36,7 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV$1;->this$0:Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV;
 
-    invoke-super {p0, p1}, Lij/j;->getInterpolation(F)F
+    invoke-super {p0, p1}, Lmj/j;->getInterpolation(F)F
 
     move-result p1
 
@@ -50,7 +50,7 @@
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setAlpha(F)V
 
-    sget-boolean p1, LG7/c;->c:Z
+    sget-boolean p1, LI7/d;->c:Z
 
     if-eqz p1, :cond_0
 

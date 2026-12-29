@@ -506,71 +506,73 @@
 
     invoke-virtual/range {v4 .. v9}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;)I
 
-    move-result v0
+    move-result p1
 
-    iget-object v1, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->h:Landroid/graphics/Rect;
+    iget-object v0, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->h:Landroid/graphics/Rect;
 
-    iget v2, v1, Landroid/graphics/Rect;->left:I
+    iget v1, v0, Landroid/graphics/Rect;->left:I
 
-    int-to-float v5, v2
+    int-to-float v5, v1
 
-    iget v2, v1, Landroid/graphics/Rect;->top:I
+    iget v1, v0, Landroid/graphics/Rect;->top:I
 
-    int-to-float v6, v2
+    int-to-float v6, v1
 
-    iget v2, v1, Landroid/graphics/Rect;->right:I
+    iget v1, v0, Landroid/graphics/Rect;->right:I
 
-    int-to-float v7, v2
+    int-to-float v7, v1
 
-    iget v1, v1, Landroid/graphics/Rect;->bottom:I
+    iget v0, v0, Landroid/graphics/Rect;->bottom:I
 
-    int-to-float v8, v1
+    int-to-float v8, v0
 
-    iget v1, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->m:I
+    iget v0, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->m:I
 
-    int-to-float v9, v1
+    int-to-float v9, v0
 
-    iget v1, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->n:I
+    iget v0, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->n:I
 
-    int-to-float v10, v1
+    int-to-float v10, v0
 
     iget-object v11, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->a:Landroid/graphics/Paint;
 
     invoke-virtual/range {v4 .. v11}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
 
-    iget-object v1, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->a:Landroid/graphics/Paint;
+    iget-object v0, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->a:Landroid/graphics/Paint;
 
-    iget-object v2, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->f:Landroid/graphics/PorterDuffXfermode;
+    iget-object v1, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->f:Landroid/graphics/PorterDuffXfermode;
 
-    invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
+    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
 
-    iget-object v1, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->o:Landroid/graphics/Bitmap;
+    iget-object v0, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->o:Landroid/graphics/Bitmap;
 
-    iget-object v2, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->h:Landroid/graphics/Rect;
+    iget-object v1, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->h:Landroid/graphics/Rect;
 
-    iget-object v4, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->a:Landroid/graphics/Paint;
+    iget-object v2, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->a:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, v1, v3, v2, v4}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+    invoke-virtual {v4, v0, v3, v1, v2}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
 
-    iget-object v1, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->a:Landroid/graphics/Paint;
+    iget-object v0, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->a:Landroid/graphics/Paint;
 
-    invoke-virtual {v1, v3}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
+    invoke-virtual {v0, v3}, Landroid/graphics/Paint;->setXfermode(Landroid/graphics/Xfermode;)Landroid/graphics/Xfermode;
 
-    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v4, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     goto :goto_1
 
     :cond_2
-    invoke-virtual {p0, p1}, Lcom/android/camera/ui/EquipStreetThumbnailView;->a(Landroid/graphics/Canvas;)V
+    move-object v4, p1
+
+    invoke-virtual {p0, v4}, Lcom/android/camera/ui/EquipStreetThumbnailView;->a(Landroid/graphics/Canvas;)V
 
     :goto_1
-    iget-object v0, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->g:Landroid/graphics/Bitmap;
+    iget-object p1, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->g:Landroid/graphics/Bitmap;
 
-    iget-object v1, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->h:Landroid/graphics/Rect;
+    iget-object v0, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->h:Landroid/graphics/Rect;
 
     iget-object p0, p0, Lcom/android/camera/ui/EquipStreetThumbnailView;->a:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, v0, v3, v1, p0}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+    invoke-virtual {v4, p1, v3, v0, p0}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
 
     return-void
 .end method
@@ -590,7 +592,7 @@
 
     invoke-super {p0, p1, p2}, Landroid/view/View;->onMeasure(II)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
@@ -697,6 +699,5 @@
 
     invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
 
-    :goto_1
     return-void
 .end method

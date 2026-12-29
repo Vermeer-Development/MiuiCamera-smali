@@ -10,9 +10,6 @@
 .field final zza:Ljava/util/Iterator;
 
 .field zzb:Ljava/util/Collection;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field final synthetic zzc:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzbi;
 

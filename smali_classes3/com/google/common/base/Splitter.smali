@@ -260,6 +260,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .line 8
     new-instance v0, Lcom/google/common/base/JdkPattern;
 
@@ -275,6 +278,9 @@
 .method public static onPattern(Ljava/lang/String;)Lcom/google/common/base/Splitter;
     .locals 0
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     invoke-static {p0}, Lcom/google/common/base/Platform;->compilePattern(Ljava/lang/String;)Lcom/google/common/base/CommonPattern;
@@ -467,8 +473,6 @@
 
 .method public withKeyValueSeparator(C)Lcom/google/common/base/Splitter$MapSplitter;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     .line 2
     invoke-static {p1}, Lcom/google/common/base/Splitter;->on(C)Lcom/google/common/base/Splitter;
@@ -484,8 +488,6 @@
 
 .method public withKeyValueSeparator(Lcom/google/common/base/Splitter;)Lcom/google/common/base/Splitter$MapSplitter;
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     .line 3
     new-instance v0, Lcom/google/common/base/Splitter$MapSplitter;
@@ -499,8 +501,6 @@
 
 .method public withKeyValueSeparator(Ljava/lang/String;)Lcom/google/common/base/Splitter$MapSplitter;
     .locals 0
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     .line 1
     invoke-static {p1}, Lcom/google/common/base/Splitter;->on(Ljava/lang/String;)Lcom/google/common/base/Splitter;

@@ -66,38 +66,32 @@
 .end method
 
 .method public final enable(Lcom/google/android/exoplayer2/RendererConfiguration;[Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/source/SampleStream;JZZJJ)V
-    .locals 9
+    .locals 7
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/ExoPlaybackException;
         }
     .end annotation
 
-    move-object v7, p0
+    iget v1, p0, Lcom/google/android/exoplayer2/NoSampleRenderer;->state:I
 
-    move v8, p6
+    const/4 v2, 0x1
 
-    iget v0, v7, Lcom/google/android/exoplayer2/NoSampleRenderer;->state:I
+    if-nez v1, :cond_0
 
-    const/4 v1, 0x1
-
-    if-nez v0, :cond_0
-
-    move v0, v1
+    move v1, v2
 
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     :goto_0
-    invoke-static {v0}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
+    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
-    move-object v0, p1
+    iput-object p1, p0, Lcom/google/android/exoplayer2/NoSampleRenderer;->configuration:Lcom/google/android/exoplayer2/RendererConfiguration;
 
-    iput-object v0, v7, Lcom/google/android/exoplayer2/NoSampleRenderer;->configuration:Lcom/google/android/exoplayer2/RendererConfiguration;
-
-    iput v1, v7, Lcom/google/android/exoplayer2/NoSampleRenderer;->state:I
+    iput v2, p0, Lcom/google/android/exoplayer2/NoSampleRenderer;->state:I
 
     invoke-virtual {p0, p6}, Lcom/google/android/exoplayer2/NoSampleRenderer;->onEnabled(Z)V
 
@@ -107,13 +101,11 @@
 
     move-object v2, p3
 
-    move-wide/from16 v3, p8
+    move-wide v3, p8
 
     move-wide/from16 v5, p10
 
     invoke-virtual/range {v0 .. v6}, Lcom/google/android/exoplayer2/NoSampleRenderer;->replaceStream([Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/source/SampleStream;JJ)V
-
-    move-wide v0, p4
 
     invoke-virtual {p0, p4, p5, p6}, Lcom/google/android/exoplayer2/NoSampleRenderer;->onPositionReset(JZ)V
 

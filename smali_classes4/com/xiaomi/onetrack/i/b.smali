@@ -104,7 +104,7 @@
     :try_end_0
     .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -112,7 +112,6 @@
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -221,7 +220,7 @@
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_2
+    return v1
 
     :catch_0
     move-exception p0
@@ -255,7 +254,7 @@
     const-string v6, "_randomIntervalSec:"
 
     .line 14
-    invoke-static {v1, v2, v4, v5, v6}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v2, v4, v5, v6}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -283,10 +282,7 @@
 
     invoke-static {v3, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    move v1, v0
-
-    :goto_2
-    return v1
+    return v0
 .end method
 
 .method public static a()Lcom/xiaomi/onetrack/i/b;
@@ -480,17 +476,22 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return v1
 
     :catch_0
     move-exception v0
 
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    return v1
+
+    :goto_1
     const-string v2, "checkAllowUpdate check error\uff1a"
 
     invoke-static {p0, v2, v0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :cond_1
-    :goto_0
     return v1
 .end method
 

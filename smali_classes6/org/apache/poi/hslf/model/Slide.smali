@@ -695,9 +695,9 @@
 
     if-ne v1, v3, :cond_2
 
-    aget-object v0, p0, v2
+    aget-object p0, p0, v2
 
-    goto :goto_3
+    return-object p0
 
     :cond_2
     add-int/lit8 v2, v2, 0x1
@@ -705,7 +705,6 @@
     goto :goto_2
 
     :cond_3
-    :goto_3
     return-object v0
 .end method
 
@@ -847,7 +846,7 @@
 
     iput-object p1, p0, Lorg/apache/poi/hslf/model/Slide;->_runs:[Lorg/apache/poi/hslf/model/TextRun;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     array-length v1, v0
@@ -866,7 +865,6 @@
 
     iput-object v2, p0, Lorg/apache/poi/hslf/model/Slide;->_runs:[Lorg/apache/poi/hslf/model/TextRun;
 
-    :goto_0
     return-void
 .end method
 
@@ -1105,7 +1103,7 @@
 
     invoke-virtual {p0, p1}, Lorg/apache/poi/hslf/record/SlideAtom;->setNotesID(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Lorg/apache/poi/hslf/model/Sheet;->_getSheetNumber()I
@@ -1114,7 +1112,6 @@
 
     invoke-virtual {p0, p1}, Lorg/apache/poi/hslf/record/SlideAtom;->setNotesID(I)V
 
-    :goto_0
     return-void
 .end method
 

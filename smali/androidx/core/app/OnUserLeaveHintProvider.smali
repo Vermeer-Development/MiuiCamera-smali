@@ -13,7 +13,7 @@
         "",
         "Ljava/lang/Runnable;",
         "listener",
-        "Lkf/A;",
+        "Lnf/x;",
         "addOnUserLeaveHintListener",
         "(Ljava/lang/Runnable;)V",
         "removeOnUserLeaveHintListener",

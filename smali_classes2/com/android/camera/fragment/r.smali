@@ -1,81 +1,97 @@
-.class public final synthetic Lcom/android/camera/fragment/r;
-.super Ljava/lang/Object;
+.class public final Lcom/android/camera/fragment/r;
+.super Lcom/android/camera/ui/TextureVideoView$c;
 .source "SourceFile"
-
-# interfaces
-.implements Lzf/l;
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Lcom/android/camera/data/data/c;
-
-.field public final synthetic c:Lkotlin/jvm/internal/z;
+.field public final synthetic a:Lcom/android/camera/fragment/FragmentBottomIntentDone;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILcom/android/camera/data/data/c;Lkotlin/jvm/internal/z;)V
+.method public constructor <init>(Lcom/android/camera/fragment/FragmentBottomIntentDone;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, Lcom/android/camera/fragment/r;->a:I
-
-    iput-object p2, p0, Lcom/android/camera/fragment/r;->b:Lcom/android/camera/data/data/c;
-
-    iput-object p3, p0, Lcom/android/camera/fragment/r;->c:Lkotlin/jvm/internal/z;
+    iput-object p1, p0, Lcom/android/camera/fragment/r;->a:Lcom/android/camera/fragment/FragmentBottomIntentDone;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final a(II)V
+    .locals 2
 
-    check-cast p1, LX3/c;
+    iget-object p0, p0, Lcom/android/camera/fragment/r;->a:Lcom/android/camera/fragment/FragmentBottomIntentDone;
 
-    const-string v0, "it"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iget v0, p0, Lcom/android/camera/fragment/r;->a:I
-
-    invoke-interface {p1, v0}, LX3/c;->updateEVState(I)V
-
-    const v0, 0x7f140f90
-
-    invoke-interface {p1, v0}, LX3/c;->notifySpecifyDataSetChange(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/r;->b:Lcom/android/camera/data/data/c;
-
-    invoke-virtual {v0}, Lcom/android/camera/data/data/c;->getDisplayTitleString()I
-
-    move-result v0
-
-    invoke-interface {p1, v0}, LX3/c;->notifySpecifyDataSetChange(I)V
-
-    iget-object p0, p0, Lcom/android/camera/fragment/r;->c:Lkotlin/jvm/internal/z;
-
-    iget-boolean p0, p0, Lkotlin/jvm/internal/z;->a:Z
-
-    if-eqz p0, :cond_0
-
-    const-class p0, Lb0/D0;
-
-    invoke-static {p0}, LA/A2;->e(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {p0}, Lcom/android/camera/fragment/FragmentBottomIntentDone;->je(Lcom/android/camera/fragment/FragmentBottomIntentDone;)Ljava/lang/String;
 
     move-result-object p0
 
-    check-cast p0, Lb0/D0;
+    const-string v0, "onInfo what = "
 
-    sget p0, LZ9/f;->pref_camera_manually_exposure_value_abbr:I
+    const-string v1, ",extra = "
 
-    invoke-interface {p1, p0}, LX3/c;->notifySpecifyDataSetChange(I)V
+    invoke-static {p1, p2, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    move-result-object p1
 
-    return-object p0
+    const/4 p2, 0x0
+
+    new-array p2, p2, [Ljava/lang/Object;
+
+    invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final h()V
+    .locals 3
+
+    iget-object p0, p0, Lcom/android/camera/fragment/r;->a:Lcom/android/camera/fragment/FragmentBottomIntentDone;
+
+    invoke-static {p0}, Lcom/android/camera/fragment/FragmentBottomIntentDone;->yd(Lcom/android/camera/fragment/FragmentBottomIntentDone;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const-string v2, "onCompletion"
+
+    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentBottomIntentDone;->wf()V
+
+    return-void
+.end method
+
+.method public final onError(II)V
+    .locals 3
+
+    iget-object p0, p0, Lcom/android/camera/fragment/r;->a:Lcom/android/camera/fragment/FragmentBottomIntentDone;
+
+    invoke-static {p0}, Lcom/android/camera/fragment/FragmentBottomIntentDone;->Rd(Lcom/android/camera/fragment/FragmentBottomIntentDone;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "onError what = "
+
+    const-string v2, ",extra = "
+
+    invoke-static {p1, p2, v1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 p2, 0x0
+
+    new-array p2, p2, [Ljava/lang/Object;
+
+    invoke-static {v0, p1, p2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentBottomIntentDone;->wf()V
+
+    return-void
 .end method

@@ -57,6 +57,8 @@
 
     move-result v2
 
+    iget-object v3, p0, Lcom/android/camera/litegallery/DefaultItemAnimator$a;->b:Lcom/android/camera/litegallery/DefaultItemAnimator;
+
     if-eqz v2, :cond_0
 
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
@@ -75,8 +77,6 @@
 
     iget v6, v2, Lcom/android/camera/litegallery/DefaultItemAnimator$j;->c:I
 
-    iget-object v3, p0, Lcom/android/camera/litegallery/DefaultItemAnimator$a;->b:Lcom/android/camera/litegallery/DefaultItemAnimator;
-
     invoke-virtual/range {v3 .. v8}, Lcom/android/camera/litegallery/DefaultItemAnimator;->animateMoveImpl(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIII)V
 
     goto :goto_0
@@ -84,9 +84,7 @@
     :cond_0
     invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
 
-    iget-object p0, p0, Lcom/android/camera/litegallery/DefaultItemAnimator$a;->b:Lcom/android/camera/litegallery/DefaultItemAnimator;
-
-    iget-object p0, p0, Lcom/android/camera/litegallery/DefaultItemAnimator;->f:Ljava/util/ArrayList;
+    iget-object p0, v3, Lcom/android/camera/litegallery/DefaultItemAnimator;->f:Ljava/util/ArrayList;
 
     invoke-virtual {p0, v0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 

@@ -30,13 +30,13 @@
 .method public final accept(Ljava/lang/Object;)V
     .locals 1
 
-    check-cast p1, LV3/v0;
+    check-cast p1, LX3/v0;
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/f;->a:Ljava/lang/String;
 
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/f;->b:I
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManuallyExtra$2;->d(Ljava/lang/String;ILV3/v0;)V
+    invoke-static {v0, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManuallyExtra$2;->d(Ljava/lang/String;ILX3/v0;)V
 
     return-void
 .end method

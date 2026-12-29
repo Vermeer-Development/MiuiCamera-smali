@@ -25,7 +25,7 @@
         "Landroid/view/animation/Animation$AnimationListener;",
         "Landroid/view/animation/Animation;",
         "animation",
-        "Lkf/A;",
+        "Lnf/x;",
         "onAnimationStart",
         "(Landroid/view/animation/Animation;)V",
         "onAnimationEnd",

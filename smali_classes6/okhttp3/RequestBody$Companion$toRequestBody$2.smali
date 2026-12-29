@@ -28,7 +28,7 @@
         "()J",
         "Lokio/BufferedSink;",
         "sink",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeTo",
         "(Lokio/BufferedSink;)V",
         "okhttp"
@@ -93,7 +93,7 @@
 .method public writeTo(Lokio/BufferedSink;)V
     .locals 2
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -258,9 +258,9 @@
 
     move-result-object v1
 
-    check-cast v1, Llj/b;
+    check-cast v1, Lpj/b;
 
-    invoke-interface {v1, p1}, Llj/b;->b(Landroid/view/MotionEvent;)V
+    invoke-interface {v1, p1}, Lpj/b;->b(Landroid/view/MotionEvent;)V
 
     goto :goto_0
 
@@ -352,9 +352,9 @@
 
     move-result-object v1
 
-    check-cast v1, Llj/b;
+    check-cast v1, Lpj/b;
 
-    invoke-interface {v1, p1}, Llj/b;->a(Z)V
+    invoke-interface {v1, p1}, Lpj/b;->a(Z)V
 
     goto :goto_0
 

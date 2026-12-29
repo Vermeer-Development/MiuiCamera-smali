@@ -1,10 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout android:id="@id/manually_item_layout" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content"
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/makeup_item_bg" android:focusable="false" android:layout_width="@dimen/bdm" android:layout_height="@dimen/bdm"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <FrameLayout android:id="@id/add_item_layout" android:layout_width="@dimen/cff" android:layout_height="@dimen/cfe" android:layout_marginTop="@dimen/cfg" android:layout_marginBottom="@dimen/cfc">
-        <com.android.camera.ui.ColorImageView android:layout_gravity="center_vertical" android:id="@id/add_item_value_image" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" style="@style/hh0" />
-        <TextView android:textSize="@dimen/cgb" android:textColor="@color/manual_workspace_add_pro_text_color" android:ellipsize="marquee" android:id="@id/add_item_value" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:textDirection="ltr" />
-        <TextView android:textSize="@dimen/cdt" android:textColor="@color/manual_workspace_add_pro_text_color" android:ellipsize="marquee" android:layout_gravity="center_vertical" android:id="@id/add_pro_item_key" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:textDirection="ltr" />
-        <TextView android:textSize="@dimen/cgb" android:textColor="@color/manual_workspace_add_pro_text_color" android:ellipsize="marquee" android:layout_gravity="center_vertical" android:id="@id/add_item_key" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:textDirection="ltr" />
-    </FrameLayout>
-</FrameLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container_wrapper" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.android.camera.ui.ColorImageView android:id="@id/makeup_item_icon" android:layout_width="@dimen/bdk" android:layout_height="@dimen/bdk" android:scaleType="center" />
+        <com.android.camera.ui.AdaptiveTextView android:textSize="@dimen/bw5" android:textColor="@color/beautycamera_beauty_advanced_item_text_normal" android:ellipsize="marquee" android:gravity="center_horizontal" android:id="@id/makeup_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/bds" android:singleLine="true" android:includeFontPadding="false" android:shadowColor="@color/alpha70_black" android:shadowRadius="@dimen/dii" android:marqueeRepeatLimit="marquee_forever" />
+    </LinearLayout>
+</LinearLayout>

@@ -91,7 +91,9 @@
 
     if-lt v1, p3, :cond_1
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v0
@@ -198,7 +200,7 @@
 .end method
 
 .method public schedule(Lcom/google/android/datatransport/runtime/TransportContext;IZ)V
-    .locals 12
+    .locals 10
 
     .line 2
     new-instance v0, Landroid/content/ComponentName;
@@ -250,7 +252,7 @@
 
     invoke-interface {p3, p1}, Lcom/google/android/datatransport/runtime/scheduling/persistence/EventStore;->getNextCallTime(Lcom/google/android/datatransport/runtime/TransportContext;)J
 
-    move-result-wide v10
+    move-result-wide v7
 
     .line 9
     iget-object v4, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/JobInfoScheduler;->config:Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/SchedulerConfig;
@@ -264,86 +266,84 @@
 
     move-result-object v6
 
-    move-wide v7, v10
-
     move v9, p2
 
     .line 11
     invoke-virtual/range {v4 .. v9}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/SchedulerConfig;->configureJob(Landroid/app/job/JobInfo$Builder;Lcom/google/android/datatransport/Priority;JI)Landroid/app/job/JobInfo$Builder;
 
-    move-result-object p3
+    move-result-object p2
 
     .line 12
-    new-instance v0, Landroid/os/PersistableBundle;
+    new-instance p3, Landroid/os/PersistableBundle;
 
-    invoke-direct {v0}, Landroid/os/PersistableBundle;-><init>()V
+    invoke-direct {p3}, Landroid/os/PersistableBundle;-><init>()V
 
     .line 13
-    const-string v4, "attemptNumber"
+    const-string v0, "attemptNumber"
 
-    invoke-virtual {v0, v4, p2}, Landroid/os/PersistableBundle;->putInt(Ljava/lang/String;I)V
+    invoke-virtual {p3, v0, v9}, Landroid/os/PersistableBundle;->putInt(Ljava/lang/String;I)V
 
     .line 14
-    const-string v4, "backendName"
+    const-string v0, "backendName"
 
     invoke-virtual {p1}, Lcom/google/android/datatransport/runtime/TransportContext;->getBackendName()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v4
 
-    invoke-virtual {v0, v4, v5}, Landroid/os/PersistableBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p3, v0, v4}, Landroid/os/PersistableBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 15
     invoke-virtual {p1}, Lcom/google/android/datatransport/runtime/TransportContext;->getPriority()Lcom/google/android/datatransport/Priority;
 
-    move-result-object v4
+    move-result-object v0
 
-    invoke-static {v4}, Lcom/google/android/datatransport/runtime/util/PriorityMapping;->toInt(Lcom/google/android/datatransport/Priority;)I
+    invoke-static {v0}, Lcom/google/android/datatransport/runtime/util/PriorityMapping;->toInt(Lcom/google/android/datatransport/Priority;)I
 
-    move-result v4
+    move-result v0
 
-    const-string/jumbo v5, "priority"
+    const-string/jumbo v4, "priority"
 
-    invoke-virtual {v0, v5, v4}, Landroid/os/PersistableBundle;->putInt(Ljava/lang/String;I)V
+    invoke-virtual {p3, v4, v0}, Landroid/os/PersistableBundle;->putInt(Ljava/lang/String;I)V
 
     .line 16
     invoke-virtual {p1}, Lcom/google/android/datatransport/runtime/TransportContext;->getExtras()[B
 
-    move-result-object v4
+    move-result-object v0
 
-    if-eqz v4, :cond_1
+    if-eqz v0, :cond_1
 
     .line 17
     invoke-virtual {p1}, Lcom/google/android/datatransport/runtime/TransportContext;->getExtras()[B
 
-    move-result-object v4
+    move-result-object v0
 
-    const/4 v5, 0x0
+    const/4 v4, 0x0
 
-    invoke-static {v4, v5}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
+    invoke-static {v0, v4}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v0
 
-    const-string v5, "extras"
+    const-string v4, "extras"
 
-    invoke-virtual {v0, v5, v4}, Landroid/os/PersistableBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p3, v4, v0}, Landroid/os/PersistableBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 18
     :cond_1
-    invoke-virtual {p3, v0}, Landroid/app/job/JobInfo$Builder;->setExtras(Landroid/os/PersistableBundle;)Landroid/app/job/JobInfo$Builder;
+    invoke-virtual {p2, p3}, Landroid/app/job/JobInfo$Builder;->setExtras(Landroid/os/PersistableBundle;)Landroid/app/job/JobInfo$Builder;
 
     .line 19
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v0
+    move-result-object p3
 
     iget-object p0, p0, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/JobInfoScheduler;->config:Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/SchedulerConfig;
 
     .line 20
     invoke-virtual {p1}, Lcom/google/android/datatransport/runtime/TransportContext;->getPriority()Lcom/google/android/datatransport/Priority;
 
-    move-result-object v2
+    move-result-object v0
 
-    invoke-virtual {p0, v2, v10, v11, p2}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/SchedulerConfig;->getScheduleDelay(Lcom/google/android/datatransport/Priority;JI)J
+    invoke-virtual {p0, v0, v7, v8, v9}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/SchedulerConfig;->getScheduleDelay(Lcom/google/android/datatransport/Priority;JI)J
 
     move-result-wide v4
 
@@ -352,16 +352,16 @@
     move-result-object p0
 
     .line 21
-    invoke-static {v10, v11}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {v7, v8}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object v0
+
+    .line 22
+    invoke-static {v9}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v2
 
-    .line 22
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p2
-
-    filled-new-array {p1, v0, p0, v2, p2}, [Ljava/lang/Object;
+    filled-new-array {p1, p3, p0, v0, v2}, [Ljava/lang/Object;
 
     move-result-object p0
 
@@ -371,7 +371,7 @@
     invoke-static {v3, p1, p0}, Lcom/google/android/datatransport/runtime/logging/Logging;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 24
-    invoke-virtual {p3}, Landroid/app/job/JobInfo$Builder;->build()Landroid/app/job/JobInfo;
+    invoke-virtual {p2}, Landroid/app/job/JobInfo$Builder;->build()Landroid/app/job/JobInfo;
 
     move-result-object p0
 

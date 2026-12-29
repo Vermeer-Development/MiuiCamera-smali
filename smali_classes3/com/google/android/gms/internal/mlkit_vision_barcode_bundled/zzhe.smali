@@ -78,9 +78,9 @@
 
     invoke-static {v0, p2, p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzhe;->zzi(III)I
 
-    move-result v0
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     new-instance p0, Ljava/lang/AssertionError;
@@ -94,19 +94,20 @@
 
     invoke-static {v0, p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzhe;->zzh(II)I
 
-    move-result v0
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/16 p0, -0xc
 
     if-le v0, p0, :cond_3
 
-    const/4 v0, -0x1
+    const/4 p0, -0x1
+
+    return p0
 
     :cond_3
-    :goto_0
     return v0
 .end method
 
@@ -149,7 +150,7 @@
 
     add-int/2addr p2, v0
 
-    goto/16 :goto_3
+    return p2
 
     :cond_1
     add-int/2addr p2, v1
@@ -404,7 +405,6 @@
     throw p0
 
     :cond_b
-    :goto_3
     return p2
 .end method
 

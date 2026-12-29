@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Landroidx/core/text/util/b;->b()[Landroid/icu/text/DateFormat$HourCycle;
+    invoke-static {}, Landroidx/appsearch/platformstorage/l;->e()[Landroid/icu/text/DateFormat$HourCycle;
 
     move-result-object v0
 
@@ -33,11 +33,9 @@
     sput-object v0, Landroidx/core/text/util/LocalePreferences$1;->$SwitchMap$android$icu$text$DateFormat$HourCycle:[I
 
     :try_start_0
-    invoke-static {}, Landroidx/core/text/util/c;->a()Landroid/icu/text/DateFormat$HourCycle;
+    invoke-static {}, Landroidx/appsearch/platformstorage/m;->a()Landroid/icu/text/DateFormat$HourCycle;
 
-    move-result-object v1
-
-    invoke-static {v1}, Landroidx/core/text/util/d;->a(Landroid/icu/text/DateFormat$HourCycle;)I
+    invoke-static {}, Landroidx/appsearch/platformstorage/n;->a()I
 
     move-result v1
 
@@ -51,11 +49,9 @@
     :try_start_1
     sget-object v0, Landroidx/core/text/util/LocalePreferences$1;->$SwitchMap$android$icu$text$DateFormat$HourCycle:[I
 
-    invoke-static {}, Landroidx/core/text/util/e;->a()Landroid/icu/text/DateFormat$HourCycle;
+    invoke-static {}, LVh/f;->a()Landroid/icu/text/DateFormat$HourCycle;
 
-    move-result-object v1
-
-    invoke-static {v1}, Landroidx/core/text/util/d;->a(Landroid/icu/text/DateFormat$HourCycle;)I
+    invoke-static {}, LVh/g;->a()I
 
     move-result v1
 
@@ -69,11 +65,9 @@
     :try_start_2
     sget-object v0, Landroidx/core/text/util/LocalePreferences$1;->$SwitchMap$android$icu$text$DateFormat$HourCycle:[I
 
-    invoke-static {}, Landroidx/core/text/util/f;->a()Landroid/icu/text/DateFormat$HourCycle;
+    invoke-static {}, LVh/h;->a()Landroid/icu/text/DateFormat$HourCycle;
 
-    move-result-object v1
-
-    invoke-static {v1}, Landroidx/core/text/util/d;->a(Landroid/icu/text/DateFormat$HourCycle;)I
+    invoke-static {}, Landroidx/core/text/util/b;->a()I
 
     move-result v1
 
@@ -87,11 +81,9 @@
     :try_start_3
     sget-object v0, Landroidx/core/text/util/LocalePreferences$1;->$SwitchMap$android$icu$text$DateFormat$HourCycle:[I
 
-    invoke-static {}, Landroidx/core/text/util/g;->a()Landroid/icu/text/DateFormat$HourCycle;
+    invoke-static {}, Landroidx/core/text/util/c;->a()Landroid/icu/text/DateFormat$HourCycle;
 
-    move-result-object v1
-
-    invoke-static {v1}, Landroidx/core/text/util/d;->a(Landroid/icu/text/DateFormat$HourCycle;)I
+    invoke-static {}, Landroidx/appcompat/app/b;->a()I
 
     move-result v1
 

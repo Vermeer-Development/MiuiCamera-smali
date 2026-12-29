@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/activity/OnBackPressedDispatcherKt;->addCallback(Landroidx/activity/OnBackPressedDispatcher;Landroidx/lifecycle/LifecycleOwner;ZLzf/l;)Landroidx/activity/OnBackPressedCallback;
+    value = Landroidx/activity/OnBackPressedDispatcherKt;->addCallback(Landroidx/activity/OnBackPressedDispatcher;Landroidx/lifecycle/LifecycleOwner;ZLCf/l;)Landroidx/activity/OnBackPressedCallback;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -20,7 +20,7 @@
     d2 = {
         "androidx/activity/OnBackPressedDispatcherKt$addCallback$callback$1",
         "Landroidx/activity/OnBackPressedCallback;",
-        "Lkf/A;",
+        "Lnf/x;",
         "handleOnBackPressed",
         "()V",
         "activity_release"
@@ -36,12 +36,12 @@
 
 
 # instance fields
-.field final synthetic $onBackPressed:Lzf/l;
+.field final synthetic $onBackPressed:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroidx/activity/OnBackPressedCallback;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -49,20 +49,20 @@
 
 
 # direct methods
-.method public constructor <init>(ZLzf/l;)V
+.method public constructor <init>(ZLCf/l;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(Z",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroidx/activity/OnBackPressedCallback;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p2, p0, Landroidx/activity/OnBackPressedDispatcherKt$addCallback$callback$1;->$onBackPressed:Lzf/l;
+    iput-object p2, p0, Landroidx/activity/OnBackPressedDispatcherKt$addCallback$callback$1;->$onBackPressed:LCf/l;
 
     invoke-direct {p0, p1}, Landroidx/activity/OnBackPressedCallback;-><init>(Z)V
 
@@ -74,9 +74,9 @@
 .method public handleOnBackPressed()V
     .locals 1
 
-    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcherKt$addCallback$callback$1;->$onBackPressed:Lzf/l;
+    iget-object v0, p0, Landroidx/activity/OnBackPressedDispatcherKt$addCallback$callback$1;->$onBackPressed:LCf/l;
 
-    invoke-interface {v0, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

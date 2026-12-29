@@ -30,7 +30,7 @@
 
     const-string v2, "errorCode"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -38,7 +38,7 @@
 
     const-string v2, "isColdCall"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -46,7 +46,7 @@
 
     const-string v2, "autoManageModelOnBackground"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -54,7 +54,7 @@
 
     const-string v2, "autoManageModelOnLowMemory"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -62,7 +62,7 @@
 
     const-string v2, "isNnApiEnabled"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -70,7 +70,7 @@
 
     const-string v2, "eventsCount"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -78,15 +78,15 @@
 
     const-string v2, "otherErrors"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
     const/16 v1, 0x8
 
-    const-string/jumbo v2, "remoteConfigValueForAcceleration"
+    const-string v2, "remoteConfigValueForAcceleration"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
@@ -94,13 +94,13 @@
 
     const-string v2, "isAccelerated"
 
-    invoke-static {v1, v0, v2}, LA/A2;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
+    invoke-static {v1, v0, v2}, LJ1/d;->d(ILcom/google/firebase/encoders/FieldDescriptor$Builder;Ljava/lang/String;)Lcom/google/firebase/encoders/FieldDescriptor$Builder;
 
     move-result-object v0
 
     const/16 v1, 0xa
 
-    invoke-static {v1, v0}, LA3/h2;->j(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
+    invoke-static {v1, v0}, LC3/A2;->h(ILcom/google/firebase/encoders/FieldDescriptor$Builder;)V
 
     return-void
 .end method

@@ -30,7 +30,7 @@
         "()V",
         "Landroidx/activity/ImmLeaksCleaner$Cleaner;",
         "cleaner$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getCleaner",
         "()Landroidx/activity/ImmLeaksCleaner$Cleaner;",
         "cleaner",
@@ -70,11 +70,11 @@
 .method public final getCleaner()Landroidx/activity/ImmLeaksCleaner$Cleaner;
     .locals 0
 
-    invoke-static {}, Landroidx/activity/ImmLeaksCleaner;->access$getCleaner$delegate$cp()Lkf/f;
+    invoke-static {}, Landroidx/activity/ImmLeaksCleaner;->access$getCleaner$delegate$cp()Lnf/e;
 
     move-result-object p0
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 

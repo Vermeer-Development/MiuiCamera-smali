@@ -13,7 +13,7 @@
         "",
         "<init>",
         "()V",
-        "Lkf/A;",
+        "Lnf/x;",
         "notifyCrashOccurred",
         "Lcom/google/firebase/sessions/SharedSessionRepository;",
         "sharedSessionRepository",

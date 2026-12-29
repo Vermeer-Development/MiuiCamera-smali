@@ -215,7 +215,7 @@
 
     sput-object v0, Lmiuix/miuixbasewidget/widget/internal/FilterSortTabView2ForegroundDrawable;->ACTIVATE_EXIT_CONFIG:Lmiuix/animation/base/AnimConfig;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
@@ -232,7 +232,6 @@
 
     sput-object v0, Lmiuix/miuixbasewidget/widget/internal/FilterSortTabView2ForegroundDrawable;->ACTIVATE_EXIT_CONFIG:Lmiuix/animation/base/AnimConfig;
 
-    :goto_0
     return-void
 
     nop
@@ -362,7 +361,7 @@
 
     if-eqz p3, :cond_0
 
-    sget-object p1, Lri/j;->StateTransitionDrawable:[I
+    sget-object p1, Lvi/j;->StateTransitionDrawable:[I
 
     invoke-virtual {p3, p2, p1, v0, v0}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
@@ -371,14 +370,14 @@
     goto :goto_0
 
     :cond_0
-    sget-object p3, Lri/j;->StateTransitionDrawable:[I
+    sget-object p3, Lvi/j;->StateTransitionDrawable:[I
 
     invoke-virtual {p1, p2, p3}, Landroid/content/res/Resources;->obtainAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
     :goto_0
-    sget p2, Lri/j;->StateTransitionDrawable_miuixDrawableTintColor:I
+    sget p2, Lvi/j;->StateTransitionDrawable_miuixDrawableTintColor:I
 
     const/high16 p3, -0x1000000
 
@@ -386,7 +385,7 @@
 
     move-result p2
 
-    sget p3, Lri/j;->StateTransitionDrawable_miuixDrawableTintRadius:I
+    sget p3, Lvi/j;->StateTransitionDrawable_miuixDrawableTintRadius:I
 
     invoke-virtual {p1, p3, v0}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
@@ -394,7 +393,7 @@
 
     iput p3, p0, Lmiuix/miuixbasewidget/widget/internal/FilterSortTabView2ForegroundDrawable;->mRadius:I
 
-    sget p3, Lri/j;->StateTransitionDrawable_normalAlpha:I
+    sget p3, Lvi/j;->StateTransitionDrawable_normalAlpha:I
 
     const/4 v0, 0x0
 
@@ -404,7 +403,7 @@
 
     iput p3, p0, Lmiuix/miuixbasewidget/widget/internal/FilterSortTabView2ForegroundDrawable;->mNormalAlpha:F
 
-    sget p3, Lri/j;->StateTransitionDrawable_pressedAlpha:I
+    sget p3, Lvi/j;->StateTransitionDrawable_pressedAlpha:I
 
     invoke-virtual {p1, p3, v0}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -412,7 +411,7 @@
 
     iput p3, p0, Lmiuix/miuixbasewidget/widget/internal/FilterSortTabView2ForegroundDrawable;->mPressedAlpha:F
 
-    sget p3, Lri/j;->StateTransitionDrawable_hoveredAlpha:I
+    sget p3, Lvi/j;->StateTransitionDrawable_hoveredAlpha:I
 
     invoke-virtual {p1, p3, v0}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -420,7 +419,7 @@
 
     iput p3, p0, Lmiuix/miuixbasewidget/widget/internal/FilterSortTabView2ForegroundDrawable;->mHoveredAlpha:F
 
-    sget p3, Lri/j;->StateTransitionDrawable_activatedAlpha:I
+    sget p3, Lvi/j;->StateTransitionDrawable_activatedAlpha:I
 
     invoke-virtual {p1, p3, v0}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -428,7 +427,7 @@
 
     iput p3, p0, Lmiuix/miuixbasewidget/widget/internal/FilterSortTabView2ForegroundDrawable;->mActivatedAlpha:F
 
-    sget p3, Lri/j;->StateTransitionDrawable_hoveredActivatedAlpha:I
+    sget p3, Lvi/j;->StateTransitionDrawable_hoveredActivatedAlpha:I
 
     invoke-virtual {p1, p3, v0}, Landroid/content/res/TypedArray;->getFloat(IF)F
 
@@ -549,19 +548,19 @@
 
     if-nez v0, :cond_2
 
-    invoke-static {}, LZh/a;->k()Z
+    invoke-static {}, Ldi/a;->k()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, LZh/a;->i()Z
+    invoke-static {}, Ldi/a;->i()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, LZh/a;->l()Z
+    invoke-static {}, Ldi/a;->l()Z
 
     move-result v0
 
@@ -606,7 +605,7 @@
     :try_start_0
     const-class v0, Landroid/graphics/drawable/Drawable;
 
-    const-string/jumbo v1, "setSmoothCornerEnabled"
+    const-string v1, "setSmoothCornerEnabled"
 
     sget-object v2, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
@@ -622,18 +621,18 @@
 
     move-result-object p1
 
-    invoke-static {v0, p0, v1, v2, p1}, LQi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
+    invoke-static {v0, p0, v1, v2, p1}, LUi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
 
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v0, "setSmoothCornerEnabled failed:"
+    const-string v0, "setSmoothCornerEnabled failed:"
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -651,7 +650,6 @@
 
     invoke-static {p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -1214,7 +1212,7 @@
 
     invoke-virtual {p1, v0, p0}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Lmiuix/miuixbasewidget/widget/internal/FilterSortTabView2ForegroundDrawable;->mRect:Landroid/graphics/RectF;
@@ -1229,7 +1227,6 @@
 
     invoke-virtual {p1, v0, v2, v1, p0}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
 
-    :goto_0
     return-void
 .end method
 

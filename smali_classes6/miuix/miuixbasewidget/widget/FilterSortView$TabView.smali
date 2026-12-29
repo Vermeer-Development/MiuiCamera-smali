@@ -42,7 +42,7 @@
 
 .field public j:Lmiuix/miuixbasewidget/widget/FilterSortView$TabView$c;
 
-.field public k:Lhj/a;
+.field public k:Llj/a;
 
 .field public final l:I
 
@@ -96,7 +96,7 @@
     iput-object v2, p0, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->a:Landroid/widget/TextView;
 
     .line 7
-    sget v2, Lri/e;->arrow:I
+    sget v2, Lvi/e;->arrow:I
 
     invoke-virtual {p0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -119,35 +119,35 @@
     invoke-virtual {v2, v3}, Landroid/view/View;->setImportantForAccessibility(I)V
 
     .line 10
-    sget v2, Lri/f;->miuix_appcompat_filter_sort_tab_view:I
+    sget v2, Lvi/f;->miuix_appcompat_filter_sort_tab_view:I
 
     if-ne v1, v2, :cond_0
 
     .line 11
-    sget-object v1, Lri/j;->FilterSortTabView:[I
+    sget-object v1, Lvi/j;->FilterSortTabView:[I
 
-    sget v2, Lri/i;->Widget_FilterSortTabView_DayNight:I
+    sget v2, Lvi/i;->Widget_FilterSortTabView_DayNight:I
 
     invoke-virtual {p1, p2, v1, p3, v2}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
     .line 12
-    sget p2, Lri/j;->FilterSortTabView_android_text:I
+    sget p2, Lvi/j;->FilterSortTabView_android_text:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
     move-result-object p2
 
     .line 13
-    sget p3, Lri/j;->FilterSortTabView_descending:I
+    sget p3, Lvi/j;->FilterSortTabView_descending:I
 
     invoke-virtual {p1, p3, v0}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     move-result p3
 
     .line 14
-    sget v0, Lri/j;->FilterSortTabView_indicatorVisibility:I
+    sget v0, Lvi/j;->FilterSortTabView_indicatorVisibility:I
 
     const/4 v1, 0x0
 
@@ -158,7 +158,7 @@
     iput v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->f:I
 
     .line 15
-    sget v0, Lri/j;->FilterSortTabView_arrowFilterSortTabView:I
+    sget v0, Lvi/j;->FilterSortTabView_arrowFilterSortTabView:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -167,7 +167,7 @@
     iput-object v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->g:Landroid/graphics/drawable/Drawable;
 
     .line 16
-    sget v0, Lri/j;->FilterSortTabView_filterSortTabViewTextColor:I
+    sget v0, Lvi/j;->FilterSortTabView_filterSortTabViewTextColor:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/TypedArray;->getColorStateList(I)Landroid/content/res/ColorStateList;
 
@@ -176,7 +176,7 @@
     iput-object v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->h:Landroid/content/res/ColorStateList;
 
     .line 17
-    sget v0, Lri/j;->FilterSortTabView_filterSortTabViewTabTextAppearance:I
+    sget v0, Lvi/j;->FilterSortTabView_filterSortTabViewTabTextAppearance:I
 
     invoke-virtual {p1, v0, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
@@ -185,7 +185,7 @@
     iput v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->l:I
 
     .line 18
-    sget v0, Lri/j;->FilterSortTabView_filterSortTabViewTabActivatedTextAppearance:I
+    sget v0, Lvi/j;->FilterSortTabView_filterSortTabViewTabActivatedTextAppearance:I
 
     invoke-virtual {p1, v0, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
@@ -242,10 +242,10 @@
     return-void
 .end method
 
-.method public static synthetic b(Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;)Lhj/a;
+.method public static synthetic b(Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;)Llj/a;
     .locals 0
 
-    invoke-direct {p0}, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->getHapticFeedbackCompat()Lhj/a;
+    invoke-direct {p0}, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->getHapticFeedbackCompat()Llj/a;
 
     move-result-object p0
 
@@ -262,25 +262,25 @@
     return-void
 .end method
 
-.method private getHapticFeedbackCompat()Lhj/a;
+.method private getHapticFeedbackCompat()Llj/a;
     .locals 2
 
-    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->k:Lhj/a;
+    iget-object v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->k:Llj/a;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lhj/a;
+    new-instance v0, Llj/a;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, Lhj/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v1}, Llj/a;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->k:Lhj/a;
+    iput-object v0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->k:Llj/a;
 
     :cond_0
-    iget-object p0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->k:Lhj/a;
+    iget-object p0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->k:Llj/a;
 
     return-object p0
 .end method
@@ -298,7 +298,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setRotationX(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->b:Landroid/widget/ImageView;
@@ -307,7 +307,6 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setRotationX(F)V
 
-    :goto_0
     return-void
 .end method
 
@@ -473,7 +472,7 @@
 
     move-result-object v0
 
-    sget v1, Lri/d;->miuix_appcompat_filter_sort_tab_view_bg_normal:I
+    sget v1, Lvi/d;->miuix_appcompat_filter_sort_tab_view_bg_normal:I
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -503,9 +502,9 @@
 
     invoke-direct {p0, p2}, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->setDescending(Z)V
 
-    new-instance p1, Lsi/b;
+    new-instance p1, Lwi/b;
 
-    invoke-direct {p1, p0}, Lsi/b;-><init>(Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;)V
+    invoke-direct {p1, p0}, Lwi/b;-><init>(Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;)V
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setOnHoverListener(Landroid/view/View$OnHoverListener;)V
 
@@ -539,7 +538,7 @@
 .method public getTabLayoutResource()I
     .locals 0
 
-    sget p0, Lri/f;->miuix_appcompat_filter_sort_tab_view:I
+    sget p0, Lvi/f;->miuix_appcompat_filter_sort_tab_view:I
 
     return p0
 .end method

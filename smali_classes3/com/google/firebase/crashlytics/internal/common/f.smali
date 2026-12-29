@@ -32,15 +32,15 @@
 
 # virtual methods
 .method public final run()V
-    .locals 4
+    .locals 3
 
-    iget-object v0, p0, Lcom/google/firebase/crashlytics/internal/common/f;->c:Ljava/lang/String;
+    iget-object v0, p0, Lcom/google/firebase/crashlytics/internal/common/f;->a:Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;
 
-    iget-object v1, p0, Lcom/google/firebase/crashlytics/internal/common/f;->a:Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;
+    iget-wide v1, p0, Lcom/google/firebase/crashlytics/internal/common/f;->b:J
 
-    iget-wide v2, p0, Lcom/google/firebase/crashlytics/internal/common/f;->b:J
+    iget-object p0, p0, Lcom/google/firebase/crashlytics/internal/common/f;->c:Ljava/lang/String;
 
-    invoke-static {v1, v2, v3, v0}, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;->e(Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;JLjava/lang/String;)V
+    invoke-static {v0, v1, v2, p0}, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;->e(Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;JLjava/lang/String;)V
 
     return-void
 .end method

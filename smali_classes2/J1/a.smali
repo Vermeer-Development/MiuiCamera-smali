@@ -3,151 +3,242 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Lr2/c$b;
+.implements Lcom/google/android/exoplayer2/util/ListenerSet$Event;
 
 
 # instance fields
 .field public final synthetic a:I
 
+.field public final synthetic b:I
+
+.field public final synthetic c:Ljava/lang/Object;
+
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public synthetic constructor <init>(ILandroid/content/Context;I)V
     .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput p1, p0, LJ1/a;->a:I
 
+    iput-object p2, p0, LJ1/a;->c:Ljava/lang/Object;
+
+    iput p3, p0, LJ1/a;->b:I
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;II)V
+    .locals 0
+
+    .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LJ1/a;->c:Ljava/lang/Object;
+
+    iput p2, p0, LJ1/a;->a:I
+
+    iput p3, p0, LJ1/a;->b:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public b(Landroid/view/View;)V
+    .locals 7
 
-    iget p0, p0, LJ1/a;->a:I
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    packed-switch p0, :pswitch_data_0
+    move-result-object v0
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->N(Landroid/view/View;)V
+    check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
 
-    return-void
+    const v1, 0x800053
 
-    :pswitch_0
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->x2(Landroid/view/View;)V
+    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    return-void
+    const v0, 0x7f0b08b8
 
-    :pswitch_1
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->T3(Landroid/view/View;)V
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    return-void
+    move-result-object v0
 
-    :pswitch_2
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->n6(Landroid/view/View;)V
+    move-object v3, v0
 
-    return-void
+    check-cast v3, Landroid/widget/ImageView;
 
-    :pswitch_3
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->H1(Landroid/view/View;)V
+    const v0, 0x7f0b08bc
 
-    return-void
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    :pswitch_4
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->Q0(Landroid/view/View;)V
+    move-result-object v0
 
-    return-void
+    move-object v4, v0
 
-    :pswitch_5
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->g0(Landroid/view/View;)V
+    check-cast v4, Lcom/android/camera/ui/StrokeAdaptiveTextView;
 
-    return-void
+    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
 
-    :pswitch_6
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->y0(Landroid/view/View;)V
+    move-result-object v0
 
-    return-void
+    invoke-interface {v0}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationCommon()Lcom/android/camera2/compat/theme/common/MiThemeOperationCommonInterface;
 
-    :pswitch_7
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    move-result-object v0
 
-    move-result-object p0
+    invoke-interface {v0}, Lcom/android/camera2/compat/theme/common/MiThemeOperationCommonInterface;->getCustomFont()Ljava/lang/String;
 
-    new-instance p1, LA3/z;
+    move-result-object v0
 
-    const/16 v0, 0x11
+    const/16 v1, 0x2bc
 
-    invoke-direct {p1, v0}, LA3/z;-><init>(I)V
+    invoke-static {v4, v0, v1}, Ls6/a;->g(Landroid/widget/TextView;Ljava/lang/String;I)Z
 
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    sget-object v0, La0/a;->f:La0/a;
 
-    return-void
+    iget-boolean v0, v0, La0/a;->b:Z
 
-    :pswitch_8
-    invoke-static {}, LV3/B;->a()LV3/B;
+    const/4 v1, 0x1
 
-    move-result-object p0
+    xor-int/2addr v0, v1
 
-    if-eqz p0, :cond_0
+    invoke-virtual {v4, v0}, Lcom/android/camera/ui/StrokeAdaptiveTextView;->setEnableStroke(Z)V
 
-    const/16 p1, 0x92
+    const/16 v0, 0xa2
 
-    invoke-interface {p0, p1}, LV3/B;->b4(I)V
+    iget v2, p0, LJ1/a;->a:I
+
+    if-ne v2, v0, :cond_1
+
+    invoke-static {}, Lcom/android/camera/data/data/j;->h1()Z
+
+    move-result v1
 
     :cond_0
-    sget-boolean p0, LG7/b;->i:Z
-
-    sget-object p0, LG7/b$b;->a:LG7/b;
-
-    invoke-virtual {p0}, LG7/b;->u1()Z
-
-    move-result p0
-
-    if-eqz p0, :cond_1
-
-    sget-boolean p0, Lk6/c;->a:Z
-
-    const-string p0, "lut_n_tone_minus"
-
-    const-string p1, "lut_n_tone_plus"
-
-    const-string v0, "lut_n_vibrance_minus"
-
-    const-string v1, "lut_n_vibrance_plus"
-
-    filled-new-array {p0, p1, v0, v1}, [Ljava/lang/String;
-
-    move-result-object p0
-
-    const/4 p1, 0x0
-
     :goto_0
-    const/4 v0, 0x4
+    move v6, v1
 
-    if-ge p1, v0, :cond_1
+    goto :goto_2
 
-    aget-object v0, p0, p1
+    :cond_1
+    const/16 v0, 0xb4
 
-    invoke-static {v0}, Lk6/c;->b(Ljava/lang/String;)V
+    if-ne v2, v0, :cond_2
 
-    add-int/lit8 p1, p1, 0x1
+    invoke-static {}, Lcom/android/camera/data/data/z;->A()Z
+
+    move-result v1
 
     goto :goto_0
 
-    :cond_1
-    return-void
+    :cond_2
+    const/16 v0, 0xab
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    if-ne v2, v0, :cond_0
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v0
+
+    iget v2, v0, Lg0/s;->s:I
+
+    invoke-virtual {v0, v2}, Lg0/s;->B(I)I
+
+    move-result v0
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v2
+
+    const-class v5, Lh0/G;
+
+    invoke-virtual {v2, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lh0/G;
+
+    if-eqz v2, :cond_3
+
+    invoke-virtual {v2, v0}, Lh0/G;->getComponentValue(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
+
+    move-result v0
+
+    const/4 v2, 0x0
+
+    cmpg-float v0, v0, v2
+
+    if-gez v0, :cond_3
+
+    move v0, v1
+
+    goto :goto_1
+
+    :cond_3
+    const/4 v0, 0x0
+
+    :goto_1
+    xor-int/2addr v1, v0
+
+    goto :goto_0
+
+    :goto_2
+    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationNewTopMenu()Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenuInterface;
+
+    move-result-object v1
+
+    iget-object v0, p0, LJ1/a;->c:Ljava/lang/Object;
+
+    move-object v5, v0
+
+    check-cast v5, Landroid/content/Context;
+
+    move-object v2, p1
+
+    invoke-interface/range {v1 .. v6}, Lcom/android/camera2/compat/theme/common/MiThemeOperationNewTopMenuInterface;->updateCustomViewEntranceItemCvlensFour(Landroid/view/View;Landroid/widget/ImageView;Landroid/widget/TextView;Landroid/content/Context;Z)V
+
+    invoke-virtual {v5}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    iget p0, p0, LJ1/a;->b:I
+
+    invoke-virtual {p1, p0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v3, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+
+    invoke-static {v2}, Lcom/android/camera/features/mode/capture/E;->e(Landroid/view/View;)V
+
+    return-void
+.end method
+
+.method public invoke(Ljava/lang/Object;)V
+    .locals 2
+
+    check-cast p1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;
+
+    iget-object v0, p0, LJ1/a;->c:Ljava/lang/Object;
+
+    check-cast v0, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
+
+    iget v1, p0, LJ1/a;->a:I
+
+    iget p0, p0, LJ1/a;->b:I
+
+    invoke-static {v0, v1, p0, p1}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->K(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IILcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
+
+    return-void
 .end method

@@ -53,19 +53,19 @@
 
     move-result-object v0
 
-    sget-object v1, Ljj/a;->b:Ljj/a$a;
+    sget-object v1, Lnj/a;->b:Lnj/a$a;
 
-    invoke-virtual {v1, v0}, LWh/m;->b(Landroid/content/Context;)Ljava/lang/Object;
+    invoke-virtual {v1, v0}, Lai/m;->b(Landroid/content/Context;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Ljj/a;
+    check-cast v0, Lnj/a;
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->a:Landroid/widget/EditText;
 
     invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
 
-    iget-object v0, v0, Ljj/a;->a:Landroid/view/inputmethod/InputMethodManager;
+    iget-object v0, v0, Lnj/a;->a:Landroid/view/inputmethod/InputMethodManager;
 
     invoke-virtual {v0, p0}, Landroid/view/inputmethod/InputMethodManager;->viewClicked(Landroid/view/View;)V
 

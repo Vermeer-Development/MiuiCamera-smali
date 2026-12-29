@@ -222,7 +222,7 @@
 
     check-cast p0, Ljava/lang/Iterable;
 
-    invoke-static {p0}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {p0}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
     move-result-object p0
 

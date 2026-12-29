@@ -22,7 +22,7 @@
         "()V",
         "Landroidx/lifecycle/LifecycleObserver;",
         "observer",
-        "Lkf/A;",
+        "Lnf/x;",
         "addObserver",
         "(Landroidx/lifecycle/LifecycleObserver;)V",
         "removeObserver",
@@ -38,9 +38,9 @@
         "getCurrentState",
         "()Landroidx/lifecycle/Lifecycle$State;",
         "currentState",
-        "LVg/B;",
+        "LYg/E;",
         "getCurrentStateFlow",
-        "()LVg/B;",
+        "()LYg/E;",
         "currentStateFlow",
         "Event",
         "State",
@@ -89,7 +89,7 @@
     return-void
 .end method
 
-.method private static final _get_currentStateFlow_$lambda$0(LVg/y;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+.method private static final _get_currentStateFlow_$lambda$0(LYg/B;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
     .locals 1
 
     const-string v0, "$mutableStateFlow"
@@ -108,15 +108,15 @@
 
     move-result-object p1
 
-    invoke-interface {p0, p1}, LVg/y;->setValue(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, LYg/B;->setValue(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public static synthetic a(LVg/C;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+.method public static synthetic a(LYg/F;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Landroidx/lifecycle/Lifecycle;->_get_currentStateFlow_$lambda$0(LVg/y;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
+    invoke-static {p0, p1, p2}, Landroidx/lifecycle/Lifecycle;->_get_currentStateFlow_$lambda$0(LYg/B;Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V
 
     return-void
 .end method
@@ -133,12 +133,12 @@
     .end annotation
 .end method
 
-.method public getCurrentStateFlow()LVg/B;
-    .locals 2
+.method public getCurrentStateFlow()LYg/E;
+    .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LVg/B<",
+            "LYg/E<",
             "Landroidx/lifecycle/Lifecycle$State;",
             ">;"
         }
@@ -148,19 +148,21 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LVg/D;->a(Ljava/lang/Object;)LVg/C;
+    invoke-static {v0}, LYg/G;->a(Ljava/lang/Object;)LYg/F;
 
     move-result-object v0
 
-    new-instance v1, Landroidx/lifecycle/b;
+    new-instance v1, LT/a;
 
-    invoke-direct {v1, v0}, Landroidx/lifecycle/b;-><init>(LVg/C;)V
+    const/4 v2, 0x1
+
+    invoke-direct {v1, v0, v2}, LT/a;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v1}, Landroidx/lifecycle/Lifecycle;->addObserver(Landroidx/lifecycle/LifecycleObserver;)V
 
-    new-instance p0, LVg/z;
+    new-instance p0, LYg/C;
 
-    invoke-direct {p0, v0}, LVg/z;-><init>(LVg/y;)V
+    invoke-direct {p0, v0}, LYg/C;-><init>(LYg/B;)V
 
     return-object p0
 .end method

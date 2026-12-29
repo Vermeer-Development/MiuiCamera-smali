@@ -31,7 +31,7 @@
         "source",
         "Landroidx/lifecycle/Lifecycle$Event;",
         "event",
-        "Lkf/A;",
+        "Lnf/x;",
         "onStateChanged",
         "(Landroidx/lifecycle/LifecycleOwner;Landroidx/lifecycle/Lifecycle$Event;)V",
         "Landroid/app/Activity;",
@@ -54,10 +54,10 @@
 # static fields
 .field public static final Companion:Landroidx/activity/ImmLeaksCleaner$Companion;
 
-.field private static final cleaner$delegate:Lkf/f;
+.field private static final cleaner$delegate:Lnf/e;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lkf/f<",
+            "Lnf/e<",
             "Landroidx/activity/ImmLeaksCleaner$Cleaner;",
             ">;"
         }
@@ -83,11 +83,11 @@
 
     sget-object v0, Landroidx/activity/ImmLeaksCleaner$Companion$cleaner$2;->INSTANCE:Landroidx/activity/ImmLeaksCleaner$Companion$cleaner$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    sput-object v0, Landroidx/activity/ImmLeaksCleaner;->cleaner$delegate:Lkf/f;
+    sput-object v0, Landroidx/activity/ImmLeaksCleaner;->cleaner$delegate:Lnf/e;
 
     return-void
 .end method
@@ -106,10 +106,10 @@
     return-void
 .end method
 
-.method public static final synthetic access$getCleaner$delegate$cp()Lkf/f;
+.method public static final synthetic access$getCleaner$delegate$cp()Lnf/e;
     .locals 1
 
-    sget-object v0, Landroidx/activity/ImmLeaksCleaner;->cleaner$delegate:Lkf/f;
+    sget-object v0, Landroidx/activity/ImmLeaksCleaner;->cleaner$delegate:Lnf/e;
 
     return-object v0
 .end method
@@ -131,7 +131,7 @@
 
     if-eq p2, p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object p0, p0, Landroidx/activity/ImmLeaksCleaner;->activity:Landroid/app/Activity;
@@ -160,7 +160,7 @@
 
     if-nez p2, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     monitor-enter p2
@@ -207,6 +207,7 @@
     invoke-virtual {p0}, Landroid/view/inputmethod/InputMethodManager;->isActive()Z
 
     :cond_4
+    :goto_0
     return-void
 
     :catchall_0

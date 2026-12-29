@@ -4,8 +4,5 @@
 
 
 # virtual methods
-.method public abstract registerProtocol()V
-.end method
-
-.method public abstract unRegisterProtocol()V
+.method public abstract overlayRect(ILandroid/graphics/Rect;)Landroid/graphics/Rect;
 .end method

@@ -11,7 +11,7 @@
     d2 = {
         "Lkotlin/Function1;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "FileMoveObserver",
         "datastore-core_release"
     }

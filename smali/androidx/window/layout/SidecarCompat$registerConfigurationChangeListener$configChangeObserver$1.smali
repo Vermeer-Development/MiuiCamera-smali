@@ -25,7 +25,7 @@
         "Landroid/content/ComponentCallbacks;",
         "Landroid/content/res/Configuration;",
         "newConfig",
-        "Lkf/A;",
+        "Lnf/x;",
         "onConfigurationChanged",
         "(Landroid/content/res/Configuration;)V",
         "onLowMemory",
@@ -78,7 +78,7 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Landroidx/window/layout/SidecarCompat$registerConfigurationChangeListener$configChangeObserver$1;->$activity:Landroid/app/Activity;
@@ -91,7 +91,6 @@
 
     invoke-interface {p1, v0, p0}, Landroidx/window/layout/ExtensionInterfaceCompat$ExtensionCallbackInterface;->onWindowLayoutChanged(Landroid/app/Activity;Landroidx/window/layout/WindowLayoutInfo;)V
 
-    :goto_0
     return-void
 .end method
 

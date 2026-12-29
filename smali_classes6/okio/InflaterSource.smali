@@ -21,7 +21,7 @@
         "<init>",
         "(Lokio/BufferedSource;Ljava/util/zip/Inflater;)V",
         "(Lokio/Source;Ljava/util/zip/Inflater;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "releaseBytesAfterInflate",
         "()V",
         "Lokio/Buffer;",
@@ -71,7 +71,7 @@
 .method public constructor <init>(Lokio/BufferedSource;Ljava/util/zip/Inflater;)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -93,7 +93,7 @@
 .method public constructor <init>(Lokio/Source;Ljava/util/zip/Inflater;)V
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -184,7 +184,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -234,7 +234,7 @@
     :cond_2
     new-instance p0, Ljava/io/EOFException;
 
-    const-string/jumbo p1, "source exhausted prematurely"
+    const-string p1, "source exhausted prematurely"
 
     invoke-direct {p0, p1}, Ljava/io/EOFException;-><init>(Ljava/lang/String;)V
 
@@ -255,7 +255,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -327,11 +327,6 @@
 
     return-wide p2
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_1
     iget p0, v2, Lokio/Segment;->pos:I
 
@@ -352,7 +347,9 @@
     :cond_2
     return-wide v0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/io/IOException;
 
     invoke-direct {p1, p0}, Ljava/io/IOException;-><init>(Ljava/lang/Throwable;)V
@@ -371,7 +368,7 @@
     :cond_4
     const-string p0, "byteCount < 0: "
 
-    invoke-static {p2, p3, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

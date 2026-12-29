@@ -28,7 +28,7 @@
 
     iget-object p0, p0, Landroidx/profileinstaller/d;->a:Ljava/lang/Runnable;
 
-    invoke-static {p0, p1, p2}, Landroidx/profileinstaller/ProfileInstallerInitializer$Choreographer16Impl;->a(Ljava/lang/Runnable;J)V
+    invoke-static {p1, p2, p0}, Landroidx/profileinstaller/ProfileInstallerInitializer$Choreographer16Impl;->a(JLjava/lang/Runnable;)V
 
     return-void
 .end method

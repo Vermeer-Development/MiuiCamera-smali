@@ -13,21 +13,21 @@
         "Lkotlin/Function4;",
         "",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "action",
         "Landroid/text/TextWatcher;",
         "doBeforeTextChanged",
-        "(Landroid/widget/TextView;Lzf/r;)Landroid/text/TextWatcher;",
+        "(Landroid/widget/TextView;LCf/r;)Landroid/text/TextWatcher;",
         "doOnTextChanged",
         "Lkotlin/Function1;",
         "Landroid/text/Editable;",
         "doAfterTextChanged",
-        "(Landroid/widget/TextView;Lzf/l;)Landroid/text/TextWatcher;",
+        "(Landroid/widget/TextView;LCf/l;)Landroid/text/TextWatcher;",
         "beforeTextChanged",
         "onTextChanged",
         "afterTextChanged",
         "addTextChangedListener",
-        "(Landroid/widget/TextView;Lzf/r;Lzf/r;Lzf/l;)Landroid/text/TextWatcher;",
+        "(Landroid/widget/TextView;LCf/r;LCf/r;LCf/l;)Landroid/text/TextWatcher;",
         "core-ktx_release"
     }
     k = 0x2
@@ -41,13 +41,13 @@
 
 
 # direct methods
-.method public static final addTextChangedListener(Landroid/widget/TextView;Lzf/r;Lzf/r;Lzf/l;)Landroid/text/TextWatcher;
+.method public static final addTextChangedListener(Landroid/widget/TextView;LCf/r;LCf/r;LCf/l;)Landroid/text/TextWatcher;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/widget/TextView;",
-            "Lzf/r<",
+            "LCf/r<",
             "-",
             "Ljava/lang/CharSequence;",
             "-",
@@ -56,9 +56,9 @@
             "Ljava/lang/Integer;",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/r<",
+            "LCf/r<",
             "-",
             "Ljava/lang/CharSequence;",
             "-",
@@ -67,12 +67,12 @@
             "Ljava/lang/Integer;",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/Editable;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/TextWatcher;"
         }
@@ -80,14 +80,14 @@
 
     new-instance v0, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;
 
-    invoke-direct {v0, p3, p1, p2}, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;-><init>(Lzf/l;Lzf/r;Lzf/r;)V
+    invoke-direct {v0, p3, p1, p2}, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;-><init>(LCf/l;LCf/r;LCf/r;)V
 
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 
     return-object v0
 .end method
 
-.method public static synthetic addTextChangedListener$default(Landroid/widget/TextView;Lzf/r;Lzf/r;Lzf/l;ILjava/lang/Object;)Landroid/text/TextWatcher;
+.method public static synthetic addTextChangedListener$default(Landroid/widget/TextView;LCf/r;LCf/r;LCf/l;ILjava/lang/Object;)Landroid/text/TextWatcher;
     .locals 0
 
     and-int/lit8 p5, p4, 0x1
@@ -113,23 +113,23 @@
     :cond_2
     new-instance p4, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;
 
-    invoke-direct {p4, p3, p1, p2}, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;-><init>(Lzf/l;Lzf/r;Lzf/r;)V
+    invoke-direct {p4, p3, p1, p2}, Landroidx/core/widget/TextViewKt$addTextChangedListener$textWatcher$1;-><init>(LCf/l;LCf/r;LCf/r;)V
 
     invoke-virtual {p0, p4}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 
     return-object p4
 .end method
 
-.method public static final doAfterTextChanged(Landroid/widget/TextView;Lzf/l;)Landroid/text/TextWatcher;
+.method public static final doAfterTextChanged(Landroid/widget/TextView;LCf/l;)Landroid/text/TextWatcher;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/widget/TextView;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/Editable;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/TextWatcher;"
         }
@@ -137,20 +137,20 @@
 
     new-instance v0, Landroidx/core/widget/TextViewKt$doAfterTextChanged$$inlined$addTextChangedListener$default$1;
 
-    invoke-direct {v0, p1}, Landroidx/core/widget/TextViewKt$doAfterTextChanged$$inlined$addTextChangedListener$default$1;-><init>(Lzf/l;)V
+    invoke-direct {v0, p1}, Landroidx/core/widget/TextViewKt$doAfterTextChanged$$inlined$addTextChangedListener$default$1;-><init>(LCf/l;)V
 
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 
     return-object v0
 .end method
 
-.method public static final doBeforeTextChanged(Landroid/widget/TextView;Lzf/r;)Landroid/text/TextWatcher;
+.method public static final doBeforeTextChanged(Landroid/widget/TextView;LCf/r;)Landroid/text/TextWatcher;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/widget/TextView;",
-            "Lzf/r<",
+            "LCf/r<",
             "-",
             "Ljava/lang/CharSequence;",
             "-",
@@ -159,7 +159,7 @@
             "Ljava/lang/Integer;",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/TextWatcher;"
         }
@@ -167,20 +167,20 @@
 
     new-instance v0, Landroidx/core/widget/TextViewKt$doBeforeTextChanged$$inlined$addTextChangedListener$default$1;
 
-    invoke-direct {v0, p1}, Landroidx/core/widget/TextViewKt$doBeforeTextChanged$$inlined$addTextChangedListener$default$1;-><init>(Lzf/r;)V
+    invoke-direct {v0, p1}, Landroidx/core/widget/TextViewKt$doBeforeTextChanged$$inlined$addTextChangedListener$default$1;-><init>(LCf/r;)V
 
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 
     return-object v0
 .end method
 
-.method public static final doOnTextChanged(Landroid/widget/TextView;Lzf/r;)Landroid/text/TextWatcher;
+.method public static final doOnTextChanged(Landroid/widget/TextView;LCf/r;)Landroid/text/TextWatcher;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/widget/TextView;",
-            "Lzf/r<",
+            "LCf/r<",
             "-",
             "Ljava/lang/CharSequence;",
             "-",
@@ -189,7 +189,7 @@
             "Ljava/lang/Integer;",
             "-",
             "Ljava/lang/Integer;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/TextWatcher;"
         }
@@ -197,7 +197,7 @@
 
     new-instance v0, Landroidx/core/widget/TextViewKt$doOnTextChanged$$inlined$addTextChangedListener$default$1;
 
-    invoke-direct {v0, p1}, Landroidx/core/widget/TextViewKt$doOnTextChanged$$inlined$addTextChangedListener$default$1;-><init>(Lzf/r;)V
+    invoke-direct {v0, p1}, Landroidx/core/widget/TextViewKt$doOnTextChanged$$inlined$addTextChangedListener$default$1;-><init>(LCf/r;)V
 
     invoke-virtual {p0, v0}, Landroid/widget/TextView;->addTextChangedListener(Landroid/text/TextWatcher;)V
 

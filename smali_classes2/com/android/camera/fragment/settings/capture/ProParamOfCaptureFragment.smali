@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public final Ug()V
+.method public final fh()V
     .locals 1
 
     iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
@@ -24,129 +24,124 @@
     return-void
 .end method
 
-.method public final Wc()V
+.method public final id()V
     .locals 10
 
     const-string v0, "pref_category_pro_parameter"
 
     const/4 v1, -0x1
 
-    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->jb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
+    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
 
-    move-result-object v0
+    move-result-object v3
 
-    iget-object v1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
+    iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
-    invoke-virtual {v1, v0}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
+    invoke-virtual {v0, v3}, Landroidx/preference/PreferenceGroup;->addPreference(Landroidx/preference/Preference;)Z
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v2, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->h6()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->j6()Z
 
-    move-result v2
+    move-result v1
 
     const/4 v9, 0x0
 
-    if-eqz v2, :cond_0
+    if-eqz v1, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
-    move-result-object v2
+    move-result-object v1
 
-    const-string v3, "pref_camera_peak_key"
+    const-string v2, "pref_camera_peak_key"
 
-    invoke-virtual {v2, v3, v9}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {v1, v2, v9}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result v5
 
     const-string v4, "pref_camera_peak_photo_key"
 
-    const v6, 0x7f140b9d
+    const v6, 0x7f140c7b
 
-    const v7, 0x7f140e42
+    const v7, 0x7f140f60
 
-    const v8, 0x7f080d04
+    const v8, 0x7f080d08
 
     move-object v2, p0
 
-    move-object v3, v0
+    invoke-virtual/range {v2 .. v8}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->yd(Landroidx/preference/PreferenceCategory;Ljava/lang/String;ZIII)V
 
-    invoke-virtual/range {v2 .. v8}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->vd(Landroidx/preference/PreferenceCategory;Ljava/lang/String;ZIII)V
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, LZ/a;->g()Le0/o;
+    move-object v2, p0
 
-    move-result-object v2
+    :goto_0
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
-    const-string v3, "pref_camera_exposure_feedback"
+    move-result-object p0
 
-    invoke-virtual {v2, v3, v9}, Lea/a;->g(Ljava/lang/String;Z)Z
+    const-string v1, "pref_camera_exposure_feedback"
+
+    invoke-virtual {p0, v1, v9}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result v5
 
     const-string v4, "pref_camera_exposure_feedback_photo_key"
 
-    const v6, 0x7f140b9c
+    const v6, 0x7f140c7a
 
-    const v7, 0x7f140e3c
+    const v7, 0x7f140f56
 
-    const v8, 0x7f080d01
+    const v8, 0x7f080d05
 
-    move-object v2, p0
+    invoke-virtual/range {v2 .. v8}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->yd(Landroidx/preference/PreferenceCategory;Ljava/lang/String;ZIII)V
 
-    move-object v3, v0
+    invoke-static {}, LH3/f;->V()LH3/f;
 
-    invoke-virtual/range {v2 .. v8}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->vd(Landroidx/preference/PreferenceCategory;Ljava/lang/String;ZIII)V
+    move-result-object p0
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-virtual {p0}, LH3/f;->a0()Lb6/c;
 
-    move-result-object v2
+    move-result-object p0
 
-    invoke-virtual {v2}, LF3/f;->a0()LZ5/d;
+    invoke-static {p0}, Lb6/d;->U1(Lb6/c;)Z
 
-    move-result-object v2
+    move-result p0
 
-    invoke-static {v2}, LZ5/e;->X1(LZ5/d;)Z
+    if-eqz p0, :cond_1
 
-    move-result v2
+    iget-object p0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    if-eqz v2, :cond_1
+    invoke-virtual {p0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->h5()Z
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    move-result p0
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->f5()Z
+    if-eqz p0, :cond_1
 
-    move-result v1
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
-    if-eqz v1, :cond_1
+    move-result-object p0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    const-string v0, "pref_camera_pro_video_histogram"
 
-    move-result-object v1
+    const/4 v1, 0x1
 
-    const-string v2, "pref_camera_pro_video_histogram"
-
-    const/4 v3, 0x1
-
-    invoke-virtual {v1, v2, v3}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {p0, v0, v1}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result v5
 
-    const v7, 0x7f140e3d
+    const v7, 0x7f140f57
 
     const-string v4, "pref_camera_pro_video_histogram_photo_key"
 
-    const v6, 0x7f140aa9
+    const v6, 0x7f140b80
 
-    move-object v2, p0
-
-    move-object v3, v0
-
-    invoke-virtual/range {v2 .. v7}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZII)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual/range {v2 .. v7}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Tc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZII)Landroidx/preference/CheckBoxPreference;
 
     :cond_1
     return-void
@@ -164,10 +159,10 @@
     return p0
 .end method
 
-.method public final sf()I
+.method public final uf()I
     .locals 0
 
-    const p0, 0x7f140e3f
+    const p0, 0x7f140f5b
 
     return p0
 .end method

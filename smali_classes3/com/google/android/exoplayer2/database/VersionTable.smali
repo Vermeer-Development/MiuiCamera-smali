@@ -128,11 +128,6 @@
 
     return v1
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_1
     :try_start_3
     invoke-interface {p0}, Landroid/database/Cursor;->moveToNext()Z
@@ -153,7 +148,9 @@
     return p1
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     if-eqz p0, :cond_2
 
@@ -165,7 +162,9 @@
     goto :goto_0
 
     :catchall_1
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     :try_start_6
     invoke-virtual {p1, p0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
@@ -176,7 +175,11 @@
     :try_end_6
     .catch Landroid/database/SQLException; {:try_start_6 .. :try_end_6} :catch_0
 
-    :goto_1
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
     new-instance p1, Lcom/google/android/exoplayer2/database/DatabaseIOException;
 
     invoke-direct {p1, p0}, Lcom/google/android/exoplayer2/database/DatabaseIOException;-><init>(Landroid/database/SQLException;)V

@@ -377,7 +377,7 @@
 
     invoke-interface {p2, v0, p0}, Lcom/google/protobuf/Writer;->writeFixed32(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/RuntimeException;
@@ -407,7 +407,7 @@
 
     invoke-interface {p2, v0}, Lcom/google/protobuf/Writer;->writeEndGroup(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-interface {p2, v0}, Lcom/google/protobuf/Writer;->writeEndGroup(I)V
@@ -418,14 +418,14 @@
 
     invoke-interface {p2, v0}, Lcom/google/protobuf/Writer;->writeStartGroup(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     check-cast p1, Lcom/google/protobuf/ByteString;
 
     invoke-interface {p2, v0, p1}, Lcom/google/protobuf/Writer;->writeBytes(ILcom/google/protobuf/ByteString;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     check-cast p1, Ljava/lang/Long;
@@ -436,7 +436,7 @@
 
     invoke-interface {p2, v0, p0, p1}, Lcom/google/protobuf/Writer;->writeFixed64(IJ)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     check-cast p1, Ljava/lang/Long;
@@ -447,7 +447,6 @@
 
     invoke-interface {p2, v0, p0, p1}, Lcom/google/protobuf/Writer;->writeInt64(IJ)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1311,7 +1310,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_2
 
     .line 14
     :cond_0
@@ -1371,5 +1370,6 @@
     goto :goto_1
 
     :cond_2
+    :goto_2
     return-void
 .end method

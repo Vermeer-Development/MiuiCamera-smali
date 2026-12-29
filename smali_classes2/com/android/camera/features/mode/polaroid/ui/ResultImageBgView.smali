@@ -86,7 +86,7 @@
 
     invoke-static {v1, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Ls0/e;->t()Z
+    invoke-static {}, Lu0/d;->t()Z
 
     move-result p1
 

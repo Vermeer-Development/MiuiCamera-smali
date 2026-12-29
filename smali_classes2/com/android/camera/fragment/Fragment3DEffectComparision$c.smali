@@ -41,7 +41,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/Fragment3DEffectComparision;->e:Landroid/widget/TextView;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/Fragment3DEffectComparision;->J9(Landroid/view/View;)V
+    invoke-static {p0}, Lcom/android/camera/fragment/Fragment3DEffectComparision;->V9(Landroid/view/View;)V
 
     return-void
 .end method

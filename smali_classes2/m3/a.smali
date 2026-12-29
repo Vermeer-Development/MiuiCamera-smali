@@ -1,897 +1,857 @@
-.class public final Lm3/a;
+.class public abstract Lm3/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/google/android/exoplayer2/Player$Listener;
-
-
-# static fields
-.field public static final k:Ljava/lang/String;
+.implements Lm3/g;
 
 
 # instance fields
-.field public a:Lcom/google/android/exoplayer2/ExoPlayer;
+.field public final a:Landroid/graphics/Rect;
 
-.field public b:Lcom/android/camera/litegallery/a;
+.field public final b:[I
 
-.field public c:Landroidx/fragment/app/FragmentActivity;
+.field public final c:[I
 
-.field public d:Landroid/view/SurfaceView;
+.field public d:[I
 
-.field public e:Landroid/widget/Button;
+.field public e:[I
 
-.field public f:Landroid/widget/ImageView;
+.field public final f:[I
 
-.field public g:Landroid/os/Handler;
-
-.field public h:Ljava/util/concurrent/ScheduledExecutorService;
-
-.field public i:Ljava/util/concurrent/ScheduledFuture;
+.field public g:Ljava/util/Map;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljava/util/concurrent/ScheduledFuture<",
-            "*>;"
+            "Ljava/util/Map<",
+            "Ljava/lang/Integer;",
+            "Landroid/graphics/Rect;",
+            ">;"
         }
     .end annotation
 .end field
 
-.field public j:Lhd/d;
+.field public h:I
+
+.field public final i:Ln3/a;
+
+.field public final j:LX3/a0;
+
+.field public final k:Lu0/f;
+
+.field public l:LS3/a;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    sget-object v0, Lcom/android/camera/litegallery/b;->a:Ljava/lang/String;
-
-    const-string v0, "LGal_"
-
-    const-string v1, "ExoPlayerManager"
-
-    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    sput-object v0, Lm3/a;->k:Ljava/lang/String;
-
-    return-void
-.end method
-
-.method public static b(Lcom/android/camera/litegallery/a;)Z
+.method public constructor <init>(Lm3/i;)V
     .locals 3
 
-    invoke-static {p0}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result-object v0
+    iget-object v0, p1, Lm3/i;->b:Landroid/graphics/Rect;
 
-    new-instance v1, LA/x;
+    iput-object v0, p0, Lm3/a;->a:Landroid/graphics/Rect;
 
-    const/16 v2, 0x1c
+    iget v0, p1, Lm3/i;->d:I
 
-    invoke-direct {v1, v2}, LA/x;-><init>(I)V
+    iput v0, p0, Lm3/a;->h:I
 
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+    iget-object v0, p1, Lm3/i;->h:LX3/a0;
 
-    move-result-object v0
+    iput-object v0, p0, Lm3/a;->j:LX3/a0;
 
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    iget-object v0, p1, Lm3/i;->i:Lu0/f;
 
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    iput-object v0, p0, Lm3/a;->k:Lu0/f;
 
-    move-result-object v0
+    iget-object p1, p1, Lm3/i;->j:LS3/a;
 
-    check-cast v0, Ljava/lang/Boolean;
+    iput-object p1, p0, Lm3/a;->l:LS3/a;
 
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+    const/16 p1, 0x1e
 
-    move-result v0
+    filled-new-array {p1}, [I
 
-    if-nez v0, :cond_1
+    move-result-object p1
 
-    iget p0, p0, Lcom/android/camera/litegallery/a;->b:I
+    iput-object p1, p0, Lm3/a;->c:[I
 
-    const/16 v0, 0xa
+    const/16 p1, 0x1f
 
-    if-ne p0, v0, :cond_0
+    const/16 v0, 0x14
 
-    goto :goto_0
+    const/4 v1, 0x5
 
-    :cond_0
-    const/4 p0, 0x0
+    const/16 v2, 0xb
 
-    goto :goto_1
+    filled-new-array {p1, v0, v1, v2}, [I
 
-    :cond_1
-    :goto_0
-    const/4 p0, 0x1
+    move-result-object p1
 
-    :goto_1
-    return p0
+    iput-object p1, p0, Lm3/a;->d:[I
+
+    const/16 p1, 0x9
+
+    filled-new-array {p1}, [I
+
+    move-result-object p1
+
+    iput-object p1, p0, Lm3/a;->f:[I
+
+    const/16 p1, 0xc
+
+    filled-new-array {p1}, [I
+
+    move-result-object p1
+
+    iput-object p1, p0, Lm3/a;->b:[I
+
+    invoke-virtual {p0}, Lm3/a;->g()Ln3/a;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lm3/a;->i:Ln3/a;
+
+    return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lcom/android/camera/litegallery/a;Z)V
-    .locals 4
+.method public a()Landroid/graphics/Rect;
+    .locals 0
 
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    new-array v1, v0, [Ljava/lang/Object;
+    return-object p0
+.end method
 
-    const-string v2, "handlePlayVideo"
+.method public c(Lm3/g;)Z
+    .locals 0
 
-    sget-object v3, Lm3/a;->k:Ljava/lang/String;
+    invoke-interface {p0}, Lm3/g;->R()Lm3/k;
 
-    invoke-static {v3, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    move-result-object p0
 
-    iget-object v1, p1, Lcom/android/camera/litegallery/a;->c:Landroid/net/Uri;
-
-    if-eqz p2, :cond_1
-
-    invoke-static {p1}, Lm3/a;->b(Lcom/android/camera/litegallery/a;)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    iput-boolean v0, p1, Lcom/android/camera/litegallery/a;->g:Z
-
-    const-string p1, "playVideo uri: "
-
-    invoke-static {v1, p1}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-interface {p1}, Lm3/g;->R()Lm3/k;
 
     move-result-object p1
 
-    new-array p2, v0, [Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
-    invoke-static {v3, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    move-result p0
 
-    iget-object p1, p0, Lm3/a;->d:Landroid/view/SurfaceView;
-
-    invoke-virtual {p1, v0}, Landroid/view/SurfaceView;->setVisibility(I)V
-
-    new-instance p2, Lcom/google/android/exoplayer2/ExoPlayer$Builder;
-
-    iget-object v0, p0, Lm3/a;->c:Landroidx/fragment/app/FragmentActivity;
-
-    invoke-direct {p2, v0}, Lcom/google/android/exoplayer2/ExoPlayer$Builder;-><init>(Landroid/content/Context;)V
-
-    invoke-virtual {p2}, Lcom/google/android/exoplayer2/ExoPlayer$Builder;->build()Lcom/google/android/exoplayer2/ExoPlayer;
-
-    move-result-object p2
-
-    iput-object p2, p0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
-
-    invoke-interface {p2, p1}, Lcom/google/android/exoplayer2/Player;->setVideoSurfaceView(Landroid/view/SurfaceView;)V
-
-    invoke-static {v1}, Lcom/google/android/exoplayer2/MediaItem;->fromUri(Landroid/net/Uri;)Lcom/google/android/exoplayer2/MediaItem;
-
-    move-result-object p1
-
-    iget-object p2, p0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
-
-    invoke-interface {p2, p1}, Lcom/google/android/exoplayer2/Player;->setMediaItem(Lcom/google/android/exoplayer2/MediaItem;)V
-
-    iget-object p1, p0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
-
-    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->prepare()V
-
-    iget-object p1, p0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
-
-    const/4 p2, 0x0
-
-    invoke-interface {p1, p2}, Lcom/google/android/exoplayer2/Player;->setVolume(F)V
-
-    iget-object p1, p0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
-
-    invoke-interface {p1, p0}, Lcom/google/android/exoplayer2/Player;->addListener(Lcom/google/android/exoplayer2/Player$Listener;)V
-
-    iget-object p1, p0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
-
-    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->play()V
-
-    const/4 p1, 0x1
-
-    invoke-virtual {p0, p1}, Lm3/a;->e(Z)V
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    invoke-virtual {p0}, Lm3/a;->c()V
-
-    :goto_1
-    return-void
+    return p0
 .end method
 
-.method public final c()V
+.method public e()Z
+    .locals 0
+
+    instance-of p0, p0, Lm3/p;
+
+    return p0
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
     .locals 4
 
-    iget-object v0, p0, Lm3/a;->b:Lcom/android/camera/litegallery/a;
+    const/4 v0, 0x1
 
-    if-nez v0, :cond_0
+    if-ne p0, p1, :cond_0
 
-    return-void
-
-    :cond_0
-    const/4 v0, 0x0
-
-    new-array v1, v0, [Ljava/lang/Object;
-
-    sget-object v2, Lm3/a;->k:Ljava/lang/String;
-
-    const-string/jumbo v3, "showCover"
-
-    invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v1, p0, Lm3/a;->d:Landroid/view/SurfaceView;
-
-    const/4 v2, 0x4
-
-    invoke-virtual {v1, v2}, Landroid/view/SurfaceView;->setVisibility(I)V
-
-    iget-object v1, p0, Lm3/a;->f:Landroid/widget/ImageView;
-
-    invoke-virtual {v1, v0}, Landroid/widget/ImageView;->setVisibility(I)V
-
-    iget-object v2, p0, Lm3/a;->b:Lcom/android/camera/litegallery/a;
-
-    invoke-static {v2, v1}, Lcom/android/camera/litegallery/b;->g(Lcom/android/camera/litegallery/a;Landroid/widget/ImageView;)V
-
-    const-wide/16 v1, 0x0
-
-    invoke-virtual {p0, v1, v2}, Lm3/a;->d(J)V
-
-    invoke-virtual {p0, v0}, Lm3/a;->e(Z)V
-
-    return-void
-.end method
-
-.method public final d(J)V
-    .locals 13
-
-    const-wide/16 v0, 0x0
-
-    cmp-long v2, p1, v0
-
-    if-gez v2, :cond_0
-
-    move-wide p1, v0
+    return v0
 
     :cond_0
-    new-instance v2, Ljava/lang/StringBuilder;
+    const/4 v1, 0x0
 
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    if-eqz p1, :cond_9
 
-    new-instance v3, Ljava/util/Formatter;
-
-    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
-
-    move-result-object v4
-
-    invoke-direct {v3, v2, v4}, Ljava/util/Formatter;-><init>(Ljava/lang/Appendable;Ljava/util/Locale;)V
-
-    sget-object v4, Lcom/android/camera/litegallery/b;->a:Ljava/lang/String;
-
-    const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
-
-    cmp-long v4, p1, v4
-
-    if-nez v4, :cond_1
-
-    move-wide v4, v0
-
-    goto :goto_0
-
-    :cond_1
-    move-wide v4, p1
-
-    :goto_0
-    cmp-long v6, v4, v0
-
-    if-gez v6, :cond_2
-
-    const-string v6, "-"
-
-    goto :goto_1
-
-    :cond_2
-    const-string v6, ""
-
-    :goto_1
-    invoke-static {v4, v5}, Ljava/lang/Math;->abs(J)J
-
-    move-result-wide v4
-
-    const-wide/16 v7, 0x3e8
-
-    div-long/2addr v4, v7
-
-    const-wide/16 v7, 0x3c
-
-    rem-long v9, v4, v7
-
-    div-long v11, v4, v7
-
-    rem-long/2addr v11, v7
-
-    const-wide/16 v7, 0xe10
-
-    div-long/2addr v4, v7
-
-    const/4 v7, 0x0
-
-    invoke-virtual {v2, v7}, Ljava/lang/StringBuilder;->setLength(I)V
-
-    cmp-long v0, v4, v0
-
-    if-lez v0, :cond_3
-
-    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v0
-
-    invoke-static {v11, v12}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    move-result-object v1
-
-    invoke-static {v9, v10}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object v2
 
-    filled-new-array {v6, v0, v1, v2}, [Ljava/lang/Object;
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v0
+    move-result-object v3
 
-    const-string v1, "%s%d:%02d:%02d"
+    if-eq v2, v3, :cond_1
 
-    invoke-virtual {v3, v1, v0}, Ljava/util/Formatter;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/util/Formatter;
+    goto/16 :goto_2
 
-    move-result-object v0
+    :cond_1
+    check-cast p1, Lm3/a;
 
-    invoke-virtual {v0}, Ljava/util/Formatter;->toString()Ljava/lang/String;
+    invoke-interface {p0}, Lm3/g;->R()Lm3/k;
 
-    move-result-object v0
+    move-result-object v2
+
+    invoke-interface {p1}, Lm3/g;->R()Lm3/k;
+
+    move-result-object v3
+
+    invoke-virtual {v2, v3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    goto :goto_2
+
+    :cond_2
+    invoke-interface {p0}, Lm3/g;->f()Landroid/graphics/Rect;
+
+    move-result-object v2
+
+    invoke-interface {p1}, Lm3/g;->f()Landroid/graphics/Rect;
+
+    move-result-object v3
+
+    invoke-static {v2, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
 
     goto :goto_2
 
     :cond_3
-    invoke-static {v11, v12}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-interface {p0}, Lm3/g;->d()Landroid/graphics/Rect;
+
+    move-result-object v2
+
+    invoke-interface {p1}, Lm3/g;->d()Landroid/graphics/Rect;
+
+    move-result-object v3
+
+    invoke-static {v2, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_4
+
+    goto :goto_2
+
+    :cond_4
+    invoke-interface {p0}, Lm3/g;->b()Landroid/graphics/Rect;
+
+    move-result-object v2
+
+    invoke-interface {p1}, Lm3/g;->b()Landroid/graphics/Rect;
+
+    move-result-object v3
+
+    invoke-static {v2, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_5
+
+    goto :goto_2
+
+    :cond_5
+    iget-object v2, p0, Lm3/a;->l:LS3/a;
+
+    if-eqz v2, :cond_6
+
+    move v2, v0
+
+    goto :goto_0
+
+    :cond_6
+    move v2, v1
+
+    :goto_0
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v2
+
+    iget-object v3, p1, Lm3/a;->l:LS3/a;
+
+    if-eqz v3, :cond_7
+
+    goto :goto_1
+
+    :cond_7
+    move v0, v1
+
+    :goto_1
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object v0
 
-    invoke-static {v9, v10}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-virtual {v2, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_8
+
+    goto :goto_2
+
+    :cond_8
+    iget-object p0, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    iget-object p1, p1, Lm3/a;->a:Landroid/graphics/Rect;
+
+    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+
+    :cond_9
+    :goto_2
+    return v1
+.end method
+
+.method public g()Ln3/a;
+    .locals 1
+
+    new-instance v0, Ln3/a;
+
+    invoke-direct {v0, p0}, Ln3/a;-><init>(Lm3/a;)V
+
+    return-object v0
+.end method
+
+.method public h()Landroid/graphics/Rect;
+    .locals 1
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    iget-object p0, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    invoke-direct {v0, p0}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
+
+    return-object v0
+.end method
+
+.method public final hashCode()I
+    .locals 2
+
+    iget-object v0, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    invoke-virtual {v0}, Landroid/graphics/Rect;->hashCode()I
+
+    move-result v0
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    invoke-interface {p0}, Lm3/g;->R()Lm3/k;
 
     move-result-object v1
 
-    filled-new-array {v6, v0, v1}, [Ljava/lang/Object;
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    invoke-interface {p0}, Lm3/g;->f()Landroid/graphics/Rect;
 
     move-result-object v0
 
-    const-string v1, "%s%02d:%02d"
-
-    invoke-virtual {v3, v1, v0}, Ljava/util/Formatter;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/util/Formatter;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Ljava/util/Formatter;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    :goto_2
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string/jumbo v2, "showTimeline: "
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v1, p1, p2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string p1, ", "
-
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    new-array p2, v7, [Ljava/lang/Object;
-
-    sget-object v1, Lm3/a;->k:Ljava/lang/String;
-
-    invoke-static {v1, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object p0, p0, Lm3/a;->e:Landroid/widget/Button;
-
-    invoke-virtual {p0, v7}, Landroid/view/View;->setVisibility(I)V
-
-    invoke-virtual {p0, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    return-void
-.end method
-
-.method public final e(Z)V
-    .locals 3
-
-    iget-object v0, p0, Lm3/a;->b:Lcom/android/camera/litegallery/a;
-
-    invoke-static {v0}, Lm3/a;->b(Lcom/android/camera/litegallery/a;)Z
+    invoke-virtual {v0}, Landroid/graphics/Rect;->hashCode()I
 
     move-result v0
 
-    iget-object v1, p0, Lm3/a;->c:Landroidx/fragment/app/FragmentActivity;
+    add-int/2addr v0, v1
 
-    if-eqz v0, :cond_0
+    mul-int/lit8 v0, v0, 0x1f
 
-    sget p1, Lm3/y;->gallery_video_button_unable:I
+    invoke-interface {p0}, Lm3/g;->d()Landroid/graphics/Rect;
 
-    invoke-virtual {v1, p1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    move-result-object v1
 
-    move-result-object p1
+    invoke-virtual {v1}, Landroid/graphics/Rect;->hashCode()I
 
-    goto :goto_0
+    move-result v1
 
-    :cond_0
-    if-eqz p1, :cond_1
+    add-int/2addr v1, v0
 
-    sget p1, Lm3/y;->gallery_video_button_pause:I
+    mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {v1, p1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-interface {p0}, Lm3/g;->b()Landroid/graphics/Rect;
 
-    move-result-object p1
+    move-result-object v0
 
-    goto :goto_0
+    invoke-virtual {v0}, Landroid/graphics/Rect;->hashCode()I
 
-    :cond_1
-    sget p1, Lm3/y;->gallery_video_button_play:I
+    move-result v0
 
-    invoke-virtual {v1, p1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    add-int/2addr v0, v1
 
-    move-result-object p1
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget p0, p0, Lm3/a;->h:I
+
+    add-int/2addr v0, p0
+
+    return v0
+.end method
+
+.method public final i(I)I
+    .locals 0
+
+    iget-object p0, p0, Lm3/a;->j:LX3/a0;
+
+    check-cast p0, Lj2/a;
+
+    invoke-virtual {p0, p1}, Lj2/a;->a(I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public j()Ljava/util/HashMap;
+    .locals 7
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    new-instance v0, Ljava/util/HashMap;
+
+    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+
+    iget-object v1, p0, Lm3/a;->d:[I
+
+    array-length v2, v1
+
+    const/4 v3, 0x0
+
+    move v4, v3
 
     :goto_0
-    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getMinimumWidth()I
+    if-ge v4, v2, :cond_0
 
-    move-result v0
+    aget v5, v1, v4
 
-    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getMinimumHeight()I
-
-    move-result v1
-
-    const/4 v2, 0x0
-
-    invoke-virtual {p1, v2, v2, v0, v1}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
-
-    iget-object p0, p0, Lm3/a;->e:Landroid/widget/Button;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p0, p1, v0, v0, v0}, Landroid/widget/TextView;->setCompoundDrawables(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
-
-    return-void
-.end method
-
-.method public final onEvents(Lcom/google/android/exoplayer2/Player;Lcom/google/android/exoplayer2/Player$Events;)V
-    .locals 11
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "onEvents: events"
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p2}, Lcom/google/android/exoplayer2/Player$Events;->size()I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    sget-object v3, Lm3/a;->k:Ljava/lang/String;
-
-    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    const/16 v0, 0xa
-
-    invoke-virtual {p2, v0}, Lcom/google/android/exoplayer2/Player$Events;->contains(I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    const-string v0, "onEvents: event: EVENT_PLAYER_ERROR"
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual {p0}, Lm3/a;->release()V
-
-    invoke-virtual {p0}, Lm3/a;->c()V
-
-    :cond_0
-    invoke-virtual {p2, v1}, Lcom/google/android/exoplayer2/Player$Events;->contains(I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    const-string v0, "onEvents: event: EVENT_TIMELINE_CHANGED"
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_1
-    const/4 v0, 0x4
-
-    invoke-virtual {p2, v0}, Lcom/google/android/exoplayer2/Player$Events;->contains(I)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_2
-
-    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getPlaybackState()I
-
-    move-result v2
-
-    const-string v4, "onEvents: event: EVENT_PLAYBACK_STATE_CHANGED: "
-
-    invoke-static {v2, v4}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
-
-    new-array v5, v1, [Ljava/lang/Object;
-
-    invoke-static {v3, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    const/4 v4, 0x3
-
-    if-ne v2, v4, :cond_2
-
-    iget-object v2, p0, Lm3/a;->f:Landroid/widget/ImageView;
-
-    invoke-virtual {v2, v0}, Landroid/widget/ImageView;->setVisibility(I)V
-
-    :cond_2
-    const/4 v2, 0x5
-
-    invoke-virtual {p2, v2}, Lcom/google/android/exoplayer2/Player$Events;->contains(I)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_3
-
-    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getPlayWhenReady()Z
-
-    move-result v4
-
-    const-string v5, "onEvents: event: EVENT_PLAY_WHEN_READY_CHANGED: "
-
-    invoke-static {v5, v4}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
-
-    move-result-object v4
-
-    new-array v5, v1, [Ljava/lang/Object;
-
-    invoke-static {v3, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_3
-    const/4 v4, 0x7
-
-    invoke-virtual {p2, v4}, Lcom/google/android/exoplayer2/Player$Events;->contains(I)Z
-
-    move-result v5
-
-    if-eqz v5, :cond_4
-
-    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->isPlaying()Z
-
-    move-result v5
-
-    const-string v6, "onEvents: event: EVENT_IS_PLAYING_CHANGED: "
-
-    invoke-static {v6, v5}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v5
 
-    new-array v6, v1, [Ljava/lang/Object;
+    invoke-interface {p0}, Lm3/g;->b()Landroid/graphics/Rect;
 
-    invoke-static {v3, v5, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    move-result-object v6
 
-    :cond_4
-    filled-new-array {v0, v2, v4}, [I
+    invoke-virtual {v0, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v4
-
-    invoke-virtual {p2, v4}, Lcom/google/android/exoplayer2/Player$Events;->containsAny([I)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_d
-
-    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getPlaybackState()I
-
-    move-result v4
-
-    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getPlayWhenReady()Z
-
-    move-result v5
-
-    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->isPlaying()Z
-
-    move-result v6
-
-    if-eqz v6, :cond_a
-
-    iget-object v0, p0, Lm3/a;->h:Ljava/util/concurrent/ScheduledExecutorService;
-
-    if-eqz v0, :cond_5
-
-    invoke-interface {v0}, Ljava/util/concurrent/ExecutorService;->isShutdown()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_6
-
-    :cond_5
-    new-instance v0, LA/l3;
-
-    const-string v4, "ExoCountdown"
-
-    invoke-direct {v0, v4, v2}, LA/l3;-><init>(Ljava/lang/String;I)V
-
-    invoke-static {v0}, Ljava/util/concurrent/Executors;->newSingleThreadScheduledExecutor(Ljava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ScheduledExecutorService;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lm3/a;->h:Ljava/util/concurrent/ScheduledExecutorService;
-
-    const-string v0, "onEvents play: executor init again"
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_6
-    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getCurrentPosition()J
-
-    move-result-wide v4
-
-    const-wide/16 v6, 0x3e8
-
-    rem-long/2addr v4, v6
-
-    long-to-int v0, v4
-
-    iget-object v2, p0, Lm3/a;->i:Ljava/util/concurrent/ScheduledFuture;
-
-    if-eqz v2, :cond_8
-
-    invoke-interface {v2}, Ljava/util/concurrent/Future;->isCancelled()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_7
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_0
 
-    :cond_7
-    const-string p0, "onEvents play: future already init"
+    :cond_0
+    iget-object v1, p0, Lm3/a;->e:[I
 
-    new-array v2, v1, [Ljava/lang/Object;
+    array-length v2, v1
 
-    invoke-static {v3, p0, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    move v4, v3
+
+    :goto_1
+    if-ge v4, v2, :cond_1
+
+    aget v5, v1, v4
+
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v5
+
+    invoke-interface {p0}, Lm3/g;->f()Landroid/graphics/Rect;
+
+    move-result-object v6
+
+    invoke-virtual {v0, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_1
 
-    :cond_8
-    :goto_0
-    iget-object v4, p0, Lm3/a;->h:Ljava/util/concurrent/ScheduledExecutorService;
+    :cond_1
+    iget-object v1, p0, Lm3/a;->f:[I
 
-    iget-object v5, p0, Lm3/a;->j:Lhd/d;
+    array-length v2, v1
 
-    const/16 v2, 0x1f4
+    move v4, v3
 
-    if-lt v0, v2, :cond_9
-
-    int-to-long v6, v0
-
-    :cond_9
-    const-wide/16 v8, 0x3e8
-
-    sget-object v10, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
-
-    invoke-interface/range {v4 .. v10}, Ljava/util/concurrent/ScheduledExecutorService;->scheduleAtFixedRate(Ljava/lang/Runnable;JJLjava/util/concurrent/TimeUnit;)Ljava/util/concurrent/ScheduledFuture;
-
-    move-result-object v2
-
-    iput-object v2, p0, Lm3/a;->i:Ljava/util/concurrent/ScheduledFuture;
-
-    :goto_1
-    const-string p0, "onEvents play: delay: "
-
-    invoke-static {v0, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    new-array v0, v1, [Ljava/lang/Object;
-
-    invoke-static {v3, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    goto :goto_2
-
-    :cond_a
-    const/4 v2, 0x1
-
-    if-ne v4, v0, :cond_c
-
-    iget-object v0, p0, Lm3/a;->i:Ljava/util/concurrent/ScheduledFuture;
-
-    if-eqz v0, :cond_b
-
-    invoke-interface {v0, v2}, Ljava/util/concurrent/Future;->cancel(Z)Z
-
-    move-result v0
-
-    const-string v2, "onEvents end: cancel: "
-
-    invoke-static {v2, v0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
-
-    move-result-object v0
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_b
-    invoke-virtual {p0}, Lm3/a;->release()V
-
-    invoke-virtual {p0}, Lm3/a;->c()V
-
-    goto :goto_2
-
-    :cond_c
-    if-nez v5, :cond_d
-
-    iget-object p0, p0, Lm3/a;->i:Ljava/util/concurrent/ScheduledFuture;
-
-    if-eqz p0, :cond_d
-
-    invoke-interface {p0, v2}, Ljava/util/concurrent/Future;->cancel(Z)Z
-
-    move-result p0
-
-    const-string v0, "onEvents pause: cancel: "
-
-    invoke-static {v0, p0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
-
-    move-result-object p0
-
-    new-array v0, v1, [Ljava/lang/Object;
-
-    invoke-static {v3, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    :cond_d
     :goto_2
-    const/16 p0, 0x8
+    if-ge v4, v2, :cond_2
 
-    invoke-virtual {p2, p0}, Lcom/google/android/exoplayer2/Player$Events;->contains(I)Z
+    aget v5, v1, v4
 
-    move-result p0
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    if-eqz p0, :cond_e
+    move-result-object v5
 
-    invoke-interface {p1}, Lcom/google/android/exoplayer2/Player;->getRepeatMode()I
+    invoke-interface {p0}, Lm3/g;->d()Landroid/graphics/Rect;
 
-    move-result p0
+    move-result-object v6
 
-    const-string p1, "onEvents: event: EVENT_REPEAT_MODE_CHANGED: "
+    invoke-virtual {v0, v5, v6}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-static {p0, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    add-int/lit8 v4, v4, 0x1
 
-    move-result-object p0
+    goto :goto_2
 
-    new-array p1, v1, [Ljava/lang/Object;
+    :cond_2
+    iget-object v1, p0, Lm3/a;->b:[I
 
-    invoke-static {v3, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    array-length v2, v1
 
-    :cond_e
-    const/16 p0, 0xc
+    :goto_3
+    if-ge v3, v2, :cond_3
 
-    invoke-virtual {p2, p0}, Lcom/google/android/exoplayer2/Player$Events;->contains(I)Z
+    aget v4, v1, v3
 
-    move-result p0
+    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    if-eqz p0, :cond_f
+    move-result-object v4
 
-    const-string p0, "onEvents: event: EVENT_PLAYBACK_PARAMETERS_CHANGED"
+    invoke-virtual {p0}, Lm3/a;->h()Landroid/graphics/Rect;
 
-    new-array p1, v1, [Ljava/lang/Object;
+    move-result-object v5
 
-    invoke-static {v3, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v4, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :cond_f
-    return-void
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_3
+
+    :cond_3
+    return-object v0
 .end method
 
-.method public final release()V
-    .locals 5
+.method public final k(Landroid/app/Activity;Lm3/h;FLm3/g;)V
+    .locals 4
+
+    iget-object p0, p0, Lm3/a;->i:Ln3/a;
+
+    if-nez p0, :cond_0
+
+    goto/16 :goto_1
+
+    :cond_0
+    invoke-virtual {p2}, Ljava/lang/Enum;->ordinal()I
+
+    move-result p2
 
     const/4 v0, 0x0
 
-    new-array v1, v0, [Ljava/lang/Object;
+    if-eqz p2, :cond_4
 
-    sget-object v2, Lm3/a;->k:Ljava/lang/String;
+    const/4 v1, 0x1
 
-    const-string v3, "release"
+    if-eq p2, v1, :cond_1
 
-    invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    goto/16 :goto_1
 
-    iget-object v1, p0, Lm3/a;->a:Lcom/google/android/exoplayer2/ExoPlayer;
+    :cond_1
+    const/high16 p2, 0x3f800000    # 1.0f
 
-    if-eqz v1, :cond_0
+    sub-float/2addr p2, p3
 
-    :try_start_0
-    invoke-interface {v1}, Lcom/google/android/exoplayer2/Player;->release()V
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    iget-object p3, p0, Ln3/a;->b:Lu0/c;
 
-    goto :goto_0
+    iget-object v1, p0, Ln3/a;->a:Lm3/a;
 
-    :catch_0
-    move-exception v1
+    if-nez p3, :cond_2
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    invoke-static {p1, v1}, Ln3/a;->b(Landroid/content/Context;Lm3/g;)Lu0/c;
 
-    const-string v4, "release e: "
+    move-result-object p3
 
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iput-object p3, p0, Ln3/a;->b:Lu0/c;
 
-    invoke-static {v1, v3}, LA/T;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    :cond_2
+    invoke-virtual {p0, p1, p2}, Ln3/a;->e(Landroid/app/Activity;F)V
+
+    invoke-virtual {p0, p1, p2, p4}, Ln3/a;->d(Landroid/app/Activity;FLm3/g;)V
+
+    invoke-virtual {p0, p1, p4}, Ln3/a;->c(Landroid/app/Activity;Lm3/g;)Landroid/graphics/PointF;
+
+    move-result-object p3
+
+    if-eqz p3, :cond_3
+
+    const/16 v2, 0xd
+
+    filled-new-array {v2}, [I
+
+    move-result-object v2
+
+    aget v2, v2, v0
+
+    invoke-virtual {v1, v2}, Lm3/a;->i(I)I
+
+    move-result v1
+
+    invoke-virtual {p1, v1}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
 
     move-result-object v1
 
+    instance-of v2, v1, Landroid/view/ViewGroup;
+
+    if-eqz v2, :cond_3
+
+    move-object v2, v1
+
+    check-cast v2, Landroid/view/ViewGroup;
+
+    invoke-virtual {v2}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v2
+
+    if-lez v2, :cond_3
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string/jumbo v3, "updateMenu "
+
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v3, p3, Landroid/graphics/PointF;->x:F
+
+    mul-float/2addr v3, p2
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    const-string v3, " x "
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v3, p3, Landroid/graphics/PointF;->y:F
+
+    mul-float/2addr v3, p2
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
     new-array v0, v0, [Ljava/lang/Object;
 
-    invoke-static {v2, v1, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    const-string v3, "BaseLayoutAnimation"
+
+    invoke-static {v3, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget v0, p3, Landroid/graphics/PointF;->x:F
+
+    mul-float/2addr v0, p2
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->setTranslationX(F)V
+
+    iget p3, p3, Landroid/graphics/PointF;->y:F
+
+    mul-float/2addr p3, p2
+
+    invoke-virtual {v1, p3}, Landroid/view/View;->setTranslationY(F)V
+
+    :cond_3
+    invoke-virtual {p0, p1, p2, p4}, Ln3/a;->f(Landroid/app/Activity;FLm3/g;)V
+
+    return-void
+
+    :cond_4
+    invoke-virtual {p0, p4}, Ln3/a;->a(Lm3/g;)[I
+
+    move-result-object p2
+
+    array-length p4, p2
+
+    :goto_0
+    if-ge v0, p4, :cond_6
+
+    aget v1, p2, v0
+
+    iget-object v2, p0, Ln3/a;->a:Lm3/a;
+
+    invoke-virtual {v2, v1}, Lm3/a;->i(I)I
+
+    move-result v1
+
+    invoke-virtual {p1, v1}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_5
+
+    invoke-virtual {v1, p3}, Landroid/view/View;->setAlpha(F)V
+
+    :cond_5
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    :cond_6
+    :goto_1
+    return-void
+.end method
+
+.method public l(Lcom/android/camera/ActivityBase;)V
+    .locals 2
+    .annotation build Landroidx/annotation/CallSuper;
+    .end annotation
+
+    iget-object v0, p0, Lm3/a;->b:[I
+
+    invoke-virtual {p0}, Lm3/a;->h()Landroid/graphics/Rect;
+
+    move-result-object v1
+
+    invoke-virtual {p0, p1, v0, v1}, Lm3/a;->n(Landroid/app/Activity;[ILandroid/graphics/Rect;)V
+
+    iget-object v0, p0, Lm3/a;->e:[I
+
+    invoke-interface {p0}, Lm3/g;->f()Landroid/graphics/Rect;
+
+    move-result-object v1
+
+    invoke-virtual {p0, p1, v0, v1}, Lm3/a;->n(Landroid/app/Activity;[ILandroid/graphics/Rect;)V
+
+    return-void
+.end method
+
+.method public m(Lcom/android/camera/ActivityBase;)V
+    .locals 5
+
+    iget-object v0, p0, Lm3/a;->f:[I
+
+    array-length v1, v0
+
+    const/4 v2, 0x0
+
+    move v3, v2
+
+    :goto_0
+    if-ge v3, v1, :cond_1
+
+    aget v4, v0, v3
+
+    invoke-virtual {p0, v4}, Lm3/a;->i(I)I
+
+    move-result v4
+
+    invoke-virtual {p1, v4}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_0
+
+    invoke-virtual {v4, v2}, Landroid/view/View;->setVisibility(I)V
 
     :cond_0
-    :goto_0
-    iget-object v0, p0, Lm3/a;->i:Ljava/util/concurrent/ScheduledFuture;
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    invoke-interface {p0}, Lm3/g;->d()Landroid/graphics/Rect;
+
+    move-result-object v1
+
+    invoke-virtual {p0, p1, v0, v1}, Lm3/a;->n(Landroid/app/Activity;[ILandroid/graphics/Rect;)V
+
+    return-void
+.end method
+
+.method public final n(Landroid/app/Activity;[ILandroid/graphics/Rect;)V
+    .locals 9
+
+    array-length v0, p2
 
     const/4 v1, 0x0
 
-    if-eqz v0, :cond_1
+    :goto_0
+    if-ge v1, v0, :cond_3
 
-    const/4 v2, 0x1
+    aget v2, p2, v1
 
-    invoke-interface {v0, v2}, Ljava/util/concurrent/Future;->cancel(Z)Z
+    invoke-virtual {p0, v2}, Lm3/a;->i(I)I
 
-    iput-object v1, p0, Lm3/a;->i:Ljava/util/concurrent/ScheduledFuture;
+    move-result v2
+
+    invoke-virtual {p1, v2}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_2
+
+    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/FrameLayout$LayoutParams;
+
+    iget-object v4, p0, Lm3/a;->a:Landroid/graphics/Rect;
+
+    invoke-virtual {p3, v4}, Landroid/graphics/Rect;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    const/4 v6, -0x1
+
+    if-eqz v5, :cond_0
+
+    move v5, v6
+
+    goto :goto_1
+
+    :cond_0
+    invoke-virtual {p3}, Landroid/graphics/Rect;->width()I
+
+    move-result v5
+
+    :goto_1
+    iput v5, v3, Landroid/widget/FrameLayout$LayoutParams;->width:I
+
+    invoke-virtual {p3, v4}, Landroid/graphics/Rect;->equals(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_1
+
+    goto :goto_2
 
     :cond_1
-    iget-object v0, p0, Lm3/a;->h:Ljava/util/concurrent/ScheduledExecutorService;
+    invoke-virtual {p3}, Landroid/graphics/Rect;->height()I
 
-    if-eqz v0, :cond_2
+    move-result v6
 
-    invoke-interface {v0}, Ljava/util/concurrent/ExecutorService;->shutdownNow()Ljava/util/List;
+    :goto_2
+    iput v6, v3, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    iput-object v1, p0, Lm3/a;->h:Ljava/util/concurrent/ScheduledExecutorService;
+    iget v5, p3, Landroid/graphics/Rect;->left:I
+
+    iget v6, v4, Landroid/graphics/Rect;->left:I
+
+    sub-int/2addr v5, v6
+
+    iget v6, p3, Landroid/graphics/Rect;->top:I
+
+    iget v7, v4, Landroid/graphics/Rect;->top:I
+
+    sub-int/2addr v6, v7
+
+    iget v7, v4, Landroid/graphics/Rect;->right:I
+
+    iget v8, p3, Landroid/graphics/Rect;->right:I
+
+    sub-int/2addr v7, v8
+
+    iget v4, v4, Landroid/graphics/Rect;->bottom:I
+
+    iget v8, p3, Landroid/graphics/Rect;->bottom:I
+
+    sub-int/2addr v4, v8
+
+    invoke-virtual {v3, v5, v6, v7, v4}, Landroid/view/ViewGroup$MarginLayoutParams;->setMargins(IIII)V
+
+    invoke-virtual {v2, v3}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
     :cond_2
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_3
     return-void
 .end method

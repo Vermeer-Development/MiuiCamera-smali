@@ -322,32 +322,37 @@
 
     if-eqz v4, :cond_4
 
-    move v9, v7
+    move v4, v7
 
     goto :goto_1
 
     :cond_4
-    move v9, v6
+    move v4, v7
+
+    move v7, v6
 
     :goto_1
     invoke-virtual {p0, v3}, Lcom/google/android/exoplayer2/util/ParsableBitArray;->readBits(I)I
 
     move-result p0
 
-    if-ne v9, v6, :cond_5
+    if-ne v7, v6, :cond_5
 
-    const/16 v4, 0xd
+    const/16 v6, 0xd
 
-    if-ne p0, v4, :cond_5
+    if-ne p0, v6, :cond_5
 
     sget-object v0, Lcom/google/android/exoplayer2/audio/Ac4Util;->SAMPLE_COUNT:[I
 
     aget p0, v0, p0
 
-    goto :goto_4
+    :goto_2
+    move v9, p0
+
+    goto :goto_5
 
     :cond_5
-    if-ne v9, v7, :cond_b
+    if-ne v7, v4, :cond_b
 
     sget-object v4, Lcom/google/android/exoplayer2/audio/Ac4Util;->SAMPLE_COUNT:[I
 
@@ -361,70 +366,68 @@
 
     const/16 v6, 0x8
 
-    const/4 v7, 0x1
+    const/4 v9, 0x1
 
-    if-eq v1, v7, :cond_a
+    if-eq v1, v9, :cond_9
 
-    const/16 v7, 0xb
+    const/16 v9, 0xb
 
-    if-eq v1, v0, :cond_9
+    if-eq v1, v0, :cond_8
 
-    if-eq v1, v2, :cond_a
+    if-eq v1, v2, :cond_9
 
     if-eq v1, v3, :cond_6
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_6
     if-eq p0, v2, :cond_7
 
     if-eq p0, v6, :cond_7
 
-    if-ne p0, v7, :cond_8
+    if-ne p0, v9, :cond_a
 
     :cond_7
-    :goto_2
-    add-int/lit8 v4, v4, 0x1
+    :goto_3
+    add-int/lit8 p0, v4, 0x1
+
+    goto :goto_2
 
     :cond_8
-    :goto_3
-    move p0, v4
-
-    goto :goto_4
-
-    :cond_9
     if-eq p0, v6, :cond_7
 
-    if-ne p0, v7, :cond_8
+    if-ne p0, v9, :cond_a
 
-    goto :goto_2
+    goto :goto_3
 
-    :cond_a
+    :cond_9
     if-eq p0, v2, :cond_7
 
-    if-ne p0, v6, :cond_8
+    if-ne p0, v6, :cond_a
 
-    goto :goto_2
+    goto :goto_3
+
+    :cond_a
+    :goto_4
+    move v9, v4
+
+    goto :goto_5
 
     :cond_b
     const/4 p0, 0x0
 
-    :goto_4
-    new-instance v0, Lcom/google/android/exoplayer2/audio/Ac4Util$SyncFrameInfo;
+    goto :goto_2
+
+    :goto_5
+    new-instance v4, Lcom/google/android/exoplayer2/audio/Ac4Util$SyncFrameInfo;
 
     const/4 v6, 0x2
 
     const/4 v10, 0x0
 
-    move-object v4, v0
-
-    move v7, v9
-
-    move v9, p0
-
     invoke-direct/range {v4 .. v10}, Lcom/google/android/exoplayer2/audio/Ac4Util$SyncFrameInfo;-><init>(IIIIILcom/google/android/exoplayer2/audio/Ac4Util$1;)V
 
-    return-object v0
+    return-object v4
 .end method
 
 .method public static parseAc4SyncframeSize([BI)I

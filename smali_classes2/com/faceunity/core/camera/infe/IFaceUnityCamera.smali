@@ -29,7 +29,7 @@
         "texId",
         "Lcom/faceunity/core/camera/listener/OnFUCameraListener;",
         "onCameraListener",
-        "Lkf/A;",
+        "Lnf/x;",
         "openCamera",
         "(Lcom/faceunity/core/camera/entity/FUCameraConfig;ILcom/faceunity/core/camera/listener/OnFUCameraListener;)V",
         "closeCamera",

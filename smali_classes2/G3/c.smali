@@ -1,187 +1,254 @@
-.class public final synthetic LG3/c;
-.super Ljava/lang/Object;
+.class public final LG3/c;
+.super LG3/a;
 .source "SourceFile"
 
-# interfaces
-.implements Lio/reactivex/functions/Consumer;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LG3/a<",
+        "Lcom/android/camera/module/H;",
+        "Lcom/android/camera/module/H;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Ljava/lang/Object;
+.field public final b:Landroid/content/Intent;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public constructor <init>(ILandroid/content/Intent;)V
     .locals 0
 
-    iput p2, p0, LG3/c;->a:I
+    invoke-direct {p0, p1}, LG3/a;-><init>(I)V
 
-    iput-object p1, p0, LG3/c;->b:Ljava/lang/Object;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, LG3/c;->b:Landroid/content/Intent;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 5
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
+    .param p1    # Ljava/lang/Object;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
 
-    iget-object v0, p0, LG3/c;->b:Ljava/lang/Object;
+    check-cast p1, LG3/h;
 
-    iget p0, p0, LG3/c;->a:I
-
-    packed-switch p0, :pswitch_data_0
-
-    check-cast p1, Ljava/lang/Boolean;
-
-    sget p0, Lcom/android/camera/fragment/settings/CameraCommonPreferenceFragment;->i0:I
-
-    check-cast v0, Lcom/android/camera/fragment/settings/CameraCommonPreferenceFragment;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result p0
-
-    if-nez p0, :cond_0
-
-    invoke-static {}, Lt6/g;->d()Z
-
-    move-result p0
-
-    if-nez p0, :cond_1
-
-    :cond_0
-    invoke-virtual {v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->uf()LN3/a;
-
-    move-result-object p0
-
-    if-eqz p0, :cond_1
-
-    invoke-interface {p0, v0}, LN3/a;->Q3(LN3/b;)LN3/a;
-
-    move-result-object p0
-
-    invoke-static {p0, v0}, LN3/d;->m(LN3/a;LN3/c;)Z
-
-    :cond_1
-    return-void
-
-    :pswitch_0
-    check-cast p1, Lcom/android/camera/litegallery/a;
-
-    check-cast v0, Lm3/q;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    const/4 p0, 0x0
-
-    new-array v1, p0, [Ljava/lang/Object;
-
-    sget-object v2, Lm3/q;->g:Ljava/lang/String;
-
-    const-string v3, "initSecondLoader load start"
-
-    invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual {v0, p1}, Lm3/q;->a(Lcom/android/camera/litegallery/a;)Landroid/graphics/Bitmap;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object v0
 
-    invoke-virtual {p1, v0}, Lcom/android/camera/litegallery/a;->h(Landroid/graphics/Bitmap;)V
+    const-string v1, "A5:switch_data_setup"
 
-    invoke-virtual {p1, p0}, Lcom/android/camera/litegallery/a;->d(Z)V
+    invoke-virtual {v0, v1}, LN3/m;->m(Ljava/lang/String;)V
 
-    const-string p1, "initSecondLoader load end"
+    invoke-interface {p1}, LG3/h;->b()Z
 
-    new-array p0, p0, [Ljava/lang/Object;
+    move-result v0
 
-    invoke-static {v2, p1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
-    :pswitch_1
-    check-cast v0, Lcom/android/camera/fragment/t;
+    :cond_0
+    invoke-interface {p1}, LG3/h;->get()Ljava/lang/Object;
 
-    invoke-virtual {v0, p1}, Lcom/android/camera/fragment/t;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v0
 
-    return-void
+    check-cast v0, Lcom/android/camera/module/H;
 
-    :pswitch_2
-    check-cast p1, Lcom/android/camera/resource/BaseResourceItem;
+    invoke-interface {v0}, Lcom/android/camera/module/H;->getModuleState()Lu3/g;
 
-    check-cast v0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;
+    move-result-object v0
 
-    invoke-static {v0}, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->Ff(Lcom/xiaomi/milive/music/FragmentMusicRecommend;)V
+    invoke-interface {v0}, Lu3/g;->isDeparted()Z
 
-    return-void
+    move-result v0
 
-    :pswitch_3
-    check-cast v0, Lcom/android/camera/module/VideoModule;
+    if-eqz v0, :cond_1
 
-    check-cast p1, Ljava/lang/Boolean;
-
-    invoke-static {v0, p1}, Lcom/android/camera/module/VideoModule;->hj(Lcom/android/camera/module/VideoModule;Ljava/lang/Boolean;)V
-
-    return-void
-
-    :pswitch_4
-    check-cast v0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;
-
-    check-cast p1, Ljava/lang/Integer;
-
-    invoke-static {v0, p1}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->Pd(Lcom/xiaomi/microfilm/milive/FragmentLiveReview;Ljava/lang/Integer;)V
-
-    return-void
-
-    :pswitch_5
-    check-cast p1, Ljava/lang/Long;
-
-    check-cast v0, LG3/e;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
-
-    move-result-wide v1
-
-    const-wide/16 v3, 0x0
-
-    cmp-long p0, v1, v3
-
-    if-lez p0, :cond_2
-
-    iget-object p0, v0, LG3/e;->h:Ljava/lang/ref/WeakReference;
-
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    invoke-interface {p1}, LG3/h;->get()Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, LZ5/a$a;
+    check-cast p0, Lcom/android/camera/module/H;
 
-    if-eqz p0, :cond_2
+    new-instance p1, LG3/k;
 
-    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
+    const/16 v0, 0xe1
 
-    move-result-wide v0
+    invoke-direct {p1, v0, p0}, LG3/k;-><init>(ILcom/android/camera/module/H;)V
 
-    invoke-interface {p0, v0, v1}, LZ5/a$a;->b(J)V
+    return-object p1
+
+    :cond_1
+    invoke-interface {p1}, LG3/h;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/android/camera/module/H;
+
+    invoke-interface {v0}, Lcom/android/camera/module/H;->getModuleState()Lu3/g;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lu3/g;->isCreated()Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    :goto_0
+    return-object p1
 
     :cond_2
-    return-void
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    move-result-object v0
+
+    invoke-virtual {v0}, Lga/a;->f()Lga/a;
+
+    iget-object v2, v0, Lg0/s;->l:Ljava/util/HashMap;
+
+    invoke-virtual {v0}, Lg0/s;->G()Ljava/lang/String;
+
+    move-result-object v3
+
+    sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-virtual {v2, v3, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v0}, Lg0/s;->G()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v3
+
+    invoke-virtual {v0, v3, v4, v2}, Lga/a;->p(JLjava/lang/String;)Lga/a;
+
+    iget v2, v0, Lg0/s;->s:I
+
+    invoke-virtual {v0, v2}, Lg0/s;->B(I)I
+
+    move-result v2
+
+    invoke-virtual {v0, v2}, Lg0/s;->A(I)I
+
+    move-result v2
+
+    iput v2, v0, Lg0/s;->k:I
+
+    const-string v3, "pref_camera_id_key"
+
+    invoke-static {v2}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v3, v4}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "reInit: mLastCameraId = "
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v4, v0, Lg0/s;->k:I
+
+    const-string v5, ", currentCameraId = "
+
+    invoke-static {v3, v4, v2, v5}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    new-array v3, v3, [Ljava/lang/Object;
+
+    const-string v4, "DataItemGlobal"
+
+    invoke-static {v4, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    const-class v2, Lg0/r;
+
+    invoke-virtual {v0, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lg0/r;
+
+    invoke-virtual {v2, v0}, Lg0/r;->z(Lg0/s;)V
+
+    invoke-virtual {v0}, Lga/a;->b()V
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v0
+
+    const-class v2, Lh0/y0;
+
+    invoke-virtual {v0, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lh0/y0;
+
+    if-eqz v0, :cond_3
+
+    iget-object v2, v0, Lh0/y0;->b:Lh0/z0;
+
+    if-nez v2, :cond_3
+
+    iget-object v2, p0, LG3/c;->b:Landroid/content/Intent;
+
+    invoke-static {v2}, Llc/f;->f(Landroid/content/Intent;)I
+
+    move-result v2
+
+    iget p0, p0, LG3/a;->a:I
+
+    invoke-static {p0}, Lh0/z0;->c(I)Lh0/z0;
+
+    move-result-object v3
+
+    invoke-static {p0, v2}, LC5/b;->o(II)I
+
+    move-result v2
+
+    iput v2, v3, Lh0/z0;->e:I
+
+    invoke-static {p0}, LC5/b;->q(I)Z
+
+    move-result v2
+
+    iput-boolean v2, v3, Lh0/z0;->d:Z
+
+    invoke-static {p0}, LC5/b;->r(I)Z
+
+    move-result p0
+
+    iput-boolean p0, v3, Lh0/z0;->f:Z
+
+    invoke-virtual {v0, v3}, Lh0/y0;->c(Lh0/z0;)V
+
+    :cond_3
+    invoke-static {}, LN3/m;->g()LN3/m;
+
+    move-result-object p0
+
+    invoke-virtual {p0, v1}, LN3/m;->c(Ljava/lang/String;)J
+
+    return-object p1
 .end method

@@ -3,8 +3,8 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/android/camera/fragment/beauty/r;
-.implements Li2/l;
+.implements Lcom/android/camera/fragment/beauty/n;
+.implements Lk2/p;
 
 
 # instance fields
@@ -77,17 +77,17 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseSlideFragment;->a:Lcom/android/camera/ui/CombineSlideView;
 
-    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/r;->getCurrentType()Ljava/lang/String;
+    invoke-interface {p0}, Lcom/android/camera/fragment/beauty/n;->getCurrentType()Ljava/lang/String;
 
     move-result-object v2
 
     invoke-virtual {v0, v2}, Lcom/android/camera/ui/CombineSlideView;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result v0
 
-    invoke-static {}, Ls0/b;->V()Z
+    invoke-static {}, Lu0/b;->V()Z
 
     move-result v2
 
@@ -98,14 +98,14 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Ls0/b;->w()I
+    invoke-static {}, Lu0/b;->w()I
 
     move-result v2
 
     :goto_0
     sub-int/2addr v0, v2
 
-    invoke-static {v0, p1}, Lr5/c;->c(ILandroid/view/View;)V
+    invoke-static {v0, p1}, Lt5/c;->c(ILandroid/view/View;)V
 
     invoke-virtual {p0, v1}, Lcom/android/camera/fragment/BasePanelFragment;->showSlideMaskView(Z)V
 
@@ -145,15 +145,15 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera/fragment/BasePanelFragment;->showSlideMaskView(Z)V
 
-    invoke-static {}, LS3/j;->impl()Ljava/util/Optional;
+    invoke-static {}, LU3/j;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LV1/I;
+    new-instance v1, Lcom/android/camera/features/mode/cinematic/k;
 
-    const/16 v2, 0x9
+    const/4 v2, 0x3
 
-    invoke-direct {v1, v2}, LV1/I;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/cinematic/k;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -185,7 +185,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-eqz p3, :cond_1
@@ -195,30 +195,32 @@
     if-ne p0, p3, :cond_2
 
     :cond_1
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Loc/c;->b()V
+    invoke-virtual {p0}, Lqc/c;->b()V
 
     :cond_2
     if-eqz p3, :cond_3
 
     const/4 p0, 0x1
 
-    if-ne p0, p3, :cond_5
+    if-ne p0, p3, :cond_4
 
     :cond_3
-    invoke-static {}, LA/u3;->c()Z
+    invoke-static {}, LC/T2;->c()Z
 
     move-result p0
 
-    if-nez p0, :cond_4
-
-    return-void
+    if-nez p0, :cond_5
 
     :cond_4
-    invoke-static {}, LA/u3;->a()LA/u3;
+    :goto_0
+    return-void
+
+    :cond_5
+    invoke-static {}, LC/T2;->a()LC/T2;
 
     move-result-object p0
 
@@ -226,9 +228,8 @@
 
     const/high16 p2, 0x3f000000    # 0.5f
 
-    invoke-virtual {p0, p2, p1}, LA/u3;->i(FI)V
+    invoke-virtual {p0, p2, p1}, LC/T2;->i(FI)V
 
-    :cond_5
     return-void
 .end method
 

@@ -1,290 +1,404 @@
-.class public final synthetic LO6/a;
+.class public final LO6/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/util/function/Supplier;
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LO6/a$a;
+    }
+.end annotation
 
 
-# instance fields
-.field public final synthetic a:I
+# static fields
+.field public static final a:[C
+
+.field public static final b:[C
+
+.field public static final c:[B
+
+.field public static final d:[B
+
+.field public static final e:[I
+
+.field public static final f:[I
+
+.field public static final g:[I
+
+.field public static final h:[I
+
+.field public static final i:[I
+
+.field public static final j:[I
+
+.field public static final k:[I
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 15
 
-    iput p1, p0, LO6/a;->a:I
+    const-string v0, "0123456789ABCDEF"
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {v0}, Ljava/lang/String;->toCharArray()[C
 
-    return-void
-.end method
+    move-result-object v0
 
+    sput-object v0, LO6/a;->a:[C
 
-# virtual methods
-.method public final get()Ljava/lang/Object;
-    .locals 0
+    const-string v1, "0123456789abcdef"
 
-    iget p0, p0, LO6/a;->a:I
+    invoke-virtual {v1}, Ljava/lang/String;->toCharArray()[C
 
-    packed-switch p0, :pswitch_data_0
+    move-result-object v1
 
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sput-object v1, LO6/a;->b:[C
 
-    const-string/jumbo p0, "xiaomi.asd.enabled"
+    array-length v0, v0
 
-    return-object p0
+    new-array v1, v0, [B
 
-    :pswitch_0
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sput-object v1, LO6/a;->c:[B
 
-    const-string/jumbo p0, "xiaomi.ai.misd.motionCaptureEnabledIcon"
+    new-array v1, v0, [B
 
-    return-object p0
+    sput-object v1, LO6/a;->d:[B
 
-    :pswitch_1
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    const/4 v1, 0x0
 
-    const-string/jumbo p0, "xiaomi.multiframe.inputNum"
+    move v2, v1
 
-    return-object p0
+    :goto_0
+    if-ge v2, v0, :cond_0
 
-    :pswitch_2
-    sget-boolean p0, LG7/c;->i:Z
+    sget-object v3, LO6/a;->c:[B
 
-    if-eqz p0, :cond_0
+    sget-object v4, LO6/a;->a:[C
 
-    const-string p0, "com.mediatek.ispfeature.controlShadowLevel"
+    aget-char v4, v4, v2
+
+    int-to-byte v4, v4
+
+    aput-byte v4, v3, v2
+
+    sget-object v3, LO6/a;->d:[B
+
+    sget-object v4, LO6/a;->b:[C
+
+    aget-char v4, v4, v2
+
+    int-to-byte v4, v4
+
+    aput-byte v4, v3, v2
+
+    add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
     :cond_0
-    const-string p0, "org.codeaurora.qcamera3.contrast.level"
+    const/16 v0, 0x100
 
-    :goto_0
-    return-object p0
+    new-array v2, v0, [I
 
-    :pswitch_3
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    move v3, v1
 
-    const-string/jumbo p0, "xiaomi.beauty.lipGlossRatio"
+    :goto_1
+    const/16 v4, 0x20
 
-    return-object p0
+    const/4 v5, -0x1
 
-    :pswitch_4
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    if-ge v3, v4, :cond_1
 
-    const-string/jumbo p0, "xiaomi.beauty.risoriusRatio"
+    aput v5, v2, v3
 
-    return-object p0
-
-    :pswitch_5
-    sget-object p0, Ln6/l;->a:Ln6/K;
-
-    const-string/jumbo p0, "xiaomi.portrait.lighting"
-
-    return-object p0
-
-    :pswitch_6
-    sget-object p0, Ln6/l;->a:Ln6/K;
-
-    const-string/jumbo p0, "xiaomi.bokehrear.enabled"
-
-    return-object p0
-
-    :pswitch_7
-    sget-object p0, Ln6/l;->a:Ln6/K;
-
-    const-string p0, "com.xiaomi.objectTrackingConfig.CancelTouchTrackAF"
-
-    return-object p0
-
-    :pswitch_8
-    sget-object p0, Ln6/l;->a:Ln6/K;
-
-    const-string p0, "com.xiaomi.teleFallback.isDisable"
-
-    return-object p0
-
-    :pswitch_9
-    sget-object p0, Ln6/l;->a:Ln6/K;
-
-    const-string p0, "com.xiaomi.timelapse.value"
-
-    return-object p0
-
-    :pswitch_a
-    sget-object p0, Ln6/l;->a:Ln6/K;
-
-    const-string/jumbo p0, "xiaomi.snapshot.imageName"
-
-    return-object p0
-
-    :pswitch_b
-    sget-object p0, Ln6/l;->a:Ln6/K;
-
-    const-string p0, "com.xiaomi.camera.asd.FlashDuration"
-
-    return-object p0
-
-    :pswitch_c
-    sget-object p0, Ln6/j;->a:Ln6/K;
-
-    const-string/jumbo p0, "xiaomi.pro.video.log.enabled"
-
-    return-object p0
-
-    :pswitch_d
-    sget-object p0, Ln6/j;->a:Ln6/K;
-
-    const-string p0, "com.xiaomi.camera.bokehConfig.stream"
-
-    return-object p0
-
-    :pswitch_e
-    sget-object p0, Ln6/h;->a:Ln6/K;
-
-    const-string p0, "com.xiaomi.capabilities.videologformat.quality"
-
-    return-object p0
-
-    :pswitch_f
-    sget-object p0, Ln6/h;->a:Ln6/K;
-
-    const-string p0, "com.xiaomi.camera.supportedfeatures.HighQualityQuickShotSupportMask"
-
-    return-object p0
-
-    :pswitch_10
-    sget-object p0, Ln6/h;->a:Ln6/K;
-
-    const-string/jumbo p0, "xiaomi.camera.bokehinfo.slaveOptimalSize1X"
-
-    return-object p0
-
-    :pswitch_11
-    sget-object p0, Ln6/h;->a:Ln6/K;
-
-    const-string p0, "com.xiaomi.camera.supportedfeatures.timelapsevideofps"
-
-    return-object p0
-
-    :pswitch_12
-    sget-object p0, Ln6/h;->a:Ln6/K;
-
-    const-string p0, "com.xiaomi.capabilities.isp_version"
-
-    return-object p0
-
-    :pswitch_13
-    sget-boolean p0, LG7/c;->i:Z
-
-    if-eqz p0, :cond_1
-
-    const-string p0, "com.xiaomi.capabilities.isZoomRatioSupported"
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_1
 
     :cond_1
-    const-string/jumbo p0, "xiaomi.capabilities.isZoomRatioSupported"
+    const/16 v3, 0x22
 
-    :goto_1
-    return-object p0
+    const/4 v6, 0x1
 
-    :pswitch_14
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    aput v6, v2, v3
 
-    const-string p0, "com.xiaomi.camera.supportedfeatures.colorBokehVersion"
+    const/16 v7, 0x5c
 
-    return-object p0
+    aput v6, v2, v7
 
-    :pswitch_15
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sput-object v2, LO6/a;->e:[I
 
-    const-string p0, "com.xiaomi.camera.supportedfeatures.isDualVideoPreviewBypassFlushReq"
+    array-length v8, v2
 
-    return-object p0
+    new-array v9, v8, [I
 
-    :pswitch_16
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    invoke-static {v2, v1, v9, v1, v8}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    const-string p0, "com.xiaomi.HDRVideoDisplayMode.availableconfigurations"
+    const/16 v2, 0x80
 
-    return-object p0
+    move v8, v2
 
-    :pswitch_17
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    :goto_2
+    if-ge v8, v0, :cond_5
 
-    const-string p0, "com.xiaomi.camera.supportedfeatures.RepeatingShootHdr"
+    and-int/lit16 v10, v8, 0xe0
 
-    return-object p0
+    const/16 v11, 0xc0
 
-    :pswitch_18
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    if-ne v10, v11, :cond_2
 
-    const-string/jumbo p0, "xiaomi.capabilities.videoStabilization.DolbyHDREISSupported"
+    const/4 v10, 0x2
 
-    return-object p0
+    goto :goto_3
 
-    :pswitch_19
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    :cond_2
+    and-int/lit16 v10, v8, 0xf0
 
-    const-string p0, "com.xiaomi.camera.supportedfeatures.MfnrSupernight"
+    const/16 v11, 0xe0
 
-    return-object p0
+    if-ne v10, v11, :cond_3
 
-    :pswitch_1a
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    const/4 v10, 0x3
 
-    const-string p0, "org.quic.camera2.customhfrfps.info.NumberOfStructureParameters"
+    goto :goto_3
 
-    return-object p0
+    :cond_3
+    and-int/lit16 v10, v8, 0xf8
 
-    :pswitch_1b
-    invoke-static {}, Lcom/xiaomi/camera/imagecodec/CaptureRequestVendorTags;->b()Ljava/lang/String;
+    const/16 v11, 0xf0
+
+    if-ne v10, v11, :cond_4
+
+    const/4 v10, 0x4
+
+    goto :goto_3
+
+    :cond_4
+    move v10, v5
+
+    :goto_3
+    aput v10, v9, v8
+
+    add-int/lit8 v8, v8, 0x1
+
+    goto :goto_2
+
+    :cond_5
+    sput-object v9, LO6/a;->f:[I
+
+    new-array v8, v0, [I
+
+    invoke-static {v8, v5}, Ljava/util/Arrays;->fill([II)V
+
+    const/16 v9, 0x21
+
+    :goto_4
+    if-ge v9, v0, :cond_7
+
+    int-to-char v10, v9
+
+    invoke-static {v10}, Ljava/lang/Character;->isJavaIdentifierPart(C)Z
+
+    move-result v10
+
+    if-eqz v10, :cond_6
+
+    aput v1, v8, v9
+
+    :cond_6
+    add-int/lit8 v9, v9, 0x1
+
+    goto :goto_4
+
+    :cond_7
+    const/16 v9, 0x40
+
+    aput v1, v8, v9
+
+    const/16 v9, 0x23
+
+    aput v1, v8, v9
+
+    const/16 v10, 0x2a
+
+    aput v1, v8, v10
+
+    const/16 v11, 0x2d
+
+    aput v1, v8, v11
+
+    const/16 v11, 0x2b
+
+    aput v1, v8, v11
+
+    sput-object v8, LO6/a;->g:[I
+
+    new-array v11, v0, [I
+
+    invoke-static {v8, v1, v11, v1, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    invoke-static {v11, v2, v2, v1}, Ljava/util/Arrays;->fill([IIII)V
+
+    sput-object v11, LO6/a;->h:[I
+
+    new-array v8, v0, [I
+
+    sget-object v11, LO6/a;->f:[I
+
+    invoke-static {v11, v2, v8, v2, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    invoke-static {v8, v1, v4, v5}, Ljava/util/Arrays;->fill([IIII)V
+
+    const/16 v12, 0x9
+
+    aput v1, v8, v12
+
+    const/16 v13, 0xa
+
+    aput v13, v8, v13
+
+    const/16 v14, 0xd
+
+    aput v14, v8, v14
+
+    aput v10, v8, v10
+
+    sput-object v8, LO6/a;->i:[I
+
+    new-array v8, v0, [I
+
+    invoke-static {v11, v2, v8, v2, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    invoke-static {v8, v1, v4, v5}, Ljava/util/Arrays;->fill([IIII)V
+
+    aput v6, v8, v4
+
+    aput v6, v8, v12
+
+    aput v13, v8, v13
+
+    aput v14, v8, v14
+
+    const/16 v6, 0x2f
+
+    aput v6, v8, v6
+
+    aput v9, v8, v9
+
+    new-array v2, v2, [I
+
+    move v6, v1
+
+    :goto_5
+    if-ge v6, v4, :cond_8
+
+    aput v5, v2, v6
+
+    add-int/lit8 v6, v6, 0x1
+
+    goto :goto_5
+
+    :cond_8
+    aput v3, v2, v3
+
+    aput v7, v2, v7
+
+    const/16 v3, 0x8
+
+    const/16 v4, 0x62
+
+    aput v4, v2, v3
+
+    const/16 v3, 0x74
+
+    aput v3, v2, v12
+
+    const/16 v3, 0xc
+
+    const/16 v4, 0x66
+
+    aput v4, v2, v3
+
+    const/16 v3, 0x6e
+
+    aput v3, v2, v13
+
+    const/16 v3, 0x72
+
+    aput v3, v2, v14
+
+    sput-object v2, LO6/a;->j:[I
+
+    new-array v0, v0, [I
+
+    sput-object v0, LO6/a;->k:[I
+
+    invoke-static {v0, v5}, Ljava/util/Arrays;->fill([II)V
+
+    move v0, v1
+
+    :goto_6
+    if-ge v0, v13, :cond_9
+
+    sget-object v2, LO6/a;->k:[I
+
+    add-int/lit8 v3, v0, 0x30
+
+    aput v0, v2, v3
+
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_6
+
+    :cond_9
+    :goto_7
+    const/4 v0, 0x6
+
+    if-ge v1, v0, :cond_a
+
+    sget-object v0, LO6/a;->k:[I
+
+    add-int/lit8 v2, v1, 0x61
+
+    add-int/lit8 v3, v1, 0xa
+
+    aput v3, v0, v2
+
+    add-int/lit8 v2, v1, 0x41
+
+    aput v3, v0, v2
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_7
+
+    :cond_a
+    return-void
+.end method
+
+.method public static a(Z)[C
+    .locals 0
+
+    if-eqz p0, :cond_0
+
+    sget-object p0, LO6/a;->a:[C
+
+    invoke-virtual {p0}, [C->clone()Ljava/lang/Object;
 
     move-result-object p0
 
-    return-object p0
-
-    :pswitch_1c
-    new-instance p0, LO6/b;
-
-    invoke-direct {p0}, LO6/b;-><init>()V
+    :goto_0
+    check-cast p0, [C
 
     return-object p0
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1c
-        :pswitch_1b
-        :pswitch_1a
-        :pswitch_19
-        :pswitch_18
-        :pswitch_17
-        :pswitch_16
-        :pswitch_15
-        :pswitch_14
-        :pswitch_13
-        :pswitch_12
-        :pswitch_11
-        :pswitch_10
-        :pswitch_f
-        :pswitch_e
-        :pswitch_d
-        :pswitch_c
-        :pswitch_b
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    :cond_0
+    sget-object p0, LO6/a;->b:[C
+
+    invoke-virtual {p0}, [C->clone()Ljava/lang/Object;
+
+    move-result-object p0
+
+    goto :goto_0
 .end method

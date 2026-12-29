@@ -78,9 +78,11 @@
 
     iput-object p1, p0, Lcom/google/firebase/crashlytics/internal/CrashlyticsNativeComponentDeferredProxy;->deferredNativeComponent:Lcom/google/firebase/inject/Deferred;
 
-    new-instance v0, LA/Y1;
+    new-instance v0, LAc/e;
 
-    invoke-direct {v0, p0}, LA/Y1;-><init>(Ljava/lang/Object;)V
+    const/16 v1, 0x9
+
+    invoke-direct {v0, p0, v1}, LAc/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {p1, v0}, Lcom/google/firebase/inject/Deferred;->whenAvailable(Lcom/google/firebase/inject/Deferred$DeferredHandler;)V
 
@@ -174,14 +176,13 @@
 
     sget-object p0, Lcom/google/firebase/crashlytics/internal/CrashlyticsNativeComponentDeferredProxy;->MISSING_NATIVE_SESSION_FILE_PROVIDER:Lcom/google/firebase/crashlytics/internal/NativeSessionFileProvider;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p0, p1}, Lcom/google/firebase/crashlytics/internal/CrashlyticsNativeComponent;->getSessionFileProvider(Ljava/lang/String;)Lcom/google/firebase/crashlytics/internal/NativeSessionFileProvider;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -206,12 +207,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -240,17 +240,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public prepareNativeSession(Ljava/lang/String;Ljava/lang/String;JLcom/google/firebase/crashlytics/internal/model/StaticSessionData;)V
-    .locals 7
+    .locals 6
     .param p1    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -284,9 +283,7 @@
 
     iget-object p0, p0, Lcom/google/firebase/crashlytics/internal/CrashlyticsNativeComponentDeferredProxy;->deferredNativeComponent:Lcom/google/firebase/inject/Deferred;
 
-    new-instance v6, Lcom/google/firebase/crashlytics/internal/a;
-
-    move-object v0, v6
+    new-instance v0, Lcom/google/firebase/crashlytics/internal/a;
 
     move-object v1, p1
 
@@ -298,7 +295,7 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/firebase/crashlytics/internal/a;-><init>(Ljava/lang/String;Ljava/lang/String;JLcom/google/firebase/crashlytics/internal/model/StaticSessionData;)V
 
-    invoke-interface {p0, v6}, Lcom/google/firebase/inject/Deferred;->whenAvailable(Lcom/google/firebase/inject/Deferred$DeferredHandler;)V
+    invoke-interface {p0, v0}, Lcom/google/firebase/inject/Deferred;->whenAvailable(Lcom/google/firebase/inject/Deferred$DeferredHandler;)V
 
     return-void
 .end method

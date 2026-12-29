@@ -15,7 +15,7 @@
         "workSpec",
         "Landroidx/work/impl/constraints/ConstraintsState;",
         "state",
-        "Lkf/A;",
+        "Lnf/x;",
         "onConstraintsStateChanged",
         "(Landroidx/work/impl/model/WorkSpec;Landroidx/work/impl/constraints/ConstraintsState;)V",
         "work-runtime_release"

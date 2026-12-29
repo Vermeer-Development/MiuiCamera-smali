@@ -67,7 +67,7 @@
 .end method
 
 .method private execute(Ljava/lang/String;)V
-    .locals 26
+    .locals 20
 
     move-object/from16 v0, p0
 
@@ -75,7 +75,7 @@
 
     iget-object v2, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
 
-    invoke-virtual {v2}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getParallelTaskData()Laa/o;
+    invoke-virtual {v2}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getParallelTaskData()Lca/n;
 
     move-result-object v2
 
@@ -94,23 +94,23 @@
     move v7, v6
 
     :goto_0
-    if-ge v6, v4, :cond_8
+    if-ge v6, v4, :cond_7
 
-    aget-object v15, v3, v6
+    aget-object v9, v3, v6
 
-    const-string v14, "VtReProcessorProxy"
+    const-string v8, "VtReProcessorProxy"
 
     if-nez v2, :cond_0
 
     invoke-static {}, Lcom/xiaomi/camera/mivi/MIVISDKConfig;->getInstance()Lcom/xiaomi/camera/mivi/MIVISDKConfig;
 
-    move-result-object v8
+    move-result-object v10
 
-    invoke-virtual {v8}, Lcom/xiaomi/camera/mivi/MIVISDKConfig;->isMiuiCamera()Z
+    invoke-virtual {v10}, Lcom/xiaomi/camera/mivi/MIVISDKConfig;->isMiuiCamera()Z
 
-    move-result v8
+    move-result v10
 
-    if-eqz v8, :cond_0
+    if-eqz v10, :cond_0
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -118,7 +118,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v15}, Landroid/media/Image;->getTimestamp()J
+    invoke-virtual {v9}, Landroid/media/Image;->getTimestamp()J
 
     move-result-wide v2
 
@@ -130,11 +130,11 @@
 
     new-array v2, v5, [Ljava/lang/Object;
 
-    invoke-static {v14, v1, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v1, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {v15}, Landroid/media/Image;->close()V
+    invoke-virtual {v9}, Landroid/media/Image;->close()V
 
-    invoke-static {v15}, Lcom/xiaomi/camera/mivi/ImagePoolAdapter;->releaseImage(Landroid/media/Image;)V
+    invoke-static {v9}, Lcom/xiaomi/camera/mivi/ImagePoolAdapter;->releaseImage(Landroid/media/Image;)V
 
     iget-object v0, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mCallback:Lcom/xiaomi/camera/mivi/qcom/IReProcessor$Callback;
 
@@ -145,381 +145,370 @@
     return-void
 
     :cond_0
-    invoke-virtual {v15}, Landroid/media/Image;->getFormat()I
+    invoke-virtual {v9}, Landroid/media/Image;->getFormat()I
 
-    move-result v8
+    move-result v10
 
-    const/16 v9, 0x23
+    const/16 v11, 0x23
 
-    if-eq v8, v9, :cond_2
+    if-eq v10, v11, :cond_2
 
-    invoke-virtual {v15}, Landroid/media/Image;->getFormat()I
+    invoke-virtual {v9}, Landroid/media/Image;->getFormat()I
 
-    move-result v8
+    move-result v10
 
-    const/16 v9, 0x11
+    const/16 v11, 0x11
 
-    if-ne v8, v9, :cond_1
+    if-ne v10, v11, :cond_1
 
     goto :goto_1
 
     :cond_1
-    const-string v8, "work: bypass with HAL format"
+    const-string v10, "work: bypass with HAL format"
 
-    invoke-static {v1, v8}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v8
-
-    new-array v9, v5, [Ljava/lang/Object;
-
-    invoke-static {v14, v8, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-direct {v0, v15, v7, v1}, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->tryFinish(Landroid/media/Image;ILjava/lang/String;)V
-
-    goto/16 :goto_7
-
-    :cond_2
-    :goto_1
-    iget-object v8, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
-
-    invoke-virtual {v8}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getCaptureResult()Landroid/hardware/camera2/TotalCaptureResult;
-
-    move-result-object v8
-
-    sget-object v9, Ln6/J;->X1:Ln6/K;
-
-    const v10, 0xbabe
-
-    invoke-static {v8, v9, v10}, Ln6/L;->j(Landroid/hardware/camera2/CaptureResult;Ln6/K;I)Ljava/lang/Object;
-
-    move-result-object v8
-
-    move-object v13, v8
-
-    check-cast v13, Ljava/lang/Boolean;
-
-    new-instance v8, Ljava/lang/StringBuilder;
-
-    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v8, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v9, "process: isHeic > "
-
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v8, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v9, "|facing > "
-
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v9, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
-
-    invoke-virtual {v9}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getFacing()Z
-
-    move-result v9
-
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string v9, ", image size: "
-
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v15}, Landroid/media/Image;->getWidth()I
-
-    move-result v9
-
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v9, "x"
-
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v15}, Landroid/media/Image;->getHeight()I
-
-    move-result v9
-
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v8
-
-    new-array v9, v5, [Ljava/lang/Object;
-
-    invoke-static {v14, v8, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    new-instance v8, Ljava/lang/StringBuilder;
-
-    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
-
-    iget-object v9, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
-
-    invoke-virtual {v9}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getTimestamp()J
-
-    move-result-wide v9
-
-    invoke-virtual {v8, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    sget-object v9, Ljava/io/File;->separator:Ljava/lang/String;
-
-    invoke-static {v8, v9, v7}, LA/T;->k(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v1, v10}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v10
 
-    if-eqz v13, :cond_3
+    new-array v11, v5, [Ljava/lang/Object;
 
-    invoke-virtual {v13}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-static {v8, v10, v11}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    move-result v8
+    invoke-direct {v0, v9, v7, v1}, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->tryFinish(Landroid/media/Image;ILjava/lang/String;)V
 
-    if-eqz v8, :cond_3
+    move-object/from16 v18, v3
 
-    const v8, 0x48454946
+    move v11, v5
+
+    goto/16 :goto_5
+
+    :cond_2
+    :goto_1
+    iget-object v10, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
+
+    invoke-virtual {v10}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getCaptureResult()Landroid/hardware/camera2/TotalCaptureResult;
+
+    move-result-object v10
+
+    sget-object v11, Lp6/J;->X1:Lp6/K;
+
+    const v12, 0xbabe
+
+    invoke-static {v10, v11, v12}, Lp6/L;->j(Landroid/hardware/camera2/CaptureResult;Lp6/K;I)Ljava/lang/Object;
+
+    move-result-object v10
+
+    check-cast v10, Ljava/lang/Boolean;
+
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v11, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v12, "process: isHeic > "
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v12, "|facing > "
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v12, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
+
+    invoke-virtual {v12}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getFacing()Z
+
+    move-result v12
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v12, ", image size: "
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9}, Landroid/media/Image;->getWidth()I
+
+    move-result v12
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v12, "x"
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9}, Landroid/media/Image;->getHeight()I
+
+    move-result v12
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v11
+
+    new-array v12, v5, [Ljava/lang/Object;
+
+    invoke-static {v8, v11, v12}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    new-instance v11, Ljava/lang/StringBuilder;
+
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
+
+    iget-object v12, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
+
+    invoke-virtual {v12}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getTimestamp()J
+
+    move-result-wide v12
+
+    invoke-virtual {v11, v12, v13}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    sget-object v12, Ljava/io/File;->separator:Ljava/lang/String;
+
+    invoke-static {v11, v12, v7}, LA2/l;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object v11
+
+    if-eqz v10, :cond_3
+
+    invoke-virtual {v10}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v12
+
+    if-eqz v12, :cond_3
+
+    const v12, 0x48454946
 
     :goto_2
-    move/from16 v16, v8
+    move/from16 v16, v12
+
+    move-object v12, v8
 
     goto :goto_3
 
     :cond_3
-    const/16 v8, 0x100
+    const/16 v12, 0x100
 
     goto :goto_2
 
     :goto_3
-    new-instance v12, Lcom/xiaomi/camera/imagecodec/ReprocessData;
+    new-instance v8, Lcom/xiaomi/camera/imagecodec/ReprocessData;
 
-    iget-object v8, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
+    iget-object v13, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
 
-    invoke-virtual {v8}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getCaptureResult()Landroid/hardware/camera2/TotalCaptureResult;
+    invoke-virtual {v13}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getCaptureResult()Landroid/hardware/camera2/TotalCaptureResult;
 
-    move-result-object v8
+    move-result-object v13
 
-    invoke-static {v8, v10}, LC9/a;->a(Landroid/hardware/camera2/CaptureResult;Ljava/lang/String;)Lcom/xiaomi/protocol/ICustomCaptureResult;
+    invoke-static {v13, v11}, LD9/a;->a(Landroid/hardware/camera2/CaptureResult;Ljava/lang/String;)Lcom/xiaomi/protocol/ICustomCaptureResult;
 
-    move-result-object v17
+    move-result-object v13
 
-    iget-object v8, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
+    iget-object v14, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
 
-    invoke-virtual {v8}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getFacing()Z
+    invoke-virtual {v14}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getFacing()Z
 
-    move-result v18
+    move-result v14
 
-    iget-object v8, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
+    iget-object v15, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
 
-    invoke-virtual {v8}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getOutputSize()Landroid/util/Size;
+    invoke-virtual {v15}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getOutputSize()Landroid/util/Size;
 
-    move-result-object v8
+    move-result-object v15
 
-    invoke-virtual {v8}, Landroid/util/Size;->getWidth()I
+    invoke-virtual {v15}, Landroid/util/Size;->getWidth()I
 
-    move-result v19
+    move-result v15
 
-    iget-object v8, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
+    iget-object v5, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mResultInputData:Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;
 
-    invoke-virtual {v8}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getOutputSize()Landroid/util/Size;
+    invoke-virtual {v5}, Lcom/xiaomi/camera/mivi/qcom/bean/ResultImageData;->getOutputSize()Landroid/util/Size;
 
-    move-result-object v8
+    move-result-object v5
 
-    invoke-virtual {v8}, Landroid/util/Size;->getHeight()I
+    invoke-virtual {v5}, Landroid/util/Size;->getHeight()I
 
-    move-result v20
+    move-result v5
 
-    iget-object v11, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mReprocessCallback:Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy$ReprocessCallback;
+    move-object/from16 v18, v3
 
-    const/16 v21, 0x0
+    iget-object v3, v0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mReprocessCallback:Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy$ReprocessCallback;
 
-    move-object v8, v12
+    move-object/from16 v17, v10
 
-    move-object v9, v15
+    move-object v10, v11
 
-    move-object/from16 v22, v11
+    const/4 v11, 0x0
 
-    move/from16 v11, v21
+    move-object/from16 v19, v17
 
-    move-object/from16 v23, v12
+    move-object/from16 v17, v3
 
-    move-object/from16 v12, v17
+    move-object v3, v12
 
-    move-object/from16 v21, v13
+    move-object v12, v13
 
-    move/from16 v13, v18
+    move v13, v14
 
-    move-object/from16 v24, v14
+    move v14, v15
 
-    move/from16 v14, v19
+    move v15, v5
 
-    move-object/from16 v25, v15
-
-    move/from16 v15, v20
-
-    move-object/from16 v17, v22
+    move-object/from16 v5, v19
 
     invoke-direct/range {v8 .. v17}, Lcom/xiaomi/camera/imagecodec/ReprocessData;-><init>(Landroid/media/Image;Ljava/lang/String;ILcom/xiaomi/protocol/ICustomCaptureResult;ZIIILcom/xiaomi/camera/imagecodec/ReprocessData$OnDataAvailableListener;)V
 
-    const/4 v8, 0x1
+    const/4 v10, 0x1
 
-    if-eqz v21, :cond_5
+    if-eqz v5, :cond_5
 
-    invoke-virtual/range {v21 .. v21}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-virtual {v5}, Ljava/lang/Boolean;->booleanValue()Z
 
-    move-result v9
+    move-result v5
 
-    if-eqz v9, :cond_5
+    if-eqz v5, :cond_5
 
     if-eqz v2, :cond_4
 
-    iget-object v9, v2, Laa/o;->r:Laa/p;
+    iget-object v5, v2, Lca/n;->r:Lca/o;
 
-    iget-boolean v9, v9, Laa/p;->C:Z
+    iget-boolean v5, v5, Lca/o;->C:Z
 
-    if-eqz v9, :cond_4
+    if-eqz v5, :cond_4
 
-    const-string v9, "process[2]: setRotateOrientationToZero true"
+    const-string v5, "process[2]: setRotateOrientationToZero true"
 
-    invoke-static {v1, v9}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v5}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v9
+    move-result-object v5
 
-    new-array v10, v5, [Ljava/lang/Object;
+    const/4 v11, 0x0
 
-    move-object/from16 v11, v24
+    new-array v12, v11, [Ljava/lang/Object;
 
-    invoke-static {v11, v9, v10}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v3, v5, v12}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    move-object/from16 v9, v23
+    invoke-virtual {v8, v10}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setRotateOrientationToZero(Z)V
 
-    invoke-virtual {v9, v8}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setRotateOrientationToZero(Z)V
+    :cond_4
+    if-eqz v2, :cond_5
+
+    iget-object v5, v2, Lca/n;->r:Lca/o;
+
+    iget-boolean v5, v5, Lca/o;->d0:Z
+
+    if-eqz v5, :cond_5
+
+    const-string v5, "process[3]: setOrientation "
+
+    invoke-static {v1, v5}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    iget-object v11, v2, Lca/n;->r:Lca/o;
+
+    iget v11, v11, Lca/o;->y:I
+
+    invoke-virtual {v5, v11}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    const/4 v11, 0x0
+
+    new-array v12, v11, [Ljava/lang/Object;
+
+    invoke-static {v3, v5, v12}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v5, v2, Lca/n;->r:Lca/o;
+
+    iget v5, v5, Lca/o;->y:I
+
+    invoke-virtual {v8, v5}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setOrientation(I)V
+
+    :cond_5
+    if-eqz v2, :cond_6
+
+    iget-object v5, v2, Lca/n;->r:Lca/o;
+
+    iget v5, v5, Lca/o;->U:I
 
     goto :goto_4
 
-    :cond_4
-    move-object/from16 v9, v23
-
-    move-object/from16 v11, v24
+    :cond_6
+    const/16 v5, 0x64
 
     :goto_4
-    if-eqz v2, :cond_6
+    invoke-virtual {v8, v5}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setJpegQuality(I)V
 
-    iget-object v10, v2, Laa/o;->r:Laa/p;
+    invoke-virtual {v8, v10}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setImageFromPool(Z)V
 
-    iget-boolean v10, v10, Laa/p;->d0:Z
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    if-eqz v10, :cond_6
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v10, "process[3]: setOrientation "
-
-    invoke-static {v1, v10}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v10
-
-    iget-object v12, v2, Laa/o;->r:Laa/p;
-
-    iget v12, v12, Laa/p;->y:I
-
-    invoke-virtual {v10, v12}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v10
-
-    new-array v12, v5, [Ljava/lang/Object;
-
-    invoke-static {v11, v10, v12}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v10, v2, Laa/o;->r:Laa/p;
-
-    iget v10, v10, Laa/p;->y:I
-
-    invoke-virtual {v9, v10}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setOrientation(I)V
-
-    goto :goto_5
-
-    :cond_5
-    move-object/from16 v9, v23
-
-    move-object/from16 v11, v24
-
-    :cond_6
-    :goto_5
-    if-eqz v2, :cond_7
-
-    iget-object v10, v2, Laa/o;->r:Laa/p;
-
-    iget v10, v10, Laa/p;->U:I
-
-    goto :goto_6
-
-    :cond_7
-    const/16 v10, 0x64
-
-    :goto_6
-    invoke-virtual {v9, v10}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setJpegQuality(I)V
-
-    invoke-virtual {v9, v8}, Lcom/xiaomi/camera/imagecodec/ReprocessData;->setImageFromPool(Z)V
-
-    new-instance v8, Ljava/lang/StringBuilder;
-
-    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v8, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v10, "process:[4] "
 
-    invoke-virtual {v8, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v8
+    move-result-object v5
 
-    new-array v10, v5, [Ljava/lang/Object;
+    const/4 v11, 0x0
 
-    invoke-static {v11, v8, v10}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    new-array v10, v11, [Ljava/lang/Object;
 
-    new-instance v8, Ljava/lang/StringBuilder;
+    invoke-static {v3, v5, v10}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v10, "process: submit "
 
-    invoke-virtual {v8, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-object/from16 v10, v25
+    invoke-virtual {v5, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v8, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v5
 
-    move-result-object v8
+    new-array v9, v11, [Ljava/lang/Object;
 
-    new-array v10, v5, [Ljava/lang/Object;
+    invoke-static {v3, v5, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {v11, v8, v10}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    sget-object v3, Lcom/xiaomi/camera/imagecodec/impl/VirtualCameraReprocessor;->sInstance:Lcom/xiaomi/camera/imagecodec/Reprocessor$Singleton;
 
-    sget-object v8, Lcom/xiaomi/camera/imagecodec/impl/VirtualCameraReprocessor;->sInstance:Lcom/xiaomi/camera/imagecodec/Reprocessor$Singleton;
+    invoke-virtual {v3}, Lcom/xiaomi/camera/imagecodec/Reprocessor$Singleton;->get()Ljava/lang/Object;
 
-    invoke-virtual {v8}, Lcom/xiaomi/camera/imagecodec/Reprocessor$Singleton;->get()Ljava/lang/Object;
+    move-result-object v3
 
-    move-result-object v8
+    check-cast v3, Lcom/xiaomi/camera/imagecodec/impl/VirtualCameraReprocessor;
 
-    check-cast v8, Lcom/xiaomi/camera/imagecodec/impl/VirtualCameraReprocessor;
+    invoke-virtual {v3, v8}, Lcom/xiaomi/camera/imagecodec/impl/VirtualCameraReprocessor;->submit(Lcom/xiaomi/camera/imagecodec/ReprocessData;)V
 
-    invoke-virtual {v8, v9}, Lcom/xiaomi/camera/imagecodec/impl/VirtualCameraReprocessor;->submit(Lcom/xiaomi/camera/imagecodec/ReprocessData;)V
-
-    :goto_7
+    :goto_5
     add-int/lit8 v7, v7, 0x1
 
     add-int/lit8 v6, v6, 0x1
 
+    move v5, v11
+
+    move-object/from16 v3, v18
+
     goto/16 :goto_0
 
-    :cond_8
+    :cond_7
     return-void
 .end method
 
@@ -528,7 +517,7 @@
 
     const-string v0, "notifyError: "
 
-    invoke-static {v0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -563,7 +552,7 @@
 
     const/4 v1, 0x4
 
-    invoke-static {v1, v0}, LA/Q;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v0}, LAc/N;->d(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -589,12 +578,12 @@
 .method private tryFinish(Landroid/media/Image;ILjava/lang/String;)V
     .locals 11
 
-    iget-object v0, p0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mCallbackLock:Ljava/lang/Object;
+    iget-object v1, p0, Lcom/xiaomi/camera/mivi/qcom/VtReProcessorProxy;->mCallbackLock:Ljava/lang/Object;
 
-    monitor-enter v0
+    monitor-enter v1
 
     :try_start_0
-    const-string v1, "VtReProcessorProxy"
+    const-string v0, "VtReProcessorProxy"
 
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -646,9 +635,9 @@
 
     new-array v4, v3, [Ljava/lang/Object;
 
-    invoke-static {v1, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v0, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {p1}, LC9/e;->h(Landroid/media/Image;)[B
+    invoke-static {p1}, LD9/e;->h(Landroid/media/Image;)[B
 
     move-result-object v6
 
@@ -713,18 +702,20 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
     :cond_0
     :goto_0
-    monitor-exit v0
+    monitor-exit v1
 
     return-void
 
     :goto_1
-    monitor-exit v0
+    monitor-exit v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

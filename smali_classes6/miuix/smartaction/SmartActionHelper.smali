@@ -45,7 +45,7 @@
     return v0
 
     :cond_0
-    const-string/jumbo v1, "supportHook"
+    const-string v1, "supportHook"
 
     const-class v2, Landroid/view/View;
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LJi/f;
+.implements LNi/f;
 
 
 # annotations
@@ -80,7 +80,7 @@
     if-eqz p2, :cond_2
 
     :cond_1
-    invoke-static {p1}, Lmiuix/preference/MultiChoicePreferenceCategory;->h(Landroidx/preference/Preference;)Lmiuix/preference/MultiChoicePreferenceCategory$c;
+    invoke-static {p1}, Lmiuix/preference/MultiChoicePreferenceCategory;->g(Landroidx/preference/Preference;)Lmiuix/preference/MultiChoicePreferenceCategory$c;
 
     move-result-object p1
 
@@ -102,7 +102,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p1}, Lmiuix/preference/MultiChoicePreferenceCategory;->h(Landroidx/preference/Preference;)Lmiuix/preference/MultiChoicePreferenceCategory$c;
+    invoke-static {p1}, Lmiuix/preference/MultiChoicePreferenceCategory;->g(Landroidx/preference/Preference;)Lmiuix/preference/MultiChoicePreferenceCategory$c;
 
     move-result-object p1
 

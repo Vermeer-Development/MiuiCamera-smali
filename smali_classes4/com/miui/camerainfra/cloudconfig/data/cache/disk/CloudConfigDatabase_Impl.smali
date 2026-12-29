@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public volatile b:LT7/e;
+.field public volatile b:LV7/e;
 
 
 # direct methods
@@ -98,14 +98,14 @@
 
 
 # virtual methods
-.method public final a()LT7/a;
+.method public final a()LV7/a;
     .locals 1
 
-    iget-object v0, p0, Lcom/miui/camerainfra/cloudconfig/data/cache/disk/CloudConfigDatabase_Impl;->b:LT7/e;
+    iget-object v0, p0, Lcom/miui/camerainfra/cloudconfig/data/cache/disk/CloudConfigDatabase_Impl;->b:LV7/e;
 
     if-eqz v0, :cond_0
 
-    iget-object p0, p0, Lcom/miui/camerainfra/cloudconfig/data/cache/disk/CloudConfigDatabase_Impl;->b:LT7/e;
+    iget-object p0, p0, Lcom/miui/camerainfra/cloudconfig/data/cache/disk/CloudConfigDatabase_Impl;->b:LV7/e;
 
     return-object p0
 
@@ -113,15 +113,15 @@
     monitor-enter p0
 
     :try_start_0
-    iget-object v0, p0, Lcom/miui/camerainfra/cloudconfig/data/cache/disk/CloudConfigDatabase_Impl;->b:LT7/e;
+    iget-object v0, p0, Lcom/miui/camerainfra/cloudconfig/data/cache/disk/CloudConfigDatabase_Impl;->b:LV7/e;
 
     if-nez v0, :cond_1
 
-    new-instance v0, LT7/e;
+    new-instance v0, LV7/e;
 
-    invoke-direct {v0, p0}, LT7/e;-><init>(Lcom/miui/camerainfra/cloudconfig/data/cache/disk/CloudConfigDatabase_Impl;)V
+    invoke-direct {v0, p0}, LV7/e;-><init>(Lcom/miui/camerainfra/cloudconfig/data/cache/disk/CloudConfigDatabase_Impl;)V
 
-    iput-object v0, p0, Lcom/miui/camerainfra/cloudconfig/data/cache/disk/CloudConfigDatabase_Impl;->b:LT7/e;
+    iput-object v0, p0, Lcom/miui/camerainfra/cloudconfig/data/cache/disk/CloudConfigDatabase_Impl;->b:LV7/e;
 
     goto :goto_0
 
@@ -132,7 +132,7 @@
 
     :cond_1
     :goto_0
-    iget-object v0, p0, Lcom/miui/camerainfra/cloudconfig/data/cache/disk/CloudConfigDatabase_Impl;->b:LT7/e;
+    iget-object v0, p0, Lcom/miui/camerainfra/cloudconfig/data/cache/disk/CloudConfigDatabase_Impl;->b:LV7/e;
 
     monitor-exit p0
 
@@ -357,11 +357,9 @@
 
     invoke-direct {p0}, Ljava/util/HashMap;-><init>()V
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
-    move-result-object v0
-
-    const-class v1, LT7/a;
+    const-class v1, LV7/a;
 
     invoke-virtual {p0, v1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 

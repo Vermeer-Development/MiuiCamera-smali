@@ -18,7 +18,7 @@
         "()Ljava/lang/Boolean;",
         "enable",
         "needBackgroundThread",
-        "Lkf/A;",
+        "Lnf/x;",
         "setEnableSetAnimationTime",
         "(ZZ)V",
         "",
@@ -434,8 +434,8 @@
             "(",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;)V"
         }
     .end annotation
@@ -1140,16 +1140,23 @@
 
     invoke-virtual/range {v1 .. v6}, Lcom/faceunity/core/avatar/control/AvatarController;->setGroundReflectionParameters(JFFZ)V
 
-    .line 4
+    goto :goto_0
+
     :cond_0
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    move v4, p1
+
+    move v5, p2
+
+    .line 4
+    :goto_0
+    invoke-static {v4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     move-result-object p1
 
     iput-object p1, p0, Lcom/faceunity/core/avatar/scene/BusinessSupport;->mGroundReflectionMaxTransparency:Ljava/lang/Float;
 
     .line 5
-    invoke-static {p2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    invoke-static {v5}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     move-result-object p1
 

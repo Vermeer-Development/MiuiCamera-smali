@@ -80,7 +80,7 @@
 
 .field public i:Lcom/airbnb/lottie/LottieAnimationView;
 
-.field public final j:Lm/j;
+.field public final j:Lo/j;
 
 
 # direct methods
@@ -89,11 +89,11 @@
 
     invoke-direct {p0}, Lcom/android/camera/fragment/dialog/BaseDialogFragment;-><init>()V
 
-    new-instance v0, Lm/j;
+    new-instance v0, Lo/j;
 
-    invoke-direct {v0}, Lm/j;-><init>()V
+    invoke-direct {v0}, Lo/j;-><init>()V
 
-    iput-object v0, p0, Lcom/android/camera/fragment/dialog/FragmentSecondScreenAuthorize;->j:Lm/j;
+    iput-object v0, p0, Lcom/android/camera/fragment/dialog/FragmentSecondScreenAuthorize;->j:Lo/j;
 
     return-void
 .end method
@@ -164,7 +164,7 @@
 
     if-eqz p1, :cond_2
 
-    invoke-interface {p1}, Lcom/android/camera/guide/DualScreenManager$a;->a()V
+    invoke-interface {p1}, Lcom/android/camera/guide/DualScreenManager$a;->b()V
 
     :cond_2
     iget-object p1, p0, Lcom/android/camera/fragment/dialog/FragmentSecondScreenAuthorize;->g:Landroid/view/View;
@@ -184,7 +184,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_3
+    return-void
 
     :cond_4
     :goto_1
@@ -209,7 +209,7 @@
 
     invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
-    goto :goto_3
+    return-void
 
     :cond_6
     :goto_2
@@ -272,7 +272,7 @@
 
     if-eqz p2, :cond_0
 
-    new-instance p3, LG1/e;
+    new-instance p3, LI1/d;
 
     invoke-direct {p3}, Ljava/lang/Object;-><init>()V
 
@@ -358,7 +358,7 @@
     invoke-virtual {p2, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     :cond_3
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p2
 
@@ -384,14 +384,14 @@
     :goto_0
     if-eqz p2, :cond_5
 
-    sget v2, Ls0/e;->g:I
+    sget v2, Lu0/d;->g:I
 
     iput v2, p2, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     :cond_5
     if-eqz p2, :cond_6
 
-    sget v2, Ls0/e;->f:I
+    sget v2, Lu0/d;->f:I
 
     iput v2, p2, Landroid/view/ViewGroup$LayoutParams;->height:I
 
@@ -450,7 +450,7 @@
 
     check-cast v1, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-static {}, Ls0/b;->y()Landroid/graphics/Rect;
+    invoke-static {}, Lu0/b;->y()Landroid/graphics/Rect;
 
     move-result-object p3
 
@@ -488,7 +488,7 @@
     iput p0, v1, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
     :goto_2
-    sget p0, Ls0/e;->g:I
+    sget p0, Lu0/d;->g:I
 
     iget p3, p2, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
@@ -502,7 +502,7 @@
 
     iput p0, v1, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
 
-    goto :goto_3
+    return-object p1
 
     :cond_d
     iget-object p2, p0, Lcom/android/camera/fragment/dialog/FragmentSecondScreenAuthorize;->f:Landroid/view/View;
@@ -516,14 +516,14 @@
     :cond_e
     if-eqz v1, :cond_f
 
-    sget p2, Ls0/e;->g:I
+    sget p2, Lu0/d;->g:I
 
     iput p2, v1, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     :cond_f
     if-eqz v1, :cond_10
 
-    sget p2, Ls0/e;->f:I
+    sget p2, Lu0/d;->f:I
 
     iput p2, v1, Landroid/view/ViewGroup$LayoutParams;->height:I
 
@@ -559,25 +559,25 @@
 
     const p3, 0x7f130066
 
-    invoke-static {p2, p3}, Lm/e;->d(Landroid/content/Context;I)Lm/q;
+    invoke-static {p2, p3}, Lo/e;->d(Landroid/content/Context;I)Lo/q;
 
     move-result-object p2
 
-    iget-object p2, p2, Lm/q;->a:Ljava/lang/Object;
+    iget-object p2, p2, Lo/q;->a:Ljava/lang/Object;
 
-    check-cast p2, Lm/d;
+    check-cast p2, Lo/d;
 
-    iget-object p3, p0, Lcom/android/camera/fragment/dialog/FragmentSecondScreenAuthorize;->j:Lm/j;
+    iget-object p3, p0, Lcom/android/camera/fragment/dialog/FragmentSecondScreenAuthorize;->j:Lo/j;
 
-    invoke-virtual {p3, p2}, Lm/j;->i(Lm/d;)Z
+    invoke-virtual {p3, p2}, Lo/j;->i(Lo/d;)Z
 
     const p2, 0x3ec28f5c    # 0.38f
 
-    invoke-virtual {p3, p2}, Lm/j;->u(F)V
+    invoke-virtual {p3, p2}, Lo/j;->u(F)V
 
     const/4 p2, -0x1
 
-    invoke-virtual {p3, p2}, Lm/j;->t(I)V
+    invoke-virtual {p3, p2}, Lo/j;->t(I)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/dialog/FragmentSecondScreenAuthorize;->i:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -586,9 +586,8 @@
     invoke-virtual {p0, p3}, Lcom/airbnb/lottie/LottieAnimationView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     :cond_14
-    invoke-virtual {p3}, Lm/j;->f()V
+    invoke-virtual {p3}, Lo/j;->f()V
 
-    :goto_3
     return-object p1
 .end method
 
@@ -597,15 +596,15 @@
 
     invoke-super {p0}, Landroidx/fragment/app/DialogFragment;->onDestroyView()V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/dialog/FragmentSecondScreenAuthorize;->j:Lm/j;
+    iget-object p0, p0, Lcom/android/camera/fragment/dialog/FragmentSecondScreenAuthorize;->j:Lo/j;
 
-    iget-object v0, p0, Lm/j;->g:Ljava/util/ArrayList;
+    iget-object v0, p0, Lo/j;->g:Ljava/util/ArrayList;
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V
 
-    iget-object p0, p0, Lm/j;->c:Ly/d;
+    iget-object p0, p0, Lo/j;->c:LA/e;
 
-    invoke-virtual {p0}, Ly/d;->cancel()V
+    invoke-virtual {p0}, LA/e;->cancel()V
 
     return-void
 .end method
@@ -629,7 +628,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-interface {p0}, Lcom/android/camera/guide/DualScreenManager$a;->a()V
+    invoke-interface {p0}, Lcom/android/camera/guide/DualScreenManager$a;->b()V
 
     :cond_0
     return-void

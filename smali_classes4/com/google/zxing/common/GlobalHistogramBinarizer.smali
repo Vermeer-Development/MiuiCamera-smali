@@ -358,7 +358,7 @@
 .end method
 
 .method public getBlackRow(ILcom/google/zxing/common/BitArray;)Lcom/google/zxing/common/BitArray;
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/zxing/NotFoundException;
@@ -464,13 +464,13 @@
 
     and-int/lit16 v2, v2, 0xff
 
-    move v3, v4
-
-    move v8, v2
+    move v3, v2
 
     move v2, v0
 
-    move v0, v8
+    move v0, v3
+
+    move v3, v4
 
     :goto_4
     add-int/lit8 v5, v1, -0x1

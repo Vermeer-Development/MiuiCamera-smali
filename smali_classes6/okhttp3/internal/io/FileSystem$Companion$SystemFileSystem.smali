@@ -34,7 +34,7 @@
         "sink",
         "(Ljava/io/File;)Lokio/Sink;",
         "appendingSink",
-        "Lkf/A;",
+        "Lnf/x;",
         "delete",
         "(Ljava/io/File;)V",
         "",
@@ -94,7 +94,7 @@
     :try_end_0
     .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     invoke-virtual {p1}, Ljava/io/File;->getParentFile()Ljava/io/File;
@@ -107,7 +107,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -257,7 +256,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "to"
+    const-string v0, "to"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -322,7 +321,7 @@
     :try_end_0
     .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     invoke-virtual {p1}, Ljava/io/File;->getParentFile()Ljava/io/File;
@@ -335,7 +334,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

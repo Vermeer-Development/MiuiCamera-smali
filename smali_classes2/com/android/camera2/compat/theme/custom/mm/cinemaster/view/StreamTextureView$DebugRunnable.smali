@@ -52,11 +52,11 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView$DebugRunnable;->this$0:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;
 
-    invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->f(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;)LJ9/b;
+    invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;->f(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/StreamTextureView;)LK9/b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LJ9/i;->b()Ljava/lang/String;
+    invoke-virtual {v0}, LK9/i;->b()Ljava/lang/String;
 
     move-result-object v0
 

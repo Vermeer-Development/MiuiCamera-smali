@@ -19,12 +19,12 @@
 
 # virtual methods
 .method public fillList(Ljava/util/List;)V
-    .locals 10
+    .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/List<",
-            "LW1/b;",
+            "LY1/b;",
             ">;)V"
         }
     .end annotation
@@ -33,17 +33,17 @@
 
     move-result-object v0
 
-    new-instance v9, LW1/i;
+    new-instance v1, LY1/j;
 
-    iget-object v3, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lv5/b;
+    iget-object v3, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lx5/b;
 
-    const p0, 0x7f140405
+    const p0, 0x7f14044c
 
     invoke-virtual {v0, p0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object v6
 
-    const p0, 0x7f140ad6
+    const p0, 0x7f140bad
 
     invoke-virtual {v0, p0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -57,11 +57,9 @@
 
     const-string v5, ""
 
-    move-object v1, v9
+    invoke-direct/range {v1 .. v8}, LY1/j;-><init>(Landroid/content/res/AssetFileDescriptor;Lx5/b;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
-    invoke-direct/range {v1 .. v8}, LW1/i;-><init>(Landroid/content/res/AssetFileDescriptor;Lv5/b;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
-
-    invoke-interface {p1, v9}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {p1, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     return-void
 .end method
@@ -77,15 +75,15 @@
 .method public onBackEvent(I)Z
     .locals 1
 
-    invoke-static {}, LV3/u;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/u;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/fragment/top/e;
+    new-instance p1, Lcom/android/camera/features/mode/cinematic/j;
 
-    const/16 v0, 0x9
+    const/16 v0, 0xc
 
-    invoke-direct {p1, v0}, Lcom/android/camera/fragment/top/e;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/android/camera/features/mode/cinematic/j;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

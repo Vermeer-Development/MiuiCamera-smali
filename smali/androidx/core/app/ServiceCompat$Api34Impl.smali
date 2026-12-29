@@ -47,12 +47,11 @@
 
     invoke-virtual {p0, p1, p2, p3}, Landroid/app/Service;->startForeground(ILandroid/app/Notification;I)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
     invoke-virtual {p0, p1, p2, p3}, Landroid/app/Service;->startForeground(ILandroid/app/Notification;I)V
 
-    :goto_1
     return-void
 .end method

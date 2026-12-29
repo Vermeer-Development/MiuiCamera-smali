@@ -115,7 +115,7 @@
 
     invoke-direct {p1, p0}, Landroidx/work/impl/SynchronizedStartStopTokensImpl;-><init>(Landroidx/work/impl/StartStopTokens;)V
 
-    move-object p0, p1
+    return-object p1
 
     :cond_0
     return-object p0

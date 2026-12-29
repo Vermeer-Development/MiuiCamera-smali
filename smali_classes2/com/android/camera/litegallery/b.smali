@@ -108,7 +108,7 @@
     goto :goto_0
 
     :cond_0
-    iget-object v3, p0, Lcom/android/camera/litegallery/a;->h:Ljava/util/concurrent/CompletableFuture;
+    iget-object v3, p0, Lcom/android/camera/litegallery/a;->d:Ljava/util/concurrent/CompletableFuture;
 
     if-eqz v3, :cond_1
 
@@ -118,7 +118,7 @@
 
     invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, p0, Lcom/android/camera/litegallery/a;->h:Ljava/util/concurrent/CompletableFuture;
+    iget-object p0, p0, Lcom/android/camera/litegallery/a;->d:Ljava/util/concurrent/CompletableFuture;
 
     return-object p0
 
@@ -129,7 +129,7 @@
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v4, p0, Lcom/android/camera/litegallery/a;->c:Landroid/net/Uri;
+    const/4 v4, 0x0
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -141,19 +141,19 @@
 
     invoke-static {v2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-instance v1, Lm3/u;
+    new-instance v1, Lo3/r;
 
-    invoke-direct {v1, p0}, Lm3/u;-><init>(Lcom/android/camera/litegallery/a;)V
+    invoke-direct {v1, p0}, Lo3/r;-><init>(Lcom/android/camera/litegallery/a;)V
 
     invoke-static {v1, v0}, Ljava/util/concurrent/CompletableFuture;->supplyAsync(Ljava/util/function/Supplier;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture;
 
     move-result-object v0
 
-    new-instance v1, LA/V1;
+    new-instance v1, LC3/u0;
 
-    const/16 v2, 0x19
+    const/16 v2, 0x17
 
-    invoke-direct {v1, v2}, LA/V1;-><init>(I)V
+    invoke-direct {v1, v2}, LC3/u0;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/concurrent/CompletableFuture;->exceptionally(Ljava/util/function/Function;)Ljava/util/concurrent/CompletableFuture;
 
@@ -191,15 +191,15 @@
 .method public static d()Z
     .locals 4
 
-    invoke-static {}, LV3/T0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/T0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lk3/t;
+    new-instance v1, LC3/T0;
 
-    const/4 v2, 0x1
+    const/16 v2, 0x18
 
-    invoke-direct {v1, v2}, Lk3/t;-><init>(I)V
+    invoke-direct {v1, v2}, LC3/T0;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -219,7 +219,7 @@
 
     const-string v1, "ingoreTumbClick isDoingAction : "
 
-    invoke-static {v1, v0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v1, v0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v1
 
@@ -237,7 +237,7 @@
 .method public static e(Landroid/content/Context;Landroid/net/Uri;)Z
     .locals 8
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     if-eqz p0, :cond_3
 
@@ -246,9 +246,9 @@
     goto :goto_2
 
     :cond_0
-    const-string v1, "is_pending"
+    const-string v0, "is_pending"
 
-    filled-new-array {v1}, [Ljava/lang/String;
+    filled-new-array {v0}, [Ljava/lang/String;
 
     move-result-object v4
 
@@ -281,7 +281,7 @@
 
     if-eqz p1, :cond_2
 
-    invoke-interface {p0, v1}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
+    invoke-interface {p0, v0}, Landroid/database/Cursor;->getColumnIndexOrThrow(Ljava/lang/String;)I
 
     move-result p1
 
@@ -303,12 +303,16 @@
     return v2
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     :try_start_3
     invoke-interface {p0}, Landroid/database/Cursor;->close()V
@@ -318,7 +322,9 @@
     goto :goto_0
 
     :catchall_1
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     :try_start_4
     invoke-virtual {p1, p0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
@@ -338,19 +344,19 @@
     :goto_1
     sget-object p1, Lcom/android/camera/litegallery/b;->a:Ljava/lang/String;
 
-    const-string v1, "isPending error: "
+    const-string v0, "isPending error: "
 
-    invoke-static {p1, v1, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {p1, v0, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_3
     :goto_2
-    return v0
+    return v1
 .end method
 
 .method public static f(Landroid/net/Uri;Landroid/util/Size;)Landroid/graphics/Bitmap;
     .locals 12
 
-    sget-object v0, Lm3/v;->a:Ljava/lang/String;
+    sget-object v0, Lo3/s;->a:Ljava/lang/String;
 
     const-string v1, "readBitmapFormUri e: "
 
@@ -381,7 +387,7 @@
 
     move-result-object p0
 
-    sget-object v9, Lm3/v;->b:Lcom/bumptech/glide/request/RequestOptions;
+    sget-object v9, Lo3/s;->b:Lcom/bumptech/glide/request/RequestOptions;
 
     invoke-virtual {p1}, Landroid/util/Size;->getWidth()I
 
@@ -459,7 +465,7 @@
 
     invoke-interface {p0, v8}, Ljava/util/concurrent/Future;->cancel(Z)Z
 
-    goto :goto_5
+    return-object v9
 
     :catchall_0
     :goto_0
@@ -542,7 +548,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "showBitmap positionInList: "
+    const-string v1, "showBitmap positionInList: "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -587,7 +593,7 @@
     goto :goto_0
 
     :cond_0
-    iget-object v2, p0, Lcom/android/camera/litegallery/a;->i:Lcom/android/camera/litegallery/RecyclerBaseItemHolder;
+    iget-object v2, p0, Lcom/android/camera/litegallery/a;->e:Lcom/android/camera/litegallery/RecyclerBaseItemHolder;
 
     if-eqz v2, :cond_1
 
@@ -595,27 +601,26 @@
 
     :cond_1
     :goto_0
-    iget-object v0, p0, Lcom/android/camera/litegallery/a;->h:Ljava/util/concurrent/CompletableFuture;
+    iget-object v0, p0, Lcom/android/camera/litegallery/a;->d:Ljava/util/concurrent/CompletableFuture;
 
     if-eqz v0, :cond_2
 
-    new-instance v1, LA3/h0;
+    new-instance v1, LU0/e;
 
     const/4 v2, 0x4
 
-    invoke-direct {v1, v2, p0, p1}, LA3/h0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LU0/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Ljava/util/concurrent/CompletableFuture;->thenAccept(Ljava/util/function/Consumer;)Ljava/util/concurrent/CompletableFuture;
 
-    goto :goto_1
+    return-void
 
     :cond_2
-    const-string/jumbo p0, "showBitmap future == null"
+    const-string p0, "showBitmap future == null"
 
     new-array p1, v1, [Ljava/lang/Object;
 
     invoke-static {v3, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method

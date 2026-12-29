@@ -51,7 +51,7 @@
     :goto_0
     if-eqz p0, :cond_1
 
-    sget-object v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->B0:Lmiuix/animation/property/IntValueProperty;
+    sget-object v0, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->A0:Lmiuix/animation/property/IntValueProperty;
 
     invoke-virtual {p0}, Lmiuix/miuixbasewidget/widget/HyperProgressSeekBar;->g()V
 

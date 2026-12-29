@@ -89,17 +89,16 @@
 
     if-eqz p1, :cond_1
 
-    goto :goto_0
+    return-object v1
 
     :cond_1
-    new-instance v1, Ljava/net/URI;
+    new-instance p1, Ljava/net/URI;
 
-    invoke-direct {v1, p0}, Ljava/net/URI;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p0}, Ljava/net/URI;-><init>(Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/net/URISyntaxException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
-    return-object v1
+    return-object p1
 
     :catch_0
     move-exception p0

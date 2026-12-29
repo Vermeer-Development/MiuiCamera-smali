@@ -97,7 +97,7 @@
 .end method
 
 .method private static loadSchemaForFullRuntime()Lcom/google/protobuf/ExtensionSchema;
-    .locals 2
+    .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -106,29 +106,35 @@
         }
     .end annotation
 
-    const/4 v0, 0x0
-
     :try_start_0
-    const-string v1, "com.google.protobuf.ExtensionSchemaFull"
+    const-string v0, "com.google.protobuf.ExtensionSchemaFull"
 
-    invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-static {v0}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1, v0}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    const/4 v1, 0x0
 
-    move-result-object v1
+    new-array v2, v1, [Ljava/lang/Class;
 
-    invoke-virtual {v1, v0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v2}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
-    move-result-object v1
+    move-result-object v0
 
-    check-cast v1, Lcom/google/protobuf/ExtensionSchema;
+    new-array v1, v1, [Ljava/lang/Object;
+
+    invoke-virtual {v0, v1}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/google/protobuf/ExtensionSchema;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    return-object v1
+    return-object v0
 
     :catch_0
+    const/4 v0, 0x0
+
     return-object v0
 .end method

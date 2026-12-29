@@ -22,7 +22,7 @@
         "",
         "Landroidx/window/layout/FoldingFeature;",
         "foldingFeature",
-        "Lkf/A;",
+        "Lnf/x;",
         "onFoldingFeatureChange",
         "(Landroidx/window/layout/FoldingFeature;)V",
         "slidingpanelayout_release"

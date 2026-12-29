@@ -27,28 +27,28 @@
 
     invoke-virtual {p0, p1}, Lmiuix/autodensity/AutoDensityConfig;->prepareInApplication(Landroid/app/Application;)V
 
-    instance-of v0, p1, LBh/f;
+    instance-of v0, p1, LFh/f;
 
     if-eqz v0, :cond_3
 
     move-object v0, p1
 
-    check-cast v0, LBh/f;
+    check-cast v0, LFh/f;
 
     new-instance v1, Lmiuix/autodensity/f$b;
 
     invoke-direct {v1, p0}, Lmiuix/autodensity/f$b;-><init>(Lmiuix/autodensity/AutoDensityConfig;)V
 
-    iget-object v2, v0, LBh/f;->a:Ljava/lang/Object;
+    iget-object v2, v0, LFh/f;->a:Ljava/lang/Object;
 
     monitor-enter v2
 
     :try_start_0
-    iget-object v3, v0, LBh/f;->c:LBh/f$b;
+    iget-object v3, v0, LFh/f;->c:LFh/f$b;
 
     if-nez v3, :cond_0
 
-    new-instance v3, LBh/f$b;
+    new-instance v3, LFh/f$b;
 
     invoke-direct {v3}, Ljava/lang/Object;-><init>()V
 
@@ -56,9 +56,9 @@
 
     invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v4, v3, LBh/f$b;->a:Ljava/util/ArrayList;
+    iput-object v4, v3, LFh/f$b;->a:Ljava/util/ArrayList;
 
-    iput-object v3, v0, LBh/f;->c:LBh/f$b;
+    iput-object v3, v0, LFh/f;->c:LFh/f$b;
 
     invoke-virtual {v0, v3}, Landroid/app/Application;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
 
@@ -71,9 +71,9 @@
 
     :cond_0
     :goto_0
-    iget-object v3, v0, LBh/f;->c:LBh/f$b;
+    iget-object v3, v0, LFh/f;->c:LFh/f$b;
 
-    iget-object v3, v3, LBh/f$b;->a:Ljava/util/ArrayList;
+    iget-object v3, v3, LFh/f$b;->a:Ljava/util/ArrayList;
 
     invoke-virtual {v3, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -85,20 +85,20 @@
 
     invoke-direct {v1, p0, p1}, Lmiuix/autodensity/AutoDensityConfig$1;-><init>(Lmiuix/autodensity/AutoDensityConfig;Landroid/app/Application;)V
 
-    iget-object p0, v0, LBh/f;->b:Ljava/lang/Object;
+    iget-object p0, v0, LFh/f;->b:Ljava/lang/Object;
 
     monitor-enter p0
 
     :try_start_1
-    iget-object p1, v0, LBh/f;->d:LBh/f$a;
+    iget-object p1, v0, LFh/f;->d:LFh/f$a;
 
     if-nez p1, :cond_1
 
-    new-instance p1, LBh/f$a;
+    new-instance p1, LFh/f$a;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, v0, LBh/f;->d:LBh/f$a;
+    iput-object p1, v0, LFh/f;->d:LFh/f$a;
 
     invoke-virtual {v0, p1}, Landroid/app/Application;->registerComponentCallbacks(Landroid/content/ComponentCallbacks;)V
 
@@ -111,9 +111,9 @@
 
     :cond_1
     :goto_1
-    iget-object p1, v0, LBh/f;->d:LBh/f$a;
+    iget-object p1, v0, LFh/f;->d:LFh/f$a;
 
-    iget-object v0, p1, LBh/f$a;->a:Ljava/util/ArrayList;
+    iget-object v0, p1, LFh/f$a;->a:Ljava/util/ArrayList;
 
     if-nez v0, :cond_2
 
@@ -121,16 +121,16 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, p1, LBh/f$a;->a:Ljava/util/ArrayList;
+    iput-object v0, p1, LFh/f$a;->a:Ljava/util/ArrayList;
 
     :cond_2
-    iget-object p1, p1, LBh/f$a;->a:Ljava/util/ArrayList;
+    iget-object p1, p1, LFh/f$a;->a:Ljava/util/ArrayList;
 
     invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     monitor-exit p0
 
-    goto :goto_4
+    return-void
 
     :goto_2
     monitor-exit p0
@@ -160,7 +160,6 @@
 
     invoke-virtual {p1, v0}, Landroid/app/Application;->registerComponentCallbacks(Landroid/content/ComponentCallbacks;)V
 
-    :goto_4
     return-void
 .end method
 
@@ -205,7 +204,7 @@
 
     invoke-virtual {p0}, Landroid/app/FragmentTransaction;->commitAllowingStateLoss()I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     check-cast v0, Lmiuix/autodensity/c;
@@ -218,7 +217,6 @@
 
     invoke-static {p0, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -230,7 +228,7 @@
     :try_start_0
     const-string v1, "mCurrentConfig"
 
-    invoke-static {p1, v0, v1}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v0, v1}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -254,7 +252,7 @@
 
     const-string v1, "mActivityInfo"
 
-    invoke-static {p1, v0, v1}, LQi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v0, v1}, LUi/a;->c(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -284,7 +282,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -292,7 +290,6 @@
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -380,13 +377,13 @@
     move-result-object v4
 
     .line 9
-    invoke-static {p0, v4}, Lwi/b;->b(Landroid/content/Context;Landroid/view/Display;)Z
+    invoke-static {p0, v4}, LAi/b;->b(Landroid/content/Context;Landroid/view/Display;)Z
 
     move-result v5
 
     if-nez v5, :cond_1
 
-    invoke-static {p0}, Lwi/b;->e(Landroid/content/Context;)Z
+    invoke-static {p0}, LAi/b;->e(Landroid/content/Context;)Z
 
     move-result v5
 
@@ -594,9 +591,11 @@
 .end method
 
 .method private static isShouldAdaptAutoDensity(Landroid/app/Application;)Z
-    .locals 1
+    .locals 2
 
     instance-of v0, p0, Lmiuix/autodensity/i;
+
+    const/4 v1, 0x1
 
     if-eqz v0, :cond_0
 
@@ -605,9 +604,7 @@
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     :cond_0
-    const/4 p0, 0x1
-
-    return p0
+    return v1
 .end method
 
 .method private removeCurrentConfig(Landroid/app/Activity;)V
@@ -620,25 +617,24 @@
 
     const/4 v1, 0x0
 
-    invoke-static {p1, p0, v0, v1}, LQi/a;->h(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-static {p1, p0, v0, v1}, LUi/a;->h(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_0
     return-void
 .end method
 
 .method public static setForceDeviceScale(F)V
     .locals 3
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v0
 
@@ -646,7 +642,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "setForceDeviceScale "
+    const-string v1, "setForceDeviceScale "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -670,7 +666,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_0
     invoke-static {}, Lmiuix/autodensity/e;->c()Lmiuix/autodensity/e;
@@ -721,17 +717,17 @@
 .method public static setForcePPI(I)V
     .locals 2
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    const-string/jumbo v0, "setForcePPI "
+    const-string v0, "setForcePPI "
 
     const-string v1, " trace:"
 
-    invoke-static {p0, v0, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, v0, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -749,7 +745,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_0
     invoke-static {}, Lmiuix/autodensity/e;->c()Lmiuix/autodensity/e;
@@ -824,7 +820,7 @@
     :goto_0
     if-nez p0, :cond_1
 
-    return-void
+    goto :goto_2
 
     :cond_1
     invoke-static {}, Lmiuix/autodensity/e;->c()Lmiuix/autodensity/e;
@@ -845,7 +841,7 @@
     :goto_1
     invoke-static {v0}, Lmiuix/autodensity/g;->g(Lmiuix/autodensity/d;)V
 
-    goto :goto_2
+    return-void
 
     :cond_3
     invoke-static {}, Lmiuix/autodensity/e;->c()Lmiuix/autodensity/e;
@@ -858,12 +854,12 @@
 
     if-nez p0, :cond_4
 
+    :goto_2
     return-void
 
     :cond_4
     invoke-static {p0}, Lmiuix/autodensity/g;->g(Lmiuix/autodensity/d;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -988,7 +984,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     new-instance v1, Lmiuix/autodensity/AutoDensityConfig$3;
@@ -1022,6 +1018,7 @@
     iput-object p1, p0, Lmiuix/autodensity/f$a;->b:Ljava/lang/ref/WeakReference;
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -1032,7 +1029,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_2
 
     :cond_0
     instance-of v0, p0, Landroid/app/Activity;
@@ -1165,7 +1162,7 @@
 
     invoke-static {p0}, Lmiuix/autodensity/AutoDensityConfig;->forceUpdateDensity(Landroid/content/Context;)V
 
-    goto :goto_2
+    return-void
 
     :cond_9
     if-eqz v1, :cond_a
@@ -1258,7 +1255,7 @@
     :goto_1
     if-eqz v0, :cond_2
 
-    invoke-static {p0}, LWh/a;->i(Landroid/content/Context;)V
+    invoke-static {p0}, Lai/a;->i(Landroid/content/Context;)V
 
     goto :goto_2
 
@@ -1325,50 +1322,46 @@
 
 # virtual methods
 .method public isEnableProcessInActivity(Landroid/app/Activity;)Z
-    .locals 2
-
-    const/4 p0, 0x0
+    .locals 1
 
     :try_start_0
-    instance-of v0, p1, Lmiuix/autodensity/i;
+    instance-of p0, p1, Lmiuix/autodensity/i;
 
-    const/4 v1, 0x1
+    const/4 v0, 0x1
 
-    if-eqz v0, :cond_0
+    if-eqz p0, :cond_0
 
     check-cast p1, Lmiuix/autodensity/i;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    :goto_0
-    move p0, v1
-
-    goto :goto_1
+    return v0
 
     :cond_0
     invoke-virtual {p1}, Landroid/app/Activity;->getApplication()Landroid/app/Application;
 
-    move-result-object v0
+    move-result-object p0
 
-    instance-of v0, v0, Lmiuix/autodensity/i;
+    instance-of p0, p0, Lmiuix/autodensity/i;
 
-    if-eqz v0, :cond_1
+    if-eqz p0, :cond_1
 
     invoke-virtual {p1}, Landroid/app/Activity;->getApplication()Landroid/app/Application;
 
-    move-result-object p1
+    move-result-object p0
 
-    check-cast p1, Lmiuix/autodensity/i;
+    check-cast p0, Lmiuix/autodensity/i;
 
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return v0
 
     :catch_0
     :cond_1
-    :goto_1
+    const/4 p0, 0x0
+
     return p0
 .end method
 
@@ -1385,7 +1378,7 @@
 .method public onRegisterDensityCallback(Ljava/lang/Object;)V
     .locals 1
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result p0
 
@@ -1403,7 +1396,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {p0}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_0
     return-void
@@ -1427,7 +1420,7 @@
 
     new-array v5, v0, [Ljava/lang/Object;
 
-    invoke-static {v1, v2, v3, v4, v5}, LQi/a;->f(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v1, v2, v3, v4, v5}, LUi/a;->f(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -1451,7 +1444,7 @@
 
     move-result-object v1
 
-    sput-object v1, LF2/a;->b:Ljava/lang/String;
+    sput-object v1, LBf/a;->b:Ljava/lang/String;
 
     if-nez v1, :cond_0
 
@@ -1485,7 +1478,7 @@
 
     move-result p0
 
-    sput p0, LF2/a;->a:F
+    sput p0, LBf/a;->a:F
     :try_end_2
     .catch Ljava/lang/NumberFormatException; {:try_start_2 .. :try_end_2} :catch_2
 
@@ -1494,7 +1487,7 @@
     :catch_2
     const/4 p0, 0x0
 
-    sput p0, LF2/a;->a:F
+    sput p0, LBf/a;->a:F
 
     :goto_1
     :try_start_3
@@ -1508,14 +1501,14 @@
 
     move-result p0
 
-    sput p0, LF2/a;->c:I
+    sput p0, LBf/a;->c:I
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_3
 
     goto :goto_2
 
     :catch_3
-    sput v0, LF2/a;->c:I
+    sput v0, LBf/a;->c:I
 
     :goto_2
     invoke-static {}, Lmiuix/autodensity/e;->c()Lmiuix/autodensity/e;
@@ -1528,13 +1521,13 @@
 
     move-result-object v0
 
-    invoke-static {p1, v0}, Lwi/b;->b(Landroid/content/Context;Landroid/view/Display;)Z
+    invoke-static {p1, v0}, LAi/b;->b(Landroid/content/Context;Landroid/view/Display;)Z
 
     move-result v1
 
     if-nez v1, :cond_2
 
-    invoke-static {p1}, Lwi/b;->e(Landroid/content/Context;)Z
+    invoke-static {p1}, LAi/b;->e(Landroid/content/Context;)Z
 
     move-result v1
 
@@ -1562,7 +1555,7 @@
 .method public processBeforeActivityConfigChanged(Landroid/app/Activity;Landroid/content/res/Configuration;)V
     .locals 5
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v0
 
@@ -1570,7 +1563,7 @@
 
     const-string v0, "->processBeforeActivityConfigChanged"
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_0
     invoke-virtual {p1}, Landroid/app/Activity;->getApplication()Landroid/app/Application;
@@ -1607,13 +1600,13 @@
 
     invoke-static {p1}, Lmiuix/autodensity/g;->h(Landroid/content/Context;)V
 
-    invoke-static {p1}, LWh/a;->a(Landroid/content/Context;)LWh/n;
+    invoke-static {p1}, Lai/a;->a(Landroid/content/Context;)Lai/n;
 
     move-result-object v0
 
-    invoke-static {p1, v0, v4, v2}, LWh/a;->k(Landroid/content/Context;LWh/n;Landroid/content/res/Configuration;Z)V
+    invoke-static {p1, v0, v4, v2}, Lai/a;->k(Landroid/content/Context;Lai/n;Landroid/content/res/Configuration;Z)V
 
-    invoke-virtual {p0, p1, p2, v0}, Lmiuix/autodensity/f;->onDensityChangedBeforeActivityConfigChanged(Landroid/app/Activity;Landroid/content/res/Configuration;LWh/n;)V
+    invoke-virtual {p0, p1, p2, v0}, Lmiuix/autodensity/f;->onDensityChangedBeforeActivityConfigChanged(Landroid/app/Activity;Landroid/content/res/Configuration;Lai/n;)V
 
     sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
 
@@ -1621,12 +1614,12 @@
 
     invoke-direct {p0, p1}, Lmiuix/autodensity/AutoDensityConfig;->removeCurrentConfig(Landroid/app/Activity;)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-direct {p0, p1}, Lmiuix/autodensity/AutoDensityConfig;->changeCurrentConfig(Landroid/app/Activity;)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     if-eqz v0, :cond_5
@@ -1635,13 +1628,13 @@
 
     move-result v0
 
-    invoke-static {p1}, LWh/a;->a(Landroid/content/Context;)LWh/n;
+    invoke-static {p1}, Lai/a;->a(Landroid/content/Context;)Lai/n;
 
     move-result-object v1
 
-    invoke-static {p1, v1, v4, v2}, LWh/a;->k(Landroid/content/Context;LWh/n;Landroid/content/res/Configuration;Z)V
+    invoke-static {p1, v1, v4, v2}, Lai/a;->k(Landroid/content/Context;Lai/n;Landroid/content/res/Configuration;Z)V
 
-    invoke-virtual {p0, p1, p2, v1}, Lmiuix/autodensity/f;->onDensityChangedBeforeActivityConfigChanged(Landroid/app/Activity;Landroid/content/res/Configuration;LWh/n;)V
+    invoke-virtual {p0, p1, p2, v1}, Lmiuix/autodensity/f;->onDensityChangedBeforeActivityConfigChanged(Landroid/app/Activity;Landroid/content/res/Configuration;Lai/n;)V
 
     if-eqz v0, :cond_5
 
@@ -1651,20 +1644,19 @@
 
     invoke-direct {p0, p1}, Lmiuix/autodensity/AutoDensityConfig;->removeCurrentConfig(Landroid/app/Activity;)V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     invoke-direct {p0, p1}, Lmiuix/autodensity/AutoDensityConfig;->changeCurrentConfig(Landroid/app/Activity;)V
 
     :cond_5
-    :goto_1
     return-void
 .end method
 
 .method public processOnActivityCreated(Landroid/app/Activity;)V
     .locals 4
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v0
 
@@ -1672,7 +1664,7 @@
 
     const-string v0, "->processOnActivityCreated"
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_0
     invoke-virtual {p1}, Landroid/app/Activity;->getApplication()Landroid/app/Application;
@@ -1701,9 +1693,9 @@
     :goto_0
     if-eqz v1, :cond_3
 
-    sget v2, Lwi/b;->a:I
+    sget v2, LAi/b;->a:I
 
-    sget-boolean v2, Lwi/a;->i:Z
+    sget-boolean v2, LAi/a;->i:Z
 
     if-nez v2, :cond_2
 
@@ -1725,7 +1717,7 @@
 
     move-result v2
 
-    sget v3, Lwi/b;->a:I
+    sget v3, LAi/b;->a:I
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1791,7 +1783,7 @@
 .method public processOnActivityDisplayChanged(ILandroid/app/Activity;)V
     .locals 2
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v0
 
@@ -1801,7 +1793,7 @@
 
     const-string v1, " config "
 
-    invoke-static {p1, v0, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -1825,7 +1817,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_0
     invoke-virtual {p2}, Landroid/app/Activity;->getApplication()Landroid/app/Application;
@@ -1858,7 +1850,7 @@
 
     invoke-virtual {p0, p1, p2}, Lmiuix/autodensity/f;->onDensityChangedOnActivityDisplayChanged(ILandroid/app/Activity;)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     if-eqz v0, :cond_3
@@ -1868,14 +1860,13 @@
     invoke-virtual {p0, p1, p2}, Lmiuix/autodensity/f;->onDensityChangedOnActivityDisplayChanged(ILandroid/app/Activity;)V
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
 .method public processOnAppConfigChanged(Landroid/app/Application;Landroid/content/res/Configuration;)V
     .locals 1
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v0
 
@@ -1883,7 +1874,7 @@
 
     const-string v0, "->processOnAppConfigChanged"
 
-    invoke-static {v0}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v0}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_0
     invoke-static {}, Lmiuix/autodensity/e;->c()Lmiuix/autodensity/e;

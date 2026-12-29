@@ -30,11 +30,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LJ/b;
+    new-instance v0, LC/S1;
 
-    const/16 v1, 0xf
+    const/16 v1, 0x10
 
-    invoke-direct {v0, v1}, LJ/b;-><init>(I)V
+    invoke-direct {v0, v1}, LC/S1;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/source/MediaParserExtractorAdapter;->FACTORY:Lcom/google/android/exoplayer2/source/ProgressiveMediaExtractor$Factory;
 
@@ -205,7 +205,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;->setSelectedParserName(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p2, p0, Lcom/google/android/exoplayer2/source/MediaParserExtractorAdapter;->parserName:Ljava/lang/String;
@@ -229,7 +229,6 @@
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/source/mediaparser/OutputConsumerAdapterV30;->setSelectedParserName(Ljava/lang/String;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -261,7 +260,7 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const-wide/16 p0, -0x1
@@ -272,12 +271,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

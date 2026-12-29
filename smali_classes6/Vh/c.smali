@@ -1,327 +1,308 @@
-.class public final LVh/c;
+.class public final synthetic LVh/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/widget/AdapterView$OnItemClickListener;
 
-# static fields
-.field public static final Capability:[I
 
-.field public static final Capability_queryPatterns:I = 0x0
+# instance fields
+.field public final synthetic a:LVh/d$a;
 
-.field public static final Capability_shortcutMatchRequired:I = 0x1
-
-.field public static final ColorStateListItem:[I
-
-.field public static final ColorStateListItem_alpha:I = 0x3
-
-.field public static final ColorStateListItem_android_alpha:I = 0x1
-
-.field public static final ColorStateListItem_android_color:I = 0x0
-
-.field public static final ColorStateListItem_android_lStar:I = 0x2
-
-.field public static final ColorStateListItem_lStar:I = 0x4
-
-.field public static final FontFamily:[I
-
-.field public static final FontFamilyFont:[I
-
-.field public static final FontFamilyFont_android_font:I = 0x0
-
-.field public static final FontFamilyFont_android_fontStyle:I = 0x2
-
-.field public static final FontFamilyFont_android_fontVariationSettings:I = 0x4
-
-.field public static final FontFamilyFont_android_fontWeight:I = 0x1
-
-.field public static final FontFamilyFont_android_ttcIndex:I = 0x3
-
-.field public static final FontFamilyFont_font:I = 0x5
-
-.field public static final FontFamilyFont_fontStyle:I = 0x6
-
-.field public static final FontFamilyFont_fontVariationSettings:I = 0x7
-
-.field public static final FontFamilyFont_fontWeight:I = 0x8
-
-.field public static final FontFamilyFont_ttcIndex:I = 0x9
-
-.field public static final FontFamily_fontProviderAuthority:I = 0x0
-
-.field public static final FontFamily_fontProviderCerts:I = 0x1
-
-.field public static final FontFamily_fontProviderFetchStrategy:I = 0x2
-
-.field public static final FontFamily_fontProviderFetchTimeout:I = 0x3
-
-.field public static final FontFamily_fontProviderPackage:I = 0x4
-
-.field public static final FontFamily_fontProviderQuery:I = 0x5
-
-.field public static final FontFamily_fontProviderSystemFontFamily:I = 0x6
-
-.field public static final GradientColor:[I
-
-.field public static final GradientColorItem:[I
-
-.field public static final GradientColorItem_android_color:I = 0x0
-
-.field public static final GradientColorItem_android_offset:I = 0x1
-
-.field public static final GradientColor_android_centerColor:I = 0x7
-
-.field public static final GradientColor_android_centerX:I = 0x3
-
-.field public static final GradientColor_android_centerY:I = 0x4
-
-.field public static final GradientColor_android_endColor:I = 0x1
-
-.field public static final GradientColor_android_endX:I = 0xa
-
-.field public static final GradientColor_android_endY:I = 0xb
-
-.field public static final GradientColor_android_gradientRadius:I = 0x5
-
-.field public static final GradientColor_android_startColor:I = 0x0
-
-.field public static final GradientColor_android_startX:I = 0x8
-
-.field public static final GradientColor_android_startY:I = 0x9
-
-.field public static final GradientColor_android_tileMode:I = 0x6
-
-.field public static final GradientColor_android_type:I = 0x2
-
-.field public static final Level:[I
-
-.field public static final Level_maxLevel:I = 0x0
-
-.field public static final Level_minLevel:I = 0x1
-
-.field public static final Level_targetLevel:I = 0x2
-
-.field public static final MiuixInsets:[I
-
-.field public static final MiuixInsets_miuixMarginLeftSystemWindowInsets:I = 0x0
-
-.field public static final MiuixInsets_miuixMarginRightSystemWindowInsets:I = 0x1
-
-.field public static final MiuixInsets_miuixMarginTopSystemWindowInsets:I = 0x2
-
-.field public static final MiuixInsets_miuixPaddingBottomSystemWindowInsets:I = 0x3
-
-.field public static final MiuixInsets_miuixPaddingLeftSystemWindowInsets:I = 0x4
-
-.field public static final MiuixInsets_miuixPaddingRightSystemWindowInsets:I = 0x5
-
-.field public static final MiuixInsets_miuixPaddingTopSystemWindowInsets:I = 0x6
-
-.field public static final MiuixManifest:[I
-
-.field public static final MiuixManifestModule:[I
-
-.field public static final MiuixManifestModule_dependencyType:I = 0x0
-
-.field public static final MiuixManifestModule_maxLevel:I = 0x1
-
-.field public static final MiuixManifestModule_minLevel:I = 0x2
-
-.field public static final MiuixManifestModule_name:I = 0x3
-
-.field public static final MiuixManifestModule_targetLevel:I = 0x4
-
-.field public static final MiuixManifestUsesSdk:[I
-
-.field public static final MiuixManifestUsesSdk_maxLevel:I = 0x0
-
-.field public static final MiuixManifestUsesSdk_minLevel:I = 0x1
-
-.field public static final MiuixManifestUsesSdk_targetLevel:I = 0x2
-
-.field public static final MiuixManifest_level:I = 0x0
-
-.field public static final MiuixManifest_moduleContent:I = 0x1
-
-.field public static final MiuixManifest_name:I = 0x2
-
-.field public static final ResponsiveSpec:[I
-
-.field public static final ResponsiveSpec_android_id:I = 0x0
-
-.field public static final ResponsiveSpec_effectiveScreenOrientation:I = 0x1
-
-.field public static final ResponsiveSpec_hideInScreenMode:I = 0x2
+.field public final synthetic b:Landroid/widget/BaseAdapter;
 
 
 # direct methods
-.method public static constructor <clinit>()V
-    .locals 6
+.method public synthetic constructor <init>(LVh/d$a;Landroid/widget/BaseAdapter;)V
+    .locals 0
 
-    const v0, 0x7f0406b4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const v1, 0x7f04072d
+    iput-object p1, p0, LVh/c;->a:LVh/d$a;
 
-    filled-new-array {v0, v1}, [I
+    iput-object p2, p0, LVh/c;->b:Landroid/widget/BaseAdapter;
 
-    move-result-object v0
+    return-void
+.end method
 
-    sput-object v0, LVh/c;->Capability:[I
 
-    const v0, 0x7f040098
+# virtual methods
+.method public final onItemClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
+    .locals 16
 
-    const v1, 0x7f04045f
+    move-object/from16 v0, p0
 
-    const v2, 0x10101a5
+    move/from16 v1, p3
 
-    const v3, 0x101031f
+    const/4 v3, 0x2
 
-    const v4, 0x1010647
+    iget-object v4, v0, LVh/c;->a:LVh/d$a;
 
-    filled-new-array {v2, v3, v4, v0, v1}, [I
+    invoke-virtual/range {p2 .. p2}, Landroid/view/View;->getId()I
 
-    move-result-object v0
+    move-result v5
 
-    sput-object v0, LVh/c;->ColorStateListItem:[I
+    sget v6, LGh/a$h;->tag_secondary_popup_menu_item_head:I
 
-    const/4 v0, 0x7
+    iget-object v4, v4, LVh/d$a;->a:LVh/d;
 
-    new-array v1, v0, [I
+    if-ne v5, v6, :cond_0
 
-    fill-array-data v1, :array_0
-
-    sput-object v1, LVh/c;->FontFamily:[I
-
-    const/16 v1, 0xa
-
-    new-array v1, v1, [I
-
-    fill-array-data v1, :array_1
-
-    sput-object v1, LVh/c;->FontFamilyFont:[I
-
-    const/16 v1, 0xc
-
-    new-array v1, v1, [I
-
-    fill-array-data v1, :array_2
-
-    sput-object v1, LVh/c;->GradientColor:[I
-
-    const v1, 0x1010514
-
-    filled-new-array {v2, v1}, [I
-
-    move-result-object v1
-
-    sput-object v1, LVh/c;->GradientColorItem:[I
-
-    const v1, 0x7f040540
-
-    const v2, 0x7f040562
-
-    const v3, 0x7f040843
-
-    filled-new-array {v1, v2, v3}, [I
-
-    move-result-object v4
-
-    sput-object v4, LVh/c;->Level:[I
-
-    new-array v0, v0, [I
-
-    fill-array-data v0, :array_3
-
-    sput-object v0, LVh/c;->MiuixInsets:[I
-
-    const v0, 0x7f0404c4
-
-    const v4, 0x7f0405b0
-
-    const v5, 0x7f0405e1
-
-    filled-new-array {v0, v4, v5}, [I
-
-    move-result-object v0
-
-    sput-object v0, LVh/c;->MiuixManifest:[I
-
-    const v0, 0x7f04029e
-
-    filled-new-array {v0, v1, v2, v5, v3}, [I
-
-    move-result-object v0
-
-    sput-object v0, LVh/c;->MiuixManifestModule:[I
-
-    filled-new-array {v1, v2, v3}, [I
-
-    move-result-object v0
-
-    sput-object v0, LVh/c;->MiuixManifestUsesSdk:[I
-
-    const v0, 0x7f040302
-
-    const v1, 0x7f0403d4
-
-    const v2, 0x10100d0
-
-    filled-new-array {v2, v0, v1}, [I
-
-    move-result-object v0
-
-    sput-object v0, LVh/c;->ResponsiveSpec:[I
+    invoke-static {v4}, LVh/d;->B(LVh/d;)V
 
     return-void
 
-    :array_0
-    .array-data 4
-        0x7f040395
-        0x7f040396
-        0x7f040397
-        0x7f040398
-        0x7f040399
-        0x7f04039a
-        0x7f04039b
-    .end array-data
+    :cond_0
+    iget-object v0, v0, LVh/c;->b:Landroid/widget/BaseAdapter;
 
-    :array_1
-    .array-data 4
-        0x1010532
-        0x1010533
-        0x101053f
-        0x101056f
-        0x1010570
-        0x7f040393
-        0x7f04039c
-        0x7f04039d
-        0x7f04039e
-        0x7f040934
-    .end array-data
+    instance-of v5, v0, LUh/j;
 
-    :array_2
-    .array-data 4
-        0x101019d
-        0x101019e
-        0x10101a1
-        0x10101a2
-        0x10101a3
-        0x10101a4
-        0x1010201
-        0x101020b
-        0x1010510
-        0x1010511
-        0x1010512
-        0x1010513
-    .end array-data
+    if-eqz v5, :cond_c
 
-    :array_3
-    .array-data 4
-        0x7f040593
-        0x7f040594
-        0x7f040595
-        0x7f040596
-        0x7f040597
-        0x7f040598
-        0x7f040599
-    .end array-data
+    sget v5, LVh/d;->t0:I
+
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    instance-of v5, v0, LUh/d;
+
+    const/4 v6, 0x0
+
+    if-eqz v5, :cond_1
+
+    move-object v5, v0
+
+    check-cast v5, LUh/d;
+
+    invoke-virtual {v5, v1}, LUh/d;->a(I)LUh/h;
+
+    move-result-object v5
+
+    goto :goto_0
+
+    :cond_1
+    move-object v5, v6
+
+    :goto_0
+    instance-of v7, v5, LUh/i;
+
+    if-eqz v7, :cond_2
+
+    check-cast v5, LUh/i;
+
+    goto :goto_1
+
+    :cond_2
+    move-object v5, v6
+
+    :goto_1
+    if-eqz v5, :cond_c
+
+    iget-boolean v5, v5, LUh/i;->e:Z
+
+    if-nez v5, :cond_c
+
+    move-object v5, v0
+
+    check-cast v5, LUh/j;
+
+    move-wide/from16 v7, p4
+
+    long-to-int v7, v7
+
+    iget-object v8, v5, LUh/d;->a:Ljava/util/ArrayList;
+
+    if-eqz v8, :cond_c
+
+    invoke-interface {v8}, Ljava/util/List;->size()I
+
+    move-result v8
+
+    if-gt v8, v3, :cond_3
+
+    goto/16 :goto_9
+
+    :cond_3
+    iget-object v8, v5, LUh/d;->a:Ljava/util/ArrayList;
+
+    const/4 v9, 0x0
+
+    invoke-interface {v8, v9}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, LUh/h;
+
+    iget v8, v8, LUh/h;->b:I
+
+    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v10
+
+    iget-object v11, v5, LUh/j;->e:Ljava/util/HashMap;
+
+    invoke-virtual {v11, v10}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v10
+
+    check-cast v10, [Ljava/lang/Boolean;
+
+    if-nez v10, :cond_4
+
+    iget-object v10, v5, LUh/d;->a:Ljava/util/ArrayList;
+
+    invoke-interface {v10}, Ljava/util/List;->size()I
+
+    move-result v10
+
+    sub-int/2addr v10, v3
+
+    new-array v10, v10, [Ljava/lang/Boolean;
+
+    :cond_4
+    move v12, v9
+
+    :goto_2
+    iget-object v13, v5, LUh/d;->a:Ljava/util/ArrayList;
+
+    invoke-interface {v13}, Ljava/util/List;->size()I
+
+    move-result v13
+
+    if-ge v12, v13, :cond_b
+
+    iget-object v13, v5, LUh/d;->a:Ljava/util/ArrayList;
+
+    invoke-interface {v13, v12}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v13
+
+    check-cast v13, LUh/h;
+
+    instance-of v14, v13, LUh/i;
+
+    if-eqz v14, :cond_5
+
+    check-cast v13, LUh/i;
+
+    goto :goto_3
+
+    :cond_5
+    move-object v13, v6
+
+    :goto_3
+    if-eqz v13, :cond_6
+
+    iget-object v14, v13, LUh/h;->a:Lmiuix/appcompat/internal/view/menu/f;
+
+    goto :goto_4
+
+    :cond_6
+    move-object v14, v6
+
+    :goto_4
+    if-eqz v14, :cond_a
+
+    invoke-virtual {v14}, Lmiuix/appcompat/internal/view/menu/f;->isCheckable()Z
+
+    move-result v15
+
+    if-eqz v15, :cond_a
+
+    iget-boolean v15, v13, LUh/i;->e:Z
+
+    if-nez v15, :cond_a
+
+    if-lt v12, v3, :cond_a
+
+    add-int/lit8 v15, v12, -0x2
+
+    const/16 p1, 0x1
+
+    iget v2, v13, LUh/h;->b:I
+
+    if-ne v2, v7, :cond_7
+
+    move/from16 v2, p1
+
+    goto :goto_5
+
+    :cond_7
+    move v2, v9
+
+    :goto_5
+    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v2
+
+    aput-object v2, v10, v15
+
+    sget-object v15, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    invoke-virtual {v15, v2}, Ljava/lang/Boolean;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    sget-object v15, LUh/f;->c:LUh/f;
+
+    if-eqz v2, :cond_8
+
+    move-object v2, v15
+
+    goto :goto_6
+
+    :cond_8
+    sget-object v2, LUh/f;->b:LUh/f;
+
+    :goto_6
+    iput-object v2, v13, LUh/i;->d:LUh/f;
+
+    if-ne v2, v15, :cond_9
+
+    move/from16 v2, p1
+
+    goto :goto_7
+
+    :cond_9
+    move v2, v9
+
+    :goto_7
+    invoke-virtual {v14, v2}, Lmiuix/appcompat/internal/view/menu/f;->setChecked(Z)Landroid/view/MenuItem;
+
+    goto :goto_8
+
+    :cond_a
+    const/16 p1, 0x1
+
+    :goto_8
+    add-int/lit8 v12, v12, 0x1
+
+    goto :goto_2
+
+    :cond_b
+    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-virtual {v11, v2, v10}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-virtual {v5}, Landroid/widget/BaseAdapter;->notifyDataSetChanged()V
+
+    :cond_c
+    :goto_9
+    iget-object v2, v4, LVh/d;->p0:LVh/d$c;
+
+    if-eqz v2, :cond_d
+
+    invoke-interface {v0, v1}, Landroid/widget/Adapter;->getItem(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/view/MenuItem;
+
+    invoke-interface {v2, v0}, LVh/d$c;->onMenuItemClick(Landroid/view/MenuItem;)V
+
+    :cond_d
+    invoke-virtual {v4}, LMi/k;->dismiss()V
+
+    return-void
 .end method

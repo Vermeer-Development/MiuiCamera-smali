@@ -324,15 +324,13 @@
 
 # virtual methods
 .method public decoderInitialized(Ljava/lang/String;JJ)V
-    .locals 9
+    .locals 8
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;->handler:Landroid/os/Handler;
 
     if-eqz v0, :cond_0
 
-    new-instance v8, Lcom/google/android/exoplayer2/video/c;
-
-    move-object v1, v8
+    new-instance v1, Lcom/google/android/exoplayer2/video/c;
 
     move-object v2, p0
 
@@ -344,7 +342,7 @@
 
     invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/video/c;-><init>(Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;Ljava/lang/String;JJ)V
 
-    invoke-virtual {v0, v8}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :cond_0
     return-void
@@ -357,11 +355,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, LIi/k;
+    new-instance v1, LCb/a;
 
-    const/4 v2, 0x4
+    const/16 v2, 0xa
 
-    invoke-direct {v1, v2, p0, p1}, LIi/k;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LCb/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -378,11 +376,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, LAb/y;
+    new-instance v1, LD2/a;
 
     const/16 v2, 0x9
 
-    invoke-direct {v1, v2, p0, p1}, LAb/y;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LD2/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -414,11 +412,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, LAb/z;
+    new-instance v1, LA2/v;
 
-    const/16 v2, 0x9
+    const/16 v2, 0xa
 
-    invoke-direct {v1, v2, p0, p1}, LAb/z;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LA2/v;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -437,11 +435,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, Laa/t;
+    new-instance v1, Lcom/android/camera/module/h0;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x1
 
-    invoke-direct {v1, v2, p0, p1, p2}, Laa/t;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1, p2}, Lcom/android/camera/module/h0;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -450,7 +448,7 @@
 .end method
 
 .method public renderedFirstFrame(Ljava/lang/Object;)V
-    .locals 8
+    .locals 4
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;->handler:Landroid/os/Handler;
 
@@ -458,23 +456,15 @@
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    move-result-wide v4
+    move-result-wide v0
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;->handler:Landroid/os/Handler;
+    iget-object v2, p0, Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;->handler:Landroid/os/Handler;
 
-    new-instance v7, Lcom/google/android/exoplayer2/video/b;
+    new-instance v3, Lcom/google/android/exoplayer2/video/b;
 
-    const/4 v6, 0x0
+    invoke-direct {v3, p0, p1, v0, v1}, Lcom/google/android/exoplayer2/video/b;-><init>(Lcom/google/android/exoplayer2/video/VideoRendererEventListener$EventDispatcher;Ljava/lang/Object;J)V
 
-    move-object v1, v7
-
-    move-object v2, p0
-
-    move-object v3, p1
-
-    invoke-direct/range {v1 .. v6}, Lcom/google/android/exoplayer2/video/b;-><init>(Ljava/lang/Object;Ljava/lang/Object;JI)V
-
-    invoke-virtual {v0, v7}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v2, v3}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     :cond_0
     return-void
@@ -504,11 +494,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, LA/l1;
+    new-instance v1, LCb/t;
 
     const/16 v2, 0x8
 
-    invoke-direct {v1, v2, p0, p1}, LA/l1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LCb/t;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -523,11 +513,11 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, LA/z;
+    new-instance v1, LCb/p;
 
-    const/16 v2, 0xd
+    const/16 v2, 0x8
 
-    invoke-direct {v1, v2, p0, p1}, LA/z;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LCb/p;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 

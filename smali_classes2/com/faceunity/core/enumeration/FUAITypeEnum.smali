@@ -122,105 +122,89 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 28
+    .locals 27
 
     new-instance v1, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    move-object v0, v1
+    const-string v0, "FUAITYPE_BACKGROUNDSEGMENTATION"
 
-    const-string v2, "FUAITYPE_BACKGROUNDSEGMENTATION"
+    const/4 v2, 0x0
 
-    const/4 v3, 0x0
+    const/4 v3, 0x2
 
-    const/4 v4, 0x2
-
-    invoke-direct {v1, v2, v3, v4}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v1, v0, v2, v3}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
     sput-object v1, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_BACKGROUNDSEGMENTATION:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
     new-instance v2, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    move-object v1, v2
+    const-string v0, "FUAITYPE_HAIRSEGMENTATION"
 
-    const-string v3, "FUAITYPE_HAIRSEGMENTATION"
+    const/4 v4, 0x1
 
-    const/4 v5, 0x1
+    const/4 v5, 0x4
 
-    const/4 v6, 0x4
-
-    invoke-direct {v2, v3, v5, v6}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v2, v0, v4, v5}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
     sput-object v2, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HAIRSEGMENTATION:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    new-instance v3, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    move-object v2, v3
+    const-string v4, "FUAITYPE_HANDGESTURE"
 
-    const-string v5, "FUAITYPE_HANDGESTURE"
+    const/16 v6, 0x8
 
-    const/16 v9, 0x8
+    invoke-direct {v0, v4, v3, v6}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v3, v5, v4, v9}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
-
-    sput-object v3, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HANDGESTURE:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HANDGESTURE:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
     new-instance v4, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    move-object v3, v4
-
-    const-string v5, "FUAITYPE_TONGUETRACKING"
+    const-string v3, "FUAITYPE_TONGUETRACKING"
 
     const/4 v7, 0x3
 
-    const/16 v15, 0x10
+    const/16 v8, 0x10
 
-    invoke-direct {v4, v5, v7, v15}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v4, v3, v7, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
     sput-object v4, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_TONGUETRACKING:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    new-instance v5, Lcom/faceunity/core/enumeration/FUAITypeEnum;
-
-    move-object v4, v5
+    new-instance v3, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
     const-string v7, "FUAITYPE_FACELANDMARKS75"
 
-    const/16 v8, 0x20
+    const/16 v9, 0x20
 
-    invoke-direct {v5, v7, v6, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v3, v7, v5, v9}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
-    sput-object v5, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_FACELANDMARKS75:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    sput-object v3, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_FACELANDMARKS75:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    new-instance v6, Lcom/faceunity/core/enumeration/FUAITypeEnum;
-
-    move-object v5, v6
+    new-instance v5, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
     const/4 v7, 0x5
 
-    const/16 v8, 0x40
+    const/16 v9, 0x40
 
     const-string v10, "FUAITYPE_FACELANDMARKS209"
 
-    invoke-direct {v6, v10, v7, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v5, v10, v7, v9}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
-    sput-object v6, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_FACELANDMARKS209:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    sput-object v5, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_FACELANDMARKS209:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
     new-instance v7, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    move-object v6, v7
-
-    const/4 v8, 0x6
+    const/4 v9, 0x6
 
     const/16 v10, 0x80
 
     const-string v11, "FUAITYPE_FACELANDMARKS239"
 
-    invoke-direct {v7, v11, v8, v10}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v7, v11, v9, v10}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
     sput-object v7, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_FACELANDMARKS239:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    new-instance v8, Lcom/faceunity/core/enumeration/FUAITypeEnum;
-
-    move-object v7, v8
+    new-instance v9, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
     const/4 v10, 0x7
 
@@ -228,25 +212,25 @@
 
     const-string v12, "FUAITYPE_HUMANPOSE2D"
 
-    invoke-direct {v8, v12, v10, v11}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v9, v12, v10, v11}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
-    sput-object v8, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMANPOSE2D:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    sput-object v9, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMANPOSE2D:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    new-instance v10, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    move-object v10, v9
 
-    move-object v8, v10
+    new-instance v9, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
     const-string v11, "FUAITYPE_BACKGROUNDSEGMENTATION_GREEN"
 
     const/16 v12, 0x200
 
-    invoke-direct {v10, v11, v9, v12}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v9, v11, v6, v12}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
-    sput-object v10, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_BACKGROUNDSEGMENTATION_GREEN:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    sput-object v9, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_BACKGROUNDSEGMENTATION_GREEN:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+
+    move-object v6, v10
 
     new-instance v10, Lcom/faceunity/core/enumeration/FUAITypeEnum;
-
-    move-object v9, v10
 
     const/16 v11, 0x9
 
@@ -260,8 +244,6 @@
 
     new-instance v11, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    move-object v10, v11
-
     const/16 v12, 0xa
 
     const/16 v13, 0x800
@@ -273,8 +255,6 @@
     sput-object v11, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_FACEPROCESSOR_FACECAPTURE:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
     new-instance v12, Lcom/faceunity/core/enumeration/FUAITypeEnum;
-
-    move-object v11, v12
 
     const/16 v13, 0xb
 
@@ -288,191 +268,201 @@
 
     new-instance v13, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    move-object v12, v13
-
     const/16 v14, 0xc
 
     const/16 v15, 0x2000
 
-    move-object/from16 v24, v0
+    const-string v8, "FUAITYPE_FACEPROCESSOR_HAIRSEGMENTATION"
 
-    const-string v0, "FUAITYPE_FACEPROCESSOR_HAIRSEGMENTATION"
-
-    invoke-direct {v13, v0, v14, v15}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v13, v8, v14, v15}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
     sput-object v13, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_FACEPROCESSOR_HAIRSEGMENTATION:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    new-instance v14, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    move-object v13, v0
-
-    const/16 v14, 0xd
+    const/16 v8, 0xd
 
     const/16 v15, 0x4000
 
-    move-object/from16 v25, v1
+    move-object/from16 v17, v0
 
-    const-string v1, "FUAITYPE_FACEPROCESSOR_HEADSEGMENTATION"
+    const-string v0, "FUAITYPE_FACEPROCESSOR_HEADSEGMENTATION"
 
-    invoke-direct {v0, v1, v14, v15}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v14, v0, v8, v15}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_FACEPROCESSOR_HEADSEGMENTATION:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    sput-object v14, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_FACEPROCESSOR_HEADSEGMENTATION:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    new-instance v15, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    move-object v14, v0
+    const/16 v0, 0xe
 
-    const/16 v1, 0xe
+    const v8, 0x8000
 
-    const v15, 0x8000
+    move-object/from16 v18, v1
 
-    move-object/from16 v26, v2
+    const-string v1, "FUAITYPE_FACEPROCESSOR_EXPRESSION_RECOGNIZER"
 
-    const-string v2, "FUAITYPE_FACEPROCESSOR_EXPRESSION_RECOGNIZER"
+    invoke-direct {v15, v1, v0, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
-    invoke-direct {v0, v2, v1, v15}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_FACEPROCESSOR_EXPRESSION_RECOGNIZER:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    sput-object v15, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_FACEPROCESSOR_EXPRESSION_RECOGNIZER:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
     new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    const/16 v1, 0x10
+    const/16 v1, 0xf
 
-    move-object v15, v0
+    const/high16 v8, 0x10000
 
-    const/16 v2, 0xf
+    move-object/from16 v19, v2
 
-    const/high16 v1, 0x10000
+    const-string v2, "FUAITYPE_FACEPROCESSOR_EMOTION_RECOGNIZER"
 
-    move-object/from16 v27, v3
-
-    const-string v3, "FUAITYPE_FACEPROCESSOR_EMOTION_RECOGNIZER"
-
-    invoke-direct {v0, v3, v2, v1}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v2, v1, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
     sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_FACEPROCESSOR_EMOTION_RECOGNIZER:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    new-instance v1, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    move-object/from16 v16, v0
+    const-string v2, "FUAITYPE_HUMAN_PROCESSOR"
 
-    const-string v1, "FUAITYPE_HUMAN_PROCESSOR"
-
-    const/high16 v2, 0x80000
-
-    const/16 v3, 0x10
-
-    invoke-direct {v0, v1, v3, v2}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR:Lcom/faceunity/core/enumeration/FUAITypeEnum;
-
-    new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
-
-    move-object/from16 v17, v0
-
-    const/16 v1, 0x11
-
-    const/high16 v2, 0x100000
-
-    const-string v3, "FUAITYPE_HUMAN_PROCESSOR_DETECT"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_DETECT:Lcom/faceunity/core/enumeration/FUAITypeEnum;
-
-    new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
-
-    move-object/from16 v18, v0
-
-    const/16 v1, 0x12
-
-    const/high16 v2, 0x200000
-
-    const-string v3, "FUAITYPE_HUMAN_PROCESSOR_2D_SELFIE"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_2D_SELFIE:Lcom/faceunity/core/enumeration/FUAITypeEnum;
-
-    new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
-
-    move-object/from16 v19, v0
-
-    const/16 v1, 0x13
-
-    const/high16 v2, 0x400000
-
-    const-string v3, "FUAITYPE_HUMAN_PROCESSOR_2D_DANCE"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_2D_DANCE:Lcom/faceunity/core/enumeration/FUAITypeEnum;
-
-    new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    const/high16 v8, 0x80000
 
     move-object/from16 v20, v0
 
-    const/16 v1, 0x14
+    const/16 v0, 0x10
 
-    const/high16 v2, 0x800000
+    invoke-direct {v1, v2, v0, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "FUAITYPE_HUMAN_PROCESSOR_2D_SLIM"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_2D_SLIM:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    sput-object v1, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
     new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+
+    const/16 v2, 0x11
+
+    const/high16 v8, 0x100000
+
+    move-object/from16 v16, v1
+
+    const-string v1, "FUAITYPE_HUMAN_PROCESSOR_DETECT"
+
+    invoke-direct {v0, v1, v2, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+
+    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_DETECT:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+
+    new-instance v1, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+
+    const/16 v2, 0x12
+
+    const/high16 v8, 0x200000
 
     move-object/from16 v21, v0
 
-    const/16 v1, 0x15
+    const-string v0, "FUAITYPE_HUMAN_PROCESSOR_2D_SELFIE"
 
-    const/high16 v2, 0x1000000
+    invoke-direct {v1, v0, v2, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "FUAITYPE_HUMAN_PROCESSOR_3D_SELFIE"
-
-    invoke-direct {v0, v3, v1, v2}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
-
-    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_3D_SELFIE:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    sput-object v1, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_2D_SELFIE:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
     new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    move-object/from16 v22, v0
+    const/16 v2, 0x13
 
-    const/16 v1, 0x16
+    const/high16 v8, 0x400000
 
-    const/high16 v2, 0x2000000
+    move-object/from16 v22, v1
 
-    const-string v3, "FUAITYPE_HUMAN_PROCESSOR_3D_DANCE"
+    const-string v1, "FUAITYPE_HUMAN_PROCESSOR_2D_DANCE"
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v0, v1, v2, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
-    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_3D_DANCE:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_2D_DANCE:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    new-instance v1, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+
+    const/16 v2, 0x14
+
+    const/high16 v8, 0x800000
 
     move-object/from16 v23, v0
 
-    const/16 v1, 0x17
+    const-string v0, "FUAITYPE_HUMAN_PROCESSOR_2D_SLIM"
 
-    const/high16 v2, 0x4000000
+    invoke-direct {v1, v0, v2, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
-    const-string v3, "FUAITYPE_HUMAN_PROCESSOR_SEGMENTATION"
+    sput-object v1, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_2D_SLIM:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+    new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+
+    const/16 v2, 0x15
+
+    const/high16 v8, 0x1000000
+
+    move-object/from16 v24, v1
+
+    const-string v1, "FUAITYPE_HUMAN_PROCESSOR_3D_SELFIE"
+
+    invoke-direct {v0, v1, v2, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+
+    sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_3D_SELFIE:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+
+    new-instance v1, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+
+    const/16 v2, 0x16
+
+    const/high16 v8, 0x2000000
+
+    move-object/from16 v25, v0
+
+    const-string v0, "FUAITYPE_HUMAN_PROCESSOR_3D_DANCE"
+
+    invoke-direct {v1, v0, v2, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
+
+    sput-object v1, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_3D_DANCE:Lcom/faceunity/core/enumeration/FUAITypeEnum;
+
+    new-instance v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;
+
+    const/16 v2, 0x17
+
+    const/high16 v8, 0x4000000
+
+    move-object/from16 v26, v1
+
+    const-string v1, "FUAITYPE_HUMAN_PROCESSOR_SEGMENTATION"
+
+    invoke-direct {v0, v1, v2, v8}, Lcom/faceunity/core/enumeration/FUAITypeEnum;-><init>(Ljava/lang/String;II)V
 
     sput-object v0, Lcom/faceunity/core/enumeration/FUAITypeEnum;->FUAITYPE_HUMAN_PROCESSOR_SEGMENTATION:Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
-    move-object/from16 v0, v24
+    move-object v8, v6
 
-    move-object/from16 v1, v25
+    move-object/from16 v1, v18
 
-    move-object/from16 v2, v26
+    move-object/from16 v2, v19
 
-    move-object/from16 v3, v27
+    move-object/from16 v18, v21
 
-    filled-new-array/range {v0 .. v23}, [Lcom/faceunity/core/enumeration/FUAITypeEnum;
+    move-object/from16 v19, v22
+
+    move-object/from16 v21, v24
+
+    move-object/from16 v22, v25
+
+    move-object/from16 v24, v0
+
+    move-object v6, v5
+
+    move-object v5, v3
+
+    move-object/from16 v3, v17
+
+    move-object/from16 v17, v16
+
+    move-object/from16 v16, v20
+
+    move-object/from16 v20, v23
+
+    move-object/from16 v23, v26
+
+    filled-new-array/range {v1 .. v24}, [Lcom/faceunity/core/enumeration/FUAITypeEnum;
 
     move-result-object v0
 

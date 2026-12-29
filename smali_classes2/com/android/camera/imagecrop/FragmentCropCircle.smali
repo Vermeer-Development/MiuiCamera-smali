@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/Y;
+.implements LX3/Y;
 .implements Landroid/view/View$OnClickListener;
 
 
@@ -41,7 +41,7 @@
 .method public final getLayoutResourceId()I
     .locals 0
 
-    sget p0, Lf3/e;->fragment_crop_image:I
+    sget p0, Lh3/e;->fragment_crop_image:I
 
     return p0
 .end method
@@ -65,7 +65,7 @@
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
-    sget v0, Lf3/d;->imageCropView:I
+    sget v0, Lh3/d;->imageCropView:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -75,7 +75,7 @@
 
     iput-object v0, p0, Lcom/android/camera/imagecrop/FragmentCropCircle;->a:Lcom/android/camera/imagecrop/CropView;
 
-    sget v0, Lf3/d;->image_crop_back:I
+    sget v0, Lh3/d;->image_crop_back:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -83,7 +83,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    sget v0, Lf3/d;->image_crop_save:I
+    sget v0, Lh3/d;->image_crop_save:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -103,172 +103,182 @@
 
     invoke-virtual {v0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
-    move-result-object v0
+    move-result-object v1
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object v0
 
     const/4 v2, 0x0
 
     :try_start_0
-    invoke-virtual {v1}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+    invoke-virtual {v0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1, p1}, Landroid/content/ContentResolver;->openInputStream(Landroid/net/Uri;)Ljava/io/InputStream;
+    invoke-virtual {v0, p1}, Landroid/content/ContentResolver;->openInputStream(Landroid/net/Uri;)Ljava/io/InputStream;
 
-    move-result-object v1
+    move-result-object v3
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
 
     :try_start_1
-    new-instance v3, Lp8/b;
+    new-instance v0, Lr8/b;
 
-    invoke-direct {v3, v1}, Lp8/b;-><init>(Ljava/io/InputStream;)V
+    invoke-direct {v0, v3}, Lr8/b;-><init>(Ljava/io/InputStream;)V
 
     const-string v4, "Orientation"
 
-    invoke-virtual {v3, v4, v2}, Lp8/b;->g(Ljava/lang/String;I)I
+    invoke-virtual {v0, v4, v2}, Lr8/b;->g(Ljava/lang/String;I)I
 
-    move-result v3
+    move-result v0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     const/4 v4, 0x3
 
-    if-eq v3, v4, :cond_2
+    if-eq v0, v4, :cond_2
 
     const/4 v4, 0x6
 
-    if-eq v3, v4, :cond_1
+    if-eq v0, v4, :cond_1
 
     const/16 v4, 0x8
 
-    if-eq v3, v4, :cond_0
+    if-eq v0, v4, :cond_0
 
-    move v3, v2
+    move v4, v2
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
-    const/16 v3, 0x10e
+    const/16 v0, 0x10e
 
-    goto :goto_0
+    :goto_0
+    move v4, v0
+
+    goto :goto_1
 
     :cond_1
-    const/16 v3, 0x5a
+    const/16 v0, 0x5a
 
     goto :goto_0
 
     :cond_2
-    const/16 v3, 0xb4
+    const/16 v0, 0xb4
 
-    :goto_0
+    goto :goto_0
+
+    :goto_1
     :try_start_2
-    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
+    invoke-virtual {v3}, Ljava/io/InputStream;->close()V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_3
+    goto :goto_4
 
     :catch_0
-    move-exception v1
+    move-exception v0
 
-    goto :goto_2
+    goto :goto_3
 
     :catchall_0
-    move-exception v3
+    move-exception v0
 
-    if-eqz v1, :cond_3
+    move-object v4, v0
+
+    if-eqz v3, :cond_3
 
     :try_start_3
-    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
+    invoke-virtual {v3}, Ljava/io/InputStream;->close()V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    goto :goto_1
+    goto :goto_2
 
     :catchall_1
-    move-exception v1
+    move-exception v0
 
     :try_start_4
-    invoke-virtual {v3, v1}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
-
-    goto :goto_1
-
-    :catch_1
-    move-exception v1
-
-    move v3, v2
+    invoke-virtual {v4, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
     goto :goto_2
 
+    :catch_1
+    move-exception v0
+
+    move v4, v2
+
+    goto :goto_3
+
     :cond_3
-    :goto_1
-    throw v3
+    :goto_2
+    throw v4
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_1
 
-    :goto_2
-    new-instance v4, Ljava/lang/StringBuilder;
+    :goto_3
+    new-instance v3, Ljava/lang/StringBuilder;
 
     const-string v5, "getBitmapDegree E: "
 
-    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v1, v4}, LA/T;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, v3}, LC/P;->f(Ljava/lang/Exception;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
-    new-array v4, v2, [Ljava/lang/Object;
+    new-array v3, v2, [Ljava/lang/Object;
 
     const-string v5, "ImageCrop"
 
-    invoke-static {v5, v1, v4}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, v0, v3}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_3
-    const/4 v1, 0x0
+    :goto_4
+    const/4 v3, 0x0
 
     :try_start_5
-    invoke-virtual {v0, p1}, Landroid/content/ContentResolver;->openInputStream(Landroid/net/Uri;)Ljava/io/InputStream;
+    invoke-virtual {v1, p1}, Landroid/content/ContentResolver;->openInputStream(Landroid/net/Uri;)Ljava/io/InputStream;
 
-    move-result-object v0
+    move-result-object v1
     :try_end_5
     .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_2
 
     :try_start_6
-    new-instance v4, Landroid/graphics/BitmapFactory$Options;
+    new-instance v0, Landroid/graphics/BitmapFactory$Options;
 
-    invoke-direct {v4}, Landroid/graphics/BitmapFactory$Options;-><init>()V
+    invoke-direct {v0}, Landroid/graphics/BitmapFactory$Options;-><init>()V
 
     invoke-virtual {p0, p1}, Lcom/android/camera/imagecrop/CropView;->b(Landroid/net/Uri;)I
 
     move-result p1
 
-    iput p1, v4, Landroid/graphics/BitmapFactory$Options;->inSampleSize:I
+    iput p1, v0, Landroid/graphics/BitmapFactory$Options;->inSampleSize:I
 
-    iput-boolean v2, v4, Landroid/graphics/BitmapFactory$Options;->inJustDecodeBounds:Z
+    iput-boolean v2, v0, Landroid/graphics/BitmapFactory$Options;->inJustDecodeBounds:Z
 
-    invoke-static {v0, v1, v4}, Landroid/graphics/BitmapFactory;->decodeStream(Ljava/io/InputStream;Landroid/graphics/Rect;Landroid/graphics/BitmapFactory$Options;)Landroid/graphics/Bitmap;
+    invoke-static {v1, v3, v0}, Landroid/graphics/BitmapFactory;->decodeStream(Ljava/io/InputStream;Landroid/graphics/Rect;Landroid/graphics/BitmapFactory$Options;)Landroid/graphics/Bitmap;
 
-    move-result-object v1
+    move-result-object v5
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_3
 
-    if-eqz v3, :cond_4
+    if-eqz v4, :cond_4
 
+    :try_start_7
     new-instance v10, Landroid/graphics/Matrix;
 
     invoke-direct {v10}, Landroid/graphics/Matrix;-><init>()V
 
-    int-to-float p1, v3
+    int-to-float p1, v4
 
     invoke-virtual {v10, p1}, Landroid/graphics/Matrix;->postRotate(F)Z
 
-    invoke-virtual {v1}, Landroid/graphics/Bitmap;->getWidth()I
+    invoke-virtual {v5}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v8
 
-    invoke-virtual {v1}, Landroid/graphics/Bitmap;->getHeight()I
+    invoke-virtual {v5}, Landroid/graphics/Bitmap;->getHeight()I
 
     move-result v9
 
@@ -278,77 +288,94 @@
 
     const/4 v11, 0x1
 
-    move-object v5, v1
-
     invoke-static/range {v5 .. v11}, Landroid/graphics/Bitmap;->createBitmap(Landroid/graphics/Bitmap;IIIILandroid/graphics/Matrix;Z)Landroid/graphics/Bitmap;
 
     move-result-object p1
-    :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_2
-
-    move-object v1, p1
-
-    :cond_4
-    if-eqz v0, :cond_6
-
-    :try_start_7
-    invoke-virtual {v0}, Ljava/io/InputStream;->close()V
     :try_end_7
-    .catch Ljava/io/IOException; {:try_start_7 .. :try_end_7} :catch_2
+    .catchall {:try_start_7 .. :try_end_7} :catchall_2
 
-    goto :goto_6
-
-    :catch_2
-    move-exception p1
+    move-object v3, p1
 
     goto :goto_5
 
     :catchall_2
-    move-exception p1
+    move-exception v0
 
-    if-eqz v0, :cond_5
+    move-object p1, v0
+
+    move-object v3, v5
+
+    goto :goto_6
+
+    :cond_4
+    move-object v3, v5
+
+    :goto_5
+    if-eqz v1, :cond_6
 
     :try_start_8
-    invoke-virtual {v0}, Ljava/io/InputStream;->close()V
+    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
     :try_end_8
-    .catchall {:try_start_8 .. :try_end_8} :catchall_3
+    .catch Ljava/io/IOException; {:try_start_8 .. :try_end_8} :catch_2
 
-    goto :goto_4
+    goto :goto_9
+
+    :catch_2
+    move-exception v0
+
+    move-object p1, v0
+
+    goto :goto_8
 
     :catchall_3
     move-exception v0
 
+    move-object p1, v0
+
+    :goto_6
+    if-eqz v1, :cond_5
+
     :try_start_9
+    invoke-virtual {v1}, Ljava/io/InputStream;->close()V
+    :try_end_9
+    .catchall {:try_start_9 .. :try_end_9} :catchall_4
+
+    goto :goto_7
+
+    :catchall_4
+    move-exception v0
+
+    :try_start_a
     invoke-virtual {p1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
     :cond_5
-    :goto_4
+    :goto_7
     throw p1
-    :try_end_9
-    .catch Ljava/io/IOException; {:try_start_9 .. :try_end_9} :catch_2
+    :try_end_a
+    .catch Ljava/io/IOException; {:try_start_a .. :try_end_a} :catch_2
 
-    :goto_5
+    :goto_8
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v3, "get null bitmap due to "
+    const-string v1, "get null bitmap due to "
 
-    invoke-direct {v0, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LA/Y;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LAc/u;->e(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
     new-array v0, v2, [Ljava/lang/Object;
 
-    const-string v2, "CropView"
+    const-string v1, "CropView"
 
-    invoke-static {v2, p1, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, p1, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_6
-    :goto_6
-    if-eqz v1, :cond_7
+    :goto_9
+    if-eqz v3, :cond_7
 
-    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/AppCompatImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+    invoke-virtual {p0, v3}, Landroidx/appcompat/widget/AppCompatImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
 
     :cond_7
     return-void
@@ -369,7 +396,7 @@
 
     move-result v0
 
-    sget v1, Lf3/d;->image_crop_back:I
+    sget v1, Lh3/d;->image_crop_back:I
 
     if-ne v0, v1, :cond_0
 
@@ -385,14 +412,14 @@
 
     invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->getId()I
 
     move-result p1
 
-    sget v0, Lf3/d;->image_crop_save:I
+    sget v0, Lh3/d;->image_crop_save:I
 
     if-ne p1, v0, :cond_3
 
@@ -457,13 +484,13 @@
 
     if-eqz p1, :cond_2
 
-    sget-object v0, Lf3/b$b;->a:Lf3/b;
+    sget-object v0, Lh3/b$b;->a:Lh3/b;
 
-    iget-object v0, v0, Lf3/b;->a:Lf3/b$a;
+    iget-object v0, v0, Lh3/b;->a:Lh3/b$a;
 
     if-eqz v0, :cond_2
 
-    invoke-interface {v0, p1}, Lf3/b$a;->a(Landroid/net/Uri;)V
+    invoke-interface {v0, p1}, Lh3/b$a;->a(Landroid/net/Uri;)V
 
     :cond_2
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
@@ -479,7 +506,6 @@
     invoke-virtual {p0}, Landroid/app/Activity;->finish()V
 
     :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -547,22 +573,22 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 0
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 0
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->bj(Z)V
+    value = Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->dj(Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -47,7 +47,7 @@
 
     invoke-virtual {v1, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
-    invoke-virtual {v0}, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->Df()Landroid/graphics/Rect;
+    invoke-virtual {v0}, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->Ef()Landroid/graphics/Rect;
 
     return-void
 .end method

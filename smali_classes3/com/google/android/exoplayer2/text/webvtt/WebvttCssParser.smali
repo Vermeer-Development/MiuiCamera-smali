@@ -107,7 +107,7 @@
 
     if-eqz p0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/16 p0, 0x5b
@@ -209,6 +209,7 @@
     invoke-virtual {p1, p0}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;->setTargetClasses([Ljava/lang/String;)V
 
     :cond_4
+    :goto_1
     return-void
 .end method
 
@@ -847,7 +848,7 @@
 
     if-eqz v2, :cond_0
 
-    return-void
+    goto/16 :goto_2
 
     :cond_0
     const-string v2, ":"
@@ -862,7 +863,7 @@
 
     if-nez v2, :cond_1
 
-    return-void
+    goto/16 :goto_2
 
     :cond_1
     invoke-static {p0}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssParser;->skipWhitespaceAndComments(Lcom/google/android/exoplayer2/util/ParsableByteArray;)V
@@ -926,7 +927,7 @@
 
     invoke-virtual {p1, p0}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;->setFontColor(I)Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;
 
-    goto/16 :goto_2
+    return-void
 
     :cond_4
     const-string p0, "background-color"
@@ -943,10 +944,10 @@
 
     invoke-virtual {p1, p0}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;->setBackgroundColor(I)Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;
 
-    goto/16 :goto_2
+    return-void
 
     :cond_5
-    const-string/jumbo p0, "ruby-position"
+    const-string p0, "ruby-position"
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -966,7 +967,7 @@
 
     invoke-virtual {p1, p2}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;->setRubyPosition(I)Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;
 
-    goto/16 :goto_2
+    return-void
 
     :cond_6
     const-string/jumbo p0, "under"
@@ -981,7 +982,7 @@
 
     invoke-virtual {p1, p0}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;->setRubyPosition(I)Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;
 
-    goto/16 :goto_2
+    return-void
 
     :cond_7
     const-string/jumbo p0, "text-combine-upright"
@@ -1017,7 +1018,7 @@
     :goto_1
     invoke-virtual {p1, p2}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;->setCombineUpright(Z)Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;
 
-    goto :goto_2
+    return-void
 
     :cond_a
     const-string/jumbo p0, "text-decoration"
@@ -1038,7 +1039,7 @@
 
     invoke-virtual {p1, p2}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;->setUnderline(Z)Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;
 
-    goto :goto_2
+    return-void
 
     :cond_b
     const-string p0, "font-family"
@@ -1051,7 +1052,7 @@
 
     invoke-virtual {p1, v2}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;->setFontFamily(Ljava/lang/String;)Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;
 
-    goto :goto_2
+    return-void
 
     :cond_c
     const-string p0, "font-weight"
@@ -1072,7 +1073,7 @@
 
     invoke-virtual {p1, p2}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;->setBold(Z)Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;
 
-    goto :goto_2
+    return-void
 
     :cond_d
     const-string p0, "font-style"
@@ -1093,7 +1094,7 @@
 
     invoke-virtual {p1, p2}, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;->setItalic(Z)Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;
 
-    goto :goto_2
+    return-void
 
     :cond_e
     const-string p0, "font-size"
@@ -1326,7 +1327,7 @@
 
     if-nez v2, :cond_1
 
-    return-object p1
+    goto :goto_4
 
     :cond_1
     new-instance v2, Lcom/google/android/exoplayer2/text/webvtt/WebvttCssStyle;
@@ -1409,5 +1410,6 @@
     goto :goto_0
 
     :cond_6
+    :goto_4
     return-object p1
 .end method

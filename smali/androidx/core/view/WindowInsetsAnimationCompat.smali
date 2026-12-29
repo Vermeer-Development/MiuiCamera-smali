@@ -50,7 +50,7 @@
 
     iput-object v0, p0, Landroidx/core/view/WindowInsetsAnimationCompat;->mImpl:Landroidx/core/view/WindowInsetsAnimationCompat$Impl;
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
@@ -60,7 +60,6 @@
 
     iput-object v0, p0, Landroidx/core/view/WindowInsetsAnimationCompat;->mImpl:Landroidx/core/view/WindowInsetsAnimationCompat$Impl;
 
-    :goto_0
     return-void
 .end method
 
@@ -120,12 +119,11 @@
 
     invoke-static {p0, p1}, Landroidx/core/view/WindowInsetsAnimationCompat$Impl30;->setCallback(Landroid/view/View;Landroidx/core/view/WindowInsetsAnimationCompat$Callback;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p0, p1}, Landroidx/core/view/WindowInsetsAnimationCompat$Impl21;->setCallback(Landroid/view/View;Landroidx/core/view/WindowInsetsAnimationCompat$Callback;)V
 
-    :goto_0
     return-void
 .end method
 

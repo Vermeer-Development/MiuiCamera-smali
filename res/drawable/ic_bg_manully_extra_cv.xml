@@ -8,7 +8,7 @@
     </item>
     <item>
         <shape android:shape="oval" android:useLevel="false">
-            <stroke android:width="@dimen/c1a" android:color="@color/zoom_button_ring_color" />
+            <stroke android:width="@dimen/c1e" android:color="@color/zoom_button_ring_color" />
         </shape>
     </item>
 </selector>

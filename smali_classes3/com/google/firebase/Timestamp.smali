@@ -64,7 +64,7 @@
         "Landroid/os/Parcel;",
         "dest",
         "flags",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeToParcel",
         "(Landroid/os/Parcel;I)V",
         "J",
@@ -183,12 +183,12 @@
     .line 6
     sget-object v0, Lcom/google/firebase/Timestamp;->Companion:Lcom/google/firebase/Timestamp$Companion;
 
-    invoke-static {v0, p1}, Lcom/google/firebase/Timestamp$Companion;->access$toPreciseTime(Lcom/google/firebase/Timestamp$Companion;Ljava/util/Date;)Lkf/j;
+    invoke-static {v0, p1}, Lcom/google/firebase/Timestamp$Companion;->access$toPreciseTime(Lcom/google/firebase/Timestamp$Companion;Ljava/util/Date;)Lnf/h;
 
     move-result-object p1
 
     .line 7
-    iget-object v1, p1, Lkf/j;->a:Ljava/lang/Object;
+    iget-object v1, p1, Lnf/h;->a:Ljava/lang/Object;
 
     .line 8
     check-cast v1, Ljava/lang/Number;
@@ -197,7 +197,7 @@
 
     move-result-wide v1
 
-    iget-object p1, p1, Lkf/j;->b:Ljava/lang/Object;
+    iget-object p1, p1, Lnf/h;->b:Ljava/lang/Object;
 
     check-cast p1, Ljava/lang/Number;
 
@@ -241,7 +241,7 @@
     const/4 v0, 0x2
 
     .line 2
-    new-array v1, v0, [Lzf/l;
+    new-array v1, v0, [LCf/l;
 
     sget-object v2, Lcom/google/firebase/Timestamp$compareTo$1;->INSTANCE:Lcom/google/firebase/Timestamp$compareTo$1;
 
@@ -264,29 +264,27 @@
     aget-object v5, v1, v2
 
     .line 4
-    invoke-interface {v5, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v5, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v6
 
     check-cast v6, Ljava/lang/Comparable;
 
     .line 5
-    invoke-interface {v5, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v5, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v5
 
     check-cast v5, Ljava/lang/Comparable;
 
     .line 6
-    invoke-static {v6, v5}, LFg/y;->e(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+    invoke-static {v6, v5}, LIg/H;->b(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
 
     move-result v5
 
     if-eqz v5, :cond_0
 
-    move v3, v5
-
-    goto :goto_1
+    return v5
 
     :cond_0
     add-int/2addr v2, v4
@@ -294,7 +292,6 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return v3
 .end method
 
@@ -341,13 +338,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -465,7 +461,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, LA/S;->i(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 

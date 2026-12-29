@@ -59,7 +59,7 @@
 .method public final onProgressChanged(Landroid/widget/SeekBar;IZ)V
     .locals 1
 
-    invoke-static {}, LV3/f1;->a()LV3/f1;
+    invoke-static {}, LX3/f1;->a()LX3/f1;
 
     move-result-object p1
 
@@ -92,19 +92,19 @@
 
     const/4 v0, 0x0
 
-    invoke-interface {p1, p3, v0, p0}, LV3/f1;->alertUpdateValue(IILjava/lang/String;)V
+    invoke-interface {p1, p3, v0, p0}, LX3/f1;->alertUpdateValue(IILjava/lang/String;)V
 
     :cond_1
     :goto_0
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA3/A0;
+    new-instance p1, LC3/o1;
 
-    const/4 p3, 0x3
+    const/4 p3, 0x2
 
-    invoke-direct {p1, p2, p3}, LA3/A0;-><init>(II)V
+    invoke-direct {p1, p2, p3}, LC3/o1;-><init>(II)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

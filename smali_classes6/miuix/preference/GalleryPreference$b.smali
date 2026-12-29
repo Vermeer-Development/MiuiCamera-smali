@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lsi/d$b;
+.implements Lwi/f$b;
 
 
 # annotations

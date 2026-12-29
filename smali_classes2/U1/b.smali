@@ -1,125 +1,88 @@
-.class public abstract LU1/b;
+.class public final synthetic LU1/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Lio/reactivex/functions/Consumer;
+
 
 # instance fields
-.field public a:Landroid/content/Context;
+.field public final synthetic a:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
 
-.field public b:Landroid/widget/TextView;
+.field public final synthetic b:LZ3/g;
 
-.field public c:Landroid/widget/LinearLayout;
+.field public final synthetic c:Landroidx/fragment/app/FragmentActivity;
 
-.field public d:Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase$a;
+.field public final synthetic d:Ljava/lang/String;
+
+.field public final synthetic e:I
+
+.field public final synthetic f:LJ/m;
 
 
 # direct methods
-.method public constructor <init>()V
+.method public synthetic constructor <init>(Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;LZ3/g;Landroidx/fragment/app/FragmentActivity;Ljava/lang/String;ILJ/m;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LU1/b;->a:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
+
+    iput-object p2, p0, LU1/b;->b:LZ3/g;
+
+    iput-object p3, p0, LU1/b;->c:Landroidx/fragment/app/FragmentActivity;
+
+    iput-object p4, p0, LU1/b;->d:Ljava/lang/String;
+
+    iput p5, p0, LU1/b;->e:I
+
+    iput-object p6, p0, LU1/b;->f:LJ/m;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a()V
-    .locals 3
+.method public final accept(Ljava/lang/Object;)V
+    .locals 5
 
-    iget-object v0, p0, LU1/b;->b:Landroid/widget/TextView;
+    check-cast p1, Ljava/lang/Boolean;
 
-    if-eqz v0, :cond_0
+    iget-object v0, p0, LU1/b;->a:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
-    iget-object v2, p0, LU1/b;->b:Landroid/widget/TextView;
+    move-result p1
 
-    invoke-virtual {v2}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+    if-nez p1, :cond_0
 
-    move-result-object v2
+    invoke-static {}, Lv6/g;->c()Z
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-result p1
 
-    const-string v2, ", "
-
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object p0, p0, LU1/b;->b:Landroid/widget/TextView;
-
-    invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p0
-
-    const v2, 0x7f140102
-
-    invoke-virtual {p0, v2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+    if-nez p1, :cond_1
 
     :cond_0
+    iget-object p1, p0, LU1/b;->b:LZ3/g;
+
+    if-eqz p1, :cond_1
+
+    new-instance v1, LU1/d;
+
+    iget-object v2, p0, LU1/b;->d:Ljava/lang/String;
+
+    iget-object v3, p0, LU1/b;->f:LJ/m;
+
+    iget v4, p0, LU1/b;->e:I
+
+    invoke-direct {v1, v0, v2, v4, v3}, LU1/d;-><init>(Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;Ljava/lang/String;ILJ/m;)V
+
+    iget-object p0, p0, LU1/b;->c:Landroidx/fragment/app/FragmentActivity;
+
+    invoke-interface {p1, p0, v1}, LZ3/g;->S4(Landroidx/fragment/app/FragmentActivity;LU1/d;)Z
+
+    :cond_1
     return-void
-.end method
-
-.method public b()Landroid/util/SparseArray;
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Landroid/util/SparseArray<",
-            "Landroid/widget/TextView;",
-            ">;"
-        }
-    .end annotation
-
-    const/4 p0, 0x0
-
-    return-object p0
-.end method
-
-.method public c(Landroid/content/Context;Landroid/widget/LinearLayout;Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase$a;)V
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    iput-object p1, p0, LU1/b;->a:Landroid/content/Context;
-
-    iput-object p2, p0, LU1/b;->c:Landroid/widget/LinearLayout;
-
-    if-nez p3, :cond_0
-
-    new-instance p1, LU1/a;
-
-    const/4 p2, 0x0
-
-    invoke-direct {p1, p0, p2}, LU1/a;-><init>(Ljava/lang/Object;I)V
-
-    iput-object p1, p0, LU1/b;->d:Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase$a;
-
-    goto :goto_0
-
-    :cond_0
-    iput-object p3, p0, LU1/b;->d:Lcom/android/camera/fragment/modeselector/menu/FragmentBottomMenuBase$a;
-
-    :goto_0
-    return-void
-.end method
-
-.method public d(I)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public abstract e()V
 .end method

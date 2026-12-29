@@ -187,7 +187,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "startStreaming: reuse mediacodec = "
+    const-string v1, "startStreaming: reuse mediacodec = "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -221,7 +221,7 @@
 
     new-instance v5, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v6, "startStreaming: "
+    const-string v6, "startStreaming: "
 
     invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 

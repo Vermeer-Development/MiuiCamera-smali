@@ -5,6 +5,8 @@
 # interfaces
 .implements Ljava/util/Collection;
 .implements Ljava/util/Set;
+.implements LDf/b;
+.implements LDf/e;
 
 
 # annotations
@@ -23,126 +25,182 @@
         "Ljava/util/Collection<",
         "TE;>;",
         "Ljava/util/Set<",
-        "TE;>;"
+        "TE;>;",
+        "LDf/b;",
+        "LDf/e;"
     }
 .end annotation
 
-
-# static fields
-.field private static final BASE_SIZE:I = 0x4
-
-.field private static final CACHE_SIZE:I = 0xa
-
-.field private static final DEBUG:Z = false
-
-.field private static final TAG:Ljava/lang/String; = "ArraySet"
-
-.field private static sBaseCache:[Ljava/lang/Object;
-    .annotation build Landroidx/annotation/Nullable;
-    .end annotation
-.end field
-
-.field private static final sBaseCacheLock:Ljava/lang/Object;
-
-.field private static sBaseCacheSize:I
-
-.field private static sTwiceBaseCache:[Ljava/lang/Object;
-    .annotation build Landroidx/annotation/Nullable;
-    .end annotation
-.end field
-
-.field private static final sTwiceBaseCacheLock:Ljava/lang/Object;
-
-.field private static sTwiceBaseCacheSize:I
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000T\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u001f\n\u0002\u0010#\n\u0002\u0010\u0008\n\u0002\u0008\u0005\n\u0002\u0010\u001e\n\u0000\n\u0002\u0010\u0011\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0005\n\u0002\u0010\u000b\n\u0002\u0008\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0016\n\u0002\u0010\u000e\n\u0002\u0008\u0002\n\u0002\u0010)\n\u0002\u0008\u0006\n\u0002\u0010\u0015\n\u0002\u0008\u0011\u0018\u0000*\u0004\u0008\u0000\u0010\u00012\u0008\u0012\u0004\u0012\u00028\u00000\u00022\u0008\u0012\u0004\u0012\u00028\u00000\u0003:\u0001IB\u0013\u0008\u0007\u0012\u0008\u0008\u0002\u0010\u0005\u001a\u00020\u0004\u00a2\u0006\u0004\u0008\u0006\u0010\u0007B\u001b\u0008\u0016\u0012\u0010\u0010\u0008\u001a\u000c\u0012\u0006\u0008\u0001\u0012\u00028\u0000\u0018\u00010\u0000\u00a2\u0006\u0004\u0008\u0006\u0010\tB\u0019\u0008\u0016\u0012\u000e\u0010\u0008\u001a\n\u0012\u0004\u0012\u00028\u0000\u0018\u00010\n\u00a2\u0006\u0004\u0008\u0006\u0010\u000bB\u001b\u0008\u0016\u0012\u0010\u0010\r\u001a\u000c\u0012\u0006\u0008\u0001\u0012\u00028\u0000\u0018\u00010\u000c\u00a2\u0006\u0004\u0008\u0006\u0010\u000eJ\u000f\u0010\u0010\u001a\u00020\u000fH\u0016\u00a2\u0006\u0004\u0008\u0010\u0010\u0011J\u0015\u0010\u0013\u001a\u00020\u000f2\u0006\u0010\u0012\u001a\u00020\u0004\u00a2\u0006\u0004\u0008\u0013\u0010\u0007J\u0018\u0010\u0016\u001a\u00020\u00152\u0006\u0010\u0014\u001a\u00028\u0000H\u0096\u0002\u00a2\u0006\u0004\u0008\u0016\u0010\u0017J\u0017\u0010\u001a\u001a\u00020\u00042\u0008\u0010\u0019\u001a\u0004\u0018\u00010\u0018\u00a2\u0006\u0004\u0008\u001a\u0010\u001bJ\u0015\u0010\u001d\u001a\u00028\u00002\u0006\u0010\u001c\u001a\u00020\u0004\u00a2\u0006\u0004\u0008\u001d\u0010\u001eJ\u000f\u0010\u001f\u001a\u00020\u0015H\u0016\u00a2\u0006\u0004\u0008\u001f\u0010 J\u0017\u0010!\u001a\u00020\u00152\u0006\u0010\u0014\u001a\u00028\u0000H\u0016\u00a2\u0006\u0004\u0008!\u0010\u0017J\u001d\u0010\"\u001a\u00020\u000f2\u000e\u0010\r\u001a\n\u0012\u0006\u0008\u0001\u0012\u00028\u00000\u0000\u00a2\u0006\u0004\u0008\"\u0010\tJ\u0017\u0010#\u001a\u00020\u00152\u0006\u0010\u0014\u001a\u00028\u0000H\u0016\u00a2\u0006\u0004\u0008#\u0010\u0017J\u0015\u0010$\u001a\u00028\u00002\u0006\u0010\u001c\u001a\u00020\u0004\u00a2\u0006\u0004\u0008$\u0010\u001eJ\u001d\u0010%\u001a\u00020\u00152\u000e\u0010\r\u001a\n\u0012\u0006\u0008\u0001\u0012\u00028\u00000\u0000\u00a2\u0006\u0004\u0008%\u0010&J\u0015\u0010\'\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00180\u000c\u00a2\u0006\u0004\u0008\'\u0010(J\'\u0010\'\u001a\u0008\u0012\u0004\u0012\u00028\u00010\u000c\"\u0004\u0008\u0001\u0010)2\u000c\u0010\r\u001a\u0008\u0012\u0004\u0012\u00028\u00010\u000c\u00a2\u0006\u0004\u0008\'\u0010*J\u001a\u0010,\u001a\u00020\u00152\u0008\u0010+\u001a\u0004\u0018\u00010\u0018H\u0096\u0002\u00a2\u0006\u0004\u0008,\u0010\u0017J\u000f\u0010-\u001a\u00020\u0004H\u0016\u00a2\u0006\u0004\u0008-\u0010.J\u000f\u00100\u001a\u00020/H\u0016\u00a2\u0006\u0004\u00080\u00101J\u0016\u00103\u001a\u0008\u0012\u0004\u0012\u00028\u000002H\u0096\u0002\u00a2\u0006\u0004\u00083\u00104J\u001d\u00106\u001a\u00020\u00152\u000c\u00105\u001a\u0008\u0012\u0004\u0012\u00028\u00000\nH\u0016\u00a2\u0006\u0004\u00086\u00107J\u001d\u0010\"\u001a\u00020\u00152\u000c\u00105\u001a\u0008\u0012\u0004\u0012\u00028\u00000\nH\u0016\u00a2\u0006\u0004\u0008\"\u00107J\u001d\u0010%\u001a\u00020\u00152\u000c\u00105\u001a\u0008\u0012\u0004\u0012\u00028\u00000\nH\u0016\u00a2\u0006\u0004\u0008%\u00107J\u001d\u00108\u001a\u00020\u00152\u000c\u00105\u001a\u0008\u0012\u0004\u0012\u00028\u00000\nH\u0016\u00a2\u0006\u0004\u00088\u00107R\"\u0010:\u001a\u0002098\u0000@\u0000X\u0080\u000e\u00a2\u0006\u0012\n\u0004\u0008:\u0010;\u001a\u0004\u0008<\u0010=\"\u0004\u0008>\u0010?R*\u0010\r\u001a\n\u0012\u0006\u0012\u0004\u0018\u00010\u00180\u000c8\u0000@\u0000X\u0080\u000e\u00a2\u0006\u0012\n\u0004\u0008\r\u0010@\u001a\u0004\u0008A\u0010(\"\u0004\u0008B\u0010\u000eR\"\u0010C\u001a\u00020\u00048\u0000@\u0000X\u0080\u000e\u00a2\u0006\u0012\n\u0004\u0008C\u0010D\u001a\u0004\u0008E\u0010.\"\u0004\u0008F\u0010\u0007R\u0014\u0010H\u001a\u00020\u00048VX\u0096\u0004\u00a2\u0006\u0006\u001a\u0004\u0008G\u0010.\u00a8\u0006J"
+    }
+    d2 = {
+        "Landroidx/collection/ArraySet;",
+        "E",
+        "",
+        "",
+        "",
+        "capacity",
+        "<init>",
+        "(I)V",
+        "set",
+        "(Landroidx/collection/ArraySet;)V",
+        "",
+        "(Ljava/util/Collection;)V",
+        "",
+        "array",
+        "([Ljava/lang/Object;)V",
+        "Lnf/x;",
+        "clear",
+        "()V",
+        "minimumCapacity",
+        "ensureCapacity",
+        "element",
+        "",
+        "contains",
+        "(Ljava/lang/Object;)Z",
+        "",
+        "key",
+        "indexOf",
+        "(Ljava/lang/Object;)I",
+        "index",
+        "valueAt",
+        "(I)Ljava/lang/Object;",
+        "isEmpty",
+        "()Z",
+        "add",
+        "addAll",
+        "remove",
+        "removeAt",
+        "removeAll",
+        "(Landroidx/collection/ArraySet;)Z",
+        "toArray",
+        "()[Ljava/lang/Object;",
+        "T",
+        "([Ljava/lang/Object;)[Ljava/lang/Object;",
+        "other",
+        "equals",
+        "hashCode",
+        "()I",
+        "",
+        "toString",
+        "()Ljava/lang/String;",
+        "",
+        "iterator",
+        "()Ljava/util/Iterator;",
+        "elements",
+        "containsAll",
+        "(Ljava/util/Collection;)Z",
+        "retainAll",
+        "",
+        "hashes",
+        "[I",
+        "getHashes$collection",
+        "()[I",
+        "setHashes$collection",
+        "([I)V",
+        "[Ljava/lang/Object;",
+        "getArray$collection",
+        "setArray$collection",
+        "_size",
+        "I",
+        "get_size$collection",
+        "set_size$collection",
+        "getSize",
+        "size",
+        "ElementIterator",
+        "collection"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
 
 
 # instance fields
-.field mArray:[Ljava/lang/Object;
+.field private _size:I
 
-.field private mHashes:[I
+.field private array:[Ljava/lang/Object;
 
-.field mSize:I
+.field private hashes:[I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Ljava/lang/Object;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    sput-object v0, Landroidx/collection/ArraySet;->sBaseCacheLock:Ljava/lang/Object;
-
-    new-instance v0, Ljava/lang/Object;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    sput-object v0, Landroidx/collection/ArraySet;->sTwiceBaseCacheLock:Ljava/lang/Object;
-
-    return-void
-.end method
-
 .method public constructor <init>()V
-    .locals 1
-
-    const/4 v0, 0x0
+    .locals 3
 
     .line 1
-    invoke-direct {p0, v0}, Landroidx/collection/ArraySet;-><init>(I)V
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    invoke-direct {p0, v2, v0, v1}, Landroidx/collection/ArraySet;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
 
 .method public constructor <init>(I)V
-    .locals 0
+    .locals 1
 
     .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    if-nez p1, :cond_0
-
     .line 3
-    sget-object p1, Landroidx/collection/ContainerHelpers;->EMPTY_INTS:[I
+    sget-object v0, Landroidx/collection/internal/ContainerHelpersKt;->EMPTY_INTS:[I
 
-    iput-object p1, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    iput-object v0, p0, Landroidx/collection/ArraySet;->hashes:[I
 
     .line 4
-    sget-object p1, Landroidx/collection/ContainerHelpers;->EMPTY_OBJECTS:[Ljava/lang/Object;
+    sget-object v0, Landroidx/collection/internal/ContainerHelpersKt;->EMPTY_OBJECTS:[Ljava/lang/Object;
 
-    iput-object p1, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    iput-object v0, p0, Landroidx/collection/ArraySet;->array:[Ljava/lang/Object;
 
-    goto :goto_0
+    if-lez p1, :cond_0
 
     .line 5
-    :cond_0
-    invoke-direct {p0, p1}, Landroidx/collection/ArraySet;->allocArrays(I)V
+    invoke-static {p0, p1}, Landroidx/collection/ArraySetKt;->allocArrays(Landroidx/collection/ArraySet;I)V
 
-    :goto_0
+    :cond_0
+    return-void
+.end method
+
+.method public synthetic constructor <init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    and-int/lit8 p2, p2, 0x1
+
+    if-eqz p2, :cond_0
+
     const/4 p1, 0x0
 
     .line 6
-    iput p1, p0, Landroidx/collection/ArraySet;->mSize:I
+    :cond_0
+    invoke-direct {p0, p1}, Landroidx/collection/ArraySet;-><init>(I)V
 
     return-void
 .end method
 
 .method public constructor <init>(Landroidx/collection/ArraySet;)V
-    .locals 0
-    .param p1    # Landroidx/collection/ArraySet;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/collection/ArraySet<",
-            "TE;>;)V"
+            "+TE;>;)V"
         }
     .end annotation
 
+    const/4 v0, 0x0
+
     .line 7
-    invoke-direct {p0}, Landroidx/collection/ArraySet;-><init>()V
+    invoke-direct {p0, v0}, Landroidx/collection/ArraySet;-><init>(I)V
 
     if-eqz p1, :cond_0
 
@@ -154,21 +212,19 @@
 .end method
 
 .method public constructor <init>(Ljava/util/Collection;)V
-    .locals 0
-    .param p1    # Ljava/util/Collection;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/Collection<",
-            "TE;>;)V"
+            "+TE;>;)V"
         }
     .end annotation
 
+    const/4 v0, 0x0
+
     .line 9
-    invoke-direct {p0}, Landroidx/collection/ArraySet;-><init>()V
+    invoke-direct {p0, v0}, Landroidx/collection/ArraySet;-><init>(I)V
 
     if-eqz p1, :cond_0
 
@@ -180,635 +236,64 @@
 .end method
 
 .method public constructor <init>([Ljava/lang/Object;)V
-    .locals 3
-    .param p1    # [Ljava/lang/Object;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "([TE;)V"
         }
     .end annotation
 
+    const/4 v0, 0x0
+
     .line 11
-    invoke-direct {p0}, Landroidx/collection/ArraySet;-><init>()V
+    invoke-direct {p0, v0}, Landroidx/collection/ArraySet;-><init>(I)V
 
     if-eqz p1, :cond_0
 
     .line 12
-    array-length v0, p1
+    invoke-static {p1}, LC/r2;->r([Ljava/lang/Object;)Lkotlin/jvm/internal/c;
 
-    const/4 v1, 0x0
-
-    :goto_0
-    if-ge v1, v0, :cond_0
-
-    aget-object v2, p1, v1
-
-    .line 13
-    invoke-virtual {p0, v2}, Landroidx/collection/ArraySet;->add(Ljava/lang/Object;)Z
-
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    return-void
-.end method
-
-.method private allocArrays(I)V
-    .locals 8
-
-    const-string v0, "ArraySet Found corrupt ArraySet cache: [0]="
-
-    const-string v1, "ArraySet Found corrupt ArraySet cache: [0]="
-
-    const/16 v2, 0x8
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x1
-
-    const/4 v5, 0x0
-
-    if-ne p1, v2, :cond_2
-
-    sget-object v2, Landroidx/collection/ArraySet;->sTwiceBaseCacheLock:Ljava/lang/Object;
-
-    monitor-enter v2
-
-    :try_start_0
-    sget-object v0, Landroidx/collection/ArraySet;->sTwiceBaseCache:[Ljava/lang/Object;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    if-eqz v0, :cond_1
-
-    :try_start_1
-    iput-object v0, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
-
-    aget-object v6, v0, v5
-
-    check-cast v6, [Ljava/lang/Object;
-
-    sput-object v6, Landroidx/collection/ArraySet;->sTwiceBaseCache:[Ljava/lang/Object;
-
-    aget-object v6, v0, v4
-
-    check-cast v6, [I
-
-    iput-object v6, p0, Landroidx/collection/ArraySet;->mHashes:[I
-
-    if-eqz v6, :cond_0
-
-    aput-object v3, v0, v4
-
-    aput-object v3, v0, v5
-
-    sget v6, Landroidx/collection/ArraySet;->sTwiceBaseCacheSize:I
-
-    sub-int/2addr v6, v4
-
-    sput v6, Landroidx/collection/ArraySet;->sTwiceBaseCacheSize:I
-    :try_end_1
-    .catch Ljava/lang/ClassCastException; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    :try_start_2
-    monitor-exit v2
-
-    return-void
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_0
-
-    :catch_0
-    :cond_0
-    sget-object v6, Ljava/lang/System;->out:Ljava/io/PrintStream;
-
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    invoke-direct {v7, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    aget-object v1, v0, v5
-
-    invoke-virtual {v7, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v1, " [1]="
-
-    invoke-virtual {v7, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    aget-object v0, v0, v4
-
-    invoke-virtual {v7, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {v6, v0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
-
-    sput-object v3, Landroidx/collection/ArraySet;->sTwiceBaseCache:[Ljava/lang/Object;
-
-    sput v5, Landroidx/collection/ArraySet;->sTwiceBaseCacheSize:I
-
-    :cond_1
-    monitor-exit v2
-
-    goto :goto_2
+    move-result-object p1
 
     :goto_0
-    monitor-exit v2
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    throw p0
-
-    :cond_2
-    const/4 v1, 0x4
-
-    if-ne p1, v1, :cond_5
-
-    sget-object v1, Landroidx/collection/ArraySet;->sBaseCacheLock:Ljava/lang/Object;
-
-    monitor-enter v1
-
-    :try_start_3
-    sget-object v2, Landroidx/collection/ArraySet;->sBaseCache:[Ljava/lang/Object;
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_1
-
-    if-eqz v2, :cond_4
-
-    :try_start_4
-    iput-object v2, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
-
-    aget-object v6, v2, v5
-
-    check-cast v6, [Ljava/lang/Object;
-
-    sput-object v6, Landroidx/collection/ArraySet;->sBaseCache:[Ljava/lang/Object;
-
-    aget-object v6, v2, v4
-
-    check-cast v6, [I
-
-    iput-object v6, p0, Landroidx/collection/ArraySet;->mHashes:[I
-
-    if-eqz v6, :cond_3
-
-    aput-object v3, v2, v4
-
-    aput-object v3, v2, v5
-
-    sget v6, Landroidx/collection/ArraySet;->sBaseCacheSize:I
-
-    sub-int/2addr v6, v4
-
-    sput v6, Landroidx/collection/ArraySet;->sBaseCacheSize:I
-    :try_end_4
-    .catch Ljava/lang/ClassCastException; {:try_start_4 .. :try_end_4} :catch_1
-    .catchall {:try_start_4 .. :try_end_4} :catchall_1
-
-    :try_start_5
-    monitor-exit v1
-
-    return-void
-
-    :catchall_1
-    move-exception p0
-
-    goto :goto_1
-
-    :catch_1
-    :cond_3
-    sget-object v6, Ljava/lang/System;->out:Ljava/io/PrintStream;
-
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    invoke-direct {v7, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    aget-object v0, v2, v5
-
-    invoke-virtual {v7, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v0, " [1]="
-
-    invoke-virtual {v7, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    aget-object v0, v2, v4
-
-    invoke-virtual {v7, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-virtual {v6, v0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
-
-    sput-object v3, Landroidx/collection/ArraySet;->sBaseCache:[Ljava/lang/Object;
-
-    sput v5, Landroidx/collection/ArraySet;->sBaseCacheSize:I
-
-    :cond_4
-    monitor-exit v1
-
-    goto :goto_2
-
-    :goto_1
-    monitor-exit v1
-    :try_end_5
-    .catchall {:try_start_5 .. :try_end_5} :catchall_1
-
-    throw p0
-
-    :cond_5
-    :goto_2
-    new-array v0, p1, [I
-
-    iput-object v0, p0, Landroidx/collection/ArraySet;->mHashes:[I
-
-    new-array p1, p1, [Ljava/lang/Object;
-
-    iput-object p1, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method private binarySearch(I)I
-    .locals 1
-
-    :try_start_0
-    iget-object v0, p0, Landroidx/collection/ArraySet;->mHashes:[I
-
-    iget p0, p0, Landroidx/collection/ArraySet;->mSize:I
-
-    invoke-static {v0, p0, p1}, Landroidx/collection/ContainerHelpers;->binarySearch([III)I
-
-    move-result p0
-    :try_end_0
-    .catch Ljava/lang/ArrayIndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
-
-    return p0
-
-    :catch_0
-    new-instance p0, Ljava/util/ConcurrentModificationException;
-
-    invoke-direct {p0}, Ljava/util/ConcurrentModificationException;-><init>()V
-
-    throw p0
-.end method
-
-.method private static freeArrays([I[Ljava/lang/Object;I)V
-    .locals 7
-
-    array-length v0, p0
-
-    const/16 v1, 0x8
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x2
-
-    const/4 v4, 0x0
-
-    const/16 v5, 0xa
-
-    const/4 v6, 0x1
-
-    if-ne v0, v1, :cond_2
-
-    sget-object v0, Landroidx/collection/ArraySet;->sTwiceBaseCacheLock:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    sget v1, Landroidx/collection/ArraySet;->sTwiceBaseCacheSize:I
-
-    if-ge v1, v5, :cond_1
-
-    sget-object v1, Landroidx/collection/ArraySet;->sTwiceBaseCache:[Ljava/lang/Object;
-
-    aput-object v1, p1, v4
-
-    aput-object p0, p1, v6
-
-    sub-int/2addr p2, v6
-
-    :goto_0
-    if-lt p2, v3, :cond_0
-
-    aput-object v2, p1, p2
-
-    add-int/lit8 p2, p2, -0x1
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_0
-    sput-object p1, Landroidx/collection/ArraySet;->sTwiceBaseCache:[Ljava/lang/Object;
-
-    sget p0, Landroidx/collection/ArraySet;->sTwiceBaseCacheSize:I
-
-    add-int/2addr p0, v6
-
-    sput p0, Landroidx/collection/ArraySet;->sTwiceBaseCacheSize:I
-
-    :cond_1
-    monitor-exit v0
-
-    goto :goto_4
-
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    throw p0
-
-    :cond_2
-    array-length v0, p0
-
-    const/4 v1, 0x4
-
-    if-ne v0, v1, :cond_5
-
-    sget-object v0, Landroidx/collection/ArraySet;->sBaseCacheLock:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_1
-    sget v1, Landroidx/collection/ArraySet;->sBaseCacheSize:I
-
-    if-ge v1, v5, :cond_4
-
-    sget-object v1, Landroidx/collection/ArraySet;->sBaseCache:[Ljava/lang/Object;
-
-    aput-object v1, p1, v4
-
-    aput-object p0, p1, v6
-
-    sub-int/2addr p2, v6
-
-    :goto_2
-    if-lt p2, v3, :cond_3
-
-    aput-object v2, p1, p2
-
-    add-int/lit8 p2, p2, -0x1
-
-    goto :goto_2
-
-    :catchall_1
-    move-exception p0
-
-    goto :goto_3
-
-    :cond_3
-    sput-object p1, Landroidx/collection/ArraySet;->sBaseCache:[Ljava/lang/Object;
-
-    sget p0, Landroidx/collection/ArraySet;->sBaseCacheSize:I
-
-    add-int/2addr p0, v6
-
-    sput p0, Landroidx/collection/ArraySet;->sBaseCacheSize:I
-
-    :cond_4
-    monitor-exit v0
-
-    goto :goto_4
-
-    :goto_3
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    throw p0
-
-    :cond_5
-    :goto_4
-    return-void
-.end method
-
-.method private indexOf(Ljava/lang/Object;I)I
-    .locals 4
-
-    .line 1
-    iget v0, p0, Landroidx/collection/ArraySet;->mSize:I
-
-    if-nez v0, :cond_0
-
-    const/4 p0, -0x1
-
-    return p0
-
-    .line 2
-    :cond_0
-    invoke-direct {p0, p2}, Landroidx/collection/ArraySet;->binarySearch(I)I
-
-    move-result v1
-
-    if-gez v1, :cond_1
-
-    return v1
-
-    .line 3
-    :cond_1
-    iget-object v2, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
-
-    aget-object v2, v2, v1
-
-    invoke-virtual {p1, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_2
-
-    return v1
-
-    :cond_2
-    add-int/lit8 v2, v1, 0x1
-
-    :goto_0
-    if-ge v2, v0, :cond_4
-
-    .line 4
-    iget-object v3, p0, Landroidx/collection/ArraySet;->mHashes:[I
-
-    aget v3, v3, v2
-
-    if-ne v3, p2, :cond_4
-
-    .line 5
-    iget-object v3, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
-
-    aget-object v3, v3, v2
-
-    invoke-virtual {p1, v3}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_3
-
-    return v2
-
-    :cond_3
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_0
-
-    :cond_4
-    add-int/lit8 v1, v1, -0x1
-
-    :goto_1
-    if-ltz v1, :cond_6
-
-    .line 6
-    iget-object v0, p0, Landroidx/collection/ArraySet;->mHashes:[I
-
-    aget v0, v0, v1
-
-    if-ne v0, p2, :cond_6
-
-    .line 7
-    iget-object v0, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
-
-    aget-object v0, v0, v1
-
-    invoke-virtual {p1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p1}, Lkotlin/jvm/internal/c;->hasNext()Z
 
     move-result v0
 
-    if-eqz v0, :cond_5
+    if-eqz v0, :cond_0
 
-    return v1
+    invoke-virtual {p1}, Lkotlin/jvm/internal/c;->next()Ljava/lang/Object;
 
-    :cond_5
-    add-int/lit8 v1, v1, -0x1
+    move-result-object v0
 
-    goto :goto_1
-
-    :cond_6
-    not-int p0, v2
-
-    return p0
-.end method
-
-.method private indexOfNull()I
-    .locals 4
-
-    iget v0, p0, Landroidx/collection/ArraySet;->mSize:I
-
-    if-nez v0, :cond_0
-
-    const/4 p0, -0x1
-
-    return p0
-
-    :cond_0
-    const/4 v1, 0x0
-
-    invoke-direct {p0, v1}, Landroidx/collection/ArraySet;->binarySearch(I)I
-
-    move-result v1
-
-    if-gez v1, :cond_1
-
-    return v1
-
-    :cond_1
-    iget-object v2, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
-
-    aget-object v2, v2, v1
-
-    if-nez v2, :cond_2
-
-    return v1
-
-    :cond_2
-    add-int/lit8 v2, v1, 0x1
-
-    :goto_0
-    if-ge v2, v0, :cond_4
-
-    iget-object v3, p0, Landroidx/collection/ArraySet;->mHashes:[I
-
-    aget v3, v3, v2
-
-    if-nez v3, :cond_4
-
-    iget-object v3, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
-
-    aget-object v3, v3, v2
-
-    if-nez v3, :cond_3
-
-    return v2
-
-    :cond_3
-    add-int/lit8 v2, v2, 0x1
+    .line 13
+    invoke-virtual {p0, v0}, Landroidx/collection/ArraySet;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
-    :cond_4
-    add-int/lit8 v1, v1, -0x1
-
-    :goto_1
-    if-ltz v1, :cond_6
-
-    iget-object v0, p0, Landroidx/collection/ArraySet;->mHashes:[I
-
-    aget v0, v0, v1
-
-    if-nez v0, :cond_6
-
-    iget-object v0, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
-
-    aget-object v0, v0, v1
-
-    if-nez v0, :cond_5
-
-    return v1
-
-    :cond_5
-    add-int/lit8 v1, v1, -0x1
-
-    goto :goto_1
-
-    :cond_6
-    not-int p0, v2
-
-    return p0
+    :cond_0
+    return-void
 .end method
 
 
 # virtual methods
 .method public add(Ljava/lang/Object;)Z
-    .locals 9
-    .param p1    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
+    .locals 13
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TE;)Z"
         }
     .end annotation
 
-    iget v0, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v0
 
     const/4 v1, 0x0
 
     if-nez p1, :cond_0
 
-    invoke-direct {p0}, Landroidx/collection/ArraySet;->indexOfNull()I
+    invoke-static {p0}, Landroidx/collection/ArraySetKt;->indexOfNull(Landroidx/collection/ArraySet;)I
 
     move-result v2
 
@@ -821,15 +306,15 @@
 
     move-result v2
 
-    invoke-direct {p0, p1, v2}, Landroidx/collection/ArraySet;->indexOf(Ljava/lang/Object;I)I
+    invoke-static {p0, p1, v2}, Landroidx/collection/ArraySetKt;->indexOf(Landroidx/collection/ArraySet;Ljava/lang/Object;I)I
 
     move-result v3
 
-    move v8, v3
+    move v12, v3
 
     move v3, v2
 
-    move v2, v8
+    move v2, v12
 
     :goto_0
     if-ltz v2, :cond_1
@@ -839,59 +324,85 @@
     :cond_1
     not-int v2, v2
 
-    iget-object v4, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    array-length v5, v4
+    move-result-object v4
 
-    if-lt v0, v5, :cond_6
+    array-length v4, v4
 
-    const/16 v5, 0x8
+    if-lt v0, v4, :cond_6
 
-    if-lt v0, v5, :cond_2
+    const/16 v4, 0x8
 
-    shr-int/lit8 v5, v0, 0x1
+    if-lt v0, v4, :cond_2
 
-    add-int/2addr v5, v0
+    shr-int/lit8 v4, v0, 0x1
+
+    add-int/2addr v4, v0
 
     goto :goto_1
 
     :cond_2
-    const/4 v6, 0x4
+    const/4 v5, 0x4
 
-    if-lt v0, v6, :cond_3
+    if-lt v0, v5, :cond_3
 
     goto :goto_1
 
     :cond_3
-    move v5, v6
+    move v4, v5
 
     :goto_1
-    iget-object v6, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    invoke-direct {p0, v5}, Landroidx/collection/ArraySet;->allocArrays(I)V
+    move-result-object v5
 
-    iget v5, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
 
-    if-ne v0, v5, :cond_5
+    move-result-object v6
 
-    iget-object v5, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    invoke-static {p0, v4}, Landroidx/collection/ArraySetKt;->allocArrays(Landroidx/collection/ArraySet;I)V
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v4
+
+    if-ne v0, v4, :cond_5
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
+
+    move-result-object v4
+
+    array-length v4, v4
+
+    if-nez v4, :cond_4
+
+    goto :goto_2
+
+    :cond_4
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
+
+    move-result-object v4
 
     array-length v7, v5
 
-    if-lez v7, :cond_4
+    const/4 v8, 0x6
 
-    array-length v7, v4
+    invoke-static {v1, v7, v8, v5, v4}, LIg/u;->o(III[I[I)V
 
-    invoke-static {v4, v1, v5, v1, v7}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
 
-    iget-object v5, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    move-result-object v7
 
-    array-length v7, v6
+    array-length v10, v6
 
-    invoke-static {v6, v1, v5, v1, v7}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    const/4 v8, 0x0
 
-    :cond_4
-    invoke-static {v4, v6, v0}, Landroidx/collection/ArraySet;->freeArrays([I[Ljava/lang/Object;I)V
+    const/4 v9, 0x0
+
+    const/4 v11, 0x6
+
+    invoke-static/range {v6 .. v11}, LIg/u;->p([Ljava/lang/Object;[Ljava/lang/Object;IIII)V
 
     goto :goto_2
 
@@ -906,42 +417,66 @@
     :goto_2
     if-ge v2, v0, :cond_7
 
-    iget-object v1, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    add-int/lit8 v4, v2, 0x1
+    move-result-object v1
 
-    sub-int v5, v0, v2
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    invoke-static {v1, v2, v1, v4, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    move-result-object v4
 
-    iget-object v1, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    add-int/lit8 v5, v2, 0x1
 
-    invoke-static {v1, v2, v1, v4, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {v5, v2, v0, v1, v4}, LIg/u;->j(III[I[I)V
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
+
+    move-result-object v4
+
+    invoke-static {v1, v5, v4, v2, v0}, LIg/u;->n([Ljava/lang/Object;I[Ljava/lang/Object;II)V
 
     :cond_7
-    iget v1, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v1
 
     if-ne v0, v1, :cond_8
 
-    iget-object v0, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    array-length v4, v0
+    move-result-object v0
 
-    if-ge v2, v4, :cond_8
+    array-length v0, v0
+
+    if-ge v2, v0, :cond_8
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
+
+    move-result-object v0
 
     aput v3, v0, v2
 
-    iget-object v0, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
+
+    move-result-object v0
 
     aput-object p1, v0, v2
 
-    const/4 p1, 0x1
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
 
-    add-int/2addr v1, p1
+    move-result p1
 
-    iput v1, p0, Landroidx/collection/ArraySet;->mSize:I
+    const/4 v0, 0x1
 
-    return p1
+    add-int/2addr p1, v0
+
+    invoke-virtual {p0, p1}, Landroidx/collection/ArraySet;->set_size$collection(I)V
+
+    return v0
 
     :cond_8
     new-instance p0, Ljava/util/ConcurrentModificationException;
@@ -951,12 +486,8 @@
     throw p0
 .end method
 
-.method public addAll(Landroidx/collection/ArraySet;)V
-    .locals 4
-    .param p1    # Landroidx/collection/ArraySet;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
+.method public final addAll(Landroidx/collection/ArraySet;)V
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -965,48 +496,76 @@
         }
     .end annotation
 
+    const-string v0, "array"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 1
-    iget v0, p1, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p1}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v5
 
     .line 2
-    iget v1, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
 
-    add-int/2addr v1, v0
+    move-result v0
 
-    invoke-virtual {p0, v1}, Landroidx/collection/ArraySet;->ensureCapacity(I)V
+    add-int/2addr v0, v5
+
+    invoke-virtual {p0, v0}, Landroidx/collection/ArraySet;->ensureCapacity(I)V
 
     .line 3
-    iget v1, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
 
-    const/4 v2, 0x0
+    move-result v0
 
-    if-nez v1, :cond_1
+    const/4 v1, 0x0
 
-    if-lez v0, :cond_2
+    if-nez v0, :cond_1
+
+    if-lez v5, :cond_2
 
     .line 4
-    iget-object v1, p1, Landroidx/collection/ArraySet;->mHashes:[I
+    invoke-virtual {p1}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    iget-object v3, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    move-result-object v0
 
-    invoke-static {v1, v2, v3, v2, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
+
+    move-result-object v2
+
+    const/4 v3, 0x6
+
+    invoke-static {v1, v5, v3, v0, v2}, LIg/u;->o(III[I[I)V
 
     .line 5
-    iget-object p1, p1, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    invoke-virtual {p1}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
 
-    iget-object v1, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    move-result-object v1
 
-    invoke-static {p1, v2, v1, v2, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v6, 0x6
+
+    invoke-static/range {v1 .. v6}, LIg/u;->p([Ljava/lang/Object;[Ljava/lang/Object;IIII)V
 
     .line 6
-    iget p1, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result p1
 
     if-nez p1, :cond_0
 
     .line 7
-    iput v0, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0, v5}, Landroidx/collection/ArraySet;->set_size$collection(I)V
 
-    goto :goto_1
+    return-void
 
     .line 8
     :cond_0
@@ -1018,30 +577,25 @@
 
     :cond_1
     :goto_0
-    if-ge v2, v0, :cond_2
+    if-ge v1, v5, :cond_2
 
     .line 9
-    invoke-virtual {p1, v2}, Landroidx/collection/ArraySet;->valueAt(I)Ljava/lang/Object;
+    invoke-virtual {p1, v1}, Landroidx/collection/ArraySet;->valueAt(I)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {p0, v1}, Landroidx/collection/ArraySet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p0, v0}, Landroidx/collection/ArraySet;->add(Ljava/lang/Object;)Z
 
-    add-int/lit8 v2, v2, 0x1
+    add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
     :cond_2
-    :goto_1
     return-void
 .end method
 
 .method public addAll(Ljava/util/Collection;)Z
     .locals 2
-    .param p1    # Ljava/util/Collection;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1050,8 +604,14 @@
         }
     .end annotation
 
+    const-string v0, "elements"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 10
-    iget v0, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v0
 
     invoke-interface {p1}, Ljava/util/Collection;->size()I
 
@@ -1093,32 +653,30 @@
 .end method
 
 .method public clear()V
-    .locals 4
+    .locals 1
 
-    iget v0, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v0
 
     if-eqz v0, :cond_0
 
-    iget-object v1, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    sget-object v0, Landroidx/collection/internal/ContainerHelpersKt;->EMPTY_INTS:[I
 
-    iget-object v2, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Landroidx/collection/ArraySet;->setHashes$collection([I)V
 
-    sget-object v3, Landroidx/collection/ContainerHelpers;->EMPTY_INTS:[I
+    sget-object v0, Landroidx/collection/internal/ContainerHelpersKt;->EMPTY_OBJECTS:[Ljava/lang/Object;
 
-    iput-object v3, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    invoke-virtual {p0, v0}, Landroidx/collection/ArraySet;->setArray$collection([Ljava/lang/Object;)V
 
-    sget-object v3, Landroidx/collection/ContainerHelpers;->EMPTY_OBJECTS:[Ljava/lang/Object;
+    const/4 v0, 0x0
 
-    iput-object v3, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
-
-    const/4 v3, 0x0
-
-    iput v3, p0, Landroidx/collection/ArraySet;->mSize:I
-
-    invoke-static {v1, v2, v0}, Landroidx/collection/ArraySet;->freeArrays([I[Ljava/lang/Object;I)V
+    invoke-virtual {p0, v0}, Landroidx/collection/ArraySet;->set_size$collection(I)V
 
     :cond_0
-    iget p0, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result p0
 
     if-nez p0, :cond_1
 
@@ -1134,10 +692,6 @@
 
 .method public contains(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
 
     invoke-virtual {p0, p1}, Landroidx/collection/ArraySet;->indexOf(Ljava/lang/Object;)I
 
@@ -1147,28 +701,29 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public containsAll(Ljava/util/Collection;)Z
     .locals 1
-    .param p1    # Ljava/util/Collection;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/Collection<",
-            "*>;)Z"
+            "+",
+            "Ljava/lang/Object;",
+            ">;)Z"
         }
     .end annotation
+
+    const-string v0, "elements"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-interface {p1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
 
@@ -1201,50 +756,75 @@
     return p0
 .end method
 
-.method public ensureCapacity(I)V
-    .locals 5
+.method public final ensureCapacity(I)V
+    .locals 8
 
-    iget v0, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
 
-    iget-object v1, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    move-result v0
 
-    array-length v2, v1
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    if-ge v2, p1, :cond_1
+    move-result-object v1
 
-    iget-object v2, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    array-length v1, v1
 
-    invoke-direct {p0, p1}, Landroidx/collection/ArraySet;->allocArrays(I)V
+    if-ge v1, p1, :cond_0
 
-    iget p1, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
+
+    move-result-object v1
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-static {p0, p1}, Landroidx/collection/ArraySetKt;->allocArrays(Landroidx/collection/ArraySet;I)V
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result p1
 
     if-lez p1, :cond_0
 
-    iget-object v3, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v3
+
+    const/4 v4, 0x6
+
+    const/4 v5, 0x0
+
+    invoke-static {v5, v3, v4, v1, p1}, LIg/u;->o(III[I[I)V
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
+
+    move-result-object v3
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v6
 
     const/4 v4, 0x0
 
-    invoke-static {v1, v4, v3, v4, p1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    const/4 v7, 0x6
 
-    iget-object p1, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
-
-    iget v3, p0, Landroidx/collection/ArraySet;->mSize:I
-
-    invoke-static {v2, v4, p1, v4, v3}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static/range {v2 .. v7}, LIg/u;->p([Ljava/lang/Object;[Ljava/lang/Object;IIII)V
 
     :cond_0
-    iget p1, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
 
-    invoke-static {v1, v2, p1}, Landroidx/collection/ArraySet;->freeArrays([I[Ljava/lang/Object;I)V
+    move-result p0
 
-    :cond_1
-    iget p0, p0, Landroidx/collection/ArraySet;->mSize:I
-
-    if-ne p0, v0, :cond_2
+    if-ne p0, v0, :cond_1
 
     return-void
 
-    :cond_2
+    :cond_1
     new-instance p0, Ljava/util/ConcurrentModificationException;
 
     invoke-direct {p0}, Ljava/util/ConcurrentModificationException;-><init>()V
@@ -1253,7 +833,7 @@
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
-    .locals 4
+    .locals 6
 
     const/4 v0, 0x1
 
@@ -1268,13 +848,15 @@
 
     if-eqz v1, :cond_4
 
-    check-cast p1, Ljava/util/Set;
-
     invoke-virtual {p0}, Landroidx/collection/ArraySet;->size()I
 
     move-result v1
 
-    invoke-interface {p1}, Ljava/util/Set;->size()I
+    move-object v3, p1
+
+    check-cast v3, Ljava/util/Set;
+
+    invoke-interface {v3}, Ljava/util/Set;->size()I
 
     move-result v3
 
@@ -1283,31 +865,37 @@
     return v2
 
     :cond_1
-    move v1, v2
+    :try_start_0
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v1
+
+    move v3, v2
 
     :goto_0
-    :try_start_0
-    iget v3, p0, Landroidx/collection/ArraySet;->mSize:I
+    if-ge v3, v1, :cond_3
 
-    if-ge v1, v3, :cond_3
+    invoke-virtual {p0, v3}, Landroidx/collection/ArraySet;->valueAt(I)Ljava/lang/Object;
 
-    invoke-virtual {p0, v1}, Landroidx/collection/ArraySet;->valueAt(I)Ljava/lang/Object;
+    move-result-object v4
 
-    move-result-object v3
+    move-object v5, p1
 
-    invoke-interface {p1, v3}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+    check-cast v5, Ljava/util/Set;
 
-    move-result v3
+    invoke-interface {v5, v4}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+
+    move-result v4
     :try_end_0
     .catch Ljava/lang/NullPointerException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
 
-    if-nez v3, :cond_2
+    if-nez v4, :cond_2
 
     return v2
 
     :cond_2
-    add-int/lit8 v1, v1, 0x1
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
@@ -1319,12 +907,48 @@
     return v2
 .end method
 
+.method public final getArray$collection()[Ljava/lang/Object;
+    .locals 0
+
+    iget-object p0, p0, Landroidx/collection/ArraySet;->array:[Ljava/lang/Object;
+
+    return-object p0
+.end method
+
+.method public final getHashes$collection()[I
+    .locals 0
+
+    iget-object p0, p0, Landroidx/collection/ArraySet;->hashes:[I
+
+    return-object p0
+.end method
+
+.method public getSize()I
+    .locals 0
+
+    iget p0, p0, Landroidx/collection/ArraySet;->_size:I
+
+    return p0
+.end method
+
+.method public final get_size$collection()I
+    .locals 0
+
+    iget p0, p0, Landroidx/collection/ArraySet;->_size:I
+
+    return p0
+.end method
+
 .method public hashCode()I
     .locals 4
 
-    iget-object v0, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    iget p0, p0, Landroidx/collection/ArraySet;->mSize:I
+    move-result-object v0
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result p0
 
     const/4 v1, 0x0
 
@@ -1345,58 +969,50 @@
     return v2
 .end method
 
-.method public indexOf(Ljava/lang/Object;)I
+.method public final indexOf(Ljava/lang/Object;)I
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
 
     if-nez p1, :cond_0
 
-    .line 8
-    invoke-direct {p0}, Landroidx/collection/ArraySet;->indexOfNull()I
+    invoke-static {p0}, Landroidx/collection/ArraySetKt;->indexOfNull(Landroidx/collection/ArraySet;)I
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
 
     move-result v0
 
-    invoke-direct {p0, p1, v0}, Landroidx/collection/ArraySet;->indexOf(Ljava/lang/Object;I)I
+    invoke-static {p0, p1, v0}, Landroidx/collection/ArraySetKt;->indexOf(Landroidx/collection/ArraySet;Ljava/lang/Object;I)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
 .method public isEmpty()Z
     .locals 0
 
-    iget p0, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result p0
 
     if-gtz p0, :cond_0
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public iterator()Ljava/util/Iterator;
     .locals 1
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -1414,10 +1030,6 @@
 
 .method public remove(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
 
     invoke-virtual {p0, p1}, Landroidx/collection/ArraySet;->indexOf(Ljava/lang/Object;)I
 
@@ -1437,12 +1049,8 @@
     return p0
 .end method
 
-.method public removeAll(Landroidx/collection/ArraySet;)Z
+.method public final removeAll(Landroidx/collection/ArraySet;)Z
     .locals 5
-    .param p1    # Landroidx/collection/ArraySet;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1451,11 +1059,19 @@
         }
     .end annotation
 
+    const-string v0, "array"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 1
-    iget v0, p1, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p1}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v0
 
     .line 2
-    iget v1, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v1
 
     const/4 v2, 0x0
 
@@ -1477,11 +1093,15 @@
 
     .line 4
     :cond_0
-    iget p0, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result p0
 
     if-eq v1, p0, :cond_1
 
-    const/4 v2, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v2
@@ -1489,17 +1109,19 @@
 
 .method public removeAll(Ljava/util/Collection;)Z
     .locals 2
-    .param p1    # Ljava/util/Collection;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/Collection<",
-            "*>;)Z"
+            "+",
+            "Ljava/lang/Object;",
+            ">;)Z"
         }
     .end annotation
+
+    const-string v0, "elements"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 5
     invoke-interface {p1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
@@ -1532,113 +1154,185 @@
     return v0
 .end method
 
-.method public removeAt(I)Ljava/lang/Object;
-    .locals 8
+.method public final removeAt(I)Ljava/lang/Object;
+    .locals 12
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I)TE;"
         }
     .end annotation
 
-    iget v0, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
 
-    iget-object v1, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    move-result v0
 
-    aget-object v2, v1, p1
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
 
-    const/4 v3, 0x1
+    move-result-object v1
 
-    if-gt v0, v3, :cond_0
+    aget-object v1, v1, p1
+
+    const/4 v2, 0x1
+
+    if-gt v0, v2, :cond_0
 
     invoke-virtual {p0}, Landroidx/collection/ArraySet;->clear()V
 
-    goto :goto_1
+    return-object v1
 
     :cond_0
     add-int/lit8 v3, v0, -0x1
 
-    iget-object v4, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    array-length v5, v4
+    move-result-object v4
 
-    const/16 v6, 0x8
+    array-length v4, v4
 
-    if-le v5, v6, :cond_3
+    const/16 v5, 0x8
 
-    array-length v5, v4
+    if-le v4, v5, :cond_3
 
-    div-int/lit8 v5, v5, 0x3
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
 
-    if-ge v0, v5, :cond_3
+    move-result v4
 
-    if-le v0, v6, :cond_1
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    shr-int/lit8 v5, v0, 0x1
+    move-result-object v6
 
-    add-int v6, v0, v5
+    array-length v6, v6
+
+    div-int/lit8 v6, v6, 0x3
+
+    if-ge v4, v6, :cond_3
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v4
+
+    if-le v4, v5, :cond_1
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v4
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v5
+
+    shr-int/lit8 v2, v5, 0x1
+
+    add-int v5, v4, v2
 
     :cond_1
-    invoke-direct {p0, v6}, Landroidx/collection/ArraySet;->allocArrays(I)V
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
+
+    move-result-object v2
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
+
+    move-result-object v6
+
+    invoke-static {p0, v5}, Landroidx/collection/ArraySetKt;->allocArrays(Landroidx/collection/ArraySet;I)V
 
     if-lez p1, :cond_2
 
-    iget-object v5, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    const/4 v6, 0x0
+    move-result-object v4
 
-    invoke-static {v4, v6, v5, v6, p1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    const/4 v5, 0x6
 
-    iget-object v5, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    const/4 v7, 0x0
 
-    invoke-static {v1, v6, v5, v6, p1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {v7, p1, v5, v2, v4}, LIg/u;->o(III[I[I)V
 
-    :cond_2
-    if-ge p1, v3, :cond_5
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
 
-    add-int/lit8 v5, p1, 0x1
+    move-result-object v7
 
-    iget-object v6, p0, Landroidx/collection/ArraySet;->mHashes:[I
+    const/4 v8, 0x0
 
-    sub-int v7, v3, p1
+    const/4 v9, 0x0
 
-    invoke-static {v4, v5, v6, p1, v7}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    const/4 v11, 0x6
 
-    iget-object v4, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    move v10, p1
 
-    invoke-static {v1, v5, v4, p1, v7}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static/range {v6 .. v11}, LIg/u;->p([Ljava/lang/Object;[Ljava/lang/Object;IIII)V
 
     goto :goto_0
 
+    :cond_2
+    move v10, p1
+
+    :goto_0
+    if-ge v10, v3, :cond_5
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
+
+    move-result-object p1
+
+    add-int/lit8 v4, v10, 0x1
+
+    invoke-static {v10, v4, v0, v2, p1}, LIg/u;->j(III[I[I)V
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-static {v6, v10, p1, v4, v0}, LIg/u;->n([Ljava/lang/Object;I[Ljava/lang/Object;II)V
+
+    goto :goto_1
+
     :cond_3
-    if-ge p1, v3, :cond_4
+    move v10, p1
 
-    add-int/lit8 v1, p1, 0x1
+    if-ge v10, v3, :cond_4
 
-    sub-int v5, v3, p1
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    invoke-static {v4, v1, v4, p1, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    move-result-object p1
 
-    iget-object v4, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getHashes$collection()[I
 
-    invoke-static {v4, v1, v4, p1, v5}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    move-result-object v2
+
+    add-int/lit8 v4, v10, 0x1
+
+    invoke-static {v10, v4, v0, p1, v2}, LIg/u;->j(III[I[I)V
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
+
+    move-result-object v2
+
+    invoke-static {p1, v10, v2, v4, v0}, LIg/u;->n([Ljava/lang/Object;I[Ljava/lang/Object;II)V
 
     :cond_4
-    iget-object p1, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
 
-    const/4 v1, 0x0
+    move-result-object p1
 
-    aput-object v1, p1, v3
+    const/4 v2, 0x0
+
+    aput-object v2, p1, v3
 
     :cond_5
-    :goto_0
-    iget p1, p0, Landroidx/collection/ArraySet;->mSize:I
+    :goto_1
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result p1
 
     if-ne v0, p1, :cond_6
 
-    iput v3, p0, Landroidx/collection/ArraySet;->mSize:I
+    invoke-virtual {p0, v3}, Landroidx/collection/ArraySet;->set_size$collection(I)V
 
-    :goto_1
-    return-object v2
+    return-object v1
 
     :cond_6
     new-instance p0, Ljava/util/ConcurrentModificationException;
@@ -1649,20 +1343,24 @@
 .end method
 
 .method public retainAll(Ljava/util/Collection;)Z
-    .locals 4
-    .param p1    # Ljava/util/Collection;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
+    .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/Collection<",
-            "*>;)Z"
+            "+",
+            "Ljava/lang/Object;",
+            ">;)Z"
         }
     .end annotation
 
-    iget v0, p0, Landroidx/collection/ArraySet;->mSize:I
+    const-string v0, "elements"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v0
 
     const/4 v1, 0x1
 
@@ -1671,13 +1369,21 @@
     const/4 v2, 0x0
 
     :goto_0
-    if-ltz v0, :cond_1
+    const/4 v3, -0x1
 
-    iget-object v3, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    if-ge v3, v0, :cond_1
 
-    aget-object v3, v3, v0
+    move-object v3, p1
 
-    invoke-interface {p1, v3}, Ljava/util/Collection;->contains(Ljava/lang/Object;)Z
+    check-cast v3, Ljava/lang/Iterable;
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
+
+    move-result-object v4
+
+    aget-object v4, v4, v0
+
+    invoke-static {v3, v4}, Lof/u;->L(Ljava/lang/Iterable;Ljava/lang/Object;)Z
 
     move-result v3
 
@@ -1696,43 +1402,67 @@
     return v2
 .end method
 
-.method public size()I
+.method public final setArray$collection([Ljava/lang/Object;)V
+    .locals 1
+
+    const-string v0, "<set-?>"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object p1, p0, Landroidx/collection/ArraySet;->array:[Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public final setHashes$collection([I)V
+    .locals 1
+
+    const-string v0, "<set-?>"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object p1, p0, Landroidx/collection/ArraySet;->hashes:[I
+
+    return-void
+.end method
+
+.method public final set_size$collection(I)V
     .locals 0
 
-    iget p0, p0, Landroidx/collection/ArraySet;->mSize:I
+    iput p1, p0, Landroidx/collection/ArraySet;->_size:I
+
+    return-void
+.end method
+
+.method public final bridge size()I
+    .locals 0
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getSize()I
+
+    move-result p0
 
     return p0
 .end method
 
-.method public toArray()[Ljava/lang/Object;
-    .locals 3
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
+.method public final toArray()[Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iget v0, p0, Landroidx/collection/ArraySet;->mSize:I
+    iget-object v0, p0, Landroidx/collection/ArraySet;->array:[Ljava/lang/Object;
 
-    new-array v1, v0, [Ljava/lang/Object;
+    const/4 v1, 0x0
 
-    .line 2
-    iget-object p0, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    iget p0, p0, Landroidx/collection/ArraySet;->_size:I
 
-    const/4 v2, 0x0
+    invoke-static {v1, p0, v0}, LIg/u;->r(II[Ljava/lang/Object;)[Ljava/lang/Object;
 
-    invoke-static {p0, v2, v1, v2, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    move-result-object p0
 
-    return-object v1
+    return-object p0
 .end method
 
-.method public toArray([Ljava/lang/Object;)[Ljava/lang/Object;
-    .locals 3
-    .param p1    # [Ljava/lang/Object;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
+.method public final toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -1741,58 +1471,31 @@
         }
     .end annotation
 
+    const-string v0, "array"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 2
+    iget v0, p0, Landroidx/collection/ArraySet;->_size:I
+
+    invoke-static {p1, v0}, Landroidx/collection/ArraySetJvmUtil;->resizeForToArray([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    move-result-object p1
+
     .line 3
-    array-length v0, p1
+    iget-object v0, p0, Landroidx/collection/ArraySet;->array:[Ljava/lang/Object;
 
-    iget v1, p0, Landroidx/collection/ArraySet;->mSize:I
+    const/4 v1, 0x0
 
-    if-ge v0, v1, :cond_0
+    iget p0, p0, Landroidx/collection/ArraySet;->_size:I
 
-    .line 4
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {v0, v1, p1, v1, p0}, LIg/u;->n([Ljava/lang/Object;I[Ljava/lang/Object;II)V
 
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/Class;->getComponentType()Ljava/lang/Class;
-
-    move-result-object p1
-
-    iget v0, p0, Landroidx/collection/ArraySet;->mSize:I
-
-    invoke-static {p1, v0}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;I)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, [Ljava/lang/Object;
-
-    .line 5
-    :cond_0
-    iget-object v0, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
-
-    iget v1, p0, Landroidx/collection/ArraySet;->mSize:I
-
-    const/4 v2, 0x0
-
-    invoke-static {v0, v2, p1, v2, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 6
-    array-length v0, p1
-
-    iget p0, p0, Landroidx/collection/ArraySet;->mSize:I
-
-    if-le v0, p0, :cond_1
-
-    const/4 v0, 0x0
-
-    .line 7
-    aput-object v0, p1, p0
-
-    :cond_1
     return-object p1
 .end method
 
 .method public toString()Ljava/lang/String;
-    .locals 3
+    .locals 4
 
     invoke-virtual {p0}, Landroidx/collection/ArraySet;->isEmpty()Z
 
@@ -1805,65 +1508,69 @@
     return-object p0
 
     :cond_0
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
 
-    iget v1, p0, Landroidx/collection/ArraySet;->mSize:I
+    move-result v0
 
-    mul-int/lit8 v1, v1, 0xe
+    mul-int/lit8 v0, v0, 0xe
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(I)V
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    const/16 v1, 0x7b
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(I)V
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    const/16 v0, 0x7b
 
-    const/4 v1, 0x0
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->get_size$collection()I
+
+    move-result v0
+
+    const/4 v2, 0x0
 
     :goto_0
-    iget v2, p0, Landroidx/collection/ArraySet;->mSize:I
+    if-ge v2, v0, :cond_3
 
-    if-ge v1, v2, :cond_3
+    if-lez v2, :cond_1
 
-    if-lez v1, :cond_1
+    const-string v3, ", "
 
-    const-string v2, ", "
-
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     :cond_1
-    invoke-virtual {p0, v1}, Landroidx/collection/ArraySet;->valueAt(I)Ljava/lang/Object;
+    invoke-virtual {p0, v2}, Landroidx/collection/ArraySet;->valueAt(I)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v3
 
-    if-eq v2, p0, :cond_2
+    if-eq v3, p0, :cond_2
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     goto :goto_1
 
     :cond_2
-    const-string v2, "(this Set)"
+    const-string v3, "(this Set)"
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     :goto_1
-    add-int/lit8 v1, v1, 0x1
+    add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
     :cond_3
     const/16 p0, 0x7d
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    const-string v0, "StringBuilder(capacity).\u2026builderAction).toString()"
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {p0, v0, v1}, LC/P;->e(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public valueAt(I)Ljava/lang/Object;
+.method public final valueAt(I)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1871,7 +1578,9 @@
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/collection/ArraySet;->mArray:[Ljava/lang/Object;
+    invoke-virtual {p0}, Landroidx/collection/ArraySet;->getArray$collection()[Ljava/lang/Object;
+
+    move-result-object p0
 
     aget-object p0, p0, p1
 

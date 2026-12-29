@@ -18,11 +18,11 @@
 
 
 # instance fields
-.field public a:Lc2/a;
+.field public a:Le2/a;
 
 .field public b:Lcom/android/camera/fragment/film/FragmentFilmGallery;
 
-.field public c:Lc2/f;
+.field public c:LX1/G;
 
 .field public d:I
 
@@ -43,17 +43,17 @@
 
     iput p1, p0, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->d:I
 
-    iget-object p3, p0, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->a:Lc2/a;
+    iget-object p3, p0, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->a:Le2/a;
 
-    invoke-virtual {p3, p1}, Lc4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
+    invoke-virtual {p3, p1}, Le4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
 
     move-result-object p3
 
     check-cast p3, Lcom/android/camera/fragment/film/FilmItem;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->c:Lc2/f;
+    iget-object v1, p0, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->c:LX1/G;
 
-    iget-object v1, v1, Lc2/f;->a:Ljava/lang/Object;
+    iget-object v1, v1, LX1/G;->b:Ljava/lang/Object;
 
     check-cast v1, Lcom/android/camera/fragment/film/FragmentFilmGallery;
 
@@ -159,12 +159,12 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(ILjava/lang/Object;)V
 
-    goto :goto_2
+    return-void
 
     :cond_6
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    goto :goto_2
+    return-void
 
     :cond_7
     if-eqz p3, :cond_8
@@ -174,29 +174,27 @@
     invoke-interface {p0, p3}, Landroid/view/View$OnClickListener;->onClick(Landroid/view/View;)V
 
     :cond_8
-    :goto_2
     return-void
 .end method
 
 .method public final getItemCount()I
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->a:Lc2/a;
+    iget-object p0, p0, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->a:Le2/a;
 
     if-eqz p0, :cond_0
 
-    iget-object p0, p0, Lc4/e;->b:Ljava/util/ArrayList;
+    iget-object p0, p0, Le4/e;->b:Ljava/util/ArrayList;
 
     invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -239,7 +237,7 @@
     .line 4
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->onBindViewHolder(Lcom/android/camera/fragment/CommonRecyclerViewHolder;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
@@ -309,9 +307,9 @@
     invoke-virtual {v4, v5}, Landroid/view/View;->setVisibility(I)V
 
     .line 13
-    iget-object p0, p0, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->a:Lc2/a;
+    iget-object p0, p0, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->a:Le2/a;
 
-    invoke-virtual {p0, p2}, Lc4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
+    invoke-virtual {p0, p2}, Le4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
 
     move-result-object p0
 
@@ -334,24 +332,23 @@
     invoke-virtual {p1, p0}, Landroid/view/View;->setActivated(Z)V
 
     .line 16
-    invoke-static {v3, p0}, Lr5/c;->o(Landroid/view/View;Z)V
+    invoke-static {v3, p0}, Lt5/c;->o(Landroid/view/View;Z)V
 
     .line 17
-    invoke-static {v1, p0}, Lr5/c;->g(Landroid/view/View;Z)V
+    invoke-static {v1, p0}, Lt5/c;->g(Landroid/view/View;Z)V
 
     if-eqz p0, :cond_1
 
     .line 18
     invoke-virtual {v2, v0}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     .line 19
     :cond_1
     invoke-virtual {v2, v5}, Landroid/widget/ImageView;->setVisibility(I)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -363,9 +360,9 @@
     .end param
 
     .line 20
-    iget-object v0, p0, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->a:Lc2/a;
+    iget-object v0, p0, Lcom/android/camera/fragment/film/FilmGalleryAdapter;->a:Le2/a;
 
-    invoke-virtual {v0, p2}, Lc4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
+    invoke-virtual {v0, p2}, Le4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
 
     move-result-object v0
 
@@ -391,7 +388,7 @@
     invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 24
-    invoke-static {v1}, LM/i;->i(Landroid/view/View;)V
+    invoke-static {v1}, LO/h;->i(Landroid/view/View;)V
 
     const v1, 0x7f0b09f0
 
@@ -486,7 +483,7 @@
 
     .line 37
     :goto_0
-    invoke-static {v1, v5}, Lr5/c;->g(Landroid/view/View;Z)V
+    invoke-static {v1, v5}, Lt5/c;->g(Landroid/view/View;Z)V
 
     if-eqz v5, :cond_1
 
@@ -576,7 +573,7 @@
 
     const/4 p2, 0x0
 
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

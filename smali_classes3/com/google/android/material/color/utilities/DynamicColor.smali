@@ -367,7 +367,7 @@
 
     move-result p0
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_1
 
     sub-double p0, v4, v6
 
@@ -405,31 +405,28 @@
 
     if-gez p1, :cond_2
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_3
 
     goto :goto_1
 
     :cond_1
-    return-wide v2
+    cmpl-double p0, v6, p2
+
+    if-gez p0, :cond_3
+
+    cmpl-double p0, v6, v4
+
+    if-ltz p0, :cond_2
+
+    goto :goto_2
 
     :cond_2
     :goto_1
     return-wide v0
 
     :cond_3
-    cmpl-double p0, v6, p2
-
-    if-gez p0, :cond_4
-
-    cmpl-double p0, v6, v4
-
-    if-ltz p0, :cond_5
-
-    :cond_4
-    move-wide v0, v2
-
-    :cond_5
-    return-wide v0
+    :goto_2
+    return-wide v2
 .end method
 
 .method public static fromArgb(Ljava/lang/String;I)Lcom/google/android/material/color/utilities/DynamicColor;
@@ -449,17 +446,17 @@
 
     move-result-object p1
 
-    new-instance v1, LA3/i1;
+    new-instance v1, LQ1/e;
+
+    const/4 v2, 0x2
+
+    invoke-direct {v1, p1, v2}, LQ1/e;-><init>(Ljava/lang/Object;I)V
+
+    new-instance p1, Lcom/android/camera/fragment/top/x;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, p1, v2}, LA3/i1;-><init>(Ljava/lang/Object;I)V
-
-    new-instance p1, LN0/d;
-
-    const/4 v2, 0x5
-
-    invoke-direct {p1, v0, v2}, LN0/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, v0, v2}, Lcom/android/camera/fragment/top/x;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {p0, v1, p1}, Lcom/google/android/material/color/utilities/DynamicColor;->fromPalette(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;)Lcom/google/android/material/color/utilities/DynamicColor;
 
@@ -469,7 +466,7 @@
 .end method
 
 .method public static fromPalette(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;)Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -502,7 +499,7 @@
     .end annotation
 
     .line 1
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
     const/4 v7, 0x0
 
@@ -514,8 +511,6 @@
 
     const/4 v6, 0x0
 
-    move-object v0, v9
-
     move-object v1, p0
 
     move-object v2, p1
@@ -524,11 +519,11 @@
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static fromPalette(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;Z)Lcom/google/android/material/color/utilities/DynamicColor;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -561,7 +556,7 @@
     .end annotation
 
     .line 2
-    new-instance v9, Lcom/google/android/material/color/utilities/DynamicColor;
+    new-instance v0, Lcom/google/android/material/color/utilities/DynamicColor;
 
     const/4 v7, 0x0
 
@@ -570,8 +565,6 @@
     const/4 v5, 0x0
 
     const/4 v6, 0x0
-
-    move-object v0, v9
 
     move-object v1, p0
 
@@ -583,7 +576,7 @@
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/material/color/utilities/DynamicColor;-><init>(Ljava/lang/String;Ljava/util/function/Function;Ljava/util/function/Function;ZLjava/util/function/Function;Ljava/util/function/Function;Lcom/google/android/material/color/utilities/ContrastCurve;Ljava/util/function/Function;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method private static synthetic lambda$fromArgb$0(Lcom/google/android/material/color/utilities/TonalPalette;Lcom/google/android/material/color/utilities/DynamicScheme;)Lcom/google/android/material/color/utilities/TonalPalette;
@@ -621,12 +614,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -645,12 +637,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -778,7 +769,7 @@
 .end method
 
 .method public getTone(Lcom/google/android/material/color/utilities/DynamicScheme;)D
-    .locals 30
+    .locals 32
     .param p1    # Lcom/google/android/material/color/utilities/DynamicScheme;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -794,14 +785,18 @@
 
     cmpg-double v2, v2, v4
 
+    const/4 v3, 0x0
+
+    const/4 v6, 0x1
+
     if-gez v2, :cond_0
 
-    const/4 v2, 0x1
+    move v2, v6
 
     goto :goto_0
 
     :cond_0
-    const/4 v2, 0x0
+    move v2, v3
 
     :goto_0
     iget-object v7, v0, Lcom/google/android/material/color/utilities/DynamicColor;->toneDeltaPair:Ljava/util/function/Function;
@@ -826,145 +821,143 @@
 
     move-result-wide v18
 
+    move-wide/from16 v20, v4
+
     invoke-virtual {v7}, Lcom/google/android/material/color/utilities/ToneDeltaPair;->getPolarity()Lcom/google/android/material/color/utilities/TonePolarity;
 
-    move-result-object v3
+    move-result-object v4
 
     invoke-virtual {v7}, Lcom/google/android/material/color/utilities/ToneDeltaPair;->getStayTogether()Z
 
-    move-result v7
+    move-result v5
 
-    iget-object v6, v0, Lcom/google/android/material/color/utilities/DynamicColor;->background:Ljava/util/function/Function;
+    iget-object v7, v0, Lcom/google/android/material/color/utilities/DynamicColor;->background:Ljava/util/function/Function;
 
-    invoke-interface {v6, v1}, Ljava/util/function/Function;->apply(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v7, v1}, Ljava/util/function/Function;->apply(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v7
 
-    check-cast v6, Lcom/google/android/material/color/utilities/DynamicColor;
+    check-cast v7, Lcom/google/android/material/color/utilities/DynamicColor;
 
-    invoke-virtual {v6, v1}, Lcom/google/android/material/color/utilities/DynamicColor;->getTone(Lcom/google/android/material/color/utilities/DynamicScheme;)D
+    const-wide/high16 v22, 0x4049000000000000L    # 50.0
 
-    move-result-wide v10
+    invoke-virtual {v7, v1}, Lcom/google/android/material/color/utilities/DynamicColor;->getTone(Lcom/google/android/material/color/utilities/DynamicScheme;)D
 
-    sget-object v6, Lcom/google/android/material/color/utilities/TonePolarity;->NEARER:Lcom/google/android/material/color/utilities/TonePolarity;
+    move-result-wide v8
 
-    if-eq v3, v6, :cond_3
+    sget-object v7, Lcom/google/android/material/color/utilities/TonePolarity;->NEARER:Lcom/google/android/material/color/utilities/TonePolarity;
 
-    sget-object v6, Lcom/google/android/material/color/utilities/TonePolarity;->LIGHTER:Lcom/google/android/material/color/utilities/TonePolarity;
+    if-eq v4, v7, :cond_2
 
-    if-ne v3, v6, :cond_1
+    sget-object v7, Lcom/google/android/material/color/utilities/TonePolarity;->LIGHTER:Lcom/google/android/material/color/utilities/TonePolarity;
 
-    iget-boolean v6, v1, Lcom/google/android/material/color/utilities/DynamicScheme;->isDark:Z
+    if-ne v4, v7, :cond_1
 
-    if-eqz v6, :cond_3
+    iget-boolean v7, v1, Lcom/google/android/material/color/utilities/DynamicScheme;->isDark:Z
+
+    if-eqz v7, :cond_2
 
     :cond_1
-    sget-object v6, Lcom/google/android/material/color/utilities/TonePolarity;->DARKER:Lcom/google/android/material/color/utilities/TonePolarity;
+    sget-object v7, Lcom/google/android/material/color/utilities/TonePolarity;->DARKER:Lcom/google/android/material/color/utilities/TonePolarity;
 
-    if-ne v3, v6, :cond_2
+    if-ne v4, v7, :cond_3
 
-    iget-boolean v3, v1, Lcom/google/android/material/color/utilities/DynamicScheme;->isDark:Z
+    iget-boolean v4, v1, Lcom/google/android/material/color/utilities/DynamicScheme;->isDark:Z
 
-    if-eqz v3, :cond_2
+    if-eqz v4, :cond_3
+
+    :cond_2
+    move v3, v6
+
+    :cond_3
+    if-eqz v3, :cond_4
+
+    move-object/from16 v4, v16
 
     goto :goto_1
 
-    :cond_2
-    const/4 v3, 0x0
-
-    goto :goto_2
-
-    :cond_3
-    :goto_1
-    const/4 v3, 0x1
-
-    :goto_2
-    if-eqz v3, :cond_4
-
-    move-object/from16 v6, v16
-
-    goto :goto_3
-
     :cond_4
-    move-object/from16 v6, v17
+    move-object/from16 v4, v17
 
-    :goto_3
+    :goto_1
     if-eqz v3, :cond_5
 
     move-object/from16 v3, v17
 
-    goto :goto_4
+    goto :goto_2
 
     :cond_5
     move-object/from16 v3, v16
 
-    :goto_4
+    :goto_2
     iget-object v0, v0, Lcom/google/android/material/color/utilities/DynamicColor;->name:Ljava/lang/String;
 
-    iget-object v12, v6, Lcom/google/android/material/color/utilities/DynamicColor;->name:Ljava/lang/String;
+    iget-object v6, v4, Lcom/google/android/material/color/utilities/DynamicColor;->name:Ljava/lang/String;
 
-    invoke-virtual {v0, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v0
 
-    iget-boolean v12, v1, Lcom/google/android/material/color/utilities/DynamicScheme;->isDark:Z
+    iget-boolean v6, v1, Lcom/google/android/material/color/utilities/DynamicScheme;->isDark:Z
 
-    if-eqz v12, :cond_6
+    if-eqz v6, :cond_6
 
-    const-wide/high16 v12, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v10, 0x3ff0000000000000L    # 1.0
 
-    move-wide/from16 v22, v12
-
-    goto :goto_5
+    goto :goto_3
 
     :cond_6
-    const-wide/high16 v22, -0x4010000000000000L    # -1.0
+    const-wide/high16 v10, -0x4010000000000000L    # -1.0
 
-    :goto_5
-    iget-object v12, v6, Lcom/google/android/material/color/utilities/DynamicColor;->contrastCurve:Lcom/google/android/material/color/utilities/ContrastCurve;
+    :goto_3
+    iget-object v6, v4, Lcom/google/android/material/color/utilities/DynamicColor;->contrastCurve:Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    iget-wide v4, v1, Lcom/google/android/material/color/utilities/DynamicScheme;->contrastLevel:D
-
-    invoke-virtual {v12, v4, v5}, Lcom/google/android/material/color/utilities/ContrastCurve;->getContrast(D)D
-
-    move-result-wide v4
-
-    iget-object v12, v3, Lcom/google/android/material/color/utilities/DynamicColor;->contrastCurve:Lcom/google/android/material/color/utilities/ContrastCurve;
+    const-wide/high16 v16, 0x404e000000000000L    # 60.0
 
     iget-wide v14, v1, Lcom/google/android/material/color/utilities/DynamicScheme;->contrastLevel:D
 
-    invoke-virtual {v12, v14, v15}, Lcom/google/android/material/color/utilities/ContrastCurve;->getContrast(D)D
+    invoke-virtual {v6, v14, v15}, Lcom/google/android/material/color/utilities/ContrastCurve;->getContrast(D)D
+
+    move-result-wide v6
+
+    iget-object v14, v3, Lcom/google/android/material/color/utilities/DynamicColor;->contrastCurve:Lcom/google/android/material/color/utilities/ContrastCurve;
+
+    const-wide v24, 0x4048800000000000L    # 49.0
+
+    iget-wide v12, v1, Lcom/google/android/material/color/utilities/DynamicScheme;->contrastLevel:D
+
+    invoke-virtual {v14, v12, v13}, Lcom/google/android/material/color/utilities/ContrastCurve;->getContrast(D)D
 
     move-result-wide v12
 
-    iget-object v6, v6, Lcom/google/android/material/color/utilities/DynamicColor;->tone:Ljava/util/function/Function;
+    iget-object v4, v4, Lcom/google/android/material/color/utilities/DynamicColor;->tone:Ljava/util/function/Function;
 
-    invoke-interface {v6, v1}, Ljava/util/function/Function;->apply(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v4, v1}, Ljava/util/function/Function;->apply(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v4
 
-    check-cast v6, Ljava/lang/Double;
+    check-cast v4, Ljava/lang/Double;
 
-    invoke-virtual {v6}, Ljava/lang/Double;->doubleValue()D
+    invoke-virtual {v4}, Ljava/lang/Double;->doubleValue()D
 
     move-result-wide v14
 
-    invoke-static {v10, v11, v14, v15}, Lcom/google/android/material/color/utilities/Contrast;->ratioOfTones(DD)D
+    invoke-static {v8, v9, v14, v15}, Lcom/google/android/material/color/utilities/Contrast;->ratioOfTones(DD)D
 
-    move-result-wide v20
+    move-result-wide v26
 
-    cmpl-double v6, v20, v4
+    cmpl-double v4, v26, v6
 
-    if-ltz v6, :cond_7
+    if-ltz v4, :cond_7
 
-    goto :goto_6
+    goto :goto_4
 
     :cond_7
-    invoke-static {v10, v11, v4, v5}, Lcom/google/android/material/color/utilities/DynamicColor;->foregroundTone(DD)D
+    invoke-static {v8, v9, v6, v7}, Lcom/google/android/material/color/utilities/DynamicColor;->foregroundTone(DD)D
 
     move-result-wide v14
 
-    :goto_6
+    :goto_4
     iget-object v3, v3, Lcom/google/android/material/color/utilities/DynamicColor;->tone:Ljava/util/function/Function;
 
     invoke-interface {v3, v1}, Ljava/util/function/Function;->apply(Ljava/lang/Object;)Ljava/lang/Object;
@@ -975,213 +968,202 @@
 
     invoke-virtual {v1}, Ljava/lang/Double;->doubleValue()D
 
-    move-result-wide v8
+    move-result-wide v3
 
-    invoke-static {v10, v11, v8, v9}, Lcom/google/android/material/color/utilities/Contrast;->ratioOfTones(DD)D
+    invoke-static {v8, v9, v3, v4}, Lcom/google/android/material/color/utilities/Contrast;->ratioOfTones(DD)D
 
-    move-result-wide v20
+    move-result-wide v26
 
-    cmpl-double v1, v20, v12
+    cmpl-double v1, v26, v12
 
     if-ltz v1, :cond_8
 
-    goto :goto_7
+    goto :goto_5
 
     :cond_8
-    invoke-static {v10, v11, v12, v13}, Lcom/google/android/material/color/utilities/DynamicColor;->foregroundTone(DD)D
+    invoke-static {v8, v9, v12, v13}, Lcom/google/android/material/color/utilities/DynamicColor;->foregroundTone(DD)D
 
-    move-result-wide v8
+    move-result-wide v3
 
-    :goto_7
+    :goto_5
     if-eqz v2, :cond_9
 
-    invoke-static {v10, v11, v4, v5}, Lcom/google/android/material/color/utilities/DynamicColor;->foregroundTone(DD)D
+    invoke-static {v8, v9, v6, v7}, Lcom/google/android/material/color/utilities/DynamicColor;->foregroundTone(DD)D
 
     move-result-wide v14
 
-    invoke-static {v10, v11, v12, v13}, Lcom/google/android/material/color/utilities/DynamicColor;->foregroundTone(DD)D
+    invoke-static {v8, v9, v12, v13}, Lcom/google/android/material/color/utilities/DynamicColor;->foregroundTone(DD)D
 
-    move-result-wide v8
+    move-result-wide v3
 
     :cond_9
-    sub-double v1, v8, v14
+    sub-double v1, v3, v14
 
-    mul-double v1, v1, v22
+    mul-double/2addr v1, v10
 
     cmpg-double v1, v1, v18
 
     if-gez v1, :cond_a
 
-    mul-double v1, v18, v22
+    mul-double v1, v18, v10
 
-    add-double v12, v14, v1
+    add-double v30, v14, v1
 
-    const-wide/16 v8, 0x0
+    const-wide/16 v26, 0x0
 
-    const-wide/high16 v10, 0x4059000000000000L    # 100.0
+    const-wide/high16 v28, 0x4059000000000000L    # 100.0
 
-    invoke-static/range {v8 .. v13}, Lcom/google/android/material/color/utilities/MathUtils;->clampDouble(DDD)D
+    invoke-static/range {v26 .. v31}, Lcom/google/android/material/color/utilities/MathUtils;->clampDouble(DDD)D
 
-    move-result-wide v8
+    move-result-wide v3
 
-    sub-double v3, v8, v14
+    sub-double v6, v3, v14
 
-    mul-double v3, v3, v22
+    mul-double/2addr v6, v10
 
-    cmpg-double v3, v3, v18
+    cmpg-double v6, v6, v18
 
-    if-gez v3, :cond_a
+    if-gez v6, :cond_a
 
-    const-wide/high16 v26, 0x4059000000000000L    # 100.0
+    const-wide/high16 v28, 0x4059000000000000L    # 100.0
 
-    sub-double v28, v8, v1
+    sub-double v30, v3, v1
 
-    const-wide/16 v24, 0x0
+    const-wide/16 v26, 0x0
 
-    invoke-static/range {v24 .. v29}, Lcom/google/android/material/color/utilities/MathUtils;->clampDouble(DDD)D
+    invoke-static/range {v26 .. v31}, Lcom/google/android/material/color/utilities/MathUtils;->clampDouble(DDD)D
 
     move-result-wide v14
 
     :cond_a
-    const-wide/high16 v1, 0x4049000000000000L    # 50.0
+    cmpg-double v1, v22, v14
 
-    cmpg-double v3, v1, v14
+    if-gtz v1, :cond_c
 
-    const-wide/high16 v1, 0x404e000000000000L    # 60.0
+    cmpg-double v1, v14, v16
 
-    if-gtz v3, :cond_c
+    if-gez v1, :cond_c
 
-    cmpg-double v3, v14, v1
+    cmpl-double v1, v10, v20
 
-    if-gez v3, :cond_c
+    if-lez v1, :cond_b
 
-    const-wide/16 v3, 0x0
+    mul-double v18, v18, v10
 
-    cmpl-double v3, v22, v3
+    add-double v1, v18, v16
 
-    if-lez v3, :cond_b
-
-    mul-double v18, v18, v22
-
-    add-double v3, v18, v1
-
-    invoke-static {v8, v9, v3, v4}, Ljava/lang/Math;->max(DD)D
+    invoke-static {v3, v4, v1, v2}, Ljava/lang/Math;->max(DD)D
 
     move-result-wide v12
 
-    move-wide v14, v1
-
-    goto :goto_9
-
-    :cond_b
-    mul-double v18, v18, v22
-
-    const-wide v1, 0x4048800000000000L    # 49.0
-
-    add-double v3, v18, v1
-
-    invoke-static {v8, v9, v3, v4}, Ljava/lang/Math;->min(DD)D
-
-    move-result-wide v1
-
-    :goto_8
-    move-wide v12, v1
-
-    const-wide v14, 0x4048800000000000L    # 49.0
-
-    goto :goto_9
-
-    :cond_c
-    const-wide/high16 v3, 0x4049000000000000L    # 50.0
-
-    cmpg-double v3, v3, v8
-
-    if-gtz v3, :cond_10
-
-    cmpg-double v3, v8, v1
-
-    if-gez v3, :cond_10
-
-    if-eqz v7, :cond_e
-
-    const-wide/16 v3, 0x0
-
-    cmpl-double v3, v22, v3
-
-    if-lez v3, :cond_d
-
-    mul-double v18, v18, v22
-
-    add-double v3, v18, v1
-
-    invoke-static {v8, v9, v3, v4}, Ljava/lang/Math;->max(DD)D
-
-    move-result-wide v12
-
-    const-wide/high16 v14, 0x404e000000000000L    # 60.0
-
-    goto :goto_9
-
-    :cond_d
-    mul-double v18, v18, v22
-
-    const-wide v1, 0x4048800000000000L    # 49.0
-
-    add-double v3, v18, v1
-
-    invoke-static {v8, v9, v3, v4}, Ljava/lang/Math;->min(DD)D
-
-    move-result-wide v1
+    :goto_6
+    move-wide/from16 v14, v16
 
     goto :goto_8
 
-    :cond_e
-    const-wide/16 v3, 0x0
+    :cond_b
+    mul-double v18, v18, v10
 
-    cmpl-double v1, v22, v3
+    add-double v1, v18, v24
+
+    invoke-static {v3, v4, v1, v2}, Ljava/lang/Math;->min(DD)D
+
+    move-result-wide v1
+
+    :goto_7
+    move-wide v12, v1
+
+    move-wide/from16 v14, v24
+
+    goto :goto_8
+
+    :cond_c
+    cmpg-double v1, v22, v3
+
+    if-gtz v1, :cond_10
+
+    cmpg-double v1, v3, v16
+
+    if-gez v1, :cond_10
+
+    if-eqz v5, :cond_e
+
+    cmpl-double v1, v10, v20
+
+    if-lez v1, :cond_d
+
+    mul-double v18, v18, v10
+
+    add-double v1, v18, v16
+
+    invoke-static {v3, v4, v1, v2}, Ljava/lang/Math;->max(DD)D
+
+    move-result-wide v12
+
+    goto :goto_6
+
+    :cond_d
+    mul-double v18, v18, v10
+
+    add-double v1, v18, v24
+
+    invoke-static {v3, v4, v1, v2}, Ljava/lang/Math;->min(DD)D
+
+    move-result-wide v1
+
+    goto :goto_7
+
+    :cond_e
+    cmpl-double v1, v10, v20
 
     if-lez v1, :cond_f
 
-    const-wide/high16 v12, 0x404e000000000000L    # 60.0
+    move-wide/from16 v12, v16
 
-    goto :goto_9
+    goto :goto_8
 
     :cond_f
-    const-wide v12, 0x4048800000000000L    # 49.0
+    move-wide/from16 v12, v24
 
-    goto :goto_9
+    goto :goto_8
 
     :cond_10
-    move-wide v12, v8
+    move-wide v12, v3
 
-    :goto_9
+    :goto_8
     if-eqz v0, :cond_11
 
-    move-wide v12, v14
+    return-wide v14
 
     :cond_11
     return-wide v12
 
     :cond_12
-    move-wide v3, v4
+    move-wide/from16 v20, v4
 
-    iget-object v5, v0, Lcom/google/android/material/color/utilities/DynamicColor;->tone:Ljava/util/function/Function;
+    const-wide/high16 v16, 0x404e000000000000L    # 60.0
 
-    invoke-interface {v5, v1}, Ljava/util/function/Function;->apply(Ljava/lang/Object;)Ljava/lang/Object;
+    const-wide/high16 v22, 0x4049000000000000L    # 50.0
 
-    move-result-object v5
+    const-wide v24, 0x4048800000000000L    # 49.0
 
-    check-cast v5, Ljava/lang/Double;
+    iget-object v4, v0, Lcom/google/android/material/color/utilities/DynamicColor;->tone:Ljava/util/function/Function;
 
-    invoke-virtual {v5}, Ljava/lang/Double;->doubleValue()D
+    invoke-interface {v4, v1}, Ljava/util/function/Function;->apply(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-wide v5
+    move-result-object v4
+
+    check-cast v4, Ljava/lang/Double;
+
+    invoke-virtual {v4}, Ljava/lang/Double;->doubleValue()D
+
+    move-result-wide v4
 
     iget-object v7, v0, Lcom/google/android/material/color/utilities/DynamicColor;->background:Ljava/util/function/Function;
 
     if-nez v7, :cond_13
 
-    return-wide v5
+    return-wide v4
 
     :cond_13
     invoke-interface {v7, v1}, Ljava/util/function/Function;->apply(Ljava/lang/Object;)Ljava/lang/Object;
@@ -1196,74 +1178,68 @@
 
     iget-object v9, v0, Lcom/google/android/material/color/utilities/DynamicColor;->contrastCurve:Lcom/google/android/material/color/utilities/ContrastCurve;
 
-    iget-wide v10, v1, Lcom/google/android/material/color/utilities/DynamicScheme;->contrastLevel:D
+    iget-wide v12, v1, Lcom/google/android/material/color/utilities/DynamicScheme;->contrastLevel:D
 
-    invoke-virtual {v9, v10, v11}, Lcom/google/android/material/color/utilities/ContrastCurve;->getContrast(D)D
+    invoke-virtual {v9, v12, v13}, Lcom/google/android/material/color/utilities/ContrastCurve;->getContrast(D)D
 
-    move-result-wide v9
+    move-result-wide v12
 
-    invoke-static {v7, v8, v5, v6}, Lcom/google/android/material/color/utilities/Contrast;->ratioOfTones(DD)D
+    invoke-static {v7, v8, v4, v5}, Lcom/google/android/material/color/utilities/Contrast;->ratioOfTones(DD)D
 
-    move-result-wide v11
+    move-result-wide v14
 
-    cmpl-double v11, v11, v9
+    cmpl-double v9, v14, v12
 
-    if-ltz v11, :cond_14
+    if-ltz v9, :cond_14
 
-    goto :goto_a
+    goto :goto_9
 
     :cond_14
-    invoke-static {v7, v8, v9, v10}, Lcom/google/android/material/color/utilities/DynamicColor;->foregroundTone(DD)D
+    invoke-static {v7, v8, v12, v13}, Lcom/google/android/material/color/utilities/DynamicColor;->foregroundTone(DD)D
 
-    move-result-wide v5
+    move-result-wide v4
 
-    :goto_a
+    :goto_9
     if-eqz v2, :cond_15
 
-    invoke-static {v7, v8, v9, v10}, Lcom/google/android/material/color/utilities/DynamicColor;->foregroundTone(DD)D
+    invoke-static {v7, v8, v12, v13}, Lcom/google/android/material/color/utilities/DynamicColor;->foregroundTone(DD)D
 
-    move-result-wide v5
+    move-result-wide v4
 
     :cond_15
     iget-boolean v2, v0, Lcom/google/android/material/color/utilities/DynamicColor;->isBackground:Z
 
     if-eqz v2, :cond_17
 
-    const-wide/high16 v11, 0x4049000000000000L    # 50.0
-
-    cmpg-double v2, v11, v5
+    cmpg-double v2, v22, v4
 
     if-gtz v2, :cond_17
 
-    const-wide/high16 v11, 0x404e000000000000L    # 60.0
-
-    cmpg-double v2, v5, v11
+    cmpg-double v2, v4, v16
 
     if-gez v2, :cond_17
 
-    const-wide v13, 0x4048800000000000L    # 49.0
+    move-wide/from16 v14, v24
 
-    invoke-static {v13, v14, v7, v8}, Lcom/google/android/material/color/utilities/Contrast;->ratioOfTones(DD)D
+    invoke-static {v14, v15, v7, v8}, Lcom/google/android/material/color/utilities/Contrast;->ratioOfTones(DD)D
 
-    move-result-wide v5
+    move-result-wide v4
 
-    cmpl-double v2, v5, v9
+    cmpl-double v2, v4, v12
 
     if-ltz v2, :cond_16
 
-    move-wide v12, v13
-
-    goto :goto_b
+    goto :goto_a
 
     :cond_16
-    move-wide v12, v11
+    move-wide/from16 v14, v16
 
-    goto :goto_b
+    goto :goto_a
 
     :cond_17
-    move-wide v12, v5
+    move-wide v14, v4
 
-    :goto_b
+    :goto_a
     iget-object v2, v0, Lcom/google/android/material/color/utilities/DynamicColor;->secondBackground:Ljava/util/function/Function;
 
     if-eqz v2, :cond_20
@@ -1278,7 +1254,7 @@
 
     invoke-virtual {v2, v1}, Lcom/google/android/material/color/utilities/DynamicColor;->getTone(Lcom/google/android/material/color/utilities/DynamicScheme;)D
 
-    move-result-wide v5
+    move-result-wide v4
 
     iget-object v0, v0, Lcom/google/android/material/color/utilities/DynamicColor;->secondBackground:Ljava/util/function/Function;
 
@@ -1292,38 +1268,40 @@
 
     move-result-wide v0
 
-    invoke-static {v5, v6, v0, v1}, Ljava/lang/Math;->max(DD)D
+    invoke-static {v4, v5, v0, v1}, Ljava/lang/Math;->max(DD)D
 
     move-result-wide v7
 
-    invoke-static {v5, v6, v0, v1}, Ljava/lang/Math;->min(DD)D
+    const-wide/high16 v16, -0x4010000000000000L    # -1.0
 
-    move-result-wide v14
+    invoke-static {v4, v5, v0, v1}, Ljava/lang/Math;->min(DD)D
 
-    invoke-static {v7, v8, v12, v13}, Lcom/google/android/material/color/utilities/Contrast;->ratioOfTones(DD)D
+    move-result-wide v10
 
-    move-result-wide v16
+    invoke-static {v7, v8, v14, v15}, Lcom/google/android/material/color/utilities/Contrast;->ratioOfTones(DD)D
 
-    cmpl-double v2, v16, v9
+    move-result-wide v18
 
-    if-ltz v2, :cond_18
-
-    invoke-static {v14, v15, v12, v13}, Lcom/google/android/material/color/utilities/Contrast;->ratioOfTones(DD)D
-
-    move-result-wide v16
-
-    cmpl-double v2, v16, v9
+    cmpl-double v2, v18, v12
 
     if-ltz v2, :cond_18
 
-    return-wide v12
+    invoke-static {v10, v11, v14, v15}, Lcom/google/android/material/color/utilities/Contrast;->ratioOfTones(DD)D
+
+    move-result-wide v18
+
+    cmpl-double v2, v18, v12
+
+    if-ltz v2, :cond_18
+
+    goto :goto_c
 
     :cond_18
-    invoke-static {v7, v8, v9, v10}, Lcom/google/android/material/color/utilities/Contrast;->lighter(DD)D
+    invoke-static {v7, v8, v12, v13}, Lcom/google/android/material/color/utilities/Contrast;->lighter(DD)D
 
     move-result-wide v7
 
-    invoke-static {v14, v15, v9, v10}, Lcom/google/android/material/color/utilities/Contrast;->darker(DD)D
+    invoke-static {v10, v11, v12, v13}, Lcom/google/android/material/color/utilities/Contrast;->darker(DD)D
 
     move-result-wide v9
 
@@ -1331,35 +1309,33 @@
 
     invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    const-wide/high16 v11, -0x4010000000000000L    # -1.0
+    cmpl-double v11, v7, v16
 
-    cmpl-double v13, v7, v11
-
-    if-eqz v13, :cond_19
+    if-eqz v11, :cond_19
 
     invoke-static {v7, v8}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
-
-    move-result-object v14
-
-    invoke-virtual {v2, v14}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    :cond_19
-    cmpl-double v11, v9, v11
-
-    if-eqz v11, :cond_1a
-
-    invoke-static {v9, v10}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
     move-result-object v12
 
     invoke-virtual {v2, v12}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    :cond_19
+    cmpl-double v12, v9, v16
+
+    if-eqz v12, :cond_1a
+
+    invoke-static {v9, v10}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    move-result-object v13
+
+    invoke-virtual {v2, v13}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
     :cond_1a
-    invoke-static {v5, v6}, Lcom/google/android/material/color/utilities/DynamicColor;->tonePrefersLightForeground(D)Z
+    invoke-static {v4, v5}, Lcom/google/android/material/color/utilities/DynamicColor;->tonePrefersLightForeground(D)Z
 
-    move-result v5
+    move-result v4
 
-    if-nez v5, :cond_1e
+    if-nez v4, :cond_1e
 
     invoke-static {v0, v1}, Lcom/google/android/material/color/utilities/DynamicColor;->tonePrefersLightForeground(D)Z
 
@@ -1367,20 +1343,16 @@
 
     if-eqz v0, :cond_1b
 
-    goto :goto_d
+    goto :goto_b
 
     :cond_1b
     invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
 
     move-result v0
 
-    const/4 v1, 0x1
+    if-ne v0, v6, :cond_1c
 
-    if-ne v0, v1, :cond_1c
-
-    const/4 v0, 0x0
-
-    invoke-virtual {v2, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -1393,27 +1365,25 @@
     return-wide v0
 
     :cond_1c
-    if-nez v11, :cond_1d
+    if-nez v12, :cond_1d
 
-    move-wide v4, v3
-
-    goto :goto_c
+    return-wide v20
 
     :cond_1d
-    move-wide v4, v9
-
-    :goto_c
-    return-wide v4
+    return-wide v9
 
     :cond_1e
-    :goto_d
-    if-nez v13, :cond_1f
+    :goto_b
+    if-nez v11, :cond_1f
 
-    const-wide/high16 v7, 0x4059000000000000L    # 100.0
+    const-wide/high16 v0, 0x4059000000000000L    # 100.0
+
+    return-wide v0
 
     :cond_1f
     return-wide v7
 
     :cond_20
-    return-wide v12
+    :goto_c
+    return-wide v14
 .end method

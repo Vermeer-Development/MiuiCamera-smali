@@ -53,7 +53,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/concurrent/CopyOnWriteArrayList<",
-            "Lm3/C;",
+            "Lo3/z;",
             ">;"
         }
     .end annotation
@@ -75,7 +75,7 @@
 
 .field public volatile n:Z
 
-.field public o:Lm3/q;
+.field public o:Lo3/o;
 
 .field public p:Lmiuix/appcompat/app/AlertDialog;
 
@@ -352,7 +352,7 @@
 
     const-string v1, ", positionInAdapter: "
 
-    invoke-static {p1, p0, v0, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -376,31 +376,31 @@
 
     move-result-object p0
 
-    new-instance v0, Ls0/d;
+    new-instance v0, Lm3/r;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x3
 
-    invoke-direct {v0, v1}, Ls0/d;-><init>(I)V
+    invoke-direct {v0, v1}, Lm3/r;-><init>(I)V
 
     invoke-interface {p0, v0}, Ljava/util/stream/Stream;->map(Ljava/util/function/Function;)Ljava/util/stream/Stream;
 
     move-result-object p0
 
-    new-instance v0, LH0/c;
+    new-instance v0, LL5/a;
 
-    const/4 v1, 0x5
+    const/4 v1, 0x3
 
-    invoke-direct {v0, v1}, LH0/c;-><init>(I)V
+    invoke-direct {v0, v1}, LL5/a;-><init>(I)V
 
     invoke-interface {p0, v0}, Ljava/util/stream/Stream;->filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
 
     move-result-object p0
 
-    new-instance v0, LA/W1;
+    new-instance v0, LL5/b;
 
-    const/4 v1, 0x7
+    const/4 v1, 0x4
 
-    invoke-direct {v0, v1}, LA/W1;-><init>(I)V
+    invoke-direct {v0, v1}, LL5/b;-><init>(I)V
 
     invoke-interface {p0, v0}, Ljava/util/stream/Stream;->anyMatch(Ljava/util/function/Predicate;)Z
 
@@ -408,7 +408,7 @@
 
     const-string v0, "isAnyVideoPlaying: "
 
-    invoke-static {v0, p0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v0, p0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v0
 
@@ -456,21 +456,21 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/a;
+    new-instance v1, LU0/c;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x4
 
-    invoke-direct {v1, v2}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/a;-><init>(I)V
+    invoke-direct {v1, v2}, LU0/c;-><init>(I)V
 
     invoke-interface {v0, v1}, Ljava/util/stream/Stream;->filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
 
     move-result-object v0
 
-    new-instance v1, LA/h;
+    new-instance v1, Lnb/b;
 
-    const/16 v2, 0x19
+    const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2}, LA/h;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lnb/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
@@ -480,11 +480,11 @@
 
     move-result-object p0
 
-    new-instance v0, Ld1/a;
+    new-instance v0, Lcom/android/camera/features/mode/capture/d;
 
-    const/16 v1, 0x9
+    const/16 v1, 0x1b
 
-    invoke-direct {v0, v1}, Ld1/a;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/capture/d;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -520,13 +520,13 @@
 
     invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p1, Lcom/android/camera/litegallery/a;->i:Lcom/android/camera/litegallery/RecyclerBaseItemHolder;
+    iget-object v0, p1, Lcom/android/camera/litegallery/a;->e:Lcom/android/camera/litegallery/RecyclerBaseItemHolder;
 
     if-eqz v0, :cond_0
 
     invoke-interface {v0}, Lcom/android/camera/litegallery/a$a;->b()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -549,7 +549,6 @@
 
     invoke-static {v3, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -582,41 +581,41 @@
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/fragment/C;
+    new-instance v0, LAc/Y;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x4
 
-    invoke-direct {v0, p1, v1}, Lcom/android/camera/fragment/C;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LAc/Y;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {p0, v0}, Ljava/util/stream/Stream;->filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
 
     move-result-object p0
 
-    new-instance p1, LA/t;
+    new-instance p1, LC/j;
 
-    const/16 v0, 0x1d
+    const/16 v0, 0x1a
 
-    invoke-direct {p1, v0}, LA/t;-><init>(I)V
+    invoke-direct {p1, v0}, LC/j;-><init>(I)V
 
     invoke-interface {p0, p1}, Ljava/util/stream/Stream;->map(Ljava/util/function/Function;)Ljava/util/stream/Stream;
 
     move-result-object p0
 
-    new-instance p1, LL0/M;
+    new-instance p1, LJ0/b;
 
-    const/4 v0, 0x7
+    const/4 v0, 0x3
 
-    invoke-direct {p1, v0}, LL0/M;-><init>(I)V
+    invoke-direct {p1, v0}, LJ0/b;-><init>(I)V
 
     invoke-interface {p0, p1}, Ljava/util/stream/Stream;->filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
 
     move-result-object p0
 
-    new-instance p1, Lm3/i;
+    new-instance p1, Le2/h;
 
-    const/4 v0, 0x0
+    const/16 v0, 0xb
 
-    invoke-direct {p1, v0}, Lm3/i;-><init>(I)V
+    invoke-direct {p1, v0}, Le2/h;-><init>(I)V
 
     invoke-interface {p0, p1}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
@@ -632,11 +631,11 @@
 
     move-result-object p0
 
-    new-instance v0, LA/L;
+    new-instance v0, Lgd/b;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, p1, p2, v1}, LA/L;-><init>(Ljava/lang/Object;ZI)V
+    invoke-direct {v0, p1, p2, v1}, Lgd/b;-><init>(Ljava/lang/Object;ZI)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -671,12 +670,11 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/litegallery/GalleryContainerManager;->l(Lcom/android/camera/litegallery/a;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {p1}, Lcom/android/camera/litegallery/b;->a(Lcom/android/camera/litegallery/a;)Ljava/util/concurrent/CompletableFuture;
 
-    :goto_0
     return-void
 .end method
 
@@ -701,11 +699,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/b;
+    new-instance v1, LN0/F;
 
-    const/4 v2, 0x2
+    const/16 v2, 0x8
 
-    invoke-direct {v1, v2, p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LN0/F;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -735,7 +733,7 @@
 
     invoke-virtual {p0, p1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x0
@@ -748,7 +746,6 @@
 
     invoke-static {p1, v0, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -759,7 +756,7 @@
 
     new-array v1, v0, [Ljava/lang/Object;
 
-    const-string/jumbo v2, "showDeleteDialog"
+    const-string v2, "showDeleteDialog"
 
     sget-object v3, Lcom/android/camera/litegallery/GalleryContainerManager;->s:Ljava/lang/String;
 
@@ -780,41 +777,41 @@
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/litegallery/GalleryContainerManager;->b()V
 
-    sget v0, Lm3/B;->gallery_delete_dialog_title:I
+    sget v0, Lo3/y;->gallery_delete_dialog_title:I
 
     invoke-virtual {p2, v0}, Landroid/app/Activity;->getString(I)Ljava/lang/String;
 
     move-result-object v2
 
-    sget v0, Lm3/B;->gallery_delete_dialog_msg:I
+    sget v0, Lo3/y;->gallery_delete_dialog_msg:I
 
     invoke-virtual {p2, v0}, Landroid/app/Activity;->getString(I)Ljava/lang/String;
 
     move-result-object v3
 
-    sget v0, Lm3/B;->gallery_delete_dialog_confirm:I
+    sget v0, Lo3/y;->gallery_delete_dialog_confirm:I
 
     invoke-virtual {p2, v0}, Landroid/app/Activity;->getString(I)Ljava/lang/String;
 
     move-result-object v4
 
-    new-instance v5, LA/l1;
+    new-instance v5, LD2/a;
 
     const/16 v0, 0xd
 
-    invoke-direct {v5, v0, p0, p1}, LA/l1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v5, v0, p0, p1}, LD2/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    sget p1, Lm3/B;->dialog_button_cancel:I
+    sget p1, Lo3/y;->dialog_button_cancel:I
 
     invoke-virtual {p2, p1}, Landroid/app/Activity;->getString(I)Ljava/lang/String;
 
     move-result-object v8
 
-    new-instance v9, LUc/a;
+    new-instance v9, LC3/K;
 
-    const/4 p1, 0x4
+    const/4 p1, 0x1
 
-    invoke-direct {v9, p1}, LUc/a;-><init>(I)V
+    invoke-direct {v9, p1}, LC3/K;-><init>(I)V
 
     const/4 v6, 0x0
 
@@ -822,17 +819,17 @@
 
     move-object v1, p2
 
-    invoke-static/range {v1 .. v9}, Ljc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
+    invoke-static/range {v1 .. v9}, Llc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
 
     move-result-object p1
 
     iput-object p1, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->p:Lmiuix/appcompat/app/AlertDialog;
 
-    new-instance p2, Lkd/a;
+    new-instance p2, LX1/B;
 
-    const/4 v0, 0x1
+    const/4 v0, 0x2
 
-    invoke-direct {p2, p0, v0}, Lkd/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LX1/B;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Landroid/app/Dialog;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
 
@@ -842,7 +839,7 @@
     :goto_0
     new-instance p0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo p2, "showDeleteDialog activity == null || activity.isDestroyed(), item: "
+    const-string p2, "showDeleteDialog activity == null || activity.isDestroyed(), item: "
 
     invoke-direct {p0, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -862,7 +859,7 @@
 .method public final o()V
     .locals 0
 
-    sget-object p0, Lm3/g;->a:Ljava/lang/String;
+    sget-object p0, Lo3/g;->a:Ljava/lang/String;
 
     return-void
 .end method
@@ -906,327 +903,333 @@
 .end method
 
 .method public onStart()V
-    .locals 10
+    .locals 12
     .annotation runtime Landroidx/lifecycle/OnLifecycleEvent;
         value = .enum Landroidx/lifecycle/Lifecycle$Event;->ON_START:Landroidx/lifecycle/Lifecycle$Event;
     .end annotation
 
-    const/16 v0, 0xb
+    const/4 v0, 0x6
 
-    const/4 v1, 0x4
+    const/4 v1, 0x3
 
-    const/4 v2, 0x5
+    const/4 v2, 0x7
 
-    const/4 v3, 0x0
+    const/4 v3, 0x5
 
-    new-array v4, v3, [Ljava/lang/Object;
+    const/4 v4, 0x0
 
-    const-string v5, "onStart"
+    new-array v5, v4, [Ljava/lang/Object;
 
-    sget-object v6, Lcom/android/camera/litegallery/GalleryContainerManager;->s:Ljava/lang/String;
+    const-string v6, "onStart"
 
-    invoke-static {v6, v5, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    sget-object v7, Lcom/android/camera/litegallery/GalleryContainerManager;->s:Ljava/lang/String;
 
-    sget-object v4, Lcom/android/camera/litegallery/GalleryContainerManager;->s:Ljava/lang/String;
+    invoke-static {v7, v6, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-array v5, v3, [Ljava/lang/Object;
+    sget-object v5, Lcom/android/camera/litegallery/GalleryContainerManager;->s:Ljava/lang/String;
 
-    const-string v7, "init"
+    new-array v6, v4, [Ljava/lang/Object;
 
-    invoke-static {v4, v7, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    const-string v8, "init"
 
-    iget-boolean v5, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->n:Z
+    invoke-static {v5, v8, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    if-eqz v5, :cond_0
+    iget-boolean v6, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->n:Z
+
+    if-eqz v6, :cond_0
 
     const-string v0, "already init"
 
-    new-array v1, v3, [Ljava/lang/Object;
+    new-array v2, v4, [Ljava/lang/Object;
 
-    invoke-static {v4, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     goto/16 :goto_1
 
     :cond_0
-    new-instance v5, Ljava/lang/StringBuilder;
+    new-instance v6, Ljava/lang/StringBuilder;
 
-    const-string v7, "mIsOpen "
+    const-string v8, "mIsOpen "
 
-    invoke-direct {v5, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v6, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-boolean v7, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->l:Z
+    iget-boolean v8, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->l:Z
 
-    invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v8}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v6
 
-    new-array v7, v3, [Ljava/lang/Object;
+    new-array v8, v4, [Ljava/lang/Object;
 
-    invoke-static {v4, v5, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, v6, v8}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-boolean v5, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->l:Z
+    iget-boolean v6, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->l:Z
 
-    if-nez v5, :cond_1
+    if-nez v6, :cond_1
 
     const-string v0, "init: not open"
 
-    new-array v1, v3, [Ljava/lang/Object;
+    new-array v2, v4, [Ljava/lang/Object;
 
-    invoke-static {v4, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     goto/16 :goto_1
 
     :cond_1
-    const/4 v5, 0x1
+    const/4 v6, 0x1
 
-    iput-boolean v5, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->n:Z
+    iput-boolean v6, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->n:Z
 
-    new-instance v7, Landroid/os/HandlerThread;
+    new-instance v8, Landroid/os/HandlerThread;
 
-    const-string v8, "REAL_JPEG_LISTENER"
+    const-string v9, "REAL_JPEG_LISTENER"
 
-    invoke-direct {v7, v8}, Landroid/os/HandlerThread;-><init>(Ljava/lang/String;)V
+    invoke-direct {v8, v9}, Landroid/os/HandlerThread;-><init>(Ljava/lang/String;)V
 
-    iput-object v7, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->g:Landroid/os/HandlerThread;
+    iput-object v8, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->g:Landroid/os/HandlerThread;
 
-    invoke-virtual {v7}, Ljava/lang/Thread;->start()V
+    invoke-virtual {v8}, Ljava/lang/Thread;->start()V
 
-    new-instance v7, Landroid/os/Handler;
+    new-instance v8, Landroid/os/Handler;
 
-    iget-object v8, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->g:Landroid/os/HandlerThread;
+    iget-object v9, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->g:Landroid/os/HandlerThread;
 
-    invoke-virtual {v8}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
+    invoke-virtual {v9}, Landroid/os/HandlerThread;->getLooper()Landroid/os/Looper;
 
-    move-result-object v8
+    move-result-object v9
 
-    invoke-direct {v7, v8}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+    invoke-direct {v8, v9}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
 
-    iput-object v7, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->h:Landroid/os/Handler;
+    iput-object v8, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->h:Landroid/os/Handler;
 
     invoke-static {}, Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
 
-    move-result-object v7
+    move-result-object v8
 
-    invoke-virtual {v7}, Ljava/lang/Runtime;->availableProcessors()I
+    invoke-virtual {v8}, Ljava/lang/Runtime;->availableProcessors()I
 
-    move-result v7
+    move-result v8
 
-    const/4 v8, 0x7
+    if-ge v8, v2, :cond_2
 
-    if-ge v7, v8, :cond_2
+    move v9, v2
 
     goto :goto_0
 
     :cond_2
-    move v8, v7
+    move v9, v8
 
     :goto_0
-    const-string v9, "availableProcessors: "
+    const-string v10, "availableProcessors: "
 
-    invoke-static {v7, v9}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v10, v8}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
-    move-result-object v7
+    move-result-object v8
 
-    new-array v9, v3, [Ljava/lang/Object;
+    new-array v10, v4, [Ljava/lang/Object;
 
-    invoke-static {v4, v7, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v5, v8, v10}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-instance v4, LA/l3;
+    new-instance v5, LC/L2;
 
-    const-string v7, "LiteGalleryLoader"
+    const-string v8, "LiteGalleryLoader"
 
-    invoke-direct {v4, v7, v2}, LA/l3;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v5, v8, v3}, LC/L2;-><init>(Ljava/lang/String;I)V
 
-    invoke-static {v8, v4}, Ljava/util/concurrent/Executors;->newFixedThreadPool(ILjava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
+    invoke-static {v9, v5}, Ljava/util/concurrent/Executors;->newFixedThreadPool(ILjava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
 
-    move-result-object v4
+    move-result-object v5
 
-    iput-object v4, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->k:Ljava/util/concurrent/ExecutorService;
+    iput-object v5, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->k:Ljava/util/concurrent/ExecutorService;
 
-    sget-object v4, Lm3/l;->a:Ljava/lang/String;
+    sget-object v5, Lo3/l;->a:Ljava/lang/String;
 
     invoke-static {}, Lcom/android/camera/litegallery/GalleryContainerManager;->d()Lcom/android/camera/litegallery/GalleryContainerManager;
 
-    move-result-object v4
-
-    iget-object v4, v4, Lcom/android/camera/litegallery/GalleryContainerManager;->k:Ljava/util/concurrent/ExecutorService;
-
-    new-instance v7, Lcom/android/camera/module/c;
-
-    const/4 v8, 0x3
-
-    invoke-direct {v7, v8}, Lcom/android/camera/module/c;-><init>(I)V
-
-    invoke-interface {v4, v7}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
-
-    new-instance v4, Lm3/q;
-
-    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
-
-    new-instance v7, Ljava/util/LinkedList;
-
-    invoke-direct {v7}, Ljava/util/LinkedList;-><init>()V
-
-    iput-object v7, v4, Lm3/q;->f:Ljava/util/LinkedList;
-
-    new-instance v7, LA/l3;
-
-    const-string v8, "GalleryThumbnailLoader"
-
-    invoke-direct {v7, v8, v2}, LA/l3;-><init>(Ljava/lang/String;I)V
-
-    invoke-static {v7}, Lio/reactivex/plugins/RxJavaPlugins;->createSingleScheduler(Ljava/util/concurrent/ThreadFactory;)Lio/reactivex/Scheduler;
-
-    move-result-object v7
-
-    iput-object v7, v4, Lm3/q;->c:Lio/reactivex/Scheduler;
-
-    new-instance v7, LH1/d;
-
-    const/16 v8, 0x8
-
-    invoke-direct {v7, v4, v8}, LH1/d;-><init>(Ljava/lang/Object;I)V
-
-    sget-object v8, Lio/reactivex/BackpressureStrategy;->LATEST:Lio/reactivex/BackpressureStrategy;
-
-    invoke-static {v7, v8}, Lio/reactivex/Flowable;->create(Lio/reactivex/FlowableOnSubscribe;Lio/reactivex/BackpressureStrategy;)Lio/reactivex/Flowable;
-
-    move-result-object v7
-
-    sget-object v8, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
-
-    invoke-virtual {v7, v8}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
-
-    move-result-object v7
-
-    new-instance v9, LN2/d;
-
-    invoke-direct {v9, v4, v1}, LN2/d;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v7, v9}, Lio/reactivex/Flowable;->doOnNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
-
-    move-result-object v7
-
-    invoke-virtual {v7}, Lio/reactivex/Flowable;->onBackpressureLatest()Lio/reactivex/Flowable;
-
-    move-result-object v7
-
-    iget-object v9, v4, Lm3/q;->c:Lio/reactivex/Scheduler;
-
-    invoke-virtual {v7, v9, v3, v5}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;ZI)Lio/reactivex/Flowable;
-
     move-result-object v5
 
-    new-instance v7, LI2/b;
+    iget-object v5, v5, Lcom/android/camera/litegallery/GalleryContainerManager;->k:Ljava/util/concurrent/ExecutorService;
 
-    invoke-direct {v7, v4, v2}, LI2/b;-><init>(Ljava/lang/Object;I)V
+    new-instance v8, LC3/w0;
 
-    invoke-virtual {v5, v7}, Lio/reactivex/Flowable;->doOnNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
+    invoke-direct {v8, v1}, LC3/w0;-><init>(I)V
 
-    move-result-object v5
+    invoke-interface {v5, v8}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    invoke-virtual {v5, v8}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+    new-instance v5, Lo3/o;
 
-    move-result-object v5
+    invoke-direct {v5}, Ljava/lang/Object;-><init>()V
 
-    new-instance v7, LB3/e;
+    new-instance v8, Ljava/util/LinkedList;
 
-    invoke-direct {v7, v4, v0}, LB3/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v8}, Ljava/util/LinkedList;-><init>()V
 
-    invoke-virtual {v5, v7}, Lio/reactivex/Flowable;->doOnNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
+    iput-object v8, v5, Lo3/o;->f:Ljava/util/LinkedList;
 
-    move-result-object v5
+    new-instance v8, LC/L2;
 
-    new-instance v7, LA/r3;
+    const-string v9, "GalleryThumbnailLoader"
 
-    invoke-direct {v7, v4, v0}, LA/r3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v8, v9, v3}, LC/L2;-><init>(Ljava/lang/String;I)V
 
-    invoke-virtual {v5, v7}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v8}, Lio/reactivex/plugins/RxJavaPlugins;->createSingleScheduler(Ljava/util/concurrent/ThreadFactory;)Lio/reactivex/Scheduler;
+
+    move-result-object v8
+
+    iput-object v8, v5, Lo3/o;->c:Lio/reactivex/Scheduler;
+
+    new-instance v8, LAc/i;
+
+    invoke-direct {v8, v5}, LAc/i;-><init>(Ljava/lang/Object;)V
+
+    sget-object v9, Lio/reactivex/BackpressureStrategy;->LATEST:Lio/reactivex/BackpressureStrategy;
+
+    invoke-static {v8, v9}, Lio/reactivex/Flowable;->create(Lio/reactivex/FlowableOnSubscribe;Lio/reactivex/BackpressureStrategy;)Lio/reactivex/Flowable;
+
+    move-result-object v8
+
+    sget-object v9, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
+
+    invoke-virtual {v8, v9}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+
+    move-result-object v8
+
+    new-instance v10, LG2/f;
+
+    const/16 v11, 0xb
+
+    invoke-direct {v10, v5, v11}, LG2/f;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v8, v10}, Lio/reactivex/Flowable;->doOnNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Lio/reactivex/Flowable;->onBackpressureLatest()Lio/reactivex/Flowable;
+
+    move-result-object v8
+
+    iget-object v10, v5, Lo3/o;->c:Lio/reactivex/Scheduler;
+
+    invoke-virtual {v8, v10, v4, v6}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;ZI)Lio/reactivex/Flowable;
+
+    move-result-object v6
+
+    new-instance v8, LRd/b;
+
+    invoke-direct {v8, v5, v0}, LRd/b;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v6, v8}, Lio/reactivex/Flowable;->doOnNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
+
+    move-result-object v6
+
+    invoke-virtual {v6, v9}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+
+    move-result-object v6
+
+    new-instance v8, LI1/f;
+
+    invoke-direct {v8, v5, v0}, LI1/f;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v6, v8}, Lio/reactivex/Flowable;->doOnNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
 
     move-result-object v0
 
-    iput-object v0, v4, Lm3/q;->b:Lio/reactivex/disposables/Disposable;
+    new-instance v6, LC3/i2;
 
-    new-instance v0, LEa/b;
+    const/16 v8, 0x9
 
-    invoke-direct {v0, v4, v2}, LEa/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v6, v5, v8}, LC3/i2;-><init>(Ljava/lang/Object;I)V
 
-    sget-object v5, Lio/reactivex/BackpressureStrategy;->MISSING:Lio/reactivex/BackpressureStrategy;
-
-    invoke-static {v0, v5}, Lio/reactivex/Flowable;->create(Lio/reactivex/FlowableOnSubscribe;Lio/reactivex/BackpressureStrategy;)Lio/reactivex/Flowable;
+    invoke-virtual {v0, v6}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
     move-result-object v0
 
-    invoke-virtual {v0, v8}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+    iput-object v0, v5, Lo3/o;->b:Lio/reactivex/disposables/Disposable;
+
+    new-instance v0, LAc/e;
+
+    const/16 v6, 0xc
+
+    invoke-direct {v0, v5, v6}, LAc/e;-><init>(Ljava/lang/Object;I)V
+
+    sget-object v6, Lio/reactivex/BackpressureStrategy;->MISSING:Lio/reactivex/BackpressureStrategy;
+
+    invoke-static {v0, v6}, Lio/reactivex/Flowable;->create(Lio/reactivex/FlowableOnSubscribe;Lio/reactivex/BackpressureStrategy;)Lio/reactivex/Flowable;
 
     move-result-object v0
 
-    iget-object v5, v4, Lm3/q;->c:Lio/reactivex/Scheduler;
-
-    invoke-virtual {v0, v5}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+    invoke-virtual {v0, v9}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
 
     move-result-object v0
 
-    new-instance v5, LG3/c;
+    iget-object v6, v5, Lo3/o;->c:Lio/reactivex/Scheduler;
 
-    invoke-direct {v5, v4, v2}, LG3/c;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v5}, Lio/reactivex/Flowable;->doOnNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
+    invoke-virtual {v0, v6}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
 
     move-result-object v0
 
-    invoke-virtual {v0, v8}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+    new-instance v6, LI3/c;
+
+    const/4 v8, 0x4
+
+    invoke-direct {v6, v5, v8}, LI3/c;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v6}, Lio/reactivex/Flowable;->doOnNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
 
     move-result-object v0
 
-    new-instance v5, LH2/c;
-
-    invoke-direct {v5, v4, v2}, LH2/c;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v5}, Lio/reactivex/Flowable;->doOnNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
+    invoke-virtual {v0, v9}, Lio/reactivex/Flowable;->observeOn(Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
 
     move-result-object v0
 
-    new-instance v2, LSc/c;
+    new-instance v6, LC/Q1;
 
-    invoke-direct {v2, v4, v1}, LSc/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v6, v5, v3}, LC/Q1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-virtual {v0, v2}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
+    invoke-virtual {v0, v6}, Lio/reactivex/Flowable;->doOnNext(Lio/reactivex/functions/Consumer;)Lio/reactivex/Flowable;
 
     move-result-object v0
 
-    iput-object v0, v4, Lm3/q;->e:Lio/reactivex/disposables/Disposable;
+    new-instance v6, LC/M0;
 
-    iput-object v4, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->o:Lm3/q;
+    invoke-direct {v6, v5, v2}, LC/M0;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {v0, v6}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
+
+    move-result-object v0
+
+    iput-object v0, v5, Lo3/o;->e:Lio/reactivex/disposables/Disposable;
+
+    iput-object v5, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->o:Lo3/o;
 
     :goto_1
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "checkValid mFirstOpenDate : "
+    const-string v2, "checkValid mFirstOpenDate : "
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-wide v1, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->r:J
+    iget-wide v5, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->r:J
 
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    new-array v1, v3, [Ljava/lang/Object;
+    new-array v2, v4, [Ljava/lang/Object;
 
-    invoke-static {v6, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v7, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-boolean v3, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->j:Z
+    iput-boolean v4, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->j:Z
 
-    iget-wide v0, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->r:J
+    iget-wide v5, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->r:J
 
-    const-wide/16 v4, 0x0
+    const-wide/16 v8, 0x0
 
-    cmp-long v0, v0, v4
+    cmp-long v0, v5, v8
 
     if-lez v0, :cond_6
 
@@ -1238,46 +1241,46 @@
 
     if-lez v0, :cond_6
 
-    iget-wide v0, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->r:J
+    iget-wide v5, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->r:J
 
-    new-array v2, v3, [Ljava/lang/Object;
+    new-array v0, v4, [Ljava/lang/Object;
 
-    sget-object v4, Lcom/android/camera/litegallery/b;->a:Ljava/lang/String;
+    sget-object v2, Lcom/android/camera/litegallery/b;->a:Ljava/lang/String;
 
-    const-string v5, "getAllMatchIdAsync"
+    const-string v8, "getAllMatchIdAsync"
 
-    invoke-static {v4, v5, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v8, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-static {}, Lcom/android/camera/litegallery/GalleryContainerManager;->d()Lcom/android/camera/litegallery/GalleryContainerManager;
 
-    move-result-object v2
+    move-result-object v0
 
-    iget-object v2, v2, Lcom/android/camera/litegallery/GalleryContainerManager;->k:Ljava/util/concurrent/ExecutorService;
+    iget-object v0, v0, Lcom/android/camera/litegallery/GalleryContainerManager;->k:Ljava/util/concurrent/ExecutorService;
 
-    if-eqz v2, :cond_4
+    if-eqz v0, :cond_4
 
-    invoke-interface {v2}, Ljava/util/concurrent/ExecutorService;->isShutdown()Z
+    invoke-interface {v0}, Ljava/util/concurrent/ExecutorService;->isShutdown()Z
 
-    move-result v5
+    move-result v8
 
-    if-eqz v5, :cond_3
+    if-eqz v8, :cond_3
 
     goto :goto_2
 
     :cond_3
-    new-instance v4, Lm3/s;
+    new-instance v2, Lo3/q;
 
-    invoke-direct {v4, v0, v1}, Lm3/s;-><init>(J)V
+    invoke-direct {v2, v5, v6}, Lo3/q;-><init>(J)V
 
-    invoke-static {v4, v2}, Ljava/util/concurrent/CompletableFuture;->supplyAsync(Ljava/util/function/Supplier;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture;
+    invoke-static {v2, v0}, Ljava/util/concurrent/CompletableFuture;->supplyAsync(Ljava/util/function/Supplier;Ljava/util/concurrent/Executor;)Ljava/util/concurrent/CompletableFuture;
 
     move-result-object v0
 
-    new-instance v1, Lm3/t;
+    new-instance v2, Lk2/l;
 
-    invoke-direct {v1, v3}, Lm3/t;-><init>(I)V
+    invoke-direct {v2, v1}, Lk2/l;-><init>(I)V
 
-    invoke-virtual {v0, v1}, Ljava/util/concurrent/CompletableFuture;->exceptionally(Ljava/util/function/Function;)Ljava/util/concurrent/CompletableFuture;
+    invoke-virtual {v0, v2}, Ljava/util/concurrent/CompletableFuture;->exceptionally(Ljava/util/function/Function;)Ljava/util/concurrent/CompletableFuture;
 
     move-result-object v0
 
@@ -1287,9 +1290,9 @@
     :goto_2
     const-string v0, "getAllMatchIdAsync executor == null || executor.isShutdown()"
 
-    new-array v1, v3, [Ljava/lang/Object;
+    new-array v1, v4, [Ljava/lang/Object;
 
-    invoke-static {v4, v0, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     const/4 v0, 0x0
 
@@ -1310,29 +1313,26 @@
 
     check-cast v0, Ljava/util/concurrent/CompletableFuture;
 
-    new-instance v1, Lg5/e;
+    new-instance v1, Lcom/xiaomi/milive/mode/d;
 
-    const/4 v2, 0x2
-
-    invoke-direct {v1, p0, v2}, Lg5/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v3}, Lcom/xiaomi/milive/mode/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/concurrent/CompletableFuture;->thenAccept(Ljava/util/function/Consumer;)Ljava/util/concurrent/CompletableFuture;
 
-    goto :goto_4
+    return-void
 
     :cond_5
-    new-array p0, v3, [Ljava/lang/Object;
+    new-array p0, v4, [Ljava/lang/Object;
 
     const-string v0, "checkValid future is null"
 
-    invoke-static {v6, v0, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v7, v0, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_4
+    return-void
 
     :cond_6
     invoke-virtual {p0}, Lcom/android/camera/litegallery/GalleryContainerManager;->g()V
 
-    :goto_4
     return-void
 .end method
 
@@ -1352,7 +1352,7 @@
 
     const-string v4, "mIsOpen "
 
-    invoke-static {v0, v3, v2, v4}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v3, v2, v4}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 
@@ -1416,7 +1416,7 @@
 
     invoke-static {v0, p0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iput-boolean v1, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->n:Z
@@ -1436,11 +1436,11 @@
 
     iget-object v0, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->h:Landroid/os/Handler;
 
-    new-instance v1, LA/B2;
+    new-instance v1, LC/V;
 
-    const/16 v2, 0x1a
+    const/16 v2, 0x16
 
-    invoke-direct {v1, p0, v2}, LA/B2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/V;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1455,20 +1455,20 @@
     :cond_3
     iput-object v3, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->h:Landroid/os/Handler;
 
-    iget-object v0, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->o:Lm3/q;
+    iget-object v0, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->o:Lo3/o;
 
     if-eqz v0, :cond_9
 
-    iget-object v1, v0, Lm3/q;->a:Lio/reactivex/FlowableEmitter;
+    iget-object v1, v0, Lo3/o;->a:Lio/reactivex/FlowableEmitter;
 
     if-eqz v1, :cond_4
 
     invoke-interface {v1}, Lio/reactivex/Emitter;->onComplete()V
 
     :cond_4
-    iput-object v3, v0, Lm3/q;->a:Lio/reactivex/FlowableEmitter;
+    iput-object v3, v0, Lo3/o;->a:Lio/reactivex/FlowableEmitter;
 
-    iget-object v1, v0, Lm3/q;->b:Lio/reactivex/disposables/Disposable;
+    iget-object v1, v0, Lo3/o;->b:Lio/reactivex/disposables/Disposable;
 
     if-eqz v1, :cond_5
 
@@ -1478,23 +1478,23 @@
 
     if-nez v1, :cond_5
 
-    iget-object v1, v0, Lm3/q;->b:Lio/reactivex/disposables/Disposable;
+    iget-object v1, v0, Lo3/o;->b:Lio/reactivex/disposables/Disposable;
 
     invoke-interface {v1}, Lio/reactivex/disposables/Disposable;->dispose()V
 
     :cond_5
-    iput-object v3, v0, Lm3/q;->b:Lio/reactivex/disposables/Disposable;
+    iput-object v3, v0, Lo3/o;->b:Lio/reactivex/disposables/Disposable;
 
-    iget-object v1, v0, Lm3/q;->d:Lio/reactivex/FlowableEmitter;
+    iget-object v1, v0, Lo3/o;->d:Lio/reactivex/FlowableEmitter;
 
     if-eqz v1, :cond_6
 
     invoke-interface {v1}, Lio/reactivex/Emitter;->onComplete()V
 
     :cond_6
-    iput-object v3, v0, Lm3/q;->d:Lio/reactivex/FlowableEmitter;
+    iput-object v3, v0, Lo3/o;->d:Lio/reactivex/FlowableEmitter;
 
-    iget-object v1, v0, Lm3/q;->e:Lio/reactivex/disposables/Disposable;
+    iget-object v1, v0, Lo3/o;->e:Lio/reactivex/disposables/Disposable;
 
     if-eqz v1, :cond_7
 
@@ -1504,29 +1504,28 @@
 
     if-nez v1, :cond_7
 
-    iget-object v1, v0, Lm3/q;->e:Lio/reactivex/disposables/Disposable;
+    iget-object v1, v0, Lo3/o;->e:Lio/reactivex/disposables/Disposable;
 
     invoke-interface {v1}, Lio/reactivex/disposables/Disposable;->dispose()V
 
     :cond_7
-    iput-object v3, v0, Lm3/q;->e:Lio/reactivex/disposables/Disposable;
+    iput-object v3, v0, Lo3/o;->e:Lio/reactivex/disposables/Disposable;
 
-    iget-object v1, v0, Lm3/q;->c:Lio/reactivex/Scheduler;
+    iget-object v1, v0, Lo3/o;->c:Lio/reactivex/Scheduler;
 
     if-eqz v1, :cond_8
 
     invoke-virtual {v1}, Lio/reactivex/Scheduler;->shutdown()V
 
     :cond_8
-    iput-object v3, v0, Lm3/q;->c:Lio/reactivex/Scheduler;
+    iput-object v3, v0, Lo3/o;->c:Lio/reactivex/Scheduler;
 
-    iget-object v0, v0, Lm3/q;->f:Ljava/util/LinkedList;
+    iget-object v0, v0, Lo3/o;->f:Ljava/util/LinkedList;
 
     invoke-virtual {v0}, Ljava/util/LinkedList;->clear()V
 
     :cond_9
-    iput-object v3, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->o:Lm3/q;
+    iput-object v3, p0, Lcom/android/camera/litegallery/GalleryContainerManager;->o:Lo3/o;
 
-    :goto_1
     return-void
 .end method

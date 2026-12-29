@@ -22,10 +22,10 @@
         "T",
         "",
         "Lkotlin/Function2;",
-        "Lof/e;",
+        "Lrf/e;",
         "transform",
         "updateData",
-        "(Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(LCf/p;Lrf/e;)Ljava/lang/Object;",
         "datastore-core_release"
     }
     k = 0x1
@@ -39,17 +39,17 @@
 
 
 # virtual methods
-.method public abstract updateData(Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public abstract updateData(LCf/p;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/p<",
+            "LCf/p<",
             "-TT;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }

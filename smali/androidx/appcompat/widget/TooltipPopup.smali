@@ -371,12 +371,12 @@
 
     iput p3, p5, Landroid/view/WindowManager$LayoutParams;->y:I
 
-    goto :goto_4
+    return-void
 
     :cond_6
     iput p2, p5, Landroid/view/WindowManager$LayoutParams;->y:I
 
-    goto :goto_4
+    return-void
 
     :cond_7
     add-int/2addr p1, p2
@@ -391,12 +391,11 @@
 
     iput p2, p5, Landroid/view/WindowManager$LayoutParams;->y:I
 
-    goto :goto_4
+    return-void
 
     :cond_8
     iput p3, p5, Landroid/view/WindowManager$LayoutParams;->y:I
 
-    :goto_4
     return-void
 .end method
 
@@ -423,7 +422,7 @@
 
     if-ne v1, v2, :cond_0
 
-    return-object v0
+    goto :goto_1
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -461,6 +460,7 @@
     goto :goto_0
 
     :cond_2
+    :goto_1
     return-object v0
 .end method
 
@@ -508,17 +508,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public show(Landroid/view/View;IIZLjava/lang/CharSequence;)V
-    .locals 7
+    .locals 1
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/TooltipPopup;->isShowing()Z
 
@@ -533,19 +532,9 @@
 
     invoke-virtual {v0, p5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object v6, p0, Landroidx/appcompat/widget/TooltipPopup;->mLayoutParams:Landroid/view/WindowManager$LayoutParams;
+    iget-object p5, p0, Landroidx/appcompat/widget/TooltipPopup;->mLayoutParams:Landroid/view/WindowManager$LayoutParams;
 
-    move-object v1, p0
-
-    move-object v2, p1
-
-    move v3, p2
-
-    move v4, p3
-
-    move v5, p4
-
-    invoke-direct/range {v1 .. v6}, Landroidx/appcompat/widget/TooltipPopup;->computePosition(Landroid/view/View;IIZLandroid/view/WindowManager$LayoutParams;)V
+    invoke-direct/range {p0 .. p5}, Landroidx/appcompat/widget/TooltipPopup;->computePosition(Landroid/view/View;IIZLandroid/view/WindowManager$LayoutParams;)V
 
     iget-object p1, p0, Landroidx/appcompat/widget/TooltipPopup;->mContext:Landroid/content/Context;
 

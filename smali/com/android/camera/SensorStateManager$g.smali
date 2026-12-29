@@ -55,9 +55,9 @@
 
     iget-object p0, p0, Lcom/android/camera/SensorStateManager;->a:Ljava/lang/String;
 
-    const-string p1, "onAccuracyChanged accuracy="
+    const-string/jumbo p1, "onAccuracyChanged accuracy="
 
-    invoke-static {p2, p1, p0}, LA/H2;->g(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p1, p0}, LC/L;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -67,7 +67,7 @@
 
     const/4 v0, 0x1
 
-    sget-boolean v1, Lcom/android/camera/SensorStateManager;->s0:Z
+    sget-boolean v1, Lcom/android/camera/SensorStateManager;->r0:Z
 
     iget-object v1, p0, Lcom/android/camera/SensorStateManager$g;->c:Lcom/android/camera/SensorStateManager;
 
@@ -77,7 +77,7 @@
 
     if-nez v2, :cond_0
 
-    return-void
+    goto/16 :goto_5
 
     :cond_0
     iget-object v3, p0, Lcom/android/camera/SensorStateManager$g;->a:[F
@@ -491,5 +491,6 @@
     invoke-interface {p0, v6, v7}, Lcom/android/camera/SensorStateManager$p;->a(D)V
 
     :cond_a
+    :goto_5
     return-void
 .end method

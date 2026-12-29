@@ -22,7 +22,7 @@
 
     move-object/from16 v0, p1
 
-    invoke-static/range {p1 .. p1}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->validateObjectHeader(Landroid/os/Parcel;)I
+    invoke-static {v0}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->validateObjectHeader(Landroid/os/Parcel;)I
 
     move-result v1
 
@@ -53,13 +53,13 @@
     move-wide v13, v11
 
     :goto_0
-    invoke-virtual/range {p1 .. p1}, Landroid/os/Parcel;->dataPosition()I
+    invoke-virtual {v0}, Landroid/os/Parcel;->dataPosition()I
 
     move-result v2
 
     if-ge v2, v1, :cond_0
 
-    invoke-static/range {p1 .. p1}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->readHeader(Landroid/os/Parcel;)I
+    invoke-static {v0}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->readHeader(Landroid/os/Parcel;)I
 
     move-result v2
 
@@ -157,15 +157,11 @@
     :cond_0
     invoke-static {v0, v1}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->ensureAtEnd(Landroid/os/Parcel;I)V
 
-    new-instance v0, Lcom/google/android/gms/common/internal/MethodInvocation;
-
-    move-object v7, v0
+    new-instance v7, Lcom/google/android/gms/common/internal/MethodInvocation;
 
     invoke-direct/range {v7 .. v18}, Lcom/google/android/gms/common/internal/MethodInvocation;-><init>(IIIJJLjava/lang/String;Ljava/lang/String;II)V
 
-    return-object v0
-
-    nop
+    return-object v7
 
     :pswitch_data_0
     .packed-switch 0x1

@@ -38,7 +38,7 @@
     .end annotation
 .end method
 
-.method public getTaskCoroutineDispatcher()LSg/B;
+.method public getTaskCoroutineDispatcher()LVg/B;
     .locals 0
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
@@ -47,7 +47,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LA3/o2;->c(Ljava/util/concurrent/Executor;)LSg/B;
+    invoke-static {p0}, LGc/h;->f(Ljava/util/concurrent/Executor;)LVg/B;
 
     move-result-object p0
 

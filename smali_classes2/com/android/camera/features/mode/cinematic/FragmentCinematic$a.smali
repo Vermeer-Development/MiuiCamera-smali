@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/features/mode/cinematic/FragmentCinematic;->Z6(FFFZ)V
+    value = Lcom/android/camera/features/mode/cinematic/FragmentCinematic;->b7(FFFZ)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -43,35 +43,35 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    sget-object p0, LS3/g$a;->a:LS3/g;
+    sget-object p0, LU3/g$a;->a:LU3/g;
 
-    const-class p1, LV3/v;
+    const-class p1, LX3/v;
 
-    invoke-virtual {p0, p1}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, LV3/l1;
-
-    const/16 v0, 0x8
-
-    invoke-direct {p1, v0}, LV3/l1;-><init>(I)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-virtual {p0, p1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/E;
+    new-instance p1, Lcom/android/camera/features/mode/cinematic/j;
 
-    const/16 v0, 0x19
+    const/4 v0, 0x0
 
-    invoke-direct {p1, v0}, LA/E;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/android/camera/features/mode/cinematic/j;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, LB2/j;
+
+    const/16 v0, 0x1b
+
+    invoke-direct {p1, v0}, LB2/j;-><init>(I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
@@ -79,17 +79,17 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, p1, v0}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    invoke-virtual {p0, p1, v0}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
 
-    invoke-static {}, LV3/d;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/features/mode/capture/o;
+    new-instance p1, Lc2/h;
 
-    const/4 v0, 0x1
+    const/4 v0, 0x5
 
-    invoke-direct {p1, v0}, Lcom/android/camera/features/mode/capture/o;-><init>(I)V
+    invoke-direct {p1, v0}, Lc2/h;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -103,23 +103,23 @@
         .end annotation
     .end param
 
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/v;
+    const-class v0, LX3/v;
 
-    invoke-virtual {p1, v0}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p1, v0}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/h1;
+    new-instance v0, Lcom/android/camera/features/mode/cinematic/i;
 
-    const/16 v1, 0x1b
+    const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, LA/h1;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
@@ -127,21 +127,21 @@
 
     const/4 v1, 0x0
 
-    invoke-virtual {p1, v0, v1}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    invoke-virtual {p1, v0, v1}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
 
     iget-boolean p0, p0, Lcom/android/camera/features/mode/cinematic/FragmentCinematic$a;->a:Z
 
-    if-eqz p0, :cond_0
+    if-eqz p0, :cond_1
 
-    invoke-static {}, LV3/p;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/p;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA3/j;
+    new-instance p1, LC/X0;
 
-    const/16 v0, 0xa
+    const/16 v0, 0xb
 
-    invoke-direct {p1, v0}, LA3/j;-><init>(I)V
+    invoke-direct {p1, v0}, LC/X0;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -159,39 +159,36 @@
 
     move-result p0
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_0
 
-    invoke-static {}, LV3/d;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/features/mode/cinematic/h;
+    new-instance p1, LXe/b;
 
-    const/4 v0, 0x0
+    const/16 v0, 0x9
 
-    const/4 v1, 0x0
-
-    invoke-direct {p1, v0, v1}, Lcom/android/camera/features/mode/cinematic/h;-><init>(IB)V
+    invoke-direct {p1, v0}, LXe/b;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    goto :goto_0
 
     :cond_0
-    invoke-static {}, LV3/d;->impl()Ljava/util/Optional;
+    return-void
+
+    :cond_1
+    invoke-static {}, LX3/d;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LV1/G;
+    new-instance p1, Lb2/e;
 
-    const/4 v0, 0x7
+    const/4 v0, 0x5
 
-    invoke-direct {p1, v0}, LV1/G;-><init>(I)V
+    invoke-direct {p1, v0}, Lb2/e;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -214,7 +211,7 @@
         .end annotation
     .end param
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
@@ -222,7 +219,7 @@
 
     const/4 v0, 0x1
 
-    invoke-virtual {p0, p1, v0}, Lea/a;->m(Ljava/lang/String;Z)Lea/a;
+    invoke-virtual {p0, p1, v0}, Lga/a;->m(Ljava/lang/String;Z)Lga/a;
 
     return-void
 .end method

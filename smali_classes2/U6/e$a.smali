@@ -1,5 +1,5 @@
 .class public final LU6/e$a;
-.super Ljava/lang/Object;
+.super LU6/e$b;
 .source "SourceFile"
 
 
@@ -14,29 +14,36 @@
 .end annotation
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:Ljava/lang/String;
+# static fields
+.field public static final a:LU6/e$a;
 
 
 # direct methods
-.method public constructor <init>(LU6/e;)V
+.method static constructor <clinit>()V
     .locals 1
 
-    invoke-interface {p1}, LU6/e;->buildMethodName()Ljava/lang/String;
+    new-instance v0, LU6/e$a;
 
-    move-result-object v0
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    invoke-interface {p1}, LU6/e;->withPrefix()Ljava/lang/String;
+    sput-object v0, LU6/e$a;->a:LU6/e$a;
 
-    move-result-object p1
+    return-void
+.end method
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v0, p0, LU6/e$a;->a:Ljava/lang/String;
+# virtual methods
+.method public final a(LR6/i;I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
 
-    iput-object p1, p0, LU6/e$a;->b:Ljava/lang/String;
+    const/16 p0, 0x20
+
+    invoke-virtual {p1, p0}, LR6/i;->d0(C)V
 
     return-void
 .end method

@@ -23,12 +23,12 @@
         "defStyleRes",
         "Lkotlin/Function1;",
         "Landroid/content/res/TypedArray;",
-        "Lkf/A;",
+        "Lnf/x;",
         "block",
         "withStyledAttributes",
-        "(Landroid/content/Context;Landroid/util/AttributeSet;[IIILzf/l;)V",
+        "(Landroid/content/Context;Landroid/util/AttributeSet;[IIILCf/l;)V",
         "resourceId",
-        "(Landroid/content/Context;I[ILzf/l;)V",
+        "(Landroid/content/Context;I[ILCf/l;)V",
         "core-ktx_release"
     }
     k = 0x2
@@ -61,7 +61,7 @@
     throw p0
 .end method
 
-.method public static final withStyledAttributes(Landroid/content/Context;I[ILzf/l;)V
+.method public static final withStyledAttributes(Landroid/content/Context;I[ILCf/l;)V
     .locals 0
     .param p1    # I
         .annotation build Landroidx/annotation/StyleRes;
@@ -72,10 +72,10 @@
             "(",
             "Landroid/content/Context;",
             "I[I",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/content/res/TypedArray;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -85,14 +85,14 @@
 
     move-result-object p0
 
-    invoke-interface {p3, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroid/content/res/TypedArray;->recycle()V
 
     return-void
 .end method
 
-.method public static final withStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[IIILzf/l;)V
+.method public static final withStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[IIILCf/l;)V
     .locals 0
     .param p3    # I
         .annotation build Landroidx/annotation/AttrRes;
@@ -108,10 +108,10 @@
             "Landroid/content/Context;",
             "Landroid/util/AttributeSet;",
             "[III",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/content/res/TypedArray;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -121,14 +121,14 @@
 
     move-result-object p0
 
-    invoke-interface {p5, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p5, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroid/content/res/TypedArray;->recycle()V
 
     return-void
 .end method
 
-.method public static synthetic withStyledAttributes$default(Landroid/content/Context;Landroid/util/AttributeSet;[IIILzf/l;ILjava/lang/Object;)V
+.method public static synthetic withStyledAttributes$default(Landroid/content/Context;Landroid/util/AttributeSet;[IIILCf/l;ILjava/lang/Object;)V
     .locals 1
 
     and-int/lit8 p7, p6, 0x1
@@ -158,7 +158,7 @@
 
     move-result-object p0
 
-    invoke-interface {p5, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p5, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroid/content/res/TypedArray;->recycle()V
 

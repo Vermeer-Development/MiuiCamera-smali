@@ -40,13 +40,12 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/modeselector/FragmentZoomView$a;->a:Lcom/android/camera/fragment/modeselector/FragmentZoomView;
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/modeselector/FragmentZoomView;->resetSlideTip()V
 
-    :goto_0
     return-void
 .end method

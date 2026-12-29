@@ -1,76 +1,112 @@
-.class public final LL2/g;
+.class public final synthetic LL2/g;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;
+.implements Lio/reactivex/functions/Function;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;
+.field public final synthetic a:I
 
-.field public final synthetic b:Lmiuix/visual/check/VisualCheckBox;
+.field public final synthetic b:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;Lmiuix/visual/check/VisualCheckBox;)V
+.method public synthetic constructor <init>(Ljava/lang/Object;I)V
     .locals 0
 
+    iput p2, p0, LL2/g;->a:I
+
+    iput-object p1, p0, LL2/g;->b:Ljava/lang/Object;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LL2/g;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;
-
-    iput-object p2, p0, LL2/g;->b:Lmiuix/visual/check/VisualCheckBox;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onGlobalLayout()V
-    .locals 3
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    iget-object v0, p0, LL2/g;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;
+    iget v0, p0, LL2/g;->a:I
 
-    iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->c:Lmiuix/visual/check/VisualCheckGroup;
+    packed-switch v0, :pswitch_data_0
 
-    const/4 v2, 0x0
+    check-cast p1, LG3/h;
 
-    if-eqz v1, :cond_1
+    invoke-interface {p1}, LG3/h;->get()Ljava/lang/Object;
 
-    invoke-virtual {v1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
+    move-result-object p1
 
-    move-result-object v1
+    check-cast p1, Landroid/graphics/Bitmap;
 
-    invoke-virtual {v1, p0}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
+    if-nez p1, :cond_0
 
-    iget-object v0, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmIconPreference;->b:Landroid/widget/HorizontalScrollView;
+    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    if-eqz v0, :cond_0
-
-    iget-object p0, p0, LL2/g;->b:Lmiuix/visual/check/VisualCheckBox;
-
-    invoke-virtual {p0}, Landroid/view/View;->getLeft()I
-
-    move-result p0
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, p0, v1}, Landroid/widget/HorizontalScrollView;->smoothScrollTo(II)V
-
-    return-void
+    goto :goto_0
 
     :cond_0
-    const-string p0, "mScrollView"
+    iget-object p0, p0, LL2/g;->b:Ljava/lang/Object;
 
-    invoke-static {p0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    check-cast p0, Ljava/lang/String;
 
-    throw v2
+    invoke-static {p1, p0}, Llc/e;->j(Landroid/graphics/Bitmap;Ljava/lang/String;)Z
 
-    :cond_1
-    const-string/jumbo p0, "watermarkIconContainer"
+    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
-    invoke-static {p0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    :goto_0
+    return-object p0
 
-    throw v2
+    :pswitch_0
+    iget-object p0, p0, LL2/g;->b:Ljava/lang/Object;
+
+    check-cast p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceAdapter;
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlogpro/vp/VPWorkspaceAdapter;->f:Landroid/widget/EditText;
+
+    invoke-virtual {p0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_1
+    check-cast p1, Lpc/a$b;
+
+    iget-object p0, p0, LL2/g;->b:Ljava/lang/Object;
+
+    check-cast p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;
+
+    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmGreetingEditActivity;->g:Landroid/widget/EditText;
+
+    invoke-virtual {p0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/String;->trim()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

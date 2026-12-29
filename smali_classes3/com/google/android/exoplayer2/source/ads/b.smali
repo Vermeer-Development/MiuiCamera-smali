@@ -30,11 +30,11 @@
 .method public final run()V
     .locals 1
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ads/b;->b:Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$ComponentListener;
+    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ads/b;->a:Lcom/google/android/exoplayer2/source/ads/AdsMediaSource;
 
-    iget-object p0, p0, Lcom/google/android/exoplayer2/source/ads/b;->a:Lcom/google/android/exoplayer2/source/ads/AdsMediaSource;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/source/ads/b;->b:Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$ComponentListener;
 
-    invoke-static {p0, v0}, Lcom/google/android/exoplayer2/source/ads/AdsMediaSource;->b(Lcom/google/android/exoplayer2/source/ads/AdsMediaSource;Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$ComponentListener;)V
+    invoke-static {v0, p0}, Lcom/google/android/exoplayer2/source/ads/AdsMediaSource;->b(Lcom/google/android/exoplayer2/source/ads/AdsMediaSource;Lcom/google/android/exoplayer2/source/ads/AdsMediaSource$ComponentListener;)V
 
     return-void
 .end method

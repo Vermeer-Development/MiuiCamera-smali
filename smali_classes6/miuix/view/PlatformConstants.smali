@@ -59,7 +59,9 @@
 
     if-eqz v4, :cond_0
 
-    invoke-virtual {v4, v3}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
+    const/4 v5, 0x0
+
+    invoke-virtual {v4, v5}, Ljava/lang/reflect/Field;->getInt(Ljava/lang/Object;)I
 
     move-result v4
 
@@ -76,7 +78,7 @@
     goto :goto_1
 
     :cond_0
-    const/4 v4, 0x0
+    move v4, v3
 
     goto :goto_2
 
@@ -135,9 +137,13 @@
 
     const-string v4, "getCurVersion"
 
-    invoke-virtual {v1, v4, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v5, v3, [Ljava/lang/Class;
+
+    invoke-virtual {v1, v4, v5}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v4
+
+    new-array v3, v3, [Ljava/lang/Object;
 
     invoke-virtual {v4, v1, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 

@@ -28,7 +28,7 @@
         "()V",
         "Landroid/animation/AnimatorSet;",
         "animatorSet",
-        "Lkf/A;",
+        "Lnf/x;",
         "reverse",
         "(Landroid/animation/AnimatorSet;)V",
         "",

@@ -104,14 +104,13 @@
 
     iput v0, p0, Lcom/google/protobuf/CodedInputStream$ArrayDecoder;->limit:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
 
     iput v0, p0, Lcom/google/protobuf/CodedInputStream$ArrayDecoder;->bufferSizeAfterLimit:I
 
-    :goto_0
     return-void
 .end method
 
@@ -135,12 +134,11 @@
 
     invoke-direct {p0}, Lcom/google/protobuf/CodedInputStream$ArrayDecoder;->skipRawVarintFastPath()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/google/protobuf/CodedInputStream$ArrayDecoder;->skipRawVarintSlowPath()V
 
-    :goto_0
     return-void
 .end method
 
@@ -313,12 +311,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -402,12 +399,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

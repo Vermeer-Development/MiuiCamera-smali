@@ -1,92 +1,147 @@
 .class public final Lcom/android/camera/fragment/beauty/L;
-.super Ljava/lang/Object;
+.super Landroid/text/style/ClickableSpan;
 .source "SourceFile"
-
-# interfaces
-.implements Lcom/android/camera/fragment/beauty/p;
 
 
 # instance fields
-.field public a:Lcom/android/camera/fragment/beauty/z;
+.field public final synthetic a:Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;
 
-.field public b:I
+
+# direct methods
+.method public constructor <init>(Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/L;->a:Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;
+
+    invoke-direct {p0}, Landroid/text/style/ClickableSpan;-><init>()V
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final L1(IZ)V
-    .locals 0
+.method public final onClick(Landroid/view/View;)V
+    .locals 2
+    .param p1    # Landroid/view/View;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportMakeups2"
+        type = 0x2
+    .end annotation
 
-    return-void
-.end method
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/L;->a:Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;
 
-.method public final a7()Z
-    .locals 0
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->Z:LW5/a;
 
-    const/4 p0, 0x0
+    if-eqz p1, :cond_0
 
-    return p0
-.end method
-
-.method public final n0()[Ljava/lang/String;
-    .locals 0
-
-    const/4 p0, 0x0
-
-    new-array p0, p0, [Ljava/lang/String;
-
-    return-object p0
-.end method
-
-.method public final r2(I)V
-    .locals 1
-
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object p1
-
-    const-class v0, Lb0/S;
-
-    invoke-virtual {p1, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Lb0/S;
-
-    iget v0, p0, Lcom/android/camera/fragment/beauty/L;->b:I
-
-    invoke-virtual {p1, v0}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    const-string v0, "0"
-
-    invoke-static {v0, p1}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_1
-
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/L;->a:Lcom/android/camera/fragment/beauty/z;
-
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/z;->h:Lcom/android/camera/fragment/beauty/B;
-
-    if-nez p1, :cond_0
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/z;->r()V
+    invoke-virtual {p1}, Landroid/widget/Toast;->cancel()V
 
     :cond_0
-    iget-object p1, p0, Lcom/android/camera/fragment/beauty/z;->h:Lcom/android/camera/fragment/beauty/B;
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->p:Ljava/util/ArrayList;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/beauty/z;->s(Lcom/android/camera/fragment/beauty/B;)V
+    if-eqz p1, :cond_2
+
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    if-gtz v0, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    return-void
-.end method
+    invoke-interface {p1}, Ljava/util/Collection;->stream()Ljava/util/stream/Stream;
 
-.method public final x1()Ljava/lang/String;
-    .locals 0
+    move-result-object p1
+
+    new-instance v0, Lb2/e;
+
+    const/4 v1, 0x7
+
+    invoke-direct {v0, v1}, Lb2/e;-><init>(I)V
+
+    invoke-interface {p1, v0}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->m:Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM;
+
+    iget v0, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->r:I
+
+    invoke-virtual {p1, v0}, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->setSelectedPosition(I)V
+
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->m:Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM;
+
+    if-eqz p1, :cond_2
+
+    invoke-virtual {p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    :cond_2
+    :goto_0
+    invoke-static {}, LZ3/e;->a()LZ3/e;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_4
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->kj()Z
+
+    move-result v0
+
+    const-string v1, "beauty_tab"
+
+    if-eqz v0, :cond_3
+
+    invoke-static {p0}, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->ij(Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;)I
+
+    move-result p0
+
+    const-string v0, "attr_portrait_star_close_confirm"
+
+    invoke-static {p0, v0, v1}, Lx4/a;->c(ILjava/lang/String;Ljava/lang/String;)V
 
     const-string p0, "19"
 
-    return-object p0
+    invoke-interface {p1, p0}, LZ3/e;->S5(Ljava/lang/String;)V
+
+    return-void
+
+    :cond_3
+    invoke-static {p0}, Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;->jj(Lcom/android/camera/fragment/beauty/TsBeautyParamsFragment;)I
+
+    move-result p0
+
+    const-string v0, "attr_makeup_close_confirm"
+
+    invoke-static {p0, v0, v1}, Lx4/a;->c(ILjava/lang/String;Ljava/lang/String;)V
+
+    const-string p0, "FrontMakeupsCapture"
+
+    invoke-interface {p1, p0}, LZ3/e;->S5(Ljava/lang/String;)V
+
+    :cond_4
+    return-void
+.end method
+
+.method public final updateDrawState(Landroid/text/TextPaint;)V
+    .locals 0
+    .param p1    # Landroid/text/TextPaint;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportMakeups2"
+        type = 0x2
+    .end annotation
+
+    invoke-super {p0, p1}, Landroid/text/style/ClickableSpan;->updateDrawState(Landroid/text/TextPaint;)V
+
+    const/4 p0, 0x0
+
+    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setUnderlineText(Z)V
+
+    return-void
 .end method

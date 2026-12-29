@@ -61,7 +61,7 @@
 
     invoke-static {p1, p2}, Landroidx/appcompat/widget/AppCompatSpinner$Api23Impl;->setDropDownViewTheme(Landroid/widget/ThemedSpinnerAdapter;Landroid/content/res/Resources$Theme;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     instance-of p0, p1, Landroidx/appcompat/widget/ThemedSpinnerAdapter;
@@ -79,7 +79,6 @@
     invoke-interface {p1, p2}, Landroidx/appcompat/widget/ThemedSpinnerAdapter;->setDropDownViewTheme(Landroid/content/res/Resources$Theme;)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -113,14 +112,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-interface {p0}, Landroid/widget/Adapter;->getCount()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -133,14 +131,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p0, p1, p2, p3}, Landroid/widget/SpinnerAdapter;->getDropDownView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -153,14 +150,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-interface {p0, p1}, Landroid/widget/Adapter;->getItem(I)Ljava/lang/Object;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -173,14 +169,13 @@
 
     const-wide/16 p0, -0x1
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     invoke-interface {p0, p1}, Landroid/widget/Adapter;->getItemId(I)J
 
     move-result-wide p0
 
-    :goto_0
     return-wide p0
 .end method
 
@@ -225,12 +220,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -245,12 +239,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

@@ -19,7 +19,7 @@
         "",
         "",
         "message",
-        "Lkf/A;",
+        "Lnf/x;",
         "info",
         "(Ljava/lang/String;)V",
         "debug",

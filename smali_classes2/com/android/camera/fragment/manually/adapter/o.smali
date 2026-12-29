@@ -59,7 +59,7 @@
 
     move-result-object v0
 
-    new-instance v1, Lij/g;
+    new-instance v1, Lmj/g;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 

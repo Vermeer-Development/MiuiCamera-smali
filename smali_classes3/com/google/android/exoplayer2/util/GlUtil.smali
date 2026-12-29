@@ -166,11 +166,17 @@
     invoke-static {v1}, Lcom/google/android/exoplayer2/util/GlUtil;->throwGlException(Ljava/lang/String;)V
 
     :cond_1
-    if-gt p0, v0, :cond_2
+    if-gt p0, v0, :cond_3
 
-    if-le p1, v0, :cond_3
+    if-le p1, v0, :cond_2
+
+    goto :goto_0
 
     :cond_2
+    return-void
+
+    :cond_3
+    :goto_0
     new-instance p0, Ljava/lang/StringBuilder;
 
     const-string/jumbo p1, "width or height is greater than GL_MAX_TEXTURE_SIZE "
@@ -185,7 +191,6 @@
 
     invoke-static {p0}, Lcom/google/android/exoplayer2/util/GlUtil;->throwGlException(Ljava/lang/String;)V
 
-    :cond_3
     return-void
 .end method
 
@@ -251,7 +256,7 @@
     const-string v2, ", error code: "
 
     .line 4
-    invoke-static {p0, v2, v0}, LA/P2;->e(Ljava/lang/String;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, p0, v2}, LC/L;->c(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -531,7 +536,7 @@
 
     sget-object p0, Landroid/opengl/EGL14;->EGL_NO_SURFACE:Landroid/opengl/EGLSurface;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 v0, 0x1
@@ -540,7 +545,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -911,7 +915,7 @@
 
     if-ge v0, v1, :cond_2
 
-    const-string/jumbo v3, "samsung"
+    const-string v3, "samsung"
 
     sget-object v4, Lcom/google/android/exoplayer2/util/Util;->MANUFACTURER:Ljava/lang/String;
 
@@ -972,7 +976,9 @@
 
     if-eqz p0, :cond_4
 
-    const/4 v2, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_4
     return v2
@@ -1012,7 +1018,9 @@
 
     if-eqz v0, :cond_1
 
-    const/4 v2, 0x1
+    const/4 v0, 0x1
+
+    return v0
 
     :cond_1
     return v2

@@ -40,7 +40,7 @@
 
     const-string p2, "Unknown color scheme: "
 
-    invoke-static {p0, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -121,7 +121,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    invoke-static {p2, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -190,7 +190,7 @@
     :cond_2
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    invoke-static {p2, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

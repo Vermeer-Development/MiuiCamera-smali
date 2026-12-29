@@ -136,12 +136,12 @@
 
     sput-object v2, Lcom/google/common/reflect/Types$JavaVersion;->CURRENT:Lcom/google/common/reflect/Types$JavaVersion;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sput-object v3, Lcom/google/common/reflect/Types$JavaVersion;->CURRENT:Lcom/google/common/reflect/Types$JavaVersion;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     new-instance v2, Lcom/google/common/reflect/Types$JavaVersion$6;
@@ -158,12 +158,11 @@
 
     sput-object v1, Lcom/google/common/reflect/Types$JavaVersion;->CURRENT:Lcom/google/common/reflect/Types$JavaVersion;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     sput-object v0, Lcom/google/common/reflect/Types$JavaVersion;->CURRENT:Lcom/google/common/reflect/Types$JavaVersion;
 
-    :goto_0
     return-void
 .end method
 

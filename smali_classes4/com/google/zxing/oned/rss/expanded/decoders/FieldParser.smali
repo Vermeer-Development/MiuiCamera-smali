@@ -1559,14 +1559,13 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    invoke-static {p0, p1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 
     :cond_1
@@ -1640,13 +1639,12 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    invoke-static {p0, p1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method

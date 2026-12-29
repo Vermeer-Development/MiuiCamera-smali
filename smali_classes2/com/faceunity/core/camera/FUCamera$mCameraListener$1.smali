@@ -25,7 +25,7 @@
         "Lcom/faceunity/core/camera/listener/OnFUCameraListener;",
         "Lcom/faceunity/core/camera/entity/FUCameraPreviewData;",
         "previewData",
-        "Lkf/A;",
+        "Lnf/x;",
         "onPreviewFrame",
         "(Lcom/faceunity/core/camera/entity/FUCameraPreviewData;)V",
         "lib_core_release"
@@ -85,7 +85,7 @@
 
     invoke-static {v1, p1}, Lcom/faceunity/core/camera/FUCamera;->access$setMCurrentPreviewData$p(Lcom/faceunity/core/camera/FUCamera;Lcom/faceunity/core/camera/entity/FUCameraPreviewData;)V
 
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

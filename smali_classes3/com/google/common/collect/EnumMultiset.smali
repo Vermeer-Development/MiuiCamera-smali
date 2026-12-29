@@ -11,6 +11,9 @@
     emulated = true
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/collect/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -143,7 +146,7 @@
 .end method
 
 .method private checkIsE(Ljava/lang/Object;)V
-    .locals 4
+    .locals 3
 
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -158,33 +161,23 @@
     :cond_0
     new-instance v0, Ljava/lang/ClassCastException;
 
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "Expected an "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     iget-object p0, p0, Lcom/google/common/collect/EnumMultiset;->type:Ljava/lang/Class;
 
-    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    move-result-object p0
+    const-string p0, " but got "
 
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object p1
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
-
-    move-result v1
-
-    add-int/lit8 v1, v1, 0x15
-
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
-
-    move-result v2
-
-    add-int/2addr v2, v1
-
-    const-string v1, "Expected an "
-
-    const-string v3, " but got "
-
-    invoke-static {v1, p0, v3, v2, p1}, LA/T;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
@@ -293,10 +286,6 @@
 
 .method private isActuallyE(Ljava/lang/Object;)Z
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Ljava/lang/Enum;
 
@@ -320,7 +309,9 @@
 
     if-ne p0, p1, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -519,10 +510,6 @@
 
 .method public bridge synthetic contains(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-super {p0, p1}, Lcom/google/common/collect/AbstractMultiset;->contains(Ljava/lang/Object;)Z
 
@@ -533,10 +520,6 @@
 
 .method public count(Ljava/lang/Object;)I
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-eqz p1, :cond_1
 
@@ -660,10 +643,6 @@
 
 .method public remove(Ljava/lang/Object;I)I
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -677,7 +656,7 @@
 
     if-nez v1, :cond_0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     move-object v1, p1
@@ -728,7 +707,7 @@
 
     iput-wide p1, p0, Lcom/google/common/collect/EnumMultiset;->size:J
 
-    goto :goto_0
+    return v2
 
     :cond_3
     sub-int v0, v2, p2
@@ -743,11 +722,10 @@
 
     iput-wide v0, p0, Lcom/google/common/collect/EnumMultiset;->size:J
 
-    :goto_0
     return v2
 
     :cond_4
-    :goto_1
+    :goto_0
     return v0
 .end method
 
@@ -805,7 +783,7 @@
 
     iput p1, p0, Lcom/google/common/collect/EnumMultiset;->distinctElements:I
 
-    goto :goto_0
+    return v1
 
     :cond_0
     if-lez v1, :cond_1
@@ -820,7 +798,6 @@
     iput p1, p0, Lcom/google/common/collect/EnumMultiset;->distinctElements:I
 
     :cond_1
-    :goto_0
     return v1
 .end method
 

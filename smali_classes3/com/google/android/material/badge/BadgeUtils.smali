@@ -68,7 +68,7 @@
 
     invoke-static {p1, v0}, Landroidx/core/view/ViewCompat;->setAccessibilityDelegate(Landroid/view/View;Landroidx/core/view/AccessibilityDelegateCompat;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Lcom/google/android/material/badge/BadgeUtils$3;
@@ -77,7 +77,6 @@
 
     invoke-static {p1, v0}, Landroidx/core/view/ViewCompat;->setAccessibilityDelegate(Landroid/view/View;Landroidx/core/view/AccessibilityDelegateCompat;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -132,7 +131,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setForeground(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     .line 5
     :cond_0
@@ -147,7 +146,6 @@
 
     invoke-virtual {p1, p0}, Landroid/view/ViewOverlay;->add(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_0
     return-void
 
     .line 7
@@ -370,14 +368,13 @@
 
     invoke-static {p0, v0}, Landroidx/core/view/ViewCompat;->setAccessibilityDelegate(Landroid/view/View;Landroidx/core/view/AccessibilityDelegateCompat;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
 
     invoke-static {p0, v0}, Landroidx/core/view/ViewCompat;->setAccessibilityDelegate(Landroid/view/View;Landroidx/core/view/AccessibilityDelegateCompat;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -418,7 +415,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/ViewOverlay;->remove(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_1
+    return-void
 
     .line 3
     :cond_2
@@ -431,7 +428,6 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setForeground(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -471,7 +467,7 @@
     .line 7
     invoke-static {p1}, Lcom/google/android/material/badge/BadgeUtils;->detachBadgeContentDescription(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     .line 8
     :cond_1
@@ -480,9 +476,8 @@
     const-string p1, "BadgeUtils"
 
     .line 9
-    invoke-static {p2, p0, p1}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p0, p1}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 

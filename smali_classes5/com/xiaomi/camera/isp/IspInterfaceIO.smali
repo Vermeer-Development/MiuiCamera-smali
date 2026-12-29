@@ -212,7 +212,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_4
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -224,7 +224,7 @@
 
     if-eq v2, v3, :cond_1
 
-    goto :goto_2
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/xiaomi/camera/isp/IspInterfaceIO;
@@ -259,13 +259,10 @@
 
     if-ne p0, p1, :cond_2
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v1
-
-    :goto_0
-    return v0
+    return v1
 
     :cond_3
     iget-object v3, p1, Lcom/xiaomi/camera/isp/IspInterfaceIO;->mRawInputSize:Landroid/util/Size;
@@ -302,16 +299,10 @@
 
     if-ne p0, p1, :cond_4
 
-    goto :goto_1
-
-    :cond_4
-    move v0, v1
-
-    :goto_1
     return v0
 
-    :cond_5
-    :goto_2
+    :cond_4
+    :goto_0
     return v1
 .end method
 
@@ -457,7 +448,7 @@
 
     const-string v5, "RawInputSize: "
 
-    invoke-static {v1, v4, v5, v2, v3}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v4, v5, v2, v3}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -480,7 +471,7 @@
 
     const-string v5, "YuvInputSize: "
 
-    invoke-static {v1, v4, v5, v2, v3}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v4, v5, v2, v3}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 

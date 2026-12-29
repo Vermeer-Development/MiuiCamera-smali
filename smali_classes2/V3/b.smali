@@ -3,41 +3,42 @@
 .source "SourceFile"
 
 # interfaces
-.implements LS3/a;
+.implements LU3/a;
 
 
 # direct methods
-.method public static a()LV3/b;
+.method public static impl()Ljava/util/Optional;
     .locals 2
-    .annotation runtime Ljava/lang/Deprecated;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Optional<",
+            "LV3/b;",
+            ">;"
+        }
     .end annotation
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
     const-class v1, LV3/b;
 
-    invoke-virtual {v0, v1}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {v0, v1}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object v0
-
-    check-cast v0, LV3/b;
 
     return-object v0
 .end method
 
 
 # virtual methods
-.method public abstract L2()I
+.method public abstract H5(Landroid/widget/ImageView;)V
 .end method
 
-.method public abstract N5()V
+.method public abstract Mh(I)Z
 .end method
 
-.method public abstract onASDChange(I)V
+.method public abstract sf()Z
 .end method
 
-.method public abstract s3()Z
-.end method
-
-.method public abstract t5(LI/a;)V
+.method public abstract zc()Z
 .end method

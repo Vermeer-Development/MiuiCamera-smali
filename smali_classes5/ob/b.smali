@@ -1,82 +1,92 @@
-.class public final Lob/b;
+.class public final synthetic Lob/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/view/View$OnApplyWindowInsetsListener;
+
+
+# instance fields
+.field public final synthetic a:Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/PrivacyWatermarkEditActivity;
+
+.field public final synthetic b:Lcom/android/camera/ui/privacylogo/PrivacyLogoView;
+
 
 # direct methods
-.method public static final a(Landroid/app/Activity;)Z
-    .locals 3
+.method public synthetic constructor <init>(Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/PrivacyWatermarkEditActivity;Lcom/android/camera/ui/privacylogo/PrivacyLogoView;)V
+    .locals 0
 
-    const-string v0, "context"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    iput-object p1, p0, Lob/b;->a:Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/PrivacyWatermarkEditActivity;
 
-    const-string v0, "com.miui.mediaeditor"
+    iput-object p2, p0, Lob/b;->b:Lcom/android/camera/ui/privacylogo/PrivacyLogoView;
 
-    invoke-static {p0, v0}, LHh/c;->r(Landroid/content/Context;Ljava/lang/String;)Z
+    return-void
+.end method
 
-    move-result v1
 
-    const/4 v2, 0x0
+# virtual methods
+.method public final onApplyWindowInsets(Landroid/view/View;Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
+    .locals 4
 
-    if-eqz v1, :cond_0
+    sget p1, Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/PrivacyWatermarkEditActivity;->p:I
 
-    :try_start_0
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+    iget-object p1, p0, Lob/b;->a:Lcom/xiaomi/camera/mode/doc/ui/privacywatermark/PrivacyWatermarkEditActivity;
 
-    move-result-object p0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const/16 v1, 0x80
+    invoke-static {}, Landroidx/core/view/h;->a()I
 
-    invoke-virtual {p0, v0, v1}, Landroid/content/pm/PackageManager;->getApplicationInfo(Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
+    move-result v0
 
-    move-result-object p0
+    invoke-static {p2, v0}, Landroidx/core/view/v;->a(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
 
-    const-string v0, "getApplicationInfo(...)"
+    move-result-object v0
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object p0, p0, Lob/b;->b:Lcom/android/camera/ui/privacylogo/PrivacyLogoView;
 
-    iget-object p0, p0, Landroid/content/pm/ApplicationInfo;->metaData:Landroid/os/Bundle;
+    invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    const-string v0, "mediaeditor_api_for_camera_version_code"
+    move-result-object v1
 
-    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getInt(Ljava/lang/String;)I
+    check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
 
-    move-result p0
-    :try_end_0
-    .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+    iget v0, v0, Landroid/graphics/Insets;->bottom:I
 
-    goto :goto_0
+    invoke-virtual {p1}, Landroid/view/ContextThemeWrapper;->getResources()Landroid/content/res/Resources;
 
-    :catch_0
-    move-exception p0
+    move-result-object v2
 
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+    sget v3, Lgc/c;->bottom_privacy_logo_total_height:I
 
-    move-result-object p0
+    invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimension(I)F
 
-    const-string v0, "isMediaEditorInstalled: exception occur -> "
+    move-result v2
 
-    invoke-static {v0, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    float-to-int v2, v2
 
-    move-result-object p0
+    invoke-virtual {p1}, Landroid/view/ContextThemeWrapper;->getResources()Landroid/content/res/Resources;
 
-    new-array v0, v2, [Ljava/lang/Object;
+    move-result-object p1
 
-    const-string v1, "MediaEditorDependencyUtil"
+    sget v3, Lgc/c;->bottom_privacy_logo_height:I
 
-    invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p1, v3}, Landroid/content/res/Resources;->getDimension(I)F
 
-    :cond_0
-    const/4 p0, -0x1
+    move-result p1
 
-    :goto_0
-    const/4 v0, 0x1
+    float-to-int p1, p1
 
-    if-lt p0, v0, :cond_1
+    const/4 v3, 0x2
 
-    move v2, v0
+    invoke-static {v2, p1, v3, v0}, LC/g2;->c(IIII)I
 
-    :cond_1
-    return v2
+    move-result p1
+
+    iput p1, v1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    return-object p2
 .end method

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LZi/a;
+.implements Ldj/a;
 
 
 # annotations
@@ -136,7 +136,7 @@
     move v1, v6
 
     :goto_0
-    filled-new-array {p1, p2}, [I
+    filled-new-array/range {p1 .. p2}, [I
 
     move-result-object v2
 
@@ -168,7 +168,7 @@
 
     iget v5, v5, Lmiuix/spring/view/SpringHelper$c;->b:F
 
-    invoke-interface {p0, v4, v5}, LZi/a;->onSpringDistanceChanged(FF)V
+    invoke-interface {p0, v4, v5}, Ldj/a;->onSpringDistanceChanged(FF)V
 
     :cond_1
     move v9, v1
@@ -194,15 +194,15 @@
     sub-int/2addr v2, v1
 
     :cond_3
-    move v1, v3
-
     move-object v0, p0
-
-    move-object v3, p3
 
     move-object v4, p4
 
     move v5, p5
+
+    move v1, v3
+
+    move-object v3, p3
 
     invoke-virtual/range {v0 .. v5}, Lmiuix/spring/view/SpringHelper;->dispatchNestedPreScroll(II[I[II)Z
 
@@ -233,7 +233,7 @@
 .end method
 
 .method public handleNestedScroll(IIII[II[I)V
-    .locals 13
+    .locals 10
     .param p5    # [I
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -243,13 +243,9 @@
         .end annotation
     .end param
 
-    move-object v8, p0
+    const/4 v8, 0x1
 
-    move/from16 v9, p6
-
-    const/4 v10, 0x1
-
-    const/4 v11, 0x0
+    const/4 v9, 0x0
 
     if-nez p7, :cond_0
 
@@ -257,77 +253,96 @@
 
     new-array v0, v0, [I
 
-    aput v11, v0, v11
+    aput v9, v0, v9
 
-    aput v11, v0, v10
+    aput v9, v0, v8
 
-    move-object v12, v0
+    move-object v7, v0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move-object v5, p5
+
+    move/from16 v6, p6
+
+    move-object v0, p0
 
     goto :goto_0
 
     :cond_0
-    move-object/from16 v12, p7
+    move-object/from16 v7, p7
 
-    :goto_0
     move-object v0, p0
 
     move v1, p1
 
     move v2, p2
 
-    move/from16 v3, p3
+    move v3, p3
 
-    move/from16 v4, p4
+    move v4, p4
 
-    move-object/from16 v5, p5
+    move-object v5, p5
 
     move/from16 v6, p6
 
-    move-object v7, v12
-
+    :goto_0
     invoke-virtual/range {v0 .. v7}, Lmiuix/spring/view/SpringHelper;->dispatchNestedScroll(IIII[II[I)V
 
-    aget v0, v12, v11
+    move-object p1, v7
 
-    sub-int v0, p3, v0
+    aget p2, p1, v9
 
-    aget v1, v12, v10
+    sub-int/2addr p3, p2
 
-    sub-int v1, p4, v1
+    aget p2, p1, v8
 
-    if-nez v0, :cond_1
+    sub-int/2addr p4, p2
 
-    if-eqz v1, :cond_3
+    if-nez p3, :cond_1
+
+    if-eqz p4, :cond_2
 
     :cond_1
-    iget-object v2, v8, Lmiuix/spring/view/SpringHelper;->mHorizontal:Lmiuix/spring/view/SpringHelper$c;
+    iget-object p2, p0, Lmiuix/spring/view/SpringHelper;->mHorizontal:Lmiuix/spring/view/SpringHelper$c;
 
-    invoke-virtual {v2, v0, v9, v12}, Lmiuix/spring/view/SpringHelper$c;->d(II[I)Z
+    invoke-virtual {p2, p3, v6, p1}, Lmiuix/spring/view/SpringHelper$c;->d(II[I)Z
 
-    move-result v0
+    move-result p2
 
-    iget-object v2, v8, Lmiuix/spring/view/SpringHelper;->mVertical:Lmiuix/spring/view/SpringHelper$c;
+    iget-object p3, p0, Lmiuix/spring/view/SpringHelper;->mVertical:Lmiuix/spring/view/SpringHelper$c;
 
-    invoke-virtual {v2, v1, v9, v12}, Lmiuix/spring/view/SpringHelper$c;->d(II[I)Z
+    invoke-virtual {p3, p4, v6, p1}, Lmiuix/spring/view/SpringHelper$c;->d(II[I)Z
 
-    move-result v1
+    move-result p1
 
-    if-nez v0, :cond_2
+    if-nez p2, :cond_3
 
-    if-eqz v1, :cond_3
+    if-eqz p1, :cond_2
+
+    goto :goto_1
 
     :cond_2
-    iget-object v0, v8, Lmiuix/spring/view/SpringHelper;->mHorizontal:Lmiuix/spring/view/SpringHelper$c;
-
-    iget v0, v0, Lmiuix/spring/view/SpringHelper$c;->b:F
-
-    iget-object v1, v8, Lmiuix/spring/view/SpringHelper;->mVertical:Lmiuix/spring/view/SpringHelper$c;
-
-    iget v1, v1, Lmiuix/spring/view/SpringHelper$c;->b:F
-
-    invoke-interface {p0, v0, v1}, LZi/a;->onSpringDistanceChanged(FF)V
+    return-void
 
     :cond_3
+    :goto_1
+    iget-object p1, p0, Lmiuix/spring/view/SpringHelper;->mHorizontal:Lmiuix/spring/view/SpringHelper$c;
+
+    iget p1, p1, Lmiuix/spring/view/SpringHelper$c;->b:F
+
+    iget-object p2, p0, Lmiuix/spring/view/SpringHelper;->mVertical:Lmiuix/spring/view/SpringHelper$c;
+
+    iget p2, p2, Lmiuix/spring/view/SpringHelper$c;->b:F
+
+    invoke-interface {p0, p1, p2}, Ldj/a;->onSpringDistanceChanged(FF)V
+
     return-void
 .end method
 
@@ -378,7 +393,7 @@
 
     iget v0, v3, Lmiuix/spring/view/SpringHelper$c;->b:F
 
-    invoke-interface {p0, v2, v0}, LZi/a;->onSpringDistanceChanged(FF)V
+    invoke-interface {p0, v2, v0}, Ldj/a;->onSpringDistanceChanged(FF)V
 
     :cond_2
     return-void

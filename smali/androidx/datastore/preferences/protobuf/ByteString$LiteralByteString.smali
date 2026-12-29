@@ -299,7 +299,7 @@
 
     const-string v1, ", "
 
-    invoke-static {p2, p3, v0, v1, v1}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p3, v0, v1, v1}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 

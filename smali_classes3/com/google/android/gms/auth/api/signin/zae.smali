@@ -152,13 +152,13 @@
     :cond_0
     invoke-static {p1, p0}, Lcom/google/android/gms/common/internal/safeparcel/SafeParcelReader;->ensureAtEnd(Landroid/os/Parcel;I)V
 
-    new-instance p0, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;
-
-    move-object v2, p0
+    new-instance v2, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;
 
     invoke-direct/range {v2 .. v12}, Lcom/google/android/gms/auth/api/signin/GoogleSignInOptions;-><init>(ILjava/util/ArrayList;Landroid/accounts/Account;ZZZLjava/lang/String;Ljava/lang/String;Ljava/util/ArrayList;Ljava/lang/String;)V
 
-    return-object p0
+    return-object v2
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1

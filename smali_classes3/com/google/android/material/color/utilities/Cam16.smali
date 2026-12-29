@@ -127,59 +127,41 @@
 .end method
 
 .method private constructor <init>(DDDDDDDDD)V
-    .locals 3
-
-    move-object v0, p0
+    .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v1, 0x3
+    const/4 v0, 0x3
 
-    new-array v1, v1, [D
+    new-array v0, v0, [D
 
-    fill-array-data v1, :array_0
+    fill-array-data v0, :array_0
 
-    iput-object v1, v0, Lcom/google/android/material/color/utilities/Cam16;->tempArray:[D
+    iput-object v0, p0, Lcom/google/android/material/color/utilities/Cam16;->tempArray:[D
 
-    move-wide v1, p1
+    iput-wide p1, p0, Lcom/google/android/material/color/utilities/Cam16;->hue:D
 
-    iput-wide v1, v0, Lcom/google/android/material/color/utilities/Cam16;->hue:D
+    iput-wide p3, p0, Lcom/google/android/material/color/utilities/Cam16;->chroma:D
 
-    move-wide v1, p3
+    iput-wide p5, p0, Lcom/google/android/material/color/utilities/Cam16;->j:D
 
-    iput-wide v1, v0, Lcom/google/android/material/color/utilities/Cam16;->chroma:D
+    iput-wide p7, p0, Lcom/google/android/material/color/utilities/Cam16;->q:D
 
-    move-wide v1, p5
+    iput-wide p9, p0, Lcom/google/android/material/color/utilities/Cam16;->m:D
 
-    iput-wide v1, v0, Lcom/google/android/material/color/utilities/Cam16;->j:D
+    iput-wide p11, p0, Lcom/google/android/material/color/utilities/Cam16;->s:D
 
-    move-wide v1, p7
+    iput-wide p13, p0, Lcom/google/android/material/color/utilities/Cam16;->jstar:D
 
-    iput-wide v1, v0, Lcom/google/android/material/color/utilities/Cam16;->q:D
+    move-wide/from16 p1, p15
 
-    move-wide v1, p9
+    iput-wide p1, p0, Lcom/google/android/material/color/utilities/Cam16;->astar:D
 
-    iput-wide v1, v0, Lcom/google/android/material/color/utilities/Cam16;->m:D
+    move-wide/from16 p1, p17
 
-    move-wide v1, p11
-
-    iput-wide v1, v0, Lcom/google/android/material/color/utilities/Cam16;->s:D
-
-    move-wide/from16 v1, p13
-
-    iput-wide v1, v0, Lcom/google/android/material/color/utilities/Cam16;->jstar:D
-
-    move-wide/from16 v1, p15
-
-    iput-wide v1, v0, Lcom/google/android/material/color/utilities/Cam16;->astar:D
-
-    move-wide/from16 v1, p17
-
-    iput-wide v1, v0, Lcom/google/android/material/color/utilities/Cam16;->bstar:D
+    iput-wide p1, p0, Lcom/google/android/material/color/utilities/Cam16;->bstar:D
 
     return-void
-
-    nop
 
     :array_0
     .array-data 8
@@ -308,131 +290,127 @@
 .end method
 
 .method private static fromJchInViewingConditions(DDDLcom/google/android/material/color/utilities/ViewingConditions;)Lcom/google/android/material/color/utilities/Cam16;
-    .locals 23
-
-    move-wide/from16 v5, p0
-
-    move-wide/from16 v3, p2
-
-    move-wide/from16 v1, p4
+    .locals 27
 
     invoke-virtual/range {p6 .. p6}, Lcom/google/android/material/color/utilities/ViewingConditions;->getC()D
 
-    move-result-wide v7
+    move-result-wide v0
 
-    const-wide/high16 v11, 0x4010000000000000L    # 4.0
+    const-wide/high16 v2, 0x4010000000000000L    # 4.0
 
-    div-double v7, v11, v7
+    div-double v0, v2, v0
 
-    const-wide/high16 v9, 0x4059000000000000L    # 100.0
+    const-wide/high16 v4, 0x4059000000000000L    # 100.0
 
-    div-double v13, p0, v9
+    div-double v4, p0, v4
 
-    invoke-static {v13, v14}, Ljava/lang/Math;->sqrt(D)D
+    invoke-static {v4, v5}, Ljava/lang/Math;->sqrt(D)D
 
-    move-result-wide v9
+    move-result-wide v6
 
-    mul-double/2addr v9, v7
+    mul-double/2addr v6, v0
 
     invoke-virtual/range {p6 .. p6}, Lcom/google/android/material/color/utilities/ViewingConditions;->getAw()D
 
-    move-result-wide v7
+    move-result-wide v0
 
-    add-double/2addr v7, v11
+    add-double/2addr v0, v2
 
-    mul-double/2addr v7, v9
-
-    invoke-virtual/range {p6 .. p6}, Lcom/google/android/material/color/utilities/ViewingConditions;->getFlRoot()D
-
-    move-result-wide v9
-
-    mul-double/2addr v7, v9
+    mul-double/2addr v0, v6
 
     invoke-virtual/range {p6 .. p6}, Lcom/google/android/material/color/utilities/ViewingConditions;->getFlRoot()D
 
-    move-result-wide v9
+    move-result-wide v6
 
-    mul-double v15, v9, p2
+    mul-double v15, v6, v0
 
-    move-wide v9, v15
+    invoke-virtual/range {p6 .. p6}, Lcom/google/android/material/color/utilities/ViewingConditions;->getFlRoot()D
 
-    invoke-static {v13, v14}, Ljava/lang/Math;->sqrt(D)D
+    move-result-wide v0
 
-    move-result-wide v13
+    mul-double v17, v0, p2
 
-    div-double v13, p2, v13
+    invoke-static {v4, v5}, Ljava/lang/Math;->sqrt(D)D
+
+    move-result-wide v0
+
+    div-double v0, p2, v0
 
     invoke-virtual/range {p6 .. p6}, Lcom/google/android/material/color/utilities/ViewingConditions;->getC()D
 
-    move-result-wide v17
+    move-result-wide v4
 
-    mul-double v17, v17, v13
+    mul-double/2addr v4, v0
 
     invoke-virtual/range {p6 .. p6}, Lcom/google/android/material/color/utilities/ViewingConditions;->getAw()D
 
-    move-result-wide v13
+    move-result-wide v0
 
-    add-double/2addr v13, v11
+    add-double/2addr v0, v2
 
-    div-double v17, v17, v13
+    div-double/2addr v4, v0
 
-    invoke-static/range {v17 .. v18}, Ljava/lang/Math;->sqrt(D)D
+    invoke-static {v4, v5}, Ljava/lang/Math;->sqrt(D)D
 
-    move-result-wide v11
+    move-result-wide v0
 
-    const-wide/high16 v13, 0x4049000000000000L    # 50.0
+    const-wide/high16 v2, 0x4049000000000000L    # 50.0
 
-    mul-double/2addr v11, v13
+    mul-double v19, v0, v2
 
     invoke-static/range {p4 .. p5}, Ljava/lang/Math;->toRadians(D)D
 
-    move-result-wide v17
+    move-result-wide v0
 
-    const-wide v13, 0x3ffb333333333334L    # 1.7000000000000002
+    const-wide v2, 0x3ffb333333333334L    # 1.7000000000000002
 
-    mul-double v13, v13, p0
+    mul-double v2, v2, p0
 
-    const-wide v19, 0x3f7cac083126e979L    # 0.007
+    const-wide v4, 0x3f7cac083126e979L    # 0.007
 
-    mul-double v19, v19, p0
+    mul-double v4, v4, p0
 
-    const-wide/high16 v21, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v6, 0x3ff0000000000000L    # 1.0
 
-    add-double v19, v19, v21
+    add-double/2addr v4, v6
 
-    div-double v13, v13, v19
+    div-double v21, v2, v4
 
-    const-wide v19, 0x3f9758e219652bd4L    # 0.0228
+    const-wide v2, 0x3f9758e219652bd4L    # 0.0228
 
-    mul-double v15, v15, v19
+    mul-double v2, v2, v17
 
-    invoke-static/range {v15 .. v16}, Ljava/lang/Math;->log1p(D)D
+    invoke-static {v2, v3}, Ljava/lang/Math;->log1p(D)D
 
-    move-result-wide v15
+    move-result-wide v2
 
-    const-wide v19, 0x4045ee08fb823ee0L    # 43.859649122807014
+    const-wide v4, 0x4045ee08fb823ee0L    # 43.859649122807014
 
-    mul-double v19, v19, v15
+    mul-double/2addr v2, v4
 
-    invoke-static/range {v17 .. v18}, Ljava/lang/Math;->cos(D)D
+    invoke-static {v0, v1}, Ljava/lang/Math;->cos(D)D
 
-    move-result-wide v15
+    move-result-wide v4
 
-    mul-double v15, v15, v19
+    mul-double v23, v4, v2
 
-    invoke-static/range {v17 .. v18}, Ljava/lang/Math;->sin(D)D
+    invoke-static {v0, v1}, Ljava/lang/Math;->sin(D)D
 
-    move-result-wide v17
+    move-result-wide v0
 
-    mul-double v17, v17, v19
+    mul-double v25, v0, v2
 
-    new-instance v19, Lcom/google/android/material/color/utilities/Cam16;
+    new-instance v8, Lcom/google/android/material/color/utilities/Cam16;
 
-    move-object/from16 v0, v19
+    move-wide/from16 v13, p0
 
-    invoke-direct/range {v0 .. v18}, Lcom/google/android/material/color/utilities/Cam16;-><init>(DDDDDDDDD)V
+    move-wide/from16 v11, p2
 
-    return-object v19
+    move-wide/from16 v9, p4
+
+    invoke-direct/range {v8 .. v26}, Lcom/google/android/material/color/utilities/Cam16;-><init>(DDDDDDDDD)V
+
+    return-object v8
 .end method
 
 .method public static fromUcs(DDD)Lcom/google/android/material/color/utilities/Cam16;
@@ -454,9 +432,9 @@
 .end method
 
 .method public static fromUcsInViewingConditions(DDDLcom/google/android/material/color/utilities/ViewingConditions;)Lcom/google/android/material/color/utilities/Cam16;
-    .locals 11
+    .locals 4
 
-    invoke-static/range {p2 .. p5}, Ljava/lang/Math;->hypot(DD)D
+    invoke-static {p2, p3, p4, p5}, Ljava/lang/Math;->hypot(DD)D
 
     move-result-wide v0
 
@@ -470,58 +448,54 @@
 
     div-double/2addr v0, v2
 
-    invoke-virtual/range {p6 .. p6}, Lcom/google/android/material/color/utilities/ViewingConditions;->getFlRoot()D
+    invoke-virtual {p6}, Lcom/google/android/material/color/utilities/ViewingConditions;->getFlRoot()D
 
     move-result-wide v2
 
-    div-double v6, v0, v2
+    div-double/2addr v0, v2
 
-    move-wide v0, p2
+    invoke-static {p4, p5, p2, p3}, Ljava/lang/Math;->atan2(DD)D
 
-    move-wide v2, p4
+    move-result-wide p2
 
-    invoke-static {v2, v3, p2, p3}, Ljava/lang/Math;->atan2(DD)D
+    const-wide p4, 0x404ca5dc1a63c1f8L    # 57.29577951308232
 
-    move-result-wide v0
+    mul-double/2addr p2, p4
 
-    const-wide v2, 0x404ca5dc1a63c1f8L    # 57.29577951308232
+    const-wide/16 p4, 0x0
 
-    mul-double/2addr v0, v2
+    cmpg-double p4, p2, p4
 
-    const-wide/16 v2, 0x0
+    if-gez p4, :cond_0
 
-    cmpg-double v2, v0, v2
+    const-wide p4, 0x4076800000000000L    # 360.0
 
-    if-gez v2, :cond_0
-
-    const-wide v2, 0x4076800000000000L    # 360.0
-
-    add-double/2addr v0, v2
+    add-double/2addr p2, p4
 
     :cond_0
-    move-wide v8, v0
+    move-wide p4, p2
 
-    const-wide/high16 v0, 0x4059000000000000L    # 100.0
+    const-wide/high16 p2, 0x4059000000000000L    # 100.0
 
-    sub-double v0, p0, v0
+    sub-double p2, p0, p2
 
     const-wide v2, 0x3f7cac083126e979L    # 0.007
 
-    mul-double/2addr v0, v2
+    mul-double/2addr p2, v2
 
     const-wide/high16 v2, 0x3ff0000000000000L    # 1.0
 
-    sub-double/2addr v2, v0
+    sub-double/2addr v2, p2
 
-    div-double v4, p0, v2
+    div-double/2addr p0, v2
 
-    move-object/from16 v10, p6
+    move-wide p2, v0
 
-    invoke-static/range {v4 .. v10}, Lcom/google/android/material/color/utilities/Cam16;->fromJchInViewingConditions(DDDLcom/google/android/material/color/utilities/ViewingConditions;)Lcom/google/android/material/color/utilities/Cam16;
+    invoke-static/range {p0 .. p6}, Lcom/google/android/material/color/utilities/Cam16;->fromJchInViewingConditions(DDDLcom/google/android/material/color/utilities/ViewingConditions;)Lcom/google/android/material/color/utilities/Cam16;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public static fromXyzInViewingConditions(DDDLcom/google/android/material/color/utilities/ViewingConditions;)Lcom/google/android/material/color/utilities/Cam16;
@@ -945,17 +919,13 @@
 
     move-result-wide v0
 
-    mul-double/2addr v0, v8
-
-    move-wide/from16 v23, v0
+    mul-double v23, v0, v8
 
     invoke-virtual/range {p6 .. p6}, Lcom/google/android/material/color/utilities/ViewingConditions;->getFlRoot()D
 
-    move-result-wide v6
+    move-result-wide v0
 
-    mul-double/2addr v6, v0
-
-    move-wide/from16 v29, v6
+    mul-double v29, v0, v23
 
     invoke-virtual/range {p6 .. p6}, Lcom/google/android/material/color/utilities/ViewingConditions;->getC()D
 
@@ -965,11 +935,11 @@
 
     invoke-virtual/range {p6 .. p6}, Lcom/google/android/material/color/utilities/ViewingConditions;->getAw()D
 
-    move-result-wide v8
+    move-result-wide v6
 
-    add-double/2addr v8, v4
+    add-double/2addr v6, v4
 
-    div-double/2addr v0, v8
+    div-double/2addr v0, v6
 
     invoke-static {v0, v1}, Ljava/lang/Math;->sqrt(D)D
 
@@ -987,17 +957,17 @@
 
     mul-double v4, v4, v25
 
-    const-wide/high16 v8, 0x3ff0000000000000L    # 1.0
+    const-wide/high16 v6, 0x3ff0000000000000L    # 1.0
 
-    add-double/2addr v4, v8
+    add-double/2addr v4, v6
 
     div-double v33, v0, v4
 
     const-wide v0, 0x3f9758e219652bd4L    # 0.0228
 
-    mul-double/2addr v6, v0
+    mul-double v0, v0, v29
 
-    invoke-static {v6, v7}, Ljava/lang/Math;->log1p(D)D
+    invoke-static {v0, v1}, Ljava/lang/Math;->log1p(D)D
 
     move-result-wide v0
 
@@ -1017,13 +987,11 @@
 
     mul-double v37, v2, v0
 
-    new-instance v0, Lcom/google/android/material/color/utilities/Cam16;
-
-    move-object/from16 v20, v0
+    new-instance v20, Lcom/google/android/material/color/utilities/Cam16;
 
     invoke-direct/range {v20 .. v38}, Lcom/google/android/material/color/utilities/Cam16;-><init>(DDDDDDDDD)V
 
-    return-object v0
+    return-object v20
 .end method
 
 
@@ -1201,9 +1169,7 @@
 .end method
 
 .method public xyzInViewingConditions(Lcom/google/android/material/color/utilities/ViewingConditions;[D)[D
-    .locals 23
-
-    const/4 v2, 0x0
+    .locals 26
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/material/color/utilities/Cam16;->getChroma()D
 
@@ -1277,31 +1243,31 @@
 
     invoke-static {v3, v4, v9, v10}, Ljava/lang/Math;->pow(DD)D
 
-    move-result-wide v3
+    move-result-wide v11
 
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/material/color/utilities/Cam16;->getHue()D
 
+    move-result-wide v3
+
+    invoke-static {v3, v4}, Ljava/lang/Math;->toRadians(D)D
+
+    move-result-wide v3
+
+    const-wide/high16 v9, 0x4000000000000000L    # 2.0
+
+    add-double/2addr v9, v3
+
+    invoke-static {v9, v10}, Ljava/lang/Math;->cos(D)D
+
     move-result-wide v9
-
-    invoke-static {v9, v10}, Ljava/lang/Math;->toRadians(D)D
-
-    move-result-wide v9
-
-    const-wide/high16 v11, 0x4000000000000000L    # 2.0
-
-    add-double/2addr v11, v9
-
-    invoke-static {v11, v12}, Ljava/lang/Math;->cos(D)D
-
-    move-result-wide v11
 
     const-wide v13, 0x400e666666666666L    # 3.8
 
-    add-double/2addr v11, v13
+    add-double/2addr v9, v13
 
     const-wide/high16 v13, 0x3fd0000000000000L    # 0.25
 
-    mul-double/2addr v11, v13
+    mul-double/2addr v9, v13
 
     invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/ViewingConditions;->getAw()D
 
@@ -1310,6 +1276,10 @@
     invoke-virtual/range {p0 .. p0}, Lcom/google/android/material/color/utilities/Cam16;->getJ()D
 
     move-result-wide v15
+
+    const/16 v19, 0x2
+
+    const/16 v20, 0x1
 
     div-double v0, v15, v7
 
@@ -1325,189 +1295,189 @@
 
     move-result-wide v17
 
-    div-double v7, v15, v17
+    move-wide/from16 v22, v3
 
-    invoke-static {v0, v1, v7, v8}, Ljava/lang/Math;->pow(DD)D
+    const/16 v21, 0x0
+
+    div-double v2, v15, v17
+
+    invoke-static {v0, v1, v2, v3}, Ljava/lang/Math;->pow(DD)D
 
     move-result-wide v0
 
     mul-double/2addr v0, v13
 
-    const-wide v7, 0x40ae0c4ec4ec4ec5L    # 3846.153846153846
+    const-wide v2, 0x40ae0c4ec4ec4ec5L    # 3846.153846153846
 
-    mul-double/2addr v11, v7
+    mul-double/2addr v9, v2
 
     invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/ViewingConditions;->getNc()D
 
-    move-result-wide v7
+    move-result-wide v2
 
-    mul-double/2addr v7, v11
+    mul-double/2addr v2, v9
 
     invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/ViewingConditions;->getNcb()D
 
-    move-result-wide v11
+    move-result-wide v9
 
-    mul-double/2addr v11, v7
+    mul-double/2addr v9, v2
 
     invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/ViewingConditions;->getNbb()D
 
-    move-result-wide v7
+    move-result-wide v2
 
-    div-double/2addr v0, v7
+    div-double/2addr v0, v2
 
-    invoke-static {v9, v10}, Ljava/lang/Math;->sin(D)D
+    invoke-static/range {v22 .. v23}, Ljava/lang/Math;->sin(D)D
 
-    move-result-wide v7
+    move-result-wide v2
 
-    invoke-static {v9, v10}, Ljava/lang/Math;->cos(D)D
+    invoke-static/range {v22 .. v23}, Ljava/lang/Math;->cos(D)D
 
-    move-result-wide v9
+    move-result-wide v15
 
     const-wide v13, 0x3fd3851eb851eb85L    # 0.305
 
     add-double/2addr v13, v0
 
-    const-wide/high16 v15, 0x4037000000000000L    # 23.0
+    const-wide/high16 v17, 0x4037000000000000L    # 23.0
 
-    mul-double/2addr v13, v15
+    mul-double v13, v13, v17
 
-    mul-double v21, v13, v3
+    mul-double v22, v13, v11
 
-    mul-double v17, v11, v15
+    mul-double v17, v17, v9
 
     const-wide/high16 v13, 0x4026000000000000L    # 11.0
 
-    move-wide v11, v3
+    invoke-static/range {v11 .. v18}, LM4/w;->b(DDDD)D
 
-    move-wide v15, v9
-
-    invoke-static/range {v11 .. v18}, LA/O;->b(DDDD)D
-
-    move-result-wide v11
+    move-result-wide v9
 
     const-wide/high16 v13, 0x405b000000000000L    # 108.0
 
-    mul-double/2addr v3, v13
+    mul-double/2addr v11, v13
 
-    mul-double/2addr v3, v7
+    mul-double/2addr v11, v2
 
-    add-double/2addr v3, v11
+    add-double/2addr v11, v9
 
-    div-double v21, v21, v3
+    div-double v22, v22, v11
 
-    mul-double v9, v9, v21
+    mul-double v15, v15, v22
 
-    mul-double v21, v21, v7
+    mul-double v22, v22, v2
 
-    const-wide v3, 0x407cc00000000000L    # 460.0
+    const-wide v2, 0x407cc00000000000L    # 460.0
 
-    mul-double/2addr v0, v3
+    mul-double/2addr v0, v2
 
-    const-wide v3, 0x407c300000000000L    # 451.0
+    const-wide v2, 0x407c300000000000L    # 451.0
 
-    mul-double/2addr v3, v9
+    mul-double/2addr v2, v15
 
-    add-double/2addr v3, v0
+    add-double/2addr v2, v0
 
-    const-wide/high16 v7, 0x4072000000000000L    # 288.0
+    const-wide/high16 v9, 0x4072000000000000L    # 288.0
 
-    mul-double v7, v7, v21
+    mul-double v9, v9, v22
 
-    add-double/2addr v7, v3
+    add-double/2addr v9, v2
 
-    const-wide v3, 0x4095ec0000000000L    # 1403.0
+    const-wide v2, 0x4095ec0000000000L    # 1403.0
 
-    div-double/2addr v7, v3
+    div-double/2addr v9, v2
 
     const-wide v11, 0x408bd80000000000L    # 891.0
 
-    mul-double/2addr v11, v9
+    mul-double/2addr v11, v15
 
     sub-double v11, v0, v11
 
     const-wide v13, 0x4070500000000000L    # 261.0
 
-    mul-double v13, v13, v21
+    mul-double v13, v13, v22
 
     sub-double/2addr v11, v13
 
-    div-double/2addr v11, v3
+    div-double/2addr v11, v2
 
     const-wide v13, 0x406b800000000000L    # 220.0
 
-    mul-double/2addr v9, v13
+    mul-double/2addr v15, v13
 
-    sub-double/2addr v0, v9
+    sub-double/2addr v0, v15
 
-    const-wide v9, 0x40b89c0000000000L    # 6300.0
+    const-wide v13, 0x40b89c0000000000L    # 6300.0
 
-    mul-double v21, v21, v9
+    mul-double v22, v22, v13
 
-    sub-double v0, v0, v21
+    sub-double v0, v0, v22
 
-    div-double/2addr v0, v3
+    div-double/2addr v0, v2
 
-    invoke-static {v7, v8}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v9, v10}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v3
+    move-result-wide v2
 
-    const-wide v9, 0x403b2147ae147ae1L    # 27.13
+    const-wide v13, 0x403b2147ae147ae1L    # 27.13
 
-    mul-double/2addr v3, v9
+    mul-double/2addr v2, v13
 
-    invoke-static {v7, v8}, Ljava/lang/Math;->abs(D)D
+    invoke-static {v9, v10}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v13
+    move-result-wide v15
 
-    const-wide/high16 v15, 0x4079000000000000L    # 400.0
+    const-wide/high16 v17, 0x4079000000000000L    # 400.0
 
-    sub-double v13, v15, v13
+    sub-double v15, v17, v15
 
-    div-double/2addr v3, v13
+    div-double/2addr v2, v15
 
-    invoke-static {v5, v6, v3, v4}, Ljava/lang/Math;->max(DD)D
+    invoke-static {v5, v6, v2, v3}, Ljava/lang/Math;->max(DD)D
 
-    move-result-wide v3
+    move-result-wide v2
 
-    invoke-static {v7, v8}, Ljava/lang/Math;->signum(D)D
+    invoke-static {v9, v10}, Ljava/lang/Math;->signum(D)D
 
-    move-result-wide v7
+    move-result-wide v9
 
     invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/ViewingConditions;->getFl()D
 
-    move-result-wide v13
+    move-result-wide v15
 
-    const-wide/high16 v17, 0x4059000000000000L    # 100.0
+    div-double v15, v7, v15
 
-    div-double v13, v17, v13
+    mul-double/2addr v15, v9
 
-    mul-double/2addr v13, v7
+    const-wide v9, 0x40030c30c30c30c3L    # 2.380952380952381
 
-    const-wide v7, 0x40030c30c30c30c3L    # 2.380952380952381
+    invoke-static {v2, v3, v9, v10}, Ljava/lang/Math;->pow(DD)D
 
-    invoke-static {v3, v4, v7, v8}, Ljava/lang/Math;->pow(DD)D
+    move-result-wide v2
 
-    move-result-wide v3
-
-    mul-double/2addr v3, v13
+    mul-double/2addr v2, v15
 
     invoke-static {v11, v12}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v13
+    move-result-wide v15
 
-    mul-double/2addr v13, v9
+    mul-double/2addr v15, v13
 
     invoke-static {v11, v12}, Ljava/lang/Math;->abs(D)D
 
-    move-result-wide v17
+    move-result-wide v22
 
-    sub-double v17, v15, v17
+    sub-double v22, v17, v22
 
-    div-double v13, v13, v17
+    move-wide/from16 v24, v7
 
-    invoke-static {v5, v6, v13, v14}, Ljava/lang/Math;->max(DD)D
+    div-double v7, v15, v22
 
-    move-result-wide v13
+    invoke-static {v5, v6, v7, v8}, Ljava/lang/Math;->max(DD)D
+
+    move-result-wide v7
 
     invoke-static {v11, v12}, Ljava/lang/Math;->signum(D)D
 
@@ -1515,37 +1485,35 @@
 
     invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/ViewingConditions;->getFl()D
 
-    move-result-wide v17
+    move-result-wide v15
 
-    const-wide/high16 v19, 0x4059000000000000L    # 100.0
+    div-double v15, v24, v15
 
-    div-double v17, v19, v17
+    mul-double/2addr v15, v11
 
-    mul-double v17, v17, v11
+    invoke-static {v7, v8, v9, v10}, Ljava/lang/Math;->pow(DD)D
 
-    invoke-static {v13, v14, v7, v8}, Ljava/lang/Math;->pow(DD)D
+    move-result-wide v7
+
+    mul-double/2addr v7, v15
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->abs(D)D
 
     move-result-wide v11
 
-    mul-double v11, v11, v17
+    mul-double/2addr v11, v13
 
     invoke-static {v0, v1}, Ljava/lang/Math;->abs(D)D
 
     move-result-wide v13
 
-    mul-double/2addr v13, v9
+    sub-double v17, v17, v13
 
-    invoke-static {v0, v1}, Ljava/lang/Math;->abs(D)D
+    div-double v11, v11, v17
 
-    move-result-wide v9
+    invoke-static {v5, v6, v11, v12}, Ljava/lang/Math;->max(DD)D
 
-    sub-double/2addr v15, v9
-
-    div-double/2addr v13, v15
-
-    invoke-static {v5, v6, v13, v14}, Ljava/lang/Math;->max(DD)D
-
-    move-result-wide v5
+    move-result-wide v4
 
     invoke-static {v0, v1}, Ljava/lang/Math;->signum(D)D
 
@@ -1553,124 +1521,118 @@
 
     invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/ViewingConditions;->getFl()D
 
-    move-result-wide v9
+    move-result-wide v11
 
-    const-wide/high16 v13, 0x4059000000000000L    # 100.0
+    div-double v11, v24, v11
 
-    div-double v9, v13, v9
+    mul-double/2addr v11, v0
 
-    mul-double/2addr v9, v0
-
-    invoke-static {v5, v6, v7, v8}, Ljava/lang/Math;->pow(DD)D
+    invoke-static {v4, v5, v9, v10}, Ljava/lang/Math;->pow(DD)D
 
     move-result-wide v0
 
-    mul-double/2addr v0, v9
+    mul-double/2addr v0, v11
 
     invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/ViewingConditions;->getRgbD()[D
 
-    move-result-object v5
+    move-result-object v4
 
-    aget-wide v5, v5, v2
+    aget-wide v4, v4, v21
 
-    div-double/2addr v3, v5
-
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/ViewingConditions;->getRgbD()[D
-
-    move-result-object v5
-
-    const/4 v6, 0x1
-
-    aget-wide v7, v5, v6
-
-    div-double/2addr v11, v7
+    div-double/2addr v2, v4
 
     invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/ViewingConditions;->getRgbD()[D
 
-    move-result-object v5
+    move-result-object v4
 
-    const/4 v7, 0x2
+    aget-wide v4, v4, v20
 
-    aget-wide v8, v5, v7
+    div-double/2addr v7, v4
 
-    div-double/2addr v0, v8
+    invoke-virtual/range {p1 .. p1}, Lcom/google/android/material/color/utilities/ViewingConditions;->getRgbD()[D
 
-    sget-object v5, Lcom/google/android/material/color/utilities/Cam16;->CAM16RGB_TO_XYZ:[[D
+    move-result-object v4
 
-    aget-object v8, v5, v2
+    aget-wide v4, v4, v19
 
-    aget-wide v9, v8, v2
+    div-double/2addr v0, v4
 
-    mul-double/2addr v9, v3
+    sget-object v4, Lcom/google/android/material/color/utilities/Cam16;->CAM16RGB_TO_XYZ:[[D
 
-    aget-wide v13, v8, v6
+    aget-object v5, v4, v21
 
-    mul-double/2addr v13, v11
+    aget-wide v9, v5, v21
 
-    add-double/2addr v13, v9
+    mul-double/2addr v9, v2
 
-    aget-wide v8, v8, v7
+    aget-wide v11, v5, v20
 
-    mul-double/2addr v8, v0
+    mul-double/2addr v11, v7
 
-    add-double/2addr v8, v13
+    add-double/2addr v11, v9
 
-    aget-object v10, v5, v6
+    aget-wide v5, v5, v19
 
-    aget-wide v13, v10, v2
+    mul-double/2addr v5, v0
 
-    mul-double/2addr v13, v3
+    add-double/2addr v5, v11
 
-    aget-wide v15, v10, v6
+    aget-object v9, v4, v20
 
-    mul-double/2addr v15, v11
+    aget-wide v10, v9, v21
 
-    add-double/2addr v15, v13
+    mul-double/2addr v10, v2
 
-    aget-wide v13, v10, v7
+    aget-wide v12, v9, v20
 
-    mul-double/2addr v13, v0
+    mul-double/2addr v12, v7
 
-    add-double/2addr v13, v15
+    add-double/2addr v12, v10
 
-    aget-object v5, v5, v7
+    aget-wide v9, v9, v19
 
-    aget-wide v15, v5, v2
+    mul-double/2addr v9, v0
 
-    mul-double/2addr v3, v15
+    add-double/2addr v9, v12
 
-    aget-wide v15, v5, v6
+    aget-object v4, v4, v19
 
-    mul-double/2addr v11, v15
+    aget-wide v11, v4, v21
 
-    add-double/2addr v11, v3
+    mul-double/2addr v2, v11
 
-    aget-wide v3, v5, v7
+    aget-wide v11, v4, v20
 
-    mul-double/2addr v0, v3
+    mul-double/2addr v7, v11
 
-    add-double/2addr v0, v11
+    add-double/2addr v7, v2
+
+    aget-wide v2, v4, v19
+
+    mul-double/2addr v0, v2
+
+    add-double/2addr v0, v7
 
     if-eqz p2, :cond_2
 
-    aput-wide v8, p2, v2
+    aput-wide v5, p2, v21
 
-    aput-wide v13, p2, v6
+    aput-wide v9, p2, v20
 
-    aput-wide v0, p2, v7
+    aput-wide v0, p2, v19
 
     return-object p2
 
     :cond_2
-    const/4 v3, 0x3
+    const/4 v2, 0x3
 
-    new-array v3, v3, [D
+    new-array v2, v2, [D
 
-    aput-wide v8, v3, v2
+    aput-wide v5, v2, v21
 
-    aput-wide v13, v3, v6
+    aput-wide v9, v2, v20
 
-    aput-wide v0, v3, v7
+    aput-wide v0, v2, v19
 
-    return-object v3
+    return-object v2
 .end method

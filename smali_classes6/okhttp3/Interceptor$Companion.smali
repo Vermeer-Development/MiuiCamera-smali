@@ -28,7 +28,7 @@
         "block",
         "Lokhttp3/Interceptor;",
         "invoke",
-        "(Lzf/l;)Lokhttp3/Interceptor;",
+        "(LCf/l;)Lokhttp3/Interceptor;",
         "okhttp"
     }
     k = 0x1
@@ -68,12 +68,12 @@
 
 
 # virtual methods
-.method public final invoke(Lzf/l;)Lokhttp3/Interceptor;
+.method public final invoke(LCf/l;)Lokhttp3/Interceptor;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Lokhttp3/Interceptor$Chain;",
             "Lokhttp3/Response;",
@@ -88,7 +88,7 @@
 
     new-instance p0, Lokhttp3/Interceptor$Companion$invoke$1;
 
-    invoke-direct {p0, p1}, Lokhttp3/Interceptor$Companion$invoke$1;-><init>(Lzf/l;)V
+    invoke-direct {p0, p1}, Lokhttp3/Interceptor$Companion$invoke$1;-><init>(LCf/l;)V
 
     return-object p0
 .end method

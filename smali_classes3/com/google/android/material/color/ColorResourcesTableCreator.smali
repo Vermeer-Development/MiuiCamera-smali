@@ -406,7 +406,7 @@
 
     and-int/lit16 v0, v0, 0xff
 
-    invoke-static {v0, p1}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 

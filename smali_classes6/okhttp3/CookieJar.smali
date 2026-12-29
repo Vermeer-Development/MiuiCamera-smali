@@ -22,7 +22,7 @@
         "",
         "Lokhttp3/Cookie;",
         "cookies",
-        "Lkf/A;",
+        "Lnf/x;",
         "saveFromResponse",
         "(Lokhttp3/HttpUrl;Ljava/util/List;)V",
         "loadForRequest",

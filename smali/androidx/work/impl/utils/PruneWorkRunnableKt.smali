@@ -62,7 +62,7 @@
 
     const-string p0, "PruneWork"
 
-    invoke-static {p1, p0, p2, v0}, Landroidx/work/OperationKt;->launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;Lzf/a;)Landroidx/work/Operation;
+    invoke-static {p1, p0, p2, v0}, Landroidx/work/OperationKt;->launchOperation(Landroidx/work/Tracer;Ljava/lang/String;Ljava/util/concurrent/Executor;LCf/a;)Landroidx/work/Operation;
 
     move-result-object p0
 

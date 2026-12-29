@@ -24,13 +24,13 @@
         "Lokio/BufferedSource;",
         "source",
         "readFrom",
-        "(Lokio/BufferedSource;Lof/e;)Ljava/lang/Object;",
+        "(Lokio/BufferedSource;Lrf/e;)Ljava/lang/Object;",
         "t",
         "Lokio/BufferedSink;",
         "sink",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeTo",
-        "(Ljava/lang/Object;Lokio/BufferedSink;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/Object;Lokio/BufferedSink;Lrf/e;)Ljava/lang/Object;",
         "getDefaultValue",
         "()Ljava/lang/Object;",
         "defaultValue",
@@ -55,26 +55,26 @@
     .end annotation
 .end method
 
-.method public abstract readFrom(Lokio/BufferedSource;Lof/e;)Ljava/lang/Object;
+.method public abstract readFrom(Lokio/BufferedSource;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lokio/BufferedSource;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 .end method
 
-.method public abstract writeTo(Ljava/lang/Object;Lokio/BufferedSink;Lof/e;)Ljava/lang/Object;
+.method public abstract writeTo(Ljava/lang/Object;Lokio/BufferedSink;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
             "Lokio/BufferedSink;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }

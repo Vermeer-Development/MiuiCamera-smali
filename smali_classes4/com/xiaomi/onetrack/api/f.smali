@@ -77,7 +77,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     iget-object v0, v1, Lcom/xiaomi/onetrack/api/f;->i:Lcom/xiaomi/onetrack/api/c;
@@ -178,9 +178,9 @@
 
     iget-boolean v5, v1, Lcom/xiaomi/onetrack/api/f;->a:Z
 
-    move-object/from16 v16, v6
-
     move/from16 v17, v5
+
+    move-object/from16 v16, v6
 
     invoke-static/range {v7 .. v17}, Lcom/xiaomi/onetrack/api/am;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JLcom/xiaomi/onetrack/Configuration;Lorg/json/JSONObject;Lcom/xiaomi/onetrack/util/x;Z)Ljava/lang/String;
 
@@ -190,7 +190,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :goto_0
     new-instance v5, Ljava/lang/StringBuilder;
@@ -199,7 +199,7 @@
 
     invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v5, v2}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {v0, v5, v2}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     instance-of v0, v0, Lorg/json/JSONException;
 

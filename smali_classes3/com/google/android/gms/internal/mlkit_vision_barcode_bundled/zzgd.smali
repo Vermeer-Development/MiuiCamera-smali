@@ -484,9 +484,7 @@
     :goto_2
     if-nez v11, :cond_7
 
-    move v0, v2
-
-    goto :goto_3
+    return v2
 
     :cond_7
     add-int/2addr v7, v10
@@ -497,7 +495,6 @@
 
     if-ne v7, v11, :cond_8
 
-    :goto_3
     return v0
 
     :cond_8
@@ -518,12 +515,12 @@
 
     move v3, v2
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_a
     add-int/2addr v3, v10
 
-    :goto_4
+    :goto_3
     if-ne v10, v9, :cond_b
 
     invoke-virtual {v5}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgb;->zza()Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzdd;

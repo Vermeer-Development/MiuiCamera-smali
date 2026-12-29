@@ -113,7 +113,7 @@
 
     if-le p0, p1, :cond_0
 
-    move v1, v2
+    return v2
 
     :cond_0
     return v1
@@ -131,7 +131,7 @@
 
     if-le p0, p2, :cond_2
 
-    move v1, v2
+    return v2
 
     :cond_2
     return v1
@@ -143,7 +143,7 @@
 
     if-lt p0, p3, :cond_4
 
-    move v1, v2
+    return v2
 
     :cond_4
     return v1
@@ -164,7 +164,7 @@
 
     invoke-direct {p0, v0}, Lokhttp3/internal/platform/ConscryptPlatform;-><init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    move-object v0, p0
+    return-object p0
 
     :cond_0
     return-object v0

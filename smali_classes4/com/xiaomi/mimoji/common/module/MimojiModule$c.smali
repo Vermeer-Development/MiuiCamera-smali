@@ -1,5 +1,5 @@
 .class public final Lcom/xiaomi/mimoji/common/module/MimojiModule$c;
-.super LC3/H;
+.super LE3/K;
 .source "SourceFile"
 
 
@@ -15,10 +15,10 @@
 
 
 # virtual methods
-.method public final b([LZ5/K;Lx3/c;Landroid/graphics/Rect;)V
+.method public final a([Lb6/I;Lz3/c;Landroid/graphics/Rect;)V
     .locals 3
 
-    invoke-virtual {p0}, LC3/H;->c()Ljava/util/Optional;
+    invoke-virtual {p0}, LE3/K;->c()Ljava/util/Optional;
 
     move-result-object p0
 
@@ -41,11 +41,11 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getCameraManager()Ls3/j;
+    invoke-virtual {p0}, Lcom/android/camera/module/BaseModule;->getCameraManager()Lu3/k;
 
     move-result-object p2
 
-    invoke-interface {p2}, Ls3/j;->getCapabilities()LZ5/d;
+    invoke-interface {p2}, Lu3/k;->getCapabilities()Lb6/c;
 
     move-result-object p2
 
@@ -56,53 +56,53 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {}, LZ/a;->e()Lh0/a;
+    invoke-static {}, Lb0/a;->d()Lj0/a;
 
     move-result-object v0
 
-    const-class v1, Lgd/s;
+    const-class v1, Lid/s;
 
-    invoke-virtual {v0, v1}, Lh0/a;->a(Ljava/lang/Class;)Lh0/c;
+    invoke-virtual {v0, v1}, Lj0/a;->a(Ljava/lang/Class;)Lj0/c;
 
     move-result-object v0
 
-    check-cast v0, Lgd/s;
+    check-cast v0, Lid/s;
 
-    sget-object v1, LS3/g$a;->a:LS3/g;
+    sget-object v1, LU3/g$a;->a:LU3/g;
 
-    const-class v2, LV3/i0;
+    const-class v2, LX3/i0;
 
-    invoke-virtual {v1, v2}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {v1, v2}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
 
     move-result-object v1
 
-    check-cast v1, LV3/i0;
+    check-cast v1, LX3/i0;
 
     if-eqz v1, :cond_2
 
-    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->vd(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Lld/b;
+    invoke-static {p0}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->id(Lcom/xiaomi/mimoji/common/module/MimojiModule;)Lnd/b;
 
     move-result-object v2
 
     if-eqz v2, :cond_2
 
-    invoke-virtual {v0}, Lgd/s;->c()Z
+    invoke-virtual {v0}, Lid/s;->c()Z
 
     move-result v0
 
     if-eqz v0, :cond_2
 
-    invoke-static {p2}, LZ5/e;->d(LZ5/d;)Landroid/graphics/Rect;
+    invoke-static {p2}, Lb6/d;->d(Lb6/c;)Landroid/graphics/Rect;
 
     move-result-object p2
 
-    invoke-interface {v1, p1, p2, p3}, LV3/i0;->Sc([LZ5/K;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
+    invoke-interface {v1, p1, p2, p3}, LX3/i0;->Rb([Lb6/I;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
 
-    invoke-interface {v1}, LV3/i0;->ad()Z
+    invoke-interface {v1}, LX3/i0;->bd()Z
 
     move-result p1
 
-    invoke-static {p0, p1}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->Hd(Lcom/xiaomi/mimoji/common/module/MimojiModule;Z)V
+    invoke-static {p0, p1}, Lcom/xiaomi/mimoji/common/module/MimojiModule;->Ad(Lcom/xiaomi/mimoji/common/module/MimojiModule;Z)V
 
     :cond_2
     :goto_0

@@ -19,7 +19,7 @@
         "",
         "Lcom/google/firebase/sessions/SessionDetails;",
         "sessionDetails",
-        "Lkf/A;",
+        "Lnf/x;",
         "mayLogSession",
         "(Lcom/google/firebase/sessions/SessionDetails;)V",
         "Companion",

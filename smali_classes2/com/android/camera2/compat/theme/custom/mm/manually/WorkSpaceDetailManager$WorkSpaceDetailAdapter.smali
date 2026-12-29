@@ -138,7 +138,7 @@
 
     move-result-object v2
 
-    invoke-static {v1, v2}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v1, v2}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     iget-object v2, p2, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mContentDescription:Ljava/lang/String;
 
@@ -156,7 +156,7 @@
 
     iget-object v2, p2, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mValue:Ljava/lang/String;
 
-    invoke-static {v2}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {v2}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result v2
 
@@ -164,13 +164,13 @@
 
     iget-object v2, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-static {v2}, Lj8/a;->a(Landroid/view/View;)Lk8/e;
+    invoke-static {v2}, Ll8/a;->a(Landroid/view/View;)Lm8/d;
 
     move-result-object v2
 
     iget-object v6, p2, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mStringResUrl:Ljava/lang/String;
 
-    invoke-virtual {v2, v6}, Lk8/e;->a(Ljava/lang/String;)Lk8/d;
+    invoke-virtual {v2, v6}, Lm8/d;->a(Ljava/lang/String;)Lm8/c;
 
     move-result-object v2
 
@@ -178,13 +178,13 @@
 
     invoke-static {v6, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput-object v6, v2, Lk8/d;->e:Ljava/lang/String;
+    iput-object v6, v2, Lm8/c;->e:Ljava/lang/String;
 
     iget-object v6, p2, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mDisplayName:Ljava/lang/String;
 
     invoke-static {v6, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput-object v6, v2, Lk8/d;->d:Ljava/lang/String;
+    iput-object v6, v2, Lm8/c;->d:Ljava/lang/String;
 
     invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
 
@@ -192,15 +192,15 @@
 
     invoke-static {v6, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput-object v6, v2, Lk8/d;->c:Ljava/util/Locale;
+    iput-object v6, v2, Lm8/c;->c:Ljava/util/Locale;
 
-    new-instance v6, LA/Y1;
+    new-instance v6, LW1/g;
 
-    invoke-direct {v6, p1}, LA/Y1;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v6, p1}, LW1/g;-><init>(Ljava/lang/Object;)V
 
-    iput-object v6, v2, Lk8/d;->f:Lm8/e;
+    iput-object v6, v2, Lm8/c;->f:Lo8/d;
 
-    invoke-virtual {v2}, Lk8/d;->b()V
+    invoke-virtual {v2}, Lm8/c;->b()V
 
     goto :goto_0
 
@@ -284,7 +284,7 @@
 
     invoke-virtual {v1, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_4
+    return-void
 
     :cond_6
     :goto_2
@@ -324,7 +324,7 @@
     :goto_3
     iget-object p0, p2, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mValue:Ljava/lang/String;
 
-    invoke-static {p0}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {p0}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result p0
 
@@ -332,13 +332,13 @@
 
     iget-object p0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    invoke-static {p0}, Lj8/a;->a(Landroid/view/View;)Lk8/e;
+    invoke-static {p0}, Ll8/a;->a(Landroid/view/View;)Lm8/d;
 
     move-result-object p0
 
     iget-object p1, p2, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mStringResUrl:Ljava/lang/String;
 
-    invoke-virtual {p0, p1}, Lk8/e;->a(Ljava/lang/String;)Lk8/d;
+    invoke-virtual {p0, p1}, Lm8/d;->a(Ljava/lang/String;)Lm8/c;
 
     move-result-object p0
 
@@ -346,13 +346,13 @@
 
     invoke-static {p1, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput-object p1, p0, Lk8/d;->e:Ljava/lang/String;
+    iput-object p1, p0, Lm8/c;->e:Ljava/lang/String;
 
     iget-object p1, p2, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mDisplayName:Ljava/lang/String;
 
     invoke-static {p1, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput-object p1, p0, Lk8/d;->d:Ljava/lang/String;
+    iput-object p1, p0, Lm8/c;->d:Ljava/lang/String;
 
     invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
 
@@ -360,24 +360,25 @@
 
     invoke-static {p1, v3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput-object p1, p0, Lk8/d;->c:Ljava/util/Locale;
+    iput-object p1, p0, Lm8/c;->c:Ljava/util/Locale;
 
-    new-instance p1, LKa/a;
+    new-instance p1, LJ1/e;
 
-    invoke-direct {p1, v1}, LKa/a;-><init>(Ljava/lang/Object;)V
+    const/4 p2, 0x5
 
-    iput-object p1, p0, Lk8/d;->f:Lm8/e;
+    invoke-direct {p1, v1, p2}, LJ1/e;-><init>(Ljava/lang/Object;I)V
 
-    invoke-virtual {p0}, Lk8/d;->b()V
+    iput-object p1, p0, Lm8/c;->f:Lo8/d;
 
-    goto :goto_4
+    invoke-virtual {p0}, Lm8/c;->b()V
+
+    return-void
 
     :cond_a
     iget-object p0, p2, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mValueName:Ljava/lang/String;
 
     invoke-virtual {v1, p0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    :goto_4
     return-void
 .end method
 
@@ -481,7 +482,7 @@
     .line 5
     invoke-virtual {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/WorkSpaceDetailManager$WorkSpaceDetailAdapter;->onBindViewHolder(Lcom/android/camera/fragment/CommonRecyclerViewHolder;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
@@ -509,7 +510,6 @@
     invoke-virtual {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/mm/manually/WorkSpaceDetailManager$WorkSpaceDetailAdapter;->bindAddOrDetailItemLayout(Lcom/android/camera/fragment/CommonRecyclerViewHolder;Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;Z)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -544,7 +544,7 @@
     const/4 p2, 0x0
 
     .line 1
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

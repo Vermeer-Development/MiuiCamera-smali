@@ -60,7 +60,7 @@
 
     iput-wide v0, p0, Lcom/google/common/util/concurrent/SmoothRateLimiter;->storedPermits:D
 
-    goto :goto_1
+    return-void
 
     :cond_0
     const-wide/16 p1, 0x0
@@ -81,7 +81,6 @@
     :goto_0
     iput-wide p1, p0, Lcom/google/common/util/concurrent/SmoothRateLimiter;->storedPermits:D
 
-    :goto_1
     return-void
 .end method
 

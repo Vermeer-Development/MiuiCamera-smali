@@ -162,7 +162,7 @@
 
     invoke-direct {v2, p1, p2}, Lmiuix/autodensity/h;-><init>(Landroid/content/Context;Landroid/view/Display;)V
 
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v3
 
@@ -186,7 +186,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {p1}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_2
     iget p1, p0, Lmiuix/autodensity/e;->e:I
@@ -261,13 +261,12 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    iget-object v0, p0, Lmiuix/autodensity/h;->o:Lmiuix/autodensity/d;
+    iget-object p0, p0, Lmiuix/autodensity/h;->o:Lmiuix/autodensity/d;
 
-    :goto_0
-    return-object v0
+    return-object p0
 
     :cond_1
     invoke-virtual {p1}, Landroid/view/Display;->getDisplayId()I
@@ -278,14 +277,14 @@
 
     const/4 p1, 0x0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_2
     invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
 
     move-result p1
 
-    :goto_1
+    :goto_0
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p1
@@ -332,7 +331,7 @@
     return v1
 
     :cond_0
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v3
 
@@ -342,7 +341,7 @@
 
     new-instance v3, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v5, "tryUpdateConfig newConfig "
+    const-string v5, "tryUpdateConfig newConfig "
 
     invoke-direct {v3, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -356,7 +355,7 @@
 
     move-result-object v3
 
-    invoke-static {v3}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v3}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_1
     iget-object v3, p0, Lmiuix/autodensity/h;->o:Lmiuix/autodensity/d;
@@ -367,12 +366,12 @@
 
     const-string p0, "AutoDensity doesn\'t init, tryUpdateConfig failed id:"
 
-    invoke-static {v5, p0, v2}, LA/P2;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v5, p0, v2}, LIg/v0;->r(ILjava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_2
+    return v1
 
     :cond_2
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result v2
 
@@ -380,7 +379,7 @@
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v3, "tryUpdateConfig id:"
+    const-string v3, "tryUpdateConfig id:"
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -400,32 +399,32 @@
 
     move-result-object v2
 
-    invoke-static {v2}, LF2/a;->C(Ljava/lang/String;)V
+    invoke-static {v2}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_3
     iget-object v2, p0, Lmiuix/autodensity/h;->n:Lmiuix/autodensity/d;
 
     const/4 v3, 0x1
 
-    if-eqz v2, :cond_6
+    if-eqz v2, :cond_7
 
     iget v4, p2, Landroid/content/res/Configuration;->screenWidthDp:I
 
     iget v5, v2, Lmiuix/view/d;->a:I
 
-    if-ne v4, v5, :cond_5
+    if-ne v4, v5, :cond_6
 
     iget v4, p2, Landroid/content/res/Configuration;->screenHeightDp:I
 
     iget v5, v2, Lmiuix/view/d;->b:I
 
-    if-ne v4, v5, :cond_5
+    if-ne v4, v5, :cond_6
 
     iget v4, p2, Landroid/content/res/Configuration;->densityDpi:I
 
     iget v5, v2, Lmiuix/view/d;->d:I
 
-    if-ne v4, v5, :cond_5
+    if-ne v4, v5, :cond_6
 
     iget v4, p2, Landroid/content/res/Configuration;->fontScale:F
 
@@ -438,33 +437,27 @@
     goto :goto_0
 
     :cond_4
-    invoke-static {}, LF2/a;->w()Z
+    invoke-static {}, LBf/a;->o()Z
 
     move-result p0
 
-    if-eqz p0, :cond_7
+    if-eqz p0, :cond_5
 
-    const-string/jumbo p0, "tryUpdateConfig failed"
+    const-string p0, "tryUpdateConfig failed"
 
-    invoke-static {p0}, LF2/a;->C(Ljava/lang/String;)V
-
-    goto :goto_2
+    invoke-static {p0}, LBf/a;->q(Ljava/lang/String;)V
 
     :cond_5
+    return v1
+
+    :cond_6
     :goto_0
     invoke-virtual {p0, p1, v0, p2}, Lmiuix/autodensity/h;->a(Landroid/content/Context;Landroid/view/Display;Landroid/content/res/Configuration;)V
 
-    :goto_1
-    move v1, v3
-
-    goto :goto_2
-
-    :cond_6
-    invoke-virtual {p0, p1, v0, p2}, Lmiuix/autodensity/h;->a(Landroid/content/Context;Landroid/view/Display;Landroid/content/res/Configuration;)V
-
-    goto :goto_1
+    return v3
 
     :cond_7
-    :goto_2
-    return v1
+    invoke-virtual {p0, p1, v0, p2}, Lmiuix/autodensity/h;->a(Landroid/content/Context;Landroid/view/Display;Landroid/content/res/Configuration;)V
+
+    return v3
 .end method

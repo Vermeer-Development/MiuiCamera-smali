@@ -25,7 +25,7 @@
         "Lkotlin/text/StringBuilder;",
         "name",
         "clause",
-        "Lkf/A;",
+        "Lnf/x;",
         "appendClause",
         "(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)V",
         "",
@@ -248,15 +248,13 @@
 
     :cond_2
     :goto_0
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const/16 v1, 0x78
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(I)V
+    const/16 v0, 0x78
 
     const-string v1, "SELECT "
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1}, LAc/d0;->k(ILjava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
 
     iget-boolean v1, p0, Landroidx/sqlite/db/SupportSQLiteQueryBuilder;->distinct:Z
 

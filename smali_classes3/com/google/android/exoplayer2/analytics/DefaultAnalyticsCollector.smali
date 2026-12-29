@@ -70,11 +70,11 @@
 
     move-result-object v1
 
-    new-instance v2, LB3/d;
+    new-instance v2, LC/G;
 
-    const/16 v3, 0x8
+    const/16 v3, 0xc
 
-    invoke-direct {v2, v3}, LB3/d;-><init>(I)V
+    invoke-direct {v2, v3}, LC/G;-><init>(I)V
 
     invoke-direct {v0, v1, p1, v2}, Lcom/google/android/exoplayer2/util/ListenerSet;-><init>(Landroid/os/Looper;Lcom/google/android/exoplayer2/util/Clock;Lcom/google/android/exoplayer2/util/ListenerSet$IterationFinishedEvent;)V
 
@@ -560,7 +560,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Lcom/google/android/exoplayer2/Timeline;->EMPTY:Lcom/google/android/exoplayer2/Timeline;
@@ -569,7 +569,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 
     :cond_1
@@ -585,12 +584,12 @@
 
     if-ge p1, v0, :cond_2
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_2
     sget-object p2, Lcom/google/android/exoplayer2/Timeline;->EMPTY:Lcom/google/android/exoplayer2/Timeline;
 
-    :goto_1
+    :goto_0
     const/4 v0, 0x0
 
     invoke-virtual {p0, p2, p1, v0}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->generateEventTime(Lcom/google/android/exoplayer2/Timeline;ILcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;)Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
@@ -778,31 +777,37 @@
 .end method
 
 .method private static synthetic lambda$onAudioDecoderInitialized$4(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;JJLcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
-    .locals 7
+    .locals 3
 
     invoke-interface {p6, p0, p1, p2, p3}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onAudioDecoderInitialized(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;J)V
 
-    move-object v0, p6
+    move-object v0, p1
 
-    move-object v1, p0
+    move-object p1, p0
 
-    move-object v2, p1
+    move-object p0, p6
 
-    move-wide v3, p4
+    move-wide v1, p2
 
-    move-wide v5, p2
+    move-object p2, v0
 
-    invoke-interface/range {v0 .. v6}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onAudioDecoderInitialized(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;JJ)V
+    move-wide p3, p4
 
-    const/4 v3, 0x1
+    move-wide p5, v1
 
-    move-object v1, p6
+    invoke-interface/range {p0 .. p6}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onAudioDecoderInitialized(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;JJ)V
 
-    move-object v2, p0
+    move-wide p4, p5
 
-    move-object v4, p1
+    const/4 p3, 0x1
 
-    invoke-interface/range {v1 .. v6}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onDecoderInitialized(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILjava/lang/String;J)V
+    move v0, p3
+
+    move-object p3, p2
+
+    move p2, v0
+
+    invoke-interface/range {p0 .. p5}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onDecoderInitialized(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILjava/lang/String;J)V
 
     return-void
 .end method
@@ -878,19 +883,21 @@
 .end method
 
 .method private static synthetic lambda$onAudioUnderrun$7(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IJJLcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
-    .locals 7
+    .locals 1
 
-    move-object v0, p6
+    move v0, p1
 
-    move-object v1, p0
+    move-object p1, p0
 
-    move v2, p1
+    move-object p0, p6
 
-    move-wide v3, p2
+    move-wide p5, p4
 
-    move-wide v5, p4
+    move-wide p3, p2
 
-    invoke-interface/range {v0 .. v6}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onAudioUnderrun(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IJJ)V
+    move p2, v0
+
+    invoke-interface/range {p0 .. p6}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onAudioUnderrun(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IJJ)V
 
     return-void
 .end method
@@ -904,19 +911,21 @@
 .end method
 
 .method private static synthetic lambda$onBandwidthSample$61(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IJJLcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
-    .locals 7
+    .locals 1
 
-    move-object v0, p6
+    move v0, p1
 
-    move-object v1, p0
+    move-object p1, p0
 
-    move v2, p1
+    move-object p0, p6
 
-    move-wide v3, p2
+    move-wide p5, p4
 
-    move-wide v5, p4
+    move-wide p3, p2
 
-    invoke-interface/range {v0 .. v6}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onBandwidthEstimate(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IJJ)V
+    move p2, v0
+
+    invoke-interface/range {p0 .. p6}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onBandwidthEstimate(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IJJ)V
 
     return-void
 .end method
@@ -1054,21 +1063,23 @@
 .end method
 
 .method private static synthetic lambda$onLoadError$26(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;ZLcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
-    .locals 6
+    .locals 1
 
-    move-object v0, p5
+    move-object v0, p1
 
-    move-object v1, p0
+    move-object p1, p0
 
-    move-object v2, p1
+    move-object p0, p5
 
-    move-object v3, p2
+    move p5, p4
 
-    move-object v4, p3
+    move-object p4, p3
 
-    move v5, p4
+    move-object p3, p2
 
-    invoke-interface/range {v0 .. v5}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onLoadError(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;Z)V
+    move-object p2, v0
+
+    invoke-interface/range {p0 .. p5}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onLoadError(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;Z)V
 
     return-void
 .end method
@@ -1292,31 +1303,37 @@
 .end method
 
 .method private static synthetic lambda$onVideoDecoderInitialized$14(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;JJLcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
-    .locals 7
+    .locals 3
 
     invoke-interface {p6, p0, p1, p2, p3}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onVideoDecoderInitialized(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;J)V
 
-    move-object v0, p6
+    move-object v0, p1
 
-    move-object v1, p0
+    move-object p1, p0
 
-    move-object v2, p1
+    move-object p0, p6
 
-    move-wide v3, p4
+    move-wide v1, p2
 
-    move-wide v5, p2
+    move-object p2, v0
 
-    invoke-interface/range {v0 .. v6}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onVideoDecoderInitialized(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;JJ)V
+    move-wide p3, p4
 
-    const/4 v3, 0x2
+    move-wide p5, v1
 
-    move-object v1, p6
+    invoke-interface/range {p0 .. p6}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onVideoDecoderInitialized(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;JJ)V
 
-    move-object v2, p0
+    move-wide p4, p5
 
-    move-object v4, p1
+    const/4 p3, 0x2
 
-    invoke-interface/range {v1 .. v6}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onDecoderInitialized(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILjava/lang/String;J)V
+    move v0, p3
+
+    move-object p3, p2
+
+    move p2, v0
+
+    invoke-interface/range {p0 .. p5}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onDecoderInitialized(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILjava/lang/String;J)V
 
     return-void
 .end method
@@ -1388,9 +1405,9 @@
 
     iget v5, p1, Lcom/google/android/exoplayer2/video/VideoSize;->pixelWidthHeightRatio:F
 
-    move-object v0, p2
-
     move-object v1, p0
+
+    move-object v0, p2
 
     invoke-interface/range {v0 .. v5}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;->onVideoSizeChanged(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IIIF)V
 
@@ -1530,9 +1547,11 @@
 
     move-result-object v0
 
-    new-instance v1, LI2/o;
+    new-instance v1, LC/i1;
 
-    invoke-direct {v1, v0}, LI2/o;-><init>(Ljava/lang/Object;)V
+    const/4 v2, 0x2
+
+    invoke-direct {v1, v0, v2}, LC/i1;-><init>(Ljava/lang/Object;I)V
 
     const/16 v2, 0x404
 
@@ -1647,11 +1666,6 @@
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "player"
-        }
-    .end annotation
 
     move-object/from16 v0, p0
 
@@ -1660,7 +1674,7 @@
     move/from16 v4, p2
 
     .line 1
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
     move-result v1
 
@@ -1771,13 +1785,13 @@
 
     invoke-interface {v6}, Lcom/google/android/exoplayer2/Player;->getContentPosition()J
 
-    move-result-wide v6
+    move-result-wide v7
 
-    goto :goto_3
+    goto :goto_2
 
     .line 12
     :cond_4
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/Timeline;->isEmpty()Z
 
     move-result v6
 
@@ -1807,45 +1821,49 @@
     move-result-object v10
 
     .line 14
-    new-instance v15, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
-
-    iget-object v8, v0, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->player:Lcom/google/android/exoplayer2/Player;
-
-    .line 15
-    invoke-interface {v8}, Lcom/google/android/exoplayer2/Player;->getCurrentTimeline()Lcom/google/android/exoplayer2/Timeline;
-
-    move-result-object v8
+    new-instance v8, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
     iget-object v9, v0, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->player:Lcom/google/android/exoplayer2/Player;
 
-    .line 16
-    invoke-interface {v9}, Lcom/google/android/exoplayer2/Player;->getCurrentMediaItemIndex()I
+    .line 15
+    invoke-interface {v9}, Lcom/google/android/exoplayer2/Player;->getCurrentTimeline()Lcom/google/android/exoplayer2/Timeline;
 
-    move-result v9
+    move-result-object v9
 
     iget-object v11, v0, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->player:Lcom/google/android/exoplayer2/Player;
 
-    .line 17
-    invoke-interface {v11}, Lcom/google/android/exoplayer2/Player;->getCurrentPosition()J
+    .line 16
+    invoke-interface {v11}, Lcom/google/android/exoplayer2/Player;->getCurrentMediaItemIndex()I
 
-    move-result-wide v11
+    move-result v11
+
+    iget-object v12, v0, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->player:Lcom/google/android/exoplayer2/Player;
+
+    .line 17
+    invoke-interface {v12}, Lcom/google/android/exoplayer2/Player;->getCurrentPosition()J
+
+    move-result-wide v12
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->player:Lcom/google/android/exoplayer2/Player;
 
     .line 18
     invoke-interface {v0}, Lcom/google/android/exoplayer2/Player;->getTotalBufferedDuration()J
 
-    move-result-wide v13
+    move-result-wide v14
 
-    move-object v0, v15
+    move-object v0, v8
 
-    move-object/from16 v3, p1
+    move-object v8, v9
 
-    move/from16 v4, p2
+    move v9, v11
+
+    move-wide v11, v12
+
+    move-wide v13, v14
 
     invoke-direct/range {v0 .. v14}, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;-><init>(JLcom/google/android/exoplayer2/Timeline;ILcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JLcom/google/android/exoplayer2/Timeline;ILcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;JJ)V
 
-    return-object v15
+    return-object v0
 .end method
 
 .method public final notifySeekStarted()V
@@ -1863,11 +1881,11 @@
 
     iput-boolean v1, p0, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->isSeeking:Z
 
-    new-instance v1, LA/q3;
+    new-instance v1, LAc/m;
 
-    const/4 v2, 0x4
+    const/16 v2, 0xa
 
-    invoke-direct {v1, v0, v2}, LA/q3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, v2}, LAc/m;-><init>(Ljava/lang/Object;I)V
 
     const/4 v2, -0x1
 
@@ -1884,11 +1902,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/filter/b;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/f;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x0
 
-    invoke-direct {v1, v2, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, Lcom/google/android/exoplayer2/analytics/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x14
 
@@ -1904,11 +1922,11 @@
 
     move-result-object v0
 
-    new-instance v1, LV2/b;
+    new-instance v1, LAc/E;
 
     const/4 v2, 0x4
 
-    invoke-direct {v1, v2, v0, p1}, LV2/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, LAc/E;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x405
 
@@ -1918,29 +1936,25 @@
 .end method
 
 .method public final onAudioDecoderInitialized(Ljava/lang/String;JJ)V
-    .locals 9
+    .locals 7
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->generateReadingMediaPeriodEventTime()Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-    move-result-object v7
+    move-result-object v1
 
-    new-instance v8, Lcom/google/android/exoplayer2/analytics/j;
-
-    move-object v0, v8
-
-    move-object v1, v7
+    new-instance v0, Lcom/google/android/exoplayer2/analytics/k;
 
     move-object v2, p1
 
-    move-wide v3, p4
-
     move-wide v5, p2
 
-    invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/analytics/j;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;JJ)V
+    move-wide v3, p4
+
+    invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/analytics/k;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;JJ)V
 
     const/16 p1, 0x3f0
 
-    invoke-virtual {p0, v7, p1, v8}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->sendEvent(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
+    invoke-virtual {p0, v1, p1, v0}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->sendEvent(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
 
     return-void
 .end method
@@ -1952,9 +1966,9 @@
 
     move-result-object v0
 
-    new-instance v1, LHb/s;
+    new-instance v1, LAc/P;
 
-    invoke-direct {v1, v0, p1}, LHb/s;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v0, p1}, LAc/P;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x3f4
 
@@ -1970,11 +1984,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/u;
+    new-instance v1, Lcd/f;
 
-    const/4 v2, 0x0
+    const/4 v2, 0x1
 
-    invoke-direct {v1, v2, v0, p1}, Lcom/google/android/exoplayer2/analytics/u;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, Lcd/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x3f5
 
@@ -1990,11 +2004,11 @@
 
     move-result-object v0
 
-    new-instance v1, LX0/e;
+    new-instance v1, LHd/a;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x4
 
-    invoke-direct {v1, v2, v0, p1}, LX0/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, LHd/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x3ef
 
@@ -2014,11 +2028,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/h;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/i;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, v0, p1, p2, v2}, Lcom/google/android/exoplayer2/analytics/h;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;I)V
+    invoke-direct {v1, v0, p1, p2, v2}, Lcom/google/android/exoplayer2/analytics/i;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;I)V
 
     const/16 p1, 0x3f1
 
@@ -2034,9 +2048,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/w;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/v;
 
-    invoke-direct {v1, v0, p1, p2}, Lcom/google/android/exoplayer2/analytics/w;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;J)V
+    invoke-direct {v1, v0, p1, p2}, Lcom/google/android/exoplayer2/analytics/v;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;J)V
 
     const/16 p1, 0x3f2
 
@@ -2052,9 +2066,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/l;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/n;
 
-    invoke-direct {v1, v0, p1}, Lcom/google/android/exoplayer2/analytics/l;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;I)V
+    invoke-direct {v1, v0, p1}, Lcom/google/android/exoplayer2/analytics/n;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;I)V
 
     const/16 p1, 0x15
 
@@ -2070,11 +2084,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/f;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/g;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, v0, p1, v2}, Lcom/google/android/exoplayer2/analytics/f;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/Exception;I)V
+    invoke-direct {v1, v0, p1, v2}, Lcom/google/android/exoplayer2/analytics/g;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/Exception;I)V
 
     const/16 p1, 0x3f6
 
@@ -2084,17 +2098,13 @@
 .end method
 
 .method public final onAudioUnderrun(IJJ)V
-    .locals 9
+    .locals 7
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->generateReadingMediaPeriodEventTime()Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-    move-result-object v7
+    move-result-object v1
 
-    new-instance v8, Lcom/google/android/exoplayer2/analytics/i;
-
-    move-object v0, v8
-
-    move-object v1, v7
+    new-instance v0, Lcom/google/android/exoplayer2/analytics/j;
 
     move v2, p1
 
@@ -2102,11 +2112,11 @@
 
     move-wide v5, p4
 
-    invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/analytics/i;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IJJ)V
+    invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/analytics/j;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IJJ)V
 
     const/16 p1, 0x3f3
 
-    invoke-virtual {p0, v7, p1, v8}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->sendEvent(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
+    invoke-virtual {p0, v1, p1, v0}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->sendEvent(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
 
     return-void
 .end method
@@ -2118,11 +2128,11 @@
 
     move-result-object v0
 
-    new-instance v1, LH0/f;
+    new-instance v1, LAc/c0;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x2
 
-    invoke-direct {v1, v2, v0, p1}, LH0/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, LAc/c0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0xd
 
@@ -2132,17 +2142,13 @@
 .end method
 
 .method public final onBandwidthSample(IJJ)V
-    .locals 9
+    .locals 7
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->generateLoadingMediaPeriodEventTime()Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-    move-result-object v7
+    move-result-object v1
 
-    new-instance v8, Lcom/google/android/exoplayer2/analytics/r;
-
-    move-object v0, v8
-
-    move-object v1, v7
+    new-instance v0, Lcom/google/android/exoplayer2/analytics/r;
 
     move v2, p1
 
@@ -2154,7 +2160,7 @@
 
     const/16 p1, 0x3ee
 
-    invoke-virtual {p0, v7, p1, v8}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->sendEvent(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
+    invoke-virtual {p0, v1, p1, v0}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->sendEvent(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
 
     return-void
 .end method
@@ -2168,11 +2174,11 @@
     move-result-object v0
 
     .line 4
-    new-instance v1, LV2/b;
+    new-instance v1, LAc/E;
 
     const/4 v2, 0x5
 
-    invoke-direct {v1, v2, v0, p1}, LV2/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, LAc/E;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x1b
 
@@ -2198,11 +2204,11 @@
     move-result-object v0
 
     .line 2
-    new-instance v1, Lcom/android/camera/module/video/j;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/filter/b;
 
     const/4 v2, 0x3
 
-    invoke-direct {v1, v2, v0, p1}, Lcom/android/camera/module/video/j;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x1b
 
@@ -2218,11 +2224,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/u;
+    new-instance v1, Lcd/f;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x2
 
-    invoke-direct {v1, v2, v0, p1}, Lcom/google/android/exoplayer2/analytics/u;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, Lcd/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x1d
 
@@ -2260,9 +2266,9 @@
 
     move-result-object p1
 
-    new-instance p2, LFd/b;
+    new-instance p2, Lad/c;
 
-    invoke-direct {p2, p1, p3}, LFd/b;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p2, p1, p3}, Lad/c;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p3, 0x3ec
 
@@ -2282,11 +2288,9 @@
 
     move-result-object p1
 
-    new-instance p2, LH1/d;
+    new-instance p2, LAc/j;
 
-    const/4 v0, 0x4
-
-    invoke-direct {p2, p1, v0}, LH1/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p1}, LAc/j;-><init>(Ljava/lang/Object;)V
 
     const/16 v0, 0x3ff
 
@@ -2306,11 +2310,9 @@
 
     move-result-object p1
 
-    new-instance p2, LA/j2;
+    new-instance p2, LAc/r;
 
-    const/4 v0, 0x5
-
-    invoke-direct {p2, p1, v0}, LA/j2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p1}, LAc/r;-><init>(Ljava/lang/Object;)V
 
     const/16 v0, 0x402
 
@@ -2330,11 +2332,11 @@
 
     move-result-object p1
 
-    new-instance p2, LA/z1;
+    new-instance p2, LAc/l;
 
-    const/4 v0, 0x4
+    const/4 v0, 0x3
 
-    invoke-direct {p2, p1, v0}, LA/z1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p1, v0}, LAc/l;-><init>(Ljava/lang/Object;I)V
 
     const/16 v0, 0x401
 
@@ -2366,7 +2368,7 @@
 .end method
 
 .method public final onDrmSessionManagerError(ILcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Ljava/lang/Exception;)V
-    .locals 1
+    .locals 0
     .param p2    # Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -2376,11 +2378,9 @@
 
     move-result-object p1
 
-    new-instance p2, Lcom/android/camera/module/video/w;
+    new-instance p2, LAc/G;
 
-    const/4 v0, 0x1
-
-    invoke-direct {p2, v0, p1, p3}, Lcom/android/camera/module/video/w;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p2, p1, p3}, LAc/G;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p3, 0x400
 
@@ -2400,9 +2400,9 @@
 
     move-result-object p1
 
-    new-instance p2, LCa/a;
+    new-instance p2, LAc/q;
 
-    invoke-direct {p2, p1}, LCa/a;-><init>(Ljava/lang/Object;)V
+    invoke-direct {p2, p1}, LAc/q;-><init>(Ljava/lang/Object;)V
 
     const/16 v0, 0x403
 
@@ -2418,9 +2418,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/x;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/w;
 
-    invoke-direct {v1, v0, p1, p2, p3}, Lcom/google/android/exoplayer2/analytics/x;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IJ)V
+    invoke-direct {v1, v0, p1, p2, p3}, Lcom/google/android/exoplayer2/analytics/w;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IJ)V
 
     const/16 p1, 0x3fa
 
@@ -2504,9 +2504,9 @@
 
     move-result-object p1
 
-    new-instance p2, Landroidx/transition/a;
+    new-instance p2, Lcom/google/android/exoplayer2/analytics/l;
 
-    invoke-direct {p2, p1, p3, p4}, Landroidx/transition/a;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p2, p1, p3, p4}, Lcom/google/android/exoplayer2/analytics/l;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;)V
 
     const/16 p3, 0x3e9
 
@@ -2516,7 +2516,7 @@
 .end method
 
 .method public final onLoadError(ILcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;Z)V
-    .locals 6
+    .locals 0
     .param p2    # Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -2524,27 +2524,15 @@
 
     invoke-direct {p0, p1, p2}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->generateMediaPeriodEventTime(ILcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;)Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-    move-result-object p1
+    move-result-object p2
 
-    new-instance p2, Lcom/google/android/exoplayer2/analytics/o;
+    new-instance p1, Lcom/google/android/exoplayer2/analytics/p;
 
-    move-object v0, p2
-
-    move-object v1, p1
-
-    move-object v2, p3
-
-    move-object v3, p4
-
-    move-object v4, p5
-
-    move v5, p6
-
-    invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/analytics/o;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;Z)V
+    invoke-direct/range {p1 .. p6}, Lcom/google/android/exoplayer2/analytics/p;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/source/LoadEventInfo;Lcom/google/android/exoplayer2/source/MediaLoadData;Ljava/io/IOException;Z)V
 
     const/16 p3, 0x3eb
 
-    invoke-virtual {p0, p1, p3, p2}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->sendEvent(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
+    invoke-virtual {p0, p2, p3, p1}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->sendEvent(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
 
     return-void
 .end method
@@ -2606,9 +2594,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/p;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/q;
 
-    invoke-direct {v1, v0, p1, p2}, Lcom/google/android/exoplayer2/analytics/p;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/MediaItem;I)V
+    invoke-direct {v1, v0, p1, p2}, Lcom/google/android/exoplayer2/analytics/q;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/MediaItem;I)V
 
     const/4 p1, 0x1
 
@@ -2624,11 +2612,11 @@
 
     move-result-object v0
 
-    new-instance v1, LX0/e;
+    new-instance v1, LHd/a;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x3
 
-    invoke-direct {v1, v2, v0, p1}, LX0/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, LHd/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0xe
 
@@ -2644,9 +2632,9 @@
 
     move-result-object v0
 
-    new-instance v1, LHb/t;
+    new-instance v1, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/d;
 
-    invoke-direct {v1, v0, p1}, LHb/t;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v0, p1}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/d;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x1c
 
@@ -2662,9 +2650,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/m;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/o;
 
-    invoke-direct {v1, v0, p2, p1}, Lcom/google/android/exoplayer2/analytics/m;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IZ)V
+    invoke-direct {v1, v0, p2, p1}, Lcom/google/android/exoplayer2/analytics/o;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IZ)V
 
     const/4 p1, 0x5
 
@@ -2680,9 +2668,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera/features/mode/pro/rec/b;
+    new-instance v1, LJb/s;
 
-    invoke-direct {v1, v0, p1}, Lcom/android/camera/features/mode/pro/rec/b;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v0, p1}, LJb/s;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0xc
 
@@ -2700,7 +2688,7 @@
 
     new-instance v1, Lcom/google/android/exoplayer2/analytics/s;
 
-    invoke-direct {v1, v0, p1}, Lcom/google/android/exoplayer2/analytics/s;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, p1}, Lcom/google/android/exoplayer2/analytics/s;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;I)V
 
     const/4 p1, 0x4
 
@@ -2734,11 +2722,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/filter/b;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/f;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x1
 
-    invoke-direct {v1, v2, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, Lcom/google/android/exoplayer2/analytics/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0xa
 
@@ -2758,9 +2746,9 @@
 
     move-result-object v0
 
-    new-instance v1, LX0/a;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/x;
 
-    invoke-direct {v1, v0, p1}, LX0/a;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v0, p1}, Lcom/google/android/exoplayer2/analytics/x;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0xa
 
@@ -2776,9 +2764,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/k;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/m;
 
-    invoke-direct {v1, v0, p2, p1}, Lcom/google/android/exoplayer2/analytics/k;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IZ)V
+    invoke-direct {v1, v0, p2, p1}, Lcom/google/android/exoplayer2/analytics/m;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IZ)V
 
     const/4 p1, -0x1
 
@@ -2794,11 +2782,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera/module/video/j;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/filter/b;
 
     const/4 v2, 0x2
 
-    invoke-direct {v1, v2, v0, p1}, Lcom/android/camera/module/video/j;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/filter/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0xf
 
@@ -2891,9 +2879,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/v;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/u;
 
-    invoke-direct {v1, v0, p1}, Lcom/google/android/exoplayer2/analytics/v;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;I)V
+    invoke-direct {v1, v0, p1}, Lcom/google/android/exoplayer2/analytics/u;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;I)V
 
     const/16 p1, 0x8
 
@@ -2945,9 +2933,11 @@
 
     move-result-object v0
 
-    new-instance v1, LFd/a;
+    new-instance v1, LAc/p;
 
-    invoke-direct {v1, v0}, LFd/a;-><init>(Ljava/lang/Object;)V
+    const/16 v2, 0x8
+
+    invoke-direct {v1, v0, v2}, LAc/p;-><init>(Ljava/lang/Object;I)V
 
     const/4 v2, -0x1
 
@@ -2963,9 +2953,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/g;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/h;
 
-    invoke-direct {v1, v0, p1}, Lcom/google/android/exoplayer2/analytics/g;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Z)V
+    invoke-direct {v1, v0, p1}, Lcom/google/android/exoplayer2/analytics/h;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Z)V
 
     const/16 p1, 0x9
 
@@ -2999,9 +2989,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/n;
+    new-instance v1, LJ1/a;
 
-    invoke-direct {v1, v0, p1, p2}, Lcom/google/android/exoplayer2/analytics/n;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;II)V
+    invoke-direct {v1, v0, p1, p2}, LJ1/a;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;II)V
 
     const/16 p1, 0x18
 
@@ -3041,17 +3031,15 @@
 .end method
 
 .method public onTrackSelectionParametersChanged(Lcom/google/android/exoplayer2/trackselection/TrackSelectionParameters;)V
-    .locals 3
+    .locals 2
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->generateCurrentPlayerMediaPeriodEventTime()Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera/features/mode/cinematic/b;
+    new-instance v1, LZ0/c;
 
-    const/4 v2, 0x2
-
-    invoke-direct {v1, v2, v0, p1}, Lcom/android/camera/features/mode/cinematic/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v0, p1}, LZ0/c;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x13
 
@@ -3067,11 +3055,11 @@
 
     move-result-object v0
 
-    new-instance v1, LJa/a;
+    new-instance v1, LAc/W;
 
     const/4 v2, 0x3
 
-    invoke-direct {v1, v2, v0, p1}, LJa/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, LAc/W;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/4 p1, 0x2
 
@@ -3091,11 +3079,11 @@
 
     move-result-object p1
 
-    new-instance p2, LH0/f;
+    new-instance p2, LAc/c0;
 
-    const/4 v0, 0x2
+    const/4 v0, 0x3
 
-    invoke-direct {p2, v0, p1, p3}, LH0/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p2, v0, p1, p3}, LAc/c0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p3, 0x3ed
 
@@ -3111,11 +3099,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/f;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/g;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, v0, p1, v2}, Lcom/google/android/exoplayer2/analytics/f;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/Exception;I)V
+    invoke-direct {v1, v0, p1, v2}, Lcom/google/android/exoplayer2/analytics/g;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/Exception;I)V
 
     const/16 p1, 0x406
 
@@ -3125,45 +3113,39 @@
 .end method
 
 .method public final onVideoDecoderInitialized(Ljava/lang/String;JJ)V
-    .locals 9
+    .locals 7
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->generateReadingMediaPeriodEventTime()Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-    move-result-object v7
+    move-result-object v1
 
-    new-instance v8, Lcom/google/android/exoplayer2/analytics/t;
-
-    move-object v0, v8
-
-    move-object v1, v7
+    new-instance v0, Lcom/google/android/exoplayer2/analytics/t;
 
     move-object v2, p1
 
-    move-wide v3, p4
-
     move-wide v5, p2
+
+    move-wide v3, p4
 
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/analytics/t;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;JJ)V
 
     const/16 p1, 0x3f8
 
-    invoke-virtual {p0, v7, p1, v8}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->sendEvent(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
+    invoke-virtual {p0, v1, p1, v0}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->sendEvent(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;ILcom/google/android/exoplayer2/util/ListenerSet$Event;)V
 
     return-void
 .end method
 
 .method public final onVideoDecoderReleased(Ljava/lang/String;)V
-    .locals 3
+    .locals 2
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->generateReadingMediaPeriodEventTime()Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
     move-result-object v0
 
-    new-instance v1, LHb/v;
+    new-instance v1, LAc/S;
 
-    const/4 v2, 0x4
-
-    invoke-direct {v1, v2, v0, p1}, LHb/v;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v0, p1}, LAc/S;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x3fb
 
@@ -3179,9 +3161,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/android/camera/fragment/P;
+    new-instance v1, LAc/U;
 
-    invoke-direct {v1, v0, p1}, Lcom/android/camera/fragment/P;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v0, p1}, LAc/U;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x3fc
 
@@ -3197,9 +3179,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/q;
+    new-instance v1, LAc/H;
 
-    invoke-direct {v1, v0, p1}, Lcom/google/android/exoplayer2/analytics/q;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v0, p1}, LAc/H;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x3f7
 
@@ -3237,11 +3219,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/android/exoplayer2/analytics/h;
+    new-instance v1, Lcom/google/android/exoplayer2/analytics/i;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, v0, p1, p2, v2}, Lcom/google/android/exoplayer2/analytics/h;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;I)V
+    invoke-direct {v1, v0, p1, p2, v2}, Lcom/google/android/exoplayer2/analytics/i;-><init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Lcom/google/android/exoplayer2/Format;Lcom/google/android/exoplayer2/decoder/DecoderReuseEvaluation;I)V
 
     const/16 p1, 0x3f9
 
@@ -3257,11 +3239,11 @@
 
     move-result-object v0
 
-    new-instance v1, LJa/a;
+    new-instance v1, LAc/W;
 
     const/4 v2, 0x4
 
-    invoke-direct {v1, v2, v0, p1}, LJa/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, LAc/W;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     const/16 p1, 0x19
 
@@ -3301,11 +3283,11 @@
 
     check-cast v0, Lcom/google/android/exoplayer2/util/HandlerWrapper;
 
-    new-instance v1, LA/x1;
+    new-instance v1, LC3/L0;
 
-    const/16 v2, 0x16
+    const/16 v2, 0x1b
 
-    invoke-direct {v1, p0, v2}, LA/x1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC3/L0;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v0, v1}, Lcom/google/android/exoplayer2/util/HandlerWrapper;->post(Ljava/lang/Runnable;)Z
 
@@ -3403,9 +3385,9 @@
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->listeners:Lcom/google/android/exoplayer2/util/ListenerSet;
 
-    new-instance v1, LHb/t;
+    new-instance v1, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/d;
 
-    invoke-direct {v1, p0, p1}, LHb/t;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, p0, p1}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/d;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, p2, v1}, Lcom/google/android/exoplayer2/util/ListenerSet;->copy(Landroid/os/Looper;Lcom/google/android/exoplayer2/util/ListenerSet$IterationFinishedEvent;)Lcom/google/android/exoplayer2/util/ListenerSet;
 

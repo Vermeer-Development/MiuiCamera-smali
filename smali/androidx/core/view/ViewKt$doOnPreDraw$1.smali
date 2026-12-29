@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/view/ViewKt;->doOnPreDraw(Landroid/view/View;Lzf/l;)Landroidx/core/view/OneShotPreDrawListener;
+    value = Landroidx/core/view/ViewKt;->doOnPreDraw(Landroid/view/View;LCf/l;)Landroidx/core/view/OneShotPreDrawListener;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -21,7 +21,7 @@
         "\u0000\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0003\u0010\u0003\u001a\u00020\u0000H\n\u00a2\u0006\u0004\u0008\u0001\u0010\u0002"
     }
     d2 = {
-        "Lkf/A;",
+        "Lnf/x;",
         "run",
         "()V",
         "<anonymous>"
@@ -36,12 +36,12 @@
 
 
 # instance fields
-.field final synthetic $action:Lzf/l;
+.field final synthetic $action:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroid/view/View;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -51,22 +51,22 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/l;Landroid/view/View;)V
+.method public constructor <init>(LCf/l;Landroid/view/View;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/view/View;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
             "Landroid/view/View;",
             ")V"
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/core/view/ViewKt$doOnPreDraw$1;->$action:Lzf/l;
+    iput-object p1, p0, Landroidx/core/view/ViewKt$doOnPreDraw$1;->$action:LCf/l;
 
     iput-object p2, p0, Landroidx/core/view/ViewKt$doOnPreDraw$1;->$this_doOnPreDraw:Landroid/view/View;
 
@@ -80,11 +80,11 @@
 .method public final run()V
     .locals 1
 
-    iget-object v0, p0, Landroidx/core/view/ViewKt$doOnPreDraw$1;->$action:Lzf/l;
+    iget-object v0, p0, Landroidx/core/view/ViewKt$doOnPreDraw$1;->$action:LCf/l;
 
     iget-object p0, p0, Landroidx/core/view/ViewKt$doOnPreDraw$1;->$this_doOnPreDraw:Landroid/view/View;
 
-    invoke-interface {v0, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

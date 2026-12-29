@@ -32,50 +32,50 @@
 
 
 # instance fields
-.field private final eventClockProvider:Ljf/a;
+.field private final eventClockProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/time/Clock;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final initializerProvider:Ljf/a;
+.field private final initializerProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/WorkInitializer;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final schedulerProvider:Ljf/a;
+.field private final schedulerProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/scheduling/Scheduler;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final uploaderProvider:Ljf/a;
+.field private final uploaderProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final uptimeClockProvider:Ljf/a;
+.field private final uptimeClockProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/time/Clock;",
             ">;"
         }
@@ -84,24 +84,24 @@
 
 
 # direct methods
-.method public constructor <init>(Ljf/a;Ljf/a;Ljf/a;Ljf/a;Ljf/a;)V
+.method public constructor <init>(Lmf/a;Lmf/a;Lmf/a;Lmf/a;Lmf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/time/Clock;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/time/Clock;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/scheduling/Scheduler;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/WorkInitializer;",
             ">;)V"
         }
@@ -109,46 +109,44 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->eventClockProvider:Ljf/a;
+    iput-object p1, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->eventClockProvider:Lmf/a;
 
-    iput-object p2, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->uptimeClockProvider:Ljf/a;
+    iput-object p2, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->uptimeClockProvider:Lmf/a;
 
-    iput-object p3, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->schedulerProvider:Ljf/a;
+    iput-object p3, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->schedulerProvider:Lmf/a;
 
-    iput-object p4, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->uploaderProvider:Ljf/a;
+    iput-object p4, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->uploaderProvider:Lmf/a;
 
-    iput-object p5, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->initializerProvider:Ljf/a;
+    iput-object p5, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->initializerProvider:Lmf/a;
 
     return-void
 .end method
 
-.method public static create(Ljf/a;Ljf/a;Ljf/a;Ljf/a;Ljf/a;)Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;
-    .locals 7
+.method public static create(Lmf/a;Lmf/a;Lmf/a;Lmf/a;Lmf/a;)Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/time/Clock;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/time/Clock;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/scheduling/Scheduler;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/WorkInitializer;",
             ">;)",
             "Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;"
         }
     .end annotation
 
-    new-instance v6, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;
-
-    move-object v0, v6
+    new-instance v0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;
 
     move-object v1, p0
 
@@ -160,17 +158,15 @@
 
     move-object v5, p4
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;-><init>(Ljf/a;Ljf/a;Ljf/a;Ljf/a;Ljf/a;)V
+    invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;-><init>(Lmf/a;Lmf/a;Lmf/a;Lmf/a;Lmf/a;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static newInstance(Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/scheduling/Scheduler;Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/WorkInitializer;)Lcom/google/android/datatransport/runtime/TransportRuntime;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/datatransport/runtime/TransportRuntime;
-
-    move-object v0, v6
+    new-instance v0, Lcom/google/android/datatransport/runtime/TransportRuntime;
 
     move-object v1, p0
 
@@ -184,7 +180,7 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/datatransport/runtime/TransportRuntime;-><init>(Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/time/Clock;Lcom/google/android/datatransport/runtime/scheduling/Scheduler;Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/WorkInitializer;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 
@@ -193,41 +189,41 @@
     .locals 4
 
     .line 2
-    iget-object v0, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->eventClockProvider:Ljf/a;
+    iget-object v0, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->eventClockProvider:Lmf/a;
 
-    invoke-interface {v0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Lcom/google/android/datatransport/runtime/time/Clock;
 
-    iget-object v1, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->uptimeClockProvider:Ljf/a;
+    iget-object v1, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->uptimeClockProvider:Lmf/a;
 
-    invoke-interface {v1}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v1}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, Lcom/google/android/datatransport/runtime/time/Clock;
 
-    iget-object v2, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->schedulerProvider:Ljf/a;
+    iget-object v2, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->schedulerProvider:Lmf/a;
 
-    invoke-interface {v2}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v2}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v2
 
     check-cast v2, Lcom/google/android/datatransport/runtime/scheduling/Scheduler;
 
-    iget-object v3, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->uploaderProvider:Ljf/a;
+    iget-object v3, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->uploaderProvider:Lmf/a;
 
-    invoke-interface {v3}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v3}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v3
 
     check-cast v3, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;
 
-    iget-object p0, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->initializerProvider:Ljf/a;
+    iget-object p0, p0, Lcom/google/android/datatransport/runtime/TransportRuntime_Factory;->initializerProvider:Lmf/a;
 
-    invoke-interface {p0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {p0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object p0
 

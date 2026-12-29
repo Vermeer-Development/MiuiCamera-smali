@@ -65,11 +65,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LA3/E2;
+    new-instance v0, LC/H;
 
     const/16 v1, 0xd
 
-    invoke-direct {v0, v1}, LA3/E2;-><init>(I)V
+    invoke-direct {v0, v1}, LC/H;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/Timeline$Period;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -184,19 +184,17 @@
     goto :goto_0
 
     :goto_1
-    new-instance p0, Lcom/google/android/exoplayer2/Timeline$Period;
+    new-instance v2, Lcom/google/android/exoplayer2/Timeline$Period;
 
-    invoke-direct {p0}, Lcom/google/android/exoplayer2/Timeline$Period;-><init>()V
+    invoke-direct {v2}, Lcom/google/android/exoplayer2/Timeline$Period;-><init>()V
 
     const/4 v3, 0x0
 
     const/4 v4, 0x0
 
-    move-object v2, p0
-
     invoke-virtual/range {v2 .. v11}, Lcom/google/android/exoplayer2/Timeline$Period;->set(Ljava/lang/Object;Ljava/lang/Object;IJJLcom/google/android/exoplayer2/source/ads/AdPlaybackState;Z)Lcom/google/android/exoplayer2/Timeline$Period;
 
-    return-object p0
+    return-object v2
 .end method
 
 .method private static keyForField(I)Ljava/lang/String;
@@ -229,7 +227,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -243,7 +241,7 @@
 
     if-nez v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/Timeline$Period;
@@ -306,16 +304,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 
@@ -352,12 +344,11 @@
 
     aget-wide p0, p0, p2
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     const-wide p0, -0x7fffffffffffffffL    # -4.9E-324
 
-    :goto_0
     return-wide p0
 .end method
 
@@ -442,12 +433,11 @@
 
     aget p0, p0, p2
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -711,9 +701,9 @@
 
     invoke-virtual/range {v0 .. v9}, Lcom/google/android/exoplayer2/Timeline$Period;->set(Ljava/lang/Object;Ljava/lang/Object;IJJLcom/google/android/exoplayer2/source/ads/AdPlaybackState;Z)Lcom/google/android/exoplayer2/Timeline$Period;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public set(Ljava/lang/Object;Ljava/lang/Object;IJJLcom/google/android/exoplayer2/source/ads/AdPlaybackState;Z)Lcom/google/android/exoplayer2/Timeline$Period;

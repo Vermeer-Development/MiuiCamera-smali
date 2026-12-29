@@ -62,37 +62,37 @@
 
     const/4 v0, 0x1
 
-    if-eq p1, p0, :cond_2
+    if-eq p1, p0, :cond_1
 
     const/16 p0, 0x85
 
-    if-eq p1, p0, :cond_2
+    if-eq p1, p0, :cond_1
 
     const/16 p0, 0x1680
 
-    if-eq p1, p0, :cond_2
+    if-eq p1, p0, :cond_1
 
     const/16 p0, 0x2007
 
     const/4 v1, 0x0
 
-    if-eq p1, p0, :cond_1
+    if-eq p1, p0, :cond_0
 
     const/16 p0, 0x205f
 
-    if-eq p1, p0, :cond_2
+    if-eq p1, p0, :cond_1
 
     const/16 p0, 0x3000
 
-    if-eq p1, p0, :cond_2
+    if-eq p1, p0, :cond_1
 
     const/16 p0, 0x2028
 
-    if-eq p1, p0, :cond_2
+    if-eq p1, p0, :cond_1
 
     const/16 p0, 0x2029
 
-    if-eq p1, p0, :cond_2
+    if-eq p1, p0, :cond_1
 
     packed-switch p1, :pswitch_data_0
 
@@ -104,18 +104,12 @@
 
     if-gt p1, p0, :cond_0
 
-    goto :goto_0
-
-    :cond_0
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_1
+    :cond_0
     return v1
 
-    :cond_2
+    :cond_1
     :pswitch_0
     return v0
 

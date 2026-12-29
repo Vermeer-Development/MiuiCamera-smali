@@ -31,7 +31,7 @@
 
 .field public d:Landroid/view/ViewGroup;
 
-.field public e:LJi/l;
+.field public e:LNi/l;
 
 .field public f:Lmiuix/preference/PreferenceFragment$c;
 
@@ -43,7 +43,7 @@
 
 .field public j:Z
 
-.field public k:LUh/b;
+.field public k:LYh/b;
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 .end field
@@ -75,7 +75,7 @@
 
     invoke-static {v1, v0}, Lmiuix/flexible/template/c;->a(Ljava/lang/Class;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "textPreference"
+    const-string v0, "textPreference"
 
     const-class v1, Lmiuix/preference/flexible/TextPreferenceTemplate;
 
@@ -122,7 +122,7 @@
     return-void
 .end method
 
-.method public static X9(Landroid/view/ViewGroup;)Landroid/view/ViewGroup$MarginLayoutParams;
+.method public static Ga(Landroid/view/ViewGroup;)Landroid/view/ViewGroup$MarginLayoutParams;
     .locals 2
 
     invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
@@ -135,7 +135,7 @@
 
     check-cast p0, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     if-eqz p0, :cond_1
@@ -144,9 +144,7 @@
 
     invoke-direct {v0, p0}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
 
-    move-object p0, v0
-
-    goto :goto_0
+    return-object v0
 
     :cond_1
     new-instance p0, Landroid/view/ViewGroup$MarginLayoutParams;
@@ -159,19 +157,146 @@
 
     invoke-direct {p0, v0}, Landroid/view/ViewGroup$MarginLayoutParams;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
 
-    :goto_0
     return-object p0
 .end method
 
 
 # virtual methods
-.method public final B7(Landroid/view/Menu;)V
+.method public final A7(Landroid/view/Menu;)V
     .locals 0
 
     return-void
 .end method
 
-.method public final Ha(Ljava/lang/String;)V
+.method public final H7()Z
+    .locals 0
+
+    iget-boolean p0, p0, Lmiuix/preference/PreferenceFragment;->i:Z
+
+    return p0
+.end method
+
+.method public final Jb(Landroid/content/Context;LYh/b;II)Z
+    .locals 11
+    .param p1    # Landroid/content/Context;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # LYh/b;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    move-result-object v1
+
+    invoke-static {p1}, Lai/a;->a(Landroid/content/Context;)Lai/n;
+
+    move-result-object v2
+
+    const/4 v3, 0x0
+
+    invoke-static {p1, v2, v1, v3}, Lai/a;->k(Landroid/content/Context;Lai/n;Landroid/content/res/Configuration;Z)V
+
+    iget-object p1, v2, Lai/n;->c:Landroid/graphics/Point;
+
+    if-nez p3, :cond_0
+
+    iget p3, p1, Landroid/graphics/Point;->x:I
+
+    :cond_0
+    move v7, p3
+
+    if-nez p4, :cond_1
+
+    iget p4, p1, Landroid/graphics/Point;->y:I
+
+    :cond_1
+    move v8, p4
+
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p1
+
+    iget v9, p1, Landroid/util/DisplayMetrics;->density:F
+
+    iget-object p1, v2, Lai/n;->d:Landroid/graphics/Point;
+
+    iget v5, p1, Landroid/graphics/Point;->x:I
+
+    iget v6, p1, Landroid/graphics/Point;->y:I
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object p1
+
+    instance-of p3, p1, Lmiuix/appcompat/app/AppCompatActivity;
+
+    if-eqz p3, :cond_2
+
+    check-cast p1, Lmiuix/appcompat/app/AppCompatActivity;
+
+    iget-object p1, p1, Lmiuix/appcompat/app/AppCompatActivity;->b:Lmiuix/appcompat/app/j;
+
+    invoke-virtual {p1}, Lmiuix/appcompat/app/j;->q()Z
+
+    move-result p1
+
+    move v10, p1
+
+    :goto_0
+    move-object v4, p2
+
+    goto :goto_1
+
+    :cond_2
+    move v10, v3
+
+    goto :goto_0
+
+    :goto_1
+    invoke-virtual/range {v4 .. v10}, LYh/b;->b(IIIIFZ)V
+
+    iget-boolean p1, v4, LYh/b;->a:Z
+
+    if-eqz p1, :cond_3
+
+    invoke-virtual {v4}, LYh/b;->a()I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    mul-float/2addr p1, v9
+
+    const/high16 p2, 0x3f000000    # 0.5f
+
+    add-float/2addr p1, p2
+
+    float-to-int v3, p1
+
+    :cond_3
+    invoke-virtual {p0, v3}, Lmiuix/preference/PreferenceFragment;->g1(I)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final L4()Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final Na(Ljava/lang/String;)V
     .locals 2
 
     invoke-virtual {p0}, Landroidx/preference/PreferenceFragmentCompat;->getListView()Landroidx/recyclerview/widget/RecyclerView;
@@ -189,15 +314,7 @@
     return-void
 .end method
 
-.method public final I7()Z
-    .locals 0
-
-    iget-boolean p0, p0, Lmiuix/preference/PreferenceFragment;->i:Z
-
-    return p0
-.end method
-
-.method public final J9(Landroid/view/ViewGroup;Landroidx/core/graphics/Insets;)V
+.method public final V9(Landroid/view/ViewGroup;Landroidx/core/graphics/Insets;)V
     .locals 3
 
     if-nez p1, :cond_0
@@ -205,7 +322,7 @@
     return-void
 
     :cond_0
-    invoke-static {p1}, Lmiuix/preference/PreferenceFragment;->X9(Landroid/view/ViewGroup;)Landroid/view/ViewGroup$MarginLayoutParams;
+    invoke-static {p1}, Lmiuix/preference/PreferenceFragment;->Ga(Landroid/view/ViewGroup;)Landroid/view/ViewGroup$MarginLayoutParams;
 
     move-result-object v0
 
@@ -244,15 +361,7 @@
     return-void
 .end method
 
-.method public final K4()Z
-    .locals 0
-
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final Qa()V
+.method public final ab()V
     .locals 6
 
     iget-boolean v0, p0, Lmiuix/preference/PreferenceFragment;->n:Z
@@ -265,14 +374,14 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_3
 
     :cond_0
     invoke-virtual {v0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
 
     move-result-object v1
 
-    sget v2, LCh/a$h;->action_bar_overlay_layout:I
+    sget v2, LGh/a$h;->action_bar_overlay_layout:I
 
     invoke-virtual {v0, v2}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
 
@@ -284,9 +393,9 @@
 
     move-result-object v2
 
-    sget v3, LJi/t;->preferenceCardPageBackground:I
+    sget v3, LNi/t;->preferenceCardPageBackground:I
 
-    invoke-static {v2, v3}, Lni/d;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v2, v3}, Lri/d;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v2
 
@@ -320,9 +429,9 @@
 
     move-result-object v3
 
-    sget v4, LJi/t;->preferenceCardPageNoFloatingBackground:I
+    sget v4, LNi/t;->preferenceCardPageNoFloatingBackground:I
 
-    invoke-static {v3, v4}, Lni/d;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v3, v4}, Lri/d;->g(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v3
 
@@ -382,7 +491,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LWh/a;->g(Landroid/content/Context;)Z
+    invoke-static {p0}, Lai/a;->g(Landroid/content/Context;)Z
 
     move-result p0
 
@@ -436,10 +545,11 @@
     invoke-virtual {v1, p0}, Landroid/view/Window;->setNavigationBarColor(I)V
 
     :cond_7
+    :goto_3
     return-void
 .end method
 
-.method public final b5()Z
+.method public final d5()Z
     .locals 0
 
     const/4 p0, 0x0
@@ -447,7 +557,72 @@
     return p0
 .end method
 
-.method public final bb(Landroidx/core/graphics/Insets;)V
+.method public final g1(I)Z
+    .locals 1
+
+    iget v0, p0, Lmiuix/preference/PreferenceFragment;->l:I
+
+    if-eq v0, p1, :cond_0
+
+    iput p1, p0, Lmiuix/preference/PreferenceFragment;->l:I
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final getActionBar()Lmiuix/appcompat/app/ActionBar;
+    .locals 2
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getParentFragment()Landroidx/fragment/app/Fragment;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object p0
+
+    if-nez v0, :cond_0
+
+    instance-of v1, p0, Lmiuix/appcompat/app/AppCompatActivity;
+
+    if-eqz v1, :cond_0
+
+    check-cast p0, Lmiuix/appcompat/app/AppCompatActivity;
+
+    iget-object p0, p0, Lmiuix/appcompat/app/AppCompatActivity;->b:Lmiuix/appcompat/app/j;
+
+    invoke-virtual {p0}, Lmiuix/appcompat/app/d;->getActionBar()Lmiuix/appcompat/app/ActionBar;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    instance-of p0, v0, Lmiuix/appcompat/app/t;
+
+    if-eqz p0, :cond_1
+
+    check-cast v0, Lmiuix/appcompat/app/t;
+
+    invoke-interface {v0}, Lmiuix/appcompat/app/t;->getActionBar()Lmiuix/appcompat/app/ActionBar;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public final hb(Landroidx/core/graphics/Insets;)V
     .locals 7
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
@@ -549,7 +724,7 @@
 
     invoke-virtual {v1, v0, v2, v3, p1}, Landroid/view/View;->setPadding(IIII)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-virtual {v1}, Landroid/view/View;->getPaddingLeft()I
@@ -573,193 +748,22 @@
     invoke-virtual {v1, v0, v2, v3, p1}, Landroid/view/View;->setPadding(IIII)V
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
-.method public final f1(I)Z
-    .locals 1
-
-    iget v0, p0, Lmiuix/preference/PreferenceFragment;->l:I
-
-    if-eq v0, p1, :cond_0
-
-    iput p1, p0, Lmiuix/preference/PreferenceFragment;->l:I
-
-    const/4 p0, 0x1
-
-    return p0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final getActionBar()Lmiuix/appcompat/app/ActionBar;
-    .locals 2
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getParentFragment()Landroidx/fragment/app/Fragment;
-
-    move-result-object v0
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object p0
-
-    if-nez v0, :cond_0
-
-    instance-of v1, p0, Lmiuix/appcompat/app/AppCompatActivity;
-
-    if-eqz v1, :cond_0
-
-    check-cast p0, Lmiuix/appcompat/app/AppCompatActivity;
-
-    iget-object p0, p0, Lmiuix/appcompat/app/AppCompatActivity;->b:Lmiuix/appcompat/app/j;
-
-    invoke-virtual {p0}, Lmiuix/appcompat/app/d;->getActionBar()Lmiuix/appcompat/app/ActionBar;
-
-    move-result-object p0
-
-    return-object p0
-
-    :cond_0
-    instance-of p0, v0, Lmiuix/appcompat/app/t;
-
-    if-eqz p0, :cond_1
-
-    check-cast v0, Lmiuix/appcompat/app/t;
-
-    invoke-interface {v0}, Lmiuix/appcompat/app/t;->getActionBar()Lmiuix/appcompat/app/ActionBar;
-
-    move-result-object p0
-
-    return-object p0
-
-    :cond_1
-    const/4 p0, 0x0
-
-    return-object p0
-.end method
-
-.method public final ib(Landroid/content/Context;LUh/b;II)Z
-    .locals 11
-    .param p1    # Landroid/content/Context;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p2    # LUh/b;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
-
-    move-result-object v1
-
-    invoke-static {p1}, LWh/a;->a(Landroid/content/Context;)LWh/n;
-
-    move-result-object v2
-
-    const/4 v3, 0x0
-
-    invoke-static {p1, v2, v1, v3}, LWh/a;->k(Landroid/content/Context;LWh/n;Landroid/content/res/Configuration;Z)V
-
-    iget-object p1, v2, LWh/n;->c:Landroid/graphics/Point;
-
-    if-nez p3, :cond_0
-
-    iget p3, p1, Landroid/graphics/Point;->x:I
-
-    :cond_0
-    move v7, p3
-
-    if-nez p4, :cond_1
-
-    iget p4, p1, Landroid/graphics/Point;->y:I
-
-    :cond_1
-    move v8, p4
-
-    invoke-virtual {v0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
-
-    move-result-object p1
-
-    iget p1, p1, Landroid/util/DisplayMetrics;->density:F
-
-    iget-object p3, v2, LWh/n;->d:Landroid/graphics/Point;
-
-    iget v5, p3, Landroid/graphics/Point;->x:I
-
-    iget v6, p3, Landroid/graphics/Point;->y:I
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object p3
-
-    instance-of p4, p3, Lmiuix/appcompat/app/AppCompatActivity;
-
-    if-eqz p4, :cond_2
-
-    check-cast p3, Lmiuix/appcompat/app/AppCompatActivity;
-
-    iget-object p3, p3, Lmiuix/appcompat/app/AppCompatActivity;->b:Lmiuix/appcompat/app/j;
-
-    invoke-virtual {p3}, Lmiuix/appcompat/app/j;->q()Z
-
-    move-result p3
-
-    move v10, p3
-
-    goto :goto_0
-
-    :cond_2
-    move v10, v3
-
-    :goto_0
-    move-object v4, p2
-
-    move v9, p1
-
-    invoke-virtual/range {v4 .. v10}, LUh/b;->b(IIIIFZ)V
-
-    iget-boolean p3, p2, LUh/b;->a:Z
-
-    if-eqz p3, :cond_3
-
-    invoke-virtual {p2}, LUh/b;->a()I
-
-    move-result p2
-
-    int-to-float p2, p2
-
-    mul-float/2addr p2, p1
-
-    const/high16 p1, 0x3f000000    # 0.5f
-
-    add-float/2addr p2, p1
-
-    float-to-int v3, p2
-
-    :cond_3
-    invoke-virtual {p0, v3}, Lmiuix/preference/PreferenceFragment;->f1(I)Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final ic(I)V
+.method public final j8(Landroid/view/View;)V
     .locals 0
 
     return-void
 .end method
 
-.method public final j7()Landroid/graphics/Rect;
+.method public final j9()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final k7()Landroid/graphics/Rect;
     .locals 2
 
     iget-boolean v0, p0, Lmiuix/preference/PreferenceFragment;->b:Z
@@ -805,7 +809,7 @@
 
     check-cast v0, Lmiuix/appcompat/app/t;
 
-    invoke-interface {v0}, Lmiuix/appcompat/app/s;->j7()Landroid/graphics/Rect;
+    invoke-interface {v0}, Lmiuix/appcompat/app/s;->k7()Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -830,7 +834,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lmiuix/preference/PreferenceFragment;->bb(Landroidx/core/graphics/Insets;)V
+    invoke-virtual {p0, v0}, Lmiuix/preference/PreferenceFragment;->hb(Landroidx/core/graphics/Insets;)V
 
     iget-object v0, p0, Lmiuix/preference/PreferenceFragment;->d:Landroid/view/ViewGroup;
 
@@ -838,29 +842,23 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, v0, p1}, Lmiuix/preference/PreferenceFragment;->J9(Landroid/view/ViewGroup;Landroidx/core/graphics/Insets;)V
+    invoke-virtual {p0, v0, p1}, Lmiuix/preference/PreferenceFragment;->V9(Landroid/view/ViewGroup;Landroidx/core/graphics/Insets;)V
 
     return-void
 .end method
 
-.method public final n7(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
+.method public final lc(I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final o7(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
     .locals 0
 
     const/4 p0, 0x0
 
     return-object p0
-.end method
-
-.method public final o8(Landroid/view/View;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final o9()V
-    .locals 0
-
-    return-void
 .end method
 
 .method public final onActionModeFinished(Landroid/view/ActionMode;)V
@@ -886,7 +884,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto/16 :goto_2
 
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
@@ -897,9 +895,9 @@
 
     if-eqz p1, :cond_3
 
-    invoke-virtual {p0}, Lmiuix/preference/PreferenceFragment;->Qa()V
+    invoke-virtual {p0}, Lmiuix/preference/PreferenceFragment;->ab()V
 
-    invoke-static {}, Lwi/b;->a()I
+    invoke-static {}, LAi/b;->a()I
 
     move-result v1
 
@@ -909,19 +907,19 @@
 
     iput v1, p0, Lmiuix/preference/PreferenceFragment;->g:I
 
-    sget v2, Lfj/f;->a:I
+    sget v2, Ljj/f;->a:I
 
-    invoke-static {v1}, LUh/b$a;->a(I)LUh/b;
+    invoke-static {v1}, LYh/b$a;->a(I)LYh/b;
 
     move-result-object v1
 
-    iput-object v1, p0, Lmiuix/preference/PreferenceFragment;->k:LUh/b;
+    iput-object v1, p0, Lmiuix/preference/PreferenceFragment;->k:LYh/b;
 
     if-eqz v1, :cond_3
 
     iget-boolean v2, p0, Lmiuix/preference/PreferenceFragment;->i:Z
 
-    iput-boolean v2, v1, LUh/b;->a:Z
+    iput-boolean v2, v1, LYh/b;->a:Z
 
     iget-boolean v2, p0, Lmiuix/preference/PreferenceFragment;->j:Z
 
@@ -929,7 +927,7 @@
 
     const/4 v2, -0x1
 
-    invoke-virtual {p0, p1, v1, v2, v2}, Lmiuix/preference/PreferenceFragment;->ib(Landroid/content/Context;LUh/b;II)Z
+    invoke-virtual {p0, p1, v1, v2, v2}, Lmiuix/preference/PreferenceFragment;->Jb(Landroid/content/Context;LYh/b;II)Z
 
     move-result p1
 
@@ -946,13 +944,13 @@
 
     iget p1, p1, Landroid/util/DisplayMetrics;->density:F
 
-    iget-object v1, p0, Lmiuix/preference/PreferenceFragment;->k:LUh/b;
+    iget-object v1, p0, Lmiuix/preference/PreferenceFragment;->k:LYh/b;
 
-    iget-boolean v2, v1, LUh/b;->a:Z
+    iget-boolean v2, v1, LYh/b;->a:Z
 
     if-eqz v2, :cond_2
 
-    invoke-virtual {v1}, LUh/b;->a()I
+    invoke-virtual {v1}, LYh/b;->a()I
 
     move-result v1
 
@@ -968,7 +966,7 @@
     move p1, v0
 
     :goto_0
-    invoke-virtual {p0, p1}, Lmiuix/preference/PreferenceFragment;->f1(I)Z
+    invoke-virtual {p0, p1}, Lmiuix/preference/PreferenceFragment;->g1(I)Z
 
     move-result p1
 
@@ -977,11 +975,11 @@
 
     iget p1, p0, Lmiuix/preference/PreferenceFragment;->l:I
 
-    iget-object v1, p0, Lmiuix/preference/PreferenceFragment;->e:LJi/l;
+    iget-object v1, p0, Lmiuix/preference/PreferenceFragment;->e:LNi/l;
 
     if-eqz v1, :cond_3
 
-    invoke-virtual {v1, p1}, LJi/l;->f1(I)Z
+    invoke-virtual {v1, p1}, LNi/l;->g1(I)Z
 
     :cond_3
     iget p1, p0, Lmiuix/preference/PreferenceFragment;->g:I
@@ -1017,7 +1015,7 @@
 
     if-nez p1, :cond_7
 
-    return-void
+    goto :goto_2
 
     :cond_7
     iget-object v0, p0, Lmiuix/preference/PreferenceFragment;->f:Lmiuix/preference/PreferenceFragment$c;
@@ -1034,7 +1032,7 @@
 
     invoke-virtual {v0}, Lmiuix/preference/PreferenceFragment$c;->h()V
 
-    iget-object v0, p0, Lmiuix/preference/PreferenceFragment;->e:LJi/l;
+    iget-object v0, p0, Lmiuix/preference/PreferenceFragment;->e:LNi/l;
 
     if-eqz v0, :cond_8
 
@@ -1042,9 +1040,9 @@
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, LJi/l;->e(Landroid/content/Context;)V
+    invoke-virtual {v0, p1}, LNi/l;->e(Landroid/content/Context;)V
 
-    iget-object p1, p0, Lmiuix/preference/PreferenceFragment;->e:LJi/l;
+    iget-object p1, p0, Lmiuix/preference/PreferenceFragment;->e:LNi/l;
 
     iget-object p0, p0, Lmiuix/preference/PreferenceFragment;->f:Lmiuix/preference/PreferenceFragment$c;
 
@@ -1052,7 +1050,7 @@
 
     iget p0, p0, Lmiuix/recyclerview/card/base/BaseDecoration;->c:I
 
-    iput p0, p1, LJi/l;->u:I
+    iput p0, p1, LNi/l;->u:I
 
     :cond_8
     :goto_2
@@ -1074,13 +1072,13 @@
 
     if-eqz v0, :cond_3
 
-    sget-object v1, LCh/a$m;->Window:[I
+    sget-object v1, LGh/a$m;->Window:[I
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->obtainStyledAttributes([I)Landroid/content/res/TypedArray;
 
     move-result-object v1
 
-    sget v2, LCh/a$m;->Window_windowExtraPaddingHorizontalEnable:I
+    sget v2, LGh/a$m;->Window_windowExtraPaddingHorizontalEnable:I
 
     iget-boolean v3, p0, Lmiuix/preference/PreferenceFragment;->i:Z
 
@@ -1090,14 +1088,14 @@
 
     iput-boolean v2, p0, Lmiuix/preference/PreferenceFragment;->i:Z
 
-    iget-object v3, p0, Lmiuix/preference/PreferenceFragment;->k:LUh/b;
+    iget-object v3, p0, Lmiuix/preference/PreferenceFragment;->k:LYh/b;
 
     if-eqz v3, :cond_0
 
-    iput-boolean v2, v3, LUh/b;->a:Z
+    iput-boolean v2, v3, LYh/b;->a:Z
 
     :cond_0
-    sget v2, LCh/a$m;->Window_windowExtraPaddingHorizontalInitEnable:I
+    sget v2, LGh/a$m;->Window_windowExtraPaddingHorizontalInitEnable:I
 
     iget-boolean v3, p0, Lmiuix/preference/PreferenceFragment;->j:Z
 
@@ -1109,9 +1107,9 @@
 
     invoke-virtual {v1}, Landroid/content/res/TypedArray;->recycle()V
 
-    sget v1, LJi/t;->preferenceCardStyleEnable:I
+    sget v1, LNi/t;->preferenceCardStyleEnable:I
 
-    invoke-static {v1, v0, p1}, Lni/d;->i(ILandroid/content/Context;I)I
+    invoke-static {v1, v0, p1}, Lri/d;->i(ILandroid/content/Context;I)I
 
     move-result v0
 
@@ -1121,7 +1119,7 @@
 
     if-eq v0, v1, :cond_2
 
-    invoke-static {}, LGg/s;->d()I
+    invoke-static {}, Llj/b;->f()I
 
     move-result v0
 
@@ -1147,21 +1145,21 @@
 .method public final onCreateAdapter(Landroidx/preference/PreferenceScreen;)Landroidx/recyclerview/widget/RecyclerView$Adapter;
     .locals 3
 
-    new-instance v0, LJi/l;
+    new-instance v0, LNi/l;
 
     iget-boolean v1, p0, Lmiuix/preference/PreferenceFragment;->n:Z
 
     iget v2, p0, Lmiuix/preference/PreferenceFragment;->a:I
 
-    invoke-direct {v0, p1, v1, v2}, LJi/l;-><init>(Landroidx/preference/PreferenceScreen;ZI)V
+    invoke-direct {v0, p1, v1, v2}, LNi/l;-><init>(Landroidx/preference/PreferenceScreen;ZI)V
 
-    iput-object v0, p0, Lmiuix/preference/PreferenceFragment;->e:LJi/l;
+    iput-object v0, p0, Lmiuix/preference/PreferenceFragment;->e:LNi/l;
 
     iget p1, p0, Lmiuix/preference/PreferenceFragment;->l:I
 
-    invoke-virtual {v0, p1}, LJi/l;->f1(I)Z
+    invoke-virtual {v0, p1}, LNi/l;->g1(I)Z
 
-    iget-object p1, p0, Lmiuix/preference/PreferenceFragment;->e:LJi/l;
+    iget-object p1, p0, Lmiuix/preference/PreferenceFragment;->e:LNi/l;
 
     invoke-virtual {p1}, Landroidx/preference/PreferenceGroupAdapter;->getItemCount()I
 
@@ -1183,14 +1181,14 @@
 
     if-eqz p1, :cond_1
 
-    iget-object v0, p0, Lmiuix/preference/PreferenceFragment;->e:LJi/l;
+    iget-object v0, p0, Lmiuix/preference/PreferenceFragment;->e:LNi/l;
 
     iget p1, p1, Lmiuix/recyclerview/card/base/BaseDecoration;->c:I
 
-    iput p1, v0, LJi/l;->u:I
+    iput p1, v0, LNi/l;->u:I
 
     :cond_1
-    iget-object p0, p0, Lmiuix/preference/PreferenceFragment;->e:LJi/l;
+    iget-object p0, p0, Lmiuix/preference/PreferenceFragment;->e:LNi/l;
 
     return-object p0
 .end method
@@ -1206,7 +1204,7 @@
 .method public final onCreateRecyclerView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroidx/recyclerview/widget/RecyclerView;
     .locals 5
 
-    sget p3, LJi/y;->miuix_preference_recyclerview:I
+    sget p3, LNi/y;->miuix_preference_recyclerview:I
 
     const/4 v0, 0x0
 
@@ -1292,7 +1290,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {p2}, Lmiuix/preference/PreferenceFragment;->X9(Landroid/view/ViewGroup;)Landroid/view/ViewGroup$MarginLayoutParams;
+    invoke-static {p2}, Lmiuix/preference/PreferenceFragment;->Ga(Landroid/view/ViewGroup;)Landroid/view/ViewGroup$MarginLayoutParams;
 
     move-result-object p3
 
@@ -1336,7 +1334,7 @@
 
     if-eqz p2, :cond_3
 
-    sget p3, LCh/a$h;->action_bar_overlay_layout:I
+    sget p3, LGh/a$h;->action_bar_overlay_layout:I
 
     invoke-virtual {p2, p3}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
 
@@ -1364,11 +1362,11 @@
     goto :goto_1
 
     :cond_4
-    new-instance p3, LJi/j;
+    new-instance p3, LNi/j;
 
-    invoke-direct {p3, p0}, LJi/j;-><init>(Lmiuix/preference/PreferenceFragment;)V
+    invoke-direct {p3, p0}, LNi/j;-><init>(Lmiuix/preference/PreferenceFragment;)V
 
-    invoke-static {p2, p3}, Lni/h;->a(Landroid/view/ViewGroup;Lni/h$a;)V
+    invoke-static {p2, p3}, Lri/h;->a(Landroid/view/ViewGroup;Lri/h$a;)V
 
     :cond_5
     :goto_1
@@ -1405,7 +1403,7 @@
 
     check-cast v1, Lmiuix/appcompat/app/t;
 
-    invoke-interface {v1}, Lmiuix/appcompat/app/t;->b5()Z
+    invoke-interface {v1}, Lmiuix/appcompat/app/t;->d5()Z
 
     move-result v2
 
@@ -1426,7 +1424,7 @@
     :goto_1
     if-eqz v1, :cond_2
 
-    invoke-interface {v1}, Lmiuix/appcompat/app/t;->xd()Landroid/content/Context;
+    invoke-interface {v1}, Lmiuix/appcompat/app/t;->Ad()Landroid/content/Context;
 
     move-result-object v0
 
@@ -1442,38 +1440,38 @@
 
     if-eqz v0, :cond_3
 
-    sget v2, LJi/t;->windowActionBarOverlay:I
+    sget v2, LNi/t;->windowActionBarOverlay:I
 
-    invoke-static {v0, v2, v1}, Lni/d;->d(Landroid/content/Context;IZ)Z
+    invoke-static {v0, v2, v1}, Lri/d;->d(Landroid/content/Context;IZ)Z
 
     move-result v0
 
     iput-boolean v0, p0, Lmiuix/preference/PreferenceFragment;->b:Z
 
     :cond_3
-    invoke-virtual {p0}, Lmiuix/preference/PreferenceFragment;->Qa()V
+    invoke-virtual {p0}, Lmiuix/preference/PreferenceFragment;->ab()V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
-    invoke-static {}, Lwi/b;->a()I
+    invoke-static {}, LAi/b;->a()I
 
     move-result v0
 
     iput v0, p0, Lmiuix/preference/PreferenceFragment;->g:I
 
-    sget v2, Lfj/f;->a:I
+    sget v2, Ljj/f;->a:I
 
-    invoke-static {v0}, LUh/b$a;->a(I)LUh/b;
+    invoke-static {v0}, LYh/b$a;->a(I)LYh/b;
 
     move-result-object v0
 
-    iput-object v0, p0, Lmiuix/preference/PreferenceFragment;->k:LUh/b;
+    iput-object v0, p0, Lmiuix/preference/PreferenceFragment;->k:LYh/b;
 
     if-eqz v0, :cond_5
 
     iget-boolean v2, p0, Lmiuix/preference/PreferenceFragment;->i:Z
 
-    iput-boolean v2, v0, LUh/b;->a:Z
+    iput-boolean v2, v0, LYh/b;->a:Z
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -1485,13 +1483,13 @@
 
     iget v0, v0, Landroid/util/DisplayMetrics;->density:F
 
-    iget-object v2, p0, Lmiuix/preference/PreferenceFragment;->k:LUh/b;
+    iget-object v2, p0, Lmiuix/preference/PreferenceFragment;->k:LYh/b;
 
-    iget-boolean v3, v2, LUh/b;->a:Z
+    iget-boolean v3, v2, LYh/b;->a:Z
 
     if-eqz v3, :cond_4
 
-    invoke-virtual {v2}, LUh/b;->a()I
+    invoke-virtual {v2}, LYh/b;->a()I
 
     move-result v2
 
@@ -1518,7 +1516,7 @@
 
     if-eqz v0, :cond_8
 
-    iget-object v0, p0, Lmiuix/preference/PreferenceFragment;->k:LUh/b;
+    iget-object v0, p0, Lmiuix/preference/PreferenceFragment;->k:LYh/b;
 
     if-eqz v0, :cond_8
 
@@ -1547,9 +1545,9 @@
     move-result v1
 
     :cond_7
-    iget-object v3, p0, Lmiuix/preference/PreferenceFragment;->k:LUh/b;
+    iget-object v3, p0, Lmiuix/preference/PreferenceFragment;->k:LYh/b;
 
-    invoke-virtual {p0, v0, v3, v2, v1}, Lmiuix/preference/PreferenceFragment;->ib(Landroid/content/Context;LUh/b;II)Z
+    invoke-virtual {p0, v0, v3, v2, v1}, Lmiuix/preference/PreferenceFragment;->Jb(Landroid/content/Context;LYh/b;II)Z
 
     :cond_8
     invoke-super {p0, p1, p2, p3}, Landroidx/preference/PreferenceFragmentCompat;->onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
@@ -1630,7 +1628,7 @@
     :cond_1
     if-eqz v0, :cond_2
 
-    return-void
+    goto :goto_1
 
     :cond_2
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getFragmentManager()Landroidx/fragment/app/FragmentManager;
@@ -1645,6 +1643,7 @@
 
     if-eqz v0, :cond_3
 
+    :goto_1
     return-void
 
     :cond_3
@@ -1672,7 +1671,7 @@
 
     invoke-virtual {v0, v5}, Landroidx/fragment/app/Fragment;->setArguments(Landroid/os/Bundle;)V
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_4
     instance-of v0, p1, Landroidx/preference/ListPreference;
@@ -1695,7 +1694,7 @@
 
     invoke-virtual {v0, v5}, Landroidx/fragment/app/Fragment;->setArguments(Landroid/os/Bundle;)V
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_5
     instance-of v0, p1, Landroidx/preference/MultiSelectListPreference;
@@ -1718,7 +1717,7 @@
 
     invoke-virtual {v0, v5}, Landroidx/fragment/app/Fragment;->setArguments(Landroid/os/Bundle;)V
 
-    :goto_1
+    :goto_2
     invoke-virtual {v0, p0, v1}, Landroidx/fragment/app/Fragment;->setTargetFragment(Landroidx/fragment/app/Fragment;I)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getFragmentManager()Landroidx/fragment/app/FragmentManager;
@@ -1766,11 +1765,11 @@
 
     invoke-super {p0}, Landroidx/preference/PreferenceFragmentCompat;->onStop()V
 
-    iget-object p0, p0, Lmiuix/preference/PreferenceFragment;->e:LJi/l;
+    iget-object p0, p0, Lmiuix/preference/PreferenceFragment;->e:LNi/l;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, LJi/l;->h()V
+    invoke-virtual {p0}, LNi/l;->h()V
 
     :cond_0
     return-void
@@ -1812,7 +1811,7 @@
 
     invoke-virtual {p1, p2}, Landroidx/recyclerview/widget/RecyclerView;->setClipToPadding(Z)V
 
-    invoke-virtual {p0}, Lmiuix/preference/PreferenceFragment;->j7()Landroid/graphics/Rect;
+    invoke-virtual {p0}, Lmiuix/preference/PreferenceFragment;->k7()Landroid/graphics/Rect;
 
     move-result-object p1
 

@@ -251,13 +251,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public static resolveDensity(Landroid/content/res/Resources;I)I
@@ -281,7 +280,9 @@
     :goto_0
     if-nez p1, :cond_1
 
-    const/16 p1, 0xa0
+    const/16 p0, 0xa0
+
+    return p0
 
     :cond_1
     return p1
@@ -598,12 +599,11 @@
 
     invoke-virtual {p1, v0}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroid/graphics/drawable/Drawable;->getHotspotBounds(Landroid/graphics/Rect;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -635,12 +635,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -672,12 +671,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -709,12 +707,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -746,12 +743,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -777,13 +773,12 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, -0x2
 
-    :goto_1
     return p0
 .end method
 
@@ -1357,7 +1352,7 @@
 
     invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 p1, 0x0
@@ -1365,7 +1360,6 @@
     invoke-virtual {p0, p1}, Landroidx/appcompat/graphics/drawable/DrawableContainerCompat;->animate(Z)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 

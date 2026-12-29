@@ -10,15 +10,15 @@
     }
     d2 = {
         "Landroidx/work/impl/model/RawWorkInfoDao;",
-        "LSg/B;",
+        "LVg/B;",
         "dispatcher",
         "Landroidx/sqlite/db/SupportSQLiteQuery;",
         "query",
-        "LVg/e;",
+        "LYg/f;",
         "",
         "Landroidx/work/WorkInfo;",
         "getWorkInfoPojosFlow",
-        "(Landroidx/work/impl/model/RawWorkInfoDao;LSg/B;Landroidx/sqlite/db/SupportSQLiteQuery;)LVg/e;",
+        "(Landroidx/work/impl/model/RawWorkInfoDao;LVg/B;Landroidx/sqlite/db/SupportSQLiteQuery;)LYg/f;",
         "work-runtime_release"
     }
     k = 0x2
@@ -32,16 +32,16 @@
 
 
 # direct methods
-.method public static final getWorkInfoPojosFlow(Landroidx/work/impl/model/RawWorkInfoDao;LSg/B;Landroidx/sqlite/db/SupportSQLiteQuery;)LVg/e;
+.method public static final getWorkInfoPojosFlow(Landroidx/work/impl/model/RawWorkInfoDao;LVg/B;Landroidx/sqlite/db/SupportSQLiteQuery;)LYg/f;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/work/impl/model/RawWorkInfoDao;",
-            "LSg/B;",
+            "LVg/B;",
             "Landroidx/sqlite/db/SupportSQLiteQuery;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Ljava/util/List<",
             "Landroidx/work/WorkInfo;",
             ">;>;"
@@ -60,11 +60,11 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0, p2}, Landroidx/work/impl/model/RawWorkInfoDao;->getWorkInfoPojosFlow(Landroidx/sqlite/db/SupportSQLiteQuery;)LVg/e;
+    invoke-interface {p0, p2}, Landroidx/work/impl/model/RawWorkInfoDao;->getWorkInfoPojosFlow(Landroidx/sqlite/db/SupportSQLiteQuery;)LYg/f;
 
     move-result-object p0
 
-    invoke-static {p0, p1}, Landroidx/work/impl/model/WorkSpecDaoKt;->dedup(LVg/e;LSg/B;)LVg/e;
+    invoke-static {p0, p1}, Landroidx/work/impl/model/WorkSpecDaoKt;->dedup(LYg/f;LVg/B;)LYg/f;
 
     move-result-object p0
 

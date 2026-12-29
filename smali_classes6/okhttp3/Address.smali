@@ -147,7 +147,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "uriHost"
+    const-string v0, "uriHost"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -155,7 +155,7 @@
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "socketFactory"
+    const-string v0, "socketFactory"
 
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -405,19 +405,18 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public final equalsNonHost$okhttp(Lokhttp3/Address;)Z
     .locals 2
 
-    const-string/jumbo v0, "that"
+    const-string v0, "that"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -527,17 +526,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public hashCode()I
-    .locals 2
+    .locals 3
 
     iget-object v0, p0, Lokhttp3/Address;->url:Lokhttp3/HttpUrl;
 
@@ -547,17 +545,19 @@
 
     add-int/lit16 v0, v0, 0x20f
 
-    mul-int/lit8 v0, v0, 0x1f
+    const/16 v1, 0x1f
 
-    iget-object v1, p0, Lokhttp3/Address;->dns:Lokhttp3/Dns;
+    mul-int/2addr v0, v1
 
-    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+    iget-object v2, p0, Lokhttp3/Address;->dns:Lokhttp3/Dns;
 
-    move-result v1
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
 
-    add-int/2addr v1, v0
+    move-result v2
 
-    mul-int/lit8 v1, v1, 0x1f
+    add-int/2addr v2, v0
+
+    mul-int/2addr v2, v1
 
     iget-object v0, p0, Lokhttp3/Address;->proxyAuthenticator:Lokhttp3/Authenticator;
 
@@ -565,39 +565,31 @@
 
     move-result v0
 
-    add-int/2addr v0, v1
+    add-int/2addr v0, v2
 
-    mul-int/lit8 v0, v0, 0x1f
+    mul-int/2addr v0, v1
 
-    iget-object v1, p0, Lokhttp3/Address;->protocols:Ljava/util/List;
+    iget-object v2, p0, Lokhttp3/Address;->protocols:Ljava/util/List;
 
-    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
-
-    move-result v1
-
-    add-int/2addr v1, v0
-
-    mul-int/lit8 v1, v1, 0x1f
-
-    iget-object v0, p0, Lokhttp3/Address;->connectionSpecs:Ljava/util/List;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+    invoke-static {v0, v1, v2}, LC/X2;->a(IILjava/util/List;)I
 
     move-result v0
 
-    add-int/2addr v0, v1
+    iget-object v2, p0, Lokhttp3/Address;->connectionSpecs:Ljava/util/List;
 
-    mul-int/lit8 v0, v0, 0x1f
+    invoke-static {v0, v1, v2}, LC/X2;->a(IILjava/util/List;)I
 
-    iget-object v1, p0, Lokhttp3/Address;->proxySelector:Ljava/net/ProxySelector;
+    move-result v0
 
-    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+    iget-object v2, p0, Lokhttp3/Address;->proxySelector:Ljava/net/ProxySelector;
 
-    move-result v1
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
 
-    add-int/2addr v1, v0
+    move-result v2
 
-    mul-int/lit8 v1, v1, 0x1f
+    add-int/2addr v2, v0
+
+    mul-int/2addr v2, v1
 
     iget-object v0, p0, Lokhttp3/Address;->proxy:Ljava/net/Proxy;
 
@@ -605,19 +597,19 @@
 
     move-result v0
 
-    add-int/2addr v0, v1
+    add-int/2addr v0, v2
 
-    mul-int/lit8 v0, v0, 0x1f
+    mul-int/2addr v0, v1
 
-    iget-object v1, p0, Lokhttp3/Address;->sslSocketFactory:Ljavax/net/ssl/SSLSocketFactory;
+    iget-object v2, p0, Lokhttp3/Address;->sslSocketFactory:Ljavax/net/ssl/SSLSocketFactory;
 
-    invoke-static {v1}, Ljava/util/Objects;->hashCode(Ljava/lang/Object;)I
+    invoke-static {v2}, Ljava/util/Objects;->hashCode(Ljava/lang/Object;)I
 
-    move-result v1
+    move-result v2
 
-    add-int/2addr v1, v0
+    add-int/2addr v2, v0
 
-    mul-int/lit8 v1, v1, 0x1f
+    mul-int/2addr v2, v1
 
     iget-object v0, p0, Lokhttp3/Address;->hostnameVerifier:Ljavax/net/ssl/HostnameVerifier;
 
@@ -625,9 +617,9 @@
 
     move-result v0
 
-    add-int/2addr v0, v1
+    add-int/2addr v0, v2
 
-    mul-int/lit8 v0, v0, 0x1f
+    mul-int/2addr v0, v1
 
     iget-object p0, p0, Lokhttp3/Address;->certificatePinner:Lokhttp3/CertificatePinner;
 
@@ -761,7 +753,7 @@
     :goto_0
     const/16 v1, 0x7d
 
-    invoke-static {v0, p0, v1}, LE5/a;->i(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {v1, p0, v0}, LAc/N;->c(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

@@ -166,100 +166,100 @@
     invoke-static/range {v4 .. v10}, Landroidx/core/view/ViewCompat;->saveAttributeDataForStyleable(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
     .line 11
-    sget p1, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_android_orientation:I
+    sget p0, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_android_orientation:I
 
-    invoke-virtual {v3, p1, v1}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
+    invoke-virtual {v3, p0, v1}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
 
-    move-result p1
+    move-result p0
 
-    if-ltz p1, :cond_0
+    if-ltz p0, :cond_0
 
     .line 12
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/LinearLayoutCompat;->setOrientation(I)V
+    invoke-virtual {v4, p0}, Landroidx/appcompat/widget/LinearLayoutCompat;->setOrientation(I)V
 
     .line 13
     :cond_0
-    sget p1, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_android_gravity:I
+    sget p0, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_android_gravity:I
 
-    invoke-virtual {v3, p1, v1}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
+    invoke-virtual {v3, p0, v1}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
 
-    move-result p1
+    move-result p0
 
-    if-ltz p1, :cond_1
+    if-ltz p0, :cond_1
 
     .line 14
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/LinearLayoutCompat;->setGravity(I)V
+    invoke-virtual {v4, p0}, Landroidx/appcompat/widget/LinearLayoutCompat;->setGravity(I)V
 
     .line 15
     :cond_1
-    sget p1, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_android_baselineAligned:I
+    sget p0, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_android_baselineAligned:I
 
-    invoke-virtual {v3, p1, v0}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v3, p0, v0}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
 
-    move-result p1
+    move-result p0
 
-    if-nez p1, :cond_2
+    if-nez p0, :cond_2
 
     .line 16
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/LinearLayoutCompat;->setBaselineAligned(Z)V
+    invoke-virtual {v4, p0}, Landroidx/appcompat/widget/LinearLayoutCompat;->setBaselineAligned(Z)V
 
     .line 17
     :cond_2
-    sget p1, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_android_weightSum:I
+    sget p0, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_android_weightSum:I
 
-    const/high16 p2, -0x40800000    # -1.0f
+    const/high16 p1, -0x40800000    # -1.0f
 
-    invoke-virtual {v3, p1, p2}, Landroidx/appcompat/widget/TintTypedArray;->getFloat(IF)F
+    invoke-virtual {v3, p0, p1}, Landroidx/appcompat/widget/TintTypedArray;->getFloat(IF)F
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Landroidx/appcompat/widget/LinearLayoutCompat;->mWeightSum:F
+    iput p0, v4, Landroidx/appcompat/widget/LinearLayoutCompat;->mWeightSum:F
 
     .line 18
-    sget p1, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_android_baselineAlignedChildIndex:I
+    sget p0, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_android_baselineAlignedChildIndex:I
 
     .line 19
-    invoke-virtual {v3, p1, v1}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
+    invoke-virtual {v3, p0, v1}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Landroidx/appcompat/widget/LinearLayoutCompat;->mBaselineAlignedChildIndex:I
+    iput p0, v4, Landroidx/appcompat/widget/LinearLayoutCompat;->mBaselineAlignedChildIndex:I
 
     .line 20
-    sget p1, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_measureWithLargestChild:I
+    sget p0, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_measureWithLargestChild:I
 
-    invoke-virtual {v3, p1, v2}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
+    invoke-virtual {v3, p0, v2}, Landroidx/appcompat/widget/TintTypedArray;->getBoolean(IZ)Z
 
-    move-result p1
+    move-result p0
 
-    iput-boolean p1, p0, Landroidx/appcompat/widget/LinearLayoutCompat;->mUseLargestChild:Z
+    iput-boolean p0, v4, Landroidx/appcompat/widget/LinearLayoutCompat;->mUseLargestChild:Z
 
     .line 21
-    sget p1, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_divider:I
+    sget p0, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_divider:I
 
-    invoke-virtual {v3, p1}, Landroidx/appcompat/widget/TintTypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v3, p0}, Landroidx/appcompat/widget/TintTypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object p1
+    move-result-object p0
 
-    invoke-virtual {p0, p1}, Landroidx/appcompat/widget/LinearLayoutCompat;->setDividerDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v4, p0}, Landroidx/appcompat/widget/LinearLayoutCompat;->setDividerDrawable(Landroid/graphics/drawable/Drawable;)V
 
     .line 22
-    sget p1, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_showDividers:I
+    sget p0, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_showDividers:I
 
-    invoke-virtual {v3, p1, v2}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
+    invoke-virtual {v3, p0, v2}, Landroidx/appcompat/widget/TintTypedArray;->getInt(II)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Landroidx/appcompat/widget/LinearLayoutCompat;->mShowDividers:I
+    iput p0, v4, Landroidx/appcompat/widget/LinearLayoutCompat;->mShowDividers:I
 
     .line 23
-    sget p1, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_dividerPadding:I
+    sget p0, Landroidx/appcompat/R$styleable;->LinearLayoutCompat_dividerPadding:I
 
-    invoke-virtual {v3, p1, v2}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {v3, p0, v2}, Landroidx/appcompat/widget/TintTypedArray;->getDimensionPixelSize(II)I
 
-    move-result p1
+    move-result p0
 
-    iput p1, p0, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerPadding:I
+    iput p0, v4, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerPadding:I
 
     .line 24
     invoke-virtual {v3}, Landroidx/appcompat/widget/TintTypedArray;->recycle()V
@@ -268,7 +268,7 @@
 .end method
 
 .method private forceUniformHeight(II)V
-    .locals 10
+    .locals 9
 
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -278,46 +278,44 @@
 
     invoke-static {v0, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    move-result v0
+    move-result v6
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
     :goto_0
-    if-ge v1, p1, :cond_1
+    if-ge v0, p1, :cond_1
 
-    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
 
     move-result-object v3
 
     invoke-virtual {v3}, Landroid/view/View;->getVisibility()I
 
-    move-result v2
+    move-result v1
 
-    const/16 v4, 0x8
+    const/16 v2, 0x8
 
-    if-eq v2, v4, :cond_0
+    if-eq v1, v2, :cond_0
 
     invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v2
+    move-result-object v1
 
-    move-object v8, v2
+    check-cast v1, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
 
-    check-cast v8, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
-
-    iget v2, v8, Landroid/widget/LinearLayout$LayoutParams;->height:I
+    iget v2, v1, Landroid/widget/LinearLayout$LayoutParams;->height:I
 
     const/4 v4, -0x1
 
     if-ne v2, v4, :cond_0
 
-    iget v9, v8, Landroid/widget/LinearLayout$LayoutParams;->width:I
+    iget v8, v1, Landroid/widget/LinearLayout$LayoutParams;->width:I
 
     invoke-virtual {v3}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v2
 
-    iput v2, v8, Landroid/widget/LinearLayout$LayoutParams;->width:I
+    iput v2, v1, Landroid/widget/LinearLayout$LayoutParams;->width:I
 
     const/4 v5, 0x0
 
@@ -327,14 +325,23 @@
 
     move v4, p2
 
-    move v6, v0
-
     invoke-virtual/range {v2 .. v7}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
 
-    iput v9, v8, Landroid/widget/LinearLayout$LayoutParams;->width:I
+    iput v8, v1, Landroid/widget/LinearLayout$LayoutParams;->width:I
+
+    goto :goto_1
 
     :cond_0
-    add-int/lit8 v1, v1, 0x1
+    move-object v2, p0
+
+    move v4, p2
+
+    :goto_1
+    add-int/lit8 v0, v0, 0x1
+
+    move-object p0, v2
+
+    move p2, v4
 
     goto :goto_0
 
@@ -343,7 +350,7 @@
 .end method
 
 .method private forceUniformWidth(II)V
-    .locals 10
+    .locals 9
 
     invoke-virtual {p0}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -353,46 +360,44 @@
 
     invoke-static {v0, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    move-result v0
+    move-result v4
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
     :goto_0
-    if-ge v1, p1, :cond_1
+    if-ge v0, p1, :cond_1
 
-    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
 
     move-result-object v3
 
     invoke-virtual {v3}, Landroid/view/View;->getVisibility()I
 
-    move-result v2
+    move-result v1
 
-    const/16 v4, 0x8
+    const/16 v2, 0x8
 
-    if-eq v2, v4, :cond_0
+    if-eq v1, v2, :cond_0
 
     invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v2
+    move-result-object v1
 
-    move-object v8, v2
+    check-cast v1, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
 
-    check-cast v8, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
+    iget v2, v1, Landroid/widget/LinearLayout$LayoutParams;->width:I
 
-    iget v2, v8, Landroid/widget/LinearLayout$LayoutParams;->width:I
+    const/4 v5, -0x1
 
-    const/4 v4, -0x1
+    if-ne v2, v5, :cond_0
 
-    if-ne v2, v4, :cond_0
-
-    iget v9, v8, Landroid/widget/LinearLayout$LayoutParams;->height:I
+    iget v8, v1, Landroid/widget/LinearLayout$LayoutParams;->height:I
 
     invoke-virtual {v3}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v2
 
-    iput v2, v8, Landroid/widget/LinearLayout$LayoutParams;->height:I
+    iput v2, v1, Landroid/widget/LinearLayout$LayoutParams;->height:I
 
     const/4 v5, 0x0
 
@@ -400,16 +405,25 @@
 
     move-object v2, p0
 
-    move v4, v0
-
     move v6, p2
 
     invoke-virtual/range {v2 .. v7}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
 
-    iput v9, v8, Landroid/widget/LinearLayout$LayoutParams;->height:I
+    iput v8, v1, Landroid/widget/LinearLayout$LayoutParams;->height:I
+
+    goto :goto_1
 
     :cond_0
-    add-int/lit8 v1, v1, 0x1
+    move-object v2, p0
+
+    move v6, p2
+
+    :goto_1
+    add-int/lit8 v0, v0, 0x1
+
+    move-object p0, v2
+
+    move p2, v6
 
     goto :goto_0
 
@@ -1034,7 +1048,7 @@
 
     const/4 v4, 0x2
 
-    invoke-static {v3, p0, v4, v2}, LFa/b;->b(IIII)I
+    invoke-static {v3, p0, v4, v2}, LC/g2;->c(IIII)I
 
     move-result v2
 
@@ -1199,7 +1213,7 @@
 
     if-eqz p0, :cond_0
 
-    move v0, v1
+    return v1
 
     :cond_0
     return v0
@@ -1217,7 +1231,7 @@
 
     if-eqz p0, :cond_2
 
-    move v0, v1
+    return v1
 
     :cond_2
     return v0
@@ -1246,9 +1260,7 @@
 
     if-eq v2, v3, :cond_4
 
-    move v0, v1
-
-    goto :goto_1
+    return v1
 
     :cond_4
     add-int/lit8 p1, p1, -0x1
@@ -1256,7 +1268,6 @@
     goto :goto_0
 
     :cond_5
-    :goto_1
     return v0
 .end method
 
@@ -1277,177 +1288,182 @@
 .end method
 
 .method public layoutHorizontal(IIII)V
-    .locals 24
+    .locals 22
 
-    move-object/from16 v6, p0
+    move-object/from16 v0, p0
 
-    invoke-static/range {p0 .. p0}, Landroidx/appcompat/widget/ViewUtils;->isLayoutRtl(Landroid/view/View;)Z
+    invoke-static {v0}, Landroidx/appcompat/widget/ViewUtils;->isLayoutRtl(Landroid/view/View;)Z
 
-    move-result v0
+    move-result v1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
-    move-result v7
+    move-result v6
 
-    sub-int v1, p4, p2
+    sub-int v2, p4, p2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
+
+    move-result v3
+
+    sub-int v7, v2, v3
+
+    sub-int/2addr v2, v6
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
+
+    move-result v3
+
+    sub-int v8, v2, v3
+
+    invoke-virtual {v0}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildCount()I
+
+    move-result v9
+
+    iget v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mGravity:I
+
+    const v3, 0x800007
+
+    and-int/2addr v3, v2
+
+    and-int/lit8 v10, v2, 0x70
+
+    iget-boolean v11, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mBaselineAligned:Z
+
+    iget-object v12, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxAscent:[I
+
+    iget-object v13, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxDescent:[I
+
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutDirection()I
 
     move-result v2
 
-    sub-int v8, v1, v2
-
-    sub-int/2addr v1, v7
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-static {v3, v2}, Landroidx/core/view/GravityCompat;->getAbsoluteGravity(II)I
 
     move-result v2
 
-    sub-int v9, v1, v2
+    const/4 v14, 0x2
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildCount()I
+    const/4 v15, 0x1
 
-    move-result v10
+    if-eq v2, v15, :cond_1
 
-    iget v1, v6, Landroidx/appcompat/widget/LinearLayoutCompat;->mGravity:I
+    const/4 v3, 0x5
 
-    const v2, 0x800007
+    if-eq v2, v3, :cond_0
 
-    and-int/2addr v2, v1
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
-    and-int/lit8 v11, v1, 0x70
-
-    iget-boolean v12, v6, Landroidx/appcompat/widget/LinearLayoutCompat;->mBaselineAligned:Z
-
-    iget-object v13, v6, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxAscent:[I
-
-    iget-object v14, v6, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxDescent:[I
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getLayoutDirection()I
-
-    move-result v1
-
-    invoke-static {v2, v1}, Landroidx/core/view/GravityCompat;->getAbsoluteGravity(II)I
-
-    move-result v1
-
-    const/4 v15, 0x2
-
-    const/4 v5, 0x1
-
-    if-eq v1, v5, :cond_1
-
-    const/4 v2, 0x5
-
-    if-eq v1, v2, :cond_0
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
-
-    move-result v1
+    move-result v2
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
-    move-result v1
+    move-result v2
 
-    add-int v1, v1, p3
+    add-int v2, v2, p3
 
-    sub-int v1, v1, p1
+    sub-int v2, v2, p1
 
-    iget v2, v6, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iget v3, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    sub-int/2addr v1, v2
+    sub-int/2addr v2, v3
 
     goto :goto_0
 
     :cond_1
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
-    move-result v1
+    move-result v2
 
-    sub-int v2, p3, p1
+    sub-int v3, p3, p1
 
-    iget v3, v6, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iget v4, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    invoke-static {v2, v3, v15, v1}, LFa/b;->b(IIII)I
+    invoke-static {v3, v4, v14, v2}, LC/g2;->c(IIII)I
 
-    move-result v1
+    move-result v2
 
     :goto_0
-    const/4 v2, 0x0
+    const/4 v3, 0x0
 
-    if-eqz v0, :cond_2
+    if-eqz v1, :cond_2
 
-    add-int/lit8 v0, v10, -0x1
+    add-int/lit8 v1, v9, -0x1
 
-    move/from16 v16, v0
+    move/from16 v16, v1
 
     const/16 v17, -0x1
 
     goto :goto_1
 
     :cond_2
-    move/from16 v16, v2
+    move/from16 v16, v3
 
-    move/from16 v17, v5
+    move/from16 v17, v15
 
     :goto_1
-    move v3, v2
+    move v1, v3
 
     :goto_2
-    if-ge v3, v10, :cond_d
+    if-ge v1, v9, :cond_d
 
-    mul-int v0, v17, v3
+    mul-int v3, v17, v1
 
-    add-int v2, v0, v16
+    add-int v3, v3, v16
 
-    invoke-virtual {v6, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
+    move v5, v1
 
-    move-result-object v0
+    invoke-virtual {v0, v3}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
 
-    if-nez v0, :cond_3
+    move-result-object v1
 
-    invoke-virtual {v6, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureNullChild(I)I
+    if-nez v1, :cond_3
 
-    move-result v0
+    invoke-virtual {v0, v3}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureNullChild(I)I
 
-    add-int/2addr v0, v1
+    move-result v1
 
-    move v1, v0
+    add-int/2addr v1, v2
 
-    move/from16 v21, v5
+    move v2, v1
 
-    move/from16 v23, v7
+    move v1, v5
 
-    move/from16 v19, v10
+    move/from16 v18, v7
 
-    move/from16 v20, v11
+    move/from16 v19, v9
 
-    :goto_3
-    const/16 v22, -0x1
+    move/from16 p2, v15
 
     goto/16 :goto_7
 
     :cond_3
-    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+    move/from16 p2, v15
 
-    move-result v5
-
-    const/16 v15, 0x8
-
-    if-eq v5, v15, :cond_c
-
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
 
     move-result v15
 
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
+    move/from16 p4, v14
+
+    const/16 v14, 0x8
+
+    if-eq v15, v14, :cond_c
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v14
+
+    move v15, v5
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v5
 
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v18
 
@@ -1455,220 +1471,205 @@
 
     check-cast v4, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
 
-    move/from16 v18, v3
+    move/from16 p3, v2
 
-    if-eqz v12, :cond_4
+    if-eqz v11, :cond_4
 
-    iget v3, v4, Landroid/widget/LinearLayout$LayoutParams;->height:I
+    iget v2, v4, Landroid/widget/LinearLayout$LayoutParams;->height:I
 
-    move/from16 v19, v10
+    move/from16 v18, v7
 
-    const/4 v10, -0x1
+    const/4 v7, -0x1
 
-    if-eq v3, v10, :cond_5
+    if-eq v2, v7, :cond_5
 
-    invoke-virtual {v0}, Landroid/view/View;->getBaseline()I
+    invoke-virtual {v1}, Landroid/view/View;->getBaseline()I
 
-    move-result v10
+    move-result v7
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_4
-    move/from16 v19, v10
+    move/from16 v18, v7
 
     :cond_5
-    const/4 v10, -0x1
+    const/4 v7, -0x1
 
-    :goto_4
-    iget v3, v4, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
+    :goto_3
+    iget v2, v4, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
 
-    if-gez v3, :cond_6
+    if-gez v2, :cond_6
 
-    move v3, v11
+    move v2, v10
 
     :cond_6
-    and-int/lit8 v3, v3, 0x70
+    and-int/lit8 v2, v2, 0x70
 
-    move/from16 v20, v11
+    move/from16 v19, v9
 
-    const/16 v11, 0x10
+    const/16 v9, 0x10
 
-    if-eq v3, v11, :cond_a
+    if-eq v2, v9, :cond_9
 
-    const/16 v11, 0x30
+    const/16 v9, 0x30
 
-    if-eq v3, v11, :cond_9
+    if-eq v2, v9, :cond_8
 
-    const/16 v11, 0x50
+    const/16 v9, 0x50
 
-    if-eq v3, v11, :cond_8
+    if-eq v2, v9, :cond_7
 
-    move v3, v7
+    move v2, v6
 
-    const/4 v11, -0x1
+    const/4 v9, -0x1
+
+    goto :goto_5
 
     :cond_7
-    :goto_5
-    const/16 v21, 0x1
+    sub-int v2, v18, v5
 
-    goto :goto_6
+    iget v9, v4, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+
+    sub-int/2addr v2, v9
+
+    const/4 v9, -0x1
+
+    if-eq v7, v9, :cond_a
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v20
+
+    sub-int v20, v20, v7
+
+    aget v7, v13, p4
+
+    sub-int v7, v7, v20
+
+    :goto_4
+    sub-int/2addr v2, v7
+
+    goto :goto_5
 
     :cond_8
-    sub-int v3, v8, v5
+    const/4 v9, -0x1
 
-    iget v11, v4, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+    iget v2, v4, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
-    sub-int/2addr v3, v11
+    add-int/2addr v2, v6
 
-    const/4 v11, -0x1
+    if-eq v7, v9, :cond_a
 
-    if-eq v10, v11, :cond_7
+    aget v20, v12, p2
 
-    invoke-virtual {v0}, Landroid/view/View;->getMeasuredHeight()I
+    sub-int v20, v20, v7
 
-    move-result v21
-
-    sub-int v21, v21, v10
-
-    const/4 v10, 0x2
-
-    aget v22, v14, v10
-
-    sub-int v22, v22, v21
-
-    sub-int v3, v3, v22
+    add-int v2, v20, v2
 
     goto :goto_5
 
     :cond_9
-    const/4 v11, -0x1
+    move/from16 v7, p4
 
-    iget v3, v4, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+    const/4 v9, -0x1
 
-    add-int/2addr v3, v7
+    invoke-static {v8, v5, v7, v6}, LC/g2;->c(IIII)I
 
-    if-eq v10, v11, :cond_7
+    move-result v2
 
-    const/16 v21, 0x1
+    iget v7, v4, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
-    aget v22, v13, v21
+    add-int/2addr v2, v7
 
-    sub-int v22, v22, v10
+    iget v7, v4, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
 
-    add-int v22, v22, v3
+    goto :goto_4
 
-    move/from16 v3, v22
+    :cond_a
+    :goto_5
+    invoke-virtual {v0, v3}, Landroidx/appcompat/widget/LinearLayoutCompat;->hasDividerBeforeChildAt(I)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_b
+
+    iget v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerWidth:I
+
+    add-int v7, p3, v7
 
     goto :goto_6
 
-    :cond_a
-    const/4 v10, 0x2
-
-    const/4 v11, -0x1
-
-    const/16 v21, 0x1
-
-    invoke-static {v9, v5, v10, v7}, LFa/b;->b(IIII)I
-
-    move-result v3
-
-    iget v10, v4, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
-
-    add-int/2addr v3, v10
-
-    iget v10, v4, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
-
-    sub-int/2addr v3, v10
+    :cond_b
+    move/from16 v7, p3
 
     :goto_6
-    invoke-virtual {v6, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->hasDividerBeforeChildAt(I)Z
+    iget v9, v4, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
-    move-result v10
+    add-int/2addr v7, v9
 
-    if-eqz v10, :cond_b
+    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/LinearLayoutCompat;->getLocationOffset(Landroid/view/View;)I
 
-    iget v10, v6, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerWidth:I
+    move-result v9
 
-    add-int/2addr v1, v10
+    add-int/2addr v9, v7
 
-    :cond_b
-    iget v10, v4, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+    move/from16 v21, v3
 
-    add-int/2addr v10, v1
+    move v3, v2
 
-    invoke-virtual {v6, v0}, Landroidx/appcompat/widget/LinearLayoutCompat;->getLocationOffset(Landroid/view/View;)I
+    move v2, v9
 
-    move-result v1
+    move-object v9, v4
 
-    add-int v22, v1, v10
+    move v4, v14
 
-    move-object/from16 p1, v0
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v1, p1
-
-    move v11, v2
-
-    move/from16 v2, v22
-
-    move/from16 v23, v7
-
-    const/16 v22, -0x1
-
-    move-object v7, v4
-
-    move v4, v15
+    move/from16 v14, v21
 
     invoke-direct/range {v0 .. v5}, Landroidx/appcompat/widget/LinearLayoutCompat;->setChildFrame(Landroid/view/View;IIII)V
 
-    iget v0, v7, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+    iget v2, v9, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    add-int/2addr v15, v0
+    add-int/2addr v2, v4
 
-    move-object/from16 v0, p1
+    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
 
-    invoke-virtual {v6, v0}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
+    move-result v3
+
+    add-int/2addr v3, v2
+
+    add-int/2addr v3, v7
+
+    invoke-virtual {v0, v1, v14}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
 
     move-result v1
 
     add-int/2addr v1, v15
 
-    add-int/2addr v1, v10
-
-    invoke-virtual {v6, v0, v11}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
-
-    move-result v0
-
-    add-int v3, v0, v18
+    move v2, v3
 
     goto :goto_7
 
     :cond_c
-    move/from16 v18, v3
+    move/from16 p3, v2
 
-    move/from16 v23, v7
+    move v15, v5
 
-    move/from16 v19, v10
+    move/from16 v18, v7
 
-    move/from16 v20, v11
+    move/from16 v19, v9
 
-    const/16 v21, 0x1
-
-    goto/16 :goto_3
+    move v1, v15
 
     :goto_7
-    add-int/lit8 v3, v3, 0x1
+    add-int/lit8 v1, v1, 0x1
 
-    move/from16 v10, v19
+    move/from16 v15, p2
 
-    move/from16 v11, v20
+    move/from16 v7, v18
 
-    move/from16 v5, v21
+    move/from16 v9, v19
 
-    move/from16 v7, v23
-
-    const/4 v15, 0x2
+    const/4 v14, 0x2
 
     goto/16 :goto_2
 
@@ -1677,1815 +1678,1778 @@
 .end method
 
 .method public layoutVertical(IIII)V
-    .locals 18
+    .locals 17
 
-    move-object/from16 v6, p0
+    move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
-    move-result v7
+    move-result v6
 
-    sub-int v0, p3, p1
+    sub-int v1, p3, p1
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
+
+    move-result v2
+
+    sub-int v7, v1, v2
+
+    sub-int/2addr v1, v6
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
+
+    move-result v2
+
+    sub-int v8, v1, v2
+
+    invoke-virtual {v0}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildCount()I
+
+    move-result v9
+
+    iget v1, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mGravity:I
+
+    and-int/lit8 v2, v1, 0x70
+
+    const v3, 0x800007
+
+    and-int v10, v1, v3
+
+    const/16 v1, 0x10
+
+    const/4 v11, 0x2
+
+    if-eq v2, v1, :cond_1
+
+    const/16 v1, 0x50
+
+    if-eq v2, v1, :cond_0
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v1
-
-    sub-int v8, v0, v1
-
-    sub-int/2addr v0, v7
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
-
-    move-result v1
-
-    sub-int v9, v0, v1
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildCount()I
-
-    move-result v10
-
-    iget v0, v6, Landroidx/appcompat/widget/LinearLayoutCompat;->mGravity:I
-
-    and-int/lit8 v1, v0, 0x70
-
-    const v2, 0x800007
-
-    and-int v11, v0, v2
-
-    const/16 v0, 0x10
-
-    const/4 v12, 0x2
-
-    if-eq v1, v0, :cond_1
-
-    const/16 v0, 0x50
-
-    if-eq v1, v0, :cond_0
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v0
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
-    move-result v0
+    move-result v1
 
-    add-int v0, v0, p4
+    add-int v1, v1, p4
 
-    sub-int v0, v0, p2
+    sub-int v1, v1, p2
 
-    iget v1, v6, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iget v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    sub-int/2addr v0, v1
+    sub-int/2addr v1, v2
 
     goto :goto_0
 
     :cond_1
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
-    move-result v0
+    move-result v1
 
-    sub-int v1, p4, p2
+    sub-int v2, p4, p2
 
-    iget v2, v6, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iget v3, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    invoke-static {v1, v2, v12, v0}, LFa/b;->b(IIII)I
+    invoke-static {v2, v3, v11, v1}, LC/g2;->c(IIII)I
 
-    move-result v0
+    move-result v1
 
     :goto_0
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
-    move v13, v1
+    move v12, v2
 
     :goto_1
-    if-ge v13, v10, :cond_8
+    if-ge v12, v9, :cond_8
 
-    invoke-virtual {v6, v13}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
+    move v2, v1
 
-    move-result-object v14
-
-    const/4 v15, 0x1
-
-    if-nez v14, :cond_2
-
-    invoke-virtual {v6, v13}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureNullChild(I)I
-
-    move-result v1
-
-    add-int/2addr v1, v0
-
-    move v0, v1
-
-    goto/16 :goto_5
-
-    :cond_2
-    invoke-virtual {v14}, Landroid/view/View;->getVisibility()I
-
-    move-result v1
-
-    const/16 v2, 0x8
-
-    if-eq v1, v2, :cond_7
-
-    invoke-virtual {v14}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v4
-
-    invoke-virtual {v14}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v16
-
-    invoke-virtual {v14}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v0, v12}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
 
     move-result-object v1
 
-    move-object v5, v1
+    const/4 v13, 0x1
 
-    check-cast v5, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
+    if-nez v1, :cond_2
 
-    iget v1, v5, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
-
-    if-gez v1, :cond_3
-
-    move v1, v11
-
-    :cond_3
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getLayoutDirection()I
-
-    move-result v2
-
-    invoke-static {v1, v2}, Landroidx/core/view/GravityCompat;->getAbsoluteGravity(II)I
+    invoke-virtual {v0, v12}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureNullChild(I)I
 
     move-result v1
-
-    and-int/lit8 v1, v1, 0x7
-
-    if-eq v1, v15, :cond_5
-
-    const/4 v2, 0x5
-
-    if-eq v1, v2, :cond_4
-
-    iget v1, v5, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
-
-    add-int/2addr v1, v7
-
-    :goto_2
-    move v2, v1
-
-    goto :goto_4
-
-    :cond_4
-    sub-int v1, v8, v4
-
-    iget v2, v5, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
-
-    :goto_3
-    sub-int/2addr v1, v2
-
-    goto :goto_2
-
-    :cond_5
-    invoke-static {v9, v4, v12, v7}, LFa/b;->b(IIII)I
-
-    move-result v1
-
-    iget v2, v5, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
     add-int/2addr v1, v2
 
-    iget v2, v5, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+    goto :goto_4
+
+    :cond_2
+    invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
+
+    move-result v3
+
+    const/16 v4, 0x8
+
+    if-eq v3, v4, :cond_7
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v4
+
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v5
+
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v3
+
+    move-object v14, v3
+
+    check-cast v14, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
+
+    iget v3, v14, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
+
+    if-gez v3, :cond_3
+
+    move v3, v10
+
+    :cond_3
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutDirection()I
+
+    move-result v15
+
+    invoke-static {v3, v15}, Landroidx/core/view/GravityCompat;->getAbsoluteGravity(II)I
+
+    move-result v3
+
+    and-int/lit8 v3, v3, 0x7
+
+    if-eq v3, v13, :cond_5
+
+    const/4 v15, 0x5
+
+    if-eq v3, v15, :cond_4
+
+    iget v3, v14, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+
+    add-int/2addr v3, v6
 
     goto :goto_3
 
-    :goto_4
-    invoke-virtual {v6, v13}, Landroidx/appcompat/widget/LinearLayoutCompat;->hasDividerBeforeChildAt(I)Z
+    :cond_4
+    sub-int v3, v7, v4
 
-    move-result v1
+    iget v15, v14, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    if-eqz v1, :cond_6
+    :goto_2
+    sub-int/2addr v3, v15
 
-    iget v1, v6, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerHeight:I
+    goto :goto_3
 
-    add-int/2addr v0, v1
+    :cond_5
+    invoke-static {v8, v4, v11, v6}, LC/g2;->c(IIII)I
+
+    move-result v3
+
+    iget v15, v14, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+
+    add-int/2addr v3, v15
+
+    iget v15, v14, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+
+    goto :goto_2
+
+    :goto_3
+    invoke-virtual {v0, v12}, Landroidx/appcompat/widget/LinearLayoutCompat;->hasDividerBeforeChildAt(I)Z
+
+    move-result v15
+
+    if-eqz v15, :cond_6
+
+    iget v15, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerHeight:I
+
+    add-int/2addr v2, v15
 
     :cond_6
-    iget v1, v5, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+    iget v15, v14, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
-    add-int v17, v0, v1
+    add-int/2addr v15, v2
 
-    invoke-virtual {v6, v14}, Landroidx/appcompat/widget/LinearLayoutCompat;->getLocationOffset(Landroid/view/View;)I
+    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/LinearLayoutCompat;->getLocationOffset(Landroid/view/View;)I
 
-    move-result v0
+    move-result v2
 
-    add-int v3, v0, v17
+    add-int/2addr v2, v15
 
-    move-object/from16 v0, p0
+    move/from16 v16, v3
 
-    move-object v1, v14
+    move v3, v2
 
-    move-object v12, v5
-
-    move/from16 v5, v16
+    move/from16 v2, v16
 
     invoke-direct/range {v0 .. v5}, Landroidx/appcompat/widget/LinearLayoutCompat;->setChildFrame(Landroid/view/View;IIII)V
 
-    iget v0, v12, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+    iget v2, v14, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
 
-    add-int v16, v16, v0
+    add-int/2addr v5, v2
 
-    invoke-virtual {v6, v14}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
+    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
 
-    move-result v0
+    move-result v2
 
-    add-int v0, v0, v16
+    add-int/2addr v2, v5
 
-    add-int v0, v0, v17
+    add-int/2addr v2, v15
 
-    invoke-virtual {v6, v14, v13}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
+    invoke-virtual {v0, v1, v12}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
 
     move-result v1
 
-    add-int/2addr v13, v1
+    add-int/2addr v12, v1
 
     :cond_7
-    :goto_5
-    add-int/2addr v13, v15
+    move v1, v2
 
-    const/4 v12, 0x2
+    :goto_4
+    add-int/2addr v12, v13
 
-    goto/16 :goto_1
+    goto :goto_1
 
     :cond_8
     return-void
 .end method
 
 .method public measureChildBeforeLayout(Landroid/view/View;IIIII)V
-    .locals 6
+    .locals 0
 
-    move-object v0, p0
+    move p2, p3
 
-    move-object v1, p1
+    move p3, p4
 
-    move v2, p3
+    move p4, p5
 
-    move v3, p4
+    move p5, p6
 
-    move v4, p5
-
-    move v5, p6
-
-    invoke-virtual/range {v0 .. v5}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
+    invoke-virtual/range {p0 .. p5}, Landroid/view/ViewGroup;->measureChildWithMargins(Landroid/view/View;IIII)V
 
     return-void
 .end method
 
 .method public measureHorizontal(II)V
-    .locals 39
+    .locals 38
 
-    move-object/from16 v7, p0
+    move-object/from16 v0, p0
 
-    move/from16 v8, p1
+    const/4 v7, 0x0
 
-    move/from16 v9, p2
+    iput v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    const/4 v10, 0x0
+    invoke-virtual {v0}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildCount()I
 
-    iput v10, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildCount()I
-
-    move-result v11
+    move-result v8
 
     invoke-static/range {p1 .. p1}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
-    move-result v12
+    move-result v9
 
     invoke-static/range {p2 .. p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
-    move-result v13
+    move-result v10
 
-    iget-object v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxAscent:[I
+    iget-object v1, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxAscent:[I
 
-    const/4 v14, 0x4
+    const/4 v11, 0x4
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
-    iget-object v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxDescent:[I
+    iget-object v1, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxDescent:[I
 
-    if-nez v0, :cond_1
+    if-nez v1, :cond_1
 
     :cond_0
-    new-array v0, v14, [I
+    new-array v1, v11, [I
 
-    iput-object v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxAscent:[I
+    iput-object v1, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxAscent:[I
 
-    new-array v0, v14, [I
+    new-array v1, v11, [I
 
-    iput-object v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxDescent:[I
+    iput-object v1, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxDescent:[I
 
     :cond_1
-    iget-object v15, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxAscent:[I
+    iget-object v12, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxAscent:[I
 
-    iget-object v6, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxDescent:[I
+    iget-object v13, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mMaxDescent:[I
 
-    const/16 v16, 0x3
+    const/4 v14, 0x3
 
-    const/4 v5, -0x1
+    const/4 v15, -0x1
 
-    aput v5, v15, v16
+    aput v15, v12, v14
 
-    const/16 v17, 0x2
+    const/16 v16, 0x2
 
-    aput v5, v15, v17
+    aput v15, v12, v16
 
-    const/16 v18, 0x1
+    const/16 v17, 0x1
 
-    aput v5, v15, v18
+    aput v15, v12, v17
 
-    aput v5, v15, v10
+    aput v15, v12, v7
 
-    aput v5, v6, v16
+    aput v15, v13, v14
 
-    aput v5, v6, v17
+    aput v15, v13, v16
 
-    aput v5, v6, v18
+    aput v15, v13, v17
 
-    aput v5, v6, v10
+    aput v15, v13, v7
 
-    iget-boolean v4, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mBaselineAligned:Z
+    iget-boolean v1, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mBaselineAligned:Z
 
-    iget-boolean v3, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mUseLargestChild:Z
+    iget-boolean v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mUseLargestChild:Z
 
-    const/high16 v2, 0x40000000    # 2.0f
+    const/high16 v3, 0x40000000    # 2.0f
 
-    if-ne v12, v2, :cond_2
+    if-ne v9, v3, :cond_2
 
-    move/from16 v19, v18
+    move/from16 v18, v17
 
     goto :goto_0
 
     :cond_2
-    move/from16 v19, v10
+    move/from16 v18, v7
 
     :goto_0
-    const/16 v20, 0x0
+    const/16 v19, 0x0
 
-    move v1, v10
+    move v4, v2
 
-    move v14, v1
+    move v2, v7
+
+    move v6, v2
+
+    move v15, v6
+
+    move/from16 v22, v15
+
+    move/from16 v24, v22
+
+    move/from16 v26, v24
+
+    move/from16 v20, v11
 
     move/from16 v21, v14
 
-    move/from16 v22, v21
+    move/from16 v25, v17
 
-    move/from16 v23, v22
+    move/from16 v5, v19
 
-    move/from16 v24, v23
+    move/from16 v11, v26
 
-    move/from16 v25, v24
-
-    move/from16 v27, v25
-
-    move/from16 v26, v18
-
-    move/from16 v0, v20
+    move v14, v11
 
     :goto_1
-    move-object/from16 v28, v6
+    move/from16 v27, v6
 
-    const/16 v5, 0x8
+    const/16 v6, 0x8
 
-    if-ge v1, v11, :cond_15
+    if-ge v2, v8, :cond_15
 
-    invoke-virtual {v7, v1}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
+    move/from16 v30, v1
 
-    move-result-object v6
+    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
 
-    if-nez v6, :cond_3
+    move-result-object v1
 
-    iget v5, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    if-nez v1, :cond_3
 
-    invoke-virtual {v7, v1}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureNullChild(I)I
+    iget v1, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureNullChild(I)I
 
     move-result v6
 
-    add-int/2addr v6, v5
+    add-int/2addr v6, v1
 
-    iput v6, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iput v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
     :goto_2
-    move/from16 v33, v3
+    move/from16 v3, p1
 
-    move/from16 v37, v4
+    move/from16 v1, p2
 
-    move/from16 v38, v2
+    move/from16 v34, v9
 
-    move v2, v1
+    move-object/from16 v33, v12
 
-    move/from16 v1, v38
+    move-object/from16 v28, v13
 
-    goto/16 :goto_11
+    move/from16 v6, v27
+
+    move/from16 v27, v4
+
+    goto/16 :goto_d
 
     :cond_3
-    invoke-virtual {v6}, Landroid/view/View;->getVisibility()I
+    invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
 
-    move-result v10
+    move-result v7
 
-    if-ne v10, v5, :cond_4
+    if-ne v7, v6, :cond_4
 
-    invoke-virtual {v7, v6, v1}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
+    invoke-virtual {v0, v1, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
 
-    move-result v5
+    move-result v1
 
-    add-int/2addr v1, v5
+    add-int/2addr v2, v1
 
     goto :goto_2
 
     :cond_4
-    invoke-virtual {v7, v1}, Landroidx/appcompat/widget/LinearLayoutCompat;->hasDividerBeforeChildAt(I)Z
+    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->hasDividerBeforeChildAt(I)Z
 
-    move-result v5
+    move-result v6
 
-    if-eqz v5, :cond_5
+    if-eqz v6, :cond_5
 
-    iget v5, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iget v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    iget v10, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerWidth:I
+    iget v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerWidth:I
 
-    add-int/2addr v5, v10
+    add-int/2addr v6, v7
 
-    iput v5, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iput v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
     :cond_5
-    invoke-virtual {v6}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result-object v5
+    move-result-object v6
 
-    move-object v10, v5
+    move-object v7, v6
 
-    check-cast v10, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
+    check-cast v7, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
 
-    iget v5, v10, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+    iget v6, v7, Landroid/widget/LinearLayout$LayoutParams;->weight:F
 
-    add-float v32, v0, v5
+    add-float v32, v5, v6
 
-    if-ne v12, v2, :cond_8
+    if-ne v9, v3, :cond_8
 
-    iget v0, v10, Landroid/widget/LinearLayout$LayoutParams;->width:I
+    iget v5, v7, Landroid/widget/LinearLayout$LayoutParams;->width:I
 
-    if-nez v0, :cond_8
+    if-nez v5, :cond_8
 
-    cmpl-float v0, v5, v20
+    cmpl-float v5, v6, v19
 
-    if-lez v0, :cond_8
+    if-lez v5, :cond_8
 
-    if-eqz v19, :cond_6
+    if-eqz v18, :cond_6
 
-    iget v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iget v5, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    iget v5, v10, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+    iget v6, v7, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
-    iget v2, v10, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+    iget v3, v7, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    add-int/2addr v5, v2
+    add-int/2addr v6, v3
 
-    add-int/2addr v5, v0
+    add-int/2addr v6, v5
 
-    iput v5, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iput v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
     goto :goto_3
 
     :cond_6
-    iget v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iget v3, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    iget v2, v10, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+    iget v5, v7, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
-    add-int/2addr v2, v0
+    add-int/2addr v5, v3
 
-    iget v5, v10, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+    iget v6, v7, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    add-int/2addr v2, v5
+    add-int/2addr v5, v6
 
-    invoke-static {v0, v2}, Ljava/lang/Math;->max(II)I
+    invoke-static {v3, v5}, Ljava/lang/Math;->max(II)I
 
-    move-result v0
+    move-result v3
 
-    iput v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iput v3, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
     :goto_3
-    if-eqz v4, :cond_7
+    if-eqz v30, :cond_7
 
-    const/4 v0, 0x0
+    const/4 v3, 0x0
 
-    invoke-static {v0, v0}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-static {v3, v3}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    move-result v2
+    move-result v5
 
-    invoke-virtual {v6, v2, v2}, Landroid/view/View;->measure(II)V
+    invoke-virtual {v1, v5, v5}, Landroid/view/View;->measure(II)V
 
-    move/from16 v35, v1
+    move/from16 v3, p1
 
-    move/from16 v33, v3
+    move/from16 v34, v9
 
-    move/from16 v37, v4
+    move-object/from16 v33, v12
 
-    move-object v3, v6
+    move-object/from16 v28, v13
+
+    move/from16 v12, v27
 
     const/16 v29, -0x2
+
+    move/from16 v27, v4
+
+    move-object v4, v1
+
+    move/from16 v1, p2
 
     goto/16 :goto_7
 
     :cond_7
-    move/from16 v35, v1
+    move/from16 v3, p1
 
-    move/from16 v33, v3
+    move/from16 v34, v9
 
-    move/from16 v37, v4
+    move-object/from16 v33, v12
 
-    move-object v3, v6
+    move-object/from16 v28, v13
 
-    move/from16 v24, v18
+    move/from16 v22, v17
 
-    const/high16 v1, 0x40000000    # 2.0f
+    move/from16 v12, v27
+
+    const/high16 v5, 0x40000000    # 2.0f
 
     const/16 v29, -0x2
+
+    move/from16 v27, v4
+
+    move-object v4, v1
+
+    move/from16 v1, p2
 
     goto/16 :goto_8
 
     :cond_8
-    iget v0, v10, Landroid/widget/LinearLayout$LayoutParams;->width:I
+    iget v3, v7, Landroid/widget/LinearLayout$LayoutParams;->width:I
 
-    if-nez v0, :cond_9
+    if-nez v3, :cond_9
 
-    cmpl-float v0, v5, v20
+    cmpl-float v3, v6, v19
 
-    if-lez v0, :cond_9
+    if-lez v3, :cond_9
 
-    const/4 v5, -0x2
+    const/4 v3, -0x2
 
-    iput v5, v10, Landroid/widget/LinearLayout$LayoutParams;->width:I
+    iput v3, v7, Landroid/widget/LinearLayout$LayoutParams;->width:I
 
-    const/4 v2, 0x0
+    const/4 v5, 0x0
 
     goto :goto_4
 
     :cond_9
-    const/4 v5, -0x2
+    const/4 v3, -0x2
 
-    const/high16 v2, -0x80000000
+    const/high16 v5, -0x80000000
 
     :goto_4
-    cmpl-float v0, v32, v20
+    cmpl-float v6, v32, v19
 
-    if-nez v0, :cond_a
+    if-nez v6, :cond_a
 
-    iget v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iget v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    move/from16 v29, v0
+    move/from16 v37, v6
+
+    move v6, v4
+
+    move/from16 v4, v37
 
     goto :goto_5
 
     :cond_a
-    const/16 v29, 0x0
+    move v6, v4
+
+    const/4 v4, 0x0
 
     :goto_5
-    const/16 v34, 0x0
+    const/16 v28, 0x0
 
-    move-object/from16 v0, p0
+    move/from16 v29, v3
 
-    move/from16 v35, v1
+    move/from16 v34, v9
 
-    move-object v1, v6
+    move-object/from16 v33, v12
 
-    move/from16 v36, v2
-
-    move/from16 v2, v35
-
-    move/from16 v33, v3
+    move/from16 v12, v27
 
     move/from16 v3, p1
 
-    move/from16 v37, v4
+    move v9, v5
 
-    move/from16 v4, v29
+    move/from16 v27, v6
 
-    move/from16 v29, v5
-
-    const/4 v9, -0x1
+    move/from16 v6, v28
 
     move/from16 v5, p2
 
-    move-object/from16 v31, v6
+    move-object/from16 v28, v13
 
-    const/high16 v9, -0x80000000
-
-    move/from16 v6, v34
+    const/high16 v13, -0x80000000
 
     invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureChildBeforeLayout(Landroid/view/View;IIIII)V
 
-    move/from16 v0, v36
+    move-object v4, v1
 
-    if-eq v0, v9, :cond_b
+    move v1, v5
 
-    iput v0, v10, Landroid/widget/LinearLayout$LayoutParams;->width:I
+    if-eq v9, v13, :cond_b
+
+    iput v9, v7, Landroid/widget/LinearLayout$LayoutParams;->width:I
 
     :cond_b
-    invoke-virtual/range {v31 .. v31}, Landroid/view/View;->getMeasuredWidth()I
+    invoke-virtual {v4}, Landroid/view/View;->getMeasuredWidth()I
 
-    move-result v0
+    move-result v5
 
-    if-eqz v19, :cond_c
+    if-eqz v18, :cond_c
 
-    iget v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iget v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    iget v2, v10, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+    iget v9, v7, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
-    add-int/2addr v2, v0
+    add-int/2addr v9, v5
 
-    iget v3, v10, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+    iget v13, v7, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    add-int/2addr v2, v3
+    add-int/2addr v9, v13
 
-    move-object/from16 v3, v31
+    invoke-virtual {v0, v4}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
 
-    invoke-virtual {v7, v3}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
+    move-result v13
 
-    move-result v4
+    add-int/2addr v13, v9
 
-    add-int/2addr v4, v2
+    add-int/2addr v13, v6
 
-    add-int/2addr v4, v1
-
-    iput v4, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iput v13, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
     goto :goto_6
 
     :cond_c
-    move-object/from16 v3, v31
+    iget v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    iget v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    add-int v9, v6, v5
 
-    add-int v2, v1, v0
+    iget v13, v7, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
-    iget v4, v10, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+    add-int/2addr v9, v13
 
-    add-int/2addr v2, v4
+    iget v13, v7, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    iget v4, v10, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+    add-int/2addr v9, v13
 
-    add-int/2addr v2, v4
+    invoke-virtual {v0, v4}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
 
-    invoke-virtual {v7, v3}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
+    move-result v13
 
-    move-result v4
+    add-int/2addr v13, v9
 
-    add-int/2addr v4, v2
+    invoke-static {v6, v13}, Ljava/lang/Math;->max(II)I
 
-    invoke-static {v1, v4}, Ljava/lang/Math;->max(II)I
+    move-result v6
 
-    move-result v1
-
-    iput v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iput v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
     :goto_6
-    if-eqz v33, :cond_d
+    if-eqz v27, :cond_d
 
-    invoke-static {v0, v14}, Ljava/lang/Math;->max(II)I
+    invoke-static {v5, v15}, Ljava/lang/Math;->max(II)I
 
-    move-result v14
+    move-result v15
 
     :cond_d
     :goto_7
-    const/high16 v1, 0x40000000    # 2.0f
+    const/high16 v5, 0x40000000    # 2.0f
 
     :goto_8
-    if-eq v13, v1, :cond_e
+    if-eq v10, v5, :cond_e
 
-    iget v0, v10, Landroid/widget/LinearLayout$LayoutParams;->height:I
+    iget v5, v7, Landroid/widget/LinearLayout$LayoutParams;->height:I
 
-    const/4 v2, -0x1
+    const/4 v6, -0x1
 
-    if-ne v0, v2, :cond_e
+    if-ne v5, v6, :cond_e
 
-    move/from16 v0, v18
+    move/from16 v5, v17
 
-    move/from16 v27, v0
+    move/from16 v26, v5
 
     goto :goto_9
 
     :cond_e
-    const/4 v0, 0x0
+    const/4 v5, 0x0
 
     :goto_9
-    iget v2, v10, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+    iget v6, v7, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
-    iget v4, v10, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+    iget v9, v7, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
 
-    add-int/2addr v2, v4
+    add-int/2addr v6, v9
 
-    invoke-virtual {v3}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v4
-
-    add-int/2addr v4, v2
-
-    invoke-virtual {v3}, Landroid/view/View;->getMeasuredState()I
-
-    move-result v5
-
-    move/from16 v6, v25
-
-    invoke-static {v6, v5}, Landroid/view/View;->combineMeasuredStates(II)I
-
-    move-result v25
-
-    if-eqz v37, :cond_10
-
-    invoke-virtual {v3}, Landroid/view/View;->getBaseline()I
-
-    move-result v5
-
-    const/4 v6, -0x1
-
-    if-eq v5, v6, :cond_10
-
-    iget v6, v10, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
-
-    if-gez v6, :cond_f
-
-    iget v6, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mGravity:I
-
-    :cond_f
-    and-int/lit8 v6, v6, 0x70
-
-    const/4 v9, 0x4
-
-    shr-int/2addr v6, v9
-
-    and-int/lit8 v6, v6, -0x2
-
-    shr-int/lit8 v6, v6, 0x1
-
-    aget v9, v15, v6
-
-    invoke-static {v9, v5}, Ljava/lang/Math;->max(II)I
+    invoke-virtual {v4}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v9
 
-    aput v9, v15, v6
+    add-int/2addr v9, v6
 
-    aget v9, v28, v6
+    invoke-virtual {v4}, Landroid/view/View;->getMeasuredState()I
 
-    sub-int v5, v4, v5
+    move-result v13
 
-    invoke-static {v9, v5}, Ljava/lang/Math;->max(II)I
+    move/from16 v35, v6
 
-    move-result v5
+    move/from16 v6, v24
 
-    aput v5, v28, v6
+    invoke-static {v6, v13}, Landroid/view/View;->combineMeasuredStates(II)I
 
-    :cond_10
-    move/from16 v5, v21
+    move-result v24
 
-    invoke-static {v5, v4}, Ljava/lang/Math;->max(II)I
+    if-eqz v30, :cond_10
 
-    move-result v21
+    invoke-virtual {v4}, Landroid/view/View;->getBaseline()I
 
-    if-eqz v26, :cond_11
+    move-result v6
 
-    iget v5, v10, Landroid/widget/LinearLayout$LayoutParams;->height:I
+    const/4 v13, -0x1
 
-    const/4 v6, -0x1
+    if-eq v6, v13, :cond_10
 
-    if-ne v5, v6, :cond_11
+    iget v13, v7, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
 
-    move/from16 v26, v18
+    if-gez v13, :cond_f
 
-    goto :goto_a
+    iget v13, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mGravity:I
 
-    :cond_11
-    const/16 v26, 0x0
+    :cond_f
+    and-int/lit8 v13, v13, 0x70
 
-    :goto_a
-    iget v5, v10, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+    shr-int/lit8 v13, v13, 0x4
 
-    cmpl-float v5, v5, v20
+    and-int/lit8 v13, v13, -0x2
 
-    if-lez v5, :cond_13
+    shr-int/lit8 v13, v13, 0x1
 
-    if-eqz v0, :cond_12
+    move/from16 v36, v5
 
-    :goto_b
-    move/from16 v10, v23
-
-    goto :goto_c
-
-    :cond_12
-    move v2, v4
-
-    goto :goto_b
-
-    :goto_c
-    invoke-static {v10, v2}, Ljava/lang/Math;->max(II)I
-
-    move-result v23
-
-    :goto_d
-    move/from16 v10, v35
-
-    goto :goto_10
-
-    :cond_13
-    move/from16 v10, v23
-
-    if-eqz v0, :cond_14
-
-    :goto_e
-    move/from16 v4, v22
-
-    goto :goto_f
-
-    :cond_14
-    move v2, v4
-
-    goto :goto_e
-
-    :goto_f
-    invoke-static {v4, v2}, Ljava/lang/Math;->max(II)I
-
-    move-result v22
-
-    move/from16 v23, v10
-
-    goto :goto_d
-
-    :goto_10
-    invoke-virtual {v7, v3, v10}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
-
-    move-result v0
-
-    add-int/2addr v0, v10
-
-    move v2, v0
-
-    move/from16 v0, v32
-
-    :goto_11
-    add-int/lit8 v2, v2, 0x1
-
-    move/from16 v9, p2
-
-    move-object/from16 v6, v28
-
-    move/from16 v3, v33
-
-    move/from16 v4, v37
-
-    const/4 v5, -0x1
-
-    const/4 v10, 0x0
-
-    move/from16 v38, v2
-
-    move v2, v1
-
-    move/from16 v1, v38
-
-    goto/16 :goto_1
-
-    :cond_15
-    move v1, v2
-
-    move/from16 v33, v3
-
-    move/from16 v37, v4
-
-    move/from16 v2, v21
-
-    move/from16 v4, v22
-
-    move/from16 v10, v23
-
-    move/from16 v6, v25
-
-    const/high16 v9, -0x80000000
-
-    const/16 v29, -0x2
-
-    iget v3, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    if-lez v3, :cond_16
-
-    invoke-virtual {v7, v11}, Landroidx/appcompat/widget/LinearLayoutCompat;->hasDividerBeforeChildAt(I)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_16
-
-    iget v3, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    iget v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerWidth:I
-
-    add-int/2addr v3, v1
-
-    iput v3, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    :cond_16
-    aget v1, v15, v18
-
-    const/4 v3, -0x1
-
-    if-ne v1, v3, :cond_18
-
-    const/16 v21, 0x0
-
-    aget v5, v15, v21
-
-    if-ne v5, v3, :cond_18
-
-    aget v5, v15, v17
-
-    if-ne v5, v3, :cond_18
-
-    aget v5, v15, v16
-
-    if-eq v5, v3, :cond_17
-
-    goto :goto_12
-
-    :cond_17
-    move v1, v2
-
-    move/from16 v21, v6
-
-    goto :goto_13
-
-    :cond_18
-    :goto_12
-    aget v3, v15, v16
-
-    const/4 v5, 0x0
-
-    aget v9, v15, v5
-
-    aget v5, v15, v17
-
-    invoke-static {v1, v5}, Ljava/lang/Math;->max(II)I
-
-    move-result v1
-
-    invoke-static {v9, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v1
-
-    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v1
-
-    aget v3, v28, v16
-
-    const/4 v5, 0x0
-
-    aget v9, v28, v5
-
-    aget v5, v28, v18
-
-    move/from16 v21, v6
-
-    aget v6, v28, v17
+    aget v5, v33, v13
 
     invoke-static {v5, v6}, Ljava/lang/Math;->max(II)I
 
     move-result v5
 
-    invoke-static {v9, v5}, Ljava/lang/Math;->max(II)I
+    aput v5, v33, v13
+
+    aget v5, v28, v13
+
+    sub-int v6, v9, v6
+
+    invoke-static {v5, v6}, Ljava/lang/Math;->max(II)I
 
     move-result v5
 
-    invoke-static {v3, v5}, Ljava/lang/Math;->max(II)I
+    aput v5, v28, v13
 
-    move-result v3
+    goto :goto_a
 
-    add-int/2addr v3, v1
+    :cond_10
+    move/from16 v36, v5
 
-    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
-
-    move-result v1
-
-    :goto_13
-    if-eqz v33, :cond_1a
-
-    const/high16 v2, -0x80000000
-
-    if-eq v12, v2, :cond_19
-
-    if-nez v12, :cond_1a
-
-    :cond_19
-    const/4 v2, 0x0
-
-    goto :goto_14
-
-    :cond_1a
-    move/from16 v23, v1
-
-    goto :goto_18
-
-    :goto_14
-    iput v2, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    const/4 v2, 0x0
-
-    :goto_15
-    if-ge v2, v11, :cond_1a
-
-    invoke-virtual {v7, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
-
-    move-result-object v3
-
-    if-nez v3, :cond_1b
-
-    iget v3, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    invoke-virtual {v7, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureNullChild(I)I
-
-    move-result v5
-
-    add-int/2addr v5, v3
-
-    iput v5, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    goto :goto_16
-
-    :cond_1b
-    invoke-virtual {v3}, Landroid/view/View;->getVisibility()I
-
-    move-result v5
-
-    const/16 v6, 0x8
-
-    if-ne v5, v6, :cond_1c
-
-    invoke-virtual {v7, v3, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
-
-    move-result v3
-
-    add-int/2addr v2, v3
-
-    :goto_16
-    move/from16 v23, v1
-
-    goto :goto_17
-
-    :cond_1c
-    invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v5
-
-    check-cast v5, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
-
-    if-eqz v19, :cond_1d
-
-    iget v6, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    iget v9, v5, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
-
-    add-int/2addr v9, v14
-
-    iget v5, v5, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
-
-    add-int/2addr v9, v5
-
-    invoke-virtual {v7, v3}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
-
-    move-result v3
-
-    add-int/2addr v3, v9
-
-    add-int/2addr v3, v6
-
-    iput v3, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    goto :goto_16
-
-    :cond_1d
-    iget v6, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    add-int v9, v6, v14
-
-    move/from16 v23, v1
-
-    iget v1, v5, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
-
-    add-int/2addr v9, v1
-
-    iget v1, v5, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
-
-    add-int/2addr v9, v1
-
-    invoke-virtual {v7, v3}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
-
-    move-result v1
-
-    add-int/2addr v1, v9
-
-    invoke-static {v6, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v1
-
-    iput v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    :goto_17
-    add-int/lit8 v2, v2, 0x1
-
-    move/from16 v1, v23
-
-    goto :goto_15
-
-    :goto_18
-    iget v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
-
-    move-result v2
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
-
-    move-result v3
-
-    add-int/2addr v3, v2
-
-    add-int/2addr v3, v1
-
-    iput v3, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getSuggestedMinimumWidth()I
-
-    move-result v1
-
-    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v1
-
-    const/4 v2, 0x0
-
-    invoke-static {v1, v8, v2}, Landroid/view/View;->resolveSizeAndState(III)I
-
-    move-result v1
-
-    const v2, 0xffffff
-
-    and-int/2addr v2, v1
-
-    iget v3, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    sub-int/2addr v2, v3
-
-    if-nez v24, :cond_22
-
-    if-eqz v2, :cond_1e
-
-    cmpl-float v5, v0, v20
-
-    if-lez v5, :cond_1e
-
-    goto :goto_1b
-
-    :cond_1e
-    invoke-static {v4, v10}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    if-eqz v33, :cond_21
-
-    const/high16 v2, 0x40000000    # 2.0f
-
-    if-eq v12, v2, :cond_21
-
-    const/4 v10, 0x0
-
-    :goto_19
-    if-ge v10, v11, :cond_21
-
-    invoke-virtual {v7, v10}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_20
-
-    invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
-
-    move-result v4
-
-    const/16 v5, 0x8
-
-    if-ne v4, v5, :cond_1f
-
-    goto :goto_1a
-
-    :cond_1f
-    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v4
-
-    check-cast v4, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
-
-    iget v4, v4, Landroid/widget/LinearLayout$LayoutParams;->weight:F
-
-    cmpl-float v4, v4, v20
-
-    if-lez v4, :cond_20
-
-    const/high16 v4, 0x40000000    # 2.0f
-
-    invoke-static {v14, v4}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v5
-
-    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
+    :goto_a
+    invoke-static {v12, v9}, Ljava/lang/Math;->max(II)I
 
     move-result v6
 
-    invoke-static {v6, v4}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    if-eqz v25, :cond_11
 
-    move-result v6
+    iget v5, v7, Landroid/widget/LinearLayout$LayoutParams;->height:I
 
-    invoke-virtual {v2, v5, v6}, Landroid/view/View;->measure(II)V
+    const/4 v13, -0x1
 
-    :cond_20
-    :goto_1a
-    add-int/lit8 v10, v10, 0x1
+    if-ne v5, v13, :cond_11
 
-    goto :goto_19
+    move/from16 v25, v17
 
-    :cond_21
-    move/from16 v2, p2
+    goto :goto_b
 
-    move/from16 v25, v11
+    :cond_11
+    const/16 v25, 0x0
 
-    move/from16 v9, v21
+    :goto_b
+    iget v5, v7, Landroid/widget/LinearLayout$LayoutParams;->weight:F
 
-    goto/16 :goto_29
+    cmpl-float v5, v5, v19
 
-    :cond_22
-    :goto_1b
-    iget v5, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mWeightSum:F
+    if-lez v5, :cond_13
 
-    cmpl-float v6, v5, v20
+    if-eqz v36, :cond_12
 
-    if-lez v6, :cond_23
+    move/from16 v9, v35
 
-    move v0, v5
-
-    :cond_23
-    const/4 v5, -0x1
-
-    aput v5, v15, v16
-
-    aput v5, v15, v17
-
-    aput v5, v15, v18
-
-    const/4 v6, 0x0
-
-    aput v5, v15, v6
-
-    aput v5, v28, v16
-
-    aput v5, v28, v17
-
-    aput v5, v28, v18
-
-    aput v5, v28, v6
-
-    iput v6, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    move v6, v4
-
-    move v4, v5
-
-    move/from16 v9, v21
-
-    const/4 v10, 0x0
-
-    :goto_1c
-    if-ge v10, v11, :cond_32
-
-    invoke-virtual {v7, v10}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
-
-    move-result-object v14
-
-    if-eqz v14, :cond_24
-
-    invoke-virtual {v14}, Landroid/view/View;->getVisibility()I
-
-    move-result v5
-
-    const/16 v3, 0x8
-
-    if-ne v5, v3, :cond_25
-
-    :cond_24
-    move v3, v2
-
-    move/from16 v25, v11
-
-    move/from16 v2, p2
-
-    goto/16 :goto_26
-
-    :cond_25
-    invoke-virtual {v14}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v5
-
-    check-cast v5, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
-
-    iget v3, v5, Landroid/widget/LinearLayout$LayoutParams;->weight:F
-
-    cmpl-float v23, v3, v20
-
-    if-lez v23, :cond_2a
-
-    int-to-float v8, v2
-
-    mul-float/2addr v8, v3
-
-    div-float/2addr v8, v0
-
-    float-to-int v8, v8
-
-    sub-float/2addr v0, v3
-
-    sub-int/2addr v2, v8
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v3
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
-
-    move-result v23
-
-    add-int v23, v23, v3
-
-    iget v3, v5, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
-
-    add-int v23, v23, v3
-
-    iget v3, v5, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
-
-    add-int v3, v23, v3
-
-    move/from16 v23, v0
-
-    iget v0, v5, Landroid/widget/LinearLayout$LayoutParams;->height:I
-
-    move/from16 v24, v2
-
-    move/from16 v25, v11
-
-    const/4 v11, -0x1
-
-    move/from16 v2, p2
-
-    invoke-static {v2, v3, v0}, Landroid/view/ViewGroup;->getChildMeasureSpec(III)I
-
-    move-result v0
-
-    iget v3, v5, Landroid/widget/LinearLayout$LayoutParams;->width:I
-
-    if-nez v3, :cond_28
-
-    const/high16 v3, 0x40000000    # 2.0f
-
-    if-eq v12, v3, :cond_26
-
-    goto :goto_1e
-
-    :cond_26
-    if-lez v8, :cond_27
-
-    goto :goto_1d
-
-    :cond_27
-    const/4 v8, 0x0
-
-    :goto_1d
-    invoke-static {v8, v3}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v8
-
-    invoke-virtual {v14, v8, v0}, Landroid/view/View;->measure(II)V
-
-    goto :goto_1f
-
-    :cond_28
-    const/high16 v3, 0x40000000    # 2.0f
-
-    :goto_1e
-    invoke-virtual {v14}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v30
-
-    add-int v8, v30, v8
-
-    if-gez v8, :cond_29
-
-    const/4 v8, 0x0
-
-    :cond_29
-    invoke-static {v8, v3}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v8
-
-    invoke-virtual {v14, v8, v0}, Landroid/view/View;->measure(II)V
-
-    :goto_1f
-    invoke-virtual {v14}, Landroid/view/View;->getMeasuredState()I
-
-    move-result v0
-
-    const/high16 v3, -0x1000000
-
-    and-int/2addr v0, v3
-
-    invoke-static {v9, v0}, Landroid/view/View;->combineMeasuredStates(II)I
-
-    move-result v9
-
-    move/from16 v0, v23
-
-    move/from16 v3, v24
-
-    goto :goto_20
-
-    :cond_2a
-    move v3, v2
-
-    move/from16 v25, v11
-
-    const/4 v11, -0x1
-
-    move/from16 v2, p2
-
-    :goto_20
-    if-eqz v19, :cond_2b
-
-    iget v8, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    invoke-virtual {v14}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v23
-
-    iget v11, v5, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
-
-    add-int v23, v23, v11
-
-    iget v11, v5, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
-
-    add-int v23, v23, v11
-
-    invoke-virtual {v7, v14}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
-
-    move-result v11
-
-    add-int v11, v11, v23
-
-    add-int/2addr v11, v8
-
-    iput v11, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    move/from16 v23, v0
-
-    :goto_21
-    const/high16 v0, 0x40000000    # 2.0f
-
-    goto :goto_22
-
-    :cond_2b
-    iget v8, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    invoke-virtual {v14}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v11
-
-    add-int/2addr v11, v8
-
-    move/from16 v23, v0
-
-    iget v0, v5, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
-
-    add-int/2addr v11, v0
-
-    iget v0, v5, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
-
-    add-int/2addr v11, v0
-
-    invoke-virtual {v7, v14}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
-
-    move-result v0
-
-    add-int/2addr v0, v11
-
-    invoke-static {v8, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    iput v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    goto :goto_21
-
-    :goto_22
-    if-eq v13, v0, :cond_2c
-
-    iget v0, v5, Landroid/widget/LinearLayout$LayoutParams;->height:I
-
-    const/4 v8, -0x1
-
-    if-ne v0, v8, :cond_2c
-
-    move/from16 v0, v18
-
-    goto :goto_23
-
-    :cond_2c
-    const/4 v0, 0x0
-
-    :goto_23
-    iget v8, v5, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
-
-    iget v11, v5, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr v8, v11
-
-    invoke-virtual {v14}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v11
-
-    add-int/2addr v11, v8
-
-    invoke-static {v4, v11}, Ljava/lang/Math;->max(II)I
-
-    move-result v4
-
-    if-eqz v0, :cond_2d
-
-    goto :goto_24
-
-    :cond_2d
-    move v8, v11
-
-    :goto_24
-    invoke-static {v6, v8}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    if-eqz v26, :cond_2e
-
-    iget v6, v5, Landroid/widget/LinearLayout$LayoutParams;->height:I
-
-    const/4 v8, -0x1
-
-    if-ne v6, v8, :cond_2f
-
-    move/from16 v6, v18
-
-    goto :goto_25
-
-    :cond_2e
-    const/4 v8, -0x1
-
-    :cond_2f
-    const/4 v6, 0x0
-
-    :goto_25
-    if-eqz v37, :cond_31
-
-    invoke-virtual {v14}, Landroid/view/View;->getBaseline()I
+    :cond_12
+    invoke-static {v14, v9}, Ljava/lang/Math;->max(II)I
 
     move-result v14
 
-    if-eq v14, v8, :cond_31
+    goto :goto_c
 
-    iget v5, v5, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
+    :cond_13
+    if-eqz v36, :cond_14
 
-    if-gez v5, :cond_30
+    move/from16 v9, v35
 
-    iget v5, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mGravity:I
+    :cond_14
+    invoke-static {v11, v9}, Ljava/lang/Math;->max(II)I
 
-    :cond_30
-    and-int/lit8 v5, v5, 0x70
+    move-result v11
 
-    const/4 v8, 0x4
-
-    shr-int/2addr v5, v8
-
-    and-int/lit8 v5, v5, -0x2
-
-    shr-int/lit8 v5, v5, 0x1
-
-    aget v8, v15, v5
-
-    invoke-static {v8, v14}, Ljava/lang/Math;->max(II)I
-
-    move-result v8
-
-    aput v8, v15, v5
-
-    aget v8, v28, v5
-
-    sub-int/2addr v11, v14
-
-    invoke-static {v8, v11}, Ljava/lang/Math;->max(II)I
-
-    move-result v8
-
-    aput v8, v28, v5
-
-    :cond_31
-    move/from16 v26, v6
-
-    move v6, v0
-
-    move/from16 v0, v23
-
-    :goto_26
-    add-int/lit8 v10, v10, 0x1
-
-    move/from16 v8, p1
-
-    move v2, v3
-
-    move/from16 v11, v25
-
-    const/4 v5, -0x1
-
-    goto/16 :goto_1c
-
-    :cond_32
-    move/from16 v2, p2
-
-    move/from16 v25, v11
-
-    iget v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
-
-    move-result v3
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
-
-    move-result v5
-
-    add-int/2addr v5, v3
-
-    add-int/2addr v5, v0
-
-    iput v5, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    aget v0, v15, v18
-
-    const/4 v3, -0x1
-
-    if-ne v0, v3, :cond_34
-
-    const/4 v5, 0x0
-
-    aget v8, v15, v5
-
-    if-ne v8, v3, :cond_34
-
-    aget v5, v15, v17
-
-    if-ne v5, v3, :cond_34
-
-    aget v5, v15, v16
-
-    if-eq v5, v3, :cond_33
-
-    goto :goto_27
-
-    :cond_33
-    move v0, v4
-
-    goto :goto_28
-
-    :cond_34
-    :goto_27
-    aget v3, v15, v16
-
-    const/4 v5, 0x0
-
-    aget v8, v15, v5
-
-    aget v10, v15, v17
-
-    invoke-static {v0, v10}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    invoke-static {v8, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    invoke-static {v3, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    aget v3, v28, v16
-
-    aget v5, v28, v5
-
-    aget v8, v28, v18
-
-    aget v10, v28, v17
-
-    invoke-static {v8, v10}, Ljava/lang/Math;->max(II)I
-
-    move-result v8
-
-    invoke-static {v5, v8}, Ljava/lang/Math;->max(II)I
-
-    move-result v5
-
-    invoke-static {v3, v5}, Ljava/lang/Math;->max(II)I
-
-    move-result v3
-
-    add-int/2addr v3, v0
-
-    invoke-static {v4, v3}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    :goto_28
-    move/from16 v23, v0
-
-    move v0, v6
-
-    :goto_29
-    if-nez v26, :cond_35
-
-    const/high16 v3, 0x40000000    # 2.0f
-
-    if-eq v13, v3, :cond_35
-
-    goto :goto_2a
-
-    :cond_35
-    move/from16 v0, v23
-
-    :goto_2a
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v3
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    :goto_c
+    invoke-virtual {v0, v4, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
 
     move-result v4
 
-    add-int/2addr v4, v3
+    add-int/2addr v2, v4
 
-    add-int/2addr v4, v0
+    move/from16 v5, v32
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getSuggestedMinimumHeight()I
+    :goto_d
+    add-int/lit8 v2, v2, 0x1
 
-    move-result v0
+    move/from16 v4, v27
 
-    invoke-static {v4, v0}, Ljava/lang/Math;->max(II)I
+    move-object/from16 v13, v28
 
-    move-result v0
+    move/from16 v1, v30
 
-    const/high16 v3, -0x1000000
+    move-object/from16 v12, v33
 
-    and-int/2addr v3, v9
+    move/from16 v9, v34
 
-    or-int/2addr v1, v3
+    const/high16 v3, 0x40000000    # 2.0f
 
-    shl-int/lit8 v3, v9, 0x10
+    const/4 v7, 0x0
 
-    invoke-static {v0, v2, v3}, Landroid/view/View;->resolveSizeAndState(III)I
+    goto/16 :goto_1
 
-    move-result v0
+    :cond_15
+    move/from16 v3, p1
 
-    invoke-virtual {v7, v1, v0}, Landroid/view/View;->setMeasuredDimension(II)V
+    move/from16 v30, v1
 
-    if-eqz v27, :cond_36
+    move v2, v6
 
-    move/from16 v0, p1
+    move/from16 v34, v9
 
-    move/from16 v1, v25
+    move-object/from16 v33, v12
 
-    invoke-direct {v7, v1, v0}, Landroidx/appcompat/widget/LinearLayoutCompat;->forceUniformHeight(II)V
+    move-object/from16 v28, v13
+
+    move/from16 v6, v24
+
+    move/from16 v12, v27
+
+    const/high16 v13, -0x80000000
+
+    const/16 v29, -0x2
+
+    move/from16 v1, p2
+
+    move/from16 v27, v4
+
+    iget v4, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    if-lez v4, :cond_16
+
+    invoke-virtual {v0, v8}, Landroidx/appcompat/widget/LinearLayoutCompat;->hasDividerBeforeChildAt(I)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_16
+
+    iget v4, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    iget v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerWidth:I
+
+    add-int/2addr v4, v7
+
+    iput v4, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    :cond_16
+    aget v4, v33, v17
+
+    const/4 v7, -0x1
+
+    if-ne v4, v7, :cond_18
+
+    const/16 v31, 0x0
+
+    aget v9, v33, v31
+
+    if-ne v9, v7, :cond_18
+
+    aget v9, v33, v16
+
+    if-ne v9, v7, :cond_18
+
+    aget v9, v33, v21
+
+    if-eq v9, v7, :cond_17
+
+    goto :goto_e
+
+    :cond_17
+    move v2, v12
+
+    goto :goto_f
+
+    :cond_18
+    :goto_e
+    aget v7, v33, v21
+
+    const/16 v31, 0x0
+
+    aget v9, v33, v31
+
+    aget v2, v33, v16
+
+    invoke-static {v4, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    invoke-static {v9, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    invoke-static {v7, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    aget v4, v28, v21
+
+    aget v7, v28, v31
+
+    aget v9, v28, v17
+
+    aget v13, v28, v16
+
+    invoke-static {v9, v13}, Ljava/lang/Math;->max(II)I
+
+    move-result v9
+
+    invoke-static {v7, v9}, Ljava/lang/Math;->max(II)I
+
+    move-result v7
+
+    invoke-static {v4, v7}, Ljava/lang/Math;->max(II)I
+
+    move-result v4
+
+    add-int/2addr v4, v2
+
+    invoke-static {v12, v4}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    :goto_f
+    if-eqz v27, :cond_1e
+
+    move/from16 v4, v34
+
+    const/high16 v13, -0x80000000
+
+    if-eq v4, v13, :cond_19
+
+    if-nez v4, :cond_1a
+
+    :cond_19
+    const/4 v7, 0x0
+
+    goto :goto_11
+
+    :cond_1a
+    move/from16 v32, v2
+
+    :goto_10
+    move/from16 v34, v5
+
+    goto/16 :goto_16
+
+    :goto_11
+    iput v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    const/4 v7, 0x0
+
+    :goto_12
+    if-ge v7, v8, :cond_1a
+
+    invoke-virtual {v0, v7}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
+
+    move-result-object v9
+
+    if-nez v9, :cond_1b
+
+    iget v9, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    invoke-virtual {v0, v7}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureNullChild(I)I
+
+    move-result v12
+
+    add-int/2addr v12, v9
+
+    iput v12, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    goto :goto_13
+
+    :cond_1b
+    invoke-virtual {v9}, Landroid/view/View;->getVisibility()I
+
+    move-result v12
+
+    const/16 v13, 0x8
+
+    if-ne v12, v13, :cond_1c
+
+    invoke-virtual {v0, v9, v7}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
+
+    move-result v9
+
+    add-int/2addr v7, v9
+
+    :goto_13
+    move/from16 v32, v2
+
+    :goto_14
+    move/from16 v34, v5
+
+    goto :goto_15
+
+    :cond_1c
+    invoke-virtual {v9}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v12
+
+    check-cast v12, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
+
+    if-eqz v18, :cond_1d
+
+    iget v13, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    move/from16 v32, v2
+
+    iget v2, v12, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+
+    add-int/2addr v2, v15
+
+    iget v12, v12, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+
+    add-int/2addr v2, v12
+
+    invoke-virtual {v0, v9}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
+
+    move-result v9
+
+    add-int/2addr v9, v2
+
+    add-int/2addr v9, v13
+
+    iput v9, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    goto :goto_14
+
+    :cond_1d
+    move/from16 v32, v2
+
+    iget v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    add-int v13, v2, v15
+
+    move/from16 v34, v5
+
+    iget v5, v12, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+
+    add-int/2addr v13, v5
+
+    iget v5, v12, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+
+    add-int/2addr v13, v5
+
+    invoke-virtual {v0, v9}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
+
+    move-result v5
+
+    add-int/2addr v5, v13
+
+    invoke-static {v2, v5}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    iput v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    :goto_15
+    add-int/lit8 v7, v7, 0x1
+
+    move/from16 v2, v32
+
+    move/from16 v5, v34
+
+    goto :goto_12
+
+    :cond_1e
+    move/from16 v32, v2
+
+    move/from16 v4, v34
+
+    goto :goto_10
+
+    :goto_16
+    iget v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
+
+    move-result v5
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
+
+    move-result v7
+
+    add-int/2addr v7, v5
+
+    add-int/2addr v7, v2
+
+    iput v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    invoke-virtual {v0}, Landroid/view/View;->getSuggestedMinimumWidth()I
+
+    move-result v2
+
+    invoke-static {v7, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    const/4 v7, 0x0
+
+    invoke-static {v2, v3, v7}, Landroid/view/View;->resolveSizeAndState(III)I
+
+    move-result v2
+
+    const v5, 0xffffff
+
+    and-int/2addr v5, v2
+
+    iget v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    sub-int/2addr v5, v7
+
+    if-nez v22, :cond_23
+
+    if-eqz v5, :cond_1f
+
+    cmpl-float v9, v34, v19
+
+    if-lez v9, :cond_1f
+
+    goto :goto_19
+
+    :cond_1f
+    invoke-static {v11, v14}, Ljava/lang/Math;->max(II)I
+
+    move-result v5
+
+    if-eqz v27, :cond_22
+
+    const/high16 v9, 0x40000000    # 2.0f
+
+    if-eq v4, v9, :cond_22
+
+    const/4 v4, 0x0
+
+    :goto_17
+    if-ge v4, v8, :cond_22
+
+    invoke-virtual {v0, v4}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
+
+    move-result-object v9
+
+    if-eqz v9, :cond_21
+
+    invoke-virtual {v9}, Landroid/view/View;->getVisibility()I
+
+    move-result v11
+
+    const/16 v13, 0x8
+
+    if-ne v11, v13, :cond_20
+
+    goto :goto_18
+
+    :cond_20
+    invoke-virtual {v9}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v11
+
+    check-cast v11, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
+
+    iget v11, v11, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+
+    cmpl-float v11, v11, v19
+
+    if-lez v11, :cond_21
+
+    const/high16 v11, 0x40000000    # 2.0f
+
+    invoke-static {v15, v11}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v12
+
+    invoke-virtual {v9}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v13
+
+    invoke-static {v13, v11}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v13
+
+    invoke-virtual {v9, v12, v13}, Landroid/view/View;->measure(II)V
+
+    :cond_21
+    :goto_18
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_17
+
+    :cond_22
+    move/from16 v27, v2
+
+    move/from16 v24, v6
+
+    move/from16 v2, v32
+
+    const/high16 v22, -0x1000000
+
+    goto/16 :goto_27
+
+    :cond_23
+    :goto_19
+    iget v9, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mWeightSum:F
+
+    cmpl-float v12, v9, v19
+
+    if-lez v12, :cond_24
+
+    move/from16 v34, v9
+
+    :cond_24
+    const/16 v23, -0x1
+
+    aput v23, v33, v21
+
+    aput v23, v33, v16
+
+    aput v23, v33, v17
+
+    const/4 v9, 0x0
+
+    aput v23, v33, v9
+
+    aput v23, v28, v21
+
+    aput v23, v28, v16
+
+    aput v23, v28, v17
+
+    aput v23, v28, v9
+
+    iput v9, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    move v9, v6
+
+    const/4 v6, -0x1
+
+    const/4 v12, 0x0
+
+    :goto_1a
+    if-ge v12, v8, :cond_33
+
+    invoke-virtual {v0, v12}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
+
+    move-result-object v13
+
+    if-eqz v13, :cond_25
+
+    invoke-virtual {v13}, Landroid/view/View;->getVisibility()I
+
+    move-result v14
+
+    const/16 v15, 0x8
+
+    if-ne v14, v15, :cond_26
+
+    :cond_25
+    move/from16 v27, v2
+
+    const/high16 v22, -0x1000000
+
+    goto/16 :goto_24
+
+    :cond_26
+    invoke-virtual {v13}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v14
+
+    check-cast v14, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
+
+    const/high16 v22, -0x1000000
+
+    iget v7, v14, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+
+    cmpl-float v24, v7, v19
+
+    if-lez v24, :cond_2b
+
+    int-to-float v15, v5
+
+    mul-float/2addr v15, v7
+
+    div-float v15, v15, v34
+
+    float-to-int v15, v15
+
+    sub-float v34, v34, v7
+
+    sub-int/2addr v5, v15
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
+
+    move-result v7
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
+
+    move-result v27
+
+    add-int v27, v27, v7
+
+    iget v7, v14, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+
+    add-int v27, v27, v7
+
+    iget v7, v14, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+
+    add-int v7, v27, v7
+
+    move/from16 v27, v2
+
+    iget v2, v14, Landroid/widget/LinearLayout$LayoutParams;->height:I
+
+    invoke-static {v1, v7, v2}, Landroid/view/ViewGroup;->getChildMeasureSpec(III)I
+
+    move-result v2
+
+    iget v7, v14, Landroid/widget/LinearLayout$LayoutParams;->width:I
+
+    if-nez v7, :cond_29
+
+    const/high16 v7, 0x40000000    # 2.0f
+
+    if-eq v4, v7, :cond_27
+
+    goto :goto_1c
+
+    :cond_27
+    if-lez v15, :cond_28
+
+    goto :goto_1b
+
+    :cond_28
+    const/4 v15, 0x0
+
+    :goto_1b
+    invoke-static {v15, v7}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v15
+
+    invoke-virtual {v13, v15, v2}, Landroid/view/View;->measure(II)V
+
+    goto :goto_1d
+
+    :cond_29
+    const/high16 v7, 0x40000000    # 2.0f
+
+    :goto_1c
+    invoke-virtual {v13}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v32
+
+    add-int v15, v32, v15
+
+    if-gez v15, :cond_2a
+
+    const/4 v15, 0x0
+
+    :cond_2a
+    invoke-static {v15, v7}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v15
+
+    invoke-virtual {v13, v15, v2}, Landroid/view/View;->measure(II)V
+
+    :goto_1d
+    invoke-virtual {v13}, Landroid/view/View;->getMeasuredState()I
+
+    move-result v2
+
+    and-int v2, v2, v22
+
+    invoke-static {v9, v2}, Landroid/view/View;->combineMeasuredStates(II)I
+
+    move-result v9
+
+    goto :goto_1e
+
+    :cond_2b
+    move/from16 v27, v2
+
+    :goto_1e
+    if-eqz v18, :cond_2c
+
+    iget v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    invoke-virtual {v13}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v7
+
+    iget v15, v14, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+
+    add-int/2addr v7, v15
+
+    iget v15, v14, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+
+    add-int/2addr v7, v15
+
+    invoke-virtual {v0, v13}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
+
+    move-result v15
+
+    add-int/2addr v15, v7
+
+    add-int/2addr v15, v2
+
+    iput v15, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    :goto_1f
+    const/high16 v7, 0x40000000    # 2.0f
+
+    goto :goto_20
+
+    :cond_2c
+    iget v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    invoke-virtual {v13}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v7
+
+    add-int/2addr v7, v2
+
+    iget v15, v14, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+
+    add-int/2addr v7, v15
+
+    iget v15, v14, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+
+    add-int/2addr v7, v15
+
+    invoke-virtual {v0, v13}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
+
+    move-result v15
+
+    add-int/2addr v15, v7
+
+    invoke-static {v2, v15}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    iput v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    goto :goto_1f
+
+    :goto_20
+    if-eq v10, v7, :cond_2d
+
+    iget v2, v14, Landroid/widget/LinearLayout$LayoutParams;->height:I
+
+    const/4 v7, -0x1
+
+    if-ne v2, v7, :cond_2d
+
+    move/from16 v2, v17
+
+    goto :goto_21
+
+    :cond_2d
+    const/4 v2, 0x0
+
+    :goto_21
+    iget v7, v14, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+
+    iget v15, v14, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+
+    add-int/2addr v7, v15
+
+    invoke-virtual {v13}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v15
+
+    add-int/2addr v15, v7
+
+    invoke-static {v6, v15}, Ljava/lang/Math;->max(II)I
+
+    move-result v6
+
+    if-eqz v2, :cond_2e
+
+    goto :goto_22
+
+    :cond_2e
+    move v7, v15
+
+    :goto_22
+    invoke-static {v11, v7}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    if-eqz v25, :cond_2f
+
+    iget v7, v14, Landroid/widget/LinearLayout$LayoutParams;->height:I
+
+    const/4 v11, -0x1
+
+    if-ne v7, v11, :cond_30
+
+    move/from16 v7, v17
+
+    goto :goto_23
+
+    :cond_2f
+    const/4 v11, -0x1
+
+    :cond_30
+    const/4 v7, 0x0
+
+    :goto_23
+    if-eqz v30, :cond_32
+
+    invoke-virtual {v13}, Landroid/view/View;->getBaseline()I
+
+    move-result v13
+
+    if-eq v13, v11, :cond_32
+
+    iget v11, v14, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
+
+    if-gez v11, :cond_31
+
+    iget v11, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mGravity:I
+
+    :cond_31
+    and-int/lit8 v11, v11, 0x70
+
+    shr-int/lit8 v11, v11, 0x4
+
+    and-int/lit8 v11, v11, -0x2
+
+    shr-int/lit8 v11, v11, 0x1
+
+    aget v14, v33, v11
+
+    invoke-static {v14, v13}, Ljava/lang/Math;->max(II)I
+
+    move-result v14
+
+    aput v14, v33, v11
+
+    aget v14, v28, v11
+
+    sub-int/2addr v15, v13
+
+    invoke-static {v14, v15}, Ljava/lang/Math;->max(II)I
+
+    move-result v13
+
+    aput v13, v28, v11
+
+    :cond_32
+    move v11, v2
+
+    move/from16 v25, v7
+
+    :goto_24
+    add-int/lit8 v12, v12, 0x1
+
+    move/from16 v2, v27
+
+    goto/16 :goto_1a
+
+    :cond_33
+    move/from16 v27, v2
+
+    const/high16 v22, -0x1000000
+
+    iget v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
+
+    move-result v4
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
+
+    move-result v5
+
+    add-int/2addr v5, v4
+
+    add-int/2addr v5, v2
+
+    iput v5, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    aget v2, v33, v17
+
+    const/4 v13, -0x1
+
+    if-ne v2, v13, :cond_35
+
+    const/16 v31, 0x0
+
+    aget v4, v33, v31
+
+    if-ne v4, v13, :cond_35
+
+    aget v4, v33, v16
+
+    if-ne v4, v13, :cond_35
+
+    aget v4, v33, v21
+
+    if-eq v4, v13, :cond_34
+
+    goto :goto_25
+
+    :cond_34
+    move v2, v6
+
+    goto :goto_26
+
+    :cond_35
+    :goto_25
+    aget v4, v33, v21
+
+    const/16 v31, 0x0
+
+    aget v5, v33, v31
+
+    aget v7, v33, v16
+
+    invoke-static {v2, v7}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    invoke-static {v5, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    invoke-static {v4, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    aget v4, v28, v21
+
+    aget v5, v28, v31
+
+    aget v7, v28, v17
+
+    aget v12, v28, v16
+
+    invoke-static {v7, v12}, Ljava/lang/Math;->max(II)I
+
+    move-result v7
+
+    invoke-static {v5, v7}, Ljava/lang/Math;->max(II)I
+
+    move-result v5
+
+    invoke-static {v4, v5}, Ljava/lang/Math;->max(II)I
+
+    move-result v4
+
+    add-int/2addr v4, v2
+
+    invoke-static {v6, v4}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    :goto_26
+    move/from16 v24, v9
+
+    move v5, v11
+
+    :goto_27
+    if-nez v25, :cond_36
+
+    const/high16 v7, 0x40000000    # 2.0f
+
+    if-eq v10, v7, :cond_36
+
+    move v2, v5
 
     :cond_36
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
+
+    move-result v4
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
+
+    move-result v5
+
+    add-int/2addr v5, v4
+
+    add-int/2addr v5, v2
+
+    invoke-virtual {v0}, Landroid/view/View;->getSuggestedMinimumHeight()I
+
+    move-result v2
+
+    invoke-static {v5, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    and-int v4, v24, v22
+
+    or-int v4, v27, v4
+
+    shl-int/lit8 v5, v24, 0x10
+
+    invoke-static {v2, v1, v5}, Landroid/view/View;->resolveSizeAndState(III)I
+
+    move-result v1
+
+    invoke-virtual {v0, v4, v1}, Landroid/view/View;->setMeasuredDimension(II)V
+
+    if-eqz v26, :cond_37
+
+    invoke-direct {v0, v8, v3}, Landroidx/appcompat/widget/LinearLayoutCompat;->forceUniformHeight(II)V
+
+    :cond_37
     return-void
 .end method
 
@@ -3498,41 +3462,31 @@
 .end method
 
 .method public measureVertical(II)V
-    .locals 33
+    .locals 27
 
-    move-object/from16 v7, p0
+    move-object/from16 v0, p0
 
-    move/from16 v8, p1
+    const/4 v7, 0x0
 
-    move/from16 v9, p2
+    iput v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    const/4 v10, 0x0
+    invoke-virtual {v0}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildCount()I
 
-    iput v10, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildCount()I
-
-    move-result v11
+    move-result v8
 
     invoke-static/range {p1 .. p1}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
-    move-result v12
+    move-result v9
 
     invoke-static/range {p2 .. p2}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
-    move-result v13
+    move-result v10
 
-    iget v14, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mBaselineAlignedChildIndex:I
+    iget v11, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mBaselineAlignedChildIndex:I
 
-    iget-boolean v15, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mUseLargestChild:Z
+    iget-boolean v12, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mUseLargestChild:Z
 
-    const/16 v16, 0x1
-
-    const/16 v17, 0x0
-
-    move v1, v10
-
-    move v2, v1
+    move v2, v7
 
     move v3, v2
 
@@ -3542,303 +3496,305 @@
 
     move v6, v5
 
-    move/from16 v18, v6
+    move v15, v6
 
-    move/from16 v20, v18
-
-    move/from16 v19, v16
-
-    move/from16 v0, v17
-
-    :goto_0
-    const/16 v10, 0x8
-
-    move/from16 v22, v4
-
-    if-ge v6, v11, :cond_10
-
-    invoke-virtual {v7, v6}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
-
-    move-result-object v4
-
-    if-nez v4, :cond_0
-
-    iget v4, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    invoke-virtual {v7, v6}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureNullChild(I)I
-
-    move-result v10
-
-    add-int/2addr v10, v4
-
-    iput v10, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    move/from16 v24, v13
-
-    move/from16 v4, v22
-
-    move/from16 v22, v11
-
-    goto/16 :goto_b
-
-    :cond_0
-    move/from16 v24, v1
-
-    invoke-virtual {v4}, Landroid/view/View;->getVisibility()I
-
-    move-result v1
-
-    if-ne v1, v10, :cond_1
-
-    invoke-virtual {v7, v4, v6}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
-
-    move-result v1
-
-    add-int/2addr v6, v1
-
-    move/from16 v4, v22
-
-    move/from16 v1, v24
-
-    move/from16 v22, v11
-
-    move/from16 v24, v13
-
-    goto/16 :goto_b
-
-    :cond_1
-    invoke-virtual {v7, v6}, Landroidx/appcompat/widget/LinearLayoutCompat;->hasDividerBeforeChildAt(I)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_2
-
-    iget v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    iget v10, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerHeight:I
-
-    add-int/2addr v1, v10
-
-    iput v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    :cond_2
-    invoke-virtual {v4}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v1
-
-    move-object v10, v1
-
-    check-cast v10, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
-
-    iget v1, v10, Landroid/widget/LinearLayout$LayoutParams;->weight:F
-
-    add-float v25, v0, v1
-
-    const/high16 v0, 0x40000000    # 2.0f
-
-    if-ne v13, v0, :cond_3
-
-    iget v0, v10, Landroid/widget/LinearLayout$LayoutParams;->height:I
-
-    if-nez v0, :cond_3
-
-    cmpl-float v0, v1, v17
-
-    if-lez v0, :cond_3
-
-    iget v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    iget v1, v10, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
-
-    add-int/2addr v1, v0
-
-    move/from16 v26, v2
-
-    iget v2, v10, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr v1, v2
-
-    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    iput v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    move v0, v3
-
-    move-object v3, v4
-
-    move/from16 v31, v5
+    move/from16 v16, v15
 
     move/from16 v18, v16
 
-    move/from16 v8, v24
+    const/4 v1, 0x0
 
-    move/from16 v29, v26
+    const/16 v17, 0x1
 
-    move/from16 v24, v13
+    const/16 v19, 0x1
 
-    move/from16 v13, v22
+    :goto_0
+    const/16 v20, 0x0
 
-    move/from16 v22, v11
+    const/16 v7, 0x8
 
-    move v11, v6
+    const/high16 v14, 0x40000000    # 2.0f
 
-    goto/16 :goto_3
+    if-ge v2, v8, :cond_11
 
-    :cond_3
-    move/from16 v26, v2
+    move/from16 v21, v1
 
-    iget v0, v10, Landroid/widget/LinearLayout$LayoutParams;->height:I
+    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
 
-    if-nez v0, :cond_4
+    move-result-object v1
 
-    cmpl-float v0, v1, v17
+    if-nez v1, :cond_0
 
-    if-lez v0, :cond_4
+    iget v1, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    const/4 v0, -0x2
+    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureNullChild(I)I
 
-    iput v0, v10, Landroid/widget/LinearLayout$LayoutParams;->height:I
+    move-result v7
 
-    const/4 v2, 0x0
+    add-int/2addr v7, v1
 
-    goto :goto_1
-
-    :cond_4
-    const/high16 v2, -0x80000000
+    iput v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
     :goto_1
-    cmpl-float v0, v25, v17
+    move v14, v3
 
-    if-nez v0, :cond_5
+    move/from16 v26, v8
 
-    iget v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    move/from16 v25, v10
 
-    move/from16 v27, v0
+    move/from16 v24, v12
 
-    goto :goto_2
-
-    :cond_5
-    const/16 v27, 0x0
-
-    :goto_2
-    const/16 v28, 0x0
-
-    const/high16 v23, 0x40000000    # 2.0f
-
-    move-object/from16 v0, p0
-
-    move/from16 v8, v24
-
-    move-object v1, v4
-
-    move/from16 v30, v2
-
-    move/from16 v29, v26
-
-    move v2, v6
-
-    move v9, v3
+    move/from16 v1, v21
 
     move/from16 v3, p1
 
-    move/from16 v24, v13
-
-    move/from16 v13, v22
-
-    move/from16 v22, v11
-
-    move/from16 v11, v23
-
-    move-object/from16 v23, v4
-
-    move/from16 v4, v28
-
-    move/from16 v31, v5
+    move v10, v5
 
     move/from16 v5, p2
 
-    move v11, v6
+    goto/16 :goto_c
 
-    move/from16 v6, v27
+    :cond_0
+    invoke-virtual {v1}, Landroid/view/View;->getVisibility()I
 
-    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureChildBeforeLayout(Landroid/view/View;IIIII)V
+    move-result v13
 
-    move/from16 v1, v30
+    if-ne v13, v7, :cond_1
 
-    const/high16 v0, -0x80000000
-
-    if-eq v1, v0, :cond_6
-
-    iput v1, v10, Landroid/widget/LinearLayout$LayoutParams;->height:I
-
-    :cond_6
-    invoke-virtual/range {v23 .. v23}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v0
-
-    iget v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    add-int v2, v1, v0
-
-    iget v3, v10, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
-
-    add-int/2addr v2, v3
-
-    iget v3, v10, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
-
-    add-int/2addr v2, v3
-
-    move-object/from16 v3, v23
-
-    invoke-virtual {v7, v3}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
-
-    move-result v4
-
-    add-int/2addr v4, v2
-
-    invoke-static {v1, v4}, Ljava/lang/Math;->max(II)I
+    invoke-virtual {v0, v1, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
 
     move-result v1
 
-    iput v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    add-int/2addr v2, v1
 
-    if-eqz v15, :cond_7
+    goto :goto_1
 
-    invoke-static {v0, v9}, Ljava/lang/Math;->max(II)I
+    :cond_1
+    invoke-virtual {v0, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->hasDividerBeforeChildAt(I)Z
 
-    move-result v0
+    move-result v7
+
+    if-eqz v7, :cond_2
+
+    iget v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    iget v13, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerHeight:I
+
+    add-int/2addr v7, v13
+
+    iput v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    :cond_2
+    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v7
+
+    check-cast v7, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
+
+    iget v13, v7, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+
+    add-float v21, v21, v13
+
+    if-ne v10, v14, :cond_3
+
+    iget v14, v7, Landroid/widget/LinearLayout$LayoutParams;->height:I
+
+    if-nez v14, :cond_3
+
+    cmpl-float v14, v13, v20
+
+    if-lez v14, :cond_3
+
+    iget v13, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    iget v14, v7, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+
+    add-int/2addr v14, v13
+
+    move-object/from16 v24, v1
+
+    iget v1, v7, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+
+    add-int/2addr v14, v1
+
+    invoke-static {v13, v14}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    iput v1, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    move v14, v3
+
+    move v1, v4
+
+    move/from16 v26, v8
+
+    move/from16 v25, v10
+
+    move/from16 v16, v19
+
+    move-object/from16 v4, v24
+
+    move/from16 v3, p1
+
+    move v10, v5
+
+    move v8, v6
+
+    move/from16 v24, v12
+
+    move/from16 v5, p2
+
+    goto/16 :goto_5
+
+    :cond_3
+    move-object/from16 v24, v1
+
+    iget v1, v7, Landroid/widget/LinearLayout$LayoutParams;->height:I
+
+    if-nez v1, :cond_4
+
+    cmpl-float v1, v13, v20
+
+    if-lez v1, :cond_4
+
+    const/4 v1, -0x2
+
+    iput v1, v7, Landroid/widget/LinearLayout$LayoutParams;->height:I
+
+    const/4 v13, 0x0
+
+    goto :goto_2
+
+    :cond_4
+    const/high16 v13, -0x80000000
+
+    :goto_2
+    cmpl-float v1, v21, v20
+
+    if-nez v1, :cond_5
+
+    iget v1, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    move v14, v6
+
+    move v6, v1
+
+    move v1, v14
+
+    :goto_3
+    move v14, v4
+
+    goto :goto_4
+
+    :cond_5
+    move v1, v6
+
+    const/4 v6, 0x0
 
     goto :goto_3
 
+    :goto_4
+    const/4 v4, 0x0
+
+    move/from16 v26, v8
+
+    move/from16 v25, v10
+
+    move v8, v1
+
+    move v10, v5
+
+    move-object/from16 v1, v24
+
+    move/from16 v5, p2
+
+    move/from16 v24, v12
+
+    move v12, v14
+
+    move v14, v3
+
+    move/from16 v3, p1
+
+    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureChildBeforeLayout(Landroid/view/View;IIIII)V
+
+    move-object v4, v1
+
+    const/high16 v1, -0x80000000
+
+    if-eq v13, v1, :cond_6
+
+    iput v13, v7, Landroid/widget/LinearLayout$LayoutParams;->height:I
+
+    :cond_6
+    invoke-virtual {v4}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v1
+
+    iget v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    add-int v13, v6, v1
+
+    move/from16 v22, v13
+
+    iget v13, v7, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+
+    add-int v13, v22, v13
+
+    move/from16 v22, v13
+
+    iget v13, v7, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+
+    add-int v13, v22, v13
+
+    invoke-virtual {v0, v4}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
+
+    move-result v22
+
+    add-int v13, v22, v13
+
+    invoke-static {v6, v13}, Ljava/lang/Math;->max(II)I
+
+    move-result v6
+
+    iput v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    if-eqz v24, :cond_7
+
+    invoke-static {v1, v12}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    goto :goto_5
+
     :cond_7
-    move v0, v9
+    move v1, v12
 
-    :goto_3
-    if-ltz v14, :cond_8
+    :goto_5
+    if-ltz v11, :cond_8
 
-    add-int/lit8 v6, v11, 0x1
+    add-int/lit8 v6, v2, 0x1
 
-    if-ne v14, v6, :cond_8
+    if-ne v11, v6, :cond_8
 
-    iget v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iget v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    iput v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mBaselineChildTop:I
+    iput v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mBaselineChildTop:I
 
     :cond_8
-    if-ge v11, v14, :cond_9
+    if-ge v2, v11, :cond_9
 
-    iget v1, v10, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+    iget v6, v7, Landroid/widget/LinearLayout$LayoutParams;->weight:F
 
-    cmpl-float v1, v1, v17
+    cmpl-float v6, v6, v20
 
-    if-gtz v1, :cond_a
+    if-gtz v6, :cond_a
 
     :cond_9
-    const/high16 v1, 0x40000000    # 2.0f
+    const/high16 v6, 0x40000000    # 2.0f
 
-    goto :goto_4
+    goto :goto_6
 
     :cond_a
     new-instance v0, Ljava/lang/RuntimeException;
@@ -3849,430 +3805,423 @@
 
     throw v0
 
-    :goto_4
-    if-eq v12, v1, :cond_b
-
-    iget v1, v10, Landroid/widget/LinearLayout$LayoutParams;->width:I
-
-    const/4 v2, -0x1
-
-    if-ne v1, v2, :cond_b
-
-    move/from16 v1, v16
-
-    move/from16 v20, v1
-
-    goto :goto_5
-
-    :cond_b
-    const/4 v1, 0x0
-
-    :goto_5
-    iget v2, v10, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
-
-    iget v4, v10, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
-
-    add-int/2addr v2, v4
-
-    invoke-virtual {v3}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v4
-
-    add-int/2addr v4, v2
-
-    move/from16 v5, v29
-
-    invoke-static {v5, v4}, Ljava/lang/Math;->max(II)I
-
-    move-result v5
-
-    invoke-virtual {v3}, Landroid/view/View;->getMeasuredState()I
-
-    move-result v6
-
-    invoke-static {v8, v6}, Landroid/view/View;->combineMeasuredStates(II)I
-
-    move-result v6
-
-    if-eqz v19, :cond_c
-
-    iget v8, v10, Landroid/widget/LinearLayout$LayoutParams;->width:I
-
-    const/4 v9, -0x1
-
-    if-ne v8, v9, :cond_c
-
-    move/from16 v19, v16
-
-    goto :goto_6
-
-    :cond_c
-    const/16 v19, 0x0
-
     :goto_6
-    iget v8, v10, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+    if-eq v9, v6, :cond_b
 
-    cmpl-float v8, v8, v17
+    iget v6, v7, Landroid/widget/LinearLayout$LayoutParams;->width:I
 
-    if-lez v8, :cond_e
+    const/4 v12, -0x1
 
-    if-eqz v1, :cond_d
+    if-ne v6, v12, :cond_b
+
+    move/from16 v6, v19
+
+    move/from16 v18, v6
 
     goto :goto_7
 
-    :cond_d
-    move v2, v4
+    :cond_b
+    const/4 v6, 0x0
 
     :goto_7
-    invoke-static {v13, v2}, Ljava/lang/Math;->max(II)I
+    iget v12, v7, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
-    move-result v4
+    iget v13, v7, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    goto :goto_a
+    add-int/2addr v12, v13
 
-    :cond_e
-    if-eqz v1, :cond_f
+    invoke-virtual {v4}, Landroid/view/View;->getMeasuredWidth()I
 
-    :goto_8
-    move/from16 v1, v31
+    move-result v13
 
-    goto :goto_9
+    add-int/2addr v13, v12
 
-    :cond_f
-    move v2, v4
+    invoke-static {v10, v13}, Ljava/lang/Math;->max(II)I
+
+    move-result v10
+
+    move/from16 v22, v1
+
+    invoke-virtual {v4}, Landroid/view/View;->getMeasuredState()I
+
+    move-result v1
+
+    invoke-static {v8, v1}, Landroid/view/View;->combineMeasuredStates(II)I
+
+    move-result v1
+
+    if-eqz v17, :cond_c
+
+    iget v8, v7, Landroid/widget/LinearLayout$LayoutParams;->width:I
+
+    move/from16 v23, v1
+
+    const/4 v1, -0x1
+
+    if-ne v8, v1, :cond_d
+
+    move/from16 v17, v19
 
     goto :goto_8
 
+    :cond_c
+    move/from16 v23, v1
+
+    :cond_d
+    const/16 v17, 0x0
+
+    :goto_8
+    iget v1, v7, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+
+    cmpl-float v1, v1, v20
+
+    if-lez v1, :cond_f
+
+    if-eqz v6, :cond_e
+
+    goto :goto_9
+
+    :cond_e
+    move v12, v13
+
     :goto_9
-    invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
+    invoke-static {v14, v12}, Ljava/lang/Math;->max(II)I
 
     move-result v1
 
-    move/from16 v31, v1
+    move v14, v1
 
-    move v4, v13
+    goto :goto_b
+
+    :cond_f
+    if-eqz v6, :cond_10
+
+    goto :goto_a
+
+    :cond_10
+    move v12, v13
 
     :goto_a
-    invoke-virtual {v7, v3, v11}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
+    invoke-static {v15, v12}, Ljava/lang/Math;->max(II)I
+
+    move-result v15
+
+    :goto_b
+    invoke-virtual {v0, v4, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
 
     move-result v1
 
-    add-int/2addr v1, v11
+    add-int/2addr v2, v1
 
-    move v3, v0
+    move/from16 v1, v21
 
-    move v2, v5
+    move/from16 v4, v22
 
-    move/from16 v0, v25
+    move/from16 v6, v23
 
-    move/from16 v5, v31
+    :goto_c
+    add-int/lit8 v2, v2, 0x1
 
-    move/from16 v32, v6
+    move v5, v10
 
-    move v6, v1
+    move v3, v14
 
-    move/from16 v1, v32
+    move/from16 v12, v24
 
-    :goto_b
-    add-int/lit8 v6, v6, 0x1
+    move/from16 v10, v25
 
-    move/from16 v8, p1
+    move/from16 v8, v26
 
-    move/from16 v9, p2
-
-    move/from16 v11, v22
-
-    move/from16 v13, v24
+    const/4 v7, 0x0
 
     goto/16 :goto_0
 
-    :cond_10
-    move v8, v1
-
-    move v9, v3
-
-    move v1, v5
-
-    move/from16 v24, v13
-
-    move/from16 v13, v22
-
-    move v5, v2
-
-    move/from16 v22, v11
-
-    iget v2, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    if-lez v2, :cond_11
-
-    move/from16 v2, v22
-
-    invoke-virtual {v7, v2}, Landroidx/appcompat/widget/LinearLayoutCompat;->hasDividerBeforeChildAt(I)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_12
-
-    iget v3, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    iget v4, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerHeight:I
-
-    add-int/2addr v3, v4
-
-    iput v3, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    goto :goto_c
-
     :cond_11
-    move/from16 v2, v22
+    move/from16 v21, v1
+
+    move v14, v3
+
+    move/from16 v26, v8
+
+    move/from16 v25, v10
+
+    move/from16 v24, v12
+
+    move/from16 v3, p1
+
+    move v12, v4
+
+    move v10, v5
+
+    move v8, v6
+
+    move/from16 v5, p2
+
+    iget v1, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    if-lez v1, :cond_12
+
+    move/from16 v1, v26
+
+    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/LinearLayoutCompat;->hasDividerBeforeChildAt(I)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_13
+
+    iget v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    iget v4, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mDividerHeight:I
+
+    add-int/2addr v2, v4
+
+    iput v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    goto :goto_d
 
     :cond_12
-    :goto_c
-    move/from16 v3, v24
+    move/from16 v1, v26
 
-    if-eqz v15, :cond_16
+    :cond_13
+    :goto_d
+    move/from16 v2, v25
+
+    if-eqz v24, :cond_17
 
     const/high16 v4, -0x80000000
 
-    if-eq v3, v4, :cond_13
+    if-eq v2, v4, :cond_14
 
-    if-nez v3, :cond_16
+    if-nez v2, :cond_17
 
-    :cond_13
+    :cond_14
     const/4 v4, 0x0
 
-    iput v4, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iput v4, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
     const/4 v4, 0x0
 
-    :goto_d
-    if-ge v4, v2, :cond_16
+    :goto_e
+    if-ge v4, v1, :cond_17
 
-    invoke-virtual {v7, v4}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
+    invoke-virtual {v0, v4}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
 
     move-result-object v6
 
-    if-nez v6, :cond_14
+    if-nez v6, :cond_15
 
-    iget v6, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iget v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    invoke-virtual {v7, v4}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureNullChild(I)I
+    invoke-virtual {v0, v4}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureNullChild(I)I
 
     move-result v11
 
     add-int/2addr v11, v6
 
-    iput v11, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iput v11, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    goto :goto_e
+    goto :goto_f
 
-    :cond_14
+    :cond_15
     invoke-virtual {v6}, Landroid/view/View;->getVisibility()I
 
     move-result v11
 
-    if-ne v11, v10, :cond_15
+    if-ne v11, v7, :cond_16
 
-    invoke-virtual {v7, v6, v4}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
+    invoke-virtual {v0, v6, v4}, Landroidx/appcompat/widget/LinearLayoutCompat;->getChildrenSkipCount(Landroid/view/View;I)I
 
     move-result v6
 
     add-int/2addr v4, v6
 
-    goto :goto_e
+    goto :goto_f
 
-    :cond_15
+    :cond_16
     invoke-virtual {v6}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v11
 
     check-cast v11, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
 
-    iget v14, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iget v13, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    add-int v21, v14, v9
+    add-int v22, v13, v12
 
-    iget v10, v11, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+    iget v7, v11, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
-    add-int v21, v21, v10
+    add-int v22, v22, v7
 
-    iget v10, v11, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+    iget v7, v11, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
 
-    add-int v21, v21, v10
+    add-int v22, v22, v7
 
-    invoke-virtual {v7, v6}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
-
-    move-result v6
-
-    add-int v6, v6, v21
-
-    invoke-static {v14, v6}, Ljava/lang/Math;->max(II)I
+    invoke-virtual {v0, v6}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
 
     move-result v6
 
-    iput v6, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    add-int v6, v6, v22
 
-    :goto_e
+    invoke-static {v13, v6}, Ljava/lang/Math;->max(II)I
+
+    move-result v6
+
+    iput v6, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    :goto_f
     add-int/lit8 v4, v4, 0x1
 
-    const/16 v10, 0x8
+    const/16 v7, 0x8
 
-    goto :goto_d
+    goto :goto_e
 
-    :cond_16
-    iget v4, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    :cond_17
+    iget v4, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
 
-    move-result v10
+    move-result v7
 
-    add-int/2addr v10, v6
+    add-int/2addr v7, v6
 
-    add-int/2addr v10, v4
+    add-int/2addr v7, v4
 
-    iput v10, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    iput v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getSuggestedMinimumHeight()I
-
-    move-result v4
-
-    invoke-static {v10, v4}, Ljava/lang/Math;->max(II)I
+    invoke-virtual {v0}, Landroid/view/View;->getSuggestedMinimumHeight()I
 
     move-result v4
 
-    move/from16 v6, p2
-
-    move v10, v9
-
-    const/4 v9, 0x0
-
-    invoke-static {v4, v6, v9}, Landroid/view/View;->resolveSizeAndState(III)I
+    invoke-static {v7, v4}, Ljava/lang/Math;->max(II)I
 
     move-result v4
 
-    const v9, 0xffffff
+    const/4 v6, 0x0
 
-    and-int/2addr v9, v4
+    invoke-static {v4, v5, v6}, Landroid/view/View;->resolveSizeAndState(III)I
 
-    iget v11, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    move-result v4
 
-    sub-int/2addr v9, v11
+    const v6, 0xffffff
 
-    if-nez v18, :cond_1b
+    and-int/2addr v6, v4
 
-    if-eqz v9, :cond_17
+    iget v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    cmpl-float v11, v0, v17
+    sub-int/2addr v6, v7
 
-    if-lez v11, :cond_17
+    if-nez v16, :cond_1b
+
+    if-eqz v6, :cond_18
+
+    cmpl-float v7, v21, v20
+
+    if-lez v7, :cond_18
+
+    goto :goto_12
+
+    :cond_18
+    invoke-static {v15, v14}, Ljava/lang/Math;->max(II)I
+
+    move-result v6
+
+    if-eqz v24, :cond_27
+
+    const/high16 v7, 0x40000000    # 2.0f
+
+    if-eq v2, v7, :cond_27
+
+    const/4 v7, 0x0
+
+    :goto_10
+    if-ge v7, v1, :cond_27
+
+    invoke-virtual {v0, v7}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_1a
+
+    invoke-virtual {v2}, Landroid/view/View;->getVisibility()I
+
+    move-result v11
+
+    const/16 v13, 0x8
+
+    if-ne v11, v13, :cond_19
 
     goto :goto_11
 
-    :cond_17
-    invoke-static {v1, v13}, Ljava/lang/Math;->max(II)I
+    :cond_19
+    invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
-    move-result v0
+    move-result-object v11
 
-    if-eqz v15, :cond_1a
+    check-cast v11, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
 
-    const/high16 v1, 0x40000000    # 2.0f
+    iget v11, v11, Landroid/widget/LinearLayout$LayoutParams;->weight:F
 
-    if-eq v3, v1, :cond_1a
+    cmpl-float v11, v11, v20
 
-    const/4 v1, 0x0
+    if-lez v11, :cond_1a
 
-    :goto_f
-    if-ge v1, v2, :cond_1a
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
-    invoke-virtual {v7, v1}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
+    move-result v11
 
-    move-result-object v3
+    const/high16 v13, 0x40000000    # 2.0f
 
-    if-eqz v3, :cond_19
+    invoke-static {v11, v13}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    invoke-virtual {v3}, Landroid/view/View;->getVisibility()I
+    move-result v11
 
-    move-result v9
+    invoke-static {v12, v13}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    const/16 v11, 0x8
+    move-result v14
 
-    if-ne v9, v11, :cond_18
+    invoke-virtual {v2, v11, v14}, Landroid/view/View;->measure(II)V
+
+    :cond_1a
+    :goto_11
+    add-int/lit8 v7, v7, 0x1
 
     goto :goto_10
 
-    :cond_18
-    invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v9
-
-    check-cast v9, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
-
-    iget v9, v9, Landroid/widget/LinearLayout$LayoutParams;->weight:F
-
-    cmpl-float v9, v9, v17
-
-    if-lez v9, :cond_19
-
-    invoke-virtual {v3}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v9
-
-    const/high16 v11, 0x40000000    # 2.0f
-
-    invoke-static {v9, v11}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v9
-
-    invoke-static {v10, v11}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v13
-
-    invoke-virtual {v3, v9, v13}, Landroid/view/View;->measure(II)V
-
-    :cond_19
-    :goto_10
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_f
-
-    :cond_1a
-    move/from16 v11, p1
-
-    move v1, v8
-
-    goto/16 :goto_1a
-
     :cond_1b
-    :goto_11
-    iget v10, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mWeightSum:F
+    :goto_12
+    iget v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mWeightSum:F
 
-    cmpl-float v11, v10, v17
+    cmpl-float v11, v7, v20
 
     if-lez v11, :cond_1c
 
-    move v0, v10
+    :goto_13
+    const/4 v11, 0x0
+
+    goto :goto_14
 
     :cond_1c
-    const/4 v10, 0x0
+    move/from16 v7, v21
 
-    iput v10, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+    goto :goto_13
 
-    move v11, v9
+    :goto_14
+    iput v11, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    move v9, v1
+    move v12, v7
 
-    move v1, v8
+    move v7, v6
 
-    move v8, v10
+    move v6, v11
 
-    :goto_12
-    if-ge v8, v2, :cond_26
+    :goto_15
+    if-ge v6, v1, :cond_26
 
-    invoke-virtual {v7, v8}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
+    invoke-virtual {v0, v6}, Landroidx/appcompat/widget/LinearLayoutCompat;->getVirtualChildAt(I)Landroid/view/View;
 
     move-result-object v13
 
@@ -4280,15 +4229,15 @@
 
     move-result v14
 
-    const/16 v15, 0x8
+    const/16 v11, 0x8
 
-    if-ne v14, v15, :cond_1d
+    if-ne v14, v11, :cond_1d
 
-    move/from16 v21, v11
+    move/from16 v22, v2
 
-    move/from16 v11, p1
+    move/from16 v16, v6
 
-    goto/16 :goto_19
+    goto/16 :goto_1d
 
     :cond_1d
     invoke-virtual {v13}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
@@ -4297,294 +4246,284 @@
 
     check-cast v14, Landroidx/appcompat/widget/LinearLayoutCompat$LayoutParams;
 
-    iget v10, v14, Landroid/widget/LinearLayout$LayoutParams;->weight:F
+    iget v11, v14, Landroid/widget/LinearLayout$LayoutParams;->weight:F
 
-    cmpl-float v18, v10, v17
+    cmpl-float v16, v11, v20
 
-    if-lez v18, :cond_22
+    if-lez v16, :cond_22
 
-    int-to-float v15, v11
+    move/from16 v16, v6
 
-    mul-float/2addr v15, v10
+    int-to-float v6, v7
 
-    div-float/2addr v15, v0
+    mul-float/2addr v6, v11
 
-    float-to-int v15, v15
+    div-float/2addr v6, v12
 
-    sub-float/2addr v0, v10
+    float-to-int v6, v6
 
-    sub-int/2addr v11, v15
+    sub-float/2addr v12, v11
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    sub-int/2addr v7, v6
 
-    move-result v10
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    move-result v11
 
-    move-result v18
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
 
-    add-int v18, v18, v10
+    move-result v21
 
-    iget v10, v14, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
+    add-int v21, v21, v11
 
-    add-int v18, v18, v10
+    iget v11, v14, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
-    iget v10, v14, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
+    add-int v21, v21, v11
 
-    add-int v10, v18, v10
+    iget v11, v14, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    move/from16 v18, v0
+    add-int v11, v21, v11
 
-    iget v0, v14, Landroid/widget/LinearLayout$LayoutParams;->width:I
+    move/from16 v21, v6
 
-    move/from16 v21, v11
+    iget v6, v14, Landroid/widget/LinearLayout$LayoutParams;->width:I
 
-    move/from16 v11, p1
+    invoke-static {v3, v11, v6}, Landroid/view/ViewGroup;->getChildMeasureSpec(III)I
 
-    invoke-static {v11, v10, v0}, Landroid/view/ViewGroup;->getChildMeasureSpec(III)I
+    move-result v6
 
-    move-result v0
+    iget v11, v14, Landroid/widget/LinearLayout$LayoutParams;->height:I
 
-    iget v10, v14, Landroid/widget/LinearLayout$LayoutParams;->height:I
+    if-nez v11, :cond_20
 
-    if-nez v10, :cond_20
+    const/high16 v11, 0x40000000    # 2.0f
 
-    const/high16 v10, 0x40000000    # 2.0f
-
-    if-eq v3, v10, :cond_1e
-
-    goto :goto_14
-
-    :cond_1e
-    if-lez v15, :cond_1f
-
-    goto :goto_13
-
-    :cond_1f
-    const/4 v15, 0x0
-
-    :goto_13
-    invoke-static {v15, v10}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v15
-
-    invoke-virtual {v13, v0, v15}, Landroid/view/View;->measure(II)V
-
-    goto :goto_15
-
-    :cond_20
-    const/high16 v10, 0x40000000    # 2.0f
-
-    :goto_14
-    invoke-virtual {v13}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v23
-
-    add-int v15, v23, v15
-
-    if-gez v15, :cond_21
-
-    const/4 v15, 0x0
-
-    :cond_21
-    invoke-static {v15, v10}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
-
-    move-result v15
-
-    invoke-virtual {v13, v0, v15}, Landroid/view/View;->measure(II)V
-
-    :goto_15
-    invoke-virtual {v13}, Landroid/view/View;->getMeasuredState()I
-
-    move-result v0
-
-    and-int/lit16 v0, v0, -0x100
-
-    invoke-static {v1, v0}, Landroid/view/View;->combineMeasuredStates(II)I
-
-    move-result v1
-
-    move/from16 v0, v18
-
-    goto :goto_16
-
-    :cond_22
-    move v10, v11
-
-    move/from16 v11, p1
-
-    move/from16 v21, v10
+    if-eq v2, v11, :cond_1e
 
     :goto_16
-    iget v10, v14, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
-
-    iget v15, v14, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
-
-    add-int/2addr v10, v15
-
-    invoke-virtual {v13}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result v15
-
-    add-int/2addr v15, v10
-
-    invoke-static {v5, v15}, Ljava/lang/Math;->max(II)I
-
-    move-result v5
-
-    move/from16 v18, v0
-
-    const/high16 v0, 0x40000000    # 2.0f
-
-    if-eq v12, v0, :cond_23
-
-    iget v0, v14, Landroid/widget/LinearLayout$LayoutParams;->width:I
-
-    move/from16 v23, v1
-
-    const/4 v1, -0x1
-
-    if-ne v0, v1, :cond_24
-
-    goto :goto_17
-
-    :cond_23
-    move/from16 v23, v1
-
-    const/4 v1, -0x1
-
-    :cond_24
-    move v10, v15
-
-    :goto_17
-    invoke-static {v9, v10}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    if-eqz v19, :cond_25
-
-    iget v9, v14, Landroid/widget/LinearLayout$LayoutParams;->width:I
-
-    if-ne v9, v1, :cond_25
-
-    move/from16 v9, v16
+    move/from16 v22, v2
 
     goto :goto_18
 
-    :cond_25
-    const/4 v9, 0x0
+    :cond_1e
+    move/from16 v22, v2
+
+    if-lez v21, :cond_1f
+
+    move/from16 v2, v21
+
+    goto :goto_17
+
+    :cond_1f
+    const/4 v2, 0x0
+
+    :goto_17
+    invoke-static {v2, v11}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result v2
+
+    invoke-virtual {v13, v6, v2}, Landroid/view/View;->measure(II)V
+
+    goto :goto_19
+
+    :cond_20
+    const/high16 v11, 0x40000000    # 2.0f
+
+    goto :goto_16
 
     :goto_18
-    iget v10, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
     invoke-virtual {v13}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v15
+    move-result v2
 
-    add-int/2addr v15, v10
+    add-int v2, v2, v21
 
-    iget v1, v14, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
+    if-gez v2, :cond_21
 
-    add-int/2addr v15, v1
+    const/4 v2, 0x0
 
-    iget v1, v14, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+    :cond_21
+    invoke-static {v2, v11}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
 
-    add-int/2addr v15, v1
+    move-result v2
 
-    invoke-virtual {v7, v13}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
-
-    move-result v1
-
-    add-int/2addr v1, v15
-
-    invoke-static {v10, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v1
-
-    iput v1, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    move/from16 v19, v9
-
-    move/from16 v1, v23
-
-    move v9, v0
-
-    move/from16 v0, v18
+    invoke-virtual {v13, v6, v2}, Landroid/view/View;->measure(II)V
 
     :goto_19
-    add-int/lit8 v8, v8, 0x1
+    invoke-virtual {v13}, Landroid/view/View;->getMeasuredState()I
 
-    move/from16 v11, v21
+    move-result v2
 
-    const/4 v10, 0x0
+    and-int/lit16 v2, v2, -0x100
 
-    goto/16 :goto_12
-
-    :cond_26
-    move/from16 v11, p1
-
-    iget v0, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
-
-    move-result v3
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-static {v8, v2}, Landroid/view/View;->combineMeasuredStates(II)I
 
     move-result v8
 
-    add-int/2addr v8, v3
+    goto :goto_1a
 
-    add-int/2addr v8, v0
+    :cond_22
+    move/from16 v22, v2
 
-    iput v8, v7, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
-
-    move v0, v9
+    move/from16 v16, v6
 
     :goto_1a
-    if-nez v19, :cond_27
+    iget v2, v14, Landroid/widget/LinearLayout$LayoutParams;->leftMargin:I
 
-    const/high16 v3, 0x40000000    # 2.0f
+    iget v6, v14, Landroid/widget/LinearLayout$LayoutParams;->rightMargin:I
 
-    if-eq v12, v3, :cond_27
+    add-int/2addr v2, v6
+
+    invoke-virtual {v13}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result v6
+
+    add-int/2addr v6, v2
+
+    invoke-static {v10, v6}, Ljava/lang/Math;->max(II)I
+
+    move-result v10
+
+    const/high16 v11, 0x40000000    # 2.0f
+
+    if-eq v9, v11, :cond_23
+
+    iget v11, v14, Landroid/widget/LinearLayout$LayoutParams;->width:I
+
+    move/from16 v21, v2
+
+    const/4 v2, -0x1
+
+    if-ne v11, v2, :cond_24
+
+    move/from16 v6, v21
 
     goto :goto_1b
 
-    :cond_27
-    move v0, v5
+    :cond_23
+    const/4 v2, -0x1
 
+    :cond_24
     :goto_1b
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-static {v15, v6}, Ljava/lang/Math;->max(II)I
 
-    move-result v3
+    move-result v6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    if-eqz v17, :cond_25
 
-    move-result v5
+    iget v11, v14, Landroid/widget/LinearLayout$LayoutParams;->width:I
 
-    add-int/2addr v5, v3
+    if-ne v11, v2, :cond_25
 
-    add-int/2addr v5, v0
+    move/from16 v11, v19
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getSuggestedMinimumWidth()I
+    goto :goto_1c
 
-    move-result v0
+    :cond_25
+    const/4 v11, 0x0
 
-    invoke-static {v5, v0}, Ljava/lang/Math;->max(II)I
+    :goto_1c
+    iget v15, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
 
-    move-result v0
+    invoke-virtual {v13}, Landroid/view/View;->getMeasuredHeight()I
 
-    invoke-static {v0, v11, v1}, Landroid/view/View;->resolveSizeAndState(III)I
+    move-result v17
 
-    move-result v0
+    add-int v17, v17, v15
 
-    invoke-virtual {v7, v0, v4}, Landroid/view/View;->setMeasuredDimension(II)V
+    iget v2, v14, Landroid/widget/LinearLayout$LayoutParams;->topMargin:I
 
-    if-eqz v20, :cond_28
+    add-int v17, v17, v2
 
-    invoke-direct {v7, v2, v6}, Landroidx/appcompat/widget/LinearLayoutCompat;->forceUniformWidth(II)V
+    iget v2, v14, Landroid/widget/LinearLayout$LayoutParams;->bottomMargin:I
+
+    add-int v17, v17, v2
+
+    invoke-virtual {v0, v13}, Landroidx/appcompat/widget/LinearLayoutCompat;->getNextLocationOffset(Landroid/view/View;)I
+
+    move-result v2
+
+    add-int v2, v2, v17
+
+    invoke-static {v15, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    iput v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    move v15, v6
+
+    move/from16 v17, v11
+
+    :goto_1d
+    add-int/lit8 v6, v16, 0x1
+
+    move/from16 v2, v22
+
+    const/4 v11, 0x0
+
+    goto/16 :goto_15
+
+    :cond_26
+    iget v2, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
+
+    move-result v6
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
+
+    move-result v7
+
+    add-int/2addr v7, v6
+
+    add-int/2addr v7, v2
+
+    iput v7, v0, Landroidx/appcompat/widget/LinearLayoutCompat;->mTotalLength:I
+
+    move v6, v15
+
+    :cond_27
+    if-nez v17, :cond_28
+
+    const/high16 v11, 0x40000000    # 2.0f
+
+    if-eq v9, v11, :cond_28
+
+    move v10, v6
 
     :cond_28
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
+
+    move-result v2
+
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
+
+    move-result v6
+
+    add-int/2addr v6, v2
+
+    add-int/2addr v6, v10
+
+    invoke-virtual {v0}, Landroid/view/View;->getSuggestedMinimumWidth()I
+
+    move-result v2
+
+    invoke-static {v6, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    invoke-static {v2, v3, v8}, Landroid/view/View;->resolveSizeAndState(III)I
+
+    move-result v2
+
+    invoke-virtual {v0, v2, v4}, Landroid/view/View;->setMeasuredDimension(II)V
+
+    if-eqz v18, :cond_29
+
+    invoke-direct {v0, v1, v5}, Landroidx/appcompat/widget/LinearLayoutCompat;->forceUniformWidth(II)V
+
+    :cond_29
     return-void
 .end method
 
@@ -4610,12 +4549,11 @@
 
     invoke-virtual {p0, p1}, Landroidx/appcompat/widget/LinearLayoutCompat;->drawDividersVertical(Landroid/graphics/Canvas;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0, p1}, Landroidx/appcompat/widget/LinearLayoutCompat;->drawDividersHorizontal(Landroid/graphics/Canvas;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4654,12 +4592,11 @@
 
     invoke-virtual {p0, p2, p3, p4, p5}, Landroidx/appcompat/widget/LinearLayoutCompat;->layoutVertical(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p2, p3, p4, p5}, Landroidx/appcompat/widget/LinearLayoutCompat;->layoutHorizontal(IIII)V
 
-    :goto_0
     return-void
 .end method
 
@@ -4674,12 +4611,11 @@
 
     invoke-virtual {p0, p1, p2}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureVertical(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0, p1, p2}, Landroidx/appcompat/widget/LinearLayoutCompat;->measureHorizontal(II)V
 
-    :goto_0
     return-void
 .end method
 

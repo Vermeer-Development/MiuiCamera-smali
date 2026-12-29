@@ -152,7 +152,9 @@
 
     invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
 
-    move-result p1
+    move-result p0
+
+    return p0
 
     :cond_0
     return p1

@@ -41,12 +41,11 @@
 
     const/16 p0, 0x9c
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/16 p0, 0x9b
 
-    :goto_0
     return p0
 .end method
 

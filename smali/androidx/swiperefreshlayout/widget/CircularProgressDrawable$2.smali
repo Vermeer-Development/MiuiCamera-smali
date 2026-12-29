@@ -93,7 +93,7 @@
 
     invoke-virtual {p0, v1}, Landroidx/swiperefreshlayout/widget/CircularProgressDrawable$Ring;->setShowArrow(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget p0, v0, Landroidx/swiperefreshlayout/widget/CircularProgressDrawable;->mRotationCount:F
@@ -102,7 +102,6 @@
 
     iput p0, v0, Landroidx/swiperefreshlayout/widget/CircularProgressDrawable;->mRotationCount:F
 
-    :goto_0
     return-void
 .end method
 

@@ -82,7 +82,7 @@
 
     invoke-virtual {p0, p3}, Lcom/android/camera/fragment/dialog/CameraBaseDialogFragment;->adjustViewHeight(Landroid/view/View;)V
 
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p3
 
@@ -96,19 +96,19 @@
 
     move-result v0
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v1
 
@@ -158,13 +158,13 @@
 .method public final onDestroyView()V
     .locals 1
 
-    invoke-static {}, LV3/h;->a()LV3/h;
+    invoke-static {}, LX3/h;->a()LX3/h;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0, p0}, LV3/h;->a2(LV3/Y;)V
+    invoke-interface {v0, p0}, LX3/h;->f4(LX3/Y;)V
 
     :cond_0
     invoke-super {p0}, Landroidx/fragment/app/DialogFragment;->onDestroyView()V
@@ -237,13 +237,13 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/dialog/BaseDialogFragment;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-static {}, LV3/h;->a()LV3/h;
+    invoke-static {}, LX3/h;->a()LX3/h;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-interface {p1, p0}, LV3/h;->kc(LV3/Y;)V
+    invoke-interface {p1, p0}, LX3/h;->u5(LX3/Y;)V
 
     :cond_0
     return-void

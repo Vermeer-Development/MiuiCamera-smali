@@ -259,15 +259,15 @@
 
     aput v0, v5, v2
 
-    new-instance v0, Landroid/graphics/LinearGradient;
+    new-instance v11, Landroid/graphics/LinearGradient;
 
-    iget v2, v1, Landroid/graphics/Rect;->top:I
+    iget v0, v1, Landroid/graphics/Rect;->top:I
 
-    int-to-float v13, v2
+    int-to-float v13, v0
 
-    iget v1, v1, Landroid/graphics/Rect;->bottom:I
+    iget v0, v1, Landroid/graphics/Rect;->bottom:I
 
-    int-to-float v15, v1
+    int-to-float v15, v0
 
     sget-object v18, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
 
@@ -275,13 +275,11 @@
 
     const/4 v14, 0x0
 
-    move-object v11, v0
-
     move-object/from16 v17, v5
 
     invoke-direct/range {v11 .. v18}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    return-object v0
+    return-object v11
 .end method
 
 
@@ -423,12 +421,11 @@
 
     const/4 p0, -0x3
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x2
 
-    :goto_0
     return p0
 .end method
 
@@ -570,12 +567,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

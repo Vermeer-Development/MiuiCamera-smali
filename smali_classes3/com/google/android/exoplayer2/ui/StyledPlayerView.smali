@@ -183,7 +183,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 19
+    .locals 18
     .param p2    # Landroid/util/AttributeSet;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -206,7 +206,7 @@
     iput-object v3, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->componentListener:Lcom/google/android/exoplayer2/ui/StyledPlayerView$ComponentListener;
 
     .line 5
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->isInEditMode()Z
+    invoke-virtual {v0}, Landroid/view/View;->isInEditMode()Z
 
     move-result v4
 
@@ -262,7 +262,7 @@
     if-lt v1, v3, :cond_0
 
     .line 19
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object v1
 
@@ -272,7 +272,7 @@
 
     .line 20
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object v1
 
@@ -295,7 +295,7 @@
     if-eqz v2, :cond_2
 
     .line 23
-    invoke-virtual/range {p1 .. p1}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+    invoke-virtual {v1}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
 
     move-result-object v9
 
@@ -431,31 +431,31 @@
     .line 46
     invoke-virtual {v9}, Landroid/content/res/TypedArray;->recycle()V
 
+    move v5, v4
+
+    move/from16 v4, p3
+
+    move/from16 p3, v8
+
+    move v8, v5
+
     move v9, v6
 
     move/from16 v5, v16
 
     move/from16 v6, v17
 
-    move/from16 v16, v14
-
-    move v14, v13
-
-    move v13, v12
-
-    move v12, v11
+    move/from16 v16, v11
 
     move v11, v10
 
     move v10, v15
 
-    move/from16 v18, v4
+    move v15, v14
 
-    move/from16 v4, p3
+    move v14, v13
 
-    move/from16 p3, v8
-
-    move/from16 v8, v18
+    move v13, v12
 
     goto :goto_1
 
@@ -484,21 +484,21 @@
 
     const/4 v11, 0x0
 
-    const/4 v12, 0x0
-
     const/4 v13, 0x1
 
     const/4 v14, 0x0
 
-    const/16 v16, 0x1
+    const/4 v15, 0x1
+
+    const/16 v16, 0x0
 
     .line 48
     :goto_1
-    invoke-static/range {p1 .. p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+    invoke-static {v1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
-    move-result-object v15
+    move-result-object v12
 
-    invoke-virtual {v15, v4, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
+    invoke-virtual {v12, v4, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
 
     const/high16 v4, 0x40000
 
@@ -533,7 +533,7 @@
 
     if-eqz v6, :cond_4
 
-    if-eqz v12, :cond_4
+    if-eqz v16, :cond_4
 
     .line 53
     invoke-virtual {v6, v11}, Landroid/view/View;->setBackgroundColor(I)V
@@ -590,7 +590,7 @@
 
     move-result-object v10
 
-    filled-new-array/range {p1 .. p1}, [Ljava/lang/Object;
+    filled-new-array {v1}, [Ljava/lang/Object;
 
     move-result-object v11
 
@@ -634,7 +634,7 @@
 
     move-result-object v10
 
-    filled-new-array/range {p1 .. p1}, [Ljava/lang/Object;
+    filled-new-array {v1}, [Ljava/lang/Object;
 
     move-result-object v11
 
@@ -765,7 +765,7 @@
     if-eqz v14, :cond_a
 
     .line 74
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v4
 
@@ -854,7 +854,7 @@
     .line 85
     iput-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->controller:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
 
-    const/4 v10, 0x0
+    const/4 v11, 0x0
 
     goto :goto_6
 
@@ -868,7 +868,7 @@
 
     const/4 v11, 0x0
 
-    invoke-direct {v6, v1, v11, v10, v2}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;ILandroid/util/AttributeSet;)V
+    invoke-direct {v6, v1, v10, v11, v2}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;ILandroid/util/AttributeSet;)V
 
     iput-object v6, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->controller:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
 
@@ -908,7 +908,7 @@
     const/4 v11, 0x0
 
     .line 93
-    iput-object v11, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->controller:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
+    iput-object v10, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->controller:Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;
 
     .line 94
     :goto_6
@@ -921,7 +921,7 @@
     goto :goto_7
 
     :cond_10
-    move v4, v10
+    move v4, v11
 
     :goto_7
     iput v4, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->controllerShowTimeoutMs:I
@@ -935,7 +935,7 @@
     .line 97
     iput-boolean v8, v0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->controllerHideDuringAds:Z
 
-    if-eqz v16, :cond_11
+    if-eqz v15, :cond_11
 
     if-eqz v1, :cond_11
 
@@ -944,7 +944,7 @@
     goto :goto_8
 
     :cond_11
-    move v6, v10
+    move v6, v11
 
     .line 98
     :goto_8
@@ -961,16 +961,16 @@
     invoke-virtual {v1, v3}, Lcom/google/android/exoplayer2/ui/StyledPlayerControlView;->addVisibilityListener(Lcom/google/android/exoplayer2/ui/StyledPlayerControlView$VisibilityListener;)V
 
     :cond_12
-    if-eqz v16, :cond_13
+    if-eqz v15, :cond_13
 
-    const/4 v1, 0x1
+    const/4 v5, 0x1
 
     .line 101
-    invoke-virtual {v0, v1}, Landroid/view/View;->setClickable(Z)V
+    invoke-virtual {v0, v5}, Landroid/view/View;->setClickable(Z)V
 
     .line 102
     :cond_13
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->updateContentDescription()V
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->updateContentDescription()V
 
     return-void
 .end method
@@ -1310,13 +1310,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1343,12 +1342,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1365,7 +1363,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->useController()Z
@@ -1412,16 +1410,12 @@
     invoke-direct {p0, v1}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->showController(Z)V
 
     :cond_3
+    :goto_1
     return-void
 .end method
 
 .method private setArtworkFromMediaMetadata(Lcom/google/android/exoplayer2/MediaMetadata;)Z
     .locals 2
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "artworkView"
-        }
-    .end annotation
 
     iget-object p1, p1, Lcom/google/android/exoplayer2/MediaMetadata;->artworkData:[B
 
@@ -1459,11 +1453,6 @@
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "artworkView"
-        }
-    .end annotation
 
     const/4 v0, 0x0
 
@@ -1533,7 +1522,7 @@
 
     iget-boolean v2, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->controllerAutoShow:Z
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_2
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->player:Lcom/google/android/exoplayer2/Player;
 
@@ -1545,13 +1534,13 @@
 
     move-result v2
 
-    if-nez v2, :cond_1
+    if-nez v2, :cond_2
 
-    if-eq v0, v1, :cond_2
+    if-eq v0, v1, :cond_1
 
     const/4 v2, 0x4
 
-    if-eq v0, v2, :cond_2
+    if-eq v0, v2, :cond_1
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->player:Lcom/google/android/exoplayer2/Player;
 
@@ -1565,16 +1554,15 @@
 
     move-result p0
 
-    if-nez p0, :cond_1
-
-    goto :goto_0
+    if-nez p0, :cond_2
 
     :cond_1
-    const/4 v1, 0x0
+    return v1
 
     :cond_2
-    :goto_0
-    return v1
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method private showController(Z)V
@@ -1626,7 +1614,7 @@
 
     if-ne p1, p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-eqz p2, :cond_1
@@ -1641,6 +1629,7 @@
     invoke-virtual {p1, p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->setPlayer(Lcom/google/android/exoplayer2/Player;)V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
@@ -1672,7 +1661,7 @@
 
     invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->maybeShowController(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->controllerHideOnTouch:Z
@@ -1906,7 +1895,7 @@
     :cond_1
     invoke-virtual {p0, v1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
@@ -1921,13 +1910,12 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     :goto_0
     invoke-virtual {p0, v1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -1946,14 +1934,13 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->hideController()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
 
     invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->maybeShowController(Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2015,7 +2002,7 @@
 
     invoke-virtual {p0, v2}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     iget-object p0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->errorMessageView:Landroid/widget/TextView;
@@ -2025,7 +2012,6 @@
     invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
@@ -2093,7 +2079,7 @@
 
     if-eqz p1, :cond_3
 
-    return-void
+    goto :goto_1
 
     :cond_3
     iget-object p1, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->defaultArtwork:Landroid/graphics/drawable/Drawable;
@@ -2104,7 +2090,7 @@
 
     if-eqz p1, :cond_4
 
-    return-void
+    goto :goto_1
 
     :cond_4
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->hideArtwork()V
@@ -2122,17 +2108,12 @@
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->closeShutter()V
 
     :cond_6
+    :goto_1
     return-void
 .end method
 
 .method private useArtwork()Z
     .locals 1
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNullIf;
-        expression = {
-            "artworkView"
-        }
-        result = true
-    .end annotation
 
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->useArtwork:Z
 
@@ -2154,12 +2135,6 @@
 
 .method private useController()Z
     .locals 1
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNullIf;
-        expression = {
-            "controller"
-        }
-        result = true
-    .end annotation
 
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->useController:Z
 
@@ -2229,7 +2204,7 @@
 
     invoke-direct {p0, v1}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->maybeShowController(Z)V
 
-    goto :goto_1
+    return v1
 
     :cond_1
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->dispatchMediaKeyEvent(Landroid/view/KeyEvent;)Z
@@ -2247,26 +2222,25 @@
     goto :goto_0
 
     :cond_2
+    const/4 p1, 0x0
+
     if-eqz v0, :cond_3
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->useController()Z
 
-    move-result p1
+    move-result v0
 
-    if-eqz p1, :cond_3
+    if-eqz v0, :cond_3
 
     invoke-direct {p0, v1}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->maybeShowController(Z)V
 
     :cond_3
-    const/4 v1, 0x0
-
-    goto :goto_1
+    return p1
 
     :cond_4
     :goto_0
     invoke-direct {p0, v1}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->maybeShowController(Z)V
 
-    :goto_1
     return v1
 .end method
 
@@ -2289,12 +2263,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2498,12 +2471,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3083,12 +3055,11 @@
 
     invoke-direct {p0, v2}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->maybeShowController(Z)V
 
-    goto :goto_5
+    return-void
 
     :cond_c
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/ui/StyledPlayerView;->hideController()V
 
-    :goto_5
     return-void
 .end method
 

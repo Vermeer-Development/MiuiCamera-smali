@@ -33,21 +33,21 @@
     return p0
 .end method
 
-.method public static updateSettings(Lcom/google/firebase/sessions/settings/SettingsProvider;Lof/e;)Ljava/lang/Object;
+.method public static updateSettings(Lcom/google/firebase/sessions/settings/SettingsProvider;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/google/firebase/sessions/settings/SettingsProvider;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

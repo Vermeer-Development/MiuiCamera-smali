@@ -109,22 +109,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public openBufferedStream()Ljava/io/InputStream;
     .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
 
     invoke-virtual {p0}, Lcom/google/common/io/ByteSource$ByteArrayByteSource;->openStream()Ljava/io/InputStream;
 
@@ -314,41 +308,43 @@
 .end method
 
 .method public toString()Ljava/lang/String;
-    .locals 3
+    .locals 4
 
-    invoke-static {}, Lcom/google/common/io/BaseEncoding;->base16()Lcom/google/common/io/BaseEncoding;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lcom/google/common/io/ByteSource$ByteArrayByteSource;->bytes:[B
-
-    iget v2, p0, Lcom/google/common/io/ByteSource$ByteArrayByteSource;->offset:I
-
-    iget p0, p0, Lcom/google/common/io/ByteSource$ByteArrayByteSource;->length:I
-
-    invoke-virtual {v0, v1, v2, p0}, Lcom/google/common/io/BaseEncoding;->encode([BII)Ljava/lang/String;
-
-    move-result-object p0
-
-    const/16 v0, 0x1e
-
-    const-string v1, "..."
-
-    invoke-static {p0, v0, v1}, Lcom/google/common/base/Ascii;->truncate(Ljava/lang/CharSequence;ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    const/16 v0, 0x11
-
-    invoke-static {v0, p0}, LA/S;->d(ILjava/lang/String;)I
-
-    move-result v0
+    new-instance v0, Ljava/lang/StringBuilder;
 
     const-string v1, "ByteSource.wrap("
 
-    const-string v2, ")"
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v1, p0, v2}, LA/H2;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {}, Lcom/google/common/io/BaseEncoding;->base16()Lcom/google/common/io/BaseEncoding;
+
+    move-result-object v1
+
+    iget-object v2, p0, Lcom/google/common/io/ByteSource$ByteArrayByteSource;->bytes:[B
+
+    iget v3, p0, Lcom/google/common/io/ByteSource$ByteArrayByteSource;->offset:I
+
+    iget p0, p0, Lcom/google/common/io/ByteSource$ByteArrayByteSource;->length:I
+
+    invoke-virtual {v1, v2, v3, p0}, Lcom/google/common/io/BaseEncoding;->encode([BII)Ljava/lang/String;
+
+    move-result-object p0
+
+    const/16 v1, 0x1e
+
+    const-string v2, "..."
+
+    invoke-static {p0, v1, v2}, Lcom/google/common/base/Ascii;->truncate(Ljava/lang/CharSequence;ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, ")"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

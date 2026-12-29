@@ -77,7 +77,7 @@
 
     move-result v3
 
-    if-lt v0, v3, :cond_2
+    if-lt v0, v3, :cond_1
 
     invoke-static {v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgo;->zzh(Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgo;)Ljava/util/Map;
 
@@ -89,7 +89,7 @@
 
     const/4 v2, 0x0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
 
     invoke-direct {p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgk;->zza()Ljava/util/Iterator;
 
@@ -101,16 +101,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     return v2
 
     :cond_1
-    move v1, v2
-
-    :cond_2
-    :goto_0
     return v1
 .end method
 
@@ -143,7 +139,7 @@
 
     check-cast p0, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgi;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgk;->zza()Ljava/util/Iterator;
@@ -156,7 +152,6 @@
 
     check-cast p0, Ljava/util/Map$Entry;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -205,7 +200,7 @@
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo v0, "remove() was called before next()"
+    const-string v0, "remove() was called before next()"
 
     invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 

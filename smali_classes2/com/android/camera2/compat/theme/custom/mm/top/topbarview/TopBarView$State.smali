@@ -78,12 +78,11 @@
 
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$State;->mPreviousLayoutItemCount:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$State;->mItemCount:I
 
-    :goto_0
     return p0
 .end method
 
@@ -100,7 +99,7 @@
 
     const-string v0, "setInPreLayout="
 
-    invoke-static {v0, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v0
 

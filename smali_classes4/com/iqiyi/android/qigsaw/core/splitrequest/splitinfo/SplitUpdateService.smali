@@ -200,7 +200,7 @@
 
     if-nez v6, :cond_5
 
-    goto/16 :goto_4
+    goto/16 :goto_3
 
     :cond_5
     invoke-interface {v2}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfoManager;->getCurrentSplitInfoVersion()Ljava/lang/String;
@@ -240,7 +240,7 @@
 
     if-nez v7, :cond_7
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_7
     invoke-virtual {v6}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitDetails;->getQigsawId()Ljava/lang/String;
@@ -263,7 +263,7 @@
 
     if-nez v7, :cond_8
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_8
     invoke-virtual {v6}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitDetails;->getUpdateSplits()Ljava/util/List;
@@ -280,7 +280,7 @@
 
     if-eqz v7, :cond_9
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_9
     const-string v0, "Success to check update request, updatedSplitInfoPath: %s, updatedSplitInfoVersion: %s"
@@ -303,18 +303,17 @@
 
     invoke-direct {p0, v4, v3, v6}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitUpdateService;->onUpdateOK(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
 
-    goto :goto_0
+    return-void
 
     :cond_a
     const/16 p1, -0x26
 
     invoke-direct {p0, v4, v3, p1}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitUpdateService;->onUpdateError(Ljava/lang/String;Ljava/lang/String;I)V
 
-    :goto_0
     return-void
 
     :cond_b
-    :goto_1
+    :goto_0
     const-string p1, "There are no splits need to be updated!"
 
     new-array v0, v0, [Ljava/lang/Object;
@@ -328,7 +327,7 @@
     return-void
 
     :cond_c
-    :goto_2
+    :goto_1
     const-string p1, "New qigsaw-id is not equal to current app, so we could\'t update splits!"
 
     new-array v0, v0, [Ljava/lang/Object;
@@ -342,7 +341,7 @@
     return-void
 
     :cond_d
-    :goto_3
+    :goto_2
     const-string p1, "Failed to parse SplitDetails for new split info file!"
 
     new-array v0, v0, [Ljava/lang/Object;
@@ -356,7 +355,7 @@
     return-void
 
     :cond_e
-    :goto_4
+    :goto_3
     const-string v0, "New split-info file %s is invalid"
 
     filled-new-array {p1}, [Ljava/lang/Object;

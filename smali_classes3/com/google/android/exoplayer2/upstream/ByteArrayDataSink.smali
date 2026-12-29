@@ -53,14 +53,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -81,7 +80,7 @@
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/upstream/ByteArrayDataSink;->stream:Ljava/io/ByteArrayOutputStream;
 
-    goto :goto_1
+    return-void
 
     :cond_0
     const-wide/32 v2, 0x7fffffff
@@ -110,7 +109,6 @@
 
     iput-object v0, p0, Lcom/google/android/exoplayer2/upstream/ByteArrayDataSink;->stream:Ljava/io/ByteArrayOutputStream;
 
-    :goto_1
     return-void
 .end method
 

@@ -42,9 +42,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/A;->a:Lcom/android/camera/fragment/FragmentMasterFilter;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {}, LS0/h;->b()Ljava/util/Map;
+    invoke-static {}, LU0/i;->b()Ljava/util/Map;
 
     move-result-object v1
 
@@ -58,7 +56,7 @@
 
     iget-object v2, v0, Lcom/android/camera/fragment/FragmentMasterFilter;->i:Lcom/android/camera2/compat/theme/custom/mm/filter/StillEffectItemAdapter;
 
-    iget-object v3, v0, Lcom/android/camera/fragment/FragmentMasterFilter;->j:Lf0/U;
+    iget-object v3, v0, Lcom/android/camera/fragment/FragmentMasterFilter;->j:Lh0/Y;
 
     iget v4, p0, Lcom/android/camera/fragment/A;->b:I
 
@@ -66,7 +64,7 @@
 
     invoke-virtual {v2, v3, v5}, Lcom/android/camera/fragment/BaseFilterItemAdapter;->updateDataItem(Lcom/android/camera/data/data/c;I)V
 
-    iget-object v2, p1, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object v2, p1, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast v2, Lcom/android/camera/data/data/b;
 
@@ -111,30 +109,30 @@
 
     const/4 v6, 0x0
 
-    invoke-direct {v5, p1, v6}, Lcom/android/camera/fragment/C;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v5, v6, p1}, Lcom/android/camera/fragment/C;-><init>(ILcom/android/camera/data/data/d;)V
 
     invoke-interface {v3, v5}, Ljava/util/stream/Stream;->filter(Ljava/util/function/Predicate;)Ljava/util/stream/Stream;
 
     move-result-object v3
 
-    new-instance v5, LW5/d;
+    new-instance v5, Lcom/android/camera/features/mode/capture/d;
 
-    const/16 v6, 0xb
+    const/4 v6, 0x6
 
-    invoke-direct {v5, v6}, LW5/d;-><init>(I)V
+    invoke-direct {v5, v6}, Lcom/android/camera/features/mode/capture/d;-><init>(I)V
 
     invoke-interface {v3, v5}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LZ/a;->k()Lg0/b;
+    invoke-static {}, Lb0/a;->j()Li0/b;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lea/a;->f()Lea/a;
+    invoke-virtual {p1}, Lga/a;->f()Lga/a;
 
-    sget-object v2, LA/f3;->a:Lcom/google/gson/Gson;
+    sget-object v2, LC/I2;->a:Lcom/google/gson/Gson;
 
     invoke-virtual {v2, v1}, Lcom/google/gson/Gson;->toJson(Ljava/lang/Object;)Ljava/lang/String;
 
@@ -142,9 +140,9 @@
 
     const-string v2, "CLOUD_FILTER"
 
-    invoke-virtual {p1, v2, v1}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {p1, v2, v1}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
-    invoke-virtual {p1}, Lea/a;->b()V
+    invoke-virtual {p1}, Lga/a;->b()V
 
     iget-object p1, p0, Lcom/android/camera/fragment/A;->c:Ljava/lang/String;
 

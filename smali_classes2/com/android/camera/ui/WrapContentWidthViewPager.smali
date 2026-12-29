@@ -52,15 +52,7 @@
 
     iput v0, p0, Lcom/android/camera/ui/WrapContentWidthViewPager;->b:F
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
-    :goto_0
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result v0
@@ -114,7 +106,9 @@
 
     return p0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     const-string p1, "WrapContentWidthViewPager"
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;

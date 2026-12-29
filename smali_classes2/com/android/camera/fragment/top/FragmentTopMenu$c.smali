@@ -48,7 +48,7 @@
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->Y0:Landroid/view/View;
+    iget-object p1, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->X0:Landroid/view/View;
 
     if-eqz p1, :cond_0
 
@@ -56,7 +56,7 @@
 
     iput-boolean p2, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->b:Z
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->gh(Landroid/view/View;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopMenu;->oh(Landroid/view/View;)V
 
     :cond_0
     return-void

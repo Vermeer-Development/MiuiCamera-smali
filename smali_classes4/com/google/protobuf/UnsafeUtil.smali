@@ -445,12 +445,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -474,12 +473,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -521,12 +519,11 @@
 
     if-ne v1, v2, :cond_1
 
-    goto :goto_0
+    return-object v0
 
     :cond_1
     const/4 v0, 0x0
 
-    :goto_0
     return-object v0
 .end method
 
@@ -711,12 +708,11 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-object p0
 
     :catchall_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -736,13 +732,12 @@
 
     move-result-wide v0
 
-    goto :goto_1
+    return-wide v0
 
     :cond_1
     :goto_0
     const-wide/16 v0, -0x1
 
-    :goto_1
     return-wide v0
 .end method
 
@@ -819,12 +814,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -839,12 +833,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1225,12 +1218,11 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-object v0
 
     :catchall_0
     const/4 v0, 0x0
 
-    :goto_0
     return-object v0
 .end method
 

@@ -115,7 +115,7 @@
 .end method
 
 .method public static getFontSync(Landroid/content/Context;Landroidx/core/provider/FontRequest;Landroidx/core/content/res/ResourcesCompat$FontCallback;Landroid/os/Handler;ZII)Landroid/graphics/Typeface;
-    .locals 7
+    .locals 2
     .param p2    # Landroidx/core/content/res/ResourcesCompat$FontCallback;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -133,25 +133,27 @@
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
-    new-instance v6, Landroidx/core/graphics/TypefaceCompat$ResourcesCallbackAdapter;
+    move-object v0, p2
 
-    invoke-direct {v6, p2}, Landroidx/core/graphics/TypefaceCompat$ResourcesCallbackAdapter;-><init>(Landroidx/core/content/res/ResourcesCompat$FontCallback;)V
+    move p2, p6
+
+    new-instance p6, Landroidx/core/graphics/TypefaceCompat$ResourcesCallbackAdapter;
+
+    invoke-direct {p6, v0}, Landroidx/core/graphics/TypefaceCompat$ResourcesCallbackAdapter;-><init>(Landroidx/core/content/res/ResourcesCompat$FontCallback;)V
 
     invoke-static {p3}, Landroidx/core/content/res/ResourcesCompat$FontCallback;->getHandler(Landroid/os/Handler;)Landroid/os/Handler;
 
-    move-result-object v5
+    move-result-object p3
 
-    move-object v0, p0
+    move v1, p5
 
-    move-object v1, p1
+    move-object p5, p3
 
-    move v2, p6
+    move p3, p4
 
-    move v3, p4
+    move p4, v1
 
-    move v4, p5
-
-    invoke-static/range {v0 .. v6}, Landroidx/core/provider/FontsContractCompat;->requestFont(Landroid/content/Context;Landroidx/core/provider/FontRequest;IZILandroid/os/Handler;Landroidx/core/provider/FontsContractCompat$FontRequestCallback;)Landroid/graphics/Typeface;
+    invoke-static/range {p0 .. p6}, Landroidx/core/provider/FontsContractCompat;->requestFont(Landroid/content/Context;Landroidx/core/provider/FontRequest;IZILandroid/os/Handler;Landroidx/core/provider/FontsContractCompat$FontRequestCallback;)Landroid/graphics/Typeface;
 
     move-result-object p0
 

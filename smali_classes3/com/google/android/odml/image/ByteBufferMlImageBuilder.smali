@@ -51,19 +51,19 @@
 
 # virtual methods
 .method public build()Lcom/google/android/odml/image/MlImage;
-    .locals 9
+    .locals 8
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v8, Lcom/google/android/odml/image/MlImage;
+    new-instance v0, Lcom/google/android/odml/image/MlImage;
 
     new-instance v1, Lcom/google/android/odml/image/zzf;
 
-    iget-object v0, p0, Lcom/google/android/odml/image/ByteBufferMlImageBuilder;->zza:Ljava/nio/ByteBuffer;
+    iget-object v2, p0, Lcom/google/android/odml/image/ByteBufferMlImageBuilder;->zza:Ljava/nio/ByteBuffer;
 
-    iget v2, p0, Lcom/google/android/odml/image/ByteBufferMlImageBuilder;->zzd:I
+    iget v3, p0, Lcom/google/android/odml/image/ByteBufferMlImageBuilder;->zzd:I
 
-    invoke-direct {v1, v0, v2}, Lcom/google/android/odml/image/zzf;-><init>(Ljava/nio/ByteBuffer;I)V
+    invoke-direct {v1, v2, v3}, Lcom/google/android/odml/image/zzf;-><init>(Ljava/nio/ByteBuffer;I)V
 
     iget v2, p0, Lcom/google/android/odml/image/ByteBufferMlImageBuilder;->zze:I
 
@@ -75,11 +75,9 @@
 
     const-wide/16 v4, 0x0
 
-    move-object v0, v8
-
     invoke-direct/range {v0 .. v7}, Lcom/google/android/odml/image/MlImage;-><init>(Lcom/google/android/odml/image/zzg;ILandroid/graphics/Rect;JII)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public setRotation(I)Lcom/google/android/odml/image/ByteBufferMlImageBuilder;

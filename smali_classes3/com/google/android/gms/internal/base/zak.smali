@@ -492,7 +492,7 @@
 
     iput-boolean v0, p0, Lcom/google/android/gms/internal/base/zak;->zah:Z
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -504,7 +504,6 @@
     throw p0
 
     :cond_1
-    :goto_0
     return-object p0
 .end method
 

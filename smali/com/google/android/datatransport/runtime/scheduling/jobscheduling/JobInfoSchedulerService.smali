@@ -126,11 +126,11 @@
 
     move-result-object v0
 
-    new-instance v2, LA/z;
+    new-instance v2, LCb/p;
 
-    const/16 v4, 0xc
+    const/4 v4, 0x7
 
-    invoke-direct {v2, v4, p0, p1}, LA/z;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v4, p0, p1}, LCb/p;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v1, v0, v3, v2}, Lcom/google/android/datatransport/runtime/scheduling/jobscheduling/Uploader;->upload(Lcom/google/android/datatransport/runtime/TransportContext;ILjava/lang/Runnable;)V
 

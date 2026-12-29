@@ -37,7 +37,7 @@
 
     invoke-direct {p0}, Landroid/os/Binder;-><init>()V
 
-    sget-object v0, Landroid/support/v4/app/a;->W:Ljava/lang/String;
+    sget-object v0, Landroid/support/v4/app/a;->V:Ljava/lang/String;
 
     invoke-virtual {p0, p0, v0}, Landroid/os/Binder;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
 
@@ -54,7 +54,7 @@
     return-object p0
 
     :cond_0
-    sget-object v0, Landroid/support/v4/app/a;->W:Ljava/lang/String;
+    sget-object v0, Landroid/support/v4/app/a;->V:Ljava/lang/String;
 
     invoke-interface {p0, v0}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
 
@@ -96,7 +96,7 @@
         }
     .end annotation
 
-    sget-object v0, Landroid/support/v4/app/a;->W:Ljava/lang/String;
+    sget-object v0, Landroid/support/v4/app/a;->V:Ljava/lang/String;
 
     const/4 v1, 0x1
 

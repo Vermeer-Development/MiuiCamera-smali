@@ -100,7 +100,7 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "statusLine"
+    const-string p0, "statusLine"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -108,7 +108,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p1, p0, v0}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, p0, v0}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result p0
 
@@ -184,7 +184,7 @@
     :cond_3
     const-string p0, "ICY "
 
-    invoke-static {p1, p0, v0}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, p0, v0}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result p0
 
@@ -208,7 +208,7 @@
 
     move-result-object v4
 
-    const-string/jumbo v6, "this as java.lang.String\u2026ing(startIndex, endIndex)"
+    const-string v6, "this as java.lang.String\u2026ing(startIndex, endIndex)"
 
     invoke-static {v4, v6}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -236,7 +236,7 @@
 
     move-result-object p1
 
-    const-string/jumbo v0, "this as java.lang.String).substring(startIndex)"
+    const-string v0, "this as java.lang.String).substring(startIndex)"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 

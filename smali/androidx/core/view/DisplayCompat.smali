@@ -63,13 +63,15 @@
 
     if-eqz p0, :cond_1
 
-    new-instance v0, Landroid/graphics/Point;
+    new-instance p0, Landroid/graphics/Point;
 
-    const/16 p0, 0xf00
+    const/16 p1, 0xf00
 
-    const/16 p1, 0x870
+    const/16 v0, 0x870
 
-    invoke-direct {v0, p0, p1}, Landroid/graphics/Point;-><init>(II)V
+    invoke-direct {p0, p1, v0}, Landroid/graphics/Point;-><init>(II)V
+
+    return-object p0
 
     :cond_1
     return-object v0
@@ -257,12 +259,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -293,12 +294,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

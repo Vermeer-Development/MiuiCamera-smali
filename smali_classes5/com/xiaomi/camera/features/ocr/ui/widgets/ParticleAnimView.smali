@@ -18,7 +18,7 @@
 
 .field public final c:Landroid/graphics/Rect;
 
-.field public final d:LG1/c;
+.field public final d:LC/g1;
 
 .field public final e:I
 
@@ -57,19 +57,19 @@
 
     iput-object v1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/ParticleAnimView;->c:Landroid/graphics/Rect;
 
-    new-instance v1, LG1/c;
+    new-instance v1, LC/g1;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x7
 
-    invoke-direct {v1, p0, v2}, LG1/c;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/g1;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/ParticleAnimView;->d:LG1/c;
+    iput-object v1, p0, Lcom/xiaomi/camera/features/ocr/ui/widgets/ParticleAnimView;->d:LC/g1;
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
 
-    sget v1, LBa/b;->particle_anim_point_radius:I
+    sget v1, LDa/b;->particle_anim_point_radius:I
 
     invoke-virtual {p1, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 

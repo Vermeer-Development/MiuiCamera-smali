@@ -79,10 +79,6 @@
 # virtual methods
 .method public equals(Ljava/lang/Object;)Z
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Ljava/lang/reflect/WildcardType;
 
@@ -124,7 +120,9 @@
 
     if-eqz p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -219,7 +217,7 @@
     :cond_0
     iget-object p0, p0, Lcom/google/common/reflect/Types$WildcardTypeImpl;->upperBounds:Lcom/google/common/collect/ImmutableList;
 
-    invoke-static {p0}, Lcom/google/common/reflect/Types;->access$700(Ljava/lang/Iterable;)Ljava/lang/Iterable;
+    invoke-static {p0}, Lcom/google/common/reflect/Types;->access$600(Ljava/lang/Iterable;)Ljava/lang/Iterable;
 
     move-result-object p0
 

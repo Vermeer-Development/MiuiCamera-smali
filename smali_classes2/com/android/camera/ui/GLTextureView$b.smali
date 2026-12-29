@@ -30,75 +30,55 @@
 
 # direct methods
 .method public constructor <init>(Lcom/android/camera/ui/GLTextureView;I)V
-    .locals 18
+    .locals 13
 
-    move-object/from16 v0, p0
+    iput-object p1, p0, Lcom/android/camera/ui/GLTextureView$b;->h:Lcom/android/camera/ui/GLTextureView;
 
-    move-object/from16 v1, p1
+    const/16 v6, 0x3021
 
-    iput-object v1, v0, Lcom/android/camera/ui/GLTextureView$b;->h:Lcom/android/camera/ui/GLTextureView;
+    const/16 v8, 0x3025
 
-    const/16 v8, 0x3021
-
-    const/16 v10, 0x3025
-
-    const/16 v2, 0x3024
-
-    const/16 v15, 0x8
-
-    const/16 v4, 0x3023
-
-    const/16 v14, 0x8
-
-    const/16 v6, 0x3022
-
-    const/16 v13, 0x8
-
-    const/4 v9, 0x0
-
-    const/16 v12, 0x3026
-
-    const/16 v16, 0x0
-
-    const/16 v17, 0x3038
-
-    move v3, v15
-
-    move v5, v14
-
-    move v7, v13
-
-    move/from16 v11, p2
-
-    move/from16 v13, v16
-
-    move/from16 v14, v17
-
-    filled-new-array/range {v2 .. v14}, [I
-
-    move-result-object v2
-
-    invoke-direct {v0, v1, v2}, Lcom/android/camera/ui/GLTextureView$a;-><init>(Lcom/android/camera/ui/GLTextureView;[I)V
-
-    const/4 v1, 0x1
-
-    new-array v1, v1, [I
-
-    iput-object v1, v0, Lcom/android/camera/ui/GLTextureView$b;->c:[I
-
-    iput v15, v0, Lcom/android/camera/ui/GLTextureView$b;->d:I
+    const/16 v0, 0x3024
 
     const/16 v1, 0x8
 
-    iput v1, v0, Lcom/android/camera/ui/GLTextureView$b;->e:I
+    const/16 v2, 0x3023
 
-    const/16 v1, 0x8
+    const/16 v3, 0x8
 
-    iput v1, v0, Lcom/android/camera/ui/GLTextureView$b;->f:I
+    const/16 v4, 0x3022
 
-    move/from16 v1, p2
+    const/16 v5, 0x8
 
-    iput v1, v0, Lcom/android/camera/ui/GLTextureView$b;->g:I
+    const/4 v7, 0x0
+
+    const/16 v10, 0x3026
+
+    const/4 v11, 0x0
+
+    const/16 v12, 0x3038
+
+    move v9, p2
+
+    filled-new-array/range {v0 .. v12}, [I
+
+    move-result-object p2
+
+    invoke-direct {p0, p1, p2}, Lcom/android/camera/ui/GLTextureView$a;-><init>(Lcom/android/camera/ui/GLTextureView;[I)V
+
+    const/4 p1, 0x1
+
+    new-array p1, p1, [I
+
+    iput-object p1, p0, Lcom/android/camera/ui/GLTextureView$b;->c:[I
+
+    iput v1, p0, Lcom/android/camera/ui/GLTextureView$b;->d:I
+
+    iput v3, p0, Lcom/android/camera/ui/GLTextureView$b;->e:I
+
+    iput v5, p0, Lcom/android/camera/ui/GLTextureView$b;->f:I
+
+    iput v9, p0, Lcom/android/camera/ui/GLTextureView$b;->g:I
 
     return-void
 .end method

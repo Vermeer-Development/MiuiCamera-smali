@@ -50,7 +50,7 @@
 
     sput-object v0, Lcom/android/camera/fragment/film/FilmItem;->g:Ljava/util/HashMap;
 
-    sget v1, LE9/c;->film_video_a:I
+    sget v1, LF9/c;->film_video_a:I
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -60,7 +60,7 @@
 
     invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    sget v1, LE9/c;->film_video_b:I
+    sget v1, LF9/c;->film_video_b:I
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -70,7 +70,7 @@
 
     invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    sget v1, LE9/c;->film_video_c:I
+    sget v1, LF9/c;->film_video_c:I
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -80,7 +80,7 @@
 
     invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    sget v1, LE9/c;->film_video_d:I
+    sget v1, LF9/c;->film_video_d:I
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -90,7 +90,7 @@
 
     invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    sget v1, LE9/c;->film_video_e:I
+    sget v1, LF9/c;->film_video_e:I
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -100,7 +100,7 @@
 
     invoke-virtual {v0, v2, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    sget v1, LE9/c;->film_video_f:I
+    sget v1, LF9/c;->film_video_f:I
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -211,7 +211,7 @@
 
     const-string p2, "cover.jpg"
 
-    invoke-static {p1, p2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -219,7 +219,7 @@
 
     const-string p2, "preview.mov"
 
-    invoke-static {p1, p2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -227,7 +227,7 @@
 
     const-string p2, "config.json"
 
-    invoke-static {p1, p2}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -311,7 +311,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/film/FilmItem;->b:Ljava/lang/String;
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v1
 
@@ -329,7 +329,7 @@
 
     const-string v3, ""
 
-    invoke-virtual {v1, v2, v3}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v2, v3}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -344,11 +344,11 @@
     return p0
 
     :cond_0
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lea/a;->f()Lea/a;
+    invoke-virtual {p1}, Lga/a;->f()Lga/a;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -364,9 +364,9 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/film/FilmItem;->b:Ljava/lang/String;
 
-    invoke-virtual {p1, v0, p0}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {p1, v0, p0}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
-    invoke-virtual {p1}, Lea/a;->b()V
+    invoke-virtual {p1}, Lga/a;->b()V
 
     const/4 p0, 0x0
 

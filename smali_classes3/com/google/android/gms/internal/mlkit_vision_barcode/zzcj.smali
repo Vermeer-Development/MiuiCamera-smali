@@ -28,18 +28,6 @@
 
 .method public static zzb(Ljava/lang/Object;Ljava/lang/Object;ILjava/lang/Object;[I[Ljava/lang/Object;[Ljava/lang/Object;)I
     .locals 8
-    .param p0    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p6    # [Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-static {p0}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzck;->zza(Ljava/lang/Object;)I
 
@@ -95,7 +83,7 @@
 
     invoke-static {p3, v1, v7}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzcj;->zze(Ljava/lang/Object;II)V
 
-    goto :goto_1
+    return v2
 
     :cond_1
     aget p0, p4, v5
@@ -108,7 +96,6 @@
 
     aput p0, p4, v5
 
-    :goto_1
     return v2
 
     :cond_2
@@ -204,7 +191,7 @@
 
     const-string v1, "must be power of 2 between 2^1 and 2^30: "
 
-    invoke-static {p0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

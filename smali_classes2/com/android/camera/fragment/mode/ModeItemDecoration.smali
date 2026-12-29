@@ -12,12 +12,12 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lk2/e;)V
+.method public constructor <init>(Landroid/content/Context;Lm2/d;)V
     .locals 2
 
     invoke-direct {p0}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;-><init>()V
 
-    invoke-interface {p2}, Lk2/e;->u4()I
+    invoke-interface {p2}, Lm2/d;->f5()I
 
     move-result p2
 
@@ -53,7 +53,7 @@
 
     const-string v1, ", "
 
-    invoke-static {p1, p2, p0, v0, v1}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0, v0, v1}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

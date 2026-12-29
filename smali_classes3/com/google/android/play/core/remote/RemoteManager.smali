@@ -240,11 +240,11 @@
 
     const/4 v1, 0x0
 
-    if-nez v0, :cond_2
+    if-nez v0, :cond_3
 
     iget-boolean v0, p0, Lcom/google/android/play/core/remote/RemoteManager;->mBindingService:Z
 
-    if-nez v0, :cond_2
+    if-nez v0, :cond_3
 
     iget-object v0, p0, Lcom/google/android/play/core/remote/RemoteManager;->mPlayCore:Lcom/google/android/play/core/splitcompat/util/PlayCore;
 
@@ -276,7 +276,7 @@
 
     move-result p1
 
-    if-nez p1, :cond_4
+    if-nez p1, :cond_2
 
     iget-object p1, p0, Lcom/google/android/play/core/remote/RemoteManager;->mPlayCore:Lcom/google/android/play/core/splitcompat/util/PlayCore;
 
@@ -327,12 +327,13 @@
 
     invoke-interface {p0}, Ljava/util/List;->clear()V
 
-    goto :goto_1
-
     :cond_2
+    return-void
+
+    :cond_3
     iget-boolean v0, p0, Lcom/google/android/play/core/remote/RemoteManager;->mBindingService:Z
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_4
 
     iget-object v0, p0, Lcom/google/android/play/core/remote/RemoteManager;->mPlayCore:Lcom/google/android/play/core/splitcompat/util/PlayCore;
 
@@ -348,11 +349,9 @@
 
     return-void
 
-    :cond_3
+    :cond_4
     invoke-virtual {p1}, Lcom/google/android/play/core/remote/RemoteTask;->run()V
 
-    :cond_4
-    :goto_1
     return-void
 .end method
 
@@ -395,7 +394,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     iget-object p0, p0, Lcom/google/android/play/core/remote/RemoteManager;->mPlayCore:Lcom/google/android/play/core/splitcompat/util/PlayCore;
@@ -406,7 +405,6 @@
 
     invoke-virtual {p0, v0, v1}, Lcom/google/android/play/core/splitcompat/util/PlayCore;->info(Ljava/lang/String;[Ljava/lang/Object;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -431,7 +429,7 @@
 
     new-array v2, v1, [Ljava/lang/Object;
 
-    const-string/jumbo v3, "reportBinderDeath"
+    const-string v3, "reportBinderDeath"
 
     invoke-virtual {v0, v3, v2}, Lcom/google/android/play/core/splitcompat/util/PlayCore;->info(Ljava/lang/String;[Ljava/lang/Object;)I
 

@@ -93,12 +93,11 @@
 
     iput v0, p0, Landroidx/viewpager2/widget/FakeDrag;->mMaximumVelocity:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {v0}, Landroid/view/VelocityTracker;->clear()V
 
-    :goto_0
     return-void
 .end method
 

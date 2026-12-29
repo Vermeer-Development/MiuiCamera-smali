@@ -372,7 +372,9 @@
 
     invoke-static {p0, p1, p2, p3}, Ljava/lang/Math;->min(JJ)J
 
-    move-result-wide v3
+    move-result-wide p0
+
+    return-wide p0
 
     :cond_4
     return-wide v3
@@ -475,7 +477,9 @@
 
     invoke-static {p0, p1, p2, p3}, Ljava/lang/Math;->max(JJ)J
 
-    move-result-wide v3
+    move-result-wide p0
+
+    return-wide p0
 
     :cond_4
     return-wide v3
@@ -690,7 +694,7 @@
 
     float-to-long v2, v0
 
-    invoke-static {v8, p1, p2, v1}, LA/y3;->a(FFFF)F
+    invoke-static {v8, p1, p2, v1}, LA2/l;->c(FFFF)F
 
     move-result p1
 
@@ -719,7 +723,7 @@
 
     sub-long/2addr p1, v0
 
-    goto :goto_5
+    return-wide p1
 
     :cond_8
     if-eqz v0, :cond_9
@@ -748,9 +752,9 @@
 
     invoke-static {p1, p2, v0, v1}, Ljava/lang/Math;->max(JJ)J
 
-    move-result-wide p1
+    move-result-wide p0
 
-    goto :goto_5
+    return-wide p0
 
     :cond_9
     if-eqz p1, :cond_a
@@ -783,9 +787,9 @@
 
     invoke-static {p0, p1, v0, v1}, Ljava/lang/Math;->max(JJ)J
 
-    move-result-wide p1
+    move-result-wide p0
 
-    goto :goto_5
+    return-wide p0
 
     :cond_a
     iget-object p1, p0, Landroidx/constraintlayout/core/widgets/analyzer/RunGroup;->firstRun:Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;
@@ -809,9 +813,6 @@
     iget p0, p0, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->margin:I
 
     goto :goto_4
-
-    :goto_5
-    return-wide p1
 .end method
 
 .method public defineTerminalWidgets(ZZ)V

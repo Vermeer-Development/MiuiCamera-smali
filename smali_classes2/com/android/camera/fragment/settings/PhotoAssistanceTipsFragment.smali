@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public final Ug()V
+.method public final fh()V
     .locals 1
 
     iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
@@ -24,16 +24,16 @@
     return-void
 .end method
 
-.method public final Wc()V
+.method public final id()V
     .locals 7
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->I7()Z
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->K7()Z
 
     move-result v0
 
@@ -41,11 +41,11 @@
 
     iget-object v2, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
-    sget-boolean v0, LG7/c;->c:Z
+    sget-boolean v0, LI7/d;->c:Z
 
     if-eqz v0, :cond_0
 
-    const v0, 0x7f140a86
+    const v0, 0x7f140b5d
 
     :goto_0
     move v6, v0
@@ -53,20 +53,20 @@
     goto :goto_1
 
     :cond_0
-    const v0, 0x7f140ca0
+    const v0, 0x7f140d84
 
     goto :goto_0
 
     :goto_1
     const/4 v4, 0x0
 
-    const v5, 0x7f140ca1
+    const v5, 0x7f140d86
 
     const-string v3, "pref_camera_lying_tip_switch_key"
 
     move-object v1, p0
 
-    invoke-virtual/range {v1 .. v6}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZII)Landroidx/preference/CheckBoxPreference;
+    invoke-virtual/range {v1 .. v6}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Tc(Landroidx/preference/PreferenceGroup;Ljava/lang/String;ZII)Landroidx/preference/CheckBoxPreference;
 
     :cond_1
     return-void
@@ -90,10 +90,10 @@
     return p0
 .end method
 
-.method public final sf()I
+.method public final uf()I
     .locals 0
 
-    const p0, 0x7f140afb
+    const p0, 0x7f140bd2
 
     return p0
 .end method

@@ -186,14 +186,13 @@
 
     iget p0, p0, Lcom/google/android/exoplayer2/extractor/VorbisUtil$VorbisIdHeader;->blockSize0:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-object p0, p1, Lcom/google/android/exoplayer2/extractor/ogg/VorbisReader$VorbisSetup;->idHeader:Lcom/google/android/exoplayer2/extractor/VorbisUtil$VorbisIdHeader;
 
     iget p0, p0, Lcom/google/android/exoplayer2/extractor/VorbisUtil$VorbisIdHeader;->blockSize1:I
 
-    :goto_0
     return p0
 .end method
 
@@ -340,13 +339,6 @@
         value = {
             Ljava/io/IOException;
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNullIf;
-        expression = {
-            "#3.format"
-        }
-        result = false
     .end annotation
 
     iget-object p2, p0, Lcom/google/android/exoplayer2/extractor/ogg/VorbisReader;->vorbisSetup:Lcom/google/android/exoplayer2/extractor/ogg/VorbisReader$VorbisSetup;
@@ -526,13 +518,11 @@
 
     move-result v5
 
-    new-instance p0, Lcom/google/android/exoplayer2/extractor/ogg/VorbisReader$VorbisSetup;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/extractor/ogg/VorbisReader$VorbisSetup;
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/extractor/ogg/VorbisReader$VorbisSetup;-><init>(Lcom/google/android/exoplayer2/extractor/VorbisUtil$VorbisIdHeader;Lcom/google/android/exoplayer2/extractor/VorbisUtil$CommentHeader;[B[Lcom/google/android/exoplayer2/extractor/VorbisUtil$Mode;I)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public reset(Z)V

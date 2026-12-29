@@ -3,24 +3,28 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic b:I
+
+.field public final synthetic c:Lkotlin/jvm/internal/z;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(IILkotlin/jvm/internal/z;)V
     .locals 0
 
-    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->a:I
-
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->b:Ljava/lang/Object;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->a:I
+
+    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->b:I
+
+    iput-object p3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->c:Lkotlin/jvm/internal/z;
 
     return-void
 .end method
@@ -30,81 +34,17 @@
 .method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 2
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->a:I
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->c:Lkotlin/jvm/internal/z;
 
-    packed-switch v0, :pswitch_data_0
+    check-cast p1, Ld0/w;
 
-    check-cast p1, Ljava/io/File;
+    iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->a:I
 
-    const-string v0, "it"
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->b:I
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->b:Ljava/lang/Object;
-
-    check-cast p0, Ljava/io/File;
-
-    invoke-virtual {p1, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result p0
-
-    xor-int/lit8 p0, p0, 0x1
-
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-static {v1, p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/TopEditorHelperKt;->b(IILkotlin/jvm/internal/z;Ld0/w;)Lnf/x;
 
     move-result-object p0
 
     return-object p0
-
-    :pswitch_0
-    check-cast p1, Lcom/xiaomi/camera/upgrade/UpgradeBean;
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v0
-
-    const-string p1, "<this>"
-
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->b:Ljava/lang/Object;
-
-    check-cast p0, Landroid/content/SharedPreferences;
-
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-interface {p0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
-    move-result-object p0
-
-    const-string p1, "editor"
-
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string/jumbo p1, "update_last_delay_date"
-
-    invoke-interface {p0, p1, v0, v1}, Landroid/content/SharedPreferences$Editor;->putLong(Ljava/lang/String;J)Landroid/content/SharedPreferences$Editor;
-
-    invoke-interface {p0}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    sget-object p0, Lkf/A;->a:Lkf/A;
-
-    return-object p0
-
-    :pswitch_1
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/a;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;
-
-    check-cast p1, Lb0/x;
-
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;->Ff(Lcom/android/camera2/compat/theme/custom/mm/top/editor/FragmentTopEditor;Lb0/x;)Ljava/util/List;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

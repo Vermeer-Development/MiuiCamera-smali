@@ -59,7 +59,7 @@
 
     const-string v0, "_chars"
 
-    invoke-static {p0, v0}, LA/T;->e(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LM4/w;->g(ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -146,13 +146,10 @@
 
     if-nez p0, :cond_3
 
-    goto :goto_0
+    return v0
 
     :cond_3
-    move v0, v1
-
-    :goto_0
-    return v0
+    return v1
 
     :cond_4
     iget-object p1, p1, Landroidx/core/content/LocusIdCompat;->mId:Ljava/lang/String;
@@ -229,7 +226,7 @@
 
     const-string v1, "]"
 
-    invoke-static {v0, p0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

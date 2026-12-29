@@ -107,7 +107,7 @@
 
     iput-boolean v1, p1, Lmiuix/internal/widget/ArrowActionSheet;->f:Z
 
-    goto :goto_2
+    return-void
 
     :cond_4
     instance-of p0, p1, Lmiuix/internal/widget/AlertActionSheet;
@@ -119,6 +119,5 @@
     iput-boolean v1, p1, Lmiuix/internal/widget/AlertActionSheet;->l:Z
 
     :cond_5
-    :goto_2
     return-void
 .end method

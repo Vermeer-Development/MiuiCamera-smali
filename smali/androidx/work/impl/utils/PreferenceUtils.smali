@@ -105,15 +105,21 @@
 
     const-string v4, "last_cancel_all_time_ms"
 
-    if-nez v3, :cond_0
+    if-nez v3, :cond_1
 
     invoke-interface {p0, v4}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_2
+    if-eqz v3, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     const-wide/16 v5, 0x0
 
     invoke-interface {p0, v4, v5, v6}, Landroid/content/SharedPreferences;->getLong(Ljava/lang/String;J)J
@@ -124,11 +130,11 @@
 
     move-result v2
 
-    if-eqz v2, :cond_1
+    if-eqz v2, :cond_2
 
     const-wide/16 v5, 0x1
 
-    :cond_1
+    :cond_2
     invoke-interface {p1}, Landroidx/sqlite/db/SupportSQLiteDatabase;->beginTransaction()V
 
     :try_start_0
@@ -168,7 +174,6 @@
 
     invoke-interface {p1}, Landroidx/sqlite/db/SupportSQLiteDatabase;->endTransaction()V
 
-    :cond_2
     return-void
 
     :catchall_0
@@ -202,12 +207,11 @@
 
     move-result-wide v0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     const-wide/16 v0, 0x0
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -237,13 +241,13 @@
 
     move-result-object p0
 
-    new-instance v0, LKa/k;
+    new-instance v0, LQ1/r;
 
     const/4 v1, 0x2
 
-    invoke-direct {v0, v1}, LKa/k;-><init>(I)V
+    invoke-direct {v0, v1}, LQ1/r;-><init>(I)V
 
-    invoke-static {p0, v0}, Landroidx/lifecycle/Transformations;->map(Landroidx/lifecycle/LiveData;Lzf/l;)Landroidx/lifecycle/LiveData;
+    invoke-static {p0, v0}, Landroidx/lifecycle/Transformations;->map(Landroidx/lifecycle/LiveData;LCf/l;)Landroidx/lifecycle/LiveData;
 
     move-result-object p0
 
@@ -308,12 +312,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

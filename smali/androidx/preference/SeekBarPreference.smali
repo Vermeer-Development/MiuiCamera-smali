@@ -699,7 +699,7 @@
 
     invoke-direct {p0, v1, p1}, Landroidx/preference/SeekBarPreference;->setValueInternal(IZ)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget v0, p0, Landroidx/preference/SeekBarPreference;->mSeekBarValue:I
@@ -715,7 +715,6 @@
     invoke-virtual {p0, p1}, Landroidx/preference/SeekBarPreference;->updateLabelValue(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

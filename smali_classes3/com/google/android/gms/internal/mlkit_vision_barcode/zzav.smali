@@ -120,10 +120,6 @@
 
 .method public final zza(Ljava/lang/Object;)Lcom/google/android/gms/internal/mlkit_vision_barcode/zzav;
     .locals 2
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzat;
 

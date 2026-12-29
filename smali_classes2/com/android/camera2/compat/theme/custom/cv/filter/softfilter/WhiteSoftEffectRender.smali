@@ -28,10 +28,10 @@
 
 
 # direct methods
-.method public constructor <init>(Lp6/g;I)V
+.method public constructor <init>(Lr6/g;I)V
     .locals 1
 
-    invoke-direct {p0, p1, p2}, Lcom/android/camera/effect/renders/k;-><init>(Lp6/g;I)V
+    invoke-direct {p0, p1, p2}, Lcom/android/camera/effect/renders/k;-><init>(Lr6/g;I)V
 
     const/4 p1, 0x7
 
@@ -170,10 +170,10 @@
     return-void
 .end method
 
-.method public draw(LQ0/b;)Z
+.method public draw(LS0/b;)Z
     .locals 4
 
-    iget v0, p1, LQ0/b;->a:I
+    iget v0, p1, LS0/b;->a:I
 
     invoke-virtual {p0, v0}, Lcom/android/camera/effect/renders/r;->isAttriSupported(I)Z
 
@@ -186,7 +186,7 @@
     return v1
 
     :cond_0
-    iget v0, p1, LQ0/b;->a:I
+    iget v0, p1, LS0/b;->a:I
 
     const/4 v2, 0x5
 
@@ -203,41 +203,41 @@
     :cond_1
     iput-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
 
-    check-cast p1, LQ0/g;
+    check-cast p1, LS0/g;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->drawIntTexture(LQ0/g;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->drawIntTexture(LS0/g;)V
 
     goto :goto_0
 
     :cond_2
     iput-boolean v3, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
 
-    check-cast p1, LQ0/c;
+    check-cast p1, LS0/c;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->drawBasicTexture(LQ0/c;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->drawBasicTexture(LS0/c;)V
 
     :goto_0
     return v3
 .end method
 
-.method public drawBasicTexture(LQ0/c;)V
+.method public drawBasicTexture(LS0/c;)V
     .locals 10
 
-    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    check-cast v0, Lp6/a;
+    check-cast v0, Lr6/a;
 
-    iget-object v0, v0, Lp6/a;->c:LP0/f;
+    iget-object v0, v0, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {v0}, LP0/f;->d()V
+    invoke-virtual {v0}, LR0/g;->d()V
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mSamplingProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;
 
     iget-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
 
-    iget-object v2, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v2, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    invoke-virtual {v0, p1, v1, v2}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->getAvgBright(LQ0/b;ZLp6/g;)F
+    invoke-virtual {v0, p1, v1, v2}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->getAvgBright(LS0/b;ZLr6/g;)F
 
     move-result v7
 
@@ -245,7 +245,7 @@
 
     iget-boolean v5, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
 
-    iget-object v6, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v6, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
     const/4 v8, 0x1
 
@@ -253,71 +253,71 @@
 
     move-object v4, p1
 
-    invoke-virtual/range {v3 .. v9}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/WhiteHighLightProgram;->highLightPass(LQ0/b;ZLp6/g;FIF)V
+    invoke-virtual/range {v3 .. v9}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/WhiteHighLightProgram;->highLightPass(LS0/b;ZLr6/g;FIF)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mDownBlurProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/DownBlurProgram;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mDownBlurProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/DownBlurProgram;
 
-    iget-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
+    iget-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
 
-    iget-object v2, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v1, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    invoke-virtual {v0, p1, v1, v2}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/DownBlurProgram;->downBlurPass(LQ0/b;ZLp6/g;)V
+    invoke-virtual {p1, v4, v0, v1}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/DownBlurProgram;->downBlurPass(LS0/b;ZLr6/g;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mUpBlurProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/UpBlurProgram;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mUpBlurProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/UpBlurProgram;
 
-    iget-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
+    iget-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
 
-    iget-object v2, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v1, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    invoke-virtual {v0, p1, v1, v2}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/UpBlurProgram;->upBlurPass(LQ0/b;ZLp6/g;)V
+    invoke-virtual {p1, v4, v0, v1}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/UpBlurProgram;->upBlurPass(LS0/b;ZLr6/g;)V
 
-    iget v0, p1, LQ0/c;->g:I
+    iget p1, v4, LS0/c;->g:I
 
-    invoke-static {v0}, Lcom/xiaomi/gl/MIGL;->glBindFramebuffer(I)V
+    invoke-static {p1}, Lcom/xiaomi/gl/MIGL;->glBindFramebuffer(I)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mWhiteFilterColorProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/WhiteFilterColorProgram;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mWhiteFilterColorProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/WhiteFilterColorProgram;
 
-    iget-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
+    iget-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
 
-    iget-object v2, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v1, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mTextureIds:[I
+    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mTextureIds:[I
 
-    const/4 v4, 0x6
+    const/4 v3, 0x6
 
-    aget v3, v3, v4
+    aget v2, v2, v3
 
-    invoke-virtual {v0, p1, v1, v2, v3}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/WhiteFilterColorProgram;->filterPass(LQ0/b;ZLp6/g;I)V
+    invoke-virtual {p1, v4, v0, v1, v2}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/WhiteFilterColorProgram;->filterPass(LS0/b;ZLr6/g;I)V
 
-    iget-object p0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object p0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    check-cast p0, Lp6/a;
+    check-cast p0, Lr6/a;
 
-    iget-object p0, p0, Lp6/a;->c:LP0/f;
+    iget-object p0, p0, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {p0}, LP0/f;->c()V
+    invoke-virtual {p0}, LR0/g;->c()V
 
     return-void
 .end method
 
-.method public drawIntTexture(LQ0/g;)V
+.method public drawIntTexture(LS0/g;)V
     .locals 10
 
-    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    check-cast v0, Lp6/a;
+    check-cast v0, Lr6/a;
 
-    iget-object v0, v0, Lp6/a;->c:LP0/f;
+    iget-object v0, v0, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {v0}, LP0/f;->d()V
+    invoke-virtual {v0}, LR0/g;->d()V
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mSamplingProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;
 
     iget-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
 
-    iget-object v2, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v2, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    invoke-virtual {v0, p1, v1, v2}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->getAvgBright(LQ0/b;ZLp6/g;)F
+    invoke-virtual {v0, p1, v1, v2}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/SamplingProgram;->getAvgBright(LS0/b;ZLr6/g;)F
 
     move-result v7
 
@@ -325,7 +325,7 @@
 
     iget-boolean v5, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
 
-    iget-object v6, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v6, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
     const/4 v8, 0x1
 
@@ -333,49 +333,49 @@
 
     move-object v4, p1
 
-    invoke-virtual/range {v3 .. v9}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/WhiteHighLightProgram;->highLightPass(LQ0/b;ZLp6/g;FIF)V
+    invoke-virtual/range {v3 .. v9}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/WhiteHighLightProgram;->highLightPass(LS0/b;ZLr6/g;FIF)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mDownBlurProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/DownBlurProgram;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mDownBlurProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/DownBlurProgram;
 
-    iget-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
+    iget-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
 
-    iget-object v2, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v1, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    invoke-virtual {v0, p1, v1, v2}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/DownBlurProgram;->downBlurPass(LQ0/b;ZLp6/g;)V
+    invoke-virtual {p1, v4, v0, v1}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/DownBlurProgram;->downBlurPass(LS0/b;ZLr6/g;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mUpBlurProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/UpBlurProgram;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mUpBlurProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/UpBlurProgram;
 
-    iget-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
+    iget-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
 
-    iget-object v2, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v1, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    invoke-virtual {v0, p1, v1, v2}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/UpBlurProgram;->upBlurPass(LQ0/b;ZLp6/g;)V
+    invoke-virtual {p1, v4, v0, v1}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/UpBlurProgram;->upBlurPass(LS0/b;ZLr6/g;)V
 
-    iget v0, p1, LQ0/g;->f:I
+    iget p1, v4, LS0/g;->f:I
 
-    invoke-static {v0}, Lcom/xiaomi/gl/MIGL;->glBindFramebuffer(I)V
+    invoke-static {p1}, Lcom/xiaomi/gl/MIGL;->glBindFramebuffer(I)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mWhiteFilterColorProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/WhiteFilterColorProgram;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mWhiteFilterColorProgram:Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/WhiteFilterColorProgram;
 
-    iget-boolean v1, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
+    iget-boolean v0, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mIsBasicTexture:Z
 
-    iget-object v2, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object v1, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mTextureIds:[I
+    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/WhiteSoftEffectRender;->mTextureIds:[I
 
-    const/4 v4, 0x6
+    const/4 v3, 0x6
 
-    aget v3, v3, v4
+    aget v2, v2, v3
 
-    invoke-virtual {v0, p1, v1, v2, v3}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/WhiteFilterColorProgram;->filterPass(LQ0/b;ZLp6/g;I)V
+    invoke-virtual {p1, v4, v0, v1, v2}, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/WhiteFilterColorProgram;->filterPass(LS0/b;ZLr6/g;I)V
 
-    iget-object p0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lp6/g;
+    iget-object p0, p0, Lcom/android/camera/effect/renders/n;->mGLCanvas:Lr6/g;
 
-    check-cast p0, Lp6/a;
+    check-cast p0, Lr6/a;
 
-    iget-object p0, p0, Lp6/a;->c:LP0/f;
+    iget-object p0, p0, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {p0}, LP0/f;->c()V
+    invoke-virtual {p0}, LR0/g;->c()V
 
     return-void
 .end method

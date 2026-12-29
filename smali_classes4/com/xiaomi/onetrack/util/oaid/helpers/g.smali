@@ -82,7 +82,7 @@
 
 # virtual methods
 .method public a(Landroid/content/Context;)Ljava/lang/String;
-    .locals 7
+    .locals 8
 
     .line 1
     const-string v0, "content://com.meizu.flyme.openidsdk/"
@@ -92,7 +92,7 @@
     move-result-object v2
 
     .line 2
-    const-string v0, ""
+    const-string v7, ""
 
     .line 3
     invoke-virtual {p1}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
@@ -120,21 +120,22 @@
     .line 5
     invoke-direct {p0, p1}, Lcom/xiaomi/onetrack/util/oaid/helpers/g;->a(Landroid/database/Cursor;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v7
 
     .line 6
     invoke-interface {p1}, Landroid/database/Cursor;->close()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-object v7
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 7
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_0
-    return-object v0
+    return-object v7
 .end method

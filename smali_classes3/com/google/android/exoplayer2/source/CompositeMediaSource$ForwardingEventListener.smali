@@ -201,7 +201,7 @@
     return-object p1
 
     :cond_0
-    new-instance p0, Lcom/google/android/exoplayer2/source/MediaLoadData;
+    new-instance v4, Lcom/google/android/exoplayer2/source/MediaLoadData;
 
     iget v5, p1, Lcom/google/android/exoplayer2/source/MediaLoadData;->dataType:I
 
@@ -213,11 +213,9 @@
 
     iget-object v9, p1, Lcom/google/android/exoplayer2/source/MediaLoadData;->trackSelectionData:Ljava/lang/Object;
 
-    move-object v4, p0
-
     invoke-direct/range {v4 .. v13}, Lcom/google/android/exoplayer2/source/MediaLoadData;-><init>(IILcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJ)V
 
-    return-object p0
+    return-object v4
 .end method
 
 

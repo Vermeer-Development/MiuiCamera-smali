@@ -347,7 +347,7 @@
     iput-object v0, p0, Landroidx/core/app/NotificationCompat$WearableExtender;->mDisplayIntent:Landroid/app/PendingIntent;
 
     .line 26
-    const-string v0, "pages"
+    const-string/jumbo v0, "pages"
 
     invoke-static {p1, v0}, Landroidx/core/app/NotificationCompat;->getNotificationArrayFromBundle(Landroid/os/Bundle;Ljava/lang/String;)[Landroid/app/Notification;
 
@@ -586,7 +586,7 @@
 
     iput p1, p0, Landroidx/core/app/NotificationCompat$WearableExtender;->mFlags:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget p2, p0, Landroidx/core/app/NotificationCompat$WearableExtender;->mFlags:I
@@ -597,7 +597,6 @@
 
     iput p1, p0, Landroidx/core/app/NotificationCompat$WearableExtender;->mFlags:I
 
-    :goto_0
     return-void
 .end method
 
@@ -936,7 +935,7 @@
 
     check-cast v1, [Landroid/os/Parcelable;
 
-    const-string v2, "pages"
+    const-string/jumbo v2, "pages"
 
     invoke-virtual {v0, v2, v1}, Landroid/os/Bundle;->putParcelableArray(Ljava/lang/String;[Landroid/os/Parcelable;)V
 
@@ -1129,13 +1128,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public getCustomContentHeight()I
@@ -1204,12 +1202,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1226,12 +1223,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1246,12 +1242,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1268,12 +1263,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1300,12 +1294,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1342,12 +1335,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

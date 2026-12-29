@@ -24,229 +24,241 @@
 
 # virtual methods
 .method public final get()Ljava/lang/Object;
-    .locals 0
+    .locals 1
 
     iget p0, p0, Lcom/xiaomi/camera/imagecodec/a;->a:I
 
     packed-switch p0, :pswitch_data_0
 
-    sget-object p0, Ln6/J;->a:Ln6/K;
+    sget-object p0, Lp6/l;->a:Lp6/K;
 
-    const-string p0, "xiaomi.supernight.checker"
+    const-string p0, "com.mediatek.control.capture.hintForIspFrameTuningIndex"
 
     return-object p0
 
     :pswitch_0
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sget-object p0, Lp6/l;->a:Lp6/K;
 
-    const-string p0, "xiaomi.pro.video.histogram.stats.enabled"
+    const-string p0, "xiaomi.remosaic.enabled"
 
     return-object p0
 
     :pswitch_1
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sget-object p0, Lp6/l;->a:Lp6/K;
 
-    const-string p0, "com.mediatek.3afeature.aeMeteringMode"
+    const-string p0, "xiaomi.ai.asd.sceneApplied"
 
     return-object p0
 
     :pswitch_2
-    invoke-static {}, LZ5/N;->m()Z
+    sget-object p0, Lp6/l;->a:Lp6/K;
 
-    move-result p0
+    const-string p0, "xiaomi.mivi.supernight.mode"
 
-    if-eqz p0, :cond_0
-
-    const-string p0, "com.qti.stats.internal.perFrame.AEBracketMode"
-
-    goto :goto_0
-
-    :cond_0
-    const-string p0, "org.codeaurora.qcamera3.ae_bracket.mode"
-
-    :goto_0
     return-object p0
 
     :pswitch_3
-    sget-boolean p0, LG7/c;->i:Z
+    sget-object p0, Lp6/l;->a:Lp6/K;
 
-    if-eqz p0, :cond_1
+    const-string p0, "com.xiaomi.saliency.afDetected"
 
-    const-string p0, "com.mediatek.ispfeature.controlTemperatureLevel"
-
-    goto :goto_1
-
-    :cond_1
-    const-string p0, "com.xiaomi.customcolortemperature.customtemperatureLevel"
-
-    :goto_1
     return-object p0
 
     :pswitch_4
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sget-object p0, Lp6/l;->a:Lp6/K;
 
-    const-string p0, "xiaomi.beauty.pupilLineRatio"
+    const-string p0, "xiaomi.beauty.hairPuffyRatio"
 
     return-object p0
 
     :pswitch_5
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sget-object p0, Lp6/l;->a:Lp6/K;
 
-    const-string p0, "xiaomi.beauty.noseRatio"
+    const-string p0, "xiaomi.colorRetention.frontEnable"
 
     return-object p0
 
     :pswitch_6
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sget-object p0, Lp6/l;->a:Lp6/K;
 
-    const-string p0, "xiaomi.dyvideo.aeRegion"
+    const-string p0, "com.xiaomi.ext.control.liteGallery.status"
 
     return-object p0
 
     :pswitch_7
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sget-object p0, Lp6/l;->a:Lp6/K;
 
-    const-string p0, "com.xiaomi.sessionparams.BokehMode"
+    const-string p0, "xiaomi.mfnr.frameNum"
 
     return-object p0
 
     :pswitch_8
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sget-object p0, Lp6/l;->a:Lp6/K;
 
-    const-string p0, "com.xiaomi.camera.captureSat.isTimedContinuousCapture"
+    const-string p0, "com.mediatek.control.capture.preCollectEnable"
 
     return-object p0
 
     :pswitch_9
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sget-object p0, Lp6/l;->a:Lp6/K;
 
-    const-string p0, "com.xiaomi.snapshot.isPureSnapshot"
+    const-string p0, "xiaomi.parallelpostsnapshot.masterCameraID"
 
     return-object p0
 
     :pswitch_a
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sget-object p0, Lp6/l;->a:Lp6/K;
 
-    const-string p0, "xiaomi.motiondetection.enabled"
+    const-string p0, "xiaomi.hdr.sr.enabled"
 
     return-object p0
 
     :pswitch_b
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sget-object p0, Lp6/j;->a:Lp6/K;
 
-    const-string p0, "xiaomi.snapshot.isParallelSnapshot"
+    const-string p0, "com.mediatek.configure.setting.initrequest"
 
     return-object p0
 
     :pswitch_c
-    sget-object p0, Ln6/l;->a:Ln6/K;
+    sget-object p0, Lp6/j;->a:Lp6/K;
 
-    const-string p0, "xiaomi.flash.mode"
+    const-string p0, "com.xiaomi.sessionparams.processId"
 
     return-object p0
 
     :pswitch_d
-    sget-object p0, Ln6/j;->a:Ln6/K;
+    sget-object p0, Lp6/h;->a:Lp6/K;
 
-    const-string p0, "xiaomi.video.cinelook.enabled"
+    const-string p0, "com.xiaomi.streamingfeature.availablehFrontMaxResolutions"
 
     return-object p0
 
     :pswitch_e
-    sget-object p0, Ln6/j;->a:Ln6/K;
+    sget-object p0, Lp6/h;->a:Lp6/K;
 
-    const-string p0, "com.xiaomi.cinematicIntellTruck.FeatureEnable"
+    const-string p0, "com.xiaomi.camera.supportedfeatures.aiportraitdeblur"
 
     return-object p0
 
     :pswitch_f
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-object p0, Lp6/h;->a:Lp6/K;
 
-    const-string p0, "com.xiaomi.capabilities.MasterFilter.quality"
+    const-string p0, "com.xiaomi.videosat.supportedRange"
 
     return-object p0
 
     :pswitch_10
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-object p0, Lp6/h;->a:Lp6/K;
 
-    const-string p0, "com.xiaomi.camera.supportedfeatures.beautyMakeup"
+    const-string p0, "xiaomi.camera.bokehinfo.masterCameraId1X"
 
     return-object p0
 
     :pswitch_11
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-object p0, Lp6/h;->a:Lp6/K;
 
-    const-string p0, "xiaomi.camera.bokehinfo.masterOptimalSize1X"
+    const-string p0, "com.xiaomi.camera.supportedfeatures.colorenhancement"
 
     return-object p0
 
     :pswitch_12
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-boolean p0, LI7/d;->i:Z
 
-    const-string p0, "com.xiaomi.camera.supportedfeatures.videoColorRetentionFront"
+    if-eqz p0, :cond_0
 
+    const-string p0, "com.xiaomi.ai.misd.MiAlgoAsdVersion"
+
+    goto :goto_0
+
+    :cond_0
+    const-string p0, "xiaomi.ai.misd.MiAlgoAsdVersion"
+
+    :goto_0
     return-object p0
 
     :pswitch_13
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-boolean p0, LI7/d;->i:Z
 
-    const-string p0, "com.xiaomi.camera.supportedfeatures.videomimovie"
+    if-eqz p0, :cond_1
+
+    const-string p0, "com."
+
+    goto :goto_1
+
+    :cond_1
+    const-string p0, ""
+
+    :goto_1
+    const-string v0, "xiaomi.capabilities.videoStabilization.30fpsDynamicSupported"
+
+    invoke-virtual {p0, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
 
     return-object p0
 
     :pswitch_14
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-object p0, Lp6/h;->a:Lp6/K;
 
-    const-string p0, "com.mediatek.control.capture.ispMetaSizeForYuv"
+    const-string p0, "xiaomi.adjustSoftlight.colorawb.value"
 
     return-object p0
 
     :pswitch_15
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-object p0, Lp6/h;->a:Lp6/K;
 
-    const-string p0, "com.xiaomi.camera.videosat.secondScreenZoomRange"
+    const-string p0, "com.xiaomi.camera.videoMode.unSupportVideoSnapshot"
 
     return-object p0
 
     :pswitch_16
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-object p0, Lp6/h;->a:Lp6/K;
 
-    const-string p0, "com.xiaomi.camera.supportedfeatures.supportVideoLofic"
+    const-string p0, "com.xiaomi.docMode.macroDisable"
 
     return-object p0
 
     :pswitch_17
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-object p0, Lp6/h;->a:Lp6/K;
 
-    const-string p0, "com.xiaomi.camera.supportedfeatures.videobeautyeis"
+    const-string p0, "com.xiaomi.device.capabilities.3AFeaturesMask"
 
     return-object p0
 
     :pswitch_18
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-object p0, Lp6/h;->a:Lp6/K;
 
-    const-string p0, "com.xiaomi.teleFallback.isSupported"
+    const-string p0, "com.xiaomi.stats_struct_size.AECExposureDataSize"
 
     return-object p0
 
     :pswitch_19
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-boolean p0, LI7/d;->i:Z
 
-    const-string p0, "xiaomi.smoothTransition.nearRangeMode"
+    if-eqz p0, :cond_2
 
+    const-string p0, "com.xiaomi.scaler.availableStreamConfigurations"
+
+    goto :goto_2
+
+    :cond_2
+    const-string p0, "xiaomi.scaler.availableStreamConfigurations"
+
+    :goto_2
     return-object p0
 
     :pswitch_1a
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-object p0, Lp6/h;->a:Lp6/K;
 
-    const-string p0, "com.xiaomi.camera.supportedfeatures.bokehRelightModes"
+    const-string p0, "com.xiaomi.capturefusion.auxsensorId"
 
     return-object p0
 
     :pswitch_1b
-    sget-object p0, Ln6/h;->a:Ln6/K;
+    sget-object p0, Lf5/h;->a:Lp6/K;
 
-    const-string p0, "com.xiaomi.camera.supportedfeatures.bokehRelightVerion"
+    const-string p0, "com.xiaomi.cinematicIntellFocus.LockFocus"
 
     return-object p0
 
@@ -256,8 +268,6 @@
     move-result-object p0
 
     return-object p0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x0

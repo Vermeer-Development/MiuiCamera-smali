@@ -133,7 +133,7 @@
 .end method
 
 .method private loadWithExceptionList(Lcom/bumptech/glide/load/data/DataRewinder;Lcom/bumptech/glide/load/Options;IILcom/bumptech/glide/load/engine/DecodePath$DecodeCallback;Ljava/util/List;)Lcom/bumptech/glide/load/engine/Resource;
-    .locals 12
+    .locals 11
     .param p2    # Lcom/bumptech/glide/load/Options;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -161,93 +161,89 @@
         }
     .end annotation
 
-    move-object v1, p0
+    move-object/from16 v1, p6
 
-    move-object/from16 v2, p6
-
-    iget-object v0, v1, Lcom/bumptech/glide/load/engine/LoadPath;->decodePaths:Ljava/util/List;
+    iget-object v0, p0, Lcom/bumptech/glide/load/engine/LoadPath;->decodePaths:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->size()I
 
-    move-result v3
+    move-result v2
 
     const/4 v0, 0x0
 
-    const/4 v4, 0x0
+    const/4 v3, 0x0
 
-    move v5, v4
+    move v4, v3
 
-    move-object v4, v0
+    move-object v3, v0
 
     :goto_0
-    if-ge v5, v3, :cond_1
+    if-ge v4, v2, :cond_1
 
-    iget-object v0, v1, Lcom/bumptech/glide/load/engine/LoadPath;->decodePaths:Ljava/util/List;
+    iget-object v0, p0, Lcom/bumptech/glide/load/engine/LoadPath;->decodePaths:Ljava/util/List;
 
-    invoke-interface {v0, v5}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v0, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
-    move-object v6, v0
+    move-object v5, v0
 
-    check-cast v6, Lcom/bumptech/glide/load/engine/DecodePath;
+    check-cast v5, Lcom/bumptech/glide/load/engine/DecodePath;
 
-    move-object v7, p1
+    move-object v6, p1
 
-    move v8, p3
+    move-object v9, p2
 
-    move/from16 v9, p4
+    move v7, p3
 
-    move-object v10, p2
+    move v8, p4
 
-    move-object/from16 v11, p5
+    move-object/from16 v10, p5
 
     :try_start_0
-    invoke-virtual/range {v6 .. v11}, Lcom/bumptech/glide/load/engine/DecodePath;->decode(Lcom/bumptech/glide/load/data/DataRewinder;IILcom/bumptech/glide/load/Options;Lcom/bumptech/glide/load/engine/DecodePath$DecodeCallback;)Lcom/bumptech/glide/load/engine/Resource;
+    invoke-virtual/range {v5 .. v10}, Lcom/bumptech/glide/load/engine/DecodePath;->decode(Lcom/bumptech/glide/load/data/DataRewinder;IILcom/bumptech/glide/load/Options;Lcom/bumptech/glide/load/engine/DecodePath$DecodeCallback;)Lcom/bumptech/glide/load/engine/Resource;
 
     move-result-object v0
     :try_end_0
     .catch Lcom/bumptech/glide/load/engine/GlideException; {:try_start_0 .. :try_end_0} :catch_0
 
-    move-object v4, v0
+    move-object v3, v0
 
     goto :goto_1
 
     :catch_0
     move-exception v0
 
-    move-object v6, v0
-
-    invoke-interface {v2, v6}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+    invoke-interface {v1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :goto_1
-    if-eqz v4, :cond_0
+    if-eqz v3, :cond_0
 
     goto :goto_2
 
     :cond_0
-    add-int/lit8 v5, v5, 0x1
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_0
 
     :cond_1
     :goto_2
-    if-eqz v4, :cond_2
+    if-eqz v3, :cond_2
 
-    return-object v4
+    return-object v3
 
     :cond_2
-    new-instance v0, Lcom/bumptech/glide/load/engine/GlideException;
+    new-instance p1, Lcom/bumptech/glide/load/engine/GlideException;
 
-    iget-object v1, v1, Lcom/bumptech/glide/load/engine/LoadPath;->failureMessage:Ljava/lang/String;
+    iget-object p0, p0, Lcom/bumptech/glide/load/engine/LoadPath;->failureMessage:Ljava/lang/String;
 
-    new-instance v3, Ljava/util/ArrayList;
+    new-instance p2, Ljava/util/ArrayList;
 
-    invoke-direct {v3, v2}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    invoke-direct {p2, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    invoke-direct {v0, v1, v3}, Lcom/bumptech/glide/load/engine/GlideException;-><init>(Ljava/lang/String;Ljava/util/List;)V
+    invoke-direct {p1, p0, p2}, Lcom/bumptech/glide/load/engine/GlideException;-><init>(Ljava/lang/String;Ljava/util/List;)V
 
-    throw v0
+    throw p1
 .end method
 
 
@@ -303,7 +299,9 @@
 
     move-result-object v0
 
-    check-cast v0, Ljava/util/List;
+    move-object v7, v0
+
+    check-cast v7, Ljava/util/List;
 
     move-object v1, p0
 
@@ -317,29 +315,29 @@
 
     move-object v6, p5
 
-    move-object v7, v0
-
     :try_start_0
     invoke-direct/range {v1 .. v7}, Lcom/bumptech/glide/load/engine/LoadPath;->loadWithExceptionList(Lcom/bumptech/glide/load/data/DataRewinder;Lcom/bumptech/glide/load/Options;IILcom/bumptech/glide/load/engine/DecodePath$DecodeCallback;Ljava/util/List;)Lcom/bumptech/glide/load/engine/Resource;
 
-    move-result-object p1
+    move-result-object p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    iget-object p0, p0, Lcom/bumptech/glide/load/engine/LoadPath;->listPool:Landroidx/core/util/Pools$Pool;
+    iget-object p1, v1, Lcom/bumptech/glide/load/engine/LoadPath;->listPool:Landroidx/core/util/Pools$Pool;
 
-    invoke-interface {p0, v0}, Landroidx/core/util/Pools$Pool;->release(Ljava/lang/Object;)Z
+    invoke-interface {p1, v7}, Landroidx/core/util/Pools$Pool;->release(Ljava/lang/Object;)Z
 
-    return-object p1
+    return-object p0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
 
-    iget-object p0, p0, Lcom/bumptech/glide/load/engine/LoadPath;->listPool:Landroidx/core/util/Pools$Pool;
+    move-object p0, v0
 
-    invoke-interface {p0, v0}, Landroidx/core/util/Pools$Pool;->release(Ljava/lang/Object;)Z
+    iget-object p1, v1, Lcom/bumptech/glide/load/engine/LoadPath;->listPool:Landroidx/core/util/Pools$Pool;
 
-    throw p1
+    invoke-interface {p1, v7}, Landroidx/core/util/Pools$Pool;->release(Ljava/lang/Object;)Z
+
+    throw p0
 .end method
 
 .method public toString()Ljava/lang/String;

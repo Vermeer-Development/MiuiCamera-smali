@@ -3,50 +3,58 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;
-
-.field public final synthetic b:I
-
-.field public final synthetic c:Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;
-
-.field public final synthetic d:Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+.field public final synthetic a:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;ILcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
+    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/v;->a:I
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/v;->a:Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;
-
-    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/v;->b:I
-
-    iput-object p3, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/v;->c:Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;
-
-    iput-object p4, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/v;->d:Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final accept(Ljava/lang/Object;)V
+    .locals 0
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/v;->c:Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/v;->a:I
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/v;->a:Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;
+    packed-switch p0, :pswitch_data_0
 
-    iget v2, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/v;->b:I
+    check-cast p1, LX3/d0;
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/v;->d:Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
-
-    invoke-static {v1, v2, v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;->gh(Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;ILcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspaceBottom;->mj(LX3/d0;)V
 
     return-void
+
+    :pswitch_0
+    check-cast p1, LX3/m;
+
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment;->oh(LX3/m;)V
+
+    return-void
+
+    :pswitch_1
+    check-cast p1, LX3/s0;
+
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$OnItemTouchListener;->d(LX3/s0;)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

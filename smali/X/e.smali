@@ -1,165 +1,69 @@
-.class public interface abstract LX/e;
-.super Ljava/lang/Object;
+.class public final LX/e;
+.super Lmj/g;
 .source "SourceFile"
 
 
-# annotations
-.annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-.end annotation
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Landroid/graphics/drawable/Drawable;
 
 
 # direct methods
-.method public static a(I)Ljava/lang/String;
+.method public synthetic constructor <init>(Landroid/graphics/drawable/Drawable;I)V
+    .locals 0
+
+    iput p2, p0, LX/e;->a:I
+
+    iput-object p1, p0, LX/e;->b:Landroid/graphics/drawable/Drawable;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getInterpolation(F)F
     .locals 1
 
-    if-eqz p0, :cond_2
+    iget v0, p0, LX/e;->a:I
 
-    const/4 v0, 0x1
+    packed-switch v0, :pswitch_data_0
 
-    if-eq p0, v0, :cond_1
+    invoke-super {p0, p1}, Lmj/g;->getInterpolation(F)F
 
-    const/4 v0, 0x2
+    move-result p1
 
-    if-eq p0, v0, :cond_0
+    iget-object p0, p0, LX/e;->b:Landroid/graphics/drawable/Drawable;
 
-    packed-switch p0, :pswitch_data_0
+    check-cast p0, Ln5/b;
 
-    packed-switch p0, :pswitch_data_1
+    iget-object v0, p0, Ln5/b;->d:Ln5/u;
 
-    packed-switch p0, :pswitch_data_2
+    invoke-virtual {v0, p1}, Ln5/u;->n(F)V
 
-    const-string/jumbo p0, "unknown"
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
-    return-object p0
+    return p1
 
     :pswitch_0
-    const-string p0, "EXTRA_SMART_CTRL_STUB"
+    invoke-super {p0, p1}, Lmj/g;->getInterpolation(F)F
 
-    return-object p0
+    move-result p1
 
-    :pswitch_1
-    const-string p0, "EXTRA_SCREEN_HINT_STUB"
+    iget-object p0, p0, LX/e;->b:Landroid/graphics/drawable/Drawable;
 
-    return-object p0
+    check-cast p0, LX/b;
 
-    :pswitch_2
-    const-string p0, "EXTRA_DEBUG_INFO_STUB"
+    iput p1, p0, LX/b;->k:F
 
-    return-object p0
+    invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
-    :pswitch_3
-    const-string p0, "EXTRA_GL_ROOT_COVER"
-
-    return-object p0
-
-    :pswitch_4
-    const-string p0, "HIGHER_LAYER"
-
-    return-object p0
-
-    :pswitch_5
-    const-string p0, "MID_LAYER"
-
-    return-object p0
-
-    :pswitch_6
-    const-string p0, "LOWER_LAYER"
-
-    return-object p0
-
-    :pswitch_7
-    const-string p0, "MENU_ROOT"
-
-    return-object p0
-
-    :pswitch_8
-    const-string p0, "EXTRA_TOP_BAR"
-
-    return-object p0
-
-    :pswitch_9
-    const-string p0, "TOP_ALERT"
-
-    return-object p0
-
-    :pswitch_a
-    const-string p0, "PREVIEW_ROOT"
-
-    return-object p0
-
-    :pswitch_b
-    const-string p0, "GALLERY"
-
-    return-object p0
-
-    :pswitch_c
-    const-string p0, "POST_VIEW"
-
-    return-object p0
-
-    :pswitch_d
-    const-string p0, "BEAUTY_PANEL"
-
-    return-object p0
-
-    :pswitch_e
-    const-string p0, "POPUP_TIPS"
-
-    return-object p0
-
-    :pswitch_f
-    const-string p0, "MAIN_CONTENT"
-
-    return-object p0
-
-    :pswitch_10
-    const-string p0, "DUAL_CAMERA"
-
-    return-object p0
-
-    :cond_0
-    const-string p0, "MODE_SELECTOR"
-
-    return-object p0
-
-    :cond_1
-    const-string p0, "CONTROL_BAR"
-
-    return-object p0
-
-    :cond_2
-    const-string p0, "ROOT"
-
-    return-object p0
-
-    nop
+    return p1
 
     :pswitch_data_0
-    .packed-switch 0x4
-        :pswitch_10
-        :pswitch_f
-        :pswitch_e
-        :pswitch_d
-        :pswitch_c
-        :pswitch_b
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-    .end packed-switch
-
-    :pswitch_data_1
-    .packed-switch 0x14
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-    .end packed-switch
-
-    :pswitch_data_2
-    .packed-switch 0x1e
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
+    .packed-switch 0x0
         :pswitch_0
     .end packed-switch
 .end method

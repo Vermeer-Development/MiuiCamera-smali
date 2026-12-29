@@ -46,7 +46,7 @@
         "requireMultiplexed",
         "callAcquirePooledConnection",
         "(Lokhttp3/Address;Lokhttp3/internal/connection/RealCall;Ljava/util/List;Z)Z",
-        "Lkf/A;",
+        "Lnf/x;",
         "put",
         "(Lokhttp3/internal/connection/RealConnection;)V",
         "connectionBecameIdle",
@@ -122,11 +122,11 @@
 .method public constructor <init>(Lokhttp3/internal/concurrent/TaskRunner;IJLjava/util/concurrent/TimeUnit;)V
     .locals 2
 
-    const-string/jumbo v0, "taskRunner"
+    const-string v0, "taskRunner"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "timeUnit"
+    const-string v0, "timeUnit"
 
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -421,7 +421,7 @@
     if-nez v1, :cond_1
 
     :goto_1
-    sget-object v1, Lkf/A;->a:Lkf/A;
+    sget-object v1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -523,7 +523,7 @@
     move-wide v5, v8
 
     :cond_1
-    sget-object v8, Lkf/A;->a:Lkf/A;
+    sget-object v8, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -736,7 +736,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_2
+    return p0
 
     :cond_3
     :goto_1
@@ -761,10 +761,7 @@
     invoke-virtual {p0}, Lokhttp3/internal/concurrent/TaskQueue;->cancelAll()V
 
     :cond_4
-    move p0, v0
-
-    :goto_2
-    return p0
+    return v0
 .end method
 
 .method public final connectionCount()I
@@ -893,7 +890,7 @@
 
     if-eqz v1, :cond_0
 
-    goto :goto_1
+    return v0
 
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -958,7 +955,6 @@
     throw p0
 
     :cond_3
-    :goto_1
     return v0
 .end method
 

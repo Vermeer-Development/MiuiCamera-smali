@@ -17,7 +17,7 @@
 
 
 # virtual methods
-.method public abstract apply(Lio/reactivex/Flowable;)LHj/b;
+.method public abstract apply(Lio/reactivex/Flowable;)LKj/b;
     .param p1    # Lio/reactivex/Flowable;
         .annotation build Lio/reactivex/annotations/NonNull;
         .end annotation
@@ -27,7 +27,7 @@
             "(",
             "Lio/reactivex/Flowable<",
             "TUpstream;>;)",
-            "LHj/b<",
+            "LKj/b<",
             "TDownstream;>;"
         }
     .end annotation

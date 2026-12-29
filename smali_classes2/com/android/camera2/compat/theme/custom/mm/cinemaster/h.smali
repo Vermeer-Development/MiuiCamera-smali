@@ -28,9 +28,9 @@
 
     iget-boolean p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/h;->a:Z
 
-    check-cast p1, LV3/v0;
+    check-cast p1, LX3/v0;
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManuallyExtra$2;->b(ZLV3/v0;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManuallyExtra$2;->b(ZLX3/v0;)V
 
     return-void
 .end method

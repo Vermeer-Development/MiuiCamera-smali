@@ -127,7 +127,7 @@
 
     iput-object p1, p0, Landroidx/recyclerview/widget/ConcatAdapterController;->mStableIdStorage:Landroidx/recyclerview/widget/StableIdStorage;
 
-    goto :goto_1
+    return-void
 
     :cond_1
     sget-object p2, Landroidx/recyclerview/widget/ConcatAdapter$Config$StableIdMode;->ISOLATED_STABLE_IDS:Landroidx/recyclerview/widget/ConcatAdapter$Config$StableIdMode;
@@ -140,7 +140,7 @@
 
     iput-object p1, p0, Landroidx/recyclerview/widget/ConcatAdapterController;->mStableIdStorage:Landroidx/recyclerview/widget/StableIdStorage;
 
-    goto :goto_1
+    return-void
 
     :cond_2
     sget-object p2, Landroidx/recyclerview/widget/ConcatAdapter$Config$StableIdMode;->SHARED_STABLE_IDS:Landroidx/recyclerview/widget/ConcatAdapter$Config$StableIdMode;
@@ -153,7 +153,6 @@
 
     iput-object p1, p0, Landroidx/recyclerview/widget/ConcatAdapterController;->mStableIdStorage:Landroidx/recyclerview/widget/StableIdStorage;
 
-    :goto_1
     return-void
 
     :cond_3
@@ -221,7 +220,7 @@
 
     if-ne v1, v2, :cond_1
 
-    return-object v2
+    goto :goto_0
 
     :cond_1
     sget-object v3, Landroidx/recyclerview/widget/RecyclerView$Adapter$StateRestorationPolicy;->PREVENT_WHEN_EMPTY:Landroidx/recyclerview/widget/RecyclerView$Adapter$StateRestorationPolicy;
@@ -234,6 +233,7 @@
 
     if-nez v0, :cond_0
 
+    :goto_0
     return-object v2
 
     :cond_2
@@ -358,7 +358,7 @@
 
     const-string v0, "Cannot find wrapper for "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -868,9 +868,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 
@@ -1016,7 +1014,7 @@
 
     const-string v3, ".Make sure to immediately call notify methods in your adapter when you change the backing dataviewHolder:"
 
-    invoke-static {p3, p0, v1, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p3, p0, v1, v2, v3}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -1084,12 +1082,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1102,7 +1099,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object v0, p0, Landroidx/recyclerview/widget/ConcatAdapterController;->mAttachedRecyclerViews:Ljava/util/List;
@@ -1139,6 +1136,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 

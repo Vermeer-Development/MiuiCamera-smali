@@ -28,7 +28,7 @@
 
 .field private final mHandler:Landroid/os/Handler;
 
-.field private volatile mPostProcService:LTj/a;
+.field private volatile mPostProcService:LWj/a;
 
 .field private mRetryCount:Ljava/util/concurrent/atomic/AtomicInteger;
 
@@ -56,11 +56,11 @@
     iput-object v0, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->mRetryCount:Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 4
-    new-instance v0, LA/x1;
+    new-instance v0, LC/t1;
 
-    const/16 v2, 0x17
+    const/16 v2, 0xf
 
-    invoke-direct {v0, p0, v2}, LA/x1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v2}, LC/t1;-><init>(Ljava/lang/Object;I)V
 
     iput-object v0, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->mServiceBindTask:Ljava/lang/Runnable;
 
@@ -142,7 +142,7 @@
 
     invoke-direct {p0}, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->reBindService()V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     new-instance v3, Ljava/lang/StringBuilder;
@@ -161,7 +161,7 @@
 
     invoke-static {v2, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget v3, LTj/a$a;->a:I
+    sget v3, LWj/a$a;->a:I
 
     const-string v3, "vendor.xiaomi.hardware.postprocservice.IPostProcService"
 
@@ -171,25 +171,25 @@
 
     if-eqz v3, :cond_1
 
-    instance-of v4, v3, LTj/a;
+    instance-of v4, v3, LWj/a;
 
     if-eqz v4, :cond_1
 
-    check-cast v3, LTj/a;
+    check-cast v3, LWj/a;
 
     goto :goto_0
 
     :cond_1
-    new-instance v3, LTj/a$a$a;
+    new-instance v3, LWj/a$a$a;
 
     invoke-direct {v3}, Ljava/lang/Object;-><init>()V
 
-    iput-object v0, v3, LTj/a$a$a;->a:Landroid/os/IBinder;
+    iput-object v0, v3, LWj/a$a$a;->a:Landroid/os/IBinder;
 
     :goto_0
-    iput-object v3, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->mPostProcService:LTj/a;
+    iput-object v3, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->mPostProcService:LWj/a;
 
-    iget-object v0, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->mPostProcService:LTj/a;
+    iget-object v0, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->mPostProcService:LWj/a;
 
     if-nez v0, :cond_2
 
@@ -201,7 +201,7 @@
 
     invoke-direct {p0}, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->reBindService()V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     invoke-direct {p0}, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->registerServiceDiedListener()V
@@ -227,7 +227,6 @@
 
     invoke-static {v2, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -289,9 +288,9 @@
 
     .line 13
     :try_start_0
-    iget-object p0, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->mPostProcService:LTj/a;
+    iget-object p0, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->mPostProcService:LWj/a;
 
-    invoke-interface {p0, p1, p2}, LTj/a;->p0(Lvendor/xiaomi/hardware/postprocservice/SurfaceInfo;Landroid/view/Surface;)I
+    invoke-interface {p0, p1, p2}, LWj/a;->o0(Lvendor/xiaomi/hardware/postprocservice/SurfaceInfo;Landroid/view/Surface;)I
 
     move-result p0
 
@@ -312,7 +311,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return v3
 
     :catch_0
     move-exception p0
@@ -321,7 +320,7 @@
     const-string p1, "configSurface:fail "
 
     .line 16
-    invoke-static {p0, p1}, LA/Q;->i(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LB2/m;->f(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -330,7 +329,7 @@
 
     invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return v3
 
     :cond_1
     const/4 p1, 0x1
@@ -338,7 +337,6 @@
     .line 18
     iput-boolean p1, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->isNeedConfigSurface:Z
 
-    :goto_0
     return v3
 .end method
 
@@ -478,15 +476,15 @@
     .locals 2
 
     :try_start_0
-    iget-object v0, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->mPostProcService:LTj/a;
+    iget-object v0, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->mPostProcService:LWj/a;
 
     invoke-interface {v0}, Landroid/os/IInterface;->asBinder()Landroid/os/IBinder;
 
     move-result-object v0
 
-    new-instance v1, Lcom/xiaomi/camera/mivi/d;
+    new-instance v1, Lcom/xiaomi/camera/mivi/c;
 
-    invoke-direct {v1, p0}, Lcom/xiaomi/camera/mivi/d;-><init>(Lcom/xiaomi/camera/mivi/PostProcServiceClient;)V
+    invoke-direct {v1, p0}, Lcom/xiaomi/camera/mivi/c;-><init>(Lcom/xiaomi/camera/mivi/PostProcServiceClient;)V
 
     const/4 p0, 0x0
 
@@ -494,7 +492,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -505,7 +503,6 @@
 
     invoke-static {v0, v1, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -572,9 +569,9 @@
 
     if-eqz v3, :cond_0
 
-    iget-object v3, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->mPostProcService:LTj/a;
+    iget-object v3, p0, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->mPostProcService:LWj/a;
 
-    invoke-interface {v3}, LTj/a;->close()I
+    invoke-interface {v3}, LWj/a;->close()I
 
     move-result v3
 
@@ -596,7 +593,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -618,7 +615,6 @@
     invoke-static {v0, p0, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 

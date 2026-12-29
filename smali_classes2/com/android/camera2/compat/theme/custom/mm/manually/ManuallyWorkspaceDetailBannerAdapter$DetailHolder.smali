@@ -72,7 +72,7 @@
 
     move-result-object v1
 
-    invoke-static {v0, v1}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     const v0, 0x7f0b0838
 
@@ -240,7 +240,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LWh/d;->a(Landroid/content/Context;)Z
+    invoke-static {p0}, Lai/d;->b(Landroid/content/Context;)Z
 
     move-result p0
 
@@ -262,7 +262,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/BlurBackgroundView;->setBlurAlpha(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const p0, 0x7f0b0245
@@ -275,7 +275,6 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundResource(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -294,7 +293,7 @@
 
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/ManuallyWorkspaceDetailBannerAdapter$DetailHolder;->title:Lcom/android/camera/ui/ScrollTextview;
 
-    invoke-static {p1, v2, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v2, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -304,7 +303,7 @@
 
     move-result-object v0
 
-    const v1, 0x7f140cde
+    const v1, 0x7f140dc4
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -323,7 +322,7 @@
     :cond_0
     iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/ManuallyWorkspaceDetailBannerAdapter$DetailHolder;->title:Lcom/android/camera/ui/ScrollTextview;
 
-    invoke-static {p1, v2, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v2, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -460,11 +459,11 @@
 
     invoke-static {v0, p3, p1, v2, p2}, Lcom/android/camera/fragment/dialog/NewWorkSpaceDetailManager;->a(ILcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;Lmiuix/recyclerview/widget/RecyclerView;ZI)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    iget-boolean p1, p1, Lf0/q0;->F:Z
+    iget-boolean p1, p1, Lh0/w0;->F:Z
 
     if-eqz p1, :cond_2
 

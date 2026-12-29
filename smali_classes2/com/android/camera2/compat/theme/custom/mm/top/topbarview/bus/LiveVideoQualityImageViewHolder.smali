@@ -18,7 +18,7 @@
 
 
 # virtual methods
-.method public updateView(Lr2/g;)V
+.method public updateView(Lt2/f;)V
     .locals 4
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -34,27 +34,27 @@
 
     check-cast v0, Lcom/android/camera2/compat/theme/custom/mm/top/LiveVideoQualityImageView;
 
-    iget-boolean v1, p1, Lr2/g;->n:Z
+    iget-boolean v1, p1, Lt2/f;->n:Z
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060ab5
 
-    invoke-virtual {v2, v3, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v1}, La0/d;->a(IZ)I
 
     move-result v1
 
     const/4 v2, 0x1
 
-    invoke-static {v1, v2}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v1, v2}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v2
 
     invoke-virtual {v0, v2, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/LiveVideoQualityImageView;->setColorFilter(Landroid/graphics/ColorFilter;I)V
 
-    iget-object v1, p1, Lr2/g;->b:[I
+    iget-object v1, p1, Lt2/f;->b:[I
 
-    iget-object p1, p1, Lr2/g;->c:[Ljava/lang/String;
+    iget-object p1, p1, Lt2/f;->c:[Ljava/lang/String;
 
     if-eqz v1, :cond_0
 
@@ -86,7 +86,7 @@
 
     move-result-object p0
 
-    const v3, 0x7f140500
+    const v3, 0x7f140549
 
     invoke-virtual {p0, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 

@@ -226,7 +226,7 @@
 
     if-nez v2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v2, p0, Lcom/google/gson/stream/JsonReader;->buffer:[C
@@ -543,7 +543,7 @@
 
     iput v4, p0, Lcom/google/gson/stream/JsonReader;->lineStart:I
 
-    goto/16 :goto_1
+    goto/16 :goto_2
 
     :cond_3
     const/16 v6, 0x20
@@ -558,7 +558,7 @@
 
     if-ne v5, v6, :cond_4
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_4
     const/16 v6, 0x2f
@@ -585,7 +585,7 @@
 
     if-nez v1, :cond_5
 
-    return v5
+    goto :goto_1
 
     :cond_5
     invoke-direct {p0}, Lcom/google/gson/stream/JsonReader;->checkLenient()V
@@ -600,6 +600,7 @@
 
     if-eq v2, v6, :cond_6
 
+    :goto_1
     return v5
 
     :cond_6
@@ -668,7 +669,7 @@
     return v5
 
     :cond_b
-    :goto_1
+    :goto_2
     move v1, v4
 
     goto/16 :goto_0
@@ -1207,7 +1208,7 @@
 .end method
 
 .method private peekNumber()I
-    .locals 18
+    .locals 19
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -1239,7 +1240,9 @@
     :goto_0
     add-int v14, v2, v8
 
-    const/4 v15, 0x2
+    const-wide/16 v16, 0x0
+
+    const/4 v5, 0x2
 
     if-ne v14, v3, :cond_2
 
@@ -1258,7 +1261,9 @@
 
     if-nez v2, :cond_1
 
-    goto/16 :goto_7
+    move/from16 v18, v6
+
+    goto/16 :goto_6
 
     :cond_1
     iget v2, v0, Lcom/google/gson/stream/JsonReader;->pos:I
@@ -1270,59 +1275,57 @@
 
     aget-char v14, v1, v14
 
+    move/from16 v18, v6
+
     const/16 v6, 0x2b
 
-    const/4 v5, 0x5
+    const/4 v4, 0x5
 
-    if-eq v14, v6, :cond_1d
+    if-eq v14, v6, :cond_1c
 
     const/16 v6, 0x45
 
-    if-eq v14, v6, :cond_1a
+    if-eq v14, v6, :cond_19
 
     const/16 v6, 0x65
 
-    if-eq v14, v6, :cond_1a
+    if-eq v14, v6, :cond_19
 
     const/16 v6, 0x2d
 
-    if-eq v14, v6, :cond_17
+    if-eq v14, v6, :cond_16
 
     const/16 v6, 0x2e
 
-    const/4 v4, 0x3
+    const/4 v15, 0x3
 
-    if-eq v14, v6, :cond_15
+    if-eq v14, v6, :cond_14
 
     const/16 v6, 0x30
 
-    if-lt v14, v6, :cond_d
+    if-lt v14, v6, :cond_c
 
     const/16 v6, 0x39
 
     if-le v14, v6, :cond_3
 
-    goto :goto_6
+    goto :goto_5
 
     :cond_3
-    if-eq v9, v7, :cond_c
+    if-eq v9, v7, :cond_b
 
     if-nez v9, :cond_4
 
-    goto :goto_5
+    goto :goto_3
 
     :cond_4
-    if-ne v9, v15, :cond_9
-
-    const-wide/16 v16, 0x0
+    if-ne v9, v5, :cond_8
 
     cmp-long v4, v11, v16
 
     if-nez v4, :cond_5
 
-    const/4 v4, 0x0
-
-    return v4
+    return v18
 
     :cond_5
     const-wide/16 v4, 0xa
@@ -1350,7 +1353,7 @@
     goto :goto_1
 
     :cond_6
-    const/4 v6, 0x0
+    move/from16 v6, v18
 
     goto :goto_2
 
@@ -1363,89 +1366,77 @@
 
     move-wide v11, v4
 
+    goto/16 :goto_b
+
     :cond_8
-    :goto_3
-    const/4 v6, 0x0
-
-    :goto_4
-    const-wide/16 v16, 0x0
-
-    goto/16 :goto_c
-
-    :cond_9
-    if-ne v9, v4, :cond_a
-
-    const/4 v6, 0x0
+    if-ne v9, v15, :cond_9
 
     const/4 v9, 0x4
 
-    goto :goto_4
+    goto/16 :goto_b
+
+    :cond_9
+    if-eq v9, v4, :cond_a
+
+    const/4 v5, 0x6
+
+    if-ne v9, v5, :cond_1d
 
     :cond_a
-    if-eq v9, v5, :cond_b
-
-    const/4 v4, 0x6
-
-    if-ne v9, v4, :cond_8
-
-    :cond_b
-    const/4 v6, 0x0
-
     const/4 v9, 0x7
 
-    goto :goto_4
+    goto/16 :goto_b
 
-    :cond_c
-    :goto_5
+    :cond_b
+    :goto_3
     add-int/lit8 v14, v14, -0x30
 
     neg-int v4, v14
 
     int-to-long v11, v4
 
-    move v9, v15
+    :goto_4
+    move v9, v5
 
-    goto :goto_3
+    goto/16 :goto_b
 
-    :cond_d
-    :goto_6
+    :cond_c
+    :goto_5
     invoke-direct {v0, v14}, Lcom/google/gson/stream/JsonReader;->isLiteral(C)Z
 
     move-result v1
 
-    if-nez v1, :cond_14
+    if-nez v1, :cond_13
 
-    :goto_7
-    if-ne v9, v15, :cond_11
+    :goto_6
+    if-ne v9, v5, :cond_10
 
-    if-eqz v10, :cond_11
+    if-eqz v10, :cond_10
 
     const-wide/high16 v1, -0x8000000000000000L
 
     cmp-long v1, v11, v1
 
-    if-nez v1, :cond_e
+    if-nez v1, :cond_d
 
-    if-eqz v13, :cond_11
-
-    :cond_e
-    const-wide/16 v16, 0x0
-
-    cmp-long v1, v11, v16
-
-    if-nez v1, :cond_f
-
-    if-nez v13, :cond_11
-
-    :cond_f
     if-eqz v13, :cond_10
 
-    goto :goto_8
+    :cond_d
+    cmp-long v1, v11, v16
 
-    :cond_10
+    if-nez v1, :cond_e
+
+    if-nez v13, :cond_10
+
+    :cond_e
+    if-eqz v13, :cond_f
+
+    goto :goto_7
+
+    :cond_f
     neg-long v11, v11
 
-    :goto_8
+    :goto_7
     iput-wide v11, v0, Lcom/google/gson/stream/JsonReader;->peekedLong:J
 
     iget v1, v0, Lcom/google/gson/stream/JsonReader;->pos:I
@@ -1460,26 +1451,24 @@
 
     return v1
 
-    :cond_11
-    if-eq v9, v15, :cond_13
+    :cond_10
+    if-eq v9, v5, :cond_12
 
     const/4 v1, 0x4
 
-    if-eq v9, v1, :cond_13
+    if-eq v9, v1, :cond_12
 
     const/4 v1, 0x7
 
-    if-ne v9, v1, :cond_12
+    if-ne v9, v1, :cond_11
 
-    goto :goto_9
+    goto :goto_8
+
+    :cond_11
+    return v18
 
     :cond_12
-    const/4 v6, 0x0
-
-    return v6
-
-    :cond_13
-    :goto_9
+    :goto_8
     iput v8, v0, Lcom/google/gson/stream/JsonReader;->peekedNumberLength:I
 
     const/16 v1, 0x10
@@ -1488,89 +1477,74 @@
 
     return v1
 
-    :cond_14
-    const/4 v6, 0x0
+    :cond_13
+    return v18
 
-    return v6
+    :cond_14
+    if-ne v9, v5, :cond_15
+
+    move v9, v15
+
+    goto :goto_b
 
     :cond_15
-    const/4 v6, 0x0
-
-    const-wide/16 v16, 0x0
-
-    if-ne v9, v15, :cond_16
-
-    :goto_a
-    move v9, v4
-
-    goto :goto_c
+    return v18
 
     :cond_16
-    return v6
+    const/4 v5, 0x6
 
-    :cond_17
-    const/4 v4, 0x6
-
-    const/4 v6, 0x0
-
-    const-wide/16 v16, 0x0
-
-    if-nez v9, :cond_18
+    if-nez v9, :cond_17
 
     move v9, v7
 
     move v13, v9
 
-    goto :goto_c
+    goto :goto_b
+
+    :cond_17
+    if-ne v9, v4, :cond_18
+
+    :goto_9
+    goto :goto_4
 
     :cond_18
-    if-ne v9, v5, :cond_19
+    return v18
+
+    :cond_19
+    if-eq v9, v5, :cond_1b
+
+    const/4 v5, 0x4
+
+    if-ne v9, v5, :cond_1a
 
     goto :goto_a
 
-    :cond_19
-    return v6
-
     :cond_1a
-    const/4 v6, 0x0
+    return v18
 
-    const-wide/16 v16, 0x0
-
-    if-eq v9, v15, :cond_1c
-
-    const/4 v4, 0x4
-
-    if-ne v9, v4, :cond_1b
+    :cond_1b
+    :goto_a
+    move v9, v4
 
     goto :goto_b
 
-    :cond_1b
-    return v6
-
     :cond_1c
-    :goto_b
-    move v9, v5
+    const/4 v5, 0x6
 
-    goto :goto_c
+    if-ne v9, v4, :cond_1e
+
+    goto :goto_9
 
     :cond_1d
-    const/4 v4, 0x6
-
-    const/4 v6, 0x0
-
-    const-wide/16 v16, 0x0
-
-    if-ne v9, v5, :cond_1e
-
-    goto :goto_a
-
-    :goto_c
+    :goto_b
     add-int/lit8 v8, v8, 0x1
+
+    move/from16 v6, v18
 
     goto/16 :goto_0
 
     :cond_1e
-    return v6
+    return v18
 .end method
 
 .method private push(I)V
@@ -1671,23 +1645,23 @@
 
     const/16 v5, 0xa
 
-    if-eq v0, v5, :cond_e
+    if-eq v0, v5, :cond_f
 
     const/16 v3, 0x22
 
-    if-eq v0, v3, :cond_f
+    if-eq v0, v3, :cond_e
 
     const/16 v3, 0x27
 
-    if-eq v0, v3, :cond_f
+    if-eq v0, v3, :cond_e
 
     const/16 v3, 0x2f
 
-    if-eq v0, v3, :cond_f
+    if-eq v0, v3, :cond_e
 
     const/16 v3, 0x5c
 
-    if-eq v0, v3, :cond_f
+    if-eq v0, v3, :cond_e
 
     const/16 v3, 0x62
 
@@ -1864,6 +1838,9 @@
     return p0
 
     :cond_e
+    return v0
+
+    :cond_f
     iget v1, p0, Lcom/google/gson/stream/JsonReader;->lineNumber:I
 
     add-int/2addr v1, v3
@@ -1872,7 +1849,6 @@
 
     iput v4, p0, Lcom/google/gson/stream/JsonReader;->lineStart:I
 
-    :cond_f
     return v0
 .end method
 
@@ -2102,7 +2078,7 @@
 
     iput v3, p0, Lcom/google/gson/stream/JsonReader;->lineStart:I
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const/16 v1, 0xd
@@ -2110,7 +2086,6 @@
     if-ne v0, v1, :cond_0
 
     :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -2245,7 +2220,7 @@
 
     new-instance v0, Lcom/google/gson/stream/MalformedJsonException;
 
-    invoke-static {p1}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -3146,12 +3121,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -3184,7 +3158,7 @@
 
     const-string v4, " path "
 
-    invoke-static {v0, v1, v2, v3, v4}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v2, v3, v4}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 

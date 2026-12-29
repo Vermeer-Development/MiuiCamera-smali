@@ -405,7 +405,7 @@
 .end method
 
 .method public static createForTrackGroup(ILcom/google/android/exoplayer2/source/TrackGroup;Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$Parameters;[IZLcom/google/common/base/Predicate;)Lcom/google/common/collect/ImmutableList;
-    .locals 12
+    .locals 10
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I",
@@ -427,45 +427,41 @@
 
     const/4 v1, 0x0
 
-    move-object v10, p1
+    move v5, v1
 
     :goto_0
-    iget v2, v10, Lcom/google/android/exoplayer2/source/TrackGroup;->length:I
+    iget v1, p1, Lcom/google/android/exoplayer2/source/TrackGroup;->length:I
 
-    if-ge v1, v2, :cond_0
+    if-ge v5, v1, :cond_0
 
-    new-instance v11, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$AudioTrackInfo;
+    new-instance v2, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$AudioTrackInfo;
 
-    aget v7, p3, v1
-
-    move-object v2, v11
+    aget v7, p3, v5
 
     move v3, p0
 
     move-object v4, p1
 
-    move v5, v1
-
     move-object v6, p2
 
-    move/from16 v8, p4
+    move v8, p4
 
-    move-object/from16 v9, p5
+    move-object v9, p5
 
     invoke-direct/range {v2 .. v9}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$AudioTrackInfo;-><init>(ILcom/google/android/exoplayer2/source/TrackGroup;ILcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$Parameters;IZLcom/google/common/base/Predicate;)V
 
-    invoke-virtual {v0, v11}, Lcom/google/common/collect/ImmutableList$Builder;->add(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
+    invoke-virtual {v0, v2}, Lcom/google/common/collect/ImmutableList$Builder;->add(Ljava/lang/Object;)Lcom/google/common/collect/ImmutableList$Builder;
 
-    add-int/lit8 v1, v1, 0x1
+    add-int/lit8 v5, v5, 0x1
 
     goto :goto_0
 
     :cond_0
     invoke-virtual {v0}, Lcom/google/common/collect/ImmutableList$Builder;->build()Lcom/google/common/collect/ImmutableList;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method private evaluateSelectionEligibility(IZ)I
@@ -536,12 +532,11 @@
     :cond_2
     const/4 p0, 0x2
 
-    goto :goto_0
+    return p0
 
     :cond_3
     const/4 p0, 0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -977,13 +972,12 @@
     :cond_3
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_4
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 

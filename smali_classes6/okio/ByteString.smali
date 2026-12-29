@@ -90,7 +90,7 @@
         "()Ljava/nio/ByteBuffer;",
         "Ljava/io/OutputStream;",
         "out",
-        "Lkf/A;",
+        "Lnf/x;",
         "write",
         "(Ljava/io/OutputStream;)V",
         "Lokio/Buffer;",
@@ -717,34 +717,29 @@
     :cond_0
     if-ge v7, v8, :cond_1
 
-    :goto_1
-    move v3, v5
-
-    goto :goto_2
+    return v5
 
     :cond_1
-    move v3, v6
-
-    goto :goto_2
+    return v6
 
     :cond_2
     if-ne v0, v1, :cond_3
 
-    goto :goto_2
+    return v3
 
     :cond_3
-    if-ge v0, v1, :cond_1
+    if-ge v0, v1, :cond_4
 
-    goto :goto_1
+    return v5
 
-    :goto_2
-    return v3
+    :cond_4
+    return v6
 .end method
 
 .method public copyInto(I[BII)V
     .locals 1
 
-    const-string/jumbo v0, "target"
+    const-string v0, "target"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -754,7 +749,7 @@
 
     add-int/2addr p4, p1
 
-    invoke-static {p0, p2, p3, p1, p4}, LFg/C;->d([B[BIII)V
+    invoke-static {p0, p2, p3, p1, p4}, LIg/u;->l([B[BIII)V
 
     return-void
 .end method
@@ -796,7 +791,7 @@
 .method public final endsWith(Lokio/ByteString;)Z
     .locals 3
 
-    const-string/jumbo v0, "suffix"
+    const-string v0, "suffix"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -827,7 +822,7 @@
 .method public final endsWith([B)Z
     .locals 3
 
-    const-string/jumbo v0, "suffix"
+    const-string v0, "suffix"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -858,7 +853,7 @@
 
     if-ne p1, p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     instance-of v1, p1, Lokio/ByteString;
@@ -897,13 +892,10 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public final getByte(I)B
@@ -961,7 +953,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     invoke-virtual {p0}, Lokio/ByteString;->getData$okio()[B
@@ -974,7 +966,6 @@
 
     invoke-virtual {p0, v0}, Lokio/ByteString;->setHashCode$okio(I)V
 
-    :goto_0
     return v0
 .end method
 
@@ -1248,7 +1239,7 @@
 
     if-eqz v2, :cond_0
 
-    goto :goto_1
+    return p2
 
     :cond_0
     if-eq p2, v0, :cond_1
@@ -1258,10 +1249,9 @@
     goto :goto_0
 
     :cond_1
-    const/4 p2, -0x1
+    const/4 p0, -0x1
 
-    :goto_1
-    return p2
+    return p0
 .end method
 
 .method public internalArray$okio()[B
@@ -1395,7 +1385,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_1
+    return p2
 
     :cond_0
     add-int/lit8 p2, p2, -0x1
@@ -1403,10 +1393,7 @@
     goto :goto_0
 
     :cond_1
-    move p2, v0
-
-    :goto_1
-    return p2
+    return v0
 .end method
 
 .method public final md5()Lokio/ByteString;
@@ -1482,12 +1469,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1677,7 +1663,7 @@
 
     if-ne p2, v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     .line 6
     :cond_0
@@ -1687,16 +1673,13 @@
 
     move-result-object p0
 
-    invoke-static {p0, p1, p2}, LFg/C;->f([BII)[B
+    invoke-static {p0, p1, p2}, LIg/u;->q([BII)[B
 
     move-result-object p0
 
     invoke-direct {v0, p0}, Lokio/ByteString;-><init>([B)V
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 
     .line 7
     :cond_1
@@ -1725,7 +1708,7 @@
     const/16 p2, 0x29
 
     .line 9
-    invoke-static {p1, p0, p2}, LA/S;->i(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {p1, p0, p2}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1835,9 +1818,7 @@
 
     invoke-direct {v0, p0}, Lokio/ByteString;-><init>([B)V
 
-    move-object p0, v0
-
-    goto :goto_4
+    return-object v0
 
     :cond_4
     :goto_3
@@ -1846,7 +1827,6 @@
     goto :goto_0
 
     :cond_5
-    :goto_4
     return-object p0
 .end method
 
@@ -1934,9 +1914,7 @@
 
     invoke-direct {v0, p0}, Lokio/ByteString;-><init>([B)V
 
-    move-object p0, v0
-
-    goto :goto_4
+    return-object v0
 
     :cond_4
     :goto_3
@@ -1945,7 +1923,6 @@
     goto :goto_0
 
     :cond_5
-    :goto_4
     return-object p0
 .end method
 
@@ -1982,7 +1959,7 @@
 
     const-string p0, "[size=0]"
 
-    goto/16 :goto_1
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lokio/ByteString;->getData$okio()[B
@@ -1997,7 +1974,7 @@
 
     const/4 v2, -0x1
 
-    const-string/jumbo v3, "\u2026]"
+    const-string v3, "\u2026]"
 
     const/4 v4, 0x0
 
@@ -2033,7 +2010,7 @@
 
     move-result-object p0
 
-    goto/16 :goto_1
+    return-object p0
 
     :cond_1
     new-instance v0, Ljava/lang/StringBuilder;
@@ -2083,7 +2060,7 @@
 
     move-result-object p0
 
-    invoke-static {p0, v4, v1}, LFg/C;->f([BII)[B
+    invoke-static {p0, v4, v1}, LIg/u;->q([BII)[B
 
     move-result-object p0
 
@@ -2104,7 +2081,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_3
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -2130,7 +2107,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, LA/S;->i(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2153,7 +2130,7 @@
 
     move-result-object v2
 
-    const-string/jumbo v4, "substring(...)"
+    const-string v4, "substring(...)"
 
     invoke-static {v2, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2161,7 +2138,7 @@
 
     const-string v7, "\\\\"
 
-    invoke-static {v2, v4, v7}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4, v7}, LTg/l;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2169,7 +2146,7 @@
 
     const-string v7, "\\n"
 
-    invoke-static {v2, v4, v7}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4, v7}, LTg/l;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2177,7 +2154,7 @@
 
     const-string v7, "\\r"
 
-    invoke-static {v2, v4, v7}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4, v7}, LTg/l;->v(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2211,16 +2188,15 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_6
     const-string p0, "[text="
 
-    invoke-static {v6, p0, v2}, LA/P;->b(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, p0, v2}, LC/H;->f(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 

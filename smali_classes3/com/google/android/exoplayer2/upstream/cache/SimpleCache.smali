@@ -113,7 +113,7 @@
 .end method
 
 .method public constructor <init>(Ljava/io/File;Lcom/google/android/exoplayer2/upstream/cache/CacheEvictor;Lcom/google/android/exoplayer2/database/DatabaseProvider;[BZZ)V
-    .locals 7
+    .locals 6
     .param p3    # Lcom/google/android/exoplayer2/database/DatabaseProvider;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -124,13 +124,11 @@
     .end param
 
     .line 5
-    new-instance v6, Lcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;
-
-    move-object v0, v6
-
-    move-object v1, p3
+    new-instance v0, Lcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;
 
     move-object v2, p1
+
+    move-object v1, p3
 
     move-object v3, p4
 
@@ -140,23 +138,23 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;-><init>(Lcom/google/android/exoplayer2/database/DatabaseProvider;Ljava/io/File;[BZZ)V
 
-    if-eqz p3, :cond_0
+    if-eqz v1, :cond_0
 
-    if-nez p6, :cond_0
+    if-nez v5, :cond_0
 
     .line 6
-    new-instance p4, Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadataIndex;
+    new-instance p1, Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadataIndex;
 
-    invoke-direct {p4, p3}, Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadataIndex;-><init>(Lcom/google/android/exoplayer2/database/DatabaseProvider;)V
+    invoke-direct {p1, v1}, Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadataIndex;-><init>(Lcom/google/android/exoplayer2/database/DatabaseProvider;)V
 
     goto :goto_0
 
     :cond_0
-    const/4 p4, 0x0
+    const/4 p1, 0x0
 
     .line 7
     :goto_0
-    invoke-direct {p0, p1, p2, v6, p4}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;-><init>(Ljava/io/File;Lcom/google/android/exoplayer2/upstream/cache/CacheEvictor;Lcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadataIndex;)V
+    invoke-direct {p0, v2, p2, v0, p1}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;-><init>(Ljava/io/File;Lcom/google/android/exoplayer2/upstream/cache/CacheEvictor;Lcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadataIndex;)V
 
     return-void
 .end method
@@ -445,7 +443,7 @@
 
     const-string v4, ".uid"
 
-    invoke-static {v2, v4}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v4}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -777,7 +775,7 @@
     :catch_2
     move-exception v0
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_3
     iget-object v2, p0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->cacheDir:Ljava/io/File;
@@ -800,7 +798,7 @@
     :try_end_3
     .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_3
 
-    goto :goto_3
+    return-void
 
     :catch_3
     move-exception p0
@@ -809,10 +807,9 @@
 
     invoke-static {v1, v0, p0}, Lcom/google/android/exoplayer2/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_3
     return-void
 
-    :goto_4
+    :goto_3
     new-instance v2, Ljava/lang/StringBuilder;
 
     const-string v3, "Failed to initialize cache indices: "
@@ -874,7 +871,7 @@
 .end method
 
 .method private loadDirectory(Ljava/io/File;Z[Ljava/io/File;Ljava/util/Map;)V
-    .locals 9
+    .locals 8
     .param p3    # [Ljava/io/File;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -896,13 +893,13 @@
         }
     .end annotation
 
-    if-eqz p3, :cond_8
+    if-eqz p3, :cond_7
 
     array-length v0, p3
 
     if-nez v0, :cond_0
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_0
     array-length p1, p3
@@ -912,119 +909,117 @@
     move v1, v0
 
     :goto_0
-    if-ge v1, p1, :cond_7
+    if-ge v1, p1, :cond_8
 
-    aget-object v8, p3, v1
+    aget-object v2, p3, v1
 
-    invoke-virtual {v8}, Ljava/io/File;->getName()Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/io/File;->getName()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v3
 
     if-eqz p2, :cond_1
 
-    const/16 v3, 0x2e
+    const/16 v4, 0x2e
 
-    invoke-virtual {v2, v3}, Ljava/lang/String;->indexOf(I)I
+    invoke-virtual {v3, v4}, Ljava/lang/String;->indexOf(I)I
 
-    move-result v3
+    move-result v4
 
-    const/4 v4, -0x1
+    const/4 v5, -0x1
 
-    if-ne v3, v4, :cond_1
+    if-ne v4, v5, :cond_1
 
-    invoke-virtual {v8}, Ljava/io/File;->listFiles()[Ljava/io/File;
+    invoke-virtual {v2}, Ljava/io/File;->listFiles()[Ljava/io/File;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-direct {p0, v8, v0, v2, p4}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->loadDirectory(Ljava/io/File;Z[Ljava/io/File;Ljava/util/Map;)V
+    invoke-direct {p0, v2, v0, v3, p4}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->loadDirectory(Ljava/io/File;Z[Ljava/io/File;Ljava/util/Map;)V
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_1
     if-eqz p2, :cond_2
 
-    invoke-static {v2}, Lcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;->isIndexFile(Ljava/lang/String;)Z
+    invoke-static {v3}, Lcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;->isIndexFile(Ljava/lang/String;)Z
 
-    move-result v3
+    move-result v4
 
-    if-nez v3, :cond_6
+    if-nez v4, :cond_6
 
-    const-string v3, ".uid"
+    const-string v4, ".uid"
 
-    invoke-virtual {v2, v3}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
+    invoke-virtual {v3, v4}, Ljava/lang/String;->endsWith(Ljava/lang/String;)Z
 
-    move-result v3
+    move-result v4
 
-    if-eqz v3, :cond_2
+    if-eqz v4, :cond_2
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_2
     if-eqz p4, :cond_3
 
-    invoke-interface {p4, v2}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p4, v3}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v3
 
-    check-cast v2, Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadata;
+    check-cast v3, Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadata;
 
     goto :goto_1
 
     :cond_3
-    const/4 v2, 0x0
+    const/4 v3, 0x0
 
     :goto_1
-    if-eqz v2, :cond_4
+    if-eqz v3, :cond_4
 
-    iget-wide v3, v2, Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadata;->length:J
+    iget-wide v4, v3, Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadata;->length:J
 
-    iget-wide v5, v2, Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadata;->lastTouchTimestamp:J
-
-    goto :goto_2
-
-    :cond_4
-    const-wide/16 v2, -0x1
-
-    const-wide v4, -0x7fffffffffffffffL    # -4.9E-324
-
-    move-wide v5, v4
-
-    move-wide v3, v2
+    iget-wide v6, v3, Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadata;->lastTouchTimestamp:J
 
     :goto_2
-    iget-object v7, p0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->contentIndex:Lcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;
+    move-wide v3, v4
 
-    move-object v2, v8
-
-    invoke-static/range {v2 .. v7}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;->createCacheEntry(Ljava/io/File;JJLcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;)Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_5
-
-    invoke-direct {p0, v2}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->addSpan(Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;)V
+    move-wide v5, v6
 
     goto :goto_3
 
+    :cond_4
+    const-wide/16 v4, -0x1
+
+    const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
+
+    goto :goto_2
+
+    :goto_3
+    iget-object v7, p0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->contentIndex:Lcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;
+
+    invoke-static/range {v2 .. v7}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;->createCacheEntry(Ljava/io/File;JJLcom/google/android/exoplayer2/upstream/cache/CachedContentIndex;)Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_5
+
+    invoke-direct {p0, v3}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->addSpan(Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;)V
+
+    goto :goto_4
+
     :cond_5
-    invoke-virtual {v8}, Ljava/io/File;->delete()Z
+    invoke-virtual {v2}, Ljava/io/File;->delete()Z
 
     :cond_6
-    :goto_3
+    :goto_4
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
     :cond_7
-    return-void
-
-    :cond_8
-    :goto_4
-    if-nez p2, :cond_9
+    :goto_5
+    if-nez p2, :cond_8
 
     invoke-virtual {p1}, Ljava/io/File;->delete()Z
 
-    :cond_9
+    :cond_8
     return-void
 .end method
 
@@ -1336,7 +1331,7 @@
 
     const-string v3, "SimpleCache"
 
-    invoke-static {v2, v1, v3}, LA/N;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v1, v3}, LC/s2;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
     :goto_0
@@ -1448,7 +1443,7 @@
 .end method
 
 .method private touchSpan(Ljava/lang/String;Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;)Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
-    .locals 9
+    .locals 7
 
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->touchCacheSpans:Z
 
@@ -1473,13 +1468,11 @@
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v7
+    move-result-wide v5
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->fileIndex:Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadataIndex;
 
     if-eqz v1, :cond_1
-
-    move-wide v5, v7
 
     :try_start_0
     invoke-virtual/range {v1 .. v6}, Lcom/google/android/exoplayer2/upstream/cache/CacheFileMetadataIndex;->set(Ljava/lang/String;JJ)V
@@ -1510,7 +1503,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p1, p2, v7, v8, v0}, Lcom/google/android/exoplayer2/upstream/cache/CachedContent;->setLastTouchTimestamp(Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;JZ)Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
+    invoke-virtual {p1, p2, v5, v6, v0}, Lcom/google/android/exoplayer2/upstream/cache/CachedContent;->setLastTouchTimestamp(Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;JZ)Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;
 
     move-result-object p1
 
@@ -1774,7 +1767,9 @@
     return-void
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_1
 
@@ -1871,7 +1866,9 @@
     goto :goto_0
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     :try_start_4
     new-instance p2, Lcom/google/android/exoplayer2/upstream/cache/Cache$CacheException;
@@ -1904,7 +1901,9 @@
     return-void
 
     :catch_1
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     :try_start_7
     new-instance p2, Lcom/google/android/exoplayer2/upstream/cache/Cache$CacheException;
@@ -1953,7 +1952,7 @@
 .end method
 
 .method public declared-synchronized getCachedBytes(Ljava/lang/String;JJ)J
-    .locals 15
+    .locals 7
 
     monitor-enter p0
 
@@ -1965,79 +1964,71 @@
 
     if-nez v0, :cond_0
 
-    move-wide v3, v1
+    move-wide p4, v1
 
     goto :goto_0
 
     :cond_0
-    add-long v3, p2, p4
+    add-long/2addr p4, p2
 
     :goto_0
-    const-wide/16 v7, 0x0
+    const-wide/16 v3, 0x0
 
-    cmp-long v0, v3, v7
+    cmp-long v0, p4, v3
 
     if-gez v0, :cond_1
-
-    move-wide v9, v1
 
     goto :goto_1
 
     :cond_1
-    move-wide v9, v3
+    move-wide v1, p4
 
     :goto_1
-    move-wide/from16 v11, p2
-
-    move-wide v13, v7
+    move-wide v5, v3
 
     :goto_2
-    cmp-long v0, v11, v9
+    cmp-long p4, p2, v1
 
-    if-gez v0, :cond_3
+    if-gez p4, :cond_3
 
-    sub-long v5, v9, v11
-
-    move-object v1, p0
-
-    move-object/from16 v2, p1
-
-    move-wide v3, v11
+    sub-long p4, v1, p2
 
     :try_start_0
-    invoke-virtual/range {v1 .. v6}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->getCachedLength(Ljava/lang/String;JJ)J
+    invoke-virtual/range {p0 .. p5}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->getCachedLength(Ljava/lang/String;JJ)J
 
-    move-result-wide v0
+    move-result-wide p4
 
-    cmp-long v2, v0, v7
+    cmp-long v0, p4, v3
 
-    if-lez v2, :cond_2
+    if-lez v0, :cond_2
 
-    add-long/2addr v13, v0
+    add-long/2addr v5, p4
 
     goto :goto_3
 
     :cond_2
-    neg-long v0, v0
+    neg-long p4, p4
 
     :goto_3
-    add-long/2addr v11, v0
+    add-long/2addr p2, p4
 
     goto :goto_2
 
     :catchall_0
     move-exception v0
 
+    move-object p1, v0
+
     monitor-exit p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    throw v0
+    throw p1
 
     :cond_3
     monitor-exit p0
 
-    return-wide v13
+    return-wide v5
 .end method
 
 .method public declared-synchronized getCachedLength(Ljava/lang/String;JJ)J
@@ -2688,25 +2679,37 @@
     invoke-virtual {v1}, Ljava/io/File;->exists()Z
 
     move-result v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
     if-nez v1, :cond_0
 
+    :try_start_1
     iget-object v1, p0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->cacheDir:Ljava/io/File;
 
     invoke-static {v1}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->createCacheDirectories(Ljava/io/File;)V
 
     invoke-direct {p0}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->removeStaleSpans()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
 
-    goto :goto_1
+    move-object p1, v0
+
+    move-object v2, p0
+
+    goto :goto_3
 
     :cond_0
     :goto_0
+    :try_start_2
     iget-object v1, p0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->evictor:Lcom/google/android/exoplayer2/upstream/cache/CacheEvictor;
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
     move-object v2, p0
 
@@ -2716,13 +2719,16 @@
 
     move-wide v6, p4
 
+    :try_start_3
     invoke-interface/range {v1 .. v7}, Lcom/google/android/exoplayer2/upstream/cache/CacheEvictor;->onStartFile(Lcom/google/android/exoplayer2/upstream/cache/Cache;Ljava/lang/String;JJ)V
 
-    new-instance v2, Ljava/io/File;
+    move-wide p2, v4
 
-    iget-object p1, p0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->cacheDir:Ljava/io/File;
+    new-instance p0, Ljava/io/File;
 
-    iget-object p4, p0, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->random:Ljava/util/Random;
+    iget-object p1, v2, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->cacheDir:Ljava/io/File;
+
+    iget-object p4, v2, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->random:Ljava/util/Random;
 
     const/16 p5, 0xa
 
@@ -2734,40 +2740,56 @@
 
     move-result-object p4
 
-    invoke-direct {v2, p1, p4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    invoke-direct {p0, p1, p4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    invoke-virtual {v2}, Ljava/io/File;->exists()Z
+    invoke-virtual {p0}, Ljava/io/File;->exists()Z
 
     move-result p1
 
     if-nez p1, :cond_1
 
-    invoke-static {v2}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->createCacheDirectories(Ljava/io/File;)V
+    invoke-static {p0}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCache;->createCacheDirectories(Ljava/io/File;)V
 
-    :cond_1
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    goto :goto_2
 
-    move-result-wide v6
-
-    iget v3, v0, Lcom/google/android/exoplayer2/upstream/cache/CachedContent;->id:I
-
-    move-wide v4, p2
-
-    invoke-static/range {v2 .. v7}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;->getCacheFile(Ljava/io/File;IJJ)Ljava/io/File;
-
-    move-result-object p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    monitor-exit p0
-
-    return-object p1
+    :catchall_1
+    move-exception v0
 
     :goto_1
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    move-object p1, v0
+
+    goto :goto_3
+
+    :cond_1
+    :goto_2
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide p4
+
+    iget p1, v0, Lcom/google/android/exoplayer2/upstream/cache/CachedContent;->id:I
+
+    invoke-static/range {p0 .. p5}, Lcom/google/android/exoplayer2/upstream/cache/SimpleCacheSpan;->getCacheFile(Ljava/io/File;IJJ)Ljava/io/File;
+
+    move-result-object p0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    monitor-exit v2
+
+    return-object p0
+
+    :catchall_2
+    move-exception v0
+
+    move-object v2, p0
+
+    goto :goto_1
+
+    :goto_3
+    :try_start_4
+    monitor-exit v2
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
     throw p1
 .end method
@@ -2812,7 +2834,9 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     monitor-exit p0
     :try_end_1
@@ -2862,7 +2886,9 @@
     return-object p1
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_0
 

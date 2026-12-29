@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LJi/f;
+.implements LNi/f;
 
 
 # annotations
@@ -97,7 +97,7 @@
     if-eqz p2, :cond_3
 
     :cond_2
-    invoke-virtual {p0, p1}, Lmiuix/preference/SingleChoicePreferenceCategory;->i(Landroidx/preference/Preference;)V
+    invoke-virtual {p0, p1}, Lmiuix/preference/SingleChoicePreferenceCategory;->h(Landroidx/preference/Preference;)V
 
     :cond_3
     invoke-interface {v1, p0}, Landroidx/preference/Preference$OnPreferenceClickListener;->onPreferenceClick(Landroidx/preference/Preference;)Z
@@ -115,7 +115,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p1}, Lmiuix/preference/SingleChoicePreferenceCategory;->h(Landroidx/preference/Preference;)Lmiuix/preference/SingleChoicePreferenceCategory$b;
+    invoke-static {p1}, Lmiuix/preference/SingleChoicePreferenceCategory;->g(Landroidx/preference/Preference;)Lmiuix/preference/SingleChoicePreferenceCategory$b;
 
     move-result-object p1
 

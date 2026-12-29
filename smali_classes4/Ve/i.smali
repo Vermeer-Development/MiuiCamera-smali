@@ -1,0 +1,77 @@
+.class public final LVe/i;
+.super LVe/e;
+.source "SourceFile"
+
+
+# instance fields
+.field public b:Landroid/graphics/RectF;
+
+.field public c:Landroid/graphics/PointF;
+
+.field public d:Landroid/graphics/PointF;
+
+.field public e:I
+
+.field public f:F
+
+.field public g:F
+
+
+# virtual methods
+.method public final toString()Ljava/lang/String;
+    .locals 9
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+
+    iget-object v1, p0, LVe/i;->b:Landroid/graphics/RectF;
+
+    invoke-virtual {v1}, Landroid/graphics/RectF;->toString()Ljava/lang/String;
+
+    move-result-object v3
+
+    iget-object v1, p0, LVe/i;->c:Landroid/graphics/PointF;
+
+    invoke-virtual {v1}, Landroid/graphics/PointF;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    iget-object v1, p0, LVe/i;->d:Landroid/graphics/PointF;
+
+    invoke-virtual {v1}, Landroid/graphics/PointF;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    iget v1, p0, LVe/i;->e:I
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v6
+
+    iget v1, p0, LVe/i;->f:F
+
+    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v7
+
+    iget p0, p0, LVe/i;->g:F
+
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v8
+
+    const-string v2, "TiltShiftRendererAttribute"
+
+    filled-new-array/range {v2 .. v8}, [Ljava/lang/Object;
+
+    move-result-object p0
+
+    const-string v1, "[%s] mEffectRect:(%s), mStartPoint:(%s), mEndPoint:(%s), mInvertFlag:%d, mRangeWidth:%f, mTiltShiftMaskAlpha:%f"
+
+    invoke-static {v0, v1, p0}, Ljava/lang/String;->format(Ljava/util/Locale;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

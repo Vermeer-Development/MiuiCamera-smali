@@ -29,7 +29,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/android/camera/data/data/B;",
+            "Lcom/android/camera/data/data/A;",
             ">;"
         }
     .end annotation
@@ -99,12 +99,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -127,7 +126,7 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/android/camera/data/data/B;
+    check-cast v0, Lcom/android/camera/data/data/A;
 
     :try_start_0
     instance-of v1, p1, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$b;
@@ -138,7 +137,7 @@
 
     check-cast v1, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$b;
 
-    invoke-virtual {v1, v0, p2}, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$b;->setDataToView(Lcom/android/camera/data/data/B;I)V
+    invoke-virtual {v1, v0, p2}, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$b;->setDataToView(Lcom/android/camera/data/data/A;I)V
 
     goto :goto_1
 
@@ -154,13 +153,13 @@
 
     move-result-object v1
 
-    invoke-static {v1}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {v1}, LO/h;->m([Landroid/view/View;)V
 
     move-object v1, p1
 
     check-cast v1, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$a;
 
-    invoke-virtual {v1, v0, p2}, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$a;->setDataToView(Lcom/android/camera/data/data/B;I)V
+    invoke-virtual {v1, v0, p2}, Lcom/android/camera/fragment/beauty/BeautyExtraDoubleCheckAdapter$a;->setDataToView(Lcom/android/camera/data/data/A;I)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -233,10 +232,10 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    if-eqz p3, :cond_1
+    if-eqz p3, :cond_2
 
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -260,7 +259,7 @@
 
     move-result-object p2
 
-    const p3, 0x7f140102
+    const p3, 0x7f140105
 
     invoke-virtual {p2, p3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -274,25 +273,27 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    sget-object p0, LA/t2;->f:LA/t2;
+    sget-object p0, LC/a2;->f:LC/a2;
 
-    iget-boolean p0, p0, LA/t2;->d:Z
+    iget-boolean p0, p0, LC/a2;->d:Z
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
 
-    new-instance p0, LA/Y2;
+    new-instance p0, LC/s1;
 
-    const/16 p2, 0xf
+    const/16 p2, 0xa
 
-    invoke-direct {p0, p1, p2}, LA/Y2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p0, p1, p2}, LC/s1;-><init>(Ljava/lang/Object;I)V
 
     const-wide/16 p2, 0x64
 
     invoke-virtual {p1, p0, p2, p3}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_0
-
     :cond_1
+    :goto_0
+    return-void
+
+    :cond_2
     invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p0
@@ -303,7 +304,5 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :cond_2
-    :goto_0
     return-void
 .end method

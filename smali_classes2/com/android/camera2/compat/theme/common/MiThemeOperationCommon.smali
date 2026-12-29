@@ -110,11 +110,11 @@
 .method public supportThemeOxanium()Z
     .locals 0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p0}, LG7/b;->s1()Z
+    invoke-virtual {p0}, LI7/c;->s1()Z
 
     move-result p0
 

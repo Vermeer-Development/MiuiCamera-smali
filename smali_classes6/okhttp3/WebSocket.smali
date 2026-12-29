@@ -36,7 +36,7 @@
         "reason",
         "close",
         "(ILjava/lang/String;)Z",
-        "Lkf/A;",
+        "Lnf/x;",
         "cancel",
         "()V",
         "Factory",

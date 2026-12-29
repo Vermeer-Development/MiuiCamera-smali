@@ -48,11 +48,9 @@
 
     move-result-object p2
 
-    invoke-static {}, Landroidx/core/view/j;->b()Landroid/media/metrics/LogSessionId;
+    invoke-static {}, Landroidx/appsearch/platformstorage/x;->b()Landroid/media/metrics/LogSessionId;
 
-    move-result-object v0
-
-    invoke-static {p2, v0}, Landroidx/core/view/f;->d(Landroid/media/metrics/LogSessionId;Ljava/lang/Object;)Z
+    invoke-static {p2}, Landroidx/appfunctions/e;->k(Landroid/media/metrics/LogSessionId;)Z
 
     move-result v0
 
@@ -66,11 +64,11 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Landroidx/core/view/d;->a(Ljava/lang/Object;)Landroid/media/MediaDrm$PlaybackComponent;
+    invoke-static {p0}, Landroidx/appfunctions/c;->d(Ljava/lang/Object;)Landroid/media/MediaDrm$PlaybackComponent;
 
     move-result-object p0
 
-    invoke-static {p0, p2}, Landroidx/core/view/e;->c(Landroid/media/MediaDrm$PlaybackComponent;Landroid/media/metrics/LogSessionId;)V
+    invoke-static {p0, p2}, Landroidx/appfunctions/d;->j(Landroid/media/MediaDrm$PlaybackComponent;Landroid/media/metrics/LogSessionId;)V
 
     :cond_0
     return-void

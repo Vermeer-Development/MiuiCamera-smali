@@ -15,7 +15,7 @@
         "()V",
         "Ljava/util/logging/LogRecord;",
         "record",
-        "Lkf/A;",
+        "Lnf/x;",
         "publish",
         "(Ljava/util/logging/LogRecord;)V",
         "flush",

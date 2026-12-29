@@ -25,10 +25,10 @@
         "Lokio/Timeout;",
         "",
         "timeout",
-        "LRg/c;",
+        "LUg/c;",
         "unit",
-        "(Lokio/Timeout;JLRg/c;)Lokio/Timeout;",
-        "LRg/a;",
+        "(Lokio/Timeout;JLUg/c;)Lokio/Timeout;",
+        "LUg/a;",
         "duration",
         "timeout-HG0u8IE",
         "(Lokio/Timeout;J)Lokio/Timeout;",
@@ -80,42 +80,40 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     cmp-long p0, p3, v0
 
     if-nez p0, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     cmp-long p0, p1, p3
 
     if-gez p0, :cond_2
 
-    goto :goto_1
+    :goto_0
+    return-wide p1
 
     :cond_2
-    :goto_0
-    move-wide p1, p3
-
     :goto_1
-    return-wide p1
+    return-wide p3
 .end method
 
-.method public final timeout(Lokio/Timeout;JLRg/c;)Lokio/Timeout;
+.method public final timeout(Lokio/Timeout;JLUg/c;)Lokio/Timeout;
     .locals 0
 
     const-string p0, "<this>"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "unit"
+    const-string p0, "unit"
 
     invoke-static {p4, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p0, p4, LRg/c;->a:Ljava/util/concurrent/TimeUnit;
+    iget-object p0, p4, LUg/c;->a:Ljava/util/concurrent/TimeUnit;
 
     invoke-virtual {p1, p2, p3, p0}, Lokio/Timeout;->timeout(JLjava/util/concurrent/TimeUnit;)Lokio/Timeout;
 
@@ -135,7 +133,7 @@
 
     shr-long v0, p2, p0
 
-    sget v2, LRg/a;->d:I
+    sget v2, LUg/a;->d:I
 
     long-to-int p2, p2
 

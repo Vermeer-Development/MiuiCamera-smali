@@ -26,7 +26,7 @@
         "(Landroidx/lifecycle/Lifecycle;)V",
         "Landroidx/lifecycle/LifecycleEventObserver;",
         "observer",
-        "Lkf/A;",
+        "Lnf/x;",
         "addObserver",
         "(Landroidx/lifecycle/LifecycleEventObserver;)V",
         "clearObservers",
@@ -89,7 +89,7 @@
 .method public final addObserver(Landroidx/lifecycle/LifecycleEventObserver;)V
     .locals 1
 
-    const-string v0, "observer"
+    const-string/jumbo v0, "observer"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -103,13 +103,12 @@
 
     if-nez p0, :cond_2
 
-    goto :goto_1
+    return-object v2
 
     :cond_2
     invoke-virtual {p1, p0}, Landroid/telephony/mbms/ServiceInfo;->getNameForLocale(Ljava/util/Locale;)Ljava/lang/CharSequence;
 
-    move-result-object v2
+    move-result-object p0
 
-    :goto_1
-    return-object v2
+    return-object p0
 .end method

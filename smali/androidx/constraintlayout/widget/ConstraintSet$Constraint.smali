@@ -547,7 +547,7 @@
 
     if-ne p1, p2, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p1, Ljava/lang/IllegalArgumentException;
@@ -585,10 +585,7 @@
 
     invoke-virtual {p0, p1, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-object p0, v0
-
-    :goto_0
-    return-object p0
+    return-object v0
 .end method
 
 .method private setColorValue(Ljava/lang/String;I)V
@@ -971,13 +968,12 @@
 
     invoke-virtual {p0, p1}, Landroidx/constraintlayout/widget/ConstraintSet$Constraint$Delta;->printDelta(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string p0, "DELTA IS NULL"
 
     invoke-static {p1, p0}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method

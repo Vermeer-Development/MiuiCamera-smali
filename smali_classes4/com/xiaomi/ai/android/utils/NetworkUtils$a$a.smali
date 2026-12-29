@@ -57,7 +57,7 @@
 
     const-string p0, "onReceive: ConnectivityManager is null"
 
-    invoke-static {v1, p0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 
@@ -74,11 +74,11 @@
     :catch_0
     move-exception v0
 
-    invoke-static {v0}, Lu9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {v0}, Lv9/a;->e(Ljava/lang/Throwable;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v1, v0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     const/4 v0, 0x0
 
@@ -107,9 +107,9 @@
 
     iget-object v0, p0, Lcom/xiaomi/ai/android/utils/NetworkUtils$a$a;->b:Lcom/xiaomi/ai/android/utils/NetworkUtils$a;
 
-    iget-object v0, v0, Lcom/xiaomi/ai/android/utils/NetworkUtils$a;->a:Lj9/d;
+    iget-object v0, v0, Lcom/xiaomi/ai/android/utils/NetworkUtils$a;->a:Ll9/c;
 
-    iget-object v0, v0, Lj9/d;->i:Lj9/j;
+    iget-object v0, v0, Ll9/c;->i:Ll9/i;
 
     const/4 v1, 0x3
 
@@ -121,17 +121,17 @@
 
     iget-object v3, p0, Lcom/xiaomi/ai/android/utils/NetworkUtils$a$a;->b:Lcom/xiaomi/ai/android/utils/NetworkUtils$a;
 
-    iget-object v3, v3, Lcom/xiaomi/ai/android/utils/NetworkUtils$a;->a:Lj9/d;
+    iget-object v3, v3, Lcom/xiaomi/ai/android/utils/NetworkUtils$a;->a:Ll9/c;
 
-    iget-object v3, v3, Lj9/d;->e:Lj9/b;
+    iget-object v3, v3, Ll9/c;->e:Ll9/b;
 
-    iget-object v4, v3, Lj9/b;->a:Lj9/d;
+    iget-object v4, v3, Ll9/b;->a:Ll9/c;
 
-    iget-object v4, v4, Lj9/d;->b:LJj/o;
+    iget-object v4, v4, Ll9/c;->b:Lt9/a;
 
     const-string v5, "connection.keep_alive_type"
 
-    invoke-virtual {v4, v5, v2}, LJj/o;->d(Ljava/lang/String;I)I
+    invoke-virtual {v4, v5, v2}, Lt9/a;->b(Ljava/lang/String;I)I
 
     move-result v2
 
@@ -140,7 +140,7 @@
     if-eqz v0, :cond_2
 
     :cond_1
-    invoke-virtual {v3, v1}, Lj9/b;->C(Z)V
+    invoke-virtual {v3, v1}, Ll9/b;->D(Z)V
 
     :cond_2
     iget-object p0, p0, Lcom/xiaomi/ai/android/utils/NetworkUtils$a$a;->b:Lcom/xiaomi/ai/android/utils/NetworkUtils$a;
@@ -164,7 +164,7 @@
 
     move-result-object v0
 
-    invoke-static {v1, v0}, Lu9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v0}, Lv9/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/xiaomi/ai/android/utils/NetworkUtils$a$a;->b:Lcom/xiaomi/ai/android/utils/NetworkUtils$a;
 

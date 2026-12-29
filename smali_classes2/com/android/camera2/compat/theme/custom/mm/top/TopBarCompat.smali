@@ -4,8 +4,8 @@
 
 # interfaces
 .implements Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;
-.implements LV3/Y;
-.implements LV3/h1;
+.implements LX3/Y;
+.implements LX3/h1;
 
 
 # instance fields
@@ -26,13 +26,13 @@
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->mBaseFragmentTopConfig:Lcom/android/camera2/compat/theme/custom/mm/top/BaseFragmentTopBar;
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p1
 
-    iget v0, p1, Le0/o;->s:I
+    iget v0, p1, Lg0/s;->s:I
 
-    invoke-virtual {p1, v0}, Le0/o;->B(I)I
+    invoke-virtual {p1, v0}, Lg0/s;->B(I)I
 
     move-result p1
 
@@ -49,98 +49,98 @@
     return-void
 .end method
 
-.method public static synthetic E2(LV3/h1;)V
+.method public static synthetic D2(LX3/h1;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$animTopBlackCover$15(LV3/h1;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$animTopBlackCover$15(LX3/h1;)V
 
     return-void
 .end method
 
-.method public static synthetic K2([ILV3/h1;)V
+.method public static synthetic K2([ILX3/h1;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$updateConfigItem$6([ILV3/h1;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$updateConfigItem$6([ILX3/h1;)V
 
     return-void
 .end method
 
-.method public static synthetic L1(Z[ILV3/h1;)V
+.method public static synthetic L1(Z[ILX3/h1;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$hideTopBar$9(Z[ILV3/h1;)V
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$hideTopBar$9(Z[ILX3/h1;)V
 
     return-void
 .end method
 
-.method public static synthetic M0(Landroid/view/View;LV3/h1;)V
+.method public static synthetic M0(LX3/h1;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$onVideoFpsClick$2(Landroid/view/View;LV3/h1;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$forceShowConfigMenu$12(LX3/h1;)V
 
     return-void
 .end method
 
-.method public static synthetic O0(LV3/h1;)V
+.method public static synthetic O0(LX3/h1;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$forceShowConfigMenu$12(LV3/h1;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$startLiveShotAnimation$7(LX3/h1;)V
 
     return-void
 .end method
 
-.method public static synthetic P2(ZLV3/h1;)V
+.method public static synthetic P(LX3/h1;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$changeViewAccessibility$18(ZLV3/h1;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$setConfigMenuResetWhenRestartmode$10(LX3/h1;)V
 
     return-void
 .end method
 
-.method public static synthetic Q(LV3/f1;)V
+.method public static synthetic P2(LX3/Y;LX3/h;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$onBackEvent$5(LV3/f1;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$registerBackStack$17(LX3/Y;LX3/h;)V
 
     return-void
 .end method
 
-.method public static synthetic R(LV3/Y;LV3/h;)V
+.method public static synthetic R(LX3/f1;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$unRegisterBackStack$17(LV3/Y;LV3/h;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$onBackEvent$5(LX3/f1;)V
 
     return-void
 .end method
 
-.method public static synthetic W(Z[ILV3/h1;)V
+.method public static synthetic S(Z[ILX3/h1;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$showTopBar$11(Z[ILV3/h1;)V
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$showTopBar$11(Z[ILX3/h1;)V
 
     return-void
 .end method
 
-.method public static synthetic d0(LV3/h1;)V
+.method public static synthetic Y(LX3/h1;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$refreshExtraMenu$8(LV3/h1;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$refreshExtraMenu$8(LX3/h1;)V
 
     return-void
 .end method
 
-.method public static synthetic f0(Z[ILV3/h1;)V
+.method public static synthetic f0(Z[ILX3/h1;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$disableTopBarItem$13(Z[ILV3/h1;)V
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$disableTopBarItem$13(Z[ILX3/h1;)V
 
     return-void
 .end method
 
-.method public static synthetic f1(LV3/h1;)V
+.method public static synthetic g1(ZLX3/h1;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$startLiveShotAnimation$7(LV3/h1;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$changeViewAccessibility$19(ZLX3/h1;)V
 
     return-void
 .end method
@@ -158,7 +158,7 @@
 
     move-result-object p0
 
-    const v0, 0x7f080577
+    const v0, 0x7f080578
 
     if-ltz p1, :cond_0
 
@@ -227,7 +227,7 @@
         value = {
             "()",
             "Ljava/util/Optional<",
-            "LV3/h1;",
+            "LX3/h1;",
             ">;"
         }
     .end annotation
@@ -238,11 +238,11 @@
 
     move-result-object p0
 
-    new-instance v0, LA/m;
+    new-instance v0, LC3/k;
 
-    const/16 v1, 0x12
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1}, LA/m;-><init>(I)V
+    invoke-direct {v0, v1}, LC3/k;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -251,220 +251,236 @@
     return-object p0
 .end method
 
-.method public static synthetic i0(LV3/f1;)V
+.method public static synthetic i0(LX3/f1;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$onBackEvent$4(LV3/f1;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$onBackEvent$4(LX3/f1;)V
 
     return-void
 .end method
 
-.method public static synthetic l(Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;)LV3/h1;
+.method public static synthetic l(Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;)LX3/h1;
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$getTopBarOpt$0(Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;)LV3/h1;
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$getTopBarOpt$0(Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;)LX3/h1;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static synthetic lambda$animTopBlackCover$15(LV3/h1;)V
+.method private static synthetic lambda$animTopBlackCover$15(LX3/h1;)V
     .locals 0
 
-    invoke-interface {p0}, LV3/h1;->animTopBlackCover()V
+    invoke-interface {p0}, LX3/h1;->animTopBlackCover()V
 
     return-void
 .end method
 
-.method private static synthetic lambda$changeViewAccessibility$18(ZLV3/h1;)V
+.method private static synthetic lambda$changeViewAccessibility$19(ZLX3/h1;)V
     .locals 0
 
-    invoke-interface {p1, p0}, LV3/c;->changeViewAccessibility(Z)V
+    invoke-interface {p1, p0}, LX3/c;->changeViewAccessibility(Z)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$disableTopBarItem$13(Z[ILV3/h1;)V
+.method private static synthetic lambda$disableTopBarItem$13(Z[ILX3/h1;)V
     .locals 0
 
-    invoke-interface {p2, p0, p1}, LV3/h1;->disableTopBarItem(Z[I)V
+    invoke-interface {p2, p0, p1}, LX3/h1;->disableTopBarItem(Z[I)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$enableTopBarItem$14(Z[ILV3/h1;)V
+.method private static synthetic lambda$enableTopBarItem$14(Z[ILX3/h1;)V
     .locals 0
 
-    invoke-interface {p2, p0, p1}, LV3/h1;->enableTopBarItem(Z[I)V
+    invoke-interface {p2, p0, p1}, LX3/h1;->enableTopBarItem(Z[I)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$expandMenuIndicator$1(LV3/h1;)V
+.method private static synthetic lambda$expandMenuIndicator$1(LX3/h1;)V
     .locals 0
 
-    invoke-interface {p0}, LV3/h1;->expandMenuIndicator()V
+    invoke-interface {p0}, LX3/h1;->expandMenuIndicator()V
 
     return-void
 .end method
 
-.method private static synthetic lambda$forceShowConfigMenu$12(LV3/h1;)V
+.method private static synthetic lambda$forceShowConfigMenu$12(LX3/h1;)V
     .locals 0
 
-    invoke-interface {p0}, LV3/h1;->forceShowConfigMenu()V
+    invoke-interface {p0}, LX3/h1;->forceShowConfigMenu()V
 
     return-void
 .end method
 
-.method private static synthetic lambda$getTopBarOpt$0(Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;)LV3/h1;
+.method private static synthetic lambda$getTopBarOpt$0(Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;)LX3/h1;
     .locals 0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
     return-object p0
 .end method
 
-.method private static synthetic lambda$hideTopBar$9(Z[ILV3/h1;)V
+.method private static synthetic lambda$hideTopBar$9(Z[ILX3/h1;)V
     .locals 0
 
-    invoke-interface {p2, p0, p1}, LV3/h1;->hideTopBar(Z[I)V
+    invoke-interface {p2, p0, p1}, LX3/h1;->hideTopBar(Z[I)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$onBackEvent$3(LV3/f1;)V
+.method private static synthetic lambda$onBackEvent$3(LX3/f1;)V
     .locals 4
 
-    const v0, 0x7f14104e
+    const v0, 0x7f1411d6
 
     const-wide/16 v1, -0x1
 
     const/16 v3, 0x8
 
-    invoke-interface {p0, v3, v0, v1, v2}, LV3/f1;->alertAiDetectTipHint(IIJ)V
+    invoke-interface {p0, v3, v0, v1, v2}, LX3/f1;->alertAiDetectTipHint(IIJ)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$onBackEvent$4(LV3/f1;)V
+.method private static synthetic lambda$onBackEvent$4(LX3/f1;)V
     .locals 0
 
-    invoke-interface {p0}, LV3/f1;->alertFlashFrontAdjustLayoutClear()V
+    invoke-interface {p0}, LX3/f1;->alertFlashFrontAdjustLayoutClear()V
 
     return-void
 .end method
 
-.method private static synthetic lambda$onBackEvent$5(LV3/f1;)V
+.method private static synthetic lambda$onBackEvent$5(LX3/f1;)V
     .locals 1
 
     const/4 v0, 0x0
 
-    invoke-interface {p0, v0, v0}, LV3/f1;->alertFlashFrontAdjustSwitchLayout(ZZ)V
+    invoke-interface {p0, v0, v0}, LX3/f1;->alertFlashFrontAdjustSwitchLayout(ZZ)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$onVideoFpsClick$2(Landroid/view/View;LV3/h1;)V
+.method private static synthetic lambda$onVideoFpsClick$2(Landroid/view/View;LX3/h1;)V
     .locals 0
 
-    invoke-interface {p1, p0}, LV3/h1;->onVideoFpsClick(Landroid/view/View;)V
+    invoke-interface {p1, p0}, LX3/h1;->onVideoFpsClick(Landroid/view/View;)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$refreshExtraMenu$8(LV3/h1;)V
+.method private static synthetic lambda$refreshExtraMenu$8(LX3/h1;)V
     .locals 0
 
-    invoke-interface {p0}, LV3/h1;->refreshExtraMenu()V
+    invoke-interface {p0}, LX3/h1;->refreshExtraMenu()V
 
     return-void
 .end method
 
-.method private static synthetic lambda$registerBackStack$16(LV3/Y;LV3/h;)V
+.method private static synthetic lambda$refreshSlideSwitchButtonIndex$16(LX3/h1;)V
     .locals 0
 
-    invoke-interface {p1, p0}, LV3/h;->kc(LV3/Y;)V
+    invoke-interface {p0}, LX3/h1;->refreshSlideSwitchButtonIndex()V
 
     return-void
 .end method
 
-.method private static synthetic lambda$setConfigMenuResetWhenRestartmode$10(LV3/h1;)V
+.method private static synthetic lambda$registerBackStack$17(LX3/Y;LX3/h;)V
     .locals 0
 
-    invoke-interface {p0}, LV3/h1;->setConfigMenuResetWhenRestartmode()V
+    invoke-interface {p1, p0}, LX3/h;->u5(LX3/Y;)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$showTopBar$11(Z[ILV3/h1;)V
+.method private static synthetic lambda$setConfigMenuResetWhenRestartmode$10(LX3/h1;)V
     .locals 0
 
-    invoke-interface {p2, p0, p1}, LV3/h1;->showTopBar(Z[I)V
+    invoke-interface {p0}, LX3/h1;->setConfigMenuResetWhenRestartmode()V
 
     return-void
 .end method
 
-.method private static synthetic lambda$startLiveShotAnimation$7(LV3/h1;)V
+.method private static synthetic lambda$showTopBar$11(Z[ILX3/h1;)V
     .locals 0
 
-    invoke-interface {p0}, LV3/h1;->startLiveShotAnimation()V
+    invoke-interface {p2, p0, p1}, LX3/h1;->showTopBar(Z[I)V
 
     return-void
 .end method
 
-.method private static synthetic lambda$unRegisterBackStack$17(LV3/Y;LV3/h;)V
+.method private static synthetic lambda$startLiveShotAnimation$7(LX3/h1;)V
     .locals 0
 
-    invoke-interface {p1, p0}, LV3/h;->a2(LV3/Y;)V
+    invoke-interface {p0}, LX3/h1;->startLiveShotAnimation()V
 
     return-void
 .end method
 
-.method private static synthetic lambda$updateConfigItem$6([ILV3/h1;)V
+.method private static synthetic lambda$unRegisterBackStack$18(LX3/Y;LX3/h;)V
     .locals 0
 
-    invoke-interface {p1, p0}, LV3/h1;->updateConfigItem([I)V
+    invoke-interface {p1, p0}, LX3/h;->f4(LX3/Y;)V
 
     return-void
 .end method
 
-.method public static synthetic n0(LV3/Y;LV3/h;)V
+.method private static synthetic lambda$updateConfigItem$6([ILX3/h1;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$registerBackStack$16(LV3/Y;LV3/h;)V
+    invoke-interface {p1, p0}, LX3/h1;->updateConfigItem([I)V
 
     return-void
 .end method
 
-.method public static synthetic o(LV3/f1;)V
+.method public static synthetic n0(Landroid/view/View;LX3/h1;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$onBackEvent$3(LV3/f1;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$onVideoFpsClick$2(Landroid/view/View;LX3/h1;)V
 
     return-void
 .end method
 
-.method public static synthetic r2(LV3/h1;)V
+.method public static synthetic o(LX3/h1;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$expandMenuIndicator$1(LV3/h1;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$refreshSlideSwitchButtonIndex$16(LX3/h1;)V
 
     return-void
 .end method
 
-.method public static synthetic s(LV3/h1;)V
+.method public static synthetic q2(LX3/h1;)V
     .locals 0
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$setConfigMenuResetWhenRestartmode$10(LV3/h1;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$expandMenuIndicator$1(LX3/h1;)V
 
     return-void
 .end method
 
-.method public static synthetic x1(Z[ILV3/h1;)V
+.method public static synthetic s(LX3/f1;)V
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$enableTopBarItem$14(Z[ILV3/h1;)V
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$onBackEvent$3(LX3/f1;)V
+
+    return-void
+.end method
+
+.method public static synthetic x1(Z[ILX3/h1;)V
+    .locals 0
+
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$enableTopBarItem$14(Z[ILX3/h1;)V
+
+    return-void
+.end method
+
+.method public static synthetic z3(LX3/Y;LX3/h;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->lambda$unRegisterBackStack$18(LX3/Y;LX3/h;)V
 
     return-void
 .end method
@@ -484,11 +500,11 @@
 
     move-result-object p0
 
-    new-instance v0, LV1/B;
+    new-instance v0, LYa/h;
 
-    const/16 v1, 0x18
+    const/16 v1, 0x1b
 
-    invoke-direct {v0, v1}, LV1/B;-><init>(I)V
+    invoke-direct {v0, v1}, LYa/h;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -524,11 +540,11 @@
 
     move-result-object p0
 
-    new-instance v0, LA3/Y;
+    new-instance v0, LC3/v;
 
-    const/4 v1, 0x4
+    const/4 v1, 0x2
 
-    invoke-direct {v0, p1, v1}, LA3/Y;-><init>(ZI)V
+    invoke-direct {v0, p1, v1}, LC3/v;-><init>(ZI)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -556,9 +572,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0}, LV3/h1;->clearAllTipsState()V
+    invoke-interface {p0}, LX3/h1;->clearAllTipsState()V
 
     :cond_0
     return-void
@@ -577,9 +593,9 @@
 
     if-eqz p0, :cond_0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0}, LV3/h1;->collapseMenuIndicator()V
+    invoke-interface {p0}, LX3/h1;->collapseMenuIndicator()V
 
     :cond_0
     return-void
@@ -592,9 +608,9 @@
 
     move-result-object p0
 
-    new-instance v0, LA3/Q1;
+    new-instance v0, LC3/A1;
 
-    invoke-direct {v0, p1, p2}, LA3/Q1;-><init>(Z[I)V
+    invoke-direct {v0, p1, p2}, LC3/A1;-><init>(Z[I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -608,9 +624,9 @@
 
     move-result-object p0
 
-    new-instance v0, LW1/f;
+    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/c;
 
-    invoke-direct {v0, p1, p2}, LW1/f;-><init>(Z[I)V
+    invoke-direct {v0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/c;-><init>(Z[I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -640,26 +656,28 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1, p2, p3, p4}, LV3/h1;->expandExtraView(Lcom/android/camera/data/data/c;Landroid/view/View;II)V
+    invoke-interface {p0, p1, p2, p3, p4}, LX3/h1;->expandExtraView(Lcom/android/camera/data/data/c;Landroid/view/View;II)V
 
     :cond_0
     return-void
 .end method
 
 .method public expandMenuIndicator()V
-    .locals 2
+    .locals 3
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->getTopBarOpt()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LX1/i;
+    new-instance v0, LX3/l1;
 
-    const/16 v1, 0x1a
+    const/16 v1, 0x16
 
-    invoke-direct {v0, v1}, LX1/i;-><init>(I)V
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, LX3/l1;-><init>(IB)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -673,11 +691,11 @@
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/module/K;
+    new-instance v0, Lad/e;
 
-    const/16 v1, 0xb
+    const/16 v1, 0x18
 
-    invoke-direct {v0, v1}, Lcom/android/camera/module/K;-><init>(I)V
+    invoke-direct {v0, v1}, Lad/e;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -691,11 +709,11 @@
 
     move-result-object p0
 
-    new-instance v0, LV1/z;
+    new-instance v0, Lcom/android/camera/features/mode/capture/d;
 
-    const/16 v1, 0x1a
+    const/16 v1, 0x14
 
-    invoke-direct {v0, v1}, LV1/z;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/capture/d;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -789,18 +807,17 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->getTipsState(Ljava/lang/String;)Z
+    invoke-interface {p0, p1}, LX3/h1;->getTipsState(Ljava/lang/String;)Z
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -842,9 +859,9 @@
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/top/m;
+    new-instance v0, LC3/d1;
 
-    invoke-direct {v0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/m;-><init>(Z[I)V
+    invoke-direct {v0, p1, p2}, LC3/d1;-><init>(Z[I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -896,9 +913,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0}, LV3/h1;->isExtraMenuShowing()Z
+    invoke-interface {p0}, LX3/h1;->isExtraMenuShowing()Z
 
     move-result p0
 
@@ -917,18 +934,17 @@
 
     if-eqz p0, :cond_0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0}, LV3/h1;->isMenuIndicatorExpanding()Z
+    invoke-interface {p0}, LX3/h1;->isMenuIndicatorExpanding()Z
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -953,9 +969,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0}, LV3/h1;->isShowTopLyingDirectHint()Z
+    invoke-interface {p0}, LX3/h1;->isShowTopLyingDirectHint()Z
 
     move-result p0
 
@@ -1001,7 +1017,7 @@
     return-void
 .end method
 
-.method public notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+.method public notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -1011,7 +1027,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->mCurrentTopBar:Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;
 
-    invoke-interface {p0, p1, p2, p3, p4}, Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;->notifyPreviewRectChange(Lk3/g;Landroid/graphics/Rect;FLk3/o;)V
+    invoke-interface {p0, p1, p2, p3, p4}, Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;->notifyPreviewRectChange(Lm3/g;Landroid/graphics/Rect;FLm3/o;)V
 
     return-void
 .end method
@@ -1057,15 +1073,15 @@
 
     if-ne p1, v2, :cond_0
 
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, Lad/e;
+    new-instance v1, Lb2/e;
 
-    const/16 v3, 0x14
+    const/16 v3, 0x16
 
-    invoke-direct {v1, v3}, Lad/e;-><init>(I)V
+    invoke-direct {v1, v3}, Lb2/e;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1140,15 +1156,15 @@
     return v1
 
     :cond_5
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/x;
+    new-instance v0, LC/a0;
 
-    const/16 v1, 0x12
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1}, LA/x;-><init>(I)V
+    invoke-direct {v0, v1}, LC/a0;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -1172,30 +1188,30 @@
 
     if-eq p1, p0, :cond_6
 
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LW5/e;
+    new-instance p1, Lc2/h;
 
-    const/16 v0, 0x18
+    const/16 v0, 0x13
 
-    invoke-direct {p1, v0}, LW5/e;-><init>(I)V
+    invoke-direct {p1, v0}, Lc2/h;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     goto :goto_1
 
     :cond_6
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera/fragment/top/e;
+    new-instance p1, Lcom/android/camera/features/mode/capture/j;
 
-    const/16 v0, 0xc
+    const/16 v0, 0xe
 
-    invoke-direct {p1, v0}, Lcom/android/camera/fragment/top/e;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/android/camera/features/mode/capture/j;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1230,9 +1246,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onBeautyModeClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onBeautyModeClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1264,9 +1280,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onCloseFocusClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onCloseFocusClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1293,9 +1309,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0}, LV3/h1;->onConfigItemsUpdate()V
+    invoke-interface {p0}, LX3/h1;->onConfigItemsUpdate()V
 
     :cond_0
     return-void
@@ -1322,9 +1338,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onCvClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onCvClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1364,9 +1380,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onEisClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onEisClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1393,9 +1409,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onEisProClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onEisProClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1422,9 +1438,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onFlashClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onFlashClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1451,15 +1467,15 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onHdrClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onHdrClick(Landroid/view/View;)V
 
     :cond_0
     return-void
 .end method
 
-.method public onLayoutChange(Lk3/g;Lk3/g;)V
+.method public onLayoutChange(Lm3/g;Lm3/g;)V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -1469,7 +1485,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->mCurrentTopBar:Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;
 
-    invoke-interface {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;->onLayoutChange(Lk3/g;Lk3/g;)V
+    invoke-interface {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;->onLayoutChange(Lm3/g;Lm3/g;)V
 
     return-void
 .end method
@@ -1495,9 +1511,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onMacroClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onMacroClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1524,9 +1540,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onMeterClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onMeterClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1553,9 +1569,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onMiLiveVideoQualityClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onMiLiveVideoQualityClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1582,9 +1598,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onRatioClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onRatioClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1611,20 +1627,20 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onRawClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onRawClick(Landroid/view/View;)V
 
     :cond_0
     return-void
 .end method
 
-.method public onShot(LX/h;)V
+.method public onShot(LZ/h;)V
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->mCurrentTopBar:Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;
 
-    invoke-interface {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;->onShot(LX/h;)V
+    invoke-interface {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/ITopBar;->onShot(LZ/h;)V
 
     return-void
 .end method
@@ -1650,9 +1666,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onSlowMotionVideoFpsClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onSlowMotionVideoFpsClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1679,9 +1695,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onSlowMotionVideoQualityClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onSlowMotionVideoQualityClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1718,9 +1734,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onTimerClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onTimerClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1747,9 +1763,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onUltraPixelClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onUltraPixelClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1762,11 +1778,11 @@
 
     move-result-object p0
 
-    new-instance v0, Lad/g;
+    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/c;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, p1, v1}, Lad/g;-><init>(Landroid/view/View;I)V
+    invoke-direct {v0, p1, v1}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/c;-><init>(Landroid/view/View;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1794,9 +1810,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onVideoQualityClick(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onVideoQualityClick(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1828,9 +1844,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->onclickCclock(Landroid/view/View;)V
+    invoke-interface {p0, p1}, LX3/h1;->onclickCclock(Landroid/view/View;)V
 
     :cond_0
     return-void
@@ -1923,9 +1939,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->recheckFlashFrontAdjust(Ljava/lang/String;)V
+    invoke-interface {p0, p1}, LX3/h1;->recheckFlashFrontAdjust(Ljava/lang/String;)V
 
     :cond_0
     return-void
@@ -1938,29 +1954,47 @@
 
     move-result-object p0
 
-    new-instance v0, LV3/l1;
+    new-instance v0, Lcom/android/camera/features/mode/cinematic/e;
 
-    const/16 v1, 0x16
+    const/16 v1, 0xf
 
-    invoke-direct {v0, v1}, LV3/l1;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/e;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 .end method
 
-.method public final registerBackStack(LV3/Y;)V
+.method public refreshSlideSwitchButtonIndex()V
     .locals 2
 
-    invoke-static {}, LV3/h;->impl()Ljava/util/Optional;
+    invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->getTopBarOpt()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/I0;
+    new-instance v0, Lcom/android/camera/features/mode/capture/h;
 
-    const/16 v1, 0x13
+    const/16 v1, 0x17
 
-    invoke-direct {v0, p1, v1}, LA/I0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/capture/h;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return-void
+.end method
+
+.method public final registerBackStack(LX3/Y;)V
+    .locals 2
+
+    invoke-static {}, LX3/h;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, LH1/b;
+
+    const/16 v1, 0x8
+
+    invoke-direct {v0, p1, v1}, LH1/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1970,13 +2004,13 @@
 .method public registerProtocol()V
     .locals 2
 
-    invoke-virtual {p0, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->registerBackStack(LX3/Y;)V
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/h1;
+    const-class v1, LX3/h1;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -2010,18 +2044,17 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->reverseExpandTopBar(Z)Z
+    invoke-interface {p0, p1}, LX3/h1;->reverseExpandTopBar(Z)Z
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2063,11 +2096,11 @@
 
     move-result-object p0
 
-    new-instance v0, LW5/d;
+    new-instance v0, Lcom/android/camera/features/mode/cinematic/i;
 
-    const/16 v1, 0x19
+    const/16 v1, 0xe
 
-    invoke-direct {v0, v1}, LW5/d;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2095,9 +2128,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->setIsShowTopLyingDirectHint(Z)V
+    invoke-interface {p0, p1}, LX3/h1;->setIsShowTopLyingDirectHint(Z)V
 
     :cond_0
     return-void
@@ -2110,9 +2143,9 @@
 
     if-eqz p0, :cond_0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->setMenuIndicatorState(I)V
+    invoke-interface {p0, p1}, LX3/h1;->setMenuIndicatorState(I)V
 
     :cond_0
     return-void
@@ -2125,9 +2158,9 @@
 
     if-eqz p0, :cond_0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1}, LV3/h1;->setMenuIndicatorVisibility(I)V
+    invoke-interface {p0, p1}, LX3/h1;->setMenuIndicatorVisibility(I)V
 
     :cond_0
     return-void
@@ -2154,9 +2187,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1, p2}, LV3/h1;->setTipsExtra(Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-interface {p0, p1, p2}, LX3/h1;->setTipsExtra(Ljava/lang/String;Landroid/os/Bundle;)V
 
     :cond_0
     return-void
@@ -2183,9 +2216,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1, p2}, LV3/h1;->setTipsState(Ljava/lang/String;Z)V
+    invoke-interface {p0, p1, p2}, LX3/h1;->setTipsState(Ljava/lang/String;Z)V
 
     :cond_0
     return-void
@@ -2203,7 +2236,7 @@
     return-void
 .end method
 
-.method public showTips(LV3/B;Z)V
+.method public showTips(LX3/B;Z)V
     .locals 1
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->getTopBarOpt()Ljava/util/Optional;
@@ -2224,9 +2257,9 @@
 
     move-result-object p0
 
-    check-cast p0, LV3/h1;
+    check-cast p0, LX3/h1;
 
-    invoke-interface {p0, p1, p2}, LV3/h1;->showTips(LV3/B;Z)V
+    invoke-interface {p0, p1, p2}, LX3/h1;->showTips(LX3/B;Z)V
 
     :cond_0
     return-void
@@ -2243,9 +2276,9 @@
 
     move-result-object p0
 
-    new-instance v0, LA3/Y0;
+    new-instance v0, LC3/O1;
 
-    invoke-direct {v0, p1, p2}, LA3/Y0;-><init>(Z[I)V
+    invoke-direct {v0, p1, p2}, LC3/O1;-><init>(Z[I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2264,29 +2297,29 @@
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/features/mode/capture/o;
+    new-instance v0, LR/b;
 
-    const/16 v1, 0x13
+    const/16 v1, 0x1a
 
-    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/capture/o;-><init>(I)V
+    invoke-direct {v0, v1}, LR/b;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return-void
 .end method
 
-.method public final unRegisterBackStack(LV3/Y;)V
+.method public final unRegisterBackStack(LX3/Y;)V
     .locals 2
 
-    invoke-static {}, LV3/h;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/h;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/B;
+    new-instance v0, LE3/D;
 
-    const/16 v1, 0x17
+    const/16 v1, 0x11
 
-    invoke-direct {v0, p1, v1}, LA/B;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LE3/D;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2296,13 +2329,13 @@
 .method public unRegisterProtocol()V
     .locals 2
 
-    invoke-virtual {p0, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarCompat;->unRegisterBackStack(LX3/Y;)V
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/h1;
+    const-class v1, LX3/h1;
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, v1, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -2314,11 +2347,11 @@
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/top/l;
+    new-instance v0, LC3/w;
 
-    const/4 v1, 0x0
+    const/4 v1, 0x1
 
-    invoke-direct {v0, p1, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/l;-><init>([II)V
+    invoke-direct {v0, p1, v1}, LC3/w;-><init>([II)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -2332,11 +2365,11 @@
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/fragment/J;
+    new-instance v0, LXe/b;
 
-    const/16 v1, 0x10
+    const/16 v1, 0x17
 
-    invoke-direct {v0, v1}, Lcom/android/camera/fragment/J;-><init>(I)V
+    invoke-direct {v0, v1}, LXe/b;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

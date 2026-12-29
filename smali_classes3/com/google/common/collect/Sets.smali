@@ -93,9 +93,6 @@
 
 .method public static combinations(Ljava/util/Set;I)Ljava/util/Set;
     .locals 3
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -178,6 +175,12 @@
 
 .method public static complementOf(Ljava/util/Collection;)Ljava/util/EnumSet;
     .locals 2
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -242,6 +245,9 @@
 
 .method public static complementOf(Ljava/util/Collection;Ljava/lang/Class;)Ljava/util/EnumSet;
     .locals 1
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -271,7 +277,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 10
     :cond_0
@@ -279,7 +285,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -299,11 +304,11 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "set1"
+    const-string v0, "set1"
 
     invoke-static {p0, v0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v0, "set2"
+    const-string v0, "set2"
 
     invoke-static {p1, v0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -316,10 +321,6 @@
 
 .method public static equalsImpl(Ljava/util/Set;Ljava/lang/Object;)Z
     .locals 4
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -341,7 +342,7 @@
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_1
 
     check-cast p1, Ljava/util/Set;
 
@@ -365,16 +366,10 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
-
-    :cond_1
-    move v0, v2
-
-    :goto_0
     return v0
 
     :catch_0
-    :cond_2
+    :cond_1
     return v2
 .end method
 
@@ -788,11 +783,11 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "set1"
+    const-string v0, "set1"
 
     invoke-static {p0, v0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v0, "set2"
+    const-string v0, "set2"
 
     invoke-static {p1, v0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -805,6 +800,9 @@
 
 .method private static makeComplementByHand(Ljava/util/Collection;Ljava/lang/Class;)Ljava/util/EnumSet;
     .locals 0
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -882,6 +880,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E:",
@@ -903,6 +904,9 @@
 .method public static newCopyOnWriteArraySet(Ljava/lang/Iterable;)Ljava/util/concurrent/CopyOnWriteArraySet;
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -1013,7 +1017,7 @@
 
     invoke-direct {v0, p0}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
 
-    goto :goto_0
+    return-object v0
 
     .line 6
     :cond_0
@@ -1023,10 +1027,9 @@
 
     invoke-static {p0}, Lcom/google/common/collect/Sets;->newHashSet(Ljava/util/Iterator;)Ljava/util/HashSet;
 
-    move-result-object v0
+    move-result-object p0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public static newHashSet(Ljava/util/Iterator;)Ljava/util/HashSet;
@@ -1441,9 +1444,6 @@
 
 .method public static subSet(Ljava/util/NavigableSet;Lcom/google/common/collect/Range;)Ljava/util/NavigableSet;
     .locals 6
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
@@ -1519,7 +1519,7 @@
     move v0, v1
 
     :goto_0
-    const-string/jumbo v3, "set is using a custom comparator which is inconsistent with the natural ordering."
+    const-string v3, "set is using a custom comparator which is inconsistent with the natural ordering."
 
     invoke-static {v0, v3}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/Object;)V
 
@@ -1657,11 +1657,11 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "set1"
+    const-string v0, "set1"
 
     invoke-static {p0, v0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v0, "set2"
+    const-string v0, "set2"
 
     invoke-static {p1, v0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1712,11 +1712,11 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "set1"
+    const-string v0, "set1"
 
     invoke-static {p0, v0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const-string/jumbo v0, "set2"
+    const-string v0, "set2"
 
     invoke-static {p1, v0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1749,7 +1749,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance v0, Lcom/google/common/collect/Sets$UnmodifiableNavigableSet;
@@ -1759,6 +1759,5 @@
     return-object v0
 
     :cond_1
-    :goto_0
     return-object p0
 .end method

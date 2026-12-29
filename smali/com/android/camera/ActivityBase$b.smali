@@ -40,9 +40,9 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    const-string v0, "onCameraAvailable: "
+    const-string/jumbo v0, "onCameraAvailable: "
 
-    invoke-static {v0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -56,11 +56,11 @@
 
     iget-object p0, p0, Lcom/android/camera/ActivityBase$b;->a:Lcom/android/camera/ActivityBase;
 
-    iget-boolean v0, p0, Lcom/android/camera/ActivityBase;->E0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ActivityBase;->D0:Z
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/ActivityBase;->F0:Ljava/lang/String;
+    iget-object v0, p0, Lcom/android/camera/ActivityBase;->E0:Ljava/lang/String;
 
     if-eqz v0, :cond_0
 
@@ -70,15 +70,15 @@
 
     if-eqz p1, :cond_0
 
-    sget-boolean p1, LG7/c;->d:Z
+    sget-boolean p1, LI7/d;->d:Z
 
     if-eqz p1, :cond_0
 
-    sget-boolean p1, Lt6/b;->j:Z
+    sget-boolean p1, Lv6/b;->j:Z
 
     if-nez p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->Cj()V
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->Dj()V
 
     :cond_0
     return-void
@@ -93,9 +93,9 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    const-string p0, "onCameraUnavailable: "
+    const-string/jumbo p0, "onCameraUnavailable: "
 
-    invoke-static {p0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

@@ -36,7 +36,7 @@
         "clearTimeout",
         "()Lokio/Timeout;",
         "clearDeadline",
-        "Lkf/A;",
+        "Lnf/x;",
         "throwIfReached",
         "cancel",
         "Ljava/util/concurrent/locks/Condition;",
@@ -51,7 +51,7 @@
         "Lkotlin/Function0;",
         "block",
         "intersectWith",
-        "(Lokio/Timeout;Lzf/a;)Ljava/lang/Object;",
+        "(Lokio/Timeout;LCf/a;)Ljava/lang/Object;",
         "Z",
         "J",
         "cancelMark",
@@ -191,7 +191,7 @@
     :goto_0
     cmp-long v0, v1, v3
 
-    const-string/jumbo v5, "timeout"
+    const-string v5, "timeout"
 
     if-lez v0, :cond_5
 
@@ -206,13 +206,14 @@
 
     if-lez p1, :cond_3
 
-    return-void
+    goto :goto_1
 
     :cond_3
     iget-object p0, p0, Lokio/Timeout;->cancelMark:Ljava/lang/Object;
 
     if-eq p0, v0, :cond_4
 
+    :goto_1
     return-void
 
     :cond_4
@@ -282,7 +283,7 @@
 .method public final deadline(JLjava/util/concurrent/TimeUnit;)Lokio/Timeout;
     .locals 2
 
-    const-string/jumbo v0, "unit"
+    const-string v0, "unit"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -311,7 +312,7 @@
     :cond_0
     const-string p0, "duration <= 0: "
 
-    invoke-static {p1, p2, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -372,7 +373,7 @@
     return p0
 .end method
 
-.method public final intersectWith(Lokio/Timeout;Lzf/a;)Ljava/lang/Object;
+.method public final intersectWith(Lokio/Timeout;LCf/a;)Ljava/lang/Object;
     .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -380,7 +381,7 @@
             "Ljava/lang/Object;",
             ">(",
             "Lokio/Timeout;",
-            "Lzf/a<",
+            "LCf/a<",
             "+TT;>;)TT;"
         }
     .end annotation
@@ -447,7 +448,7 @@
 
     :cond_0
     :try_start_0
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p2
     :try_end_0
@@ -499,7 +500,7 @@
 
     :cond_4
     :try_start_1
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p2
     :try_end_1
@@ -601,7 +602,7 @@
 .method public timeout(JLjava/util/concurrent/TimeUnit;)Lokio/Timeout;
     .locals 2
 
-    const-string/jumbo v0, "unit"
+    const-string v0, "unit"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -620,9 +621,9 @@
     return-object p0
 
     :cond_0
-    const-string/jumbo p0, "timeout < 0: "
+    const-string p0, "timeout < 0: "
 
-    invoke-static {p1, p2, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -716,7 +717,7 @@
     :goto_0
     cmp-long v0, v1, v3
 
-    const-string/jumbo v3, "timeout"
+    const-string v3, "timeout"
 
     if-lez v0, :cond_5
 
@@ -745,13 +746,14 @@
 
     if-gez p1, :cond_3
 
-    return-void
+    goto :goto_1
 
     :cond_3
     iget-object p0, p0, Lokio/Timeout;->cancelMark:Ljava/lang/Object;
 
     if-eq p0, v0, :cond_4
 
+    :goto_1
     return-void
 
     :cond_4

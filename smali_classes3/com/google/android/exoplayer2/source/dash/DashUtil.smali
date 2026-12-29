@@ -122,7 +122,7 @@
 
     if-eqz p1, :cond_1
 
-    goto :goto_0
+    return-object v1
 
     :cond_1
     const/4 p1, 0x0
@@ -131,12 +131,9 @@
 
     move-result-object p0
 
-    move-object v1, p0
+    check-cast p0, Lcom/google/android/exoplayer2/source/dash/manifest/Representation;
 
-    check-cast v1, Lcom/google/android/exoplayer2/source/dash/manifest/Representation;
-
-    :goto_0
-    return-object v1
+    return-object p0
 .end method
 
 .method public static loadChunkIndex(Lcom/google/android/exoplayer2/upstream/DataSource;ILcom/google/android/exoplayer2/source/dash/manifest/Representation;)Lcom/google/android/exoplayer2/extractor/ChunkIndex;
@@ -258,15 +255,14 @@
 
     if-nez p0, :cond_1
 
-    goto :goto_0
+    return-object p1
 
     :cond_1
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/Format;->withManifestFormatInfo(Lcom/google/android/exoplayer2/Format;)Lcom/google/android/exoplayer2/Format;
 
-    move-result-object p1
+    move-result-object p0
 
-    :goto_0
-    return-object p1
+    return-object p0
 .end method
 
 .method private static loadInitializationData(Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/source/dash/manifest/Representation;IZ)V
@@ -380,15 +376,13 @@
     move-result-object v3
 
     .line 11
-    new-instance p2, Lcom/google/android/exoplayer2/source/chunk/InitializationChunk;
+    new-instance v1, Lcom/google/android/exoplayer2/source/chunk/InitializationChunk;
 
     iget-object v4, p1, Lcom/google/android/exoplayer2/source/dash/manifest/Representation;->format:Lcom/google/android/exoplayer2/Format;
 
     const/4 v5, 0x0
 
     const/4 v6, 0x0
-
-    move-object v1, p2
 
     move-object v2, p0
 
@@ -397,7 +391,7 @@
     invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/source/chunk/InitializationChunk;-><init>(Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;Lcom/google/android/exoplayer2/Format;ILjava/lang/Object;Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;)V
 
     .line 12
-    invoke-virtual {p2}, Lcom/google/android/exoplayer2/source/chunk/InitializationChunk;->load()V
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/source/chunk/InitializationChunk;->load()V
 
     return-void
 .end method
@@ -564,7 +558,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/dash/manifest/Representation;->baseUrls:Lcom/google/common/collect/ImmutableList;
@@ -585,8 +579,7 @@
 
     invoke-virtual {p0}, Landroid/net/Uri;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method

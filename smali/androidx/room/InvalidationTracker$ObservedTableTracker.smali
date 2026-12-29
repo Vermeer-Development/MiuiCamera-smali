@@ -36,7 +36,7 @@
         "onAdded",
         "([I)Z",
         "onRemoved",
-        "Lkf/A;",
+        "Lnf/x;",
         "resetTriggerState",
         "()V",
         "getTablesToSync",
@@ -317,7 +317,7 @@
     goto :goto_0
 
     :cond_1
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -386,7 +386,7 @@
     goto :goto_0
 
     :cond_1
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -416,7 +416,7 @@
 
     iput-boolean v0, p0, Landroidx/room/InvalidationTracker$ObservedTableTracker;->needsSync:Z
 
-    sget-object v0, Lkf/A;->a:Lkf/A;
+    sget-object v0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

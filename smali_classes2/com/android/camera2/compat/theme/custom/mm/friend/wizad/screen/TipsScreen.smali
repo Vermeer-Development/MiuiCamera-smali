@@ -22,7 +22,7 @@
 
     const-string v0, "TipsScreen"
 
-    invoke-static {v0}, LFb/b;->a(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, LHb/b;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -66,7 +66,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p1}, LBb/b;->d(Landroid/content/Context;)Z
+    invoke-static {p1}, LDb/b;->d(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -78,7 +78,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->showNoWifiView()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->getFriendShotWizard()Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;
@@ -87,7 +87,6 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->showScanView()V
 
-    :goto_0
     return-void
 .end method
 
@@ -149,7 +148,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-static {v0}, LBb/b;->d(Landroid/content/Context;)Z
+    invoke-static {v0}, LDb/b;->d(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -161,7 +160,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->cancelFriendShotService()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->getFriendShotWizard()Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;
@@ -184,7 +183,6 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->removeFragment()V
 
-    :goto_0
     return-void
 .end method
 
@@ -203,7 +201,7 @@
 
     invoke-static {v1, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    const v1, 0x7f140727
+    const v1, 0x7f140783
 
     invoke-virtual {p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->setAlertDialogTitle(I)V
 
@@ -223,7 +221,7 @@
 
     move-result-object v2
 
-    const v3, 0x7f140598
+    const v3, 0x7f1405e1
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(I)V
 
@@ -231,11 +229,11 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/xiaomi/microfilm/vlog/vv/w;
+    new-instance v2, Lcom/android/camera/fragment/f;
 
-    const/4 v3, 0x1
+    const/4 v3, 0x5
 
-    invoke-direct {v2, p0, v3}, Lcom/xiaomi/microfilm/vlog/vv/w;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v3}, Lcom/android/camera/fragment/f;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -251,7 +249,7 @@
 
     move-result-object v0
 
-    const v2, 0x7f14071c
+    const v2, 0x7f140778
 
     invoke-virtual {v0, v2}, Landroid/widget/TextView;->setText(I)V
 
@@ -259,11 +257,11 @@
 
     move-result-object v0
 
-    new-instance v1, LK2/e;
+    new-instance v1, LN2/b;
 
-    const/4 v2, 0x3
+    const/4 v2, 0x4
 
-    invoke-direct {v1, p0, v2}, LK2/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LN2/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -289,7 +287,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p1}, LBb/b;->d(Landroid/content/Context;)Z
+    invoke-static {p1}, LDb/b;->d(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -301,7 +299,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->showNoWifiView()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardScreen;->getFriendShotWizard()Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;
@@ -317,7 +315,6 @@
     invoke-virtual {p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard;->onTimeReached(Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizard$Timer;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

@@ -56,7 +56,7 @@
         "getDescription",
         "Ljava/math/BigInteger;",
         "bigInteger$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getBigInteger",
         "()Ljava/math/BigInteger;",
         "bigInteger",
@@ -88,7 +88,7 @@
 
 
 # instance fields
-.field private final bigInteger$delegate:Lkf/f;
+.field private final bigInteger$delegate:Lnf/e;
 
 .field private final description:Ljava/lang/String;
 
@@ -163,11 +163,11 @@
 
     invoke-direct {p1, p0}, Landroidx/window/core/Version$bigInteger$2;-><init>(Landroidx/window/core/Version;)V
 
-    invoke-static {p1}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {p1}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/window/core/Version;->bigInteger$delegate:Lkf/f;
+    iput-object p1, p0, Landroidx/window/core/Version;->bigInteger$delegate:Lnf/e;
 
     return-void
 .end method
@@ -216,9 +216,9 @@
 .method private final getBigInteger()Ljava/math/BigInteger;
     .locals 1
 
-    iget-object p0, p0, Landroidx/window/core/Version;->bigInteger$delegate:Lkf/f;
+    iget-object p0, p0, Landroidx/window/core/Version;->bigInteger$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -248,7 +248,7 @@
 .method public compareTo(Landroidx/window/core/Version;)I
     .locals 1
 
-    const-string v0, "other"
+    const-string/jumbo v0, "other"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -313,7 +313,9 @@
 
     if-ne p0, p1, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1
@@ -380,7 +382,7 @@
 
     iget-object v0, p0, Landroidx/window/core/Version;->description:Ljava/lang/String;
 
-    invoke-static {v0}, LQg/p;->R(Ljava/lang/CharSequence;)Z
+    invoke-static {v0}, LTg/p;->G(Ljava/lang/CharSequence;)Z
 
     move-result v0
 
@@ -420,7 +422,7 @@
 
     iget p0, p0, Landroidx/window/core/Version;->patch:I
 
-    invoke-static {v1, v0, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v1, v0, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

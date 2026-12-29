@@ -101,48 +101,46 @@
 .end method
 
 .method private powMod(JJJ)J
-    .locals 9
+    .locals 8
 
     const-wide/16 v0, 0x1
 
-    move-wide v3, v0
+    move-wide v2, p3
+
+    move-wide p3, p1
+
+    move-wide p1, v0
 
     :goto_0
-    const-wide/16 v5, 0x0
+    const-wide/16 v4, 0x0
 
-    cmp-long v2, p3, v5
+    cmp-long v6, v2, v4
 
-    if-eqz v2, :cond_1
+    if-eqz v6, :cond_1
 
-    and-long v7, p3, v0
+    and-long v6, v2, v0
 
-    cmp-long v2, v7, v5
+    cmp-long v4, v6, v4
 
-    if-eqz v2, :cond_0
+    if-eqz v4, :cond_0
 
-    move-object v2, p0
-
-    move-wide v5, p1
-
-    move-wide v7, p5
-
-    invoke-virtual/range {v2 .. v8}, Lcom/google/common/math/LongMath$MillerRabinTester;->mulMod(JJJ)J
-
-    move-result-wide v3
-
-    :cond_0
-    invoke-virtual {p0, p1, p2, p5, p6}, Lcom/google/common/math/LongMath$MillerRabinTester;->squareMod(JJ)J
+    invoke-virtual/range {p0 .. p6}, Lcom/google/common/math/LongMath$MillerRabinTester;->mulMod(JJJ)J
 
     move-result-wide p1
 
-    const/4 v2, 0x1
+    :cond_0
+    invoke-virtual {p0, p3, p4, p5, p6}, Lcom/google/common/math/LongMath$MillerRabinTester;->squareMod(JJ)J
 
-    shr-long/2addr p3, v2
+    move-result-wide p3
+
+    const/4 v4, 0x1
+
+    shr-long/2addr v2, v4
 
     goto :goto_0
 
     :cond_1
-    return-wide v3
+    return-wide p1
 .end method
 
 .method public static test(JJ)Z
@@ -170,74 +168,70 @@
 .end method
 
 .method private testWitness(JJ)Z
-    .locals 15
+    .locals 12
 
-    move-wide/from16 v7, p3
+    const-wide/16 v7, 0x1
 
-    const-wide/16 v9, 0x1
+    sub-long v9, p3, v7
 
-    sub-long v11, v7, v9
+    invoke-static {v9, v10}, Ljava/lang/Long;->numberOfTrailingZeros(J)I
 
-    invoke-static {v11, v12}, Ljava/lang/Long;->numberOfTrailingZeros(J)I
+    move-result v11
 
-    move-result v13
+    shr-long v3, v9, v11
 
-    shr-long v3, v11, v13
+    rem-long v1, p1, p3
 
-    rem-long v1, p1, v7
+    const-wide/16 p1, 0x0
 
-    const-wide/16 v5, 0x0
+    cmp-long p1, v1, p1
 
-    cmp-long v0, v1, v5
+    const/4 p2, 0x1
 
-    const/4 v14, 0x1
+    if-nez p1, :cond_0
 
-    if-nez v0, :cond_0
-
-    return v14
+    return p2
 
     :cond_0
     move-object v0, p0
 
-    move-wide/from16 v5, p3
+    move-wide v5, p3
 
     invoke-direct/range {v0 .. v6}, Lcom/google/common/math/LongMath$MillerRabinTester;->powMod(JJJ)J
 
-    move-result-wide v0
+    move-result-wide v1
 
-    cmp-long v2, v0, v9
+    cmp-long p1, v1, v7
 
-    if-nez v2, :cond_1
+    if-nez p1, :cond_1
 
-    return v14
+    return p2
 
     :cond_1
-    const/4 v2, 0x0
+    const/4 p1, 0x0
 
-    move v3, v2
+    move v3, p1
 
     :goto_0
-    cmp-long v4, v0, v11
+    cmp-long v4, v1, v9
 
     if-eqz v4, :cond_3
 
-    add-int/2addr v3, v14
+    add-int/2addr v3, p2
 
-    if-ne v3, v13, :cond_2
+    if-ne v3, v11, :cond_2
 
-    return v2
+    return p1
 
     :cond_2
-    move-object v4, p0
+    invoke-virtual {p0, v1, v2, v5, v6}, Lcom/google/common/math/LongMath$MillerRabinTester;->squareMod(JJ)J
 
-    invoke-virtual {p0, v0, v1, v7, v8}, Lcom/google/common/math/LongMath$MillerRabinTester;->squareMod(JJ)J
-
-    move-result-wide v0
+    move-result-wide v1
 
     goto :goto_0
 
     :cond_3
-    return v14
+    return p2
 .end method
 
 .method public static valueOf(Ljava/lang/String;)Lcom/google/common/math/LongMath$MillerRabinTester;

@@ -1,8 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+<LinearLayout android:gravity="end" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/byz" android:layoutDirection="ltr"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/invisible_second_screen_mode_icon" android:contentDescription="@string/fuh" />
-    <androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="true">
-        <TextView android:textSize="@dimen/dtd" android:textColor="@color/white_alpha_90" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/fuh" android:paddingHorizontal="3.0dip" />
-    </androidx.core.widget.NestedScrollView>
+    <ImageButton android:id="@id/gso" android:background="@drawable/gallery_share_or_delete_button_background" android:layout_width="@dimen/byz" android:layout_height="@dimen/byz" android:src="@drawable/gallery_item_share" android:scaleType="centerInside" android:layout_marginEnd="@dimen/byy" />
+    <ImageButton android:id="@id/delete" android:background="@drawable/gallery_share_or_delete_button_background" android:layout_width="@dimen/byz" android:layout_height="@dimen/byz" android:src="@drawable/gallery_item_delete" android:scaleType="centerInside" />
 </LinearLayout>

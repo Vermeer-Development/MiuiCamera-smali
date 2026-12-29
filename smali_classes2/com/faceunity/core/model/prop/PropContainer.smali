@@ -36,7 +36,7 @@
         "()Ljava/util/List;",
         "hasContains",
         "replaceProp",
-        "Lkf/A;",
+        "Lnf/x;",
         "release",
         "Lcom/faceunity/core/callback/OnPropCallBack;",
         "onPropCallBack",
@@ -44,7 +44,7 @@
         "(Lcom/faceunity/core/callback/OnPropCallBack;)V",
         "Lcom/faceunity/core/controller/prop/PropController;",
         "mPropController$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMPropController",
         "()Lcom/faceunity/core/controller/prop/PropController;",
         "mPropController",
@@ -74,7 +74,7 @@
 
 
 # instance fields
-.field private final mPropController$delegate:Lkf/f;
+.field private final mPropController$delegate:Lnf/e;
 
 .field private mPropLock:Ljava/lang/Object;
 
@@ -111,11 +111,11 @@
 
     sget-object v0, Lcom/faceunity/core/model/prop/PropContainer$mPropController$2;->INSTANCE:Lcom/faceunity/core/model/prop/PropContainer$mPropController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/model/prop/PropContainer;->mPropController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/model/prop/PropContainer;->mPropController$delegate:Lnf/e;
 
     new-instance v0, Ljava/util/ArrayList;
 
@@ -188,9 +188,9 @@
 .method private final getMPropController()Lcom/faceunity/core/controller/prop/PropController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/model/prop/PropContainer;->mPropController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/model/prop/PropContainer;->mPropController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -298,7 +298,7 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v1, v2, v1}, Lcom/faceunity/core/controller/prop/BasePropController;->release$lib_core_release$default(Lcom/faceunity/core/controller/prop/BasePropController;Lzf/a;ILjava/lang/Object;)V
+    invoke-static {v0, v1, v2, v1}, Lcom/faceunity/core/controller/prop/BasePropController;->release$lib_core_release$default(Lcom/faceunity/core/controller/prop/BasePropController;LCf/a;ILjava/lang/Object;)V
 
     iget-object p0, p0, Lcom/faceunity/core/model/prop/PropContainer;->mProps:Ljava/util/ArrayList;
 

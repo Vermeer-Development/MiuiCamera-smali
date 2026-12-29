@@ -506,7 +506,7 @@
 
     invoke-static {p1, v0, p0, v0, p2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    goto :goto_2
+    return-void
 
     :cond_2
     iget p1, p0, Lcom/miui/extravideoxmalgo/XiaomiAlgoVideoInterpolatorImp/XiaomiAlgoVideoInterpolatorImp$DecodeUpdateListener;->mDecodeIndex:I
@@ -534,7 +534,6 @@
     iput-boolean v0, p0, Lcom/miui/extravideoxmalgo/XiaomiAlgoVideoInterpolatorImp/XiaomiAlgoVideoInterpolatorImp$DecodeUpdateListener;->mBeginInterpolator:Z
 
     :cond_3
-    :goto_2
     return-void
 .end method
 
@@ -570,7 +569,7 @@
 .end method
 
 .method public onFrameDecodeBegin(IJ)I
-    .locals 2
+    .locals 1
 
     iget-object v0, p0, Lcom/miui/extravideoxmalgo/XiaomiAlgoVideoInterpolatorImp/XiaomiAlgoVideoInterpolatorImp$DecodeUpdateListener;->this$0:Lcom/miui/extravideoxmalgo/XiaomiAlgoVideoInterpolatorImp/XiaomiAlgoVideoInterpolatorImp;
 
@@ -591,11 +590,9 @@
     :cond_0
     iget-boolean v0, p0, Lcom/miui/extravideoxmalgo/XiaomiAlgoVideoInterpolatorImp/XiaomiAlgoVideoInterpolatorImp$DecodeUpdateListener;->mBeginInterpolator:Z
 
-    const/4 v1, 0x1
-
     if-eqz v0, :cond_1
 
-    return v1
+    goto :goto_0
 
     :cond_1
     iget-boolean v0, p0, Lcom/miui/extravideoxmalgo/XiaomiAlgoVideoInterpolatorImp/XiaomiAlgoVideoInterpolatorImp$DecodeUpdateListener;->mStopInterpolator:Z
@@ -638,7 +635,10 @@
     return p0
 
     :cond_3
-    return v1
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
 .end method
 
 .method public onOutputFormatChange(Landroid/media/MediaFormat;)V

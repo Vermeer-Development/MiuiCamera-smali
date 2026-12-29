@@ -72,7 +72,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
@@ -89,7 +89,7 @@
 
     if-eq v1, v2, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     const/4 v1, 0x0
@@ -122,5 +122,6 @@
     iput-object v1, p0, Landroidx/legacy/app/ActionBarDrawerToggle$SetIndicatorInfo;->mUpIndicatorView:Landroid/widget/ImageView;
 
     :cond_3
+    :goto_0
     return-void
 .end method

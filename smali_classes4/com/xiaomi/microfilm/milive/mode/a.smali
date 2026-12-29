@@ -1,10 +1,10 @@
 .class public final Lcom/xiaomi/microfilm/milive/mode/a;
-.super Lc1/c;
+.super Le1/c;
 .source "SourceFile"
 
 
 # virtual methods
-.method public final a()Landroid/util/SparseArray;
+.method public final b()Landroid/util/SparseArray;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -16,7 +16,7 @@
         }
     .end annotation
 
-    invoke-super {p0}, Lc1/c;->a()Landroid/util/SparseArray;
+    invoke-super {p0}, Le1/c;->b()Landroid/util/SparseArray;
 
     const v0, 0xffff1
 
@@ -26,23 +26,23 @@
 
     const/16 v1, 0x16
 
-    invoke-virtual {p0, v1, v0}, Lc1/c;->m(I[I)V
+    invoke-virtual {p0, v1, v0}, Le1/c;->m(I[I)V
 
-    iget-object p0, p0, Lc1/c;->b:Landroid/util/SparseArray;
+    iget-object p0, p0, Le1/c;->b:Landroid/util/SparseArray;
 
     return-object p0
 .end method
 
-.method public final b()Ljava/util/ArrayList;
+.method public final c()Ljava/util/ArrayList;
     .locals 4
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    iget-object p0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->M4()Z
+    invoke-virtual {p0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->O4()Z
 
     move-result p0
 
@@ -59,19 +59,19 @@
 
     invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v0
 
-    const-class v1, Ld0/g;
+    const-class v1, Lf0/g;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Ld0/g;
+    check-cast v0, Lf0/g;
 
-    invoke-virtual {v0}, Ld0/g;->getItems()Ljava/util/List;
+    invoke-virtual {v0}, Lf0/g;->getItems()Ljava/util/List;
 
     move-result-object v0
 
@@ -83,48 +83,48 @@
 
     if-le v0, v2, :cond_1
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v0
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Ld0/g;
+    check-cast v0, Lf0/g;
 
-    new-instance v1, Lr2/f$a;
+    new-instance v1, Lt2/e$a;
 
-    invoke-direct {v1}, Lr2/f$a;-><init>()V
+    invoke-direct {v1}, Lt2/e$a;-><init>()V
 
     const/4 v2, 0x0
 
-    iput-boolean v2, v1, Lr2/f$a;->h:Z
+    iput-boolean v2, v1, Lt2/e$a;->h:Z
 
     const/16 v2, 0xbb
 
-    iput v2, v1, Lr2/f$a;->a:I
+    iput v2, v1, Lt2/e$a;->a:I
 
-    new-instance v2, LEa/b;
+    new-instance v2, LJ1/e;
 
-    const/4 v3, 0x7
+    const/16 v3, 0xa
 
-    invoke-direct {v2, v0, v3}, LEa/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v3}, LJ1/e;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v2, v1, Lr2/f$a;->d:Lr2/f$b;
+    iput-object v2, v1, Lt2/e$a;->d:Lt2/e$b;
 
-    new-instance v2, LJ2/b;
+    new-instance v2, LT1/a;
 
-    const/16 v3, 0x8
+    const/4 v3, 0x4
 
-    invoke-direct {v2, v0, v3}, LJ2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v3}, LT1/a;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v2, v1, Lr2/f$a;->e:Landroid/view/View$OnClickListener;
+    iput-object v2, v1, Lt2/e$a;->e:Landroid/view/View$OnClickListener;
 
-    invoke-static {v1, p0}, LA/P2;->k(Lr2/f$a;Ljava/util/ArrayList;)V
+    invoke-static {v1, p0}, LC/S1;->l(Lt2/e$a;Ljava/util/ArrayList;)V
 
     :cond_1
-    invoke-static {}, LA/P;->n()Z
+    invoke-static {}, LAc/d0;->m()Z
 
     move-result v0
 
@@ -132,20 +132,20 @@
 
     sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->INSTANCE:Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;
 
-    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getSettingItemBuilder()Lr2/f$a;
+    invoke-virtual {v0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getSettingItemBuilder()Lt2/e$a;
 
     move-result-object v0
 
-    invoke-static {v0, v0, p0}, LA/c0;->l(Lr2/f$a;Lr2/f$a;Ljava/util/ArrayList;)V
+    invoke-static {v0, v0, p0}, LC/H;->m(Lt2/e$a;Lt2/e$a;Ljava/util/ArrayList;)V
 
     :cond_2
     return-object p0
 .end method
 
-.method public final c()Lc1/l;
+.method public final d()Le1/j;
     .locals 1
 
-    iget-object v0, p0, Lc1/c;->h:Lc1/l;
+    iget-object v0, p0, Le1/c;->h:Le1/j;
 
     if-nez v0, :cond_0
 
@@ -153,21 +153,21 @@
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v0, p0, Lc1/c;->h:Lc1/l;
+    iput-object v0, p0, Le1/c;->h:Le1/j;
 
     :cond_0
-    iget-object p0, p0, Lc1/c;->h:Lc1/l;
+    iget-object p0, p0, Le1/c;->h:Le1/j;
 
     return-object p0
 .end method
 
-.method public final d()Ljava/util/List;
+.method public final f()Ljava/util/List;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
             "Ljava/util/List<",
-            "Lp2/a;",
+            "Lr2/a;",
             ">;"
         }
     .end annotation
@@ -178,23 +178,23 @@
 
     invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
 
-    new-instance v1, Lp2/g$a;
+    new-instance v1, Lr2/g$a;
 
     const/4 v2, 0x7
 
-    invoke-direct {v1, v2}, Lp2/a$a;-><init>(I)V
+    invoke-direct {v1, v2}, Lr2/a$a;-><init>(I)V
 
     const/4 v2, 0x1
 
-    iput v2, v1, Lp2/a$a;->n:I
+    iput v2, v1, Lr2/a$a;->n:I
 
-    const v3, 0x7f0806e9
+    const v3, 0x7f0806ea
 
-    iput v3, v1, Lp2/a$a;->d:I
+    iput v3, v1, Lr2/a$a;->d:I
 
-    const v3, 0x7f1400b1
+    const v3, 0x7f1400b3
 
-    iput v3, v1, Lp2/a$a;->g:I
+    iput v3, v1, Lr2/a$a;->g:I
 
     invoke-static {}, Lcom/android/camera/data/data/w;->b()Ljava/lang/String;
 
@@ -208,55 +208,55 @@
 
     xor-int/2addr v3, v2
 
-    iput-boolean v3, v1, Lp2/a$a;->j:Z
+    iput-boolean v3, v1, Lr2/a$a;->j:Z
 
-    new-instance v3, LQ2/f;
+    new-instance v3, LS2/c;
 
     const/4 v4, 0x2
 
-    invoke-direct {v3, p0, v4}, LQ2/f;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v3, p0, v4}, LS2/c;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v3, v1, Lp2/a$a;->a:Landroid/view/View$OnClickListener;
+    iput-object v3, v1, Lr2/a$a;->a:Landroid/view/View$OnClickListener;
 
-    invoke-virtual {v1}, Lp2/g$a;->a()Lp2/g;
+    invoke-virtual {v1}, Lr2/g$a;->a()Lr2/g;
 
     move-result-object v1
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    const-class v3, Lf0/P;
+    const-class v3, Lh0/U;
 
-    invoke-virtual {v1, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lf0/P;
+    check-cast v1, Lh0/U;
 
-    new-instance v3, Lp2/g$a;
+    new-instance v3, Lr2/g$a;
 
     const/16 v4, 0x19
 
-    invoke-direct {v3, v4}, Lp2/a$a;-><init>(I)V
+    invoke-direct {v3, v4}, Lr2/a$a;-><init>(I)V
 
     const/4 v4, 0x2
 
-    iput v4, v3, Lp2/a$a;->n:I
+    iput v4, v3, Lr2/a$a;->n:I
 
     const v4, 0x7f0804a9
 
-    iput v4, v3, Lp2/a$a;->d:I
+    iput v4, v3, Lr2/a$a;->d:I
 
-    const v4, 0x7f140778
+    const v4, 0x7f140842
 
-    iput v4, v3, Lp2/a$a;->g:I
+    iput v4, v3, Lr2/a$a;->g:I
 
     const-string v4, "0"
 
-    invoke-virtual {v1}, Lf0/P;->h()Ljava/lang/String;
+    invoke-virtual {v1}, Lh0/U;->h()Ljava/lang/String;
 
     move-result-object v1
 
@@ -266,53 +266,53 @@
 
     xor-int/2addr v1, v2
 
-    iput-boolean v1, v3, Lp2/a$a;->j:Z
+    iput-boolean v1, v3, Lr2/a$a;->j:Z
 
-    new-instance v1, LK2/j;
+    new-instance v1, LM2/h;
 
     const/4 v4, 0x3
 
-    invoke-direct {v1, p0, v4}, LK2/j;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v4}, LM2/h;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v1, v3, Lp2/a$a;->a:Landroid/view/View$OnClickListener;
+    iput-object v1, v3, Lr2/a$a;->a:Landroid/view/View$OnClickListener;
 
-    invoke-virtual {v3}, Lp2/g$a;->a()Lp2/g;
+    invoke-virtual {v3}, Lr2/g$a;->a()Lr2/g;
 
     move-result-object v1
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v1
 
-    const-class v3, Ld0/c;
+    const-class v3, Lf0/c;
 
-    invoke-virtual {v1, v3}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Ld0/c;
+    check-cast v1, Lf0/c;
 
-    iget-object v1, v1, Ld0/c;->a:Ljava/util/concurrent/ConcurrentHashMap;
+    iget-object v1, v1, Lf0/c;->a:Ljava/util/concurrent/ConcurrentHashMap;
 
     invoke-virtual {v1}, Ljava/util/concurrent/ConcurrentHashMap;->isEmpty()Z
 
     move-result v1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v3
 
-    const-class v4, Lf0/b0;
+    const-class v4, Lh0/g0;
 
-    invoke-virtual {v3, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v3, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v3
 
-    check-cast v3, Lf0/b0;
+    check-cast v3, Lh0/g0;
 
-    invoke-virtual {v3}, Lf0/b0;->Q()Z
+    invoke-virtual {v3}, Lh0/g0;->Q()Z
 
     move-result v3
 
@@ -320,9 +320,9 @@
 
     if-eqz v3, :cond_0
 
-    iget-object p0, p0, Lc1/c;->f:Lp2/i;
+    iget-object p0, p0, Le1/c;->f:Lr2/i;
 
-    invoke-virtual {p0, v4}, Lp2/i;->d(I)Lp2/g;
+    invoke-virtual {p0, v4}, Lr2/i;->d(I)Lr2/g;
 
     move-result-object p0
 
@@ -331,26 +331,26 @@
     :cond_0
     if-eqz v1, :cond_2
 
-    new-instance p0, Lp2/g$a;
+    new-instance p0, Lr2/g$a;
 
     const/16 v1, 0x14
 
-    invoke-direct {p0, v1}, Lp2/a$a;-><init>(I)V
+    invoke-direct {p0, v1}, Lr2/a$a;-><init>(I)V
 
     if-eqz v3, :cond_1
 
     const/4 v4, 0x4
 
     :cond_1
-    iput v4, p0, Lp2/a$a;->n:I
+    iput v4, p0, Lr2/a$a;->n:I
 
-    const v1, 0x7f0806e7
+    const v1, 0x7f0806e8
 
-    iput v1, p0, Lp2/a$a;->d:I
+    iput v1, p0, Lr2/a$a;->d:I
 
-    const v1, 0x7f1407cc
+    const v1, 0x7f140896
 
-    iput v1, p0, Lp2/a$a;->g:I
+    iput v1, p0, Lr2/a$a;->g:I
 
     invoke-static {}, Lcom/android/camera/data/data/w;->a()[Ljava/lang/String;
 
@@ -364,17 +364,17 @@
 
     xor-int/2addr v1, v2
 
-    iput-boolean v1, p0, Lp2/a$a;->j:Z
+    iput-boolean v1, p0, Lr2/a$a;->j:Z
 
-    new-instance v1, LK1/b;
+    new-instance v1, LJ1/f;
 
-    const/16 v2, 0x8
+    const/4 v2, 0x7
 
-    invoke-direct {v1, v2}, LK1/b;-><init>(I)V
+    invoke-direct {v1, v2}, LJ1/f;-><init>(I)V
 
-    iput-object v1, p0, Lp2/a$a;->a:Landroid/view/View$OnClickListener;
+    iput-object v1, p0, Lr2/a$a;->a:Landroid/view/View$OnClickListener;
 
-    invoke-virtual {p0}, Lp2/g$a;->a()Lp2/g;
+    invoke-virtual {p0}, Lr2/g$a;->a()Lr2/g;
 
     move-result-object p0
 
@@ -384,18 +384,28 @@
     return-object v0
 .end method
 
-.method public final g()Ljava/util/ArrayList;
+.method public final getModuleId()I
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    const/16 p0, 0xb7
+
+    return p0
+.end method
+
+.method public final h()Ljava/util/ArrayList;
     .locals 6
 
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/milive/mode/a;->c()Lc1/l;
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/milive/mode/a;->d()Le1/j;
 
     move-result-object v1
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v2
 
@@ -405,7 +415,7 @@
 
     if-eqz v2, :cond_0
 
-    invoke-interface {v1}, Lc1/l;->b()Z
+    invoke-interface {v1}, Le1/j;->b()Z
 
     move-result v2
 
@@ -421,46 +431,46 @@
     :goto_0
     if-eqz v2, :cond_1
 
-    iget-object v5, p0, Lc1/c;->d:Lr2/e;
+    iget-object v5, p0, Le1/c;->d:Lt2/d;
 
-    invoke-virtual {v5}, Lr2/e;->b()Lr2/f;
+    invoke-virtual {v5}, Lt2/d;->b()Lt2/e;
 
     move-result-object v5
 
     invoke-virtual {v0, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_1
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v5
 
     if-eqz v5, :cond_2
 
-    iget-object v5, p0, Lc1/c;->c:Lc1/p;
+    iget-object v5, p0, Le1/c;->c:Le1/n;
 
-    iget-boolean v5, v5, Lc1/p;->e:Z
+    iget-boolean v5, v5, Le1/n;->e:Z
 
     if-nez v5, :cond_2
 
-    invoke-interface {v1}, Lc1/l;->f()Z
+    invoke-interface {v1}, Le1/j;->f()Z
 
     move-result v1
 
     if-eqz v1, :cond_2
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v1
 
-    const-class v5, Lb0/B;
+    const-class v5, Ld0/A;
 
-    invoke-virtual {v1, v5}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v5}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lb0/B;
+    check-cast v1, Ld0/A;
 
-    invoke-virtual {v1}, Lb0/B;->h()Z
+    invoke-virtual {v1}, Ld0/A;->h()Z
 
     move-result v1
 
@@ -471,9 +481,9 @@
     :cond_2
     if-eqz v3, :cond_3
 
-    iget-object v1, p0, Lc1/c;->d:Lr2/e;
+    iget-object v1, p0, Le1/c;->d:Lt2/d;
 
-    invoke-virtual {v1}, Lr2/e;->a()Lr2/f;
+    invoke-virtual {v1}, Lt2/d;->a()Lt2/e;
 
     move-result-object v1
 
@@ -485,28 +495,28 @@
     if-eqz v3, :cond_5
 
     :cond_4
-    iget-object p0, p0, Lc1/c;->d:Lr2/e;
+    iget-object p0, p0, Le1/c;->d:Lt2/d;
 
-    invoke-virtual {p0}, Lr2/e;->c()Lr2/f;
+    invoke-virtual {p0}, Lt2/d;->c()Lt2/e;
 
     move-result-object p0
 
     invoke-virtual {v0, p0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_5
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p0
 
-    const-class v1, Lb0/F;
+    const-class v1, Ld0/E;
 
-    invoke-virtual {p0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lb0/F;
+    check-cast p0, Ld0/E;
 
-    invoke-virtual {p0}, Lb0/F;->I()Z
+    invoke-virtual {p0}, Ld0/E;->I()Z
 
     move-result p0
 
@@ -514,30 +524,30 @@
 
     sget-object p0, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->INSTANCE:Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;
 
-    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getFlashItemBuilder()Lr2/f$a;
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getFlashItemBuilder()Lt2/e$a;
 
     move-result-object p0
 
     const v1, 0x800003
 
-    iput v1, p0, Lr2/f$a;->b:I
+    iput v1, p0, Lt2/e$a;->b:I
 
-    invoke-static {p0, v0}, LA/P2;->k(Lr2/f$a;Ljava/util/ArrayList;)V
+    invoke-static {p0, v0}, LC/S1;->l(Lt2/e$a;Ljava/util/ArrayList;)V
 
     :cond_6
-    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->getLiveVideoQualityItemBuilder()Lr2/f$a;
+    invoke-static {}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->getLiveVideoQualityItemBuilder()Lt2/e$a;
 
     move-result-object p0
 
-    invoke-static {p0, p0, v0}, LA/c0;->l(Lr2/f$a;Lr2/f$a;Ljava/util/ArrayList;)V
+    invoke-static {p0, p0, v0}, LC/H;->m(Lt2/e$a;Lt2/e$a;Ljava/util/ArrayList;)V
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    iget-object p0, p0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p0, p0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->M4()Z
+    invoke-virtual {p0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->O4()Z
 
     move-result p0
 
@@ -545,47 +555,36 @@
 
     const/16 p0, 0xb7
 
-    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->getCloseItemBuilder(I)Lr2/f$a;
+    invoke-static {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->getCloseItemBuilder(I)Lt2/e$a;
 
     move-result-object p0
 
-    invoke-static {p0, p0, v0}, LA/c0;->l(Lr2/f$a;Lr2/f$a;Ljava/util/ArrayList;)V
+    invoke-static {p0, p0, v0}, LC/H;->m(Lt2/e$a;Lt2/e$a;Ljava/util/ArrayList;)V
 
-    goto :goto_1
+    return-object v0
 
     :cond_7
     sget-object p0, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->INSTANCE:Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;
 
-    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getMenuIndicatorItemBuilder()Lr2/f$a;
+    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->getMenuIndicatorItemBuilder()Lt2/e$a;
 
     move-result-object p0
 
-    invoke-static {p0, p0, v0}, LA/c0;->l(Lr2/f$a;Lr2/f$a;Ljava/util/ArrayList;)V
+    invoke-static {p0, p0, v0}, LC/H;->m(Lt2/e$a;Lt2/e$a;Ljava/util/ArrayList;)V
 
-    :goto_1
     return-object v0
 .end method
 
-.method public final getModuleId()I
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    const/16 p0, 0xb7
-
-    return p0
-.end method
-
-.method public final i()LV1/f;
+.method public final i()LX1/g;
     .locals 7
 
     const/4 p0, 0x1
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Le0/o;->T()Z
+    invoke-virtual {v0}, Lg0/s;->T()Z
 
     move-result v0
 
@@ -595,13 +594,13 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LV3/p1;->a()LV3/p1;
+    invoke-static {}, LX3/p1;->a()LX3/p1;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-interface {v0}, LV3/p1;->B9()Z
+    invoke-interface {v0}, LX3/p1;->w9()Z
 
     move-result v0
 
@@ -612,19 +611,19 @@
     goto :goto_0
 
     :cond_0
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->E()Z
+    invoke-static {}, LI7/c;->E()Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, Ls0/j;->b()Z
+    invoke-static {}, Lu0/i;->b()Z
 
     move-result v0
 
@@ -634,35 +633,35 @@
 
     :cond_1
     :goto_0
-    new-instance v0, LV1/h;
+    new-instance v0, LX1/i;
 
-    invoke-static {}, LVa/a;->e()LV1/P;
+    invoke-static {}, LC/F;->c()LX1/M;
 
     move-result-object v3
 
-    invoke-static {}, LFa/b;->d()LV1/O;
+    invoke-static {}, LC/g2;->d()LX1/L;
 
     move-result-object v4
 
-    invoke-static {v2}, LE5/a;->d(I)LV1/K;
+    invoke-static {v2}, LIg/v0;->f(I)LX1/H;
 
     move-result-object v2
 
-    new-instance v5, LV1/r$a;
+    new-instance v5, LX1/t$a;
 
-    invoke-direct {v5}, LV1/r$a;-><init>()V
+    invoke-direct {v5}, LX1/t$a;-><init>()V
 
-    iput v1, v5, LV1/b$a;->b:I
+    iput v1, v5, LX1/b$a;->b:I
 
-    iput-boolean p0, v5, LV1/r$a;->d:Z
+    iput-boolean p0, v5, LX1/t$a;->d:Z
 
-    invoke-virtual {v5}, LV1/r$a;->a()LV1/r;
+    invoke-virtual {v5}, LX1/t$a;->a()LX1/t;
 
     move-result-object v1
 
     const/4 v5, 0x4
 
-    new-array v5, v5, [LV1/b;
+    new-array v5, v5, [LX1/b;
 
     const/4 v6, 0x0
 
@@ -678,7 +677,7 @@
 
     aput-object v1, v5, v2
 
-    invoke-direct {v0, v5, p0}, LV1/h;-><init>([LV1/b;I)V
+    invoke-direct {v0, v5, p0}, LX1/i;-><init>([LX1/b;I)V
 
     return-object v0
 .end method

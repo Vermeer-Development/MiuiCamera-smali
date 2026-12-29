@@ -377,19 +377,20 @@
 
     invoke-static {p0}, Landroid/text/Html;->toHtml(Landroid/text/Spanned;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     if-eqz p0, :cond_1
 
     invoke-static {p0}, Landroid/text/Html;->escapeHtml(Ljava/lang/CharSequence;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
-    :goto_0
     return-object v0
 .end method
 
@@ -637,13 +638,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 

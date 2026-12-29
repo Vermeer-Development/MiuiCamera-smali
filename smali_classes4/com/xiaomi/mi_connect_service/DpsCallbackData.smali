@@ -117,7 +117,7 @@
 
     invoke-virtual {p1, v0}, Landroid/os/Parcel;->readByteArray([B)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x1
@@ -131,7 +131,6 @@
     invoke-static {p0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -212,7 +211,7 @@
 
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeByteArray([B)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x1
@@ -220,6 +219,5 @@
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeInt(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

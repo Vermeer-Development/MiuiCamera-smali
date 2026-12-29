@@ -15,5 +15,5 @@
 
 
 # virtual methods
-.method public abstract d(Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;Z)V
+.method public abstract b(Lcom/android/camera/ui/ModeSelectView$ModeSelectViewHolder;Z)V
 .end method

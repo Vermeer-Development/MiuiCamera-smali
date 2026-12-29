@@ -3,9 +3,9 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lp5/c;
-.implements LV3/Y;
-.implements LS3/i;
+.implements Lr5/c;
+.implements LX3/Y;
+.implements LU3/i;
 
 
 # static fields
@@ -61,18 +61,18 @@
     return-void
 .end method
 
-.method public static Wc(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+.method public static id(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
     .locals 3
 
-    new-instance v0, LUb/h;
+    new-instance v0, LWb/h;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const-string v1, "key_common"
 
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v1, LUb/f;
+    new-instance v1, LWb/f;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -80,42 +80,42 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v1, v0, LUb/h;->b:LUb/f;
+    iput-object v1, v0, LWb/h;->b:LWb/f;
 
     const-string v1, "attr_in_recording"
 
-    invoke-virtual {v0, p2, v1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v0, p2, v1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p2, LH4/d;
+    new-instance p2, LJ4/d;
 
     const-string v1, "click"
 
     const/4 v2, 0x0
 
-    invoke-direct {p2, p0, p1, v1, v2}, LH4/d;-><init>(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p2, p0, p1, v1, v2}, LJ4/d;-><init>(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v0, p2}, LUb/h;->a(Ljava/lang/Object;)V
+    invoke-virtual {v0, p2}, LWb/h;->a(Ljava/lang/Object;)V
 
-    invoke-virtual {v0}, LUb/h;->d()V
+    invoke-virtual {v0}, LWb/h;->d()V
 
     return-void
 .end method
 
-.method public static vd([IIIF)I
+.method public static yd([IIIF)I
     .locals 2
 
     const/4 v0, 0x0
@@ -157,74 +157,7 @@
 
 
 # virtual methods
-.method public final b9()Z
-    .locals 0
-
-    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
-
-    if-eqz p0, :cond_0
-
-    iget-boolean p0, p0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->i:Z
-
-    if-eqz p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
-.end method
-
-.method public final getFragmentId()I
-    .locals 0
-
-    const/16 p0, 0xee
-
-    return p0
-.end method
-
-.method public final getLayoutResourceId()I
-    .locals 0
-
-    const p0, 0x7f0e0165
-
-    return p0
-.end method
-
-.method public final getLogTag()Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    const-string p0, "FragmentVideoPrompterAdjust"
-
-    return-object p0
-.end method
-
-.method public final i4(LE2/b;)V
-    .locals 1
-
-    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
-
-    if-eqz v0, :cond_0
-
-    iput-object p1, v0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->j:LE2/b;
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
-
-    move-result p0
-
-    invoke-virtual {v0, p0}, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->c(I)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final i8(Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;FII)V
+.method public final D8(Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;FII)V
     .locals 4
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -244,7 +177,7 @@
 
     const/4 v1, 0x0
 
-    const-class v2, Lf0/m0;
+    const-class v2, Lh0/s0;
 
     if-eq p1, p2, :cond_1
 
@@ -252,7 +185,7 @@
 
     if-eq p1, p2, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object p1, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->i:[I
@@ -287,43 +220,43 @@
 
     float-to-int p0, p0
 
-    invoke-static {}, LS3/j;->impl()Ljava/util/Optional;
+    invoke-static {}, LU3/j;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance p2, LE2/k;
+    new-instance p2, LG2/j;
 
     const/4 p4, 0x0
 
-    invoke-direct {p2, p0, p4}, LE2/k;-><init>(II)V
+    invoke-direct {p2, p0, p4}, LG2/j;-><init>(II)V
 
     invoke-virtual {p1, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    invoke-virtual {p1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/m0;
+    check-cast p1, Lh0/s0;
 
-    iput p0, p1, Lf0/m0;->c:I
+    iput p0, p1, Lh0/s0;->c:I
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p0
-
-    invoke-virtual {p0, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    check-cast p0, Lf0/m0;
+    invoke-virtual {p0, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    iput p3, p0, Lf0/m0;->e:I
+    move-result-object p0
 
-    goto :goto_0
+    check-cast p0, Lh0/s0;
+
+    iput p3, p0, Lh0/s0;->e:I
+
+    return-void
 
     :cond_1
     sget-object p1, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->h:[I
@@ -356,52 +289,119 @@
 
     add-float/2addr p0, v3
 
-    invoke-static {}, LS3/j;->impl()Ljava/util/Optional;
+    invoke-static {}, LU3/j;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance p2, LE2/j;
+    new-instance p2, LG2/i;
 
-    invoke-direct {p2, p0}, LE2/j;-><init>(F)V
+    const/4 p4, 0x0
+
+    invoke-direct {p2, p0, p4}, LG2/i;-><init>(FI)V
 
     invoke-virtual {p1, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    invoke-virtual {p1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/m0;
+    check-cast p1, Lh0/s0;
 
-    iput p0, p1, Lf0/m0;->b:F
+    iput p0, p1, Lh0/s0;->b:F
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p0
-
-    invoke-virtual {p0, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    check-cast p0, Lf0/m0;
+    invoke-virtual {p0, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    iput p3, p0, Lf0/m0;->d:I
+    move-result-object p0
 
-    :goto_0
+    check-cast p0, Lh0/s0;
+
+    iput p3, p0, Lh0/s0;->d:I
+
     return-void
 .end method
 
+.method public final E3(LG2/b;)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
+
+    if-eqz v0, :cond_0
+
+    iput-object p1, v0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->j:LG2/b;
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+
+    move-result p0
+
+    invoke-virtual {v0, p0}, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->c(I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final W8()Z
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
+
+    if-eqz p0, :cond_0
+
+    iget-boolean p0, p0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->i:Z
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final getFragmentId()I
+    .locals 0
+
+    const/16 p0, 0xee
+
+    return p0
+.end method
+
+.method public final getLayoutResourceId()I
+    .locals 0
+
+    const p0, 0x7f0e0165
+
+    return p0
+.end method
+
+.method public final getLogTag()Ljava/lang/String;
+    .locals 0
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    const-string p0, "FragmentVideoPrompterAdjust"
+
+    return-object p0
+.end method
+
 .method public final initView(Landroid/view/View;)V
-    .locals 28
+    .locals 24
     .param p1    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
 
-    move-object/from16 v15, p0
+    move-object/from16 v14, p0
 
     invoke-super/range {p0 .. p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
@@ -409,9 +409,9 @@
 
     check-cast v0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
 
-    iput-object v0, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
+    iput-object v0, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v14}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
@@ -421,9 +421,9 @@
 
     move-result v0
 
-    iput v0, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->d:I
+    iput v0, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->d:I
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v14}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
@@ -433,9 +433,9 @@
 
     move-result v0
 
-    iput v0, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->e:I
+    iput v0, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->e:I
 
-    iget-object v0, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
+    iget-object v0, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
 
     const v1, 0x7f0b0070
 
@@ -445,81 +445,81 @@
 
     check-cast v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
-    iput-object v0, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->b:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+    iput-object v0, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->b:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
     invoke-static {}, Lcom/android/camera/data/data/s;->x()I
 
     move-result v1
 
-    const/4 v14, 0x1
+    const/4 v15, 0x1
 
-    invoke-virtual {v0, v1, v14}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
+    invoke-virtual {v0, v1, v15}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
 
-    iget-object v13, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->b:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+    iget-object v0, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->b:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getContext()Landroid/content/Context;
 
-    move-result-object v0
+    move-result-object v1
 
-    sget v12, Lec/b;->white_alpha_12:I
+    sget v2, Lgc/b;->white_alpha_12:I
 
-    invoke-virtual {v0, v12}, Landroid/content/Context;->getColor(I)I
+    invoke-virtual {v1, v2}, Landroid/content/Context;->getColor(I)I
 
     sget-object v1, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->h:[I
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    move-result-object v0
+    move-result-object v3
 
-    const-class v11, Lf0/m0;
+    const-class v4, Lh0/s0;
 
-    invoke-virtual {v0, v11}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v3, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v3
 
-    check-cast v0, Lf0/m0;
+    check-cast v3, Lh0/s0;
 
-    iget v0, v0, Lf0/m0;->b:F
+    iget v3, v3, Lh0/s0;->b:F
 
-    iget v2, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->d:I
+    iget v5, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->d:I
 
-    iget v3, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->e:I
+    iget v6, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->e:I
 
-    invoke-static {v1, v2, v3, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->vd([IIIF)I
-
-    move-result v2
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    const v3, 0x7f0714ae
-
-    invoke-virtual {v0, v3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v0
-
-    int-to-float v0, v0
-
-    iget v3, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->d:I
-
-    iget v4, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->e:I
-
-    invoke-static {v1, v3, v4, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->vd([IIIF)I
+    invoke-static {v1, v5, v6, v3}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->yd([IIIF)I
 
     move-result v3
 
-    sget-object v16, LY/a;->f:LY/a;
+    invoke-virtual {v14}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
-    invoke-virtual/range {v16 .. v16}, LY/a;->h()Z
+    move-result-object v5
 
-    move-result v0
+    const v6, 0x7f0714ae
+
+    invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v5
+
+    int-to-float v5, v5
+
+    iget v6, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->d:I
+
+    iget v7, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->e:I
+
+    invoke-static {v1, v6, v7, v5}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->yd([IIIF)I
+
+    move-result v5
+
+    sget-object v16, La0/a;->f:La0/a;
+
+    invoke-virtual/range {v16 .. v16}, La0/a;->h()Z
+
+    move-result v6
 
     const v17, 0x7f150148
 
     const v18, 0x7f150149
 
-    if-eqz v0, :cond_0
+    if-eqz v6, :cond_0
 
     move/from16 v8, v18
 
@@ -529,7 +529,7 @@
     move/from16 v8, v17
 
     :goto_0
-    invoke-static {}, Lq6/a;->b()Landroid/graphics/Typeface;
+    invoke-static {}, Ls6/a;->b()Landroid/graphics/Typeface;
 
     move-result-object v9
 
@@ -537,53 +537,53 @@
 
     move-result v10
 
-    new-instance v19, LE2/l;
+    new-instance v13, LG2/k;
 
-    invoke-direct/range {v19 .. v19}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v13}, Ljava/lang/Object;-><init>()V
 
-    new-instance v7, Lp5/b;
+    move-object v6, v0
+
+    new-instance v0, Lr5/b;
+
+    move-object v7, v6
 
     const/4 v6, 0x0
 
-    const/16 v20, 0x0
+    move-object v11, v7
+
+    const/4 v7, 0x0
+
+    move-object v12, v4
 
     const/4 v4, 0x0
 
+    move/from16 v19, v2
+
+    move v2, v3
+
+    move v3, v5
+
     const/4 v5, 0x1
 
-    const/16 v21, 0x0
+    move-object/from16 v20, v11
 
-    const/16 v22, 0x1
+    const/4 v11, 0x0
 
-    move-object v0, v7
+    move-object/from16 v21, v12
 
-    move-object/from16 v23, v7
+    const/4 v12, 0x1
 
-    move/from16 v7, v20
+    move/from16 v22, v19
 
-    move-object/from16 v24, v11
+    move-object/from16 v15, v20
 
-    move/from16 v11, v21
+    move-object/from16 v23, v21
 
-    move/from16 v25, v12
+    invoke-direct/range {v0 .. v14}, Lr5/b;-><init>([IIIFILr5/d;ZILandroid/graphics/Typeface;IZZLH2/a;Lr5/c;)V
 
-    move/from16 v12, v22
+    invoke-virtual {v15, v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setSeekBarConfig(Lr5/b;)V
 
-    move-object/from16 v26, v13
-
-    move-object/from16 v13, v19
-
-    move-object/from16 v14, p0
-
-    invoke-direct/range {v0 .. v14}, Lp5/b;-><init>([IIIFILp5/d;ZILandroid/graphics/Typeface;IZZLF7/a;Lp5/c;)V
-
-    move-object/from16 v1, v23
-
-    move-object/from16 v0, v26
-
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setSeekBarConfig(Lp5/b;)V
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v14}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
@@ -593,9 +593,9 @@
 
     move-result v0
 
-    iput v0, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->f:I
+    iput v0, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->f:I
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v14}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
@@ -605,9 +605,9 @@
 
     move-result v0
 
-    iput v0, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->g:I
+    iput v0, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->g:I
 
-    iget-object v0, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
+    iget-object v0, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
 
     const v1, 0x7f0b0073
 
@@ -617,7 +617,7 @@
 
     check-cast v0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
-    iput-object v0, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->c:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+    iput-object v0, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->c:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
     invoke-static {}, Lcom/android/camera/data/data/s;->x()I
 
@@ -627,55 +627,55 @@
 
     invoke-virtual {v0, v1, v2}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->g(IZ)V
 
-    iget-object v14, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->c:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
+    iget-object v15, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->c:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    move/from16 v1, v25
+    move/from16 v1, v22
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->getColor(I)I
 
     sget-object v1, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->i:[I
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    move-object/from16 v2, v24
+    move-object/from16 v12, v23
 
-    invoke-virtual {v0, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v12}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/m0;
+    check-cast v0, Lh0/s0;
 
-    iget v0, v0, Lf0/m0;->c:I
+    iget v0, v0, Lh0/s0;->c:I
 
-    iget v2, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->f:I
+    iget v2, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->f:I
 
-    iget v3, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->g:I
+    iget v3, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->g:I
 
     int-to-float v0, v0
 
-    invoke-static {v1, v2, v3, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->vd([IIIF)I
+    invoke-static {v1, v2, v3, v0}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->yd([IIIF)I
 
     move-result v2
 
-    iget v0, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->f:I
+    iget v0, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->f:I
 
-    iget v3, v15, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->g:I
+    iget v3, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->g:I
 
     const/16 v4, 0x10
 
     int-to-float v4, v4
 
-    invoke-static {v1, v0, v3, v4}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->vd([IIIF)I
+    invoke-static {v1, v0, v3, v4}, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->yd([IIIF)I
 
     move-result v3
 
-    invoke-virtual/range {v16 .. v16}, LY/a;->h()Z
+    invoke-virtual/range {v16 .. v16}, La0/a;->h()Z
 
     move-result v0
 
@@ -689,7 +689,7 @@
     move/from16 v8, v17
 
     :goto_1
-    invoke-static {}, Lq6/a;->b()Landroid/graphics/Typeface;
+    invoke-static {}, Ls6/a;->b()Landroid/graphics/Typeface;
 
     move-result-object v9
 
@@ -697,11 +697,11 @@
 
     move-result v10
 
-    new-instance v13, LE2/m;
+    new-instance v13, LG2/l;
 
     invoke-direct {v13}, Ljava/lang/Object;-><init>()V
 
-    new-instance v12, Lp5/b;
+    new-instance v0, Lr5/b;
 
     const/4 v6, 0x0
 
@@ -713,34 +713,20 @@
 
     const/4 v11, 0x0
 
-    const/16 v16, 0x1
+    const/4 v12, 0x1
 
-    move-object v0, v12
+    invoke-direct/range {v0 .. v14}, Lr5/b;-><init>([IIIFILr5/d;ZILandroid/graphics/Typeface;IZZLH2/a;Lr5/c;)V
 
-    move-object/from16 v27, v12
+    invoke-virtual {v15, v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setSeekBarConfig(Lr5/b;)V
 
-    move/from16 v12, v16
-
-    move-object v15, v14
-
-    move-object/from16 v14, p0
-
-    invoke-direct/range {v0 .. v14}, Lp5/b;-><init>([IIIFILp5/d;ZILandroid/graphics/Typeface;IZZLF7/a;Lp5/c;)V
-
-    move-object/from16 v0, v27
-
-    invoke-virtual {v15, v0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->setSeekBarConfig(Lp5/b;)V
-
-    move-object/from16 v0, p0
-
-    iget-object v0, v0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
+    iget-object v0, v14, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->a:Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;
 
     invoke-virtual {v0}, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->d()V
 
     return-void
 .end method
 
-.method public final je()V
+.method public final ne()V
     .locals 1
 
     const/4 v0, 0x2
@@ -761,9 +747,9 @@
 
     invoke-virtual {p1}, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->d()V
 
-    sget-object p2, LY/a;->f:LY/a;
+    sget-object p2, La0/a;->f:La0/a;
 
-    invoke-virtual {p2}, LY/a;->h()Z
+    invoke-virtual {p2}, La0/a;->h()Z
 
     move-result v0
 
@@ -783,7 +769,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->b:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
-    invoke-virtual {p2}, LY/a;->h()Z
+    invoke-virtual {p2}, La0/a;->h()Z
 
     move-result v0
 
@@ -801,7 +787,7 @@
     move v0, v1
 
     :goto_0
-    iput v0, p1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iput v0, p1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
     invoke-virtual {p1}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->e()V
 
@@ -809,7 +795,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->c:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
-    invoke-virtual {p2}, LY/a;->h()Z
+    invoke-virtual {p2}, La0/a;->h()Z
 
     move-result p1
 
@@ -818,7 +804,7 @@
     move v1, v2
 
     :cond_1
-    iput v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->v0:I
+    iput v1, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->u0:I
 
     invoke-virtual {p0}, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->e()V
 
@@ -848,15 +834,15 @@
 
     if-ne p0, p1, :cond_1
 
-    invoke-static {}, LS3/j;->impl()Ljava/util/Optional;
+    invoke-static {}, LU3/j;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/H;
+    new-instance p1, LA2/s;
 
-    const/16 v1, 0x14
+    const/16 v1, 0xb
 
-    invoke-direct {p1, v1}, LA/H;-><init>(I)V
+    invoke-direct {p1, v1}, LA2/s;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -922,7 +908,7 @@
 
     if-ne p1, p2, :cond_0
 
-    goto/16 :goto_3
+    return-void
 
     :cond_0
     iput p2, p0, Lcom/android/camera/fragment/videoprompter/VideoPrompterAdjustLayout;->h:I
@@ -1056,10 +1042,7 @@
 
     invoke-interface {p1, p0, p2}, Lmiuix/animation/FolmeStyle;->to(Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    :goto_3
     return-void
-
-    nop
 
     :array_0
     .array-data 4
@@ -1074,7 +1057,7 @@
     .end array-data
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 3
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -1087,20 +1070,20 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    const-class v0, LS3/i;
+    const-class v0, LU3/i;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 3
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -1113,13 +1096,13 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LS3/i;
+    const-class v0, LU3/i;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -1143,11 +1126,11 @@
 
     const/4 p2, 0x1
 
-    iput-boolean p2, p1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->e0:Z
+    iput-boolean p2, p1, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
 
     iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/FragmentVideoPrompterAdjust;->c:Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;
 
-    iput-boolean p2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->e0:Z
+    iput-boolean p2, p0, Lcom/android/camera/ui/seekbar/TimerBurstSeekBar;->d0:Z
 
     return-void
 .end method

@@ -3,27 +3,21 @@
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LCi/a$a;
-    }
-.end annotation
-
-
-# static fields
-.field public static final a:Landroid/util/ArrayMap;
-
-
 # direct methods
-.method static constructor <clinit>()V
+.method public static a(Landroid/view/ViewGroup;)V
     .locals 1
 
-    new-instance v0, Landroid/util/ArrayMap;
+    invoke-static {}, LBi/a;->a()LBi/a;
 
-    invoke-direct {v0}, Landroid/util/ArrayMap;-><init>()V
+    move-result-object v0
 
-    sput-object v0, LCi/a;->a:Landroid/util/ArrayMap;
+    invoke-virtual {v0}, LBi/a;->b()LBi/a$c;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LBi/a$c;->e()V
+
+    invoke-virtual {p0}, Landroid/view/View;->postInvalidateOnAnimation()V
 
     return-void
 .end method

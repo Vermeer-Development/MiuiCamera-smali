@@ -36,10 +36,10 @@
         "(Lokio/Path;)Ljava/util/List;",
         "listOrNull",
         "followSymlinks",
-        "LPg/h;",
+        "LSg/h;",
         "listRecursively",
-        "(Lokio/Path;Z)LPg/h;",
-        "(Lokio/Path;)LPg/h;",
+        "(Lokio/Path;Z)LSg/h;",
+        "(Lokio/Path;)LSg/h;",
         "file",
         "Lokio/FileHandle;",
         "openReadOnly",
@@ -56,7 +56,7 @@
         "Lokio/BufferedSource;",
         "readerAction",
         "-read",
-        "(Lokio/Path;Lzf/l;)Ljava/lang/Object;",
+        "(Lokio/Path;LCf/l;)Ljava/lang/Object;",
         "read",
         "Lokio/Sink;",
         "sink",
@@ -65,10 +65,10 @@
         "Lokio/BufferedSink;",
         "writerAction",
         "-write",
-        "(Lokio/Path;ZLzf/l;)Ljava/lang/Object;",
+        "(Lokio/Path;ZLCf/l;)Ljava/lang/Object;",
         "write",
         "appendingSink",
-        "Lkf/A;",
+        "Lnf/x;",
         "createDirectory",
         "(Lokio/Path;Z)V",
         "(Lokio/Path;)V",
@@ -105,7 +105,7 @@
 
 
 # direct methods
-.method public static synthetic -write$default(Lokio/FileSystem;Lokio/Path;ZLzf/l;ILjava/lang/Object;)Ljava/lang/Object;
+.method public static synthetic -write$default(Lokio/FileSystem;Lokio/Path;ZLCf/l;ILjava/lang/Object;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -126,7 +126,7 @@
 
     invoke-static {p1, p4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p4, "writerAction"
+    const-string p4, "writerAction"
 
     invoke-static {p3, p4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -141,7 +141,7 @@
     const/4 p1, 0x0
 
     :try_start_0
-    invoke-interface {p3, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p2
     :try_end_0
@@ -176,7 +176,7 @@
     :catchall_2
     move-exception p0
 
-    invoke-static {p2, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p2, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     :cond_1
     :goto_0
@@ -261,17 +261,17 @@
 
     sput-object v0, Lokio/FileSystem;->SYSTEM_TEMPORARY_DIRECTORY:Lokio/Path;
 
-    new-instance v0, Lokio/internal/ResourceFileSystem;
+    new-instance v1, Lokio/internal/ResourceFileSystem;
 
-    const-class v1, Lokio/internal/ResourceFileSystem;
+    const-class v0, Lokio/internal/ResourceFileSystem;
 
-    invoke-virtual {v1}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
+    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
 
     move-result-object v2
 
-    const-string v1, "getClassLoader(...)"
+    const-string v0, "getClassLoader(...)"
 
-    invoke-static {v2, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v5, 0x4
 
@@ -279,11 +279,9 @@
 
     const/4 v4, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v6}, Lokio/internal/ResourceFileSystem;-><init>(Ljava/lang/ClassLoader;ZLokio/FileSystem;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    sput-object v0, Lokio/FileSystem;->RESOURCES:Lokio/FileSystem;
+    sput-object v1, Lokio/FileSystem;->RESOURCES:Lokio/FileSystem;
 
     return-void
 .end method
@@ -465,7 +463,7 @@
     return-object p0
 .end method
 
-.method public static synthetic listRecursively$default(Lokio/FileSystem;Lokio/Path;ZILjava/lang/Object;)LPg/h;
+.method public static synthetic listRecursively$default(Lokio/FileSystem;Lokio/Path;ZILjava/lang/Object;)LSg/h;
     .locals 0
 
     if-nez p4, :cond_1
@@ -477,7 +475,7 @@
     const/4 p2, 0x0
 
     :cond_0
-    invoke-virtual {p0, p1, p2}, Lokio/FileSystem;->listRecursively(Lokio/Path;Z)LPg/h;
+    invoke-virtual {p0, p1, p2}, Lokio/FileSystem;->listRecursively(Lokio/Path;Z)LSg/h;
 
     move-result-object p0
 
@@ -570,7 +568,7 @@
 
 
 # virtual methods
-.method public final -read(Lokio/Path;Lzf/l;)Ljava/lang/Object;
+.method public final -read(Lokio/Path;LCf/l;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -578,7 +576,7 @@
             "Ljava/lang/Object;",
             ">(",
             "Lokio/Path;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Lokio/BufferedSource;",
             "+TT;>;)TT;"
@@ -610,7 +608,7 @@
     const/4 p1, 0x0
 
     :try_start_0
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p2
     :try_end_0
@@ -645,7 +643,7 @@
     :catchall_2
     move-exception p0
 
-    invoke-static {p2, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p2, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     :cond_0
     :goto_0
@@ -667,7 +665,7 @@
     throw p1
 .end method
 
-.method public final -write(Lokio/Path;ZLzf/l;)Ljava/lang/Object;
+.method public final -write(Lokio/Path;ZLCf/l;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -676,7 +674,7 @@
             ">(",
             "Lokio/Path;",
             "Z",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Lokio/BufferedSink;",
             "+TT;>;)TT;"
@@ -693,7 +691,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "writerAction"
+    const-string v0, "writerAction"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -708,7 +706,7 @@
     const/4 p1, 0x0
 
     :try_start_0
-    invoke-interface {p3, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p2
     :try_end_0
@@ -743,7 +741,7 @@
     :catchall_2
     move-exception p0
 
-    invoke-static {p2, p0}, LK3/a;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+    invoke-static {p2, p0}, LBf/a;->e(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
 
     :cond_0
     :goto_0
@@ -819,11 +817,11 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "target"
+    const-string v0, "target"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1023,14 +1021,14 @@
     .end annotation
 .end method
 
-.method public final listRecursively(Lokio/Path;)LPg/h;
+.method public final listRecursively(Lokio/Path;)LSg/h;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lokio/Path;",
             ")",
-            "LPg/h<",
+            "LSg/h<",
             "Lokio/Path;",
             ">;"
         }
@@ -1043,21 +1041,21 @@
     const/4 v0, 0x0
 
     .line 2
-    invoke-virtual {p0, p1, v0}, Lokio/FileSystem;->listRecursively(Lokio/Path;Z)LPg/h;
+    invoke-virtual {p0, p1, v0}, Lokio/FileSystem;->listRecursively(Lokio/Path;Z)LSg/h;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public listRecursively(Lokio/Path;Z)LPg/h;
+.method public listRecursively(Lokio/Path;Z)LSg/h;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lokio/Path;",
             "Z)",
-            "LPg/h<",
+            "LSg/h<",
             "Lokio/Path;",
             ">;"
         }
@@ -1068,7 +1066,7 @@
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    invoke-static {p0, p1, p2}, Lokio/internal/-FileSystem;->commonListRecursively(Lokio/FileSystem;Lokio/Path;Z)LPg/h;
+    invoke-static {p0, p1, p2}, Lokio/internal/-FileSystem;->commonListRecursively(Lokio/FileSystem;Lokio/Path;Z)LSg/h;
 
     move-result-object p0
 

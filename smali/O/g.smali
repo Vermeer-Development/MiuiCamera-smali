@@ -1,33 +1,49 @@
 .class public final LO/g;
-.super LO/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Lio/reactivex/CompletableOnSubscribe;
+
+
+# instance fields
+.field public final a:Landroid/animation/Animator;
+
+
+# direct methods
+.method public constructor <init>(Landroid/animation/Animator;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LO/g;->a:Landroid/animation/Animator;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a()Landroidx/core/view/ViewPropertyAnimatorCompat;
+.method public final subscribe(Lio/reactivex/CompletableEmitter;)V
     .locals 1
+    .param p1    # Lio/reactivex/CompletableEmitter;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/Exception;
+        }
+    .end annotation
 
-    iget-object p0, p0, LO/c;->a:Landroid/view/View;
+    new-instance v0, LO/g$a;
 
-    const/4 v0, 0x0
+    invoke-direct {v0, p0, p1}, LO/g$a;-><init>(LO/g;Lio/reactivex/CompletableEmitter;)V
 
-    invoke-static {v0, p0}, LO/c;->c(ILandroid/view/View;)V
+    iget-object p0, p0, LO/g;->a:Landroid/animation/Animator;
 
-    invoke-static {p0}, Landroidx/core/view/ViewCompat;->animate(Landroid/view/View;)Landroidx/core/view/ViewPropertyAnimatorCompat;
+    invoke-virtual {p0, v0}, Landroid/animation/Animator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    move-result-object p0
+    invoke-virtual {p0}, Landroid/animation/Animator;->start()V
 
-    int-to-float v0, v0
-
-    invoke-virtual {p0, v0}, Landroidx/core/view/ViewPropertyAnimatorCompat;->translationX(F)Landroidx/core/view/ViewPropertyAnimatorCompat;
-
-    move-result-object p0
-
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    invoke-virtual {p0, v0}, Landroidx/core/view/ViewPropertyAnimatorCompat;->alpha(F)Landroidx/core/view/ViewPropertyAnimatorCompat;
-
-    move-result-object p0
-
-    return-object p0
+    return-void
 .end method

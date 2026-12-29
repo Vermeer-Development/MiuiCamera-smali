@@ -7,6 +7,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/io/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -230,7 +233,7 @@
 
     iget-boolean v0, p0, Lcom/google/common/io/LineBuffer;->sawReturn:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     iget-object v0, p0, Lcom/google/common/io/LineBuffer;->line:Ljava/lang/StringBuilder;
 
@@ -238,14 +241,19 @@
 
     move-result v0
 
-    if-lez v0, :cond_1
+    if-lez v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     const/4 v0, 0x0
 
     invoke-direct {p0, v0}, Lcom/google/common/io/LineBuffer;->finishLine(Z)Z
 
-    :cond_1
     return-void
 .end method
 

@@ -455,14 +455,14 @@
     .line 3
     iget-boolean v4, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mExtrapolate:Z
 
-    if-eqz v4, :cond_3
+    if-eqz v4, :cond_1
 
     .line 4
     aget-wide v4, v0, v3
 
     cmpg-double v6, p1, v4
 
-    if-gtz v6, :cond_1
+    if-gtz v6, :cond_0
 
     .line 5
     iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mSlopeTemp:[D
@@ -472,7 +472,7 @@
     move v0, v3
 
     :goto_0
-    if-ge v0, v2, :cond_0
+    if-ge v0, v2, :cond_6
 
     .line 6
     iget-object v1, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mY:[[D
@@ -502,9 +502,6 @@
     goto :goto_0
 
     :cond_0
-    return-void
-
-    :cond_1
     add-int/lit8 v4, v1, -0x1
 
     .line 7
@@ -512,7 +509,7 @@
 
     cmpl-double v0, p1, v5
 
-    if-ltz v0, :cond_7
+    if-ltz v0, :cond_3
 
     .line 8
     iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mSlopeTemp:[D
@@ -520,7 +517,7 @@
     invoke-virtual {p0, v5, v6, v0}, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->getSlope(D[D)V
 
     :goto_1
-    if-ge v3, v2, :cond_2
+    if-ge v3, v2, :cond_6
 
     .line 9
     iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mY:[[D
@@ -549,21 +546,18 @@
 
     goto :goto_1
 
-    :cond_2
-    return-void
-
     .line 10
-    :cond_3
+    :cond_1
     aget-wide v4, v0, v3
 
     cmpg-double v4, p1, v4
 
-    if-gtz v4, :cond_5
+    if-gtz v4, :cond_2
 
     move p1, v3
 
     :goto_2
-    if-ge p1, v2, :cond_4
+    if-ge p1, v2, :cond_6
 
     .line 11
     iget-object p2, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mY:[[D
@@ -578,10 +572,7 @@
 
     goto :goto_2
 
-    :cond_4
-    return-void
-
-    :cond_5
+    :cond_2
     add-int/lit8 v4, v1, -0x1
 
     .line 12
@@ -589,7 +580,7 @@
 
     cmpl-double v0, p1, v5
 
-    if-ltz v0, :cond_7
+    if-ltz v0, :cond_3
 
     :goto_3
     if-ge v3, v2, :cond_6
@@ -607,16 +598,13 @@
 
     goto :goto_3
 
-    :cond_6
-    return-void
-
-    :cond_7
+    :cond_3
     move v0, v3
 
     :goto_4
     add-int/lit8 v4, v1, -0x1
 
-    if-ge v0, v4, :cond_b
+    if-ge v0, v4, :cond_6
 
     .line 14
     iget-object v4, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mT:[D
@@ -625,12 +613,12 @@
 
     cmpl-double v4, p1, v4
 
-    if-nez v4, :cond_8
+    if-nez v4, :cond_4
 
     move v4, v3
 
     :goto_5
-    if-ge v4, v2, :cond_8
+    if-ge v4, v2, :cond_4
 
     .line 15
     iget-object v5, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mY:[[D
@@ -646,7 +634,7 @@
     goto :goto_5
 
     .line 16
-    :cond_8
+    :cond_4
     iget-object v4, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mT:[D
 
     add-int/lit8 v5, v0, 0x1
@@ -655,7 +643,7 @@
 
     cmpg-double v8, p1, v6
 
-    if-gez v8, :cond_a
+    if-gez v8, :cond_5
 
     .line 17
     aget-wide v8, v4, v0
@@ -667,7 +655,7 @@
     div-double/2addr p1, v6
 
     :goto_6
-    if-ge v3, v2, :cond_9
+    if-ge v3, v2, :cond_6
 
     .line 18
     iget-object v1, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mY:[[D
@@ -698,15 +686,12 @@
 
     goto :goto_6
 
-    :cond_9
-    return-void
-
-    :cond_a
+    :cond_5
     move v0, v5
 
     goto :goto_4
 
-    :cond_b
+    :cond_6
     return-void
 .end method
 
@@ -730,14 +715,14 @@
     .line 23
     iget-boolean v4, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mExtrapolate:Z
 
-    if-eqz v4, :cond_3
+    if-eqz v4, :cond_1
 
     .line 24
     aget-wide v4, v0, v3
 
     cmpg-double v6, p1, v4
 
-    if-gtz v6, :cond_1
+    if-gtz v6, :cond_0
 
     .line 25
     iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mSlopeTemp:[D
@@ -747,7 +732,7 @@
     move v0, v3
 
     :goto_0
-    if-ge v0, v2, :cond_0
+    if-ge v0, v2, :cond_6
 
     .line 26
     iget-object v1, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mY:[[D
@@ -779,9 +764,6 @@
     goto :goto_0
 
     :cond_0
-    return-void
-
-    :cond_1
     add-int/lit8 v4, v1, -0x1
 
     .line 27
@@ -789,7 +771,7 @@
 
     cmpl-double v0, p1, v5
 
-    if-ltz v0, :cond_7
+    if-ltz v0, :cond_3
 
     .line 28
     iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mSlopeTemp:[D
@@ -797,7 +779,7 @@
     invoke-virtual {p0, v5, v6, v0}, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->getSlope(D[D)V
 
     :goto_1
-    if-ge v3, v2, :cond_2
+    if-ge v3, v2, :cond_6
 
     .line 29
     iget-object v0, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mY:[[D
@@ -828,21 +810,18 @@
 
     goto :goto_1
 
-    :cond_2
-    return-void
-
     .line 30
-    :cond_3
+    :cond_1
     aget-wide v4, v0, v3
 
     cmpg-double v4, p1, v4
 
-    if-gtz v4, :cond_5
+    if-gtz v4, :cond_2
 
     move p1, v3
 
     :goto_2
-    if-ge p1, v2, :cond_4
+    if-ge p1, v2, :cond_6
 
     .line 31
     iget-object p2, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mY:[[D
@@ -859,10 +838,7 @@
 
     goto :goto_2
 
-    :cond_4
-    return-void
-
-    :cond_5
+    :cond_2
     add-int/lit8 v4, v1, -0x1
 
     .line 32
@@ -870,7 +846,7 @@
 
     cmpl-double v0, p1, v5
 
-    if-ltz v0, :cond_7
+    if-ltz v0, :cond_3
 
     :goto_3
     if-ge v3, v2, :cond_6
@@ -890,16 +866,13 @@
 
     goto :goto_3
 
-    :cond_6
-    return-void
-
-    :cond_7
+    :cond_3
     move v0, v3
 
     :goto_4
     add-int/lit8 v4, v1, -0x1
 
-    if-ge v0, v4, :cond_b
+    if-ge v0, v4, :cond_6
 
     .line 34
     iget-object v4, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mT:[D
@@ -908,12 +881,12 @@
 
     cmpl-double v4, p1, v4
 
-    if-nez v4, :cond_8
+    if-nez v4, :cond_4
 
     move v4, v3
 
     :goto_5
-    if-ge v4, v2, :cond_8
+    if-ge v4, v2, :cond_4
 
     .line 35
     iget-object v5, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mY:[[D
@@ -931,7 +904,7 @@
     goto :goto_5
 
     .line 36
-    :cond_8
+    :cond_4
     iget-object v4, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mT:[D
 
     add-int/lit8 v5, v0, 0x1
@@ -940,7 +913,7 @@
 
     cmpg-double v8, p1, v6
 
-    if-gez v8, :cond_a
+    if-gez v8, :cond_5
 
     .line 37
     aget-wide v8, v4, v0
@@ -952,7 +925,7 @@
     div-double/2addr p1, v6
 
     :goto_6
-    if-ge v3, v2, :cond_9
+    if-ge v3, v2, :cond_6
 
     .line 38
     iget-object v1, p0, Landroidx/constraintlayout/core/motion/utils/LinearCurveFit;->mY:[[D
@@ -985,15 +958,12 @@
 
     goto :goto_6
 
-    :cond_9
-    return-void
-
-    :cond_a
+    :cond_5
     move v0, v5
 
     goto :goto_4
 
-    :cond_b
+    :cond_6
     return-void
 .end method
 

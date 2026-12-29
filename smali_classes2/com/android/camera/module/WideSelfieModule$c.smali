@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/module/WideSelfieModule$c;
-.super LC3/H;
+.super LE3/K;
 .source "SourceFile"
 
 
@@ -15,24 +15,24 @@
 
 
 # virtual methods
-.method public final a()Z
+.method public final b()Z
     .locals 2
 
-    invoke-super {p0}, LC3/H;->a()Z
+    invoke-super {p0}, LE3/K;->b()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0}, LC3/H;->c()Ljava/util/Optional;
+    invoke-virtual {p0}, LE3/K;->c()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LA/t;
+    new-instance v0, LC/f;
 
-    const/16 v1, 0x11
+    const/16 v1, 0x14
 
-    invoke-direct {v0, v1}, LA/t;-><init>(I)V
+    invoke-direct {v0, v1}, LC/f;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -54,11 +54,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

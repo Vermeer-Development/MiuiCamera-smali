@@ -123,11 +123,6 @@
 
 .method private cancelScheduler()V
     .locals 2
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "scheduler"
-        }
-    .end annotation
 
     new-instance v0, Lcom/google/android/exoplayer2/scheduler/Requirements;
 
@@ -191,7 +186,7 @@
     :try_end_0
     .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     const-string p0, "Failed to restart (foreground launch restriction)"
@@ -218,7 +213,7 @@
     :try_end_1
     .catch Ljava/lang/IllegalStateException; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_0
+    return-void
 
     :catch_1
     const-string p0, "Failed to restart (process is idle)"
@@ -261,13 +256,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 

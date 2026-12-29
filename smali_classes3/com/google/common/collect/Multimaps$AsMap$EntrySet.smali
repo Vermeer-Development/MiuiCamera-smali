@@ -38,6 +38,32 @@
     return-void
 .end method
 
+.method public static synthetic a(Lcom/google/common/collect/Multimaps$AsMap$EntrySet;Ljava/lang/Object;)Ljava/util/Collection;
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/google/common/collect/Multimaps$AsMap$EntrySet;->lambda$iterator$0(Ljava/lang/Object;)Ljava/util/Collection;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private synthetic lambda$iterator$0(Ljava/lang/Object;)Ljava/util/Collection;
+    .locals 0
+
+    iget-object p0, p0, Lcom/google/common/collect/Multimaps$AsMap$EntrySet;->this$0:Lcom/google/common/collect/Multimaps$AsMap;
+
+    invoke-static {p0}, Lcom/google/common/collect/Multimaps$AsMap;->access$200(Lcom/google/common/collect/Multimaps$AsMap;)Lcom/google/common/collect/Multimap;
+
+    move-result-object p0
+
+    invoke-interface {p0, p1}, Lcom/google/common/collect/Multimap;->get(Ljava/lang/Object;)Ljava/util/Collection;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 
 # virtual methods
 .method public iterator()Ljava/util/Iterator;
@@ -63,9 +89,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/common/collect/Multimaps$AsMap$EntrySet$1;
+    new-instance v1, Lcom/google/common/collect/e;
 
-    invoke-direct {v1, p0}, Lcom/google/common/collect/Multimaps$AsMap$EntrySet$1;-><init>(Lcom/google/common/collect/Multimaps$AsMap$EntrySet;)V
+    invoke-direct {v1, p0}, Lcom/google/common/collect/e;-><init>(Lcom/google/common/collect/Multimaps$AsMap$EntrySet;)V
 
     invoke-static {v0, v1}, Lcom/google/common/collect/Maps;->asMapEntryIterator(Ljava/util/Set;Lcom/google/common/base/Function;)Ljava/util/Iterator;
 
@@ -93,10 +119,6 @@
 
 .method public remove(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-virtual {p0, p1}, Lcom/google/common/collect/Maps$EntrySet;->contains(Ljava/lang/Object;)Z
 

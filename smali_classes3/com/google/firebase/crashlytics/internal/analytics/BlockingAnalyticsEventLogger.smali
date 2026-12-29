@@ -218,7 +218,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const-string p2, "_ae"
@@ -232,5 +232,6 @@
     invoke-virtual {p0}, Ljava/util/concurrent/CountDownLatch;->countDown()V
 
     :cond_1
+    :goto_0
     return-void
 .end method

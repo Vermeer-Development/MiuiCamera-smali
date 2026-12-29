@@ -25,7 +25,7 @@
         "Ljava/util/LinkedHashMap;",
         "",
         "Lkotlin/Function0;",
-        "Lkf/A;",
+        "Lnf/x;",
         "Lkotlin/collections/LinkedHashMap;",
         "params",
         "priorityParams",
@@ -120,8 +120,8 @@
         value = {
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;"
         }
     .end annotation
@@ -132,8 +132,8 @@
         value = {
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;"
         }
     .end annotation
@@ -158,13 +158,13 @@
             ">;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;)V"
         }
     .end annotation
@@ -210,112 +210,100 @@
 .end method
 
 .method public synthetic constructor <init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 10
+    .locals 9
 
     and-int/lit8 v0, p9, 0x2
 
     if-eqz v0, :cond_0
 
-    const/4 v0, 0x0
+    const/4 p3, 0x0
 
-    move-object v4, v0
+    :cond_0
+    move-object v3, p3
+
+    and-int/lit8 p3, p9, 0x4
+
+    if-eqz p3, :cond_1
+
+    .line 2
+    new-instance p4, Ljava/util/ArrayList;
+
+    invoke-direct {p4}, Ljava/util/ArrayList;-><init>()V
+
+    :cond_1
+    move-object v4, p4
+
+    and-int/lit8 p3, p9, 0x8
+
+    if-eqz p3, :cond_2
+
+    .line 3
+    new-instance p5, Ljava/util/ArrayList;
+
+    invoke-direct {p5}, Ljava/util/ArrayList;-><init>()V
+
+    :cond_2
+    move-object v5, p5
+
+    and-int/lit8 p3, p9, 0x10
+
+    if-eqz p3, :cond_3
+
+    .line 4
+    new-instance p3, Ljava/util/ArrayList;
+
+    invoke-direct {p3}, Ljava/util/ArrayList;-><init>()V
+
+    move-object v6, p3
 
     goto :goto_0
 
-    :cond_0
-    move-object v4, p3
+    :cond_3
+    move-object v6, p6
 
     :goto_0
-    and-int/lit8 v0, p9, 0x4
+    and-int/lit8 p3, p9, 0x20
 
-    if-eqz v0, :cond_1
+    if-eqz p3, :cond_4
 
-    .line 2
-    new-instance v0, Ljava/util/ArrayList;
+    .line 5
+    new-instance p3, Ljava/util/LinkedHashMap;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {p3}, Ljava/util/LinkedHashMap;-><init>()V
 
-    move-object v5, v0
+    move-object v7, p3
 
     goto :goto_1
 
-    :cond_1
-    move-object v5, p4
+    :cond_4
+    move-object/from16 v7, p7
 
     :goto_1
-    and-int/lit8 v0, p9, 0x8
+    and-int/lit8 p3, p9, 0x40
 
-    if-eqz v0, :cond_2
+    if-eqz p3, :cond_5
 
-    .line 3
-    new-instance v0, Ljava/util/ArrayList;
+    .line 6
+    new-instance p3, Ljava/util/LinkedHashMap;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {p3}, Ljava/util/LinkedHashMap;-><init>()V
 
-    move-object v6, v0
-
-    goto :goto_2
-
-    :cond_2
-    move-object v6, p5
+    move-object v8, p3
 
     :goto_2
-    and-int/lit8 v0, p9, 0x10
+    move-object v0, p0
 
-    if-eqz v0, :cond_3
-
-    .line 4
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    move-object v7, v0
+    move-wide v1, p1
 
     goto :goto_3
 
-    :cond_3
-    move-object/from16 v7, p6
+    :cond_5
+    move-object/from16 v8, p8
+
+    goto :goto_2
 
     :goto_3
-    and-int/lit8 v0, p9, 0x20
-
-    if-eqz v0, :cond_4
-
-    .line 5
-    new-instance v0, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
-
-    move-object v8, v0
-
-    goto :goto_4
-
-    :cond_4
-    move-object/from16 v8, p7
-
-    :goto_4
-    and-int/lit8 v0, p9, 0x40
-
-    if-eqz v0, :cond_5
-
-    .line 6
-    new-instance v0, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
-
-    move-object v9, v0
-
-    goto :goto_5
-
-    :cond_5
-    move-object/from16 v9, p8
-
-    :goto_5
-    move-object v1, p0
-
-    move-wide v2, p1
-
-    invoke-direct/range {v1 .. v9}, Lcom/faceunity/core/avatar/entity/FUASceneData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;)V
+    invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/avatar/entity/FUASceneData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;)V
 
     return-void
 .end method
@@ -323,111 +311,89 @@
 .method public static synthetic copy$default(Lcom/faceunity/core/avatar/entity/FUASceneData;JLcom/faceunity/core/entity/FUBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;ILjava/lang/Object;)Lcom/faceunity/core/avatar/entity/FUASceneData;
     .locals 9
 
-    move-object v0, p0
+    and-int/lit8 v0, p9, 0x1
 
-    and-int/lit8 v1, p9, 0x1
+    if-eqz v0, :cond_0
 
-    if-eqz v1, :cond_0
-
-    iget-wide v1, v0, Lcom/faceunity/core/avatar/entity/FUASceneData;->id:J
-
-    goto :goto_0
+    iget-wide p1, p0, Lcom/faceunity/core/avatar/entity/FUASceneData;->id:J
 
     :cond_0
     move-wide v1, p1
 
-    :goto_0
-    and-int/lit8 v3, p9, 0x2
+    and-int/lit8 p1, p9, 0x2
 
-    if-eqz v3, :cond_1
+    if-eqz p1, :cond_1
 
-    iget-object v3, v0, Lcom/faceunity/core/avatar/entity/FUASceneData;->configBundle:Lcom/faceunity/core/entity/FUBundleData;
-
-    goto :goto_1
+    iget-object p3, p0, Lcom/faceunity/core/avatar/entity/FUASceneData;->configBundle:Lcom/faceunity/core/entity/FUBundleData;
 
     :cond_1
     move-object v3, p3
 
-    :goto_1
-    and-int/lit8 v4, p9, 0x4
+    and-int/lit8 p1, p9, 0x4
 
-    if-eqz v4, :cond_2
+    if-eqz p1, :cond_2
 
-    iget-object v4, v0, Lcom/faceunity/core/avatar/entity/FUASceneData;->itemBundles:Ljava/util/ArrayList;
-
-    goto :goto_2
+    iget-object p4, p0, Lcom/faceunity/core/avatar/entity/FUASceneData;->itemBundles:Ljava/util/ArrayList;
 
     :cond_2
     move-object v4, p4
 
-    :goto_2
-    and-int/lit8 v5, p9, 0x8
+    and-int/lit8 p1, p9, 0x8
 
-    if-eqz v5, :cond_3
+    if-eqz p1, :cond_3
 
-    iget-object v5, v0, Lcom/faceunity/core/avatar/entity/FUASceneData;->animationBundles:Ljava/util/ArrayList;
-
-    goto :goto_3
+    iget-object p5, p0, Lcom/faceunity/core/avatar/entity/FUASceneData;->animationBundles:Ljava/util/ArrayList;
 
     :cond_3
     move-object v5, p5
 
-    :goto_3
-    and-int/lit8 v6, p9, 0x10
+    and-int/lit8 p1, p9, 0x10
 
-    if-eqz v6, :cond_4
+    if-eqz p1, :cond_4
 
-    iget-object v6, v0, Lcom/faceunity/core/avatar/entity/FUASceneData;->avatars:Ljava/util/ArrayList;
-
-    goto :goto_4
+    iget-object p6, p0, Lcom/faceunity/core/avatar/entity/FUASceneData;->avatars:Ljava/util/ArrayList;
 
     :cond_4
     move-object v6, p6
 
-    :goto_4
-    and-int/lit8 v7, p9, 0x20
+    and-int/lit8 p1, p9, 0x20
 
-    if-eqz v7, :cond_5
+    if-eqz p1, :cond_5
 
-    iget-object v7, v0, Lcom/faceunity/core/avatar/entity/FUASceneData;->params:Ljava/util/LinkedHashMap;
+    iget-object p1, p0, Lcom/faceunity/core/avatar/entity/FUASceneData;->params:Ljava/util/LinkedHashMap;
 
-    goto :goto_5
+    move-object v7, p1
+
+    goto :goto_0
 
     :cond_5
     move-object/from16 v7, p7
 
-    :goto_5
-    and-int/lit8 v8, p9, 0x40
+    :goto_0
+    and-int/lit8 p1, p9, 0x40
 
-    if-eqz v8, :cond_6
+    if-eqz p1, :cond_6
 
-    iget-object v8, v0, Lcom/faceunity/core/avatar/entity/FUASceneData;->priorityParams:Ljava/util/LinkedHashMap;
+    iget-object p1, p0, Lcom/faceunity/core/avatar/entity/FUASceneData;->priorityParams:Ljava/util/LinkedHashMap;
 
-    goto :goto_6
+    move-object v8, p1
+
+    :goto_1
+    move-object v0, p0
+
+    goto :goto_2
 
     :cond_6
     move-object/from16 v8, p8
 
-    :goto_6
-    move-wide p1, v1
+    goto :goto_1
 
-    move-object p3, v3
+    :goto_2
+    invoke-virtual/range {v0 .. v8}, Lcom/faceunity/core/avatar/entity/FUASceneData;->copy(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;)Lcom/faceunity/core/avatar/entity/FUASceneData;
 
-    move-object p4, v4
+    move-result-object p0
 
-    move-object p5, v5
-
-    move-object p6, v6
-
-    move-object/from16 p7, v7
-
-    move-object/from16 p8, v8
-
-    invoke-virtual/range {p0 .. p8}, Lcom/faceunity/core/avatar/entity/FUASceneData;->copy(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;)Lcom/faceunity/core/avatar/entity/FUASceneData;
-
-    move-result-object v0
-
-    return-object v0
+    return-object p0
 .end method
 
 
@@ -503,8 +469,8 @@
             "()",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;"
         }
     .end annotation
@@ -521,8 +487,8 @@
             "()",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;"
         }
     .end annotation
@@ -533,7 +499,7 @@
 .end method
 
 .method public final copy(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;)Lcom/faceunity/core/avatar/entity/FUASceneData;
-    .locals 10
+    .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
@@ -549,57 +515,55 @@
             ">;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;)",
             "Lcom/faceunity/core/avatar/entity/FUASceneData;"
         }
     .end annotation
 
-    const-string v0, "itemBundles"
+    const-string p0, "itemBundles"
 
-    move-object v5, p4
+    invoke-static {p4, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string p0, "animationBundles"
 
-    const-string v0, "animationBundles"
+    invoke-static {p5, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object v6, p5
+    const-string p0, "avatars"
 
-    invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p6, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "avatars"
+    const-string p0, "params"
 
-    move-object/from16 v7, p6
+    move-object/from16 v7, p7
 
-    invoke-static {v7, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "params"
+    const-string p0, "priorityParams"
 
-    move-object/from16 v8, p7
+    move-object/from16 v8, p8
 
-    invoke-static {v8, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "priorityParams"
-
-    move-object/from16 v9, p8
-
-    invoke-static {v9, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v8, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance v0, Lcom/faceunity/core/avatar/entity/FUASceneData;
 
-    move-object v1, v0
+    move-wide v1, p1
 
-    move-wide v2, p1
+    move-object v3, p3
 
-    move-object v4, p3
+    move-object v4, p4
 
-    invoke-direct/range {v1 .. v9}, Lcom/faceunity/core/avatar/entity/FUASceneData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;)V
+    move-object v5, p5
+
+    move-object v6, p6
+
+    invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/avatar/entity/FUASceneData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;)V
 
     return-object v0
 .end method
@@ -768,8 +732,8 @@
             "()",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;"
         }
     .end annotation
@@ -786,8 +750,8 @@
             "()",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;"
         }
     .end annotation
@@ -929,8 +893,8 @@
             "(",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;)V"
         }
     .end annotation
@@ -951,8 +915,8 @@
             "(",
             "Ljava/util/LinkedHashMap<",
             "Ljava/lang/String;",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;>;)V"
         }
     .end annotation

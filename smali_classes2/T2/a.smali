@@ -4,44 +4,75 @@
 
 
 # static fields
-.field public static final a:Lokhttp3/OkHttpClient;
+.field public static final a:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public static final b:Ljava/util/concurrent/ThreadPoolExecutor;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 4
+    .locals 10
 
-    new-instance v0, Lokhttp3/OkHttpClient;
+    new-instance v0, Lnf/h;
 
-    invoke-direct {v0}, Lokhttp3/OkHttpClient;-><init>()V
+    const-string v1, "Range"
 
-    invoke-virtual {v0}, Lokhttp3/OkHttpClient;->newBuilder()Lokhttp3/OkHttpClient$Builder;
+    const-string v2, "bytes=0-"
 
-    move-result-object v0
+    invoke-direct {v0, v1, v2}, Lnf/h;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    sget-object v1, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
-
-    const-wide/16 v2, 0xf
-
-    invoke-virtual {v0, v2, v3, v1}, Lokhttp3/OkHttpClient$Builder;->connectTimeout(JLjava/util/concurrent/TimeUnit;)Lokhttp3/OkHttpClient$Builder;
+    invoke-static {v0}, Lof/F;->A(Lnf/h;)Ljava/util/Map;
 
     move-result-object v0
 
-    const-wide/16 v2, 0x78
+    sput-object v0, LT2/a;->a:Ljava/util/Map;
 
-    invoke-virtual {v0, v2, v3, v1}, Lokhttp3/OkHttpClient$Builder;->readTimeout(JLjava/util/concurrent/TimeUnit;)Lokhttp3/OkHttpClient$Builder;
-
-    move-result-object v0
-
-    invoke-virtual {v0, v2, v3, v1}, Lokhttp3/OkHttpClient$Builder;->writeTimeout(JLjava/util/concurrent/TimeUnit;)Lokhttp3/OkHttpClient$Builder;
+    invoke-static {}, Landroid/os/Environment;->getDownloadCacheDirectory()Ljava/io/File;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lokhttp3/OkHttpClient$Builder;->build()Lokhttp3/OkHttpClient;
+    invoke-virtual {v0}, Ljava/io/File;->getPath()Ljava/lang/String;
+
+    invoke-static {}, Ljava/lang/Runtime;->getRuntime()Ljava/lang/Runtime;
 
     move-result-object v0
 
-    sput-object v0, LT2/a;->a:Lokhttp3/OkHttpClient;
+    invoke-virtual {v0}, Ljava/lang/Runtime;->availableProcessors()I
+
+    move-result v2
+
+    new-instance v1, Ljava/util/concurrent/ThreadPoolExecutor;
+
+    sget-object v6, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
+
+    new-instance v7, Ljava/util/concurrent/LinkedBlockingQueue;
+
+    invoke-direct {v7}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>()V
+
+    new-instance v8, LU2/c;
+
+    invoke-direct {v8}, LU2/c;-><init>()V
+
+    new-instance v9, Ljava/util/concurrent/ThreadPoolExecutor$DiscardOldestPolicy;
+
+    invoke-direct {v9}, Ljava/util/concurrent/ThreadPoolExecutor$DiscardOldestPolicy;-><init>()V
+
+    const-wide/16 v4, 0x1e
+
+    move v3, v2
+
+    invoke-direct/range {v1 .. v9}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/ThreadFactory;Ljava/util/concurrent/RejectedExecutionHandler;)V
+
+    sput-object v1, LT2/a;->b:Ljava/util/concurrent/ThreadPoolExecutor;
 
     return-void
 .end method

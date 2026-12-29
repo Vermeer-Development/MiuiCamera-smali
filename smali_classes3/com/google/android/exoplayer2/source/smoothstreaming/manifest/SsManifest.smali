@@ -88,7 +88,7 @@
 .end method
 
 .method public constructor <init>(IIJJJIZLcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$ProtectionElement;[Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$StreamElement;)V
-    .locals 21
+    .locals 18
     .param p11    # Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$ProtectionElement;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -98,27 +98,25 @@
 
     cmp-long v2, p5, v0
 
-    const-wide v8, -0x7fffffffffffffffL    # -4.9E-324
+    const-wide v3, -0x7fffffffffffffffL    # -4.9E-324
 
     if-nez v2, :cond_0
 
-    move-wide v13, v8
+    move-wide v5, v3
 
     goto :goto_0
 
     :cond_0
-    const-wide/32 v4, 0xf4240
+    const-wide/32 v7, 0xf4240
 
-    move-wide/from16 v2, p5
+    move-wide/from16 v9, p3
 
-    move-wide/from16 v6, p3
+    move-wide/from16 v5, p5
 
     .line 1
-    invoke-static/range {v2 .. v7}, Lcom/google/android/exoplayer2/util/Util;->scaleLargeTimestamp(JJJ)J
+    invoke-static/range {v5 .. v10}, Lcom/google/android/exoplayer2/util/Util;->scaleLargeTimestamp(JJJ)J
 
-    move-result-wide v2
-
-    move-wide v13, v2
+    move-result-wide v5
 
     :goto_0
     cmp-long v0, p7, v0
@@ -126,41 +124,43 @@
     if-nez v0, :cond_1
 
     :goto_1
-    move-wide v15, v8
+    move-object/from16 v7, p0
+
+    move/from16 v8, p1
+
+    move/from16 v9, p2
+
+    move/from16 v14, p9
+
+    move/from16 v15, p10
+
+    move-object/from16 v16, p11
+
+    move-object/from16 v17, p12
+
+    move-wide v12, v3
+
+    move-wide v10, v5
 
     goto :goto_2
 
     :cond_1
-    const-wide/32 v4, 0xf4240
+    const-wide/32 v9, 0xf4240
 
-    move-wide/from16 v2, p7
+    move-wide/from16 v11, p3
 
-    move-wide/from16 v6, p3
+    move-wide/from16 v7, p7
 
     .line 2
-    invoke-static/range {v2 .. v7}, Lcom/google/android/exoplayer2/util/Util;->scaleLargeTimestamp(JJJ)J
+    invoke-static/range {v7 .. v12}, Lcom/google/android/exoplayer2/util/Util;->scaleLargeTimestamp(JJJ)J
 
-    move-result-wide v8
+    move-result-wide v3
 
     goto :goto_1
 
-    :goto_2
-    move-object/from16 v10, p0
-
-    move/from16 v11, p1
-
-    move/from16 v12, p2
-
-    move/from16 v17, p9
-
-    move/from16 v18, p10
-
-    move-object/from16 v19, p11
-
-    move-object/from16 v20, p12
-
     .line 3
-    invoke-direct/range {v10 .. v20}, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest;-><init>(IIJJIZLcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$ProtectionElement;[Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$StreamElement;)V
+    :goto_2
+    invoke-direct/range {v7 .. v17}, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest;-><init>(IIJJIZLcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$ProtectionElement;[Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$StreamElement;)V
 
     return-void
 .end method
@@ -294,7 +294,7 @@
     check-cast v10, [Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$StreamElement;
 
     .line 14
-    new-instance p1, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest;
+    new-instance v0, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest;
 
     iget v1, p0, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest;->majorVersion:I
 
@@ -310,11 +310,9 @@
 
     iget-object v9, p0, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest;->protectionElement:Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$ProtectionElement;
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v10}, Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest;-><init>(IIJJIZLcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$ProtectionElement;[Lcom/google/android/exoplayer2/source/smoothstreaming/manifest/SsManifest$StreamElement;)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method public bridge synthetic copy(Ljava/util/List;)Ljava/lang/Object;

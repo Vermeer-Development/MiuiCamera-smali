@@ -71,7 +71,7 @@
 
     if-gez v1, :cond_2
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_2
     iget-object v1, p0, Landroidx/media/MediaSessionManagerImplBase$RemoteUserInfoImplBase;->mPackageName:Ljava/lang/String;
@@ -96,16 +96,13 @@
 
     if-ne p0, p1, :cond_3
 
-    goto :goto_0
-
-    :cond_3
-    move v0, v2
-
-    :goto_0
     return v0
 
+    :cond_3
+    return v2
+
     :cond_4
-    :goto_1
+    :goto_0
     iget-object v1, p0, Landroidx/media/MediaSessionManagerImplBase$RemoteUserInfoImplBase;->mPackageName:Ljava/lang/String;
 
     iget-object v3, p1, Landroidx/media/MediaSessionManagerImplBase$RemoteUserInfoImplBase;->mPackageName:Ljava/lang/String;
@@ -122,13 +119,10 @@
 
     if-ne p0, p1, :cond_5
 
-    goto :goto_2
+    return v0
 
     :cond_5
-    move v0, v2
-
-    :goto_2
-    return v0
+    return v2
 .end method
 
 .method public getPackageName()Ljava/lang/String;

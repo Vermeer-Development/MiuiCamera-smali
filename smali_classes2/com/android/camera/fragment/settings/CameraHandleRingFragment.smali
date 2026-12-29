@@ -4,9 +4,9 @@
 
 
 # instance fields
-.field public d0:Lu2/h;
+.field public c0:Lw2/g;
 
-.field public e0:Lmiuix/preference/SingleChoicePreferenceCategory;
+.field public d0:Lmiuix/preference/SingleChoicePreferenceCategory;
 
 
 # direct methods
@@ -20,14 +20,14 @@
 
 
 # virtual methods
-.method public final Ug()V
+.method public final fh()V
     .locals 1
 
     iget-object v0, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
     invoke-virtual {p0, v0, p0}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->Lg(Landroidx/preference/PreferenceGroup;Landroidx/preference/Preference$OnPreferenceChangeListener;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->e0:Lmiuix/preference/SingleChoicePreferenceCategory;
+    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lmiuix/preference/SingleChoicePreferenceCategory;
 
     if-eqz v0, :cond_0
 
@@ -37,14 +37,14 @@
     return-void
 .end method
 
-.method public final Wc()V
+.method public final id()V
     .locals 7
 
     const-string v0, "pref_value_list_tips_category_key"
 
     const/4 v1, -0x1
 
-    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->jb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
+    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
 
     move-result-object v0
 
@@ -54,7 +54,7 @@
 
     move-result-object v2
 
-    const v3, 0x7f140c4e
+    const v3, 0x7f140d2d
 
     invoke-virtual {v2, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -62,33 +62,33 @@
 
     const-string v3, "pref_value_list_tips_key"
 
-    invoke-virtual {p0, v0, v1, v3, v2}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Rc(Landroidx/preference/PreferenceCategory;Landroidx/preference/PreferenceScreen;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v0, v1, v3, v2}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Zc(Landroidx/preference/PreferenceCategory;Landroidx/preference/PreferenceScreen;Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v0, "pref_camera_handle_ring"
 
-    invoke-static {v0}, Lu2/g;->a(Ljava/lang/String;)Lu2/h;
+    invoke-static {v0}, Lw2/f;->a(Ljava/lang/String;)Lw2/g;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lu2/h;
+    iput-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->c0:Lw2/g;
 
     iget-object v2, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
-    iget-object v3, v0, Lu2/h;->a:Ljava/lang/String;
+    iget-object v3, v0, Lw2/g;->a:Ljava/lang/String;
 
-    iget-object v5, v0, Lu2/h;->c:[Ljava/lang/String;
+    iget-object v5, v0, Lw2/g;->c:[Ljava/lang/String;
 
-    iget-boolean v6, v0, Lu2/h;->f:Z
+    iget-boolean v6, v0, Lw2/g;->f:Z
 
-    iget-object v4, v0, Lu2/h;->b:[Ljava/lang/String;
+    iget-object v4, v0, Lw2/g;->b:[Ljava/lang/String;
 
     move-object v1, p0
 
-    invoke-virtual/range {v1 .. v6}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->oe(Landroidx/preference/PreferenceGroup;Ljava/lang/String;[Ljava/lang/CharSequence;[Ljava/lang/CharSequence;Z)Lmiuix/preference/SingleChoicePreferenceCategory;
+    invoke-virtual/range {v1 .. v6}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->se(Landroidx/preference/PreferenceGroup;Ljava/lang/String;[Ljava/lang/CharSequence;[Ljava/lang/CharSequence;Z)Lmiuix/preference/SingleChoicePreferenceCategory;
 
-    move-result-object v0
+    move-result-object p0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->e0:Lmiuix/preference/SingleChoicePreferenceCategory;
+    iput-object p0, v1, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lmiuix/preference/SingleChoicePreferenceCategory;
 
     return-void
 .end method
@@ -100,25 +100,25 @@
         .end annotation
     .end param
 
-    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lu2/h;
+    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->c0:Lw2/g;
 
-    iget-object v0, v0, Lu2/h;->a:Ljava/lang/String;
+    iget-object v0, v0, Lw2/g;->a:Ljava/lang/String;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->e0:Lmiuix/preference/SingleChoicePreferenceCategory;
+    iget-object v1, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lmiuix/preference/SingleChoicePreferenceCategory;
 
     iget-object v1, v1, Lmiuix/preference/SingleChoicePreferenceCategory;->d:Ljava/lang/String;
 
-    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->sh(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Th(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lu2/h;
+    iget-object p0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->c0:Lw2/g;
 
-    iget-object p0, p0, Lu2/h;->i:Lu2/i;
+    iget-object p0, p0, Lw2/g;->i:Lw2/h;
 
     if-eqz p0, :cond_0
 
     check-cast p1, Lmiuix/preference/SingleChoicePreferenceCategory;
 
-    invoke-interface {p0, p1}, Lu2/i;->a(Lmiuix/preference/SingleChoicePreferenceCategory;)V
+    invoke-interface {p0, p1}, Lw2/h;->a(Lmiuix/preference/SingleChoicePreferenceCategory;)V
 
     :cond_0
     const/4 p0, 0x1
@@ -131,22 +131,22 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/settings/CameraPreferenceFragment;->onResume()V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->e0:Lmiuix/preference/SingleChoicePreferenceCategory;
+    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lmiuix/preference/SingleChoicePreferenceCategory;
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lu2/h;
+    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->c0:Lw2/g;
 
     if-nez v0, :cond_0
 
     goto :goto_1
 
     :cond_0
-    iget-object v0, v0, Lu2/h;->a:Ljava/lang/String;
+    iget-object v0, v0, Lw2/g;->a:Ljava/lang/String;
 
     const-string v1, "onResume: "
 
-    invoke-static {v1, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -158,26 +158,26 @@
 
     invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lu2/h;
+    iget-object v0, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->c0:Lw2/g;
 
-    iget-object v2, v0, Lu2/h;->a:Ljava/lang/String;
+    iget-object v2, v0, Lw2/g;->a:Ljava/lang/String;
 
-    iget-object v0, v0, Lu2/h;->e:Ljava/lang/String;
+    iget-object v0, v0, Lw2/g;->e:Ljava/lang/String;
 
     invoke-static {v2, v0}, Lcom/android/camera/data/data/j;->M(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
     :goto_0
-    iget-object v2, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lu2/h;
+    iget-object v2, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->c0:Lw2/g;
 
-    iget-object v2, v2, Lu2/h;->b:[Ljava/lang/String;
+    iget-object v2, v2, Lw2/g;->b:[Ljava/lang/String;
 
     array-length v2, v2
 
     if-ge v1, v2, :cond_2
 
-    iget-object v2, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->e0:Lmiuix/preference/SingleChoicePreferenceCategory;
+    iget-object v2, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lmiuix/preference/SingleChoicePreferenceCategory;
 
     invoke-virtual {v2, v1}, Landroidx/preference/PreferenceGroup;->getPreference(I)Landroidx/preference/Preference;
 
@@ -189,9 +189,9 @@
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v4, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lu2/h;
+    iget-object v4, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->c0:Lw2/g;
 
-    iget-object v4, v4, Lu2/h;->c:[Ljava/lang/String;
+    iget-object v4, v4, Lw2/g;->c:[Ljava/lang/String;
 
     aget-object v4, v4, v1
 
@@ -203,9 +203,9 @@
 
     invoke-virtual {v2, v3}, Landroidx/preference/Preference;->setKey(Ljava/lang/String;)V
 
-    iget-object v3, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lu2/h;
+    iget-object v3, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->c0:Lw2/g;
 
-    iget-object v3, v3, Lu2/h;->c:[Ljava/lang/String;
+    iget-object v3, v3, Lw2/g;->c:[Ljava/lang/String;
 
     aget-object v3, v3, v1
 
@@ -215,9 +215,9 @@
 
     if-eqz v3, :cond_1
 
-    iget-object v3, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->e0:Lmiuix/preference/SingleChoicePreferenceCategory;
+    iget-object v3, p0, Lcom/android/camera/fragment/settings/CameraHandleRingFragment;->d0:Lmiuix/preference/SingleChoicePreferenceCategory;
 
-    invoke-virtual {v3, v2}, Lmiuix/preference/SingleChoicePreferenceCategory;->i(Landroidx/preference/Preference;)V
+    invoke-virtual {v3, v2}, Lmiuix/preference/SingleChoicePreferenceCategory;->h(Landroidx/preference/Preference;)V
 
     :cond_1
     add-int/lit8 v1, v1, 0x1
@@ -229,10 +229,10 @@
     return-void
 .end method
 
-.method public final sf()I
+.method public final uf()I
     .locals 0
 
-    const p0, 0x7f140380
+    const p0, 0x7f14038a
 
     return p0
 .end method

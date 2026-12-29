@@ -181,7 +181,7 @@
 
 
 # virtual methods
-.method public final b()J
+.method public final a()J
     .locals 4
 
     iget-wide v0, p0, Lcom/android/camera/module/loader/camera2/FocusTask;->b:J
@@ -219,16 +219,23 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public final d(Landroid/hardware/camera2/CaptureRequest;)V
+.method public final describeContents()I
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final e(Landroid/hardware/camera2/CaptureRequest;)V
     .locals 1
 
     invoke-virtual {p1}, Landroid/hardware/camera2/CaptureRequest;->hashCode()I
@@ -270,14 +277,6 @@
     invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
-.end method
-
-.method public final describeContents()I
-    .locals 0
-
-    const/4 p0, 0x0
-
-    return p0
 .end method
 
 .method public final writeToParcel(Landroid/os/Parcel;I)V

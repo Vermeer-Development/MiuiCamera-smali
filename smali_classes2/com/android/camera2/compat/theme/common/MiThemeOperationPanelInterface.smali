@@ -106,7 +106,7 @@
     return p0
 .end method
 
-.method public getFnumberSlidingAdapter(Landroid/content/Context;Ljava/lang/String;Li2/l;I)Lcom/android/camera/fragment/manually/adapter/b;
+.method public getFnumberSlidingAdapter(Landroid/content/Context;Ljava/lang/String;Lk2/p;I)Lcom/android/camera/fragment/manually/adapter/b;
     .locals 0
 
     const/4 p0, 0x0
@@ -123,7 +123,7 @@
             "(",
             "Landroid/content/Context;",
             "Ljava/util/List<",
-            "Lcom/android/camera/data/data/B;",
+            "Lcom/android/camera/data/data/A;",
             ">;II)",
             "Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;"
         }
@@ -151,12 +151,12 @@
 .method public abstract getPanelpadding(Landroid/content/Context;)I
 .end method
 
-.method public getSliderStateContainer(Landroid/content/Context;Landroid/widget/LinearLayout;I)Ld2/h;
+.method public getSliderStateContainer(Landroid/content/Context;Landroid/widget/LinearLayout;I)Lf2/g;
     .locals 0
 
-    new-instance p0, Ld2/k;
+    new-instance p0, Lf2/i;
 
-    invoke-direct {p0, p1, p2, p3}, Ld2/k;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;I)V
+    invoke-direct {p0, p1, p2, p3}, Lf2/i;-><init>(Landroid/content/Context;Landroid/widget/LinearLayout;I)V
 
     return-object p0
 .end method

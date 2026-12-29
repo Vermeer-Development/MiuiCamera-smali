@@ -29,7 +29,7 @@
 
 
 # virtual methods
-.method public final O3(Z)V
+.method public final N3(Z)V
     .locals 0
 
     if-eqz p1, :cond_0
@@ -57,10 +57,10 @@
     return-void
 .end method
 
-.method public final Q(IZ)V
+.method public final P(IZ)V
     .locals 0
 
-    invoke-static {}, Ls0/b;->V()Z
+    invoke-static {}, Lu0/b;->V()Z
 
     move-result p2
 
@@ -108,39 +108,7 @@
     return-void
 .end method
 
-.method public final U3(Z)V
-    .locals 2
-
-    const/4 v0, 0x0
-
-    const/4 v1, 0x0
-
-    if-eqz p1, :cond_0
-
-    invoke-virtual {p0, v1}, Landroid/view/View;->setAlpha(F)V
-
-    const/16 p1, 0x8
-
-    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
-
-    goto :goto_0
-
-    :cond_0
-    const/high16 p1, 0x3f800000    # 1.0f
-
-    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
-
-    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
-
-    invoke-virtual {p0, v1}, Landroid/view/View;->setTranslationY(F)V
-
-    :goto_0
-    iput-boolean v0, p0, Lcom/android/camera/ui/PopupMenuLayout;->a:Z
-
-    return-void
-.end method
-
-.method public final f0(LA/Y2;)V
+.method public final W7(LC/T0;)V
     .locals 8
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -178,7 +146,7 @@
 
     const-wide/high16 v6, 0x3ff0000000000000L    # 1.0
 
-    invoke-static {v5, v1, v6, v7}, LA/P;->h(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
+    invoke-static {v5, v1, v6, v7}, LM4/w;->j(Ljava/lang/String;Lmiuix/animation/property/ViewProperty;D)Lmiuix/animation/controller/AnimState;
 
     move-result-object v1
 
@@ -221,7 +189,39 @@
     return-void
 .end method
 
-.method public final i7(LA/d4;)V
+.method public final h4(Z)V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->setAlpha(F)V
+
+    const/16 p1, 0x8
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
+
+    goto :goto_0
+
+    :cond_0
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->setTranslationY(F)V
+
+    :goto_0
+    iput-boolean v0, p0, Lcom/android/camera/ui/PopupMenuLayout;->a:Z
+
+    return-void
+.end method
+
+.method public final k8(LC/w1;)V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -258,12 +258,11 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method

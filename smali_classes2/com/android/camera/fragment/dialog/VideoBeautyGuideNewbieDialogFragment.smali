@@ -28,7 +28,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, LA/N;->i(Ljava/lang/String;Z)V
+    invoke-static {p0, v0}, LC/G;->f(Ljava/lang/String;Z)V
 
     return-void
 .end method
@@ -104,7 +104,7 @@
 
     check-cast p0, Landroid/widget/TextView;
 
-    const p2, 0x7f1405c5
+    const p2, 0x7f140614
 
     invoke-virtual {p0, p2}, Landroid/widget/TextView;->setText(I)V
 
@@ -116,7 +116,7 @@
 
     check-cast p0, Landroid/widget/TextView;
 
-    const p2, 0x7f140ba3
+    const p2, 0x7f140c81
 
     invoke-virtual {p0, p2}, Landroid/widget/TextView;->setText(I)V
 
@@ -132,7 +132,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, LA/N;->i(Ljava/lang/String;Z)V
+    invoke-static {p0, v0}, LC/G;->f(Ljava/lang/String;Z)V
 
     return-void
 .end method

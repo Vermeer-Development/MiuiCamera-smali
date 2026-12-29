@@ -146,18 +146,15 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
+    return v2
 
     :cond_1
-    move v2, v3
-
-    :goto_0
-    return v2
+    return v3
 
     :cond_2
     const/16 v1, 0x1d
 
-    if-ne v0, v1, :cond_4
+    if-ne v0, v1, :cond_3
 
     invoke-virtual {p0}, Landroid/app/Activity;->getWindowManager()Landroid/view/WindowManager;
 
@@ -183,15 +180,9 @@
 
     if-eqz p0, :cond_3
 
-    goto :goto_1
-
-    :cond_3
-    move v2, v3
-
-    :goto_1
     return v2
 
-    :cond_4
+    :cond_3
     return v3
 .end method
 
@@ -286,7 +277,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     new-instance v0, Ljava/util/HashSet;
@@ -352,7 +343,7 @@
 
     const-string v0, " must not contain null or empty values"
 
-    invoke-static {p2, p1, v0}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, v0}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -385,12 +376,13 @@
 
     if-ne v2, v4, :cond_5
 
+    :goto_2
     return-void
 
     :cond_5
     move v2, v1
 
-    :goto_2
+    :goto_3
     array-length v4, p1
 
     if-ge v1, v4, :cond_7
@@ -416,7 +408,7 @@
     :cond_6
     add-int/lit8 v1, v1, 0x1
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_7
     instance-of v0, p0, Landroidx/core/app/ActivityCompat$RequestPermissionsRequestCodeValidator;

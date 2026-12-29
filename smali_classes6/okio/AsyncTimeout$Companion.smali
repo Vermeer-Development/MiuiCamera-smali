@@ -28,7 +28,7 @@
         "timeoutNanos",
         "",
         "hasDeadline",
-        "Lkf/A;",
+        "Lnf/x;",
         "insertIntoQueue",
         "(Lokio/AsyncTimeout;JZ)V",
         "removeFromQueue",
@@ -361,7 +361,9 @@
 
     invoke-static {}, Lokio/AsyncTimeout;->access$getHead$cp()Lokio/AsyncTimeout;
 
-    move-result-object v1
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object v1

@@ -1,103 +1,134 @@
-.class public final enum LRe/b;
-.super Ljava/lang/Enum;
+.class public final synthetic LRe/b;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Enum<",
-        "LRe/b;",
-        ">;"
-    }
-.end annotation
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final enum a:LRe/b;
+# instance fields
+.field public final synthetic a:I
 
-.field public static final enum b:LRe/b;
-
-.field public static final enum c:LRe/b;
-
-.field public static final synthetic d:[LRe/b;
+.field public final synthetic b:LRe/h;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public synthetic constructor <init>(LRe/h;I)V
+    .locals 0
 
-    new-instance v0, LRe/b;
+    iput p2, p0, LRe/b;->a:I
 
-    const-string v1, "MIRROR_TYPE_DEFAULT"
+    iput-object p1, p0, LRe/b;->b:LRe/h;
 
-    const/4 v2, 0x0
-
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v0, LRe/b;->a:LRe/b;
-
-    new-instance v1, LRe/b;
-
-    const-string v2, "MIRROR_TYPE_X"
-
-    const/4 v3, 0x1
-
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v1, LRe/b;->b:LRe/b;
-
-    new-instance v2, LRe/b;
-
-    const-string v3, "MIRROR_TYPE_Y"
-
-    const/4 v4, 0x2
-
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v2, LRe/b;->c:LRe/b;
-
-    filled-new-array {v0, v1, v2}, [LRe/b;
-
-    move-result-object v0
-
-    sput-object v0, LRe/b;->d:[LRe/b;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 0
 
-    const/4 p0, 0x0
+# virtual methods
+.method public final run()V
+    .locals 2
 
-    throw p0
-.end method
+    iget v0, p0, LRe/b;->a:I
 
-.method public static valueOf(Ljava/lang/String;)LRe/b;
-    .locals 1
+    iget-object p0, p0, LRe/b;->b:LRe/h;
 
-    const-class v0, LRe/b;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    packed-switch v0, :pswitch_data_0
 
-    move-result-object p0
+    const-string v0, "PreviewRenderEngine"
 
-    check-cast p0, LRe/b;
+    const-string v1, "resetFrameAvailableFlag() called on gl thread"
 
-    return-object p0
-.end method
+    invoke-static {v0, v1}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-.method public static values()[LRe/b;
-    .locals 1
+    iget-object p0, p0, LRe/h;->J:Ljava/util/concurrent/atomic/AtomicLong;
 
-    sget-object v0, LRe/b;->d:[LRe/b;
+    const-wide/16 v0, 0x0
 
-    invoke-virtual {v0}, [LRe/b;->clone()Ljava/lang/Object;
+    invoke-virtual {p0, v0, v1}, Ljava/util/concurrent/atomic/AtomicLong;->set(J)V
+
+    return-void
+
+    :pswitch_0
+    const-string v0, "RenderEngine::init"
+
+    invoke-static {v0}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
+    iget-object v0, p0, LRe/h;->d:LWe/j;
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v0}, LWe/j;->a()LWe/c;
 
     move-result-object v0
 
-    check-cast v0, [LRe/b;
+    iput-object v0, p0, LRe/h;->f:LWe/c;
 
-    return-object v0
+    new-instance v0, LWe/h;
+
+    invoke-direct {v0}, LWe/h;-><init>()V
+
+    iput-object v0, p0, LRe/h;->u:LWe/h;
+
+    invoke-static {}, Ljavax/microedition/khronos/egl/EGLContext;->getEGL()Ljavax/microedition/khronos/egl/EGL;
+
+    move-result-object v0
+
+    check-cast v0, Ljavax/microedition/khronos/egl/EGL10;
+
+    invoke-interface {v0}, Ljavax/microedition/khronos/egl/EGL10;->eglGetCurrentContext()Ljavax/microedition/khronos/egl/EGLContext;
+
+    move-result-object v0
+
+    iput-object v0, p0, LRe/h;->g:Ljavax/microedition/khronos/egl/EGLContext;
+
+    invoke-static {}, Landroid/opengl/EGL14;->eglGetCurrentContext()Landroid/opengl/EGLContext;
+
+    move-result-object v0
+
+    iput-object v0, p0, LRe/h;->h:Landroid/opengl/EGLContext;
+
+    new-instance v0, Lbf/a;
+
+    sget-object v1, LTe/e;->b:LTe/e;
+
+    invoke-direct {v0, v1}, Lbf/a;-><init>(LTe/e;)V
+
+    iput-object v0, p0, LRe/h;->v:Lbf/a;
+
+    new-instance v0, Lbf/a;
+
+    sget-object v1, LTe/e;->a:LTe/e;
+
+    invoke-direct {v0, v1}, Lbf/a;-><init>(LTe/e;)V
+
+    iput-object v0, p0, LRe/h;->w:Lbf/a;
+
+    invoke-static {}, Landroid/os/Process;->myTid()I
+
+    move-result v0
+
+    iget-object p0, p0, LRe/h;->R:[I
+
+    const/4 v1, 0x0
+
+    aput v0, p0, v1
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    :goto_0
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

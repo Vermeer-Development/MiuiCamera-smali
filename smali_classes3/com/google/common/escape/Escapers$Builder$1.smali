@@ -16,9 +16,6 @@
 
 # instance fields
 .field private final replacementChars:[C
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field final synthetic this$0:Lcom/google/common/escape/Escapers$Builder;
 
@@ -60,8 +57,6 @@
 # virtual methods
 .method public escapeUnsafe(C)[C
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     iget-object p0, p0, Lcom/google/common/escape/Escapers$Builder$1;->replacementChars:[C
 

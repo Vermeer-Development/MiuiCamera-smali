@@ -16,7 +16,7 @@
         "Lcom/google/firebase/sessions/TimeProvider;",
         "<init>",
         "()V",
-        "LRg/a;",
+        "LUg/a;",
         "elapsedRealtime-UwyO8pc",
         "()J",
         "elapsedRealtime",
@@ -79,15 +79,15 @@
 .method public elapsedRealtime-UwyO8pc()J
     .locals 2
 
-    sget p0, LRg/a;->d:I
+    sget p0, LUg/a;->d:I
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
     move-result-wide v0
 
-    sget-object p0, LRg/c;->c:LRg/c;
+    sget-object p0, LUg/c;->c:LUg/c;
 
-    invoke-static {v0, v1, p0}, LA/i4;->t(JLRg/c;)J
+    invoke-static {v0, v1, p0}, LR7/b;->o(JLUg/c;)J
 
     move-result-wide v0
 

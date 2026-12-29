@@ -30,7 +30,7 @@
         "Landroidx/sqlite/db/SupportSQLiteStatement;",
         "compileStatement",
         "(Ljava/lang/String;)Landroidx/sqlite/db/SupportSQLiteStatement;",
-        "Lkf/A;",
+        "Lnf/x;",
         "beginTransaction",
         "()V",
         "beginTransactionNonExclusive",
@@ -215,24 +215,24 @@
     return-object p0
 .end method
 
-.method public static synthetic b(Lzf/r;Landroid/database/sqlite/SQLiteDatabase;Landroid/database/sqlite/SQLiteCursorDriver;Ljava/lang/String;Landroid/database/sqlite/SQLiteQuery;)Landroid/database/Cursor;
+.method public static synthetic b(LCf/r;Landroid/database/sqlite/SQLiteDatabase;Landroid/database/sqlite/SQLiteCursorDriver;Ljava/lang/String;Landroid/database/sqlite/SQLiteQuery;)Landroid/database/Cursor;
     .locals 0
 
-    invoke-static {p0, p1, p2, p3, p4}, Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase;->query$lambda$0(Lzf/r;Landroid/database/sqlite/SQLiteDatabase;Landroid/database/sqlite/SQLiteCursorDriver;Ljava/lang/String;Landroid/database/sqlite/SQLiteQuery;)Landroid/database/Cursor;
+    invoke-static {p0, p1, p2, p3, p4}, Landroidx/sqlite/db/framework/FrameworkSQLiteDatabase;->query$lambda$0(LCf/r;Landroid/database/sqlite/SQLiteDatabase;Landroid/database/sqlite/SQLiteCursorDriver;Ljava/lang/String;Landroid/database/sqlite/SQLiteQuery;)Landroid/database/Cursor;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static final query$lambda$0(Lzf/r;Landroid/database/sqlite/SQLiteDatabase;Landroid/database/sqlite/SQLiteCursorDriver;Ljava/lang/String;Landroid/database/sqlite/SQLiteQuery;)Landroid/database/Cursor;
+.method private static final query$lambda$0(LCf/r;Landroid/database/sqlite/SQLiteDatabase;Landroid/database/sqlite/SQLiteCursorDriver;Ljava/lang/String;Landroid/database/sqlite/SQLiteQuery;)Landroid/database/Cursor;
     .locals 1
 
     const-string v0, "$tmp0"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0, p1, p2, p3, p4}, Lzf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2, p3, p4}, LCf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -470,7 +470,7 @@
 
     const-string p1, "execPerConnectionSQL is not supported on a SDK version lower than 30, current version is: "
 
-    invoke-static {v0, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -683,12 +683,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -761,7 +760,7 @@
     .line 5
     new-instance v1, Landroidx/sqlite/db/framework/b;
 
-    invoke-direct {v1, v0}, Landroidx/sqlite/db/framework/b;-><init>(Lzf/r;)V
+    invoke-direct {v1, v0}, Landroidx/sqlite/db/framework/b;-><init>(LCf/r;)V
 
     invoke-interface {p1}, Landroidx/sqlite/db/SupportSQLiteQuery;->getSql()Ljava/lang/String;
 

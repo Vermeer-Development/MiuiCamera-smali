@@ -34,7 +34,7 @@
 
 
 # virtual methods
-.method public addAll(JLjava/lang/String;Laa/o;Lcom/xiaomi/camera/mivi/MIVICaptureManager$FinalPictureListener;Ljava/lang/String;)V
+.method public addAll(JLjava/lang/String;Lca/n;Lcom/xiaomi/camera/mivi/MIVICaptureManager$FinalPictureListener;Ljava/lang/String;)V
     .locals 0
 
     return-void
@@ -129,7 +129,7 @@
     return p0
 .end method
 
-.method public getParallelTaskData(Ljava/lang/String;JZ)Laa/o;
+.method public getParallelTaskData(Ljava/lang/String;JZ)Lca/n;
     .locals 0
 
     const/4 p0, 0x0
@@ -194,7 +194,7 @@
     :goto_0
     const-string v1, "isSnapshotAvailable: "
 
-    invoke-static {v1, p0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v1, p0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v1
 
@@ -225,7 +225,7 @@
     return-void
 .end method
 
-.method public notifyFinish(Laa/o;Ljava/lang/String;)V
+.method public notifyFinish(Lca/n;Ljava/lang/String;)V
     .locals 0
 
     .line 2

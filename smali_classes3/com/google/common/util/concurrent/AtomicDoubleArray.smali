@@ -10,6 +10,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -178,7 +181,7 @@
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
-    :cond_0
+    :goto_0
     iget-object v0, p0, Lcom/google/common/util/concurrent/AtomicDoubleArray;->longs:Ljava/util/concurrent/atomic/AtomicLongArray;
 
     invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicLongArray;->get(I)J
@@ -201,29 +204,32 @@
 
     invoke-virtual/range {v1 .. v6}, Ljava/util/concurrent/atomic/AtomicLongArray;->compareAndSet(IJJ)Z
 
-    move-result v0
+    move-result p1
 
-    if-eqz v0, :cond_0
+    if-eqz p1, :cond_0
 
     return-wide v7
+
+    :cond_0
+    move p1, v2
+
+    goto :goto_0
 .end method
 
 .method public final compareAndSet(IDD)Z
-    .locals 6
+    .locals 0
 
-    iget-object v0, p0, Lcom/google/common/util/concurrent/AtomicDoubleArray;->longs:Ljava/util/concurrent/atomic/AtomicLongArray;
+    iget-object p0, p0, Lcom/google/common/util/concurrent/AtomicDoubleArray;->longs:Ljava/util/concurrent/atomic/AtomicLongArray;
 
     invoke-static {p2, p3}, Ljava/lang/Double;->doubleToRawLongBits(D)J
 
-    move-result-wide v2
+    move-result-wide p2
 
     invoke-static {p4, p5}, Ljava/lang/Double;->doubleToRawLongBits(D)J
 
-    move-result-wide v4
+    move-result-wide p4
 
-    move v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Ljava/util/concurrent/atomic/AtomicLongArray;->compareAndSet(IJJ)Z
+    invoke-virtual/range {p0 .. p5}, Ljava/util/concurrent/atomic/AtomicLongArray;->compareAndSet(IJJ)Z
 
     move-result p0
 
@@ -251,7 +257,7 @@
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
-    :cond_0
+    :goto_0
     iget-object v0, p0, Lcom/google/common/util/concurrent/AtomicDoubleArray;->longs:Ljava/util/concurrent/atomic/AtomicLongArray;
 
     invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicLongArray;->get(I)J
@@ -274,11 +280,16 @@
 
     invoke-virtual/range {v1 .. v6}, Ljava/util/concurrent/atomic/AtomicLongArray;->compareAndSet(IJJ)Z
 
-    move-result v0
+    move-result p1
 
-    if-eqz v0, :cond_0
+    if-eqz p1, :cond_0
 
     return-wide v7
+
+    :cond_0
+    move p1, v2
+
+    goto :goto_0
 .end method
 
 .method public final getAndSet(ID)D
@@ -407,21 +418,19 @@
 .end method
 
 .method public final weakCompareAndSet(IDD)Z
-    .locals 6
+    .locals 0
 
-    iget-object v0, p0, Lcom/google/common/util/concurrent/AtomicDoubleArray;->longs:Ljava/util/concurrent/atomic/AtomicLongArray;
+    iget-object p0, p0, Lcom/google/common/util/concurrent/AtomicDoubleArray;->longs:Ljava/util/concurrent/atomic/AtomicLongArray;
 
     invoke-static {p2, p3}, Ljava/lang/Double;->doubleToRawLongBits(D)J
 
-    move-result-wide v2
+    move-result-wide p2
 
     invoke-static {p4, p5}, Ljava/lang/Double;->doubleToRawLongBits(D)J
 
-    move-result-wide v4
+    move-result-wide p4
 
-    move v1, p1
-
-    invoke-virtual/range {v0 .. v5}, Ljava/util/concurrent/atomic/AtomicLongArray;->weakCompareAndSet(IJJ)Z
+    invoke-virtual/range {p0 .. p5}, Ljava/util/concurrent/atomic/AtomicLongArray;->weakCompareAndSet(IJJ)Z
 
     move-result p0
 

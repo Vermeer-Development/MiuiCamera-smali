@@ -29,16 +29,16 @@
         "Lkotlin/Function3;",
         "Landroidx/datastore/core/ReadScope;",
         "",
-        "Lof/e;",
+        "Lrf/e;",
         "",
         "block",
         "readScope",
-        "(Lzf/q;Lof/e;)Ljava/lang/Object;",
+        "(LCf/q;Lrf/e;)Ljava/lang/Object;",
         "Lkotlin/Function2;",
         "Landroidx/datastore/core/WriteScope;",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeScope",
-        "(Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(LCf/p;Lrf/e;)Ljava/lang/Object;",
         "Landroidx/datastore/core/InterProcessCoordinator;",
         "getCoordinator",
         "()Landroidx/datastore/core/InterProcessCoordinator;",
@@ -59,46 +59,46 @@
 .method public abstract getCoordinator()Landroidx/datastore/core/InterProcessCoordinator;
 .end method
 
-.method public abstract readScope(Lzf/q;Lof/e;)Ljava/lang/Object;
+.method public abstract readScope(LCf/q;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
             "Ljava/lang/Object;",
             ">(",
-            "Lzf/q<",
+            "LCf/q<",
             "-",
             "Landroidx/datastore/core/ReadScope<",
             "TT;>;-",
             "Ljava/lang/Boolean;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-TR;>;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TR;>;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 .end method
 
-.method public abstract writeScope(Lzf/p;Lof/e;)Ljava/lang/Object;
+.method public abstract writeScope(LCf/p;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Landroidx/datastore/core/WriteScope<",
             "TT;>;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }

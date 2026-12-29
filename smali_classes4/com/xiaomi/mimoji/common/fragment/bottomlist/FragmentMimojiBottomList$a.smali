@@ -38,11 +38,11 @@
 
     iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/bottomlist/FragmentMimojiBottomList$a;->a:Lcom/xiaomi/mimoji/common/fragment/bottomlist/FragmentMimojiBottomList;
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/bottomlist/FragmentMimojiBottomList;->o:Lgd/p;
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/fragment/bottomlist/FragmentMimojiBottomList;->o:Lid/p;
 
     const/4 p1, -0x2
 
-    invoke-virtual {p0, p1, p1}, Lgd/p;->a(II)V
+    invoke-virtual {p0, p1, p1}, Lid/p;->a(II)V
 
     return-void
 .end method

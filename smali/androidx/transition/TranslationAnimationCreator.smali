@@ -21,7 +21,7 @@
 .end method
 
 .method public static createAnimation(Landroid/view/View;Landroidx/transition/TransitionValues;IIFFFFLandroid/animation/TimeInterpolator;Landroidx/transition/Transition;)Landroid/animation/Animator;
-    .locals 11
+    .locals 7
     .param p0    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -41,124 +41,116 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    move-object v0, p0
+    const/4 v0, 0x2
 
-    move-object v1, p1
+    const/4 v1, 0x1
 
-    const/4 v2, 0x2
-
-    const/4 v3, 0x1
-
-    const/4 v4, 0x0
+    const/4 v2, 0x0
 
     invoke-virtual {p0}, Landroid/view/View;->getTranslationX()F
 
-    move-result v5
+    move-result v3
 
     invoke-virtual {p0}, Landroid/view/View;->getTranslationY()F
 
-    move-result v6
+    move-result v4
 
-    iget-object v7, v1, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
+    iget-object v5, p1, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
 
-    sget v8, Landroidx/transition/R$id;->transition_position:I
+    sget v6, Landroidx/transition/R$id;->transition_position:I
 
-    invoke-virtual {v7, v8}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+    invoke-virtual {v5, v6}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
 
-    move-result-object v7
+    move-result-object v5
 
-    check-cast v7, [I
+    check-cast v5, [I
 
-    if-eqz v7, :cond_0
+    if-eqz v5, :cond_0
 
-    aget v8, v7, v4
+    aget p4, v5, v2
 
-    sub-int/2addr v8, p2
+    sub-int/2addr p4, p2
 
-    int-to-float v8, v8
+    int-to-float p2, p4
 
-    add-float/2addr v8, v5
+    add-float p4, p2, v3
 
-    aget v7, v7, v3
+    aget p2, v5, v1
 
-    sub-int/2addr v7, p3
+    sub-int/2addr p2, p3
 
-    int-to-float v7, v7
+    int-to-float p2, p2
 
-    add-float/2addr v7, v6
+    add-float/2addr p2, v4
 
     goto :goto_0
 
     :cond_0
-    move v8, p4
-
-    move/from16 v7, p5
+    move p2, p5
 
     :goto_0
-    invoke-virtual {p0, v8}, Landroid/view/View;->setTranslationX(F)V
+    invoke-virtual {p0, p4}, Landroid/view/View;->setTranslationX(F)V
 
-    invoke-virtual {p0, v7}, Landroid/view/View;->setTranslationY(F)V
+    invoke-virtual {p0, p2}, Landroid/view/View;->setTranslationY(F)V
 
-    cmpl-float v9, v8, p6
+    cmpl-float p3, p4, p6
 
-    if-nez v9, :cond_1
+    if-nez p3, :cond_1
 
-    cmpl-float v9, v7, p7
+    cmpl-float p3, p2, p7
 
-    if-nez v9, :cond_1
+    if-nez p3, :cond_1
 
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    return-object v0
+    return-object p0
 
     :cond_1
-    sget-object v9, Landroid/view/View;->TRANSLATION_X:Landroid/util/Property;
+    sget-object p3, Landroid/view/View;->TRANSLATION_X:Landroid/util/Property;
 
-    new-array v10, v2, [F
+    new-array v5, v0, [F
 
-    aput v8, v10, v4
+    aput p4, v5, v2
 
-    aput p6, v10, v3
+    aput p6, v5, v1
 
-    invoke-static {v9, v10}, Landroid/animation/PropertyValuesHolder;->ofFloat(Landroid/util/Property;[F)Landroid/animation/PropertyValuesHolder;
+    invoke-static {p3, v5}, Landroid/animation/PropertyValuesHolder;->ofFloat(Landroid/util/Property;[F)Landroid/animation/PropertyValuesHolder;
 
-    move-result-object v8
+    move-result-object p3
 
-    sget-object v9, Landroid/view/View;->TRANSLATION_Y:Landroid/util/Property;
+    sget-object p4, Landroid/view/View;->TRANSLATION_Y:Landroid/util/Property;
 
-    new-array v2, v2, [F
+    new-array v0, v0, [F
 
-    aput v7, v2, v4
+    aput p2, v0, v2
 
-    aput p7, v2, v3
+    aput p7, v0, v1
 
-    invoke-static {v9, v2}, Landroid/animation/PropertyValuesHolder;->ofFloat(Landroid/util/Property;[F)Landroid/animation/PropertyValuesHolder;
+    invoke-static {p4, v0}, Landroid/animation/PropertyValuesHolder;->ofFloat(Landroid/util/Property;[F)Landroid/animation/PropertyValuesHolder;
 
-    move-result-object v2
+    move-result-object p2
 
-    filled-new-array {v8, v2}, [Landroid/animation/PropertyValuesHolder;
+    filled-new-array {p3, p2}, [Landroid/animation/PropertyValuesHolder;
 
-    move-result-object v2
+    move-result-object p2
 
-    invoke-static {p0, v2}, Landroid/animation/ObjectAnimator;->ofPropertyValuesHolder(Ljava/lang/Object;[Landroid/animation/PropertyValuesHolder;)Landroid/animation/ObjectAnimator;
+    invoke-static {p0, p2}, Landroid/animation/ObjectAnimator;->ofPropertyValuesHolder(Ljava/lang/Object;[Landroid/animation/PropertyValuesHolder;)Landroid/animation/ObjectAnimator;
 
-    move-result-object v2
+    move-result-object p2
 
-    new-instance v3, Landroidx/transition/TranslationAnimationCreator$TransitionPositionListener;
+    new-instance p3, Landroidx/transition/TranslationAnimationCreator$TransitionPositionListener;
 
-    iget-object v1, v1, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
+    iget-object p1, p1, Landroidx/transition/TransitionValues;->view:Landroid/view/View;
 
-    invoke-direct {v3, p0, v1, v5, v6}, Landroidx/transition/TranslationAnimationCreator$TransitionPositionListener;-><init>(Landroid/view/View;Landroid/view/View;FF)V
+    invoke-direct {p3, p0, p1, v3, v4}, Landroidx/transition/TranslationAnimationCreator$TransitionPositionListener;-><init>(Landroid/view/View;Landroid/view/View;FF)V
 
-    move-object/from16 v0, p9
+    move-object/from16 p0, p9
 
-    invoke-virtual {v0, v3}, Landroidx/transition/Transition;->addListener(Landroidx/transition/Transition$TransitionListener;)Landroidx/transition/Transition;
+    invoke-virtual {p0, p3}, Landroidx/transition/Transition;->addListener(Landroidx/transition/Transition$TransitionListener;)Landroidx/transition/Transition;
 
-    invoke-virtual {v2, v3}, Landroid/animation/ObjectAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {p2, p3}, Landroid/animation/ObjectAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    move-object/from16 v0, p8
+    invoke-virtual {p2, p8}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    invoke-virtual {v2, v0}, Landroid/animation/ObjectAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    return-object v2
+    return-object p2
 .end method

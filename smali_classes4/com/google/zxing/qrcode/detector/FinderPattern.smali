@@ -55,7 +55,7 @@
 
     const/4 v0, 0x0
 
-    if-gtz p2, :cond_1
+    if-gtz p2, :cond_2
 
     invoke-virtual {p0}, Lcom/google/zxing/ResultPoint;->getX()F
 
@@ -69,7 +69,7 @@
 
     cmpg-float p2, p2, p1
 
-    if-gtz p2, :cond_1
+    if-gtz p2, :cond_2
 
     iget p2, p0, Lcom/google/zxing/qrcode/detector/FinderPattern;->estimatedModuleSize:F
 
@@ -83,18 +83,26 @@
 
     cmpg-float p2, p1, p2
 
-    if-lez p2, :cond_0
+    if-lez p2, :cond_1
 
     iget p0, p0, Lcom/google/zxing/qrcode/detector/FinderPattern;->estimatedModuleSize:F
 
     cmpg-float p0, p1, p0
 
-    if-gtz p0, :cond_1
+    if-gtz p0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    const/4 v0, 0x1
+    return v0
 
     :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_2
     return v0
 .end method
 

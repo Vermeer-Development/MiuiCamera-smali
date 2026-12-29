@@ -4,6 +4,9 @@
 
 
 # annotations
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -23,10 +26,6 @@
 
 .method public static parkNanos(Ljava/lang/Object;J)V
     .locals 2
-    .param p0    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const-wide v0, 0x1dcd64ffffffffffL    # 3.98785104510193E-165
 

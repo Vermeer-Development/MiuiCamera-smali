@@ -89,13 +89,11 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 1
 
-    new-instance v0, LM0/a;
+    new-instance v0, Lcom/google/android/exoplayer2/trackselection/b;
 
-    const/4 v1, 0x2
-
-    invoke-direct {v0, v1}, LM0/a;-><init>(I)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     invoke-static {v0}, Lcom/google/common/collect/Ordering;->from(Ljava/util/Comparator;)Lcom/google/common/collect/Ordering;
 
@@ -103,7 +101,7 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;->FORMAT_VALUE_ORDERING:Lcom/google/common/collect/Ordering;
 
-    new-instance v0, Lcom/google/android/exoplayer2/trackselection/b;
+    new-instance v0, Lcom/google/android/exoplayer2/trackselection/c;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -814,7 +812,9 @@
 
     if-nez p0, :cond_6
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_6
     return v0
@@ -1366,34 +1366,37 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
 .method private synthetic lambda$selectAudioTrack$3(Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$Parameters;ZILcom/google/android/exoplayer2/source/TrackGroup;[I)Ljava/util/List;
-    .locals 6
+    .locals 2
 
-    new-instance v5, Lcom/google/android/exoplayer2/trackselection/d;
+    move-object v0, p0
 
-    invoke-direct {v5, p0}, Lcom/google/android/exoplayer2/trackselection/d;-><init>(Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;)V
+    move p0, p3
 
-    move v0, p3
+    move-object p3, p5
 
-    move-object v1, p4
+    new-instance p5, Lcom/google/android/exoplayer2/trackselection/e;
 
-    move-object v2, p1
+    invoke-direct {p5, v0}, Lcom/google/android/exoplayer2/trackselection/e;-><init>(Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;)V
 
-    move-object v3, p5
+    move v1, p2
 
-    move v4, p2
+    move-object p2, p1
 
-    invoke-static/range {v0 .. v5}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$AudioTrackInfo;->createForTrackGroup(ILcom/google/android/exoplayer2/source/TrackGroup;Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$Parameters;[IZLcom/google/common/base/Predicate;)Lcom/google/common/collect/ImmutableList;
+    move-object p1, p4
+
+    move p4, v1
+
+    invoke-static/range {p0 .. p5}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$AudioTrackInfo;->createForTrackGroup(ILcom/google/android/exoplayer2/source/TrackGroup;Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$Parameters;[IZLcom/google/common/base/Predicate;)Lcom/google/common/collect/ImmutableList;
 
     move-result-object p0
 
@@ -1431,30 +1434,33 @@
 
     const/4 v1, -0x1
 
-    if-ne v0, v1, :cond_0
+    if-ne v0, v1, :cond_1
 
     invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
 
     move-result p0
 
-    if-ne p0, v1, :cond_2
+    if-ne p0, v1, :cond_0
 
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
+    return v1
+
+    :cond_1
     invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
 
     move-result v0
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_2
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
-    :cond_1
+    :cond_2
     invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
 
     move-result p0
@@ -1463,11 +1469,9 @@
 
     move-result p1
 
-    sub-int v1, p0, p1
+    sub-int/2addr p0, p1
 
-    :cond_2
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method private static synthetic lambda$static$1(Ljava/lang/Integer;Ljava/lang/Integer;)I
@@ -1662,7 +1666,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     const-string/jumbo v0, "und"
 
@@ -1670,12 +1674,17 @@
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    const/4 p0, 0x0
+    return-object p0
 
     :cond_1
+    :goto_0
+    const/4 p0, 0x0
+
     return-object p0
 .end method
 
@@ -1765,7 +1774,7 @@
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-virtual/range {p2 .. p2}, Lcom/google/android/exoplayer2/trackselection/MappingTrackSelector$MappedTrackInfo;->getRendererCount()I
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/trackselection/MappingTrackSelector$MappedTrackInfo;->getRendererCount()I
 
     move-result v2
 
@@ -1848,6 +1857,7 @@
 
     move-result-object v13
 
+    :goto_3
     move/from16 v17, v2
 
     goto :goto_5
@@ -1861,20 +1871,22 @@
 
     add-int/lit8 v16, v12, 0x1
 
-    move/from16 v3, v16
+    move/from16 p0, v15
 
-    :goto_3
-    iget v15, v8, Lcom/google/android/exoplayer2/source/TrackGroup;->length:I
+    move/from16 v15, v16
 
-    if-ge v3, v15, :cond_4
+    :goto_4
+    iget v3, v8, Lcom/google/android/exoplayer2/source/TrackGroup;->length:I
 
-    invoke-interface {v9, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    if-ge v15, v3, :cond_4
 
-    move-result-object v15
+    invoke-interface {v9, v15}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    check-cast v15, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$TrackInfo;
+    move-result-object v3
 
-    invoke-virtual {v15}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$TrackInfo;->getSelectionEligibility()I
+    check-cast v3, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$TrackInfo;
+
+    invoke-virtual {v3}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$TrackInfo;->getSelectionEligibility()I
 
     move-result v0
 
@@ -1884,36 +1896,29 @@
 
     if-ne v0, v2, :cond_3
 
-    invoke-virtual {v13, v15}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$TrackInfo;->isCompatibleForAdaptationWith(Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$TrackInfo;)Z
+    invoke-virtual {v13, v3}, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$TrackInfo;->isCompatibleForAdaptationWith(Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$TrackInfo;)Z
 
     move-result v0
 
     if-eqz v0, :cond_3
 
-    invoke-virtual {v14, v15}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v14, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    const/4 v0, 0x1
-
-    aput-boolean v0, v11, v3
-
-    goto :goto_4
+    aput-boolean p0, v11, v15
 
     :cond_3
-    const/4 v0, 0x1
-
-    :goto_4
-    add-int/lit8 v3, v3, 0x1
+    add-int/lit8 v15, v15, 0x1
 
     move-object/from16 v0, p2
 
     move/from16 v2, v17
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_4
-    move/from16 v17, v2
-
     move-object v13, v14
+
+    goto :goto_3
 
     :goto_5
     invoke-virtual {v1, v13}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
@@ -2399,11 +2404,11 @@
 
     :cond_1
     :goto_1
-    new-instance v4, Lcom/google/android/exoplayer2/trackselection/e;
+    new-instance v4, Lcom/google/android/exoplayer2/trackselection/f;
 
-    invoke-direct {v4, p0, p4, p3}, Lcom/google/android/exoplayer2/trackselection/e;-><init>(Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$Parameters;Z)V
+    invoke-direct {v4, p0, p4, p3}, Lcom/google/android/exoplayer2/trackselection/f;-><init>(Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector;Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$Parameters;Z)V
 
-    new-instance v5, Lcom/google/android/exoplayer2/trackselection/f;
+    new-instance v5, Lcom/google/android/exoplayer2/trackselection/g;
 
     invoke-direct {v5}, Ljava/lang/Object;-><init>()V
 
@@ -2511,7 +2516,7 @@
     :cond_3
     if-nez v1, :cond_4
 
-    goto :goto_2
+    return-object p0
 
     :cond_4
     new-instance p0, Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection$Definition;
@@ -2522,7 +2527,6 @@
 
     invoke-direct {p0, v1, p1}, Lcom/google/android/exoplayer2/trackselection/ExoTrackSelection$Definition;-><init>(Lcom/google/android/exoplayer2/source/TrackGroup;[I)V
 
-    :goto_2
     return-object p0
 .end method
 
@@ -2556,11 +2560,11 @@
         }
     .end annotation
 
-    new-instance v4, Lcom/google/android/exoplayer2/analytics/q;
+    new-instance v4, LAc/H;
 
-    invoke-direct {v4, p3, p4}, Lcom/google/android/exoplayer2/analytics/q;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v4, p3, p4}, LAc/H;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
-    new-instance v5, Lcom/google/android/exoplayer2/trackselection/g;
+    new-instance v5, Lcom/google/android/exoplayer2/trackselection/h;
 
     invoke-direct {v5}, Ljava/lang/Object;-><init>()V
 
@@ -2818,13 +2822,13 @@
         }
     .end annotation
 
-    new-instance v4, Lcom/android/camera2/compat/theme/custom/mm/filter/b;
+    new-instance v4, Lcom/google/android/exoplayer2/analytics/f;
 
-    const/4 v0, 0x3
+    const/4 v0, 0x2
 
-    invoke-direct {v4, v0, p4, p3}, Lcom/android/camera2/compat/theme/custom/mm/filter/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v4, v0, p4, p3}, Lcom/google/android/exoplayer2/analytics/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    new-instance v5, Lcom/google/android/exoplayer2/trackselection/c;
+    new-instance v5, Lcom/google/android/exoplayer2/trackselection/d;
 
     invoke-direct {v5}, Ljava/lang/Object;-><init>()V
 

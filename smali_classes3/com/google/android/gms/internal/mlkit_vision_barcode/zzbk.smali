@@ -8,9 +8,6 @@
 
 # instance fields
 .field zza:Ljava/util/Map$Entry;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field final synthetic zzb:Ljava/util/Iterator;
 

@@ -33,7 +33,7 @@
         "type",
         "setDefaultRenderType",
         "(Lcom/faceunity/core/renderer/impl/FUCustomRenderer$RendererTypeEnum;)Lcom/faceunity/core/renderer/impl/FUCustomRenderer;",
-        "Lkf/A;",
+        "Lnf/x;",
         "switchRendererType",
         "(Lcom/faceunity/core/renderer/impl/FUCustomRenderer$RendererTypeEnum;)V",
         "pauseRender",
@@ -81,7 +81,7 @@
         "mFUCameraPrepare",
         "Z",
         "mFUCameraInputData$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMFUCameraInputData",
         "mFUCameraInputData",
         "Landroid/hardware/SensorManager;",
@@ -121,13 +121,13 @@
 
 .field private mDeviceOrientation:I
 
-.field private final mEmptyTextureInputData$delegate:Lkf/f;
+.field private final mEmptyTextureInputData$delegate:Lnf/e;
 
 .field private mFUCamera:Lcom/faceunity/core/camera/FUCamera;
 
 .field private mFUCameraConfig:Lcom/faceunity/core/camera/entity/FUCameraConfig;
 
-.field private final mFUCameraInputData$delegate:Lkf/f;
+.field private final mFUCameraInputData$delegate:Lnf/e;
 
 .field private volatile mFUCameraPrepare:Z
 
@@ -139,11 +139,11 @@
 
 .field private volatile mRendererProcessType:Lcom/faceunity/core/renderer/impl/FUCustomRenderer$RendererTypeEnum;
 
-.field private final mSensor$delegate:Lkf/f;
+.field private final mSensor$delegate:Lnf/e;
 
 .field private final mSensorEventListener:Lcom/faceunity/core/renderer/impl/FUCustomRenderer$mSensorEventListener$1;
 
-.field private final mSensorManager$delegate:Lkf/f;
+.field private final mSensorManager$delegate:Lnf/e;
 
 
 # direct methods
@@ -170,37 +170,37 @@
 
     invoke-direct {v0, p0}, Lcom/faceunity/core/renderer/impl/FUCustomRenderer$mFUCameraInputData$2;-><init>(Lcom/faceunity/core/renderer/impl/FUCustomRenderer;)V
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mFUCameraInputData$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mFUCameraInputData$delegate:Lnf/e;
 
     sget-object v0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer$mSensorManager$2;->INSTANCE:Lcom/faceunity/core/renderer/impl/FUCustomRenderer$mSensorManager$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mSensorManager$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mSensorManager$delegate:Lnf/e;
 
     new-instance v0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer$mSensor$2;
 
     invoke-direct {v0, p0}, Lcom/faceunity/core/renderer/impl/FUCustomRenderer$mSensor$2;-><init>(Lcom/faceunity/core/renderer/impl/FUCustomRenderer;)V
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mSensor$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mSensor$delegate:Lnf/e;
 
     sget-object v0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer$mEmptyTextureInputData$2;->INSTANCE:Lcom/faceunity/core/renderer/impl/FUCustomRenderer$mEmptyTextureInputData$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mEmptyTextureInputData$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mEmptyTextureInputData$delegate:Lnf/e;
 
     new-instance v0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer$mOnFUCameraListener$1;
 
@@ -342,9 +342,9 @@
 .method private final getMEmptyTextureInputData()Lcom/faceunity/core/entity/FURenderInputData;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mEmptyTextureInputData$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mEmptyTextureInputData$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -356,9 +356,9 @@
 .method private final getMFUCameraInputData()Lcom/faceunity/core/entity/FURenderInputData;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mFUCameraInputData$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mFUCameraInputData$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -370,9 +370,9 @@
 .method private final getMSensor()Landroid/hardware/Sensor;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mSensor$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mSensor$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -384,9 +384,9 @@
 .method private final getMSensorManager()Landroid/hardware/SensorManager;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mSensorManager$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mSensorManager$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -629,7 +629,7 @@
 
     invoke-virtual {v2, v1, p0, v0}, Lcom/faceunity/toolbox/program/FUProgramTexture2d;->drawFrame(I[F[F)V
 
-    goto :goto_2
+    return-void
 
     :cond_2
     if-eqz v2, :cond_4
@@ -691,7 +691,6 @@
     invoke-virtual {v2, p0, v1, v0}, Lcom/faceunity/toolbox/program/FUProgramTextureOES;->drawFrame(I[F[F)V
 
     :cond_4
-    :goto_2
     return-void
 .end method
 
@@ -856,7 +855,7 @@
 
     invoke-direct {p0}, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->openCamera()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/faceunity/core/renderer/base/FUAbstractRenderer;->getMGLTextureView()Lcom/faceunity/core/weight/GLTextureView;
@@ -868,7 +867,6 @@
     invoke-virtual {p0}, Lcom/faceunity/core/weight/GLTextureView;->requestRender()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1049,14 +1047,14 @@
 
     if-ne v0, p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iput-object p1, p0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->mRendererProcessType:Lcom/faceunity/core/renderer/impl/FUCustomRenderer$RendererTypeEnum;
 
     sget-object v0, Lcom/faceunity/core/renderer/impl/FUCustomRenderer$RendererTypeEnum;->EMPTY_TEXTURE:Lcom/faceunity/core/renderer/impl/FUCustomRenderer$RendererTypeEnum;
 
-    if-ne p1, v0, :cond_1
+    if-ne p1, v0, :cond_2
 
     invoke-direct {p0}, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->closeCamera()V
 
@@ -1064,16 +1062,16 @@
 
     move-result-object p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
 
     invoke-virtual {p0}, Lcom/faceunity/core/weight/GLTextureView;->requestRender()V
 
-    goto :goto_0
-
     :cond_1
-    invoke-direct {p0}, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->openCamera()V
+    :goto_0
+    return-void
 
     :cond_2
-    :goto_0
+    invoke-direct {p0}, Lcom/faceunity/core/renderer/impl/FUCustomRenderer;->openCamera()V
+
     return-void
 .end method

@@ -1,14 +1,14 @@
 .class final Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/datastore/core/DataStoreImpl;->readDataOrHandleCorruption(ZLof/e;)Ljava/lang/Object;
+    value = Landroidx/datastore/core/DataStoreImpl;->readDataOrHandleCorruption(ZLrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,11 +18,11 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/l<",
-        "Lof/e<",
+        "Ltf/i;",
+        "LCf/l<",
+        "Lrf/e<",
         "-",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;",
         "Ljava/lang/Object;",
         ">;"
@@ -35,7 +35,7 @@
     }
     d2 = {
         "T",
-        "Lkf/A;",
+        "Lnf/x;",
         "<anonymous>",
         "()V"
     }
@@ -47,7 +47,7 @@
     }
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.datastore.core.DataStoreImpl$readDataOrHandleCorruption$3"
     f = "DataStoreImpl.kt"
     l = {
@@ -86,7 +86,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lkotlin/jvm/internal/C;Landroidx/datastore/core/DataStoreImpl;Lkotlin/jvm/internal/A;Lof/e;)V
+.method public constructor <init>(Lkotlin/jvm/internal/C;Landroidx/datastore/core/DataStoreImpl;Lkotlin/jvm/internal/A;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -96,7 +96,7 @@
             "Landroidx/datastore/core/DataStoreImpl<",
             "TT;>;",
             "Lkotlin/jvm/internal/A;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;",
             ">;)V"
@@ -111,22 +111,22 @@
 
     const/4 p1, 0x1
 
-    invoke-direct {p0, p1, p4}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, p1, p4}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Lof/e;)Lof/e;
+.method public final create(Lrf/e;)Lrf/e;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "*>;)",
-            "Lof/e<",
-            "Lkf/A;",
+            "Lrf/e<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -139,7 +139,7 @@
 
     iget-object p0, p0, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;->$version:Lkotlin/jvm/internal/A;
 
-    invoke-direct {v0, v1, v2, p0, p1}, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;-><init>(Lkotlin/jvm/internal/C;Landroidx/datastore/core/DataStoreImpl;Lkotlin/jvm/internal/A;Lof/e;)V
+    invoke-direct {v0, v1, v2, p0, p1}, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;-><init>(Lkotlin/jvm/internal/C;Landroidx/datastore/core/DataStoreImpl;Lkotlin/jvm/internal/A;Lrf/e;)V
 
     return-object v0
 .end method
@@ -148,36 +148,36 @@
     .locals 0
 
     .line 1
-    check-cast p1, Lof/e;
+    check-cast p1, Lrf/e;
 
-    invoke-virtual {p0, p1}, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;->invoke(Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;->invoke(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final invoke(Lof/e;)Ljava/lang/Object;
+.method public final invoke(Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 2
-    invoke-virtual {p0, p1}, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;->create(Lof/e;)Lof/e;
+    invoke-virtual {p0, p1}, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;->create(Lrf/e;)Lrf/e;
 
     move-result-object p0
 
     check-cast p0, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -189,7 +189,7 @@
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 6
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v1, p0, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;->label:I
 
@@ -211,9 +211,9 @@
 
     check-cast p0, Lkotlin/jvm/internal/A;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -230,7 +230,7 @@
     check-cast v1, Lkotlin/jvm/internal/A;
 
     :try_start_0
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catch Landroidx/datastore/core/CorruptionException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -242,14 +242,14 @@
     check-cast v1, Lkotlin/jvm/internal/C;
 
     :try_start_1
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_1
     .catch Landroidx/datastore/core/CorruptionException; {:try_start_1 .. :try_end_1} :catch_0
 
     goto :goto_0
 
     :cond_3
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     :try_start_2
     iget-object v1, p0, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;->$newData:Lkotlin/jvm/internal/C;
@@ -260,13 +260,13 @@
 
     iput v4, p0, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;->label:I
 
-    invoke-static {p1, p0}, Landroidx/datastore/core/DataStoreImpl;->access$readDataFromFileOrDefault(Landroidx/datastore/core/DataStoreImpl;Lof/e;)Ljava/lang/Object;
+    invoke-static {p1, p0}, Landroidx/datastore/core/DataStoreImpl;->access$readDataFromFileOrDefault(Landroidx/datastore/core/DataStoreImpl;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p1
 
     if-ne p1, v0, :cond_4
 
-    return-object v0
+    goto :goto_2
 
     :cond_4
     :goto_0
@@ -284,13 +284,13 @@
 
     iput v3, p0, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;->label:I
 
-    invoke-interface {p1, p0}, Landroidx/datastore/core/InterProcessCoordinator;->getVersion(Lof/e;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, Landroidx/datastore/core/InterProcessCoordinator;->getVersion(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p1
 
     if-ne p1, v0, :cond_5
 
-    return-object v0
+    goto :goto_2
 
     :cond_5
     :goto_1
@@ -304,7 +304,7 @@
     :try_end_2
     .catch Landroidx/datastore/core/CorruptionException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_3
+    goto :goto_4
 
     :catch_0
     iget-object p1, p0, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;->$version:Lkotlin/jvm/internal/A;
@@ -319,12 +319,13 @@
 
     iput v2, p0, Landroidx/datastore/core/DataStoreImpl$readDataOrHandleCorruption$3;->label:I
 
-    invoke-virtual {v1, v3, v4, p0}, Landroidx/datastore/core/DataStoreImpl;->writeData$datastore_core_release(Ljava/lang/Object;ZLof/e;)Ljava/lang/Object;
+    invoke-virtual {v1, v3, v4, p0}, Landroidx/datastore/core/DataStoreImpl;->writeData$datastore_core_release(Ljava/lang/Object;ZLrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     if-ne p0, v0, :cond_6
 
+    :goto_2
     return-object v0
 
     :cond_6
@@ -334,7 +335,7 @@
 
     move-object p0, v5
 
-    :goto_2
+    :goto_3
     check-cast p1, Ljava/lang/Number;
 
     invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
@@ -343,8 +344,8 @@
 
     iput p1, p0, Lkotlin/jvm/internal/A;->a:I
 
-    :goto_3
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    :goto_4
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

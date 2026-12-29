@@ -34,7 +34,7 @@
 .method public final onScroll(Landroid/view/MotionEvent;Landroid/view/MotionEvent;FF)Z
     .locals 1
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result p3
 
@@ -42,12 +42,12 @@
 
     if-eqz p3, :cond_0
 
-    return v0
+    goto :goto_0
 
     :cond_0
     const p3, 0x4191745d
 
-    invoke-static {p3}, Ls0/e;->b(F)I
+    invoke-static {p3}, Lu0/d;->b(F)I
 
     move-result p3
 
@@ -118,7 +118,7 @@
         .end annotation
     .end param
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 

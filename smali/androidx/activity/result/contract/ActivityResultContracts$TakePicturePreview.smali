@@ -159,9 +159,9 @@
 
     move-result-object p0
 
-    move-object v0, p0
+    check-cast p0, Landroid/graphics/Bitmap;
 
-    check-cast v0, Landroid/graphics/Bitmap;
+    return-object p0
 
     :cond_1
     return-object v0

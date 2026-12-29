@@ -23,7 +23,7 @@
 
 # virtual methods
 .method public final a(I)V
-    .locals 2
+    .locals 1
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
         key = "isSupportVideoTag"
@@ -37,15 +37,13 @@
     return-void
 
     :cond_0
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, LC3/r;
+    new-instance v0, Lcom/android/camera/module/video/x;
 
-    const/4 v1, 0x2
-
-    invoke-direct {v0, p1, v1}, LC3/r;-><init>(II)V
+    invoke-direct {v0, p1}, Lcom/android/camera/module/video/x;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

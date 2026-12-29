@@ -81,16 +81,15 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "RESULT_CANCELED"
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const-string p0, "RESULT_OK"
 
-    :goto_0
     return-object p0
 .end method

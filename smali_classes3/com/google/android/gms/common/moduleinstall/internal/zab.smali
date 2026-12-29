@@ -68,7 +68,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p1}, Lcom/google/android/gms/common/Feature;->getVersion()J
@@ -81,6 +81,5 @@
 
     cmp-long p0, p0, v0
 
-    :goto_0
     return p0
 .end method

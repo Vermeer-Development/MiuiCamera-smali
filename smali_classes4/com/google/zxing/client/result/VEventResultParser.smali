@@ -40,13 +40,12 @@
 
     check-cast p0, Ljava/lang/String;
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x0
 
-    :goto_1
     return-object p0
 .end method
 
@@ -316,15 +315,13 @@
     .line 18
     :goto_1
     :try_start_1
-    new-instance p0, Lcom/google/zxing/client/result/CalendarParsedResult;
-
-    move-object v1, p0
+    new-instance v1, Lcom/google/zxing/client/result/CalendarParsedResult;
 
     invoke-direct/range {v1 .. v13}, Lcom/google/zxing/client/result/CalendarParsedResult;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;DD)V
     :try_end_1
     .catch Ljava/lang/IllegalArgumentException; {:try_start_1 .. :try_end_1} :catch_0
 
-    return-object p0
+    return-object v1
 
     :catch_0
     return-object v0

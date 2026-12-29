@@ -287,13 +287,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public isScrolledUp()Z
@@ -307,12 +306,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -439,7 +437,7 @@
 
     invoke-virtual {p0, p2}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->slideDown(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-gez p5, :cond_1
@@ -447,7 +445,6 @@
     invoke-virtual {p0, p2}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->slideUp(Landroid/view/View;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -486,12 +483,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -626,15 +622,16 @@
 
     invoke-direct/range {v2 .. v7}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->animateChildTo(Landroid/view/View;IJLandroid/animation/TimeInterpolator;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
+    move-object v3, p1
+
     int-to-float p0, v4
 
     .line 9
-    invoke-virtual {p1, p0}, Landroid/view/View;->setTranslationY(F)V
+    invoke-virtual {v3, p0}, Landroid/view/View;->setTranslationY(F)V
 
-    :goto_0
     return-void
 .end method
 
@@ -714,14 +711,15 @@
 
     invoke-direct/range {v1 .. v6}, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->animateChildTo(Landroid/view/View;IJLandroid/animation/TimeInterpolator;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
+    move-object v2, p1
+
     int-to-float p0, v3
 
     .line 8
-    invoke-virtual {p1, p0}, Landroid/view/View;->setTranslationY(F)V
+    invoke-virtual {v2, p0}, Landroid/view/View;->setTranslationY(F)V
 
-    :goto_0
     return-void
 .end method

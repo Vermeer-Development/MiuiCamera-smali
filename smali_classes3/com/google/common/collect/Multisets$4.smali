@@ -56,10 +56,6 @@
 
 .method public count(Ljava/lang/Object;)I
     .locals 2
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object v0, p0, Lcom/google/common/collect/Multisets$4;->val$multiset1:Lcom/google/common/collect/Multiset;
 
@@ -71,7 +67,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     iget-object p0, p0, Lcom/google/common/collect/Multisets$4;->val$multiset2:Lcom/google/common/collect/Multiset;
@@ -84,10 +80,9 @@
 
     invoke-static {v1, v0}, Ljava/lang/Math;->max(II)I
 
-    move-result v1
+    move-result p0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method public distinctElements()I

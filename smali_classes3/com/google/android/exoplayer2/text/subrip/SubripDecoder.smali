@@ -126,7 +126,7 @@
     return-object v0
 
     :cond_0
-    invoke-virtual/range {p2 .. p2}, Ljava/lang/String;->hashCode()I
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
     move-result v2
 
@@ -293,7 +293,7 @@
     invoke-virtual {v1, v2}, Lcom/google/android/exoplayer2/text/Cue$Builder;->setPositionAnchor(I)Lcom/google/android/exoplayer2/text/Cue$Builder;
 
     :goto_2
-    invoke-virtual/range {p2 .. p2}, Ljava/lang/String;->hashCode()I
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
     move-result v2
 
@@ -417,18 +417,18 @@
 
     if-eq v0, v2, :cond_5
 
-    const/4 v2, 0x5
+    const/4 v8, 0x5
 
-    if-eq v0, v2, :cond_5
+    if-eq v0, v8, :cond_5
 
     invoke-virtual {v1, v15}, Lcom/google/android/exoplayer2/text/Cue$Builder;->setLineAnchor(I)Lcom/google/android/exoplayer2/text/Cue$Builder;
 
     goto :goto_5
 
     :cond_5
-    const/4 v0, 0x0
+    const/4 v2, 0x0
 
-    invoke-virtual {v1, v0}, Lcom/google/android/exoplayer2/text/Cue$Builder;->setLineAnchor(I)Lcom/google/android/exoplayer2/text/Cue$Builder;
+    invoke-virtual {v1, v2}, Lcom/google/android/exoplayer2/text/Cue$Builder;->setLineAnchor(I)Lcom/google/android/exoplayer2/text/Cue$Builder;
 
     goto :goto_5
 

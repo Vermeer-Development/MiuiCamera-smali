@@ -4,7 +4,7 @@
 
 
 # annotations
-.annotation runtime LZ8/m;
+.annotation runtime Lb9/m;
     generateAdapter = true
 .end annotation
 
@@ -49,17 +49,17 @@
 .method public constructor <init>(ILcom/miui/camerainfra/cloudconfig/data/http/bean/Data;Ljava/lang/String;)V
     .locals 1
     .param p1    # I
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "code"
         .end annotation
     .end param
     .param p2    # Lcom/miui/camerainfra/cloudconfig/data/http/bean/Data;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "data"
         .end annotation
     .end param
     .param p3    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "msg"
         .end annotation
     .end param
@@ -84,17 +84,17 @@
 .method public final copy(ILcom/miui/camerainfra/cloudconfig/data/http/bean/Data;Ljava/lang/String;)Lcom/miui/camerainfra/cloudconfig/data/http/bean/CloudConfigBean;
     .locals 0
     .param p1    # I
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "code"
         .end annotation
     .end param
     .param p2    # Lcom/miui/camerainfra/cloudconfig/data/http/bean/Data;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "data"
         .end annotation
     .end param
     .param p3    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "msg"
         .end annotation
     .end param
@@ -238,7 +238,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, LE5/a;->i(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {v1, p0, v0}, LAc/N;->c(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

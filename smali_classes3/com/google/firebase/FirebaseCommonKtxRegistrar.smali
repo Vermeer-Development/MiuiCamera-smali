@@ -58,7 +58,7 @@
 
     const-class p0, Lcom/google/firebase/annotations/concurrent/Background;
 
-    const-class v0, LSg/B;
+    const-class v0, LVg/B;
 
     invoke-static {p0, v0}, Lcom/google/firebase/components/Qualified;->qualified(Ljava/lang/Class;Ljava/lang/Class;)Lcom/google/firebase/components/Qualified;
 
@@ -202,7 +202,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Llf/n;->v([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p0}, Lof/o;->x([Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p0
 

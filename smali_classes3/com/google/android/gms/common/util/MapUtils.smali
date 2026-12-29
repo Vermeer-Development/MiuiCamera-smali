@@ -85,7 +85,7 @@
 
     const-string v4, "\":"
 
-    invoke-static {p0, v3, v2, v4}, LA3/E2;->i(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v3, v2, v4}, LC/G;->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     const/4 v2, 0x0
 
@@ -101,7 +101,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {p0, v3, v1, v3}, LA3/E2;->i(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, v3, v1, v3}, LC/G;->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_1
 

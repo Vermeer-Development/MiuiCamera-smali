@@ -3,77 +3,162 @@
 .source "SourceFile"
 
 
-# static fields
-.field public static final alphabet_table:I = 0x7f030005
+# direct methods
+.method public constructor <init>()V
+    .locals 0
 
-.field public static final alphabet_table_with_starred:I = 0x7f030006
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.field public static final am_pms:I = 0x7f030007
+    return-void
+.end method
 
-.field public static final chinese_days:I = 0x7f03000b
+.method public static a()Ljava/util/Map;
+    .locals 6
 
-.field public static final chinese_digits:I = 0x7f03000c
+    sget-object v0, LL9/c;->a:LL9/c;
 
-.field public static final chinese_leap_months:I = 0x7f03000d
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-.field public static final chinese_months:I = 0x7f03000e
+    sget-object v0, LL9/c;->e:Lnf/l;
 
-.field public static final chinese_symbol_animals:I = 0x7f03000f
+    invoke-virtual {v0}, Lnf/l;->getValue()Ljava/lang/Object;
 
-.field public static final cloud_watermark_download_dialog:I = 0x7f030010
+    move-result-object v0
 
-.field public static final detailed_am_pms:I = 0x7f030017
+    check-cast v0, Ljava/lang/Boolean;
 
-.field public static final earthly_branches:I = 0x7f030018
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
 
-.field public static final eras:I = 0x7f030019
+    move-result v0
 
-.field public static final heavenly_stems:I = 0x7f03001b
+    const/4 v1, 0x0
 
-.field public static final magic_assets_white_list:I = 0x7f03001f
+    if-nez v0, :cond_0
 
-.field public static final magic_resource_white_list:I = 0x7f030020
+    return-object v1
 
-.field public static final magic_string_white_list:I = 0x7f030021
+    :cond_0
+    :try_start_0
+    new-instance v0, Ljava/util/LinkedHashMap;
 
-.field public static final manual_picture_style_desc_custom_official_d0_parameters:I = 0x7f030022
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-.field public static final manual_picture_style_desc_custom_official_d1_parameters:I = 0x7f030023
+    const-string v2, "miviAppWhiteList"
 
-.field public static final manual_picture_style_desc_custom_official_d2_parameters:I = 0x7f030024
+    invoke-static {v0, v2}, LU9/b;->b(Ljava/util/LinkedHashMap;Ljava/lang/String;)V
 
-.field public static final manual_picture_style_desc_custom_official_d3_parameters:I = 0x7f030025
+    const-string v2, "miviPlatformInfo"
 
-.field public static final months:I = 0x7f030026
+    invoke-static {v0, v2}, LU9/b;->b(Ljava/util/LinkedHashMap;Ljava/lang/String;)V
 
-.field public static final months_short:I = 0x7f030027
+    const-string v2, "cameraControllerInfo"
 
-.field public static final months_shortest:I = 0x7f030028
+    invoke-static {v0, v2}, LU9/b;->b(Ljava/util/LinkedHashMap;Ljava/lang/String;)V
 
-.field public static final multi_floating_package_allow_list:I = 0x7f030029
+    const-string v2, "miviInfoHal"
 
-.field public static final pref_camera_contrast_entryvalues:I = 0x7f03002e
+    invoke-static {v0, v2}, LU9/b;->b(Ljava/util/LinkedHashMap;Ljava/lang/String;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-.field public static final pref_camera_handle_function_customize_button_entryvalues:I = 0x7f030032
+    goto :goto_0
 
-.field public static final pref_camera_handle_function_customize_snap_entryvalues:I = 0x7f030036
+    :catchall_0
+    move-exception v0
 
-.field public static final pref_camera_handle_function_customize_wheel_entryvalues:I = 0x7f03003a
+    invoke-static {v0}, Lnf/j;->a(Ljava/lang/Throwable;)Lnf/i$a;
 
-.field public static final pref_camera_handle_function_customize_zoom_entryvalues:I = 0x7f03003e
+    move-result-object v0
 
-.field public static final pref_camera_iso_entryvalues:I = 0x7f030041
+    :goto_0
+    invoke-static {v0}, Lnf/i;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
 
-.field public static final pref_camera_iso_entryvalues_new:I = 0x7f030042
+    move-result-object v2
 
-.field public static final pref_camera_metering_weight_entry_values:I = 0x7f030047
+    const-string v3, "CloudMivi4InfoDataSource"
 
-.field public static final pref_camera_sharpness_entryvalues:I = 0x7f030048
+    if-eqz v2, :cond_2
 
-.field public static final solar_terms:I = 0x7f030062
+    sget-object v4, LL9/c;->a:LL9/c;
 
-.field public static final week_days:I = 0x7f030065
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-.field public static final week_days_short:I = 0x7f030066
+    invoke-static {}, LL9/c;->b()Z
 
-.field public static final week_days_shortest:I = 0x7f030067
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    move-object v2, v1
+
+    :goto_1
+    const-string v4, "request cloud mivi info failed\n"
+
+    invoke-static {v3, v4, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :cond_2
+    instance-of v2, v0, Lnf/i$a;
+
+    if-nez v2, :cond_3
+
+    move-object v4, v0
+
+    check-cast v4, Ljava/util/Map;
+
+    const/4 v4, 0x0
+
+    new-array v4, v4, [Ljava/lang/Object;
+
+    const-string v5, "request cloud mivi info success"
+
+    invoke-static {v3, v5, v4}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    :cond_3
+    if-eqz v2, :cond_4
+
+    goto :goto_2
+
+    :cond_4
+    move-object v1, v0
+
+    :goto_2
+    check-cast v1, Ljava/util/Map;
+
+    return-object v1
+.end method
+
+.method public static b(Ljava/util/LinkedHashMap;Ljava/lang/String;)V
+    .locals 2
+
+    const-string v0, "camera_app_mivi_v4_0"
+
+    const/4 v1, 0x0
+
+    invoke-static {v0, p1, v1}, LP7/b;->d(Ljava/lang/String;Ljava/lang/String;Z)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/String;
+
+    if-eqz p1, :cond_0
+
+    invoke-static {}, LR9/a;->a()LS9/b;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, Lb9/l;->fromJson(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/util/Map;
+
+    if-eqz p1, :cond_0
+
+    invoke-interface {p0, p1}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
+
+    :cond_0
+    return-void
+.end method

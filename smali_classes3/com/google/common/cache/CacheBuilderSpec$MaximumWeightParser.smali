@@ -44,7 +44,7 @@
     move v2, v0
 
     :goto_0
-    const-string v3, "maximum weight was already set to "
+    const-string v3, "maximum weight was already set to %s"
 
     invoke-static {v2, v3, p0}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;Ljava/lang/Object;)V
 
@@ -55,7 +55,7 @@
     move v0, v1
 
     :cond_1
-    const-string v1, "maximum size was already set to "
+    const-string v1, "maximum size was already set to %s"
 
     invoke-static {v0, v1, p0}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;Ljava/lang/Object;)V
 

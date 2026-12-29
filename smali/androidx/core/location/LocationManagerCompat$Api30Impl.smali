@@ -83,11 +83,11 @@
 
     invoke-static {p4}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v0, LA3/d1;
+    new-instance v0, LE3/D;
 
     const/4 v1, 0x6
 
-    invoke-direct {v0, p4, v1}, LA3/d1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p4, v1}, LE3/D;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, p1, p2, p3, v0}, Landroid/location/LocationManager;->getCurrentLocation(Ljava/lang/String;Landroid/os/CancellationSignal;Ljava/util/concurrent/Executor;Ljava/util/function/Consumer;)V
 
@@ -140,16 +140,16 @@
 
     invoke-virtual {p1, p3, v0}, Landroidx/collection/SimpleArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    monitor-exit p1
-
     const/4 p0, 0x1
+
+    monitor-exit p1
 
     return p0
 
     :cond_1
-    monitor-exit p1
-
     const/4 p0, 0x0
+
+    monitor-exit p1
 
     return p0
 

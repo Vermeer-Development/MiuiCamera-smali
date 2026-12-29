@@ -3,51 +3,34 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/content/DialogInterface$OnDismissListener;
 
 
 # instance fields
-.field public final synthetic a:Lcom/xiaomi/microfilm/vlog/vv/VVItem;
-
-.field public final synthetic b:Lcom/xiaomi/microfilm/vlog/vv/VVGalleryAdapter;
+.field public final synthetic a:Lcom/xiaomi/microfilm/vlog/vv/VVWorkspaceActivity;
 
 
 # direct methods
-.method public constructor <init>(Lcom/xiaomi/microfilm/vlog/vv/VVGalleryAdapter;Lcom/xiaomi/microfilm/vlog/vv/VVItem;)V
+.method public constructor <init>(Lcom/xiaomi/microfilm/vlog/vv/VVWorkspaceActivity;)V
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()V"
-        }
-    .end annotation
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/s;->b:Lcom/xiaomi/microfilm/vlog/vv/VVGalleryAdapter;
-
-    iput-object p2, p0, Lcom/xiaomi/microfilm/vlog/vv/s;->a:Lcom/xiaomi/microfilm/vlog/vv/VVItem;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/s;->a:Lcom/xiaomi/microfilm/vlog/vv/VVWorkspaceActivity;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final onDismiss(Landroid/content/DialogInterface;)V
+    .locals 0
 
-    const/4 v0, 0x7
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/s;->a:Lcom/xiaomi/microfilm/vlog/vv/VVWorkspaceActivity;
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/s;->a:Lcom/xiaomi/microfilm/vlog/vv/VVItem;
+    const/4 p1, 0x0
 
-    invoke-virtual {v1, v0}, Lcom/android/camera/resource/BaseResourceItem;->setState(I)V
-
-    iget v0, v1, Lcom/xiaomi/microfilm/vlog/vv/VVItem;->b:I
-
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/s;->b:Lcom/xiaomi/microfilm/vlog/vv/VVGalleryAdapter;
-
-    invoke-virtual {p0, v0, v1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(ILjava/lang/Object;)V
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/VVWorkspaceActivity;->m:Lmiuix/appcompat/app/AlertDialog;
 
     return-void
 .end method

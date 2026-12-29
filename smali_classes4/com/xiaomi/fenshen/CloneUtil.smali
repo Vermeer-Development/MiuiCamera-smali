@@ -45,25 +45,24 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, ""
 
-    :goto_0
     return-object p0
 .end method
 
 .method private static extractRawTo(Landroid/content/Context;Ljava/lang/String;Ljava/io/File;)V
     .locals 9
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->F()Ljava/lang/String;
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->F()Ljava/lang/String;
 
     move-result-object v0
 
@@ -87,11 +86,11 @@
 
     if-eqz v2, :cond_2
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v2
 
-    invoke-virtual {v2, v5}, Lea/a;->e(Ljava/lang/String;)Z
+    invoke-virtual {v2, v5}, Lga/a;->e(Ljava/lang/String;)Z
 
     move-result v7
 
@@ -102,7 +101,7 @@
     :cond_0
     const-string v7, ""
 
-    invoke-virtual {v2, v5, v7}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v2, v5, v7}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -125,7 +124,7 @@
 
     const-string v8, ", asset version = "
 
-    invoke-static {v7, v2, v8, v1}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v7, v2, v8, v1}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -141,7 +140,7 @@
 
     invoke-direct {v2, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p2, v2}, LA3/E2;->e(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p2, v2}, LC/X2;->c(Ljava/io/File;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -209,15 +208,15 @@
     goto :goto_2
 
     :cond_3
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p2
 
-    invoke-virtual {p2}, Lea/a;->f()Lea/a;
+    invoke-virtual {p2}, Lga/a;->f()Lga/a;
 
-    invoke-virtual {p2, v5, v1}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {p2, v5, v1}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
-    invoke-virtual {p2}, Lea/a;->b()V
+    invoke-virtual {p2}, Lga/a;->b()V
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -248,11 +247,6 @@
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
     return-void
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_6
 
     :catchall_1
     move-exception p1
@@ -300,7 +294,9 @@
     :try_end_8
     .catch Ljava/io/IOException; {:try_start_8 .. :try_end_8} :catch_0
 
-    :goto_6
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/IllegalStateException;
 
     const-string p2, "extract raw file failed"
@@ -470,13 +466,10 @@
 
     if-eqz p1, :cond_3
 
-    goto :goto_1
+    return-object v0
 
     :cond_3
-    move-object v0, p0
-
-    :goto_1
-    return-object v0
+    return-object p0
 
     :catch_0
     const/4 p0, 0x0

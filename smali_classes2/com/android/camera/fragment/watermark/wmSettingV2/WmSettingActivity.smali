@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LI2/a;
+.implements LK2/a;
 
 
 # instance fields
@@ -76,11 +76,13 @@
 
     if-eqz v1, :cond_2
 
-    iget-object v1, v1, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v1
 
     if-eqz v1, :cond_2
 
-    iget-object v1, v1, Lx9/M;->b:Lorg/json/JSONObject;
+    iget-object v1, v1, Ly9/M;->d:Lorg/json/JSONObject;
 
     if-eqz v1, :cond_1
 
@@ -94,36 +96,36 @@
 
     if-ne v1, v5, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->o:LSg/C0;
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->o:LVg/A0;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0, v3}, LSg/s0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {v0, v3}, LVg/q0;->a(Ljava/util/concurrent/CancellationException;)V
 
     :cond_0
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    invoke-static {}, LF0/j;->b()LSg/D0;
+    invoke-static {}, Lpc/e;->a()LVg/B0;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lof/a;->plus(Lof/h;)Lof/h;
+    invoke-virtual {v0, v1}, Lrf/a;->plus(Lrf/g;)Lrf/g;
 
     move-result-object v0
 
-    invoke-static {v0}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {v0}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object v0
 
-    new-instance v1, LI2/F;
+    new-instance v1, LK2/H;
 
-    invoke-direct {v1, p0, v3}, LI2/F;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;Lof/e;)V
+    invoke-direct {v1, p0, v3}, LK2/H;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;Lrf/e;)V
 
-    invoke-static {v0, v3, v3, v1, v2}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v0, v3, v3, v1, v2}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->o:LSg/C0;
+    iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->o:LVg/A0;
 
     goto :goto_1
 
@@ -162,69 +164,69 @@
     iput v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->h:I
 
     :goto_0
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->o:LSg/C0;
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->o:LVg/A0;
 
     if-eqz v0, :cond_5
 
-    invoke-virtual {v0, v3}, LSg/s0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {v0, v3}, LVg/q0;->a(Ljava/util/concurrent/CancellationException;)V
 
     :cond_5
-    sget-object v0, LSg/V;->a:LZg/c;
+    sget-object v0, LVg/T;->a:Ldh/c;
 
-    invoke-static {}, LF0/j;->b()LSg/D0;
+    invoke-static {}, Lpc/e;->a()LVg/B0;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lof/a;->plus(Lof/h;)Lof/h;
+    invoke-virtual {v0, v1}, Lrf/a;->plus(Lrf/g;)Lrf/g;
 
     move-result-object v0
 
-    invoke-static {v0}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {v0}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object v0
 
-    new-instance v1, LI2/G;
+    new-instance v1, LK2/I;
 
-    invoke-direct {v1, p0, v3}, LI2/G;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;Lof/e;)V
+    invoke-direct {v1, p0, v3}, LK2/I;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;Lrf/e;)V
 
-    invoke-static {v0, v3, v3, v1, v2}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v0, v3, v3, v1, v2}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->o:LSg/C0;
+    iput-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingPreviewFragment;->o:LVg/A0;
 
     :cond_6
     :goto_1
     if-eqz p1, :cond_7
 
-    sget-object p0, Lx9/H;->a:Lx9/H;
+    sget-object p0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {p0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {p0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->Q()V
+    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->Z()V
 
     :cond_7
     return-void
 .end method
 
-.method public final fj()V
+.method public final gj()V
     .locals 3
 
     const v0, 0x7f0e002a
 
     invoke-virtual {p0, v0}, Lmiuix/appcompat/app/AppCompatActivity;->setContentView(I)V
 
-    invoke-static {}, LV3/m1;->le()V
+    invoke-static {}, LX3/m1;->pe()V
 
-    invoke-static {p0}, Lr5/c;->f(Landroid/app/Activity;)Z
+    invoke-static {p0}, Lt5/c;->f(Landroid/app/Activity;)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
@@ -306,10 +308,11 @@
     invoke-virtual {p0, v0}, Landroidx/appcompat/app/ActionBar;->setTitle(Ljava/lang/CharSequence;)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
-.method public final sh()V
+.method public final th()V
     .locals 6
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/WmSettingActivity;->j:Landroid/util/SparseArray;
@@ -365,7 +368,7 @@
 
     move-result-object v0
 
-    const v3, 0x7f141063
+    const v3, 0x7f1411eb
 
     invoke-virtual {v0, v3}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -426,7 +429,7 @@
 
     invoke-virtual {v3, p0, v5}, Landroidx/fragment/app/DialogFragment;->show(Landroidx/fragment/app/FragmentManager;Ljava/lang/String;)V
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p0
@@ -442,7 +445,7 @@
     :try_end_0
     .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :goto_0
     const-class v1, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/dialog/TextEditDialog;

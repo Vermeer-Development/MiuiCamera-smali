@@ -73,7 +73,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v0, p0}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v0, p0}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -117,7 +117,7 @@
 
     iput-object p1, p0, Lcom/google/gson/internal/bind/JsonTreeWriter;->pendingName:Ljava/lang/String;
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object v0, p0, Lcom/google/gson/internal/bind/JsonTreeWriter;->stack:Ljava/util/List;
@@ -130,7 +130,7 @@
 
     iput-object p1, p0, Lcom/google/gson/internal/bind/JsonTreeWriter;->product:Lcom/google/gson/JsonElement;
 
-    goto :goto_0
+    return-void
 
     :cond_3
     invoke-direct {p0}, Lcom/google/gson/internal/bind/JsonTreeWriter;->peek()Lcom/google/gson/JsonElement;
@@ -145,7 +145,6 @@
 
     invoke-virtual {p0, p1}, Lcom/google/gson/JsonArray;->add(Lcom/google/gson/JsonElement;)V
 
-    :goto_0
     return-void
 
     :cond_4

@@ -19,11 +19,11 @@
 
     invoke-super {p0, p1}, Lmiuix/appcompat/app/AppCompatActivity;->onCreate(Landroid/os/Bundle;)V
 
-    sget p1, Lf3/e;->activity_image_crop:I
+    sget p1, Lh3/e;->activity_image_crop:I
 
     invoke-virtual {p0, p1}, Lmiuix/appcompat/app/AppCompatActivity;->setContentView(I)V
 
-    invoke-static {p0}, LX9/b;->a(Lmiuix/appcompat/app/AppCompatActivity;)Z
+    invoke-static {p0}, LZ9/b;->a(Lmiuix/appcompat/app/AppCompatActivity;)Z
 
     move-result p1
 
@@ -38,7 +38,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ljc/f;->n(Landroid/content/Intent;)Z
+    invoke-static {p1}, Llc/f;->n(Landroid/content/Intent;)Z
 
     move-result p1
 
@@ -57,13 +57,13 @@
 
     move-result-object p0
 
-    sget v0, Lf3/d;->crop_layout_root:I
+    sget v0, Lh3/d;->crop_layout_root:I
 
     invoke-virtual {p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getFragmentTag()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-static {p0, v0, p1, v1}, Ljc/z;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
+    invoke-static {p0, v0, p1, v1}, Llc/y;->b(Landroidx/fragment/app/FragmentManager;ILandroidx/fragment/app/Fragment;Ljava/lang/String;)V
 
     return-void
 .end method

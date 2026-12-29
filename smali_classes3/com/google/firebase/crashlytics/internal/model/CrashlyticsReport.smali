@@ -215,7 +215,7 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport;->toBuilder()Lcom/google/firebase/crashlytics/internal/model/CrashlyticsReport$Builder;
@@ -230,7 +230,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

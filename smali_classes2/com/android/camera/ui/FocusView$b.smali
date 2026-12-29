@@ -42,13 +42,19 @@
 
     iget v0, p1, Lcom/android/camera/ui/FocusView;->a:I
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     iget-boolean v0, p1, Lcom/android/camera/ui/FocusView;->s:Z
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iget v0, p1, Lcom/android/camera/ui/FocusView;->m:I
 
     div-int/lit8 v0, v0, 0x2
@@ -65,6 +71,5 @@
 
     invoke-virtual {p1}, Lcom/android/camera/ui/FocusView;->A()V
 
-    :cond_1
     return-void
 .end method

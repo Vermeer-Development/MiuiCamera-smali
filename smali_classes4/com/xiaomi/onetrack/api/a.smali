@@ -164,7 +164,7 @@
     :goto_0
     monitor-exit v0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit v0
@@ -174,7 +174,6 @@
     throw v1
 
     :cond_1
-    :goto_2
     return-void
 .end method
 
@@ -376,7 +375,7 @@
     invoke-direct {p0, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 14
-    invoke-static {p1, p0, v1}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p1, p0, v1}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     move-object p0, v3
 

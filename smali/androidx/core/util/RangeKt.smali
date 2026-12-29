@@ -27,11 +27,11 @@
         "other",
         "(Landroid/util/Range;Landroid/util/Range;)Landroid/util/Range;",
         "and",
-        "LFf/a;",
+        "LIf/a;",
         "toClosedRange",
-        "(Landroid/util/Range;)LFf/a;",
+        "(Landroid/util/Range;)LIf/a;",
         "toRange",
-        "(LFf/a;)Landroid/util/Range;",
+        "(LIf/a;)Landroid/util/Range;",
         "core-ktx_release"
     }
     k = 0x2
@@ -149,7 +149,7 @@
     return-object v0
 .end method
 
-.method public static final toClosedRange(Landroid/util/Range;)LFf/a;
+.method public static final toClosedRange(Landroid/util/Range;)LIf/a;
     .locals 1
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x15
@@ -162,7 +162,7 @@
             "-TT;>;>(",
             "Landroid/util/Range<",
             "TT;>;)",
-            "LFf/a<",
+            "LIf/a<",
             "TT;>;"
         }
     .end annotation
@@ -174,7 +174,7 @@
     return-object v0
 .end method
 
-.method public static final toRange(LFf/a;)Landroid/util/Range;
+.method public static final toRange(LIf/a;)Landroid/util/Range;
     .locals 2
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x15
@@ -185,7 +185,7 @@
             "<T::",
             "Ljava/lang/Comparable<",
             "-TT;>;>(",
-            "LFf/a<",
+            "LIf/a<",
             "TT;>;)",
             "Landroid/util/Range<",
             "TT;>;"
@@ -194,11 +194,11 @@
 
     new-instance v0, Landroid/util/Range;
 
-    invoke-interface {p0}, LFf/a;->getStart()Ljava/lang/Comparable;
+    invoke-interface {p0}, LIf/a;->getStart()Ljava/lang/Comparable;
 
     move-result-object v1
 
-    invoke-interface {p0}, LFf/a;->getEndInclusive()Ljava/lang/Comparable;
+    invoke-interface {p0}, LIf/a;->getEndInclusive()Ljava/lang/Comparable;
 
     move-result-object p0
 

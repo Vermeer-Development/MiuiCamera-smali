@@ -350,13 +350,13 @@
 
     const-string v2, ", mConnMediumTypes="
 
-    invoke-static {v0, v2, v1}, LE5/a;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {v0, v2, v1}, LC/G;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     iget v1, p0, Lcom/xiaomi/continuity/netbus/DeviceInfo;->mConnMediumTypes:I
 
     const-string v2, ", mIsCutOff="
 
-    invoke-static {v0, v2, v1}, LE5/a;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {v0, v2, v1}, LC/G;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     iget-boolean v1, p0, Lcom/xiaomi/continuity/netbus/DeviceInfo;->mIsCutOff:Z
 
@@ -370,7 +370,7 @@
 
     const/16 v1, 0x7d
 
-    invoke-static {v0, p0, v1}, LA/S;->i(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LQ1/w;->d(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     move-result-object p0
 

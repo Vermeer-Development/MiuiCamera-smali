@@ -261,7 +261,7 @@
 
     if-nez p0, :cond_0
 
-    return-object v1
+    goto :goto_2
 
     .line 4
     :cond_0
@@ -372,9 +372,10 @@
     invoke-direct {p1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 18
-    invoke-static {p0, p1, v0}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, v0}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_4
+    :goto_2
     return-object v1
 .end method
 
@@ -484,7 +485,7 @@
     const-string v1, "ParamUtil"
 
     .line 46
-    invoke-static {p1, v0, v1}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p1, v0, v1}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return-object p0
 .end method
@@ -533,13 +534,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -651,7 +651,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_1
+    if-nez v0, :cond_2
 
     const-string v0, "ot_failed"
 
@@ -659,13 +659,18 @@
 
     move-result p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_1
+
+    goto :goto_0
 
     :cond_1
-    const/4 v1, 0x1
+    return v1
 
     :cond_2
-    return v1
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
 .end method
 
 .method public static synthetic c(Ljava/lang/Object;)Z

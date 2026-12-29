@@ -95,7 +95,7 @@
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 
-    goto :goto_1
+    return-void
 
     :goto_0
     :try_start_1
@@ -106,6 +106,5 @@
     throw p0
 
     :cond_1
-    :goto_1
     return-void
 .end method

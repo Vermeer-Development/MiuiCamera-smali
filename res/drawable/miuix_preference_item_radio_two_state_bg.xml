@@ -2,7 +2,7 @@
 <shape android:shape="rectangle"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <solid android:color="@color/miuix_appcompat_transparent" />
-    <size android:height="@dimen/cx_" />
-    <padding android:left="?an2" android:top="@dimen/cwb" android:right="?an1" android:bottom="@dimen/cw9" />
-    <corners android:radius="@dimen/cwc" />
+    <size android:height="@dimen/cxd" />
+    <padding android:left="?an4" android:top="@dimen/cwf" android:right="?an3" android:bottom="@dimen/cwc" />
+    <corners android:radius="@dimen/cwg" />
 </shape>

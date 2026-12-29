@@ -4,7 +4,7 @@
 
 
 # annotations
-.annotation runtime LZ8/m;
+.annotation runtime Lb9/m;
     generateAdapter = true
 .end annotation
 
@@ -94,32 +94,32 @@
 .method public constructor <init>(Ljava/lang/String;JLjava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)V
     .locals 1
     .param p1    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "moduleKey"
         .end annotation
     .end param
     .param p2    # J
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "version"
         .end annotation
     .end param
     .param p4    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "ruleId"
         .end annotation
     .end param
     .param p5    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "itemKey"
         .end annotation
     .end param
     .param p6    # Ljava/util/List;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "conditionList"
         .end annotation
     .end param
     .param p7    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "content"
         .end annotation
     .end param
@@ -221,7 +221,7 @@
     if-eqz p9, :cond_4
 
     .line 10
-    sget-object p6, Llf/v;->a:Llf/v;
+    sget-object p6, Lof/w;->a:Lof/w;
 
     :cond_4
     and-int/lit8 p8, p8, 0x20
@@ -242,32 +242,32 @@
 .method public final copy(Ljava/lang/String;JLjava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)Lcom/miui/camerainfra/cloudconfig/data/http/bean/BizCloudConfigBean;
     .locals 8
     .param p1    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "moduleKey"
         .end annotation
     .end param
     .param p2    # J
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "version"
         .end annotation
     .end param
     .param p4    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "ruleId"
         .end annotation
     .end param
     .param p5    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "itemKey"
         .end annotation
     .end param
     .param p6    # Ljava/util/List;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "conditionList"
         .end annotation
     .end param
     .param p7    # Ljava/lang/String;
-        .annotation runtime LZ8/k;
+        .annotation runtime Lb9/k;
             name = "content"
         .end annotation
     .end param
@@ -307,9 +307,7 @@
 
     invoke-static {p7, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, Lcom/miui/camerainfra/cloudconfig/data/http/bean/BizCloudConfigBean;
-
-    move-object v0, p0
+    new-instance v0, Lcom/miui/camerainfra/cloudconfig/data/http/bean/BizCloudConfigBean;
 
     move-object v1, p1
 
@@ -325,7 +323,7 @@
 
     invoke-direct/range {v0 .. v7}, Lcom/miui/camerainfra/cloudconfig/data/http/bean/BizCloudConfigBean;-><init>(Ljava/lang/String;JLjava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public final equals(Ljava/lang/Object;)Z
@@ -443,31 +441,27 @@
 
     iget-wide v2, p0, Lcom/miui/camerainfra/cloudconfig/data/http/bean/BizCloudConfigBean;->b:J
 
-    invoke-static {v0, v1, v2, v3}, Landroidx/appcompat/app/h;->e(IIJ)I
+    invoke-static {v0, v1, v2, v3}, LIg/v0;->e(IIJ)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/miui/camerainfra/cloudconfig/data/http/bean/BizCloudConfigBean;->c:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/miui/camerainfra/cloudconfig/data/http/bean/BizCloudConfigBean;->d:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/miui/camerainfra/cloudconfig/data/http/bean/BizCloudConfigBean;->e:Ljava/util/List;
 
-    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+    invoke-static {v0, v1, v2}, LC/X2;->a(IILjava/util/List;)I
 
-    move-result v2
-
-    add-int/2addr v2, v0
-
-    mul-int/2addr v2, v1
+    move-result v0
 
     iget-object p0, p0, Lcom/miui/camerainfra/cloudconfig/data/http/bean/BizCloudConfigBean;->f:Ljava/lang/String;
 
@@ -475,7 +469,7 @@
 
     move-result p0
 
-    add-int/2addr p0, v2
+    add-int/2addr p0, v0
 
     return p0
 .end method
@@ -533,7 +527,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, LE5/a;->i(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {v1, p0, v0}, LAc/N;->c(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

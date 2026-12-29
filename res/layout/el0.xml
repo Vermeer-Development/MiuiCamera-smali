@@ -1,20 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.appcompat.widget.AlertDialogLayout android:gravity="start|center|top" android:orientation="vertical" android:id="@id/parentPanel" android:layout_width="fill_parent" android:layout_height="wrap_content"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <include layout="@layout/el2" />
-    <FrameLayout android:id="@id/contentPanel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip">
-        <ImageView android:layout_gravity="top" android:id="@id/scrollIndicatorUp" android:background="#1f000000" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0dip" android:contentDescription="@null" app:kj="?android:colorForeground" />
-        <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content">
-            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
-                <android.widget.Space android:id="@id/textSpacerNoTitle" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/b8s" />
-                <TextView android:id="@android:id/message" android:paddingLeft="?xr" android:paddingRight="?xr" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?acs" />
-                <android.widget.Space android:id="@id/textSpacerNoButtons" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/b8s" />
-            </LinearLayout>
-        </androidx.core.widget.NestedScrollView>
-        <ImageView android:layout_gravity="bottom" android:id="@id/scrollIndicatorDown" android:background="#1f000000" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="1.0dip" android:contentDescription="@null" app:kj="?android:colorForeground" />
-    </FrameLayout>
-    <FrameLayout android:id="@id/customPanel" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="48.0dip">
-        <FrameLayout android:id="@id/custom" android:layout_width="fill_parent" android:layout_height="wrap_content" />
-    </FrameLayout>
-    <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/el1" />
-</androidx.appcompat.widget.AlertDialogLayout>
+<LinearLayout android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/rotate_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/b_q" android:paddingVertical="@dimen/b_r">
+        <TextView android:textSize="@dimen/ba3" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/location_time_1_day" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:fontFamily="mipro-light" />
+        <View android:id="@id/divide_1" android:background="#7fffffff" android:layout_width="@dimen/b_g" android:layout_height="fill_parent" android:layout_marginStart="@dimen/b_e" android:layout_marginVertical="@dimen/b_f" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/location_time_1_time_lcation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/b_n">
+            <TextView android:textSize="@dimen/ba4" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/location_time_1_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/b_o" android:maxLines="3" android:fontFamily="mipro-normal" />
+            <TextView android:textSize="@dimen/ba6" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/location_time_1_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/ba5" android:singleLine="true" android:fontFamily="mipro-normal" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

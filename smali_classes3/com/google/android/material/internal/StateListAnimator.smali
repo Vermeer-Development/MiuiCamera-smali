@@ -183,7 +183,7 @@
 
     if-ne v2, p1, :cond_2
 
-    return-void
+    goto :goto_2
 
     :cond_2
     if-eqz p1, :cond_3
@@ -198,5 +198,6 @@
     invoke-direct {p0, v2}, Lcom/google/android/material/internal/StateListAnimator;->start(Lcom/google/android/material/internal/StateListAnimator$Tuple;)V
 
     :cond_4
+    :goto_2
     return-void
 .end method

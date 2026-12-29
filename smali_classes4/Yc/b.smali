@@ -1,64 +1,87 @@
-.class public final synthetic LYc/b;
+.class public final LYc/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Lio/reactivex/functions/Consumer;
+.implements LWb/e;
 
 
-# instance fields
-.field public final synthetic a:Lcom/xiaomi/microfilm/ui/FragmentMicroFilm;
-
-.field public final synthetic b:Ljava/lang/String;
-
-.field public final synthetic c:Ljava/io/File;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/microfilm/ui/FragmentMicroFilm;Ljava/lang/String;Ljava/io/File;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LYc/b;->a:Lcom/xiaomi/microfilm/ui/FragmentMicroFilm;
-
-    iput-object p2, p0, LYc/b;->b:Ljava/lang/String;
-
-    iput-object p3, p0, LYc/b;->c:Ljava/io/File;
-
-    return-void
-.end method
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "LWb/e<",
+        "LYc/a;",
+        ">;"
+    }
+.end annotation
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 3
+.method public final a()Ljava/lang/String;
+    .locals 0
 
-    check-cast p1, Ljava/lang/String;
+    const-string p0, "key_front_back"
 
-    iget-object p1, p0, LYc/b;->a:Lcom/xiaomi/microfilm/ui/FragmentMicroFilm;
+    return-object p0
+.end method
 
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+.method public final b()Ljava/lang/Class;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/lang/Class<",
+            "LYc/a;",
+            ">;"
+        }
+    .end annotation
 
-    new-instance v0, Ljava/io/File;
+    const-class p0, LYc/a;
 
-    iget-object v1, p0, LYc/b;->b:Ljava/lang/String;
+    return-object p0
+.end method
 
-    invoke-direct {v0, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+.method public final c(Ljava/lang/Object;LWb/f;)V
+    .locals 2
 
-    iget-object p0, p0, LYc/b;->c:Ljava/io/File;
+    check-cast p1, LYc/a;
 
-    const/4 v2, 0x0
+    const-string p0, "params"
 
-    invoke-static {v0, p0, v2}, Ljc/y;->a(Ljava/io/File;Ljava/io/File;Z)V
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    filled-new-array {v1}, [Ljava/lang/String;
+    iget-boolean p0, p1, LYc/a;->b:Z
 
-    move-result-object p0
+    if-eqz p0, :cond_0
 
-    invoke-static {p0}, Ljc/y;->b([Ljava/lang/String;)V
+    const-string p0, "value_preview_mini"
 
-    invoke-virtual {p1}, Lcom/xiaomi/microfilm/ui/FragmentMicroFilm;->Ug()V
+    goto :goto_0
+
+    :cond_0
+    const-string p0, "value_preview_equal"
+
+    :goto_0
+    iget-wide v0, p1, LYc/a;->a:J
+
+    invoke-static {v0, v1}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v1, "attr_video_duration"
+
+    invoke-virtual {p2, v0, v1}, LWb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "attr_compose_type"
+
+    invoke-virtual {p2, p0, v0}, LWb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p0, "attr_device_type"
+
+    iget-object p1, p1, LYc/a;->c:Ljava/lang/String;
+
+    invoke-virtual {p2, p1, p0}, LWb/f;->a(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-void
 .end method

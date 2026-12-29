@@ -17,13 +17,13 @@
 .method public applyAmbilightAeMode(Landroid/hardware/camera2/CaptureRequest$Builder;I)V
     .locals 0
 
-    sget-object p0, Ln6/l;->T2:Ln6/K;
+    sget-object p0, Lp6/l;->T2:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->d(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->d(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -31,13 +31,13 @@
 .method public applyAmbilightAeTarget(Landroid/hardware/camera2/CaptureRequest$Builder;I)V
     .locals 0
 
-    sget-object p0, Ln6/l;->U2:Ln6/K;
+    sget-object p0, Lp6/l;->U2:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->d(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->d(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -50,13 +50,13 @@
         type = 0x2
     .end annotation
 
-    sget-object p0, Ln6/l;->C:Ln6/K;
+    sget-object p0, Lp6/l;->C:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -69,13 +69,13 @@
         type = 0x2
     .end annotation
 
-    sget-object p0, Ln6/l;->X3:Ln6/K;
+    sget-object p0, Lp6/l;->X3:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -88,7 +88,7 @@
         type = 0x2
     .end annotation
 
-    sget-object p0, Ln6/l;->L1:Ln6/K;
+    sget-object p0, Lp6/l;->L1:Lp6/K;
 
     add-int/lit8 p2, p2, 0x1
 
@@ -96,23 +96,23 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public applyCustomAWB(Landroid/hardware/camera2/CaptureRequest$Builder;ILZ5/d;)V
+.method public applyCustomAWB(Landroid/hardware/camera2/CaptureRequest$Builder;ILb6/c;)V
     .locals 2
 
-    sget-object p0, Ln6/l;->q1:Ln6/K;
+    sget-object p0, Lp6/l;->q1:Lp6/K;
 
     if-eqz p3, :cond_0
 
-    invoke-virtual {p0}, Ln6/K;->b()Ljava/lang/String;
+    invoke-virtual {p0}, Lp6/K;->b()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {p3, v0}, LZ5/d;->B0(Ljava/lang/String;)Z
+    invoke-virtual {p3, v0}, Lb6/c;->B0(Ljava/lang/String;)Z
 
     move-result p3
 
@@ -121,12 +121,12 @@
     goto :goto_0
 
     :cond_0
-    sget-object p0, Ln6/l;->r1:Ln6/K;
+    sget-object p0, Lp6/l;->r1:Lp6/K;
 
     :goto_0
     const-string p3, "applyCustomWB: "
 
-    invoke-static {p2, p3}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p3
 
@@ -142,7 +142,7 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -150,13 +150,13 @@
 .method public applyExposureMeteringMode(Landroid/hardware/camera2/CaptureRequest$Builder;I)V
     .locals 0
 
-    sget-object p0, Ln6/l;->A1:Ln6/K;
+    sget-object p0, Lp6/l;->A1:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -164,11 +164,11 @@
 .method public applyExposureTime(Landroid/hardware/camera2/CaptureRequest$Builder;JZ)V
     .locals 7
 
-    sget-object p0, Ln6/l;->o1:Ln6/K;
+    sget-object p0, Lp6/l;->o1:Lp6/K;
 
-    sget v0, Ln6/L;->a:I
+    sget v0, Lp6/L;->a:I
 
-    invoke-static {p1, p0, v0}, Ln6/L;->h(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;I)Ljava/lang/Object;
+    invoke-static {p1, p0, v0}, Lp6/L;->h(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;I)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -195,25 +195,25 @@
 
     if-lez v0, :cond_1
 
-    sget-object v0, Ln6/l;->n1:Ln6/K;
+    sget-object v0, Lp6/l;->n1:Lp6/K;
 
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v5
 
-    invoke-static {p1, v0, v5}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, v0, v5}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     invoke-static {p2, p3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v0
 
-    invoke-static {p1, p0, v0}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, v0}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     sget-object p0, Landroid/hardware/camera2/CaptureRequest;->SENSOR_SENSITIVITY:Landroid/hardware/camera2/CaptureRequest$Key;
 
     const/4 v0, 0x0
 
-    invoke-static {p1, p0, v0, v4}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p0, v0, v4}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
     :cond_1
     cmp-long p0, p2, v2
@@ -222,11 +222,11 @@
 
     if-eqz p4, :cond_3
 
-    sget-object p0, Ln6/l;->n1:Ln6/K;
+    sget-object p0, Lp6/l;->n1:Lp6/K;
 
     const p4, 0xbabe
 
-    invoke-static {p1, p0, p4}, Ln6/L;->h(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;I)Ljava/lang/Object;
+    invoke-static {p1, p0, p4}, Lp6/L;->h(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;I)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -244,7 +244,7 @@
 
     move-result-object p4
 
-    invoke-static {p1, p0, p4, v4}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p0, p4, v4}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
     goto :goto_0
 
@@ -255,7 +255,7 @@
 
     move-result-object p4
 
-    invoke-static {p1, p0, p4, v4}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p0, p4, v4}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
     goto :goto_0
 
@@ -266,7 +266,7 @@
 
     move-result-object p4
 
-    invoke-static {p1, p0, p4, v4}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p0, p4, v4}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
     :goto_0
     sget-object p0, Landroid/hardware/camera2/CaptureRequest;->SENSOR_EXPOSURE_TIME:Landroid/hardware/camera2/CaptureRequest$Key;
@@ -275,9 +275,9 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2, v4}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p0, p2, v4}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     sget-object p0, Landroid/hardware/camera2/CaptureRequest;->CONTROL_MODE:Landroid/hardware/camera2/CaptureRequest$Key;
@@ -286,9 +286,8 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2, v4}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p0, p2, v4}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
-    :goto_1
     return-void
 .end method
 
@@ -344,7 +343,7 @@
 
     move-result-object p3
 
-    invoke-static {p1, p2, p3, p0}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p2, p3, p0}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
     return-void
 .end method
@@ -359,7 +358,7 @@
 
     const-string p0, "applyForceDisableLLS: value = "
 
-    invoke-static {p2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -371,13 +370,13 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->a3:Ln6/K;
+    sget-object p0, Lp6/l;->a3:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -475,7 +474,7 @@
 
     move-result-object v0
 
-    invoke-static {p1, p0, v0, p2}, Ln6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
+    invoke-static {p1, p0, v0, p2}, Lp6/L;->b(Landroid/hardware/camera2/CaptureRequest$Builder;Landroid/hardware/camera2/CaptureRequest$Key;Ljava/lang/Object;Z)V
 
     :cond_1
     :goto_0
@@ -492,7 +491,7 @@
 
     const-string p0, "HDR10VideoMode: "
 
-    invoke-static {p2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -504,7 +503,7 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->C1:Ln6/K;
+    sget-object p0, Lp6/l;->C1:Lp6/K;
 
     int-to-byte p2, p2
 
@@ -512,7 +511,7 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -527,7 +526,7 @@
 
     const-string p0, "applyHdrBracketMode: "
 
-    invoke-static {p2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -539,13 +538,13 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->N1:Ln6/K;
+    sget-object p0, Lp6/l;->N1:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -558,7 +557,7 @@
         type = 0x2
     .end annotation
 
-    sget-object p0, Ln6/l;->k:Ln6/K;
+    sget-object p0, Lp6/l;->k:Lp6/K;
 
     int-to-byte p2, p2
 
@@ -566,7 +565,7 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -579,13 +578,13 @@
         type = 0x0
     .end annotation
 
-    sget-object p0, Ln6/l;->n3:Ln6/K;
+    sget-object p0, Lp6/l;->n3:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -593,7 +592,7 @@
 .method public applyISO(Landroid/hardware/camera2/CaptureRequest$Builder;I)V
     .locals 2
 
-    sget-object p0, Ln6/l;->n1:Ln6/K;
+    sget-object p0, Lp6/l;->n1:Lp6/K;
 
     const/4 v0, 0x0
 
@@ -601,7 +600,7 @@
 
     move-result-object v1
 
-    invoke-static {p1, p0, v1}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, v1}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     if-eqz p2, :cond_6
 
@@ -631,7 +630,7 @@
 
     const-string p0, "applyISO(): set manual absolute iso value to "
 
-    invoke-static {p2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -641,7 +640,7 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->o1:Ln6/K;
+    sget-object p0, Lp6/l;->o1:Lp6/K;
 
     const-wide/16 v0, 0x8
 
@@ -649,20 +648,20 @@
 
     move-result-object v0
 
-    invoke-static {p1, p0, v0}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, v0}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->p1:Ln6/K;
+    sget-object p0, Lp6/l;->p1:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    sget-object p0, Ln6/l;->o1:Ln6/K;
+    sget-object p0, Lp6/l;->o1:Lp6/K;
 
     const-wide/16 v0, 0x7
 
@@ -670,12 +669,12 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    sget-object p0, Ln6/l;->o1:Ln6/K;
+    sget-object p0, Lp6/l;->o1:Lp6/K;
 
     const-wide/16 v0, 0x6
 
@@ -683,12 +682,12 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    sget-object p0, Ln6/l;->o1:Ln6/K;
+    sget-object p0, Lp6/l;->o1:Lp6/K;
 
     const-wide/16 v0, 0x5
 
@@ -696,12 +695,12 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
-    sget-object p0, Ln6/l;->o1:Ln6/K;
+    sget-object p0, Lp6/l;->o1:Lp6/K;
 
     const-wide/16 v0, 0x4
 
@@ -709,12 +708,12 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
-    sget-object p0, Ln6/l;->o1:Ln6/K;
+    sget-object p0, Lp6/l;->o1:Lp6/K;
 
     const-wide/16 v0, 0x3
 
@@ -722,12 +721,12 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_5
-    sget-object p0, Ln6/l;->o1:Ln6/K;
+    sget-object p0, Lp6/l;->o1:Lp6/K;
 
     const-wide/16 v0, 0x2
 
@@ -735,12 +734,12 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_6
-    sget-object p0, Ln6/l;->o1:Ln6/K;
+    sget-object p0, Lp6/l;->o1:Lp6/K;
 
     const-wide/16 v0, 0x0
 
@@ -748,9 +747,8 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -761,7 +759,7 @@
 
     const-string p0, "applyLLS: value = "
 
-    invoke-static {p2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -773,13 +771,13 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->Z2:Ln6/K;
+    sget-object p0, Lp6/l;->Z2:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -792,13 +790,13 @@
         type = 0x0
     .end annotation
 
-    sget-object p0, Ln6/l;->o3:Ln6/K;
+    sget-object p0, Lp6/l;->o3:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -811,13 +809,13 @@
         type = 0x2
     .end annotation
 
-    sget-object p0, Ln6/l;->z:Ln6/K;
+    sget-object p0, Lp6/l;->z:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->d(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->d(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -830,9 +828,9 @@
         type = 0x2
     .end annotation
 
-    sget-object p0, Ln6/l;->c3:Ln6/K;
+    sget-object p0, Lp6/l;->c3:Lp6/K;
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -845,18 +843,18 @@
         type = 0x0
     .end annotation
 
-    sget-object p0, Ln6/l;->b3:Ln6/K;
+    sget-object p0, Lp6/l;->b3:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public applyPartialWBMode(Landroid/hardware/camera2/CaptureRequest$Builder;ILZ5/d;)V
+.method public applyPartialWBMode(Landroid/hardware/camera2/CaptureRequest$Builder;ILb6/c;)V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -866,30 +864,29 @@
 
     if-eqz p3, :cond_0
 
-    sget-object p0, Ln6/l;->q1:Ln6/K;
+    sget-object p0, Lp6/l;->q1:Lp6/K;
 
-    invoke-virtual {p0}, Ln6/K;->b()Ljava/lang/String;
+    invoke-virtual {p0}, Lp6/K;->b()Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-virtual {p3, p0}, LZ5/d;->B0(Ljava/lang/String;)Z
+    invoke-virtual {p3, p0}, Lb6/c;->B0(Ljava/lang/String;)Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    sget-object p0, Ln6/l;->s1:Ln6/K;
+    sget-object p0, Lp6/l;->s1:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -903,7 +900,7 @@
 
     const-string p0, "applySatFallback: "
 
-    invoke-static {p0, p2}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p0, p2}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p0
 
@@ -915,13 +912,13 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->W:Ln6/K;
+    sget-object p0, Lp6/l;->W:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -936,7 +933,7 @@
 
     const-string p0, "applySatFallbackDisable: "
 
-    invoke-static {p2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -948,13 +945,13 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->X:Ln6/K;
+    sget-object p0, Lp6/l;->X:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -1002,13 +999,13 @@
     const/4 p0, 0x2
 
     :goto_0
-    sget-object p2, Ln6/l;->y1:Ln6/K;
+    sget-object p2, Lp6/l;->y1:Lp6/K;
 
     invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p0
 
-    invoke-static {p1, p2, p0}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p2, p0}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 
@@ -1028,7 +1025,7 @@
 .method public applySharpness(Landroid/hardware/camera2/CaptureRequest$Builder;I)V
     .locals 1
 
-    sget-object p0, Ln6/l;->z1:Ln6/K;
+    sget-object p0, Lp6/l;->z1:Lp6/K;
 
     const/4 v0, 0x6
 
@@ -1041,7 +1038,7 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -1056,7 +1053,7 @@
 
     const-string p0, "applySmoothTransition: "
 
-    invoke-static {p0, p2}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {p0, p2}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1068,13 +1065,13 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->V:Ln6/K;
+    sget-object p0, Lp6/l;->V:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -1089,7 +1086,7 @@
 
     const-string p0, "applyTuningMode: "
 
-    invoke-static {p2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1101,13 +1098,13 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->Y2:Ln6/K;
+    sget-object p0, Lp6/l;->Y2:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -1122,7 +1119,7 @@
 
     const-string p0, "applyVideoBokehColorRetentionBack: "
 
-    invoke-static {p2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1134,13 +1131,13 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->T:Ln6/K;
+    sget-object p0, Lp6/l;->T:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -1155,7 +1152,7 @@
 
     const-string p0, "applyVideoBokehColorRetentionFront: "
 
-    invoke-static {p2, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1167,13 +1164,13 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->U:Ln6/K;
+    sget-object p0, Lp6/l;->U:Lp6/K;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -1205,7 +1202,7 @@
 
     invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-object p0, Ln6/l;->B1:Ln6/K;
+    sget-object p0, Lp6/l;->B1:Lp6/K;
 
     xor-int/lit8 p2, p2, 0x1
 
@@ -1213,7 +1210,7 @@
 
     move-result-object p2
 
-    invoke-static {p1, p0, p2}, Ln6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Ln6/K;Ljava/lang/Object;)V
+    invoke-static {p1, p0, p2}, Lp6/L;->e(Landroid/hardware/camera2/CaptureRequest$Builder;Lp6/K;Ljava/lang/Object;)V
 
     return-void
 .end method

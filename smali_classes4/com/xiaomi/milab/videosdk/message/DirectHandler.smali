@@ -40,13 +40,13 @@
 
     const-string v2, " msgValue "
 
-    invoke-static {p1, p2, v0, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v0, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
     const-string v1, "DirectHandler"
 
-    invoke-static {v0, v1, p3}, LA/N;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {v0, v1, p3}, LC/T1;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DirectHandler;->defaultHandler:Lcom/xiaomi/milab/videosdk/message/DefaultHandler;
 

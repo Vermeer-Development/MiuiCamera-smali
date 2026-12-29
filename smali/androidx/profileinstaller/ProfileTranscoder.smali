@@ -884,7 +884,7 @@
     return-object p1
 
     :cond_3
-    invoke-static {p0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -947,7 +947,7 @@
     :cond_0
     const-string p1, "Unexpected flag: "
 
-    invoke-static {p0, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1044,7 +1044,9 @@
 
     if-eqz p0, :cond_1
 
-    or-int/lit8 v0, v0, 0x4
+    or-int/lit8 p0, v0, 0x4
+
+    return p0
 
     :cond_1
     return v0
@@ -1657,7 +1659,7 @@
     :cond_2
     const-string p0, "Missing profile key: "
 
-    invoke-static {p0, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1883,7 +1885,7 @@
 .end method
 
 .method private static readUncompressedBody(Ljava/io/InputStream;Ljava/lang/String;I)[Landroidx/profileinstaller/DexProfileData;
-    .locals 19
+    .locals 18
     .param p0    # Ljava/io/InputStream;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -1905,7 +1907,7 @@
 
     move/from16 v1, p2
 
-    invoke-virtual/range {p0 .. p0}, Ljava/io/InputStream;->available()I
+    invoke-virtual {v0}, Ljava/io/InputStream;->available()I
 
     move-result v2
 
@@ -1925,37 +1927,37 @@
     :goto_0
     if-ge v4, v1, :cond_1
 
-    invoke-static/range {p0 .. p0}, Landroidx/profileinstaller/Encoding;->readUInt16(Ljava/io/InputStream;)I
+    invoke-static {v0}, Landroidx/profileinstaller/Encoding;->readUInt16(Ljava/io/InputStream;)I
 
     move-result v5
 
-    invoke-static/range {p0 .. p0}, Landroidx/profileinstaller/Encoding;->readUInt16(Ljava/io/InputStream;)I
+    invoke-static {v0}, Landroidx/profileinstaller/Encoding;->readUInt16(Ljava/io/InputStream;)I
 
     move-result v13
 
-    invoke-static/range {p0 .. p0}, Landroidx/profileinstaller/Encoding;->readUInt32(Ljava/io/InputStream;)J
+    invoke-static {v0}, Landroidx/profileinstaller/Encoding;->readUInt32(Ljava/io/InputStream;)J
 
     move-result-wide v6
 
-    invoke-static/range {p0 .. p0}, Landroidx/profileinstaller/Encoding;->readUInt32(Ljava/io/InputStream;)J
+    invoke-static {v0}, Landroidx/profileinstaller/Encoding;->readUInt32(Ljava/io/InputStream;)J
 
     move-result-wide v9
 
-    invoke-static/range {p0 .. p0}, Landroidx/profileinstaller/Encoding;->readUInt32(Ljava/io/InputStream;)J
+    invoke-static {v0}, Landroidx/profileinstaller/Encoding;->readUInt32(Ljava/io/InputStream;)J
 
     move-result-wide v11
 
-    new-instance v18, Landroidx/profileinstaller/DexProfileData;
+    new-instance v8, Landroidx/profileinstaller/DexProfileData;
 
     invoke-static {v0, v5}, Landroidx/profileinstaller/Encoding;->readString(Ljava/io/InputStream;I)Ljava/lang/String;
 
-    move-result-object v8
+    move-result-object v5
 
     long-to-int v14, v6
 
     long-to-int v15, v11
 
-    new-array v5, v13, [I
+    new-array v6, v13, [I
 
     new-instance v17, Ljava/util/TreeMap;
 
@@ -1963,15 +1965,17 @@
 
     const-wide/16 v11, 0x0
 
-    move-object/from16 v6, v18
-
     move-object/from16 v7, p1
 
-    move-object/from16 v16, v5
+    move-object/from16 v16, v6
+
+    move-object v6, v8
+
+    move-object v8, v5
 
     invoke-direct/range {v6 .. v17}, Landroidx/profileinstaller/DexProfileData;-><init>(Ljava/lang/String;Ljava/lang/String;JJIII[ILjava/util/TreeMap;)V
 
-    aput-object v18, v2, v4
+    aput-object v6, v2, v4
 
     add-int/lit8 v4, v4, 0x1
 
@@ -2071,14 +2075,14 @@
 
     if-ne v0, v1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     const/4 v1, 0x7
 
     if-ne v0, v1, :cond_1
 
-    return-void
+    goto :goto_2
 
     :cond_1
     :goto_0
@@ -2105,6 +2109,7 @@
     goto :goto_0
 
     :cond_3
+    :goto_2
     return-void
 .end method
 

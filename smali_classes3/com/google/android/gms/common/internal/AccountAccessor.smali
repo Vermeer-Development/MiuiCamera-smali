@@ -27,20 +27,19 @@
     :try_start_0
     invoke-interface {p0}, Lcom/google/android/gms/common/internal/IAccountAccessor;->zzb()Landroid/accounts/Account;
 
-    move-result-object v0
+    move-result-object p0
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    :goto_0
     invoke-static {v1, v2}, Landroid/os/Binder;->restoreCallingIdentity(J)V
 
-    goto :goto_2
+    return-object p0
 
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_0
     :try_start_1
@@ -52,15 +51,16 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    goto :goto_0
+    invoke-static {v1, v2}, Landroid/os/Binder;->restoreCallingIdentity(J)V
 
-    :goto_1
+    return-object v0
+
+    :goto_0
     invoke-static {v1, v2}, Landroid/os/Binder;->restoreCallingIdentity(J)V
 
     throw p0
 
     :cond_0
-    :goto_2
     return-object v0
 .end method
 

@@ -57,7 +57,7 @@
 
     invoke-virtual {p2, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    invoke-static {p2}, LM/i;->e(Landroid/view/View;)V
+    invoke-static {p2}, LO/h;->e(Landroid/view/View;)V
 
     const p1, 0x7f0b09cb
 
@@ -145,15 +145,15 @@
 .method public final onClick(Landroid/view/View;)V
     .locals 6
 
-    invoke-static {}, LV3/T0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/T0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/u1;
+    new-instance v1, LC3/k;
 
-    const/16 v2, 0x1b
+    const/16 v2, 0x19
 
-    invoke-direct {v1, v2}, LA/u1;-><init>(I)V
+    invoke-direct {v1, v2}, LC3/k;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -255,7 +255,7 @@
 
     iget-object v0, v0, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;->d:Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;
 
-    invoke-virtual {v0, v1, p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Mi(II[I)V
+    invoke-virtual {v0, v1, p0, p1}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Li(II[I)V
 
     goto :goto_1
 
@@ -266,7 +266,7 @@
 
     iget-object p0, v0, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;->d:Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;
 
-    invoke-virtual {p0, p1, v4}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ki(IZ)V
+    invoke-virtual {p0, p1, v4}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->vi(IZ)V
 
     :cond_2
     :goto_1
@@ -295,7 +295,7 @@
 
     iget-object p0, v0, Lcom/xiaomi/microfilm/vlogpro/vp/VlogProSegmentAdapter;->d:Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;
 
-    invoke-virtual {p0, p1, v4}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->Ki(IZ)V
+    invoke-virtual {p0, p1, v4}, Lcom/xiaomi/microfilm/vlogpro/vp/FragmentVlogProProcess;->vi(IZ)V
 
     sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 

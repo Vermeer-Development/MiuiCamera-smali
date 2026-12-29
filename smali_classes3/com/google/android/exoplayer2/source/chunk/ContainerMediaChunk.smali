@@ -19,27 +19,25 @@
 
 # direct methods
 .method public constructor <init>(Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;Lcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJJJJIJLcom/google/android/exoplayer2/source/chunk/ChunkExtractor;)V
-    .locals 3
+    .locals 0
     .param p5    # Ljava/lang/Object;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
 
-    move-object v0, p0
-
     invoke-direct/range {p0 .. p15}, Lcom/google/android/exoplayer2/source/chunk/BaseMediaChunk;-><init>(Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;Lcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJJJJ)V
 
-    move/from16 v1, p16
+    move/from16 p1, p16
 
-    iput v1, v0, Lcom/google/android/exoplayer2/source/chunk/ContainerMediaChunk;->chunkCount:I
+    iput p1, p0, Lcom/google/android/exoplayer2/source/chunk/ContainerMediaChunk;->chunkCount:I
 
-    move-wide/from16 v1, p17
+    move-wide/from16 p1, p17
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/chunk/ContainerMediaChunk;->sampleOffsetUs:J
+    iput-wide p1, p0, Lcom/google/android/exoplayer2/source/chunk/ContainerMediaChunk;->sampleOffsetUs:J
 
-    move-object/from16 v1, p19
+    move-object/from16 p1, p19
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/source/chunk/ContainerMediaChunk;->chunkExtractor:Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/chunk/ContainerMediaChunk;->chunkExtractor:Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;
 
     return-void
 .end method
@@ -138,18 +136,21 @@
 
     if-nez v2, :cond_1
 
+    :goto_1
     move-wide v7, v5
 
-    goto :goto_1
+    move-wide v5, v0
+
+    goto :goto_2
 
     :cond_1
     iget-wide v5, p0, Lcom/google/android/exoplayer2/source/chunk/ContainerMediaChunk;->sampleOffsetUs:J
 
-    sub-long/2addr v7, v5
+    sub-long v5, v7, v5
 
-    :goto_1
-    move-wide v5, v0
+    goto :goto_1
 
+    :goto_2
     invoke-interface/range {v3 .. v8}, Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;->init(Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor$TrackOutputProvider;JJ)V
 
     :cond_2
@@ -162,7 +163,7 @@
 
     move-result-object v0
 
-    new-instance v7, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;
+    new-instance v1, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/source/chunk/Chunk;->dataSource:Lcom/google/android/exoplayer2/upstream/StatsDataSource;
 
@@ -172,13 +173,11 @@
 
     move-result-wide v5
 
-    move-object v1, v7
-
     invoke-direct/range {v1 .. v6}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;-><init>(Lcom/google/android/exoplayer2/upstream/DataReader;JJ)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    :goto_2
+    :goto_3
     :try_start_1
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/source/chunk/ContainerMediaChunk;->loadCanceled:Z
 
@@ -186,7 +185,7 @@
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/source/chunk/ContainerMediaChunk;->chunkExtractor:Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;
 
-    invoke-interface {v0, v7}, Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;->read(Lcom/google/android/exoplayer2/extractor/ExtractorInput;)Z
+    invoke-interface {v0, v1}, Lcom/google/android/exoplayer2/source/chunk/ChunkExtractor;->read(Lcom/google/android/exoplayer2/extractor/ExtractorInput;)Z
 
     move-result v0
     :try_end_1
@@ -194,16 +193,16 @@
 
     if-eqz v0, :cond_3
 
-    goto :goto_2
+    goto :goto_3
 
     :catchall_0
     move-exception v0
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_3
     :try_start_2
-    invoke-interface {v7}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPosition()J
+    invoke-interface {v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPosition()J
 
     move-result-wide v0
 
@@ -232,11 +231,11 @@
     :catchall_1
     move-exception v0
 
-    goto :goto_4
+    goto :goto_5
 
-    :goto_3
+    :goto_4
     :try_start_3
-    invoke-interface {v7}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPosition()J
+    invoke-interface {v1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getPosition()J
 
     move-result-wide v1
 
@@ -252,7 +251,7 @@
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    :goto_4
+    :goto_5
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/chunk/Chunk;->dataSource:Lcom/google/android/exoplayer2/upstream/StatsDataSource;
 
     invoke-static {p0}, Lcom/google/android/exoplayer2/upstream/DataSourceUtil;->closeQuietly(Lcom/google/android/exoplayer2/upstream/DataSource;)V

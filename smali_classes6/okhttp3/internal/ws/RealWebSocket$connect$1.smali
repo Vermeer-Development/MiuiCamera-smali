@@ -27,7 +27,7 @@
         "call",
         "Lokhttp3/Response;",
         "response",
-        "Lkf/A;",
+        "Lnf/x;",
         "onResponse",
         "(Lokhttp3/Call;Lokhttp3/Response;)V",
         "Ljava/io/IOException;",
@@ -148,7 +148,7 @@
 
     invoke-virtual {v1}, Ljava/util/ArrayDeque;->clear()V
 
-    const-string/jumbo v1, "unexpected Sec-WebSocket-Extensions in response header"
+    const-string v1, "unexpected Sec-WebSocket-Extensions in response header"
 
     const/16 v2, 0x3f2
 
@@ -218,7 +218,7 @@
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p1
@@ -229,7 +229,6 @@
 
     invoke-virtual {p0, p1, p2}, Lokhttp3/internal/ws/RealWebSocket;->failWebSocket(Ljava/lang/Exception;Lokhttp3/Response;)V
 
-    :goto_1
     return-void
 
     :catch_1
@@ -237,12 +236,12 @@
 
     if-nez p1, :cond_1
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_1
     invoke-virtual {p1}, Lokhttp3/internal/connection/Exchange;->webSocketUpgradeFailed()V
 
-    :goto_2
+    :goto_1
     iget-object p0, p0, Lokhttp3/internal/ws/RealWebSocket$connect$1;->this$0:Lokhttp3/internal/ws/RealWebSocket;
 
     invoke-virtual {p0, v0, p2}, Lokhttp3/internal/ws/RealWebSocket;->failWebSocket(Ljava/lang/Exception;Lokhttp3/Response;)V

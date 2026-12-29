@@ -152,9 +152,11 @@
     goto :goto_0
 
     :cond_0
-    move v0, p0
+    return p0
 
-    goto :goto_0
+    :cond_1
+    :goto_0
+    return v0
 
     :catch_0
     move-exception p0
@@ -180,8 +182,6 @@
 
     invoke-static {v1, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_1
-    :goto_0
     return v0
 .end method
 
@@ -411,7 +411,7 @@
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
 
-    goto :goto_5
+    return-void
 
     :catch_1
     move-exception p0
@@ -611,7 +611,7 @@
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 56
-    invoke-static {p0, p1, v0}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, v0}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return-wide p4
 .end method
@@ -660,7 +660,7 @@
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 38
-    invoke-static {p0, p1, v0}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, v0}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return p4
 .end method
@@ -709,7 +709,7 @@
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 47
-    invoke-static {p0, p1, v0}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, v0}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return-wide p4
 .end method
@@ -881,7 +881,7 @@
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 89
-    invoke-static {p0, p1, v1}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, v1}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     .line 90
     :cond_7
@@ -936,7 +936,7 @@
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 29
-    invoke-static {p0, p1, v0}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, v0}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return-object p4
 .end method
@@ -961,7 +961,7 @@
 
     if-eqz v1, :cond_0
 
-    goto :goto_3
+    goto :goto_2
 
     .line 62
     :cond_0
@@ -1049,15 +1049,14 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-object v1
 
     :catch_0
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_1
-    :goto_1
     return-object v1
 
     :cond_2
@@ -1066,7 +1065,7 @@
     goto :goto_0
 
     .line 71
-    :goto_2
+    :goto_1
     new-instance p1, Ljava/lang/StringBuilder;
 
     const-string p2, "getEventConfig error: "
@@ -1074,10 +1073,10 @@
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 72
-    invoke-static {p0, p1, v0}, LA/c0;->k(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, v0}, LC/g2;->k(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_3
-    :goto_3
+    :goto_2
     return-object v2
 .end method
 
@@ -1286,7 +1285,7 @@
     invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 20
-    invoke-static {p0, p1, v0}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, v0}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return p4
 .end method
@@ -1368,7 +1367,7 @@
     const-string p2, "ConfigDbManager"
 
     .line 37
-    invoke-static {p0, p1, p2}, LA/Y;->i(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2}, LAc/u;->g(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_0
     const/4 p0, 0x0
@@ -1470,7 +1469,7 @@
 
     const-string v0, "ConfigDbManager"
 
-    invoke-static {p0, p1, v0}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, v0}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_0
     return v1
@@ -1522,7 +1521,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v2, v1}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {v0, v2, v1}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :goto_0
     iget-object p0, p0, Lcom/xiaomi/onetrack/b/h;->d:Ljava/util/concurrent/ConcurrentHashMap;
@@ -1557,7 +1556,9 @@
 
     invoke-virtual {p0, p1}, Lorg/json/JSONObject;->optJSONObject(Ljava/lang/String;)Lorg/json/JSONObject;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     return-object v0

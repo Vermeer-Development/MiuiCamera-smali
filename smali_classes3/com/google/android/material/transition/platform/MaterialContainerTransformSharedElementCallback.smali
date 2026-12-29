@@ -450,13 +450,12 @@
 
     invoke-direct {p0, p2}, Lcom/google/android/material/transition/platform/MaterialContainerTransformSharedElementCallback;->setUpEnterTransform(Landroid/view/Window;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2}, Lcom/google/android/material/transition/platform/MaterialContainerTransformSharedElementCallback;->setUpReturnTransform(Landroid/app/Activity;Landroid/view/Window;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

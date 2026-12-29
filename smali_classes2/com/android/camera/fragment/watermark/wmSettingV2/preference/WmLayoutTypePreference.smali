@@ -124,14 +124,14 @@
 
 .field public j:Ljava/lang/String;
 
-.field public k:LI2/a;
+.field public k:LK2/a;
 
 .field public l:Z
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 1
+    .locals 2
 
     .line 1
     const-string v0, "context"
@@ -140,13 +140,15 @@
 
     const/16 v0, 0xc
 
-    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    const/4 v1, 0x0
+
+    invoke-direct {p0, p1, p2, v0, v1}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 2
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .locals 0
 
     and-int/lit8 p3, p3, 0x2
 
@@ -154,18 +156,18 @@
 
     const/4 p2, 0x0
 
-    :cond_0
-    const p3, 0x7f04068e
-
-    const/4 v0, 0x0
-
     .line 2
-    const-string v1, "context"
+    :cond_0
+    const-string p3, "context"
 
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 p3, 0x0
+
+    const p4, 0x7f040690
 
     .line 3
-    invoke-direct {p0, p1, p2, v0, p3}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     const p2, 0x7f0609ca
 
@@ -223,7 +225,7 @@
 
 
 # virtual methods
-.method public final h(Lmiuix/visual/check/VisualCheckBox;IIZ)V
+.method public final g(Lmiuix/visual/check/VisualCheckBox;IIZ)V
     .locals 17
 
     move-object/from16 v0, p0
@@ -236,7 +238,7 @@
 
     invoke-direct {v3}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
     move-result-object v4
 
@@ -244,7 +246,7 @@
 
     invoke-static {v4, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v4}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v4}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v4
 
@@ -252,7 +254,7 @@
 
     invoke-virtual {v3, v5}, Landroid/graphics/drawable/GradientDrawable;->setShape(I)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
     move-result-object v6
 
@@ -522,7 +524,7 @@
     return-void
 .end method
 
-.method public final i(Lmiuix/visual/check/VisualCheckBox;Z)V
+.method public final h(Lmiuix/visual/check/VisualCheckBox;Z)V
     .locals 2
 
     const v0, 0x7f0b0475
@@ -555,12 +557,12 @@
 
     if-eqz p2, :cond_0
 
-    const p1, 0x7f080dda
+    const p1, 0x7f080dde
 
     goto :goto_0
 
     :cond_0
-    const p1, 0x7f080ddb
+    const p1, 0x7f080ddf
 
     :goto_0
     invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
@@ -573,7 +575,7 @@
 
     move-result-object p0
 
-    const p1, 0x7f140f1e
+    const p1, 0x7f141086
 
     invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -581,7 +583,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto/16 :goto_6
+    return-void
 
     :cond_1
     const-string v1, "center"
@@ -594,12 +596,12 @@
 
     if-eqz p2, :cond_2
 
-    const p1, 0x7f080dd8
+    const p1, 0x7f080ddc
 
     goto :goto_1
 
     :cond_2
-    const p1, 0x7f080dd9
+    const p1, 0x7f080ddd
 
     :goto_1
     invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
@@ -612,7 +614,7 @@
 
     move-result-object p0
 
-    const p1, 0x7f140f1d
+    const p1, 0x7f141085
 
     invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -620,7 +622,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto/16 :goto_6
+    return-void
 
     :cond_3
     const-string v1, "bottom"
@@ -633,12 +635,12 @@
 
     if-eqz p2, :cond_4
 
-    const p1, 0x7f080dd6
+    const p1, 0x7f080dda
 
     goto :goto_2
 
     :cond_4
-    const p1, 0x7f080dd7
+    const p1, 0x7f080ddb
 
     :goto_2
     invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
@@ -651,7 +653,7 @@
 
     move-result-object p0
 
-    const p1, 0x7f140f1c
+    const p1, 0x7f141084
 
     invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -659,7 +661,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto/16 :goto_6
+    return-void
 
     :cond_5
     const-string v1, "left"
@@ -672,12 +674,12 @@
 
     if-eqz p2, :cond_6
 
-    const p1, 0x7f080dd0
+    const p1, 0x7f080dd4
 
     goto :goto_3
 
     :cond_6
-    const p1, 0x7f080dd1
+    const p1, 0x7f080dd5
 
     :goto_3
     invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
@@ -690,7 +692,7 @@
 
     move-result-object p0
 
-    const p1, 0x7f140f18
+    const p1, 0x7f141080
 
     invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -698,7 +700,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_6
+    return-void
 
     :cond_7
     const-string v1, "middle"
@@ -711,12 +713,12 @@
 
     if-eqz p2, :cond_8
 
-    const p1, 0x7f080dd2
+    const p1, 0x7f080dd6
 
     goto :goto_4
 
     :cond_8
-    const p1, 0x7f080dd3
+    const p1, 0x7f080dd7
 
     :goto_4
     invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
@@ -729,7 +731,7 @@
 
     move-result-object p0
 
-    const p1, 0x7f140f19
+    const p1, 0x7f141081
 
     invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -737,7 +739,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_6
+    return-void
 
     :cond_9
     const-string v1, "right"
@@ -750,12 +752,12 @@
 
     if-eqz p2, :cond_a
 
-    const p1, 0x7f080dd4
+    const p1, 0x7f080dd8
 
     goto :goto_5
 
     :cond_a
-    const p1, 0x7f080dd5
+    const p1, 0x7f080dd9
 
     :goto_5
     invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageResource(I)V
@@ -768,7 +770,7 @@
 
     move-result-object p0
 
-    const p1, 0x7f140f1a
+    const p1, 0x7f141082
 
     invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -777,544 +779,549 @@
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
     :cond_b
-    :goto_6
     return-void
 .end method
 
 .method public final onBindViewHolder(Landroidx/preference/PreferenceViewHolder;)V
-    .locals 16
+    .locals 17
 
     move-object/from16 v0, p0
 
     move-object/from16 v1, p1
 
-    const/4 v2, 0x0
+    const/4 v2, 0x3
 
-    const/4 v3, 0x1
+    const/4 v3, 0x0
 
-    const-string v4, "holder"
+    const/4 v4, 0x1
 
-    invoke-static {v1, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v5, "holder"
+
+    invoke-static {v1, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-super/range {p0 .. p1}, Landroidx/preference/Preference;->onBindViewHolder(Landroidx/preference/PreferenceViewHolder;)V
 
-    iget-boolean v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->l:Z
+    iget-boolean v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->l:Z
 
-    if-eqz v4, :cond_0
+    if-eqz v5, :cond_0
 
-    return-void
+    goto/16 :goto_f
 
     :cond_0
-    iput-boolean v3, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->l:Z
+    iput-boolean v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->l:Z
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
 
-    move-result-object v4
+    move-result-object v5
 
-    if-nez v4, :cond_1
+    if-nez v5, :cond_1
 
     :goto_0
-    move v4, v3
+    move v5, v4
 
     goto :goto_3
 
     :cond_1
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v5}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v4}, Landroidx/preference/PreferenceGroup;->getPreferenceCount()I
+    invoke-virtual {v5}, Landroidx/preference/PreferenceGroup;->getPreferenceCount()I
 
-    move-result v4
+    move-result v5
 
-    move v5, v2
+    move v6, v3
 
     :goto_1
-    if-ge v5, v4, :cond_3
+    if-ge v6, v5, :cond_3
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
 
-    move-result-object v6
+    move-result-object v7
 
-    invoke-static {v6}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v7}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v6, v5}, Landroidx/preference/PreferenceGroup;->getPreference(I)Landroidx/preference/Preference;
+    invoke-virtual {v7, v6}, Landroidx/preference/PreferenceGroup;->getPreference(I)Landroidx/preference/Preference;
 
-    move-result-object v6
+    move-result-object v7
 
-    const-string v7, "getPreference(...)"
+    const-string v8, "getPreference(...)"
 
-    invoke-static {v6, v7}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, v8}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v6, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v7, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
-    move-result v6
+    move-result v7
 
-    if-eqz v6, :cond_2
+    if-eqz v7, :cond_2
 
     goto :goto_2
 
     :cond_2
-    add-int/2addr v5, v3
+    add-int/2addr v6, v4
 
     goto :goto_1
 
     :cond_3
-    const/4 v5, -0x1
+    const/4 v6, -0x1
 
     :goto_2
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getParent()Landroidx/preference/PreferenceGroup;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-static {v4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v5}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v4}, Landroidx/preference/PreferenceGroup;->getPreferenceCount()I
+    invoke-virtual {v5}, Landroidx/preference/PreferenceGroup;->getPreferenceCount()I
 
-    move-result v4
+    move-result v5
 
-    sub-int/2addr v4, v3
+    sub-int/2addr v5, v4
 
-    if-ne v5, v4, :cond_4
+    if-ne v6, v5, :cond_4
 
     goto :goto_0
 
     :cond_4
-    move v4, v2
+    move v5, v3
 
     :goto_3
-    const/4 v5, 0x4
+    const/4 v6, 0x4
 
-    const v6, 0x7f0b0263
+    const v7, 0x7f0b0263
 
-    if-eqz v4, :cond_5
+    if-eqz v5, :cond_5
 
-    invoke-virtual {v1, v6}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v1, v7}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {v4, v5}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v5, v6}, Landroid/view/View;->setVisibility(I)V
 
     :cond_5
-    sget-object v4, Lx9/H;->a:Lx9/H;
+    sget-object v5, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v4}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v5}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
-    move-result-object v4
+    move-result-object v5
 
-    if-eqz v4, :cond_8
+    if-eqz v5, :cond_8
 
-    invoke-virtual {v4}, Lcom/xiaomi/cam/watermark/b;->o()LHc/a;
+    invoke-virtual {v5}, Lcom/xiaomi/cam/watermark/b;->p()LJc/a;
 
-    move-result-object v4
+    move-result-object v5
 
-    iget-object v4, v4, LHc/a;->b:LKc/e;
+    invoke-virtual {v5}, LJc/a;->x()LMc/e;
 
-    iget-object v4, v4, LKc/e;->c:LLc/e;
+    move-result-object v5
 
-    if-eqz v4, :cond_8
+    iget-object v5, v5, LMc/e;->c:LNc/e;
 
-    iget-object v4, v4, LLc/e;->a:Ljava/util/LinkedHashMap;
+    if-eqz v5, :cond_8
 
-    if-eqz v4, :cond_8
+    iget-object v5, v5, LNc/e;->a:Ljava/util/LinkedHashMap;
 
-    invoke-virtual {v4}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
+    if-eqz v5, :cond_8
 
-    move-result-object v4
+    invoke-virtual {v5}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
 
-    invoke-interface {v4}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+    move-result-object v5
 
-    move-result-object v4
+    invoke-interface {v5}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v5
 
     :cond_6
     :goto_4
-    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v7
-
-    if-eqz v7, :cond_8
-
-    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v7
-
-    check-cast v7, Ljava/util/Map$Entry;
-
-    invoke-interface {v7}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    move-result-object v8
-
-    const-string v9, "orientation_vertical"
-
-    invoke-static {v8, v9}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v8
 
-    if-eqz v8, :cond_7
+    if-eqz v8, :cond_8
 
-    invoke-interface {v7}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v7
+    move-result-object v8
 
-    check-cast v7, LLc/e$a;
+    check-cast v8, Ljava/util/Map$Entry;
 
-    iget-object v7, v7, LLc/e$a;->b:Ljava/util/ArrayList;
+    invoke-interface {v8}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
-    if-eqz v7, :cond_6
+    move-result-object v9
 
-    iput-object v7, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->e:Ljava/util/ArrayList;
+    const-string v10, "orientation_vertical"
+
+    invoke-static {v9, v10}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_7
+
+    invoke-interface {v8}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v8
+
+    check-cast v8, LNc/e$a;
+
+    iget-object v8, v8, LNc/e$a;->b:Ljava/util/ArrayList;
+
+    if-eqz v8, :cond_6
+
+    iput-object v8, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->e:Ljava/util/ArrayList;
 
     goto :goto_4
 
     :cond_7
-    invoke-interface {v7}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    invoke-interface {v8}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v9
+
+    const-string v10, "orientation_horizontal"
+
+    invoke-static {v9, v10}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_6
+
+    invoke-interface {v8}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     move-result-object v8
 
-    const-string v9, "orientation_horizontal"
+    check-cast v8, LNc/e$a;
 
-    invoke-static {v8, v9}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v8
+    iget-object v8, v8, LNc/e$a;->b:Ljava/util/ArrayList;
 
     if-eqz v8, :cond_6
 
-    invoke-interface {v7}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    move-result-object v7
-
-    check-cast v7, LLc/e$a;
-
-    iget-object v7, v7, LLc/e$a;->b:Ljava/util/ArrayList;
-
-    if-eqz v7, :cond_6
-
-    iput-object v7, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->f:Ljava/util/ArrayList;
+    iput-object v8, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->f:Ljava/util/ArrayList;
 
     goto :goto_4
 
     :cond_8
-    iget-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->e:Ljava/util/ArrayList;
+    iget-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->e:Ljava/util/ArrayList;
 
-    invoke-interface {v4}, Ljava/util/Collection;->isEmpty()Z
+    invoke-virtual {v5}, Ljava/util/ArrayList;->isEmpty()Z
 
-    move-result v4
+    move-result v5
 
-    iget-object v7, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->c:Ljava/util/LinkedHashMap;
+    iget-object v8, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->c:Ljava/util/LinkedHashMap;
 
-    const/4 v8, 0x0
+    const-string v10, "null cannot be cast to non-null type miuix.visual.check.VisualCheckBox"
 
-    const-string v9, "null cannot be cast to non-null type miuix.visual.check.VisualCheckBox"
+    const v11, 0x7f0e0326
 
-    const v10, 0x7f0e0326
+    const-string v12, "null cannot be cast to non-null type miuix.visual.check.VisualCheckGroup"
 
-    const-string v11, "null cannot be cast to non-null type miuix.visual.check.VisualCheckGroup"
+    const-string v13, "checkVerticalGroup"
 
-    const-string v12, "checkVerticalGroup"
+    if-nez v5, :cond_b
 
-    if-nez v4, :cond_b
+    const v5, 0x7f0b0479
 
-    const v4, 0x7f0b0479
+    invoke-virtual {v1, v5}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
 
-    invoke-virtual {v1, v4}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
+    move-result-object v5
 
-    move-result-object v4
+    invoke-static {v5, v12}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v4, v11}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    check-cast v5, Lmiuix/visual/check/VisualCheckGroup;
 
-    check-cast v4, Lmiuix/visual/check/VisualCheckGroup;
+    iput-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->g:Lmiuix/visual/check/VisualCheckGroup;
 
-    iput-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->g:Lmiuix/visual/check/VisualCheckGroup;
+    invoke-virtual {v5, v3}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {v4, v2}, Landroid/view/View;->setVisibility(I)V
+    iget-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->e:Ljava/util/ArrayList;
 
-    iget-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->e:Ljava/util/ArrayList;
+    invoke-virtual {v5}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    invoke-interface {v4}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v4
+    move-result-object v5
 
     :goto_5
-    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v13
+    move-result v14
 
-    if-eqz v13, :cond_b
+    if-eqz v14, :cond_b
 
-    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v13
-
-    check-cast v13, Ljava/lang/String;
-
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v14
 
-    invoke-static {v14}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+    check-cast v14, Ljava/lang/String;
 
-    move-result-object v14
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
-    iget-object v15, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->g:Lmiuix/visual/check/VisualCheckGroup;
+    move-result-object v15
 
-    if-eqz v15, :cond_a
+    invoke-static {v15}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
-    invoke-virtual {v14, v10, v15, v2}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    move-result-object v15
 
-    move-result-object v14
+    const/16 v16, 0x0
 
-    invoke-static {v14, v9}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object v9, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->g:Lmiuix/visual/check/VisualCheckGroup;
 
-    check-cast v14, Lmiuix/visual/check/VisualCheckBox;
+    if-eqz v9, :cond_a
+
+    invoke-virtual {v15, v11, v9, v3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object v9
+
+    invoke-static {v9, v10}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast v9, Lmiuix/visual/check/VisualCheckBox;
 
     invoke-static {}, Landroid/view/View;->generateViewId()I
 
     move-result v15
 
-    invoke-virtual {v14, v15}, Landroid/view/View;->setId(I)V
+    invoke-virtual {v9, v15}, Landroid/view/View;->setId(I)V
 
-    invoke-virtual {v14, v13}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+    invoke-virtual {v9, v14}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    invoke-virtual {v14}, Landroid/view/View;->getId()I
+    invoke-virtual {v9}, Landroid/view/View;->getId()I
 
-    move-result v13
+    move-result v14
 
-    invoke-static {v13}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v14}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v13
+    move-result-object v14
 
-    invoke-interface {v7, v13, v14}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v8, v14, v9}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object v13, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->g:Lmiuix/visual/check/VisualCheckGroup;
+    iget-object v14, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->g:Lmiuix/visual/check/VisualCheckGroup;
 
-    if-eqz v13, :cond_9
+    if-eqz v14, :cond_9
 
-    invoke-virtual {v13, v14}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    invoke-virtual {v14, v9}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
     goto :goto_5
 
     :cond_9
-    invoke-static {v12}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-static {v13}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    throw v8
+    throw v16
 
     :cond_a
-    invoke-static {v12}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-static {v13}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    throw v8
+    throw v16
 
     :cond_b
-    iget-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->g:Lmiuix/visual/check/VisualCheckGroup;
+    const/16 v16, 0x0
 
-    const v13, 0x7f0b0473
+    iget-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->g:Lmiuix/visual/check/VisualCheckGroup;
 
-    if-nez v4, :cond_c
+    const v9, 0x7f0b0473
 
-    const v4, 0x7f0b01cb
+    if-nez v5, :cond_c
 
-    invoke-virtual {v1, v4}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
+    const v5, 0x7f0b01cb
 
-    move-result-object v4
+    invoke-virtual {v1, v5}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
+
+    move-result-object v5
 
     const-string v14, "null cannot be cast to non-null type androidx.constraintlayout.widget.ConstraintLayout"
 
-    invoke-static {v4, v14}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v14}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v4, Landroidx/constraintlayout/widget/ConstraintLayout;
+    check-cast v5, Landroidx/constraintlayout/widget/ConstraintLayout;
 
     new-instance v14, Landroidx/constraintlayout/widget/ConstraintSet;
 
     invoke-direct {v14}, Landroidx/constraintlayout/widget/ConstraintSet;-><init>()V
 
-    invoke-virtual {v14, v4}, Landroidx/constraintlayout/widget/ConstraintSet;->clone(Landroidx/constraintlayout/widget/ConstraintLayout;)V
+    invoke-virtual {v14, v5}, Landroidx/constraintlayout/widget/ConstraintSet;->clone(Landroidx/constraintlayout/widget/ConstraintLayout;)V
 
     const/4 v15, 0x6
 
-    invoke-virtual {v14, v13, v15, v2, v15}, Landroidx/constraintlayout/widget/ConstraintSet;->connect(IIII)V
+    invoke-virtual {v14, v9, v15, v3, v15}, Landroidx/constraintlayout/widget/ConstraintSet;->connect(IIII)V
 
     const/4 v15, 0x7
 
-    invoke-virtual {v14, v13, v15}, Landroidx/constraintlayout/widget/ConstraintSet;->clear(II)V
+    invoke-virtual {v14, v9, v15}, Landroidx/constraintlayout/widget/ConstraintSet;->clear(II)V
 
-    const/4 v15, 0x3
+    invoke-virtual {v14, v7, v2, v9, v6}, Landroidx/constraintlayout/widget/ConstraintSet;->connect(IIII)V
 
-    invoke-virtual {v14, v6, v15, v13, v5}, Landroidx/constraintlayout/widget/ConstraintSet;->connect(IIII)V
-
-    invoke-virtual {v14, v4}, Landroidx/constraintlayout/widget/ConstraintSet;->applyTo(Landroidx/constraintlayout/widget/ConstraintLayout;)V
+    invoke-virtual {v14, v5}, Landroidx/constraintlayout/widget/ConstraintSet;->applyTo(Landroidx/constraintlayout/widget/ConstraintLayout;)V
 
     :cond_c
-    iget-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->f:Ljava/util/ArrayList;
+    iget-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->f:Ljava/util/ArrayList;
 
-    invoke-interface {v4}, Ljava/util/Collection;->isEmpty()Z
+    invoke-virtual {v5}, Ljava/util/ArrayList;->isEmpty()Z
 
-    move-result v4
+    move-result v5
 
-    iget-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->d:Ljava/util/LinkedHashMap;
+    iget-object v6, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->d:Ljava/util/LinkedHashMap;
 
-    const-string v6, "checkHorizontalGroup"
+    const-string v7, "checkHorizontalGroup"
 
-    if-nez v4, :cond_f
+    if-nez v5, :cond_f
 
-    invoke-virtual {v1, v13}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
+    invoke-virtual {v1, v9}, Landroidx/preference/PreferenceViewHolder;->findViewById(I)Landroid/view/View;
 
     move-result-object v1
 
-    invoke-static {v1, v11}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v12}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     check-cast v1, Lmiuix/visual/check/VisualCheckGroup;
 
     iput-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h:Lmiuix/visual/check/VisualCheckGroup;
 
-    invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
+    invoke-virtual {v1, v3}, Landroid/view/View;->setVisibility(I)V
 
     iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->f:Ljava/util/ArrayList;
 
-    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object v1
 
     :goto_6
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v4
+    move-result v5
 
-    if-eqz v4, :cond_f
+    if-eqz v5, :cond_f
 
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v5
 
-    check-cast v4, Ljava/lang/String;
+    check-cast v5, Ljava/lang/String;
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroidx/preference/Preference;->getContext()Landroid/content/Context;
 
-    move-result-object v11
+    move-result-object v9
 
-    invoke-static {v11}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+    invoke-static {v9}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
-    move-result-object v11
+    move-result-object v9
 
-    iget-object v13, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h:Lmiuix/visual/check/VisualCheckGroup;
+    iget-object v12, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h:Lmiuix/visual/check/VisualCheckGroup;
 
-    if-eqz v13, :cond_e
+    if-eqz v12, :cond_e
 
-    invoke-virtual {v11, v10, v13, v2}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-virtual {v9, v11, v12, v3}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
-    move-result-object v11
+    move-result-object v9
 
-    invoke-static {v11, v9}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, v10}, Lkotlin/jvm/internal/l;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v11, Lmiuix/visual/check/VisualCheckBox;
+    check-cast v9, Lmiuix/visual/check/VisualCheckBox;
 
     invoke-static {}, Landroid/view/View;->generateViewId()I
 
-    move-result v13
+    move-result v12
 
-    invoke-virtual {v11, v13}, Landroid/view/View;->setId(I)V
+    invoke-virtual {v9, v12}, Landroid/view/View;->setId(I)V
 
-    invoke-virtual {v11, v4}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+    invoke-virtual {v9, v5}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    invoke-virtual {v11}, Landroid/view/View;->getId()I
+    invoke-virtual {v9}, Landroid/view/View;->getId()I
 
-    move-result v4
+    move-result v5
 
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-interface {v5, v4, v11}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v6, v5, v9}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h:Lmiuix/visual/check/VisualCheckGroup;
+    iget-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h:Lmiuix/visual/check/VisualCheckGroup;
 
-    if-eqz v4, :cond_d
+    if-eqz v5, :cond_d
 
-    invoke-virtual {v4, v11}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    invoke-virtual {v5, v9}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
     goto :goto_6
 
     :cond_d
-    invoke-static {v6}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    throw v8
+    throw v16
 
     :cond_e
-    invoke-static {v6}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    throw v8
+    throw v16
 
     :cond_f
-    sget-object v1, Lx9/H;->a:Lx9/H;
+    sget-object v1, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v1}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v1}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v1
 
     if-eqz v1, :cond_10
 
-    iget-object v1, v1, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
+
+    move-result-object v1
 
     goto :goto_7
 
     :cond_10
-    move-object v1, v8
+    move-object/from16 v1, v16
 
     :goto_7
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v1}, Lx9/M;->k()Ljava/lang/String;
+    invoke-virtual {v1}, Ly9/M;->j()Ljava/lang/String;
 
     move-result-object v1
 
     if-eqz v1, :cond_14
 
-    const-string v4, "_"
+    const-string v5, "_"
 
-    invoke-static {v1, v4, v2}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {v1, v5, v3}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
-    move-result v4
+    move-result v5
 
-    if-eqz v4, :cond_11
+    if-eqz v5, :cond_11
 
-    const/16 v4, 0x5f
+    const/16 v5, 0x5f
 
-    new-array v9, v3, [C
+    new-array v9, v4, [C
 
-    aput-char v4, v9, v2
+    aput-char v5, v9, v3
 
-    invoke-static {v1, v9}, LQg/p;->Z(Ljava/lang/CharSequence;[C)Ljava/util/List;
-
-    move-result-object v9
-
-    invoke-interface {v9, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-static {v1, v9}, LTg/p;->O(Ljava/lang/CharSequence;[C)Ljava/util/List;
 
     move-result-object v9
 
-    new-array v10, v3, [C
+    invoke-interface {v9, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    aput-char v4, v10, v2
+    move-result-object v9
 
-    invoke-static {v1, v10}, LQg/p;->Z(Ljava/lang/CharSequence;[C)Ljava/util/List;
+    new-array v10, v4, [C
+
+    aput-char v5, v10, v3
+
+    invoke-static {v1, v10}, LTg/p;->O(Ljava/lang/CharSequence;[C)Ljava/util/List;
 
     move-result-object v1
 
-    invoke-interface {v1, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v1, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v1
 
     goto :goto_9
 
     :cond_11
-    iget-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->e:Ljava/util/ArrayList;
+    iget-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->e:Ljava/util/ArrayList;
 
-    invoke-virtual {v4}, Ljava/util/ArrayList;->isEmpty()Z
+    invoke-virtual {v5}, Ljava/util/ArrayList;->isEmpty()Z
 
-    move-result v4
+    move-result v5
 
-    if-eqz v4, :cond_12
+    if-eqz v5, :cond_12
 
-    move-object v9, v8
+    move-object/from16 v9, v16
 
     goto :goto_8
 
@@ -1322,114 +1329,114 @@
     move-object v9, v1
 
     :goto_8
-    iget-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->f:Ljava/util/ArrayList;
+    iget-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->f:Ljava/util/ArrayList;
 
-    invoke-virtual {v4}, Ljava/util/ArrayList;->isEmpty()Z
+    invoke-virtual {v5}, Ljava/util/ArrayList;->isEmpty()Z
 
-    move-result v4
+    move-result v5
 
-    if-eqz v4, :cond_13
+    if-eqz v5, :cond_13
 
-    move-object v1, v8
+    move-object/from16 v1, v16
 
     :cond_13
     :goto_9
-    move-object v4, v9
+    move-object v5, v9
 
-    check-cast v4, Ljava/lang/String;
+    check-cast v5, Ljava/lang/String;
 
-    iput-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->i:Ljava/lang/String;
+    iput-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->i:Ljava/lang/String;
 
-    move-object v4, v1
+    move-object v5, v1
 
-    check-cast v4, Ljava/lang/String;
+    check-cast v5, Ljava/lang/String;
 
-    iput-object v4, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->j:Ljava/lang/String;
+    iput-object v5, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->j:Ljava/lang/String;
 
     goto :goto_a
 
     :cond_14
-    move-object v1, v8
+    move-object/from16 v1, v16
 
     move-object v9, v1
 
     :goto_a
-    new-instance v4, Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
     const-string v10, "initReferenceCheckState->verticalType:"
 
-    invoke-direct {v4, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v10}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v4, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     const-string v10, ",horizontalType:"
 
-    invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v5
 
-    new-array v10, v2, [Ljava/lang/Object;
+    new-array v10, v3, [Ljava/lang/Object;
 
     const-string v11, "WmLayoutTypePreference"
 
-    invoke-static {v11, v4, v10}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v11, v5, v10}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {v7}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
+    invoke-virtual {v8}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
 
-    move-result-object v4
+    move-result-object v5
 
     const-string v10, "<get-entries>(...)"
 
-    invoke-static {v4, v10}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v10}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v4}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v5}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
-    move-result-object v4
+    move-result-object v5
 
-    check-cast v4, Ljava/lang/Iterable;
+    check-cast v5, Ljava/lang/Iterable;
 
-    invoke-static {v4}, Llf/t;->s0(Ljava/lang/Iterable;)LPg/p;
+    invoke-static {v5}, Lof/u;->u0(Ljava/lang/Iterable;)Lof/A;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {v4}, LPg/p;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v5}, Lof/A;->iterator()Ljava/util/Iterator;
 
-    move-result-object v4
+    move-result-object v5
 
     :goto_b
-    move-object v11, v4
+    move-object v11, v5
 
-    check-cast v11, Llf/z;
+    check-cast v11, Lof/B;
 
-    iget-object v13, v11, Llf/z;->a:Ljava/util/Iterator;
+    iget-object v12, v11, Lof/B;->a:Ljava/util/Iterator;
 
-    invoke-interface {v13}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v12}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v13
+    move-result v12
 
     const-string v14, "component2(...)"
 
     const-string v15, "<get-value>(...)"
 
-    if-eqz v13, :cond_16
+    if-eqz v12, :cond_16
 
-    invoke-virtual {v11}, Llf/z;->next()Ljava/lang/Object;
+    invoke-virtual {v11}, Lof/B;->next()Ljava/lang/Object;
 
     move-result-object v11
 
-    check-cast v11, Llf/y;
+    check-cast v11, Lof/z;
 
-    iget-object v13, v11, Llf/y;->b:Ljava/lang/Object;
+    iget-object v12, v11, Lof/z;->b:Ljava/lang/Object;
 
-    invoke-static {v13, v14}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v12, v14}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v13, Ljava/util/Map$Entry;
+    check-cast v12, Ljava/util/Map$Entry;
 
-    invoke-interface {v13}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    invoke-interface {v12}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     move-result-object v14
 
@@ -1443,19 +1450,19 @@
 
     move-result v14
 
-    iget v11, v11, Llf/y;->a:I
+    iget v11, v11, Lof/z;->a:I
 
     if-eqz v14, :cond_15
 
-    invoke-interface {v13}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    invoke-interface {v12}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     move-result-object v14
 
     check-cast v14, Lmiuix/visual/check/VisualCheckBox;
 
-    invoke-virtual {v14, v3}, Lmiuix/visual/check/VisualCheckBox;->setChecked(Z)V
+    invoke-virtual {v14, v4}, Lmiuix/visual/check/VisualCheckBox;->setChecked(Z)V
 
-    invoke-interface {v13}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    invoke-interface {v12}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     move-result-object v14
 
@@ -1463,89 +1470,89 @@
 
     check-cast v14, Lmiuix/visual/check/VisualCheckBox;
 
-    invoke-virtual {v7}, Ljava/util/AbstractMap;->size()I
+    invoke-virtual {v8}, Ljava/util/AbstractMap;->size()I
 
-    move-result v8
+    move-result v2
 
-    invoke-virtual {v0, v14, v8, v11, v3}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h(Lmiuix/visual/check/VisualCheckBox;IIZ)V
+    invoke-virtual {v0, v14, v2, v11, v4}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->g(Lmiuix/visual/check/VisualCheckBox;IIZ)V
 
-    invoke-interface {v13}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    invoke-interface {v12}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
-    move-result-object v8
+    move-result-object v2
 
-    invoke-static {v8, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v8, Lmiuix/visual/check/VisualCheckBox;
+    check-cast v2, Lmiuix/visual/check/VisualCheckBox;
 
-    invoke-virtual {v0, v8, v3}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->i(Lmiuix/visual/check/VisualCheckBox;Z)V
+    invoke-virtual {v0, v2, v4}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h(Lmiuix/visual/check/VisualCheckBox;Z)V
 
     goto :goto_c
 
     :cond_15
-    invoke-interface {v13}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    invoke-interface {v12}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
-    move-result-object v8
+    move-result-object v2
 
-    check-cast v8, Lmiuix/visual/check/VisualCheckBox;
+    check-cast v2, Lmiuix/visual/check/VisualCheckBox;
 
-    invoke-virtual {v8, v2}, Lmiuix/visual/check/VisualCheckBox;->setChecked(Z)V
+    invoke-virtual {v2, v3}, Lmiuix/visual/check/VisualCheckBox;->setChecked(Z)V
 
-    invoke-interface {v13}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    invoke-interface {v12}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
-    move-result-object v8
+    move-result-object v2
 
-    invoke-static {v8, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v8, Lmiuix/visual/check/VisualCheckBox;
+    check-cast v2, Lmiuix/visual/check/VisualCheckBox;
 
-    invoke-virtual {v7}, Ljava/util/AbstractMap;->size()I
+    invoke-virtual {v8}, Ljava/util/AbstractMap;->size()I
 
     move-result v14
 
-    invoke-virtual {v0, v8, v14, v11, v2}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h(Lmiuix/visual/check/VisualCheckBox;IIZ)V
+    invoke-virtual {v0, v2, v14, v11, v3}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->g(Lmiuix/visual/check/VisualCheckBox;IIZ)V
 
-    invoke-interface {v13}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    invoke-interface {v12}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
-    move-result-object v8
+    move-result-object v2
 
-    invoke-static {v8, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v8, Lmiuix/visual/check/VisualCheckBox;
+    check-cast v2, Lmiuix/visual/check/VisualCheckBox;
 
-    invoke-virtual {v0, v8, v2}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->i(Lmiuix/visual/check/VisualCheckBox;Z)V
+    invoke-virtual {v0, v2, v3}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h(Lmiuix/visual/check/VisualCheckBox;Z)V
 
     :goto_c
-    const/4 v8, 0x0
+    const/4 v2, 0x3
 
     goto :goto_b
 
     :cond_16
-    invoke-virtual {v5}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
+    invoke-virtual {v6}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
 
-    move-result-object v4
+    move-result-object v2
 
-    invoke-static {v4, v10}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v10}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v4}, Llf/t;->n0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v2}, Lof/u;->p0(Ljava/lang/Iterable;)Ljava/util/List;
 
-    move-result-object v4
+    move-result-object v2
 
-    check-cast v4, Ljava/lang/Iterable;
+    check-cast v2, Ljava/lang/Iterable;
 
-    invoke-static {v4}, Llf/t;->s0(Ljava/lang/Iterable;)LPg/p;
+    invoke-static {v2}, Lof/u;->u0(Ljava/lang/Iterable;)Lof/A;
 
-    move-result-object v4
+    move-result-object v2
 
-    invoke-virtual {v4}, LPg/p;->iterator()Ljava/util/Iterator;
+    invoke-virtual {v2}, Lof/A;->iterator()Ljava/util/Iterator;
 
-    move-result-object v4
+    move-result-object v2
 
     :goto_d
-    move-object v7, v4
+    move-object v5, v2
 
-    check-cast v7, Llf/z;
+    check-cast v5, Lof/B;
 
-    iget-object v8, v7, Llf/z;->a:Ljava/util/Iterator;
+    iget-object v8, v5, Lof/B;->a:Ljava/util/Iterator;
 
     invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
 
@@ -1553,13 +1560,13 @@
 
     if-eqz v8, :cond_18
 
-    invoke-virtual {v7}, Llf/z;->next()Ljava/lang/Object;
+    invoke-virtual {v5}, Lof/B;->next()Ljava/lang/Object;
 
-    move-result-object v7
+    move-result-object v5
 
-    check-cast v7, Llf/y;
+    check-cast v5, Lof/z;
 
-    iget-object v8, v7, Llf/y;->b:Ljava/lang/Object;
+    iget-object v8, v5, Lof/z;->b:Ljava/lang/Object;
 
     invoke-static {v8, v14}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1579,10 +1586,45 @@
 
     move-result v9
 
-    iget v7, v7, Llf/y;->a:I
+    iget v5, v5, Lof/z;->a:I
 
     if-eqz v9, :cond_17
 
+    invoke-interface {v8}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v9
+
+    check-cast v9, Lmiuix/visual/check/VisualCheckBox;
+
+    invoke-virtual {v9, v4}, Lmiuix/visual/check/VisualCheckBox;->setChecked(Z)V
+
+    invoke-interface {v8}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v9
+
+    invoke-static {v9, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast v9, Lmiuix/visual/check/VisualCheckBox;
+
+    invoke-virtual {v6}, Ljava/util/AbstractMap;->size()I
+
+    move-result v10
+
+    invoke-virtual {v0, v9, v10, v5, v4}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->g(Lmiuix/visual/check/VisualCheckBox;IIZ)V
+
+    invoke-interface {v8}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v5
+
+    invoke-static {v5, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast v5, Lmiuix/visual/check/VisualCheckBox;
+
+    invoke-virtual {v0, v5, v4}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h(Lmiuix/visual/check/VisualCheckBox;Z)V
+
+    goto :goto_d
+
+    :cond_17
     invoke-interface {v8}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     move-result-object v9
@@ -1599,63 +1641,28 @@
 
     check-cast v9, Lmiuix/visual/check/VisualCheckBox;
 
-    invoke-virtual {v5}, Ljava/util/AbstractMap;->size()I
+    invoke-virtual {v6}, Ljava/util/AbstractMap;->size()I
 
     move-result v10
 
-    invoke-virtual {v0, v9, v10, v7, v3}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h(Lmiuix/visual/check/VisualCheckBox;IIZ)V
+    invoke-virtual {v0, v9, v10, v5, v3}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->g(Lmiuix/visual/check/VisualCheckBox;IIZ)V
 
     invoke-interface {v8}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
-    move-result-object v7
+    move-result-object v5
 
-    invoke-static {v7, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v7, Lmiuix/visual/check/VisualCheckBox;
+    check-cast v5, Lmiuix/visual/check/VisualCheckBox;
 
-    invoke-virtual {v0, v7, v3}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->i(Lmiuix/visual/check/VisualCheckBox;Z)V
-
-    goto :goto_d
-
-    :cond_17
-    invoke-interface {v8}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    move-result-object v9
-
-    check-cast v9, Lmiuix/visual/check/VisualCheckBox;
-
-    invoke-virtual {v9, v2}, Lmiuix/visual/check/VisualCheckBox;->setChecked(Z)V
-
-    invoke-interface {v8}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    move-result-object v9
-
-    invoke-static {v9, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    check-cast v9, Lmiuix/visual/check/VisualCheckBox;
-
-    invoke-virtual {v5}, Ljava/util/AbstractMap;->size()I
-
-    move-result v10
-
-    invoke-virtual {v0, v9, v10, v7, v2}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h(Lmiuix/visual/check/VisualCheckBox;IIZ)V
-
-    invoke-interface {v8}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    move-result-object v7
-
-    invoke-static {v7, v15}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    check-cast v7, Lmiuix/visual/check/VisualCheckBox;
-
-    invoke-virtual {v0, v7, v2}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->i(Lmiuix/visual/check/VisualCheckBox;Z)V
+    invoke-virtual {v0, v5, v3}, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->h(Lmiuix/visual/check/VisualCheckBox;Z)V
 
     goto :goto_d
 
     :cond_18
     iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->e:Ljava/util/ArrayList;
 
-    invoke-interface {v1}, Ljava/util/Collection;->isEmpty()Z
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
 
     move-result v1
 
@@ -1665,26 +1672,26 @@
 
     if-eqz v1, :cond_19
 
-    new-instance v2, LEa/b;
+    new-instance v2, LAc/g;
 
-    invoke-direct {v2, v0, v3}, LEa/b;-><init>(Ljava/lang/Object;I)V
+    const/4 v3, 0x3
+
+    invoke-direct {v2, v0, v3}, LAc/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Lmiuix/visual/check/VisualCheckGroup;->setOnCheckedChangeListener(Lmiuix/visual/check/VisualCheckGroup$b;)V
 
     goto :goto_e
 
     :cond_19
-    invoke-static {v12}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-static {v13}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    const/4 v0, 0x0
-
-    throw v0
+    throw v16
 
     :cond_1a
     :goto_e
     iget-object v1, v0, Lcom/android/camera/fragment/watermark/wmSettingV2/preference/WmLayoutTypePreference;->f:Ljava/util/ArrayList;
 
-    invoke-interface {v1}, Ljava/util/Collection;->isEmpty()Z
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
 
     move-result v1
 
@@ -1694,20 +1701,20 @@
 
     if-eqz v1, :cond_1b
 
-    new-instance v2, LL2/h;
+    new-instance v2, LAc/h;
 
-    invoke-direct {v2, v0}, LL2/h;-><init>(Ljava/lang/Object;)V
+    const/4 v3, 0x3
+
+    invoke-direct {v2, v0, v3}, LAc/h;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Lmiuix/visual/check/VisualCheckGroup;->setOnCheckedChangeListener(Lmiuix/visual/check/VisualCheckGroup$b;)V
 
-    goto :goto_f
+    return-void
 
     :cond_1b
-    invoke-static {v6}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    invoke-static {v7}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
 
-    const/4 v0, 0x0
-
-    throw v0
+    throw v16
 
     :cond_1c
     :goto_f

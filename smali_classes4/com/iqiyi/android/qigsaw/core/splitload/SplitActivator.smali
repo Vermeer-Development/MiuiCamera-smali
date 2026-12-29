@@ -71,7 +71,9 @@
 
     if-eqz p0, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :catchall_0
     :cond_0
@@ -108,7 +110,7 @@
     :catchall_0
     move-exception p1
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_0
     :goto_0
@@ -136,19 +138,19 @@
 
     const/4 v2, 0x0
 
-    new-array v2, v2, [Ljava/lang/Class;
+    new-array v3, v2, [Ljava/lang/Class;
 
-    invoke-static {p1, p2, v2}, Lcom/iqiyi/android/qigsaw/core/splitload/HiddenApiReflection;->findMethod(Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-static {p1, p2, v3}, Lcom/iqiyi/android/qigsaw/core/splitload/HiddenApiReflection;->findMethod(Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object p1
 
-    const/4 p2, 0x0
+    new-array p2, v2, [Ljava/lang/Object;
 
     invoke-virtual {p1, v1, p2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    goto :goto_1
+    return-void
 
     :catchall_1
     move-exception p1
@@ -173,7 +175,6 @@
     throw p0
 
     :cond_2
-    :goto_1
     return-void
 
     :catch_0
@@ -187,7 +188,7 @@
 
     throw p1
 
-    :goto_2
+    :goto_1
     invoke-direct {p0}, Lcom/iqiyi/android/qigsaw/core/splitload/SplitActivator;->debuggable()Z
 
     move-result p0

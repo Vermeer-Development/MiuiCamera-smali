@@ -81,7 +81,7 @@
 
     invoke-virtual {p0, v0}, Lcom/faceunity/core/model/BaseSingleModel;->setHasLoaded$lib_core_release(Z)V
 
-    new-instance v0, Lcom/faceunity/core/entity/FUFeaturesData;
+    new-instance v1, Lcom/faceunity/core/entity/FUFeaturesData;
 
     invoke-virtual {p0}, Lcom/faceunity/core/model/BaseSingleModel;->getMModelId$lib_core_release()J
 
@@ -103,11 +103,9 @@
 
     const/4 v7, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v10}, Lcom/faceunity/core/entity/FUFeaturesData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public final getControlBundle()Lcom/faceunity/core/entity/FUBundleData;

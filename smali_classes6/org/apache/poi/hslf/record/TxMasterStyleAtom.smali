@@ -52,14 +52,13 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    :goto_0
     return-void
 .end method
 
@@ -189,7 +188,7 @@
 .end method
 
 .method public getParagraphProps(II)[Lorg/apache/poi/hslf/model/textproperties/TextProp;
-    .locals 17
+    .locals 18
 
     const/4 v0, 0x4
 
@@ -262,7 +261,7 @@
 
     const/16 v12, 0x2000
 
-    const-string/jumbo v13, "spacebefore"
+    const-string v13, "spacebefore"
 
     invoke-direct {v11, v2, v12, v13}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
 
@@ -270,7 +269,7 @@
 
     const/16 v13, 0x4000
 
-    const-string/jumbo v14, "spaceafter"
+    const-string v14, "spaceafter"
 
     invoke-direct {v12, v2, v13, v14}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
 
@@ -278,7 +277,7 @@
 
     const v14, 0x8000
 
-    const-string/jumbo v15, "text.offset"
+    const-string v15, "text.offset"
 
     invoke-direct {v13, v2, v14, v15}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
 
@@ -286,25 +285,29 @@
 
     const/high16 v15, 0x10000
 
-    const-string v3, "bullet.offset"
+    move/from16 p0, v0
 
-    invoke-direct {v14, v2, v15, v3}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+    const-string v0, "bullet.offset"
 
-    new-instance v3, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+    invoke-direct {v14, v2, v15, v0}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
     const/high16 v15, 0x20000
 
-    const-string v0, "defaulttab"
+    move/from16 v16, v3
 
-    invoke-direct {v3, v2, v15, v0}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+    const-string v3, "defaulttab"
 
-    new-instance v0, Lorg/apache/poi/hslf/model/textproperties/TextProp;
+    invoke-direct {v0, v2, v15, v3}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+
+    new-instance v3, Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
     const/high16 v15, 0x40000
 
     const-string v1, "para_unknown_2"
 
-    invoke-direct {v0, v2, v15, v1}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
+    invoke-direct {v3, v2, v15, v1}, Lorg/apache/poi/hslf/model/textproperties/TextProp;-><init>(IILjava/lang/String;)V
 
     new-instance v1, Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
@@ -330,7 +333,7 @@
 
     const/high16 v15, 0x200000
 
-    move-object/from16 v16, v0
+    move-object/from16 v17, v0
 
     const-string v0, "para_unknown_5"
 
@@ -354,13 +357,9 @@
 
     aput-object v7, v0, v2
 
-    const/4 v2, 0x4
+    aput-object v8, v0, p0
 
-    aput-object v8, v0, v2
-
-    const/4 v2, 0x5
-
-    aput-object v9, v0, v2
+    aput-object v9, v0, v16
 
     const/4 v2, 0x6
 
@@ -384,11 +383,11 @@
 
     const/16 v2, 0xb
 
-    aput-object v3, v0, v2
+    aput-object p1, v0, v2
 
     const/16 v2, 0xc
 
-    aput-object p1, v0, v2
+    aput-object v3, v0, v2
 
     const/16 v2, 0xd
 
@@ -396,7 +395,7 @@
 
     const/16 v2, 0xe
 
-    aput-object v16, v0, v2
+    aput-object v17, v0, v2
 
     const/16 v2, 0xf
 

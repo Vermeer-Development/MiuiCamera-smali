@@ -7,6 +7,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/collect/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -36,9 +39,6 @@
 
 .field transient links:[J
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -219,12 +219,11 @@
 
     iput p1, p0, Lcom/google/common/collect/CompactLinkedHashMap;->lastEntry:I
 
-    goto :goto_1
+    return-void
 
     :cond_1
     invoke-direct {p0, p2, p1}, Lcom/google/common/collect/CompactLinkedHashMap;->setPredecessor(II)V
 
-    :goto_1
     return-void
 .end method
 
@@ -296,7 +295,7 @@
 
     if-lt p1, p0, :cond_0
 
-    move p1, p2
+    return p2
 
     :cond_0
     return p1

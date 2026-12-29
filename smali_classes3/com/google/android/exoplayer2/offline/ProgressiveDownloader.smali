@@ -44,7 +44,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Landroidx/profileinstaller/b;
+    new-instance v0, Landroidx/appfunctions/internal/b;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -118,9 +118,9 @@
     iput-object p3, p0, Lcom/google/android/exoplayer2/offline/ProgressiveDownloader;->dataSource:Lcom/google/android/exoplayer2/upstream/cache/CacheDataSource;
 
     .line 11
-    new-instance v0, LB2/a;
+    new-instance v0, LC/O1;
 
-    invoke-direct {v0, p0}, LB2/a;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, p0}, LC/O1;-><init>(Ljava/lang/Object;)V
 
     .line 12
     new-instance v1, Lcom/google/android/exoplayer2/upstream/cache/CacheWriter;
@@ -158,57 +158,48 @@
 .end method
 
 .method private onProgress(JJJ)V
-    .locals 6
+    .locals 0
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/offline/ProgressiveDownloader;->progressListener:Lcom/google/android/exoplayer2/offline/Downloader$ProgressListener;
+    iget-object p0, p0, Lcom/google/android/exoplayer2/offline/ProgressiveDownloader;->progressListener:Lcom/google/android/exoplayer2/offline/Downloader$ProgressListener;
 
-    if-nez v0, :cond_0
+    if-nez p0, :cond_0
 
     return-void
 
     :cond_0
     const-wide/16 p5, -0x1
 
-    cmp-long p0, p1, p5
+    cmp-long p5, p1, p5
 
-    if-eqz p0, :cond_2
+    if-eqz p5, :cond_2
 
     const-wide/16 p5, 0x0
 
-    cmp-long p0, p1, p5
+    cmp-long p5, p1, p5
 
-    if-nez p0, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    long-to-float p0, p3
-
-    const/high16 p5, 0x42c80000    # 100.0f
-
-    mul-float/2addr p0, p5
-
-    long-to-float p5, p1
-
-    div-float/2addr p0, p5
-
-    :goto_0
-    move v5, p0
-
-    goto :goto_2
-
-    :cond_2
-    :goto_1
-    const/high16 p0, -0x40800000    # -1.0f
+    if-nez p5, :cond_1
 
     goto :goto_0
 
-    :goto_2
-    move-wide v1, p1
+    :cond_1
+    long-to-float p5, p3
 
-    move-wide v3, p3
+    const/high16 p6, 0x42c80000    # 100.0f
 
-    invoke-interface/range {v0 .. v5}, Lcom/google/android/exoplayer2/offline/Downloader$ProgressListener;->onProgress(JJF)V
+    mul-float/2addr p5, p6
+
+    long-to-float p6, p1
+
+    div-float/2addr p5, p6
+
+    goto :goto_1
+
+    :cond_2
+    :goto_0
+    const/high16 p5, -0x40800000    # -1.0f
+
+    :goto_1
+    invoke-interface/range {p0 .. p5}, Lcom/google/android/exoplayer2/offline/Downloader$ProgressListener;->onProgress(JJF)V
 
     return-void
 .end method

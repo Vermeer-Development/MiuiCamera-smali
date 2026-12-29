@@ -55,13 +55,13 @@
 
     if-nez v0, :cond_2
 
-    sget v0, Lm3/z;->share:I
+    sget v0, Lo3/w;->share:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v0
 
-    sget v1, Lm3/z;->delete:I
+    sget v1, Lo3/w;->delete:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -86,7 +86,7 @@
 
     invoke-virtual {v1, p1}, Landroid/view/View;->setAccessibilityDelegate(Landroid/view/View$AccessibilityDelegate;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -96,12 +96,11 @@
 
     sget-object p1, Lcom/android/camera/litegallery/RecyclerBaseItemHolder;->d:Ljava/lang/String;
 
-    const-string/jumbo v0, "share == null || delete == null"
+    const-string v0, "share == null || delete == null"
 
     invoke-static {p1, v0, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_2
-    :goto_1
     return-void
 .end method
 
@@ -172,7 +171,7 @@
 
     invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-object p0, p1, Lcom/android/camera/litegallery/a;->i:Lcom/android/camera/litegallery/RecyclerBaseItemHolder;
+    iput-object p0, p1, Lcom/android/camera/litegallery/a;->e:Lcom/android/camera/litegallery/RecyclerBaseItemHolder;
 
     return-void
 .end method
@@ -228,7 +227,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/litegallery/a;->i:Lcom/android/camera/litegallery/RecyclerBaseItemHolder;
+    iput-object v0, p0, Lcom/android/camera/litegallery/a;->e:Lcom/android/camera/litegallery/RecyclerBaseItemHolder;
 
     return-void
 .end method
@@ -252,14 +251,14 @@
 
     if-eqz v0, :cond_0
 
-    return v1
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->getId()I
 
     move-result v0
 
-    sget v2, Lm3/z;->container:I
+    sget v2, Lo3/w;->container:I
 
     const/4 v3, 0x1
 
@@ -271,7 +270,7 @@
 
     if-eqz p1, :cond_1
 
-    return v1
+    goto :goto_0
 
     :cond_1
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getActionMasked()I
@@ -346,21 +345,23 @@
 
     iget-object p0, p0, Lcom/android/camera/litegallery/RecyclerBaseItemHolder;->a:Lcom/android/camera/litegallery/a;
 
-    iget-object p0, p0, Lcom/android/camera/litegallery/a;->c:Landroid/net/Uri;
+    const/4 p2, 0x0
 
-    iget-object p1, p1, Lcom/android/camera/litegallery/GalleryContainerManager;->i:Lcom/android/camera/fragment/BaseFragment;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p1}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
+    iget-object p0, p1, Lcom/android/camera/litegallery/GalleryContainerManager;->i:Lcom/android/camera/fragment/BaseFragment;
 
-    move-result-object p1
+    invoke-static {p0}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
 
-    new-instance p2, LA/A1;
+    move-result-object p0
 
-    const/16 v0, 0x1d
+    new-instance p1, Lo3/i;
 
-    invoke-direct {p2, p0, v0}, LA/A1;-><init>(Ljava/lang/Object;I)V
+    const/4 v0, 0x0
 
-    invoke-virtual {p1, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    invoke-direct {p1, p2, v0}, Lo3/i;-><init>(Ljava/lang/Object;I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     return v3
 
@@ -369,7 +370,7 @@
     return v1
 
     :cond_5
-    sget v1, Lm3/z;->share:I
+    sget v1, Lo3/w;->share:I
 
     if-ne v0, v1, :cond_7
 
@@ -385,7 +386,7 @@
 
     iget-object p0, p0, Lcom/android/camera/litegallery/RecyclerBaseItemHolder;->a:Lcom/android/camera/litegallery/a;
 
-    iget-object p0, p0, Lcom/android/camera/litegallery/a;->c:Landroid/net/Uri;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -393,7 +394,7 @@
     return v3
 
     :cond_7
-    sget v1, Lm3/z;->delete:I
+    sget v1, Lo3/w;->delete:I
 
     if-ne v0, v1, :cond_9
 

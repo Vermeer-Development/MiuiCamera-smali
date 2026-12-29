@@ -54,11 +54,13 @@
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "<B:",
+            "<T:",
             "Ljava/lang/Object;",
-            "T:TB;>(",
+            ">(",
             "Ljava/lang/Class<",
-            "TT;>;TB;)TT;"
+            "TT;>;",
+            "Ljava/lang/Object;",
+            ")TT;"
         }
     .end annotation
 
@@ -87,7 +89,7 @@
 
     iget-object p0, p0, Lcom/google/common/collect/ImmutableClassToInstanceMap$Builder;->mapBuilder:Lcom/google/common/collect/ImmutableMap$Builder;
 
-    invoke-virtual {p0}, Lcom/google/common/collect/ImmutableMap$Builder;->build()Lcom/google/common/collect/ImmutableMap;
+    invoke-virtual {p0}, Lcom/google/common/collect/ImmutableMap$Builder;->buildOrThrow()Lcom/google/common/collect/ImmutableMap;
 
     move-result-object p0
 

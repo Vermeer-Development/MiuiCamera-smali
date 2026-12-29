@@ -56,56 +56,35 @@
 .field accessExpirationTimeUnit:Ljava/util/concurrent/TimeUnit;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field concurrencyLevel:Ljava/lang/Integer;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
 .field initialCapacity:Ljava/lang/Integer;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field keyStrength:Lcom/google/common/cache/LocalCache$Strength;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
 .field maximumSize:Ljava/lang/Long;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field maximumWeight:Ljava/lang/Long;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field recordStats:Ljava/lang/Boolean;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -117,18 +96,12 @@
 .field refreshTimeUnit:Ljava/util/concurrent/TimeUnit;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private final specification:Ljava/lang/String;
 
 .field valueStrength:Lcom/google/common/cache/LocalCache$Strength;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -139,9 +112,6 @@
 
 .field writeExpirationTimeUnit:Ljava/util/concurrent/TimeUnit;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -302,7 +272,7 @@
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->build()Lcom/google/common/collect/ImmutableMap;
+    invoke-virtual {v0}, Lcom/google/common/collect/ImmutableMap$Builder;->buildOrThrow()Lcom/google/common/collect/ImmutableMap;
 
     move-result-object v0
 
@@ -345,18 +315,12 @@
 
 .method private static durationInNanos(JLjava/util/concurrent/TimeUnit;)Ljava/lang/Long;
     .locals 0
-    .param p2    # Ljava/util/concurrent/TimeUnit;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     if-nez p2, :cond_0
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p2, p0, p1}, Ljava/util/concurrent/TimeUnit;->toNanos(J)J
@@ -367,7 +331,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -516,10 +479,6 @@
 # virtual methods
 .method public equals(Ljava/lang/Object;)Z
     .locals 6
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, 0x1
 
@@ -675,13 +634,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public hashCode()I

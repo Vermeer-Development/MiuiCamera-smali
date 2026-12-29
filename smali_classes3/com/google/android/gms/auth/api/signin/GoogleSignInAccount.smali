@@ -388,7 +388,7 @@
 .end method
 
 .method public static zaa(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/net/Uri;Ljava/lang/Long;Ljava/lang/String;Ljava/util/Set;)Lcom/google/android/gms/auth/api/signin/GoogleSignInAccount;
-    .locals 15
+    .locals 14
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -432,7 +432,7 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v14, Lcom/google/android/gms/auth/api/signin/GoogleSignInAccount;
+    new-instance v0, Lcom/google/android/gms/auth/api/signin/GoogleSignInAccount;
 
     invoke-virtual/range {p7 .. p7}, Ljava/lang/Long;->longValue()J
 
@@ -446,39 +446,37 @@
 
     invoke-static/range {p9 .. p9}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Ljava/util/Collection;
+    check-cast v1, Ljava/util/Collection;
 
-    invoke-direct {v11, v0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    invoke-direct {v11, v1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
     const/4 v1, 0x3
 
     const/4 v7, 0x0
 
-    move-object v0, v14
-
     move-object v2, p0
 
-    move-object/from16 v3, p1
+    move-object v3, p1
 
     move-object/from16 v4, p2
 
     move-object/from16 v5, p3
 
-    move-object/from16 v6, p6
-
     move-object/from16 v12, p4
 
     move-object/from16 v13, p5
 
+    move-object/from16 v6, p6
+
     invoke-direct/range {v0 .. v13}, Lcom/google/android/gms/auth/api/signin/GoogleSignInAccount;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/net/Uri;Ljava/lang/String;JLjava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;)V
 
-    return-object v14
+    return-object v0
 .end method
 
 .method public static zab(Ljava/lang/String;)Lcom/google/android/gms/auth/api/signin/GoogleSignInAccount;
-    .locals 13
+    .locals 12
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -673,15 +671,13 @@
     :goto_6
     invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
+    move-result-object v2
+
+    const-string v3, "obfuscatedIdentifier"
+
+    invoke-virtual {v0, v3}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
+
     move-result-object v10
-
-    const-string v2, "obfuscatedIdentifier"
-
-    invoke-virtual {v0, v2}, Lorg/json/JSONObject;->getString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v12
-
-    move-object v2, p0
 
     move-object v3, v4
 
@@ -693,15 +689,15 @@
 
     move-object v7, v9
 
-    move-object v9, v10
+    move-object v9, v2
 
-    move-object v10, v12
+    move-object v2, p0
 
     invoke-static/range {v2 .. v11}, Lcom/google/android/gms/auth/api/signin/GoogleSignInAccount;->zaa(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/net/Uri;Ljava/lang/Long;Ljava/lang/String;Ljava/util/Set;)Lcom/google/android/gms/auth/api/signin/GoogleSignInAccount;
 
     move-result-object p0
 
-    const-string/jumbo v2, "serverAuthCode"
+    const-string v2, "serverAuthCode"
 
     invoke-virtual {v0, v2}, Lorg/json/JSONObject;->has(Ljava/lang/String;)Z
 
@@ -1197,15 +1193,7 @@
 
     invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto/16 :goto_2
-
     :cond_0
-    :goto_0
     invoke-virtual {p0}, Lcom/google/android/gms/auth/api/signin/GoogleSignInAccount;->getIdToken()Ljava/lang/String;
 
     move-result-object v1
@@ -1302,7 +1290,7 @@
     :try_end_0
     .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
 
-    const-string/jumbo v2, "serverAuthCode"
+    const-string v2, "serverAuthCode"
 
     if-eqz v1, :cond_7
 
@@ -1352,7 +1340,7 @@
 
     const/4 v4, 0x0
 
-    :goto_1
+    :goto_0
     if-ge v4, v3, :cond_8
 
     aget-object v5, p0, v4
@@ -1365,7 +1353,7 @@
 
     add-int/lit8 v4, v4, 0x1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_8
     const-string p0, "grantedScopes"
@@ -1382,7 +1370,9 @@
 
     return-object p0
 
-    :goto_2
+    :catch_0
+    move-exception p0
+
     new-instance v0, Ljava/lang/RuntimeException;
 
     invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V

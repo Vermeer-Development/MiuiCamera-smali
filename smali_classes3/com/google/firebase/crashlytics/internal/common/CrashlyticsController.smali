@@ -571,11 +571,11 @@
 .end method
 
 .method private doOpenSession(Ljava/lang/String;Ljava/lang/Boolean;)V
-    .locals 8
+    .locals 7
 
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->getCurrentTimestampSeconds()J
 
-    move-result-wide v6
+    move-result-wide v3
 
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
 
@@ -603,7 +603,7 @@
 
     const-string v1, "Crashlytics Android SDK/"
 
-    invoke-static {v1, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -619,50 +619,48 @@
 
     move-result-object v1
 
-    iget-object v3, p0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->context:Landroid/content/Context;
+    iget-object v5, p0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->context:Landroid/content/Context;
 
-    invoke-static {v3}, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->createDeviceData(Landroid/content/Context;)Lcom/google/firebase/crashlytics/internal/model/StaticSessionData$DeviceData;
-
-    move-result-object v3
-
-    iget-object v4, p0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->nativeComponent:Lcom/google/firebase/crashlytics/internal/CrashlyticsNativeComponent;
-
-    invoke-static {v0, v1, v3}, Lcom/google/firebase/crashlytics/internal/model/StaticSessionData;->create(Lcom/google/firebase/crashlytics/internal/model/StaticSessionData$AppData;Lcom/google/firebase/crashlytics/internal/model/StaticSessionData$OsData;Lcom/google/firebase/crashlytics/internal/model/StaticSessionData$DeviceData;)Lcom/google/firebase/crashlytics/internal/model/StaticSessionData;
+    invoke-static {v5}, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->createDeviceData(Landroid/content/Context;)Lcom/google/firebase/crashlytics/internal/model/StaticSessionData$DeviceData;
 
     move-result-object v5
 
-    move-object v0, v4
+    move-object v6, v0
+
+    iget-object v0, p0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->nativeComponent:Lcom/google/firebase/crashlytics/internal/CrashlyticsNativeComponent;
+
+    invoke-static {v6, v1, v5}, Lcom/google/firebase/crashlytics/internal/model/StaticSessionData;->create(Lcom/google/firebase/crashlytics/internal/model/StaticSessionData$AppData;Lcom/google/firebase/crashlytics/internal/model/StaticSessionData$OsData;Lcom/google/firebase/crashlytics/internal/model/StaticSessionData$DeviceData;)Lcom/google/firebase/crashlytics/internal/model/StaticSessionData;
+
+    move-result-object v5
 
     move-object v1, p1
-
-    move-wide v3, v6
 
     invoke-interface/range {v0 .. v5}, Lcom/google/firebase/crashlytics/internal/CrashlyticsNativeComponent;->prepareNativeSession(Ljava/lang/String;Ljava/lang/String;JLcom/google/firebase/crashlytics/internal/model/StaticSessionData;)V
 
     invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
 
-    move-result p2
-
-    if-eqz p2, :cond_0
+    move-result p1
 
     if-eqz p1, :cond_0
 
-    iget-object p2, p0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->userMetadata:Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata;
+    if-eqz v1, :cond_0
 
-    invoke-virtual {p2, p1}, Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata;->setNewSession(Ljava/lang/String;)V
+    iget-object p1, p0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->userMetadata:Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata;
+
+    invoke-virtual {p1, v1}, Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata;->setNewSession(Ljava/lang/String;)V
 
     :cond_0
-    iget-object p2, p0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->logFileManager:Lcom/google/firebase/crashlytics/internal/metadata/LogFileManager;
+    iget-object p1, p0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->logFileManager:Lcom/google/firebase/crashlytics/internal/metadata/LogFileManager;
 
-    invoke-virtual {p2, p1}, Lcom/google/firebase/crashlytics/internal/metadata/LogFileManager;->setCurrentSession(Ljava/lang/String;)V
+    invoke-virtual {p1, v1}, Lcom/google/firebase/crashlytics/internal/metadata/LogFileManager;->setCurrentSession(Ljava/lang/String;)V
 
-    iget-object p2, p0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->sessionsSubscriber:Lcom/google/firebase/crashlytics/internal/common/CrashlyticsAppQualitySessionsSubscriber;
+    iget-object p1, p0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->sessionsSubscriber:Lcom/google/firebase/crashlytics/internal/common/CrashlyticsAppQualitySessionsSubscriber;
 
-    invoke-virtual {p2, p1}, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsAppQualitySessionsSubscriber;->setSessionId(Ljava/lang/String;)V
+    invoke-virtual {p1, v1}, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsAppQualitySessionsSubscriber;->setSessionId(Ljava/lang/String;)V
 
     iget-object p0, p0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;->reportingCoordinator:Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;
 
-    invoke-virtual {p0, p1, v6, v7}, Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;->onBeginSession(Ljava/lang/String;J)V
+    invoke-virtual {p0, v1, v3, v4}, Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;->onBeginSession(Ljava/lang/String;J)V
 
     return-void
 .end method
@@ -882,12 +880,11 @@
 
     check-cast p0, Ljava/lang/String;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -935,7 +932,7 @@
 
     move-result-object v2
 
-    const-string/jumbo v3, "rollouts-state"
+    const-string v3, "rollouts-state"
 
     invoke-virtual {p2, p1, v3}, Lcom/google/firebase/crashlytics/internal/persistence/FileStore;->getSessionFile(Ljava/lang/String;Ljava/lang/String;)Ljava/io/File;
 
@@ -971,13 +968,13 @@
 
     new-instance p3, Lcom/google/firebase/crashlytics/internal/common/FileBackedNativeSessionFile;
 
-    const-string/jumbo v3, "session"
+    const-string v3, "session"
 
     invoke-interface {p0}, Lcom/google/firebase/crashlytics/internal/NativeSessionFileProvider;->getSessionFile()Ljava/io/File;
 
     move-result-object v4
 
-    const-string/jumbo v5, "session_meta_file"
+    const-string v5, "session_meta_file"
 
     invoke-direct {p3, v5, v3, v4}, Lcom/google/firebase/crashlytics/internal/common/FileBackedNativeSessionFile;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/io/File;)V
 
@@ -1051,9 +1048,9 @@
 
     new-instance p0, Lcom/google/firebase/crashlytics/internal/common/FileBackedNativeSessionFile;
 
-    const-string/jumbo p3, "rollouts_file"
+    const-string p3, "rollouts_file"
 
-    const-string/jumbo v0, "rollouts"
+    const-string v0, "rollouts"
 
     invoke-direct {p0, p3, v0, p1}, Lcom/google/firebase/crashlytics/internal/common/FileBackedNativeSessionFile;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/io/File;)V
 
@@ -1348,12 +1345,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_4
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1385,7 +1381,7 @@
 
     invoke-direct {v0, v2, v1, p0}, Lcom/google/firebase/crashlytics/internal/common/FileBackedNativeSessionFile;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/io/File;)V
 
-    goto :goto_1
+    return-object v0
 
     :cond_1
     :goto_0
@@ -1399,10 +1395,7 @@
 
     invoke-direct {p0, v2, v1, v3}, Lcom/google/firebase/crashlytics/internal/common/BytesBackedNativeSessionFile;-><init>(Ljava/lang/String;Ljava/lang/String;[B)V
 
-    move-object v0, p0
-
-    :goto_1
-    return-object v0
+    return-object p0
 .end method
 
 .method private static readResource(Ljava/io/InputStream;)[B
@@ -1588,7 +1581,7 @@
 
     check-cast v0, Landroid/app/ActivityManager;
 
-    invoke-static {v0}, Landroidx/core/view/F;->c(Landroid/app/ActivityManager;)Ljava/util/List;
+    invoke-static {v0}, LC/k0;->c(Landroid/app/ActivityManager;)Ljava/util/List;
 
     move-result-object v0
 
@@ -1616,7 +1609,7 @@
 
     invoke-virtual {p0, p1, v0, v1, v2}, Lcom/google/firebase/crashlytics/internal/common/SessionReportingCoordinator;->persistRelevantAppExitInfoEvent(Ljava/lang/String;Ljava/util/List;Lcom/google/firebase/crashlytics/internal/metadata/LogFileManager;Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
@@ -1637,7 +1630,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/firebase/crashlytics/internal/Logger;->v(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
@@ -1658,7 +1651,6 @@
 
     invoke-virtual {p0, p1}, Lcom/google/firebase/crashlytics/internal/Logger;->v(Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1771,13 +1763,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v1
+    return p0
 
     :cond_1
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
@@ -2032,7 +2023,7 @@
 .end method
 
 .method public declared-synchronized handleUncaughtException(Lcom/google/firebase/crashlytics/internal/settings/SettingsProvider;Ljava/lang/Thread;Ljava/lang/Throwable;Z)V
-    .locals 10
+    .locals 9
     .param p1    # Lcom/google/firebase/crashlytics/internal/settings/SettingsProvider;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -2078,22 +2069,32 @@
     move-result-object v0
 
     invoke-virtual {v1, v0}, Lcom/google/firebase/crashlytics/internal/Logger;->d(Ljava/lang/String;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
 
     if-nez p4, :cond_0
 
     .line 4
+    :try_start_1
     invoke-static {}, Lcom/google/firebase/sessions/api/CrashEventReceiver;->notifyCrashOccurred()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
 
-    goto :goto_2
+    move-object p1, v0
+
+    move-object v1, p0
+
+    goto :goto_3
 
     .line 5
     :cond_0
     :goto_0
+    :try_start_2
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v2
@@ -2103,80 +2104,98 @@
 
     iget-object v8, v0, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers;->common:Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;
 
-    new-instance v9, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController$2;
-
-    move-object v0, v9
+    new-instance v0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController$2;
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
     move-object v1, p0
 
-    move-object v4, p3
+    move-object v6, p1
 
     move-object v5, p2
 
-    move-object v6, p1
+    move-object v4, p3
 
     move v7, p4
 
+    :try_start_3
     invoke-direct/range {v0 .. v7}, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController$2;-><init>(Lcom/google/firebase/crashlytics/internal/common/CrashlyticsController;JLjava/lang/Throwable;Ljava/lang/Thread;Lcom/google/firebase/crashlytics/internal/settings/SettingsProvider;Z)V
 
     .line 7
-    invoke-virtual {v8, v9}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;->submitTask(Ljava/util/concurrent/Callable;)Lcom/google/android/gms/tasks/Task;
+    invoke-virtual {v8, v0}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;->submitTask(Ljava/util/concurrent/Callable;)Lcom/google/android/gms/tasks/Task;
 
-    move-result-object p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    move-result-object p0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    if-nez p4, :cond_1
+    if-nez v7, :cond_1
 
     .line 8
-    :try_start_1
-    invoke-static {p1}, Lcom/google/firebase/crashlytics/internal/common/Utils;->awaitEvenIfOnMainThread(Lcom/google/android/gms/tasks/Task;)Ljava/lang/Object;
-    :try_end_1
-    .catch Ljava/util/concurrent/TimeoutException; {:try_start_1 .. :try_end_1} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    :try_start_4
+    invoke-static {p0}, Lcom/google/firebase/crashlytics/internal/common/Utils;->awaitEvenIfOnMainThread(Lcom/google/android/gms/tasks/Task;)Ljava/lang/Object;
+    :try_end_4
+    .catch Ljava/util/concurrent/TimeoutException; {:try_start_4 .. :try_end_4} :catch_1
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
-    goto :goto_1
+    goto :goto_2
+
+    :catchall_1
+    move-exception v0
+
+    :goto_1
+    move-object p1, v0
+
+    goto :goto_3
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p0, v0
 
     .line 9
-    :try_start_2
+    :try_start_5
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
 
-    move-result-object p2
+    move-result-object p1
 
-    const-string p3, "Error handling uncaught exception"
+    const-string p2, "Error handling uncaught exception"
 
-    invoke-virtual {p2, p3, p1}, Lcom/google/firebase/crashlytics/internal/Logger;->e(Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {p1, p2, p0}, Lcom/google/firebase/crashlytics/internal/Logger;->e(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    goto :goto_1
+    goto :goto_2
 
     .line 10
     :catch_1
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
 
-    move-result-object p1
+    move-result-object p0
 
-    const-string p2, "Cannot send reports. Timed out while fetching settings."
+    const-string p1, "Cannot send reports. Timed out while fetching settings."
 
-    invoke-virtual {p1, p2}, Lcom/google/firebase/crashlytics/internal/Logger;->e(Ljava/lang/String;)V
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    invoke-virtual {p0, p1}, Lcom/google/firebase/crashlytics/internal/Logger;->e(Ljava/lang/String;)V
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
     .line 11
     :cond_1
-    :goto_1
-    monitor-exit p0
+    :goto_2
+    monitor-exit v1
 
     return-void
 
-    :goto_2
-    :try_start_3
-    monitor-exit p0
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+    :catchall_2
+    move-exception v0
+
+    move-object v1, p0
+
+    goto :goto_1
+
+    :goto_3
+    :try_start_6
+    monitor-exit v1
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_1
 
     throw p1
 .end method
@@ -2196,12 +2215,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2292,7 +2310,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -2306,7 +2324,6 @@
     invoke-virtual {v0, v1, p0}, Lcom/google/firebase/crashlytics/internal/Logger;->w(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -2346,7 +2363,7 @@
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p1
@@ -2376,7 +2393,6 @@
 
     invoke-virtual {p0, p1}, Lcom/google/firebase/crashlytics/internal/Logger;->e(Ljava/lang/String;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -2409,7 +2425,7 @@
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p1
@@ -2439,7 +2455,6 @@
 
     invoke-virtual {p0, p1}, Lcom/google/firebase/crashlytics/internal/Logger;->e(Ljava/lang/String;)V
 
-    :goto_1
     return-void
 .end method
 

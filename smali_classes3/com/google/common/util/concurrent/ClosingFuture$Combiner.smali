@@ -25,20 +25,6 @@
 .end annotation
 
 
-# static fields
-.field private static final INNER_FUTURE:Lcom/google/common/base/Function;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lcom/google/common/base/Function<",
-            "Lcom/google/common/util/concurrent/ClosingFuture<",
-            "*>;",
-            "Lcom/google/common/util/concurrent/FluentFuture<",
-            "*>;>;"
-        }
-    .end annotation
-.end field
-
-
 # instance fields
 .field private final allMustSucceed:Z
 
@@ -56,18 +42,6 @@
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, Lcom/google/common/util/concurrent/ClosingFuture$Combiner$3;
-
-    invoke-direct {v0}, Lcom/google/common/util/concurrent/ClosingFuture$Combiner$3;-><init>()V
-
-    sput-object v0, Lcom/google/common/util/concurrent/ClosingFuture$Combiner;->INNER_FUTURE:Lcom/google/common/base/Function;
-
-    return-void
-.end method
-
 .method private constructor <init>(ZLjava/lang/Iterable;)V
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
@@ -140,6 +114,16 @@
     return-void
 .end method
 
+.method public static synthetic a(Lcom/google/common/util/concurrent/ClosingFuture;)Lcom/google/common/util/concurrent/FluentFuture;
+    .locals 0
+
+    invoke-static {p0}, Lcom/google/common/util/concurrent/ClosingFuture$Combiner;->lambda$inputFutures$0(Lcom/google/common/util/concurrent/ClosingFuture;)Lcom/google/common/util/concurrent/FluentFuture;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 .method public static synthetic access$1300(Lcom/google/common/util/concurrent/ClosingFuture$Combiner;)Lcom/google/common/util/concurrent/ClosingFuture$CloseableList;
     .locals 0
 
@@ -171,7 +155,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-direct {p0}, Lcom/google/common/util/concurrent/ClosingFuture$Combiner;->inputFutures()Lcom/google/common/collect/ImmutableList;
@@ -182,12 +166,11 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
 .method private inputFutures()Lcom/google/common/collect/ImmutableList;
-    .locals 1
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -203,13 +186,27 @@
 
     move-result-object p0
 
-    sget-object v0, Lcom/google/common/util/concurrent/ClosingFuture$Combiner;->INNER_FUTURE:Lcom/google/common/base/Function;
+    new-instance v0, Lcom/google/common/net/b;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Lcom/google/common/net/b;-><init>(I)V
 
     invoke-virtual {p0, v0}, Lcom/google/common/collect/FluentIterable;->transform(Lcom/google/common/base/Function;)Lcom/google/common/collect/FluentIterable;
 
     move-result-object p0
 
     invoke-virtual {p0}, Lcom/google/common/collect/FluentIterable;->toList()Lcom/google/common/collect/ImmutableList;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static synthetic lambda$inputFutures$0(Lcom/google/common/util/concurrent/ClosingFuture;)Lcom/google/common/util/concurrent/FluentFuture;
+    .locals 0
+
+    invoke-static {p0}, Lcom/google/common/util/concurrent/ClosingFuture;->access$000(Lcom/google/common/util/concurrent/ClosingFuture;)Lcom/google/common/util/concurrent/FluentFuture;
 
     move-result-object p0
 

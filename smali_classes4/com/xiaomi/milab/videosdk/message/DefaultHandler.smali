@@ -70,7 +70,7 @@
 
     invoke-static {p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_0
     packed-switch p2, :pswitch_data_1
@@ -84,7 +84,7 @@
 
     invoke-interface {p0}, Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;->onExportFail()V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_2
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mPreviewExportCallback:Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;
@@ -93,7 +93,7 @@
 
     invoke-interface {p0}, Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;->onExportCancel()V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_3
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mPreviewExportCallback:Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;
@@ -108,12 +108,12 @@
 
     invoke-interface {p0, p3}, Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback2;->onExportSuccess(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
     invoke-interface {p0}, Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;->onExportSuccess()V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_4
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mPreviewExportCallback:Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;
@@ -122,7 +122,7 @@
 
     invoke-interface {p0, p3}, Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;->onExportProgress(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_5
     const/16 p1, 0x1f5
@@ -138,7 +138,7 @@
 
     invoke-interface {p0}, Lcom/xiaomi/milab/videosdk/interfaces/TimelineCallback;->onTimelineStarted()V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_6
     const/16 p1, 0x191
@@ -158,7 +158,7 @@
 
     invoke-interface {p0}, Lcom/xiaomi/milab/videosdk/interfaces/AudioExtractCallback;->onExtractFinished()V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_3
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mAudioExtractCallback:Lcom/xiaomi/milab/videosdk/interfaces/AudioExtractCallback;
@@ -167,7 +167,7 @@
 
     invoke-interface {p0, p3}, Lcom/xiaomi/milab/videosdk/interfaces/AudioExtractCallback;->onExtractProgress(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_7
     packed-switch p2, :pswitch_data_2
@@ -181,7 +181,7 @@
 
     invoke-interface {p0}, Lcom/xiaomi/milab/videosdk/message/TranscodeCallback;->onTranscodeFail()V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_9
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mTranscodeCallback:Lcom/xiaomi/milab/videosdk/message/TranscodeCallback;
@@ -190,7 +190,7 @@
 
     invoke-interface {p0}, Lcom/xiaomi/milab/videosdk/message/TranscodeCallback;->onTranscodeCancel()V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_a
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mTranscodeCallback:Lcom/xiaomi/milab/videosdk/message/TranscodeCallback;
@@ -199,7 +199,7 @@
 
     invoke-interface {p0}, Lcom/xiaomi/milab/videosdk/message/TranscodeCallback;->onTranscodeSuccess()V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_b
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mTranscodeCallback:Lcom/xiaomi/milab/videosdk/message/TranscodeCallback;
@@ -208,7 +208,7 @@
 
     invoke-interface {p0, p3}, Lcom/xiaomi/milab/videosdk/message/TranscodeCallback;->onTranscodeProgress(I)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_c
     packed-switch p2, :pswitch_data_3
@@ -222,7 +222,7 @@
 
     invoke-interface {p0}, Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;->onExportFail()V
 
-    goto :goto_0
+    return-void
 
     :pswitch_e
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mExportCallback:Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;
@@ -231,7 +231,7 @@
 
     invoke-interface {p0}, Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;->onExportCancel()V
 
-    goto :goto_0
+    return-void
 
     :pswitch_f
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mExportCallback:Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;
@@ -240,7 +240,7 @@
 
     invoke-interface {p0}, Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;->onExportSuccess()V
 
-    goto :goto_0
+    return-void
 
     :pswitch_10
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mExportCallback:Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;
@@ -249,7 +249,7 @@
 
     invoke-interface {p0, p3}, Lcom/xiaomi/milab/videosdk/interfaces/ExportCallback;->onExportProgress(I)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_11
     packed-switch p2, :pswitch_data_4
@@ -269,12 +269,12 @@
 
     invoke-static {p1, p2, p2, p2}, Lcom/xiaomi/milab/videosdk/message/XmsMessage;->OnUserCommand(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     invoke-static {p1, p2, p2, p2}, Lcom/xiaomi/milab/videosdk/message/XmsMessage;->OnUserCommand(IIII)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_13
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mPlayCallback:Lcom/xiaomi/milab/videosdk/interfaces/PlayCallback;
@@ -285,7 +285,7 @@
 
     invoke-interface {p0, p1, p2}, Lcom/xiaomi/milab/videosdk/interfaces/PlayCallback;->onTimelineSeekComplete(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_14
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mPlayCallback:Lcom/xiaomi/milab/videosdk/interfaces/PlayCallback;
@@ -294,7 +294,7 @@
 
     invoke-interface {p0}, Lcom/xiaomi/milab/videosdk/interfaces/PlayCallback;->onPlayEOF()V
 
-    goto :goto_0
+    return-void
 
     :pswitch_15
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mPlayCallback:Lcom/xiaomi/milab/videosdk/interfaces/PlayCallback;
@@ -305,7 +305,7 @@
 
     invoke-interface {p0, p1, p2}, Lcom/xiaomi/milab/videosdk/interfaces/PlayCallback;->onPlayTimelinePosition(J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_16
     iget-object p0, p0, Lcom/xiaomi/milab/videosdk/message/DefaultHandler;->mPlayCallback:Lcom/xiaomi/milab/videosdk/interfaces/PlayCallback;

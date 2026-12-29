@@ -61,11 +61,11 @@
 
     const/4 v0, 0x0
 
-    new-array v4, v0, [Ljava/lang/Object;
+    new-array v2, v0, [Ljava/lang/Object;
 
-    sput-object v4, Lcom/google/common/collect/RegularImmutableSet;->EMPTY_ARRAY:[Ljava/lang/Object;
+    sput-object v2, Lcom/google/common/collect/RegularImmutableSet;->EMPTY_ARRAY:[Ljava/lang/Object;
 
-    new-instance v0, Lcom/google/common/collect/RegularImmutableSet;
+    new-instance v1, Lcom/google/common/collect/RegularImmutableSet;
 
     const/4 v5, 0x0
 
@@ -73,13 +73,11 @@
 
     const/4 v3, 0x0
 
-    move-object v1, v0
-
-    move-object v2, v4
+    move-object v4, v2
 
     invoke-direct/range {v1 .. v6}, Lcom/google/common/collect/RegularImmutableSet;-><init>([Ljava/lang/Object;I[Ljava/lang/Object;II)V
 
-    sput-object v0, Lcom/google/common/collect/RegularImmutableSet;->EMPTY:Lcom/google/common/collect/RegularImmutableSet;
+    sput-object v1, Lcom/google/common/collect/RegularImmutableSet;->EMPTY:Lcom/google/common/collect/RegularImmutableSet;
 
     return-void
 .end method
@@ -106,10 +104,6 @@
 # virtual methods
 .method public contains(Ljava/lang/Object;)Z
     .locals 4
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object v0, p0, Lcom/google/common/collect/RegularImmutableSet;->table:[Ljava/lang/Object;
 

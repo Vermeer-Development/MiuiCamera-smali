@@ -21,8 +21,6 @@
         .end annotation
     .end param
 
-    move-object/from16 v14, p0
-
     const-wide v10, -0x7fffffffffffffffL    # -4.9E-324
 
     const-wide v12, -0x7fffffffffffffffL    # -4.9E-324
@@ -75,7 +73,7 @@
 .end method
 
 .method public load()V
-    .locals 11
+    .locals 10
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -138,43 +136,41 @@
     goto :goto_2
 
     :goto_0
-    new-instance v0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;
+    new-instance v4, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;
 
     iget-object v5, p0, Lcom/google/android/exoplayer2/source/chunk/Chunk;->dataSource:Lcom/google/android/exoplayer2/upstream/StatsDataSource;
 
     iget-wide v6, p0, Lcom/google/android/exoplayer2/source/chunk/SingleSampleMediaChunk;->nextLoadPosition:J
 
-    move-object v4, v0
-
     invoke-direct/range {v4 .. v9}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;-><init>(Lcom/google/android/exoplayer2/upstream/DataReader;JJ)V
 
     :goto_1
-    const/4 v1, -0x1
+    const/4 v0, -0x1
 
-    const/4 v10, 0x1
+    const/4 v1, 0x1
 
-    if-eq v2, v1, :cond_1
+    if-eq v2, v0, :cond_1
 
-    iget-wide v4, p0, Lcom/google/android/exoplayer2/source/chunk/SingleSampleMediaChunk;->nextLoadPosition:J
+    iget-wide v5, p0, Lcom/google/android/exoplayer2/source/chunk/SingleSampleMediaChunk;->nextLoadPosition:J
 
-    int-to-long v1, v2
+    int-to-long v7, v2
 
-    add-long/2addr v4, v1
+    add-long/2addr v5, v7
 
-    iput-wide v4, p0, Lcom/google/android/exoplayer2/source/chunk/SingleSampleMediaChunk;->nextLoadPosition:J
+    iput-wide v5, p0, Lcom/google/android/exoplayer2/source/chunk/SingleSampleMediaChunk;->nextLoadPosition:J
 
-    const v1, 0x7fffffff
+    const v0, 0x7fffffff
 
-    invoke-interface {v3, v0, v1, v10}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleData(Lcom/google/android/exoplayer2/upstream/DataReader;IZ)I
+    invoke-interface {v3, v4, v0, v1}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleData(Lcom/google/android/exoplayer2/upstream/DataReader;IZ)I
 
     move-result v2
 
     goto :goto_1
 
     :cond_1
-    iget-wide v0, p0, Lcom/google/android/exoplayer2/source/chunk/SingleSampleMediaChunk;->nextLoadPosition:J
+    iget-wide v4, p0, Lcom/google/android/exoplayer2/source/chunk/SingleSampleMediaChunk;->nextLoadPosition:J
 
-    long-to-int v7, v0
+    long-to-int v7, v4
 
     iget-wide v4, p0, Lcom/google/android/exoplayer2/source/chunk/Chunk;->startTimeUs:J
 
@@ -192,7 +188,7 @@
 
     invoke-static {v0}, Lcom/google/android/exoplayer2/upstream/DataSourceUtil;->closeQuietly(Lcom/google/android/exoplayer2/upstream/DataSource;)V
 
-    iput-boolean v10, p0, Lcom/google/android/exoplayer2/source/chunk/SingleSampleMediaChunk;->loadCompleted:Z
+    iput-boolean v1, p0, Lcom/google/android/exoplayer2/source/chunk/SingleSampleMediaChunk;->loadCompleted:Z
 
     return-void
 

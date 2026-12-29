@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->Ug()V
+    value = Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->fh()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -55,7 +55,7 @@
 
     if-nez p0, :cond_0
 
-    invoke-static {v0}, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->Kf(Lcom/xiaomi/milive/ui/FragmentLiveTemplate;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->Lf(Lcom/xiaomi/milive/ui/FragmentLiveTemplate;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -67,7 +67,7 @@
 
     invoke-static {p0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p0
 
@@ -77,7 +77,7 @@
 
     const-string v3, "onGlobalLayout.width.after = "
 
-    invoke-static {p0, v3}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -86,18 +86,18 @@
     invoke-static {v2, p0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_0
-    sget p0, Ls0/e;->g:I
+    sget p0, Lu0/d;->g:I
 
-    sget v1, Ls0/e;->f:I
+    sget v1, Lu0/d;->f:I
 
     if-le p0, v1, :cond_1
 
-    sget p0, Ls0/e;->i:I
+    sget p0, Lu0/d;->i:I
 
     goto :goto_0
 
     :cond_1
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p0
 
@@ -108,7 +108,7 @@
 
     move-result v1
 
-    invoke-static {v1}, Lr5/c;->h(I)I
+    invoke-static {v1}, Lt5/c;->h(I)I
 
     move-result v1
 
@@ -116,7 +116,7 @@
 
     if-lez p0, :cond_2
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v1
 

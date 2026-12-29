@@ -90,7 +90,7 @@
 
     invoke-virtual {p0, v0, p1}, Landroidx/viewpager/widget/OriginalViewPager;->setCurrentItem(IZ)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     add-int/lit8 v0, v0, 0x1
@@ -98,7 +98,6 @@
     goto :goto_0
 
     :cond_2
-    :goto_2
     return-void
 .end method
 

@@ -29,7 +29,7 @@
 
     const-string v0, "# "
 
-    invoke-static {v0, p1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -352,7 +352,7 @@
 
     invoke-direct {v5}, Ljava/util/TreeMap;-><init>()V
 
-    invoke-virtual/range {p0 .. p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object v6
 
@@ -371,7 +371,7 @@
 
     const-string v11, "has"
 
-    const-string/jumbo v12, "set"
+    const-string v12, "set"
 
     const/4 v13, 0x3
 
@@ -924,7 +924,7 @@
 
     const-string v7, "]"
 
-    invoke-static {v6, v5, v7}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v6, v7}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 

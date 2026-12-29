@@ -17,7 +17,7 @@
         "(Ljava/io/FileOutputStream;)V",
         "",
         "b",
-        "Lkf/A;",
+        "Lnf/x;",
         "write",
         "(I)V",
         "",

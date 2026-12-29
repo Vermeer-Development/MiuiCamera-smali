@@ -69,7 +69,7 @@
 
     if-eqz p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object p1, p0, Lcom/google/android/material/internal/TextDrawableHelper$1;->this$0:Lcom/google/android/material/internal/TextDrawableHelper;
@@ -95,5 +95,6 @@
     invoke-interface {p0}, Lcom/google/android/material/internal/TextDrawableHelper$TextDrawableDelegate;->onTextSizeChange()V
 
     :cond_1
+    :goto_0
     return-void
 .end method

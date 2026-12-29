@@ -170,7 +170,7 @@
 
     float-to-double v1, v1
 
-    invoke-static {v1, v2}, LGg/s;->l(D)Z
+    invoke-static {v1, v2}, LC/r2;->q(D)Z
 
     move-result v1
 

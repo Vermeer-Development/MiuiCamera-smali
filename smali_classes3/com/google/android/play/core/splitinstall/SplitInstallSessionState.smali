@@ -75,76 +75,72 @@
 .end method
 
 .method public static createFrom(Landroid/os/Bundle;)Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;
-    .locals 12
+    .locals 11
 
-    new-instance v11, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;
+    new-instance v0, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;
 
-    const-string/jumbo v0, "session_id"
+    const-string v1, "session_id"
 
-    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getInt(Ljava/lang/String;)I
+    invoke-virtual {p0, v1}, Landroid/os/Bundle;->getInt(Ljava/lang/String;)I
 
     move-result v1
 
-    const-string/jumbo v0, "status"
+    const-string/jumbo v2, "status"
 
-    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getInt(Ljava/lang/String;)I
+    invoke-virtual {p0, v2}, Landroid/os/Bundle;->getInt(Ljava/lang/String;)I
 
     move-result v2
 
-    const-string v0, "error_code"
+    const-string v3, "error_code"
 
-    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getInt(Ljava/lang/String;)I
+    invoke-virtual {p0, v3}, Landroid/os/Bundle;->getInt(Ljava/lang/String;)I
 
     move-result v3
 
-    const-string v0, "bytes_downloaded"
+    const-string v4, "bytes_downloaded"
 
-    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getLong(Ljava/lang/String;)J
+    invoke-virtual {p0, v4}, Landroid/os/Bundle;->getLong(Ljava/lang/String;)J
 
     move-result-wide v4
 
-    const-string/jumbo v0, "total_bytes_to_download"
+    const-string/jumbo v6, "total_bytes_to_download"
 
-    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getLong(Ljava/lang/String;)J
+    invoke-virtual {p0, v6}, Landroid/os/Bundle;->getLong(Ljava/lang/String;)J
 
     move-result-wide v6
 
-    const-string v0, "module_names"
+    const-string v8, "module_names"
 
-    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getStringArrayList(Ljava/lang/String;)Ljava/util/ArrayList;
+    invoke-virtual {p0, v8}, Landroid/os/Bundle;->getStringArrayList(Ljava/lang/String;)Ljava/util/ArrayList;
 
     move-result-object v8
 
-    const-string/jumbo v0, "user_confirmation_intent"
+    const-string/jumbo v9, "user_confirmation_intent"
 
-    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
+    invoke-virtual {p0, v9}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;)Landroid/os/Parcelable;
 
-    move-result-object v0
-
-    move-object v9, v0
+    move-result-object v9
 
     check-cast v9, Landroid/app/PendingIntent;
 
-    const-string/jumbo v0, "split_file_intents"
+    const-string/jumbo v10, "split_file_intents"
 
-    invoke-virtual {p0, v0}, Landroid/os/Bundle;->getParcelableArrayList(Ljava/lang/String;)Ljava/util/ArrayList;
+    invoke-virtual {p0, v10}, Landroid/os/Bundle;->getParcelableArrayList(Ljava/lang/String;)Ljava/util/ArrayList;
 
     move-result-object v10
 
-    move-object v0, v11
-
     invoke-direct/range {v0 .. v10}, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;-><init>(IIIJJLjava/util/List;Landroid/app/PendingIntent;Ljava/util/List;)V
 
-    return-object v11
+    return-object v0
 .end method
 
 
 # virtual methods
 .method public final a(I)Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;
-    .locals 12
+    .locals 11
 
     .line 1
-    new-instance v11, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;
+    new-instance v0, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;
 
     invoke-virtual {p0}, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;->sessionId()I
 
@@ -172,20 +168,18 @@
 
     iget-object v10, p0, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;->splitFileIntents:Ljava/util/List;
 
-    move-object v0, v11
-
     move v2, p1
 
     invoke-direct/range {v0 .. v10}, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;-><init>(IIIJJLjava/util/List;Landroid/app/PendingIntent;Ljava/util/List;)V
 
-    return-object v11
+    return-object v0
 .end method
 
 .method public final a(II)Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;
-    .locals 12
+    .locals 11
 
     .line 2
-    new-instance v11, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;
+    new-instance v0, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;
 
     invoke-virtual {p0}, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;->sessionId()I
 
@@ -209,15 +203,13 @@
 
     iget-object v10, p0, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;->splitFileIntents:Ljava/util/List;
 
-    move-object v0, v11
-
     move v2, p1
 
     move v3, p2
 
     invoke-direct/range {v0 .. v10}, Lcom/google/android/play/core/splitinstall/SplitInstallSessionState;-><init>(IIIJJLjava/util/List;Landroid/app/PendingIntent;Ljava/util/List;)V
 
-    return-object v11
+    return-object v0
 .end method
 
 .method public bytesDownloaded()J
@@ -341,7 +333,7 @@
 
     const-string/jumbo v0, "}"
 
-    invoke-static {v7, p0, v0}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v7, p0, v0}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

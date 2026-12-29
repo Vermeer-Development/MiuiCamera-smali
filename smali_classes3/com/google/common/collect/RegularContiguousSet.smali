@@ -75,10 +75,6 @@
 
 .method private static equalsOrThrow(Ljava/lang/Comparable;Ljava/lang/Comparable;)Z
     .locals 0
-    .param p1    # Ljava/lang/Comparable;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -99,12 +95,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -140,7 +135,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p1, Lcom/google/common/collect/EmptyContiguousSet;
@@ -149,20 +144,36 @@
 
     invoke-direct {p1, p0}, Lcom/google/common/collect/EmptyContiguousSet;-><init>(Lcom/google/common/collect/DiscreteDomain;)V
 
-    move-object p0, p1
+    return-object p1
+.end method
 
-    :goto_0
-    return-object p0
+.method private readObject(Ljava/io/ObjectInputStream;)V
+    .locals 0
+    .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/InvalidObjectException;
+        }
+    .end annotation
+
+    new-instance p0, Ljava/io/InvalidObjectException;
+
+    const-string p1, "Use SerializedForm"
+
+    invoke-direct {p0, p1}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    throw p0
 .end method
 
 
 # virtual methods
 .method public contains(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, 0x0
 
@@ -275,10 +286,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 4
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, 0x1
 
@@ -333,13 +340,12 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_0
+    return v0
 
     :cond_1
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 
     :cond_2
     invoke-super {p0, p1}, Lcom/google/common/collect/ImmutableSet;->equals(Ljava/lang/Object;)Z
@@ -437,10 +443,6 @@
 
 .method public indexOf(Ljava/lang/Object;)I
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
@@ -466,12 +468,11 @@
 
     long-to-int p0, p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -564,7 +565,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     new-instance p1, Lcom/google/common/collect/EmptyContiguousSet;
@@ -573,10 +574,7 @@
 
     invoke-direct {p1, p0}, Lcom/google/common/collect/EmptyContiguousSet;-><init>(Lcom/google/common/collect/DiscreteDomain;)V
 
-    move-object p0, p1
-
-    :goto_0
-    return-object p0
+    return-object p1
 .end method
 
 .method public isEmpty()Z
@@ -754,14 +752,13 @@
 
     const p0, 0x7fffffff
 
-    goto :goto_0
+    return p0
 
     :cond_0
     long-to-int p0, v0
 
     add-int/lit8 p0, p0, 0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -876,6 +873,9 @@
 .method public writeReplace()Ljava/lang/Object;
     .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     new-instance v0, Lcom/google/common/collect/RegularContiguousSet$SerializedForm;

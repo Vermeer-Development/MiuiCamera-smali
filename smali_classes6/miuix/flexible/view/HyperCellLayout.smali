@@ -26,7 +26,7 @@
 
     if-eqz p2, :cond_4
 
-    sget-object v1, Lai/c;->HyperCellLayout:[I
+    sget-object v1, Lei/c;->HyperCellLayout:[I
 
     invoke-virtual {p1, p2, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -38,55 +38,55 @@
 
     const/4 v3, 0x0
 
+    move v4, v3
+
     :goto_0
-    if-ge v3, v2, :cond_3
+    if-ge v4, v2, :cond_3
 
-    invoke-virtual {v1, v3}, Landroid/content/res/TypedArray;->getIndex(I)I
-
-    move-result v4
-
-    sget v5, Lai/c;->HyperCellLayout_template:I
-
-    if-ne v4, v5, :cond_2
-
-    invoke-virtual {v1, v4}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
-
-    move-result-object v4
-
-    sget-object v5, Lmiuix/flexible/template/c;->a:Ljava/util/HashMap;
-
-    invoke-static {v4}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    invoke-virtual {v1, v4}, Landroid/content/res/TypedArray;->getIndex(I)I
 
     move-result v5
 
-    const/4 v6, 0x0
+    sget v6, Lei/c;->HyperCellLayout_template:I
 
-    if-nez v5, :cond_1
+    if-ne v5, v6, :cond_2
 
-    :try_start_0
-    sget-object v5, Lmiuix/flexible/template/c;->a:Ljava/util/HashMap;
-
-    invoke-virtual {v5, v4}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v5}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
     move-result-object v5
 
-    check-cast v5, Ljava/lang/Class;
+    sget-object v6, Lmiuix/flexible/template/c;->a:Ljava/util/HashMap;
 
-    if-nez v5, :cond_0
+    invoke-static {v5}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_1
+
+    :try_start_0
+    sget-object v6, Lmiuix/flexible/template/c;->a:Ljava/util/HashMap;
+
+    invoke-virtual {v6, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Ljava/lang/Class;
+
+    if-nez v6, :cond_0
 
     invoke-virtual {p1}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-virtual {v5, v4}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+    invoke-virtual {v6, v5}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
 
-    move-result-object v5
+    move-result-object v6
 
     const-class v7, Lmiuix/flexible/template/b;
 
-    invoke-virtual {v5, v7}, Ljava/lang/Class;->asSubclass(Ljava/lang/Class;)Ljava/lang/Class;
+    invoke-virtual {v6, v7}, Ljava/lang/Class;->asSubclass(Ljava/lang/Class;)Ljava/lang/Class;
 
-    move-result-object v5
+    move-result-object v6
 
     goto :goto_1
 
@@ -112,17 +112,19 @@
 
     :cond_0
     :goto_1
-    invoke-virtual {v5, v6}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+    new-array v7, v3, [Ljava/lang/Class;
 
-    move-result-object v5
+    invoke-virtual {v6, v7}, Ljava/lang/Class;->getConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
 
-    invoke-virtual {v5, v0}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    move-result-object v6
 
-    invoke-virtual {v5, v6}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v6, v0}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
-    move-result-object v5
+    new-array v7, v3, [Ljava/lang/Object;
 
-    move-object v6, v5
+    invoke-virtual {v6, v7}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v6
 
     check-cast v6, Lmiuix/flexible/template/b;
     :try_end_0
@@ -139,7 +141,7 @@
 
     const-string p2, "Error creating template "
 
-    invoke-static {p2, v4}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v5}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -152,7 +154,7 @@
 
     const-string p2, "Can\'t find template: "
 
-    invoke-static {p2, v4}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v5}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -165,7 +167,7 @@
 
     const-string p2, "Can\'t access non-public constructor "
 
-    invoke-static {p2, v4}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v5}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -178,7 +180,7 @@
 
     const-string p2, "Could not instantiate the template: "
 
-    invoke-static {p2, v4}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v5}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -187,11 +189,13 @@
     throw p1
 
     :cond_1
+    const/4 v6, 0x0
+
     :goto_6
     iput-object v6, p0, Lmiuix/flexible/view/HyperCellLayout;->a:Lmiuix/flexible/template/b;
 
     :cond_2
-    add-int/2addr v3, v0
+    add-int/2addr v4, v0
 
     goto :goto_0
 
@@ -320,7 +324,7 @@
     if-eqz p1, :cond_b
 
     .line 9
-    sget-object v2, Lai/c;->HyperCellLayout_Layout:[I
+    sget-object v2, Lei/c;->HyperCellLayout_Layout:[I
 
     invoke-virtual {p0, p1, v2}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -342,7 +346,7 @@
     move-result v3
 
     .line 12
-    sget v4, Lai/c;->HyperCellLayout_Layout_mark:I
+    sget v4, Lei/c;->HyperCellLayout_Layout_mark:I
 
     if-ne v3, v4, :cond_1
 
@@ -371,7 +375,7 @@
 
     .line 15
     :cond_1
-    sget v4, Lai/c;->HyperCellLayout_Layout_node_weight:I
+    sget v4, Lei/c;->HyperCellLayout_Layout_node_weight:I
 
     const/4 v5, 0x0
 
@@ -388,7 +392,7 @@
 
     .line 17
     :cond_2
-    sget v4, Lai/c;->HyperCellLayout_Layout_group_weight:I
+    sget v4, Lei/c;->HyperCellLayout_Layout_group_weight:I
 
     if-ne v3, v4, :cond_3
 
@@ -403,7 +407,7 @@
 
     .line 19
     :cond_3
-    sget v4, Lai/c;->HyperCellLayout_Layout_android_layout_gravity:I
+    sget v4, Lei/c;->HyperCellLayout_Layout_android_layout_gravity:I
 
     if-ne v3, v4, :cond_4
 
@@ -418,7 +422,7 @@
 
     .line 21
     :cond_4
-    sget v4, Lai/c;->HyperCellLayout_Layout_node_order:I
+    sget v4, Lei/c;->HyperCellLayout_Layout_node_order:I
 
     if-ne v3, v4, :cond_5
 
@@ -433,7 +437,7 @@
 
     .line 23
     :cond_5
-    sget v4, Lai/c;->HyperCellLayout_Layout_node_priority:I
+    sget v4, Lei/c;->HyperCellLayout_Layout_node_priority:I
 
     if-ne v3, v4, :cond_6
 
@@ -448,7 +452,7 @@
 
     .line 25
     :cond_6
-    sget v4, Lai/c;->HyperCellLayout_Layout_group_priority:I
+    sget v4, Lei/c;->HyperCellLayout_Layout_group_priority:I
 
     if-ne v3, v4, :cond_7
 
@@ -463,7 +467,7 @@
 
     .line 27
     :cond_7
-    sget v4, Lai/c;->HyperCellLayout_Layout_area_id:I
+    sget v4, Lei/c;->HyperCellLayout_Layout_area_id:I
 
     if-ne v3, v4, :cond_8
 
@@ -478,7 +482,7 @@
 
     .line 29
     :cond_8
-    sget v4, Lai/c;->HyperCellLayout_Layout_custom_params:I
+    sget v4, Lei/c;->HyperCellLayout_Layout_custom_params:I
 
     if-ne v3, v4, :cond_9
 

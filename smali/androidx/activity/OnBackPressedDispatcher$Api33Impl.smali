@@ -30,7 +30,7 @@
         "",
         "priority",
         "callback",
-        "Lkf/A;",
+        "Lnf/x;",
         "registerOnBackInvokedCallback",
         "(Ljava/lang/Object;ILjava/lang/Object;)V",
         "unregisterOnBackInvokedCallback",
@@ -39,7 +39,7 @@
         "onBackInvoked",
         "Landroid/window/OnBackInvokedCallback;",
         "createOnBackInvokedCallback",
-        "(Lzf/a;)Landroid/window/OnBackInvokedCallback;",
+        "(LCf/a;)Landroid/window/OnBackInvokedCallback;",
         "activity_release"
     }
     k = 0x1
@@ -77,29 +77,29 @@
     return-void
 .end method
 
-.method public static synthetic a(Lzf/a;)V
+.method public static synthetic a(LCf/a;)V
     .locals 0
 
-    invoke-static {p0}, Landroidx/activity/OnBackPressedDispatcher$Api33Impl;->createOnBackInvokedCallback$lambda$0(Lzf/a;)V
+    invoke-static {p0}, Landroidx/activity/OnBackPressedDispatcher$Api33Impl;->createOnBackInvokedCallback$lambda$0(LCf/a;)V
 
     return-void
 .end method
 
-.method private static final createOnBackInvokedCallback$lambda$0(Lzf/a;)V
+.method private static final createOnBackInvokedCallback$lambda$0(LCf/a;)V
     .locals 1
 
     const-string v0, "$onBackInvoked"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final createOnBackInvokedCallback(Lzf/a;)Landroid/window/OnBackInvokedCallback;
+.method public final createOnBackInvokedCallback(LCf/a;)Landroid/window/OnBackInvokedCallback;
     .locals 0
     .annotation build Landroidx/annotation/DoNotInline;
     .end annotation
@@ -107,20 +107,20 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)",
             "Landroid/window/OnBackInvokedCallback;"
         }
     .end annotation
 
-    const-string p0, "onBackInvoked"
+    const-string/jumbo p0, "onBackInvoked"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p0, Landroidx/activity/l;
 
-    invoke-direct {p0, p1}, Landroidx/activity/l;-><init>(Lzf/a;)V
+    invoke-direct {p0, p1}, Landroidx/activity/l;-><init>(LCf/a;)V
 
     return-object p0
 .end method

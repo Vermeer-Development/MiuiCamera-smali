@@ -1,11 +1,11 @@
 .class public final Landroidx/collection/LongSparseArrayKt$keyIterator$1;
-.super Llf/B;
+.super Lof/D;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/collection/LongSparseArrayKt;->keyIterator(Landroidx/collection/LongSparseArray;)Llf/B;
+    value = Landroidx/collection/LongSparseArrayKt;->keyIterator(Landroidx/collection/LongSparseArray;)Lof/D;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
     }
     d2 = {
         "androidx/collection/LongSparseArrayKt$keyIterator$1",
-        "Llf/B;",
+        "Lof/D;",
         "",
         "hasNext",
         "()Z",
@@ -33,19 +33,27 @@
         "()I",
         "setIndex",
         "(I)V",
-        "collection-ktx"
+        "collection"
     }
     k = 0x1
     mv = {
         0x1,
-        0x4,
+        0x8,
         0x0
     }
+    xi = 0x30
 .end annotation
 
 
 # instance fields
 .field final synthetic $this_keyIterator:Landroidx/collection/LongSparseArray;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroidx/collection/LongSparseArray<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
 
 .field private index:I
 
@@ -63,7 +71,7 @@
 
     iput-object p1, p0, Landroidx/collection/LongSparseArrayKt$keyIterator$1;->$this_keyIterator:Landroidx/collection/LongSparseArray;
 
-    invoke-direct {p0}, Llf/B;-><init>()V
+    invoke-direct {p0}, Lof/D;-><init>()V
 
     return-void
 .end method
@@ -93,12 +101,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

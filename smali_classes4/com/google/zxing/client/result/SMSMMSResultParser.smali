@@ -42,7 +42,7 @@
 
     invoke-interface {p1, v1}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v2, 0x0
@@ -76,7 +76,6 @@
     :cond_1
     invoke-interface {p1, v1}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    :goto_0
     return-void
 .end method
 

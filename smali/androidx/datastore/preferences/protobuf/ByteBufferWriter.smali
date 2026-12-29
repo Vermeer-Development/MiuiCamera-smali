@@ -94,7 +94,7 @@
 
     const/4 v0, 0x0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     invoke-virtual {v0}, Ljava/lang/ref/SoftReference;->get()Ljava/lang/Object;
@@ -103,7 +103,6 @@
 
     check-cast v0, [B
 
-    :goto_0
     return-object v0
 .end method
 
@@ -160,7 +159,7 @@
 
     move-result-object v0
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     array-length v1, v0
 
@@ -168,18 +167,24 @@
 
     move-result v1
 
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-object v0
+
+    :cond_1
+    :goto_0
     new-array v0, p0, [B
 
     const/16 v1, 0x4000
 
-    if-gt p0, v1, :cond_1
+    if-gt p0, v1, :cond_2
 
     invoke-static {v0}, Landroidx/datastore/preferences/protobuf/ByteBufferWriter;->setBuffer([B)V
 
-    :cond_1
+    :cond_2
     return-object v0
 .end method
 
@@ -202,12 +207,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

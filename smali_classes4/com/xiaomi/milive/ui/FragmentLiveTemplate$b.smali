@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->Ug()V
+    value = Lcom/xiaomi/milive/ui/FragmentLiveTemplate;->fh()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -66,15 +66,15 @@
 
     invoke-virtual {p0, p2}, Lcom/xiaomi/milive/data/LiveMasterProcessing;->setCurrentType(Ljava/lang/String;)V
 
-    invoke-static {}, LV3/n;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/n;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p2, LA3/l1;
+    new-instance p2, LC3/q0;
 
-    const/4 p3, 0x2
+    const/4 p3, 0x4
 
-    invoke-direct {p2, p1, p3}, LA3/l1;-><init>(II)V
+    invoke-direct {p2, p1, p3}, LC3/q0;-><init>(II)V
 
     invoke-virtual {p0, p2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

@@ -185,7 +185,7 @@
 
     invoke-virtual {p0}, Ljava/lang/ThreadLocal;->remove()V
 
-    goto :goto_2
+    return-void
 
     :goto_1
     iget-object p2, p0, Lcom/google/common/eventbus/Dispatcher$PerThreadQueuedDispatcher;->dispatching:Ljava/lang/ThreadLocal;
@@ -199,6 +199,5 @@
     throw p1
 
     :cond_2
-    :goto_2
     return-void
 .end method

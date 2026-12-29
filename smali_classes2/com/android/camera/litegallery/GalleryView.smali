@@ -56,7 +56,7 @@
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p1
@@ -67,7 +67,6 @@
 
     if-nez v0, :cond_0
 
-    :goto_0
     return-void
 
     :cond_0
@@ -125,7 +124,7 @@
 
     const/4 p0, 0x2
 
-    invoke-static {p0, v0}, LA/Q;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p0, v0}, LAc/N;->d(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

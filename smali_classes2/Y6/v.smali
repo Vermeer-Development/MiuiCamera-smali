@@ -1,96 +1,107 @@
 .class public final LY6/v;
-.super Ljava/lang/Object;
+.super LV6/k;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LY6/v$a;,
-        LY6/v$b;,
-        LY6/v$j;,
-        LY6/v$f;,
-        LY6/v$g;,
-        LY6/v$i;,
-        LY6/v$h;,
-        LY6/v$e;,
-        LY6/v$l;,
-        LY6/v$d;,
-        LY6/v$c;,
-        LY6/v$k;
-    }
-.end annotation
+# instance fields
+.field public final e:LZ6/z;
 
-
-# static fields
-.field public static final a:Ljava/util/HashSet;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/HashSet<",
-            "Ljava/lang/String;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public f:Ljava/util/ArrayList;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 12
+.method public constructor <init>(LL6/i;Ljava/lang/String;LL6/g;LZ6/z;)V
+    .locals 0
 
-    new-instance v0, Ljava/util/HashSet;
+    invoke-direct {p0, p1, p2, p3}, LV6/k;-><init>(LL6/i;Ljava/lang/String;LL6/g;)V
 
-    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+    iput-object p4, p0, LY6/v;->e:LZ6/z;
 
-    sput-object v0, LY6/v;->a:Ljava/util/HashSet;
+    return-void
+.end method
 
-    const-class v10, Ljava/math/BigDecimal;
 
-    const-class v11, Ljava/math/BigInteger;
+# virtual methods
+.method public final fillInStackTrace()Ljava/lang/Throwable;
+    .locals 0
 
-    const-class v1, Ljava/lang/Boolean;
+    monitor-enter p0
 
-    const-class v2, Ljava/lang/Byte;
+    monitor-exit p0
 
-    const-class v3, Ljava/lang/Short;
+    return-object p0
+.end method
 
-    const-class v4, Ljava/lang/Character;
+.method public final getMessage()Ljava/lang/String;
+    .locals 2
 
-    const-class v5, Ljava/lang/Integer;
-
-    const-class v6, Ljava/lang/Long;
-
-    const-class v7, Ljava/lang/Float;
-
-    const-class v8, Ljava/lang/Double;
-
-    const-class v9, Ljava/lang/Number;
-
-    filled-new-array/range {v1 .. v11}, [Ljava/lang/Class;
+    invoke-virtual {p0}, LV6/k;->f()Ljava/lang/String;
 
     move-result-object v0
 
-    const/4 v1, 0x0
+    iget-object p0, p0, LY6/v;->f:Ljava/util/ArrayList;
 
+    if-nez p0, :cond_0
+
+    return-object v0
+
+    :cond_0
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :cond_1
     :goto_0
-    const/16 v2, 0xb
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
-    if-ge v1, v2, :cond_0
+    move-result v0
 
-    aget-object v2, v0, v1
+    if-eqz v0, :cond_2
 
-    sget-object v3, LY6/v;->a:Ljava/util/HashSet;
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    invoke-virtual {v2}, Ljava/lang/Class;->getName()Ljava/lang/String;
+    move-result-object v0
 
-    move-result-object v2
+    check-cast v0, LY6/w;
 
-    invoke-virtual {v3, v2}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0}, LY6/w;->toString()Ljava/lang/String;
 
-    add-int/lit8 v1, v1, 0x1
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const-string v0, ", "
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     goto :goto_0
 
-    :cond_0
+    :cond_2
+    const/16 p0, 0x2e
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final j()V
+    .locals 0
+
+    invoke-super {p0}, Ljava/lang/Throwable;->fillInStackTrace()Ljava/lang/Throwable;
+
     return-void
 .end method

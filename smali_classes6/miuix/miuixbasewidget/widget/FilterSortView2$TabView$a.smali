@@ -91,7 +91,7 @@
 
     invoke-virtual {p2, p0}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->removeAction(Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat$AccessibilityActionCompat;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/4 p1, 0x1
@@ -108,7 +108,7 @@
 
     move-result-object p0
 
-    sget p1, Lri/h;->accessibility_tab_state_description_unselect:I
+    sget p1, Lvi/h;->accessibility_tab_state_description_unselect:I
 
     invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -116,6 +116,5 @@
 
     invoke-virtual {p2, p0}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setStateDescription(Ljava/lang/CharSequence;)V
 
-    :goto_0
     return-void
 .end method

@@ -58,7 +58,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
-    const-string/jumbo v2, "ro.build.version.oneui"
+    const-string v2, "ro.build.version.oneui"
 
     filled-new-array {v2}, [Ljava/lang/Object;
 

@@ -399,12 +399,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1050,27 +1049,27 @@
 
     div-int/lit8 v5, v3, 0x2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v6
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v7
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
     move-result v8
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
 
     move-result v9
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
     move-result v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
 
     move-result v11
 
@@ -1149,15 +1148,17 @@
 
     add-int/2addr v14, v5
 
-    iget-object v2, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mCurrText:Landroid/widget/TextView;
+    move/from16 p1, v1
 
-    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
+    iget-object v1, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mCurrText:Landroid/widget/TextView;
 
-    move-result v2
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
-    add-int/2addr v2, v12
+    move-result v1
 
-    move/from16 p1, v4
+    add-int/2addr v1, v12
+
+    move/from16 p3, v4
 
     iget-object v4, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mNextText:Landroid/widget/TextView;
 
@@ -1167,13 +1168,13 @@
 
     add-int/2addr v4, v15
 
-    invoke-static {v14, v2}, Ljava/lang/Math;->max(II)I
+    invoke-static {v14, v1}, Ljava/lang/Math;->max(II)I
 
-    move-result v2
+    move-result v1
 
-    invoke-static {v2, v4}, Ljava/lang/Math;->max(II)I
+    invoke-static {v1, v4}, Ljava/lang/Math;->max(II)I
 
-    move-result v2
+    move-result v1
 
     iget v4, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mGravity:I
 
@@ -1198,7 +1199,7 @@
     :cond_3
     sub-int/2addr v7, v11
 
-    sub-int/2addr v7, v2
+    sub-int/2addr v7, v1
 
     :goto_1
     add-int/2addr v5, v7
@@ -1214,48 +1215,48 @@
 
     sub-int/2addr v7, v11
 
-    sub-int/2addr v7, v2
+    sub-int/2addr v7, v1
 
     div-int/lit8 v7, v7, 0x2
 
     goto :goto_1
 
     :goto_2
-    iget-object v2, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mCurrText:Landroid/widget/TextView;
+    iget-object v1, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mCurrText:Landroid/widget/TextView;
 
-    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v4
 
     add-int/2addr v4, v12
 
-    invoke-virtual {v2, v13, v12, v3, v4}, Landroid/view/View;->layout(IIII)V
+    invoke-virtual {v1, v13, v12, v3, v4}, Landroid/view/View;->layout(IIII)V
 
-    iget v2, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mScaledTextSpacing:I
-
-    sub-int/2addr v13, v2
+    iget v1, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mScaledTextSpacing:I
 
     sub-int/2addr v13, v1
 
+    sub-int v13, v13, p1
+
     invoke-static {v8, v13}, Ljava/lang/Math;->min(II)I
 
-    move-result v2
+    move-result v1
 
     iget-object v4, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mPrevText:Landroid/widget/TextView;
 
-    add-int/2addr v1, v2
+    add-int v7, v1, p1
 
     invoke-virtual {v4}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v7
+    move-result v8
 
-    add-int/2addr v7, v5
+    add-int/2addr v8, v5
 
-    invoke-virtual {v4, v2, v5, v1, v7}, Landroid/view/View;->layout(IIII)V
+    invoke-virtual {v4, v1, v5, v7, v8}, Landroid/view/View;->layout(IIII)V
 
     sub-int/2addr v6, v9
 
-    sub-int v6, v6, p1
+    sub-int v6, v6, p3
 
     iget v1, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mScaledTextSpacing:I
 
@@ -1265,21 +1266,19 @@
 
     move-result v1
 
-    iget-object v2, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mNextText:Landroid/widget/TextView;
+    iget-object v3, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mNextText:Landroid/widget/TextView;
 
-    add-int v4, v1, p1
+    add-int v4, v1, p3
 
-    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {v3}, Landroid/view/View;->getMeasuredHeight()I
 
-    move-result v3
+    move-result v5
 
-    add-int/2addr v3, v10
+    add-int/2addr v5, v10
 
-    invoke-virtual {v2, v1, v10, v4, v3}, Landroid/view/View;->layout(IIII)V
+    invoke-virtual {v3, v1, v10, v4, v5}, Landroid/view/View;->layout(IIII)V
 
-    move/from16 v1, p2
-
-    iput v1, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mLastKnownPositionOffset:F
+    iput v2, v0, Landroidx/viewpager/widget/PagerTitleStrip;->mLastKnownPositionOffset:F
 
     const/4 v1, 0x0
 

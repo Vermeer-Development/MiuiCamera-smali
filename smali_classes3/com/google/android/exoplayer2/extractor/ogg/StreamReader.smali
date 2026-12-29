@@ -73,12 +73,6 @@
 
 .method private assertInitialized()V
     .locals 1
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "trackOutput",
-            "extractorOutput"
-        }
-    .end annotation
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->trackOutput:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
@@ -97,13 +91,6 @@
         value = {
             Ljava/io/IOException;
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNullIf;
-        expression = {
-            "setupData.format"
-        }
-        result = true
     .end annotation
 
     .line 1
@@ -170,20 +157,14 @@
 .end method
 
 .method private readHeadersAndUpdateState(Lcom/google/android/exoplayer2/extractor/ExtractorInput;)I
-    .locals 13
+    .locals 14
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "trackOutput"
-        }
-    .end annotation
-
-    invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->readHeaders(Lcom/google/android/exoplayer2/extractor/ExtractorInput;)Z
+    invoke-direct/range {p0 .. p1}, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->readHeaders(Lcom/google/android/exoplayer2/extractor/ExtractorInput;)Z
 
     move-result v0
 
@@ -198,21 +179,21 @@
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader$SetupData;->format:Lcom/google/android/exoplayer2/Format;
 
-    iget v1, v0, Lcom/google/android/exoplayer2/Format;->sampleRate:I
+    iget v2, v0, Lcom/google/android/exoplayer2/Format;->sampleRate:I
 
-    iput v1, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->sampleRate:I
+    iput v2, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->sampleRate:I
 
-    iget-boolean v1, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->formatSet:Z
+    iget-boolean v2, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->formatSet:Z
 
-    const/4 v2, 0x1
+    const/4 v3, 0x1
 
-    if-nez v1, :cond_1
+    if-nez v2, :cond_1
 
-    iget-object v1, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->trackOutput:Lcom/google/android/exoplayer2/extractor/TrackOutput;
+    iget-object v2, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->trackOutput:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
-    invoke-interface {v1, v0}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->format(Lcom/google/android/exoplayer2/Format;)V
+    invoke-interface {v2, v0}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->format(Lcom/google/android/exoplayer2/Format;)V
 
-    iput-boolean v2, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->formatSet:Z
+    iput-boolean v3, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->formatSet:Z
 
     :cond_1
     iget-object v0, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->setupData:Lcom/google/android/exoplayer2/extractor/ogg/StreamReader$SetupData;
@@ -230,19 +211,19 @@
     :cond_2
     invoke-interface {p1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getLength()J
 
-    move-result-wide v0
+    move-result-wide v4
 
-    const-wide/16 v3, -0x1
+    const-wide/16 v6, -0x1
 
-    cmp-long v0, v0, v3
+    cmp-long v0, v4, v6
 
     if-nez v0, :cond_3
 
     new-instance v0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader$UnseekableOggSeeker;
 
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
-    invoke-direct {v0, v1}, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader$UnseekableOggSeeker;-><init>(Lcom/google/android/exoplayer2/extractor/ogg/StreamReader$1;)V
+    invoke-direct {v0, v2}, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader$UnseekableOggSeeker;-><init>(Lcom/google/android/exoplayer2/extractor/ogg/StreamReader$1;)V
 
     iput-object v0, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->oggSeeker:Lcom/google/android/exoplayer2/extractor/ogg/OggSeeker;
 
@@ -255,13 +236,13 @@
 
     move-result-object v0
 
-    iget v1, v0, Lcom/google/android/exoplayer2/extractor/ogg/OggPageHeader;->type:I
+    iget v2, v0, Lcom/google/android/exoplayer2/extractor/ogg/OggPageHeader;->type:I
 
-    and-int/lit8 v1, v1, 0x4
+    and-int/lit8 v2, v2, 0x4
 
-    if-eqz v1, :cond_4
+    if-eqz v2, :cond_4
 
-    move v10, v2
+    move v10, v3
 
     goto :goto_0
 
@@ -269,31 +250,39 @@
     move v10, v11
 
     :goto_0
-    new-instance v12, Lcom/google/android/exoplayer2/extractor/ogg/DefaultOggSeeker;
+    new-instance v2, Lcom/google/android/exoplayer2/extractor/ogg/DefaultOggSeeker;
+
+    move-object v4, v2
 
     iget-wide v2, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->payloadStartPosition:J
 
     invoke-interface {p1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->getLength()J
 
-    move-result-wide v4
+    move-result-wide v5
 
-    iget v1, v0, Lcom/google/android/exoplayer2/extractor/ogg/OggPageHeader;->headerSize:I
+    iget v7, v0, Lcom/google/android/exoplayer2/extractor/ogg/OggPageHeader;->headerSize:I
 
-    iget v6, v0, Lcom/google/android/exoplayer2/extractor/ogg/OggPageHeader;->bodySize:I
+    iget v8, v0, Lcom/google/android/exoplayer2/extractor/ogg/OggPageHeader;->bodySize:I
 
-    add-int/2addr v1, v6
+    add-int/2addr v7, v8
 
-    int-to-long v6, v1
+    int-to-long v7, v7
 
-    iget-wide v8, v0, Lcom/google/android/exoplayer2/extractor/ogg/OggPageHeader;->granulePosition:J
-
-    move-object v0, v12
+    iget-wide v12, v0, Lcom/google/android/exoplayer2/extractor/ogg/OggPageHeader;->granulePosition:J
 
     move-object v1, p0
 
+    move-object v0, v4
+
+    move-wide v4, v5
+
+    move-wide v6, v7
+
+    move-wide v8, v12
+
     invoke-direct/range {v0 .. v10}, Lcom/google/android/exoplayer2/extractor/ogg/DefaultOggSeeker;-><init>(Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;JJJJZ)V
 
-    iput-object v12, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->oggSeeker:Lcom/google/android/exoplayer2/extractor/ogg/OggSeeker;
+    iput-object v0, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->oggSeeker:Lcom/google/android/exoplayer2/extractor/ogg/OggSeeker;
 
     :goto_1
     const/4 v0, 0x2
@@ -312,14 +301,6 @@
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "trackOutput",
-            "oggSeeker",
-            "extractorOutput"
         }
     .end annotation
 
@@ -613,13 +594,6 @@
             Ljava/io/IOException;
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNullIf;
-        expression = {
-            "#3.format"
-        }
-        result = false
-    .end annotation
 .end method
 
 .method public reset(Z)V
@@ -677,7 +651,7 @@
 
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->reset(Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget p1, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->state:I
@@ -707,6 +681,5 @@
     iput p1, p0, Lcom/google/android/exoplayer2/extractor/ogg/StreamReader;->state:I
 
     :cond_1
-    :goto_0
     return-void
 .end method

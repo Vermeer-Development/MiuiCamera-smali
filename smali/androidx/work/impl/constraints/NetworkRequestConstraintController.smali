@@ -26,10 +26,10 @@
         "(Landroid/net/ConnectivityManager;J)V",
         "Landroidx/work/Constraints;",
         "constraints",
-        "LVg/e;",
+        "LYg/f;",
         "Landroidx/work/impl/constraints/ConstraintsState;",
         "track",
-        "(Landroidx/work/Constraints;)LVg/e;",
+        "(Landroidx/work/Constraints;)LYg/f;",
         "Landroidx/work/impl/model/WorkSpec;",
         "workSpec",
         "",
@@ -127,12 +127,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -163,14 +162,14 @@
     throw p0
 .end method
 
-.method public track(Landroidx/work/Constraints;)LVg/e;
+.method public track(Landroidx/work/Constraints;)LYg/f;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/work/Constraints;",
             ")",
-            "LVg/e<",
+            "LYg/f<",
             "Landroidx/work/impl/constraints/ConstraintsState;",
             ">;"
         }
@@ -184,9 +183,9 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, p0, v1}, Landroidx/work/impl/constraints/NetworkRequestConstraintController$track$1;-><init>(Landroidx/work/Constraints;Landroidx/work/impl/constraints/NetworkRequestConstraintController;Lof/e;)V
+    invoke-direct {v0, p1, p0, v1}, Landroidx/work/impl/constraints/NetworkRequestConstraintController$track$1;-><init>(Landroidx/work/Constraints;Landroidx/work/impl/constraints/NetworkRequestConstraintController;Lrf/e;)V
 
-    invoke-static {v0}, LHh/c;->d(Lzf/p;)LVg/b;
+    invoke-static {v0}, LC3/Y1;->f(LCf/p;)LYg/b;
 
     move-result-object p0
 

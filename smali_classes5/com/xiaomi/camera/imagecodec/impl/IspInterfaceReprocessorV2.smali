@@ -279,7 +279,7 @@
 
     const-string v6, " outputFormat: "
 
-    invoke-static {v2, v0, v4, v5, v6}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2, v0, v4, v5, v6}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -295,20 +295,19 @@
 
     if-eq v2, v7, :cond_8
 
-    goto :goto_4
+    return-void
 
     :cond_8
     iget-object p0, p0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessorV2;->mYuv2JpegReprocessor:Lcom/xiaomi/camera/imagecodec/BaseReprocessor;
 
     invoke-interface {p0, p1}, Lcom/xiaomi/camera/imagecodec/Reprocessor;->submit(Lcom/xiaomi/camera/imagecodec/ReprocessData;)V
 
-    goto :goto_4
+    return-void
 
     :cond_9
     iget-object p0, p0, Lcom/xiaomi/camera/imagecodec/impl/IspInterfaceReprocessorV2;->mRaw2YuvReprocessor:Lcom/xiaomi/camera/imagecodec/BaseReprocessor;
 
     invoke-interface {p0, p1}, Lcom/xiaomi/camera/imagecodec/Reprocessor;->submit(Lcom/xiaomi/camera/imagecodec/ReprocessData;)V
 
-    :goto_4
     return-void
 .end method

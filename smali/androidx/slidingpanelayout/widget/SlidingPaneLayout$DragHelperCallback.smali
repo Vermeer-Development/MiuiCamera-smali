@@ -164,7 +164,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget-object p3, p0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout$DragHelperCallback;->this$0:Landroidx/slidingpanelayout/widget/SlidingPaneLayout;
@@ -191,7 +191,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -310,7 +309,7 @@
 
     iput-boolean p1, p0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mPreservedOpenState:Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p1, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mSlideableView:Landroid/view/View;
@@ -324,7 +323,6 @@
     iput-boolean p1, p0, Landroidx/slidingpanelayout/widget/SlidingPaneLayout;->mPreservedOpenState:Z
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

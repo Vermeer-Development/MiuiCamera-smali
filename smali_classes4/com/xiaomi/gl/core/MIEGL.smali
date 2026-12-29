@@ -6,50 +6,42 @@
 # annotations
 .annotation runtime Lkotlin/Metadata;
     d1 = {
-        "\u00002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010\u0015\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010\u0008\n\u0002\u0008\u000c\n\u0002\u0010\u000e\n\u0002\u0008\n\u001a\u0015\u0010\u0003\u001a\u00020\u00022\u0006\u0010\u0001\u001a\u00020\u0000\u00a2\u0006\u0004\u0008\u0003\u0010\u0004\u001a\u001d\u0010\n\u001a\u00020\t2\u0006\u0010\u0006\u001a\u00020\u00052\u0006\u0010\u0008\u001a\u00020\u0007\u00a2\u0006\u0004\u0008\n\u0010\u000b\u001a\u0015\u0010\u000e\u001a\u00020\u00072\u0006\u0010\r\u001a\u00020\u000c\u00a2\u0006\u0004\u0008\u000e\u0010\u000f\u001a\u0015\u0010\u0010\u001a\u00020\u00022\u0006\u0010\u0008\u001a\u00020\u0007\u00a2\u0006\u0004\u0008\u0010\u0010\u0011\u001a\u0017\u0010\u0013\u001a\u00020\u00022\u0006\u0010\u0012\u001a\u00020\u0007H\u0002\u00a2\u0006\u0004\u0008\u0013\u0010\u0011\u001a-\u0010\u0017\u001a\u00020\u00002\u0006\u0010\u0008\u001a\u00020\u00072\u0006\u0010\u0014\u001a\u00020\t2\u0006\u0010\u0015\u001a\u00020\u00002\u0006\u0010\u0016\u001a\u00020\u0005\u00a2\u0006\u0004\u0008\u0017\u0010\u0018\"\u0014\u0010\u001a\u001a\u00020\u00198\u0002X\u0082T\u00a2\u0006\u0006\n\u0004\u0008\u001a\u0010\u001b\"\u0014\u0010\u001c\u001a\u00020\u000c8\u0002X\u0082T\u00a2\u0006\u0006\n\u0004\u0008\u001c\u0010\u001d\"\u0014\u0010\u001e\u001a\u00020\u00058\u0006X\u0087\u0004\u00a2\u0006\u0006\n\u0004\u0008\u001e\u0010\u001f\"\u0014\u0010 \u001a\u00020\u00058\u0006X\u0087\u0004\u00a2\u0006\u0006\n\u0004\u0008 \u0010\u001f\"\u0014\u0010!\u001a\u00020\u00058\u0006X\u0087\u0004\u00a2\u0006\u0006\n\u0004\u0008!\u0010\u001f\"\u0014\u0010\"\u001a\u00020\u00058\u0006X\u0087\u0004\u00a2\u0006\u0006\n\u0004\u0008\"\u0010\u001f\u00a8\u0006#"
+        "\u00002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0008\n\u0000\n\u0002\u0010\u0015\n\u0002\u0008\u0004\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\n\u001a\u000e\u0010\t\u001a\u00020\n2\u0006\u0010\u000b\u001a\u00020\u000c\u001a\u0016\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u00052\u0006\u0010\u0010\u001a\u00020\u0011\u001a\u000e\u0010\u0012\u001a\u00020\u00112\u0006\u0010\u0013\u001a\u00020\u0003\u001a\u000e\u0010\u0014\u001a\u00020\n2\u0006\u0010\u0010\u001a\u00020\u0011\u001a\u0010\u0010\u0015\u001a\u00020\n2\u0006\u0010\u0016\u001a\u00020\u0011H\u0002\u001a&\u0010\u0017\u001a\u00020\u000c2\u0006\u0010\u0010\u001a\u00020\u00112\u0006\u0010\u0018\u001a\u00020\u000e2\u0006\u0010\u0019\u001a\u00020\u000c2\u0006\u0010\u001a\u001a\u00020\u0005\"\u000e\u0010\u0000\u001a\u00020\u0001X\u0082T\u00a2\u0006\u0002\n\u0000\"\u000e\u0010\u0002\u001a\u00020\u0003X\u0082T\u00a2\u0006\u0002\n\u0000\"\u0010\u0010\u0004\u001a\u00020\u00058\u0006X\u0087\u0004\u00a2\u0006\u0002\n\u0000\"\u0010\u0010\u0006\u001a\u00020\u00058\u0006X\u0087\u0004\u00a2\u0006\u0002\n\u0000\"\u0010\u0010\u0007\u001a\u00020\u00058\u0006X\u0087\u0004\u00a2\u0006\u0002\n\u0000\"\u0010\u0010\u0008\u001a\u00020\u00058\u0006X\u0087\u0004\u00a2\u0006\u0002\n\u0000\u00a8\u0006\u001b"
     }
     d2 = {
-        "Landroid/opengl/EGLContext;",
-        "context",
-        "Lkf/A;",
-        "checkEglContext",
-        "(Landroid/opengl/EGLContext;)V",
-        "",
-        "configAttrs",
-        "Landroid/opengl/EGLDisplay;",
-        "eglDisplay",
-        "Landroid/opengl/EGLConfig;",
-        "eglChooseConfig",
-        "([ILandroid/opengl/EGLDisplay;)Landroid/opengl/EGLConfig;",
-        "",
-        "displayId",
-        "eglGetDisplay",
-        "(I)Landroid/opengl/EGLDisplay;",
-        "eglInitialize",
-        "(Landroid/opengl/EGLDisplay;)V",
-        "display",
-        "checkEglDisplay",
-        "eglConfig",
-        "sharedContext",
-        "eglContextConfig",
-        "eglCreateContext",
-        "(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLConfig;Landroid/opengl/EGLContext;[I)Landroid/opengl/EGLContext;",
-        "",
         "TAG",
-        "Ljava/lang/String;",
+        "",
         "EGL_RENDERABLE_TYPE",
-        "I",
+        "",
         "EGL_CONTEXT_CONFIG",
-        "[I",
+        "",
         "EGL_CONFIG_R8G8B8A8S0D0",
         "EGL_CONFIG_R8G8B8A0S0D0",
         "EGL_CONFIG_R10G10B10A2S0D0",
+        "checkEglContext",
+        "",
+        "context",
+        "Landroid/opengl/EGLContext;",
+        "eglChooseConfig",
+        "Landroid/opengl/EGLConfig;",
+        "configAttrs",
+        "eglDisplay",
+        "Landroid/opengl/EGLDisplay;",
+        "eglGetDisplay",
+        "displayId",
+        "eglInitialize",
+        "checkEglDisplay",
+        "display",
+        "eglCreateContext",
+        "eglConfig",
+        "sharedContext",
+        "eglContextConfig",
         "mi-gl-util_release"
     }
     k = 0x2
     mv = {
-        0x1,
-        0x8,
+        0x2,
+        0x2,
         0x0
     }
     xi = 0x30
@@ -185,13 +177,19 @@
 
     const/16 v1, 0x3000
 
-    if-ne v0, v1, :cond_0
+    if-ne v0, v1, :cond_1
 
     sget-object v1, Landroid/opengl/EGL14;->EGL_NO_CONTEXT:Landroid/opengl/EGLContext;
 
-    if-ne p0, v1, :cond_1
+    if-ne p0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     new-instance p0, Ljava/lang/StringBuilder;
 
     const-string v1, "Failed to create EGLContext: "
@@ -208,7 +206,6 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/renderengine/log/LogRE;->e(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_1
     return-void
 .end method
 
@@ -221,13 +218,19 @@
 
     sget-object v1, Landroid/opengl/EGL14;->EGL_NO_DISPLAY:Landroid/opengl/EGLDisplay;
 
-    if-eq p0, v1, :cond_0
+    if-eq p0, v1, :cond_1
 
     const/16 p0, 0x3000
 
-    if-eq v0, p0, :cond_1
+    if-eq v0, p0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     new-instance p0, Ljava/lang/StringBuilder;
 
     const-string v1, "Failed to get EGLDisplay: "
@@ -244,7 +247,6 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/renderengine/log/LogRE;->e(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_1
     return-void
 .end method
 
@@ -261,11 +263,11 @@
 
     const/4 v6, 0x1
 
-    new-array v0, v6, [Landroid/opengl/EGLConfig;
+    new-array v4, v6, [Landroid/opengl/EGLConfig;
 
-    const/4 v1, 0x1
+    const/4 v0, 0x1
 
-    new-array v7, v1, [I
+    new-array v7, v0, [I
 
     const/4 v5, 0x0
 
@@ -273,11 +275,9 @@
 
     const/4 v3, 0x0
 
-    move-object v1, p1
-
     move-object v2, p0
 
-    move-object v4, v0
+    move-object v1, p1
 
     invoke-static/range {v1 .. v8}, Landroid/opengl/EGL14;->eglChooseConfig(Landroid/opengl/EGLDisplay;[II[Landroid/opengl/EGLConfig;II[II)Z
 
@@ -287,18 +287,18 @@
 
     const-string p0, "MIEGL"
 
-    const-string v1, "Failed to choose EGLConfig."
+    const-string p1, "Failed to choose EGLConfig."
 
-    invoke-static {p0, v1}, Lcom/xiaomi/renderengine/log/LogRE;->e(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1}, Lcom/xiaomi/renderengine/log/LogRE;->e(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     const/4 p0, 0x0
 
-    aget-object v1, v0, p0
+    aget-object p1, v4, p0
 
-    invoke-static {p1, v1}, Lcom/xiaomi/gl/MIGLUtil;->logConfig(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLConfig;)V
+    invoke-static {v1, p1}, Lcom/xiaomi/gl/MIGLUtil;->logConfig(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLConfig;)V
 
-    aget-object p0, v0, p0
+    aget-object p0, v4, p0
 
     invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
@@ -330,9 +330,7 @@
 
     move-result-object p0
 
-    const-string p1, "context"
-
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
     invoke-static {p0}, Lcom/xiaomi/gl/core/MIEGL;->checkEglContext(Landroid/opengl/EGLContext;)V
 
@@ -340,15 +338,13 @@
 .end method
 
 .method public static final eglGetDisplay(I)Landroid/opengl/EGLDisplay;
-    .locals 1
+    .locals 0
 
     invoke-static {p0}, Landroid/opengl/EGL14;->eglGetDisplay(I)Landroid/opengl/EGLDisplay;
 
     move-result-object p0
 
-    const-string v0, "eglDisplay"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
     invoke-static {p0}, Lcom/xiaomi/gl/core/MIEGL;->checkEglDisplay(Landroid/opengl/EGLDisplay;)V
 

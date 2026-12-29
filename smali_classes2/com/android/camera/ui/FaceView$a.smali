@@ -40,6 +40,8 @@
 
     iget p1, p1, Landroid/os/Message;->what:I
 
+    iget-object p0, p0, Lcom/android/camera/ui/FaceView$a;->a:Lcom/android/camera/ui/FaceView;
+
     const/4 v0, 0x1
 
     const/4 v1, 0x3
@@ -47,8 +49,6 @@
     const/4 v2, 0x2
 
     const/4 v3, 0x4
-
-    iget-object p0, p0, Lcom/android/camera/ui/FaceView$a;->a:Lcom/android/camera/ui/FaceView;
 
     if-eq p1, v0, :cond_4
 
@@ -61,14 +61,14 @@
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, Lcom/android/camera/ui/FaceView;->f0:Ljava/lang/String;
+    iget-object p1, p0, Lcom/android/camera/ui/FaceView;->e0:Ljava/lang/String;
 
     invoke-virtual {p0, p1}, Landroid/view/View;->announceForAccessibility(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    sget-object p1, Lcom/android/camera/ui/FaceView;->i0:[F
+    sget-object p1, Lcom/android/camera/ui/FaceView;->h0:[F
 
     invoke-virtual {p0}, Lcom/android/camera/ui/FaceView;->n()Z
 
@@ -78,25 +78,25 @@
 
     if-eqz p1, :cond_2
 
-    iget-object p1, p0, Lcom/android/camera/ui/FaceView;->w:Li5/k;
+    iget-object p1, p0, Lcom/android/camera/ui/FaceView;->w:Lk5/i;
 
-    invoke-virtual {p1, v0}, Li5/k;->a(I)V
+    invoke-virtual {p1, v0}, Lk5/i;->a(I)V
 
     invoke-virtual {p0}, Landroid/view/View;->postInvalidate()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {p0, v0}, Lcom/android/camera/ui/FaceView;->setFaceRectVisible(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
-    sget-object p1, Lcom/android/camera/ui/FaceView;->i0:[F
+    sget-object p1, Lcom/android/camera/ui/FaceView;->h0:[F
 
     invoke-virtual {p0}, Lcom/android/camera/ui/FaceView;->f()V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     iget p1, p0, Lcom/android/camera/ui/FaceView;->Q:I
@@ -113,15 +113,15 @@
 
     invoke-virtual {p0}, Lcom/android/camera/ui/FaceView;->f()V
 
-    iget-object p1, p0, Lcom/android/camera/ui/FaceView;->w:Li5/k;
+    iget-object p1, p0, Lcom/android/camera/ui/FaceView;->w:Lk5/i;
 
-    invoke-virtual {p1, v3}, Li5/k;->a(I)V
+    invoke-virtual {p1, v3}, Lk5/i;->a(I)V
 
     invoke-virtual {p0, v3}, Lcom/android/camera/ui/FaceView;->setFaceRectVisible(I)V
 
     invoke-virtual {p0}, Landroid/view/View;->postInvalidate()V
 
-    goto :goto_0
+    return-void
 
     :cond_5
     const/16 p1, 0x258

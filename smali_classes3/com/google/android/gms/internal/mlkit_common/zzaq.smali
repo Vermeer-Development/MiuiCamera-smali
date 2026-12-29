@@ -11,9 +11,6 @@
 .field final transient zzb:[Ljava/lang/Object;
 
 .field private final transient zzc:Ljava/lang/Object;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private final transient zzd:I
 
@@ -39,10 +36,6 @@
 
 .method private constructor <init>(Ljava/lang/Object;[Ljava/lang/Object;I)V
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-direct {p0}, Lcom/google/android/gms/internal/mlkit_common/zzai;-><init>()V
 
@@ -56,7 +49,7 @@
 .end method
 
 .method public static zzg(I[Ljava/lang/Object;Lcom/google/android/gms/internal/mlkit_common/zzah;)Lcom/google/android/gms/internal/mlkit_common/zzaq;
-    .locals 16
+    .locals 19
 
     move/from16 v0, p0
 
@@ -157,13 +150,16 @@
 
     invoke-static {v0, v7}, Lcom/google/android/gms/internal/mlkit_common/zzw;->zza(Ljava/lang/Object;Ljava/lang/Object;)V
 
+    move/from16 v16, v4
+
     move v0, v5
 
-    move v7, v0
+    move/from16 v17, v0
 
-    move v5, v6
+    :goto_1
+    move/from16 v18, v6
 
-    goto/16 :goto_d
+    goto/16 :goto_c
 
     :cond_4
     add-int/lit8 v7, v8, -0x1
@@ -184,7 +180,7 @@
 
     move v11, v9
 
-    :goto_1
+    :goto_2
     if-ge v9, v0, :cond_8
 
     add-int v12, v11, v11
@@ -211,36 +207,40 @@
 
     move-result v15
 
-    :goto_2
+    :goto_3
     and-int/2addr v15, v7
 
-    aget-byte v6, v8, v15
+    move/from16 v16, v4
+
+    aget-byte v4, v8, v15
+
+    move/from16 v17, v5
 
     const/16 v5, 0xff
 
-    and-int/2addr v6, v5
+    and-int/2addr v4, v5
 
-    if-ne v6, v5, :cond_6
+    if-ne v4, v5, :cond_6
 
-    int-to-byte v5, v12
+    int-to-byte v4, v12
 
-    aput-byte v5, v8, v15
+    aput-byte v4, v8, v15
 
     if-ge v11, v9, :cond_5
 
     aput-object v14, v1, v12
 
-    xor-int/lit8 v5, v12, 0x1
+    xor-int/lit8 v4, v12, 0x1
 
-    aput-object v13, v1, v5
+    aput-object v13, v1, v4
 
     :cond_5
     add-int/lit8 v11, v11, 0x1
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_6
-    aget-object v5, v1, v6
+    aget-object v5, v1, v4
 
     invoke-virtual {v14, v5}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
@@ -248,101 +248,98 @@
 
     if-eqz v5, :cond_7
 
-    xor-int/lit8 v3, v6, 0x1
+    xor-int/lit8 v3, v4, 0x1
 
-    new-instance v5, Lcom/google/android/gms/internal/mlkit_common/zzag;
+    new-instance v4, Lcom/google/android/gms/internal/mlkit_common/zzag;
 
-    aget-object v6, v1, v3
+    aget-object v5, v1, v3
 
-    invoke-static {v6}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v5}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-direct {v5, v14, v13, v6}, Lcom/google/android/gms/internal/mlkit_common/zzag;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v4, v14, v13, v5}, Lcom/google/android/gms/internal/mlkit_common/zzag;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
 
     aput-object v13, v1, v3
 
-    move-object v3, v5
+    move-object v3, v4
 
-    :goto_3
+    :goto_4
     add-int/lit8 v9, v9, 0x1
 
-    const/4 v5, 0x1
+    move/from16 v4, v16
 
-    const/4 v6, 0x2
+    move/from16 v5, v17
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_7
     add-int/lit8 v15, v15, 0x1
 
-    const/4 v5, 0x1
+    move/from16 v4, v16
 
-    const/4 v6, 0x2
+    move/from16 v5, v17
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_8
+    move/from16 v16, v4
+
+    move/from16 v17, v5
+
     if-ne v11, v0, :cond_9
+
+    move/from16 v18, v6
 
     move-object v3, v8
 
-    :goto_4
-    const/4 v5, 0x2
-
-    :goto_5
-    const/4 v7, 0x1
-
-    goto/16 :goto_d
+    goto/16 :goto_c
 
     :cond_9
-    new-array v5, v10, [Ljava/lang/Object;
+    new-array v4, v10, [Ljava/lang/Object;
 
-    aput-object v8, v5, v4
+    aput-object v8, v4, v16
 
     invoke-static {v11}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v6
+    move-result-object v5
 
-    const/4 v7, 0x1
+    aput-object v5, v4, v17
 
-    aput-object v6, v5, v7
+    aput-object v3, v4, v6
 
-    const/4 v6, 0x2
+    :goto_5
+    move-object v3, v4
 
-    aput-object v3, v5, v6
-
-    move-object v3, v5
-
-    move v5, v6
-
-    goto :goto_5
+    goto/16 :goto_1
 
     :cond_a
-    const v5, 0x8000
+    move/from16 v16, v4
 
-    if-gt v8, v5, :cond_10
+    move/from16 v17, v5
 
-    new-array v5, v8, [S
+    const v4, 0x8000
 
-    invoke-static {v5, v11}, Ljava/util/Arrays;->fill([SS)V
+    if-gt v8, v4, :cond_10
 
-    move v6, v4
+    new-array v4, v8, [S
 
-    move v8, v6
+    invoke-static {v4, v11}, Ljava/util/Arrays;->fill([SS)V
+
+    move/from16 v5, v16
+
+    move v8, v5
 
     :goto_6
-    if-ge v6, v0, :cond_e
+    if-ge v5, v0, :cond_e
 
     add-int v9, v8, v8
 
-    add-int v11, v6, v6
+    add-int v11, v5, v5
 
     aget-object v12, v1, v11
 
     invoke-static {v12}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/4 v13, 0x1
-
-    xor-int/2addr v11, v13
+    xor-int/lit8 v11, v11, 0x1
 
     aget-object v11, v1, v11
 
@@ -361,7 +358,7 @@
     :goto_7
     and-int/2addr v13, v7
 
-    aget-short v14, v5, v13
+    aget-short v14, v4, v13
 
     int-to-char v14, v14
 
@@ -371,9 +368,9 @@
 
     int-to-short v14, v9
 
-    aput-short v14, v5, v13
+    aput-short v14, v4, v13
 
-    if-ge v8, v6, :cond_b
+    if-ge v8, v5, :cond_b
 
     aput-object v12, v1, v9
 
@@ -410,7 +407,7 @@
     move-object v3, v9
 
     :goto_8
-    add-int/lit8 v6, v6, 0x1
+    add-int/lit8 v5, v5, 0x1
 
     goto :goto_6
 
@@ -422,165 +419,156 @@
     :cond_e
     if-ne v8, v0, :cond_f
 
-    :goto_9
-    move-object v3, v5
-
-    goto :goto_4
+    goto :goto_5
 
     :cond_f
-    new-array v6, v10, [Ljava/lang/Object;
+    new-array v5, v10, [Ljava/lang/Object;
 
-    aput-object v5, v6, v4
+    aput-object v4, v5, v16
 
     invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v5
+    move-result-object v4
 
-    const/4 v9, 0x1
+    aput-object v4, v5, v17
 
-    aput-object v5, v6, v9
+    aput-object v3, v5, v6
 
-    const/4 v5, 0x2
+    move-object v3, v5
 
-    aput-object v3, v6, v5
-
-    move-object v3, v6
-
-    move v7, v9
-
-    goto/16 :goto_d
+    goto/16 :goto_1
 
     :cond_10
-    const/4 v9, 0x1
+    new-array v4, v8, [I
 
-    new-array v5, v8, [I
+    invoke-static {v4, v11}, Ljava/util/Arrays;->fill([II)V
 
-    invoke-static {v5, v11}, Ljava/util/Arrays;->fill([II)V
+    move/from16 v5, v16
 
-    move v6, v4
+    move v8, v5
 
-    move v8, v6
+    :goto_9
+    if-ge v5, v0, :cond_14
 
-    :goto_a
-    if-ge v6, v0, :cond_14
+    add-int v9, v8, v8
 
-    add-int v12, v8, v8
+    add-int v12, v5, v5
 
-    add-int v13, v6, v6
+    aget-object v13, v1, v12
 
-    aget-object v14, v1, v13
-
-    invoke-static {v14}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    xor-int/2addr v13, v9
-
-    aget-object v9, v1, v13
-
-    invoke-static {v9}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    invoke-static {v14, v9}, Lcom/google/android/gms/internal/mlkit_common/zzw;->zza(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    invoke-virtual {v14}, Ljava/lang/Object;->hashCode()I
-
-    move-result v13
-
-    invoke-static {v13}, Lcom/google/android/gms/internal/mlkit_common/zzy;->zza(I)I
-
-    move-result v13
-
-    :goto_b
-    and-int/2addr v13, v7
-
-    aget v15, v5, v13
-
-    if-ne v15, v11, :cond_12
-
-    aput v12, v5, v13
-
-    if-ge v8, v6, :cond_11
-
-    aput-object v14, v1, v12
+    invoke-static {v13}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     xor-int/lit8 v12, v12, 0x1
 
-    aput-object v9, v1, v12
+    aget-object v12, v1, v12
+
+    invoke-static {v12}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-static {v13, v12}, Lcom/google/android/gms/internal/mlkit_common/zzw;->zza(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-virtual {v13}, Ljava/lang/Object;->hashCode()I
+
+    move-result v14
+
+    invoke-static {v14}, Lcom/google/android/gms/internal/mlkit_common/zzy;->zza(I)I
+
+    move-result v14
+
+    :goto_a
+    and-int/2addr v14, v7
+
+    aget v15, v4, v14
+
+    if-ne v15, v11, :cond_12
+
+    aput v9, v4, v14
+
+    if-ge v8, v5, :cond_11
+
+    aput-object v13, v1, v9
+
+    xor-int/lit8 v9, v9, 0x1
+
+    aput-object v12, v1, v9
 
     :cond_11
     add-int/lit8 v8, v8, 0x1
 
-    goto :goto_c
-
-    :cond_12
-    aget-object v11, v1, v15
-
-    invoke-virtual {v14, v11}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v11
-
-    if-eqz v11, :cond_13
-
-    xor-int/lit8 v3, v15, 0x1
-
-    new-instance v11, Lcom/google/android/gms/internal/mlkit_common/zzag;
-
-    aget-object v12, v1, v3
-
-    invoke-static {v12}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
-
-    invoke-direct {v11, v14, v9, v12}, Lcom/google/android/gms/internal/mlkit_common/zzag;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
-
-    aput-object v9, v1, v3
-
-    move-object v3, v11
-
-    :goto_c
-    add-int/lit8 v6, v6, 0x1
-
-    const/4 v9, 0x1
-
-    const/4 v11, -0x1
-
-    goto :goto_a
-
-    :cond_13
-    add-int/lit8 v13, v13, 0x1
-
-    const/4 v11, -0x1
+    move/from16 v18, v6
 
     goto :goto_b
 
-    :cond_14
-    if-ne v8, v0, :cond_15
+    :cond_12
+    move/from16 v18, v6
 
-    goto :goto_9
+    aget-object v6, v1, v15
 
-    :cond_15
-    new-array v6, v10, [Ljava/lang/Object;
+    invoke-virtual {v13, v6}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
-    aput-object v5, v6, v4
+    move-result v6
 
-    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    if-eqz v6, :cond_13
 
-    move-result-object v5
+    xor-int/lit8 v3, v15, 0x1
 
-    const/4 v7, 0x1
+    new-instance v6, Lcom/google/android/gms/internal/mlkit_common/zzag;
 
-    aput-object v5, v6, v7
+    aget-object v9, v1, v3
 
-    const/4 v5, 0x2
+    invoke-static {v9}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    aput-object v3, v6, v5
+    invoke-direct {v6, v13, v12, v9}, Lcom/google/android/gms/internal/mlkit_common/zzag;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    aput-object v12, v1, v3
 
     move-object v3, v6
 
-    :goto_d
-    instance-of v6, v3, [Ljava/lang/Object;
+    :goto_b
+    add-int/lit8 v5, v5, 0x1
 
-    if-eqz v6, :cond_17
+    move/from16 v6, v18
+
+    goto :goto_9
+
+    :cond_13
+    add-int/lit8 v14, v14, 0x1
+
+    move/from16 v6, v18
+
+    goto :goto_a
+
+    :cond_14
+    move/from16 v18, v6
+
+    if-ne v8, v0, :cond_15
+
+    move-object v3, v4
+
+    goto :goto_c
+
+    :cond_15
+    new-array v5, v10, [Ljava/lang/Object;
+
+    aput-object v4, v5, v16
+
+    invoke-static {v8}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    aput-object v4, v5, v17
+
+    aput-object v3, v5, v18
+
+    move-object v3, v5
+
+    :goto_c
+    instance-of v4, v3, [Ljava/lang/Object;
+
+    if-eqz v4, :cond_17
 
     check-cast v3, [Ljava/lang/Object;
 
-    aget-object v0, v3, v5
+    aget-object v0, v3, v18
 
     check-cast v0, Lcom/google/android/gms/internal/mlkit_common/zzag;
 
@@ -588,9 +576,9 @@
 
     iput-object v0, v2, Lcom/google/android/gms/internal/mlkit_common/zzah;->zzc:Lcom/google/android/gms/internal/mlkit_common/zzag;
 
-    aget-object v0, v3, v4
+    aget-object v0, v3, v16
 
-    aget-object v2, v3, v7
+    aget-object v2, v3, v17
 
     check-cast v2, Ljava/lang/Integer;
 
@@ -608,7 +596,7 @@
 
     move v0, v2
 
-    goto :goto_e
+    goto :goto_d
 
     :cond_16
     invoke-virtual {v0}, Lcom/google/android/gms/internal/mlkit_common/zzag;->zza()Ljava/lang/IllegalArgumentException;
@@ -618,7 +606,7 @@
     throw v0
 
     :cond_17
-    :goto_e
+    :goto_d
     new-instance v2, Lcom/google/android/gms/internal/mlkit_common/zzaq;
 
     invoke-direct {v2, v3, v1, v0}, Lcom/google/android/gms/internal/mlkit_common/zzaq;-><init>(Ljava/lang/Object;[Ljava/lang/Object;I)V
@@ -639,12 +627,6 @@
 # virtual methods
 .method public final get(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 8
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     const/4 v0, 0x0
 

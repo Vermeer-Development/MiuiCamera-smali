@@ -21,7 +21,7 @@
         "()V",
         "Lcom/faceunity/core/entity/FUBundleData;",
         "bundleData",
-        "Lkf/A;",
+        "Lnf/x;",
         "bindControlBundle",
         "(Lcom/faceunity/core/entity/FUBundleData;)V",
         "Lcom/faceunity/core/avatar/model/Scene;",
@@ -63,7 +63,7 @@
         "Lkotlin/Function0;",
         "block",
         "executeGLAction",
-        "(Lzf/a;Z)V",
+        "(LCf/a;Z)V",
         "Lcom/faceunity/core/entity/FUAvatarAnimFilterParams;",
         "filter",
         "setAvatarAnimFilterParams",
@@ -77,7 +77,7 @@
         "(Lcom/faceunity/core/entity/FUBundleData;Ljava/lang/String;Ljava/util/List;)Lcom/faceunity/core/entity/FUAvatarComponentModifyResult;",
         "Lcom/faceunity/core/avatar/control/AvatarController;",
         "mFUAvatarController$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMFUAvatarController$lib_core_release",
         "()Lcom/faceunity/core/avatar/control/AvatarController;",
         "mFUAvatarController",
@@ -114,7 +114,7 @@
 
 .field private volatile mBundleExternalStorageCacheDirectory:Ljava/lang/String;
 
-.field private final mFUAvatarController$delegate:Lkf/f;
+.field private final mFUAvatarController$delegate:Lnf/e;
 
 .field private volatile mProgramBinaryDirectory:Ljava/lang/String;
 
@@ -153,11 +153,11 @@
     .line 2
     sget-object v0, Lcom/faceunity/core/faceunity/FUSceneKit$mFUAvatarController$2;->INSTANCE:Lcom/faceunity/core/faceunity/FUSceneKit$mFUAvatarController$2;
 
-    invoke-static {v0}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v0}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/faceunity/core/faceunity/FUSceneKit;->mFUAvatarController$delegate:Lkf/f;
+    iput-object v0, p0, Lcom/faceunity/core/faceunity/FUSceneKit;->mFUAvatarController$delegate:Lnf/e;
 
     .line 3
     new-instance v0, Ljava/util/concurrent/CopyOnWriteArraySet;
@@ -238,7 +238,7 @@
     return-void
 .end method
 
-.method public static synthetic executeGLAction$default(Lcom/faceunity/core/faceunity/FUSceneKit;Lzf/a;ZILjava/lang/Object;)V
+.method public static synthetic executeGLAction$default(Lcom/faceunity/core/faceunity/FUSceneKit;LCf/a;ZILjava/lang/Object;)V
     .locals 0
 
     and-int/lit8 p3, p3, 0x2
@@ -248,7 +248,7 @@
     const/4 p2, 0x1
 
     :cond_0
-    invoke-virtual {p0, p1, p2}, Lcom/faceunity/core/faceunity/FUSceneKit;->executeGLAction(Lzf/a;Z)V
+    invoke-virtual {p0, p1, p2}, Lcom/faceunity/core/faceunity/FUSceneKit;->executeGLAction(LCf/a;Z)V
 
     return-void
 .end method
@@ -519,13 +519,13 @@
     return-void
 .end method
 
-.method public final executeGLAction(Lzf/a;)V
+.method public final executeGLAction(LCf/a;)V
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -537,18 +537,18 @@
     const/4 v2, 0x0
 
     .line 1
-    invoke-static {p0, p1, v2, v0, v1}, Lcom/faceunity/core/faceunity/FUSceneKit;->executeGLAction$default(Lcom/faceunity/core/faceunity/FUSceneKit;Lzf/a;ZILjava/lang/Object;)V
+    invoke-static {p0, p1, v2, v0, v1}, Lcom/faceunity/core/faceunity/FUSceneKit;->executeGLAction$default(Lcom/faceunity/core/faceunity/FUSceneKit;LCf/a;ZILjava/lang/Object;)V
 
     return-void
 .end method
 
-.method public final executeGLAction(Lzf/a;Z)V
+.method public final executeGLAction(LCf/a;Z)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;Z)V"
         }
     .end annotation
@@ -562,7 +562,7 @@
 
     move-result-object p0
 
-    invoke-virtual {p0, p1, p2}, Lcom/faceunity/core/avatar/control/AvatarController;->doGLAction$lib_core_release(Lzf/a;Z)V
+    invoke-virtual {p0, p1, p2}, Lcom/faceunity/core/avatar/control/AvatarController;->doGLAction$lib_core_release(LCf/a;Z)V
 
     return-void
 .end method
@@ -672,9 +672,9 @@
 .method public final getMFUAvatarController$lib_core_release()Lcom/faceunity/core/avatar/control/AvatarController;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/faceunity/FUSceneKit;->mFUAvatarController$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/faceunity/FUSceneKit;->mFUAvatarController$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 

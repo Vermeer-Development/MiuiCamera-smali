@@ -60,7 +60,7 @@
 
     const-string v0, "RecorderController"
 
-    const-string/jumbo v1, "stopRecorder E"
+    const-string v1, "stopRecorder E"
 
     const/4 v2, 0x0
 
@@ -92,49 +92,49 @@
 
     move-result-wide v4
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v1
 
     iget v6, p0, Lcom/android/camera/module/video/u;->a:I
 
-    invoke-virtual {v1, v6}, LF3/f;->d0(I)Z
+    invoke-virtual {v1, v6}, LH3/f;->d0(I)Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object v1
 
-    sget-object v6, LL3/a;->Z:LL3/a;
+    sget-object v6, LN3/a;->Z:LN3/a;
 
-    invoke-virtual {v1, v6}, LL3/n;->n(LL3/a;)V
+    invoke-virtual {v1, v6}, LN3/m;->n(LN3/a;)V
 
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object v1
 
-    sget-object v6, LL3/a;->Y:LL3/a;
+    sget-object v6, LN3/a;->Y:LN3/a;
 
-    invoke-virtual {v1, v6}, LL3/n;->n(LL3/a;)V
+    invoke-virtual {v1, v6}, LN3/m;->n(LN3/a;)V
 
     :goto_0
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object v1
 
-    const-string/jumbo v6, "stop_record_media_recorder"
+    const-string v6, "stop_record_media_recorder"
 
-    invoke-virtual {v1, v6}, LL3/n;->m(Ljava/lang/String;)V
+    invoke-virtual {v1, v6}, LN3/m;->m(Ljava/lang/String;)V
 
-    const-string/jumbo v1, "stop_videorecord_cost"
+    const-string v1, "stop_videorecord_cost"
 
-    sget-object v6, LD4/j;->a:Ljava/util/LinkedHashMap;
+    sget-object v6, LF4/j;->a:Ljava/util/LinkedHashMap;
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
@@ -158,7 +158,7 @@
     :try_start_1
     const-string v6, "RecorderController"
 
-    const-string/jumbo v7, "stopRecorder enter lock"
+    const-string v7, "stopRecorder enter lock"
 
     new-array v8, v2, [Ljava/lang/Object;
 
@@ -166,23 +166,23 @@
 
     iget-object v6, p0, Lcom/android/camera/module/video/u;->c:Lcom/android/camera/module/video/v;
 
-    iget-object v6, v6, Lcom/android/camera/module/video/v;->a:LHb/q;
+    iget-object v6, v6, Lcom/android/camera/module/video/v;->a:LJb/p;
 
     if-eqz v6, :cond_1
 
     const/4 v7, 0x0
 
-    invoke-interface {v6, v7}, LHb/q;->v(LHb/q$a;)V
+    invoke-interface {v6, v7}, LJb/p;->m(LJb/p$a;)V
 
     iget-object v6, p0, Lcom/android/camera/module/video/u;->c:Lcom/android/camera/module/video/v;
 
-    iget-object v6, v6, Lcom/android/camera/module/video/v;->a:LHb/q;
+    iget-object v6, v6, Lcom/android/camera/module/video/v;->a:LJb/p;
 
-    invoke-interface {v6, v7}, LHb/q;->s(LHb/q$c;)V
+    invoke-interface {v6, v7}, LJb/p;->q(LJb/p$c;)V
 
     const-string v6, "RecorderController"
 
-    const-string/jumbo v7, "stop E"
+    const-string v7, "stop E"
 
     new-array v8, v2, [Ljava/lang/Object;
 
@@ -190,29 +190,31 @@
 
     iget-object v6, p0, Lcom/android/camera/module/video/u;->c:Lcom/android/camera/module/video/v;
 
-    iget-object v6, v6, Lcom/android/camera/module/video/v;->a:LHb/q;
+    iget-object v6, v6, Lcom/android/camera/module/video/v;->a:LJb/p;
 
-    new-instance v7, Lcom/android/camera/module/video/t;
+    new-instance v7, LYa/a;
 
-    invoke-direct {v7, p0}, Lcom/android/camera/module/video/t;-><init>(Lcom/android/camera/module/video/u;)V
+    const/4 v8, 0x1
 
-    invoke-interface {v6, v7}, LHb/q;->o(Lcom/android/camera/module/video/t;)V
+    invoke-direct {v7, p0, v8}, LYa/a;-><init>(Ljava/lang/Object;I)V
+
+    invoke-interface {v6, v7}, LJb/p;->j(LYa/a;)V
 
     const-string v6, "RecorderController"
 
-    const-string/jumbo v7, "stop X"
+    const-string v7, "stop X"
 
     new-array v8, v2, [Ljava/lang/Object;
 
     invoke-static {v6, v7, v8}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object v6
 
-    const-string/jumbo v7, "stop_record_media_recorder"
+    const-string v7, "stop_record_media_recorder"
 
-    invoke-virtual {v6, v7}, LL3/n;->c(Ljava/lang/String;)J
+    invoke-virtual {v6, v7}, LN3/m;->c(Ljava/lang/String;)J
 
     goto :goto_1
 
@@ -225,7 +227,7 @@
     :goto_1
     const-string v6, "RecorderController"
 
-    const-string/jumbo v7, "stopRecorder exit lock"
+    const-string v7, "stopRecorder exit lock"
 
     new-array v8, v2, [Ljava/lang/Object;
 
@@ -279,46 +281,46 @@
     invoke-interface {v0, v3}, Lcom/android/camera/module/video/v$a;->enableCameraControls(Z)V
 
     :cond_2
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object v1
 
-    sget-object v6, LL3/a;->R0:LL3/a;
+    sget-object v6, LN3/a;->Q0:LN3/a;
 
     const-wide/16 v7, 0x7d0
 
     new-array v9, v2, [Ljava/lang/String;
 
-    invoke-virtual {v1, v6, v7, v8, v9}, LL3/n;->a(LL3/a;J[Ljava/lang/String;)V
+    invoke-virtual {v1, v6, v7, v8, v9}, LN3/m;->a(LN3/a;J[Ljava/lang/String;)V
 
     :goto_3
     iget-object v1, p0, Lcom/android/camera/module/video/u;->c:Lcom/android/camera/module/video/v;
 
-    iget-object v1, v1, Lcom/android/camera/module/video/v;->f:Lcom/android/camera/module/video/s;
+    iget-object v1, v1, Lcom/android/camera/module/video/v;->f:Lcom/android/camera/module/video/t;
 
-    iput-boolean v3, v1, Lcom/android/camera/module/video/s;->h:Z
+    iput-boolean v3, v1, Lcom/android/camera/module/video/t;->h:Z
 
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object v1
 
-    sget-object v6, LL3/a;->Z:LL3/a;
+    sget-object v6, LN3/a;->Z:LN3/a;
 
-    sget-object v7, LL3/a;->Y:LL3/a;
+    sget-object v7, LN3/a;->Y:LN3/a;
 
-    filled-new-array {v6, v7}, [LL3/a;
+    filled-new-array {v6, v7}, [LN3/a;
 
     move-result-object v6
 
-    invoke-virtual {v1, v6}, LL3/n;->p([LL3/a;)J
+    invoke-virtual {v1, v6}, LN3/m;->p([LN3/a;)J
 
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object v1
 
-    const-string/jumbo v6, "stop_record_recorder_release"
+    const-string v6, "stop_record_recorder_release"
 
-    invoke-virtual {v1, v6}, LL3/n;->m(Ljava/lang/String;)V
+    invoke-virtual {v1, v6}, LN3/m;->m(Ljava/lang/String;)V
 
     if-eqz v0, :cond_3
 
@@ -387,7 +389,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/module/video/v;->o()V
 
-    invoke-static {v2}, Lcom/android/camera/data/data/l;->x0(Z)V
+    invoke-static {v2}, Lcom/android/camera/data/data/k;->x0(Z)V
 
     invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
@@ -397,7 +399,7 @@
 
     const-string p0, "RecorderController"
 
-    const-string/jumbo p1, "stopRecorder X"
+    const-string p1, "stopRecorder X"
 
     new-array v0, v2, [Ljava/lang/Object;
 

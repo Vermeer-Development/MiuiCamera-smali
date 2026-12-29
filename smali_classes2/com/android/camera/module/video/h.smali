@@ -18,15 +18,15 @@
 
 .field public final c:Lcom/android/camera/module/video/A;
 
-.field public final d:Lcom/android/camera/module/video/s;
+.field public final d:Lcom/android/camera/module/video/t;
 
-.field public final e:LTb/a$a;
+.field public final e:LVb/a$a;
 
 .field public final f:Lcom/android/camera/module/video/AiAudioController;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/concurrent/Future;Lcom/android/camera/module/video/v;Lcom/android/camera/module/video/A;Lcom/android/camera/module/video/s;LTb/a$a;Lcom/android/camera/module/video/AiAudioController;)V
+.method public constructor <init>(Ljava/util/concurrent/Future;Lcom/android/camera/module/video/v;Lcom/android/camera/module/video/A;Lcom/android/camera/module/video/t;LVb/a$a;Lcom/android/camera/module/video/AiAudioController;)V
     .locals 0
     .param p1    # Ljava/util/concurrent/Future;
         .annotation build Landroidx/annotation/NonNull;
@@ -40,11 +40,11 @@
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
-    .param p4    # Lcom/android/camera/module/video/s;
+    .param p4    # Lcom/android/camera/module/video/t;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
-    .param p5    # LTb/a$a;
+    .param p5    # LVb/a$a;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
@@ -60,8 +60,8 @@
             ">;",
             "Lcom/android/camera/module/video/v;",
             "Lcom/android/camera/module/video/A;",
-            "Lcom/android/camera/module/video/s;",
-            "LTb/a$a;",
+            "Lcom/android/camera/module/video/t;",
+            "LVb/a$a;",
             "Lcom/android/camera/module/video/AiAudioController;",
             ")V"
         }
@@ -73,9 +73,9 @@
 
     iput-object p3, p0, Lcom/android/camera/module/video/h;->c:Lcom/android/camera/module/video/A;
 
-    iput-object p4, p0, Lcom/android/camera/module/video/h;->d:Lcom/android/camera/module/video/s;
+    iput-object p4, p0, Lcom/android/camera/module/video/h;->d:Lcom/android/camera/module/video/t;
 
-    iput-object p5, p0, Lcom/android/camera/module/video/h;->e:LTb/a$a;
+    iput-object p5, p0, Lcom/android/camera/module/video/h;->e:LVb/a$a;
 
     iput-object p6, p0, Lcom/android/camera/module/video/h;->f:Lcom/android/camera/module/video/AiAudioController;
 

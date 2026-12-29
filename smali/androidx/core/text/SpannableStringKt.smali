@@ -13,7 +13,7 @@
         "Landroid/text/Spannable;",
         "toSpannable",
         "(Ljava/lang/CharSequence;)Landroid/text/Spannable;",
-        "Lkf/A;",
+        "Lnf/x;",
         "clearSpans",
         "(Landroid/text/Spannable;)V",
         "",
@@ -23,9 +23,9 @@
         "span",
         "set",
         "(Landroid/text/Spannable;IILjava/lang/Object;)V",
-        "LFf/d;",
+        "LIf/d;",
         "range",
-        "(Landroid/text/Spannable;LFf/d;Ljava/lang/Object;)V",
+        "(Landroid/text/Spannable;LIf/d;Ljava/lang/Object;)V",
         "core-ktx_release"
     }
     k = 0x2
@@ -82,16 +82,16 @@
     return-void
 .end method
 
-.method public static final set(Landroid/text/Spannable;LFf/d;Ljava/lang/Object;)V
+.method public static final set(Landroid/text/Spannable;LIf/d;Ljava/lang/Object;)V
     .locals 2
 
     .line 2
-    iget v0, p1, LFf/b;->a:I
+    iget v0, p1, LIf/b;->a:I
 
     const/16 v1, 0x11
 
     .line 3
-    iget p1, p1, LFf/b;->b:I
+    iget p1, p1, LIf/b;->b:I
 
     invoke-interface {p0, p2, v0, p1, v1}, Landroid/text/Spannable;->setSpan(Ljava/lang/Object;III)V
 

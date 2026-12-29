@@ -106,7 +106,7 @@
 
     invoke-static {v0, v1, v2}, Lcom/google/android/exoplayer2/util/MediaFormatUtil;->maybeSetInteger(Landroid/media/MediaFormat;Ljava/lang/String;I)V
 
-    const-string/jumbo v1, "sample-rate"
+    const-string v1, "sample-rate"
 
     iget v2, p0, Lcom/google/android/exoplayer2/Format;->sampleRate:I
 
@@ -118,7 +118,7 @@
 
     invoke-static {v0, v1, v2}, Lcom/google/android/exoplayer2/util/MediaFormatUtil;->maybeSetInteger(Landroid/media/MediaFormat;Ljava/lang/String;I)V
 
-    const-string/jumbo v1, "rotation-degrees"
+    const-string v1, "rotation-degrees"
 
     iget v2, p0, Lcom/google/android/exoplayer2/Format;->rotationDegrees:I
 
@@ -259,7 +259,7 @@
 
     if-ne p1, v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const-string v0, "exo-pcm-encoding-int"
@@ -288,23 +288,24 @@
 
     if-eq p1, v0, :cond_4
 
+    :goto_0
     return-void
 
     :cond_1
     const/16 v0, 0x16
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_2
     const/16 v0, 0x15
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_3
     const/4 v0, 0x0
 
     :cond_4
-    :goto_0
+    :goto_1
     const-string p1, "pcm-encoding"
 
     invoke-virtual {p0, p1, v0}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
@@ -365,11 +366,11 @@
     move p1, v2
 
     :goto_0
-    const-string/jumbo v0, "sar-width"
+    const-string v0, "sar-width"
 
     invoke-virtual {p0, v0, v2}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
 
-    const-string/jumbo v0, "sar-height"
+    const-string v0, "sar-height"
 
     invoke-virtual {p0, v0, p1}, Landroid/media/MediaFormat;->setInteger(Ljava/lang/String;I)V
 
@@ -431,7 +432,7 @@
 
     const-string v1, "csd-"
 
-    invoke-static {v0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 

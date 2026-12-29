@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final a:LDa/a;
+.field public final a:LFa/a;
 
 .field public final b:Ljava/lang/String;
 
@@ -14,7 +14,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;LDa/a;)V
+.method public constructor <init>(Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;LFa/a;)V
     .locals 1
     .param p1    # Lcom/xiaomi/camera/features/ocr/ui/widgets/OCRContentView;
         .annotation build Landroidx/annotation/NonNull;
@@ -35,13 +35,13 @@
 
     iput-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;->d:Landroid/graphics/Rect;
 
-    iput-object p2, p0, Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;->a:LDa/a;
+    iput-object p2, p0, Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;->a:LFa/a;
 
     invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p1
 
-    sget p2, LBa/f;->msg_toast_doc4_text_not_found:I
+    sget p2, LDa/f;->msg_toast_doc4_text_not_found:I
 
     invoke-virtual {p1, p2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -57,13 +57,13 @@
 .method public final getVirtualViewAt(FF)I
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;->a:LDa/a;
+    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;->a:LFa/a;
 
-    invoke-virtual {p0, p1, p2}, LDa/a;->i(FF)LDa/a$f;
+    invoke-virtual {p0, p1, p2}, LFa/a;->i(FF)LFa/a$f;
 
     move-result-object p0
 
-    iget p0, p0, LDa/a$f;->a:I
+    iget p0, p0, LFa/a$f;->a:I
 
     if-gez p0, :cond_0
 
@@ -84,9 +84,9 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;->a:LDa/a;
+    iget-object p0, p0, Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;->a:LFa/a;
 
-    iget-object p0, p0, LDa/a;->a:Ljava/util/ArrayList;
+    iget-object p0, p0, LFa/a;->a:Ljava/util/ArrayList;
 
     invoke-static {p0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
 
@@ -151,9 +151,9 @@
         .end annotation
     .end param
 
-    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;->a:LDa/a;
+    iget-object v0, p0, Lcom/xiaomi/camera/features/ocr/ui/utils/OCRContentAccessHelper;->a:LFa/a;
 
-    iget-object v0, v0, LDa/a;->a:Ljava/util/ArrayList;
+    iget-object v0, v0, LFa/a;->a:Ljava/util/ArrayList;
 
     invoke-static {v0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
 
@@ -184,9 +184,9 @@
 
     move-result-object p0
 
-    check-cast p0, LDa/a$d;
+    check-cast p0, LFa/a$d;
 
-    iget-object p0, p0, LDa/a$d;->c:Ljava/lang/String;
+    iget-object p0, p0, LFa/a$d;->c:Ljava/lang/String;
 
     invoke-virtual {p2, p0}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setContentDescription(Ljava/lang/CharSequence;)V
 
@@ -198,7 +198,7 @@
 
     invoke-virtual {p2, p0}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setBoundsInParent(Landroid/graphics/Rect;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
@@ -210,6 +210,5 @@
 
     invoke-virtual {p2, p0}, Landroidx/core/view/accessibility/AccessibilityNodeInfoCompat;->setBoundsInParent(Landroid/graphics/Rect;)V
 
-    :goto_1
     return-void
 .end method

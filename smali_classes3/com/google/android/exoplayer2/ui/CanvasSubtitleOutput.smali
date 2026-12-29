@@ -66,9 +66,7 @@
     iput-object p1, p0, Lcom/google/android/exoplayer2/ui/CanvasSubtitleOutput;->painters:Ljava/util/List;
 
     .line 4
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/ui/CanvasSubtitleOutput;->cues:Ljava/util/List;
 
@@ -177,7 +175,7 @@
 
 # virtual methods
 .method public dispatchDraw(Landroid/graphics/Canvas;)V
-    .locals 22
+    .locals 17
 
     move-object/from16 v0, p0
 
@@ -189,146 +187,122 @@
 
     if-eqz v2, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v2
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingLeft()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingLeft()I
 
-    move-result v14
+    move-result v10
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingTop()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingTop()I
 
-    move-result v15
+    move-result v11
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v3
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingRight()I
 
     move-result v4
 
-    sub-int v13, v3, v4
+    sub-int v12, v3, v4
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getPaddingBottom()I
+    invoke-virtual {v0}, Landroid/view/View;->getPaddingBottom()I
 
     move-result v3
 
-    sub-int v12, v2, v3
+    sub-int v13, v2, v3
 
-    if-le v12, v15, :cond_4
+    if-le v13, v11, :cond_4
 
-    if-gt v13, v14, :cond_1
+    if-gt v12, v10, :cond_1
 
     goto :goto_1
 
     :cond_1
-    sub-int v11, v12, v15
+    sub-int v14, v13, v11
 
     iget v3, v0, Lcom/google/android/exoplayer2/ui/CanvasSubtitleOutput;->textSizeType:I
 
     iget v4, v0, Lcom/google/android/exoplayer2/ui/CanvasSubtitleOutput;->textSize:F
 
-    invoke-static {v3, v4, v2, v11}, Lcom/google/android/exoplayer2/ui/SubtitleViewUtils;->resolveTextSize(IFII)F
+    invoke-static {v3, v4, v2, v14}, Lcom/google/android/exoplayer2/ui/SubtitleViewUtils;->resolveTextSize(IFII)F
 
-    move-result v16
+    move-result v6
 
     const/4 v3, 0x0
 
-    cmpg-float v3, v16, v3
+    cmpg-float v3, v6, v3
 
     if-gtz v3, :cond_2
 
-    return-void
+    goto :goto_1
 
     :cond_2
     invoke-interface {v1}, Ljava/util/List;->size()I
 
-    move-result v10
+    move-result v15
 
     const/4 v3, 0x0
 
-    move v9, v3
-
     :goto_0
-    if-ge v9, v10, :cond_4
+    if-ge v3, v15, :cond_4
 
-    invoke-interface {v1, v9}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v1, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v4
 
-    check-cast v3, Lcom/google/android/exoplayer2/text/Cue;
+    check-cast v4, Lcom/google/android/exoplayer2/text/Cue;
 
-    iget v4, v3, Lcom/google/android/exoplayer2/text/Cue;->verticalType:I
+    iget v5, v4, Lcom/google/android/exoplayer2/text/Cue;->verticalType:I
 
-    const/high16 v5, -0x80000000
+    const/high16 v7, -0x80000000
 
-    if-eq v4, v5, :cond_3
+    if-eq v5, v7, :cond_3
 
-    invoke-static {v3}, Lcom/google/android/exoplayer2/ui/CanvasSubtitleOutput;->repositionVerticalCue(Lcom/google/android/exoplayer2/text/Cue;)Lcom/google/android/exoplayer2/text/Cue;
+    invoke-static {v4}, Lcom/google/android/exoplayer2/ui/CanvasSubtitleOutput;->repositionVerticalCue(Lcom/google/android/exoplayer2/text/Cue;)Lcom/google/android/exoplayer2/text/Cue;
 
-    move-result-object v3
+    move-result-object v4
 
     :cond_3
-    move-object v4, v3
+    iget v5, v4, Lcom/google/android/exoplayer2/text/Cue;->textSizeType:I
 
-    iget v3, v4, Lcom/google/android/exoplayer2/text/Cue;->textSizeType:I
+    iget v7, v4, Lcom/google/android/exoplayer2/text/Cue;->textSize:F
 
-    iget v5, v4, Lcom/google/android/exoplayer2/text/Cue;->textSize:F
-
-    invoke-static {v3, v5, v2, v11}, Lcom/google/android/exoplayer2/ui/SubtitleViewUtils;->resolveTextSize(IFII)F
+    invoke-static {v5, v7, v2, v14}, Lcom/google/android/exoplayer2/ui/SubtitleViewUtils;->resolveTextSize(IFII)F
 
     move-result v7
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/CanvasSubtitleOutput;->painters:Ljava/util/List;
+    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/CanvasSubtitleOutput;->painters:Ljava/util/List;
 
-    invoke-interface {v3, v9}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v5, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v5
 
-    check-cast v3, Lcom/google/android/exoplayer2/ui/SubtitlePainter;
+    check-cast v5, Lcom/google/android/exoplayer2/ui/SubtitlePainter;
+
+    move v8, v3
+
+    move-object v3, v5
 
     iget-object v5, v0, Lcom/google/android/exoplayer2/ui/CanvasSubtitleOutput;->style:Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;
 
+    move v9, v8
+
     iget v8, v0, Lcom/google/android/exoplayer2/ui/CanvasSubtitleOutput;->bottomPaddingFraction:F
 
-    move/from16 v6, v16
-
-    move/from16 v17, v9
+    move/from16 v16, v9
 
     move-object/from16 v9, p1
 
-    move/from16 v18, v10
-
-    move v10, v14
-
-    move/from16 v19, v11
-
-    move v11, v15
-
-    move/from16 v20, v12
-
-    move v12, v13
-
-    move/from16 v21, v13
-
-    move/from16 v13, v20
-
     invoke-virtual/range {v3 .. v13}, Lcom/google/android/exoplayer2/ui/SubtitlePainter;->draw(Lcom/google/android/exoplayer2/text/Cue;Lcom/google/android/exoplayer2/ui/CaptionStyleCompat;FFFLandroid/graphics/Canvas;IIII)V
 
-    add-int/lit8 v9, v17, 0x1
-
-    move/from16 v10, v18
-
-    move/from16 v11, v19
-
-    move/from16 v12, v20
-
-    move/from16 v13, v21
+    add-int/lit8 v3, v16, 0x1
 
     goto :goto_0
 

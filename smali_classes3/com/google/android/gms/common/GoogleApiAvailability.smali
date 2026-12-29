@@ -557,7 +557,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p1}, Lcom/google/android/gms/common/api/internal/zacc;->zaa(Landroid/app/Activity;)Lcom/google/android/gms/common/api/internal/zacc;
@@ -576,7 +576,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -738,19 +737,19 @@
 
     invoke-virtual/range {v0 .. v5}, Lcom/google/android/gms/common/GoogleApiAvailability;->zaa(Landroid/content/Context;ILcom/google/android/gms/common/internal/zag;Landroid/content/DialogInterface$OnCancelListener;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/Dialog;
 
-    move-result-object p2
+    move-result-object p0
 
-    if-nez p2, :cond_0
+    if-nez p0, :cond_0
 
     const/4 p0, 0x0
 
     return p0
 
     :cond_0
-    const-string p3, "GooglePlayServicesErrorDialog"
+    const-string p1, "GooglePlayServicesErrorDialog"
 
     .line 5
-    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/google/android/gms/common/GoogleApiAvailability;->zad(Landroid/app/Activity;Landroid/app/Dialog;Ljava/lang/String;Landroid/content/DialogInterface$OnCancelListener;)V
+    invoke-virtual {v0, v1, p0, p1, v4}, Lcom/google/android/gms/common/GoogleApiAvailability;->zad(Landroid/app/Activity;Landroid/app/Dialog;Ljava/lang/String;Landroid/content/DialogInterface$OnCancelListener;)V
 
     const/4 p0, 0x1
 
@@ -919,7 +918,7 @@
     :cond_6
     const-string p1, "Creating dialog for Google Play services availability issue. ConnectionResult="
 
-    invoke-static {p2, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1103,7 +1102,7 @@
 
     const-string v0, ", tag=null"
 
-    invoke-static {p3, p2, v0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, v0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p3
 
@@ -1449,18 +1448,18 @@
 
     invoke-virtual/range {v1 .. v6}, Lcom/google/android/gms/common/GoogleApiAvailability;->zaa(Landroid/content/Context;ILcom/google/android/gms/common/internal/zag;Landroid/content/DialogInterface$OnCancelListener;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/Dialog;
 
-    move-result-object p2
+    move-result-object p0
 
-    if-nez p2, :cond_0
+    if-nez p0, :cond_0
 
     const/4 p0, 0x0
 
     return p0
 
     :cond_0
-    const-string p3, "GooglePlayServicesErrorDialog"
+    const-string p1, "GooglePlayServicesErrorDialog"
 
-    invoke-virtual {p0, p1, p2, p3, p5}, Lcom/google/android/gms/common/GoogleApiAvailability;->zad(Landroid/app/Activity;Landroid/app/Dialog;Ljava/lang/String;Landroid/content/DialogInterface$OnCancelListener;)V
+    invoke-virtual {v1, v2, p0, p1, v5}, Lcom/google/android/gms/common/GoogleApiAvailability;->zad(Landroid/app/Activity;Landroid/app/Dialog;Ljava/lang/String;Landroid/content/DialogInterface$OnCancelListener;)V
 
     const/4 p0, 0x1
 

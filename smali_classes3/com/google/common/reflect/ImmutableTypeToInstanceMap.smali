@@ -7,7 +7,7 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
+.annotation runtime Lcom/google/common/reflect/ElementTypesAreNonnullByDefault;
 .end annotation
 
 .annotation system Ldalvik/annotation/MemberClasses;

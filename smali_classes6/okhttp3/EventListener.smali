@@ -22,7 +22,7 @@
         "()V",
         "Lokhttp3/Call;",
         "call",
-        "Lkf/A;",
+        "Lnf/x;",
         "callStart",
         "(Lokhttp3/Call;)V",
         "Lokhttp3/HttpUrl;",
@@ -371,7 +371,7 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "url"
+    const-string p0, "url"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -389,7 +389,7 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p0, "url"
+    const-string p0, "url"
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

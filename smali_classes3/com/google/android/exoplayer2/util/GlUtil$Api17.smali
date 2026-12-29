@@ -235,13 +235,13 @@
 .end method
 
 .method private static getEglConfig(Landroid/opengl/EGLDisplay;[I)Landroid/opengl/EGLConfig;
-    .locals 10
+    .locals 9
     .annotation build Landroidx/annotation/DoNotInline;
     .end annotation
 
     const/4 v0, 0x1
 
-    new-array v9, v0, [Landroid/opengl/EGLConfig;
+    new-array v4, v0, [Landroid/opengl/EGLConfig;
 
     new-array v7, v0, [I
 
@@ -257,8 +257,6 @@
 
     move-object v2, p1
 
-    move-object v4, v9
-
     invoke-static/range {v1 .. v8}, Landroid/opengl/EGL14;->eglChooseConfig(Landroid/opengl/EGLDisplay;[II[Landroid/opengl/EGLConfig;II[II)Z
 
     move-result p0
@@ -272,7 +270,7 @@
     :cond_0
     const/4 p0, 0x0
 
-    aget-object p0, v9, p0
+    aget-object p0, v4, p0
 
     return-object p0
 .end method

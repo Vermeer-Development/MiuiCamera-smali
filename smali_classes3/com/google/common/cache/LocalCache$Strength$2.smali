@@ -73,7 +73,7 @@
 
     invoke-direct {p0, p1, p3, p2}, Lcom/google/common/cache/LocalCache$SoftValueReference;-><init>(Ljava/lang/ref/ReferenceQueue;Ljava/lang/Object;Lcom/google/common/cache/ReferenceEntry;)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p0, Lcom/google/common/cache/LocalCache$WeightedSoftValueReference;
@@ -82,6 +82,5 @@
 
     invoke-direct {p0, p1, p3, p2, p4}, Lcom/google/common/cache/LocalCache$WeightedSoftValueReference;-><init>(Ljava/lang/ref/ReferenceQueue;Ljava/lang/Object;Lcom/google/common/cache/ReferenceEntry;I)V
 
-    :goto_0
     return-object p0
 .end method

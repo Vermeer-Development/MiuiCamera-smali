@@ -3,166 +3,134 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/animation/Animator$AnimatorListener;
+.implements Ljava/lang/Runnable;
 
 
 # annotations
-.annotation system Ldalvik/annotation/EnclosingClass;
-    value = LSh/b;
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = LSh/b;-><init>(Landroid/widget/LinearLayout;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
     accessFlags = 0x1
-    name = "a"
+    name = null
 .end annotation
 
 
 # instance fields
-.field public a:Ljava/lang/ref/WeakReference;
+.field public final synthetic a:Landroid/widget/LinearLayout;
+
+.field public final synthetic b:LSh/b;
+
+
+# direct methods
+.method public constructor <init>(LSh/b;Landroid/widget/LinearLayout;)V
+    .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljava/lang/ref/WeakReference<",
-            "LRh/b$a;",
-            ">;"
+            "()V"
         }
     .end annotation
-.end field
 
-.field public b:Ljava/lang/ref/WeakReference;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/lang/ref/WeakReference<",
-            "Landroid/view/View;",
-            ">;"
-        }
-    .end annotation
-.end field
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.field public c:I
+    iput-object p1, p0, LSh/b$a;->b:LSh/b;
+
+    iput-object p2, p0, LSh/b$a;->a:Landroid/widget/LinearLayout;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final onAnimationCancel(Landroid/animation/Animator;)V
-    .locals 1
+.method public final run()V
+    .locals 6
 
-    iget-object p1, p0, LSh/b$a;->b:Ljava/lang/ref/WeakReference;
+    iget-object v0, p0, LSh/b$a;->a:Landroid/widget/LinearLayout;
 
-    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    const/4 v1, 0x1
 
-    move-result-object p1
+    new-array v2, v1, [Landroid/view/View;
 
-    check-cast p1, Landroid/view/View;
+    const/4 v3, 0x0
 
-    if-eqz p1, :cond_0
+    aput-object v0, v2, v3
 
-    const/4 v0, 0x0
+    invoke-static {v2}, Lmiuix/animation/Folme;->useAt([Landroid/view/View;)Lmiuix/animation/IFolme;
 
-    invoke-virtual {p1, v0}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+    move-result-object v2
 
-    :cond_0
-    iget-object p1, p0, LSh/b$a;->a:Ljava/lang/ref/WeakReference;
+    invoke-interface {v2}, Lmiuix/animation/IFolme;->touch()Lmiuix/animation/ITouchStyle;
 
-    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    move-result-object v2
 
-    move-result-object p1
+    new-array v4, v3, [Lmiuix/animation/ITouchStyle$TouchType;
 
-    check-cast p1, LRh/b$a;
+    const/high16 v5, 0x3f800000    # 1.0f
 
-    if-eqz p1, :cond_1
+    invoke-interface {v2, v5, v4}, Lmiuix/animation/ITouchStyle;->setScale(F[Lmiuix/animation/ITouchStyle$TouchType;)Lmiuix/animation/ITouchStyle;
 
-    invoke-interface {p1}, LRh/b$a;->end()V
+    move-result-object v2
 
-    goto :goto_0
+    iget-object p0, p0, LSh/b$a;->b:LSh/b;
 
-    :cond_1
-    const-string p1, "PhoneDialogAnim"
+    iget p0, p0, LSh/b;->f:F
 
-    const-string/jumbo v0, "weak dismiss onCancel mOnDismiss get null"
+    sget-object v4, Lmiuix/animation/ITouchStyle$TouchType;->DOWN:Lmiuix/animation/ITouchStyle$TouchType;
 
-    invoke-static {p1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    filled-new-array {v4}, [Lmiuix/animation/ITouchStyle$TouchType;
 
-    :goto_0
-    iget p0, p0, LSh/b$a;->c:I
+    move-result-object v4
 
-    invoke-static {p0}, LWh/j;->b(I)V
-
-    return-void
-.end method
-
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 1
-
-    iget-object p1, p0, LSh/b$a;->b:Ljava/lang/ref/WeakReference;
-
-    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Landroid/view/View;
-
-    if-eqz p1, :cond_0
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
-
-    :cond_0
-    iget-object p1, p0, LSh/b$a;->a:Ljava/lang/ref/WeakReference;
-
-    invoke-virtual {p1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, LRh/b$a;
-
-    if-eqz p1, :cond_1
-
-    invoke-interface {p1}, LRh/b$a;->end()V
-
-    goto :goto_0
-
-    :cond_1
-    const-string p1, "PhoneDialogAnim"
-
-    const-string/jumbo v0, "weak dismiss onComplete mOnDismiss get null"
-
-    invoke-static {p1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    :goto_0
-    iget p0, p0, LSh/b$a;->c:I
-
-    invoke-static {p0}, LWh/j;->b(I)V
-
-    return-void
-.end method
-
-.method public final onAnimationRepeat(Landroid/animation/Animator;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final onAnimationStart(Landroid/animation/Animator;)V
-    .locals 0
-
-    iget p1, p0, LSh/b$a;->c:I
-
-    invoke-static {p1}, LWh/j;->a(I)V
-
-    iget-object p0, p0, LSh/b$a;->b:Ljava/lang/ref/WeakReference;
-
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    invoke-interface {v2, p0, v4}, Lmiuix/animation/ITouchStyle;->setAlpha(F[Lmiuix/animation/ITouchStyle$TouchType;)Lmiuix/animation/ITouchStyle;
 
     move-result-object p0
 
-    check-cast p0, Landroid/view/View;
+    sget-object v2, Lmiuix/animation/ITouchStyle$TouchType;->UP:Lmiuix/animation/ITouchStyle$TouchType;
 
-    if-eqz p0, :cond_0
+    filled-new-array {v2}, [Lmiuix/animation/ITouchStyle$TouchType;
 
-    const-string p1, "hide"
+    move-result-object v2
 
-    invoke-virtual {p0, p1}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
+    invoke-interface {p0, v5, v2}, Lmiuix/animation/ITouchStyle;->setAlpha(F[Lmiuix/animation/ITouchStyle$TouchType;)Lmiuix/animation/ITouchStyle;
 
-    :cond_0
+    move-result-object p0
+
+    invoke-interface {p0}, Lmiuix/animation/ITouchStyle;->clearTintColor()Lmiuix/animation/ITouchStyle;
+
+    move-result-object p0
+
+    new-array v2, v3, [Lmiuix/animation/base/AnimConfig;
+
+    invoke-interface {p0, v0, v2}, Lmiuix/animation/ITouchStyle;->handleTouchOf(Landroid/view/View;[Lmiuix/animation/base/AnimConfig;)V
+
+    new-array p0, v1, [Landroid/view/View;
+
+    aput-object v0, p0, v3
+
+    invoke-static {p0}, Lmiuix/animation/Folme;->useAt([Landroid/view/View;)Lmiuix/animation/IFolme;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Lmiuix/animation/IFolme;->hover()Lmiuix/animation/IHoverStyle;
+
+    move-result-object p0
+
+    new-array v1, v3, [Lmiuix/animation/IHoverStyle$HoverType;
+
+    invoke-interface {p0, v5, v1}, Lmiuix/animation/IHoverStyle;->setAlpha(F[Lmiuix/animation/IHoverStyle$HoverType;)Lmiuix/animation/IHoverStyle;
+
+    move-result-object p0
+
+    sget-object v1, Lmiuix/animation/IHoverStyle$HoverEffect;->FLOATED_WRAPPED:Lmiuix/animation/IHoverStyle$HoverEffect;
+
+    invoke-interface {p0, v1}, Lmiuix/animation/IHoverStyle;->setEffect(Lmiuix/animation/IHoverStyle$HoverEffect;)Lmiuix/animation/IHoverStyle;
+
+    move-result-object p0
+
+    new-array v1, v3, [Lmiuix/animation/base/AnimConfig;
+
+    invoke-interface {p0, v0, v1}, Lmiuix/animation/IHoverStyle;->handleHoverOf(Landroid/view/View;[Lmiuix/animation/base/AnimConfig;)V
+
     return-void
 .end method

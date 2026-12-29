@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lra/c;
+.implements Lta/c;
 
 
 # annotations
@@ -110,7 +110,7 @@
 
     const-string/jumbo v0, "userData"
 
-    invoke-static {v0}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v0}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v0
 
@@ -150,7 +150,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_2
+    if-eqz v1, :cond_3
 
     sget-object v1, Lcom/android/camera/provider/distributor/WatermarkDistributor;->ignoreDirList:Ljava/util/List;
 
@@ -164,12 +164,12 @@
 
     if-eqz v1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
 
     move-result v1
 
@@ -194,14 +194,14 @@
 
     move-result-object p1
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     array-length v0, p1
 
     const/4 v1, 0x0
 
     :goto_0
-    if-ge v1, v0, :cond_3
+    if-ge v1, v0, :cond_2
 
     aget-object v2, p1, v1
 
@@ -214,6 +214,10 @@
     goto :goto_0
 
     :cond_2
+    :goto_1
+    return-void
+
+    :cond_3
     new-instance p0, Ljava/io/FileInputStream;
 
     invoke-direct {p0, p1}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
@@ -225,21 +229,16 @@
 
     invoke-virtual {p3, p1}, Ljava/util/zip/ZipOutputStream;->putNextEntry(Ljava/util/zip/ZipEntry;)V
 
-    const/16 p1, 0x2000
-
-    invoke-static {p0, p3, p1}, LHh/c;->i(Ljava/io/InputStream;Ljava/io/OutputStream;I)J
+    invoke-static {p0, p3}, LHg/m;->b(Ljava/io/InputStream;Ljava/io/OutputStream;)J
 
     invoke-virtual {p3}, Ljava/util/zip/ZipOutputStream;->closeEntry()V
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    const/4 p1, 0x0
+    invoke-virtual {p0}, Ljava/io/FileInputStream;->close()V
 
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
-
-    :cond_3
     return-void
 
     :catchall_0
@@ -253,25 +252,29 @@
     :catchall_1
     move-exception p2
 
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw p2
 .end method
 
 .method private final getPfdFromMemoryFile(Landroid/os/MemoryFile;)Landroid/os/ParcelFileDescriptor;
-    .locals 2
+    .locals 3
 
-    const-class p0, Landroid/os/MemoryFile;
+    const/4 p0, 0x0
 
-    const-string v0, "getFileDescriptor"
+    new-array v0, p0, [Ljava/lang/Class;
 
-    const/4 v1, 0x0
+    const-class v1, Landroid/os/MemoryFile;
 
-    invoke-virtual {p0, v0, v1}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    const-string v2, "getFileDescriptor"
 
-    move-result-object p0
+    invoke-virtual {v1, v2, v0}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    invoke-virtual {p0, p1, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object v0
+
+    new-array p0, p0, [Ljava/lang/Object;
+
+    invoke-virtual {v0, p1, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -298,9 +301,9 @@
     const/4 p0, 0x0
 
     :try_start_0
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    sget-object v0, Lx9/H;->k:Ljava/nio/file/Path;
+    iget-object v0, v0, Ly9/H;->i:Ljava/nio/file/Path;
 
     if-eqz v0, :cond_0
 
@@ -325,11 +328,11 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     :goto_0
-    invoke-static {v0}, Lkf/l;->a(Ljava/lang/Throwable;)Lkf/k$a;
+    invoke-static {v0}, Lnf/j;->a(Ljava/lang/Throwable;)Lnf/i$a;
 
     move-result-object v0
 
-    invoke-static {v0}, Lkf/k;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
+    invoke-static {v0}, Lnf/i;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
 
     move-result-object v0
 
@@ -464,11 +467,11 @@
     :catchall_0
     move-exception v7
 
-    invoke-static {v7}, Lkf/l;->a(Ljava/lang/Throwable;)Lkf/k$a;
+    invoke-static {v7}, Lnf/j;->a(Ljava/lang/Throwable;)Lnf/i$a;
 
     move-result-object v7
 
-    invoke-static {v7}, Lkf/k;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
+    invoke-static {v7}, Lnf/i;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
 
     move-result-object v7
 
@@ -568,14 +571,12 @@
     goto :goto_0
 
     :cond_1
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     :cond_2
-    const/4 p1, 0x0
-
-    invoke-static {v1, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-interface {v1}, Ljava/io/Closeable;->close()V
 
     invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
 
@@ -646,7 +647,7 @@
     :catchall_1
     move-exception p1
 
-    invoke-static {v1, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v1, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw p1
 .end method
@@ -685,7 +686,7 @@
 
     const-string v5, ", extras="
 
-    invoke-static {v0, p1, v4, p2, v5}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p1, v4, p2, v5}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
@@ -709,7 +710,9 @@
 
     invoke-direct {p0, p3}, Lcom/android/camera/provider/distributor/WatermarkDistributor;->getWatermarkSrcZip(Landroid/os/Bundle;)Landroid/os/Bundle;
 
-    move-result-object v1
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object v1
@@ -756,7 +759,7 @@
 
     const-string p0, "getWatermarkSrcZip"
 
-    invoke-static {p0}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p0}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p0
 

@@ -4,38 +4,28 @@
 
 
 # direct methods
-.method public static bridge synthetic a()I
-    .locals 1
-
-    invoke-static {}, Landroid/view/WindowInsets$Type;->mandatorySystemGestures()I
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public static bridge synthetic b(Ljava/lang/Object;)Landroid/view/WindowInsetsAnimation;
+.method public static bridge synthetic a(Landroid/view/WindowInsetsAnimation;)I
     .locals 0
 
-    check-cast p0, Landroid/view/WindowInsetsAnimation;
+    invoke-virtual {p0}, Landroid/view/WindowInsetsAnimation;->getTypeMask()I
 
-    return-object p0
+    move-result p0
+
+    return p0
 .end method
 
-.method public static bridge synthetic c(Landroid/view/Window;)V
-    .locals 1
+.method public static bridge synthetic b(Landroid/view/WindowInsets$Builder;ILandroid/graphics/Insets;)V
+    .locals 0
 
-    const/4 v0, 0x0
-
-    invoke-virtual {p0, v0}, Landroid/view/Window;->setDecorFitsSystemWindows(Z)V
+    invoke-virtual {p0, p1, p2}, Landroid/view/WindowInsets$Builder;->setInsetsIgnoringVisibility(ILandroid/graphics/Insets;)Landroid/view/WindowInsets$Builder;
 
     return-void
 .end method
 
-.method public static bridge synthetic d(Landroid/view/WindowInsetsController;Landroidx/core/view/w;)V
+.method public static bridge synthetic c(Landroid/view/WindowInsetsController;Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;)V
     .locals 0
 
-    invoke-interface {p0, p1}, Landroid/view/WindowInsetsController;->addOnControllableInsetsChangedListener(Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;)V
+    invoke-interface {p0, p1}, Landroid/view/WindowInsetsController;->removeOnControllableInsetsChangedListener(Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;)V
 
     return-void
 .end method

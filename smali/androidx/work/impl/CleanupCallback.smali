@@ -17,7 +17,7 @@
         "(Landroidx/work/Clock;)V",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "db",
-        "Lkf/A;",
+        "Lnf/x;",
         "onOpen",
         "(Landroidx/sqlite/db/SupportSQLiteDatabase;)V",
         "Landroidx/work/Clock;",
@@ -93,7 +93,7 @@
 
     const-string p0, " AND (SELECT COUNT(*)=0 FROM dependency WHERE     prerequisite_id=id AND     work_spec_id NOT IN         (SELECT id FROM workspec WHERE state IN (2, 3, 5)))"
 
-    invoke-static {v1, v2, p0, v0}, LA/Q;->g(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v2, p0, v0}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

@@ -70,14 +70,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     invoke-virtual {p0, p1, v0}, Lcom/google/android/exoplayer2/metadata/SimpleMetadataDecoder;->decode(Lcom/google/android/exoplayer2/metadata/MetadataInputBuffer;Ljava/nio/ByteBuffer;)Lcom/google/android/exoplayer2/metadata/Metadata;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method
 

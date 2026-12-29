@@ -276,14 +276,14 @@
 .end method
 
 .method public open(Lcom/google/android/exoplayer2/upstream/DataSpec;)J
-    .locals 15
+    .locals 16
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;
         }
     .end annotation
 
-    move-object v0, p0
+    move-object/from16 v0, p0
 
     move-object/from16 v1, p1
 
@@ -408,12 +408,12 @@
     :cond_2
     const-string v9, ":"
 
-    invoke-static {v4, v9}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v9}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
     :goto_0
-    invoke-static {v8, v4, v3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, v4, v3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -482,8 +482,6 @@
 
     iput-object v3, v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource;->assetFileDescriptor:Landroid/content/res/AssetFileDescriptor;
 
-    const/16 v4, 0x7d0
-
     if-eqz v3, :cond_10
 
     invoke-virtual {v3}, Landroid/content/res/AssetFileDescriptor;->getLength()J
@@ -527,12 +525,7 @@
     :catch_0
     move-exception v0
 
-    goto/16 :goto_7
-
-    :catch_1
-    move-exception v0
-
-    goto/16 :goto_8
+    goto/16 :goto_6
 
     :cond_7
     :goto_3
@@ -540,25 +533,27 @@
 
     move-result-wide v13
 
-    iget-wide v6, v1, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
+    move v3, v5
 
-    add-long/2addr v6, v13
+    iget-wide v4, v1, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    invoke-virtual {v2, v6, v7}, Ljava/io/FileInputStream;->skip(J)J
+    add-long/2addr v4, v13
 
-    move-result-wide v6
+    invoke-virtual {v2, v4, v5}, Ljava/io/FileInputStream;->skip(J)J
 
-    sub-long/2addr v6, v13
+    move-result-wide v4
+
+    sub-long/2addr v4, v13
 
     iget-wide v13, v1, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    cmp-long v13, v6, v13
+    cmp-long v13, v4, v13
 
     if-nez v13, :cond_f
 
     const-wide/16 v13, 0x0
 
-    if-nez v5, :cond_a
+    if-nez v3, :cond_a
 
     invoke-virtual {v2}, Ljava/io/FileInputStream;->getChannel()Ljava/nio/channels/FileChannel;
 
@@ -566,11 +561,11 @@
 
     invoke-virtual {v2}, Ljava/nio/channels/FileChannel;->size()J
 
-    move-result-wide v5
+    move-result-wide v3
 
-    cmp-long v5, v5, v13
+    cmp-long v3, v3, v13
 
-    if-nez v5, :cond_8
+    if-nez v3, :cond_8
 
     iput-wide v10, v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource;->bytesRemaining:J
 
@@ -579,17 +574,17 @@
     :cond_8
     invoke-virtual {v2}, Ljava/nio/channels/FileChannel;->size()J
 
-    move-result-wide v5
+    move-result-wide v3
 
     invoke-virtual {v2}, Ljava/nio/channels/FileChannel;->position()J
 
-    move-result-wide v7
+    move-result-wide v8
 
-    sub-long/2addr v5, v7
+    sub-long/2addr v3, v8
 
-    iput-wide v5, v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource;->bytesRemaining:J
+    iput-wide v3, v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource;->bytesRemaining:J
 
-    cmp-long v2, v5, v13
+    cmp-long v2, v3, v13
 
     if-ltz v2, :cond_9
 
@@ -598,14 +593,12 @@
     :cond_9
     new-instance v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1, v1, v12}, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;I)V
+    invoke-direct {v0, v7, v7, v12}, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;I)V
 
     throw v0
 
     :cond_a
-    sub-long/2addr v8, v6
+    sub-long/2addr v8, v4
 
     iput-wide v8, v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource;->bytesRemaining:J
     :try_end_2
@@ -625,9 +618,9 @@
 
     iget-wide v4, v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource;->bytesRemaining:J
 
-    cmp-long v6, v4, v10
+    cmp-long v7, v4, v10
 
-    if-nez v6, :cond_b
+    if-nez v7, :cond_b
 
     goto :goto_5
 
@@ -640,9 +633,7 @@
     iput-wide v2, v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource;->bytesRemaining:J
 
     :cond_c
-    const/4 v2, 0x1
-
-    iput-boolean v2, v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource;->opened:Z
+    iput-boolean v6, v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource;->opened:Z
 
     invoke-virtual/range {p0 .. p1}, Lcom/google/android/exoplayer2/upstream/BaseDataSource;->transferStarted(Lcom/google/android/exoplayer2/upstream/DataSpec;)V
 
@@ -652,13 +643,12 @@
 
     if-eqz v3, :cond_d
 
-    goto :goto_6
+    return-wide v1
 
     :cond_d
-    iget-wide v1, v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource;->bytesRemaining:J
+    iget-wide v0, v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource;->bytesRemaining:J
 
-    :goto_6
-    return-wide v1
+    return-wide v0
 
     :cond_e
     :try_start_3
@@ -671,61 +661,57 @@
     :cond_f
     new-instance v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1, v1, v12}, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;I)V
+    invoke-direct {v0, v7, v7, v12}, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;I)V
 
     throw v0
     :try_end_3
     .catch Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException; {:try_start_3 .. :try_end_3} :catch_1
     .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_0
 
-    :goto_7
+    :goto_6
     new-instance v1, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;
 
-    const/4 v3, 0x0
+    const/16 v15, 0x7d0
 
-    invoke-direct {v1, v3, v0, v4}, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;I)V
+    invoke-direct {v1, v7, v0, v15}, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;I)V
 
     throw v1
 
-    :goto_8
+    :catch_1
+    move-exception v0
+
     throw v0
 
     :cond_10
-    move-object v3, v7
+    const/16 v15, 0x7d0
 
     new-instance v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;
 
     const-string v1, "Resource is compressed: "
 
-    invoke-static {v2, v1}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-direct {v0, v1, v3, v4}, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;I)V
+    invoke-direct {v0, v1, v7, v15}, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;I)V
 
     throw v0
 
     :catch_2
     move-exception v0
 
-    move-object v3, v7
-
     new-instance v1, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;
 
-    invoke-direct {v1, v3, v0, v5}, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;I)V
+    invoke-direct {v1, v7, v0, v5}, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;I)V
 
     throw v1
 
     :catch_3
-    move-object v3, v7
-
     new-instance v0, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;
 
     const-string v1, "Resource identifier must be an integer."
 
-    invoke-direct {v0, v1, v3, v4}, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;I)V
+    invoke-direct {v0, v1, v7, v4}, Lcom/google/android/exoplayer2/upstream/RawResourceDataSource$RawResourceDataSourceException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;I)V
 
     throw v0
 .end method

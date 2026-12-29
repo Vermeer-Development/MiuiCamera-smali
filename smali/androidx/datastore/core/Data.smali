@@ -28,7 +28,7 @@
         "version",
         "<init>",
         "(Ljava/lang/Object;II)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "checkHashCode",
         "()V",
         "Ljava/lang/Object;",

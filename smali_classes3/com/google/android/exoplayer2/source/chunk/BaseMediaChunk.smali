@@ -15,13 +15,11 @@
 
 # direct methods
 .method public constructor <init>(Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;Lcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJJJJ)V
-    .locals 13
+    .locals 12
     .param p5    # Ljava/lang/Object;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-
-    move-object v12, p0
 
     move-object v0, p0
 
@@ -29,7 +27,7 @@
 
     move-object v2, p2
 
-    move-object/from16 v3, p3
+    move-object v3, p3
 
     move/from16 v4, p4
 
@@ -43,13 +41,13 @@
 
     invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/source/chunk/MediaChunk;-><init>(Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;Lcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJJ)V
 
-    move-wide/from16 v0, p10
+    move-wide/from16 p1, p10
 
-    iput-wide v0, v12, Lcom/google/android/exoplayer2/source/chunk/BaseMediaChunk;->clippedStartTimeUs:J
+    iput-wide p1, p0, Lcom/google/android/exoplayer2/source/chunk/BaseMediaChunk;->clippedStartTimeUs:J
 
-    move-wide/from16 v0, p12
+    move-wide/from16 p1, p12
 
-    iput-wide v0, v12, Lcom/google/android/exoplayer2/source/chunk/BaseMediaChunk;->clippedEndTimeUs:J
+    iput-wide p1, p0, Lcom/google/android/exoplayer2/source/chunk/BaseMediaChunk;->clippedEndTimeUs:J
 
     return-void
 .end method

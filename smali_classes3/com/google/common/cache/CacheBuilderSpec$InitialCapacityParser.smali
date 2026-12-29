@@ -40,7 +40,7 @@
     const/4 v0, 0x0
 
     :goto_0
-    const-string v1, "initial capacity was already set to "
+    const-string v1, "initial capacity was already set to %s"
 
     invoke-static {v0, v1, p0}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;Ljava/lang/Object;)V
 

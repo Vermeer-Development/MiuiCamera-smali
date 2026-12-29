@@ -32,7 +32,7 @@
         "Lokio/Timeout;",
         "timeout",
         "()Lokio/Timeout;",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "",
@@ -123,56 +123,54 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
     :try_start_0
-    iget-object v1, p0, Lokhttp3/internal/cache/CacheInterceptor$cacheWritingResponse$cacheWritingSource$1;->$source:Lokio/BufferedSource;
+    iget-object v0, p0, Lokhttp3/internal/cache/CacheInterceptor$cacheWritingResponse$cacheWritingSource$1;->$source:Lokio/BufferedSource;
 
-    invoke-interface {v1, p1, p2, p3}, Lokio/Source;->read(Lokio/Buffer;J)J
+    invoke-interface {v0, p1, p2, p3}, Lokio/Source;->read(Lokio/Buffer;J)J
 
-    move-result-wide p2
+    move-result-wide v6
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    const-wide/16 v1, -0x1
+    const-wide/16 p2, -0x1
 
-    cmp-long v3, p2, v1
+    cmp-long v0, v6, p2
 
-    if-nez v3, :cond_1
+    if-nez v0, :cond_1
 
     iget-boolean p1, p0, Lokhttp3/internal/cache/CacheInterceptor$cacheWritingResponse$cacheWritingSource$1;->cacheRequestClosed:Z
 
     if-nez p1, :cond_0
 
-    iput-boolean v0, p0, Lokhttp3/internal/cache/CacheInterceptor$cacheWritingResponse$cacheWritingSource$1;->cacheRequestClosed:Z
+    iput-boolean v1, p0, Lokhttp3/internal/cache/CacheInterceptor$cacheWritingResponse$cacheWritingSource$1;->cacheRequestClosed:Z
 
     iget-object p0, p0, Lokhttp3/internal/cache/CacheInterceptor$cacheWritingResponse$cacheWritingSource$1;->$cacheBody:Lokio/BufferedSink;
 
     invoke-interface {p0}, Lokio/Sink;->close()V
 
     :cond_0
-    return-wide v1
+    return-wide p2
 
     :cond_1
-    iget-object v0, p0, Lokhttp3/internal/cache/CacheInterceptor$cacheWritingResponse$cacheWritingSource$1;->$cacheBody:Lokio/BufferedSink;
+    iget-object p2, p0, Lokhttp3/internal/cache/CacheInterceptor$cacheWritingResponse$cacheWritingSource$1;->$cacheBody:Lokio/BufferedSink;
 
-    invoke-interface {v0}, Lokio/BufferedSink;->getBuffer()Lokio/Buffer;
+    invoke-interface {p2}, Lokio/BufferedSink;->getBuffer()Lokio/Buffer;
 
     move-result-object v3
 
     invoke-virtual {p1}, Lokio/Buffer;->size()J
 
-    move-result-wide v0
+    move-result-wide p2
 
-    sub-long v4, v0, p2
+    sub-long v4, p2, v6
 
     move-object v2, p1
-
-    move-wide v6, p2
 
     invoke-virtual/range {v2 .. v7}, Lokio/Buffer;->copyTo(Lokio/Buffer;JJ)Lokio/Buffer;
 
@@ -180,16 +178,18 @@
 
     invoke-interface {p0}, Lokio/BufferedSink;->emitCompleteSegments()Lokio/BufferedSink;
 
-    return-wide p2
+    return-wide v6
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     iget-boolean p2, p0, Lokhttp3/internal/cache/CacheInterceptor$cacheWritingResponse$cacheWritingSource$1;->cacheRequestClosed:Z
 
     if-nez p2, :cond_2
 
-    iput-boolean v0, p0, Lokhttp3/internal/cache/CacheInterceptor$cacheWritingResponse$cacheWritingSource$1;->cacheRequestClosed:Z
+    iput-boolean v1, p0, Lokhttp3/internal/cache/CacheInterceptor$cacheWritingResponse$cacheWritingSource$1;->cacheRequestClosed:Z
 
     iget-object p0, p0, Lokhttp3/internal/cache/CacheInterceptor$cacheWritingResponse$cacheWritingSource$1;->$cacheRequest:Lokhttp3/internal/cache/CacheRequest;
 

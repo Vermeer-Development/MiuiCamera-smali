@@ -32,7 +32,7 @@
 
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mPaint:Landroid/graphics/Paint;
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -62,7 +62,7 @@
 
 # virtual methods
 .method public drawLineRule(Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;)V
-    .locals 20
+    .locals 26
     .param p1    # Landroid/graphics/Canvas;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -135,7 +135,7 @@
 
     move-result v14
 
-    invoke-static {v12}, Ls0/e;->b(F)I
+    invoke-static {v12}, Lu0/d;->b(F)I
 
     move-result v16
 
@@ -162,7 +162,7 @@
     goto :goto_1
 
     :cond_0
-    invoke-static {v13}, Ls0/e;->b(F)I
+    invoke-static {v13}, Lu0/d;->b(F)I
 
     move-result v16
 
@@ -179,7 +179,7 @@
 
     move-result v17
 
-    invoke-static {v12}, Ls0/e;->b(F)I
+    invoke-static {v12}, Lu0/d;->b(F)I
 
     move-result v12
 
@@ -193,15 +193,15 @@
 
     iget-object v4, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mPaint:Landroid/graphics/Paint;
 
-    move/from16 v17, v14
-
-    move-object/from16 v14, p1
+    move-object/from16 v19, v4
 
     move/from16 v16, v11
 
     move/from16 v18, v12
 
-    move-object/from16 v19, v4
+    move/from16 v17, v14
+
+    move-object/from16 v14, p1
 
     invoke-virtual/range {v14 .. v19}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
@@ -212,59 +212,59 @@
 
     move-result v4
 
-    int-to-float v15, v4
+    int-to-float v4, v4
 
     invoke-virtual {v10}, Landroid/view/View;->getTop()I
 
-    move-result v4
+    move-result v11
 
     invoke-virtual {v10}, Landroid/view/View;->getHeight()I
 
-    move-result v11
-
-    invoke-static {v12}, Ls0/e;->b(F)I
-
     move-result v14
 
-    sub-int/2addr v11, v14
+    invoke-static {v12}, Lu0/d;->b(F)I
 
-    div-int/lit8 v11, v11, 0x2
+    move-result v15
 
-    add-int/2addr v11, v4
+    sub-int/2addr v14, v15
 
-    int-to-float v4, v11
+    div-int/lit8 v14, v14, 0x2
+
+    add-int/2addr v14, v11
+
+    int-to-float v11, v14
 
     invoke-virtual {v10}, Landroid/view/View;->getRight()I
 
-    move-result v11
+    move-result v14
 
-    rem-int v14, v6, v2
+    rem-int v15, v6, v2
 
-    if-nez v14, :cond_2
+    if-nez v15, :cond_2
 
-    const/4 v14, 0x0
+    const/4 v15, 0x0
 
     goto :goto_2
 
     :cond_2
-    invoke-static {v13}, Ls0/e;->b(F)I
+    invoke-static {v13}, Lu0/d;->b(F)I
 
-    move-result v14
+    move-result v15
 
     :goto_2
-    add-int/2addr v11, v14
+    add-int/2addr v14, v15
 
-    int-to-float v11, v11
+    int-to-float v14, v14
 
     invoke-virtual {v10}, Landroid/view/View;->getBottom()I
 
-    move-result v14
+    move-result v15
 
     invoke-virtual {v10}, Landroid/view/View;->getHeight()I
 
     move-result v16
 
-    invoke-static {v12}, Ls0/e;->b(F)I
+    invoke-static {v12}, Lu0/d;->b(F)I
 
     move-result v12
 
@@ -272,23 +272,25 @@
 
     div-int/lit8 v16, v16, 0x2
 
-    sub-int v14, v14, v16
+    sub-int v15, v15, v16
 
-    int-to-float v12, v14
+    int-to-float v12, v15
 
-    iget-object v14, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mPaint:Landroid/graphics/Paint;
+    iget-object v15, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mPaint:Landroid/graphics/Paint;
 
-    move-object/from16 v19, v14
+    move-object/from16 v20, p1
 
-    move-object/from16 v14, p1
+    move/from16 v21, v4
 
-    move/from16 v16, v4
+    move/from16 v22, v11
 
-    move/from16 v17, v11
+    move/from16 v24, v12
 
-    move/from16 v18, v12
+    move/from16 v23, v14
 
-    invoke-virtual/range {v14 .. v19}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v25, v15
+
+    invoke-virtual/range {v20 .. v25}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :goto_3
     if-ne v8, v2, :cond_3
@@ -299,19 +301,7 @@
 
     move-result v4
 
-    invoke-static {v13}, Ls0/e;->b(F)I
-
-    move-result v8
-
-    add-int/2addr v8, v4
-
-    int-to-float v15, v8
-
-    invoke-virtual {v10}, Landroid/view/View;->getTop()I
-
-    move-result v4
-
-    invoke-static {v13}, Ls0/e;->b(F)I
+    invoke-static {v13}, Lu0/d;->b(F)I
 
     move-result v8
 
@@ -319,17 +309,29 @@
 
     int-to-float v4, v8
 
-    invoke-virtual {v10}, Landroid/view/View;->getRight()I
+    invoke-virtual {v10}, Landroid/view/View;->getTop()I
 
     move-result v8
 
-    invoke-static {v13}, Ls0/e;->b(F)I
+    invoke-static {v13}, Lu0/d;->b(F)I
 
     move-result v11
 
-    sub-int/2addr v8, v11
+    add-int/2addr v11, v8
 
-    int-to-float v8, v8
+    int-to-float v8, v11
+
+    invoke-virtual {v10}, Landroid/view/View;->getRight()I
+
+    move-result v11
+
+    invoke-static {v13}, Lu0/d;->b(F)I
+
+    move-result v12
+
+    sub-int/2addr v11, v12
+
+    int-to-float v11, v11
 
     invoke-virtual {v10}, Landroid/view/View;->getTop()I
 
@@ -337,19 +339,21 @@
 
     int-to-float v10, v10
 
-    iget-object v11, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mPaint:Landroid/graphics/Paint;
+    iget-object v12, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mPaint:Landroid/graphics/Paint;
 
-    move-object/from16 v14, p1
+    move-object/from16 v20, p1
 
-    move/from16 v16, v4
+    move/from16 v21, v4
 
-    move/from16 v17, v8
+    move/from16 v22, v8
 
-    move/from16 v18, v10
+    move/from16 v24, v10
 
-    move-object/from16 v19, v11
+    move/from16 v23, v11
 
-    invoke-virtual/range {v14 .. v19}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v25, v12
+
+    invoke-virtual/range {v20 .. v25}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     goto/16 :goto_8
 
@@ -375,48 +379,48 @@
     goto :goto_4
 
     :cond_4
-    invoke-static {v13}, Ls0/e;->b(F)I
+    invoke-static {v13}, Lu0/d;->b(F)I
 
     move-result v8
 
     :goto_4
     add-int/2addr v4, v8
 
-    int-to-float v15, v4
+    int-to-float v4, v4
 
     invoke-virtual {v10}, Landroid/view/View;->getTop()I
 
-    move-result v4
-
-    invoke-static {v13}, Ls0/e;->b(F)I
-
     move-result v8
 
-    add-int/2addr v8, v4
+    invoke-static {v13}, Lu0/d;->b(F)I
 
-    int-to-float v4, v8
+    move-result v11
+
+    add-int/2addr v11, v8
+
+    int-to-float v8, v11
 
     invoke-virtual {v10}, Landroid/view/View;->getRight()I
 
-    move-result v8
-
-    iget-boolean v11, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mIsRTL:Z
-
-    if-eqz v11, :cond_5
-
-    invoke-static {v13}, Ls0/e;->b(F)I
-
     move-result v11
+
+    iget-boolean v12, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mIsRTL:Z
+
+    if-eqz v12, :cond_5
+
+    invoke-static {v13}, Lu0/d;->b(F)I
+
+    move-result v12
 
     goto :goto_5
 
     :cond_5
-    const/4 v11, 0x0
+    const/4 v12, 0x0
 
     :goto_5
-    sub-int/2addr v8, v11
+    sub-int/2addr v11, v12
 
-    int-to-float v8, v8
+    int-to-float v11, v11
 
     invoke-virtual {v10}, Landroid/view/View;->getTop()I
 
@@ -424,19 +428,21 @@
 
     int-to-float v10, v10
 
-    iget-object v11, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mPaint:Landroid/graphics/Paint;
+    iget-object v12, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mPaint:Landroid/graphics/Paint;
 
-    move-object/from16 v14, p1
+    move-object/from16 v20, p1
 
-    move/from16 v16, v4
+    move/from16 v21, v4
 
-    move/from16 v17, v8
+    move/from16 v22, v8
 
-    move/from16 v18, v10
+    move/from16 v24, v10
 
-    move-object/from16 v19, v11
+    move/from16 v23, v11
 
-    invoke-virtual/range {v14 .. v19}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v25, v12
+
+    invoke-virtual/range {v20 .. v25}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     goto/16 :goto_8
 
@@ -455,7 +461,7 @@
 
     if-eqz v8, :cond_7
 
-    invoke-static {v13}, Ls0/e;->b(F)I
+    invoke-static {v13}, Lu0/d;->b(F)I
 
     move-result v8
 
@@ -467,41 +473,41 @@
     :goto_6
     add-int/2addr v4, v8
 
-    int-to-float v15, v4
+    int-to-float v4, v4
 
     invoke-virtual {v10}, Landroid/view/View;->getTop()I
 
-    move-result v4
-
-    invoke-static {v13}, Ls0/e;->b(F)I
-
     move-result v8
 
-    add-int/2addr v8, v4
+    invoke-static {v13}, Lu0/d;->b(F)I
 
-    int-to-float v4, v8
+    move-result v11
+
+    add-int/2addr v11, v8
+
+    int-to-float v8, v11
 
     invoke-virtual {v10}, Landroid/view/View;->getRight()I
 
-    move-result v8
+    move-result v11
 
-    iget-boolean v11, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mIsRTL:Z
+    iget-boolean v12, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mIsRTL:Z
 
-    if-eqz v11, :cond_8
+    if-eqz v12, :cond_8
 
-    const/4 v11, 0x0
+    const/4 v12, 0x0
 
     goto :goto_7
 
     :cond_8
-    invoke-static {v13}, Ls0/e;->b(F)I
+    invoke-static {v13}, Lu0/d;->b(F)I
 
-    move-result v11
+    move-result v12
 
     :goto_7
-    sub-int/2addr v8, v11
+    sub-int/2addr v11, v12
 
-    int-to-float v8, v8
+    int-to-float v11, v11
 
     invoke-virtual {v10}, Landroid/view/View;->getTop()I
 
@@ -509,19 +515,21 @@
 
     int-to-float v10, v10
 
-    iget-object v11, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mPaint:Landroid/graphics/Paint;
+    iget-object v12, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mPaint:Landroid/graphics/Paint;
 
-    move-object/from16 v14, p1
+    move-object/from16 v20, p1
 
-    move/from16 v16, v4
+    move/from16 v21, v4
 
-    move/from16 v17, v8
+    move/from16 v22, v8
 
-    move/from16 v18, v10
+    move/from16 v24, v10
 
-    move-object/from16 v19, v11
+    move/from16 v23, v11
 
-    invoke-virtual/range {v14 .. v19}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v25, v12
+
+    invoke-virtual/range {v20 .. v25}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_9
     add-int/lit8 v7, v7, 0x1
@@ -535,25 +543,25 @@
 
     move-result v4
 
-    int-to-float v15, v4
+    int-to-float v4, v4
 
     invoke-virtual {v10}, Landroid/view/View;->getTop()I
 
-    move-result v4
-
-    invoke-static {v13}, Ls0/e;->b(F)I
-
     move-result v8
 
-    add-int/2addr v8, v4
+    invoke-static {v13}, Lu0/d;->b(F)I
 
-    int-to-float v4, v8
+    move-result v11
+
+    add-int/2addr v11, v8
+
+    int-to-float v8, v11
 
     invoke-virtual {v10}, Landroid/view/View;->getRight()I
 
-    move-result v8
+    move-result v11
 
-    int-to-float v8, v8
+    int-to-float v11, v11
 
     invoke-virtual {v10}, Landroid/view/View;->getTop()I
 
@@ -561,19 +569,21 @@
 
     int-to-float v10, v10
 
-    iget-object v11, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mPaint:Landroid/graphics/Paint;
+    iget-object v12, v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$ItemPadding;->mPaint:Landroid/graphics/Paint;
 
-    move-object/from16 v14, p1
+    move-object/from16 v20, p1
 
-    move/from16 v16, v4
+    move/from16 v21, v4
 
-    move/from16 v17, v8
+    move/from16 v22, v8
 
-    move/from16 v18, v10
+    move/from16 v24, v10
 
-    move-object/from16 v19, v11
+    move/from16 v23, v11
 
-    invoke-virtual/range {v14 .. v19}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+    move-object/from16 v25, v12
+
+    invoke-virtual/range {v20 .. v25}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_b
     :goto_8

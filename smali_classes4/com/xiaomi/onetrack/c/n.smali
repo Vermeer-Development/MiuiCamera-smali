@@ -170,17 +170,18 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 94
     const-string p1, "trackFailedEvent error"
 
     invoke-static {v1, p1, p0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -233,7 +234,7 @@
     :goto_0
     monitor-exit v0
 
-    goto :goto_2
+    return-void
 
     :goto_1
     monitor-exit v0
@@ -243,7 +244,6 @@
     throw v1
 
     :cond_1
-    :goto_2
     return-void
 .end method
 
@@ -262,32 +262,26 @@
         }
     .end annotation
 
-    move-object v8, p0
-
-    move-object v9, p1
-
-    move-object/from16 v10, p2
-
     .line 6
     const-string v0, "addEventToDatabase message is inValid. topic:"
 
-    const-string/jumbo v1, "\u6dfb\u52a0\u540e\uff0cDB \u4e2d\u4e8b\u4ef6\u4e2a\u6570\u4e3a "
+    const-string v1, "\u6dfb\u52a0\u540e\uff0cDB \u4e2d\u4e8b\u4ef6\u4e2a\u6570\u4e3a "
 
     const-string v2, "DB-Thread: addOTMessageToDatabase , row="
 
-    const/4 v11, 0x1
+    const/4 v8, 0x1
 
-    const/4 v12, 0x0
+    const/4 v9, 0x0
 
     .line 7
     :try_start_0
-    iget-object v13, v8, Lcom/xiaomi/onetrack/c/n;->c:Lcom/xiaomi/onetrack/c/n$a;
+    iget-object v10, p0, Lcom/xiaomi/onetrack/c/n;->c:Lcom/xiaomi/onetrack/c/n$a;
 
-    monitor-enter v13
+    monitor-enter v10
     :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
 
-    if-eqz p3, :cond_7
+    if-eqz p3, :cond_0
 
     .line 8
     :try_start_1
@@ -295,24 +289,27 @@
 
     move-result v3
 
-    if-eqz v3, :cond_7
+    if-eqz v3, :cond_0
 
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v3
 
-    if-nez v3, :cond_7
+    if-nez v3, :cond_0
 
     invoke-static/range {p2 .. p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
     move-result v3
 
-    if-eqz v3, :cond_0
+    if-eqz v3, :cond_1
 
-    goto/16 :goto_3
+    :cond_0
+    move-object/from16 v5, p2
+
+    goto/16 :goto_4
 
     .line 9
-    :cond_0
+    :cond_1
     invoke-virtual/range {p3 .. p3}, Lcom/xiaomi/onetrack/f/b;->g()Lorg/json/JSONObject;
 
     move-result-object v0
@@ -325,7 +322,7 @@
 
     move-result-object v0
 
-    if-nez p5, :cond_2
+    if-nez p5, :cond_4
 
     .line 10
     const-string v3, "onetrack_bug_report"
@@ -338,12 +335,12 @@
 
     move-result v3
 
-    if-eqz v3, :cond_1
+    if-eqz v3, :cond_2
 
     goto :goto_0
 
     .line 11
-    :cond_1
+    :cond_2
     array-length v3, v0
 
     const v4, 0x32000
@@ -370,7 +367,7 @@
 
     const-string v3, "r3"
 
-    invoke-static {v0, v1, v2, v3, v11}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-static {v0, v1, v2, v3, v8}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 14
     const-string v6, "sa"
@@ -390,17 +387,24 @@
     invoke-direct/range {v1 .. v7}, Lcom/xiaomi/onetrack/c/n;->a(Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/onetrack/f/b;Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 15
-    monitor-exit v13
+    monitor-exit v10
 
-    return v12
+    return v9
 
     :catchall_0
     move-exception v0
 
-    goto/16 :goto_4
+    move-object/from16 v5, p2
+
+    goto/16 :goto_5
+
+    :cond_3
+    move-object/from16 v5, p2
+
+    goto :goto_1
 
     .line 16
-    :cond_2
+    :cond_4
     :goto_0
     array-length v3, v0
 
@@ -428,12 +432,14 @@
 
     const-string v3, "r3"
 
-    invoke-static {v0, v1, v2, v3, v11}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-static {v0, v1, v2, v3, v8}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 19
     const-string v6, "sa"
 
     const-string v7, "r3"
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     move-object v1, p0
 
@@ -445,205 +451,222 @@
 
     move-object/from16 v5, p4
 
+    :try_start_2
     invoke-direct/range {v1 .. v7}, Lcom/xiaomi/onetrack/c/n;->a(Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/onetrack/f/b;Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
+
+    move-object v5, v3
 
     .line 20
-    monitor-exit v13
+    :try_start_3
+    monitor-exit v10
 
-    return v12
+    return v9
+
+    :catchall_1
+    move-exception v0
+
+    goto/16 :goto_5
+
+    :catchall_2
+    move-exception v0
+
+    move-object v5, v3
+
+    goto/16 :goto_5
 
     .line 21
-    :cond_3
-    iget-object v3, v8, Lcom/xiaomi/onetrack/c/n;->c:Lcom/xiaomi/onetrack/c/n$a;
+    :goto_1
+    iget-object v6, p0, Lcom/xiaomi/onetrack/c/n;->c:Lcom/xiaomi/onetrack/c/n$a;
 
-    invoke-virtual {v3}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
+    invoke-virtual {v6}, Landroid/database/sqlite/SQLiteOpenHelper;->getWritableDatabase()Landroid/database/sqlite/SQLiteDatabase;
 
-    move-result-object v3
+    move-result-object v6
 
     .line 22
-    new-instance v4, Landroid/content/ContentValues;
+    new-instance v7, Landroid/content/ContentValues;
 
-    invoke-direct {v4}, Landroid/content/ContentValues;-><init>()V
+    invoke-direct {v7}, Landroid/content/ContentValues;-><init>()V
 
     .line 23
-    const-string v5, "appid"
+    const-string v11, "appid"
 
     invoke-virtual/range {p3 .. p3}, Lcom/xiaomi/onetrack/f/b;->c()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v12
 
-    invoke-virtual {v4, v5, v6}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v7, v11, v12}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 24
-    const-string v5, "package"
+    const-string v11, "package"
 
     invoke-virtual/range {p3 .. p3}, Lcom/xiaomi/onetrack/f/b;->d()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v12
 
-    invoke-virtual {v4, v5, v6}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v7, v11, v12}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 25
-    const-string v5, "event_name"
+    const-string v11, "event_name"
 
     invoke-virtual/range {p3 .. p3}, Lcom/xiaomi/onetrack/f/b;->e()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v12
 
-    invoke-virtual {v4, v5, v6}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v7, v11, v12}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 26
-    const-string v5, "projectid"
+    const-string v11, "projectid"
 
-    invoke-virtual {v4, v5, p1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v7, v11, p1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 27
-    const-string v5, "topic"
+    const-string v11, "topic"
 
-    invoke-virtual {v4, v5, v10}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v7, v11, v5}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 28
-    const-string v5, "attribute"
+    const-string v11, "attribute"
 
     invoke-static/range {p4 .. p4}, Lcom/xiaomi/onetrack/util/d;->a(Ljava/lang/Object;)[B
 
-    move-result-object v6
+    move-result-object v12
 
-    invoke-virtual {v4, v5, v6}, Landroid/content/ContentValues;->put(Ljava/lang/String;[B)V
+    invoke-virtual {v7, v11, v12}, Landroid/content/ContentValues;->put(Ljava/lang/String;[B)V
 
     .line 29
-    const-string v5, "timestamp"
+    const-string v11, "timestamp"
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v6
+    move-result-wide v12
 
-    invoke-static {v6, v7}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {v12, v13}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    move-result-object v6
+    move-result-object v12
 
-    invoke-virtual {v4, v5, v6}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Long;)V
+    invoke-virtual {v7, v11, v12}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Long;)V
 
     .line 30
-    const-string v5, "data"
+    const-string v11, "data"
 
-    invoke-virtual {v4, v5, v0}, Landroid/content/ContentValues;->put(Ljava/lang/String;[B)V
+    invoke-virtual {v7, v11, v0}, Landroid/content/ContentValues;->put(Ljava/lang/String;[B)V
 
     .line 31
     const-string v0, "priority"
 
     invoke-virtual/range {p3 .. p3}, Lcom/xiaomi/onetrack/f/b;->f()I
 
-    move-result v5
+    move-result v11
 
-    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v11}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v5
+    move-result-object v11
 
-    invoke-virtual {v4, v0, v5}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
+    invoke-virtual {v7, v0, v11}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Integer;)V
 
     .line 32
     const-string v0, "otps_events"
 
-    const/4 v5, 0x0
+    const/4 v11, 0x0
 
-    invoke-virtual {v3, v0, v5, v4}, Landroid/database/sqlite/SQLiteDatabase;->insert(Ljava/lang/String;Ljava/lang/String;Landroid/content/ContentValues;)J
+    invoke-virtual {v6, v0, v11, v7}, Landroid/database/sqlite/SQLiteDatabase;->insert(Ljava/lang/String;Ljava/lang/String;Landroid/content/ContentValues;)J
 
-    move-result-wide v3
+    move-result-wide v6
 
     .line 33
     const-string v0, "PubSubEventManager"
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    new-instance v11, Ljava/lang/StringBuilder;
 
-    invoke-direct {v5, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v11, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v5, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v11, v6, v7}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
 
     invoke-static {v0, v2}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    const-wide/16 v5, -0x1
+    const-wide/16 v11, -0x1
 
-    cmp-long v0, v3, v5
-
-    if-eqz v0, :cond_4
-
-    move v2, v11
-
-    goto :goto_1
-
-    :cond_4
-    move v2, v12
-
-    :goto_1
-    if-eqz v2, :cond_6
-
-    .line 34
-    :try_start_2
-    sget-boolean v0, Lcom/xiaomi/onetrack/util/r;->a:Z
+    cmp-long v0, v6, v11
 
     if-eqz v0, :cond_5
+
+    move v2, v8
+
+    goto :goto_2
+
+    :cond_5
+    move v2, v9
+
+    :goto_2
+    if-eqz v2, :cond_7
+
+    .line 34
+    :try_start_4
+    sget-boolean v0, Lcom/xiaomi/onetrack/util/r;->a:Z
+
+    if-eqz v0, :cond_6
 
     .line 35
     const-string v0, "PubSubEventManager"
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    new-instance v6, Ljava/lang/StringBuilder;
 
-    invoke-direct {v3, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v6, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {p0}, Lcom/xiaomi/onetrack/c/n;->f()J
 
-    move-result-wide v4
+    move-result-wide v11
 
-    invoke-virtual {v3, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v6, v11, v12}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
 
     invoke-static {v0, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_2
+    goto :goto_3
 
-    :catchall_1
+    :catchall_3
     move-exception v0
 
-    move v12, v2
-
-    goto :goto_4
-
-    .line 36
-    :cond_5
-    :goto_2
-    invoke-virtual {p0, v12}, Lcom/xiaomi/onetrack/c/n;->a(Z)V
-
-    .line 37
-    :cond_6
-    monitor-exit v13
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_1
-
-    move v12, v2
+    move v9, v2
 
     goto :goto_5
 
-    .line 38
-    :cond_7
+    .line 36
+    :cond_6
     :goto_3
-    :try_start_3
+    invoke-virtual {p0, v9}, Lcom/xiaomi/onetrack/c/n;->a(Z)V
+
+    .line 37
+    :cond_7
+    monitor-exit v10
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_3
+
+    move v9, v2
+
+    goto :goto_7
+
+    .line 38
+    :goto_4
+    :try_start_5
     const-string v1, "PubSubEventManager"
 
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v2, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v0, ", data EventName:"
 
@@ -670,50 +693,58 @@
     invoke-static {v1, v0}, Lcom/xiaomi/onetrack/util/r;->c(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 41
-    monitor-exit v13
+    monitor-exit v10
 
-    return v12
+    return v9
 
     .line 42
-    :goto_4
-    monitor-exit v13
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+    :goto_5
+    monitor-exit v10
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
-    :try_start_4
+    :try_start_6
     throw v0
-    :try_end_4
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_0
+    :try_end_6
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_0
 
     :catch_0
     move-exception v0
 
+    goto :goto_6
+
+    :catch_1
+    move-exception v0
+
+    move-object/from16 v5, p2
+
     .line 43
+    :goto_6
     const-string v1, "PubSubEventManager"
 
     const-string v2, "addEvent exception: "
 
     invoke-static {v1, v2, v0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_5
-    if-eqz v12, :cond_8
+    :goto_7
+    if-eqz v9, :cond_8
 
     .line 44
     invoke-virtual/range {p3 .. p3}, Lcom/xiaomi/onetrack/f/b;->c()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
 
     invoke-virtual/range {p3 .. p3}, Lcom/xiaomi/onetrack/f/b;->e()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p1
 
-    const-string v2, "sa"
+    const-string v0, "sa"
 
-    const-string v3, "su"
+    const-string v1, "su"
 
-    invoke-static {v0, v1, v2, v3, v11}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-static {p0, p1, v0, v1, v8}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
-    goto :goto_6
+    goto :goto_8
 
     .line 45
     :cond_8
@@ -727,9 +758,9 @@
 
     const-string v2, "sa"
 
-    const-string v3, "r4"
+    const-string v6, "r4"
 
-    invoke-static {v0, v1, v2, v3, v11}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-static {v0, v1, v2, v6, v8}, Lcom/xiaomi/onetrack/h/d/b;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 46
     const-string v6, "sa"
@@ -740,16 +771,16 @@
 
     move-object v2, p1
 
-    move-object/from16 v3, p2
-
     move-object/from16 v4, p3
+
+    move-object v3, v5
 
     move-object/from16 v5, p4
 
     invoke-direct/range {v1 .. v7}, Lcom/xiaomi/onetrack/c/n;->a(Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/onetrack/f/b;Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_6
-    return v12
+    :goto_8
+    return v9
 .end method
 
 .method private g()V
@@ -780,7 +811,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -791,9 +822,8 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v1, v0}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, v1, v0}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1112,7 +1142,7 @@
 .end method
 
 .method public a(I)Lcom/xiaomi/onetrack/c/q;
-    .locals 34
+    .locals 31
 
     move/from16 v1, p1
 
@@ -1158,8 +1188,8 @@
 
     move-result-object v5
     :try_end_0
-    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_0 .. :try_end_0} :catch_7
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_6
+    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_0 .. :try_end_0} :catch_8
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_7
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
     .line 45
@@ -1243,12 +1273,12 @@
 
     move-result v20
 
-    if-eqz v20, :cond_6
+    if-eqz v20, :cond_8
 
     .line 56
     invoke-interface {v5, v6}, Landroid/database/Cursor;->getLong(I)J
 
-    move-result-wide v30
+    move-result-wide v22
 
     .line 57
     invoke-interface {v5, v7}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
@@ -1330,20 +1360,24 @@
     :catch_1
     move-exception v0
 
+    move-object/from16 v20, v3
+
     goto/16 :goto_b
 
     :catch_2
     move-exception v0
 
+    move-object/from16 v20, v3
+
     goto/16 :goto_c
 
     :cond_0
-    move/from16 v32, v17
+    move/from16 v30, v17
 
     goto :goto_1
 
     :cond_1
-    move/from16 v32, v0
+    move/from16 v30, v0
 
     :goto_1
     if-eqz v21, :cond_2
@@ -1354,25 +1388,32 @@
 
     move-result-object v0
 
-    move-object/from16 v33, v0
+    move-object/from16 v26, v0
 
     goto :goto_2
 
     :cond_2
-    move-object/from16 v33, v3
+    move-object/from16 v26, v3
 
     .line 66
     :goto_2
     invoke-static/range {v20 .. v20}, Lcom/xiaomi/onetrack/util/d;->a([B)Ljava/lang/Object;
 
     move-result-object v0
+    :try_end_3
+    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_3 .. :try_end_3} :catch_2
+    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_1
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     if-eqz v0, :cond_3
 
+    move-object/from16 v20, v3
+
     .line 67
+    :try_start_4
     instance-of v3, v0, Ljava/util/Map;
 
-    if-eqz v3, :cond_3
+    if-eqz v3, :cond_4
 
     .line 68
     check-cast v0, Ljava/util/Map;
@@ -1382,65 +1423,74 @@
 
     goto :goto_4
 
+    :catch_3
+    move-exception v0
+
+    goto/16 :goto_b
+
+    :catch_4
+    move-exception v0
+
+    goto/16 :goto_c
+
     :cond_3
-    if-nez v0, :cond_4
+    move-object/from16 v20, v3
+
+    :cond_4
+    if-nez v0, :cond_5
 
     .line 69
     new-instance v0, Ljava/util/HashMap;
 
     invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
-    :try_end_3
-    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_3 .. :try_end_3} :catch_2
-    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_1
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+    :try_end_4
+    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_4 .. :try_end_4} :catch_4
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_3
+    .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
     goto :goto_3
 
-    :cond_4
-    const/16 v27, 0x0
+    :cond_5
+    move-object/from16 v27, v20
 
     .line 70
     :goto_4
-    :try_start_4
-    new-instance v0, Lcom/xiaomi/onetrack/c/m;
-
-    move-object/from16 v21, v0
-
-    move-wide/from16 v22, v30
-
-    move-object/from16 v26, v33
+    :try_start_5
+    new-instance v21, Lcom/xiaomi/onetrack/c/m;
 
     invoke-direct/range {v21 .. v29}, Lcom/xiaomi/onetrack/c/m;-><init>(JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;J)V
+
+    move-object/from16 v0, v21
 
     .line 71
     invoke-virtual {v13, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 72
-    invoke-static/range {v30 .. v31}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static/range {v22 .. v23}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v0
 
     invoke-virtual {v15, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-    :try_end_4
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_3
-    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+    :try_end_5
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
     add-int/lit8 v18, v18, 0x1
 
     goto :goto_5
 
-    :catch_3
+    :catch_5
     move-exception v0
 
     .line 73
-    :try_start_5
+    :try_start_6
     const-string v3, "*** error ***"
 
     invoke-static {v2, v3, v0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 74
     :goto_5
-    invoke-virtual/range {v33 .. v33}, Ljava/lang/String;->length()I
+    invoke-virtual/range {v26 .. v26}, Ljava/lang/String;->length()I
 
     move-result v0
 
@@ -1453,11 +1503,11 @@
 
     const/16 v14, 0x3e8
 
-    if-lt v3, v14, :cond_5
+    if-lt v3, v14, :cond_6
 
     goto :goto_6
 
-    :cond_5
+    :cond_6
     const v3, 0x4b000
 
     if-lt v0, v3, :cond_7
@@ -1479,7 +1529,6 @@
 
     invoke-static {v2, v0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_6
     :goto_6
     move/from16 v0, v18
 
@@ -1488,13 +1537,18 @@
     :cond_7
     move/from16 v19, v0
 
-    move/from16 v0, v32
+    move-object/from16 v3, v20
 
-    const/4 v3, 0x0
+    move/from16 v0, v30
 
     const/16 v14, 0x12c
 
     goto/16 :goto_0
+
+    :cond_8
+    move-object/from16 v20, v3
+
+    goto :goto_6
 
     .line 77
     :goto_7
@@ -1502,18 +1556,18 @@
 
     move-result v3
 
-    if-lez v3, :cond_b
+    if-lez v3, :cond_c
 
     .line 78
     invoke-interface {v5}, Landroid/database/Cursor;->isAfterLast()Z
 
     move-result v3
 
-    if-eqz v3, :cond_9
+    if-eqz v3, :cond_a
 
     const/16 v3, 0x12c
 
-    if-ne v0, v3, :cond_8
+    if-ne v0, v3, :cond_9
 
     .line 79
     const-string v1, "cursor max one query number"
@@ -1525,7 +1579,7 @@
     goto :goto_9
 
     .line 80
-    :cond_8
+    :cond_9
     const-string v1, "cursor isAfterLast"
 
     invoke-static {v2, v1}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
@@ -1536,16 +1590,16 @@
     goto :goto_9
 
     .line 81
-    :cond_9
+    :cond_a
     invoke-interface {v5, v12}, Landroid/database/Cursor;->getInt(I)I
 
     move-result v3
 
-    if-le v3, v1, :cond_a
+    if-le v3, v1, :cond_b
 
     goto :goto_8
 
-    :cond_a
+    :cond_b
     move/from16 v16, v17
 
     goto :goto_8
@@ -1555,62 +1609,62 @@
     new-instance v3, Lcom/xiaomi/onetrack/c/q;
 
     invoke-direct {v3, v13, v0, v15, v1}, Lcom/xiaomi/onetrack/c/q;-><init>(Ljava/util/ArrayList;ILjava/util/ArrayList;Z)V
-    :try_end_5
-    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_5 .. :try_end_5} :catch_2
-    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_1
-    .catchall {:try_start_5 .. :try_end_5} :catchall_0
+    :try_end_6
+    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_6 .. :try_end_6} :catch_4
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_3
+    .catchall {:try_start_6 .. :try_end_6} :catchall_0
 
     .line 83
-    :try_start_6
-    invoke-interface {v5}, Landroid/database/Cursor;->close()V
-    :try_end_6
-    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_4
-
-    :catch_4
-    return-object v3
-
-    :cond_b
-    :goto_a
     :try_start_7
     invoke-interface {v5}, Landroid/database/Cursor;->close()V
     :try_end_7
-    .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_5
+    .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_6
 
-    :catch_5
+    :catch_6
+    return-object v3
+
     :cond_c
-    const/4 v1, 0x0
+    :goto_a
+    :try_start_8
+    invoke-interface {v5}, Landroid/database/Cursor;->close()V
+    :try_end_8
+    .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_8} :catch_9
 
     goto :goto_d
 
     :catchall_1
     move-exception v0
 
-    const/4 v3, 0x0
+    move-object/from16 v20, v3
 
     goto :goto_e
-
-    :catch_6
-    move-exception v0
-
-    const/4 v5, 0x0
-
-    goto :goto_b
 
     :catch_7
     move-exception v0
 
-    const/4 v5, 0x0
+    move-object/from16 v20, v3
+
+    move-object/from16 v5, v20
+
+    goto :goto_b
+
+    :catch_8
+    move-exception v0
+
+    move-object/from16 v20, v3
+
+    move-object/from16 v5, v20
 
     goto :goto_c
 
     .line 84
     :goto_b
-    :try_start_8
+    :try_start_9
     const-string v1, ""
 
     invoke-static {v2, v1, v0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    if-eqz v5, :cond_c
+    if-eqz v5, :cond_d
 
     goto :goto_a
 
@@ -1621,34 +1675,36 @@
     invoke-static {v2, v1, v0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 86
-    invoke-direct/range {p0 .. p0}, Lcom/xiaomi/onetrack/c/n;->g()V
-    :try_end_8
-    .catchall {:try_start_8 .. :try_end_8} :catchall_0
+    invoke-direct {v4}, Lcom/xiaomi/onetrack/c/n;->g()V
+    :try_end_9
+    .catchall {:try_start_9 .. :try_end_9} :catchall_0
 
-    if-eqz v5, :cond_c
+    if-eqz v5, :cond_d
 
     goto :goto_a
 
+    :catch_9
+    :cond_d
     :goto_d
-    return-object v1
+    return-object v20
 
     :goto_e
-    if-eqz v3, :cond_d
+    if-eqz v3, :cond_e
 
     .line 87
-    :try_start_9
+    :try_start_a
     invoke-interface {v3}, Landroid/database/Cursor;->close()V
-    :try_end_9
-    .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_9} :catch_8
+    :try_end_a
+    .catch Ljava/lang/Exception; {:try_start_a .. :try_end_a} :catch_a
 
     .line 88
-    :catch_8
-    :cond_d
+    :catch_a
+    :cond_e
     throw v0
 .end method
 
 .method public declared-synchronized a(Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/onetrack/f/b;Ljava/util/Map;Z)V
-    .locals 8
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1666,9 +1722,9 @@
 
     .line 6
     :try_start_0
-    new-instance v7, Lcom/xiaomi/onetrack/c/o;
-
-    move-object v0, v7
+    new-instance v0, Lcom/xiaomi/onetrack/c/o;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
     move-object v1, p0
 
@@ -1682,26 +1738,40 @@
 
     move v6, p5
 
+    :try_start_1
     invoke-direct/range {v0 .. v6}, Lcom/xiaomi/onetrack/c/o;-><init>(Lcom/xiaomi/onetrack/c/n;Ljava/lang/String;Ljava/lang/String;Lcom/xiaomi/onetrack/f/b;Ljava/util/Map;Z)V
 
-    invoke-static {v7}, Lcom/xiaomi/onetrack/c/c;->a(Ljava/lang/Runnable;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    invoke-static {v0}, Lcom/xiaomi/onetrack/c/c;->a(Ljava/lang/Runnable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 7
-    monitor-exit p0
+    monitor-exit v1
 
     return-void
 
     :catchall_0
-    move-exception p1
+    move-exception v0
 
-    :try_start_1
-    monitor-exit p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    :goto_0
+    move-object p0, v0
 
-    throw p1
+    goto :goto_1
+
+    :catchall_1
+    move-exception v0
+
+    move-object v1, p0
+
+    goto :goto_0
+
+    :goto_1
+    :try_start_2
+    monitor-exit v1
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    throw p0
 .end method
 
 .method public declared-synchronized a(Z)V
@@ -2487,7 +2557,7 @@
 .end method
 
 .method public c()Lcom/xiaomi/onetrack/c/ac;
-    .locals 33
+    .locals 31
 
     const-string v1, "PubSubEventManager"
 
@@ -2524,8 +2594,8 @@
 
     move-result-object v4
     :try_end_0
-    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_0 .. :try_end_0} :catch_6
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_5
+    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_0 .. :try_end_0} :catch_8
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_7
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
     :try_start_1
@@ -2588,11 +2658,11 @@
 
     move-result v0
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     invoke-interface {v4, v5}, Landroid/database/Cursor;->getLong(I)J
 
-    move-result-wide v31
+    move-result-wide v19
 
     invoke-interface {v4, v6}, Landroid/database/Cursor;->getString(I)Ljava/lang/String;
 
@@ -2608,7 +2678,7 @@
 
     invoke-interface {v4, v9}, Landroid/database/Cursor;->getBlob(I)[B
 
-    move-result-object v15
+    move-result-object v26
 
     invoke-interface {v4, v10}, Landroid/database/Cursor;->getLong(I)J
 
@@ -2618,12 +2688,12 @@
 
     move-result v30
     :try_end_1
-    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_1 .. :try_end_1} :catch_2
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_1 .. :try_end_1} :catch_5
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_4
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :try_start_2
-    new-instance v0, Lcom/xiaomi/onetrack/c/y;
+    new-instance v18, Lcom/xiaomi/onetrack/c/y;
 
     const/16 v22, 0x0
 
@@ -2631,52 +2701,66 @@
 
     const/16 v21, 0x0
 
-    move-object/from16 v18, v0
-
-    move-wide/from16 v19, v31
-
-    move-object/from16 v26, v15
-
     invoke-direct/range {v18 .. v30}, Lcom/xiaomi/onetrack/c/y;-><init>(JLjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[BLjava/util/Map;JI)V
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
+    move-object/from16 v0, v18
+
+    move-object/from16 v2, v26
+
+    const/16 v18, 0x0
+
+    :try_start_3
     invoke-virtual {v12, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static/range {v31 .. v32}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static/range {v19 .. v20}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v0
 
     invoke-virtual {v14, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-    :try_end_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_0
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    :try_end_3
+    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_0
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     add-int/lit8 v16, v16, 0x1
 
-    goto :goto_1
+    goto :goto_2
 
     :catchall_0
     move-exception v0
 
     move-object v2, v4
 
-    goto/16 :goto_8
+    goto/16 :goto_a
 
     :catch_0
     move-exception v0
 
-    :try_start_3
-    const-string v2, "*** error ***"
+    goto :goto_1
 
-    invoke-static {v1, v2, v0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    :catch_1
+    move-exception v0
+
+    move-object/from16 v2, v26
+
+    const/16 v18, 0x0
 
     :goto_1
-    array-length v0, v15
+    :try_start_4
+    const-string v15, "*** error ***"
+
+    invoke-static {v1, v15, v0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    :goto_2
+    array-length v0, v2
 
     add-int v0, v17, v0
 
     const/high16 v2, 0x500000
 
-    if-lt v0, v2, :cond_1
+    if-lt v0, v2, :cond_0
 
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -2694,27 +2778,46 @@
 
     invoke-static {v1, v0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :cond_0
+    :goto_3
     move/from16 v0, v16
 
-    goto :goto_2
-
-    :catch_1
-    move-exception v0
-
-    goto :goto_5
+    goto :goto_4
 
     :catch_2
     move-exception v0
 
-    goto :goto_6
+    goto :goto_7
 
-    :cond_1
+    :catch_3
+    move-exception v0
+
+    goto :goto_8
+
+    :cond_0
     move/from16 v17, v0
 
     goto :goto_0
 
-    :goto_2
+    :catch_4
+    move-exception v0
+
+    const/16 v18, 0x0
+
+    goto :goto_7
+
+    :catch_5
+    move-exception v0
+
+    const/16 v18, 0x0
+
+    goto :goto_8
+
+    :cond_1
+    const/16 v18, 0x0
+
+    goto :goto_3
+
+    :goto_4
     invoke-virtual {v14}, Ljava/util/ArrayList;->size()I
 
     move-result v2
@@ -2736,7 +2839,7 @@
     :cond_2
     const/4 v15, 0x0
 
-    goto :goto_3
+    goto :goto_5
 
     :cond_3
     const-string v2, "cursor isAfterLast"
@@ -2745,92 +2848,96 @@
 
     const/4 v15, 0x1
 
-    :goto_3
+    :goto_5
     new-instance v2, Lcom/xiaomi/onetrack/c/ac;
 
     invoke-direct {v2, v12, v0, v14, v15}, Lcom/xiaomi/onetrack/c/ac;-><init>(Ljava/util/ArrayList;ILjava/util/ArrayList;Z)V
-    :try_end_3
-    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_3 .. :try_end_3} :catch_2
-    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_1
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    :try_start_4
-    invoke-interface {v4}, Landroid/database/Cursor;->close()V
     :try_end_4
-    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_3
+    .catch Landroid/database/sqlite/SQLiteBlobTooBigException; {:try_start_4 .. :try_end_4} :catch_3
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_2
+    .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    :catch_3
-    return-object v2
-
-    :cond_4
-    :goto_4
     :try_start_5
     invoke-interface {v4}, Landroid/database/Cursor;->close()V
     :try_end_5
-    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_4
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_6
 
-    :catch_4
-    :cond_5
-    const/4 v1, 0x0
+    :catch_6
+    return-object v2
 
-    goto :goto_7
+    :cond_4
+    :goto_6
+    :try_start_6
+    invoke-interface {v4}, Landroid/database/Cursor;->close()V
+    :try_end_6
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_9
+
+    goto :goto_9
 
     :catchall_1
     move-exception v0
 
-    const/4 v2, 0x0
+    const/16 v18, 0x0
+
+    move-object/from16 v2, v18
+
+    goto :goto_a
+
+    :catch_7
+    move-exception v0
+
+    const/16 v18, 0x0
+
+    move-object/from16 v4, v18
+
+    goto :goto_7
+
+    :catch_8
+    move-exception v0
+
+    const/16 v18, 0x0
+
+    move-object/from16 v4, v18
 
     goto :goto_8
 
-    :catch_5
-    move-exception v0
-
-    const/4 v4, 0x0
-
-    goto :goto_5
-
-    :catch_6
-    move-exception v0
-
-    const/4 v4, 0x0
-
-    goto :goto_6
-
-    :goto_5
-    :try_start_6
+    :goto_7
+    :try_start_7
     const-string v2, ""
 
     invoke-static {v1, v2, v0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     if-eqz v4, :cond_5
 
-    goto :goto_4
+    goto :goto_6
 
-    :goto_6
+    :goto_8
     const-string v2, "blob too big ***"
 
     invoke-static {v1, v2, v0}, Lcom/xiaomi/onetrack/util/r;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    invoke-direct/range {p0 .. p0}, Lcom/xiaomi/onetrack/c/n;->g()V
-    :try_end_6
-    .catchall {:try_start_6 .. :try_end_6} :catchall_0
+    invoke-direct {v3}, Lcom/xiaomi/onetrack/c/n;->g()V
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_0
 
     if-eqz v4, :cond_5
 
-    goto :goto_4
+    goto :goto_6
 
-    :goto_7
-    return-object v1
+    :catch_9
+    :cond_5
+    :goto_9
+    return-object v18
 
-    :goto_8
+    :goto_a
     if-eqz v2, :cond_6
 
-    :try_start_7
+    :try_start_8
     invoke-interface {v2}, Landroid/database/Cursor;->close()V
-    :try_end_7
-    .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_7
+    :try_end_8
+    .catch Ljava/lang/Exception; {:try_start_8 .. :try_end_8} :catch_a
 
-    :catch_7
+    :catch_a
     :cond_6
     throw v0
 .end method

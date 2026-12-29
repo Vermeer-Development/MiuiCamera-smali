@@ -23,7 +23,7 @@
         "sa",
         "Ljava/io/IOException;",
         "ioe",
-        "Lkf/A;",
+        "Lnf/x;",
         "connectFailed",
         "(Ljava/net/URI;Ljava/net/SocketAddress;Ljava/io/IOException;)V",
         "okhttp"
@@ -88,7 +88,7 @@
 
     sget-object p0, Ljava/net/Proxy;->NO_PROXY:Ljava/net/Proxy;
 
-    invoke-static {p0}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p0}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object p0
 
@@ -97,7 +97,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string/jumbo p1, "uri must not be null"
+    const-string p1, "uri must not be null"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 

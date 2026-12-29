@@ -39,17 +39,17 @@
         "repeatIntervalTimeUnit",
         "<init>",
         "(Ljava/lang/Class;JLjava/util/concurrent/TimeUnit;)V",
-        "LGf/d;",
-        "(LGf/d;JLjava/util/concurrent/TimeUnit;)V",
+        "LJf/d;",
+        "(LJf/d;JLjava/util/concurrent/TimeUnit;)V",
         "Ljava/time/Duration;",
         "(Ljava/lang/Class;Ljava/time/Duration;)V",
-        "(LGf/d;Ljava/time/Duration;)V",
+        "(LJf/d;Ljava/time/Duration;)V",
         "flexInterval",
         "flexIntervalTimeUnit",
         "(Ljava/lang/Class;JLjava/util/concurrent/TimeUnit;JLjava/util/concurrent/TimeUnit;)V",
-        "(LGf/d;JLjava/util/concurrent/TimeUnit;JLjava/util/concurrent/TimeUnit;)V",
+        "(LJf/d;JLjava/util/concurrent/TimeUnit;JLjava/util/concurrent/TimeUnit;)V",
         "(Ljava/lang/Class;Ljava/time/Duration;Ljava/time/Duration;)V",
-        "(LGf/d;Ljava/time/Duration;Ljava/time/Duration;)V",
+        "(LJf/d;Ljava/time/Duration;Ljava/time/Duration;)V",
         "nextScheduleTimeOverrideMillis",
         "setNextScheduleTimeOverride",
         "(J)Landroidx/work/PeriodicWorkRequest$Builder;",
@@ -73,12 +73,12 @@
 
 
 # direct methods
-.method public constructor <init>(LGf/d;JLjava/util/concurrent/TimeUnit;)V
+.method public constructor <init>(LJf/d;JLjava/util/concurrent/TimeUnit;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LGf/d<",
+            "LJf/d<",
             "+",
             "Landroidx/work/ListenableWorker;",
             ">;J",
@@ -96,7 +96,7 @@
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 3
-    invoke-static {p1}, Lnc/f;->l(LGf/d;)Ljava/lang/Class;
+    invoke-static {p1}, LBf/a;->i(LJf/d;)Ljava/lang/Class;
 
     move-result-object p1
 
@@ -116,12 +116,12 @@
     return-void
 .end method
 
-.method public constructor <init>(LGf/d;JLjava/util/concurrent/TimeUnit;JLjava/util/concurrent/TimeUnit;)V
+.method public constructor <init>(LJf/d;JLjava/util/concurrent/TimeUnit;JLjava/util/concurrent/TimeUnit;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LGf/d<",
+            "LJf/d<",
             "+",
             "Landroidx/work/ListenableWorker;",
             ">;J",
@@ -145,7 +145,7 @@
     invoke-static {p7, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
-    invoke-static {p1}, Lnc/f;->l(LGf/d;)Ljava/lang/Class;
+    invoke-static {p1}, LBf/a;->i(LJf/d;)Ljava/lang/Class;
 
     move-result-object p1
 
@@ -172,7 +172,7 @@
     return-void
 .end method
 
-.method public constructor <init>(LGf/d;Ljava/time/Duration;)V
+.method public constructor <init>(LJf/d;Ljava/time/Duration;)V
     .locals 1
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x1a
@@ -181,7 +181,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LGf/d<",
+            "LJf/d<",
             "+",
             "Landroidx/work/ListenableWorker;",
             ">;",
@@ -199,7 +199,7 @@
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 7
-    invoke-static {p1}, Lnc/f;->l(LGf/d;)Ljava/lang/Class;
+    invoke-static {p1}, LBf/a;->i(LJf/d;)Ljava/lang/Class;
 
     move-result-object p1
 
@@ -219,7 +219,7 @@
     return-void
 .end method
 
-.method public constructor <init>(LGf/d;Ljava/time/Duration;Ljava/time/Duration;)V
+.method public constructor <init>(LJf/d;Ljava/time/Duration;Ljava/time/Duration;)V
     .locals 2
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x1a
@@ -228,7 +228,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LGf/d<",
+            "LJf/d<",
             "+",
             "Landroidx/work/ListenableWorker;",
             ">;",
@@ -251,7 +251,7 @@
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 21
-    invoke-static {p1}, Lnc/f;->l(LGf/d;)Ljava/lang/Class;
+    invoke-static {p1}, LBf/a;->i(LJf/d;)Ljava/lang/Class;
 
     move-result-object p1
 

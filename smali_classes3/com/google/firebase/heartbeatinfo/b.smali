@@ -3,32 +3,32 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/google/firebase/components/ComponentFactory;
+.implements Ljava/util/concurrent/Callable;
 
 
 # instance fields
-.field public final synthetic a:Lcom/google/firebase/components/Qualified;
+.field public final synthetic a:Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/google/firebase/components/Qualified;)V
+.method public synthetic constructor <init>(Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/firebase/heartbeatinfo/b;->a:Lcom/google/firebase/components/Qualified;
+    iput-object p1, p0, Lcom/google/firebase/heartbeatinfo/b;->a:Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Lcom/google/firebase/components/ComponentContainer;)Ljava/lang/Object;
+.method public final call()Ljava/lang/Object;
     .locals 0
 
-    iget-object p0, p0, Lcom/google/firebase/heartbeatinfo/b;->a:Lcom/google/firebase/components/Qualified;
+    iget-object p0, p0, Lcom/google/firebase/heartbeatinfo/b;->a:Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;
 
-    invoke-static {p0, p1}, Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;->c(Lcom/google/firebase/components/Qualified;Lcom/google/firebase/components/ComponentContainer;)Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;
+    invoke-static {p0}, Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;->a(Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;)Ljava/lang/String;
 
     move-result-object p0
 

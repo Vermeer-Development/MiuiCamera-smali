@@ -229,7 +229,9 @@
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     goto :goto_2
 
@@ -290,7 +292,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     iget v0, p1, Landroid/os/Message;->what:I
@@ -384,7 +386,7 @@
 
     invoke-static {p1, p0}, Lcom/google/android/exoplayer2/upstream/Loader;->access$202(Lcom/google/android/exoplayer2/upstream/Loader;Ljava/io/IOException;)Ljava/io/IOException;
 
-    goto :goto_1
+    return-void
 
     :cond_4
     invoke-static {p1}, Lcom/google/android/exoplayer2/upstream/Loader$LoadErrorAction;->access$300(Lcom/google/android/exoplayer2/upstream/Loader$LoadErrorAction;)I
@@ -426,7 +428,7 @@
     :goto_0
     invoke-virtual {p0, v0, v1}, Lcom/google/android/exoplayer2/upstream/Loader$LoadTask;->start(J)V
 
-    goto :goto_1
+    return-void
 
     :cond_7
     :try_start_0
@@ -436,10 +438,12 @@
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     const-string v0, "LoadTask"
 
@@ -618,7 +622,7 @@
     .catch Ljava/lang/OutOfMemoryError; {:try_start_6 .. :try_end_6} :catch_1
     .catch Ljava/lang/Error; {:try_start_6 .. :try_end_6} :catch_0
 
-    goto :goto_5
+    return-void
 
     :catchall_1
     move-exception v0
@@ -771,11 +775,10 @@
 
     invoke-virtual {p0, v1, p1, p2}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
-    goto :goto_1
+    return-void
 
     :cond_1
     invoke-direct {p0}, Lcom/google/android/exoplayer2/upstream/Loader$LoadTask;->execute()V
 
-    :goto_1
     return-void
 .end method

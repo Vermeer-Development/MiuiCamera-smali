@@ -1,82 +1,45 @@
-.class public final LWh/e;
+.class public final synthetic LWh/e;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public static bridge synthetic a(Landroid/view/WindowInsetsAnimationController;)F
+    .locals 0
 
-    new-instance v0, Ljava/lang/ThreadLocal;
+    invoke-interface {p0}, Landroid/view/WindowInsetsAnimationController;->getCurrentFraction()F
 
-    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
+    move-result p0
 
-    new-instance v0, Ljava/lang/ThreadLocal;
+    return p0
+.end method
 
-    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
+.method public static bridge synthetic b(Landroid/view/WindowManager;)Landroid/view/WindowMetrics;
+    .locals 0
 
-    new-instance v0, LWh/e$a;
+    invoke-interface {p0}, Landroid/view/WindowManager;->getCurrentWindowMetrics()Landroid/view/WindowMetrics;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    move-result-object p0
 
-    sget-object v1, LWh/l;->a:Ljava/util/HashMap;
+    return-object p0
+.end method
 
-    new-instance v1, LWh/l$e;
+.method public static bridge synthetic c(Landroid/view/WindowInsetsAnimationController;Landroid/graphics/Insets;F)V
+    .locals 1
 
-    const/4 v2, 0x2
+    const/high16 v0, 0x3f800000    # 1.0f
 
-    invoke-direct {v1, v0, v2}, LWh/l$b;-><init>(LWh/l$c;I)V
-
-    new-instance v0, LWh/e$b;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v1, LWh/l$e;
-
-    invoke-direct {v1, v0, v2}, LWh/l$b;-><init>(LWh/l$c;I)V
-
-    new-instance v0, LWh/e$c;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v1, LWh/l$e;
-
-    invoke-direct {v1, v0, v2}, LWh/l$b;-><init>(LWh/l$c;I)V
-
-    invoke-virtual {v1}, LWh/l$b;->a()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/io/StringWriter;
-
-    new-instance v2, Ljava/io/PrintWriter;
-
-    invoke-direct {v2, v0}, Ljava/io/PrintWriter;-><init>(Ljava/io/Writer;)V
-
-    invoke-virtual {v2}, Ljava/io/PrintWriter;->println()V
-
-    invoke-virtual {v2}, Ljava/io/PrintWriter;->flush()V
-
-    invoke-virtual {v0}, Ljava/io/StringWriter;->toString()Ljava/lang/String;
-
-    invoke-virtual {v2}, Ljava/io/PrintWriter;->close()V
-
-    invoke-virtual {v1, v0}, LWh/l$b;->b(Ljava/lang/Object;)V
+    invoke-interface {p0, p1, v0, p2}, Landroid/view/WindowInsetsAnimationController;->setInsetsAndAlpha(Landroid/graphics/Insets;FF)V
 
     return-void
 .end method
 
-.method public static a(Ljava/io/Closeable;)V
-    .locals 0
+.method public static bridge synthetic d(Landroid/view/WindowInsetsController;)V
+    .locals 1
 
-    if-eqz p0, :cond_0
+    const/16 v0, 0x10
 
-    :try_start_0
-    invoke-interface {p0}, Ljava/io/Closeable;->close()V
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-interface {p0, v0, v0}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
 
-    :catch_0
-    :cond_0
     return-void
 .end method

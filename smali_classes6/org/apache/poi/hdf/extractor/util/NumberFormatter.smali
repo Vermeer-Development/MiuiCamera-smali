@@ -30,121 +30,121 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 53
+    .locals 54
 
-    const-string v51, "52"
+    const-string v52, "52"
 
-    const-string v52, "53"
+    const-string v53, "53"
 
-    const-string v0, "1"
+    const-string v1, "1"
 
-    const-string v1, "2"
+    const-string v2, "2"
 
-    const-string v2, "3"
+    const-string v3, "3"
 
-    const-string v3, "4"
+    const-string v4, "4"
 
-    const-string v4, "5"
+    const-string v5, "5"
 
-    const-string v5, "6"
+    const-string v6, "6"
 
-    const-string v6, "7"
+    const-string v7, "7"
 
-    const-string v7, "8"
+    const-string v8, "8"
 
-    const-string v8, "9"
+    const-string v9, "9"
 
-    const-string v9, "10"
+    const-string v10, "10"
 
-    const-string v10, "11"
+    const-string v11, "11"
 
-    const-string v11, "12"
+    const-string v12, "12"
 
-    const-string v12, "13"
+    const-string v13, "13"
 
-    const-string v13, "14"
+    const-string v14, "14"
 
-    const-string v14, "15"
+    const-string v15, "15"
 
-    const-string v15, "16"
+    const-string v16, "16"
 
-    const-string v16, "17"
+    const-string v17, "17"
 
-    const-string v17, "18"
+    const-string v18, "18"
 
-    const-string v18, "19"
+    const-string v19, "19"
 
-    const-string v19, "20"
+    const-string v20, "20"
 
-    const-string v20, "21"
+    const-string v21, "21"
 
-    const-string v21, "22"
+    const-string v22, "22"
 
-    const-string v22, "23"
+    const-string v23, "23"
 
-    const-string v23, "24"
+    const-string v24, "24"
 
-    const-string v24, "25"
+    const-string v25, "25"
 
-    const-string v25, "26"
+    const-string v26, "26"
 
-    const-string v26, "27"
+    const-string v27, "27"
 
-    const-string v27, "28"
+    const-string v28, "28"
 
-    const-string v28, "29"
+    const-string v29, "29"
 
-    const-string v29, "30"
+    const-string v30, "30"
 
-    const-string v30, "31"
+    const-string v31, "31"
 
-    const-string v31, "32"
+    const-string v32, "32"
 
-    const-string v32, "33"
+    const-string v33, "33"
 
-    const-string v33, "34"
+    const-string v34, "34"
 
-    const-string v34, "35"
+    const-string v35, "35"
 
-    const-string v35, "36"
+    const-string v36, "36"
 
-    const-string v36, "37"
+    const-string v37, "37"
 
-    const-string v37, "38"
+    const-string v38, "38"
 
-    const-string v38, "39"
+    const-string v39, "39"
 
-    const-string v39, "40"
+    const-string v40, "40"
 
-    const-string v40, "41"
+    const-string v41, "41"
 
-    const-string v41, "42"
+    const-string v42, "42"
 
-    const-string v42, "43"
+    const-string v43, "43"
 
-    const-string v43, "44"
+    const-string v44, "44"
 
-    const-string v44, "45"
+    const-string v45, "45"
 
-    const-string v45, "46"
+    const-string v46, "46"
 
-    const-string v46, "47"
+    const-string v47, "47"
 
-    const-string v47, "48"
+    const-string v48, "48"
 
-    const-string v48, "49"
+    const-string v49, "49"
 
-    const-string v49, "50"
+    const-string v50, "50"
 
-    const-string v50, "51"
+    const-string v51, "51"
 
-    filled-new-array/range {v0 .. v52}, [Ljava/lang/String;
+    filled-new-array/range {v1 .. v53}, [Ljava/lang/String;
 
     move-result-object v0
 
     sput-object v0, Lorg/apache/poi/hdf/extractor/util/NumberFormatter;->_arabic:[Ljava/lang/String;
 
-    const-string/jumbo v50, "xlix"
+    const-string v50, "xlix"
 
     const-string v51, "l"
 
@@ -156,95 +156,95 @@
 
     const-string v4, "iv"
 
-    const-string/jumbo v5, "v"
+    const-string v5, "v"
 
-    const-string/jumbo v6, "vi"
+    const-string v6, "vi"
 
-    const-string/jumbo v7, "vii"
+    const-string v7, "vii"
 
-    const-string/jumbo v8, "viii"
+    const-string v8, "viii"
 
     const-string v9, "ix"
 
-    const-string/jumbo v10, "x"
+    const-string v10, "x"
 
-    const-string/jumbo v11, "xi"
+    const-string v11, "xi"
 
-    const-string/jumbo v12, "xii"
+    const-string v12, "xii"
 
-    const-string/jumbo v13, "xiii"
+    const-string v13, "xiii"
 
-    const-string/jumbo v14, "xiv"
+    const-string v14, "xiv"
 
-    const-string/jumbo v15, "xv"
+    const-string v15, "xv"
 
-    const-string/jumbo v16, "xvi"
+    const-string v16, "xvi"
 
-    const-string/jumbo v17, "xvii"
+    const-string v17, "xvii"
 
-    const-string/jumbo v18, "xviii"
+    const-string v18, "xviii"
 
-    const-string/jumbo v19, "xix"
+    const-string v19, "xix"
 
-    const-string/jumbo v20, "xx"
+    const-string v20, "xx"
 
-    const-string/jumbo v21, "xxi"
+    const-string v21, "xxi"
 
-    const-string/jumbo v22, "xxii"
+    const-string v22, "xxii"
 
-    const-string/jumbo v23, "xxiii"
+    const-string v23, "xxiii"
 
-    const-string/jumbo v24, "xxiv"
+    const-string v24, "xxiv"
 
-    const-string/jumbo v25, "xxv"
+    const-string v25, "xxv"
 
-    const-string/jumbo v26, "xxvi"
+    const-string v26, "xxvi"
 
-    const-string/jumbo v27, "xxvii"
+    const-string v27, "xxvii"
 
-    const-string/jumbo v28, "xxviii"
+    const-string v28, "xxviii"
 
-    const-string/jumbo v29, "xxix"
+    const-string v29, "xxix"
 
-    const-string/jumbo v30, "xxx"
+    const-string v30, "xxx"
 
-    const-string/jumbo v31, "xxxi"
+    const-string v31, "xxxi"
 
-    const-string/jumbo v32, "xxxii"
+    const-string v32, "xxxii"
 
-    const-string/jumbo v33, "xxxiii"
+    const-string v33, "xxxiii"
 
-    const-string/jumbo v34, "xxxiv"
+    const-string v34, "xxxiv"
 
-    const-string/jumbo v35, "xxxv"
+    const-string v35, "xxxv"
 
-    const-string/jumbo v36, "xxxvi"
+    const-string v36, "xxxvi"
 
-    const-string/jumbo v37, "xxxvii"
+    const-string v37, "xxxvii"
 
-    const-string/jumbo v38, "xxxvii"
+    const-string v38, "xxxvii"
 
-    const-string/jumbo v39, "xxxviii"
+    const-string v39, "xxxviii"
 
-    const-string/jumbo v40, "xxxix"
+    const-string v40, "xxxix"
 
-    const-string/jumbo v41, "xl"
+    const-string v41, "xl"
 
-    const-string/jumbo v42, "xli"
+    const-string v42, "xli"
 
-    const-string/jumbo v43, "xlii"
+    const-string v43, "xlii"
 
-    const-string/jumbo v44, "xliii"
+    const-string v44, "xliii"
 
-    const-string/jumbo v45, "xliv"
+    const-string v45, "xliv"
 
-    const-string/jumbo v46, "xlv"
+    const-string v46, "xlv"
 
-    const-string/jumbo v47, "xlvi"
+    const-string v47, "xlvi"
 
-    const-string/jumbo v48, "xlvii"
+    const-string v48, "xlvii"
 
-    const-string/jumbo v49, "xlviii"
+    const-string v49, "xlviii"
 
     filled-new-array/range {v1 .. v51}, [Ljava/lang/String;
 
@@ -252,9 +252,9 @@
 
     sput-object v0, Lorg/apache/poi/hdf/extractor/util/NumberFormatter;->_roman:[Ljava/lang/String;
 
-    const-string/jumbo v24, "y"
+    const-string v24, "y"
 
-    const-string/jumbo v25, "z"
+    const-string v25, "z"
 
     const-string v1, "a"
 
@@ -294,13 +294,13 @@
 
     const-string v19, "s"
 
-    const-string/jumbo v20, "t"
+    const-string v20, "t"
 
-    const-string/jumbo v21, "u"
+    const-string v21, "u"
 
-    const-string/jumbo v22, "v"
+    const-string v22, "v"
 
-    const-string/jumbo v23, "x"
+    const-string v23, "x"
 
     filled-new-array/range {v1 .. v25}, [Ljava/lang/String;
 

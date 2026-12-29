@@ -7,16 +7,16 @@
 
 
 # instance fields
-.field public final synthetic a:Lr2/f;
+.field public final synthetic a:Lt2/e;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lr2/f;)V
+.method public synthetic constructor <init>(Lt2/e;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/b;->a:Lr2/f;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/b;->a:Lt2/e;
 
     return-void
 .end method
@@ -26,9 +26,9 @@
 .method public final test(I)Z
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/b;->a:Lr2/f;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/b;->a:Lt2/e;
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/FragmentExtraTopConfig;->re(Lr2/f;I)Z
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/FragmentExtraTopConfig;->qe(Lt2/e;I)Z
 
     move-result p0
 

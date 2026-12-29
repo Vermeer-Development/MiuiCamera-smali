@@ -10,7 +10,7 @@
         value = {
             "(",
             "Landroid/util/SparseArray<",
-            "Lh3/a;",
+            "Lj3/a;",
             ">;)Z"
         }
     .end annotation
@@ -80,7 +80,7 @@
 .method public getAnimationInterpolator()Landroid/view/animation/Interpolator;
     .locals 0
 
-    new-instance p0, Lij/g;
+    new-instance p0, Lmj/g;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -107,14 +107,12 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;"
         }
     .end annotation
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 .end method
@@ -206,34 +204,34 @@
 .method public abstract getViewBackgroundIconRes(ZII)I
 .end method
 
-.method public abstract handleIntoPattern(Lf0/t0;Ll5/b;)Z
+.method public abstract handleIntoPattern(Lh0/z0;Ln5/b;)Z
 .end method
 
-.method public abstract handleLongExposeCaptureCompleted(LU1/c;Ll5/b;)Z
+.method public abstract handleLongExposeCaptureCompleted(LW1/b;Ln5/b;)Z
 .end method
 
-.method public abstract handlePrepareRecording(LU1/c;Ll5/b;)Z
+.method public abstract handlePrepareRecording(LW1/b;Ln5/b;)Z
 .end method
 
-.method public abstract handleScaleDown(ILl5/b;)Z
+.method public abstract handleScaleDown(ILn5/b;)Z
 .end method
 
-.method public abstract handleScaleUp(ILl5/b;)Z
+.method public abstract handleScaleUp(ILn5/b;)Z
 .end method
 
-.method public abstract handleStartRecording(LU1/c;Ll5/b;)Z
+.method public abstract handleStartRecording(LW1/b;Ln5/b;)Z
 .end method
 
-.method public abstract handleStopRecording(LU1/c;Ll5/b;)Z
+.method public abstract handleStopRecording(LW1/b;Ln5/b;)Z
 .end method
 
-.method public abstract handleSuspendShutterIntoPattern(Lf0/t0;Ll5/F;)Z
+.method public abstract handleSuspendShutterIntoPattern(Lh0/z0;Ln5/E;)Z
 .end method
 
-.method public abstract handleSuspendShutterScaleDown(Ll5/F;)Z
+.method public abstract handleSuspendShutterScaleDown(Ln5/E;)Z
 .end method
 
-.method public abstract handleThemeChanged(ZLf0/t0;Ll5/b;)Z
+.method public abstract handleThemeChanged(ZLh0/z0;Ln5/b;)Z
 .end method
 
 .method public varargs abstract handleTouch([Landroid/view/View;)V
@@ -264,7 +262,7 @@
 .method public abstract pickerNeedBackGround(IZ)Z
 .end method
 
-.method public abstract playPickersAnimation(LV1/M;)V
+.method public abstract playPickersAnimation(LX1/J;)V
 .end method
 
 .method public abstract setBeautyIconBg(Landroid/view/View;)V

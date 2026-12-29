@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="hdr" parent="@style/hcs">
-        <item name="android:textSize">@dimen/cuu</item>
+    <style name="hdy" parent="@style/hcz">
+        <item name="android:textSize">@dimen/cuy</item>
         <item name="android:textColor">?h1</item>
-        <item name="android:fontFamily">@string/g41</item>
+        <item name="android:fontFamily">@string/g48</item>
         <item name="android:fallbackLineSpacing">true</item>
     </style>
-    <style name="hou" parent="@style/hoe">
-        <item name="android:textAppearance">@style/hdk</item>
-        <item name="android:textSize">@dimen/cu0</item>
+    <style name="hp1" parent="@style/hol">
+        <item name="android:textAppearance">@style/hdr</item>
+        <item name="android:textSize">@dimen/cu4</item>
         <item name="android:ellipsize">end</item>
         <item name="android:gravity">center|top</item>
         <item name="android:scrollbars">none</item>

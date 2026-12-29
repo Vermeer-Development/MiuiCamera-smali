@@ -125,11 +125,6 @@
 
     move-wide v9, v0
 
-    goto :goto_0
-
-    :cond_0
-    move-wide/from16 v9, p7
-
     :goto_0
     move-object v2, p0
 
@@ -139,7 +134,15 @@
 
     move-wide/from16 v7, p5
 
+    goto :goto_1
+
+    :cond_0
+    move-wide/from16 v9, p7
+
+    goto :goto_0
+
     .line 3
+    :goto_1
     invoke-direct/range {v2 .. v10}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
     return-void
@@ -228,6 +231,8 @@
     :goto_0
     move-wide v8, v0
 
+    move-object v1, p0
+
     goto :goto_1
 
     :cond_0
@@ -235,10 +240,8 @@
 
     goto :goto_0
 
-    :goto_1
-    move-object v1, p0
-
     .line 13
+    :goto_1
     invoke-direct/range {v1 .. v9}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
     return-void
@@ -247,77 +250,65 @@
 .method public static synthetic copy$default(Lcom/faceunity/core/entity/FUColorRGBData;DDDDILjava/lang/Object;)Lcom/faceunity/core/entity/FUColorRGBData;
     .locals 9
 
-    move-object v0, p0
+    and-int/lit8 v0, p9, 0x1
 
-    and-int/lit8 v1, p9, 0x1
+    if-eqz v0, :cond_0
 
-    if-eqz v1, :cond_0
-
-    iget-wide v1, v0, Lcom/faceunity/core/entity/FUColorRGBData;->red:D
-
-    goto :goto_0
+    iget-wide p1, p0, Lcom/faceunity/core/entity/FUColorRGBData;->red:D
 
     :cond_0
     move-wide v1, p1
 
-    :goto_0
-    and-int/lit8 v3, p9, 0x2
+    and-int/lit8 p1, p9, 0x2
 
-    if-eqz v3, :cond_1
+    if-eqz p1, :cond_1
 
-    iget-wide v3, v0, Lcom/faceunity/core/entity/FUColorRGBData;->green:D
-
-    goto :goto_1
+    iget-wide p3, p0, Lcom/faceunity/core/entity/FUColorRGBData;->green:D
 
     :cond_1
     move-wide v3, p3
 
-    :goto_1
-    and-int/lit8 v5, p9, 0x4
+    and-int/lit8 p1, p9, 0x4
 
-    if-eqz v5, :cond_2
+    if-eqz p1, :cond_2
 
-    iget-wide v5, v0, Lcom/faceunity/core/entity/FUColorRGBData;->blue:D
-
-    goto :goto_2
+    iget-wide p5, p0, Lcom/faceunity/core/entity/FUColorRGBData;->blue:D
 
     :cond_2
     move-wide v5, p5
 
-    :goto_2
-    and-int/lit8 v7, p9, 0x8
+    and-int/lit8 p1, p9, 0x8
 
-    if-eqz v7, :cond_3
+    if-eqz p1, :cond_3
 
-    iget-wide v7, v0, Lcom/faceunity/core/entity/FUColorRGBData;->alpha:D
+    iget-wide p1, p0, Lcom/faceunity/core/entity/FUColorRGBData;->alpha:D
 
-    goto :goto_3
+    move-wide v7, p1
+
+    :goto_0
+    move-object v0, p0
+
+    goto :goto_1
 
     :cond_3
     move-wide/from16 v7, p7
 
-    :goto_3
-    move-wide p1, v1
+    goto :goto_0
 
-    move-wide p3, v3
+    :goto_1
+    invoke-virtual/range {v0 .. v8}, Lcom/faceunity/core/entity/FUColorRGBData;->copy(DDDD)Lcom/faceunity/core/entity/FUColorRGBData;
 
-    move-wide p5, v5
+    move-result-object p0
 
-    move-wide/from16 p7, v7
-
-    invoke-virtual/range {p0 .. p8}, Lcom/faceunity/core/entity/FUColorRGBData;->copy(DDDD)Lcom/faceunity/core/entity/FUColorRGBData;
-
-    move-result-object v0
-
-    return-object v0
+    return-object p0
 .end method
 
 
 # virtual methods
 .method public final clone()Lcom/faceunity/core/entity/FUColorRGBData;
-    .locals 10
+    .locals 9
 
-    new-instance v9, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance v0, Lcom/faceunity/core/entity/FUColorRGBData;
 
     iget-wide v1, p0, Lcom/faceunity/core/entity/FUColorRGBData;->red:D
 
@@ -327,11 +318,9 @@
 
     iget-wide v7, p0, Lcom/faceunity/core/entity/FUColorRGBData;->alpha:D
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public final component1()D
@@ -367,23 +356,13 @@
 .end method
 
 .method public final copy(DDDD)Lcom/faceunity/core/entity/FUColorRGBData;
-    .locals 10
+    .locals 0
 
-    new-instance v9, Lcom/faceunity/core/entity/FUColorRGBData;
+    new-instance p0, Lcom/faceunity/core/entity/FUColorRGBData;
 
-    move-object v0, v9
+    invoke-direct/range {p0 .. p8}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
 
-    move-wide v1, p1
-
-    move-wide v3, p3
-
-    move-wide v5, p5
-
-    move-wide/from16 v7, p7
-
-    invoke-direct/range {v0 .. v8}, Lcom/faceunity/core/entity/FUColorRGBData;-><init>(DDDD)V
-
-    return-object v9
+    return-object p0
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
@@ -574,12 +553,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -766,7 +744,7 @@
 
     const-string p0, ")"
 
-    invoke-static {v0, v1, v2, p0}, LA/T;->j(Ljava/lang/StringBuilder;DLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2, p0}, LC/P;->i(Ljava/lang/StringBuilder;DLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

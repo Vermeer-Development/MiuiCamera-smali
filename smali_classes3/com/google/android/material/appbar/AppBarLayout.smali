@@ -181,7 +181,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 9
+    .locals 8
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -226,21 +226,21 @@
     .line 9
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v7
+    move-result-object v0
 
-    const/4 v8, 0x1
+    const/4 v7, 0x1
 
     .line 10
-    invoke-virtual {p0, v8}, Lcom/google/android/material/appbar/AppBarLayout;->setOrientation(I)V
+    invoke-virtual {p0, v7}, Lcom/google/android/material/appbar/AppBarLayout;->setOrientation(I)V
 
     .line 11
     invoke-virtual {p0}, Landroid/view/View;->getOutlineProvider()Landroid/view/ViewOutlineProvider;
 
-    move-result-object v0
+    move-result-object v1
 
-    sget-object v1, Landroid/view/ViewOutlineProvider;->BACKGROUND:Landroid/view/ViewOutlineProvider;
+    sget-object v2, Landroid/view/ViewOutlineProvider;->BACKGROUND:Landroid/view/ViewOutlineProvider;
 
-    if-ne v0, v1, :cond_0
+    if-ne v1, v2, :cond_0
 
     .line 12
     invoke-static {p0}, Lcom/google/android/material/appbar/ViewUtilsLollipop;->setBoundsViewOutlineProvider(Landroid/view/View;)V
@@ -253,8 +253,6 @@
     sget-object v2, Lcom/google/android/material/R$styleable;->AppBarLayout:[I
 
     new-array v5, v6, [I
-
-    move-object v0, v7
 
     move-object v1, p2
 
@@ -278,7 +276,7 @@
     sget p3, Lcom/google/android/material/R$styleable;->AppBarLayout_liftOnScrollColor:I
 
     .line 18
-    invoke-static {v7, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object p3
 
@@ -287,41 +285,41 @@
     goto :goto_0
 
     :cond_1
-    move v8, v6
+    move v7, v6
 
     .line 19
     :goto_0
-    iput-boolean v8, p0, Lcom/google/android/material/appbar/AppBarLayout;->hasLiftOnScrollColor:Z
+    iput-boolean v7, p0, Lcom/google/android/material/appbar/AppBarLayout;->hasLiftOnScrollColor:Z
 
     .line 20
     invoke-virtual {p0}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-static {v0}, Lcom/google/android/material/drawable/DrawableUtils;->getColorStateListOrNull(Landroid/graphics/drawable/Drawable;)Landroid/content/res/ColorStateList;
+    invoke-static {v1}, Lcom/google/android/material/drawable/DrawableUtils;->getColorStateListOrNull(Landroid/graphics/drawable/Drawable;)Landroid/content/res/ColorStateList;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-eqz v0, :cond_3
+    if-eqz v1, :cond_3
 
     .line 21
-    new-instance v1, Lcom/google/android/material/shape/MaterialShapeDrawable;
+    new-instance v2, Lcom/google/android/material/shape/MaterialShapeDrawable;
 
-    invoke-direct {v1}, Lcom/google/android/material/shape/MaterialShapeDrawable;-><init>()V
+    invoke-direct {v2}, Lcom/google/android/material/shape/MaterialShapeDrawable;-><init>()V
 
     .line 22
-    invoke-virtual {v1, v0}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setFillColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v2, v1}, Lcom/google/android/material/shape/MaterialShapeDrawable;->setFillColor(Landroid/content/res/ColorStateList;)V
 
     if-eqz p3, :cond_2
 
     .line 23
-    invoke-direct {p0, v1, v0, p3}, Lcom/google/android/material/appbar/AppBarLayout;->initializeLiftOnScrollWithColor(Lcom/google/android/material/shape/MaterialShapeDrawable;Landroid/content/res/ColorStateList;Landroid/content/res/ColorStateList;)V
+    invoke-direct {p0, v2, v1, p3}, Lcom/google/android/material/appbar/AppBarLayout;->initializeLiftOnScrollWithColor(Lcom/google/android/material/shape/MaterialShapeDrawable;Landroid/content/res/ColorStateList;Landroid/content/res/ColorStateList;)V
 
     goto :goto_1
 
     .line 24
     :cond_2
-    invoke-direct {p0, v7, v1}, Lcom/google/android/material/appbar/AppBarLayout;->initializeLiftOnScrollWithElevation(Landroid/content/Context;Lcom/google/android/material/shape/MaterialShapeDrawable;)V
+    invoke-direct {p0, v0, v2}, Lcom/google/android/material/appbar/AppBarLayout;->initializeLiftOnScrollWithElevation(Landroid/content/Context;Lcom/google/android/material/shape/MaterialShapeDrawable;)V
 
     .line 25
     :cond_3
@@ -331,29 +329,29 @@
     .line 26
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
-    move-result-object v0
+    move-result-object v1
 
-    sget v1, Lcom/google/android/material/R$integer;->app_bar_elevation_anim_duration:I
+    sget v2, Lcom/google/android/material/R$integer;->app_bar_elevation_anim_duration:I
 
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getInteger(I)I
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getInteger(I)I
 
-    move-result v0
+    move-result v1
 
     .line 27
-    invoke-static {v7, p3, v0}, Lcom/google/android/material/motion/MotionUtils;->resolveThemeDuration(Landroid/content/Context;II)I
+    invoke-static {v0, p3, v1}, Lcom/google/android/material/motion/MotionUtils;->resolveThemeDuration(Landroid/content/Context;II)I
 
     move-result p3
 
-    int-to-long v0, p3
+    int-to-long v1, p3
 
-    iput-wide v0, p0, Lcom/google/android/material/appbar/AppBarLayout;->liftOnScrollColorDuration:J
+    iput-wide v1, p0, Lcom/google/android/material/appbar/AppBarLayout;->liftOnScrollColorDuration:J
 
     .line 28
     sget p3, Lcom/google/android/material/R$attr;->motionEasingStandardInterpolator:I
 
-    sget-object v0, Lcom/google/android/material/animation/AnimationUtils;->LINEAR_INTERPOLATOR:Landroid/animation/TimeInterpolator;
+    sget-object v1, Lcom/google/android/material/animation/AnimationUtils;->LINEAR_INTERPOLATOR:Landroid/animation/TimeInterpolator;
 
-    invoke-static {v7, p3, v0}, Lcom/google/android/material/motion/MotionUtils;->resolveThemeInterpolator(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {v0, p3, v1}, Lcom/google/android/material/motion/MotionUtils;->resolveThemeInterpolator(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     move-result-object p3
 
@@ -639,9 +637,9 @@
 
     move-result-object p0
 
-    move-object v1, p0
+    check-cast p0, Landroid/view/View;
 
-    check-cast v1, Landroid/view/View;
+    return-object p0
 
     :cond_3
     return-object v1
@@ -711,23 +709,21 @@
 
     move-result-object v7
 
-    new-instance v0, Lcom/google/android/material/appbar/a;
-
-    move-object v2, v0
+    new-instance v2, Lcom/google/android/material/appbar/a;
 
     move-object v3, p0
+
+    move-object v6, p1
 
     move-object v4, p2
 
     move-object v5, p3
 
-    move-object v6, p1
-
     invoke-direct/range {v2 .. v7}, Lcom/google/android/material/appbar/a;-><init>(Lcom/google/android/material/appbar/AppBarLayout;Landroid/content/res/ColorStateList;Landroid/content/res/ColorStateList;Lcom/google/android/material/shape/MaterialShapeDrawable;Ljava/lang/Integer;)V
 
-    iput-object v0, p0, Lcom/google/android/material/appbar/AppBarLayout;->liftOnScrollColorUpdateListener:Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+    iput-object v2, v3, Lcom/google/android/material/appbar/AppBarLayout;->liftOnScrollColorUpdateListener:Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
-    invoke-static {p0, p1}, Landroidx/core/view/ViewCompat;->setBackground(Landroid/view/View;Landroid/graphics/drawable/Drawable;)V
+    invoke-static {v3, v6}, Landroidx/core/view/ViewCompat;->setBackground(Landroid/view/View;Landroid/graphics/drawable/Drawable;)V
 
     return-void
 .end method
@@ -737,11 +733,11 @@
 
     invoke-virtual {p2, p1}, Lcom/google/android/material/shape/MaterialShapeDrawable;->initializeElevationOverlay(Landroid/content/Context;)V
 
-    new-instance p1, Lcom/google/android/material/appbar/b;
+    new-instance p1, Lcom/android/camera/features/mode/capture/z;
 
-    const/4 v0, 0x0
+    const/4 v0, 0x1
 
-    invoke-direct {p1, p0, p2, v0}, Lcom/google/android/material/appbar/b;-><init>(Landroid/view/View;Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v0, p2}, Lcom/android/camera/features/mode/capture/z;-><init>(Landroid/view/ViewGroup;ILjava/lang/Object;)V
 
     iput-object p1, p0, Lcom/google/android/material/appbar/AppBarLayout;->liftOnScrollColorUpdateListener:Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
@@ -1043,12 +1039,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1081,7 +1076,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -1727,12 +1724,11 @@
 
     check-cast p0, Lcom/google/android/material/shape/MaterialShapeDrawable;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1836,12 +1832,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1986,12 +1981,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2538,7 +2532,7 @@
 
     invoke-direct {p0}, Lcom/google/android/material/appbar/AppBarLayout;->clearLiftOnScrollTargetView()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Ljava/lang/ref/WeakReference;
@@ -2547,7 +2541,6 @@
 
     iput-object v0, p0, Lcom/google/android/material/appbar/AppBarLayout;->liftOnScrollTargetView:Ljava/lang/ref/WeakReference;
 
-    :goto_0
     return-void
 .end method
 
@@ -2928,12 +2921,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_1
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_1
     return p0
 .end method
 
@@ -2959,12 +2951,11 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method

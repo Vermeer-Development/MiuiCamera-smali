@@ -40,9 +40,6 @@
         getter = "getMethodInvocations"
         id = 0x2
     .end annotation
-
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
 .end field
 
 
@@ -69,9 +66,6 @@
     .param p2    # Ljava/util/List;
         .annotation build Lcom/google/android/gms/common/internal/safeparcel/SafeParcelable$Param;
             id = 0x2
-        .end annotation
-
-        .annotation runtime Ljavax/annotation/Nullable;
         .end annotation
     .end param
     .annotation build Lcom/google/android/gms/common/internal/safeparcel/SafeParcelable$Constructor;

@@ -82,22 +82,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method private processFragmentationUnitPacket(Lcom/google/android/exoplayer2/util/ParsableByteArray;I)V
     .locals 5
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "trackOutput"
-        }
-    .end annotation
 
     invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
@@ -257,11 +251,6 @@
 
 .method private processSingleNalUnitPacket(Lcom/google/android/exoplayer2/util/ParsableByteArray;)V
     .locals 3
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "trackOutput"
-        }
-    .end annotation
 
     invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
 
@@ -308,11 +297,6 @@
 
 .method private processSingleTimeAggregationPacket(Lcom/google/android/exoplayer2/util/ParsableByteArray;)V
     .locals 3
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "trackOutput"
-        }
-    .end annotation
 
     invoke-virtual {p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->readUnsignedByte()I
 
@@ -475,23 +459,16 @@
 
     cmp-long v2, v2, v5
 
+    move-wide/from16 v7, p2
+
     if-nez v2, :cond_2
 
-    move-wide/from16 v2, p2
-
-    iput-wide v2, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpH264Reader;->firstReceivedTimestamp:J
-
-    goto :goto_1
+    iput-wide v7, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpH264Reader;->firstReceivedTimestamp:J
 
     :cond_2
-    move-wide/from16 v2, p2
-
-    :goto_1
     iget-wide v5, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpH264Reader;->startTimeOffsetUs:J
 
     iget-wide v9, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpH264Reader;->firstReceivedTimestamp:J
-
-    move-wide/from16 v7, p2
 
     invoke-static/range {v5 .. v10}, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpH264Reader;->toSampleUs(JJJ)J
 

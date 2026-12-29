@@ -146,16 +146,6 @@
 
     goto :goto_2
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_4
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_5
-
     :sswitch_1
     const-string v2, "layoutDescription"
 
@@ -262,16 +252,20 @@
 
     goto :goto_0
 
-    :goto_4
+    :catch_0
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    goto :goto_6
+    goto :goto_4
 
-    :goto_5
+    :catch_1
+    move-exception p0
+
     invoke-virtual {p0}, Lorg/xmlpull/v1/XmlPullParserException;->printStackTrace()V
 
     :cond_7
-    :goto_6
+    :goto_4
     return-void
 
     :sswitch_data_0
@@ -398,7 +392,7 @@
 
     invoke-virtual {p0, v1, v0}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
-    goto :goto_4
+    return-void
 
     :cond_4
     :goto_3
@@ -407,7 +401,6 @@
     goto :goto_0
 
     :cond_5
-    :goto_4
     return-void
 .end method
 
@@ -546,7 +539,7 @@
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto/16 :goto_5
 
     :cond_1
     invoke-virtual {p1, p2, p3}, Landroidx/constraintlayout/widget/ConstraintLayoutStates$State;->findMatch(FF)I
@@ -557,7 +550,7 @@
 
     if-ne p3, p2, :cond_2
 
-    return-void
+    goto/16 :goto_5
 
     :cond_2
     if-ne p2, v1, :cond_3
@@ -598,7 +591,7 @@
     :goto_2
     if-nez p3, :cond_5
 
-    return-void
+    goto/16 :goto_5
 
     :cond_5
     iput p2, p0, Landroidx/constraintlayout/widget/ConstraintLayoutStates;->mCurrentConstraintNumber:I
@@ -620,7 +613,7 @@
 
     invoke-virtual {p0, v1, p1}, Landroidx/constraintlayout/widget/ConstraintsChangedListener;->postLayoutChange(II)V
 
-    goto :goto_5
+    return-void
 
     :cond_7
     iput p1, p0, Landroidx/constraintlayout/widget/ConstraintLayoutStates;->mCurrentStateId:I

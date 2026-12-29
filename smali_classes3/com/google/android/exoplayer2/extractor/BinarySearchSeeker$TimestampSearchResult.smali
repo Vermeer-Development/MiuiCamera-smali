@@ -36,9 +36,9 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
+    new-instance v0, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
 
     const-wide v2, -0x7fffffffffffffffL    # -4.9E-324
 
@@ -46,11 +46,9 @@
 
     const/4 v1, -0x3
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;-><init>(IJJ)V
 
-    sput-object v6, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;->NO_TIMESTAMP_IN_RANGE_RESULT:Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
+    sput-object v0, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;->NO_TIMESTAMP_IN_RANGE_RESULT:Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
 
     return-void
 .end method
@@ -94,13 +92,11 @@
 .end method
 
 .method public static overestimatedResult(JJ)Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
+    new-instance v0, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
 
     const/4 v1, -0x1
-
-    move-object v0, v6
 
     move-wide v2, p0
 
@@ -108,35 +104,31 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;-><init>(IJJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static targetFoundResult(J)Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
+    new-instance v0, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
 
     const/4 v1, 0x0
 
     const-wide v2, -0x7fffffffffffffffL    # -4.9E-324
 
-    move-object v0, v6
-
     move-wide v4, p0
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;-><init>(IJJ)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static underestimatedResult(JJ)Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
+    new-instance v0, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;
 
     const/4 v1, -0x2
-
-    move-object v0, v6
 
     move-wide v2, p0
 
@@ -144,5 +136,5 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/extractor/BinarySearchSeeker$TimestampSearchResult;-><init>(IJJ)V
 
-    return-object v6
+    return-object v0
 .end method

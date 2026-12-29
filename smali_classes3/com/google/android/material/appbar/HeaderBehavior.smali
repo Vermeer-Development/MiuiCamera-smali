@@ -115,7 +115,7 @@
 .end method
 
 .method public final fling(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;IIF)Z
-    .locals 13
+    .locals 11
     .param p2    # Landroid/view/View;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -128,90 +128,82 @@
         }
     .end annotation
 
-    move-object v0, p0
+    iget-object v0, p0, Lcom/google/android/material/appbar/HeaderBehavior;->flingRunnable:Ljava/lang/Runnable;
 
-    move-object v1, p2
+    if-eqz v0, :cond_0
 
-    iget-object v2, v0, Lcom/google/android/material/appbar/HeaderBehavior;->flingRunnable:Ljava/lang/Runnable;
-
-    if-eqz v2, :cond_0
-
-    invoke-virtual {p2, v2}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
-
-    const/4 v2, 0x0
-
-    iput-object v2, v0, Lcom/google/android/material/appbar/HeaderBehavior;->flingRunnable:Ljava/lang/Runnable;
-
-    :cond_0
-    iget-object v2, v0, Lcom/google/android/material/appbar/HeaderBehavior;->scroller:Landroid/widget/OverScroller;
-
-    if-nez v2, :cond_1
-
-    new-instance v2, Landroid/widget/OverScroller;
-
-    invoke-virtual {p2}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v3
-
-    invoke-direct {v2, v3}, Landroid/widget/OverScroller;-><init>(Landroid/content/Context;)V
-
-    iput-object v2, v0, Lcom/google/android/material/appbar/HeaderBehavior;->scroller:Landroid/widget/OverScroller;
-
-    :cond_1
-    iget-object v4, v0, Lcom/google/android/material/appbar/HeaderBehavior;->scroller:Landroid/widget/OverScroller;
-
-    invoke-virtual {p0}, Lcom/google/android/material/appbar/ViewOffsetBehavior;->getTopAndBottomOffset()I
-
-    move-result v6
-
-    invoke-static/range {p5 .. p5}, Ljava/lang/Math;->round(F)I
-
-    move-result v8
-
-    const/4 v9, 0x0
-
-    const/4 v10, 0x0
-
-    const/4 v5, 0x0
-
-    const/4 v7, 0x0
-
-    move/from16 v11, p3
-
-    move/from16 v12, p4
-
-    invoke-virtual/range {v4 .. v12}, Landroid/widget/OverScroller;->fling(IIIIIIII)V
-
-    iget-object v2, v0, Lcom/google/android/material/appbar/HeaderBehavior;->scroller:Landroid/widget/OverScroller;
-
-    invoke-virtual {v2}, Landroid/widget/OverScroller;->computeScrollOffset()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_2
-
-    new-instance v2, Lcom/google/android/material/appbar/HeaderBehavior$FlingRunnable;
-
-    move-object v3, p1
-
-    invoke-direct {v2, p0, p1, p2}, Lcom/google/android/material/appbar/HeaderBehavior$FlingRunnable;-><init>(Lcom/google/android/material/appbar/HeaderBehavior;Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;)V
-
-    iput-object v2, v0, Lcom/google/android/material/appbar/HeaderBehavior;->flingRunnable:Ljava/lang/Runnable;
-
-    invoke-static {p2, v2}, Landroidx/core/view/ViewCompat;->postOnAnimation(Landroid/view/View;Ljava/lang/Runnable;)V
-
-    const/4 v0, 0x1
-
-    return v0
-
-    :cond_2
-    move-object v3, p1
-
-    invoke-virtual {p0, p1, p2}, Lcom/google/android/material/appbar/HeaderBehavior;->onFlingFinished(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;)V
+    invoke-virtual {p2, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
     const/4 v0, 0x0
 
-    return v0
+    iput-object v0, p0, Lcom/google/android/material/appbar/HeaderBehavior;->flingRunnable:Ljava/lang/Runnable;
+
+    :cond_0
+    iget-object v0, p0, Lcom/google/android/material/appbar/HeaderBehavior;->scroller:Landroid/widget/OverScroller;
+
+    if-nez v0, :cond_1
+
+    new-instance v0, Landroid/widget/OverScroller;
+
+    invoke-virtual {p2}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Landroid/widget/OverScroller;-><init>(Landroid/content/Context;)V
+
+    iput-object v0, p0, Lcom/google/android/material/appbar/HeaderBehavior;->scroller:Landroid/widget/OverScroller;
+
+    :cond_1
+    iget-object v2, p0, Lcom/google/android/material/appbar/HeaderBehavior;->scroller:Landroid/widget/OverScroller;
+
+    invoke-virtual {p0}, Lcom/google/android/material/appbar/ViewOffsetBehavior;->getTopAndBottomOffset()I
+
+    move-result v4
+
+    invoke-static/range {p5 .. p5}, Ljava/lang/Math;->round(F)I
+
+    move-result v6
+
+    const/4 v7, 0x0
+
+    const/4 v8, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v5, 0x0
+
+    move v9, p3
+
+    move v10, p4
+
+    invoke-virtual/range {v2 .. v10}, Landroid/widget/OverScroller;->fling(IIIIIIII)V
+
+    iget-object p3, p0, Lcom/google/android/material/appbar/HeaderBehavior;->scroller:Landroid/widget/OverScroller;
+
+    invoke-virtual {p3}, Landroid/widget/OverScroller;->computeScrollOffset()Z
+
+    move-result p3
+
+    if-eqz p3, :cond_2
+
+    new-instance p3, Lcom/google/android/material/appbar/HeaderBehavior$FlingRunnable;
+
+    invoke-direct {p3, p0, p1, p2}, Lcom/google/android/material/appbar/HeaderBehavior$FlingRunnable;-><init>(Lcom/google/android/material/appbar/HeaderBehavior;Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;)V
+
+    iput-object p3, p0, Lcom/google/android/material/appbar/HeaderBehavior;->flingRunnable:Ljava/lang/Runnable;
+
+    invoke-static {p2, p3}, Landroidx/core/view/ViewCompat;->postOnAnimation(Landroid/view/View;Ljava/lang/Runnable;)V
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_2
+    invoke-virtual/range {p0 .. p2}, Lcom/google/android/material/appbar/HeaderBehavior;->onFlingFinished(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;)V
+
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public getMaxDragOffset(Landroid/view/View;)I
@@ -459,7 +451,7 @@
 .end method
 
 .method public onTouchEvent(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;Landroid/view/MotionEvent;)Z
-    .locals 11
+    .locals 9
     .param p1    # Landroidx/coordinatorlayout/widget/CoordinatorLayout;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -484,194 +476,194 @@
 
     invoke-virtual {p3}, Landroid/view/MotionEvent;->getActionMasked()I
 
-    move-result v0
+    move-result v1
 
-    const/4 v1, -0x1
+    const/4 v6, -0x1
 
-    const/4 v2, 0x1
+    const/4 v7, 0x1
 
-    const/4 v3, 0x0
+    const/4 v8, 0x0
 
-    if-eq v0, v2, :cond_4
+    if-eq v1, v7, :cond_4
 
-    const/4 v4, 0x2
+    const/4 v3, 0x2
 
-    if-eq v0, v4, :cond_2
+    if-eq v1, v3, :cond_2
 
-    const/4 p1, 0x3
+    const/4 v2, 0x3
 
-    if-eq v0, p1, :cond_5
+    if-eq v1, v2, :cond_5
 
-    const/4 p1, 0x6
+    const/4 v2, 0x6
 
-    if-eq v0, p1, :cond_0
+    if-eq v1, v2, :cond_0
 
     goto :goto_1
 
     :cond_0
     invoke-virtual {p3}, Landroid/view/MotionEvent;->getActionIndex()I
 
-    move-result p1
+    move-result v1
 
-    if-nez p1, :cond_1
+    if-nez v1, :cond_1
 
-    move p1, v2
+    move v1, v7
 
     goto :goto_0
 
     :cond_1
-    move p1, v3
+    move v1, v8
 
     :goto_0
-    invoke-virtual {p3, p1}, Landroid/view/MotionEvent;->getPointerId(I)I
+    invoke-virtual {p3, v1}, Landroid/view/MotionEvent;->getPointerId(I)I
 
-    move-result p2
+    move-result v2
 
-    iput p2, p0, Lcom/google/android/material/appbar/HeaderBehavior;->activePointerId:I
+    iput v2, p0, Lcom/google/android/material/appbar/HeaderBehavior;->activePointerId:I
 
-    invoke-virtual {p3, p1}, Landroid/view/MotionEvent;->getY(I)F
+    invoke-virtual {p3, v1}, Landroid/view/MotionEvent;->getY(I)F
 
-    move-result p1
+    move-result v1
 
-    const/high16 p2, 0x3f000000    # 0.5f
+    const/high16 v2, 0x3f000000    # 0.5f
 
-    add-float/2addr p1, p2
+    add-float/2addr v1, v2
 
-    float-to-int p1, p1
+    float-to-int v1, v1
 
-    iput p1, p0, Lcom/google/android/material/appbar/HeaderBehavior;->lastMotionY:I
+    iput v1, p0, Lcom/google/android/material/appbar/HeaderBehavior;->lastMotionY:I
 
     goto :goto_1
 
     :cond_2
-    iget v0, p0, Lcom/google/android/material/appbar/HeaderBehavior;->activePointerId:I
+    iget v1, p0, Lcom/google/android/material/appbar/HeaderBehavior;->activePointerId:I
 
-    invoke-virtual {p3, v0}, Landroid/view/MotionEvent;->findPointerIndex(I)I
+    invoke-virtual {p3, v1}, Landroid/view/MotionEvent;->findPointerIndex(I)I
 
-    move-result v0
+    move-result v1
 
-    if-ne v0, v1, :cond_3
+    if-ne v1, v6, :cond_3
 
-    return v3
+    return v8
 
     :cond_3
-    invoke-virtual {p3, v0}, Landroid/view/MotionEvent;->getY(I)F
+    invoke-virtual {p3, v1}, Landroid/view/MotionEvent;->getY(I)F
 
-    move-result v0
+    move-result v1
 
-    float-to-int v0, v0
+    float-to-int v1, v1
 
-    iget v1, p0, Lcom/google/android/material/appbar/HeaderBehavior;->lastMotionY:I
+    iget v3, p0, Lcom/google/android/material/appbar/HeaderBehavior;->lastMotionY:I
 
-    sub-int v7, v1, v0
+    sub-int/2addr v3, v1
 
-    iput v0, p0, Lcom/google/android/material/appbar/HeaderBehavior;->lastMotionY:I
+    iput v1, p0, Lcom/google/android/material/appbar/HeaderBehavior;->lastMotionY:I
 
     invoke-virtual {p0, p2}, Lcom/google/android/material/appbar/HeaderBehavior;->getMaxDragOffset(Landroid/view/View;)I
 
-    move-result v8
+    move-result v4
 
-    const/4 v9, 0x0
+    const/4 v5, 0x0
 
-    move-object v4, p0
+    move-object v0, p0
 
-    move-object v5, p1
+    move-object v1, p1
 
-    move-object v6, p2
+    move-object v2, p2
 
-    invoke-virtual/range {v4 .. v9}, Lcom/google/android/material/appbar/HeaderBehavior;->scroll(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;III)I
+    invoke-virtual/range {v0 .. v5}, Lcom/google/android/material/appbar/HeaderBehavior;->scroll(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;III)I
 
     :goto_1
-    move p1, v3
+    move v1, v8
 
     goto :goto_3
 
     :cond_4
-    iget-object v0, p0, Lcom/google/android/material/appbar/HeaderBehavior;->velocityTracker:Landroid/view/VelocityTracker;
+    iget-object v1, p0, Lcom/google/android/material/appbar/HeaderBehavior;->velocityTracker:Landroid/view/VelocityTracker;
 
-    if-eqz v0, :cond_5
+    if-eqz v1, :cond_5
 
-    invoke-virtual {v0, p3}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
+    invoke-virtual {v1, p3}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
 
-    iget-object v0, p0, Lcom/google/android/material/appbar/HeaderBehavior;->velocityTracker:Landroid/view/VelocityTracker;
+    iget-object v1, p0, Lcom/google/android/material/appbar/HeaderBehavior;->velocityTracker:Landroid/view/VelocityTracker;
 
-    const/16 v4, 0x3e8
+    const/16 v3, 0x3e8
 
-    invoke-virtual {v0, v4}, Landroid/view/VelocityTracker;->computeCurrentVelocity(I)V
+    invoke-virtual {v1, v3}, Landroid/view/VelocityTracker;->computeCurrentVelocity(I)V
 
-    iget-object v0, p0, Lcom/google/android/material/appbar/HeaderBehavior;->velocityTracker:Landroid/view/VelocityTracker;
+    iget-object v1, p0, Lcom/google/android/material/appbar/HeaderBehavior;->velocityTracker:Landroid/view/VelocityTracker;
 
-    iget v4, p0, Lcom/google/android/material/appbar/HeaderBehavior;->activePointerId:I
+    iget v3, p0, Lcom/google/android/material/appbar/HeaderBehavior;->activePointerId:I
 
-    invoke-virtual {v0, v4}, Landroid/view/VelocityTracker;->getYVelocity(I)F
+    invoke-virtual {v1, v3}, Landroid/view/VelocityTracker;->getYVelocity(I)F
 
-    move-result v10
+    move-result v5
 
     invoke-virtual {p0, p2}, Lcom/google/android/material/appbar/HeaderBehavior;->getScrollRangeForDragFling(Landroid/view/View;)I
 
-    move-result v0
+    move-result v1
 
-    neg-int v8, v0
+    neg-int v3, v1
 
-    const/4 v9, 0x0
+    const/4 v4, 0x0
 
-    move-object v5, p0
+    move-object v0, p0
 
-    move-object v6, p1
+    move-object v1, p1
 
-    move-object v7, p2
+    move-object v2, p2
 
-    invoke-virtual/range {v5 .. v10}, Lcom/google/android/material/appbar/HeaderBehavior;->fling(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;IIF)Z
+    invoke-virtual/range {v0 .. v5}, Lcom/google/android/material/appbar/HeaderBehavior;->fling(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;IIF)Z
 
-    move p1, v2
+    move v1, v7
 
     goto :goto_2
 
     :cond_5
-    move p1, v3
+    move v1, v8
 
     :goto_2
-    iput-boolean v3, p0, Lcom/google/android/material/appbar/HeaderBehavior;->isBeingDragged:Z
+    iput-boolean v8, p0, Lcom/google/android/material/appbar/HeaderBehavior;->isBeingDragged:Z
 
-    iput v1, p0, Lcom/google/android/material/appbar/HeaderBehavior;->activePointerId:I
+    iput v6, p0, Lcom/google/android/material/appbar/HeaderBehavior;->activePointerId:I
 
-    iget-object p2, p0, Lcom/google/android/material/appbar/HeaderBehavior;->velocityTracker:Landroid/view/VelocityTracker;
+    iget-object v2, p0, Lcom/google/android/material/appbar/HeaderBehavior;->velocityTracker:Landroid/view/VelocityTracker;
 
-    if-eqz p2, :cond_6
+    if-eqz v2, :cond_6
 
-    invoke-virtual {p2}, Landroid/view/VelocityTracker;->recycle()V
+    invoke-virtual {v2}, Landroid/view/VelocityTracker;->recycle()V
 
-    const/4 p2, 0x0
+    const/4 v2, 0x0
 
-    iput-object p2, p0, Lcom/google/android/material/appbar/HeaderBehavior;->velocityTracker:Landroid/view/VelocityTracker;
+    iput-object v2, p0, Lcom/google/android/material/appbar/HeaderBehavior;->velocityTracker:Landroid/view/VelocityTracker;
 
     :cond_6
     :goto_3
-    iget-object p2, p0, Lcom/google/android/material/appbar/HeaderBehavior;->velocityTracker:Landroid/view/VelocityTracker;
+    iget-object v2, p0, Lcom/google/android/material/appbar/HeaderBehavior;->velocityTracker:Landroid/view/VelocityTracker;
 
-    if-eqz p2, :cond_7
+    if-eqz v2, :cond_7
 
-    invoke-virtual {p2, p3}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
+    invoke-virtual {v2, p3}, Landroid/view/VelocityTracker;->addMovement(Landroid/view/MotionEvent;)V
 
     :cond_7
-    iget-boolean p0, p0, Lcom/google/android/material/appbar/HeaderBehavior;->isBeingDragged:Z
+    iget-boolean v0, p0, Lcom/google/android/material/appbar/HeaderBehavior;->isBeingDragged:Z
 
-    if-nez p0, :cond_9
+    if-nez v0, :cond_9
 
-    if-eqz p1, :cond_8
+    if-eqz v1, :cond_8
 
     goto :goto_4
 
     :cond_8
-    move v2, v3
+    return v8
 
     :cond_9
     :goto_4
-    return v2
+    return v7
 .end method
 
 .method public final scroll(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;III)I
-    .locals 7
+    .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -684,19 +676,9 @@
 
     move-result v0
 
-    sub-int v4, v0, p3
+    sub-int p3, v0, p3
 
-    move-object v1, p0
-
-    move-object v2, p1
-
-    move-object v3, p2
-
-    move v5, p4
-
-    move v6, p5
-
-    invoke-virtual/range {v1 .. v6}, Lcom/google/android/material/appbar/HeaderBehavior;->setHeaderTopBottomOffset(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;III)I
+    invoke-virtual/range {p0 .. p5}, Lcom/google/android/material/appbar/HeaderBehavior;->setHeaderTopBottomOffset(Landroidx/coordinatorlayout/widget/CoordinatorLayout;Landroid/view/View;III)I
 
     move-result p0
 
@@ -766,11 +748,10 @@
 
     sub-int/2addr p1, p2
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p1
+    return p0
 .end method

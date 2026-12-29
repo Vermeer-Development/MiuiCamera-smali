@@ -240,7 +240,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Llf/t;->q0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {p1}, Lof/u;->s0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object p1
 
@@ -277,7 +277,7 @@
 
     iget-object v0, p0, Landroidx/work/Constraints$Builder;->contentUriTriggers:Ljava/util/Set;
 
-    invoke-static {v0}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {v0}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object v12
 
@@ -297,13 +297,11 @@
 
     iget-boolean v7, p0, Landroidx/work/Constraints$Builder;->requiresStorageNotLow:Z
 
-    new-instance p0, Landroidx/work/Constraints;
-
-    move-object v1, p0
+    new-instance v1, Landroidx/work/Constraints;
 
     invoke-direct/range {v1 .. v12}, Landroidx/work/Constraints;-><init>(Landroidx/work/impl/utils/NetworkRequestCompat;Landroidx/work/NetworkType;ZZZZJJLjava/util/Set;)V
 
-    return-object p0
+    return-object v1
 .end method
 
 .method public final setRequiredNetworkRequest(Landroid/net/NetworkRequest;Landroidx/work/NetworkType;)Landroidx/work/Constraints$Builder;

@@ -36,7 +36,7 @@
         "",
         "query",
         "initArgCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "init",
         "(Ljava/lang/String;I)V",
         "release",
@@ -518,7 +518,7 @@
 .method public final copyArgumentsFrom(Landroidx/room/RoomSQLiteQuery;)V
     .locals 4
 
-    const-string v0, "other"
+    const-string/jumbo v0, "other"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -632,7 +632,7 @@
 
     invoke-virtual {p0}, Landroidx/room/RoomSQLiteQuery$Companion;->prunePoolLocked$room_runtime_release()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

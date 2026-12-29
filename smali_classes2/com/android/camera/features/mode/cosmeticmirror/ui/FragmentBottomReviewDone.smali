@@ -3,9 +3,9 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/Y;
-.implements Lcom/android/camera/fragment/N;
-.implements LV3/f0;
+.implements LX3/Y;
+.implements Lcom/android/camera/fragment/I;
+.implements LX3/f0;
 
 
 # instance fields
@@ -31,7 +31,7 @@
     return-void
 .end method
 
-.method public static synthetic Pd(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;)I
+.method public static synthetic Rd(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;)I
     .locals 0
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
@@ -39,7 +39,7 @@
     return p0
 .end method
 
-.method public static Wc(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;Landroid/view/View;)V
+.method public static id(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;Landroid/view/View;)V
     .locals 18
 
     move-object/from16 v0, p0
@@ -54,7 +54,7 @@
 
     invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v6
 
@@ -74,7 +74,7 @@
 
     invoke-static {v4, v5}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->isAdded()Z
 
     move-result v4
 
@@ -109,7 +109,7 @@
 
     iget-object v4, v0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->f:Landroid/widget/ImageView;
 
-    invoke-static {v4}, Ljc/N;->a(Landroid/view/View;)Landroid/graphics/Rect;
+    invoke-static {v4}, Llc/N;->a(Landroid/view/View;)Landroid/graphics/Rect;
 
     move-result-object v4
 
@@ -143,7 +143,7 @@
 
     const/4 v6, 0x3
 
-    invoke-static {v6}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v6}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v6
 
@@ -159,7 +159,7 @@
 
     move-result v8
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
+    invoke-virtual {v0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
     move-result v9
 
@@ -420,7 +420,7 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "showDocumentReviewViews: startViewBounds = "
+    const-string v2, "showDocumentReviewViews: startViewBounds = "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -552,23 +552,23 @@
 
     move-result v11
 
-    move/from16 p1, v8
+    move v15, v3
 
-    move v15, v9
+    move-object/from16 p1, v4
 
-    float-to-double v8, v11
+    float-to-double v3, v11
 
-    invoke-virtual {v12, v2, v8, v9}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+    invoke-virtual {v12, v2, v3, v4}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
 
     move-result-object v2
 
-    invoke-virtual {v4}, Ljava/lang/Float;->floatValue()F
+    invoke-virtual/range {p1 .. p1}, Ljava/lang/Float;->floatValue()F
 
-    move-result v4
+    move-result v3
 
-    float-to-double v8, v4
+    float-to-double v3, v3
 
-    invoke-virtual {v2, v5, v8, v9}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
+    invoke-virtual {v2, v5, v3, v4}, Lmiuix/animation/controller/AnimState;->add(Ljava/lang/Object;D)Lmiuix/animation/controller/AnimState;
 
     move-result-object v2
 
@@ -580,59 +580,21 @@
 
     move-result-object v2
 
-    iget-object v4, v0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->f:Landroid/widget/ImageView;
+    iget-object v3, v0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->f:Landroid/widget/ImageView;
 
-    const/4 v5, 0x1
+    const/4 v4, 0x1
 
-    new-array v7, v5, [Landroid/view/View;
+    new-array v5, v4, [Landroid/view/View;
 
-    aput-object v4, v7, v3
+    aput-object v3, v5, v15
 
-    invoke-static {v7}, Lmiuix/animation/Folme;->useAt([Landroid/view/View;)Lmiuix/animation/IFolme;
+    invoke-static {v5}, Lmiuix/animation/Folme;->useAt([Landroid/view/View;)Lmiuix/animation/IFolme;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-interface {v4}, Lmiuix/animation/IFolme;->state()Lmiuix/animation/IStateStyle;
+    invoke-interface {v3}, Lmiuix/animation/IFolme;->state()Lmiuix/animation/IStateStyle;
 
-    move-result-object v4
-
-    new-instance v5, Lmiuix/animation/base/AnimConfig;
-
-    invoke-direct {v5}, Lmiuix/animation/base/AnimConfig;-><init>()V
-
-    const/4 v7, 0x2
-
-    new-array v8, v7, [F
-
-    fill-array-data v8, :array_0
-
-    const/4 v7, -0x2
-
-    invoke-virtual {v5, v7, v8}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v5
-
-    new-instance v8, Li1/a;
-
-    invoke-direct {v8, v0}, Li1/a;-><init>(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;)V
-
-    const/4 v9, 0x1
-
-    new-array v10, v9, [Lmiuix/animation/listener/TransitionListener;
-
-    aput-object v8, v10, v3
-
-    invoke-virtual {v5, v10}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v5
-
-    filled-new-array {v5}, [Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v5
-
-    invoke-interface {v4, v1, v6, v5}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
-
-    move-result-object v1
+    move-result-object v3
 
     new-instance v4, Lmiuix/animation/base/AnimConfig;
 
@@ -640,35 +602,69 @@
 
     const/4 v5, 0x2
 
-    new-array v5, v5, [F
+    new-array v7, v5, [F
 
-    fill-array-data v5, :array_1
+    fill-array-data v7, :array_0
 
-    invoke-virtual {v4, v7, v5}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
+    const/4 v5, -0x2
 
-    move-result-object v4
-
-    const-wide/16 v5, 0x32
-
-    invoke-virtual {v4, v5, v6}, Lmiuix/animation/base/AnimConfig;->setDelay(J)Lmiuix/animation/base/AnimConfig;
+    invoke-virtual {v4, v5, v7}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
 
     move-result-object v4
 
-    new-instance v5, Li1/b;
+    new-instance v7, Lk1/a;
 
-    move/from16 v6, p1
+    invoke-direct {v7, v0}, Lk1/a;-><init>(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;)V
 
-    move v7, v15
+    const/4 v10, 0x1
 
-    invoke-direct {v5, v0, v6, v7}, Li1/b;-><init>(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;FF)V
+    new-array v11, v10, [Lmiuix/animation/listener/TransitionListener;
 
-    const/4 v0, 0x1
+    aput-object v7, v11, v15
 
-    new-array v0, v0, [Lmiuix/animation/listener/TransitionListener;
+    invoke-virtual {v4, v11}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
 
-    aput-object v5, v0, v3
+    move-result-object v4
 
-    invoke-virtual {v4, v0}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
+    filled-new-array {v4}, [Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v4
+
+    invoke-interface {v3, v1, v6, v4}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
+
+    move-result-object v1
+
+    new-instance v3, Lmiuix/animation/base/AnimConfig;
+
+    invoke-direct {v3}, Lmiuix/animation/base/AnimConfig;-><init>()V
+
+    const/4 v4, 0x2
+
+    new-array v4, v4, [F
+
+    fill-array-data v4, :array_1
+
+    invoke-virtual {v3, v5, v4}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v3
+
+    const-wide/16 v4, 0x32
+
+    invoke-virtual {v3, v4, v5}, Lmiuix/animation/base/AnimConfig;->setDelay(J)Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v3
+
+    new-instance v4, Lk1/b;
+
+    invoke-direct {v4, v0, v8, v9}, Lk1/b;-><init>(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;FF)V
+
+    const/4 v10, 0x1
+
+    new-array v0, v10, [Lmiuix/animation/listener/TransitionListener;
+
+    aput-object v4, v0, v15
+
+    invoke-virtual {v3, v0}, Lmiuix/animation/base/AnimConfig;->addListeners([Lmiuix/animation/listener/TransitionListener;)Lmiuix/animation/base/AnimConfig;
 
     move-result-object v0
 
@@ -695,12 +691,12 @@
     .end array-data
 .end method
 
-.method public static vd(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;LV3/p;)V
+.method public static yd(Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;LX3/p;)V
     .locals 2
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -708,25 +704,25 @@
 
     const/4 v0, 0x0
 
-    invoke-static {v1, v0, v0, v0, v0}, LY/a;->n(IZZZZ)V
+    invoke-static {v1, v0, v0, v0, v0}, La0/a;->n(IZZZZ)V
 
-    invoke-interface {p1}, LV3/p;->onReviewCancelClicked()V
+    invoke-interface {p1}, LX3/p;->onReviewCancelClicked()V
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getBaseModule()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LV1/G;
+    new-instance v0, Lcom/android/camera/features/mode/cinematic/e;
 
-    const/16 v1, 0x1c
+    const/16 v1, 0x1b
 
-    invoke-direct {v0, v1}, LV1/G;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/e;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     const/4 p1, 0x0
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->K(Landroid/graphics/Bitmap;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->J(Landroid/graphics/Bitmap;)V
 
     invoke-virtual {p0}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->hide()V
 
@@ -735,7 +731,7 @@
 
 
 # virtual methods
-.method public final K(Landroid/graphics/Bitmap;)V
+.method public final J(Landroid/graphics/Bitmap;)V
     .locals 3
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
@@ -744,7 +740,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->f:Landroid/widget/ImageView;
@@ -753,15 +749,16 @@
 
     sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v1, LA/z;
+    new-instance v1, LN2/i;
 
-    const/16 v2, 0xf
+    const/16 v2, 0x9
 
-    invoke-direct {v1, v2, p0, p1}, LA/z;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LN2/i;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -837,78 +834,6 @@
     return-void
 .end method
 
-.method public final fe()V
-    .locals 5
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v0
-
-    const-class v1, Lf0/s0;
-
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lf0/s0;
-
-    invoke-virtual {v0}, Lf0/s0;->b()I
-
-    move-result v0
-
-    const/4 v1, 0x1
-
-    const/4 v2, 0x0
-
-    if-eq v0, v1, :cond_0
-
-    const/4 v1, 0x3
-
-    if-eq v0, v1, :cond_0
-
-    const/4 v1, 0x5
-
-    if-eq v0, v1, :cond_0
-
-    sget-object v0, LY/d;->c:LY/d;
-
-    iget-object v1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->b:Landroid/widget/ImageView;
-
-    const v3, 0x7f080156
-
-    const v4, 0x7f06014b
-
-    invoke-virtual {v0, v1, v3, v4, v2}, LY/d;->c(Landroid/view/View;IIZ)V
-
-    sget-object v0, LY/d;->c:LY/d;
-
-    iget-object p0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
-
-    invoke-virtual {v0, p0, v3, v4, v2}, LY/d;->c(Landroid/view/View;IIZ)V
-
-    goto :goto_0
-
-    :cond_0
-    sget-object v0, LY/d;->c:LY/d;
-
-    iget-object v1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->b:Landroid/widget/ImageView;
-
-    const v3, 0x7f080154
-
-    const v4, 0x7f06013e
-
-    invoke-virtual {v0, v1, v3, v4, v2}, LY/d;->c(Landroid/view/View;IIZ)V
-
-    sget-object v0, LY/d;->c:LY/d;
-
-    iget-object p0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
-
-    invoke-virtual {v0, p0, v3, v4, v2}, LY/d;->c(Landroid/view/View;IIZ)V
-
-    :goto_0
-    return-void
-.end method
-
 .method public final getFragmentId()I
     .locals 0
 
@@ -949,7 +874,7 @@
     :cond_0
     const/4 v0, 0x1
 
-    invoke-interface {p0, v0}, Lcom/android/camera/fragment/N;->changeCaptureViewViewAccessibility(Z)V
+    invoke-interface {p0, v0}, Lcom/android/camera/fragment/I;->changeCaptureViewViewAccessibility(Z)V
 
     iget-object p0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->e:Landroid/view/View;
 
@@ -967,7 +892,7 @@
         .end annotation
     .end param
 
-    const/4 v0, 0x2
+    const/4 v0, 0x3
 
     const/4 v1, 0x0
 
@@ -1021,41 +946,41 @@
 
     iput-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->d:Landroid/view/View;
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
     iget-object v2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
 
     const v3, 0x7f060ac7
 
-    invoke-virtual {p1, v2, v3, v1}, LY/d;->f(Landroid/widget/ImageView;IZ)V
+    invoke-virtual {p1, v2, v3, v1}, La0/d;->f(Landroid/widget/ImageView;IZ)V
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
     iget-object v2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->b:Landroid/widget/ImageView;
 
-    invoke-virtual {p1, v2, v3, v1}, LY/d;->f(Landroid/widget/ImageView;IZ)V
+    invoke-virtual {p1, v2, v3, v1}, La0/d;->f(Landroid/widget/ImageView;IZ)V
 
     iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
 
-    new-instance v2, Lcom/xiaomi/microfilm/vlog/vv/w;
+    new-instance v2, Lcom/google/android/material/search/k;
 
-    invoke-direct {v2, p0, v0}, Lcom/xiaomi/microfilm/vlog/vv/w;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v0}, Lcom/google/android/material/search/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->b:Landroid/widget/ImageView;
 
-    new-instance v2, LK2/e;
+    new-instance v2, LMi/i;
 
-    const/4 v3, 0x4
-
-    invoke-direct {v2, p0, v3}, LK2/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v0}, LMi/i;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
 
     iget-object p0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->b:Landroid/widget/ImageView;
+
+    const/4 v0, 0x2
 
     new-array v0, v0, [Landroid/view/View;
 
@@ -1065,7 +990,7 @@
 
     aput-object p0, v0, p1
 
-    invoke-static {v0}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->m([Landroid/view/View;)V
 
     return-void
 .end method
@@ -1083,16 +1008,247 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public final me(Landroid/view/View;)V
+.method public final je()V
+    .locals 5
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v0
+
+    const-class v1, Lh0/y0;
+
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lh0/y0;
+
+    invoke-virtual {v0}, Lh0/y0;->b()I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    if-eq v0, v1, :cond_0
+
+    const/4 v1, 0x3
+
+    if-eq v0, v1, :cond_0
+
+    const/4 v1, 0x5
+
+    if-eq v0, v1, :cond_0
+
+    sget-object v0, La0/d;->c:La0/d;
+
+    iget-object v1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->b:Landroid/widget/ImageView;
+
+    const v3, 0x7f080156
+
+    const v4, 0x7f06014b
+
+    invoke-virtual {v0, v1, v3, v4, v2}, La0/d;->c(Landroid/view/View;IIZ)V
+
+    sget-object v0, La0/d;->c:La0/d;
+
+    iget-object p0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
+
+    invoke-virtual {v0, p0, v3, v4, v2}, La0/d;->c(Landroid/view/View;IIZ)V
+
+    return-void
+
+    :cond_0
+    sget-object v0, La0/d;->c:La0/d;
+
+    iget-object v1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->b:Landroid/widget/ImageView;
+
+    const v3, 0x7f080154
+
+    const v4, 0x7f06013e
+
+    invoke-virtual {v0, v1, v3, v4, v2}, La0/d;->c(Landroid/view/View;IIZ)V
+
+    sget-object v0, La0/d;->c:La0/d;
+
+    iget-object p0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
+
+    invoke-virtual {v0, p0, v3, v4, v2}, La0/d;->c(Landroid/view/View;IIZ)V
+
+    return-void
+.end method
+
+.method public final notifyDataChanged(II)V
+    .locals 2
+
+    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/BaseFragment;->notifyDataChanged(II)V
+
+    const/4 p2, 0x3
+
+    if-ne p1, p2, :cond_0
+
+    iget-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->e:Landroid/view/View;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getArguments()Landroid/os/Bundle;
+
+    move-result-object v1
+
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/AbstractFragment;->baseUpdateView(Landroid/view/View;Landroid/os/Bundle;)V
+
+    :cond_0
+    const/4 v0, 0x2
+
+    if-eq p1, v0, :cond_1
+
+    if-eq p1, p2, :cond_1
+
+    return-void
+
+    :cond_1
+    invoke-virtual {p0}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->je()V
+
+    return-void
+.end method
+
+.method public final notifyThemeChanged(II)V
+    .locals 2
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportFlashScreenHalo"
+        type = 0x0
+    .end annotation
+
+    sget-object p1, La0/d;->c:La0/d;
+
+    iget-object p2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
+
+    const v0, 0x7f060ac7
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1, p2, v0, v1}, La0/d;->f(Landroid/widget/ImageView;IZ)V
+
+    sget-object p1, La0/d;->c:La0/d;
+
+    iget-object p2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->b:Landroid/widget/ImageView;
+
+    invoke-virtual {p1, p2, v0, v1}, La0/d;->f(Landroid/widget/ImageView;IZ)V
+
+    invoke-virtual {p0}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->je()V
+
+    return-void
+.end method
+
+.method public final onBackEvent(I)Z
+    .locals 2
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isHidden()Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_2
+
+    invoke-virtual {p0}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->isShowing()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-ne v0, p1, :cond_2
+
+    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->canProvide()Z
+
+    move-result p1
+
+    if-nez p1, :cond_1
+
+    return v1
+
+    :cond_1
+    iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->qe(Landroid/view/View;)V
+
+    return v0
+
+    :cond_2
+    :goto_0
+    return v1
+.end method
+
+.method public final provideEnterAnimation(I)Landroid/view/animation/Animation;
+    .locals 0
+
+    const/4 p0, -0x1
+
+    filled-new-array {p0, p0}, [I
+
+    move-result-object p0
+
+    invoke-static {p0}, LO/i;->a([I)Landroid/view/animation/AnimationSet;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final provideExitAnimation(I)Landroid/view/animation/Animation;
+    .locals 0
+
+    const/4 p0, -0x1
+
+    filled-new-array {p0, p0}, [I
+
+    move-result-object p0
+
+    invoke-static {p0}, LO/i;->a([I)Landroid/view/animation/AnimationSet;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final provideRotateItem(Ljava/util/List;I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Landroid/view/View;",
+            ">;I)V"
+        }
+    .end annotation
+
+    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/BaseFragment;->provideRotateItem(Ljava/util/List;I)V
+
+    iget-object p2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
+
+    invoke-interface {p1, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    iget-object p0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->b:Landroid/widget/ImageView;
+
+    invoke-interface {p1, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+.method public final qe(Landroid/view/View;)V
     .locals 4
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -1138,15 +1294,15 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LV3/p;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/p;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, LA/c2;
+    new-instance v0, Lcom/android/camera2/compat/theme/custom/mm/top/b1;
 
-    const/16 v1, 0x18
+    const/16 v1, 0xa
 
-    invoke-direct {v0, p0, v1}, LA/c2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/b1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1155,180 +1311,18 @@
     return-void
 .end method
 
-.method public final notifyDataChanged(II)V
-    .locals 2
-
-    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/BaseFragment;->notifyDataChanged(II)V
-
-    const/4 p2, 0x3
-
-    if-ne p1, p2, :cond_0
-
-    iget-object v0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->e:Landroid/view/View;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getArguments()Landroid/os/Bundle;
-
-    move-result-object v1
-
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/AbstractFragment;->baseUpdateView(Landroid/view/View;Landroid/os/Bundle;)V
-
-    :cond_0
-    const/4 v0, 0x2
-
-    if-eq p1, v0, :cond_1
-
-    if-eq p1, p2, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    invoke-virtual {p0}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->fe()V
-
-    :goto_0
-    return-void
-.end method
-
-.method public final notifyThemeChanged(II)V
-    .locals 2
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportFlashScreenHalo"
-        type = 0x0
-    .end annotation
-
-    sget-object p1, LY/d;->c:LY/d;
-
-    iget-object p2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
-
-    const v0, 0x7f060ac7
-
-    const/4 v1, 0x0
-
-    invoke-virtual {p1, p2, v0, v1}, LY/d;->f(Landroid/widget/ImageView;IZ)V
-
-    sget-object p1, LY/d;->c:LY/d;
-
-    iget-object p2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->b:Landroid/widget/ImageView;
-
-    invoke-virtual {p1, p2, v0, v1}, LY/d;->f(Landroid/widget/ImageView;IZ)V
-
-    invoke-virtual {p0}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->fe()V
-
-    return-void
-.end method
-
-.method public final onBackEvent(I)Z
-    .locals 2
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isHidden()Z
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    if-nez v0, :cond_2
-
-    invoke-virtual {p0}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->isShowing()Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x1
-
-    if-ne v0, p1, :cond_2
-
-    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->canProvide()Z
-
-    move-result p1
-
-    if-nez p1, :cond_1
-
-    return v1
-
-    :cond_1
-    iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
-
-    invoke-virtual {p0, p1}, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->me(Landroid/view/View;)V
-
-    return v0
-
-    :cond_2
-    :goto_0
-    return v1
-.end method
-
-.method public final provideEnterAnimation(I)Landroid/view/animation/Animation;
-    .locals 0
-
-    const/4 p0, -0x1
-
-    filled-new-array {p0, p0}, [I
-
-    move-result-object p0
-
-    invoke-static {p0}, LM/j;->a([I)Landroid/view/animation/AnimationSet;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final provideExitAnimation(I)Landroid/view/animation/Animation;
-    .locals 0
-
-    const/4 p0, -0x1
-
-    filled-new-array {p0, p0}, [I
-
-    move-result-object p0
-
-    invoke-static {p0}, LM/j;->a([I)Landroid/view/animation/AnimationSet;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final provideRotateItem(Ljava/util/List;I)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/util/List<",
-            "Landroid/view/View;",
-            ">;I)V"
-        }
-    .end annotation
-
-    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/BaseFragment;->provideRotateItem(Ljava/util/List;I)V
-
-    iget-object p2, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->a:Landroid/widget/ImageView;
-
-    invoke-interface {p1, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
-
-    iget-object p0, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->b:Landroid/widget/ImageView;
-
-    invoke-interface {p1, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
-
-    return-void
-.end method
-
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/f0;
+    const-class v0, LX3/f0;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
     return-void
 .end method
@@ -1347,33 +1341,33 @@
     :cond_0
     const/4 v0, 0x0
 
-    invoke-interface {p0, v0}, Lcom/android/camera/fragment/N;->changeCaptureViewViewAccessibility(Z)V
+    invoke-interface {p0, v0}, Lcom/android/camera/fragment/I;->changeCaptureViewViewAccessibility(Z)V
 
     sget-object v0, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v1, LA/x1;
+    new-instance v1, LC/d0;
 
-    const/16 v2, 0x1c
+    const/16 v2, 0x1a
 
-    invoke-direct {v1, p0, v2}, LA/x1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/d0;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v0, v1}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v0, v1}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/f0;
+    const-class v0, LX3/f0;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
     return-void
 .end method
@@ -1399,7 +1393,7 @@
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    invoke-static {}, Ls0/b;->h()I
+    invoke-static {}, Lu0/b;->h()I
 
     move-result p2
 
@@ -1415,13 +1409,13 @@
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->j()I
+    invoke-static {}, Lu0/b;->j()I
 
     move-result p2
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
-    invoke-static {}, Ls0/b;->h()I
+    invoke-static {}, Lu0/b;->h()I
 
     move-result p2
 
@@ -1435,7 +1429,7 @@
 
     move-result p2
 
-    invoke-static {}, Ls0/b;->s()I
+    invoke-static {}, Lu0/b;->s()I
 
     move-result v0
 
@@ -1501,17 +1495,17 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/cosmeticmirror/ui/FragmentBottomReviewDone;->e:Landroid/view/View;
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const v1, 0x7f06008c
 
-    invoke-virtual {v0, v1, p2}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v1, p2}, La0/d;->a(IZ)I
 
     move-result p2
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setBackgroundColor(I)V
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -1600,13 +1594,13 @@
 
     check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->h()I
+    invoke-static {}, Lu0/b;->h()I
 
     move-result p2
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->s()I
+    invoke-static {}, Lu0/b;->s()I
 
     move-result p2
 
@@ -1616,7 +1610,7 @@
 
     move-result-object p2
 
-    invoke-static {p2}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p2}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p2
 

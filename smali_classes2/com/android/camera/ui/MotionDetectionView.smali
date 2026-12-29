@@ -12,9 +12,9 @@
 
 
 # static fields
-.field public static final j0:Landroid/graphics/Rect;
+.field public static final i0:Landroid/graphics/Rect;
 
-.field public static final k0:I
+.field public static final j0:I
 
 
 # instance fields
@@ -34,6 +34,8 @@
 
 .field public c:F
 
+.field public c0:Landroid/animation/ValueAnimator;
+
 .field public d:F
 
 .field public d0:Landroid/animation/ValueAnimator;
@@ -44,19 +46,17 @@
 
 .field public final f:F
 
-.field public f0:Landroid/animation/ValueAnimator;
+.field public f0:F
 
 .field public final g:F
 
-.field public g0:F
+.field public g0:Z
 
 .field public final h:Landroid/graphics/Paint;
 
-.field public h0:Z
+.field public h0:Lcom/android/camera/ui/MotionDetectionView$a;
 
 .field public final i:Landroid/graphics/Paint;
-
-.field public i0:Lcom/android/camera/ui/MotionDetectionView$a;
 
 .field public final j:Landroid/graphics/RectF;
 
@@ -95,11 +95,11 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
-    sput-object v0, Lcom/android/camera/ui/MotionDetectionView;->j0:Landroid/graphics/Rect;
+    sput-object v0, Lcom/android/camera/ui/MotionDetectionView;->i0:Landroid/graphics/Rect;
 
     iget v0, v0, Landroid/graphics/Rect;->right:I
 
@@ -113,7 +113,7 @@
 
     add-int/2addr v0, v1
 
-    sput v0, Lcom/android/camera/ui/MotionDetectionView;->k0:I
+    sput v0, Lcom/android/camera/ui/MotionDetectionView;->j0:I
 
     return-void
 .end method
@@ -143,7 +143,7 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->q:Landroid/view/MotionEvent;
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -155,7 +155,7 @@
 
     iput p1, p0, Lcom/android/camera/ui/MotionDetectionView;->s:F
 
-    invoke-static {}, Lcom/android/camera/data/data/A;->f()Landroid/graphics/Rect;
+    invoke-static {}, Lcom/android/camera/data/data/z;->f()Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -163,7 +163,7 @@
 
     move-result p1
 
-    sget-object p2, Lcom/android/camera/ui/MotionDetectionView;->j0:Landroid/graphics/Rect;
+    sget-object p2, Lcom/android/camera/ui/MotionDetectionView;->i0:Landroid/graphics/Rect;
 
     iget p2, p2, Landroid/graphics/Rect;->top:I
 
@@ -173,7 +173,7 @@
 
     iput p1, p0, Lcom/android/camera/ui/MotionDetectionView;->t:F
 
-    iput-boolean v0, p0, Lcom/android/camera/ui/MotionDetectionView;->h0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ui/MotionDetectionView;->g0:Z
 
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
@@ -305,7 +305,7 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->j:Landroid/graphics/RectF;
 
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p1
 
@@ -381,13 +381,13 @@
 
     move-result-object p1
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v2
 
     const-string v4, "pref_camera_motion_detection_range"
 
-    invoke-virtual {v2, v4, p1}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v2, v4, p1}, Lga/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -554,12 +554,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -594,12 +593,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -610,17 +608,17 @@
         .end annotation
     .end param
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    iget v1, v0, Le0/o;->s:I
+    iget v1, v0, Lg0/s;->s:I
 
-    invoke-virtual {v0, v1}, Le0/o;->B(I)I
+    invoke-virtual {v0, v1}, Lg0/s;->B(I)I
 
     move-result v0
 
-    invoke-static {v0}, Lcom/android/camera/data/data/l;->P(I)Z
+    invoke-static {v0}, Lcom/android/camera/data/data/k;->P(I)Z
 
     move-result v0
 
@@ -662,15 +660,15 @@
 
     move-result-object p0
 
-    new-instance v0, LUb/h;
+    new-instance v0, LWb/h;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const-string v1, "key_slow_motion_mode"
 
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
+    iput-object v1, v0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance v1, LUb/f;
+    new-instance v1, LWb/f;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -678,27 +676,27 @@
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v2, Ljava/util/LinkedHashMap;
 
     invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v2, v1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object v1, v0, LUb/h;->b:LUb/f;
+    iput-object v1, v0, LWb/h;->b:LWb/f;
 
     const-string v1, "attr_motion_detection_rect_position"
 
-    invoke-virtual {v0, p0, v1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v0, p0, v1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0}, LUb/h;->d()V
+    invoke-virtual {v0}, LWb/h;->d()V
 
     :cond_0
     return-void
@@ -931,12 +929,11 @@
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->postInvalidate()V
 
-    :goto_0
     return-void
 .end method
 
@@ -1015,485 +1012,498 @@
 
     move-object/from16 v0, p0
 
-    const/4 v1, 0x1
+    const/4 v1, 0x2
 
-    const/4 v2, 0x2
-
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->j:Landroid/graphics/RectF;
+    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->j:Landroid/graphics/RectF;
 
     invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
 
-    move-result v4
+    move-result v3
 
-    iput v4, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
+    iput v3, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
 
     invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
 
-    move-result v4
+    move-result v3
 
-    iput v4, v0, Lcom/android/camera/ui/MotionDetectionView;->l:F
+    iput v3, v0, Lcom/android/camera/ui/MotionDetectionView;->l:F
 
-    iget-boolean v4, v0, Lcom/android/camera/ui/MotionDetectionView;->h0:Z
+    iget-boolean v3, v0, Lcom/android/camera/ui/MotionDetectionView;->g0:Z
 
-    const/4 v5, 0x0
+    const/4 v4, 0x0
 
-    if-nez v4, :cond_3d
+    if-nez v3, :cond_3d
 
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->h:Landroid/graphics/Paint;
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->h:Landroid/graphics/Paint;
 
-    invoke-virtual {v4}, Landroid/graphics/Paint;->getAlpha()I
+    invoke-virtual {v3}, Landroid/graphics/Paint;->getAlpha()I
 
-    move-result v4
+    move-result v3
 
-    if-nez v4, :cond_0
+    if-nez v3, :cond_0
 
-    goto/16 :goto_11
+    goto/16 :goto_10
 
     :cond_0
     invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getAction()I
 
-    move-result v4
+    move-result v3
 
-    const-wide/16 v7, 0xc8
+    const-wide/16 v6, 0xc8
 
-    const/4 v9, 0x4
+    const/4 v8, 0x4
 
-    const/4 v10, 0x3
+    const/4 v9, 0x3
+
+    const/4 v10, 0x1
 
     const/4 v11, 0x0
 
-    if-eqz v4, :cond_2a
+    if-eqz v3, :cond_2b
 
-    if-eq v4, v1, :cond_1e
+    if-eq v3, v10, :cond_1f
 
-    if-eq v4, v2, :cond_1
+    if-eq v3, v1, :cond_1
 
     goto/16 :goto_d
 
     :cond_1
-    iget v4, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
+    iget v3, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
 
-    iget v5, v0, Lcom/android/camera/ui/MotionDetectionView;->m:F
+    iget v4, v0, Lcom/android/camera/ui/MotionDetectionView;->m:F
 
-    sub-float/2addr v4, v5
+    sub-float/2addr v3, v4
 
-    iget v5, v0, Lcom/android/camera/ui/MotionDetectionView;->l:F
+    iget v4, v0, Lcom/android/camera/ui/MotionDetectionView;->l:F
 
-    iget v7, v0, Lcom/android/camera/ui/MotionDetectionView;->n:F
+    iget v6, v0, Lcom/android/camera/ui/MotionDetectionView;->n:F
 
-    sub-float/2addr v5, v7
+    sub-float/2addr v4, v6
 
-    iget v7, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
+    iget v6, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
+
+    invoke-static {v3}, Ljava/lang/Math;->abs(F)F
+
+    move-result v7
 
     invoke-static {v4}, Ljava/lang/Math;->abs(F)F
 
-    move-result v8
-
-    invoke-static {v5}, Ljava/lang/Math;->abs(F)F
-
     move-result v12
 
-    invoke-static {v8, v12}, Ljava/lang/Math;->max(FF)F
+    invoke-static {v7, v12}, Ljava/lang/Math;->max(FF)F
 
-    move-result v8
+    move-result v7
 
     iget v12, v0, Lcom/android/camera/ui/MotionDetectionView;->t:F
 
     iget v13, v0, Lcom/android/camera/ui/MotionDetectionView;->s:F
 
-    sget v14, Lcom/android/camera/ui/MotionDetectionView;->k0:I
+    sget v14, Lcom/android/camera/ui/MotionDetectionView;->j0:I
 
-    if-eq v7, v1, :cond_8
+    if-eq v6, v10, :cond_9
 
-    if-eq v7, v2, :cond_6
+    if-eq v6, v1, :cond_7
 
-    if-eq v7, v10, :cond_4
+    if-eq v6, v9, :cond_5
 
-    if-eq v7, v9, :cond_2
+    if-eq v6, v8, :cond_2
+
+    move/from16 v16, v11
 
     goto/16 :goto_2
 
     :cond_2
-    invoke-static {v4}, Ljava/lang/Math;->abs(F)F
+    invoke-static {v3}, Ljava/lang/Math;->abs(F)F
 
-    move-result v7
+    move-result v6
 
-    cmpl-float v7, v8, v7
+    cmpl-float v6, v7, v6
 
-    if-nez v7, :cond_3
+    if-nez v6, :cond_3
 
-    iget v7, v3, Landroid/graphics/RectF;->right:F
+    iget v6, v2, Landroid/graphics/RectF;->right:F
 
-    add-float/2addr v7, v4
+    add-float/2addr v6, v3
 
-    cmpg-float v15, v7, v13
+    cmpg-float v15, v6, v13
 
     if-gtz v15, :cond_3
 
-    iget v15, v3, Landroid/graphics/RectF;->top:F
+    iget v15, v2, Landroid/graphics/RectF;->top:F
 
-    sub-float v16, v15, v4
+    sub-float v16, v15, v3
 
     cmpl-float v16, v16, v11
 
     if-ltz v16, :cond_3
 
-    iget v6, v3, Landroid/graphics/RectF;->left:F
+    move/from16 v16, v11
 
-    sub-float/2addr v7, v6
+    iget v11, v2, Landroid/graphics/RectF;->left:F
 
-    int-to-float v6, v14
+    sub-float/2addr v6, v11
 
-    cmpl-float v7, v7, v6
+    int-to-float v11, v14
 
-    if-ltz v7, :cond_3
+    cmpl-float v6, v6, v11
 
-    iget v7, v3, Landroid/graphics/RectF;->bottom:F
+    if-ltz v6, :cond_4
 
-    sub-float/2addr v7, v15
+    iget v6, v2, Landroid/graphics/RectF;->bottom:F
 
-    add-float/2addr v7, v4
+    sub-float/2addr v6, v15
 
-    cmpl-float v6, v7, v6
+    add-float/2addr v6, v3
 
-    if-ltz v6, :cond_3
+    cmpl-float v6, v6, v11
 
-    :goto_0
-    move v6, v4
+    if-ltz v6, :cond_4
 
-    goto/16 :goto_3
+    goto/16 :goto_0
 
     :cond_3
-    invoke-static {v5}, Ljava/lang/Math;->abs(F)F
-
-    move-result v6
-
-    cmpl-float v6, v8, v6
-
-    if-nez v6, :cond_a
-
-    iget v6, v3, Landroid/graphics/RectF;->right:F
-
-    sub-float/2addr v6, v5
-
-    cmpg-float v7, v6, v13
-
-    if-gtz v7, :cond_a
-
-    iget v7, v3, Landroid/graphics/RectF;->top:F
-
-    add-float v8, v7, v5
-
-    cmpl-float v8, v8, v11
-
-    if-ltz v8, :cond_a
-
-    iget v8, v3, Landroid/graphics/RectF;->left:F
-
-    sub-float/2addr v6, v8
-
-    int-to-float v8, v14
-
-    cmpl-float v6, v6, v8
-
-    if-ltz v6, :cond_a
-
-    iget v6, v3, Landroid/graphics/RectF;->bottom:F
-
-    sub-float/2addr v6, v7
-
-    sub-float/2addr v6, v5
-
-    cmpl-float v6, v6, v8
-
-    if-ltz v6, :cond_a
-
-    :goto_1
-    move v6, v5
-
-    goto/16 :goto_3
+    move/from16 v16, v11
 
     :cond_4
     invoke-static {v4}, Ljava/lang/Math;->abs(F)F
 
     move-result v6
 
-    cmpl-float v6, v8, v6
+    cmpl-float v6, v7, v6
 
-    if-nez v6, :cond_5
+    if-nez v6, :cond_b
 
-    iget v6, v3, Landroid/graphics/RectF;->bottom:F
+    iget v6, v2, Landroid/graphics/RectF;->right:F
 
-    add-float/2addr v6, v4
+    sub-float/2addr v6, v4
 
-    cmpg-float v7, v6, v12
+    cmpg-float v7, v6, v13
 
-    if-gtz v7, :cond_5
+    if-gtz v7, :cond_b
 
-    iget v7, v3, Landroid/graphics/RectF;->right:F
+    iget v7, v2, Landroid/graphics/RectF;->top:F
 
-    add-float/2addr v7, v4
+    add-float v11, v7, v4
 
-    cmpg-float v15, v7, v13
+    cmpl-float v11, v11, v16
 
-    if-gtz v15, :cond_5
+    if-ltz v11, :cond_b
 
-    iget v15, v3, Landroid/graphics/RectF;->left:F
+    iget v11, v2, Landroid/graphics/RectF;->left:F
 
-    sub-float/2addr v7, v15
+    sub-float/2addr v6, v11
 
-    int-to-float v15, v14
+    int-to-float v11, v14
 
-    cmpl-float v7, v7, v15
+    cmpl-float v6, v6, v11
 
-    if-ltz v7, :cond_5
+    if-ltz v6, :cond_b
 
-    iget v7, v3, Landroid/graphics/RectF;->top:F
+    iget v6, v2, Landroid/graphics/RectF;->bottom:F
 
     sub-float/2addr v6, v7
 
-    cmpl-float v6, v6, v15
+    sub-float/2addr v6, v4
 
-    if-ltz v6, :cond_5
+    cmpl-float v6, v6, v11
 
-    goto :goto_0
+    if-ltz v6, :cond_b
+
+    goto/16 :goto_1
 
     :cond_5
-    invoke-static {v5}, Ljava/lang/Math;->abs(F)F
+    move/from16 v16, v11
+
+    invoke-static {v3}, Ljava/lang/Math;->abs(F)F
 
     move-result v6
 
-    cmpl-float v6, v8, v6
+    cmpl-float v6, v7, v6
 
-    if-nez v6, :cond_a
+    if-nez v6, :cond_6
 
-    iget v6, v3, Landroid/graphics/RectF;->bottom:F
+    iget v6, v2, Landroid/graphics/RectF;->bottom:F
 
-    add-float/2addr v6, v4
+    add-float/2addr v6, v3
 
-    cmpg-float v7, v6, v12
+    cmpg-float v11, v6, v12
 
-    if-gtz v7, :cond_a
+    if-gtz v11, :cond_6
 
-    iget v7, v3, Landroid/graphics/RectF;->right:F
+    iget v11, v2, Landroid/graphics/RectF;->right:F
 
-    add-float/2addr v7, v4
+    add-float/2addr v11, v3
 
-    cmpg-float v8, v7, v13
+    cmpg-float v15, v11, v13
 
-    if-gtz v8, :cond_a
+    if-gtz v15, :cond_6
 
-    iget v8, v3, Landroid/graphics/RectF;->left:F
+    iget v15, v2, Landroid/graphics/RectF;->left:F
 
-    sub-float/2addr v7, v8
+    sub-float/2addr v11, v15
 
-    int-to-float v8, v14
+    int-to-float v15, v14
 
-    cmpl-float v7, v7, v8
+    cmpl-float v11, v11, v15
 
-    if-ltz v7, :cond_a
+    if-ltz v11, :cond_6
 
-    iget v7, v3, Landroid/graphics/RectF;->top:F
+    iget v11, v2, Landroid/graphics/RectF;->top:F
 
-    sub-float/2addr v6, v7
+    sub-float/2addr v6, v11
 
-    cmpl-float v6, v6, v8
+    cmpl-float v6, v6, v15
 
-    if-ltz v6, :cond_a
+    if-ltz v6, :cond_6
 
-    goto :goto_1
+    goto/16 :goto_0
 
     :cond_6
     invoke-static {v4}, Ljava/lang/Math;->abs(F)F
 
     move-result v6
 
-    cmpl-float v6, v8, v6
+    cmpl-float v6, v7, v6
 
-    if-nez v6, :cond_7
+    if-nez v6, :cond_b
 
-    iget v6, v3, Landroid/graphics/RectF;->left:F
+    iget v6, v2, Landroid/graphics/RectF;->bottom:F
 
-    add-float v7, v6, v4
+    add-float/2addr v6, v3
+
+    cmpg-float v7, v6, v12
+
+    if-gtz v7, :cond_b
+
+    iget v7, v2, Landroid/graphics/RectF;->right:F
+
+    add-float/2addr v7, v3
+
+    cmpg-float v11, v7, v13
+
+    if-gtz v11, :cond_b
+
+    iget v11, v2, Landroid/graphics/RectF;->left:F
+
+    sub-float/2addr v7, v11
+
+    int-to-float v11, v14
 
     cmpl-float v7, v7, v11
 
-    if-ltz v7, :cond_7
+    if-ltz v7, :cond_b
 
-    iget v7, v3, Landroid/graphics/RectF;->bottom:F
+    iget v7, v2, Landroid/graphics/RectF;->top:F
 
-    sub-float/2addr v7, v4
+    sub-float/2addr v6, v7
 
-    cmpg-float v15, v7, v12
+    cmpl-float v6, v6, v11
 
-    if-gtz v15, :cond_7
+    if-ltz v6, :cond_b
 
-    iget v15, v3, Landroid/graphics/RectF;->right:F
+    goto/16 :goto_1
+
+    :cond_7
+    move/from16 v16, v11
+
+    invoke-static {v3}, Ljava/lang/Math;->abs(F)F
+
+    move-result v6
+
+    cmpl-float v6, v7, v6
+
+    if-nez v6, :cond_8
+
+    iget v6, v2, Landroid/graphics/RectF;->left:F
+
+    add-float v11, v6, v3
+
+    cmpl-float v11, v11, v16
+
+    if-ltz v11, :cond_8
+
+    iget v11, v2, Landroid/graphics/RectF;->bottom:F
+
+    sub-float/2addr v11, v3
+
+    cmpg-float v15, v11, v12
+
+    if-gtz v15, :cond_8
+
+    iget v15, v2, Landroid/graphics/RectF;->right:F
 
     sub-float/2addr v15, v6
 
-    sub-float/2addr v15, v4
+    sub-float/2addr v15, v3
 
     int-to-float v6, v14
 
     cmpl-float v15, v15, v6
 
-    if-ltz v15, :cond_7
+    if-ltz v15, :cond_8
 
-    iget v15, v3, Landroid/graphics/RectF;->top:F
+    iget v15, v2, Landroid/graphics/RectF;->top:F
 
-    sub-float/2addr v7, v15
+    sub-float/2addr v11, v15
 
-    cmpl-float v6, v7, v6
+    cmpl-float v6, v11, v6
 
-    if-ltz v6, :cond_7
+    if-ltz v6, :cond_8
 
-    goto/16 :goto_0
-
-    :cond_7
-    invoke-static {v5}, Ljava/lang/Math;->abs(F)F
-
-    move-result v6
-
-    cmpl-float v6, v8, v6
-
-    if-nez v6, :cond_a
-
-    iget v6, v3, Landroid/graphics/RectF;->left:F
-
-    sub-float v7, v6, v5
-
-    cmpl-float v7, v7, v11
-
-    if-ltz v7, :cond_a
-
-    iget v7, v3, Landroid/graphics/RectF;->bottom:F
-
-    add-float/2addr v7, v5
-
-    cmpg-float v8, v7, v12
-
-    if-gtz v8, :cond_a
-
-    iget v8, v3, Landroid/graphics/RectF;->right:F
-
-    sub-float/2addr v8, v6
-
-    add-float/2addr v8, v5
-
-    int-to-float v6, v14
-
-    cmpl-float v8, v8, v6
-
-    if-ltz v8, :cond_a
-
-    iget v8, v3, Landroid/graphics/RectF;->top:F
-
-    sub-float/2addr v7, v8
-
-    cmpl-float v6, v7, v6
-
-    if-ltz v6, :cond_a
-
-    goto/16 :goto_1
+    goto :goto_0
 
     :cond_8
     invoke-static {v4}, Ljava/lang/Math;->abs(F)F
 
     move-result v6
 
-    cmpl-float v6, v8, v6
+    cmpl-float v6, v7, v6
 
-    if-nez v6, :cond_9
+    if-nez v6, :cond_b
 
-    iget v6, v3, Landroid/graphics/RectF;->top:F
+    iget v6, v2, Landroid/graphics/RectF;->left:F
 
-    add-float v7, v6, v4
+    sub-float v7, v6, v4
 
-    cmpl-float v7, v7, v11
+    cmpl-float v7, v7, v16
 
-    if-ltz v7, :cond_9
+    if-ltz v7, :cond_b
 
-    iget v7, v3, Landroid/graphics/RectF;->left:F
+    iget v7, v2, Landroid/graphics/RectF;->bottom:F
 
-    add-float v15, v7, v4
+    add-float/2addr v7, v4
 
-    cmpl-float v15, v15, v11
+    cmpg-float v11, v7, v12
 
-    if-ltz v15, :cond_9
+    if-gtz v11, :cond_b
 
-    iget v15, v3, Landroid/graphics/RectF;->right:F
+    iget v11, v2, Landroid/graphics/RectF;->right:F
 
-    sub-float/2addr v15, v7
+    sub-float/2addr v11, v6
 
-    add-float/2addr v15, v4
+    add-float/2addr v11, v4
 
-    int-to-float v7, v14
+    int-to-float v6, v14
 
-    cmpl-float v15, v15, v7
+    cmpl-float v11, v11, v6
 
-    if-ltz v15, :cond_9
+    if-ltz v11, :cond_b
 
-    iget v15, v3, Landroid/graphics/RectF;->bottom:F
+    iget v11, v2, Landroid/graphics/RectF;->top:F
 
-    sub-float/2addr v15, v6
+    sub-float/2addr v7, v11
 
-    add-float/2addr v15, v4
+    cmpl-float v6, v7, v6
 
-    cmpl-float v6, v15, v7
+    if-ltz v6, :cond_b
 
-    if-ltz v6, :cond_9
-
-    goto/16 :goto_0
+    goto :goto_1
 
     :cond_9
-    invoke-static {v5}, Ljava/lang/Math;->abs(F)F
+    move/from16 v16, v11
+
+    invoke-static {v3}, Ljava/lang/Math;->abs(F)F
 
     move-result v6
 
-    cmpl-float v6, v8, v6
+    cmpl-float v6, v7, v6
 
     if-nez v6, :cond_a
 
-    iget v6, v3, Landroid/graphics/RectF;->top:F
+    iget v6, v2, Landroid/graphics/RectF;->top:F
 
-    add-float/2addr v6, v5
+    add-float v11, v6, v3
 
-    cmpl-float v7, v6, v11
+    cmpl-float v11, v11, v16
 
-    if-ltz v7, :cond_a
+    if-ltz v11, :cond_a
 
-    iget v7, v3, Landroid/graphics/RectF;->left:F
+    iget v11, v2, Landroid/graphics/RectF;->left:F
 
-    add-float/2addr v7, v5
+    add-float v15, v11, v3
 
-    cmpl-float v8, v7, v11
+    cmpl-float v15, v15, v16
 
-    if-ltz v8, :cond_a
+    if-ltz v15, :cond_a
 
-    iget v8, v3, Landroid/graphics/RectF;->right:F
+    iget v15, v2, Landroid/graphics/RectF;->right:F
 
-    sub-float/2addr v8, v7
+    sub-float/2addr v15, v11
 
-    int-to-float v7, v14
+    add-float/2addr v15, v3
 
-    cmpl-float v8, v8, v7
+    int-to-float v11, v14
 
-    if-ltz v8, :cond_a
+    cmpl-float v15, v15, v11
 
-    iget v8, v3, Landroid/graphics/RectF;->bottom:F
+    if-ltz v15, :cond_a
 
-    sub-float/2addr v8, v6
+    iget v15, v2, Landroid/graphics/RectF;->bottom:F
 
-    cmpl-float v6, v8, v7
+    sub-float/2addr v15, v6
+
+    add-float/2addr v15, v3
+
+    cmpl-float v6, v15, v11
 
     if-ltz v6, :cond_a
 
-    goto/16 :goto_1
+    :goto_0
+    move v6, v3
+
+    goto :goto_3
 
     :cond_a
+    invoke-static {v4}, Ljava/lang/Math;->abs(F)F
+
+    move-result v6
+
+    cmpl-float v6, v7, v6
+
+    if-nez v6, :cond_b
+
+    iget v6, v2, Landroid/graphics/RectF;->top:F
+
+    add-float/2addr v6, v4
+
+    cmpl-float v7, v6, v16
+
+    if-ltz v7, :cond_b
+
+    iget v7, v2, Landroid/graphics/RectF;->left:F
+
+    add-float/2addr v7, v4
+
+    cmpl-float v11, v7, v16
+
+    if-ltz v11, :cond_b
+
+    iget v11, v2, Landroid/graphics/RectF;->right:F
+
+    sub-float/2addr v11, v7
+
+    int-to-float v7, v14
+
+    cmpl-float v11, v11, v7
+
+    if-ltz v11, :cond_b
+
+    iget v11, v2, Landroid/graphics/RectF;->bottom:F
+
+    sub-float/2addr v11, v6
+
+    cmpl-float v6, v11, v7
+
+    if-ltz v6, :cond_b
+
+    :goto_1
+    move v6, v4
+
+    goto :goto_3
+
+    :cond_b
     :goto_2
-    move v6, v11
+    move/from16 v6, v16
 
     :goto_3
     iget v7, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
@@ -1504,295 +1514,295 @@
 
     iput v7, v0, Lcom/android/camera/ui/MotionDetectionView;->n:F
 
-    iget v7, v3, Landroid/graphics/RectF;->left:F
+    iget v7, v2, Landroid/graphics/RectF;->left:F
 
-    iget v8, v3, Landroid/graphics/RectF;->top:F
+    iget v11, v2, Landroid/graphics/RectF;->top:F
 
-    iget v15, v3, Landroid/graphics/RectF;->right:F
+    iget v15, v2, Landroid/graphics/RectF;->right:F
 
-    iget v11, v3, Landroid/graphics/RectF;->bottom:F
+    iget v5, v2, Landroid/graphics/RectF;->bottom:F
 
-    iget v9, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
+    iget v8, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
 
     const v17, 0x3dcccccd    # 0.1f
 
-    sget-object v10, Lcom/android/camera/ui/MotionDetectionView;->j0:Landroid/graphics/Rect;
+    sget-object v9, Lcom/android/camera/ui/MotionDetectionView;->i0:Landroid/graphics/Rect;
 
-    if-eq v9, v1, :cond_1c
+    if-eq v8, v10, :cond_1d
 
-    if-eq v9, v2, :cond_18
+    if-eq v8, v1, :cond_19
 
-    const/4 v2, 0x3
+    const/4 v1, 0x3
 
-    if-eq v9, v2, :cond_16
+    if-eq v8, v1, :cond_17
 
-    const/4 v2, 0x4
+    const/4 v1, 0x4
 
-    if-eq v9, v2, :cond_12
+    if-eq v8, v1, :cond_13
 
-    const/4 v2, 0x5
+    const/4 v1, 0x5
 
-    if-eq v9, v2, :cond_b
+    if-eq v8, v1, :cond_c
 
     goto/16 :goto_d
 
-    :cond_b
-    add-float v2, v7, v4
-
-    const/high16 v6, 0x41f00000    # 30.0f
-
-    cmpg-float v2, v2, v6
-
-    if-lez v2, :cond_c
-
-    add-float/2addr v15, v4
-
-    sub-float v2, v13, v6
-
-    cmpl-float v2, v15, v2
-
-    if-ltz v2, :cond_d
-
     :cond_c
-    const/4 v2, 0x0
+    add-float v1, v7, v3
+
+    const/high16 v5, 0x41f00000    # 30.0f
+
+    cmpg-float v1, v1, v5
+
+    if-lez v1, :cond_d
+
+    add-float/2addr v15, v3
+
+    sub-float v1, v13, v5
+
+    cmpl-float v1, v15, v1
+
+    if-ltz v1, :cond_e
+
+    :cond_d
+    move/from16 v1, v16
 
     goto :goto_4
 
-    :cond_d
-    invoke-virtual {v0, v7, v4}, Lcom/android/camera/ui/MotionDetectionView;->c(FF)F
+    :cond_e
+    invoke-virtual {v0, v7, v3}, Lcom/android/camera/ui/MotionDetectionView;->c(FF)F
 
-    move-result v2
+    move-result v1
 
-    iget v6, v3, Landroid/graphics/RectF;->right:F
+    iget v5, v2, Landroid/graphics/RectF;->right:F
 
-    invoke-virtual {v0, v6, v4, v13}, Lcom/android/camera/ui/MotionDetectionView;->d(FFF)F
+    invoke-virtual {v0, v5, v3, v13}, Lcom/android/camera/ui/MotionDetectionView;->d(FFF)F
 
-    move-result v4
+    move-result v3
 
     goto :goto_5
 
     :goto_4
-    invoke-virtual {v0, v7, v2}, Lcom/android/camera/ui/MotionDetectionView;->c(FF)F
+    invoke-virtual {v0, v7, v1}, Lcom/android/camera/ui/MotionDetectionView;->c(FF)F
 
-    move-result v4
+    move-result v3
 
-    iget v6, v3, Landroid/graphics/RectF;->right:F
+    iget v5, v2, Landroid/graphics/RectF;->right:F
 
-    invoke-virtual {v0, v6, v2, v13}, Lcom/android/camera/ui/MotionDetectionView;->d(FFF)F
+    invoke-virtual {v0, v5, v1, v13}, Lcom/android/camera/ui/MotionDetectionView;->d(FFF)F
 
-    move-result v6
+    move-result v5
 
-    move v2, v4
+    move v1, v3
 
-    move v4, v6
+    move v3, v5
 
     :goto_5
-    iget v6, v3, Landroid/graphics/RectF;->top:F
+    iget v5, v2, Landroid/graphics/RectF;->top:F
 
-    add-float v7, v6, v5
+    add-float v6, v5, v4
 
-    iget v8, v10, Landroid/graphics/Rect;->top:I
+    iget v7, v9, Landroid/graphics/Rect;->top:I
 
-    add-int/lit8 v8, v8, 0x1e
+    add-int/lit8 v7, v7, 0x1e
 
-    int-to-float v8, v8
+    int-to-float v7, v7
 
-    cmpg-float v7, v7, v8
+    cmpg-float v6, v6, v7
 
-    if-lez v7, :cond_e
+    if-lez v6, :cond_f
 
-    iget v7, v3, Landroid/graphics/RectF;->bottom:F
+    iget v6, v2, Landroid/graphics/RectF;->bottom:F
 
-    add-float/2addr v7, v5
+    add-float/2addr v6, v4
 
-    iget v8, v10, Landroid/graphics/Rect;->bottom:I
+    iget v7, v9, Landroid/graphics/Rect;->bottom:I
 
-    add-int/lit8 v8, v8, -0x1e
+    add-int/lit8 v7, v7, -0x1e
 
-    int-to-float v8, v8
+    int-to-float v7, v7
 
-    cmpl-float v7, v7, v8
+    cmpl-float v6, v6, v7
 
-    if-ltz v7, :cond_f
+    if-ltz v6, :cond_10
 
-    :cond_e
-    const/4 v5, 0x0
+    :cond_f
+    const/4 v4, 0x0
 
     goto :goto_6
 
-    :cond_f
-    invoke-virtual {v0, v6, v5}, Lcom/android/camera/ui/MotionDetectionView;->e(FF)F
-
-    move-result v6
-
-    iget v7, v3, Landroid/graphics/RectF;->bottom:F
-
-    invoke-virtual {v0, v7, v5, v12}, Lcom/android/camera/ui/MotionDetectionView;->b(FFF)F
+    :cond_10
+    invoke-virtual {v0, v5, v4}, Lcom/android/camera/ui/MotionDetectionView;->e(FF)F
 
     move-result v5
+
+    iget v6, v2, Landroid/graphics/RectF;->bottom:F
+
+    invoke-virtual {v0, v6, v4, v12}, Lcom/android/camera/ui/MotionDetectionView;->b(FFF)F
+
+    move-result v4
 
     goto :goto_7
 
     :goto_6
-    invoke-virtual {v0, v6, v5}, Lcom/android/camera/ui/MotionDetectionView;->e(FF)F
-
-    move-result v6
-
-    iget v7, v3, Landroid/graphics/RectF;->bottom:F
-
-    invoke-virtual {v0, v7, v5, v12}, Lcom/android/camera/ui/MotionDetectionView;->b(FFF)F
+    invoke-virtual {v0, v5, v4}, Lcom/android/camera/ui/MotionDetectionView;->e(FF)F
 
     move-result v5
 
+    iget v6, v2, Landroid/graphics/RectF;->bottom:F
+
+    invoke-virtual {v0, v6, v4, v12}, Lcom/android/camera/ui/MotionDetectionView;->b(FFF)F
+
+    move-result v4
+
     :goto_7
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v10}, Lu0/b;->p(I)Landroid/graphics/Rect;
+
+    move-result-object v6
+
+    iget v6, v6, Landroid/graphics/Rect;->top:I
+
+    int-to-float v6, v6
+
+    cmpg-float v6, v5, v6
+
+    if-lez v6, :cond_12
+
+    invoke-static {v10}, Lu0/b;->p(I)Landroid/graphics/Rect;
+
+    move-result-object v6
+
+    iget v6, v6, Landroid/graphics/Rect;->bottom:I
+
+    invoke-static {v10}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v7
 
     iget v7, v7, Landroid/graphics/Rect;->top:I
 
-    int-to-float v7, v7
+    add-int/2addr v6, v7
 
-    cmpg-float v7, v6, v7
+    int-to-float v6, v6
 
-    if-lez v7, :cond_11
+    cmpl-float v6, v4, v6
 
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    if-gez v6, :cond_12
 
-    move-result-object v7
+    sub-float v6, v3, v1
 
-    iget v7, v7, Landroid/graphics/Rect;->bottom:I
+    iget v7, v2, Landroid/graphics/RectF;->right:F
 
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
-
-    move-result-object v1
-
-    iget v1, v1, Landroid/graphics/Rect;->top:I
-
-    add-int/2addr v7, v1
-
-    int-to-float v1, v7
-
-    cmpl-float v1, v5, v1
-
-    if-gez v1, :cond_11
-
-    sub-float v1, v4, v2
-
-    iget v7, v3, Landroid/graphics/RectF;->right:F
-
-    iget v8, v3, Landroid/graphics/RectF;->left:F
+    iget v8, v2, Landroid/graphics/RectF;->left:F
 
     sub-float/2addr v7, v8
 
-    sub-float/2addr v1, v7
+    sub-float/2addr v6, v7
 
-    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
+    invoke-static {v6}, Ljava/lang/Math;->abs(F)F
 
-    move-result v1
+    move-result v6
 
-    float-to-double v7, v1
+    float-to-double v6, v6
 
-    const-wide v9, 0x3f50624dd2f1a9fcL    # 0.001
+    const-wide v8, 0x3f50624dd2f1a9fcL    # 0.001
 
-    cmpl-double v1, v7, v9
+    cmpl-double v6, v6, v8
 
-    if-gtz v1, :cond_11
+    if-gtz v6, :cond_12
 
-    sub-float v1, v5, v6
+    sub-float v6, v4, v5
 
-    iget v7, v3, Landroid/graphics/RectF;->bottom:F
+    iget v7, v2, Landroid/graphics/RectF;->bottom:F
 
-    iget v8, v3, Landroid/graphics/RectF;->top:F
+    iget v10, v2, Landroid/graphics/RectF;->top:F
 
-    sub-float/2addr v7, v8
+    sub-float/2addr v7, v10
 
-    sub-float/2addr v1, v7
+    sub-float/2addr v6, v7
 
-    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
+    invoke-static {v6}, Ljava/lang/Math;->abs(F)F
 
-    move-result v1
+    move-result v6
 
-    float-to-double v7, v1
+    float-to-double v6, v6
 
-    cmpl-double v1, v7, v9
+    cmpl-double v6, v6, v8
 
-    if-lez v1, :cond_10
+    if-lez v6, :cond_11
 
     goto :goto_8
 
-    :cond_10
-    invoke-virtual {v3, v2, v6, v4, v5}, Landroid/graphics/RectF;->set(FFFF)V
-
     :cond_11
+    invoke-virtual {v2, v1, v5, v3, v4}, Landroid/graphics/RectF;->set(FFFF)V
+
+    :cond_12
     :goto_8
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
+    invoke-virtual {v0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
 
     goto/16 :goto_d
 
-    :cond_12
-    cmpl-float v1, v6, v4
+    :cond_13
+    cmpl-float v1, v6, v3
 
-    if-nez v1, :cond_13
+    if-nez v1, :cond_14
 
     invoke-virtual {v0, v15, v6, v13}, Lcom/android/camera/ui/MotionDetectionView;->d(FFF)F
 
     move-result v15
 
-    iget v1, v3, Landroid/graphics/RectF;->top:F
+    iget v1, v2, Landroid/graphics/RectF;->top:F
 
-    const/4 v2, 0x0
+    const/16 v16, 0x0
 
-    sub-float/2addr v2, v6
+    sub-float v11, v16, v6
 
-    invoke-virtual {v0, v1, v2}, Lcom/android/camera/ui/MotionDetectionView;->e(FF)F
+    invoke-virtual {v0, v1, v11}, Lcom/android/camera/ui/MotionDetectionView;->e(FF)F
 
-    move-result v8
+    move-result v11
 
     goto :goto_9
 
-    :cond_13
-    const/4 v2, 0x0
+    :cond_14
+    const/16 v16, 0x0
 
-    cmpl-float v1, v6, v5
+    cmpl-float v1, v6, v4
 
-    if-nez v1, :cond_14
+    if-nez v1, :cond_15
 
-    sub-float v1, v2, v6
+    sub-float v11, v16, v6
 
-    invoke-virtual {v0, v15, v1, v13}, Lcom/android/camera/ui/MotionDetectionView;->d(FFF)F
+    invoke-virtual {v0, v15, v11, v13}, Lcom/android/camera/ui/MotionDetectionView;->d(FFF)F
 
     move-result v15
 
-    iget v1, v3, Landroid/graphics/RectF;->top:F
+    iget v1, v2, Landroid/graphics/RectF;->top:F
 
     invoke-virtual {v0, v1, v6}, Lcom/android/camera/ui/MotionDetectionView;->e(FF)F
 
-    move-result v8
+    move-result v11
 
-    :cond_14
+    :cond_15
     :goto_9
-    sub-float v1, v11, v8
+    sub-float v1, v5, v11
 
-    int-to-float v2, v14
+    int-to-float v3, v14
 
-    cmpl-float v4, v1, v2
+    cmpl-float v4, v1, v3
 
-    if-ltz v4, :cond_15
+    if-ltz v4, :cond_16
 
     sub-float v4, v15, v7
 
-    cmpl-float v2, v4, v2
+    cmpl-float v3, v4, v3
 
-    if-ltz v2, :cond_15
+    if-ltz v3, :cond_16
 
-    iget v2, v10, Landroid/graphics/Rect;->top:I
+    iget v3, v9, Landroid/graphics/Rect;->top:I
 
-    int-to-float v2, v2
+    int-to-float v3, v3
 
-    cmpl-float v2, v8, v2
+    cmpl-float v3, v11, v3
 
-    if-lez v2, :cond_15
+    if-lez v3, :cond_16
 
     sub-float/2addr v1, v4
 
@@ -1802,53 +1812,53 @@
 
     cmpg-float v1, v1, v17
 
-    if-gtz v1, :cond_15
+    if-gtz v1, :cond_16
 
-    iget v1, v10, Landroid/graphics/Rect;->right:I
+    iget v1, v9, Landroid/graphics/Rect;->right:I
 
     int-to-float v1, v1
 
-    iget v2, v10, Landroid/graphics/Rect;->top:I
+    iget v3, v9, Landroid/graphics/Rect;->top:I
 
-    int-to-float v2, v2
+    int-to-float v3, v3
 
-    invoke-static {v15, v8, v1, v2}, Lcom/android/camera/ui/MotionDetectionView;->f(FFFF)Z
+    invoke-static {v15, v11, v1, v3}, Lcom/android/camera/ui/MotionDetectionView;->f(FFFF)Z
 
     move-result v1
 
-    if-eqz v1, :cond_15
+    if-eqz v1, :cond_16
 
-    invoke-virtual {v3, v7, v8, v15, v11}, Landroid/graphics/RectF;->set(FFFF)V
+    invoke-virtual {v2, v7, v11, v15, v5}, Landroid/graphics/RectF;->set(FFFF)V
 
-    :cond_15
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
+    :cond_16
+    invoke-virtual {v0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
 
     goto/16 :goto_d
 
-    :cond_16
+    :cond_17
     invoke-virtual {v0, v15, v6, v13}, Lcom/android/camera/ui/MotionDetectionView;->d(FFF)F
 
     move-result v1
 
-    iget v2, v3, Landroid/graphics/RectF;->bottom:F
+    iget v3, v2, Landroid/graphics/RectF;->bottom:F
 
-    invoke-virtual {v0, v2, v6, v12}, Lcom/android/camera/ui/MotionDetectionView;->b(FFF)F
+    invoke-virtual {v0, v3, v6, v12}, Lcom/android/camera/ui/MotionDetectionView;->b(FFF)F
 
-    move-result v2
+    move-result v3
 
-    sub-float v4, v2, v8
+    sub-float v4, v3, v11
 
     int-to-float v5, v14
 
     cmpl-float v6, v4, v5
 
-    if-ltz v6, :cond_17
+    if-ltz v6, :cond_18
 
     sub-float v6, v1, v7
 
     cmpl-float v5, v6, v5
 
-    if-ltz v5, :cond_17
+    if-ltz v5, :cond_18
 
     sub-float/2addr v4, v6
 
@@ -1858,84 +1868,84 @@
 
     cmpg-float v4, v4, v17
 
-    if-gtz v4, :cond_17
+    if-gtz v4, :cond_18
 
-    iget v4, v10, Landroid/graphics/Rect;->right:I
+    iget v4, v9, Landroid/graphics/Rect;->right:I
 
     int-to-float v4, v4
 
-    iget v5, v10, Landroid/graphics/Rect;->bottom:I
+    iget v5, v9, Landroid/graphics/Rect;->bottom:I
 
     int-to-float v5, v5
 
-    invoke-static {v1, v2, v4, v5}, Lcom/android/camera/ui/MotionDetectionView;->f(FFFF)Z
+    invoke-static {v1, v3, v4, v5}, Lcom/android/camera/ui/MotionDetectionView;->f(FFFF)Z
 
     move-result v4
 
-    if-eqz v4, :cond_17
+    if-eqz v4, :cond_18
 
-    invoke-virtual {v3, v7, v8, v1, v2}, Landroid/graphics/RectF;->set(FFFF)V
+    invoke-virtual {v2, v7, v11, v1, v3}, Landroid/graphics/RectF;->set(FFFF)V
 
-    :cond_17
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
+    :cond_18
+    invoke-virtual {v0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
 
     goto/16 :goto_d
 
-    :cond_18
-    cmpl-float v1, v6, v4
+    :cond_19
+    cmpl-float v1, v6, v3
 
-    if-nez v1, :cond_19
+    if-nez v1, :cond_1a
 
     invoke-virtual {v0, v7, v6}, Lcom/android/camera/ui/MotionDetectionView;->c(FF)F
 
     move-result v7
 
-    iget v1, v3, Landroid/graphics/RectF;->bottom:F
+    iget v1, v2, Landroid/graphics/RectF;->bottom:F
 
-    const/4 v2, 0x0
+    const/16 v16, 0x0
 
-    sub-float v11, v2, v6
+    sub-float v3, v16, v6
 
-    invoke-virtual {v0, v1, v11, v12}, Lcom/android/camera/ui/MotionDetectionView;->b(FFF)F
+    invoke-virtual {v0, v1, v3, v12}, Lcom/android/camera/ui/MotionDetectionView;->b(FFF)F
 
-    move-result v11
+    move-result v5
 
     goto :goto_a
 
-    :cond_19
-    const/4 v2, 0x0
+    :cond_1a
+    const/16 v16, 0x0
 
-    cmpl-float v1, v6, v5
+    cmpl-float v1, v6, v4
 
-    if-nez v1, :cond_1a
+    if-nez v1, :cond_1b
 
-    sub-float v11, v2, v6
+    sub-float v1, v16, v6
 
-    invoke-virtual {v0, v7, v11}, Lcom/android/camera/ui/MotionDetectionView;->c(FF)F
+    invoke-virtual {v0, v7, v1}, Lcom/android/camera/ui/MotionDetectionView;->c(FF)F
 
     move-result v7
 
-    iget v1, v3, Landroid/graphics/RectF;->bottom:F
+    iget v1, v2, Landroid/graphics/RectF;->bottom:F
 
     invoke-virtual {v0, v1, v6, v12}, Lcom/android/camera/ui/MotionDetectionView;->b(FFF)F
 
-    move-result v11
+    move-result v5
 
-    :cond_1a
+    :cond_1b
     :goto_a
-    sub-float v1, v11, v8
+    sub-float v1, v5, v11
 
-    int-to-float v2, v14
+    int-to-float v3, v14
 
-    cmpl-float v4, v1, v2
+    cmpl-float v4, v1, v3
 
-    if-ltz v4, :cond_1b
+    if-ltz v4, :cond_1c
 
     sub-float v4, v15, v7
 
-    cmpl-float v2, v4, v2
+    cmpl-float v3, v4, v3
 
-    if-ltz v2, :cond_1b
+    if-ltz v3, :cond_1c
 
     sub-float/2addr v1, v4
 
@@ -1945,63 +1955,63 @@
 
     cmpg-float v1, v1, v17
 
-    if-gtz v1, :cond_1b
+    if-gtz v1, :cond_1c
 
-    iget v1, v10, Landroid/graphics/Rect;->left:I
+    iget v1, v9, Landroid/graphics/Rect;->left:I
 
     int-to-float v1, v1
 
-    iget v2, v10, Landroid/graphics/Rect;->bottom:I
+    iget v3, v9, Landroid/graphics/Rect;->bottom:I
 
-    int-to-float v2, v2
+    int-to-float v3, v3
 
-    invoke-static {v7, v11, v1, v2}, Lcom/android/camera/ui/MotionDetectionView;->f(FFFF)Z
+    invoke-static {v7, v5, v1, v3}, Lcom/android/camera/ui/MotionDetectionView;->f(FFFF)Z
 
     move-result v1
 
-    if-eqz v1, :cond_1b
+    if-eqz v1, :cond_1c
 
-    invoke-virtual {v3, v7, v8, v15, v11}, Landroid/graphics/RectF;->set(FFFF)V
+    invoke-virtual {v2, v7, v11, v15, v5}, Landroid/graphics/RectF;->set(FFFF)V
 
-    :cond_1b
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
+    :cond_1c
+    invoke-virtual {v0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
 
     goto/16 :goto_d
 
-    :cond_1c
+    :cond_1d
     invoke-virtual {v0, v7, v6}, Lcom/android/camera/ui/MotionDetectionView;->c(FF)F
 
     move-result v1
 
-    iget v2, v3, Landroid/graphics/RectF;->top:F
+    iget v3, v2, Landroid/graphics/RectF;->top:F
 
-    invoke-virtual {v0, v2, v6}, Lcom/android/camera/ui/MotionDetectionView;->e(FF)F
+    invoke-virtual {v0, v3, v6}, Lcom/android/camera/ui/MotionDetectionView;->e(FF)F
 
-    move-result v2
+    move-result v3
 
-    sub-float v4, v11, v2
+    sub-float v4, v5, v3
 
-    int-to-float v5, v14
+    int-to-float v6, v14
 
-    cmpl-float v6, v4, v5
+    cmpl-float v7, v4, v6
 
-    if-ltz v6, :cond_1d
+    if-ltz v7, :cond_1e
 
-    sub-float v6, v15, v1
+    sub-float v7, v15, v1
 
-    cmpl-float v5, v6, v5
+    cmpl-float v6, v7, v6
 
-    if-ltz v5, :cond_1d
+    if-ltz v6, :cond_1e
 
-    iget v5, v10, Landroid/graphics/Rect;->top:I
+    iget v6, v9, Landroid/graphics/Rect;->top:I
 
-    int-to-float v5, v5
+    int-to-float v6, v6
 
-    cmpl-float v5, v2, v5
+    cmpl-float v6, v3, v6
 
-    if-lez v5, :cond_1d
+    if-lez v6, :cond_1e
 
-    sub-float/2addr v4, v6
+    sub-float/2addr v4, v7
 
     invoke-static {v4}, Ljava/lang/Math;->abs(F)F
 
@@ -2009,351 +2019,363 @@
 
     cmpg-float v4, v4, v17
 
-    if-gtz v4, :cond_1d
+    if-gtz v4, :cond_1e
 
-    iget v4, v10, Landroid/graphics/Rect;->left:I
+    iget v4, v9, Landroid/graphics/Rect;->left:I
 
     int-to-float v4, v4
 
-    iget v5, v10, Landroid/graphics/Rect;->top:I
+    iget v6, v9, Landroid/graphics/Rect;->top:I
 
-    int-to-float v5, v5
+    int-to-float v6, v6
 
-    invoke-static {v1, v2, v4, v5}, Lcom/android/camera/ui/MotionDetectionView;->f(FFFF)Z
+    invoke-static {v1, v3, v4, v6}, Lcom/android/camera/ui/MotionDetectionView;->f(FFFF)Z
 
     move-result v4
 
-    if-eqz v4, :cond_1d
+    if-eqz v4, :cond_1e
 
-    invoke-virtual {v3, v1, v2, v15, v11}, Landroid/graphics/RectF;->set(FFFF)V
+    invoke-virtual {v2, v1, v3, v15, v5}, Landroid/graphics/RectF;->set(FFFF)V
 
-    :cond_1d
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
+    :cond_1e
+    invoke-virtual {v0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
 
     goto/16 :goto_d
 
-    :cond_1e
-    iget v4, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
+    :cond_1f
+    iget v3, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
 
-    if-eq v4, v1, :cond_1f
+    if-eq v3, v10, :cond_20
 
-    if-eq v4, v2, :cond_1f
+    if-eq v3, v1, :cond_20
 
-    const/4 v6, 0x3
+    const/4 v5, 0x3
 
-    if-eq v4, v6, :cond_1f
+    if-eq v3, v5, :cond_20
 
-    const/4 v6, 0x4
+    const/4 v5, 0x4
 
-    if-eq v4, v6, :cond_1f
+    if-eq v3, v5, :cond_20
 
     goto :goto_b
 
-    :cond_1f
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
-
-    invoke-static {v4}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
-
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
-
-    if-nez v4, :cond_20
-
-    new-array v4, v2, [F
-
-    fill-array-data v4, :array_0
-
-    invoke-static {v4}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    move-result-object v4
-
-    iput-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v4, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
-
-    new-instance v6, Lij/j;
-
-    invoke-direct {v6}, Lij/j;-><init>()V
-
-    invoke-virtual {v4, v6}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
-
-    new-instance v6, Lcom/android/camera/ui/a0;
-
-    invoke-direct {v6, v0}, Lcom/android/camera/ui/a0;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
-
-    invoke-virtual {v4, v6}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
     :cond_20
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->c0:Landroid/animation/ValueAnimator;
 
-    invoke-virtual {v4}, Landroid/animation/ValueAnimator;->start()V
+    invoke-static {v3}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
 
-    :goto_b
-    iget v4, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->c0:Landroid/animation/ValueAnimator;
 
-    if-eq v4, v1, :cond_27
+    if-nez v3, :cond_21
 
-    if-eq v4, v2, :cond_25
+    new-array v3, v1, [F
 
-    const/4 v6, 0x3
+    fill-array-data v3, :array_0
 
-    if-eq v4, v6, :cond_23
+    invoke-static {v3}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
-    const/4 v6, 0x4
+    move-result-object v3
 
-    if-eq v4, v6, :cond_21
+    iput-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->c0:Landroid/animation/ValueAnimator;
 
-    goto/16 :goto_c
+    invoke-virtual {v3, v6, v7}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->c0:Landroid/animation/ValueAnimator;
+
+    new-instance v5, Lmj/j;
+
+    invoke-direct {v5}, Lmj/j;-><init>()V
+
+    invoke-virtual {v3, v5}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->c0:Landroid/animation/ValueAnimator;
+
+    new-instance v5, Lcom/android/camera/ui/a0;
+
+    invoke-direct {v5, v0}, Lcom/android/camera/ui/a0;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+
+    invoke-virtual {v3, v5}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     :cond_21
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->C:Landroid/animation/ValueAnimator;
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->c0:Landroid/animation/ValueAnimator;
 
-    invoke-static {v4}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
+    invoke-virtual {v3}, Landroid/animation/ValueAnimator;->start()V
 
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->C:Landroid/animation/ValueAnimator;
+    :goto_b
+    iget v3, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
 
-    if-nez v4, :cond_22
+    if-eq v3, v10, :cond_28
 
-    new-array v2, v2, [F
+    if-eq v3, v1, :cond_26
 
-    fill-array-data v2, :array_1
+    const/4 v5, 0x3
 
-    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+    if-eq v3, v5, :cond_24
 
-    move-result-object v2
+    const/4 v5, 0x4
 
-    iput-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->C:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v2, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->C:Landroid/animation/ValueAnimator;
-
-    new-instance v4, Lij/j;
-
-    invoke-direct {v4}, Lij/j;-><init>()V
-
-    invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->C:Landroid/animation/ValueAnimator;
-
-    new-instance v4, Lcom/android/camera/ui/U;
-
-    invoke-direct {v4, v0}, Lcom/android/camera/ui/U;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
-
-    invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    :cond_22
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->C:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v2}, Landroid/animation/ValueAnimator;->start()V
+    if-eq v3, v5, :cond_22
 
     goto/16 :goto_c
 
+    :cond_22
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->C:Landroid/animation/ValueAnimator;
+
+    invoke-static {v3}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
+
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->C:Landroid/animation/ValueAnimator;
+
+    if-nez v3, :cond_23
+
+    new-array v1, v1, [F
+
+    fill-array-data v1, :array_1
+
+    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->C:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v1, v6, v7}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->C:Landroid/animation/ValueAnimator;
+
+    new-instance v3, Lmj/j;
+
+    invoke-direct {v3}, Lmj/j;-><init>()V
+
+    invoke-virtual {v1, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->C:Landroid/animation/ValueAnimator;
+
+    new-instance v3, Lcom/android/camera/ui/U;
+
+    invoke-direct {v3, v0}, Lcom/android/camera/ui/U;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+
+    invoke-virtual {v1, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
     :cond_23
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->M:Landroid/animation/ValueAnimator;
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->C:Landroid/animation/ValueAnimator;
 
-    invoke-static {v4}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->start()V
 
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->M:Landroid/animation/ValueAnimator;
-
-    if-nez v4, :cond_24
-
-    new-array v2, v2, [F
-
-    fill-array-data v2, :array_2
-
-    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    move-result-object v2
-
-    iput-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->M:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v2, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->M:Landroid/animation/ValueAnimator;
-
-    new-instance v4, Lij/j;
-
-    invoke-direct {v4}, Lij/j;-><init>()V
-
-    invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->M:Landroid/animation/ValueAnimator;
-
-    new-instance v4, Lcom/android/camera/ui/V;
-
-    invoke-direct {v4, v0}, Lcom/android/camera/ui/V;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
-
-    invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    goto/16 :goto_c
 
     :cond_24
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->M:Landroid/animation/ValueAnimator;
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->M:Landroid/animation/ValueAnimator;
 
-    invoke-virtual {v2}, Landroid/animation/ValueAnimator;->start()V
+    invoke-static {v3}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
 
-    goto :goto_c
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->M:Landroid/animation/ValueAnimator;
+
+    if-nez v3, :cond_25
+
+    new-array v1, v1, [F
+
+    fill-array-data v1, :array_2
+
+    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->M:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v1, v6, v7}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->M:Landroid/animation/ValueAnimator;
+
+    new-instance v3, Lmj/j;
+
+    invoke-direct {v3}, Lmj/j;-><init>()V
+
+    invoke-virtual {v1, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->M:Landroid/animation/ValueAnimator;
+
+    new-instance v3, Lcom/android/camera/ui/V;
+
+    invoke-direct {v3, v0}, Lcom/android/camera/ui/V;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+
+    invoke-virtual {v1, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     :cond_25
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->H:Landroid/animation/ValueAnimator;
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->M:Landroid/animation/ValueAnimator;
 
-    invoke-static {v4}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
-
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->H:Landroid/animation/ValueAnimator;
-
-    if-nez v4, :cond_26
-
-    new-array v2, v2, [F
-
-    fill-array-data v2, :array_3
-
-    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    move-result-object v2
-
-    iput-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->H:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v2, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->H:Landroid/animation/ValueAnimator;
-
-    new-instance v4, Lij/j;
-
-    invoke-direct {v4}, Lij/j;-><init>()V
-
-    invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->H:Landroid/animation/ValueAnimator;
-
-    new-instance v4, Lcom/android/camera/ui/T;
-
-    invoke-direct {v4, v0}, Lcom/android/camera/ui/T;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
-
-    invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    :cond_26
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->H:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v2}, Landroid/animation/ValueAnimator;->start()V
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->start()V
 
     goto :goto_c
 
+    :cond_26
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->H:Landroid/animation/ValueAnimator;
+
+    invoke-static {v3}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
+
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->H:Landroid/animation/ValueAnimator;
+
+    if-nez v3, :cond_27
+
+    new-array v1, v1, [F
+
+    fill-array-data v1, :array_3
+
+    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->H:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v1, v6, v7}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->H:Landroid/animation/ValueAnimator;
+
+    new-instance v3, Lmj/j;
+
+    invoke-direct {v3}, Lmj/j;-><init>()V
+
+    invoke-virtual {v1, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->H:Landroid/animation/ValueAnimator;
+
+    new-instance v3, Lcom/android/camera/ui/T;
+
+    invoke-direct {v3, v0}, Lcom/android/camera/ui/T;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+
+    invoke-virtual {v1, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
     :cond_27
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->A:Landroid/animation/ValueAnimator;
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->H:Landroid/animation/ValueAnimator;
 
-    invoke-static {v4}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->start()V
 
-    iget-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->A:Landroid/animation/ValueAnimator;
-
-    if-nez v4, :cond_28
-
-    new-array v2, v2, [F
-
-    fill-array-data v2, :array_4
-
-    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    move-result-object v2
-
-    iput-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->A:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v2, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->A:Landroid/animation/ValueAnimator;
-
-    new-instance v4, Lij/j;
-
-    invoke-direct {v4}, Lij/j;-><init>()V
-
-    invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->A:Landroid/animation/ValueAnimator;
-
-    new-instance v4, Lcom/android/camera/ui/S;
-
-    invoke-direct {v4, v0}, Lcom/android/camera/ui/S;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
-
-    invoke-virtual {v2, v4}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    goto :goto_c
 
     :cond_28
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->A:Landroid/animation/ValueAnimator;
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->A:Landroid/animation/ValueAnimator;
 
-    invoke-virtual {v2}, Landroid/animation/ValueAnimator;->start()V
+    invoke-static {v3}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
+
+    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->A:Landroid/animation/ValueAnimator;
+
+    if-nez v3, :cond_29
+
+    new-array v1, v1, [F
+
+    fill-array-data v1, :array_4
+
+    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->A:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v1, v6, v7}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->A:Landroid/animation/ValueAnimator;
+
+    new-instance v3, Lmj/j;
+
+    invoke-direct {v3}, Lmj/j;-><init>()V
+
+    invoke-virtual {v1, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->A:Landroid/animation/ValueAnimator;
+
+    new-instance v3, Lcom/android/camera/ui/S;
+
+    invoke-direct {v3, v0}, Lcom/android/camera/ui/S;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+
+    invoke-virtual {v1, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    :cond_29
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->A:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->start()V
 
     :goto_c
-    new-instance v2, Landroid/graphics/RectF;
+    new-instance v1, Landroid/graphics/RectF;
 
-    iget v4, v3, Landroid/graphics/RectF;->left:F
+    iget v3, v2, Landroid/graphics/RectF;->left:F
 
-    iget v6, v3, Landroid/graphics/RectF;->top:F
+    iget v5, v2, Landroid/graphics/RectF;->top:F
 
-    iget v7, v3, Landroid/graphics/RectF;->right:F
+    iget v6, v2, Landroid/graphics/RectF;->right:F
 
-    iget v8, v3, Landroid/graphics/RectF;->bottom:F
+    iget v7, v2, Landroid/graphics/RectF;->bottom:F
 
-    invoke-direct {v2, v4, v6, v7, v8}, Landroid/graphics/RectF;-><init>(FFFF)V
+    invoke-direct {v1, v3, v5, v6, v7}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    new-instance v4, Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget v6, v2, Landroid/graphics/RectF;->left:F
+    iget v5, v1, Landroid/graphics/RectF;->left:F
 
-    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    const-string v6, " "
+    const-string v5, " "
 
-    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v7, v2, Landroid/graphics/RectF;->top:F
+    iget v6, v1, Landroid/graphics/RectF;->top:F
 
-    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v7, v2, Landroid/graphics/RectF;->right:F
+    iget v6, v1, Landroid/graphics/RectF;->right:F
 
-    invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v6, v2, Landroid/graphics/RectF;->bottom:F
+    iget v5, v1, Landroid/graphics/RectF;->bottom:F
 
-    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v5}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v3
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    move-result-object v6
+    move-result-object v5
 
-    const-string v7, "pref_camera_motion_detection_range"
+    const-string v6, "pref_camera_motion_detection_range"
 
-    invoke-virtual {v6, v7, v4}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {v5, v6, v3}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
-    invoke-static {v2}, Lcom/android/camera/ui/MotionDetectionView;->i(Landroid/graphics/RectF;)V
+    invoke-static {v1}, Lcom/android/camera/ui/MotionDetectionView;->i(Landroid/graphics/RectF;)V
 
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->i0:Lcom/android/camera/ui/MotionDetectionView$a;
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->h0:Lcom/android/camera/ui/MotionDetectionView$a;
 
-    iget v4, v3, Landroid/graphics/RectF;->left:F
+    iget v3, v2, Landroid/graphics/RectF;->left:F
 
-    iget v6, v3, Landroid/graphics/RectF;->top:F
+    iget v5, v2, Landroid/graphics/RectF;->top:F
 
-    iget v7, v3, Landroid/graphics/RectF;->right:F
+    iget v6, v2, Landroid/graphics/RectF;->right:F
 
-    iget v3, v3, Landroid/graphics/RectF;->bottom:F
+    iget v2, v2, Landroid/graphics/RectF;->bottom:F
 
-    invoke-interface {v2, v4, v6, v7, v3}, Lcom/android/camera/ui/MotionDetectionView$a;->s7(FFFF)V
+    invoke-interface {v1, v3, v5, v6, v2}, Lcom/android/camera/ui/MotionDetectionView$a;->s7(FFFF)V
 
     invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
 
+    move-result v1
+
+    iget v2, v0, Lcom/android/camera/ui/MotionDetectionView;->o:F
+
+    sub-float/2addr v1, v2
+
+    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
+
+    move-result v1
+
+    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
+
     move-result v2
 
-    iget v3, v0, Lcom/android/camera/ui/MotionDetectionView;->o:F
+    iget v3, v0, Lcom/android/camera/ui/MotionDetectionView;->p:F
 
     sub-float/2addr v2, v3
 
@@ -2361,73 +2383,61 @@
 
     move-result v2
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
+    add-float/2addr v2, v1
 
-    move-result v3
+    const/high16 v1, 0x40a00000    # 5.0f
 
-    iget v4, v0, Lcom/android/camera/ui/MotionDetectionView;->p:F
+    cmpg-float v1, v2, v1
 
-    sub-float/2addr v3, v4
+    if-gez v1, :cond_2a
 
-    invoke-static {v3}, Ljava/lang/Math;->abs(F)F
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result v3
+    move-result-object v1
 
-    add-float/2addr v3, v2
+    instance-of v1, v1, Lcom/android/camera/ActivityBase;
 
-    const/high16 v2, 0x40a00000    # 5.0f
+    if-eqz v1, :cond_2a
 
-    cmpg-float v2, v3, v2
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->q:Landroid/view/MotionEvent;
 
-    if-gez v2, :cond_29
+    if-eqz v1, :cond_2a
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v1, v4}, Landroid/view/MotionEvent;->setAction(I)V
 
-    move-result-object v2
-
-    instance-of v2, v2, Lcom/android/camera/ActivityBase;
-
-    if-eqz v2, :cond_29
-
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->q:Landroid/view/MotionEvent;
-
-    if-eqz v2, :cond_29
-
-    invoke-virtual {v2, v5}, Landroid/view/MotionEvent;->setAction(I)V
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object v2
-
-    check-cast v2, Lcom/android/camera/ActivityBase;
-
-    invoke-static {v2}, Lcom/android/camera/ui/z0;->b(Landroid/app/Activity;)Lcom/android/camera/ui/z0;
-
-    move-result-object v2
-
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->q:Landroid/view/MotionEvent;
-
-    invoke-virtual {v2, v3}, Lcom/android/camera/ui/z0;->d(Landroid/view/MotionEvent;)Z
-
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->q:Landroid/view/MotionEvent;
-
-    invoke-virtual {v2, v1}, Landroid/view/MotionEvent;->setAction(I)V
-
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v1
 
     check-cast v1, Lcom/android/camera/ActivityBase;
 
-    invoke-static {v1}, Lcom/android/camera/ui/z0;->b(Landroid/app/Activity;)Lcom/android/camera/ui/z0;
+    invoke-static {v1}, Lcom/android/camera/ui/y0;->b(Landroid/app/Activity;)Lcom/android/camera/ui/y0;
 
     move-result-object v1
 
     iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->q:Landroid/view/MotionEvent;
 
-    invoke-virtual {v1, v2}, Lcom/android/camera/ui/z0;->d(Landroid/view/MotionEvent;)Z
+    invoke-virtual {v1, v2}, Lcom/android/camera/ui/y0;->d(Landroid/view/MotionEvent;)Z
 
-    :cond_29
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->q:Landroid/view/MotionEvent;
+
+    invoke-virtual {v1, v10}, Landroid/view/MotionEvent;->setAction(I)V
+
+    invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/android/camera/ActivityBase;
+
+    invoke-static {v1}, Lcom/android/camera/ui/y0;->b(Landroid/app/Activity;)Lcom/android/camera/ui/y0;
+
+    move-result-object v1
+
+    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->q:Landroid/view/MotionEvent;
+
+    invoke-virtual {v1, v2}, Lcom/android/camera/ui/y0;->d(Landroid/view/MotionEvent;)Z
+
+    :cond_2a
     :goto_d
     invoke-super/range {p0 .. p1}, Landroid/view/View;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
@@ -2435,449 +2445,447 @@
 
     return v0
 
-    :cond_2a
-    move-object/from16 v4, p1
-
-    iput-object v4, v0, Lcom/android/camera/ui/MotionDetectionView;->q:Landroid/view/MotionEvent;
-
-    invoke-static {}, LV3/f1;->a()LV3/f1;
-
-    iget v6, v3, Landroid/graphics/RectF;->left:F
-
-    iget v9, v3, Landroid/graphics/RectF;->top:F
-
-    iget v10, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
-
-    iget v11, v0, Lcom/android/camera/ui/MotionDetectionView;->l:F
-
-    invoke-static {v6, v9, v10, v11}, Lcom/android/camera/ui/MotionDetectionView;->g(FFFF)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_2b
-
-    move v3, v1
-
-    goto :goto_e
-
     :cond_2b
-    iget v6, v3, Landroid/graphics/RectF;->left:F
+    move-object/from16 v3, p1
 
-    iget v9, v3, Landroid/graphics/RectF;->bottom:F
+    iput-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->q:Landroid/view/MotionEvent;
 
-    iget v10, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
+    invoke-static {}, LX3/f1;->a()LX3/f1;
+
+    iget v5, v2, Landroid/graphics/RectF;->left:F
+
+    iget v8, v2, Landroid/graphics/RectF;->top:F
+
+    iget v9, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
 
     iget v11, v0, Lcom/android/camera/ui/MotionDetectionView;->l:F
 
-    invoke-static {v6, v9, v10, v11}, Lcom/android/camera/ui/MotionDetectionView;->g(FFFF)Z
+    invoke-static {v5, v8, v9, v11}, Lcom/android/camera/ui/MotionDetectionView;->g(FFFF)Z
 
-    move-result v6
+    move-result v5
 
-    if-eqz v6, :cond_2c
+    if-eqz v5, :cond_2c
 
-    move v3, v2
+    move v2, v10
 
     goto :goto_e
 
     :cond_2c
-    iget v6, v3, Landroid/graphics/RectF;->right:F
+    iget v5, v2, Landroid/graphics/RectF;->left:F
 
-    iget v9, v3, Landroid/graphics/RectF;->top:F
+    iget v8, v2, Landroid/graphics/RectF;->bottom:F
 
-    iget v10, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
+    iget v9, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
 
     iget v11, v0, Lcom/android/camera/ui/MotionDetectionView;->l:F
 
-    invoke-static {v6, v9, v10, v11}, Lcom/android/camera/ui/MotionDetectionView;->g(FFFF)Z
+    invoke-static {v5, v8, v9, v11}, Lcom/android/camera/ui/MotionDetectionView;->g(FFFF)Z
 
-    move-result v6
+    move-result v5
 
-    if-eqz v6, :cond_2d
+    if-eqz v5, :cond_2d
 
-    const/4 v3, 0x4
+    move v2, v1
 
     goto :goto_e
 
     :cond_2d
-    iget v6, v3, Landroid/graphics/RectF;->right:F
+    iget v5, v2, Landroid/graphics/RectF;->right:F
 
-    iget v9, v3, Landroid/graphics/RectF;->bottom:F
+    iget v8, v2, Landroid/graphics/RectF;->top:F
 
-    iget v10, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
+    iget v9, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
 
     iget v11, v0, Lcom/android/camera/ui/MotionDetectionView;->l:F
 
-    invoke-static {v6, v9, v10, v11}, Lcom/android/camera/ui/MotionDetectionView;->g(FFFF)Z
+    invoke-static {v5, v8, v9, v11}, Lcom/android/camera/ui/MotionDetectionView;->g(FFFF)Z
 
-    move-result v6
+    move-result v5
 
-    if-eqz v6, :cond_2e
+    if-eqz v5, :cond_2e
 
-    const/4 v3, 0x3
+    const/4 v2, 0x4
 
     goto :goto_e
 
     :cond_2e
-    iget v6, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
+    iget v5, v2, Landroid/graphics/RectF;->right:F
 
-    iget v9, v0, Lcom/android/camera/ui/MotionDetectionView;->l:F
+    iget v8, v2, Landroid/graphics/RectF;->bottom:F
 
-    invoke-virtual {v3, v6, v9}, Landroid/graphics/RectF;->contains(FF)Z
+    iget v9, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
 
-    move-result v3
+    iget v11, v0, Lcom/android/camera/ui/MotionDetectionView;->l:F
 
-    if-eqz v3, :cond_2f
+    invoke-static {v5, v8, v9, v11}, Lcom/android/camera/ui/MotionDetectionView;->g(FFFF)Z
 
-    const/4 v3, 0x5
+    move-result v5
+
+    if-eqz v5, :cond_2f
+
+    const/4 v2, 0x3
 
     goto :goto_e
 
     :cond_2f
-    move v3, v5
+    iget v5, v0, Lcom/android/camera/ui/MotionDetectionView;->k:F
 
-    :goto_e
-    iput v3, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
+    iget v8, v0, Lcom/android/camera/ui/MotionDetectionView;->l:F
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getX()F
+    invoke-virtual {v2, v5, v8}, Landroid/graphics/RectF;->contains(FF)Z
 
-    move-result v3
+    move-result v2
 
-    iput v3, v0, Lcom/android/camera/ui/MotionDetectionView;->o:F
+    if-eqz v2, :cond_30
 
-    iput v3, v0, Lcom/android/camera/ui/MotionDetectionView;->m:F
+    const/4 v2, 0x5
 
-    invoke-virtual/range {p1 .. p1}, Landroid/view/MotionEvent;->getY()F
-
-    move-result v3
-
-    iput v3, v0, Lcom/android/camera/ui/MotionDetectionView;->p:F
-
-    iput v3, v0, Lcom/android/camera/ui/MotionDetectionView;->n:F
-
-    iget v3, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
-
-    const/4 v4, 0x5
-
-    if-eq v3, v4, :cond_30
-
-    if-eq v3, v1, :cond_30
-
-    if-eq v3, v2, :cond_30
-
-    const/4 v4, 0x4
-
-    if-eq v3, v4, :cond_30
-
-    const/4 v4, 0x3
-
-    if-ne v3, v4, :cond_31
+    goto :goto_e
 
     :cond_30
-    invoke-static {}, LV3/h1;->impl()Ljava/util/Optional;
+    move v2, v4
 
-    move-result-object v3
+    :goto_e
+    iput v2, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
 
-    new-instance v4, LA/n;
+    invoke-virtual {v3}, Landroid/view/MotionEvent;->getX()F
 
-    invoke-direct {v4, v1}, LA/n;-><init>(I)V
+    move-result v2
 
-    invoke-virtual {v3, v4}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+    iput v2, v0, Lcom/android/camera/ui/MotionDetectionView;->o:F
 
-    move-result-object v3
+    iput v2, v0, Lcom/android/camera/ui/MotionDetectionView;->m:F
 
-    sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    invoke-virtual {v3}, Landroid/view/MotionEvent;->getY()F
 
-    invoke-virtual {v3, v4}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result v2
 
-    move-result-object v3
+    iput v2, v0, Lcom/android/camera/ui/MotionDetectionView;->p:F
 
-    check-cast v3, Ljava/lang/Boolean;
+    iput v2, v0, Lcom/android/camera/ui/MotionDetectionView;->n:F
 
-    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+    iget v2, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
 
-    move-result v3
+    const/4 v3, 0x5
 
-    if-eqz v3, :cond_32
+    if-eq v2, v3, :cond_31
+
+    if-eq v2, v10, :cond_31
+
+    if-eq v2, v1, :cond_31
+
+    const/4 v5, 0x4
+
+    if-eq v2, v5, :cond_31
+
+    const/4 v5, 0x3
+
+    if-ne v2, v5, :cond_3d
 
     :cond_31
-    return v5
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
+
+    move-result-object v2
+
+    new-instance v3, LC/X0;
+
+    invoke-direct {v3, v4}, LC/X0;-><init>(I)V
+
+    invoke-virtual {v2, v3}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object v2
+
+    sget-object v3, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-virtual {v2, v3}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Boolean;
+
+    invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v2
+
+    if-eqz v2, :cond_32
+
+    goto/16 :goto_10
 
     :cond_32
-    new-instance v3, Ljava/lang/StringBuilder;
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v4, "onAnimationUpdate   mCurrentPosition = "
+    const-string v3, "onAnimationUpdate   mCurrentPosition = "
 
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v4, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
-
-    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    new-array v4, v5, [Ljava/lang/Object;
-
-    const-string v5, "MotionDetectionView"
-
-    invoke-static {v5, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     iget v3, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
 
-    if-eq v3, v1, :cond_33
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    if-eq v3, v2, :cond_33
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    const/4 v4, 0x3
+    move-result-object v2
 
-    if-eq v3, v4, :cond_33
+    new-array v3, v4, [Ljava/lang/Object;
 
-    const/4 v4, 0x4
+    const-string v4, "MotionDetectionView"
 
-    if-eq v3, v4, :cond_33
+    invoke-static {v4, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget v2, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
+
+    if-eq v2, v10, :cond_33
+
+    if-eq v2, v1, :cond_33
+
+    const/4 v5, 0x3
+
+    if-eq v2, v5, :cond_33
+
+    const/4 v5, 0x4
+
+    if-eq v2, v5, :cond_33
 
     goto :goto_f
 
     :cond_33
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->Q:Landroid/animation/ValueAnimator;
+    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->Q:Landroid/animation/ValueAnimator;
 
-    invoke-static {v3}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
+    invoke-static {v2}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
 
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->Q:Landroid/animation/ValueAnimator;
+    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->Q:Landroid/animation/ValueAnimator;
 
-    if-nez v3, :cond_34
+    if-nez v2, :cond_34
 
-    new-array v3, v2, [F
+    new-array v2, v1, [F
 
-    fill-array-data v3, :array_5
-
-    invoke-static {v3}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    move-result-object v3
-
-    iput-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->Q:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v3, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->Q:Landroid/animation/ValueAnimator;
-
-    new-instance v4, Lij/j;
-
-    invoke-direct {v4}, Lij/j;-><init>()V
-
-    invoke-virtual {v3, v4}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->Q:Landroid/animation/ValueAnimator;
-
-    new-instance v4, Lcom/android/camera/ui/Z;
-
-    invoke-direct {v4, v0}, Lcom/android/camera/ui/Z;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
-
-    invoke-virtual {v3, v4}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    :cond_34
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->Q:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v3}, Landroid/animation/ValueAnimator;->start()V
-
-    :goto_f
-    iget v3, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
-
-    if-eq v3, v1, :cond_3b
-
-    if-eq v3, v2, :cond_39
-
-    const/4 v4, 0x3
-
-    if-eq v3, v4, :cond_37
-
-    const/4 v4, 0x4
-
-    if-eq v3, v4, :cond_35
-
-    goto/16 :goto_10
-
-    :cond_35
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->w:Landroid/animation/ValueAnimator;
-
-    invoke-static {v3}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
-
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->w:Landroid/animation/ValueAnimator;
-
-    if-nez v3, :cond_36
-
-    new-array v2, v2, [F
-
-    fill-array-data v2, :array_6
+    fill-array-data v2, :array_5
 
     invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
     move-result-object v2
 
-    iput-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->w:Landroid/animation/ValueAnimator;
+    iput-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->Q:Landroid/animation/ValueAnimator;
 
-    invoke-virtual {v2, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    invoke-virtual {v2, v6, v7}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->w:Landroid/animation/ValueAnimator;
+    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->Q:Landroid/animation/ValueAnimator;
 
-    new-instance v3, Lij/j;
+    new-instance v3, Lmj/j;
 
-    invoke-direct {v3}, Lij/j;-><init>()V
+    invoke-direct {v3}, Lmj/j;-><init>()V
 
     invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->w:Landroid/animation/ValueAnimator;
+    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->Q:Landroid/animation/ValueAnimator;
 
-    new-instance v3, Lcom/android/camera/ui/d0;
+    new-instance v3, Lcom/android/camera/ui/Z;
 
-    invoke-direct {v3, v0}, Lcom/android/camera/ui/d0;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+    invoke-direct {v3, v0}, Lcom/android/camera/ui/Z;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
 
     invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    :cond_34
+    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->Q:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v2}, Landroid/animation/ValueAnimator;->start()V
+
+    :goto_f
+    iget v2, v0, Lcom/android/camera/ui/MotionDetectionView;->r:I
+
+    if-eq v2, v10, :cond_3b
+
+    if-eq v2, v1, :cond_39
+
+    const/4 v5, 0x3
+
+    if-eq v2, v5, :cond_37
+
+    const/4 v5, 0x4
+
+    if-eq v2, v5, :cond_35
+
+    return v10
+
+    :cond_35
+    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->w:Landroid/animation/ValueAnimator;
+
+    invoke-static {v2}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
+
+    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->w:Landroid/animation/ValueAnimator;
+
+    if-nez v2, :cond_36
+
+    new-array v1, v1, [F
+
+    fill-array-data v1, :array_6
+
+    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->w:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {v1, v6, v7}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->w:Landroid/animation/ValueAnimator;
+
+    new-instance v2, Lmj/j;
+
+    invoke-direct {v2}, Lmj/j;-><init>()V
+
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->w:Landroid/animation/ValueAnimator;
+
+    new-instance v2, Lcom/android/camera/ui/d0;
+
+    invoke-direct {v2, v0}, Lcom/android/camera/ui/d0;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     :cond_36
     iget-object v0, v0, Lcom/android/camera/ui/MotionDetectionView;->w:Landroid/animation/ValueAnimator;
 
     invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
 
-    goto/16 :goto_10
+    return v10
 
     :cond_37
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->y:Landroid/animation/ValueAnimator;
+    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->y:Landroid/animation/ValueAnimator;
 
-    invoke-static {v3}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
-
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->y:Landroid/animation/ValueAnimator;
-
-    if-nez v3, :cond_38
-
-    new-array v2, v2, [F
-
-    fill-array-data v2, :array_7
-
-    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    move-result-object v2
-
-    iput-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->y:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v2, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    invoke-static {v2}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
 
     iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->y:Landroid/animation/ValueAnimator;
 
-    new-instance v3, Lij/j;
+    if-nez v2, :cond_38
 
-    invoke-direct {v3}, Lij/j;-><init>()V
+    new-array v1, v1, [F
 
-    invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    fill-array-data v1, :array_7
 
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->y:Landroid/animation/ValueAnimator;
+    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
-    new-instance v3, Lcom/android/camera/ui/e0;
+    move-result-object v1
 
-    invoke-direct {v3, v0}, Lcom/android/camera/ui/e0;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+    iput-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->y:Landroid/animation/ValueAnimator;
 
-    invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {v1, v6, v7}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->y:Landroid/animation/ValueAnimator;
+
+    new-instance v2, Lmj/j;
+
+    invoke-direct {v2}, Lmj/j;-><init>()V
+
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->y:Landroid/animation/ValueAnimator;
+
+    new-instance v2, Lcom/android/camera/ui/e0;
+
+    invoke-direct {v2, v0}, Lcom/android/camera/ui/e0;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     :cond_38
     iget-object v0, v0, Lcom/android/camera/ui/MotionDetectionView;->y:Landroid/animation/ValueAnimator;
 
     invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
 
-    goto :goto_10
+    return v10
 
     :cond_39
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->x:Landroid/animation/ValueAnimator;
+    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->x:Landroid/animation/ValueAnimator;
 
-    invoke-static {v3}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
-
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->x:Landroid/animation/ValueAnimator;
-
-    if-nez v3, :cond_3a
-
-    new-array v2, v2, [F
-
-    fill-array-data v2, :array_8
-
-    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    move-result-object v2
-
-    iput-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->x:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v2, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    invoke-static {v2}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
 
     iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->x:Landroid/animation/ValueAnimator;
 
-    new-instance v3, Lij/j;
+    if-nez v2, :cond_3a
 
-    invoke-direct {v3}, Lij/j;-><init>()V
+    new-array v1, v1, [F
 
-    invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    fill-array-data v1, :array_8
 
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->x:Landroid/animation/ValueAnimator;
+    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
-    new-instance v3, Lcom/android/camera/ui/c0;
+    move-result-object v1
 
-    invoke-direct {v3, v0}, Lcom/android/camera/ui/c0;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+    iput-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->x:Landroid/animation/ValueAnimator;
 
-    invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {v1, v6, v7}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->x:Landroid/animation/ValueAnimator;
+
+    new-instance v2, Lmj/j;
+
+    invoke-direct {v2}, Lmj/j;-><init>()V
+
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->x:Landroid/animation/ValueAnimator;
+
+    new-instance v2, Lcom/android/camera/ui/c0;
+
+    invoke-direct {v2, v0}, Lcom/android/camera/ui/c0;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     :cond_3a
     iget-object v0, v0, Lcom/android/camera/ui/MotionDetectionView;->x:Landroid/animation/ValueAnimator;
 
     invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
 
-    goto :goto_10
+    return v10
 
     :cond_3b
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->u:Landroid/animation/ValueAnimator;
+    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->u:Landroid/animation/ValueAnimator;
 
-    invoke-static {v3}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
-
-    iget-object v3, v0, Lcom/android/camera/ui/MotionDetectionView;->u:Landroid/animation/ValueAnimator;
-
-    if-nez v3, :cond_3c
-
-    new-array v2, v2, [F
-
-    fill-array-data v2, :array_9
-
-    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    move-result-object v2
-
-    iput-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->u:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {v2, v7, v8}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    invoke-static {v2}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
 
     iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->u:Landroid/animation/ValueAnimator;
 
-    new-instance v3, Lij/j;
+    if-nez v2, :cond_3c
 
-    invoke-direct {v3}, Lij/j;-><init>()V
+    new-array v1, v1, [F
 
-    invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    fill-array-data v1, :array_9
 
-    iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->u:Landroid/animation/ValueAnimator;
+    invoke-static {v1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
-    new-instance v3, Lcom/android/camera/ui/b0;
+    move-result-object v1
 
-    invoke-direct {v3, v0}, Lcom/android/camera/ui/b0;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+    iput-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->u:Landroid/animation/ValueAnimator;
 
-    invoke-virtual {v2, v3}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {v1, v6, v7}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->u:Landroid/animation/ValueAnimator;
+
+    new-instance v2, Lmj/j;
+
+    invoke-direct {v2}, Lmj/j;-><init>()V
+
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    iget-object v1, v0, Lcom/android/camera/ui/MotionDetectionView;->u:Landroid/animation/ValueAnimator;
+
+    new-instance v2, Lcom/android/camera/ui/b0;
+
+    invoke-direct {v2, v0}, Lcom/android/camera/ui/b0;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     :cond_3c
     iget-object v0, v0, Lcom/android/camera/ui/MotionDetectionView;->u:Landroid/animation/ValueAnimator;
 
     invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
 
-    :goto_10
-    return v1
+    return v10
 
     :cond_3d
-    :goto_11
-    return v5
+    :goto_10
+    return v4
 
     nop
 
@@ -2945,7 +2953,7 @@
 .method public setMotionDetectionRectListener(Lcom/android/camera/ui/MotionDetectionView$a;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->i0:Lcom/android/camera/ui/MotionDetectionView$a;
+    iput-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->h0:Lcom/android/camera/ui/MotionDetectionView$a;
 
     return-void
 .end method

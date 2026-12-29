@@ -182,7 +182,7 @@
     .line 3
     iput p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mCurrentPosition:I
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
@@ -199,7 +199,6 @@
 
     iput p1, p0, Landroidx/recyclerview/widget/LinearLayoutManager$LayoutState;->mCurrentPosition:I
 
-    :goto_0
     return-void
 .end method
 
@@ -218,12 +217,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -272,7 +270,7 @@
 
     const-string v1, "LLM#LayoutState"
 
-    invoke-static {v0, v1, p0}, LA/N;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {v0, v1, p0}, LC/T1;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     return-void
 .end method
@@ -372,13 +370,13 @@
     :cond_1
     if-ge v5, v2, :cond_3
 
-    move-object v1, v4
-
     if-nez v5, :cond_2
 
-    goto :goto_2
+    return-object v4
 
     :cond_2
+    move-object v1, v4
+
     move v2, v5
 
     :cond_3
@@ -388,6 +386,5 @@
     goto :goto_0
 
     :cond_4
-    :goto_2
     return-object v1
 .end method

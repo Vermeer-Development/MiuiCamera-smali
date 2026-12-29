@@ -87,7 +87,7 @@
 
     iput p1, p0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->i:I
 
-    invoke-static {}, Li4/c;->a()Ljava/util/ArrayList;
+    invoke-static {}, Lk4/b;->a()Ljava/util/ArrayList;
 
     move-result-object p1
 
@@ -120,13 +120,13 @@
 
     move-result-object v2
 
-    check-cast v2, Li4/b;
+    check-cast v2, Lk4/a;
 
     invoke-static {}, Lcom/android/camera/data/data/s;->u()Ljava/lang/String;
 
     move-result-object v3
 
-    iget-object v2, v2, Li4/b;->d:Ljava/lang/String;
+    iget-object v2, v2, Lk4/a;->d:Ljava/lang/String;
 
     invoke-static {v3, v2}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
@@ -163,21 +163,21 @@
 
     move-result-object v2
 
-    check-cast v2, Li4/b;
+    check-cast v2, Lk4/a;
 
-    iget-object v2, v2, Li4/b;->d:Ljava/lang/String;
+    iget-object v2, v2, Lk4/a;->d:Ljava/lang/String;
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Lea/a;->f()Lea/a;
+    invoke-virtual {v3}, Lga/a;->f()Lga/a;
 
     const-string v4, "pref_shutter_button_type_key"
 
-    invoke-virtual {v3, v4, v2}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    invoke-virtual {v3, v4, v2}, Lga/a;->q(Ljava/lang/String;Ljava/lang/String;)Lga/a;
 
-    invoke-virtual {v3}, Lea/a;->b()V
+    invoke-virtual {v3}, Lga/a;->b()V
 
     iget v2, p0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->d:I
 
@@ -189,9 +189,9 @@
 
     move-result-object p1
 
-    check-cast p1, Li4/b;
+    check-cast p1, Lk4/a;
 
-    iget-object p1, p1, Li4/b;->d:Ljava/lang/String;
+    iget-object p1, p1, Lk4/a;->d:Ljava/lang/String;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -307,23 +307,22 @@
 
     const-string p3, "click"
 
-    invoke-static {p0, p1, p3, p2}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1, p3, p2}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_3
+    return-void
 
     :cond_6
     invoke-static {}, Lcom/android/camera/data/data/s;->u()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-static {p1, p0}, LG4/a;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p0}, LI4/a;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    goto :goto_3
+    return-void
 
     :cond_7
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
 
-    :goto_3
     return-void
 
     :pswitch_data_0
@@ -354,7 +353,7 @@
 
     add-int/lit8 v0, v0, -0x1
 
-    sget-object v1, Li4/c;->a:[Ljava/lang/String;
+    sget-object v1, Lk4/b;->a:[Ljava/lang/String;
 
     const/4 v2, 0x0
 
@@ -381,7 +380,7 @@
 
     move-result-object p1
 
-    invoke-static {v4, p1}, Lcom/android/camera/data/data/s;->v0(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v4, p1}, Lcom/android/camera/data/data/s;->w0(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_1
 
@@ -392,7 +391,7 @@
 
     :cond_1
     :goto_1
-    invoke-static {}, Li4/c;->a()Ljava/util/ArrayList;
+    invoke-static {}, Lk4/b;->a()Ljava/util/ArrayList;
 
     move-result-object p1
 
@@ -444,17 +443,17 @@
 
     move-result-object v2
 
-    check-cast v2, Li4/b;
+    check-cast v2, Lk4/a;
 
     iget-object v3, p1, Lcom/android/camera/shutterstyle/CustomShutterAdapter$ViewHolder;->a:Landroid/widget/TextView;
 
-    iget v4, v2, Li4/b;->c:I
+    iget v4, v2, Lk4/a;->c:I
 
     invoke-virtual {v3, v4}, Landroid/widget/TextView;->setText(I)V
 
     iget-object v3, p1, Lcom/android/camera/shutterstyle/CustomShutterAdapter$ViewHolder;->b:Landroid/widget/ImageView;
 
-    iget-object v4, v2, Li4/b;->b:Ljava/lang/String;
+    iget-object v4, v2, Lk4/a;->b:Ljava/lang/String;
 
     if-eqz v4, :cond_0
 
@@ -481,7 +480,7 @@
     goto :goto_0
 
     :cond_0
-    iget v4, v2, Li4/b;->a:I
+    iget v4, v2, Lk4/a;->a:I
 
     invoke-virtual {v3, v4}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -534,7 +533,7 @@
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setTag(Ljava/lang/Object;)V
 
-    iget-object p2, v2, Li4/b;->d:Ljava/lang/String;
+    iget-object p2, v2, Lk4/a;->d:Ljava/lang/String;
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -625,13 +624,12 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    goto :goto_6
+    return-void
 
     :cond_7
     :goto_5
     invoke-virtual {p1, v6}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    :goto_6
     return-void
 
     nop
@@ -672,7 +670,7 @@
 
     move-result-object v1
 
-    check-cast v1, Li4/b;
+    check-cast v1, Lk4/a;
 
     const/4 v2, 0x0
 
@@ -688,35 +686,35 @@
 
     if-ne v3, v5, :cond_0
 
-    const p1, 0x7f141129
+    const p1, 0x7f1412b8
 
     invoke-virtual {v4, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v5
 
-    const p1, 0x7f1407f1
+    const p1, 0x7f1408bb
 
     invoke-virtual {v4, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v7
 
-    new-instance v8, Li4/a;
+    new-instance v8, Lcom/android/camera2/compat/theme/custom/mm/manually/G;
 
-    const/4 p1, 0x0
+    const/4 p1, 0x2
 
-    invoke-direct {v8, p0, v0, p1}, Li4/a;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v8, p0, v0, p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/G;-><init>(Ljava/lang/Object;II)V
 
-    const p1, 0x7f140599
+    const p1, 0x7f1405e2
 
     invoke-virtual {v4, p1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v11
 
-    new-instance v12, LF0/d;
+    new-instance v12, LC/I0;
 
-    const/4 p1, 0x3
+    const/4 p1, 0x2
 
-    invoke-direct {v12, p1}, LF0/d;-><init>(I)V
+    invoke-direct {v12, p1}, LC/I0;-><init>(I)V
 
     const/4 v10, 0x0
 
@@ -724,24 +722,24 @@
 
     const/4 v9, 0x0
 
-    invoke-static/range {v4 .. v12}, Ljc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
+    invoke-static/range {v4 .. v12}, Llc/u;->b(Landroid/content/Context;Ljava/lang/String;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/CharSequence;Ljava/lang/Runnable;Ljava/lang/String;Ljava/lang/Runnable;)Lmiuix/appcompat/app/AlertDialog;
 
     move-result-object p1
 
     iput-object p1, p0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->h:Lmiuix/appcompat/app/AlertDialog;
 
-    new-instance v0, LA/r;
+    new-instance v0, LI1/c;
 
-    const/4 v1, 0x2
+    const/4 v1, 0x1
 
-    invoke-direct {v0, p0, v1}, LA/r;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, v1, p0}, LI1/c;-><init>(ILandroid/view/View$OnClickListener;)V
 
     invoke-virtual {p1, v0}, Landroid/app/Dialog;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
 
     return-void
 
     :cond_0
-    iget-object v3, v1, Li4/b;->d:Ljava/lang/String;
+    iget-object v3, v1, Lk4/a;->d:Ljava/lang/String;
 
     const-string v5, "custom_shutter_more"
 
@@ -775,34 +773,36 @@
 
     move-result-object p1
 
-    const v0, 0x7f141128
+    const v0, 0x7f1412b7
 
     invoke-virtual {p0, v0, p1}, Landroid/content/res/Resources;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {v4, p0, v2}, LA/g4;->d(Landroid/content/Context;Ljava/lang/String;Z)V
+    invoke-static {v4, p0, v2}, LC/E3;->e(Landroid/content/Context;Ljava/lang/String;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->c:Landroidx/activity/result/ActivityResultLauncher;
 
     :try_start_0
-    new-instance p1, LV1/G;
+    new-instance p1, Lcom/android/camera/features/mode/cinematic/i;
 
-    const/16 v0, 0x1b
+    const/16 v0, 0x19
 
-    invoke-direct {p1, v0}, LV1/G;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
 
-    invoke-static {p0, p1}, Ljc/a;->d(Landroidx/activity/result/ActivityResultLauncher;LV1/G;)V
+    invoke-static {p0, p1}, Llc/a;->d(Landroidx/activity/result/ActivityResultLauncher;Lcom/android/camera/features/mode/cinematic/i;)V
     :try_end_0
     .catch Landroid/content/ActivityNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -830,12 +830,11 @@
 
     move-result-object p0
 
-    sget p1, Lf3/f;->toast_handle_not_found:I
+    sget p1, Lh3/f;->toast_handle_not_found:I
 
-    invoke-static {p0, p1, v2}, LA/g4;->c(Landroid/content/Context;IZ)V
+    invoke-static {p0, p1, v2}, LC/E3;->c(Landroid/content/Context;IZ)V
 
-    :goto_0
-    return-void
+    goto :goto_2
 
     :cond_2
     iget p1, p0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->d:I
@@ -877,7 +876,7 @@
 
     invoke-static {v3, p1, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_4
     invoke-virtual {p0}, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->e()I
@@ -902,7 +901,7 @@
 
     mul-int/2addr p1, v3
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_5
     iget-object v3, p0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->g:Landroidx/recyclerview/widget/RecyclerView;
@@ -933,19 +932,20 @@
 
     add-int/2addr p1, v3
 
-    :goto_1
+    :goto_0
     iget-object v3, p0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->g:Landroidx/recyclerview/widget/RecyclerView;
 
     invoke-virtual {v3, p1, v2}, Landroidx/recyclerview/widget/RecyclerView;->smoothScrollBy(II)V
 
-    :goto_2
+    :goto_1
     iget-object p0, p0, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->f:Lcom/android/camera/shutterstyle/CustomShutterAdapter$a;
 
     if-eqz p0, :cond_6
 
-    invoke-interface {p0, v0, v1, v4}, Lcom/android/camera/shutterstyle/CustomShutterAdapter$a;->m5(ILi4/b;Z)V
+    invoke-interface {p0, v0, v1, v4}, Lcom/android/camera/shutterstyle/CustomShutterAdapter$a;->M0(ILk4/a;Z)V
 
     :cond_6
+    :goto_2
     return-void
 .end method
 
@@ -976,7 +976,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {p1}, LM/i;->e(Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->e(Landroid/view/View;)V
 
     :cond_0
     new-instance p0, Lcom/android/camera/shutterstyle/CustomShutterAdapter$ViewHolder;
@@ -1023,9 +1023,9 @@
 
     iput-object p1, p0, Lcom/android/camera/shutterstyle/CustomShutterAdapter$ViewHolder;->d:Landroid/widget/ImageView;
 
-    sget-object p2, Lc4/h;->a:Lc4/i;
+    sget-object p2, Le4/h;->a:Le4/i;
 
-    invoke-interface {p2}, Lc4/i;->k()I
+    invoke-interface {p2}, Le4/i;->k()I
 
     move-result p2
 

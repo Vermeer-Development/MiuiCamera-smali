@@ -134,7 +134,7 @@
 
     if-ne v0, v1, :cond_0
 
-    goto :goto_0
+    return v1
 
     .line 2
     :cond_0
@@ -144,10 +144,9 @@
 
     aget-byte p0, p0, v0
 
-    and-int/lit16 v1, p0, 0xff
+    and-int/lit16 p0, p0, 0xff
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method public read([B)I

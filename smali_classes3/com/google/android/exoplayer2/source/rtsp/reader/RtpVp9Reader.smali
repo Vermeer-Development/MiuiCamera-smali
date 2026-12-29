@@ -342,7 +342,7 @@
 
     if-eqz v3, :cond_0
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->peekUnsignedByte()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->peekUnsignedByte()I
 
     move-result v3
 
@@ -413,7 +413,7 @@
     iput-boolean v4, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpVp9Reader;->reportedOutputFormat:Z
 
     :cond_3
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
+    invoke-virtual {v1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->bytesLeft()I
 
     move-result v3
 
@@ -435,18 +435,16 @@
 
     cmp-long v1, v3, v6
 
-    move-wide/from16 v3, p2
+    move-wide/from16 v12, p2
 
     if-nez v1, :cond_4
 
-    iput-wide v3, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpVp9Reader;->firstReceivedTimestamp:J
+    iput-wide v12, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpVp9Reader;->firstReceivedTimestamp:J
 
     :cond_4
     iget-wide v10, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpVp9Reader;->startTimeOffsetUs:J
 
     iget-wide v14, v0, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpVp9Reader;->firstReceivedTimestamp:J
-
-    move-wide/from16 v12, p2
 
     invoke-static/range {v10 .. v15}, Lcom/google/android/exoplayer2/source/rtsp/reader/RtpVp9Reader;->toSampleUs(JJJ)J
 

@@ -29,7 +29,7 @@
         "byteCount",
         "([BII)I",
         "available",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "",

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LVg/f;
+.implements LYg/g;
 
 
 # annotations
@@ -22,7 +22,7 @@
         "Ljava/lang/Object;",
         ">",
         "Ljava/lang/Object;",
-        "LVg/f;"
+        "LYg/g;"
     }
 .end annotation
 
@@ -33,9 +33,9 @@
     d2 = {
         "T",
         "it",
-        "Lkf/A;",
+        "Lnf/x;",
         "emit",
-        "(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;",
         "<anonymous>"
     }
     k = 0x3
@@ -48,10 +48,10 @@
 
 
 # instance fields
-.field final synthetic $$this$callbackFlow:LUg/x;
+.field final synthetic $$this$callbackFlow:LXg/v;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LUg/x<",
+            "LXg/v<",
             "TT;>;"
         }
     .end annotation
@@ -59,17 +59,17 @@
 
 
 # direct methods
-.method public constructor <init>(LUg/x;)V
+.method public constructor <init>(LXg/v;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LUg/x<",
+            "LXg/v<",
             "-TT;>;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/lifecycle/FlowExtKt$flowWithLifecycle$1$1$1;->$$this$callbackFlow:LUg/x;
+    iput-object p1, p0, Landroidx/lifecycle/FlowExtKt$flowWithLifecycle$1$1$1;->$$this$callbackFlow:LXg/v;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -78,33 +78,33 @@
 
 
 # virtual methods
-.method public final emit(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public final emit(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/lifecycle/FlowExtKt$flowWithLifecycle$1$1$1;->$$this$callbackFlow:LUg/x;
+    iget-object p0, p0, Landroidx/lifecycle/FlowExtKt$flowWithLifecycle$1$1$1;->$$this$callbackFlow:LXg/v;
 
-    invoke-interface {p0, p1, p2}, LUg/A;->y(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2}, LXg/y;->b(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

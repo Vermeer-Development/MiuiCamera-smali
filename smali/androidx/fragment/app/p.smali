@@ -3,34 +3,38 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroidx/core/util/Consumer;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Landroidx/fragment/app/FragmentManager;
+.field public final synthetic a:Landroidx/fragment/app/SpecialEffectsController;
+
+.field public final synthetic b:Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroidx/fragment/app/FragmentManager;)V
+.method public synthetic constructor <init>(Landroidx/fragment/app/SpecialEffectsController;Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/fragment/app/p;->a:Landroidx/fragment/app/FragmentManager;
+    iput-object p1, p0, Landroidx/fragment/app/p;->a:Landroidx/fragment/app/SpecialEffectsController;
+
+    iput-object p2, p0, Landroidx/fragment/app/p;->b:Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 0
+.method public final run()V
+    .locals 1
 
-    iget-object p0, p0, Landroidx/fragment/app/p;->a:Landroidx/fragment/app/FragmentManager;
+    iget-object v0, p0, Landroidx/fragment/app/p;->a:Landroidx/fragment/app/SpecialEffectsController;
 
-    check-cast p1, Landroidx/core/app/PictureInPictureModeChangedInfo;
+    iget-object p0, p0, Landroidx/fragment/app/p;->b:Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;
 
-    invoke-static {p0, p1}, Landroidx/fragment/app/FragmentManager;->c(Landroidx/fragment/app/FragmentManager;Landroidx/core/app/PictureInPictureModeChangedInfo;)V
+    invoke-static {v0, p0}, Landroidx/fragment/app/SpecialEffectsController;->a(Landroidx/fragment/app/SpecialEffectsController;Landroidx/fragment/app/SpecialEffectsController$FragmentStateManagerOperation;)V
 
     return-void
 .end method

@@ -199,7 +199,7 @@
 
     move-result-wide p0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     iget p2, p2, Lcom/google/android/exoplayer2/source/MediaPeriodId;->nextAdGroupIndex:I
@@ -208,7 +208,6 @@
 
     move-result-wide p0
 
-    :goto_0
     return-wide p0
 .end method
 
@@ -393,7 +392,7 @@
 
     move-result-wide p0
 
-    goto :goto_0
+    return-wide p0
 
     .line 14
     :cond_0
@@ -403,7 +402,6 @@
 
     move-result-wide p0
 
-    :goto_0
     return-wide p0
 .end method
 

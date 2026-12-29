@@ -27,7 +27,7 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget v0, LCh/a$c;->state_first_v:I
+    sget v0, LGh/a$c;->state_first_v:I
 
     filled-new-array {v0}, [I
 
@@ -35,7 +35,7 @@
 
     sput-object v0, Lmiuix/internal/widget/GroupButton;->n:[I
 
-    sget v0, LCh/a$c;->state_middle_v:I
+    sget v0, LGh/a$c;->state_middle_v:I
 
     filled-new-array {v0}, [I
 
@@ -43,7 +43,7 @@
 
     sput-object v0, Lmiuix/internal/widget/GroupButton;->o:[I
 
-    sget v0, LCh/a$c;->state_last_v:I
+    sget v0, LGh/a$c;->state_last_v:I
 
     filled-new-array {v0}, [I
 
@@ -51,7 +51,7 @@
 
     sput-object v0, Lmiuix/internal/widget/GroupButton;->p:[I
 
-    sget v0, LCh/a$c;->state_first_h:I
+    sget v0, LGh/a$c;->state_first_h:I
 
     filled-new-array {v0}, [I
 
@@ -59,7 +59,7 @@
 
     sput-object v0, Lmiuix/internal/widget/GroupButton;->q:[I
 
-    sget v0, LCh/a$c;->state_middle_h:I
+    sget v0, LGh/a$c;->state_middle_h:I
 
     filled-new-array {v0}, [I
 
@@ -67,7 +67,7 @@
 
     sput-object v0, Lmiuix/internal/widget/GroupButton;->r:[I
 
-    sget v0, LCh/a$c;->state_last_h:I
+    sget v0, LGh/a$c;->state_last_h:I
 
     filled-new-array {v0}, [I
 
@@ -75,7 +75,7 @@
 
     sput-object v0, Lmiuix/internal/widget/GroupButton;->s:[I
 
-    sget v0, LCh/a$c;->state_single_h:I
+    sget v0, LGh/a$c;->state_single_h:I
 
     filled-new-array {v0}, [I
 
@@ -104,7 +104,7 @@
     invoke-direct {p0, p1, p2, p3}, Lmiuix/appcompat/widget/Button;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 3
-    sget-object v0, LCh/a$m;->GroupButton:[I
+    sget-object v0, LGh/a$m;->GroupButton:[I
 
     const/4 v1, 0x0
 
@@ -114,7 +114,7 @@
 
     .line 4
     :try_start_0
-    sget p2, LCh/a$m;->GroupButton_primaryButton:I
+    sget p2, LGh/a$m;->GroupButton_primaryButton:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
@@ -259,7 +259,7 @@
 
     invoke-static {p0, p1}, Landroid/view/View;->mergeDrawableStates([I[I)[I
 
-    goto :goto_1
+    return-object p0
 
     :cond_5
     if-eqz v8, :cond_6
@@ -268,7 +268,7 @@
 
     invoke-static {p0, p1}, Landroid/view/View;->mergeDrawableStates([I[I)[I
 
-    goto :goto_1
+    return-object p0
 
     :cond_6
     sget-object p1, Lmiuix/internal/widget/GroupButton;->o:[I
@@ -276,7 +276,6 @@
     invoke-static {p0, p1}, Landroid/view/View;->mergeDrawableStates([I[I)[I
 
     :cond_7
-    :goto_1
     return-object p0
 
     :cond_8
@@ -294,7 +293,7 @@
 
     invoke-static {p0, v0}, Landroid/view/View;->mergeDrawableStates([I[I)[I
 
-    goto :goto_3
+    return-object p0
 
     :cond_9
     sget-object p1, Lmiuix/internal/widget/GroupButton;->q:[I
@@ -310,29 +309,28 @@
     :cond_a
     invoke-static {p0, p1}, Landroid/view/View;->mergeDrawableStates([I[I)[I
 
-    goto :goto_3
+    return-object p0
 
     :cond_b
     if-eqz v8, :cond_d
 
     if-eqz v1, :cond_c
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_c
     move-object p1, v0
 
-    :goto_2
+    :goto_1
     invoke-static {p0, p1}, Landroid/view/View;->mergeDrawableStates([I[I)[I
 
-    goto :goto_3
+    return-object p0
 
     :cond_d
     sget-object p1, Lmiuix/internal/widget/GroupButton;->r:[I
 
     invoke-static {p0, p1}, Landroid/view/View;->mergeDrawableStates([I[I)[I
 
-    :goto_3
     return-object p0
 
     :cond_e

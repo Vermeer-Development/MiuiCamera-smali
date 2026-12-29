@@ -228,7 +228,7 @@
 .end method
 
 .method private constructor <init>(Landroid/content/Context;Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Lcom/bumptech/glide/request/BaseRequestOptions;IILcom/bumptech/glide/Priority;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Ljava/util/List;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/load/engine/Engine;Lcom/bumptech/glide/request/transition/TransitionFactory;Ljava/util/concurrent/Executor;)V
-    .locals 3
+    .locals 1
     .param p3    # Ljava/lang/Object;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -273,121 +273,91 @@
         }
     .end annotation
 
-    move-object v0, p0
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    sget-boolean v1, Lcom/bumptech/glide/request/SingleRequest;->IS_VERBOSE_LOGGABLE:Z
+    sget-boolean v0, Lcom/bumptech/glide/request/SingleRequest;->IS_VERBOSE_LOGGABLE:Z
 
-    if-eqz v1, :cond_0
+    if-eqz v0, :cond_0
 
     invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
 
-    move-result v1
+    move-result v0
 
-    invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-static {v0}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v0
 
     goto :goto_0
 
     :cond_0
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
     :goto_0
-    iput-object v1, v0, Lcom/bumptech/glide/request/SingleRequest;->tag:Ljava/lang/String;
+    iput-object v0, p0, Lcom/bumptech/glide/request/SingleRequest;->tag:Ljava/lang/String;
 
     invoke-static {}, Lcom/bumptech/glide/util/pool/StateVerifier;->newInstance()Lcom/bumptech/glide/util/pool/StateVerifier;
 
-    move-result-object v1
+    move-result-object v0
 
-    iput-object v1, v0, Lcom/bumptech/glide/request/SingleRequest;->stateVerifier:Lcom/bumptech/glide/util/pool/StateVerifier;
+    iput-object v0, p0, Lcom/bumptech/glide/request/SingleRequest;->stateVerifier:Lcom/bumptech/glide/util/pool/StateVerifier;
 
-    move-object v1, p3
+    iput-object p3, p0, Lcom/bumptech/glide/request/SingleRequest;->requestLock:Ljava/lang/Object;
 
-    iput-object v1, v0, Lcom/bumptech/glide/request/SingleRequest;->requestLock:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/bumptech/glide/request/SingleRequest;->context:Landroid/content/Context;
 
-    move-object v1, p1
+    iput-object p2, p0, Lcom/bumptech/glide/request/SingleRequest;->glideContext:Lcom/bumptech/glide/GlideContext;
 
-    iput-object v1, v0, Lcom/bumptech/glide/request/SingleRequest;->context:Landroid/content/Context;
+    iput-object p4, p0, Lcom/bumptech/glide/request/SingleRequest;->model:Ljava/lang/Object;
 
-    move-object v1, p2
+    iput-object p5, p0, Lcom/bumptech/glide/request/SingleRequest;->transcodeClass:Ljava/lang/Class;
 
-    iput-object v1, v0, Lcom/bumptech/glide/request/SingleRequest;->glideContext:Lcom/bumptech/glide/GlideContext;
+    iput-object p6, p0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
 
-    move-object v2, p4
+    iput p7, p0, Lcom/bumptech/glide/request/SingleRequest;->overrideWidth:I
 
-    iput-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->model:Ljava/lang/Object;
+    iput p8, p0, Lcom/bumptech/glide/request/SingleRequest;->overrideHeight:I
 
-    move-object v2, p5
+    iput-object p9, p0, Lcom/bumptech/glide/request/SingleRequest;->priority:Lcom/bumptech/glide/Priority;
 
-    iput-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->transcodeClass:Ljava/lang/Class;
+    iput-object p10, p0, Lcom/bumptech/glide/request/SingleRequest;->target:Lcom/bumptech/glide/request/target/Target;
 
-    move-object v2, p6
+    iput-object p11, p0, Lcom/bumptech/glide/request/SingleRequest;->targetListener:Lcom/bumptech/glide/request/RequestListener;
 
-    iput-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
+    iput-object p12, p0, Lcom/bumptech/glide/request/SingleRequest;->requestListeners:Ljava/util/List;
 
-    move v2, p7
+    iput-object p13, p0, Lcom/bumptech/glide/request/SingleRequest;->requestCoordinator:Lcom/bumptech/glide/request/RequestCoordinator;
 
-    iput v2, v0, Lcom/bumptech/glide/request/SingleRequest;->overrideWidth:I
+    iput-object p14, p0, Lcom/bumptech/glide/request/SingleRequest;->engine:Lcom/bumptech/glide/load/engine/Engine;
 
-    move v2, p8
+    move-object/from16 p1, p15
 
-    iput v2, v0, Lcom/bumptech/glide/request/SingleRequest;->overrideHeight:I
+    iput-object p1, p0, Lcom/bumptech/glide/request/SingleRequest;->animationFactory:Lcom/bumptech/glide/request/transition/TransitionFactory;
 
-    move-object v2, p9
+    move-object/from16 p1, p16
 
-    iput-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->priority:Lcom/bumptech/glide/Priority;
+    iput-object p1, p0, Lcom/bumptech/glide/request/SingleRequest;->callbackExecutor:Ljava/util/concurrent/Executor;
 
-    move-object v2, p10
+    sget-object p1, Lcom/bumptech/glide/request/SingleRequest$Status;->PENDING:Lcom/bumptech/glide/request/SingleRequest$Status;
 
-    iput-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->target:Lcom/bumptech/glide/request/target/Target;
+    iput-object p1, p0, Lcom/bumptech/glide/request/SingleRequest;->status:Lcom/bumptech/glide/request/SingleRequest$Status;
 
-    move-object v2, p11
+    iget-object p1, p0, Lcom/bumptech/glide/request/SingleRequest;->requestOrigin:Ljava/lang/RuntimeException;
 
-    iput-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->targetListener:Lcom/bumptech/glide/request/RequestListener;
-
-    move-object v2, p12
-
-    iput-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->requestListeners:Ljava/util/List;
-
-    move-object/from16 v2, p13
-
-    iput-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->requestCoordinator:Lcom/bumptech/glide/request/RequestCoordinator;
-
-    move-object/from16 v2, p14
-
-    iput-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->engine:Lcom/bumptech/glide/load/engine/Engine;
-
-    move-object/from16 v2, p15
-
-    iput-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->animationFactory:Lcom/bumptech/glide/request/transition/TransitionFactory;
-
-    move-object/from16 v2, p16
-
-    iput-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->callbackExecutor:Ljava/util/concurrent/Executor;
-
-    sget-object v2, Lcom/bumptech/glide/request/SingleRequest$Status;->PENDING:Lcom/bumptech/glide/request/SingleRequest$Status;
-
-    iput-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->status:Lcom/bumptech/glide/request/SingleRequest$Status;
-
-    iget-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOrigin:Ljava/lang/RuntimeException;
-
-    if-nez v2, :cond_1
+    if-nez p1, :cond_1
 
     invoke-virtual {p2}, Lcom/bumptech/glide/GlideContext;->isLoggingRequestOriginsEnabled()Z
 
-    move-result v1
+    move-result p1
 
-    if-eqz v1, :cond_1
+    if-eqz p1, :cond_1
 
-    new-instance v1, Ljava/lang/RuntimeException;
+    new-instance p1, Ljava/lang/RuntimeException;
 
-    const-string v2, "Glide request origin trace"
+    const-string p2, "Glide request origin trace"
 
-    invoke-direct {v1, v2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
-    iput-object v1, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOrigin:Ljava/lang/RuntimeException;
+    iput-object p1, p0, Lcom/bumptech/glide/request/SingleRequest;->requestOrigin:Ljava/lang/RuntimeException;
 
     :cond_1
     return-void
@@ -436,13 +406,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -467,13 +436,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -498,13 +466,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -701,13 +668,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -759,7 +725,7 @@
 
     const-string v0, " this: "
 
-    invoke-static {p1, v0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -785,7 +751,7 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     int-to-float p0, p0
@@ -796,7 +762,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -833,7 +798,7 @@
 .end method
 
 .method public static obtain(Landroid/content/Context;Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Lcom/bumptech/glide/request/BaseRequestOptions;IILcom/bumptech/glide/Priority;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Ljava/util/List;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/load/engine/Engine;Lcom/bumptech/glide/request/transition/TransitionFactory;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/request/SingleRequest;
-    .locals 18
+    .locals 17
     .param p11    # Ljava/util/List;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -870,6 +835,8 @@
         }
     .end annotation
 
+    new-instance v0, Lcom/bumptech/glide/request/SingleRequest;
+
     move-object/from16 v1, p0
 
     move-object/from16 v2, p1
@@ -902,13 +869,9 @@
 
     move-object/from16 v16, p15
 
-    new-instance v17, Lcom/bumptech/glide/request/SingleRequest;
-
-    move-object/from16 v0, v17
-
     invoke-direct/range {v0 .. v16}, Lcom/bumptech/glide/request/SingleRequest;-><init>(Landroid/content/Context;Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Class;Lcom/bumptech/glide/request/BaseRequestOptions;IILcom/bumptech/glide/Priority;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/request/RequestListener;Ljava/util/List;Lcom/bumptech/glide/request/RequestCoordinator;Lcom/bumptech/glide/load/engine/Engine;Lcom/bumptech/glide/request/transition/TransitionFactory;Ljava/util/concurrent/Executor;)V
 
-    return-object v17
+    return-object v0
 .end method
 
 .method private onLoadFailed(Lcom/bumptech/glide/load/engine/GlideException;I)V
@@ -1132,7 +1095,7 @@
 .end method
 
 .method private onResourceReady(Lcom/bumptech/glide/load/engine/Resource;Ljava/lang/Object;Lcom/bumptech/glide/load/DataSource;)V
-    .locals 10
+    .locals 9
     .annotation build Landroidx/annotation/GuardedBy;
         value = "requestLock"
     .end annotation
@@ -1147,20 +1110,20 @@
         }
     .end annotation
 
-    .line 26
+    .line 25
     invoke-direct {p0}, Lcom/bumptech/glide/request/SingleRequest;->isFirstReadyResource()Z
 
-    move-result v6
+    move-result v5
 
-    .line 27
+    .line 26
     sget-object v0, Lcom/bumptech/glide/request/SingleRequest$Status;->COMPLETE:Lcom/bumptech/glide/request/SingleRequest$Status;
 
     iput-object v0, p0, Lcom/bumptech/glide/request/SingleRequest;->status:Lcom/bumptech/glide/request/SingleRequest$Status;
 
-    .line 28
+    .line 27
     iput-object p1, p0, Lcom/bumptech/glide/request/SingleRequest;->resource:Lcom/bumptech/glide/load/engine/Resource;
 
-    .line 29
+    .line 28
     iget-object p1, p0, Lcom/bumptech/glide/request/SingleRequest;->glideContext:Lcom/bumptech/glide/GlideContext;
 
     invoke-virtual {p1}, Lcom/bumptech/glide/GlideContext;->getLogLevel()I
@@ -1171,14 +1134,14 @@
 
     if-gt p1, v0, :cond_0
 
-    .line 30
+    .line 29
     new-instance p1, Ljava/lang/StringBuilder;
 
     const-string v0, "Finished loading "
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 31
+    .line 30
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object v0
@@ -1225,7 +1188,7 @@
 
     iget-wide v0, p0, Lcom/bumptech/glide/request/SingleRequest;->startTime:J
 
-    .line 32
+    .line 31
     invoke-static {v0, v1}, Lcom/bumptech/glide/util/LogTime;->getElapsedMillis(J)D
 
     move-result-wide v0
@@ -1240,7 +1203,7 @@
 
     move-result-object p1
 
-    .line 33
+    .line 32
     const-string v0, "Glide"
 
     invoke-static {v0, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
@@ -1248,38 +1211,38 @@
     :cond_0
     const/4 p1, 0x1
 
-    .line 34
+    .line 33
     iput-boolean p1, p0, Lcom/bumptech/glide/request/SingleRequest;->isCallingCallbacks:Z
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
-    .line 35
+    .line 34
     :try_start_0
     iget-object v0, p0, Lcom/bumptech/glide/request/SingleRequest;->requestListeners:Ljava/util/List;
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
-    .line 36
+    .line 35
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
-    move-result-object v8
+    move-result-object v7
 
-    move v9, v7
+    move v8, v6
 
     :goto_0
-    invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v7}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
-    invoke-interface {v8}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v7}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Lcom/bumptech/glide/request/RequestListener;
 
-    .line 37
+    .line 36
     iget-object v2, p0, Lcom/bumptech/glide/request/SingleRequest;->model:Ljava/lang/Object;
 
     iget-object v3, p0, Lcom/bumptech/glide/request/SingleRequest;->target:Lcom/bumptech/glide/request/target/Target;
@@ -1288,27 +1251,41 @@
 
     move-object v4, p3
 
-    move v5, v6
-
-    .line 38
+    .line 37
     invoke-interface/range {v0 .. v5}, Lcom/bumptech/glide/request/RequestListener;->onResourceReady(Ljava/lang/Object;Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/load/DataSource;Z)Z
 
-    move-result v0
+    move-result p2
 
-    or-int/2addr v9, v0
+    or-int/2addr v8, p2
+
+    move-object p2, v1
+
+    move-object p3, v4
 
     goto :goto_0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
+
+    goto :goto_4
+
+    :cond_1
+    :goto_1
+    move-object v1, p2
+
+    move-object v4, p3
 
     goto :goto_2
 
-    :cond_1
-    move v9, v7
-
-    .line 39
     :cond_2
+    move v8, v6
+
+    goto :goto_1
+
+    .line 38
+    :goto_2
     iget-object v0, p0, Lcom/bumptech/glide/request/SingleRequest;->targetListener:Lcom/bumptech/glide/request/RequestListener;
 
     if-eqz v0, :cond_3
@@ -1317,55 +1294,49 @@
 
     iget-object v3, p0, Lcom/bumptech/glide/request/SingleRequest;->target:Lcom/bumptech/glide/request/target/Target;
 
-    move-object v1, p2
-
-    move-object v4, p3
-
-    move v5, v6
-
-    .line 40
+    .line 39
     invoke-interface/range {v0 .. v5}, Lcom/bumptech/glide/request/RequestListener;->onResourceReady(Ljava/lang/Object;Ljava/lang/Object;Lcom/bumptech/glide/request/target/Target;Lcom/bumptech/glide/load/DataSource;Z)Z
 
-    move-result v0
+    move-result p2
 
-    if-eqz v0, :cond_3
+    if-eqz p2, :cond_3
 
-    goto :goto_1
+    goto :goto_3
 
     :cond_3
-    move p1, v7
+    move p1, v6
 
-    :goto_1
-    or-int/2addr p1, v9
+    :goto_3
+    or-int/2addr p1, v8
 
     if-nez p1, :cond_4
 
-    .line 41
+    .line 40
     iget-object p1, p0, Lcom/bumptech/glide/request/SingleRequest;->animationFactory:Lcom/bumptech/glide/request/transition/TransitionFactory;
 
-    invoke-interface {p1, p3, v6}, Lcom/bumptech/glide/request/transition/TransitionFactory;->build(Lcom/bumptech/glide/load/DataSource;Z)Lcom/bumptech/glide/request/transition/Transition;
+    invoke-interface {p1, v4, v5}, Lcom/bumptech/glide/request/transition/TransitionFactory;->build(Lcom/bumptech/glide/load/DataSource;Z)Lcom/bumptech/glide/request/transition/Transition;
 
     move-result-object p1
 
-    .line 42
-    iget-object p3, p0, Lcom/bumptech/glide/request/SingleRequest;->target:Lcom/bumptech/glide/request/target/Target;
+    .line 41
+    iget-object p2, p0, Lcom/bumptech/glide/request/SingleRequest;->target:Lcom/bumptech/glide/request/target/Target;
 
-    invoke-interface {p3, p2, p1}, Lcom/bumptech/glide/request/target/Target;->onResourceReady(Ljava/lang/Object;Lcom/bumptech/glide/request/transition/Transition;)V
+    invoke-interface {p2, v1, p1}, Lcom/bumptech/glide/request/target/Target;->onResourceReady(Ljava/lang/Object;Lcom/bumptech/glide/request/transition/Transition;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 43
+    .line 42
     :cond_4
-    iput-boolean v7, p0, Lcom/bumptech/glide/request/SingleRequest;->isCallingCallbacks:Z
+    iput-boolean v6, p0, Lcom/bumptech/glide/request/SingleRequest;->isCallingCallbacks:Z
 
-    .line 44
+    .line 43
     invoke-direct {p0}, Lcom/bumptech/glide/request/SingleRequest;->notifyLoadSuccess()V
 
     return-void
 
-    .line 45
-    :goto_2
-    iput-boolean v7, p0, Lcom/bumptech/glide/request/SingleRequest;->isCallingCallbacks:Z
+    .line 44
+    :goto_4
+    iput-boolean v6, p0, Lcom/bumptech/glide/request/SingleRequest;->isCallingCallbacks:Z
 
     throw p1
 .end method
@@ -1942,7 +1913,9 @@
 
     if-ne p0, p1, :cond_3
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_3
     return v1
@@ -2091,7 +2064,7 @@
     :catchall_0
     move-exception p1
 
-    goto/16 :goto_3
+    goto/16 :goto_4
 
     .line 7
     :cond_0
@@ -2114,7 +2087,7 @@
 
     if-nez v4, :cond_1
 
-    goto :goto_0
+    goto :goto_1
 
     .line 9
     :cond_1
@@ -2141,6 +2114,7 @@
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
     .line 13
+    :goto_0
     iget-object p0, p0, Lcom/bumptech/glide/request/SingleRequest;->engine:Lcom/bumptech/glide/load/engine/Engine;
 
     invoke-virtual {p0, p1}, Lcom/bumptech/glide/load/engine/Engine;->release(Lcom/bumptech/glide/load/engine/Resource;)V
@@ -2154,7 +2128,7 @@
 
     move-object p1, p2
 
-    goto :goto_3
+    goto :goto_4
 
     .line 14
     :cond_2
@@ -2170,7 +2144,7 @@
 
     .line 16
     :cond_3
-    :goto_0
+    :goto_1
     :try_start_4
     iput-object v2, p0, Lcom/bumptech/glide/request/SingleRequest;->resource:Lcom/bumptech/glide/load/engine/Resource;
 
@@ -2196,12 +2170,12 @@
 
     move-result-object v0
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_4
     const-string v0, ""
 
-    :goto_1
+    :goto_2
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     const-string/jumbo v0, "{"
@@ -2225,13 +2199,13 @@
     .line 19
     const-string v0, ""
 
-    goto :goto_2
+    goto :goto_3
 
     .line 20
     :cond_5
     const-string v0, " To indicate failure return a null Resource object, rather than a Resource object containing null data."
 
-    :goto_2
+    :goto_3
     invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
@@ -2248,15 +2222,10 @@
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
+    goto :goto_0
+
     .line 23
-    iget-object p0, p0, Lcom/bumptech/glide/request/SingleRequest;->engine:Lcom/bumptech/glide/load/engine/Engine;
-
-    invoke-virtual {p0, p1}, Lcom/bumptech/glide/load/engine/Engine;->release(Lcom/bumptech/glide/load/engine/Resource;)V
-
-    return-void
-
-    .line 24
-    :goto_3
+    :goto_4
     :try_start_5
     monitor-exit v3
     :try_end_5
@@ -2272,7 +2241,7 @@
 
     if-eqz v2, :cond_6
 
-    .line 25
+    .line 24
     iget-object p0, p0, Lcom/bumptech/glide/request/SingleRequest;->engine:Lcom/bumptech/glide/load/engine/Engine;
 
     invoke-virtual {p0, v2}, Lcom/bumptech/glide/load/engine/Engine;->release(Lcom/bumptech/glide/load/engine/Resource;)V
@@ -2282,246 +2251,283 @@
 .end method
 
 .method public onSizeReady(II)V
-    .locals 26
+    .locals 24
 
     move-object/from16 v0, p0
 
-    const-string v15, "finished onSizeReady in "
+    const-string v1, "finished onSizeReady in "
 
-    const-string v1, "finished setup for calling load in "
+    const-string v2, "finished setup for calling load in "
 
-    const-string v2, "Got onSizeReady in "
+    const-string v3, "Got onSizeReady in "
 
-    iget-object v3, v0, Lcom/bumptech/glide/request/SingleRequest;->stateVerifier:Lcom/bumptech/glide/util/pool/StateVerifier;
+    iget-object v4, v0, Lcom/bumptech/glide/request/SingleRequest;->stateVerifier:Lcom/bumptech/glide/util/pool/StateVerifier;
 
-    invoke-virtual {v3}, Lcom/bumptech/glide/util/pool/StateVerifier;->throwIfRecycled()V
+    invoke-virtual {v4}, Lcom/bumptech/glide/util/pool/StateVerifier;->throwIfRecycled()V
 
-    iget-object v14, v0, Lcom/bumptech/glide/request/SingleRequest;->requestLock:Ljava/lang/Object;
+    iget-object v4, v0, Lcom/bumptech/glide/request/SingleRequest;->requestLock:Ljava/lang/Object;
 
-    monitor-enter v14
+    monitor-enter v4
 
     :try_start_0
-    sget-boolean v21, Lcom/bumptech/glide/request/SingleRequest;->IS_VERBOSE_LOGGABLE:Z
+    sget-boolean v22, Lcom/bumptech/glide/request/SingleRequest;->IS_VERBOSE_LOGGABLE:Z
 
-    if-eqz v21, :cond_0
+    if-eqz v22, :cond_0
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-wide v4, v0, Lcom/bumptech/glide/request/SingleRequest;->startTime:J
+    iget-wide v6, v0, Lcom/bumptech/glide/request/SingleRequest;->startTime:J
 
-    invoke-static {v4, v5}, Lcom/bumptech/glide/util/LogTime;->getElapsedMillis(J)D
+    invoke-static {v6, v7}, Lcom/bumptech/glide/util/LogTime;->getElapsedMillis(J)D
 
-    move-result-wide v4
+    move-result-wide v6
 
-    invoke-virtual {v3, v4, v5}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v6, v7}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v3
 
-    invoke-direct {v0, v2}, Lcom/bumptech/glide/request/SingleRequest;->logV(Ljava/lang/String;)V
+    invoke-direct {v0, v3}, Lcom/bumptech/glide/request/SingleRequest;->logV(Ljava/lang/String;)V
 
     goto :goto_0
 
     :catchall_0
     move-exception v0
 
-    move-object/from16 v23, v14
+    move-object/from16 v23, v4
 
     goto/16 :goto_2
 
     :cond_0
     :goto_0
-    iget-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->status:Lcom/bumptech/glide/request/SingleRequest$Status;
+    iget-object v3, v0, Lcom/bumptech/glide/request/SingleRequest;->status:Lcom/bumptech/glide/request/SingleRequest$Status;
 
-    sget-object v3, Lcom/bumptech/glide/request/SingleRequest$Status;->WAITING_FOR_SIZE:Lcom/bumptech/glide/request/SingleRequest$Status;
+    sget-object v5, Lcom/bumptech/glide/request/SingleRequest$Status;->WAITING_FOR_SIZE:Lcom/bumptech/glide/request/SingleRequest$Status;
 
-    if-eq v2, v3, :cond_1
+    if-eq v3, v5, :cond_1
 
-    monitor-exit v14
+    monitor-exit v4
 
     return-void
 
     :cond_1
-    sget-object v13, Lcom/bumptech/glide/request/SingleRequest$Status;->RUNNING:Lcom/bumptech/glide/request/SingleRequest$Status;
+    sget-object v3, Lcom/bumptech/glide/request/SingleRequest$Status;->RUNNING:Lcom/bumptech/glide/request/SingleRequest$Status;
 
-    iput-object v13, v0, Lcom/bumptech/glide/request/SingleRequest;->status:Lcom/bumptech/glide/request/SingleRequest$Status;
+    iput-object v3, v0, Lcom/bumptech/glide/request/SingleRequest;->status:Lcom/bumptech/glide/request/SingleRequest$Status;
 
-    iget-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
+    iget-object v5, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
 
-    invoke-virtual {v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->getSizeMultiplier()F
+    invoke-virtual {v5}, Lcom/bumptech/glide/request/BaseRequestOptions;->getSizeMultiplier()F
 
-    move-result v2
+    move-result v5
 
-    move/from16 v3, p1
+    move/from16 v6, p1
 
-    invoke-static {v3, v2}, Lcom/bumptech/glide/request/SingleRequest;->maybeApplySizeMultiplier(IF)I
+    invoke-static {v6, v5}, Lcom/bumptech/glide/request/SingleRequest;->maybeApplySizeMultiplier(IF)I
 
-    move-result v3
+    move-result v6
 
-    iput v3, v0, Lcom/bumptech/glide/request/SingleRequest;->width:I
+    iput v6, v0, Lcom/bumptech/glide/request/SingleRequest;->width:I
 
-    move/from16 v3, p2
+    move/from16 v6, p2
 
-    invoke-static {v3, v2}, Lcom/bumptech/glide/request/SingleRequest;->maybeApplySizeMultiplier(IF)I
+    invoke-static {v6, v5}, Lcom/bumptech/glide/request/SingleRequest;->maybeApplySizeMultiplier(IF)I
 
-    move-result v2
+    move-result v5
 
-    iput v2, v0, Lcom/bumptech/glide/request/SingleRequest;->height:I
+    iput v5, v0, Lcom/bumptech/glide/request/SingleRequest;->height:I
 
-    if-eqz v21, :cond_2
+    if-eqz v22, :cond_2
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    invoke-direct {v2, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-wide v3, v0, Lcom/bumptech/glide/request/SingleRequest;->startTime:J
+    iget-wide v6, v0, Lcom/bumptech/glide/request/SingleRequest;->startTime:J
 
-    invoke-static {v3, v4}, Lcom/bumptech/glide/util/LogTime;->getElapsedMillis(J)D
+    invoke-static {v6, v7}, Lcom/bumptech/glide/util/LogTime;->getElapsedMillis(J)D
 
-    move-result-wide v3
+    move-result-wide v6
 
-    invoke-virtual {v2, v3, v4}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+    invoke-virtual {v5, v6, v7}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-direct {v0, v1}, Lcom/bumptech/glide/request/SingleRequest;->logV(Ljava/lang/String;)V
+    invoke-direct {v0, v2}, Lcom/bumptech/glide/request/SingleRequest;->logV(Ljava/lang/String;)V
 
     :cond_2
-    iget-object v1, v0, Lcom/bumptech/glide/request/SingleRequest;->engine:Lcom/bumptech/glide/load/engine/Engine;
+    iget-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->engine:Lcom/bumptech/glide/load/engine/Engine;
 
-    iget-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->glideContext:Lcom/bumptech/glide/GlideContext;
+    move-object v5, v3
 
-    iget-object v3, v0, Lcom/bumptech/glide/request/SingleRequest;->model:Ljava/lang/Object;
-
-    iget-object v4, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    invoke-virtual {v4}, Lcom/bumptech/glide/request/BaseRequestOptions;->getSignature()Lcom/bumptech/glide/load/Key;
-
-    move-result-object v4
-
-    iget v5, v0, Lcom/bumptech/glide/request/SingleRequest;->width:I
-
-    iget v6, v0, Lcom/bumptech/glide/request/SingleRequest;->height:I
-
-    iget-object v7, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    invoke-virtual {v7}, Lcom/bumptech/glide/request/BaseRequestOptions;->getResourceClass()Ljava/lang/Class;
-
-    move-result-object v7
-
-    iget-object v8, v0, Lcom/bumptech/glide/request/SingleRequest;->transcodeClass:Ljava/lang/Class;
-
-    iget-object v9, v0, Lcom/bumptech/glide/request/SingleRequest;->priority:Lcom/bumptech/glide/Priority;
-
-    iget-object v10, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    invoke-virtual {v10}, Lcom/bumptech/glide/request/BaseRequestOptions;->getDiskCacheStrategy()Lcom/bumptech/glide/load/engine/DiskCacheStrategy;
-
-    move-result-object v10
-
-    iget-object v11, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    invoke-virtual {v11}, Lcom/bumptech/glide/request/BaseRequestOptions;->getTransformations()Ljava/util/Map;
-
-    move-result-object v11
-
-    iget-object v12, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    invoke-virtual {v12}, Lcom/bumptech/glide/request/BaseRequestOptions;->isTransformationRequired()Z
-
-    move-result v12
-
-    move-object/from16 v16, v13
-
-    iget-object v13, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    invoke-virtual {v13}, Lcom/bumptech/glide/request/BaseRequestOptions;->isScaleOnlyOrNoTransform()Z
-
-    move-result v13
-
-    move-object/from16 v17, v15
-
-    iget-object v15, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    invoke-virtual {v15}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOptions()Lcom/bumptech/glide/load/Options;
-
-    move-result-object v15
-
-    move-object/from16 p1, v15
-
-    iget-object v15, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    invoke-virtual {v15}, Lcom/bumptech/glide/request/BaseRequestOptions;->isMemoryCacheable()Z
-
-    move-result v15
-
-    move/from16 p2, v15
-
-    iget-object v15, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    invoke-virtual {v15}, Lcom/bumptech/glide/request/BaseRequestOptions;->getUseUnlimitedSourceGeneratorsPool()Z
-
-    move-result v18
-
-    iget-object v15, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    invoke-virtual {v15}, Lcom/bumptech/glide/request/BaseRequestOptions;->getUseAnimationPool()Z
-
-    move-result v19
-
-    iget-object v15, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
-
-    invoke-virtual {v15}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOnlyRetrieveFromCache()Z
-
-    move-result v20
-
-    iget-object v15, v0, Lcom/bumptech/glide/request/SingleRequest;->callbackExecutor:Ljava/util/concurrent/Executor;
+    iget-object v3, v0, Lcom/bumptech/glide/request/SingleRequest;->glideContext:Lcom/bumptech/glide/GlideContext;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    move-object/from16 v22, v16
-
-    move-object/from16 v23, v14
-
-    move-object/from16 v14, p1
-
-    move-object/from16 v25, v15
-
-    move-object/from16 v24, v17
-
-    move/from16 v15, p2
-
-    move/from16 v16, v18
-
-    move/from16 v17, v19
-
-    move/from16 v18, v20
-
-    move-object/from16 v19, p0
-
-    move-object/from16 v20, v25
+    move-object v6, v4
 
     :try_start_1
-    invoke-virtual/range {v1 .. v20}, Lcom/bumptech/glide/load/engine/Engine;->load(Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Lcom/bumptech/glide/load/Key;IILjava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/Priority;Lcom/bumptech/glide/load/engine/DiskCacheStrategy;Ljava/util/Map;ZZLcom/bumptech/glide/load/Options;ZZZZLcom/bumptech/glide/request/ResourceCallback;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/load/engine/Engine$LoadStatus;
+    iget-object v4, v0, Lcom/bumptech/glide/request/SingleRequest;->model:Ljava/lang/Object;
 
-    move-result-object v1
+    iget-object v7, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
 
-    iput-object v1, v0, Lcom/bumptech/glide/request/SingleRequest;->loadStatus:Lcom/bumptech/glide/load/engine/Engine$LoadStatus;
+    invoke-virtual {v7}, Lcom/bumptech/glide/request/BaseRequestOptions;->getSignature()Lcom/bumptech/glide/load/Key;
 
-    iget-object v1, v0, Lcom/bumptech/glide/request/SingleRequest;->status:Lcom/bumptech/glide/request/SingleRequest$Status;
+    move-result-object v7
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_4
 
-    move-object/from16 v2, v22
+    move-object v8, v6
 
-    if-eq v1, v2, :cond_3
+    :try_start_2
+    iget v6, v0, Lcom/bumptech/glide/request/SingleRequest;->width:I
 
-    const/4 v1, 0x0
+    move-object v9, v5
 
-    iput-object v1, v0, Lcom/bumptech/glide/request/SingleRequest;->loadStatus:Lcom/bumptech/glide/load/engine/Engine$LoadStatus;
+    move-object v5, v7
+
+    iget v7, v0, Lcom/bumptech/glide/request/SingleRequest;->height:I
+
+    iget-object v10, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
+
+    invoke-virtual {v10}, Lcom/bumptech/glide/request/BaseRequestOptions;->getResourceClass()Ljava/lang/Class;
+
+    move-result-object v10
+
+    move-object v11, v9
+
+    iget-object v9, v0, Lcom/bumptech/glide/request/SingleRequest;->transcodeClass:Ljava/lang/Class;
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_3
+
+    move-object v12, v8
+
+    move-object v8, v10
+
+    :try_start_3
+    iget-object v10, v0, Lcom/bumptech/glide/request/SingleRequest;->priority:Lcom/bumptech/glide/Priority;
+
+    iget-object v13, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
+
+    invoke-virtual {v13}, Lcom/bumptech/glide/request/BaseRequestOptions;->getDiskCacheStrategy()Lcom/bumptech/glide/load/engine/DiskCacheStrategy;
+
+    move-result-object v13
+
+    iget-object v14, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
+
+    invoke-virtual {v14}, Lcom/bumptech/glide/request/BaseRequestOptions;->getTransformations()Ljava/util/Map;
+
+    move-result-object v14
+
+    iget-object v15, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
+
+    invoke-virtual {v15}, Lcom/bumptech/glide/request/BaseRequestOptions;->isTransformationRequired()Z
+
+    move-result v15
+
+    move-object/from16 v16, v2
+
+    iget-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
+
+    invoke-virtual {v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->isScaleOnlyOrNoTransform()Z
+
+    move-result v2
+
+    move/from16 p1, v2
+
+    iget-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
+
+    invoke-virtual {v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOptions()Lcom/bumptech/glide/load/Options;
+
+    move-result-object v2
+
+    move-object/from16 p2, v2
+
+    iget-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
+
+    invoke-virtual {v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->isMemoryCacheable()Z
+
+    move-result v2
+
+    move/from16 v17, v2
+
+    iget-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
+
+    invoke-virtual {v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->getUseUnlimitedSourceGeneratorsPool()Z
+
+    move-result v2
+
+    move/from16 v18, v2
+
+    iget-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
+
+    invoke-virtual {v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->getUseAnimationPool()Z
+
+    move-result v2
+
+    move/from16 v19, v2
+
+    iget-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->requestOptions:Lcom/bumptech/glide/request/BaseRequestOptions;
+
+    invoke-virtual {v2}, Lcom/bumptech/glide/request/BaseRequestOptions;->getOnlyRetrieveFromCache()Z
+
+    move-result v2
+
+    move/from16 v20, v2
+
+    iget-object v2, v0, Lcom/bumptech/glide/request/SingleRequest;->callbackExecutor:Ljava/util/concurrent/Executor;
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_2
+
+    move-object/from16 v21, v2
+
+    move-object/from16 v23, v12
+
+    move-object v12, v14
+
+    move-object/from16 v2, v16
+
+    move/from16 v16, v17
+
+    move/from16 v17, v18
+
+    move/from16 v18, v19
+
+    move/from16 v19, v20
+
+    move/from16 v14, p1
+
+    move-object/from16 v20, v0
+
+    move-object v0, v11
+
+    move-object v11, v13
+
+    move v13, v15
+
+    move-object/from16 v15, p2
+
+    :try_start_4
+    invoke-virtual/range {v2 .. v21}, Lcom/bumptech/glide/load/engine/Engine;->load(Lcom/bumptech/glide/GlideContext;Ljava/lang/Object;Lcom/bumptech/glide/load/Key;IILjava/lang/Class;Ljava/lang/Class;Lcom/bumptech/glide/Priority;Lcom/bumptech/glide/load/engine/DiskCacheStrategy;Ljava/util/Map;ZZLcom/bumptech/glide/load/Options;ZZZZLcom/bumptech/glide/request/ResourceCallback;Ljava/util/concurrent/Executor;)Lcom/bumptech/glide/load/engine/Engine$LoadStatus;
+
+    move-result-object v2
+
+    move-object/from16 v3, v20
+
+    iput-object v2, v3, Lcom/bumptech/glide/request/SingleRequest;->loadStatus:Lcom/bumptech/glide/load/engine/Engine$LoadStatus;
+
+    iget-object v2, v3, Lcom/bumptech/glide/request/SingleRequest;->status:Lcom/bumptech/glide/request/SingleRequest$Status;
+
+    if-eq v2, v0, :cond_3
+
+    const/4 v0, 0x0
+
+    iput-object v0, v3, Lcom/bumptech/glide/request/SingleRequest;->loadStatus:Lcom/bumptech/glide/load/engine/Engine$LoadStatus;
 
     goto :goto_1
 
@@ -2532,37 +2538,54 @@
 
     :cond_3
     :goto_1
-    if-eqz v21, :cond_4
+    if-eqz v22, :cond_4
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    move-object/from16 v2, v24
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iget-wide v1, v3, Lcom/bumptech/glide/request/SingleRequest;->startTime:J
 
-    iget-wide v2, v0, Lcom/bumptech/glide/request/SingleRequest;->startTime:J
+    invoke-static {v1, v2}, Lcom/bumptech/glide/util/LogTime;->getElapsedMillis(J)D
 
-    invoke-static {v2, v3}, Lcom/bumptech/glide/util/LogTime;->getElapsedMillis(J)D
+    move-result-wide v1
 
-    move-result-wide v2
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v0
 
-    move-result-object v1
-
-    invoke-direct {v0, v1}, Lcom/bumptech/glide/request/SingleRequest;->logV(Ljava/lang/String;)V
+    invoke-direct {v3, v0}, Lcom/bumptech/glide/request/SingleRequest;->logV(Ljava/lang/String;)V
 
     :cond_4
     monitor-exit v23
 
     return-void
 
+    :catchall_2
+    move-exception v0
+
+    move-object/from16 v23, v12
+
+    goto :goto_2
+
+    :catchall_3
+    move-exception v0
+
+    move-object/from16 v23, v8
+
+    goto :goto_2
+
+    :catchall_4
+    move-exception v0
+
+    move-object/from16 v23, v6
+
     :goto_2
     monitor-exit v23
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
     throw v0
 .end method

@@ -1,11 +1,11 @@
 .class public final Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$h;
-.super Lij/g;
+.super Lmj/g;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->aj(ZZ)V
+    value = Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->cj(ZZ)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -38,7 +38,7 @@
 .method public final getInterpolation(F)F
     .locals 1
 
-    invoke-super {p0, p1}, Lij/g;->getInterpolation(F)F
+    invoke-super {p0, p1}, Lmj/g;->getInterpolation(F)F
 
     move-result p1
 

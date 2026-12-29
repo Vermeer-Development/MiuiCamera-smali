@@ -24,7 +24,7 @@
         "now",
         "remainingNanos",
         "(J)J",
-        "Lkf/A;",
+        "Lnf/x;",
         "enter",
         "",
         "exit",
@@ -41,7 +41,7 @@
         "Lkotlin/Function0;",
         "block",
         "withTimeout",
-        "(Lzf/a;)Ljava/lang/Object;",
+        "(LCf/a;)Ljava/lang/Object;",
         "Ljava/io/IOException;",
         "cause",
         "access$newTimeoutException",
@@ -310,7 +310,7 @@
 
     :cond_0
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -363,7 +363,7 @@
 
     invoke-static {v4, p0, v0, v1, v2}, Lokio/AsyncTimeout$Companion;->access$insertIntoQueue(Lokio/AsyncTimeout$Companion;Lokio/AsyncTimeout;JZ)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -450,7 +450,7 @@
 
     new-instance p0, Ljava/io/InterruptedIOException;
 
-    const-string/jumbo v0, "timeout"
+    const-string v0, "timeout"
 
     invoke-direct {p0, v0}, Ljava/io/InterruptedIOException;-><init>(Ljava/lang/String;)V
 
@@ -465,7 +465,7 @@
 .method public final sink(Lokio/Sink;)Lokio/Sink;
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -479,7 +479,7 @@
 .method public final source(Lokio/Source;)Lokio/Source;
     .locals 1
 
-    const-string/jumbo v0, "source"
+    const-string v0, "source"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -496,14 +496,14 @@
     return-void
 .end method
 
-.method public final withTimeout(Lzf/a;)Ljava/lang/Object;
+.method public final withTimeout(LCf/a;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lzf/a<",
+            "LCf/a<",
             "+TT;>;)TT;"
         }
     .end annotation
@@ -515,7 +515,7 @@
     invoke-virtual {p0}, Lokio/AsyncTimeout;->enter()V
 
     :try_start_0
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p1
     :try_end_0

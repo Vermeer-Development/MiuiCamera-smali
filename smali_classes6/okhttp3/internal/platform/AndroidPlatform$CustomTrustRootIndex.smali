@@ -64,7 +64,7 @@
 .method public constructor <init>(Ljavax/net/ssl/X509TrustManager;Ljava/lang/reflect/Method;)V
     .locals 1
 
-    const-string/jumbo v0, "trustManager"
+    const-string v0, "trustManager"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -126,7 +126,7 @@
 .method public final copy(Ljavax/net/ssl/X509TrustManager;Ljava/lang/reflect/Method;)Lokhttp3/internal/platform/AndroidPlatform$CustomTrustRootIndex;
     .locals 0
 
-    const-string/jumbo p0, "trustManager"
+    const-string p0, "trustManager"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -219,12 +219,7 @@
 
     move-result-object p0
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    return-object p0
 
     :cond_0
     new-instance p0, Ljava/lang/NullPointerException;
@@ -235,19 +230,20 @@
 
     throw p0
     :try_end_0
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :catch_1
+    :catch_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 
-    :goto_1
+    :catch_1
+    move-exception p0
+
     new-instance p1, Ljava/lang/AssertionError;
 
-    const-string/jumbo v0, "unable to get issues and signature"
+    const-string v0, "unable to get issues and signature"
 
     invoke-direct {p1, v0, p0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 

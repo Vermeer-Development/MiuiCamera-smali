@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LH0/a$c;
+.implements LJ0/a$c;
 
 
 # annotations

@@ -65,7 +65,7 @@
 
     const-string v1, "java.specification.version"
 
-    const-string/jumbo v2, "unknown"
+    const-string v2, "unknown"
 
     invoke-static {v1, v2}, Ljava/lang/System;->getProperty(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
@@ -88,7 +88,7 @@
 
     if-lt v1, v3, :cond_0
 
-    return-object v2
+    goto :goto_0
 
     :catch_0
     :cond_0
@@ -159,37 +159,36 @@
 
     move-result-object v9
 
-    new-instance p0, Lokhttp3/internal/platform/Jdk8WithJettyBootPlatform;
+    new-instance v6, Lokhttp3/internal/platform/Jdk8WithJettyBootPlatform;
 
-    const-string v0, "putMethod"
+    const-string p0, "putMethod"
 
-    invoke-static {v7, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "getMethod"
+    const-string p0, "getMethod"
 
-    invoke-static {v8, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v8, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "removeMethod"
+    const-string p0, "removeMethod"
 
-    invoke-static {v9, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "clientProviderClass"
+    const-string p0, "clientProviderClass"
 
-    invoke-static {v10, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v10, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "serverProviderClass"
+    const-string p0, "serverProviderClass"
 
-    invoke-static {v11, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    move-object v6, p0
+    invoke-static {v11, p0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct/range {v6 .. v11}, Lokhttp3/internal/platform/Jdk8WithJettyBootPlatform;-><init>(Ljava/lang/reflect/Method;Ljava/lang/reflect/Method;Ljava/lang/reflect/Method;Ljava/lang/Class;Ljava/lang/Class;)V
     :try_end_1
     .catch Ljava/lang/ClassNotFoundException; {:try_start_1 .. :try_end_1} :catch_1
     .catch Ljava/lang/NoSuchMethodException; {:try_start_1 .. :try_end_1} :catch_1
 
-    return-object p0
+    return-object v6
 
     :catch_1
+    :goto_0
     return-object v2
 .end method

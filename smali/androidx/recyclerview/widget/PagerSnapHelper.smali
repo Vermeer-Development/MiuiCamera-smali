@@ -247,7 +247,7 @@
 
     if-lez p2, :cond_0
 
-    move p1, v0
+    return v0
 
     :cond_0
     return p1
@@ -255,7 +255,7 @@
     :cond_1
     if-lez p3, :cond_2
 
-    move p1, v0
+    return v0
 
     :cond_2
     return p1
@@ -272,7 +272,7 @@
 
     const/4 v1, 0x0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     check-cast p1, Landroidx/recyclerview/widget/RecyclerView$SmoothScroller$ScrollVectorProvider;
 
@@ -284,7 +284,7 @@
 
     move-result-object p0
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_2
 
     iget p1, p0, Landroid/graphics/PointF;->x:F
 
@@ -292,18 +292,24 @@
 
     cmpg-float p1, p1, v2
 
-    if-ltz p1, :cond_0
+    if-ltz p1, :cond_1
 
     iget p0, p0, Landroid/graphics/PointF;->y:F
 
     cmpg-float p0, p0, v2
 
-    if-gez p0, :cond_1
+    if-gez p0, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    move v1, v0
+    return v1
 
     :cond_1
+    :goto_0
+    return v0
+
+    :cond_2
     return v1
 .end method
 
@@ -368,12 +374,11 @@
 
     aput p0, v0, v3
 
-    goto :goto_1
+    return-object v0
 
     :cond_1
     aput v2, v0, v3
 
-    :goto_1
     return-object v0
 .end method
 

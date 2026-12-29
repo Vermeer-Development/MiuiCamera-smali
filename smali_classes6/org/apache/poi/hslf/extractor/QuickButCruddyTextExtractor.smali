@@ -121,6 +121,8 @@
 
     invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     const-string v2, "\tQuickButCruddyTextExtractor <file>"
 
     invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
@@ -345,7 +347,9 @@
 
     if-le p1, p0, :cond_7
 
-    const/4 p1, -0x1
+    const/4 p0, -0x1
+
+    return p0
 
     :cond_7
     return p1

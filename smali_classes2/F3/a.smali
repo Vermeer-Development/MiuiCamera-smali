@@ -1,159 +1,176 @@
-.class public interface abstract LF3/a;
-.super Ljava/lang/Object;
+.class public final LF3/a;
+.super LD3/h;
 .source "SourceFile"
 
 
-# virtual methods
-.method public abstract A()I
-.end method
+# instance fields
+.field public final a:Ljava/lang/Boolean;
 
-.method public abstract B()I
-.end method
+.field public final b:Landroid/graphics/Rect;
 
-.method public abstract C()Z
-.end method
+.field public final c:F
 
-.method public abstract D()I
-.end method
 
-.method public abstract E()I
-.end method
-
-.method public abstract F()Z
-.end method
-
-.method public abstract G()I
-.end method
-
-.method public abstract H()I
-.end method
-
-.method public abstract I()I
-.end method
-
-.method public abstract J()I
-.end method
-
-.method public abstract K()Z
-.end method
-
-.method public abstract L(I)I
-.end method
-
-.method public abstract M()Z
-.end method
-
-.method public abstract N()Ljava/util/concurrent/ConcurrentHashMap;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/concurrent/ConcurrentHashMap<",
-            "LM0/i;",
-            "Ljava/lang/Integer;",
-            ">;"
-        }
-    .end annotation
-.end method
-
-.method public abstract O()Z
-.end method
-
-.method public abstract P()I
-.end method
-
-.method public a()Z
+# direct methods
+.method public constructor <init>(Ljava/lang/Boolean;Landroid/graphics/Rect;F)V
     .locals 0
 
-    const/4 p0, 0x1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LF3/a;->a:Ljava/lang/Boolean;
+
+    iput-object p2, p0, LF3/a;->b:Landroid/graphics/Rect;
+
+    iput p3, p0, LF3/a;->c:F
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, LF3/a;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, LF3/a;
+
+    iget-object v1, p1, LF3/a;->a:Ljava/lang/Boolean;
+
+    iget-object v3, p0, LF3/a;->a:Ljava/lang/Boolean;
+
+    invoke-static {v3, v1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    return v2
+
+    :cond_2
+    iget-object v1, p0, LF3/a;->b:Landroid/graphics/Rect;
+
+    iget-object v3, p1, LF3/a;->b:Landroid/graphics/Rect;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    return v2
+
+    :cond_3
+    iget p0, p0, LF3/a;->c:F
+
+    iget p1, p1, LF3/a;->c:F
+
+    invoke-static {p0, p1}, Ljava/lang/Float;->compare(FF)I
+
+    move-result p0
+
+    if-eqz p0, :cond_4
+
+    return v2
+
+    :cond_4
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    const/4 v0, 0x0
+
+    iget-object v1, p0, LF3/a;->a:Ljava/lang/Boolean;
+
+    if-nez v1, :cond_0
+
+    move v1, v0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+
+    move-result v1
+
+    :goto_0
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-object v2, p0, LF3/a;->b:Landroid/graphics/Rect;
+
+    if-nez v2, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    invoke-virtual {v2}, Landroid/graphics/Rect;->hashCode()I
+
+    move-result v0
+
+    :goto_1
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget p0, p0, LF3/a;->c:F
+
+    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
+
+    move-result p0
+
+    add-int/2addr p0, v1
 
     return p0
 .end method
 
-.method public abstract b()I
-.end method
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
-.method public abstract c()I
-.end method
+    new-instance v0, Ljava/lang/StringBuilder;
 
-.method public abstract d()I
-.end method
+    const-string v1, "ZoomMapAsdData(isEisEnable="
 
-.method public abstract e()I
-.end method
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-.method public abstract f()I
-.end method
+    iget-object v1, p0, LF3/a;->a:Ljava/lang/Boolean;
 
-.method public abstract g()I
-.end method
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-.method public abstract h(I)Z
-.end method
+    const-string v1, ", zoomMapRect="
 
-.method public abstract i()I
-.end method
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-.method public abstract isInitialized()Z
-.end method
+    iget-object v1, p0, LF3/a;->b:Landroid/graphics/Rect;
 
-.method public abstract j()I
-.end method
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-.method public abstract k(I)Ljava/util/List;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(I)",
-            "Ljava/util/List<",
-            "Ljava/lang/Integer;",
-            ">;"
-        }
-    .end annotation
-.end method
+    const-string v1, ", zoomRatio="
 
-.method public abstract l(Z)V
-.end method
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-.method public abstract m()Z
-.end method
+    iget p0, p0, LF3/a;->c:F
 
-.method public abstract n()I
-.end method
+    const-string v1, ")"
 
-.method public abstract o()Z
-.end method
+    invoke-static {v0, v1, p0}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
-.method public abstract p()I
-.end method
+    move-result-object p0
 
-.method public abstract q()Z
-.end method
-
-.method public abstract r()I
-.end method
-
-.method public abstract reset()V
-.end method
-
-.method public abstract s(I)I
-.end method
-
-.method public abstract t()I
-.end method
-
-.method public abstract u()Z
-.end method
-
-.method public abstract v()Z
-.end method
-
-.method public abstract w()I
-.end method
-
-.method public abstract x()Z
-.end method
-
-.method public abstract y()[I
-.end method
-
-.method public abstract z()Z
+    return-object p0
 .end method

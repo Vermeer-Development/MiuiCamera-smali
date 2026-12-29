@@ -43,7 +43,7 @@
 .end method
 
 .method public static main([Ljava/lang/String;)V
-    .locals 5
+    .locals 4
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/lang/Exception;
@@ -60,15 +60,31 @@
 
     const-string v2, "Use:"
 
-    const-string v3, "  HMEFContentsExtractor <filename> <output dir>"
+    invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    const-string v4, ""
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
-    invoke-static {v0, v2, v3, v4, v4}, LA/P;->j(Ljava/io/PrintStream;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    const-string v2, "  HMEFContentsExtractor <filename> <output dir>"
+
+    invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
+    const-string v2, ""
+
+    invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
+    invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
     const-string v2, "Where <filename> is the winmail.dat file to extract,"
 
     invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
     const-string v2, " and <output dir> is where to place the extracted files"
 
@@ -119,9 +135,11 @@
 
     invoke-virtual {v0, v1}, Lorg/apache/poi/hmef/extractor/HMEFContentsExtractor;->extractAttachments(Ljava/io/File;)V
 
-    const-string p0, "Extraction completed"
+    sget-object p0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-virtual {v2, p0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    const-string v0, "Extraction completed"
+
+    invoke-virtual {p0, v0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     return-void
 
@@ -219,7 +237,7 @@
     :cond_2
     const-string v2, "attachment"
 
-    invoke-static {v0, v2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v2
 
@@ -229,7 +247,7 @@
 
     if-eqz v3, :cond_3
 
-    invoke-static {v2}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v2}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v2
 

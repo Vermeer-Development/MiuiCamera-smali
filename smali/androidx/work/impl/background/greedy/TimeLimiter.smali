@@ -21,7 +21,7 @@
         "(Landroidx/work/RunnableScheduler;Landroidx/work/impl/WorkLauncher;J)V",
         "Landroidx/work/impl/StartStopToken;",
         "token",
-        "Lkf/A;",
+        "Lnf/x;",
         "track",
         "(Landroidx/work/impl/StartStopToken;)V",
         "cancel",
@@ -230,11 +230,11 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, LN2/e;
+    new-instance v0, LC/V0;
 
-    const/4 v1, 0x3
+    const/4 v1, 0x4
 
-    invoke-direct {v0, v1, p0, p1}, LN2/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p0, p1}, LC/V0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     iget-object v1, p0, Landroidx/work/impl/background/greedy/TimeLimiter;->lock:Ljava/lang/Object;
 

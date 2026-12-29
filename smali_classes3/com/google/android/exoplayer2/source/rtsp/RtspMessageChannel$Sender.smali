@@ -78,7 +78,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p1
@@ -100,7 +100,6 @@
     invoke-interface {p0, p2, p1}, Lcom/google/android/exoplayer2/source/rtsp/RtspMessageChannel$MessageListener;->onSendingFailed(Ljava/util/List;Ljava/lang/Exception;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -115,11 +114,11 @@
 
     invoke-static {v1}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v2, LA/f2;
+    new-instance v2, LC/r1;
 
-    const/16 v3, 0x15
+    const/16 v3, 0x14
 
-    invoke-direct {v2, v1, v3}, LA/f2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v1, v3}, LC/r1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -130,14 +129,13 @@
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/rtsp/RtspMessageChannel$Sender;->senderThread:Landroid/os/HandlerThread;
 
     invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
 
-    :goto_0
     return-void
 .end method
 

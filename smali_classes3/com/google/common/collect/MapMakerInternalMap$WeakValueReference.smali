@@ -49,9 +49,6 @@
             "()TV;"
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 .end method
 
 .method public abstract getEntry()Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;

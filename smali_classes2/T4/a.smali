@@ -3,157 +3,84 @@
 .source "SourceFile"
 
 
+# instance fields
+.field public final a:I
+
+
 # direct methods
-.method public static final a(Ljava/lang/String;)V
-    .locals 3
-
-    new-instance v0, LUb/h;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    const-string v1, "M_miLive_"
-
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
-
-    new-instance v1, LUb/f;
-
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
-
-    new-instance v2, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
-
-    new-instance v2, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
-
-    new-instance v2, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
-
-    iput-object v1, v0, LUb/h;->b:LUb/f;
-
-    const-string v1, "attr_operate_state"
-
-    invoke-virtual {v0, p0, v1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual {v0}, LUb/h;->d()V
-
-    return-void
-.end method
-
-.method public static final b(Ljava/lang/String;)V
-    .locals 2
-
-    invoke-static {p0}, LT4/a;->a(Ljava/lang/String;)V
-
-    new-instance p0, LUb/h;
+.method public constructor <init>(I)V
+    .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const-string v0, "key_common"
-
-    iput-object v0, p0, LUb/h;->a:Ljava/lang/String;
-
-    new-instance v0, LUb/f;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v1, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v1, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
-
-    new-instance v1, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v1, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
-
-    new-instance v1, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v1, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
-
-    iput-object v0, p0, LUb/h;->b:LUb/f;
-
-    invoke-static {}, Lcom/android/camera/data/data/s;->a()Z
-
-    move-result v0
-
-    invoke-static {v0}, LK3/a;->g(Z)Ljava/lang/String;
-
-    move-result-object v0
-
-    const-string v1, "attr_pro_mode_ai_noise_reduction"
-
-    invoke-virtual {p0, v0, v1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
-    new-instance v0, LH4/k;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    invoke-virtual {p0, v0}, LUb/h;->b(LUb/e;)V
-
-    new-instance v0, LH4/f;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    invoke-virtual {p0, v0}, LUb/h;->b(LUb/e;)V
-
-    invoke-virtual {p0}, LUb/h;->d()V
+    iput p1, p0, LT4/a;->a:I
 
     return-void
 .end method
 
-.method public static final c(Ljava/lang/String;Ljava/lang/String;)V
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
     .locals 3
 
-    new-instance v0, LUb/h;
+    const/4 v0, 0x1
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    if-ne p0, p1, :cond_0
 
-    const-string v1, "M_miLive_"
+    return v0
 
-    iput-object v1, v0, LUb/h;->a:Ljava/lang/String;
+    :cond_0
+    instance-of v1, p1, LT4/a;
 
-    new-instance v1, LUb/f;
+    const/4 v2, 0x0
 
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    if-nez v1, :cond_1
 
-    new-instance v2, Ljava/util/LinkedHashMap;
+    return v2
 
-    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
+    :cond_1
+    check-cast p1, LT4/a;
 
-    iput-object v2, v1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iget p0, p0, LT4/a;->a:I
 
-    new-instance v2, Ljava/util/LinkedHashMap;
+    iget p1, p1, LT4/a;->a:I
 
-    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
+    if-eq p0, p1, :cond_2
 
-    iput-object v2, v1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    return v2
 
-    new-instance v2, Ljava/util/LinkedHashMap;
+    :cond_2
+    return v0
+.end method
 
-    invoke-direct {v2}, Ljava/util/LinkedHashMap;-><init>()V
+.method public final hashCode()I
+    .locals 0
 
-    iput-object v2, v1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iget p0, p0, LT4/a;->a:I
 
-    iput-object v1, v0, LUb/h;->b:LUb/f;
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
 
-    const-string v1, "attr_operate_state"
+    move-result p0
 
-    const-string v2, "attr_menu_place"
+    return p0
+.end method
 
-    invoke-static {v0, v1, p0, v2, p1}, LA3/E2;->g(LUb/h;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
-    return-void
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "MCinemasterBeanForStopRec(monNum="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget p0, p0, LT4/a;->a:I
+
+    const-string v1, ")"
+
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

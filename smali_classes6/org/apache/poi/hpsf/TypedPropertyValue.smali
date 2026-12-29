@@ -104,7 +104,7 @@
 
     const-string v4, " MUST be 0, but it\'s value is "
 
-    invoke-static {v1, v0, v3, v4}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0, v3, v4}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -698,13 +698,12 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     rsub-int/lit8 p1, p1, 0x4
 
-    add-int/2addr p0, p1
+    add-int/2addr p1, p0
 
-    :goto_0
-    return p0
+    return p1
 .end method

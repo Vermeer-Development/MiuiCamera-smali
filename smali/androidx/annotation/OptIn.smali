@@ -30,7 +30,7 @@
         "Landroidx/annotation/OptIn;",
         "",
         "",
-        "LGf/d;",
+        "LJf/d;",
         "markerClass",
         "<init>",
         "(Lkotlin/Array;)V",

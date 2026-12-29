@@ -365,9 +365,9 @@
 .end method
 
 .method public toConfirmInfo()Lcom/xiaomi/continuity/channel/ConfirmInfo;
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/xiaomi/continuity/channel/ConfirmInfo;
+    new-instance v0, Lcom/xiaomi/continuity/channel/ConfirmInfo;
 
     iget v1, p0, Lcom/xiaomi/continuity/channel/ConfirmInfoV2;->mTrustLevel:I
 
@@ -381,11 +381,9 @@
 
     iget v6, p0, Lcom/xiaomi/continuity/channel/ConfirmInfoV2;->mMediumType:I
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Lcom/xiaomi/continuity/channel/ConfirmInfo;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;II)V
 
-    return-object v7
+    return-object v0
 .end method
 
 .method public writeToParcel(Landroid/os/Parcel;I)V

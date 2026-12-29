@@ -31,7 +31,7 @@
         "Landroid/content/ComponentName;",
         "name",
         "Landroid/os/IBinder;",
-        "Lkf/A;",
+        "Lnf/x;",
         "onServiceConnected",
         "(Landroid/content/ComponentName;Landroid/os/IBinder;)V",
         "onServiceDisconnected",
@@ -198,7 +198,7 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_1
+    return p0
 
     :cond_0
     :try_start_0
@@ -217,12 +217,12 @@
     :catchall_0
     move-exception p1
 
-    invoke-static {p1}, Lkf/l;->a(Ljava/lang/Throwable;)Lkf/k$a;
+    invoke-static {p1}, Lnf/j;->a(Ljava/lang/Throwable;)Lnf/i$a;
 
     move-result-object p1
 
     :goto_0
-    invoke-static {p1}, Lkf/k;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
+    invoke-static {p1}, Lnf/i;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
 
     move-result-object v0
 
@@ -241,7 +241,7 @@
 
     move-result-object p0
 
-    instance-of v0, p1, Lkf/k$a;
+    instance-of v0, p1, Lnf/i$a;
 
     if-eqz v0, :cond_2
 
@@ -254,7 +254,6 @@
 
     move-result p0
 
-    :goto_1
     return p0
 .end method
 
@@ -311,11 +310,11 @@
 
     iget-object p1, p0, Lcom/xiaomi/idm/api/IDMBase;->handler:Landroid/os/Handler;
 
-    new-instance v0, LA3/L0;
+    new-instance v0, LC/k1;
 
-    const/16 v1, 0x1c
+    const/16 v1, 0x12
 
-    invoke-direct {v0, p0, v1}, LA3/L0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/k1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -373,11 +372,11 @@
 
     iget-object p1, p0, Lcom/xiaomi/idm/api/IDMBase;->handler:Landroid/os/Handler;
 
-    new-instance v0, LA/b4;
+    new-instance v0, LC/A1;
 
-    const/16 v1, 0x1b
+    const/16 v1, 0x1a
 
-    invoke-direct {v0, p0, v1}, LA/b4;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/A1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -471,26 +470,26 @@
 
     iget-object p1, p0, Lcom/xiaomi/idm/api/IDMBase;->handler:Landroid/os/Handler;
 
-    new-instance p2, LA/h0;
+    new-instance p2, LC/V;
 
-    const/16 v0, 0x18
+    const/16 v0, 0x10
 
-    invoke-direct {p2, p0, v0}, LA/h0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v0}, LC/V;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, p2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/xiaomi/idm/api/IDMBase$mConnection$1;->this$0:Lcom/xiaomi/idm/api/IDMBase;
 
     iget-object p2, p1, Lcom/xiaomi/idm/api/IDMBase;->handler:Landroid/os/Handler;
 
-    new-instance v0, LA/S1;
+    new-instance v0, LC/z1;
 
-    const/16 v1, 0x1a
+    const/16 v1, 0xf
 
-    invoke-direct {v0, p1, v1}, LA/S1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LC/z1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -498,7 +497,6 @@
 
     invoke-static {p0}, Lcom/xiaomi/idm/api/IDMBase;->access$unbindService(Lcom/xiaomi/idm/api/IDMBase;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -553,11 +551,11 @@
 
     iget-object p1, p0, Lcom/xiaomi/idm/api/IDMBase;->handler:Landroid/os/Handler;
 
-    new-instance v0, LA/Y2;
+    new-instance v0, LC3/V1;
 
-    const/16 v1, 0x1a
+    const/16 v1, 0x13
 
-    invoke-direct {v0, p0, v1}, LA/Y2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC3/V1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 

@@ -123,7 +123,7 @@
 
     if-eqz p0, :cond_2
 
-    move v2, v3
+    return v3
 
     :cond_2
     return v2

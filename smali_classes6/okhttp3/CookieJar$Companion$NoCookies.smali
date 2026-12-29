@@ -30,7 +30,7 @@
         "",
         "Lokhttp3/Cookie;",
         "cookies",
-        "Lkf/A;",
+        "Lnf/x;",
         "saveFromResponse",
         "(Lokhttp3/HttpUrl;Ljava/util/List;)V",
         "loadForRequest",
@@ -71,11 +71,11 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "url"
+    const-string p0, "url"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
     return-object p0
 .end method
@@ -92,7 +92,7 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "url"
+    const-string p0, "url"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

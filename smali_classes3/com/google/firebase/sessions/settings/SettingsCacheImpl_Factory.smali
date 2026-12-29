@@ -31,20 +31,20 @@
 
 
 # instance fields
-.field private final backgroundDispatcherProvider:Ljf/a;
+.field private final backgroundDispatcherProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
-            "Lof/h;",
+            "Lmf/a<",
+            "Lrf/g;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final sessionConfigsDataStoreProvider:Ljf/a;
+.field private final sessionConfigsDataStoreProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Landroidx/datastore/core/DataStore<",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
             ">;>;"
@@ -52,10 +52,10 @@
     .end annotation
 .end field
 
-.field private final timeProvider:Ljf/a;
+.field private final timeProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/TimeProvider;",
             ">;"
         }
@@ -64,18 +64,18 @@
 
 
 # direct methods
-.method public constructor <init>(Ljf/a;Ljf/a;Ljf/a;)V
+.method public constructor <init>(Lmf/a;Lmf/a;Lmf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
-            "Lof/h;",
+            "Lmf/a<",
+            "Lrf/g;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/TimeProvider;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Landroidx/datastore/core/DataStore<",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
             ">;>;)V"
@@ -84,27 +84,27 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->backgroundDispatcherProvider:Ljf/a;
+    iput-object p1, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->backgroundDispatcherProvider:Lmf/a;
 
-    iput-object p2, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->timeProvider:Ljf/a;
+    iput-object p2, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->timeProvider:Lmf/a;
 
-    iput-object p3, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->sessionConfigsDataStoreProvider:Ljf/a;
+    iput-object p3, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->sessionConfigsDataStoreProvider:Lmf/a;
 
     return-void
 .end method
 
-.method public static create(Ljf/a;Ljf/a;Ljf/a;)Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;
+.method public static create(Lmf/a;Lmf/a;Lmf/a;)Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
-            "Lof/h;",
+            "Lmf/a<",
+            "Lrf/g;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/TimeProvider;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Landroidx/datastore/core/DataStore<",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
             ">;>;)",
@@ -114,17 +114,17 @@
 
     new-instance v0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;
 
-    invoke-direct {v0, p0, p1, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;-><init>(Ljf/a;Ljf/a;Ljf/a;)V
+    invoke-direct {v0, p0, p1, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;-><init>(Lmf/a;Lmf/a;Lmf/a;)V
 
     return-object v0
 .end method
 
-.method public static newInstance(Lof/h;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;)Lcom/google/firebase/sessions/settings/SettingsCacheImpl;
+.method public static newInstance(Lrf/g;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;)Lcom/google/firebase/sessions/settings/SettingsCacheImpl;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/h;",
+            "Lrf/g;",
             "Lcom/google/firebase/sessions/TimeProvider;",
             "Landroidx/datastore/core/DataStore<",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
@@ -135,7 +135,7 @@
 
     new-instance v0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl;
 
-    invoke-direct {v0, p0, p1, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl;-><init>(Lof/h;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;)V
+    invoke-direct {v0, p0, p1, p2}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl;-><init>(Lrf/g;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;)V
 
     return-object v0
 .end method
@@ -146,31 +146,31 @@
     .locals 2
 
     .line 2
-    iget-object v0, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->backgroundDispatcherProvider:Ljf/a;
+    iget-object v0, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->backgroundDispatcherProvider:Lmf/a;
 
-    invoke-interface {v0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lof/h;
+    check-cast v0, Lrf/g;
 
-    iget-object v1, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->timeProvider:Ljf/a;
+    iget-object v1, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->timeProvider:Lmf/a;
 
-    invoke-interface {v1}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v1}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, Lcom/google/firebase/sessions/TimeProvider;
 
-    iget-object p0, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->sessionConfigsDataStoreProvider:Ljf/a;
+    iget-object p0, p0, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->sessionConfigsDataStoreProvider:Lmf/a;
 
-    invoke-interface {p0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {p0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object p0
 
     check-cast p0, Landroidx/datastore/core/DataStore;
 
-    invoke-static {v0, v1, p0}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->newInstance(Lof/h;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;)Lcom/google/firebase/sessions/settings/SettingsCacheImpl;
+    invoke-static {v0, v1, p0}, Lcom/google/firebase/sessions/settings/SettingsCacheImpl_Factory;->newInstance(Lrf/g;Lcom/google/firebase/sessions/TimeProvider;Landroidx/datastore/core/DataStore;)Lcom/google/firebase/sessions/settings/SettingsCacheImpl;
 
     move-result-object p0
 

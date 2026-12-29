@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field private mComponentRunningCvLens:Lf0/x;
+.field private mComponentRunningCvLens:Lh0/z;
 
 .field private mCurrentIndex:I
 
@@ -53,15 +53,15 @@
     return-void
 .end method
 
-.method public static synthetic Df(Ljava/lang/String;LV3/B;)V
+.method public static synthetic Ef(Ljava/lang/String;LX3/B;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->lambda$onItemSelected$1(Ljava/lang/String;LV3/B;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->lambda$onItemSelected$1(Ljava/lang/String;LX3/B;)V
 
     return-void
 .end method
 
-.method public static synthetic Ff(Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;Landroid/view/View;IZ)V
+.method public static synthetic Gf(Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;Landroid/view/View;IZ)V
     .locals 0
 
     invoke-direct {p0, p1, p2, p3}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->lambda$initView$0(Landroid/view/View;IZ)V
@@ -77,10 +77,10 @@
     return-void
 .end method
 
-.method private static synthetic lambda$onItemSelected$1(Ljava/lang/String;LV3/B;)V
+.method private static synthetic lambda$onItemSelected$1(Ljava/lang/String;LX3/B;)V
     .locals 0
 
-    invoke-interface {p1, p0}, LV3/B;->Uh(Ljava/lang/String;)V
+    invoke-interface {p1, p0}, LX3/B;->Wh(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -92,7 +92,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     new-instance v0, Lcom/android/camera/fragment/EffectItemAdapter$b;
@@ -111,17 +111,17 @@
 
     if-le p1, v3, :cond_3
 
-    sget-object v4, LA/t2;->f:LA/t2;
+    sget-object v4, LC/a2;->f:LC/a2;
 
-    iget-boolean v4, v4, LA/t2;->d:Z
-
-    if-eqz v4, :cond_2
-
-    iget-object v4, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lf0/x;
+    iget-boolean v4, v4, LC/a2;->d:Z
 
     if-eqz v4, :cond_2
 
-    invoke-virtual {v4}, Lf0/x;->getItems()Ljava/util/List;
+    iget-object v4, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lh0/z;
+
+    if-eqz v4, :cond_2
+
+    invoke-virtual {v4}, Lh0/z;->getItems()Ljava/util/List;
 
     move-result-object v4
 
@@ -148,7 +148,7 @@
     goto :goto_0
 
     :cond_1
-    const v4, 0x7f1407a2
+    const v4, 0x7f14086c
 
     :goto_0
     invoke-virtual {p0, v4}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
@@ -165,17 +165,17 @@
     :cond_3
     if-le p2, v3, :cond_5
 
-    sget-object p1, LA/t2;->f:LA/t2;
+    sget-object p1, LC/a2;->f:LC/a2;
 
-    iget-boolean p1, p1, LA/t2;->d:Z
-
-    if-eqz p1, :cond_4
-
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lf0/x;
+    iget-boolean p1, p1, LC/a2;->d:Z
 
     if-eqz p1, :cond_4
 
-    invoke-virtual {p1}, Lf0/x;->getItems()Ljava/util/List;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lh0/z;
+
+    if-eqz p1, :cond_4
+
+    invoke-virtual {p1}, Lh0/z;->getItems()Ljava/util/List;
 
     move-result-object p1
 
@@ -213,6 +213,7 @@
     invoke-virtual {p0, p2, v1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(ILjava/lang/Object;)V
 
     :cond_5
+    :goto_1
     return-void
 .end method
 
@@ -251,15 +252,15 @@
     invoke-virtual {v2, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 11
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p2
 
     .line 12
-    iget v3, p2, Le0/o;->s:I
+    iget v3, p2, Lg0/s;->s:I
 
     .line 13
-    invoke-virtual {p2, v3}, Le0/o;->B(I)I
+    invoke-virtual {p2, v3}, Lg0/s;->B(I)I
 
     move-result p2
 
@@ -275,9 +276,9 @@
 
     .line 16
     :try_start_0
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lf0/x;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lh0/z;
 
-    invoke-virtual {p2}, Lf0/x;->getItems()Ljava/util/List;
+    invoke-virtual {p2}, Lh0/z;->getItems()Ljava/util/List;
 
     move-result-object p2
 
@@ -290,9 +291,9 @@
     iget-object p2, p2, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
     .line 17
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lf0/x;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lh0/z;
 
-    invoke-virtual {v1}, Lf0/x;->getItems()Ljava/util/List;
+    invoke-virtual {v1}, Lh0/z;->getItems()Ljava/util/List;
 
     move-result-object v1
 
@@ -347,15 +348,15 @@
     .line 21
     :cond_0
     :goto_0
-    invoke-static {}, LV3/B;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/B;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA3/m;
+    new-instance v1, Lcom/android/camera/features/mode/capture/n;
 
-    const/4 v2, 0x5
+    const/4 v2, 0x3
 
-    invoke-direct {v1, p2, v2}, LA3/m;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, p2, v2}, Lcom/android/camera/features/mode/capture/n;-><init>(Ljava/lang/String;I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -365,7 +366,7 @@
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     .line 23
     :goto_1
@@ -393,7 +394,6 @@
 
     invoke-static {p0, p1, p2}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -438,20 +438,20 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mLastIndex:I
 
-    invoke-static {}, Ls0/b;->N()Z
+    invoke-static {}, Lu0/b;->N()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
     if-eqz v0, :cond_2
 
     :cond_1
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -493,10 +493,10 @@
 
 
 # virtual methods
-.method public configFragmentData(LT/b;)V
+.method public configFragmentData(LV/b;)V
     .locals 2
 
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/4 p0, 0x0
 
@@ -504,19 +504,19 @@
 
     const/4 v1, 0x4
 
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
 
     const/4 v0, 0x6
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/4 v0, 0x2
 
     new-array p0, p0, [I
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
@@ -606,19 +606,19 @@
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mCvLensParent:Landroid/widget/LinearLayout;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class v0, Lf0/x;
+    const-class v0, Lh0/z;
 
-    invoke-virtual {p1, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/x;
+    check-cast p1, Lh0/z;
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lf0/x;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lh0/z;
 
     new-instance p1, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;
 
@@ -626,21 +626,21 @@
 
     move-result-object v0
 
-    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lf0/x;
+    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lh0/z;
 
     invoke-direct {p1, v0, v2}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;-><init>(Landroid/content/Context;Lcom/android/camera/data/data/c;)V
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mCvLensAdapter:Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter;
 
-    new-instance v0, LA/j0;
+    new-instance v0, LAc/p;
 
-    const/4 v2, 0x5
+    const/4 v2, 0x7
 
-    invoke-direct {v0, p0, v2}, LA/j0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v2}, LAc/p;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;->setOnItemSelectListener(Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;)V
 
-    new-instance p1, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens$1;
+    new-instance v3, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens$1;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
@@ -652,111 +652,109 @@
 
     const/4 v7, 0x0
 
-    move-object v3, p1
-
     move-object v4, p0
 
     invoke-direct/range {v3 .. v8}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens$1;-><init>(Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;Landroid/content/Context;IZLjava/lang/String;)V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mLayoutManager:Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;
+    iput-object v3, v4, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mLayoutManager:Lcom/android/camera/fragment/beauty/LinearLayoutManagerWrapper;
 
-    new-instance p1, Lcom/android/camera/fragment/DefaultItemAnimator;
+    new-instance p0, Lcom/android/camera/fragment/DefaultItemAnimator;
 
-    invoke-direct {p1}, Lcom/android/camera/fragment/DefaultItemAnimator;-><init>()V
+    invoke-direct {p0}, Lcom/android/camera/fragment/DefaultItemAnimator;-><init>()V
 
     const-wide/16 v2, 0x96
 
-    invoke-virtual {p1, v2, v3}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setChangeDuration(J)V
+    invoke-virtual {p0, v2, v3}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setChangeDuration(J)V
 
-    invoke-virtual {p1, v2, v3}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setMoveDuration(J)V
+    invoke-virtual {p0, v2, v3}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setMoveDuration(J)V
 
-    invoke-virtual {p1, v2, v3}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setAddDuration(J)V
+    invoke-virtual {p0, v2, v3}, Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;->setAddDuration(J)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, v4, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v0, p1}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
+    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/RecyclerView;->setItemAnimator(Landroidx/recyclerview/widget/RecyclerView$ItemAnimator;)V
 
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mCvLensItemPadding:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$ImageTextItemPadding;
+    iget-object p0, v4, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mCvLensItemPadding:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$ImageTextItemPadding;
 
-    if-nez p1, :cond_0
+    if-nez p0, :cond_0
 
-    new-instance p1, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter$CvLensItemPadding;
+    new-instance p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter$CvLensItemPadding;
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
-    move-result-object v0
+    move-result-object p1
 
-    invoke-direct {p1, v0}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter$CvLensItemPadding;-><init>(Landroid/content/Context;)V
+    invoke-direct {p0, p1}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/CvLensAdapter$CvLensItemPadding;-><init>(Landroid/content/Context;)V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mCvLensItemPadding:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$ImageTextItemPadding;
+    iput-object p0, v4, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mCvLensItemPadding:Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$ImageTextItemPadding;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, v4, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-virtual {v0, p1}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
+    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
 
     :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+
+    move-result-object p0
+
+    iget p0, p0, Landroid/util/DisplayMetrics;->widthPixels:I
+
+    iput p0, v4, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mTotalWidth:I
+
+    invoke-virtual {v4}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p0
+
+    const p1, 0x7f070385
+
+    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result p0
+
+    iput p0, v4, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mHolderWidth:I
+
+    iget-object p0, v4, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lh0/z;
+
+    iget p1, v4, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    iget-object p1, v4, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lh0/z;
+
+    invoke-virtual {p1}, Lh0/z;->getItems()Ljava/util/List;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
+    if-eqz p1, :cond_2
 
-    move-result-object p1
+    :goto_0
+    invoke-interface {p1}, Ljava/util/List;->size()I
 
-    iget p1, p1, Landroid/util/DisplayMetrics;->widthPixels:I
+    move-result v0
 
-    iput p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mTotalWidth:I
+    if-ge v1, v0, :cond_2
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p1
-
-    const v0, 0x7f070385
-
-    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result p1
-
-    iput p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mHolderWidth:I
-
-    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lf0/x;
-
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-virtual {p1, v0}, Lcom/android/camera/data/data/c;->getComponentValue(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lf0/x;
-
-    invoke-virtual {v0}, Lf0/x;->getItems()Ljava/util/List;
+    invoke-interface {p1, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v0
 
-    if-eqz v0, :cond_2
+    check-cast v0, Lcom/android/camera/data/data/d;
 
-    :goto_0
-    invoke-interface {v0}, Ljava/util/List;->size()I
+    iget-object v0, v0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    move-result v2
+    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-ge v1, v2, :cond_2
+    move-result v0
 
-    invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    if-eqz v0, :cond_1
 
-    move-result-object v2
-
-    check-cast v2, Lcom/android/camera/data/data/d;
-
-    iget-object v2, v2, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
-
-    invoke-virtual {v2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    iput v1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mCurrentIndex:I
+    iput v1, v4, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mCurrentIndex:I
 
     goto :goto_1
 
@@ -767,7 +765,7 @@
 
     :cond_2
     :goto_1
-    invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->showCvLens()V
+    invoke-virtual {v4}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->showCvLens()V
 
     return-void
 .end method
@@ -848,13 +846,13 @@
 
     move-result v0
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_3
 
-    invoke-static {}, LZ3/a;->b()Z
+    invoke-static {}, Lb4/a;->b()Z
 
     move-result v0
 
-    if-nez v0, :cond_4
+    if-nez v0, :cond_3
 
     invoke-virtual {p1}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
@@ -868,37 +866,36 @@
     :cond_1
     iget v0, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mCurrentIndex:I
 
-    if-ne v0, p2, :cond_3
+    if-ne v0, p2, :cond_2
 
     .line 6
-    sget-object p2, LA/t2;->f:LA/t2;
+    sget-object p2, LC/a2;->f:LC/a2;
 
-    iget-boolean p2, p2, LA/t2;->d:Z
+    iget-boolean p2, p2, LC/a2;->d:Z
 
-    if-eqz p2, :cond_2
+    if-eqz p2, :cond_3
 
     .line 7
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
 
     move-result p0
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_3
 
     const p0, 0x8000
 
     .line 8
     invoke-virtual {p1, p0}, Landroid/view/View;->sendAccessibilityEvent(I)V
 
-    :cond_2
     return-void
 
-    :cond_3
+    :cond_2
     const/4 p1, 0x1
 
     .line 9
     invoke-direct {p0, p2, p1}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->onItemSelected(IZ)V
 
-    :cond_4
+    :cond_3
     :goto_0
     return-void
 .end method
@@ -932,7 +929,7 @@
 
     if-ne p3, p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/16 p1, 0x40
@@ -954,13 +951,14 @@
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->onBackEvent(I)Z
 
     :cond_2
+    :goto_1
     return-void
 .end method
 
 .method public reInit()V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lf0/x;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lh0/z;
 
     iget v1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
@@ -968,7 +966,7 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lf0/x;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lh0/z;
 
     invoke-virtual {v1, v0}, Lcom/android/camera/data/data/c;->findIndexOfValue(Ljava/lang/String;)I
 
@@ -991,9 +989,9 @@
     :cond_0
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mCvLensParent:Landroid/widget/LinearLayout;
 
-    invoke-static {v0}, LO/a;->d(Landroid/view/View;)V
+    invoke-static {v0}, LQ/a;->d(Landroid/view/View;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lf0/x;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mComponentRunningCvLens:Lh0/z;
 
     const/16 v1, 0xab
 
@@ -1013,7 +1011,7 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v1
 
@@ -1031,7 +1029,7 @@
     :goto_0
     const/16 v3, 0x3c
 
-    invoke-static {v0, v1, v3, v2}, LM/i;->c(Landroid/view/View;III)V
+    invoke-static {v0, v1, v3, v2}, LO/h;->c(Landroid/view/View;III)V
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->reInit()V
 
@@ -1045,7 +1043,7 @@
         .end annotation
     .end param
 
-    invoke-static {p1}, Lr5/c;->b(Landroid/view/View;)V
+    invoke-static {p1}, Lt5/c;->b(Landroid/view/View;)V
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -1123,7 +1121,7 @@
         .end annotation
     .end param
 
-    invoke-static {p1}, Lr5/c;->b(Landroid/view/View;)V
+    invoke-static {p1}, Lt5/c;->b(Landroid/view/View;)V
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -1169,7 +1167,7 @@
 
     iput v0, p1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result v0
 
@@ -1219,7 +1217,7 @@
         .end annotation
     .end param
 
-    invoke-static {p1}, Lr5/c;->b(Landroid/view/View;)V
+    invoke-static {p1}, Lt5/c;->b(Landroid/view/View;)V
 
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/cv/cvlens/FragmentCvLens;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -1291,7 +1289,7 @@
 
     iput v0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result v0
 
@@ -1299,21 +1297,21 @@
 
     if-eqz v0, :cond_1
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-boolean v0, LG7/c;->c:Z
+    sget-boolean v0, LI7/d;->c:Z
 
     if-eqz v0, :cond_1
 
-    sget-boolean v0, Ls0/e;->n:Z
+    sget-boolean v0, Lu0/d;->n:Z
 
     if-eqz v0, :cond_0
 
-    invoke-static {p2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -1323,7 +1321,7 @@
 
     iput p2, p1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -1334,7 +1332,7 @@
     goto :goto_1
 
     :cond_0
-    invoke-static {p2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -1344,7 +1342,7 @@
 
     iput v0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {p2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -1355,17 +1353,17 @@
     goto :goto_1
 
     :cond_1
-    invoke-static {}, Ls0/b;->d()Z
+    invoke-static {}, Lu0/b;->d()Z
 
     move-result v0
 
     if-eqz v0, :cond_3
 
-    sget-boolean v0, Ls0/e;->n:Z
+    sget-boolean v0, Lu0/d;->n:Z
 
     if-eqz v0, :cond_2
 
-    invoke-static {p2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -1378,7 +1376,7 @@
     goto :goto_0
 
     :cond_2
-    invoke-static {p2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -1389,7 +1387,7 @@
     iput p2, p1, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
     :goto_0
-    invoke-static {v1}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v1}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p2
 
@@ -1410,7 +1408,7 @@
 
     move-result p2
 
-    sget-boolean v0, Ls0/e;->n:Z
+    sget-boolean v0, Lu0/d;->n:Z
 
     if-eqz v0, :cond_4
 

@@ -50,11 +50,11 @@
     .end param
 
     .line 1
-    new-instance v0, Landroidx/core/view/k;
+    new-instance v0, Landroidx/core/view/a;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v1, Landroidx/core/view/l;
+    new-instance v1, Landroidx/core/view/b;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
@@ -299,11 +299,11 @@
 
     const v3, 0x7fffffff
 
-    if-ne v1, v3, :cond_1
+    if-ne v1, v3, :cond_0
 
     iget-object p1, p0, Landroidx/core/view/DifferentialMotionFlingController;->mVelocityTracker:Landroid/view/VelocityTracker;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_3
 
     invoke-virtual {p1}, Landroid/view/VelocityTracker;->recycle()V
 
@@ -311,10 +311,9 @@
 
     iput-object p1, p0, Landroidx/core/view/DifferentialMotionFlingController;->mVelocityTracker:Landroid/view/VelocityTracker;
 
-    :cond_0
     return-void
 
-    :cond_1
+    :cond_0
     invoke-direct {p0, p1, p2}, Landroidx/core/view/DifferentialMotionFlingController;->getCurrentVelocity(Landroid/view/MotionEvent;I)F
 
     move-result p1
@@ -333,7 +332,7 @@
 
     const/4 v1, 0x0
 
-    if-nez v0, :cond_2
+    if-nez v0, :cond_1
 
     iget v0, p0, Landroidx/core/view/DifferentialMotionFlingController;->mLastFlingVelocity:F
 
@@ -343,18 +342,18 @@
 
     cmpl-float v0, p1, v0
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_2
 
     cmpl-float p1, p1, v1
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
-    :cond_2
+    :cond_1
     iget-object p1, p0, Landroidx/core/view/DifferentialMotionFlingController;->mTarget:Landroidx/core/view/DifferentialMotionFlingTarget;
 
     invoke-interface {p1}, Landroidx/core/view/DifferentialMotionFlingTarget;->stopDifferentialMotionFling()V
 
-    :cond_3
+    :cond_2
     invoke-static {p2}, Ljava/lang/Math;->abs(F)F
 
     move-result p1
@@ -369,6 +368,7 @@
 
     if-gez p1, :cond_4
 
+    :cond_3
     return-void
 
     :cond_4

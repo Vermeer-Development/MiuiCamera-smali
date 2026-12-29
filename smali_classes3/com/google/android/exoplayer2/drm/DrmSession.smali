@@ -38,7 +38,7 @@
 
     if-ne p0, p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     const/4 v0, 0x0
@@ -53,6 +53,7 @@
     invoke-interface {p0, v0}, Lcom/google/android/exoplayer2/drm/DrmSession;->release(Lcom/google/android/exoplayer2/drm/DrmSessionEventListener$EventDispatcher;)V
 
     :cond_2
+    :goto_0
     return-void
 .end method
 

@@ -31,7 +31,7 @@
         "()Lcom/faceunity/core/renderer/base/FUAbstractRenderer;",
         "",
         "isOpen",
-        "Lkf/A;",
+        "Lnf/x;",
         "setDrawFrameSwitch",
         "(Z)V",
         "setRenderKitSwitch",
@@ -100,7 +100,7 @@
         "mPreviewBitmapSwitch",
         "Lcom/faceunity/core/faceunity/FURenderKit;",
         "mFURenderKit$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getMFURenderKit",
         "()Lcom/faceunity/core/faceunity/FURenderKit;",
         "mFURenderKit",
@@ -168,7 +168,7 @@
 
 .field private mDrawFrameSwitch:Z
 
-.field private final mFURenderKit$delegate:Lkf/f;
+.field private final mFURenderKit$delegate:Lnf/e;
 
 .field private mFURenderKitSwitch:Z
 
@@ -217,11 +217,11 @@
 
     sget-object v1, Lcom/faceunity/core/renderer/base/FUAbstractRenderer$mFURenderKit$2;->INSTANCE:Lcom/faceunity/core/renderer/base/FUAbstractRenderer$mFURenderKit$2;
 
-    invoke-static {v1}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {v1}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object v1
 
-    iput-object v1, p0, Lcom/faceunity/core/renderer/base/FUAbstractRenderer;->mFURenderKit$delegate:Lkf/f;
+    iput-object v1, p0, Lcom/faceunity/core/renderer/base/FUAbstractRenderer;->mFURenderKit$delegate:Lnf/e;
 
     new-instance v1, Ljava/util/concurrent/locks/ReentrantLock;
 
@@ -411,9 +411,9 @@
 .method private final getMFURenderKit()Lcom/faceunity/core/faceunity/FURenderKit;
     .locals 0
 
-    iget-object p0, p0, Lcom/faceunity/core/renderer/base/FUAbstractRenderer;->mFURenderKit$delegate:Lkf/f;
+    iget-object p0, p0, Lcom/faceunity/core/renderer/base/FUAbstractRenderer;->mFURenderKit$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -700,15 +700,17 @@
 
     invoke-static {v1, v2, p1, p2}, Lcom/faceunity/toolbox/utils/FUGLUtils;->changeMvpMatrixCrop(FFFF)[F
 
-    move-result-object v1
+    move-result-object p1
 
     iget-object p0, p0, Lcom/faceunity/core/renderer/base/FUAbstractRenderer;->mFURendererMvpMatrixMap:Ljava/util/HashMap;
 
-    const-string p1, "matrix"
+    const-string p2, "matrix"
 
-    invoke-static {v1, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0, v0, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, v0, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-object p1
 
     :cond_0
     return-object v1
@@ -731,7 +733,7 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Lcom/faceunity/toolbox/utils/FUGLUtils;->CAMERA_TEXTURE_MATRIX_BACK:[F
@@ -740,7 +742,6 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :goto_0
     return-object p0
 .end method
 
@@ -761,7 +762,7 @@
 
     if-nez v0, :cond_0
 
-    return v1
+    goto :goto_0
 
     :cond_0
     iget-boolean v0, p0, Lcom/faceunity/core/renderer/base/FUAbstractRenderer;->mPreviewBitmapSwitch:Z
@@ -779,7 +780,7 @@
 
     if-nez v0, :cond_2
 
-    return v1
+    goto :goto_0
 
     :cond_2
     invoke-virtual {p0}, Lcom/faceunity/core/renderer/base/FUAbstractRenderer;->buildFURenderInputData()Lcom/faceunity/core/entity/FURenderInputData;
@@ -792,6 +793,7 @@
 
     if-nez v2, :cond_3
 
+    :goto_0
     return v1
 
     :cond_3
@@ -848,14 +850,14 @@
 
     move-result-object v1
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_5
     invoke-static {v2}, Lcom/faceunity/toolbox/utils/FUDecimalUtils;->copyArray([F)[F
 
     move-result-object v1
 
-    :goto_0
+    :goto_1
     new-instance v2, Lcom/faceunity/core/renderer/entity/FUDrawFrameMatrix;
 
     invoke-direct {v2, v3, v1}, Lcom/faceunity/core/renderer/entity/FUDrawFrameMatrix;-><init>([F[F)V
@@ -1144,12 +1146,11 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method

@@ -34,13 +34,13 @@
 .method public final run()V
     .locals 2
 
-    iget v0, p0, Landroidx/core/location/p;->c:I
+    iget-object v0, p0, Landroidx/core/location/p;->a:Landroidx/core/location/LocationManagerCompat$PreRGnssStatusTransport;
 
-    iget-object v1, p0, Landroidx/core/location/p;->a:Landroidx/core/location/LocationManagerCompat$PreRGnssStatusTransport;
+    iget-object v1, p0, Landroidx/core/location/p;->b:Ljava/util/concurrent/Executor;
 
-    iget-object p0, p0, Landroidx/core/location/p;->b:Ljava/util/concurrent/Executor;
+    iget p0, p0, Landroidx/core/location/p;->c:I
 
-    invoke-static {v1, p0, v0}, Landroidx/core/location/LocationManagerCompat$PreRGnssStatusTransport;->b(Landroidx/core/location/LocationManagerCompat$PreRGnssStatusTransport;Ljava/util/concurrent/Executor;I)V
+    invoke-static {v0, v1, p0}, Landroidx/core/location/LocationManagerCompat$PreRGnssStatusTransport;->b(Landroidx/core/location/LocationManagerCompat$PreRGnssStatusTransport;Ljava/util/concurrent/Executor;I)V
 
     return-void
 .end method

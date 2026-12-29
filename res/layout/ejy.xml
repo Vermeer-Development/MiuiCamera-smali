@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout android:paddingBottom="@dimen/cou" android:layout_width="fill_parent" android:layout_height="wrap_content"
+<LinearLayout android:gravity="center" android:orientation="vertical" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <TextView android:textSize="@dimen/cow" android:textColor="@color/vv_dialog_message_color" android:id="@id/tv_wizard_no_wifi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ft7" android:layout_centerHorizontal="true" android:paddingStart="@dimen/cox" android:paddingEnd="@dimen/cox" />
-</RelativeLayout>
+    <miuix.recyclerview.widget.RecyclerView android:id="@id/remote_device_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dhb" android:layout_marginBottom="@dimen/dhb" />
+</LinearLayout>

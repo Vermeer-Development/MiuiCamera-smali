@@ -3,96 +3,64 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;
+.field public final synthetic a:Landroid/text/SpannableStringBuilder;
 
-.field public final synthetic b:F
+.field public final synthetic b:Ljava/util/concurrent/atomic/AtomicInteger;
 
-.field public final synthetic c:F
+.field public final synthetic c:Landroid/text/Spanned;
 
-.field public final synthetic d:I
+.field public final synthetic d:Ljava/util/concurrent/atomic/AtomicInteger;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;FFI)V
+.method public synthetic constructor <init>(Landroid/text/SpannableStringBuilder;Ljava/util/concurrent/atomic/AtomicInteger;Landroid/text/Spanned;Ljava/util/concurrent/atomic/AtomicInteger;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/beauty/F;->a:Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/F;->a:Landroid/text/SpannableStringBuilder;
 
-    iput p2, p0, Lcom/android/camera/fragment/beauty/F;->b:F
+    iput-object p2, p0, Lcom/android/camera/fragment/beauty/F;->b:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    iput p3, p0, Lcom/android/camera/fragment/beauty/F;->c:F
+    iput-object p3, p0, Lcom/android/camera/fragment/beauty/F;->c:Landroid/text/Spanned;
 
-    iput p4, p0, Lcom/android/camera/fragment/beauty/F;->d:I
+    iput-object p4, p0, Lcom/android/camera/fragment/beauty/F;->d:Ljava/util/concurrent/atomic/AtomicInteger;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 4
+.method public final accept(Ljava/lang/Object;)V
+    .locals 3
 
-    sget v0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->m:I
+    check-cast p1, Landroid/text/style/URLSpan;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/F;->a:Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/F;->a:Landroid/text/SpannableStringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v0, p1}, Landroid/text/SpannableStringBuilder;->removeSpan(Ljava/lang/Object;)V
 
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    iget-object v0, p0, Lcom/android/camera/fragment/beauty/F;->c:Landroid/text/Spanned;
 
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Float;
-
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    move-result p1
-
-    iget v1, p0, Lcom/android/camera/fragment/beauty/F;->c:F
-
-    iget v2, p0, Lcom/android/camera/fragment/beauty/F;->b:F
-
-    invoke-static {v1, v2, p1, v2}, LA/y3;->a(FFFF)F
+    invoke-interface {v0, p1}, Landroid/text/Spanned;->getSpanStart(Ljava/lang/Object;)I
 
     move-result v1
 
-    iput v1, v0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->e:F
+    iget-object v2, p0, Lcom/android/camera/fragment/beauty/F;->b:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    iget-object v1, v0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->j:Landroid/animation/ArgbEvaluator;
+    invoke-virtual {v2, v1}, Ljava/util/concurrent/atomic/AtomicInteger;->set(I)V
 
-    iget v2, v0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->l:I
-
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    iget v3, v0, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->k:I
-
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v3
-
-    invoke-virtual {v1, p1, v2, v3}, Landroid/animation/ArgbEvaluator;->evaluate(FLjava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Integer;
-
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    invoke-interface {v0, p1}, Landroid/text/Spanned;->getSpanEnd(Ljava/lang/Object;)I
 
     move-result p1
 
-    iget p0, p0, Lcom/android/camera/fragment/beauty/F;->d:I
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/F;->d:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    invoke-virtual {v0, p0, p1}, Lcom/android/camera/fragment/beauty/SubEffectIndicatorLayout;->b(II)V
-
-    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
+    invoke-virtual {p0, p1}, Ljava/util/concurrent/atomic/AtomicInteger;->set(I)V
 
     return-void
 .end method

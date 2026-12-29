@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/ui/k0;
-.super Lij/g;
+.super Lmj/g;
 .source "SourceFile"
 
 
@@ -35,7 +35,7 @@
 .method public final getInterpolation(F)F
     .locals 5
 
-    invoke-super {p0, p1}, Lij/g;->getInterpolation(F)F
+    invoke-super {p0, p1}, Lmj/g;->getInterpolation(F)F
 
     move-result p1
 
@@ -45,7 +45,7 @@
 
     iget v1, p0, Lcom/android/camera/ui/k0;->a:F
 
-    invoke-static {v0, v1, p1, v1}, LA/y3;->a(FFFF)F
+    invoke-static {v0, v1, p1, v1}, LA2/l;->c(FFFF)F
 
     move-result v0
 

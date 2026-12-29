@@ -72,7 +72,7 @@
 .end method
 
 .method private final deriveTraceTagFromClassName(Ljava/lang/String;)Ljava/lang/String;
-    .locals 2
+    .locals 1
 
     const-string p0, "."
 
@@ -80,11 +80,9 @@
 
     move-result-object p0
 
-    const/4 v0, 0x0
+    const/4 v0, 0x6
 
-    const/4 v1, 0x6
-
-    invoke-static {p1, p0, v0, v1}, LQg/p;->a0(Ljava/lang/CharSequence;[Ljava/lang/String;II)Ljava/util/List;
+    invoke-static {p1, p0, v0}, LTg/p;->P(Ljava/lang/CharSequence;[Ljava/lang/String;I)Ljava/util/List;
 
     move-result-object p0
 
@@ -92,11 +90,13 @@
 
     move-result p1
 
-    const/4 v1, 0x1
+    const/4 v0, 0x1
 
-    if-ne p1, v1, :cond_0
+    if-ne p1, v0, :cond_0
 
-    invoke-interface {p0, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    const/4 p1, 0x0
+
+    invoke-interface {p0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -105,7 +105,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, Llf/t;->X(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {p0}, Lof/u;->Z(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -120,13 +120,12 @@
 
     if-gt p1, v0, :cond_1
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
-    invoke-static {v0, p0}, LQg/q;->j0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LTg/q;->Y(ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 .end method

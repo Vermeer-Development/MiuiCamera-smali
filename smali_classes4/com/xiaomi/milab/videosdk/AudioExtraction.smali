@@ -78,9 +78,9 @@
 
     invoke-virtual/range {v0 .. v6}, Lcom/xiaomi/milab/videosdk/AudioExtraction;->nativeExtractAudio(Ljava/lang/String;IILjava/lang/String;II)J
 
-    move-result-wide v0
+    move-result-wide v1
 
-    iput-wide v0, p0, Lcom/xiaomi/milab/videosdk/AudioExtraction;->mHandler:J
+    iput-wide v1, v0, Lcom/xiaomi/milab/videosdk/AudioExtraction;->mHandler:J
 
     return-void
 .end method

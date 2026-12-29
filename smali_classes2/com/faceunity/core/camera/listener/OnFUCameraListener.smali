@@ -13,7 +13,7 @@
         "",
         "Lcom/faceunity/core/camera/entity/FUCameraPreviewData;",
         "previewData",
-        "Lkf/A;",
+        "Lnf/x;",
         "onPreviewFrame",
         "(Lcom/faceunity/core/camera/entity/FUCameraPreviewData;)V",
         "lib_core_release"

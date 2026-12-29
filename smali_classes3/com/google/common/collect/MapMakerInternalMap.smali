@@ -11,6 +11,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation system Ldalvik/annotation/MemberClasses;
     value = {
         Lcom/google/common/collect/MapMakerInternalMap$SerializationProxy;,
@@ -72,8 +75,6 @@
 
 
 # static fields
-.field static final CLEANUP_EXECUTOR_DELAY_SECS:J = 0x3cL
-
 .field static final CONTAINS_VALUE_RETRIES:I = 0x3
 
 .field static final DRAIN_MAX:I = 0x10
@@ -119,9 +120,6 @@
             "TK;TV;>;>;"
         }
     .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-    .end annotation
 .end field
 
 .field final keyEquivalence:Lcom/google/common/base/Equivalence;
@@ -140,9 +138,6 @@
             "Ljava/util/Set<",
             "TK;>;"
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
     .end annotation
 .end field
 
@@ -166,9 +161,6 @@
             "Ljava/util/Collection<",
             "TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
     .end annotation
 .end field
 
@@ -287,9 +279,7 @@
 
     if-ge p2, v1, :cond_3
 
-    const/4 v1, -0x1
-
-    invoke-virtual {p0, v0, v1}, Lcom/google/common/collect/MapMakerInternalMap;->createSegment(II)Lcom/google/common/collect/MapMakerInternalMap$Segment;
+    invoke-virtual {p0, v0}, Lcom/google/common/collect/MapMakerInternalMap;->createSegment(I)Lcom/google/common/collect/MapMakerInternalMap$Segment;
 
     move-result-object v1
 
@@ -303,7 +293,7 @@
     return-void
 .end method
 
-.method public static synthetic access$900(Ljava/util/Collection;)Ljava/util/ArrayList;
+.method public static synthetic access$1800(Ljava/util/Collection;)Ljava/util/ArrayList;
     .locals 0
 
     invoke-static {p0}, Lcom/google/common/collect/MapMakerInternalMap;->toArrayList(Ljava/util/Collection;)Ljava/util/ArrayList;
@@ -528,6 +518,26 @@
     throw p0
 .end method
 
+.method private readObject(Ljava/io/ObjectInputStream;)V
+    .locals 0
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/InvalidObjectException;
+        }
+    .end annotation
+
+    new-instance p0, Ljava/io/InvalidObjectException;
+
+    const-string p1, "Use SerializationProxy"
+
+    invoke-direct {p0, p1}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
 .method public static rehash(I)I
     .locals 2
 
@@ -644,10 +654,6 @@
 
 .method public containsKey(Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
 
     if-nez p1, :cond_0
 
@@ -672,11 +678,7 @@
 .end method
 
 .method public containsValue(Ljava/lang/Object;)Z
-    .locals 16
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
+    .locals 17
 
     move-object/from16 v0, p1
 
@@ -737,9 +739,11 @@
 
     move-result-object v15
 
+    move/from16 v16, v1
+
     if-eqz v15, :cond_1
 
-    invoke-virtual/range {p0 .. p0}, Lcom/google/common/collect/MapMakerInternalMap;->valueEquivalence()Lcom/google/common/base/Equivalence;
+    invoke-virtual {v2}, Lcom/google/common/collect/MapMakerInternalMap;->valueEquivalence()Lcom/google/common/base/Equivalence;
 
     move-result-object v1
 
@@ -758,18 +762,20 @@
 
     move-result-object v14
 
-    const/4 v1, 0x0
+    move/from16 v1, v16
 
     goto :goto_3
 
     :cond_2
-    add-int/lit8 v13, v13, 0x1
+    move/from16 v16, v1
 
-    const/4 v1, 0x0
+    add-int/lit8 v13, v13, 0x1
 
     goto :goto_2
 
     :cond_3
+    move/from16 v16, v1
+
     iget v1, v11, Lcom/google/common/collect/MapMakerInternalMap$Segment;->modCount:I
 
     int-to-long v11, v1
@@ -778,16 +784,16 @@
 
     add-int/lit8 v10, v10, 0x1
 
-    const/4 v1, 0x0
+    move/from16 v1, v16
 
     goto :goto_1
 
     :cond_4
+    move/from16 v16, v1
+
     cmp-long v1, v8, v4
 
     if-nez v1, :cond_5
-
-    const/4 v0, 0x0
 
     goto :goto_4
 
@@ -796,15 +802,15 @@
 
     move-wide v4, v8
 
-    const/4 v1, 0x0
+    move/from16 v1, v16
 
     goto :goto_0
 
     :cond_6
-    move v0, v1
+    move/from16 v16, v1
 
     :goto_4
-    return v0
+    return v16
 .end method
 
 .method public copyEntry(Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;)Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
@@ -833,11 +839,11 @@
     return-object p0
 .end method
 
-.method public createSegment(II)Lcom/google/common/collect/MapMakerInternalMap$Segment;
+.method public createSegment(I)Lcom/google/common/collect/MapMakerInternalMap$Segment;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "(II)",
+            "(I)",
             "Lcom/google/common/collect/MapMakerInternalMap$Segment<",
             "TK;TV;TE;TS;>;"
         }
@@ -845,7 +851,7 @@
 
     iget-object v0, p0, Lcom/google/common/collect/MapMakerInternalMap;->entryHelper:Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;
 
-    invoke-interface {v0, p0, p1, p2}, Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;->newSegment(Lcom/google/common/collect/MapMakerInternalMap;II)Lcom/google/common/collect/MapMakerInternalMap$Segment;
+    invoke-interface {v0, p0, p1}, Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;->newSegment(Lcom/google/common/collect/MapMakerInternalMap;I)Lcom/google/common/collect/MapMakerInternalMap$Segment;
 
     move-result-object p0
 
@@ -867,7 +873,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/google/common/collect/MapMakerInternalMap$EntrySet;
@@ -876,16 +882,11 @@
 
     iput-object v0, p0, Lcom/google/common/collect/MapMakerInternalMap;->entrySet:Ljava/util/Set;
 
-    :goto_0
     return-object v0
 .end method
 
 .method public get(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -918,10 +919,6 @@
 
 .method public getEntry(Ljava/lang/Object;)Lcom/google/common/collect/MapMakerInternalMap$InternalEntry;
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1073,7 +1070,7 @@
 
     if-nez p0, :cond_4
 
-    move v2, v6
+    return v6
 
     :cond_4
     return v2
@@ -1111,12 +1108,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1134,7 +1130,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/google/common/collect/MapMakerInternalMap$KeySet;
@@ -1143,7 +1139,6 @@
 
     iput-object v0, p0, Lcom/google/common/collect/MapMakerInternalMap;->keySet:Ljava/util/Set;
 
-    :goto_0
     return-object v0
 .end method
 
@@ -1341,10 +1336,6 @@
 
 .method public remove(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -1382,14 +1373,6 @@
 
 .method public remove(Ljava/lang/Object;Ljava/lang/Object;)Z
     .locals 1
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -1459,10 +1442,6 @@
 
 .method public replace(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Z
     .locals 1
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Lorg/checkerframework/checker/nullness/compatqual/NullableDecl;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -1616,7 +1595,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     new-instance v0, Lcom/google/common/collect/MapMakerInternalMap$Values;
@@ -1625,46 +1604,43 @@
 
     iput-object v0, p0, Lcom/google/common/collect/MapMakerInternalMap;->values:Ljava/util/Collection;
 
-    :goto_0
     return-object v0
 .end method
 
 .method public writeReplace()Ljava/lang/Object;
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/google/common/collect/MapMakerInternalMap$SerializationProxy;
+    new-instance v0, Lcom/google/common/collect/MapMakerInternalMap$SerializationProxy;
 
-    iget-object v0, p0, Lcom/google/common/collect/MapMakerInternalMap;->entryHelper:Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;
+    iget-object v1, p0, Lcom/google/common/collect/MapMakerInternalMap;->entryHelper:Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;
 
-    invoke-interface {v0}, Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;->keyStrength()Lcom/google/common/collect/MapMakerInternalMap$Strength;
+    invoke-interface {v1}, Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;->keyStrength()Lcom/google/common/collect/MapMakerInternalMap$Strength;
 
     move-result-object v1
 
-    iget-object v0, p0, Lcom/google/common/collect/MapMakerInternalMap;->entryHelper:Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;
+    iget-object v2, p0, Lcom/google/common/collect/MapMakerInternalMap;->entryHelper:Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;
 
-    invoke-interface {v0}, Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;->valueStrength()Lcom/google/common/collect/MapMakerInternalMap$Strength;
+    invoke-interface {v2}, Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;->valueStrength()Lcom/google/common/collect/MapMakerInternalMap$Strength;
 
     move-result-object v2
 
     iget-object v3, p0, Lcom/google/common/collect/MapMakerInternalMap;->keyEquivalence:Lcom/google/common/base/Equivalence;
 
-    iget-object v0, p0, Lcom/google/common/collect/MapMakerInternalMap;->entryHelper:Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;
+    iget-object v4, p0, Lcom/google/common/collect/MapMakerInternalMap;->entryHelper:Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;
 
-    invoke-interface {v0}, Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;->valueStrength()Lcom/google/common/collect/MapMakerInternalMap$Strength;
+    invoke-interface {v4}, Lcom/google/common/collect/MapMakerInternalMap$InternalEntryHelper;->valueStrength()Lcom/google/common/collect/MapMakerInternalMap$Strength;
 
-    move-result-object v0
+    move-result-object v4
 
-    invoke-virtual {v0}, Lcom/google/common/collect/MapMakerInternalMap$Strength;->defaultEquivalence()Lcom/google/common/base/Equivalence;
+    invoke-virtual {v4}, Lcom/google/common/collect/MapMakerInternalMap$Strength;->defaultEquivalence()Lcom/google/common/base/Equivalence;
 
     move-result-object v4
 
     iget v5, p0, Lcom/google/common/collect/MapMakerInternalMap;->concurrencyLevel:I
 
-    move-object v0, v7
-
     move-object v6, p0
 
     invoke-direct/range {v0 .. v6}, Lcom/google/common/collect/MapMakerInternalMap$SerializationProxy;-><init>(Lcom/google/common/collect/MapMakerInternalMap$Strength;Lcom/google/common/collect/MapMakerInternalMap$Strength;Lcom/google/common/base/Equivalence;Lcom/google/common/base/Equivalence;ILjava/util/concurrent/ConcurrentMap;)V
 
-    return-object v7
+    return-object v0
 .end method

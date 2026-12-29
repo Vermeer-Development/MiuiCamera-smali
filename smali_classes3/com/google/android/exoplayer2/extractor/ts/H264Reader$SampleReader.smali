@@ -183,7 +183,7 @@
 
     if-nez v2, :cond_0
 
-    return-void
+    goto/16 :goto_6
 
     :cond_0
     sub-int v2, p3, v1
@@ -243,7 +243,7 @@
 
     if-nez v1, :cond_2
 
-    return-void
+    goto/16 :goto_6
 
     :cond_2
     iget-object v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->bitArray:Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;
@@ -270,7 +270,7 @@
 
     if-nez v1, :cond_3
 
-    return-void
+    goto/16 :goto_6
 
     :cond_3
     iget-object v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->bitArray:Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;
@@ -285,7 +285,7 @@
 
     if-nez v1, :cond_4
 
-    return-void
+    goto/16 :goto_6
 
     :cond_4
     iget-object v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->bitArray:Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;
@@ -315,7 +315,7 @@
 
     if-nez v1, :cond_6
 
-    return-void
+    goto/16 :goto_6
 
     :cond_6
     iget-object v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->bitArray:Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;
@@ -369,7 +369,7 @@
 
     if-nez v3, :cond_8
 
-    return-void
+    goto/16 :goto_6
 
     :cond_8
     iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->bitArray:Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;
@@ -387,7 +387,7 @@
 
     if-nez v3, :cond_a
 
-    return-void
+    goto/16 :goto_6
 
     :cond_a
     iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->bitArray:Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;
@@ -412,7 +412,7 @@
 
     if-nez v3, :cond_b
 
-    return-void
+    goto/16 :goto_6
 
     :cond_b
     iget-object v3, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->bitArray:Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;
@@ -431,7 +431,7 @@
 
     if-nez v6, :cond_c
 
-    return-void
+    goto/16 :goto_6
 
     :cond_c
     iget-object v6, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->bitArray:Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;
@@ -488,7 +488,7 @@
 
     if-nez v2, :cond_10
 
-    return-void
+    goto/16 :goto_6
 
     :cond_10
     iget-object v2, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->bitArray:Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;
@@ -519,7 +519,7 @@
 
     if-nez v2, :cond_12
 
-    return-void
+    goto :goto_6
 
     :cond_12
     iget-object v2, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->bitArray:Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;
@@ -544,7 +544,7 @@
 
     if-nez v1, :cond_13
 
-    return-void
+    goto :goto_6
 
     :cond_13
     iget-object v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->bitArray:Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;
@@ -562,7 +562,7 @@
     :goto_4
     move/from16 v22, v21
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_14
     move/from16 v19, v2
@@ -589,7 +589,7 @@
 
     if-nez v2, :cond_16
 
-    return-void
+    goto :goto_6
 
     :cond_16
     iget-object v2, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->bitArray:Lcom/google/android/exoplayer2/util/ParsableNalUnitBitArray;
@@ -612,6 +612,7 @@
 
     if-nez v1, :cond_17
 
+    :goto_6
     return-void
 
     :cond_17
@@ -629,7 +630,7 @@
 
     move/from16 v20, v19
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_18
     move/from16 v21, v2
@@ -640,7 +641,7 @@
 
     move/from16 v22, v20
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_19
     move/from16 v19, v4
@@ -649,7 +650,7 @@
 
     goto :goto_5
 
-    :goto_6
+    :goto_7
     iget-object v8, v0, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader;->sliceHeader:Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;
 
     invoke-virtual/range {v8 .. v22}, Lcom/google/android/exoplayer2/extractor/ts/H264Reader$SampleReader$SliceHeaderData;->setAll(Lcom/google/android/exoplayer2/util/NalUnitUtil$SpsData;IIIIZZZZIIIII)V

@@ -1,306 +1,257 @@
-.class public final LC3/N;
-.super LB3/o;
+.class public final synthetic LC3/N;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "LB3/o<",
-        "Lcom/android/camera/module/BaseModule;",
-        ">;"
-    }
-.end annotation
+# interfaces
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public g:[I
+.field public final synthetic a:Ld0/i0;
 
-.field public h:Z
+.field public final synthetic b:Ljava/lang/String;
 
-.field public i:[I
+.field public final synthetic c:Ljava/lang/String;
 
-.field public j:I
+.field public final synthetic d:I
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public synthetic constructor <init>(ILd0/i0;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 0
 
-    invoke-direct {p0}, LB3/i;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v0, 0x3
+    iput-object p2, p0, LC3/N;->a:Ld0/i0;
 
-    iput v0, p0, LC3/N;->j:I
+    iput-object p3, p0, LC3/N;->b:Ljava/lang/String;
+
+    iput-object p4, p0, LC3/N;->c:Ljava/lang/String;
+
+    iput p1, p0, LC3/N;->d:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 5
+.method public final accept(Ljava/lang/Object;)V
+    .locals 8
 
-    sget-boolean v0, LG7/c;->i:Z
+    check-cast p1, Lcom/android/camera/module/H;
 
-    if-eqz v0, :cond_0
+    iget-object p1, p0, LC3/N;->a:Ld0/i0;
 
-    iget-boolean v0, p0, LC3/N;->h:Z
+    iget-object v0, p1, Ld0/i0;->g:Ljava/util/HashMap;
 
-    if-nez v0, :cond_0
+    iget-object v1, p0, LC3/N;->c:Ljava/lang/String;
 
-    const/4 v0, 0x0
-
-    iput-object v0, p0, LC3/N;->g:[I
-
-    :cond_0
-    iget-object v0, p0, LC3/N;->g:[I
+    const/4 v2, -0x1
 
     if-eqz v0, :cond_2
 
-    array-length v0, v0
+    invoke-virtual {v0}, Ljava/util/HashMap;->size()I
 
-    const/16 v1, 0x100
+    move-result v0
 
-    div-int/2addr v0, v1
-
-    iput v0, p0, LC3/N;->j:I
-
-    const/4 v0, 0x0
-
-    :goto_0
-    if-ge v0, v1, :cond_2
-
-    iget-object v2, p0, LC3/N;->i:[I
-
-    iget-object v3, p0, LC3/N;->g:[I
-
-    sget-boolean v4, LG7/c;->i:Z
-
-    if-eqz v4, :cond_1
-
-    move v4, v0
-
-    goto :goto_1
-
-    :cond_1
-    iget v4, p0, LC3/N;->j:I
-
-    mul-int/2addr v4, v0
-
-    :goto_1
-    aget v3, v3, v4
-
-    aput v3, v2, v0
-
-    add-int/lit8 v0, v0, 0x1
+    if-nez v0, :cond_0
 
     goto :goto_0
 
-    :cond_2
-    return-void
-.end method
-
-.method public final b()V
-    .locals 3
-
-    iget-object v0, p0, LC3/N;->g:[I
-
-    if-eqz v0, :cond_0
-
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v1, LA/B;
-
-    const/4 v2, 0x4
-
-    invoke-direct {v1, p0, v2}, LA/B;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
     :cond_0
-    return-void
-.end method
+    iget-object v0, p0, LC3/N;->b:Ljava/lang/String;
 
-.method public final c()Z
-    .locals 0
-
-    const/4 p0, 0x1
-
-    return p0
-.end method
-
-.method public final d()I
-    .locals 0
-
-    const/16 p0, 0x64
-
-    return p0
-.end method
-
-.method public final f()Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    const-string p0, "HistogramSimpleASD"
-
-    return-object p0
-.end method
-
-.method public final g()Z
-    .locals 3
-
-    iget-object v0, p0, LB3/i;->a:Lcom/android/camera/module/BaseModule;
-
-    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getModuleIndex()I
+    invoke-static {v0}, Ld0/c1;->e(Ljava/lang/String;)I
 
     move-result v0
 
-    const/16 v1, 0xa7
+    invoke-static {v1}, Ld0/c1;->e(Ljava/lang/String;)I
 
-    const/4 v2, 0x0
+    move-result v3
 
-    if-eq v0, v1, :cond_0
+    iget-object v4, p1, Ld0/i0;->g:Ljava/util/HashMap;
 
-    iget-object v0, p0, LB3/i;->a:Lcom/android/camera/module/BaseModule;
+    invoke-virtual {v4}, Ljava/util/HashMap;->keySet()Ljava/util/Set;
 
-    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getModuleIndex()I
+    move-result-object v4
 
-    move-result v0
+    invoke-interface {v4}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
-    const/16 v1, 0xb4
-
-    if-eq v0, v1, :cond_0
-
-    iget-object v0, p0, LB3/i;->a:Lcom/android/camera/module/BaseModule;
-
-    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getModuleIndex()I
-
-    move-result v0
-
-    const/16 v1, 0xa4
-
-    if-eq v0, v1, :cond_0
-
-    return v2
-
-    :cond_0
-    sget-boolean v0, LG7/b;->i:Z
-
-    sget-object v0, LG7/b$b;->a:LG7/b;
-
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
-
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->P1()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    return v2
+    move-result-object v4
 
     :cond_1
-    iget-object v0, p0, LB3/i;->b:LZ5/d;
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
 
-    invoke-static {v0}, LZ5/e;->X1(LZ5/d;)Z
+    move-result v5
+
+    if-eqz v5, :cond_2
+
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ljava/lang/Integer;
+
+    iget-object v6, p1, Ld0/i0;->g:Ljava/util/HashMap;
+
+    invoke-virtual {v6, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Ljava/util/List;
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v7
+
+    invoke-interface {v6, v7}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_1
+
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v7
+
+    invoke-interface {v6, v7}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-nez v6, :cond_1
+
+    invoke-virtual {v5}, Ljava/lang/Integer;->intValue()I
 
     move-result v0
 
-    if-nez v0, :cond_2
-
-    return v2
+    goto :goto_1
 
     :cond_2
-    const/16 v0, 0x100
+    :goto_0
+    move v0, v2
 
-    new-array v0, v0, [I
+    :goto_1
+    iget p0, p0, LC3/N;->d:I
 
-    iput-object v0, p0, LC3/N;->i:[I
+    if-eq v0, v2, :cond_5
 
-    const/4 p0, 0x1
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
-    return p0
-.end method
+    move-result-object v3
 
-.method public final h()Z
-    .locals 0
+    const-class v4, Lh0/u0;
 
-    const/4 p0, 0x1
+    invoke-virtual {v3, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    return p0
-.end method
+    move-result-object v3
 
-.method public final q()V
-    .locals 1
+    check-cast v3, Lh0/u0;
 
-    sget-object v0, Ln6/J;->X:Ln6/K;
+    iget-object v4, v3, Lh0/u0;->d:Ljava/util/HashMap;
 
-    invoke-virtual {v0}, Ln6/K;->a()Ljava/lang/Object;
+    if-eqz v4, :cond_4
+
+    invoke-virtual {v4}, Ljava/util/HashMap;->size()I
+
+    move-result v4
+
+    if-nez v4, :cond_3
+
+    goto :goto_2
+
+    :cond_3
+    iget-object v3, v3, Lh0/u0;->d:Ljava/util/HashMap;
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
 
-    check-cast v0, Landroid/hardware/camera2/CaptureResult$Key;
-
-    invoke-virtual {p0, v0}, LB3/o;->n(Landroid/hardware/camera2/CaptureResult$Key;)V
-
-    sget-object v0, Ln6/J;->t0:Ln6/K;
-
-    invoke-virtual {v0}, Ln6/K;->a()Ljava/lang/Object;
+    invoke-virtual {v3, v0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Landroid/hardware/camera2/CaptureResult$Key;
+    check-cast v0, Landroid/util/Range;
 
-    invoke-virtual {p0, v0}, LB3/o;->n(Landroid/hardware/camera2/CaptureResult$Key;)V
+    goto :goto_3
 
-    return-void
-.end method
-
-.method public final s()V
-    .locals 3
-
+    :cond_4
+    :goto_2
     const/4 v0, 0x0
 
-    const/4 v1, 0x0
+    :goto_3
+    if-eqz v0, :cond_5
 
-    invoke-virtual {p0, v1, v0}, LB3/o;->r(ILjava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p0}, Lcom/android/camera/data/data/j;->K(I)F
 
-    move-result-object v0
+    move-result v3
 
-    check-cast v0, [I
-
-    iput-object v0, p0, LC3/N;->g:[I
-
-    const/16 v0, -0x80
-
-    invoke-static {v0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+    invoke-virtual {v0}, Landroid/util/Range;->getUpper()Ljava/lang/Comparable;
 
     move-result-object v0
 
-    const/4 v2, 0x1
+    check-cast v0, Ljava/lang/Float;
 
-    invoke-virtual {p0, v2, v0}, LB3/o;->r(ILjava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Byte;
-
-    invoke-virtual {v0}, Ljava/lang/Byte;->byteValue()B
+    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
 
     move-result v0
 
-    if-ne v0, v2, :cond_0
+    cmpl-float v0, v3, v0
 
-    move v1, v2
+    if-lez v0, :cond_5
 
-    :cond_0
-    iput-boolean v1, p0, LC3/N;->h:Z
+    invoke-static {}, Lcom/android/camera/data/data/z;->j0()V
 
+    :cond_5
+    invoke-virtual {p1, v1}, Ld0/i0;->p(Ljava/lang/String;)I
+
+    move-result p1
+
+    if-eq p1, v2, :cond_8
+
+    const/4 p1, 0x1
+
+    invoke-static {p0, p1}, Lcom/android/camera/data/data/j;->e(IZ)Z
+
+    move-result v0
+
+    if-nez v0, :cond_6
+
+    invoke-static {p0, p1}, Lcom/android/camera/data/data/j;->d(IZ)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_8
+
+    :cond_6
+    const-string p1, "8"
+
+    invoke-virtual {v1, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_7
+
+    const-string p1, "6,60"
+
+    invoke-virtual {v1, p1}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_8
+
+    :cond_7
+    invoke-static {p0}, Lcom/android/camera/data/data/j;->K(I)F
+
+    move-result p0
+
+    const/high16 p1, 0x3f800000    # 1.0f
+
+    cmpg-float p0, p0, p1
+
+    if-gez p0, :cond_8
+
+    invoke-static {}, Lcom/android/camera/data/data/z;->j0()V
+
+    :cond_8
     return-void
 .end method

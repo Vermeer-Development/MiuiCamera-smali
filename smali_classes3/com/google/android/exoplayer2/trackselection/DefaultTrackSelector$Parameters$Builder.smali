@@ -1819,14 +1819,13 @@
 
     invoke-virtual {p2, p1, v0}, Landroid/util/SparseBooleanArray;->put(IZ)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     iget-object p2, p0, Lcom/google/android/exoplayer2/trackselection/DefaultTrackSelector$Parameters$Builder;->rendererDisabledFlags:Landroid/util/SparseBooleanArray;
 
     invoke-virtual {p2, p1}, Landroid/util/SparseBooleanArray;->delete(I)V
 
-    :goto_0
     return-object p0
 .end method
 

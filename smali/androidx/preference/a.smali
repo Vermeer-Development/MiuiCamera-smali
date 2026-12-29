@@ -28,7 +28,7 @@
 
     iget-object p0, p0, Landroidx/preference/a;->a:Landroidx/preference/PreferenceHeaderFragmentCompat;
 
-    invoke-static {p0}, Landroidx/preference/PreferenceHeaderFragmentCompat;->J9(Landroidx/preference/PreferenceHeaderFragmentCompat;)V
+    invoke-static {p0}, Landroidx/preference/PreferenceHeaderFragmentCompat;->V9(Landroidx/preference/PreferenceHeaderFragmentCompat;)V
 
     return-void
 .end method

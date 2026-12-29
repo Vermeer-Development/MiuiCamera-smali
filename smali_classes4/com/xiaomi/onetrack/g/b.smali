@@ -1116,7 +1116,7 @@
     const-string v4, ", len="
 
     .line 2
-    invoke-static {v3, p0, v4}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, p0, v4}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
@@ -1714,7 +1714,7 @@
 
     if-nez p0, :cond_0
 
-    return-void
+    goto :goto_0
 
     .line 41
     :cond_0
@@ -1724,7 +1724,7 @@
 
     if-nez v1, :cond_1
 
-    return-void
+    goto :goto_0
 
     .line 42
     :cond_1
@@ -1758,7 +1758,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -1773,7 +1773,7 @@
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 45
-    invoke-static {p0, v1, v0}, LA3/E2;->h(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, v1, v0}, LM4/w;->l(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :goto_0
     return-void

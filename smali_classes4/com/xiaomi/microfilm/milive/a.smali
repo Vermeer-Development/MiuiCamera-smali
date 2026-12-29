@@ -28,7 +28,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/milive/a;->a:Lcom/xiaomi/microfilm/milive/FragmentLiveReview;
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->oe(Lcom/xiaomi/microfilm/milive/FragmentLiveReview;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->se(Lcom/xiaomi/microfilm/milive/FragmentLiveReview;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -62,7 +62,7 @@
 
     invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->o0:Landroid/graphics/Bitmap;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->n0:Landroid/graphics/Bitmap;
 
     const/4 v1, 0x1
 
@@ -84,16 +84,16 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->o0:Landroid/graphics/Bitmap;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->n0:Landroid/graphics/Bitmap;
 
     invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->o0:Landroid/graphics/Bitmap;
+    iput-object v0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->n0:Landroid/graphics/Bitmap;
 
     :cond_1
-    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->me(Lcom/xiaomi/microfilm/milive/FragmentLiveReview;)V
+    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->qe(Lcom/xiaomi/microfilm/milive/FragmentLiveReview;)V
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
@@ -103,7 +103,7 @@
 
     move-result v3
 
-    invoke-static {v3, v2, v0}, LA/b3;->b(IILandroidx/fragment/app/FragmentActivity;)V
+    invoke-static {v3, v2, v0}, LC/E2;->b(IILandroidx/fragment/app/FragmentActivity;)V
 
     iget v0, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->Z:I
 
@@ -123,23 +123,23 @@
 
     move-result v9
 
+    move-object v10, p1
+
     move v5, p2
 
     move v6, p3
 
-    move-object v10, p1
+    invoke-interface/range {v2 .. v10}, Lcom/xiaomi/microfilm/milive/b$a;->h(IIIILjava/util/ArrayList;Ljava/lang/String;ILandroid/graphics/SurfaceTexture;)V
 
-    invoke-interface/range {v2 .. v10}, Lcom/xiaomi/microfilm/milive/b$a;->i(IIIILjava/util/ArrayList;Ljava/lang/String;ILandroid/graphics/SurfaceTexture;)V
+    sget-object p1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
 
-    sget-object p2, Lcom/xiaomi/camera/rx/CameraSchedulers;->sMainThreadScheduler:Lio/reactivex/Scheduler;
+    new-instance p2, LUc/d;
 
-    new-instance p3, LA/i1;
+    const/4 p3, 0x0
 
-    const/4 v0, 0x4
+    invoke-direct {p2, p3, p0, v10}, LUc/d;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-direct {p3, v0, p0, p1}, LA/i1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
-    invoke-static {p2, p3}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {p1, p2}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_2
     return-void
@@ -150,7 +150,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/milive/a;->a:Lcom/xiaomi/microfilm/milive/FragmentLiveReview;
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->Ce(Lcom/xiaomi/microfilm/milive/FragmentLiveReview;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->Ge(Lcom/xiaomi/microfilm/milive/FragmentLiveReview;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -184,7 +184,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/milive/a;->a:Lcom/xiaomi/microfilm/milive/FragmentLiveReview;
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->re(Lcom/xiaomi/microfilm/milive/FragmentLiveReview;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->ve(Lcom/xiaomi/microfilm/milive/FragmentLiveReview;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -226,7 +226,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/milive/a;->a:Lcom/xiaomi/microfilm/milive/FragmentLiveReview;
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->o0:Landroid/graphics/Bitmap;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->n0:Landroid/graphics/Bitmap;
 
     const/4 v0, 0x0
 
@@ -248,7 +248,7 @@
     :goto_0
     if-nez p1, :cond_1
 
-    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->Fe(Lcom/xiaomi/microfilm/milive/FragmentLiveReview;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->Je(Lcom/xiaomi/microfilm/milive/FragmentLiveReview;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -258,19 +258,19 @@
 
     invoke-static {p1, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->m0:Landroid/view/TextureView;
+    iget-object p1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->l0:Landroid/view/TextureView;
 
     invoke-virtual {p1}, Landroid/view/TextureView;->getBitmap()Landroid/graphics/Bitmap;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->o0:Landroid/graphics/Bitmap;
+    iput-object p1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->n0:Landroid/graphics/Bitmap;
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->n0:Landroid/widget/ImageView;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->m0:Landroid/widget/ImageView;
 
     invoke-virtual {v1, p1}, Landroid/widget/ImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
@@ -287,7 +287,7 @@
 
     const/4 v1, 0x2
 
-    if-eq p1, v1, :cond_3
+    if-eq p1, v1, :cond_4
 
     const/4 v1, 0x5
 
@@ -298,19 +298,18 @@
     :cond_2
     const/16 v1, 0xa
 
-    if-ne p1, v1, :cond_4
+    if-ne p1, v1, :cond_3
 
-    invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->Kf(Z)V
-
-    goto :goto_2
+    invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->Lf(Z)V
 
     :cond_3
+    return-void
+
+    :cond_4
     :goto_1
     const/4 p1, 0x3
 
-    invoke-virtual {p0, p1}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->Ug(I)V
+    invoke-virtual {p0, p1}, Lcom/xiaomi/microfilm/milive/FragmentLiveReview;->fh(I)V
 
-    :cond_4
-    :goto_2
     return-void
 .end method

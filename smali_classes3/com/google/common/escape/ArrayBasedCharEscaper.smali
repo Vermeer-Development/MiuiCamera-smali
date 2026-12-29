@@ -4,9 +4,6 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
-.end annotation
-
 .annotation build Lcom/google/common/annotations/GwtCompatible;
 .end annotation
 
@@ -149,8 +146,6 @@
 
 .method public final escape(C)[C
     .locals 1
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     .line 6
     iget v0, p0, Lcom/google/common/escape/ArrayBasedCharEscaper;->replacementsLength:I
@@ -190,6 +185,4 @@
 .end method
 
 .method public abstract escapeUnsafe(C)[C
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end method

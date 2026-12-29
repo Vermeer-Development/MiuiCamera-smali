@@ -94,6 +94,8 @@
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
+    const/16 v17, 0x0
+
     move-object/from16 v0, p0
 
     move-wide/from16 v1, p1
@@ -120,8 +122,6 @@
 
     move-object/from16 v20, p19
 
-    const/16 v17, 0x0
-
     .line 10
     invoke-direct/range {v0 .. v20}, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;-><init>(JJJJJJJZZZLjava/lang/Object;Lcom/google/android/exoplayer2/MediaItem;Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;)V
 
@@ -129,7 +129,7 @@
 .end method
 
 .method public constructor <init>(JJJJJJJZZZLjava/lang/Object;Lcom/google/android/exoplayer2/MediaItem;Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;)V
-    .locals 3
+    .locals 0
     .param p18    # Ljava/lang/Object;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -139,79 +139,61 @@
         .end annotation
     .end param
 
-    move-object v0, p0
-
     .line 11
     invoke-direct {p0}, Lcom/google/android/exoplayer2/Timeline;-><init>()V
 
-    move-wide v1, p1
-
     .line 12
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->presentationStartTimeMs:J
-
-    move-wide v1, p3
+    iput-wide p1, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->presentationStartTimeMs:J
 
     .line 13
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->windowStartTimeMs:J
-
-    move-wide v1, p5
+    iput-wide p3, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->windowStartTimeMs:J
 
     .line 14
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->elapsedRealtimeEpochOffsetMs:J
-
-    move-wide v1, p7
+    iput-wide p5, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->elapsedRealtimeEpochOffsetMs:J
 
     .line 15
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->periodDurationUs:J
-
-    move-wide v1, p9
+    iput-wide p7, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->periodDurationUs:J
 
     .line 16
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->windowDurationUs:J
-
-    move-wide v1, p11
+    iput-wide p9, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->windowDurationUs:J
 
     .line 17
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->windowPositionInPeriodUs:J
-
-    move-wide/from16 v1, p13
+    iput-wide p11, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->windowPositionInPeriodUs:J
 
     .line 18
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->windowDefaultStartPositionUs:J
-
-    move/from16 v1, p15
+    iput-wide p13, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->windowDefaultStartPositionUs:J
 
     .line 19
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->isSeekable:Z
+    iput-boolean p15, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->isSeekable:Z
 
-    move/from16 v1, p16
+    move/from16 p1, p16
 
     .line 20
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->isDynamic:Z
+    iput-boolean p1, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->isDynamic:Z
 
-    move/from16 v1, p17
+    move/from16 p1, p17
 
     .line 21
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->suppressPositionProjection:Z
+    iput-boolean p1, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->suppressPositionProjection:Z
 
-    move-object/from16 v1, p18
+    move-object/from16 p1, p18
 
     .line 22
-    iput-object v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->manifest:Ljava/lang/Object;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->manifest:Ljava/lang/Object;
 
     .line 23
     invoke-static/range {p19 .. p19}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v1
+    move-result-object p1
 
-    check-cast v1, Lcom/google/android/exoplayer2/MediaItem;
+    check-cast p1, Lcom/google/android/exoplayer2/MediaItem;
 
-    iput-object v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
 
-    move-object/from16 v1, p20
+    move-object/from16 p1, p20
 
     .line 24
-    iput-object v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
 
     return-void
 .end method
@@ -300,20 +282,20 @@
         .end annotation
     .end param
 
-    move-object/from16 v15, p13
+    move-object/from16 v0, p13
 
     if-eqz p11, :cond_0
 
     .line 4
-    iget-object v0, v15, Lcom/google/android/exoplayer2/MediaItem;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/MediaItem;->liveConfiguration:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
 
     :goto_0
-    move-object/from16 v20, v0
+    move-object/from16 v20, v1
 
     goto :goto_1
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
     goto :goto_0
 
@@ -325,8 +307,6 @@
     const-wide v5, -0x7fffffffffffffffL    # -4.9E-324
 
     const/16 v17, 0x0
-
-    move-object/from16 v0, p0
 
     move-wide/from16 v7, p1
 
@@ -342,7 +322,9 @@
 
     move-object/from16 v18, p12
 
-    move-object/from16 v19, p13
+    move-object/from16 v19, v0
+
+    move-object/from16 v0, p0
 
     .line 5
     invoke-direct/range {v0 .. v20}, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;-><init>(JJJJJJJZZZLjava/lang/Object;Lcom/google/android/exoplayer2/MediaItem;Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;)V
@@ -362,6 +344,12 @@
     .end param
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
+
+    const-wide v3, -0x7fffffffffffffffL    # -4.9E-324
+
+    const-wide v5, -0x7fffffffffffffffL    # -4.9E-324
+
+    const-wide v1, -0x7fffffffffffffffL    # -4.9E-324
 
     move-object/from16 v0, p0
 
@@ -383,12 +371,6 @@
 
     move-object/from16 v19, p13
 
-    const-wide v3, -0x7fffffffffffffffL    # -4.9E-324
-
-    const-wide v5, -0x7fffffffffffffffL    # -4.9E-324
-
-    const-wide v1, -0x7fffffffffffffffL    # -4.9E-324
-
     .line 3
     invoke-direct/range {v0 .. v19}, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;-><init>(JJJJJJJZZZLjava/lang/Object;Ljava/lang/Object;)V
 
@@ -406,11 +388,11 @@
 
     const-wide/16 v7, 0x0
 
+    move-wide v3, p1
+
     move-object v0, p0
 
     move-wide v1, p1
-
-    move-wide v3, p1
 
     move/from16 v9, p3
 
@@ -445,11 +427,11 @@
 
     const-wide/16 v7, 0x0
 
+    move-wide v3, p1
+
     move-object v0, p0
 
     move-wide v1, p1
-
-    move-wide v3, p1
 
     move/from16 v9, p3
 
@@ -482,12 +464,11 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -629,17 +610,17 @@
 
     iget-wide v1, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->windowDurationUs:J
 
-    move-wide/from16 v18, v1
-
     const/16 v21, 0x0
 
-    iget-wide v0, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->windowPositionInPeriodUs:J
+    move-wide/from16 v18, v1
 
-    move-wide/from16 v22, v0
+    iget-wide v0, v0, Lcom/google/android/exoplayer2/source/SinglePeriodTimeline;->windowPositionInPeriodUs:J
 
     const/16 v20, 0x0
 
     move-object/from16 v3, p2
+
+    move-wide/from16 v22, v0
 
     invoke-virtual/range {v3 .. v23}, Lcom/google/android/exoplayer2/Timeline$Window;->set(Ljava/lang/Object;Lcom/google/android/exoplayer2/MediaItem;Ljava/lang/Object;JJJZZLcom/google/android/exoplayer2/MediaItem$LiveConfiguration;JJIIJ)Lcom/google/android/exoplayer2/Timeline$Window;
 

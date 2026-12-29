@@ -54,12 +54,14 @@
 .end method
 
 .method public constructor <init>(Lcom/google/android/exoplayer2/upstream/DataSource$Factory;Lcom/google/android/exoplayer2/extractor/ExtractorsFactory;)V
-    .locals 1
+    .locals 2
 
     .line 2
-    new-instance v0, LKa/a;
+    new-instance v0, LC/X;
 
-    invoke-direct {v0, p2}, LKa/a;-><init>(Ljava/lang/Object;)V
+    const/4 v1, 0x6
+
+    invoke-direct {v0, p2, v1}, LC/X;-><init>(Ljava/lang/Object;I)V
 
     invoke-direct {p0, p1, v0}, Lcom/google/android/exoplayer2/source/ProgressiveMediaSource$Factory;-><init>(Lcom/google/android/exoplayer2/upstream/DataSource$Factory;Lcom/google/android/exoplayer2/source/ProgressiveMediaExtractor$Factory;)V
 
@@ -264,16 +266,16 @@
 
     .line 8
     :goto_2
-    new-instance p1, Lcom/google/android/exoplayer2/source/ProgressiveMediaSource;
+    new-instance v0, Lcom/google/android/exoplayer2/source/ProgressiveMediaSource;
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/source/ProgressiveMediaSource$Factory;->dataSourceFactory:Lcom/google/android/exoplayer2/upstream/DataSource$Factory;
 
     iget-object v3, p0, Lcom/google/android/exoplayer2/source/ProgressiveMediaSource$Factory;->progressiveMediaExtractorFactory:Lcom/google/android/exoplayer2/source/ProgressiveMediaExtractor$Factory;
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/source/ProgressiveMediaSource$Factory;->drmSessionManagerProvider:Lcom/google/android/exoplayer2/drm/DrmSessionManagerProvider;
+    iget-object p1, p0, Lcom/google/android/exoplayer2/source/ProgressiveMediaSource$Factory;->drmSessionManagerProvider:Lcom/google/android/exoplayer2/drm/DrmSessionManagerProvider;
 
     .line 9
-    invoke-interface {v0, v1}, Lcom/google/android/exoplayer2/drm/DrmSessionManagerProvider;->get(Lcom/google/android/exoplayer2/MediaItem;)Lcom/google/android/exoplayer2/drm/DrmSessionManager;
+    invoke-interface {p1, v1}, Lcom/google/android/exoplayer2/drm/DrmSessionManagerProvider;->get(Lcom/google/android/exoplayer2/MediaItem;)Lcom/google/android/exoplayer2/drm/DrmSessionManager;
 
     move-result-object v4
 
@@ -283,11 +285,9 @@
 
     const/4 v7, 0x0
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/source/ProgressiveMediaSource;-><init>(Lcom/google/android/exoplayer2/MediaItem;Lcom/google/android/exoplayer2/upstream/DataSource$Factory;Lcom/google/android/exoplayer2/source/ProgressiveMediaExtractor$Factory;Lcom/google/android/exoplayer2/drm/DrmSessionManager;Lcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;ILcom/google/android/exoplayer2/source/ProgressiveMediaSource$1;)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method public getSupportedTypes()[I

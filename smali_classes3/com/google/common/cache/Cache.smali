@@ -28,9 +28,6 @@
 
 # virtual methods
 .method public abstract asMap()Ljava/util/concurrent/ConcurrentMap;
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -44,6 +41,9 @@
 .end method
 
 .method public abstract get(Ljava/lang/Object;Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TK;",
@@ -79,15 +79,15 @@
             value = "K"
         .end annotation
     .end param
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
             ")TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 
@@ -133,11 +133,7 @@
 .end method
 
 .method public abstract size()J
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
 .end method
 
 .method public abstract stats()Lcom/google/common/cache/CacheStats;
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
 .end method

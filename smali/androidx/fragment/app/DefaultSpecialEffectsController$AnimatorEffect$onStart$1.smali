@@ -22,7 +22,7 @@
         "Landroid/animation/AnimatorListenerAdapter;",
         "Landroid/animation/Animator;",
         "anim",
-        "Lkf/A;",
+        "Lnf/x;",
         "onAnimationEnd",
         "(Landroid/animation/Animator;)V",
         "fragment_release"

@@ -30,10 +30,6 @@
 # virtual methods
 .method public parse(Lcom/google/common/cache/CacheBuilderSpec;Ljava/lang/String;Ljava/lang/String;)V
     .locals 3
-    .param p3    # Ljava/lang/String;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-static {p3}, Lcom/google/common/base/Strings;->isNullOrEmpty(Ljava/lang/String;)Z
 
@@ -145,17 +141,11 @@
     :cond_4
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const/16 p1, 0x15
+    const-string/jumbo p1, "value of key "
 
-    invoke-static {p1, p2}, LA/S;->d(ILjava/lang/String;)I
+    const-string p3, " omitted"
 
-    move-result p1
-
-    const-string/jumbo p3, "value of key "
-
-    const-string v0, " omitted"
-
-    invoke-static {p1, p3, p2, v0}, LA/H2;->a(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p3}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

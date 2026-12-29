@@ -148,7 +148,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayList<",
-            "LNd/d;",
+            "LPd/d;",
             ">;"
         }
     .end annotation
@@ -225,7 +225,7 @@
 
     iput-boolean p2, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->u:Z
 
-    invoke-static {p1}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {p1}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result p2
 
@@ -365,14 +365,14 @@
 
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     :goto_0
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result p1
 
-    if-ge v1, p1, :cond_1
+    if-ge v1, p1, :cond_0
 
     invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
@@ -392,19 +392,22 @@
 
     sub-int/2addr p1, v2
 
-    if-le p1, v0, :cond_1
+    if-le p1, v0, :cond_0
 
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_0
 
     :cond_0
+    return v1
+
+    :cond_1
     :goto_1
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
     move-result p1
 
-    if-ge v1, p1, :cond_1
+    if-ge v1, p1, :cond_2
 
     invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
@@ -424,13 +427,13 @@
 
     add-int/2addr v2, p1
 
-    if-ge v2, v0, :cond_1
+    if-ge v2, v0, :cond_2
 
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_1
 
-    :cond_1
+    :cond_2
     return v1
 .end method
 
@@ -445,7 +448,7 @@
 
     if-lt p1, v0, :cond_0
 
-    goto/16 :goto_2
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x0
@@ -538,36 +541,31 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast p0, LNd/d;
+    check-cast p0, LPd/d;
 
-    invoke-virtual {p2, p1, p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;->a(ILNd/d;)V
+    invoke-virtual {p2, p1, p0}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;->a(ILPd/d;)V
 
-    goto :goto_2
+    return-void
 
     :cond_2
     invoke-static {v3}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
+    move p1, v4
+
     invoke-virtual {v3}, Landroid/widget/Scroller;->getFinalX()I
 
-    move-result p1
+    move-result v4
 
     if-eqz v2, :cond_3
 
-    neg-int v0, v4
-
-    move v6, v0
-
-    goto :goto_1
+    neg-int p1, p1
 
     :cond_3
-    move v6, v4
+    move v6, p1
 
-    :goto_1
     const/4 v7, 0x0
 
     const/4 v5, 0x0
-
-    move v4, p1
 
     move v8, p2
 
@@ -576,7 +574,7 @@
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     :cond_4
-    :goto_2
+    :goto_1
     return-void
 .end method
 
@@ -617,11 +615,11 @@
 
     if-eqz v1, :cond_0
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Loc/c;->a()V
+    invoke-virtual {v1}, Lqc/c;->a()V
 
     :cond_0
     invoke-virtual {p0, v0}, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->d(I)V
@@ -629,7 +627,7 @@
     :cond_1
     invoke-virtual {p0}, Landroid/view/View;->postInvalidate()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-boolean v1, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->q:Z
@@ -652,7 +650,7 @@
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     if-ge v1, v4, :cond_4
@@ -663,7 +661,7 @@
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->s:Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;
@@ -696,12 +694,11 @@
 
     invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v1, LNd/d;
+    check-cast v1, LPd/d;
 
-    invoke-virtual {v0, p0, v1}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;->a(ILNd/d;)V
+    invoke-virtual {v0, p0, v1}, Lcom/xiaomi/mimoji/mimojifu2/ui/fragment/FragmentFu2Edit$a;->a(ILPd/d;)V
 
     :cond_5
-    :goto_0
     return-void
 .end method
 
@@ -798,28 +795,28 @@
 
     if-eqz v2, :cond_0
 
-    return v1
+    goto :goto_1
 
     :cond_0
     const/4 v2, 0x1
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_9
 
-    if-eq v0, v2, :cond_5
+    if-eq v0, v2, :cond_7
 
     const/4 v3, 0x2
 
-    if-eq v0, v3, :cond_3
+    if-eq v0, v3, :cond_4
 
     const/4 v3, 0x3
 
-    if-eq v0, v3, :cond_5
+    if-eq v0, v3, :cond_7
 
     const/4 v3, 0x6
 
     if-eq v0, v3, :cond_1
 
-    goto/16 :goto_1
+    goto :goto_1
 
     :cond_1
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionIndex()I
@@ -832,7 +829,7 @@
 
     iget v4, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->p:I
 
-    if-ne v4, v3, :cond_8
+    if-ne v4, v3, :cond_3
 
     if-nez v0, :cond_2
 
@@ -858,13 +855,15 @@
 
     iget-object p0, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->m:Landroid/view/VelocityTracker;
 
-    if-eqz p0, :cond_8
+    if-eqz p0, :cond_3
 
     invoke-virtual {p0}, Landroid/view/VelocityTracker;->clear()V
 
-    goto :goto_1
-
     :cond_3
+    :goto_1
+    return v1
+
+    :cond_4
     iget v0, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->p:I
 
     invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->findPointerIndex(I)I
@@ -891,32 +890,33 @@
 
     cmpl-float p1, p1, v0
 
-    if-ltz p1, :cond_4
+    if-ltz p1, :cond_5
 
     move v1, v2
 
-    :cond_4
-    if-eqz v1, :cond_8
+    :cond_5
+    if-eqz v1, :cond_6
 
     iput v3, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->l:F
 
-    goto :goto_1
+    :cond_6
+    return v1
 
-    :cond_5
+    :cond_7
     iget-object p1, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->m:Landroid/view/VelocityTracker;
 
-    if-eqz p1, :cond_6
+    if-eqz p1, :cond_8
 
     invoke-virtual {p1}, Landroid/view/VelocityTracker;->recycle()V
 
-    :cond_6
+    :cond_8
     const/4 p1, 0x0
 
     iput-object p1, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->m:Landroid/view/VelocityTracker;
 
-    goto :goto_1
+    return v1
 
-    :cond_7
+    :cond_9
     iget-object v0, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->h:Landroid/widget/Scroller;
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
@@ -941,11 +941,7 @@
 
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
 
-    move v1, v0
-
-    :cond_8
-    :goto_1
-    return v1
+    return v0
 .end method
 
 .method public final onLayout(ZIIII)V
@@ -1103,7 +1099,7 @@
 
     if-nez p3, :cond_3
 
-    sget v0, Ls0/e;->g:I
+    sget v0, Lu0/d;->g:I
 
     invoke-static {p4}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
@@ -1384,7 +1380,7 @@
 
     invoke-virtual {p0, p2, p2}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    goto :goto_3
+    return-void
 
     :cond_0
     const/high16 p1, -0x80000000
@@ -1429,7 +1425,7 @@
     :cond_1
     invoke-virtual {p0, v0, v1}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    goto :goto_3
+    return-void
 
     :cond_2
     if-ne v0, p1, :cond_4
@@ -1460,7 +1456,7 @@
     :cond_3
     invoke-virtual {p0, v0, v3}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    goto :goto_3
+    return-void
 
     :cond_4
     if-ne v2, p1, :cond_6
@@ -1493,12 +1489,11 @@
     :cond_5
     invoke-virtual {p0, v1, v0}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    goto :goto_3
+    return-void
 
     :cond_6
     invoke-virtual {p0, v1, v3}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    :goto_3
     return-void
 .end method
 
@@ -1595,12 +1590,12 @@
 
     invoke-virtual {p0}, Landroid/view/VelocityTracker;->clear()V
 
-    goto/16 :goto_4
+    return v1
 
     :cond_4
     iput-boolean v3, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->q:Z
 
-    goto/16 :goto_4
+    return v1
 
     :cond_5
     iput-boolean v1, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->q:Z
@@ -1684,11 +1679,11 @@
 
     if-eqz v0, :cond_a
 
-    invoke-static {}, Loc/c;->h()Loc/c;
+    invoke-static {}, Lqc/c;->r()Lqc/c;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Loc/c;->a()V
+    invoke-virtual {v0}, Lqc/c;->a()V
 
     :cond_a
     invoke-virtual {p0, p1}, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->d(I)V
@@ -1696,7 +1691,7 @@
     :cond_b
     iput v2, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->l:F
 
-    goto/16 :goto_4
+    return v1
 
     :cond_c
     iput-boolean v3, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->q:Z
@@ -1725,34 +1720,36 @@
 
     neg-float v0, v0
 
+    move v4, v3
+
     invoke-virtual {p0}, Landroid/view/View;->getScrollX()I
 
-    move-result v4
+    move-result v3
 
     iget v8, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->j:I
 
     iget v7, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->k:I
 
-    if-lt v4, v8, :cond_d
+    if-lt v3, v8, :cond_d
 
     invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    sub-int/2addr v8, v4
+    sub-int/2addr v8, v3
 
-    invoke-virtual {v2, v4, v3, v8, v3}, Landroid/widget/Scroller;->startScroll(IIII)V
+    invoke-virtual {v2, v3, v4, v8, v4}, Landroid/widget/Scroller;->startScroll(IIII)V
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
     goto :goto_3
 
     :cond_d
-    if-gt v4, v7, :cond_e
+    if-gt v3, v7, :cond_e
 
     invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    sub-int/2addr v7, v4
+    sub-int/2addr v7, v3
 
-    invoke-virtual {v2, v4, v3, v7, v3}, Landroid/widget/Scroller;->startScroll(IIII)V
+    invoke-virtual {v2, v3, v4, v7, v4}, Landroid/widget/Scroller;->startScroll(IIII)V
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
@@ -1761,9 +1758,9 @@
     :cond_e
     invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    const/high16 v3, 0x3f800000    # 1.0f
+    const/high16 v4, 0x3f800000    # 1.0f
 
-    mul-float/2addr v0, v3
+    mul-float/2addr v0, v4
 
     float-to-int v5, v0
 
@@ -1771,13 +1768,9 @@
 
     const/4 v10, 0x0
 
-    const/4 v0, 0x0
+    const/4 v4, 0x0
 
     const/4 v6, 0x0
-
-    move v3, v4
-
-    move v4, v0
 
     invoke-virtual/range {v2 .. v10}, Landroid/widget/Scroller;->fling(IIIIIIII)V
 
@@ -1791,12 +1784,14 @@
 
     iput-object p1, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->m:Landroid/view/VelocityTracker;
 
-    goto :goto_4
+    return v1
 
     :cond_10
-    iput-boolean v3, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->q:Z
+    move v4, v3
 
-    invoke-virtual {p1, v3}, Landroid/view/MotionEvent;->getPointerId(I)I
+    iput-boolean v4, p0, Lcom/xiaomi/mimoji/mimojifu2/faceunity/editor/widget/CustomCategoryLinearLayout;->q:Z
+
+    invoke-virtual {p1, v4}, Landroid/view/MotionEvent;->getPointerId(I)I
 
     move-result v0
 

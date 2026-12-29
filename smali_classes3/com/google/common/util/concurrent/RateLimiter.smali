@@ -10,6 +10,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/util/concurrent/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -22,9 +25,6 @@
 
 # instance fields
 .field private volatile mutexDoNotUseDirectly:Ljava/lang/Object;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private final stopwatch:Lcom/google/common/util/concurrent/RateLimiter$SleepingStopwatch;
 
@@ -61,12 +61,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -149,16 +148,12 @@
 .end method
 
 .method public static create(DJLjava/util/concurrent/TimeUnit;DLcom/google/common/util/concurrent/RateLimiter$SleepingStopwatch;)Lcom/google/common/util/concurrent/RateLimiter;
-    .locals 8
+    .locals 7
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
     .end annotation
 
     .line 7
-    new-instance v7, Lcom/google/common/util/concurrent/SmoothRateLimiter$SmoothWarmingUp;
-
-    move-object v0, v7
-
-    move-object v1, p7
+    new-instance v0, Lcom/google/common/util/concurrent/SmoothRateLimiter$SmoothWarmingUp;
 
     move-wide v2, p2
 
@@ -166,12 +161,14 @@
 
     move-wide v5, p5
 
+    move-object v1, p7
+
     invoke-direct/range {v0 .. v6}, Lcom/google/common/util/concurrent/SmoothRateLimiter$SmoothWarmingUp;-><init>(Lcom/google/common/util/concurrent/RateLimiter$SleepingStopwatch;JLjava/util/concurrent/TimeUnit;D)V
 
     .line 8
-    invoke-virtual {v7, p0, p1}, Lcom/google/common/util/concurrent/RateLimiter;->setRate(D)V
+    invoke-virtual {v0, p0, p1}, Lcom/google/common/util/concurrent/RateLimiter;->setRate(D)V
 
-    return-object v7
+    return-object v0
 .end method
 
 .method public static create(DLcom/google/common/util/concurrent/RateLimiter$SleepingStopwatch;)Lcom/google/common/util/concurrent/RateLimiter;
@@ -223,7 +220,7 @@
     :goto_0
     monitor-exit p0
 
-    goto :goto_2
+    return-object v0
 
     :goto_1
     monitor-exit p0
@@ -233,7 +230,6 @@
     throw v0
 
     :cond_1
-    :goto_2
     return-object v0
 .end method
 
@@ -538,10 +534,10 @@
 
     if-nez p2, :cond_0
 
+    const/4 p0, 0x0
+
     .line 9
     monitor-exit p4
-
-    const/4 p0, 0x0
 
     return p0
 

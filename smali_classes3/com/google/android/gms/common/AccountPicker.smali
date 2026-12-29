@@ -115,7 +115,7 @@
     .line 7
     invoke-virtual {v0, p1, p7}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Bundle;)Landroid/content/Intent;
 
-    const-string/jumbo p1, "selectedAccount"
+    const-string p1, "selectedAccount"
 
     .line 8
     invoke-virtual {v0, p1, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
@@ -141,7 +141,7 @@
     invoke-virtual {v0, p0, p6}, Landroid/content/Intent;->putExtra(Ljava/lang/String;[Ljava/lang/String;)Landroid/content/Intent;
 
     .line 13
-    const-string/jumbo p0, "setGmsCoreAccount"
+    const-string p0, "setGmsCoreAccount"
 
     const/4 p1, 0x0
 
@@ -272,14 +272,14 @@
 
     move-result-object v1
 
-    const-string/jumbo v3, "selectedAccount"
+    const-string v3, "selectedAccount"
 
     invoke-virtual {v0, v3, v1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
 
     .line 32
     invoke-static {p0}, Lcom/google/android/gms/common/AccountPicker$AccountChooserOptions;->zzB(Lcom/google/android/gms/common/AccountPicker$AccountChooserOptions;)Z
 
-    const-string/jumbo v1, "selectedAccountIsNotClickable"
+    const-string v1, "selectedAccountIsNotClickable"
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
 
@@ -304,7 +304,7 @@
     .line 35
     invoke-static {p0}, Lcom/google/android/gms/common/AccountPicker$AccountChooserOptions;->zzC(Lcom/google/android/gms/common/AccountPicker$AccountChooserOptions;)Z
 
-    const-string/jumbo v1, "setGmsCoreAccount"
+    const-string v1, "setGmsCoreAccount"
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
 

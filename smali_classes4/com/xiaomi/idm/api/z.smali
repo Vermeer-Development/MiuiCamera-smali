@@ -46,11 +46,11 @@
 .method public final run()V
     .locals 6
 
+    iget-object v0, p0, Lcom/xiaomi/idm/api/z;->a:Lcom/xiaomi/idm/api/IDMServer$2;
+
     iget-object v2, p0, Lcom/xiaomi/idm/api/z;->c:Lcom/xiaomi/idm/bean/ConnParam;
 
     iget v3, p0, Lcom/xiaomi/idm/api/z;->d:I
-
-    iget-object v0, p0, Lcom/xiaomi/idm/api/z;->a:Lcom/xiaomi/idm/api/IDMServer$2;
 
     iget-object v1, p0, Lcom/xiaomi/idm/api/z;->b:Lcom/xiaomi/idm/api/IDMService;
 

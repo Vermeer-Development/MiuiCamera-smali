@@ -47,9 +47,6 @@
             "TT;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private transient reverse:Lcom/google/common/collect/GeneralRange;
@@ -58,9 +55,6 @@
             "Lcom/google/common/collect/GeneralRange<",
             "TT;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -72,23 +66,12 @@
             "TT;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 
 # direct methods
 .method private constructor <init>(Ljava/util/Comparator;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;)V
     .locals 1
-    .param p3    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p6    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -199,31 +182,22 @@
 
     sget-object p0, Lcom/google/common/collect/BoundType;->OPEN:Lcom/google/common/collect/BoundType;
 
-    if-eq p4, p0, :cond_3
+    if-ne p4, p0, :cond_3
 
-    move p3, p2
-
-    goto :goto_1
-
-    :cond_3
-    move p3, p1
-
-    :goto_1
     if-eq p7, p0, :cond_4
 
+    :cond_3
     move p1, p2
 
     :cond_4
-    or-int p0, p3, p1
-
-    invoke-static {p0}, Lcom/google/common/base/Preconditions;->checkArgument(Z)V
+    invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkArgument(Z)V
 
     :cond_5
     return-void
 .end method
 
 .method public static all(Ljava/util/Comparator;)Lcom/google/common/collect/GeneralRange;
-    .locals 9
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
@@ -236,9 +210,9 @@
         }
     .end annotation
 
-    new-instance v8, Lcom/google/common/collect/GeneralRange;
+    new-instance v0, Lcom/google/common/collect/GeneralRange;
 
-    sget-object v7, Lcom/google/common/collect/BoundType;->OPEN:Lcom/google/common/collect/BoundType;
+    sget-object v4, Lcom/google/common/collect/BoundType;->OPEN:Lcom/google/common/collect/BoundType;
 
     const/4 v5, 0x0
 
@@ -248,19 +222,17 @@
 
     const/4 v3, 0x0
 
-    move-object v0, v8
+    move-object v7, v4
 
     move-object v1, p0
 
-    move-object v4, v7
-
     invoke-direct/range {v0 .. v7}, Lcom/google/common/collect/GeneralRange;-><init>(Ljava/util/Comparator;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public static downTo(Ljava/util/Comparator;Ljava/lang/Object;Lcom/google/common/collect/BoundType;)Lcom/google/common/collect/GeneralRange;
-    .locals 9
+    .locals 8
     .param p1    # Ljava/lang/Object;
         .annotation runtime Lcom/google/common/collect/ParametricNullness;
         .end annotation
@@ -279,7 +251,7 @@
         }
     .end annotation
 
-    new-instance v8, Lcom/google/common/collect/GeneralRange;
+    new-instance v0, Lcom/google/common/collect/GeneralRange;
 
     const/4 v6, 0x0
 
@@ -289,8 +261,6 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v8
-
     move-object v1, p0
 
     move-object v3, p1
@@ -299,7 +269,7 @@
 
     invoke-direct/range {v0 .. v7}, Lcom/google/common/collect/GeneralRange;-><init>(Ljava/util/Comparator;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public static from(Lcom/google/common/collect/Range;)Lcom/google/common/collect/GeneralRange;
@@ -391,7 +361,7 @@
     goto :goto_3
 
     :goto_4
-    new-instance v0, Lcom/google/common/collect/GeneralRange;
+    new-instance v2, Lcom/google/common/collect/GeneralRange;
 
     invoke-static {}, Lcom/google/common/collect/Ordering;->natural()Lcom/google/common/collect/Ordering;
 
@@ -405,15 +375,13 @@
 
     move-result v7
 
-    move-object v2, v0
-
     invoke-direct/range {v2 .. v9}, Lcom/google/common/collect/GeneralRange;-><init>(Ljava/util/Comparator;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;)V
 
-    return-object v0
+    return-object v2
 .end method
 
 .method public static range(Ljava/util/Comparator;Ljava/lang/Object;Lcom/google/common/collect/BoundType;Ljava/lang/Object;Lcom/google/common/collect/BoundType;)Lcom/google/common/collect/GeneralRange;
-    .locals 9
+    .locals 8
     .param p1    # Ljava/lang/Object;
         .annotation runtime Lcom/google/common/collect/ParametricNullness;
         .end annotation
@@ -438,13 +406,11 @@
         }
     .end annotation
 
-    new-instance v8, Lcom/google/common/collect/GeneralRange;
+    new-instance v0, Lcom/google/common/collect/GeneralRange;
 
     const/4 v2, 0x1
 
     const/4 v5, 0x1
-
-    move-object v0, v8
 
     move-object v1, p0
 
@@ -458,11 +424,11 @@
 
     invoke-direct/range {v0 .. v7}, Lcom/google/common/collect/GeneralRange;-><init>(Ljava/util/Comparator;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;)V
 
-    return-object v8
+    return-object v0
 .end method
 
 .method public static upTo(Ljava/util/Comparator;Ljava/lang/Object;Lcom/google/common/collect/BoundType;)Lcom/google/common/collect/GeneralRange;
-    .locals 9
+    .locals 8
     .param p1    # Ljava/lang/Object;
         .annotation runtime Lcom/google/common/collect/ParametricNullness;
         .end annotation
@@ -481,7 +447,7 @@
         }
     .end annotation
 
-    new-instance v8, Lcom/google/common/collect/GeneralRange;
+    new-instance v0, Lcom/google/common/collect/GeneralRange;
 
     sget-object v4, Lcom/google/common/collect/BoundType;->OPEN:Lcom/google/common/collect/BoundType;
 
@@ -491,8 +457,6 @@
 
     const/4 v3, 0x0
 
-    move-object v0, v8
-
     move-object v1, p0
 
     move-object v6, p1
@@ -501,7 +465,7 @@
 
     invoke-direct/range {v0 .. v7}, Lcom/google/common/collect/GeneralRange;-><init>(Ljava/util/Comparator;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;)V
 
-    return-object v8
+    return-object v0
 .end method
 
 
@@ -547,21 +511,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/collect/GeneralRange;
 
@@ -649,7 +608,9 @@
 
     if-eqz p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -671,9 +632,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     iget-object p0, p0, Lcom/google/common/collect/GeneralRange;->lowerEndpoint:Ljava/lang/Object;
 
     return-object p0
@@ -693,9 +651,6 @@
         value = {
             "()TT;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 
     iget-object p0, p0, Lcom/google/common/collect/GeneralRange;->upperEndpoint:Ljava/lang/Object;
@@ -952,35 +907,32 @@
     if-ne v4, p1, :cond_7
 
     :cond_6
-    sget-object p1, Lcom/google/common/collect/BoundType;->OPEN:Lcom/google/common/collect/BoundType;
+    sget-object v2, Lcom/google/common/collect/BoundType;->OPEN:Lcom/google/common/collect/BoundType;
 
-    sget-object v0, Lcom/google/common/collect/BoundType;->CLOSED:Lcom/google/common/collect/BoundType;
-
-    move-object v7, p1
-
-    move-object v10, v0
+    sget-object v4, Lcom/google/common/collect/BoundType;->CLOSED:Lcom/google/common/collect/BoundType;
 
     move-object v6, v9
 
-    goto :goto_4
-
-    :cond_7
-    move-object v6, v1
-
+    :goto_4
     move-object v7, v2
 
     move-object v10, v4
 
-    :goto_4
-    new-instance p1, Lcom/google/common/collect/GeneralRange;
+    goto :goto_5
+
+    :cond_7
+    move-object v6, v1
+
+    goto :goto_4
+
+    :goto_5
+    new-instance v3, Lcom/google/common/collect/GeneralRange;
 
     iget-object v4, p0, Lcom/google/common/collect/GeneralRange;->comparator:Ljava/util/Comparator;
 
-    move-object v3, p1
-
     invoke-direct/range {v3 .. v10}, Lcom/google/common/collect/GeneralRange;-><init>(Ljava/util/Comparator;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;)V
 
-    return-object p1
+    return-object v3
 .end method
 
 .method public isEmpty()Z
@@ -1030,12 +982,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1053,15 +1004,15 @@
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/google/common/collect/GeneralRange;
+    new-instance v1, Lcom/google/common/collect/GeneralRange;
 
-    iget-object v1, p0, Lcom/google/common/collect/GeneralRange;->comparator:Ljava/util/Comparator;
+    iget-object v0, p0, Lcom/google/common/collect/GeneralRange;->comparator:Ljava/util/Comparator;
 
-    invoke-static {v1}, Lcom/google/common/collect/Ordering;->from(Ljava/util/Comparator;)Lcom/google/common/collect/Ordering;
+    invoke-static {v0}, Lcom/google/common/collect/Ordering;->from(Ljava/util/Comparator;)Lcom/google/common/collect/Ordering;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1}, Lcom/google/common/collect/Ordering;->reverse()Lcom/google/common/collect/Ordering;
+    invoke-virtual {v0}, Lcom/google/common/collect/Ordering;->reverse()Lcom/google/common/collect/Ordering;
 
     move-result-object v2
 
@@ -1085,26 +1036,32 @@
 
     move-result-object v8
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v8}, Lcom/google/common/collect/GeneralRange;-><init>(Ljava/util/Comparator;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;ZLjava/lang/Object;Lcom/google/common/collect/BoundType;)V
 
-    iput-object p0, v0, Lcom/google/common/collect/GeneralRange;->reverse:Lcom/google/common/collect/GeneralRange;
+    iput-object p0, v1, Lcom/google/common/collect/GeneralRange;->reverse:Lcom/google/common/collect/GeneralRange;
 
-    iput-object v0, p0, Lcom/google/common/collect/GeneralRange;->reverse:Lcom/google/common/collect/GeneralRange;
+    iput-object v1, p0, Lcom/google/common/collect/GeneralRange;->reverse:Lcom/google/common/collect/GeneralRange;
+
+    return-object v1
 
     :cond_0
     return-object v0
 .end method
 
 .method public toString()Ljava/lang/String;
-    .locals 6
+    .locals 3
 
-    iget-object v0, p0, Lcom/google/common/collect/GeneralRange;->comparator:Ljava/util/Comparator;
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    move-result-object v0
+    iget-object v1, p0, Lcom/google/common/collect/GeneralRange;->comparator:Ljava/util/Comparator;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ":"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     iget-object v1, p0, Lcom/google/common/collect/GeneralRange;->lowerBoundType:Lcom/google/common/collect/BoundType;
 
@@ -1120,37 +1077,39 @@
     const/16 v1, 0x28
 
     :goto_0
-    iget-boolean v3, p0, Lcom/google/common/collect/GeneralRange;->hasLowerBound:Z
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    if-eqz v3, :cond_1
+    iget-boolean v1, p0, Lcom/google/common/collect/GeneralRange;->hasLowerBound:Z
 
-    iget-object v3, p0, Lcom/google/common/collect/GeneralRange;->lowerEndpoint:Ljava/lang/Object;
+    if-eqz v1, :cond_1
+
+    iget-object v1, p0, Lcom/google/common/collect/GeneralRange;->lowerEndpoint:Ljava/lang/Object;
 
     goto :goto_1
 
     :cond_1
-    const-string v3, "-\u221e"
+    const-string v1, "-\u221e"
 
     :goto_1
-    invoke-static {v3}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    move-result-object v3
+    const/16 v1, 0x2c
 
-    iget-boolean v4, p0, Lcom/google/common/collect/GeneralRange;->hasUpperBound:Z
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    if-eqz v4, :cond_2
+    iget-boolean v1, p0, Lcom/google/common/collect/GeneralRange;->hasUpperBound:Z
 
-    iget-object v4, p0, Lcom/google/common/collect/GeneralRange;->upperEndpoint:Ljava/lang/Object;
+    if-eqz v1, :cond_2
+
+    iget-object v1, p0, Lcom/google/common/collect/GeneralRange;->upperEndpoint:Ljava/lang/Object;
 
     goto :goto_2
 
     :cond_2
-    const-string/jumbo v4, "\u221e"
+    const-string/jumbo v1, "\u221e"
 
     :goto_2
-    invoke-static {v4}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v4
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     iget-object p0, p0, Lcom/google/common/collect/GeneralRange;->upperBoundType:Lcom/google/common/collect/BoundType;
 
@@ -1164,47 +1123,9 @@
     const/16 p0, 0x29
 
     :goto_3
-    invoke-virtual {v0}, Ljava/lang/String;->length()I
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    move-result v2
-
-    add-int/lit8 v2, v2, 0x4
-
-    invoke-virtual {v3}, Ljava/lang/String;->length()I
-
-    move-result v5
-
-    add-int/2addr v5, v2
-
-    invoke-virtual {v4}, Ljava/lang/String;->length()I
-
-    move-result v2
-
-    add-int/2addr v2, v5
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5, v2}, Ljava/lang/StringBuilder;-><init>(I)V
-
-    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v0, ":"
-
-    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const/16 v0, 0x2c
-
-    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

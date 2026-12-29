@@ -142,13 +142,13 @@
 .end method
 
 .method private static chooseEGLConfig(Landroid/opengl/EGLDisplay;)Landroid/opengl/EGLConfig;
-    .locals 10
+    .locals 9
 
     const/4 v0, 0x1
 
-    new-array v9, v0, [Landroid/opengl/EGLConfig;
+    new-array v4, v0, [Landroid/opengl/EGLConfig;
 
-    new-array v0, v0, [I
+    new-array v7, v0, [I
 
     sget-object v2, Lcom/google/android/exoplayer2/util/EGLSurfaceTexture;->EGL_CONFIG_ATTRIBUTES:[I
 
@@ -162,44 +162,40 @@
 
     move-object v1, p0
 
-    move-object v4, v9
-
-    move-object v7, v0
-
     invoke-static/range {v1 .. v8}, Landroid/opengl/EGL14;->eglChooseConfig(Landroid/opengl/EGLDisplay;[II[Landroid/opengl/EGLConfig;II[II)Z
 
     move-result p0
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
     if-eqz p0, :cond_0
 
-    aget v2, v0, v1
+    aget v1, v7, v0
 
-    if-lez v2, :cond_0
+    if-lez v1, :cond_0
 
-    aget-object v2, v9, v1
+    aget-object v1, v4, v0
 
-    if-eqz v2, :cond_0
+    if-eqz v1, :cond_0
 
-    return-object v2
+    return-object v1
 
     :cond_0
-    new-instance v2, Lcom/google/android/exoplayer2/util/EGLSurfaceTexture$GlException;
+    new-instance v1, Lcom/google/android/exoplayer2/util/EGLSurfaceTexture$GlException;
 
     invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p0
 
-    aget v0, v0, v1
+    aget v2, v7, v0
 
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v0
+    move-result-object v2
 
-    aget-object v1, v9, v1
+    aget-object v0, v4, v0
 
-    filled-new-array {p0, v0, v1}, [Ljava/lang/Object;
+    filled-new-array {p0, v2, v0}, [Ljava/lang/Object;
 
     move-result-object p0
 
@@ -211,9 +207,9 @@
 
     const/4 v0, 0x0
 
-    invoke-direct {v2, p0, v0}, Lcom/google/android/exoplayer2/util/EGLSurfaceTexture$GlException;-><init>(Ljava/lang/String;Lcom/google/android/exoplayer2/util/EGLSurfaceTexture$1;)V
+    invoke-direct {v1, p0, v0}, Lcom/google/android/exoplayer2/util/EGLSurfaceTexture$GlException;-><init>(Ljava/lang/String;Lcom/google/android/exoplayer2/util/EGLSurfaceTexture$1;)V
 
-    throw v2
+    throw v1
 .end method
 
 .method private static createEGLContext(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLConfig;I)Landroid/opengl/EGLContext;

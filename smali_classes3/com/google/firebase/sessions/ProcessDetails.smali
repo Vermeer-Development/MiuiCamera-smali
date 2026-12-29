@@ -267,13 +267,13 @@
 
     iget v2, p0, Lcom/google/firebase/sessions/ProcessDetails;->pid:I
 
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
 
     move-result v0
 
     iget v2, p0, Lcom/google/firebase/sessions/ProcessDetails;->importance:I
 
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
 
     move-result v0
 
@@ -333,7 +333,7 @@
 
     const/16 v1, 0x29
 
-    invoke-static {v0, p0, v1}, Landroidx/appcompat/app/h;->l(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LAc/d0;->j(Ljava/lang/StringBuilder;ZC)Ljava/lang/String;
 
     move-result-object p0
 

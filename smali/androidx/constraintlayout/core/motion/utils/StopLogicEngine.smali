@@ -503,61 +503,60 @@
 .method public config(FFFFFF)V
     .locals 6
 
-    const/4 v2, 0x0
+    const/4 v0, 0x0
 
-    iput-boolean v2, p0, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->mDone:Z
+    iput-boolean v0, p0, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->mDone:Z
 
     iput p1, p0, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->mStartPosition:F
 
-    cmpl-float v3, p1, p2
+    cmpl-float v1, p1, p2
 
-    if-lez v3, :cond_0
+    if-lez v1, :cond_0
 
-    const/4 v2, 0x1
+    const/4 v0, 0x1
 
     :cond_0
-    iput-boolean v2, p0, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->mBackwards:Z
+    iput-boolean v0, p0, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->mBackwards:Z
 
-    if-eqz v2, :cond_1
+    if-eqz v0, :cond_1
 
-    neg-float v2, p3
+    move v0, p1
 
-    sub-float v3, p1, p2
+    neg-float p1, p3
 
-    move-object v0, p0
+    sub-float p2, v0, p2
 
-    move v1, v2
+    move p3, p5
 
-    move v2, v3
+    move p5, p4
+
+    move p4, p6
+
+    invoke-direct/range {p0 .. p5}, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->setup(FFFFF)V
+
+    return-void
+
+    :cond_1
+    move v0, p1
 
     move v3, p5
 
-    move v4, p6
+    move p5, p4
 
-    move v5, p4
+    move p4, p6
 
-    invoke-direct/range {v0 .. v5}, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->setup(FFFFF)V
-
-    goto :goto_0
-
-    :cond_1
-    sub-float v3, p2, p1
+    sub-float v2, p2, v0
 
     move-object v0, p0
 
     move v1, p3
 
-    move v2, v3
+    move v4, p4
 
-    move v3, p5
-
-    move v4, p6
-
-    move v5, p4
+    move v5, p5
 
     invoke-direct/range {v0 .. v5}, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->setup(FFFFF)V
 
-    :goto_0
     return-void
 .end method
 
@@ -566,7 +565,7 @@
 
     const-string v0, " ===== "
 
-    invoke-static {p1, v0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -574,11 +573,11 @@
 
     const-string v2, "\n"
 
-    invoke-static {v0, v1, v2}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v2}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {v0, p1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -608,7 +607,7 @@
 
     iget v1, p0, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->mNumberOfStages:I
 
-    invoke-static {v0, v2, v1}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v2, v1}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -642,7 +641,7 @@
 
     iget v5, p0, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->mStage1EndPosition:F
 
-    invoke-static {v1, v2, v5}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v1, v2, v5}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v1
 
@@ -676,7 +675,7 @@
 
     iget v1, p0, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->mStage2EndPosition:F
 
-    invoke-static {v5, v2, v1}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v5, v2, v1}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v1
 
@@ -711,7 +710,7 @@
 
     iget v0, p0, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->mStage3EndPosition:F
 
-    invoke-static {v5, v2, v0}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v5, v2, v0}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v1
 
@@ -724,7 +723,7 @@
 
     const-string/jumbo p0, "stage 0\n"
 
-    invoke-static {v1, p1, p0}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, p0}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -737,7 +736,7 @@
 
     const-string p0, "end stage 0\n"
 
-    invoke-static {v1, p1, p0}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, p0}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -754,7 +753,7 @@
 
     const-string p0, " stage 1\n"
 
-    invoke-static {v1, p1, p0}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, p0}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -765,7 +764,7 @@
 
     const-string p0, "end stage 1\n"
 
-    invoke-static {v1, p1, p0}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, p0}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -782,7 +781,7 @@
 
     const-string p0, " stage 2\n"
 
-    invoke-static {v1, p1, p0}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, p0}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -791,7 +790,7 @@
     :cond_7
     const-string p0, " end stage 2\n"
 
-    invoke-static {v1, p1, p0}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, p0}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -815,12 +814,11 @@
 
     sub-float/2addr p0, v0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     add-float/2addr p0, v0
 
-    :goto_0
     return p0
 .end method
 
@@ -840,7 +838,7 @@
 
     neg-float p0, p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget v0, p0, Landroidx/constraintlayout/core/motion/utils/StopLogicEngine;->mLastPosition:F
@@ -849,7 +847,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -982,11 +979,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

@@ -106,11 +106,9 @@
     move-result-object v7
 
     .line 7
-    new-instance p0, Lcom/google/android/exoplayer2/metadata/emsg/EventMessage;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/android/exoplayer2/metadata/emsg/EventMessage;
 
     invoke-direct/range {v0 .. v7}, Lcom/google/android/exoplayer2/metadata/emsg/EventMessage;-><init>(Ljava/lang/String;Ljava/lang/String;JJ[B)V
 
-    return-object p0
+    return-object v0
 .end method

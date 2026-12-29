@@ -18,13 +18,13 @@
 
 
 # static fields
-.field public static final s0:Z
+.field public static final r0:Z
+
+.field public static final s0:D
 
 .field public static final t0:D
 
-.field public static final u0:D
-
-.field public static final v0:I
+.field public static final u0:I
 
 
 # instance fields
@@ -48,45 +48,47 @@
 
 .field public c:I
 
+.field public c0:Z
+
 .field public d:Z
 
-.field public d0:Z
+.field public final d0:Ljava/util/HashSet;
 
 .field public e:Z
 
-.field public final e0:Ljava/util/HashSet;
+.field public volatile e0:Z
 
 .field public f:I
 
-.field public volatile f0:Z
+.field public final f0:Lcom/android/camera/SensorStateManager$d;
 
 .field public g:Landroid/hardware/SensorManager;
 
-.field public final g0:Lcom/android/camera/SensorStateManager$d;
+.field public final g0:Lcom/android/camera/SensorStateManager$e;
 
 .field public h:Landroid/hardware/Sensor;
 
-.field public final h0:Lcom/android/camera/SensorStateManager$e;
+.field public final h0:Lcom/android/camera/SensorStateManager$f;
 
 .field public i:Landroid/hardware/Sensor;
 
-.field public final i0:Lcom/android/camera/SensorStateManager$f;
+.field public final i0:Lcom/android/camera/SensorStateManager$g;
 
 .field public j:Landroid/hardware/Sensor;
 
-.field public final j0:Lcom/android/camera/SensorStateManager$g;
+.field public final j0:Lcom/android/camera/SensorStateManager$h;
 
 .field public k:Lcom/android/camera/SensorStateManager$n;
 
-.field public final k0:Lcom/android/camera/SensorStateManager$h;
+.field public final k0:Lcom/android/camera/SensorStateManager$i;
 
 .field public l:Landroid/os/Handler;
 
-.field public final l0:Lcom/android/camera/SensorStateManager$i;
+.field public final l0:Lcom/android/camera/SensorStateManager$j;
 
 .field public m:Landroid/os/HandlerThread;
 
-.field public final m0:Lcom/android/camera/SensorStateManager$j;
+.field public final m0:Lcom/android/camera/SensorStateManager$k;
 
 .field public n:Landroid/util/SparseArray;
     .annotation system Ldalvik/annotation/Signature;
@@ -98,7 +100,7 @@
     .end annotation
 .end field
 
-.field public final n0:Lcom/android/camera/SensorStateManager$k;
+.field public final n0:Lcom/android/camera/SensorStateManager$l;
 
 .field public o:Landroid/util/SparseArray;
     .annotation system Ldalvik/annotation/Signature;
@@ -110,19 +112,17 @@
     .end annotation
 .end field
 
-.field public final o0:Lcom/android/camera/SensorStateManager$l;
+.field public final o0:Lcom/android/camera/SensorStateManager$a;
 
 .field public p:D
 
-.field public final p0:Lcom/android/camera/SensorStateManager$a;
+.field public final p0:Lcom/android/camera/SensorStateManager$b;
 
 .field public final q:[D
 
-.field public final q0:Lcom/android/camera/SensorStateManager$b;
+.field public final q0:Lcom/android/camera/SensorStateManager$c;
 
 .field public r:I
-
-.field public final r0:Lcom/android/camera/SensorStateManager$c;
 
 .field public s:J
 
@@ -145,13 +145,13 @@
 
     move-result v0
 
-    sput-boolean v0, Lcom/android/camera/SensorStateManager;->s0:Z
+    sput-boolean v0, Lcom/android/camera/SensorStateManager;->r0:Z
 
     const-string v0, "camera_stable_threshold"
 
     const/16 v1, 0x9
 
-    invoke-static {v0, v1}, Lic/f;->e(Ljava/lang/String;I)I
+    invoke-static {v0, v1}, Lkc/f;->e(Ljava/lang/String;I)I
 
     move-result v0
 
@@ -163,13 +163,13 @@
 
     float-to-double v2, v0
 
-    sput-wide v2, Lcom/android/camera/SensorStateManager;->t0:D
+    sput-wide v2, Lcom/android/camera/SensorStateManager;->s0:D
 
     const-string v0, "camera_moving_threshold"
 
     const/16 v2, 0xf
 
-    invoke-static {v0, v2}, Lic/f;->e(Ljava/lang/String;I)I
+    invoke-static {v0, v2}, Lkc/f;->e(Ljava/lang/String;I)I
 
     move-result v0
 
@@ -179,17 +179,17 @@
 
     float-to-double v0, v0
 
-    sput-wide v0, Lcom/android/camera/SensorStateManager;->u0:D
+    sput-wide v0, Lcom/android/camera/SensorStateManager;->t0:D
 
     const-string v0, "capture_degree"
 
     const/16 v1, 0x2d
 
-    invoke-static {v0, v1}, Lic/f;->e(Ljava/lang/String;I)I
+    invoke-static {v0, v1}, Lkc/f;->e(Ljava/lang/String;I)I
 
     move-result v0
 
-    sput v0, Lcom/android/camera/SensorStateManager;->v0:I
+    sput v0, Lcom/android/camera/SensorStateManager;->u0:I
 
     return-void
 .end method
@@ -237,7 +237,7 @@
 
     new-array v1, v1, [D
 
-    sget-wide v2, Lcom/android/camera/SensorStateManager;->t0:D
+    sget-wide v2, Lcom/android/camera/SensorStateManager;->s0:D
 
     aput-wide v2, v1, v0
 
@@ -281,79 +281,79 @@
 
     invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->e0:Ljava/util/HashSet;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->d0:Ljava/util/HashSet;
 
     new-instance v0, Lcom/android/camera/SensorStateManager$d;
 
     invoke-direct {v0, p0}, Lcom/android/camera/SensorStateManager$d;-><init>(Lcom/android/camera/SensorStateManager;)V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->g0:Lcom/android/camera/SensorStateManager$d;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->f0:Lcom/android/camera/SensorStateManager$d;
 
     new-instance v0, Lcom/android/camera/SensorStateManager$e;
 
     invoke-direct {v0, p0}, Lcom/android/camera/SensorStateManager$e;-><init>(Lcom/android/camera/SensorStateManager;)V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->h0:Lcom/android/camera/SensorStateManager$e;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->g0:Lcom/android/camera/SensorStateManager$e;
 
     new-instance v0, Lcom/android/camera/SensorStateManager$f;
 
     invoke-direct {v0, p0}, Lcom/android/camera/SensorStateManager$f;-><init>(Lcom/android/camera/SensorStateManager;)V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->i0:Lcom/android/camera/SensorStateManager$f;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->h0:Lcom/android/camera/SensorStateManager$f;
 
     new-instance v0, Lcom/android/camera/SensorStateManager$g;
 
     invoke-direct {v0, p0}, Lcom/android/camera/SensorStateManager$g;-><init>(Lcom/android/camera/SensorStateManager;)V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->j0:Lcom/android/camera/SensorStateManager$g;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->i0:Lcom/android/camera/SensorStateManager$g;
 
     new-instance v0, Lcom/android/camera/SensorStateManager$h;
 
     invoke-direct {v0, p0}, Lcom/android/camera/SensorStateManager$h;-><init>(Lcom/android/camera/SensorStateManager;)V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->k0:Lcom/android/camera/SensorStateManager$h;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->j0:Lcom/android/camera/SensorStateManager$h;
 
     new-instance v0, Lcom/android/camera/SensorStateManager$i;
 
     invoke-direct {v0, p0}, Lcom/android/camera/SensorStateManager$i;-><init>(Lcom/android/camera/SensorStateManager;)V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->l0:Lcom/android/camera/SensorStateManager$i;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->k0:Lcom/android/camera/SensorStateManager$i;
 
     new-instance v0, Lcom/android/camera/SensorStateManager$j;
 
     invoke-direct {v0, p0}, Lcom/android/camera/SensorStateManager$j;-><init>(Lcom/android/camera/SensorStateManager;)V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->m0:Lcom/android/camera/SensorStateManager$j;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->l0:Lcom/android/camera/SensorStateManager$j;
 
     new-instance v0, Lcom/android/camera/SensorStateManager$k;
 
     invoke-direct {v0, p0}, Lcom/android/camera/SensorStateManager$k;-><init>(Lcom/android/camera/SensorStateManager;)V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->n0:Lcom/android/camera/SensorStateManager$k;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->m0:Lcom/android/camera/SensorStateManager$k;
 
     new-instance v0, Lcom/android/camera/SensorStateManager$l;
 
     invoke-direct {v0, p0}, Lcom/android/camera/SensorStateManager$l;-><init>(Lcom/android/camera/SensorStateManager;)V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->o0:Lcom/android/camera/SensorStateManager$l;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->n0:Lcom/android/camera/SensorStateManager$l;
 
     new-instance v0, Lcom/android/camera/SensorStateManager$a;
 
     invoke-direct {v0, p0}, Lcom/android/camera/SensorStateManager$a;-><init>(Lcom/android/camera/SensorStateManager;)V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->p0:Lcom/android/camera/SensorStateManager$a;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->o0:Lcom/android/camera/SensorStateManager$a;
 
     new-instance v0, Lcom/android/camera/SensorStateManager$b;
 
     invoke-direct {v0, p0}, Lcom/android/camera/SensorStateManager$b;-><init>(Lcom/android/camera/SensorStateManager;)V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->q0:Lcom/android/camera/SensorStateManager$b;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->p0:Lcom/android/camera/SensorStateManager$b;
 
     new-instance v0, Lcom/android/camera/SensorStateManager$c;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->r0:Lcom/android/camera/SensorStateManager$c;
+    iput-object v0, p0, Lcom/android/camera/SensorStateManager;->q0:Lcom/android/camera/SensorStateManager$c;
 
     invoke-virtual {p1}, Landroidx/activity/ComponentActivity;->getLifecycle()Landroidx/lifecycle/Lifecycle;
 
@@ -383,7 +383,7 @@
 
     invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_8
+    return-void
 
     :cond_0
     invoke-static {p1}, Ljava/lang/Math;->abs(F)F
@@ -578,7 +578,7 @@
 
     move-result p1
 
-    sget v0, Lcom/android/camera/SensorStateManager;->v0:I
+    sget v0, Lcom/android/camera/SensorStateManager;->u0:I
 
     int-to-float v0, v0
 
@@ -612,7 +612,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/SensorStateManager;->b()Lcom/android/camera/SensorStateManager$p;
 
-    goto :goto_8
+    return-void
 
     :cond_c
     cmpl-float p1, p2, v1
@@ -633,7 +633,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/SensorStateManager;->b()Lcom/android/camera/SensorStateManager$p;
 
-    goto :goto_8
+    return-void
 
     :cond_e
     iget p1, p0, Lcom/android/camera/SensorStateManager;->f:I
@@ -645,7 +645,6 @@
     invoke-virtual {p0}, Lcom/android/camera/SensorStateManager;->b()Lcom/android/camera/SensorStateManager$p;
 
     :cond_f
-    :goto_8
     return-void
 .end method
 
@@ -684,7 +683,7 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/SensorStateManager;->d()Z
+    invoke-virtual {v0}, Lcom/android/camera/SensorStateManager;->d()Z
 
     move-result v1
 
@@ -841,13 +840,13 @@
 
     iput-object v2, v0, Lcom/android/camera/SensorStateManager;->n:Landroid/util/SparseArray;
 
-    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->g0:Lcom/android/camera/SensorStateManager$d;
+    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->f0:Lcom/android/camera/SensorStateManager$d;
 
     invoke-virtual {v2, v6, v15}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
     iget-object v2, v0, Lcom/android/camera/SensorStateManager;->n:Landroid/util/SparseArray;
 
-    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->h0:Lcom/android/camera/SensorStateManager$e;
+    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->g0:Lcom/android/camera/SensorStateManager$e;
 
     invoke-virtual {v2, v3, v15}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
@@ -857,7 +856,7 @@
 
     const/16 v3, 0x400
 
-    iget-object v6, v0, Lcom/android/camera/SensorStateManager;->i0:Lcom/android/camera/SensorStateManager$f;
+    iget-object v6, v0, Lcom/android/camera/SensorStateManager;->h0:Lcom/android/camera/SensorStateManager$f;
 
     if-nez v2, :cond_1
 
@@ -883,13 +882,13 @@
 
     const/16 v6, 0x8
 
-    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->j0:Lcom/android/camera/SensorStateManager$g;
+    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->i0:Lcom/android/camera/SensorStateManager$g;
 
     invoke-virtual {v2, v6, v15}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
     iget-object v2, v0, Lcom/android/camera/SensorStateManager;->n:Landroid/util/SparseArray;
 
-    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->k0:Lcom/android/camera/SensorStateManager$h;
+    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->j0:Lcom/android/camera/SensorStateManager$h;
 
     const/16 v6, 0x10
 
@@ -899,7 +898,7 @@
 
     const/16 v6, 0x20
 
-    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->l0:Lcom/android/camera/SensorStateManager$i;
+    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->k0:Lcom/android/camera/SensorStateManager$i;
 
     invoke-virtual {v2, v6, v15}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
@@ -907,7 +906,7 @@
 
     const/16 v15, 0x40
 
-    iget-object v6, v0, Lcom/android/camera/SensorStateManager;->m0:Lcom/android/camera/SensorStateManager$j;
+    iget-object v6, v0, Lcom/android/camera/SensorStateManager;->l0:Lcom/android/camera/SensorStateManager$j;
 
     invoke-virtual {v2, v15, v6}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
@@ -915,7 +914,7 @@
 
     const/16 v6, 0x80
 
-    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->n0:Lcom/android/camera/SensorStateManager$k;
+    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->m0:Lcom/android/camera/SensorStateManager$k;
 
     invoke-virtual {v2, v6, v15}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
@@ -925,7 +924,7 @@
 
     iget-object v15, v0, Lcom/android/camera/SensorStateManager;->n:Landroid/util/SparseArray;
 
-    iget-object v6, v0, Lcom/android/camera/SensorStateManager;->o0:Lcom/android/camera/SensorStateManager$l;
+    iget-object v6, v0, Lcom/android/camera/SensorStateManager;->n0:Lcom/android/camera/SensorStateManager$l;
 
     invoke-virtual {v15, v2, v6}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
@@ -934,7 +933,7 @@
 
     const/16 v15, 0x800
 
-    iget-object v2, v0, Lcom/android/camera/SensorStateManager;->p0:Lcom/android/camera/SensorStateManager$a;
+    iget-object v2, v0, Lcom/android/camera/SensorStateManager;->o0:Lcom/android/camera/SensorStateManager$a;
 
     invoke-virtual {v6, v15, v2}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
@@ -942,7 +941,7 @@
 
     const/16 v6, 0x1000
 
-    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->r0:Lcom/android/camera/SensorStateManager$c;
+    iget-object v15, v0, Lcom/android/camera/SensorStateManager;->q0:Lcom/android/camera/SensorStateManager$c;
 
     invoke-virtual {v2, v6, v15}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
@@ -950,7 +949,7 @@
 
     const/16 v15, 0x2000
 
-    iget-object v6, v0, Lcom/android/camera/SensorStateManager;->q0:Lcom/android/camera/SensorStateManager$b;
+    iget-object v6, v0, Lcom/android/camera/SensorStateManager;->p0:Lcom/android/camera/SensorStateManager$b;
 
     invoke-virtual {v2, v15, v6}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
@@ -993,9 +992,9 @@
     :cond_3
     iget-object v3, v0, Lcom/android/camera/SensorStateManager;->o:Landroid/util/SparseArray;
 
-    const/4 v4, 0x4
+    const/4 v15, 0x4
 
-    invoke-virtual {v3, v4, v2}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+    invoke-virtual {v3, v15, v2}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
     :goto_1
     iget-object v2, v0, Lcom/android/camera/SensorStateManager;->o:Landroid/util/SparseArray;
@@ -1006,9 +1005,9 @@
 
     iget-object v1, v0, Lcom/android/camera/SensorStateManager;->o:Landroid/util/SparseArray;
 
-    const/16 v2, 0x10
+    const/16 v6, 0x10
 
-    invoke-virtual {v1, v2, v7}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+    invoke-virtual {v1, v6, v7}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
 
     iget-object v1, v0, Lcom/android/camera/SensorStateManager;->o:Landroid/util/SparseArray;
 
@@ -1081,7 +1080,7 @@
 
     iput-object v1, v0, Lcom/android/camera/SensorStateManager;->l:Landroid/os/Handler;
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/SensorStateManager;->f()V
+    invoke-virtual {v0}, Lcom/android/camera/SensorStateManager;->f()V
 
     return-void
 .end method
@@ -1101,12 +1100,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1139,7 +1137,7 @@
     invoke-virtual {p0, v0}, Lcom/android/camera/SensorStateManager;->p(I)V
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/SensorStateManager;->e0:Ljava/util/HashSet;
+    iget-object v0, p0, Lcom/android/camera/SensorStateManager;->d0:Ljava/util/HashSet;
 
     invoke-virtual {v0}, Ljava/util/HashSet;->clear()V
 
@@ -1167,7 +1165,7 @@
     iput-object v2, p0, Lcom/android/camera/SensorStateManager;->m:Landroid/os/HandlerThread;
 
     :cond_3
-    iput-boolean v1, p0, Lcom/android/camera/SensorStateManager;->f0:Z
+    iput-boolean v1, p0, Lcom/android/camera/SensorStateManager;->e0:Z
 
     return-void
 .end method
@@ -1194,7 +1192,7 @@
     return-void
 
     :cond_0
-    iget-boolean v0, p0, Lcom/android/camera/SensorStateManager;->f0:Z
+    iget-boolean v0, p0, Lcom/android/camera/SensorStateManager;->e0:Z
 
     if-nez v0, :cond_1
 
@@ -1332,7 +1330,7 @@
     return-void
 
     :cond_0
-    iget-boolean v0, p0, Lcom/android/camera/SensorStateManager;->f0:Z
+    iget-boolean v0, p0, Lcom/android/camera/SensorStateManager;->e0:Z
 
     if-nez v0, :cond_1
 
@@ -1359,7 +1357,7 @@
 
     const-string p2, "mSensorRegistered has contain sensorList: "
 
-    invoke-static {p1, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1442,7 +1440,7 @@
     return-void
 
     :cond_6
-    sget-boolean p1, Lcom/android/camera/SensorStateManager;->s0:Z
+    sget-boolean p1, Lcom/android/camera/SensorStateManager;->r0:Z
 
     const-string/jumbo v0, "register "
 
@@ -1452,13 +1450,13 @@
 
     const-string v4, ", "
 
-    invoke-static {v3, v0, v4}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v0, v4}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v4
 
     const/4 v5, 0x3
 
-    invoke-static {v5, v4}, LA/Q;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v5, v4}, LAc/N;->d(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -1511,7 +1509,7 @@
     :cond_8
     if-ne v5, v2, :cond_9
 
-    iput-boolean p2, p0, Lcom/android/camera/SensorStateManager;->d0:Z
+    iput-boolean p2, p0, Lcom/android/camera/SensorStateManager;->c0:Z
 
     :cond_9
     const/16 v7, 0x60c
@@ -1988,7 +1986,7 @@
 
     invoke-virtual {p0, v0}, Lcom/android/camera/SensorStateManager;->p(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_2
     if-eqz p1, :cond_4
@@ -2006,7 +2004,7 @@
 
     invoke-virtual {p0, v0, p1}, Lcom/android/camera/SensorStateManager;->g(IZ)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     :goto_1
@@ -2027,7 +2025,6 @@
     invoke-static {v1, p1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_5
-    :goto_2
     return-void
 .end method
 
@@ -2105,7 +2102,7 @@
 
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Lcom/android/camera/SensorStateManager;->f0:Z
+    iput-boolean p1, p0, Lcom/android/camera/SensorStateManager;->e0:Z
 
     return-void
 .end method
@@ -2119,7 +2116,7 @@
 
     const/4 p1, 0x1
 
-    iput-boolean p1, p0, Lcom/android/camera/SensorStateManager;->f0:Z
+    iput-boolean p1, p0, Lcom/android/camera/SensorStateManager;->e0:Z
 
     invoke-virtual {p0}, Lcom/android/camera/SensorStateManager;->f()V
 
@@ -2152,7 +2149,7 @@
 
     and-int/2addr p1, v0
 
-    iput-boolean v2, p0, Lcom/android/camera/SensorStateManager;->d0:Z
+    iput-boolean v2, p0, Lcom/android/camera/SensorStateManager;->c0:Z
 
     iget v3, p0, Lcom/android/camera/SensorStateManager;->M:I
 
@@ -2261,7 +2258,7 @@
     :cond_8
     const/4 p1, 0x3
 
-    sget-boolean v0, Lcom/android/camera/SensorStateManager;->s0:Z
+    sget-boolean v0, Lcom/android/camera/SensorStateManager;->r0:Z
 
     const-string/jumbo v4, "unregister "
 
@@ -2269,11 +2266,11 @@
 
     const-string v0, ", "
 
-    invoke-static {v3, v4, v0}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v4, v0}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
-    invoke-static {p1, v0}, LA/Q;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LAc/N;->d(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2323,7 +2320,7 @@
 
     const-string v8, "."
 
-    invoke-static {v5, v6, v4, v7, v8}, LA/A2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v6, v4, v7, v8}, LC/g2;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -2387,7 +2384,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/SensorStateManager;->p(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     if-eqz p2, :cond_2
@@ -2405,7 +2402,7 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/android/camera/SensorStateManager;->g(IZ)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     :goto_0
@@ -2427,7 +2424,6 @@
 
     invoke-static {p0, p2, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_1
     return-void
 .end method
 

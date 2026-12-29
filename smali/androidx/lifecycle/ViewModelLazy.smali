@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lkf/f;
+.implements Lnf/e;
 
 
 # annotations
@@ -13,7 +13,7 @@
         "Landroidx/lifecycle/ViewModel;",
         ">",
         "Ljava/lang/Object;",
-        "Lkf/f<",
+        "Lnf/e<",
         "TVM;>;"
     }
 .end annotation
@@ -26,8 +26,8 @@
         "Landroidx/lifecycle/ViewModelLazy;",
         "Landroidx/lifecycle/ViewModel;",
         "VM",
-        "Lkf/f;",
-        "LGf/d;",
+        "Lnf/e;",
+        "LJf/d;",
         "viewModelClass",
         "Lkotlin/Function0;",
         "Landroidx/lifecycle/ViewModelStore;",
@@ -37,12 +37,12 @@
         "Landroidx/lifecycle/viewmodel/CreationExtras;",
         "extrasProducer",
         "<init>",
-        "(LGf/d;Lzf/a;Lzf/a;Lzf/a;)V",
+        "(LJf/d;LCf/a;LCf/a;LCf/a;)V",
         "",
         "isInitialized",
         "()Z",
-        "LGf/d;",
-        "Lzf/a;",
+        "LJf/d;",
+        "LCf/a;",
         "cached",
         "Landroidx/lifecycle/ViewModel;",
         "getValue",
@@ -69,40 +69,40 @@
     .end annotation
 .end field
 
-.field private final extrasProducer:Lzf/a;
+.field private final extrasProducer:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
+            "LCf/a<",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final factoryProducer:Lzf/a;
+.field private final factoryProducer:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
+            "LCf/a<",
             "Landroidx/lifecycle/ViewModelProvider$Factory;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final storeProducer:Lzf/a;
+.field private final storeProducer:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
+            "LCf/a<",
             "Landroidx/lifecycle/ViewModelStore;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final viewModelClass:LGf/d;
+.field private final viewModelClass:LJf/d;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LGf/d<",
+            "LJf/d<",
             "TVM;>;"
         }
     .end annotation
@@ -110,18 +110,18 @@
 
 
 # direct methods
-.method public constructor <init>(LGf/d;Lzf/a;Lzf/a;)V
+.method public constructor <init>(LJf/d;LCf/a;LCf/a;)V
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LGf/d<",
+            "LJf/d<",
             "TVM;>;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelStore;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelProvider$Factory;",
             ">;)V"
@@ -155,27 +155,27 @@
 
     move-object v4, p3
 
-    invoke-direct/range {v1 .. v7}, Landroidx/lifecycle/ViewModelLazy;-><init>(LGf/d;Lzf/a;Lzf/a;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v1 .. v7}, Landroidx/lifecycle/ViewModelLazy;-><init>(LJf/d;LCf/a;LCf/a;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-void
 .end method
 
-.method public constructor <init>(LGf/d;Lzf/a;Lzf/a;Lzf/a;)V
+.method public constructor <init>(LJf/d;LCf/a;LCf/a;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LGf/d<",
+            "LJf/d<",
             "TVM;>;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelStore;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/ViewModelProvider$Factory;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Landroidx/lifecycle/viewmodel/CreationExtras;",
             ">;)V"
@@ -202,21 +202,21 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 3
-    iput-object p1, p0, Landroidx/lifecycle/ViewModelLazy;->viewModelClass:LGf/d;
+    iput-object p1, p0, Landroidx/lifecycle/ViewModelLazy;->viewModelClass:LJf/d;
 
     .line 4
-    iput-object p2, p0, Landroidx/lifecycle/ViewModelLazy;->storeProducer:Lzf/a;
+    iput-object p2, p0, Landroidx/lifecycle/ViewModelLazy;->storeProducer:LCf/a;
 
     .line 5
-    iput-object p3, p0, Landroidx/lifecycle/ViewModelLazy;->factoryProducer:Lzf/a;
+    iput-object p3, p0, Landroidx/lifecycle/ViewModelLazy;->factoryProducer:LCf/a;
 
     .line 6
-    iput-object p4, p0, Landroidx/lifecycle/ViewModelLazy;->extrasProducer:Lzf/a;
+    iput-object p4, p0, Landroidx/lifecycle/ViewModelLazy;->extrasProducer:LCf/a;
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(LGf/d;Lzf/a;Lzf/a;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+.method public synthetic constructor <init>(LJf/d;LCf/a;LCf/a;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
     .locals 0
 
     and-int/lit8 p5, p5, 0x8
@@ -228,7 +228,7 @@
 
     .line 8
     :cond_0
-    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/lifecycle/ViewModelLazy;-><init>(LGf/d;Lzf/a;Lzf/a;Lzf/a;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Landroidx/lifecycle/ViewModelLazy;-><init>(LJf/d;LCf/a;LCf/a;LCf/a;)V
 
     return-void
 .end method
@@ -249,18 +249,18 @@
     if-nez v0, :cond_0
 
     .line 3
-    iget-object v0, p0, Landroidx/lifecycle/ViewModelLazy;->factoryProducer:Lzf/a;
+    iget-object v0, p0, Landroidx/lifecycle/ViewModelLazy;->factoryProducer:LCf/a;
 
-    invoke-interface {v0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v0}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Landroidx/lifecycle/ViewModelProvider$Factory;
 
     .line 4
-    iget-object v1, p0, Landroidx/lifecycle/ViewModelLazy;->storeProducer:Lzf/a;
+    iget-object v1, p0, Landroidx/lifecycle/ViewModelLazy;->storeProducer:LCf/a;
 
-    invoke-interface {v1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v1}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object v1
 
@@ -270,9 +270,9 @@
     new-instance v2, Landroidx/lifecycle/ViewModelProvider;
 
     .line 6
-    iget-object v3, p0, Landroidx/lifecycle/ViewModelLazy;->extrasProducer:Lzf/a;
+    iget-object v3, p0, Landroidx/lifecycle/ViewModelLazy;->extrasProducer:LCf/a;
 
-    invoke-interface {v3}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v3}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object v3
 
@@ -282,9 +282,9 @@
     invoke-direct {v2, v1, v0, v3}, Landroidx/lifecycle/ViewModelProvider;-><init>(Landroidx/lifecycle/ViewModelStore;Landroidx/lifecycle/ViewModelProvider$Factory;Landroidx/lifecycle/viewmodel/CreationExtras;)V
 
     .line 8
-    iget-object v0, p0, Landroidx/lifecycle/ViewModelLazy;->viewModelClass:LGf/d;
+    iget-object v0, p0, Landroidx/lifecycle/ViewModelLazy;->viewModelClass:LJf/d;
 
-    invoke-static {v0}, Lnc/f;->l(LGf/d;)Ljava/lang/Class;
+    invoke-static {v0}, LBf/a;->i(LJf/d;)Ljava/lang/Class;
 
     move-result-object v0
 
@@ -319,11 +319,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

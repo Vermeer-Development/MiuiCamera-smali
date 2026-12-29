@@ -27,7 +27,7 @@
         "(Landroidx/lifecycle/LifecycleOwner;)V",
         "Landroidx/lifecycle/Lifecycle$State;",
         "next",
-        "Lkf/A;",
+        "Lnf/x;",
         "moveToState",
         "(Landroidx/lifecycle/Lifecycle$State;)V",
         "Landroidx/lifecycle/LifecycleObserver;",
@@ -71,18 +71,18 @@
         "Lkotlin/collections/ArrayList;",
         "parentStates",
         "Ljava/util/ArrayList;",
-        "LVg/y;",
+        "LYg/B;",
         "_currentStateFlow",
-        "LVg/y;",
+        "LYg/B;",
         "isSynced",
         "()Z",
         "getCurrentState",
         "()Landroidx/lifecycle/Lifecycle$State;",
         "setCurrentState",
         "currentState",
-        "LVg/B;",
+        "LYg/E;",
         "getCurrentStateFlow",
-        "()LVg/B;",
+        "()LYg/E;",
         "currentStateFlow",
         "getObserverCount",
         "()I",
@@ -106,10 +106,10 @@
 
 
 # instance fields
-.field private final _currentStateFlow:LVg/y;
+.field private final _currentStateFlow:LYg/B;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LVg/y<",
+            "LYg/B<",
             "Landroidx/lifecycle/Lifecycle$State;",
             ">;"
         }
@@ -224,11 +224,11 @@
     iput-object v0, p0, Landroidx/lifecycle/LifecycleRegistry;->lifecycleOwner:Ljava/lang/ref/WeakReference;
 
     .line 8
-    invoke-static {p2}, LVg/D;->a(Ljava/lang/Object;)LVg/C;
+    invoke-static {p2}, LYg/G;->a(Ljava/lang/Object;)LYg/F;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/lifecycle/LifecycleRegistry;->_currentStateFlow:LVg/y;
+    iput-object p1, p0, Landroidx/lifecycle/LifecycleRegistry;->_currentStateFlow:LYg/B;
 
     return-void
 .end method
@@ -251,7 +251,7 @@
 
     move-result-object v0
 
-    const-string v1, "observerMap.descendingIterator()"
+    const-string/jumbo v1, "observerMap.descendingIterator()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -407,7 +407,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v1, v0}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v1, v0}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -472,7 +472,7 @@
 
     const-string v0, " must be called on the main thread"
 
-    invoke-static {p0, p1, v0}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -500,7 +500,7 @@
 
     move-result-object v0
 
-    const-string v1, "observerMap.iteratorWithAdditions()"
+    const-string/jumbo v1, "observerMap.iteratorWithAdditions()"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -667,13 +667,12 @@
 
     if-ne p0, v2, :cond_1
 
-    goto :goto_0
+    return v1
 
     :cond_1
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method public static final min$lifecycle_runtime_release(Landroidx/lifecycle/Lifecycle$State;Landroidx/lifecycle/Lifecycle$State;)Landroidx/lifecycle/Lifecycle$State;
@@ -695,7 +694,7 @@
 
     if-ne v0, p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     sget-object v1, Landroidx/lifecycle/Lifecycle$State;->INITIALIZED:Landroidx/lifecycle/Lifecycle$State;
@@ -759,7 +758,7 @@
 
     if-eqz p1, :cond_3
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_3
     iput-boolean v0, p0, Landroidx/lifecycle/LifecycleRegistry;->handlingEvent:Z
@@ -783,10 +782,11 @@
     iput-object p1, p0, Landroidx/lifecycle/LifecycleRegistry;->observerMap:Landroidx/arch/core/internal/FastSafeIterableMap;
 
     :cond_4
+    :goto_1
     return-void
 
     :cond_5
-    :goto_1
+    :goto_2
     iput-boolean v0, p0, Landroidx/lifecycle/LifecycleRegistry;->newEventOccurred:Z
 
     return-void
@@ -909,13 +909,13 @@
     :cond_2
     iput-boolean v2, p0, Landroidx/lifecycle/LifecycleRegistry;->newEventOccurred:Z
 
-    iget-object v0, p0, Landroidx/lifecycle/LifecycleRegistry;->_currentStateFlow:LVg/y;
+    iget-object v0, p0, Landroidx/lifecycle/LifecycleRegistry;->_currentStateFlow:LYg/B;
 
     invoke-virtual {p0}, Landroidx/lifecycle/LifecycleRegistry;->getCurrentState()Landroidx/lifecycle/Lifecycle$State;
 
     move-result-object p0
 
-    invoke-interface {v0, p0}, LVg/y;->setValue(Ljava/lang/Object;)V
+    invoke-interface {v0, p0}, LYg/B;->setValue(Ljava/lang/Object;)V
 
     return-void
 
@@ -934,7 +934,7 @@
 .method public addObserver(Landroidx/lifecycle/LifecycleObserver;)V
     .locals 6
 
-    const-string v0, "observer"
+    const-string/jumbo v0, "observer"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -968,7 +968,7 @@
 
     if-eqz v1, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     iget-object v1, p0, Landroidx/lifecycle/LifecycleRegistry;->lifecycleOwner:Ljava/lang/ref/WeakReference;
@@ -981,6 +981,7 @@
 
     if-nez v1, :cond_2
 
+    :goto_1
     return-void
 
     :cond_2
@@ -994,18 +995,18 @@
 
     if-eqz v2, :cond_3
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_3
     const/4 v2, 0x0
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_4
-    :goto_1
+    :goto_2
     move v2, v3
 
-    :goto_2
+    :goto_3
     invoke-direct {p0, p1}, Landroidx/lifecycle/LifecycleRegistry;->calculateTargetState(Landroidx/lifecycle/LifecycleObserver;)Landroidx/lifecycle/Lifecycle$State;
 
     move-result-object v4
@@ -1016,7 +1017,7 @@
 
     iput v5, p0, Landroidx/lifecycle/LifecycleRegistry;->addingObserverCounter:I
 
-    :goto_3
+    :goto_4
     invoke-virtual {v0}, Landroidx/lifecycle/LifecycleRegistry$ObserverWithState;->getState()Landroidx/lifecycle/Lifecycle$State;
 
     move-result-object v3
@@ -1061,7 +1062,7 @@
 
     move-result-object v4
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_5
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -1109,22 +1110,22 @@
     return-object p0
 .end method
 
-.method public getCurrentStateFlow()LVg/B;
+.method public getCurrentStateFlow()LYg/E;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LVg/B<",
+            "LYg/E<",
             "Landroidx/lifecycle/Lifecycle$State;",
             ">;"
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/lifecycle/LifecycleRegistry;->_currentStateFlow:LVg/y;
+    iget-object p0, p0, Landroidx/lifecycle/LifecycleRegistry;->_currentStateFlow:LYg/B;
 
-    new-instance v0, LVg/z;
+    new-instance v0, LYg/C;
 
-    invoke-direct {v0, p0}, LVg/z;-><init>(LVg/y;)V
+    invoke-direct {v0, p0}, LYg/C;-><init>(LYg/B;)V
 
     return-object v0
 .end method
@@ -1186,7 +1187,7 @@
 .method public removeObserver(Landroidx/lifecycle/LifecycleObserver;)V
     .locals 1
 
-    const-string v0, "observer"
+    const-string/jumbo v0, "observer"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -91,12 +91,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "processor"
-        }
-    .end annotation
-
     invoke-interface {p1}, Lcom/google/android/exoplayer2/extractor/ExtractorInput;->resetPeekPosition()V
 
     :goto_0
@@ -176,14 +170,13 @@
 
     float-to-double p0, p0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     invoke-static {p0, p1}, Ljava/lang/Double;->longBitsToDouble(J)D
 
     move-result-wide p0
 
-    :goto_0
     return-wide p0
 .end method
 

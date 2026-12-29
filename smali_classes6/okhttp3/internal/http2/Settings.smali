@@ -19,7 +19,7 @@
         "",
         "<init>",
         "()V",
-        "Lkf/A;",
+        "Lnf/x;",
         "clear",
         "",
         "id",
@@ -169,13 +169,14 @@
 
     if-ne p0, p1, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
-    :goto_0
     return p1
 .end method
 
@@ -194,12 +195,11 @@
 
     aget p0, p0, v0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -218,12 +218,11 @@
 
     aget p0, p0, v0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, 0xffff
 
-    :goto_0
     return p0
 .end method
 
@@ -242,12 +241,11 @@
 
     aget p0, p0, v0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const p0, 0x7fffffff
 
-    :goto_0
     return p0
 .end method
 
@@ -264,7 +262,9 @@
 
     const/4 p1, 0x5
 
-    aget p1, p0, p1
+    aget p0, p0, p1
+
+    return p0
 
     :cond_0
     return p1
@@ -283,7 +283,9 @@
 
     const/4 p1, 0x6
 
-    aget p1, p0, p1
+    aget p0, p0, p1
+
+    return p0
 
     :cond_0
     return p1
@@ -302,13 +304,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public final merge(Lokhttp3/internal/http2/Settings;)V

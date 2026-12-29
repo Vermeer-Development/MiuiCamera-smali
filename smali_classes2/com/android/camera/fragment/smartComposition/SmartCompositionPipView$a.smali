@@ -46,11 +46,11 @@
 
     move-result-object p0
 
-    new-instance v0, Ld2/a;
+    new-instance v0, LA2/B;
 
-    const/16 v1, 0x8
+    const/4 v1, 0x0
 
-    invoke-direct {v0, p1, v1}, Ld2/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p1, v1}, LA2/B;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {p0, v0}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 

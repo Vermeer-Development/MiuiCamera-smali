@@ -18,7 +18,7 @@
         "Landroidx/lifecycle/viewmodel/CreationExtras$Key;",
         "key",
         "t",
-        "Lkf/A;",
+        "Lnf/x;",
         "set",
         "(Landroidx/lifecycle/viewmodel/CreationExtras$Key;Ljava/lang/Object;)V",
         "get",

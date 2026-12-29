@@ -130,7 +130,7 @@
 
     invoke-virtual {p0, p1}, Landroid/app/Dialog;->setContentView(Landroid/view/View;)V
 
-    goto :goto_0
+    return-void
 
     .line 11
     :cond_1
@@ -143,7 +143,6 @@
     throw p0
 
     :cond_2
-    :goto_0
     return-void
 .end method
 

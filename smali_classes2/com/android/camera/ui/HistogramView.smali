@@ -81,7 +81,7 @@
 
 # virtual methods
 .method public final onDraw(Landroid/graphics/Canvas;)V
-    .locals 17
+    .locals 18
 
     move-object/from16 v0, p0
 
@@ -89,19 +89,19 @@
 
     const/4 v2, 0x1
 
-    sget-boolean v3, LG7/b;->i:Z
+    sget-boolean v3, LI7/c;->i:Z
 
-    sget-object v3, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
-    iget-object v4, v3, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v4, v3, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v4}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->P1()Z
+    invoke-virtual {v4}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->P1()Z
 
     move-result v4
 
-    iget-object v3, v3, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v3, v3, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v3}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->P1()Z
+    invoke-virtual {v3}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->P1()Z
 
     move-result v3
 
@@ -169,11 +169,11 @@
 
     iget v7, v0, Lcom/android/camera/ui/HistogramView;->b:I
 
-    sget-object v8, LG7/b$b;->a:LG7/b;
+    sget-object v8, LI7/c$b;->a:LI7/c;
 
-    iget-object v8, v8, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v8, v8, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v8}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->P1()Z
+    invoke-virtual {v8}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->P1()Z
 
     move-result v8
 
@@ -189,13 +189,13 @@
 
     iget v12, v0, Lcom/android/camera/ui/HistogramView;->j:F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v13
 
     int-to-float v13, v13
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v0
 
@@ -241,7 +241,7 @@
 
     invoke-virtual {v3}, Landroid/graphics/Path;->close()V
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
 
     move-result v7
 
@@ -283,18 +283,18 @@
 
     invoke-virtual {v1, v7}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    goto/16 :goto_4
+    return-void
 
     :cond_3
     sget-object v8, Landroid/graphics/PorterDuff$Mode;->SCREEN:Landroid/graphics/PorterDuff$Mode;
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getWidth()I
+    invoke-virtual {v0}, Landroid/view/View;->getWidth()I
 
     move-result v12
 
     int-to-float v12, v12
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getHeight()I
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
 
     move-result v13
 
@@ -338,7 +338,7 @@
 
     invoke-virtual {v3}, Landroid/graphics/Path;->close()V
 
-    invoke-virtual/range {p1 .. p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->save()I
 
     move-result v0
 
@@ -365,15 +365,17 @@
 
     add-float/2addr v15, v11
 
+    move/from16 v16, v2
+
     aget v2, v6, v10
 
     int-to-float v2, v2
 
     mul-float/2addr v2, v5
 
-    cmpl-float v16, v2, v11
+    cmpl-float v17, v2, v11
 
-    if-eqz v16, :cond_5
+    if-eqz v17, :cond_5
 
     add-float/2addr v9, v2
 
@@ -387,7 +389,7 @@
 
     invoke-virtual {v3, v15, v13}, Landroid/graphics/Path;->lineTo(FF)V
 
-    const/4 v7, 0x1
+    move/from16 v7, v16
 
     :cond_4
     invoke-virtual {v3, v15, v8}, Landroid/graphics/Path;->lineTo(FF)V
@@ -397,9 +399,9 @@
     move v8, v15
 
     :cond_5
-    const/4 v2, 0x1
+    add-int/lit8 v10, v10, 0x1
 
-    add-int/2addr v10, v2
+    move/from16 v2, v16
 
     goto :goto_3
 
@@ -415,7 +417,6 @@
     invoke-virtual {v1, v0}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     :cond_7
-    :goto_4
     return-void
 .end method
 

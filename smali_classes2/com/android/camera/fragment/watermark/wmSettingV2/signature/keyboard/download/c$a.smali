@@ -30,11 +30,11 @@
 
     move-result-object v0
 
-    const-string/jumbo v1, "source"
+    const-string v1, "source"
 
     invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v1, "sink"
+    const-string v1, "sink"
 
     invoke-static {p2, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

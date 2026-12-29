@@ -396,7 +396,7 @@
 
 # virtual methods
 .method public consume(Lcom/google/android/exoplayer2/util/ParsableByteArray;)V
-    .locals 20
+    .locals 19
 
     move-object/from16 v0, p0
 
@@ -466,7 +466,7 @@
     return-void
 
     :cond_2
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v5
 
@@ -613,7 +613,7 @@
 
     if-ne v5, v1, :cond_8
 
-    invoke-virtual/range {p1 .. p1}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
+    invoke-virtual {v6}, Lcom/google/android/exoplayer2/util/ParsableByteArray;->getData()[B
 
     move-result-object v1
 
@@ -628,7 +628,7 @@
     invoke-virtual {v1, v5}, Lcom/google/android/exoplayer2/extractor/ts/NalUnitTargetBuffer;->startNalUnit(I)V
 
     :cond_8
-    if-eqz v5, :cond_a
+    if-eqz v5, :cond_b
 
     const/16 v1, 0xb3
 
@@ -639,111 +639,117 @@
     :cond_9
     const/16 v1, 0xb8
 
-    if-ne v5, v1, :cond_11
+    if-ne v5, v1, :cond_a
 
     iput-boolean v11, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleIsKeyframe:Z
 
-    goto :goto_8
-
     :cond_a
-    :goto_3
-    sub-int v1, v2, v4
+    move v4, v2
 
-    iget-boolean v4, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleHasPicture:Z
+    goto :goto_9
+
+    :cond_b
+    :goto_3
+    sub-int v17, v2, v4
+
+    iget-boolean v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleHasPicture:Z
 
     const-wide v8, -0x7fffffffffffffffL    # -4.9E-324
 
-    if-eqz v4, :cond_b
+    if-eqz v1, :cond_c
 
-    iget-boolean v4, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->hasOutputFormat:Z
+    iget-boolean v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->hasOutputFormat:Z
 
-    if-eqz v4, :cond_b
+    if-eqz v1, :cond_c
 
     iget-wide v13, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleTimeUs:J
 
-    cmp-long v4, v13, v8
+    cmp-long v1, v13, v8
 
-    if-eqz v4, :cond_b
+    if-eqz v1, :cond_c
 
     iget-boolean v15, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleIsKeyframe:Z
 
     iget-wide v11, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->totalBytesWritten:J
 
-    move/from16 v19, v5
+    move v4, v2
 
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->samplePosition:J
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->samplePosition:J
 
-    sub-long/2addr v11, v4
+    sub-long/2addr v11, v1
 
-    long-to-int v4, v11
+    long-to-int v1, v11
 
-    sub-int v16, v4, v1
+    sub-int v16, v1, v17
 
     iget-object v12, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->output:Lcom/google/android/exoplayer2/extractor/TrackOutput;
 
     const/16 v18, 0x0
 
-    move/from16 v17, v1
-
     invoke-interface/range {v12 .. v18}, Lcom/google/android/exoplayer2/extractor/TrackOutput;->sampleMetadata(JIIILcom/google/android/exoplayer2/extractor/TrackOutput$CryptoData;)V
 
-    goto :goto_4
-
-    :cond_b
-    move/from16 v19, v5
-
     :goto_4
-    iget-boolean v4, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->startedFirstSample:Z
-
-    if-eqz v4, :cond_d
-
-    iget-boolean v4, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleHasPicture:Z
-
-    if-eqz v4, :cond_c
+    move/from16 v2, v17
 
     goto :goto_5
 
     :cond_c
-    const/4 v1, 0x1
+    move v4, v2
 
-    goto :goto_7
+    goto :goto_4
 
-    :cond_d
     :goto_5
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->totalBytesWritten:J
-
-    int-to-long v11, v1
-
-    sub-long/2addr v4, v11
-
-    iput-wide v4, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->samplePosition:J
-
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->pesTimeUs:J
-
-    cmp-long v1, v4, v8
+    iget-boolean v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->startedFirstSample:Z
 
     if-eqz v1, :cond_e
 
+    iget-boolean v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleHasPicture:Z
+
+    if-eqz v1, :cond_d
+
     goto :goto_6
 
+    :cond_d
+    const/4 v1, 0x1
+
+    goto :goto_8
+
     :cond_e
-    iget-wide v4, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleTimeUs:J
+    :goto_6
+    iget-wide v11, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->totalBytesWritten:J
 
-    cmp-long v1, v4, v8
+    int-to-long v1, v2
 
-    if-eqz v1, :cond_f
+    sub-long/2addr v11, v1
+
+    iput-wide v11, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->samplePosition:J
+
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->pesTimeUs:J
+
+    cmp-long v11, v1, v8
+
+    if-eqz v11, :cond_f
+
+    goto :goto_7
+
+    :cond_f
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleTimeUs:J
+
+    cmp-long v11, v1, v8
+
+    if-eqz v11, :cond_10
 
     iget-wide v11, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->frameDurationUs:J
 
-    add-long/2addr v4, v11
+    add-long/2addr v1, v11
 
-    goto :goto_6
+    goto :goto_7
 
-    :cond_f
-    move-wide v4, v8
+    :cond_10
+    move-wide v1, v8
 
-    :goto_6
-    iput-wide v4, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleTimeUs:J
+    :goto_7
+    iput-wide v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleTimeUs:J
 
     iput-boolean v10, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleIsKeyframe:Z
 
@@ -753,16 +759,17 @@
 
     iput-boolean v1, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->startedFirstSample:Z
 
-    :goto_7
-    if-nez v19, :cond_10
+    :goto_8
+    if-nez v5, :cond_11
 
     move v10, v1
 
-    :cond_10
+    :cond_11
     iput-boolean v10, v0, Lcom/google/android/exoplayer2/extractor/ts/H262Reader;->sampleHasPicture:Z
 
-    :cond_11
-    :goto_8
+    :goto_9
+    move v2, v4
+
     move v1, v7
 
     goto/16 :goto_0

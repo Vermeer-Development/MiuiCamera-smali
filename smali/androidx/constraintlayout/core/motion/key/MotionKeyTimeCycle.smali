@@ -215,7 +215,7 @@
     goto/16 :goto_1
 
     :sswitch_0
-    const-string v5, "pathRotate"
+    const-string/jumbo v5, "pathRotate"
 
     invoke-virtual {v2, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -708,8 +708,6 @@
     :cond_f
     return-void
 
-    nop
-
     :sswitch_data_0
     .sparse-switch
         -0x4a771f66 -> :sswitch_b
@@ -1007,7 +1005,7 @@
 
     if-nez v0, :cond_7
 
-    const-string v0, "pathRotate"
+    const-string/jumbo v0, "pathRotate"
 
     invoke-virtual {p1, v0}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 

@@ -235,19 +235,19 @@
     return p0
 
     :cond_0
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result p0
 
     if-eqz p0, :cond_1
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result p0
 
@@ -280,19 +280,19 @@
 .method public getTransTo(Landroid/view/View;Z)F
     .locals 0
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result p0
 
@@ -340,13 +340,10 @@
 
     if-eqz p1, :cond_0
 
-    goto :goto_0
+    return p2
 
     :cond_0
-    move p2, p3
-
-    :goto_0
-    return p2
+    return p3
 .end method
 
 .method public getViewBackgroundIconRes(ZII)I
@@ -354,16 +351,13 @@
 
     if-eqz p1, :cond_0
 
-    goto :goto_0
+    return p2
 
     :cond_0
-    move p2, p3
-
-    :goto_0
-    return p2
+    return p3
 .end method
 
-.method public handleIntoPattern(Lf0/t0;Ll5/b;)Z
+.method public handleIntoPattern(Lh0/z0;Ln5/b;)Z
     .locals 0
 
     const/4 p0, 0x0
@@ -371,7 +365,7 @@
     return p0
 .end method
 
-.method public handleLongExposeCaptureCompleted(LU1/c;Ll5/b;)Z
+.method public handleLongExposeCaptureCompleted(LW1/b;Ln5/b;)Z
     .locals 0
 
     const/4 p0, 0x0
@@ -379,7 +373,7 @@
     return p0
 .end method
 
-.method public handlePrepareRecording(LU1/c;Ll5/b;)Z
+.method public handlePrepareRecording(LW1/b;Ln5/b;)Z
     .locals 0
 
     const/4 p0, 0x0
@@ -387,7 +381,7 @@
     return p0
 .end method
 
-.method public handleScaleDown(ILl5/b;)Z
+.method public handleScaleDown(ILn5/b;)Z
     .locals 0
 
     const/4 p0, 0x0
@@ -395,7 +389,7 @@
     return p0
 .end method
 
-.method public handleScaleUp(ILl5/b;)Z
+.method public handleScaleUp(ILn5/b;)Z
     .locals 0
 
     const/4 p0, 0x0
@@ -403,7 +397,7 @@
     return p0
 .end method
 
-.method public handleStartRecording(LU1/c;Ll5/b;)Z
+.method public handleStartRecording(LW1/b;Ln5/b;)Z
     .locals 0
 
     const/4 p0, 0x0
@@ -411,7 +405,7 @@
     return p0
 .end method
 
-.method public handleStopRecording(LU1/c;Ll5/b;)Z
+.method public handleStopRecording(LW1/b;Ln5/b;)Z
     .locals 0
 
     const/4 p0, 0x0
@@ -419,7 +413,7 @@
     return p0
 .end method
 
-.method public handleSuspendShutterIntoPattern(Lf0/t0;Ll5/F;)Z
+.method public handleSuspendShutterIntoPattern(Lh0/z0;Ln5/E;)Z
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -432,7 +426,7 @@
     return p0
 .end method
 
-.method public handleSuspendShutterScaleDown(Ll5/F;)Z
+.method public handleSuspendShutterScaleDown(Ln5/E;)Z
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -445,7 +439,7 @@
     return p0
 .end method
 
-.method public handleThemeChanged(ZLf0/t0;Ll5/b;)Z
+.method public handleThemeChanged(ZLh0/z0;Ln5/b;)Z
     .locals 0
 
     const/4 p0, 0x0
@@ -456,7 +450,7 @@
 .method public varargs handleTouch([Landroid/view/View;)V
     .locals 0
 
-    invoke-static {p1}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {p1}, LO/h;->m([Landroid/view/View;)V
 
     return-void
 .end method
@@ -483,7 +477,7 @@
     return p2
 .end method
 
-.method public playPickersAnimation(LV1/M;)V
+.method public playPickersAnimation(LX1/J;)V
     .locals 0
 
     return-void
@@ -516,13 +510,13 @@
 .method public setExitViewColor(Landroid/widget/ImageView;)V
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060ac7
 
-    invoke-virtual {p0, p1, v1, v0}, LY/d;->f(Landroid/widget/ImageView;IZ)V
+    invoke-virtual {p0, p1, v1, v0}, La0/d;->f(Landroid/widget/ImageView;IZ)V
 
     return-void
 .end method
@@ -530,7 +524,7 @@
 .method public setExitViewRecourseAndColor(Landroid/content/Context;Landroid/widget/ImageView;)V
     .locals 0
 
-    const p0, 0x7f080699
+    const p0, 0x7f08069a
 
     invoke-virtual {p2, p0}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -540,13 +534,13 @@
 .method public setMoreModePopUpIconColor(Landroid/widget/ImageView;)V
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f06094e
 
-    invoke-virtual {p0, p1, v1, v0}, LY/d;->f(Landroid/widget/ImageView;IZ)V
+    invoke-virtual {p0, p1, v1, v0}, La0/d;->f(Landroid/widget/ImageView;IZ)V
 
     return-void
 .end method
@@ -554,13 +548,13 @@
 .method public setMoreModePopUpTextColor(Landroid/widget/TextView;)V
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060a4e
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -582,9 +576,9 @@
 
     invoke-virtual {p2, p0}, Lcom/airbnb/lottie/LottieAnimationView;->setScale(F)V
 
-    sget-object p0, LY/a;->f:LY/a;
+    sget-object p0, La0/a;->f:La0/a;
 
-    iget-boolean p0, p0, LY/a;->b:Z
+    iget-boolean p0, p0, La0/a;->b:Z
 
     if-eqz p0, :cond_1
 
@@ -640,13 +634,13 @@
 .method public setPickersSwitchCameraColor(Lcom/airbnb/lottie/LottieAnimationView;)V
     .locals 2
 
-    sget-object p0, LY/d;->c:LY/d;
+    sget-object p0, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
     const v1, 0x7f060ac7
 
-    invoke-virtual {p0, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p0, v1, v0}, La0/d;->a(IZ)I
 
     move-result p0
 
@@ -680,7 +674,7 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    const v1, 0x7f0806fe
+    const v1, 0x7f0806ff
 
     invoke-virtual {p0, v1}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -711,27 +705,27 @@
     :cond_1
     invoke-virtual {p0, v1}, Landroid/widget/ImageView;->setColorFilter(I)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    const-class p2, Lf0/s0;
+    const-class p2, Lh0/y0;
 
-    invoke-virtual {p0, p2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, p2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lf0/s0;
+    check-cast p0, Lh0/y0;
 
-    iget-object p0, p0, Lf0/s0;->b:Lf0/t0;
+    iget-object p0, p0, Lh0/y0;->b:Lh0/z0;
 
-    invoke-virtual {p0}, Lf0/t0;->f()Z
+    invoke-virtual {p0}, Lh0/z0;->f()Z
 
     move-result p0
 
     if-eqz p0, :cond_2
 
-    const p0, 0x7f080d5f
+    const p0, 0x7f080d63
 
     goto :goto_1
 

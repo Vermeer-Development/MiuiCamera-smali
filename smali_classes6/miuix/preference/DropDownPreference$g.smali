@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LIh/b$b;
+.implements LMh/b$b;
 
 
 # annotations

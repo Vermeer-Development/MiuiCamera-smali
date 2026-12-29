@@ -222,7 +222,7 @@
 
     if-eqz p0, :cond_3
 
-    move v1, v2
+    return v2
 
     :cond_3
     return v1
@@ -270,7 +270,7 @@
 
     const-string v1, ", "
 
-    invoke-static {v0, v1, p0}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

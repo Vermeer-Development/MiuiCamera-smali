@@ -159,13 +159,10 @@
     :goto_0
     if-eqz p0, :cond_4
 
-    goto :goto_1
+    return v0
 
     :cond_4
-    move v0, v2
-
-    :goto_1
-    return v0
+    return v2
 .end method
 
 .method public hashCode()I
@@ -219,7 +216,7 @@
 
     const-string v1, "\'}"
 
-    invoke-static {v0, p0, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

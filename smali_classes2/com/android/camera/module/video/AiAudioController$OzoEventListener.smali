@@ -62,7 +62,7 @@
 
     const-string v1, ", right = "
 
-    invoke-static {p1, p2, v0, v1}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0, v1}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -86,13 +86,19 @@
 
     const/16 v1, 0xb4
 
-    if-eq v0, v1, :cond_0
+    if-eq v0, v1, :cond_1
 
     const/16 v1, 0xa4
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iget-object v0, p0, Lcom/android/camera/module/video/AiAudioController;->f:Lcom/android/camera/module/video/a;
 
     const/4 v1, 0x6
@@ -113,7 +119,6 @@
 
     invoke-virtual {p0, v0}, Landroid/os/Handler;->sendMessage(Landroid/os/Message;)Z
 
-    :cond_1
     return-void
 .end method
 
@@ -175,7 +180,7 @@
 
     const-string v5, ", mMicsState = "
 
-    invoke-static {p1, p2, v3, v4, v5}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, v3, v4, v5}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 

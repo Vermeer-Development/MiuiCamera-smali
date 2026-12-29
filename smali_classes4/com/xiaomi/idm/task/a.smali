@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lnj/a;
+.implements Lrj/a;
 
 
 # virtual methods

@@ -51,7 +51,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {v0}, Lvf/j;->B(Ljava/io/File;)Z
+    invoke-static {v0}, Lyf/j;->u(Ljava/io/File;)Z
 
     :cond_0
     return-void

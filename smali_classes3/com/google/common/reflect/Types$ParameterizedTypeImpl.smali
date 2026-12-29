@@ -34,9 +34,6 @@
 .end field
 
 .field private final ownerType:Ljava/lang/reflect/Type;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private final rawType:Ljava/lang/Class;
     .annotation system Ldalvik/annotation/Signature;
@@ -51,10 +48,6 @@
 # direct methods
 .method public constructor <init>(Ljava/lang/reflect/Type;Ljava/lang/Class;[Ljava/lang/reflect/Type;)V
     .locals 2
-    .param p1    # Ljava/lang/reflect/Type;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -113,10 +106,6 @@
 # virtual methods
 .method public equals(Ljava/lang/Object;)Z
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Ljava/lang/reflect/ParameterizedType;
 
@@ -171,7 +160,9 @@
 
     if-eqz p0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v1
@@ -191,8 +182,6 @@
 
 .method public getOwnerType()Ljava/lang/reflect/Type;
     .locals 0
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     iget-object p0, p0, Lcom/google/common/reflect/Types$ParameterizedTypeImpl;->ownerType:Ljava/lang/reflect/Type;
 
@@ -244,7 +233,7 @@
 .end method
 
 .method public toString()Ljava/lang/String;
-    .locals 3
+    .locals 4
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -287,17 +276,21 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-static {}, Lcom/google/common/reflect/Types;->access$500()Lcom/google/common/base/Joiner;
+    invoke-static {}, Lcom/google/common/reflect/Types;->access$400()Lcom/google/common/base/Joiner;
 
     move-result-object v1
 
     iget-object p0, p0, Lcom/google/common/reflect/Types$ParameterizedTypeImpl;->argumentsList:Lcom/google/common/collect/ImmutableList;
 
-    invoke-static {}, Lcom/google/common/reflect/Types;->access$400()Lcom/google/common/base/Function;
+    sget-object v2, Lcom/google/common/reflect/Types$JavaVersion;->CURRENT:Lcom/google/common/reflect/Types$JavaVersion;
 
-    move-result-object v2
+    invoke-static {v2}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-static {p0, v2}, Lcom/google/common/collect/Iterables;->transform(Ljava/lang/Iterable;Lcom/google/common/base/Function;)Ljava/lang/Iterable;
+    new-instance v3, Lcom/google/common/reflect/d;
+
+    invoke-direct {v3, v2}, Lcom/google/common/reflect/d;-><init>(Lcom/google/common/reflect/Types$JavaVersion;)V
+
+    invoke-static {p0, v3}, Lcom/google/common/collect/Iterables;->transform(Ljava/lang/Iterable;Lcom/google/common/base/Function;)Ljava/lang/Iterable;
 
     move-result-object p0
 

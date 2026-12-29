@@ -71,47 +71,39 @@
 
     const/4 v6, 0x4
 
-    filled-new-array {v0, v6, v0, v0}, [I
+    move v7, v6
 
-    move-result-object v7
+    filled-new-array {v0, v7, v0, v0}, [I
+
+    move-result-object v6
+
+    move v8, v7
 
     filled-new-array {v0, v0, v1, v2}, [I
 
-    move-result-object v8
+    move-result-object v7
+
+    move v9, v8
 
     filled-new-array {v0, v2, v1, v0}, [I
 
+    move-result-object v8
+
+    filled-new-array {v0, v0, v0, v9}, [I
+
     move-result-object v9
-
-    filled-new-array {v0, v0, v0, v6}, [I
-
-    move-result-object v10
 
     filled-new-array {v0, v1, v0, v2}, [I
 
-    move-result-object v11
+    move-result-object v10
 
     filled-new-array {v0, v2, v0, v1}, [I
 
-    move-result-object v12
+    move-result-object v11
 
     filled-new-array {v1, v0, v0, v2}, [I
 
-    move-result-object v1
-
-    move-object v6, v7
-
-    move-object v7, v8
-
-    move-object v8, v9
-
-    move-object v9, v10
-
-    move-object v10, v11
-
-    move-object v11, v12
-
-    move-object v12, v1
+    move-result-object v12
 
     filled-new-array/range {v3 .. v12}, [[I
 
@@ -263,7 +255,7 @@
 
     if-ne p0, v3, :cond_1
 
-    move v1, v2
+    return v2
 
     :cond_1
     return v1

@@ -3,60 +3,44 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/concurrent/Callable;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic b:J
+
+.field public final synthetic c:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public synthetic constructor <init>(Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;JLjava/lang/String;)V
     .locals 0
 
-    iput p2, p0, Lcom/google/firebase/crashlytics/internal/common/g;->a:I
-
-    iput-object p1, p0, Lcom/google/firebase/crashlytics/internal/common/g;->b:Ljava/lang/Object;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/google/firebase/crashlytics/internal/common/g;->a:Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;
+
+    iput-wide p2, p0, Lcom/google/firebase/crashlytics/internal/common/g;->b:J
+
+    iput-object p4, p0, Lcom/google/firebase/crashlytics/internal/common/g;->c:Ljava/lang/String;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final call()Ljava/lang/Object;
-    .locals 1
+.method public final run()V
+    .locals 3
 
-    iget v0, p0, Lcom/google/firebase/crashlytics/internal/common/g;->a:I
+    iget-object v0, p0, Lcom/google/firebase/crashlytics/internal/common/g;->a:Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;
 
-    iget-object p0, p0, Lcom/google/firebase/crashlytics/internal/common/g;->b:Ljava/lang/Object;
+    iget-wide v1, p0, Lcom/google/firebase/crashlytics/internal/common/g;->b:J
 
-    packed-switch v0, :pswitch_data_0
+    iget-object p0, p0, Lcom/google/firebase/crashlytics/internal/common/g;->c:Ljava/lang/String;
 
-    check-cast p0, Lcom/google/firebase/installations/FirebaseInstallations;
+    invoke-static {v0, v1, v2, p0}, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;->a(Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;JLjava/lang/String;)V
 
-    invoke-static {p0}, Lcom/google/firebase/installations/FirebaseInstallations;->a(Lcom/google/firebase/installations/FirebaseInstallations;)Ljava/lang/Void;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_0
-    check-cast p0, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;
-
-    invoke-static {p0}, Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;->b(Lcom/google/firebase/crashlytics/internal/common/CrashlyticsCore;)Ljava/lang/Boolean;
-
-    move-result-object p0
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

@@ -31,7 +31,7 @@
         "",
         "sizeMapper",
         "consumeSource",
-        "(Lzf/l;Lzf/l;)Ljava/lang/Object;",
+        "(LCf/l;LCf/l;)Ljava/lang/Object;",
         "Ljava/nio/charset/Charset;",
         "charset",
         "()Ljava/nio/charset/Charset;",
@@ -58,7 +58,7 @@
         "",
         "string",
         "()Ljava/lang/String;",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "reader",
         "Ljava/io/Reader;",
@@ -121,7 +121,7 @@
     goto :goto_0
 
     :cond_0
-    sget-object v0, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object v0, LTg/a;->b:Ljava/nio/charset/Charset;
 
     invoke-virtual {p0, v0}, Lokhttp3/MediaType;->charset(Ljava/nio/charset/Charset;)Ljava/nio/charset/Charset;
 
@@ -130,24 +130,24 @@
     :goto_0
     if-nez p0, :cond_1
 
-    sget-object p0, LQg/a;->b:Ljava/nio/charset/Charset;
+    sget-object p0, LTg/a;->b:Ljava/nio/charset/Charset;
 
     :cond_1
     return-object p0
 .end method
 
-.method private final consumeSource(Lzf/l;Lzf/l;)Ljava/lang/Object;
+.method private final consumeSource(LCf/l;LCf/l;)Ljava/lang/Object;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Lokio/BufferedSource;",
             "+TT;>;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TT;",
             "Ljava/lang/Integer;",
             ">;)TT;"
@@ -169,7 +169,7 @@
     move-result-object p0
 
     :try_start_0
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
     :try_end_0
@@ -177,9 +177,9 @@
 
     const/4 v2, 0x0
 
-    invoke-static {p0, v2}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, v2}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
-    invoke-interface {p2, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -247,7 +247,7 @@
     :catchall_1
     move-exception p2
 
-    invoke-static {p0, p1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw p2
 
@@ -420,7 +420,7 @@
 
     const/4 v3, 0x0
 
-    invoke-static {p0, v3}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, v3}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     invoke-virtual {v2}, Lokio/ByteString;->size()I
 
@@ -484,7 +484,7 @@
     :catchall_1
     move-exception v1
 
-    invoke-static {p0, v0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, v0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v1
 
@@ -537,7 +537,7 @@
 
     const/4 v3, 0x0
 
-    invoke-static {p0, v3}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, v3}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     array-length p0, v2
 
@@ -599,7 +599,7 @@
     :catchall_1
     move-exception v1
 
-    invoke-static {p0, v0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, v0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v1
 
@@ -696,7 +696,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, v1}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     return-object p0
 
@@ -711,7 +711,7 @@
     :catchall_1
     move-exception v1
 
-    invoke-static {v0, p0}, LA/O2;->i(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, p0}, LGc/h;->b(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v1
 .end method

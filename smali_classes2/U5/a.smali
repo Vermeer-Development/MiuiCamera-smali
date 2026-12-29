@@ -1,155 +1,164 @@
 .class public final LU5/a;
-.super Landroid/widget/Toast;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # instance fields
-.field public final a:Landroid/view/View;
+.field public final synthetic a:I
 
-.field public final b:Landroid/widget/TextView;
+.field public b:Ljava/lang/Object;
 
-.field public final c:Landroid/content/Context;
+.field public c:Ljava/lang/Object;
+
+.field public d:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Z)V
-    .locals 3
+.method public synthetic constructor <init>(I)V
+    .locals 0
 
-    invoke-direct {p0, p1}, Landroid/widget/Toast;-><init>(Landroid/content/Context;)V
+    iput p1, p0, LU5/a;->a:I
 
-    iput-object p1, p0, LU5/a;->c:Landroid/content/Context;
-
-    invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
-
-    move-result-object v0
-
-    const v1, 0x7f0e02f5
-
-    const/4 v2, 0x0
-
-    invoke-virtual {v0, v1, v2}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
-
-    move-result-object v0
-
-    iput-object v0, p0, LU5/a;->a:Landroid/view/View;
-
-    const v1, 0x7f0b08c5
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/widget/TextView;
-
-    iput-object v1, p0, LU5/a;->b:Landroid/widget/TextView;
-
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object p1
-
-    const v2, 0x106000d
-
-    invoke-virtual {p1, v2}, Landroid/content/res/Resources;->getColor(I)I
-
-    move-result p1
-
-    invoke-virtual {v1, p1}, Landroid/widget/TextView;->setHighlightColor(I)V
-
-    const-string p1, "mipro-medium"
-
-    const/4 v2, 0x0
-
-    invoke-static {p1, v2}, Landroid/graphics/Typeface;->create(Ljava/lang/String;I)Landroid/graphics/Typeface;
-
-    move-result-object p1
-
-    invoke-virtual {v1, p1}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
-
-    invoke-static {p0}, LA/g4;->a(Landroid/widget/Toast;)Landroid/view/WindowManager$LayoutParams;
-
-    move-result-object p1
-
-    if-nez p1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/16 v1, 0x7f6
-
-    iput v1, p1, Landroid/view/WindowManager$LayoutParams;->type:I
-
-    const/16 v1, 0x88
-
-    iput v1, p1, Landroid/view/WindowManager$LayoutParams;->flags:I
-
-    if-eqz p2, :cond_1
-
-    const p2, 0x80088
-
-    iput p2, p1, Landroid/view/WindowManager$LayoutParams;->flags:I
-
-    :cond_1
-    :goto_0
-    invoke-virtual {p0, v0}, Landroid/widget/Toast;->setView(Landroid/view/View;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final setText(I)V
-    .locals 1
-    .param p1    # I
-        .annotation build Landroidx/annotation/StringRes;
-        .end annotation
-    .end param
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
+.method public a(Lli/a;JLjava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    .locals 11
 
-    .line 1
-    iget-object v0, p0, LU5/a;->c:Landroid/content/Context;
+    iget-object v0, p0, LU5/a;->c:Ljava/lang/Object;
 
-    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    check-cast v0, Lli/a;
+
+    invoke-virtual {p1, v0}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
+
+    move-result v0
+
+    if-ltz v0, :cond_1
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v6
+
+    iget-object v0, p0, LU5/a;->d:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result-object p1
+    move-result v1
 
-    .line 2
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    if-eqz v1, :cond_1
 
-    move-result v0
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    if-nez v0, :cond_0
+    move-result-object v1
 
-    .line 3
-    iget-object p0, p0, LU5/a;->b:Landroid/widget/TextView;
+    check-cast v1, Lmi/a;
 
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    if-nez p5, :cond_0
+
+    iget-object v2, p0, LU5/a;->b:Ljava/lang/Object;
+
+    check-cast v2, Ljava/lang/String;
+
+    move-object v8, p1
+
+    move-wide v3, p2
+
+    move-object v5, p4
+
+    invoke-interface/range {v1 .. v8}, Lmi/a;->a(Ljava/lang/String;JLjava/lang/String;JLli/a;)V
+
+    goto :goto_0
 
     :cond_0
+    iget-object v2, p0, LU5/a;->b:Ljava/lang/Object;
+
+    check-cast v2, Ljava/lang/String;
+
+    move-object v8, p1
+
+    move-wide v3, p2
+
+    move-object v5, p4
+
+    move-object/from16 v9, p5
+
+    move-object/from16 v10, p6
+
+    invoke-interface/range {v1 .. v10}, Lmi/a;->b(Ljava/lang/String;JLjava/lang/String;JLli/a;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    goto :goto_0
+
+    :cond_1
     return-void
 .end method
 
-.method public final setText(Ljava/lang/CharSequence;)V
-    .locals 1
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
+.method public toString()Ljava/lang/String;
+    .locals 2
 
-    .line 4
-    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    iget v0, p0, LU5/a;->a:I
 
-    move-result v0
+    packed-switch v0, :pswitch_data_0
 
-    if-nez v0, :cond_0
+    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    .line 5
-    iget-object p0, p0, LU5/a;->b:Landroid/widget/TextView;
+    move-result-object p0
 
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    return-object p0
 
-    :cond_0
-    return-void
+    :pswitch_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "WmDynamicParamsEffect outputSize="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, LU5/a;->b:Ljava/lang/Object;
+
+    check-cast v1, Landroid/util/Size;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, " srcImageRect="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, LU5/a;->c:Ljava/lang/Object;
+
+    check-cast v1, Landroid/graphics/Rect;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, " dynamicImages="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, LU5/a;->d:Ljava/lang/Object;
+
+    check-cast p0, Ljava/util/ArrayList;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

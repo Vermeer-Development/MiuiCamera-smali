@@ -80,253 +80,219 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 26
+    .locals 25
 
     new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v0, v1
+    const/4 v0, 0x0
 
-    const/4 v2, 0x0
+    const-string v2, "RequestCode succeed"
 
-    const-string v3, "RequestCode succeed"
+    const-string v3, "REQUEST_SUCCEED"
 
-    const-string v4, "REQUEST_SUCCEED"
-
-    invoke-direct {v1, v4, v2, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v1, v3, v0, v0, v2}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->REQUEST_SUCCEED:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     new-instance v2, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v1, v2
+    const/4 v0, 0x1
 
-    const/4 v3, 0x1
+    const-string v3, "Ready for local request"
 
-    const-string v4, "Ready for local request"
+    const-string v4, "READY_FOR_LOCAL_REQUEST"
 
-    const-string v5, "READY_FOR_LOCAL_REQUEST"
-
-    invoke-direct {v2, v5, v3, v3, v4}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v2, v4, v0, v0, v3}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v2, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->READY_FOR_LOCAL_REQUEST:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     new-instance v3, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v2, v3
+    const/4 v0, 0x2
 
-    const/4 v4, 0x2
+    const-string v4, "Ready for RPC request"
 
-    const-string v5, "Ready for RPC request"
+    const-string v5, "READY_FOR_RPC_REQUEST"
 
-    const-string v6, "READY_FOR_RPC_REQUEST"
-
-    invoke-direct {v3, v6, v4, v4, v5}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v3, v5, v0, v0, v4}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v3, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->READY_FOR_RPC_REQUEST:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     new-instance v4, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v3, v4
+    const/4 v0, -0x1
 
-    const/4 v5, -0x1
+    const-string v5, "Error when request bytes is null"
 
-    const-string v6, "Error when request bytes is null"
+    const-string v6, "ERR_REQUEST_NULL"
 
-    const-string v7, "ERR_REQUEST_NULL"
+    const/4 v7, 0x3
 
-    const/4 v8, 0x3
-
-    invoke-direct {v4, v7, v8, v5, v6}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v4, v6, v7, v0, v5}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v4, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_REQUEST_NULL:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     new-instance v5, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v4, v5
+    const/4 v0, -0x2
 
-    const/4 v6, -0x2
+    const-string v6, "Error when parse request bytes to IDMRequest proto"
 
-    const-string v7, "Error when parse request bytes to IDMRequest proto"
+    const-string v7, "ERR_REQUEST_PARSE"
 
-    const-string v8, "ERR_REQUEST_PARSE"
+    const/4 v8, 0x4
 
-    const/4 v9, 0x4
-
-    invoke-direct {v5, v8, v9, v6, v7}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v5, v7, v8, v0, v6}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v5, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_REQUEST_PARSE:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     new-instance v6, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v5, v6
+    const/4 v0, -0x3
 
-    const/4 v7, -0x3
+    const-string v7, "Response bytes null when do request"
 
-    const-string v8, "Response bytes null when do request"
+    const-string v8, "ERR_RESPONSE_NULL"
 
-    const-string v9, "ERR_RESPONSE_NULL"
+    const/4 v9, 0x5
 
-    const/4 v10, 0x5
-
-    invoke-direct {v6, v9, v10, v7, v8}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v6, v8, v9, v0, v7}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v6, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_RESPONSE_NULL:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     new-instance v7, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v6, v7
+    const/4 v0, -0x4
 
-    const/4 v8, -0x4
+    const-string v8, "Response parse error when do request"
 
-    const-string v9, "Response parse error when do request"
+    const-string v9, "ERR_RESPONSE_PARSE"
 
-    const-string v10, "ERR_RESPONSE_PARSE"
+    const/4 v10, 0x6
 
-    const/4 v11, 0x6
-
-    invoke-direct {v7, v10, v11, v8, v9}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v7, v9, v10, v0, v8}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v7, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_RESPONSE_PARSE:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     new-instance v8, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v7, v8
+    const/4 v0, -0x5
 
-    const/4 v9, -0x5
+    const-string v9, "Service id is illegal"
 
-    const-string v10, "Service id is illegal"
+    const-string v10, "ERR_INVALID_SERVICE_ID"
 
-    const-string v11, "ERR_INVALID_SERVICE_ID"
+    const/4 v11, 0x7
 
-    const/4 v12, 0x7
-
-    invoke-direct {v8, v11, v12, v9, v10}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v8, v10, v11, v0, v9}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v8, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_INVALID_SERVICE_ID:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     new-instance v9, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v8, v9
+    const/4 v0, -0x6
 
-    const/4 v10, -0x6
+    const-string v10, "Service not found"
 
-    const-string v11, "Service not found"
+    const-string v11, "ERR_SERVICE_NOT_FOUND"
 
-    const-string v12, "ERR_SERVICE_NOT_FOUND"
+    const/16 v12, 0x8
 
-    const/16 v13, 0x8
-
-    invoke-direct {v9, v12, v13, v10, v11}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v9, v11, v12, v0, v10}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v9, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_SERVICE_NOT_FOUND:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     new-instance v10, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v9, v10
+    const/4 v0, -0x7
 
-    const/4 v11, -0x7
+    const-string v11, "Action not found"
 
-    const-string v12, "Action not found"
+    const-string v12, "ERR_ACTION_NOT_FOUND"
 
-    const-string v13, "ERR_ACTION_NOT_FOUND"
+    const/16 v13, 0x9
 
-    const/16 v14, 0x9
-
-    invoke-direct {v10, v13, v14, v11, v12}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v10, v12, v13, v0, v11}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v10, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_ACTION_NOT_FOUND:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     new-instance v11, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v10, v11
+    const/4 v0, -0x8
 
-    const/4 v12, -0x8
+    const-string v12, "Response parse error in action"
 
-    const-string v13, "Response parse error in action"
+    const-string v13, "ERR_RESPONSE_PARSE_IN_ACTION"
 
-    const-string v14, "ERR_RESPONSE_PARSE_IN_ACTION"
+    const/16 v14, 0xa
 
-    const/16 v15, 0xa
-
-    invoke-direct {v11, v14, v15, v12, v13}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v11, v13, v14, v0, v12}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v11, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_RESPONSE_PARSE_IN_ACTION:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     new-instance v12, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v11, v12
+    const/16 v0, -0x9
 
-    const/16 v13, -0x9
+    const-string v13, "RMI call time out"
 
-    const-string v14, "RMI call time out"
+    const-string v14, "ERR_RMI_TIME_OUT"
 
-    const-string v15, "ERR_RMI_TIME_OUT"
+    const/16 v15, 0xb
 
-    move-object/from16 v21, v0
-
-    const/16 v0, 0xb
-
-    invoke-direct {v12, v15, v0, v13, v14}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v12, v14, v15, v0, v13}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v12, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_RMI_TIME_OUT:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+    new-instance v13, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v12, v0
-
-    const/16 v13, -0xa
+    const/16 v0, -0xa
 
     const-string v14, "Calling thread is interrupted"
 
     const-string v15, "ERR_RMI_THREAD_INTERRUPTED"
 
-    move-object/from16 v22, v1
+    move-object/from16 v16, v1
 
     const/16 v1, 0xc
 
-    invoke-direct {v0, v15, v1, v13, v14}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v13, v15, v1, v0, v14}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_RMI_THREAD_INTERRUPTED:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+    sput-object v13, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_RMI_THREAD_INTERRUPTED:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+    new-instance v14, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v13, v0
+    const/16 v0, -0xb
 
-    const/16 v1, -0xb
-
-    const-string v14, "Call is canceled"
+    const-string v1, "Call is canceled"
 
     const-string v15, "ERR_RMI_CANCELED"
 
-    move-object/from16 v23, v2
+    move-object/from16 v17, v2
 
     const/16 v2, 0xd
 
-    invoke-direct {v0, v15, v2, v1, v14}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v14, v15, v2, v0, v1}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_RMI_CANCELED:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+    sput-object v14, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_RMI_CANCELED:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+    new-instance v15, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object v14, v0
+    const/16 v0, -0xc
 
-    const/16 v1, -0xc
+    const-string v1, "Service is lost"
 
-    const-string v2, "Service is lost"
+    const-string v2, "ERR_SERVICE_LOST"
 
-    const-string v15, "ERR_SERVICE_LOST"
-
-    move-object/from16 v24, v3
+    move-object/from16 v18, v3
 
     const/16 v3, 0xe
 
-    invoke-direct {v0, v15, v3, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v15, v2, v3, v0, v1}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_SERVICE_LOST:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+    sput-object v15, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_SERVICE_LOST:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
-
-    move-object v15, v0
 
     const/16 v1, -0xd
 
@@ -334,7 +300,7 @@
 
     const-string v3, "ERR_CLIENT_DESTROYED"
 
-    move-object/from16 v25, v4
+    move-object/from16 v19, v4
 
     const/16 v4, 0xf
 
@@ -342,97 +308,107 @@
 
     sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_CLIENT_DESTROYED:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    move-object/from16 v16, v0
+    const/16 v2, -0xe
 
-    const/16 v1, -0xe
+    const-string v3, "RPC remote unreachable"
 
-    const-string v2, "RPC remote unreachable"
-
-    const-string v3, "ERR_REMOTE_UNREACHABLE"
-
-    const/16 v4, 0x10
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_REMOTE_UNREACHABLE:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
-
-    move-object/from16 v17, v0
-
-    const/16 v1, -0xf
-
-    const-string v2, "Service not connected"
-
-    const-string v3, "ERR_SERVICE_NOT_CONNECTED"
-
-    const/16 v4, 0x11
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_SERVICE_NOT_CONNECTED:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
-
-    move-object/from16 v18, v0
-
-    const/16 v1, -0x10
-
-    const-string v2, "Service disconnected when requesting"
-
-    const-string v3, "ERR_SERVICE_DISCONNECTING"
-
-    const/16 v4, 0x12
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_SERVICE_DISCONNECTING:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
-
-    move-object/from16 v19, v0
-
-    const/16 v1, -0x11
-
-    const-string v2, "Request failed when call RPC service"
-
-    const-string v3, "ERR_REQUEST_RPC"
-
-    const/16 v4, 0x13
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_REQUEST_RPC:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+    const-string v4, "ERR_REMOTE_UNREACHABLE"
 
     move-object/from16 v20, v0
 
-    const/16 v1, -0x270f
+    const/16 v0, 0x10
 
-    const-string v2, "Unknown request error"
+    invoke-direct {v1, v4, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "REQ_UNKNOWN"
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_REMOTE_UNREACHABLE:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    const/16 v4, 0x14
+    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    const/16 v2, -0xf
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->REQ_UNKNOWN:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+    const-string v3, "Service not connected"
 
-    move-object/from16 v0, v21
+    const-string v4, "ERR_SERVICE_NOT_CONNECTED"
 
-    move-object/from16 v1, v22
+    move-object/from16 v21, v1
 
-    move-object/from16 v2, v23
+    const/16 v1, 0x11
 
-    move-object/from16 v3, v24
+    invoke-direct {v0, v4, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    move-object/from16 v4, v25
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_SERVICE_NOT_CONNECTED:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
-    filled-new-array/range {v0 .. v20}, [Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+
+    const/16 v2, -0x10
+
+    const-string v3, "Service disconnected when requesting"
+
+    const-string v4, "ERR_SERVICE_DISCONNECTING"
+
+    move-object/from16 v22, v0
+
+    const/16 v0, 0x12
+
+    invoke-direct {v1, v4, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_SERVICE_DISCONNECTING:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+
+    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+
+    const/16 v2, -0x11
+
+    const-string v3, "Request failed when call RPC service"
+
+    const-string v4, "ERR_REQUEST_RPC"
+
+    move-object/from16 v23, v1
+
+    const/16 v1, 0x13
+
+    invoke-direct {v0, v4, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->ERR_REQUEST_RPC:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+
+    const/16 v2, -0x270f
+
+    const-string v3, "Unknown request error"
+
+    const-string v4, "REQ_UNKNOWN"
+
+    move-object/from16 v24, v0
+
+    const/16 v0, 0x14
+
+    invoke-direct {v1, v4, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;->REQ_UNKNOWN:Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
+
+    move-object/from16 v2, v17
+
+    move-object/from16 v3, v18
+
+    move-object/from16 v4, v19
+
+    move-object/from16 v17, v21
+
+    move-object/from16 v18, v22
+
+    move-object/from16 v19, v23
+
+    move-object/from16 v21, v1
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v16, v20
+
+    move-object/from16 v20, v24
+
+    filled-new-array/range {v1 .. v21}, [Lcom/xiaomi/idm/constant/ResponseCode$RequestCode;
 
     move-result-object v0
 
@@ -527,7 +503,7 @@
 
     const-string v1, "]"
 
-    invoke-static {v0, p0, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

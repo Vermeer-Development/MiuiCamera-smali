@@ -148,13 +148,13 @@
 
     const-string v2, " out of bounds (size = "
 
-    invoke-static {p2, p3, p1, v1, v2}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, p3, p1, v1, v2}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
     const-string p2, ")"
 
-    invoke-static {p1, p2, v0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -173,7 +173,7 @@
 
     const-string v1, ","
 
-    invoke-static {v0, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -181,7 +181,7 @@
 
     and-int/lit16 v1, v1, 0xff
 
-    invoke-static {v1, v0}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -198,7 +198,7 @@
 .method public createByteBufferPool()Lnet/majorkernelpanic/streaming/io/ByteBufferPool;
     .locals 9
 
-    new-instance p0, Lnet/majorkernelpanic/streaming/io/ArrayByteBufferPool;
+    new-instance v0, Lnet/majorkernelpanic/streaming/io/ArrayByteBufferPool;
 
     const-wide/32 v5, 0x200000
 
@@ -212,11 +212,9 @@
 
     const/16 v4, 0x8
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v8}, Lnet/majorkernelpanic/streaming/io/ArrayByteBufferPool;-><init>(IIIIJJ)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public dequeueBuffer(IZ)Ljava/nio/ByteBuffer;

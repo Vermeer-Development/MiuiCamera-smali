@@ -70,7 +70,7 @@
     move-result-object p2
 
     .line 3
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 

@@ -1,12 +1,12 @@
 .class public Lcom/xiaomi/milive/data/LiveWorkspace;
-.super Lcom/xiaomi/microfilm/vlog/vv/r;
+.super Lcom/xiaomi/microfilm/vlog/vv/n;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lcom/xiaomi/microfilm/vlog/vv/r<",
+        "Lcom/xiaomi/microfilm/vlog/vv/n<",
         "Lcom/xiaomi/milive/data/LiveWorkspaceItem;",
         ">;"
     }
@@ -17,7 +17,7 @@
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/vv/r;-><init>()V
+    invoke-direct {p0}, Lcom/xiaomi/microfilm/vlog/vv/n;-><init>()V
 
     return-void
 .end method
@@ -69,7 +69,7 @@
 
     invoke-direct {v0, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0}, Lvf/j;->B(Ljava/io/File;)Z
+    invoke-static {v0}, Lyf/j;->u(Ljava/io/File;)Z
 
     return-void
 .end method
@@ -82,7 +82,7 @@
     .end annotation
 
     .line 2
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {p0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -105,7 +105,7 @@
 .method public getWorkspaceDir()Ljava/lang/String;
     .locals 0
 
-    sget-object p0, Lbd/a;->d:Ljava/lang/String;
+    sget-object p0, Ldd/a;->d:Ljava/lang/String;
 
     return-object p0
 .end method
@@ -116,7 +116,7 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -151,7 +151,7 @@
     if-eqz v1, :cond_0
 
     .line 4
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {p0, p1}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
@@ -233,11 +233,9 @@
     goto :goto_0
 
     :cond_3
-    new-instance p1, Lcom/google/firebase/crashlytics/internal/common/k;
+    new-instance p1, Lcom/xiaomi/milive/data/a;
 
-    const/4 v0, 0x1
-
-    invoke-direct {p1, v0}, Lcom/google/firebase/crashlytics/internal/common/k;-><init>(I)V
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     invoke-static {v1, p1}, Ljava/util/Collections;->sort(Ljava/util/List;Ljava/util/Comparator;)V
 
@@ -258,7 +256,7 @@
 
     check-cast v0, Lcom/xiaomi/milive/data/LiveWorkspaceItem;
 
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {v1}, Ljava/util/List;->size()I
 
@@ -270,18 +268,18 @@
 
     sget-object v1, Lcom/xiaomi/camera/rx/CameraSchedulers;->sCameraWorkScheduler:Lio/reactivex/Scheduler;
 
-    new-instance v2, LA/j3;
+    new-instance v2, LC/s1;
 
     const/16 v3, 0x17
 
-    invoke-direct {v2, v0, v3}, LA/j3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v3}, LC/s1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {v1, v2}, Laa/D;->q(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
+    invoke-static {v1, v2}, LC3/Y1;->F(Lio/reactivex/Scheduler;Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     goto :goto_2
 
     :cond_4
-    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {v1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 

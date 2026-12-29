@@ -63,18 +63,14 @@
 # instance fields
 .field public final a:Lcom/android/camera/SensorStateManager;
 
-.field public final b:Lkf/n;
+.field public final b:Lnf/l;
 
-.field public final c:Lkf/n;
+.field public final c:Lnf/l;
 
 
 # direct methods
 .method public constructor <init>(Landroidx/lifecycle/SavedStateHandle;Lcom/android/camera/SensorStateManager;)V
-    .locals 1
-
-    const-string/jumbo v0, "savedStateHandle"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    .locals 0
 
     const-string/jumbo p1, "sensorStateManager"
 
@@ -84,29 +80,29 @@
 
     iput-object p2, p0, Lcom/android/camera/base/activity/BaseActivityViewModel;->a:Lcom/android/camera/SensorStateManager;
 
-    new-instance p1, LK4/f;
+    new-instance p1, LM4/n;
 
-    const/4 p2, 0x3
+    const/4 p2, 0x5
 
-    invoke-direct {p1, p2}, LK4/f;-><init>(I)V
+    invoke-direct {p1, p2}, LM4/n;-><init>(I)V
 
-    invoke-static {p1}, LF2/a;->B(Lzf/a;)Lkf/n;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/base/activity/BaseActivityViewModel;->b:Lkf/n;
-
-    new-instance p1, LI8/a;
-
-    const/4 p2, 0x1
-
-    invoke-direct {p1, p0, p2}, LI8/a;-><init>(Ljava/lang/Object;I)V
-
-    invoke-static {p1}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {p1}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/android/camera/base/activity/BaseActivityViewModel;->c:Lkf/n;
+    iput-object p1, p0, Lcom/android/camera/base/activity/BaseActivityViewModel;->b:Lnf/l;
+
+    new-instance p1, LT/g;
+
+    const/4 p2, 0x0
+
+    invoke-direct {p1, p0, p2}, LT/g;-><init>(Ljava/lang/Object;I)V
+
+    invoke-static {p1}, LG2/v;->w(LCf/a;)Lnf/l;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/base/activity/BaseActivityViewModel;->c:Lnf/l;
 
     return-void
 .end method

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LX3/f;
+.implements LZ3/f;
 .implements Landroidx/viewpager/widget/ViewPager$OnPageChangeListener;
 .implements Lcom/android/camera2/compat/theme/custom/mm/filter/IFilterNameChanger;
 
@@ -19,13 +19,13 @@
 
 .field public e:Lcom/android/camera/ui/NoScrollViewPager;
 
-.field public f:Lf0/d0;
+.field public f:Lh0/i0;
 
 .field public g:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
 .field public h:Landroid/widget/TextView;
 
-.field public final i:Lz2/c;
+.field public final i:LB2/d;
 
 
 # direct methods
@@ -48,18 +48,18 @@
 
     iput v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->d:I
 
-    new-instance v0, Lz2/c;
+    new-instance v0, LB2/d;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, Lz2/c;-><init>(LS3/a;I)V
+    invoke-direct {v0, p0, v1}, LB2/d;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->i:Lz2/c;
+    iput-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->i:LB2/d;
 
     return-void
 .end method
 
-.method public static synthetic Df(Lcom/android/camera/fragment/softlight/FragmentSoftlight;)Ljava/lang/String;
+.method public static synthetic Ef(Lcom/android/camera/fragment/softlight/FragmentSoftlight;)Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -69,7 +69,7 @@
 
 
 # virtual methods
-.method public final Ff()V
+.method public final Gf()V
     .locals 11
 
     const/4 v0, 0x2
@@ -84,17 +84,18 @@
 
     if-nez v3, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iget-object v3, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->a:Landroid/view/View;
 
-    invoke-static {v3}, Lr5/c;->b(Landroid/view/View;)V
+    invoke-static {v3}, Lt5/c;->b(Landroid/view/View;)V
 
     iget-object v3, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->a:Landroid/view/View;
 
     if-nez v3, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -114,15 +115,13 @@
 
     check-cast v4, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object v5
 
-    new-instance v6, Lk3/t;
+    new-instance v6, LA2/j;
 
-    const/4 v7, 0x4
-
-    invoke-direct {v6, v7}, Lk3/t;-><init>(I)V
+    invoke-direct {v6, v2}, LA2/j;-><init>(I)V
 
     invoke-virtual {v5, v6}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -164,20 +163,20 @@
 
     move-result v6
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->W()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->W()Z
 
     move-result v7
 
     if-nez v7, :cond_2
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->S()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->S()Z
 
     move-result v7
 
     if-eqz v7, :cond_3
 
     :cond_2
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v7
 
@@ -185,67 +184,67 @@
 
     invoke-virtual {v5, v1}, Landroid/view/ViewGroup;->setClipChildren(Z)V
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_3
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result v7
 
     iput v7, v3, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v7
 
-    const-class v8, Lf0/s0;
+    const-class v8, Lh0/y0;
 
-    invoke-virtual {v7, v8}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v7, v8}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v7
 
-    check-cast v7, Lf0/s0;
+    check-cast v7, Lh0/y0;
 
-    invoke-virtual {v7}, Lf0/s0;->b()I
+    invoke-virtual {v7}, Lh0/y0;->b()I
 
     move-result v7
 
     if-eqz v7, :cond_5
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v7
 
     if-eqz v7, :cond_4
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_4
     invoke-virtual {v5, v1}, Landroid/view/ViewGroup;->setClipChildren(Z)V
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_5
-    :goto_0
+    :goto_1
     invoke-virtual {v5, v2}, Landroid/view/ViewGroup;->setClipChildren(Z)V
 
-    :goto_1
+    :goto_2
     iput v6, v4, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->W()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->W()Z
 
     move-result v4
 
     if-nez v4, :cond_6
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->S()Z
+    invoke-static {}, Lcom/android/camera/data/data/k;->S()Z
 
     move-result v4
 
     if-eqz v4, :cond_7
 
     :cond_6
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v4
 
@@ -272,13 +271,13 @@
 
     invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
-    iget-object v4, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lf0/d0;
+    iget-object v4, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lh0/i0;
 
-    invoke-virtual {v4}, Lf0/d0;->getItems()Ljava/util/List;
+    invoke-virtual {v4}, Lh0/i0;->getItems()Ljava/util/List;
 
     move-result-object v4
 
-    iget-object v5, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lf0/d0;
+    iget-object v5, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lh0/i0;
 
     const/16 v6, 0xa0
 
@@ -290,7 +289,7 @@
 
     move v7, v6
 
-    :goto_2
+    :goto_3
     invoke-interface {v4}, Ljava/util/List;->size()I
 
     move-result v8
@@ -315,7 +314,7 @@
 
     packed-switch v10, :pswitch_data_0
 
-    goto :goto_3
+    goto :goto_4
 
     :pswitch_0
     const-string v10, "3"
@@ -326,12 +325,12 @@
 
     if-nez v10, :cond_8
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_8
     move v9, v0
 
-    goto :goto_3
+    goto :goto_4
 
     :pswitch_1
     const-string v10, "2"
@@ -342,12 +341,12 @@
 
     if-nez v10, :cond_9
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_9
     move v9, v2
 
-    goto :goto_3
+    goto :goto_4
 
     :pswitch_2
     const-string v10, "1"
@@ -358,15 +357,15 @@
 
     if-nez v10, :cond_a
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_a
     move v9, v1
 
-    :goto_3
+    :goto_4
     packed-switch v9, :pswitch_data_1
 
-    goto :goto_4
+    goto :goto_5
 
     :pswitch_3
     new-instance v9, Lcom/android/camera/fragment/softlight/FragmentLightingMode;
@@ -375,7 +374,7 @@
 
     invoke-virtual {v3, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_4
+    goto :goto_5
 
     :pswitch_4
     new-instance v9, Lcom/android/camera/fragment/softlight/FragmentColorTemp;
@@ -384,7 +383,7 @@
 
     invoke-virtual {v3, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_4
+    goto :goto_5
 
     :pswitch_5
     new-instance v9, Lcom/android/camera/fragment/softlight/FragmentSoftlightBrightness;
@@ -393,7 +392,7 @@
 
     invoke-virtual {v3, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :goto_4
+    :goto_5
     invoke-virtual {v5, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v8
@@ -405,7 +404,7 @@
     :cond_b
     add-int/2addr v6, v2
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_c
     new-instance v4, Lcom/android/camera/fragment/BaseFragmentPagerAdapter;
@@ -442,7 +441,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->e:Lcom/android/camera/ui/NoScrollViewPager;
 
-    new-instance v4, LG1/e;
+    new-instance v4, LI1/d;
 
     invoke-direct {v4}, Ljava/lang/Object;-><init>()V
 
@@ -458,7 +457,7 @@
 
     move-result-object v0
 
-    instance-of v0, v0, LA/w3;
+    instance-of v0, v0, LC/V2;
 
     if-eqz v0, :cond_d
 
@@ -466,9 +465,9 @@
 
     move-result-object v0
 
-    check-cast v0, LA/w3;
+    check-cast v0, LC/V2;
 
-    invoke-interface {v0, v2}, LA/w3;->Y7(Z)V
+    invoke-interface {v0, v2}, LC/V2;->X7(Z)V
 
     :cond_d
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->g:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
@@ -480,8 +479,6 @@
     invoke-virtual {p0, v7}, Landroidx/viewpager/widget/ViewPager;->setCurrentItem(I)V
 
     return-void
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x31
@@ -498,7 +495,7 @@
     .end packed-switch
 .end method
 
-.method public final Kf()V
+.method public final Lf()V
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->a:Landroid/view/View;
@@ -535,13 +532,13 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->g:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
     const v2, 0x7f060ac8
 
     const/4 v3, 0x1
 
-    invoke-virtual {v1, v2, v3}, LY/d;->a(IZ)I
+    invoke-virtual {v1, v2, v3}, La0/d;->a(IZ)I
 
     move-result v1
 
@@ -549,11 +546,11 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->g:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
     const v2, 0x7f060aa8
 
-    invoke-virtual {v1, v2, v3}, LY/d;->a(IZ)I
+    invoke-virtual {v1, v2, v3}, La0/d;->a(IZ)I
 
     move-result v1
 
@@ -561,11 +558,11 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->g:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
     const v2, 0x7f060aaa
 
-    invoke-virtual {v1, v2, v3}, LY/d;->a(IZ)I
+    invoke-virtual {v1, v2, v3}, La0/d;->a(IZ)I
 
     move-result v1
 
@@ -601,11 +598,11 @@
 
     invoke-direct {v1, p0}, Lcom/android/camera/fragment/softlight/FragmentSoftlight$a;-><init>(Lcom/android/camera/fragment/softlight/FragmentSoftlight;)V
 
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setSlideSwitchListener(Lq2/c;)V
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setSlideSwitchListener(Ls2/b;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lf0/d0;
+    iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lh0/i0;
 
-    invoke-virtual {v0}, Lf0/d0;->getItems()Ljava/util/List;
+    invoke-virtual {v0}, Lh0/i0;->getItems()Ljava/util/List;
 
     move-result-object v0
 
@@ -639,7 +636,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->g:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
-    iget-object p0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lf0/d0;
+    iget-object p0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lh0/i0;
 
     const/16 v1, 0x20a
 
@@ -648,12 +645,12 @@
     return-void
 .end method
 
-.method public final b8(Ljava/lang/String;)V
+.method public final Y7(Ljava/lang/String;)V
     .locals 4
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->b:Landroid/os/Handler;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->i:Lz2/c;
+    iget-object v1, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->i:LB2/d;
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
@@ -674,6 +671,39 @@
     return-void
 .end method
 
+.method public final c9(Z)V
+    .locals 2
+
+    iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->e:Lcom/android/camera/ui/NoScrollViewPager;
+
+    invoke-virtual {v0}, Landroidx/viewpager/widget/ViewPager;->getCurrentItem()I
+
+    move-result v0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->c:Lcom/android/camera/fragment/BaseFragmentPagerAdapter;
+
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/BaseFragmentPagerAdapter;->getItem(I)Landroidx/fragment/app/Fragment;
+
+    move-result-object p0
+
+    instance-of v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlightBrightness;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Lcom/android/camera/fragment/softlight/FragmentSoftlightBrightness;
+
+    iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlightBrightness;->b:Lcom/android/camera/ui/CombineSlideView;
+
+    const/4 v1, 0x2
+
+    invoke-virtual {v0, v1, p1}, Lcom/android/camera/ui/CombineSlideView;->i(IZ)V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/softlight/FragmentSoftlightBrightness;->Ef()V
+
+    :cond_0
+    return-void
+.end method
+
 .method public final dismiss(II)Z
     .locals 2
 
@@ -683,7 +713,7 @@
 
     if-nez p1, :cond_0
 
-    return p2
+    goto :goto_0
 
     :cond_0
     iget p1, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->d:I
@@ -692,72 +722,73 @@
 
     if-ne p1, v0, :cond_1
 
+    :goto_0
     return p2
 
     :cond_1
     iput v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->d:I
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, Ll2/b;
+    new-instance v0, LB2/e;
 
-    const/4 v1, 0x4
+    const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, Ll2/b;-><init>(I)V
+    invoke-direct {v0, v1}, LB2/e;-><init>(I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->a:Landroid/view/View;
 
-    invoke-static {p0}, LO/b;->d(Landroid/view/View;)V
+    invoke-static {p0}, LQ/b;->d(Landroid/view/View;)V
 
-    invoke-static {}, LV3/o;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA/h1;
+    new-instance p1, Lcom/android/camera/features/mode/cinematic/i;
+
+    const/4 v0, 0x2
+
+    invoke-direct {p1, v0}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    invoke-static {}, Lc4/d;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, LB2/p;
 
     const/16 v0, 0x1d
 
-    invoke-direct {p1, v0}, LA/h1;-><init>(I)V
+    invoke-direct {p1, v0}, LB2/p;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, La4/d;->impl()Ljava/util/Optional;
+    invoke-static {}, LU3/j;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA3/z;
+    new-instance p1, LB2/f;
 
-    const/16 v0, 0x13
+    const/4 v0, 0x0
 
-    invoke-direct {p1, v0}, LA3/z;-><init>(I)V
+    invoke-direct {p1, v0}, LB2/f;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LS3/j;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/H0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lhd/a;
+    new-instance p1, LB2/g;
 
-    const/4 v0, 0x7
+    const/4 v0, 0x0
 
-    invoke-direct {p1, v0}, Lhd/a;-><init>(I)V
-
-    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LV3/H0;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance p1, LA3/q0;
-
-    const/4 v0, 0x6
-
-    invoke-direct {p1, p2, v0}, LA3/q0;-><init>(ZI)V
+    invoke-direct {p1, p2, v0}, LB2/g;-><init>(ZI)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -792,39 +823,6 @@
     return-object p0
 .end method
 
-.method public final h9(Z)V
-    .locals 2
-
-    iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->e:Lcom/android/camera/ui/NoScrollViewPager;
-
-    invoke-virtual {v0}, Landroidx/viewpager/widget/ViewPager;->getCurrentItem()I
-
-    move-result v0
-
-    iget-object p0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->c:Lcom/android/camera/fragment/BaseFragmentPagerAdapter;
-
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/BaseFragmentPagerAdapter;->getItem(I)Landroidx/fragment/app/Fragment;
-
-    move-result-object p0
-
-    instance-of v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlightBrightness;
-
-    if-eqz v0, :cond_0
-
-    check-cast p0, Lcom/android/camera/fragment/softlight/FragmentSoftlightBrightness;
-
-    iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlightBrightness;->b:Lcom/android/camera/ui/CombineSlideView;
-
-    const/4 v1, 0x2
-
-    invoke-virtual {v0, v1, p1}, Lcom/android/camera/ui/CombineSlideView;->i(IZ)V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/softlight/FragmentSoftlightBrightness;->Df()V
-
-    :cond_0
-    return-void
-.end method
-
 .method public final initView(Landroid/view/View;)V
     .locals 2
     .param p1    # Landroid/view/View;
@@ -846,35 +844,35 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->e:Lcom/android/camera/ui/NoScrollViewPager;
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class v0, Lf0/d0;
+    const-class v0, Lh0/i0;
 
-    invoke-virtual {p1, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lf0/d0;
+    check-cast p1, Lh0/i0;
 
-    iput-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lf0/d0;
+    iput-object p1, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->f:Lh0/i0;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->Kf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->Lf()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->Ff()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->Gf()V
 
-    invoke-static {}, LV3/H0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/H0;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, LA3/q0;
+    new-instance p1, LB2/g;
 
     const/4 v0, 0x1
 
-    const/4 v1, 0x6
+    const/4 v1, 0x0
 
-    invoke-direct {p1, v0, v1}, LA3/q0;-><init>(ZI)V
+    invoke-direct {p1, v0, v1}, LB2/g;-><init>(ZI)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -890,13 +888,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public final onBackEvent(I)Z
@@ -967,7 +964,7 @@
 
     move-result-object v2
 
-    instance-of v2, v2, LA/w3;
+    instance-of v2, v2, LC/V2;
 
     if-eqz v2, :cond_1
 
@@ -977,7 +974,7 @@
 
     move-result-object v2
 
-    check-cast v2, LA/w3;
+    check-cast v2, LC/V2;
 
     if-ne v1, p1, :cond_0
 
@@ -989,7 +986,7 @@
     move v3, v0
 
     :goto_1
-    invoke-interface {v2, v3}, LA/w3;->Y7(Z)V
+    invoke-interface {v2, v3}, LC/V2;->X7(Z)V
 
     :cond_1
     add-int/lit8 v1, v1, 0x1
@@ -1033,7 +1030,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LM/i;->a(Landroid/view/View;)V
+    invoke-static {p0}, LO/h;->a(Landroid/view/View;)V
 
     :cond_3
     return-void
@@ -1046,7 +1043,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->b:Landroid/os/Handler;
 
-    iget-object p0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->i:Lz2/c;
+    iget-object p0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->i:LB2/d;
 
     invoke-virtual {v0, p0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
@@ -1137,16 +1134,16 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LU3/f;)V
 
-    const-class v0, LX3/f;
+    const-class v0, LZ3/f;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -1162,21 +1159,21 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->a:Landroid/view/View;
 
-    invoke-static {v0}, LM/i;->d(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->d(Landroid/view/View;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->Kf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->Lf()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->Ff()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/softlight/FragmentSoftlight;->Gf()V
 
-    invoke-static {}, LV3/H0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/H0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v2, LA3/q0;
+    new-instance v2, LB2/g;
 
-    const/4 v3, 0x6
+    const/4 v3, 0x0
 
-    invoke-direct {v2, v1, v3}, LA3/q0;-><init>(ZI)V
+    invoke-direct {v2, v1, v3}, LB2/g;-><init>(ZI)V
 
     invoke-virtual {v0, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1190,18 +1187,20 @@
 
     const/16 v2, 0x3c
 
-    invoke-static {p0, v1, v2, v0}, LM/i;->c(Landroid/view/View;III)V
+    invoke-static {p0, v1, v2, v0}, LO/h;->c(Landroid/view/View;III)V
 
     :cond_0
-    invoke-static {}, LS3/j;->impl()Ljava/util/Optional;
+    invoke-static {}, LU3/j;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lm3/i;
+    new-instance v0, LB2/h;
 
-    const/4 v1, 0x3
+    const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, Lm3/i;-><init>(I)V
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, LB2/h;-><init>(IB)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -1215,16 +1214,16 @@
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LX3/f;
+    const-class v0, LZ3/f;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method

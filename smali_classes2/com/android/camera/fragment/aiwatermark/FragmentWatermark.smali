@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements LX3/g;
-.implements LN3/b;
+.implements LZ3/g;
+.implements LP3/b;
 
 
 # instance fields
-.field public a:Lf0/b;
+.field public a:Lh0/b;
 
 .field public b:Landroidx/viewpager2/widget/ViewPager2;
 
@@ -16,7 +16,7 @@
 
 .field public final d:Landroidx/lifecycle/LifecycleRegistry;
 
-.field public e:LS1/c;
+.field public e:LU1/d;
 
 .field public f:Z
 
@@ -37,7 +37,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LS1/c;
+    iput-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LU1/d;
 
     return-void
 .end method
@@ -47,27 +47,27 @@
 .method public final Lg(Ljava/lang/String;)V
     .locals 4
 
-    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lf0/b;
+    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lh0/b;
 
-    iget-object v0, v0, Lf0/b;->d:Ljava/util/ArrayList;
+    iget-object v0, v0, Lh0/b;->d:Ljava/util/ArrayList;
 
-    new-instance v1, LO/a;
+    new-instance v1, LQ/a;
 
     iget-object v2, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->b:Landroidx/viewpager2/widget/ViewPager2;
 
-    invoke-direct {v1, v2}, LO/a;-><init>(Landroid/view/View;)V
+    invoke-direct {v1, v2}, LQ/a;-><init>(Landroid/view/View;)V
 
     const v2, 0x3dcccccd    # 0.1f
 
-    iput v2, v1, LO/a;->i:F
+    iput v2, v1, LQ/a;->i:F
 
-    new-instance v2, LA/r0;
+    new-instance v2, LB2/d;
 
-    const/16 v3, 0xc
+    const/4 v3, 0x7
 
-    invoke-direct {v2, p0, v3}, LA/r0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v3}, LB2/d;-><init>(Ljava/lang/Object;I)V
 
-    iput-object v2, v1, LO/c;->f:Ljava/lang/Runnable;
+    iput-object v2, v1, LQ/c;->f:Ljava/lang/Runnable;
 
     invoke-static {v1}, Lio/reactivex/Completable;->create(Lio/reactivex/CompletableOnSubscribe;)Lio/reactivex/Completable;
 
@@ -104,7 +104,7 @@
 
     invoke-virtual {p0, v2, v1}, Landroidx/viewpager2/widget/ViewPager2;->setCurrentItem(IZ)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     add-int/lit8 v2, v2, 0x1
@@ -112,14 +112,13 @@
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method
 
-.method public final Z7(Landroidx/fragment/app/FragmentActivity;LS1/c;)Z
+.method public final S4(Landroidx/fragment/app/FragmentActivity;LU1/d;)Z
     .locals 1
 
-    iput-object p2, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LS1/c;
+    iput-object p2, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LU1/d;
 
     const/4 v0, 0x1
 
@@ -129,35 +128,34 @@
 
     move-result-object v0
 
-    check-cast v0, LN3/a;
+    check-cast v0, LP3/a;
 
     if-nez v0, :cond_0
 
     move-object v0, p1
 
-    check-cast v0, LN3/a;
+    check-cast v0, LP3/a;
 
     :cond_0
     if-eqz v0, :cond_1
 
-    invoke-interface {v0, p0}, LN3/a;->Q3(LN3/b;)LN3/a;
+    invoke-interface {v0, p0}, LP3/a;->id(LP3/b;)LP3/a;
 
     move-result-object p0
 
-    invoke-static {p0, p2}, LN3/d;->m(LN3/a;LN3/c;)Z
+    invoke-static {p0, p2}, LP3/d;->m(LP3/a;LP3/c;)Z
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method public final aa()V
+.method public final Y9()V
     .locals 1
 
     const/4 v0, 0x1
@@ -167,18 +165,10 @@
     return-void
 .end method
 
-.method public final c5()Z
-    .locals 0
-
-    iget-boolean p0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->g:Z
-
-    return p0
-.end method
-
-.method public final configFragmentData(LT/b;)V
+.method public final configFragmentData(LV/b;)V
     .locals 2
 
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/4 p0, 0x0
 
@@ -186,19 +176,19 @@
 
     const/4 v1, 0x4
 
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
 
     const/4 v0, 0x6
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/4 v0, 0x2
 
     new-array p0, p0, [I
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
@@ -253,6 +243,14 @@
     return-object p0
 .end method
 
+.method public final h5()Z
+    .locals 0
+
+    iget-boolean p0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->g:Z
+
+    return p0
+.end method
+
 .method public final initView(Landroid/view/View;)V
     .locals 4
     .param p1    # Landroid/view/View;
@@ -276,29 +274,29 @@
 
     invoke-virtual {p1, v0}, Landroidx/viewpager2/widget/ViewPager2;->setUserInputEnabled(Z)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p1
 
-    const-class v1, Lf0/b;
+    const-class v1, Lh0/b;
 
-    invoke-virtual {p1, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Lf0/b;
-
-    iput-object p1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lf0/b;
-
-    invoke-static {}, LV3/a;->impl()Ljava/util/Optional;
+    invoke-virtual {p1, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    new-instance v1, La2/c;
+    check-cast p1, Lh0/b;
 
-    const/4 v2, 0x7
+    iput-object p1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lh0/b;
 
-    invoke-direct {v1, v2}, La2/c;-><init>(I)V
+    invoke-static {}, LX3/a;->impl()Ljava/util/Optional;
+
+    move-result-object p1
+
+    new-instance v1, Lcom/android/camera/features/mode/capture/h;
+
+    const/4 v2, 0x4
+
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/capture/h;-><init>(I)V
 
     invoke-virtual {p1, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -306,9 +304,9 @@
 
     invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lf0/b;
+    iget-object v1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lh0/b;
 
-    iget-object v1, v1, Lf0/b;->d:Ljava/util/ArrayList;
+    iget-object v1, v1, Lh0/b;->d:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
@@ -463,15 +461,15 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->b:Landroidx/viewpager2/widget/ViewPager2;
 
-    new-instance v0, LG1/e;
+    new-instance v0, LI1/d;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lf0/b;
+    iget-object p1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lh0/b;
 
-    iget-object p1, p1, Lf0/b;->a:Ljava/lang/String;
+    iget-object p1, p1, Lh0/b;->a:Ljava/lang/String;
 
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -479,9 +477,9 @@
 
     if-nez v0, :cond_8
 
-    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lf0/b;
+    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lh0/b;
 
-    iput-object p1, v0, Lf0/b;->a:Ljava/lang/String;
+    iput-object p1, v0, Lh0/b;->a:Ljava/lang/String;
 
     :cond_8
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->Lg(Ljava/lang/String;)V
@@ -551,15 +549,15 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/AbstractFragment;->onDestroyView()V
 
-    invoke-static {}, LV3/a;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/a;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, La2/c;
+    new-instance v0, Lcom/android/camera/features/mode/capture/h;
 
-    const/4 v1, 0x7
+    const/4 v1, 0x4
 
-    invoke-direct {v0, v1}, La2/c;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/capture/h;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -587,20 +585,20 @@
 
     const-string v1, "click"
 
-    invoke-static {p1, v0, v1, p0}, LG4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, v1, p0}, LI4/a;->g(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string p1, "ai_watermark"
 
-    iput-object p1, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object p1, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p1, LUb/f;
+    new-instance p1, LWb/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -608,39 +606,38 @@
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance v0, Ljava/util/LinkedHashMap;
 
     invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object v0, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object v0, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p1, p0, LUb/h;->b:LUb/f;
+    iput-object p1, p0, LWb/h;->b:LWb/f;
 
     const-string p1, "attr_operate_state"
 
     const-string v0, "ai_watermark_list_show"
 
-    invoke-virtual {p0, v0, p1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, v0, p1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
-.method public final onLayoutChange(Lk3/g;Lk3/g;)V
+.method public final onLayoutChange(Lm3/g;Lm3/g;)V
     .locals 2
 
-    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->onLayoutChange(Lk3/g;Lk3/g;)V
+    invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->onLayoutChange(Lm3/g;Lm3/g;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->b:Landroidx/viewpager2/widget/ViewPager2;
 
@@ -684,7 +681,7 @@
 
     check-cast v0, Lcom/android/camera/fragment/BaseViewPagerFragment;
 
-    invoke-virtual {v0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->onLayoutChange(Lk3/g;Lk3/g;)V
+    invoke-virtual {v0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->onLayoutChange(Lm3/g;Lm3/g;)V
 
     goto :goto_0
 
@@ -711,13 +708,13 @@
 
     const/16 v0, 0x65
 
-    if-ne p1, v0, :cond_4
+    if-ne p1, v0, :cond_3
 
-    invoke-static {p2, p3}, LN3/d;->i([Ljava/lang/String;[I)Z
+    invoke-static {p2, p3}, LP3/d;->i([Ljava/lang/String;[I)Z
 
     move-result p2
 
-    if-eqz p2, :cond_1
+    if-eqz p2, :cond_0
 
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -725,25 +722,24 @@
 
     invoke-static {p1, p2}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LS1/c;
+    iget-object p1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LU1/d;
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_3
 
-    invoke-virtual {p1}, LS1/c;->a()V
+    invoke-virtual {p1}, LU1/d;->a()V
 
     const/4 p1, 0x0
 
-    iput-object p1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LS1/c;
+    iput-object p1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LU1/d;
 
-    :cond_0
     return-void
 
-    :cond_1
+    :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
     move-result-object p2
 
-    if-nez p2, :cond_2
+    if-nez p2, :cond_1
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -753,16 +749,16 @@
 
     return-void
 
-    :cond_2
+    :cond_1
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
     move-result-object p2
 
-    invoke-static {p2, p1}, LN3/d;->o(Landroidx/fragment/app/FragmentActivity;I)Z
+    invoke-static {p2, p1}, LP3/d;->o(Landroidx/fragment/app/FragmentActivity;I)Z
 
     move-result p1
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -772,16 +768,16 @@
 
     return-void
 
-    :cond_3
-    iget-object p0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LS1/c;
+    :cond_2
+    iget-object p0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LU1/d;
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_3
 
     const-string p1, "pref_camera_recordlocation_key"
 
-    invoke-virtual {p0, p1}, LS1/c;->E6(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, LU1/d;->M6(Ljava/lang/String;)V
 
-    :cond_4
+    :cond_3
     return-void
 .end method
 
@@ -792,11 +788,11 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/BaseFragment;->onResume()V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LS1/c;
+    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LU1/d;
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LN3/d;->c()Z
+    invoke-static {}, LP3/d;->c()Z
 
     move-result v0
 
@@ -806,13 +802,13 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LS1/c;
+    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LU1/d;
 
-    invoke-virtual {v0}, LS1/c;->a()V
+    invoke-virtual {v0}, LU1/d;->a()V
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LS1/c;
+    iput-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LU1/d;
 
     const/4 v0, 0x0
 
@@ -827,11 +823,11 @@
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStop()V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LS1/c;
+    iget-object p0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->e:LU1/d;
 
     if-eqz p0, :cond_0
 
-    iget-object p0, p0, LS1/c;->d:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
+    iget-object p0, p0, LU1/d;->d:Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;
 
     iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/adapter/WatermarkAdapter;->c:Lmiuix/appcompat/app/AlertDialog;
 
@@ -917,16 +913,16 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LU3/f;)V
 
-    const-class v0, LX3/g;
+    const-class v0, LZ3/g;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -944,11 +940,11 @@
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lf0/b;
+    iget-object v0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lh0/b;
 
     if-eqz v0, :cond_2
 
-    iget-object v0, v0, Lf0/b;->a:Ljava/lang/String;
+    iget-object v0, v0, Lh0/b;->a:Ljava/lang/String;
 
     invoke-static {v0, p1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -968,9 +964,9 @@
 
     if-nez v1, :cond_0
 
-    iget-object v1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lf0/b;
+    iget-object v1, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->a:Lh0/b;
 
-    iput-object p1, v1, Lf0/b;->a:Ljava/lang/String;
+    iput-object p1, v1, Lh0/b;->a:Ljava/lang/String;
 
     :cond_0
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->Lg(Ljava/lang/String;)V
@@ -1010,16 +1006,16 @@
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LX3/g;
+    const-class v0, LZ3/g;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -1036,17 +1032,17 @@
         type = 0x0
     .end annotation
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result p2
 
-    invoke-static {}, Ls0/b;->w()I
+    invoke-static {}, Lu0/b;->w()I
 
     move-result v0
 
     sub-int/2addr p2, v0
 
-    invoke-static {p2, p1}, Lr5/c;->c(ILandroid/view/View;)V
+    invoke-static {p2, p1}, Lt5/c;->c(ILandroid/view/View;)V
 
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
@@ -1054,7 +1050,7 @@
 
     check-cast p2, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -1082,7 +1078,7 @@
 
     check-cast p1, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p2
 
@@ -1111,17 +1107,17 @@
         type = 0x0
     .end annotation
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result p2
 
-    invoke-static {}, Ls0/b;->w()I
+    invoke-static {}, Lu0/b;->w()I
 
     move-result v0
 
     sub-int/2addr p2, v0
 
-    invoke-static {p2, p1}, Lr5/c;->c(ILandroid/view/View;)V
+    invoke-static {p2, p1}, Lt5/c;->c(ILandroid/view/View;)V
 
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
@@ -1129,7 +1125,7 @@
 
     check-cast p2, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -1157,7 +1153,7 @@
 
     check-cast p1, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p2
 
@@ -1193,7 +1189,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/aiwatermark/FragmentWatermark;->b:Landroidx/viewpager2/widget/ViewPager2;
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result p1
 
@@ -1211,7 +1207,7 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView4Normal(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-static {p1}, Lr5/c;->b(Landroid/view/View;)V
+    invoke-static {p1}, Lt5/c;->b(Landroid/view/View;)V
 
     return-void
 .end method
@@ -1242,7 +1238,7 @@
 
     iput v0, p2, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    sget-boolean v0, Ls0/e;->n:Z
+    sget-boolean v0, Lu0/d;->n:Z
 
     const v1, 0x7f070080
 
@@ -1254,7 +1250,7 @@
 
     if-eqz v0, :cond_0
 
-    sget v0, Ls0/e;->f:I
+    sget v0, Lu0/d;->f:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -1299,7 +1295,7 @@
     goto :goto_0
 
     :cond_0
-    sget v0, Ls0/e;->f:I
+    sget v0, Lu0/d;->f:I
 
     div-int/lit8 v0, v0, 0x3
 
@@ -1342,7 +1338,7 @@
 
     move-result v0
 
-    invoke-static {}, Ls0/b;->e()Z
+    invoke-static {}, Lu0/b;->e()Z
 
     move-result v2
 
@@ -1350,11 +1346,11 @@
 
     if-eqz v2, :cond_2
 
-    sget-boolean v2, Ls0/e;->n:Z
+    sget-boolean v2, Lu0/d;->n:Z
 
     if-eqz v2, :cond_1
 
-    sget v2, Ls0/e;->g:I
+    sget v2, Lu0/d;->g:I
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
@@ -1402,13 +1398,13 @@
     :cond_1
     const/4 v2, 0x5
 
-    invoke-static {v2}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v2}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v2
 
     iget v2, v2, Landroid/graphics/Rect;->left:I
 
-    invoke-static {v5}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v5}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v6
 
@@ -1416,7 +1412,7 @@
 
     sub-int/2addr v2, v6
 
-    invoke-static {v5}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v5}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v5
 
@@ -1431,11 +1427,11 @@
     goto :goto_1
 
     :cond_2
-    sget-boolean v2, Ls0/e;->n:Z
+    sget-boolean v2, Lu0/d;->n:Z
 
     if-eqz v2, :cond_3
 
-    invoke-static {v4}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v4}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -1444,7 +1440,7 @@
     goto :goto_2
 
     :cond_3
-    invoke-static {v5}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v5}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v2
 
@@ -1452,7 +1448,7 @@
 
     const/4 v5, 0x0
 
-    invoke-static {v5}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v5}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v6
 
@@ -1460,7 +1456,7 @@
 
     sub-int/2addr v2, v6
 
-    invoke-static {v5}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v5}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v5
 
@@ -1517,13 +1513,13 @@
 
     iput p2, p1, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
 
-    sget p2, Ls0/e;->k:I
+    sget p2, Lu0/d;->k:I
 
     div-int/lit8 v0, p2, 0x4
 
     iput v0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    sget-boolean v0, Ls0/e;->n:Z
+    sget-boolean v0, Lu0/d;->n:Z
 
     if-eqz v0, :cond_4
 

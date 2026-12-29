@@ -45,7 +45,7 @@
         "(I)Lokio/Source;",
         "getLength",
         "(I)J",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "Ljava/lang/String;",
@@ -99,7 +99,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -107,7 +107,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sources"
+    const-string v0, "sources"
 
     invoke-static {p5, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

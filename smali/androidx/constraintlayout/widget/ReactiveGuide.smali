@@ -344,7 +344,7 @@
 
     if-gtz p1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
@@ -413,7 +413,7 @@
 
     invoke-virtual {p3, v0, p0, p1}, Landroidx/constraintlayout/motion/widget/MotionLayout;->updateStateAnimate(ILandroidx/constraintlayout/widget/ConstraintSet;I)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     iget-boolean v1, p0, Landroidx/constraintlayout/widget/ReactiveGuide;->mApplyToAllConstraintSets:Z

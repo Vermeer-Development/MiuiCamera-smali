@@ -4,20 +4,28 @@
 
 
 # instance fields
-.field public final a:J
+.field public final a:Ljava/lang/String;
 
-.field public final b:I
+.field public final b:J
+
+.field public final c:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(JI)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/String;JLjava/lang/String;)V
+    .locals 1
+
+    const-string/jumbo v0, "value"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-wide p1, p0, LW4/a;->a:J
+    iput-object p1, p0, LW4/a;->a:Ljava/lang/String;
 
-    iput p3, p0, LW4/a;->b:I
+    iput-wide p2, p0, LW4/a;->b:J
+
+    iput-object p4, p0, LW4/a;->c:Ljava/lang/String;
 
     return-void
 .end method
@@ -45,43 +53,68 @@
     :cond_1
     check-cast p1, LW4/a;
 
-    iget-wide v3, p1, LW4/a;->a:J
+    iget-object v1, p1, LW4/a;->a:Ljava/lang/String;
 
-    iget-wide v5, p0, LW4/a;->a:J
+    iget-object v3, p0, LW4/a;->a:Ljava/lang/String;
 
-    cmp-long v1, v5, v3
+    invoke-static {v3, v1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    if-eqz v1, :cond_2
+    move-result v1
+
+    if-nez v1, :cond_2
 
     return v2
 
     :cond_2
-    iget p0, p0, LW4/a;->b:I
+    iget-wide v3, p0, LW4/a;->b:J
 
-    iget p1, p1, LW4/a;->b:I
+    iget-wide v5, p1, LW4/a;->b:J
 
-    if-eq p0, p1, :cond_3
+    cmp-long v1, v3, v5
+
+    if-eqz v1, :cond_3
 
     return v2
 
     :cond_3
+    iget-object p0, p0, LW4/a;->c:Ljava/lang/String;
+
+    iget-object p1, p1, LW4/a;->c:Ljava/lang/String;
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_4
+
+    return v2
+
+    :cond_4
     return v0
 .end method
 
 .method public final hashCode()I
-    .locals 2
+    .locals 4
 
-    iget-wide v0, p0, LW4/a;->a:J
+    iget-object v0, p0, LW4/a;->a:Ljava/lang/String;
 
-    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
     move-result v0
 
-    mul-int/lit8 v0, v0, 0x1f
+    const/16 v1, 0x1f
 
-    iget p0, p0, LW4/a;->b:I
+    mul-int/2addr v0, v1
 
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+    iget-wide v2, p0, LW4/a;->b:J
+
+    invoke-static {v0, v1, v2, v3}, LIg/v0;->e(IIJ)I
+
+    move-result v0
+
+    iget-object p0, p0, LW4/a;->c:Ljava/lang/String;
+
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
 
     move-result p0
 
@@ -95,27 +128,31 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "MManualTrackBean(captureStartTime="
+    const-string v1, "KeyMiLiveMusicBean(value="
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-wide v1, p0, LW4/a;->a:J
-
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v1, ", moduleIndex="
+    iget-object v1, p0, LW4/a;->a:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget p0, p0, LW4/a;->b:I
+    const-string v1, ", duration="
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string p0, ")"
+    iget-wide v1, p0, LW4/a;->b:J
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    const-string v1, ", musicType="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, LW4/a;->c:Ljava/lang/String;
+
+    const-string v1, ")"
+
+    invoke-static {v0, p0, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

@@ -468,12 +468,11 @@
 
     invoke-static {p0, p1}, Landroidx/appcompat/widget/DropDownListView$Api33Impl;->setSelectedChildViewEnabled(Landroid/widget/AbsListView;Z)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p0, p1}, Landroidx/appcompat/widget/DropDownListView$PreApi33Impl;->setSelectedChildViewEnabled(Landroid/widget/AbsListView;Z)V
 
-    :goto_0
     return-void
 .end method
 
@@ -567,13 +566,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -595,13 +593,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -623,13 +620,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -654,12 +650,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -899,7 +894,7 @@
 
     if-eq p2, p4, :cond_6
 
-    move p4, v7
+    return v7
 
     :cond_6
     return p4
@@ -1064,7 +1059,7 @@
 
     invoke-virtual {p2, p0, p1}, Landroidx/core/widget/AutoScrollHelper;->onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
 
-    goto :goto_4
+    return v3
 
     :cond_9
     iget-object p0, p0, Landroidx/appcompat/widget/DropDownListView;->mScrollHelper:Landroidx/core/widget/ListViewAutoScrollHelper;
@@ -1074,7 +1069,6 @@
     invoke-virtual {p0, v2}, Landroidx/core/widget/AutoScrollHelper;->setEnabled(Z)Landroidx/core/widget/AutoScrollHelper;
 
     :cond_a
-    :goto_4
     return v3
 .end method
 
@@ -1127,7 +1121,7 @@
     :cond_1
     invoke-virtual {p0, v4}, Landroid/widget/AdapterView;->setSelection(I)V
 
-    goto :goto_2
+    return v2
 
     :cond_2
     :goto_0
@@ -1205,7 +1199,6 @@
     invoke-direct {p0}, Landroidx/appcompat/widget/DropDownListView;->updateSelectorStateCompat()V
 
     :cond_5
-    :goto_2
     return v2
 .end method
 

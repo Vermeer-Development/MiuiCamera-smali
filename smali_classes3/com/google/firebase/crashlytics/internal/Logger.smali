@@ -64,13 +64,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -194,22 +193,27 @@
 .method public log(ILjava/lang/String;Z)V
     .locals 0
 
-    if-nez p3, :cond_0
+    if-nez p3, :cond_1
 
     .line 2
     invoke-direct {p0, p1}, Lcom/google/firebase/crashlytics/internal/Logger;->canLog(I)Z
 
     move-result p3
 
-    if-eqz p3, :cond_1
+    if-eqz p3, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    return-void
 
     .line 3
-    :cond_0
+    :cond_1
+    :goto_0
     iget-object p0, p0, Lcom/google/firebase/crashlytics/internal/Logger;->tag:Ljava/lang/String;
 
     invoke-static {p1, p0, p2}, Landroid/util/Log;->println(ILjava/lang/String;Ljava/lang/String;)I
 
-    :cond_1
     return-void
 .end method
 

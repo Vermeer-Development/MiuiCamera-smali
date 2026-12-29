@@ -15,7 +15,7 @@
 .method public getTabBarLayoutRes()I
     .locals 0
 
-    sget p0, LCh/a$j;->miuix_appcompat_action_bar_tabbar:I
+    sget p0, LGh/a$j;->miuix_appcompat_action_bar_tabbar:I
 
     return p0
 .end method
@@ -27,13 +27,13 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LMh/a;->a(Landroid/content/Context;)LMh/a;
+    invoke-static {p0}, LQh/a;->a(Landroid/content/Context;)LQh/a;
 
     move-result-object p0
 
-    sget-object v0, LCh/a$m;->ActionBar:[I
+    sget-object v0, LGh/a$m;->ActionBar:[I
 
-    iget-object p0, p0, LMh/a;->a:Landroid/content/Context;
+    iget-object p0, p0, LQh/a;->a:Landroid/content/Context;
 
     const/4 v1, 0x0
 
@@ -45,7 +45,7 @@
 
     move-result-object v2
 
-    sget v4, LCh/a$m;->ActionBar_android_height:I
+    sget v4, LGh/a$m;->ActionBar_android_height:I
 
     invoke-virtual {v2, v4, v3}, Landroid/content/res/TypedArray;->getLayoutDimension(II)I
 
@@ -63,9 +63,11 @@
 
     invoke-virtual {p0, v4, v3}, Landroid/content/res/TypedArray;->getLayoutDimension(II)I
 
-    move-result v5
+    move-result v0
 
     invoke-virtual {p0}, Landroid/content/res/TypedArray;->recycle()V
+
+    return v0
 
     :cond_0
     return v5
@@ -74,7 +76,7 @@
 .method public getTabViewLayoutRes()I
     .locals 0
 
-    sget p0, LCh/a$j;->miuix_appcompat_action_bar_tab:I
+    sget p0, LGh/a$j;->miuix_appcompat_action_bar_tab:I
 
     return p0
 .end method

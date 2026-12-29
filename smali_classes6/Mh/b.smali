@@ -1,329 +1,237 @@
-.class public LMh/b;
-.super Landroid/view/ActionMode;
+.class public final LMh/b;
+.super Landroid/widget/ArrayAdapter;
 .source "SourceFile"
 
-# interfaces
-.implements Lmiuix/appcompat/internal/view/menu/d$b;
-.implements Lmiuix/view/a;
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LMh/b$b;,
+        LMh/b$c;,
+        LMh/b$a;
+    }
+.end annotation
+
+
+# static fields
+.field public static final d:I
 
 
 # instance fields
-.field public final a:Landroid/content/Context;
+.field public final a:Landroid/widget/ArrayAdapter;
 
-.field public b:Ljava/lang/ref/WeakReference;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/lang/ref/WeakReference<",
-            "Lmiuix/appcompat/internal/app/widget/j;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final b:LMh/b$b;
 
-.field public c:Landroid/view/ActionMode$Callback;
-
-.field public final d:Lmiuix/appcompat/internal/view/menu/d;
-
-.field public e:Lmiuix/appcompat/internal/app/widget/ActionBarImpl$b;
-
-.field public f:Z
+.field public final c:Landroid/view/LayoutInflater;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Landroid/view/ActionMode$Callback;)V
+.method static constructor <clinit>()V
     .locals 1
 
-    invoke-direct {p0}, Landroid/view/ActionMode;-><init>()V
+    sget v0, LGh/a$h;->tag_spinner_dropdown_view:I
 
-    const/4 v0, 0x0
+    sput v0, LMh/b;->d:I
 
-    iput-boolean v0, p0, LMh/b;->f:Z
+    return-void
+.end method
 
-    iput-object p1, p0, LMh/b;->a:Landroid/content/Context;
+.method public constructor <init>(Landroid/content/Context;ILandroid/widget/ArrayAdapter;LMh/b$b;)V
+    .locals 1
+    .param p1    # Landroid/content/Context;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
 
-    iput-object p2, p0, LMh/b;->c:Landroid/view/ActionMode$Callback;
+    const v0, 0x1020014
 
-    new-instance p2, Lmiuix/appcompat/internal/view/menu/d;
+    invoke-direct {p0, p1, p2, v0}, Landroid/widget/ArrayAdapter;-><init>(Landroid/content/Context;II)V
 
-    invoke-direct {p2, p1}, Lmiuix/appcompat/internal/view/menu/d;-><init>(Landroid/content/Context;)V
+    invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
-    const/4 p1, 0x1
+    move-result-object p1
 
-    iput p1, p2, Lmiuix/appcompat/internal/view/menu/d;->l:I
+    iput-object p1, p0, LMh/b;->c:Landroid/view/LayoutInflater;
 
-    iput-object p2, p0, LMh/b;->d:Lmiuix/appcompat/internal/view/menu/d;
+    iput-object p3, p0, LMh/b;->a:Landroid/widget/ArrayAdapter;
 
-    iput-object p0, p2, Lmiuix/appcompat/internal/view/menu/d;->e:Lmiuix/appcompat/internal/view/menu/d$b;
+    iput-object p4, p0, LMh/b;->b:LMh/b$b;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(FZ)V
+.method public final getCount()I
     .locals 0
 
-    return-void
-.end method
+    iget-object p0, p0, LMh/b;->a:Landroid/widget/ArrayAdapter;
 
-.method public final d(Z)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public e()Z
-    .locals 2
-
-    iget-object v0, p0, LMh/b;->d:Lmiuix/appcompat/internal/view/menu/d;
-
-    invoke-virtual {v0}, Lmiuix/appcompat/internal/view/menu/d;->w()V
-
-    :try_start_0
-    iget-object v1, p0, LMh/b;->c:Landroid/view/ActionMode$Callback;
-
-    invoke-interface {v1, p0, v0}, Landroid/view/ActionMode$Callback;->onCreateActionMode(Landroid/view/ActionMode;Landroid/view/Menu;)Z
+    invoke-virtual {p0}, Landroid/widget/ArrayAdapter;->getCount()I
 
     move-result p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    invoke-virtual {v0}, Lmiuix/appcompat/internal/view/menu/d;->v()V
 
     return p0
-
-    :catchall_0
-    move-exception p0
-
-    invoke-virtual {v0}, Lmiuix/appcompat/internal/view/menu/d;->v()V
-
-    throw p0
 .end method
 
-.method public final f(Z)V
-    .locals 0
+.method public final getDropDownView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
+    .locals 4
+    .param p2    # Landroid/view/View;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+    .param p3    # Landroid/view/ViewGroup;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
 
-    if-nez p1, :cond_0
+    const/4 v0, 0x0
 
-    iget-object p1, p0, LMh/b;->c:Landroid/view/ActionMode$Callback;
+    sget v1, LMh/b;->d:I
 
-    if-eqz p1, :cond_0
+    if-eqz p2, :cond_0
 
-    invoke-interface {p1, p0}, Landroid/view/ActionMode$Callback;->onDestroyActionMode(Landroid/view/ActionMode;)V
+    invoke-virtual {p2, v1}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
 
-    const/4 p1, 0x0
+    move-result-object v2
 
-    iput-object p1, p0, LMh/b;->c:Landroid/view/ActionMode$Callback;
-
-    :cond_0
-    return-void
-.end method
-
-.method public finish()V
-    .locals 3
-
-    iget-boolean v0, p0, LMh/b;->f:Z
-
-    if-eqz v0, :cond_0
-
-    return-void
+    if-nez v2, :cond_1
 
     :cond_0
-    const/4 v0, 0x1
+    iget-object p2, p0, LMh/b;->c:Landroid/view/LayoutInflater;
 
-    iput-boolean v0, p0, LMh/b;->f:Z
+    sget v2, LGh/a$j;->miuix_appcompat_spinner_dropdown_checkable_item:I
 
-    iget-object v0, p0, LMh/b;->b:Ljava/lang/ref/WeakReference;
+    invoke-virtual {p2, v2, p3, v0}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    move-result-object p2
 
-    move-result-object v0
+    new-instance v2, LMh/b$c;
 
-    check-cast v0, Lmiuix/appcompat/internal/app/widget/j;
+    invoke-direct {v2}, LMh/b$c;-><init>()V
 
-    invoke-interface {v0}, Lmiuix/appcompat/internal/app/widget/j;->e()V
+    sget v3, LGh/a$h;->spinner_dropdown_container:I
 
-    iget-object v0, p0, LMh/b;->e:Lmiuix/appcompat/internal/app/widget/ActionBarImpl$b;
+    invoke-virtual {p2, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    const/4 v1, 0x0
+    move-result-object v3
 
-    if-eqz v0, :cond_1
+    check-cast v3, Landroid/widget/FrameLayout;
 
-    const/4 v2, 0x0
+    iput-object v3, v2, LMh/b$c;->a:Landroid/widget/FrameLayout;
 
-    iget-object v0, v0, Lmiuix/appcompat/internal/app/widget/ActionBarImpl$b;->a:Lmiuix/appcompat/internal/app/widget/ActionBarImpl;
+    const v3, 0x1020001
 
-    invoke-virtual {v0, v2}, Lmiuix/appcompat/internal/app/widget/ActionBarImpl;->animateToMode(Z)V
+    invoke-virtual {p2, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
-    iput-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarImpl;->a:LMh/b;
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/RadioButton;
+
+    iput-object v3, v2, LMh/b$c;->b:Landroid/widget/RadioButton;
+
+    invoke-virtual {p2, v1, v2}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
 
     :cond_1
-    iget-object v0, p0, LMh/b;->c:Landroid/view/ActionMode$Callback;
+    invoke-virtual {p2, v1}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
 
-    if-eqz v0, :cond_2
+    move-result-object v1
 
-    invoke-interface {v0, p0}, Landroid/view/ActionMode$Callback;->onDestroyActionMode(Landroid/view/ActionMode;)V
+    if-eqz v1, :cond_3
 
-    iput-object v1, p0, LMh/b;->c:Landroid/view/ActionMode$Callback;
+    check-cast v1, LMh/b$c;
+
+    iget-object v2, v1, LMh/b$c;->a:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v2, v0}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v2
+
+    iget-object v3, p0, LMh/b;->a:Landroid/widget/ArrayAdapter;
+
+    invoke-virtual {v3, p1, v2, p3}, Landroid/widget/ArrayAdapter;->getDropDownView(ILandroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
+
+    move-result-object p3
+
+    iget-object v2, v1, LMh/b$c;->a:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v2}, Landroid/view/ViewGroup;->removeAllViews()V
+
+    iget-object v2, v1, LMh/b$c;->a:Landroid/widget/FrameLayout;
+
+    invoke-virtual {v2, p3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    iget-object p0, p0, LMh/b;->b:LMh/b$b;
+
+    if-eqz p0, :cond_2
+
+    invoke-interface {p0, p1}, LMh/b$b;->a(I)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_2
+
+    const/4 v0, 0x1
 
     :cond_2
-    return-void
+    iget-object p0, v1, LMh/b$c;->b:Landroid/widget/RadioButton;
+
+    invoke-virtual {p0, v0}, Landroid/widget/CompoundButton;->setChecked(Z)V
+
+    iget-object p0, v1, LMh/b$c;->a:Landroid/widget/FrameLayout;
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->setActivated(Z)V
+
+    :cond_3
+    return-object p2
 .end method
 
-.method public getCustomView()Landroid/view/View;
-    .locals 1
-
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string v0, "getCustomView not supported"
-
-    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public final getMenu()Landroid/view/Menu;
+.method public final getItem(I)Ljava/lang/Object;
     .locals 0
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
 
-    iget-object p0, p0, LMh/b;->d:Lmiuix/appcompat/internal/view/menu/d;
+    iget-object p0, p0, LMh/b;->a:Landroid/widget/ArrayAdapter;
+
+    invoke-virtual {p0, p1}, Landroid/widget/ArrayAdapter;->getItem(I)Ljava/lang/Object;
+
+    move-result-object p0
 
     return-object p0
 .end method
 
-.method public final getMenuInflater()Landroid/view/MenuInflater;
-    .locals 1
+.method public final getItemId(I)J
+    .locals 0
 
-    new-instance v0, Landroid/view/MenuInflater;
+    iget-object p0, p0, LMh/b;->a:Landroid/widget/ArrayAdapter;
 
-    iget-object p0, p0, LMh/b;->a:Landroid/content/Context;
+    invoke-virtual {p0, p1}, Landroid/widget/ArrayAdapter;->getItemId(I)J
 
-    invoke-direct {v0, p0}, Landroid/view/MenuInflater;-><init>(Landroid/content/Context;)V
+    move-result-wide p0
 
-    return-object v0
+    return-wide p0
 .end method
 
-.method public final getSubtitle()Ljava/lang/CharSequence;
-    .locals 1
+.method public final hasStableIds()Z
+    .locals 0
 
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    iget-object p0, p0, LMh/b;->a:Landroid/widget/ArrayAdapter;
 
-    const-string v0, "getSubtitle not supported"
-
-    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public getTitle()Ljava/lang/CharSequence;
-    .locals 1
-
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string v0, "getTitle not supported"
-
-    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public final invalidate()V
-    .locals 2
-
-    iget-object v0, p0, LMh/b;->d:Lmiuix/appcompat/internal/view/menu/d;
-
-    invoke-virtual {v0}, Lmiuix/appcompat/internal/view/menu/d;->w()V
-
-    :try_start_0
-    iget-object v1, p0, LMh/b;->c:Landroid/view/ActionMode$Callback;
-
-    invoke-interface {v1, p0, v0}, Landroid/view/ActionMode$Callback;->onPrepareActionMode(Landroid/view/ActionMode;Landroid/view/Menu;)Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    invoke-virtual {v0}, Lmiuix/appcompat/internal/view/menu/d;->v()V
-
-    return-void
-
-    :catchall_0
-    move-exception p0
-
-    invoke-virtual {v0}, Lmiuix/appcompat/internal/view/menu/d;->v()V
-
-    throw p0
-.end method
-
-.method public final onMenuItemSelected(Landroid/view/MenuItem;)Z
-    .locals 1
-
-    iget-object v0, p0, LMh/b;->c:Landroid/view/ActionMode$Callback;
-
-    if-eqz v0, :cond_0
-
-    invoke-interface {v0, p0, p1}, Landroid/view/ActionMode$Callback;->onActionItemClicked(Landroid/view/ActionMode;Landroid/view/MenuItem;)Z
+    invoke-virtual {p0}, Landroid/widget/BaseAdapter;->hasStableIds()Z
 
     move-result p0
 
-    if-eqz p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
     return p0
 .end method
 
-.method public setSubtitle(I)V
+.method public final notifyDataSetChanged()V
     .locals 0
 
-    .line 2
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    invoke-super {p0}, Landroid/widget/ArrayAdapter;->notifyDataSetChanged()V
 
-    const-string/jumbo p1, "setSubTitle not supported"
+    iget-object p0, p0, LMh/b;->a:Landroid/widget/ArrayAdapter;
 
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+    invoke-virtual {p0}, Landroid/widget/ArrayAdapter;->notifyDataSetChanged()V
 
-    throw p0
-.end method
-
-.method public setSubtitle(Ljava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string/jumbo p1, "setSubTitle not supported"
-
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public setTitle(I)V
-    .locals 0
-
-    .line 2
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string/jumbo p1, "setTitle not supported"
-
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public setTitle(Ljava/lang/CharSequence;)V
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string/jumbo p1, "setTitle not supported"
-
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
+    return-void
 .end method

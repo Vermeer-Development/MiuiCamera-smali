@@ -18,5 +18,5 @@
 .method public abstract onDataReady(J)V
 .end method
 
-.method public abstract onImageReceived(Laa/o;[BLjava/lang/String;)V
+.method public abstract onImageReceived(Lca/n;[BLjava/lang/String;)V
 .end method

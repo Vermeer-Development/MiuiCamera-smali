@@ -61,9 +61,9 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v1, v0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Ls3/f;
+    iget-object v1, v0, Lcom/android/camera/module/BaseModule;->mModuleStateMgr:Lu3/g;
 
-    invoke-interface {v1}, Ls3/f;->D()Z
+    invoke-interface {v1}, Lu3/g;->D()Z
 
     move-result v1
 

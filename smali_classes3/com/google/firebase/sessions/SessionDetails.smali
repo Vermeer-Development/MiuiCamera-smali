@@ -28,17 +28,17 @@
         "<init>",
         "(Ljava/lang/String;Ljava/lang/String;IJ)V",
         "seen0",
-        "Lhh/t;",
+        "Llh/u;",
         "serializationConstructorMarker",
-        "(ILjava/lang/String;Ljava/lang/String;IJLhh/t;)V",
+        "(ILjava/lang/String;Ljava/lang/String;IJLlh/u;)V",
         "self",
-        "Lgh/a;",
+        "Lkh/a;",
         "output",
-        "Lfh/d;",
+        "Ljh/d;",
         "serialDesc",
-        "Lkf/A;",
+        "Lnf/x;",
         "write$Self$com_google_firebase_firebase_sessions",
-        "(Lcom/google/firebase/sessions/SessionDetails;Lgh/a;Lfh/d;)V",
+        "(Lcom/google/firebase/sessions/SessionDetails;Lkh/a;Ljh/d;)V",
         "write$Self",
         "component1",
         "()Ljava/lang/String;",
@@ -105,7 +105,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(ILjava/lang/String;Ljava/lang/String;IJLhh/t;)V
+.method public synthetic constructor <init>(ILjava/lang/String;Ljava/lang/String;IJLlh/u;)V
     .locals 1
 
     and-int/lit8 p7, p1, 0xf
@@ -130,11 +130,11 @@
     :cond_0
     sget-object p0, Lcom/google/firebase/sessions/SessionDetails$$serializer;->INSTANCE:Lcom/google/firebase/sessions/SessionDetails$$serializer;
 
-    invoke-virtual {p0}, Lcom/google/firebase/sessions/SessionDetails$$serializer;->getDescriptor()Lfh/d;
+    invoke-virtual {p0}, Lcom/google/firebase/sessions/SessionDetails$$serializer;->getDescriptor()Ljh/d;
 
     move-result-object p0
 
-    invoke-static {p1, v0, p0}, LSg/I;->p(IILfh/d;)V
+    invoke-static {p1, v0, p0}, Llc/c;->C(IILjh/d;)V
 
     const/4 p0, 0x0
 
@@ -144,7 +144,7 @@
 .method public constructor <init>(Ljava/lang/String;Ljava/lang/String;IJ)V
     .locals 1
 
-    const-string/jumbo v0, "sessionId"
+    const-string v0, "sessionId"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -171,7 +171,7 @@
 .end method
 
 .method public static synthetic copy$default(Lcom/google/firebase/sessions/SessionDetails;Ljava/lang/String;Ljava/lang/String;IJILjava/lang/Object;)Lcom/google/firebase/sessions/SessionDetails;
-    .locals 3
+    .locals 0
 
     and-int/lit8 p7, p6, 0x1
 
@@ -187,35 +187,29 @@
     iget-object p2, p0, Lcom/google/firebase/sessions/SessionDetails;->firstSessionId:Ljava/lang/String;
 
     :cond_1
-    move-object p7, p2
+    and-int/lit8 p7, p6, 0x4
 
-    and-int/lit8 p2, p6, 0x4
-
-    if-eqz p2, :cond_2
+    if-eqz p7, :cond_2
 
     iget p3, p0, Lcom/google/firebase/sessions/SessionDetails;->sessionIndex:I
 
     :cond_2
-    move v0, p3
+    and-int/lit8 p6, p6, 0x8
 
-    and-int/lit8 p2, p6, 0x8
-
-    if-eqz p2, :cond_3
+    if-eqz p6, :cond_3
 
     iget-wide p4, p0, Lcom/google/firebase/sessions/SessionDetails;->sessionStartTimestampUs:J
 
     :cond_3
-    move-wide v1, p4
+    move-wide p6, p4
+
+    move-object p4, p2
+
+    move p5, p3
 
     move-object p2, p0
 
     move-object p3, p1
-
-    move-object p4, p7
-
-    move p5, v0
-
-    move-wide p6, v1
 
     invoke-virtual/range {p2 .. p7}, Lcom/google/firebase/sessions/SessionDetails;->copy(Ljava/lang/String;Ljava/lang/String;IJ)Lcom/google/firebase/sessions/SessionDetails;
 
@@ -224,32 +218,32 @@
     return-object p0
 .end method
 
-.method public static final synthetic write$Self$com_google_firebase_firebase_sessions(Lcom/google/firebase/sessions/SessionDetails;Lgh/a;Lfh/d;)V
+.method public static final synthetic write$Self$com_google_firebase_firebase_sessions(Lcom/google/firebase/sessions/SessionDetails;Lkh/a;Ljh/d;)V
     .locals 3
 
     iget-object v0, p0, Lcom/google/firebase/sessions/SessionDetails;->sessionId:Ljava/lang/String;
 
     const/4 v1, 0x0
 
-    invoke-interface {p1, p2, v1, v0}, Lgh/a;->j(Lfh/d;ILjava/lang/String;)V
+    invoke-interface {p1, p2, v1, v0}, Lkh/a;->h(Ljh/d;ILjava/lang/String;)V
 
     const/4 v0, 0x1
 
     iget-object v1, p0, Lcom/google/firebase/sessions/SessionDetails;->firstSessionId:Ljava/lang/String;
 
-    invoke-interface {p1, p2, v0, v1}, Lgh/a;->j(Lfh/d;ILjava/lang/String;)V
+    invoke-interface {p1, p2, v0, v1}, Lkh/a;->h(Ljh/d;ILjava/lang/String;)V
 
     const/4 v0, 0x2
 
     iget v1, p0, Lcom/google/firebase/sessions/SessionDetails;->sessionIndex:I
 
-    invoke-interface {p1, v0, v1, p2}, Lgh/a;->b(IILfh/d;)V
+    invoke-interface {p1, v0, v1, p2}, Lkh/a;->l(IILjh/d;)V
 
     const/4 v0, 0x3
 
     iget-wide v1, p0, Lcom/google/firebase/sessions/SessionDetails;->sessionStartTimestampUs:J
 
-    invoke-interface {p1, p2, v0, v1, v2}, Lgh/a;->g(Lfh/d;IJ)V
+    invoke-interface {p1, p2, v0, v1, v2}, Lkh/a;->k(Ljh/d;IJ)V
 
     return-void
 .end method
@@ -291,7 +285,7 @@
 .method public final copy(Ljava/lang/String;Ljava/lang/String;IJ)Lcom/google/firebase/sessions/SessionDetails;
     .locals 6
 
-    const-string/jumbo p0, "sessionId"
+    const-string p0, "sessionId"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -299,9 +293,7 @@
 
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p0, Lcom/google/firebase/sessions/SessionDetails;
-
-    move-object v0, p0
+    new-instance v0, Lcom/google/firebase/sessions/SessionDetails;
 
     move-object v1, p1
 
@@ -313,7 +305,7 @@
 
     invoke-direct/range {v0 .. v5}, Lcom/google/firebase/sessions/SessionDetails;-><init>(Ljava/lang/String;Ljava/lang/String;IJ)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public equals(Ljava/lang/Object;)Z
@@ -433,13 +425,13 @@
 
     iget-object v2, p0, Lcom/google/firebase/sessions/SessionDetails;->firstSessionId:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
     iget v2, p0, Lcom/google/firebase/sessions/SessionDetails;->sessionIndex:I
 
-    invoke-static {v2, v0, v1}, LA3/h2;->d(III)I
+    invoke-static {v2, v0, v1}, LAc/N;->a(III)I
 
     move-result v0
 

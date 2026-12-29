@@ -64,7 +64,7 @@
     .end annotation
 .end field
 
-.field private mWorkerContext:Lof/h;
+.field private mWorkerContext:Lrf/g;
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 .end field
@@ -76,7 +76,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/UUID;Landroidx/work/Data;Ljava/util/Collection;Landroidx/work/WorkerParameters$RuntimeExtras;IILjava/util/concurrent/Executor;Lof/h;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/WorkerFactory;Landroidx/work/ProgressUpdater;Landroidx/work/ForegroundUpdater;)V
+.method public constructor <init>(Ljava/util/UUID;Landroidx/work/Data;Ljava/util/Collection;Landroidx/work/WorkerParameters$RuntimeExtras;IILjava/util/concurrent/Executor;Lrf/g;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/WorkerFactory;Landroidx/work/ProgressUpdater;Landroidx/work/ForegroundUpdater;)V
     .locals 0
     .param p1    # Ljava/util/UUID;
         .annotation build Landroidx/annotation/NonNull;
@@ -108,7 +108,7 @@
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
-    .param p8    # Lof/h;
+    .param p8    # Lrf/g;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
@@ -145,7 +145,7 @@
             "Landroidx/work/WorkerParameters$RuntimeExtras;",
             "II",
             "Ljava/util/concurrent/Executor;",
-            "Lof/h;",
+            "Lrf/g;",
             "Landroidx/work/impl/utils/taskexecutor/TaskExecutor;",
             "Landroidx/work/WorkerFactory;",
             "Landroidx/work/ProgressUpdater;",
@@ -174,7 +174,7 @@
 
     iput-object p7, p0, Landroidx/work/WorkerParameters;->mBackgroundExecutor:Ljava/util/concurrent/Executor;
 
-    iput-object p8, p0, Landroidx/work/WorkerParameters;->mWorkerContext:Lof/h;
+    iput-object p8, p0, Landroidx/work/WorkerParameters;->mWorkerContext:Lrf/g;
 
     iput-object p9, p0, Landroidx/work/WorkerParameters;->mWorkTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
 
@@ -396,7 +396,7 @@
     return-object p0
 .end method
 
-.method public getWorkerContext()Lof/h;
+.method public getWorkerContext()Lrf/g;
     .locals 0
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
@@ -407,7 +407,7 @@
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/work/WorkerParameters;->mWorkerContext:Lof/h;
+    iget-object p0, p0, Landroidx/work/WorkerParameters;->mWorkerContext:Lrf/g;
 
     return-object p0
 .end method

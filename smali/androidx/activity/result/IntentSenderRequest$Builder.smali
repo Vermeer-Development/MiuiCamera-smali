@@ -70,7 +70,7 @@
 .method public constructor <init>(Landroid/app/PendingIntent;)V
     .locals 1
 
-    const-string v0, "pendingIntent"
+    const-string/jumbo v0, "pendingIntent"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -79,7 +79,7 @@
 
     move-result-object p1
 
-    const-string v0, "pendingIntent.intentSender"
+    const-string/jumbo v0, "pendingIntent.intentSender"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 

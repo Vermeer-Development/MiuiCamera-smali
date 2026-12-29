@@ -657,10 +657,6 @@
 
     sget-object v11, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->LITTLE_ENDIAN:Ljava/nio/ByteOrder;
 
-    const/16 v12, 0x10
-
-    const/16 v13, 0x18
-
     const/16 v14, 0x20
 
     const/16 v15, 0x28
@@ -675,45 +671,43 @@
 
     shl-long v9, v9, v17
 
-    move/from16 v18, v3
+    const/16 v11, 0x10
 
-    int-to-long v2, v8
+    const/16 v18, 0x18
 
-    shl-long v2, v2, v16
+    int-to-long v12, v8
 
-    add-long/2addr v9, v2
+    shl-long v12, v12, v16
 
-    int-to-long v2, v7
+    add-long/2addr v9, v12
 
-    shl-long/2addr v2, v15
+    int-to-long v7, v7
 
-    add-long/2addr v9, v2
+    shl-long/2addr v7, v15
 
-    int-to-long v2, v6
+    add-long/2addr v9, v7
 
-    shl-long/2addr v2, v14
+    int-to-long v6, v6
 
-    add-long/2addr v9, v2
+    shl-long/2addr v6, v14
 
-    int-to-long v2, v5
+    add-long/2addr v9, v6
 
-    shl-long/2addr v2, v13
+    int-to-long v5, v5
 
-    add-long/2addr v9, v2
+    shl-long v5, v5, v18
 
-    int-to-long v2, v4
+    add-long/2addr v9, v5
 
-    shl-long/2addr v2, v12
+    int-to-long v4, v4
 
-    add-long/2addr v9, v2
+    shl-long/2addr v4, v11
 
-    move/from16 v2, v18
+    add-long/2addr v9, v4
 
-    int-to-long v2, v2
+    int-to-long v3, v3
 
-    const/16 v0, 0x8
-
-    shl-long/2addr v2, v0
+    shl-long v2, v3, v2
 
     add-long/2addr v9, v2
 
@@ -724,51 +718,51 @@
     return-wide v9
 
     :cond_0
-    move v2, v3
+    const/16 v11, 0x10
 
-    sget-object v3, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->BIG_ENDIAN:Ljava/nio/ByteOrder;
+    const/16 v18, 0x18
 
-    if-ne v10, v3, :cond_1
+    sget-object v12, Landroidx/exifinterface/media/ExifInterface$ByteOrderedDataInputStream;->BIG_ENDIAN:Ljava/nio/ByteOrder;
+
+    if-ne v10, v12, :cond_1
 
     int-to-long v0, v1
 
     shl-long v0, v0, v17
 
-    int-to-long v2, v2
+    int-to-long v12, v3
 
-    shl-long v2, v2, v16
+    shl-long v12, v12, v16
 
-    add-long/2addr v0, v2
+    add-long/2addr v0, v12
 
-    int-to-long v2, v4
+    int-to-long v3, v4
 
-    shl-long/2addr v2, v15
+    shl-long/2addr v3, v15
 
-    add-long/2addr v0, v2
+    add-long/2addr v0, v3
 
-    int-to-long v2, v5
+    int-to-long v3, v5
 
-    shl-long/2addr v2, v14
+    shl-long/2addr v3, v14
 
-    add-long/2addr v0, v2
+    add-long/2addr v0, v3
 
-    int-to-long v2, v6
+    int-to-long v3, v6
 
-    shl-long/2addr v2, v13
+    shl-long v3, v3, v18
 
-    add-long/2addr v0, v2
+    add-long/2addr v0, v3
 
-    int-to-long v2, v7
+    int-to-long v3, v7
 
-    shl-long/2addr v2, v12
+    shl-long/2addr v3, v11
 
-    add-long/2addr v0, v2
+    add-long/2addr v0, v3
 
-    int-to-long v2, v8
+    int-to-long v3, v8
 
-    const/16 v4, 0x8
-
-    shl-long/2addr v2, v4
+    shl-long v2, v3, v2
 
     add-long/2addr v0, v2
 

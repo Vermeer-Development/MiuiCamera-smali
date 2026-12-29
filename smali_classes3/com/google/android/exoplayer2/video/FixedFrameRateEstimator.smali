@@ -76,12 +76,11 @@
 
     move-result-wide v0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -108,12 +107,11 @@
 
     double-to-float p0, v2
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/high16 p0, -0x40800000    # -1.0f
 
-    :goto_0
     return p0
 .end method
 
@@ -140,12 +138,11 @@
 
     move-result-wide v0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
-    :goto_0
     return-wide v0
 .end method
 

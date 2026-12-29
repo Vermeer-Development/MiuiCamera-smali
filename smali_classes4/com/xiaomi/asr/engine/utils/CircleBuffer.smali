@@ -101,7 +101,7 @@
 
     invoke-static {v0, v1, v2, v3, p0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    goto :goto_0
+    return-object v2
 
     :cond_0
     iget v0, p0, Lcom/xiaomi/asr/engine/utils/CircleBuffer;->mIndex:I
@@ -112,7 +112,6 @@
 
     invoke-static {p0, v1, v2, v1, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    :goto_0
     return-object v2
 .end method
 
@@ -139,12 +138,11 @@
 
     iget p0, p0, Lcom/xiaomi/asr/engine/utils/CircleBuffer;->mCacheSize:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Lcom/xiaomi/asr/engine/utils/CircleBuffer;->mIndex:I
 
-    :goto_0
     return p0
 .end method
 

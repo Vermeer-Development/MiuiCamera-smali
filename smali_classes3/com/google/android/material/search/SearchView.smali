@@ -205,16 +205,14 @@
     .line 8
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object p1
+    move-result-object v0
 
     .line 9
     sget-object v2, Lcom/google/android/material/R$styleable;->SearchView:[I
 
-    const/4 v6, 0x0
+    const/4 p1, 0x0
 
-    new-array v5, v6, [I
-
-    move-object v0, p1
+    new-array v5, p1, [I
 
     move-object v1, p2
 
@@ -228,7 +226,7 @@
     .line 11
     sget p3, Lcom/google/android/material/R$styleable;->SearchView_backgroundTint:I
 
-    invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getColor(II)I
+    invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getColor(II)I
 
     move-result p3
 
@@ -237,74 +235,74 @@
     .line 12
     sget p3, Lcom/google/android/material/R$styleable;->SearchView_headerLayout:I
 
-    const/4 v0, -0x1
+    const/4 v1, -0x1
 
-    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
     move-result p3
 
     .line 13
-    sget v1, Lcom/google/android/material/R$styleable;->SearchView_android_textAppearance:I
+    sget v2, Lcom/google/android/material/R$styleable;->SearchView_android_textAppearance:I
 
-    invoke-virtual {p2, v1, v0}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    invoke-virtual {p2, v2, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
-    move-result v0
+    move-result v1
 
     .line 14
-    sget v1, Lcom/google/android/material/R$styleable;->SearchView_android_text:I
-
-    invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
-
-    move-result-object v1
-
-    .line 15
-    sget v2, Lcom/google/android/material/R$styleable;->SearchView_android_hint:I
+    sget v2, Lcom/google/android/material/R$styleable;->SearchView_android_text:I
 
     invoke-virtual {p2, v2}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
     move-result-object v2
 
-    .line 16
-    sget v3, Lcom/google/android/material/R$styleable;->SearchView_searchPrefixText:I
+    .line 15
+    sget v3, Lcom/google/android/material/R$styleable;->SearchView_android_hint:I
 
     invoke-virtual {p2, v3}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
     move-result-object v3
 
+    .line 16
+    sget v4, Lcom/google/android/material/R$styleable;->SearchView_searchPrefixText:I
+
+    invoke-virtual {p2, v4}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v4
+
     .line 17
-    sget v4, Lcom/google/android/material/R$styleable;->SearchView_useDrawerArrowDrawable:I
+    sget v5, Lcom/google/android/material/R$styleable;->SearchView_useDrawerArrowDrawable:I
 
     .line 18
-    invoke-virtual {p2, v4, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v5, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v4
+    move-result v5
 
     .line 19
-    sget v5, Lcom/google/android/material/R$styleable;->SearchView_animateNavigationIcon:I
+    sget v6, Lcom/google/android/material/R$styleable;->SearchView_animateNavigationIcon:I
 
     const/4 v7, 0x1
 
-    invoke-virtual {p2, v5, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v6, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v5
+    move-result v6
 
-    iput-boolean v5, p0, Lcom/google/android/material/search/SearchView;->animatedNavigationIcon:Z
+    iput-boolean v6, p0, Lcom/google/android/material/search/SearchView;->animatedNavigationIcon:Z
 
     .line 20
-    sget v5, Lcom/google/android/material/R$styleable;->SearchView_animateMenuItems:I
+    sget v6, Lcom/google/android/material/R$styleable;->SearchView_animateMenuItems:I
 
-    invoke-virtual {p2, v5, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v6, v7}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v5
+    move-result v6
 
-    iput-boolean v5, p0, Lcom/google/android/material/search/SearchView;->animatedMenuItems:Z
+    iput-boolean v6, p0, Lcom/google/android/material/search/SearchView;->animatedMenuItems:Z
 
     .line 21
-    sget v5, Lcom/google/android/material/R$styleable;->SearchView_hideNavigationIcon:I
+    sget v6, Lcom/google/android/material/R$styleable;->SearchView_hideNavigationIcon:I
 
-    invoke-virtual {p2, v5, v6}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p2, v6, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    move-result v5
+    move-result p1
 
     .line 22
     sget v6, Lcom/google/android/material/R$styleable;->SearchView_autoShowKeyboard:I
@@ -328,7 +326,7 @@
     invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 25
-    invoke-static {p1}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+    invoke-static {v0}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
     move-result-object p2
 
@@ -484,7 +482,7 @@
     .line 41
     new-instance p2, Lcom/google/android/material/elevation/ElevationOverlayProvider;
 
-    invoke-direct {p2, p1}, Lcom/google/android/material/elevation/ElevationOverlayProvider;-><init>(Landroid/content/Context;)V
+    invoke-direct {p2, v0}, Lcom/google/android/material/elevation/ElevationOverlayProvider;-><init>(Landroid/content/Context;)V
 
     iput-object p2, p0, Lcom/google/android/material/search/SearchView;->elevationOverlayProvider:Lcom/google/android/material/elevation/ElevationOverlayProvider;
 
@@ -498,13 +496,13 @@
     invoke-direct {p0, p3}, Lcom/google/android/material/search/SearchView;->setUpHeaderLayout(I)V
 
     .line 45
-    invoke-virtual {p0, v3}, Lcom/google/android/material/search/SearchView;->setSearchPrefixText(Ljava/lang/CharSequence;)V
+    invoke-virtual {p0, v4}, Lcom/google/android/material/search/SearchView;->setSearchPrefixText(Ljava/lang/CharSequence;)V
 
     .line 46
-    invoke-direct {p0, v0, v1, v2}, Lcom/google/android/material/search/SearchView;->setUpEditText(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v1, v2, v3}, Lcom/google/android/material/search/SearchView;->setUpEditText(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 47
-    invoke-direct {p0, v4, v5}, Lcom/google/android/material/search/SearchView;->setUpBackButton(ZZ)V
+    invoke-direct {p0, v5, p1}, Lcom/google/android/material/search/SearchView;->setUpBackButton(ZZ)V
 
     .line 48
     invoke-direct {p0}, Lcom/google/android/material/search/SearchView;->setUpClearButton()V
@@ -597,14 +595,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -720,13 +717,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1087,11 +1083,11 @@
     :cond_0
     iget-object p2, p0, Lcom/google/android/material/search/SearchView;->toolbar:Lcom/google/android/material/appbar/MaterialToolbar;
 
-    new-instance v0, Lcom/android/camera/features/mode/aiwatermark/a;
+    new-instance v0, LJ1/g;
 
-    const/4 v1, 0x2
+    const/4 v1, 0x6
 
-    invoke-direct {v0, p0, v1}, Lcom/android/camera/features/mode/aiwatermark/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LJ1/g;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p2, v0}, Landroidx/appcompat/widget/Toolbar;->setNavigationOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -1172,11 +1168,11 @@
 
     iget-object v0, p0, Lcom/google/android/material/search/SearchView;->clearButton:Landroid/widget/ImageButton;
 
-    new-instance v1, LN2/a;
+    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/filter/f;
 
-    const/4 v2, 0x5
+    const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2}, LN2/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lcom/android/camera2/compat/theme/custom/mm/filter/f;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -1201,11 +1197,11 @@
 
     iget-object v0, p0, Lcom/google/android/material/search/SearchView;->contentContainer:Lcom/google/android/material/internal/TouchObserverFrameLayout;
 
-    new-instance v1, LV1/t;
+    new-instance v1, LZ1/d;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2}, LV1/t;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LZ1/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Lcom/google/android/material/internal/TouchObserverFrameLayout;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
@@ -1229,9 +1225,9 @@
 
     iget-object p0, p0, Lcom/google/android/material/search/SearchView;->divider:Landroid/view/View;
 
-    new-instance v3, LH1/a;
+    new-instance v3, Lcom/google/android/material/search/j;
 
-    invoke-direct {v3, v0, v1, v2}, LH1/a;-><init>(Landroid/view/ViewGroup$MarginLayoutParams;II)V
+    invoke-direct {v3, v0, v1, v2}, Lcom/google/android/material/search/j;-><init>(Landroid/view/ViewGroup$MarginLayoutParams;II)V
 
     invoke-static {p0, v3}, Landroidx/core/view/ViewCompat;->setOnApplyWindowInsetsListener(Landroid/view/View;Landroidx/core/view/OnApplyWindowInsetsListener;)V
 
@@ -1316,7 +1312,7 @@
 
     iget-object p0, p0, Lcom/google/android/material/search/SearchView;->rootView:Lcom/google/android/material/internal/ClippableRoundedCornerLayout;
 
-    new-instance v0, Lcom/google/android/material/search/k;
+    new-instance v0, Lcom/google/android/material/search/l;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -1359,7 +1355,7 @@
 .end method
 
 .method private setUpStatusBarSpacerInsetListener()V
-    .locals 3
+    .locals 2
 
     invoke-direct {p0}, Lcom/google/android/material/search/SearchView;->getStatusBarHeight()I
 
@@ -1369,11 +1365,9 @@
 
     iget-object v0, p0, Lcom/google/android/material/search/SearchView;->statusBarSpacer:Landroid/view/View;
 
-    new-instance v1, LH1/d;
+    new-instance v1, LAc/j;
 
-    const/4 v2, 0x5
-
-    invoke-direct {v1, p0, v2}, LH1/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0}, LAc/j;-><init>(Ljava/lang/Object;)V
 
     invoke-static {v0, v1}, Landroidx/core/view/ViewCompat;->setOnApplyWindowInsetsListener(Landroid/view/View;Landroidx/core/view/OnApplyWindowInsetsListener;)V
 
@@ -1381,15 +1375,13 @@
 .end method
 
 .method private setUpToolbarInsetListener()V
-    .locals 3
+    .locals 2
 
     iget-object v0, p0, Lcom/google/android/material/search/SearchView;->toolbar:Lcom/google/android/material/appbar/MaterialToolbar;
 
-    new-instance v1, LA/m3;
+    new-instance v1, LAc/i;
 
-    const/4 v2, 0x7
-
-    invoke-direct {v1, p0, v2}, LA/m3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0}, LAc/i;-><init>(Ljava/lang/Object;)V
 
     invoke-static {v0, v1}, Lcom/google/android/material/internal/ViewUtils;->doOnApplyWindowInsets(Landroid/view/View;Lcom/google/android/material/internal/ViewUtils$OnApplyWindowInsetsListener;)V
 
@@ -1523,7 +1515,7 @@
 
     invoke-virtual {p0}, Lcom/google/android/material/motion/MaterialBackOrchestrator;->startListeningForBackCallbacks()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Lcom/google/android/material/search/SearchView$TransitionState;->HIDDEN:Lcom/google/android/material/search/SearchView$TransitionState;
@@ -1539,7 +1531,6 @@
     invoke-virtual {p0}, Lcom/google/android/material/motion/MaterialBackOrchestrator;->stopListeningForBackCallbacks()V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1550,7 +1541,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-direct {p0, v0}, Lcom/google/android/material/search/SearchView;->isNavigationIconDrawerArrowDrawable(Landroidx/appcompat/widget/Toolbar;)Z
@@ -1559,6 +1550,7 @@
 
     if-eqz v0, :cond_1
 
+    :goto_0
     return-void
 
     :cond_1
@@ -1574,7 +1566,7 @@
 
     invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->setNavigationIcon(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -1630,7 +1622,6 @@
 
     invoke-direct {p0}, Lcom/google/android/material/search/SearchView;->updateNavigationIconProgressIfNeeded()V
 
-    :goto_0
     return-void
 .end method
 
@@ -1645,7 +1636,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/material/search/SearchView;->rootView:Lcom/google/android/material/internal/ClippableRoundedCornerLayout;
@@ -1696,6 +1687,7 @@
     invoke-virtual {v0, p0}, Lcom/google/android/material/internal/FadeThroughDrawable;->setProgress(F)V
 
     :cond_3
+    :goto_1
     return-void
 .end method
 
@@ -1746,12 +1738,11 @@
 
     invoke-virtual {p0, p1, p2, p3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1, p2, p3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;ILandroid/view/ViewGroup$LayoutParams;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1791,11 +1782,11 @@
 
     iget-object v0, p0, Lcom/google/android/material/search/SearchView;->editText:Landroid/widget/EditText;
 
-    new-instance v1, LA/r0;
+    new-instance v1, LC3/V1;
 
-    const/16 v2, 0x17
+    const/16 v2, 0x11
 
-    invoke-direct {v1, p0, v2}, LA/r0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC3/V1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -2000,12 +1991,11 @@
 
     invoke-virtual {p0}, Lcom/google/android/material/search/SearchViewAnimationHelper;->finishBackProgress()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {p0}, Lcom/google/android/material/search/SearchView;->hide()V
 
-    :goto_0
     return-void
 .end method
 
@@ -2069,12 +2059,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2111,12 +2100,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2148,13 +2136,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2338,11 +2325,11 @@
 
     iget-object v0, p0, Lcom/google/android/material/search/SearchView;->editText:Landroid/widget/EditText;
 
-    new-instance v1, LA/j3;
+    new-instance v1, LB2/k;
 
-    const/16 v2, 0x13
+    const/16 v2, 0x1b
 
-    invoke-direct {v1, p0, v2}, LA/j3;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LB2/k;-><init>(Ljava/lang/Object;I)V
 
     const-wide/16 v2, 0x64
 
@@ -2678,11 +2665,11 @@
 
     if-eqz p1, :cond_0
 
-    new-instance v0, LK2/e;
+    new-instance v0, Lcom/google/android/material/search/k;
 
-    const/4 v1, 0x2
+    const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, LK2/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lcom/google/android/material/search/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -2693,17 +2680,17 @@
     if-lt v0, v1, :cond_0
 
     :try_start_0
-    new-instance v0, LA/f2;
+    new-instance v0, LC/r1;
 
-    const/16 v1, 0x16
+    const/16 v1, 0x15
 
-    invoke-direct {v0, p0, v1}, LA/f2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC/r1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-static {p1, v0}, Lcom/google/android/material/color/c;->b(Lcom/google/android/material/search/SearchBar;LA/f2;)V
+    invoke-static {p1, v0}, Landroidx/appsearch/platformstorage/converter/i;->c(Lcom/google/android/material/search/SearchBar;LC/r1;)V
 
     iget-object p1, p0, Lcom/google/android/material/search/SearchView;->editText:Landroid/widget/EditText;
 
-    invoke-static {p1}, Lcom/google/android/material/search/j;->a(Landroid/widget/EditText;)V
+    invoke-static {p1}, Landroidx/appsearch/platformstorage/converter/j;->b(Landroid/widget/EditText;)V
     :try_end_0
     .catch Ljava/lang/LinkageError; {:try_start_0 .. :try_end_0} :catch_0
 

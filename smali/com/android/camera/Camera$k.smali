@@ -22,7 +22,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ref/WeakReference<",
-            "Lcom/android/camera/module/M;",
+            "Lcom/android/camera/module/H;",
             ">;"
         }
     .end annotation
@@ -43,7 +43,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/android/camera/module/M;
+    check-cast p0, Lcom/android/camera/module/H;
 
     goto :goto_0
 
@@ -53,17 +53,17 @@
     :goto_0
     if-eqz p0, :cond_2
 
-    invoke-interface {p0}, Lcom/android/camera/module/M;->getModuleState()Ls3/f;
+    invoke-interface {p0}, Lcom/android/camera/module/H;->getModuleState()Lu3/g;
 
     move-result-object v1
 
-    invoke-interface {v1}, Ls3/f;->isCreated()Z
+    invoke-interface {v1}, Lu3/g;->isCreated()Z
 
     move-result v1
 
     if-eqz v1, :cond_2
 
-    invoke-interface {p0}, Lcom/android/camera/module/M;->setDeparted()V
+    invoke-interface {p0}, Lcom/android/camera/module/H;->setDeparted()V
 
     instance-of v1, p0, Lcom/xiaomi/microfilm/milive/mode/MiLiveModule;
 
@@ -86,11 +86,11 @@
 
     :cond_2
     :goto_1
-    invoke-static {}, LF3/j;->c()LF3/j;
+    invoke-static {}, LH3/j;->c()LH3/j;
 
     move-result-object p0
 
-    invoke-virtual {p0, v0}, LF3/j;->e(LA/P1;)V
+    invoke-virtual {p0, v0}, LH3/j;->e(LAc/x;)V
 
     return-void
 .end method

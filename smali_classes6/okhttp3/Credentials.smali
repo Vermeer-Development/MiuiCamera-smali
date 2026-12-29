@@ -59,7 +59,7 @@
     .locals 2
 
     .line 1
-    const-string/jumbo v0, "username"
+    const-string v0, "username"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -81,7 +81,7 @@
 .method public static final basic(Ljava/lang/String;Ljava/lang/String;Ljava/nio/charset/Charset;)Ljava/lang/String;
     .locals 1
 
-    const-string/jumbo v0, "username"
+    const-string v0, "username"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

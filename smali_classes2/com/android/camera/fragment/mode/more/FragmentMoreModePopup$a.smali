@@ -46,11 +46,11 @@
 
     iput-boolean v0, p1, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->A:Z
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object p1
 
-    iget-boolean p1, p1, Ld0/j;->l:Z
+    iget-boolean p1, p1, Lf0/j;->l:Z
 
     if-eqz p1, :cond_0
 
@@ -58,15 +58,15 @@
 
     if-nez p0, :cond_0
 
-    invoke-static {}, LV3/U;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/U;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance p1, Lcom/xiaomi/microfilm/milive/mode/b;
+    new-instance p1, Ll1/g;
 
-    const/16 v0, 0xc
+    const/4 v0, 0x1
 
-    invoke-direct {p1, v0}, Lcom/xiaomi/microfilm/milive/mode/b;-><init>(I)V
+    invoke-direct {p1, v0}, Ll1/g;-><init>(I)V
 
     invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -96,7 +96,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p1}, Lmiuix/animation/listener/UpdateInfo;->getFloatValue()F
@@ -114,5 +114,6 @@
     invoke-virtual {p0, p1}, Landroid/graphics/drawable/GradientDrawable;->setAlpha(I)V
 
     :cond_1
+    :goto_0
     return-void
 .end method

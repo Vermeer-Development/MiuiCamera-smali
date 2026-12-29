@@ -1,130 +1,158 @@
 .class public final Li7/d;
-.super Lh7/c;
+.super Li7/w;
 .source "SourceFile"
 
 
-# instance fields
-.field public final s:Lh7/c;
+# static fields
+.field public static final b:Li7/d;
 
-.field public final t:[Ljava/lang/Class;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "[",
-            "Ljava/lang/Class<",
-            "*>;"
-        }
-    .end annotation
-.end field
+
+# instance fields
+.field public final a:[B
 
 
 # direct methods
-.method public constructor <init>(Lh7/c;[Ljava/lang/Class;)V
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Li7/d;
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [B
+
+    invoke-direct {v0, v1}, Li7/d;-><init>([B)V
+
+    sput-object v0, Li7/d;->b:Li7/d;
+
+    return-void
+.end method
+
+.method public constructor <init>([B)V
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Lh7/c;",
-            "[",
-            "Ljava/lang/Class<",
-            "*>;)V"
-        }
-    .end annotation
 
-    invoke-direct {p0, p1}, Lh7/c;-><init>(Lh7/c;)V
+    invoke-direct {p0}, Li7/b;-><init>()V
 
-    iput-object p1, p0, Li7/d;->s:Lh7/c;
-
-    iput-object p2, p0, Li7/d;->t:[Ljava/lang/Class;
+    iput-object p1, p0, Li7/d;->a:[B
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final f(LT6/n;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
+.method public final b(LL6/f;LV6/C;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Throws;
         value = {
-            "(",
-            "LT6/n<",
-            "Ljava/lang/Object;",
-            ">;)V"
+            Ljava/io/IOException;
         }
     .end annotation
 
-    iget-object p0, p0, Li7/d;->s:Lh7/c;
+    iget-object p2, p2, LV6/C;->a:LV6/A;
 
-    invoke-virtual {p0, p1}, Lh7/c;->f(LT6/n;)V
+    iget-object p2, p2, LX6/n;->b:LX6/a;
+
+    iget-object p2, p2, LX6/a;->g:LL6/a;
+
+    const/4 v0, 0x0
+
+    iget-object p0, p0, Li7/d;->a:[B
+
+    array-length v1, p0
+
+    invoke-virtual {p1, p2, p0, v0, v1}, LL6/f;->i(LL6/a;[BII)V
 
     return-void
 .end method
 
-.method public final g(LT6/n;)V
+.method public final c()LL6/l;
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "LT6/n<",
-            "Ljava/lang/Object;",
-            ">;)V"
-        }
-    .end annotation
 
-    iget-object p0, p0, Li7/d;->s:Lh7/c;
+    sget-object p0, LL6/l;->o:LL6/l;
 
-    invoke-virtual {p0, p1}, Lh7/c;->g(LT6/n;)V
-
-    return-void
+    return-object p0
 .end method
 
-.method public final i(Ll7/u;)Lh7/c;
+.method public final equals(Ljava/lang/Object;)Z
     .locals 2
 
-    new-instance v0, Li7/d;
+    if-ne p1, p0, :cond_0
 
-    iget-object v1, p0, Li7/d;->s:Lh7/c;
+    const/4 p0, 0x1
 
-    invoke-virtual {v1, p1}, Lh7/c;->i(Ll7/u;)Lh7/c;
+    return p0
 
-    move-result-object p1
+    :cond_0
+    const/4 v0, 0x0
 
-    iget-object p0, p0, Li7/d;->t:[Ljava/lang/Class;
+    if-nez p1, :cond_1
 
-    invoke-direct {v0, p1, p0}, Li7/d;-><init>(Lh7/c;[Ljava/lang/Class;)V
+    return v0
 
-    return-object v0
+    :cond_1
+    instance-of v1, p1, Li7/d;
+
+    if-nez v1, :cond_2
+
+    return v0
+
+    :cond_2
+    check-cast p1, Li7/d;
+
+    iget-object p1, p1, Li7/d;->a:[B
+
+    iget-object p0, p0, Li7/d;->a:[B
+
+    invoke-static {p1, p0}, Ljava/util/Arrays;->equals([B[B)Z
+
+    move-result p0
+
+    return p0
 .end method
 
-.method public final j(Ljava/lang/Object;LJ6/f;LT6/C;)V
+.method public final hashCode()I
     .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/Exception;
-        }
-    .end annotation
 
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object p0, p0, Li7/d;->a:[B
 
-    iget-object p0, p0, Li7/d;->s:Lh7/c;
+    if-nez p0, :cond_0
 
-    invoke-virtual {p0, p1, p2, p3}, Lh7/c;->j(Ljava/lang/Object;LJ6/f;LT6/C;)V
+    const/4 p0, -0x1
 
-    return-void
+    return p0
+
+    :cond_0
+    array-length p0, p0
+
+    return p0
 .end method
 
-.method public final k(Ljava/lang/Object;LJ6/f;LT6/C;)V
+.method public final l()Ljava/lang/String;
+    .locals 1
+
+    sget-object v0, LL6/b;->a:LL6/a;
+
+    iget-object p0, p0, Li7/d;->a:[B
+
+    invoke-virtual {v0, p0}, LL6/a;->e([B)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final n()[B
     .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/lang/Exception;
-        }
-    .end annotation
 
-    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object p0, p0, Li7/d;->a:[B
 
-    iget-object p0, p0, Li7/d;->s:Lh7/c;
+    return-object p0
+.end method
 
-    invoke-virtual {p0, p1, p2, p3}, Lh7/c;->k(Ljava/lang/Object;LJ6/f;LT6/C;)V
+.method public final u()Li7/m;
+    .locals 0
 
-    return-void
+    sget-object p0, Li7/m;->b:Li7/m;
+
+    return-object p0
 .end method

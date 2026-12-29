@@ -29,7 +29,7 @@
         "byteCount",
         "([BII)I",
         "available",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "",
@@ -117,19 +117,18 @@
 
     and-int/lit16 p0, p0, 0xff
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
 .method public read([BII)I
     .locals 1
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -214,15 +214,14 @@
 
     if-eqz p0, :cond_6
 
-    goto :goto_3
+    return-object v6
 
     :cond_6
-    new-instance v6, Lcom/google/android/exoplayer2/metadata/Metadata;
+    new-instance p0, Lcom/google/android/exoplayer2/metadata/Metadata;
 
-    invoke-direct {v6, v4}, Lcom/google/android/exoplayer2/metadata/Metadata;-><init>(Ljava/util/List;)V
+    invoke-direct {p0, v4}, Lcom/google/android/exoplayer2/metadata/Metadata;-><init>(Ljava/util/List;)V
 
-    :goto_3
-    return-object v6
+    return-object p0
 .end method
 
 
@@ -256,11 +255,10 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method

@@ -22,10 +22,10 @@
         "Lcom/google/firebase/sessions/settings/CrashlyticsSettingsFetcher;",
         "Lcom/google/firebase/sessions/ApplicationInfo;",
         "appInfo",
-        "Lof/h;",
+        "Lrf/g;",
         "blockingDispatcher",
         "<init>",
-        "(Lcom/google/firebase/sessions/ApplicationInfo;Lof/h;)V",
+        "(Lcom/google/firebase/sessions/ApplicationInfo;Lrf/g;)V",
         "Ljava/net/URL;",
         "settingsUrl",
         "()Ljava/net/URL;",
@@ -34,15 +34,15 @@
         "headerOptions",
         "Lkotlin/Function2;",
         "Lorg/json/JSONObject;",
-        "Lof/e;",
-        "Lkf/A;",
+        "Lrf/e;",
+        "Lnf/x;",
         "",
         "onSuccess",
         "onFailure",
         "doConfigFetch",
-        "(Ljava/util/Map;Lzf/p;Lzf/p;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/util/Map;LCf/p;LCf/p;Lrf/e;)Ljava/lang/Object;",
         "Lcom/google/firebase/sessions/ApplicationInfo;",
-        "Lof/h;",
+        "Lrf/g;",
         "Companion",
         "com.google.firebase-firebase-sessions"
     }
@@ -67,7 +67,7 @@
 # instance fields
 .field private final appInfo:Lcom/google/firebase/sessions/ApplicationInfo;
 
-.field private final blockingDispatcher:Lof/h;
+.field private final blockingDispatcher:Lrf/g;
 
 
 # direct methods
@@ -85,9 +85,9 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/google/firebase/sessions/ApplicationInfo;Lof/h;)V
+.method public constructor <init>(Lcom/google/firebase/sessions/ApplicationInfo;Lrf/g;)V
     .locals 1
-    .param p2    # Lof/h;
+    .param p2    # Lrf/g;
         .annotation runtime Lcom/google/firebase/annotations/concurrent/Blocking;
         .end annotation
     .end param
@@ -104,7 +104,7 @@
 
     iput-object p1, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;->appInfo:Lcom/google/firebase/sessions/ApplicationInfo;
 
-    iput-object p2, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;->blockingDispatcher:Lof/h;
+    iput-object p2, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;->blockingDispatcher:Lrf/g;
 
     return-void
 .end method
@@ -233,8 +233,8 @@
 
 
 # virtual methods
-.method public doConfigFetch(Ljava/util/Map;Lzf/p;Lzf/p;Lof/e;)Ljava/lang/Object;
-    .locals 8
+.method public doConfigFetch(Ljava/util/Map;LCf/p;LCf/p;Lrf/e;)Ljava/lang/Object;
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -242,41 +242,39 @@
             "Ljava/lang/String;",
             "Ljava/lang/String;",
             ">;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Lorg/json/JSONObject;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lzf/p<",
+            "LCf/p<",
             "-",
             "Ljava/lang/String;",
             "-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
-    iget-object v0, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;->blockingDispatcher:Lof/h;
+    iget-object v0, p0, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;->blockingDispatcher:Lrf/g;
 
-    new-instance v7, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher$doConfigFetch$2;
+    new-instance v1, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher$doConfigFetch$2;
 
     const/4 v6, 0x0
-
-    move-object v1, v7
 
     move-object v2, p0
 
@@ -286,20 +284,20 @@
 
     move-object v5, p3
 
-    invoke-direct/range {v1 .. v6}, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher$doConfigFetch$2;-><init>(Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;Ljava/util/Map;Lzf/p;Lzf/p;Lof/e;)V
+    invoke-direct/range {v1 .. v6}, Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher$doConfigFetch$2;-><init>(Lcom/google/firebase/sessions/settings/RemoteSettingsFetcher;Ljava/util/Map;LCf/p;LCf/p;Lrf/e;)V
 
-    invoke-static {v7, v0, p4}, LSg/f;->d(Lzf/p;Lof/h;Lof/e;)Ljava/lang/Object;
+    invoke-static {v1, v0, p4}, LVg/e;->d(LCf/p;Lrf/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

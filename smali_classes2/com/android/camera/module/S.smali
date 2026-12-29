@@ -3,53 +3,42 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Lio/reactivex/functions/Function;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Lcom/android/camera/module/VideoModule;
+
+.field public final synthetic b:Lio/reactivex/Single;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public synthetic constructor <init>(Lcom/android/camera/module/VideoModule;Lio/reactivex/Single;)V
     .locals 0
 
-    iput p1, p0, Lcom/android/camera/module/S;->a:I
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera/module/S;->a:Lcom/android/camera/module/VideoModule;
+
+    iput-object p2, p0, Lcom/android/camera/module/S;->b:Lio/reactivex/Single;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 0
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    iget p0, p0, Lcom/android/camera/module/S;->a:I
+    check-cast p1, Ljava/lang/Boolean;
 
-    packed-switch p0, :pswitch_data_0
+    iget-object v0, p0, Lcom/android/camera/module/S;->a:Lcom/android/camera/module/VideoModule;
 
-    invoke-static {}, LV3/P0;->a()LV3/P0;
+    iget-object p0, p0, Lcom/android/camera/module/S;->b:Lio/reactivex/Single;
+
+    invoke-static {v0, p0, p1}, Lcom/android/camera/module/VideoModule;->Pi(Lcom/android/camera/module/VideoModule;Lio/reactivex/Single;Ljava/lang/Boolean;)Lio/reactivex/SingleSource;
 
     move-result-object p0
 
-    if-eqz p0, :cond_0
-
-    invoke-interface {p0}, LV3/P0;->D8()V
-
-    :cond_0
-    return-void
-
-    :pswitch_0
-    invoke-static {}, Lcom/android/camera/module/TimeFreezeModule;->Rc()V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

@@ -26,7 +26,7 @@
 .method public final onAnimationEnd(Lmiuix/animation/physics/DynamicAnimation;ZFF)V
     .locals 0
 
-    sget p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->U0:I
+    sget p1, Lmiuix/appcompat/internal/app/widget/ActionBarContextView;->T0:I
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/b;->a:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;
 
@@ -40,7 +40,7 @@
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e;->b:Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e$a;
 
-    invoke-interface {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e$a;->a()V
+    invoke-interface {p0}, Lmiuix/appcompat/internal/app/widget/ActionBarContextView$e$a;->b()V
 
     :cond_0
     return-void

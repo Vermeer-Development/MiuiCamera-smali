@@ -7,20 +7,28 @@
 
 
 # instance fields
-.field public final synthetic a:J
+.field public final synthetic a:Lcom/android/camera/module/video/FastMotionModule;
 
-.field public final synthetic b:Ljava/lang/String;
+.field public final synthetic b:J
+
+.field public final synthetic c:Ljava/lang/String;
+
+.field public final synthetic d:Lcom/android/camera/module/video/A;
 
 
 # direct methods
-.method public synthetic constructor <init>(JLjava/lang/String;)V
+.method public synthetic constructor <init>(Lcom/android/camera/module/video/FastMotionModule;JLjava/lang/String;Lcom/android/camera/module/video/A;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-wide p1, p0, Lcom/android/camera/module/video/l;->a:J
+    iput-object p1, p0, Lcom/android/camera/module/video/l;->a:Lcom/android/camera/module/video/FastMotionModule;
 
-    iput-object p3, p0, Lcom/android/camera/module/video/l;->b:Ljava/lang/String;
+    iput-wide p2, p0, Lcom/android/camera/module/video/l;->b:J
+
+    iput-object p4, p0, Lcom/android/camera/module/video/l;->c:Ljava/lang/String;
+
+    iput-object p5, p0, Lcom/android/camera/module/video/l;->d:Lcom/android/camera/module/video/A;
 
     return-void
 .end method
@@ -28,15 +36,21 @@
 
 # virtual methods
 .method public final accept(Ljava/lang/Object;)V
-    .locals 2
+    .locals 6
 
-    check-cast p1, LV3/M0;
+    move-object v5, p1
 
-    iget-wide v0, p0, Lcom/android/camera/module/video/l;->a:J
+    check-cast v5, LX3/g;
 
-    iget-object p0, p0, Lcom/android/camera/module/video/l;->b:Ljava/lang/String;
+    iget-object v0, p0, Lcom/android/camera/module/video/l;->a:Lcom/android/camera/module/video/FastMotionModule;
 
-    invoke-static {v0, v1, p0, p1}, Lcom/android/camera/module/video/FastMotionModule;->Vj(JLjava/lang/String;LV3/M0;)V
+    iget-wide v1, p0, Lcom/android/camera/module/video/l;->b:J
+
+    iget-object v3, p0, Lcom/android/camera/module/video/l;->c:Ljava/lang/String;
+
+    iget-object v4, p0, Lcom/android/camera/module/video/l;->d:Lcom/android/camera/module/video/A;
+
+    invoke-static/range {v0 .. v5}, Lcom/android/camera/module/video/FastMotionModule;->Xj(Lcom/android/camera/module/video/FastMotionModule;JLjava/lang/String;Lcom/android/camera/module/video/A;LX3/g;)V
 
     return-void
 .end method

@@ -304,7 +304,7 @@
 .end method
 
 .method public static forBase64(Ljava/lang/String;I)Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -325,21 +325,19 @@
         }
     .end annotation
 
-    new-instance v9, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     const/4 v7, 0x0
 
     const/4 v8, 0x0
 
-    const/16 v3, 0x8
+    const/16 v1, 0x8
 
     const/4 v2, 0x0
 
     const/4 v4, 0x0
 
-    move-object v0, v9
-
-    move v1, v3
+    move v3, v1
 
     move-object v5, p0
 
@@ -347,11 +345,11 @@
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IZIZLjava/lang/String;ILjava/lang/Class;Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static forBoolean(Ljava/lang/String;I)Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -374,21 +372,19 @@
         }
     .end annotation
 
-    new-instance v9, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     const/4 v7, 0x0
 
     const/4 v8, 0x0
 
-    const/4 v3, 0x6
+    const/4 v1, 0x6
 
     const/4 v2, 0x0
 
     const/4 v4, 0x0
 
-    move-object v0, v9
-
-    move v1, v3
+    move v3, v1
 
     move-object v5, p0
 
@@ -396,11 +392,11 @@
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IZIZLjava/lang/String;ILjava/lang/Class;Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static forConcreteType(Ljava/lang/String;ILjava/lang/Class;)Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -429,19 +425,17 @@
         }
     .end annotation
 
-    new-instance v9, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     const/4 v4, 0x0
 
     const/4 v8, 0x0
 
-    const/16 v3, 0xb
+    const/16 v1, 0xb
 
     const/4 v2, 0x0
 
-    move-object v0, v9
-
-    move v1, v3
+    move v3, v1
 
     move-object v5, p0
 
@@ -451,11 +445,11 @@
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IZIZLjava/lang/String;ILjava/lang/Class;Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static forConcreteTypeArray(Ljava/lang/String;ILjava/lang/Class;)Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -487,19 +481,17 @@
         }
     .end annotation
 
-    new-instance v9, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     const/4 v4, 0x1
 
     const/4 v8, 0x0
 
-    const/16 v3, 0xb
+    const/16 v1, 0xb
 
     const/4 v2, 0x1
 
-    move-object v0, v9
-
-    move v1, v3
+    move v3, v1
 
     move-object v5, p0
 
@@ -509,11 +501,11 @@
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IZIZLjava/lang/String;ILjava/lang/Class;Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static forDouble(Ljava/lang/String;I)Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -536,7 +528,7 @@
         }
     .end annotation
 
-    new-instance v9, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     const/4 v7, 0x0
 
@@ -550,19 +542,17 @@
 
     const/4 v4, 0x0
 
-    move-object v0, v9
-
     move-object v5, p0
 
     move v6, p1
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IZIZLjava/lang/String;ILjava/lang/Class;Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static forFloat(Ljava/lang/String;I)Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -585,7 +575,7 @@
         }
     .end annotation
 
-    new-instance v9, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     const/4 v7, 0x0
 
@@ -599,19 +589,17 @@
 
     const/4 v4, 0x0
 
-    move-object v0, v9
-
     move-object v5, p0
 
     move v6, p1
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IZIZLjava/lang/String;ILjava/lang/Class;Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static forInteger(Ljava/lang/String;I)Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -634,7 +622,7 @@
         }
     .end annotation
 
-    new-instance v9, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     const/4 v7, 0x0
 
@@ -648,19 +636,17 @@
 
     const/4 v4, 0x0
 
-    move-object v0, v9
-
     move-object v5, p0
 
     move v6, p1
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IZIZLjava/lang/String;ILjava/lang/Class;Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static forLong(Ljava/lang/String;I)Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -683,7 +669,7 @@
         }
     .end annotation
 
-    new-instance v9, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     const/4 v7, 0x0
 
@@ -697,19 +683,17 @@
 
     const/4 v4, 0x0
 
-    move-object v0, v9
-
     move-object v5, p0
 
     move v6, p1
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IZIZLjava/lang/String;ILjava/lang/Class;Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static forString(Ljava/lang/String;I)Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -732,21 +716,19 @@
         }
     .end annotation
 
-    new-instance v9, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     const/4 v7, 0x0
 
     const/4 v8, 0x0
 
-    const/4 v3, 0x7
+    const/4 v1, 0x7
 
     const/4 v2, 0x0
 
     const/4 v4, 0x0
 
-    move-object v0, v9
-
-    move v1, v3
+    move v3, v1
 
     move-object v5, p0
 
@@ -754,11 +736,11 @@
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IZIZLjava/lang/String;ILjava/lang/Class;Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static forStringMap(Ljava/lang/String;I)Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -786,21 +768,19 @@
         }
     .end annotation
 
-    new-instance v9, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     const/4 v7, 0x0
 
     const/4 v8, 0x0
 
-    const/16 v3, 0xa
+    const/16 v1, 0xa
 
     const/4 v2, 0x0
 
     const/4 v4, 0x0
 
-    move-object v0, v9
-
-    move v1, v3
+    move v3, v1
 
     move-object v5, p0
 
@@ -808,11 +788,11 @@
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IZIZLjava/lang/String;ILjava/lang/Class;Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static forStrings(Ljava/lang/String;I)Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -838,21 +818,19 @@
         }
     .end annotation
 
-    new-instance v9, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     const/4 v7, 0x0
 
     const/4 v8, 0x0
 
-    const/4 v3, 0x7
+    const/4 v1, 0x7
 
     const/4 v2, 0x1
 
     const/4 v4, 0x1
 
-    move-object v0, v9
-
-    move v1, v3
+    move v3, v1
 
     move-object v5, p0
 
@@ -860,11 +838,11 @@
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IZIZLjava/lang/String;ILjava/lang/Class;Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static withConverter(Ljava/lang/String;ILcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;Z)Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 10
+    .locals 9
     .param p0    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -890,7 +868,7 @@
         }
     .end annotation
 
-    new-instance v9, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     invoke-interface {p2}, Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;->zaa()I
 
@@ -904,19 +882,17 @@
 
     const/4 v3, 0x0
 
-    move-object v0, v9
-
-    move v2, p3
-
     move-object v5, p0
 
     move v6, p1
 
     move-object v8, p2
 
+    move v2, p3
+
     invoke-direct/range {v0 .. v8}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IZIZLjava/lang/String;ILjava/lang/Class;Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;)V
 
-    return-object v9
+    return-object v0
 .end method
 
 .method public static bridge synthetic zac(Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;)Lcom/google/android/gms/common/server/response/FastJsonResponse$FieldConverter;
@@ -1022,7 +998,7 @@
 
     move-result-object v1
 
-    const-string/jumbo v2, "safeParcelFieldId"
+    const-string v2, "safeParcelFieldId"
 
     invoke-virtual {v0, v2, v1}, Lcom/google/android/gms/common/internal/Objects$ToStringHelper;->add(Ljava/lang/String;Ljava/lang/Object;)Lcom/google/android/gms/common/internal/Objects$ToStringHelper;
 
@@ -1175,11 +1151,11 @@
 .end method
 
 .method public final zab()Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
-    .locals 11
+    .locals 10
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v10, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
+    new-instance v0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;
 
     iget v1, p0, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;->zai:I
 
@@ -1201,11 +1177,9 @@
 
     move-result-object v9
 
-    move-object v0, v10
-
     invoke-direct/range {v0 .. v9}, Lcom/google/android/gms/common/server/response/FastJsonResponse$Field;-><init>(IIZIZLjava/lang/String;ILjava/lang/String;Lcom/google/android/gms/common/server/converter/zaa;)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public final zad()Lcom/google/android/gms/common/server/response/FastJsonResponse;

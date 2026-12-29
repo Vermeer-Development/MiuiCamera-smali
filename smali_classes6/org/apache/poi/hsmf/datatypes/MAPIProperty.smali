@@ -1018,7 +1018,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 16
+    .locals 17
 
     new-instance v0, Ljava/util/HashMap;
 
@@ -2015,6 +2015,8 @@
     const-string v14, "ContentsSortOrder"
 
     const-string v15, "PR_CONTENTS_SORT_ORDER"
+
+    move/from16 v16, v2
 
     const/16 v2, 0x360d
 
@@ -6844,9 +6846,7 @@
 
     new-instance v0, Lorg/apache/poi/hsmf/datatypes/MAPIProperty;
 
-    const/16 v2, 0x1102
-
-    invoke-static {v2}, Lorg/apache/poi/hsmf/datatypes/Types;->createCustom(I)Lorg/apache/poi/hsmf/datatypes/Types$MAPIType;
+    invoke-static/range {v16 .. v16}, Lorg/apache/poi/hsmf/datatypes/Types;->createCustom(I)Lorg/apache/poi/hsmf/datatypes/Types$MAPIType;
 
     move-result-object v2
 
@@ -6993,7 +6993,7 @@
 
     if-eqz p2, :cond_1
 
-    goto :goto_0
+    return-void
 
     .line 8
     :cond_1
@@ -7018,7 +7018,7 @@
 
     invoke-interface {p2, p1, p0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     .line 10
     :cond_2
@@ -7029,7 +7029,7 @@
     const-string p4, " : "
 
     .line 11
-    invoke-static {p1, p3, p4}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p3, p4}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p3
 
@@ -7071,7 +7071,6 @@
     throw p2
 
     :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -7085,15 +7084,13 @@
 .end method
 
 .method public static createCustom(ILorg/apache/poi/hsmf/datatypes/Types$MAPIType;Ljava/lang/String;)Lorg/apache/poi/hsmf/datatypes/MAPIProperty;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Lorg/apache/poi/hsmf/datatypes/MAPIProperty$CustomMAPIProperty;
+    new-instance v0, Lorg/apache/poi/hsmf/datatypes/MAPIProperty$CustomMAPIProperty;
 
     const/4 v4, 0x0
 
     const/4 v5, 0x0
-
-    move-object v0, v6
 
     move v1, p0
 
@@ -7103,7 +7100,7 @@
 
     invoke-direct/range {v0 .. v5}, Lorg/apache/poi/hsmf/datatypes/MAPIProperty$CustomMAPIProperty;-><init>(ILorg/apache/poi/hsmf/datatypes/Types$MAPIType;Ljava/lang/String;Ljava/lang/String;Lorg/apache/poi/hsmf/datatypes/MAPIProperty$1;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public static get(I)Lorg/apache/poi/hsmf/datatypes/MAPIProperty;

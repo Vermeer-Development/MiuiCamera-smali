@@ -112,7 +112,7 @@
 .end method
 
 .method private constructor <init>(Lcom/google/android/exoplayer2/source/hls/HlsExtractorFactory;Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;Lcom/google/android/exoplayer2/Format;ZLcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;ZLandroid/net/Uri;Ljava/util/List;ILjava/lang/Object;JJJIZIZZLcom/google/android/exoplayer2/util/TimestampAdjuster;Lcom/google/android/exoplayer2/drm/DrmInitData;Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;Lcom/google/android/exoplayer2/util/ParsableByteArray;ZLcom/google/android/exoplayer2/analytics/PlayerId;)V
-    .locals 14
+    .locals 13
     .param p6    # Lcom/google/android/exoplayer2/upstream/DataSource;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -165,129 +165,125 @@
         }
     .end annotation
 
-    move-object v12, p0
+    move-object/from16 v0, p7
 
-    move-object/from16 v13, p7
+    move-object v1, p0
 
-    move-object v0, p0
+    move-object v2, p2
 
-    move-object/from16 v1, p2
+    move-object/from16 v3, p3
 
-    move-object/from16 v2, p3
+    move-object/from16 v4, p4
 
-    move-object/from16 v3, p4
+    move/from16 v5, p11
 
-    move/from16 v4, p11
+    move-object/from16 v6, p12
 
-    move-object/from16 v5, p12
+    move-wide/from16 v7, p13
 
-    move-wide/from16 v6, p13
+    move-wide/from16 v9, p15
 
-    move-wide/from16 v8, p15
+    move-wide/from16 v11, p17
 
-    move-wide/from16 v10, p17
+    invoke-direct/range {v1 .. v12}, Lcom/google/android/exoplayer2/source/chunk/MediaChunk;-><init>(Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;Lcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJJ)V
 
-    invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/source/chunk/MediaChunk;-><init>(Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;Lcom/google/android/exoplayer2/Format;ILjava/lang/Object;JJJ)V
+    move/from16 p2, p5
 
-    move/from16 v0, p5
+    iput-boolean p2, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->mediaSegmentEncrypted:Z
 
-    iput-boolean v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->mediaSegmentEncrypted:Z
+    move/from16 p2, p19
 
-    move/from16 v0, p19
+    iput p2, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->partIndex:I
 
-    iput v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->partIndex:I
+    move/from16 p2, p20
 
-    move/from16 v0, p20
+    iput-boolean p2, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->isPublished:Z
 
-    iput-boolean v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->isPublished:Z
+    move/from16 p2, p21
 
-    move/from16 v0, p21
+    iput p2, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->discontinuitySequenceNumber:I
 
-    iput v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->discontinuitySequenceNumber:I
+    iput-object v0, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->initDataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    iput-object v13, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->initDataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
+    move-object/from16 p2, p6
 
-    move-object/from16 v0, p6
+    iput-object p2, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->initDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
 
-    iput-object v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->initDataSource:Lcom/google/android/exoplayer2/upstream/DataSource;
+    if-eqz v0, :cond_0
 
-    if-eqz v13, :cond_0
-
-    const/4 v0, 0x1
+    const/4 p2, 0x1
 
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p2, 0x0
 
     :goto_0
-    iput-boolean v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->initDataLoadRequired:Z
+    iput-boolean p2, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->initDataLoadRequired:Z
 
-    move/from16 v0, p8
+    move/from16 p2, p8
 
-    iput-boolean v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->initSegmentEncrypted:Z
+    iput-boolean p2, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->initSegmentEncrypted:Z
 
-    move-object/from16 v0, p9
+    move-object/from16 p2, p9
 
-    iput-object v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->playlistUrl:Landroid/net/Uri;
+    iput-object p2, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->playlistUrl:Landroid/net/Uri;
 
-    move/from16 v0, p23
+    move/from16 p2, p23
 
-    iput-boolean v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->isMasterTimestampSource:Z
+    iput-boolean p2, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->isMasterTimestampSource:Z
 
-    move-object/from16 v0, p24
+    move-object/from16 p2, p24
 
-    iput-object v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->timestampAdjuster:Lcom/google/android/exoplayer2/util/TimestampAdjuster;
+    iput-object p2, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->timestampAdjuster:Lcom/google/android/exoplayer2/util/TimestampAdjuster;
 
-    move/from16 v0, p22
+    move/from16 p2, p22
 
-    iput-boolean v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->hasGapTag:Z
+    iput-boolean p2, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->hasGapTag:Z
 
-    move-object v0, p1
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->extractorFactory:Lcom/google/android/exoplayer2/source/hls/HlsExtractorFactory;
 
-    iput-object v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->extractorFactory:Lcom/google/android/exoplayer2/source/hls/HlsExtractorFactory;
+    move-object/from16 p1, p10
 
-    move-object/from16 v0, p10
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->muxedCaptionFormats:Ljava/util/List;
 
-    iput-object v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->muxedCaptionFormats:Ljava/util/List;
+    move-object/from16 p1, p25
 
-    move-object/from16 v0, p25
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->drmInitData:Lcom/google/android/exoplayer2/drm/DrmInitData;
 
-    iput-object v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->drmInitData:Lcom/google/android/exoplayer2/drm/DrmInitData;
+    move-object/from16 p1, p26
 
-    move-object/from16 v0, p26
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->previousExtractor:Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;
 
-    iput-object v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->previousExtractor:Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;
+    move-object/from16 p1, p27
 
-    move-object/from16 v0, p27
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->id3Decoder:Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;
 
-    iput-object v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->id3Decoder:Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;
+    move-object/from16 p1, p28
 
-    move-object/from16 v0, p28
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->scratchId3Data:Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    iput-object v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->scratchId3Data:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    move/from16 p1, p29
 
-    move/from16 v0, p29
+    iput-boolean p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->shouldSpliceIn:Z
 
-    iput-boolean v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->shouldSpliceIn:Z
+    move-object/from16 p1, p30
 
-    move-object/from16 v0, p30
-
-    iput-object v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->playerId:Lcom/google/android/exoplayer2/analytics/PlayerId;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->playerId:Lcom/google/android/exoplayer2/analytics/PlayerId;
 
     invoke-static {}, Lcom/google/common/collect/ImmutableList;->of()Lcom/google/common/collect/ImmutableList;
 
-    move-result-object v0
+    move-result-object p1
 
-    iput-object v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->sampleQueueFirstSampleIndices:Lcom/google/common/collect/ImmutableList;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->sampleQueueFirstSampleIndices:Lcom/google/common/collect/ImmutableList;
 
-    sget-object v0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->uidSource:Ljava/util/concurrent/atomic/AtomicInteger;
+    sget-object p1, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->uidSource:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
+    invoke-virtual {p1}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
 
-    move-result v0
+    move-result p1
 
-    iput v0, v12, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->uid:I
+    iput p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->uid:I
 
     return-void
 .end method
@@ -425,11 +421,9 @@
 
     move-result-object v13
 
-    const/4 v7, 0x1
-
     if-eqz v4, :cond_1
 
-    move v15, v7
+    const/4 v15, 0x1
 
     goto :goto_1
 
@@ -467,7 +461,7 @@
 
     if-eqz v5, :cond_3
 
-    move v10, v7
+    const/4 v10, 0x1
 
     goto :goto_3
 
@@ -497,27 +491,23 @@
     :goto_4
     iget-object v14, v1, Lcom/google/android/exoplayer2/source/hls/playlist/HlsPlaylist;->baseUri:Ljava/lang/String;
 
-    iget-object v8, v4, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->url:Ljava/lang/String;
+    const/16 v16, 0x1
 
-    invoke-static {v14, v8}, Lcom/google/android/exoplayer2/util/UriUtil;->resolveToUri(Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;
+    iget-object v7, v4, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->url:Ljava/lang/String;
+
+    invoke-static {v14, v7}, Lcom/google/android/exoplayer2/util/UriUtil;->resolveToUri(Ljava/lang/String;Ljava/lang/String;)Landroid/net/Uri;
 
     move-result-object v18
 
-    new-instance v8, Lcom/google/android/exoplayer2/upstream/DataSpec;
+    new-instance v17, Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    move/from16 p14, v10
+    iget-wide v8, v4, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->byteRangeOffset:J
 
-    iget-wide v9, v4, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->byteRangeOffset:J
+    move-wide/from16 v19, v8
 
-    move/from16 v23, v15
+    iget-wide v7, v4, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->byteRangeLength:J
 
-    iget-wide v14, v4, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->byteRangeLength:J
-
-    move-object/from16 v17, v8
-
-    move-wide/from16 v19, v9
-
-    move-wide/from16 v21, v14
+    move-wide/from16 v21, v7
 
     invoke-direct/range {v17 .. v22}, Lcom/google/android/exoplayer2/upstream/DataSpec;-><init>(Landroid/net/Uri;JJ)V
 
@@ -525,157 +515,160 @@
 
     move-result-object v0
 
-    move/from16 v18, p14
+    move/from16 v18, v10
+
+    move-object/from16 v4, v17
 
     goto :goto_5
 
     :cond_5
-    move/from16 v23, v15
+    const/16 v16, 0x1
 
     const/4 v0, 0x0
 
-    const/4 v8, 0x0
+    const/4 v4, 0x0
 
     const/16 v18, 0x0
 
     :goto_5
-    iget-wide v4, v6, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->relativeStartTimeUs:J
+    iget-wide v7, v6, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->relativeStartTimeUs:J
 
-    add-long v4, p3, v4
+    add-long v23, p3, v7
 
-    iget-wide v9, v6, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->durationUs:J
+    iget-wide v7, v6, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->durationUs:J
 
-    add-long v25, v4, v9
+    add-long v25, v23, v7
 
     iget v1, v1, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist;->discontinuitySequence:I
 
-    iget v9, v6, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->relativeDiscontinuitySequence:I
+    iget v5, v6, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->relativeDiscontinuitySequence:I
 
-    add-int/2addr v1, v9
+    add-int/2addr v1, v5
 
     if-eqz v3, :cond_a
 
-    iget-object v9, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->initDataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
+    iget-object v5, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->initDataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    if-eq v8, v9, :cond_7
+    if-eq v4, v5, :cond_7
 
-    if-eqz v8, :cond_6
+    if-eqz v4, :cond_6
 
-    if-eqz v9, :cond_6
+    if-eqz v5, :cond_6
 
-    iget-object v10, v8, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
+    iget-object v7, v4, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
 
-    iget-object v9, v9, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
+    iget-object v5, v5, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
 
-    invoke-virtual {v10, v9}, Landroid/net/Uri;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v7, v5}, Landroid/net/Uri;->equals(Ljava/lang/Object;)Z
 
-    move-result v9
+    move-result v5
 
-    if-eqz v9, :cond_6
+    if-eqz v5, :cond_6
 
-    iget-wide v9, v8, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
+    iget-wide v7, v4, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    iget-object v11, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->initDataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
+    iget-object v5, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->initDataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    iget-wide v14, v11, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
+    iget-wide v9, v5, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    cmp-long v9, v9, v14
+    cmp-long v5, v7, v9
 
-    if-nez v9, :cond_6
+    if-nez v5, :cond_6
 
     goto :goto_6
 
     :cond_6
-    const/4 v9, 0x0
+    const/4 v5, 0x0
 
     goto :goto_7
 
     :cond_7
     :goto_6
-    move v9, v7
+    move/from16 v5, v16
 
     :goto_7
-    iget-object v10, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->playlistUrl:Landroid/net/Uri;
+    iget-object v7, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->playlistUrl:Landroid/net/Uri;
 
-    move-object/from16 v15, p7
+    move-object/from16 v8, p7
 
-    invoke-virtual {v15, v10}, Landroid/net/Uri;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v8, v7}, Landroid/net/Uri;->equals(Ljava/lang/Object;)Z
 
-    move-result v10
+    move-result v7
 
-    if-eqz v10, :cond_8
+    if-eqz v7, :cond_8
 
-    iget-boolean v10, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->loadCompleted:Z
+    iget-boolean v7, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->loadCompleted:Z
 
-    if-eqz v10, :cond_8
+    if-eqz v7, :cond_8
 
-    move/from16 v24, v7
+    move/from16 v9, v16
 
     goto :goto_8
 
     :cond_8
-    const/16 v24, 0x0
+    const/4 v9, 0x0
 
     :goto_8
-    iget-object v10, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->id3Decoder:Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;
+    iget-object v7, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->id3Decoder:Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;
 
-    iget-object v11, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->scratchId3Data:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    iget-object v10, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->scratchId3Data:Lcom/google/android/exoplayer2/util/ParsableByteArray;
+
+    if-eqz v5, :cond_9
 
     if-eqz v9, :cond_9
 
-    if-eqz v24, :cond_9
+    iget-boolean v5, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->extractorInvalidated:Z
 
-    iget-boolean v9, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->extractorInvalidated:Z
+    if-nez v5, :cond_9
 
-    if-nez v9, :cond_9
+    iget v5, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->discontinuitySequenceNumber:I
 
-    iget v9, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->discontinuitySequenceNumber:I
-
-    if-ne v9, v1, :cond_9
+    if-ne v5, v1, :cond_9
 
     iget-object v3, v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->extractor:Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;
 
-    move-object/from16 v16, v3
+    move-object v14, v3
 
     goto :goto_9
 
     :cond_9
-    const/16 v16, 0x0
+    const/4 v14, 0x0
 
     :goto_9
-    move-object/from16 v37, v10
+    move-object/from16 v36, v14
 
-    move-object/from16 v38, v11
+    :goto_a
+    move-object/from16 v37, v7
 
-    move-object/from16 v36, v16
+    move-object/from16 v38, v10
 
-    goto :goto_a
+    goto :goto_b
 
     :cond_a
-    move-object/from16 v15, p7
+    move-object/from16 v8, p7
 
-    new-instance v3, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;
+    new-instance v7, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;
 
-    invoke-direct {v3}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;-><init>()V
+    invoke-direct {v7}, Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;-><init>()V
 
-    new-instance v9, Lcom/google/android/exoplayer2/util/ParsableByteArray;
+    new-instance v10, Lcom/google/android/exoplayer2/util/ParsableByteArray;
 
-    const/16 v10, 0xa
+    const/16 v3, 0xa
 
-    invoke-direct {v9, v10}, Lcom/google/android/exoplayer2/util/ParsableByteArray;-><init>(I)V
-
-    move-object/from16 v37, v3
-
-    move-object/from16 v38, v9
+    invoke-direct {v10, v3}, Lcom/google/android/exoplayer2/util/ParsableByteArray;-><init>(I)V
 
     const/16 v36, 0x0
 
-    :goto_a
-    new-instance v3, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;
+    goto :goto_a
 
-    iget-wide v9, v2, Lcom/google/android/exoplayer2/source/hls/HlsChunkSource$SegmentBaseHolder;->mediaSequence:J
+    :goto_b
+    new-instance v10, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;
 
-    iget v14, v2, Lcom/google/android/exoplayer2/source/hls/HlsChunkSource$SegmentBaseHolder;->partIndex:I
+    move-object/from16 v17, v4
+
+    iget-wide v3, v2, Lcom/google/android/exoplayer2/source/hls/HlsChunkSource$SegmentBaseHolder;->mediaSequence:J
+
+    iget v5, v2, Lcom/google/android/exoplayer2/source/hls/HlsChunkSource$SegmentBaseHolder;->partIndex:I
 
     iget-boolean v2, v2, Lcom/google/android/exoplayer2/source/hls/HlsChunkSource$SegmentBaseHolder;->isPreload:Z
 
@@ -683,35 +676,17 @@
 
     iget-boolean v2, v6, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->hasGapTag:Z
 
-    move/from16 v32, v2
+    move-object/from16 v7, p12
 
-    move-object/from16 v2, p12
-
-    invoke-virtual {v2, v1}, Lcom/google/android/exoplayer2/source/hls/TimestampAdjusterProvider;->getAdjuster(I)Lcom/google/android/exoplayer2/util/TimestampAdjuster;
+    invoke-virtual {v7, v1}, Lcom/google/android/exoplayer2/source/hls/TimestampAdjusterProvider;->getAdjuster(I)Lcom/google/android/exoplayer2/util/TimestampAdjuster;
 
     move-result-object v34
 
-    iget-object v2, v6, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->drmInitData:Lcom/google/android/exoplayer2/drm/DrmInitData;
-
-    move-object/from16 v35, v2
-
-    move-wide v6, v9
-
-    move-object v10, v3
+    iget-object v6, v6, Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist$SegmentBase;->drmInitData:Lcom/google/android/exoplayer2/drm/DrmInitData;
 
     move-object/from16 v11, p0
 
-    move v2, v14
-
     move-object/from16 v14, p2
-
-    move/from16 v15, v23
-
-    move-object/from16 v16, v0
-
-    move-object/from16 v17, v8
-
-    move-object/from16 v19, p7
 
     move-object/from16 v20, p8
 
@@ -719,23 +694,29 @@
 
     move-object/from16 v22, p10
 
-    move-wide/from16 v23, v4
-
-    move-wide/from16 v27, v6
-
-    move/from16 v29, v2
-
-    move/from16 v31, v1
-
     move/from16 v33, p11
 
     move/from16 v39, p16
 
     move-object/from16 v40, p17
 
+    move-object/from16 v16, v0
+
+    move/from16 v31, v1
+
+    move/from16 v32, v2
+
+    move-wide/from16 v27, v3
+
+    move/from16 v29, v5
+
+    move-object/from16 v35, v6
+
+    move-object/from16 v19, v8
+
     invoke-direct/range {v10 .. v40}, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;-><init>(Lcom/google/android/exoplayer2/source/hls/HlsExtractorFactory;Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;Lcom/google/android/exoplayer2/Format;ZLcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;ZLandroid/net/Uri;Ljava/util/List;ILjava/lang/Object;JJJIZIZZLcom/google/android/exoplayer2/util/TimestampAdjuster;Lcom/google/android/exoplayer2/drm/DrmInitData;Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;Lcom/google/android/exoplayer2/metadata/id3/Id3Decoder;Lcom/google/android/exoplayer2/util/ParsableByteArray;ZLcom/google/android/exoplayer2/analytics/PlayerId;)V
 
-    return-object v3
+    return-object v10
 .end method
 
 .method private feedDataToExtractor(Lcom/google/android/exoplayer2/upstream/DataSource;Lcom/google/android/exoplayer2/upstream/DataSpec;ZZ)V
@@ -743,12 +724,6 @@
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output"
         }
     .end annotation
 
@@ -999,13 +974,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 
     :cond_2
@@ -1019,12 +993,6 @@
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output"
         }
     .end annotation
 
@@ -1046,12 +1014,6 @@
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output"
         }
     .end annotation
 
@@ -1276,18 +1238,6 @@
         }
     .end annotation
 
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/EnsuresNonNull;
-        value = {
-            "extractor"
-        }
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/checker/nullness/qual/RequiresNonNull;
-        value = {
-            "output"
-        }
-    .end annotation
-
     invoke-interface {p1, p2}, Lcom/google/android/exoplayer2/upstream/DataSource;->open(Lcom/google/android/exoplayer2/upstream/DataSpec;)J
 
     move-result-wide v4
@@ -1316,40 +1266,40 @@
 
     :cond_0
     :goto_0
-    new-instance p3, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;
+    new-instance v0, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;
 
     iget-wide v2, p2, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
-
-    move-object v0, p3
 
     move-object v1, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;-><init>(Lcom/google/android/exoplayer2/upstream/DataReader;JJ)V
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->extractor:Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;
+    iget-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->extractor:Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;
 
-    if-nez v0, :cond_4
+    if-nez p1, :cond_4
 
-    invoke-direct {p0, p3}, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->peekId3PrivTimestamp(Lcom/google/android/exoplayer2/extractor/ExtractorInput;)J
+    invoke-direct {p0, v0}, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->peekId3PrivTimestamp(Lcom/google/android/exoplayer2/extractor/ExtractorInput;)J
 
     move-result-wide v8
 
-    invoke-virtual {p3}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->resetPeekPosition()V
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/extractor/DefaultExtractorInput;->resetPeekPosition()V
 
-    iget-object v0, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->previousExtractor:Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;
+    iget-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->previousExtractor:Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;
 
-    if-eqz v0, :cond_1
+    if-eqz p1, :cond_1
 
-    invoke-interface {v0}, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;->recreate()Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;
+    invoke-interface {p1}, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;->recreate()Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;
 
     move-result-object p1
 
     goto :goto_1
 
     :cond_1
+    move-object v6, v0
+
     iget-object v0, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->extractorFactory:Lcom/google/android/exoplayer2/source/hls/HlsExtractorFactory;
 
-    iget-object v1, p2, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
+    iget-object p1, p2, Lcom/google/android/exoplayer2/upstream/DataSpec;->uri:Landroid/net/Uri;
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/source/chunk/Chunk;->trackFormat:Lcom/google/android/exoplayer2/Format;
 
@@ -1357,17 +1307,19 @@
 
     iget-object v4, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->timestampAdjuster:Lcom/google/android/exoplayer2/util/TimestampAdjuster;
 
-    invoke-interface {p1}, Lcom/google/android/exoplayer2/upstream/DataSource;->getResponseHeaders()Ljava/util/Map;
+    invoke-interface {v1}, Lcom/google/android/exoplayer2/upstream/DataSource;->getResponseHeaders()Ljava/util/Map;
 
     move-result-object v5
 
     iget-object v7, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->playerId:Lcom/google/android/exoplayer2/analytics/PlayerId;
 
-    move-object v6, p3
+    move-object v1, p1
 
     invoke-interface/range {v0 .. v7}, Lcom/google/android/exoplayer2/source/hls/HlsExtractorFactory;->createExtractor(Landroid/net/Uri;Lcom/google/android/exoplayer2/Format;Ljava/util/List;Lcom/google/android/exoplayer2/util/TimestampAdjuster;Ljava/util/Map;Lcom/google/android/exoplayer2/extractor/ExtractorInput;Lcom/google/android/exoplayer2/analytics/PlayerId;)Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;
 
     move-result-object p1
+
+    move-object v0, v6
 
     :goto_1
     iput-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->extractor:Lcom/google/android/exoplayer2/source/hls/HlsMediaChunkExtractor;
@@ -1380,9 +1332,9 @@
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->output:Lcom/google/android/exoplayer2/source/hls/HlsSampleStreamWrapper;
 
-    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
+    const-wide p2, -0x7fffffffffffffffL    # -4.9E-324
 
-    cmp-long p2, v8, v0
+    cmp-long p2, v8, p2
 
     if-eqz p2, :cond_2
 
@@ -1390,24 +1342,24 @@
 
     invoke-virtual {p2, v8, v9}, Lcom/google/android/exoplayer2/util/TimestampAdjuster;->adjustTsTimestamp(J)J
 
-    move-result-wide v0
+    move-result-wide p2
 
     goto :goto_2
 
     :cond_2
-    iget-wide v0, p0, Lcom/google/android/exoplayer2/source/chunk/Chunk;->startTimeUs:J
+    iget-wide p2, p0, Lcom/google/android/exoplayer2/source/chunk/Chunk;->startTimeUs:J
 
     :goto_2
-    invoke-virtual {p1, v0, v1}, Lcom/google/android/exoplayer2/source/hls/HlsSampleStreamWrapper;->setSampleOffsetUs(J)V
+    invoke-virtual {p1, p2, p3}, Lcom/google/android/exoplayer2/source/hls/HlsSampleStreamWrapper;->setSampleOffsetUs(J)V
 
     goto :goto_3
 
     :cond_3
     iget-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->output:Lcom/google/android/exoplayer2/source/hls/HlsSampleStreamWrapper;
 
-    const-wide/16 v0, 0x0
+    const-wide/16 p2, 0x0
 
-    invoke-virtual {p1, v0, v1}, Lcom/google/android/exoplayer2/source/hls/HlsSampleStreamWrapper;->setSampleOffsetUs(J)V
+    invoke-virtual {p1, p2, p3}, Lcom/google/android/exoplayer2/source/hls/HlsSampleStreamWrapper;->setSampleOffsetUs(J)V
 
     :goto_3
     iget-object p1, p0, Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;->output:Lcom/google/android/exoplayer2/source/hls/HlsSampleStreamWrapper;
@@ -1427,7 +1379,7 @@
 
     invoke-virtual {p1, p0}, Lcom/google/android/exoplayer2/source/hls/HlsSampleStreamWrapper;->setDrmInitData(Lcom/google/android/exoplayer2/drm/DrmInitData;)V
 
-    return-object p3
+    return-object v0
 .end method
 
 .method public static shouldSpliceIn(Lcom/google/android/exoplayer2/source/hls/HlsMediaChunk;Landroid/net/Uri;Lcom/google/android/exoplayer2/source/hls/playlist/HlsMediaPlaylist;Lcom/google/android/exoplayer2/source/hls/HlsChunkSource$SegmentBaseHolder;J)Z
@@ -1469,19 +1421,24 @@
 
     move-result p1
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_3
 
     iget-wide p0, p0, Lcom/google/android/exoplayer2/source/chunk/Chunk;->endTimeUs:J
 
     cmp-long p0, p4, p0
 
-    if-gez p0, :cond_3
+    if-gez p0, :cond_2
+
+    goto :goto_0
 
     :cond_2
-    const/4 v0, 0x1
+    return v0
 
     :cond_3
-    return v0
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
 .end method
 
 

@@ -89,7 +89,7 @@
 
     if-ne v0, v1, :cond_0
 
-    new-instance v0, Lcom/google/firebase/installations/remote/AutoValue_TokenResult;
+    new-instance v2, Lcom/google/firebase/installations/remote/AutoValue_TokenResult;
 
     iget-object v3, p0, Lcom/google/firebase/installations/remote/AutoValue_TokenResult$Builder;->token:Ljava/lang/String;
 
@@ -99,11 +99,9 @@
 
     const/4 v7, 0x0
 
-    move-object v2, v0
-
     invoke-direct/range {v2 .. v7}, Lcom/google/firebase/installations/remote/AutoValue_TokenResult;-><init>(Ljava/lang/String;JLcom/google/firebase/installations/remote/TokenResult$ResponseCode;Lcom/google/firebase/installations/remote/AutoValue_TokenResult$1;)V
 
-    return-object v0
+    return-object v2
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;

@@ -43,13 +43,13 @@
 
 
 # virtual methods
-.method public final a(Ljava/util/List;)V
+.method public final b(Ljava/util/List;)V
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/List<",
-            "Lj3/b$a;",
+            "Ll3/b$a;",
             ">;)V"
         }
     .end annotation
@@ -58,7 +58,7 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v1, Lj3/b$a;
+    new-instance v1, Ll3/b$a;
 
     iget-object p0, p0, Lcom/android/camera/module/video/SuperNightVideoModule$a;->b:Lcom/android/camera/module/video/SuperNightVideoModule;
 
@@ -66,7 +66,7 @@
 
     iget p0, p0, Lcom/android/camera/module/video/A;->A:I
 
-    invoke-static {p0}, Lj3/b;->b(I)[B
+    invoke-static {p0}, Ll3/b;->b(I)[B
 
     move-result-object p0
 
@@ -74,11 +74,11 @@
 
     const-string v3, "com.xiaomi.night_video"
 
-    invoke-direct {v1, v3, v2, p0}, Lj3/b$a;-><init>(Ljava/lang/String;Ljava/lang/String;[B)V
+    invoke-direct {v1, v3, v2, p0}, Ll3/b$a;-><init>(Ljava/lang/String;Ljava/lang/String;[B)V
 
     invoke-interface {p1, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-interface {v0, p1}, Lcom/android/camera/module/VideoBase$e;->a(Ljava/util/List;)V
+    invoke-interface {v0, p1}, Lcom/android/camera/module/VideoBase$e;->b(Ljava/util/List;)V
 
     :cond_0
     return-void

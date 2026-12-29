@@ -2,34 +2,35 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/view/View$OnLongClickListener;
+
+
+# instance fields
+.field public final synthetic a:Landroidx/core/view/DragStartHelper;
+
 
 # direct methods
-.method public static bridge synthetic a(Landroid/media/metrics/PlaybackSession;)Landroid/media/metrics/LogSessionId;
+.method public synthetic constructor <init>(Landroidx/core/view/DragStartHelper;)V
     .locals 0
 
-    invoke-virtual {p0}, Landroid/media/metrics/PlaybackSession;->getSessionId()Landroid/media/metrics/LogSessionId;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result-object p0
+    iput-object p1, p0, Landroidx/core/view/c;->a:Landroidx/core/view/DragStartHelper;
 
-    return-object p0
+    return-void
 .end method
 
-.method public static bridge synthetic b(Landroid/media/metrics/TrackChangeEvent$Builder;)Landroid/media/metrics/TrackChangeEvent;
+
+# virtual methods
+.method public final onLongClick(Landroid/view/View;)Z
     .locals 0
 
-    invoke-virtual {p0}, Landroid/media/metrics/TrackChangeEvent$Builder;->build()Landroid/media/metrics/TrackChangeEvent;
+    iget-object p0, p0, Landroidx/core/view/c;->a:Landroidx/core/view/DragStartHelper;
 
-    move-result-object p0
+    invoke-virtual {p0, p1}, Landroidx/core/view/DragStartHelper;->onLongClick(Landroid/view/View;)Z
 
-    return-object p0
-.end method
+    move-result p0
 
-.method public static synthetic c(Landroid/content/ClipData;I)Landroid/view/ContentInfo$Builder;
-    .locals 1
-
-    new-instance v0, Landroid/view/ContentInfo$Builder;
-
-    invoke-direct {v0, p0, p1}, Landroid/view/ContentInfo$Builder;-><init>(Landroid/content/ClipData;I)V
-
-    return-object v0
+    return p0
 .end method

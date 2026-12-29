@@ -36,7 +36,7 @@
         "Landroidx/room/TypeConverters;",
         "",
         "",
-        "LGf/d;",
+        "LJf/d;",
         "value",
         "Landroidx/room/BuiltInTypeConverters;",
         "builtInTypeConverters",

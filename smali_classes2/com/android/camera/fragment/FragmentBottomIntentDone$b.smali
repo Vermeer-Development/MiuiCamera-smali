@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/FragmentBottomIntentDone;->K(Landroid/graphics/Bitmap;)V
+    value = Lcom/android/camera/fragment/FragmentBottomIntentDone;->J(Landroid/graphics/Bitmap;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -57,7 +57,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentBottomIntentDone;->uf()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentBottomIntentDone;->wf()V
 
     :cond_0
     const/4 p0, 0x0

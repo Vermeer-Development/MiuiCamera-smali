@@ -610,7 +610,7 @@
 
     invoke-virtual {p0, p2, p1}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
@@ -618,7 +618,6 @@
     .line 8
     invoke-virtual {p0, p1, p1}, Landroid/view/View;->setMeasuredDimension(II)V
 
-    :goto_0
     return-void
 .end method
 

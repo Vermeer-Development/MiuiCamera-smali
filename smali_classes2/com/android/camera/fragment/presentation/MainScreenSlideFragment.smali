@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/q0;
+.implements LX3/q0;
 .implements Landroid/view/View$OnTouchListener;
 
 
@@ -40,7 +40,7 @@
     return-void
 .end method
 
-.method public static synthetic Wc(Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;)Ljava/lang/String;
+.method public static synthetic id(Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;)Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -50,7 +50,7 @@
 
 
 # virtual methods
-.method public final Pd(I)V
+.method public final Rd(I)V
     .locals 1
 
     if-lez p1, :cond_0
@@ -63,7 +63,7 @@
 
     iput v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->g:F
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-gez p1, :cond_1
@@ -76,7 +76,7 @@
 
     iput v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->g:F
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->c:Landroid/widget/TextView;
@@ -85,7 +85,6 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setAlpha(F)V
 
-    :goto_0
     return-void
 .end method
 
@@ -124,9 +123,9 @@
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
-    new-instance v0, Lm/j;
+    new-instance v0, Lo/j;
 
-    invoke-direct {v0}, Lm/j;-><init>()V
+    invoke-direct {v0}, Lo/j;-><init>()V
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
 
@@ -138,15 +137,15 @@
 
     const v2, 0x7f130063
 
-    invoke-static {v1, v2}, Lm/e;->d(Landroid/content/Context;I)Lm/q;
+    invoke-static {v1, v2}, Lo/e;->d(Landroid/content/Context;I)Lo/q;
 
     move-result-object v1
 
-    iget-object v1, v1, Lm/q;->a:Ljava/lang/Object;
+    iget-object v1, v1, Lo/q;->a:Ljava/lang/Object;
 
-    check-cast v1, Lm/d;
+    check-cast v1, Lo/d;
 
-    invoke-virtual {v0, v1}, Lm/j;->i(Lm/d;)Z
+    invoke-virtual {v0, v1}, Lo/j;->i(Lo/d;)Z
 
     const v1, 0x7f0b07d6
 
@@ -158,7 +157,7 @@
 
     iput-object v1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->c:Landroid/widget/TextView;
 
-    const v2, 0x7f140a7c
+    const v2, 0x7f140b52
 
     invoke-virtual {p0, v2}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -365,7 +364,7 @@
 
     move-result-object v2
 
-    const v3, 0x7f140fa3
+    const v3, 0x7f141118
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
@@ -376,13 +375,13 @@
     :cond_3
     invoke-virtual {p1, p0}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
     const-string v0, "pref_video_record_state"
 
-    invoke-virtual {p0, v0, v1}, Lea/a;->g(Ljava/lang/String;Z)Z
+    invoke-virtual {p0, v0, v1}, Lga/a;->g(Ljava/lang/String;Z)Z
 
     move-result p0
 
@@ -396,14 +395,14 @@
     return-void
 .end method
 
-.method public final onShot(LX/h;)V
+.method public final onShot(LZ/h;)V
     .locals 0
-    .param p1    # LX/h;
+    .param p1    # LZ/h;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->onShot(LX/h;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->onShot(LZ/h;)V
 
     invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
 
@@ -428,7 +427,7 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_1
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
@@ -467,121 +466,121 @@
 .end method
 
 .method public final onTouch(Landroid/view/View;Landroid/view/MotionEvent;)Z
-    .locals 8
+    .locals 7
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "ClickableViewAccessibility"
         }
     .end annotation
 
-    const/4 p1, 0x1
+    const/4 p1, 0x2
 
-    const/4 v0, 0x2
+    iget-object v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->e:Landroid/animation/ValueAnimator;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->e:Landroid/animation/ValueAnimator;
+    const/4 v1, 0x0
 
-    const/4 v2, 0x0
+    if-eqz v0, :cond_0
 
-    if-eqz v1, :cond_0
+    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->isRunning()Z
 
-    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->isRunning()Z
+    move-result v0
 
-    move-result v1
+    if-eqz v0, :cond_0
 
-    if-eqz v1, :cond_0
-
-    return v2
+    goto/16 :goto_1
 
     :cond_0
-    iget-object v1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->h:Lcom/android/camera/fragment/presentation/LinearGradientSlideView;
+    iget-object v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->h:Lcom/android/camera/fragment/presentation/LinearGradientSlideView;
 
-    iget-object v3, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->b:Landroid/widget/LinearLayout;
+    iget-object v2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->b:Landroid/widget/LinearLayout;
 
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
+
+    move-result v3
+
+    float-to-int v3, v3
+
+    invoke-virtual {p2}, Landroid/view/MotionEvent;->getY()F
 
     move-result v4
 
     float-to-int v4, v4
 
-    invoke-virtual {p2}, Landroid/view/MotionEvent;->getY()F
+    const-string v5, "<this>"
 
-    move-result v5
+    invoke-static {v2, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    float-to-int v5, v5
+    new-instance v6, Landroid/graphics/Rect;
 
-    const-string v6, "<this>"
+    invoke-direct {v6}, Landroid/graphics/Rect;-><init>()V
 
-    invoke-static {v3, v6}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v2, v6}, Landroid/view/View;->getLocalVisibleRect(Landroid/graphics/Rect;)Z
 
-    new-instance v7, Landroid/graphics/Rect;
+    invoke-virtual {v6, v3, v4}, Landroid/graphics/Rect;->contains(II)Z
 
-    invoke-direct {v7}, Landroid/graphics/Rect;-><init>()V
+    move-result v2
 
-    invoke-virtual {v3, v7}, Landroid/view/View;->getLocalVisibleRect(Landroid/graphics/Rect;)Z
-
-    invoke-virtual {v7, v4, v5}, Landroid/graphics/Rect;->contains(II)Z
+    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->yd(Landroid/view/MotionEvent;)Z
 
     move-result v3
 
-    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->vd(Landroid/view/MotionEvent;)Z
+    iget-boolean v4, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->d:Z
 
-    move-result v4
-
-    iget-boolean v5, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->d:Z
-
-    invoke-virtual {v1, p2, v3, v4, v5}, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->a(Landroid/view/MotionEvent;ZZZ)V
+    invoke-virtual {v0, p2, v2, v3, v4}, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->a(Landroid/view/MotionEvent;ZZZ)V
 
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
 
-    move-result v1
+    move-result v0
 
-    float-to-int v1, v1
+    float-to-int v0, v0
 
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getAction()I
 
-    move-result v3
+    move-result v2
 
-    if-eqz v3, :cond_9
+    const/4 v3, 0x1
 
-    if-eq v3, p1, :cond_6
+    if-eqz v2, :cond_9
 
-    if-eq v3, v0, :cond_1
+    if-eq v2, v3, :cond_6
+
+    if-eq v2, p1, :cond_1
 
     const/4 p2, 0x3
 
-    if-eq v3, p2, :cond_6
+    if-eq v2, p2, :cond_6
 
-    return v2
+    goto/16 :goto_1
 
     :cond_1
-    iget-boolean v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->d:Z
+    iget-boolean p1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->d:Z
 
-    if-eqz v0, :cond_5
+    if-eqz p1, :cond_5
 
-    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->vd(Landroid/view/MotionEvent;)Z
+    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->yd(Landroid/view/MotionEvent;)Z
 
-    move-result p2
+    move-result p1
 
-    if-nez p2, :cond_2
+    if-nez p1, :cond_2
 
     goto/16 :goto_0
 
     :cond_2
-    iget p2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->f:I
+    iget p1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->f:I
 
-    sub-int p2, v1, p2
+    sub-int p1, v0, p1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-virtual {v0}, Landroid/view/View;->getLeft()I
+    invoke-virtual {p2}, Landroid/view/View;->getLeft()I
 
-    move-result v0
+    move-result p2
 
-    add-int/2addr v0, p2
+    add-int/2addr p2, p1
 
-    iget v3, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->i:I
+    iget v2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->i:I
 
-    if-gt v0, v3, :cond_3
+    if-gt p2, v2, :cond_3
 
     iget-object p1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -589,7 +588,7 @@
 
     move-result p1
 
-    sub-int/2addr v3, p1
+    sub-int/2addr v2, p1
 
     iget-object p1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -597,13 +596,13 @@
 
     move-result p2
 
-    add-int/2addr p2, v3
+    add-int/2addr p2, v2
 
-    iget-object v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object v3, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-virtual {v0}, Landroid/view/View;->getTop()I
+    invoke-virtual {v3}, Landroid/view/View;->getTop()I
 
-    move-result v0
+    move-result v3
 
     iget-object v4, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -611,36 +610,36 @@
 
     move-result v4
 
-    add-int/2addr v4, v3
+    add-int/2addr v4, v2
 
-    iget-object v3, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object v2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-virtual {v3}, Landroid/view/View;->getBottom()I
+    invoke-virtual {v2}, Landroid/view/View;->getBottom()I
 
-    move-result v3
+    move-result v2
 
-    invoke-virtual {p1, p2, v0, v4, v3}, Landroid/view/View;->layout(IIII)V
+    invoke-virtual {p1, p2, v3, v4, v2}, Landroid/view/View;->layout(IIII)V
 
-    iput v1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->f:I
+    iput v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->f:I
 
-    return v2
+    return v1
 
     :cond_3
-    iget-object v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-virtual {v0}, Landroid/view/View;->getLeft()I
+    invoke-virtual {p2}, Landroid/view/View;->getLeft()I
 
-    move-result v0
+    move-result p2
 
-    add-int/2addr v0, p2
+    add-int/2addr p2, p1
 
-    iget-object v3, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->c:Landroid/widget/TextView;
+    iget-object v2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->c:Landroid/widget/TextView;
 
-    invoke-virtual {v3}, Landroid/view/View;->getRight()I
+    invoke-virtual {v2}, Landroid/view/View;->getRight()I
 
-    move-result v3
+    move-result v2
 
-    if-lt v0, v3, :cond_4
+    if-lt p2, v2, :cond_4
 
     iget-object p1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->c:Landroid/widget/TextView;
 
@@ -660,9 +659,9 @@
 
     invoke-virtual {p2}, Landroid/view/View;->getLeft()I
 
-    move-result v0
+    move-result v2
 
-    add-int/2addr v0, p1
+    add-int/2addr v2, p1
 
     iget-object v3, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -684,9 +683,9 @@
 
     move-result p1
 
-    invoke-virtual {p2, v0, v3, v4, p1}, Landroid/view/View;->layout(IIII)V
+    invoke-virtual {p2, v2, v3, v4, p1}, Landroid/view/View;->layout(IIII)V
 
-    iput v1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->f:I
+    iput v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->f:I
 
     iget-object p0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->h:Lcom/android/camera/fragment/presentation/LinearGradientSlideView;
 
@@ -694,22 +693,22 @@
 
     iput p1, p0, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->i:F
 
-    return v2
+    return v1
 
     :cond_4
-    iget-object v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-virtual {v0}, Landroid/view/View;->getLeft()I
+    invoke-virtual {p2}, Landroid/view/View;->getLeft()I
+
+    move-result v1
+
+    add-int/2addr v1, p1
+
+    iget-object v2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
+
+    invoke-virtual {v2}, Landroid/view/View;->getTop()I
 
     move-result v2
-
-    add-int/2addr v2, p2
-
-    iget-object v3, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
-
-    invoke-virtual {v3}, Landroid/view/View;->getTop()I
-
-    move-result v3
 
     iget-object v4, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -717,7 +716,7 @@
 
     move-result v4
 
-    add-int/2addr v4, p2
+    add-int/2addr v4, p1
 
     iget-object v5, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -725,22 +724,22 @@
 
     move-result v5
 
-    invoke-virtual {v0, v2, v3, v4, v5}, Landroid/view/View;->layout(IIII)V
+    invoke-virtual {p2, v1, v2, v4, v5}, Landroid/view/View;->layout(IIII)V
 
-    iput v1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->f:I
+    iput v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->f:I
 
-    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->Pd(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->Rd(I)V
 
-    goto/16 :goto_1
+    return v3
 
     :cond_5
     :goto_0
-    iput v1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->f:I
+    iput v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->f:I
 
-    return v2
+    return v1
 
     :cond_6
-    iput-boolean v2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->d:Z
+    iput-boolean v1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->d:Z
 
     iget-object p2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
 
@@ -748,62 +747,64 @@
 
     move-result p2
 
-    iget-object v1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->c:Landroid/widget/TextView;
+    iget-object v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->c:Landroid/widget/TextView;
 
-    invoke-virtual {v1}, Landroid/view/View;->getRight()I
+    invoke-virtual {v0}, Landroid/view/View;->getRight()I
 
-    move-result v1
+    move-result v0
 
-    if-lt p2, v1, :cond_8
+    if-lt p2, v0, :cond_8
 
     iget-object p2, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    new-array v1, v2, [Ljava/lang/Object;
+    new-array v0, v1, [Ljava/lang/Object;
 
-    const-string v3, "hideArrowAnimator"
+    const-string v2, "hideArrowAnimator"
 
-    invoke-static {p2, v3, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p2, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     iget-object p2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->e:Landroid/animation/ValueAnimator;
 
     if-nez p2, :cond_7
 
-    new-array p2, v0, [F
+    new-array p1, p1, [F
 
-    fill-array-data p2, :array_0
+    fill-array-data p1, :array_0
 
-    invoke-static {p2}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+    invoke-static {p1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
-    move-result-object p2
+    move-result-object p1
 
-    iput-object p2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->e:Landroid/animation/ValueAnimator;
+    iput-object p1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->e:Landroid/animation/ValueAnimator;
 
-    const-wide/16 v0, 0x12c
+    const-wide/16 v2, 0x12c
 
-    invoke-virtual {p2, v0, v1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    invoke-virtual {p1, v2, v3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    move-result-object p2
+    move-result-object p1
 
-    new-instance v0, Lt2/f;
+    new-instance p2, LJa/e;
 
-    invoke-direct {v0, p0}, Lt2/f;-><init>(Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;)V
+    const/4 v0, 0x5
 
-    invoke-virtual {p2, v0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-direct {p2, p0, v0}, LJa/e;-><init>(Ljava/lang/Object;I)V
 
-    iget-object p2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->e:Landroid/animation/ValueAnimator;
+    invoke-virtual {p1, p2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    new-instance v0, Lcom/android/camera/ui/x;
+    iget-object p1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->e:Landroid/animation/ValueAnimator;
 
-    invoke-direct {v0, p0, p1}, Lcom/android/camera/ui/x;-><init>(Ljava/lang/Object;I)V
+    new-instance p2, Lv2/e;
 
-    invoke-virtual {p2, v0}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-direct {p2, p0}, Lv2/e;-><init>(Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;)V
+
+    invoke-virtual {p1, p2}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
     :cond_7
     iget-object p0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->e:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
-    return v2
+    return v1
 
     :cond_8
     iget-object p2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->a:Lcom/airbnb/lottie/LottieAnimationView;
@@ -812,44 +813,44 @@
 
     move-result p2
 
-    new-array v0, v0, [F
+    new-array p1, p1, [F
 
-    fill-array-data v0, :array_1
+    fill-array-data p1, :array_1
 
-    invoke-static {v0}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+    invoke-static {p1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
 
-    move-result-object v0
+    move-result-object p1
 
-    const-wide/16 v1, 0xc8
+    const-wide/16 v0, 0xc8
 
-    invoke-virtual {v0, v1, v2}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    invoke-virtual {p1, v0, v1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    new-instance v1, Lt2/g;
+    new-instance v0, Lv2/f;
 
-    invoke-direct {v1, p0, p2}, Lt2/g;-><init>(Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;I)V
+    invoke-direct {v0, p0, p2}, Lv2/f;-><init>(Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;I)V
 
-    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->start()V
 
-    iget-object p2, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->h:Lcom/android/camera/fragment/presentation/LinearGradientSlideView;
+    iget-object p1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->h:Lcom/android/camera/fragment/presentation/LinearGradientSlideView;
 
-    invoke-virtual {p2}, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->b()V
+    invoke-virtual {p1}, Lcom/android/camera/fragment/presentation/LinearGradientSlideView;->b()V
 
-    const/4 p2, -0x1
+    const/4 p1, -0x1
 
-    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->Pd(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->Rd(I)V
 
-    goto :goto_1
+    return v3
 
     :cond_9
-    iget-object v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->b:Landroid/widget/LinearLayout;
+    iget-object p1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->b:Landroid/widget/LinearLayout;
 
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
 
-    move-result v3
+    move-result v2
 
-    float-to-int v3, v3
+    float-to-int v2, v2
 
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getY()F
 
@@ -857,29 +858,29 @@
 
     float-to-int p2, p2
 
-    invoke-static {v0, v6}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v5}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance v4, Landroid/graphics/Rect;
 
     invoke-direct {v4}, Landroid/graphics/Rect;-><init>()V
 
-    invoke-virtual {v0, v4}, Landroid/view/View;->getLocalVisibleRect(Landroid/graphics/Rect;)Z
+    invoke-virtual {p1, v4}, Landroid/view/View;->getLocalVisibleRect(Landroid/graphics/Rect;)Z
 
-    invoke-virtual {v4, v3, p2}, Landroid/graphics/Rect;->contains(II)Z
+    invoke-virtual {v4, v2, p2}, Landroid/graphics/Rect;->contains(II)Z
 
-    move-result p2
+    move-result p1
 
-    if-nez p2, :cond_a
-
-    return v2
-
-    :cond_a
-    iput-boolean p1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->d:Z
-
-    iput v1, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->f:I
+    if-nez p1, :cond_a
 
     :goto_1
-    return p1
+    return v1
+
+    :cond_a
+    iput-boolean v3, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->d:Z
+
+    iput v0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->f:I
+
+    return v3
 
     :array_0
     .array-data 4
@@ -894,21 +895,7 @@
     .end array-data
 .end method
 
-.method public final register(LS3/f;)V
-    .locals 1
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
-
-    const-class v0, LV3/q0;
-
-    check-cast p1, LS3/g;
-
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
-
-    return-void
-.end method
-
-.method public final s4()Z
+.method public final r4()Z
     .locals 0
 
     iget-boolean p0, p0, Lcom/android/camera/fragment/presentation/MainScreenSlideFragment;->d:Z
@@ -916,21 +903,35 @@
     return p0
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/q0;
+    const-class v0, LX3/q0;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final vd(Landroid/view/MotionEvent;)Z
+.method public final unRegister(LU3/f;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
+
+    const-class v0, LX3/q0;
+
+    check-cast p1, LU3/g;
+
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
+
+    return-void
+.end method
+
+.method public final yd(Landroid/view/MotionEvent;)Z
     .locals 2
 
     new-instance v0, Landroid/graphics/Rect;
@@ -967,11 +968,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

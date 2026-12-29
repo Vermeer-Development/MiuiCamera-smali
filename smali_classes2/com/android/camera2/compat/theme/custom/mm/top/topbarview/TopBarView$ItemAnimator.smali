@@ -326,7 +326,7 @@
     .line 2
     invoke-interface {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/TopBarView$ItemAnimator$ItemAnimatorFinishedListener;->onAnimationsFinished()V
 
-    goto :goto_0
+    return v0
 
     .line 3
     :cond_0
@@ -335,7 +335,6 @@
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_1
-    :goto_0
     return v0
 .end method
 

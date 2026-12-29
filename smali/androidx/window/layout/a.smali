@@ -7,16 +7,16 @@
 
 
 # instance fields
-.field public final synthetic a:LUg/c;
+.field public final synthetic a:LXg/c;
 
 
 # direct methods
-.method public synthetic constructor <init>(LUg/c;)V
+.method public synthetic constructor <init>(LXg/c;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/window/layout/a;->a:LUg/c;
+    iput-object p1, p0, Landroidx/window/layout/a;->a:LXg/c;
 
     return-void
 .end method
@@ -26,11 +26,11 @@
 .method public final accept(Ljava/lang/Object;)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/window/layout/a;->a:LUg/c;
+    iget-object p0, p0, Landroidx/window/layout/a;->a:LXg/c;
 
     check-cast p1, Landroidx/window/layout/WindowLayoutInfo;
 
-    invoke-static {p0, p1}, Landroidx/window/layout/WindowInfoTrackerImpl$windowLayoutInfo$1;->a(LUg/c;Landroidx/window/layout/WindowLayoutInfo;)V
+    invoke-static {p0, p1}, Landroidx/window/layout/WindowInfoTrackerImpl$windowLayoutInfo$1;->a(LXg/c;Landroidx/window/layout/WindowLayoutInfo;)V
 
     return-void
 .end method

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lhh/g;
+.implements Llh/g;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lhh/g<",
+        "Llh/g<",
         "Lcom/google/firebase/sessions/SessionData;",
         ">;"
     }
@@ -31,29 +31,29 @@
     }
     d2 = {
         "com/google/firebase/sessions/SessionData.$serializer",
-        "Lhh/g;",
+        "Llh/g;",
         "Lcom/google/firebase/sessions/SessionData;",
         "<init>",
         "()V",
-        "Lgh/c;",
+        "Lkh/c;",
         "encoder",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "serialize",
-        "(Lgh/c;Lcom/google/firebase/sessions/SessionData;)V",
-        "Lgh/b;",
+        "(Lkh/c;Lcom/google/firebase/sessions/SessionData;)V",
+        "Lkh/b;",
         "decoder",
         "deserialize",
-        "(Lgh/b;)Lcom/google/firebase/sessions/SessionData;",
+        "(Lkh/b;)Lcom/google/firebase/sessions/SessionData;",
         "",
-        "Ldh/a;",
+        "Lhh/a;",
         "childSerializers",
-        "()[Ldh/a;",
-        "Lfh/d;",
+        "()[Lhh/a;",
+        "Ljh/d;",
         "descriptor",
-        "Lfh/d;",
+        "Ljh/d;",
         "getDescriptor",
-        "()Lfh/d;",
+        "()Ljh/d;",
         "com.google.firebase-firebase-sessions"
     }
     k = 0x1
@@ -69,7 +69,7 @@
 # static fields
 .field public static final INSTANCE:Lcom/google/firebase/sessions/SessionData$$serializer;
 
-.field private static final descriptor:Lfh/d;
+.field private static final descriptor:Ljh/d;
 
 
 # direct methods
@@ -82,31 +82,31 @@
 
     sput-object v0, Lcom/google/firebase/sessions/SessionData$$serializer;->INSTANCE:Lcom/google/firebase/sessions/SessionData$$serializer;
 
-    new-instance v1, Lhh/p;
+    new-instance v1, Llh/q;
 
     const-string v2, "com.google.firebase.sessions.SessionData"
 
     const/4 v3, 0x3
 
-    invoke-direct {v1, v2, v0, v3}, Lhh/p;-><init>(Ljava/lang/String;Lhh/g;I)V
+    invoke-direct {v1, v2, v0, v3}, Llh/q;-><init>(Ljava/lang/String;Llh/g;I)V
 
-    const-string/jumbo v0, "sessionDetails"
+    const-string v0, "sessionDetails"
 
     const/4 v2, 0x0
 
-    invoke-virtual {v1, v0, v2}, Lhh/p;->j(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, Llh/q;->j(Ljava/lang/String;Z)V
 
     const-string v0, "backgroundTime"
 
     const/4 v2, 0x1
 
-    invoke-virtual {v1, v0, v2}, Lhh/p;->j(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, Llh/q;->j(Ljava/lang/String;Z)V
 
     const-string v0, "processDataMap"
 
-    invoke-virtual {v1, v0, v2}, Lhh/p;->j(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, Llh/q;->j(Ljava/lang/String;Z)V
 
-    sput-object v1, Lcom/google/firebase/sessions/SessionData$$serializer;->descriptor:Lfh/d;
+    sput-object v1, Lcom/google/firebase/sessions/SessionData$$serializer;->descriptor:Ljh/d;
 
     return-void
 .end method
@@ -121,23 +121,23 @@
 
 
 # virtual methods
-.method public final childSerializers()[Ldh/a;
+.method public final childSerializers()[Lhh/a;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()[",
-            "Ldh/a<",
+            "Lhh/a<",
             "*>;"
         }
     .end annotation
 
-    invoke-static {}, Lcom/google/firebase/sessions/SessionData;->access$get$childSerializers$cp()[Ldh/a;
+    invoke-static {}, Lcom/google/firebase/sessions/SessionData;->access$get$childSerializers$cp()[Lhh/a;
 
     move-result-object p0
 
     sget-object v0, Lcom/google/firebase/sessions/Time$$serializer;->INSTANCE:Lcom/google/firebase/sessions/Time$$serializer;
 
-    invoke-static {v0}, Leh/a;->a(Ldh/a;)Ldh/a;
+    invoke-static {v0}, Lih/a;->a(Lhh/a;)Lhh/a;
 
     move-result-object v0
 
@@ -145,13 +145,13 @@
 
     aget-object p0, p0, v1
 
-    invoke-static {p0}, Leh/a;->a(Ldh/a;)Ldh/a;
+    invoke-static {p0}, Lih/a;->a(Lhh/a;)Lhh/a;
 
     move-result-object p0
 
     const/4 v2, 0x3
 
-    new-array v2, v2, [Ldh/a;
+    new-array v2, v2, [Lhh/a;
 
     sget-object v3, Lcom/google/firebase/sessions/SessionDetails$$serializer;->INSTANCE:Lcom/google/firebase/sessions/SessionDetails$$serializer;
 
@@ -168,7 +168,7 @@
     return-object v2
 .end method
 
-.method public final deserialize(Lgh/b;)Lcom/google/firebase/sessions/SessionData;
+.method public final deserialize(Lkh/b;)Lcom/google/firebase/sessions/SessionData;
     .locals 10
 
     const-string p0, "decoder"
@@ -176,13 +176,13 @@
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    sget-object p0, Lcom/google/firebase/sessions/SessionData$$serializer;->descriptor:Lfh/d;
+    sget-object p0, Lcom/google/firebase/sessions/SessionData$$serializer;->descriptor:Ljh/d;
 
-    invoke-interface {p1, p0}, Lgh/b;->a(Lfh/d;)Ljh/p;
+    invoke-interface {p1, p0}, Lkh/b;->a(Ljh/d;)Lnh/o;
 
     move-result-object p1
 
-    invoke-static {}, Lcom/google/firebase/sessions/SessionData;->access$get$childSerializers$cp()[Ldh/a;
+    invoke-static {}, Lcom/google/firebase/sessions/SessionData;->access$get$childSerializers$cp()[Lhh/a;
 
     move-result-object v0
 
@@ -205,7 +205,7 @@
     :goto_0
     if-eqz v3, :cond_4
 
-    invoke-virtual {p1, p0}, Ljh/p;->i(Lfh/d;)I
+    invoke-virtual {p1, p0}, Lnh/o;->i(Ljh/d;)I
 
     move-result v4
 
@@ -223,7 +223,7 @@
 
     aget-object v4, v0, v9
 
-    invoke-virtual {p1, p0, v9, v4, v8}, Ljh/p;->l(Lfh/d;ILdh/a;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p0, v9, v4, v8}, Lnh/o;->l(Ljh/d;ILhh/a;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -236,16 +236,16 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Ldh/e;
+    new-instance p0, Lhh/e;
 
-    invoke-direct {p0, v4}, Ldh/e;-><init>(I)V
+    invoke-direct {p0, v4}, Lhh/e;-><init>(I)V
 
     throw p0
 
     :cond_1
     sget-object v4, Lcom/google/firebase/sessions/Time$$serializer;->INSTANCE:Lcom/google/firebase/sessions/Time$$serializer;
 
-    invoke-virtual {p1, p0, v1, v4, v7}, Ljh/p;->l(Lfh/d;ILdh/a;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p0, v1, v4, v7}, Lnh/o;->l(Ljh/d;ILhh/a;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -260,7 +260,7 @@
     :cond_2
     sget-object v4, Lcom/google/firebase/sessions/SessionDetails$$serializer;->INSTANCE:Lcom/google/firebase/sessions/SessionDetails$$serializer;
 
-    invoke-virtual {p1, p0, v2, v4, v6}, Ljh/p;->m(Lfh/d;ILdh/a;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p0, v2, v4, v6}, Lnh/o;->m(Ljh/d;ILhh/a;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -278,39 +278,37 @@
     goto :goto_0
 
     :cond_4
-    invoke-virtual {p1, p0}, Ljh/p;->o(Lfh/d;)V
+    invoke-virtual {p1, p0}, Lnh/o;->o(Ljh/d;)V
 
-    new-instance p0, Lcom/google/firebase/sessions/SessionData;
+    new-instance v4, Lcom/google/firebase/sessions/SessionData;
 
     const/4 v9, 0x0
 
-    move-object v4, p0
+    invoke-direct/range {v4 .. v9}, Lcom/google/firebase/sessions/SessionData;-><init>(ILcom/google/firebase/sessions/SessionDetails;Lcom/google/firebase/sessions/Time;Ljava/util/Map;Llh/u;)V
 
-    invoke-direct/range {v4 .. v9}, Lcom/google/firebase/sessions/SessionData;-><init>(ILcom/google/firebase/sessions/SessionDetails;Lcom/google/firebase/sessions/Time;Ljava/util/Map;Lhh/t;)V
-
-    return-object p0
+    return-object v4
 .end method
 
-.method public bridge synthetic deserialize(Lgh/b;)Ljava/lang/Object;
+.method public bridge synthetic deserialize(Lkh/b;)Ljava/lang/Object;
     .locals 0
 
     .line 2
-    invoke-virtual {p0, p1}, Lcom/google/firebase/sessions/SessionData$$serializer;->deserialize(Lgh/b;)Lcom/google/firebase/sessions/SessionData;
+    invoke-virtual {p0, p1}, Lcom/google/firebase/sessions/SessionData$$serializer;->deserialize(Lkh/b;)Lcom/google/firebase/sessions/SessionData;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final getDescriptor()Lfh/d;
+.method public final getDescriptor()Ljh/d;
     .locals 0
 
-    sget-object p0, Lcom/google/firebase/sessions/SessionData$$serializer;->descriptor:Lfh/d;
+    sget-object p0, Lcom/google/firebase/sessions/SessionData$$serializer;->descriptor:Ljh/d;
 
     return-object p0
 .end method
 
-.method public final serialize(Lgh/c;Lcom/google/firebase/sessions/SessionData;)V
+.method public final serialize(Lkh/c;Lcom/google/firebase/sessions/SessionData;)V
     .locals 0
 
     const-string p0, "encoder"
@@ -322,41 +320,41 @@
     invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    sget-object p0, Lcom/google/firebase/sessions/SessionData$$serializer;->descriptor:Lfh/d;
+    sget-object p0, Lcom/google/firebase/sessions/SessionData$$serializer;->descriptor:Ljh/d;
 
-    invoke-interface {p1, p0}, Lgh/c;->a(Lfh/d;)Lgh/a;
+    invoke-interface {p1, p0}, Lkh/c;->a(Ljh/d;)Lkh/a;
 
     move-result-object p1
 
-    invoke-static {p2, p1, p0}, Lcom/google/firebase/sessions/SessionData;->write$Self$com_google_firebase_firebase_sessions(Lcom/google/firebase/sessions/SessionData;Lgh/a;Lfh/d;)V
+    invoke-static {p2, p1, p0}, Lcom/google/firebase/sessions/SessionData;->write$Self$com_google_firebase_firebase_sessions(Lcom/google/firebase/sessions/SessionData;Lkh/a;Ljh/d;)V
 
-    invoke-interface {p1, p0}, Lgh/a;->i(Lfh/d;)V
+    invoke-interface {p1, p0}, Lkh/a;->j(Ljh/d;)V
 
     return-void
 .end method
 
-.method public bridge synthetic serialize(Lgh/c;Ljava/lang/Object;)V
+.method public bridge synthetic serialize(Lkh/c;Ljava/lang/Object;)V
     .locals 0
 
     .line 2
     check-cast p2, Lcom/google/firebase/sessions/SessionData;
 
-    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/SessionData$$serializer;->serialize(Lgh/c;Lcom/google/firebase/sessions/SessionData;)V
+    invoke-virtual {p0, p1, p2}, Lcom/google/firebase/sessions/SessionData$$serializer;->serialize(Lkh/c;Lcom/google/firebase/sessions/SessionData;)V
 
     return-void
 .end method
 
-.method public typeParametersSerializers()[Ldh/a;
+.method public typeParametersSerializers()[Lhh/a;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()[",
-            "Ldh/a<",
+            "Lhh/a<",
             "*>;"
         }
     .end annotation
 
-    sget-object p0, Lhh/q;->a:[Ldh/a;
+    sget-object p0, Llh/r;->a:[Lhh/a;
 
     return-object p0
 .end method

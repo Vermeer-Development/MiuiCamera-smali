@@ -135,17 +135,21 @@
 
     const/4 v9, 0x7
 
-    filled-new-array {v4, v4, v9, v2}, [I
+    move v10, v9
 
-    move-result-object v10
+    filled-new-array {v4, v4, v10, v2}, [I
+
+    move-result-object v9
 
     const/16 v11, 0x9
 
+    move v12, v10
+
     filled-new-array {v4, v2, v11, v2}, [I
 
-    move-result-object v12
+    move-result-object v10
 
-    filled-new-array {v5, v9, v3, v2}, [I
+    filled-new-array {v5, v12, v3, v2}, [I
 
     move-result-object v3
 
@@ -157,7 +161,7 @@
 
     move-result-object v13
 
-    filled-new-array {v2, v6, v9, v2}, [I
+    filled-new-array {v2, v6, v12, v2}, [I
 
     move-result-object v14
 
@@ -165,13 +169,9 @@
 
     move-result-object v15
 
-    move-object v9, v10
-
-    move-object v10, v12
+    move-object v12, v1
 
     move-object v11, v3
-
-    move-object v12, v1
 
     filled-new-array/range {v7 .. v15}, [[I
 
@@ -249,12 +249,11 @@
 
     invoke-virtual {v1}, Lcom/google/zxing/oned/rss/Pair;->incrementCount()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-interface {p0, p1}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -651,12 +650,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1067,7 +1065,7 @@
 
     new-instance v1, Lcom/google/zxing/oned/rss/DataCharacter;
 
-    invoke-static {p0, p3, p2, p1}, LA/y3;->b(IIII)I
+    invoke-static {p0, p3, p2, p1}, LC/s2;->c(IIII)I
 
     move-result p0
 
@@ -1121,7 +1119,7 @@
 
     new-instance v1, Lcom/google/zxing/oned/rss/DataCharacter;
 
-    invoke-static {p2, p3, p0, p1}, LA/y3;->b(IIII)I
+    invoke-static {p2, p3, p0, p1}, LC/s2;->c(IIII)I
 
     move-result p0
 
@@ -1484,35 +1482,34 @@
 
     sub-int/2addr p1, v3
 
-    sub-int/2addr p1, p0
-
-    move v8, p1
+    sub-int p0, p1, p0
 
     move v7, p3
 
-    goto :goto_1
-
-    :cond_1
+    :goto_1
     move v8, p0
 
+    goto :goto_2
+
+    :cond_1
     move v7, v2
 
-    :goto_1
-    new-instance p0, Lcom/google/zxing/oned/rss/FinderPattern;
+    goto :goto_1
 
-    aget p1, p4, v3
+    :goto_2
+    new-instance v4, Lcom/google/zxing/oned/rss/FinderPattern;
 
-    filled-new-array {v2, p1}, [I
+    aget p0, p4, v3
+
+    filled-new-array {v2, p0}, [I
 
     move-result-object v6
-
-    move-object v4, p0
 
     move v9, p2
 
     invoke-direct/range {v4 .. v9}, Lcom/google/zxing/oned/rss/FinderPattern;-><init>(I[IIII)V
 
-    return-object p0
+    return-object v4
 .end method
 
 

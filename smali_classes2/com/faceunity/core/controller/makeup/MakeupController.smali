@@ -18,7 +18,7 @@
         "Lcom/faceunity/core/entity/FUBundleData;",
         "oldCombinedBundle",
         "newCombinedBundle",
-        "Lkf/A;",
+        "Lnf/x;",
         "updateCombinedBundle",
         "(ILcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/entity/FUBundleData;)V",
         "",
@@ -97,7 +97,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     if-eqz p2, :cond_1
@@ -110,7 +110,7 @@
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     if-eqz p3, :cond_2
@@ -154,6 +154,7 @@
     invoke-virtual {p0, p1, p2}, Lcom/faceunity/core/controller/BaseSingleController;->bindControllerItem(II)V
 
     :cond_4
+    :goto_0
     return-void
 .end method
 
@@ -184,9 +185,7 @@
 
     invoke-static {p6, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lcom/faceunity/core/controller/makeup/MakeupController$updateCombinedConfig$1;
-
-    move-object v1, v0
+    new-instance v1, Lcom/faceunity/core/controller/makeup/MakeupController$updateCombinedConfig$1;
 
     move-object v2, p0
 
@@ -194,13 +193,13 @@
 
     move-object v4, p4
 
-    move-object v5, p6
-
     move-object v6, p5
+
+    move-object v5, p6
 
     invoke-direct/range {v1 .. v6}, Lcom/faceunity/core/controller/makeup/MakeupController$updateCombinedConfig$1;-><init>(Lcom/faceunity/core/controller/makeup/MakeupController;Lcom/faceunity/core/entity/FUBundleData;Lcom/faceunity/core/entity/FUBundleData;Ljava/util/ArrayList;Ljava/util/LinkedHashMap;)V
 
-    invoke-virtual {p0, p1, p2, v0}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionBackground(JLzf/l;)V
+    invoke-virtual {v2, p1, p2, v1}, Lcom/faceunity/core/controller/BaseSingleController;->doControllerActionBackground(JLCf/l;)V
 
     return-void
 .end method

@@ -46,7 +46,7 @@
         "()Lokhttp3/MediaType;",
         "contentLength",
         "()J",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeTo",
         "(Lokio/BufferedSink;)V",
         "Ljava/util/List;",
@@ -232,13 +232,12 @@
 
     invoke-virtual {p1}, Lokio/Buffer;->clear()V
 
-    goto :goto_2
+    return-wide v0
 
     :cond_3
-    const-wide/16 v0, 0x0
+    const-wide/16 p0, 0x0
 
-    :goto_2
-    return-wide v0
+    return-wide p0
 .end method
 
 
@@ -375,7 +374,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

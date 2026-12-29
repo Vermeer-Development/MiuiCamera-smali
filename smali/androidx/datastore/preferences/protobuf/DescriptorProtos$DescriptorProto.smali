@@ -2008,7 +2008,7 @@
 
 # virtual methods
 .method public final dynamicMethod(Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$MethodToInvoke;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 19
+    .locals 20
 
     move-object/from16 v0, p0
 
@@ -2089,7 +2089,7 @@
     :goto_1
     monitor-exit v1
 
-    goto :goto_3
+    return-object v0
 
     :goto_2
     monitor-exit v1
@@ -2099,7 +2099,6 @@
     throw v0
 
     :cond_2
-    :goto_3
     return-object v0
 
     :pswitch_3
@@ -2108,43 +2107,43 @@
     return-object v0
 
     :pswitch_4
-    const-string v1, "bitField0_"
+    const-string v2, "bitField0_"
 
-    const-string v2, "name_"
+    const-string v3, "name_"
 
-    const-string v3, "field_"
+    const-string v4, "field_"
 
-    const-class v4, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldDescriptorProto;
+    const-class v5, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldDescriptorProto;
 
-    const-string v5, "nestedType_"
+    const-string v6, "nestedType_"
 
-    const-class v6, Landroidx/datastore/preferences/protobuf/DescriptorProtos$DescriptorProto;
+    const-class v7, Landroidx/datastore/preferences/protobuf/DescriptorProtos$DescriptorProto;
 
-    const-string v7, "enumType_"
+    const-string v8, "enumType_"
 
-    const-class v8, Landroidx/datastore/preferences/protobuf/DescriptorProtos$EnumDescriptorProto;
+    const-class v9, Landroidx/datastore/preferences/protobuf/DescriptorProtos$EnumDescriptorProto;
 
-    const-string v9, "extensionRange_"
+    const-string v10, "extensionRange_"
 
-    const-class v10, Landroidx/datastore/preferences/protobuf/DescriptorProtos$DescriptorProto$ExtensionRange;
+    const-class v11, Landroidx/datastore/preferences/protobuf/DescriptorProtos$DescriptorProto$ExtensionRange;
 
-    const-string v11, "extension_"
+    const-string v12, "extension_"
 
-    const-class v12, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldDescriptorProto;
+    const-class v13, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FieldDescriptorProto;
 
-    const-string v13, "options_"
+    const-string/jumbo v14, "options_"
 
-    const-string v14, "oneofDecl_"
+    const-string/jumbo v15, "oneofDecl_"
 
-    const-class v15, Landroidx/datastore/preferences/protobuf/DescriptorProtos$OneofDescriptorProto;
+    const-class v16, Landroidx/datastore/preferences/protobuf/DescriptorProtos$OneofDescriptorProto;
 
-    const-string/jumbo v16, "reservedRange_"
+    const-string/jumbo v17, "reservedRange_"
 
-    const-class v17, Landroidx/datastore/preferences/protobuf/DescriptorProtos$DescriptorProto$ReservedRange;
+    const-class v18, Landroidx/datastore/preferences/protobuf/DescriptorProtos$DescriptorProto$ReservedRange;
 
-    const-string/jumbo v18, "reservedName_"
+    const-string/jumbo v19, "reservedName_"
 
-    filled-new-array/range {v1 .. v18}, [Ljava/lang/Object;
+    filled-new-array/range {v2 .. v19}, [Ljava/lang/Object;
 
     move-result-object v0
 
@@ -2801,13 +2800,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public hasOptions()Z
@@ -2821,11 +2819,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

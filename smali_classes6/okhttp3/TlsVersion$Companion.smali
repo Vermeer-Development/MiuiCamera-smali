@@ -79,7 +79,7 @@
 
     packed-switch p0, :pswitch_data_0
 
-    goto :goto_1
+    goto :goto_0
 
     :pswitch_0
     const-string p0, "TLSv1.3"
@@ -92,7 +92,7 @@
 
     sget-object p0, Lokhttp3/TlsVersion;->TLS_1_3:Lokhttp3/TlsVersion;
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_1
     const-string p0, "TLSv1.2"
@@ -105,7 +105,7 @@
 
     sget-object p0, Lokhttp3/TlsVersion;->TLS_1_2:Lokhttp3/TlsVersion;
 
-    goto :goto_0
+    return-object p0
 
     :pswitch_2
     const-string p0, "TLSv1.1"
@@ -118,7 +118,7 @@
 
     sget-object p0, Lokhttp3/TlsVersion;->TLS_1_1:Lokhttp3/TlsVersion;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "TLSv1"
@@ -131,7 +131,7 @@
 
     sget-object p0, Lokhttp3/TlsVersion;->TLS_1_0:Lokhttp3/TlsVersion;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const-string p0, "SSLv3"
@@ -144,11 +144,10 @@
 
     sget-object p0, Lokhttp3/TlsVersion;->SSL_3_0:Lokhttp3/TlsVersion;
 
-    :goto_0
     return-object p0
 
     :cond_2
-    :goto_1
+    :goto_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
     const-string v0, "Unexpected TLS version: "

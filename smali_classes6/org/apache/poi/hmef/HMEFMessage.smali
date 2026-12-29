@@ -99,7 +99,7 @@
 
     const-string p1, "TNEF signature not detected in file, expected 574529400 but got "
 
-    invoke-static {v0, v1, p1}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p1}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -202,7 +202,7 @@
     :cond_3
     iget-object v2, p0, Lorg/apache/poi/hmef/HMEFMessage;->attachments:Ljava/util/List;
 
-    invoke-static {v1, v2}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, v2}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -221,7 +221,7 @@
 
     const-string p1, "Unhandled level "
 
-    invoke-static {p2, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

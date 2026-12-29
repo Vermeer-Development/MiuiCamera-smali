@@ -95,7 +95,7 @@
 
     iput-object p1, p0, Landroidx/core/os/LocaleListCompatWrapper;->mStringRepresentation:Ljava/lang/String;
 
-    goto :goto_1
+    return-void
 
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
@@ -164,7 +164,7 @@
 
     const-string v0, "] is null"
 
-    invoke-static {p1, v4, v0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, p1, v0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -189,7 +189,6 @@
 
     iput-object p1, p0, Landroidx/core/os/LocaleListCompatWrapper;->mStringRepresentation:Ljava/lang/String;
 
-    :goto_1
     return-void
 .end method
 
@@ -215,14 +214,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Landroidx/core/os/LocaleListCompatWrapper;->mList:[Ljava/util/Locale;
 
     aget-object p0, p0, p1
 
-    :goto_0
     return-object p0
 .end method
 
@@ -406,13 +404,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -501,7 +498,7 @@
     goto :goto_0
 
     :cond_3
-    move v1, v2
+    return v2
 
     :cond_4
     :goto_0
@@ -639,12 +636,11 @@
 
     aget-object p0, p0, p1
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -754,12 +750,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

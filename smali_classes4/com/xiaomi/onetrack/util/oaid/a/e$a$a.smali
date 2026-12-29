@@ -77,12 +77,12 @@
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
-    goto :goto_0
+    return-object p0
 
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_0
     move-exception p0
@@ -98,10 +98,9 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 
-    :goto_1
+    :goto_0
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V

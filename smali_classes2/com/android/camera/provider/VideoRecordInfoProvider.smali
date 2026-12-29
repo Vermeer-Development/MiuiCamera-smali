@@ -185,19 +185,17 @@
 
     invoke-direct {p1, p2}, Landroid/database/MatrixCursor;-><init>([Ljava/lang/String;)V
 
-    sget-object p2, LS3/g$a;->a:LS3/g;
+    sget-object p2, LU3/g$a;->a:LU3/g;
 
-    const-class p3, LV3/q1;
+    const-class p3, LX3/q1;
 
-    invoke-virtual {p2, p3}, LS3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
+    invoke-virtual {p2, p3}, LU3/g;->d(Ljava/lang/Class;)Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance p3, Lb4/a;
+    new-instance p3, LC3/l1;
 
-    const/4 p4, 0x0
-
-    invoke-direct {p3, p4, p0, p1}, Lb4/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p3, p0, p1}, LC3/l1;-><init>(Lcom/android/camera/provider/VideoRecordInfoProvider;Landroid/database/MatrixCursor;)V
 
     invoke-virtual {p2, p3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

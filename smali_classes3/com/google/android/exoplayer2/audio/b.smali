@@ -32,7 +32,7 @@
 
 # virtual methods
 .method public final run()V
-    .locals 4
+    .locals 1
 
     iget v0, p0, Lcom/google/android/exoplayer2/audio/b;->a:I
 
@@ -40,50 +40,12 @@
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/audio/b;->c:Ljava/lang/Object;
 
-    check-cast v0, Ltd/f;
-
-    iget-object v1, v0, Ltd/f;->h:Lcom/xiaomi/mimoji/gif/GifEditLayout;
-
-    invoke-static {v1}, LA/O2;->o(Landroid/view/View;)Z
-
-    move-result v1
+    check-cast v0, LX3/d;
 
     iget-boolean p0, p0, Lcom/google/android/exoplayer2/audio/b;->b:Z
 
-    const/4 v2, 0x0
+    invoke-static {v0, p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->vi(LX3/d;Z)V
 
-    if-nez v1, :cond_0
-
-    if-nez p0, :cond_0
-
-    iget-object v1, v0, Ltd/f;->h:Lcom/xiaomi/mimoji/gif/GifEditLayout;
-
-    const/4 v3, 0x1
-
-    invoke-static {v1, v3, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
-
-    :cond_0
-    iget-object v1, v0, Ltd/f;->h:Lcom/xiaomi/mimoji/gif/GifEditLayout;
-
-    xor-int/lit8 v3, p0, 0x1
-
-    invoke-virtual {v1, v3}, Lcom/xiaomi/mimoji/gif/GifEditLayout;->setIsAllowInput(Z)V
-
-    iget-object v1, v0, Ltd/f;->g:Landroid/widget/ProgressBar;
-
-    invoke-static {v1}, LA/O2;->o(Landroid/view/View;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_1
-
-    if-nez p0, :cond_1
-
-    iget-object p0, v0, Ltd/f;->g:Landroid/widget/ProgressBar;
-
-    invoke-static {p0, v2, v2}, LA/O2;->r(Landroid/view/View;ZZ)Z
-
-    :cond_1
     return-void
 
     :pswitch_0

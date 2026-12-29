@@ -1,58 +1,48 @@
-.class public final synthetic Lcom/android/camera/fragment/top/B;
-.super Ljava/lang/Object;
+.class public final Lcom/android/camera/fragment/top/B;
+.super Landroidx/recyclerview/widget/GridLayoutManager$SpanSizeLookup;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/top/FragmentTopMenu;
+.field public final synthetic a:I
 
-.field public final synthetic b:Lcom/android/camera/data/data/c;
-
-.field public final synthetic c:Lr2/f;
-
-.field public final synthetic d:I
-
-.field public final synthetic e:I
+.field public final synthetic b:Lcom/android/camera/fragment/top/FragmentTopMenu;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/fragment/top/FragmentTopMenu;Lcom/android/camera/data/data/c;Lr2/f;II)V
+.method public constructor <init>(Lcom/android/camera/fragment/top/FragmentTopMenu;I)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lcom/android/camera/fragment/top/B;->b:Lcom/android/camera/fragment/top/FragmentTopMenu;
 
-    iput-object p1, p0, Lcom/android/camera/fragment/top/B;->a:Lcom/android/camera/fragment/top/FragmentTopMenu;
+    iput p2, p0, Lcom/android/camera/fragment/top/B;->a:I
 
-    iput-object p2, p0, Lcom/android/camera/fragment/top/B;->b:Lcom/android/camera/data/data/c;
-
-    iput-object p3, p0, Lcom/android/camera/fragment/top/B;->c:Lr2/f;
-
-    iput p4, p0, Lcom/android/camera/fragment/top/B;->d:I
-
-    iput p5, p0, Lcom/android/camera/fragment/top/B;->e:I
+    invoke-direct {p0}, Landroidx/recyclerview/widget/GridLayoutManager$SpanSizeLookup;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 4
+.method public final getSpanSize(I)I
+    .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/fragment/top/B;->a:Lcom/android/camera/fragment/top/FragmentTopMenu;
+    iget-object v0, p0, Lcom/android/camera/fragment/top/B;->b:Lcom/android/camera/fragment/top/FragmentTopMenu;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/B;->b:Lcom/android/camera/data/data/c;
+    iget-object v0, v0, Lcom/android/camera/fragment/top/FragmentTopMenu;->e0:Lcom/android/camera/fragment/top/ExtraAdapter;
 
-    iget-object v2, p0, Lcom/android/camera/fragment/top/B;->c:Lr2/f;
+    invoke-virtual {v0, p1}, Lcom/android/camera/fragment/top/ExtraAdapter;->getItemViewType(I)I
 
-    iget v3, p0, Lcom/android/camera/fragment/top/B;->d:I
+    move-result p1
 
-    iget p0, p0, Lcom/android/camera/fragment/top/B;->e:I
+    const/4 v0, 0x1
 
-    invoke-virtual {v0, v1, v2, v3, p0}, Lcom/android/camera/fragment/top/FragmentTopMenu;->Df(Lcom/android/camera/data/data/c;Lr2/f;II)V
+    if-ne p1, v0, :cond_0
 
-    return-void
+    iget p0, p0, Lcom/android/camera/fragment/top/B;->a:I
+
+    return p0
+
+    :cond_0
+    return v0
 .end method

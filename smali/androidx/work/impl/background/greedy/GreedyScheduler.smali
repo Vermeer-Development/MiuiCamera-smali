@@ -36,7 +36,7 @@
         value = {
             "Ljava/util/Map<",
             "Landroidx/work/impl/model/WorkGenerationalId;",
-            "LSg/n0;",
+            "LVg/l0;",
             ">;"
         }
     .end annotation
@@ -240,7 +240,7 @@
 
     move-result-object p0
 
-    check-cast p0, LSg/n0;
+    check-cast p0, LVg/l0;
 
     monitor-exit v0
     :try_end_0
@@ -270,7 +270,7 @@
 
     const/4 p1, 0x0
 
-    invoke-interface {p0, p1}, LSg/n0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {p0, p1}, LVg/l0;->a(Ljava/util/concurrent/CancellationException;)V
 
     :cond_0
     return-void
@@ -547,7 +547,7 @@
 
     invoke-interface {p0, p1}, Landroidx/work/impl/WorkLauncher;->startWork(Landroidx/work/impl/StartStopToken;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Landroidx/work/Logger;->get()Landroidx/work/Logger;
@@ -593,7 +593,6 @@
     invoke-interface {p0, p1, p2}, Landroidx/work/impl/WorkLauncher;->stopWorkWithReason(Landroidx/work/impl/StartStopToken;I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -632,7 +631,7 @@
 
     monitor-exit p2
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -644,7 +643,6 @@
     throw p0
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -969,11 +967,11 @@
 
     iget-object v4, p0, Landroidx/work/impl/background/greedy/GreedyScheduler;->mTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
 
-    invoke-interface {v4}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LSg/B;
+    invoke-interface {v4}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LVg/B;
 
     move-result-object v4
 
-    invoke-static {v3, v1, v4, p0}, Landroidx/work/impl/constraints/WorkConstraintsTrackerKt;->listen(Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;LSg/B;Landroidx/work/impl/constraints/OnConstraintsStateChangedListener;)LSg/n0;
+    invoke-static {v3, v1, v4, p0}, Landroidx/work/impl/constraints/WorkConstraintsTrackerKt;->listen(Landroidx/work/impl/constraints/WorkConstraintsTracker;Landroidx/work/impl/model/WorkSpec;LVg/B;Landroidx/work/impl/constraints/OnConstraintsStateChangedListener;)LVg/l0;
 
     move-result-object v1
 

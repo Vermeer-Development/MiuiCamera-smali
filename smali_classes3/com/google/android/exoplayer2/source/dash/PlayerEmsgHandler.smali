@@ -201,7 +201,7 @@
 
     invoke-virtual {p0, p3, p1}, Ljava/util/TreeMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
@@ -225,7 +225,6 @@
     invoke-virtual {p0, p3, p1}, Ljava/util/TreeMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -267,12 +266,11 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

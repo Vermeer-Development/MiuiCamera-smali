@@ -56,19 +56,13 @@
 .end method
 
 .method private static synthetic lambda$bandwidthSample$0(Lcom/google/android/exoplayer2/upstream/BandwidthMeter$EventListener$EventDispatcher$HandlerAndListener;IJJ)V
-    .locals 6
+    .locals 0
 
     invoke-static {p0}, Lcom/google/android/exoplayer2/upstream/BandwidthMeter$EventListener$EventDispatcher$HandlerAndListener;->access$000(Lcom/google/android/exoplayer2/upstream/BandwidthMeter$EventListener$EventDispatcher$HandlerAndListener;)Lcom/google/android/exoplayer2/upstream/BandwidthMeter$EventListener;
 
-    move-result-object v0
+    move-result-object p0
 
-    move v1, p1
-
-    move-wide v2, p2
-
-    move-wide v4, p4
-
-    invoke-interface/range {v0 .. v5}, Lcom/google/android/exoplayer2/upstream/BandwidthMeter$EventListener;->onBandwidthSample(IJJ)V
+    invoke-interface/range {p0 .. p5}, Lcom/google/android/exoplayer2/upstream/BandwidthMeter$EventListener;->onBandwidthSample(IJJ)V
 
     return-void
 .end method
@@ -96,7 +90,7 @@
 .end method
 
 .method public bandwidthSample(IJJ)V
-    .locals 9
+    .locals 8
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/upstream/BandwidthMeter$EventListener$EventDispatcher;->listeners:Ljava/util/concurrent/CopyOnWriteArrayList;
 
@@ -104,7 +98,6 @@
 
     move-result-object p0
 
-    :cond_0
     :goto_0
     invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
@@ -130,9 +123,7 @@
 
     move-result-object v0
 
-    new-instance v8, Lcom/google/android/exoplayer2/upstream/a;
-
-    move-object v1, v8
+    new-instance v1, Lcom/google/android/exoplayer2/upstream/a;
 
     move v3, p1
 
@@ -142,7 +133,23 @@
 
     invoke-direct/range {v1 .. v7}, Lcom/google/android/exoplayer2/upstream/a;-><init>(Lcom/google/android/exoplayer2/upstream/BandwidthMeter$EventListener$EventDispatcher$HandlerAndListener;IJJ)V
 
-    invoke-virtual {v0, v8}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    goto :goto_1
+
+    :cond_0
+    move v3, p1
+
+    move-wide v4, p2
+
+    move-wide v6, p4
+
+    :goto_1
+    move p1, v3
+
+    move-wide p2, v4
+
+    move-wide p4, v6
 
     goto :goto_0
 

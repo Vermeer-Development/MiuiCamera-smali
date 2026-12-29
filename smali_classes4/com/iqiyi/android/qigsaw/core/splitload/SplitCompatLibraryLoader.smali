@@ -44,7 +44,7 @@
 
     if-nez v1, :cond_0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     :try_start_0
@@ -52,7 +52,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception v1
@@ -77,11 +77,10 @@
 
     invoke-static {p0, p1}, Lcom/iqiyi/android/qigsaw/core/splitload/SplitCompatLibraryLoader$V23;->access$100(Ljava/lang/ClassLoader;Ljava/io/File;)V
 
-    :goto_0
     return-void
 
     :cond_1
-    :goto_1
+    :goto_0
     const-string p0, "load, folder %s is illegal"
 
     filled-new-array {p1}, [Ljava/lang/Object;

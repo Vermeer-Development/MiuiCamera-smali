@@ -67,7 +67,7 @@
 
 # direct methods
 .method public constructor <init>(JJJZJJJJLcom/google/android/exoplayer2/source/dash/manifest/ProgramInformation;Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;Landroid/net/Uri;Ljava/util/List;)V
-    .locals 3
+    .locals 0
     .param p16    # Lcom/google/android/exoplayer2/source/dash/manifest/ProgramInformation;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
@@ -97,71 +97,51 @@
         }
     .end annotation
 
-    move-object v0, p0
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-wide v1, p1
+    iput-wide p1, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->availabilityStartTimeMs:J
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->availabilityStartTimeMs:J
+    iput-wide p3, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->durationMs:J
 
-    move-wide v1, p3
+    iput-wide p5, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->minBufferTimeMs:J
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->durationMs:J
+    iput-boolean p7, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->dynamic:Z
 
-    move-wide v1, p5
+    iput-wide p8, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->minUpdatePeriodMs:J
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->minBufferTimeMs:J
+    iput-wide p10, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->timeShiftBufferDepthMs:J
 
-    move v1, p7
+    iput-wide p12, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->suggestedPresentationDelayMs:J
 
-    iput-boolean v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->dynamic:Z
+    iput-wide p14, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->publishTimeMs:J
 
-    move-wide v1, p8
+    move-object/from16 p1, p16
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->minUpdatePeriodMs:J
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->programInformation:Lcom/google/android/exoplayer2/source/dash/manifest/ProgramInformation;
 
-    move-wide v1, p10
+    move-object/from16 p1, p17
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->timeShiftBufferDepthMs:J
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->utcTiming:Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;
 
-    move-wide v1, p12
+    move-object/from16 p1, p19
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->suggestedPresentationDelayMs:J
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->location:Landroid/net/Uri;
 
-    move-wide/from16 v1, p14
+    move-object/from16 p1, p18
 
-    iput-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->publishTimeMs:J
-
-    move-object/from16 v1, p16
-
-    iput-object v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->programInformation:Lcom/google/android/exoplayer2/source/dash/manifest/ProgramInformation;
-
-    move-object/from16 v1, p17
-
-    iput-object v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->utcTiming:Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;
-
-    move-object/from16 v1, p19
-
-    iput-object v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->location:Landroid/net/Uri;
-
-    move-object/from16 v1, p18
-
-    iput-object v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->serviceDescription:Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->serviceDescription:Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;
 
     if-nez p20, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object v1
+    sget-object p1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     goto :goto_0
 
     :cond_0
-    move-object/from16 v1, p20
+    move-object/from16 p1, p20
 
     :goto_0
-    iput-object v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->periods:Ljava/util/List;
+    iput-object p1, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->periods:Ljava/util/List;
 
     return-void
 .end method
@@ -236,7 +216,7 @@
     if-eq v6, v3, :cond_1
 
     :cond_2
-    new-instance v3, Lcom/google/android/exoplayer2/source/dash/manifest/AdaptationSet;
+    new-instance v6, Lcom/google/android/exoplayer2/source/dash/manifest/AdaptationSet;
 
     iget v7, v4, Lcom/google/android/exoplayer2/source/dash/manifest/AdaptationSet;->id:I
 
@@ -248,11 +228,9 @@
 
     iget-object v12, v4, Lcom/google/android/exoplayer2/source/dash/manifest/AdaptationSet;->supplementalProperties:Ljava/util/List;
 
-    move-object v6, v3
-
     invoke-direct/range {v6 .. v12}, Lcom/google/android/exoplayer2/source/dash/manifest/AdaptationSet;-><init>(IILjava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;)V
 
-    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     iget v3, v0, Lcom/google/android/exoplayer2/offline/StreamKey;->periodIndex:I
 
@@ -309,7 +287,7 @@
 
     .line 6
     :goto_0
-    invoke-virtual/range {p0 .. p0}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriodCount()I
+    invoke-virtual {v0}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->getPeriodCount()I
 
     move-result v6
 
@@ -356,7 +334,7 @@
     move-result-object v12
 
     .line 12
-    new-instance v7, Lcom/google/android/exoplayer2/source/dash/manifest/Period;
+    new-instance v8, Lcom/google/android/exoplayer2/source/dash/manifest/Period;
 
     iget-object v9, v6, Lcom/google/android/exoplayer2/source/dash/manifest/Period;->id:Ljava/lang/String;
 
@@ -366,12 +344,10 @@
 
     iget-object v13, v6, Lcom/google/android/exoplayer2/source/dash/manifest/Period;->eventStreams:Ljava/util/List;
 
-    move-object v8, v7
-
     invoke-direct/range {v8 .. v13}, Lcom/google/android/exoplayer2/source/dash/manifest/Period;-><init>(Ljava/lang/String;JLjava/util/List;Ljava/util/List;)V
 
     .line 13
-    invoke-virtual {v2, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v2, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_1
     :goto_1
@@ -387,15 +363,11 @@
 
     if-eqz v1, :cond_3
 
-    sub-long/2addr v5, v3
-
-    move-wide v7, v5
+    sub-long v7, v5, v3
 
     .line 15
     :cond_3
-    new-instance v1, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
-
-    move-object v4, v1
+    new-instance v4, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;
 
     iget-wide v5, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->availabilityStartTimeMs:J
 
@@ -407,39 +379,35 @@
 
     iget-wide v14, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->timeShiftBufferDepthMs:J
 
-    move-object/from16 p1, v4
+    move-object/from16 v24, v2
 
-    iget-wide v3, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->suggestedPresentationDelayMs:J
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->suggestedPresentationDelayMs:J
 
-    move-wide/from16 v16, v3
+    move-wide/from16 v16, v1
 
-    iget-wide v3, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->publishTimeMs:J
-
-    move-wide/from16 v18, v3
+    iget-wide v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->publishTimeMs:J
 
     iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->programInformation:Lcom/google/android/exoplayer2/source/dash/manifest/ProgramInformation;
 
-    move-object/from16 v20, v3
+    move-wide/from16 v18, v1
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->utcTiming:Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;
+    iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->utcTiming:Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;
 
-    move-object/from16 v21, v3
-
-    iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->serviceDescription:Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;
-
-    move-object/from16 v22, v3
+    iget-object v2, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->serviceDescription:Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;
 
     iget-object v0, v0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->location:Landroid/net/Uri;
 
     move-object/from16 v23, v0
 
-    move-object/from16 v24, v2
+    move-object/from16 v21, v1
 
-    move-object/from16 v4, p1
+    move-object/from16 v22, v2
+
+    move-object/from16 v20, v3
 
     invoke-direct/range {v4 .. v24}, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;-><init>(JJJZJJJJLcom/google/android/exoplayer2/source/dash/manifest/ProgramInformation;Lcom/google/android/exoplayer2/source/dash/manifest/UtcTimingElement;Lcom/google/android/exoplayer2/source/dash/manifest/ServiceDescriptionElement;Landroid/net/Uri;Ljava/util/List;)V
 
-    return-object v1
+    return-object v4
 .end method
 
 .method public bridge synthetic copy(Ljava/util/List;)Ljava/lang/Object;
@@ -500,7 +468,7 @@
 
     if-nez v4, :cond_0
 
-    goto :goto_1
+    return-wide v2
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->periods:Ljava/util/List;
@@ -514,9 +482,9 @@
     iget-wide p0, p0, Lcom/google/android/exoplayer2/source/dash/manifest/Period;->startMs:J
 
     :goto_0
-    sub-long v2, v0, p0
+    sub-long/2addr v0, p0
 
-    goto :goto_1
+    return-wide v0
 
     :cond_1
     iget-object v0, p0, Lcom/google/android/exoplayer2/source/dash/manifest/DashManifest;->periods:Ljava/util/List;
@@ -542,9 +510,6 @@
     iget-wide p0, p0, Lcom/google/android/exoplayer2/source/dash/manifest/Period;->startMs:J
 
     goto :goto_0
-
-    :goto_1
-    return-wide v2
 .end method
 
 .method public final getPeriodDurationUs(I)J

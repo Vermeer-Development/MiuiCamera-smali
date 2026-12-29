@@ -2,238 +2,865 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LEe/a;
-
-
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LEe/b$a;
-    }
-.end annotation
-
 
 # instance fields
-.field public final a:Ljava/nio/channels/FileChannel;
+.field public a:Z
+
+.field public b:Z
+
+.field public c:LBe/b;
+
+.field public d:J
+
+.field public final e:Lye/a;
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 .end field
 
-.field public final b:Landroid/os/ParcelFileDescriptor;
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-.end field
-
-.field public final c:Ljava/io/BufferedOutputStream;
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-.end field
-
-.field public final d:Ljava/io/FileOutputStream;
+.field public final f:LAe/c;
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 .end field
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Landroid/net/Uri;I)V
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/FileNotFoundException;
-        }
-    .end annotation
+.method public constructor <init>(Lye/a;LAe/c;)V
+    .locals 0
+    .param p1    # Lye/a;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .param p2    # LAe/c;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {p1}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+    iput-object p1, p0, LEe/b;->e:Lye/a;
 
-    move-result-object p1
-
-    const-string v0, "rw"
-
-    invoke-virtual {p1, p2, v0}, Landroid/content/ContentResolver;->openFileDescriptor(Landroid/net/Uri;Ljava/lang/String;)Landroid/os/ParcelFileDescriptor;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_0
-
-    iput-object p1, p0, LEe/b;->b:Landroid/os/ParcelFileDescriptor;
-
-    new-instance p2, Ljava/io/FileOutputStream;
-
-    invoke-virtual {p1}, Landroid/os/ParcelFileDescriptor;->getFileDescriptor()Ljava/io/FileDescriptor;
-
-    move-result-object p1
-
-    invoke-direct {p2, p1}, Ljava/io/FileOutputStream;-><init>(Ljava/io/FileDescriptor;)V
-
-    iput-object p2, p0, LEe/b;->d:Ljava/io/FileOutputStream;
-
-    invoke-virtual {p2}, Ljava/io/FileOutputStream;->getChannel()Ljava/nio/channels/FileChannel;
-
-    move-result-object p1
-
-    iput-object p1, p0, LEe/b;->a:Ljava/nio/channels/FileChannel;
-
-    new-instance p1, Ljava/io/BufferedOutputStream;
-
-    invoke-direct {p1, p2, p3}, Ljava/io/BufferedOutputStream;-><init>(Ljava/io/OutputStream;I)V
-
-    iput-object p1, p0, LEe/b;->c:Ljava/io/BufferedOutputStream;
+    iput-object p2, p0, LEe/b;->f:LAe/c;
 
     return-void
-
-    :cond_0
-    new-instance p0, Ljava/io/FileNotFoundException;
-
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    const-string p3, "result of "
-
-    invoke-direct {p1, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string p2, " is null!"
-
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-direct {p0, p1}, Ljava/io/FileNotFoundException;-><init>(Ljava/lang/String;)V
-
-    throw p0
 .end method
 
 
 # virtual methods
-.method public final a([BI)V
-    .locals 1
+.method public final a()V
+    .locals 18
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
         }
     .end annotation
 
-    iget-object p0, p0, LEe/b;->c:Ljava/io/BufferedOutputStream;
+    move-object/from16 v0, p0
 
-    const/4 v0, 0x0
+    invoke-static {}, Lye/b;->a()Lye/b;
 
-    invoke-virtual {p0, p1, v0, p2}, Ljava/io/BufferedOutputStream;->write([BII)V
+    move-result-object v1
 
-    return-void
-.end method
+    iget-object v1, v1, Lye/b;->g:LEe/g;
 
-.method public final b()V
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
+    new-instance v2, LEe/c;
 
-    iget-object v0, p0, LEe/b;->c:Ljava/io/BufferedOutputStream;
+    iget-object v3, v0, LEe/b;->e:Lye/a;
 
-    invoke-virtual {v0}, Ljava/io/BufferedOutputStream;->flush()V
+    iget-object v4, v0, LEe/b;->f:LAe/c;
 
-    iget-object p0, p0, LEe/b;->b:Landroid/os/ParcelFileDescriptor;
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {p0}, Landroid/os/ParcelFileDescriptor;->getFileDescriptor()Ljava/io/FileDescriptor;
+    const-string v5, "Content-Range"
 
-    move-result-object p0
+    invoke-static {}, Lye/b;->a()Lye/b;
 
-    invoke-virtual {p0}, Ljava/io/FileDescriptor;->sync()V
+    move-result-object v6
 
-    return-void
-.end method
+    iget-object v6, v6, Lye/b;->g:LEe/g;
 
-.method public final c(J)V
-    .locals 3
+    invoke-virtual {v6, v3}, LEe/g;->c(Lye/a;)V
 
-    iget-object p0, p0, LEe/b;->b:Landroid/os/ParcelFileDescriptor;
+    invoke-static {}, Lye/b;->a()Lye/b;
+
+    move-result-object v6
+
+    iget-object v6, v6, Lye/b;->g:LEe/g;
+
+    invoke-virtual {v6}, LEe/g;->b()V
+
+    invoke-static {}, Lye/b;->a()Lye/b;
+
+    move-result-object v6
+
+    iget-object v6, v6, Lye/b;->d:Lcom/xiaomi/okdownload/core/connection/a$b;
+
+    iget-object v7, v3, Lye/a;->c:Ljava/lang/String;
+
+    invoke-interface {v6, v7}, Lcom/xiaomi/okdownload/core/connection/a$b;->a(Ljava/lang/String;)Lcom/xiaomi/okdownload/core/connection/a;
+
+    move-result-object v6
 
     :try_start_0
-    invoke-virtual {p0}, Landroid/os/ParcelFileDescriptor;->getFileDescriptor()Ljava/io/FileDescriptor;
+    iget-object v7, v4, LAe/c;->c:Ljava/lang/String;
 
-    move-result-object v0
+    invoke-static {v7}, Lze/d;->b(Ljava/lang/CharSequence;)Z
 
-    const-wide/16 v1, 0x0
+    move-result v7
 
-    invoke-static {v0, v1, v2, p1, p2}, Landroid/system/Os;->posix_fallocate(Ljava/io/FileDescriptor;JJ)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    if-nez v7, :cond_0
+
+    const-string v7, "If-Match"
+
+    iget-object v4, v4, LAe/c;->c:Ljava/lang/String;
+
+    invoke-interface {v6, v7, v4}, Lcom/xiaomi/okdownload/core/connection/a;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
     :catchall_0
     move-exception v0
 
-    instance-of v1, v0, Landroid/system/ErrnoException;
-
-    if-eqz v1, :cond_1
-
-    check-cast v0, Landroid/system/ErrnoException;
-
-    iget v0, v0, Landroid/system/ErrnoException;->errno:I
-
-    sget v1, Landroid/system/OsConstants;->ENOSYS:I
-
-    if-eq v0, v1, :cond_0
-
-    sget v1, Landroid/system/OsConstants;->ENOTSUP:I
-
-    if-ne v0, v1, :cond_2
+    goto/16 :goto_14
 
     :cond_0
+    :goto_0
+    const-string v4, "Range"
+
+    const-string v7, "bytes=0-0"
+
+    invoke-interface {v6, v4, v7}, Lcom/xiaomi/okdownload/core/connection/a;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-static {}, Lye/b;->a()Lye/b;
+
+    move-result-object v4
+
+    iget-object v4, v4, Lye/b;->b:LDe/b;
+
+    iget-object v4, v4, LDe/b;->a:LDe/b$a;
+
+    invoke-interface {v6}, Lcom/xiaomi/okdownload/core/connection/a;->b()Ljava/util/Map;
+
+    move-result-object v7
+
+    invoke-virtual {v4, v3, v7}, LDe/b$a;->b(Lye/a;Ljava/util/Map;)V
+
+    invoke-interface {v6}, Lcom/xiaomi/okdownload/core/connection/a;->execute()Lcom/xiaomi/okdownload/core/connection/a$a;
+
+    move-result-object v7
+
+    invoke-interface {v7}, Lcom/xiaomi/okdownload/core/connection/a$a;->e()Ljava/lang/String;
+
+    move-result-object v8
+
+    iput-object v8, v3, Lye/a;->t:Ljava/lang/String;
+
+    invoke-interface {v7}, Lcom/xiaomi/okdownload/core/connection/a$a;->getResponseCode()I
+
+    move-result v8
+
+    iput v8, v2, LEe/c;->e:I
+
+    invoke-interface {v7}, Lcom/xiaomi/okdownload/core/connection/a$a;->getResponseCode()I
+
+    move-result v8
+
+    const/16 v9, 0xce
+
+    const/4 v10, 0x1
+
+    if-ne v8, v9, :cond_1
+
+    move v8, v10
+
+    goto :goto_1
+
+    :cond_1
+    const-string v8, "Accept-Ranges"
+
+    invoke-interface {v7, v8}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const-string v11, "bytes"
+
+    invoke-virtual {v11, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    :goto_1
+    iput-boolean v8, v2, LEe/c;->a:Z
+
+    invoke-interface {v7, v5}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const-wide/16 v11, -0x1
+
+    const/4 v13, 0x2
+
+    if-nez v8, :cond_3
+
+    :catch_0
+    :cond_2
+    move-wide v14, v11
+
+    goto :goto_2
+
+    :cond_3
+    const-string v14, "/"
+
+    invoke-virtual {v8, v14}, Ljava/lang/String;->split(Ljava/lang/String;)[Ljava/lang/String;
+
+    move-result-object v8
+
+    array-length v14, v8
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    if-lt v14, v13, :cond_2
+
     :try_start_1
-    invoke-virtual {p0}, Landroid/os/ParcelFileDescriptor;->getFileDescriptor()Ljava/io/FileDescriptor;
+    aget-object v8, v8, v10
+
+    invoke-static {v8}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v14
+    :try_end_1
+    .catch Ljava/lang/NumberFormatException; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    :goto_2
+    cmp-long v8, v14, v11
+
+    move-wide/from16 v16, v11
+
+    const-string v11, "Transfer-Encoding"
+
+    if-eqz v8, :cond_4
+
+    goto :goto_3
+
+    :cond_4
+    :try_start_2
+    invoke-interface {v7, v11}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    if-eqz v8, :cond_5
+
+    const-string v12, "chunked"
+
+    invoke-virtual {v8, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v8
+
+    :cond_5
+    move-wide/from16 v14, v16
+
+    :goto_3
+    iput-wide v14, v2, LEe/c;->b:J
+
+    const-string v8, "Etag"
+
+    invoke-interface {v7, v8}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    iput-object v8, v2, LEe/c;->c:Ljava/lang/String;
+
+    invoke-static {v7}, LEe/c;->a(Lcom/xiaomi/okdownload/core/connection/a$a;)Ljava/lang/String;
+
+    move-result-object v8
+
+    iput-object v8, v2, LEe/c;->d:Ljava/lang/String;
+
+    invoke-interface {v7}, Lcom/xiaomi/okdownload/core/connection/a$a;->c()Ljava/util/Map;
+
+    move-result-object v8
+
+    if-nez v8, :cond_6
+
+    new-instance v8, Ljava/util/HashMap;
+
+    invoke-direct {v8}, Ljava/util/HashMap;-><init>()V
+
+    :cond_6
+    iget v12, v2, LEe/c;->e:I
+
+    invoke-virtual {v4, v3, v12, v8}, LDe/b$a;->a(Lye/a;ILjava/util/Map;)V
+
+    iget-wide v14, v2, LEe/c;->b:J
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    cmp-long v4, v14, v16
+
+    const-string v8, "Content-Length"
+
+    if-eqz v4, :cond_8
+
+    :cond_7
+    :goto_4
+    const/4 v4, 0x0
+
+    goto :goto_6
+
+    :cond_8
+    :try_start_3
+    invoke-interface {v7, v5}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_9
+
+    invoke-virtual {v4}, Ljava/lang/String;->length()I
+
+    move-result v4
+
+    if-lez v4, :cond_9
+
+    goto :goto_4
+
+    :cond_9
+    invoke-interface {v7, v11}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_a
+
+    const-string v5, "chunked"
+
+    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_a
+
+    move v4, v10
+
+    goto :goto_5
+
+    :cond_a
+    const/4 v4, 0x0
+
+    :goto_5
+    if-eqz v4, :cond_b
+
+    goto :goto_4
+
+    :cond_b
+    invoke-interface {v7, v8}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_7
+
+    invoke-virtual {v4}, Ljava/lang/String;->length()I
+
+    move-result v4
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    if-gtz v4, :cond_c
+
+    goto :goto_4
+
+    :cond_c
+    move v4, v10
+
+    :goto_6
+    invoke-interface {v6}, Lcom/xiaomi/okdownload/core/connection/a;->release()V
+
+    if-eqz v4, :cond_e
+
+    invoke-static {}, Lye/b;->a()Lye/b;
+
+    move-result-object v4
+
+    iget-object v4, v4, Lye/b;->d:Lcom/xiaomi/okdownload/core/connection/a$b;
+
+    iget-object v5, v3, Lye/a;->c:Ljava/lang/String;
+
+    invoke-interface {v4, v5}, Lcom/xiaomi/okdownload/core/connection/a$b;->a(Ljava/lang/String;)Lcom/xiaomi/okdownload/core/connection/a;
+
+    move-result-object v4
+
+    invoke-static {}, Lye/b;->a()Lye/b;
+
+    move-result-object v5
+
+    iget-object v5, v5, Lye/b;->b:LDe/b;
+
+    iget-object v5, v5, LDe/b;->a:LDe/b$a;
+
+    :try_start_4
+    invoke-interface {v4}, Lcom/xiaomi/okdownload/core/connection/a;->a()Z
+
+    invoke-interface {v4}, Lcom/xiaomi/okdownload/core/connection/a;->b()Ljava/util/Map;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v3, v6}, LDe/b$a;->b(Lye/a;Ljava/util/Map;)V
+
+    invoke-interface {v4}, Lcom/xiaomi/okdownload/core/connection/a;->execute()Lcom/xiaomi/okdownload/core/connection/a$a;
+
+    move-result-object v6
+
+    invoke-interface {v6}, Lcom/xiaomi/okdownload/core/connection/a$a;->getResponseCode()I
+
+    move-result v7
+
+    invoke-interface {v6}, Lcom/xiaomi/okdownload/core/connection/a$a;->c()Ljava/util/Map;
+
+    move-result-object v11
+
+    invoke-virtual {v5, v3, v7, v11}, LDe/b$a;->a(Lye/a;ILjava/util/Map;)V
+
+    invoke-interface {v6, v8}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    if-nez v3, :cond_d
+
+    :catch_1
+    move-wide/from16 v5, v16
+
+    goto :goto_7
+
+    :cond_d
+    :try_start_5
+    invoke-static {v3}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v5
+    :try_end_5
+    .catch Ljava/lang/NumberFormatException; {:try_start_5 .. :try_end_5} :catch_1
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
+
+    :goto_7
+    :try_start_6
+    iput-wide v5, v2, LEe/c;->b:J
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+
+    invoke-interface {v4}, Lcom/xiaomi/okdownload/core/connection/a;->release()V
+
+    goto :goto_8
+
+    :catchall_1
+    move-exception v0
+
+    invoke-interface {v4}, Lcom/xiaomi/okdownload/core/connection/a;->release()V
+
+    throw v0
+
+    :cond_e
+    :goto_8
+    iget-boolean v3, v2, LEe/c;->a:Z
+
+    iget-wide v4, v2, LEe/c;->b:J
+
+    cmp-long v6, v4, v16
+
+    if-nez v6, :cond_f
+
+    move v6, v10
+
+    goto :goto_9
+
+    :cond_f
+    const/4 v6, 0x0
+
+    :goto_9
+    iget-object v7, v2, LEe/c;->c:Ljava/lang/String;
+
+    iget-object v8, v2, LEe/c;->d:Ljava/lang/String;
+
+    iget v2, v2, LEe/c;->e:I
+
+    iget-object v11, v0, LEe/b;->e:Lye/a;
+
+    iget-object v14, v0, LEe/b;->f:LAe/c;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget-object v1, v11, Lye/a;->p:LEe/g$a;
+
+    iget-object v1, v1, LEe/g$a;->a:Ljava/lang/String;
+
+    invoke-static {v1}, Lze/d;->b(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_18
+
+    invoke-static {v8}, Lze/d;->b(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_16
+
+    iget-object v1, v11, Lye/a;->c:Ljava/lang/String;
+
+    sget-object v8, LEe/g;->c:Ljava/util/regex/Pattern;
+
+    invoke-virtual {v8, v1}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object v8
+
+    const/4 v15, 0x0
+
+    move-object/from16 v16, v15
+
+    :goto_a
+    invoke-virtual {v8}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v17
+
+    if-eqz v17, :cond_10
+
+    invoke-virtual {v8, v10}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v16
+
+    goto :goto_a
+
+    :cond_10
+    invoke-static/range {v16 .. v16}, Lze/d;->b(Ljava/lang/CharSequence;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_14
+
+    :try_start_7
+    const-string v8, "MD5"
+
+    invoke-static {v8}, Ljava/security/MessageDigest;->getInstance(Ljava/lang/String;)Ljava/security/MessageDigest;
+
+    move-result-object v8
+
+    const-string v10, "UTF-8"
+
+    invoke-virtual {v1, v10}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
+
+    move-result-object v1
+
+    invoke-virtual {v8, v1}, Ljava/security/MessageDigest;->digest([B)[B
+
+    move-result-object v1
+    :try_end_7
+    .catch Ljava/security/NoSuchAlgorithmException; {:try_start_7 .. :try_end_7} :catch_2
+    .catch Ljava/io/UnsupportedEncodingException; {:try_start_7 .. :try_end_7} :catch_2
+
+    goto :goto_b
+
+    :catch_2
+    move-object v1, v15
+
+    :goto_b
+    if-eqz v1, :cond_13
+
+    new-instance v8, Ljava/lang/StringBuilder;
+
+    array-length v10, v1
+
+    mul-int/2addr v10, v13
+
+    invoke-direct {v8, v10}, Ljava/lang/StringBuilder;-><init>(I)V
+
+    array-length v10, v1
+
+    const/4 v13, 0x0
+
+    :goto_c
+    if-ge v13, v10, :cond_12
+
+    aget-byte v15, v1, v13
+
+    and-int/lit16 v15, v15, 0xff
+
+    const/16 v12, 0x10
+
+    if-ge v15, v12, :cond_11
+
+    const/16 v12, 0x30
+
+    invoke-virtual {v8, v12}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    :cond_11
+    invoke-static {v15}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+
+    move-result-object v12
+
+    invoke-virtual {v8, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    add-int/lit8 v13, v13, 0x1
+
+    goto :goto_c
+
+    :cond_12
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v15
+
+    :cond_13
+    move-object v8, v15
+
+    goto :goto_d
+
+    :cond_14
+    move-object/from16 v8, v16
+
+    :goto_d
+    if-eqz v8, :cond_15
+
+    goto :goto_e
+
+    :cond_15
+    new-instance v0, Ljava/io/IOException;
+
+    const-string v1, "Can\'t find valid filename."
+
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_16
+    :goto_e
+    iget-object v1, v11, Lye/a;->p:LEe/g$a;
+
+    iget-object v1, v1, LEe/g$a;->a:Ljava/lang/String;
+
+    invoke-static {v1}, Lze/d;->b(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_18
+
+    monitor-enter v11
+
+    :try_start_8
+    iget-object v1, v11, Lye/a;->p:LEe/g$a;
+
+    iget-object v1, v1, LEe/g$a;->a:Ljava/lang/String;
+
+    invoke-static {v1}, Lze/d;->b(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_17
+
+    iget-object v1, v11, Lye/a;->p:LEe/g$a;
+
+    iput-object v8, v1, LEe/g$a;->a:Ljava/lang/String;
+
+    iget-object v1, v14, LAe/c;->f:LEe/g$a;
+
+    iput-object v8, v1, LEe/g$a;->a:Ljava/lang/String;
+
+    :cond_17
+    monitor-exit v11
+
+    goto :goto_f
+
+    :catchall_2
+    move-exception v0
+
+    monitor-exit v11
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_2
+
+    throw v0
+
+    :cond_18
+    :goto_f
+    iget-object v1, v0, LEe/b;->f:LAe/c;
+
+    iput-boolean v6, v1, LAe/c;->i:Z
+
+    iput-object v7, v1, LAe/c;->c:Ljava/lang/String;
+
+    invoke-static {}, Lye/b;->a()Lye/b;
+
+    move-result-object v1
+
+    iget-object v1, v1, Lye/b;->a:LDe/e;
+
+    iget-object v6, v0, LEe/b;->e:Lye/a;
+
+    invoke-virtual {v1, v6}, LDe/e;->g(Lye/a;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_20
+
+    iget-object v1, v0, LEe/b;->f:LAe/c;
+
+    invoke-virtual {v1}, LAe/c;->e()J
+
+    move-result-wide v10
+
+    const-wide/16 v12, 0x0
+
+    cmp-long v1, v10, v12
+
+    if-eqz v1, :cond_19
+
+    const/4 v1, 0x1
+
+    goto :goto_10
+
+    :cond_19
+    const/4 v1, 0x0
+
+    :goto_10
+    iget-object v6, v0, LEe/b;->f:LAe/c;
+
+    invoke-static {v2, v1, v6, v7}, LEe/g;->a(IZLAe/c;Ljava/lang/String;)LBe/b;
+
+    move-result-object v1
+
+    if-nez v1, :cond_1a
+
+    const/4 v6, 0x1
+
+    goto :goto_11
+
+    :cond_1a
+    const/4 v6, 0x0
+
+    :goto_11
+    iput-boolean v6, v0, LEe/b;->b:Z
+
+    iput-object v1, v0, LEe/b;->c:LBe/b;
+
+    iput-wide v4, v0, LEe/b;->d:J
+
+    iput-boolean v3, v0, LEe/b;->a:Z
+
+    const/16 v1, 0x1a0
+
+    if-ne v2, v1, :cond_1b
+
+    cmp-long v1, v4, v12
+
+    if-ltz v1, :cond_1b
+
+    if-eqz v6, :cond_1b
+
+    goto :goto_13
+
+    :cond_1b
+    iget-object v1, v0, LEe/b;->f:LAe/c;
+
+    invoke-virtual {v1}, LAe/c;->e()J
+
+    move-result-wide v3
+
+    cmp-long v1, v3, v12
+
+    if-eqz v1, :cond_1c
+
+    const/4 v10, 0x1
+
+    goto :goto_12
+
+    :cond_1c
+    const/4 v10, 0x0
+
+    :goto_12
+    const/16 v1, 0xc8
+
+    if-eq v2, v9, :cond_1d
+
+    if-ne v2, v1, :cond_1e
+
+    :cond_1d
+    if-ne v2, v1, :cond_1f
+
+    if-nez v10, :cond_1e
+
+    goto :goto_13
+
+    :cond_1e
+    new-instance v1, LFe/h;
+
+    iget-object v0, v0, LEe/b;->f:LAe/c;
+
+    invoke-virtual {v0}, LAe/c;->e()J
+
+    move-result-wide v3
+
+    invoke-direct {v1, v2, v3, v4}, LFe/h;-><init>(IJ)V
+
+    throw v1
+
+    :cond_1f
+    :goto_13
+    return-void
+
+    :cond_20
+    sget-object v0, LFe/b;->a:LFe/b$a;
+
+    throw v0
+
+    :goto_14
+    invoke-interface {v6}, Lcom/xiaomi/okdownload/core/connection/a;->release()V
+
+    throw v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "acceptRange["
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-boolean v1, p0, LEe/b;->a:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, "] resumable["
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean v1, p0, LEe/b;->b:Z
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    const-string v1, "] failedCause["
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, LEe/b;->c:LBe/b;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, "] instanceLength["
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, LEe/b;->d:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, "] "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {p0, p1, p2}, Landroid/system/Os;->ftruncate(Ljava/io/FileDescriptor;J)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    goto :goto_0
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    :catchall_1
-    move-exception p0
+    move-result-object p0
 
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    goto :goto_0
-
-    :cond_1
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    :cond_2
-    :goto_0
-    return-void
-.end method
-
-.method public final close()V
-    .locals 1
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    iget-object v0, p0, LEe/b;->c:Ljava/io/BufferedOutputStream;
-
-    invoke-virtual {v0}, Ljava/io/OutputStream;->close()V
-
-    iget-object v0, p0, LEe/b;->d:Ljava/io/FileOutputStream;
-
-    invoke-virtual {v0}, Ljava/io/FileOutputStream;->close()V
-
-    iget-object p0, p0, LEe/b;->b:Landroid/os/ParcelFileDescriptor;
-
-    invoke-virtual {p0}, Landroid/os/ParcelFileDescriptor;->close()V
-
-    return-void
+    return-object p0
 .end method

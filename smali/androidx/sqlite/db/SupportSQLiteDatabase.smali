@@ -19,7 +19,7 @@
         "Landroidx/sqlite/db/SupportSQLiteStatement;",
         "compileStatement",
         "(Ljava/lang/String;)Landroidx/sqlite/db/SupportSQLiteStatement;",
-        "Lkf/A;",
+        "Lnf/x;",
         "beginTransaction",
         "()V",
         "beginTransactionNonExclusive",

@@ -17,7 +17,7 @@
         "key",
         "Landroidx/lifecycle/ViewModel;",
         "viewModel",
-        "Lkf/A;",
+        "Lnf/x;",
         "put",
         "(Ljava/lang/String;Landroidx/lifecycle/ViewModel;)V",
         "get",

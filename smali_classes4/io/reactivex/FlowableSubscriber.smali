@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LHj/c;
+.implements LKj/c;
 
 
 # annotations
@@ -13,7 +13,7 @@
         "Ljava/lang/Object;",
         ">",
         "Ljava/lang/Object;",
-        "LHj/c<",
+        "LKj/c<",
         "TT;>;"
     }
 .end annotation
@@ -29,8 +29,8 @@
 .method public abstract synthetic onNext(Ljava/lang/Object;)V
 .end method
 
-.method public abstract onSubscribe(LHj/d;)V
-    .param p1    # LHj/d;
+.method public abstract onSubscribe(LKj/d;)V
+    .param p1    # LKj/d;
         .annotation build Lio/reactivex/annotations/NonNull;
         .end annotation
     .end param

@@ -3,44 +3,42 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Ljava/util/function/BiConsumer;
 
 
 # instance fields
-.field public final synthetic a:Lcom/xiaomi/camera/mivi/qcom/MIVICaptureManagerQcomImpl;
+.field public final synthetic a:Ljava/util/concurrent/atomic/AtomicInteger;
 
-.field public final synthetic b:Ljava/lang/String;
-
-.field public final synthetic c:J
+.field public final synthetic b:Ljava/lang/StringBuffer;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/camera/mivi/qcom/MIVICaptureManagerQcomImpl;Ljava/lang/String;J)V
+.method public synthetic constructor <init>(Ljava/util/concurrent/atomic/AtomicInteger;Ljava/lang/StringBuffer;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/d;->a:Lcom/xiaomi/camera/mivi/qcom/MIVICaptureManagerQcomImpl;
+    iput-object p1, p0, Lcom/xiaomi/camera/mivi/qcom/d;->a:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    iput-object p2, p0, Lcom/xiaomi/camera/mivi/qcom/d;->b:Ljava/lang/String;
-
-    iput-wide p3, p0, Lcom/xiaomi/camera/mivi/qcom/d;->c:J
+    iput-object p2, p0, Lcom/xiaomi/camera/mivi/qcom/d;->b:Ljava/lang/StringBuffer;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 1
 
-    iget-wide v0, p0, Lcom/xiaomi/camera/mivi/qcom/d;->c:J
+    check-cast p1, Ljava/lang/String;
 
-    iget-object v2, p0, Lcom/xiaomi/camera/mivi/qcom/d;->a:Lcom/xiaomi/camera/mivi/qcom/MIVICaptureManagerQcomImpl;
+    check-cast p2, Lca/n;
 
-    iget-object p0, p0, Lcom/xiaomi/camera/mivi/qcom/d;->b:Ljava/lang/String;
+    iget-object v0, p0, Lcom/xiaomi/camera/mivi/qcom/d;->a:Ljava/util/concurrent/atomic/AtomicInteger;
 
-    invoke-static {v2, p0, v0, v1}, Lcom/xiaomi/camera/mivi/qcom/MIVICaptureManagerQcomImpl;->b(Lcom/xiaomi/camera/mivi/qcom/MIVICaptureManagerQcomImpl;Ljava/lang/String;J)V
+    iget-object p0, p0, Lcom/xiaomi/camera/mivi/qcom/d;->b:Ljava/lang/StringBuffer;
+
+    invoke-static {v0, p0, p1, p2}, Lcom/xiaomi/camera/mivi/qcom/MIVICaptureManagerQcomImpl;->c(Ljava/util/concurrent/atomic/AtomicInteger;Ljava/lang/StringBuffer;Ljava/lang/String;Lca/n;)V
 
     return-void
 .end method

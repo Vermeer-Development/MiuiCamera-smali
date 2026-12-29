@@ -144,7 +144,7 @@
 .end method
 
 .method public interpolate(IIFLandroidx/constraintlayout/core/state/Transition;)V
-    .locals 7
+    .locals 11
 
     iput p2, p0, Landroidx/constraintlayout/core/state/Transition$WidgetState;->myParentHeight:I
 
@@ -174,9 +174,9 @@
 
     move v1, p2
 
-    move-object v5, p4
-
     move v6, p3
+
+    move-object v5, p4
 
     invoke-static/range {v0 .. v6}, Landroidx/constraintlayout/core/state/WidgetFrame;->interpolate(IILandroidx/constraintlayout/core/state/WidgetFrame;Landroidx/constraintlayout/core/state/WidgetFrame;Landroidx/constraintlayout/core/state/WidgetFrame;Landroidx/constraintlayout/core/state/Transition;F)V
 
@@ -184,19 +184,19 @@
 
     iput p3, v0, Landroidx/constraintlayout/core/state/WidgetFrame;->interpolatedPos:F
 
-    iget-object v1, p0, Landroidx/constraintlayout/core/state/Transition$WidgetState;->motionControl:Landroidx/constraintlayout/core/motion/Motion;
+    iget-object v5, p0, Landroidx/constraintlayout/core/state/Transition$WidgetState;->motionControl:Landroidx/constraintlayout/core/motion/Motion;
 
-    iget-object v2, p0, Landroidx/constraintlayout/core/state/Transition$WidgetState;->motionWidgetInterpolated:Landroidx/constraintlayout/core/motion/MotionWidget;
+    iget-object v6, p0, Landroidx/constraintlayout/core/state/Transition$WidgetState;->motionWidgetInterpolated:Landroidx/constraintlayout/core/motion/MotionWidget;
 
     invoke-static {}, Ljava/lang/System;->nanoTime()J
 
-    move-result-wide v4
+    move-result-wide v8
 
-    iget-object v6, p0, Landroidx/constraintlayout/core/state/Transition$WidgetState;->myKeyCache:Landroidx/constraintlayout/core/motion/utils/KeyCache;
+    iget-object v10, p0, Landroidx/constraintlayout/core/state/Transition$WidgetState;->myKeyCache:Landroidx/constraintlayout/core/motion/utils/KeyCache;
 
-    move v3, p3
+    move v7, p3
 
-    invoke-virtual/range {v1 .. v6}, Landroidx/constraintlayout/core/motion/Motion;->interpolate(Landroidx/constraintlayout/core/motion/MotionWidget;FJLandroidx/constraintlayout/core/motion/utils/KeyCache;)Z
+    invoke-virtual/range {v5 .. v10}, Landroidx/constraintlayout/core/motion/Motion;->interpolate(Landroidx/constraintlayout/core/motion/MotionWidget;FJLandroidx/constraintlayout/core/motion/utils/KeyCache;)Z
 
     return-void
 .end method

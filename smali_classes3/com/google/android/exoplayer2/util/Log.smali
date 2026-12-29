@@ -42,8 +42,6 @@
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     invoke-static {p1}, Lcom/google/android/exoplayer2/util/Log;->getThrowableString(Ljava/lang/Throwable;)Ljava/lang/String;
 
@@ -57,7 +55,7 @@
 
     const-string v0, "\n  "
 
-    invoke-static {p0, v0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, v0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -88,8 +86,6 @@
             max = 0x17L
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     .line 1
     sget v0, Lcom/google/android/exoplayer2/util/Log;->logLevel:I
@@ -114,8 +110,6 @@
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     .line 3
     invoke-static {p1, p2}, Lcom/google/android/exoplayer2/util/Log;->appendThrowableString(Ljava/lang/String;Ljava/lang/Throwable;)Ljava/lang/String;
@@ -134,8 +128,6 @@
             max = 0x17L
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     .line 1
     sget v0, Lcom/google/android/exoplayer2/util/Log;->logLevel:I
@@ -162,8 +154,6 @@
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     .line 3
     invoke-static {p1, p2}, Lcom/google/android/exoplayer2/util/Log;->appendThrowableString(Ljava/lang/String;Ljava/lang/Throwable;)Ljava/lang/String;
@@ -177,8 +167,6 @@
 
 .method public static getLogLevel()I
     .locals 1
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     sget v0, Lcom/google/android/exoplayer2/util/Log;->logLevel:I
 
@@ -192,9 +180,6 @@
         .end annotation
     .end param
     .annotation build Landroidx/annotation/Nullable;
-    .end annotation
-
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
     .end annotation
 
     if-nez p0, :cond_0
@@ -252,8 +237,6 @@
             max = 0x17L
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     .line 1
     sget v0, Lcom/google/android/exoplayer2/util/Log;->logLevel:I
@@ -280,8 +263,6 @@
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     .line 3
     invoke-static {p1, p2}, Lcom/google/android/exoplayer2/util/Log;->appendThrowableString(Ljava/lang/String;Ljava/lang/Throwable;)Ljava/lang/String;
@@ -299,8 +280,6 @@
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     :goto_0
     if-eqz p0, :cond_1
@@ -349,8 +328,6 @@
             max = 0x17L
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     .line 1
     sget v0, Lcom/google/android/exoplayer2/util/Log;->logLevel:I
@@ -377,8 +354,6 @@
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
-    .annotation runtime Lorg/checkerframework/dataflow/qual/Pure;
-    .end annotation
 
     .line 3
     invoke-static {p1, p2}, Lcom/google/android/exoplayer2/util/Log;->appendThrowableString(Ljava/lang/String;Ljava/lang/Throwable;)Ljava/lang/String;

@@ -1,183 +1,98 @@
-.class public LC3/H;
+.class public final synthetic LC3/H;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LZ5/a$e;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public final a:Ljava/lang/ref/WeakReference;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/lang/ref/WeakReference<",
-            "Lcom/android/camera/module/M;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final synthetic a:I
+
+.field public final synthetic b:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/module/BaseModule;)V
-    .locals 1
+.method public synthetic constructor <init>(Ljava/lang/String;I)V
+    .locals 0
+
+    iput p2, p0, LC3/H;->a:I
+
+    iput-object p1, p0, LC3/H;->b:Ljava/lang/String;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v0, Ljava/lang/ref/WeakReference;
-
-    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
-
-    iput-object v0, p0, LC3/H;->a:Ljava/lang/ref/WeakReference;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a()Z
-    .locals 2
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
 
-    invoke-virtual {p0}, LC3/H;->c()Ljava/util/Optional;
+    iget v0, p0, LC3/H;->a:I
 
-    move-result-object p0
+    packed-switch v0, :pswitch_data_0
 
-    new-instance v0, LA3/x1;
+    iget-object p0, p0, LC3/H;->b:Ljava/lang/String;
 
-    const/4 v1, 0x2
+    check-cast p1, LX3/f1;
 
-    invoke-direct {v0, v1}, LA3/x1;-><init>(I)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/aid/FragmentFriendDisplay;->ve(Ljava/lang/String;LX3/f1;)V
 
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+    return-void
 
-    move-result-object p0
+    :pswitch_0
+    check-cast p1, LX3/f1;
 
-    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    const-string v0, "107"
 
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object p0, p0, LC3/H;->b:Ljava/lang/String;
 
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/Boolean;
-
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-static {p0, v0}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p0
 
-    return p0
-.end method
-
-.method public b([LZ5/K;Lx3/c;Landroid/graphics/Rect;)V
-    .locals 7
-
-    invoke-virtual {p0}, LC3/H;->c()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance v0, LC3/C;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1}, LC3/C;-><init>(I)V
-
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->filter(Ljava/util/function/Predicate;)Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance v0, LC3/D;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1}, LC3/D;-><init>(I)V
-
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->filter(Ljava/util/function/Predicate;)Ljava/util/Optional;
-
-    move-result-object p0
-
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0, v0}, LX3/f1;->alertFlashFrontAdjustSwitchLayout(ZZ)V
 
-    move-result-object p0
-
-    move-object v5, p0
-
-    check-cast v5, Lcom/android/camera/module/M;
-
-    if-eqz v5, :cond_1
-
-    if-nez p1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    invoke-interface {v5}, Lcom/android/camera/module/M;->getCameraManager()Ls3/j;
-
-    move-result-object p0
-
-    invoke-interface {p0}, Ls3/j;->getCapabilities()LZ5/d;
-
-    move-result-object p0
-
-    invoke-static {p0}, LZ5/e;->d(LZ5/d;)Landroid/graphics/Rect;
-
-    move-result-object v3
-
-    invoke-static {}, LV3/e1;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance v0, LC3/E;
-
-    invoke-direct {v0, p1, v3, p3}, LC3/E;-><init>([LZ5/K;Landroid/graphics/Rect;Landroid/graphics/Rect;)V
-
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    invoke-static {}, LV3/o0;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance v6, LC3/F;
-
-    move-object v0, v6
-
-    move-object v1, p1
-
-    move-object v2, p2
-
-    move-object v4, p3
-
-    invoke-direct/range {v0 .. v5}, LC3/F;-><init>([LZ5/K;Lx3/c;Landroid/graphics/Rect;Landroid/graphics/Rect;Lcom/android/camera/module/M;)V
-
-    invoke-virtual {p0, v6}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    :cond_1
-    :goto_0
     return-void
-.end method
 
-.method public final c()Ljava/util/Optional;
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Ljava/util/Optional<",
-            "Lcom/android/camera/module/M;",
-            ">;"
-        }
-    .end annotation
+    :pswitch_1
+    check-cast p1, LX3/B;
 
-    iget-object p0, p0, LC3/H;->a:Ljava/lang/ref/WeakReference;
+    const/16 v0, 0xe2
 
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    iget-object p0, p0, LC3/H;->b:Ljava/lang/String;
 
-    move-result-object p0
+    invoke-interface {p1, v0, p0}, LX3/B;->e1(ILjava/lang/String;)V
 
-    check-cast p0, Lcom/android/camera/module/M;
+    return-void
 
-    invoke-static {p0}, Ljava/util/Optional;->ofNullable(Ljava/lang/Object;)Ljava/util/Optional;
+    :pswitch_2
+    check-cast p1, LX3/v0;
 
-    move-result-object p0
+    iget-object p0, p0, LC3/H;->b:Ljava/lang/String;
 
-    return-object p0
+    invoke-interface {p1, p0}, LX3/v0;->mg(Ljava/lang/String;)V
+
+    return-void
+
+    :pswitch_3
+    check-cast p1, LX3/U;
+
+    iget-object p0, p0, LC3/H;->b:Ljava/lang/String;
+
+    invoke-interface {p1, p0}, LX3/U;->callRemoteOnCenterMarkChanged(Ljava/lang/String;)V
+
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

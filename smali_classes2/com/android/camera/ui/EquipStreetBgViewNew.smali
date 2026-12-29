@@ -486,29 +486,29 @@
 
     invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
-    iget-object v0, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->c:Landroid/graphics/RectF;
+    iget-object p1, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->c:Landroid/graphics/RectF;
 
-    iget-object v1, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->e:Landroid/graphics/Paint;
+    iget-object v0, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->e:Landroid/graphics/Paint;
 
     iget v2, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->l:F
 
-    invoke-virtual {p1, v0, v2, v2, v1}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+    invoke-virtual {v1, p1, v2, v2, v0}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
 
-    iget-object v0, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->h:Landroid/graphics/Path;
+    iget-object p1, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->h:Landroid/graphics/Path;
 
-    iget-object v1, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->f:Landroid/graphics/Paint;
+    iget-object v0, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->f:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, v0, v1}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    invoke-virtual {v1, p1, v0}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
-    iget-object v0, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->a:Landroid/graphics/RectF;
+    iget-object p1, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->a:Landroid/graphics/RectF;
 
-    iget-object v1, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->g:Landroid/graphics/Paint;
+    iget-object v0, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->g:Landroid/graphics/Paint;
 
     iget p0, p0, Lcom/android/camera/ui/EquipStreetBgViewNew;->k:F
 
-    invoke-virtual {p1, v0, p0, p0, v1}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
+    invoke-virtual {v1, p1, p0, p0, v0}, Landroid/graphics/Canvas;->drawRoundRect(Landroid/graphics/RectF;FFLandroid/graphics/Paint;)V
 
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
+    invoke-virtual {v1}, Landroid/graphics/Canvas;->restore()V
 
     return-void
 .end method

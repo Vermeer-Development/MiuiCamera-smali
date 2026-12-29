@@ -22,7 +22,7 @@
         "()V",
         "Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;",
         "item",
-        "Lkf/A;",
+        "Lnf/x;",
         "applyAddUnit",
         "(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V",
         "applyAdd",
@@ -242,12 +242,11 @@
 
     invoke-direct {p0, p1}, Lcom/faceunity/core/controller/prop/PropQueuePool;->removeItemNode(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0, p1}, Lcom/faceunity/core/controller/prop/PropQueuePool;->addItemNode(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -301,7 +300,7 @@
 
     move-result v5
 
-    invoke-static {v5, v4}, Llf/k;->I(I[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v5, v4}, Lof/l;->Q(I[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -370,7 +369,7 @@
     return-void
 
     :cond_2
-    new-instance v5, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
+    new-instance v7, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
 
     invoke-virtual {v4}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->getData()Lcom/faceunity/core/entity/FUFeaturesData;
 
@@ -386,9 +385,7 @@
 
     const/4 v11, 0x0
 
-    move-object v7, v5
-
-    invoke-direct/range {v7 .. v13}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v7 .. v13}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
 
@@ -404,7 +401,7 @@
 
     invoke-virtual {p1, v0}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-direct {p0, v5}, Lcom/faceunity/core/controller/prop/PropQueuePool;->addItemNode(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
+    invoke-direct {p0, v7}, Lcom/faceunity/core/controller/prop/PropQueuePool;->addItemNode(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
 
     iget-object p1, p0, Lcom/faceunity/core/controller/prop/PropQueuePool;->mQueueArrayMap:Ljava/util/HashMap;
 
@@ -444,7 +441,7 @@
 
     if-eqz v4, :cond_5
 
-    new-instance v4, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
+    new-instance v6, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
 
     invoke-virtual {p1}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;->getReplaceData()Lcom/faceunity/core/entity/FUFeaturesData;
 
@@ -458,9 +455,7 @@
 
     const/4 v10, 0x0
 
-    move-object v6, v4
-
-    invoke-direct/range {v6 .. v12}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct/range {v6 .. v12}, Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;-><init>(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueType;Lcom/faceunity/core/entity/FUFeaturesData;Lcom/faceunity/core/entity/FUFeaturesData;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
 
@@ -476,7 +471,7 @@
 
     invoke-virtual {p1, v0}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-direct {p0, v4}, Lcom/faceunity/core/controller/prop/PropQueuePool;->addItemNode(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
+    invoke-direct {p0, v6}, Lcom/faceunity/core/controller/prop/PropQueuePool;->addItemNode(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
 
     iget-object p1, p0, Lcom/faceunity/core/controller/prop/PropQueuePool;->mQueueArrayMap:Ljava/util/HashMap;
 
@@ -643,7 +638,7 @@
 
     iput v1, p0, Lcom/faceunity/core/controller/prop/PropQueuePool;->mCurrentPushNode:I
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -671,7 +666,7 @@
 
     const/4 v2, 0x0
 
-    invoke-static {v2, v1}, Llf/t;->S(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v2, v1}, Lof/u;->U(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -687,7 +682,7 @@
 
     iget-object v4, p0, Lcom/faceunity/core/controller/prop/PropQueuePool;->mCurrentDataArray:[Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;
 
-    invoke-static {v1, v4}, Llf/k;->I(I[Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v1, v4}, Lof/l;->Q(I[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -863,7 +858,7 @@
     invoke-direct {p0, p1}, Lcom/faceunity/core/controller/prop/PropQueuePool;->applyAdd(Lcom/faceunity/core/controller/prop/PropQueuePool$QueueItem;)V
 
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

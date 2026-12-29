@@ -20,7 +20,7 @@
 
     const/4 p0, 0x2
 
-    invoke-static {p4, p3, p0, p3}, LFa/b;->b(IIII)I
+    invoke-static {p4, p3, p0, p3}, LC/g2;->c(IIII)I
 
     move-result p3
 

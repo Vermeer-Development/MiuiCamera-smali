@@ -224,27 +224,26 @@
 
     const-string p0, "null"
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "ARROW_DOWN_2_UP"
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     const-string p0, "ARROW_UP_2_DOWN"
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     const-string p0, "ARROW_DOWN"
 
-    goto :goto_0
+    return-object p0
 
     :cond_3
     const-string p0, "ARROW_UP"
 
-    :goto_0
     return-object p0
 .end method
 
@@ -334,14 +333,20 @@
 
     if-le v2, v1, :cond_0
 
-    goto :goto_0
+    goto :goto_1
+
+    :cond_0
+    :goto_0
+    move v1, v3
+
+    goto :goto_1
 
     :catch_0
     move-exception v1
 
     const-string v2, "Failed to read KEY_SCREEN_ZOOM_LEVEL settings "
 
-    invoke-static {v1, v2}, LA/Q;->i(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, LB2/m;->f(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -351,28 +356,27 @@
 
     invoke-static {v4, v1, v2}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :cond_0
-    move v1, v3
+    goto :goto_0
 
-    :goto_0
+    :goto_1
     if-eqz v1, :cond_1
 
     move v2, v3
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_1
     move v2, v0
 
-    :goto_1
+    :goto_2
     if-eqz v1, :cond_2
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_2
     move v3, v0
 
-    :goto_2
+    :goto_3
     invoke-virtual {p0, v2, v0, v3, v0}, Landroid/view/View;->setPadding(IIII)V
 
     return-void
@@ -469,7 +473,7 @@
 
     invoke-virtual {p0, v0}, Landroid/graphics/Paint;->setColor(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v1, 0x2
@@ -478,31 +482,30 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
 
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
-    sget-object v1, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
-    invoke-virtual {v1}, LY/a;->j()Z
+    invoke-virtual {v1}, La0/a;->j()Z
 
     move-result v1
 
     const v2, 0x7f060ab0
 
-    invoke-virtual {v0, v2, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v2, v1}, La0/d;->a(IZ)I
 
     move-result v0
 
     invoke-virtual {p0, v0}, Landroid/graphics/Paint;->setColor(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
 .method private update()V
-    .locals 12
+    .locals 11
 
-    const/4 v0, 0x1
+    const/4 v0, 0x0
 
     const/4 v1, 0x2
 
@@ -516,9 +519,9 @@
 
     const-string v6, "MenuIndicatorView"
 
-    const/4 v7, 0x0
+    const/4 v7, 0x1
 
-    if-eq v2, v0, :cond_3
+    if-eq v2, v7, :cond_3
 
     const/4 v8, 0x4
 
@@ -528,10 +531,10 @@
 
     if-eq v2, v8, :cond_0
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
-    iput v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mState:I
+    iput v7, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mState:I
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mUpValues:Landroid/animation/ValueAnimator;
 
@@ -553,15 +556,15 @@
 
     move-result-object v1
 
-    new-array v2, v7, [Ljava/lang/Object;
+    new-array v0, v0, [Ljava/lang/Object;
 
-    invoke-static {v6, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v6, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->update()V
 
-    invoke-virtual {p0, v0}, Landroid/view/View;->setEnabled(Z)V
+    invoke-virtual {p0, v7}, Landroid/view/View;->setEnabled(Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_1
     iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mDownValues:Landroid/animation/ValueAnimator;
@@ -586,28 +589,28 @@
 
     move-result-object v1
 
-    new-array v2, v7, [Ljava/lang/Object;
+    new-array v0, v0, [Ljava/lang/Object;
 
-    invoke-static {v6, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v6, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-direct {p0}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->update()V
 
-    invoke-virtual {p0, v0}, Landroid/view/View;->setEnabled(Z)V
+    invoke-virtual {p0, v7}, Landroid/view/View;->setEnabled(Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_2
     iput v8, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mState:I
 
     iget v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mCenterY:I
 
-    int-to-double v8, v2
+    int-to-double v7, v2
 
-    iget-wide v10, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->lenA:D
+    iget-wide v9, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->lenA:D
 
-    sub-double/2addr v8, v10
+    sub-double/2addr v7, v9
 
-    double-to-int v2, v8
+    double-to-int v2, v7
 
     iput v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexEndY:I
 
@@ -615,17 +618,17 @@
 
     iput v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexStartY:I
 
-    iget v8, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftY:I
+    iget v7, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftY:I
 
-    iput v8, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftStartY:I
+    iput v7, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftStartY:I
 
-    iget v8, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
+    iget v7, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
 
-    iput v8, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightStartY:I
+    iput v7, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightStartY:I
 
     sub-int/2addr v4, v2
 
-    filled-new-array {v7, v4}, [I
+    filled-new-array {v0, v4}, [I
 
     move-result-object v2
 
@@ -655,147 +658,144 @@
 
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mUpValues:Landroid/animation/ValueAnimator;
 
-    new-instance v2, LHa/e;
+    new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/top/n;
 
-    invoke-direct {v2, p0, v0}, LHa/e;-><init>(Landroid/view/View;I)V
+    invoke-direct {v2, p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/n;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mUpValues:Landroid/animation/ValueAnimator;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mUpValues:Landroid/animation/ValueAnimator;
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView$1;
+    new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView$1;
 
-    invoke-direct {v1, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView$1;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;)V
+    invoke-direct {v2, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView$1;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;)V
 
-    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mUpValues:Landroid/animation/ValueAnimator;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mUpValues:Landroid/animation/ValueAnimator;
 
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->start()V
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-direct {v0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mState:I
+    iget v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mState:I
 
-    invoke-direct {p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->getArrowStateDesc(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-direct {p0, v2}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->getArrowStateDesc(I)Ljava/lang/String;
 
     move-result-object p0
 
-    new-array v0, v7, [Ljava/lang/Object;
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array v0, v0, [Ljava/lang/Object;
 
     invoke-static {v6, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iput v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mState:I
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mCenterY:I
+    iget v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mCenterY:I
 
-    int-to-double v8, v0
+    int-to-double v7, v2
 
-    iget-wide v10, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->lenA:D
+    iget-wide v9, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->lenA:D
 
-    add-double/2addr v8, v10
+    add-double/2addr v7, v9
 
-    double-to-int v0, v8
+    double-to-int v2, v7
 
-    iput v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexEndY:I
+    iput v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexEndY:I
 
-    iget v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
+    iget v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
 
-    iput v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexStartY:I
+    iput v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexStartY:I
 
-    iget v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftY:I
+    iget v7, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftY:I
 
-    iput v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftStartY:I
+    iput v7, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftStartY:I
 
-    iget v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
+    iget v7, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
 
-    iput v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightStartY:I
+    iput v7, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightStartY:I
 
-    sub-int/2addr v0, v2
+    sub-int/2addr v2, v4
 
-    filled-new-array {v7, v0}, [I
-
-    move-result-object v0
-
-    invoke-static {v0}, Landroid/animation/ValueAnimator;->ofInt([I)Landroid/animation/ValueAnimator;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mDownValues:Landroid/animation/ValueAnimator;
-
-    new-array v2, v1, [F
-
-    fill-array-data v2, :array_1
-
-    invoke-static {v3, v2}, Lmiuix/animation/utils/EaseManager;->getInterpolator(I[F)Landroid/animation/TimeInterpolator;
+    filled-new-array {v0, v2}, [I
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-static {v2}, Landroid/animation/ValueAnimator;->ofInt([I)Landroid/animation/ValueAnimator;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mDownValues:Landroid/animation/ValueAnimator;
+    move-result-object v2
+
+    iput-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mDownValues:Landroid/animation/ValueAnimator;
+
+    new-array v1, v1, [F
+
+    fill-array-data v1, :array_1
+
+    invoke-static {v3, v1}, Lmiuix/animation/utils/EaseManager;->getInterpolator(I[F)Landroid/animation/TimeInterpolator;
+
+    move-result-object v1
+
+    invoke-virtual {v2, v1}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mDownValues:Landroid/animation/ValueAnimator;
 
     iget v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mDuration:I
 
     int-to-long v2, v2
 
-    invoke-virtual {v0, v2, v3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+    invoke-virtual {v1, v2, v3}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mDownValues:Landroid/animation/ValueAnimator;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mDownValues:Landroid/animation/ValueAnimator;
 
-    new-instance v2, Lad/d;
+    new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/top/o;
 
-    invoke-direct {v2, p0, v1}, Lad/d;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/o;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;)V
 
-    invoke-virtual {v0, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mDownValues:Landroid/animation/ValueAnimator;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mDownValues:Landroid/animation/ValueAnimator;
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView$2;
+    new-instance v2, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView$2;
 
-    invoke-direct {v1, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView$2;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;)V
+    invoke-direct {v2, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView$2;-><init>(Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;)V
 
-    invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {v1, v2}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mDownValues:Landroid/animation/ValueAnimator;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mDownValues:Landroid/animation/ValueAnimator;
 
-    invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
+    invoke-virtual {v1}, Landroid/animation/ValueAnimator;->start()V
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-direct {v0, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mState:I
+    iget v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mState:I
 
-    invoke-direct {p0, v1}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->getArrowStateDesc(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-direct {p0, v2}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->getArrowStateDesc(I)Ljava/lang/String;
 
     move-result-object p0
 
-    new-array v0, v7, [Ljava/lang/Object;
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array v0, v0, [Ljava/lang/Object;
 
     invoke-static {v6, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    :goto_0
     return-void
-
-    nop
 
     :array_0
     .array-data 4
@@ -918,7 +918,9 @@
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
     :goto_0
@@ -1042,241 +1044,242 @@
 
     invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
+    move-object v0, v7
 
-    int-to-float v2, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
+    int-to-float v1, p1
 
-    int-to-float v3, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightX:I
+    int-to-float v2, p1
 
-    int-to-float v4, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightX:I
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
+    int-to-float v3, p1
 
-    int-to-float v5, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
 
-    iget-object v6, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
+    int-to-float v4, p1
 
-    move-object v1, p1
+    iget-object v5, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
-    const/4 v1, 0x1
+    move-object v7, p1
 
-    if-ne v0, v1, :cond_1
+    const/4 p1, 0x1
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mCenterX:I
+    if-ne v0, p1, :cond_1
 
-    iput v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mCenterX:I
 
-    iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mCenterY:I
+    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
 
-    int-to-double v6, v1
+    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mCenterY:I
 
-    iget-wide v8, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->lenA:D
+    int-to-double v8, v0
 
-    sub-double/2addr v6, v8
+    iget-wide v10, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->lenA:D
 
-    double-to-int v6, v6
+    sub-double/2addr v8, v10
 
-    iput v6, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
+    double-to-int v1, v8
+
+    iput v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
 
     mul-double/2addr v2, v4
 
     double-to-int v2, v2
 
-    sub-int v3, v0, v2
+    sub-int v3, p1, v2
 
     iput v3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftX:I
 
-    int-to-double v4, v1
+    int-to-double v4, v0
 
-    add-double/2addr v4, v8
+    add-double/2addr v4, v10
 
     double-to-int v4, v4
 
     iput v4, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftY:I
 
-    add-int/2addr v2, v0
+    add-int/2addr v2, p1
 
     iput v2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightX:I
 
-    int-to-double v1, v1
+    int-to-double v5, v0
 
-    add-double/2addr v1, v8
+    add-double/2addr v5, v10
 
-    double-to-int v1, v1
+    double-to-int v0, v5
 
-    iput v1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
+    iput v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
 
-    int-to-float v8, v3
+    int-to-float v0, v3
 
-    int-to-float v9, v4
+    int-to-float v2, v4
 
-    int-to-float v10, v0
+    int-to-float v3, p1
 
-    int-to-float v11, v6
+    int-to-float v4, v1
 
-    iget-object v12, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
+    iget-object v5, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
 
-    move-object v7, p1
+    move v1, v0
 
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    move-object v0, v7
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    int-to-float v2, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
+    int-to-float v1, p1
 
-    int-to-float v3, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightX:I
+    int-to-float v2, p1
 
-    int-to-float v4, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightX:I
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
+    int-to-float v3, p1
 
-    int-to-float v5, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
 
-    iget-object v6, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
+    int-to-float v4, p1
 
-    move-object v1, p1
+    iget-object v5, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    const/4 v1, 0x3
+    const/4 p1, 0x3
 
-    if-ne v0, v1, :cond_2
+    if-ne v0, p1, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
-    sget-object v2, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
-    invoke-virtual {v2}, LY/a;->j()Z
-
-    move-result v2
-
-    const v3, 0x7f060ab0
-
-    invoke-virtual {v1, v3, v2}, LY/d;->a(IZ)I
+    invoke-virtual {v1}, La0/a;->j()Z
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
+    const v2, 0x7f060ab0
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftX:I
+    invoke-virtual {v0, v2, v1}, La0/d;->a(IZ)I
 
-    int-to-float v2, v0
+    move-result v0
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftY:I
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setColor(I)V
 
-    int-to-float v3, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftX:I
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
+    int-to-float v1, p1
 
-    int-to-float v4, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftY:I
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
+    int-to-float v2, p1
 
-    int-to-float v5, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
 
-    iget-object v6, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
+    int-to-float v3, p1
 
-    move-object v1, p1
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    int-to-float v4, p1
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
+    iget-object v5, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
 
-    int-to-float v2, v0
+    move-object v0, v7
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    int-to-float v3, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightX:I
+    int-to-float v1, p1
 
-    int-to-float v4, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
+    int-to-float v2, p1
 
-    int-to-float v5, v0
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightX:I
 
-    iget-object v6, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
+    int-to-float v3, p1
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
 
-    goto :goto_0
+    int-to-float v4, p1
+
+    iget-object v5, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    return-void
 
     :cond_2
-    const/4 v1, 0x4
+    const/4 p1, 0x4
 
-    if-ne v0, v1, :cond_3
+    if-ne v0, p1, :cond_3
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
+    iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
 
     invoke-static {}, Lcom/android/camera/data/data/s;->x()I
 
-    move-result v1
+    move-result v0
 
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftX:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftX:I
 
-    int-to-float v2, v0
+    int-to-float v1, p1
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftY:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mLeftY:I
 
-    int-to-float v3, v0
+    int-to-float v2, p1
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
 
-    int-to-float v4, v0
+    int-to-float v3, p1
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
 
-    int-to-float v5, v0
+    int-to-float v4, p1
 
-    iget-object v6, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
+    iget-object v5, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
 
-    move-object v1, p1
+    move-object v0, v7
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexX:I
 
-    int-to-float v2, v0
+    int-to-float v1, p1
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mVertexY:I
 
-    int-to-float v3, v0
+    int-to-float v2, p1
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightX:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightX:I
 
-    int-to-float v4, v0
+    int-to-float v3, p1
 
-    iget v0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
+    iget p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mRightY:I
 
-    int-to-float v5, v0
+    int-to-float v4, p1
 
-    iget-object v6, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
+    iget-object v5, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuIndicatorView;->mPaint:Landroid/graphics/Paint;
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
     :cond_3
-    :goto_0
     return-void
 .end method
 

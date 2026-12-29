@@ -22,7 +22,7 @@
         "Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "db",
-        "Lkf/A;",
+        "Lnf/x;",
         "onCreate",
         "(Landroidx/sqlite/db/SupportSQLiteDatabase;)V",
         "",

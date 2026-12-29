@@ -1,181 +1,242 @@
 .class public final Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment$d;
-.super Lmiuix/animation/listener/TransitionListener;
+.super Landroid/text/style/ClickableSpan;
 .source "SourceFile"
 
 
 # annotations
-.annotation system Ldalvik/annotation/EnclosingClass;
-    value = Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->Ri(Landroid/view/View;ILjava/lang/String;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
-    accessFlags = 0x9
-    name = "d"
+    accessFlags = 0x1
+    name = null
 .end annotation
 
 
 # instance fields
-.field public a:Ljava/lang/ref/WeakReference;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/lang/ref/WeakReference<",
-            "Lf0/b0;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final synthetic a:I
 
-.field public b:Z
+.field public final synthetic b:Landroid/view/View;
+
+.field public final synthetic c:Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;
 
 
-# virtual methods
-.method public final onBegin(Ljava/lang/Object;)V
-    .locals 6
+# direct methods
+.method public constructor <init>(Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;ILandroid/view/View;)V
+    .locals 0
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment$d;->a:Ljava/lang/ref/WeakReference;
+    iput-object p1, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment$d;->c:Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;
 
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    iput p2, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment$d;->a:I
 
-    move-result-object v0
+    iput-object p3, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment$d;->b:Landroid/view/View;
 
-    check-cast v0, Lf0/b0;
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    iget-boolean v1, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment$d;->b:Z
-
-    const-string v2, "BeautyTransitionListene"
-
-    const/4 v3, 0x0
-
-    if-eqz v1, :cond_1
-
-    iput-boolean v3, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment$d;->b:Z
-
-    const-string p0, "clickingQuickly\uff1ahandleTouchTint is canceled "
-
-    new-array p1, v3, [Ljava/lang/Object;
-
-    invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return-void
-
-    :cond_1
-    sget-object p0, Lmiuix/animation/ITouchStyle$TouchType;->DOWN:Lmiuix/animation/ITouchStyle$TouchType;
-
-    if-ne p1, p0, :cond_2
-
-    const/4 p0, 0x1
-
-    iput-boolean p0, v0, Lf0/b0;->l0:Z
-
-    new-instance p0, LUb/h;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const-string v0, "key_beauty_click"
-
-    iput-object v0, p0, LUb/h;->a:Ljava/lang/String;
-
-    new-instance v0, LUb/f;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v1, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v1, v0, LUb/f;->a:Ljava/util/LinkedHashMap;
-
-    new-instance v1, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v1, v0, LUb/f;->b:Ljava/util/LinkedHashMap;
-
-    new-instance v1, Ljava/util/LinkedHashMap;
-
-    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
-
-    iput-object v1, v0, LUb/f;->e:Ljava/util/LinkedHashMap;
-
-    iput-object v0, p0, LUb/h;->b:LUb/f;
-
-    new-instance v0, Lx4/a;
-
-    const-string v1, "click"
-
-    const-string v4, "attr_compare_button"
-
-    const/4 v5, 0x0
-
-    invoke-direct {v0, v4, v5, v1}, Lx4/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-virtual {p0, v0}, LUb/h;->a(Ljava/lang/Object;)V
-
-    invoke-virtual {p0}, LUb/h;->d()V
-
-    goto :goto_0
-
-    :cond_2
-    iput-boolean v3, v0, Lf0/b0;->l0:Z
-
-    :goto_0
-    const-string p0, "handleTouchTint onBegin:"
-
-    invoke-static {p1, p0}, LA/Q;->j(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    new-array p1, v3, [Ljava/lang/Object;
-
-    invoke-static {v2, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-static {v3}, Lcom/android/camera/fragment/beauty/D;->b(Z)V
+    invoke-direct {p0}, Landroid/text/style/ClickableSpan;-><init>()V
 
     return-void
 .end method
 
-.method public final onCancel(Ljava/lang/Object;)V
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
     .locals 4
+    .param p1    # Landroid/view/View;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportMakeups2"
+        type = 0x2
+    .end annotation
 
-    iget-object v0, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment$d;->a:Ljava/lang/ref/WeakReference;
+    iget-object p1, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment$d;->c:Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;
 
-    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    iget-object v0, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->l:LW5/a;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Landroid/widget/Toast;->cancel()V
+
+    :cond_0
+    iget v0, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->r:I
+
+    iget v1, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment$d;->a:I
+
+    if-eq v0, v1, :cond_1
+
+    iput v0, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->u:I
+
+    iget v0, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->s:I
+
+    sub-int v0, v1, v0
+
+    iput v0, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->q:I
+
+    iput v1, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->r:I
+
+    :cond_1
+    iget-object v0, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->p:Ljava/util/ArrayList;
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v1
+
+    if-gtz v1, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    invoke-interface {v0}, Ljava/util/Collection;->stream()Ljava/util/stream/Stream;
 
     move-result-object v0
 
-    check-cast v0, Lf0/b0;
+    new-instance v1, LC/w0;
 
-    if-nez v0, :cond_0
+    const/16 v2, 0xe
 
+    invoke-direct {v1, p1, v2}, LC/w0;-><init>(Ljava/lang/Object;I)V
+
+    invoke-interface {v0, v1}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
+
+    iget-object v0, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->m:Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM;
+
+    iget v1, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->r:I
+
+    invoke-virtual {v0, v1}, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->setSelectedPosition(I)V
+
+    iget-object v0, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->m:Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM;
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    :cond_3
+    :goto_0
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment$d;->b:Landroid/view/View;
+
+    if-eqz p0, :cond_4
+
+    iget-object v0, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->C:Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSelectViewMM;
+
+    invoke-virtual {v0, p0}, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSelectViewMM;->onScrollToCenter(Landroid/view/View;)V
+
+    :cond_4
+    iget-object p0, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->o:Ljava/util/List;
+
+    iget v0, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->q:I
+
+    invoke-interface {p0, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/android/camera/data/data/A;
+
+    iget-object p0, p0, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
+
+    invoke-static {}, LX3/r0;->a()LX3/r0;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_5
+
+    invoke-virtual {p1}, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->Vi()Ljava/lang/String;
+
+    move-result-object v1
+
+    iget-object v2, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->o:Ljava/util/List;
+
+    iget v3, p1, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->q:I
+
+    invoke-interface {v2, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/android/camera/data/data/A;
+
+    iget v2, v2, Lcom/android/camera/data/data/A;->b:I
+
+    const/4 v3, 0x1
+
+    invoke-interface {v0, v2, v1, p0, v3}, LX3/r0;->ca(ILjava/lang/String;Ljava/lang/String;Z)V
+
+    invoke-virtual {p1}, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->Vi()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1, p0}, Lx4/a;->a(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_5
+    invoke-static {}, LZ3/e;->a()LZ3/e;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_7
+
+    invoke-virtual {p1}, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->aj()Z
+
+    move-result v1
+
+    const-string v2, "beauty_tab"
+
+    if-eqz v1, :cond_6
+
+    invoke-static {p1}, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->Pi(Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;)I
+
+    move-result p1
+
+    const-string v1, "attr_portrait_star_close_confirm"
+
+    invoke-static {p1, v1, v2}, Lx4/a;->c(ILjava/lang/String;Ljava/lang/String;)V
+
+    const-string p1, "19"
+
+    invoke-interface {p0, p1}, LZ3/e;->S5(Ljava/lang/String;)V
+
+    goto :goto_1
+
+    :cond_6
+    invoke-static {p1}, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;->Qi(Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment;)I
+
+    move-result p1
+
+    const-string v1, "attr_makeup_close_confirm"
+
+    invoke-static {p1, v1, v2}, Lx4/a;->c(ILjava/lang/String;Ljava/lang/String;)V
+
+    const-string p1, "FrontMakeupsCapture"
+
+    invoke-interface {p0, p1}, LZ3/e;->S5(Ljava/lang/String;)V
+
+    :goto_1
+    if-eqz v0, :cond_7
+
+    invoke-interface {v0}, LX3/r0;->uc()V
+
+    :cond_7
     return-void
+.end method
 
-    :cond_0
-    const-string v1, "handleTouchTint onCancel:"
+.method public final updateDrawState(Landroid/text/TextPaint;)V
+    .locals 0
+    .param p1    # Landroid/text/TextPaint;
+        .annotation build Landroidx/annotation/NonNull;
+        .end annotation
+    .end param
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportMakeups2"
+        type = 0x2
+    .end annotation
 
-    invoke-static {p1, v1}, LA/Q;->j(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/String;
+    invoke-super {p0, p1}, Landroid/text/style/ClickableSpan;->updateDrawState(Landroid/text/TextPaint;)V
 
-    move-result-object p1
+    const/4 p0, 0x0
 
-    const/4 v1, 0x0
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    const-string v3, "BeautyTransitionListene"
-
-    invoke-static {v3, p1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iput-boolean v1, v0, Lf0/b0;->l0:Z
-
-    invoke-static {v1}, Lcom/android/camera/fragment/beauty/D;->b(Z)V
-
-    const/4 p1, 0x1
-
-    iput-boolean p1, p0, Lcom/android/camera/fragment/beauty/BeautyJsonParamsFragment$d;->b:Z
+    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setUnderlineText(Z)V
 
     return-void
 .end method

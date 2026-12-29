@@ -61,7 +61,7 @@
 .method public final create(Landroidx/savedstate/SavedStateRegistryOwner;)Landroidx/savedstate/SavedStateRegistryController;
     .locals 1
 
-    const-string p0, "owner"
+    const-string/jumbo p0, "owner"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -14,7 +14,7 @@
 
 .field public b:Landroid/content/UriMatcher;
 
-.field public c:Lo0/b;
+.field public c:Lq0/b;
 
 
 # direct methods
@@ -25,7 +25,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -385,11 +385,11 @@
     :pswitch_0
     if-eqz p1, :cond_5
 
-    sget-boolean p1, LG7/c;->b:Z
+    sget-boolean p1, LI7/d;->b:Z
 
     if-eqz p1, :cond_5
 
-    return-void
+    goto :goto_2
 
     :cond_5
     :goto_1
@@ -405,6 +405,7 @@
 
     throw p1
 
+    :goto_2
     :pswitch_1
     return-void
 
@@ -429,13 +430,13 @@
     .end packed-switch
 .end method
 
-.method public final declared-synchronized c()Lo0/b;
+.method public final declared-synchronized c()Lq0/b;
     .locals 2
 
     monitor-enter p0
 
     :try_start_0
-    iget-object v0, p0, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c:Lo0/b;
+    iget-object v0, p0, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c:Lq0/b;
 
     if-nez v0, :cond_1
 
@@ -443,24 +444,24 @@
 
     move-result-object v0
 
-    sget-object v1, Ll0/a;->d:Ll0/a;
+    sget-object v1, Ln0/a;->d:Ln0/a;
 
     if-nez v1, :cond_0
 
-    new-instance v1, Ll0/a;
+    new-instance v1, Ln0/a;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
-    iput-object v0, v1, Ll0/a;->c:Landroid/content/Context;
+    iput-object v0, v1, Ln0/a;->c:Landroid/content/Context;
 
-    sput-object v1, Ll0/a;->d:Ll0/a;
+    sput-object v1, Ln0/a;->d:Ln0/a;
 
     :cond_0
-    invoke-static {}, Ll0/b;->b()Lo0/b;
+    invoke-static {}, Ln0/b;->b()Lq0/b;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c:Lo0/b;
+    iput-object v0, p0, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c:Lq0/b;
 
     goto :goto_0
 
@@ -471,7 +472,7 @@
 
     :cond_1
     :goto_0
-    iget-object v0, p0, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c:Lo0/b;
+    iget-object v0, p0, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c:Lq0/b;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -489,7 +490,7 @@
 .end method
 
 .method public final call(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
-    .locals 25
+    .locals 20
     .param p1    # Ljava/lang/String;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -524,7 +525,7 @@
 
     const-string/jumbo v1, "version"
 
-    invoke-static {}, LC9/d;->a()I
+    invoke-static {}, LD9/d;->a()I
 
     move-result v2
 
@@ -569,7 +570,7 @@
 
     invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_4
+    return-object v2
 
     :cond_1
     const-string v1, "com.xiaomi.mihomemanager"
@@ -580,7 +581,7 @@
 
     if-nez v1, :cond_3
 
-    sget-boolean v1, Lt6/b;->j:Z
+    sget-boolean v1, Lv6/b;->j:Z
 
     if-eqz v1, :cond_2
 
@@ -591,7 +592,7 @@
 
     const-string/jumbo v2, "unidentified package: "
 
-    invoke-static {v2, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -601,25 +602,25 @@
 
     :cond_3
     :goto_0
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->w0()Z
-
-    move-result v1
-
-    if-nez v1, :cond_4
-
-    invoke-virtual {v0}, LG7/b;->u1()Z
+    invoke-virtual {v0}, LI7/c;->v0()Z
 
     move-result v1
 
     if-nez v1, :cond_4
 
-    iget-object v1, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    invoke-virtual {v0}, LI7/c;->u1()Z
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->D4()Z
+    move-result v1
+
+    if-nez v1, :cond_4
+
+    iget-object v1, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->F4()Z
 
     move-result v1
 
@@ -633,7 +634,7 @@
 
     invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_4
+    return-object v2
 
     :cond_4
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
@@ -642,9 +643,9 @@
 
     invoke-virtual/range {p0 .. p0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object v13
 
-    if-nez v1, :cond_5
+    if-nez v13, :cond_5
 
     const-string v0, "ParallelProcessProvider"
 
@@ -654,18 +655,18 @@
 
     invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_4
+    return-object v2
 
     :cond_5
-    invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lo0/b;
+    invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lq0/b;
 
-    move-result-object v6
+    move-result-object v1
 
-    invoke-virtual {v6}, LFg/l;->r()Ljava/util/ArrayList;
+    invoke-virtual {v1}, LIg/k;->q()Ljava/util/ArrayList;
 
-    move-result-object v6
+    move-result-object v1
 
-    if-nez v6, :cond_6
+    if-nez v1, :cond_6
 
     const-string v0, "ParallelProcessProvider"
 
@@ -675,24 +676,24 @@
 
     invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_4
+    return-object v2
 
     :cond_6
-    invoke-virtual {v0}, LG7/b;->w0()Z
+    invoke-virtual {v0}, LI7/c;->v0()Z
 
     move-result v2
 
-    invoke-virtual {v0}, LG7/b;->u1()Z
+    invoke-virtual {v0}, LI7/c;->u1()Z
 
-    move-result v7
+    move-result v6
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->D4()Z
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->F4()Z
 
     move-result v0
 
-    invoke-static {v2, v7, v0}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->initImpl(ZZZ)V
+    invoke-static {v2, v6, v0}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->initImpl(ZZZ)V
 
     invoke-static {}, Lcom/xiaomi/camera/mivi/MIVICaptureManager;->clearAllParallelTaskData()V
 
@@ -700,109 +701,107 @@
 
     new-instance v2, Ljava/lang/StringBuilder;
 
-    const-string v7, "clearParallelProcessingDataByMiShow, count: "
+    const-string v6, "clearParallelProcessingDataByMiShow, count: "
 
-    invoke-direct {v2, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v6, v2}, LFa/b;->h(Ljava/util/ArrayList;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v1, v2}, LB2/m;->i(Ljava/util/ArrayList;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v2
 
-    new-array v7, v3, [Ljava/lang/Object;
+    new-array v6, v3, [Ljava/lang/Object;
 
-    invoke-static {v0, v2, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v0, v2, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {v1}, Lq4/d;->d(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v13}, Ls4/d;->d(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {}, LC9/d;->b()I
-
-    move-result v2
-
-    invoke-virtual {v6}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    move-result-object v18
-
-    move v15, v3
-
-    :goto_1
-    invoke-interface/range {v18 .. v18}, Ljava/util/Iterator;->hasNext()Z
+    invoke-static {}, LD9/d;->b()I
 
     move-result v6
 
-    if-eqz v6, :cond_9
+    invoke-virtual {v1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    invoke-interface/range {v18 .. v18}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    move-result-object v1
 
-    move-result-object v6
+    move v2, v3
 
-    move-object v14, v6
-
-    check-cast v14, Lm0/b;
-
-    iget-object v6, v14, Lm0/b;->d:Ljava/lang/String;
-
-    invoke-virtual {v6}, Ljava/lang/String;->intern()Ljava/lang/String;
-
-    move-result-object v19
-
-    monitor-enter v19
-
-    :try_start_0
-    invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lo0/b;
-
-    move-result-object v6
-
-    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {v14}, LFg/l;->z(Ljava/lang/Object;)V
-
-    iget-object v6, v14, Lm0/b;->j:Ljava/lang/String;
-
-    if-eqz v6, :cond_7
-
-    invoke-virtual {v6, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+    :goto_1
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result v7
 
-    if-eqz v7, :cond_7
+    if-eqz v7, :cond_9
 
-    new-instance v7, Ljava/io/File;
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    invoke-direct {v7, v6}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+    move-result-object v7
 
-    invoke-virtual {v7}, Ljava/io/File;->isFile()Z
+    check-cast v7, Lo0/b;
 
-    move-result v8
+    iget-object v8, v7, Lo0/b;->d:Ljava/lang/String;
+
+    invoke-virtual {v8}, Ljava/lang/String;->intern()Ljava/lang/String;
+
+    move-result-object v18
+
+    monitor-enter v18
+
+    :try_start_0
+    invoke-virtual/range {p0 .. p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lq0/b;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {v7}, LIg/k;->B(Ljava/lang/Object;)V
+
+    iget-object v8, v7, Lo0/b;->j:Ljava/lang/String;
 
     if-eqz v8, :cond_7
 
-    invoke-virtual {v7}, Ljava/io/File;->delete()Z
+    invoke-virtual {v8, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
 
-    move-result v7
+    move-result v9
 
-    if-nez v7, :cond_7
+    if-eqz v9, :cond_7
 
-    const-string v7, "ParallelProcessProvider"
+    new-instance v9, Ljava/io/File;
 
-    new-instance v8, Ljava/lang/StringBuilder;
+    invoke-direct {v9, v8}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {v9}, Ljava/io/File;->isFile()Z
 
-    const-string v9, "clearParallelProcessingDataByMiShow, file delete fail: "
+    move-result v10
 
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-eqz v10, :cond_7
 
-    invoke-virtual {v8, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v9}, Ljava/io/File;->delete()Z
 
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result v9
 
-    move-result-object v6
+    if-nez v9, :cond_7
 
-    new-array v8, v3, [Ljava/lang/Object;
+    const-string v9, "ParallelProcessProvider"
 
-    invoke-static {v7, v6, v8}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    new-instance v10, Ljava/lang/StringBuilder;
+
+    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v11, "clearParallelProcessingDataByMiShow, file delete fail: "
+
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v10, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v8
+
+    new-array v10, v3, [Ljava/lang/Object;
+
+    invoke-static {v9, v8, v10}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     goto :goto_2
 
@@ -813,215 +812,186 @@
 
     :cond_7
     :goto_2
-    iget-object v6, v14, Lm0/b;->c:Ljava/lang/Long;
+    iget-object v8, v7, Lo0/b;->c:Ljava/lang/Long;
 
-    if-nez v6, :cond_8
+    if-nez v8, :cond_8
 
-    const-string v6, "ParallelProcessProvider"
+    const-string v8, "ParallelProcessProvider"
 
-    new-instance v7, Ljava/lang/StringBuilder;
+    new-instance v9, Ljava/lang/StringBuilder;
 
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v8, "clearParallelProcessingDataByMiShow, media store id is null, task: "
+    const-string v10, "clearParallelProcessingDataByMiShow, media store id is null, task: "
 
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v7, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v9, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v7
 
-    new-array v8, v3, [Ljava/lang/Object;
+    new-array v9, v3, [Ljava/lang/Object;
 
-    invoke-static {v6, v7, v8}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v8, v7, v9}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    monitor-exit v19
+    monitor-exit v18
 
     goto :goto_1
 
     :cond_8
-    invoke-virtual {v6}, Ljava/lang/Long;->longValue()J
+    invoke-virtual {v8}, Ljava/lang/Long;->longValue()J
 
-    move-result-wide v11
+    move-result-wide v9
 
-    iget-object v13, v14, Lm0/b;->d:Ljava/lang/String;
+    iget-object v15, v7, Lo0/b;->d:Ljava/lang/String;
 
-    iget-wide v9, v14, Lm0/b;->r:J
+    iget-wide v11, v7, Lo0/b;->r:J
+
+    move-object v14, v7
 
     const-wide/16 v7, 0x0
 
     const/16 v16, 0x0
 
+    move-object/from16 v17, v14
+
+    const/4 v14, 0x0
+
+    move-object/from16 v19, v17
+
     const/16 v17, 0x0
 
-    const/16 v20, 0x0
+    move-object/from16 v3, v19
 
-    move v6, v2
+    invoke-static/range {v6 .. v17}, Ln4/C;->y(IJJJLandroid/content/Context;Landroid/location/Location;Ljava/lang/String;ZZ)V
 
-    move-wide/from16 v21, v9
+    const-string v7, "external"
 
-    move-wide v9, v11
+    invoke-static {v7}, Landroid/provider/MediaStore$Files;->getContentUri(Ljava/lang/String;)Landroid/net/Uri;
 
-    move-wide/from16 p1, v4
+    move-result-object v7
 
-    move-wide v3, v11
+    new-instance v8, Landroid/os/Bundle;
 
-    move-wide/from16 v11, v21
+    invoke-direct {v8}, Landroid/os/Bundle;-><init>()V
 
-    move-object v5, v13
+    const-string v11, "android:query-arg-match-pending"
 
-    move-object v13, v1
+    const/4 v12, 0x1
 
-    move-object/from16 v23, v14
+    invoke-virtual {v8, v11, v12}, Landroid/os/Bundle;->putInt(Ljava/lang/String;I)V
 
-    move-object/from16 v14, v17
+    new-instance v11, Ljava/lang/StringBuilder;
 
-    move/from16 v24, v15
+    invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
 
-    move-object v15, v5
+    const-string v12, "_id="
 
-    move/from16 v17, v20
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static/range {v6 .. v17}, Ll4/A;->y(IJJJLandroid/content/Context;Landroid/location/Location;Ljava/lang/String;ZZ)V
+    invoke-virtual {v11, v9, v10}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
-    const-string v5, "external"
+    invoke-virtual {v11}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-static {v5}, Landroid/provider/MediaStore$Files;->getContentUri(Ljava/lang/String;)Landroid/net/Uri;
+    move-result-object v9
 
-    move-result-object v5
+    const-string v10, "android:query-arg-sql-selection"
 
-    new-instance v6, Landroid/os/Bundle;
-
-    invoke-direct {v6}, Landroid/os/Bundle;-><init>()V
-
-    const-string v7, "android:query-arg-match-pending"
-
-    const/4 v8, 0x1
-
-    invoke-virtual {v6, v7, v8}, Landroid/os/Bundle;->putInt(Ljava/lang/String;I)V
-
-    new-instance v7, Ljava/lang/StringBuilder;
-
-    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v8, "_id="
-
-    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v3
-
-    const-string v4, "android:query-arg-sql-selection"
-
-    invoke-virtual {v6, v4, v3}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v8, v10, v9}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual/range {p0 .. p0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
 
+    move-result-object v9
+
+    invoke-virtual {v9}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+
+    move-result-object v9
+
+    invoke-virtual {v9, v7, v8}, Landroid/content/ContentResolver;->delete(Landroid/net/Uri;Landroid/os/Bundle;)I
+
+    move-result v7
+
+    const-string v8, "ParallelProcessProvider"
+
+    new-instance v9, Ljava/lang/StringBuilder;
+
+    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v10, "clearParallelProcessingDataByMiShow, delRows = "
+
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9, v7}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v10, ", task: "
+
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
     move-result-object v3
 
-    invoke-virtual {v3}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+    const/4 v9, 0x0
 
-    move-result-object v3
+    new-array v10, v9, [Ljava/lang/Object;
 
-    invoke-virtual {v3, v5, v6}, Landroid/content/ContentResolver;->delete(Landroid/net/Uri;Landroid/os/Bundle;)I
+    invoke-static {v8, v3, v10}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    move-result v3
+    add-int/2addr v2, v7
 
-    const-string v4, "ParallelProcessProvider"
-
-    new-instance v5, Ljava/lang/StringBuilder;
-
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-string v6, "clearParallelProcessingDataByMiShow, delRows = "
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v6, ", task: "
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-object/from16 v6, v23
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    const/4 v6, 0x0
-
-    new-array v7, v6, [Ljava/lang/Object;
-
-    invoke-static {v4, v5, v7}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    move/from16 v15, v24
-
-    add-int/2addr v15, v3
-
-    monitor-exit v19
-
-    move-wide/from16 v4, p1
+    monitor-exit v18
 
     const/4 v3, 0x0
 
     goto/16 :goto_1
 
     :goto_3
-    monitor-exit v19
+    monitor-exit v18
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     throw v0
 
     :cond_9
-    move-wide/from16 p1, v4
-
     const-string v0, "ParallelProcessProvider"
 
     const-string v1, "clearParallelProcessingDataByMiShow: deleteCount: "
 
-    const-string v2, ", time: "
+    const-string v3, ", time: "
 
-    invoke-static {v15, v1, v2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object v1
-
-    move-wide/from16 v2, p1
-
-    invoke-static {v2, v3, v1}, LA/l2;->b(JLjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v2, v1, v3}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
-    const/4 v2, 0x0
+    invoke-static {v4, v5, v1}, LC/T1;->g(JLjava/lang/StringBuilder;)Ljava/lang/String;
 
-    new-array v2, v2, [Ljava/lang/Object;
+    move-result-object v1
+
+    const/4 v9, 0x0
+
+    new-array v2, v9, [Ljava/lang/Object;
 
     invoke-static {v0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    new-instance v2, Landroid/os/Bundle;
+    new-instance v0, Landroid/os/Bundle;
 
-    invoke-direct {v2}, Landroid/os/Bundle;-><init>()V
+    invoke-direct {v0}, Landroid/os/Bundle;-><init>()V
 
-    const-string/jumbo v0, "watermark_leica_supported"
+    const-string/jumbo v1, "watermark_leica_supported"
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v1}, LG7/b;->s1()Z
+    invoke-virtual {v2}, LI7/c;->s1()Z
 
-    move-result v1
+    move-result v2
 
-    invoke-virtual {v2, v0, v1}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
+    invoke-virtual {v0, v1, v2}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
 
-    :goto_4
-    return-object v2
+    return-object v0
 
     :cond_a
     const-string/jumbo v1, "support_quickview_operation"
@@ -1038,7 +1008,7 @@
 
     const-string/jumbo v1, "support_quickview_operation"
 
-    invoke-static {}, LC9/d;->d()Z
+    invoke-static {}, LD9/d;->d()Z
 
     move-result v2
 
@@ -1103,7 +1073,7 @@
 
     move-result-wide v1
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lo0/b;
+    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lq0/b;
 
     move-result-object p3
 
@@ -1113,13 +1083,13 @@
 
     invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v3}, Lo0/b;->G(Ljava/lang/Long;)Lm0/b;
+    invoke-static {v3}, Lq0/b;->H(Ljava/lang/Long;)Lo0/b;
 
     move-result-object p3
 
     const-string v3, "deleteProcessingMetadata: mediaStoreId="
 
-    invoke-static {v1, v2, v3}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, v3}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1129,23 +1099,23 @@
 
     if-eqz p3, :cond_1
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lo0/b;
+    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lq0/b;
 
     move-result-object p2
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p3}, LFg/l;->z(Ljava/lang/Object;)V
+    invoke-static {p3}, LIg/k;->B(Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
 
     move-result-object p2
 
-    invoke-static {}, LC9/d;->b()I
+    invoke-static {}, LD9/d;->b()I
 
     move-result v0
 
-    invoke-static {p2, p3, v0}, Lq0/a;->d(Landroid/content/Context;Lm0/b;I)V
+    invoke-static {p2, p3, v0}, Ls0/a;->d(Landroid/content/Context;Lo0/b;I)V
 
     invoke-virtual {p0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
 
@@ -1162,16 +1132,15 @@
     invoke-virtual {p0, p1, p2}, Landroid/content/ContentResolver;->notifyChange(Landroid/net/Uri;Landroid/database/ContentObserver;)V
 
     :cond_0
-    const/4 p2, 0x1
+    const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const-string p0, "deleteProcessingMetadata: no match task found"
 
     invoke-static {v0, p0}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return p2
 
     :cond_2
@@ -1179,7 +1148,7 @@
 
     const-string p2, "Unrecognized uri: "
 
-    invoke-static {p1, p2}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1193,11 +1162,11 @@
 
     const-string p1, "copy failed: "
 
-    sget-boolean p3, Ll4/A;->q:Z
+    sget-boolean p3, Ln4/C;->q:Z
 
     if-nez p3, :cond_0
 
-    return-void
+    goto/16 :goto_5
 
     :cond_0
     new-instance p3, Ljava/io/File;
@@ -1222,7 +1191,7 @@
 
     new-instance v1, Ljava/io/File;
 
-    sget-object v2, LA/a4;->p:Ljava/util/concurrent/locks/ReentrantLock;
+    sget-object v2, LC/A3;->p:Ljava/util/concurrent/locks/ReentrantLock;
 
     const-string v2, "last_thumb"
 
@@ -1242,7 +1211,7 @@
 
     const/4 v3, 0x0
 
-    invoke-static {p0, v3}, LA/a4;->i(Landroid/content/Context;Landroid/content/ContentResolver;)LA/a4;
+    invoke-static {p0, v3}, LC/A3;->i(Landroid/content/Context;Landroid/content/ContentResolver;)LC/A3;
 
     move-result-object p0
 
@@ -1252,7 +1221,7 @@
 
     invoke-direct {v3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v0, p0, LA/a4;->a:Landroid/net/Uri;
+    iget-object v0, p0, LC/A3;->a:Landroid/net/Uri;
 
     invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -1262,7 +1231,7 @@
 
     invoke-virtual {p2, v0}, Ljava/io/PrintWriter;->println(Ljava/lang/String;)V
 
-    iget-object p0, p0, LA/a4;->b:Landroid/graphics/Bitmap;
+    iget-object p0, p0, LC/A3;->b:Landroid/graphics/Bitmap;
 
     if-eqz p0, :cond_1
 
@@ -1323,11 +1292,11 @@
     invoke-virtual {p2, p0}, Ljava/io/PrintWriter;->println(Ljava/lang/String;)V
 
     :goto_3
-    invoke-static {}, Ll0/b;->b()Lo0/b;
+    invoke-static {}, Ln0/b;->b()Lq0/b;
 
     move-result-object p0
 
-    invoke-virtual {p0}, LFg/l;->r()Ljava/util/ArrayList;
+    invoke-virtual {p0}, LIg/k;->q()Ljava/util/ArrayList;
 
     move-result-object p0
 
@@ -1353,7 +1322,7 @@
 
     move-result-object v2
 
-    check-cast v2, Lm0/b;
+    check-cast v2, Lo0/b;
 
     if-eqz v2, :cond_2
 
@@ -1379,7 +1348,7 @@
 
     invoke-virtual {p2, v3}, Ljava/io/PrintWriter;->println(Ljava/lang/String;)V
 
-    iget-object v2, v2, Lm0/b;->j:Ljava/lang/String;
+    iget-object v2, v2, Lo0/b;->j:Ljava/lang/String;
 
     invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
@@ -1404,7 +1373,7 @@
 
     invoke-direct {v5, p3, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    invoke-static {v4, v5, v0}, Ljc/y;->a(Ljava/io/File;Ljava/io/File;Z)V
+    invoke-static {v4, v5, v0}, Llc/x;->a(Ljava/io/File;Ljava/io/File;Z)V
     :try_end_5
     .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_1
 
@@ -1426,6 +1395,7 @@
     goto :goto_4
 
     :cond_3
+    :goto_5
     return-void
 .end method
 
@@ -1529,7 +1499,7 @@
     goto :goto_3
 
     :goto_4
-    sget-boolean p1, Ll4/A;->q:Z
+    sget-boolean p1, Ln4/C;->q:Z
 
     if-eqz p1, :cond_4
 
@@ -1557,7 +1527,7 @@
 
     const-string/jumbo v1, "queryProcessingMetadata:    projection = "
 
-    invoke-static {v0, p1, p3, v1}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p1, p3, v1}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -1591,7 +1561,7 @@
 
     const-string/jumbo v1, "queryProcessingMetadata: selectionArgs = "
 
-    invoke-static {v0, p1, p3, v1}, LA/O;->f(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p1, p3, v1}, LC/G;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -1626,27 +1596,25 @@
     invoke-static {v0, p1, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_4
-    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lo0/b;
+    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lq0/b;
 
     move-result-object p0
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LFg/l;->t()LPf/K;
+    invoke-static {}, LIg/k;->u()Lp0/b;
 
     move-result-object p0
 
-    iget-object p0, p0, LPf/K;->b:Ljava/lang/Object;
+    iget-object p0, p0, Lp0/b;->b:Lcom/android/camera/db/greendao/SaveTaskDao;
 
-    check-cast p0, Lcom/android/camera/db/greendao/SaveTaskDao;
+    iget-object p1, p0, Lwj/a;->f:Lzj/e;
 
-    iget-object p1, p0, Ltj/a;->f:Lwj/e;
+    iget-object v1, p1, Lzj/e;->b:Ljava/lang/String;
 
-    iget-object v1, p1, Lwj/e;->b:Ljava/lang/String;
+    iget-object p0, p0, Lwj/a;->b:LX1/G;
 
-    iget-object p0, p0, Ltj/a;->b:LVa/c;
-
-    iget-object p0, p0, LVa/c;->a:Ljava/lang/Object;
+    iget-object p0, p0, LX1/G;->b:Ljava/lang/Object;
 
     move-object v0, p0
 
@@ -1753,7 +1721,7 @@
 
     invoke-static {p0, v0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->a(Ljava/lang/String;Z)V
 
-    goto/16 :goto_7
+    return-object v4
 
     :cond_0
     const/4 v1, 0x1
@@ -1838,7 +1806,7 @@
 
     const-string v6, " | "
 
-    invoke-static {v1, v6, v5}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v6, v5}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1846,17 +1814,17 @@
 
     invoke-static {v2, v1, v6}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lo0/b;
+    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lq0/b;
 
     move-result-object v1
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v5}, Lo0/b;->H(Ljava/lang/String;)Lm0/b;
+    invoke-static {v5}, Lq0/b;->I(Ljava/lang/String;)Lo0/b;
 
     move-result-object v1
 
-    iput-object v3, v1, Lm0/b;->c:Ljava/lang/Long;
+    iput-object v3, v1, Lo0/b;->c:Ljava/lang/Long;
 
     const-string/jumbo v2, "thumbnail_path"
 
@@ -1864,7 +1832,7 @@
 
     move-result-object v2
 
-    iput-object v2, v1, Lm0/b;->j:Ljava/lang/String;
+    iput-object v2, v1, Lo0/b;->j:Ljava/lang/String;
 
     const-string/jumbo v2, "size"
 
@@ -1886,7 +1854,7 @@
     move-result-wide v7
 
     :goto_2
-    iput-wide v7, v1, Lm0/b;->k:J
+    iput-wide v7, v1, Lo0/b;->k:J
 
     const-string v2, "mime_type"
 
@@ -1894,7 +1862,7 @@
 
     move-result-object v2
 
-    iput-object v2, v1, Lm0/b;->l:Ljava/lang/String;
+    iput-object v2, v1, Lo0/b;->l:Ljava/lang/String;
 
     const-string v2, "date_taken"
 
@@ -1914,7 +1882,7 @@
     move-result-wide v7
 
     :goto_3
-    iput-wide v7, v1, Lm0/b;->m:J
+    iput-wide v7, v1, Lo0/b;->m:J
 
     const-string/jumbo v2, "width"
 
@@ -1934,7 +1902,7 @@
     move-result v2
 
     :goto_4
-    iput v2, v1, Lm0/b;->n:I
+    iput v2, v1, Lo0/b;->n:I
 
     const-string v2, "height"
 
@@ -1952,7 +1920,7 @@
     move-result v0
 
     :goto_5
-    iput v0, v1, Lm0/b;->o:I
+    iput v0, v1, Lo0/b;->o:I
 
     const-string v0, "bucket_id"
 
@@ -1960,7 +1928,7 @@
 
     move-result-object v0
 
-    iput-object v0, v1, Lm0/b;->p:Ljava/lang/String;
+    iput-object v0, v1, Lo0/b;->p:Ljava/lang/String;
 
     const-string v0, "capture_timestamp"
 
@@ -1978,15 +1946,15 @@
     move-result-wide v5
 
     :goto_6
-    iput-wide v5, v1, Lm0/b;->r:J
+    iput-wide v5, v1, Lo0/b;->r:J
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lo0/b;
+    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lq0/b;
 
     move-result-object p2
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v1}, LFg/l;->B(Lm0/b;)V
+    invoke-static {v1}, LIg/k;->C(Lo0/b;)V
 
     invoke-virtual {v3}, Ljava/lang/Long;->toString()Ljava/lang/String;
 
@@ -2009,10 +1977,7 @@
     invoke-virtual {p0, p1, v4}, Landroid/content/ContentResolver;->notifyChange(Landroid/net/Uri;Landroid/database/ContentObserver;)V
 
     :cond_8
-    move-object v4, p1
-
-    :goto_7
-    return-object v4
+    return-object p1
 .end method
 
 .method public final onCreate()Z
@@ -2166,7 +2131,7 @@
 
     const/4 p0, 0x0
 
-    goto/16 :goto_1
+    return-object p0
 
     :cond_1
     new-instance p2, Ljava/lang/StringBuilder;
@@ -2189,7 +2154,7 @@
 
     move-result-wide p1
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lo0/b;
+    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lq0/b;
 
     move-result-object v2
 
@@ -2199,7 +2164,7 @@
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v3}, Lo0/b;->G(Ljava/lang/Long;)Lm0/b;
+    invoke-static {v3}, Lq0/b;->H(Ljava/lang/Long;)Lo0/b;
 
     move-result-object v2
 
@@ -2237,7 +2202,7 @@
 
     move-result-object v3
 
-    invoke-static {v3, v2}, Ll4/k;->b(Landroid/content/Context;Landroid/net/Uri;)Ljava/lang/String;
+    invoke-static {v3, v2}, Ln4/l;->b(Landroid/content/Context;Landroid/net/Uri;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -2279,7 +2244,7 @@
 
     move-result-object p0
 
-    invoke-static {p0, v3}, Ll4/k;->b(Landroid/content/Context;Landroid/net/Uri;)Ljava/lang/String;
+    invoke-static {p0, v3}, Ln4/l;->b(Landroid/content/Context;Landroid/net/Uri;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2310,11 +2275,11 @@
     goto :goto_0
 
     :cond_2
-    iget-object v3, v2, Lm0/b;->j:Ljava/lang/String;
+    iget-object v3, v2, Lo0/b;->j:Ljava/lang/String;
 
     const-string p0, "loadProcessingImage: thumbnail: "
 
-    invoke-static {p0, v3}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v3}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2336,7 +2301,6 @@
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
     :cond_4
@@ -2344,7 +2308,7 @@
 
     const-string v0, "File does not exist: "
 
-    invoke-static {p1, p2, v0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -2357,7 +2321,7 @@
 
     const-string/jumbo p1, "untrusted package: "
 
-    invoke-static {p1, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -2370,7 +2334,7 @@
 
     const-string p1, "could not get caller signatures: "
 
-    invoke-static {p1, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -2458,7 +2422,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p1}, Landroid/content/ContentUris;->parseId(Landroid/net/Uri;)J
@@ -2485,32 +2449,31 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
-    const-string v0, "limit"
+    move-object v0, p0
 
-    invoke-virtual {p1, v0}, Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;
+    move-object v2, p2
 
-    move-result-object v7
+    move-object v3, p3
 
-    const/4 v2, 0x0
+    move-object v4, p4
 
-    move-object v1, p0
+    move-object v5, p5
 
-    move-object v3, p2
+    const-string p0, "limit"
 
-    move-object v4, p3
+    invoke-virtual {p1, p0}, Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;
 
-    move-object v5, p4
+    move-result-object v6
 
-    move-object v6, p5
+    const/4 v1, 0x0
 
-    invoke-virtual/range {v1 .. v7}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->f(Ljava/lang/Long;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+    invoke-virtual/range {v0 .. v6}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->f(Ljava/lang/Long;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2581,7 +2544,7 @@
 
     invoke-static {p0, p3}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->a(Ljava/lang/String;Z)V
 
-    goto :goto_3
+    return p3
 
     :cond_0
     const/4 p4, 0x1
@@ -2634,7 +2597,7 @@
 
     invoke-static {v1, p2}, Lcom/android/camera/log/Log;->v(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lo0/b;
+    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lq0/b;
 
     move-result-object p2
 
@@ -2644,21 +2607,21 @@
 
     invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v0}, Lo0/b;->G(Ljava/lang/Long;)Lm0/b;
+    invoke-static {v0}, Lq0/b;->H(Ljava/lang/Long;)Lo0/b;
 
     move-result-object p2
 
     if-eqz p2, :cond_3
 
-    iput p3, p2, Lm0/b;->f:I
+    iput p3, p2, Lo0/b;->f:I
 
-    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lo0/b;
+    invoke-virtual {p0}, Lcom/xiaomi/camera/parallelservice/provider/ParallelProcessProvider;->c()Lq0/b;
 
     move-result-object p3
 
     invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p2}, LFg/l;->B(Lm0/b;)V
+    invoke-static {p2}, LIg/k;->C(Lo0/b;)V
 
     goto :goto_2
 
@@ -2683,8 +2646,5 @@
     invoke-virtual {p0, p1, p2}, Landroid/content/ContentResolver;->notifyChange(Landroid/net/Uri;Landroid/database/ContentObserver;)V
 
     :cond_4
-    move p3, p4
-
-    :goto_3
-    return p3
+    return p4
 .end method

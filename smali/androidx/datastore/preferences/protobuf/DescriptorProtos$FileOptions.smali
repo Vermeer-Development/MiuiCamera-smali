@@ -2034,7 +2034,7 @@
 
 # virtual methods
 .method public final dynamicMethod(Landroidx/datastore/preferences/protobuf/GeneratedMessageLite$MethodToInvoke;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 25
+    .locals 26
 
     move-object/from16 v0, p0
 
@@ -2115,7 +2115,7 @@
     :goto_1
     monitor-exit v1
 
-    goto :goto_3
+    return-object v0
 
     :goto_2
     monitor-exit v1
@@ -2125,7 +2125,6 @@
     throw v0
 
     :cond_2
-    :goto_3
     return-object v0
 
     :pswitch_3
@@ -2134,57 +2133,57 @@
     return-object v0
 
     :pswitch_4
-    const-string v1, "bitField0_"
+    const-string v2, "bitField0_"
 
-    const-string v2, "javaPackage_"
+    const-string v3, "javaPackage_"
 
-    const-string v3, "javaOuterClassname_"
+    const-string v4, "javaOuterClassname_"
 
-    const-string v4, "optimizeFor_"
+    const-string/jumbo v5, "optimizeFor_"
 
     invoke-static {}, Landroidx/datastore/preferences/protobuf/DescriptorProtos$FileOptions$OptimizeMode;->internalGetVerifier()Landroidx/datastore/preferences/protobuf/Internal$EnumVerifier;
 
-    move-result-object v5
+    move-result-object v6
 
-    const-string v6, "javaMultipleFiles_"
+    const-string v7, "javaMultipleFiles_"
 
-    const-string v7, "goPackage_"
+    const-string v8, "goPackage_"
 
-    const-string v8, "ccGenericServices_"
+    const-string v9, "ccGenericServices_"
 
-    const-string v9, "javaGenericServices_"
+    const-string v10, "javaGenericServices_"
 
-    const-string/jumbo v10, "pyGenericServices_"
+    const-string/jumbo v11, "pyGenericServices_"
 
-    const-string v11, "javaGenerateEqualsAndHash_"
+    const-string v12, "javaGenerateEqualsAndHash_"
 
-    const-string v12, "deprecated_"
+    const-string v13, "deprecated_"
 
-    const-string v13, "javaStringCheckUtf8_"
+    const-string v14, "javaStringCheckUtf8_"
 
-    const-string v14, "ccEnableArenas_"
+    const-string v15, "ccEnableArenas_"
 
-    const-string v15, "objcClassPrefix_"
+    const-string v16, "objcClassPrefix_"
 
-    const-string v16, "csharpNamespace_"
+    const-string v17, "csharpNamespace_"
 
-    const-string/jumbo v17, "swiftPrefix_"
+    const-string/jumbo v18, "swiftPrefix_"
 
-    const-string v18, "phpClassPrefix_"
+    const-string/jumbo v19, "phpClassPrefix_"
 
-    const-string v19, "phpNamespace_"
+    const-string/jumbo v20, "phpNamespace_"
 
-    const-string v20, "phpMetadataNamespace_"
+    const-string/jumbo v21, "phpMetadataNamespace_"
 
-    const-string/jumbo v21, "rubyPackage_"
+    const-string/jumbo v22, "rubyPackage_"
 
-    const-string v22, "features_"
+    const-string v23, "features_"
 
-    const-string/jumbo v23, "uninterpretedOption_"
+    const-string/jumbo v24, "uninterpretedOption_"
 
-    const-class v24, Landroidx/datastore/preferences/protobuf/DescriptorProtos$UninterpretedOption;
+    const-class v25, Landroidx/datastore/preferences/protobuf/DescriptorProtos$UninterpretedOption;
 
-    filled-new-array/range {v1 .. v24}, [Ljava/lang/Object;
+    filled-new-array/range {v2 .. v25}, [Ljava/lang/Object;
 
     move-result-object v0
 
@@ -2606,12 +2605,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2626,12 +2624,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2646,12 +2643,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2666,12 +2662,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2688,12 +2683,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2708,12 +2702,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2730,12 +2723,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2750,12 +2742,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2770,12 +2761,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2790,12 +2780,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2810,13 +2799,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public hasJavaStringCheckUtf8()Z
@@ -2830,12 +2818,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2850,12 +2837,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2870,12 +2856,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2892,12 +2877,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2914,12 +2898,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2936,12 +2919,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2956,12 +2938,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2978,12 +2959,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2998,11 +2978,10 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method

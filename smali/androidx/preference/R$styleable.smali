@@ -302,7 +302,7 @@
 
     const v0, 0x101030e
 
-    const v1, 0x7f040707
+    const v1, 0x7f040709
 
     filled-new-array {v0, v1}, [I
 
@@ -326,7 +326,7 @@
 
     sput-object v0, Landroidx/preference/R$styleable;->DialogPreference:[I
 
-    const v0, 0x7f04093d
+    const v0, 0x7f04093f
 
     filled-new-array {v0}, [I
 
@@ -338,9 +338,9 @@
 
     const v2, 0x10101f8
 
-    const v3, 0x7f04031e
+    const v3, 0x7f040320
 
-    const v4, 0x7f040321
+    const v4, 0x7f040323
 
     filled-new-array {v1, v2, v3, v4, v0}, [I
 
@@ -382,9 +382,9 @@
 
     sput-object v0, Landroidx/preference/R$styleable;->PreferenceFragmentCompat:[I
 
-    const v0, 0x7f040424
+    const v0, 0x7f040426
 
-    const v1, 0x7f04060d
+    const v1, 0x7f04060f
 
     const v2, 0x10101e7
 
@@ -394,9 +394,9 @@
 
     sput-object v0, Landroidx/preference/R$styleable;->PreferenceGroup:[I
 
-    const v0, 0x7f04053e
+    const v0, 0x7f040540
 
-    const v1, 0x7f040547
+    const v1, 0x7f040549
 
     const v2, 0x101011f
 
@@ -445,9 +445,9 @@
         0x10101ef
         0x10101f0
         0x10101f1
-        0x7f0402c2
-        0x7f040800
-        0x7f040801
+        0x7f0402c3
+        0x7f040802
+        0x7f040803
     .end array-data
 
     :array_1
@@ -458,12 +458,12 @@
         0x10101f5
         0x10101f6
         0x10101f7
-        0x7f0402ac
         0x7f0402ad
-        0x7f0402b3
-        0x7f0402bd
-        0x7f0405f2
-        0x7f040656
+        0x7f0402ae
+        0x7f0402b4
+        0x7f0402be
+        0x7f0405f4
+        0x7f040658
     .end array-data
 
     :array_2
@@ -488,43 +488,43 @@
         0x7f040096
         0x7f040298
         0x7f04029d
-        0x7f040308
-        0x7f04030b
-        0x7f0403a4
-        0x7f0403f6
-        0x7f0403fd
-        0x7f04042f
-        0x7f04045b
-        0x7f04046e
-        0x7f04060c
-        0x7f040636
-        0x7f040706
-        0x7f04072e
-        0x7f040758
-        0x7f0407ff
-        0x7f0408cf
-        0x7f040958
+        0x7f04030a
+        0x7f04030d
+        0x7f0403a6
+        0x7f0403f8
+        0x7f0403ff
+        0x7f040431
+        0x7f04045d
+        0x7f040470
+        0x7f04060e
+        0x7f040638
+        0x7f040708
+        0x7f040730
+        0x7f04075a
+        0x7f040801
+        0x7f0408d1
+        0x7f04095a
     .end array-data
 
     :array_3
     .array-data 4
         0x7f040174
-        0x7f0402b6
-        0x7f0402f2
-        0x7f0402ff
-        0x7f040662
+        0x7f0402b7
+        0x7f0402f4
+        0x7f040301
         0x7f040664
-        0x7f040665
-        0x7f04066c
-        0x7f04066d
+        0x7f040666
+        0x7f040667
         0x7f04066e
-        0x7f040674
-        0x7f040686
-        0x7f04068e
-        0x7f04068f
-        0x7f0406ff
-        0x7f040810
-        0x7f040811
+        0x7f04066f
+        0x7f040670
+        0x7f040676
+        0x7f040688
+        0x7f040690
+        0x7f040691
+        0x7f040701
+        0x7f040812
+        0x7f040813
     .end array-data
 
     :array_4
@@ -532,10 +532,10 @@
         0x10100f2
         0x1010136
         0x7f04008d
-        0x7f04055d
-        0x7f0406fc
-        0x7f04073e
-        0x7f040938
+        0x7f04055f
+        0x7f0406fe
+        0x7f040740
+        0x7f04093a
     .end array-data
 
     :array_5
@@ -545,11 +545,11 @@
         0x10101f1
         0x101036b
         0x101036c
-        0x7f0402c2
-        0x7f040800
-        0x7f040801
-        0x7f040814
-        0x7f040815
+        0x7f0402c3
+        0x7f040802
+        0x7f040803
+        0x7f040816
+        0x7f040817
     .end array-data
 
     :array_6
@@ -559,11 +559,11 @@
         0x10101f1
         0x101036b
         0x101036c
-        0x7f0402c2
-        0x7f040800
-        0x7f040801
-        0x7f040814
-        0x7f040815
+        0x7f0402c3
+        0x7f040802
+        0x7f040803
+        0x7f040816
+        0x7f040817
     .end array-data
 .end method
 

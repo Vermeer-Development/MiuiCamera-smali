@@ -48,7 +48,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p0, Lcom/google/android/gms/common/api/ApiException;
@@ -61,6 +61,5 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method

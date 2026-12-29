@@ -50,7 +50,7 @@
 
     if-nez p2, :cond_0
 
-    invoke-static {p0}, Lni/b;->b(Landroid/view/View;)V
+    invoke-static {p0}, Lri/b;->b(Landroid/view/View;)V
 
     :cond_0
     return-object p0

@@ -113,7 +113,7 @@
     invoke-virtual {p1, v2, v5, v3, v5}, Landroid/graphics/Rect;->set(IIII)V
 
     :goto_4
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result p4
 
@@ -133,12 +133,11 @@
 
     invoke-virtual {p1, p0, v5, v4, v5}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_5
+    return-void
 
     :cond_5
     invoke-virtual {p1, v4, v5, p0, v5}, Landroid/graphics/Rect;->set(IIII)V
 
     :cond_6
-    :goto_5
     return-void
 .end method

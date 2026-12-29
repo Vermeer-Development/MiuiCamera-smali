@@ -160,6 +160,8 @@
 
     const/4 v2, 0x2
 
+    const/4 v3, 0x0
+
     .line 2
     invoke-virtual/range {p1 .. p1}, Lcom/google/zxing/Result;->getBarcodeFormat()Lcom/google/zxing/BarcodeFormat;
 
@@ -184,6 +186,8 @@
     new-instance v4, Ljava/util/HashMap;
 
     invoke-direct {v4}, Ljava/util/HashMap;-><init>()V
+
+    move v5, v3
 
     move-object v9, v6
 
@@ -210,8 +214,6 @@
     move-object/from16 v20, v19
 
     move-object/from16 v21, v20
-
-    const/4 v5, 0x0
 
     .line 6
     :goto_0
@@ -261,16 +263,20 @@
 
     sparse-switch v23, :sswitch_data_0
 
+    move-object/from16 v23, v6
+
     goto/16 :goto_1
 
     :sswitch_0
-    const-string v3, "3933"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3933"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_2
+    move-result v6
+
+    if-nez v6, :cond_2
 
     goto/16 :goto_1
 
@@ -280,13 +286,15 @@
     goto/16 :goto_1
 
     :sswitch_1
-    const-string v3, "3932"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3932"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_3
+    move-result v6
+
+    if-nez v6, :cond_3
 
     goto/16 :goto_1
 
@@ -296,13 +304,15 @@
     goto/16 :goto_1
 
     :sswitch_2
-    const-string v3, "3931"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3931"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_4
+    move-result v6
+
+    if-nez v6, :cond_4
 
     goto/16 :goto_1
 
@@ -312,13 +322,15 @@
     goto/16 :goto_1
 
     :sswitch_3
-    const-string v3, "3930"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3930"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_5
+    move-result v6
+
+    if-nez v6, :cond_5
 
     goto/16 :goto_1
 
@@ -328,13 +340,15 @@
     goto/16 :goto_1
 
     :sswitch_4
-    const-string v3, "3923"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3923"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_6
+    move-result v6
+
+    if-nez v6, :cond_6
 
     goto/16 :goto_1
 
@@ -344,13 +358,15 @@
     goto/16 :goto_1
 
     :sswitch_5
-    const-string v3, "3922"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3922"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_7
+    move-result v6
+
+    if-nez v6, :cond_7
 
     goto/16 :goto_1
 
@@ -360,13 +376,15 @@
     goto/16 :goto_1
 
     :sswitch_6
-    const-string v3, "3921"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3921"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_8
+    move-result v6
+
+    if-nez v6, :cond_8
 
     goto/16 :goto_1
 
@@ -376,13 +394,15 @@
     goto/16 :goto_1
 
     :sswitch_7
-    const-string v3, "3920"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3920"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_9
+    move-result v6
+
+    if-nez v6, :cond_9
 
     goto/16 :goto_1
 
@@ -392,13 +412,15 @@
     goto/16 :goto_1
 
     :sswitch_8
-    const-string v3, "3209"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3209"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_a
+    move-result v6
+
+    if-nez v6, :cond_a
 
     goto/16 :goto_1
 
@@ -408,13 +430,15 @@
     goto/16 :goto_1
 
     :sswitch_9
-    const-string v3, "3208"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3208"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_b
+    move-result v6
+
+    if-nez v6, :cond_b
 
     goto/16 :goto_1
 
@@ -424,13 +448,15 @@
     goto/16 :goto_1
 
     :sswitch_a
-    const-string v3, "3207"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3207"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_c
+    move-result v6
+
+    if-nez v6, :cond_c
 
     goto/16 :goto_1
 
@@ -440,13 +466,15 @@
     goto/16 :goto_1
 
     :sswitch_b
-    const-string v3, "3206"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3206"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_d
+    move-result v6
+
+    if-nez v6, :cond_d
 
     goto/16 :goto_1
 
@@ -456,13 +484,15 @@
     goto/16 :goto_1
 
     :sswitch_c
-    const-string v3, "3205"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3205"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_e
+    move-result v6
+
+    if-nez v6, :cond_e
 
     goto/16 :goto_1
 
@@ -472,13 +502,15 @@
     goto/16 :goto_1
 
     :sswitch_d
-    const-string v3, "3204"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3204"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_f
+    move-result v6
+
+    if-nez v6, :cond_f
 
     goto/16 :goto_1
 
@@ -488,13 +520,15 @@
     goto/16 :goto_1
 
     :sswitch_e
-    const-string v3, "3203"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3203"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_10
+    move-result v6
+
+    if-nez v6, :cond_10
 
     goto/16 :goto_1
 
@@ -504,13 +538,15 @@
     goto/16 :goto_1
 
     :sswitch_f
-    const-string v3, "3202"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3202"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_11
+    move-result v6
+
+    if-nez v6, :cond_11
 
     goto/16 :goto_1
 
@@ -520,13 +556,15 @@
     goto/16 :goto_1
 
     :sswitch_10
-    const-string v3, "3201"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3201"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_12
+    move-result v6
+
+    if-nez v6, :cond_12
 
     goto/16 :goto_1
 
@@ -536,13 +574,15 @@
     goto/16 :goto_1
 
     :sswitch_11
-    const-string v3, "3200"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3200"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_13
+    move-result v6
+
+    if-nez v6, :cond_13
 
     goto/16 :goto_1
 
@@ -552,13 +592,15 @@
     goto/16 :goto_1
 
     :sswitch_12
-    const-string v3, "3109"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3109"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_14
+    move-result v6
+
+    if-nez v6, :cond_14
 
     goto/16 :goto_1
 
@@ -568,13 +610,15 @@
     goto/16 :goto_1
 
     :sswitch_13
-    const-string v3, "3108"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3108"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_15
+    move-result v6
+
+    if-nez v6, :cond_15
 
     goto/16 :goto_1
 
@@ -584,13 +628,15 @@
     goto/16 :goto_1
 
     :sswitch_14
-    const-string v3, "3107"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3107"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_16
+    move-result v6
+
+    if-nez v6, :cond_16
 
     goto/16 :goto_1
 
@@ -600,13 +646,15 @@
     goto/16 :goto_1
 
     :sswitch_15
-    const-string v3, "3106"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3106"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_17
+    move-result v6
+
+    if-nez v6, :cond_17
 
     goto/16 :goto_1
 
@@ -616,13 +664,15 @@
     goto/16 :goto_1
 
     :sswitch_16
-    const-string v3, "3105"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3105"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_18
+    move-result v6
+
+    if-nez v6, :cond_18
 
     goto/16 :goto_1
 
@@ -632,13 +682,15 @@
     goto/16 :goto_1
 
     :sswitch_17
-    const-string v3, "3104"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3104"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_19
+    move-result v6
+
+    if-nez v6, :cond_19
 
     goto/16 :goto_1
 
@@ -648,13 +700,15 @@
     goto/16 :goto_1
 
     :sswitch_18
-    const-string v3, "3103"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3103"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_1a
+    move-result v6
+
+    if-nez v6, :cond_1a
 
     goto/16 :goto_1
 
@@ -664,13 +718,15 @@
     goto/16 :goto_1
 
     :sswitch_19
-    const-string v3, "3102"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3102"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_1b
+    move-result v6
+
+    if-nez v6, :cond_1b
 
     goto/16 :goto_1
 
@@ -680,13 +736,15 @@
     goto/16 :goto_1
 
     :sswitch_1a
-    const-string v3, "3101"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3101"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_1c
+    move-result v6
+
+    if-nez v6, :cond_1c
 
     goto/16 :goto_1
 
@@ -696,31 +754,35 @@
     goto/16 :goto_1
 
     :sswitch_1b
-    const-string v3, "3100"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "3100"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_1d
+    move-result v6
 
-    goto :goto_1
+    if-nez v6, :cond_1d
+
+    goto/16 :goto_1
 
     :cond_1d
     const/16 v22, 0x7
 
-    goto :goto_1
+    goto/16 :goto_1
 
     :sswitch_1c
-    const-string v3, "17"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "17"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_1e
+    move-result v6
 
-    goto :goto_1
+    if-nez v6, :cond_1e
+
+    goto/16 :goto_1
 
     :cond_1e
     const/16 v22, 0x6
@@ -728,13 +790,15 @@
     goto :goto_1
 
     :sswitch_1d
-    const-string v3, "15"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "15"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_1f
+    move-result v6
+
+    if-nez v6, :cond_1f
 
     goto :goto_1
 
@@ -744,13 +808,15 @@
     goto :goto_1
 
     :sswitch_1e
-    const-string v3, "13"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "13"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_20
+    move-result v6
+
+    if-nez v6, :cond_20
 
     goto :goto_1
 
@@ -760,13 +826,15 @@
     goto :goto_1
 
     :sswitch_1f
-    const-string v3, "11"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "11"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_21
+    move-result v6
+
+    if-nez v6, :cond_21
 
     goto :goto_1
 
@@ -776,13 +844,15 @@
     goto :goto_1
 
     :sswitch_20
-    const-string v3, "10"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "10"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_22
+    move-result v6
+
+    if-nez v6, :cond_22
 
     goto :goto_1
 
@@ -792,13 +862,15 @@
     goto :goto_1
 
     :sswitch_21
-    const-string v3, "01"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "01"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_23
+    move-result v6
+
+    if-nez v6, :cond_23
 
     goto :goto_1
 
@@ -808,18 +880,20 @@
     goto :goto_1
 
     :sswitch_22
-    const-string v3, "00"
+    move-object/from16 v23, v6
 
-    invoke-virtual {v7, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    const-string v6, "00"
 
-    move-result v3
+    invoke-virtual {v7, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    if-nez v3, :cond_24
+    move-result v6
+
+    if-nez v6, :cond_24
 
     goto :goto_1
 
     :cond_24
-    const/16 v22, 0x0
+    move/from16 v22, v3
 
     :goto_1
     packed-switch v22, :pswitch_data_0
@@ -827,27 +901,23 @@
     .line 12
     invoke-virtual {v4, v7, v2}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/4 v3, 0x0
-
     goto :goto_3
 
     .line 13
     :pswitch_0
     invoke-virtual {v2}, Ljava/lang/String;->length()I
 
-    move-result v3
+    move-result v6
 
-    if-ge v3, v0, :cond_25
+    if-ge v6, v0, :cond_25
 
-    return-object v6
+    return-object v23
 
     .line 14
     :cond_25
     invoke-virtual {v2, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v19
-
-    const/4 v3, 0x0
 
     .line 15
     invoke-virtual {v2, v3, v1}, Ljava/lang/String;->substring(II)Ljava/lang/String;
@@ -861,10 +931,8 @@
 
     goto :goto_3
 
-    :pswitch_1
-    const/4 v3, 0x0
-
     .line 17
+    :pswitch_1
     invoke-virtual {v7, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v20
@@ -873,10 +941,8 @@
 
     goto :goto_3
 
-    :pswitch_2
-    const/4 v3, 0x0
-
     .line 18
+    :pswitch_2
     invoke-virtual {v7, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v18
@@ -889,10 +955,8 @@
 
     goto :goto_3
 
-    :pswitch_3
-    const/4 v3, 0x0
-
     .line 20
+    :pswitch_3
     invoke-virtual {v7, v1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     move-result-object v18
@@ -903,68 +967,56 @@
     goto :goto_2
 
     :pswitch_4
-    const/4 v3, 0x0
-
     move-object v15, v2
 
     goto :goto_3
 
     :pswitch_5
-    const/4 v3, 0x0
-
     move-object v14, v2
 
     goto :goto_3
 
     :pswitch_6
-    const/4 v3, 0x0
-
     move-object v13, v2
 
     goto :goto_3
 
     :pswitch_7
-    const/4 v3, 0x0
-
     move-object v12, v2
 
     goto :goto_3
 
     :pswitch_8
-    const/4 v3, 0x0
-
     move-object v11, v2
 
     goto :goto_3
 
     :pswitch_9
-    const/4 v3, 0x0
-
     move-object v9, v2
 
     goto :goto_3
 
     :pswitch_a
-    const/4 v3, 0x0
-
     move-object v10, v2
 
     :goto_3
+    move-object/from16 v6, v23
+
     const/4 v2, 0x2
 
     goto/16 :goto_0
 
     .line 22
     :cond_26
-    new-instance v0, Lcom/google/zxing/client/result/ExpandedProductParsedResult;
-
-    move-object v7, v0
+    new-instance v7, Lcom/google/zxing/client/result/ExpandedProductParsedResult;
 
     move-object/from16 v22, v4
 
     invoke-direct/range {v7 .. v22}, Lcom/google/zxing/client/result/ExpandedProductParsedResult;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;)V
 
-    return-object v0
+    return-object v7
+
+    nop
 
     :sswitch_data_0
     .sparse-switch

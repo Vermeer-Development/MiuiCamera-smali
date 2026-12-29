@@ -30,7 +30,7 @@
         "(Landroidx/work/impl/WorkerWrapper$Builder;)V",
         "Landroidx/work/impl/WorkerWrapper$Resolution;",
         "runWorker",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "Landroidx/work/ListenableWorker$Result;",
         "result",
         "",
@@ -45,7 +45,7 @@
         "()Z",
         "",
         "workSpecId",
-        "Lkf/A;",
+        "Lnf/x;",
         "iterativelyFailWorkAndDependents",
         "(Ljava/lang/String;)V",
         "reschedule",
@@ -99,9 +99,9 @@
         "Landroidx/work/impl/model/DependencyDao;",
         "Ljava/util/List;",
         "workDescription",
-        "LSg/s;",
+        "LVg/s;",
         "workerJob",
-        "LSg/s;",
+        "LVg/s;",
         "Landroidx/work/impl/model/WorkGenerationalId;",
         "getWorkGenerationalId",
         "()Landroidx/work/impl/model/WorkGenerationalId;",
@@ -157,7 +157,7 @@
 
 .field private final workTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
 
-.field private final workerJob:LSg/s;
+.field private final workerJob:LVg/s;
 
 
 # direct methods
@@ -252,11 +252,11 @@
 
     iput-object p1, p0, Landroidx/work/impl/WorkerWrapper;->workDescription:Ljava/lang/String;
 
-    invoke-static {}, LSg/l;->a()LSg/p0;
+    invoke-static {}, Lca/A;->c()LVg/n0;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/work/impl/WorkerWrapper;->workerJob:LSg/s;
+    iput-object p1, p0, Landroidx/work/impl/WorkerWrapper;->workerJob:LVg/s;
 
     return-void
 .end method
@@ -303,10 +303,10 @@
     return-object p0
 .end method
 
-.method public static final synthetic access$getWorkerJob$p(Landroidx/work/impl/WorkerWrapper;)LSg/s;
+.method public static final synthetic access$getWorkerJob$p(Landroidx/work/impl/WorkerWrapper;)LVg/s;
     .locals 0
 
-    iget-object p0, p0, Landroidx/work/impl/WorkerWrapper;->workerJob:LSg/s;
+    iget-object p0, p0, Landroidx/work/impl/WorkerWrapper;->workerJob:LVg/s;
 
     return-object p0
 .end method
@@ -331,10 +331,10 @@
     return p0
 .end method
 
-.method public static final synthetic access$runWorker(Landroidx/work/impl/WorkerWrapper;Lof/e;)Ljava/lang/Object;
+.method public static final synthetic access$runWorker(Landroidx/work/impl/WorkerWrapper;Lrf/e;)Ljava/lang/Object;
     .locals 0
 
-    invoke-direct {p0, p1}, Landroidx/work/impl/WorkerWrapper;->runWorker(Lof/e;)Ljava/lang/Object;
+    invoke-direct {p0, p1}, Landroidx/work/impl/WorkerWrapper;->runWorker(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -391,13 +391,13 @@
 
     const/16 v6, 0x3e
 
-    invoke-static/range {v1 .. v6}, Llf/t;->V(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lzf/l;I)Ljava/lang/String;
+    invoke-static/range {v1 .. v6}, Lof/u;->X(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LCf/l;I)Ljava/lang/String;
 
     move-result-object p0
 
     const-string p1, " } ]"
 
-    invoke-static {v0, p0, p1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, p1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -447,14 +447,14 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-direct {p0, p1}, Landroidx/work/impl/WorkerWrapper;->setSucceeded(Landroidx/work/ListenableWorker$Result;)Z
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     instance-of v0, p1, Landroidx/work/ListenableWorker$Result$Retry;
@@ -491,7 +491,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_2
     invoke-static {}, Landroidx/work/impl/WorkerWrapperKt;->access$getTAG$p()Ljava/lang/String;
@@ -530,7 +530,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_3
     if-nez p1, :cond_4
@@ -544,7 +544,6 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -555,18 +554,18 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Llf/n;->x([Ljava/lang/Object;)Ljava/util/ArrayList;
+    invoke-static {p1}, Lof/o;->z([Ljava/lang/Object;)Ljava/util/ArrayList;
 
     move-result-object p1
 
     :goto_0
-    invoke-interface {p1}, Ljava/util/Collection;->isEmpty()Z
+    invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {p1}, Llf/r;->F(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {p1}, Lof/s;->H(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -597,7 +596,7 @@
 
     check-cast v0, Ljava/util/Collection;
 
-    invoke-interface {p1, v0}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {p1, v0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
     goto :goto_0
 
@@ -630,7 +629,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     sget-object v2, Landroidx/work/WorkInfo$State;->RUNNING:Landroidx/work/WorkInfo$State;
@@ -639,9 +638,9 @@
 
     invoke-direct {p0, p1}, Landroidx/work/impl/WorkerWrapper;->handleResult(Landroidx/work/ListenableWorker$Result;)Z
 
-    move-result v1
+    move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     invoke-virtual {v0}, Landroidx/work/WorkInfo$State;->isFinished()Z
@@ -654,10 +653,11 @@
 
     invoke-direct {p0, p1}, Landroidx/work/impl/WorkerWrapper;->reschedule(I)Z
 
-    move-result v1
+    move-result p0
+
+    return p0
 
     :cond_2
-    :goto_0
     return v1
 .end method
 
@@ -852,7 +852,7 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-static {}, Landroidx/work/impl/WorkerWrapperKt;->access$getTAG$p()Ljava/lang/String;
@@ -887,16 +887,15 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method private final runWorker(Lof/e;)Ljava/lang/Object;
-    .locals 23
+.method private final runWorker(Lrf/e;)Ljava/lang/Object;
+    .locals 22
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/work/impl/WorkerWrapper$Resolution;",
             ">;)",
@@ -933,12 +932,12 @@
     :cond_0
     new-instance v2, Landroidx/work/impl/WorkerWrapper$runWorker$1;
 
-    invoke-direct {v2, v1, v0}, Landroidx/work/impl/WorkerWrapper$runWorker$1;-><init>(Landroidx/work/impl/WorkerWrapper;Lof/e;)V
+    invoke-direct {v2, v1, v0}, Landroidx/work/impl/WorkerWrapper$runWorker$1;-><init>(Landroidx/work/impl/WorkerWrapper;Lrf/e;)V
 
     :goto_0
     iget-object v0, v2, Landroidx/work/impl/WorkerWrapper$runWorker$1;->result:Ljava/lang/Object;
 
-    sget-object v3, Lpf/a;->a:Lpf/a;
+    sget-object v3, Lsf/a;->a:Lsf/a;
 
     iget v4, v2, Landroidx/work/impl/WorkerWrapper$runWorker$1;->label:I
 
@@ -959,12 +958,12 @@
     check-cast v2, Landroidx/work/impl/WorkerWrapper;
 
     :try_start_0
-    invoke-static {v0}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, Lnf/j;->b(Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    move-object v7, v1
+    move-object v9, v1
 
     move-object v1, v2
 
@@ -973,7 +972,7 @@
     :catchall_0
     move-exception v0
 
-    move-object v7, v1
+    move-object v9, v1
 
     move-object v1, v2
 
@@ -996,7 +995,7 @@
     throw v0
 
     :cond_2
-    invoke-static {v0}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object v0, v1, Landroidx/work/impl/WorkerWrapper;->configuration:Landroidx/work/Configuration;
 
@@ -1035,11 +1034,9 @@
     :cond_3
     iget-object v7, v1, Landroidx/work/impl/WorkerWrapper;->workDatabase:Landroidx/work/impl/WorkDatabase;
 
-    new-instance v8, Landroidx/work/impl/e;
+    new-instance v8, Landroidx/work/impl/h;
 
-    const/4 v9, 0x0
-
-    invoke-direct {v8, v1, v9}, Landroidx/work/impl/e;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v8, v1}, Landroidx/work/impl/h;-><init>(Landroidx/work/impl/WorkerWrapper;)V
 
     invoke-virtual {v7, v8}, Landroidx/room/RoomDatabase;->runInTransaction(Ljava/util/concurrent/Callable;)Ljava/lang/Object;
 
@@ -1137,7 +1134,7 @@
 
     iget-object v9, v9, Landroidx/work/impl/model/WorkSpec;->input:Landroidx/work/Data;
 
-    invoke-static {v9}, LAe/b;->m(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v9}, LA/b;->q(Ljava/lang/Object;)Ljava/util/List;
 
     move-result-object v9
 
@@ -1153,7 +1150,7 @@
 
     check-cast v10, Ljava/lang/Iterable;
 
-    invoke-static {v9, v10}, Llf/t;->c0(Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/ArrayList;
+    invoke-static {v9, v10}, Lof/u;->e0(Ljava/util/Collection;Ljava/lang/Iterable;)Ljava/util/ArrayList;
 
     move-result-object v9
 
@@ -1164,43 +1161,43 @@
     goto :goto_1
 
     :goto_2
-    new-instance v7, Landroidx/work/WorkerParameters;
+    new-instance v9, Landroidx/work/WorkerParameters;
 
-    iget-object v9, v1, Landroidx/work/impl/WorkerWrapper;->workSpecId:Ljava/lang/String;
+    iget-object v7, v1, Landroidx/work/impl/WorkerWrapper;->workSpecId:Ljava/lang/String;
 
-    invoke-static {v9}, Ljava/util/UUID;->fromString(Ljava/lang/String;)Ljava/util/UUID;
+    invoke-static {v7}, Ljava/util/UUID;->fromString(Ljava/lang/String;)Ljava/util/UUID;
 
     move-result-object v10
 
-    iget-object v9, v1, Landroidx/work/impl/WorkerWrapper;->tags:Ljava/util/List;
+    iget-object v7, v1, Landroidx/work/impl/WorkerWrapper;->tags:Ljava/util/List;
 
-    move-object v12, v9
+    move-object v12, v7
 
     check-cast v12, Ljava/util/Collection;
 
     iget-object v13, v1, Landroidx/work/impl/WorkerWrapper;->runtimeExtras:Landroidx/work/WorkerParameters$RuntimeExtras;
 
-    iget-object v9, v1, Landroidx/work/impl/WorkerWrapper;->workSpec:Landroidx/work/impl/model/WorkSpec;
+    iget-object v7, v1, Landroidx/work/impl/WorkerWrapper;->workSpec:Landroidx/work/impl/model/WorkSpec;
 
-    iget v14, v9, Landroidx/work/impl/model/WorkSpec;->runAttemptCount:I
+    iget v14, v7, Landroidx/work/impl/model/WorkSpec;->runAttemptCount:I
 
-    invoke-virtual {v9}, Landroidx/work/impl/model/WorkSpec;->getGeneration()I
+    invoke-virtual {v7}, Landroidx/work/impl/model/WorkSpec;->getGeneration()I
 
     move-result v15
 
-    iget-object v9, v1, Landroidx/work/impl/WorkerWrapper;->configuration:Landroidx/work/Configuration;
+    iget-object v7, v1, Landroidx/work/impl/WorkerWrapper;->configuration:Landroidx/work/Configuration;
 
-    invoke-virtual {v9}, Landroidx/work/Configuration;->getExecutor()Ljava/util/concurrent/Executor;
+    invoke-virtual {v7}, Landroidx/work/Configuration;->getExecutor()Ljava/util/concurrent/Executor;
 
     move-result-object v16
 
-    iget-object v9, v1, Landroidx/work/impl/WorkerWrapper;->configuration:Landroidx/work/Configuration;
+    iget-object v7, v1, Landroidx/work/impl/WorkerWrapper;->configuration:Landroidx/work/Configuration;
 
-    invoke-virtual {v9}, Landroidx/work/Configuration;->getWorkerCoroutineContext()Lof/h;
+    invoke-virtual {v7}, Landroidx/work/Configuration;->getWorkerCoroutineContext()Lrf/g;
 
     move-result-object v17
 
-    iget-object v9, v1, Landroidx/work/impl/WorkerWrapper;->workTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
+    iget-object v7, v1, Landroidx/work/impl/WorkerWrapper;->workTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
 
     iget-object v8, v1, Landroidx/work/impl/WorkerWrapper;->configuration:Landroidx/work/Configuration;
 
@@ -1220,46 +1217,40 @@
 
     iget-object v6, v1, Landroidx/work/impl/WorkerWrapper;->workDatabase:Landroidx/work/impl/WorkDatabase;
 
-    move-object/from16 v18, v9
+    move-object/from16 v18, v7
 
-    iget-object v9, v1, Landroidx/work/impl/WorkerWrapper;->foregroundProcessor:Landroidx/work/impl/foreground/ForegroundProcessor;
-
-    move-object/from16 v22, v3
-
-    iget-object v3, v1, Landroidx/work/impl/WorkerWrapper;->workTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
-
-    invoke-direct {v5, v6, v9, v3}, Landroidx/work/impl/utils/WorkForegroundUpdater;-><init>(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/foreground/ForegroundProcessor;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)V
-
-    move-object/from16 v3, v18
-
-    move-object v9, v7
+    iget-object v7, v1, Landroidx/work/impl/WorkerWrapper;->foregroundProcessor:Landroidx/work/impl/foreground/ForegroundProcessor;
 
     move-object/from16 v20, v8
 
+    iget-object v8, v1, Landroidx/work/impl/WorkerWrapper;->workTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
+
+    invoke-direct {v5, v6, v7, v8}, Landroidx/work/impl/utils/WorkForegroundUpdater;-><init>(Landroidx/work/impl/WorkDatabase;Landroidx/work/impl/foreground/ForegroundProcessor;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)V
+
     move-object/from16 v21, v5
 
-    invoke-direct/range {v9 .. v21}, Landroidx/work/WorkerParameters;-><init>(Ljava/util/UUID;Landroidx/work/Data;Ljava/util/Collection;Landroidx/work/WorkerParameters$RuntimeExtras;IILjava/util/concurrent/Executor;Lof/h;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/WorkerFactory;Landroidx/work/ProgressUpdater;Landroidx/work/ForegroundUpdater;)V
+    invoke-direct/range {v9 .. v21}, Landroidx/work/WorkerParameters;-><init>(Ljava/util/UUID;Landroidx/work/Data;Ljava/util/Collection;Landroidx/work/WorkerParameters$RuntimeExtras;IILjava/util/concurrent/Executor;Lrf/g;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;Landroidx/work/WorkerFactory;Landroidx/work/ProgressUpdater;Landroidx/work/ForegroundUpdater;)V
 
-    iget-object v3, v1, Landroidx/work/impl/WorkerWrapper;->builderWorker:Landroidx/work/ListenableWorker;
+    iget-object v5, v1, Landroidx/work/impl/WorkerWrapper;->builderWorker:Landroidx/work/ListenableWorker;
 
-    if-nez v3, :cond_8
+    if-nez v5, :cond_8
 
     :try_start_1
-    iget-object v3, v1, Landroidx/work/impl/WorkerWrapper;->configuration:Landroidx/work/Configuration;
+    iget-object v5, v1, Landroidx/work/impl/WorkerWrapper;->configuration:Landroidx/work/Configuration;
 
-    invoke-virtual {v3}, Landroidx/work/Configuration;->getWorkerFactory()Landroidx/work/WorkerFactory;
+    invoke-virtual {v5}, Landroidx/work/Configuration;->getWorkerFactory()Landroidx/work/WorkerFactory;
 
-    move-result-object v3
+    move-result-object v5
 
-    iget-object v5, v1, Landroidx/work/impl/WorkerWrapper;->appContext:Landroid/content/Context;
+    iget-object v6, v1, Landroidx/work/impl/WorkerWrapper;->appContext:Landroid/content/Context;
 
-    iget-object v6, v1, Landroidx/work/impl/WorkerWrapper;->workSpec:Landroidx/work/impl/model/WorkSpec;
+    iget-object v7, v1, Landroidx/work/impl/WorkerWrapper;->workSpec:Landroidx/work/impl/model/WorkSpec;
 
-    iget-object v6, v6, Landroidx/work/impl/model/WorkSpec;->workerClassName:Ljava/lang/String;
+    iget-object v7, v7, Landroidx/work/impl/model/WorkSpec;->workerClassName:Ljava/lang/String;
 
-    invoke-virtual {v3, v5, v6, v7}, Landroidx/work/WorkerFactory;->createWorkerWithDefaultFallback(Landroid/content/Context;Ljava/lang/String;Landroidx/work/WorkerParameters;)Landroidx/work/ListenableWorker;
+    invoke-virtual {v5, v6, v7, v9}, Landroidx/work/WorkerFactory;->createWorkerWithDefaultFallback(Landroid/content/Context;Ljava/lang/String;Landroidx/work/WorkerParameters;)Landroidx/work/ListenableWorker;
 
-    move-result-object v3
+    move-result-object v5
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -1308,7 +1299,7 @@
 
     iget-object v1, v1, Landroidx/work/impl/model/WorkSpec;->workerClassName:Ljava/lang/String;
 
-    invoke-direct {v3, v1, v7, v0}, Landroidx/work/WorkerExceptionInfo;-><init>(Ljava/lang/String;Landroidx/work/WorkerParameters;Ljava/lang/Throwable;)V
+    invoke-direct {v3, v1, v9, v0}, Landroidx/work/WorkerExceptionInfo;-><init>(Ljava/lang/String;Landroidx/work/WorkerParameters;Ljava/lang/Throwable;)V
 
     invoke-static {}, Landroidx/work/impl/WorkerWrapperKt;->access$getTAG$p()Ljava/lang/String;
 
@@ -1329,29 +1320,29 @@
 
     :cond_8
     :goto_3
-    invoke-virtual {v3}, Landroidx/work/ListenableWorker;->setUsed()V
+    invoke-virtual {v5}, Landroidx/work/ListenableWorker;->setUsed()V
 
-    invoke-interface {v2}, Lof/e;->getContext()Lof/h;
+    invoke-interface {v2}, Lrf/e;->getContext()Lrf/g;
 
-    move-result-object v5
+    move-result-object v6
 
-    sget-object v6, LSg/n0$a;->a:LSg/n0$a;
+    sget-object v7, LVg/l0$a;->a:LVg/l0$a;
 
-    invoke-interface {v5, v6}, Lof/h;->get(Lof/h$b;)Lof/h$a;
+    invoke-interface {v6, v7}, Lrf/g;->get(Lrf/g$b;)Lrf/g$a;
 
-    move-result-object v5
+    move-result-object v6
 
-    invoke-static {v5}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
+    invoke-static {v6}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    check-cast v5, LSg/n0;
+    check-cast v6, LVg/l0;
 
-    new-instance v6, Landroidx/work/impl/WorkerWrapper$runWorker$2;
+    new-instance v7, Landroidx/work/impl/WorkerWrapper$runWorker$2;
 
-    invoke-direct {v6, v3, v0, v4, v1}, Landroidx/work/impl/WorkerWrapper$runWorker$2;-><init>(Landroidx/work/ListenableWorker;ZLjava/lang/String;Landroidx/work/impl/WorkerWrapper;)V
+    invoke-direct {v7, v5, v0, v4, v1}, Landroidx/work/impl/WorkerWrapper$runWorker$2;-><init>(Landroidx/work/ListenableWorker;ZLjava/lang/String;Landroidx/work/impl/WorkerWrapper;)V
 
-    invoke-interface {v5, v6}, LSg/n0;->B(Lzf/l;)LSg/X;
+    invoke-interface {v6, v7}, LVg/l0;->y(LCf/l;)LVg/V;
 
-    invoke-direct/range {p0 .. p0}, Landroidx/work/impl/WorkerWrapper;->trySetRunning()Z
+    invoke-direct {v1}, Landroidx/work/impl/WorkerWrapper;->trySetRunning()Z
 
     move-result v0
 
@@ -1361,22 +1352,22 @@
 
     const/4 v4, 0x1
 
-    const/4 v6, 0x0
+    const/4 v7, 0x0
 
     const/4 v8, 0x0
 
-    invoke-direct {v0, v8, v4, v6}, Landroidx/work/impl/WorkerWrapper$Resolution$ResetWorkerStatus;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct {v0, v8, v4, v7}, Landroidx/work/impl/WorkerWrapper$Resolution$ResetWorkerStatus;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-object v0
 
     :cond_9
     const/4 v4, 0x1
 
-    const/4 v6, 0x0
+    const/4 v7, 0x0
 
     const/4 v8, 0x0
 
-    invoke-interface {v5}, LSg/n0;->isCancelled()Z
+    invoke-interface {v6}, LVg/l0;->isCancelled()Z
 
     move-result v0
 
@@ -1384,16 +1375,16 @@
 
     new-instance v0, Landroidx/work/impl/WorkerWrapper$Resolution$ResetWorkerStatus;
 
-    invoke-direct {v0, v8, v4, v6}, Landroidx/work/impl/WorkerWrapper$Resolution$ResetWorkerStatus;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct {v0, v8, v4, v7}, Landroidx/work/impl/WorkerWrapper$Resolution$ResetWorkerStatus;-><init>(IILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-object v0
 
     :cond_a
-    invoke-virtual {v7}, Landroidx/work/WorkerParameters;->getForegroundUpdater()Landroidx/work/ForegroundUpdater;
+    invoke-virtual {v9}, Landroidx/work/WorkerParameters;->getForegroundUpdater()Landroidx/work/ForegroundUpdater;
 
     move-result-object v0
 
-    const-string v4, "params.foregroundUpdater"
+    const-string/jumbo v4, "params.foregroundUpdater"
 
     invoke-static {v0, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -1403,38 +1394,36 @@
 
     move-result-object v4
 
-    const-string/jumbo v5, "workTaskExecutor.getMainThreadExecutor()"
+    const-string/jumbo v6, "workTaskExecutor.getMainThreadExecutor()"
 
-    invoke-static {v4, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v6}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v4}, LA3/o2;->c(Ljava/util/concurrent/Executor;)LSg/B;
+    invoke-static {v4}, LGc/h;->f(Ljava/util/concurrent/Executor;)LVg/B;
 
     move-result-object v4
 
     :try_start_2
-    new-instance v5, Landroidx/work/impl/WorkerWrapper$runWorker$result$1;
+    new-instance v6, Landroidx/work/impl/WorkerWrapper$runWorker$result$1;
 
-    const/4 v6, 0x0
+    const/4 v7, 0x0
 
-    invoke-direct {v5, v1, v3, v0, v6}, Landroidx/work/impl/WorkerWrapper$runWorker$result$1;-><init>(Landroidx/work/impl/WorkerWrapper;Landroidx/work/ListenableWorker;Landroidx/work/ForegroundUpdater;Lof/e;)V
+    invoke-direct {v6, v1, v5, v0, v7}, Landroidx/work/impl/WorkerWrapper$runWorker$result$1;-><init>(Landroidx/work/impl/WorkerWrapper;Landroidx/work/ListenableWorker;Landroidx/work/ForegroundUpdater;Lrf/e;)V
 
     iput-object v1, v2, Landroidx/work/impl/WorkerWrapper$runWorker$1;->L$0:Ljava/lang/Object;
 
-    iput-object v7, v2, Landroidx/work/impl/WorkerWrapper$runWorker$1;->L$1:Ljava/lang/Object;
+    iput-object v9, v2, Landroidx/work/impl/WorkerWrapper$runWorker$1;->L$1:Ljava/lang/Object;
 
-    const/4 v3, 0x1
+    const/4 v5, 0x1
 
-    iput v3, v2, Landroidx/work/impl/WorkerWrapper$runWorker$1;->label:I
+    iput v5, v2, Landroidx/work/impl/WorkerWrapper$runWorker$1;->label:I
 
-    invoke-static {v5, v4, v2}, LSg/f;->d(Lzf/p;Lof/h;Lof/e;)Ljava/lang/Object;
+    invoke-static {v6, v4, v2}, LVg/e;->d(LCf/p;Lrf/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object v0
 
-    move-object/from16 v2, v22
+    if-ne v0, v3, :cond_b
 
-    if-ne v0, v2, :cond_b
-
-    return-object v2
+    return-object v3
 
     :cond_b
     :goto_4
@@ -1480,7 +1469,7 @@
 
     const-string v6, " failed because it threw an exception/error"
 
-    invoke-static {v4, v5, v6}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v5, v6}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -1500,7 +1489,7 @@
 
     iget-object v1, v1, Landroidx/work/impl/model/WorkSpec;->workerClassName:Ljava/lang/String;
 
-    invoke-direct {v3, v1, v7, v0}, Landroidx/work/WorkerExceptionInfo;-><init>(Ljava/lang/String;Landroidx/work/WorkerParameters;Ljava/lang/Throwable;)V
+    invoke-direct {v3, v1, v9, v0}, Landroidx/work/WorkerExceptionInfo;-><init>(Ljava/lang/String;Landroidx/work/WorkerParameters;Ljava/lang/Throwable;)V
 
     invoke-static {}, Landroidx/work/impl/WorkerWrapperKt;->access$getTAG$p()Ljava/lang/String;
 
@@ -1513,9 +1502,9 @@
 
     const/4 v1, 0x1
 
-    const/4 v2, 0x0
+    const/4 v7, 0x0
 
-    invoke-direct {v0, v2, v1, v2}, Landroidx/work/impl/WorkerWrapper$Resolution$Failed;-><init>(Landroidx/work/ListenableWorker$Result;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    invoke-direct {v0, v7, v1, v7}, Landroidx/work/impl/WorkerWrapper$Resolution$Failed;-><init>(Landroidx/work/ListenableWorker$Result;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
     return-object v0
 
@@ -1536,7 +1525,7 @@
 
     const-string v5, " was cancelled"
 
-    invoke-static {v4, v1, v5}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v1, v5}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1786,11 +1775,11 @@
 
     iget-object v0, p0, Landroidx/work/impl/WorkerWrapper;->workDatabase:Landroidx/work/impl/WorkDatabase;
 
-    new-instance v1, LK2/f;
+    new-instance v1, LM2/e;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x2
 
-    invoke-direct {v1, p0, v2}, LK2/f;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LM2/e;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroidx/room/RoomDatabase;->runInTransaction(Ljava/util/concurrent/Callable;)Ljava/lang/Object;
 
@@ -1891,13 +1880,13 @@
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/work/impl/WorkerWrapper;->workerJob:LSg/s;
+    iget-object p0, p0, Landroidx/work/impl/WorkerWrapper;->workerJob:LVg/s;
 
     new-instance v0, Landroidx/work/impl/WorkerStoppedException;
 
     invoke-direct {v0, p1}, Landroidx/work/impl/WorkerStoppedException;-><init>(I)V
 
-    invoke-interface {p0, v0}, LSg/n0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {p0, v0}, LVg/l0;->a(Ljava/util/concurrent/CancellationException;)V
 
     return-void
 .end method
@@ -1915,15 +1904,15 @@
 
     iget-object v0, p0, Landroidx/work/impl/WorkerWrapper;->workTaskExecutor:Landroidx/work/impl/utils/taskexecutor/TaskExecutor;
 
-    invoke-interface {v0}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LSg/B;
+    invoke-interface {v0}, Landroidx/work/impl/utils/taskexecutor/TaskExecutor;->getTaskCoroutineDispatcher()LVg/B;
 
     move-result-object v0
 
-    invoke-static {}, LSg/l;->a()LSg/p0;
+    invoke-static {}, Lca/A;->c()LVg/n0;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lof/a;->plus(Lof/h;)Lof/h;
+    invoke-virtual {v0, v1}, Lrf/a;->plus(Lrf/g;)Lrf/g;
 
     move-result-object v0
 
@@ -1931,11 +1920,11 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, Landroidx/work/impl/WorkerWrapper$launch$1;-><init>(Landroidx/work/impl/WorkerWrapper;Lof/e;)V
+    invoke-direct {v1, p0, v2}, Landroidx/work/impl/WorkerWrapper$launch$1;-><init>(Landroidx/work/impl/WorkerWrapper;Lrf/e;)V
 
     const/4 p0, 0x2
 
-    invoke-static {v0, v2, v1, p0, v2}, Landroidx/work/ListenableFutureKt;->launchFuture$default(Lof/h;LSg/G;Lzf/p;ILjava/lang/Object;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {v0, v2, v1, p0, v2}, Landroidx/work/ListenableFutureKt;->launchFuture$default(Lrf/g;LVg/G;LCf/p;ILjava/lang/Object;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 

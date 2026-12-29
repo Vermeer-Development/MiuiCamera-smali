@@ -728,14 +728,13 @@
 
     invoke-virtual {p0, p1}, Landroid/graphics/Bitmap;->eraseColor(I)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-static {p1, p2, p3}, Lcom/bumptech/glide/load/engine/bitmap_recycle/LruBitmapPool;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1076,27 +1075,33 @@
 
     const-string/jumbo v0, "trimMemory, level="
 
-    invoke-static {p1, v0, v1}, LVa/a;->l(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, v1}, LC/P;->j(ILjava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     const/16 v0, 0x28
 
-    if-ge p1, v0, :cond_3
+    if-ge p1, v0, :cond_4
 
     const/16 v0, 0x14
 
     if-lt p1, v0, :cond_1
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_1
-    if-ge p1, v0, :cond_2
+    if-ge p1, v0, :cond_3
 
     const/16 v0, 0xf
 
-    if-ne p1, v0, :cond_4
+    if-ne p1, v0, :cond_2
+
+    goto :goto_0
 
     :cond_2
+    return-void
+
+    :cond_3
+    :goto_0
     invoke-virtual {p0}, Lcom/bumptech/glide/load/engine/bitmap_recycle/LruBitmapPool;->getMaxSize()J
 
     move-result-wide v0
@@ -1107,13 +1112,11 @@
 
     invoke-direct {p0, v0, v1}, Lcom/bumptech/glide/load/engine/bitmap_recycle/LruBitmapPool;->trimToSize(J)V
 
-    goto :goto_1
-
-    :cond_3
-    :goto_0
-    invoke-virtual {p0}, Lcom/bumptech/glide/load/engine/bitmap_recycle/LruBitmapPool;->clearMemory()V
+    return-void
 
     :cond_4
     :goto_1
+    invoke-virtual {p0}, Lcom/bumptech/glide/load/engine/bitmap_recycle/LruBitmapPool;->clearMemory()V
+
     return-void
 .end method

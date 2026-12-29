@@ -25,7 +25,7 @@
 
     const/4 v0, 0x0
 
-    const v1, 0x7f04068e
+    const v1, 0x7f040690
 
     invoke-direct {p0, p1, p2, v0, v1}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
@@ -196,9 +196,11 @@
     invoke-virtual {p1, v1}, Landroid/widget/TextView;->setTextColor(I)V
 
     :goto_0
-    new-instance p1, LL2/l;
+    new-instance p1, LAc/h;
 
-    invoke-direct {p1, p0}, LL2/l;-><init>(Ljava/lang/Object;)V
+    const/4 v1, 0x4
+
+    invoke-direct {p1, p0, v1}, LAc/h;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, p1}, Lmiuix/visual/check/VisualCheckGroup;->setOnCheckedChangeListener(Lmiuix/visual/check/VisualCheckGroup$b;)V
 

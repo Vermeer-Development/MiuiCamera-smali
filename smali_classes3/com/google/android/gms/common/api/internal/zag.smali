@@ -146,11 +146,6 @@
 
     goto :goto_1
 
-    :catch_2
-    move-exception p0
-
-    goto :goto_2
-
     :goto_0
     iget-object p0, p0, Lcom/google/android/gms/common/api/internal/zag;->zab:Lcom/google/android/gms/tasks/TaskCompletionSource;
 
@@ -167,7 +162,9 @@
 
     return-void
 
-    :goto_2
+    :catch_2
+    move-exception p0
+
     throw p0
 .end method
 

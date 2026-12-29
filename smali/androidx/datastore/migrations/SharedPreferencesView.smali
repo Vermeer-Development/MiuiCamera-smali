@@ -104,7 +104,7 @@
     :cond_0
     const-string p0, "Can\'t access key outside migration: "
 
-    invoke-static {p0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -268,7 +268,7 @@
 
     move-result v0
 
-    invoke-static {v0}, Llf/D;->o(I)I
+    invoke-static {v0}, Lof/F;->z(I)I
 
     move-result v0
 
@@ -309,7 +309,7 @@
 
     check-cast v1, Ljava/lang/Iterable;
 
-    invoke-static {v1}, Llf/t;->r0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {v1}, Lof/u;->t0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object v1
 
@@ -453,15 +453,14 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {p0}, Llf/t;->q0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {p0}, Lof/u;->s0(Ljava/lang/Iterable;)Ljava/util/Set;
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method

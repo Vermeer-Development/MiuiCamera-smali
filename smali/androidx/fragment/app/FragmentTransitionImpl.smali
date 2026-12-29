@@ -49,7 +49,7 @@
 
     if-eqz v1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     invoke-static {p1}, Landroidx/core/view/ViewCompat;->getTransitionName(Landroid/view/View;)Ljava/lang/String;
@@ -120,6 +120,7 @@
     goto :goto_0
 
     :cond_4
+    :goto_2
     return-void
 .end method
 
@@ -178,13 +179,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -885,21 +885,19 @@
     goto :goto_0
 
     :cond_3
-    new-instance p5, Landroidx/fragment/app/FragmentTransitionImpl$1;
-
-    move-object v0, p5
+    new-instance v0, Landroidx/fragment/app/FragmentTransitionImpl$1;
 
     move-object v1, p0
+
+    move-object v5, p2
 
     move-object v3, p3
 
     move-object v4, p4
 
-    move-object v5, p2
-
     invoke-direct/range {v0 .. v6}, Landroidx/fragment/app/FragmentTransitionImpl$1;-><init>(Landroidx/fragment/app/FragmentTransitionImpl;ILjava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
 
-    invoke-static {p1, p5}, Landroidx/core/view/OneShotPreDrawListener;->add(Landroid/view/View;Ljava/lang/Runnable;)Landroidx/core/view/OneShotPreDrawListener;
+    invoke-static {p1, v0}, Landroidx/core/view/OneShotPreDrawListener;->add(Landroid/view/View;Ljava/lang/Runnable;)Landroidx/core/view/OneShotPreDrawListener;
 
     return-void
 .end method

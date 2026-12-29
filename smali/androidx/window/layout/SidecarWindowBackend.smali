@@ -31,7 +31,7 @@
         "",
         "isActivityRegistered",
         "(Landroid/app/Activity;)Z",
-        "Lkf/A;",
+        "Lnf/x;",
         "callbackRemovedForActivity",
         "(Landroid/app/Activity;)V",
         "Ljava/util/concurrent/Executor;",
@@ -143,7 +143,7 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroidx/window/layout/SidecarWindowBackend$ExtensionListenerImpl;
@@ -152,7 +152,6 @@
 
     invoke-interface {p1, v0}, Landroidx/window/layout/ExtensionInterfaceCompat;->setExtensionCallback(Landroidx/window/layout/ExtensionInterfaceCompat$ExtensionCallbackInterface;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -234,12 +233,11 @@
 
     if-nez p0, :cond_3
 
-    goto :goto_1
+    return-void
 
     :cond_3
     invoke-interface {p0, p1}, Landroidx/window/layout/ExtensionInterfaceCompat;->onWindowLayoutChangeListenerRemoved(Landroid/app/Activity;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -266,7 +264,7 @@
 
     if-eqz v1, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
     invoke-interface {p0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -296,10 +294,11 @@
 
     if-eqz v1, :cond_1
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
-    :goto_0
     return v0
 .end method
 
@@ -367,7 +366,7 @@
 
     new-instance p0, Landroidx/window/layout/WindowLayoutInfo;
 
-    sget-object p1, Llf/v;->a:Llf/v;
+    sget-object p1, Lof/w;->a:Lof/w;
 
     invoke-direct {p0, p1}, Landroidx/window/layout/WindowLayoutInfo;-><init>(Ljava/util/List;)V
 
@@ -466,7 +465,7 @@
 
     :cond_5
     :goto_2
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -596,7 +595,7 @@
     goto :goto_1
 
     :cond_3
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 

@@ -36,7 +36,7 @@
         "Lcom/xiaomi/idm/task/CallFuture;",
         "callFuture",
         "response",
-        "Lkf/A;",
+        "Lnf/x;",
         "onResponse",
         "(Lcom/xiaomi/idm/task/CallFuture;Z)V",
         "",

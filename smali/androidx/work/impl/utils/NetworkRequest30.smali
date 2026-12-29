@@ -66,7 +66,7 @@
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p1}, Landroidx/core/view/u;->b(Landroid/net/NetworkRequest;)Landroid/net/NetworkSpecifier;
+    invoke-static {p1}, LC/u3;->b(Landroid/net/NetworkRequest;)Landroid/net/NetworkSpecifier;
 
     move-result-object p0
 

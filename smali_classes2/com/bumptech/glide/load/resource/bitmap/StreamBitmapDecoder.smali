@@ -84,6 +84,8 @@
 
     const/4 v0, 0x0
 
+    move v1, v0
+
     goto :goto_0
 
     .line 4
@@ -96,48 +98,46 @@
 
     const/4 p1, 0x1
 
-    move-object v8, v0
+    move v1, p1
 
-    move v0, p1
-
-    move-object p1, v8
+    move-object p1, v0
 
     .line 5
     :goto_0
     invoke-static {p1}, Lcom/bumptech/glide/util/ExceptionCatchingInputStream;->obtain(Ljava/io/InputStream;)Lcom/bumptech/glide/util/ExceptionCatchingInputStream;
 
-    move-result-object v1
+    move-result-object v2
 
     .line 6
-    new-instance v3, Lcom/bumptech/glide/util/MarkEnforcingInputStream;
+    new-instance v4, Lcom/bumptech/glide/util/MarkEnforcingInputStream;
 
-    invoke-direct {v3, v1}, Lcom/bumptech/glide/util/MarkEnforcingInputStream;-><init>(Ljava/io/InputStream;)V
+    invoke-direct {v4, v2}, Lcom/bumptech/glide/util/MarkEnforcingInputStream;-><init>(Ljava/io/InputStream;)V
 
     .line 7
-    new-instance v7, Lcom/bumptech/glide/load/resource/bitmap/StreamBitmapDecoder$UntrustedCallbacks;
+    new-instance v8, Lcom/bumptech/glide/load/resource/bitmap/StreamBitmapDecoder$UntrustedCallbacks;
 
-    invoke-direct {v7, p1, v1}, Lcom/bumptech/glide/load/resource/bitmap/StreamBitmapDecoder$UntrustedCallbacks;-><init>(Lcom/bumptech/glide/load/resource/bitmap/RecyclableBufferedInputStream;Lcom/bumptech/glide/util/ExceptionCatchingInputStream;)V
+    invoke-direct {v8, p1, v2}, Lcom/bumptech/glide/load/resource/bitmap/StreamBitmapDecoder$UntrustedCallbacks;-><init>(Lcom/bumptech/glide/load/resource/bitmap/RecyclableBufferedInputStream;Lcom/bumptech/glide/util/ExceptionCatchingInputStream;)V
 
     .line 8
     :try_start_0
-    iget-object v2, p0, Lcom/bumptech/glide/load/resource/bitmap/StreamBitmapDecoder;->downsampler:Lcom/bumptech/glide/load/resource/bitmap/Downsampler;
+    iget-object v3, p0, Lcom/bumptech/glide/load/resource/bitmap/StreamBitmapDecoder;->downsampler:Lcom/bumptech/glide/load/resource/bitmap/Downsampler;
 
-    move v4, p2
+    move v5, p2
 
-    move v5, p3
+    move v6, p3
 
-    move-object v6, p4
+    move-object v7, p4
 
-    invoke-virtual/range {v2 .. v7}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->decode(Ljava/io/InputStream;IILcom/bumptech/glide/load/Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;)Lcom/bumptech/glide/load/engine/Resource;
+    invoke-virtual/range {v3 .. v8}, Lcom/bumptech/glide/load/resource/bitmap/Downsampler;->decode(Ljava/io/InputStream;IILcom/bumptech/glide/load/Options;Lcom/bumptech/glide/load/resource/bitmap/Downsampler$DecodeCallbacks;)Lcom/bumptech/glide/load/engine/Resource;
 
     move-result-object p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 9
-    invoke-virtual {v1}, Lcom/bumptech/glide/util/ExceptionCatchingInputStream;->release()V
+    invoke-virtual {v2}, Lcom/bumptech/glide/util/ExceptionCatchingInputStream;->release()V
 
-    if-eqz v0, :cond_1
+    if-eqz v1, :cond_1
 
     .line 10
     invoke-virtual {p1}, Lcom/bumptech/glide/load/resource/bitmap/RecyclableBufferedInputStream;->release()V
@@ -146,12 +146,14 @@
     return-object p0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     .line 11
-    invoke-virtual {v1}, Lcom/bumptech/glide/util/ExceptionCatchingInputStream;->release()V
+    invoke-virtual {v2}, Lcom/bumptech/glide/util/ExceptionCatchingInputStream;->release()V
 
-    if-eqz v0, :cond_2
+    if-eqz v1, :cond_2
 
     .line 12
     invoke-virtual {p1}, Lcom/bumptech/glide/load/resource/bitmap/RecyclableBufferedInputStream;->release()V

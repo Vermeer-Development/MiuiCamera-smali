@@ -88,7 +88,7 @@
     const-string v0, ". Forgot to register a type adapter?"
 
     .line 4
-    invoke-static {p2, p1, v0}, LA/y3;->d(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, v0}, LC/F;->e(Ljava/lang/Class;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

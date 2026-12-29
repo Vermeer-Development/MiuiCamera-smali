@@ -4,7 +4,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/data/data/c;ILi2/k;II)V
+.method public constructor <init>(Lcom/android/camera/data/data/c;ILk2/o;II)V
     .locals 7
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -24,18 +24,18 @@
     move v6, p5
 
     .line 1
-    invoke-direct/range {v0 .. v6}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/adapter/CineExtraRecyclerViewAdapter;-><init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILi2/k;II)V
+    invoke-direct/range {v0 .. v6}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/adapter/CineExtraRecyclerViewAdapter;-><init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILk2/o;II)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILi2/k;II)V
+.method public constructor <init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILk2/o;II)V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
     .line 2
-    invoke-direct/range {p0 .. p6}, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;-><init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILi2/k;II)V
+    invoke-direct/range {p0 .. p6}, Lcom/android/camera/fragment/manually/adapter/ExtraRecyclerViewAdapter;-><init>(Lcom/android/camera/fragment/BaseFragment;Lcom/android/camera/data/data/c;ILk2/o;II)V
 
     return-void
 .end method
@@ -150,7 +150,7 @@
 
     move-result v3
 
-    const v4, 0x7f140d5c
+    const v4, 0x7f140e59
 
     const/16 v5, 0x8
 
@@ -167,7 +167,7 @@
 
     move-result v3
 
-    const v4, 0x7f140d5e
+    const v4, 0x7f140e5b
 
     if-eq v3, v4, :cond_3
 
@@ -331,7 +331,7 @@
     const/4 p2, 0x0
 
     .line 1
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
@@ -376,11 +376,11 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    sget-boolean p0, LG7/b;->i:Z
+    sget-boolean p0, LI7/c;->i:Z
 
-    sget-object p0, LG7/b$b;->a:LG7/b;
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p0}, LG7/b;->s1()Z
+    invoke-virtual {p0}, LI7/c;->s1()Z
 
     move-result p0
 

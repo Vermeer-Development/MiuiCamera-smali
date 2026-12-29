@@ -3,75 +3,537 @@
 .source "SourceFile"
 
 
-# static fields
-.field public static final alphabet_table:I = 0x7f030005
+# annotations
+.annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+.end annotation
 
-.field public static final alphabet_table_with_starred:I = 0x7f030006
 
-.field public static final am_pms:I = 0x7f030007
+# direct methods
+.method public static a()Z
+    .locals 2
 
-.field public static final chinese_days:I = 0x7f03000b
+    invoke-static {}, Llj/b;->i()Z
 
-.field public static final chinese_digits:I = 0x7f03000c
+    move-result v0
 
-.field public static final chinese_leap_months:I = 0x7f03000d
+    if-nez v0, :cond_0
 
-.field public static final chinese_months:I = 0x7f03000e
+    goto :goto_0
 
-.field public static final chinese_symbol_animals:I = 0x7f03000f
+    :cond_0
+    sget-boolean v0, LI7/c;->i:Z
 
-.field public static final detailed_am_pms:I = 0x7f030017
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-.field public static final earthly_branches:I = 0x7f030018
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-.field public static final eras:I = 0x7f030019
+    invoke-static {}, LI7/c;->D()Z
 
-.field public static final heavenly_stems:I = 0x7f03001b
+    move-result v1
 
-.field public static final magic_assets_white_list:I = 0x7f03001f
+    if-eqz v1, :cond_1
 
-.field public static final magic_resource_white_list:I = 0x7f030020
+    goto :goto_0
 
-.field public static final magic_string_white_list:I = 0x7f030021
+    :cond_1
+    invoke-virtual {v0}, LI7/c;->v0()Z
 
-.field public static final manual_picture_style_desc_custom_official_d0_parameters:I = 0x7f030022
+    move-result v1
 
-.field public static final manual_picture_style_desc_custom_official_d1_parameters:I = 0x7f030023
+    if-nez v1, :cond_3
 
-.field public static final manual_picture_style_desc_custom_official_d2_parameters:I = 0x7f030024
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-.field public static final manual_picture_style_desc_custom_official_d3_parameters:I = 0x7f030025
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->F4()Z
 
-.field public static final months:I = 0x7f030026
+    move-result v0
 
-.field public static final months_short:I = 0x7f030027
+    if-eqz v0, :cond_2
 
-.field public static final months_shortest:I = 0x7f030028
+    goto :goto_0
 
-.field public static final multi_floating_package_allow_list:I = 0x7f030029
+    :cond_2
+    const/4 v0, 0x1
 
-.field public static final pref_camera_contrast_entryvalues:I = 0x7f03002e
+    return v0
 
-.field public static final pref_camera_handle_function_customize_button_entryvalues:I = 0x7f030032
+    :cond_3
+    :goto_0
+    const/4 v0, 0x0
 
-.field public static final pref_camera_handle_function_customize_snap_entryvalues:I = 0x7f030036
+    return v0
+.end method
 
-.field public static final pref_camera_handle_function_customize_wheel_entryvalues:I = 0x7f03003a
+.method public static b(Lu3/k;Lu3/g;)V
+    .locals 4
 
-.field public static final pref_camera_handle_function_customize_zoom_entryvalues:I = 0x7f03003e
+    invoke-interface {p0}, Lu3/k;->v0()Lb6/a;
 
-.field public static final pref_camera_iso_entryvalues:I = 0x7f030041
+    move-result-object p0
 
-.field public static final pref_camera_iso_entryvalues_new:I = 0x7f030042
+    if-eqz p0, :cond_0
 
-.field public static final pref_camera_metering_weight_entry_values:I = 0x7f030047
+    const-string p0, "valid"
 
-.field public static final pref_camera_sharpness_entryvalues:I = 0x7f030048
+    goto :goto_0
 
-.field public static final solar_terms:I = 0x7f030062
+    :cond_0
+    const-string p0, "invalid"
 
-.field public static final week_days:I = 0x7f030065
+    :goto_0
+    invoke-interface {p1}, Lu3/g;->isCreated()Z
 
-.field public static final week_days_short:I = 0x7f030066
+    move-result v0
 
-.field public static final week_days_shortest:I = 0x7f030067
+    if-eqz v0, :cond_1
+
+    const-string v0, "created"
+
+    goto :goto_1
+
+    :cond_1
+    const-string v0, "destroyed"
+
+    :goto_1
+    invoke-interface {p1}, Lu3/g;->isDeparted()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    const-string p1, "departed"
+
+    goto :goto_2
+
+    :cond_2
+    const-string p1, "alive"
+
+    :goto_2
+    const-string v1, "device: "
+
+    const-string v2, " module: "
+
+    const-string v3, "|"
+
+    invoke-static {v1, p0, v2, v0, v3}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p0
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    const/4 v0, 0x2
+
+    invoke-static {v0}, Lcom/android/camera/log/DumpTrace;->getCallers(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    new-array p1, p1, [Ljava/lang/Object;
+
+    const-string v0, "ModuleUtil"
+
+    invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public static c(ILjava/lang/String;Ljava/lang/String;)Z
+    .locals 4
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lg0/s;->I()Z
+
+    move-result v0
+
+    const-string v1, "ModuleUtil"
+
+    const/4 v2, 0x0
+
+    if-nez v0, :cond_0
+
+    const-string p0, "isCurrentQualitySupportTrackFocus: ignore front/external camera"
+
+    new-array p1, v2, [Ljava/lang/Object;
+
+    invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return v2
+
+    :cond_0
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const-string p0, "isCurrentQualitySupportTrackFocus quality is empty"
+
+    new-array p1, v2, [Ljava/lang/Object;
+
+    invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return v2
+
+    :cond_1
+    invoke-static {p2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    const/16 p2, 0x1e
+
+    goto :goto_0
+
+    :cond_2
+    invoke-static {p2}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result p2
+
+    :goto_0
+    const-string v0, "3001"
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    const/16 v0, 0x3c
+
+    if-eq p2, v0, :cond_3
+
+    const/16 v0, 0x78
+
+    if-eq p2, v0, :cond_3
+
+    const-string v0, "8"
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
+
+    move-result-object v0
+
+    const-class v3, Ld0/i0;
+
+    invoke-virtual {v0, v3}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ld0/i0;
+
+    invoke-static {p1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result v3
+
+    invoke-virtual {v0, v3, p2}, Ld0/i0;->y(II)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    new-instance p0, Ljava/lang/StringBuilder;
+
+    const-string v0, "isCurrentQualitySupportTrackFocus origin quality unsupport size:"
+
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p1, ",fps:"
+
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array p1, v2, [Ljava/lang/Object;
+
+    invoke-static {v1, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return v2
+
+    :cond_3
+    invoke-static {p1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    move-result p1
+
+    invoke-static {p1, p2}, Ld0/c1;->g(II)I
+
+    move-result p1
+
+    const/16 p2, 0xa2
+
+    if-eq p0, p2, :cond_4
+
+    const/16 p2, 0xb4
+
+    if-ne p0, p2, :cond_6
+
+    :cond_4
+    invoke-static {p0}, Lcom/android/camera/data/data/s;->l0(I)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_6
+
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
+
+    move-result-object p2
+
+    const-class v0, Ld0/e0;
+
+    invoke-virtual {p2, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, Ld0/e0;
+
+    invoke-virtual {p2, p1}, Ld0/e0;->i(I)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_6
+
+    invoke-static {}, Lcom/android/camera/data/data/z;->A()Z
+
+    move-result p2
+
+    if-nez p2, :cond_6
+
+    const-string p2, "configVideoQuality track focus not support : "
+
+    invoke-static {p1, p2, v1}, LAc/N;->j(ILjava/lang/String;Ljava/lang/String;)V
+
+    sget-boolean p1, LI7/c;->i:Z
+
+    sget-object p1, LI7/c$b;->a:LI7/c;
+
+    invoke-virtual {p1}, LI7/c;->Y()Z
+
+    move-result p1
+
+    const/4 p2, 0x1
+
+    if-eqz p1, :cond_5
+
+    invoke-static {p0}, Lcom/android/camera/data/data/s;->m0(I)Z
+
+    move-result p0
+
+    if-nez p0, :cond_5
+
+    move v2, p2
+
+    :cond_5
+    invoke-static {}, LX3/h1;->impl()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance p1, LC3/h0;
+
+    const/4 v0, 0x4
+
+    invoke-direct {p1, v2, v0}, LC3/h0;-><init>(ZI)V
+
+    invoke-virtual {p0, p1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    return p2
+
+    :cond_6
+    return v2
+.end method
+
+.method public static d(II)I
+    .locals 2
+
+    const/4 v0, -0x1
+
+    if-ne p1, v0, :cond_0
+
+    add-int/lit8 p0, p0, 0x2d
+
+    div-int/lit8 p0, p0, 0x5a
+
+    mul-int/lit8 p0, p0, 0x5a
+
+    rem-int/lit16 p0, p0, 0x168
+
+    return p0
+
+    :cond_0
+    sub-int v0, p0, p1
+
+    invoke-static {v0}, Ljava/lang/Math;->abs(I)I
+
+    move-result v0
+
+    rsub-int v1, v0, 0x168
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
+
+    move-result v0
+
+    const/16 v1, 0x43
+
+    if-lt v0, v1, :cond_1
+
+    add-int/lit8 p0, p0, 0x46
+
+    div-int/lit8 p0, p0, 0x5a
+
+    mul-int/lit8 p0, p0, 0x5a
+
+    rem-int/lit16 p0, p0, 0x168
+
+    const-string p1, "roundOrientation: orientation = "
+
+    invoke-static {p1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const-string v1, "ModuleUtil"
+
+    invoke-static {v1, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return p0
+
+    :cond_1
+    return p1
+.end method
+
+.method public static e(Lcom/android/camera/module/H;ZI)V
+    .locals 6
+
+    invoke-static {}, Lb0/a;->h()Lja/a;
+
+    move-result-object v0
+
+    check-cast v0, Ll0/a$a;
+
+    iget-object v0, v0, Ll0/a$a;->b:Lg0/s;
+
+    iget v1, v0, Lg0/s;->s:I
+
+    invoke-virtual {v0, v1}, Lg0/s;->B(I)I
+
+    move-result v1
+
+    const/16 v2, 0xcc
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x1
+
+    if-ne v1, v2, :cond_0
+
+    move v2, v4
+
+    goto :goto_0
+
+    :cond_0
+    move v2, v3
+
+    :goto_0
+    invoke-interface {p0}, Lcom/android/camera/module/H;->getCameraManager()Lu3/k;
+
+    move-result-object v5
+
+    invoke-interface {v5}, Lu3/k;->S()Z
+
+    move-result v5
+
+    invoke-virtual {v0, v5}, Lg0/s;->W(I)V
+
+    invoke-static {}, LN3/m;->g()LN3/m;
+
+    move-result-object v0
+
+    invoke-static {}, Lb0/a;->f()Lg0/s;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Lg0/s;->I()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_1
+
+    sget-object v5, LN3/a;->A:LN3/a;
+
+    goto :goto_1
+
+    :cond_1
+    sget-object v5, LN3/a;->C:LN3/a;
+
+    :goto_1
+    invoke-virtual {v0, v5}, LN3/m;->n(LN3/a;)V
+
+    invoke-interface {p0}, Lcom/android/camera/module/H;->getModuleCallback()Lcom/android/camera/module/I;
+
+    move-result-object p0
+
+    invoke-static {v1}, Lcom/android/camera/module/loader/base/StartControl;->create(I)Lcom/android/camera/module/loader/base/StartControl;
+
+    move-result-object v0
+
+    const/16 v1, 0x80
+
+    invoke-virtual {v0, v1}, Lcom/android/camera/module/loader/base/StartControl;->setResetType(I)Lcom/android/camera/module/loader/base/StartControl;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p2}, Lcom/android/camera/module/loader/base/StartControl;->setViewConfigType(I)Lcom/android/camera/module/loader/base/StartControl;
+
+    move-result-object p2
+
+    if-eqz v2, :cond_2
+
+    if-eqz p1, :cond_3
+
+    :cond_2
+    move v3, v4
+
+    :cond_3
+    invoke-virtual {p2, v3}, Lcom/android/camera/module/loader/base/StartControl;->setNeedBlurAnimation(Z)Lcom/android/camera/module/loader/base/StartControl;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1}, Lcom/android/camera/module/I;->Ef(Lcom/android/camera/module/loader/base/StartControl;)V
+
+    return-void
+.end method

@@ -1,84 +1,103 @@
-.class public interface abstract LV5/a;
+.class public final LV5/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# virtual methods
-.method public abstract E2()V
-.end method
-
-.method public abstract G(I)V
-.end method
-
-.method public abstract K2()F
-.end method
-
-.method public abstract L1()F
-.end method
-
-.method public abstract M0()Z
-.end method
-
-.method public abstract N()F
-.end method
-
-.method public abstract O0()V
-.end method
-
-.method public abstract O3(II)Landroid/util/Range;
+# static fields
+.field public static final c:Ljava/util/concurrent/atomic/AtomicReference;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "(II)",
-            "Landroid/util/Range<",
-            "Ljava/lang/Float;",
+            "Ljava/util/concurrent/atomic/AtomicReference<",
+            "LV5/a;",
             ">;"
         }
     .end annotation
+.end field
+
+
+# instance fields
+.field public a:Landroid/os/Vibrator;
+
+.field public b:Landroid/os/VibrationEffect;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Ljava/util/concurrent/atomic/AtomicReference;
+
+    invoke-direct {v0}, Ljava/util/concurrent/atomic/AtomicReference;-><init>()V
+
+    sput-object v0, LV5/a;->c:Ljava/util/concurrent/atomic/AtomicReference;
+
+    return-void
 .end method
 
-.method public abstract P2(Z)V
-.end method
-
-.method public abstract V()Landroid/util/Range;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Landroid/util/Range<",
-            "Ljava/lang/Float;",
-            ">;"
-        }
+.method public static a(Landroid/content/Context;)LV5/a;
+    .locals 5
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
-.end method
 
-.method public abstract f1()V
-.end method
+    :goto_0
+    sget-object v0, LV5/a;->c:Ljava/util/concurrent/atomic/AtomicReference;
 
-.method public abstract initialize()V
-.end method
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
 
-.method public abstract l0(FI)Z
-.end method
+    move-result-object v1
 
-.method public abstract n0(I)B
-.end method
+    check-cast v1, LV5/a;
 
-.method public abstract onScale(Ls5/c;)Z
-.end method
+    if-eqz v1, :cond_0
 
-.method public abstract r2(I)F
-.end method
+    return-object v1
 
-.method public abstract registerProtocol()V
-.end method
+    :cond_0
+    new-instance v1, LV5/a;
 
-.method public abstract setZoomRatio(F)V
-.end method
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
-.method public abstract unRegisterProtocol()V
-.end method
+    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
-.method public abstract x1(ZZLandroid/view/KeyEvent;Ljava/lang/String;FZ)V
-.end method
+    move-result-object v2
 
-.method public abstract z3(I)V
+    const-string/jumbo v3, "vibrator"
+
+    invoke-virtual {v2, v3}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/os/Vibrator;
+
+    iput-object v2, v1, LV5/a;->a:Landroid/os/Vibrator;
+
+    const-wide/16 v2, 0x64
+
+    const/16 v4, 0x50
+
+    invoke-static {v2, v3, v4}, Landroid/os/VibrationEffect;->createOneShot(JI)Landroid/os/VibrationEffect;
+
+    move-result-object v2
+
+    iput-object v2, v1, LV5/a;->b:Landroid/os/VibrationEffect;
+
+    :cond_1
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v2, v1}, Ljava/util/concurrent/atomic/AtomicReference;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    return-object v1
+
+    :cond_2
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_1
+
+    goto :goto_0
 .end method

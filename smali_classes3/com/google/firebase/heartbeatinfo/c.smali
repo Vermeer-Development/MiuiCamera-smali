@@ -3,52 +3,32 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements Lcom/google/firebase/components/ComponentFactory;
 
 
 # instance fields
-.field public final synthetic a:Lcom/google/firebase/heartbeatinfo/HeartBeatInfoStorage;
-
-.field public final synthetic b:Ljava/lang/String;
-
-.field public final synthetic c:Ljava/lang/String;
-
-.field public final synthetic d:Landroidx/datastore/preferences/core/Preferences$Key;
+.field public final synthetic a:Lcom/google/firebase/components/Qualified;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/google/firebase/heartbeatinfo/HeartBeatInfoStorage;Ljava/lang/String;Ljava/lang/String;Landroidx/datastore/preferences/core/Preferences$Key;)V
+.method public synthetic constructor <init>(Lcom/google/firebase/components/Qualified;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/firebase/heartbeatinfo/c;->a:Lcom/google/firebase/heartbeatinfo/HeartBeatInfoStorage;
-
-    iput-object p2, p0, Lcom/google/firebase/heartbeatinfo/c;->b:Ljava/lang/String;
-
-    iput-object p3, p0, Lcom/google/firebase/heartbeatinfo/c;->c:Ljava/lang/String;
-
-    iput-object p4, p0, Lcom/google/firebase/heartbeatinfo/c;->d:Landroidx/datastore/preferences/core/Preferences$Key;
+    iput-object p1, p0, Lcom/google/firebase/heartbeatinfo/c;->a:Lcom/google/firebase/components/Qualified;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
+.method public final create(Lcom/google/firebase/components/ComponentContainer;)Ljava/lang/Object;
+    .locals 0
 
-    check-cast p1, Landroidx/datastore/preferences/core/MutablePreferences;
+    iget-object p0, p0, Lcom/google/firebase/heartbeatinfo/c;->a:Lcom/google/firebase/components/Qualified;
 
-    iget-object v0, p0, Lcom/google/firebase/heartbeatinfo/c;->b:Ljava/lang/String;
-
-    iget-object v1, p0, Lcom/google/firebase/heartbeatinfo/c;->c:Ljava/lang/String;
-
-    iget-object v2, p0, Lcom/google/firebase/heartbeatinfo/c;->a:Lcom/google/firebase/heartbeatinfo/HeartBeatInfoStorage;
-
-    iget-object p0, p0, Lcom/google/firebase/heartbeatinfo/c;->d:Landroidx/datastore/preferences/core/Preferences$Key;
-
-    invoke-static {v2, v0, v1, p0, p1}, Lcom/google/firebase/heartbeatinfo/HeartBeatInfoStorage;->b(Lcom/google/firebase/heartbeatinfo/HeartBeatInfoStorage;Ljava/lang/String;Ljava/lang/String;Landroidx/datastore/preferences/core/Preferences$Key;Landroidx/datastore/preferences/core/MutablePreferences;)Lkf/A;
+    invoke-static {p0, p1}, Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;->c(Lcom/google/firebase/components/Qualified;Lcom/google/firebase/components/ComponentContainer;)Lcom/google/firebase/heartbeatinfo/DefaultHeartBeatController;
 
     move-result-object p0
 

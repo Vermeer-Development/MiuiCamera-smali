@@ -52,7 +52,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return p0
 
     :catch_0
     move-exception v0
@@ -79,7 +79,6 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

@@ -4,30 +4,26 @@
 
 
 # direct methods
-.method public static bridge synthetic a()I
-    .locals 1
-
-    invoke-static {}, Landroid/view/WindowInsets$Type;->systemGestures()I
-
-    move-result v0
-
-    return v0
-.end method
-
-.method public static synthetic b(ILandroid/view/animation/Interpolator;J)Landroid/view/WindowInsetsAnimation;
-    .locals 1
-
-    new-instance v0, Landroid/view/WindowInsetsAnimation;
-
-    invoke-direct {v0, p0, p1, p2, p3}, Landroid/view/WindowInsetsAnimation;-><init>(ILandroid/view/animation/Interpolator;J)V
-
-    return-object v0
-.end method
-
-.method public static bridge synthetic c(Landroid/view/WindowInsetsController;I)V
+.method public static bridge synthetic a(Ljava/lang/Object;)Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;
     .locals 0
 
-    invoke-interface {p0, p1}, Landroid/view/WindowInsetsController;->show(I)V
+    check-cast p0, Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;
+
+    return-object p0
+.end method
+
+.method public static synthetic b()V
+    .locals 1
+
+    new-instance v0, Landroid/view/WindowInsetsAnimation$Bounds;
+
+    return-void
+.end method
+
+.method public static bridge synthetic c(Landroid/view/WindowInsets$Builder;IZ)V
+    .locals 0
+
+    invoke-virtual {p0, p1, p2}, Landroid/view/WindowInsets$Builder;->setVisible(IZ)Landroid/view/WindowInsets$Builder;
 
     return-void
 .end method

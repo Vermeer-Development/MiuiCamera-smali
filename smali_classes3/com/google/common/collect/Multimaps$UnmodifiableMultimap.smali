@@ -55,9 +55,6 @@
             "TK;TV;>;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field transient keySet:Ljava/util/Set;
@@ -70,9 +67,6 @@
             "TK;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field transient keys:Lcom/google/common/collect/Multiset;
@@ -84,9 +78,6 @@
             "Lcom/google/common/collect/Multiset<",
             "TK;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -102,9 +93,6 @@
             "TV;>;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field transient values:Ljava/util/Collection;
@@ -116,9 +104,6 @@
             "Ljava/util/Collection<",
             "TV;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -147,6 +132,26 @@
     return-void
 .end method
 
+.method public static synthetic a(Ljava/util/Collection;)Ljava/util/Collection;
+    .locals 0
+
+    invoke-static {p0}, Lcom/google/common/collect/Multimaps$UnmodifiableMultimap;->lambda$asMap$0(Ljava/util/Collection;)Ljava/util/Collection;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static synthetic lambda$asMap$0(Ljava/util/Collection;)Ljava/util/Collection;
+    .locals 0
+
+    invoke-static {p0}, Lcom/google/common/collect/Multimaps;->access$100(Ljava/util/Collection;)Ljava/util/Collection;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
 
 # virtual methods
 .method public asMap()Ljava/util/Map;
@@ -171,9 +176,9 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/google/common/collect/Multimaps$UnmodifiableMultimap$1;
+    new-instance v1, Lcom/google/common/collect/g;
 
-    invoke-direct {v1, p0}, Lcom/google/common/collect/Multimaps$UnmodifiableMultimap$1;-><init>(Lcom/google/common/collect/Multimaps$UnmodifiableMultimap;)V
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     invoke-static {v0, v1}, Lcom/google/common/collect/Maps;->transformValues(Ljava/util/Map;Lcom/google/common/base/Function;)Ljava/util/Map;
 
@@ -247,7 +252,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/google/common/collect/Multimaps;->access$100(Ljava/util/Collection;)Ljava/util/Collection;
+    invoke-static {v0}, Lcom/google/common/collect/Multimaps;->access$000(Ljava/util/Collection;)Ljava/util/Collection;
 
     move-result-object v0
 
@@ -277,7 +282,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/google/common/collect/Multimaps;->access$000(Ljava/util/Collection;)Ljava/util/Collection;
+    invoke-static {p0}, Lcom/google/common/collect/Multimaps;->access$100(Ljava/util/Collection;)Ljava/util/Collection;
 
     move-result-object p0
 
@@ -409,14 +414,6 @@
 
 .method public remove(Ljava/lang/Object;Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     new-instance p0, Ljava/lang/UnsupportedOperationException;
 
@@ -427,10 +424,6 @@
 
 .method public removeAll(Ljava/lang/Object;)Ljava/util/Collection;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",

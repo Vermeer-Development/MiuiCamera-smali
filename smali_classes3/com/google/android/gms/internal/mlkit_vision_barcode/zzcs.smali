@@ -119,10 +119,6 @@
 
 .method public final contains(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-virtual {p0, p1}, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzcs;->indexOf(Ljava/lang/Object;)I
 
@@ -142,31 +138,23 @@
 
 .method public final equals(Ljava/lang/Object;)Z
     .locals 6
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, 0x1
 
     if-ne p1, p0, :cond_0
 
-    goto :goto_2
+    return v0
 
     :cond_0
     instance-of v1, p1, Ljava/util/List;
 
     const/4 v2, 0x0
 
-    if-nez v1, :cond_2
+    if-nez v1, :cond_1
+
+    return v2
 
     :cond_1
-    :goto_0
-    move v0, v2
-
-    goto :goto_2
-
-    :cond_2
     check-cast p1, Ljava/util/List;
 
     invoke-interface {p0}, Ljava/util/List;->size()I
@@ -177,19 +165,19 @@
 
     move-result v3
 
-    if-eq v1, v3, :cond_3
+    if-eq v1, v3, :cond_2
 
-    goto :goto_0
+    return v2
 
-    :cond_3
+    :cond_2
     instance-of v3, p1, Ljava/util/RandomAccess;
 
     if-eqz v3, :cond_5
 
     move v3, v2
 
-    :goto_1
-    if-ge v3, v1, :cond_9
+    :goto_0
+    if-ge v3, v1, :cond_4
 
     invoke-interface {p0, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -203,14 +191,17 @@
 
     move-result v4
 
-    if-nez v4, :cond_4
+    if-nez v4, :cond_3
+
+    return v2
+
+    :cond_3
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
     :cond_4
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_1
+    return v0
 
     :cond_5
     invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
@@ -234,7 +225,7 @@
 
     if-nez v1, :cond_7
 
-    goto :goto_0
+    return v2
 
     :cond_7
     invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
@@ -251,18 +242,19 @@
 
     if-nez v1, :cond_6
 
-    goto :goto_0
+    return v2
 
     :cond_8
     invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     move-result p0
 
-    if-nez p0, :cond_1
+    if-nez p0, :cond_9
+
+    return v0
 
     :cond_9
-    :goto_2
-    return v0
+    return v2
 .end method
 
 .method public final hashCode()I
@@ -301,10 +293,6 @@
 
 .method public final indexOf(Ljava/lang/Object;)I
     .locals 4
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, -0x1
 
@@ -332,9 +320,7 @@
 
     if-eqz v3, :cond_1
 
-    move v0, v2
-
-    goto :goto_1
+    return v2
 
     :cond_1
     add-int/lit8 v2, v2, 0x1
@@ -342,7 +328,6 @@
     goto :goto_0
 
     :cond_2
-    :goto_1
     return v0
 .end method
 
@@ -360,10 +345,6 @@
 
 .method public final lastIndexOf(Ljava/lang/Object;)I
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     const/4 v0, -0x1
 
@@ -391,9 +372,7 @@
 
     if-eqz v2, :cond_1
 
-    move v0, v1
-
-    goto :goto_1
+    return v1
 
     :cond_1
     add-int/lit8 v1, v1, -0x1
@@ -401,7 +380,6 @@
     goto :goto_0
 
     :cond_2
-    :goto_1
     return v0
 .end method
 

@@ -187,7 +187,9 @@
 
     move-result-object v0
 
-    check-cast v0, Ljava/util/List;
+    move-object v6, v0
+
+    check-cast v6, Ljava/util/List;
 
     move-object v1, p0
 
@@ -199,29 +201,29 @@
 
     move-object v5, p4
 
-    move-object v6, v0
-
     :try_start_0
     invoke-direct/range {v1 .. v6}, Lcom/bumptech/glide/load/engine/DecodePath;->decodeResourceWithList(Lcom/bumptech/glide/load/data/DataRewinder;IILcom/bumptech/glide/load/Options;Ljava/util/List;)Lcom/bumptech/glide/load/engine/Resource;
 
-    move-result-object p1
+    move-result-object p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    iget-object p0, p0, Lcom/bumptech/glide/load/engine/DecodePath;->listPool:Landroidx/core/util/Pools$Pool;
+    iget-object p1, v1, Lcom/bumptech/glide/load/engine/DecodePath;->listPool:Landroidx/core/util/Pools$Pool;
 
-    invoke-interface {p0, v0}, Landroidx/core/util/Pools$Pool;->release(Ljava/lang/Object;)Z
+    invoke-interface {p1, v6}, Landroidx/core/util/Pools$Pool;->release(Ljava/lang/Object;)Z
 
-    return-object p1
+    return-object p0
 
     :catchall_0
-    move-exception p1
+    move-exception v0
 
-    iget-object p0, p0, Lcom/bumptech/glide/load/engine/DecodePath;->listPool:Landroidx/core/util/Pools$Pool;
+    move-object p0, v0
 
-    invoke-interface {p0, v0}, Landroidx/core/util/Pools$Pool;->release(Ljava/lang/Object;)Z
+    iget-object p1, v1, Lcom/bumptech/glide/load/engine/DecodePath;->listPool:Landroidx/core/util/Pools$Pool;
 
-    throw p1
+    invoke-interface {p1, v6}, Landroidx/core/util/Pools$Pool;->release(Ljava/lang/Object;)Z
+
+    throw p0
 .end method
 
 .method private decodeResourceWithList(Lcom/bumptech/glide/load/data/DataRewinder;IILcom/bumptech/glide/load/Options;Ljava/util/List;)Lcom/bumptech/glide/load/engine/Resource;

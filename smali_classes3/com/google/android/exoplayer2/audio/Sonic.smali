@@ -435,7 +435,7 @@
     :goto_1
     if-ge v3, p3, :cond_0
 
-    invoke-static {v2, p3, p2, v3}, LA/y3;->b(IIII)I
+    invoke-static {v2, p3, p2, v3}, LC/s2;->c(IIII)I
 
     move-result v5
 
@@ -734,6 +734,8 @@
 
     float-to-int p3, v0
 
+    move v0, p3
+
     goto :goto_0
 
     :cond_0
@@ -755,20 +757,20 @@
 
     iput p3, p0, Lcom/google/android/exoplayer2/audio/Sonic;->remainingInputToCopyFrameCount:I
 
-    move p3, p4
+    move v0, p4
 
     :goto_0
-    iget-object v0, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputBuffer:[S
+    iget-object p3, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputBuffer:[S
 
     iget v1, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputFrameCount:I
 
-    add-int v8, p4, p3
+    add-int v8, p4, v0
 
-    invoke-direct {p0, v0, v1, v8}, Lcom/google/android/exoplayer2/audio/Sonic;->ensureSpaceForAdditionalFrames([SII)[S
+    invoke-direct {p0, p3, v1, v8}, Lcom/google/android/exoplayer2/audio/Sonic;->ensureSpaceForAdditionalFrames([SII)[S
 
-    move-result-object v0
+    move-result-object p3
 
-    iput-object v0, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputBuffer:[S
+    iput-object p3, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputBuffer:[S
 
     iget v1, p0, Lcom/google/android/exoplayer2/audio/Sonic;->channelCount:I
 
@@ -780,23 +782,21 @@
 
     mul-int/2addr v1, p4
 
-    invoke-static {p1, v2, v0, v3, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {p1, v2, p3, v3, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     iget v1, p0, Lcom/google/android/exoplayer2/audio/Sonic;->channelCount:I
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputBuffer:[S
 
-    iget v0, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputFrameCount:I
+    iget p3, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputFrameCount:I
 
-    add-int v3, v0, p4
+    add-int v3, p3, p4
 
     add-int v5, p2, p4
 
-    move v0, p3
+    move-object v6, p1
 
     move-object v4, p1
-
-    move-object v6, p1
 
     move v7, p2
 
@@ -808,7 +808,7 @@
 
     iput p1, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputFrameCount:I
 
-    return p3
+    return v0
 .end method
 
 .method private interpolate([SIII)S
@@ -1137,6 +1137,8 @@
 
     float-to-int p3, v0
 
+    move v0, p3
+
     goto :goto_0
 
     :cond_0
@@ -1154,14 +1156,14 @@
 
     iput p3, p0, Lcom/google/android/exoplayer2/audio/Sonic;->remainingInputToCopyFrameCount:I
 
-    move p3, p4
+    move v0, p4
 
     :goto_0
-    iget-object v0, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputBuffer:[S
+    iget-object p3, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputBuffer:[S
 
     iget v1, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputFrameCount:I
 
-    invoke-direct {p0, v0, v1, p3}, Lcom/google/android/exoplayer2/audio/Sonic;->ensureSpaceForAdditionalFrames([SII)[S
+    invoke-direct {p0, p3, v1, v0}, Lcom/google/android/exoplayer2/audio/Sonic;->ensureSpaceForAdditionalFrames([SII)[S
 
     move-result-object v2
 
@@ -1173,23 +1175,21 @@
 
     add-int v7, p2, p4
 
-    move v0, p3
+    move-object v6, p1
 
     move-object v4, p1
 
     move v5, p2
 
-    move-object v6, p1
-
     invoke-static/range {v0 .. v7}, Lcom/google/android/exoplayer2/audio/Sonic;->overlapAdd(II[SI[SI[SI)V
 
     iget p1, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputFrameCount:I
 
-    add-int/2addr p1, p3
+    add-int/2addr p1, v0
 
     iput p1, p0, Lcom/google/android/exoplayer2/audio/Sonic;->outputFrameCount:I
 
-    return p3
+    return v0
 .end method
 
 

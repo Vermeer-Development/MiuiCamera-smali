@@ -29,9 +29,9 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 54
+    .locals 37
 
-    new-instance v7, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+    new-instance v0, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
     const/16 v5, 0x8
 
@@ -45,135 +45,131 @@
 
     const/16 v4, 0x8
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
 
-    new-instance v0, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+    new-instance v1, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v13, 0xa
+    const/16 v6, 0xa
+
+    const/4 v7, 0x1
+
+    const/4 v2, 0x0
+
+    const/4 v4, 0x7
+
+    const/16 v5, 0xa
+
+    invoke-direct/range {v1 .. v7}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+
+    new-instance v2, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+
+    const/4 v7, 0x6
+
+    const/4 v8, 0x1
+
+    const/4 v3, 0x1
+
+    const/4 v4, 0x5
+
+    const/4 v5, 0x7
+
+    const/16 v6, 0x10
+
+    invoke-direct/range {v2 .. v8}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+
+    new-instance v3, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+
+    const/16 v8, 0xc
+
+    const/4 v9, 0x1
+
+    const/4 v4, 0x0
+
+    const/16 v5, 0x8
+
+    const/16 v6, 0xa
+
+    const/16 v7, 0xc
+
+    invoke-direct/range {v3 .. v9}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+
+    new-instance v4, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+
+    const/4 v9, 0x6
+
+    const/4 v10, 0x2
+
+    const/4 v5, 0x1
+
+    const/16 v7, 0xb
+
+    const/16 v8, 0xe
+
+    invoke-direct/range {v4 .. v10}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+
+    new-instance v5, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+
+    const/16 v10, 0xe
+
+    const/4 v11, 0x1
+
+    const/4 v6, 0x0
+
+    const/16 v7, 0xc
+
+    const/16 v8, 0xc
+
+    const/16 v9, 0xe
+
+    invoke-direct/range {v5 .. v11}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+
+    new-instance v6, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+
+    const/16 v11, 0xa
+
+    const/4 v12, 0x1
+
+    const/4 v7, 0x1
+
+    const/16 v8, 0x10
+
+    const/16 v10, 0x18
+
+    invoke-direct/range {v6 .. v12}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+
+    new-instance v7, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+
+    const/16 v12, 0x10
+
+    const/4 v13, 0x1
+
+    const/4 v8, 0x0
+
+    const/16 v9, 0x12
+
+    const/16 v10, 0xe
+
+    const/16 v11, 0x10
+
+    invoke-direct/range {v7 .. v13}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+
+    new-instance v8, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+
+    const/16 v13, 0x12
 
     const/4 v14, 0x1
 
     const/4 v9, 0x0
 
-    const/4 v10, 0x5
+    const/16 v10, 0x16
 
-    const/4 v11, 0x7
+    const/16 v11, 0x12
 
-    const/16 v12, 0xa
-
-    move-object v8, v0
+    const/16 v12, 0x12
 
     invoke-direct/range {v8 .. v14}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
 
-    new-instance v1, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
-
-    const/16 v20, 0x6
-
-    const/16 v21, 0x1
-
-    const/16 v16, 0x1
-
-    const/16 v17, 0x5
-
-    const/16 v18, 0x7
-
-    const/16 v19, 0x10
-
-    move-object v15, v1
-
-    invoke-direct/range {v15 .. v21}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
-
-    new-instance v2, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
-
-    const/16 v13, 0xc
-
-    const/16 v10, 0x8
-
-    const/16 v11, 0xa
-
-    const/16 v12, 0xc
-
-    move-object v8, v2
-
-    invoke-direct/range {v8 .. v14}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
-
-    new-instance v3, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
-
-    const/16 v21, 0x2
-
-    const/16 v17, 0xa
-
-    const/16 v18, 0xb
-
-    const/16 v19, 0xe
-
-    move-object v15, v3
-
-    invoke-direct/range {v15 .. v21}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
-
-    new-instance v4, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
-
-    const/16 v13, 0xe
-
-    const/16 v10, 0xc
-
-    const/16 v11, 0xc
-
-    const/16 v12, 0xe
-
-    move-object v8, v4
-
-    invoke-direct/range {v8 .. v14}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
-
-    new-instance v5, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
-
-    const/16 v20, 0xa
-
-    const/16 v21, 0x1
-
-    const/16 v17, 0x10
-
-    const/16 v18, 0xe
-
-    const/16 v19, 0x18
-
-    move-object v15, v5
-
-    invoke-direct/range {v15 .. v21}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
-
-    new-instance v6, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
-
-    const/16 v13, 0x10
-
-    const/16 v10, 0x12
-
-    const/16 v11, 0xe
-
-    const/16 v12, 0x10
-
-    move-object v8, v6
-
-    invoke-direct/range {v8 .. v14}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
-
-    new-instance v8, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
-
-    const/16 v20, 0x12
-
-    const/16 v16, 0x0
-
-    const/16 v17, 0x16
-
-    const/16 v18, 0x12
-
-    const/16 v19, 0x12
-
-    move-object v15, v8
-
-    invoke-direct/range {v15 .. v21}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
-
-    new-instance v16, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+    new-instance v9, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
     const/16 v14, 0xa
 
@@ -183,145 +179,137 @@
 
     const/16 v11, 0x16
 
-    const/16 v12, 0x12
-
-    move-object/from16 v9, v16
+    const/16 v13, 0x10
 
     invoke-direct/range {v9 .. v15}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
 
-    new-instance v9, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
-
-    const/16 v22, 0x14
-
-    const/16 v23, 0x1
-
-    const/16 v18, 0x0
-
-    const/16 v19, 0x1e
-
-    const/16 v20, 0x14
-
-    const/16 v21, 0x14
-
-    move-object/from16 v17, v9
-
-    invoke-direct/range {v17 .. v23}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
-
     new-instance v10, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v29, 0xe
+    const/16 v15, 0x14
 
-    const/16 v30, 0x2
+    const/16 v16, 0x1
 
-    const/16 v25, 0x1
+    const/4 v11, 0x0
 
-    const/16 v26, 0x20
+    const/16 v12, 0x1e
 
-    const/16 v27, 0x18
+    const/16 v13, 0x14
 
-    const/16 v28, 0x10
+    const/16 v14, 0x14
 
-    move-object/from16 v24, v10
-
-    invoke-direct/range {v24 .. v30}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+    invoke-direct/range {v10 .. v16}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
 
     new-instance v11, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v22, 0x16
+    const/16 v16, 0xe
 
-    const/16 v19, 0x24
+    const/16 v17, 0x2
 
-    const/16 v20, 0x18
+    const/4 v12, 0x1
 
-    const/16 v21, 0x16
+    const/16 v13, 0x20
 
-    move-object/from16 v17, v11
+    const/16 v14, 0x18
 
-    invoke-direct/range {v17 .. v23}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+    const/16 v15, 0x10
+
+    invoke-direct/range {v11 .. v17}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
 
     new-instance v12, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v29, 0x18
-
-    const/16 v30, 0x1
-
-    const/16 v25, 0x0
-
-    const/16 v26, 0x2c
-
-    const/16 v27, 0x1c
-
-    const/16 v28, 0x18
-
-    move-object/from16 v24, v12
-
-    invoke-direct/range {v24 .. v30}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
-
-    new-instance v13, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
-
-    const/16 v22, 0xe
-
-    const/16 v23, 0x2
+    const/16 v17, 0x16
 
     const/16 v18, 0x1
 
-    const/16 v19, 0x31
+    const/4 v13, 0x0
 
-    const/16 v20, 0x1c
+    const/16 v14, 0x24
 
-    move-object/from16 v17, v13
+    const/16 v15, 0x18
 
-    invoke-direct/range {v17 .. v23}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+    const/16 v16, 0x16
+
+    invoke-direct/range {v12 .. v18}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+
+    new-instance v13, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+
+    const/16 v18, 0x18
+
+    const/16 v19, 0x1
+
+    const/4 v14, 0x0
+
+    const/16 v15, 0x2c
+
+    const/16 v16, 0x1c
+
+    const/16 v17, 0x18
+
+    invoke-direct/range {v13 .. v19}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
 
     new-instance v14, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v29, 0xe
+    const/16 v19, 0xe
 
-    const/16 v30, 0x4
+    const/16 v20, 0x2
 
-    const/16 v26, 0x3e
+    const/4 v15, 0x1
 
-    const/16 v27, 0x24
+    const/16 v16, 0x31
 
-    const/16 v28, 0xe
+    const/16 v17, 0x1c
 
-    move-object/from16 v24, v14
+    const/16 v18, 0x16
 
-    invoke-direct/range {v24 .. v30}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+    invoke-direct/range {v14 .. v20}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
 
     new-instance v15, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v22, 0x10
+    const/16 v20, 0xe
+
+    const/16 v21, 0x4
+
+    const/16 v16, 0x0
+
+    const/16 v17, 0x3e
+
+    const/16 v18, 0x24
+
+    invoke-direct/range {v15 .. v21}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+
+    new-instance v16, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+
+    const/16 v21, 0x10
+
+    const/16 v22, 0x4
+
+    const/16 v17, 0x0
+
+    const/16 v18, 0x56
+
+    const/16 v19, 0x2a
+
+    const/16 v20, 0x10
+
+    invoke-direct/range {v16 .. v22}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
+
+    new-instance v17, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+
+    const/16 v22, 0x12
 
     const/16 v23, 0x4
 
     const/16 v18, 0x0
 
-    const/16 v19, 0x56
+    const/16 v19, 0x72
 
-    const/16 v20, 0x2a
+    const/16 v20, 0x30
 
-    const/16 v21, 0x10
-
-    move-object/from16 v17, v15
+    const/16 v21, 0x12
 
     invoke-direct/range {v17 .. v23}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
 
-    new-instance v17, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
-
-    const/16 v29, 0x12
-
-    const/16 v26, 0x72
-
-    const/16 v27, 0x30
-
-    const/16 v28, 0x12
-
-    move-object/from16 v24, v17
-
-    invoke-direct/range {v24 .. v30}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
-
-    new-instance v25, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+    new-instance v18, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
     const/16 v23, 0x14
 
@@ -335,153 +323,149 @@
 
     const/16 v22, 0x14
 
-    move-object/from16 v18, v25
-
     invoke-direct/range {v18 .. v24}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
-
-    new-instance v18, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
-
-    const/16 v31, 0x16
-
-    const/16 v32, 0x4
-
-    const/16 v27, 0x0
-
-    const/16 v28, 0xae
-
-    const/16 v29, 0x44
-
-    const/16 v30, 0x16
-
-    move-object/from16 v26, v18
-
-    invoke-direct/range {v26 .. v32}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
 
     new-instance v19, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v40, 0x66
+    const/16 v24, 0x16
 
-    const/16 v41, 0x2a
+    const/16 v25, 0x4
 
-    const/16 v34, 0x0
+    const/16 v20, 0x0
 
-    const/16 v35, 0xcc
+    const/16 v21, 0xae
 
-    const/16 v36, 0x54
+    const/16 v22, 0x44
 
-    const/16 v37, 0x18
+    const/16 v23, 0x16
 
-    const/16 v38, 0x18
-
-    const/16 v39, 0x4
-
-    move-object/from16 v33, v19
-
-    invoke-direct/range {v33 .. v41}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
+    invoke-direct/range {v19 .. v25}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIII)V
 
     new-instance v20, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v49, 0x8c
+    const/16 v27, 0x66
 
-    const/16 v50, 0x38
+    const/16 v28, 0x2a
 
-    const/16 v43, 0x0
+    const/16 v21, 0x0
 
-    const/16 v44, 0x118
+    const/16 v22, 0xcc
 
-    const/16 v45, 0x70
+    const/16 v23, 0x54
 
-    const/16 v46, 0xe
+    const/16 v24, 0x18
 
-    const/16 v47, 0xe
+    const/16 v25, 0x18
 
-    const/16 v48, 0x10
+    const/16 v26, 0x4
 
-    move-object/from16 v42, v20
-
-    invoke-direct/range {v42 .. v50}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
+    invoke-direct/range {v20 .. v28}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
 
     new-instance v21, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v33, 0x5c
+    const/16 v28, 0x8c
 
-    const/16 v34, 0x24
+    const/16 v29, 0x38
 
-    const/16 v28, 0x170
+    const/16 v22, 0x0
 
-    const/16 v29, 0x90
+    const/16 v23, 0x118
 
-    const/16 v30, 0x10
+    const/16 v24, 0x70
 
-    const/16 v31, 0x10
+    const/16 v25, 0xe
 
-    const/16 v32, 0x10
+    const/16 v26, 0xe
 
-    move-object/from16 v26, v21
+    const/16 v27, 0x10
 
-    invoke-direct/range {v26 .. v34}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
+    invoke-direct/range {v21 .. v29}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
 
     new-instance v22, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v42, 0x72
+    const/16 v29, 0x5c
 
-    const/16 v43, 0x30
+    const/16 v30, 0x24
 
-    const/16 v36, 0x0
+    const/16 v23, 0x0
 
-    const/16 v37, 0x1c8
+    const/16 v24, 0x170
 
-    const/16 v38, 0xc0
+    const/16 v25, 0x90
 
-    const/16 v39, 0x12
+    const/16 v26, 0x10
 
-    const/16 v40, 0x12
+    const/16 v28, 0x10
 
-    const/16 v41, 0x10
-
-    move-object/from16 v35, v22
-
-    invoke-direct/range {v35 .. v43}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
+    invoke-direct/range {v22 .. v30}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
 
     new-instance v23, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v33, 0x90
+    const/16 v30, 0x72
 
-    const/16 v34, 0x38
+    const/16 v31, 0x30
 
-    const/16 v28, 0x240
+    const/16 v24, 0x0
 
-    const/16 v29, 0xe0
+    const/16 v25, 0x1c8
 
-    const/16 v30, 0x14
+    const/16 v26, 0xc0
 
-    const/16 v31, 0x14
+    const/16 v27, 0x12
 
-    move-object/from16 v26, v23
+    const/16 v28, 0x12
 
-    invoke-direct/range {v26 .. v34}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
+    const/16 v29, 0x10
+
+    invoke-direct/range {v23 .. v31}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
 
     new-instance v24, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v42, 0xae
+    const/16 v31, 0x90
 
-    const/16 v43, 0x44
+    const/16 v32, 0x38
 
-    const/16 v37, 0x2b8
+    const/16 v25, 0x0
 
-    const/16 v38, 0x110
+    const/16 v26, 0x240
 
-    const/16 v39, 0x16
+    const/16 v27, 0xe0
 
-    const/16 v40, 0x16
+    const/16 v28, 0x14
 
-    move-object/from16 v35, v24
+    const/16 v29, 0x14
 
-    invoke-direct/range {v35 .. v43}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
+    const/16 v30, 0x10
 
-    new-instance v35, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+    invoke-direct/range {v24 .. v32}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
+
+    new-instance v25, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+
+    const/16 v32, 0xae
+
+    const/16 v33, 0x44
+
+    const/16 v26, 0x0
+
+    const/16 v27, 0x2b8
+
+    const/16 v28, 0x110
+
+    const/16 v29, 0x16
+
+    const/16 v30, 0x16
+
+    const/16 v31, 0x10
+
+    invoke-direct/range {v25 .. v33}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
+
+    new-instance v26, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
     const/16 v33, 0x88
+
+    const/16 v34, 0x38
+
+    const/16 v27, 0x0
 
     const/16 v28, 0x330
 
@@ -491,193 +475,193 @@
 
     const/16 v31, 0x18
 
-    move-object/from16 v26, v35
+    const/16 v32, 0x10
 
     invoke-direct/range {v26 .. v34}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
 
-    new-instance v26, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
-
-    const/16 v43, 0xaf
-
-    const/16 v44, 0x44
-
-    const/16 v37, 0x0
-
-    const/16 v38, 0x41a
-
-    const/16 v39, 0x198
-
-    const/16 v40, 0x12
-
-    const/16 v41, 0x12
-
-    const/16 v42, 0x24
-
-    move-object/from16 v36, v26
-
-    invoke-direct/range {v36 .. v44}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
-
     new-instance v27, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    const/16 v52, 0xa3
+    const/16 v34, 0xaf
 
-    const/16 v53, 0x3e
+    const/16 v35, 0x44
 
-    const/16 v46, 0x0
+    const/16 v28, 0x0
 
-    const/16 v47, 0x518
+    const/16 v29, 0x41a
 
-    const/16 v48, 0x1f0
+    const/16 v30, 0x198
 
-    const/16 v49, 0x14
+    const/16 v31, 0x12
 
-    const/16 v50, 0x14
+    const/16 v32, 0x12
 
-    const/16 v51, 0x24
+    const/16 v33, 0x24
 
-    move-object/from16 v45, v27
+    invoke-direct/range {v27 .. v35}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
 
-    invoke-direct/range {v45 .. v53}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
+    new-instance v28, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    new-instance v28, Lcom/google/zxing/datamatrix/encoder/DataMatrixSymbolInfo144;
+    const/16 v35, 0xa3
 
-    invoke-direct/range {v28 .. v28}, Lcom/google/zxing/datamatrix/encoder/DataMatrixSymbolInfo144;-><init>()V
+    const/16 v36, 0x3e
 
-    move-object/from16 v29, v15
+    const/16 v29, 0x0
 
-    const/16 v15, 0x1e
+    const/16 v30, 0x518
 
-    new-array v15, v15, [Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+    const/16 v31, 0x1f0
 
-    const/16 v30, 0x0
+    const/16 v32, 0x14
 
-    aput-object v7, v15, v30
+    const/16 v33, 0x14
 
-    const/4 v7, 0x1
+    const/16 v34, 0x24
 
-    aput-object v0, v15, v7
+    invoke-direct/range {v28 .. v36}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
 
-    const/4 v0, 0x2
+    new-instance v29, Lcom/google/zxing/datamatrix/encoder/DataMatrixSymbolInfo144;
 
-    aput-object v1, v15, v0
+    invoke-direct/range {v29 .. v29}, Lcom/google/zxing/datamatrix/encoder/DataMatrixSymbolInfo144;-><init>()V
 
-    const/4 v0, 0x3
+    move-object/from16 v30, v0
 
-    aput-object v2, v15, v0
+    const/16 v0, 0x1e
 
-    const/4 v0, 0x4
+    new-array v0, v0, [Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
-    aput-object v3, v15, v0
+    const/16 v31, 0x0
 
-    const/4 v0, 0x5
+    aput-object v30, v0, v31
 
-    aput-object v4, v15, v0
+    const/16 v30, 0x1
 
-    const/4 v0, 0x6
+    aput-object v1, v0, v30
 
-    aput-object v5, v15, v0
+    const/4 v1, 0x2
 
-    const/4 v0, 0x7
+    aput-object v2, v0, v1
 
-    aput-object v6, v15, v0
+    const/4 v1, 0x3
 
-    const/16 v0, 0x8
+    aput-object v3, v0, v1
 
-    aput-object v8, v15, v0
+    const/4 v1, 0x4
 
-    const/16 v0, 0x9
+    aput-object v4, v0, v1
 
-    aput-object v16, v15, v0
+    const/4 v1, 0x5
 
-    const/16 v0, 0xa
+    aput-object v5, v0, v1
 
-    aput-object v9, v15, v0
+    const/4 v1, 0x6
 
-    const/16 v0, 0xb
+    aput-object v6, v0, v1
 
-    aput-object v10, v15, v0
+    const/4 v1, 0x7
 
-    const/16 v0, 0xc
+    aput-object v7, v0, v1
 
-    aput-object v11, v15, v0
+    const/16 v1, 0x8
 
-    const/16 v0, 0xd
+    aput-object v8, v0, v1
 
-    aput-object v12, v15, v0
+    const/16 v1, 0x9
 
-    const/16 v0, 0xe
+    aput-object v9, v0, v1
 
-    aput-object v13, v15, v0
+    const/16 v1, 0xa
 
-    const/16 v0, 0xf
+    aput-object v10, v0, v1
 
-    aput-object v14, v15, v0
+    const/16 v1, 0xb
 
-    const/16 v0, 0x10
+    aput-object v11, v0, v1
 
-    aput-object v29, v15, v0
+    const/16 v1, 0xc
 
-    const/16 v0, 0x11
+    aput-object v12, v0, v1
 
-    aput-object v17, v15, v0
+    const/16 v1, 0xd
 
-    const/16 v0, 0x12
+    aput-object v13, v0, v1
 
-    aput-object v25, v15, v0
+    const/16 v1, 0xe
 
-    const/16 v0, 0x13
+    aput-object v14, v0, v1
 
-    aput-object v18, v15, v0
+    const/16 v1, 0xf
 
-    const/16 v0, 0x14
+    aput-object v15, v0, v1
 
-    aput-object v19, v15, v0
+    const/16 v1, 0x10
 
-    const/16 v0, 0x15
+    aput-object v16, v0, v1
 
-    aput-object v20, v15, v0
+    const/16 v1, 0x11
 
-    const/16 v0, 0x16
+    aput-object v17, v0, v1
 
-    aput-object v21, v15, v0
+    const/16 v1, 0x12
 
-    const/16 v0, 0x17
+    aput-object v18, v0, v1
 
-    aput-object v22, v15, v0
+    const/16 v1, 0x13
 
-    const/16 v0, 0x18
+    aput-object v19, v0, v1
 
-    aput-object v23, v15, v0
+    const/16 v1, 0x14
 
-    const/16 v0, 0x19
+    aput-object v20, v0, v1
 
-    aput-object v24, v15, v0
+    const/16 v1, 0x15
 
-    const/16 v0, 0x1a
+    aput-object v21, v0, v1
 
-    aput-object v35, v15, v0
+    const/16 v1, 0x16
 
-    const/16 v0, 0x1b
+    aput-object v22, v0, v1
 
-    aput-object v26, v15, v0
+    const/16 v1, 0x17
 
-    const/16 v0, 0x1c
+    aput-object v23, v0, v1
 
-    aput-object v27, v15, v0
+    const/16 v1, 0x18
 
-    const/16 v0, 0x1d
+    aput-object v24, v0, v1
 
-    aput-object v28, v15, v0
+    const/16 v1, 0x19
 
-    sput-object v15, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;->PROD_SYMBOLS:[Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+    aput-object v25, v0, v1
 
-    sput-object v15, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;->symbols:[Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+    const/16 v1, 0x1a
+
+    aput-object v26, v0, v1
+
+    const/16 v1, 0x1b
+
+    aput-object v27, v0, v1
+
+    const/16 v1, 0x1c
+
+    aput-object v28, v0, v1
+
+    const/16 v1, 0x1d
+
+    aput-object v29, v0, v1
+
+    sput-object v0, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;->PROD_SYMBOLS:[Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
+
+    sput-object v0, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;->symbols:[Lcom/google/zxing/datamatrix/encoder/SymbolInfo;
 
     return-void
 .end method
 
 .method public constructor <init>(ZIIIII)V
     .locals 9
+
+    move v7, p2
+
+    move v8, p3
 
     move-object v0, p0
 
@@ -692,10 +676,6 @@
     move v5, p5
 
     move v6, p6
-
-    move v7, p2
-
-    move v8, p3
 
     .line 1
     invoke-direct/range {v0 .. v8}, Lcom/google/zxing/datamatrix/encoder/SymbolInfo;-><init>(ZIIIIIII)V
@@ -977,7 +957,7 @@
     const-string p2, "Can\'t find a symbol arrangement that matches the message. Data codewords: "
 
     .line 15
-    invoke-static {p0, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

@@ -1,306 +1,390 @@
 .class public final LP6/d;
-.super LJ6/k;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final c:LP6/d;
-
-.field public final d:LP6/b;
-
-.field public e:LP6/d;
-
-.field public f:Ljava/lang/String;
-
-.field public g:Ljava/lang/Object;
-
-.field public h:I
-
-.field public i:I
+# static fields
+.field public static final a:[F
 
 
 # direct methods
-.method public constructor <init>(LP6/d;LP6/b;III)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/16 v0, 0xb
 
-    iput-object p1, p0, LP6/d;->c:LP6/d;
+    new-array v0, v0, [F
 
-    iput-object p2, p0, LP6/d;->d:LP6/b;
+    fill-array-data v0, :array_0
 
-    iput p3, p0, LJ6/k;->a:I
-
-    iput p4, p0, LP6/d;->h:I
-
-    iput p5, p0, LP6/d;->i:I
-
-    const/4 p1, -0x1
-
-    iput p1, p0, LJ6/k;->b:I
+    sput-object v0, LP6/d;->a:[F
 
     return-void
+
+    :array_0
+    .array-data 4
+        0x3f800000    # 1.0f
+        0x41200000    # 10.0f
+        0x42c80000    # 100.0f
+        0x447a0000    # 1000.0f
+        0x461c4000    # 10000.0f
+        0x47c35000    # 100000.0f
+        0x49742400    # 1000000.0f
+        0x4b189680    # 1.0E7f
+        0x4cbebc20    # 1.0E8f
+        0x4e6e6b28    # 1.0E9f
+        0x501502f9    # 1.0E10f
+    .end array-data
 .end method
 
+.method public static a(IZJ)F
+    .locals 19
 
-# virtual methods
-.method public final a()Ljava/lang/String;
-    .locals 0
+    move/from16 v0, p0
 
-    iget-object p0, p0, LP6/d;->f:Ljava/lang/String;
+    move-wide/from16 v1, p2
 
-    return-object p0
-.end method
+    const/16 v3, -0xa
 
-.method public final b()Ljava/lang/Object;
-    .locals 0
+    if-gt v3, v0, :cond_2
 
-    iget-object p0, p0, LP6/d;->g:Ljava/lang/Object;
+    const/16 v3, 0xa
 
-    return-object p0
-.end method
+    if-gt v0, v3, :cond_2
 
-.method public final c()LJ6/k;
-    .locals 0
+    const-wide/32 v3, 0xffffff
 
-    iget-object p0, p0, LP6/d;->c:LP6/d;
+    invoke-static {v1, v2, v3, v4}, Ljava/lang/Long;->compareUnsigned(JJ)I
 
-    return-object p0
-.end method
+    move-result v3
 
-.method public final g(Ljava/lang/Object;)V
-    .locals 0
+    if-gtz v3, :cond_2
 
-    iput-object p1, p0, LP6/d;->g:Ljava/lang/Object;
+    long-to-float v1, v1
 
-    return-void
-.end method
+    sget-object v2, LP6/d;->a:[F
 
-.method public final i(II)LP6/d;
-    .locals 8
+    if-gez v0, :cond_0
 
-    iget-object v0, p0, LP6/d;->e:LP6/d;
+    neg-int v0, v0
 
-    const/4 v1, 0x0
+    aget v0, v2, v0
 
-    if-nez v0, :cond_1
-
-    new-instance v0, LP6/d;
-
-    iget-object v2, p0, LP6/d;->d:LP6/b;
-
-    if-nez v2, :cond_0
-
-    :goto_0
-    move-object v4, v1
-
-    goto :goto_1
-
-    :cond_0
-    invoke-virtual {v2}, LP6/b;->a()LP6/b;
-
-    move-result-object v1
+    div-float/2addr v1, v0
 
     goto :goto_0
 
-    :goto_1
-    const/4 v5, 0x1
+    :cond_0
+    aget v0, v2, v0
 
-    move-object v2, v0
+    mul-float/2addr v1, v0
 
-    move-object v3, p0
+    :goto_0
+    if-eqz p1, :cond_1
 
-    move v6, p1
+    neg-float v0, v1
 
-    move v7, p2
-
-    invoke-direct/range {v2 .. v7}, LP6/d;-><init>(LP6/d;LP6/b;III)V
-
-    iput-object v0, p0, LP6/d;->e:LP6/d;
-
-    goto :goto_2
+    return v0
 
     :cond_1
-    const/4 p0, 0x1
-
-    iput p0, v0, LJ6/k;->a:I
-
-    const/4 p0, -0x1
-
-    iput p0, v0, LJ6/k;->b:I
-
-    iput p1, v0, LP6/d;->h:I
-
-    iput p2, v0, LP6/d;->i:I
-
-    iput-object v1, v0, LP6/d;->f:Ljava/lang/String;
-
-    iput-object v1, v0, LP6/d;->g:Ljava/lang/Object;
-
-    iget-object p0, v0, LP6/d;->d:LP6/b;
-
-    if-eqz p0, :cond_2
-
-    iput-object v1, p0, LP6/b;->b:Ljava/lang/String;
-
-    iput-object v1, p0, LP6/b;->c:Ljava/lang/String;
-
-    iput-object v1, p0, LP6/b;->d:Ljava/util/HashSet;
-
-    :cond_2
-    :goto_2
-    return-object v0
-.end method
-
-.method public final j(II)LP6/d;
-    .locals 8
-
-    iget-object v0, p0, LP6/d;->e:LP6/d;
-
-    const/4 v1, 0x0
-
-    if-nez v0, :cond_1
-
-    new-instance v0, LP6/d;
-
-    iget-object v2, p0, LP6/d;->d:LP6/b;
-
-    if-nez v2, :cond_0
-
-    :goto_0
-    move-object v4, v1
-
-    goto :goto_1
-
-    :cond_0
-    invoke-virtual {v2}, LP6/b;->a()LP6/b;
-
-    move-result-object v1
-
-    goto :goto_0
-
-    :goto_1
-    const/4 v5, 0x2
-
-    move-object v2, v0
-
-    move-object v3, p0
-
-    move v6, p1
-
-    move v7, p2
-
-    invoke-direct/range {v2 .. v7}, LP6/d;-><init>(LP6/d;LP6/b;III)V
-
-    iput-object v0, p0, LP6/d;->e:LP6/d;
-
-    return-object v0
-
-    :cond_1
-    const/4 p0, 0x2
-
-    iput p0, v0, LJ6/k;->a:I
-
-    const/4 p0, -0x1
-
-    iput p0, v0, LJ6/k;->b:I
-
-    iput p1, v0, LP6/d;->h:I
-
-    iput p2, v0, LP6/d;->i:I
-
-    iput-object v1, v0, LP6/d;->f:Ljava/lang/String;
-
-    iput-object v1, v0, LP6/d;->g:Ljava/lang/Object;
-
-    iget-object p0, v0, LP6/d;->d:LP6/b;
-
-    if-eqz p0, :cond_2
-
-    iput-object v1, p0, LP6/b;->b:Ljava/lang/String;
-
-    iput-object v1, p0, LP6/b;->c:Ljava/lang/String;
-
-    iput-object v1, p0, LP6/b;->d:Ljava/util/HashSet;
-
-    :cond_2
-    return-object v0
-.end method
-
-.method public final k()Z
-    .locals 2
-
-    iget v0, p0, LJ6/k;->b:I
-
-    const/4 v1, 0x1
-
-    add-int/2addr v0, v1
-
-    iput v0, p0, LJ6/k;->b:I
-
-    iget p0, p0, LJ6/k;->a:I
-
-    if-eqz p0, :cond_0
-
-    if-lez v0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v1, 0x0
-
-    :goto_0
     return v1
-.end method
 
-.method public final l(Ljava/lang/String;)V
-    .locals 3
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            LJ6/j;
-        }
-    .end annotation
+    :cond_2
+    sget-object v3, LP6/c;->a:[J
 
-    iput-object p1, p0, LP6/d;->f:Ljava/lang/String;
+    add-int/lit16 v4, v0, 0x145
 
-    iget-object p0, p0, LP6/d;->d:LP6/b;
+    aget-wide v5, v3, v4
 
-    if-eqz p0, :cond_1
+    const-wide/32 v7, 0x3526a
 
-    invoke-virtual {p0, p1}, LP6/b;->b(Ljava/lang/String;)Z
+    int-to-long v9, v0
+
+    mul-long/2addr v9, v7
+
+    const/16 v0, 0x10
+
+    shr-long v7, v9, v0
+
+    const-wide/16 v9, 0xbf
+
+    add-long/2addr v7, v9
+
+    invoke-static {v1, v2}, Ljava/lang/Long;->numberOfLeadingZeros(J)I
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    shl-long/2addr v1, v0
 
-    new-instance v0, LJ6/h;
+    invoke-static {v1, v2, v5, v6}, LP6/c;->a(JJ)LP6/c$a;
 
-    iget-object p0, p0, LP6/b;->a:Ljava/io/Closeable;
+    move-result-object v3
 
-    instance-of v1, p0, LJ6/i;
+    iget-wide v5, v3, LP6/c$a;->a:J
 
-    if-eqz v1, :cond_0
+    const-wide v9, 0x3fffffffffL
 
-    check-cast p0, LJ6/i;
+    and-long v11, v5, v9
+
+    cmp-long v11, v11, v9
+
+    const-wide/16 v15, 0x1
+
+    move-wide/from16 p2, v9
+
+    if-nez v11, :cond_4
+
+    iget-wide v9, v3, LP6/c$a;->b:J
+
+    const/high16 p0, 0x7fc00000    # Float.NaN
+
+    const-wide/16 v17, 0x0
+
+    add-long v12, v9, v1
+
+    invoke-static {v12, v13, v9, v10}, Ljava/lang/Long;->compareUnsigned(JJ)I
+
+    move-result v3
+
+    if-gez v3, :cond_5
+
+    sget-object v3, LP6/c;->b:[J
+
+    aget-wide v3, v3, v4
+
+    invoke-static {v1, v2, v3, v4}, LP6/c;->a(JJ)LP6/c$a;
+
+    move-result-object v3
+
+    iget-wide v11, v3, LP6/c$a;->a:J
+
+    add-long/2addr v11, v9
+
+    invoke-static {v11, v12, v9, v10}, Ljava/lang/Long;->compareUnsigned(JJ)I
+
+    move-result v4
+
+    if-gez v4, :cond_3
+
+    add-long/2addr v5, v15
+
+    :cond_3
+    add-long/2addr v11, v15
+
+    cmp-long v4, v11, v17
+
+    if-nez v4, :cond_5
+
+    const-wide v9, 0x7fffffffffL
+
+    and-long v11, v5, v9
+
+    cmp-long v4, v11, v9
+
+    if-nez v4, :cond_5
+
+    iget-wide v3, v3, LP6/c$a;->b:J
+
+    invoke-static {v1, v2, v3, v4}, Ljava/lang/Long;->compareUnsigned(JJ)I
+
+    move-result v1
+
+    int-to-long v1, v1
+
+    add-long/2addr v3, v1
+
+    cmp-long v1, v3, v17
+
+    if-gez v1, :cond_5
+
+    return p0
+
+    :cond_4
+    const/high16 p0, 0x7fc00000    # Float.NaN
+
+    const-wide/16 v17, 0x0
+
+    :cond_5
+    const/16 v1, 0x3f
+
+    ushr-long v1, v5, v1
+
+    const-wide/16 v3, 0x26
+
+    add-long/2addr v3, v1
+
+    long-to-int v3, v3
+
+    ushr-long v3, v5, v3
+
+    xor-long/2addr v1, v15
+
+    long-to-int v1, v1
+
+    add-int/2addr v0, v1
+
+    and-long v1, v5, p2
+
+    cmp-long v5, v1, p2
+
+    if-eqz v5, :cond_a
+
+    cmp-long v1, v1, v17
+
+    if-nez v1, :cond_6
+
+    const-wide/16 v1, 0x3
+
+    and-long/2addr v1, v3
+
+    cmp-long v1, v1, v15
+
+    if-nez v1, :cond_6
+
+    goto :goto_2
+
+    :cond_6
+    add-long/2addr v3, v15
+
+    const/4 v1, 0x1
+
+    ushr-long v1, v3, v1
+
+    const-wide/32 v3, 0x1000000
+
+    cmp-long v3, v1, v3
+
+    if-ltz v3, :cond_7
+
+    add-int/lit8 v0, v0, -0x1
+
+    const-wide/32 v1, 0x800000
+
+    :cond_7
+    const-wide/32 v3, -0x800001
+
+    and-long/2addr v1, v3
+
+    int-to-long v3, v0
+
+    sub-long/2addr v7, v3
+
+    cmp-long v0, v7, v15
+
+    if-ltz v0, :cond_a
+
+    const-wide/16 v3, 0xfe
+
+    cmp-long v0, v7, v3
+
+    if-lez v0, :cond_8
+
+    goto :goto_2
+
+    :cond_8
+    const/16 v0, 0x17
+
+    shl-long v3, v7, v0
+
+    or-long v0, v1, v3
+
+    if-eqz p1, :cond_9
+
+    const-wide v13, 0x80000000L
+
+    goto :goto_1
+
+    :cond_9
+    move-wide/from16 v13, v17
+
+    :goto_1
+    or-long/2addr v0, v13
+
+    long-to-int v0, v0
+
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v0
+
+    return v0
+
+    :cond_a
+    :goto_2
+    return p0
+.end method
+
+.method public static b(IZJ)F
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    cmp-long v0, p2, v0
+
+    if-eqz v0, :cond_5
+
+    const/16 v0, -0xb4
+
+    if-ge p0, v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    const/4 p0, 0x0
+    const/16 v0, 0x7f
 
-    :goto_0
-    const-string v1, "Duplicate field \'"
+    if-le p0, v0, :cond_2
 
-    const-string v2, "\'"
+    if-eqz p1, :cond_1
 
-    invoke-static {v1, p1, v2}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    const/high16 p0, -0x800000    # Float.NEGATIVE_INFINITY
 
-    move-result-object p1
-
-    invoke-direct {v0, p0, p1}, LL6/b;-><init>(LJ6/i;Ljava/lang/String;)V
-
-    throw v0
+    return p0
 
     :cond_1
-    return-void
+    const/high16 p0, 0x7f800000    # Float.POSITIVE_INFINITY
+
+    return p0
+
+    :cond_2
+    const-wide v0, 0x1fffffffffffffL
+
+    invoke-static {p2, p3, v0, v1}, Ljava/lang/Long;->compareUnsigned(JJ)I
+
+    move-result v0
+
+    if-gtz v0, :cond_4
+
+    long-to-float p2, p2
+
+    const/high16 p3, 0x3f800000    # 1.0f
+
+    invoke-static {p3, p0}, Ljava/lang/Math;->scalb(FI)F
+
+    move-result p0
+
+    mul-float/2addr p0, p2
+
+    if-eqz p1, :cond_3
+
+    neg-float p0, p0
+
+    :cond_3
+    return p0
+
+    :cond_4
+    const/high16 p0, 0x7fc00000    # Float.NaN
+
+    return p0
+
+    :cond_5
+    :goto_0
+    if-eqz p1, :cond_6
+
+    const/high16 p0, -0x80000000
+
+    return p0
+
+    :cond_6
+    const/4 p0, 0x0
+
+    return p0
 .end method

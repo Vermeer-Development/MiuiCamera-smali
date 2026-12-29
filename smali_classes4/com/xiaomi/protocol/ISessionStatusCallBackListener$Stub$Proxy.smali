@@ -105,6 +105,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    :goto_0
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
@@ -114,7 +115,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_0
     :try_start_1
@@ -122,13 +123,9 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
+    goto :goto_0
 
-    invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V
-
-    return-void
-
-    :goto_0
+    :goto_1
     invoke-virtual {v1}, Landroid/os/Parcel;->recycle()V
 
     invoke-virtual {v0}, Landroid/os/Parcel;->recycle()V

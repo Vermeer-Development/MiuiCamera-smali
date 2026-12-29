@@ -65,11 +65,11 @@
     const/4 p3, -0x1
 
     :goto_0
-    iget-object p2, p0, Lmiuix/pickerwidget/widget/DateTimePicker;->h:LAi/a;
+    iget-object p2, p0, Lmiuix/pickerwidget/widget/DateTimePicker;->h:LEi/a;
 
     const/16 v0, 0xc
 
-    invoke-virtual {p2, v0, p3}, LAi/a;->a(II)V
+    invoke-virtual {p2, v0, p3}, LEi/a;->b(II)V
 
     invoke-virtual {p1}, Lmiuix/pickerwidget/widget/NumberPicker;->getValue()I
 
@@ -84,7 +84,7 @@
 
     if-ne p1, p2, :cond_2
 
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/DateTimePicker;->h:LAi/a;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/DateTimePicker;->h:LEi/a;
 
     invoke-virtual {p2}, Lmiuix/pickerwidget/widget/NumberPicker;->getValue()I
 
@@ -92,7 +92,7 @@
 
     const/16 p3, 0x12
 
-    invoke-virtual {p1, p3, p2}, LAi/a;->G(II)V
+    invoke-virtual {p1, p3, p2}, LEi/a;->G(II)V
 
     goto :goto_1
 
@@ -101,7 +101,7 @@
 
     if-ne p1, p2, :cond_3
 
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/DateTimePicker;->h:LAi/a;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/DateTimePicker;->h:LEi/a;
 
     iget p3, p0, Lmiuix/pickerwidget/widget/DateTimePicker;->i:I
 
@@ -113,7 +113,7 @@
 
     const/16 p3, 0x14
 
-    invoke-virtual {p1, p3, p2}, LAi/a;->G(II)V
+    invoke-virtual {p1, p3, p2}, LEi/a;->G(II)V
 
     :cond_3
     :goto_1
@@ -139,19 +139,19 @@
 
     move-result-wide p2
 
-    check-cast p1, LJi/F;
+    check-cast p1, LNi/F;
 
-    iget-object p0, p1, LJi/F;->a:Lmiuix/preference/StretchablePickerPreference;
+    iget-object p0, p1, LNi/F;->a:Lmiuix/preference/StretchablePickerPreference;
 
-    iget-object p1, p0, Lmiuix/preference/StretchablePickerPreference;->o:LAi/a;
+    iget-object p1, p0, Lmiuix/preference/StretchablePickerPreference;->o:LEi/a;
 
-    iput-wide p2, p1, LAi/a;->a:J
+    iput-wide p2, p1, LEi/a;->a:J
 
-    invoke-virtual {p1}, LAi/a;->j()V
+    invoke-virtual {p1}, LEi/a;->g()V
 
     iget-boolean p1, p0, Lmiuix/preference/StretchablePickerPreference;->s:Z
 
-    invoke-virtual {p0, p2, p3, p1}, Lmiuix/preference/StretchablePickerPreference;->i(JZ)V
+    invoke-virtual {p0, p2, p3, p1}, Lmiuix/preference/StretchablePickerPreference;->h(JZ)V
 
     invoke-virtual {p0}, Landroidx/preference/Preference;->notifyChanged()V
 

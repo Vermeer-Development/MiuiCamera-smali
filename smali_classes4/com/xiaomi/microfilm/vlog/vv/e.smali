@@ -1,207 +1,133 @@
-.class public final synthetic Lcom/xiaomi/microfilm/vlog/vv/e;
+.class public final Lcom/xiaomi/microfilm/vlog/vv/e;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Lio/reactivex/functions/Consumer;
+.implements Landroidx/viewpager/widget/ViewPager$OnPageChangeListener;
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic a:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;I)V
+.method public constructor <init>(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;)V
     .locals 0
 
-    iput p2, p0, Lcom/xiaomi/microfilm/vlog/vv/e;->a:I
-
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/e;->b:Ljava/lang/Object;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/e;->a:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 7
+.method public final onPageScrollStateChanged(I)V
+    .locals 0
 
-    iget v0, p0, Lcom/xiaomi/microfilm/vlog/vv/e;->a:I
+    return-void
+.end method
 
-    packed-switch v0, :pswitch_data_0
+.method public final onPageScrolled(IFI)V
+    .locals 0
 
-    check-cast p1, Ljava/lang/Boolean;
+    return-void
+.end method
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/e;->b:Ljava/lang/Object;
+.method public final onPageSelected(I)V
+    .locals 2
 
-    check-cast p0, Lue/c;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/e;->a:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;
 
-    iget-object p1, p0, Lue/c;->b:Ljava/util/LinkedList;
-
-    invoke-virtual {p1}, Ljava/util/LinkedList;->clear()V
-
-    iget-object p1, p0, Lue/c;->g:Lo5/i;
-
-    if-eqz p1, :cond_1
-
-    iget-object v0, p0, Lue/c;->d:Ljava/util/LinkedList;
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {v0}, Ljava/util/LinkedList;->getLast()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Lue/a;
-
-    iget-wide v1, v1, Lue/a;->b:J
-
-    invoke-virtual {v0}, Ljava/util/LinkedList;->getFirst()Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, Lue/a;
-
-    iget-wide v3, v3, Lue/a;->b:J
-
-    sub-long/2addr v1, v3
-
-    invoke-virtual {v0}, Ljava/util/LinkedList;->size()I
-
-    move-result v3
-
-    int-to-long v3, v3
-
-    const-wide/16 v5, 0x1388
-
-    cmp-long v5, v1, v5
-
-    if-lez v5, :cond_0
-
-    const-wide/16 v5, 0x3e8
-
-    mul-long/2addr v3, v5
-
-    div-long/2addr v3, v1
-
-    goto :goto_0
-
-    :cond_0
-    const-wide/16 v3, -0x1
-
-    :goto_0
-    invoke-virtual {v0}, Ljava/util/LinkedList;->clear()V
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "attr_preview_fps = "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, v3, v4}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {p0}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->id(Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;)Ljava/lang/String;
 
     move-result-object v0
 
-    iget-object p0, p0, Lue/c;->a:Ljava/lang/String;
+    const-string v1, "onPageSelected position="
 
-    invoke-static {p0, v0}, Lcom/android/camera/log/LogK;->i(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v1, v0}, LAc/N;->j(ILjava/lang/String;Ljava/lang/String;)V
 
-    const-wide/16 v0, 0x0
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->f:LRf/m;
 
-    cmp-long p0, v3, v0
+    if-eqz v0, :cond_0
 
-    if-ltz p0, :cond_1
+    iget-object v1, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->e:Lcom/xiaomi/microfilm/vlog/vv/p;
 
-    iget p0, p1, Lo5/i;->a:I
-
-    new-instance p1, LD4/i;
-
-    invoke-direct {p1, v3, v4, p0}, LD4/i;-><init>(JI)V
-
-    invoke-static {p1}, LD4/j;->a(Lzf/a;)V
-
-    :cond_1
-    return-void
-
-    :pswitch_0
-    check-cast p1, Lgd/r;
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/e;->b:Ljava/lang/Object;
-
-    check-cast p0, Lgd/i;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    iget-object v0, p1, Lgd/r;->e:Ljava/lang/String;
-
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-virtual {v1, p1}, Le4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
 
     move-result-object v1
 
-    const-string v2, ""
+    check-cast v1, Lcom/xiaomi/microfilm/vlog/vv/VVItem;
 
-    const-string v3, "material_version"
+    iget-object v0, v0, LRf/m;->a:Ljava/lang/Object;
 
-    invoke-virtual {v1, v3, v2}, Lea/a;->l(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    check-cast v0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;
 
-    move-result-object v2
+    iput-object v1, v0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;->n:Lcom/xiaomi/microfilm/vlog/vv/VVItem;
 
-    invoke-virtual {v2, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-static {v1}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;->Nf(Lcom/xiaomi/microfilm/vlog/vv/VVItem;)V
 
-    move-result v2
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreview;->e:Lcom/xiaomi/microfilm/vlog/vv/p;
 
-    invoke-virtual {v1, v2}, Ld0/j;->D(Z)V
+    invoke-virtual {p0, p1}, Le4/e;->b(I)Lcom/android/camera/resource/BaseResourceItem;
 
-    invoke-virtual {v1}, Lea/a;->f()Lea/a;
+    move-result-object p0
 
-    invoke-virtual {v1, v3, v0}, Lea/a;->q(Ljava/lang/String;Ljava/lang/String;)Lea/a;
+    check-cast p0, Lcom/xiaomi/microfilm/vlog/vv/VVItem;
 
-    invoke-virtual {v1}, Lea/a;->b()V
+    new-instance p1, LWb/h;
 
-    iput-object p1, p0, Lgd/i;->d:Lgd/r;
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {p0, p1}, Lgd/i;->d(Lgd/r;)V
+    const-string v0, "key_vlog"
 
+    iput-object v0, p1, LWb/h;->a:Ljava/lang/String;
+
+    new-instance v0, LWb/f;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v1, v0, LWb/f;->a:Ljava/util/LinkedHashMap;
+
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v1, v0, LWb/f;->b:Ljava/util/LinkedHashMap;
+
+    new-instance v1, Ljava/util/LinkedHashMap;
+
+    invoke-direct {v1}, Ljava/util/LinkedHashMap;-><init>()V
+
+    iput-object v1, v0, LWb/f;->e:Ljava/util/LinkedHashMap;
+
+    iput-object v0, p1, LWb/h;->b:LWb/f;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "value_vv_click_play_template: "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/VVItem;->a:Ljava/lang/String;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v0, "attr_vv_template_name_click"
+
+    invoke-virtual {p1, p0, v0}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, LWb/h;->d()V
+
+    :cond_0
     return-void
-
-    :pswitch_1
-    check-cast p1, Lcd/d;
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/e;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;
-
-    iput-object p1, p0, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->m:Lcd/d;
-
-    invoke-virtual {p0}, Lcom/xiaomi/milive/music/FragmentMusicRecommend;->Nf()V
-
-    return-void
-
-    :pswitch_2
-    check-cast p1, Lcom/xiaomi/microfilm/vlog/vv/t;
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/e;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;
-
-    iput-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;->e:Lcom/xiaomi/microfilm/vlog/vv/t;
-
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVGallery;->Lg()V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

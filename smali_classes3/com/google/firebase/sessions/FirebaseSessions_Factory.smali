@@ -31,40 +31,40 @@
 
 
 # instance fields
-.field private final backgroundDispatcherProvider:Ljf/a;
+.field private final backgroundDispatcherProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
-            "Lof/h;",
+            "Lmf/a<",
+            "Lrf/g;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final firebaseAppProvider:Ljf/a;
+.field private final firebaseAppProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/FirebaseApp;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final sessionsActivityLifecycleCallbacksProvider:Ljf/a;
+.field private final sessionsActivityLifecycleCallbacksProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final settingsProvider:Ljf/a;
+.field private final settingsProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/SessionsSettings;",
             ">;"
         }
@@ -73,21 +73,21 @@
 
 
 # direct methods
-.method public constructor <init>(Ljf/a;Ljf/a;Ljf/a;Ljf/a;)V
+.method public constructor <init>(Lmf/a;Lmf/a;Lmf/a;Lmf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/FirebaseApp;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/SessionsSettings;",
             ">;",
-            "Ljf/a<",
-            "Lof/h;",
+            "Lmf/a<",
+            "Lrf/g;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;",
             ">;)V"
         }
@@ -95,32 +95,32 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->firebaseAppProvider:Ljf/a;
+    iput-object p1, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->firebaseAppProvider:Lmf/a;
 
-    iput-object p2, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->settingsProvider:Ljf/a;
+    iput-object p2, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->settingsProvider:Lmf/a;
 
-    iput-object p3, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->backgroundDispatcherProvider:Ljf/a;
+    iput-object p3, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->backgroundDispatcherProvider:Lmf/a;
 
-    iput-object p4, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->sessionsActivityLifecycleCallbacksProvider:Ljf/a;
+    iput-object p4, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->sessionsActivityLifecycleCallbacksProvider:Lmf/a;
 
     return-void
 .end method
 
-.method public static create(Ljf/a;Ljf/a;Ljf/a;Ljf/a;)Lcom/google/firebase/sessions/FirebaseSessions_Factory;
+.method public static create(Lmf/a;Lmf/a;Lmf/a;Lmf/a;)Lcom/google/firebase/sessions/FirebaseSessions_Factory;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/FirebaseApp;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/SessionsSettings;",
             ">;",
-            "Ljf/a<",
-            "Lof/h;",
+            "Lmf/a<",
+            "Lrf/g;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;",
             ">;)",
             "Lcom/google/firebase/sessions/FirebaseSessions_Factory;"
@@ -129,17 +129,17 @@
 
     new-instance v0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lcom/google/firebase/sessions/FirebaseSessions_Factory;-><init>(Ljf/a;Ljf/a;Ljf/a;Ljf/a;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lcom/google/firebase/sessions/FirebaseSessions_Factory;-><init>(Lmf/a;Lmf/a;Lmf/a;Lmf/a;)V
 
     return-object v0
 .end method
 
-.method public static newInstance(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/sessions/settings/SessionsSettings;Lof/h;Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;)Lcom/google/firebase/sessions/FirebaseSessions;
+.method public static newInstance(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/sessions/settings/SessionsSettings;Lrf/g;Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;)Lcom/google/firebase/sessions/FirebaseSessions;
     .locals 1
 
     new-instance v0, Lcom/google/firebase/sessions/FirebaseSessions;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lcom/google/firebase/sessions/FirebaseSessions;-><init>(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/sessions/settings/SessionsSettings;Lof/h;Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lcom/google/firebase/sessions/FirebaseSessions;-><init>(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/sessions/settings/SessionsSettings;Lrf/g;Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;)V
 
     return-object v0
 .end method
@@ -150,39 +150,39 @@
     .locals 3
 
     .line 2
-    iget-object v0, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->firebaseAppProvider:Ljf/a;
+    iget-object v0, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->firebaseAppProvider:Lmf/a;
 
-    invoke-interface {v0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Lcom/google/firebase/FirebaseApp;
 
-    iget-object v1, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->settingsProvider:Ljf/a;
+    iget-object v1, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->settingsProvider:Lmf/a;
 
-    invoke-interface {v1}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v1}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, Lcom/google/firebase/sessions/settings/SessionsSettings;
 
-    iget-object v2, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->backgroundDispatcherProvider:Ljf/a;
+    iget-object v2, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->backgroundDispatcherProvider:Lmf/a;
 
-    invoke-interface {v2}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v2}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v2
 
-    check-cast v2, Lof/h;
+    check-cast v2, Lrf/g;
 
-    iget-object p0, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->sessionsActivityLifecycleCallbacksProvider:Ljf/a;
+    iget-object p0, p0, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->sessionsActivityLifecycleCallbacksProvider:Lmf/a;
 
-    invoke-interface {p0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {p0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object p0
 
     check-cast p0, Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;
 
-    invoke-static {v0, v1, v2, p0}, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->newInstance(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/sessions/settings/SessionsSettings;Lof/h;Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;)Lcom/google/firebase/sessions/FirebaseSessions;
+    invoke-static {v0, v1, v2, p0}, Lcom/google/firebase/sessions/FirebaseSessions_Factory;->newInstance(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/sessions/settings/SessionsSettings;Lrf/g;Lcom/google/firebase/sessions/SessionsActivityLifecycleCallbacks;)Lcom/google/firebase/sessions/FirebaseSessions;
 
     move-result-object p0
 

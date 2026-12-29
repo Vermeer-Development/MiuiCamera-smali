@@ -27,7 +27,7 @@
         "Lkotlin/Function0;",
         "peerCertificatesFn",
         "<init>",
-        "(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;Lzf/a;)V",
+        "(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;LCf/a;)V",
         "-deprecated_tlsVersion",
         "()Lokhttp3/TlsVersion;",
         "-deprecated_cipherSuite",
@@ -56,7 +56,7 @@
         "Lokhttp3/CipherSuite;",
         "Ljava/util/List;",
         "peerCertificates$delegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "getName",
         "(Ljava/security/cert/Certificate;)Ljava/lang/String;",
         "name",
@@ -90,7 +90,7 @@
     .end annotation
 .end field
 
-.field private final peerCertificates$delegate:Lkf/f;
+.field private final peerCertificates$delegate:Lnf/e;
 
 .field private final tlsVersion:Lokhttp3/TlsVersion;
 
@@ -110,7 +110,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;Lzf/a;)V
+.method public constructor <init>(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;LCf/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -121,7 +121,7 @@
             "+",
             "Ljava/security/cert/Certificate;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Ljava/util/List<",
             "+",
@@ -130,7 +130,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "tlsVersion"
+    const-string v0, "tlsVersion"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -156,13 +156,13 @@
 
     new-instance p1, Lokhttp3/Handshake$peerCertificates$2;
 
-    invoke-direct {p1, p4}, Lokhttp3/Handshake$peerCertificates$2;-><init>(Lzf/a;)V
+    invoke-direct {p1, p4}, Lokhttp3/Handshake$peerCertificates$2;-><init>(LCf/a;)V
 
-    invoke-static {p1}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {p1}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object p1
 
-    iput-object p1, p0, Lokhttp3/Handshake;->peerCertificates$delegate:Lkf/f;
+    iput-object p1, p0, Lokhttp3/Handshake;->peerCertificates$delegate:Lnf/e;
 
     return-void
 .end method
@@ -231,18 +231,17 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p1}, Ljava/security/cert/Certificate;->getType()Ljava/lang/String;
 
     move-result-object p0
 
-    const-string/jumbo p1, "type"
+    const-string p1, "type"
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :goto_0
     return-object p0
 .end method
 
@@ -377,12 +376,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -453,7 +451,7 @@
 
     iget-object p0, p0, Lokhttp3/Handshake;->localCertificates:Ljava/util/List;
 
-    invoke-static {p0}, Llf/t;->R(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {p0}, Lof/u;->T(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -473,15 +471,14 @@
     :goto_0
     if-nez p0, :cond_1
 
-    goto :goto_1
+    return-object v1
 
     :cond_1
     invoke-virtual {p0}, Ljava/security/cert/X509Certificate;->getSubjectX500Principal()Ljavax/security/auth/x500/X500Principal;
 
-    move-result-object v1
+    move-result-object p0
 
-    :goto_1
-    return-object v1
+    return-object p0
 .end method
 
 .method public final peerCertificates()Ljava/util/List;
@@ -495,9 +492,9 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lokhttp3/Handshake;->peerCertificates$delegate:Lkf/f;
+    iget-object p0, p0, Lokhttp3/Handshake;->peerCertificates$delegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -513,7 +510,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Llf/t;->R(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {p0}, Lof/u;->T(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -533,15 +530,14 @@
     :goto_0
     if-nez p0, :cond_1
 
-    goto :goto_1
+    return-object v1
 
     :cond_1
     invoke-virtual {p0}, Ljava/security/cert/X509Certificate;->getSubjectX500Principal()Ljavax/security/auth/x500/X500Principal;
 
-    move-result-object v1
+    move-result-object p0
 
-    :goto_1
-    return-object v1
+    return-object p0
 .end method
 
 .method public final tlsVersion()Lokhttp3/TlsVersion;
@@ -565,7 +561,7 @@
 
     const/16 v2, 0xa
 
-    invoke-static {v0, v2}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v0, v2}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v3
 
@@ -635,7 +631,7 @@
 
     new-instance v3, Ljava/util/ArrayList;
 
-    invoke-static {v0, v2}, Llf/n;->t(Ljava/lang/Iterable;I)I
+    invoke-static {v0, v2}, Lof/o;->v(Ljava/lang/Iterable;I)I
 
     move-result v2
 

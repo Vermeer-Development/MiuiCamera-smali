@@ -200,7 +200,7 @@
 
     const-string p2, "Unknown type "
 
-    invoke-static {p1, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -215,7 +215,7 @@
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putFloatArray(Ljava/lang/String;[F)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_1
     invoke-virtual {p0}, Landroidx/versionedparcelable/VersionedParcelStream;->readFloat()F
@@ -224,7 +224,7 @@
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putFloat(Ljava/lang/String;F)V
 
-    goto/16 :goto_0
+    return-void
 
     :pswitch_2
     invoke-virtual {p0}, Landroidx/versionedparcelable/VersionedParcel;->readLongArray()[J
@@ -233,7 +233,7 @@
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putLongArray(Ljava/lang/String;[J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_3
     invoke-virtual {p0}, Landroidx/versionedparcelable/VersionedParcelStream;->readLong()J
@@ -242,7 +242,7 @@
 
     invoke-virtual {p3, p2, p0, p1}, Landroid/os/Bundle;->putLong(Ljava/lang/String;J)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_4
     invoke-virtual {p0}, Landroidx/versionedparcelable/VersionedParcel;->readIntArray()[I
@@ -251,7 +251,7 @@
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putIntArray(Ljava/lang/String;[I)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_5
     invoke-virtual {p0}, Landroidx/versionedparcelable/VersionedParcelStream;->readInt()I
@@ -260,7 +260,7 @@
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putInt(Ljava/lang/String;I)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_6
     invoke-virtual {p0}, Landroidx/versionedparcelable/VersionedParcel;->readDoubleArray()[D
@@ -269,7 +269,7 @@
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putDoubleArray(Ljava/lang/String;[D)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_7
     invoke-virtual {p0}, Landroidx/versionedparcelable/VersionedParcelStream;->readDouble()D
@@ -278,7 +278,7 @@
 
     invoke-virtual {p3, p2, p0, p1}, Landroid/os/Bundle;->putDouble(Ljava/lang/String;D)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_8
     invoke-virtual {p0}, Landroidx/versionedparcelable/VersionedParcel;->readBooleanArray()[Z
@@ -287,7 +287,7 @@
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putBooleanArray(Ljava/lang/String;[Z)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_9
     invoke-virtual {p0}, Landroidx/versionedparcelable/VersionedParcelStream;->readBoolean()Z
@@ -296,7 +296,7 @@
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_a
     const/4 p1, 0x0
@@ -311,7 +311,7 @@
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putStringArray(Ljava/lang/String;[Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_b
     invoke-virtual {p0}, Landroidx/versionedparcelable/VersionedParcelStream;->readString()Ljava/lang/String;
@@ -320,7 +320,7 @@
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_c
     invoke-virtual {p0}, Landroidx/versionedparcelable/VersionedParcelStream;->readBundle()Landroid/os/Bundle;
@@ -329,7 +329,7 @@
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putBundle(Ljava/lang/String;Landroid/os/Bundle;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_d
     invoke-virtual {p0}, Landroidx/versionedparcelable/VersionedParcelStream;->readBundle()Landroid/os/Bundle;
@@ -338,14 +338,13 @@
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putBundle(Ljava/lang/String;Landroid/os/Bundle;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_e
     const/4 p0, 0x0
 
     invoke-virtual {p3, p2, p0}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
 
-    :goto_0
     return-void
 
     nop
@@ -379,7 +378,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcelStream;->writeInt(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_0
     instance-of v0, p1, Landroid/os/Bundle;
@@ -394,7 +393,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcelStream;->writeBundle(Landroid/os/Bundle;)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_1
     instance-of v0, p1, Ljava/lang/String;
@@ -409,7 +408,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcelStream;->writeString(Ljava/lang/String;)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_2
     instance-of v0, p1, [Ljava/lang/String;
@@ -424,7 +423,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeArray([Ljava/lang/Object;)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_3
     instance-of v0, p1, Ljava/lang/Boolean;
@@ -443,7 +442,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcelStream;->writeBoolean(Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_4
     instance-of v0, p1, [Z
@@ -458,7 +457,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeBooleanArray([Z)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_5
     instance-of v0, p1, Ljava/lang/Double;
@@ -477,7 +476,7 @@
 
     invoke-virtual {p0, v0, v1}, Landroidx/versionedparcelable/VersionedParcelStream;->writeDouble(D)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_6
     instance-of v0, p1, [D
@@ -492,7 +491,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeDoubleArray([D)V
 
-    goto :goto_0
+    return-void
 
     :cond_7
     instance-of v0, p1, Ljava/lang/Integer;
@@ -511,7 +510,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcelStream;->writeInt(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_8
     instance-of v0, p1, [I
@@ -526,7 +525,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeIntArray([I)V
 
-    goto :goto_0
+    return-void
 
     :cond_9
     instance-of v0, p1, Ljava/lang/Long;
@@ -545,7 +544,7 @@
 
     invoke-virtual {p0, v0, v1}, Landroidx/versionedparcelable/VersionedParcelStream;->writeLong(J)V
 
-    goto :goto_0
+    return-void
 
     :cond_a
     instance-of v0, p1, [J
@@ -560,7 +559,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeLongArray([J)V
 
-    goto :goto_0
+    return-void
 
     :cond_b
     instance-of v0, p1, Ljava/lang/Float;
@@ -579,7 +578,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcelStream;->writeFloat(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_c
     instance-of v0, p1, [F
@@ -594,7 +593,6 @@
 
     invoke-virtual {p0, p1}, Landroidx/versionedparcelable/VersionedParcel;->writeFloatArray([F)V
 
-    :goto_0
     return-void
 
     :cond_d
@@ -645,22 +643,16 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
-    :goto_0
     const/4 v0, 0x0
 
     iput-object v0, p0, Landroidx/versionedparcelable/VersionedParcelStream;->mFieldBuffer:Landroidx/versionedparcelable/VersionedParcelStream$FieldBuffer;
 
-    goto :goto_2
+    return-void
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance v0, Landroidx/versionedparcelable/VersionedParcel$ParcelException;
 
     invoke-direct {v0, p0}, Landroidx/versionedparcelable/VersionedParcel$ParcelException;-><init>(Ljava/lang/Throwable;)V
@@ -668,14 +660,13 @@
     throw v0
 
     :cond_1
-    :goto_2
     return-void
 .end method
 
 .method public createSubParcel()Landroidx/versionedparcelable/VersionedParcel;
-    .locals 7
+    .locals 6
 
-    new-instance v6, Landroidx/versionedparcelable/VersionedParcelStream;
+    new-instance v0, Landroidx/versionedparcelable/VersionedParcelStream;
 
     iget-object v1, p0, Landroidx/versionedparcelable/VersionedParcelStream;->mCurrentInput:Ljava/io/DataInputStream;
 
@@ -687,11 +678,9 @@
 
     iget-object v5, p0, Landroidx/versionedparcelable/VersionedParcel;->mParcelizerCache:Landroidx/collection/ArrayMap;
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Landroidx/versionedparcelable/VersionedParcelStream;-><init>(Ljava/io/InputStream;Ljava/io/OutputStream;Landroidx/collection/ArrayMap;Landroidx/collection/ArrayMap;Landroidx/collection/ArrayMap;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public isStream()Z
@@ -789,17 +778,14 @@
 
     return-object v0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_0
     const/4 p0, 0x0
 
     return-object p0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     new-instance v0, Landroidx/versionedparcelable/VersionedParcel$ParcelException;
 
     invoke-direct {v0, p0}, Landroidx/versionedparcelable/VersionedParcel$ParcelException;-><init>(Ljava/lang/Throwable;)V
@@ -1043,17 +1029,14 @@
 
     return-object p0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_0
     const/4 p0, 0x0
 
     return-object p0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     new-instance v0, Landroidx/versionedparcelable/VersionedParcel$ParcelException;
 
     invoke-direct {v0, p0}, Landroidx/versionedparcelable/VersionedParcel$ParcelException;-><init>(Ljava/lang/Throwable;)V
@@ -1133,7 +1116,7 @@
 .method public writeBundle(Landroid/os/Bundle;)V
     .locals 3
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     :try_start_0
     invoke-virtual {p1}, Landroid/os/Bundle;->keySet()Ljava/util/Set;
@@ -1157,7 +1140,7 @@
 
     move-result v1
 
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_0
 
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -1175,12 +1158,10 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
+    return-void
+
+    :cond_1
     iget-object p0, p0, Landroidx/versionedparcelable/VersionedParcelStream;->mCurrentOutput:Ljava/io/DataOutputStream;
 
     const/4 p1, -0x1
@@ -1189,10 +1170,11 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :cond_1
     return-void
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Landroidx/versionedparcelable/VersionedParcel$ParcelException;
 
     invoke-direct {p1, p0}, Landroidx/versionedparcelable/VersionedParcel$ParcelException;-><init>(Ljava/lang/Throwable;)V
@@ -1218,12 +1200,7 @@
 
     invoke-virtual {p0, p1}, Ljava/io/OutputStream;->write([B)V
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    return-void
 
     .line 3
     :cond_0
@@ -1235,11 +1212,12 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
     return-void
 
+    :catch_0
+    move-exception p0
+
     .line 4
-    :goto_1
     new-instance p1, Landroidx/versionedparcelable/VersionedParcel$ParcelException;
 
     invoke-direct {p1, p0}, Landroidx/versionedparcelable/VersionedParcel$ParcelException;-><init>(Ljava/lang/Throwable;)V
@@ -1263,12 +1241,7 @@
 
     invoke-virtual {p0, p1, p2, p3}, Ljava/io/DataOutputStream;->write([BII)V
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    return-void
 
     .line 7
     :cond_0
@@ -1280,11 +1253,12 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
     return-void
 
+    :catch_0
+    move-exception p0
+
     .line 8
-    :goto_1
     new-instance p1, Landroidx/versionedparcelable/VersionedParcel$ParcelException;
 
     invoke-direct {p1, p0}, Landroidx/versionedparcelable/VersionedParcel$ParcelException;-><init>(Ljava/lang/Throwable;)V
@@ -1440,12 +1414,7 @@
 
     invoke-virtual {p0, p1}, Ljava/io/OutputStream;->write([B)V
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    return-void
 
     :cond_0
     iget-object p0, p0, Landroidx/versionedparcelable/VersionedParcelStream;->mCurrentOutput:Ljava/io/DataOutputStream;
@@ -1456,10 +1425,11 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :goto_0
     return-void
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Landroidx/versionedparcelable/VersionedParcel$ParcelException;
 
     invoke-direct {p1, p0}, Landroidx/versionedparcelable/VersionedParcel$ParcelException;-><init>(Ljava/lang/Throwable;)V

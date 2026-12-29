@@ -17,10 +17,10 @@
         "(J)V",
         "Lokio/Sink;",
         "Lkotlin/Function1;",
-        "Lkf/A;",
+        "Lnf/x;",
         "block",
         "forward",
-        "(Lokio/Sink;Lzf/l;)V",
+        "(Lokio/Sink;LCf/l;)V",
         "sink",
         "fold",
         "(Lokio/Sink;)V",
@@ -155,7 +155,7 @@
     :cond_0
     const-string p0, "maxBufferSize < 1: "
 
-    invoke-static {p1, p2, p0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -170,16 +170,16 @@
     throw p1
 .end method
 
-.method private final forward(Lokio/Sink;Lzf/l;)V
+.method private final forward(Lokio/Sink;LCf/l;)V
     .locals 10
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lokio/Sink;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Lokio/Sink;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
@@ -222,7 +222,7 @@
 
     move-result v3
 
-    if-eqz v3, :cond_2
+    if-eqz v3, :cond_3
 
     invoke-virtual {v0}, Lokio/Timeout;->deadlineNanoTime()J
 
@@ -250,9 +250,9 @@
 
     :cond_0
     :try_start_0
-    invoke-interface {p2, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -262,11 +262,12 @@
 
     move-result p0
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_1
 
     invoke-virtual {v0, v3, v4}, Lokio/Timeout;->deadlineNanoTime(J)Lokio/Timeout;
 
-    goto :goto_0
+    :cond_1
+    return-void
 
     :catchall_0
     move-exception p1
@@ -279,19 +280,19 @@
 
     move-result p0
 
-    if-eqz p0, :cond_1
+    if-eqz p0, :cond_2
 
     invoke-virtual {v0, v3, v4}, Lokio/Timeout;->deadlineNanoTime(J)Lokio/Timeout;
 
-    :cond_1
+    :cond_2
     throw p1
 
-    :cond_2
+    :cond_3
     invoke-virtual {p0}, Lokio/Timeout;->hasDeadline()Z
 
     move-result v3
 
-    if-eqz v3, :cond_3
+    if-eqz v3, :cond_4
 
     invoke-virtual {p0}, Lokio/Timeout;->deadlineNanoTime()J
 
@@ -299,11 +300,11 @@
 
     invoke-virtual {v0, v3, v4}, Lokio/Timeout;->deadlineNanoTime(J)Lokio/Timeout;
 
-    :cond_3
+    :cond_4
     :try_start_1
-    invoke-interface {p2, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -313,12 +314,11 @@
 
     move-result p0
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_5
 
     invoke-virtual {v0}, Lokio/Timeout;->clearDeadline()Lokio/Timeout;
 
-    :cond_4
-    :goto_0
+    :cond_5
     return-void
 
     :catchall_1
@@ -332,11 +332,11 @@
 
     move-result p0
 
-    if-eqz p0, :cond_5
+    if-eqz p0, :cond_6
 
     invoke-virtual {v0}, Lokio/Timeout;->clearDeadline()Lokio/Timeout;
 
-    :cond_5
+    :cond_6
     throw p1
 .end method
 
@@ -378,7 +378,7 @@
 
     invoke-interface {p0}, Ljava/util/concurrent/locks/Condition;->signalAll()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -402,7 +402,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sink"
+    const-string v0, "sink"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -465,7 +465,7 @@
 
     invoke-interface {v4}, Ljava/util/concurrent/locks/Condition;->signalAll()V
 
-    sget-object v4, Lkf/A;->a:Lkf/A;
+    sget-object v4, Lnf/x;->a:Lnf/x;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -508,7 +508,7 @@
 
     invoke-interface {p0}, Ljava/util/concurrent/locks/Condition;->signalAll()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_2
 
@@ -536,7 +536,7 @@
     throw p0
 
     :cond_3
-    const-string/jumbo p0, "sink already folded"
+    const-string p0, "sink already folded"
 
     new-instance p1, Ljava/lang/IllegalStateException;
 

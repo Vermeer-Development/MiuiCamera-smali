@@ -17,11 +17,11 @@
 
 # direct methods
 .method public constructor <init>(I)V
-    .locals 7
+    .locals 6
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v6, Lcom/google/android/exoplayer2/source/hls/FullSegmentEncryptionKeyCache$1;
+    new-instance v0, Lcom/google/android/exoplayer2/source/hls/FullSegmentEncryptionKeyCache$1;
 
     add-int/lit8 v2, p1, 0x1
 
@@ -29,15 +29,13 @@
 
     const/4 v4, 0x0
 
-    move-object v0, v6
-
     move-object v1, p0
 
     move v5, p1
 
     invoke-direct/range {v0 .. v5}, Lcom/google/android/exoplayer2/source/hls/FullSegmentEncryptionKeyCache$1;-><init>(Lcom/google/android/exoplayer2/source/hls/FullSegmentEncryptionKeyCache;IFZI)V
 
-    iput-object v6, p0, Lcom/google/android/exoplayer2/source/hls/FullSegmentEncryptionKeyCache;->backingMap:Ljava/util/LinkedHashMap;
+    iput-object v0, v1, Lcom/google/android/exoplayer2/source/hls/FullSegmentEncryptionKeyCache;->backingMap:Ljava/util/LinkedHashMap;
 
     return-void
 .end method

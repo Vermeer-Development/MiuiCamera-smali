@@ -45,13 +45,12 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -540,623 +539,624 @@
 
     invoke-virtual {v3, v0}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
+    move-result-object v6
+
+    const-string v0, "abiFilters"
+
+    invoke-virtual {v3, v0}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+
     move-result-object v0
 
-    const-string v4, "abiFilters"
+    if-eqz v0, :cond_2
 
-    invoke-virtual {v3, v4}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
-
-    move-result-object v4
-
-    const/16 v21, 0x0
-
-    if-eqz v4, :cond_2
-
-    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
-
-    move-result v6
-
-    if-lez v6, :cond_2
-
-    new-instance v6, Ljava/util/ArrayList;
-
-    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
+    invoke-virtual {v0}, Lorg/json/JSONArray;->length()I
 
     move-result v7
 
-    invoke-direct {v6, v7}, Ljava/util/ArrayList;-><init>(I)V
+    if-lez v7, :cond_2
 
-    move/from16 v7, v21
+    new-instance v7, Ljava/util/ArrayList;
 
-    :goto_0
-    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
+    invoke-virtual {v0}, Lorg/json/JSONArray;->length()I
 
     move-result v8
 
-    if-ge v7, v8, :cond_1
+    invoke-direct {v7, v8}, Ljava/util/ArrayList;-><init>(I)V
 
-    invoke-virtual {v4, v7}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
+    const/4 v8, 0x0
 
-    move-result-object v8
+    :goto_0
+    invoke-virtual {v0}, Lorg/json/JSONArray;->length()I
 
-    invoke-virtual {v6, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result v9
 
-    add-int/lit8 v7, v7, 0x1
+    if-ge v8, v9, :cond_1
+
+    invoke-virtual {v0, v8}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-virtual {v7, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v8, v8, 0x1
 
     goto :goto_0
 
     :cond_1
-    move-object/from16 v22, v6
+    move-object v0, v7
 
     goto :goto_1
 
     :cond_2
-    move-object/from16 v22, v1
+    move-object v0, v1
 
     :goto_1
-    const-string v4, "updateSplits"
+    const-string v7, "updateSplits"
 
-    invoke-virtual {v3, v4}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+    invoke-virtual {v3, v7}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
-    move-result-object v4
+    move-result-object v7
 
-    if-eqz v4, :cond_4
+    if-eqz v7, :cond_4
 
-    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
-
-    move-result v6
-
-    if-lez v6, :cond_4
-
-    new-instance v6, Ljava/util/ArrayList;
-
-    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
-
-    move-result v7
-
-    invoke-direct {v6, v7}, Ljava/util/ArrayList;-><init>(I)V
-
-    move/from16 v7, v21
-
-    :goto_2
-    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
+    invoke-virtual {v7}, Lorg/json/JSONArray;->length()I
 
     move-result v8
 
-    if-ge v7, v8, :cond_3
+    if-lez v8, :cond_4
 
-    invoke-virtual {v4, v7}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
+    new-instance v8, Ljava/util/ArrayList;
 
-    move-result-object v8
+    invoke-virtual {v7}, Lorg/json/JSONArray;->length()I
 
-    invoke-virtual {v6, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result v9
 
-    add-int/lit8 v7, v7, 0x1
+    invoke-direct {v8, v9}, Ljava/util/ArrayList;-><init>(I)V
+
+    const/4 v9, 0x0
+
+    :goto_2
+    invoke-virtual {v7}, Lorg/json/JSONArray;->length()I
+
+    move-result v10
+
+    if-ge v9, v10, :cond_3
+
+    invoke-virtual {v7, v9}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v10
+
+    invoke-virtual {v8, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v9, v9, 0x1
 
     goto :goto_2
 
     :cond_3
-    move-object/from16 v23, v6
+    move-object/from16 v21, v8
 
     goto :goto_3
 
     :cond_4
-    move-object/from16 v23, v1
+    move-object/from16 v21, v1
 
     :goto_3
-    const-string v4, "splitEntryFragments"
+    const-string v7, "splitEntryFragments"
 
-    invoke-virtual {v3, v4}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+    invoke-virtual {v3, v7}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
-    move-result-object v4
+    move-result-object v7
 
-    if-eqz v4, :cond_6
+    if-eqz v7, :cond_6
 
-    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
-
-    move-result v6
-
-    if-lez v6, :cond_6
-
-    new-instance v6, Ljava/util/ArrayList;
-
-    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
-
-    move-result v7
-
-    invoke-direct {v6, v7}, Ljava/util/ArrayList;-><init>(I)V
-
-    move/from16 v7, v21
-
-    :goto_4
-    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
+    invoke-virtual {v7}, Lorg/json/JSONArray;->length()I
 
     move-result v8
 
-    if-ge v7, v8, :cond_5
+    if-lez v8, :cond_6
 
-    invoke-virtual {v4, v7}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
+    new-instance v8, Ljava/util/ArrayList;
 
-    move-result-object v8
+    invoke-virtual {v7}, Lorg/json/JSONArray;->length()I
 
-    invoke-virtual {v6, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-result v9
 
-    add-int/lit8 v7, v7, 0x1
+    invoke-direct {v8, v9}, Ljava/util/ArrayList;-><init>(I)V
+
+    const/4 v9, 0x0
+
+    :goto_4
+    invoke-virtual {v7}, Lorg/json/JSONArray;->length()I
+
+    move-result v10
+
+    if-ge v9, v10, :cond_5
+
+    invoke-virtual {v7, v9}, Lorg/json/JSONArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v10
+
+    invoke-virtual {v8, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v9, v9, 0x1
 
     goto :goto_4
 
     :cond_5
-    move-object/from16 v24, v6
+    move-object/from16 v22, v8
 
     goto :goto_5
 
     :cond_6
-    move-object/from16 v24, v1
+    move-object/from16 v22, v1
 
     :goto_5
-    const-string v4, "splits"
+    const-string v7, "splits"
 
-    invoke-virtual {v3, v4}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+    invoke-virtual {v3, v7}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
     move-result-object v3
 
-    move/from16 v4, v21
+    const/4 v7, 0x0
 
     :goto_6
     invoke-virtual {v3}, Lorg/json/JSONArray;->length()I
 
-    move-result v6
+    move-result v8
 
-    if-ge v4, v6, :cond_12
+    if-ge v7, v8, :cond_12
 
-    invoke-virtual {v3, v4}, Lorg/json/JSONArray;->getJSONObject(I)Lorg/json/JSONObject;
+    invoke-virtual {v3, v7}, Lorg/json/JSONArray;->getJSONObject(I)Lorg/json/JSONObject;
 
-    move-result-object v6
+    move-result-object v8
 
-    const-string v7, "builtIn"
+    const-string v9, "builtIn"
 
-    invoke-virtual {v6, v7}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
+    invoke-virtual {v8, v9}, Lorg/json/JSONObject;->optBoolean(Ljava/lang/String;)Z
 
     move-result v14
 
-    const-string v7, "splitName"
+    const-string v9, "splitName"
 
-    invoke-virtual {v6, v7}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v15
-
-    const-string v7, "version"
-
-    invoke-virtual {v6, v7}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v8, v9}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v9
 
-    const-string v7, "url"
+    const-string v10, "version"
 
-    invoke-virtual {v6, v7}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v8, v10}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v10
 
-    const-string v7, "md5"
+    const-string v11, "url"
 
-    invoke-virtual {v6, v7}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v8, v11}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v11
 
-    const-string v8, "size"
+    const-string v12, "md5"
 
-    invoke-virtual {v6, v8}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;)J
+    move v13, v7
 
-    move-result-wide v12
+    move-object v7, v9
+
+    move-object v9, v10
+
+    move-object v10, v11
+
+    invoke-virtual {v8, v12}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v11
+
+    const-string v15, "size"
+
+    invoke-virtual {v8, v15}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;)J
+
+    move-result-wide v16
 
     const-string v1, "minSdkVersion"
 
-    invoke-virtual {v6, v1}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I
+    invoke-virtual {v8, v1}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I
 
     move-result v1
 
-    move-object/from16 p0, v3
+    const-string v4, "nativeLibraries"
 
-    const-string v3, "nativeLibraries"
+    invoke-virtual {v8, v4}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
-    invoke-virtual {v6, v3}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+    move-result-object v4
 
-    move-result-object v3
+    if-eqz v4, :cond_a
 
-    if-eqz v3, :cond_a
+    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
 
-    invoke-virtual {v3}, Lorg/json/JSONArray;->length()I
+    move-result v18
 
-    move-result v16
+    if-lez v18, :cond_a
 
-    if-lez v16, :cond_a
+    move-object/from16 v23, v0
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    move/from16 v18, v1
+
+    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
+
+    move-result v1
+
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    move-object/from16 v24, v3
+
+    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
+
+    move-result v3
+
+    invoke-direct {v1, v3}, Ljava/util/ArrayList;-><init>(I)V
 
     move-object/from16 v25, v5
 
-    new-instance v5, Ljava/util/ArrayList;
-
-    move/from16 v26, v4
-
-    invoke-virtual {v3}, Lorg/json/JSONArray;->length()I
-
-    move-result v4
-
-    invoke-direct {v5, v4}, Ljava/util/ArrayList;-><init>(I)V
-
-    new-instance v4, Ljava/util/ArrayList;
-
-    move-object/from16 v27, v2
-
-    invoke-virtual {v3}, Lorg/json/JSONArray;->length()I
-
-    move-result v2
-
-    invoke-direct {v4, v2}, Ljava/util/ArrayList;-><init>(I)V
-
-    move/from16 v16, v1
-
-    move/from16 v2, v21
+    const/4 v3, 0x0
 
     :goto_7
-    invoke-virtual {v3}, Lorg/json/JSONArray;->length()I
+    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
 
-    move-result v1
+    move-result v5
 
-    if-ge v2, v1, :cond_9
+    if-ge v3, v5, :cond_9
 
-    invoke-virtual {v3, v2}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
+    invoke-virtual {v4, v3}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
 
-    move-result-object v1
+    move-result-object v5
 
-    move-object/from16 v17, v3
+    move/from16 v19, v3
 
     const-string v3, "abi"
 
-    invoke-virtual {v1, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v5, v3}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-virtual {v4, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    move-object/from16 v18, v4
+    move-object/from16 v20, v1
 
-    const-string v4, "jniLibs"
+    const-string v1, "jniLibs"
 
-    invoke-virtual {v1, v4}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+    invoke-virtual {v5, v1}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
     move-result-object v1
 
-    new-instance v4, Ljava/util/ArrayList;
+    new-instance v5, Ljava/util/ArrayList;
 
-    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
 
     if-eqz v1, :cond_8
 
     invoke-virtual {v1}, Lorg/json/JSONArray;->length()I
 
-    move-result v19
+    move-result v26
 
-    if-lez v19, :cond_8
+    if-lez v26, :cond_8
 
-    move-wide/from16 v28, v12
+    move-object/from16 v26, v4
 
-    move/from16 v19, v14
+    move-object/from16 v27, v6
 
-    move/from16 v14, v21
+    const/4 v4, 0x0
 
     :goto_8
     invoke-virtual {v1}, Lorg/json/JSONArray;->length()I
 
-    move-result v12
+    move-result v6
 
-    if-ge v14, v12, :cond_7
+    if-ge v4, v6, :cond_7
 
-    invoke-virtual {v1, v14}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
+    invoke-virtual {v1, v4}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
 
-    move-result-object v12
+    move-result-object v6
 
-    const-string v13, "name"
+    move-object/from16 v28, v1
 
-    invoke-virtual {v12, v13}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    const-string v1, "name"
 
-    move-result-object v13
-
-    move-object/from16 v20, v1
-
-    invoke-virtual {v12, v7}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v6, v1}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    move-object/from16 v30, v11
+    move/from16 v29, v4
 
-    invoke-virtual {v12, v8}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;)J
+    invoke-virtual {v6, v12}, Lorg/json/JSONObject;->optString(Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-wide v11
+    move-result-object v4
 
-    move-object/from16 v31, v7
+    move-object/from16 v30, v7
 
-    new-instance v7, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo$Lib;
+    invoke-virtual {v6, v15}, Lorg/json/JSONObject;->optLong(Ljava/lang/String;)J
 
-    invoke-direct {v7, v13, v1, v11, v12}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo$Lib;-><init>(Ljava/lang/String;Ljava/lang/String;J)V
+    move-result-wide v6
 
-    invoke-virtual {v4, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    move-object/from16 v31, v9
 
-    add-int/lit8 v14, v14, 0x1
+    new-instance v9, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo$Lib;
 
-    move-object/from16 v1, v20
+    invoke-direct {v9, v1, v4, v6, v7}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo$Lib;-><init>(Ljava/lang/String;Ljava/lang/String;J)V
 
-    move-object/from16 v11, v30
+    invoke-virtual {v5, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    move-object/from16 v7, v31
+    add-int/lit8 v4, v29, 0x1
+
+    move-object/from16 v1, v28
+
+    move-object/from16 v7, v30
+
+    move-object/from16 v9, v31
 
     goto :goto_8
 
     :cond_7
-    move-object/from16 v31, v7
-
-    move-object/from16 v30, v11
-
-    goto :goto_9
-
-    :cond_8
-    move-object/from16 v31, v7
-
-    move-object/from16 v30, v11
-
-    move-wide/from16 v28, v12
-
-    move/from16 v19, v14
-
     :goto_9
-    new-instance v1, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo;
+    move-object/from16 v30, v7
 
-    invoke-direct {v1, v3, v4}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo;-><init>(Ljava/lang/String;Ljava/util/List;)V
-
-    invoke-virtual {v5, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    add-int/lit8 v2, v2, 0x1
-
-    move-object/from16 v3, v17
-
-    move-object/from16 v4, v18
-
-    move/from16 v14, v19
-
-    move-wide/from16 v12, v28
-
-    move-object/from16 v11, v30
-
-    move-object/from16 v7, v31
-
-    goto/16 :goto_7
-
-    :cond_9
-    move-object/from16 v18, v4
-
-    move-object/from16 v30, v11
-
-    move-wide/from16 v28, v12
-
-    move/from16 v19, v14
+    move-object/from16 v31, v9
 
     goto :goto_a
 
-    :cond_a
-    move/from16 v16, v1
+    :cond_8
+    move-object/from16 v26, v4
 
-    move-object/from16 v27, v2
+    move-object/from16 v27, v6
 
-    move/from16 v26, v4
-
-    move-object/from16 v25, v5
-
-    move-object/from16 v30, v11
-
-    move-wide/from16 v28, v12
-
-    move/from16 v19, v14
-
-    const/4 v4, 0x0
-
-    const/4 v5, 0x0
+    goto :goto_9
 
     :goto_a
-    const-string v1, "dexNumber"
+    new-instance v1, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo;
 
-    invoke-virtual {v6, v1}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I
+    invoke-direct {v1, v3, v5}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo;-><init>(Ljava/lang/String;Ljava/util/List;)V
 
-    move-result v1
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    const-string v2, "workProcesses"
+    add-int/lit8 v3, v19, 0x1
 
-    invoke-virtual {v6, v2}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+    move-object/from16 v1, v20
 
-    move-result-object v2
+    move-object/from16 v4, v26
 
-    if-eqz v2, :cond_c
+    move-object/from16 v6, v27
 
-    invoke-virtual {v2}, Lorg/json/JSONArray;->length()I
+    move-object/from16 v7, v30
 
-    move-result v3
+    move-object/from16 v9, v31
 
-    if-lez v3, :cond_c
+    goto :goto_7
 
-    new-instance v3, Ljava/util/ArrayList;
+    :cond_9
+    move-object/from16 v20, v1
 
-    invoke-virtual {v2}, Lorg/json/JSONArray;->length()I
+    move-object/from16 v27, v6
 
-    move-result v7
+    move-object/from16 v30, v7
 
-    invoke-direct {v3, v7}, Ljava/util/ArrayList;-><init>(I)V
-
-    move/from16 v7, v21
-
-    :goto_b
-    invoke-virtual {v2}, Lorg/json/JSONArray;->length()I
-
-    move-result v8
-
-    if-ge v7, v8, :cond_b
-
-    invoke-virtual {v2, v7}, Lorg/json/JSONArray;->optString(I)Ljava/lang/String;
-
-    move-result-object v8
-
-    invoke-virtual {v3, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    add-int/lit8 v7, v7, 0x1
+    move-object/from16 v31, v9
 
     goto :goto_b
 
-    :cond_b
-    move-object/from16 v17, v3
+    :cond_a
+    move-object/from16 v23, v0
 
-    goto :goto_c
+    move/from16 v18, v1
 
-    :cond_c
-    const/16 v17, 0x0
+    move-object/from16 v24, v3
 
-    :goto_c
-    const-string v2, "dependencies"
+    move-object/from16 v25, v5
 
-    invoke-virtual {v6, v2}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+    move-object/from16 v27, v6
 
-    move-result-object v2
+    move-object/from16 v30, v7
 
-    if-eqz v2, :cond_e
+    move-object/from16 v31, v9
 
-    invoke-virtual {v2}, Lorg/json/JSONArray;->length()I
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    :goto_b
+    const-string v3, "dexNumber"
+
+    invoke-virtual {v8, v3}, Lorg/json/JSONObject;->optInt(Ljava/lang/String;)I
 
     move-result v3
 
-    if-lez v3, :cond_e
+    const-string v4, "workProcesses"
 
-    new-instance v3, Ljava/util/ArrayList;
+    invoke-virtual {v8, v4}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
-    invoke-virtual {v2}, Lorg/json/JSONArray;->length()I
+    move-result-object v4
+
+    if-eqz v4, :cond_b
+
+    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
+
+    move-result v5
+
+    if-lez v5, :cond_b
+
+    new-instance v5, Ljava/util/ArrayList;
+
+    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
 
     move-result v6
 
-    invoke-direct {v3, v6}, Ljava/util/ArrayList;-><init>(I)V
+    invoke-direct {v5, v6}, Ljava/util/ArrayList;-><init>(I)V
 
-    move/from16 v6, v21
+    const/4 v6, 0x0
 
-    :goto_d
-    invoke-virtual {v2}, Lorg/json/JSONArray;->length()I
+    :goto_c
+    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
 
     move-result v7
 
-    if-ge v6, v7, :cond_d
+    if-ge v6, v7, :cond_c
 
-    invoke-virtual {v2, v6}, Lorg/json/JSONArray;->optString(I)Ljava/lang/String;
+    invoke-virtual {v4, v6}, Lorg/json/JSONArray;->optString(I)Ljava/lang/String;
 
     move-result-object v7
 
-    invoke-virtual {v3, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     add-int/lit8 v6, v6, 0x1
+
+    goto :goto_c
+
+    :cond_b
+    const/4 v5, 0x0
+
+    :cond_c
+    const-string v4, "dependencies"
+
+    invoke-virtual {v8, v4}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+
+    move-result-object v4
+
+    if-eqz v4, :cond_d
+
+    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
+
+    move-result v6
+
+    if-lez v6, :cond_d
+
+    new-instance v6, Ljava/util/ArrayList;
+
+    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
+
+    move-result v7
+
+    invoke-direct {v6, v7}, Ljava/util/ArrayList;-><init>(I)V
+
+    const/4 v7, 0x0
+
+    :goto_d
+    invoke-virtual {v4}, Lorg/json/JSONArray;->length()I
+
+    move-result v8
+
+    if-ge v7, v8, :cond_e
+
+    invoke-virtual {v4, v7}, Lorg/json/JSONArray;->optString(I)Ljava/lang/String;
+
+    move-result-object v8
+
+    invoke-virtual {v6, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v7, v7, 0x1
 
     goto :goto_d
 
     :cond_d
-    move-object/from16 v18, v3
-
-    goto :goto_e
+    const/4 v6, 0x0
 
     :cond_e
-    const/16 v18, 0x0
+    invoke-static/range {v23 .. v23}, Lcom/iqiyi/android/qigsaw/core/common/AbiUtil;->findBasePrimaryAbi(Ljava/util/List;)Ljava/lang/String;
 
-    :goto_e
-    invoke-static/range {v22 .. v22}, Lcom/iqiyi/android/qigsaw/core/common/AbiUtil;->findBasePrimaryAbi(Ljava/util/List;)Ljava/lang/String;
+    move-result-object v4
 
-    move-result-object v2
+    if-eqz v1, :cond_10
+
+    invoke-static {v4, v1}, Lcom/iqiyi/android/qigsaw/core/common/AbiUtil;->findSplitPrimaryAbi(Ljava/lang/String;Ljava/util/List;)Ljava/lang/String;
+
+    move-result-object v4
 
     if-eqz v4, :cond_10
 
-    invoke-static {v2, v4}, Lcom/iqiyi/android/qigsaw/core/common/AbiUtil;->findSplitPrimaryAbi(Ljava/lang/String;Ljava/util/List;)Ljava/lang/String;
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
-    move-result-object v2
-
-    if-eqz v2, :cond_10
-
-    invoke-interface {v5}, Ljava/util/List;->iterator()Ljava/util/Iterator;
-
-    move-result-object v3
+    move-result-object v0
 
     :cond_f
-    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v5
+    move-result v7
 
-    if-eqz v5, :cond_10
+    if-eqz v7, :cond_10
 
-    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v7
 
-    check-cast v5, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo;
+    check-cast v7, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo;
 
-    invoke-virtual {v5}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo;->getAbi()Ljava/lang/String;
+    invoke-virtual {v7}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo;->getAbi()Ljava/lang/String;
 
-    move-result-object v6
+    move-result-object v8
 
-    invoke-virtual {v2, v6}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+    invoke-virtual {v4, v8}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
-    move-result v6
+    move-result v8
 
-    if-eqz v6, :cond_f
+    if-eqz v8, :cond_f
 
-    move-object/from16 v20, v5
+    move-object/from16 v20, v7
+
+    :goto_e
+    move/from16 v15, v18
+
+    move-object/from16 v18, v6
 
     goto :goto_f
 
     :cond_10
     const/16 v20, 0x0
 
+    goto :goto_e
+
     :goto_f
-    new-instance v2, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo;
+    new-instance v6, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo;
 
-    if-eqz v4, :cond_11
+    if-eqz v1, :cond_11
 
-    const/4 v3, 0x1
+    const/4 v0, 0x1
+
+    move/from16 v19, v0
+
+    :goto_10
+    move v4, v13
+
+    move-wide/from16 v12, v16
+
+    move-object/from16 v8, v27
+
+    move-object/from16 v7, v30
+
+    move-object/from16 v9, v31
+
+    move/from16 v16, v3
+
+    move-object/from16 v17, v5
+
+    goto :goto_11
+
+    :cond_11
+    const/16 v19, 0x0
 
     goto :goto_10
 
-    :cond_11
-    move/from16 v3, v21
-
-    :goto_10
-    move-object v6, v2
-
-    move-object v7, v15
-
-    move-object v8, v0
-
-    move-object/from16 v11, v30
-
-    move-wide/from16 v12, v28
-
-    move/from16 v14, v19
-
-    move-object v4, v15
-
-    move/from16 v15, v16
-
-    move/from16 v16, v1
-
-    move/from16 v19, v3
-
+    :goto_11
     invoke-direct/range {v6 .. v20}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;JZIILjava/util/List;Ljava/util/List;ZLcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfo$LibInfo;)V
 
-    move-object/from16 v1, v27
+    move-object v0, v6
 
-    invoke-virtual {v1, v4, v2}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    move-object v6, v8
 
-    add-int/lit8 v4, v26, 0x1
+    invoke-virtual {v2, v7, v0}, Ljava/util/AbstractMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-object/from16 v3, p0
+    add-int/lit8 v7, v4, 0x1
 
-    move-object v2, v1
+    move-object/from16 v0, v23
+
+    move-object/from16 v3, v24
 
     move-object/from16 v5, v25
 
@@ -1165,29 +1165,25 @@
     goto/16 :goto_6
 
     :cond_12
-    move-object v1, v2
+    move-object/from16 v23, v0
 
     move-object/from16 v25, v5
 
     new-instance v10, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfoListing;
 
-    invoke-direct {v10, v1}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfoListing;-><init>(Ljava/util/LinkedHashMap;)V
+    invoke-direct {v10, v2}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfoListing;-><init>(Ljava/util/LinkedHashMap;)V
 
-    new-instance v1, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitDetails;
+    new-instance v4, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitDetails;
 
-    move-object v4, v1
+    move-object/from16 v8, v21
 
-    move-object v6, v0
+    move-object/from16 v9, v22
 
-    move-object/from16 v7, v22
-
-    move-object/from16 v8, v23
-
-    move-object/from16 v9, v24
+    move-object/from16 v7, v23
 
     invoke-direct/range {v4 .. v10}, Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitDetails;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/util/List;Ljava/util/List;Lcom/iqiyi/android/qigsaw/core/splitrequest/splitinfo/SplitInfoListing;)V
 
-    return-object v1
+    return-object v4
 .end method
 
 .method private static readInputStreamContent(Ljava/io/InputStream;)Ljava/lang/String;

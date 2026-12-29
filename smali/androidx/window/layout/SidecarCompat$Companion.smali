@@ -77,7 +77,7 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p1}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
@@ -86,7 +86,7 @@
 
     if-nez p1, :cond_1
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     invoke-virtual {p1}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
@@ -95,12 +95,11 @@
 
     if-nez p1, :cond_2
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     iget-object p0, p1, Landroid/view/WindowManager$LayoutParams;->token:Landroid/os/IBinder;
 
-    :goto_0
     return-object p0
 .end method
 

@@ -175,13 +175,12 @@
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     :goto_0
     const-string p0, ""
 
-    :goto_1
     return-object p0
 .end method
 
@@ -274,7 +273,7 @@
 
     const-string v0, ")"
 
-    invoke-static {v1, p0, v0}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v0}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -490,7 +489,7 @@
 
     const-string v0, ")"
 
-    invoke-static {v1, p0, v0}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, v0}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

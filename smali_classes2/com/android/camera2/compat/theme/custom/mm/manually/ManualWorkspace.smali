@@ -199,81 +199,149 @@
 .end method
 
 .method private loadAllOfficialItemForAperture(Landroid/content/Context;I)V
-    .locals 20
+    .locals 18
 
-    move-object/from16 v6, p0
+    move-object/from16 v0, p0
 
-    move-object/from16 v7, p1
+    move-object/from16 v3, p1
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    move-result-object v0
+    move-result-object v1
 
-    const-class v1, Lb0/p0;
+    const-class v2, Ld0/o0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Lb0/p0;
+    check-cast v1, Ld0/o0;
 
-    invoke-virtual {v0}, Lf0/j;->getItems()Ljava/util/List;
+    invoke-virtual {v1}, Lh0/k;->getItems()Ljava/util/List;
 
-    move-result-object v0
+    move-result-object v1
 
-    sget-object v1, LX/a;->b:Ljava/lang/String;
+    sget-object v2, LZ/a;->b:Ljava/lang/String;
 
-    invoke-interface {v0}, Ljava/util/List;->size()I
+    invoke-interface {v1}, Ljava/util/List;->size()I
 
-    move-result v2
+    move-result v4
 
-    if-lez v2, :cond_0
+    if-lez v4, :cond_0
 
-    const/4 v2, 0x1
+    const/4 v4, 0x1
 
-    invoke-interface {v0, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-interface {v1, v4}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    move-result-object v3
+    move-result-object v5
 
-    check-cast v3, Lcom/android/camera/data/data/d;
+    check-cast v5, Lcom/android/camera/data/data/d;
 
-    iget-object v3, v3, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
+    iget-object v5, v5, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-static {v2, v0}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v4, v1}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Lcom/android/camera/data/data/d;
+    check-cast v1, Lcom/android/camera/data/data/d;
 
-    iget-object v0, v0, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
+    iget-object v1, v1, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
     goto :goto_0
 
     :cond_0
-    move-object v0, v1
+    move-object v1, v2
 
-    move-object v3, v0
+    move-object v5, v1
 
     :goto_0
-    const-string v2, "p_pref_camera_pro_aperture_key_"
+    const-string v4, "p_pref_camera_pro_aperture_key_"
 
-    invoke-static {v2, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v11
+
+    const-string v14, "p_pref_camera_zoom_retain_key_1.0"
+
+    const-string v15, "p_pref_camera_cv_type_key_1"
+
+    const-string v6, "p_pref_qc_camera_style_tone_key_15"
+
+    const-string v7, "p_pref_qc_camera_style_vibrance_key_8"
+
+    const-string v8, "p_pref_qc_camera_style_texture_key_18"
+
+    const-string v9, "p_pref_qc_camera_pro_exposure_value_key_-0.3"
+
+    const-string v10, "p_pref_qc_camera_exposuretime_key_66700000"
+
+    const-string v12, "p_pref_camera_manually_lens_wide"
+
+    const-string v13, "p_pref_focus_position_key_1000"
+
+    filled-new-array/range {v6 .. v15}, [Ljava/lang/String;
+
+    move-result-object v6
+
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    invoke-direct {v7, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v7, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v11
+
+    const-string v14, "p_pref_camera_zoom_retain_key_1.0"
+
+    const-string v15, "p_pref_camera_cv_type_key_1"
+
+    const-string v7, "p_pref_qc_camera_style_tone_key_12"
+
+    const-string v8, "p_pref_qc_camera_style_vibrance_key_-6"
+
+    const-string v9, "p_pref_qc_camera_style_texture_key_40"
+
+    const-string v10, "p_pref_qc_camera_exposuretime_key_1000000"
+
+    const-string v12, "p_pref_camera_manually_lens_wide"
+
+    const-string v13, "p_pref_focus_position_key_1000"
+
+    filled-new-array/range {v7 .. v15}, [Ljava/lang/String;
+
+    move-result-object v7
+
+    invoke-static {v4, v1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v13
 
-    const-string v16, "p_pref_camera_zoom_retain_key_1.0"
+    const-string v16, "p_pref_camera_zoom_retain_key_2.0"
 
     const-string v17, "p_pref_camera_cv_type_key_1"
 
-    const-string v8, "p_pref_qc_camera_style_tone_key_15"
+    const-string v8, "p_pref_qc_camera_style_tone_key_28"
 
-    const-string v9, "p_pref_qc_camera_style_vibrance_key_8"
+    const-string v9, "p_pref_qc_camera_style_vibrance_key_-50"
 
-    const-string v10, "p_pref_qc_camera_style_texture_key_18"
+    const-string v10, "p_pref_qc_camera_style_texture_key_30"
 
     const-string v11, "p_pref_qc_camera_pro_exposure_value_key_-0.3"
 
-    const-string v12, "p_pref_qc_camera_exposuretime_key_66700000"
+    const-string v12, "p_pref_qc_camera_exposuretime_key_0"
 
     const-string v14, "p_pref_camera_manually_lens_wide"
 
@@ -281,388 +349,296 @@
 
     filled-new-array/range {v8 .. v17}, [Ljava/lang/String;
 
-    move-result-object v8
-
-    new-instance v4, Ljava/lang/StringBuilder;
-
-    invoke-direct {v4, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    new-instance v3, Ljava/lang/StringBuilder;
-
-    invoke-direct {v3, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v13
-
-    const-string v16, "p_pref_camera_zoom_retain_key_1.0"
-
-    const-string v17, "p_pref_camera_cv_type_key_1"
-
-    const-string v9, "p_pref_qc_camera_style_tone_key_12"
-
-    const-string v10, "p_pref_qc_camera_style_vibrance_key_-6"
-
-    const-string v11, "p_pref_qc_camera_style_texture_key_40"
-
-    const-string v12, "p_pref_qc_camera_exposuretime_key_1000000"
-
-    const-string v14, "p_pref_camera_manually_lens_wide"
-
-    const-string v15, "p_pref_focus_position_key_1000"
-
-    filled-new-array/range {v9 .. v17}, [Ljava/lang/String;
-
-    move-result-object v9
-
-    invoke-static {v2, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v15
-
-    const-string v18, "p_pref_camera_zoom_retain_key_2.0"
-
-    const-string v19, "p_pref_camera_cv_type_key_1"
-
-    const-string v10, "p_pref_qc_camera_style_tone_key_28"
-
-    const-string v11, "p_pref_qc_camera_style_vibrance_key_-50"
-
-    const-string v12, "p_pref_qc_camera_style_texture_key_30"
-
-    const-string v13, "p_pref_qc_camera_pro_exposure_value_key_-0.3"
-
-    const-string v14, "p_pref_qc_camera_exposuretime_key_0"
-
-    const-string v16, "p_pref_camera_manually_lens_wide"
-
-    const-string v17, "p_pref_focus_position_key_1000"
-
-    filled-new-array/range {v10 .. v19}, [Ljava/lang/String;
-
     move-result-object v5
 
-    const-string v0, "3"
+    const-string v1, "3"
 
-    invoke-virtual {v6, v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+    invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
-    move-result-object v0
+    move-result-object v1
 
-    const/4 v10, 0x0
+    const/4 v8, 0x0
 
-    if-nez v0, :cond_1
+    if-nez v1, :cond_1
 
-    const v0, 0x7f14056d
+    const v1, 0x7f1405b6
 
-    invoke-virtual {v7, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v3, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v2
 
     const/4 v1, 0x3
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v3, p1
-
     move/from16 v4, p2
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;->createOfficialItemFormParameters(ILjava/lang/String;Landroid/content/Context;I[Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspaceItem;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget-object v1, v6, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v1, v10, v0}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v2, v8, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     :cond_1
-    const-string v0, "1"
+    const-string v1, "1"
 
-    invoke-virtual {v6, v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+    invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-nez v0, :cond_2
+    if-nez v1, :cond_2
 
-    const v0, 0x7f1412aa
+    const v1, 0x7f141441
 
-    invoke-virtual {v7, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v3, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v2
 
     const/4 v1, 0x1
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v3, p1
-
     move/from16 v4, p2
 
-    move-object v5, v9
+    move-object v5, v7
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;->createOfficialItemFormParameters(ILjava/lang/String;Landroid/content/Context;I[Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspaceItem;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget-object v1, v6, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v1, v10, v0}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v2, v8, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     :cond_2
-    const-string v0, "0"
+    const-string v1, "0"
 
-    invoke-virtual {v6, v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+    invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-nez v0, :cond_3
+    if-nez v1, :cond_3
 
-    const v0, 0x7f1412a9
+    const v1, 0x7f141440
 
-    invoke-virtual {v7, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v3, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v2
 
     const/4 v1, 0x0
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v3, p1
-
     move/from16 v4, p2
 
-    move-object v5, v8
+    move-object v5, v6
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;->createOfficialItemFormParameters(ILjava/lang/String;Landroid/content/Context;I[Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspaceItem;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget-object v1, v6, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v0, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v1, v10, v0}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v0, v8, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     :cond_3
     return-void
 .end method
 
 .method private loadAllOfficialItemForCommon(Landroid/content/Context;I)V
-    .locals 20
+    .locals 18
 
-    move-object/from16 v6, p0
+    move-object/from16 v0, p0
 
-    move-object/from16 v7, p1
+    move-object/from16 v3, p1
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
-    move-result-object v0
+    move-result-object v1
 
-    const-class v1, Lb0/y;
+    const-class v2, Ld0/x;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    check-cast v0, Lb0/y;
+    check-cast v1, Ld0/x;
 
-    invoke-virtual {v0}, Lcom/android/camera/data/data/c;->isEmpty()Z
+    invoke-virtual {v1}, Lcom/android/camera/data/data/c;->isEmpty()Z
 
-    move-result v0
+    move-result v1
 
-    if-nez v0, :cond_0
+    if-nez v1, :cond_0
 
-    const-string v0, "OFF"
+    const-string v1, "OFF"
 
     goto :goto_0
 
     :cond_0
-    const-string v0, "BYPASS"
+    const-string v1, "BYPASS"
 
     :goto_0
+    const-string v12, "p_pref_camera_cv_type_key_1"
+
+    const-string v2, "p_pref_camera_ultra_pixel_167_"
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v13
+
+    const-string v4, "p_pref_qc_camera_style_tone_key_15"
+
+    const-string v5, "p_pref_qc_camera_style_vibrance_key_8"
+
+    const-string v6, "p_pref_qc_camera_style_texture_key_18"
+
+    const-string v7, "p_pref_qc_camera_pro_exposure_value_key_-0.3"
+
+    const-string v8, "p_pref_qc_camera_exposuretime_key_66700000"
+
+    const-string v9, "p_pref_camera_manually_lens_wide"
+
+    const-string v10, "p_pref_focus_position_key_1000"
+
+    const-string v11, "p_pref_camera_zoom_retain_key_1.0"
+
+    filled-new-array/range {v4 .. v13}, [Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    const-string v14, "p_pref_camera_cv_type_key_1"
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v15
+
+    const-string v7, "p_pref_qc_camera_style_tone_key_12"
+
+    const-string v8, "p_pref_qc_camera_style_vibrance_key_-6"
+
+    const-string v9, "p_pref_qc_camera_style_texture_key_40"
+
+    const-string v10, "p_pref_qc_camera_exposuretime_key_1000000"
+
+    const-string v11, "p_pref_camera_manually_lens_wide"
+
+    const-string v12, "p_pref_focus_position_key_1000"
+
+    const-string v13, "p_pref_camera_zoom_retain_key_1.0"
+
+    filled-new-array/range {v7 .. v15}, [Ljava/lang/String;
+
+    move-result-object v7
+
     const-string v16, "p_pref_camera_cv_type_key_1"
 
-    const-string v1, "p_pref_camera_ultra_pixel_167_"
-
-    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v2, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v17
 
-    const-string v8, "p_pref_qc_camera_style_tone_key_15"
+    const-string v8, "p_pref_qc_camera_style_tone_key_28"
 
-    const-string v9, "p_pref_qc_camera_style_vibrance_key_8"
+    const-string v9, "p_pref_qc_camera_style_vibrance_key_-50"
 
-    const-string v10, "p_pref_qc_camera_style_texture_key_18"
+    const-string v10, "p_pref_qc_camera_style_texture_key_30"
 
     const-string v11, "p_pref_qc_camera_pro_exposure_value_key_-0.3"
 
-    const-string v12, "p_pref_qc_camera_exposuretime_key_66700000"
+    const-string v12, "p_pref_qc_camera_exposuretime_key_0"
 
     const-string v13, "p_pref_camera_manually_lens_wide"
 
     const-string v14, "p_pref_focus_position_key_1000"
 
-    const-string v15, "p_pref_camera_zoom_retain_key_1.0"
+    const-string v15, "p_pref_camera_zoom_retain_key_2.0"
 
     filled-new-array/range {v8 .. v17}, [Ljava/lang/String;
 
-    move-result-object v8
-
-    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    const-string v16, "p_pref_camera_cv_type_key_1"
-
-    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v17
-
-    const-string v9, "p_pref_qc_camera_style_tone_key_12"
-
-    const-string v10, "p_pref_qc_camera_style_vibrance_key_-6"
-
-    const-string v11, "p_pref_qc_camera_style_texture_key_40"
-
-    const-string v12, "p_pref_qc_camera_exposuretime_key_1000000"
-
-    const-string v13, "p_pref_camera_manually_lens_wide"
-
-    const-string v14, "p_pref_focus_position_key_1000"
-
-    const-string v15, "p_pref_camera_zoom_retain_key_1.0"
-
-    filled-new-array/range {v9 .. v17}, [Ljava/lang/String;
-
-    move-result-object v9
-
-    const-string v18, "p_pref_camera_cv_type_key_1"
-
-    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v19
-
-    const-string v10, "p_pref_qc_camera_style_tone_key_28"
-
-    const-string v11, "p_pref_qc_camera_style_vibrance_key_-50"
-
-    const-string v12, "p_pref_qc_camera_style_texture_key_30"
-
-    const-string v13, "p_pref_qc_camera_pro_exposure_value_key_-0.3"
-
-    const-string v14, "p_pref_qc_camera_exposuretime_key_0"
-
-    const-string v15, "p_pref_camera_manually_lens_wide"
-
-    const-string v16, "p_pref_focus_position_key_1000"
-
-    const-string v17, "p_pref_camera_zoom_retain_key_2.0"
-
-    filled-new-array/range {v10 .. v19}, [Ljava/lang/String;
-
     move-result-object v5
 
-    const-string v0, "3"
+    const-string v1, "3"
 
-    invoke-virtual {v6, v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+    invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
-    move-result-object v0
+    move-result-object v1
 
-    const/4 v10, 0x0
+    const/4 v8, 0x0
 
-    if-nez v0, :cond_1
+    if-nez v1, :cond_1
 
-    const v0, 0x7f14056d
+    const v1, 0x7f1405b6
 
-    invoke-virtual {v7, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v3, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v2
 
     const/4 v1, 0x3
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v3, p1
-
     move/from16 v4, p2
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;->createOfficialItemFormParameters(ILjava/lang/String;Landroid/content/Context;I[Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspaceItem;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget-object v1, v6, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v1, v10, v0}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v2, v8, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     :cond_1
-    const-string v0, "1"
+    const-string v1, "1"
 
-    invoke-virtual {v6, v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+    invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-nez v0, :cond_2
+    if-nez v1, :cond_2
 
-    const v0, 0x7f1412aa
+    const v1, 0x7f141441
 
-    invoke-virtual {v7, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v3, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v2
 
     const/4 v1, 0x1
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v3, p1
-
     move/from16 v4, p2
 
-    move-object v5, v9
+    move-object v5, v7
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;->createOfficialItemFormParameters(ILjava/lang/String;Landroid/content/Context;I[Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspaceItem;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget-object v1, v6, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v2, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v1, v10, v0}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v2, v8, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     :cond_2
-    const-string v0, "0"
+    const-string v1, "0"
 
-    invoke-virtual {v6, v0}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+    invoke-virtual {v0, v1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseUserWorkspace;->getOfficialItem(Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
 
-    move-result-object v0
+    move-result-object v1
 
-    if-nez v0, :cond_3
+    if-nez v1, :cond_3
 
-    const v0, 0x7f1412a9
+    const v1, 0x7f141440
 
-    invoke-virtual {v7, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
+    invoke-virtual {v3, v1}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v2
 
     const/4 v1, 0x0
 
-    move-object/from16 v0, p0
-
-    move-object/from16 v3, p1
-
     move/from16 v4, p2
 
-    move-object v5, v8
+    move-object v5, v6
 
     invoke-virtual/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;->createOfficialItemFormParameters(ILjava/lang/String;Landroid/content/Context;I[Ljava/lang/String;)Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspaceItem;
 
-    move-result-object v0
+    move-result-object v1
 
-    iget-object v1, v6, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v0, v0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
-    invoke-interface {v1, v10, v0}, Ljava/util/List;->add(ILjava/lang/Object;)V
+    invoke-interface {v0, v8, v1}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
     :cond_3
     return-void
@@ -723,7 +699,7 @@
 
     move-result-object v3
 
-    const p0, 0x7f140860
+    const p0, 0x7f14092c
 
     invoke-virtual {p2, p0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -943,23 +919,23 @@
 
     invoke-virtual {v2, p3, p1}, Lcom/android/camera/data/data/c;->reset(ILjava/lang/String;)V
 
-    instance-of v0, v2, Lb0/p0;
+    instance-of v0, v2, Ld0/o0;
 
     if-nez v0, :cond_4
 
-    instance-of v0, v2, Lb0/G0;
+    instance-of v0, v2, Ld0/F0;
 
     if-nez v0, :cond_4
 
-    instance-of v0, v2, Lb0/X0;
+    instance-of v0, v2, Ld0/V0;
 
     if-nez v0, :cond_4
 
-    instance-of v0, v2, Lb0/C0;
+    instance-of v0, v2, Ld0/B0;
 
     if-nez v0, :cond_4
 
-    instance-of v0, v2, Lb0/I0;
+    instance-of v0, v2, Ld0/G0;
 
     if-eqz v0, :cond_5
 
@@ -982,17 +958,17 @@
 .method public getDefaultSpecifiedParameters(I)[Ljava/lang/String;
     .locals 5
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p0
 
-    const-class v0, Lb0/y;
+    const-class v0, Ld0/x;
 
-    invoke-virtual {p0, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lb0/y;
+    check-cast p0, Ld0/x;
 
     invoke-virtual {p0}, Lcom/android/camera/data/data/c;->isEmpty()Z
 
@@ -1008,7 +984,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-virtual {p0, p1}, Lb0/y;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {p0, p1}, Ld0/x;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1041,7 +1017,7 @@
 .method public getEnforceParameters(I)[Ljava/lang/String;
     .locals 2
 
-    invoke-static {p1}, Lcom/android/camera/data/data/j;->m(I)Lf0/o0;
+    invoke-static {p1}, Lcom/android/camera/data/data/j;->m(I)Lh0/u0;
 
     move-result-object p0
 
@@ -1049,7 +1025,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0, p1}, Lf0/o0;->getDefaultValue(I)Ljava/lang/String;
+    invoke-virtual {p0, p1}, Lh0/u0;->getDefaultValue(I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1064,17 +1040,17 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p0
 
-    const-class v1, Lb0/y;
+    const-class v1, Ld0/x;
 
-    invoke-virtual {p0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lb0/y;
+    check-cast p0, Ld0/x;
 
     invoke-virtual {p0}, Lcom/android/camera/data/data/c;->isEmpty()Z
 
@@ -1082,7 +1058,7 @@
 
     if-nez v1, :cond_1
 
-    invoke-virtual {p0, p1}, Lb0/y;->getComponentValue(I)Ljava/lang/String;
+    invoke-virtual {p0, p1}, Ld0/x;->getComponentValue(I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1167,7 +1143,7 @@
 
     if-nez p0, :cond_1
 
-    const-string/jumbo p0, "starlight"
+    const-string p0, "starlight"
 
     return-object p0
 
@@ -1178,7 +1154,7 @@
 
     if-nez p0, :cond_2
 
-    const-string/jumbo p0, "snap"
+    const-string p0, "snap"
 
     return-object p0
 
@@ -1189,7 +1165,7 @@
 
     if-nez p0, :cond_3
 
-    const-string/jumbo p0, "slow"
+    const-string p0, "slow"
 
     return-object p0
 
@@ -1221,30 +1197,29 @@
 .method public loadAllOfficialItem(Landroid/content/Context;I)V
     .locals 2
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/p0;
+    const-class v1, Ld0/o0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/p0;
+    check-cast v0, Ld0/o0;
 
-    iget-boolean v0, v0, Lf0/j;->e0:Z
+    iget-boolean v0, v0, Lh0/k;->d0:Z
 
     if-eqz v0, :cond_0
 
     invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;->loadAllOfficialItemForAperture(Landroid/content/Context;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/ManualWorkspace;->loadAllOfficialItemForCommon(Landroid/content/Context;I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1270,7 +1245,9 @@
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
     :goto_0
@@ -1339,17 +1316,17 @@
 
     move-result-object p1
 
-    new-instance v0, LA/k0;
+    new-instance v0, LL8/d;
 
     const/4 v1, 0x3
 
-    invoke-direct {v0, p0, v1}, LA/k0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LL8/d;-><init>(Ljava/lang/Object;I)V
 
-    new-instance v1, LA/k2;
+    new-instance v1, LD3/c;
 
-    const/4 v2, 0x2
+    const/4 v2, 0x5
 
-    invoke-direct {v1, p0, v2}, LA/k2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LD3/c;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0, v1}, Lio/reactivex/Observable;->subscribe(Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;)Lio/reactivex/disposables/Disposable;
 
@@ -1360,7 +1337,7 @@
 
     move-result-object p0
 
-    new-instance p1, Lcom/android/camera2/compat/theme/custom/mm/manually/E;
+    new-instance p1, Lcom/android/camera2/compat/theme/custom/mm/manually/M;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -1370,15 +1347,15 @@
 .end method
 
 .method public pullNew(I)V
-    .locals 5
+    .locals 4
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    iget v1, v0, Le0/o;->s:I
+    iget v1, v0, Lg0/s;->s:I
 
-    invoke-virtual {v0, v1}, Le0/o;->B(I)I
+    invoke-virtual {v0, v1}, Lg0/s;->B(I)I
 
     move-result v0
 
@@ -1389,7 +1366,7 @@
     return-void
 
     :cond_0
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     if-eqz v0, :cond_1
 
@@ -1418,11 +1395,19 @@
 
     sget-object v2, Ljava/io/File;->separator:Ljava/lang/String;
 
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     const-string v3, "Workspace"
 
-    const-string v4, "Style"
+    invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v1, v2, v3, v2, v4}, LJ/b;->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "Style"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
 
@@ -1442,11 +1427,11 @@
 
     move-result-object v1
 
-    new-instance v2, LA/I0;
+    new-instance v2, LP0/f;
 
-    const/16 v3, 0x12
+    const/16 v3, 0xb
 
-    invoke-direct {v2, p0, v3}, LA/I0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, p0, v3}, LP0/f;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {v1, v2}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
@@ -1454,7 +1439,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Ljc/y;->c(Ljava/lang/String;)V
+    invoke-static {v1}, Llc/x;->c(Ljava/lang/String;)V
 
     invoke-virtual {v0}, Ljava/io/File;->delete()Z
 
@@ -1479,7 +1464,7 @@
 .method public rollbackData()V
     .locals 3
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     if-eqz v0, :cond_0
 
@@ -1493,7 +1478,7 @@
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/r;->mItemList:Ljava/util/List;
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/n;->mItemList:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->clear()V
 
@@ -1517,7 +1502,7 @@
     invoke-virtual {v0, p1}, Lcom/android/camera/data/observeable/RxData;->b(Ljava/io/Serializable;)V
 
     :cond_0
-    invoke-virtual {p0}, Lh0/c;->judge()V
+    invoke-virtual {p0}, Lj0/c;->judge()V
 
     return-void
 .end method

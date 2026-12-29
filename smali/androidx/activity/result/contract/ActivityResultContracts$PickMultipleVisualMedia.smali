@@ -220,7 +220,7 @@
 
     invoke-virtual {p1, p2, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
 
-    goto/16 :goto_0
+    return-object p1
 
     .line 7
     :cond_0
@@ -285,9 +285,7 @@
 
     invoke-virtual {v1, p1, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
 
-    move-object p1, v1
-
-    goto :goto_0
+    return-object v1
 
     .line 14
     :cond_2
@@ -337,9 +335,7 @@
 
     invoke-virtual {p2, p1, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;I)Landroid/content/Intent;
 
-    move-object p1, p2
-
-    goto :goto_0
+    return-object p2
 
     .line 20
     :cond_4
@@ -351,58 +347,57 @@
 
     .line 21
     :cond_5
-    new-instance p1, Landroid/content/Intent;
+    new-instance p0, Landroid/content/Intent;
 
-    const-string p0, "android.intent.action.OPEN_DOCUMENT"
+    const-string p1, "android.intent.action.OPEN_DOCUMENT"
 
-    invoke-direct {p1, p0}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
 
     .line 22
     invoke-virtual {p2}, Landroidx/activity/result/PickVisualMediaRequest;->getMediaType()Landroidx/activity/result/contract/ActivityResultContracts$PickVisualMedia$VisualMediaType;
 
-    move-result-object p0
+    move-result-object p1
 
-    invoke-virtual {v0, p0}, Landroidx/activity/result/contract/ActivityResultContracts$PickVisualMedia$Companion;->getVisualMimeType$activity_release(Landroidx/activity/result/contract/ActivityResultContracts$PickVisualMedia$VisualMediaType;)Ljava/lang/String;
+    invoke-virtual {v0, p1}, Landroidx/activity/result/contract/ActivityResultContracts$PickVisualMedia$Companion;->getVisualMimeType$activity_release(Landroidx/activity/result/contract/ActivityResultContracts$PickVisualMedia$VisualMediaType;)Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object p1
 
-    invoke-virtual {p1, p0}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
+    invoke-virtual {p0, p1}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
 
     .line 23
-    const-string p0, "android.intent.extra.ALLOW_MULTIPLE"
+    const-string p1, "android.intent.extra.ALLOW_MULTIPLE"
 
     const/4 p2, 0x1
 
-    invoke-virtual {p1, p0, p2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
+    invoke-virtual {p0, p1, p2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
 
     .line 24
-    invoke-virtual {p1}, Landroid/content/Intent;->getType()Ljava/lang/String;
+    invoke-virtual {p0}, Landroid/content/Intent;->getType()Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object p1
 
-    if-nez p0, :cond_6
+    if-nez p1, :cond_6
 
     .line 25
-    const-string p0, "*/*"
+    const-string p1, "*/*"
 
-    invoke-virtual {p1, p0}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
+    invoke-virtual {p0, p1}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
 
     .line 26
-    const-string p0, "image/*"
+    const-string p1, "image/*"
 
     const-string/jumbo p2, "video/*"
 
-    filled-new-array {p0, p2}, [Ljava/lang/String;
+    filled-new-array {p1, p2}, [Ljava/lang/String;
 
-    move-result-object p0
+    move-result-object p1
 
     const-string p2, "android.intent.extra.MIME_TYPES"
 
-    invoke-virtual {p1, p2, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;[Ljava/lang/String;)Landroid/content/Intent;
+    invoke-virtual {p0, p2, p1}, Landroid/content/Intent;->putExtra(Ljava/lang/String;[Ljava/lang/String;)Landroid/content/Intent;
 
     :cond_6
-    :goto_0
-    return-object p1
+    return-object p0
 .end method
 
 .method public bridge synthetic createIntent(Landroid/content/Context;Ljava/lang/Object;)Landroid/content/Intent;
@@ -505,11 +500,10 @@
 
     if-eqz p0, :cond_1
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
-    :goto_1
     return-object p0
 .end method

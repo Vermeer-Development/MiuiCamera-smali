@@ -38,7 +38,7 @@
 
     invoke-direct {v7, p0, p1}, Landroidx/core/provider/RequestExecutor$DefaultThreadFactory;-><init>(Ljava/lang/String;I)V
 
-    new-instance p0, Ljava/util/concurrent/ThreadPoolExecutor;
+    new-instance v0, Ljava/util/concurrent/ThreadPoolExecutor;
 
     int-to-long v3, p2
 
@@ -52,15 +52,13 @@
 
     const/4 v2, 0x1
 
-    move-object v0, p0
-
     invoke-direct/range {v0 .. v7}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;Ljava/util/concurrent/ThreadFactory;)V
 
-    const/4 p1, 0x1
+    const/4 p0, 0x1
 
-    invoke-virtual {p0, p1}, Ljava/util/concurrent/ThreadPoolExecutor;->allowCoreThreadTimeOut(Z)V
+    invoke-virtual {v0, p0}, Ljava/util/concurrent/ThreadPoolExecutor;->allowCoreThreadTimeOut(Z)V
 
-    return-object p0
+    return-object v0
 .end method
 
 .method public static createHandlerExecutor(Landroid/os/Handler;)Ljava/util/concurrent/Executor;
@@ -162,23 +160,13 @@
 
     move-result-object p0
     :try_end_0
-    .catch Ljava/util/concurrent/ExecutionException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
-    .catch Ljava/util/concurrent/TimeoutException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/util/concurrent/ExecutionException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/util/concurrent/TimeoutException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-object p0
 
     :catch_0
-    move-exception p0
-
-    goto :goto_0
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_1
-
-    :catch_2
     new-instance p0, Ljava/lang/InterruptedException;
 
     const-string/jumbo p1, "timeout"
@@ -187,10 +175,14 @@
 
     throw p0
 
-    :goto_0
+    :catch_1
+    move-exception p0
+
     throw p0
 
-    :goto_1
+    :catch_2
+    move-exception p0
+
     new-instance p1, Ljava/lang/RuntimeException;
 
     invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V

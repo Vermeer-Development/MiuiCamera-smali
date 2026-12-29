@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lof/h$b;
+.implements Lrf/g$b;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lof/h$b<",
+        "Lrf/g$b<",
         "Landroidx/room/TransactionElement;",
         ">;"
     }
@@ -31,7 +31,7 @@
     }
     d2 = {
         "Landroidx/room/TransactionElement$Key;",
-        "Lof/h$b;",
+        "Lrf/g$b;",
         "Landroidx/room/TransactionElement;",
         "<init>",
         "()V",

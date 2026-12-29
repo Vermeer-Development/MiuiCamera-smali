@@ -21,26 +21,26 @@
         "Landroidx/datastore/core/SimpleActor;",
         "T",
         "",
-        "LSg/E;",
+        "LVg/E;",
         "scope",
         "Lkotlin/Function1;",
         "",
-        "Lkf/A;",
+        "Lnf/x;",
         "onComplete",
         "Lkotlin/Function2;",
         "onUndeliveredElement",
-        "Lof/e;",
+        "Lrf/e;",
         "consumeMessage",
         "<init>",
-        "(LSg/E;Lzf/l;Lzf/p;Lzf/p;)V",
+        "(LVg/E;LCf/l;LCf/p;LCf/p;)V",
         "msg",
         "offer",
         "(Ljava/lang/Object;)V",
-        "LSg/E;",
-        "Lzf/p;",
-        "LUg/j;",
+        "LVg/E;",
+        "LCf/p;",
+        "LXg/h;",
         "messageQueue",
-        "LUg/j;",
+        "LXg/h;",
         "Landroidx/datastore/core/AtomicInt;",
         "remainingMessages",
         "Landroidx/datastore/core/AtomicInt;",
@@ -57,14 +57,14 @@
 
 
 # instance fields
-.field private final consumeMessage:Lzf/p;
+.field private final consumeMessage:LCf/p;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/p<",
+            "LCf/p<",
             "TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
             "Ljava/lang/Object;",
             ">;"
@@ -72,10 +72,10 @@
     .end annotation
 .end field
 
-.field private final messageQueue:LUg/j;
+.field private final messageQueue:LXg/h;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LUg/j<",
+            "LXg/h<",
             "TT;>;"
         }
     .end annotation
@@ -83,31 +83,31 @@
 
 .field private final remainingMessages:Landroidx/datastore/core/AtomicInt;
 
-.field private final scope:LSg/E;
+.field private final scope:LVg/E;
 
 
 # direct methods
-.method public constructor <init>(LSg/E;Lzf/l;Lzf/p;Lzf/p;)V
+.method public constructor <init>(LVg/E;LCf/l;LCf/p;LCf/p;)V
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LSg/E;",
-            "Lzf/l<",
+            "LVg/E;",
+            "LCf/l<",
             "-",
             "Ljava/lang/Throwable;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/p<",
+            "LCf/p<",
             "-TT;-",
             "Ljava/lang/Throwable;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/p<",
+            "LCf/p<",
             "-TT;-",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;+",
             "Ljava/lang/Object;",
             ">;)V"
@@ -118,11 +118,11 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "onComplete"
+    const-string/jumbo v0, "onComplete"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "onUndeliveredElement"
+    const-string/jumbo v0, "onUndeliveredElement"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -132,9 +132,9 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/datastore/core/SimpleActor;->scope:LSg/E;
+    iput-object p1, p0, Landroidx/datastore/core/SimpleActor;->scope:LVg/E;
 
-    iput-object p4, p0, Landroidx/datastore/core/SimpleActor;->consumeMessage:Lzf/p;
+    iput-object p4, p0, Landroidx/datastore/core/SimpleActor;->consumeMessage:LCf/p;
 
     const/4 p4, 0x6
 
@@ -142,11 +142,11 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1, p4}, LUg/m;->a(ILUg/a;I)LUg/c;
+    invoke-static {v0, v1, p4}, LXg/k;->a(ILXg/a;I)LXg/c;
 
     move-result-object p4
 
-    iput-object p4, p0, Landroidx/datastore/core/SimpleActor;->messageQueue:LUg/j;
+    iput-object p4, p0, Landroidx/datastore/core/SimpleActor;->messageQueue:LXg/h;
 
     new-instance p4, Landroidx/datastore/core/AtomicInt;
 
@@ -156,42 +156,42 @@
 
     iput-object p4, p0, Landroidx/datastore/core/SimpleActor;->remainingMessages:Landroidx/datastore/core/AtomicInt;
 
-    invoke-interface {p1}, LSg/E;->getCoroutineContext()Lof/h;
+    invoke-interface {p1}, LVg/E;->getCoroutineContext()Lrf/g;
 
     move-result-object p1
 
-    sget-object p4, LSg/n0$a;->a:LSg/n0$a;
+    sget-object p4, LVg/l0$a;->a:LVg/l0$a;
 
-    invoke-interface {p1, p4}, Lof/h;->get(Lof/h$b;)Lof/h$a;
+    invoke-interface {p1, p4}, Lrf/g;->get(Lrf/g$b;)Lrf/g$a;
 
     move-result-object p1
 
-    check-cast p1, LSg/n0;
+    check-cast p1, LVg/l0;
 
     if-eqz p1, :cond_0
 
     new-instance p4, Landroidx/datastore/core/SimpleActor$1;
 
-    invoke-direct {p4, p2, p0, p3}, Landroidx/datastore/core/SimpleActor$1;-><init>(Lzf/l;Landroidx/datastore/core/SimpleActor;Lzf/p;)V
+    invoke-direct {p4, p2, p0, p3}, Landroidx/datastore/core/SimpleActor$1;-><init>(LCf/l;Landroidx/datastore/core/SimpleActor;LCf/p;)V
 
-    invoke-interface {p1, p4}, LSg/n0;->B(Lzf/l;)LSg/X;
+    invoke-interface {p1, p4}, LVg/l0;->y(LCf/l;)LVg/V;
 
     :cond_0
     return-void
 .end method
 
-.method public static final synthetic access$getConsumeMessage$p(Landroidx/datastore/core/SimpleActor;)Lzf/p;
+.method public static final synthetic access$getConsumeMessage$p(Landroidx/datastore/core/SimpleActor;)LCf/p;
     .locals 0
 
-    iget-object p0, p0, Landroidx/datastore/core/SimpleActor;->consumeMessage:Lzf/p;
+    iget-object p0, p0, Landroidx/datastore/core/SimpleActor;->consumeMessage:LCf/p;
 
     return-object p0
 .end method
 
-.method public static final synthetic access$getMessageQueue$p(Landroidx/datastore/core/SimpleActor;)LUg/j;
+.method public static final synthetic access$getMessageQueue$p(Landroidx/datastore/core/SimpleActor;)LXg/h;
     .locals 0
 
-    iget-object p0, p0, Landroidx/datastore/core/SimpleActor;->messageQueue:LUg/j;
+    iget-object p0, p0, Landroidx/datastore/core/SimpleActor;->messageQueue:LXg/h;
 
     return-object p0
 .end method
@@ -204,10 +204,10 @@
     return-object p0
 .end method
 
-.method public static final synthetic access$getScope$p(Landroidx/datastore/core/SimpleActor;)LSg/E;
+.method public static final synthetic access$getScope$p(Landroidx/datastore/core/SimpleActor;)LVg/E;
     .locals 0
 
-    iget-object p0, p0, Landroidx/datastore/core/SimpleActor;->scope:LSg/E;
+    iget-object p0, p0, Landroidx/datastore/core/SimpleActor;->scope:LVg/E;
 
     return-object p0
 .end method
@@ -222,21 +222,21 @@
         }
     .end annotation
 
-    iget-object v0, p0, Landroidx/datastore/core/SimpleActor;->messageQueue:LUg/j;
+    iget-object v0, p0, Landroidx/datastore/core/SimpleActor;->messageQueue:LXg/h;
 
-    invoke-interface {v0, p1}, LUg/A;->u(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1}, LXg/y;->p(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 
-    instance-of v0, p1, LUg/n$a;
+    instance-of v0, p1, LXg/l$a;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_3
 
-    check-cast p1, LUg/n$a;
-
     if-eqz p1, :cond_0
+
+    check-cast p1, LXg/l$a;
 
     goto :goto_0
 
@@ -246,12 +246,12 @@
     :goto_0
     if-eqz p1, :cond_1
 
-    iget-object v1, p1, LUg/n$a;->a:Ljava/lang/Throwable;
+    iget-object v1, p1, LXg/l$a;->a:Ljava/lang/Throwable;
 
     :cond_1
     if-nez v1, :cond_2
 
-    new-instance v1, LUg/r;
+    new-instance v1, LXg/p;
 
     const-string p0, "Channel was closed normally"
 
@@ -261,7 +261,7 @@
     throw v1
 
     :cond_3
-    instance-of p1, p1, LUg/n$b;
+    instance-of p1, p1, LXg/l$b;
 
     if-nez p1, :cond_5
 
@@ -273,15 +273,15 @@
 
     if-nez p1, :cond_4
 
-    iget-object p1, p0, Landroidx/datastore/core/SimpleActor;->scope:LSg/E;
+    iget-object p1, p0, Landroidx/datastore/core/SimpleActor;->scope:LVg/E;
 
     new-instance v0, Landroidx/datastore/core/SimpleActor$offer$2;
 
-    invoke-direct {v0, p0, v1}, Landroidx/datastore/core/SimpleActor$offer$2;-><init>(Landroidx/datastore/core/SimpleActor;Lof/e;)V
+    invoke-direct {v0, p0, v1}, Landroidx/datastore/core/SimpleActor$offer$2;-><init>(Landroidx/datastore/core/SimpleActor;Lrf/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {p1, v1, v1, v0, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {p1, v1, v1, v0, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     :cond_4
     return-void

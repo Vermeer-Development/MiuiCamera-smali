@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
@@ -19,8 +19,8 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
-        "Lkf/A;",
+        "LCf/a<",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -30,7 +30,7 @@
         "\u0000\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0004\u0010\u0004\u001a\u00020\u0000H\n\u00a2\u0006\u0004\u0008\u0001\u0010\u0002\u00a8\u0006\u0003"
     }
     d2 = {
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "()V",
         "com/faceunity/core/avatar/model/Avatar$initAvatarFromJson$1$1",
@@ -74,13 +74,13 @@
     .line 1
     invoke-virtual {p0}, Lcom/faceunity/core/avatar/model/Avatar$initAvatarFromJson$$inlined$apply$lambda$1;->invoke()V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
 
 .method public final invoke()V
-    .locals 12
+    .locals 11
 
     .line 2
     iget-object v0, p0, Lcom/faceunity/core/avatar/model/Avatar$initAvatarFromJson$$inlined$apply$lambda$1;->$this_apply:Lcom/faceunity/wrapper/faceunity$AvatarSetting;
@@ -97,7 +97,7 @@
     :goto_0
     if-ge v2, v1, :cond_0
 
-    aget-object v6, v0, v2
+    aget-object v4, v0, v2
 
     .line 4
     iget-object v3, p0, Lcom/faceunity/core/avatar/model/Avatar$initAvatarFromJson$$inlined$apply$lambda$1;->this$0:Lcom/faceunity/core/avatar/model/Avatar;
@@ -106,11 +106,11 @@
 
     move-result-object v10
 
-    new-instance v11, Lcom/faceunity/core/entity/FUBundleData;
+    new-instance v3, Lcom/faceunity/core/entity/FUBundleData;
 
-    const-string v3, "it"
+    const-string v5, "it"
 
-    invoke-static {v6, v3}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v5}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/16 v8, 0xa
 
@@ -120,13 +120,11 @@
 
     const/4 v7, 0x0
 
-    move-object v3, v11
-
-    move-object v4, v6
+    move-object v6, v4
 
     invoke-direct/range {v3 .. v9}, Lcom/faceunity/core/entity/FUBundleData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-virtual {v10, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v10, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     add-int/lit8 v2, v2, 0x1
 

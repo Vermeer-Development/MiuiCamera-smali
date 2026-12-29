@@ -370,7 +370,7 @@
     const/4 v2, 0x1
 
     .line 8
-    invoke-static {v2, v0}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v2, v0}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -918,12 +918,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1039,7 +1038,7 @@
     :cond_4
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo v0, "spgr not found"
+    const-string v0, "spgr not found"
 
     invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 

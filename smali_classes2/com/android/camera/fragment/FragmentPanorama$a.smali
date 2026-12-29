@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public final a:LQ0/e;
+.field public final a:LS0/e;
 
 .field public final b:[F
 
@@ -33,13 +33,13 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/FragmentPanorama$a;->c:Lcom/android/camera/fragment/FragmentPanorama;
 
-    new-instance p1, LQ0/e;
+    new-instance p1, LS0/e;
 
     const/4 v0, 0x0
 
-    invoke-direct {p1, v0}, LQ0/e;-><init>(I)V
+    invoke-direct {p1, v0}, LS0/e;-><init>(I)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/FragmentPanorama$a;->a:LQ0/e;
+    iput-object p1, p0, Lcom/android/camera/fragment/FragmentPanorama$a;->a:LS0/e;
 
     const/16 p1, 0x10
 
@@ -69,7 +69,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/FragmentPanorama$a;->c:Lcom/android/camera/fragment/FragmentPanorama;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/FragmentPanorama;->Wc(Lcom/android/camera/fragment/FragmentPanorama;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/fragment/FragmentPanorama;->id(Lcom/android/camera/fragment/FragmentPanorama;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -84,13 +84,13 @@
     :cond_0
     check-cast v0, Lcom/android/camera/ActivityBase;
 
-    iget-object v2, v0, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object v2, v0, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
     if-nez v2, :cond_1
 
     iget-object p0, p0, Lcom/android/camera/fragment/FragmentPanorama$a;->c:Lcom/android/camera/fragment/FragmentPanorama;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/FragmentPanorama;->vd(Lcom/android/camera/fragment/FragmentPanorama;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/fragment/FragmentPanorama;->yd(Lcom/android/camera/fragment/FragmentPanorama;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -103,24 +103,24 @@
     return-void
 
     :cond_1
-    iget-object v3, v2, Lo5/f;->p:LPe/g;
+    iget-object v3, v2, Lq5/f;->p:LRe/h;
 
-    iget-object v3, v3, LPe/g;->p:Ljava/lang/Object;
+    iget-object v3, v3, LRe/h;->p:Ljava/lang/Object;
 
     monitor-enter v3
 
     :try_start_0
-    invoke-virtual {v2}, Lo5/f;->h()Lp6/f;
+    invoke-virtual {v2}, Lq5/f;->h()Lr6/f;
 
     move-result-object v4
 
-    iget-object v2, v2, Lo5/f;->o:Lp6/k;
+    iget-object v2, v2, Lq5/f;->o:Lr6/k;
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->getSurfaceTexture()Lcf/a;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->getSurfaceTexture()Lff/a;
 
     move-result-object v5
 
-    invoke-virtual {v5}, Lcf/a;->e()Z
+    invoke-virtual {v5}, Lff/a;->d()Z
 
     move-result v5
 
@@ -131,15 +131,15 @@
     goto/16 :goto_1
 
     :cond_2
-    invoke-static {}, Lp6/g;->b()V
+    invoke-static {}, Lr6/g;->a()V
 
-    iget v5, v2, Lp6/a;->i:I
+    iget v5, v2, Lr6/a;->i:I
 
-    iget v6, v2, Lp6/a;->j:I
+    iget v6, v2, Lr6/a;->j:I
 
-    iget-object v7, v2, Lp6/a;->c:LP0/f;
+    iget-object v7, v2, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {v7}, LP0/f;->d()V
+    invoke-virtual {v7}, LR0/g;->d()V
 
     iget-object v7, p0, Lcom/android/camera/fragment/FragmentPanorama$a;->c:Lcom/android/camera/fragment/FragmentPanorama;
 
@@ -164,17 +164,17 @@
     goto :goto_0
 
     :cond_3
-    invoke-virtual {v2, v7, v8}, Lp6/a;->g(II)V
+    invoke-virtual {v2, v7, v8}, Lr6/a;->g(II)V
 
-    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->getSurfaceTexture()Lcf/a;
+    invoke-virtual {v0}, Lcom/android/camera/ActivityBase;->getSurfaceTexture()Lff/a;
 
     move-result-object p1
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentPanorama$a;->b:[F
 
-    invoke-virtual {p1, v0}, Lcf/a;->b([F)V
+    invoke-virtual {p1, v0}, Lff/a;->b([F)V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/FragmentPanorama$a;->a:LQ0/e;
+    iget-object p1, p0, Lcom/android/camera/fragment/FragmentPanorama$a;->a:LS0/e;
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentPanorama$a;->b:[F
 
@@ -188,7 +188,7 @@
 
     iget v7, v7, Lcom/android/camera/fragment/FragmentPanorama;->i:I
 
-    iget-object v11, p1, LQ0/n;->b:Landroid/graphics/Rect;
+    iget-object v11, p1, LS0/n;->b:Landroid/graphics/Rect;
 
     add-int/2addr v10, v8
 
@@ -196,19 +196,19 @@
 
     invoke-virtual {v11, v8, v9, v10, v7}, Landroid/graphics/Rect;->set(IIII)V
 
-    iput-object v4, p1, LQ0/e;->d:Lp6/f;
+    iput-object v4, p1, LS0/e;->d:Lr6/f;
 
-    iput-object v0, p1, LQ0/e;->c:[F
+    iput-object v0, p1, LS0/e;->c:[F
 
-    invoke-virtual {v2, p1}, Lp6/k;->a(LQ0/b;)V
+    invoke-virtual {v2, p1}, Lr6/k;->c(LS0/b;)V
 
-    invoke-virtual {v2, v5, v6}, Lp6/a;->g(II)V
+    invoke-virtual {v2, v5, v6}, Lr6/a;->g(II)V
 
-    iget-object p1, v2, Lp6/a;->c:LP0/f;
+    iget-object p1, v2, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {p1}, LP0/f;->c()V
+    invoke-virtual {p1}, LR0/g;->c()V
 
-    invoke-virtual {v2}, Lp6/a;->f()V
+    invoke-virtual {v2}, Lr6/a;->f()V
 
     monitor-exit v3
     :try_end_0
@@ -228,11 +228,11 @@
 
     iget-object p1, p1, Lcom/android/camera/fragment/FragmentPanorama;->a:Landroid/os/Handler;
 
-    new-instance v0, LA/f2;
+    new-instance v0, LC3/V1;
 
-    const/16 v1, 0xe
+    const/16 v1, 0xb
 
-    invoke-direct {v0, p0, v1}, LA/f2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC3/V1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -249,7 +249,7 @@
     :try_start_1
     iget-object p0, p0, Lcom/android/camera/fragment/FragmentPanorama$a;->c:Lcom/android/camera/fragment/FragmentPanorama;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/FragmentPanorama;->fe(Lcom/android/camera/fragment/FragmentPanorama;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/fragment/FragmentPanorama;->je(Lcom/android/camera/fragment/FragmentPanorama;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -281,7 +281,7 @@
     :goto_1
     iget-object p0, p0, Lcom/android/camera/fragment/FragmentPanorama$a;->c:Lcom/android/camera/fragment/FragmentPanorama;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/FragmentPanorama;->Pd(Lcom/android/camera/fragment/FragmentPanorama;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/android/camera/fragment/FragmentPanorama;->Rd(Lcom/android/camera/fragment/FragmentPanorama;)Ljava/lang/String;
 
     move-result-object p0
 

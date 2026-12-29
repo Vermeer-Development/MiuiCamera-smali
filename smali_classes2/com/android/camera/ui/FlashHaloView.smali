@@ -4,29 +4,29 @@
 
 
 # static fields
-.field public static final q0:I
+.field public static final p0:I
 
 
 # instance fields
-.field public g0:Z
+.field public f0:Z
+
+.field public g0:Landroid/graphics/Rect;
 
 .field public h0:Landroid/graphics/Rect;
 
 .field public i0:Landroid/graphics/Rect;
 
-.field public j0:Landroid/graphics/Rect;
+.field public j0:Landroid/graphics/Path;
 
-.field public k0:Landroid/graphics/Path;
+.field public k0:[F
 
-.field public l0:[F
+.field public l0:Landroid/animation/ObjectAnimator;
 
 .field public m0:Landroid/animation/ObjectAnimator;
 
-.field public n0:Landroid/animation/ObjectAnimator;
+.field public n0:Landroid/animation/AnimatorSet;
 
 .field public o0:Landroid/animation/AnimatorSet;
-
-.field public p0:Landroid/animation/AnimatorSet;
 
 
 # direct methods
@@ -41,7 +41,7 @@
 
     move-result v0
 
-    sput v0, Lcom/android/camera/ui/FlashHaloView;->q0:I
+    sput v0, Lcom/android/camera/ui/FlashHaloView;->p0:I
 
     return-void
 .end method
@@ -61,7 +61,7 @@
 
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/FlashHaloView;->g0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/FlashHaloView;->f0:Z
 
     const/4 p1, 0x4
 
@@ -69,7 +69,7 @@
 
     fill-array-data p1, :array_0
 
-    iput-object p1, p0, Lcom/android/camera/ui/FlashHaloView;->l0:[F
+    iput-object p1, p0, Lcom/android/camera/ui/FlashHaloView;->k0:[F
 
     return-void
 
@@ -94,18 +94,18 @@
         type = 0x0
     .end annotation
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/FlashHaloView;->g0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/FlashHaloView;->f0:Z
 
     if-eqz v0, :cond_0
 
     return-void
 
     :cond_0
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Le0/o;->S()Z
+    invoke-virtual {v0}, Lg0/s;->S()Z
 
     move-result v0
 
@@ -139,11 +139,11 @@
     goto :goto_0
 
     :cond_2
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
     const/4 v0, 0x1
 
-    invoke-virtual {p2, v1, v0}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v1, v0}, La0/d;->a(IZ)I
 
     move-result p2
 
@@ -162,109 +162,117 @@
 .end method
 
 .method public final j(IIF[FI)V
-    .locals 10
+    .locals 17
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
         key = "!useNewScreenHaloStyle"
         type = 0x0
     .end annotation
 
-    iget-object v0, p0, Lcom/android/camera/ui/FlashHaloView;->k0:Landroid/graphics/Path;
+    move-object/from16 v0, p0
 
-    invoke-virtual {v0}, Landroid/graphics/Path;->reset()V
+    move/from16 v1, p3
 
-    iget-object v1, p0, Lcom/android/camera/ui/FlashHaloView;->k0:Landroid/graphics/Path;
+    move-object/from16 v2, p4
 
-    int-to-float p1, p1
+    iget-object v3, v0, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Path;
 
-    int-to-float p2, p2
+    invoke-virtual {v3}, Landroid/graphics/Path;->reset()V
 
-    sget-object v9, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
+    iget-object v4, v0, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Path;
 
-    const/4 v2, 0x0
+    move/from16 v3, p1
 
-    const/4 v3, 0x0
+    int-to-float v7, v3
 
-    move v4, p1
+    move/from16 v3, p2
 
-    move v5, p2
+    int-to-float v8, v3
 
-    move-object v6, v9
+    sget-object v16, Landroid/graphics/Path$Direction;->CW:Landroid/graphics/Path$Direction;
 
-    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Path;->addRect(FFFFLandroid/graphics/Path$Direction;)V
+    const/4 v5, 0x0
 
-    iget-object v0, p0, Lcom/android/camera/ui/FlashHaloView;->k0:Landroid/graphics/Path;
+    const/4 v6, 0x0
 
-    invoke-virtual {v0}, Landroid/graphics/Path;->close()V
+    move-object/from16 v9, v16
 
-    iget-object v0, p0, Lcom/android/camera/ui/FlashHaloView;->l0:[F
+    invoke-virtual/range {v4 .. v9}, Landroid/graphics/Path;->addRect(FFFFLandroid/graphics/Path$Direction;)V
 
-    const/4 v1, 0x0
+    iget-object v3, v0, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Path;
 
-    aget v2, v0, v1
+    invoke-virtual {v3}, Landroid/graphics/Path;->close()V
 
-    aget v1, p4, v1
+    iget-object v3, v0, Lcom/android/camera/ui/FlashHaloView;->k0:[F
 
-    invoke-static {v2, v1, p3, v2}, LA/A2;->b(FFFF)F
+    const/4 v4, 0x0
 
-    move-result v3
+    aget v5, v3, v4
 
-    const/4 v1, 0x1
+    aget v4, v2, v4
 
-    aget v2, v0, v1
+    invoke-static {v5, v4, v1, v5}, LC/H;->a(FFFF)F
 
-    aget v1, p4, v1
+    move-result v10
 
-    invoke-static {v2, v1, p3, v2}, LA/A2;->b(FFFF)F
+    const/4 v4, 0x1
+
+    aget v5, v3, v4
+
+    aget v4, v2, v4
+
+    invoke-static {v5, v4, v1, v5}, LC/H;->a(FFFF)F
+
+    move-result v11
+
+    const/4 v4, 0x2
+
+    aget v5, v3, v4
+
+    aget v4, v2, v4
+
+    invoke-static {v5, v4, v1, v5}, LC/H;->a(FFFF)F
 
     move-result v4
 
-    const/4 v1, 0x2
+    const/4 v5, 0x3
 
-    aget v2, v0, v1
+    aget v3, v3, v5
 
-    aget v1, p4, v1
+    aget v5, v2, v5
 
-    invoke-static {v2, v1, p3, v2}, LA/A2;->b(FFFF)F
+    invoke-static {v3, v5, v1, v3}, LC/H;->a(FFFF)F
+
+    move-result v3
+
+    const/high16 v5, 0x3f800000    # 1.0f
+
+    invoke-static {v1, v5}, Ljava/lang/Float;->compare(FF)I
 
     move-result v1
 
-    const/4 v2, 0x3
+    if-nez v1, :cond_0
 
-    aget v0, v0, v2
-
-    aget v2, p4, v2
-
-    invoke-static {v0, v2, p3, v0}, LA/A2;->b(FFFF)F
-
-    move-result v0
-
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    invoke-static {p3, v2}, Ljava/lang/Float;->compare(FF)I
-
-    move-result p3
-
-    if-nez p3, :cond_0
-
-    iput-object p4, p0, Lcom/android/camera/ui/FlashHaloView;->l0:[F
+    iput-object v2, v0, Lcom/android/camera/ui/FlashHaloView;->k0:[F
 
     :cond_0
-    iget-object v2, p0, Lcom/android/camera/ui/FlashHaloView;->k0:Landroid/graphics/Path;
+    iget-object v9, v0, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Path;
 
-    sub-float v5, p1, v1
+    sub-float v12, v7, v4
 
-    sub-float v6, p2, v0
+    sub-float v13, v8, v3
 
-    int-to-float v8, p5
+    move/from16 v1, p5
 
-    move v7, v8
+    int-to-float v14, v1
 
-    invoke-virtual/range {v2 .. v9}, Landroid/graphics/Path;->addRoundRect(FFFFFFLandroid/graphics/Path$Direction;)V
+    move v15, v14
 
-    iget-object p0, p0, Lcom/android/camera/ui/FlashHaloView;->k0:Landroid/graphics/Path;
+    invoke-virtual/range {v9 .. v16}, Landroid/graphics/Path;->addRoundRect(FFFFFFLandroid/graphics/Path$Direction;)V
 
-    invoke-virtual {p0}, Landroid/graphics/Path;->close()V
+    iget-object v0, v0, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Path;
+
+    invoke-virtual {v0}, Landroid/graphics/Path;->close()V
 
     return-void
 .end method
@@ -274,17 +282,17 @@
 
     invoke-super {p0, p1}, Lcom/android/camera/ui/ShapeBackGroundView;->onDraw(Landroid/graphics/Canvas;)V
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/FlashHaloView;->g0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/FlashHaloView;->f0:Z
 
     if-eqz v0, :cond_0
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->c()Z
+    invoke-static {}, LI7/d;->c()Z
 
     move-result v0
 
@@ -299,12 +307,12 @@
 
     move-result v0
 
-    sget v1, Lcom/android/camera/ui/FlashHaloView;->q0:I
+    sget v1, Lcom/android/camera/ui/FlashHaloView;->p0:I
 
     if-eq v0, v1, :cond_1
 
     :goto_0
-    iget-object v0, p0, Lcom/android/camera/ui/FlashHaloView;->k0:Landroid/graphics/Path;
+    iget-object v0, p0, Lcom/android/camera/ui/FlashHaloView;->j0:Landroid/graphics/Path;
 
     iget-object p0, p0, Lcom/android/camera/ui/ShapeBackGroundView;->e:Landroid/graphics/Paint;
 

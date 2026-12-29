@@ -43,12 +43,11 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, -0x1
 
-    :goto_0
     return p0
 .end method
 
@@ -94,7 +93,7 @@
 
     invoke-virtual/range {v0 .. v9}, Lcom/google/android/exoplayer2/Timeline$Period;->set(Ljava/lang/Object;Ljava/lang/Object;IJJLcom/google/android/exoplayer2/source/ads/AdPlaybackState;Z)Lcom/google/android/exoplayer2/Timeline$Period;
 
-    return-object p2
+    return-object v0
 .end method
 
 .method public getPeriodCount()I
@@ -116,15 +115,11 @@
 .method public getWindow(ILcom/google/android/exoplayer2/Timeline$Window;J)Lcom/google/android/exoplayer2/Timeline$Window;
     .locals 21
 
-    move-object/from16 v15, p2
-
-    move-object/from16 v0, p2
-
     sget-object v1, Lcom/google/android/exoplayer2/Timeline$Window;->SINGLE_WINDOW_UID:Ljava/lang/Object;
 
-    move-object/from16 v2, p0
+    move-object/from16 v0, p0
 
-    iget-object v2, v2, Lcom/google/android/exoplayer2/source/MaskingMediaSource$PlaceholderTimeline;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
+    iget-object v2, v0, Lcom/google/android/exoplayer2/source/MaskingMediaSource$PlaceholderTimeline;->mediaItem:Lcom/google/android/exoplayer2/MediaItem;
 
     const/16 v18, 0x0
 
@@ -146,21 +141,19 @@
 
     const-wide/16 v13, 0x0
 
-    const-wide v16, -0x7fffffffffffffffL    # -4.9E-324
-
-    move-wide/from16 v15, v16
+    const-wide v15, -0x7fffffffffffffffL    # -4.9E-324
 
     const/16 v17, 0x0
 
+    move-object/from16 v0, p2
+
     invoke-virtual/range {v0 .. v20}, Lcom/google/android/exoplayer2/Timeline$Window;->set(Ljava/lang/Object;Lcom/google/android/exoplayer2/MediaItem;Ljava/lang/Object;JJJZZLcom/google/android/exoplayer2/MediaItem$LiveConfiguration;JJIIJ)Lcom/google/android/exoplayer2/Timeline$Window;
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
-    move-object/from16 v1, p2
+    iput-boolean v1, v0, Lcom/google/android/exoplayer2/Timeline$Window;->isPlaceholder:Z
 
-    iput-boolean v0, v1, Lcom/google/android/exoplayer2/Timeline$Window;->isPlaceholder:Z
-
-    return-object v1
+    return-object v0
 .end method
 
 .method public getWindowCount()I

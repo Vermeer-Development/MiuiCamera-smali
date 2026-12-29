@@ -94,12 +94,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -113,7 +112,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "sslSession"
+    const-string v0, "sslSession"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -212,7 +211,7 @@
 
     .line 8
     :catch_0
-    sget-object v2, Llf/v;->a:Llf/v;
+    sget-object v2, Lof/w;->a:Lof/w;
 
     .line 9
     :goto_1
@@ -232,7 +231,7 @@
     invoke-direct {p1, v2}, Lokhttp3/Handshake$Companion$handshake$1;-><init>(Ljava/util/List;)V
 
     .line 11
-    invoke-direct {v3, v1, v0, p0, p1}, Lokhttp3/Handshake;-><init>(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;Lzf/a;)V
+    invoke-direct {v3, v1, v0, p0, p1}, Lokhttp3/Handshake;-><init>(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;LCf/a;)V
 
     return-object v3
 
@@ -240,7 +239,7 @@
     :cond_1
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "tlsVersion == NONE"
+    const-string p1, "tlsVersion == NONE"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -250,7 +249,7 @@
     :cond_2
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo p1, "tlsVersion == null"
+    const-string p1, "tlsVersion == null"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
@@ -300,7 +299,7 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "tlsVersion"
+    const-string p0, "tlsVersion"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -332,7 +331,7 @@
 
     invoke-direct {v0, p0}, Lokhttp3/Handshake$Companion$get$1;-><init>(Ljava/util/List;)V
 
-    invoke-direct {p3, p1, p2, p4, v0}, Lokhttp3/Handshake;-><init>(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;Lzf/a;)V
+    invoke-direct {p3, p1, p2, p4, v0}, Lokhttp3/Handshake;-><init>(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;LCf/a;)V
 
     return-object p3
 .end method

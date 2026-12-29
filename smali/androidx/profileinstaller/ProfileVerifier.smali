@@ -463,33 +463,31 @@
 
     const/4 v3, 0x3
 
-    .line 24
     :cond_b
-    new-instance v2, Landroidx/profileinstaller/ProfileVerifier$Cache;
+    move v13, v3
+
+    .line 24
+    new-instance v11, Landroidx/profileinstaller/ProfileVerifier$Cache;
 
     const/4 v12, 0x1
-
-    move-object v11, v2
-
-    move v13, v3
 
     invoke-direct/range {v11 .. v17}, Landroidx/profileinstaller/ProfileVerifier$Cache;-><init>(IIJJ)V
 
     if-eqz v8, :cond_c
 
     .line 25
-    invoke-virtual {v8, v2}, Landroidx/profileinstaller/ProfileVerifier$Cache;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v8, v11}, Landroidx/profileinstaller/ProfileVerifier$Cache;->equals(Ljava/lang/Object;)Z
 
-    move-result v4
+    move-result v2
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
-    if-nez v4, :cond_d
+    if-nez v2, :cond_d
 
     .line 26
     :cond_c
     :try_start_5
-    invoke-virtual {v2, v7}, Landroidx/profileinstaller/ProfileVerifier$Cache;->writeOnFile(Ljava/io/File;)V
+    invoke-virtual {v11, v7}, Landroidx/profileinstaller/ProfileVerifier$Cache;->writeOnFile(Ljava/io/File;)V
     :try_end_5
     .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_1
     .catchall {:try_start_5 .. :try_end_5} :catchall_0
@@ -497,13 +495,13 @@
     goto :goto_5
 
     :catch_1
-    const/high16 v3, 0x30000
+    const/high16 v13, 0x30000
 
     .line 27
     :cond_d
     :goto_5
     :try_start_6
-    invoke-static {v3, v0, v6}, Landroidx/profileinstaller/ProfileVerifier;->setCompilationStatus(IZZ)Landroidx/profileinstaller/ProfileVerifier$CompilationStatus;
+    invoke-static {v13, v0, v6}, Landroidx/profileinstaller/ProfileVerifier;->setCompilationStatus(IZZ)Landroidx/profileinstaller/ProfileVerifier$CompilationStatus;
 
     move-result-object v0
 

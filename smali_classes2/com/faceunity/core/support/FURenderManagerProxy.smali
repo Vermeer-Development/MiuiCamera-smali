@@ -18,7 +18,7 @@
         "encryptInfo",
         "Lcom/faceunity/core/faceunity/FURenderManager$RegisterCallback;",
         "callback",
-        "Lkf/A;",
+        "Lnf/x;",
         "setup",
         "([B[BLcom/faceunity/core/faceunity/FURenderManager$RegisterCallback;)V",
         "Lcom/faceunity/core/faceunity/FURenderManager$RegisterDeviceCallback;",
@@ -129,7 +129,7 @@
 
     move-result v0
 
-    if-nez v0, :cond_3
+    if-nez v0, :cond_2
 
     if-nez p2, :cond_0
 
@@ -145,9 +145,9 @@
     move-result p1
 
     :goto_0
-    if-nez p1, :cond_3
+    if-nez p1, :cond_2
 
-    if-eqz p3, :cond_2
+    if-eqz p3, :cond_3
 
     invoke-virtual {p0}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
 
@@ -165,19 +165,18 @@
 
     invoke-interface {p3, p1, p0}, Lcom/faceunity/core/faceunity/FURenderManager$RegisterCallback;->onRegister(ILjava/lang/String;)V
 
-    :cond_2
     return-void
 
-    :cond_3
-    if-eqz p3, :cond_4
+    :cond_2
+    if-eqz p3, :cond_3
 
     const/4 p0, 0x0
 
-    const-string/jumbo p1, "success"
+    const-string p1, "success"
 
     invoke-interface {p3, p0, p1}, Lcom/faceunity/core/faceunity/FURenderManager$RegisterCallback;->onRegister(ILjava/lang/String;)V
 
-    :cond_4
+    :cond_3
     return-void
 .end method
 
@@ -198,7 +197,7 @@
 
     move-result-object p1
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     array-length p2, p1
 
@@ -223,28 +222,27 @@
     goto :goto_1
 
     :cond_1
-    if-eqz p3, :cond_2
+    if-eqz p3, :cond_4
 
-    const-string/jumbo p0, "success"
+    const-string p0, "success"
 
     invoke-interface {p3, v0, p0, p1}, Lcom/faceunity/core/faceunity/FURenderManager$RegisterDeviceCallback;->onRegister(ILjava/lang/String;[B)V
 
-    :cond_2
     return-void
 
-    :cond_3
+    :cond_2
     :goto_1
-    if-eqz p3, :cond_5
+    if-eqz p3, :cond_4
 
     invoke-virtual {p0}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
 
     move-result-object p0
 
-    if-eqz p0, :cond_4
+    if-eqz p0, :cond_3
 
     goto :goto_2
 
-    :cond_4
+    :cond_3
     const-string/jumbo p0, "unknown"
 
     :goto_2
@@ -254,7 +252,7 @@
 
     invoke-interface {p3, p2, p0, p1}, Lcom/faceunity/core/faceunity/FURenderManager$RegisterDeviceCallback;->onRegister(ILjava/lang/String;[B)V
 
-    :cond_5
+    :cond_4
     return-void
 .end method
 
@@ -275,15 +273,15 @@
 
     move-result v0
 
-    if-nez v0, :cond_2
+    if-nez v0, :cond_1
 
     invoke-virtual {p0, p1, p2}, Lcom/faceunity/core/support/FUSDKController;->setupWithDeviceId([BLjava/lang/String;)Z
 
     move-result p1
 
-    if-nez p1, :cond_2
+    if-nez p1, :cond_1
 
-    if-eqz p3, :cond_1
+    if-eqz p3, :cond_2
 
     invoke-virtual {p0}, Lcom/faceunity/core/support/FUSDKController;->callBackSystemError()Ljava/lang/String;
 
@@ -301,18 +299,17 @@
 
     invoke-interface {p3, p1, p0}, Lcom/faceunity/core/faceunity/FURenderManager$RegisterCallback;->onRegister(ILjava/lang/String;)V
 
-    :cond_1
     return-void
 
-    :cond_2
-    if-eqz p3, :cond_3
+    :cond_1
+    if-eqz p3, :cond_2
 
     const/4 p0, 0x0
 
-    const-string/jumbo p1, "success"
+    const-string p1, "success"
 
     invoke-interface {p3, p0, p1}, Lcom/faceunity/core/faceunity/FURenderManager$RegisterCallback;->onRegister(ILjava/lang/String;)V
 
-    :cond_3
+    :cond_2
     return-void
 .end method

@@ -24,11 +24,11 @@
         "currentData",
         "",
         "shouldMigrate",
-        "(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;",
+        "(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;",
         "migrate",
-        "Lkf/A;",
+        "Lnf/x;",
         "cleanUp",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "datastore-core_release"
     }
     k = 0x1
@@ -42,35 +42,35 @@
 
 
 # virtual methods
-.method public abstract cleanUp(Lof/e;)Ljava/lang/Object;
+.method public abstract cleanUp(Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 .end method
 
-.method public abstract migrate(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public abstract migrate(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 .end method
 
-.method public abstract shouldMigrate(Ljava/lang/Object;Lof/e;)Ljava/lang/Object;
+.method public abstract shouldMigrate(Ljava/lang/Object;Lrf/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Ljava/lang/Boolean;",
             ">;)",

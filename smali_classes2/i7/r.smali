@@ -1,50 +1,83 @@
-.class public final Li7/r;
-.super Lj7/Q;
+.class public abstract Li7/r;
+.super Li7/w;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Lj7/Q<",
-        "Ljava/lang/Object;",
-        ">;"
-    }
-.end annotation
-
-
-# instance fields
-.field public final c:Ljava/lang/String;
-
-
 # direct methods
-.method public constructor <init>(LT6/i;Ljava/lang/String;)V
+.method public constructor <init>()V
     .locals 0
 
-    const-class p1, Ljava/lang/Object;
-
-    invoke-direct {p0, p1}, Lj7/Q;-><init>(Ljava/lang/Class;)V
-
-    iput-object p2, p0, Li7/r;->c:Ljava/lang/String;
+    invoke-direct {p0}, Li7/b;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final f(Ljava/lang/Object;LJ6/f;LT6/C;)V
+.method public abstract C()Z
+.end method
+
+.method public abstract D()Z
+.end method
+
+.method public abstract E()I
+.end method
+
+.method public F()Z
     .locals 0
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/IOException;
-        }
-    .end annotation
-
-    iget-object p0, p0, Li7/r;->c:Ljava/lang/String;
-
-    invoke-virtual {p3, p0}, LT6/C;->i(Ljava/lang/String;)Ljava/lang/Object;
 
     const/4 p0, 0x0
 
-    throw p0
+    return p0
+.end method
+
+.method public abstract G()J
+.end method
+
+.method public final h()I
+    .locals 0
+
+    invoke-virtual {p0}, Li7/r;->E()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final i()I
+    .locals 0
+
+    invoke-virtual {p0}, Li7/r;->E()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final j()J
+    .locals 2
+
+    invoke-virtual {p0}, Li7/r;->G()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final k()J
+    .locals 2
+
+    invoke-virtual {p0}, Li7/r;->G()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public final u()Li7/m;
+    .locals 0
+
+    sget-object p0, Li7/m;->f:Li7/m;
+
+    return-object p0
 .end method

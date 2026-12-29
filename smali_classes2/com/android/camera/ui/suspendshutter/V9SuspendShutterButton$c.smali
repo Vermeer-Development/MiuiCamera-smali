@@ -1,5 +1,5 @@
 .class public final Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton$c;
-.super Lij/j;
+.super Lmj/j;
 .source "SourceFile"
 
 
@@ -24,7 +24,7 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton$c;->a:Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
 
-    invoke-direct {p0}, Lij/j;-><init>()V
+    invoke-direct {p0}, Lmj/j;-><init>()V
 
     return-void
 .end method
@@ -34,7 +34,7 @@
 .method public final getInterpolation(F)F
     .locals 3
 
-    invoke-super {p0, p1}, Lij/j;->getInterpolation(F)F
+    invoke-super {p0, p1}, Lmj/j;->getInterpolation(F)F
 
     move-result p1
 

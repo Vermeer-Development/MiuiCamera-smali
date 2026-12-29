@@ -16,9 +16,9 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lcom/faceunity/toolbox/async/FUAsyncTask<",
-        "Lzf/a<",
+        "LCf/a<",
         "+",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;",
         "Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;",
         ">;"
@@ -33,15 +33,15 @@
         "Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTask;",
         "Lcom/faceunity/toolbox/async/FUAsyncTask;",
         "Lkotlin/Function0;",
-        "Lkf/A;",
+        "Lnf/x;",
         "Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;",
         "unit",
         "callback",
         "<init>",
-        "(Lzf/a;Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;)V",
+        "(LCf/a;Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;)V",
         "params",
         "doInBackground",
-        "(Lzf/a;)Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;",
+        "(LCf/a;)Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;",
         "result",
         "onPostExecute",
         "(Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;)V",
@@ -64,13 +64,13 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/a;Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;)V
+.method public constructor <init>(LCf/a;Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;",
             "Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;",
             ")V"
@@ -94,13 +94,13 @@
 
 
 # virtual methods
-.method public doInBackground(Lzf/a;)Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;
+.method public doInBackground(LCf/a;)Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
-            "Lkf/A;",
+            "LCf/a<",
+            "Lnf/x;",
             ">;)",
             "Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;"
         }
@@ -111,7 +111,7 @@
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
     .line 3
     iget-object p0, p0, Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTask;->callback:Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;
@@ -123,9 +123,9 @@
     .locals 0
 
     .line 1
-    check-cast p1, Lzf/a;
+    check-cast p1, LCf/a;
 
-    invoke-virtual {p0, p1}, Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTask;->doInBackground(Lzf/a;)Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;
+    invoke-virtual {p0, p1}, Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTask;->doInBackground(LCf/a;)Lcom/faceunity/core/support/FUSchedulerManager$OrdinaryTaskCallback;
 
     move-result-object p0
 

@@ -56,7 +56,7 @@
 
     invoke-super {p0, p1}, Lcom/google/android/material/shape/MaterialShapeDrawable;->drawStrokeShape(Landroid/graphics/Canvas;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
@@ -73,6 +73,5 @@
 
     invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
 
-    :goto_0
     return-void
 .end method

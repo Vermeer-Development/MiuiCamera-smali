@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreviewItem;->Df(Z)V
+    value = Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreviewItem;->Ef(Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -62,7 +62,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreviewItem;->m1()V
+    invoke-virtual {v0}, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVPreviewItem;->X0()V
 
     :cond_0
     return-void

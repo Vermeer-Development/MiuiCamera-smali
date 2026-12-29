@@ -156,7 +156,7 @@
 
     sput-object v0, Lcom/google/common/cache/CacheBuilder;->NULL_STATS_COUNTER:Lcom/google/common/base/Supplier;
 
-    new-instance v0, Lcom/google/common/cache/CacheStats;
+    new-instance v1, Lcom/google/common/cache/CacheStats;
 
     const-wide/16 v10, 0x0
 
@@ -170,21 +170,19 @@
 
     const-wide/16 v8, 0x0
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v13}, Lcom/google/common/cache/CacheStats;-><init>(JJJJJJ)V
 
-    sput-object v0, Lcom/google/common/cache/CacheBuilder;->EMPTY_STATS:Lcom/google/common/cache/CacheStats;
+    sput-object v1, Lcom/google/common/cache/CacheBuilder;->EMPTY_STATS:Lcom/google/common/cache/CacheStats;
+
+    new-instance v0, Lcom/google/common/cache/a;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lcom/google/common/cache/CacheBuilder;->CACHE_STATS_COUNTER:Lcom/google/common/base/Supplier;
 
     new-instance v0, Lcom/google/common/cache/CacheBuilder$2;
 
     invoke-direct {v0}, Lcom/google/common/cache/CacheBuilder$2;-><init>()V
-
-    sput-object v0, Lcom/google/common/cache/CacheBuilder;->CACHE_STATS_COUNTER:Lcom/google/common/base/Supplier;
-
-    new-instance v0, Lcom/google/common/cache/CacheBuilder$3;
-
-    invoke-direct {v0}, Lcom/google/common/cache/CacheBuilder$3;-><init>()V
 
     sput-object v0, Lcom/google/common/cache/CacheBuilder;->NULL_TICKER:Lcom/google/common/base/Ticker;
 
@@ -235,6 +233,16 @@
     iput-object v0, p0, Lcom/google/common/cache/CacheBuilder;->statsCounterSupplier:Lcom/google/common/base/Supplier;
 
     return-void
+.end method
+
+.method public static synthetic a()Lcom/google/common/cache/AbstractCache$StatsCounter;
+    .locals 1
+
+    invoke-static {}, Lcom/google/common/cache/CacheBuilder;->lambda$static$0()Lcom/google/common/cache/AbstractCache$StatsCounter;
+
+    move-result-object v0
+
+    return-object v0
 .end method
 
 .method private checkNonLoadingCache()V
@@ -289,7 +297,7 @@
 
     invoke-static {v1, p0}, Lcom/google/common/base/Preconditions;->checkState(ZLjava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-boolean v0, p0, Lcom/google/common/cache/CacheBuilder;->strictParsing:Z
@@ -309,7 +317,7 @@
 
     invoke-static {v1, p0}, Lcom/google/common/base/Preconditions;->checkState(ZLjava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     iget-wide v0, p0, Lcom/google/common/cache/CacheBuilder;->maximumWeight:J
@@ -327,16 +335,12 @@
     invoke-virtual {p0, v0, v1}, Ljava/util/logging/Logger;->log(Ljava/util/logging/Level;Ljava/lang/String;)V
 
     :cond_4
-    :goto_0
     return-void
 .end method
 
 .method public static from(Lcom/google/common/cache/CacheBuilderSpec;)Lcom/google/common/cache/CacheBuilder;
     .locals 0
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
-    .end annotation
-
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -368,9 +372,6 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -395,11 +396,18 @@
     return-object p0
 .end method
 
+.method private static synthetic lambda$static$0()Lcom/google/common/cache/AbstractCache$StatsCounter;
+    .locals 1
+
+    new-instance v0, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;
+
+    invoke-direct {v0}, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;-><init>()V
+
+    return-object v0
+.end method
+
 .method public static newBuilder()Lcom/google/common/cache/CacheBuilder;
     .locals 1
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -421,9 +429,6 @@
 # virtual methods
 .method public build()Lcom/google/common/cache/Cache;
     .locals 1
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K1:TK;V1:TV;>()",
@@ -448,9 +453,6 @@
 
 .method public build(Lcom/google/common/cache/CacheLoader;)Lcom/google/common/cache/LoadingCache;
     .locals 1
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K1:TK;V1:TV;>(",
@@ -474,6 +476,9 @@
 
 .method public concurrencyLevel(I)Lcom/google/common/cache/CacheBuilder;
     .locals 5
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I)",
@@ -518,6 +523,9 @@
 
 .method public expireAfterAccess(JLjava/util/concurrent/TimeUnit;)Lcom/google/common/cache/CacheBuilder;
     .locals 6
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
@@ -576,6 +584,9 @@
 
 .method public expireAfterWrite(JLjava/util/concurrent/TimeUnit;)Lcom/google/common/cache/CacheBuilder;
     .locals 6
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
@@ -759,7 +770,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
     iget-object v0, p0, Lcom/google/common/cache/CacheBuilder;->weigher:Lcom/google/common/cache/Weigher;
@@ -768,16 +779,15 @@
 
     iget-wide v0, p0, Lcom/google/common/cache/CacheBuilder;->maximumSize:J
 
-    goto :goto_0
+    return-wide v0
 
     :cond_1
     iget-wide v0, p0, Lcom/google/common/cache/CacheBuilder;->maximumWeight:J
 
-    :goto_0
     return-wide v0
 
     :cond_2
-    :goto_1
+    :goto_0
     return-wide v2
 .end method
 
@@ -854,12 +864,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     sget-object p0, Lcom/google/common/cache/CacheBuilder;->NULL_TICKER:Lcom/google/common/base/Ticker;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -934,6 +943,9 @@
 
 .method public initialCapacity(I)Lcom/google/common/cache/CacheBuilder;
     .locals 5
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I)",
@@ -987,18 +999,20 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public keyEquivalence(Lcom/google/common/base/Equivalence;)Lcom/google/common/cache/CacheBuilder;
     .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -1044,6 +1058,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -1061,6 +1078,9 @@
 
 .method public maximumSize(J)Lcom/google/common/cache/CacheBuilder;
     .locals 8
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J)",
@@ -1150,6 +1170,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J)",
@@ -1220,6 +1243,9 @@
 
 .method public recordStats()Lcom/google/common/cache/CacheBuilder;
     .locals 1
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -1238,6 +1264,9 @@
 .method public refreshAfterWrite(JLjava/util/concurrent/TimeUnit;)Lcom/google/common/cache/CacheBuilder;
     .locals 6
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -1300,9 +1329,6 @@
 
 .method public removalListener(Lcom/google/common/cache/RemovalListener;)Lcom/google/common/cache/CacheBuilder;
     .locals 1
-    .annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<K1:TK;V1:TV;>(",
@@ -1340,6 +1366,9 @@
 
 .method public setKeyStrength(Lcom/google/common/cache/LocalCache$Strength;)Lcom/google/common/cache/CacheBuilder;
     .locals 3
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1379,6 +1408,9 @@
 
 .method public setValueStrength(Lcom/google/common/cache/LocalCache$Strength;)Lcom/google/common/cache/CacheBuilder;
     .locals 3
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1421,6 +1453,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -1440,6 +1475,9 @@
 
 .method public ticker(Lcom/google/common/base/Ticker;)Lcom/google/common/cache/CacheBuilder;
     .locals 1
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1476,7 +1514,7 @@
 .end method
 
 .method public toString()Ljava/lang/String;
-    .locals 8
+    .locals 7
 
     invoke-static {p0}, Lcom/google/common/base/MoreObjects;->toStringHelper(Ljava/lang/Object;)Lcom/google/common/base/MoreObjects$ToStringHelper;
 
@@ -1528,46 +1566,40 @@
     :cond_3
     iget-wide v1, p0, Lcom/google/common/cache/CacheBuilder;->expireAfterWriteNanos:J
 
-    cmp-long v5, v1, v3
+    cmp-long v1, v1, v3
 
-    const-string v6, "ns"
+    const-string v2, "ns"
 
-    const/16 v7, 0x16
+    if-eqz v1, :cond_4
 
-    if-eqz v5, :cond_4
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-direct {v5, v7}, Ljava/lang/StringBuilder;-><init>(I)V
+    iget-wide v5, p0, Lcom/google/common/cache/CacheBuilder;->expireAfterWriteNanos:J
 
-    invoke-virtual {v5, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v5, v6, v2, v1}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v1
 
-    const-string v2, "expireAfterWrite"
+    const-string v5, "expireAfterWrite"
 
-    invoke-virtual {v0, v2, v1}, Lcom/google/common/base/MoreObjects$ToStringHelper;->add(Ljava/lang/String;Ljava/lang/Object;)Lcom/google/common/base/MoreObjects$ToStringHelper;
+    invoke-virtual {v0, v5, v1}, Lcom/google/common/base/MoreObjects$ToStringHelper;->add(Ljava/lang/String;Ljava/lang/Object;)Lcom/google/common/base/MoreObjects$ToStringHelper;
 
     :cond_4
-    iget-wide v1, p0, Lcom/google/common/cache/CacheBuilder;->expireAfterAccessNanos:J
+    iget-wide v5, p0, Lcom/google/common/cache/CacheBuilder;->expireAfterAccessNanos:J
 
-    cmp-long v3, v1, v3
+    cmp-long v1, v5, v3
 
-    if-eqz v3, :cond_5
+    if-eqz v1, :cond_5
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-direct {v3, v7}, Ljava/lang/StringBuilder;-><init>(I)V
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v3, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    iget-wide v3, p0, Lcom/google/common/cache/CacheBuilder;->expireAfterAccessNanos:J
 
-    invoke-virtual {v3, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v3, v4, v2, v1}, LC/T1;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1632,7 +1664,7 @@
 
     if-eqz p0, :cond_a
 
-    const-string/jumbo p0, "removalListener"
+    const-string p0, "removalListener"
 
     invoke-virtual {v0, p0}, Lcom/google/common/base/MoreObjects$ToStringHelper;->addValue(Ljava/lang/Object;)Lcom/google/common/base/MoreObjects$ToStringHelper;
 
@@ -1647,6 +1679,9 @@
 .method public valueEquivalence(Lcom/google/common/base/Equivalence;)Lcom/google/common/cache/CacheBuilder;
     .locals 3
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -1692,6 +1727,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -1714,6 +1752,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -1734,6 +1775,9 @@
 .method public weigher(Lcom/google/common/cache/Weigher;)Lcom/google/common/cache/CacheBuilder;
     .locals 7
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
     .annotation system Ldalvik/annotation/Signature;
@@ -1779,7 +1823,7 @@
     move v1, v2
 
     :cond_1
-    const-string/jumbo v0, "weigher can not be combined with maximum size"
+    const-string/jumbo v0, "weigher can not be combined with maximum size (%s provided)"
 
     invoke-static {v1, v0, v3, v4}, Lcom/google/common/base/Preconditions;->checkState(ZLjava/lang/String;J)V
 

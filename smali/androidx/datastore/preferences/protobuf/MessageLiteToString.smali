@@ -106,13 +106,10 @@
 
     if-nez p0, :cond_1
 
-    goto :goto_0
+    return v1
 
     :cond_1
-    move v1, v2
-
-    :goto_0
-    return v1
+    return v2
 
     :cond_2
     instance-of v0, p0, Ljava/lang/Float;
@@ -131,13 +128,10 @@
 
     if-nez p0, :cond_3
 
-    goto :goto_1
+    return v1
 
     :cond_3
-    move v1, v2
-
-    :goto_1
-    return v1
+    return v2
 
     :cond_4
     instance-of v0, p0, Ljava/lang/Double;
@@ -160,13 +154,10 @@
 
     if-nez p0, :cond_5
 
-    goto :goto_2
+    return v1
 
     :cond_5
-    move v1, v2
-
-    :goto_2
-    return v1
+    return v2
 
     :cond_6
     instance-of v0, p0, Ljava/lang/String;
@@ -209,18 +200,15 @@
 
     if-ne p0, v0, :cond_9
 
-    goto :goto_3
+    return v1
 
     :cond_9
-    move v1, v2
-
-    :goto_3
-    return v1
+    return v2
 
     :cond_a
     instance-of v0, p0, Ljava/lang/Enum;
 
-    if-eqz v0, :cond_c
+    if-eqz v0, :cond_b
 
     check-cast p0, Ljava/lang/Enum;
 
@@ -230,15 +218,9 @@
 
     if-nez p0, :cond_b
 
-    goto :goto_4
-
-    :cond_b
-    move v1, v2
-
-    :goto_4
     return v1
 
-    :cond_c
+    :cond_b
     return v2
 .end method
 
@@ -317,7 +299,7 @@
 
     instance-of v0, p3, Ljava/util/List;
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     check-cast p3, Ljava/util/List;
 
@@ -330,7 +312,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     invoke-interface {p3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -341,12 +323,9 @@
     goto :goto_0
 
     :cond_0
-    return-void
-
-    :cond_1
     instance-of v0, p3, Ljava/util/Map;
 
-    if-eqz v0, :cond_3
+    if-eqz v0, :cond_2
 
     check-cast p3, Ljava/util/Map;
 
@@ -363,7 +342,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
     invoke-interface {p3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
@@ -375,10 +354,10 @@
 
     goto :goto_1
 
-    :cond_2
+    :cond_1
     return-void
 
-    :cond_3
+    :cond_2
     const/16 v0, 0xa
 
     invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
@@ -397,7 +376,7 @@
 
     const-string v1, ": \""
 
-    if-eqz p2, :cond_4
+    if-eqz p2, :cond_3
 
     invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -411,12 +390,12 @@
 
     invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    goto :goto_2
+    return-void
 
-    :cond_4
+    :cond_3
     instance-of p2, p3, Landroidx/datastore/preferences/protobuf/ByteString;
 
-    if-eqz p2, :cond_5
+    if-eqz p2, :cond_4
 
     invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -430,9 +409,9 @@
 
     invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    goto :goto_2
+    return-void
 
-    :cond_5
+    :cond_4
     instance-of p2, p3, Landroidx/datastore/preferences/protobuf/GeneratedMessageLite;
 
     const-string/jumbo v0, "}"
@@ -441,7 +420,7 @@
 
     const-string v2, " {"
 
-    if-eqz p2, :cond_6
+    if-eqz p2, :cond_5
 
     invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -457,12 +436,12 @@
 
     invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    goto :goto_2
+    return-void
 
-    :cond_6
+    :cond_5
     instance-of p2, p3, Ljava/util/Map$Entry;
 
-    if-eqz p2, :cond_7
+    if-eqz p2, :cond_6
 
     invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -492,16 +471,15 @@
 
     invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    goto :goto_2
+    return-void
 
-    :cond_7
+    :cond_6
     const-string p1, ": "
 
     invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {p0, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    :goto_2
     return-void
 .end method
 
@@ -526,7 +504,7 @@
 
     invoke-direct {v5}, Ljava/util/TreeMap;-><init>()V
 
-    invoke-virtual/range {p0 .. p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     move-result-object v6
 
@@ -739,7 +717,7 @@
 
     const/4 v7, 0x4
 
-    invoke-static {v7, v8, v9}, LA/T;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v7, v8, v9}, LM4/w;->f(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -810,7 +788,7 @@
 
     const/4 v14, 0x3
 
-    invoke-static {v14, v8, v9}, LA/T;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v14, v8, v9}, LM4/w;->f(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -989,7 +967,7 @@
 
     const-string v7, "]"
 
-    invoke-static {v5, v7, v6}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v5, v7, v6}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v5
 
@@ -1019,7 +997,7 @@
 
     const-string v0, "# "
 
-    invoke-static {v0, p1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 

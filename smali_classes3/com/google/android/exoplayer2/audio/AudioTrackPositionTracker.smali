@@ -189,12 +189,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -446,39 +445,42 @@
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->rejectTimestamp()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    invoke-direct {p0, v3, v4}, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->framesToDurationUs(J)J
-
-    move-result-wide v1
-
-    sub-long/2addr v1, p3
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->abs(J)J
-
-    move-result-wide v1
-
-    cmp-long v1, v1, v7
-
-    if-lez v1, :cond_2
-
-    iget-object v2, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->listener:Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker$Listener;
+    move-wide v9, v7
 
     move-wide v7, p1
 
+    move-wide p1, v9
+
     move-wide v9, p3
+
+    invoke-direct {p0, v3, v4}, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->framesToDurationUs(J)J
+
+    move-result-wide p3
+
+    sub-long/2addr p3, v9
+
+    invoke-static {p3, p4}, Ljava/lang/Math;->abs(J)J
+
+    move-result-wide p3
+
+    cmp-long p1, p3, p1
+
+    if-lez p1, :cond_2
+
+    iget-object v2, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->listener:Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker$Listener;
 
     invoke-interface/range {v2 .. v10}, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker$Listener;->onPositionFramesMismatch(JJJJ)V
 
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->rejectTimestamp()V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {v0}, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->acceptTimestamp()V
 
-    :goto_0
     return-void
 .end method
 
@@ -495,7 +497,7 @@
 
     if-nez v4, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-static {}, Ljava/lang/System;->nanoTime()J
@@ -575,6 +577,7 @@
 
     if-eqz v2, :cond_3
 
+    :goto_1
     return-void
 
     :cond_3
@@ -586,7 +589,7 @@
 .end method
 
 .method private maybeUpdateLatency(J)V
-    .locals 8
+    .locals 6
 
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->isOutputPcm:Z
 
@@ -606,16 +609,18 @@
 
     if-ltz v1, :cond_1
 
-    const/4 v1, 0x0
-
     :try_start_0
-    iget-object v2, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->audioTrack:Landroid/media/AudioTrack;
+    iget-object v1, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->audioTrack:Landroid/media/AudioTrack;
 
-    invoke-static {v2}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v2
+    move-result-object v1
 
-    invoke-virtual {v0, v2, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    const/4 v2, 0x0
+
+    new-array v2, v2, [Ljava/lang/Object;
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -631,44 +636,46 @@
 
     move-result v0
 
-    int-to-long v2, v0
+    int-to-long v0, v0
 
-    const-wide/16 v4, 0x3e8
+    const-wide/16 v2, 0x3e8
 
-    mul-long/2addr v2, v4
+    mul-long/2addr v0, v2
 
-    iget-wide v4, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->bufferSizeUs:J
+    iget-wide v2, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->bufferSizeUs:J
 
-    sub-long/2addr v2, v4
+    sub-long/2addr v0, v2
+
+    iput-wide v0, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->latencyUs:J
+
+    const-wide/16 v2, 0x0
+
+    invoke-static {v0, v1, v2, v3}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->latencyUs:J
+
+    const-wide/32 v4, 0x4c4b40
+
+    cmp-long v4, v0, v4
+
+    if-lez v4, :cond_0
+
+    iget-object v4, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->listener:Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker$Listener;
+
+    invoke-interface {v4, v0, v1}, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker$Listener;->onInvalidLatency(J)V
 
     iput-wide v2, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->latencyUs:J
-
-    const-wide/16 v4, 0x0
-
-    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->max(JJ)J
-
-    move-result-wide v2
-
-    iput-wide v2, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->latencyUs:J
-
-    const-wide/32 v6, 0x4c4b40
-
-    cmp-long v0, v2, v6
-
-    if-lez v0, :cond_0
-
-    iget-object v0, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->listener:Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker$Listener;
-
-    invoke-interface {v0, v2, v3}, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker$Listener;->onInvalidLatency(J)V
-
-    iput-wide v4, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->latencyUs:J
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     goto :goto_0
 
     :catch_0
-    iput-object v1, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->getLatencyMethod:Ljava/lang/reflect/Method;
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->getLatencyMethod:Ljava/lang/reflect/Method;
 
     :cond_0
     :goto_0
@@ -698,12 +705,11 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -778,7 +784,7 @@
 
     if-ne v1, v2, :cond_0
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->maybeSampleSyncParams()V
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->maybeSampleSyncParams()V
 
     :cond_0
     invoke-static {}, Ljava/lang/System;->nanoTime()J
@@ -832,7 +838,7 @@
 
     if-nez v5, :cond_2
 
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->getPlaybackHeadPositionUs()J
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/audio/AudioTrackPositionTracker;->getPlaybackHeadPositionUs()J
 
     move-result-wide v7
 
@@ -1007,13 +1013,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1038,12 +1043,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1080,12 +1084,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

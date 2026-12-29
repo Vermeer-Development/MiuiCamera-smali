@@ -15,7 +15,7 @@
         "()V",
         "Ljava/lang/Runnable;",
         "task",
-        "Lkf/A;",
+        "Lnf/x;",
         "execute",
         "(Ljava/lang/Runnable;)V",
         "Params",

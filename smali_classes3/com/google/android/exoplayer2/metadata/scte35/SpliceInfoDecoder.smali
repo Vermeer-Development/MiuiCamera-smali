@@ -233,7 +233,7 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/metadata/Metadata;-><init>([Lcom/google/android/exoplayer2/metadata/Metadata$Entry;)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_7
     new-instance p1, Lcom/google/android/exoplayer2/metadata/Metadata;
@@ -244,8 +244,5 @@
 
     invoke-direct {p1, p2}, Lcom/google/android/exoplayer2/metadata/Metadata;-><init>([Lcom/google/android/exoplayer2/metadata/Metadata$Entry;)V
 
-    move-object p0, p1
-
-    :goto_1
-    return-object p0
+    return-object p1
 .end method

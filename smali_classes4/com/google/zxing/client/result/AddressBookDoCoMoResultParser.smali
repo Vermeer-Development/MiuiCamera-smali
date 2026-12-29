@@ -176,9 +176,7 @@
     move-result-object v18
 
     .line 15
-    new-instance v0, Lcom/google/zxing/client/result/AddressBookParsedResult;
-
-    move-object v6, v0
+    new-instance v6, Lcom/google/zxing/client/result/AddressBookParsedResult;
 
     invoke-static {v1}, Lcom/google/zxing/client/result/ResultParser;->maybeWrap(Ljava/lang/String;)[Ljava/lang/String;
 
@@ -200,7 +198,7 @@
 
     invoke-direct/range {v6 .. v22}, Lcom/google/zxing/client/result/AddressBookParsedResult;-><init>([Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;[Ljava/lang/String;)V
 
-    return-object v0
+    return-object v6
 .end method
 
 .method public bridge synthetic parse(Lcom/google/zxing/Result;)Lcom/google/zxing/client/result/ParsedResult;

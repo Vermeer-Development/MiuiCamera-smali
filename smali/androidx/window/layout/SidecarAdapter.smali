@@ -306,13 +306,10 @@
 
     if-ne p1, p2, :cond_3
 
-    goto :goto_0
+    return v0
 
     :cond_3
-    move v0, p0
-
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method public final isEqualSidecarWindowLayoutInfo(Landroidx/window/sidecar/SidecarWindowLayoutInfo;Landroidx/window/sidecar/SidecarWindowLayoutInfo;)Z
@@ -370,7 +367,7 @@
     .line 7
     new-instance p0, Landroidx/window/layout/WindowLayoutInfo;
 
-    sget-object p1, Llf/v;->a:Llf/v;
+    sget-object p1, Lof/w;->a:Lof/w;
 
     invoke-direct {p0, p1}, Landroidx/window/layout/WindowLayoutInfo;-><init>(Ljava/util/List;)V
 
@@ -513,35 +510,35 @@
 
     move-result-object p0
 
-    const-string v0, "Type must be either TYPE_FOLD or TYPE_HINGE"
+    const-string p1, "Type must be either TYPE_FOLD or TYPE_HINGE"
 
-    sget-object v1, Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$1;->INSTANCE:Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$1;
+    sget-object v0, Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$1;->INSTANCE:Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$1;
 
-    invoke-virtual {p0, v0, v1}, Landroidx/window/core/SpecificationComputer;->require(Ljava/lang/String;Lzf/l;)Landroidx/window/core/SpecificationComputer;
-
-    move-result-object p0
-
-    const-string v0, "Feature bounds must not be 0"
-
-    sget-object v1, Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$2;->INSTANCE:Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$2;
-
-    invoke-virtual {p0, v0, v1}, Landroidx/window/core/SpecificationComputer;->require(Ljava/lang/String;Lzf/l;)Landroidx/window/core/SpecificationComputer;
+    invoke-virtual {p0, p1, v0}, Landroidx/window/core/SpecificationComputer;->require(Ljava/lang/String;LCf/l;)Landroidx/window/core/SpecificationComputer;
 
     move-result-object p0
 
-    const-string v0, "TYPE_FOLD must have 0 area"
+    const-string p1, "Feature bounds must not be 0"
 
-    sget-object v1, Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$3;->INSTANCE:Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$3;
+    sget-object v0, Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$2;->INSTANCE:Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$2;
 
-    invoke-virtual {p0, v0, v1}, Landroidx/window/core/SpecificationComputer;->require(Ljava/lang/String;Lzf/l;)Landroidx/window/core/SpecificationComputer;
+    invoke-virtual {p0, p1, v0}, Landroidx/window/core/SpecificationComputer;->require(Ljava/lang/String;LCf/l;)Landroidx/window/core/SpecificationComputer;
 
     move-result-object p0
 
-    const-string v0, "Feature be pinned to either left or top"
+    const-string p1, "TYPE_FOLD must have 0 area"
 
-    sget-object v1, Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$4;->INSTANCE:Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$4;
+    sget-object v0, Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$3;->INSTANCE:Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$3;
 
-    invoke-virtual {p0, v0, v1}, Landroidx/window/core/SpecificationComputer;->require(Ljava/lang/String;Lzf/l;)Landroidx/window/core/SpecificationComputer;
+    invoke-virtual {p0, p1, v0}, Landroidx/window/core/SpecificationComputer;->require(Ljava/lang/String;LCf/l;)Landroidx/window/core/SpecificationComputer;
+
+    move-result-object p0
+
+    const-string p1, "Feature be pinned to either left or top"
+
+    sget-object v0, Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$4;->INSTANCE:Landroidx/window/layout/SidecarAdapter$translate$checkedFeature$4;
+
+    invoke-virtual {p0, p1, v0}, Landroidx/window/core/SpecificationComputer;->require(Ljava/lang/String;LCf/l;)Landroidx/window/core/SpecificationComputer;
 
     move-result-object p0
 
@@ -551,26 +548,26 @@
 
     check-cast p0, Landroidx/window/sidecar/SidecarDisplayFeature;
 
-    const/4 v0, 0x0
+    const/4 p1, 0x0
 
     if-nez p0, :cond_0
 
-    return-object v0
+    return-object p1
 
     :cond_0
     invoke-virtual {p0}, Landroidx/window/sidecar/SidecarDisplayFeature;->getType()I
 
     move-result p0
 
-    const/4 v1, 0x2
+    const/4 v0, 0x2
 
-    const/4 v2, 0x1
+    const/4 v1, 0x1
 
-    if-eq p0, v2, :cond_2
+    if-eq p0, v1, :cond_2
 
-    if-eq p0, v1, :cond_1
+    if-eq p0, v0, :cond_1
 
-    return-object v0
+    return-object p1
 
     :cond_1
     sget-object p0, Landroidx/window/layout/HardwareFoldingFeature$Type;->Companion:Landroidx/window/layout/HardwareFoldingFeature$Type$Companion;
@@ -597,47 +594,49 @@
 
     if-eqz p2, :cond_5
 
-    if-eq p2, v2, :cond_5
-
-    if-eq p2, v1, :cond_4
-
-    const/4 v1, 0x3
-
-    if-eq p2, v1, :cond_3
-
-    const/4 v1, 0x4
-
     if-eq p2, v1, :cond_5
 
-    sget-object p2, Landroidx/window/layout/FoldingFeature$State;->FLAT:Landroidx/window/layout/FoldingFeature$State;
+    if-eq p2, v0, :cond_4
+
+    const/4 v0, 0x3
+
+    if-eq p2, v0, :cond_3
+
+    const/4 v0, 0x4
+
+    if-eq p2, v0, :cond_5
+
+    sget-object p1, Landroidx/window/layout/FoldingFeature$State;->FLAT:Landroidx/window/layout/FoldingFeature$State;
 
     goto :goto_1
 
     :cond_3
-    sget-object p2, Landroidx/window/layout/FoldingFeature$State;->FLAT:Landroidx/window/layout/FoldingFeature$State;
+    sget-object p1, Landroidx/window/layout/FoldingFeature$State;->FLAT:Landroidx/window/layout/FoldingFeature$State;
 
     goto :goto_1
 
     :cond_4
-    sget-object p2, Landroidx/window/layout/FoldingFeature$State;->HALF_OPENED:Landroidx/window/layout/FoldingFeature$State;
+    sget-object p1, Landroidx/window/layout/FoldingFeature$State;->HALF_OPENED:Landroidx/window/layout/FoldingFeature$State;
 
     :goto_1
-    new-instance v0, Landroidx/window/layout/HardwareFoldingFeature;
+    new-instance p2, Landroidx/window/layout/HardwareFoldingFeature;
 
-    new-instance v1, Landroidx/window/core/Bounds;
+    new-instance v0, Landroidx/window/core/Bounds;
 
-    invoke-virtual {p1}, Landroidx/window/sidecar/SidecarDisplayFeature;->getRect()Landroid/graphics/Rect;
+    invoke-virtual {v2}, Landroidx/window/sidecar/SidecarDisplayFeature;->getRect()Landroid/graphics/Rect;
 
-    move-result-object p1
+    move-result-object v1
 
     const-string v2, "feature.rect"
 
-    invoke-static {p1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {v1, p1}, Landroidx/window/core/Bounds;-><init>(Landroid/graphics/Rect;)V
+    invoke-direct {v0, v1}, Landroidx/window/core/Bounds;-><init>(Landroid/graphics/Rect;)V
 
-    invoke-direct {v0, v1, p0, p2}, Landroidx/window/layout/HardwareFoldingFeature;-><init>(Landroidx/window/core/Bounds;Landroidx/window/layout/HardwareFoldingFeature$Type;Landroidx/window/layout/FoldingFeature$State;)V
+    invoke-direct {p2, v0, p0, p1}, Landroidx/window/layout/HardwareFoldingFeature;-><init>(Landroidx/window/core/Bounds;Landroidx/window/layout/HardwareFoldingFeature$Type;Landroidx/window/layout/FoldingFeature$State;)V
+
+    return-object p2
 
     :cond_5
-    return-object v0
+    return-object p1
 .end method

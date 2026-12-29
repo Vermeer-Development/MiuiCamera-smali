@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LS3/c;
+.implements LU3/c;
 
 
 # annotations
@@ -23,7 +23,7 @@
 
 .field public c:Lcom/android/camera/fragment/FragmentPanelDemo$DemoAdapter;
 
-.field public d:LL2/h;
+.field public d:LAc/x;
 
 .field public e:I
 
@@ -37,7 +37,7 @@
     return-void
 .end method
 
-.method public static synthetic Df(Lcom/android/camera/fragment/FragmentPanelDemo;Lcom/android/camera/fragment/FragmentPanelDemo$a;)V
+.method public static synthetic Ef(Lcom/android/camera/fragment/FragmentPanelDemo;Lcom/android/camera/fragment/FragmentPanelDemo$a;)V
     .locals 2
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -65,7 +65,7 @@
 
 
 # virtual methods
-.method public final Ff(Ljava/util/ArrayList;II)V
+.method public final Gf(Ljava/util/ArrayList;II)V
     .locals 9
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -79,14 +79,14 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
     const-string/jumbo v1, "totalWidth : "
 
-    invoke-static {p2, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -379,13 +379,14 @@
     goto :goto_3
 
     :cond_7
+    :goto_4
     return-void
 .end method
 
-.method public final configFragmentData(LT/b;)V
+.method public final configFragmentData(LV/b;)V
     .locals 2
 
-    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LT/b;)V
+    invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->configFragmentData(LV/b;)V
 
     const/4 p0, 0x0
 
@@ -393,19 +394,19 @@
 
     const/4 v1, 0x4
 
-    invoke-virtual {p1, v1, v0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v1, v0}, LV/b;->a(I[I)V
 
     const/4 v0, 0x6
 
     new-array v1, p0, [I
 
-    invoke-virtual {p1, v0, v1}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, v1}, LV/b;->a(I[I)V
 
     const/4 v0, 0x2
 
     new-array p0, p0, [I
 
-    invoke-virtual {p1, v0, p0}, LT/b;->a(I[I)V
+    invoke-virtual {p1, v0, p0}, LV/b;->a(I[I)V
 
     return-void
 .end method
@@ -445,7 +446,7 @@
 
     invoke-super {p0, p1}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->initView(Landroid/view/View;)V
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -627,13 +628,13 @@
 
     move-result v2
 
-    invoke-virtual {p0, v0, v1, v2}, Lcom/android/camera/fragment/FragmentPanelDemo;->Ff(Ljava/util/ArrayList;II)V
+    invoke-virtual {p0, v0, v1, v2}, Lcom/android/camera/fragment/FragmentPanelDemo;->Gf(Ljava/util/ArrayList;II)V
 
-    new-instance v0, LL2/h;
+    new-instance v0, LAc/x;
 
-    invoke-direct {v0, p0}, LL2/h;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, p0}, LAc/x;-><init>(Ljava/lang/Object;)V
 
-    iput-object v0, p0, Lcom/android/camera/fragment/FragmentPanelDemo;->d:LL2/h;
+    iput-object v0, p0, Lcom/android/camera/fragment/FragmentPanelDemo;->d:LAc/x;
 
     new-instance v0, Lcom/android/camera/fragment/FragmentPanelDemo$DemoAdapter;
 
@@ -641,13 +642,13 @@
 
     iget-object v1, p0, Lcom/android/camera/fragment/FragmentPanelDemo;->b:Ljava/util/ArrayList;
 
-    iget-object v2, p0, Lcom/android/camera/fragment/FragmentPanelDemo;->d:LL2/h;
+    iget-object v2, p0, Lcom/android/camera/fragment/FragmentPanelDemo;->d:LAc/x;
 
     invoke-direct {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;-><init>()V
 
     iput-object v1, v0, Lcom/android/camera/fragment/FragmentPanelDemo$DemoAdapter;->a:Ljava/util/ArrayList;
 
-    iput-object v2, v0, Lcom/android/camera/fragment/FragmentPanelDemo$DemoAdapter;->b:LL2/h;
+    iput-object v2, v0, Lcom/android/camera/fragment/FragmentPanelDemo$DemoAdapter;->b:LAc/x;
 
     iput-object v0, p0, Lcom/android/camera/fragment/FragmentPanelDemo;->c:Lcom/android/camera/fragment/FragmentPanelDemo$DemoAdapter;
 
@@ -729,7 +730,7 @@
 
     move-result v0
 
-    invoke-virtual {p0, p1, p2, v0}, Lcom/android/camera/fragment/FragmentPanelDemo;->Ff(Ljava/util/ArrayList;II)V
+    invoke-virtual {p0, p1, p2, v0}, Lcom/android/camera/fragment/FragmentPanelDemo;->Gf(Ljava/util/ArrayList;II)V
 
     iget-object p0, p0, Lcom/android/camera/fragment/FragmentPanelDemo;->c:Lcom/android/camera/fragment/FragmentPanelDemo$DemoAdapter;
 
@@ -741,30 +742,30 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->register(LU3/f;)V
 
-    const-class v0, LS3/c;
+    const-class v0, LU3/c;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/BasePanelFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LS3/c;
+    const-class v0, LU3/c;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -788,7 +789,7 @@
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    invoke-static {}, Ls0/b;->z()I
+    invoke-static {}, Lu0/b;->z()I
 
     move-result p2
 

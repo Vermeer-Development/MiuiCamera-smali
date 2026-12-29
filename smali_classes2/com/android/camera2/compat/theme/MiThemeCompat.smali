@@ -43,11 +43,11 @@
 .method private static createImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
     .locals 3
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -63,7 +63,7 @@
 
     invoke-direct {v0}, Lcom/android/camera2/compat/theme/common/MiThemeCompatBaseImpl;-><init>()V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     :try_start_0
@@ -83,9 +83,7 @@
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_0
 
-    move-object v0, v1
-
-    goto :goto_0
+    return-object v1
 
     :catch_0
     move-exception v1
@@ -94,7 +92,6 @@
 
     invoke-static {v2, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-object v0
 .end method
 

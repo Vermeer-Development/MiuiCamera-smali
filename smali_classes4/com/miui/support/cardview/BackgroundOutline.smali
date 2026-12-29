@@ -40,14 +40,14 @@
     invoke-direct {p0}, Landroid/view/ViewOutlineProvider;-><init>()V
 
     .line 2
-    sget-object v0, LT8/b;->BackgroundOutline:[I
+    sget-object v0, LV8/b;->BackgroundOutline:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(I[I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
     .line 3
-    sget p2, LT8/b;->BackgroundOutline_android_alpha:I
+    sget p2, LV8/b;->BackgroundOutline_android_alpha:I
 
     const/high16 v0, 0x3f800000    # 1.0f
 

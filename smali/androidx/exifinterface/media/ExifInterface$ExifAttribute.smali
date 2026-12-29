@@ -1044,14 +1044,13 @@
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_0
+    return-object v4
 
     :catch_0
     move-exception p0
 
     invoke-static {v3, v2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_0
     return-object v4
 
     :pswitch_0
@@ -1060,7 +1059,7 @@
 
     new-array p1, p1, [D
 
-    :goto_1
+    :goto_0
     iget v6, p0, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->numberOfComponents:I
 
     if-ge v0, v6, :cond_0
@@ -1076,19 +1075,19 @@
 
     add-int/2addr v0, v1
 
-    goto :goto_1
+    goto :goto_0
 
     :catchall_0
     move-exception p0
 
     move-object v4, v5
 
-    goto/16 :goto_1b
+    goto/16 :goto_f
 
     :catch_1
     move-exception p0
 
-    goto/16 :goto_19
+    goto/16 :goto_d
 
     :cond_0
     :try_start_4
@@ -1096,14 +1095,13 @@
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_2
 
-    goto :goto_2
+    return-object p1
 
     :catch_2
     move-exception p0
 
     invoke-static {v3, v2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_2
     return-object p1
 
     :pswitch_1
@@ -1112,7 +1110,7 @@
 
     new-array p1, p1, [D
 
-    :goto_3
+    :goto_1
     iget v6, p0, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->numberOfComponents:I
 
     if-ge v0, v6, :cond_1
@@ -1130,7 +1128,7 @@
 
     add-int/2addr v0, v1
 
-    goto :goto_3
+    goto :goto_1
 
     :cond_1
     :try_start_6
@@ -1138,14 +1136,13 @@
     :try_end_6
     .catch Ljava/io/IOException; {:try_start_6 .. :try_end_6} :catch_3
 
-    goto :goto_4
+    return-object p1
 
     :catch_3
     move-exception p0
 
     invoke-static {v3, v2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_4
     return-object p1
 
     :pswitch_2
@@ -1154,7 +1151,7 @@
 
     new-array p1, p1, [Landroidx/exifinterface/media/ExifInterface$Rational;
 
-    :goto_5
+    :goto_2
     iget v6, p0, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->numberOfComponents:I
 
     if-ge v0, v6, :cond_2
@@ -1182,7 +1179,7 @@
 
     add-int/2addr v0, v1
 
-    goto :goto_5
+    goto :goto_2
 
     :cond_2
     :try_start_8
@@ -1190,14 +1187,13 @@
     :try_end_8
     .catch Ljava/io/IOException; {:try_start_8 .. :try_end_8} :catch_4
 
-    goto :goto_6
+    return-object p1
 
     :catch_4
     move-exception p0
 
     invoke-static {v3, v2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_6
     return-object p1
 
     :pswitch_3
@@ -1206,7 +1202,7 @@
 
     new-array p1, p1, [I
 
-    :goto_7
+    :goto_3
     iget v6, p0, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->numberOfComponents:I
 
     if-ge v0, v6, :cond_3
@@ -1222,7 +1218,7 @@
 
     add-int/2addr v0, v1
 
-    goto :goto_7
+    goto :goto_3
 
     :cond_3
     :try_start_a
@@ -1230,14 +1226,13 @@
     :try_end_a
     .catch Ljava/io/IOException; {:try_start_a .. :try_end_a} :catch_5
 
-    goto :goto_8
+    return-object p1
 
     :catch_5
     move-exception p0
 
     invoke-static {v3, v2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_8
     return-object p1
 
     :pswitch_4
@@ -1246,7 +1241,7 @@
 
     new-array p1, p1, [I
 
-    :goto_9
+    :goto_4
     iget v6, p0, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->numberOfComponents:I
 
     if-ge v0, v6, :cond_4
@@ -1262,7 +1257,7 @@
 
     add-int/2addr v0, v1
 
-    goto :goto_9
+    goto :goto_4
 
     :cond_4
     :try_start_c
@@ -1270,14 +1265,13 @@
     :try_end_c
     .catch Ljava/io/IOException; {:try_start_c .. :try_end_c} :catch_6
 
-    goto :goto_a
+    return-object p1
 
     :catch_6
     move-exception p0
 
     invoke-static {v3, v2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_a
     return-object p1
 
     :pswitch_5
@@ -1286,7 +1280,7 @@
 
     new-array p1, p1, [Landroidx/exifinterface/media/ExifInterface$Rational;
 
-    :goto_b
+    :goto_5
     iget v6, p0, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->numberOfComponents:I
 
     if-ge v0, v6, :cond_5
@@ -1310,7 +1304,7 @@
 
     add-int/2addr v0, v1
 
-    goto :goto_b
+    goto :goto_5
 
     :cond_5
     :try_start_e
@@ -1318,14 +1312,13 @@
     :try_end_e
     .catch Ljava/io/IOException; {:try_start_e .. :try_end_e} :catch_7
 
-    goto :goto_c
+    return-object p1
 
     :catch_7
     move-exception p0
 
     invoke-static {v3, v2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_c
     return-object p1
 
     :pswitch_6
@@ -1334,7 +1327,7 @@
 
     new-array p1, p1, [J
 
-    :goto_d
+    :goto_6
     iget v6, p0, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->numberOfComponents:I
 
     if-ge v0, v6, :cond_6
@@ -1350,7 +1343,7 @@
 
     add-int/2addr v0, v1
 
-    goto :goto_d
+    goto :goto_6
 
     :cond_6
     :try_start_10
@@ -1358,14 +1351,13 @@
     :try_end_10
     .catch Ljava/io/IOException; {:try_start_10 .. :try_end_10} :catch_8
 
-    goto :goto_e
+    return-object p1
 
     :catch_8
     move-exception p0
 
     invoke-static {v3, v2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_e
     return-object p1
 
     :pswitch_7
@@ -1374,7 +1366,7 @@
 
     new-array p1, p1, [I
 
-    :goto_f
+    :goto_7
     iget v6, p0, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->numberOfComponents:I
 
     if-ge v0, v6, :cond_7
@@ -1390,7 +1382,7 @@
 
     add-int/2addr v0, v1
 
-    goto :goto_f
+    goto :goto_7
 
     :cond_7
     :try_start_12
@@ -1398,14 +1390,13 @@
     :try_end_12
     .catch Ljava/io/IOException; {:try_start_12 .. :try_end_12} :catch_9
 
-    goto :goto_10
+    return-object p1
 
     :catch_9
     move-exception p0
 
     invoke-static {v3, v2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_10
     return-object p1
 
     :pswitch_8
@@ -1420,7 +1411,7 @@
 
     move p1, v0
 
-    :goto_11
+    :goto_8
     sget-object v6, Landroidx/exifinterface/media/ExifInterface;->EXIF_ASCII_PREFIX:[B
 
     array-length v7, v6
@@ -1435,23 +1426,23 @@
 
     if-eq v7, v6, :cond_8
 
-    goto :goto_12
+    goto :goto_9
 
     :cond_8
     add-int/2addr p1, v1
 
-    goto :goto_11
+    goto :goto_8
 
     :cond_9
     array-length v0, v6
 
     :cond_a
-    :goto_12
+    :goto_9
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    :goto_13
+    :goto_a
     iget v6, p0, Landroidx/exifinterface/media/ExifInterface$ExifAttribute;->numberOfComponents:I
 
     if-ge v0, v6, :cond_d
@@ -1462,7 +1453,7 @@
 
     if-nez v6, :cond_b
 
-    goto :goto_15
+    goto :goto_c
 
     :cond_b
     const/16 v7, 0x20
@@ -1473,20 +1464,20 @@
 
     invoke-virtual {p1, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    goto :goto_14
+    goto :goto_b
 
     :cond_c
     const/16 v6, 0x3f
 
     invoke-virtual {p1, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    :goto_14
+    :goto_b
     add-int/2addr v0, v1
 
-    goto :goto_13
+    goto :goto_a
 
     :cond_d
-    :goto_15
+    :goto_c
     invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
@@ -1499,14 +1490,13 @@
     :try_end_14
     .catch Ljava/io/IOException; {:try_start_14 .. :try_end_14} :catch_a
 
-    goto :goto_16
+    return-object p0
 
     :catch_a
     move-exception p1
 
     invoke-static {v3, v2, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_16
     return-object p0
 
     :pswitch_9
@@ -1543,14 +1533,13 @@
     :try_end_16
     .catch Ljava/io/IOException; {:try_start_16 .. :try_end_16} :catch_b
 
-    goto :goto_17
+    return-object p0
 
     :catch_b
     move-exception p1
 
     invoke-static {v3, v2, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_17
     return-object p0
 
     :cond_e
@@ -1569,27 +1558,26 @@
     :try_end_18
     .catch Ljava/io/IOException; {:try_start_18 .. :try_end_18} :catch_c
 
-    goto :goto_18
+    return-object p1
 
     :catch_c
     move-exception p0
 
     invoke-static {v3, v2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_18
     return-object p1
 
     :catchall_1
     move-exception p0
 
-    goto :goto_1b
+    goto :goto_f
 
     :catch_d
     move-exception p0
 
     move-object v5, v4
 
-    :goto_19
+    :goto_d
     :try_start_19
     const-string p1, "IOException occurred during reading a value"
 
@@ -1604,7 +1592,7 @@
     :try_end_1a
     .catch Ljava/io/IOException; {:try_start_1a .. :try_end_1a} :catch_e
 
-    goto :goto_1a
+    goto :goto_e
 
     :catch_e
     move-exception p0
@@ -1612,10 +1600,10 @@
     invoke-static {v3, v2, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :cond_f
-    :goto_1a
+    :goto_e
     return-object v4
 
-    :goto_1b
+    :goto_f
     if-eqz v4, :cond_10
 
     :try_start_1b
@@ -1623,7 +1611,7 @@
     :try_end_1b
     .catch Ljava/io/IOException; {:try_start_1b .. :try_end_1b} :catch_f
 
-    goto :goto_1c
+    goto :goto_10
 
     :catch_f
     move-exception p1
@@ -1631,7 +1619,7 @@
     invoke-static {v3, v2, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :cond_10
-    :goto_1c
+    :goto_10
     throw p0
 
     :pswitch_data_0
@@ -1694,7 +1682,7 @@
 
     const-string v1, ")"
 
-    invoke-static {v0, v1, p0}, Landroidx/appcompat/app/h;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LC/S1;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 

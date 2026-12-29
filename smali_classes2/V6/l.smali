@@ -1,111 +1,302 @@
-.class public final enum LV6/l;
-.super Ljava/lang/Enum;
+.class public abstract LV6/l;
+.super LV6/m$a;
 .source "SourceFile"
 
 # interfaces
-.implements LS6/h;
+.implements LL6/t;
+.implements Ljava/lang/Iterable;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Ljava/lang/Enum<",
+        "LV6/m$a;",
+        "LL6/t;",
+        "Ljava/lang/Iterable<",
         "LV6/l;",
-        ">;",
-        "LS6/h;"
+        ">;"
     }
 .end annotation
 
 
-# static fields
-.field public static final synthetic b:[LV6/l;
-
-
-# instance fields
-.field public final a:I
-
-
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, LV6/l;
-
-    invoke-direct {v0}, LV6/l;-><init>()V
-
-    filled-new-array {v0}, [LV6/l;
-
-    move-result-object v0
-
-    sput-object v0, LV6/l;->b:[LV6/l;
-
-    return-void
-.end method
-
 .method public constructor <init>()V
-    .locals 2
+    .locals 0
 
-    const-string v0, "BOGUS_FEATURE"
-
-    const/4 v1, 0x0
-
-    invoke-direct {p0, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
-
-    move-result v1
-
-    shl-int/2addr v0, v1
-
-    iput v0, p0, LV6/l;->a:I
+    invoke-direct {p0}, LV6/m$a;-><init>()V
 
     return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)LV6/l;
-    .locals 1
-
-    const-class v0, LV6/l;
-
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    move-result-object p0
-
-    check-cast p0, LV6/l;
-
-    return-object p0
-.end method
-
-.method public static values()[LV6/l;
-    .locals 1
-
-    sget-object v0, LV6/l;->b:[LV6/l;
-
-    invoke-virtual {v0}, [LV6/l;->clone()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, [LV6/l;
-
-    return-object v0
 .end method
 
 
 # virtual methods
-.method public final a()I
+.method public abstract A(Ljava/lang/String;)LV6/l;
+.end method
+
+.method public B()Ljava/lang/String;
     .locals 0
 
-    iget p0, p0, LV6/l;->a:I
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public h()I
+    .locals 0
+
+    invoke-virtual {p0}, LV6/l;->i()I
+
+    move-result p0
 
     return p0
 .end method
 
-.method public final b()Z
+.method public i()I
     .locals 0
 
     const/4 p0, 0x0
 
     return p0
+.end method
+
+.method public final iterator()Ljava/util/Iterator;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Iterator<",
+            "LV6/l;",
+            ">;"
+        }
+    .end annotation
+
+    invoke-virtual {p0}, LV6/l;->r()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public j()J
+    .locals 2
+
+    invoke-virtual {p0}, LV6/l;->k()J
+
+    move-result-wide v0
+
+    return-wide v0
+.end method
+
+.method public k()J
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+.end method
+
+.method public abstract l()Ljava/lang/String;
+.end method
+
+.method public m()Ljava/math/BigInteger;
+    .locals 0
+
+    sget-object p0, Ljava/math/BigInteger;->ZERO:Ljava/math/BigInteger;
+
+    return-object p0
+.end method
+
+.method public n()[B
+    .locals 0
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public o()Ljava/math/BigDecimal;
+    .locals 0
+
+    sget-object p0, Ljava/math/BigDecimal;->ZERO:Ljava/math/BigDecimal;
+
+    return-object p0
+.end method
+
+.method public abstract p()LV6/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "LV6/l;",
+            ">()TT;"
+        }
+    .end annotation
+.end method
+
+.method public q()D
+    .locals 2
+
+    const-wide/16 v0, 0x0
+
+    return-wide v0
+.end method
+
+.method public r()Ljava/util/Iterator;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Iterator<",
+            "LV6/l;",
+            ">;"
+        }
+    .end annotation
+
+    sget-object p0, Ln7/i;->c:Ljava/util/Iterator;
+
+    return-object p0
+.end method
+
+.method public s()Ljava/util/Iterator;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Iterator<",
+            "Ljava/util/Map$Entry<",
+            "Ljava/lang/String;",
+            "LV6/l;",
+            ">;>;"
+        }
+    .end annotation
+
+    sget-object p0, Ln7/i;->c:Ljava/util/Iterator;
+
+    return-object p0
+.end method
+
+.method public size()I
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public t(Ljava/lang/String;)LV6/l;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public abstract toString()Ljava/lang/String;
+.end method
+
+.method public abstract u()Li7/m;
+.end method
+
+.method public v(Ljava/lang/String;)Z
+    .locals 0
+
+    invoke-virtual {p0, p1}, LV6/l;->t(Ljava/lang/String;)LV6/l;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public w(Ljava/lang/String;)Z
+    .locals 0
+
+    invoke-virtual {p0, p1}, LV6/l;->t(Ljava/lang/String;)LV6/l;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {p0}, LV6/l;->u()Li7/m;
+
+    move-result-object p0
+
+    sget-object p1, Li7/m;->e:Li7/m;
+
+    if-ne p0, p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_1
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final x()Z
+    .locals 1
+
+    invoke-virtual {p0}, LV6/l;->u()Li7/m;
+
+    move-result-object p0
+
+    sget-object v0, Li7/m;->f:Li7/m;
+
+    if-ne p0, v0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final y()Z
+    .locals 1
+
+    invoke-virtual {p0}, LV6/l;->u()Li7/m;
+
+    move-result-object p0
+
+    sget-object v0, Li7/m;->i:Li7/m;
+
+    if-ne p0, v0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public z()Ljava/lang/Number;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
 .end method

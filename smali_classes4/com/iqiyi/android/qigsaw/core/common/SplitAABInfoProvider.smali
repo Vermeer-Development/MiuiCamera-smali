@@ -181,22 +181,21 @@
 
     if-eqz p0, :cond_0
 
-    iget-object v0, p0, Landroid/content/pm/PackageInfo;->splitNames:[Ljava/lang/String;
+    iget-object p0, p0, Landroid/content/pm/PackageInfo;->splitNames:[Ljava/lang/String;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-object p0
 
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_0
-    :goto_0
     return-object v0
 
-    :goto_1
+    :goto_0
     const-string v2, "App is not found in PackageManager"
 
     new-array v1, v1, [Ljava/lang/Object;

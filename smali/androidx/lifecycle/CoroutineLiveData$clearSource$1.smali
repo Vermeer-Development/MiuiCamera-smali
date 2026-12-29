@@ -1,11 +1,11 @@
 .class final Landroidx/lifecycle/CoroutineLiveData$clearSource$1;
-.super Lqf/c;
+.super Ltf/c;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/lifecycle/CoroutineLiveData;->clearSource$lifecycle_livedata_release(Lof/e;)Ljava/lang/Object;
+    value = Landroidx/lifecycle/CoroutineLiveData;->clearSource$lifecycle_livedata_release(Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -23,7 +23,7 @@
     xi = 0x30
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.lifecycle.CoroutineLiveData"
     f = "CoroutineLiveData.kt"
     l = {
@@ -51,14 +51,14 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/CoroutineLiveData;Lof/e;)V
+.method public constructor <init>(Landroidx/lifecycle/CoroutineLiveData;Lrf/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/lifecycle/CoroutineLiveData<",
             "TT;>;",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/lifecycle/CoroutineLiveData$clearSource$1;",
             ">;)V"
@@ -67,7 +67,7 @@
 
     iput-object p1, p0, Landroidx/lifecycle/CoroutineLiveData$clearSource$1;->this$0:Landroidx/lifecycle/CoroutineLiveData;
 
-    invoke-direct {p0, p2}, Lqf/c;-><init>(Lof/e;)V
+    invoke-direct {p0, p2}, Ltf/c;-><init>(Lrf/e;)V
 
     return-void
 .end method
@@ -89,7 +89,7 @@
 
     iget-object p1, p0, Landroidx/lifecycle/CoroutineLiveData$clearSource$1;->this$0:Landroidx/lifecycle/CoroutineLiveData;
 
-    invoke-virtual {p1, p0}, Landroidx/lifecycle/CoroutineLiveData;->clearSource$lifecycle_livedata_release(Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p1, p0}, Landroidx/lifecycle/CoroutineLiveData;->clearSource$lifecycle_livedata_release(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 

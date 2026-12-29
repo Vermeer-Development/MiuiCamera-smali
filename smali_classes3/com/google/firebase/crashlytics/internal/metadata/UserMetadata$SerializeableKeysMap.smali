@@ -110,9 +110,9 @@
 .method private scheduleSerializationTaskIfNeeded()V
     .locals 3
 
-    new-instance v0, Lcom/google/firebase/crashlytics/internal/metadata/a;
+    new-instance v0, Lcom/google/firebase/crashlytics/internal/metadata/b;
 
-    invoke-direct {v0, p0}, Lcom/google/firebase/crashlytics/internal/metadata/a;-><init>(Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata$SerializeableKeysMap;)V
+    invoke-direct {v0, p0}, Lcom/google/firebase/crashlytics/internal/metadata/b;-><init>(Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata$SerializeableKeysMap;)V
 
     iget-object v1, p0, Lcom/google/firebase/crashlytics/internal/metadata/UserMetadata$SerializeableKeysMap;->queuedSerializer:Ljava/util/concurrent/atomic/AtomicReference;
 
@@ -135,7 +135,7 @@
 
     invoke-virtual {p0, v0}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorker;->submit(Ljava/lang/Runnable;)Lcom/google/android/gms/tasks/Task;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
@@ -144,7 +144,6 @@
 
     if-eqz v2, :cond_0
 
-    :goto_0
     return-void
 .end method
 
@@ -280,11 +279,11 @@
 
     if-nez p1, :cond_0
 
+    const/4 p1, 0x0
+
     monitor-exit p0
 
-    const/4 p0, 0x0
-
-    return p0
+    return p1
 
     :catchall_0
     move-exception p1

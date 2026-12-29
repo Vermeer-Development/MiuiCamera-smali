@@ -253,9 +253,9 @@
 
 # virtual methods
 .method public build()Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;
+    new-instance v0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter$Builder;->context:Landroid/content/Context;
 
@@ -269,11 +269,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter;-><init>(Landroid/content/Context;Ljava/util/Map;ILcom/google/android/exoplayer2/util/Clock;ZLcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter$1;)V
 
-    return-object v7
+    return-object v0
 .end method
 
 .method public setClock(Lcom/google/android/exoplayer2/util/Clock;)Lcom/google/android/exoplayer2/upstream/DefaultBandwidthMeter$Builder;

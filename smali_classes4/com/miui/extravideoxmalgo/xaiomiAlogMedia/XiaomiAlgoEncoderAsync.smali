@@ -201,7 +201,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p1
@@ -210,7 +210,7 @@
     const-string p2, "mEncoder.mInitException\uff1a      "
 
     .line 23
-    invoke-static {p1, p2}, LA/Q;->i(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LB2/m;->f(Ljava/lang/Exception;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -224,7 +224,6 @@
     .line 25
     iput-object p1, p0, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/XiaomiAlgoEncoderAsync;->mInitException:Ljava/lang/Exception;
 
-    :goto_0
     return-void
 .end method
 
@@ -469,11 +468,11 @@
 
     iget-object v0, p0, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/XiaomiAlgoEncoderAsync;->mHandler:Landroid/os/Handler;
 
-    new-instance v1, LA/o1;
+    new-instance v1, LC/w1;
 
-    const/16 v2, 0x1c
+    const/16 v2, 0x1d
 
-    invoke-direct {v1, p0, v2}, LA/o1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/w1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -497,7 +496,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/XiaomiAlgoEncoderAsync;->mListener:Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/XiaomiAlgoEncoderAsync$EncodeUpdateListener;
@@ -507,6 +506,5 @@
     invoke-interface {p0, v0}, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/XiaomiAlgoEncoderAsync$EncodeUpdateListener;->onEncodeEnd(Z)V
 
     :cond_2
-    :goto_0
     return-void
 .end method

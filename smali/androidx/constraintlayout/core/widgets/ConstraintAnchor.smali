@@ -627,7 +627,9 @@
 
     if-lez p0, :cond_1
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_1
     return v0
@@ -650,12 +652,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -835,7 +836,7 @@
     goto :goto_0
 
     :cond_1
-    move v1, v2
+    return v2
 
     :cond_2
     :goto_0
@@ -857,7 +858,7 @@
     goto :goto_1
 
     :cond_3
-    move v1, v2
+    return v2
 
     :cond_4
     :goto_1
@@ -868,13 +869,12 @@
 
     if-eq p1, p0, :cond_5
 
-    goto :goto_2
+    return v1
 
     :cond_5
-    move v1, v2
+    return v2
 
-    :goto_2
-    return v1
+    nop
 
     :pswitch_data_0
     .packed-switch 0x1
@@ -1013,17 +1013,20 @@
 
     if-eqz p1, :cond_a
 
-    if-nez p0, :cond_8
+    if-nez p0, :cond_9
 
     sget-object p0, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->CENTER_Y:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
 
-    if-ne v1, p0, :cond_9
+    if-ne v1, p0, :cond_8
+
+    goto :goto_3
 
     :cond_8
-    move v0, v3
+    return v0
 
     :cond_9
-    move p0, v0
+    :goto_3
+    return v3
 
     :cond_a
     return p0
@@ -1037,18 +1040,18 @@
 
     if-ne v1, p0, :cond_b
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_b
     move p0, v0
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_c
-    :goto_3
+    :goto_4
     move p0, v3
 
-    :goto_4
+    :goto_5
     invoke-virtual {p1}, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->getOwner()Landroidx/constraintlayout/core/widgets/ConstraintWidget;
 
     move-result-object p1
@@ -1057,17 +1060,20 @@
 
     if-eqz p1, :cond_f
 
-    if-nez p0, :cond_d
+    if-nez p0, :cond_e
 
     sget-object p0, Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;->CENTER_X:Landroidx/constraintlayout/core/widgets/ConstraintAnchor$Type;
 
-    if-ne v1, p0, :cond_e
+    if-ne v1, p0, :cond_d
+
+    goto :goto_6
 
     :cond_d
-    move v0, v3
+    return v0
 
     :cond_e
-    move p0, v0
+    :goto_6
+    return v3
 
     :cond_f
     return p0
@@ -1085,7 +1091,7 @@
 
     if-eq v1, p0, :cond_10
 
-    move v0, v3
+    return v3
 
     :cond_10
     return v0
@@ -1235,12 +1241,11 @@
 
     iput-object p1, p0, Landroidx/constraintlayout/core/widgets/ConstraintAnchor;->mSolverVariable:Landroidx/constraintlayout/core/SolverVariable;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroidx/constraintlayout/core/SolverVariable;->reset()V
 
-    :goto_0
     return-void
 .end method
 

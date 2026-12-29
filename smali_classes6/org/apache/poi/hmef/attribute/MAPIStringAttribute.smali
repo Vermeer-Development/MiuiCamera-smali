@@ -87,7 +87,7 @@
 
     const/4 p3, 0x0
 
-    invoke-static {p2, p3, p1}, LA/T;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p1}, LM4/w;->f(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -101,7 +101,7 @@
 
     const-string p1, "Not a string type "
 
-    invoke-static {p2, p1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

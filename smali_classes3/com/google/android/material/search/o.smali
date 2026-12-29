@@ -28,7 +28,7 @@
 
     iget-object p0, p0, Lcom/google/android/material/search/o;->a:Lcom/google/android/material/search/SearchViewAnimationHelper;
 
-    invoke-static {p0}, Lcom/google/android/material/search/SearchViewAnimationHelper;->a(Lcom/google/android/material/search/SearchViewAnimationHelper;)V
+    invoke-static {p0}, Lcom/google/android/material/search/SearchViewAnimationHelper;->d(Lcom/google/android/material/search/SearchViewAnimationHelper;)V
 
     return-void
 .end method

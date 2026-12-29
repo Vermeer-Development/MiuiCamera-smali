@@ -24,7 +24,7 @@
         "<init>",
         "()V",
         "input",
-        "Lkf/A;",
+        "Lnf/x;",
         "launch",
         "(Ljava/lang/Object;)V",
         "Landroidx/core/app/ActivityOptionsCompat;",

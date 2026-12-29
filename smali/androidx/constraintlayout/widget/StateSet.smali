@@ -174,17 +174,7 @@
 
     if-eqz v0, :cond_8
 
-    return-void
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_5
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_6
+    goto/16 :goto_5
 
     :cond_3
     invoke-interface {p2}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
@@ -296,17 +286,23 @@
 
     goto :goto_1
 
-    :goto_5
+    :catch_0
+    move-exception p0
+
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    goto :goto_7
+    goto :goto_5
 
-    :goto_6
+    :catch_1
+    move-exception p0
+
     invoke-virtual {p0}, Lorg/xmlpull/v1/XmlPullParserException;->printStackTrace()V
 
     :cond_9
-    :goto_7
+    :goto_5
     return-void
+
+    nop
 
     :sswitch_data_0
     .sparse-switch
@@ -380,7 +376,7 @@
 
     if-ne p1, v0, :cond_3
 
-    return p1
+    goto :goto_2
 
     :cond_3
     move-object v0, v1
@@ -405,7 +401,7 @@
 
     if-ne p2, p1, :cond_7
 
-    return p1
+    goto :goto_2
 
     :cond_7
     iget-object p2, p0, Landroidx/constraintlayout/widget/StateSet$State;->mVariants:Ljava/util/ArrayList;
@@ -431,6 +427,7 @@
 
     if-ne p1, p3, :cond_8
 
+    :goto_2
     return p1
 
     :cond_9
@@ -593,7 +590,7 @@
 
     if-eqz p0, :cond_2
 
-    return p1
+    goto :goto_1
 
     :cond_2
     invoke-virtual {p2, p3, p4}, Landroidx/constraintlayout/widget/StateSet$State;->findMatch(FF)I
@@ -602,6 +599,7 @@
 
     if-ne p1, p0, :cond_3
 
+    :goto_1
     return p1
 
     :cond_3
@@ -609,7 +607,7 @@
 
     iget p0, p2, Landroidx/constraintlayout/widget/StateSet$State;->mConstraintID:I
 
-    goto :goto_1
+    return p0
 
     :cond_4
     iget-object p1, p2, Landroidx/constraintlayout/widget/StateSet$State;->mVariants:Ljava/util/ArrayList;
@@ -622,7 +620,6 @@
 
     iget p0, p0, Landroidx/constraintlayout/widget/StateSet$Variant;->mConstraintID:I
 
-    :goto_1
     return p0
 
     :cond_5
@@ -647,7 +644,7 @@
 
     iget p0, p0, Landroidx/constraintlayout/widget/StateSet$State;->mConstraintID:I
 
-    goto :goto_2
+    return p0
 
     :cond_7
     iget-object p0, p0, Landroidx/constraintlayout/widget/StateSet$State;->mVariants:Ljava/util/ArrayList;
@@ -660,6 +657,5 @@
 
     iget p0, p0, Landroidx/constraintlayout/widget/StateSet$Variant;->mConstraintID:I
 
-    :goto_2
     return p0
 .end method

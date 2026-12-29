@@ -14,12 +14,12 @@
 
 
 # virtual methods
-.method public final Df()V
+.method public final Ef()V
     .locals 6
 
-    invoke-super {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->Df()V
+    invoke-super {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->Ef()V
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
@@ -27,7 +27,7 @@
 
     const/4 v2, 0x0
 
-    invoke-virtual {v0, v1, v2}, Lea/a;->i(Ljava/lang/String;I)I
+    invoke-virtual {v0, v1, v2}, Lga/a;->i(Ljava/lang/String;I)I
 
     move-result v0
 
@@ -126,14 +126,12 @@
     return p0
 .end method
 
-.method public final gh()Landroid/widget/AdapterView$OnItemClickListener;
-    .locals 2
+.method public final oh()Landroid/widget/AdapterView$OnItemClickListener;
+    .locals 1
 
-    new-instance v0, LI2/z;
+    new-instance v0, Lcom/android/camera/fragment/beauty/M;
 
-    const/4 v1, 0x1
-
-    invoke-direct {v0, p0, v1}, LI2/z;-><init>(Landroidx/fragment/app/Fragment;I)V
+    invoke-direct {v0, p0}, Lcom/android/camera/fragment/beauty/M;-><init>(Lcom/android/camera/fragment/beauty/VideoBokehColorRetentionFragment;)V
 
     return-object v0
 .end method
@@ -162,7 +160,7 @@
 .method public final onViewCreatedAndVisibleToUser(Z)V
     .locals 6
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
@@ -170,7 +168,7 @@
 
     const/4 v2, 0x0
 
-    invoke-virtual {v0, v1, v2}, Lea/a;->i(Ljava/lang/String;I)I
+    invoke-virtual {v0, v1, v2}, Lga/a;->i(Ljava/lang/String;I)I
 
     move-result v0
 

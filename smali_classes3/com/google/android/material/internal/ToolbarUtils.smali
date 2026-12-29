@@ -360,7 +360,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Lcom/google/android/material/internal/ToolbarUtils;->VIEW_TOP_COMPARATOR:Ljava/util/Comparator;
@@ -371,7 +371,6 @@
 
     check-cast p0, Landroid/widget/TextView;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -462,7 +461,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Lcom/google/android/material/internal/ToolbarUtils;->VIEW_TOP_COMPARATOR:Ljava/util/Comparator;
@@ -473,6 +472,5 @@
 
     check-cast p0, Landroid/widget/TextView;
 
-    :goto_0
     return-object p0
 .end method

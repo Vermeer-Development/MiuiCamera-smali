@@ -516,7 +516,7 @@
 
     invoke-static {p0, p1, v0, v1, v2}, Landroidx/core/view/ViewCompat;->setPaddingRelative(Landroid/view/View;IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/android/material/button/MaterialButtonHelper;->getMaterialShapeDrawable()Lcom/google/android/material/shape/MaterialShapeDrawable;
@@ -558,7 +558,6 @@
     invoke-interface {p0, p1}, Lcom/google/android/material/shape/Shapeable;->setShapeAppearanceModel(Lcom/google/android/material/shape/ShapeAppearanceModel;)V
 
     :cond_3
-    :goto_0
     return-void
 .end method
 
@@ -614,11 +613,11 @@
 .end method
 
 .method private wrapDrawableWithInset(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/InsetDrawable;
-    .locals 7
+    .locals 6
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v6, Landroid/graphics/drawable/InsetDrawable;
+    new-instance v0, Landroid/graphics/drawable/InsetDrawable;
 
     iget v2, p0, Lcom/google/android/material/button/MaterialButtonHelper;->insetLeft:I
 
@@ -628,13 +627,11 @@
 
     iget v5, p0, Lcom/google/android/material/button/MaterialButtonHelper;->insetBottom:I
 
-    move-object v0, v6
-
     move-object v1, p1
 
     invoke-direct/range {v0 .. v5}, Landroid/graphics/drawable/InsetDrawable;-><init>(Landroid/graphics/drawable/Drawable;IIII)V
 
-    return-object v6
+    return-object v0
 .end method
 
 
@@ -1087,13 +1084,19 @@
 
     iget-boolean v0, p0, Lcom/google/android/material/button/MaterialButtonHelper;->cornerRadiusSet:Z
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     iget v0, p0, Lcom/google/android/material/button/MaterialButtonHelper;->cornerRadius:I
 
-    if-eq v0, p1, :cond_1
+    if-eq v0, p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iput p1, p0, Lcom/google/android/material/button/MaterialButtonHelper;->cornerRadius:I
 
     const/4 v0, 0x1
@@ -1110,7 +1113,6 @@
 
     invoke-virtual {p0, p1}, Lcom/google/android/material/button/MaterialButtonHelper;->setShapeAppearanceModel(Lcom/google/android/material/shape/ShapeAppearanceModel;)V
 
-    :cond_1
     return-void
 .end method
 
@@ -1183,7 +1185,7 @@
 
     invoke-virtual {p0, p1}, Landroid/graphics/drawable/RippleDrawable;->setColor(Landroid/content/res/ColorStateList;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-nez v0, :cond_1
@@ -1213,7 +1215,6 @@
     invoke-virtual {p0, p1}, Lcom/google/android/material/ripple/RippleDrawableCompat;->setTintList(Landroid/content/res/ColorStateList;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

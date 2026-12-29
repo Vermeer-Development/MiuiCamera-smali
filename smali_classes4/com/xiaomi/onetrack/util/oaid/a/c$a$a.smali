@@ -99,15 +99,17 @@
     return v1
 
     :cond_1
-    const/4 v2, 0x2
+    move-object v2, p0
 
-    if-eq p1, v2, :cond_3
+    const/4 p0, 0x2
 
-    const v2, 0x5f4e5446
+    if-eq p1, p0, :cond_3
 
-    if-eq p1, v2, :cond_2
+    const p0, 0x5f4e5446
 
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    if-eq p1, p0, :cond_2
+
+    invoke-super {v2, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
 
     move-result p0
 
@@ -123,29 +125,29 @@
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result p1
+    move-result p0
 
     invoke-virtual {p2}, Landroid/os/Parcel;->readInt()I
 
-    move-result p4
+    move-result p1
 
-    if-eqz p4, :cond_4
+    if-eqz p1, :cond_4
 
-    sget-object p4, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
+    sget-object p1, Landroid/os/Bundle;->CREATOR:Landroid/os/Parcelable$Creator;
 
-    invoke-interface {p4, p2}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+    invoke-interface {p1, p2}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
 
-    move-result-object p2
+    move-result-object p1
 
-    check-cast p2, Landroid/os/Bundle;
+    check-cast p1, Landroid/os/Bundle;
 
     goto :goto_1
 
     :cond_4
-    const/4 p2, 0x0
+    const/4 p1, 0x0
 
     :goto_1
-    invoke-interface {p0, p1, p2}, Lcom/xiaomi/onetrack/util/oaid/a/c$a;->a(ILandroid/os/Bundle;)V
+    invoke-interface {v2, p0, p1}, Lcom/xiaomi/onetrack/util/oaid/a/c$a;->a(ILandroid/os/Bundle;)V
 
     invoke-virtual {p3}, Landroid/os/Parcel;->writeNoException()V
 

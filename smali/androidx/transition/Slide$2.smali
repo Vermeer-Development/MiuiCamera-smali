@@ -50,7 +50,7 @@
 
     add-float/2addr p0, p1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p2}, Landroid/view/View;->getTranslationX()F
@@ -65,6 +65,5 @@
 
     sub-float/2addr p0, p1
 
-    :goto_0
     return p0
 .end method

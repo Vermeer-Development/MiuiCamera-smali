@@ -81,7 +81,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {p1, v0, v1}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, v0, v1}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -95,7 +95,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p1, v3, v0, v1, v2}, LQg/p;->P(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
+    invoke-static {p1, v3, v0, v1, v2}, LTg/p;->E(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
 
     move-result v0
 
@@ -104,7 +104,7 @@
     :cond_0
     const-string v0, "**."
 
-    invoke-static {p1, v0, v1}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, v0, v1}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -112,7 +112,7 @@
 
     const/4 v0, 0x2
 
-    invoke-static {p1, v3, v0, v1, v2}, LQg/p;->P(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
+    invoke-static {p1, v3, v0, v1, v2}, LTg/p;->E(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
 
     move-result v0
 
@@ -121,7 +121,7 @@
     :cond_1
     const/4 v0, 0x6
 
-    invoke-static {p1, v3, v1, v1, v0}, LQg/p;->P(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
+    invoke-static {p1, v3, v1, v1, v0}, LTg/p;->E(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
 
     move-result v0
 
@@ -136,19 +136,19 @@
 
     iput-object v0, p0, Lokhttp3/CertificatePinner$Pin;->pattern:Ljava/lang/String;
 
-    const-string/jumbo p1, "sha1/"
+    const-string p1, "sha1/"
 
-    invoke-static {p2, p1, v1}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p2, p1, v1}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result p1
 
     const-string v0, "Invalid pin hash: "
 
-    const-string/jumbo v2, "this as java.lang.String).substring(startIndex)"
+    const-string v2, "this as java.lang.String).substring(startIndex)"
 
     if-eqz p1, :cond_4
 
-    const-string/jumbo p1, "sha1"
+    const-string p1, "sha1"
 
     iput-object p1, p0, Lokhttp3/CertificatePinner$Pin;->hashAlgorithm:Ljava/lang/String;
 
@@ -170,7 +170,7 @@
 
     iput-object p1, p0, Lokhttp3/CertificatePinner$Pin;->hash:Lokio/ByteString;
 
-    goto :goto_0
+    return-void
 
     :cond_3
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -184,15 +184,15 @@
     throw p0
 
     :cond_4
-    const-string/jumbo p1, "sha256/"
+    const-string p1, "sha256/"
 
-    invoke-static {p2, p1, v1}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p2, p1, v1}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result p1
 
     if-eqz p1, :cond_6
 
-    const-string/jumbo p1, "sha256"
+    const-string p1, "sha256"
 
     iput-object p1, p0, Lokhttp3/CertificatePinner$Pin;->hashAlgorithm:Ljava/lang/String;
 
@@ -214,7 +214,6 @@
 
     iput-object p1, p0, Lokhttp3/CertificatePinner$Pin;->hash:Lokio/ByteString;
 
-    :goto_0
     return-void
 
     :cond_5
@@ -376,7 +375,7 @@
 
     iget-object v2, p0, Lokhttp3/CertificatePinner$Pin;->hashAlgorithm:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Q;->a(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LL0/a;->b(IILjava/lang/String;)I
 
     move-result v0
 
@@ -400,7 +399,7 @@
 
     iget-object v0, p0, Lokhttp3/CertificatePinner$Pin;->hashAlgorithm:Ljava/lang/String;
 
-    const-string/jumbo v1, "sha256"
+    const-string v1, "sha256"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -420,10 +419,10 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
-    const-string/jumbo v1, "sha1"
+    const-string v1, "sha1"
 
     invoke-static {v0, v1}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -443,12 +442,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -465,7 +463,7 @@
 
     const/4 v2, 0x0
 
-    invoke-static {v0, v1, v2}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v0, v1, v2}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -473,7 +471,7 @@
 
     const/4 v3, 0x1
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     iget-object v0, p0, Lokhttp3/CertificatePinner$Pin;->pattern:Ljava/lang/String;
 
@@ -503,58 +501,56 @@
 
     move-object v6, p1
 
-    invoke-static/range {v4 .. v9}, LQg/l;->D(IILjava/lang/String;Ljava/lang/String;ZI)Z
+    invoke-static/range {v4 .. v9}, LTg/l;->s(IILjava/lang/String;Ljava/lang/String;ZI)Z
 
     move-result p0
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_2
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     sub-int/2addr v0, v3
 
-    invoke-virtual {p1, v0}, Ljava/lang/String;->charAt(I)C
+    invoke-virtual {v6, v0}, Ljava/lang/String;->charAt(I)C
 
     move-result p0
 
-    if-ne p0, v1, :cond_3
+    if-ne p0, v1, :cond_2
+
+    goto :goto_0
 
     :cond_0
-    :goto_0
-    move v2, v3
+    move-object v6, p1
 
-    goto :goto_1
+    iget-object p1, p0, Lokhttp3/CertificatePinner$Pin;->pattern:Ljava/lang/String;
 
-    :cond_1
-    iget-object v0, p0, Lokhttp3/CertificatePinner$Pin;->pattern:Ljava/lang/String;
+    const-string v0, "*."
 
-    const-string v4, "*."
+    invoke-static {p1, v0, v2}, LTg/l;->x(Ljava/lang/String;Ljava/lang/String;Z)Z
 
-    invoke-static {v0, v4, v2}, LQg/l;->I(Ljava/lang/String;Ljava/lang/String;Z)Z
+    move-result p1
 
-    move-result v0
+    if-eqz p1, :cond_3
 
-    if-eqz v0, :cond_2
-
-    iget-object v0, p0, Lokhttp3/CertificatePinner$Pin;->pattern:Ljava/lang/String;
-
-    invoke-virtual {v0}, Ljava/lang/String;->length()I
-
-    move-result v0
-
-    add-int/lit8 v9, v0, -0x1
+    iget-object p1, p0, Lokhttp3/CertificatePinner$Pin;->pattern:Ljava/lang/String;
 
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
+    move-result p1
+
+    add-int/lit8 v9, p1, -0x1
+
+    invoke-virtual {v6}, Ljava/lang/String;->length()I
+
+    move-result p1
+
+    sub-int/2addr p1, v9
+
+    invoke-virtual {v6}, Ljava/lang/String;->length()I
+
     move-result v0
 
-    sub-int/2addr v0, v9
-
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
-
-    move-result v4
-
-    sub-int/2addr v4, v9
+    sub-int v4, v0, v9
 
     iget-object v7, p0, Lokhttp3/CertificatePinner$Pin;->pattern:Ljava/lang/String;
 
@@ -562,38 +558,39 @@
 
     const/4 v5, 0x1
 
-    move-object v6, p1
-
-    invoke-static/range {v4 .. v9}, LQg/l;->D(IILjava/lang/String;Ljava/lang/String;ZI)Z
+    invoke-static/range {v4 .. v9}, LTg/l;->s(IILjava/lang/String;Ljava/lang/String;ZI)Z
 
     move-result p0
 
-    if-eqz p0, :cond_3
+    if-eqz p0, :cond_2
 
-    sub-int/2addr v0, v3
+    sub-int/2addr p1, v3
 
     const/4 p0, 0x4
 
-    invoke-static {p1, v1, v0, p0}, LQg/p;->T(Ljava/lang/String;CII)I
+    invoke-static {v6, v1, p1, p0}, LTg/p;->I(Ljava/lang/String;CII)I
 
     move-result p0
 
     const/4 p1, -0x1
 
-    if-ne p0, p1, :cond_3
+    if-ne p0, p1, :cond_2
 
-    goto :goto_0
+    :cond_1
+    :goto_0
+    return v3
 
     :cond_2
-    iget-object p0, p0, Lokhttp3/CertificatePinner$Pin;->pattern:Ljava/lang/String;
-
-    invoke-virtual {p1, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v2
+    return v2
 
     :cond_3
-    :goto_1
-    return v2
+    iget-object p0, p0, Lokhttp3/CertificatePinner$Pin;->pattern:Ljava/lang/String;
+
+    invoke-virtual {v6, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
 .end method
 
 .method public toString()Ljava/lang/String;

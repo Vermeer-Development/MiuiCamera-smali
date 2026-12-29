@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lq5/b;
+.implements Ls5/b;
 
 
 # annotations
@@ -15,7 +15,7 @@
 
 
 # static fields
-.field public static final r0:Landroid/graphics/Rect;
+.field public static final q0:Landroid/graphics/Rect;
 
 
 # instance fields
@@ -35,9 +35,11 @@
 
 .field public c:I
 
-.field public d:Ll5/b;
+.field public c0:I
 
-.field public d0:I
+.field public d:Ln5/b;
+
+.field public d0:Z
 
 .field public e:I
 
@@ -45,27 +47,27 @@
 
 .field public f:Lcom/android/camera/ui/m0;
 
-.field public f0:Z
+.field public final f0:Lcom/android/camera/ui/CameraSnapView$a;
 
 .field public g:Z
 
-.field public final g0:Lcom/android/camera/ui/CameraSnapView$a;
+.field public g0:J
 
 .field public h:I
 
 .field public h0:J
 
-.field public i:Lf0/t0;
+.field public i:Lh0/z0;
 
-.field public i0:J
+.field public i0:Z
 
 .field public j:I
 
 .field public j0:Z
 
-.field public k:Lcom/android/camera/ui/h;
+.field public k:Lcom/android/camera/ui/g;
 
-.field public k0:Z
+.field public k0:F
 
 .field public l:Z
 
@@ -73,7 +75,7 @@
 
 .field public m:Z
 
-.field public m0:F
+.field public m0:Landroid/graphics/Rect;
 
 .field public n:Lcom/android/camera/ui/CameraSnapView$b;
 
@@ -81,15 +83,13 @@
 
 .field public o:F
 
-.field public o0:Landroid/graphics/Rect;
+.field public o0:I
 
 .field public p:I
 
-.field public p0:I
+.field public p0:Landroid/graphics/Rect;
 
 .field public q:I
-
-.field public q0:Landroid/graphics/Rect;
 
 .field public r:I
 
@@ -114,7 +114,7 @@
 
     invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
 
-    sput-object v0, Lcom/android/camera/ui/CameraSnapView;->r0:Landroid/graphics/Rect;
+    sput-object v0, Lcom/android/camera/ui/CameraSnapView;->q0:Landroid/graphics/Rect;
 
     return-void
 .end method
@@ -160,15 +160,15 @@
 
     invoke-direct {v0, p0, v1}, Lcom/android/camera/ui/CameraSnapView$a;-><init>(Lcom/android/camera/ui/CameraSnapView;Landroid/os/Looper;)V
 
-    iput-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iput-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
+
+    iput-boolean p2, p0, Lcom/android/camera/ui/CameraSnapView;->i0:Z
 
     iput-boolean p2, p0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
-    iput-boolean p2, p0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
-
     const/4 p2, -0x1
 
-    iput p2, p0, Lcom/android/camera/ui/CameraSnapView;->p0:I
+    iput p2, p0, Lcom/android/camera/ui/CameraSnapView;->o0:I
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/CameraSnapView;->d(Landroid/content/Context;)V
 
@@ -179,8 +179,6 @@
     .locals 2
 
     const/16 v0, 0xa3
-
-    const/4 v1, 0x0
 
     if-eq p0, v0, :cond_1
 
@@ -196,50 +194,55 @@
 
     if-eq p0, v0, :cond_1
 
-    return v1
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object v0
 
-    const-class v1, Lb0/C0;
+    const-class v1, Ld0/B0;
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lb0/C0;
+    check-cast v0, Ld0/B0;
 
-    invoke-virtual {v0, p0}, Lb0/C0;->o(I)Z
+    invoke-virtual {v0, p0}, Ld0/B0;->o(I)Z
 
     move-result p0
 
     return p0
 
     :cond_1
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p0
 
-    const-class v0, Lf0/r0;
+    const-class v0, Lh0/x0;
 
-    invoke-virtual {p0, v0}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lf0/r0;
+    check-cast p0, Lh0/x0;
 
     if-eqz p0, :cond_2
 
-    iget-boolean p0, p0, Lf0/r0;->h:Z
+    iget-boolean p0, p0, Lh0/x0;->h:Z
 
     if-eqz p0, :cond_2
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
-    return v1
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 
@@ -247,22 +250,22 @@
 .method public final a()V
     .locals 5
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v0, p0, Ll5/b;->A:Landroid/animation/ValueAnimator;
+    iget-object v0, p0, Ln5/b;->A:Landroid/animation/ValueAnimator;
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget-object v1, p0, Ll5/b;->c:Ll5/q;
+    iget-object v1, p0, Ln5/b;->c:Ln5/p;
 
     invoke-virtual {v0}, Landroid/animation/ValueAnimator;->getCurrentPlayTime()J
 
     move-result-wide v2
 
-    iget-object v0, v1, Ll5/q;->L:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/p;->L:Ljava/util/ArrayList;
 
     if-nez v0, :cond_1
 
@@ -270,12 +273,12 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, v1, Ll5/q;->L:Ljava/util/ArrayList;
+    iput-object v0, v1, Ln5/p;->L:Ljava/util/ArrayList;
 
     :cond_1
-    iget-object v0, v1, Ll5/q;->L:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/p;->L:Ljava/util/ArrayList;
 
-    iget v4, v1, Lh5/c;->a:F
+    iget v4, v1, Lj5/c;->a:F
 
     invoke-static {v4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
@@ -283,7 +286,7 @@
 
     invoke-virtual {v0, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v0, v1, Ll5/q;->M:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/p;->M:Ljava/util/ArrayList;
 
     if-nez v0, :cond_2
 
@@ -291,10 +294,10 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, v1, Ll5/q;->M:Ljava/util/ArrayList;
+    iput-object v0, v1, Ln5/p;->M:Ljava/util/ArrayList;
 
     :cond_2
-    iget-object v0, v1, Ll5/q;->M:Ljava/util/ArrayList;
+    iget-object v0, v1, Ln5/p;->M:Ljava/util/ArrayList;
 
     invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
@@ -304,20 +307,19 @@
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
-    :goto_0
     return-void
 .end method
 
 .method public final b()V
     .locals 2
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v0, p0, Ll5/b;->c:Ll5/q;
+    iget-object v0, p0, Ln5/b;->c:Ln5/p;
 
     const/16 v1, 0x8
 
-    iput v1, v0, Lh5/c;->e:I
+    iput v1, v0, Lj5/c;->e:I
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -327,13 +329,13 @@
 .method public final c()V
     .locals 2
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v0, p0, Ll5/b;->d:Ll5/v;
+    iget-object v0, p0, Ln5/b;->d:Ln5/u;
 
     const/16 v1, 0x8
 
-    iput v1, v0, Lh5/c;->e:I
+    iput v1, v0, Lj5/c;->e:I
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -343,13 +345,13 @@
 .method public final d(Landroid/content/Context;)V
     .locals 3
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
@@ -374,13 +376,13 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v0
 
     div-int/lit8 v0, v0, 0x2
 
-    invoke-static {p1}, Lr5/c;->k(Landroid/content/Context;)I
+    invoke-static {p1}, Lt5/c;->k(Landroid/content/Context;)I
 
     move-result v1
 
@@ -403,17 +405,17 @@
 
     iput p1, p0, Lcom/android/camera/ui/CameraSnapView;->w:F
 
-    sget-boolean p1, LG7/b;->i:Z
+    sget-boolean p1, LI7/c;->i:Z
 
-    sget-object p1, LG7/b$b;->a:LG7/b;
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
-    iget-object p1, p1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object p1, p1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {p1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->n8()Z
+    invoke-virtual {p1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->p8()Z
 
     move-result p1
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/CameraSnapView;->e0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/CameraSnapView;->d0:Z
 
     return-void
 .end method
@@ -421,7 +423,7 @@
 .method public final f()V
     .locals 3
 
-    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
+    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->m0:Landroid/graphics/Rect;
 
     if-eqz v0, :cond_0
 
@@ -452,15 +454,15 @@
 
     invoke-virtual {p0, v0}, Landroid/view/View;->getDrawingRect(Landroid/graphics/Rect;)V
 
-    iput-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
+    iput-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->m0:Landroid/graphics/Rect;
 
     new-instance v0, Landroid/graphics/Rect;
 
-    iget-object v1, p0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
+    iget-object v1, p0, Lcom/android/camera/ui/CameraSnapView;->m0:Landroid/graphics/Rect;
 
     invoke-direct {v0, v1}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
 
-    iput-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->o0:Landroid/graphics/Rect;
+    iput-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
 
     iget v0, p0, Lcom/android/camera/ui/CameraSnapView;->b:I
 
@@ -478,7 +480,7 @@
 
     sub-int/2addr v1, v2
 
-    iget-object v2, p0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
+    iget-object v2, p0, Lcom/android/camera/ui/CameraSnapView;->m0:Landroid/graphics/Rect;
 
     neg-int v1, v1
 
@@ -490,7 +492,7 @@
 
     if-ne v1, v2, :cond_1
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v1
 
@@ -508,7 +510,7 @@
 
     float-to-int v0, v0
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->o0:Landroid/graphics/Rect;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
 
     invoke-virtual {p0, v0, v0}, Landroid/graphics/Rect;->inset(II)V
 
@@ -531,19 +533,19 @@
 
     const/4 v1, 0x0
 
-    iput-object v1, p0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
+    iput-object v1, p0, Lcom/android/camera/ui/CameraSnapView;->m0:Landroid/graphics/Rect;
 
-    iput v0, p0, Lcom/android/camera/ui/CameraSnapView;->d0:I
+    iput v0, p0, Lcom/android/camera/ui/CameraSnapView;->c0:I
 
     iget-object v1, p0, Lcom/android/camera/ui/CameraSnapView;->n:Lcom/android/camera/ui/CameraSnapView$b;
 
     if-eqz v1, :cond_0
 
-    sget-object v2, Lcom/android/camera/ui/CameraSnapView;->r0:Landroid/graphics/Rect;
+    sget-object v2, Lcom/android/camera/ui/CameraSnapView;->q0:Landroid/graphics/Rect;
 
     check-cast v1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
 
-    invoke-virtual {v1, v2}, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->gh(Landroid/graphics/Rect;)V
+    invoke-virtual {v1, v2}, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->th(Landroid/graphics/Rect;)V
 
     :cond_0
     const/4 v1, 0x1
@@ -554,7 +556,7 @@
 
     iput v2, p0, Lcom/android/camera/ui/CameraSnapView;->r:I
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v3
 
@@ -564,10 +566,10 @@
 
     iput v1, p0, Lcom/android/camera/ui/CameraSnapView;->r:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result v1
 
@@ -580,14 +582,13 @@
     iput v0, p0, Lcom/android/camera/ui/CameraSnapView;->r:I
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
-.method public getCameraSnapAnimateDrawable()Ll5/b;
+.method public getCameraSnapAnimateDrawable()Ln5/b;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     return-object p0
 .end method
@@ -597,7 +598,7 @@
 
     invoke-virtual {p0}, Lcom/android/camera/ui/CameraSnapView;->f()V
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->o0:Landroid/graphics/Rect;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
 
     return-object p0
 .end method
@@ -605,13 +606,13 @@
 .method public getRoundPaintItemBaseWidth()I
     .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object p0, p0, Ll5/b;->d:Ll5/v;
+    iget-object p0, p0, Ln5/b;->d:Ln5/u;
 
-    iget v0, p0, Lh5/c;->A:F
+    iget v0, p0, Lj5/c;->A:F
 
-    iget p0, p0, Lh5/c;->g:F
+    iget p0, p0, Lj5/c;->g:F
 
     mul-float/2addr v0, p0
 
@@ -627,13 +628,13 @@
 .method public getRoundPaintItemCurrentWidth()I
     .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object p0, p0, Ll5/b;->d:Ll5/v;
+    iget-object p0, p0, Ln5/b;->d:Ln5/u;
 
-    iget v0, p0, Lh5/c;->A:F
+    iget v0, p0, Lj5/c;->A:F
 
-    iget p0, p0, Lh5/c;->m:F
+    iget p0, p0, Lj5/c;->m:F
 
     mul-float/2addr v0, p0
 
@@ -646,24 +647,24 @@
     return p0
 .end method
 
-.method public final h(Lf0/t0;)V
+.method public final h(Lh0/z0;)V
     .locals 8
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->l()Z
+    invoke-virtual {v0}, La0/a;->l()Z
 
     move-result v0
 
-    iget-object v1, p0, Ll5/b;->f:Ll5/o;
+    iget-object v1, p0, Ln5/b;->f:Ln5/n;
 
-    iput-boolean v0, v1, Ll5/o;->e0:Z
+    iput-boolean v0, v1, Ln5/n;->e0:Z
 
     const/4 v1, -0x1
 
@@ -679,7 +680,7 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    const v3, 0x4d444444    # 2.05800512E8f
+    const v3, 0x4d444444    # 2.0580051E8f
 
     goto :goto_1
 
@@ -692,7 +693,7 @@
     const v1, 0x333333
 
     :cond_2
-    iget p1, p1, Lf0/t0;->a:I
+    iget p1, p1, Lh0/z0;->a:I
 
     const/16 v4, 0xa2
 
@@ -730,136 +731,135 @@
 
     if-eq p1, v4, :cond_5
 
-    goto/16 :goto_2
+    return-void
 
     :cond_3
-    iget-object p1, p0, Ll5/b;->c:Ll5/q;
+    iget-object p1, p0, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {p1, v3}, Lh5/c;->j(I)V
+    invoke-virtual {p1, v3}, Lj5/c;->j(I)V
 
-    iget-object v3, p0, Ll5/b;->c:Ll5/q;
+    iget-object v3, p0, Ln5/b;->c:Ln5/p;
 
-    iget v3, v3, Lh5/c;->o:I
+    iget v3, v3, Lj5/c;->o:I
 
-    invoke-virtual {p1, v3}, Lh5/c;->i(I)V
+    invoke-virtual {p1, v3}, Lj5/c;->i(I)V
 
-    invoke-virtual {p1}, Lh5/c;->h()V
+    invoke-virtual {p1}, Lj5/c;->h()V
 
-    iget-object p1, p0, Ll5/b;->d:Ll5/v;
+    iget-object p1, p0, Ln5/b;->d:Ln5/u;
 
-    iget v3, p1, Ll5/v;->Z:F
+    iget v3, p1, Ln5/u;->Z:F
 
-    invoke-virtual {p1, v3, v2}, Ll5/v;->r(FI)V
+    invoke-virtual {p1, v3, v2}, Ln5/u;->r(FI)V
 
-    iget-object p1, p0, Ll5/b;->d:Ll5/v;
+    iget-object p1, p0, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p1, v6}, Ll5/v;->s(I)V
+    invoke-virtual {p1, v6}, Ln5/u;->s(I)V
 
-    invoke-virtual {p1}, Ll5/v;->h()V
+    invoke-virtual {p1}, Ln5/u;->h()V
 
-    iget-object p1, p0, Ll5/b;->f:Ll5/o;
+    iget-object p1, p0, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {p1, v1}, Lh5/c;->j(I)V
+    invoke-virtual {p1, v1}, Lj5/c;->j(I)V
 
-    iget-object v1, p0, Ll5/b;->f:Ll5/o;
+    iget-object v1, p0, Ln5/b;->f:Ln5/n;
 
-    iget v1, v1, Lh5/c;->o:I
+    iget v1, v1, Lj5/c;->o:I
 
-    invoke-virtual {p1, v1}, Lh5/c;->i(I)V
+    invoke-virtual {p1, v1}, Lj5/c;->i(I)V
 
-    invoke-virtual {p1}, Ll5/o;->h()V
+    invoke-virtual {p1}, Ln5/n;->h()V
 
-    iget-object p1, p0, Ll5/b;->f:Ll5/o;
+    iget-object p1, p0, Ln5/b;->f:Ln5/n;
 
     if-eqz v0, :cond_4
 
     move v5, v6
 
     :cond_4
-    invoke-virtual {p1, v5}, Ll5/o;->o(I)V
+    invoke-virtual {p1, v5}, Ln5/n;->o(I)V
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
-    goto :goto_2
+    return-void
 
     :cond_5
-    iget-object p1, p0, Ll5/b;->c:Ll5/q;
+    iget-object p1, p0, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {p1, v3}, Lh5/c;->j(I)V
+    invoke-virtual {p1, v3}, Lj5/c;->j(I)V
 
-    iget-object v3, p0, Ll5/b;->c:Ll5/q;
+    iget-object v3, p0, Ln5/b;->c:Ln5/p;
 
-    iget v3, v3, Lh5/c;->o:I
+    iget v3, v3, Lj5/c;->o:I
 
-    invoke-virtual {p1, v3}, Lh5/c;->i(I)V
+    invoke-virtual {p1, v3}, Lj5/c;->i(I)V
 
-    invoke-virtual {p1}, Lh5/c;->h()V
+    invoke-virtual {p1}, Lj5/c;->h()V
 
     const/high16 p1, 0x3f200000    # 0.625f
 
-    iput p1, p0, Ll5/b;->j:F
+    iput p1, p0, Ln5/b;->j:F
 
-    iget-object v3, p0, Ll5/b;->d:Ll5/v;
+    iget-object v3, p0, Ln5/b;->d:Ln5/u;
 
     const/16 v4, 0xff
 
     const/high16 v7, 0x41700000    # 15.0f
 
-    invoke-virtual {v3, p1, v2, v4, v7}, Lh5/c;->l(FIIF)V
+    invoke-virtual {v3, p1, v2, v4, v7}, Lj5/c;->l(FIIF)V
 
-    iget-object p1, p0, Ll5/b;->d:Ll5/v;
+    iget-object p1, p0, Ln5/b;->d:Ln5/u;
 
-    iget v3, p1, Ll5/v;->Y:F
+    iget v3, p1, Ln5/u;->Y:F
 
-    invoke-virtual {p1, v3, v2}, Ll5/v;->r(FI)V
+    invoke-virtual {p1, v3, v2}, Ln5/u;->r(FI)V
 
-    iget-object p1, p0, Ll5/b;->d:Ll5/v;
+    iget-object p1, p0, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p1, v6}, Ll5/v;->s(I)V
+    invoke-virtual {p1, v6}, Ln5/u;->s(I)V
 
-    invoke-virtual {p1}, Ll5/v;->h()V
+    invoke-virtual {p1}, Ln5/u;->h()V
 
-    iget-object p1, p0, Ll5/b;->f:Ll5/o;
+    iget-object p1, p0, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {p1, v1}, Lh5/c;->j(I)V
+    invoke-virtual {p1, v1}, Lj5/c;->j(I)V
 
-    iget-object v1, p0, Ll5/b;->f:Ll5/o;
+    iget-object v1, p0, Ln5/b;->f:Ln5/n;
 
-    iget v1, v1, Lh5/c;->o:I
+    iget v1, v1, Lj5/c;->o:I
 
-    invoke-virtual {p1, v1}, Lh5/c;->i(I)V
+    invoke-virtual {p1, v1}, Lj5/c;->i(I)V
 
-    invoke-virtual {p1}, Ll5/o;->h()V
+    invoke-virtual {p1}, Ln5/n;->h()V
 
-    iget-object p1, p0, Ll5/b;->f:Ll5/o;
+    iget-object p1, p0, Ln5/b;->f:Ln5/n;
 
     if-eqz v0, :cond_6
 
     move v5, v6
 
     :cond_6
-    invoke-virtual {p1, v5}, Ll5/o;->o(I)V
+    invoke-virtual {p1, v5}, Ln5/n;->o(I)V
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
-    goto :goto_2
+    return-void
 
     :cond_7
-    iget-object p1, p0, Ll5/b;->c:Ll5/q;
+    iget-object p1, p0, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {p1, v3}, Lh5/c;->j(I)V
+    invoke-virtual {p1, v3}, Lj5/c;->j(I)V
 
-    iget-object v0, p0, Ll5/b;->c:Ll5/q;
+    iget-object v0, p0, Ln5/b;->c:Ln5/p;
 
-    iget v0, v0, Lh5/c;->o:I
+    iget v0, v0, Lj5/c;->o:I
 
-    invoke-virtual {p1, v0}, Lh5/c;->i(I)V
+    invoke-virtual {p1, v0}, Lj5/c;->i(I)V
 
-    invoke-virtual {p1}, Lh5/c;->h()V
+    invoke-virtual {p1}, Lj5/c;->h()V
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
-    :goto_2
     return-void
 .end method
 
@@ -884,7 +884,7 @@
 
     iput-boolean v1, p0, Lcom/android/camera/ui/CameraSnapView;->g:Z
 
-    iget-wide v2, p0, Lcom/android/camera/ui/CameraSnapView;->i0:J
+    iget-wide v2, p0, Lcom/android/camera/ui/CameraSnapView;->h0:J
 
     const-wide/16 v4, 0x0
 
@@ -898,7 +898,7 @@
 
     move-result-wide v2
 
-    iget-wide v4, p0, Lcom/android/camera/ui/CameraSnapView;->i0:J
+    iget-wide v4, p0, Lcom/android/camera/ui/CameraSnapView;->h0:J
 
     sub-long/2addr v2, v4
 
@@ -936,11 +936,11 @@
 
     :cond_2
     :goto_0
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     if-eqz p0, :cond_3
 
-    invoke-virtual {p0, p1}, Ll5/b;->u(I)V
+    invoke-virtual {p0, p1}, Ln5/b;->u(I)V
 
     :cond_3
     return v1
@@ -955,7 +955,7 @@
 .end method
 
 .method public final j(IILandroid/view/MotionEvent;I)Z
-    .locals 24
+    .locals 26
 
     move-object/from16 v0, p0
 
@@ -967,15 +967,15 @@
 
     move/from16 v4, p4
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/CameraSnapView;->f()V
+    invoke-virtual {v0}, Lcom/android/camera/ui/CameraSnapView;->f()V
 
-    iget-object v6, v0, Lcom/android/camera/ui/CameraSnapView;->o0:Landroid/graphics/Rect;
+    iget-object v6, v0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
 
     invoke-virtual {v6, v2, v4}, Landroid/graphics/Rect;->contains(II)Z
 
     move-result v6
 
-    iget-boolean v7, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Z
+    iget-boolean v7, v0, Lcom/android/camera/ui/CameraSnapView;->e0:Z
 
     const/4 v8, 0x0
 
@@ -987,7 +987,7 @@
 
     check-cast v7, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
 
-    iget-object v7, v7, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->h0:Lq5/c;
+    iget-object v7, v7, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->g0:Ls5/c;
 
     if-nez v7, :cond_0
 
@@ -996,7 +996,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-interface {v7}, Lq5/c;->getIsBack()I
+    invoke-interface {v7}, Ls5/c;->getIsBack()I
 
     move-result v7
 
@@ -1009,7 +1009,7 @@
 
     check-cast v7, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
 
-    iget-object v7, v7, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->h0:Lq5/c;
+    iget-object v7, v7, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->g0:Ls5/c;
 
     if-nez v7, :cond_1
 
@@ -1018,7 +1018,7 @@
     goto :goto_1
 
     :cond_1
-    invoke-interface {v7}, Lq5/c;->getIsBack()I
+    invoke-interface {v7}, Ls5/c;->getIsBack()I
 
     move-result v7
 
@@ -1026,9 +1026,9 @@
     if-ne v7, v9, :cond_5
 
     :cond_2
-    iget-object v6, v0, Lcom/android/camera/ui/CameraSnapView;->o0:Landroid/graphics/Rect;
+    iget-object v6, v0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
 
-    iget v7, v0, Lcom/android/camera/ui/CameraSnapView;->d0:I
+    iget v7, v0, Lcom/android/camera/ui/CameraSnapView;->c0:I
 
     iget v10, v6, Landroid/graphics/Rect;->left:I
 
@@ -1038,11 +1038,11 @@
 
     iget v6, v6, Landroid/graphics/Rect;->bottom:I
 
-    invoke-static/range {p0 .. p0}, Ljc/N;->a(Landroid/view/View;)Landroid/graphics/Rect;
+    invoke-static {v0}, Llc/N;->a(Landroid/view/View;)Landroid/graphics/Rect;
 
     move-result-object v13
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v14
 
@@ -1055,7 +1055,7 @@
 
     iput v11, v13, Landroid/graphics/Rect;->right:I
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v10
 
@@ -1076,7 +1076,7 @@
     move-result v6
 
     :cond_5
-    iget-object v7, v0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
+    iget-object v7, v0, Lcom/android/camera/ui/CameraSnapView;->m0:Landroid/graphics/Rect;
 
     invoke-virtual {v7, v2, v4}, Landroid/graphics/Rect;->contains(II)Z
 
@@ -1086,13 +1086,13 @@
 
     const-string v11, "CameraSnapView"
 
-    if-eqz v10, :cond_58
+    if-eqz v10, :cond_57
 
     iget-boolean v10, v0, Lcom/android/camera/ui/CameraSnapView;->m:Z
 
-    if-nez v10, :cond_58
+    if-nez v10, :cond_57
 
-    const-class v10, Lf0/A;
+    const-class v10, Lh0/C;
 
     const/4 v14, 0x3
 
@@ -1106,54 +1106,53 @@
 
     const/4 v13, 0x6
 
-    if-eq v1, v9, :cond_23
+    if-eq v1, v9, :cond_22
 
     if-eq v1, v5, :cond_6
 
-    if-eq v1, v14, :cond_23
+    if-eq v1, v14, :cond_22
 
-    if-eq v1, v13, :cond_28
+    if-eq v1, v13, :cond_27
 
-    goto/16 :goto_19
+    goto/16 :goto_12
 
     :cond_6
-    if-nez v7, :cond_9
+    if-nez v7, :cond_8
 
     iget-boolean v14, v0, Lcom/android/camera/ui/CameraSnapView;->Q:Z
 
-    if-nez v14, :cond_9
+    if-nez v14, :cond_8
 
     if-eqz v6, :cond_7
 
     goto :goto_3
 
     :cond_7
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     invoke-virtual {v2, v12}, Landroid/os/Handler;->hasMessages(I)Z
 
     move-result v2
 
-    if-nez v2, :cond_8
+    if-nez v2, :cond_9
 
-    iget-boolean v2, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
+    iget-boolean v2, v0, Lcom/android/camera/ui/CameraSnapView;->i0:Z
 
-    if-eqz v2, :cond_23
+    if-eqz v2, :cond_22
+
+    goto :goto_4
 
     :cond_8
-    return v8
-
-    :cond_9
     :goto_3
     int-to-float v1, v2
 
-    iget v2, v0, Lcom/android/camera/ui/CameraSnapView;->l0:F
+    iget v2, v0, Lcom/android/camera/ui/CameraSnapView;->k0:F
 
     sub-float v2, v1, v2
 
     int-to-float v4, v4
 
-    iget v6, v0, Lcom/android/camera/ui/CameraSnapView;->m0:F
+    iget v6, v0, Lcom/android/camera/ui/CameraSnapView;->l0:F
 
     sub-float v6, v4, v6
 
@@ -1181,6 +1180,8 @@
 
     if-nez v10, :cond_a
 
+    :cond_9
+    :goto_4
     return v8
 
     :cond_a
@@ -1235,22 +1236,22 @@
 
     if-eqz v2, :cond_f
 
-    iget-boolean v2, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Z
+    iget-boolean v2, v0, Lcom/android/camera/ui/CameraSnapView;->e0:Z
 
     if-nez v2, :cond_c
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_c
-    invoke-static {}, LV3/T0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/T0;->impl()Ljava/util/Optional;
 
     move-result-object v2
 
-    new-instance v6, LA/m;
+    new-instance v6, LC/e1;
 
-    const/16 v10, 0xc
+    const/16 v10, 0xd
 
-    invoke-direct {v6, v10}, LA/m;-><init>(I)V
+    invoke-direct {v6, v10}, LC/e1;-><init>(I)V
 
     invoke-virtual {v2, v6}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -1272,7 +1273,7 @@
 
     iput v14, v0, Lcom/android/camera/ui/CameraSnapView;->x:F
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_d
     iput-boolean v9, v0, Lcom/android/camera/ui/CameraSnapView;->M:Z
@@ -1299,7 +1300,7 @@
     iput v14, v0, Lcom/android/camera/ui/CameraSnapView;->x:F
 
     :cond_f
-    :goto_4
+    :goto_5
     const-string v0, "onTouchEvent: can\'t move shutter now"
 
     new-array v1, v8, [Ljava/lang/Object;
@@ -1316,23 +1317,23 @@
 
     if-ne v2, v9, :cond_12
 
-    move/from16 v20, v9
+    move/from16 v19, v9
 
-    goto :goto_5
+    goto :goto_6
 
     :cond_12
-    move/from16 v20, v8
+    move/from16 v19, v8
 
-    :goto_5
+    :goto_6
     iget v2, v0, Lcom/android/camera/ui/CameraSnapView;->q:I
 
     if-lez v2, :cond_16
 
     const/high16 v2, 0x40000000    # 2.0f
 
-    if-eqz v20, :cond_13
+    if-eqz v19, :cond_13
 
-    iget v4, v0, Lcom/android/camera/ui/CameraSnapView;->l0:F
+    iget v4, v0, Lcom/android/camera/ui/CameraSnapView;->k0:F
 
     sub-float v4, v1, v4
 
@@ -1360,10 +1361,10 @@
 
     move-result v1
 
-    goto :goto_6
+    goto :goto_7
 
     :cond_13
-    iget v1, v0, Lcom/android/camera/ui/CameraSnapView;->m0:F
+    iget v1, v0, Lcom/android/camera/ui/CameraSnapView;->l0:F
 
     sub-float v1, v4, v1
 
@@ -1395,21 +1396,21 @@
 
     move v1, v2
 
-    :goto_6
-    if-eqz v20, :cond_14
+    :goto_7
+    if-eqz v19, :cond_14
 
     iput v4, v0, Lcom/android/camera/ui/CameraSnapView;->y:F
 
     iput v15, v0, Lcom/android/camera/ui/CameraSnapView;->A:F
 
-    goto :goto_7
+    goto :goto_8
 
     :cond_14
     iput v15, v0, Lcom/android/camera/ui/CameraSnapView;->y:F
 
     iput v4, v0, Lcom/android/camera/ui/CameraSnapView;->A:F
 
-    :goto_7
+    :goto_8
     invoke-static {v4}, Ljava/lang/Math;->abs(F)F
 
     move-result v2
@@ -1424,7 +1425,7 @@
 
     if-lez v2, :cond_15
 
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     invoke-virtual {v2, v5}, Landroid/os/Handler;->hasMessages(I)Z
 
@@ -1432,63 +1433,65 @@
 
     if-eqz v2, :cond_15
 
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     invoke-virtual {v2, v5}, Landroid/os/Handler;->removeMessages(I)V
 
     :cond_15
-    move/from16 v19, v4
+    move/from16 v20, v1
 
-    goto :goto_8
-
-    :cond_16
-    move v1, v15
-
-    move/from16 v19, v1
-
-    :goto_8
-    if-eqz v20, :cond_17
-
-    iget v2, v0, Lcom/android/camera/ui/CameraSnapView;->b:I
-
-    :goto_9
-    int-to-float v2, v2
-
-    goto :goto_a
-
-    :cond_17
-    iget v2, v0, Lcom/android/camera/ui/CameraSnapView;->c:I
+    move/from16 v21, v4
 
     goto :goto_9
 
+    :cond_16
+    move/from16 v20, v15
+
+    move/from16 v21, v20
+
+    :goto_9
+    if-eqz v19, :cond_17
+
+    iget v1, v0, Lcom/android/camera/ui/CameraSnapView;->b:I
+
     :goto_a
-    iget v4, v0, Lcom/android/camera/ui/CameraSnapView;->p:I
+    int-to-float v1, v1
 
-    iget v6, v0, Lcom/android/camera/ui/CameraSnapView;->q:I
+    goto :goto_b
 
-    and-int/2addr v6, v4
+    :cond_17
+    iget v1, v0, Lcom/android/camera/ui/CameraSnapView;->c:I
 
-    if-lez v6, :cond_1e
+    goto :goto_a
 
-    iget-boolean v3, v0, Lcom/android/camera/ui/CameraSnapView;->t:Z
+    :goto_b
+    iget v2, v0, Lcom/android/camera/ui/CameraSnapView;->p:I
 
-    if-nez v3, :cond_19
+    iget v4, v0, Lcom/android/camera/ui/CameraSnapView;->q:I
 
-    iget-object v3, v0, Lcom/android/camera/ui/CameraSnapView;->f:Lcom/android/camera/ui/m0;
+    and-int/2addr v4, v2
 
-    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
+    if-lez v4, :cond_1e
 
-    move-result v4
+    iget-boolean v2, v0, Lcom/android/camera/ui/CameraSnapView;->t:Z
 
-    iget v6, v0, Lcom/android/camera/ui/CameraSnapView;->C:F
+    if-nez v2, :cond_19
 
-    invoke-interface {v3, v4, v6, v8}, Lcom/android/camera/ui/m0;->handleDragCondition(FFZ)Z
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->f:Lcom/android/camera/ui/m0;
+
+    invoke-static/range {v20 .. v20}, Ljava/lang/Math;->abs(F)F
 
     move-result v3
 
-    if-nez v3, :cond_19
+    iget v4, v0, Lcom/android/camera/ui/CameraSnapView;->C:F
 
-    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
+    invoke-interface {v2, v3, v4, v8}, Lcom/android/camera/ui/m0;->handleDragCondition(FFZ)Z
+
+    move-result v2
+
+    if-nez v2, :cond_19
+
+    invoke-static/range {v20 .. v20}, Ljava/lang/Math;->abs(F)F
 
     move-result v1
 
@@ -1498,21 +1501,21 @@
 
     if-ltz v1, :cond_18
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     invoke-virtual {v1, v5}, Landroid/os/Handler;->removeMessages(I)V
 
-    const-string/jumbo v1, "snap cancel out, disable multi capture"
+    const-string v1, "snap cancel out, disable multi capture"
 
     new-array v2, v8, [Ljava/lang/Object;
 
     invoke-static {v11, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     invoke-virtual {v1, v13}, Landroid/os/Handler;->sendEmptyMessage(I)Z
 
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/CameraSnapView;->n()V
+    invoke-virtual {v0}, Lcom/android/camera/ui/CameraSnapView;->n()V
 
     :cond_18
     iput v14, v0, Lcom/android/camera/ui/CameraSnapView;->x:F
@@ -1520,135 +1523,131 @@
     return v8
 
     :cond_19
-    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
+    invoke-static/range {v20 .. v20}, Ljava/lang/Math;->abs(F)F
 
-    move-result v3
+    move-result v2
 
-    iget v4, v0, Lcom/android/camera/ui/CameraSnapView;->H:F
+    iget v3, v0, Lcom/android/camera/ui/CameraSnapView;->H:F
 
-    cmpg-float v3, v3, v4
+    cmpg-float v2, v2, v3
 
-    if-gez v3, :cond_1a
+    if-gez v2, :cond_1a
 
-    const-string v3, "onTouchEvent: move sticky ----- "
+    const-string v2, "onTouchEvent: move sticky ----- "
 
-    new-array v4, v8, [Ljava/lang/Object;
+    new-array v3, v8, [Ljava/lang/Object;
 
-    invoke-static {v11, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v11, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v3, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget v4, v0, Lcom/android/camera/ui/CameraSnapView;->H:F
+    iget v3, v0, Lcom/android/camera/ui/CameraSnapView;->H:F
 
-    iget v5, v0, Lcom/android/camera/ui/CameraSnapView;->C:F
+    iget v4, v0, Lcom/android/camera/ui/CameraSnapView;->C:F
 
-    const/16 v23, 0x0
+    const/16 v25, 0x0
 
-    move-object/from16 v16, v3
+    move-object/from16 v18, v2
 
-    move/from16 v17, v20
+    move/from16 v23, v3
 
-    move/from16 v18, v2
+    move/from16 v24, v4
+
+    move/from16 v22, v20
 
     move/from16 v20, v1
 
-    move/from16 v21, v4
-
-    move/from16 v22, v5
-
-    invoke-virtual/range {v16 .. v23}, Ll5/b;->w(ZFFFFFZ)V
+    invoke-virtual/range {v18 .. v25}, Ln5/b;->w(ZFFFFFZ)V
 
     iput-boolean v9, v0, Lcom/android/camera/ui/CameraSnapView;->M:Z
 
-    goto/16 :goto_d
+    return v9
 
     :cond_1a
-    iget-boolean v3, v0, Lcom/android/camera/ui/CameraSnapView;->M:Z
+    iget-boolean v2, v0, Lcom/android/camera/ui/CameraSnapView;->M:Z
 
-    if-eqz v3, :cond_1b
+    if-eqz v2, :cond_1b
 
     invoke-virtual {v0, v9}, Lcom/android/camera/ui/CameraSnapView;->q(Z)V
 
     invoke-virtual {v0, v8}, Lcom/android/camera/ui/CameraSnapView;->setSnapNumValue(I)V
 
-    iget-object v3, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
-    invoke-virtual {v3, v5}, Landroid/os/Handler;->removeMessages(I)V
+    invoke-virtual {v2, v5}, Landroid/os/Handler;->removeMessages(I)V
 
-    const-string/jumbo v3, "snap view separate"
+    const-string v2, "snap view separate"
 
-    new-array v4, v8, [Ljava/lang/Object;
+    new-array v3, v8, [Ljava/lang/Object;
 
-    invoke-static {v11, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v11, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v3, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget v4, v0, Lcom/android/camera/ui/CameraSnapView;->H:F
+    iget v3, v0, Lcom/android/camera/ui/CameraSnapView;->H:F
 
-    iget v6, v0, Lcom/android/camera/ui/CameraSnapView;->C:F
+    iget v4, v0, Lcom/android/camera/ui/CameraSnapView;->C:F
 
-    const/16 v23, 0x1
+    const/16 v25, 0x1
 
-    move-object/from16 v16, v3
+    move/from16 v22, v20
 
-    move/from16 v17, v20
+    move-object/from16 v18, v2
 
-    move/from16 v18, v2
+    move/from16 v23, v3
 
-    move/from16 v19, v1
+    move/from16 v24, v4
+
+    move/from16 v21, v20
 
     move/from16 v20, v1
 
-    move/from16 v21, v4
-
-    move/from16 v22, v6
-
-    invoke-virtual/range {v16 .. v23}, Ll5/b;->w(ZFFFFFZ)V
+    invoke-virtual/range {v18 .. v25}, Ln5/b;->w(ZFFFFFZ)V
 
     iput-boolean v8, v0, Lcom/android/camera/ui/CameraSnapView;->M:Z
 
     iput v15, v0, Lcom/android/camera/ui/CameraSnapView;->H:F
 
-    goto :goto_c
+    goto :goto_d
 
     :cond_1b
-    iget-object v3, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget v4, v0, Lcom/android/camera/ui/CameraSnapView;->C:F
+    iget v3, v0, Lcom/android/camera/ui/CameraSnapView;->C:F
 
-    iget-object v6, v0, Lcom/android/camera/ui/CameraSnapView;->f:Lcom/android/camera/ui/m0;
+    iget-object v4, v0, Lcom/android/camera/ui/CameraSnapView;->f:Lcom/android/camera/ui/m0;
 
-    invoke-interface {v6}, Lcom/android/camera/ui/m0;->getDragCondition()I
+    invoke-interface {v4}, Lcom/android/camera/ui/m0;->getDragCondition()I
 
-    move-result v6
+    move-result v4
 
-    const/4 v7, 0x3
+    const/4 v6, 0x3
 
-    if-eq v6, v7, :cond_1c
+    if-eq v4, v6, :cond_1c
 
-    move/from16 v22, v9
+    move/from16 v24, v9
 
-    goto :goto_b
+    goto :goto_c
 
     :cond_1c
-    move/from16 v22, v8
-
-    :goto_b
-    const/16 v23, 0x0
-
-    const/16 v21, 0x0
-
-    move-object/from16 v16, v3
-
-    move/from16 v17, v2
-
-    move/from16 v18, v1
-
-    move/from16 v19, v4
-
-    invoke-virtual/range {v16 .. v23}, Ll5/b;->r(FFFZZZZ)V
+    move/from16 v24, v8
 
     :goto_c
+    const/16 v25, 0x0
+
+    const/16 v23, 0x0
+
+    move-object/from16 v18, v2
+
+    move/from16 v21, v3
+
+    move/from16 v22, v19
+
+    move/from16 v19, v1
+
+    invoke-virtual/range {v18 .. v25}, Ln5/b;->r(FFFZZZZ)V
+
+    :goto_d
     iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->f:Lcom/android/camera/ui/m0;
 
     invoke-interface {v1}, Lcom/android/camera/ui/m0;->getDragCondition()I
@@ -1659,14 +1658,14 @@
 
     iget v1, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    invoke-static {v1}, Lcom/android/camera/module/O;->n(I)Z
+    invoke-static {v1}, Lcom/android/camera/module/J;->n(I)Z
 
     move-result v1
 
-    if-eqz v1, :cond_22
+    if-eqz v1, :cond_35
 
     :cond_1d
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     invoke-virtual {v1, v5}, Landroid/os/Handler;->removeMessages(I)V
 
@@ -1680,33 +1679,33 @@
 
     invoke-static {v11, v1, v2}, Lcom/android/camera/log/LogC;->v(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iput-boolean v9, v0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
+    iput-boolean v9, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
     iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->f:Lcom/android/camera/ui/m0;
 
     invoke-interface {v0}, Lcom/android/camera/ui/m0;->onSnapDragging()V
 
-    goto :goto_d
+    return v9
 
     :cond_1e
     iget v1, v0, Lcom/android/camera/ui/CameraSnapView;->r:I
 
-    and-int/2addr v1, v4
+    and-int/2addr v1, v2
 
-    if-lez v1, :cond_22
+    if-lez v1, :cond_35
 
     if-nez v7, :cond_1f
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     invoke-virtual {v1, v5}, Landroid/os/Handler;->removeMessages(I)V
 
     :cond_1f
-    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Z
+    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->e0:Z
 
-    if-eqz v1, :cond_22
+    if-eqz v1, :cond_35
 
-    invoke-static {}, LZ3/a;->c()Z
+    invoke-static {}, Lb4/a;->c()Z
 
     move-result v1
 
@@ -1718,14 +1717,14 @@
 
     move-result v1
 
-    if-eqz v1, :cond_22
+    if-eqz v1, :cond_35
 
     :cond_20
     iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->n:Lcom/android/camera/ui/CameraSnapView$b;
 
     check-cast v1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
 
-    iget-object v1, v1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->h0:Lq5/c;
+    iget-object v1, v1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->g0:Ls5/c;
 
     if-eqz v1, :cond_21
 
@@ -1736,53 +1735,51 @@
     invoke-virtual {v1, v3, v9}, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->b(Landroid/view/MotionEvent;Z)Z
 
     :cond_21
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     iget v0, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
     const-wide/16 v2, 0x0
 
-    invoke-virtual {v1, v0, v2, v3}, Ll5/b;->v(IJ)V
+    invoke-virtual {v1, v0, v2, v3}, Ln5/b;->v(IJ)V
 
-    :cond_22
-    :goto_d
     return v9
 
-    :cond_23
+    :cond_22
     iput-boolean v8, v0, Lcom/android/camera/ui/CameraSnapView;->l:Z
 
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     const/4 v4, 0x0
 
     invoke-virtual {v2, v4}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
 
-    iget-boolean v2, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Z
+    iget-boolean v2, v0, Lcom/android/camera/ui/CameraSnapView;->e0:Z
 
-    if-eqz v2, :cond_24
+    if-eqz v2, :cond_23
 
-    if-eq v1, v5, :cond_24
+    if-eq v1, v5, :cond_23
 
     iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->n:Lcom/android/camera/ui/CameraSnapView$b;
 
     check-cast v1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
 
-    iget-object v1, v1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->h0:Lq5/c;
+    iget-object v1, v1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->g0:Ls5/c;
 
-    if-eqz v1, :cond_24
+    if-eqz v1, :cond_23
 
-    if-eqz v3, :cond_24
+    if-eqz v3, :cond_23
 
     check-cast v1, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;
 
     invoke-virtual {v1, v3, v9}, Lcom/android/camera/ui/suspendshutter/V9SuspendShutterButton;->b(Landroid/view/MotionEvent;Z)Z
 
-    :cond_24
-    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
+    :cond_23
+    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->i0:Z
 
-    if-eqz v1, :cond_25
+    if-eqz v1, :cond_24
 
-    const-string/jumbo v0, "snap canceled twice"
+    const-string v0, "snap canceled twice"
 
     new-array v1, v8, [Ljava/lang/Object;
 
@@ -1790,14 +1787,14 @@
 
     return v8
 
-    :cond_25
+    :cond_24
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v1
 
-    iput-wide v1, v0, Lcom/android/camera/ui/CameraSnapView;->i0:J
+    iput-wide v1, v0, Lcom/android/camera/ui/CameraSnapView;->h0:J
 
-    iget-wide v4, v0, Lcom/android/camera/ui/CameraSnapView;->h0:J
+    iget-wide v4, v0, Lcom/android/camera/ui/CameraSnapView;->g0:J
 
     sub-long/2addr v1, v4
 
@@ -1807,34 +1804,34 @@
 
     cmp-long v1, v1, v4
 
-    if-gez v1, :cond_28
+    if-gez v1, :cond_27
 
-    if-eqz v6, :cond_27
+    if-eqz v6, :cond_26
 
-    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
+    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
-    if-nez v1, :cond_26
+    if-nez v1, :cond_25
 
-    const-string/jumbo v1, "snap click action_up"
+    const-string v1, "snap click action_up"
 
     new-array v2, v8, [Ljava/lang/Object;
 
     invoke-static {v11, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     invoke-virtual {v1, v9}, Landroid/os/Handler;->sendEmptyMessage(I)Z
 
     goto :goto_e
 
-    :cond_26
-    const-string/jumbo v1, "snap click force action_up"
+    :cond_25
+    const-string v1, "snap click force action_up"
 
     new-array v2, v8, [Ljava/lang/Object;
 
     invoke-static {v11, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     const/4 v2, 0x7
 
@@ -1842,35 +1839,35 @@
 
     goto :goto_e
 
-    :cond_27
-    if-nez v6, :cond_28
+    :cond_26
+    if-nez v6, :cond_27
 
-    const-string/jumbo v1, "snap cancel out"
+    const-string v1, "snap cancel out"
 
     new-array v2, v8, [Ljava/lang/Object;
 
     invoke-static {v11, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     invoke-virtual {v1, v13}, Landroid/os/Handler;->sendEmptyMessage(I)Z
 
-    :cond_28
+    :cond_27
     :goto_e
     iput-boolean v8, v0, Lcom/android/camera/ui/CameraSnapView;->l:Z
 
-    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
+    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->i0:Z
 
-    if-eqz v1, :cond_29
+    if-eqz v1, :cond_28
 
-    return v9
+    goto/16 :goto_12
 
-    :cond_29
-    invoke-virtual/range {p0 .. p0}, Lcom/android/camera/ui/CameraSnapView;->n()V
+    :cond_28
+    invoke-virtual {v0}, Lcom/android/camera/ui/CameraSnapView;->n()V
 
     iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->t:Z
 
-    if-eqz v1, :cond_2a
+    if-eqz v1, :cond_29
 
     invoke-virtual {v0, v9}, Lcom/android/camera/ui/CameraSnapView;->o(Z)V
 
@@ -1880,20 +1877,20 @@
 
     return v9
 
-    :cond_2a
+    :cond_29
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v1
 
-    iput-wide v1, v0, Lcom/android/camera/ui/CameraSnapView;->i0:J
+    iput-wide v1, v0, Lcom/android/camera/ui/CameraSnapView;->h0:J
 
-    iget-wide v4, v0, Lcom/android/camera/ui/CameraSnapView;->h0:J
+    iget-wide v4, v0, Lcom/android/camera/ui/CameraSnapView;->g0:J
 
     sub-long/2addr v1, v4
 
     const-string/jumbo v4, "timeDiffer = "
 
-    invoke-static {v1, v2, v4}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2, v4}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -1907,29 +1904,29 @@
 
     cmp-long v4, v1, v4
 
-    if-ltz v4, :cond_2d
+    if-ltz v4, :cond_2c
 
-    iget-boolean v4, v0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
+    iget-boolean v4, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
-    if-nez v4, :cond_2d
+    if-nez v4, :cond_2c
 
-    if-eqz v3, :cond_2b
+    if-eqz v3, :cond_2a
 
-    invoke-virtual/range {p3 .. p3}, Landroid/view/MotionEvent;->getEventTime()J
+    invoke-virtual {v3}, Landroid/view/MotionEvent;->getEventTime()J
 
     move-result-wide v4
 
-    invoke-virtual/range {p3 .. p3}, Landroid/view/MotionEvent;->getDownTime()J
+    invoke-virtual {v3}, Landroid/view/MotionEvent;->getDownTime()J
 
     move-result-wide v13
 
     sub-long/2addr v4, v13
 
-    invoke-virtual/range {p3 .. p3}, Landroid/view/MotionEvent;->getAction()I
+    invoke-virtual {v3}, Landroid/view/MotionEvent;->getAction()I
 
     move-result v7
 
-    if-ne v7, v9, :cond_2b
+    if-ne v7, v9, :cond_2a
 
     iget v7, v0, Lcom/android/camera/ui/CameraSnapView;->h:I
 
@@ -1937,7 +1934,7 @@
 
     cmp-long v7, v4, v13
 
-    if-gez v7, :cond_2b
+    if-gez v7, :cond_2a
 
     sub-long v4, v1, v4
 
@@ -1945,13 +1942,13 @@
 
     cmp-long v4, v4, v13
 
-    if-lez v4, :cond_2b
+    if-lez v4, :cond_2a
 
     new-instance v4, Ljava/lang/StringBuilder;
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v5, LL3/a;->M0:LL3/a;
+    sget-object v5, LN3/a;->L0:LN3/a;
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -1969,16 +1966,16 @@
 
     invoke-static {v11, v3, v4}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LL3/n;->g()LL3/n;
+    invoke-static {}, LN3/m;->g()LN3/m;
 
     move-result-object v3
 
     new-array v4, v8, [Ljava/lang/String;
 
-    invoke-virtual {v3, v5, v1, v2, v4}, LL3/n;->a(LL3/a;J[Ljava/lang/String;)V
+    invoke-virtual {v3, v5, v1, v2, v4}, LN3/m;->a(LN3/a;J[Ljava/lang/String;)V
 
-    :cond_2b
-    if-eqz v6, :cond_2c
+    :cond_2a
+    if-eqz v6, :cond_2b
 
     const-string v3, "send long cancel in"
 
@@ -1986,7 +1983,7 @@
 
     invoke-static {v11, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v3, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v3, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     const/4 v4, 0x5
 
@@ -1994,48 +1991,48 @@
 
     goto :goto_f
 
-    :cond_2c
+    :cond_2b
     const-string v3, "send long cancel out"
 
     new-array v4, v8, [Ljava/lang/Object;
 
     invoke-static {v11, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v3, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v3, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     invoke-virtual {v3, v12}, Landroid/os/Handler;->sendEmptyMessage(I)Z
 
-    :cond_2d
+    :cond_2c
     :goto_f
-    sget-boolean v3, LG7/b;->i:Z
+    sget-boolean v3, LI7/c;->i:Z
 
-    sget-object v3, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
-    iget-object v4, v3, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v4, v3, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v4}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->p8()Z
+    invoke-virtual {v4}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->r8()Z
 
     move-result v4
 
-    if-eqz v4, :cond_2e
+    if-eqz v4, :cond_2d
 
     const-wide/16 v4, 0x32
 
     goto :goto_10
 
-    :cond_2e
+    :cond_2d
     const-wide/16 v4, 0x78
 
     :goto_10
     cmp-long v6, v1, v4
 
-    if-lez v6, :cond_2f
+    if-lez v6, :cond_2e
 
     const-wide/16 v12, 0x0
 
     goto :goto_11
 
-    :cond_2f
+    :cond_2e
     sub-long v12, v4, v1
 
     :goto_11
@@ -2067,7 +2064,7 @@
 
     const/16 v2, 0xbb
 
-    if-eq v1, v2, :cond_34
+    if-eq v1, v2, :cond_33
 
     const/16 v2, 0xd9
 
@@ -2087,7 +2084,7 @@
 
     const/16 v2, 0xad
 
-    if-eq v1, v2, :cond_33
+    if-eq v1, v2, :cond_32
 
     const/16 v2, 0xb3
 
@@ -2099,11 +2096,11 @@
 
     const/16 v2, 0xcb
 
-    if-eq v1, v2, :cond_32
+    if-eq v1, v2, :cond_31
 
     const/16 v2, 0xcc
 
-    if-eq v1, v2, :cond_31
+    if-eq v1, v2, :cond_30
 
     const/16 v2, 0xcf
 
@@ -2119,108 +2116,108 @@
 
     packed-switch v1, :pswitch_data_2
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    if-eqz v1, :cond_57
+    if-eqz v1, :cond_35
 
-    const-string/jumbo v1, "start scale up anim"
+    const-string v1, "start scale up anim"
 
     new-array v2, v8, [Ljava/lang/Object;
 
     invoke-static {v11, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     iget v0, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    invoke-virtual {v1, v0, v12, v13}, Ll5/b;->v(IJ)V
+    invoke-virtual {v1, v0, v12, v13}, Ln5/b;->v(IJ)V
 
-    goto/16 :goto_19
+    return v9
 
     :pswitch_0
-    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v2, v0, Ll5/b;->e:Ll5/x;
+    iget-object v2, v0, Ln5/b;->e:Ln5/w;
 
-    iget v2, v2, Lh5/c;->i:I
+    iget v2, v2, Lj5/c;->i:I
 
-    if-eqz v2, :cond_30
+    if-eqz v2, :cond_2f
 
     move v8, v9
 
+    :cond_2f
+    if-nez v8, :cond_35
+
+    invoke-virtual {v0, v1, v12, v13}, Ln5/b;->v(IJ)V
+
+    return v9
+
     :cond_30
-    if-nez v8, :cond_57
-
-    invoke-virtual {v0, v1, v12, v13}, Ll5/b;->v(IJ)V
-
-    goto/16 :goto_19
-
-    :cond_31
-    invoke-virtual {v3}, LG7/b;->k0()Z
+    invoke-virtual {v3}, LI7/c;->j0()Z
 
     move-result v1
 
-    if-eqz v1, :cond_57
+    if-eqz v1, :cond_35
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v1
-
-    invoke-virtual {v1, v10}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    check-cast v1, Lf0/A;
+    invoke-virtual {v1, v10}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    iget-boolean v1, v1, Lf0/A;->a:Z
+    move-result-object v1
 
-    if-eqz v1, :cond_57
+    check-cast v1, Lh0/C;
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->i:Lf0/t0;
+    iget-boolean v1, v1, Lh0/C;->a:Z
 
-    if-eqz v1, :cond_57
+    if-eqz v1, :cond_35
 
-    iget-boolean v1, v1, Lf0/t0;->d:Z
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->i:Lh0/z0;
 
-    if-nez v1, :cond_57
+    if-eqz v1, :cond_35
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-boolean v1, v1, Lh0/z0;->d:Z
+
+    if-nez v1, :cond_35
+
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     iget v0, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    invoke-virtual {v1, v0, v12, v13}, Ll5/b;->v(IJ)V
+    invoke-virtual {v1, v0, v12, v13}, Ln5/b;->v(IJ)V
 
-    goto/16 :goto_19
+    return v9
+
+    :cond_31
+    :pswitch_1
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->i:Lh0/z0;
+
+    if-eqz v2, :cond_35
+
+    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
+
+    invoke-virtual {v0, v1, v12, v13}, Ln5/b;->v(IJ)V
+
+    return v9
 
     :cond_32
-    :pswitch_1
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->i:Lf0/t0;
+    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    if-eqz v2, :cond_57
+    invoke-virtual {v0, v1, v12, v13}, Ln5/b;->v(IJ)V
 
-    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
-
-    invoke-virtual {v0, v1, v12, v13}, Ll5/b;->v(IJ)V
-
-    goto/16 :goto_19
+    return v9
 
     :cond_33
-    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
-
-    invoke-virtual {v0, v1, v12, v13}, Ll5/b;->v(IJ)V
-
-    goto/16 :goto_19
-
-    :cond_34
-    invoke-static {}, LV3/e;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/e;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LA/g;
+    new-instance v2, LC/p;
 
-    const/16 v3, 0x14
+    const/16 v3, 0xf
 
-    invoke-direct {v2, v3}, LA/g;-><init>(I)V
+    invoke-direct {v2, v3}, LC/p;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -2238,52 +2235,59 @@
 
     move-result v1
 
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v3, v2, Ll5/b;->e:Ll5/x;
+    iget-object v3, v2, Ln5/b;->e:Ln5/w;
 
-    iget v3, v3, Lh5/c;->i:I
+    iget v3, v3, Lj5/c;->i:I
 
-    if-eqz v3, :cond_35
+    if-eqz v3, :cond_34
 
     move v8, v9
 
-    :cond_35
+    :cond_34
     if-eqz v8, :cond_36
 
-    if-eqz v1, :cond_57
+    if-eqz v1, :cond_35
+
+    goto :goto_13
+
+    :cond_35
+    :goto_12
+    return v9
 
     :cond_36
+    :goto_13
     iget v0, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    invoke-virtual {v2, v0, v12, v13}, Ll5/b;->v(IJ)V
+    invoke-virtual {v2, v0, v12, v13}, Ln5/b;->v(IJ)V
 
-    goto/16 :goto_19
+    return v9
 
     :cond_37
-    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    invoke-virtual {v0, v1, v12, v13}, Ll5/b;->v(IJ)V
+    invoke-virtual {v0, v1, v12, v13}, Ln5/b;->v(IJ)V
 
-    goto/16 :goto_19
+    return v9
 
     :cond_38
-    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    invoke-virtual {v0, v1, v12, v13}, Ll5/b;->v(IJ)V
+    invoke-virtual {v0, v1, v12, v13}, Ln5/b;->v(IJ)V
 
-    goto/16 :goto_19
+    return v9
 
     :cond_39
     :pswitch_2
-    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    invoke-virtual {v0, v1, v12, v13}, Ll5/b;->v(IJ)V
+    invoke-virtual {v0, v1, v12, v13}, Ln5/b;->v(IJ)V
 
-    goto/16 :goto_19
+    return v9
 
     :cond_3a
-    const-string/jumbo v1, "snap click action_down"
+    const-string v1, "snap click action_down"
 
     new-array v3, v8, [Ljava/lang/Object;
 
@@ -2293,13 +2297,13 @@
 
     move-result-wide v12
 
-    iput-wide v12, v0, Lcom/android/camera/ui/CameraSnapView;->h0:J
+    iput-wide v12, v0, Lcom/android/camera/ui/CameraSnapView;->g0:J
 
     if-nez v6, :cond_3b
 
     iput-boolean v8, v0, Lcom/android/camera/ui/CameraSnapView;->l:Z
 
-    const-string/jumbo v0, "snap click action_down not in click region"
+    const-string v0, "snap click action_down not in click region"
 
     new-array v1, v8, [Ljava/lang/Object;
 
@@ -2317,17 +2321,17 @@
     invoke-interface {v1}, Lcom/android/camera/ui/m0;->recordTouchDownTime()V
 
     :cond_3c
-    iput-boolean v8, v0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
+    iput-boolean v8, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
     int-to-float v1, v2
 
-    iput v1, v0, Lcom/android/camera/ui/CameraSnapView;->l0:F
+    iput v1, v0, Lcom/android/camera/ui/CameraSnapView;->k0:F
 
     int-to-float v1, v4
 
-    iput v1, v0, Lcom/android/camera/ui/CameraSnapView;->m0:F
+    iput v1, v0, Lcom/android/camera/ui/CameraSnapView;->l0:F
 
-    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Z
+    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->e0:Z
 
     if-eqz v1, :cond_3e
 
@@ -2343,7 +2347,7 @@
 
     check-cast v1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
 
-    iget-object v1, v1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->h0:Lq5/c;
+    iget-object v1, v1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->g0:Ls5/c;
 
     if-eqz v1, :cond_3e
 
@@ -2379,29 +2383,29 @@
 
     sparse-switch v1, :sswitch_data_0
 
-    invoke-static {}, LZ/a;->h()Ld0/j;
+    invoke-static {}, Lb0/a;->g()Lf0/j;
 
     move-result-object v1
 
-    const-class v2, Ls4/d;
+    const-class v2, Lu4/c;
 
-    invoke-virtual {v1, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Ls4/d;
+    check-cast v1, Lu4/c;
 
-    invoke-virtual {v1}, Ls4/d;->b()Z
+    invoke-virtual {v1}, Lu4/c;->b()Z
 
     move-result v1
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
-    iget-object v2, v2, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v2, v2, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->p8()Z
+    invoke-virtual {v2}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->r8()Z
 
     move-result v2
 
@@ -2437,35 +2441,35 @@
 
     invoke-static {v11, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     iget v3, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    invoke-virtual {v2, v3}, Ll5/b;->u(I)V
+    invoke-virtual {v2, v3}, Ln5/b;->u(I)V
 
     xor-int/2addr v1, v9
 
-    iput-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
+    iput-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
-    goto/16 :goto_14
+    goto/16 :goto_17
 
     :cond_3f
     if-eqz v1, :cond_40
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     iget v2, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    invoke-virtual {v1, v2}, Ll5/b;->u(I)V
+    invoke-virtual {v1, v2}, Ln5/b;->u(I)V
 
-    goto/16 :goto_14
+    goto/16 :goto_17
 
     :cond_40
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    iget-boolean v1, v1, Lf0/q0;->z:Z
+    iget-boolean v1, v1, Lh0/w0;->z:Z
 
     if-nez v1, :cond_4a
 
@@ -2486,79 +2490,79 @@
     return v6
 
     :sswitch_0
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v1}, LG7/b;->k0()Z
+    invoke-virtual {v1}, LI7/c;->j0()Z
 
     move-result v1
 
     if-eqz v1, :cond_4a
 
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    invoke-virtual {v1, v10}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v1, v10}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lf0/A;
+    check-cast v1, Lh0/C;
 
-    iget-boolean v1, v1, Lf0/A;->a:Z
-
-    if-eqz v1, :cond_4a
-
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->i:Lf0/t0;
+    iget-boolean v1, v1, Lh0/C;->a:Z
 
     if-eqz v1, :cond_4a
 
-    iget-boolean v1, v1, Lf0/t0;->d:Z
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->i:Lh0/z0;
+
+    if-eqz v1, :cond_4a
+
+    iget-boolean v1, v1, Lh0/z0;->d:Z
 
     if-nez v1, :cond_4a
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     iget v2, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    invoke-virtual {v1, v2}, Ll5/b;->u(I)V
+    invoke-virtual {v1, v2}, Ln5/b;->u(I)V
 
-    goto/16 :goto_14
+    goto/16 :goto_17
 
     :sswitch_1
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v3, v2, Ll5/b;->e:Ll5/x;
+    iget-object v3, v2, Ln5/b;->e:Ln5/w;
 
-    iget v3, v3, Lh5/c;->i:I
+    iget v3, v3, Lj5/c;->i:I
 
     if-eqz v3, :cond_41
 
     move v3, v9
 
-    goto :goto_12
+    goto :goto_14
 
     :cond_41
     move v3, v8
 
-    :goto_12
+    :goto_14
     if-nez v3, :cond_4a
 
-    invoke-virtual {v2, v1}, Ll5/b;->u(I)V
+    invoke-virtual {v2, v1}, Ln5/b;->u(I)V
 
-    goto/16 :goto_14
+    goto/16 :goto_17
 
     :sswitch_2
-    invoke-static {}, LV3/e;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/e;->impl()Ljava/util/Optional;
 
     move-result-object v1
 
-    new-instance v2, LA/g;
+    new-instance v2, LC/p;
 
-    const/16 v3, 0x14
+    const/16 v3, 0xf
 
-    invoke-direct {v2, v3}, LA/g;-><init>(I)V
+    invoke-direct {v2, v3}, LC/p;-><init>(I)V
 
     invoke-virtual {v1, v2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -2576,22 +2580,22 @@
 
     move-result v1
 
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v3, v2, Ll5/b;->e:Ll5/x;
+    iget-object v3, v2, Ln5/b;->e:Ln5/w;
 
-    iget v3, v3, Lh5/c;->i:I
+    iget v3, v3, Lj5/c;->i:I
 
     if-eqz v3, :cond_42
 
     move v3, v9
 
-    goto :goto_13
+    goto :goto_15
 
     :cond_42
     move v3, v8
 
-    :goto_13
+    :goto_15
     if-eqz v3, :cond_43
 
     if-eqz v1, :cond_4a
@@ -2599,64 +2603,64 @@
     :cond_43
     iget v1, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    invoke-virtual {v2, v1}, Ll5/b;->u(I)V
+    invoke-virtual {v2, v1}, Ln5/b;->u(I)V
 
-    goto/16 :goto_14
+    goto/16 :goto_17
 
     :sswitch_3
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    invoke-virtual {v2, v1}, Ll5/b;->u(I)V
+    invoke-virtual {v2, v1}, Ln5/b;->u(I)V
 
-    goto/16 :goto_14
+    goto/16 :goto_17
 
     :sswitch_4
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    invoke-virtual {v2, v1}, Ll5/b;->u(I)V
+    invoke-virtual {v2, v1}, Ln5/b;->u(I)V
 
-    goto/16 :goto_14
+    goto/16 :goto_17
 
     :sswitch_5
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Le0/o;->P()Z
+    invoke-virtual {v1}, Lg0/s;->P()Z
 
     move-result v1
 
     if-eqz v1, :cond_44
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->O1()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->O1()Z
 
     move-result v1
 
     if-eqz v1, :cond_45
 
     :cond_44
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    iget-boolean v1, v1, Lf0/q0;->D:Z
+    iget-boolean v1, v1, Lh0/w0;->D:Z
 
     if-eqz v1, :cond_47
 
     :cond_45
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->p8()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->r8()Z
 
     move-result v1
 
@@ -2670,15 +2674,15 @@
 
     if-nez v1, :cond_46
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     iget v2, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    invoke-virtual {v1, v2}, Ll5/b;->u(I)V
+    invoke-virtual {v1, v2}, Ln5/b;->u(I)V
 
-    iput-boolean v9, v0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
+    iput-boolean v9, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
-    goto :goto_14
+    goto :goto_17
 
     :cond_46
     iget v1, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
@@ -2689,33 +2693,33 @@
 
     if-nez v1, :cond_4a
 
-    return v6
+    goto :goto_16
 
     :cond_47
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     iget v2, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    invoke-virtual {v1, v2}, Ll5/b;->u(I)V
+    invoke-virtual {v1, v2}, Ln5/b;->u(I)V
 
-    goto :goto_14
+    goto :goto_17
 
     :sswitch_6
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v2, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v2, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v2}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->S6()Z
+    invoke-virtual {v2}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->U6()Z
 
     move-result v2
 
     if-nez v2, :cond_48
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->p8()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->r8()Z
 
     move-result v1
 
@@ -2730,15 +2734,15 @@
 
     if-nez v1, :cond_49
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     iget v2, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    invoke-virtual {v1, v2}, Ll5/b;->u(I)V
+    invoke-virtual {v1, v2}, Ln5/b;->u(I)V
 
-    iput-boolean v9, v0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
+    iput-boolean v9, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
-    goto :goto_14
+    goto :goto_17
 
     :cond_49
     iget v1, v0, Lcom/android/camera/ui/CameraSnapView;->e:I
@@ -2749,42 +2753,43 @@
 
     if-nez v1, :cond_4a
 
+    :goto_16
     return v6
 
     :sswitch_7
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    invoke-virtual {v2, v1}, Ll5/b;->u(I)V
+    invoke-virtual {v2, v1}, Ln5/b;->u(I)V
 
-    goto :goto_14
+    goto :goto_17
 
     :sswitch_8
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    invoke-virtual {v2, v1}, Ll5/b;->u(I)V
+    invoke-virtual {v2, v1}, Ln5/b;->u(I)V
 
     :cond_4a
-    :goto_14
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    :goto_17
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v1
 
-    iget-boolean v1, v1, Lf0/q0;->z:Z
+    iget-boolean v1, v1, Lh0/w0;->z:Z
 
     if-eqz v1, :cond_4b
 
-    iput-boolean v8, v0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
+    iput-boolean v8, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
     :cond_4b
     iput-boolean v8, v0, Lcom/android/camera/ui/CameraSnapView;->g:Z
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->k7()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->m7()Z
 
     move-result v1
 
@@ -2796,7 +2801,7 @@
 
     if-eq v2, v1, :cond_4d
 
-    invoke-static {v1}, Lcom/android/camera/module/O;->n(I)Z
+    invoke-static {v1}, Lcom/android/camera/module/J;->n(I)Z
 
     move-result v2
 
@@ -2806,18 +2811,18 @@
 
     if-ne v2, v1, :cond_4c
 
-    goto :goto_15
+    goto :goto_18
 
     :cond_4c
     iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->f:Lcom/android/camera/ui/m0;
 
     invoke-interface {v1}, Lcom/android/camera/ui/m0;->onSnapPrepare()V
 
-    goto :goto_16
+    goto :goto_19
 
     :cond_4d
-    :goto_15
-    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
+    :goto_18
+    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
     if-nez v1, :cond_4f
 
@@ -2825,7 +2830,7 @@
 
     invoke-interface {v1}, Lcom/android/camera/ui/m0;->onSnapPrepare()V
 
-    goto :goto_16
+    goto :goto_19
 
     :cond_4e
     iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->f:Lcom/android/camera/ui/m0;
@@ -2833,18 +2838,18 @@
     invoke-interface {v1}, Lcom/android/camera/ui/m0;->onSnapPrepare()V
 
     :cond_4f
-    :goto_16
+    :goto_19
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v1
 
-    iput-wide v1, v0, Lcom/android/camera/ui/CameraSnapView;->h0:J
+    iput-wide v1, v0, Lcom/android/camera/ui/CameraSnapView;->g0:J
 
-    iget-wide v3, v0, Lcom/android/camera/ui/CameraSnapView;->i0:J
+    iget-wide v3, v0, Lcom/android/camera/ui/CameraSnapView;->h0:J
 
-    const-wide/16 v6, 0x0
+    const-wide/16 v16, 0x0
 
-    cmp-long v6, v3, v6
+    cmp-long v6, v3, v16
 
     if-lez v6, :cond_50
 
@@ -2855,7 +2860,7 @@
     invoke-interface {v6, v1, v2}, Lcom/android/camera/ui/m0;->onTrackSnapTaken(J)V
 
     :cond_50
-    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
+    iget-boolean v1, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
     if-nez v1, :cond_56
 
@@ -2900,7 +2905,7 @@
 
     iput v1, v0, Lcom/android/camera/ui/CameraSnapView;->H:F
 
-    goto :goto_17
+    goto :goto_1a
 
     :cond_52
     new-instance v1, Ljava/lang/StringBuilder;
@@ -2923,7 +2928,7 @@
 
     iput v15, v0, Lcom/android/camera/ui/CameraSnapView;->H:F
 
-    :goto_17
+    :goto_1a
     iput-boolean v9, v0, Lcom/android/camera/ui/CameraSnapView;->M:Z
 
     iget v1, v0, Lcom/android/camera/ui/CameraSnapView;->w:F
@@ -2970,9 +2975,9 @@
 
     move-result v1
 
-    const/4 v2, 0x3
+    const/4 v6, 0x3
 
-    if-ne v1, v2, :cond_53
+    if-ne v1, v6, :cond_53
 
     iput-boolean v8, v0, Lcom/android/camera/ui/CameraSnapView;->M:Z
 
@@ -2982,7 +2987,7 @@
 
     iput v1, v0, Lcom/android/camera/ui/CameraSnapView;->u:F
 
-    goto :goto_18
+    goto :goto_1b
 
     :cond_53
     iget v1, v0, Lcom/android/camera/ui/CameraSnapView;->C:F
@@ -2996,8 +3001,8 @@
     iput v1, v0, Lcom/android/camera/ui/CameraSnapView;->u:F
 
     :cond_54
-    :goto_18
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    :goto_1b
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     invoke-virtual {v1, v5}, Landroid/os/Handler;->hasMessages(I)Z
 
@@ -3005,7 +3010,7 @@
 
     if-eqz v1, :cond_55
 
-    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v1, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     invoke-virtual {v1, v5}, Landroid/os/Handler;->removeMessages(I)V
 
@@ -3014,22 +3019,22 @@
 
     if-lez v1, :cond_56
 
-    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object v2, v0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     int-to-long v3, v1
 
     invoke-virtual {v2, v5, v3, v4}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
     :cond_56
-    iput-boolean v8, v0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
+    iput-boolean v8, v0, Lcom/android/camera/ui/CameraSnapView;->i0:Z
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    iget v1, v0, Le0/o;->s:I
+    iget v1, v0, Lg0/s;->s:I
 
-    invoke-virtual {v0, v1}, Le0/o;->B(I)I
+    invoke-virtual {v0, v1}, Lg0/s;->B(I)I
 
     move-result v0
 
@@ -3041,13 +3046,13 @@
 
     move-result-object v0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v1
 
-    iget v2, v1, Le0/o;->s:I
+    iget v2, v1, Lg0/s;->s:I
 
-    invoke-virtual {v1, v2}, Le0/o;->B(I)I
+    invoke-virtual {v1, v2}, Lg0/s;->B(I)I
 
     move-result v1
 
@@ -3055,13 +3060,13 @@
 
     move-result-object v1
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v2
 
-    iget-object v2, v2, LF3/f;->a:LF3/b;
+    iget-object v2, v2, LH3/f;->a:LH3/b;
 
-    iget v2, v2, LF3/b;->a:I
+    iget v2, v2, LH3/b;->a:I
 
     invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -3081,16 +3086,14 @@
 
     const/16 v1, 0x11
 
-    invoke-static {v1, v0}, LY9/d;->h(I[Ljava/lang/Object;)V
+    invoke-static {v1, v0}, Laa/c;->i(I[Ljava/lang/Object;)V
 
-    :cond_57
-    :goto_19
     return v9
 
-    :cond_58
+    :cond_57
     const-string/jumbo v0, "this view is disabled. action="
 
-    invoke-static {v1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3099,6 +3102,8 @@
     invoke-static {v11, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return v8
+
+    nop
 
     :pswitch_data_0
     .packed-switch 0xb7
@@ -3154,7 +3159,7 @@
     .end sparse-switch
 .end method
 
-.method public final k(LU1/c;)V
+.method public final k(LW1/b;)V
     .locals 2
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -3162,11 +3167,11 @@
         type = 0x0
     .end annotation
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget v0, p1, LU1/c;->a:I
+    iget v0, p1, LW1/b;->a:I
 
     const/16 v1, 0xbe
 
@@ -3179,17 +3184,17 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Ll5/b;->g:Ll5/p;
+    iget-object v0, p0, Ln5/b;->g:Ln5/o;
 
-    iget-boolean p1, p1, LU1/c;->b:Z
+    iget-boolean p1, p1, LW1/b;->b:Z
 
-    iput-boolean p1, v0, Lh5/c;->b:Z
+    iput-boolean p1, v0, Lj5/c;->b:Z
 
     const p1, 0x3e8f5c29    # 0.28f
 
-    invoke-virtual {v0, p1}, Ll5/p;->q(F)V
+    invoke-virtual {v0, p1}, Ln5/o;->q(F)V
 
-    iget-object p1, p0, Ll5/b;->t:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Ln5/b;->t:Landroid/animation/ValueAnimator;
 
     if-eqz p1, :cond_1
 
@@ -3206,26 +3211,26 @@
 
     move-result-object p1
 
-    iput-object p1, p0, Ll5/b;->t:Landroid/animation/ValueAnimator;
+    iput-object p1, p0, Ln5/b;->t:Landroid/animation/ValueAnimator;
 
     const-wide/16 v0, 0x96
 
     invoke-virtual {p1, v0, v1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    iget-object p1, p0, Ll5/b;->t:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Ln5/b;->t:Landroid/animation/ValueAnimator;
 
-    new-instance v0, Ll5/c;
+    new-instance v0, Ln5/d;
 
-    invoke-direct {v0, p0}, Ll5/c;-><init>(Ll5/b;)V
+    invoke-direct {v0, p0}, Ln5/d;-><init>(Ln5/b;)V
 
     invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    iget-object p1, p0, Ll5/b;->t:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Ln5/b;->t:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p1}, Landroid/animation/ValueAnimator;->start()V
 
     :goto_0
-    iget-object p1, p0, Ll5/b;->A:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Ln5/b;->A:Landroid/animation/ValueAnimator;
 
     if-eqz p1, :cond_2
 
@@ -3235,7 +3240,7 @@
 
     if-eqz p1, :cond_2
 
-    iget-object p0, p0, Ll5/b;->A:Landroid/animation/ValueAnimator;
+    iget-object p0, p0, Ln5/b;->A:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->pause()V
 
@@ -3251,12 +3256,12 @@
     .end array-data
 .end method
 
-.method public final l(LU1/c;)V
+.method public final l(LW1/b;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    invoke-virtual {p0, p1}, Ll5/b;->n(LU1/c;)V
+    invoke-virtual {p0, p1}, Ln5/b;->n(LW1/b;)V
 
     return-void
 .end method
@@ -3264,11 +3269,11 @@
 .method public final m()V
     .locals 4
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v0, p0, Ll5/b;->c:Ll5/q;
+    iget-object v0, p0, Ln5/b;->c:Ln5/p;
 
-    iget-object v0, v0, Ll5/q;->L:Ljava/util/ArrayList;
+    iget-object v0, v0, Ln5/p;->L:Ljava/util/ArrayList;
 
     if-eqz v0, :cond_5
 
@@ -3281,9 +3286,9 @@
     goto :goto_1
 
     :cond_0
-    iget-object v0, p0, Ll5/b;->c:Ll5/q;
+    iget-object v0, p0, Ln5/b;->c:Ln5/p;
 
-    iget-object v1, v0, Ll5/q;->L:Ljava/util/ArrayList;
+    iget-object v1, v0, Ln5/p;->L:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
 
@@ -3294,7 +3299,7 @@
     goto :goto_0
 
     :cond_1
-    iget-object v1, v0, Ll5/q;->L:Ljava/util/ArrayList;
+    iget-object v1, v0, Ln5/p;->L:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
@@ -3306,7 +3311,7 @@
 
     invoke-virtual {v1, v2}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
-    iget-object v1, v0, Ll5/q;->M:Ljava/util/ArrayList;
+    iget-object v1, v0, Ln5/p;->M:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
 
@@ -3314,7 +3319,7 @@
 
     if-nez v1, :cond_2
 
-    iget-object v1, v0, Ll5/q;->M:Ljava/util/ArrayList;
+    iget-object v1, v0, Ln5/p;->M:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->size()I
 
@@ -3325,7 +3330,7 @@
     invoke-virtual {v1, v2}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
     :cond_2
-    iget-object v1, v0, Ll5/q;->L:Ljava/util/ArrayList;
+    iget-object v1, v0, Ln5/p;->L:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
 
@@ -3335,14 +3340,14 @@
 
     const/4 v1, 0x0
 
-    iput v1, v0, Lh5/c;->a:F
+    iput v1, v0, Lj5/c;->a:F
 
     goto :goto_0
 
     :cond_3
-    iget-object v1, v0, Ll5/q;->L:Ljava/util/ArrayList;
+    iget-object v1, v0, Ln5/p;->L:Ljava/util/ArrayList;
 
-    invoke-static {v3, v1}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v3, v1}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -3352,9 +3357,9 @@
 
     move-result v1
 
-    iput v1, v0, Lh5/c;->a:F
+    iput v1, v0, Lj5/c;->a:F
 
-    iget-object v1, v0, Ll5/q;->M:Ljava/util/ArrayList;
+    iget-object v1, v0, Ln5/p;->M:Ljava/util/ArrayList;
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
 
@@ -3365,9 +3370,9 @@
     goto :goto_0
 
     :cond_4
-    iget-object v0, v0, Ll5/q;->M:Ljava/util/ArrayList;
+    iget-object v0, v0, Ln5/p;->M:Ljava/util/ArrayList;
 
-    invoke-static {v3, v0}, Landroidx/appcompat/app/h;->h(ILjava/util/ArrayList;)Ljava/lang/Object;
+    invoke-static {v3, v0}, LC/g2;->e(ILjava/util/ArrayList;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -3425,7 +3430,7 @@
 
     iput v2, p0, Lcom/android/camera/ui/CameraSnapView;->A:F
 
-    iget-object v6, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v6, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     iget v1, p0, Lcom/android/camera/ui/CameraSnapView;->p:I
 
@@ -3482,7 +3487,7 @@
 
     const/4 v13, 0x0
 
-    invoke-virtual/range {v6 .. v13}, Ll5/b;->r(FFFZZZZ)V
+    invoke-virtual/range {v6 .. v13}, Ln5/b;->r(FFFZZZZ)V
 
     :cond_4
     iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->f:Lcom/android/camera/ui/m0;
@@ -3498,13 +3503,13 @@
 .method public final o(Z)V
     .locals 3
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
     if-nez v0, :cond_0
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Lcom/android/camera/ui/CameraSnapView;->n()V
@@ -3531,9 +3536,10 @@
 
     const/4 p1, 0x1
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/CameraSnapView;->i0:Z
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -3544,7 +3550,7 @@
 
     const/4 p1, 0x0
 
-    iput-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
+    iput-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->m0:Landroid/graphics/Rect;
 
     return-void
 .end method
@@ -3554,20 +3560,20 @@
 
     invoke-super {p0}, Landroid/view/View;->onDetachedFromWindow()V
 
-    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Ll5/b;->b()V
+    invoke-virtual {v0}, Ln5/b;->b()V
 
-    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     invoke-virtual {v0, v1}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->k:Lcom/android/camera/ui/h;
+    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->k:Lcom/android/camera/ui/g;
 
     if-eqz v0, :cond_1
 
@@ -3575,11 +3581,11 @@
 
     move-result-object v0
 
-    iget-object v2, p0, Lcom/android/camera/ui/CameraSnapView;->k:Lcom/android/camera/ui/h;
+    iget-object v2, p0, Lcom/android/camera/ui/CameraSnapView;->k:Lcom/android/camera/ui/g;
 
     invoke-virtual {v0, v2}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
-    iput-object v1, p0, Lcom/android/camera/ui/CameraSnapView;->k:Lcom/android/camera/ui/h;
+    iput-object v1, p0, Lcom/android/camera/ui/CameraSnapView;->k:Lcom/android/camera/ui/g;
 
     :cond_1
     return-void
@@ -3590,11 +3596,11 @@
 
     invoke-super {p0, p1}, Landroid/view/View;->onDraw(Landroid/graphics/Canvas;)V
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0, p1}, Ll5/b;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {p0, p1}, Ln5/b;->draw(Landroid/graphics/Canvas;)V
 
     :cond_0
     return-void
@@ -3613,7 +3619,7 @@
 
     invoke-super {p0, p1, p2}, Landroid/view/View;->onMeasure(II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p1}, Landroid/view/View$MeasureSpec;->getSize(I)I
@@ -3648,7 +3654,7 @@
 
     iput p1, p0, Lcom/android/camera/ui/CameraSnapView;->C:F
 
-    iget-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     if-eqz p1, :cond_1
 
@@ -3662,7 +3668,7 @@
 
     float-to-int v0, p2
 
-    iput v0, p1, Ll5/b;->o:I
+    iput v0, p1, Ln5/b;->o:I
 
     const/high16 v0, 0x40000000    # 2.0f
 
@@ -3676,36 +3682,35 @@
 
     div-float/2addr p0, v0
 
-    iget-object p2, p1, Ll5/b;->c:Ll5/q;
+    iget-object p2, p1, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {p2, v1, v2, p0}, Lh5/c;->g(FFF)V
+    invoke-virtual {p2, v1, v2, p0}, Lj5/c;->g(FFF)V
 
-    iget-object p2, p1, Ll5/b;->d:Ll5/v;
+    iget-object p2, p1, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p2, v1, v2, p0}, Lh5/c;->g(FFF)V
+    invoke-virtual {p2, v1, v2, p0}, Lj5/c;->g(FFF)V
 
-    iget-object p2, p1, Ll5/b;->e:Ll5/x;
+    iget-object p2, p1, Ln5/b;->e:Ln5/w;
 
-    invoke-virtual {p2, v1, v2, p0}, Lh5/c;->g(FFF)V
+    invoke-virtual {p2, v1, v2, p0}, Lj5/c;->g(FFF)V
 
-    iget-object p2, p1, Ll5/b;->f:Ll5/o;
+    iget-object p2, p1, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {p2, v1, v2, p0}, Lh5/c;->g(FFF)V
+    invoke-virtual {p2, v1, v2, p0}, Lj5/c;->g(FFF)V
 
-    iget-object p2, p1, Ll5/b;->g:Ll5/p;
+    iget-object p2, p1, Ln5/b;->g:Ln5/o;
 
-    invoke-virtual {p2, v1, v2, p0}, Lh5/c;->g(FFF)V
+    invoke-virtual {p2, v1, v2, p0}, Lj5/c;->g(FFF)V
 
-    iget-object p2, p1, Ll5/b;->h:Ll5/u;
+    iget-object p2, p1, Ln5/b;->h:Ln5/t;
 
-    invoke-virtual {p2, v1, v2, p0}, Ll5/u;->g(FFF)V
+    invoke-virtual {p2, v1, v2, p0}, Ln5/t;->g(FFF)V
 
-    iget-object p1, p1, Ll5/b;->i:Ll5/B;
+    iget-object p1, p1, Ln5/b;->i:Ln5/A;
 
-    invoke-virtual {p1, v1, v2, p0}, Lh5/c;->g(FFF)V
+    invoke-virtual {p1, v1, v2, p0}, Lj5/c;->g(FFF)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -3735,7 +3740,7 @@
     return p0
 .end method
 
-.method public final p(LU1/c;)V
+.method public final p(LW1/b;)V
     .locals 2
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -3743,11 +3748,11 @@
         type = 0x0
     .end annotation
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget v0, p1, LU1/c;->a:I
+    iget v0, p1, LW1/b;->a:I
 
     const/16 v1, 0xbe
 
@@ -3760,17 +3765,17 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Ll5/b;->g:Ll5/p;
+    iget-object v0, p0, Ln5/b;->g:Ln5/o;
 
-    iget-boolean p1, p1, LU1/c;->b:Z
+    iget-boolean p1, p1, LW1/b;->b:Z
 
-    iput-boolean p1, v0, Lh5/c;->b:Z
+    iput-boolean p1, v0, Lj5/c;->b:Z
 
     const p1, 0x3e4ccccd    # 0.2f
 
-    invoke-virtual {v0, p1}, Ll5/p;->q(F)V
+    invoke-virtual {v0, p1}, Ln5/o;->q(F)V
 
-    iget-object p1, p0, Ll5/b;->t:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Ln5/b;->t:Landroid/animation/ValueAnimator;
 
     if-eqz p1, :cond_1
 
@@ -3787,57 +3792,59 @@
 
     move-result-object p1
 
-    iput-object p1, p0, Ll5/b;->t:Landroid/animation/ValueAnimator;
+    iput-object p1, p0, Ln5/b;->t:Landroid/animation/ValueAnimator;
 
     const-wide/16 v0, 0x96
 
     invoke-virtual {p1, v0, v1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
 
-    iget-object p1, p0, Ll5/b;->t:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Ln5/b;->t:Landroid/animation/ValueAnimator;
 
-    new-instance v0, Ll5/d;
+    new-instance v0, Lf3/d;
 
-    invoke-direct {v0, p0}, Ll5/d;-><init>(Ll5/b;)V
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p0, v1}, Lf3/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    iget-object p1, p0, Ll5/b;->t:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Ln5/b;->t:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p1}, Landroid/animation/ValueAnimator;->start()V
 
     :goto_0
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/m0;
+    const-class v0, LX3/m0;
 
-    invoke-virtual {p1, v0}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {p1, v0}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
 
     move-result-object p1
 
-    check-cast p1, LV3/m0;
+    check-cast p1, LX3/m0;
 
     if-eqz p1, :cond_2
 
-    invoke-interface {p1}, LV3/m0;->getRecordSpeed()F
+    invoke-interface {p1}, LX3/m0;->getRecordSpeed()F
 
     move-result v0
 
-    iput v0, p0, Ll5/b;->x:F
+    iput v0, p0, Ln5/b;->x:F
 
-    invoke-interface {p1}, LV3/m0;->getTotalRecordingTime()J
-
-    move-result-wide v0
-
-    iput-wide v0, p0, Ll5/b;->y:J
-
-    invoke-interface {p1}, LV3/m0;->getStartRecordingTime()J
+    invoke-interface {p1}, LX3/m0;->getTotalRecordingTime()J
 
     move-result-wide v0
 
-    iput-wide v0, p0, Ll5/b;->w:J
+    iput-wide v0, p0, Ln5/b;->y:J
+
+    invoke-interface {p1}, LX3/m0;->getStartRecordingTime()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, Ln5/b;->w:J
 
     :cond_2
-    iget-object p1, p0, Ll5/b;->A:Landroid/animation/ValueAnimator;
+    iget-object p1, p0, Ln5/b;->A:Landroid/animation/ValueAnimator;
 
     if-eqz p1, :cond_3
 
@@ -3847,14 +3854,12 @@
 
     if-eqz p1, :cond_3
 
-    iget-object p0, p0, Ll5/b;->A:Landroid/animation/ValueAnimator;
+    iget-object p0, p0, Ln5/b;->A:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->resume()V
 
     :cond_3
     return-void
-
-    nop
 
     :array_0
     .array-data 4
@@ -3866,13 +3871,13 @@
 .method public final performClick()Z
     .locals 2
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v1, v0, LA/t2;->d:Z
+    iget-boolean v1, v0, LC/a2;->d:Z
 
     if-nez v1, :cond_1
 
-    iget-boolean v0, v0, LA/t2;->e:Z
+    iget-boolean v0, v0, LC/a2;->e:Z
 
     if-eqz v0, :cond_0
 
@@ -3889,7 +3894,7 @@
     :goto_0
     invoke-super {p0}, Landroid/view/View;->performClick()Z
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     const/4 v0, 0x0
 
@@ -3907,7 +3912,7 @@
 
     const-string v0, "setSnapNumVisible "
 
-    invoke-static {v0, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3919,7 +3924,7 @@
 
     invoke-static {v2, v0, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     const/4 v1, 0x0
 
@@ -3927,26 +3932,26 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v2, v0, Ll5/b;->f:Ll5/o;
+    iget-object v2, v0, Ln5/b;->f:Ln5/n;
 
-    iget v3, v2, Ll5/o;->T:I
+    iget v3, v2, Ln5/n;->T:I
 
-    iput v3, v2, Ll5/o;->S:I
+    iput v3, v2, Ln5/n;->S:I
 
     const/16 v3, 0xff
 
-    iput v3, v2, Ll5/o;->U:I
+    iput v3, v2, Ln5/n;->U:I
 
-    iput-object v1, v2, Ll5/o;->Q:Ljava/lang/String;
+    iput-object v1, v2, Ln5/n;->Q:Ljava/lang/String;
 
-    invoke-virtual {v2}, Ll5/o;->h()V
+    invoke-virtual {v2}, Ln5/n;->h()V
 
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     :cond_0
     if-nez p1, :cond_1
 
-    iput-object v1, p0, Lcom/android/camera/ui/CameraSnapView;->n0:Landroid/graphics/Rect;
+    iput-object v1, p0, Lcom/android/camera/ui/CameraSnapView;->m0:Landroid/graphics/Rect;
 
     :cond_1
     return-void
@@ -3973,53 +3978,53 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_1
+    return-void
 
     :cond_0
-    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     if-eqz p1, :cond_1
 
-    iget-object v1, v0, Ll5/b;->d:Ll5/v;
+    iget-object v1, v0, Ln5/b;->d:Ln5/u;
 
     const/16 v2, 0xff
 
-    invoke-virtual {v1, v2}, Lh5/c;->e(I)V
+    invoke-virtual {v1, v2}, Lj5/c;->e(I)V
 
-    iget-object v1, v0, Ll5/b;->f:Ll5/o;
+    iget-object v1, v0, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {v1, v2}, Ll5/o;->p(I)V
+    invoke-virtual {v1, v2}, Ln5/n;->p(I)V
 
     if-eqz p2, :cond_2
 
-    iget-object p2, v0, Ll5/b;->f:Ll5/o;
+    iget-object p2, v0, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {p2, v2}, Ll5/o;->r(I)V
+    invoke-virtual {p2, v2}, Ln5/n;->r(I)V
 
-    iget-object p2, v0, Ll5/b;->d:Ll5/v;
+    iget-object p2, v0, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p2, v2}, Lh5/c;->i(I)V
+    invoke-virtual {p2, v2}, Lj5/c;->i(I)V
 
     goto :goto_0
 
     :cond_1
-    iget-object p2, v0, Ll5/b;->d:Ll5/v;
+    iget-object p2, v0, Ln5/b;->d:Ln5/u;
 
     const/16 v1, 0x4d
 
-    invoke-virtual {p2, v1}, Lh5/c;->e(I)V
+    invoke-virtual {p2, v1}, Lj5/c;->e(I)V
 
-    iget-object p2, v0, Ll5/b;->d:Ll5/v;
+    iget-object p2, v0, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {p2, v1}, Lh5/c;->i(I)V
+    invoke-virtual {p2, v1}, Lj5/c;->i(I)V
 
-    iget-object p2, v0, Ll5/b;->f:Ll5/o;
+    iget-object p2, v0, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {p2, v1}, Ll5/o;->p(I)V
+    invoke-virtual {p2, v1}, Ln5/n;->p(I)V
 
-    iget-object p2, v0, Ll5/b;->f:Ll5/o;
+    iget-object p2, v0, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {p2, v1}, Ll5/o;->r(I)V
+    invoke-virtual {p2, v1}, Ln5/n;->r(I)V
 
     :cond_2
     :goto_0
@@ -4028,7 +4033,6 @@
     :cond_3
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/CameraSnapView;->setSnapClickEnable(Z)V
 
-    :goto_1
     return-void
 .end method
 
@@ -4040,45 +4044,45 @@
         type = 0x0
     .end annotation
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v0, p0, Ll5/b;->d:Ll5/v;
+    iget-object v0, p0, Ln5/b;->d:Ln5/u;
 
-    iget v1, v0, Lh5/c;->m:F
+    iget v1, v0, Lj5/c;->m:F
 
-    iget v2, v0, Lh5/c;->n:I
+    iget v2, v0, Lj5/c;->n:I
 
-    iget v3, v0, Lh5/c;->o:I
+    iget v3, v0, Lj5/c;->o:I
 
-    iget v0, v0, Lh5/c;->p:F
+    iget v0, v0, Lj5/c;->p:F
 
-    iget-object p0, p0, Ll5/b;->g:Ll5/p;
+    iget-object p0, p0, Ln5/b;->g:Ln5/o;
 
-    invoke-virtual {p0, v1, v2, v3, v0}, Lh5/c;->l(FIIF)V
+    invoke-virtual {p0, v1, v2, v3, v0}, Lj5/c;->l(FIIF)V
 
-    invoke-virtual {p0}, Lh5/c;->h()V
+    invoke-virtual {p0}, Lj5/c;->h()V
 
-    new-instance v0, Ll5/t;
+    new-instance v0, Ln5/s;
 
-    invoke-direct {v0, p0}, Ll5/C;-><init>(Lh5/c;)V
+    invoke-direct {v0, p0}, Ln5/B;-><init>(Lj5/c;)V
 
     const/high16 v1, 0x3f800000    # 1.0f
 
-    iput v1, v0, Ll5/t;->b:F
+    iput v1, v0, Ln5/s;->b:F
 
     const/high16 v1, 0x3f400000    # 0.75f
 
-    iput v1, v0, Ll5/t;->c:F
+    iput v1, v0, Ln5/s;->c:F
 
     const v1, 0x3df5c28f    # 0.12f
 
-    iput v1, v0, Ll5/t;->f:F
+    iput v1, v0, Ln5/s;->f:F
 
     new-instance v1, Landroid/graphics/Paint;
 
     invoke-direct {v1}, Landroid/graphics/Paint;-><init>()V
 
-    iput-object v1, v0, Ll5/t;->j:Landroid/graphics/Paint;
+    iput-object v1, v0, Ln5/s;->j:Landroid/graphics/Paint;
 
     const/4 v2, 0x1
 
@@ -4088,7 +4092,7 @@
 
     invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    iget v2, p0, Lh5/c;->n:I
+    iget v2, p0, Lj5/c;->n:I
 
     invoke-virtual {v1, v2}, Landroid/graphics/Paint;->setColor(I)V
 
@@ -4096,29 +4100,29 @@
 
     invoke-direct {v1}, Landroid/graphics/RectF;-><init>()V
 
-    iput-object v1, v0, Ll5/t;->d:Landroid/graphics/RectF;
+    iput-object v1, v0, Ln5/s;->d:Landroid/graphics/RectF;
 
     new-instance v1, Landroid/graphics/RectF;
 
     invoke-direct {v1}, Landroid/graphics/RectF;-><init>()V
 
-    iput-object v1, v0, Ll5/t;->e:Landroid/graphics/RectF;
+    iput-object v1, v0, Ln5/s;->e:Landroid/graphics/RectF;
 
     const v1, 0x3eba5e35    # 0.364f
 
-    invoke-static {v1}, Ls0/e;->b(F)I
+    invoke-static {v1}, Lu0/d;->b(F)I
 
     move-result v1
 
     int-to-float v1, v1
 
-    iput v1, v0, Ll5/t;->k:F
+    iput v1, v0, Ln5/s;->k:F
 
-    iput-object v0, p0, Ll5/p;->N:Ll5/C;
+    iput-object v0, p0, Ln5/o;->N:Ln5/B;
 
     const/4 v0, 0x0
 
-    iput v0, p0, Lh5/c;->e:I
+    iput v0, p0, Lj5/c;->e:I
 
     return-void
 .end method
@@ -4126,7 +4130,7 @@
 .method public setCancelRespond(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/CameraSnapView;->k0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/CameraSnapView;->j0:Z
 
     return-void
 .end method
@@ -4136,7 +4140,7 @@
 
     invoke-virtual {p0, p1}, Lcom/android/camera/ui/CameraSnapView;->setSnapClickEnable(Z)V
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     const/16 v0, 0xff
 
@@ -4144,40 +4148,40 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v2, p0, Ll5/b;->d:Ll5/v;
+    iget-object v2, p0, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v2, v1}, Lh5/c;->e(I)V
+    invoke-virtual {v2, v1}, Lj5/c;->e(I)V
 
-    iget-object v2, p0, Ll5/b;->f:Ll5/o;
+    iget-object v2, p0, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {v2, v1}, Ll5/o;->r(I)V
+    invoke-virtual {v2, v1}, Ln5/n;->r(I)V
 
-    iget-object v1, p0, Ll5/b;->d:Ll5/v;
+    iget-object v1, p0, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v1, v0}, Lh5/c;->i(I)V
+    invoke-virtual {v1, v0}, Lj5/c;->i(I)V
 
-    iget-object v1, p0, Ll5/b;->f:Ll5/o;
+    iget-object v1, p0, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {v1, v0}, Ll5/o;->r(I)V
+    invoke-virtual {v1, v0}, Ln5/n;->r(I)V
 
     goto :goto_0
 
     :cond_0
-    iget-object v2, p0, Ll5/b;->d:Ll5/v;
+    iget-object v2, p0, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v2, v0}, Lh5/c;->e(I)V
+    invoke-virtual {v2, v0}, Lj5/c;->e(I)V
 
-    iget-object v2, p0, Ll5/b;->f:Ll5/o;
+    iget-object v2, p0, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {v2, v0}, Ll5/o;->r(I)V
+    invoke-virtual {v2, v0}, Ln5/n;->r(I)V
 
-    iget-object v0, p0, Ll5/b;->d:Ll5/v;
+    iget-object v0, p0, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v0, v1}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v1}, Lj5/c;->i(I)V
 
-    iget-object v0, p0, Ll5/b;->f:Ll5/o;
+    iget-object v0, p0, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {v0, v1}, Ll5/o;->r(I)V
+    invoke-virtual {v0, v1}, Ln5/n;->r(I)V
 
     :goto_0
     const/4 v0, 0x2
@@ -4190,7 +4194,7 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Ll5/b;->m:Landroid/animation/ValueAnimator;
+    iput-object v0, p0, Ln5/b;->m:Landroid/animation/ValueAnimator;
 
     const-wide/16 v1, 0x190
 
@@ -4198,31 +4202,31 @@
 
     move-result-object v0
 
-    new-instance v1, Lij/f;
+    new-instance v1, Lmj/f;
 
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    iget-object v0, p0, Ll5/b;->m:Landroid/animation/ValueAnimator;
+    iget-object v0, p0, Ln5/b;->m:Landroid/animation/ValueAnimator;
 
-    new-instance v1, LX1/a;
+    new-instance v1, LJa/b;
 
-    const/4 v2, 0x1
+    const/4 v2, 0x3
 
-    invoke-direct {v1, p0, v2}, LX1/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LJa/b;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
-    iget-object v0, p0, Ll5/b;->m:Landroid/animation/ValueAnimator;
+    iget-object v0, p0, Ln5/b;->m:Landroid/animation/ValueAnimator;
 
-    new-instance v1, Ll5/g;
+    new-instance v1, Ln5/g;
 
-    invoke-direct {v1, p0, p1}, Ll5/g;-><init>(Ll5/b;Z)V
+    invoke-direct {v1, p0, p1}, Ln5/g;-><init>(Ln5/b;Z)V
 
     invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    iget-object p0, p0, Ll5/b;->m:Landroid/animation/ValueAnimator;
+    iget-object p0, p0, Ln5/b;->m:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 
@@ -4242,13 +4246,13 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     if-eqz p0, :cond_0
 
-    iget-object v0, p0, Ll5/b;->g:Ll5/p;
+    iget-object v0, p0, Ln5/b;->g:Ln5/o;
 
-    iput-object p1, v0, Ll5/p;->L:Ljava/lang/String;
+    iput-object p1, v0, Ln5/o;->L:Ljava/lang/String;
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -4256,28 +4260,28 @@
     return-void
 .end method
 
-.method public setParameters(Lf0/t0;)V
+.method public setParameters(Lh0/z0;)V
     .locals 2
 
-    iput-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->i:Lf0/t0;
+    iput-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->i:Lh0/z0;
 
     const-wide/16 v0, 0x0
 
-    iput-wide v0, p0, Lcom/android/camera/ui/CameraSnapView;->i0:J
+    iput-wide v0, p0, Lcom/android/camera/ui/CameraSnapView;->h0:J
 
-    iget v0, p1, Lf0/t0;->a:I
+    iget v0, p1, Lh0/z0;->a:I
 
     iput v0, p0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    iget-boolean v0, p0, Lcom/android/camera/ui/CameraSnapView;->e0:Z
+    iget-boolean v0, p0, Lcom/android/camera/ui/CameraSnapView;->d0:Z
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Le0/o;->O()Z
+    invoke-virtual {v0}, Lg0/s;->O()Z
 
     move-result v0
 
@@ -4285,7 +4289,7 @@
 
     iget v0, p0, Lcom/android/camera/ui/CameraSnapView;->e:I
 
-    invoke-static {v0}, Lcom/android/camera/data/data/s;->i0(I)Z
+    invoke-static {v0}, Lcom/android/camera/data/data/s;->j0(I)Z
 
     move-result v0
 
@@ -4299,97 +4303,97 @@
     const/4 v0, 0x0
 
     :goto_0
-    iput-boolean v0, p0, Lcom/android/camera/ui/CameraSnapView;->f0:Z
+    iput-boolean v0, p0, Lcom/android/camera/ui/CameraSnapView;->e0:Z
 
-    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     if-nez v0, :cond_1
 
-    new-instance v0, Ll5/b;
+    new-instance v0, Ln5/b;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, Ll5/b;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v1}, Ln5/b;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iput-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     iget v1, p0, Lcom/android/camera/ui/CameraSnapView;->o:F
 
-    iput v1, v0, Ll5/b;->a:F
+    iput v1, v0, Ln5/b;->a:F
 
     invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
-    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     invoke-virtual {v0, p0}, Landroid/graphics/drawable/Drawable;->setCallback(Landroid/graphics/drawable/Drawable$Callback;)V
 
-    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->p8()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->r8()Z
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    invoke-virtual {v0, p1}, Ll5/b;->j(Lf0/t0;)V
+    invoke-virtual {v0, p1}, Ln5/b;->j(Lh0/z0;)V
 
     goto :goto_1
 
     :cond_1
-    iget-object v1, v0, Ll5/b;->c:Ll5/q;
+    iget-object v1, v0, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {v1}, Ll5/q;->d()V
+    invoke-virtual {v1}, Ln5/p;->d()V
 
-    iget-object v1, v0, Ll5/b;->d:Ll5/v;
+    iget-object v1, v0, Ln5/b;->d:Ln5/u;
 
-    invoke-virtual {v1}, Ll5/v;->d()V
+    invoke-virtual {v1}, Ln5/u;->d()V
 
-    iget-object v1, v0, Ll5/b;->e:Ll5/x;
+    iget-object v1, v0, Ln5/b;->e:Ln5/w;
 
-    invoke-virtual {v1}, Ll5/x;->d()V
+    invoke-virtual {v1}, Ln5/w;->d()V
 
-    iget-object v1, v0, Ll5/b;->f:Ll5/o;
+    iget-object v1, v0, Ln5/b;->f:Ln5/n;
 
-    invoke-virtual {v1}, Lh5/c;->d()V
+    invoke-virtual {v1}, Lj5/c;->d()V
 
-    iget-object v1, v0, Ll5/b;->g:Ll5/p;
+    iget-object v1, v0, Ln5/b;->g:Ln5/o;
 
-    invoke-virtual {v1}, Ll5/p;->d()V
+    invoke-virtual {v1}, Ln5/o;->d()V
 
-    iget-object v1, v0, Ll5/b;->h:Ll5/u;
+    iget-object v1, v0, Ln5/b;->h:Ln5/t;
 
-    invoke-virtual {v1}, Ll5/u;->h()V
+    invoke-virtual {v1}, Ln5/t;->h()V
 
-    iget-object v0, v0, Ll5/b;->i:Ll5/B;
+    iget-object v0, v0, Ln5/b;->i:Ln5/A;
 
-    invoke-virtual {v0}, Lh5/c;->d()V
+    invoke-virtual {v0}, Lj5/c;->d()V
 
-    iget-boolean v0, p1, Lf0/t0;->b:Z
+    iget-boolean v0, p1, Lh0/z0;->b:Z
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    invoke-virtual {v0, p1}, Ll5/b;->i(Lf0/t0;)V
+    invoke-virtual {v0, p1}, Ln5/b;->i(Lh0/z0;)V
 
-    iget-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    invoke-virtual {p1}, Ll5/b;->q()V
+    invoke-virtual {p1}, Ln5/b;->q()V
 
     goto :goto_1
 
     :cond_2
-    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object v0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    invoke-virtual {v0, p1}, Ll5/b;->j(Lf0/t0;)V
+    invoke-virtual {v0, p1}, Ln5/b;->j(Lh0/z0;)V
 
     invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
 
@@ -4415,11 +4419,11 @@
 
     iput p1, p0, Lcom/android/camera/ui/CameraSnapView;->o:F
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     if-eqz p0, :cond_0
 
-    iput p1, p0, Ll5/b;->a:F
+    iput p1, p0, Ln5/b;->a:F
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -4438,25 +4442,25 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v0, p0, Ll5/b;->c:Ll5/q;
+    iget-object v0, p0, Ln5/b;->c:Ln5/p;
 
-    invoke-virtual {v0}, Ll5/q;->o()V
+    invoke-virtual {v0}, Ln5/p;->o()V
 
-    iget-object v0, p0, Ll5/b;->c:Ll5/q;
+    iget-object v0, p0, Ln5/b;->c:Ln5/p;
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v1}, Ll5/q;->p(Z)V
+    invoke-virtual {v0, v1}, Ln5/p;->p(Z)V
 
-    iget-object v0, p0, Ll5/b;->c:Ll5/q;
+    iget-object v0, p0, Ln5/b;->c:Ln5/p;
 
     const/4 v2, 0x0
 
-    iput v2, v0, Ll5/q;->O:I
+    iput v2, v0, Ln5/p;->O:I
 
-    iget-object v2, v0, Ll5/q;->L:Ljava/util/ArrayList;
+    iget-object v2, v0, Ln5/p;->L:Ljava/util/ArrayList;
 
     if-nez v2, :cond_0
 
@@ -4464,7 +4468,7 @@
 
     invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v2, v0, Ll5/q;->L:Ljava/util/ArrayList;
+    iput-object v2, v0, Ln5/p;->L:Ljava/util/ArrayList;
 
     goto :goto_0
 
@@ -4475,13 +4479,13 @@
 
     if-nez v2, :cond_1
 
-    iget-object v2, v0, Ll5/q;->L:Ljava/util/ArrayList;
+    iget-object v2, v0, Ln5/p;->L:Ljava/util/ArrayList;
 
     invoke-virtual {v2}, Ljava/util/ArrayList;->clear()V
 
     :cond_1
     :goto_0
-    invoke-static {v1, p1}, LE5/a;->e(ILjava/util/List;)Ljava/lang/Object;
+    invoke-static {v1, p1}, LIg/v0;->i(ILjava/util/List;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -4491,11 +4495,11 @@
 
     move-result v2
 
-    iput v2, v0, Lh5/c;->a:F
+    iput v2, v0, Lj5/c;->a:F
 
-    iput-boolean v1, v0, Lh5/c;->c:Z
+    iput-boolean v1, v0, Lj5/c;->c:Z
 
-    iget-object v0, v0, Ll5/q;->L:Ljava/util/ArrayList;
+    iget-object v0, v0, Ln5/p;->L:Ljava/util/ArrayList;
 
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
@@ -4509,7 +4513,7 @@
 
     const-string v0, "setClickEnable: "
 
-    invoke-static {v0, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v0, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v0
 
@@ -4531,13 +4535,13 @@
 
     invoke-virtual {p0}, Lcom/android/camera/ui/CameraSnapView;->n()V
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->g0:Lcom/android/camera/ui/CameraSnapView$a;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->f0:Lcom/android/camera/ui/CameraSnapView$a;
 
     const/4 p1, 0x0
 
     invoke-virtual {p0, p1}, Landroid/os/Handler;->removeCallbacksAndMessages(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->f:Lcom/android/camera/ui/m0;
@@ -4548,26 +4552,25 @@
 
     iput-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->s:Ljava/lang/Boolean;
 
-    iget-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->k:Lcom/android/camera/ui/h;
+    iget-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->k:Lcom/android/camera/ui/g;
 
     if-nez p1, :cond_1
 
-    new-instance p1, Lcom/android/camera/ui/h;
+    new-instance p1, Lcom/android/camera/ui/g;
 
-    invoke-direct {p1, p0}, Lcom/android/camera/ui/h;-><init>(Lcom/android/camera/ui/CameraSnapView;)V
+    invoke-direct {p1, p0}, Lcom/android/camera/ui/g;-><init>(Lcom/android/camera/ui/CameraSnapView;)V
 
-    iput-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->k:Lcom/android/camera/ui/h;
+    iput-object p1, p0, Lcom/android/camera/ui/CameraSnapView;->k:Lcom/android/camera/ui/g;
 
     invoke-virtual {p0}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
 
     move-result-object p1
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->k:Lcom/android/camera/ui/h;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->k:Lcom/android/camera/ui/g;
 
     invoke-virtual {p1, p0}, Landroid/view/ViewTreeObserver;->addOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -4582,17 +4585,17 @@
 .method public setSnapNumValue(I)V
     .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     if-eqz p0, :cond_0
 
-    iget-object v0, p0, Ll5/b;->f:Ll5/o;
+    iget-object v0, p0, Ln5/b;->f:Ln5/n;
 
     invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
     move-result-object p1
 
-    iput-object p1, v0, Ll5/o;->Q:Ljava/lang/String;
+    iput-object p1, v0, Ln5/n;->Q:Ljava/lang/String;
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -4614,13 +4617,13 @@
         type = 0x0
     .end annotation
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v0, p0, Ll5/b;->c:Ll5/q;
+    iget-object v0, p0, Ln5/b;->c:Ln5/p;
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lh5/c;->b:Z
+    iput-boolean v1, v0, Lj5/c;->b:Z
 
     int-to-float p1, p1
 
@@ -4638,7 +4641,7 @@
 
     int-to-float p1, p1
 
-    iput p1, v0, Lh5/c;->a:F
+    iput p1, v0, Lj5/c;->a:F
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
@@ -4653,14 +4656,14 @@
     return-void
 .end method
 
-.method public final t(LU1/c;)V
+.method public final t(LW1/b;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0, p1}, Ll5/b;->y(LU1/c;)V
+    invoke-virtual {p0, p1}, Ln5/b;->y(LW1/b;)V
 
     :cond_0
     return-void
@@ -4669,29 +4672,29 @@
 .method public final u(I)V
     .locals 3
 
-    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ll5/b;
+    iget-object p0, p0, Lcom/android/camera/ui/CameraSnapView;->d:Ln5/b;
 
-    iget-object v0, p0, Ll5/b;->g:Ll5/p;
+    iget-object v0, p0, Ln5/b;->g:Ln5/o;
 
     const/16 v1, 0xff
 
-    invoke-virtual {v0, v1}, Lh5/c;->e(I)V
+    invoke-virtual {v0, v1}, Lj5/c;->e(I)V
 
-    invoke-virtual {v0, v1}, Lh5/c;->i(I)V
+    invoke-virtual {v0, v1}, Lj5/c;->i(I)V
 
     const/4 v1, 0x0
 
-    iput v1, v0, Lh5/c;->e:I
+    iput v1, v0, Lj5/c;->e:I
 
-    iget-object v1, p0, Ll5/b;->d:Ll5/v;
+    iget-object v1, p0, Ln5/b;->d:Ln5/u;
 
     const/4 v2, 0x1
 
-    iput-boolean v2, v1, Ll5/v;->Q:Z
+    iput-boolean v2, v1, Ln5/u;->Q:Z
 
-    iget-object v1, p0, Ll5/b;->l:Landroid/content/Context;
+    iget-object v1, p0, Ln5/b;->l:Landroid/content/Context;
 
-    invoke-virtual {v0, v1, p1}, Ll5/p;->p(Landroid/content/Context;I)V
+    invoke-virtual {v0, v1, p1}, Ln5/o;->p(Landroid/content/Context;I)V
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 

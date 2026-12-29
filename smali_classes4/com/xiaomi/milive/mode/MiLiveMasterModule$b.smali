@@ -39,15 +39,15 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    invoke-static {}, LV3/o0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/o0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    new-instance v1, LA/u1;
+    new-instance v1, LC/y0;
 
-    const/16 v2, 0x18
+    const/16 v2, 0xe
 
-    invoke-direct {v1, v2}, LA/u1;-><init>(I)V
+    invoke-direct {v1, v2}, LC/y0;-><init>(I)V
 
     invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -69,11 +69,11 @@
 
     iget-object p0, p0, Lcom/xiaomi/milive/mode/MiLiveMasterModule$b;->a:Lcom/xiaomi/milive/mode/MiLiveMasterModule;
 
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$200(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$200(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Lu3/g;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/f;->isPaused()Z
+    invoke-interface {v0}, Lu3/g;->isPaused()Z
 
     move-result v0
 
@@ -83,13 +83,13 @@
 
     move-result-wide v1
 
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->Nb(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)J
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->lc(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)J
 
     move-result-wide v3
 
     const-wide/16 v5, 0xbb8
 
-    invoke-static/range {v1 .. v6}, LE2/w;->m(JJJ)Z
+    invoke-static/range {v1 .. v6}, LH7/a;->l(JJJ)Z
 
     move-result v0
 
@@ -101,25 +101,25 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$300(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ls3/j;
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$300(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Lu3/k;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$400(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ls3/j;
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$400(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Lu3/k;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/j;->Y()LF3/t;
+    invoke-interface {v0}, Lu3/k;->Z()LH3/r;
 
     move-result-object v0
 
-    invoke-interface {v0}, LF3/t;->B0()Z
+    invoke-interface {v0}, LH3/r;->B0()Z
 
     move-result v0
 
@@ -141,59 +141,65 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$600(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ls3/b;
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$600(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Lu3/b;
 
     move-result-object p1
 
-    check-cast p1, Ls3/a;
+    check-cast p1, Lu3/a;
 
-    iget p1, p1, Ls3/a;->c:I
+    iget p1, p1, Lu3/a;->c:I
 
     int-to-float p1, p1
 
     :goto_0
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$700(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ls3/b;
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$700(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Lu3/b;
 
     move-result-object p2
 
-    check-cast p2, Ls3/a;
+    check-cast p2, Lu3/a;
 
-    iput p1, p2, Ls3/a;->d:F
+    iput p1, p2, Lu3/a;->d:F
 
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$800(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ls3/j;
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$800(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Lu3/k;
 
     move-result-object p1
 
-    invoke-interface {p1}, Ls3/j;->q()I
+    invoke-interface {p1}, Lu3/k;->p()I
 
     move-result p1
 
     const/4 p2, 0x3
 
-    if-ne p1, p2, :cond_1
+    if-ne p1, p2, :cond_2
 
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$900(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$900(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Lu3/g;
 
     move-result-object p1
 
-    invoke-interface {p1}, Ls3/f;->t()Z
+    invoke-interface {p1}, Lu3/g;->t()Z
 
     move-result p1
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_1
+
+    goto :goto_1
 
     :cond_1
+    return-void
+
+    :cond_2
+    :goto_1
     invoke-static {}, Lcom/android/camera/effect/EffectController;->p()Lcom/android/camera/effect/EffectController;
 
     move-result-object p1
 
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$1000(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ls3/b;
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$1000(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Lu3/b;
 
     move-result-object p2
 
-    check-cast p2, Ls3/a;
+    check-cast p2, Lu3/a;
 
-    iget p2, p2, Ls3/a;->d:F
+    iget p2, p2, Lu3/a;->d:F
 
     invoke-static {p0, p2}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$1100(Lcom/xiaomi/milive/mode/MiLiveMasterModule;F)F
 
@@ -201,7 +207,6 @@
 
     invoke-virtual {p1, p0}, Lcom/android/camera/effect/EffectController;->L(F)V
 
-    :cond_2
     return-void
 .end method
 
@@ -210,11 +215,11 @@
 
     iget-object p0, p0, Lcom/xiaomi/milive/mode/MiLiveMasterModule$b;->a:Lcom/xiaomi/milive/mode/MiLiveMasterModule;
 
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$1200(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$1200(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Lu3/g;
 
     move-result-object p0
 
-    invoke-interface {p0}, Ls3/f;->isPaused()Z
+    invoke-interface {p0}, Lu3/g;->isPaused()Z
 
     move-result p0
 
@@ -241,21 +246,21 @@
 
     iget-object p0, p0, Lcom/xiaomi/milive/mode/MiLiveMasterModule$b;->a:Lcom/xiaomi/milive/mode/MiLiveMasterModule;
 
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$000(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ls3/f;
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$000(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Lu3/g;
 
     move-result-object v0
 
-    invoke-interface {v0}, Ls3/f;->D()Z
+    invoke-interface {v0}, Lu3/g;->D()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$100(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ls3/j;
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->access$100(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Lu3/k;
 
     move-result-object p0
 
-    invoke-interface {p0}, Ls3/j;->q()I
+    invoke-interface {p0}, Lu3/k;->p()I
 
     move-result p0
 
@@ -263,12 +268,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -279,7 +283,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/milive/mode/MiLiveMasterModule$b;->a:Lcom/xiaomi/milive/mode/MiLiveMasterModule;
 
-    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->ib(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/xiaomi/milive/mode/MiLiveMasterModule;->Jb(Lcom/xiaomi/milive/mode/MiLiveMasterModule;)Ljava/lang/String;
 
     move-result-object p0
 

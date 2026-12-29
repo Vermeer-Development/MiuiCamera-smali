@@ -305,35 +305,35 @@
 
     iget-object v4, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerShadowPaint:Landroid/graphics/Paint;
 
-    new-instance v5, Landroid/graphics/RadialGradient;
+    new-instance v8, Landroid/graphics/RadialGradient;
 
-    iget v6, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerRadius:F
+    iget v5, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerRadius:F
 
-    iget v8, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowSize:F
+    iget v6, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowSize:F
 
-    add-float v11, v6, v8
+    add-float v11, v5, v6
 
-    iget v6, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowStartColor:I
+    iget v5, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowStartColor:I
 
-    iget v8, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowEndColor:I
+    iget v6, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowEndColor:I
 
-    filled-new-array {v6, v6, v8}, [I
+    filled-new-array {v5, v5, v6}, [I
 
     move-result-object v12
 
-    const/high16 v6, 0x3f800000    # 1.0f
+    const/high16 v5, 0x3f800000    # 1.0f
 
     new-array v13, v1, [F
 
     aput v7, v13, v2
 
-    const/4 v7, 0x1
+    const/4 v6, 0x1
 
-    aput v3, v13, v7
+    aput v3, v13, v6
 
     const/4 v3, 0x2
 
-    aput v6, v13, v3
+    aput v5, v13, v3
 
     sget-object v21, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
 
@@ -341,35 +341,33 @@
 
     const/4 v10, 0x0
 
-    move-object v8, v5
-
     move-object/from16 v14, v21
 
     invoke-direct/range {v8 .. v14}, Landroid/graphics/RadialGradient;-><init>(FFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    invoke-virtual {v4, v5}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-virtual {v4, v8}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
     iget-object v3, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mEdgeShadowPaint:Landroid/graphics/Paint;
 
-    new-instance v4, Landroid/graphics/LinearGradient;
+    new-instance v14, Landroid/graphics/LinearGradient;
 
-    iget v5, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerRadius:F
+    iget v4, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerRadius:F
 
-    neg-float v6, v5
+    neg-float v5, v4
 
-    iget v7, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowSize:F
+    iget v6, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowSize:F
 
-    add-float v16, v6, v7
+    add-float v16, v5, v6
 
-    neg-float v5, v5
+    neg-float v4, v4
 
-    sub-float v18, v5, v7
+    sub-float v18, v4, v6
 
-    iget v5, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowStartColor:I
+    iget v4, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowStartColor:I
 
-    iget v6, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowEndColor:I
+    iget v5, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowEndColor:I
 
-    filled-new-array {v5, v5, v6}, [I
+    filled-new-array {v4, v4, v5}, [I
 
     move-result-object v19
 
@@ -381,13 +379,11 @@
 
     const/16 v17, 0x0
 
-    move-object v14, v4
-
     move-object/from16 v20, v1
 
     invoke-direct/range {v14 .. v21}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
 
-    invoke-virtual {v3, v4}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
+    invoke-virtual {v3, v14}, Landroid/graphics/Paint;->setShader(Landroid/graphics/Shader;)Landroid/graphics/Shader;
 
     iget-object v0, v0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mEdgeShadowPaint:Landroid/graphics/Paint;
 
@@ -464,7 +460,7 @@
 .end method
 
 .method private drawShadow(Landroid/graphics/Canvas;)V
-    .locals 12
+    .locals 11
 
     iget v0, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerRadius:F
 
@@ -472,21 +468,21 @@
 
     iget v2, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowSize:F
 
-    sub-float/2addr v1, v2
+    sub-float v5, v1, v2
 
-    iget v2, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mInsetShadow:I
+    iget v1, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mInsetShadow:I
 
-    int-to-float v2, v2
+    int-to-float v1, v1
 
-    add-float/2addr v0, v2
+    add-float/2addr v0, v1
 
-    iget v2, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mRawShadowSize:F
+    iget v1, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mRawShadowSize:F
 
-    const/high16 v3, 0x40000000    # 2.0f
+    const/high16 v2, 0x40000000    # 2.0f
 
-    div-float/2addr v2, v3
+    div-float/2addr v1, v2
 
-    add-float/2addr v2, v0
+    add-float/2addr v1, v0
 
     iget-object v0, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
 
@@ -494,9 +490,9 @@
 
     move-result v0
 
-    mul-float v9, v2, v3
+    mul-float/2addr v2, v1
 
-    sub-float/2addr v0, v9
+    sub-float/2addr v0, v2
 
     const/4 v3, 0x0
 
@@ -504,11 +500,11 @@
 
     const/4 v4, 0x0
 
-    const/4 v5, 0x1
+    const/4 v6, 0x1
 
     if-lez v0, :cond_0
 
-    move v0, v5
+    move v0, v6
 
     goto :goto_0
 
@@ -516,39 +512,39 @@
     move v0, v4
 
     :goto_0
-    iget-object v6, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
+    iget-object v7, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
 
-    invoke-virtual {v6}, Landroid/graphics/RectF;->height()F
+    invoke-virtual {v7}, Landroid/graphics/RectF;->height()F
 
-    move-result v6
+    move-result v7
 
-    sub-float/2addr v6, v9
+    sub-float/2addr v7, v2
 
-    cmpl-float v3, v6, v3
+    cmpl-float v3, v7, v3
 
     if-lez v3, :cond_1
 
-    move v10, v5
+    move v9, v6
 
     goto :goto_1
 
     :cond_1
-    move v10, v4
+    move v9, v4
 
     :goto_1
     invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
 
-    move-result v11
+    move-result v10
 
     iget-object v3, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
 
     iget v4, v3, Landroid/graphics/RectF;->left:F
 
-    add-float/2addr v4, v2
+    add-float/2addr v4, v1
 
     iget v3, v3, Landroid/graphics/RectF;->top:F
 
-    add-float/2addr v3, v2
+    add-float/2addr v3, v1
 
     invoke-virtual {p1, v4, v3}, Landroid/graphics/Canvas;->translate(FF)V
 
@@ -566,7 +562,7 @@
 
     move-result v3
 
-    sub-float v6, v3, v9
+    sub-float v6, v3, v2
 
     iget v3, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerRadius:F
 
@@ -578,38 +574,41 @@
 
     move-object v3, p1
 
-    move v5, v1
-
     invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
+    goto :goto_2
+
     :cond_2
-    invoke-virtual {p1, v11}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    move-object v3, p1
 
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+    :goto_2
+    invoke-virtual {v3, v10}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    move-result v11
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->save()I
 
-    iget-object v3, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
+    move-result p1
 
-    iget v4, v3, Landroid/graphics/RectF;->right:F
+    iget-object v4, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
 
-    sub-float/2addr v4, v2
+    iget v6, v4, Landroid/graphics/RectF;->right:F
 
-    iget v3, v3, Landroid/graphics/RectF;->bottom:F
+    sub-float/2addr v6, v1
 
-    sub-float/2addr v3, v2
+    iget v4, v4, Landroid/graphics/RectF;->bottom:F
 
-    invoke-virtual {p1, v4, v3}, Landroid/graphics/Canvas;->translate(FF)V
+    sub-float/2addr v4, v1
 
-    const/high16 v3, 0x43340000    # 180.0f
+    invoke-virtual {v3, v6, v4}, Landroid/graphics/Canvas;->translate(FF)V
 
-    invoke-virtual {p1, v3}, Landroid/graphics/Canvas;->rotate(F)V
+    const/high16 v4, 0x43340000    # 180.0f
 
-    iget-object v3, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerShadowPath:Landroid/graphics/Path;
+    invoke-virtual {v3, v4}, Landroid/graphics/Canvas;->rotate(F)V
 
-    iget-object v4, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerShadowPaint:Landroid/graphics/Paint;
+    iget-object v4, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerShadowPath:Landroid/graphics/Path;
 
-    invoke-virtual {p1, v3, v4}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    iget-object v6, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerShadowPaint:Landroid/graphics/Paint;
+
+    invoke-virtual {v3, v4, v6}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
     if-eqz v0, :cond_3
 
@@ -619,134 +618,122 @@
 
     move-result v0
 
-    sub-float v6, v0, v9
+    sub-float v6, v0, v2
 
     iget v0, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerRadius:F
 
     neg-float v0, v0
 
-    iget v3, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowSize:F
+    iget v4, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mShadowSize:F
 
-    add-float v7, v0, v3
+    add-float v7, v0, v4
 
     iget-object v8, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mEdgeShadowPaint:Landroid/graphics/Paint;
 
     const/4 v4, 0x0
-
-    move-object v3, p1
-
-    move v5, v1
 
     invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_3
-    invoke-virtual {p1, v11}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v3, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->save()I
 
-    move-result v0
+    move-result p1
 
-    iget-object v3, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
+    iget-object v0, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
 
-    iget v4, v3, Landroid/graphics/RectF;->left:F
+    iget v4, v0, Landroid/graphics/RectF;->left:F
 
-    add-float/2addr v4, v2
+    add-float/2addr v4, v1
 
-    iget v3, v3, Landroid/graphics/RectF;->bottom:F
+    iget v0, v0, Landroid/graphics/RectF;->bottom:F
 
-    sub-float/2addr v3, v2
+    sub-float/2addr v0, v1
 
-    invoke-virtual {p1, v4, v3}, Landroid/graphics/Canvas;->translate(FF)V
+    invoke-virtual {v3, v4, v0}, Landroid/graphics/Canvas;->translate(FF)V
 
-    const/high16 v3, 0x43870000    # 270.0f
+    const/high16 v0, 0x43870000    # 270.0f
 
-    invoke-virtual {p1, v3}, Landroid/graphics/Canvas;->rotate(F)V
+    invoke-virtual {v3, v0}, Landroid/graphics/Canvas;->rotate(F)V
 
-    iget-object v3, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerShadowPath:Landroid/graphics/Path;
+    iget-object v0, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerShadowPath:Landroid/graphics/Path;
 
     iget-object v4, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerShadowPaint:Landroid/graphics/Paint;
 
-    invoke-virtual {p1, v3, v4}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+    invoke-virtual {v3, v0, v4}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
 
-    if-eqz v10, :cond_4
+    if-eqz v9, :cond_4
 
-    iget-object v3, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
+    iget-object v0, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
 
-    invoke-virtual {v3}, Landroid/graphics/RectF;->height()F
+    invoke-virtual {v0}, Landroid/graphics/RectF;->height()F
 
-    move-result v3
+    move-result v0
 
-    sub-float v6, v3, v9
+    sub-float v6, v0, v2
 
-    iget v3, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerRadius:F
+    iget v0, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerRadius:F
 
-    neg-float v7, v3
+    neg-float v7, v0
 
     iget-object v8, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mEdgeShadowPaint:Landroid/graphics/Paint;
 
     const/4 v4, 0x0
-
-    move-object v3, p1
-
-    move v5, v1
 
     invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_4
-    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v3, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
-    invoke-virtual {p1}, Landroid/graphics/Canvas;->save()I
+    invoke-virtual {v3}, Landroid/graphics/Canvas;->save()I
+
+    move-result p1
+
+    iget-object v0, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
+
+    iget v4, v0, Landroid/graphics/RectF;->right:F
+
+    sub-float/2addr v4, v1
+
+    iget v0, v0, Landroid/graphics/RectF;->top:F
+
+    add-float/2addr v0, v1
+
+    invoke-virtual {v3, v4, v0}, Landroid/graphics/Canvas;->translate(FF)V
+
+    const/high16 v0, 0x42b40000    # 90.0f
+
+    invoke-virtual {v3, v0}, Landroid/graphics/Canvas;->rotate(F)V
+
+    iget-object v0, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerShadowPath:Landroid/graphics/Path;
+
+    iget-object v1, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerShadowPaint:Landroid/graphics/Paint;
+
+    invoke-virtual {v3, v0, v1}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+
+    if-eqz v9, :cond_5
+
+    iget-object v0, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
+
+    invoke-virtual {v0}, Landroid/graphics/RectF;->height()F
 
     move-result v0
 
-    iget-object v3, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
+    sub-float v6, v0, v2
 
-    iget v4, v3, Landroid/graphics/RectF;->right:F
+    iget v0, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerRadius:F
 
-    sub-float/2addr v4, v2
-
-    iget v3, v3, Landroid/graphics/RectF;->top:F
-
-    add-float/2addr v3, v2
-
-    invoke-virtual {p1, v4, v3}, Landroid/graphics/Canvas;->translate(FF)V
-
-    const/high16 v2, 0x42b40000    # 90.0f
-
-    invoke-virtual {p1, v2}, Landroid/graphics/Canvas;->rotate(F)V
-
-    iget-object v2, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerShadowPath:Landroid/graphics/Path;
-
-    iget-object v3, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerShadowPaint:Landroid/graphics/Paint;
-
-    invoke-virtual {p1, v2, v3}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
-
-    if-eqz v10, :cond_5
-
-    iget-object v2, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCardBounds:Landroid/graphics/RectF;
-
-    invoke-virtual {v2}, Landroid/graphics/RectF;->height()F
-
-    move-result v2
-
-    sub-float v6, v2, v9
-
-    iget v2, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mCornerRadius:F
-
-    neg-float v7, v2
+    neg-float v7, v0
 
     iget-object v8, p0, Landroidx/cardview/widget/RoundRectDrawableWithShadow;->mEdgeShadowPaint:Landroid/graphics/Paint;
 
     const/4 v4, 0x0
 
-    move-object v3, p1
-
-    move v5, v1
-
     invoke-virtual/range {v3 .. v8}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
 
     :cond_5
-    invoke-virtual {p1, v0}, Landroid/graphics/Canvas;->restoreToCount(I)V
+    invoke-virtual {v3, p1}, Landroid/graphics/Canvas;->restoreToCount(I)V
 
     return-void
 .end method
@@ -1207,12 +1194,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

@@ -406,11 +406,11 @@
     :cond_0
     iget-wide v2, p0, Lcom/xiaomi/milab/videosdk/XmsNativeObject;->mNativePtr:J
 
+    move-wide v6, p1
+
     move-object v1, p0
 
     move-wide v4, p1
-
-    move-wide v6, p1
 
     invoke-direct/range {v1 .. v7}, Lcom/xiaomi/milab/videosdk/XmsClip;->nativeSetInOutSpeed(JDD)V
 

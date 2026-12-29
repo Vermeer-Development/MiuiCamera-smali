@@ -144,16 +144,6 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_3
-
     :cond_2
     :goto_1
     invoke-virtual {p1}, Lcom/google/gson/stream/JsonReader;->skipValue()V
@@ -168,14 +158,18 @@
 
     return-object v0
 
-    :goto_2
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/AssertionError;
 
     invoke-direct {p1, p0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
 
     throw p1
 
-    :goto_3
+    :catch_1
+    move-exception p0
+
     new-instance p1, Lcom/google/gson/JsonSyntaxException;
 
     invoke-direct {p1, p0}, Lcom/google/gson/JsonSyntaxException;-><init>(Ljava/lang/Throwable;)V
@@ -249,17 +243,14 @@
 
     goto :goto_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_2
     invoke-virtual {p1}, Lcom/google/gson/stream/JsonWriter;->endObject()Lcom/google/gson/stream/JsonWriter;
 
     return-void
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/AssertionError;
 
     invoke-direct {p1, p0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V

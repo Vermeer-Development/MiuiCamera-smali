@@ -44,7 +44,7 @@
 
     move-object v5, p1
 
-    check-cast v5, LV3/d0;
+    check-cast v5, LX3/d0;
 
     iget-boolean v2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/d;->c:Z
 
@@ -56,7 +56,7 @@
 
     iget v4, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/d;->e:I
 
-    invoke-static/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;->Lg(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;Lcom/android/camera/data/data/c;ZIILV3/d0;)V
+    invoke-static/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;->Lg(Lcom/android/camera2/compat/theme/custom/mm/cinemaster/FragmentCineManually;Lcom/android/camera/data/data/c;ZIILX3/d0;)V
 
     return-void
 .end method

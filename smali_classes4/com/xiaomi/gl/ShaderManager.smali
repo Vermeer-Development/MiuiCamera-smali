@@ -461,7 +461,7 @@
 
     const-string v1, "): "
 
-    invoke-static {p0, v2, v1, p1}, LA/Q;->e(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v2, v1, p1}, LC/L;->e(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -478,7 +478,7 @@
 
     const-string v0, "): glCreateShader returned 0, EGL context may be invalid"
 
-    invoke-static {v2, p0, v0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v2, v0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

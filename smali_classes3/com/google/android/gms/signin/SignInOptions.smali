@@ -50,9 +50,9 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 12
+    .locals 11
 
-    new-instance v11, Lcom/google/android/gms/signin/SignInOptions;
+    new-instance v0, Lcom/google/android/gms/signin/SignInOptions;
 
     const/4 v7, 0x0
 
@@ -74,11 +74,9 @@
 
     const/4 v10, 0x0
 
-    move-object v0, v11
-
     invoke-direct/range {v0 .. v10}, Lcom/google/android/gms/signin/SignInOptions;-><init>(ZZLjava/lang/String;ZLjava/lang/String;Ljava/lang/String;ZLjava/lang/Long;Ljava/lang/Long;Lcom/google/android/gms/signin/zaf;)V
 
-    sput-object v11, Lcom/google/android/gms/signin/SignInOptions;->zaa:Lcom/google/android/gms/signin/SignInOptions;
+    sput-object v0, Lcom/google/android/gms/signin/SignInOptions;->zaa:Lcom/google/android/gms/signin/SignInOptions;
 
     return-void
 .end method
@@ -183,7 +181,7 @@
 .method public final hashCode()I
     .locals 9
 
-    sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
     const/4 v7, 0x0
 
@@ -195,11 +193,11 @@
 
     const/4 v6, 0x0
 
-    move-object v0, v4
+    move-object v1, v0
 
-    move-object v1, v4
+    move-object v3, v0
 
-    move-object v3, v4
+    move-object v4, v0
 
     filled-new-array/range {v0 .. v8}, [Ljava/lang/Object;
 

@@ -90,103 +90,89 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 31
+    .locals 30
 
     new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object v0, v1
+    const-string v0, "Start Advertising SUCCESS"
 
-    const-string v2, "Start Advertising SUCCESS"
+    const-string v2, "START_ADVERTISING_SUCCESS"
 
-    const-string v3, "START_ADVERTISING_SUCCESS"
+    const/4 v3, 0x0
 
-    const/4 v4, 0x0
+    const/4 v4, 0x3
 
-    const/4 v5, 0x3
-
-    invoke-direct {v1, v3, v4, v5, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v1, v2, v3, v4, v0}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->START_ADVERTISING_SUCCESS:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
     new-instance v2, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object v1, v2
+    const-string v0, "Stop Advertising SUCCESS"
 
-    const-string v3, "Stop Advertising SUCCESS"
+    const-string v3, "STOP_ADVERTISING_SUCCESS"
 
-    const-string v4, "STOP_ADVERTISING_SUCCESS"
+    const/4 v5, 0x1
 
-    const/4 v6, 0x1
+    const/4 v6, 0x4
 
-    const/4 v7, 0x4
-
-    invoke-direct {v2, v4, v6, v7, v3}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v2, v3, v5, v6, v0}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v2, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->STOP_ADVERTISING_SUCCESS:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
     new-instance v3, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object v2, v3
+    const/4 v0, 0x2
 
-    const/4 v4, 0x2
+    const-string v7, "Security Manager check success"
 
-    const-string v8, "Security Manager check success"
+    const-string v8, "ADV_ADVERTISING_CHECK_SUCCESS"
 
-    const-string v9, "ADV_ADVERTISING_CHECK_SUCCESS"
-
-    invoke-direct {v3, v9, v4, v6, v8}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v3, v8, v0, v5, v7}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v3, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ADVERTISING_CHECK_SUCCESS:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    new-instance v4, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object v3, v4
+    const-string v5, "Update Advertising Success"
 
-    const-string v6, "Update Advertising Success"
+    const-string v7, "UPDATE_ADVERTISING_SUCCESS"
 
-    const-string v8, "UPDATE_ADVERTISING_SUCCESS"
+    const/16 v8, 0x14
 
-    const/16 v15, 0x14
+    invoke-direct {v0, v7, v4, v8, v5}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    invoke-direct {v4, v8, v5, v15, v6}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v4, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->UPDATE_ADVERTISING_SUCCESS:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->UPDATE_ADVERTISING_SUCCESS:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
     new-instance v5, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object v4, v5
+    const/4 v4, -0x5
 
-    const/4 v6, -0x5
-
-    const-string v8, "Already In Advertising"
+    const-string v7, "Already In Advertising"
 
     const-string v9, "ALREADY_ADVERTISING"
 
-    invoke-direct {v5, v9, v7, v6, v8}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v5, v9, v6, v4, v7}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v5, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ALREADY_ADVERTISING:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
     new-instance v6, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object v5, v6
+    const/4 v4, -0x7
 
-    const/4 v7, -0x7
-
-    const-string v8, "Start Advertising Error"
+    const-string v7, "Start Advertising Error"
 
     const-string v9, "START_ADVERTISING_ERROR"
 
     const/4 v10, 0x5
 
-    invoke-direct {v6, v9, v10, v7, v8}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v6, v9, v10, v4, v7}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v6, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->START_ADVERTISING_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
     new-instance v7, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object v6, v7
-
-    const/4 v8, -0x8
+    const/4 v4, -0x8
 
     const-string v9, "Stop Advertising Error"
 
@@ -194,13 +180,11 @@
 
     const/4 v11, 0x6
 
-    invoke-direct {v7, v10, v11, v8, v9}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v7, v10, v11, v4, v9}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v7, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->STOP_ADVERTISING_ERROR:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    new-instance v8, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
-
-    move-object v7, v8
+    new-instance v4, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
     const/16 v9, -0xc
 
@@ -210,13 +194,11 @@
 
     const/4 v12, 0x7
 
-    invoke-direct {v8, v11, v12, v9, v10}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v4, v11, v12, v9, v10}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v8, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->NOT_IN_ADVERTISING:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    sput-object v4, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->NOT_IN_ADVERTISING:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
     new-instance v9, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
-
-    move-object v8, v9
 
     const/16 v10, -0x45
 
@@ -232,8 +214,6 @@
 
     new-instance v10, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object v9, v10
-
     const/16 v11, -0x9d
 
     const-string v12, "update service parameters are illegal"
@@ -247,8 +227,6 @@
     sput-object v10, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->UPDATE_SERVICE_PARAM_ILLEGAL:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
     new-instance v11, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
-
-    move-object v10, v11
 
     const/16 v12, -0x9e
 
@@ -264,267 +242,277 @@
 
     new-instance v12, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object v11, v12
-
     const/16 v13, -0x9f
 
     const-string v14, "update service operation denied"
 
     const-string v15, "UPDATE_SERVICE_OPERATION_DENIED"
 
-    move-object/from16 v26, v0
+    const/16 v8, 0xb
 
-    const/16 v0, 0xb
-
-    invoke-direct {v12, v15, v0, v13, v14}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v12, v15, v8, v13, v14}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v12, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->UPDATE_SERVICE_OPERATION_DENIED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    new-instance v13, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object v12, v0
-
-    const/16 v13, -0x2328
+    const/16 v8, -0x2328
 
     const-string v14, "register service permission denied"
 
     const-string v15, "ADVERTISING_PERMISSION_DENIED"
 
-    move-object/from16 v27, v1
+    move-object/from16 v17, v0
 
-    const/16 v1, 0xc
+    const/16 v0, 0xc
 
-    invoke-direct {v0, v15, v1, v13, v14}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v13, v15, v0, v8, v14}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADVERTISING_PERMISSION_DENIED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    sput-object v13, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADVERTISING_PERMISSION_DENIED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    new-instance v14, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object v13, v0
+    const/16 v0, -0x2329
 
-    const/16 v1, -0x2329
-
-    const-string v14, "repeated advertising request call, please wait for the last call to return"
+    const-string v8, "repeated advertising request call, please wait for the last call to return"
 
     const-string v15, "ADV_ERR_REPEATED_REQUEST"
 
-    move-object/from16 v28, v2
+    move-object/from16 v18, v1
 
-    const/16 v2, 0xd
+    const/16 v1, 0xd
 
-    invoke-direct {v0, v15, v2, v1, v14}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v14, v15, v1, v0, v8}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_REPEATED_REQUEST:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    sput-object v14, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_REPEATED_REQUEST:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    new-instance v15, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object v14, v0
+    const/16 v0, -0x232a
 
-    const/16 v1, -0x232a
+    const-string v1, "persistent service already bonded"
 
-    const-string v2, "persistent service already bonded"
+    const-string v8, "ADV_ERR_PERSISTENT_SERVICE_ALREADY_BOUND"
 
-    const-string v15, "ADV_ERR_PERSISTENT_SERVICE_ALREADY_BOUND"
+    move-object/from16 v19, v2
 
-    move-object/from16 v29, v3
+    const/16 v2, 0xe
 
-    const/16 v3, 0xe
+    invoke-direct {v15, v8, v2, v0, v1}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    invoke-direct {v0, v15, v3, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_PERSISTENT_SERVICE_ALREADY_BOUND:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    sput-object v15, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_PERSISTENT_SERVICE_ALREADY_BOUND:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    const/16 v1, 0x14
+    const/16 v1, -0x232b
 
-    move-object v15, v0
+    const-string v2, "initial clientId of the persistent service does not match the clientId of the caller"
 
-    const/16 v2, -0x232b
+    const-string v8, "ADV_ERR_PERSISTENT_SERVICE_CLIENT_ID"
 
-    const-string v3, "initial clientId of the persistent service does not match the clientId of the caller"
+    move-object/from16 v20, v3
 
-    const-string v1, "ADV_ERR_PERSISTENT_SERVICE_CLIENT_ID"
+    const/16 v3, 0xf
 
-    move-object/from16 v30, v4
-
-    const/16 v4, 0xf
-
-    invoke-direct {v0, v1, v4, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v8, v3, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_PERSISTENT_SERVICE_CLIENT_ID:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object/from16 v16, v0
+    const/16 v2, -0x232c
 
-    const/16 v1, -0x232c
+    const-string v3, "mi connect service not available"
 
-    const-string v2, "mi connect service not available"
-
-    const-string v3, "ADV_ERR_SERVICE_NOT_AVAILABLE"
-
-    const/16 v4, 0x10
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_SERVICE_NOT_AVAILABLE:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
-
-    move-object/from16 v17, v0
-
-    const/16 v1, -0x232d
-
-    const-string v2, "service Id already registered"
-
-    const-string v3, "ADV_ERR_SERVICE_ID_REPEATED"
-
-    const/16 v4, 0x11
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_SERVICE_ID_REPEATED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
-
-    move-object/from16 v18, v0
-
-    const/16 v1, -0x232e
-
-    const-string v2, "service instance already registered"
-
-    const-string v3, "ADV_ERR_SERVICE_INSTANCE_REPEATED"
-
-    const/16 v4, 0x12
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_SERVICE_INSTANCE_REPEATED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
-
-    move-object/from16 v19, v0
-
-    const/16 v1, -0x232f
-
-    const-string v2, "service Id is empty"
-
-    const-string v3, "ADV_ERR_SERVICE_ID_EMPTY"
-
-    const/16 v4, 0x13
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_SERVICE_ID_EMPTY:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
-
-    move-object/from16 v20, v0
-
-    const/16 v1, -0x2330
-
-    const-string v2, "service instance not registered"
-
-    const-string v3, "ADV_ERR_SERVICE_NOT_REGISTERED"
-
-    const/16 v4, 0x14
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_SERVICE_NOT_REGISTERED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
-
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    const-string v8, "ADV_ERR_SERVICE_NOT_AVAILABLE"
 
     move-object/from16 v21, v0
 
-    const/16 v1, -0x2331
+    const/16 v0, 0x10
 
-    const-string v2, "Not support offline account"
+    invoke-direct {v1, v8, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "ADV_ERR_NOT_SUPPORT_OFFLINE_ACCOUNT"
-
-    const/16 v4, 0x15
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_NOT_SUPPORT_OFFLINE_ACCOUNT:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_SERVICE_NOT_AVAILABLE:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object/from16 v22, v0
+    const/16 v2, -0x232d
 
-    const/16 v1, -0x2332
+    const-string v3, "service Id already registered"
 
-    const-string v2, "Not support update services"
+    const-string v8, "ADV_ERR_SERVICE_ID_REPEATED"
 
-    const-string v3, "ADV_ERR_NOT_SUPPORT_UPDATE_SERVICE"
+    move-object/from16 v22, v1
 
-    const/16 v4, 0x16
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v8, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_NOT_SUPPORT_UPDATE_SERVICE:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_SERVICE_ID_REPEATED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+
+    const/16 v2, -0x232e
+
+    const-string v3, "service instance already registered"
+
+    const-string v8, "ADV_ERR_SERVICE_INSTANCE_REPEATED"
 
     move-object/from16 v23, v0
 
-    const/16 v1, -0x1a
+    const/16 v0, 0x12
 
-    const-string v2, "disc type not supported/permission denied"
+    invoke-direct {v1, v8, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "ERROR_CODE_START_DISC_NOT_SUPPORTED"
-
-    const/16 v4, 0x17
-
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ERROR_CODE_START_DISC_NOT_SUPPORTED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_SERVICE_INSTANCE_REPEATED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
     new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object/from16 v24, v0
+    const/16 v2, -0x232f
 
-    const/16 v1, -0x1b
+    const-string v3, "service Id is empty"
 
-    const-string v2, "comm type not supported/permission denied"
+    const-string v8, "ADV_ERR_SERVICE_ID_EMPTY"
 
-    const-string v3, "ERROR_CODE_COMMTYPE_NOT_SUPPORTED"
+    move-object/from16 v24, v1
 
-    const/16 v4, 0x18
+    const/16 v1, 0x13
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    invoke-direct {v0, v8, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ERROR_CODE_COMMTYPE_NOT_SUPPORTED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_SERVICE_ID_EMPTY:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+
+    const/16 v2, -0x2330
+
+    const-string v3, "service instance not registered"
+
+    const-string v8, "ADV_ERR_SERVICE_NOT_REGISTERED"
 
     move-object/from16 v25, v0
 
-    const/16 v1, -0x270f
+    const/16 v0, 0x14
 
-    const-string v2, "Unknown advertising code"
+    invoke-direct {v1, v8, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
-    const-string v3, "ADV_UNKNOWN"
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_SERVICE_NOT_REGISTERED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    const/16 v4, 0x19
+    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+    const/16 v2, -0x2331
+
+    const-string v3, "Not support offline account"
+
+    const-string v8, "ADV_ERR_NOT_SUPPORT_OFFLINE_ACCOUNT"
+
+    move-object/from16 v16, v1
+
+    const/16 v1, 0x15
+
+    invoke-direct {v0, v8, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_NOT_SUPPORT_OFFLINE_ACCOUNT:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+
+    const/16 v2, -0x2332
+
+    const-string v3, "Not support update services"
+
+    const-string v8, "ADV_ERR_NOT_SUPPORT_UPDATE_SERVICE"
+
+    move-object/from16 v26, v0
+
+    const/16 v0, 0x16
+
+    invoke-direct {v1, v8, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_ERR_NOT_SUPPORT_UPDATE_SERVICE:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+
+    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+
+    const/16 v2, -0x1a
+
+    const-string v3, "disc type not supported/permission denied"
+
+    const-string v8, "ERROR_CODE_START_DISC_NOT_SUPPORTED"
+
+    move-object/from16 v27, v1
+
+    const/16 v1, 0x17
+
+    invoke-direct {v0, v8, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ERROR_CODE_START_DISC_NOT_SUPPORTED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+
+    new-instance v1, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+
+    const/16 v2, -0x1b
+
+    const-string v3, "comm type not supported/permission denied"
+
+    const-string v8, "ERROR_CODE_COMMTYPE_NOT_SUPPORTED"
+
+    move-object/from16 v28, v0
+
+    const/16 v0, 0x18
+
+    invoke-direct {v1, v8, v0, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
+
+    sput-object v1, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ERROR_CODE_COMMTYPE_NOT_SUPPORTED:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+
+    new-instance v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+
+    const/16 v2, -0x270f
+
+    const-string v3, "Unknown advertising code"
+
+    const-string v8, "ADV_UNKNOWN"
+
+    move-object/from16 v29, v1
+
+    const/16 v1, 0x19
+
+    invoke-direct {v0, v8, v1, v2, v3}, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;-><init>(Ljava/lang/String;IILjava/lang/String;)V
 
     sput-object v0, Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;->ADV_UNKNOWN:Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
-    move-object/from16 v0, v26
+    move-object/from16 v1, v21
 
-    move-object/from16 v1, v27
+    move-object/from16 v21, v16
 
-    move-object/from16 v2, v28
+    move-object/from16 v16, v1
 
-    move-object/from16 v3, v29
+    move-object v8, v4
 
-    move-object/from16 v4, v30
+    move-object/from16 v4, v17
 
-    filled-new-array/range {v0 .. v25}, [Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
+    move-object/from16 v1, v18
+
+    move-object/from16 v2, v19
+
+    move-object/from16 v3, v20
+
+    move-object/from16 v17, v22
+
+    move-object/from16 v18, v23
+
+    move-object/from16 v19, v24
+
+    move-object/from16 v20, v25
+
+    move-object/from16 v22, v26
+
+    move-object/from16 v23, v27
+
+    move-object/from16 v24, v28
+
+    move-object/from16 v25, v29
+
+    move-object/from16 v26, v0
+
+    filled-new-array/range {v1 .. v26}, [Lcom/xiaomi/idm/constant/ResponseCode$AdvertisingCode;
 
     move-result-object v0
 
@@ -619,7 +607,7 @@
 
     const-string v1, "]"
 
-    invoke-static {v0, p0, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

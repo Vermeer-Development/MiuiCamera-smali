@@ -24,7 +24,7 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$a;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
 
-    const-string/jumbo p1, "startMargin"
+    const-string p1, "startMargin"
 
     invoke-direct {p0, p1}, Lmiuix/animation/property/ViewProperty;-><init>(Ljava/lang/String;)V
 

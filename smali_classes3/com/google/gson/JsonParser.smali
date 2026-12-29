@@ -162,43 +162,34 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/NumberFormatException; {:try_start_0 .. :try_end_0} :catch_0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
-    :catch_1
-    move-exception p0
-
-    goto :goto_2
-
-    :catch_2
-    move-exception p0
-
-    goto :goto_3
-
     :cond_1
     :goto_0
     return-object p0
 
+    :catch_0
+    move-exception p0
+
     .line 5
-    :goto_1
     new-instance v0, Lcom/google/gson/JsonSyntaxException;
 
     invoke-direct {v0, p0}, Lcom/google/gson/JsonSyntaxException;-><init>(Ljava/lang/Throwable;)V
 
     throw v0
 
+    :catch_1
+    move-exception p0
+
     .line 6
-    :goto_2
     new-instance v0, Lcom/google/gson/JsonIOException;
 
     invoke-direct {v0, p0}, Lcom/google/gson/JsonIOException;-><init>(Ljava/lang/Throwable;)V
 
     throw v0
 
+    :catch_2
+    move-exception p0
+
     .line 7
-    :goto_3
     new-instance v0, Lcom/google/gson/JsonSyntaxException;
 
     invoke-direct {v0, p0}, Lcom/google/gson/JsonSyntaxException;-><init>(Ljava/lang/Throwable;)V

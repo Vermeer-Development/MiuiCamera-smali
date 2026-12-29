@@ -8,9 +8,6 @@
 
 # instance fields
 .field private transient zza:Lcom/google/android/gms/internal/mlkit_vision_barcode/zzcs;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods
@@ -26,10 +23,6 @@
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-ne p1, p0, :cond_0
 

@@ -42,7 +42,7 @@
 
     iput-object v0, p0, Landroidx/core/view/SoftwareKeyboardControllerCompat;->mImpl:Landroidx/core/view/SoftwareKeyboardControllerCompat$Impl;
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
@@ -52,7 +52,6 @@
 
     iput-object v0, p0, Landroidx/core/view/SoftwareKeyboardControllerCompat;->mImpl:Landroidx/core/view/SoftwareKeyboardControllerCompat$Impl;
 
-    :goto_0
     return-void
 .end method
 

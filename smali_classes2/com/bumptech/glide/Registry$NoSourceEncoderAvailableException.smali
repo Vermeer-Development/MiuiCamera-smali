@@ -31,7 +31,7 @@
 
     const-string v0, "Failed to find source encoder for data class: "
 
-    invoke-static {p1, v0}, LA/O;->e(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->d(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

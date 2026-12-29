@@ -1,183 +1,290 @@
-.class public abstract enum LUe/a;
-.super Ljava/lang/Enum;
+.class public final LUe/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/MemberClasses;
-    value = {
-        LUe/a$j;
-    }
-.end annotation
+# instance fields
+.field public final a:Landroid/content/Context;
 
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Enum<",
-        "LUe/a;",
-        ">;"
-    }
-.end annotation
+.field public final b:LRe/i;
 
+.field public c:Lbf/a;
 
-# static fields
-.field public static final enum a:LUe/a$a;
+.field public d:Lbf/a;
 
-.field public static final enum b:LUe/a$c;
+.field public e:LSe/b;
 
-.field public static final enum c:LUe/a$e;
+.field public f:LWe/h;
 
-.field public static final enum d:LUe/a$f;
+.field public g:LRe/j;
 
-.field public static final enum e:LUe/a$g;
+.field public final h:Landroid/graphics/Rect;
 
-.field public static final enum f:LUe/a$h;
+.field public i:Landroid/util/Size;
 
-.field public static final enum g:LUe/a$i;
-
-.field public static final synthetic h:[LUe/a;
+.field public final j:Ljava/util/HashMap;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 11
+.method public constructor <init>(Landroid/content/Context;Landroid/os/Handler;)V
+    .locals 2
 
-    new-instance v0, LUe/a$a;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, LUe/a$a;-><init>()V
+    new-instance v0, LRe/i;
 
-    sput-object v0, LUe/a;->a:LUe/a$a;
+    invoke-direct {v0}, LRe/i;-><init>()V
 
-    new-instance v1, LUe/a$b;
+    iput-object v0, p0, LUe/a;->b:LRe/i;
 
-    invoke-direct {v1}, LUe/a$b;-><init>()V
+    sget-object v0, LRe/j;->a:LRe/j;
 
-    new-instance v2, LUe/a$c;
+    iput-object v0, p0, LUe/a;->g:LRe/j;
 
-    invoke-direct {v2}, LUe/a$c;-><init>()V
+    new-instance v0, Landroid/graphics/Rect;
 
-    sput-object v2, LUe/a;->b:LUe/a$c;
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
 
-    new-instance v3, LUe/a$d;
+    iput-object v0, p0, LUe/a;->h:Landroid/graphics/Rect;
 
-    invoke-direct {v3}, LUe/a$d;-><init>()V
+    new-instance v0, Ljava/util/HashMap;
 
-    new-instance v4, LUe/a$e;
+    const/16 v1, 0x10
 
-    invoke-direct {v4}, LUe/a$e;-><init>()V
+    invoke-direct {v0, v1}, Ljava/util/HashMap;-><init>(I)V
 
-    sput-object v4, LUe/a;->c:LUe/a$e;
+    iput-object v0, p0, LUe/a;->j:Ljava/util/HashMap;
 
-    new-instance v5, LUe/a$f;
+    const-string v0, "CoverRenderEngine"
 
-    invoke-direct {v5}, LUe/a$f;-><init>()V
+    const-string v1, "New CoverRenderEngine instance"
 
-    sput-object v5, LUe/a;->d:LUe/a$f;
+    invoke-static {v0, v1}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    new-instance v6, LUe/a$g;
+    iput-object p1, p0, LUe/a;->a:Landroid/content/Context;
 
-    invoke-direct {v6}, LUe/a$g;-><init>()V
+    new-instance p1, LC/k1;
 
-    sput-object v6, LUe/a;->e:LUe/a$g;
+    const/16 v1, 0x9
 
-    new-instance v7, LUe/a$h;
+    invoke-direct {p1, p0, v1}, LC/k1;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v7}, LUe/a$h;-><init>()V
+    if-nez p2, :cond_0
 
-    sput-object v7, LUe/a;->f:LUe/a$h;
+    const-string p0, "postToGL: GL handler released!"
 
-    new-instance v8, LUe/a$i;
+    invoke-static {v0, p0}, Lcom/xiaomi/renderengine/log/LogRE;->w(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-direct {v8}, LUe/a$i;-><init>()V
+    return-void
 
-    sput-object v8, LUe/a;->g:LUe/a$i;
-
-    const/16 v9, 0x9
-
-    new-array v9, v9, [LUe/a;
-
-    const/4 v10, 0x0
-
-    aput-object v0, v9, v10
-
-    const/4 v0, 0x1
-
-    aput-object v1, v9, v0
-
-    const/4 v0, 0x2
-
-    aput-object v2, v9, v0
-
-    const/4 v0, 0x3
-
-    aput-object v3, v9, v0
-
-    const/4 v0, 0x4
-
-    aput-object v4, v9, v0
-
-    const/4 v0, 0x5
-
-    aput-object v5, v9, v0
-
-    const/4 v0, 0x6
-
-    aput-object v6, v9, v0
-
-    const/4 v0, 0x7
-
-    aput-object v7, v9, v0
-
-    const/16 v0, 0x8
-
-    aput-object v8, v9, v0
-
-    sput-object v9, LUe/a;->h:[LUe/a;
+    :cond_0
+    invoke-virtual {p2, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 0
-
-    const/4 p0, 0x0
-
-    throw p0
-.end method
-
-.method public static valueOf(Ljava/lang/String;)LUe/a;
-    .locals 1
-
-    const-class v0, LUe/a;
-
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    move-result-object p0
-
-    check-cast p0, LUe/a;
-
-    return-object p0
-.end method
-
-.method public static values()[LUe/a;
-    .locals 1
-
-    sget-object v0, LUe/a;->h:[LUe/a;
-
-    invoke-virtual {v0}, [LUe/a;->clone()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, [LUe/a;
-
-    return-object v0
-.end method
-
 
 # virtual methods
-.method public abstract a()I
-.end method
+.method public final a(LVe/b;)V
+    .locals 18
 
-.method public abstract b()[Ljava/lang/String;
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p1
+
+    const/4 v2, 0x0
+
+    invoke-static {v2}, Lcom/xiaomi/gl/MIGL;->glBindFramebuffer(I)V
+
+    iget-boolean v3, v1, LVe/b;->h:Z
+
+    if-eqz v3, :cond_3
+
+    iget v2, v1, LVe/b;->a:I
+
+    iget-object v3, v1, LVe/b;->u:LVe/c;
+
+    iget-object v4, v0, LUe/a;->j:Ljava/util/HashMap;
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ldf/i;
+
+    if-nez v5, :cond_0
+
+    new-instance v5, Ldf/i;
+
+    invoke-direct {v5}, Ldf/i;-><init>()V
+
+    iget-object v6, v0, LUe/a;->a:Landroid/content/Context;
+
+    iput-object v6, v5, Ldf/g;->d:Landroid/content/Context;
+
+    const/4 v6, 0x0
+
+    invoke-virtual {v5, v6}, Ldf/g;->b(LRe/h;)V
+
+    iput-object v3, v5, Ldf/g;->G:LVe/c;
+
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v6
+
+    invoke-virtual {v4, v6, v5}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    new-instance v6, Ljava/lang/StringBuilder;
+
+    const-string v7, "add id: "
+
+    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v2, " to map, size:"
+
+    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/util/HashMap;->size()I
+
+    move-result v2
+
+    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v4, "CoverRenderEngine"
+
+    invoke-static {v4, v2}, Lcom/xiaomi/renderengine/log/LogRE;->d(Ljava/lang/String;Ljava/lang/String;)V
+
+    :cond_0
+    if-eqz v3, :cond_1
+
+    iget-boolean v2, v3, LVe/c;->k:Z
+
+    if-eqz v2, :cond_1
+
+    iput-object v3, v5, Ldf/g;->G:LVe/c;
+
+    :cond_1
+    iget-object v6, v0, LUe/a;->b:LRe/i;
+
+    iget v2, v1, LVe/b;->s:I
+
+    iget v3, v1, LVe/b;->t:I
+
+    iget-object v4, v0, LUe/a;->i:Landroid/util/Size;
+
+    if-nez v4, :cond_2
+
+    new-instance v4, Landroid/util/Size;
+
+    invoke-direct {v4, v2, v3}, Landroid/util/Size;-><init>(II)V
+
+    iput-object v4, v0, LUe/a;->i:Landroid/util/Size;
+
+    :cond_2
+    iget-object v2, v0, LUe/a;->i:Landroid/util/Size;
+
+    iput-object v2, v6, LRe/i;->g:Landroid/util/Size;
+
+    iget-boolean v2, v1, LVe/b;->c:Z
+
+    iput-boolean v2, v5, Ldf/g;->Q:Z
+
+    iget-object v8, v1, LVe/b;->k:LWe/a;
+
+    iget-object v9, v0, LUe/a;->e:LSe/b;
+
+    iget-object v11, v1, LVe/b;->l:LWe/a;
+
+    iget-object v2, v9, LSe/b;->d:Landroid/util/Size;
+
+    invoke-virtual {v2}, Landroid/util/Size;->getWidth()I
+
+    move-result v12
+
+    iget-object v2, v0, LUe/a;->e:LSe/b;
+
+    iget-object v2, v2, LSe/b;->d:Landroid/util/Size;
+
+    invoke-virtual {v2}, Landroid/util/Size;->getHeight()I
+
+    move-result v13
+
+    sget-object v14, LTe/a;->a:LTe/a;
+
+    iget-object v15, v1, LVe/b;->m:[F
+
+    iget-object v0, v0, LUe/a;->f:LWe/h;
+
+    const/4 v10, 0x0
+
+    const/16 v17, 0x0
+
+    const/4 v7, 0x0
+
+    move-object/from16 v16, v0
+
+    invoke-virtual/range {v6 .. v17}, LRe/i;->b(Lff/b;LWe/a;LSe/b;LSe/b;LWe/a;IILTe/a;[FLWe/h;Z)V
+
+    invoke-virtual {v5, v6}, Ldf/g;->e(LRe/i;)I
+
+    return-void
+
+    :cond_3
+    iget-object v3, v0, LUe/a;->e:LSe/b;
+
+    iget-object v3, v3, LSe/b;->d:Landroid/util/Size;
+
+    invoke-virtual {v3}, Landroid/util/Size;->getWidth()I
+
+    move-result v3
+
+    iget-object v4, v0, LUe/a;->e:LSe/b;
+
+    iget-object v4, v4, LSe/b;->d:Landroid/util/Size;
+
+    invoke-virtual {v4}, Landroid/util/Size;->getHeight()I
+
+    move-result v4
+
+    iget-object v5, v0, LUe/a;->h:Landroid/graphics/Rect;
+
+    invoke-virtual {v5, v2, v2, v3, v4}, Landroid/graphics/Rect;->set(IIII)V
+
+    iget-object v6, v0, LUe/a;->d:Lbf/a;
+
+    iget-object v3, v0, LUe/a;->e:LSe/b;
+
+    iget-object v3, v3, LSe/b;->b:[I
+
+    aget v7, v3, v2
+
+    iget-object v8, v1, LVe/b;->k:LWe/a;
+
+    iget-object v10, v1, LVe/b;->l:LWe/a;
+
+    iget v11, v1, LVe/b;->s:I
+
+    iget v12, v1, LVe/b;->t:I
+
+    iget-object v13, v1, LVe/b;->m:[F
+
+    iget-object v15, v0, LUe/a;->f:LWe/h;
+
+    const/4 v9, 0x0
+
+    iget-object v14, v0, LUe/a;->h:Landroid/graphics/Rect;
+
+    invoke-virtual/range {v6 .. v15}, Lbf/a;->a(ILWe/a;ILWe/a;II[FLandroid/graphics/Rect;LWe/h;)V
+
+    return-void
 .end method

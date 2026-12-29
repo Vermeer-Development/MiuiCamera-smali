@@ -4,32 +4,27 @@
 
 
 # virtual methods
-.method public abstract R()LA/L2;
+.method public abstract S()LC/o2;
 .end method
 
-.method public abstract W(Z)V
+.method public abstract Y(Z)V
 .end method
 
 .method public abstract a()Z
 .end method
 
-.method public b(LRe/d;)Laf/t;
+.method public b(LTe/d;Z)V
     .locals 0
-    .annotation build Landroidx/annotation/Nullable;
-    .end annotation
-
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
         key = "isSupportRenderEngineV2"
         type = 0x0
     .end annotation
 
-    const/4 p0, 0x0
-
-    return-object p0
+    return-void
 .end method
 
-.method public varargs c(LRe/d;[Ljava/lang/Object;)V
+.method public c(LTe/d;)V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -49,7 +44,7 @@
 .method public abstract f()V
 .end method
 
-.method public g(LRe/d;Z)V
+.method public varargs g(LTe/d;[Ljava/lang/Object;)V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -60,24 +55,29 @@
     return-void
 .end method
 
-.method public abstract getSurfaceTexture()Lcf/a;
+.method public abstract getSurfaceTexture()Lff/a;
 .end method
 
-.method public abstract h()Lp6/f;
+.method public abstract h()Lr6/f;
 .end method
 
-.method public i(LRe/d;)V
+.method public i(LTe/d;)Ldf/t;
     .locals 0
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
         key = "isSupportRenderEngineV2"
         type = 0x0
     .end annotation
 
-    return-void
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
-.method public abstract j()Lp6/k;
+.method public abstract j()Lr6/k;
 .end method
 
 .method public abstract requestRender()V

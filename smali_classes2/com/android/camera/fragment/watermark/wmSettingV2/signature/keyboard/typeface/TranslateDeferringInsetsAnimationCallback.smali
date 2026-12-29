@@ -48,11 +48,11 @@
 
 .field public final b:I
 
-.field public final c:LQ2/h;
+.field public final c:LS2/g;
 
 
 # direct methods
-.method public constructor <init>(IILQ2/h;)V
+.method public constructor <init>(IILS2/g;)V
     .locals 1
 
     const/4 v0, 0x1
@@ -63,7 +63,7 @@
 
     iput p2, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TranslateDeferringInsetsAnimationCallback;->b:I
 
-    iput-object p3, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TranslateDeferringInsetsAnimationCallback;->c:LQ2/h;
+    iput-object p3, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TranslateDeferringInsetsAnimationCallback;->c:LS2/g;
 
     and-int p0, p1, p2
 
@@ -146,7 +146,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TranslateDeferringInsetsAnimationCallback;->c:LQ2/h;
+    iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/signature/keyboard/typeface/TranslateDeferringInsetsAnimationCallback;->c:LS2/g;
 
     if-eqz p0, :cond_0
 
@@ -156,7 +156,7 @@
 
     sub-int/2addr v0, p2
 
-    invoke-virtual {p0, v0}, LQ2/h;->a(I)V
+    invoke-virtual {p0, v0}, LS2/g;->a(I)V
 
     :cond_0
     return-object p1

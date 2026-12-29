@@ -530,12 +530,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -552,12 +551,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -590,13 +588,12 @@
     :cond_1
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_2
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -613,12 +610,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -651,13 +647,12 @@
     :cond_1
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_2
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -696,13 +691,12 @@
     :cond_1
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_2
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -734,13 +728,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -831,13 +824,13 @@
 .end method
 
 .method public static lookAheadTestIntern(Ljava/lang/CharSequence;II)I
-    .locals 18
+    .locals 20
 
     move-object/from16 v0, p0
 
     move/from16 v1, p1
 
-    invoke-interface/range {p0 .. p0}, Ljava/lang/CharSequence;->length()I
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
 
     move-result v2
 
@@ -915,11 +908,13 @@
     :goto_1
     add-int v14, v1, v13
 
-    invoke-interface/range {p0 .. p0}, Ljava/lang/CharSequence;->length()I
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
 
     move-result v15
 
-    const v5, 0x7fffffff
+    move/from16 v16, v4
+
+    const v4, 0x7fffffff
 
     if-ne v14, v15, :cond_7
 
@@ -927,7 +922,7 @@
 
     invoke-static {v3, v10}, Ljava/util/Arrays;->fill([II)V
 
-    invoke-static {v12, v3, v5, v2}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->findMinimums([F[II[B)I
+    invoke-static {v12, v3, v4, v2}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->findMinimums([F[II[B)I
 
     move-result v0
 
@@ -989,11 +984,15 @@
 
     aget v15, v12, v10
 
-    const/high16 v16, 0x3f000000    # 0.5f
+    const/high16 v17, 0x3f000000    # 0.5f
 
-    add-float v15, v15, v16
+    add-float v15, v15, v17
 
     aput v15, v12, v10
+
+    move/from16 v17, v5
+
+    move/from16 v18, v6
 
     goto :goto_2
 
@@ -1006,6 +1005,10 @@
 
     aget v15, v12, v10
 
+    move/from16 v17, v5
+
+    move/from16 v18, v6
+
     float-to-double v5, v15
 
     invoke-static {v5, v6}, Ljava/lang/Math;->ceil(D)D
@@ -1016,13 +1019,17 @@
 
     aput v5, v12, v10
 
-    add-float/2addr v5, v4
+    add-float v5, v5, v16
 
     aput v5, v12, v10
 
     goto :goto_2
 
     :cond_9
+    move/from16 v17, v5
+
+    move/from16 v18, v6
+
     aget v5, v12, v10
 
     float-to-double v5, v5
@@ -1035,9 +1042,7 @@
 
     aput v5, v12, v10
 
-    const/high16 v6, 0x3f800000    # 1.0f
-
-    add-float/2addr v5, v6
+    add-float v5, v5, v17
 
     aput v5, v12, v10
 
@@ -1050,13 +1055,13 @@
 
     const v15, 0x402aaaab
 
-    const v17, 0x3f2aaaab
+    const v19, 0x3f2aaaab
 
     if-eqz v5, :cond_a
 
     aget v5, v12, v11
 
-    add-float v5, v5, v17
+    add-float v5, v5, v19
 
     aput v5, v12, v11
 
@@ -1093,7 +1098,7 @@
 
     aget v5, v12, v7
 
-    add-float v5, v5, v17
+    add-float v5, v5, v19
 
     aput v5, v12, v7
 
@@ -1130,7 +1135,7 @@
 
     aget v5, v12, v9
 
-    add-float v5, v5, v17
+    add-float v5, v5, v19
 
     aput v5, v12, v9
 
@@ -1212,217 +1217,188 @@
 
     if-eqz v5, :cond_12
 
-    const/4 v5, 0x5
+    aget v5, v12, v18
 
-    aget v6, v12, v5
+    const/high16 v6, 0x40800000    # 4.0f
 
-    const/high16 v14, 0x40800000    # 4.0f
+    add-float/2addr v5, v6
 
-    add-float/2addr v6, v14
-
-    aput v6, v12, v5
-
-    const/high16 v14, 0x3f800000    # 1.0f
+    aput v5, v12, v18
 
     goto :goto_7
 
     :cond_12
-    const/4 v5, 0x5
+    aget v5, v12, v18
 
-    aget v6, v12, v5
+    add-float v5, v5, v17
 
-    const/high16 v14, 0x3f800000    # 1.0f
-
-    add-float/2addr v6, v14
-
-    aput v6, v12, v5
+    aput v5, v12, v18
 
     :goto_7
-    if-lt v13, v8, :cond_1f
+    if-lt v13, v8, :cond_1d
 
     invoke-static {v2, v10}, Ljava/util/Arrays;->fill([BB)V
 
     invoke-static {v3, v10}, Ljava/util/Arrays;->fill([II)V
 
-    const v6, 0x7fffffff
+    invoke-static {v12, v3, v4, v2}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->findMinimums([F[II[B)I
 
-    invoke-static {v12, v3, v6, v2}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->findMinimums([F[II[B)I
+    aget v4, v3, v10
 
-    aget v6, v3, v10
+    aget v5, v3, v18
 
-    aget v15, v3, v5
-
-    aget v4, v3, v11
+    aget v6, v3, v11
 
     aget v14, v3, v7
 
-    aget v7, v3, v9
+    aget v15, v3, v9
 
-    aget v9, v3, v8
+    move/from16 v19, v7
 
-    invoke-static {v15, v4, v14, v7, v9}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->min(IIIII)I
+    aget v7, v3, v8
 
-    move-result v4
+    invoke-static {v5, v6, v14, v15, v7}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->min(IIIII)I
 
-    if-ge v6, v4, :cond_13
+    move-result v5
+
+    if-ge v4, v5, :cond_13
 
     return v10
 
     :cond_13
-    aget v4, v3, v5
+    aget v4, v3, v18
 
     aget v5, v3, v10
 
-    if-lt v4, v5, :cond_14
+    if-lt v4, v5, :cond_1c
 
     add-int/lit8 v4, v4, 0x1
 
     aget v5, v3, v11
 
-    const/4 v6, 0x2
+    aget v6, v3, v19
 
-    aget v7, v3, v6
+    aget v7, v3, v9
 
-    const/4 v9, 0x3
+    aget v14, v3, v8
+
+    invoke-static {v5, v6, v7, v14}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->min(IIII)I
+
+    move-result v5
+
+    if-ge v4, v5, :cond_14
+
+    goto/16 :goto_a
+
+    :cond_14
+    aget v4, v3, v8
+
+    add-int/2addr v4, v11
+
+    aget v5, v3, v18
+
+    aget v6, v3, v11
+
+    aget v7, v3, v19
 
     aget v14, v3, v9
 
-    aget v15, v3, v8
+    aget v15, v3, v10
 
-    invoke-static {v5, v7, v14, v15}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->min(IIII)I
+    invoke-static {v5, v6, v7, v14, v15}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->min(IIIII)I
 
     move-result v5
 
     if-ge v4, v5, :cond_15
 
-    :cond_14
-    const/4 v6, 0x5
-
-    goto/16 :goto_b
+    return v8
 
     :cond_15
-    aget v4, v3, v8
+    aget v4, v3, v19
 
     add-int/2addr v4, v11
 
-    const/4 v5, 0x5
+    aget v5, v3, v18
 
-    aget v7, v3, v5
+    aget v6, v3, v11
 
-    aget v14, v3, v11
+    aget v7, v3, v8
 
-    aget v15, v3, v6
+    aget v14, v3, v9
 
-    aget v5, v3, v9
+    aget v15, v3, v10
 
-    aget v9, v3, v10
-
-    invoke-static {v7, v14, v15, v5, v9}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->min(IIIII)I
+    invoke-static {v5, v6, v7, v14, v15}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->min(IIIII)I
 
     move-result v5
 
     if-ge v4, v5, :cond_16
 
-    return v8
+    return v19
 
     :cond_16
-    aget v4, v3, v6
+    aget v4, v3, v9
 
     add-int/2addr v4, v11
 
-    const/4 v5, 0x5
+    aget v5, v3, v18
 
-    aget v7, v3, v5
+    aget v6, v3, v11
 
-    aget v9, v3, v11
+    aget v7, v3, v8
 
-    aget v14, v3, v8
+    aget v14, v3, v19
 
-    const/4 v15, 0x3
+    aget v15, v3, v10
 
-    aget v8, v3, v15
-
-    aget v5, v3, v10
-
-    invoke-static {v7, v9, v14, v8, v5}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->min(IIIII)I
+    invoke-static {v5, v6, v7, v14, v15}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->min(IIIII)I
 
     move-result v5
 
     if-ge v4, v5, :cond_17
 
-    return v6
+    return v9
 
     :cond_17
-    aget v4, v3, v15
-
-    add-int/2addr v4, v11
-
-    const/4 v5, 0x5
-
-    aget v7, v3, v5
-
-    aget v8, v3, v11
-
-    const/4 v9, 0x4
-
-    aget v14, v3, v9
-
-    aget v9, v3, v6
-
-    aget v6, v3, v10
-
-    invoke-static {v7, v8, v14, v9, v6}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->min(IIIII)I
-
-    move-result v6
-
-    if-ge v4, v6, :cond_18
-
-    return v15
-
-    :cond_18
     aget v4, v3, v11
 
     add-int/2addr v4, v11
 
-    aget v6, v3, v10
+    aget v5, v3, v10
 
-    aget v7, v3, v5
+    aget v6, v3, v18
 
-    const/4 v5, 0x4
+    aget v7, v3, v8
 
-    aget v8, v3, v5
+    aget v14, v3, v19
 
-    const/4 v9, 0x2
+    invoke-static {v5, v6, v7, v14}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->min(IIII)I
 
-    aget v14, v3, v9
+    move-result v5
 
-    invoke-static {v6, v7, v8, v14}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->min(IIII)I
-
-    move-result v6
-
-    if-ge v4, v6, :cond_1e
+    if-ge v4, v5, :cond_1e
 
     aget v4, v3, v11
 
-    aget v6, v3, v15
+    aget v5, v3, v9
 
-    if-ge v4, v6, :cond_19
+    if-ge v4, v5, :cond_18
 
     return v11
 
-    :cond_19
-    if-ne v4, v6, :cond_1d
+    :cond_18
+    if-ne v4, v5, :cond_1e
 
     add-int/2addr v1, v13
 
     add-int/2addr v1, v11
 
     :goto_8
-    invoke-interface/range {p0 .. p0}, Ljava/lang/CharSequence;->length()I
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
 
     move-result v2
 
-    if-ge v1, v2, :cond_1c
+    if-ge v1, v2, :cond_1b
 
     invoke-interface {v0, v1}, Ljava/lang/CharSequence;->charAt(I)C
 
@@ -1432,67 +1408,43 @@
 
     move-result v3
 
-    if-eqz v3, :cond_1a
+    if-eqz v3, :cond_19
 
-    const/4 v4, 0x3
+    return v9
 
-    return v4
-
-    :cond_1a
-    const/4 v4, 0x3
-
+    :cond_19
     invoke-static {v2}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->isNativeX12(C)Z
 
     move-result v2
 
-    if-nez v2, :cond_1b
+    if-nez v2, :cond_1a
 
     goto :goto_9
 
-    :cond_1b
+    :cond_1a
     add-int/lit8 v1, v1, 0x1
 
     goto :goto_8
 
-    :cond_1c
+    :cond_1b
     :goto_9
     return v11
 
-    :cond_1d
-    const/4 v4, 0x3
-
+    :cond_1c
     :goto_a
-    const/4 v6, 0x5
+    return v18
 
-    goto :goto_c
+    :cond_1d
+    move/from16 v19, v7
 
     :cond_1e
-    move v4, v15
+    move/from16 v4, v16
 
-    goto :goto_a
+    move/from16 v5, v17
 
-    :goto_b
-    return v6
+    move/from16 v6, v18
 
-    :cond_1f
-    move v6, v5
-
-    move v5, v8
-
-    move v4, v9
-
-    move v9, v7
-
-    :goto_c
-    move v8, v5
-
-    move v7, v9
-
-    const/high16 v5, 0x3f800000    # 1.0f
-
-    move v9, v4
-
-    const/high16 v4, 0x40000000    # 2.0f
+    move/from16 v7, v19
 
     goto/16 :goto_1
 .end method

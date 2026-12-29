@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<com.android.camera2.compat.theme.custom.mm.top.extratopbar.ExtraTopBarLayout android:gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+<LinearLayout android:orientation="horizontal" android:background="?android:selectableItemBackground" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minWidth="@dimen/btz" android:minHeight="@dimen/bu0" android:layoutDirection="locale"
   xmlns:android="http://schemas.android.com/apk/res/android">
-    <com.android.camera2.compat.theme.custom.mm.top.extratopbar.TopBarRecyclerView android:layout_gravity="left" android:id="@id/start_extra_topbar_first_part" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" android:layoutDirection="ltr" />
-    <LinearLayout android:gravity="start" android:orientation="vertical" android:id="@id/start_extra_topbar_second_part" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" />
-    <com.android.camera2.compat.theme.custom.mm.top.extratopbar.TopBarRecyclerView android:layout_gravity="right" android:id="@id/end_extra_top_bar_rv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" />
-</com.android.camera2.compat.theme.custom.mm.top.extratopbar.ExtraTopBarLayout>
+    <ImageView android:id="@id/exo_icon" android:layout_width="@dimen/bu1" android:layout_height="@dimen/bu1" android:layout_marginLeft="8.0dip" android:layout_marginTop="12.0dip" android:layout_marginRight="8.0dip" />
+    <LinearLayout android:gravity="start|center" android:orientation="vertical" android:paddingRight="4.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_marginRight="2.0dip" android:minHeight="@dimen/bu0" android:layoutDirection="locale" android:paddingEnd="4.0dip">
+        <TextView android:textSize="@dimen/bu2" android:textColor="@color/exo_white" android:id="@id/exo_main_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textDirection="locale" />
+        <TextView android:textSize="@dimen/bu4" android:textColor="@color/exo_white_opacity_70" android:id="@id/exo_sub_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textDirection="locale" />
+    </LinearLayout>
+</LinearLayout>

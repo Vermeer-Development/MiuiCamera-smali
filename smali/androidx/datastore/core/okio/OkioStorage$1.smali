@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/p;
+.implements LCf/p;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/datastore/core/okio/OkioStorage;-><init>(Lokio/FileSystem;Landroidx/datastore/core/okio/OkioSerializer;Lzf/p;Lzf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
+    value = Landroidx/datastore/core/okio/OkioStorage;-><init>(Lokio/FileSystem;Landroidx/datastore/core/okio/OkioSerializer;LCf/p;LCf/a;ILkotlin/jvm/internal/DefaultConstructorMarker;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/p<",
+        "LCf/p<",
         "Lokio/Path;",
         "Lokio/FileSystem;",
         "Landroidx/datastore/core/InterProcessCoordinator;",
@@ -83,7 +83,7 @@
 .method public final invoke(Lokio/Path;Lokio/FileSystem;)Landroidx/datastore/core/InterProcessCoordinator;
     .locals 0
 
-    const-string p0, "path"
+    const-string/jumbo p0, "path"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

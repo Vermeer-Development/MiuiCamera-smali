@@ -81,11 +81,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LA/T;
+    new-instance v0, LIg/v0;
 
-    const/16 v1, 0xd
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1}, LA/T;-><init>(I)V
+    invoke-direct {v0, v1}, LIg/v0;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/Player$PositionInfo;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -290,17 +290,15 @@
 
     move-result v13
 
-    new-instance p0, Lcom/google/android/exoplayer2/Player$PositionInfo;
+    new-instance v2, Lcom/google/android/exoplayer2/Player$PositionInfo;
 
     const/4 v3, 0x0
 
     const/4 v6, 0x0
 
-    move-object v2, p0
-
     invoke-direct/range {v2 .. v13}, Lcom/google/android/exoplayer2/Player$PositionInfo;-><init>(Ljava/lang/Object;ILcom/google/android/exoplayer2/MediaItem;Ljava/lang/Object;IJJII)V
 
-    return-object p0
+    return-object v2
 .end method
 
 .method private static keyForField(I)Ljava/lang/String;
@@ -333,7 +331,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -343,7 +341,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/Player$PositionInfo;
@@ -418,16 +416,10 @@
 
     if-eqz p0, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 

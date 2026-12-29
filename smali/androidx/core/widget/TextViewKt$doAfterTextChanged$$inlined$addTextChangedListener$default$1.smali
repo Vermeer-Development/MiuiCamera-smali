@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/widget/TextViewKt;->doAfterTextChanged(Landroid/widget/TextView;Lzf/l;)Landroid/text/TextWatcher;
+    value = Landroidx/core/widget/TextViewKt;->doAfterTextChanged(Landroid/widget/TextView;LCf/l;)Landroid/text/TextWatcher;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -25,7 +25,7 @@
         "Landroid/text/TextWatcher;",
         "Landroid/text/Editable;",
         "s",
-        "Lkf/A;",
+        "Lnf/x;",
         "afterTextChanged",
         "(Landroid/text/Editable;)V",
         "",
@@ -51,14 +51,14 @@
 
 
 # instance fields
-.field final synthetic $afterTextChanged:Lzf/l;
+.field final synthetic $afterTextChanged:LCf/l;
 
 
 # direct methods
-.method public constructor <init>(Lzf/l;)V
+.method public constructor <init>(LCf/l;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/core/widget/TextViewKt$doAfterTextChanged$$inlined$addTextChangedListener$default$1;->$afterTextChanged:Lzf/l;
+    iput-object p1, p0, Landroidx/core/widget/TextViewKt$doAfterTextChanged$$inlined$addTextChangedListener$default$1;->$afterTextChanged:LCf/l;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -70,9 +70,9 @@
 .method public afterTextChanged(Landroid/text/Editable;)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/core/widget/TextViewKt$doAfterTextChanged$$inlined$addTextChangedListener$default$1;->$afterTextChanged:Lzf/l;
+    iget-object p0, p0, Landroidx/core/widget/TextViewKt$doAfterTextChanged$$inlined$addTextChangedListener$default$1;->$afterTextChanged:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

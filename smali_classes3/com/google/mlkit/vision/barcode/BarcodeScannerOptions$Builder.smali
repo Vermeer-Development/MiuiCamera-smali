@@ -46,11 +46,11 @@
 
 # virtual methods
 .method public build()Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;
-    .locals 7
+    .locals 6
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    new-instance v6, Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;
+    new-instance v0, Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;
 
     iget v1, p0, Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions$Builder;->zza:I
 
@@ -62,11 +62,9 @@
 
     const/4 v5, 0x0
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions;-><init>(IZLjava/util/concurrent/Executor;Lcom/google/mlkit/vision/barcode/ZoomSuggestionOptions;Lcom/google/mlkit/vision/barcode/zza;)V
 
-    return-object v6
+    return-object v0
 .end method
 
 .method public enableAllPotentialBarcodes()Lcom/google/mlkit/vision/barcode/BarcodeScannerOptions$Builder;

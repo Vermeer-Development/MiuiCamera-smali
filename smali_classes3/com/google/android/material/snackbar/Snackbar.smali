@@ -253,7 +253,9 @@
 
     if-eq v2, v1, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0
@@ -292,7 +294,7 @@
 
     if-eq v4, v1, :cond_0
 
-    move v0, v3
+    return v3
 
     :cond_0
     return v0
@@ -595,13 +597,13 @@
     invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     .line 7
-    new-instance p1, Lcom/google/android/material/snackbar/a;
+    new-instance p1, LS2/f;
 
-    invoke-direct {p1, p0, p2}, Lcom/google/android/material/snackbar/a;-><init>(Lcom/google/android/material/snackbar/Snackbar;Landroid/view/View$OnClickListener;)V
+    invoke-direct {p1, v1, p0, p2}, LS2/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, p1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     :goto_0
@@ -618,7 +620,6 @@
     .line 10
     iput-boolean v2, p0, Lcom/google/android/material/snackbar/Snackbar;->hasAction:Z
 
-    :goto_1
     return-object p0
 .end method
 

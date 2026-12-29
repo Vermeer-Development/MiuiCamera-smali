@@ -38,7 +38,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity$a;->a:Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->Mi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/watermark/wmSettingV2/custom/WmCustomEditActivity;->Ni()V
 
     const/4 v0, 0x1
 

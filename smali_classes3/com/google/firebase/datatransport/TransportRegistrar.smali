@@ -170,7 +170,7 @@
 
     move-result-object v0
 
-    new-instance v3, Lt7/a;
+    new-instance v3, Lv7/a;
 
     invoke-direct {v3}, Ljava/lang/Object;-><init>()V
 
@@ -200,7 +200,7 @@
 
     move-result-object v3
 
-    new-instance v4, Lt7/b;
+    new-instance v4, Lv7/b;
 
     invoke-direct {v4}, Ljava/lang/Object;-><init>()V
 
@@ -230,9 +230,11 @@
 
     move-result-object p0
 
-    new-instance v2, Lt7/c;
+    new-instance v2, Lcom/google/firebase/sessions/c;
 
-    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+    const/4 v4, 0x1
+
+    invoke-direct {v2, v4}, Lcom/google/firebase/sessions/c;-><init>(I)V
 
     invoke-virtual {p0, v2}, Lcom/google/firebase/components/Component$Builder;->factory(Lcom/google/firebase/components/ComponentFactory;)Lcom/google/firebase/components/Component$Builder;
 

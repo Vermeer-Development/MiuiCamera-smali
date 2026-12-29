@@ -233,7 +233,7 @@
     goto :goto_4
 
     :cond_4
-    new-instance p0, Lcom/uber/rxdogtag/w;
+    new-instance p0, Lcom/uber/rxdogtag/x;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -283,7 +283,7 @@
 
     const-string v9, " ]]"
 
-    invoke-static {v8, p3, v9}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v8, p3, v9}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p3
 
@@ -335,10 +335,10 @@
     return-object p0
 .end method
 
-.method public static synthetic e(Lcom/uber/rxdogtag/RxDogTag$Configuration;Lio/reactivex/Flowable;LHj/c;)LHj/c;
+.method public static synthetic e(Lcom/uber/rxdogtag/RxDogTag$Configuration;Lio/reactivex/Flowable;LKj/c;)LKj/c;
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/uber/rxdogtag/RxDogTag;->lambda$installWithBuilder$1(Lcom/uber/rxdogtag/RxDogTag$Configuration;Lio/reactivex/Flowable;LHj/c;)LHj/c;
+    invoke-static {p0, p1, p2}, Lcom/uber/rxdogtag/RxDogTag;->lambda$installWithBuilder$1(Lcom/uber/rxdogtag/RxDogTag$Configuration;Lio/reactivex/Flowable;LKj/c;)LKj/c;
 
     move-result-object p0
 
@@ -448,9 +448,9 @@
 
     move-result-object v1
 
-    new-instance v2, Lcom/uber/rxdogtag/x;
+    new-instance v2, Lcom/uber/rxdogtag/y;
 
-    invoke-direct {v2, v0, p0}, Lcom/uber/rxdogtag/x;-><init>(Ljava/lang/Thread$UncaughtExceptionHandler;Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;)V
+    invoke-direct {v2, v0, p0}, Lcom/uber/rxdogtag/y;-><init>(Ljava/lang/Thread$UncaughtExceptionHandler;Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;)V
 
     invoke-virtual {v1, v2}, Ljava/lang/Thread;->setUncaughtExceptionHandler(Ljava/lang/Thread$UncaughtExceptionHandler;)V
 
@@ -459,7 +459,31 @@
     .catch Lio/reactivex/exceptions/OnErrorNotImplementedException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    move-result-object p0
+
+    invoke-virtual {p0, v0}, Ljava/lang/Thread;->setUncaughtExceptionHandler(Ljava/lang/Thread$UncaughtExceptionHandler;)V
+
+    return-void
+
+    :catchall_0
+    move-exception p1
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p1
+
+    goto :goto_2
+
     :goto_0
+    :try_start_1
+    invoke-interface {p0, p1}, Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;->accept(Ljava/lang/Object;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    :goto_1
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
     move-result-object p0
@@ -468,37 +492,22 @@
 
     goto :goto_3
 
-    :catchall_0
-    move-exception p1
-
-    goto :goto_1
-
-    :catch_0
-    move-exception p1
-
-    goto :goto_2
-
-    :goto_1
-    :try_start_1
-    invoke-interface {p0, p1}, Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;->accept(Ljava/lang/Object;)V
-
-    goto :goto_0
-
     :catchall_1
     move-exception p0
 
     goto :goto_4
 
     :goto_2
+    :try_start_2
     invoke-virtual {p1}, Ljava/lang/Throwable;->getCause()Ljava/lang/Throwable;
 
     move-result-object p1
 
     invoke-interface {p0, p1}, Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;->accept(Ljava/lang/Object;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    goto :goto_0
+    goto :goto_1
 
     :goto_3
     return-void
@@ -579,9 +588,9 @@
 
     invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->setOnObservableSubscribe(Lio/reactivex/functions/BiFunction;)V
 
-    new-instance v1, Lcom/uber/rxdogtag/u;
+    new-instance v1, Lcom/uber/rxdogtag/v;
 
-    invoke-direct {v1, p0}, Lcom/uber/rxdogtag/u;-><init>(Lcom/uber/rxdogtag/RxDogTag$Configuration;)V
+    invoke-direct {v1, p0}, Lcom/uber/rxdogtag/v;-><init>(Lcom/uber/rxdogtag/RxDogTag$Configuration;)V
 
     invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->setOnFlowableSubscribe(Lio/reactivex/functions/BiFunction;)V
 
@@ -591,9 +600,9 @@
 
     invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->setOnSingleSubscribe(Lio/reactivex/functions/BiFunction;)V
 
-    new-instance v1, Lcom/uber/rxdogtag/v;
+    new-instance v1, Lcom/uber/rxdogtag/w;
 
-    invoke-direct {v1, p0}, Lcom/uber/rxdogtag/v;-><init>(Lcom/uber/rxdogtag/RxDogTag$Configuration;)V
+    invoke-direct {v1, p0}, Lcom/uber/rxdogtag/w;-><init>(Lcom/uber/rxdogtag/RxDogTag$Configuration;)V
 
     invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->setOnMaybeSubscribe(Lio/reactivex/functions/BiFunction;)V
 
@@ -651,7 +660,7 @@
 
     invoke-interface {p1, p3}, Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;->accept(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     instance-of v0, p3, Ljava/lang/NullPointerException;
@@ -676,12 +685,11 @@
 
     invoke-interface {p1, p0}, Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;->accept(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-interface {p0, p2, p3}, Ljava/lang/Thread$UncaughtExceptionHandler;->uncaughtException(Ljava/lang/Thread;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -732,7 +740,7 @@
     return-object p2
 .end method
 
-.method private static synthetic lambda$installWithBuilder$1(Lcom/uber/rxdogtag/RxDogTag$Configuration;Lio/reactivex/Flowable;LHj/c;)LHj/c;
+.method private static synthetic lambda$installWithBuilder$1(Lcom/uber/rxdogtag/RxDogTag$Configuration;Lio/reactivex/Flowable;LKj/c;)LKj/c;
     .locals 2
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -759,7 +767,7 @@
 
     check-cast v1, Lcom/uber/rxdogtag/ObserverHandler;
 
-    invoke-interface {v1, p1, p2}, Lcom/uber/rxdogtag/ObserverHandler;->handle(Lio/reactivex/Flowable;LHj/c;)LHj/c;
+    invoke-interface {v1, p1, p2}, Lcom/uber/rxdogtag/ObserverHandler;->handle(Lio/reactivex/Flowable;LKj/c;)LKj/c;
 
     move-result-object v1
 
@@ -771,7 +779,7 @@
 
     new-instance p1, Lcom/uber/rxdogtag/DogTagSubscriber;
 
-    invoke-direct {p1, p0, p2}, Lcom/uber/rxdogtag/DogTagSubscriber;-><init>(Lcom/uber/rxdogtag/RxDogTag$Configuration;LHj/c;)V
+    invoke-direct {p1, p0, p2}, Lcom/uber/rxdogtag/DogTagSubscriber;-><init>(Lcom/uber/rxdogtag/RxDogTag$Configuration;LKj/c;)V
 
     return-object p1
 

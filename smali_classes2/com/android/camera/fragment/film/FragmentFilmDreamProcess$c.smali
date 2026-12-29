@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/film/FragmentFilmDreamProcess;->uf()V
+    value = Lcom/android/camera/fragment/film/FragmentFilmDreamProcess;->wf()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -51,15 +51,15 @@
         }
     .end annotation
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    sget-object v0, LU3/g$a;->a:LU3/g;
 
-    const-class v1, LV3/N;
+    const-class v1, LX3/N;
 
-    invoke-virtual {v0, v1}, LS3/g;->c(Ljava/lang/Class;)LS3/a;
+    invoke-virtual {v0, v1}, LU3/g;->c(Ljava/lang/Class;)LU3/a;
 
     move-result-object v0
 
-    check-cast v0, LV3/N;
+    check-cast v0, LX3/N;
 
     if-eqz v0, :cond_3
 
@@ -69,22 +69,22 @@
 
     if-nez v2, :cond_0
 
-    invoke-interface {v0}, LV3/P;->R()V
+    invoke-interface {v0}, LX3/P;->R()V
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/film/FragmentFilmDreamProcess$c;->a:Ljava/lang/String;
 
-    invoke-static {p0}, Ll4/A;->B(Ljava/lang/String;)Z
+    invoke-static {p0}, Ln4/C;->B(Ljava/lang/String;)Z
 
     move-result v2
 
     if-eqz v2, :cond_2
 
-    iget-object p0, v1, Lcom/android/camera/fragment/film/FragmentFilmDreamProcess;->g0:Lp4/a;
+    iget-object p0, v1, Lcom/android/camera/fragment/film/FragmentFilmDreamProcess;->f0:Lr4/a;
 
     if-nez p0, :cond_1
 
-    invoke-static {v1}, Lcom/android/camera/fragment/film/FragmentFilmDreamProcess;->Pd(Lcom/android/camera/fragment/film/FragmentFilmDreamProcess;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/android/camera/fragment/film/FragmentFilmDreamProcess;->Rd(Lcom/android/camera/fragment/film/FragmentFilmDreamProcess;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -99,16 +99,16 @@
     return-void
 
     :cond_1
-    invoke-virtual {p0}, Lp4/a;->h()Landroid/net/Uri;
+    invoke-virtual {p0}, Lr4/a;->h()Landroid/net/Uri;
 
-    iget-object p0, v1, Lcom/android/camera/fragment/film/FragmentFilmDreamProcess;->g0:Lp4/a;
+    iget-object p0, v1, Lcom/android/camera/fragment/film/FragmentFilmDreamProcess;->f0:Lr4/a;
 
-    invoke-interface {v0, p0}, LY3/f;->x(Lp4/a;)V
+    invoke-interface {v0, p0}, La4/f;->x(Lr4/a;)V
 
     goto :goto_0
 
     :cond_2
-    invoke-interface {v0, p0}, LY3/f;->r(Ljava/lang/String;)V
+    invoke-interface {v0, p0}, La4/f;->r(Ljava/lang/String;)V
 
     :cond_3
     :goto_0

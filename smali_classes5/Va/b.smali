@@ -2,403 +2,300 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lcom/hannto/avocado/lib/RequestListener;
-.implements Lv6/c;
+
+# static fields
+.field public static final f:Ljava/nio/FloatBuffer;
 
 
 # instance fields
-.field public final a:Ljava/lang/Object;
+.field public final a:[F
+
+.field public final b:Ljava/nio/FloatBuffer;
+
+.field public final c:I
+
+.field public final d:I
+
+.field public e:LVa/h;
 
 
 # direct methods
-.method public constructor <init>(Lcom/camera/heif/Heif;Lp8/b;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 3
 
-    const-string v0, "heif"
+    const/16 v0, 0x8
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    new-array v0, v0, [F
 
-    const-string v0, "exifInterface"
+    fill-array-data v0, :array_0
 
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const/16 v1, 0x20
 
-    .line 2
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {v1}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
 
-    iput-object p1, p0, LVa/b;->a:Ljava/lang/Object;
+    move-result-object v1
+
+    invoke-static {}, Ljava/nio/ByteOrder;->nativeOrder()Ljava/nio/ByteOrder;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v1}, Ljava/nio/ByteBuffer;->asFloatBuffer()Ljava/nio/FloatBuffer;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Ljava/nio/FloatBuffer;->put([F)Ljava/nio/FloatBuffer;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {v1, v0}, Ljava/nio/FloatBuffer;->position(I)Ljava/nio/Buffer;
+
+    sput-object v1, LVa/b;->f:Ljava/nio/FloatBuffer;
 
     return-void
+
+    :array_0
+    .array-data 4
+        -0x40800000    # -1.0f
+        -0x40800000    # -1.0f
+        0x3f800000    # 1.0f
+        -0x40800000    # -1.0f
+        -0x40800000    # -1.0f
+        0x3f800000    # 1.0f
+        0x3f800000    # 1.0f
+        0x3f800000    # 1.0f
+    .end array-data
 .end method
 
-.method public synthetic constructor <init>(Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, LVa/b;->a:Ljava/lang/Object;
+.method public constructor <init>(LVa/h;II)V
+    .locals 3
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/16 v0, 0x8
+
+    new-array v0, v0, [F
+
+    iput-object v0, p0, LVa/b;->a:[F
+
+    const/16 v1, 0x20
+
+    invoke-static {v1}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
+
+    move-result-object v1
+
+    invoke-static {}, Ljava/nio/ByteOrder;->nativeOrder()Ljava/nio/ByteOrder;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/nio/ByteBuffer;->order(Ljava/nio/ByteOrder;)Ljava/nio/ByteBuffer;
+
+    invoke-virtual {v1}, Ljava/nio/ByteBuffer;->asFloatBuffer()Ljava/nio/FloatBuffer;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v0}, Ljava/nio/FloatBuffer;->put([F)Ljava/nio/FloatBuffer;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {v1, v0}, Ljava/nio/FloatBuffer;->position(I)Ljava/nio/Buffer;
+
+    iput-object v1, p0, LVa/b;->b:Ljava/nio/FloatBuffer;
+
+    iput-object p1, p0, LVa/b;->e:LVa/h;
+
+    iput p2, p0, LVa/b;->c:I
+
+    iput p3, p0, LVa/b;->d:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a()I
-    .locals 0
+.method public final a(I[FLandroid/graphics/Rect;)V
+    .locals 12
 
-    const/4 p0, 0x0
+    iget v0, p3, Landroid/graphics/Rect;->left:I
 
-    return p0
-.end method
+    int-to-float v0, v0
 
-.method public b()Lx6/a;
-    .locals 0
+    iget v1, p0, LVa/b;->c:I
 
-    const/4 p0, 0x0
+    int-to-float v1, v1
 
-    return-object p0
-.end method
+    div-float/2addr v0, v1
 
-.method public c(Lv6/d;Ljava/io/ByteArrayOutputStream;)Z
-    .locals 4
-
-    const-string p2, "coderData"
-
-    invoke-static {p1, p2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-interface {p1}, Lv6/d;->d()[B
-
-    move-result-object p2
-
-    const-string v0, "heif meta data is null"
-
-    const/4 v1, 0x1
-
-    if-eqz p2, :cond_1
-
-    invoke-virtual {p0, p1, v1}, LVa/b;->e(Lv6/d;Z)Lcom/camera/heif/HeifMetadata;
-
-    move-result-object p0
-
-    if-eqz p0, :cond_0
-
-    invoke-virtual {p0, p2}, Lcom/camera/heif/HeifMetadata;->setData([B)V
-
-    return v1
-
-    :cond_0
-    new-instance p0, Ljava/io/IOException;
-
-    invoke-direct {p0, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    :cond_1
-    invoke-interface {p1}, Lv6/d;->b()Lv6/b;
-
-    move-result-object p2
-
-    const/4 v2, 0x0
-
-    if-eqz p2, :cond_4
-
-    iget-object v3, p2, Lv6/b;->a:Lv6/d;
-
-    if-eqz v3, :cond_4
-
-    invoke-virtual {p0, p1, v1}, LVa/b;->e(Lv6/d;Z)Lcom/camera/heif/HeifMetadata;
-
-    move-result-object p0
-
-    if-eqz p0, :cond_3
-
-    iget-object p1, p2, Lv6/b;->b:Lv6/c;
-
-    if-nez p1, :cond_2
-
-    return v2
-
-    :cond_2
-    invoke-interface {p1, v3}, Lv6/c;->d(Lv6/d;)[B
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Lcom/camera/heif/HeifMetadata;->setData([B)V
-
-    const-string p0, "MiCameraCoderHeif"
-
-    const-string p1, "writerBuffer by decoder info "
-
-    invoke-static {p0, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    return v1
-
-    :cond_3
-    new-instance p0, Ljava/io/IOException;
-
-    invoke-direct {p0, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    :cond_4
-    return v2
-.end method
-
-.method public d(Lv6/d;)[B
-    .locals 1
-
-    const-string v0, "coderData"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p0, p1, v0}, LVa/b;->e(Lv6/d;Z)Lcom/camera/heif/HeifMetadata;
-
-    move-result-object p0
-
-    if-eqz p0, :cond_0
-
-    invoke-virtual {p0}, Lcom/camera/heif/HeifMetadata;->getData()[B
-
-    move-result-object p0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return-object p0
-.end method
-
-.method public e(Lv6/d;Z)Lcom/camera/heif/HeifMetadata;
-    .locals 4
-
-    invoke-interface {p1}, Lv6/d;->c()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Ljava/lang/String;->hashCode()I
-
-    move-result v0
-
-    const v1, -0x7b6a2ce5
-
-    iget-object v2, p0, LVa/b;->a:Ljava/lang/Object;
-
-    check-cast v2, Lcom/camera/heif/Heif;
+    iget-object v2, p0, LVa/b;->a:[F
 
     const/4 v3, 0x0
 
-    if-eq v0, v1, :cond_7
+    aput v0, v2, v3
 
-    const v1, -0xb2313c9
+    iget v4, p3, Landroid/graphics/Rect;->bottom:I
 
-    if-eq v0, v1, :cond_4
+    int-to-float v4, v4
 
-    const v1, 0x52e70526
+    iget v5, p0, LVa/b;->d:I
 
-    if-eq v0, v1, :cond_0
+    int-to-float v5, v5
 
-    goto/16 :goto_3
+    div-float/2addr v4, v5
 
-    :cond_0
-    const-string v0, "lenswatermark"
+    const/high16 v6, 0x3f800000    # 1.0f
 
-    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    sub-float v4, v6, v4
 
-    move-result p1
+    const/4 v7, 0x1
 
-    if-nez p1, :cond_1
+    aput v4, v2, v7
 
-    goto/16 :goto_3
+    iget v8, p3, Landroid/graphics/Rect;->right:I
 
-    :cond_1
-    invoke-virtual {v2}, Lcom/camera/heif/Heif;->getPrimaryImage()Lcom/camera/heif/HeifImage;
+    int-to-float v8, v8
 
-    move-result-object p1
+    div-float/2addr v8, v1
 
-    invoke-virtual {p1}, Lcom/camera/heif/HeifImage;->getWaterLens()Lcom/camera/heif/HeifMetadata;
+    const/4 v1, 0x2
 
-    move-result-object p1
+    aput v8, v2, v1
 
-    if-nez p1, :cond_3
+    const/4 v1, 0x3
 
-    if-eqz p2, :cond_2
+    aput v4, v2, v1
 
-    goto :goto_0
+    const/4 v1, 0x4
 
-    :cond_2
-    move-object p0, v3
+    aput v0, v2, v1
 
-    :goto_0
-    if-eqz p0, :cond_9
+    iget p3, p3, Landroid/graphics/Rect;->top:I
 
-    new-instance v3, Lcom/camera/heif/meta/water/LensMetaData;
+    int-to-float p3, p3
 
-    invoke-direct {v3}, Lcom/camera/heif/meta/water/LensMetaData;-><init>()V
+    div-float/2addr p3, v5
 
-    invoke-virtual {v2}, Lcom/camera/heif/Heif;->getPrimaryImage()Lcom/camera/heif/HeifImage;
+    sub-float/2addr v6, p3
 
-    move-result-object p0
+    const/4 p3, 0x5
 
-    invoke-virtual {p0, v3}, Lcom/camera/heif/HeifImage;->addMetadata(Lcom/camera/heif/HeifMetadata;)V
+    aput v6, v2, p3
 
-    goto :goto_3
+    const/4 v0, 0x6
 
-    :cond_3
-    move-object v3, p1
+    aput v8, v2, v0
 
-    goto :goto_3
+    const/4 v0, 0x7
 
-    :cond_4
-    const-string v0, "timewatermark"
+    aput v6, v2, v0
 
-    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    iget-object v0, p0, LVa/b;->b:Ljava/nio/FloatBuffer;
 
-    move-result p1
+    invoke-virtual {v0, v2}, Ljava/nio/FloatBuffer;->put([F)Ljava/nio/FloatBuffer;
 
-    if-nez p1, :cond_5
+    invoke-virtual {v0, v3}, Ljava/nio/FloatBuffer;->position(I)Ljava/nio/Buffer;
 
-    goto :goto_3
+    iget-object v0, p0, LVa/b;->e:LVa/h;
 
-    :cond_5
-    invoke-virtual {v2}, Lcom/camera/heif/Heif;->getPrimaryImage()Lcom/camera/heif/HeifImage;
+    sget-object v2, LVa/h;->g:[F
 
-    move-result-object p1
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {p1}, Lcom/camera/heif/HeifImage;->getWaterTime()Lcom/camera/heif/HeifMetadata;
+    const-string v4, "draw start"
 
-    move-result-object p1
+    invoke-static {v4}, LVa/h;->a(Ljava/lang/String;)V
 
-    if-nez p1, :cond_3
+    iget v4, v0, LVa/h;->a:I
 
-    if-eqz p2, :cond_6
+    invoke-static {v4}, Landroid/opengl/GLES20;->glUseProgram(I)V
 
-    goto :goto_1
+    const-string v4, "glUseProgram"
 
-    :cond_6
-    move-object p0, v3
+    invoke-static {v4}, LVa/h;->a(Ljava/lang/String;)V
 
-    :goto_1
-    if-eqz p0, :cond_9
+    const v4, 0x84c0
 
-    new-instance v3, Lcom/camera/heif/meta/water/TimeMetaData;
+    invoke-static {v4}, Landroid/opengl/GLES20;->glActiveTexture(I)V
 
-    invoke-direct {v3}, Lcom/camera/heif/meta/water/TimeMetaData;-><init>()V
+    iget v4, v0, LVa/h;->f:I
 
-    invoke-virtual {v2}, Lcom/camera/heif/Heif;->getPrimaryImage()Lcom/camera/heif/HeifImage;
+    invoke-static {v4, p1}, Landroid/opengl/GLES20;->glBindTexture(II)V
 
-    move-result-object p0
+    iget p1, v0, LVa/h;->b:I
 
-    invoke-virtual {p0, v3}, Lcom/camera/heif/HeifImage;->addMetadata(Lcom/camera/heif/HeifMetadata;)V
+    invoke-static {p1, v7, v3, v2, v3}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
 
-    goto :goto_3
+    const-string p1, "glUniformMatrix4fv"
 
-    :cond_7
-    const-string v0, "subimage"
+    invoke-static {p1}, LVa/h;->a(Ljava/lang/String;)V
 
-    invoke-virtual {p1, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    iget v2, v0, LVa/h;->c:I
 
-    move-result p1
+    invoke-static {v2, v7, v3, p2, v3}, Landroid/opengl/GLES20;->glUniformMatrix4fv(IIZ[FI)V
 
-    if-eqz p1, :cond_9
+    invoke-static {p1}, LVa/h;->a(Ljava/lang/String;)V
 
-    invoke-virtual {v2}, Lcom/camera/heif/Heif;->getPrimaryImage()Lcom/camera/heif/HeifImage;
+    iget p1, v0, LVa/h;->d:I
 
-    move-result-object p1
+    invoke-static {p1}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
 
-    invoke-virtual {p1}, Lcom/camera/heif/HeifImage;->getWaterSub()Lcom/camera/heif/HeifMetadata;
+    const-string p2, "glEnableVertexAttribArray"
 
-    move-result-object p1
+    invoke-static {p2}, LVa/h;->a(Ljava/lang/String;)V
 
-    if-nez p1, :cond_3
+    iget v5, v0, LVa/h;->d:I
 
-    if-eqz p2, :cond_8
+    const/16 v9, 0x8
 
-    goto :goto_2
+    sget-object v10, LVa/b;->f:Ljava/nio/FloatBuffer;
 
-    :cond_8
-    move-object p0, v3
+    const/4 v6, 0x2
 
-    :goto_2
-    if-eqz p0, :cond_9
+    const/16 v7, 0x1406
 
-    new-instance v3, Lcom/camera/heif/meta/water/SubMetaData;
+    const/4 v8, 0x0
 
-    invoke-direct {v3}, Lcom/camera/heif/meta/water/SubMetaData;-><init>()V
+    invoke-static/range {v5 .. v10}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
 
-    invoke-virtual {v2}, Lcom/camera/heif/Heif;->getPrimaryImage()Lcom/camera/heif/HeifImage;
+    const-string v2, "glVertexAttribPointer"
 
-    move-result-object p0
+    invoke-static {v2}, LVa/h;->a(Ljava/lang/String;)V
 
-    invoke-virtual {p0, v3}, Lcom/camera/heif/HeifImage;->addMetadata(Lcom/camera/heif/HeifMetadata;)V
+    iget v5, v0, LVa/h;->e:I
 
-    :cond_9
-    :goto_3
-    return-object v3
-.end method
+    invoke-static {v5}, Landroid/opengl/GLES20;->glEnableVertexAttribArray(I)V
 
-.method public onResponse(ZLorg/json/JSONObject;Lcom/hannto/laser/HanntoError;)V
-    .locals 1
+    invoke-static {p2}, LVa/h;->a(Ljava/lang/String;)V
 
-    iget-object p0, p0, LVa/b;->a:Ljava/lang/Object;
+    iget v6, v0, LVa/h;->e:I
 
-    check-cast p0, Lof/j;
+    const/16 v10, 0x8
 
-    if-eqz p1, :cond_0
+    iget-object v11, p0, LVa/b;->b:Ljava/nio/FloatBuffer;
 
-    :try_start_0
-    invoke-virtual {p2}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
+    const/4 v7, 0x2
 
-    move-result-object p1
+    const/16 v8, 0x1406
 
-    invoke-static {p1}, Lcom/xiaomi/camera/image_printer/hannto/bean/JobInfoBean;->objectFromData(Ljava/lang/String;)Lcom/xiaomi/camera/image_printer/hannto/bean/JobInfoBean;
+    const/4 v9, 0x0
 
-    move-result-object p1
+    invoke-static/range {v6 .. v11}, Landroid/opengl/GLES20;->glVertexAttribPointer(IIIZILjava/nio/Buffer;)V
 
-    invoke-virtual {p0, p1}, Lof/j;->resumeWith(Ljava/lang/Object;)V
-    :try_end_0
-    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-static {v2}, LVa/h;->a(Ljava/lang/String;)V
 
-    goto :goto_0
+    invoke-static {p3, v3, v1}, Landroid/opengl/GLES20;->glDrawArrays(III)V
 
-    :catch_0
-    move-exception p1
+    const-string p0, "glDrawArrays"
 
-    invoke-static {p1}, Lkf/l;->a(Ljava/lang/Throwable;)Lkf/k$a;
+    invoke-static {p0}, LVa/h;->a(Ljava/lang/String;)V
 
-    move-result-object p1
+    invoke-static {p1}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
 
-    invoke-virtual {p0, p1}, Lof/j;->resumeWith(Ljava/lang/Object;)V
+    invoke-static {v5}, Landroid/opengl/GLES20;->glDisableVertexAttribArray(I)V
 
-    goto :goto_0
+    invoke-static {v4, v3}, Landroid/opengl/GLES20;->glBindTexture(II)V
 
-    :cond_0
-    new-instance p1, Ljava/lang/RuntimeException;
+    invoke-static {v3}, Landroid/opengl/GLES20;->glUseProgram(I)V
 
-    new-instance p2, Ljava/lang/StringBuilder;
-
-    const-string v0, "request job status error "
-
-    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-direct {p1, p2}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
-
-    invoke-static {p1}, Lkf/l;->a(Ljava/lang/Throwable;)Lkf/k$a;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Lof/j;->resumeWith(Ljava/lang/Object;)V
-
-    :goto_0
     return-void
 .end method

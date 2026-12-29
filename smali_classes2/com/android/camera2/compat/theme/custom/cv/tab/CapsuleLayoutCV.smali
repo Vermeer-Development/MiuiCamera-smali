@@ -1,5 +1,5 @@
 .class public Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV;
-.super Lcom/android/camera/ui/i;
+.super Lcom/android/camera/ui/h;
 .source "SourceFile"
 
 
@@ -56,7 +56,7 @@
     .end param
 
     .line 3
-    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera/ui/i;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    invoke-direct {p0, p1, p2, p3}, Lcom/android/camera/ui/h;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 4
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
@@ -77,7 +77,7 @@
 .method public static synthetic access$002(Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV;F)F
     .locals 0
 
-    iput p1, p0, Lcom/android/camera/ui/i;->mProgress:F
+    iput p1, p0, Lcom/android/camera/ui/h;->mProgress:F
 
     return p1
 .end method
@@ -85,7 +85,7 @@
 .method public static synthetic access$100(Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV;)F
     .locals 0
 
-    iget p0, p0, Lcom/android/camera/ui/i;->mProgress:F
+    iget p0, p0, Lcom/android/camera/ui/h;->mProgress:F
 
     return p0
 .end method
@@ -93,7 +93,7 @@
 .method public static synthetic access$202(Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV;F)F
     .locals 0
 
-    iput p1, p0, Lcom/android/camera/ui/i;->mProgress:F
+    iput p1, p0, Lcom/android/camera/ui/h;->mProgress:F
 
     return p1
 .end method
@@ -101,7 +101,7 @@
 .method public static synthetic access$300(Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV;)F
     .locals 0
 
-    iget p0, p0, Lcom/android/camera/ui/i;->mProgress:F
+    iget p0, p0, Lcom/android/camera/ui/h;->mProgress:F
 
     return p0
 .end method
@@ -109,7 +109,7 @@
 .method public static synthetic access$402(Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV;Ljava/lang/Boolean;)Ljava/lang/Boolean;
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera/ui/i;->isAnimatorEnd:Ljava/lang/Boolean;
+    iput-object p1, p0, Lcom/android/camera/ui/h;->isAnimatorEnd:Ljava/lang/Boolean;
 
     return-object p1
 .end method
@@ -117,7 +117,7 @@
 .method public static synthetic access$502(Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV;Ljava/lang/Boolean;)Ljava/lang/Boolean;
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera/ui/i;->isAnimatorEnd:Ljava/lang/Boolean;
+    iput-object p1, p0, Lcom/android/camera/ui/h;->isAnimatorEnd:Ljava/lang/Boolean;
 
     return-object p1
 .end method
@@ -127,7 +127,7 @@
 .method public onLayout(ZIIII)V
     .locals 0
 
-    iget-object p1, p0, Lcom/android/camera/ui/i;->mTarget:Landroid/view/View;
+    iget-object p1, p0, Lcom/android/camera/ui/h;->mTarget:Landroid/view/View;
 
     invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -135,7 +135,7 @@
 
     int-to-float p1, p1
 
-    iget p2, p0, Lcom/android/camera/ui/i;->mProgress:F
+    iget p2, p0, Lcom/android/camera/ui/h;->mProgress:F
 
     mul-float/2addr p1, p2
 
@@ -145,9 +145,9 @@
 
     float-to-int p1, p1
 
-    iput p1, p0, Lcom/android/camera/ui/i;->mOffset:I
+    iput p1, p0, Lcom/android/camera/ui/h;->mOffset:I
 
-    iget-object p1, p0, Lcom/android/camera/ui/i;->mTarget:Landroid/view/View;
+    iget-object p1, p0, Lcom/android/camera/ui/h;->mTarget:Landroid/view/View;
 
     invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -155,11 +155,11 @@
 
     div-int/lit8 p2, p2, 0x2
 
-    iget p3, p0, Lcom/android/camera/ui/i;->mOffset:I
+    iget p3, p0, Lcom/android/camera/ui/h;->mOffset:I
 
     sub-int/2addr p2, p3
 
-    iget-object p3, p0, Lcom/android/camera/ui/i;->mTarget:Landroid/view/View;
+    iget-object p3, p0, Lcom/android/camera/ui/h;->mTarget:Landroid/view/View;
 
     invoke-virtual {p3}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -167,11 +167,11 @@
 
     div-int/lit8 p3, p3, 0x2
 
-    iget p4, p0, Lcom/android/camera/ui/i;->mOffset:I
+    iget p4, p0, Lcom/android/camera/ui/h;->mOffset:I
 
     add-int/2addr p3, p4
 
-    iget-object p4, p0, Lcom/android/camera/ui/i;->mTarget:Landroid/view/View;
+    iget-object p4, p0, Lcom/android/camera/ui/h;->mTarget:Landroid/view/View;
 
     invoke-virtual {p4}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -191,7 +191,7 @@
 .method public onMeasure(II)V
     .locals 5
 
-    invoke-virtual {p0}, Lcom/android/camera/ui/i;->ensureTarget()V
+    invoke-virtual {p0}, Lcom/android/camera/ui/h;->ensureTarget()V
 
     invoke-static {p1}, Landroid/view/View$MeasureSpec;->getMode(I)I
 
@@ -209,11 +209,11 @@
 
     move-result v3
 
-    iget-object v4, p0, Lcom/android/camera/ui/i;->mTarget:Landroid/view/View;
+    iget-object v4, p0, Lcom/android/camera/ui/h;->mTarget:Landroid/view/View;
 
     invoke-virtual {p0, v4, p1, p2}, Landroid/view/ViewGroup;->measureChild(Landroid/view/View;II)V
 
-    iget-object p1, p0, Lcom/android/camera/ui/i;->mTarget:Landroid/view/View;
+    iget-object p1, p0, Lcom/android/camera/ui/h;->mTarget:Landroid/view/View;
 
     invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -221,14 +221,14 @@
 
     if-le v2, p1, :cond_0
 
-    iget-object p1, p0, Lcom/android/camera/ui/i;->mTarget:Landroid/view/View;
+    iget-object p1, p0, Lcom/android/camera/ui/h;->mTarget:Landroid/view/View;
 
     invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v2
 
     :cond_0
-    iget-object p1, p0, Lcom/android/camera/ui/i;->mTarget:Landroid/view/View;
+    iget-object p1, p0, Lcom/android/camera/ui/h;->mTarget:Landroid/view/View;
 
     invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -236,7 +236,7 @@
 
     if-le v3, p1, :cond_1
 
-    iget-object p1, p0, Lcom/android/camera/ui/i;->mTarget:Landroid/view/View;
+    iget-object p1, p0, Lcom/android/camera/ui/h;->mTarget:Landroid/view/View;
 
     invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -250,7 +250,7 @@
     goto :goto_0
 
     :cond_2
-    iget-object p2, p0, Lcom/android/camera/ui/i;->mTarget:Landroid/view/View;
+    iget-object p2, p0, Lcom/android/camera/ui/h;->mTarget:Landroid/view/View;
 
     invoke-virtual {p2}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -262,7 +262,7 @@
     goto :goto_1
 
     :cond_3
-    iget-object p1, p0, Lcom/android/camera/ui/i;->mTarget:Landroid/view/View;
+    iget-object p1, p0, Lcom/android/camera/ui/h;->mTarget:Landroid/view/View;
 
     invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -281,7 +281,7 @@
 .method public start()V
     .locals 3
 
-    iget-object v0, p0, Lcom/android/camera/ui/i;->mShowAnimator:Landroid/animation/ValueAnimator;
+    iget-object v0, p0, Lcom/android/camera/ui/h;->mShowAnimator:Landroid/animation/ValueAnimator;
 
     if-nez v0, :cond_0
 
@@ -295,7 +295,7 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/android/camera/ui/i;->mShowAnimator:Landroid/animation/ValueAnimator;
+    iput-object v0, p0, Lcom/android/camera/ui/h;->mShowAnimator:Landroid/animation/ValueAnimator;
 
     const-wide/16 v1, 0x1f4
 
@@ -303,9 +303,9 @@
 
     sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    iput-object v0, p0, Lcom/android/camera/ui/i;->isAnimatorEnd:Ljava/lang/Boolean;
+    iput-object v0, p0, Lcom/android/camera/ui/h;->isAnimatorEnd:Ljava/lang/Boolean;
 
-    iget-object v0, p0, Lcom/android/camera/ui/i;->mShowAnimator:Landroid/animation/ValueAnimator;
+    iget-object v0, p0, Lcom/android/camera/ui/h;->mShowAnimator:Landroid/animation/ValueAnimator;
 
     new-instance v1, Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV$1;
 
@@ -313,7 +313,7 @@
 
     invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
 
-    iget-object v0, p0, Lcom/android/camera/ui/i;->mShowAnimator:Landroid/animation/ValueAnimator;
+    iget-object v0, p0, Lcom/android/camera/ui/h;->mShowAnimator:Landroid/animation/ValueAnimator;
 
     new-instance v1, Lcom/android/camera2/compat/theme/custom/cv/tab/CapsuleLayoutCV$2;
 
@@ -322,7 +322,7 @@
     invoke-virtual {v0, v1}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/ui/i;->mShowAnimator:Landroid/animation/ValueAnimator;
+    iget-object p0, p0, Lcom/android/camera/ui/h;->mShowAnimator:Landroid/animation/ValueAnimator;
 
     invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
 

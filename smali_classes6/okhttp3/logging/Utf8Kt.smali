@@ -26,7 +26,7 @@
 
 # direct methods
 .method public static final isProbablyUtf8(Lokio/Buffer;)Z
-    .locals 8
+    .locals 7
 
     const-string v0, "<this>"
 
@@ -35,33 +35,29 @@
     const/4 v0, 0x0
 
     :try_start_0
-    new-instance v7, Lokio/Buffer;
+    new-instance v2, Lokio/Buffer;
 
-    invoke-direct {v7}, Lokio/Buffer;-><init>()V
+    invoke-direct {v2}, Lokio/Buffer;-><init>()V
 
     invoke-virtual {p0}, Lokio/Buffer;->size()J
 
-    move-result-wide v1
+    move-result-wide v3
 
-    const-wide/16 v3, 0x40
+    const-wide/16 v5, 0x40
 
-    cmp-long v5, v1, v3
+    cmp-long v1, v3, v5
 
-    if-lez v5, :cond_0
-
-    move-wide v5, v3
+    if-lez v1, :cond_0
 
     goto :goto_0
 
     :cond_0
-    move-wide v5, v1
+    move-wide v5, v3
 
     :goto_0
     const-wide/16 v3, 0x0
 
     move-object v1, p0
-
-    move-object v2, v7
 
     invoke-virtual/range {v1 .. v6}, Lokio/Buffer;->copyTo(Lokio/Buffer;JJ)Lokio/Buffer;
 
@@ -74,7 +70,7 @@
 
     add-int/lit8 p0, p0, 0x1
 
-    invoke-virtual {v7}, Lokio/Buffer;->exhausted()Z
+    invoke-virtual {v2}, Lokio/Buffer;->exhausted()Z
 
     move-result v1
 
@@ -83,15 +79,15 @@
     goto :goto_1
 
     :cond_2
-    invoke-virtual {v7}, Lokio/Buffer;->readUtf8CodePoint()I
+    invoke-virtual {v2}, Lokio/Buffer;->readUtf8CodePoint()I
 
     move-result v1
 
     invoke-static {v1}, Ljava/lang/Character;->isISOControl(I)Z
 
-    move-result v2
+    move-result v3
 
-    if-eqz v2, :cond_1
+    if-eqz v3, :cond_1
 
     invoke-static {v1}, Ljava/lang/Character;->isWhitespace(I)Z
 

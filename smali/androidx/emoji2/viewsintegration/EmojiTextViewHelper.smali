@@ -57,7 +57,7 @@
 
     iput-object p2, p0, Landroidx/emoji2/viewsintegration/EmojiTextViewHelper;->mHelper:Landroidx/emoji2/viewsintegration/EmojiTextViewHelper$HelperInternal;
 
-    goto :goto_0
+    return-void
 
     .line 5
     :cond_0
@@ -67,7 +67,6 @@
 
     iput-object p2, p0, Landroidx/emoji2/viewsintegration/EmojiTextViewHelper;->mHelper:Landroidx/emoji2/viewsintegration/EmojiTextViewHelper$HelperInternal;
 
-    :goto_0
     return-void
 .end method
 

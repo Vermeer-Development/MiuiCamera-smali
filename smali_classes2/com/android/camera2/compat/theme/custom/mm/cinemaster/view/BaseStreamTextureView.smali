@@ -4,11 +4,11 @@
 
 # interfaces
 .implements Landroid/view/TextureView$SurfaceTextureListener;
-.implements LJ9/i$d;
-.implements LJ9/i$b;
-.implements LJ9/i$a;
+.implements LK9/i$d;
+.implements LK9/i$b;
+.implements LK9/i$a;
 .implements Landroid/view/View$OnCapturedPointerListener;
-.implements LJ9/i$c;
+.implements LK9/i$c;
 
 
 # annotations
@@ -44,7 +44,7 @@
 
 .field protected mTextureView:Landroid/view/TextureView;
 
-.field protected player:LJ9/d;
+.field protected player:LK9/d;
 
 .field protected surfaceTexture:Landroid/graphics/SurfaceTexture;
 
@@ -59,7 +59,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lic/f;->c(Ljava/lang/String;Z)Z
+    invoke-static {v0, v1}, Lkc/f;->c(Ljava/lang/String;Z)Z
 
     move-result v0
 
@@ -128,7 +128,7 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->mIp:Ljava/lang/String;
 
-    invoke-static {v0}, LFb/b;->d(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0}, LHb/b;->d(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -227,10 +227,10 @@
 .method public abstract getLayoutRes()I
 .end method
 
-.method public getPlayer()LJ9/d;
+.method public getPlayer()LK9/d;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
     return-object p0
 .end method
@@ -266,23 +266,23 @@
 
     invoke-virtual {p0, p0}, Landroid/view/View;->setOnCapturedPointerListener(Landroid/view/View$OnCapturedPointerListener;)V
 
-    new-instance p1, LJ9/d;
+    new-instance p1, LK9/d;
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->mIp:Ljava/lang/String;
 
-    invoke-direct {p1, v0}, LJ9/d;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, LK9/d;-><init>(Ljava/lang/String;)V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
-    iput-object p0, p1, LJ9/i;->m:Landroid/widget/RelativeLayout;
+    iput-object p0, p1, LK9/i;->m:Landroid/widget/RelativeLayout;
 
-    iput-object p0, p1, LJ9/i;->j:Landroid/widget/RelativeLayout;
+    iput-object p0, p1, LK9/i;->j:Landroid/widget/RelativeLayout;
 
-    iput-object p0, p1, LJ9/i;->k:Landroid/widget/RelativeLayout;
+    iput-object p0, p1, LK9/i;->k:Landroid/widget/RelativeLayout;
 
-    iput-object p0, p1, LJ9/i;->l:Landroid/widget/RelativeLayout;
+    iput-object p0, p1, LK9/i;->l:Landroid/widget/RelativeLayout;
 
-    invoke-virtual {p1}, LJ9/i;->d()V
+    invoke-virtual {p1}, LK9/i;->d()V
 
     return-void
 .end method
@@ -290,11 +290,11 @@
 .method public isPlaying()Z
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
     if-eqz p0, :cond_0
 
-    iget-object p0, p0, LJ9/i;->f:Ltv/danmaku/ijk/media/player/IjkMediaPlayer;
+    iget-object p0, p0, LK9/i;->f:Ltv/danmaku/ijk/media/player/IjkMediaPlayer;
 
     if-eqz p0, :cond_0
 
@@ -306,12 +306,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -348,13 +347,13 @@
 
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->mSurface:Landroid/view/Surface;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
-    invoke-virtual {v1, v0}, LJ9/i;->f(Landroid/view/Surface;)V
+    invoke-virtual {v1, v0}, LK9/i;->f(Landroid/view/Surface;)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
-    invoke-virtual {p0}, LJ9/i;->g()V
+    invoke-virtual {p0}, LK9/i;->g()V
 
     :cond_0
     return-void
@@ -373,7 +372,7 @@
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
 
-    invoke-static {p2}, LJ9/j;->a(I)Ljava/lang/String;
+    invoke-static {p2}, LK9/j;->a(I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -381,7 +380,7 @@
 
     const-string p2, "onError: "
 
-    invoke-static {p2, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -421,7 +420,7 @@
 
     const-string v2, ",height = "
 
-    invoke-static {p2, p3, v1, v2}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, v1, v2}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -445,13 +444,13 @@
 
     iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->mSurface:Landroid/view/Surface;
 
-    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
-    invoke-virtual {p2, p1}, LJ9/i;->f(Landroid/view/Surface;)V
+    invoke-virtual {p2, p1}, LK9/i;->f(Landroid/view/Surface;)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
-    invoke-virtual {p0}, LJ9/i;->g()V
+    invoke-virtual {p0}, LK9/i;->g()V
 
     :cond_0
     return-void
@@ -474,9 +473,9 @@
 
     invoke-static {p1, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
-    invoke-virtual {p0}, LJ9/i;->e()V
+    invoke-virtual {p0}, LK9/i;->e()V
 
     return v0
 .end method
@@ -488,7 +487,7 @@
         .end annotation
     .end param
 
-    invoke-static {}, Ljc/L;->a()V
+    invoke-static {}, Llc/L;->a()V
 
     invoke-virtual {p0}, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->configureTransform()V
 
@@ -512,7 +511,7 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->mTextureView:Landroid/view/TextureView;
 
-    invoke-static {p0}, Landroidx/core/view/h;->f(Landroid/view/TextureView;)V
+    invoke-static {p0}, Landroidx/appfunctions/d;->l(Landroid/view/TextureView;)V
 
     return-void
 .end method
@@ -534,17 +533,17 @@
 
     sget-object v1, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
 
-    invoke-static {v1}, Landroidx/core/view/i;->a(Landroid/graphics/Shader$TileMode;)Landroid/graphics/RenderEffect;
+    invoke-static {}, Landroidx/appfunctions/e;->f()Landroid/graphics/RenderEffect;
 
     move-result-object v1
 
-    invoke-static {v0, v1}, Landroidx/core/view/j;->g(Landroid/view/TextureView;Landroid/graphics/RenderEffect;)V
+    invoke-static {v0, v1}, Landroidx/appfunctions/f;->l(Landroid/view/TextureView;Landroid/graphics/RenderEffect;)V
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
     if-eqz p0, :cond_0
 
-    iget-object v0, p0, LJ9/i;->f:Ltv/danmaku/ijk/media/player/IjkMediaPlayer;
+    iget-object v0, p0, LK9/i;->f:Ltv/danmaku/ijk/media/player/IjkMediaPlayer;
 
     if-eqz v0, :cond_0
 
@@ -552,13 +551,13 @@
 
     new-array v0, v0, [Ljava/lang/Object;
 
-    iget-object v1, p0, LJ9/i;->e:Ljava/lang/String;
+    iget-object v1, p0, LK9/i;->e:Ljava/lang/String;
 
     const-string v2, "player pause"
 
     invoke-static {v1, v2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, p0, LJ9/i;->f:Ltv/danmaku/ijk/media/player/IjkMediaPlayer;
+    iget-object p0, p0, LK9/i;->f:Ltv/danmaku/ijk/media/player/IjkMediaPlayer;
 
     invoke-virtual {p0}, Ltv/danmaku/ijk/media/player/IjkMediaPlayer;->pause()V
 
@@ -593,17 +592,17 @@
 
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->mSurface:Landroid/view/Surface;
 
-    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
-    invoke-virtual {v1, v0}, LJ9/i;->f(Landroid/view/Surface;)V
+    invoke-virtual {v1, v0}, LK9/i;->f(Landroid/view/Surface;)V
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
-    invoke-virtual {v0}, LJ9/i;->g()V
+    invoke-virtual {v0}, LK9/i;->g()V
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->mTextureView:Landroid/view/TextureView;
 
-    invoke-static {p0}, Landroidx/core/view/h;->f(Landroid/view/TextureView;)V
+    invoke-static {p0}, Landroidx/appfunctions/d;->l(Landroid/view/TextureView;)V
 
     :cond_0
     return-void

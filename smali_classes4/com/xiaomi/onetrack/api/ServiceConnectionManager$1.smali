@@ -130,7 +130,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-void
 
     :catchall_0
     move-exception p0
@@ -153,7 +153,6 @@
 
     invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -167,7 +166,7 @@
     :try_start_0
     iget-object v1, p0, Lcom/xiaomi/onetrack/api/ServiceConnectionManager$1;->a:Lcom/xiaomi/onetrack/api/bd;
 
-    sget v2, LL7/a$a;->a:I
+    sget v2, LN7/a$a;->a:I
 
     if-nez p2, :cond_0
 
@@ -184,27 +183,27 @@
 
     if-eqz v2, :cond_1
 
-    instance-of v3, v2, LL7/a;
+    instance-of v3, v2, LN7/a;
 
     if-eqz v3, :cond_1
 
     move-object p2, v2
 
-    check-cast p2, LL7/a;
+    check-cast p2, LN7/a;
 
     goto :goto_0
 
     :cond_1
-    new-instance v2, LL7/a$a$a;
+    new-instance v2, LN7/a$a$a;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, v2, LL7/a$a$a;->a:Landroid/os/IBinder;
+    iput-object p2, v2, LN7/a$a$a;->a:Landroid/os/IBinder;
 
     move-object p2, v2
 
     :goto_0
-    invoke-static {v1, p2}, Lcom/xiaomi/onetrack/api/bd;->a(Lcom/xiaomi/onetrack/api/bd;LL7/a;)LL7/a;
+    invoke-static {v1, p2}, Lcom/xiaomi/onetrack/api/bd;->a(Lcom/xiaomi/onetrack/api/bd;LN7/a;)LN7/a;
 
     iget-object p2, p0, Lcom/xiaomi/onetrack/api/ServiceConnectionManager$1;->a:Lcom/xiaomi/onetrack/api/bd;
 
@@ -260,7 +259,7 @@
 
     iget-object v0, p0, Lcom/xiaomi/onetrack/api/ServiceConnectionManager$1;->a:Lcom/xiaomi/onetrack/api/bd;
 
-    invoke-static {v0}, Lcom/xiaomi/onetrack/api/bd;->d(Lcom/xiaomi/onetrack/api/bd;)LL7/a;
+    invoke-static {v0}, Lcom/xiaomi/onetrack/api/bd;->d(Lcom/xiaomi/onetrack/api/bd;)LN7/a;
 
     move-result-object v0
 
@@ -299,7 +298,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p2
@@ -326,7 +325,6 @@
 
     invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -360,7 +358,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/onetrack/api/ServiceConnectionManager$1;->a:Lcom/xiaomi/onetrack/api/bd;
 
-    invoke-static {p0}, Lcom/xiaomi/onetrack/api/bd;->d(Lcom/xiaomi/onetrack/api/bd;)LL7/a;
+    invoke-static {p0}, Lcom/xiaomi/onetrack/api/bd;->d(Lcom/xiaomi/onetrack/api/bd;)LN7/a;
 
     move-result-object p0
 
@@ -384,7 +382,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p0
@@ -407,6 +405,5 @@
 
     invoke-static {p1, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_1
     return-void
 .end method

@@ -263,7 +263,9 @@
 
     invoke-static {p0, p1, p2, p3}, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder;->decodeOriginalFrame(Landroid/media/MediaMetadataRetriever;JI)Landroid/graphics/Bitmap;
 
-    move-result-object p4
+    move-result-object p0
+
+    return-object p0
 
     :cond_1
     return-object p4
@@ -367,7 +369,9 @@
     return-object p0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     const/4 p1, 0x3
 
@@ -474,7 +478,7 @@
 
     const-string p1, "Requested frame must be non-negative, or DEFAULT_FRAME, given: "
 
-    invoke-static {v2, v3, p1}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, p1}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -520,18 +524,16 @@
 
     invoke-virtual {p4}, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder$MediaMetadataRetrieverFactory;->build()Landroid/media/MediaMetadataRetriever;
 
-    move-result-object p4
+    move-result-object v1
 
     :try_start_0
-    iget-object v1, p0, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder;->initializer:Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder$MediaMetadataRetrieverInitializer;
+    iget-object p4, p0, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder;->initializer:Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder$MediaMetadataRetrieverInitializer;
 
-    invoke-interface {v1, p4, p1}, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder$MediaMetadataRetrieverInitializer;->initialize(Landroid/media/MediaMetadataRetriever;Ljava/lang/Object;)V
+    invoke-interface {p4, v1, p1}, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder$MediaMetadataRetrieverInitializer;->initialize(Landroid/media/MediaMetadataRetriever;Ljava/lang/Object;)V
 
     invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
 
     move-result v4
-
-    move-object v1, p4
 
     move v5, p2
 
@@ -544,7 +546,7 @@
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-virtual {p4}, Landroid/media/MediaMetadataRetriever;->release()V
+    invoke-virtual {v1}, Landroid/media/MediaMetadataRetriever;->release()V
 
     iget-object p0, p0, Lcom/bumptech/glide/load/resource/bitmap/VideoDecoder;->bitmapPool:Lcom/bumptech/glide/load/engine/bitmap_recycle/BitmapPool;
 
@@ -555,12 +557,16 @@
     return-object p0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
     :catch_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     :try_start_1
     new-instance p1, Ljava/io/IOException;
@@ -572,7 +578,7 @@
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :goto_1
-    invoke-virtual {p4}, Landroid/media/MediaMetadataRetriever;->release()V
+    invoke-virtual {v1}, Landroid/media/MediaMetadataRetriever;->release()V
 
     throw p0
 .end method

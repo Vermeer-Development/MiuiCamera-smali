@@ -169,7 +169,7 @@
 
     invoke-virtual {v0, p0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    goto :goto_2
+    return-object v0
 
     :cond_3
     if-eqz v3, :cond_4
@@ -187,7 +187,6 @@
     goto :goto_0
 
     :cond_5
-    :goto_2
     return-object v0
 .end method
 
@@ -252,14 +251,13 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-interface {p0, p1, p2}, Ljava/util/Comparator;->compare(Ljava/lang/Object;Ljava/lang/Object;)I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 

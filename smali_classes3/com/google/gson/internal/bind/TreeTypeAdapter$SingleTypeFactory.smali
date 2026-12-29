@@ -199,27 +199,24 @@
     :goto_1
     if-eqz v0, :cond_3
 
-    new-instance v0, Lcom/google/gson/internal/bind/TreeTypeAdapter;
+    new-instance v1, Lcom/google/gson/internal/bind/TreeTypeAdapter;
 
     iget-object v2, p0, Lcom/google/gson/internal/bind/TreeTypeAdapter$SingleTypeFactory;->serializer:Lcom/google/gson/JsonSerializer;
 
     iget-object v3, p0, Lcom/google/gson/internal/bind/TreeTypeAdapter$SingleTypeFactory;->deserializer:Lcom/google/gson/JsonDeserializer;
 
-    move-object v1, v0
+    move-object v6, p0
 
     move-object v4, p1
 
     move-object v5, p2
 
-    move-object v6, p0
-
     invoke-direct/range {v1 .. v6}, Lcom/google/gson/internal/bind/TreeTypeAdapter;-><init>(Lcom/google/gson/JsonSerializer;Lcom/google/gson/JsonDeserializer;Lcom/google/gson/Gson;Lcom/google/gson/reflect/TypeToken;Lcom/google/gson/TypeAdapterFactory;)V
 
-    goto :goto_2
+    return-object v1
 
     :cond_3
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_2
-    return-object v0
+    return-object p0
 .end method

@@ -3,38 +3,20 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
-
-
-# instance fields
-.field public final synthetic a:Lcom/xiaomi/milive/data/LiveWorkspaceItem;
-
-.field public final synthetic b:Z
-
-
-# direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/milive/data/LiveWorkspaceItem;Z)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lcom/xiaomi/milive/data/a;->a:Lcom/xiaomi/milive/data/LiveWorkspaceItem;
-
-    iput-boolean p2, p0, Lcom/xiaomi/milive/data/a;->b:Z
-
-    return-void
-.end method
+.implements Ljava/util/Comparator;
 
 
 # virtual methods
-.method public final run()V
-    .locals 1
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 0
 
-    iget-object v0, p0, Lcom/xiaomi/milive/data/a;->a:Lcom/xiaomi/milive/data/LiveWorkspaceItem;
+    check-cast p1, Lcom/xiaomi/milive/data/LiveWorkspaceItem;
 
-    iget-boolean p0, p0, Lcom/xiaomi/milive/data/a;->b:Z
+    check-cast p2, Lcom/xiaomi/milive/data/LiveWorkspaceItem;
 
-    invoke-static {v0, p0}, Lcom/xiaomi/milive/data/LiveWorkspaceItem;->a(Lcom/xiaomi/milive/data/LiveWorkspaceItem;Z)V
+    invoke-static {p1, p2}, Lcom/xiaomi/milive/data/LiveWorkspace;->a(Lcom/xiaomi/milive/data/LiveWorkspaceItem;Lcom/xiaomi/milive/data/LiveWorkspaceItem;)I
 
-    return-void
+    move-result p0
+
+    return p0
 .end method

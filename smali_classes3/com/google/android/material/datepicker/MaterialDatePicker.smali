@@ -265,7 +265,7 @@
     return-void
 .end method
 
-.method public static synthetic J9(Lcom/google/android/material/datepicker/MaterialDatePicker;Landroid/view/View;)V
+.method public static synthetic V9(Lcom/google/android/material/datepicker/MaterialDatePicker;Landroid/view/View;)V
     .locals 0
 
     invoke-direct {p0, p1}, Lcom/google/android/material/datepicker/MaterialDatePicker;->lambda$initHeaderToggle$0(Landroid/view/View;)V
@@ -531,7 +531,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v1, v0, p0, v2}, LA/c0;->a(IIII)I
+    invoke-static {v1, v0, p0, v2}, LA2/l;->f(IIII)I
 
     move-result p0
 
@@ -604,11 +604,11 @@
 
     iget-object p1, p0, Lcom/google/android/material/datepicker/MaterialDatePicker;->headerToggleButton:Lcom/google/android/material/internal/CheckableImageButton;
 
-    new-instance v0, LL2/a;
+    new-instance v0, Lcom/android/camera/fragment/f;
 
     const/4 v1, 0x2
 
-    invoke-direct {v0, p0, v1}, LL2/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lcom/android/camera/fragment/f;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -650,12 +650,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2022,27 +2021,25 @@
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
-    move-result v8
+    move-result v5
 
     new-instance v1, Landroid/graphics/Rect;
 
-    invoke-direct {v1, v8, v8, v8, v8}, Landroid/graphics/Rect;-><init>(IIII)V
+    invoke-direct {v1, v5, v5, v5, v5}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    new-instance v2, Landroid/graphics/drawable/InsetDrawable;
+    new-instance v3, Landroid/graphics/drawable/InsetDrawable;
 
     iget-object v4, p0, Lcom/google/android/material/datepicker/MaterialDatePicker;->background:Lcom/google/android/material/shape/MaterialShapeDrawable;
 
-    move-object v3, v2
+    move v6, v5
 
-    move v5, v8
+    move v7, v5
 
-    move v6, v8
-
-    move v7, v8
+    move v8, v5
 
     invoke-direct/range {v3 .. v8}, Landroid/graphics/drawable/InsetDrawable;-><init>(Landroid/graphics/drawable/Drawable;IIII)V
 
-    invoke-virtual {v0, v2}, Landroid/view/Window;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v0, v3}, Landroid/view/Window;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
     invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
 

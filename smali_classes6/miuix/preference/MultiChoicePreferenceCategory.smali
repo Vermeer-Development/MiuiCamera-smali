@@ -33,7 +33,7 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 3
 
-    sget v0, LJi/t;->choiceCategoryPreferenceStyle:I
+    sget v0, LNi/t;->choiceCategoryPreferenceStyle:I
 
     const/4 v1, 0x0
 
@@ -53,13 +53,13 @@
 
     iput-object p1, p0, Lmiuix/preference/MultiChoicePreferenceCategory;->e:Landroid/content/Context;
 
-    sget-object v2, LJi/B;->ChoicePreferenceCategory:[I
+    sget-object v2, LNi/B;->ChoicePreferenceCategory:[I
 
     invoke-virtual {p1, p2, v2, v0, v1}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    sget p2, LJi/B;->ChoicePreferenceCategory_android_entries:I
+    sget p2, LNi/B;->ChoicePreferenceCategory_android_entries:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getTextArray(I)[Ljava/lang/CharSequence;
 
@@ -67,7 +67,7 @@
 
     iput-object p2, p0, Lmiuix/preference/MultiChoicePreferenceCategory;->a:[Ljava/lang/CharSequence;
 
-    sget p2, LJi/B;->ChoicePreferenceCategory_android_entryValues:I
+    sget p2, LNi/B;->ChoicePreferenceCategory_android_entryValues:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getTextArray(I)[Ljava/lang/CharSequence;
 
@@ -75,7 +75,7 @@
 
     iput-object p2, p0, Lmiuix/preference/MultiChoicePreferenceCategory;->c:[Ljava/lang/CharSequence;
 
-    sget p2, LJi/B;->ChoicePreferenceCategory_summaries:I
+    sget p2, LNi/B;->ChoicePreferenceCategory_summaries:I
 
     invoke-virtual {p1, p2}, Landroid/content/res/TypedArray;->getTextArray(I)[Ljava/lang/CharSequence;
 
@@ -83,7 +83,7 @@
 
     iput-object p2, p0, Lmiuix/preference/MultiChoicePreferenceCategory;->b:[Ljava/lang/CharSequence;
 
-    sget p2, LJi/B;->ChoicePreferenceCategory_cardGroupEnabled:I
+    sget p2, LNi/B;->ChoicePreferenceCategory_cardGroupEnabled:I
 
     const/4 v0, 0x1
 
@@ -98,7 +98,7 @@
     return-void
 .end method
 
-.method public static h(Landroidx/preference/Preference;)Lmiuix/preference/MultiChoicePreferenceCategory$c;
+.method public static g(Landroidx/preference/Preference;)Lmiuix/preference/MultiChoicePreferenceCategory$c;
     .locals 1
 
     instance-of v0, p0, Lmiuix/preference/MultiChoicePreference;
@@ -136,7 +136,7 @@
         .end annotation
     .end param
 
-    invoke-static {p1}, Lmiuix/preference/MultiChoicePreferenceCategory;->h(Landroidx/preference/Preference;)Lmiuix/preference/MultiChoicePreferenceCategory$c;
+    invoke-static {p1}, Lmiuix/preference/MultiChoicePreferenceCategory;->g(Landroidx/preference/Preference;)Lmiuix/preference/MultiChoicePreferenceCategory$c;
 
     move-result-object v0
 

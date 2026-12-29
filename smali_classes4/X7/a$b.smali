@@ -1,14 +1,11 @@
 .class public final LX7/a$b;
-.super Ljava/lang/Object;
+.super Landroid/util/LruCache;
 .source "SourceFile"
-
-# interfaces
-.implements LQ8/b;
 
 
 # annotations
-.annotation system Ldalvik/annotation/EnclosingClass;
-    value = LX7/a;
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = LX7/a;-><init>()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -16,18 +13,39 @@
     name = null
 .end annotation
 
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Landroid/util/LruCache<",
+        "LX7/a$a;",
+        "Ljava/lang/String;",
+        ">;"
+    }
+.end annotation
+
 
 # virtual methods
-.method public final log(Ljava/lang/String;)V
+.method public final sizeOf(Ljava/lang/Object;Ljava/lang/Object;)I
     .locals 0
 
-    const-string p0, "message"
+    check-cast p1, LX7/a$a;
+
+    check-cast p2, Ljava/lang/String;
+
+    const-string p0, "key"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string p0, "HttpRequestHandler"
+    const-string p0, "value"
 
-    invoke-static {p0, p1}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    return-void
+    invoke-virtual {p2}, Ljava/lang/String;->length()I
+
+    move-result p0
+
+    mul-int/lit8 p0, p0, 0x2
+
+    add-int/lit8 p0, p0, 0x28
+
+    return p0
 .end method

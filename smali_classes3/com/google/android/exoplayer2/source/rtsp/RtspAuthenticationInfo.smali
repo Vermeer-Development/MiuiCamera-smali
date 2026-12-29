@@ -231,11 +231,6 @@
 
     return-object p0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_0
     const-string p3, "Digest username=\"%s\", realm=\"%s\", nonce=\"%s\", uri=\"%s\", response=\"%s\", opaque=\"%s\""
 
@@ -261,7 +256,11 @@
 
     return-object p0
 
-    :goto_0
+    :catch_0
+    move-exception v0
+
+    move-object p0, v0
+
     const/4 p1, 0x0
 
     invoke-static {p1, p0}, Lcom/google/android/exoplayer2/ParserException;->createForManifestWithUnsupportedFeature(Ljava/lang/String;Ljava/lang/Throwable;)Lcom/google/android/exoplayer2/ParserException;

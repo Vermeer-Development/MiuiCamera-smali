@@ -33,7 +33,7 @@
 
 .field public h:Lmiuix/pickerwidget/widget/TimePicker$b;
 
-.field public i:LAi/a;
+.field public i:LEi/a;
 
 .field public j:Ljava/util/Locale;
 
@@ -68,7 +68,7 @@
 
     invoke-direct {p0, v1}, Lmiuix/pickerwidget/widget/TimePicker;->setCurrentLocale(Ljava/util/Locale;)V
 
-    sget v1, Lzi/f;->miuix_appcompat_time_picker:I
+    sget v1, LDi/f;->miuix_appcompat_time_picker:I
 
     const-string v2, "layout_inflater"
 
@@ -80,7 +80,7 @@
 
     invoke-virtual {p1, v1, p0, p2}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
-    sget p1, Lzi/e;->properPaddingViewGroup:I
+    sget p1, LDi/e;->properPaddingViewGroup:I
 
     invoke-virtual {p0, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -88,7 +88,7 @@
 
     check-cast p1, Lmiuix/pickerwidget/internal/widget/ProperPaddingViewGroup;
 
-    sget p1, Lzi/e;->hour:I
+    sget p1, LDi/e;->hour:I
 
     invoke-virtual {p0, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -104,7 +104,7 @@
 
     invoke-virtual {p1, v1}, Lmiuix/pickerwidget/widget/NumberPicker;->setOnValueChangedListener(Lmiuix/pickerwidget/widget/NumberPicker$g;)V
 
-    sget v1, Lzi/e;->number_picker_input:I
+    sget v1, LDi/e;->number_picker_input:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -116,7 +116,7 @@
 
     invoke-virtual {p1, v2}, Landroid/widget/TextView;->setImeOptions(I)V
 
-    sget p1, Lzi/e;->minute:I
+    sget p1, LDi/e;->minute:I
 
     invoke-virtual {p0, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -136,7 +136,7 @@
 
     invoke-virtual {p1, v3, v4}, Lmiuix/pickerwidget/widget/NumberPicker;->setOnLongPressUpdateInterval(J)V
 
-    sget-object v3, Lmiuix/pickerwidget/widget/NumberPicker;->V0:Lmiuix/pickerwidget/widget/NumberPicker$e;
+    sget-object v3, Lmiuix/pickerwidget/widget/NumberPicker;->U0:Lmiuix/pickerwidget/widget/NumberPicker$e;
 
     invoke-virtual {p1, v3}, Lmiuix/pickerwidget/widget/NumberPicker;->setFormatter(Lmiuix/pickerwidget/widget/NumberPicker$c;)V
 
@@ -154,7 +154,7 @@
 
     invoke-virtual {p1, v2}, Landroid/widget/TextView;->setImeOptions(I)V
 
-    sget p1, Lzi/e;->amPm:I
+    sget p1, LDi/e;->amPm:I
 
     invoke-virtual {p0, p1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -174,9 +174,9 @@
 
     iput-object v1, p0, Lmiuix/pickerwidget/widget/TimePicker;->f:Landroid/widget/Button;
 
-    new-instance v2, LDi/b;
+    new-instance v2, LHi/b;
 
-    invoke-direct {v2, p0}, LDi/b;-><init>(Lmiuix/pickerwidget/widget/TimePicker;)V
+    invoke-direct {v2, p0}, LHi/b;-><init>(Lmiuix/pickerwidget/widget/TimePicker;)V
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -199,13 +199,13 @@
 
     move-result-object v3
 
-    invoke-static {v3}, LAi/b;->a(Landroid/content/Context;)LAi/b;
+    invoke-static {v3}, LEi/b;->a(Landroid/content/Context;)LEi/b;
 
     move-result-object v3
 
-    iget-object v3, v3, LAi/b;->a:Landroid/content/res/Resources;
+    iget-object v3, v3, LEi/b;->a:Landroid/content/res/Resources;
 
-    sget v4, Lzi/a;->am_pms:I
+    sget v4, LDi/a;->am_pms:I
 
     invoke-virtual {v3, v4}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
 
@@ -234,7 +234,7 @@
 
     move-result-object v1
 
-    sget v2, Lzi/h;->fmt_time_12hour_pm:I
+    sget v2, LDi/h;->fmt_time_12hour_pm:I
 
     invoke-virtual {v1, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -248,7 +248,7 @@
 
     if-eqz v1, :cond_1
 
-    sget v1, Lzi/e;->timePickerLayout:I
+    sget v1, LDi/e;->timePickerLayout:I
 
     invoke-virtual {p0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -269,11 +269,11 @@
 
     invoke-virtual {p0, p1}, Lmiuix/pickerwidget/widget/TimePicker;->setOnTimeChangedListener(Lmiuix/pickerwidget/widget/TimePicker$b;)V
 
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LAi/a;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LEi/a;
 
     const/16 v1, 0x12
 
-    invoke-virtual {p1, v1}, LAi/a;->w(I)I
+    invoke-virtual {p1, v1}, LEi/a;->w(I)I
 
     move-result p1
 
@@ -283,11 +283,11 @@
 
     invoke-virtual {p0, p1}, Lmiuix/pickerwidget/widget/TimePicker;->setCurrentHour(Ljava/lang/Integer;)V
 
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LAi/a;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LEi/a;
 
     const/16 v1, 0x14
 
-    invoke-virtual {p1, v1}, LAi/a;->w(I)I
+    invoke-virtual {p1, v1}, LEi/a;->w(I)I
 
     move-result p1
 
@@ -327,22 +327,23 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iput-object p1, p0, Lmiuix/pickerwidget/widget/TimePicker;->j:Ljava/util/Locale;
 
-    iget-object p1, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LAi/a;
+    iget-object p1, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LEi/a;
 
     if-nez p1, :cond_1
 
-    new-instance p1, LAi/a;
+    new-instance p1, LEi/a;
 
-    invoke-direct {p1}, LAi/a;-><init>()V
+    invoke-direct {p1}, LEi/a;-><init>()V
 
-    iput-object p1, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LAi/a;
+    iput-object p1, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LEi/a;
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -421,13 +422,13 @@
 
     move-result-object v2
 
-    invoke-static {v2}, LAi/b;->a(Landroid/content/Context;)LAi/b;
+    invoke-static {v2}, LEi/b;->a(Landroid/content/Context;)LEi/b;
 
     move-result-object v2
 
-    iget-object v2, v2, LAi/b;->a:Landroid/content/res/Resources;
+    iget-object v2, v2, LEi/b;->a:Landroid/content/res/Resources;
 
-    sget v4, Lzi/a;->am_pms:I
+    sget v4, LDi/a;->am_pms:I
 
     invoke-virtual {v2, v4}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
 
@@ -464,11 +465,11 @@
 
     invoke-virtual {p0, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->setMaxValue(I)V
 
-    sget-object v0, Lmiuix/pickerwidget/widget/NumberPicker;->V0:Lmiuix/pickerwidget/widget/NumberPicker$e;
+    sget-object v0, Lmiuix/pickerwidget/widget/NumberPicker;->U0:Lmiuix/pickerwidget/widget/NumberPicker$e;
 
     invoke-virtual {p0, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->setFormatter(Lmiuix/pickerwidget/widget/NumberPicker$c;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x1
@@ -483,7 +484,6 @@
 
     invoke-virtual {p0, v0}, Lmiuix/pickerwidget/widget/NumberPicker;->setFormatter(Lmiuix/pickerwidget/widget/NumberPicker$c;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -638,7 +638,7 @@
     const/16 v0, 0x1c
 
     :goto_0
-    iget-object v1, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LAi/a;
+    iget-object v1, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LEi/a;
 
     invoke-virtual {p0}, Lmiuix/pickerwidget/widget/TimePicker;->getCurrentHour()Ljava/lang/Integer;
 
@@ -650,9 +650,9 @@
 
     const/16 v3, 0x12
 
-    invoke-virtual {v1, v3, v2}, LAi/a;->G(II)V
+    invoke-virtual {v1, v3, v2}, LEi/a;->G(II)V
 
-    iget-object v1, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LAi/a;
+    iget-object v1, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LEi/a;
 
     invoke-virtual {p0}, Lmiuix/pickerwidget/widget/TimePicker;->getCurrentMinute()Ljava/lang/Integer;
 
@@ -664,17 +664,17 @@
 
     const/16 v3, 0x14
 
-    invoke-virtual {v1, v3, v2}, LAi/a;->G(II)V
+    invoke-virtual {v1, v3, v2}, LEi/a;->G(II)V
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v1
 
-    iget-object p0, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LAi/a;
+    iget-object p0, p0, Lmiuix/pickerwidget/widget/TimePicker;->i:LEi/a;
 
-    iget-wide v2, p0, LAi/a;->a:J
+    iget-wide v2, p0, LEi/a;->a:J
 
-    invoke-static {v1, v2, v3, v0}, LAi/c;->a(Landroid/content/Context;JI)Ljava/lang/String;
+    invoke-static {v1, v2, v3, v0}, LEi/c;->a(Landroid/content/Context;JI)Ljava/lang/String;
 
     move-result-object p0
 
@@ -742,7 +742,7 @@
 
     move-result p0
 
-    invoke-direct {v1, v0, v2, p0}, Lmiuix/pickerwidget/widget/TimePicker$SavedState;-><init>(Landroid/os/Parcelable;II)V
+    invoke-direct {v1, v2, p0, v0}, Lmiuix/pickerwidget/widget/TimePicker$SavedState;-><init>(IILandroid/os/Parcelable;)V
 
     return-object v1
 .end method

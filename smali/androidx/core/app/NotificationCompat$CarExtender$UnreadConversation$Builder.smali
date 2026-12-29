@@ -105,7 +105,7 @@
 
     move-result-object v6
 
-    new-instance v0, Landroidx/core/app/NotificationCompat$CarExtender$UnreadConversation;
+    new-instance v1, Landroidx/core/app/NotificationCompat$CarExtender$UnreadConversation;
 
     iget-object v3, p0, Landroidx/core/app/NotificationCompat$CarExtender$UnreadConversation$Builder;->mRemoteInput:Landroidx/core/app/RemoteInput;
 
@@ -115,11 +115,9 @@
 
     iget-wide v7, p0, Landroidx/core/app/NotificationCompat$CarExtender$UnreadConversation$Builder;->mLatestTimestamp:J
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v8}, Landroidx/core/app/NotificationCompat$CarExtender$UnreadConversation;-><init>([Ljava/lang/String;Landroidx/core/app/RemoteInput;Landroid/app/PendingIntent;Landroid/app/PendingIntent;[Ljava/lang/String;J)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public setLatestTimestamp(J)Landroidx/core/app/NotificationCompat$CarExtender$UnreadConversation$Builder;

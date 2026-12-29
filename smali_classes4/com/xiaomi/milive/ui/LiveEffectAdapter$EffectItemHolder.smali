@@ -81,12 +81,12 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_3
+    return-void
 
     :cond_0
     iget-object v0, p1, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
 
-    sget-object v1, Lbd/a;->o:Ljava/util/HashMap;
+    sget-object v1, Ldd/a;->o:Ljava/util/HashMap;
 
     invoke-virtual {v1, v0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -120,18 +120,18 @@
 
     if-ne v2, v3, :cond_5
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v2
 
     if-eqz v2, :cond_2
 
-    sget-boolean v2, Ls0/e;->n:Z
+    sget-boolean v2, Lu0/d;->n:Z
 
     if-eqz v2, :cond_3
 
     :cond_2
-    invoke-static {}, Ls0/b;->Q()Z
+    invoke-static {}, Lu0/b;->Q()Z
 
     move-result v2
 
@@ -140,7 +140,7 @@
     :cond_3
     iget-object v2, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
 
-    const v3, 0x7f0808b7
+    const v3, 0x7f0808bb
 
     invoke-virtual {v2, v3}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -149,7 +149,7 @@
     :cond_4
     iget-object v2, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
 
-    const v3, 0x7f0808b4
+    const v3, 0x7f0808b8
 
     invoke-virtual {v2, v3}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -191,6 +191,5 @@
 
     invoke-static {v3, p0, p1, p2}, Lcom/xiaomi/milive/ui/LiveEffectAdapter;->i(Lcom/xiaomi/milive/ui/LiveEffectAdapter;Lcom/xiaomi/milive/ui/LiveEffectAdapter$EffectItemHolder;Lcom/xiaomi/milive/data/EffectItem;I)V
 
-    :goto_3
     return-void
 .end method

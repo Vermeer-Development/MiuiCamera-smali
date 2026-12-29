@@ -1,267 +1,221 @@
-.class public final LC3/Y;
-.super LB3/q;
+.class public final synthetic LC3/Y;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "LB3/q<",
-        "Ljava/lang/Float;",
-        "Lcom/android/camera/module/BaseModule;",
-        ">;"
-    }
-.end annotation
+# interfaces
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public h:F
+.field public final synthetic a:I
 
-.field public i:F
+.field public final synthetic b:I
 
-.field public j:I
+.field public final synthetic c:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>()V
+.method public synthetic constructor <init>(Ljava/lang/Object;II)V
     .locals 0
 
-    invoke-direct {p0}, LB3/i;-><init>()V
+    iput p3, p0, LC3/Y;->a:I
+
+    iput-object p1, p0, LC3/Y;->c:Ljava/lang/Object;
+
+    iput p2, p0, LC3/Y;->b:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 4
-
-    const/4 v0, 0x0
-
-    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v0
-
-    invoke-virtual {p0, v0}, LB3/q;->u(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Float;
-
-    invoke-virtual {v0}, Ljava/lang/Float;->floatValue()F
-
-    move-result v0
-
-    iput v0, p0, LC3/Y;->h:F
-
-    invoke-virtual {p0}, LC3/Y;->o()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    iget v0, p0, LC3/Y;->h:F
-
-    iput v0, p0, LC3/Y;->i:F
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "detect NightFallBackLux "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, p0, LC3/Y;->h:F
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    const-string v1, ", mThreshold:"
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget v1, p0, LC3/Y;->j:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    const-string v3, "NightFallbackDetectedSimpleASD"
-
-    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget v0, p0, LC3/Y;->h:F
-
-    iget p0, p0, LC3/Y;->j:I
-
-    int-to-float p0, p0
-
-    cmpl-float p0, v0, p0
-
-    if-lez p0, :cond_0
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p0
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, p0, Lf0/q0;->y:Z
-
-    goto :goto_0
-
-    :cond_0
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object p0
-
-    iput-boolean v1, p0, Lf0/q0;->y:Z
-
-    :cond_1
-    :goto_0
-    return-void
-.end method
-
-.method public final b()V
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    return-void
-.end method
-
-.method public final c()Z
-    .locals 0
-
-    const/4 p0, 0x1
-
-    return p0
-.end method
-
-.method public final d()I
-    .locals 0
-
-    const/16 p0, 0x1f4
-
-    return p0
-.end method
-
-.method public final f()Ljava/lang/String;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    const-string p0, "NightFallbackDetectedSimpleASD"
-
-    return-object p0
-.end method
-
-.method public final g()Z
+.method public final accept(Ljava/lang/Object;)V
     .locals 3
 
-    iget-object v0, p0, LB3/i;->b:LZ5/d;
+    iget v0, p0, LC3/Y;->a:I
 
-    const/4 v1, 0x0
+    packed-switch v0, :pswitch_data_0
 
-    const/4 v2, 0x1
+    check-cast p1, Ld1/a;
 
-    if-eqz v0, :cond_0
+    iget-object v0, p0, LC3/Y;->c:Ljava/lang/Object;
 
-    invoke-virtual {v0}, LZ5/d;->S()I
+    check-cast v0, Lx3/D;
 
-    move-result v0
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    and-int/lit8 v0, v0, 0xf
+    invoke-interface {p1}, Ld1/a;->mc()I
 
-    if-ne v0, v2, :cond_0
+    move-result v1
 
-    move v0, v2
+    iput v1, v0, Lx3/D;->b:I
 
-    goto :goto_0
+    iget p0, p0, LC3/Y;->b:I
 
-    :cond_0
-    move v0, v1
+    invoke-interface {p1, p0}, Ld1/a;->F6(I)V
 
-    :goto_0
-    if-eqz v0, :cond_2
+    const-string p0, "lcd"
 
-    iget-object v0, p0, LB3/i;->b:LZ5/d;
+    sget-object p1, Lv6/b;->o:Ljava/lang/String;
 
-    if-eqz v0, :cond_1
+    invoke-virtual {p0, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    invoke-virtual {v0}, LZ5/d;->S()I
-
-    move-result v0
-
-    shr-int/lit8 v1, v0, 0x4
-
-    :cond_1
-    iput v1, p0, LC3/Y;->j:I
-
-    return v2
-
-    :cond_2
-    return v1
-.end method
-
-.method public final h()Z
-    .locals 0
-
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final o()Z
-    .locals 1
-
-    iget v0, p0, LC3/Y;->i:F
-
-    iget p0, p0, LC3/Y;->h:F
-
-    cmpl-float p0, v0, p0
+    move-result p0
 
     if-eqz p0, :cond_0
 
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
-.end method
-
-.method public final t()Landroid/hardware/camera2/CaptureResult$Key;
-    .locals 0
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
-
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Landroid/hardware/camera2/CaptureResult$Key<",
-            "Ljava/lang/Float;",
-            ">;"
-        }
-    .end annotation
-
-    sget-object p0, Ln6/J;->L:Ln6/K;
-
-    invoke-virtual {p0}, Ln6/K;->a()Ljava/lang/Object;
+    :try_start_0
+    invoke-static {}, Lmiui/hardware/display/DisplayFeatureManager;->getInstance()Lmiui/hardware/display/DisplayFeatureManager;
 
     move-result-object p0
 
-    check-cast p0, Landroid/hardware/camera2/CaptureResult$Key;
+    const/4 p1, 0x7
 
-    return-object p0
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, p1, v0}, Lmiui/hardware/display/DisplayFeatureManager;->setScreenEffect(II)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :catchall_0
+    :cond_0
+    return-void
+
+    :pswitch_0
+    check-cast p1, LX3/B1;
+
+    iget-object v0, p0, LC3/Y;->c:Ljava/lang/Object;
+
+    check-cast v0, Li3/d;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget p0, p0, LC3/Y;->b:I
+
+    invoke-interface {p1, p0}, LX3/B1;->eg(I)Landroid/util/SparseArray;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_1
+
+    const/4 p1, 0x0
+
+    :goto_0
+    invoke-virtual {p0}, Landroid/util/SparseArray;->size()I
+
+    move-result v1
+
+    if-ge p1, v1, :cond_1
+
+    iget-object v1, v0, Li3/d;->a:Ljava/util/ArrayList;
+
+    invoke-virtual {p0, p1}, Landroid/util/SparseArray;->keyAt(I)I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    invoke-static {v2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 p1, p1, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    return-void
+
+    :pswitch_1
+    check-cast p1, Lb6/a;
+
+    iget-object v0, p0, LC3/Y;->c:Ljava/lang/Object;
+
+    check-cast v0, Lb6/F;
+
+    iget-object v1, v0, Lb6/F;->a:Lb6/G;
+
+    iget v2, v1, Lb6/G;->v2:I
+
+    iget p0, p0, LC3/Y;->b:I
+
+    if-eq v2, p0, :cond_2
+
+    iput p0, v1, Lb6/G;->v2:I
+
+    :cond_2
+    invoke-virtual {p1}, Lb6/a;->p()Lb6/c;
+
+    move-result-object p0
+
+    invoke-virtual {p1}, Lb6/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
+
+    move-result-object p1
+
+    iget-object v0, v0, Lb6/F;->a:Lb6/G;
+
+    invoke-static {p1, p0, v0}, Lb6/J;->b0(Landroid/hardware/camera2/CaptureRequest$Builder;Lb6/c;Lb6/G;)V
+
+    return-void
+
+    :pswitch_2
+    check-cast p1, LX3/d0;
+
+    iget-object v0, p0, LC3/Y;->c:Ljava/lang/Object;
+
+    check-cast v0, Lcom/android/camera/fragment/bottom/FragmentBottomPopupTips;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 v0, -0x1
+
+    iget p0, p0, LC3/Y;->b:I
+
+    if-eq p0, v0, :cond_3
+
+    new-instance v0, Lq3/t;
+
+    invoke-direct {v0}, Lq3/t;-><init>()V
+
+    const/4 v1, 0x6
+
+    const v2, 0xfff9
+
+    invoke-virtual {v0, v1, v2, p0}, Lq3/t;->b(III)Lq3/r;
+
+    new-instance p0, Lq3/B;
+
+    invoke-direct {p0}, Lq3/B;-><init>()V
+
+    iput-object p0, v0, Lq3/t;->c:Lq3/h;
+
+    invoke-interface {p1, v0}, LX3/d0;->Qa(Lq3/t;)V
+
+    :cond_3
+    return-void
+
+    :pswitch_3
+    check-cast p1, LX3/u0;
+
+    iget-object v0, p0, LC3/Y;->c:Ljava/lang/Object;
+
+    check-cast v0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;
+
+    iget p0, p0, LC3/Y;->b:I
+
+    invoke-interface {p1, p0, v0}, LX3/u0;->i6(ILcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem;)V
+
+    return-void
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

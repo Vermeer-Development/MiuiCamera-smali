@@ -77,17 +77,17 @@
 
     invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v2
 
     if-eqz v2, :cond_0
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060ac2
 
-    invoke-virtual {v2, v3, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v1}, La0/d;->a(IZ)I
 
     move-result v1
 
@@ -96,18 +96,18 @@
     goto :goto_0
 
     :cond_0
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060abd
 
-    invoke-virtual {v2, v3, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v1}, La0/d;->a(IZ)I
 
     move-result v1
 
     invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setColor(I)V
 
     :goto_0
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
@@ -193,7 +193,7 @@
 
 # virtual methods
 .method public final onDraw(Landroid/graphics/Canvas;Landroidx/recyclerview/widget/RecyclerView;Landroidx/recyclerview/widget/RecyclerView$State;)V
-    .locals 12
+    .locals 13
     .param p1    # Landroid/graphics/Canvas;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -209,396 +209,389 @@
 
     invoke-virtual {p2}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result p3
+    move-result v2
 
-    div-int/lit8 v0, p3, 0x4
+    div-int/lit8 v3, v2, 0x4
 
-    const/4 v1, 0x1
+    const/4 v4, 0x1
 
-    add-int/2addr v0, v1
+    add-int/2addr v3, v4
 
-    mul-int/lit8 v0, v0, 0x4
+    mul-int/lit8 v3, v3, 0x4
 
-    const/4 v2, 0x0
+    const/4 v5, 0x0
 
-    move v3, v2
+    move v6, v5
 
     :goto_0
-    iget-object v4, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->b:Landroid/graphics/drawable/Drawable;
+    iget-object v8, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->b:Landroid/graphics/drawable/Drawable;
 
-    if-ge v3, v0, :cond_2
+    if-ge v6, v3, :cond_2
 
-    if-lt v3, p3, :cond_0
+    if-lt v6, v2, :cond_0
 
     invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Landroidx/recyclerview/widget/RecyclerView$Adapter;
 
-    move-result-object v5
+    move-result-object v9
 
-    invoke-static {v5}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v9}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v5}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->getItemCount()I
+    invoke-virtual {v9}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->getItemCount()I
 
-    move-result v5
+    move-result v9
 
     invoke-virtual {p2}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result v6
+    move-result v10
 
-    sub-int/2addr v6, v1
+    sub-int/2addr v10, v4
 
-    invoke-virtual {p2, v6}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p2, v10}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v7
+    move-result-object v11
 
-    invoke-virtual {p2, v7}, Landroidx/recyclerview/widget/RecyclerView;->getChildAdapterPosition(Landroid/view/View;)I
+    invoke-virtual {p2, v11}, Landroidx/recyclerview/widget/RecyclerView;->getChildAdapterPosition(Landroid/view/View;)I
 
-    move-result v7
+    move-result v11
 
-    sub-int/2addr v5, v1
+    sub-int/2addr v9, v4
 
-    if-lt v7, v5, :cond_1
+    if-lt v11, v9, :cond_1
 
-    invoke-virtual {p2, v6}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p2, v10}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v5
+    move-result-object v9
 
-    invoke-virtual {v5}, Landroid/view/View;->getLeft()I
+    invoke-virtual {v9}, Landroid/view/View;->getLeft()I
 
-    move-result v5
+    move-result v9
 
-    invoke-virtual {p2, v6}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p2, v10}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v6
+    move-result-object v10
 
-    invoke-virtual {v6}, Landroid/view/View;->getRight()I
+    invoke-virtual {v10}, Landroid/view/View;->getRight()I
 
-    move-result v6
+    move-result v10
 
-    iget v7, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->a:I
+    iget v11, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->a:I
 
-    sub-int v7, v3, v7
+    sub-int v11, v6, v11
 
-    invoke-virtual {p2, v7}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p2, v11}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v7
+    move-result-object v11
 
-    invoke-virtual {v7}, Landroid/view/View;->getTop()I
+    invoke-virtual {v11}, Landroid/view/View;->getTop()I
 
-    move-result v7
+    move-result v11
 
-    add-int/lit8 v8, v7, 0x2
+    add-int/lit8 v12, v11, 0x2
 
-    invoke-virtual {v4, v5, v7, v6, v8}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+    invoke-virtual {v8, v9, v11, v10, v12}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    invoke-virtual {v4, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v8, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
     goto :goto_1
 
     :cond_0
-    invoke-virtual {p2, v3}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p2, v6}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v5
+    move-result-object v9
 
-    invoke-virtual {v5}, Landroid/view/View;->getLeft()I
+    invoke-virtual {v9}, Landroid/view/View;->getLeft()I
 
-    move-result v6
+    move-result v10
 
-    invoke-virtual {v5}, Landroid/view/View;->getRight()I
+    invoke-virtual {v9}, Landroid/view/View;->getRight()I
 
-    move-result v7
+    move-result v11
 
-    add-int/lit8 v7, v7, 0x2
+    add-int/lit8 v11, v11, 0x2
 
-    invoke-virtual {v5}, Landroid/view/View;->getTop()I
+    invoke-virtual {v9}, Landroid/view/View;->getTop()I
 
-    move-result v5
+    move-result v9
 
-    add-int/lit8 v8, v5, 0x2
+    add-int/lit8 v12, v9, 0x2
 
-    invoke-virtual {v4, v6, v5, v7, v8}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+    invoke-virtual {v8, v10, v9, v11, v12}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    invoke-virtual {v4, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v8, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
     :cond_1
     :goto_1
-    add-int/lit8 v3, v3, 0x1
+    add-int/lit8 v6, v6, 0x1
 
     goto :goto_0
 
     :cond_2
     invoke-virtual {p2}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result p3
+    move-result v2
 
-    iget v0, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->a:I
+    iget v3, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->a:I
 
-    div-int v3, p3, v0
+    div-int v6, v2, v3
 
-    add-int/2addr v3, v1
+    add-int/2addr v6, v4
 
-    mul-int/2addr v3, v0
+    mul-int/2addr v6, v3
 
     :goto_2
-    if-ge v2, v3, :cond_6
+    if-ge v5, v6, :cond_6
 
-    iget v0, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->a:I
+    iget v3, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->a:I
 
-    rem-int v0, v2, v0
+    rem-int v3, v5, v3
 
-    iget v5, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->h:I
+    iget v9, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->h:I
 
-    if-ne v0, v5, :cond_3
+    if-ne v3, v9, :cond_3
 
     goto :goto_3
 
     :cond_3
-    if-lt v2, p3, :cond_4
+    if-lt v5, v2, :cond_4
 
     invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->getAdapter()Landroidx/recyclerview/widget/RecyclerView$Adapter;
 
-    move-result-object v0
+    move-result-object v3
 
-    invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v3}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->getItemCount()I
+    invoke-virtual {v3}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->getItemCount()I
 
-    move-result v0
+    move-result v3
 
     invoke-virtual {p2}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result v5
+    move-result v9
 
-    sub-int/2addr v5, v1
+    sub-int/2addr v9, v4
 
-    invoke-virtual {p2, v5}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p2, v9}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v6
+    move-result-object v10
 
-    invoke-virtual {p2, v6}, Landroidx/recyclerview/widget/RecyclerView;->getChildAdapterPosition(Landroid/view/View;)I
+    invoke-virtual {p2, v10}, Landroidx/recyclerview/widget/RecyclerView;->getChildAdapterPosition(Landroid/view/View;)I
 
-    move-result v6
+    move-result v10
 
-    sub-int/2addr v0, v1
+    sub-int/2addr v3, v4
 
-    if-lt v6, v0, :cond_5
+    if-lt v10, v3, :cond_5
 
-    invoke-virtual {p2, v5}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p2, v9}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v0
+    move-result-object v3
 
-    invoke-virtual {v0}, Landroid/view/View;->getRight()I
+    invoke-virtual {v3}, Landroid/view/View;->getRight()I
 
-    move-result v0
+    move-result v3
 
-    iget v5, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->a:I
+    iget v9, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->a:I
 
-    sub-int v5, v2, v5
+    sub-int v9, v5, v9
 
-    invoke-virtual {p2, v5}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p2, v9}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v5
+    move-result-object v9
 
-    invoke-virtual {v5}, Landroid/view/View;->getTop()I
+    invoke-virtual {v9}, Landroid/view/View;->getTop()I
 
-    move-result v5
+    move-result v9
 
-    iget v6, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->a:I
+    iget v10, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->a:I
 
-    sub-int v6, v2, v6
+    sub-int v10, v5, v10
 
-    invoke-virtual {p2, v6}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p2, v10}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v6
+    move-result-object v10
 
-    invoke-virtual {v6}, Landroid/view/View;->getBottom()I
+    invoke-virtual {v10}, Landroid/view/View;->getBottom()I
 
-    move-result v6
+    move-result v10
 
-    add-int/lit8 v7, v0, 0x2
+    add-int/lit8 v11, v3, 0x2
 
-    invoke-virtual {v4, v0, v5, v7, v6}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+    invoke-virtual {v8, v3, v9, v11, v10}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    invoke-virtual {v4, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v8, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
     goto :goto_3
 
     :cond_4
-    invoke-virtual {p2, v2}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+    invoke-virtual {p2, v5}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
-    move-result-object v0
+    move-result-object v3
 
-    invoke-virtual {v0}, Landroid/view/View;->getTop()I
+    invoke-virtual {v3}, Landroid/view/View;->getTop()I
 
-    move-result v5
+    move-result v9
 
-    invoke-virtual {v0}, Landroid/view/View;->getBottom()I
+    invoke-virtual {v3}, Landroid/view/View;->getBottom()I
 
-    move-result v6
+    move-result v10
 
-    invoke-virtual {v0}, Landroid/view/View;->getRight()I
+    invoke-virtual {v3}, Landroid/view/View;->getRight()I
 
-    move-result v0
+    move-result v3
 
-    add-int/lit8 v7, v0, 0x2
+    add-int/lit8 v11, v3, 0x2
 
-    invoke-virtual {v4, v0, v5, v7, v6}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
+    invoke-virtual {v8, v3, v9, v11, v10}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    invoke-virtual {v4, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {v8, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
     :cond_5
     :goto_3
-    add-int/lit8 v2, v2, 0x1
+    add-int/lit8 v5, v5, 0x1
 
     goto :goto_2
 
     :cond_6
     invoke-virtual {p2}, Landroid/view/View;->getWidth()I
 
-    move-result p3
+    move-result v2
 
-    int-to-float p3, p3
+    int-to-float v2, v2
 
-    const/high16 v0, 0x40000000    # 2.0f
+    const/high16 v3, 0x40000000    # 2.0f
 
-    div-float/2addr p3, v0
+    div-float/2addr v2, v3
 
-    iget v2, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->e:I
+    iget v8, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->e:I
 
-    int-to-float v3, v2
+    int-to-float v5, v8
 
-    div-float v4, v3, v0
+    div-float v6, v5, v3
 
-    sub-float/2addr p3, v4
+    sub-float/2addr v2, v6
 
     invoke-virtual {p2}, Landroid/view/View;->getHeight()I
 
+    move-result v6
+
+    int-to-float v6, v6
+
+    iget v9, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->d:I
+
+    int-to-float v9, v9
+
+    div-float v3, v9, v3
+
+    sub-float v3, v6, v3
+
+    new-instance v6, Landroid/graphics/Paint;
+
+    invoke-direct {v6}, Landroid/graphics/Paint;-><init>()V
+
+    invoke-virtual {v6, v4}, Landroid/graphics/Paint;->setAntiAlias(Z)V
+
+    iget-object v4, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->c:Landroid/content/Context;
+
+    const v10, 0x7f060ac4
+
+    invoke-virtual {v4, v10}, Landroid/content/Context;->getColor(I)I
+
     move-result v4
 
-    int-to-float v4, v4
+    invoke-virtual {v6, v4}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget v5, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->d:I
+    sget-object v4, Landroid/graphics/Paint$Cap;->ROUND:Landroid/graphics/Paint$Cap;
 
-    int-to-float v5, v5
+    invoke-virtual {v6, v4}, Landroid/graphics/Paint;->setStrokeCap(Landroid/graphics/Paint$Cap;)V
 
-    div-float v0, v5, v0
+    invoke-virtual {v6, v9}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    sub-float v0, v4, v0
+    add-float v4, v2, v5
 
-    new-instance v11, Landroid/graphics/Paint;
+    move v5, v3
 
-    invoke-direct {v11}, Landroid/graphics/Paint;-><init>()V
+    move-object v1, p1
 
-    invoke-virtual {v11, v1}, Landroid/graphics/Paint;->setAntiAlias(Z)V
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    iget-object v1, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->c:Landroid/content/Context;
+    move v1, v2
 
-    const v4, 0x7f060ac4
+    move v2, v3
 
-    invoke-virtual {v1, v4}, Landroid/content/Context;->getColor(I)I
+    move v3, v4
 
-    move-result v1
-
-    invoke-virtual {v11, v1}, Landroid/graphics/Paint;->setColor(I)V
-
-    sget-object v1, Landroid/graphics/Paint$Cap;->ROUND:Landroid/graphics/Paint$Cap;
-
-    invoke-virtual {v11, v1}, Landroid/graphics/Paint;->setStrokeCap(Landroid/graphics/Paint$Cap;)V
-
-    invoke-virtual {v11, v5}, Landroid/graphics/Paint;->setStrokeWidth(F)V
-
-    add-float v1, p3, v3
-
-    move-object v5, p1
-
-    move v6, p3
-
-    move v7, v0
-
-    move v8, v1
-
-    move v9, v0
-
-    move-object v10, v11
-
-    invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    move-object v5, v6
 
     invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->computeHorizontalScrollExtent()I
 
-    move-result v3
+    move-result v4
 
     invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->computeHorizontalScrollRange()I
 
-    move-result v4
+    move-result v6
 
     invoke-virtual {p2}, Landroidx/recyclerview/widget/RecyclerView;->computeHorizontalScrollOffset()I
 
-    move-result p2
+    move-result v7
 
-    sub-int/2addr v4, v3
+    sub-int/2addr v6, v4
 
-    int-to-float v3, v4
+    int-to-float v4, v6
 
-    const/4 v4, -0x1
+    const/4 v6, -0x1
 
-    invoke-virtual {v11, v4}, Landroid/graphics/Paint;->setColor(I)V
+    invoke-virtual {v5, v6}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget v4, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->f:I
+    iget v6, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->f:I
 
-    int-to-float v4, v4
+    int-to-float v6, v6
 
-    invoke-virtual {v11, v4}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+    invoke-virtual {v5, v6}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    const/4 v4, 0x0
+    const/4 v6, 0x0
 
-    cmpl-float v4, v3, v4
+    cmpl-float v6, v4, v6
 
-    if-lez v4, :cond_7
+    if-lez v6, :cond_7
 
-    int-to-float p2, p2
+    int-to-float v3, v7
 
-    div-float/2addr p2, v3
+    div-float/2addr v3, v4
 
-    iget p0, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->g:I
+    iget v0, p0, Lcom/android/camera/fragment/top/MenuItemDecoration;->g:I
 
-    sub-int/2addr v2, p0
+    sub-int/2addr v8, v0
 
-    int-to-float v1, v2
+    int-to-float v4, v8
 
-    mul-float/2addr v1, p2
+    mul-float/2addr v4, v3
 
-    add-float v7, p3, v1
+    move v6, v1
 
-    int-to-float p0, p0
+    add-float v1, v6, v4
 
-    add-float/2addr p3, p0
+    int-to-float v0, v0
 
-    add-float v9, p3, v1
+    add-float/2addr v0, v6
 
-    move-object v6, p1
+    add-float v3, v0, v4
 
-    move v8, v0
+    move v4, v2
 
-    move v10, v0
+    move-object v0, p1
 
-    invoke-virtual/range {v6 .. v11}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    goto :goto_4
+    return-void
 
     :cond_7
-    move-object v5, p1
+    move v6, v1
 
-    move v6, p3
+    move v4, v2
 
-    move v7, v0
+    move-object v0, p1
 
-    move v8, v1
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    move v9, v0
-
-    move-object v10, v11
-
-    invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
-
-    :goto_4
     return-void
 .end method

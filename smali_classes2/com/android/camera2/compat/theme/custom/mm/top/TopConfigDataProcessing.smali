@@ -12,11 +12,11 @@
         "Ljava/lang/Object;",
         "Lcom/android/camera2/compat/theme/custom/mm/top/ITopConfigDataProcessing<",
         "Ljava/util/List<",
-        "Lr2/f;",
+        "Lt2/e;",
         ">;",
         "Landroid/util/SparseArray<",
         "Ljava/util/List<",
-        "Lr2/f;",
+        "Lt2/e;",
         ">;>;>;"
     }
 .end annotation
@@ -39,11 +39,11 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;)",
             "Landroid/util/SparseArray<",
             "Ljava/util/List<",
-            "Lr2/f;",
+            "Lt2/e;",
             ">;>;"
         }
     .end annotation
@@ -102,10 +102,10 @@
 
     move-result-object v3
 
-    check-cast v3, Lr2/f;
+    check-cast v3, Lt2/e;
 
     .line 8
-    iget v7, v3, Lr2/f;->a:I
+    iget v7, v3, Lt2/e;->a:I
 
     if-eq v7, v6, :cond_3
 

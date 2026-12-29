@@ -27,14 +27,14 @@
         "",
         "isValidSamplingRate",
         "(D)Z",
-        "LRg/a;",
+        "LUg/a;",
         "sessionRestartTimeout",
         "isValidSessionRestartTimeout-LRDsOJo",
         "(J)Z",
         "isValidSessionRestartTimeout",
-        "Lkf/A;",
+        "Lnf/x;",
         "updateSettings",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "Lcom/google/firebase/sessions/settings/SettingsProvider;",
         "getSessionsEnabled",
         "()Z",
@@ -96,7 +96,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "remoteSettings"
+    const-string v0, "remoteSettings"
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -126,7 +126,9 @@
 
     if-gtz p0, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0
@@ -135,7 +137,7 @@
 .method private final isValidSessionRestartTimeout-LRDsOJo(J)Z
     .locals 2
 
-    sget p0, LRg/a;->d:I
+    sget p0, LUg/a;->d:I
 
     const-wide/16 v0, 0x0
 
@@ -143,7 +145,7 @@
 
     if-lez p0, :cond_0
 
-    invoke-static {p1, p2}, LRg/a;->d(J)Z
+    invoke-static {p1, p2}, LUg/a;->e(J)Z
 
     move-result p0
 
@@ -151,12 +153,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -217,13 +218,13 @@
 
     iget-object v0, p0, Lcom/google/firebase/sessions/settings/SessionsSettings;->localOverrideSettings:Lcom/google/firebase/sessions/settings/SettingsProvider;
 
-    invoke-interface {v0}, Lcom/google/firebase/sessions/settings/SettingsProvider;->getSessionRestartTimeout-FghU774()LRg/a;
+    invoke-interface {v0}, Lcom/google/firebase/sessions/settings/SettingsProvider;->getSessionRestartTimeout-FghU774()LUg/a;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    iget-wide v0, v0, LRg/a;->a:J
+    iget-wide v0, v0, LUg/a;->a:J
 
     invoke-direct {p0, v0, v1}, Lcom/google/firebase/sessions/settings/SessionsSettings;->isValidSessionRestartTimeout-LRDsOJo(J)Z
 
@@ -236,13 +237,13 @@
     :cond_0
     iget-object v0, p0, Lcom/google/firebase/sessions/settings/SessionsSettings;->remoteSettings:Lcom/google/firebase/sessions/settings/SettingsProvider;
 
-    invoke-interface {v0}, Lcom/google/firebase/sessions/settings/SettingsProvider;->getSessionRestartTimeout-FghU774()LRg/a;
+    invoke-interface {v0}, Lcom/google/firebase/sessions/settings/SettingsProvider;->getSessionRestartTimeout-FghU774()LUg/a;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    iget-wide v0, v0, LRg/a;->a:J
+    iget-wide v0, v0, LUg/a;->a:J
 
     invoke-direct {p0, v0, v1}, Lcom/google/firebase/sessions/settings/SessionsSettings;->isValidSessionRestartTimeout-LRDsOJo(J)Z
 
@@ -253,13 +254,13 @@
     return-wide v0
 
     :cond_1
-    sget p0, LRg/a;->d:I
+    sget p0, LUg/a;->d:I
 
     const/16 p0, 0x1e
 
-    sget-object v0, LRg/c;->e:LRg/c;
+    sget-object v0, LUg/c;->e:LUg/c;
 
-    invoke-static {p0, v0}, LA/i4;->s(ILRg/c;)J
+    invoke-static {p0, v0}, LR7/b;->n(ILUg/c;)J
 
     move-result-wide v0
 
@@ -304,14 +305,14 @@
     return p0
 .end method
 
-.method public final updateSettings(Lof/e;)Ljava/lang/Object;
+.method public final updateSettings(Lrf/e;)Ljava/lang/Object;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Ljava/lang/Object;"
         }
@@ -342,12 +343,12 @@
     :cond_0
     new-instance v0, Lcom/google/firebase/sessions/settings/SessionsSettings$updateSettings$1;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/settings/SessionsSettings$updateSettings$1;-><init>(Lcom/google/firebase/sessions/settings/SessionsSettings;Lof/e;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/settings/SessionsSettings$updateSettings$1;-><init>(Lcom/google/firebase/sessions/settings/SessionsSettings;Lrf/e;)V
 
     :goto_0
     iget-object p1, v0, Lcom/google/firebase/sessions/settings/SessionsSettings$updateSettings$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Lcom/google/firebase/sessions/settings/SessionsSettings$updateSettings$1;->label:I
 
@@ -361,9 +362,9 @@
 
     if-ne v2, v3, :cond_1
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -379,12 +380,12 @@
 
     check-cast p0, Lcom/google/firebase/sessions/settings/SessionsSettings;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
     :cond_3
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object p1, p0, Lcom/google/firebase/sessions/settings/SessionsSettings;->localOverrideSettings:Lcom/google/firebase/sessions/settings/SettingsProvider;
 
@@ -392,13 +393,13 @@
 
     iput v4, v0, Lcom/google/firebase/sessions/settings/SessionsSettings$updateSettings$1;->label:I
 
-    invoke-interface {p1, v0}, Lcom/google/firebase/sessions/settings/SettingsProvider;->updateSettings(Lof/e;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, Lcom/google/firebase/sessions/settings/SettingsProvider;->updateSettings(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p1
 
     if-ne p1, v1, :cond_4
 
-    return-object v1
+    goto :goto_2
 
     :cond_4
     :goto_1
@@ -410,17 +411,18 @@
 
     iput v3, v0, Lcom/google/firebase/sessions/settings/SessionsSettings$updateSettings$1;->label:I
 
-    invoke-interface {p0, v0}, Lcom/google/firebase/sessions/settings/SettingsProvider;->updateSettings(Lof/e;)Ljava/lang/Object;
+    invoke-interface {p0, v0}, Lcom/google/firebase/sessions/settings/SettingsProvider;->updateSettings(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
     if-ne p0, v1, :cond_5
 
+    :goto_2
     return-object v1
 
     :cond_5
-    :goto_2
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    :goto_3
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

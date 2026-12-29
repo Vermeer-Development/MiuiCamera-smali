@@ -77,10 +77,10 @@
     return-void
 .end method
 
-.method public bridge synthetic applyCustomAWB(Landroid/hardware/camera2/CaptureRequest$Builder;ILZ5/d;)V
+.method public bridge synthetic applyCustomAWB(Landroid/hardware/camera2/CaptureRequest$Builder;ILb6/c;)V
     .locals 0
 
-    invoke-super {p0, p1, p2, p3}, Lcom/android/camera2/compat/MiCameraCompatQcomImpl;->applyCustomAWB(Landroid/hardware/camera2/CaptureRequest$Builder;ILZ5/d;)V
+    invoke-super {p0, p1, p2, p3}, Lcom/android/camera2/compat/MiCameraCompatQcomImpl;->applyCustomAWB(Landroid/hardware/camera2/CaptureRequest$Builder;ILb6/c;)V
 
     return-void
 .end method
@@ -252,7 +252,7 @@
     return-void
 .end method
 
-.method public bridge synthetic applyPartialWBMode(Landroid/hardware/camera2/CaptureRequest$Builder;ILZ5/d;)V
+.method public bridge synthetic applyPartialWBMode(Landroid/hardware/camera2/CaptureRequest$Builder;ILb6/c;)V
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -260,7 +260,7 @@
         type = 0x2
     .end annotation
 
-    invoke-super {p0, p1, p2, p3}, Lcom/android/camera2/compat/MiCameraCompatQcomImpl;->applyPartialWBMode(Landroid/hardware/camera2/CaptureRequest$Builder;ILZ5/d;)V
+    invoke-super {p0, p1, p2, p3}, Lcom/android/camera2/compat/MiCameraCompatQcomImpl;->applyPartialWBMode(Landroid/hardware/camera2/CaptureRequest$Builder;ILb6/c;)V
 
     return-void
 .end method

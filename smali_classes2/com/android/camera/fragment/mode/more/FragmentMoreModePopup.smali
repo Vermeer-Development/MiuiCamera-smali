@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Lcom/android/camera/ui/DragLayout$c;
-.implements Lcom/android/camera/fragment/N;
+.implements Lcom/android/camera/fragment/I;
 
 
 # instance fields
@@ -62,252 +62,6 @@
 
 
 # virtual methods
-.method public final I8(II)Z
-    .locals 3
-
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->h:Landroid/view/View;
-
-    const/4 v1, 0x0
-
-    if-nez v0, :cond_0
-
-    return v1
-
-    :cond_0
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
-
-    iget-object v2, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->x:Landroid/graphics/Rect;
-
-    invoke-virtual {v0, v2}, Landroid/view/View;->getGlobalVisibleRect(Landroid/graphics/Rect;)Z
-
-    invoke-virtual {v2, p1, p2}, Landroid/graphics/Rect;->contains(II)Z
-
-    move-result p1
-
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string p2, "catchDrag = "
-
-    invoke-static {p2, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
-
-    move-result-object p2
-
-    new-array v0, v1, [Ljava/lang/Object;
-
-    invoke-static {p0, p2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return p1
-
-    :cond_1
-    return v1
-.end method
-
-.method public final L6()V
-    .locals 7
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "NotifyDataSetChanged"
-        }
-    .end annotation
-
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const/4 v1, 0x0
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    const-string v3, "onExpendToTop: "
-
-    invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->g:Z
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ff()V
-
-    iget-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    move-result-object v3
-
-    invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
-
-    move-result-object v4
-
-    if-nez v4, :cond_0
-
-    new-instance v4, Landroidx/recyclerview/widget/LinearLayoutManager;
-
-    invoke-direct {v4, v3}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;)V
-
-    invoke-virtual {v4, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->setOrientation(I)V
-
-    invoke-virtual {v2, v4}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
-
-    move-result-object v2
-
-    check-cast v2, Landroidx/recyclerview/widget/LinearLayoutManager;
-
-    invoke-virtual {v2, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->setOrientation(I)V
-
-    :goto_0
-    iget-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
-
-    invoke-virtual {v2, v1}, Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;->b(Z)V
-
-    iget-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
-
-    new-instance v3, Lcom/android/camera/fragment/mode/EditCommonModeItemDecoration;
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
-
-    invoke-direct {v3}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;-><init>()V
-
-    invoke-virtual {v2, v3}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
-
-    iget-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
-
-    iget-object v3, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->e:Le0/n;
-
-    if-nez v3, :cond_1
-
-    const/4 v3, 0x0
-
-    goto :goto_1
-
-    :cond_1
-    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
-
-    move-result-object v3
-
-    invoke-interface {v3}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationTab()Lcom/android/camera2/compat/theme/common/MiThemeOperationTabIf;
-
-    move-result-object v3
-
-    iget-object v4, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->e:Le0/n;
-
-    invoke-virtual {v4}, Le0/n;->m()Ljava/util/concurrent/CopyOnWriteArrayList;
-
-    move-result-object v4
-
-    invoke-interface {v3, v4, p0, v1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationTabIf;->getAdapter(Ljava/util/List;Lcom/android/camera/fragment/mode/FragmentMoreModeBase;Z)Lcom/android/camera/fragment/mode/more/BaseEditCommonModeAdapter;
-
-    move-result-object v3
-
-    :goto_1
-    invoke-virtual {v2, v3}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
-
-    iget-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
-
-    invoke-virtual {v2, v1}, Landroid/view/View;->setVisibility(I)V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Df()V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ce()Lcom/android/camera/fragment/mode/more/ModeAdapter;
-
-    move-result-object v2
-
-    invoke-virtual {v2}, Lcom/android/camera/fragment/mode/more/ModeAdapter;->h()V
-
-    invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
-
-    invoke-static {}, LZ/a;->h()Ld0/j;
-
-    move-result-object v2
-
-    iget-boolean v2, v2, Ld0/j;->l:Z
-
-    if-eqz v2, :cond_2
-
-    invoke-static {}, LV3/U;->impl()Ljava/util/Optional;
-
-    move-result-object v2
-
-    new-instance v3, Lcom/android/camera/fragment/o;
-
-    const/16 v4, 0x1b
-
-    invoke-direct {v3, v4}, Lcom/android/camera/fragment/o;-><init>(I)V
-
-    invoke-virtual {v2, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    :cond_2
-    iput-boolean v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->A:Z
-
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->Lg(Z)V
-
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->Ug(Z)V
-
-    iget-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->j:Lcom/android/camera/ui/ConfirmBar;
-
-    new-array v3, v0, [Landroid/view/View;
-
-    aput-object v2, v3, v1
-
-    invoke-static {v3}, Lmiuix/animation/Folme;->useAt([Landroid/view/View;)Lmiuix/animation/IFolme;
-
-    move-result-object v2
-
-    invoke-interface {v2}, Lmiuix/animation/IFolme;->state()Lmiuix/animation/IStateStyle;
-
-    move-result-object v2
-
-    sget-object v3, Lmiuix/animation/property/ViewProperty;->ALPHA:Lmiuix/animation/property/ViewProperty;
-
-    const/high16 v4, 0x3f800000    # 1.0f
-
-    invoke-static {v4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v4
-
-    new-instance v5, Lmiuix/animation/base/AnimConfig;
-
-    invoke-direct {v5}, Lmiuix/animation/base/AnimConfig;-><init>()V
-
-    new-array v0, v0, [F
-
-    const/high16 v6, 0x43480000    # 200.0f
-
-    aput v6, v0, v1
-
-    const/16 v1, 0x12
-
-    invoke-virtual {v5, v1, v0}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
-
-    move-result-object v0
-
-    filled-new-array {v3, v4, v0}, [Ljava/lang/Object;
-
-    move-result-object v0
-
-    invoke-interface {v2, v0}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
-
-    iget-object p0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->y:Lcom/android/camera/ui/a;
-
-    const/16 v0, 0x8
-
-    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
-
-    return-void
-.end method
-
 .method public final Lg(Z)V
     .locals 7
 
@@ -349,7 +103,7 @@
 
     new-instance v3, Lmiuix/animation/controller/AnimState;
 
-    const-string/jumbo v5, "start"
+    const-string v5, "start"
 
     invoke-direct {v3, v5}, Lmiuix/animation/controller/AnimState;-><init>(Ljava/lang/Object;)V
 
@@ -393,7 +147,7 @@
 
     invoke-interface {p0, v2, v3, p1}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->p:Landroid/widget/FrameLayout;
@@ -416,98 +170,10 @@
 
     invoke-interface {p0, v3, v2, p1}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    :goto_0
     return-void
 .end method
 
-.method public final M0()V
-    .locals 2
-
-    invoke-static {}, LV3/E0;->impl()Ljava/util/Optional;
-
-    move-result-object p0
-
-    new-instance v0, Lk2/d;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1}, Lk2/d;-><init>(I)V
-
-    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    return-void
-.end method
-
-.method public final Nf(Z)I
-    .locals 3
-
-    invoke-static {}, Ls0/b;->b()Z
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    if-eqz v0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v0
-
-    const-class v2, Lf0/s0;
-
-    invoke-virtual {v0, v2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lf0/s0;
-
-    invoke-virtual {v0}, Lf0/s0;->b()I
-
-    move-result v0
-
-    const/4 v2, 0x3
-
-    if-ne v0, v2, :cond_2
-
-    :goto_0
-    sget-object v0, LY/a;->f:LY/a;
-
-    iget-boolean v0, v0, LY/a;->b:Z
-
-    if-nez v0, :cond_2
-
-    const/16 v0, 0x99
-
-    iput v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->t:I
-
-    if-eqz p1, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    move v1, v0
-
-    goto :goto_1
-
-    :cond_2
-    const/16 v0, 0xff
-
-    iput v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->t:I
-
-    if-eqz p1, :cond_1
-
-    iget-boolean p0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->u:Z
-
-    if-eqz p0, :cond_1
-
-    :goto_1
-    return v1
-.end method
-
-.method public final O3(Z)V
+.method public final N3(Z)V
     .locals 7
 
     iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->p:Landroid/widget/FrameLayout;
@@ -562,19 +228,19 @@
 
     if-eqz v0, :cond_5
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->h()Z
+    invoke-virtual {v0}, La0/a;->h()Z
 
     move-result v0
 
     iget-object v4, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->r:Landroid/graphics/drawable/GradientDrawable;
 
-    sget-object v5, LY/d;->c:LY/d;
+    sget-object v5, La0/d;->c:La0/d;
 
     const v6, 0x7f060939
 
-    invoke-virtual {v5, v6, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v5, v6, v0}, La0/d;->a(IZ)I
 
     move-result v0
 
@@ -588,7 +254,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LWh/d;->a(Landroid/content/Context;)Z
+    invoke-static {v0}, Lai/d;->b(Landroid/content/Context;)Z
 
     move-result v0
 
@@ -607,40 +273,40 @@
 
     invoke-virtual {v0, v3}, Lcom/android/camera/ui/BlurBackgroundView;->setVisibility(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->nh()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->th()V
 
     :goto_0
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v0
 
-    const-class v4, Lf0/s0;
+    const-class v4, Lh0/y0;
 
-    invoke-virtual {v0, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lf0/s0;
+    check-cast v0, Lh0/y0;
 
-    invoke-static {}, Ls0/b;->n()Ls0/c;
+    invoke-static {}, Lu0/b;->n()Lu0/c;
 
     move-result-object v4
 
-    iget-object v4, v4, Ls0/c;->b:Ls0/i;
+    iget-object v4, v4, Lu0/c;->b:Lu0/h;
 
-    invoke-interface {v4}, Ls0/i;->s()Z
+    invoke-interface {v4}, Lu0/h;->s()Z
 
     move-result v4
 
     if-eqz v4, :cond_4
 
-    invoke-virtual {v0}, Lf0/s0;->b()I
+    invoke-virtual {v0}, Lh0/y0;->b()I
 
     move-result v4
 
     if-eq v4, v1, :cond_3
 
-    invoke-virtual {v0}, Lf0/s0;->b()I
+    invoke-virtual {v0}, Lh0/y0;->b()I
 
     move-result v4
 
@@ -648,13 +314,13 @@
 
     if-eq v4, v5, :cond_3
 
-    invoke-virtual {v0}, Lf0/s0;->b()I
+    invoke-virtual {v0}, Lh0/y0;->b()I
 
     move-result v4
 
     if-eq v4, v2, :cond_3
 
-    invoke-virtual {v0}, Lf0/s0;->b()I
+    invoke-virtual {v0}, Lh0/y0;->b()I
 
     move-result v0
 
@@ -686,11 +352,11 @@
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->a()LM/g;
+    invoke-virtual {v0}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->a()LO/f;
 
     move-result-object v0
 
-    iget v0, v0, LM/g;->j:I
+    iget v0, v0, LO/f;->j:I
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/BaseFragment;->getDegree()I
 
@@ -770,7 +436,76 @@
     return-void
 .end method
 
-.method public final Q(IZ)V
+.method public final Nf(Z)I
+    .locals 3
+
+    invoke-static {}, Lu0/b;->b()Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v0
+
+    const-class v2, Lh0/y0;
+
+    invoke-virtual {v0, v2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lh0/y0;
+
+    invoke-virtual {v0}, Lh0/y0;->b()I
+
+    move-result v0
+
+    const/4 v2, 0x3
+
+    if-ne v0, v2, :cond_2
+
+    :goto_0
+    sget-object v0, La0/a;->f:La0/a;
+
+    iget-boolean v0, v0, La0/a;->b:Z
+
+    if-nez v0, :cond_2
+
+    const/16 v0, 0x99
+
+    iput v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->t:I
+
+    if-eqz p1, :cond_1
+
+    return v1
+
+    :cond_1
+    return v0
+
+    :cond_2
+    const/16 v0, 0xff
+
+    iput v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->t:I
+
+    if-eqz p1, :cond_3
+
+    iget-boolean p0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->u:Z
+
+    if-eqz p0, :cond_3
+
+    return v1
+
+    :cond_3
+    return v0
+.end method
+
+.method public final P(IZ)V
     .locals 8
 
     iget-boolean v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->w:Z
@@ -996,7 +731,7 @@
 
     const-string v7, " alpha = "
 
-    invoke-static {p1, v0, v5, v6, v7}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0, v5, v6, v7}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -1033,186 +768,307 @@
     return-void
 .end method
 
-.method public final U3(Z)V
-    .locals 5
+.method public final Th()V
+    .locals 4
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "NotifyDataSetChanged"
+        }
+    .end annotation
 
-    const/4 v0, 0x4
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
 
-    iget-object v1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+    move-result-object v0
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    if-nez v0, :cond_0
 
-    const-string v3, "onDragDone up="
-
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-static {v1, v2}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    invoke-static {}, Ld3/i;->d()Z
-
-    move-result v1
-
-    if-nez v1, :cond_0
-
-    invoke-static {}, Ld3/k;->impl()Ljava/util/Optional;
-
-    move-result-object v1
-
-    new-instance v2, Lfd/b;
-
-    invoke-direct {v2, v0}, Lfd/b;-><init>(I)V
-
-    invoke-virtual {v1, v2}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+    return-void
 
     :cond_0
-    iget-object v1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->h:Landroid/view/View;
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
 
-    if-eqz v1, :cond_7
+    move-result-object v0
 
-    iget-object v1, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->p:Landroid/widget/FrameLayout;
+    invoke-virtual {v0}, Landroid/view/View;->requestLayout()V
 
-    if-nez v1, :cond_1
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ge()Lcom/android/camera/fragment/mode/more/ModeAdapter;
 
-    goto/16 :goto_2
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ge()Lcom/android/camera/fragment/mode/more/ModeAdapter;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ge()Lcom/android/camera/fragment/mode/more/ModeAdapter;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v0, La0/a;->f:La0/a;
+
+    invoke-virtual {v0}, La0/a;->h()Z
+
+    move-result v0
+
+    sget-object v1, La0/d;->c:La0/d;
+
+    const v2, 0x7f060933
+
+    invoke-virtual {v1, v2, v0}, La0/d;->a(IZ)I
+
+    move-result v0
+
+    sput v0, Lcom/android/camera/ui/O;->THEME_COLOR:I
 
     :cond_1
-    iget-object v1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->r:Landroid/graphics/drawable/GradientDrawable;
 
-    const/4 v2, 0x0
+    if-eqz v0, :cond_2
 
-    const/4 v3, 0x0
+    sget-object v0, La0/a;->f:La0/a;
 
-    if-eqz v1, :cond_3
+    invoke-virtual {v0}, La0/a;->h()Z
 
-    if-eqz p1, :cond_2
+    move-result v0
 
-    const/high16 v0, 0x3f800000    # 1.0f
+    iget-object v1, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->r:Landroid/graphics/drawable/GradientDrawable;
 
-    invoke-virtual {v1, v0}, Landroid/view/View;->setAlpha(F)V
+    sget-object v2, La0/d;->c:La0/d;
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    const v3, 0x7f060939
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    invoke-virtual {v2, v3, v0}, La0/d;->a(IZ)I
+
+    move-result v0
+
+    invoke-virtual {v1, v0}, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
+
+    :cond_2
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->y:Lcom/android/camera/ui/a;
 
     if-eqz v0, :cond_3
 
-    invoke-interface {p0, v3}, Lcom/android/camera/fragment/N;->changeCaptureViewViewAccessibility(Z)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->p:Landroid/widget/FrameLayout;
-
-    const/16 v1, 0x80
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->sendAccessibilityEvent(I)V
-
-    goto :goto_0
-
-    :cond_2
-    const/4 v4, 0x0
-
-    invoke-virtual {v1, v4}, Landroid/view/View;->setAlpha(F)V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->q:Lcom/android/camera/ui/BlurBackgroundView;
-
-    invoke-virtual {v1, v3}, Lcom/android/camera/ui/BlurBackgroundView;->setBlurRadius(I)V
-
-    iget-object v1, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->q:Lcom/android/camera/ui/BlurBackgroundView;
-
-    invoke-virtual {v1, v0}, Lcom/android/camera/ui/BlurBackgroundView;->setVisibility(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
-
-    const/16 v1, 0x8
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->p:Landroid/widget/FrameLayout;
-
-    invoke-virtual {v0, v2}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
-
-    const/4 v0, 0x1
-
-    invoke-interface {p0, v0}, Lcom/android/camera/fragment/N;->changeCaptureViewViewAccessibility(Z)V
+    invoke-virtual {v0}, Lcom/android/camera/ui/a;->updateBgColor()V
 
     :cond_3
-    :goto_0
-    if-nez p1, :cond_5
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->th()V
 
-    iget-object p1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->b:Lmiuix/appcompat/app/AlertDialog;
-
-    if-eqz p1, :cond_4
-
-    invoke-virtual {p1}, Lmiuix/appcompat/app/AlertDialog;->dismiss()V
-
-    iput-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->b:Lmiuix/appcompat/app/AlertDialog;
-
-    :cond_4
-    iget-object p1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->c:Lmiuix/appcompat/app/AlertDialog;
-
-    if-eqz p1, :cond_5
-
-    invoke-virtual {p1}, Lmiuix/appcompat/app/AlertDialog;->dismiss()V
-
-    iput-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->c:Lmiuix/appcompat/app/AlertDialog;
-
-    :cond_5
-    iget-boolean p1, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->w:Z
-
-    if-nez p1, :cond_6
-
-    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const-string v0, "damn, check this flag."
-
-    new-array v1, v3, [Ljava/lang/Object;
-
-    invoke-static {p1, v0, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    goto :goto_1
-
-    :cond_6
-    iput-boolean v3, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->w:Z
-
-    :goto_1
-    sget-boolean p1, LG7/b;->i:Z
-
-    sget-object p1, LG7/b$b;->a:LG7/b;
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {}, LG7/c;->c()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_7
-
-    invoke-static {}, Ls0/b;->S()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_7
-
-    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
-
-    move-result-object p0
-
-    iget-object p0, p0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->g:Lcom/android/camera/display/manager/CamLayoutManagerImpl;
-
-    sget-object p1, Lk3/l;->i:Lk3/l;
-
-    invoke-virtual {p0, p1}, Lcom/android/camera/display/manager/CamLayoutManagerImpl;->g(Lk3/l;)Z
-
-    :cond_7
-    :goto_2
     return-void
 .end method
 
-.method public final U5()Z
+.method public final V6()V
+    .locals 7
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "NotifyDataSetChanged"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    const-string v3, "onExpendToTop: "
+
+    invoke-static {v0, v3, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->g:Z
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Gf()V
+
+    iget-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v3
+
+    invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+
+    move-result-object v4
+
+    if-nez v4, :cond_0
+
+    new-instance v4, Landroidx/recyclerview/widget/LinearLayoutManager;
+
+    invoke-direct {v4, v3}, Landroidx/recyclerview/widget/LinearLayoutManager;-><init>(Landroid/content/Context;)V
+
+    invoke-virtual {v4, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->setOrientation(I)V
+
+    invoke-virtual {v2, v4}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView;->getLayoutManager()Landroidx/recyclerview/widget/RecyclerView$LayoutManager;
+
+    move-result-object v2
+
+    check-cast v2, Landroidx/recyclerview/widget/LinearLayoutManager;
+
+    invoke-virtual {v2, v1}, Landroidx/recyclerview/widget/LinearLayoutManager;->setOrientation(I)V
+
+    :goto_0
+    iget-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
+
+    invoke-virtual {v2, v1}, Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;->b(Z)V
+
+    iget-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
+
+    new-instance v3, Lcom/android/camera/fragment/mode/EditCommonModeItemDecoration;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    invoke-direct {v3}, Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;-><init>()V
+
+    invoke-virtual {v2, v3}, Landroidx/recyclerview/widget/RecyclerView;->addItemDecoration(Landroidx/recyclerview/widget/RecyclerView$ItemDecoration;)V
+
+    iget-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
+
+    iget-object v3, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->e:Lg0/r;
+
+    if-nez v3, :cond_1
+
+    const/4 v3, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
+
+    move-result-object v3
+
+    invoke-interface {v3}, Lcom/android/camera2/compat/theme/MiThemeInterface;->getOperationTab()Lcom/android/camera2/compat/theme/common/MiThemeOperationTabIf;
+
+    move-result-object v3
+
+    iget-object v4, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->e:Lg0/r;
+
+    invoke-virtual {v4}, Lg0/r;->m()Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    move-result-object v4
+
+    invoke-interface {v3, v4, p0, v1}, Lcom/android/camera2/compat/theme/common/MiThemeOperationTabIf;->getAdapter(Ljava/util/List;Lcom/android/camera/fragment/mode/FragmentMoreModeBase;Z)Lcom/android/camera/fragment/mode/more/BaseEditCommonModeAdapter;
+
+    move-result-object v3
+
+    :goto_1
+    invoke-virtual {v2, v3}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+
+    iget-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
+
+    invoke-virtual {v2, v1}, Landroid/view/View;->setVisibility(I)V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ef()V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ge()Lcom/android/camera/fragment/mode/more/ModeAdapter;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lcom/android/camera/fragment/mode/more/ModeAdapter;->h()V
+
+    invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
+
+    invoke-static {}, Lb0/a;->g()Lf0/j;
+
+    move-result-object v2
+
+    iget-boolean v2, v2, Lf0/j;->l:Z
+
+    if-eqz v2, :cond_2
+
+    invoke-static {}, LX3/U;->impl()Ljava/util/Optional;
+
+    move-result-object v2
+
+    new-instance v3, Le1/h;
+
+    const/4 v4, 0x7
+
+    invoke-direct {v3, v4}, Le1/h;-><init>(I)V
+
+    invoke-virtual {v2, v3}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :cond_2
+    iput-boolean v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->A:Z
+
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->Lg(Z)V
+
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->fh(Z)V
+
+    iget-object v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->j:Lcom/android/camera/ui/ConfirmBar;
+
+    new-array v3, v0, [Landroid/view/View;
+
+    aput-object v2, v3, v1
+
+    invoke-static {v3}, Lmiuix/animation/Folme;->useAt([Landroid/view/View;)Lmiuix/animation/IFolme;
+
+    move-result-object v2
+
+    invoke-interface {v2}, Lmiuix/animation/IFolme;->state()Lmiuix/animation/IStateStyle;
+
+    move-result-object v2
+
+    sget-object v3, Lmiuix/animation/property/ViewProperty;->ALPHA:Lmiuix/animation/property/ViewProperty;
+
+    const/high16 v4, 0x3f800000    # 1.0f
+
+    invoke-static {v4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v4
+
+    new-instance v5, Lmiuix/animation/base/AnimConfig;
+
+    invoke-direct {v5}, Lmiuix/animation/base/AnimConfig;-><init>()V
+
+    new-array v0, v0, [F
+
+    const/high16 v6, 0x43480000    # 200.0f
+
+    aput v6, v0, v1
+
+    const/16 v1, 0x12
+
+    invoke-virtual {v5, v1, v0}, Lmiuix/animation/base/AnimConfig;->setEase(I[F)Lmiuix/animation/base/AnimConfig;
+
+    move-result-object v0
+
+    filled-new-array {v3, v4, v0}, [Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-interface {v2, v0}, Lmiuix/animation/FolmeStyle;->to([Ljava/lang/Object;)Lmiuix/animation/IStateStyle;
+
+    iget-object p0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->y:Lcom/android/camera/ui/a;
+
+    const/16 v0, 0x8
+
+    invoke-virtual {p0, v0}, Landroid/view/View;->setVisibility(I)V
+
+    return-void
+.end method
+
+.method public final W7(LC/T0;)V
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isPadOrFoldingPhone"
+        type = 0x0
+    .end annotation
+
+    return-void
+.end method
+
+.method public final X5()Z
     .locals 3
 
     iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->p:Landroid/widget/FrameLayout;
@@ -1254,7 +1110,7 @@
 
     const-string v2, "canScrollDown = "
 
-    invoke-static {v2, v0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v2, v0}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v2
 
@@ -1269,7 +1125,41 @@
     return v1
 .end method
 
-.method public final Ug(Z)V
+.method public final e8()V
+    .locals 2
+
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->oh(ZZ)V
+
+    iput-boolean v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->A:Z
+
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->Lg(Z)V
+
+    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->fh(Z)V
+
+    return-void
+.end method
+
+.method public final f5()I
+    .locals 0
+
+    invoke-static {}, Lu0/b;->n()Lu0/c;
+
+    move-result-object p0
+
+    iget-object p0, p0, Lu0/c;->b:Lu0/h;
+
+    invoke-interface {p0}, Lu0/h;->l()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final fh(Z)V
     .locals 8
 
     const/4 v0, 0x1
@@ -1368,11 +1258,11 @@
 
     move-result-object v5
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v6
 
-    invoke-static {}, Ls0/b;->H()I
+    invoke-static {}, Lu0/b;->H()I
 
     move-result v7
 
@@ -1404,7 +1294,7 @@
 
     invoke-interface {p0, v3, v4, p1}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget-object p0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->p:Landroid/widget/FrameLayout;
@@ -1426,36 +1316,6 @@
     move-result-object p1
 
     invoke-interface {p0, v4, v3, p1}, Lmiuix/animation/FolmeStyle;->fromTo(Ljava/lang/Object;Ljava/lang/Object;[Lmiuix/animation/base/AnimConfig;)Lmiuix/animation/IStateStyle;
-
-    :goto_1
-    return-void
-.end method
-
-.method public final a8()V
-    .locals 2
-
-    const/4 v0, 0x1
-
-    const/4 v1, 0x0
-
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->gh(ZZ)V
-
-    iput-boolean v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->A:Z
-
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->Lg(Z)V
-
-    invoke-virtual {p0, v1}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->Ug(Z)V
-
-    return-void
-.end method
-
-.method public final f0(LA/Y2;)V
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isPadOrFoldingPhone"
-        type = 0x0
-    .end annotation
 
     return-void
 .end method
@@ -1502,147 +1362,184 @@
     return p0
 .end method
 
-.method public final gh(ZZ)V
-    .locals 5
+.method public final h4(Z)V
+    .locals 4
 
     iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v1, "shrinkPopup: belongAnim = "
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-static {v1, p1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    const-string v2, "onDragDone up="
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v1
 
-    const/4 v2, 0x0
+    invoke-static {v0, v1}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
 
-    new-array v3, v2, [Ljava/lang/Object;
+    invoke-static {}, Lf3/i;->d()Z
 
-    invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    move-result v0
 
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->j:Lcom/android/camera/ui/ConfirmBar;
+    if-nez v0, :cond_0
 
-    if-eqz v0, :cond_0
-
-    invoke-virtual {v0}, Lcom/android/camera/ui/ConfirmBar;->getExitDialog()Lmiuix/appcompat/app/AlertDialog;
+    invoke-static {}, Lf3/k;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
-    if-eqz v0, :cond_0
+    new-instance v1, Lcom/android/camera/fragment/top/n;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->j:Lcom/android/camera/ui/ConfirmBar;
+    const/16 v2, 0x12
 
-    invoke-virtual {v0}, Lcom/android/camera/ui/ConfirmBar;->getExitDialog()Lmiuix/appcompat/app/AlertDialog;
+    invoke-direct {v1, v2}, Lcom/android/camera/fragment/top/n;-><init>(I)V
 
-    move-result-object v0
-
-    invoke-virtual {v0}, Lmiuix/appcompat/app/AlertDialog;->dismiss()V
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :cond_0
-    iput-boolean v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->g:Z
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->h:Landroid/view/View;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->i:Landroid/widget/FrameLayout;
+    if-eqz v0, :cond_7
 
-    invoke-virtual {v0}, Landroid/view/ViewGroup;->removeAllViews()V
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->p:Landroid/widget/FrameLayout;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
+    if-nez v0, :cond_1
+
+    goto/16 :goto_2
+
+    :cond_1
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+    const/4 v2, 0x0
 
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
+    if-eqz v0, :cond_3
+
+    if-eqz p1, :cond_2
+
+    const/high16 v3, 0x3f800000    # 1.0f
+
+    invoke-virtual {v0, v3}, Landroid/view/View;->setAlpha(F)V
+
+    sget-object v0, LC/a2;->f:LC/a2;
+
+    iget-boolean v0, v0, LC/a2;->d:Z
+
+    if-eqz v0, :cond_3
+
+    invoke-interface {p0, v2}, Lcom/android/camera/fragment/I;->changeCaptureViewViewAccessibility(Z)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->p:Landroid/widget/FrameLayout;
+
+    const/16 v3, 0x80
+
+    invoke-virtual {v0, v3}, Landroid/view/View;->sendAccessibilityEvent(I)V
+
+    goto :goto_0
+
+    :cond_2
+    const/4 v3, 0x0
+
+    invoke-virtual {v0, v3}, Landroid/view/View;->setAlpha(F)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->q:Lcom/android/camera/ui/BlurBackgroundView;
+
+    invoke-virtual {v0, v2}, Lcom/android/camera/ui/BlurBackgroundView;->setBlurRadius(I)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->q:Lcom/android/camera/ui/BlurBackgroundView;
+
+    const/4 v3, 0x4
+
+    invoke-virtual {v0, v3}, Lcom/android/camera/ui/BlurBackgroundView;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
 
     const/16 v3, 0x8
 
     invoke-virtual {v0, v3}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->p:Landroid/widget/FrameLayout;
 
-    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+    invoke-virtual {v0, v1}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
+    const/4 v0, 0x1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->fe()Lcom/android/camera/fragment/mode/more/ModeAdapter;
-
-    move-result-object v4
-
-    invoke-virtual {v0, v4}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
-
-    if-eqz p2, :cond_1
-
-    iget-object p2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
-
-    invoke-virtual {p2, v3}, Landroid/view/View;->setVisibility(I)V
-
-    :cond_1
-    if-nez p1, :cond_2
-
-    iget-object p1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->h:Landroid/view/View;
-
-    const p2, 0x7f0b05b4
-
-    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
-
-    move-result-object p1
-
-    check-cast p1, Landroid/view/ViewGroup;
-
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object p1
-
-    check-cast p1, Landroid/view/ViewGroup$MarginLayoutParams;
-
-    iput v2, p1, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
-
-    :cond_2
-    iget-object p0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->k:Lcom/android/camera/fragment/mode/more/EditDragLayout;
-
-    iget-object p0, p0, Lcom/android/camera/fragment/mode/more/EditDragLayout;->a:Lk2/f;
-
-    if-nez p0, :cond_3
-
-    goto :goto_0
+    invoke-interface {p0, v0}, Lcom/android/camera/fragment/I;->changeCaptureViewViewAccessibility(Z)V
 
     :cond_3
-    iget-object p1, p0, Lk2/f;->c:Lk2/c;
+    :goto_0
+    if-nez p1, :cond_5
 
-    if-nez p1, :cond_4
+    iget-object p1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->b:Lmiuix/appcompat/app/AlertDialog;
 
-    goto :goto_0
+    if-eqz p1, :cond_4
+
+    invoke-virtual {p1}, Lmiuix/appcompat/app/AlertDialog;->dismiss()V
+
+    iput-object v1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->b:Lmiuix/appcompat/app/AlertDialog;
 
     :cond_4
-    iput-boolean v2, p0, Lk2/f;->d:Z
-
-    iget-object p2, p1, Lk2/c;->a:Lk2/c$a;
-
-    if-eqz p2, :cond_5
-
-    iget-object p1, p1, Lk2/c;->d:Lcom/android/camera/fragment/mode/more/EditDragLayout;
+    iget-object p1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->c:Lmiuix/appcompat/app/AlertDialog;
 
     if-eqz p1, :cond_5
 
-    invoke-virtual {p1, p2}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+    invoke-virtual {p1}, Lmiuix/appcompat/app/AlertDialog;->dismiss()V
+
+    iput-object v1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->c:Lmiuix/appcompat/app/AlertDialog;
 
     :cond_5
-    const-string p1, "edit_mode_invalid_tag"
+    iget-boolean p1, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->w:Z
 
-    iput-object p1, p0, Lk2/f;->e:Ljava/lang/String;
+    if-nez p1, :cond_6
 
-    iput-object v1, p0, Lk2/f;->f:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    :goto_0
-    return-void
-.end method
+    const-string v0, "damn, check this flag."
 
-.method public final i7(LA/d4;)V
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isPadOrFoldingPhone"
-        type = 0x0
-    .end annotation
+    new-array v1, v2, [Ljava/lang/Object;
 
+    invoke-static {p1, v0, v1}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_6
+    iput-boolean v2, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->w:Z
+
+    :goto_1
+    sget-boolean p1, LI7/c;->i:Z
+
+    sget-object p1, LI7/c$b;->a:LI7/c;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {}, LI7/d;->c()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_7
+
+    invoke-static {}, Lu0/b;->S()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_7
+
+    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+
+    move-result-object p0
+
+    iget-object p0, p0, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->g:Lcom/android/camera/display/manager/CamLayoutManagerImpl;
+
+    sget-object p1, Lm3/l;->i:Lm3/l;
+
+    invoke-virtual {p0, p1}, Lcom/android/camera/display/manager/CamLayoutManagerImpl;->g(Lm3/l;)Z
+
+    :cond_7
+    :goto_2
     return-void
 .end method
 
@@ -1691,7 +1588,7 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->y:Lcom/android/camera/ui/a;
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v0
 
@@ -1712,107 +1609,32 @@
     return-void
 .end method
 
-.method public final me()V
-    .locals 3
-
-    invoke-static {}, LV3/E0;->impl()Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v1, Lcom/xiaomi/milive/mode/e;
-
-    const/4 v2, 0x7
-
-    invoke-direct {v1, v2}, Lcom/xiaomi/milive/mode/e;-><init>(I)V
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
-
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const/4 v0, 0x0
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    const-string v1, "enterEdit: popup"
-
-    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+.method public final k8(LC/w1;)V
+    .locals 0
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isPadOrFoldingPhone"
+        type = 0x0
+    .end annotation
 
     return-void
 .end method
 
-.method public final nh()V
-    .locals 5
+.method public final n0()V
+    .locals 2
 
-    sget-object v0, LWh/d;->a:Ljava/lang/Boolean;
+    invoke-static {}, LX3/E0;->impl()Ljava/util/Optional;
 
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+    move-result-object p0
 
-    move-result v0
+    new-instance v0, Lcom/xiaomi/mimoji/common/module/i;
 
-    if-eqz v0, :cond_3
+    const/4 v1, 0x6
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+    invoke-direct {v0, v1}, Lcom/xiaomi/mimoji/common/module/i;-><init>(I)V
 
-    move-result-object v0
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {v0}, LWh/d;->a(Landroid/content/Context;)Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    goto :goto_3
-
-    :cond_0
-    iget-object p0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->q:Lcom/android/camera/ui/BlurBackgroundView;
-
-    if-eqz p0, :cond_3
-
-    sget-object v0, LY/a;->f:LY/a;
-
-    iget-boolean v0, v0, LY/a;->b:Z
-
-    if-eqz v0, :cond_1
-
-    sget-object v1, Lfj/b;->a:[I
-
-    goto :goto_0
-
-    :cond_1
-    sget-object v1, Lfj/a;->a:[I
-
-    :goto_0
-    if-eqz v0, :cond_2
-
-    sget-object v0, Lfj/d;->a:[I
-
-    goto :goto_1
-
-    :cond_2
-    sget-object v0, Lfj/c;->a:[I
-
-    :goto_1
-    invoke-static {p0}, LWh/i;->b(Landroid/view/View;)V
-
-    const/4 v2, 0x0
-
-    :goto_2
-    array-length v3, v1
-
-    if-ge v2, v3, :cond_3
-
-    aget v3, v1, v2
-
-    aget v4, v0, v2
-
-    invoke-static {v3, p0, v4}, LWh/i;->a(ILandroid/view/View;I)Z
-
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_2
-
-    :cond_3
-    :goto_3
     return-void
 .end method
 
@@ -1825,13 +1647,13 @@
 
     iput-boolean p1, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->C:Z
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
-    iget-boolean p1, p1, LY/a;->b:Z
+    iget-boolean p1, p1, La0/a;->b:Z
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->nh()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->th()V
 
     :cond_0
     return-void
@@ -1842,15 +1664,15 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/BaseFragment;->notifyDataChanged(II)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ce()Lcom/android/camera/fragment/mode/more/ModeAdapter;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ge()Lcom/android/camera/fragment/mode/more/ModeAdapter;
 
     move-result-object p2
 
     iget-object p2, p2, Lcom/android/camera/fragment/mode/more/ModeAdapter;->d:Ljava/lang/Object;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->e:Le0/n;
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->e:Lg0/r;
 
-    invoke-virtual {v0}, Le0/n;->o()Ljava/util/concurrent/CopyOnWriteArrayList;
+    invoke-virtual {v0}, Lg0/r;->o()Ljava/util/concurrent/CopyOnWriteArrayList;
 
     move-result-object v0
 
@@ -1916,19 +1738,19 @@
 
     :cond_3
     :goto_1
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ce()Lcom/android/camera/fragment/mode/more/ModeAdapter;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ge()Lcom/android/camera/fragment/mode/more/ModeAdapter;
 
     move-result-object p1
 
     invoke-virtual {p1, v0}, Lcom/android/camera/fragment/mode/more/ModeAdapter;->setItems(Ljava/util/List;)V
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
-    iget-boolean p1, p1, LY/a;->b:Z
+    iget-boolean p1, p1, La0/a;->b:Z
 
     if-eqz p1, :cond_4
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->sh()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->Th()V
 
     :cond_4
     return-void
@@ -1942,60 +1764,140 @@
         type = 0x0
     .end annotation
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->sh()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->Th()V
 
     return-void
 .end method
 
-.method public final oe()V
-    .locals 2
+.method public final oh(ZZ)V
+    .locals 5
 
-    invoke-static {}, LV3/E0;->impl()Ljava/util/Optional;
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    move-result-object v0
+    const-string v1, "shrinkPopup: belongAnim = "
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->A5()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {v0}, Ljava/util/Optional;->isPresent()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {v0}, Ljava/util/Optional;->get()Ljava/lang/Object;
+    invoke-static {v1, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v1
 
-    check-cast v1, LV3/E0;
+    const/4 v2, 0x0
 
-    invoke-interface {v1}, LV3/E0;->H8()Z
+    new-array v3, v2, [Ljava/lang/Object;
 
-    move-result v1
+    invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    if-eqz v1, :cond_0
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->j:Lcom/android/camera/ui/ConfirmBar;
 
-    invoke-virtual {v0}, Ljava/util/Optional;->get()Ljava/lang/Object;
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lcom/android/camera/ui/ConfirmBar;->getExitDialog()Lmiuix/appcompat/app/AlertDialog;
 
     move-result-object v0
 
-    check-cast v0, LV3/E0;
+    if-eqz v0, :cond_0
 
-    invoke-interface {v0}, LV3/E0;->qe()V
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->j:Lcom/android/camera/ui/ConfirmBar;
+
+    invoke-virtual {v0}, Lcom/android/camera/ui/ConfirmBar;->getExitDialog()Lmiuix/appcompat/app/AlertDialog;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lmiuix/appcompat/app/AlertDialog;->dismiss()V
 
     :cond_0
-    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+    iput-boolean v2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->g:Z
 
-    const/4 v0, 0x0
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->i:Landroid/widget/FrameLayout;
 
-    new-array v0, v0, [Ljava/lang/Object;
+    invoke-virtual {v0}, Landroid/view/ViewGroup;->removeAllViews()V
 
-    const-string v1, "exitEdit: popup"
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
 
-    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->m:Lcom/android/camera/fragment/mode/more/DragCommonModeRecycleView;
+
+    const/16 v3, 0x8
+
+    invoke-virtual {v0, v3}, Landroid/view/View;->setVisibility(I)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
+
+    invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->je()Lcom/android/camera/fragment/mode/more/ModeAdapter;
+
+    move-result-object v4
+
+    invoke-virtual {v0, v4}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
+
+    if-eqz p2, :cond_1
+
+    iget-object p2, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
+
+    invoke-virtual {p2, v3}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_1
+    if-nez p1, :cond_2
+
+    iget-object p1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->h:Landroid/view/View;
+
+    const p2, 0x7f0b05b4
+
+    invoke-virtual {p1, p2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/view/ViewGroup;
+
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object p1
+
+    check-cast p1, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    iput v2, p1, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+
+    :cond_2
+    iget-object p0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->k:Lcom/android/camera/fragment/mode/more/EditDragLayout;
+
+    iget-object p0, p0, Lcom/android/camera/fragment/mode/more/EditDragLayout;->a:Lm2/e;
+
+    if-nez p0, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    iget-object p1, p0, Lm2/e;->c:Lm2/c;
+
+    if-nez p1, :cond_4
+
+    :goto_0
+    return-void
+
+    :cond_4
+    iput-boolean v2, p0, Lm2/e;->d:Z
+
+    iget-object p2, p1, Lm2/c;->a:Lm2/c$a;
+
+    if-eqz p2, :cond_5
+
+    iget-object p1, p1, Lm2/c;->d:Lcom/android/camera/fragment/mode/more/EditDragLayout;
+
+    if-eqz p1, :cond_5
+
+    invoke-virtual {p1, p2}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    :cond_5
+    const-string p1, "edit_mode_invalid_tag"
+
+    iput-object p1, p0, Lm2/e;->e:Ljava/lang/String;
+
+    iput-object v1, p0, Lm2/e;->f:Landroidx/recyclerview/widget/RecyclerView;
 
     return-void
 .end method
@@ -2003,7 +1905,7 @@
 .method public final onBackEvent(I)Z
     .locals 5
 
-    invoke-static {}, LV3/E0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/E0;->impl()Ljava/util/Optional;
 
     move-result-object v0
 
@@ -2015,14 +1917,14 @@
 
     if-nez v1, :cond_0
 
-    return v2
+    goto :goto_1
 
     :cond_0
     invoke-virtual {v0}, Ljava/util/Optional;->get()Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, LV3/E0;
+    check-cast v0, LX3/E0;
 
     const/4 v1, 0x1
 
@@ -2036,7 +1938,7 @@
 
     if-nez v3, :cond_1
 
-    invoke-interface {v0}, LV3/E0;->isExpanded()Z
+    invoke-interface {v0}, LX3/E0;->isExpanded()Z
 
     move-result v3
 
@@ -2044,12 +1946,12 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->f:Ljava/lang/String;
 
-    invoke-virtual {p0, p1, v1}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Kf(Ljava/lang/String;Z)V
+    invoke-virtual {p0, p1, v1}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Lf(Ljava/lang/String;Z)V
 
     return v1
 
     :cond_1
-    invoke-interface {v0}, LV3/E0;->isExpanded()Z
+    invoke-interface {v0}, LX3/E0;->isExpanded()Z
 
     move-result v3
 
@@ -2062,26 +1964,26 @@
     move v2, v1
 
     :cond_2
-    invoke-interface {v0, v2}, LV3/E0;->Bh(Z)Z
+    invoke-interface {v0, v2}, LX3/E0;->Ch(Z)Z
 
     move-result p0
 
     return p0
 
     :cond_3
-    invoke-interface {v0}, LV3/E0;->H8()Z
+    invoke-interface {v0}, LX3/E0;->C8()Z
 
     move-result v3
 
     if-eqz v3, :cond_7
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->A5()Z
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->D5()Z
 
     move-result v3
 
     if-eqz v3, :cond_7
 
-    if-eq p1, v4, :cond_5
+    if-eq p1, v4, :cond_6
 
     const/16 v2, 0x8
 
@@ -2092,7 +1994,7 @@
     :cond_4
     iget-object p0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->j:Lcom/android/camera/ui/ConfirmBar;
 
-    if-eqz p0, :cond_6
+    if-eqz p0, :cond_5
 
     invoke-virtual {p0}, Lcom/android/camera/ui/ConfirmBar;->getBtnCancel()Landroid/widget/ImageButton;
 
@@ -2100,19 +2002,19 @@
 
     invoke-virtual {p0}, Landroid/view/View;->callOnClick()Z
 
-    goto :goto_1
-
     :cond_5
-    :goto_0
-    invoke-interface {v0}, LV3/E0;->z2()V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->a8()V
+    return v1
 
     :cond_6
-    :goto_1
+    :goto_0
+    invoke-interface {v0}, LX3/E0;->R2()V
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->e8()V
+
     return v1
 
     :cond_7
+    :goto_1
     return v2
 .end method
 
@@ -2128,7 +2030,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->getId()I
@@ -2143,7 +2045,7 @@
 
     if-eqz v0, :cond_1
 
-    return-void
+    goto :goto_0
 
     :cond_1
     iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
@@ -2177,8 +2079,6 @@
     :cond_2
     invoke-super {p0, p1}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->onClick(Landroid/view/View;)V
 
-    nop
-
     :cond_3
     :goto_0
     return-void
@@ -2197,7 +2097,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, LWh/d;->a(Landroid/content/Context;)Z
+    invoke-static {p1}, Lai/d;->b(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -2327,7 +2227,7 @@
 
     invoke-static {p0, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return v1
 
     :cond_2
     invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
@@ -2342,7 +2242,7 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->k:Lcom/android/camera/fragment/mode/more/EditDragLayout;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ce()Lcom/android/camera/fragment/mode/more/ModeAdapter;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ge()Lcom/android/camera/fragment/mode/more/ModeAdapter;
 
     move-result-object v2
 
@@ -2392,19 +2292,19 @@
 
     invoke-super {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->onPause()V
 
-    invoke-static {}, Ls0/b;->b()Z
+    invoke-static {}, Lu0/b;->b()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v0
 
@@ -2421,7 +2321,7 @@
 
     const/4 v1, 0x1
 
-    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->gh(ZZ)V
+    invoke-virtual {p0, v0, v1}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->oh(ZZ)V
 
     return-void
 .end method
@@ -2472,7 +2372,7 @@
 
     const/4 p1, 0x0
 
-    invoke-virtual {p0, p1, p1}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->gh(ZZ)V
+    invoke-virtual {p0, p1, p1}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->oh(ZZ)V
 
     :cond_1
     return-void
@@ -2519,13 +2419,13 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ce()Lcom/android/camera/fragment/mode/more/ModeAdapter;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ge()Lcom/android/camera/fragment/mode/more/ModeAdapter;
 
     move-result-object p1
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ce()Lcom/android/camera/fragment/mode/more/ModeAdapter;
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ge()Lcom/android/camera/fragment/mode/more/ModeAdapter;
 
     move-result-object p0
 
@@ -2535,12 +2435,90 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final q9(II)Z
+    .locals 3
+
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->h:Landroid/view/View;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    :cond_0
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->l:Lcom/android/camera/fragment/mode/more/DragMoreModeRecycleView;
+
+    iget-object v2, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->x:Landroid/graphics/Rect;
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->getGlobalVisibleRect(Landroid/graphics/Rect;)Z
+
+    invoke-virtual {v2, p1, p2}, Landroid/graphics/Rect;->contains(II)Z
+
+    move-result p1
+
+    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const-string p2, "catchDrag = "
+
+    invoke-static {p2, p1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object p2
+
+    new-array v0, v1, [Ljava/lang/Object;
+
+    invoke-static {p0, p2, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return p1
+
+    :cond_1
+    return v1
+.end method
+
+.method public final qe()V
+    .locals 3
+
+    invoke-static {}, LX3/E0;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/android/camera/features/mode/cinematic/j;
+
+    const/16 v2, 0x1a
+
+    invoke-direct {v1, v2}, Lcom/android/camera/features/mode/cinematic/j;-><init>(I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const-string v1, "enterEdit: popup"
+
+    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public final register(LU3/f;)V
     .locals 2
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->register(LU3/f;)V
 
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -2552,11 +2530,64 @@
 
     invoke-static {p1, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    invoke-static {p1, p0}, Lg5/a;->o2(Ljava/lang/String;Lcom/android/camera/ui/DragLayout$c;)V
+    invoke-static {p1, p0}, Li5/a;->n2(Ljava/lang/String;Lcom/android/camera/ui/DragLayout$c;)V
+
+    return-void
+.end method
+
+.method public final se()V
+    .locals 2
+
+    invoke-static {}, LX3/E0;->impl()Ljava/util/Optional;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->D5()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v0}, Ljava/util/Optional;->isPresent()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v0}, Ljava/util/Optional;->get()Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, LX3/E0;
+
+    invoke-interface {v1}, LX3/E0;->C8()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v0}, Ljava/util/Optional;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LX3/E0;
+
+    invoke-interface {v0}, LX3/E0;->ue()V
+
+    :cond_0
+    iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    new-array v0, v0, [Ljava/lang/Object;
+
+    const-string v1, "exitEdit: popup"
+
+    invoke-static {p0, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -2573,121 +2604,86 @@
     return-void
 .end method
 
-.method public final sh()V
-    .locals 4
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "NotifyDataSetChanged"
-        }
-    .end annotation
+.method public final th()V
+    .locals 5
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
-
-    move-result-object v0
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/view/View;->requestLayout()V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ce()Lcom/android/camera/fragment/mode/more/ModeAdapter;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyDataSetChanged()V
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ce()Lcom/android/camera/fragment/mode/more/ModeAdapter;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->Ce()Lcom/android/camera/fragment/mode/more/ModeAdapter;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    sget-object v0, LY/a;->f:LY/a;
-
-    invoke-virtual {v0}, LY/a;->h()Z
+    invoke-static {}, Lai/d;->a()Z
 
     move-result v0
-
-    sget-object v1, LY/d;->c:LY/d;
-
-    const v2, 0x7f060933
-
-    invoke-virtual {v1, v2, v0}, LY/d;->a(IZ)I
-
-    move-result v0
-
-    sput v0, Lcom/android/camera/ui/O;->THEME_COLOR:I
-
-    :cond_1
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->r:Landroid/graphics/drawable/GradientDrawable;
-
-    if-eqz v0, :cond_2
-
-    sget-object v0, LY/a;->f:LY/a;
-
-    invoke-virtual {v0}, LY/a;->h()Z
-
-    move-result v0
-
-    iget-object v1, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->r:Landroid/graphics/drawable/GradientDrawable;
-
-    sget-object v2, LY/d;->c:LY/d;
-
-    const v3, 0x7f060939
-
-    invoke-virtual {v2, v3, v0}, LY/d;->a(IZ)I
-
-    move-result v0
-
-    invoke-virtual {v1, v0}, Landroid/graphics/drawable/GradientDrawable;->setColor(I)V
-
-    :cond_2
-    iget-object v0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->y:Lcom/android/camera/ui/a;
 
     if-eqz v0, :cond_3
 
-    invoke-virtual {v0}, Lcom/android/camera/ui/a;->updateBgColor()V
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lai/d;->b(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    goto :goto_3
+
+    :cond_0
+    iget-object p0, p0, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->q:Lcom/android/camera/ui/BlurBackgroundView;
+
+    if-eqz p0, :cond_3
+
+    sget-object v0, La0/a;->f:La0/a;
+
+    iget-boolean v0, v0, La0/a;->b:Z
+
+    if-eqz v0, :cond_1
+
+    sget-object v1, Ljj/b;->a:[I
+
+    goto :goto_0
+
+    :cond_1
+    sget-object v1, Ljj/a;->a:[I
+
+    :goto_0
+    if-eqz v0, :cond_2
+
+    sget-object v0, Ljj/d;->a:[I
+
+    goto :goto_1
+
+    :cond_2
+    sget-object v0, Ljj/c;->a:[I
+
+    :goto_1
+    invoke-static {p0}, Lai/i;->b(Landroid/view/View;)V
+
+    const/4 v2, 0x0
+
+    :goto_2
+    array-length v3, v1
+
+    if-ge v2, v3, :cond_3
+
+    aget v3, v1, v2
+
+    aget v4, v0, v2
+
+    invoke-static {v3, p0, v4}, Lai/i;->a(ILandroid/view/View;I)Z
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_2
 
     :cond_3
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->nh()V
-
+    :goto_3
     return-void
 .end method
 
-.method public final u4()I
-    .locals 0
-
-    invoke-static {}, Ls0/b;->n()Ls0/c;
-
-    move-result-object p0
-
-    iget-object p0, p0, Ls0/c;->b:Ls0/i;
-
-    invoke-interface {p0}, Ls0/i;->l()I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 2
     .annotation build Landroidx/annotation/CallSuper;
     .end annotation
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->unRegister(LU3/f;)V
 
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -2699,11 +2695,11 @@
 
     invoke-static {p1, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
-    invoke-static {p1, p0}, Lg5/a;->r8(Ljava/lang/String;Lcom/android/camera/ui/DragLayout$c;)V
+    invoke-static {p1, p0}, Li5/a;->l8(Ljava/lang/String;Lcom/android/camera/ui/DragLayout$c;)V
 
     return-void
 .end method
@@ -2723,10 +2719,10 @@
 
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    invoke-static {}, Ls0/b;->x()Landroid/graphics/Rect;
+    invoke-static {}, Lu0/b;->x()Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -2798,7 +2794,7 @@
 
     check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result p2
 
@@ -2808,7 +2804,7 @@
 
     iput p2, p1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    invoke-static {}, Ls0/b;->H()I
+    invoke-static {}, Lu0/b;->H()I
 
     move-result p2
 
@@ -2816,21 +2812,22 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/mode/FragmentMoreModeBase;->i:Landroid/widget/FrameLayout;
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result p2
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setMinimumHeight(I)V
 
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
-    iget-boolean p1, p1, LY/a;->b:Z
+    iget-boolean p1, p1, La0/a;->b:Z
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->nh()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/mode/more/FragmentMoreModePopup;->th()V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 

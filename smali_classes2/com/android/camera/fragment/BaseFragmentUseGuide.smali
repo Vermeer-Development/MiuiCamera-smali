@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/Y;
+.implements LX3/Y;
 
 
 # annotations
@@ -17,7 +17,7 @@
 # instance fields
 .field private mBackButton:Landroid/widget/ImageView;
 
-.field private mItemsPositionGetter:LC5/a;
+.field private mItemsPositionGetter:LE5/a;
 
 .field private mLayoutManager:Landroidx/recyclerview/widget/LinearLayoutManager;
 
@@ -25,7 +25,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "LW1/b;",
+            "LY1/b;",
             ">;"
         }
     .end annotation
@@ -37,17 +37,17 @@
 
 .field private mScrollState:I
 
-.field protected final mVideoPlayerManager:Lv5/b;
+.field protected final mVideoPlayerManager:Lx5/b;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lv5/b<",
-            "Ljh/o;",
+            "Lx5/b<",
+            "Ly5/a;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final mVideoVisibilityCalculator:LA5/b;
+.field private final mVideoVisibilityCalculator:LC5/c;
 
 
 # direct methods
@@ -66,15 +66,15 @@
 
     iput v1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mScrollState:I
 
-    new-instance v1, LA5/c;
+    new-instance v1, LC5/d;
 
-    new-instance v2, Laa/D;
+    new-instance v2, LC5/b;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v1, v2, v0}, LA5/c;-><init>(Laa/D;Ljava/util/ArrayList;)V
+    invoke-direct {v1, v2, v0}, LC5/d;-><init>(LC5/b;Ljava/util/ArrayList;)V
 
-    iput-object v1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoVisibilityCalculator:LA5/b;
+    iput-object v1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoVisibilityCalculator:LC5/c;
 
     new-instance v0, Lcom/android/camera/fragment/BaseFragmentUseGuide$b;
 
@@ -82,16 +82,16 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mPlayerItemChangeListenerImpl:Lcom/android/camera/fragment/BaseFragmentUseGuide$b;
 
-    new-instance v1, Lv5/a;
+    new-instance v1, Lx5/a;
 
-    invoke-direct {v1, v0}, Lv5/a;-><init>(Lcom/android/camera/fragment/BaseFragmentUseGuide$b;)V
+    invoke-direct {v1, v0}, Lx5/a;-><init>(Lcom/android/camera/fragment/BaseFragmentUseGuide$b;)V
 
-    iput-object v1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lv5/b;
+    iput-object v1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lx5/b;
 
     return-void
 .end method
 
-.method public static bridge synthetic Ce(Lcom/android/camera/fragment/BaseFragmentUseGuide;I)V
+.method public static bridge synthetic Ge(Lcom/android/camera/fragment/BaseFragmentUseGuide;I)V
     .locals 0
 
     iput p1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mScrollState:I
@@ -99,28 +99,20 @@
     return-void
 .end method
 
-.method public static bridge synthetic Pd(Lcom/android/camera/fragment/BaseFragmentUseGuide;)LC5/a;
+.method public static bridge synthetic Rd(Lcom/android/camera/fragment/BaseFragmentUseGuide;)LE5/a;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mItemsPositionGetter:LC5/a;
+    iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mItemsPositionGetter:LE5/a;
 
     return-object p0
 .end method
 
-.method public static synthetic Wc(Lcom/android/camera/fragment/BaseFragmentUseGuide;)V
+.method public static synthetic id(Lcom/android/camera/fragment/BaseFragmentUseGuide;)V
     .locals 0
 
     invoke-direct {p0}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->lambda$onResume$0()V
 
     return-void
-.end method
-
-.method public static bridge synthetic fe(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Landroidx/recyclerview/widget/LinearLayoutManager;
-    .locals 0
-
-    iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mLayoutManager:Landroidx/recyclerview/widget/LinearLayoutManager;
-
-    return-object p0
 .end method
 
 .method private initAdapter()V
@@ -146,7 +138,7 @@
 
     iput-object v0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mLayoutManager:Landroidx/recyclerview/widget/LinearLayoutManager;
 
-    sget-boolean v2, Ls0/e;->n:Z
+    sget-boolean v2, Lu0/d;->n:Z
 
     xor-int/2addr v1, v2
 
@@ -160,7 +152,7 @@
 
     new-instance v0, Lcom/android/camera/fragment/clone/VideoRecyclerViewAdapter;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lv5/b;
+    iget-object v1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lx5/b;
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
@@ -168,7 +160,7 @@
 
     iget-object v3, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mList:Ljava/util/List;
 
-    invoke-direct {v0, v1, v2, v3}, Lcom/android/camera/fragment/clone/VideoRecyclerViewAdapter;-><init>(Lv5/b;Landroidx/fragment/app/FragmentActivity;Ljava/util/List;)V
+    invoke-direct {v0, v1, v2, v3}, Lcom/android/camera/fragment/clone/VideoRecyclerViewAdapter;-><init>(Lx5/b;Landroidx/fragment/app/FragmentActivity;Ljava/util/List;)V
 
     iget-object v1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -182,7 +174,7 @@
 
     invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->addOnScrollListener(Landroidx/recyclerview/widget/RecyclerView$OnScrollListener;)V
 
-    new-instance v0, LC5/b;
+    new-instance v0, LE5/b;
 
     iget-object v1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mLayoutManager:Landroidx/recyclerview/widget/LinearLayoutManager;
 
@@ -190,11 +182,11 @@
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput-object v1, v0, LC5/b;->a:Ljava/lang/Object;
+    iput-object v1, v0, LE5/b;->a:Ljava/lang/Object;
 
-    iput-object v2, v0, LC5/b;->b:Ljava/lang/Object;
+    iput-object v2, v0, LE5/b;->b:Ljava/lang/Object;
 
-    iput-object v0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mItemsPositionGetter:LC5/a;
+    iput-object v0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mItemsPositionGetter:LE5/a;
 
     new-instance v0, Landroidx/recyclerview/widget/PagerSnapHelper;
 
@@ -205,6 +197,14 @@
     invoke-virtual {v0, p0}, Landroidx/recyclerview/widget/SnapHelper;->attachToRecyclerView(Landroidx/recyclerview/widget/RecyclerView;)V
 
     return-void
+.end method
+
+.method public static bridge synthetic je(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Landroidx/recyclerview/widget/LinearLayoutManager;
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mLayoutManager:Landroidx/recyclerview/widget/LinearLayoutManager;
+
+    return-object p0
 .end method
 
 .method private synthetic lambda$initView$1(Landroid/view/View;)V
@@ -226,9 +226,9 @@
 .method private lambda$onResume$0()V
     .locals 4
 
-    iget-object v0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoVisibilityCalculator:LA5/b;
+    iget-object v0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoVisibilityCalculator:LC5/c;
 
-    iget-object v1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mItemsPositionGetter:LC5/a;
+    iget-object v1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mItemsPositionGetter:LE5/a;
 
     iget-object v2, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mLayoutManager:Landroidx/recyclerview/widget/LinearLayoutManager;
 
@@ -242,13 +242,13 @@
 
     move-result v3
 
-    check-cast v0, LA5/c;
+    check-cast v0, LC5/d;
 
-    invoke-virtual {v0, v1, v2, v3}, LA5/c;->g(LC5/a;II)V
+    invoke-virtual {v0, v1, v2, v3}, LC5/d;->k(LE5/a;II)V
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     if-eqz v0, :cond_0
 
@@ -278,7 +278,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic me(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Ljava/util/List;
+.method public static bridge synthetic qe(Lcom/android/camera/fragment/BaseFragmentUseGuide;)Ljava/util/List;
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mList:Ljava/util/List;
@@ -286,7 +286,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic oe(Lcom/android/camera/fragment/BaseFragmentUseGuide;)I
+.method public static bridge synthetic se(Lcom/android/camera/fragment/BaseFragmentUseGuide;)I
     .locals 0
 
     iget p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mScrollState:I
@@ -294,15 +294,15 @@
     return p0
 .end method
 
-.method public static bridge synthetic re(Lcom/android/camera/fragment/BaseFragmentUseGuide;)LA5/b;
+.method public static bridge synthetic ve(Lcom/android/camera/fragment/BaseFragmentUseGuide;)LC5/c;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoVisibilityCalculator:LA5/b;
+    iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoVisibilityCalculator:LC5/c;
 
     return-object p0
 .end method
 
-.method public static synthetic vd(Lcom/android/camera/fragment/BaseFragmentUseGuide;Landroid/view/View;)V
+.method public static synthetic yd(Lcom/android/camera/fragment/BaseFragmentUseGuide;Landroid/view/View;)V
     .locals 0
 
     invoke-direct {p0, p1}, Lcom/android/camera/fragment/BaseFragmentUseGuide;->lambda$initView$1(Landroid/view/View;)V
@@ -321,7 +321,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "LW1/b;",
+            "LY1/b;",
             ">;)V"
         }
     .end annotation
@@ -380,7 +380,7 @@
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setClickable(Z)V
 
-    sget-boolean v2, Ls0/e;->n:Z
+    sget-boolean v2, Lu0/d;->n:Z
 
     const v3, 0x7f0b00dd
 
@@ -442,13 +442,13 @@
 
     if-eqz v2, :cond_1
 
-    sget-boolean v2, LG7/b;->i:Z
+    sget-boolean v2, LI7/c;->i:Z
 
-    sget-object v2, LG7/b$b;->a:LG7/b;
+    sget-object v2, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v2
 
@@ -512,11 +512,9 @@
     :goto_1
     iget-object p1, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mBackButton:Landroid/widget/ImageView;
 
-    new-instance v0, LN2/a;
+    new-instance v0, Lcom/android/camera/fragment/f;
 
-    const/4 v1, 0x2
-
-    invoke-direct {v0, p0, v1}, LN2/a;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, Lcom/android/camera/fragment/f;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -550,39 +548,39 @@
 
     invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lv5/b;
+    iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lx5/b;
 
-    check-cast p0, Lv5/a;
+    check-cast p0, Lx5/a;
 
-    iget-object v0, p0, Lv5/a;->a:Lu5/b;
+    iget-object v0, p0, Lx5/a;->a:Lw5/b;
 
-    iget-object v1, v0, Lu5/b;->b:Lu5/d;
+    iget-object v1, v0, Lw5/b;->b:Lw5/d;
 
     const-string v2, "b"
 
     const-string v3, ">> terminate lock"
 
-    invoke-static {v2, v3}, LFg/C;->j(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LB5/b;->d(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v3, v0, Lu5/b;->c:Ljava/lang/Thread;
+    iget-object v3, v0, Lw5/b;->c:Ljava/lang/Thread;
 
     invoke-virtual {v3}, Ljava/lang/Thread;->interrupt()V
 
     :try_start_0
-    invoke-virtual {v1}, Lu5/d;->a()V
+    invoke-virtual {v1}, Lw5/d;->a()V
 
-    iget-object v0, v0, Lu5/b;->a:Ljava/util/concurrent/ConcurrentLinkedQueue;
+    iget-object v0, v0, Lw5/b;->a:Ljava/util/concurrent/ConcurrentLinkedQueue;
 
     invoke-virtual {v0}, Ljava/util/concurrent/ConcurrentLinkedQueue;->clear()V
 
-    iget-object v0, v1, Lu5/d;->b:Ljava/util/concurrent/locks/Condition;
+    iget-object v0, v1, Lw5/d;->b:Ljava/util/concurrent/locks/Condition;
 
     invoke-interface {v0}, Ljava/util/concurrent/locks/Condition;->signal()V
     :try_end_0
     .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    iget-object v0, v1, Lu5/d;->a:Ljava/util/concurrent/locks/ReentrantLock;
+    iget-object v0, v1, Lw5/d;->a:Ljava/util/concurrent/locks/ReentrantLock;
 
     invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantLock;->isHeldByCurrentThread()Z
 
@@ -591,7 +589,7 @@
     if-eqz v0, :cond_0
 
     :goto_0
-    invoke-virtual {v1}, Lu5/d;->b()V
+    invoke-virtual {v1}, Lw5/d;->b()V
 
     goto :goto_1
 
@@ -604,11 +602,11 @@
     :try_start_1
     const-string v0, "Interrupted when try to terminate."
 
-    invoke-static {v2, v0}, LFg/C;->j(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v0}, LB5/b;->d(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    iget-object v0, v1, Lu5/d;->a:Ljava/util/concurrent/locks/ReentrantLock;
+    iget-object v0, v1, Lw5/d;->a:Ljava/util/concurrent/locks/ReentrantLock;
 
     invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantLock;->isHeldByCurrentThread()Z
 
@@ -622,12 +620,12 @@
     :goto_1
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lv5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
+    iput-object v0, p0, Lx5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
     return-void
 
     :goto_2
-    iget-object v0, v1, Lu5/d;->a:Ljava/util/concurrent/locks/ReentrantLock;
+    iget-object v0, v1, Lw5/d;->a:Ljava/util/concurrent/locks/ReentrantLock;
 
     invoke-virtual {v0}, Ljava/util/concurrent/locks/ReentrantLock;->isHeldByCurrentThread()Z
 
@@ -635,7 +633,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v1}, Lu5/d;->b()V
+    invoke-virtual {v1}, Lw5/d;->b()V
 
     :cond_1
     throw p0
@@ -684,11 +682,11 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mRecyclerView:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v1, LA/K1;
+    new-instance v1, LB2/d;
 
     const/16 v2, 0x11
 
-    invoke-direct {v1, p0, v2}, LA/K1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LB2/d;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -701,15 +699,15 @@
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStart()V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lv5/b;
+    iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lx5/b;
 
-    check-cast p0, Lv5/a;
+    check-cast p0, Lx5/a;
 
-    iget-object v0, p0, Lv5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
+    iget-object v0, p0, Lx5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
     if-eqz v0, :cond_1
 
-    iget-object v1, p0, Lv5/a;->d:Ljh/o;
+    iget-object v1, p0, Lx5/a;->d:Ly5/a;
 
     if-eqz v1, :cond_1
 
@@ -722,15 +720,15 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lv5/a;->d:Ljh/o;
+    iget-object v0, p0, Lx5/a;->d:Ly5/a;
 
-    iget-object v1, p0, Lv5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
+    iget-object v1, p0, Lx5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
     invoke-virtual {v1}, Lcom/android/camera/videoplayer/ui/VideoPlayerView;->getAssetFileDescriptorDataSource()Landroid/content/res/AssetFileDescriptor;
 
     move-result-object v2
 
-    invoke-virtual {p0, v0, v1, v2}, Lv5/a;->f(Ljh/o;Lcom/android/camera/videoplayer/ui/VideoPlayerView;Landroid/content/res/AssetFileDescriptor;)V
+    invoke-virtual {p0, v0, v1, v2}, Lx5/a;->f(Ly5/a;Lcom/android/camera/videoplayer/ui/VideoPlayerView;Landroid/content/res/AssetFileDescriptor;)V
 
     :cond_1
     :goto_0
@@ -742,11 +740,11 @@
 
     invoke-super {p0}, Landroidx/fragment/app/Fragment;->onStop()V
 
-    iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lv5/b;
+    iget-object p0, p0, Lcom/android/camera/fragment/BaseFragmentUseGuide;->mVideoPlayerManager:Lx5/b;
 
-    check-cast p0, Lv5/a;
+    check-cast p0, Lx5/a;
 
-    sget-boolean v0, Lv5/a;->f:Z
+    sget-boolean v0, Lx5/a;->f:Z
 
     const-string v1, "a"
 
@@ -758,7 +756,7 @@
 
     invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v3, p0, Lv5/a;->e:Lu5/c;
+    iget-object v3, p0, Lx5/a;->e:Lw5/c;
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -766,12 +764,12 @@
 
     move-result-object v2
 
-    invoke-static {v1, v2}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
-    iget-object v2, p0, Lv5/a;->a:Lu5/b;
+    iget-object v2, p0, Lx5/a;->a:Lw5/b;
 
-    invoke-virtual {v2}, Lu5/b;->c()V
+    invoke-virtual {v2}, Lw5/b;->c()V
 
     if-eqz v0, :cond_1
 
@@ -781,7 +779,7 @@
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v4, p0, Lv5/a;->e:Lu5/c;
+    iget-object v4, p0, Lx5/a;->e:Lw5/c;
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -789,10 +787,10 @@
 
     move-result-object v3
 
-    invoke-static {v1, v3}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_1
-    invoke-virtual {v2}, Lu5/b;->b()V
+    invoke-virtual {v2}, Lw5/b;->b()V
 
     if-eqz v0, :cond_2
 
@@ -802,7 +800,7 @@
 
     invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v4, p0, Lv5/a;->e:Lu5/c;
+    iget-object v4, p0, Lx5/a;->e:Lw5/c;
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -810,7 +808,7 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v4, p0, Lv5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
+    iget-object v4, p0, Lx5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -818,10 +816,10 @@
 
     move-result-object v3
 
-    invoke-static {v1, v3}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_2
-    iget-object v3, p0, Lv5/a;->e:Lu5/c;
+    iget-object v3, p0, Lx5/a;->e:Lw5/c;
 
     invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
 
@@ -842,7 +840,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object p0, p0, Lv5/a;->e:Lu5/c;
+    iget-object p0, p0, Lx5/a;->e:Lw5/c;
 
     invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -855,34 +853,34 @@
     throw v0
 
     :pswitch_1
-    new-instance v3, Lx5/g;
+    new-instance v3, Lz5/g;
 
-    iget-object v4, p0, Lv5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
+    iget-object v4, p0, Lx5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
-    invoke-direct {v3, v4, p0}, Lx5/d;-><init>(Lcom/android/camera/videoplayer/ui/VideoPlayerView;Lv5/c;)V
+    invoke-direct {v3, v4, p0}, Lz5/d;-><init>(Lcom/android/camera/videoplayer/ui/VideoPlayerView;Lx5/c;)V
 
-    invoke-virtual {v2, v3}, Lu5/b;->a(Lx5/d;)V
+    invoke-virtual {v2, v3}, Lw5/b;->a(Lz5/d;)V
 
     :pswitch_2
-    new-instance v3, Lx5/f;
+    new-instance v3, Lz5/f;
 
-    iget-object v4, p0, Lv5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
+    iget-object v4, p0, Lx5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
-    invoke-direct {v3, v4, p0}, Lx5/d;-><init>(Lcom/android/camera/videoplayer/ui/VideoPlayerView;Lv5/c;)V
+    invoke-direct {v3, v4, p0}, Lz5/d;-><init>(Lcom/android/camera/videoplayer/ui/VideoPlayerView;Lx5/c;)V
 
-    invoke-virtual {v2, v3}, Lu5/b;->a(Lx5/d;)V
+    invoke-virtual {v2, v3}, Lw5/b;->a(Lz5/d;)V
 
     :pswitch_3
-    new-instance v3, Lx5/a;
+    new-instance v3, Lz5/a;
 
-    iget-object v4, p0, Lv5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
+    iget-object v4, p0, Lx5/a;->c:Lcom/android/camera/videoplayer/ui/VideoPlayerView;
 
-    invoke-direct {v3, v4, p0}, Lx5/d;-><init>(Lcom/android/camera/videoplayer/ui/VideoPlayerView;Lv5/c;)V
+    invoke-direct {v3, v4, p0}, Lz5/d;-><init>(Lcom/android/camera/videoplayer/ui/VideoPlayerView;Lx5/c;)V
 
-    invoke-virtual {v2, v3}, Lu5/b;->a(Lx5/d;)V
+    invoke-virtual {v2, v3}, Lw5/b;->a(Lz5/d;)V
 
     :goto_0
-    invoke-virtual {v2}, Lu5/b;->d()V
+    invoke-virtual {v2}, Lw5/b;->d()V
 
     if-eqz v0, :cond_3
 
@@ -892,7 +890,7 @@
 
     invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object p0, p0, Lv5/a;->e:Lu5/c;
+    iget-object p0, p0, Lx5/a;->e:Lw5/c;
 
     invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -900,7 +898,7 @@
 
     move-result-object p0
 
-    invoke-static {v1, p0}, LFg/C;->y(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p0}, LB5/b;->m(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_3
     return-void
@@ -948,22 +946,22 @@
     return-void
 .end method
 
-.method public register(LS3/f;)V
+.method public register(LU3/f;)V
     .locals 0
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->registerBackStack(LX3/Y;)V
 
     return-void
 .end method
 
-.method public unRegister(LS3/f;)V
+.method public unRegister(LU3/f;)V
     .locals 0
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LV3/Y;)V
+    invoke-virtual {p0, p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->unRegisterBackStack(LX3/Y;)V
 
     return-void
 .end method

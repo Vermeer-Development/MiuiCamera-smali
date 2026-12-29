@@ -57,7 +57,7 @@
 
     invoke-direct {p0, p2}, Lcom/google/gson/internal/sql/SqlTimeTypeAdapter;-><init>(Lcom/google/gson/internal/sql/SqlTimeTypeAdapter$1;)V
 
-    move-object p2, p0
+    return-object p0
 
     :cond_0
     return-object p2

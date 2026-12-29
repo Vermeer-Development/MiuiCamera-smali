@@ -97,7 +97,7 @@
 
     invoke-virtual {p0}, Lio/reactivex/android/MainThreadDisposable;->onDispose()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {}, Lio/reactivex/android/schedulers/AndroidSchedulers;->mainThread()Lio/reactivex/Scheduler;
@@ -111,7 +111,6 @@
     invoke-virtual {v0, v1}, Lio/reactivex/Scheduler;->scheduleDirect(Ljava/lang/Runnable;)Lio/reactivex/disposables/Disposable;
 
     :cond_1
-    :goto_0
     return-void
 .end method
 

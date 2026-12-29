@@ -220,13 +220,13 @@
 
     const/4 v1, 0x1
 
-    invoke-static {v1}, Llf/D;->o(I)I
+    invoke-static {v1}, Lof/F;->z(I)I
 
     move-result v1
 
     invoke-direct {v0, v1}, Ljava/util/LinkedHashSet;-><init>(I)V
 
-    invoke-static {p1, v0}, Llf/k;->Q([Ljava/lang/Object;Ljava/util/LinkedHashSet;)V
+    invoke-static {p1, v0}, Lof/l;->Y([Ljava/lang/Object;Ljava/util/LinkedHashSet;)V
 
     iput-object v0, p0, Landroidx/work/WorkRequest$Builder;->tags:Ljava/util/Set;
 
@@ -663,7 +663,7 @@
         }
     .end annotation
 
-    const-string v0, "policy"
+    const-string/jumbo v0, "policy"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

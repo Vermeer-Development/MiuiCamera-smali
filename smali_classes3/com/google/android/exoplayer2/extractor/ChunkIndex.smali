@@ -52,14 +52,13 @@
 
     iput-wide p2, p0, Lcom/google/android/exoplayer2/extractor/ChunkIndex;->durationUs:J
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-wide/16 p1, 0x0
 
     iput-wide p1, p0, Lcom/google/android/exoplayer2/extractor/ChunkIndex;->durationUs:J
 
-    :goto_0
     return-void
 .end method
 

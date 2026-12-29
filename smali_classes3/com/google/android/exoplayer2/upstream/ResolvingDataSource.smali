@@ -111,7 +111,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/upstream/ResolvingDataSource;->resolver:Lcom/google/android/exoplayer2/upstream/ResolvingDataSource$Resolver;
@@ -120,7 +120,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

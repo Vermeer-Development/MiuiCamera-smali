@@ -15,9 +15,9 @@
 
 
 # instance fields
-.field public final a:Llb/a;
+.field public final a:Lnb/a;
 
-.field public final b:LB3/a;
+.field public final b:LJ1/e;
 
 .field public final c:Landroid/graphics/Bitmap;
 
@@ -27,7 +27,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/graphics/Bitmap;[FLlb/a;LB3/a;)V
+.method public constructor <init>(Landroid/graphics/Bitmap;[FLnb/a;LJ1/e;)V
     .locals 8
 
     const/4 v0, 0x0
@@ -44,11 +44,11 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p3, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView$a;->a:Llb/a;
+    iput-object p3, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView$a;->a:Lnb/a;
 
-    iput-object p4, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView$a;->b:LB3/a;
+    iput-object p4, p0, Lcom/xiaomi/camera/mode/doc/ui/widgets/DocTransitionView$a;->b:LJ1/e;
 
-    invoke-virtual {p3}, Llb/a;->a()Landroid/graphics/Rect;
+    invoke-virtual {p3}, Lnb/a;->a()Landroid/graphics/Rect;
 
     move-result-object p4
 
@@ -58,7 +58,7 @@
 
     int-to-float p4, p4
 
-    invoke-virtual {p3}, Llb/a;->a()Landroid/graphics/Rect;
+    invoke-virtual {p3}, Lnb/a;->a()Landroid/graphics/Rect;
 
     move-result-object v2
 
@@ -68,7 +68,7 @@
 
     int-to-float v2, v2
 
-    invoke-virtual {p3}, Llb/a;->a()Landroid/graphics/Rect;
+    invoke-virtual {p3}, Lnb/a;->a()Landroid/graphics/Rect;
 
     move-result-object v3
 
@@ -84,7 +84,7 @@
 
     move-result v3
 
-    iget-object v5, p3, Llb/a;->a:Landroid/util/Size;
+    iget-object v5, p3, Lnb/a;->a:Landroid/util/Size;
 
     invoke-virtual {v5}, Landroid/util/Size;->getWidth()I
 
@@ -134,7 +134,7 @@
     :goto_0
     const-string v2, "Params: screenScaleRatio="
 
-    invoke-static {v2, p4}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v2, p4}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object v2
 
@@ -144,19 +144,19 @@
 
     invoke-static {v5, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object p3, p3, Llb/a;->b:Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentDocPreview;
+    iget-object p3, p3, Lnb/a;->b:Lcom/xiaomi/camera/mode/doc/ui/fragments/FragmentDocPreview;
 
     invoke-virtual {p3}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
 
     move-result-object p3
 
-    invoke-static {p3}, Ls0/e;->f(Landroid/app/Activity;)I
+    invoke-static {p3}, Lu0/d;->f(Landroid/app/Activity;)I
 
     move-result p3
 
     rsub-int p3, p3, 0x168
 
-    invoke-static {p1, p3, p4, v0}, Ljc/e;->i(Landroid/graphics/Bitmap;IFZ)Landroid/graphics/Bitmap;
+    invoke-static {p1, p3, p4}, Llc/e;->h(Landroid/graphics/Bitmap;IF)Landroid/graphics/Bitmap;
 
     move-result-object p1
 
@@ -174,7 +174,7 @@
 
     const-string v6, ", height="
 
-    invoke-static {p3, v2, v3, v6}, LA3/h2;->f(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v2, v3, v6}, LC/L;->b(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p3
 
@@ -253,11 +253,11 @@
     goto :goto_1
 
     :cond_1
-    new-instance p1, Lpb/b;
+    new-instance p1, Lrb/c;
 
-    invoke-direct {p1, p4}, Lpb/b;-><init>(F)V
+    invoke-direct {p1, p4}, Lrb/c;-><init>(F)V
 
-    invoke-static {p2, p1}, Ljc/c;->x([FLzf/l;)[F
+    invoke-static {p2, p1}, Llc/c;->x([FLCf/l;)[F
 
     move-result-object p1
 
@@ -280,7 +280,7 @@
 
     const-string v1, ", scaledPoints="
 
-    invoke-static {p3, p2, v1, p4}, LA/c0;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, p2, v1, p4}, LL0/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 

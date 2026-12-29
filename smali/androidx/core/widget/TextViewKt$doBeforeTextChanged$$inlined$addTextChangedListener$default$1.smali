@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/widget/TextViewKt;->doBeforeTextChanged(Landroid/widget/TextView;Lzf/r;)Landroid/text/TextWatcher;
+    value = Landroidx/core/widget/TextViewKt;->doBeforeTextChanged(Landroid/widget/TextView;LCf/r;)Landroid/text/TextWatcher;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -25,7 +25,7 @@
         "Landroid/text/TextWatcher;",
         "Landroid/text/Editable;",
         "s",
-        "Lkf/A;",
+        "Lnf/x;",
         "afterTextChanged",
         "(Landroid/text/Editable;)V",
         "",
@@ -51,14 +51,14 @@
 
 
 # instance fields
-.field final synthetic $beforeTextChanged:Lzf/r;
+.field final synthetic $beforeTextChanged:LCf/r;
 
 
 # direct methods
-.method public constructor <init>(Lzf/r;)V
+.method public constructor <init>(LCf/r;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/core/widget/TextViewKt$doBeforeTextChanged$$inlined$addTextChangedListener$default$1;->$beforeTextChanged:Lzf/r;
+    iput-object p1, p0, Landroidx/core/widget/TextViewKt$doBeforeTextChanged$$inlined$addTextChangedListener$default$1;->$beforeTextChanged:LCf/r;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -76,7 +76,7 @@
 .method public beforeTextChanged(Ljava/lang/CharSequence;III)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/core/widget/TextViewKt$doBeforeTextChanged$$inlined$addTextChangedListener$default$1;->$beforeTextChanged:Lzf/r;
+    iget-object p0, p0, Landroidx/core/widget/TextViewKt$doBeforeTextChanged$$inlined$addTextChangedListener$default$1;->$beforeTextChanged:LCf/r;
 
     invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -90,7 +90,7 @@
 
     move-result-object p4
 
-    invoke-interface {p0, p1, p2, p3, p4}, Lzf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2, p3, p4}, LCf/r;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

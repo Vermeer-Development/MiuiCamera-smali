@@ -38,24 +38,15 @@
 .field transient elements:[Ljava/lang/Object;
     .annotation build Lcom/google/common/annotations/VisibleForTesting;
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field private transient entries:[I
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field private transient metadata:I
 
 .field private transient size:I
 
 .field private transient table:Ljava/lang/Object;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods
@@ -265,6 +256,9 @@
 
 .method private readObject(Ljava/io/ObjectInputStream;)V
     .locals 3
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;,
@@ -303,11 +297,9 @@
     :cond_1
     new-instance p0, Ljava/io/InvalidObjectException;
 
-    const/16 p1, 0x19
+    const-string p1, "Invalid size: "
 
-    const-string v1, "Invalid size: "
-
-    invoke-static {p1, v0, v1}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -523,6 +515,9 @@
 
 .method private writeObject(Ljava/io/ObjectOutputStream;)V
     .locals 1
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -836,7 +831,7 @@
 
     iput v2, p0, Lcom/google/common/collect/CompactHashSet;->size:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0}, Lcom/google/common/collect/CompactHashSet;->requireElements()[Ljava/lang/Object;
@@ -863,16 +858,11 @@
 
     iput v2, p0, Lcom/google/common/collect/CompactHashSet;->size:I
 
-    :goto_0
     return-void
 .end method
 
 .method public contains(Ljava/lang/Object;)Z
     .locals 7
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-virtual {p0}, Lcom/google/common/collect/CompactHashSet;->needsAllocArrays()Z
 
@@ -1034,9 +1024,6 @@
         }
     .end annotation
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-
     iget-object p0, p0, Lcom/google/common/collect/CompactHashSet;->table:Ljava/lang/Object;
 
     instance-of v0, p0, Ljava/util/Set;
@@ -1064,12 +1051,11 @@
 
     const/4 p0, -0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1082,13 +1068,12 @@
 
     if-ge p1, p0, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, -0x1
+    const/4 p0, -0x1
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public incrementModCount()V
@@ -1169,12 +1154,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1191,12 +1175,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1285,7 +1268,7 @@
 
     invoke-static {v0, v2, p1}, Lcom/google/common/collect/CompactHashing;->tableSet(Ljava/lang/Object;II)V
 
-    goto :goto_1
+    return-void
 
     :cond_0
     :goto_0
@@ -1307,7 +1290,7 @@
 
     aput p0, v1, v3
 
-    goto :goto_1
+    return-void
 
     :cond_1
     move v3, v2
@@ -1319,7 +1302,6 @@
 
     aput v4, v1, p1
 
-    :goto_1
     return-void
 .end method
 
@@ -1334,21 +1316,16 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
 .method public remove(Ljava/lang/Object;)Z
     .locals 9
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 
@@ -1378,7 +1355,7 @@
     :cond_1
     invoke-direct {p0}, Lcom/google/common/collect/CompactHashSet;->hashTableMask()I
 
-    move-result v0
+    move-result v4
 
     invoke-direct {p0}, Lcom/google/common/collect/CompactHashSet;->requireTable()Ljava/lang/Object;
 
@@ -1398,20 +1375,18 @@
 
     move-object v2, p1
 
-    move v4, v0
-
     invoke-static/range {v2 .. v8}, Lcom/google/common/collect/CompactHashing;->remove(Ljava/lang/Object;Ljava/lang/Object;ILjava/lang/Object;[I[Ljava/lang/Object;[Ljava/lang/Object;)I
 
     move-result p1
 
-    const/4 v2, -0x1
+    const/4 v0, -0x1
 
-    if-ne p1, v2, :cond_2
+    if-ne p1, v0, :cond_2
 
     return v1
 
     :cond_2
-    invoke-virtual {p0, p1, v0}, Lcom/google/common/collect/CompactHashSet;->moveLastEntry(II)V
+    invoke-virtual {p0, p1, v4}, Lcom/google/common/collect/CompactHashSet;->moveLastEntry(II)V
 
     iget p1, p0, Lcom/google/common/collect/CompactHashSet;->size:I
 
@@ -1465,12 +1440,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     iget p0, p0, Lcom/google/common/collect/CompactHashSet;->size:I
 
-    :goto_0
     return p0
 .end method
 
@@ -1504,7 +1478,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     invoke-direct {p0}, Lcom/google/common/collect/CompactHashSet;->requireElements()[Ljava/lang/Object;
@@ -1517,7 +1491,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1569,7 +1542,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     .line 10
     :cond_2
@@ -1583,7 +1556,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1596,7 +1568,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     invoke-virtual {p0}, Lcom/google/common/collect/CompactHashSet;->delegateOrNull()Ljava/util/Set;
@@ -1648,5 +1620,6 @@
     invoke-direct {p0, v1, v0, v2, v2}, Lcom/google/common/collect/CompactHashSet;->resizeTable(IIII)I
 
     :cond_3
+    :goto_0
     return-void
 .end method

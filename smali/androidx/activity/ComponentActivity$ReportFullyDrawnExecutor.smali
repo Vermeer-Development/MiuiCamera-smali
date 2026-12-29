@@ -25,7 +25,7 @@
         "Ljava/util/concurrent/Executor;",
         "Landroid/view/View;",
         "view",
-        "Lkf/A;",
+        "Lnf/x;",
         "viewCreated",
         "(Landroid/view/View;)V",
         "activityDestroyed",

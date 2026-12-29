@@ -166,7 +166,7 @@
     invoke-virtual {v2, p2}, Landroid/view/View;->setImportantForAccessibility(I)V
 
     :cond_3
-    iget-object p1, v1, Lmiuix/preference/GalleryPreference;->r:Lsi/d;
+    iget-object p1, v1, Lmiuix/preference/GalleryPreference;->r:Lwi/f;
 
     if-eqz p1, :cond_4
 
@@ -198,7 +198,7 @@
 
     iget-object p2, p0, Lmiuix/preference/GalleryPreference;->g:Landroid/view/LayoutInflater;
 
-    sget v0, LJi/y;->miuix_gallery_preference_viewpager_layout:I
+    sget v0, LNi/y;->miuix_gallery_preference_viewpager_layout:I
 
     const/4 v1, 0x0
 
@@ -210,7 +210,7 @@
 
     invoke-direct {p2, p1}, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;-><init>(Landroid/view/View;)V
 
-    sget v0, LJi/x;->miuix_gallery_preference_internal_title:I
+    sget v0, LNi/x;->miuix_gallery_preference_internal_title:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -220,7 +220,7 @@
 
     iput-object v0, p2, Lmiuix/preference/GalleryPreference$f;->a:Landroid/widget/TextView;
 
-    sget v1, LJi/x;->miuix_gallery_preference_internal_summary:I
+    sget v1, LNi/x;->miuix_gallery_preference_internal_summary:I
 
     invoke-virtual {p1, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -232,9 +232,9 @@
 
     if-eqz p1, :cond_0
 
-    new-instance v1, LJi/c;
+    new-instance v1, LNi/c;
 
-    invoke-direct {v1, p1}, LJi/c;-><init>(Landroid/widget/TextView;)V
+    invoke-direct {v1, p1}, LNi/c;-><init>(Landroid/widget/TextView;)V
 
     invoke-virtual {p1, v1}, Landroid/view/View;->addOnLayoutChangeListener(Landroid/view/View$OnLayoutChangeListener;)V
 

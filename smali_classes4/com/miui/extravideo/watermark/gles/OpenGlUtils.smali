@@ -48,12 +48,7 @@
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
-    goto :goto_2
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
+    return-void
 
     :catchall_0
     move-exception p0
@@ -76,14 +71,15 @@
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_0
 
-    :goto_1
+    :catch_0
+    move-exception p0
+
     const-string p1, "OpenGlUtils"
 
     const-string v0, "Failed to dump sub jpeg data into a file"
 
     invoke-static {p1, v0, p0}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_2
     return-void
 .end method
 
@@ -96,7 +92,7 @@
 
     invoke-static {v0}, Ljava/nio/ByteBuffer;->allocate(I)Ljava/nio/ByteBuffer;
 
-    move-result-object v0
+    move-result-object v7
 
     const/16 v5, 0x1908
 
@@ -110,20 +106,18 @@
 
     move v4, p3
 
-    move-object v7, v0
-
     invoke-static/range {v1 .. v7}, Landroid/opengl/GLES20;->glReadPixels(IIIIIILjava/nio/Buffer;)V
 
-    if-eqz v0, :cond_0
+    if-eqz v7, :cond_0
 
     sget-object p0, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
 
-    invoke-static {v0, p2, p3, p0, p4}, Lcom/miui/extravideo/watermark/gles/OpenGlUtils;->saveBitmap(Ljava/nio/Buffer;IILandroid/graphics/Bitmap$Config;Ljava/lang/String;)Z
+    invoke-static {v7, v3, v4, p0, p4}, Lcom/miui/extravideo/watermark/gles/OpenGlUtils;->saveBitmap(Ljava/nio/Buffer;IILandroid/graphics/Bitmap$Config;Ljava/lang/String;)Z
 
     :cond_0
-    invoke-virtual {v0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
+    invoke-virtual {v7}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    return-object v0
+    return-object v7
 .end method
 
 .method public static genTexture()I
@@ -306,7 +300,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object v0
 
     :catch_0
     move-exception p0
@@ -317,7 +311,6 @@
 
     invoke-static {p1, v1, p0}, Lcom/android/camera/log/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_0
     return-object v0
 .end method
 
@@ -437,7 +430,7 @@
     .catch Ljava/io/FileNotFoundException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-object v3
 
     :catch_0
     move-exception p0
@@ -670,7 +663,9 @@
 .end method
 
 .method public static loadTexture(Ljava/nio/Buffer;III)I
-    .locals 11
+    .locals 21
+
+    move/from16 v0, p3
 
     const/4 v1, -0x1
 
@@ -681,7 +676,7 @@
     :cond_0
     const/16 v2, 0xde1
 
-    if-ne p3, v1, :cond_1
+    if-ne v0, v1, :cond_1
 
     .line 12
     const-string v0, "OpenGlUtils loadTexture@2"
@@ -717,62 +712,61 @@
     .line 17
     invoke-static {v2, v1, v3}, Landroid/opengl/GLES20;->glTexParameterf(IIF)V
 
-    const/16 v8, 0x1908
+    const/16 v10, 0x1908
 
-    const/16 v9, 0x1401
+    const/16 v11, 0x1401
 
-    const/16 v2, 0xde1
-
-    const/4 v3, 0x0
-
-    const/16 v4, 0x1908
-
-    const/4 v7, 0x0
-
-    move v5, p1
-
-    move v6, p2
-
-    move-object v10, p0
-
-    .line 18
-    invoke-static/range {v2 .. v10}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
-
-    goto :goto_0
-
-    .line 19
-    :cond_1
-    invoke-static {v2, p3}, Landroid/opengl/GLES20;->glBindTexture(II)V
-
-    const/16 v8, 0x1908
-
-    const/16 v9, 0x1401
-
-    const/16 v2, 0xde1
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x0
+    const/16 v4, 0xde1
 
     const/4 v5, 0x0
 
-    move v6, p1
+    const/16 v6, 0x1908
 
-    move v7, p2
+    const/4 v9, 0x0
 
-    move-object v10, p0
+    move-object/from16 v12, p0
+
+    move/from16 v7, p1
+
+    move/from16 v8, p2
+
+    .line 18
+    invoke-static/range {v4 .. v12}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
+
+    return v0
+
+    .line 19
+    :cond_1
+    invoke-static {v2, v0}, Landroid/opengl/GLES20;->glBindTexture(II)V
+
+    const/16 v18, 0x1908
+
+    const/16 v19, 0x1401
+
+    const/16 v12, 0xde1
+
+    const/4 v13, 0x0
+
+    const/4 v14, 0x0
+
+    const/4 v15, 0x0
+
+    move-object/from16 v20, p0
+
+    move/from16 v16, p1
+
+    move/from16 v17, p2
 
     .line 20
-    invoke-static/range {v2 .. v10}, Landroid/opengl/GLES20;->glTexSubImage2D(IIIIIIIILjava/nio/Buffer;)V
+    invoke-static/range {v12 .. v20}, Landroid/opengl/GLES20;->glTexSubImage2D(IIIIIIIILjava/nio/Buffer;)V
 
-    move v0, p3
-
-    :goto_0
     return v0
 .end method
 
 .method public static loadTexture(Ljava/nio/Buffer;IIII)I
-    .locals 11
+    .locals 20
+
+    move/from16 v0, p3
 
     const/4 v1, -0x1
 
@@ -783,7 +777,7 @@
     :cond_0
     const/16 v2, 0xde1
 
-    if-ne p3, v1, :cond_1
+    if-ne v0, v1, :cond_1
 
     .line 21
     const-string v0, "OpenGlUtils loadTexture@3"
@@ -819,57 +813,54 @@
     .line 26
     invoke-static {v2, v1, v3}, Landroid/opengl/GLES20;->glTexParameterf(IIF)V
 
-    const/4 v7, 0x0
+    const/4 v9, 0x0
 
-    const/16 v8, 0x1908
+    const/16 v10, 0x1908
 
-    const/16 v2, 0xde1
-
-    const/4 v3, 0x0
-
-    const/16 v4, 0x1908
-
-    move v5, p1
-
-    move v6, p2
-
-    move v9, p4
-
-    move-object v10, p0
-
-    .line 27
-    invoke-static/range {v2 .. v10}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
-
-    goto :goto_0
-
-    .line 28
-    :cond_1
-    invoke-static {v2, p3}, Landroid/opengl/GLES20;->glBindTexture(II)V
+    const/16 v4, 0xde1
 
     const/4 v5, 0x0
 
-    const/16 v8, 0x1908
+    const/16 v6, 0x1908
 
-    const/16 v2, 0xde1
+    move-object/from16 v12, p0
 
-    const/4 v3, 0x0
+    move/from16 v7, p1
 
-    const/4 v4, 0x0
+    move/from16 v8, p2
 
-    move v6, p1
+    move/from16 v11, p4
 
-    move v7, p2
+    .line 27
+    invoke-static/range {v4 .. v12}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
 
-    move v9, p4
+    return v0
 
-    move-object v10, p0
+    .line 28
+    :cond_1
+    invoke-static {v2, v0}, Landroid/opengl/GLES20;->glBindTexture(II)V
+
+    const/4 v14, 0x0
+
+    const/16 v17, 0x1908
+
+    const/16 v11, 0xde1
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    move-object/from16 v19, p0
+
+    move/from16 v15, p1
+
+    move/from16 v16, p2
+
+    move/from16 v18, p4
 
     .line 29
-    invoke-static/range {v2 .. v10}, Landroid/opengl/GLES20;->glTexSubImage2D(IIIIIIIILjava/nio/Buffer;)V
+    invoke-static/range {v11 .. v19}, Landroid/opengl/GLES20;->glTexSubImage2D(IIIIIIIILjava/nio/Buffer;)V
 
-    move v0, p3
-
-    :goto_0
     return v0
 .end method
 
@@ -1366,11 +1357,11 @@
 
     const/4 v6, 0x0
 
+    move-object v9, p1
+
     move v4, p2
 
     move v5, p3
-
-    move-object v9, p1
 
     invoke-static/range {v1 .. v9}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
 

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/animation/AnimatorKt;->addPauseListener(Landroid/animation/Animator;Lzf/l;Lzf/l;)Landroid/animation/Animator$AnimatorPauseListener;
+    value = Landroidx/core/animation/AnimatorKt;->addPauseListener(Landroid/animation/Animator;LCf/l;LCf/l;)Landroid/animation/Animator$AnimatorPauseListener;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -25,7 +25,7 @@
         "Landroid/animation/Animator$AnimatorPauseListener;",
         "Landroid/animation/Animator;",
         "animator",
-        "Lkf/A;",
+        "Lnf/x;",
         "onAnimationPause",
         "(Landroid/animation/Animator;)V",
         "onAnimationResume",
@@ -42,23 +42,23 @@
 
 
 # instance fields
-.field final synthetic $onPause:Lzf/l;
+.field final synthetic $onPause:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroid/animation/Animator;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
 .end field
 
-.field final synthetic $onResume:Lzf/l;
+.field final synthetic $onResume:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "Landroid/animation/Animator;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -66,27 +66,27 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/l;Lzf/l;)V
+.method public constructor <init>(LCf/l;LCf/l;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/animation/Animator;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/animation/Animator;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Landroidx/core/animation/AnimatorKt$addPauseListener$listener$1;->$onPause:Lzf/l;
+    iput-object p1, p0, Landroidx/core/animation/AnimatorKt$addPauseListener$listener$1;->$onPause:LCf/l;
 
-    iput-object p2, p0, Landroidx/core/animation/AnimatorKt$addPauseListener$listener$1;->$onResume:Lzf/l;
+    iput-object p2, p0, Landroidx/core/animation/AnimatorKt$addPauseListener$listener$1;->$onResume:LCf/l;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -98,9 +98,9 @@
 .method public onAnimationPause(Landroid/animation/Animator;)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/core/animation/AnimatorKt$addPauseListener$listener$1;->$onPause:Lzf/l;
+    iget-object p0, p0, Landroidx/core/animation/AnimatorKt$addPauseListener$listener$1;->$onPause:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -108,9 +108,9 @@
 .method public onAnimationResume(Landroid/animation/Animator;)V
     .locals 0
 
-    iget-object p0, p0, Landroidx/core/animation/AnimatorKt$addPauseListener$listener$1;->$onResume:Lzf/l;
+    iget-object p0, p0, Landroidx/core/animation/AnimatorKt$addPauseListener$listener$1;->$onResume:LCf/l;
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

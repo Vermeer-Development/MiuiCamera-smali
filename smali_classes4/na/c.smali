@@ -1,36 +1,44 @@
-.class public final synthetic Lna/c;
+.class public final Lna/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/concurrent/Callable;
+.implements Loa/b;
 
 
 # instance fields
-.field public final synthetic a:Loa/f;
+.field public final a:Lcom/android/camera/module/p;
 
 
 # direct methods
-.method public synthetic constructor <init>(Loa/f;)V
+.method public constructor <init>(Lcom/android/camera/module/p;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lna/c;->a:Loa/f;
+    iput-object p1, p0, Lna/c;->a:Lcom/android/camera/module/p;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final call()Ljava/lang/Object;
-    .locals 0
+.method public final a(Loa/f;)Loa/a;
+    .locals 2
 
-    iget-object p0, p0, Lna/c;->a:Loa/f;
+    const-string v0, "decoderParams"
 
-    invoke-virtual {p0}, Loa/f;->a()Loa/b;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-result-object p0
+    new-instance v0, Lna/b;
 
-    return-object p0
+    new-instance v1, Lna/d;
+
+    iget-object p0, p0, Lna/c;->a:Lcom/android/camera/module/p;
+
+    invoke-direct {v1, p0, p1}, Lna/d;-><init>(Lcom/android/camera/module/p;Loa/f;)V
+
+    invoke-direct {v0, v1}, Lna/b;-><init>(Lna/d;)V
+
+    return-object v0
 .end method

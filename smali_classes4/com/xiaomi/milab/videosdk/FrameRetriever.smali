@@ -101,7 +101,7 @@
 
     move-result-object v2
 
-    iget v5, p0, Lcom/xiaomi/milab/videosdk/FrameRetriever;->mWidth:I
+    iget v4, p0, Lcom/xiaomi/milab/videosdk/FrameRetriever;->mWidth:I
 
     iget v6, p0, Lcom/xiaomi/milab/videosdk/FrameRetriever;->mHeight:I
 
@@ -109,7 +109,7 @@
 
     const/4 v3, 0x0
 
-    move v4, v5
+    move v5, v4
 
     invoke-static/range {v2 .. v7}, Landroid/graphics/Bitmap;->createBitmap([IIIIILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
 

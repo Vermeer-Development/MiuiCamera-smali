@@ -4,5 +4,5 @@
 
 
 # annotations
-.annotation runtime Ljavax/annotation/ParametersAreNonnullByDefault;
+.annotation runtime Lcom/google/errorprone/annotations/CheckReturnValue;
 .end annotation

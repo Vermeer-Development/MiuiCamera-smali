@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final a:LQ0/e;
+.field public final a:LS0/e;
 
 .field public final b:[F
 
-.field public final c:LQ0/l;
+.field public final c:LS0/l;
 
-.field public final d:Lp6/h;
+.field public final d:Lr6/h;
 
 .field public final e:Landroid/os/Handler;
 
@@ -39,13 +39,13 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->f:Lcom/android/camera/fragment/FragmentWideSelfie;
 
-    new-instance p1, LQ0/e;
+    new-instance p1, LS0/e;
 
     const/4 v0, 0x0
 
-    invoke-direct {p1, v0}, LQ0/e;-><init>(I)V
+    invoke-direct {p1, v0}, LS0/e;-><init>(I)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->a:LQ0/e;
+    iput-object p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->a:LS0/e;
 
     const/16 p1, 0x10
 
@@ -53,13 +53,13 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->b:[F
 
-    new-instance p1, LQ0/l;
+    new-instance p1, LS0/l;
 
-    invoke-direct {p1}, LQ0/l;-><init>()V
+    invoke-direct {p1}, LS0/l;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->c:LQ0/l;
+    iput-object p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->c:LS0/l;
 
-    new-instance p1, Lp6/h;
+    new-instance p1, Lr6/h;
 
     invoke-static {}, Lcom/android/camera/data/data/s;->x()I
 
@@ -67,9 +67,9 @@
 
     const/high16 v1, 0x40c00000    # 6.0f
 
-    invoke-direct {p1, v1, v0}, Lp6/h;-><init>(FI)V
+    invoke-direct {p1, v1, v0}, Lr6/h;-><init>(FI)V
 
-    iput-object p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->d:Lp6/h;
+    iput-object p1, p0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->d:Lr6/h;
 
     new-instance p1, Landroid/os/Handler;
 
@@ -103,7 +103,7 @@
 
     iget-object v0, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->f:Lcom/android/camera/fragment/FragmentWideSelfie;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->Wc(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->id(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -118,13 +118,13 @@
     :cond_0
     check-cast v1, Lcom/android/camera/ActivityBase;
 
-    iget-object v3, v1, Lcom/android/camera/ActivityBase;->k0:Lo5/f;
+    iget-object v3, v1, Lcom/android/camera/ActivityBase;->j0:Lq5/f;
 
     if-nez v3, :cond_1
 
     iget-object v0, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->f:Lcom/android/camera/fragment/FragmentWideSelfie;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->vd(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->yd(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -137,24 +137,24 @@
     return-void
 
     :cond_1
-    iget-object v4, v3, Lo5/f;->p:LPe/g;
+    iget-object v4, v3, Lq5/f;->p:LRe/h;
 
-    iget-object v4, v4, LPe/g;->p:Ljava/lang/Object;
+    iget-object v4, v4, LRe/h;->p:Ljava/lang/Object;
 
     monitor-enter v4
 
     :try_start_0
-    invoke-virtual {v3}, Lo5/f;->h()Lp6/f;
+    invoke-virtual {v3}, Lq5/f;->h()Lr6/f;
 
     move-result-object v5
 
-    iget-object v3, v3, Lo5/f;->o:Lp6/k;
+    iget-object v3, v3, Lq5/f;->o:Lr6/k;
 
-    invoke-virtual {v1}, Lcom/android/camera/ActivityBase;->getSurfaceTexture()Lcf/a;
+    invoke-virtual {v1}, Lcom/android/camera/ActivityBase;->getSurfaceTexture()Lff/a;
 
     move-result-object v6
 
-    invoke-virtual {v6}, Lcf/a;->e()Z
+    invoke-virtual {v6}, Lff/a;->d()Z
 
     move-result v6
 
@@ -165,15 +165,15 @@
     goto/16 :goto_0
 
     :cond_2
-    invoke-static {}, Lp6/g;->b()V
+    invoke-static {}, Lr6/g;->a()V
 
-    iget v6, v3, Lp6/a;->i:I
+    iget v6, v3, Lr6/a;->i:I
 
-    iget v7, v3, Lp6/a;->j:I
+    iget v7, v3, Lr6/a;->j:I
 
-    iget-object v8, v3, Lp6/a;->c:LP0/f;
+    iget-object v8, v3, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {v8}, LP0/f;->d()V
+    invoke-virtual {v8}, LR0/g;->d()V
 
     iget-object v8, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->f:Lcom/android/camera/fragment/FragmentWideSelfie;
 
@@ -191,15 +191,15 @@
 
     move-result v9
 
-    invoke-virtual {v3, v8, v9}, Lp6/a;->g(II)V
+    invoke-virtual {v3, v8, v9}, Lr6/a;->g(II)V
 
-    invoke-virtual {v1}, Lcom/android/camera/ActivityBase;->getSurfaceTexture()Lcf/a;
+    invoke-virtual {v1}, Lcom/android/camera/ActivityBase;->getSurfaceTexture()Lff/a;
 
     move-result-object v1
 
     iget-object v10, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->b:[F
 
-    invoke-virtual {v1, v10}, Lcf/a;->b([F)V
+    invoke-virtual {v1, v10}, Lff/a;->b([F)V
 
     iget-object v1, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->f:Lcom/android/camera/fragment/FragmentWideSelfie;
 
@@ -219,11 +219,11 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Ls0/e;->f(Landroid/app/Activity;)I
+    invoke-static {v1}, Lu0/d;->f(Landroid/app/Activity;)I
 
     move-result v1
 
-    invoke-static {v1}, Ls0/e;->k(I)I
+    invoke-static {v1}, Lu0/d;->k(I)I
 
     move-result v1
 
@@ -246,7 +246,7 @@
     invoke-static {v10, v2, v1, v1, v11}, Landroid/opengl/Matrix;->translateM([FIFFF)V
 
     :cond_3
-    iget-object v1, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->a:LQ0/e;
+    iget-object v1, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->a:LS0/e;
 
     iget-object v10, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->b:[F
 
@@ -254,41 +254,41 @@
 
     invoke-direct {v12, v2, v2, v8, v9}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    invoke-virtual {v1, v5, v10, v12}, LQ0/e;->a(Lp6/f;[FLandroid/graphics/Rect;)V
+    invoke-virtual {v1, v5, v10, v12}, LS0/e;->a(Lr6/f;[FLandroid/graphics/Rect;)V
 
-    invoke-virtual {v3, v1}, Lp6/k;->a(LQ0/b;)V
+    invoke-virtual {v3, v1}, Lr6/k;->c(LS0/b;)V
 
-    iget-object v1, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->c:LQ0/l;
+    iget-object v1, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->c:LS0/l;
 
     int-to-float v5, v8
 
     int-to-float v8, v9
 
-    iget-object v9, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->d:Lp6/h;
+    iget-object v9, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->d:Lr6/h;
 
-    iput v11, v1, LQ0/l;->b:F
+    iput v11, v1, LS0/l;->b:F
 
-    iput v11, v1, LQ0/l;->c:F
+    iput v11, v1, LS0/l;->c:F
 
-    iput v5, v1, LQ0/l;->d:F
+    iput v5, v1, LS0/l;->d:F
 
-    iput v8, v1, LQ0/l;->e:F
+    iput v8, v1, LS0/l;->e:F
 
-    iput-object v9, v1, LQ0/l;->f:Lp6/h;
+    iput-object v9, v1, LS0/l;->f:Lr6/h;
 
     const/4 v5, 0x1
 
-    iput v5, v1, LQ0/b;->a:I
+    iput v5, v1, LS0/b;->a:I
 
-    invoke-virtual {v3, v1}, Lp6/k;->a(LQ0/b;)V
+    invoke-virtual {v3, v1}, Lr6/k;->c(LS0/b;)V
 
-    invoke-virtual {v3, v6, v7}, Lp6/a;->g(II)V
+    invoke-virtual {v3, v6, v7}, Lr6/a;->g(II)V
 
-    iget-object v1, v3, Lp6/a;->c:LP0/f;
+    iget-object v1, v3, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {v1}, LP0/f;->c()V
+    invoke-virtual {v1}, LR0/g;->c()V
 
-    invoke-virtual {v3}, Lp6/a;->f()V
+    invoke-virtual {v3}, Lr6/a;->f()V
 
     monitor-exit v4
     :try_end_0
@@ -306,11 +306,11 @@
 
     iget-object v1, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->e:Landroid/os/Handler;
 
-    new-instance v2, LA3/P;
+    new-instance v2, LC/k1;
 
-    const/16 v3, 0xd
+    const/16 v3, 0xc
 
-    invoke-direct {v2, v0, v3}, LA3/P;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v2, v0, v3}, LC/k1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v1, v2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -327,7 +327,7 @@
     :try_start_1
     iget-object v0, v0, Lcom/android/camera/fragment/FragmentWideSelfie$b;->f:Lcom/android/camera/fragment/FragmentWideSelfie;
 
-    invoke-static {v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->Pd(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/android/camera/fragment/FragmentWideSelfie;->Rd(Lcom/android/camera/fragment/FragmentWideSelfie;)Ljava/lang/String;
 
     move-result-object v0
 

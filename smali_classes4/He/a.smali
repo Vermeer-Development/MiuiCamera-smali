@@ -1,424 +1,436 @@
-.class public abstract LHe/a;
+.class public final LHe/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LIe/a$a;
+.implements LHe/c;
+.implements LHe/d;
 
 
-# instance fields
-.field public final a:LIe/a;
+# static fields
+.field public static final a:Ljava/util/regex/Pattern;
 
 
 # direct methods
-.method public constructor <init>()V
+.method static constructor <clinit>()V
     .locals 1
 
-    new-instance v0, LIe/a;
+    const-string v0, ".*\\d+ *- *(\\d+) */ *\\d+"
 
-    invoke-direct {v0}, LIe/a;-><init>()V
+    invoke-static {v0}, Ljava/util/regex/Pattern;->compile(Ljava/lang/String;)Ljava/util/regex/Pattern;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    move-result-object v0
 
-    iput-object v0, p0, LHe/a;->a:LIe/a;
-
-    iput-object p0, v0, LIe/a;->b:LHe/a;
+    sput-object v0, LHe/a;->a:Ljava/util/regex/Pattern;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final f(Lwe/a;IILjava/util/Map;)V
-    .locals 0
-    .param p1    # Lwe/a;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p4    # Ljava/util/Map;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .annotation system Ldalvik/annotation/Signature;
+.method public final a(LEe/f;)Lcom/xiaomi/okdownload/core/connection/a$a;
+    .locals 13
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Throws;
         value = {
-            "(",
-            "Lwe/a;",
-            "II",
-            "Ljava/util/Map<",
-            "Ljava/lang/String;",
-            "Ljava/util/List<",
-            "Ljava/lang/String;",
-            ">;>;)V"
+            Ljava/io/IOException;
         }
     .end annotation
 
-    iget-object p0, p0, LHe/a;->a:LIe/a;
+    const-string p0, "Update store failed!"
 
-    iget-object p2, p0, LIe/a;->a:LIe/b;
+    invoke-virtual {p1}, LEe/f;->c()Lcom/xiaomi/okdownload/core/connection/a$a;
 
-    invoke-virtual {p1}, Lwe/a;->k()Lye/c;
+    move-result-object v0
 
-    invoke-virtual {p2, p1}, LIe/b;->a(Lwe/a;)LIe/b$a;
+    iget-object v1, p1, LEe/f;->d:LEe/d;
 
-    move-result-object p2
+    invoke-virtual {v1}, LEe/d;->c()Z
 
-    check-cast p2, LIe/a$b;
+    move-result v1
 
-    if-nez p2, :cond_0
+    if-nez v1, :cond_7
+
+    iget-object v1, p1, LEe/f;->c:LAe/c;
+
+    iget-object v2, v1, LAe/c;->g:Ljava/util/ArrayList;
+
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    move-result v2
+
+    const/4 v3, 0x1
+
+    if-ne v2, v3, :cond_5
+
+    iget-boolean v2, v1, LAe/c;->i:Z
+
+    if-nez v2, :cond_5
+
+    const-string v2, "Content-Range"
+
+    invoke-interface {v0, v2}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lze/d;->b(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    const-wide/16 v5, 0x0
+
+    const-wide/16 v7, -0x1
+
+    if-nez v4, :cond_1
+
+    sget-object v4, LHe/a;->a:Ljava/util/regex/Pattern;
+
+    invoke-virtual {v4, v2}, Ljava/util/regex/Pattern;->matcher(Ljava/lang/CharSequence;)Ljava/util/regex/Matcher;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/util/regex/Matcher;->find()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_0
+
+    invoke-virtual {v2, v3}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v9
 
     goto :goto_0
 
     :cond_0
-    sget-object p3, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+    move-wide v9, v7
 
-    iget-object p4, p2, LIe/a$b;->c:Ljava/lang/Boolean;
+    :goto_0
+    cmp-long v2, v9, v5
 
-    invoke-virtual {p3, p4}, Ljava/lang/Boolean;->equals(Ljava/lang/Object;)Z
+    if-lez v2, :cond_1
 
-    move-result p4
+    const-wide/16 v7, 0x1
 
-    if-eqz p4, :cond_1
-
-    iget-object p4, p2, LIe/a$b;->d:Ljava/lang/Boolean;
-
-    invoke-virtual {p3, p4}, Ljava/lang/Boolean;->equals(Ljava/lang/Object;)Z
-
-    move-result p3
-
-    if-eqz p3, :cond_1
-
-    sget-object p3, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    iput-object p3, p2, LIe/a$b;->d:Ljava/lang/Boolean;
+    add-long/2addr v7, v9
 
     :cond_1
-    iget-object p0, p0, LIe/a;->b:LHe/a;
+    cmp-long v2, v7, v5
 
-    if-eqz p0, :cond_2
+    if-gez v2, :cond_2
 
-    iget-object p2, p2, LIe/a$b;->e:Ljava/util/concurrent/atomic/AtomicLong;
+    const-string v2, "Content-Length"
 
-    invoke-virtual {p2}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
+    invoke-interface {v0, v2}, Lcom/xiaomi/okdownload/core/connection/a$a;->f(Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-interface {p0, p1}, LIe/a$a;->e(Lwe/a;)V
+    move-result-object v2
+
+    invoke-static {v2}, Lze/d;->b(Ljava/lang/CharSequence;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_2
+
+    invoke-static {v2}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    move-result-wide v7
 
     :cond_2
-    :goto_0
-    return-void
-.end method
+    invoke-virtual {v1}, LAe/c;->d()J
 
-.method public final g(Lwe/a;Lye/c;Lze/b;)V
-    .locals 0
-    .param p1    # Lwe/a;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p2    # Lye/c;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p3    # Lze/b;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
+    move-result-wide v9
 
-    iget-object p0, p0, LHe/a;->a:LIe/a;
+    cmp-long v2, v7, v5
 
-    iget-object p3, p0, LIe/a;->a:LIe/b;
+    if-lez v2, :cond_5
 
-    invoke-virtual {p3, p1}, LIe/b;->a(Lwe/a;)LIe/b$a;
+    cmp-long v2, v7, v9
 
-    move-result-object p3
+    if-eqz v2, :cond_5
 
-    check-cast p3, LIe/a$b;
+    const/4 v2, 0x0
 
-    if-nez p3, :cond_0
+    invoke-virtual {v1, v2}, LAe/c;->b(I)LAe/a;
 
-    goto :goto_0
+    move-result-object v4
 
-    :cond_0
-    invoke-virtual {p3, p2}, LIe/a$b;->a(Lye/c;)V
+    iget-object v9, v4, LAe/a;->c:Ljava/util/concurrent/atomic/AtomicLong;
 
-    iget-object p2, p3, LIe/a$b;->b:Ljava/lang/Boolean;
+    invoke-virtual {v9}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
 
-    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
+    move-result-wide v9
 
-    move-result p2
+    iget-wide v11, v4, LAe/a;->a:J
 
-    if-eqz p2, :cond_1
+    add-long/2addr v9, v11
 
-    iget-object p0, p0, LIe/a;->b:LHe/a;
+    cmp-long v4, v9, v5
 
-    if-eqz p0, :cond_1
-
-    invoke-interface {p0, p1}, LIe/a$a;->a(Lwe/a;)V
-
-    :cond_1
-    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    iput-object p0, p3, LIe/a$b;->b:Ljava/lang/Boolean;
-
-    sget-object p1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    iput-object p1, p3, LIe/a$b;->c:Ljava/lang/Boolean;
-
-    iput-object p0, p3, LIe/a$b;->d:Ljava/lang/Boolean;
-
-    :goto_0
-    return-void
-.end method
-
-.method public final h(Lwe/a;Lye/c;)V
-    .locals 0
-    .param p1    # Lwe/a;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p2    # Lye/c;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-
-    iget-object p0, p0, LHe/a;->a:LIe/a;
-
-    iget-object p0, p0, LIe/a;->a:LIe/b;
-
-    invoke-virtual {p0, p1}, LIe/b;->a(Lwe/a;)LIe/b$a;
-
-    move-result-object p0
-
-    check-cast p0, LIe/a$b;
-
-    if-nez p0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {p0, p2}, LIe/a$b;->a(Lye/c;)V
-
-    sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    iput-object p1, p0, LIe/a$b;->b:Ljava/lang/Boolean;
-
-    iput-object p1, p0, LIe/a$b;->c:Ljava/lang/Boolean;
-
-    iput-object p1, p0, LIe/a$b;->d:Ljava/lang/Boolean;
-
-    :goto_0
-    return-void
-.end method
-
-.method public final i(Lwe/a;IJ)V
-    .locals 0
-    .param p1    # Lwe/a;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-
-    iget-object p0, p0, LHe/a;->a:LIe/a;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-virtual {p1}, Lwe/a;->k()Lye/c;
-
-    iget-object p2, p0, LIe/a;->a:LIe/b;
-
-    invoke-virtual {p2, p1}, LIe/b;->a(Lwe/a;)LIe/b$a;
-
-    move-result-object p2
-
-    check-cast p2, LIe/a$b;
-
-    if-nez p2, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    iget-object p2, p2, LIe/a$b;->e:Ljava/util/concurrent/atomic/AtomicLong;
-
-    invoke-virtual {p2, p3, p4}, Ljava/util/concurrent/atomic/AtomicLong;->addAndGet(J)J
-
-    iget-object p0, p0, LIe/a;->b:LHe/a;
-
-    if-eqz p0, :cond_1
-
-    invoke-virtual {p2}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
-
-    move-result-wide p2
-
-    invoke-interface {p0, p1, p2, p3}, LIe/a$a;->d(Lwe/a;J)V
-
-    :cond_1
-    :goto_0
-    return-void
-.end method
-
-.method public final j(Lwe/a;Lze/a;Ljava/io/IOException;)V
-    .locals 5
-    .param p1    # Lwe/a;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p2    # Lze/a;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
-    .param p3    # Ljava/io/IOException;
-        .annotation build Landroidx/annotation/Nullable;
-        .end annotation
-    .end param
-
-    iget-object p0, p0, LHe/a;->a:LIe/a;
-
-    iget-object v0, p0, LIe/a;->a:LIe/b;
-
-    invoke-virtual {p1}, Lwe/a;->k()Lye/c;
-
-    move-result-object v1
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    iget v2, p1, Lwe/a;->b:I
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v3, v0, LIe/b;->a:LIe/a$b;
-
-    if-eqz v3, :cond_0
-
-    iget-object v3, v0, LIe/b;->a:LIe/a$b;
-
-    iget v3, v3, LIe/a$b;->a:I
-
-    if-ne v3, v2, :cond_0
-
-    iget-object v3, v0, LIe/b;->a:LIe/a$b;
-
-    const/4 v4, 0x0
-
-    iput-object v4, v0, LIe/b;->a:LIe/a$b;
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
+    if-eqz v4, :cond_3
 
     goto :goto_1
 
-    :cond_0
-    iget-object v3, v0, LIe/b;->b:Landroid/util/SparseArray;
-
-    invoke-virtual {v3, v2}, Landroid/util/SparseArray;->get(I)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, LIe/b$a;
-
-    iget-object v4, v0, LIe/b;->b:Landroid/util/SparseArray;
-
-    invoke-virtual {v4, v2}, Landroid/util/SparseArray;->remove(I)V
-
-    :goto_0
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    if-nez v3, :cond_1
-
-    iget-object v0, v0, LIe/b;->c:LIe/a;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    new-instance v3, LIe/a$b;
-
-    invoke-direct {v3, v2}, LIe/a$b;-><init>(I)V
-
-    if-eqz v1, :cond_1
-
-    invoke-virtual {v3, v1}, LIe/a$b;->a(Lye/c;)V
-
-    :cond_1
-    check-cast v3, LIe/a$b;
-
-    iget-object p0, p0, LIe/a;->b:LHe/a;
-
-    if-eqz p0, :cond_2
-
-    invoke-interface {p0, p1, p2, p3}, LIe/a$a;->c(Lwe/a;Lze/a;Ljava/io/IOException;)V
-
-    :cond_2
-    return-void
+    :cond_3
+    move v3, v2
 
     :goto_1
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    new-instance v2, LAe/a;
+
+    invoke-direct {v2, v5, v6, v7, v8}, LAe/a;-><init>(JJ)V
+
+    iget-object v4, v1, LAe/c;->g:Ljava/util/ArrayList;
+
+    invoke-virtual {v4}, Ljava/util/ArrayList;->clear()V
+
+    invoke-virtual {v4, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    if-nez v3, :cond_4
+
+    invoke-static {}, Lye/b;->a()Lye/b;
+
+    move-result-object v2
+
+    iget-object v2, v2, Lye/b;->b:LDe/b;
+
+    iget-object v2, v2, LDe/b;->a:LDe/b$a;
+
+    sget-object v3, LBe/b;->h:LBe/b;
+
+    iget-object v4, p1, LEe/f;->b:Lye/a;
+
+    invoke-virtual {v2, v4, v1, v3}, LDe/b$a;->c(Lye/a;LAe/c;LBe/b;)V
+
+    goto :goto_2
+
+    :cond_4
+    new-instance p0, LFe/f;
+
+    const-string p1, "Discard breakpoint because of on this special case, we have to download from beginning"
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_5
+    :goto_2
+    iget-object p1, p1, LEe/f;->n:LAe/g;
+
+    :try_start_0
+    invoke-interface {p1, v1}, LAe/g;->e(LAe/c;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_6
+
+    return-object v0
+
+    :cond_6
+    new-instance p1, Ljava/io/IOException;
+
+    invoke-direct {p1, p0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    move-exception p1
+
+    new-instance v0, Ljava/io/IOException;
+
+    invoke-direct {v0, p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    throw v0
+
+    :cond_7
+    sget-object p0, LFe/c;->a:LFe/c$a;
 
     throw p0
 .end method
 
-.method public final k(Lwe/a;)V
-    .locals 4
-    .param p1    # Lwe/a;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
+.method public final b(LEe/f;)J
+    .locals 12
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
 
-    iget-object p0, p0, LHe/a;->a:LIe/a;
+    iget-wide v0, p1, LEe/f;->i:J
 
-    iget-object v0, p0, LIe/a;->a:LIe/b;
+    iget p0, p1, LEe/f;->a:I
 
-    iget-object v1, v0, LIe/b;->c:LIe/a;
+    const-wide/16 v2, -0x1
 
-    iget v2, p1, Lwe/a;->b:I
+    cmp-long v4, v0, v2
 
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const/4 v5, 0x1
 
-    new-instance v1, LIe/a$b;
+    if-eqz v4, :cond_0
 
-    invoke-direct {v1, v2}, LIe/a$b;-><init>(I)V
-
-    monitor-enter v0
-
-    :try_start_0
-    iget-object v2, v0, LIe/b;->a:LIe/a$b;
-
-    if-nez v2, :cond_0
-
-    iput-object v1, v0, LIe/b;->a:LIe/a$b;
+    move v4, v5
 
     goto :goto_0
 
     :cond_0
-    iget-object v2, v0, LIe/b;->b:Landroid/util/SparseArray;
-
-    iget v3, p1, Lwe/a;->b:I
-
-    invoke-virtual {v2, v3, v1}, Landroid/util/SparseArray;->put(ILjava/lang/Object;)V
+    const/4 v4, 0x0
 
     :goto_0
-    monitor-exit v0
+    iget-object v6, p1, LEe/f;->d:LEe/d;
+
+    invoke-virtual {v6}, LEe/d;->b()LGe/f;
+
+    move-result-object v6
+
+    const-wide/16 v7, 0x0
+
+    :goto_1
+    :try_start_0
+    iget v9, p1, LEe/f;->h:I
+
+    iget-object v10, p1, LEe/f;->f:Ljava/util/ArrayList;
+
+    invoke-virtual {v10}, Ljava/util/ArrayList;->size()I
+
+    move-result v10
+
+    if-ne v9, v10, :cond_1
+
+    iget v9, p1, LEe/f;->h:I
+
+    sub-int/2addr v9, v5
+
+    iput v9, p1, LEe/f;->h:I
+
+    :cond_1
+    invoke-virtual {p1}, LEe/f;->d()J
+
+    move-result-wide v9
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    iget-object p0, p0, LIe/a;->b:LHe/a;
+    cmp-long v11, v9, v2
 
-    if-eqz p0, :cond_1
+    if-nez v11, :cond_6
 
-    invoke-interface {p0, p1}, LIe/a$a;->b(Lwe/a;)V
+    invoke-virtual {p1}, LEe/f;->a()V
 
-    :cond_1
-    return-void
+    iget-object p1, p1, LEe/f;->d:LEe/d;
 
-    :catchall_0
-    move-exception p0
+    iget-boolean p1, p1, LEe/d;->d:Z
 
-    :try_start_1
-    monitor-exit v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    if-nez p1, :cond_2
+
+    invoke-virtual {v6, p0}, LGe/f;->b(I)V
+
+    :cond_2
+    if-eqz v4, :cond_5
+
+    iget-object p1, v6, LGe/f;->i:LAe/c;
+
+    invoke-virtual {p1, p0}, LAe/c;->b(I)LAe/a;
+
+    move-result-object p1
+
+    iget-object v2, p1, LAe/a;->c:Ljava/util/concurrent/atomic/AtomicLong;
+
+    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
+
+    move-result-wide v2
+
+    iget-wide v4, p1, LAe/a;->b:J
+
+    cmp-long v2, v2, v4
+
+    if-nez v2, :cond_4
+
+    cmp-long p0, v7, v0
+
+    if-nez p0, :cond_3
+
+    goto :goto_2
+
+    :cond_3
+    new-instance p0, Ljava/io/IOException;
+
+    const-string p1, "Fetch-length isn\'t equal to the response content-length, "
+
+    const-string v2, "!= "
+
+    invoke-static {v7, v8, p1, v2}, LC/F;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v0, v1}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
     throw p0
+
+    :cond_4
+    new-instance v0, Ljava/io/IOException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "The current offset on block-info isn\'t update correct, "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p1, p1, LAe/a;->c:Ljava/util/concurrent/atomic/AtomicLong;
+
+    invoke-virtual {p1}, Ljava/util/concurrent/atomic/AtomicLong;->get()J
+
+    move-result-wide v2
+
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, " != "
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p1, " on "
+
+    invoke-static {v1, p1, p0}, LA2/l;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_5
+    :goto_2
+    return-wide v7
+
+    :cond_6
+    add-long/2addr v7, v9
+
+    goto :goto_1
+
+    :catchall_0
+    move-exception v0
+
+    invoke-virtual {p1}, LEe/f;->a()V
+
+    iget-object p1, p1, LEe/f;->d:LEe/d;
+
+    iget-boolean p1, p1, LEe/d;->d:Z
+
+    if-nez p1, :cond_7
+
+    invoke-virtual {v6, p0}, LGe/f;->b(I)V
+
+    :cond_7
+    throw v0
 .end method

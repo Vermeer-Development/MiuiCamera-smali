@@ -23,7 +23,7 @@
         "",
         "",
         "tables",
-        "Lkf/A;",
+        "Lnf/x;",
         "onInvalidated",
         "(Ljava/util/Set;)V",
         "room-ktx_release"
@@ -39,11 +39,11 @@
 
 
 # instance fields
-.field final synthetic $observerChannel:LUg/j;
+.field final synthetic $observerChannel:LXg/h;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LUg/j<",
-            "Lkf/A;",
+            "LXg/h<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -51,19 +51,19 @@
 
 
 # direct methods
-.method public constructor <init>([Ljava/lang/String;LUg/j;)V
+.method public constructor <init>([Ljava/lang/String;LXg/h;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "([",
             "Ljava/lang/String;",
-            "LUg/j<",
-            "Lkf/A;",
+            "LXg/h<",
+            "Lnf/x;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p2, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1$observer$1;->$observerChannel:LUg/j;
+    iput-object p2, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1$observer$1;->$observerChannel:LXg/h;
 
     invoke-direct {p0, p1}, Landroidx/room/InvalidationTracker$Observer;-><init>([Ljava/lang/String;)V
 
@@ -83,11 +83,11 @@
         }
     .end annotation
 
-    iget-object p0, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1$observer$1;->$observerChannel:LUg/j;
+    iget-object p0, p0, Landroidx/room/CoroutinesRoom$Companion$createFlow$1$1$observer$1;->$observerChannel:LXg/h;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
-    invoke-interface {p0, p1}, LUg/A;->u(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LXg/y;->p(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

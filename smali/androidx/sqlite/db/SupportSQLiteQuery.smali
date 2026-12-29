@@ -13,7 +13,7 @@
         "",
         "Landroidx/sqlite/db/SupportSQLiteProgram;",
         "statement",
-        "Lkf/A;",
+        "Lnf/x;",
         "bindTo",
         "(Landroidx/sqlite/db/SupportSQLiteProgram;)V",
         "",

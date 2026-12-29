@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LVg/e;
+.implements LYg/f;
 
 
 # annotations
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LVg/e<",
+        "LYg/f<",
         "Landroidx/window/layout/FoldingFeature;",
         ">;"
     }
@@ -31,12 +31,12 @@
     }
     d2 = {
         "kotlinx/coroutines/flow/internal/SafeCollector_commonKt$unsafeFlow$1",
-        "LVg/e;",
-        "LVg/f;",
+        "LYg/f;",
+        "LYg/g;",
         "collector",
-        "Lkf/A;",
+        "Lnf/x;",
         "collect",
-        "(LVg/f;Lof/e;)Ljava/lang/Object;",
+        "(LYg/g;Lrf/e;)Ljava/lang/Object;",
         "kotlinx-coroutines-core"
     }
     k = 0x1
@@ -50,16 +50,16 @@
 
 
 # instance fields
-.field final synthetic $this_unsafeTransform$inlined:LVg/e;
+.field final synthetic $this_unsafeTransform$inlined:LYg/f;
 
 .field final synthetic this$0:Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;
 
 
 # direct methods
-.method public constructor <init>(LVg/e;Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;)V
+.method public constructor <init>(LYg/f;Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1$invokeSuspend$$inlined$mapNotNull$1;->$this_unsafeTransform$inlined:LVg/e;
+    iput-object p1, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1$invokeSuspend$$inlined$mapNotNull$1;->$this_unsafeTransform$inlined:LYg/f;
 
     iput-object p2, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1$invokeSuspend$$inlined$mapNotNull$1;->this$0:Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;
 
@@ -70,29 +70,29 @@
 
 
 # virtual methods
-.method public collect(LVg/f;Lof/e;)Ljava/lang/Object;
+.method public collect(LYg/g;Lrf/e;)Ljava/lang/Object;
     .locals 2
 
-    iget-object v0, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1$invokeSuspend$$inlined$mapNotNull$1;->$this_unsafeTransform$inlined:LVg/e;
+    iget-object v0, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1$invokeSuspend$$inlined$mapNotNull$1;->$this_unsafeTransform$inlined:LYg/f;
 
     new-instance v1, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1$invokeSuspend$$inlined$mapNotNull$1$2;
 
     iget-object p0, p0, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1$invokeSuspend$$inlined$mapNotNull$1;->this$0:Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;
 
-    invoke-direct {v1, p1, p0}, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1$invokeSuspend$$inlined$mapNotNull$1$2;-><init>(LVg/f;Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;)V
+    invoke-direct {v1, p1, p0}, Landroidx/slidingpanelayout/widget/FoldingFeatureObserver$registerLayoutStateChangeCallback$1$invokeSuspend$$inlined$mapNotNull$1$2;-><init>(LYg/g;Landroidx/slidingpanelayout/widget/FoldingFeatureObserver;)V
 
-    invoke-interface {v0, v1, p2}, LVg/e;->collect(LVg/f;Lof/e;)Ljava/lang/Object;
+    invoke-interface {v0, v1, p2}, LYg/f;->collect(LYg/g;Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    sget-object p1, Lpf/a;->a:Lpf/a;
+    sget-object p1, Lsf/a;->a:Lsf/a;
 
     if-ne p0, p1, :cond_0
 
     return-object p0
 
     :cond_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method

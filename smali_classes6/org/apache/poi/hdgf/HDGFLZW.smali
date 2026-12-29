@@ -27,12 +27,11 @@
 
     sub-int/2addr p1, p0
 
-    goto :goto_0
+    return p1
 
     :cond_0
     add-int/lit8 p1, p1, 0x12
 
-    :goto_0
     return p1
 .end method
 

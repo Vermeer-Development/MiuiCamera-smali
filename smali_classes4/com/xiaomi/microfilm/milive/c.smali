@@ -231,121 +231,7 @@
     return-void
 .end method
 
-.method public final b(Lp4/a;)V
-    .locals 4
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "startCompose videoFile = "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v1, ", state = "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget v1, p0, Lcom/xiaomi/microfilm/milive/c;->n:I
-
-    invoke-static {v1}, Lcom/xiaomi/microfilm/milive/c;->l(I)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    iget-object v3, p0, Lcom/xiaomi/microfilm/milive/c;->a:Ljava/lang/String;
-
-    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget v0, p0, Lcom/xiaomi/microfilm/milive/c;->n:I
-
-    const/4 v2, 0x1
-
-    if-eq v0, v2, :cond_0
-
-    iget v0, p0, Lcom/xiaomi/microfilm/milive/c;->m:I
-
-    const/4 v2, 0x4
-
-    if-eq v0, v2, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-virtual {p0}, Lcom/xiaomi/microfilm/milive/c;->o()V
-
-    const/4 v0, 0x2
-
-    invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/milive/c;->q(I)V
-
-    invoke-virtual {p1}, Lp4/a;->e()Landroid/os/ParcelFileDescriptor;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/xiaomi/microfilm/milive/c;->e:Landroid/os/ParcelFileDescriptor;
-
-    const-string p1, "startCompose E "
-
-    new-array v0, v1, [Ljava/lang/Object;
-
-    invoke-static {v3, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object p1, p0, Lcom/xiaomi/microfilm/milive/c;->e:Landroid/os/ParcelFileDescriptor;
-
-    if-eqz p1, :cond_1
-
-    invoke-virtual {p1}, Landroid/os/ParcelFileDescriptor;->getFileDescriptor()Ljava/io/FileDescriptor;
-
-    move-result-object p1
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v2, "fileDescriptor.valid = "
-
-    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p1}, Ljava/io/FileDescriptor;->valid()Z
-
-    move-result v2
-
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    new-array v2, v1, [Ljava/lang/Object;
-
-    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/milive/c;->c:Lcom/xiaomi/recordmediaprocess/MediaComposeFile;
-
-    invoke-virtual {v0, p1}, Lcom/xiaomi/recordmediaprocess/MediaComposeFile;->SetComposeFileFd(Ljava/io/FileDescriptor;)V
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/milive/c;->c:Lcom/xiaomi/recordmediaprocess/MediaComposeFile;
-
-    invoke-virtual {p0}, Lcom/xiaomi/recordmediaprocess/MediaComposeFile;->BeginCompose()V
-
-    :cond_1
-    const-string p0, "startCompose X"
-
-    new-array p1, v1, [Ljava/lang/Object;
-
-    invoke-static {v3, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public final c(Lcom/xiaomi/microfilm/milive/FragmentLiveReview$b;)V
+.method public final b(Lcom/xiaomi/microfilm/milive/FragmentLiveReview$b;)V
     .locals 0
 
     iput-object p1, p0, Lcom/xiaomi/microfilm/milive/c;->f:Lcom/xiaomi/microfilm/milive/FragmentLiveReview$b;
@@ -353,7 +239,7 @@
     return-void
 .end method
 
-.method public final d()V
+.method public final c()V
     .locals 2
 
     iget v0, p0, Lcom/xiaomi/microfilm/milive/c;->m:I
@@ -374,7 +260,7 @@
     return-void
 .end method
 
-.method public final e(Ljava/lang/String;)V
+.method public final d(Ljava/lang/String;)V
     .locals 4
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -383,7 +269,7 @@
 
     const-string v1, ", state = "
 
-    invoke-static {v0, p1, v1}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p1, v1}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -451,7 +337,7 @@
     return-void
 .end method
 
-.method public final f()V
+.method public final e()V
     .locals 3
 
     iget v0, p0, Lcom/xiaomi/microfilm/milive/c;->m:I
@@ -498,7 +384,7 @@
     return-void
 .end method
 
-.method public final h(Landroid/graphics/SurfaceTexture;)V
+.method public final g(Landroid/graphics/SurfaceTexture;)V
     .locals 7
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -577,19 +463,19 @@
 
     invoke-virtual {v5, v2}, Lcom/xiaomi/recordmediaprocess/EffectMediaPlayer;->SetPlayLoop(Z)V
 
-    invoke-static {}, Ls0/e;->z()Z
+    invoke-static {}, Lu0/d;->z()Z
 
     move-result v5
 
     if-eqz v5, :cond_0
 
-    sget-boolean v5, LG7/b;->i:Z
+    sget-boolean v5, LI7/c;->i:Z
 
-    sget-object v5, LG7/b$b;->a:LG7/b;
+    sget-object v5, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result v5
 
@@ -650,7 +536,7 @@
     return-void
 .end method
 
-.method public final i(IIIILjava/util/ArrayList;Ljava/lang/String;ILandroid/graphics/SurfaceTexture;)V
+.method public final h(IIIILjava/util/ArrayList;Ljava/lang/String;ILandroid/graphics/SurfaceTexture;)V
     .locals 1
 
     const-string p7, "init video size = "
@@ -659,13 +545,13 @@
 
     const-string v0, ", preview size = "
 
-    invoke-static {p1, p2, p7, p8, v0}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p2, p7, p8, v0}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p7
 
     const-string v0, ", data = "
 
-    invoke-static {p7, p3, p8, p4, v0}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {p7, p3, p8, p4, v0}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     invoke-virtual {p5}, Ljava/util/ArrayList;->toArray()[Ljava/lang/Object;
 
@@ -695,17 +581,17 @@
 
     invoke-static {v0, p7, p8}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    sget-boolean p7, Ls0/e;->n:Z
+    sget-boolean p7, Lu0/d;->n:Z
 
     if-eqz p7, :cond_0
 
-    sget-boolean p7, LG7/b;->i:Z
+    sget-boolean p7, LI7/c;->i:Z
 
-    sget-object p7, LG7/b$b;->a:LG7/b;
+    sget-object p7, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {p7}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/b;->R()Z
+    invoke-static {}, LI7/c;->R()Z
 
     move-result p7
 
@@ -756,7 +642,7 @@
     return-void
 .end method
 
-.method public final j()V
+.method public final i()V
     .locals 2
 
     iget v0, p0, Lcom/xiaomi/microfilm/milive/c;->m:I
@@ -774,6 +660,120 @@
     invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/milive/c;->r(I)V
 
     :cond_0
+    return-void
+.end method
+
+.method public final j(Lr4/a;)V
+    .locals 4
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "startCompose videoFile = "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", state = "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, Lcom/xiaomi/microfilm/milive/c;->n:I
+
+    invoke-static {v1}, Lcom/xiaomi/microfilm/milive/c;->l(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    iget-object v3, p0, Lcom/xiaomi/microfilm/milive/c;->a:Ljava/lang/String;
+
+    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget v0, p0, Lcom/xiaomi/microfilm/milive/c;->n:I
+
+    const/4 v2, 0x1
+
+    if-eq v0, v2, :cond_0
+
+    iget v0, p0, Lcom/xiaomi/microfilm/milive/c;->m:I
+
+    const/4 v2, 0x4
+
+    if-eq v0, v2, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/xiaomi/microfilm/milive/c;->o()V
+
+    const/4 v0, 0x2
+
+    invoke-virtual {p0, v0}, Lcom/xiaomi/microfilm/milive/c;->q(I)V
+
+    invoke-virtual {p1}, Lr4/a;->e()Landroid/os/ParcelFileDescriptor;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/xiaomi/microfilm/milive/c;->e:Landroid/os/ParcelFileDescriptor;
+
+    const-string p1, "startCompose E "
+
+    new-array v0, v1, [Ljava/lang/Object;
+
+    invoke-static {v3, p1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lcom/xiaomi/microfilm/milive/c;->e:Landroid/os/ParcelFileDescriptor;
+
+    if-eqz p1, :cond_1
+
+    invoke-virtual {p1}, Landroid/os/ParcelFileDescriptor;->getFileDescriptor()Ljava/io/FileDescriptor;
+
+    move-result-object p1
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v2, "fileDescriptor.valid = "
+
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Ljava/io/FileDescriptor;->valid()Z
+
+    move-result v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-array v2, v1, [Ljava/lang/Object;
+
+    invoke-static {v3, v0, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/milive/c;->c:Lcom/xiaomi/recordmediaprocess/MediaComposeFile;
+
+    invoke-virtual {v0, p1}, Lcom/xiaomi/recordmediaprocess/MediaComposeFile;->SetComposeFileFd(Ljava/io/FileDescriptor;)V
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/milive/c;->c:Lcom/xiaomi/recordmediaprocess/MediaComposeFile;
+
+    invoke-virtual {p0}, Lcom/xiaomi/recordmediaprocess/MediaComposeFile;->BeginCompose()V
+
+    :cond_1
+    const-string p0, "startCompose X"
+
+    new-array p1, v1, [Ljava/lang/Object;
+
+    invoke-static {v3, p0, p1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
     return-void
 .end method
 
@@ -855,9 +855,9 @@
 
     move-result-object v4
 
-    check-cast v4, Ld0/k;
+    check-cast v4, Lf0/k;
 
-    invoke-interface {v4}, Ld0/k;->getPath()Ljava/lang/String;
+    invoke-interface {v4}, Lf0/k;->getPath()Ljava/lang/String;
 
     move-result-object v4
 
@@ -869,9 +869,9 @@
 
     move-result-object v4
 
-    check-cast v4, Ld0/k;
+    check-cast v4, Lf0/k;
 
-    invoke-interface {v4}, Ld0/k;->getSpeed()F
+    invoke-interface {v4}, Lf0/k;->getSpeed()F
 
     move-result v4
 

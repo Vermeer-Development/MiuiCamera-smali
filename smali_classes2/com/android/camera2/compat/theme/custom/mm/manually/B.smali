@@ -3,18 +3,36 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/Function;
+.implements Ljava/util/function/BiConsumer;
+
+
+# instance fields
+.field public final synthetic a:Ljava/util/ArrayList;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/util/ArrayList;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/B;->a:Ljava/util/ArrayList;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
     .locals 0
 
-    check-cast p1, LV3/d0;
+    check-cast p1, Ljava/lang/String;
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspaceDetail;->jj(LV3/d0;)Ljava/lang/Boolean;
+    check-cast p2, Lcom/android/camera/data/data/c;
 
-    move-result-object p0
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/B;->a:Ljava/util/ArrayList;
 
-    return-object p0
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;->Gf(Ljava/util/ArrayList;Ljava/lang/String;Lcom/android/camera/data/data/c;)V
+
+    return-void
 .end method

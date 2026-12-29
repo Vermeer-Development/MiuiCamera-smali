@@ -7,7 +7,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lio/reactivex/disposables/ReferenceDisposable<",
-        "LHj/d;",
+        "LKj/d;",
         ">;"
     }
 .end annotation
@@ -18,7 +18,7 @@
 
 
 # direct methods
-.method public constructor <init>(LHj/d;)V
+.method public constructor <init>(LKj/d;)V
     .locals 0
 
     invoke-direct {p0, p1}, Lio/reactivex/disposables/ReferenceDisposable;-><init>(Ljava/lang/Object;)V
@@ -28,15 +28,15 @@
 
 
 # virtual methods
-.method public onDisposed(LHj/d;)V
+.method public onDisposed(LKj/d;)V
     .locals 0
-    .param p1    # LHj/d;
+    .param p1    # LKj/d;
         .annotation build Lio/reactivex/annotations/NonNull;
         .end annotation
     .end param
 
     .line 2
-    invoke-interface {p1}, LHj/d;->cancel()V
+    invoke-interface {p1}, LKj/d;->cancel()V
 
     return-void
 .end method
@@ -49,9 +49,9 @@
     .end param
 
     .line 1
-    check-cast p1, LHj/d;
+    check-cast p1, LKj/d;
 
-    invoke-virtual {p0, p1}, Lio/reactivex/disposables/SubscriptionDisposable;->onDisposed(LHj/d;)V
+    invoke-virtual {p0, p1}, Lio/reactivex/disposables/SubscriptionDisposable;->onDisposed(LKj/d;)V
 
     return-void
 .end method

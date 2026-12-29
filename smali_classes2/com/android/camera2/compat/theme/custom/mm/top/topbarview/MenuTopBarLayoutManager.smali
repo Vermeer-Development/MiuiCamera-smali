@@ -98,11 +98,11 @@
 
     move-result-object p1
 
-    new-instance v1, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/b;
+    new-instance v1, Lcom/android/camera/module/M;
 
-    const/4 v2, 0x0
+    const/4 v2, 0x3
 
-    invoke-direct {v1, v2, p0, v0}, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, v0}, Lcom/android/camera/module/M;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {p1, v1}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
@@ -141,11 +141,11 @@
 
     move-result-object p1
 
-    new-instance v1, LA/e;
+    new-instance v1, LN0/F;
 
-    const/4 v2, 0x3
+    const/4 v2, 0x5
 
-    invoke-direct {v1, v2, p0, v0}, LA/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, v0}, LN0/F;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {p1, v1}, Ljava/util/stream/Stream;->forEach(Ljava/util/function/Consumer;)V
 
@@ -519,13 +519,13 @@
 
     const-string v1, ",top="
 
-    invoke-static {p1, p2, p3, v6, v1}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {p1, p2, p3, v6, v1}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     const-string p2, ",right="
 
     const-string p3, ",bottom="
 
-    invoke-static {p1, v7, p2, v8, p3}, LA/y3;->i(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
+    invoke-static {p1, v7, p2, v8, p3}, LC/X2;->g(Ljava/lang/StringBuilder;ILjava/lang/String;ILjava/lang/String;)V
 
     invoke-virtual {p1, v9}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 

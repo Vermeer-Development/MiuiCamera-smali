@@ -60,7 +60,7 @@
 
     invoke-interface {p1}, Lcom/bumptech/glide/manager/LifecycleListener;->onDestroy()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-boolean p0, p0, Lcom/bumptech/glide/manager/ActivityFragmentLifecycle;->isStarted:Z
@@ -69,12 +69,11 @@
 
     invoke-interface {p1}, Lcom/bumptech/glide/manager/LifecycleListener;->onStart()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-interface {p1}, Lcom/bumptech/glide/manager/LifecycleListener;->onStop()V
 
-    :goto_0
     return-void
 .end method
 

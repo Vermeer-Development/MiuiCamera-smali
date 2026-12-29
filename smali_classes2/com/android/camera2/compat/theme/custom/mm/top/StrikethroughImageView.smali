@@ -55,6 +55,30 @@
     invoke-virtual {p0, p1}, Landroid/view/View;->setFocusable(Z)V
 
     .line 5
+    sget-boolean p1, LI7/c;->i:Z
+
+    .line 6
+    sget-object p1, LI7/c$b;->a:LI7/c;
+
+    .line 7
+    iget-object p1, p1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
+
+    .line 8
+    invoke-virtual {p1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->i2()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    const/4 p1, 0x2
+
+    const/4 p2, 0x0
+
+    .line 9
+    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setLayerType(ILandroid/graphics/Paint;)V
+
+    .line 10
+    :cond_0
     new-instance p1, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;
 
     invoke-direct {p1, p0}, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughDrawable;-><init>(Landroid/view/View;)V
@@ -143,11 +167,11 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;->mStrikethroughDrawable:Ljava/util/Optional;
 
-    new-instance v0, Lad/e;
+    new-instance v0, LXe/b;
 
-    const/16 v1, 0x13
+    const/16 v1, 0x16
 
-    invoke-direct {v0, v1}, Lad/e;-><init>(I)V
+    invoke-direct {v0, v1}, LXe/b;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -189,11 +213,11 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;->mStrikethroughDrawable:Ljava/util/Optional;
 
-    new-instance v1, LA3/g;
+    new-instance v1, LH2/g;
 
-    const/4 v2, 0x3
+    const/4 v2, 0x2
 
-    invoke-direct {v1, v2, p1, v0}, LA3/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p1, v0}, LH2/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {p0, v1}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -215,11 +239,11 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;->mStrikethroughDrawable:Ljava/util/Optional;
 
-    new-instance v0, Lcom/android/camera/module/K;
+    new-instance v0, Lcom/android/camera/features/mode/cinematic/i;
 
-    const/16 v1, 0xa
+    const/16 v1, 0xd
 
-    invoke-direct {v0, v1}, Lcom/android/camera/module/K;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/i;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -231,11 +255,11 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/StrikethroughImageView;->mStrikethroughDrawable:Ljava/util/Optional;
 
-    new-instance v0, LZ5/E;
+    new-instance v0, LC3/I;
 
     const/4 v1, 0x2
 
-    invoke-direct {v0, p1, p2, v1}, LZ5/E;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v0, p1, p2, v1}, LC3/I;-><init>(Ljava/lang/Object;II)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

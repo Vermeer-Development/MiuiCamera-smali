@@ -28,7 +28,7 @@
         "fragmentStateManager",
         "<init>",
         "(Landroidx/fragment/app/SpecialEffectsController$Operation$State;Landroidx/fragment/app/SpecialEffectsController$Operation$LifecycleImpact;Landroidx/fragment/app/FragmentStateManager;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "onStart",
         "()V",
         "complete$fragment_release",
@@ -112,7 +112,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto/16 :goto_0
 
     :cond_0
     invoke-super {p0}, Landroidx/fragment/app/SpecialEffectsController$Operation;->onStart()V
@@ -228,7 +228,7 @@
 
     invoke-virtual {v1, p0}, Landroid/view/View;->setAlpha(F)V
 
-    goto :goto_0
+    return-void
 
     :cond_4
     invoke-virtual {p0}, Landroidx/fragment/app/SpecialEffectsController$Operation;->getLifecycleImpact()Landroidx/fragment/app/SpecialEffectsController$Operation$LifecycleImpact;

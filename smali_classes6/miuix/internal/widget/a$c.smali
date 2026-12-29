@@ -68,11 +68,11 @@
 
     invoke-static {v0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v1, LA2/b;
+    new-instance v1, Lcom/uber/rxdogtag/t;
 
-    const/16 v2, 0x19
+    const/16 v2, 0xb
 
-    invoke-direct {v1, v0, v2}, LA2/b;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, v2}, Lcom/uber/rxdogtag/t;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 

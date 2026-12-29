@@ -63,10 +63,6 @@
 .end method
 
 .method public abstract contains(Ljava/lang/Object;)Z
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 .end method
 
 .method public abstract containsAll(Ljava/util/Collection;)Z
@@ -83,9 +79,6 @@
     .param p1    # Ljava/lang/Object;
         .annotation build Lcom/google/errorprone/annotations/CompatibleWith;
             value = "E"
-        .end annotation
-
-        .annotation runtime Ljavax/annotation/CheckForNull;
         .end annotation
     .end param
 .end method
@@ -112,10 +105,6 @@
 .end method
 
 .method public abstract equals(Ljava/lang/Object;)Z
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 .end method
 
 .method public abstract hashCode()I
@@ -136,19 +125,12 @@
         .annotation build Lcom/google/errorprone/annotations/CompatibleWith;
             value = "E"
         .end annotation
-
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
     .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 .end method
 
 .method public abstract remove(Ljava/lang/Object;)Z
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
     .end annotation
 .end method

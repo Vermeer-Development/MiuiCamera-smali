@@ -582,12 +582,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -611,13 +610,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -642,12 +640,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -857,7 +854,7 @@
 
     if-nez p1, :cond_0
 
-    return v1
+    goto :goto_3
 
     :cond_0
     if-eqz p1, :cond_1
@@ -926,6 +923,7 @@
 
     if-eqz p3, :cond_6
 
+    :goto_3
     return v1
 
     :cond_6
@@ -949,7 +947,7 @@
 
     move-result p1
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_9
     iget-object p1, p0, Lcom/google/android/material/progressindicator/DrawableWithAnimatedVisibilityChange;->baseSpec:Lcom/google/android/material/progressindicator/BaseProgressIndicatorSpec;
@@ -958,7 +956,7 @@
 
     move-result p1
 
-    :goto_3
+    :goto_4
     if-nez p1, :cond_a
 
     filled-new-array {v0}, [Landroid/animation/ValueAnimator;
@@ -978,18 +976,17 @@
 
     if-nez p0, :cond_b
 
-    goto :goto_4
+    goto :goto_5
 
     :cond_b
     invoke-virtual {v0}, Landroid/animation/ValueAnimator;->resume()V
 
-    goto :goto_5
+    return v1
 
     :cond_c
-    :goto_4
+    :goto_5
     invoke-virtual {v0}, Landroid/animation/ValueAnimator;->start()V
 
-    :goto_5
     return v1
 .end method
 

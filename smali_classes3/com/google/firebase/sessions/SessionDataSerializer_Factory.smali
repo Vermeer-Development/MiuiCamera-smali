@@ -28,10 +28,10 @@
 
 
 # instance fields
-.field private final sessionGeneratorProvider:Ljf/a;
+.field private final sessionGeneratorProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/SessionGenerator;",
             ">;"
         }
@@ -40,12 +40,12 @@
 
 
 # direct methods
-.method public constructor <init>(Ljf/a;)V
+.method public constructor <init>(Lmf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/SessionGenerator;",
             ">;)V"
         }
@@ -53,17 +53,17 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/SessionDataSerializer_Factory;->sessionGeneratorProvider:Ljf/a;
+    iput-object p1, p0, Lcom/google/firebase/sessions/SessionDataSerializer_Factory;->sessionGeneratorProvider:Lmf/a;
 
     return-void
 .end method
 
-.method public static create(Ljf/a;)Lcom/google/firebase/sessions/SessionDataSerializer_Factory;
+.method public static create(Lmf/a;)Lcom/google/firebase/sessions/SessionDataSerializer_Factory;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/SessionGenerator;",
             ">;)",
             "Lcom/google/firebase/sessions/SessionDataSerializer_Factory;"
@@ -72,7 +72,7 @@
 
     new-instance v0, Lcom/google/firebase/sessions/SessionDataSerializer_Factory;
 
-    invoke-direct {v0, p0}, Lcom/google/firebase/sessions/SessionDataSerializer_Factory;-><init>(Ljf/a;)V
+    invoke-direct {v0, p0}, Lcom/google/firebase/sessions/SessionDataSerializer_Factory;-><init>(Lmf/a;)V
 
     return-object v0
 .end method
@@ -93,9 +93,9 @@
     .locals 0
 
     .line 2
-    iget-object p0, p0, Lcom/google/firebase/sessions/SessionDataSerializer_Factory;->sessionGeneratorProvider:Ljf/a;
+    iget-object p0, p0, Lcom/google/firebase/sessions/SessionDataSerializer_Factory;->sessionGeneratorProvider:Lmf/a;
 
-    invoke-interface {p0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {p0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object p0
 

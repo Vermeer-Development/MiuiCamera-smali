@@ -87,10 +87,10 @@
 .end method
 
 .method public createDataSource()Lcom/google/android/exoplayer2/upstream/DefaultHttpDataSource;
-    .locals 10
+    .locals 9
 
     .line 3
-    new-instance v9, Lcom/google/android/exoplayer2/upstream/DefaultHttpDataSource;
+    new-instance v0, Lcom/google/android/exoplayer2/upstream/DefaultHttpDataSource;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/upstream/DefaultHttpDataSource$Factory;->userAgent:Ljava/lang/String;
 
@@ -108,8 +108,6 @@
 
     const/4 v8, 0x0
 
-    move-object v0, v9
-
     invoke-direct/range {v0 .. v8}, Lcom/google/android/exoplayer2/upstream/DefaultHttpDataSource;-><init>(Ljava/lang/String;IIZLcom/google/android/exoplayer2/upstream/HttpDataSource$RequestProperties;Lcom/google/common/base/Predicate;ZLcom/google/android/exoplayer2/upstream/DefaultHttpDataSource$1;)V
 
     .line 4
@@ -118,10 +116,10 @@
     if-eqz p0, :cond_0
 
     .line 5
-    invoke-virtual {v9, p0}, Lcom/google/android/exoplayer2/upstream/BaseDataSource;->addTransferListener(Lcom/google/android/exoplayer2/upstream/TransferListener;)V
+    invoke-virtual {v0, p0}, Lcom/google/android/exoplayer2/upstream/BaseDataSource;->addTransferListener(Lcom/google/android/exoplayer2/upstream/TransferListener;)V
 
     :cond_0
-    return-object v9
+    return-object v0
 .end method
 
 .method public bridge synthetic createDataSource()Lcom/google/android/exoplayer2/upstream/HttpDataSource;

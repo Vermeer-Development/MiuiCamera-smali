@@ -105,12 +105,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :catch_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -130,12 +129,11 @@
     :try_end_0
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -145,8 +143,6 @@
     const-string v0, "<this>"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/4 v0, 0x0
 
     :try_start_0
     iget-object p0, p0, Landroidx/activity/ImmLeaksCleaner$ValidCleaner;->servedViewField:Ljava/lang/reflect/Field;
@@ -160,8 +156,10 @@
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
 
-    move-object v0, p0
+    return-object p0
 
     :catch_0
-    return-object v0
+    const/4 p0, 0x0
+
+    return-object p0
 .end method

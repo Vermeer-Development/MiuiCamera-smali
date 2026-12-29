@@ -19,7 +19,7 @@
 
 .field public b:Lcom/android/camera/ui/ZoomView$a;
 
-.field public c:Lm5/e;
+.field public c:Lo5/e;
 
 .field public d:Z
 
@@ -122,7 +122,7 @@
 
     iput-boolean v0, p0, Lcom/android/camera/ui/ZoomView;->d:Z
 
-    iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->c:Lm5/e;
+    iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->c:Lo5/e;
 
     iget v1, p0, Lcom/android/camera/ui/ZoomView;->f:F
 
@@ -130,7 +130,7 @@
 
     const/4 v3, 0x0
 
-    invoke-virtual {v0, v1, v2, v3}, Lm5/e;->e(FFZ)V
+    invoke-virtual {v0, v1, v2, v3}, Lo5/e;->e(FFZ)V
 
     new-instance v0, Landroid/graphics/Point;
 
@@ -156,7 +156,7 @@
 
     cmp-long v4, v2, v4
 
-    if-eqz v4, :cond_0
+    if-eqz v4, :cond_1
 
     sub-long v2, v0, v2
 
@@ -164,27 +164,32 @@
 
     cmp-long v2, v2, v4
 
-    if-ltz v2, :cond_1
+    if-ltz v2, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iput-wide v0, p0, Lcom/android/camera/ui/ZoomView;->m:J
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 
-    :cond_1
     return-void
 .end method
 
 .method public final d(FZ)V
     .locals 5
 
-    iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->c:Lm5/e;
+    iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->c:Lo5/e;
 
     if-eqz v0, :cond_2
 
-    iput p1, v0, Lm5/e;->c:F
+    iput p1, v0, Lo5/e;->c:F
 
-    iget-object v0, v0, Lm5/e;->g:Lm5/b;
+    iget-object v0, v0, Lo5/e;->g:Lo5/b;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -192,7 +197,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p1}, LGg/s;->r(F)F
+    invoke-static {p1}, LC/r2;->u(F)F
 
     move-result p1
 
@@ -228,21 +233,21 @@
 
     move-result-object p1
 
-    iput-object p1, v0, Lm5/a;->W:Ljava/lang/String;
+    iput-object p1, v0, Lo5/a;->W:Ljava/lang/String;
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
     const/4 v1, 0x1
 
     const v2, 0x7f060b0e
 
-    invoke-virtual {p1, v2, v1}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v2, v1}, La0/d;->a(IZ)I
 
     move-result p1
 
-    iput p1, v0, Lm5/a;->V:I
+    iput p1, v0, Lo5/a;->V:I
 
-    iget-object v0, v0, Lm5/a;->O:Landroid/graphics/Paint;
+    iget-object v0, v0, Lo5/a;->O:Landroid/graphics/Paint;
 
     invoke-virtual {v0, p1}, Landroid/graphics/Paint;->setColor(I)V
 
@@ -296,11 +301,11 @@
     goto :goto_0
 
     :cond_0
-    iget-object p0, p0, Lcom/android/camera/ui/ZoomView;->c:Lm5/e;
+    iget-object p0, p0, Lcom/android/camera/ui/ZoomView;->c:Lo5/e;
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0, p1}, Lm5/e;->draw(Landroid/graphics/Canvas;)V
+    invoke-virtual {p0, p1}, Lo5/e;->draw(Landroid/graphics/Canvas;)V
 
     :cond_1
     :goto_0
@@ -320,7 +325,7 @@
 
     if-eqz v0, :cond_1a
 
-    iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->c:Lm5/e;
+    iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->c:Lo5/e;
 
     if-eqz v0, :cond_1a
 
@@ -328,7 +333,7 @@
 
     if-nez v0, :cond_0
 
-    goto/16 :goto_e
+    goto/16 :goto_d
 
     :cond_0
     iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->i:Landroid/graphics/Point;
@@ -355,13 +360,13 @@
 
     if-nez v0, :cond_2
 
-    iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->c:Lm5/e;
+    iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->c:Lo5/e;
 
     iget-object v3, p0, Lcom/android/camera/ui/ZoomView;->i:Landroid/graphics/Point;
 
-    iget-object v0, v0, Lm5/e;->g:Lm5/b;
+    iget-object v0, v0, Lo5/e;->g:Lo5/b;
 
-    iget-object v0, v0, Lm5/a;->T:Landroid/graphics/Rect;
+    iget-object v0, v0, Lo5/a;->T:Landroid/graphics/Rect;
 
     iget v4, v3, Landroid/graphics/Point;->x:I
 
@@ -373,29 +378,29 @@
 
     if-nez v0, :cond_1
 
-    return v1
+    goto/16 :goto_d
 
     :cond_1
-    iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->c:Lm5/e;
+    iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->c:Lo5/e;
 
     iget-object v3, p0, Lcom/android/camera/ui/ZoomView;->k:Lcom/android/camera/ui/ZoomView$b;
 
-    invoke-virtual {v0, v3, v2}, Lm5/e;->c(Lcom/android/camera/ui/ZoomView$b;Z)V
+    invoke-virtual {v0, v3, v2}, Lo5/e;->c(Lcom/android/camera/ui/ZoomView$b;Z)V
 
     iput-boolean v2, p0, Lcom/android/camera/ui/ZoomView;->h:Z
 
     iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->k:Lcom/android/camera/ui/ZoomView$b;
 
-    invoke-interface {v0}, Lcom/android/camera/ui/ZoomView$b;->W()V
+    invoke-interface {v0}, Lcom/android/camera/ui/ZoomView$b;->S()V
 
     :cond_2
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getAction()I
 
     move-result v0
 
-    if-eqz v0, :cond_17
+    if-eqz v0, :cond_18
 
-    if-eq v0, v2, :cond_15
+    if-eq v0, v2, :cond_16
 
     const/4 p1, 0x2
 
@@ -403,35 +408,35 @@
 
     const/4 p1, 0x3
 
-    if-eq v0, p1, :cond_15
+    if-eq v0, p1, :cond_16
 
-    goto/16 :goto_d
+    return v2
 
     :cond_3
     iget-boolean p1, p0, Lcom/android/camera/ui/ZoomView;->h:Z
 
     if-nez p1, :cond_4
 
-    return v1
+    goto/16 :goto_d
 
     :cond_4
-    iget-object p1, p0, Lcom/android/camera/ui/ZoomView;->c:Lm5/e;
+    iget-object p1, p0, Lcom/android/camera/ui/ZoomView;->c:Lo5/e;
 
     iget-object v0, p0, Lcom/android/camera/ui/ZoomView;->i:Landroid/graphics/Point;
 
     iget p0, p0, Lcom/android/camera/ui/ZoomView;->j:I
 
-    iget-object v3, p1, Lm5/e;->d:Landroid/animation/ValueAnimator;
+    iget-object v3, p1, Lo5/e;->d:Landroid/animation/ValueAnimator;
 
-    if-eqz v3, :cond_19
+    if-eqz v3, :cond_15
 
     invoke-virtual {v3}, Landroid/animation/Animator;->isRunning()Z
 
     move-result v3
 
-    if-eqz v3, :cond_19
+    if-eqz v3, :cond_15
 
-    iget-boolean v3, p1, Lm5/e;->k:Z
+    iget-boolean v3, p1, Lo5/e;->k:Z
 
     if-eqz v3, :cond_5
 
@@ -447,15 +452,15 @@
 
     if-eqz v3, :cond_7
 
-    iget v6, p1, Lm5/e;->c:F
+    iget v6, p1, Lo5/e;->c:F
 
-    iget v7, p1, Lm5/e;->i:F
+    iget v7, p1, Lo5/e;->i:F
 
     cmpl-float v7, v6, v7
 
     if-nez v7, :cond_6
 
-    iget v6, p1, Lm5/e;->m:F
+    iget v6, p1, Lo5/e;->m:F
 
     cmpl-float v7, v6, v5
 
@@ -472,13 +477,13 @@
     goto :goto_1
 
     :cond_6
-    iget v7, p1, Lm5/e;->h:F
+    iget v7, p1, Lo5/e;->h:F
 
     cmpl-float v6, v6, v7
 
     if-nez v6, :cond_c
 
-    iget v6, p1, Lm5/e;->m:F
+    iget v6, p1, Lo5/e;->m:F
 
     cmpl-float v7, v6, v5
 
@@ -495,19 +500,19 @@
     goto :goto_1
 
     :cond_7
-    iget v6, p1, Lm5/e;->c:F
+    iget v6, p1, Lo5/e;->c:F
 
-    iget v7, p1, Lm5/e;->i:F
+    iget v7, p1, Lo5/e;->i:F
 
     cmpl-float v7, v6, v7
 
     if-nez v7, :cond_a
 
-    iget-boolean v6, p1, Lm5/e;->n:Z
+    iget-boolean v6, p1, Lo5/e;->n:Z
 
     if-nez v6, :cond_9
 
-    iget v7, p1, Lm5/e;->m:F
+    iget v7, p1, Lo5/e;->m:F
 
     cmpl-float v8, v7, v5
 
@@ -530,7 +535,7 @@
     :cond_9
     if-eqz v6, :cond_c
 
-    iget v6, p1, Lm5/e;->m:F
+    iget v6, p1, Lo5/e;->m:F
 
     cmpl-float v7, v6, v5
 
@@ -547,17 +552,17 @@
     goto :goto_1
 
     :cond_a
-    iget v7, p1, Lm5/e;->h:F
+    iget v7, p1, Lo5/e;->h:F
 
     cmpl-float v6, v6, v7
 
     if-nez v6, :cond_c
 
-    iget-boolean v6, p1, Lm5/e;->n:Z
+    iget-boolean v6, p1, Lo5/e;->n:Z
 
     if-nez v6, :cond_b
 
-    iget v7, p1, Lm5/e;->m:F
+    iget v7, p1, Lo5/e;->m:F
 
     cmpl-float v8, v7, v5
 
@@ -576,7 +581,7 @@
     :cond_b
     if-eqz v6, :cond_c
 
-    iget v6, p1, Lm5/e;->m:F
+    iget v6, p1, Lo5/e;->m:F
 
     cmpl-float v7, v6, v5
 
@@ -611,9 +616,9 @@
     goto :goto_3
 
     :goto_4
-    iput v3, p1, Lm5/e;->m:F
+    iput v3, p1, Lo5/e;->m:F
 
-    iget-object v3, p1, Lm5/e;->g:Lm5/b;
+    iget-object v3, p1, Lo5/e;->g:Lo5/b;
 
     if-nez v6, :cond_11
 
@@ -621,11 +626,11 @@
 
     invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v7
 
-    iget-object v8, v3, Lm5/a;->Q:Landroid/graphics/Point;
+    iget-object v8, v3, Lo5/a;->Q:Landroid/graphics/Point;
 
     const/high16 v9, 0x40000000    # 2.0f
 
@@ -641,11 +646,11 @@
 
     int-to-float v4, v4
 
-    iget v6, v3, Lm5/a;->i0:F
+    iget v6, v3, Lo5/a;->i0:F
 
     sub-float/2addr v4, v6
 
-    iget v6, v3, Lm5/a;->g0:F
+    iget v6, v3, Lo5/a;->g0:F
 
     :goto_5
     div-float/2addr v6, v9
@@ -671,16 +676,16 @@
 
     int-to-float v4, v4
 
-    iget v6, v3, Lm5/a;->i0:F
+    iget v6, v3, Lo5/a;->i0:F
 
     sub-float/2addr v4, v6
 
-    iget v6, v3, Lm5/a;->g0:F
+    iget v6, v3, Lo5/a;->g0:F
 
     goto :goto_5
 
     :goto_7
-    iget v6, v3, Lm5/a;->g0:F
+    iget v6, v3, Lo5/a;->g0:F
 
     div-float/2addr v4, v6
 
@@ -688,7 +693,7 @@
 
     mul-float/2addr v4, v6
 
-    iget-boolean v6, p1, Lm5/e;->n:Z
+    iget-boolean v6, p1, Lo5/e;->n:Z
 
     if-eqz v6, :cond_10
 
@@ -704,26 +709,26 @@
 
     mul-float/2addr v4, v6
 
-    iput v4, p1, Lm5/e;->b:F
+    iput v4, p1, Lo5/e;->b:F
 
     :cond_11
     int-to-float p0, p0
 
-    iput v2, v3, Lm5/a;->Z:I
+    iput v2, v3, Lo5/a;->Z:I
 
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v4
 
-    iget-object v6, v3, Lm5/a;->X:Landroid/graphics/Point;
+    iget-object v6, v3, Lo5/a;->X:Landroid/graphics/Point;
 
-    iget-object v7, v3, Lm5/a;->R:Landroid/graphics/Point;
+    iget-object v7, v3, Lo5/a;->R:Landroid/graphics/Point;
 
-    iget-object v8, v3, Lm5/a;->Q:Landroid/graphics/Point;
+    iget-object v8, v3, Lo5/a;->Q:Landroid/graphics/Point;
 
-    iget-object v9, v3, Lm5/a;->S:Landroid/graphics/Point;
+    iget-object v9, v3, Lo5/a;->S:Landroid/graphics/Point;
 
-    iget-object v10, v3, Lm5/a;->T:Landroid/graphics/Rect;
+    iget-object v10, v3, Lo5/a;->T:Landroid/graphics/Rect;
 
     if-eqz v4, :cond_13
 
@@ -775,7 +780,7 @@
 
     int-to-float p0, p0
 
-    iget v0, v3, Lm5/a;->j0:F
+    iget v0, v3, Lo5/a;->j0:F
 
     sub-float/2addr p0, v0
 
@@ -785,13 +790,13 @@
 
     sub-int/2addr p0, v2
 
-    iget v0, v3, Lm5/a;->e0:I
+    iget v0, v3, Lo5/a;->e0:I
 
     iget v4, v9, Landroid/graphics/Point;->y:I
 
     int-to-float v4, v4
 
-    iget v3, v3, Lm5/a;->j0:F
+    iget v3, v3, Lo5/a;->j0:F
 
     add-float/2addr v4, v3
 
@@ -854,7 +859,7 @@
 
     int-to-float p0, p0
 
-    iget v0, v3, Lm5/a;->j0:F
+    iget v0, v3, Lo5/a;->j0:F
 
     sub-float/2addr p0, v0
 
@@ -868,7 +873,7 @@
 
     int-to-float v0, v0
 
-    iget v4, v3, Lm5/a;->j0:F
+    iget v4, v3, Lo5/a;->j0:F
 
     add-float/2addr v0, v4
 
@@ -878,41 +883,42 @@
 
     add-int/2addr v0, v2
 
-    iget v3, v3, Lm5/a;->c0:I
+    iget v3, v3, Lo5/a;->c0:I
 
     invoke-virtual {v10, p0, v1, v0, v3}, Landroid/graphics/Rect;->set(IIII)V
 
     :goto_b
     invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
-    goto :goto_d
-
     :cond_15
+    return v2
+
+    :cond_16
     iput v1, p0, Lcom/android/camera/ui/ZoomView;->j:I
 
     iget-object p1, p0, Lcom/android/camera/ui/ZoomView;->k:Lcom/android/camera/ui/ZoomView$b;
 
-    invoke-interface {p1}, Lcom/android/camera/ui/ZoomView$b;->q8()V
+    invoke-interface {p1}, Lcom/android/camera/ui/ZoomView$b;->e9()V
 
     iget-boolean p1, p0, Lcom/android/camera/ui/ZoomView;->h:Z
 
-    if-nez p1, :cond_16
-
-    return v1
-
-    :cond_16
-    iput-boolean v1, p0, Lcom/android/camera/ui/ZoomView;->h:Z
-
-    iget-object p0, p0, Lcom/android/camera/ui/ZoomView;->c:Lm5/e;
-
-    invoke-virtual {p0, v2}, Lm5/e;->d(Z)V
+    if-nez p1, :cond_17
 
     goto :goto_d
 
     :cond_17
+    iput-boolean v1, p0, Lcom/android/camera/ui/ZoomView;->h:Z
+
+    iget-object p0, p0, Lcom/android/camera/ui/ZoomView;->c:Lo5/e;
+
+    invoke-virtual {p0, v2}, Lo5/e;->d(Z)V
+
+    return v2
+
+    :cond_18
     iget-boolean v0, p0, Lcom/android/camera/ui/ZoomView;->e:Z
 
-    if-eqz v0, :cond_18
+    if-eqz v0, :cond_19
 
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getY()F
 
@@ -920,7 +926,7 @@
 
     goto :goto_c
 
-    :cond_18
+    :cond_19
     invoke-virtual {p1}, Landroid/view/MotionEvent;->getX()F
 
     move-result p1
@@ -932,36 +938,34 @@
 
     iget-object p0, p0, Lcom/android/camera/ui/ZoomView;->k:Lcom/android/camera/ui/ZoomView$b;
 
-    invoke-interface {p0}, Lcom/android/camera/ui/ZoomView$b;->E2()V
+    invoke-interface {p0}, Lcom/android/camera/ui/ZoomView$b;->D2()V
 
-    :cond_19
-    :goto_d
     return v2
 
     :cond_1a
-    :goto_e
+    :goto_d
     return v1
 .end method
 
 .method public setOrientation(I)V
     .locals 1
 
-    iget-object p0, p0, Lcom/android/camera/ui/ZoomView;->c:Lm5/e;
+    iget-object p0, p0, Lcom/android/camera/ui/ZoomView;->c:Lo5/e;
 
     if-eqz p0, :cond_1
 
-    iget v0, p0, Lm5/e;->l:I
+    iget v0, p0, Lo5/e;->l:I
 
     if-ne p1, v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lm5/e;->g:Lm5/b;
+    iget-object v0, p0, Lo5/e;->g:Lo5/b;
 
-    iput p1, v0, Lm5/a;->l0:I
+    iput p1, v0, Lo5/a;->l0:I
 
-    iput p1, p0, Lm5/e;->l:I
+    iput p1, p0, Lo5/e;->l:I
 
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 

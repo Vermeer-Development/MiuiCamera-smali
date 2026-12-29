@@ -1,53 +1,34 @@
-.class public final LWd/b;
+.class public final synthetic LWd/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# static fields
-.field public static final a:Ljava/lang/String;
-
-.field public static final b:Ljava/lang/String;
-
-.field public static final c:Ljava/lang/String;
+# interfaces
+.implements Lio/reactivex/functions/Consumer;
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 1
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    check-cast p1, Ljava/lang/Throwable;
 
-    const-string v1, "graphics"
+    new-instance p0, Ljava/lang/StringBuilder;
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string v0, "downVersionJson error: "
 
-    sget-object v1, Ljava/io/File;->separator:Ljava/lang/String;
+    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v2, "controller_cpp.bundle"
+    invoke-static {p1, p0}, LC/S1;->h(Ljava/lang/Throwable;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    move-result-object p0
 
-    move-result-object v0
+    const/4 p1, 0x0
 
-    sput-object v0, LWd/b;->a:Ljava/lang/String;
+    new-array p1, p1, [Ljava/lang/Object;
 
-    const-string v0, "model"
+    const-string v0, "FUDataCenter"
 
-    const-string v2, "ai_face_processor_e47_s2.bundle"
-
-    invoke-static {v0, v1, v2}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v2
-
-    sput-object v2, LWd/b;->b:Ljava/lang/String;
-
-    const-string v2, "ai_human_processor_driver_mengpai4.bundle"
-
-    invoke-static {v0, v1, v2}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    sput-object v0, LWd/b;->c:Ljava/lang/String;
+    invoke-static {v0, p0, p1}, Lcom/android/camera/log/Log;->e(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     return-void
 .end method

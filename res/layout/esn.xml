@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<miuix.visual.check.VisualCheckBox android:gravity="center" android:id="@id/wm_background_item" android:focusable="true" android:clickable="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="@dimen/e2t" android:layout_height="@dimen/e2t"
-  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
-    <miuix.visual.check.BorderLayout android:gravity="center" android:focusable="false" android:clipChildren="false" android:clipToPadding="false" android:layout_width="@dimen/e2t" android:layout_height="@dimen/e2t" app:pl="@drawable/preference_wm_visual_check_border_oval">
-        <ImageView android:id="@id/wm_background_item_image" android:layout_width="@dimen/e3_" android:layout_height="@dimen/e3_" />
-    </miuix.visual.check.BorderLayout>
-</miuix.visual.check.VisualCheckBox>
+<FrameLayout android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/dxf"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_vertical" android:id="@id/video_tag" android:background="@drawable/bg_video_tag" android:layout_width="@dimen/dxc" android:layout_height="@dimen/dxc" android:contentDescription="@string/h3j" android:paddingEnd="2.0px">
+        <ImageView android:id="@id/tag_flag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/video_tag" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dx8" />
+        <TextView android:textSize="@dimen/dxh" android:textColor="@color/white" android:id="@id/video_tag_value" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</FrameLayout>

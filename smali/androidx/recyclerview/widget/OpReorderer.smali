@@ -188,7 +188,7 @@
 
     if-eq v0, v1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     move-object v1, p0
@@ -201,7 +201,7 @@
 
     invoke-virtual/range {v1 .. v6}, Landroidx/recyclerview/widget/OpReorderer;->swapMoveUpdate(Ljava/util/List;ILandroidx/recyclerview/widget/AdapterHelper$UpdateOp;ILandroidx/recyclerview/widget/AdapterHelper$UpdateOp;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     move-object v1, p0
@@ -214,7 +214,7 @@
 
     invoke-virtual/range {v1 .. v6}, Landroidx/recyclerview/widget/OpReorderer;->swapMoveRemove(Ljava/util/List;ILandroidx/recyclerview/widget/AdapterHelper$UpdateOp;ILandroidx/recyclerview/widget/AdapterHelper$UpdateOp;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     move-object v1, p0
@@ -227,7 +227,6 @@
 
     invoke-direct/range {v1 .. v6}, Landroidx/recyclerview/widget/OpReorderer;->swapMoveAdd(Ljava/util/List;ILandroidx/recyclerview/widget/AdapterHelper$UpdateOp;ILandroidx/recyclerview/widget/AdapterHelper$UpdateOp;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -349,7 +348,7 @@
 
     add-int/2addr v4, v6
 
-    if-ge v1, v4, :cond_5
+    if-ge v1, v4, :cond_4
 
     sub-int/2addr v6, v2
 
@@ -361,7 +360,7 @@
 
     iget p2, p5, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
-    if-nez p2, :cond_4
+    if-nez p2, :cond_11
 
     invoke-interface {p1, p4}, Ljava/util/List;->remove(I)Ljava/lang/Object;
 
@@ -369,10 +368,9 @@
 
     invoke-interface {p0, p5}, Landroidx/recyclerview/widget/OpReorderer$Callback;->recycleUpdateOp(Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;)V
 
-    :cond_4
     return-void
 
-    :cond_5
+    :cond_4
     :goto_1
     iget v1, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
 
@@ -380,7 +378,7 @@
 
     const/4 v6, 0x0
 
-    if-gt v1, v4, :cond_6
+    if-gt v1, v4, :cond_5
 
     add-int/2addr v4, v2
 
@@ -388,12 +386,12 @@
 
     goto :goto_2
 
-    :cond_6
+    :cond_5
     iget v7, p5, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
     add-int v8, v4, v7
 
-    if-ge v1, v8, :cond_7
+    if-ge v1, v8, :cond_6
 
     add-int/2addr v4, v7
 
@@ -415,9 +413,9 @@
 
     iput v1, p5, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
-    :cond_7
+    :cond_6
     :goto_2
-    if-eqz v3, :cond_8
+    if-eqz v3, :cond_7
 
     invoke-interface {p1, p2, p5}, Ljava/util/List;->set(ILjava/lang/Object;)Ljava/lang/Object;
 
@@ -429,12 +427,25 @@
 
     return-void
 
-    :cond_8
-    if-eqz v0, :cond_c
+    :cond_7
+    if-eqz v0, :cond_b
 
-    if-eqz v6, :cond_a
+    if-eqz v6, :cond_9
 
     iget p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
+
+    iget v0, v6, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
+
+    if-le p0, v0, :cond_8
+
+    iget v0, v6, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
+
+    sub-int/2addr p0, v0
+
+    iput p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
+
+    :cond_8
+    iget p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
     iget v0, v6, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
 
@@ -444,27 +455,14 @@
 
     sub-int/2addr p0, v0
 
-    iput p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
-
-    :cond_9
-    iget p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
-
-    iget v0, v6, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
-
-    if-le p0, v0, :cond_a
-
-    iget v0, v6, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
-
-    sub-int/2addr p0, v0
-
     iput p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
-    :cond_a
+    :cond_9
     iget p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
 
     iget v0, p5, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
 
-    if-le p0, v0, :cond_b
+    if-le p0, v0, :cond_a
 
     iget v0, p5, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
@@ -472,12 +470,12 @@
 
     iput p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
 
-    :cond_b
+    :cond_a
     iget p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
     iget v0, p5, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
 
-    if-le p0, v0, :cond_10
+    if-le p0, v0, :cond_f
 
     iget v0, p5, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
@@ -487,10 +485,23 @@
 
     goto :goto_3
 
-    :cond_c
-    if-eqz v6, :cond_e
+    :cond_b
+    if-eqz v6, :cond_d
 
     iget p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
+
+    iget v0, v6, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
+
+    if-lt p0, v0, :cond_c
+
+    iget v0, v6, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
+
+    sub-int/2addr p0, v0
+
+    iput p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
+
+    :cond_c
+    iget p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
     iget v0, v6, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
 
@@ -500,23 +511,23 @@
 
     sub-int/2addr p0, v0
 
-    iput p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
+    iput p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
     :cond_d
-    iget p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
+    iget p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
 
-    iget v0, v6, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
+    iget v0, p5, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
 
     if-lt p0, v0, :cond_e
 
-    iget v0, v6, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
+    iget v0, p5, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
     sub-int/2addr p0, v0
 
-    iput p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
+    iput p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
 
     :cond_e
-    iget p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
+    iget p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
     iget v0, p5, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
 
@@ -526,22 +537,9 @@
 
     sub-int/2addr p0, v0
 
-    iput p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
-
-    :cond_f
-    iget p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
-
-    iget v0, p5, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->positionStart:I
-
-    if-lt p0, v0, :cond_10
-
-    iget v0, p5, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
-
-    sub-int/2addr p0, v0
-
     iput p0, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
-    :cond_10
+    :cond_f
     :goto_3
     invoke-interface {p1, p2, p5}, Ljava/util/List;->set(ILjava/lang/Object;)Ljava/lang/Object;
 
@@ -549,21 +547,21 @@
 
     iget p5, p3, Landroidx/recyclerview/widget/AdapterHelper$UpdateOp;->itemCount:I
 
-    if-eq p0, p5, :cond_11
+    if-eq p0, p5, :cond_10
 
     invoke-interface {p1, p4, p3}, Ljava/util/List;->set(ILjava/lang/Object;)Ljava/lang/Object;
 
     goto :goto_4
 
-    :cond_11
+    :cond_10
     invoke-interface {p1, p4}, Ljava/util/List;->remove(I)Ljava/lang/Object;
 
     :goto_4
-    if-eqz v6, :cond_12
+    if-eqz v6, :cond_11
 
     invoke-interface {p1, p2, v6}, Ljava/util/List;->add(ILjava/lang/Object;)V
 
-    :cond_12
+    :cond_11
     return-void
 .end method
 

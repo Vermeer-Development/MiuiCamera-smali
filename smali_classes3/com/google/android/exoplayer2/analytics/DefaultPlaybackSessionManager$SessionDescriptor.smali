@@ -153,13 +153,10 @@
 
     if-ge p3, p0, :cond_0
 
-    goto :goto_0
+    return p3
 
     :cond_0
-    move p3, v1
-
-    :goto_0
-    return p3
+    return v1
 
     :cond_1
     iget-object v0, p0, Lcom/google/android/exoplayer2/analytics/DefaultPlaybackSessionManager$SessionDescriptor;->this$0:Lcom/google/android/exoplayer2/analytics/DefaultPlaybackSessionManager;
@@ -178,7 +175,7 @@
 
     iget p3, p3, Lcom/google/android/exoplayer2/Timeline$Window;->firstPeriodIndex:I
 
-    :goto_1
+    :goto_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/analytics/DefaultPlaybackSessionManager$SessionDescriptor;->this$0:Lcom/google/android/exoplayer2/analytics/DefaultPlaybackSessionManager;
 
     invoke-static {v0}, Lcom/google/android/exoplayer2/analytics/DefaultPlaybackSessionManager;->access$600(Lcom/google/android/exoplayer2/analytics/DefaultPlaybackSessionManager;)Lcom/google/android/exoplayer2/Timeline$Window;
@@ -216,7 +213,7 @@
     :cond_2
     add-int/lit8 p3, p3, 0x1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_3
     return v1
@@ -241,7 +238,7 @@
 
     if-ne p1, p0, :cond_0
 
-    move v0, v1
+    return v1
 
     :cond_0
     return v0
@@ -265,7 +262,7 @@
 
     if-nez p0, :cond_2
 
-    move v0, v1
+    return v1
 
     :cond_2
     return v0
@@ -291,7 +288,7 @@
 
     if-ne p0, p1, :cond_4
 
-    move v0, v1
+    return v1
 
     :cond_4
     return v0
@@ -325,7 +322,7 @@
 
     if-eq p0, p1, :cond_1
 
-    move v3, v4
+    return v4
 
     :cond_1
     return v3
@@ -375,11 +372,11 @@
 
     cmp-long v5, v5, v7
 
-    if-ltz v5, :cond_b
+    if-ltz v5, :cond_c
 
     if-ge v0, v1, :cond_5
 
-    goto :goto_0
+    goto :goto_2
 
     :cond_5
     if-le v0, v1, :cond_6
@@ -403,19 +400,22 @@
 
     iget v1, p0, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adGroupIndex:I
 
-    if-gt v0, v1, :cond_7
+    if-gt v0, v1, :cond_8
 
-    if-ne v0, v1, :cond_8
+    if-ne v0, v1, :cond_7
 
     iget p0, p0, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adIndexInAdGroup:I
 
-    if-le p1, p0, :cond_8
+    if-le p1, p0, :cond_7
+
+    goto :goto_0
 
     :cond_7
-    move v3, v4
+    return v3
 
     :cond_8
-    return v3
+    :goto_0
+    return v4
 
     :cond_9
     iget-object p1, p1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;->mediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
@@ -424,19 +424,25 @@
 
     const/4 v0, -0x1
 
-    if-eq p1, v0, :cond_a
+    if-eq p1, v0, :cond_b
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/analytics/DefaultPlaybackSessionManager$SessionDescriptor;->adMediaPeriodId:Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
 
     iget p0, p0, Lcom/google/android/exoplayer2/source/MediaPeriodId;->adGroupIndex:I
 
-    if-le p1, p0, :cond_b
+    if-le p1, p0, :cond_a
+
+    goto :goto_1
 
     :cond_a
-    move v3, v4
+    return v3
 
     :cond_b
-    :goto_0
+    :goto_1
+    return v4
+
+    :cond_c
+    :goto_2
     return v3
 .end method
 
@@ -506,7 +512,7 @@
 
     if-eq p0, v1, :cond_2
 
-    move v0, p1
+    return p1
 
     :cond_2
     return v0

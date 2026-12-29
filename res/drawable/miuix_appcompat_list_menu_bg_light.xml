@@ -2,6 +2,6 @@
 <shape
   xmlns:android="http://schemas.android.com/apk/res/android">
     <solid android:color="@color/miuix_appcompat_list_menu_bg_color_light" />
-    <corners android:topLeftRadius="@dimen/crf" android:topRightRadius="@dimen/crf" />
-    <padding android:top="@dimen/cre" android:bottom="@dimen/cre" />
+    <corners android:topLeftRadius="@dimen/crj" android:topRightRadius="@dimen/crj" />
+    <padding android:top="@dimen/cri" android:bottom="@dimen/cri" />
 </shape>

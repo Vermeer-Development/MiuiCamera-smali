@@ -50,11 +50,11 @@
 
     invoke-direct {p0, p1, p2}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;-><init>(Lcom/android/camera/fragment/beauty/BaseImageTextAdapter;Landroid/view/View;)V
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->k(Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;)Lgd/s;
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->k(Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;)Lid/s;
 
     move-result-object p1
 
-    iget-object p1, p1, Lgd/s;->r:Ljava/lang/String;
+    iget-object p1, p1, Lid/s;->r:Ljava/lang/String;
 
     const-string v0, "body"
 
@@ -182,11 +182,11 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->this$0:Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;
 
-    invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->k(Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;)Lgd/s;
+    invoke-static {v0}, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->k(Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;)Lid/s;
 
     move-result-object v0
 
-    iget-object v0, v0, Lgd/s;->r:Ljava/lang/String;
+    iget-object v0, v0, Lid/s;->r:Ljava/lang/String;
 
     const-string v1, "head"
 
@@ -196,7 +196,7 @@
 
     iget-object v1, p1, Lcom/android/camera/resource/BaseResourceItem;->id:Ljava/lang/String;
 
-    sget-object v2, Lgd/q;->a:Ljava/lang/String;
+    sget-object v2, Lid/q;->a:Ljava/lang/String;
 
     const-string v2, "MIMOJI_CREATE"
 
@@ -208,14 +208,14 @@
 
     if-eqz v2, :cond_0
 
-    const v0, 0x7f1408e9
+    const v0, 0x7f1409b5
 
     goto :goto_2
 
     :cond_0
     if-eqz v0, :cond_1
 
-    sget-object v0, Lgd/q;->p:Ljava/util/HashMap;
+    sget-object v0, Lid/q;->p:Ljava/util/HashMap;
 
     :goto_0
     invoke-virtual {v0, v1}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
@@ -227,7 +227,7 @@
     goto :goto_1
 
     :cond_1
-    sget-object v0, Lgd/q;->q:Ljava/util/HashMap;
+    sget-object v0, Lid/q;->q:Ljava/util/HashMap;
 
     goto :goto_0
 
@@ -285,7 +285,7 @@
 
     const-string v0, ", "
 
-    invoke-static {p1, v0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -295,7 +295,7 @@
 
     move-result-object p0
 
-    const v0, 0x7f140102
+    const v0, 0x7f140105
 
     invoke-virtual {p0, v0}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
@@ -309,14 +309,13 @@
 
     invoke-virtual {p2, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_3
+    return-void
 
     :cond_4
     iget-object p0, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :goto_3
     return-void
 .end method
 
@@ -360,7 +359,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
 
-    const v1, 0x7f080523
+    const v1, 0x7f080524
 
     invoke-virtual {p1, v1}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -369,11 +368,11 @@
     :cond_1
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->this$0:Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;
 
-    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->j(Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;)Lld/e;
+    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->j(Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;)Lnd/e;
 
     move-result-object v1
 
-    invoke-interface {v1, p1}, Lld/e;->bh(Lcom/xiaomi/mimoji/common/bean/AvatarItem;)Ljava/lang/String;
+    invoke-interface {v1, p1}, Lnd/e;->ah(Lcom/xiaomi/mimoji/common/bean/AvatarItem;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -437,17 +436,17 @@
 
     :cond_2
     :goto_0
-    sget-object p1, LY/a;->f:LY/a;
+    sget-object p1, La0/a;->f:La0/a;
 
-    invoke-virtual {p1}, LY/a;->h()Z
+    invoke-virtual {p1}, La0/a;->h()Z
 
     move-result p1
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
     const v3, 0x7f060ab5
 
-    invoke-virtual {v1, v3, p1}, LY/d;->a(IZ)I
+    invoke-virtual {v1, v3, p1}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -478,7 +477,7 @@
     :goto_1
     iget-object p2, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
 
-    invoke-static {p1, v1}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {p1, v1}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v0
 
@@ -487,7 +486,7 @@
     :goto_2
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->mStateImage:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-static {p1, v1}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {p1, v1}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object p1
 
@@ -519,7 +518,7 @@
 
     const/4 v1, 0x0
 
-    invoke-interface {v0, p1, v1, p0}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;->T6(IZLandroid/view/View;)V
+    invoke-interface {v0, p1, v1, p0}, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$a;->c7(IZLandroid/view/View;)V
 
     :cond_0
     return-void
@@ -533,24 +532,24 @@
     const/4 v0, 0x1
 
     .line 2
-    invoke-static {}, Lcom/android/camera/features/mode/capture/w;->c()Z
+    invoke-static {}, Lcom/android/camera/features/mode/capture/E;->c()Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
     .line 3
-    sget-object v1, LY/a;->f:LY/a;
+    sget-object v1, La0/a;->f:La0/a;
 
     .line 4
-    iget-boolean v1, v1, LY/a;->b:Z
+    iget-boolean v1, v1, La0/a;->b:Z
 
     if-nez v1, :cond_0
 
     .line 5
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->mMimojiItem:Landroid/widget/FrameLayout;
 
-    const v2, 0x7f0808b7
+    const v2, 0x7f0808bb
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -560,7 +559,7 @@
     :cond_0
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->mMimojiItem:Landroid/widget/FrameLayout;
 
-    const v2, 0x7f0808b4
+    const v2, 0x7f0808b8
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setBackgroundResource(I)V
 
@@ -575,7 +574,7 @@
     .line 8
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->this$0:Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;
 
-    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->k(Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;)Lgd/s;
+    invoke-static {v1}, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;->k(Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM;)Lid/s;
 
     move-result-object v1
 
@@ -583,7 +582,7 @@
 
     move-result-object v2
 
-    invoke-virtual {v1, v2}, Lgd/s;->a(Ljava/lang/Integer;)Lcom/xiaomi/mimoji/common/bean/MimojiItem;
+    invoke-virtual {v1, v2}, Lid/s;->a(Ljava/lang/Integer;)Lcom/xiaomi/mimoji/common/bean/MimojiItem;
 
     move-result-object v1
 
@@ -613,7 +612,7 @@
 
     if-nez p1, :cond_2
 
-    return-void
+    goto :goto_2
 
     .line 13
     :cond_2
@@ -626,6 +625,7 @@
 
     if-eqz v2, :cond_3
 
+    :goto_2
     return-void
 
     .line 15
@@ -651,13 +651,13 @@
 
     move v1, v0
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_4
     move v1, p2
 
     .line 17
-    :goto_2
+    :goto_3
     iget-object v2, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
     invoke-virtual {v2, v1}, Landroid/view/View;->setSelected(Z)V
@@ -728,35 +728,35 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->mStateImage:Lcom/airbnb/lottie/LottieAnimationView;
 
-    invoke-static {v0}, LM/i;->d(Landroid/view/View;)V
+    invoke-static {v0}, LO/h;->d(Landroid/view/View;)V
 
     invoke-virtual {p1}, Lcom/android/camera/resource/BaseResourceItem;->getCurrentState()I
 
     move-result v0
 
-    const v1, 0x7f0806c1
+    const v1, 0x7f0806c2
 
     const/4 v2, 0x0
 
     const/16 v3, 0x8
 
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_8
 
     const/4 v4, 0x2
 
-    if-eq v0, v4, :cond_4
+    if-eq v0, v4, :cond_5
 
     const/4 v4, 0x7
 
-    if-eq v0, v4, :cond_3
+    if-eq v0, v4, :cond_4
 
     const/4 v5, 0x4
 
-    if-eq v0, v5, :cond_2
+    if-eq v0, v5, :cond_3
 
     const/4 v1, 0x5
 
-    if-ne v0, v1, :cond_1
+    if-ne v0, v1, :cond_2
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->mProgressBar:Landroid/widget/ProgressBar;
 
@@ -768,7 +768,7 @@
 
     move-result v0
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     iget-object v0, p1, Lcom/xiaomi/mimoji/common/bean/AvatarItem;->j:Ljava/lang/String;
 
@@ -778,9 +778,15 @@
 
     move-result v0
 
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->mStateImage:Lcom/airbnb/lottie/LottieAnimationView;
 
     invoke-virtual {v0, v2}, Landroid/view/View;->setVisibility(I)V
@@ -789,17 +795,17 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->mStateImage:Lcom/airbnb/lottie/LottieAnimationView;
 
-    new-instance v1, LG1/g;
+    new-instance v1, LC3/W1;
 
-    const/4 v2, 0x3
+    const/4 v2, 0x6
 
-    invoke-direct {v1, v2, p0, p1}, LG1/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LC3/W1;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
-    goto/16 :goto_0
+    return-void
 
-    :cond_1
+    :cond_2
     new-instance p0, Ljava/lang/RuntimeException;
 
     const-string/jumbo p1, "unknown state"
@@ -808,7 +814,7 @@
 
     throw p0
 
-    :cond_2
+    :cond_3
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->mStateImage:Lcom/airbnb/lottie/LottieAnimationView;
 
     invoke-virtual {p1, v2}, Landroid/view/View;->setVisibility(I)V
@@ -827,13 +833,13 @@
 
     move-result-object p0
 
-    const p1, 0x7f1405ed
+    const p1, 0x7f14063c
 
-    invoke-static {p0, p1, v2}, LA/g4;->c(Landroid/content/Context;IZ)V
+    invoke-static {p0, p1, v2}, LC/E3;->c(Landroid/content/Context;IZ)V
 
-    goto :goto_0
+    return-void
 
-    :cond_3
+    :cond_4
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->mProgressBar:Landroid/widget/ProgressBar;
 
     invoke-virtual {p1, v3}, Landroid/view/View;->setVisibility(I)V
@@ -842,9 +848,9 @@
 
     invoke-virtual {p0, v3}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
-    :cond_4
+    :cond_5
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->mStateImage:Lcom/airbnb/lottie/LottieAnimationView;
 
     invoke-virtual {p1, v3}, Landroid/view/View;->setVisibility(I)V
@@ -859,7 +865,7 @@
 
     move-result-object p1
 
-    const v0, 0x7f080dba
+    const v0, 0x7f080dbe
 
     const/4 v1, 0x0
 
@@ -867,25 +873,25 @@
 
     move-result-object p1
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_6
 
-    sget-object v0, LY/a;->f:LY/a;
+    sget-object v0, La0/a;->f:La0/a;
 
-    invoke-virtual {v0}, LY/a;->h()Z
+    invoke-virtual {v0}, La0/a;->h()Z
 
     move-result v0
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
     const v3, 0x7f060ab5
 
-    invoke-virtual {v1, v3, v0}, LY/d;->a(IZ)I
+    invoke-virtual {v1, v3, v0}, La0/d;->a(IZ)I
 
     move-result v0
 
     const/4 v1, 0x1
 
-    invoke-static {v0, v1}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v0, v1}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v0
 
@@ -895,33 +901,33 @@
 
     invoke-virtual {v0, p1}, Landroid/widget/ProgressBar;->setIndeterminateDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    :cond_5
-    sget-object p1, LA/t2;->f:LA/t2;
+    :cond_6
+    sget-object p1, LC/a2;->f:LC/a2;
 
-    iget-boolean p1, p1, LA/t2;->d:Z
+    iget-boolean p1, p1, LC/a2;->d:Z
 
-    if-eqz p1, :cond_6
+    if-eqz p1, :cond_7
 
     iget-object p1, p0, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
-    new-instance v0, LA3/k2;
+    new-instance v0, LC3/V1;
 
-    const/16 v1, 0x14
+    const/16 v1, 0x10
 
-    invoke-direct {v0, p0, v1}, LA3/k2;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, v1}, LC3/V1;-><init>(Ljava/lang/Object;I)V
 
     const-wide/16 v3, 0x64
 
     invoke-virtual {p1, v0, v3, v4}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    :cond_6
+    :cond_7
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->mProgressBar:Landroid/widget/ProgressBar;
 
     invoke-virtual {p0, v2}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
-    :cond_7
+    :cond_8
     iget-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/mimoji/MimojiAvatarAdapterMM$AvatarViewViewHolder;->mStateImage:Lcom/airbnb/lottie/LottieAnimationView;
 
     invoke-virtual {p1, v2}, Landroid/view/View;->setVisibility(I)V
@@ -934,8 +940,6 @@
 
     invoke-virtual {p0, v3}, Landroid/view/View;->setVisibility(I)V
 
-    :cond_8
-    :goto_0
     return-void
 .end method
 
@@ -977,12 +981,12 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
 
-    invoke-static {p0, v1}, Lr5/c;->g(Landroid/view/View;Z)V
+    invoke-static {p0, v1}, Lt5/c;->g(Landroid/view/View;Z)V
 
     return-void
 
     :cond_0
-    invoke-virtual {p1}, Lcom/xiaomi/mimoji/common/bean/AvatarItem;->d()Z
+    invoke-virtual {p1}, Lcom/xiaomi/mimoji/common/bean/AvatarItem;->e()Z
 
     move-result p1
 
@@ -1042,7 +1046,7 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BaseImageTextAdapter$BaseImageTextViewHolder;->mItemImageView:Landroid/widget/ImageView;
 
-    invoke-static {p0, p1}, Lr5/c;->g(Landroid/view/View;Z)V
+    invoke-static {p0, p1}, Lt5/c;->g(Landroid/view/View;Z)V
 
     return-void
 .end method

@@ -1,14 +1,14 @@
 .class final Landroidx/datastore/core/StorageConnectionKt$readData$2;
-.super Lqf/i;
+.super Ltf/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/q;
+.implements LCf/q;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/datastore/core/StorageConnectionKt;->readData(Landroidx/datastore/core/StorageConnection;Lof/e;)Ljava/lang/Object;
+    value = Landroidx/datastore/core/StorageConnectionKt;->readData(Landroidx/datastore/core/StorageConnection;Lrf/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,12 +18,12 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lqf/i;",
-        "Lzf/q<",
+        "Ltf/i;",
+        "LCf/q<",
         "Landroidx/datastore/core/ReadScope<",
         "TT;>;",
         "Ljava/lang/Boolean;",
-        "Lof/e<",
+        "Lrf/e<",
         "-TT;>;",
         "Ljava/lang/Object;",
         ">;"
@@ -50,7 +50,7 @@
     xi = 0x30
 .end annotation
 
-.annotation runtime Lqf/e;
+.annotation runtime Ltf/e;
     c = "androidx.datastore.core.StorageConnectionKt$readData$2"
     f = "StorageConnection.kt"
     l = {
@@ -67,12 +67,12 @@
 
 
 # direct methods
-.method public constructor <init>(Lof/e;)V
+.method public constructor <init>(Lrf/e;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Landroidx/datastore/core/StorageConnectionKt$readData$2;",
             ">;)V"
@@ -81,21 +81,21 @@
 
     const/4 v0, 0x3
 
-    invoke-direct {p0, v0, p1}, Lqf/i;-><init>(ILof/e;)V
+    invoke-direct {p0, v0, p1}, Ltf/i;-><init>(ILrf/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Landroidx/datastore/core/ReadScope;ZLof/e;)Ljava/lang/Object;
+.method public final invoke(Landroidx/datastore/core/ReadScope;ZLrf/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroidx/datastore/core/ReadScope<",
             "TT;>;Z",
-            "Lof/e<",
+            "Lrf/e<",
             "-TT;>;)",
             "Ljava/lang/Object;"
         }
@@ -104,11 +104,11 @@
     .line 1
     new-instance p0, Landroidx/datastore/core/StorageConnectionKt$readData$2;
 
-    invoke-direct {p0, p3}, Landroidx/datastore/core/StorageConnectionKt$readData$2;-><init>(Lof/e;)V
+    invoke-direct {p0, p3}, Landroidx/datastore/core/StorageConnectionKt$readData$2;-><init>(Lrf/e;)V
 
     iput-object p1, p0, Landroidx/datastore/core/StorageConnectionKt$readData$2;->L$0:Ljava/lang/Object;
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
 
     invoke-virtual {p0, p1}, Landroidx/datastore/core/StorageConnectionKt$readData$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -129,9 +129,9 @@
 
     move-result p2
 
-    check-cast p3, Lof/e;
+    check-cast p3, Lrf/e;
 
-    invoke-virtual {p0, p1, p2, p3}, Landroidx/datastore/core/StorageConnectionKt$readData$2;->invoke(Landroidx/datastore/core/ReadScope;ZLof/e;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2, p3}, Landroidx/datastore/core/StorageConnectionKt$readData$2;->invoke(Landroidx/datastore/core/ReadScope;ZLrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -141,7 +141,7 @@
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 3
 
-    sget-object v0, Lpf/a;->a:Lpf/a;
+    sget-object v0, Lsf/a;->a:Lsf/a;
 
     iget v1, p0, Landroidx/datastore/core/StorageConnectionKt$readData$2;->label:I
 
@@ -151,9 +151,9 @@
 
     if-ne v1, v2, :cond_0
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-object p1
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -165,7 +165,7 @@
     throw p0
 
     :cond_1
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     iget-object p1, p0, Landroidx/datastore/core/StorageConnectionKt$readData$2;->L$0:Ljava/lang/Object;
 
@@ -173,15 +173,14 @@
 
     iput v2, p0, Landroidx/datastore/core/StorageConnectionKt$readData$2;->label:I
 
-    invoke-interface {p1, p0}, Landroidx/datastore/core/ReadScope;->readData(Lof/e;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, Landroidx/datastore/core/ReadScope;->readData(Lrf/e;)Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
 
-    if-ne p1, v0, :cond_2
+    if-ne p0, v0, :cond_2
 
     return-object v0
 
     :cond_2
-    :goto_0
-    return-object p1
+    return-object p0
 .end method

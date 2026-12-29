@@ -39,9 +39,9 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$k;->a:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Hj(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/graphics/SurfaceTexture;)V
+    invoke-static {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Ij(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/graphics/SurfaceTexture;)V
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Aj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/graphics/SurfaceTexture;
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Bj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/graphics/SurfaceTexture;
 
     move-result-object p0
 
@@ -63,13 +63,13 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$k;->a:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Aj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/graphics/SurfaceTexture;
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Bj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/graphics/SurfaceTexture;
 
     move-result-object p2
 
     if-nez p2, :cond_0
 
-    invoke-static {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Hj(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/graphics/SurfaceTexture;)V
+    invoke-static {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Ij(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/graphics/SurfaceTexture;)V
 
     :cond_0
     return-void
@@ -80,13 +80,13 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$k;->a:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Aj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/graphics/SurfaceTexture;
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Bj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Landroid/graphics/SurfaceTexture;
 
     move-result-object v0
 
     if-nez v0, :cond_0
 
-    invoke-static {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Hj(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/graphics/SurfaceTexture;)V
+    invoke-static {p0, p1}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Ij(Lcom/android/camera/fragment/top/FragmentTopAlert;Landroid/graphics/SurfaceTexture;)V
 
     :cond_0
     return-void

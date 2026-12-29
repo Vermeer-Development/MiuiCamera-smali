@@ -137,19 +137,31 @@
 .end method
 
 .method public static printUsage()V
-    .locals 5
+    .locals 2
 
     sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
     const-string v1, "Usage: SlideShowRecordDumper [-escher] [-verbose] <filename>"
 
-    const-string v2, "Valid Options:"
+    invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    const-string v3, "-escher\t\t: dump contents of escher records"
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
-    const-string v4, "-verbose\t: dump binary contents of each record"
+    const-string v1, "Valid Options:"
 
-    invoke-static {v0, v1, v2, v3, v4}, LA/P;->j(Ljava/io/PrintStream;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
+    const-string v1, "-escher\t\t: dump contents of escher records"
+
+    invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
+    const-string v1, "-verbose\t: dump binary contents of each record"
+
+    invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -742,7 +754,7 @@
 
     const-string v6, " "
 
-    invoke-static {v3, v6}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v6}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -800,6 +812,8 @@
 
     invoke-virtual {v7, v8}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v7, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     new-instance v8, Ljava/lang/StringBuilder;
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
@@ -816,7 +830,7 @@
 
     invoke-virtual {v7, v8}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    const/4 v10, 0x0
+    const/4 v9, 0x0
 
     goto/16 :goto_3
 
@@ -907,6 +921,8 @@
 
     invoke-virtual {v4, v8}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     new-instance v8, Ljava/lang/StringBuilder;
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
@@ -925,15 +941,13 @@
 
     invoke-virtual {v4, v8}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v8, Ljava/lang/StringBuilder;
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v8, " Type is "
 
-    invoke-virtual {v8, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v8}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v9, " Type is "
-
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v8
 
     invoke-virtual {v7}, Lorg/apache/poi/hslf/record/Record;->getRecordType()J
 
@@ -943,25 +957,31 @@
 
     invoke-virtual {v8, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    invoke-virtual {v8, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     const-string v9, " -> "
 
-    const-string v10, " )"
+    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v8, v13, v9, v14, v10}, LJ/b;->h(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v8, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v9, " )"
+
+    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v8
 
     invoke-virtual {v4, v8}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v8, Ljava/lang/StringBuilder;
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
+    const-string v8, " Len is "
 
-    invoke-virtual {v8, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v8}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v9, " Len is "
-
-    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v8
 
     add-int/lit8 v9, v12, -0x8
 
@@ -989,41 +1009,43 @@
 
     invoke-virtual {v4, v8}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    iget-boolean v8, v0, Lorg/apache/poi/hslf/dev/SlideShowRecordDumper;->optEscher:Z
+    iget-boolean v4, v0, Lorg/apache/poi/hslf/dev/SlideShowRecordDumper;->optEscher:Z
 
-    if-eqz v8, :cond_4
+    if-eqz v4, :cond_4
 
-    const-string v8, "PPDrawing"
+    const-string v4, "PPDrawing"
 
-    invoke-virtual {v15, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v15, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v8
+    move-result v4
 
-    if-eqz v8, :cond_4
+    if-eqz v4, :cond_4
 
-    new-instance v8, Lorg/apache/poi/ddf/DefaultEscherRecordFactory;
+    new-instance v4, Lorg/apache/poi/ddf/DefaultEscherRecordFactory;
 
-    invoke-direct {v8}, Lorg/apache/poi/ddf/DefaultEscherRecordFactory;-><init>()V
+    invoke-direct {v4}, Lorg/apache/poi/ddf/DefaultEscherRecordFactory;-><init>()V
 
-    new-instance v9, Ljava/io/ByteArrayOutputStream;
+    new-instance v8, Ljava/io/ByteArrayOutputStream;
 
-    invoke-direct {v9}, Ljava/io/ByteArrayOutputStream;-><init>()V
+    invoke-direct {v8}, Ljava/io/ByteArrayOutputStream;-><init>()V
 
-    invoke-virtual {v7, v9}, Lorg/apache/poi/hslf/record/Record;->writeOut(Ljava/io/OutputStream;)V
+    invoke-virtual {v7, v8}, Lorg/apache/poi/hslf/record/Record;->writeOut(Ljava/io/OutputStream;)V
 
-    invoke-virtual {v9}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+    invoke-virtual {v8}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
 
-    move-result-object v9
+    move-result-object v8
 
-    const/4 v10, 0x0
+    const/4 v9, 0x0
 
-    invoke-virtual {v8, v9, v10}, Lorg/apache/poi/ddf/DefaultEscherRecordFactory;->createRecord([BI)Lorg/apache/poi/ddf/EscherRecord;
+    invoke-virtual {v4, v8, v9}, Lorg/apache/poi/ddf/DefaultEscherRecordFactory;->createRecord([BI)Lorg/apache/poi/ddf/EscherRecord;
 
-    move-result-object v11
+    move-result-object v10
 
-    invoke-virtual {v11, v9, v10, v8}, Lorg/apache/poi/ddf/EscherRecord;->fillFields([BILorg/apache/poi/ddf/EscherRecordFactory;)I
+    invoke-virtual {v10, v8, v9, v4}, Lorg/apache/poi/ddf/EscherRecord;->fillFields([BILorg/apache/poi/ddf/EscherRecordFactory;)I
 
-    invoke-virtual {v0, v11}, Lorg/apache/poi/hslf/dev/SlideShowRecordDumper;->printEscherRecord(Lorg/apache/poi/ddf/EscherRecord;)Ljava/lang/String;
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    invoke-virtual {v0, v10}, Lorg/apache/poi/hslf/dev/SlideShowRecordDumper;->printEscherRecord(Lorg/apache/poi/ddf/EscherRecord;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1032,38 +1054,42 @@
     goto :goto_2
 
     :cond_4
-    const/4 v10, 0x0
+    const/4 v9, 0x0
 
-    iget-boolean v8, v0, Lorg/apache/poi/hslf/dev/SlideShowRecordDumper;->optVerbose:Z
+    iget-boolean v4, v0, Lorg/apache/poi/hslf/dev/SlideShowRecordDumper;->optVerbose:Z
 
-    if-eqz v8, :cond_5
+    if-eqz v4, :cond_5
 
     invoke-virtual {v7}, Lorg/apache/poi/hslf/record/Record;->getChildRecords()[Lorg/apache/poi/hslf/record/Record;
 
-    move-result-object v8
+    move-result-object v4
 
-    if-nez v8, :cond_5
+    if-nez v4, :cond_5
 
     invoke-virtual {v0, v7}, Lorg/apache/poi/hslf/dev/SlideShowRecordDumper;->getPrintableRecordContents(Lorg/apache/poi/hslf/record/Record;)Ljava/lang/String;
 
-    move-result-object v8
+    move-result-object v4
 
-    new-instance v9, Ljava/lang/StringBuilder;
+    sget-object v8, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v9}, Ljava/lang/StringBuilder;-><init>()V
+    new-instance v10, Ljava/lang/StringBuilder;
 
-    invoke-virtual {v9, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v9, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v10, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v9}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v10, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-object v8
+    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v4, v8}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    move-result-object v4
+
+    invoke-virtual {v8, v4}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     :cond_5
     :goto_2
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     invoke-virtual {v4}, Ljava/io/PrintStream;->println()V
 
     invoke-virtual {v7}, Lorg/apache/poi/hslf/record/Record;->getChildRecords()[Lorg/apache/poi/hslf/record/Record;

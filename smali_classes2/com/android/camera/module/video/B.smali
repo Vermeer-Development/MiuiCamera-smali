@@ -93,21 +93,21 @@
 
     sput-object v0, Lcom/android/camera/module/video/B;->d:Landroid/util/Size;
 
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    iget-object v1, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->o0()Ljava/util/HashMap;
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->o0()Ljava/util/HashMap;
 
     move-result-object v1
 
     sput-object v1, Lcom/android/camera/module/video/B;->e:Ljava/util/Map;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v0}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->p0()Ljava/util/HashMap;
+    invoke-virtual {v0}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->p0()Ljava/util/HashMap;
 
     move-result-object v0
 
@@ -203,11 +203,11 @@
 
     move-result-object p1
 
-    invoke-static {}, LF3/f;->V()LF3/f;
+    invoke-static {}, LH3/f;->V()LH3/f;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LF3/f;->R()LZ5/d;
+    invoke-virtual {v0}, LH3/f;->R()Lb6/c;
 
     move-result-object v0
 
@@ -221,7 +221,7 @@
 
     if-eqz v0, :cond_2
 
-    invoke-static {v0}, LZ5/e;->F3(LZ5/d;)Z
+    invoke-static {v0}, Lb6/d;->z3(Lb6/c;)Z
 
     move-result v0
 
@@ -280,12 +280,12 @@
 
     move-result p0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     iget p0, p0, Landroid/media/CamcorderProfile;->videoBitRate:I
 
-    goto :goto_1
+    return p0
 
     :cond_2
     sget-object v0, Lcom/android/camera/module/video/B;->f:Ljava/util/Map;
@@ -349,9 +349,7 @@
     iput p1, p0, Landroid/media/CamcorderProfile;->audioSampleRate:I
 
     :cond_4
-    move p0, v0
-
-    goto :goto_1
+    return v0
 
     :cond_5
     invoke-virtual {v2, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
@@ -364,7 +362,6 @@
 
     iget p0, p0, Landroid/media/CamcorderProfile;->videoBitRate:I
 
-    :goto_1
     return p0
 .end method
 
@@ -389,7 +386,7 @@
 
     const-string v2, ":"
 
-    invoke-static {v0, v1, p1, v2}, LA/P2;->f(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p1, v2}, LA2/l;->m(Ljava/lang/StringBuilder;IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -411,12 +408,12 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const-string v0, "TRUECOLOUR: no pre-defined bitrate for "
 
-    invoke-static {v0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -430,6 +427,5 @@
 
     iget p0, p0, Landroid/media/CamcorderProfile;->videoBitRate:I
 
-    :goto_0
     return p0
 .end method

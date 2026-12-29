@@ -15,5 +15,5 @@
 
 
 # virtual methods
-.method public abstract g0(I)V
+.method public abstract h0(I)V
 .end method

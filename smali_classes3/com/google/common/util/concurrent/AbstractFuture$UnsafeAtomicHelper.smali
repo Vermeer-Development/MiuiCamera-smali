@@ -55,7 +55,7 @@
 
     check-cast v1, Lsun/misc/Unsafe;
     :try_end_1
-    .catch Ljava/security/PrivilegedActionException; {:try_start_1 .. :try_end_1} :catch_2
+    .catch Ljava/security/PrivilegedActionException; {:try_start_1 .. :try_end_1} :catch_3
 
     :goto_0
     :try_start_2
@@ -123,14 +123,18 @@
 
     sput-object v1, Lcom/google/common/util/concurrent/AbstractFuture$UnsafeAtomicHelper;->UNSAFE:Lsun/misc/Unsafe;
     :try_end_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Ljava/lang/NoSuchFieldException; {:try_start_2 .. :try_end_2} :catch_2
+    .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_1
 
     return-void
 
     :catch_1
     move-exception v0
 
-    invoke-static {v0}, Lcom/google/common/base/Throwables;->throwIfUnchecked(Ljava/lang/Throwable;)V
+    throw v0
+
+    :catch_2
+    move-exception v0
 
     new-instance v1, Ljava/lang/RuntimeException;
 
@@ -138,7 +142,7 @@
 
     throw v1
 
-    :catch_2
+    :catch_3
     move-exception v0
 
     new-instance v1, Ljava/lang/RuntimeException;
@@ -178,10 +182,6 @@
 # virtual methods
 .method public casListeners(Lcom/google/common/util/concurrent/AbstractFuture;Lcom/google/common/util/concurrent/AbstractFuture$Listener;Lcom/google/common/util/concurrent/AbstractFuture$Listener;)Z
     .locals 6
-    .param p2    # Lcom/google/common/util/concurrent/AbstractFuture$Listener;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -203,7 +203,7 @@
 
     move-object v5, p3
 
-    invoke-static/range {v0 .. v5}, Lcom/google/common/util/concurrent/a;->a(Lsun/misc/Unsafe;Lcom/google/common/util/concurrent/AbstractFuture;JLjava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static/range {v0 .. v5}, Lcom/google/common/util/concurrent/d;->a(Lsun/misc/Unsafe;Lcom/google/common/util/concurrent/AbstractFuture;JLjava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p0
 
@@ -212,10 +212,6 @@
 
 .method public casValue(Lcom/google/common/util/concurrent/AbstractFuture;Ljava/lang/Object;Ljava/lang/Object;)Z
     .locals 6
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -237,7 +233,7 @@
 
     move-object v5, p3
 
-    invoke-static/range {v0 .. v5}, Lcom/google/common/util/concurrent/a;->a(Lsun/misc/Unsafe;Lcom/google/common/util/concurrent/AbstractFuture;JLjava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static/range {v0 .. v5}, Lcom/google/common/util/concurrent/d;->a(Lsun/misc/Unsafe;Lcom/google/common/util/concurrent/AbstractFuture;JLjava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p0
 
@@ -246,14 +242,6 @@
 
 .method public casWaiters(Lcom/google/common/util/concurrent/AbstractFuture;Lcom/google/common/util/concurrent/AbstractFuture$Waiter;Lcom/google/common/util/concurrent/AbstractFuture$Waiter;)Z
     .locals 6
-    .param p2    # Lcom/google/common/util/concurrent/AbstractFuture$Waiter;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p3    # Lcom/google/common/util/concurrent/AbstractFuture$Waiter;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -275,19 +263,81 @@
 
     move-object v5, p3
 
-    invoke-static/range {v0 .. v5}, Lcom/google/common/util/concurrent/a;->a(Lsun/misc/Unsafe;Lcom/google/common/util/concurrent/AbstractFuture;JLjava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static/range {v0 .. v5}, Lcom/google/common/util/concurrent/d;->a(Lsun/misc/Unsafe;Lcom/google/common/util/concurrent/AbstractFuture;JLjava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p0
 
     return p0
 .end method
 
+.method public gasListeners(Lcom/google/common/util/concurrent/AbstractFuture;Lcom/google/common/util/concurrent/AbstractFuture$Listener;)Lcom/google/common/util/concurrent/AbstractFuture$Listener;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/common/util/concurrent/AbstractFuture<",
+            "*>;",
+            "Lcom/google/common/util/concurrent/AbstractFuture$Listener;",
+            ")",
+            "Lcom/google/common/util/concurrent/AbstractFuture$Listener;"
+        }
+    .end annotation
+
+    :cond_0
+    invoke-static {p1}, Lcom/google/common/util/concurrent/AbstractFuture;->access$700(Lcom/google/common/util/concurrent/AbstractFuture;)Lcom/google/common/util/concurrent/AbstractFuture$Listener;
+
+    move-result-object v0
+
+    if-ne p2, v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {p0, p1, v0, p2}, Lcom/google/common/util/concurrent/AbstractFuture$UnsafeAtomicHelper;->casListeners(Lcom/google/common/util/concurrent/AbstractFuture;Lcom/google/common/util/concurrent/AbstractFuture$Listener;Lcom/google/common/util/concurrent/AbstractFuture$Listener;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    :goto_0
+    return-object v0
+.end method
+
+.method public gasWaiters(Lcom/google/common/util/concurrent/AbstractFuture;Lcom/google/common/util/concurrent/AbstractFuture$Waiter;)Lcom/google/common/util/concurrent/AbstractFuture$Waiter;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/google/common/util/concurrent/AbstractFuture<",
+            "*>;",
+            "Lcom/google/common/util/concurrent/AbstractFuture$Waiter;",
+            ")",
+            "Lcom/google/common/util/concurrent/AbstractFuture$Waiter;"
+        }
+    .end annotation
+
+    :cond_0
+    invoke-static {p1}, Lcom/google/common/util/concurrent/AbstractFuture;->access$800(Lcom/google/common/util/concurrent/AbstractFuture;)Lcom/google/common/util/concurrent/AbstractFuture$Waiter;
+
+    move-result-object v0
+
+    if-ne p2, v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {p0, p1, v0, p2}, Lcom/google/common/util/concurrent/AbstractFuture$UnsafeAtomicHelper;->casWaiters(Lcom/google/common/util/concurrent/AbstractFuture;Lcom/google/common/util/concurrent/AbstractFuture$Waiter;Lcom/google/common/util/concurrent/AbstractFuture$Waiter;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    :goto_0
+    return-object v0
+.end method
+
 .method public putNext(Lcom/google/common/util/concurrent/AbstractFuture$Waiter;Lcom/google/common/util/concurrent/AbstractFuture$Waiter;)V
     .locals 2
-    .param p2    # Lcom/google/common/util/concurrent/AbstractFuture$Waiter;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     sget-object p0, Lcom/google/common/util/concurrent/AbstractFuture$UnsafeAtomicHelper;->UNSAFE:Lsun/misc/Unsafe;
 

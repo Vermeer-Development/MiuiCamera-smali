@@ -82,7 +82,7 @@
 
     if-nez v0, :cond_0
 
-    return p1
+    goto :goto_0
 
     .line 6
     :cond_0
@@ -112,6 +112,7 @@
     return p0
 
     :catchall_0
+    :goto_0
     return p1
 .end method
 
@@ -160,7 +161,7 @@
 
     if-nez v0, :cond_0
 
-    return p1
+    goto :goto_0
 
     .line 4
     :cond_0
@@ -190,5 +191,6 @@
     return p0
 
     :catchall_0
+    :goto_0
     return p1
 .end method

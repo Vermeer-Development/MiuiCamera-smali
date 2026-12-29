@@ -161,7 +161,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :catch_0
     move-exception p0
@@ -173,7 +173,6 @@
     invoke-static {v0, v1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :cond_2
-    :goto_2
     return-void
 .end method
 
@@ -260,14 +259,12 @@
     :catch_0
     move-exception v0
 
-    move-object v3, v0
-
     :try_start_3
-    sget-object v0, Lcom/faceunity/pta_helper/video/MediaAudioFileEncoder;->TAG:Ljava/lang/String;
+    sget-object v3, Lcom/faceunity/pta_helper/video/MediaAudioFileEncoder;->TAG:Ljava/lang/String;
 
-    const-string/jumbo v4, "start wait"
+    const-string v4, "start wait"
 
-    invoke-static {v0, v4, v3}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+    invoke-static {v3, v4, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     goto :goto_0
 
@@ -380,7 +377,7 @@
 
     if-eqz v0, :cond_4
 
-    invoke-virtual/range {p0 .. p0}, Lcom/faceunity/pta_helper/video/MediaEncoder;->getPTSUs()J
+    invoke-virtual {v1}, Lcom/faceunity/pta_helper/video/MediaEncoder;->getPTSUs()J
 
     move-result-wide v8
 
@@ -391,7 +388,7 @@
 
     const/4 v12, 0x0
 
-    invoke-virtual/range {p0 .. p0}, Lcom/faceunity/pta_helper/video/MediaEncoder;->getPTSUs()J
+    invoke-virtual {v1}, Lcom/faceunity/pta_helper/video/MediaEncoder;->getPTSUs()J
 
     move-result-wide v14
 
@@ -418,7 +415,7 @@
     goto :goto_3
 
     :cond_5
-    invoke-virtual/range {p0 .. p0}, Lcom/faceunity/pta_helper/video/MediaAudioFileEncoder;->release()V
+    invoke-virtual {v1}, Lcom/faceunity/pta_helper/video/MediaAudioFileEncoder;->release()V
 
     return-void
 

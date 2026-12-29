@@ -607,7 +607,9 @@
 
     invoke-static {p0, p1}, Lcom/google/zxing/qrcode/detector/FinderPatternFinder;->centerFromEnd([II)F
 
-    move-result v5
+    move-result p0
+
+    return p0
 
     :cond_d
     :goto_6
@@ -852,7 +854,9 @@
 
     invoke-static {p0, p1}, Lcom/google/zxing/qrcode/detector/FinderPatternFinder;->centerFromEnd([II)F
 
-    move-result v5
+    move-result p0
+
+    return p0
 
     :cond_d
     :goto_6
@@ -1127,7 +1131,7 @@
 
     if-gez p0, :cond_3
 
-    move v0, v3
+    return v3
 
     :cond_3
     return v0
@@ -1262,7 +1266,7 @@
 
     if-gez p0, :cond_3
 
-    move v0, v3
+    return v3
 
     :cond_3
     return v0
@@ -1389,7 +1393,9 @@
 
     if-gtz p0, :cond_4
 
-    const/4 v2, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_4
     return v2
@@ -1456,11 +1462,11 @@
 
     new-array v1, v2, [Lcom/google/zxing/qrcode/detector/FinderPattern;
 
-    const/4 v2, 0x0
+    const-wide v5, 0x7fefffffffffffffL    # Double.MAX_VALUE
 
-    move v3, v2
+    move-wide v7, v5
 
-    const-wide v7, 0x7fefffffffffffffL    # Double.MAX_VALUE
+    const/4 v3, 0x0
 
     :cond_2
     iget-object v9, v0, Lcom/google/zxing/qrcode/detector/FinderPatternFinder;->possibleCenters:Ljava/util/List;
@@ -1489,7 +1495,7 @@
 
     move v11, v3
 
-    :cond_3
+    :goto_1
     iget-object v12, v0, Lcom/google/zxing/qrcode/detector/FinderPatternFinder;->possibleCenters:Ljava/util/List;
 
     invoke-interface {v12}, Ljava/util/List;->size()I
@@ -1516,155 +1522,161 @@
 
     add-int/lit8 v11, v11, 0x1
 
-    move v5, v11
+    move/from16 v17, v4
 
-    :goto_1
-    iget-object v6, v0, Lcom/google/zxing/qrcode/detector/FinderPatternFinder;->possibleCenters:Ljava/util/List;
+    move v2, v11
 
-    invoke-interface {v6}, Ljava/util/List;->size()I
+    const/16 v16, 0x0
 
-    move-result v6
+    :goto_2
+    iget-object v4, v0, Lcom/google/zxing/qrcode/detector/FinderPatternFinder;->possibleCenters:Ljava/util/List;
 
-    if-ge v5, v6, :cond_3
+    invoke-interface {v4}, Ljava/util/List;->size()I
 
-    iget-object v6, v0, Lcom/google/zxing/qrcode/detector/FinderPatternFinder;->possibleCenters:Ljava/util/List;
+    move-result v4
 
-    invoke-interface {v6, v5}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    if-ge v2, v4, :cond_a
 
-    move-result-object v6
+    iget-object v4, v0, Lcom/google/zxing/qrcode/detector/FinderPatternFinder;->possibleCenters:Ljava/util/List;
 
-    check-cast v6, Lcom/google/zxing/qrcode/detector/FinderPattern;
+    invoke-interface {v4, v2}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    invoke-virtual {v6}, Lcom/google/zxing/qrcode/detector/FinderPattern;->getEstimatedModuleSize()F
+    move-result-object v4
 
-    move-result v16
+    check-cast v4, Lcom/google/zxing/qrcode/detector/FinderPattern;
 
-    const v17, 0x3fb33333    # 1.4f
+    invoke-virtual {v4}, Lcom/google/zxing/qrcode/detector/FinderPattern;->getEstimatedModuleSize()F
 
-    mul-float v17, v17, v10
+    move-result v18
 
-    cmpl-float v16, v16, v17
+    const v19, 0x3fb33333    # 1.4f
 
-    if-lez v16, :cond_4
+    mul-float v19, v19, v10
 
-    goto :goto_5
+    cmpl-float v18, v18, v19
 
-    :cond_4
-    invoke-static {v12, v6}, Lcom/google/zxing/qrcode/detector/FinderPatternFinder;->squaredDistance(Lcom/google/zxing/qrcode/detector/FinderPattern;Lcom/google/zxing/qrcode/detector/FinderPattern;)D
+    if-lez v18, :cond_3
 
-    move-result-wide v16
+    goto :goto_7
 
-    invoke-static {v9, v6}, Lcom/google/zxing/qrcode/detector/FinderPatternFinder;->squaredDistance(Lcom/google/zxing/qrcode/detector/FinderPattern;Lcom/google/zxing/qrcode/detector/FinderPattern;)D
+    :cond_3
+    invoke-static {v12, v4}, Lcom/google/zxing/qrcode/detector/FinderPatternFinder;->squaredDistance(Lcom/google/zxing/qrcode/detector/FinderPattern;Lcom/google/zxing/qrcode/detector/FinderPattern;)D
 
     move-result-wide v18
 
-    cmpg-double v20, v14, v16
+    invoke-static {v9, v4}, Lcom/google/zxing/qrcode/detector/FinderPatternFinder;->squaredDistance(Lcom/google/zxing/qrcode/detector/FinderPattern;Lcom/google/zxing/qrcode/detector/FinderPattern;)D
 
-    if-gez v20, :cond_7
+    move-result-wide v20
 
-    cmpl-double v20, v16, v18
+    cmpg-double v22, v14, v18
 
-    if-lez v20, :cond_6
+    if-gez v22, :cond_6
 
-    cmpg-double v20, v14, v18
+    cmpl-double v22, v18, v20
 
-    if-gez v20, :cond_5
+    if-lez v22, :cond_5
 
+    cmpg-double v22, v14, v20
+
+    if-gez v22, :cond_4
+
+    :goto_3
+    move-wide/from16 v22, v14
+
+    goto :goto_6
+
+    :cond_4
+    move-wide/from16 v22, v20
+
+    :goto_4
     move-wide/from16 v20, v14
 
-    goto :goto_4
+    goto :goto_6
 
     :cond_5
+    move-wide/from16 v22, v20
+
     move-wide/from16 v20, v18
 
-    :goto_2
-    move-wide/from16 v18, v14
+    move-wide/from16 v18, v22
 
-    goto :goto_4
+    goto :goto_3
 
     :cond_6
-    move-wide/from16 v20, v14
+    cmpg-double v22, v18, v20
 
-    move-wide/from16 v24, v16
+    if-gez v22, :cond_8
 
-    move-wide/from16 v16, v18
+    cmpg-double v22, v14, v20
 
-    move-wide/from16 v18, v24
+    if-gez v22, :cond_7
+
+    move-wide/from16 v22, v18
+
+    move-wide/from16 v18, v20
 
     goto :goto_4
 
     :cond_7
-    cmpg-double v20, v16, v18
+    move-wide/from16 v22, v18
 
-    if-gez v20, :cond_9
+    :goto_5
+    move-wide/from16 v18, v14
 
-    cmpg-double v20, v14, v18
-
-    if-gez v20, :cond_8
-
-    move-wide/from16 v20, v16
-
-    move-wide/from16 v16, v18
-
-    goto :goto_2
+    goto :goto_6
 
     :cond_8
-    move-wide/from16 v20, v16
+    move-wide/from16 v22, v20
 
-    :goto_3
-    move-wide/from16 v16, v14
-
-    goto :goto_4
-
-    :cond_9
     move-wide/from16 v20, v18
 
-    move-wide/from16 v18, v16
+    goto :goto_5
 
-    goto :goto_3
+    :goto_6
+    const-wide/high16 v24, 0x4000000000000000L    # 2.0
 
-    :goto_4
-    const-wide/high16 v22, 0x4000000000000000L    # 2.0
+    mul-double v20, v20, v24
 
-    mul-double v18, v18, v22
+    sub-double v20, v18, v20
 
-    sub-double v18, v16, v18
+    invoke-static/range {v20 .. v21}, Ljava/lang/Math;->abs(D)D
+
+    move-result-wide v20
+
+    mul-double v22, v22, v24
+
+    sub-double v18, v18, v22
 
     invoke-static/range {v18 .. v19}, Ljava/lang/Math;->abs(D)D
 
     move-result-wide v18
 
-    mul-double v20, v20, v22
+    add-double v18, v18, v20
 
-    sub-double v16, v16, v20
+    cmpg-double v20, v18, v7
 
-    invoke-static/range {v16 .. v17}, Ljava/lang/Math;->abs(D)D
+    if-gez v20, :cond_9
 
-    move-result-wide v16
-
-    add-double v16, v16, v18
-
-    cmpg-double v18, v16, v7
-
-    if-gez v18, :cond_a
-
-    aput-object v9, v1, v2
+    aput-object v9, v1, v16
 
     aput-object v12, v1, v13
 
-    aput-object v6, v1, v4
+    aput-object v4, v1, v17
 
-    move-wide/from16 v7, v16
+    move-wide/from16 v7, v18
+
+    :cond_9
+    :goto_7
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_2
 
     :cond_a
-    :goto_5
-    add-int/lit8 v5, v5, 0x1
+    move/from16 v4, v17
 
-    goto :goto_1
+    goto/16 :goto_1
 
     :cond_b
-    const-wide v5, 0x7fefffffffffffffL    # Double.MAX_VALUE
-
     cmpl-double v0, v7, v5
 
     if-eqz v0, :cond_c

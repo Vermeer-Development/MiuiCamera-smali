@@ -22,7 +22,7 @@
         "",
         "Landroidx/fragment/app/strictmode/Violation;",
         "violation",
-        "Lkf/A;",
+        "Lnf/x;",
         "onViolation",
         "(Landroidx/fragment/app/strictmode/Violation;)V",
         "fragment_release"

@@ -22,10 +22,10 @@
         "",
         "<init>",
         "()V",
-        "Ldh/a;",
+        "Lhh/a;",
         "Lcom/google/firebase/sessions/settings/SessionConfigs;",
         "serializer",
-        "()Ldh/a;",
+        "()Lhh/a;",
         "com.google.firebase-firebase-sessions"
     }
     k = 0x1
@@ -59,12 +59,12 @@
 
 
 # virtual methods
-.method public final serializer()Ldh/a;
+.method public final serializer()Lhh/a;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Ldh/a<",
+            "Lhh/a<",
             "Lcom/google/firebase/sessions/settings/SessionConfigs;",
             ">;"
         }

@@ -155,7 +155,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 10
+    .locals 9
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -202,36 +202,34 @@
     .line 9
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v8
+    move-result-object v0
 
     .line 10
-    new-instance v9, Lcom/google/android/material/internal/CollapsingTextHelper;
+    new-instance v8, Lcom/google/android/material/internal/CollapsingTextHelper;
 
-    invoke-direct {v9, p0}, Lcom/google/android/material/internal/CollapsingTextHelper;-><init>(Landroid/view/View;)V
+    invoke-direct {v8, p0}, Lcom/google/android/material/internal/CollapsingTextHelper;-><init>(Landroid/view/View;)V
 
-    iput-object v9, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->collapsingTextHelper:Lcom/google/android/material/internal/CollapsingTextHelper;
+    iput-object v8, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->collapsingTextHelper:Lcom/google/android/material/internal/CollapsingTextHelper;
 
     .line 11
-    sget-object v0, Lcom/google/android/material/animation/AnimationUtils;->DECELERATE_INTERPOLATOR:Landroid/animation/TimeInterpolator;
+    sget-object v1, Lcom/google/android/material/animation/AnimationUtils;->DECELERATE_INTERPOLATOR:Landroid/animation/TimeInterpolator;
 
-    invoke-virtual {v9, v0}, Lcom/google/android/material/internal/CollapsingTextHelper;->setTextSizeInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-virtual {v8, v1}, Lcom/google/android/material/internal/CollapsingTextHelper;->setTextSizeInterpolator(Landroid/animation/TimeInterpolator;)V
 
     .line 12
-    invoke-virtual {v9, v7}, Lcom/google/android/material/internal/CollapsingTextHelper;->setRtlTextDirectionHeuristicsEnabled(Z)V
+    invoke-virtual {v8, v7}, Lcom/google/android/material/internal/CollapsingTextHelper;->setRtlTextDirectionHeuristicsEnabled(Z)V
 
     .line 13
-    new-instance v0, Lcom/google/android/material/elevation/ElevationOverlayProvider;
+    new-instance v1, Lcom/google/android/material/elevation/ElevationOverlayProvider;
 
-    invoke-direct {v0, v8}, Lcom/google/android/material/elevation/ElevationOverlayProvider;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, v0}, Lcom/google/android/material/elevation/ElevationOverlayProvider;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->elevationOverlayProvider:Lcom/google/android/material/elevation/ElevationOverlayProvider;
+    iput-object v1, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->elevationOverlayProvider:Lcom/google/android/material/elevation/ElevationOverlayProvider;
 
     .line 14
     sget-object v2, Lcom/google/android/material/R$styleable;->CollapsingToolbarLayout:[I
 
     new-array v5, v7, [I
-
-    move-object v0, v8
 
     move-object v1, p2
 
@@ -245,28 +243,28 @@
     .line 16
     sget p3, Lcom/google/android/material/R$styleable;->CollapsingToolbarLayout_expandedTitleGravity:I
 
-    const v0, 0x800053
+    const v1, 0x800053
 
     .line 17
-    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result p3
 
     .line 18
-    invoke-virtual {v9, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setExpandedTextGravity(I)V
+    invoke-virtual {v8, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setExpandedTextGravity(I)V
 
     .line 19
     sget p3, Lcom/google/android/material/R$styleable;->CollapsingToolbarLayout_collapsedTitleGravity:I
 
-    const v0, 0x800013
+    const v1, 0x800013
 
     .line 20
-    invoke-virtual {p2, p3, v0}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p2, p3, v1}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result p3
 
     .line 21
-    invoke-virtual {v9, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setCollapsedTextGravity(I)V
+    invoke-virtual {v8, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setCollapsedTextGravity(I)V
 
     .line 22
     sget p3, Lcom/google/android/material/R$styleable;->CollapsingToolbarLayout_expandedTitleMargin:I
@@ -289,9 +287,9 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
     .line 25
     invoke-virtual {p2, p3, v7}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -306,9 +304,9 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_1
+    if-eqz v1, :cond_1
 
     .line 27
     invoke-virtual {p2, p3, v7}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -323,9 +321,9 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_2
+    if-eqz v1, :cond_2
 
     .line 29
     invoke-virtual {p2, p3, v7}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -340,9 +338,9 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_3
+    if-eqz v1, :cond_3
 
     .line 31
     invoke-virtual {p2, p3, v7}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
@@ -373,21 +371,21 @@
     .line 34
     sget p3, Lcom/google/android/material/R$style;->TextAppearance_Design_CollapsingToolbar_Expanded:I
 
-    invoke-virtual {v9, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setExpandedTextAppearance(I)V
+    invoke-virtual {v8, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setExpandedTextAppearance(I)V
 
     .line 35
     sget p3, Landroidx/appcompat/R$style;->TextAppearance_AppCompat_Widget_ActionBar_Title:I
 
-    invoke-virtual {v9, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setCollapsedTextAppearance(I)V
+    invoke-virtual {v8, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setCollapsedTextAppearance(I)V
 
     .line 36
     sget p3, Lcom/google/android/material/R$styleable;->CollapsingToolbarLayout_expandedTitleTextAppearance:I
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_4
+    if-eqz v1, :cond_4
 
     .line 37
     invoke-virtual {p2, p3, v7}, Landroid/content/res/TypedArray;->getResourceId(II)I
@@ -395,7 +393,7 @@
     move-result p3
 
     .line 38
-    invoke-virtual {v9, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setExpandedTextAppearance(I)V
+    invoke-virtual {v8, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setExpandedTextAppearance(I)V
 
     .line 39
     :cond_4
@@ -403,9 +401,9 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_5
+    if-eqz v1, :cond_5
 
     .line 40
     invoke-virtual {p2, p3, v7}, Landroid/content/res/TypedArray;->getResourceId(II)I
@@ -413,7 +411,7 @@
     move-result p3
 
     .line 41
-    invoke-virtual {v9, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setCollapsedTextAppearance(I)V
+    invoke-virtual {v8, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setCollapsedTextAppearance(I)V
 
     .line 42
     :cond_5
@@ -421,9 +419,9 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_6
+    if-eqz v1, :cond_6
 
     .line 43
     invoke-virtual {p2, p3, v6}, Landroid/content/res/TypedArray;->getInt(II)I
@@ -444,17 +442,17 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_7
+    if-eqz v1, :cond_7
 
     .line 47
-    invoke-static {v8, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object p3
 
     .line 48
-    invoke-virtual {v9, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setExpandedTextColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v8, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setExpandedTextColor(Landroid/content/res/ColorStateList;)V
 
     .line 49
     :cond_7
@@ -462,17 +460,17 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_8
+    if-eqz v1, :cond_8
 
     .line 50
-    invoke-static {v8, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {v0, p2, p3}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object p3
 
     .line 51
-    invoke-virtual {v9, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setCollapsedTextColor(Landroid/content/res/ColorStateList;)V
+    invoke-virtual {v8, p3}, Lcom/google/android/material/internal/CollapsingTextHelper;->setCollapsedTextColor(Landroid/content/res/ColorStateList;)V
 
     .line 52
     :cond_8
@@ -490,16 +488,16 @@
 
     invoke-virtual {p2, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_9
+    if-eqz v1, :cond_9
 
     .line 55
     invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getInt(II)I
 
     move-result p1
 
-    invoke-virtual {v9, p1}, Lcom/google/android/material/internal/CollapsingTextHelper;->setMaxLines(I)V
+    invoke-virtual {v8, p1}, Lcom/google/android/material/internal/CollapsingTextHelper;->setMaxLines(I)V
 
     .line 56
     :cond_9
@@ -517,12 +515,12 @@
     move-result p1
 
     .line 58
-    invoke-static {v8, p1}, Landroid/view/animation/AnimationUtils;->loadInterpolator(Landroid/content/Context;I)Landroid/view/animation/Interpolator;
+    invoke-static {v0, p1}, Landroid/view/animation/AnimationUtils;->loadInterpolator(Landroid/content/Context;I)Landroid/view/animation/Interpolator;
 
     move-result-object p1
 
     .line 59
-    invoke-virtual {v9, p1}, Lcom/google/android/material/internal/CollapsingTextHelper;->setPositionInterpolator(Landroid/animation/TimeInterpolator;)V
+    invoke-virtual {v8, p1}, Lcom/google/android/material/internal/CollapsingTextHelper;->setPositionInterpolator(Landroid/animation/TimeInterpolator;)V
 
     .line 60
     :cond_a
@@ -535,9 +533,9 @@
 
     move-result p1
 
-    int-to-long v0, p1
+    int-to-long v1, p1
 
-    iput-wide v0, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->scrimAnimationDuration:J
+    iput-wide v1, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->scrimAnimationDuration:J
 
     .line 62
     sget p1, Lcom/google/android/material/R$attr;->motionEasingStandardInterpolator:I
@@ -545,7 +543,7 @@
     sget-object p3, Lcom/google/android/material/animation/AnimationUtils;->FAST_OUT_LINEAR_IN_INTERPOLATOR:Landroid/animation/TimeInterpolator;
 
     .line 63
-    invoke-static {v8, p1, p3}, Lcom/google/android/material/motion/MotionUtils;->resolveThemeInterpolator(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {v0, p1, p3}, Lcom/google/android/material/motion/MotionUtils;->resolveThemeInterpolator(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     move-result-object p3
 
@@ -555,7 +553,7 @@
     sget-object p3, Lcom/google/android/material/animation/AnimationUtils;->LINEAR_OUT_SLOW_IN_INTERPOLATOR:Landroid/animation/TimeInterpolator;
 
     .line 65
-    invoke-static {v8, p1, p3}, Lcom/google/android/material/motion/MotionUtils;->resolveThemeInterpolator(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {v0, p1, p3}, Lcom/google/android/material/motion/MotionUtils;->resolveThemeInterpolator(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     move-result-object p1
 
@@ -1038,13 +1036,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private static isToolbar(Landroid/view/View;)Z
@@ -1063,13 +1060,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1082,30 +1078,29 @@
 
     const/4 v2, 0x1
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_2
 
     if-ne v0, p0, :cond_0
 
-    goto :goto_1
-
-    :cond_0
-    if-ne p1, v0, :cond_2
-
-    :goto_0
-    move v1, v2
-
-    goto :goto_2
-
-    :cond_1
-    :goto_1
-    iget-object p0, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->toolbar:Landroid/view/ViewGroup;
-
-    if-ne p1, p0, :cond_2
-
     goto :goto_0
 
+    :cond_0
+    if-ne p1, v0, :cond_1
+
+    return v2
+
+    :cond_1
+    return v1
+
     :cond_2
-    :goto_2
+    :goto_0
+    iget-object p0, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->toolbar:Landroid/view/ViewGroup;
+
+    if-ne p1, p0, :cond_3
+
+    return v2
+
+    :cond_3
     return v1
 .end method
 
@@ -1757,7 +1752,7 @@
     goto :goto_1
 
     :cond_1
-    move v1, v2
+    return v2
 
     :cond_2
     :goto_1
@@ -2270,12 +2265,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2452,19 +2446,27 @@
 .end method
 
 .method public onLayout(ZIIII)V
-    .locals 8
+    .locals 5
 
     invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
 
-    iget-object p1, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->lastInsets:Landroidx/core/view/WindowInsetsCompat;
+    move p1, p2
+
+    move p2, p3
+
+    move p3, p4
+
+    move p4, p5
+
+    iget-object p5, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->lastInsets:Landroidx/core/view/WindowInsetsCompat;
 
     const/4 v0, 0x0
 
-    if-eqz p1, :cond_1
+    if-eqz p5, :cond_1
 
-    invoke-virtual {p1}, Landroidx/core/view/WindowInsetsCompat;->getSystemWindowInsetTop()I
+    invoke-virtual {p5}, Landroidx/core/view/WindowInsetsCompat;->getSystemWindowInsetTop()I
 
-    move-result p1
+    move-result p5
 
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
@@ -2489,9 +2491,9 @@
 
     move-result v4
 
-    if-ge v4, p1, :cond_0
+    if-ge v4, p5, :cond_0
 
-    invoke-static {v3, p1}, Landroidx/core/view/ViewCompat;->offsetTopAndBottom(Landroid/view/View;I)V
+    invoke-static {v3, p5}, Landroidx/core/view/ViewCompat;->offsetTopAndBottom(Landroid/view/View;I)V
 
     :cond_0
     add-int/lit8 v2, v2, 0x1
@@ -2501,12 +2503,12 @@
     :cond_1
     invoke-virtual {p0}, Landroid/view/ViewGroup;->getChildCount()I
 
-    move-result p1
+    move-result p5
 
     move v1, v0
 
     :goto_1
-    if-ge v1, p1, :cond_2
+    if-ge v1, p5, :cond_2
 
     invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
 
@@ -2523,19 +2525,9 @@
     goto :goto_1
 
     :cond_2
-    const/4 v7, 0x0
+    const/4 p5, 0x0
 
-    move-object v2, p0
-
-    move v3, p2
-
-    move v4, p3
-
-    move v5, p4
-
-    move v6, p5
-
-    invoke-direct/range {v2 .. v7}, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->updateTextBounds(IIIIZ)V
+    invoke-direct/range {p0 .. p5}, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->updateTextBounds(IIIIZ)V
 
     invoke-direct {p0}, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->updateTitleFromToolbarIfNeeded()V
 
@@ -2651,76 +2643,81 @@
 
     invoke-direct/range {v2 .. v7}, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->updateTextBounds(IIIIZ)V
 
-    iget-object p2, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->collapsingTextHelper:Lcom/google/android/material/internal/CollapsingTextHelper;
+    iget-object p0, v2, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->collapsingTextHelper:Lcom/google/android/material/internal/CollapsingTextHelper;
 
-    invoke-virtual {p2}, Lcom/google/android/material/internal/CollapsingTextHelper;->getExpandedLineCount()I
+    invoke-virtual {p0}, Lcom/google/android/material/internal/CollapsingTextHelper;->getExpandedLineCount()I
 
-    move-result p2
+    move-result p0
 
-    if-le p2, v0, :cond_3
+    if-le p0, v0, :cond_4
 
-    iget-object v2, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->collapsingTextHelper:Lcom/google/android/material/internal/CollapsingTextHelper;
+    iget-object p2, v2, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->collapsingTextHelper:Lcom/google/android/material/internal/CollapsingTextHelper;
 
-    invoke-virtual {v2}, Lcom/google/android/material/internal/CollapsingTextHelper;->getExpandedTextFullHeight()F
-
-    move-result v2
-
-    invoke-static {v2}, Ljava/lang/Math;->round(F)I
-
-    move-result v2
-
-    sub-int/2addr p2, v0
-
-    mul-int/2addr p2, v2
-
-    iput p2, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->extraMultilineHeight:I
-
-    invoke-virtual {p0}, Landroid/view/View;->getMeasuredHeight()I
+    invoke-virtual {p2}, Lcom/google/android/material/internal/CollapsingTextHelper;->getExpandedTextFullHeight()F
 
     move-result p2
 
-    iget v0, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->extraMultilineHeight:I
-
-    add-int/2addr p2, v0
-
-    invoke-static {p2, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+    invoke-static {p2}, Ljava/lang/Math;->round(F)I
 
     move-result p2
 
-    invoke-super {p0, p1, p2}, Landroid/widget/FrameLayout;->onMeasure(II)V
+    sub-int/2addr p0, v0
 
-    :cond_3
-    iget-object p1, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->toolbar:Landroid/view/ViewGroup;
+    mul-int/2addr p0, p2
 
-    if-eqz p1, :cond_6
+    iput p0, v2, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->extraMultilineHeight:I
 
-    iget-object p2, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->toolbarDirectChild:Landroid/view/View;
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
-    if-eqz p2, :cond_5
+    move-result p0
 
-    if-ne p2, p0, :cond_4
+    iget p2, v2, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->extraMultilineHeight:I
+
+    add-int/2addr p0, p2
+
+    invoke-static {p0, v1}, Landroid/view/View$MeasureSpec;->makeMeasureSpec(II)I
+
+    move-result p0
+
+    invoke-super {v2, p1, p0}, Landroid/widget/FrameLayout;->onMeasure(II)V
 
     goto :goto_1
 
+    :cond_3
+    move-object v2, p0
+
     :cond_4
-    invoke-static {p2}, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->getHeightWithMargins(Landroid/view/View;)I
+    :goto_1
+    iget-object p0, v2, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->toolbar:Landroid/view/ViewGroup;
 
-    move-result p1
+    if-eqz p0, :cond_7
 
-    invoke-virtual {p0, p1}, Landroid/view/View;->setMinimumHeight(I)V
+    iget-object p1, v2, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->toolbarDirectChild:Landroid/view/View;
+
+    if-eqz p1, :cond_6
+
+    if-ne p1, v2, :cond_5
 
     goto :goto_2
 
     :cond_5
-    :goto_1
     invoke-static {p1}, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->getHeightWithMargins(Landroid/view/View;)I
 
-    move-result p1
+    move-result p0
 
-    invoke-virtual {p0, p1}, Landroid/view/View;->setMinimumHeight(I)V
+    invoke-virtual {v2, p0}, Landroid/view/View;->setMinimumHeight(I)V
+
+    return-void
 
     :cond_6
     :goto_2
+    invoke-static {p0}, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->getHeightWithMargins(Landroid/view/View;)I
+
+    move-result p0
+
+    invoke-virtual {v2, p0}, Landroid/view/View;->setMinimumHeight(I)V
+
+    :cond_7
     return-void
 .end method
 
@@ -3641,13 +3638,19 @@
 
     iget-object v0, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->contentScrim:Landroid/graphics/drawable/Drawable;
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     iget-object v0, p0, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->statusBarScrim:Landroid/graphics/drawable/Drawable;
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-virtual {p0}, Landroid/view/View;->getHeight()I
 
     move-result v0
@@ -3660,19 +3663,18 @@
 
     move-result v1
 
-    if-ge v0, v1, :cond_1
+    if-ge v0, v1, :cond_2
 
     const/4 v0, 0x1
 
-    goto :goto_0
-
-    :cond_1
-    const/4 v0, 0x0
-
-    :goto_0
-    invoke-virtual {p0, v0}, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->setScrimsShown(Z)V
+    goto :goto_1
 
     :cond_2
+    const/4 v0, 0x0
+
+    :goto_1
+    invoke-virtual {p0, v0}, Lcom/google/android/material/appbar/CollapsingToolbarLayout;->setScrimsShown(Z)V
+
     return-void
 .end method
 
@@ -3702,12 +3704,11 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method

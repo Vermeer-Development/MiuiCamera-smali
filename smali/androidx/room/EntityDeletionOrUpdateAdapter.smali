@@ -37,7 +37,7 @@
         "Landroidx/sqlite/db/SupportSQLiteStatement;",
         "statement",
         "entity",
-        "Lkf/A;",
+        "Lnf/x;",
         "bind",
         "(Landroidx/sqlite/db/SupportSQLiteStatement;Ljava/lang/Object;)V",
         "",

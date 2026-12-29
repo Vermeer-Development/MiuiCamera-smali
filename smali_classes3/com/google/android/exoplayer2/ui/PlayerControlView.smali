@@ -1207,13 +1207,12 @@
     :cond_0
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/ui/PlayerControlView;->dispatchPause(Lcom/google/android/exoplayer2/Player;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/ui/PlayerControlView;->dispatchPlay(Lcom/google/android/exoplayer2/Player;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -1239,7 +1238,7 @@
 
     iget v0, p0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->showTimeoutMs:I
 
-    if-lez v0, :cond_0
+    if-lez v0, :cond_1
 
     invoke-static {}, Landroid/os/SystemClock;->uptimeMillis()J
 
@@ -1255,7 +1254,7 @@
 
     iget-boolean v0, p0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->isAttachedToWindow:Z
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->hideAction:Ljava/lang/Runnable;
 
@@ -1263,15 +1262,14 @@
 
     invoke-virtual {p0, v0, v1, v2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_0
-
     :cond_0
+    return-void
+
+    :cond_1
     const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
     iput-wide v0, p0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->hideAtMs:J
 
-    :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1320,13 +1318,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -1347,7 +1344,7 @@
 
     invoke-virtual {v2, v1}, Landroid/view/View;->sendAccessibilityEvent(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-eqz v0, :cond_1
@@ -1359,7 +1356,6 @@
     invoke-virtual {p0, v1}, Landroid/view/View;->sendAccessibilityEvent(I)V
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1378,7 +1374,7 @@
 
     invoke-virtual {v1}, Landroid/view/View;->requestFocus()Z
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-eqz v0, :cond_1
@@ -1390,7 +1386,6 @@
     invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -1504,13 +1499,12 @@
 
     if-eqz p0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
-    const/4 v1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v1
+    return p0
 .end method
 
 .method private updateAll()V
@@ -2041,7 +2035,7 @@
 
     invoke-virtual {p0, v2, v0, v1}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    goto :goto_4
+    return-void
 
     :cond_b
     const/4 v0, 0x4
@@ -2212,7 +2206,7 @@
 
     invoke-direct {p0, v3, v3, v0}, Lcom/google/android/exoplayer2/ui/PlayerControlView;->updateButton(ZZLandroid/view/View;)V
 
-    goto :goto_2
+    return-void
 
     :cond_1
     const/4 v2, 0x1
@@ -2233,7 +2227,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_2
+    return-void
 
     :cond_2
     invoke-direct {p0, v2, v2, v0}, Lcom/google/android/exoplayer2/ui/PlayerControlView;->updateButton(ZZLandroid/view/View;)V
@@ -2293,6 +2287,8 @@
     :cond_0
     iget-boolean v2, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->showMultiWindowTimeBar:Z
 
+    const/4 v3, 0x0
+
     const/4 v4, 0x1
 
     if-eqz v2, :cond_1
@@ -2314,7 +2310,7 @@
     goto :goto_0
 
     :cond_1
-    const/4 v2, 0x0
+    move v2, v3
 
     :goto_0
     iput-boolean v2, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->multiWindowTimeBar:Z
@@ -2341,7 +2337,7 @@
 
     if-eqz v7, :cond_2
 
-    const/4 v8, 0x0
+    move v8, v3
 
     goto :goto_1
 
@@ -2363,9 +2359,9 @@
     move v7, v1
 
     :goto_2
-    move-wide v9, v5
+    move v11, v3
 
-    const/4 v11, 0x0
+    move-wide v9, v5
 
     :goto_3
     if-gt v8, v7, :cond_d
@@ -2399,7 +2395,7 @@
 
     invoke-static {v1}, Lcom/google/android/exoplayer2/util/Assertions;->checkState(Z)V
 
-    goto/16 :goto_8
+    goto/16 :goto_9
 
     :cond_5
     iget v12, v12, Lcom/google/android/exoplayer2/Timeline$Window;->firstPeriodIndex:I
@@ -2444,155 +2440,168 @@
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    iget-wide v3, v4, Lcom/google/android/exoplayer2/Timeline$Period;->durationUs:J
+    move-wide/from16 v19, v5
 
-    cmp-long v17, v3, v15
+    iget-wide v5, v4, Lcom/google/android/exoplayer2/Timeline$Period;->durationUs:J
 
-    if-nez v17, :cond_6
+    cmp-long v4, v5, v15
 
-    goto :goto_7
+    if-nez v4, :cond_6
+
+    goto :goto_8
 
     :cond_6
-    move-wide/from16 v17, v3
-
-    :cond_7
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->period:Lcom/google/android/exoplayer2/Timeline$Period;
-
-    invoke-virtual {v3}, Lcom/google/android/exoplayer2/Timeline$Period;->getPositionInWindowUs()J
-
-    move-result-wide v3
-
-    add-long v3, v3, v17
-
-    cmp-long v17, v3, v5
-
-    if-ltz v17, :cond_a
-
-    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->adGroupTimesMs:[J
-
-    array-length v6, v5
-
-    if-ne v11, v6, :cond_9
-
-    array-length v6, v5
-
-    if-nez v6, :cond_8
-
-    const/4 v6, 0x1
+    move-wide/from16 v17, v5
 
     goto :goto_6
 
-    :cond_8
-    array-length v6, v5
-
-    mul-int/lit8 v6, v6, 0x2
+    :cond_7
+    move-wide/from16 v19, v5
 
     :goto_6
-    invoke-static {v5, v6}, Ljava/util/Arrays;->copyOf([JI)[J
-
-    move-result-object v5
-
-    iput-object v5, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->adGroupTimesMs:[J
-
-    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->playedAdGroups:[Z
-
-    invoke-static {v5, v6}, Ljava/util/Arrays;->copyOf([ZI)[Z
-
-    move-result-object v5
-
-    iput-object v5, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->playedAdGroups:[Z
-
-    :cond_9
-    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->adGroupTimesMs:[J
-
-    add-long/2addr v3, v9
-
-    invoke-static {v3, v4}, Lcom/google/android/exoplayer2/util/Util;->usToMs(J)J
-
-    move-result-wide v3
-
-    aput-wide v3, v5, v11
-
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->playedAdGroups:[Z
-
     iget-object v4, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->period:Lcom/google/android/exoplayer2/Timeline$Period;
 
-    invoke-virtual {v4, v13}, Lcom/google/android/exoplayer2/Timeline$Period;->hasPlayedAdGroup(I)Z
+    invoke-virtual {v4}, Lcom/google/android/exoplayer2/Timeline$Period;->getPositionInWindowUs()J
 
-    move-result v4
+    move-result-wide v4
 
-    aput-boolean v4, v3, v11
+    add-long v4, v4, v17
+
+    cmp-long v6, v4, v19
+
+    if-ltz v6, :cond_a
+
+    iget-object v6, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->adGroupTimesMs:[J
+
+    array-length v15, v6
+
+    if-ne v11, v15, :cond_9
+
+    array-length v15, v6
+
+    if-nez v15, :cond_8
+
+    const/4 v15, 0x1
+
+    goto :goto_7
+
+    :cond_8
+    array-length v15, v6
+
+    mul-int/lit8 v15, v15, 0x2
+
+    :goto_7
+    invoke-static {v6, v15}, Ljava/util/Arrays;->copyOf([JI)[J
+
+    move-result-object v6
+
+    iput-object v6, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->adGroupTimesMs:[J
+
+    iget-object v6, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->playedAdGroups:[Z
+
+    invoke-static {v6, v15}, Ljava/util/Arrays;->copyOf([ZI)[Z
+
+    move-result-object v6
+
+    iput-object v6, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->playedAdGroups:[Z
+
+    :cond_9
+    iget-object v6, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->adGroupTimesMs:[J
+
+    add-long/2addr v4, v9
+
+    invoke-static {v4, v5}, Lcom/google/android/exoplayer2/util/Util;->usToMs(J)J
+
+    move-result-wide v4
+
+    aput-wide v4, v6, v11
+
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->playedAdGroups:[Z
+
+    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->period:Lcom/google/android/exoplayer2/Timeline$Period;
+
+    invoke-virtual {v5, v13}, Lcom/google/android/exoplayer2/Timeline$Period;->hasPlayedAdGroup(I)Z
+
+    move-result v5
+
+    aput-boolean v5, v4, v11
 
     add-int/lit8 v11, v11, 0x1
 
     :cond_a
-    :goto_7
+    :goto_8
     add-int/lit8 v13, v13, 0x1
+
+    move-wide/from16 v5, v19
 
     const/4 v4, 0x1
 
-    const-wide/16 v5, 0x0
+    const-wide v15, -0x7fffffffffffffffL    # -4.9E-324
 
     goto :goto_5
 
     :cond_b
+    move-wide/from16 v19, v5
+
     add-int/lit8 v12, v12, 0x1
 
     const/4 v4, 0x1
 
-    const-wide/16 v5, 0x0
+    const-wide v15, -0x7fffffffffffffffL    # -4.9E-324
 
-    goto :goto_4
+    goto/16 :goto_4
 
     :cond_c
-    iget-wide v3, v13, Lcom/google/android/exoplayer2/Timeline$Window;->durationUs:J
+    move-wide/from16 v19, v5
 
-    add-long/2addr v9, v3
+    iget-wide v4, v13, Lcom/google/android/exoplayer2/Timeline$Window;->durationUs:J
+
+    add-long/2addr v9, v4
 
     add-int/lit8 v8, v8, 0x1
 
-    const/4 v4, 0x1
+    move-wide/from16 v5, v19
 
-    const-wide/16 v5, 0x0
+    const/4 v4, 0x1
 
     goto/16 :goto_3
 
     :cond_d
-    :goto_8
+    :goto_9
     move-wide v5, v9
 
-    goto :goto_9
+    goto :goto_a
 
     :cond_e
-    const-wide/16 v5, 0x0
+    move-wide/from16 v19, v5
 
-    const/4 v11, 0x0
+    move v11, v3
 
-    :goto_9
+    :goto_a
     invoke-static {v5, v6}, Lcom/google/android/exoplayer2/util/Util;->usToMs(J)J
 
     move-result-wide v1
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->durationView:Landroid/widget/TextView;
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->durationView:Landroid/widget/TextView;
 
-    if-eqz v3, :cond_f
+    if-eqz v4, :cond_f
 
-    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->formatBuilder:Ljava/lang/StringBuilder;
+    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->formatBuilder:Ljava/lang/StringBuilder;
 
-    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->formatter:Ljava/util/Formatter;
+    iget-object v6, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->formatter:Ljava/util/Formatter;
 
-    invoke-static {v4, v5, v1, v2}, Lcom/google/android/exoplayer2/util/Util;->getStringForTime(Ljava/lang/StringBuilder;Ljava/util/Formatter;J)Ljava/lang/String;
+    invoke-static {v5, v6, v1, v2}, Lcom/google/android/exoplayer2/util/Util;->getStringForTime(Ljava/lang/StringBuilder;Ljava/util/Formatter;J)Ljava/lang/String;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {v3, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     :cond_f
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->timeBar:Lcom/google/android/exoplayer2/ui/TimeBar;
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->timeBar:Lcom/google/android/exoplayer2/ui/TimeBar;
 
-    if-eqz v3, :cond_11
+    if-eqz v4, :cond_11
 
-    invoke-interface {v3, v1, v2}, Lcom/google/android/exoplayer2/ui/TimeBar;->setDuration(J)V
+    invoke-interface {v4, v1, v2}, Lcom/google/android/exoplayer2/ui/TimeBar;->setDuration(J)V
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->extraAdGroupTimesMs:[J
 
@@ -2600,40 +2609,38 @@
 
     add-int v2, v11, v1
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->adGroupTimesMs:[J
-
-    array-length v4, v3
-
-    if-le v2, v4, :cond_10
-
-    invoke-static {v3, v2}, Ljava/util/Arrays;->copyOf([JI)[J
-
-    move-result-object v3
-
-    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->adGroupTimesMs:[J
-
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->playedAdGroups:[Z
-
-    invoke-static {v3, v2}, Ljava/util/Arrays;->copyOf([ZI)[Z
-
-    move-result-object v3
-
-    iput-object v3, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->playedAdGroups:[Z
-
-    :cond_10
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->extraAdGroupTimesMs:[J
-
     iget-object v4, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->adGroupTimesMs:[J
 
-    const/4 v5, 0x0
+    array-length v5, v4
 
-    invoke-static {v3, v5, v4, v11, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    if-le v2, v5, :cond_10
 
-    iget-object v3, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->extraPlayedAdGroups:[Z
+    invoke-static {v4, v2}, Ljava/util/Arrays;->copyOf([JI)[J
+
+    move-result-object v4
+
+    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->adGroupTimesMs:[J
 
     iget-object v4, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->playedAdGroups:[Z
 
-    invoke-static {v3, v5, v4, v11, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+    invoke-static {v4, v2}, Ljava/util/Arrays;->copyOf([ZI)[Z
+
+    move-result-object v4
+
+    iput-object v4, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->playedAdGroups:[Z
+
+    :cond_10
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->extraAdGroupTimesMs:[J
+
+    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->adGroupTimesMs:[J
+
+    invoke-static {v4, v3, v5, v11, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    iget-object v4, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->extraPlayedAdGroups:[Z
+
+    iget-object v5, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->playedAdGroups:[Z
+
+    invoke-static {v4, v3, v5, v11, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/ui/PlayerControlView;->timeBar:Lcom/google/android/exoplayer2/ui/TimeBar;
 
@@ -2644,7 +2651,7 @@
     invoke-interface {v1, v3, v4, v2}, Lcom/google/android/exoplayer2/ui/TimeBar;->setAdGroupTimesMs([J[ZI)V
 
     :cond_11
-    invoke-direct/range {p0 .. p0}, Lcom/google/android/exoplayer2/ui/PlayerControlView;->updateProgress()V
+    invoke-direct {v0}, Lcom/google/android/exoplayer2/ui/PlayerControlView;->updateProgress()V
 
     return-void
 .end method
@@ -2683,13 +2690,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -2898,12 +2904,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2975,12 +2980,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

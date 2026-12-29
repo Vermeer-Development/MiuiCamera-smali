@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements Lt2/e$c;
 
 
 # instance fields
@@ -23,41 +23,59 @@
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
+.method public final updateResource(I)Lt2/f;
     .locals 0
 
     iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/G;->a:I
 
     packed-switch p0, :pswitch_data_0
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->m(Landroid/view/View;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->V5(I)Lt2/f;
 
-    return-void
+    move-result-object p0
+
+    return-object p0
 
     :pswitch_0
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->n8(Landroid/view/View;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->I(I)Lt2/f;
 
-    return-void
+    move-result-object p0
+
+    return-object p0
 
     :pswitch_1
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->B3(Landroid/view/View;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->J1(I)Lt2/f;
 
-    return-void
+    move-result-object p0
+
+    return-object p0
 
     :pswitch_2
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->S3(Landroid/view/View;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->E0(I)Lt2/f;
 
-    return-void
+    move-result-object p0
+
+    return-object p0
 
     :pswitch_3
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->h(Landroid/view/View;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->N(I)Lt2/f;
 
-    return-void
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_4
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->l(I)Lt2/f;
+
+    move-result-object p0
+
+    return-object p0
 
     nop
 
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_4
         :pswitch_3
         :pswitch_2
         :pswitch_1

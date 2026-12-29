@@ -69,12 +69,11 @@
 
     invoke-direct {p0, v0, p1, v1}, Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;-><init>(III)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     sget-object p0, Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;->NOT_SET:Lcom/google/android/exoplayer2/audio/AudioProcessor$AudioFormat;
 
-    :goto_1
     return-object p0
 .end method
 

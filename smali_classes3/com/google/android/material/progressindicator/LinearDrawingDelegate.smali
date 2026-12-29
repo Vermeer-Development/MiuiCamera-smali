@@ -48,7 +48,7 @@
 .end method
 
 .method private drawLine(Landroid/graphics/Canvas;Landroid/graphics/Paint;FFIII)V
-    .locals 14
+    .locals 12
     .param p1    # Landroid/graphics/Canvas;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -70,39 +70,33 @@
         .end annotation
     .end param
 
-    move-object v6, p0
+    const/4 v0, 0x0
 
-    move-object/from16 v7, p2
+    const/high16 v1, 0x3f800000    # 1.0f
 
-    const/4 v8, 0x0
+    invoke-static {p3, v0, v1}, Landroidx/core/math/MathUtils;->clamp(FFF)F
 
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    move/from16 v1, p3
-
-    invoke-static {v1, v8, v0}, Landroidx/core/math/MathUtils;->clamp(FFF)F
-
-    move-result v1
+    move-result p3
 
     move/from16 v2, p4
 
-    invoke-static {v2, v8, v0}, Landroidx/core/math/MathUtils;->clamp(FFF)F
+    invoke-static {v2, v0, v1}, Landroidx/core/math/MathUtils;->clamp(FFF)F
 
     move-result v2
 
-    iget v3, v6, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->totalTrackLengthFraction:F
+    iget v3, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->totalTrackLengthFraction:F
 
-    sub-float v3, v0, v3
+    sub-float v3, v1, v3
 
-    invoke-static {v3, v0, v1}, Lcom/google/android/material/math/MathUtils;->lerp(FFF)F
+    invoke-static {v3, v1, p3}, Lcom/google/android/material/math/MathUtils;->lerp(FFF)F
 
-    move-result v1
+    move-result p3
 
-    iget v3, v6, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->totalTrackLengthFraction:F
+    iget v3, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->totalTrackLengthFraction:F
 
-    sub-float v3, v0, v3
+    sub-float v3, v1, v3
 
-    invoke-static {v3, v0, v2}, Lcom/google/android/material/math/MathUtils;->lerp(FFF)F
+    invoke-static {v3, v1, v2}, Lcom/google/android/material/math/MathUtils;->lerp(FFF)F
 
     move-result v2
 
@@ -112,7 +106,7 @@
 
     const v4, 0x3c23d70a    # 0.01f
 
-    invoke-static {v1, v8, v4}, Landroidx/core/math/MathUtils;->clamp(FFF)F
+    invoke-static {p3, v0, v4}, Landroidx/core/math/MathUtils;->clamp(FFF)F
 
     move-result v5
 
@@ -126,37 +120,37 @@
 
     int-to-float v5, v5
 
-    const v9, 0x3f7d70a4    # 0.99f
+    const v6, 0x3f7d70a4    # 0.99f
 
-    invoke-static {v2, v9, v0}, Landroidx/core/math/MathUtils;->clamp(FFF)F
+    invoke-static {v2, v6, v1}, Landroidx/core/math/MathUtils;->clamp(FFF)F
 
-    move-result v9
+    move-result v6
 
-    sub-float/2addr v0, v9
+    sub-float/2addr v1, v6
 
-    mul-float/2addr v0, v5
+    mul-float/2addr v1, v5
 
-    div-float/2addr v0, v4
-
-    float-to-int v0, v0
-
-    iget v4, v6, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->trackLength:F
-
-    mul-float/2addr v1, v4
-
-    int-to-float v3, v3
-
-    add-float/2addr v1, v3
+    div-float/2addr v1, v4
 
     float-to-int v1, v1
 
+    iget v4, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->trackLength:F
+
+    mul-float/2addr p3, v4
+
+    int-to-float v3, v3
+
+    add-float/2addr p3, v3
+
+    float-to-int p3, p3
+
     mul-float/2addr v2, v4
 
-    int-to-float v0, v0
+    int-to-float v1, v1
 
-    sub-float/2addr v2, v0
+    sub-float/2addr v2, v1
 
-    float-to-int v0, v2
+    float-to-int v1, v2
 
     neg-float v2, v4
 
@@ -164,160 +158,162 @@
 
     div-float/2addr v2, v3
 
-    if-gt v1, v0, :cond_3
+    if-gt p3, v1, :cond_3
+
+    int-to-float p3, p3
+
+    iget v4, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->displayedCornerRadius:F
+
+    add-float/2addr p3, v4
 
     int-to-float v1, v1
 
-    iget v4, v6, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->displayedCornerRadius:F
+    sub-float/2addr v1, v4
 
-    add-float v9, v1, v4
+    mul-float v9, v4, v3
 
-    int-to-float v0, v0
+    move/from16 v3, p5
 
-    sub-float v10, v0, v4
+    invoke-virtual {p2, v3}, Landroid/graphics/Paint;->setColor(I)V
 
-    mul-float v11, v4, v3
+    const/4 v3, 0x1
 
-    move/from16 v0, p5
+    invoke-virtual {p2, v3}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
-    invoke-virtual {v7, v0}, Landroid/graphics/Paint;->setColor(I)V
+    iget v3, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->displayedTrackThickness:F
 
-    const/4 v0, 0x1
+    invoke-virtual {p2, v3}, Landroid/graphics/Paint;->setStrokeWidth(F)V
 
-    invoke-virtual {v7, v0}, Landroid/graphics/Paint;->setAntiAlias(Z)V
+    cmpl-float v3, p3, v1
 
-    iget v0, v6, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->displayedTrackThickness:F
+    if-ltz v3, :cond_0
 
-    invoke-virtual {v7, v0}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+    new-instance v8, Landroid/graphics/PointF;
 
-    cmpl-float v0, v9, v10
+    add-float/2addr p3, v2
 
-    if-ltz v0, :cond_0
+    invoke-direct {v8, p3, v0}, Landroid/graphics/PointF;-><init>(FF)V
 
-    new-instance v3, Landroid/graphics/PointF;
+    move v10, v9
 
-    add-float/2addr v9, v2
+    new-instance v9, Landroid/graphics/PointF;
 
-    invoke-direct {v3, v9, v8}, Landroid/graphics/PointF;-><init>(FF)V
+    add-float/2addr v1, v2
 
-    new-instance v4, Landroid/graphics/PointF;
+    invoke-direct {v9, v1, v0}, Landroid/graphics/PointF;-><init>(FF)V
 
-    add-float/2addr v10, v2
+    iget v11, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->displayedTrackThickness:F
 
-    invoke-direct {v4, v10, v8}, Landroid/graphics/PointF;-><init>(FF)V
+    move-object v5, p0
 
-    iget v8, v6, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->displayedTrackThickness:F
+    move-object v6, p1
 
-    move-object v0, p0
+    move-object v7, p2
 
-    move-object v1, p1
+    invoke-direct/range {v5 .. v11}, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->drawRoundedBlock(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/PointF;Landroid/graphics/PointF;FF)V
 
-    move-object/from16 v2, p2
-
-    move v5, v11
-
-    move v6, v8
-
-    invoke-direct/range {v0 .. v6}, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->drawRoundedBlock(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/PointF;Landroid/graphics/PointF;FF)V
-
-    goto :goto_1
+    return-void
 
     :cond_0
-    sget-object v0, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
+    move v4, v9
 
-    invoke-virtual {v7, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    sget-object v3, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 
-    iget-boolean v0, v6, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->useStrokeCap:Z
+    invoke-virtual {p2, v3}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    if-eqz v0, :cond_1
+    iget-boolean v3, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->useStrokeCap:Z
 
-    sget-object v0, Landroid/graphics/Paint$Cap;->ROUND:Landroid/graphics/Paint$Cap;
+    if-eqz v3, :cond_1
+
+    sget-object v3, Landroid/graphics/Paint$Cap;->ROUND:Landroid/graphics/Paint$Cap;
 
     goto :goto_0
 
     :cond_1
-    sget-object v0, Landroid/graphics/Paint$Cap;->BUTT:Landroid/graphics/Paint$Cap;
+    sget-object v3, Landroid/graphics/Paint$Cap;->BUTT:Landroid/graphics/Paint$Cap;
 
     :goto_0
-    invoke-virtual {v7, v0}, Landroid/graphics/Paint;->setStrokeCap(Landroid/graphics/Paint$Cap;)V
+    invoke-virtual {p2, v3}, Landroid/graphics/Paint;->setStrokeCap(Landroid/graphics/Paint$Cap;)V
 
-    add-float v12, v9, v2
+    add-float v7, p3, v2
 
-    add-float v13, v10, v2
+    add-float v9, v1, v2
 
-    const/4 v4, 0x0
+    const/4 v10, 0x0
 
-    const/4 v2, 0x0
+    const/4 v8, 0x0
 
-    move-object v0, p1
+    move-object v6, p1
 
-    move v1, v12
+    move-object v11, p2
 
-    move v3, v13
+    invoke-virtual/range {v6 .. v11}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
 
-    move-object/from16 v5, p2
+    move v2, v7
 
-    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+    move v3, v9
 
-    iget-boolean v0, v6, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->useStrokeCap:Z
+    iget-boolean v6, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->useStrokeCap:Z
 
-    if-nez v0, :cond_3
+    if-nez v6, :cond_3
 
-    iget v0, v6, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->displayedCornerRadius:F
+    iget v6, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->displayedCornerRadius:F
 
-    cmpl-float v0, v0, v8
+    cmpl-float v6, v6, v0
 
-    if-lez v0, :cond_3
+    if-lez v6, :cond_3
 
-    sget-object v0, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
+    sget-object v6, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
 
-    invoke-virtual {v7, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    invoke-virtual {p2, v6}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
 
-    cmpl-float v0, v9, v8
+    cmpl-float p3, p3, v0
 
-    if-lez v0, :cond_2
+    if-lez p3, :cond_2
 
-    new-instance v3, Landroid/graphics/PointF;
+    new-instance v8, Landroid/graphics/PointF;
 
-    invoke-direct {v3, v12, v8}, Landroid/graphics/PointF;-><init>(FF)V
+    invoke-direct {v8, v2, v0}, Landroid/graphics/PointF;-><init>(FF)V
 
-    iget v5, v6, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->displayedTrackThickness:F
+    iget v10, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->displayedTrackThickness:F
 
-    move-object v0, p0
+    move-object v5, p0
 
-    move-object v1, p1
+    move-object v6, p1
 
-    move-object/from16 v2, p2
+    move-object v7, p2
 
-    move v4, v11
+    move v9, v4
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->drawRoundedBlock(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/PointF;FF)V
+    invoke-direct/range {v5 .. v10}, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->drawRoundedBlock(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/PointF;FF)V
+
+    goto :goto_1
 
     :cond_2
-    iget v0, v6, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->trackLength:F
+    move v9, v4
 
-    cmpg-float v0, v10, v0
+    :goto_1
+    iget p3, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->trackLength:F
 
-    if-gez v0, :cond_3
+    cmpg-float p3, v1, p3
 
-    new-instance v3, Landroid/graphics/PointF;
+    if-gez p3, :cond_3
 
-    invoke-direct {v3, v13, v8}, Landroid/graphics/PointF;-><init>(FF)V
+    new-instance v8, Landroid/graphics/PointF;
 
-    iget v5, v6, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->displayedTrackThickness:F
+    invoke-direct {v8, v3, v0}, Landroid/graphics/PointF;-><init>(FF)V
 
-    move-object v0, p0
+    iget v10, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->displayedTrackThickness:F
 
-    move-object v1, p1
+    move-object v5, p0
 
-    move-object/from16 v2, p2
+    move-object v6, p1
 
-    move v4, v11
+    move-object v7, p2
 
-    invoke-direct/range {v0 .. v5}, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->drawRoundedBlock(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/PointF;FF)V
+    invoke-direct/range {v5 .. v10}, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->drawRoundedBlock(Landroid/graphics/Canvas;Landroid/graphics/Paint;Landroid/graphics/PointF;FF)V
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
@@ -725,12 +721,11 @@
 
     iput p3, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->totalTrackLengthFraction:F
 
-    goto :goto_1
+    return-void
 
     :cond_8
     iput v4, p0, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->totalTrackLengthFraction:F
 
-    :goto_1
     return-void
 .end method
 
@@ -846,7 +841,9 @@
 
     iget v5, p3, Lcom/google/android/material/progressindicator/DrawingDelegate$ActiveIndicator;->endFraction:F
 
-    iget v8, p3, Lcom/google/android/material/progressindicator/DrawingDelegate$ActiveIndicator;->gapSize:I
+    iget v7, p3, Lcom/google/android/material/progressindicator/DrawingDelegate$ActiveIndicator;->gapSize:I
+
+    move v8, v7
 
     move-object v1, p0
 
@@ -854,15 +851,13 @@
 
     move-object v3, p2
 
-    move v7, v8
-
     invoke-direct/range {v1 .. v8}, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->drawLine(Landroid/graphics/Canvas;Landroid/graphics/Paint;FFIII)V
 
     return-void
 .end method
 
 .method public fillTrack(Landroid/graphics/Canvas;Landroid/graphics/Paint;FFIII)V
-    .locals 8
+    .locals 0
     .param p1    # Landroid/graphics/Canvas;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -878,23 +873,11 @@
 
     invoke-static {p5, p6}, Lcom/google/android/material/color/MaterialColors;->compositeARGBWithAlpha(II)I
 
-    move-result v5
+    move-result p5
 
-    move-object v0, p0
+    move p6, p7
 
-    move-object v1, p1
-
-    move-object v2, p2
-
-    move v3, p3
-
-    move v4, p4
-
-    move v6, p7
-
-    move v7, p7
-
-    invoke-direct/range {v0 .. v7}, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->drawLine(Landroid/graphics/Canvas;Landroid/graphics/Paint;FFIII)V
+    invoke-direct/range {p0 .. p7}, Lcom/google/android/material/progressindicator/LinearDrawingDelegate;->drawLine(Landroid/graphics/Canvas;Landroid/graphics/Paint;FFIII)V
 
     return-void
 .end method

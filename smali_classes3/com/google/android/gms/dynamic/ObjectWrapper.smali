@@ -176,7 +176,7 @@
 
     const-string v1, "Unexpected number of IObjectWrapper declared fields: "
 
-    invoke-static {v0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v0
 

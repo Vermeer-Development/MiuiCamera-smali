@@ -13,7 +13,7 @@
         "",
         "Landroid/content/Context;",
         "context",
-        "Lkf/A;",
+        "Lnf/x;",
         "onContextAvailable",
         "(Landroid/content/Context;)V",
         "activity_release"

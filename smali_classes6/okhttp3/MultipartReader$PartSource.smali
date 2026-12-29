@@ -25,7 +25,7 @@
         "Lokio/Source;",
         "<init>",
         "(Lokhttp3/MultipartReader;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "close",
         "()V",
         "Lokio/Buffer;",
@@ -65,7 +65,7 @@
         }
     .end annotation
 
-    const-string/jumbo v0, "this$0"
+    const-string v0, "this$0"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -110,7 +110,7 @@
 .end method
 
 .method public read(Lokio/Buffer;J)J
-    .locals 16
+    .locals 17
 
     move-object/from16 v0, p0
 
@@ -118,7 +118,7 @@
 
     move-wide/from16 v2, p2
 
-    const-string/jumbo v4, "sink"
+    const-string v4, "sink"
 
     invoke-static {v1, v4}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -192,35 +192,40 @@
 
     if-eqz v15, :cond_0
 
+    move-wide v15, v4
+
     invoke-virtual {v6}, Lokio/Timeout;->deadlineNanoTime()J
-
-    move-result-wide v13
-
-    invoke-virtual {v7}, Lokio/Timeout;->deadlineNanoTime()J
 
     move-result-wide v4
 
-    invoke-static {v13, v14, v4, v5}, Ljava/lang/Math;->min(JJ)J
+    invoke-virtual {v7}, Lokio/Timeout;->deadlineNanoTime()J
+
+    move-result-wide v13
+
+    invoke-static {v4, v5, v13, v14}, Ljava/lang/Math;->min(JJ)J
 
     move-result-wide v4
 
     invoke-virtual {v6, v4, v5}, Lokio/Timeout;->deadlineNanoTime(J)Lokio/Timeout;
 
+    goto :goto_0
+
     :cond_0
+    move-wide v15, v4
+
+    :goto_0
     :try_start_0
     invoke-static {v0, v2, v3}, Lokhttp3/MultipartReader;->access$currentPartBytesRemaining(Lokhttp3/MultipartReader;J)J
 
     move-result-wide v2
 
-    const-wide/16 v4, 0x0
-
-    cmp-long v4, v2, v4
+    cmp-long v4, v2, v15
 
     if-nez v4, :cond_1
 
     const-wide/16 v13, -0x1
 
-    goto :goto_0
+    goto :goto_1
 
     :cond_1
     invoke-static {v0}, Lokhttp3/MultipartReader;->access$getSource$p(Lokhttp3/MultipartReader;)Lokio/BufferedSource;
@@ -233,7 +238,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    :goto_0
+    :goto_1
     invoke-virtual {v6, v8, v9, v12}, Lokio/Timeout;->timeout(JLjava/util/concurrent/TimeUnit;)Lokio/Timeout;
 
     invoke-virtual {v7}, Lokio/Timeout;->hasDeadline()Z
@@ -266,6 +271,8 @@
     throw v0
 
     :cond_4
+    move-wide v15, v4
+
     invoke-virtual {v7}, Lokio/Timeout;->hasDeadline()Z
 
     move-result v4
@@ -284,15 +291,13 @@
 
     move-result-wide v2
 
-    const-wide/16 v4, 0x0
-
-    cmp-long v4, v2, v4
+    cmp-long v4, v2, v15
 
     if-nez v4, :cond_6
 
     const-wide/16 v13, -0x1
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_6
     invoke-static {v0}, Lokhttp3/MultipartReader;->access$getSource$p(Lokhttp3/MultipartReader;)Lokio/BufferedSource;
@@ -305,7 +310,7 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    :goto_1
+    :goto_2
     invoke-virtual {v6, v8, v9, v12}, Lokio/Timeout;->timeout(JLjava/util/concurrent/TimeUnit;)Lokio/Timeout;
 
     invoke-virtual {v7}, Lokio/Timeout;->hasDeadline()Z
@@ -347,7 +352,7 @@
     throw v0
 
     :cond_a
-    invoke-static/range {p2 .. p3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v0
 

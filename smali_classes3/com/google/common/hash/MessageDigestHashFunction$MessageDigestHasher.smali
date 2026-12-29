@@ -92,7 +92,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object v0, p0, Lcom/google/common/hash/MessageDigestHashFunction$MessageDigestHasher;->digest:Ljava/security/MessageDigest;
@@ -111,7 +111,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

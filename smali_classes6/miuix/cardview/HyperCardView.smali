@@ -31,7 +31,7 @@
 
 
 # direct methods
-.method private getHyperBackground()LTh/a;
+.method private getHyperBackground()LXh/a;
     .locals 0
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -47,7 +47,7 @@
     :try_start_0
     const-class v0, Landroid/view/View;
 
-    const-string/jumbo v1, "setSmoothCornerEnabled"
+    const-string v1, "setSmoothCornerEnabled"
 
     sget-object v2, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
@@ -63,18 +63,18 @@
 
     move-result-object p1
 
-    invoke-static {v0, p0, v1, v2, p1}, LQi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
+    invoke-static {v0, p0, v1, v2, p1}, LUi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
 
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v0, "setSmoothCornerEnabled failed:"
+    const-string v0, "setSmoothCornerEnabled failed:"
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -92,7 +92,6 @@
 
     invoke-static {p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -119,7 +118,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-direct {p0}, Lmiuix/cardview/HyperCardView;->getHyperBackground()LTh/a;
+    invoke-direct {p0}, Lmiuix/cardview/HyperCardView;->getHyperBackground()LXh/a;
 
     :cond_0
     return-void
@@ -137,7 +136,7 @@
     return-object p0
 .end method
 
-.method public getCurrentMaterial()LWh/f;
+.method public getCurrentMaterial()Lai/f;
     .locals 0
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -147,7 +146,7 @@
     return-object p0
 .end method
 
-.method public getMaterial()LWh/g;
+.method public getMaterial()Lai/g;
     .locals 0
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
@@ -245,7 +244,7 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -263,7 +262,6 @@
     iget p0, p0, Landroid/util/DisplayMetrics;->density:F
 
     :cond_1
-    :goto_0
     return-void
 .end method
 
@@ -288,7 +286,7 @@
     .end param
 
     .line 2
-    invoke-direct {p0}, Lmiuix/cardview/HyperCardView;->getHyperBackground()LTh/a;
+    invoke-direct {p0}, Lmiuix/cardview/HyperCardView;->getHyperBackground()LXh/a;
 
     .line 3
     invoke-super {p0, p1}, Landroidx/cardview/widget/CardView;->setCardBackgroundColor(Landroid/content/res/ColorStateList;)V
@@ -322,7 +320,7 @@
 
     iput-boolean p1, p0, Lmiuix/cardview/HyperCardView;->j:Z
 
-    invoke-direct {p0}, Lmiuix/cardview/HyperCardView;->getHyperBackground()LTh/a;
+    invoke-direct {p0}, Lmiuix/cardview/HyperCardView;->getHyperBackground()LXh/a;
 
     :cond_0
     return-void
@@ -334,26 +332,26 @@
     return-void
 .end method
 
-.method public setMaterial(LWh/f;)V
+.method public setMaterial(Lai/f;)V
     .locals 1
-    .param p1    # LWh/f;
+    .param p1    # Lai/f;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
 
     .line 3
-    new-instance v0, LWh/g;
+    new-instance v0, Lai/g;
 
-    invoke-direct {v0, p1}, LWh/g;-><init>(LWh/f;)V
+    invoke-direct {v0, p1}, Lai/g;-><init>(Lai/f;)V
 
-    invoke-virtual {p0, v0}, Lmiuix/cardview/HyperCardView;->setMaterial(LWh/g;)V
+    invoke-virtual {p0, v0}, Lmiuix/cardview/HyperCardView;->setMaterial(Lai/g;)V
 
     return-void
 .end method
 
-.method public setMaterial(LWh/g;)V
+.method public setMaterial(Lai/g;)V
     .locals 0
-    .param p1    # LWh/g;
+    .param p1    # Lai/g;
         .annotation build Landroidx/annotation/Nullable;
         .end annotation
     .end param
@@ -366,11 +364,11 @@
     .locals 0
 
     .line 2
-    invoke-static {p1}, LWh/g;->a(Lmiuix/theme/token/MaterialDayNightToken;)LWh/g;
+    invoke-static {p1}, Lai/g;->a(Lmiuix/theme/token/MaterialDayNightToken;)Lai/g;
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lmiuix/cardview/HyperCardView;->setMaterial(LWh/g;)V
+    invoke-virtual {p0, p1}, Lmiuix/cardview/HyperCardView;->setMaterial(Lai/g;)V
 
     return-void
 .end method
@@ -383,11 +381,11 @@
 
     invoke-direct {v0, p1}, Lmiuix/theme/token/MaterialDayNightToken;-><init>(Lmiuix/theme/token/MaterialToken;)V
 
-    invoke-static {v0}, LWh/g;->a(Lmiuix/theme/token/MaterialDayNightToken;)LWh/g;
+    invoke-static {v0}, Lai/g;->a(Lmiuix/theme/token/MaterialDayNightToken;)Lai/g;
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lmiuix/cardview/HyperCardView;->setMaterial(LWh/g;)V
+    invoke-virtual {p0, p1}, Lmiuix/cardview/HyperCardView;->setMaterial(Lai/g;)V
 
     return-void
 .end method
@@ -403,7 +401,7 @@
 .method public setRadius(F)V
     .locals 1
 
-    invoke-direct {p0}, Lmiuix/cardview/HyperCardView;->getHyperBackground()LTh/a;
+    invoke-direct {p0}, Lmiuix/cardview/HyperCardView;->getHyperBackground()LXh/a;
 
     invoke-super {p0, p1}, Landroidx/cardview/widget/CardView;->setRadius(F)V
 
@@ -554,7 +552,7 @@
 
     iput p1, p0, Lmiuix/cardview/HyperCardView;->b:I
 
-    invoke-direct {p0}, Lmiuix/cardview/HyperCardView;->getHyperBackground()LTh/a;
+    invoke-direct {p0}, Lmiuix/cardview/HyperCardView;->getHyperBackground()LXh/a;
 
     :cond_0
     return-void
@@ -571,7 +569,7 @@
 
     iput p1, p0, Lmiuix/cardview/HyperCardView;->a:F
 
-    invoke-direct {p0}, Lmiuix/cardview/HyperCardView;->getHyperBackground()LTh/a;
+    invoke-direct {p0}, Lmiuix/cardview/HyperCardView;->getHyperBackground()LXh/a;
 
     :cond_0
     return-void

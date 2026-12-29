@@ -86,7 +86,7 @@
 
     iput p3, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->mIconHeight:I
 
-    new-instance p1, Landroid/view/animation/RotateAnimation;
+    new-instance v1, Landroid/view/animation/RotateAnimation;
 
     const/4 v6, 0x1
 
@@ -100,29 +100,27 @@
 
     const/high16 v5, 0x3f000000    # 0.5f
 
-    move-object v1, p1
-
     invoke-direct/range {v1 .. v7}, Landroid/view/animation/RotateAnimation;-><init>(FFIFIF)V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->rotate:Landroid/view/animation/RotateAnimation;
+    iput-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->rotate:Landroid/view/animation/RotateAnimation;
 
     new-instance p0, Landroid/view/animation/LinearInterpolator;
 
     invoke-direct {p0}, Landroid/view/animation/LinearInterpolator;-><init>()V
 
-    invoke-virtual {p1, p0}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
+    invoke-virtual {v1, p0}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
 
-    const-wide/16 p2, 0x3e8
+    const-wide/16 p0, 0x3e8
 
-    invoke-virtual {p1, p2, p3}, Landroid/view/animation/Animation;->setDuration(J)V
+    invoke-virtual {v1, p0, p1}, Landroid/view/animation/Animation;->setDuration(J)V
 
     const/4 p0, -0x1
 
-    invoke-virtual {p1, p0}, Landroid/view/animation/Animation;->setRepeatCount(I)V
+    invoke-virtual {v1, p0}, Landroid/view/animation/Animation;->setRepeatCount(I)V
 
-    invoke-virtual {p1, v0}, Landroid/view/animation/Animation;->setFillAfter(Z)V
+    invoke-virtual {v1, v0}, Landroid/view/animation/Animation;->setFillAfter(Z)V
 
-    invoke-virtual {p1, v0}, Landroid/view/animation/Animation;->setRepeatMode(I)V
+    invoke-virtual {v1, v0}, Landroid/view/animation/Animation;->setRepeatMode(I)V
 
     return-void
 .end method
@@ -206,17 +204,16 @@
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/friend/wizad/FriendWizardListAdapter$RemoteDeviceItemViewHolder;->mDeviceStatus:Landroid/widget/TextView;
 
-    const p1, 0x7f140f7a
+    const p1, 0x7f1410ed
 
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(I)V
 
-    :goto_1
     return-void
 .end method
 

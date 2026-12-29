@@ -31,9 +31,9 @@
         "isCorrectThread",
         "",
         "failureMessage",
-        "Lkf/A;",
+        "Lnf/x;",
         "checkThread",
-        "(Lzf/a;Lzf/a;)V",
+        "(LCf/a;LCf/a;)V",
         "checkNotMainThread",
         "checkBlockingThread",
         "checkBackgroundThread",
@@ -155,7 +155,7 @@
 
     const/16 v2, 0x2e
 
-    invoke-static {v0, v1, v2}, LE5/a;->i(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {v2, v1, v0}, LAc/N;->c(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -179,7 +179,7 @@
 
     const/16 v2, 0x2e
 
-    invoke-static {v0, v1, v2}, LE5/a;->i(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {v2, v1, v0}, LAc/N;->c(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -203,28 +203,28 @@
 
     const/16 v2, 0x2e
 
-    invoke-static {v0, v1, v2}, LE5/a;->i(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {v2, v1, v0}, LAc/N;->c(CLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method private final checkThread(Lzf/a;Lzf/a;)V
+.method private final checkThread(LCf/a;LCf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/Boolean;",
             ">;",
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/lang/String;",
             ">;)V"
         }
     .end annotation
 
-    invoke-interface {p1}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p1
 
@@ -240,7 +240,7 @@
 
     move-result-object p1
 
-    invoke-interface {p2}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p2
 
@@ -289,7 +289,7 @@
 
     const-string v1, "Firebase Background Thread #"
 
-    invoke-static {p0, v1, v0}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, v1, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result p0
 
@@ -311,7 +311,7 @@
 
     const-string v1, "Firebase Blocking Thread #"
 
-    invoke-static {p0, v1, v0}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
+    invoke-static {p0, v1, v0}, LTg/p;->y(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
 
     move-result p0
 
@@ -329,7 +329,14 @@
 
     move-result p0
 
-    xor-int/lit8 p0, p0, 0x1
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
 
     return p0
 .end method
@@ -343,13 +350,13 @@
 
     invoke-direct {v0, p0}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers$Companion$checkBackgroundThread$1;-><init>(Ljava/lang/Object;)V
 
-    new-instance v1, LF1/g;
+    new-instance v1, LM4/p;
 
-    const/4 v2, 0x6
+    const/4 v2, 0x5
 
-    invoke-direct {v1, v2}, LF1/g;-><init>(I)V
+    invoke-direct {v1, v2}, LM4/p;-><init>(I)V
 
-    invoke-direct {p0, v0, v1}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers$Companion;->checkThread(Lzf/a;Lzf/a;)V
+    invoke-direct {p0, v0, v1}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers$Companion;->checkThread(LCf/a;LCf/a;)V
 
     return-void
 .end method
@@ -361,13 +368,13 @@
 
     invoke-direct {v0, p0}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers$Companion$checkBlockingThread$1;-><init>(Ljava/lang/Object;)V
 
-    new-instance v1, LD9/c;
+    new-instance v1, LBd/b;
 
-    const/4 v2, 0x4
+    const/4 v2, 0x5
 
-    invoke-direct {v1, v2}, LD9/c;-><init>(I)V
+    invoke-direct {v1, v2}, LBd/b;-><init>(I)V
 
-    invoke-direct {p0, v0, v1}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers$Companion;->checkThread(Lzf/a;Lzf/a;)V
+    invoke-direct {p0, v0, v1}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers$Companion;->checkThread(LCf/a;LCf/a;)V
 
     return-void
 .end method
@@ -379,13 +386,13 @@
 
     invoke-direct {v0, p0}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers$Companion$checkNotMainThread$1;-><init>(Ljava/lang/Object;)V
 
-    new-instance v1, LD9/b;
+    new-instance v1, LM4/q;
 
-    const/4 v2, 0x5
+    const/4 v2, 0x3
 
-    invoke-direct {v1, v2}, LD9/b;-><init>(I)V
+    invoke-direct {v1, v2}, LM4/q;-><init>(I)V
 
-    invoke-direct {p0, v0, v1}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers$Companion;->checkThread(Lzf/a;Lzf/a;)V
+    invoke-direct {p0, v0, v1}, Lcom/google/firebase/crashlytics/internal/concurrency/CrashlyticsWorkers$Companion;->checkThread(LCf/a;LCf/a;)V
 
     return-void
 .end method

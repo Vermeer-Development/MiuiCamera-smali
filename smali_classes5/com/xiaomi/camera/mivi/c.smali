@@ -3,32 +3,32 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/os/IHwBinder$DeathRecipient;
+.implements Landroid/os/IBinder$DeathRecipient;
 
 
 # instance fields
-.field public final synthetic a:Lcom/xiaomi/camera/mivi/MIVIParallelService;
+.field public final synthetic a:Lcom/xiaomi/camera/mivi/PostProcServiceClient;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/xiaomi/camera/mivi/MIVIParallelService;)V
+.method public synthetic constructor <init>(Lcom/xiaomi/camera/mivi/PostProcServiceClient;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/xiaomi/camera/mivi/c;->a:Lcom/xiaomi/camera/mivi/MIVIParallelService;
+    iput-object p1, p0, Lcom/xiaomi/camera/mivi/c;->a:Lcom/xiaomi/camera/mivi/PostProcServiceClient;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final serviceDied(J)V
+.method public final binderDied()V
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/camera/mivi/c;->a:Lcom/xiaomi/camera/mivi/MIVIParallelService;
+    iget-object p0, p0, Lcom/xiaomi/camera/mivi/c;->a:Lcom/xiaomi/camera/mivi/PostProcServiceClient;
 
-    invoke-static {p0, p1, p2}, Lcom/xiaomi/camera/mivi/MIVIParallelService;->b(Lcom/xiaomi/camera/mivi/MIVIParallelService;J)V
+    invoke-static {p0}, Lcom/xiaomi/camera/mivi/PostProcServiceClient;->b(Lcom/xiaomi/camera/mivi/PostProcServiceClient;)V
 
     return-void
 .end method

@@ -141,7 +141,7 @@
 
     .line 5
     :cond_0
-    const-string/jumbo v1, "scale"
+    const-string v1, "scale"
 
     invoke-virtual {p1, v1}, Lcom/google/android/material/animation/MotionSpec;->hasPropertyValues(Ljava/lang/String;)Z
 

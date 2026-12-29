@@ -41,6 +41,9 @@
 # virtual methods
 .method public iterator()Ljava/util/Iterator;
     .locals 1
+    .annotation build Landroidx/annotation/NonNull;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
@@ -64,7 +67,9 @@
 
     iget-object p0, p0, Landroidx/collection/ArrayMap$EntrySet;->this$0:Landroidx/collection/ArrayMap;
 
-    iget p0, p0, Landroidx/collection/SimpleArrayMap;->mSize:I
+    invoke-virtual {p0}, Landroidx/collection/SimpleArrayMap;->size()I
+
+    move-result p0
 
     return p0
 .end method

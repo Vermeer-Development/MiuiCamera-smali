@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements LPg/h;
+.implements LSg/h;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Landroidx/core/view/ViewGroupKt;->getChildren(Landroid/view/ViewGroup;)LPg/h;
+    value = Landroidx/core/view/ViewGroupKt;->getChildren(Landroid/view/ViewGroup;)LSg/h;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LPg/h<",
+        "LSg/h<",
         "Landroid/view/View;",
         ">;"
     }
@@ -31,7 +31,7 @@
     }
     d2 = {
         "androidx/core/view/ViewGroupKt$children$1",
-        "LPg/h;",
+        "LSg/h;",
         "Landroid/view/View;",
         "",
         "iterator",

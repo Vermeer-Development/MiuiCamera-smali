@@ -59,7 +59,7 @@
     return-void
 .end method
 
-.method public static synthetic b(Ljava/lang/String;)Z
+.method public static synthetic a(Ljava/lang/String;)Z
     .locals 0
 
     invoke-static {p0}, Lcom/google/android/exoplayer2/upstream/DefaultHttpDataSource$NullFilteringHeadersMap;->lambda$keySet$0(Ljava/lang/String;)Z
@@ -69,7 +69,7 @@
     return p0
 .end method
 
-.method public static synthetic d(Ljava/util/Map$Entry;)Z
+.method public static synthetic e(Ljava/util/Map$Entry;)Z
     .locals 0
 
     invoke-static {p0}, Lcom/google/android/exoplayer2/upstream/DefaultHttpDataSource$NullFilteringHeadersMap;->lambda$entrySet$1(Ljava/util/Map$Entry;)Z
@@ -90,12 +90,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -106,12 +105,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -134,12 +132,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -233,12 +230,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -283,7 +279,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     .line 2
     :cond_0
@@ -293,7 +289,6 @@
 
     check-cast p0, Ljava/util/List;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -335,7 +330,9 @@
     goto :goto_0
 
     :cond_0
-    const/4 v1, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
     :goto_0

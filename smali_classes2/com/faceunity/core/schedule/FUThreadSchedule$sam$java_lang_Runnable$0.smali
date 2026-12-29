@@ -23,16 +23,16 @@
 
 
 # instance fields
-.field private final synthetic function:Lzf/a;
+.field private final synthetic function:LCf/a;
 
 
 # direct methods
-.method public constructor <init>(Lzf/a;)V
+.method public constructor <init>(LCf/a;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/faceunity/core/schedule/FUThreadSchedule$sam$java_lang_Runnable$0;->function:Lzf/a;
+    iput-object p1, p0, Lcom/faceunity/core/schedule/FUThreadSchedule$sam$java_lang_Runnable$0;->function:LCf/a;
 
     return-void
 .end method
@@ -42,9 +42,9 @@
 .method public final synthetic run()V
     .locals 1
 
-    iget-object p0, p0, Lcom/faceunity/core/schedule/FUThreadSchedule$sam$java_lang_Runnable$0;->function:Lzf/a;
+    iget-object p0, p0, Lcom/faceunity/core/schedule/FUThreadSchedule$sam$java_lang_Runnable$0;->function:LCf/a;
 
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p0
 

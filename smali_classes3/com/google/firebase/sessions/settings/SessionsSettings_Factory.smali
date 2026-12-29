@@ -32,20 +32,20 @@
 
 
 # instance fields
-.field private final localOverrideSettingsProvider:Ljf/a;
+.field private final localOverrideSettingsProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/SettingsProvider;",
             ">;"
         }
     .end annotation
 .end field
 
-.field private final remoteSettingsProvider:Ljf/a;
+.field private final remoteSettingsProvider:Lmf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/SettingsProvider;",
             ">;"
         }
@@ -54,15 +54,15 @@
 
 
 # direct methods
-.method public constructor <init>(Ljf/a;Ljf/a;)V
+.method public constructor <init>(Lmf/a;Lmf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/SettingsProvider;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/SettingsProvider;",
             ">;)V"
         }
@@ -70,22 +70,22 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;->localOverrideSettingsProvider:Ljf/a;
+    iput-object p1, p0, Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;->localOverrideSettingsProvider:Lmf/a;
 
-    iput-object p2, p0, Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;->remoteSettingsProvider:Ljf/a;
+    iput-object p2, p0, Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;->remoteSettingsProvider:Lmf/a;
 
     return-void
 .end method
 
-.method public static create(Ljf/a;Ljf/a;)Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;
+.method public static create(Lmf/a;Lmf/a;)Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/SettingsProvider;",
             ">;",
-            "Ljf/a<",
+            "Lmf/a<",
             "Lcom/google/firebase/sessions/settings/SettingsProvider;",
             ">;)",
             "Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;"
@@ -94,7 +94,7 @@
 
     new-instance v0, Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;-><init>(Ljf/a;Ljf/a;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;-><init>(Lmf/a;Lmf/a;)V
 
     return-object v0
 .end method
@@ -115,17 +115,17 @@
     .locals 1
 
     .line 2
-    iget-object v0, p0, Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;->localOverrideSettingsProvider:Ljf/a;
+    iget-object v0, p0, Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;->localOverrideSettingsProvider:Lmf/a;
 
-    invoke-interface {v0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {v0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object v0
 
     check-cast v0, Lcom/google/firebase/sessions/settings/SettingsProvider;
 
-    iget-object p0, p0, Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;->remoteSettingsProvider:Ljf/a;
+    iget-object p0, p0, Lcom/google/firebase/sessions/settings/SessionsSettings_Factory;->remoteSettingsProvider:Lmf/a;
 
-    invoke-interface {p0}, Ljf/a;->get()Ljava/lang/Object;
+    invoke-interface {p0}, Lmf/a;->get()Ljava/lang/Object;
 
     move-result-object p0
 

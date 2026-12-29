@@ -28,18 +28,18 @@
         "sessionSettings",
         "Lcom/google/firebase/sessions/EventGDTLoggerInterface;",
         "eventGDTLogger",
-        "Lof/h;",
+        "Lrf/g;",
         "backgroundDispatcher",
         "<init>",
-        "(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/installations/FirebaseInstallationsApi;Lcom/google/firebase/sessions/settings/SessionsSettings;Lcom/google/firebase/sessions/EventGDTLoggerInterface;Lof/h;)V",
+        "(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/installations/FirebaseInstallationsApi;Lcom/google/firebase/sessions/settings/SessionsSettings;Lcom/google/firebase/sessions/EventGDTLoggerInterface;Lrf/g;)V",
         "Lcom/google/firebase/sessions/SessionEvent;",
         "sessionEvent",
-        "Lkf/A;",
+        "Lnf/x;",
         "attemptLoggingSessionEvent",
         "(Lcom/google/firebase/sessions/SessionEvent;)V",
         "",
         "shouldLogSession",
-        "(Lof/e;)Ljava/lang/Object;",
+        "(Lrf/e;)Ljava/lang/Object;",
         "shouldCollectEvents",
         "()Z",
         "Lcom/google/firebase/sessions/SessionDetails;",
@@ -50,7 +50,7 @@
         "Lcom/google/firebase/installations/FirebaseInstallationsApi;",
         "Lcom/google/firebase/sessions/settings/SessionsSettings;",
         "Lcom/google/firebase/sessions/EventGDTLoggerInterface;",
-        "Lof/h;",
+        "Lrf/g;",
         "Companion",
         "com.google.firebase-firebase-sessions"
     }
@@ -71,7 +71,7 @@
 
 
 # instance fields
-.field private final backgroundDispatcher:Lof/h;
+.field private final backgroundDispatcher:Lrf/g;
 
 .field private final eventGDTLogger:Lcom/google/firebase/sessions/EventGDTLoggerInterface;
 
@@ -103,9 +103,9 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/installations/FirebaseInstallationsApi;Lcom/google/firebase/sessions/settings/SessionsSettings;Lcom/google/firebase/sessions/EventGDTLoggerInterface;Lof/h;)V
+.method public constructor <init>(Lcom/google/firebase/FirebaseApp;Lcom/google/firebase/installations/FirebaseInstallationsApi;Lcom/google/firebase/sessions/settings/SessionsSettings;Lcom/google/firebase/sessions/EventGDTLoggerInterface;Lrf/g;)V
     .locals 1
-    .param p5    # Lof/h;
+    .param p5    # Lrf/g;
         .annotation runtime Lcom/google/firebase/annotations/concurrent/Background;
         .end annotation
     .end param
@@ -118,7 +118,7 @@
 
     invoke-static {p2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo v0, "sessionSettings"
+    const-string v0, "sessionSettings"
 
     invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -140,7 +140,7 @@
 
     iput-object p4, p0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;->eventGDTLogger:Lcom/google/firebase/sessions/EventGDTLoggerInterface;
 
-    iput-object p5, p0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;->backgroundDispatcher:Lof/h;
+    iput-object p5, p0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;->backgroundDispatcher:Lrf/g;
 
     return-void
 .end method
@@ -177,10 +177,10 @@
     return-object p0
 .end method
 
-.method public static final synthetic access$shouldLogSession(Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;Lof/e;)Ljava/lang/Object;
+.method public static final synthetic access$shouldLogSession(Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;Lrf/e;)Ljava/lang/Object;
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;->shouldLogSession(Lof/e;)Ljava/lang/Object;
+    invoke-direct {p0, p1}, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;->shouldLogSession(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -203,7 +203,7 @@
     :try_end_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -212,7 +212,6 @@
 
     invoke-static {v0, p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_0
     return-void
 .end method
 
@@ -233,21 +232,20 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
-.method private final shouldLogSession(Lof/e;)Ljava/lang/Object;
+.method private final shouldLogSession(Lrf/e;)Ljava/lang/Object;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lof/e<",
+            "Lrf/e<",
             "-",
             "Ljava/lang/Boolean;",
             ">;)",
@@ -280,12 +278,12 @@
     :cond_0
     new-instance v0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl$shouldLogSession$1;
 
-    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl$shouldLogSession$1;-><init>(Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;Lof/e;)V
+    invoke-direct {v0, p0, p1}, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl$shouldLogSession$1;-><init>(Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;Lrf/e;)V
 
     :goto_0
     iget-object p1, v0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl$shouldLogSession$1;->result:Ljava/lang/Object;
 
-    sget-object v1, Lpf/a;->a:Lpf/a;
+    sget-object v1, Lsf/a;->a:Lsf/a;
 
     iget v2, v0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl$shouldLogSession$1;->label:I
 
@@ -305,9 +303,9 @@
 
     check-cast p0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -323,12 +321,12 @@
 
     check-cast p0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;
 
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     goto :goto_1
 
     :cond_3
-    invoke-static {p1}, Lkf/l;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, Lnf/j;->b(Ljava/lang/Object;)V
 
     sget-object p1, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;->INSTANCE:Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;
 
@@ -336,13 +334,13 @@
 
     iput v4, v0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl$shouldLogSession$1;->label:I
 
-    invoke-virtual {p1, v0}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;->getRegisteredSubscribers$com_google_firebase_firebase_sessions(Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lcom/google/firebase/sessions/api/FirebaseSessionsDependencies;->getRegisteredSubscribers$com_google_firebase_firebase_sessions(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p1
 
     if-ne p1, v1, :cond_4
 
-    return-object v1
+    goto :goto_2
 
     :cond_4
     :goto_1
@@ -368,7 +366,7 @@
 
     if-eqz v2, :cond_5
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_5
     invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -400,16 +398,17 @@
 
     iput v3, v0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl$shouldLogSession$1;->label:I
 
-    invoke-virtual {p1, v0}, Lcom/google/firebase/sessions/settings/SessionsSettings;->updateSettings(Lof/e;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lcom/google/firebase/sessions/settings/SessionsSettings;->updateSettings(Lrf/e;)Ljava/lang/Object;
 
     move-result-object p1
 
     if-ne p1, v1, :cond_7
 
+    :goto_2
     return-object v1
 
     :cond_7
-    :goto_2
+    :goto_3
     iget-object p1, p0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;->sessionSettings:Lcom/google/firebase/sessions/settings/SessionsSettings;
 
     invoke-virtual {p1}, Lcom/google/firebase/sessions/settings/SessionsSettings;->getSessionsEnabled()Z
@@ -447,7 +446,7 @@
     return-object p0
 
     :cond_a
-    :goto_3
+    :goto_4
     const-string p0, "Sessions SDK disabled through data collection. Events will not be sent."
 
     invoke-static {v5, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
@@ -462,13 +461,13 @@
 .method public mayLogSession(Lcom/google/firebase/sessions/SessionDetails;)V
     .locals 3
 
-    const-string/jumbo v0, "sessionDetails"
+    const-string v0, "sessionDetails"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v0, p0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;->backgroundDispatcher:Lof/h;
+    iget-object v0, p0, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;->backgroundDispatcher:Lrf/g;
 
-    invoke-static {v0}, LSg/F;->a(Lof/h;)LXg/c;
+    invoke-static {v0}, LVg/F;->a(Lrf/g;)Lbh/c;
 
     move-result-object v0
 
@@ -476,11 +475,11 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, p1, v2}, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl$mayLogSession$1;-><init>(Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;Lcom/google/firebase/sessions/SessionDetails;Lof/e;)V
+    invoke-direct {v1, p0, p1, v2}, Lcom/google/firebase/sessions/SessionFirelogPublisherImpl$mayLogSession$1;-><init>(Lcom/google/firebase/sessions/SessionFirelogPublisherImpl;Lcom/google/firebase/sessions/SessionDetails;Lrf/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {v0, v2, v2, v1, p0}, LSg/f;->a(LSg/E;Lof/f;LSg/G;Lzf/p;I)LSg/C0;
+    invoke-static {v0, v2, v2, v1, p0}, LVg/e;->a(LVg/E;Lrf/f;LVg/G;LCf/p;I)LVg/A0;
 
     return-void
 .end method

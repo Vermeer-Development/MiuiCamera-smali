@@ -281,7 +281,7 @@
     return-object p0
 
     :cond_0
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_2
 
     .line 2
     invoke-static {p0}, Landroidx/core/graphics/drawable/DrawableCompat;->wrap(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/Drawable;
@@ -292,21 +292,21 @@
 
     move-result-object p0
 
-    if-eqz p2, :cond_2
+    if-eqz p2, :cond_1
 
     .line 3
     invoke-static {p0, p2}, Landroidx/core/graphics/drawable/DrawableCompat;->setTintMode(Landroid/graphics/drawable/Drawable;Landroid/graphics/PorterDuff$Mode;)V
 
-    goto :goto_0
-
     :cond_1
-    if-eqz p3, :cond_2
+    return-object p0
+
+    :cond_2
+    if-eqz p3, :cond_3
 
     .line 4
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->mutate()Landroid/graphics/drawable/Drawable;
 
-    :cond_2
-    :goto_0
+    :cond_3
     return-object p0
 .end method
 
@@ -431,15 +431,14 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
 
-    move-result p1
+    move-result p0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method private static getTopLayerIntrinsicWidth(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)I
@@ -461,15 +460,14 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
     invoke-virtual {p0}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
 
-    move-result p1
+    move-result p0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public static getUncheckedState([I)[I
@@ -624,7 +622,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, v0}, LFa/b;->f(ILjava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/T1;->e(ILjava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -654,7 +652,7 @@
 
     invoke-static {p0, p1}, Lcom/google/android/material/drawable/DrawableUtils$OutlineCompatR;->setPath(Landroid/graphics/Outline;Landroid/graphics/Path;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     :try_start_0
@@ -663,7 +661,6 @@
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
     :catch_0
-    :goto_0
     return-void
 .end method
 
@@ -707,14 +704,13 @@
 
     invoke-static {p0, p1}, Landroidx/core/graphics/drawable/DrawableCompat;->setTint(Landroid/graphics/drawable/Drawable;I)V
 
-    goto :goto_1
+    return-void
 
     :cond_1
     const/4 p1, 0x0
 
     invoke-static {p0, p1}, Landroidx/core/graphics/drawable/DrawableCompat;->setTintList(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;)V
 
-    :goto_1
     return-void
 .end method
 

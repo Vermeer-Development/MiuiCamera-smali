@@ -81,7 +81,7 @@
 
     const-string p0, " create : mHardwareBuffer with Size\uff1a "
 
-    invoke-static {p0, p1}, LA/y3;->e(Ljava/lang/String;Landroid/util/Size;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/X2;->d(Ljava/lang/String;Landroid/util/Size;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -109,12 +109,11 @@
 
     move-result-wide p0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     const-wide/16 p0, 0x0
 
-    :goto_0
     return-wide p0
 .end method
 

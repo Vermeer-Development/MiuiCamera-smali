@@ -75,7 +75,7 @@
         value = {
             "Ljava/util/Map<",
             "Landroidx/work/impl/model/WorkGenerationalId;",
-            "LSg/n0;",
+            "LVg/l0;",
             ">;"
         }
     .end annotation
@@ -930,9 +930,9 @@
 
     move-result-object v3
 
-    check-cast v3, LSg/n0;
+    check-cast v3, LVg/l0;
 
-    invoke-interface {v3, v0}, LSg/n0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {v3, v0}, LVg/l0;->a(Ljava/util/concurrent/CancellationException;)V
 
     goto :goto_0
 
@@ -997,7 +997,7 @@
 
     move-result-object v0
 
-    check-cast v0, LSg/n0;
+    check-cast v0, LVg/l0;
 
     goto :goto_0
 
@@ -1012,7 +1012,7 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    invoke-interface {v0, v1}, LSg/n0;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {v0, v1}, LVg/l0;->a(Ljava/util/concurrent/CancellationException;)V
 
     :cond_1
     monitor-exit p2
@@ -1213,7 +1213,7 @@
 
     invoke-direct {p0, p1}, Landroidx/work/impl/foreground/SystemForegroundDispatcher;->handleNotify(Landroid/content/Intent;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const-string v1, "ACTION_NOTIFY"
@@ -1226,7 +1226,7 @@
 
     invoke-direct {p0, p1}, Landroidx/work/impl/foreground/SystemForegroundDispatcher;->handleNotify(Landroid/content/Intent;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const-string v1, "ACTION_CANCEL_WORK"
@@ -1239,7 +1239,7 @@
 
     invoke-direct {p0, p1}, Landroidx/work/impl/foreground/SystemForegroundDispatcher;->handleCancelWork(Landroid/content/Intent;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const-string v1, "ACTION_STOP_FOREGROUND"
@@ -1253,7 +1253,6 @@
     invoke-virtual {p0, p1}, Landroidx/work/impl/foreground/SystemForegroundDispatcher;->handleStop(Landroid/content/Intent;)V
 
     :cond_3
-    :goto_0
     return-void
 .end method
 

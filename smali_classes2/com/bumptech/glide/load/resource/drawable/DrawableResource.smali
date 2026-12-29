@@ -119,7 +119,7 @@
 
     invoke-virtual {p0}, Landroid/graphics/Bitmap;->prepareToDraw()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     instance-of v0, p0, Lcom/bumptech/glide/load/resource/gif/GifDrawable;
@@ -135,6 +135,5 @@
     invoke-virtual {p0}, Landroid/graphics/Bitmap;->prepareToDraw()V
 
     :cond_1
-    :goto_0
     return-void
 .end method

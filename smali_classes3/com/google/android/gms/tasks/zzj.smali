@@ -12,9 +12,6 @@
 .field private final zzb:Ljava/lang/Object;
 
 .field private zzc:Lcom/google/android/gms/tasks/OnCompleteListener;
-    .annotation runtime Ljavax/annotation/Nullable;
-    .end annotation
-.end field
 
 
 # direct methods

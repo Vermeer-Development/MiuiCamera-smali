@@ -70,9 +70,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 
@@ -176,8 +174,6 @@
 
 .method public static constrainToRange(SSS)S
     .locals 2
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
 
     if-gt p1, p2, :cond_0
 
@@ -195,20 +191,15 @@
 
     if-ge p0, p1, :cond_1
 
-    move p0, p1
-
-    goto :goto_1
+    return p1
 
     :cond_1
     if-ge p0, p2, :cond_2
 
-    goto :goto_1
+    return p0
 
     :cond_2
-    move p0, p2
-
-    :goto_1
-    return p0
+    return p2
 .end method
 
 .method public static contains([SS)Z
@@ -711,6 +702,72 @@
     return-void
 .end method
 
+.method public static rotate([SI)V
+    .locals 2
+
+    .line 1
+    array-length v0, p0
+
+    const/4 v1, 0x0
+
+    invoke-static {p0, p1, v1, v0}, Lcom/google/common/primitives/Shorts;->rotate([SIII)V
+
+    return-void
+.end method
+
+.method public static rotate([SIII)V
+    .locals 2
+
+    .line 2
+    invoke-static {p0}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 3
+    array-length v0, p0
+
+    invoke-static {p2, p3, v0}, Lcom/google/common/base/Preconditions;->checkPositionIndexes(III)V
+
+    .line 4
+    array-length v0, p0
+
+    const/4 v1, 0x1
+
+    if-gt v0, v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    sub-int v0, p3, p2
+
+    neg-int p1, p1
+
+    .line 5
+    rem-int/2addr p1, v0
+
+    if-gez p1, :cond_1
+
+    add-int/2addr p1, v0
+
+    :cond_1
+    add-int/2addr p1, p2
+
+    if-ne p1, p2, :cond_2
+
+    :goto_0
+    return-void
+
+    .line 6
+    :cond_2
+    invoke-static {p0, p2, p1}, Lcom/google/common/primitives/Shorts;->reverse([SII)V
+
+    .line 7
+    invoke-static {p0, p1, p3}, Lcom/google/common/primitives/Shorts;->reverse([SII)V
+
+    .line 8
+    invoke-static {p0, p2, p3}, Lcom/google/common/primitives/Shorts;->reverse([SII)V
+
+    return-void
+.end method
+
 .method public static saturatedCast(J)S
     .locals 2
 
@@ -781,9 +838,6 @@
 
 .method public static stringConverter()Lcom/google/common/base/Converter;
     .locals 1
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",

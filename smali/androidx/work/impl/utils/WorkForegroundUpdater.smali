@@ -175,13 +175,13 @@
 
     move-result-object v0
 
-    new-instance v1, Landroidx/work/impl/utils/g;
+    new-instance v1, Landroidx/work/impl/utils/f;
 
-    invoke-direct {v1, p0, p2, p3, p1}, Landroidx/work/impl/utils/g;-><init>(Landroidx/work/impl/utils/WorkForegroundUpdater;Ljava/util/UUID;Landroidx/work/ForegroundInfo;Landroid/content/Context;)V
+    invoke-direct {v1, p0, p2, p3, p1}, Landroidx/work/impl/utils/f;-><init>(Landroidx/work/impl/utils/WorkForegroundUpdater;Ljava/util/UUID;Landroidx/work/ForegroundInfo;Landroid/content/Context;)V
 
     const-string/jumbo p0, "setForegroundAsync"
 
-    invoke-static {v0, p0, v1}, Landroidx/work/ListenableFutureKt;->executeAsync(Ljava/util/concurrent/Executor;Ljava/lang/String;Lzf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
+    invoke-static {v0, p0, v1}, Landroidx/work/ListenableFutureKt;->executeAsync(Ljava/util/concurrent/Executor;Ljava/lang/String;LCf/a;)Lcom/google/common/util/concurrent/ListenableFuture;
 
     move-result-object p0
 

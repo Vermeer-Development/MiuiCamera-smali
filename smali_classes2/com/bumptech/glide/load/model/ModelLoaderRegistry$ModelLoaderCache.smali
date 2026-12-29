@@ -91,12 +91,11 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/bumptech/glide/load/model/ModelLoaderRegistry$ModelLoaderCache$Entry;->loaders:Ljava/util/List;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -136,7 +135,7 @@
 
     const-string p2, "Already cached loaders for model: "
 
-    invoke-static {p1, p2}, LA/O;->e(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2}, LC/S1;->d(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

@@ -28,7 +28,7 @@
         "(Landroid/content/Context;Landroidx/work/impl/utils/taskexecutor/TaskExecutor;)V",
         "Landroid/content/Intent;",
         "intent",
-        "Lkf/A;",
+        "Lnf/x;",
         "onBroadcastReceive",
         "(Landroid/content/Intent;)V",
         "readSystemState",

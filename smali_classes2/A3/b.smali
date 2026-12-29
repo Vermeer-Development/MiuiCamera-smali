@@ -1,292 +1,507 @@
-.class public final LA3/b;
+.class public final synthetic LA3/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LV3/h;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public a:Ljava/util/Stack;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Ljava/util/Stack<",
-            "LV3/Y;",
-            ">;"
-        }
-    .end annotation
-.end field
+.field public final synthetic a:I
 
 
 # direct methods
-.method public static o(Ljava/util/Stack;I)V
-    .locals 4
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
+.method public synthetic constructor <init>(I)V
+    .locals 0
 
-    if-eqz p0, :cond_3
+    iput p1, p0, LA3/b;->a:I
 
-    invoke-virtual {p0}, Ljava/util/AbstractCollection;->isEmpty()Z
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    goto :goto_2
-
-    :cond_0
-    invoke-virtual {p0}, Ljava/util/AbstractCollection;->toArray()[Ljava/lang/Object;
-
-    move-result-object p0
-
-    array-length v0, p0
-
-    const/4 v1, 0x0
-
-    :goto_0
-    if-ge v1, v0, :cond_3
-
-    aget-object v2, p0, v1
-
-    instance-of v3, v2, LV3/Y;
-
-    if-nez v3, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    check-cast v2, LV3/Y;
-
-    invoke-interface {v2}, LV3/Y;->canProvide()Z
-
-    move-result v3
-
-    if-nez v3, :cond_2
-
-    goto :goto_1
-
-    :cond_2
-    invoke-interface {v2, p1}, LV3/Y;->onBackEvent(I)Z
-
-    :goto_1
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_0
-
-    :cond_3
-    :goto_2
     return-void
 .end method
 
 
 # virtual methods
-.method public final X0()Z
-    .locals 1
+.method public final accept(Ljava/lang/Object;)V
+    .locals 6
 
-    const/4 v0, 0x1
+    const/4 v0, 0x7
 
-    invoke-virtual {p0, v0}, LA3/b;->l(I)Z
+    const/16 v1, 0x210
 
-    move-result p0
+    const/16 v2, 0x8
 
-    return p0
-.end method
+    const/4 v3, 0x1
 
-.method public final a2(LV3/Y;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<P::",
-            "LV3/Y;",
-            ">(TP;)V"
-        }
-    .end annotation
+    const/4 v4, 0x2
 
-    iget-object p0, p0, LA3/b;->a:Ljava/util/Stack;
+    const/4 v5, 0x0
 
-    invoke-virtual {p0, p1}, Ljava/util/AbstractCollection;->remove(Ljava/lang/Object;)Z
+    iget p0, p0, LA3/b;->a:I
 
-    return-void
-.end method
+    packed-switch p0, :pswitch_data_0
 
-.method public final bf()V
-    .locals 1
+    check-cast p1, LX3/B;
 
-    iget-object p0, p0, LA3/b;->a:Ljava/util/Stack;
+    const/16 p0, 0x205
 
-    const/4 v0, 0x3
-
-    invoke-static {p0, v0}, LA3/b;->o(Ljava/util/Stack;I)V
+    invoke-interface {p1, p0}, LX3/B;->Z3(I)V
 
     return-void
-.end method
 
-.method public final handleBackStackFromTapDown(II)Z
-    .locals 0
+    :pswitch_0
+    check-cast p1, LN0/X;
 
-    const/4 p1, 0x2
+    invoke-interface {p1}, LN0/X;->a()LO0/g;
 
-    invoke-virtual {p0, p1}, LA3/b;->l(I)Z
+    move-result-object p0
 
-    move-result p0
+    sget-object v0, LO0/g;->c:LO0/g;
 
-    return p0
-.end method
+    if-ne p0, v0, :cond_0
 
-.method public final ia()V
-    .locals 1
-
-    iget-object p0, p0, LA3/b;->a:Ljava/util/Stack;
-
-    const/16 v0, 0x8
-
-    invoke-static {p0, v0}, LA3/b;->o(Ljava/util/Stack;I)V
-
-    return-void
-.end method
-
-.method public final kc(LV3/Y;)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<P::",
-            "LV3/Y;",
-            ">(TP;)V"
-        }
-    .end annotation
-
-    iget-object p0, p0, LA3/b;->a:Ljava/util/Stack;
-
-    invoke-virtual {p0, p1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    return-void
-.end method
-
-.method public final l(I)Z
-    .locals 5
-    .annotation build Landroid/annotation/SuppressLint;
-        value = {
-            "ClassSimpleName"
-        }
-    .end annotation
-
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    iget-object p0, p0, LA3/b;->a:Ljava/util/Stack;
-
-    invoke-virtual {p0}, Ljava/util/AbstractCollection;->isEmpty()Z
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    if-eqz v0, :cond_0
-
-    return v1
+    invoke-interface {p1}, LN0/X;->f()V
 
     :cond_0
-    invoke-virtual {p0}, Ljava/util/AbstractCollection;->toArray()[Ljava/lang/Object;
+    return-void
+
+    :pswitch_1
+    check-cast p1, LN0/X;
+
+    invoke-interface {p1}, LN0/X;->a()LO0/g;
 
     move-result-object p0
 
-    array-length v0, p0
+    sget-object v0, LO0/g;->b:LO0/g;
 
-    move v2, v1
+    if-ne p0, v0, :cond_1
 
-    :goto_0
-    if-ge v2, v0, :cond_4
-
-    aget-object v3, p0, v2
-
-    instance-of v4, v3, LV3/Y;
-
-    if-nez v4, :cond_1
-
-    goto :goto_1
+    invoke-interface {p1}, LN0/X;->j()V
 
     :cond_1
-    check-cast v3, LV3/Y;
+    return-void
 
-    invoke-interface {v3}, LV3/Y;->canProvide()Z
+    :pswitch_2
+    check-cast p1, LN0/g;
 
-    move-result v4
+    sget-object p0, LO0/h;->c:LO0/h;
 
-    if-nez v4, :cond_2
+    invoke-interface {p1, p0, v3}, LN0/g;->u(LO0/h;Z)V
 
-    goto :goto_1
+    return-void
 
-    :cond_2
-    invoke-interface {v3, p1}, LV3/Y;->onBackEvent(I)Z
+    :pswitch_3
+    check-cast p1, LX3/a;
 
-    move-result v4
+    invoke-interface {p1, v5}, LX3/a;->a5(Z)V
 
-    if-eqz v4, :cond_3
+    return-void
 
-    const-string p0, "consume global backEvent "
+    :pswitch_4
+    check-cast p1, LMb/f;
 
-    const-string v0, " | "
+    iget-object p0, p1, LMb/f;->a:Ljava/nio/ByteBuffer;
 
-    invoke-static {p1, p0, v0}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0}, Ljava/nio/ByteBuffer;->clear()Ljava/nio/Buffer;
 
-    move-result-object p0
+    return-void
 
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :pswitch_5
+    check-cast p1, LX3/a;
 
-    move-result-object p1
+    const-string p0, "LOCATIONGET"
 
-    invoke-virtual {p1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+    invoke-interface {p1, p0}, LX3/a;->n8(Ljava/lang/String;)V
 
-    move-result-object p1
+    return-void
 
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :pswitch_6
+    check-cast p1, LX3/d0;
 
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    sget-boolean p0, LI7/c;->i:Z
 
-    move-result-object p0
+    sget-object p0, LI7/c$b;->a:LI7/c;
 
-    const-string p1, "BackStack"
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p1, p0}, Lcom/android/camera/log/LogU;->i(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {}, LI7/d;->d()Z
 
-    const/4 p0, 0x1
+    move-result p0
 
-    return p0
-
-    :cond_3
-    :goto_1
-    add-int/lit8 v2, v2, 0x1
+    if-eqz p0, :cond_2
 
     goto :goto_0
 
+    :cond_2
+    const/16 v2, 0x16
+
+    :goto_0
+    const p0, 0xffffff8
+
+    const/4 v0, 0x3
+
+    invoke-interface {p1, v2, p0, v0}, LX3/d0;->mb(III)V
+
+    return-void
+
+    :pswitch_7
+    check-cast p1, LX3/f1;
+
+    const p0, 0x7f140260
+
+    invoke-interface {p1, v2, p0}, LX3/f1;->alertQVGASubtitleHint(II)V
+
+    return-void
+
+    :pswitch_8
+    check-cast p1, LX3/o0;
+
+    invoke-interface {p1, v5}, LX3/o0;->Sa(Z)V
+
+    return-void
+
+    :pswitch_9
+    check-cast p1, LX3/B;
+
+    invoke-interface {p1, v1}, LX3/B;->Z3(I)V
+
+    return-void
+
+    :pswitch_a
+    check-cast p1, LX3/f1;
+
+    invoke-interface {p1, v1, v5}, LX3/f1;->showOrHideCineExtraConfigItem(IZ)V
+
+    return-void
+
+    :pswitch_b
+    check-cast p1, LX3/m;
+
+    invoke-interface {p1}, LX3/m;->C4()V
+
+    return-void
+
+    :pswitch_c
+    check-cast p1, LX3/h1;
+
+    const/16 p0, 0xed
+
+    filled-new-array {p0}, [I
+
+    move-result-object p0
+
+    invoke-interface {p1, p0}, LX3/h1;->updateConfigItem([I)V
+
+    return-void
+
+    :pswitch_d
+    check-cast p1, Lcom/android/camera/module/H;
+
+    invoke-interface {p1}, Lcom/android/camera/module/H;->getCameraManager()Lu3/k;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Lu3/k;->getCapabilities()Lb6/c;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lb6/d;->g2(Lb6/c;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_3
+
+    invoke-interface {p1}, Lcom/android/camera/module/H;->getUserEventMgr()Lu3/j;
+
+    move-result-object p0
+
+    const/16 p1, 0x5e
+
+    filled-new-array {p1}, [I
+
+    move-result-object p1
+
+    invoke-interface {p0, p1}, Lu3/j;->updatePreferenceInWorkThread([I)V
+
+    :cond_3
+    return-void
+
+    :pswitch_e
+    check-cast p1, LX3/d0;
+
+    const/16 p0, 0xd1
+
+    invoke-interface {p1, v0, p0, v4}, LX3/d0;->mb(III)V
+
+    const/16 p0, 0x9
+
+    const/16 v0, 0xc6
+
+    invoke-interface {p1, p0, v0, v4}, LX3/d0;->mb(III)V
+
+    return-void
+
+    :pswitch_f
+    check-cast p1, Lcom/android/camera/module/H;
+
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object p0
+
+    const-class v0, Lh0/i0;
+
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lh0/i0;
+
+    invoke-interface {p1}, Lcom/android/camera/module/H;->getCameraManager()Lu3/k;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Lu3/k;->v0()Lb6/a;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4
+
+    iget v1, p0, Lh0/i0;->h:I
+
+    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lb6/a;->E0(Ljava/lang/Integer;)V
+
     :cond_4
-    return v1
-.end method
+    new-instance v0, Ljava/lang/StringBuilder;
 
-.method public final registerProtocol()V
-    .locals 2
+    const-string v1, "applySoftlightColorTemp value : "
 
-    sget-object v0, LS3/g$a;->a:LS3/g;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-class v1, LV3/h;
+    iget p0, p0, Lh0/i0;->h:I
 
-    invoke-virtual {v0, v1, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    new-array v0, v5, [Ljava/lang/Object;
+
+    const-string v1, "ConfigChangeImpl"
+
+    invoke-static {v1, p0, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-interface {p1}, Lcom/android/camera/module/H;->getUserEventMgr()Lu3/j;
+
+    move-result-object p0
+
+    const/16 p1, 0xa
+
+    filled-new-array {p1}, [I
+
+    move-result-object p1
+
+    invoke-interface {p0, p1}, Lu3/j;->updatePreferenceInWorkThread([I)V
 
     return-void
-.end method
 
-.method public final unRegisterProtocol()V
-    .locals 2
+    :pswitch_10
+    check-cast p1, LX3/d0;
 
-    iget-object v0, p0, LA3/b;->a:Ljava/util/Stack;
+    const p0, 0xfffffe
 
-    invoke-virtual {v0}, Ljava/util/AbstractCollection;->clear()V
-
-    sget-object v0, LS3/g$a;->a:LS3/g;
-
-    const-class v1, LV3/h;
-
-    invoke-virtual {v0, v1, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-interface {p1, v0, p0, v4}, LX3/d0;->mb(III)V
 
     return-void
+
+    :pswitch_11
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p0
+
+    invoke-static {p0, v5}, Lcom/android/camera/data/data/j;->u1(IZ)V
+
+    return-void
+
+    :pswitch_12
+    check-cast p1, LX3/r1;
+
+    invoke-interface {p1}, LX3/r1;->si()V
+
+    return-void
+
+    :pswitch_13
+    check-cast p1, LU3/j;
+
+    invoke-interface {p1, v4}, LU3/j;->i4(I)V
+
+    return-void
+
+    :pswitch_14
+    check-cast p1, LX3/L;
+
+    invoke-interface {p1, v3}, LX3/L;->b9(Z)Z
+
+    return-void
+
+    :pswitch_15
+    check-cast p1, LX3/f1;
+
+    invoke-interface {p1}, LX3/f1;->hideSwitchTip()V
+
+    return-void
+
+    :pswitch_16
+    check-cast p1, LX3/f1;
+
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
+
+    move-result-object p0
+
+    const-class v0, Ld0/X;
+
+    invoke-virtual {p0, v0}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ld0/X;
+
+    const/4 v0, 0x0
+
+    if-nez p0, :cond_5
+
+    goto :goto_1
+
+    :cond_5
+    iget-object v1, p0, Ld0/X;->g:Ljava/lang/String;
+
+    iput-object v0, p0, Ld0/X;->g:Ljava/lang/String;
+
+    move-object v0, v1
+
+    :goto_1
+    if-eqz v0, :cond_6
+
+    const-string p0, "raw"
+
+    invoke-interface {p1, p0, v5, v0}, LX3/f1;->alertRecommendDescTip(Ljava/lang/String;ILjava/lang/String;)V
+
+    :cond_6
+    return-void
+
+    :pswitch_17
+    check-cast p1, LX3/m1;
+
+    const/16 p0, 0xce
+
+    filled-new-array {p0}, [I
+
+    move-result-object p0
+
+    invoke-interface {p1, p0}, LX3/m1;->K9([I)V
+
+    return-void
+
+    :pswitch_18
+    check-cast p1, LX3/m1;
+
+    invoke-interface {p1}, LZ3/a;->isShowing()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_7
+
+    const/4 p0, 0x4
+
+    const/4 v0, 0x6
+
+    invoke-interface {p1, p0, v0}, LZ3/a;->dismiss(II)Z
+
+    :cond_7
+    return-void
+
+    :pswitch_19
+    check-cast p1, Lu3/j;
+
+    invoke-interface {p1, v5}, Lu3/j;->enableCameraControls(Z)V
+
+    return-void
+
+    :pswitch_1a
+    check-cast p1, Lcom/android/camera/module/H;
+
+    invoke-interface {p1}, Lcom/android/camera/module/H;->onProcessorJpegFinish()V
+
+    return-void
+
+    :pswitch_1b
+    check-cast p1, LX3/B;
+
+    const/16 p0, 0x20d
+
+    invoke-interface {p1, p0}, LX3/B;->Z3(I)V
+
+    return-void
+
+    :pswitch_1c
+    check-cast p1, LX3/h1;
+
+    invoke-interface {p1}, LX3/h1;->canProvide()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_8
+
+    const/16 p0, 0xc2
+
+    filled-new-array {p0}, [I
+
+    move-result-object p0
+
+    invoke-interface {p1, p0}, LX3/h1;->updateConfigItem([I)V
+
+    :cond_8
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1c
+        :pswitch_1b
+        :pswitch_1a
+        :pswitch_19
+        :pswitch_18
+        :pswitch_17
+        :pswitch_16
+        :pswitch_15
+        :pswitch_14
+        :pswitch_13
+        :pswitch_12
+        :pswitch_11
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

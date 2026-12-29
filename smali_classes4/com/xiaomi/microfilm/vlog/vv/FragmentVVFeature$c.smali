@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/xiaomi/microfilm/vlog/vv/FragmentVVFeature;->me()V
+    value = Lcom/xiaomi/microfilm/vlog/vv/FragmentVVFeature;->qe()V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

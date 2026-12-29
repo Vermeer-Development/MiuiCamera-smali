@@ -3,54 +3,36 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/content/DialogInterface$OnClickListener;
+.implements Ljava/util/function/BiConsumer;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspace;
-
-.field public final synthetic b:I
-
-.field public final synthetic c:Landroid/view/View;
-
-.field public final synthetic d:I
+.field public final synthetic a:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspace;ILandroid/view/View;I)V
+.method public synthetic constructor <init>(Ljava/util/ArrayList;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/y;->a:Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspace;
-
-    iput p2, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/y;->b:I
-
-    iput-object p3, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/y;->c:Landroid/view/View;
-
-    iput p4, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/y;->d:I
+    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/y;->a:Ljava/util/ArrayList;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/content/DialogInterface;I)V
-    .locals 6
+.method public final accept(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/y;->a:Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspace;
+    check-cast p1, Ljava/lang/String;
 
-    iget v1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/y;->b:I
+    check-cast p2, Lcom/android/camera/data/data/c;
 
-    iget-object v2, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/y;->c:Landroid/view/View;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/y;->a:Ljava/util/ArrayList;
 
-    iget v3, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/y;->d:I
-
-    move-object v4, p1
-
-    move v5, p2
-
-    invoke-static/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspace;->hj(Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspace;ILandroid/view/View;ILandroid/content/DialogInterface;I)V
+    invoke-static {p0, p1, p2}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualPictureStyleNewCustom;->fh(Ljava/util/ArrayList;Ljava/lang/String;Lcom/android/camera/data/data/c;)V
 
     return-void
 .end method

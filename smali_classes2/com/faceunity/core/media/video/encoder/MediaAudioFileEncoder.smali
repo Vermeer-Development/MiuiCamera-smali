@@ -147,7 +147,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
     :catch_0
     move-exception v0
@@ -159,7 +159,6 @@
     invoke-static {p0, v1, v0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
     :cond_2
-    :goto_2
     return-void
 .end method
 
@@ -261,7 +260,7 @@
 
     if-gez v2, :cond_2
 
-    invoke-virtual/range {p0 .. p0}, Lcom/faceunity/core/media/video/encoder/MediaAudioFileEncoder;->release()V
+    invoke-virtual {v0}, Lcom/faceunity/core/media/video/encoder/MediaAudioFileEncoder;->release()V
 
     return-void
 
@@ -283,7 +282,7 @@
 
     if-eqz v9, :cond_3
 
-    invoke-virtual/range {p0 .. p0}, Lcom/faceunity/core/media/video/encoder/MediaAudioFileEncoder;->release()V
+    invoke-virtual {v0}, Lcom/faceunity/core/media/video/encoder/MediaAudioFileEncoder;->release()V
 
     goto :goto_4
 
@@ -354,7 +353,7 @@
 
     const/4 v12, 0x0
 
-    invoke-virtual/range {p0 .. p0}, Lcom/faceunity/core/media/video/encoder/MediaEncoder;->getPTSUs()J
+    invoke-virtual {v0}, Lcom/faceunity/core/media/video/encoder/MediaEncoder;->getPTSUs()J
 
     move-result-wide v14
 
@@ -377,7 +376,7 @@
     goto :goto_3
 
     :cond_6
-    invoke-virtual/range {p0 .. p0}, Lcom/faceunity/core/media/video/encoder/MediaAudioFileEncoder;->release()V
+    invoke-virtual {v0}, Lcom/faceunity/core/media/video/encoder/MediaAudioFileEncoder;->release()V
 
     :goto_4
     return-void

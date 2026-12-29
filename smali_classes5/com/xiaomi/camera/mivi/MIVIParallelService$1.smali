@@ -1,5 +1,5 @@
 .class Lcom/xiaomi/camera/mivi/MIVIParallelService$1;
-.super LRj/c$a;
+.super LUj/c$a;
 .source "SourceFile"
 
 
@@ -24,14 +24,14 @@
 
     iput-object p1, p0, Lcom/xiaomi/camera/mivi/MIVIParallelService$1;->this$0:Lcom/xiaomi/camera/mivi/MIVIParallelService;
 
-    invoke-direct {p0}, LRj/c$a;-><init>()V
+    invoke-direct {p0}, LUj/c$a;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public notifyCallback(LRj/a;)Z
+.method public notifyCallback(LUj/a;)Z
     .locals 2
 
     new-instance v0, Ljava/lang/StringBuilder;
@@ -56,7 +56,7 @@
 
     move-result-object p0
 
-    invoke-static {p1}, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;->opt(LRj/a;)Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;
+    invoke-static {p1}, Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;->opt(LUj/a;)Lcom/xiaomi/camera/mivi/qcom/bean/RequestData;
 
     move-result-object p1
 
@@ -94,12 +94,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

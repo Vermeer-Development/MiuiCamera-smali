@@ -41,7 +41,7 @@
 
     const/4 v0, 0x1
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->Ff(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->Gf(Z)V
 
     return-void
 .end method
@@ -64,7 +64,7 @@
     return p0
 .end method
 
-.method public gh()Landroid/widget/AdapterView$OnItemClickListener;
+.method public oh()Landroid/widget/AdapterView$OnItemClickListener;
     .locals 0
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -96,9 +96,9 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/android/camera/data/data/B;
+    check-cast v0, Lcom/android/camera/data/data/A;
 
-    invoke-static {}, LV3/r0;->a()LV3/r0;
+    invoke-static {}, LX3/r0;->a()LX3/r0;
 
     move-result-object v1
 
@@ -108,13 +108,13 @@
 
     move-result-object v2
 
-    iget-object v3, v0, Lcom/android/camera/data/data/B;->c:Ljava/lang/String;
+    iget-object v3, v0, Lcom/android/camera/data/data/A;->c:Ljava/lang/String;
 
-    iget v0, v0, Lcom/android/camera/data/data/B;->b:I
+    iget v0, v0, Lcom/android/camera/data/data/A;->b:I
 
     const/4 v4, 0x0
 
-    invoke-interface {v1, v0, v2, v3, v4}, LV3/r0;->ea(ILjava/lang/String;Ljava/lang/String;Z)V
+    invoke-interface {v1, v0, v2, v3, v4}, LX3/r0;->ca(ILjava/lang/String;Ljava/lang/String;Z)V
 
     :cond_1
     invoke-super {p0, p1}, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->onBeautyItemChange(I)V
@@ -136,7 +136,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0, p3}, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->nh(I)V
+    invoke-virtual {p0, p3}, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->th(I)V
 
     return-void
 .end method
@@ -152,11 +152,11 @@
 
     const-string v0, "0"
 
-    invoke-static {v0}, Lcom/android/camera/data/data/l;->z0(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/android/camera/data/data/k;->z0(Ljava/lang/String;)V
 
     invoke-super {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->onResetClick()V
 
-    invoke-static {}, LV3/r0;->a()LV3/r0;
+    invoke-static {}, LX3/r0;->a()LX3/r0;
 
     move-result-object v0
 
@@ -164,10 +164,10 @@
 
     const/4 v1, 0x1
 
-    invoke-interface {v0, v1}, LV3/r0;->y7(Z)V
+    invoke-interface {v0, v1}, LX3/r0;->x7(Z)V
 
     :cond_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->Oi()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->Pi()V
 
     iget-object v0, p0, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->c:Ljava/util/List;
 
@@ -183,13 +183,13 @@
 
     move-result-object v0
 
-    const v1, 0x7f1402ca
+    const v1, 0x7f1402d0
 
     invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->Pi(Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/fragment/beauty/BaseBeautyMakeupFragment;->Qi(Ljava/lang/String;)V
 
     :cond_1
     return-void

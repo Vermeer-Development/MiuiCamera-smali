@@ -118,19 +118,16 @@
 
     if-gez v0, :cond_0
 
-    move p0, p1
-
-    goto :goto_0
+    return p1
 
     :cond_0
     cmpl-float p1, p0, p2
 
     if-lez p1, :cond_1
 
-    move p0, p2
+    return p2
 
     :cond_1
-    :goto_0
     return p0
 .end method
 
@@ -891,17 +888,17 @@
 
     move-result-object v0
 
-    new-instance v7, Landroid/widget/RemoteViews;
+    new-instance v1, Landroid/widget/RemoteViews;
 
-    iget-object v1, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
+    iget-object v2, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
-    iget-object v1, v1, Landroidx/core/app/NotificationCompat$Builder;->mContext:Landroid/content/Context;
+    iget-object v2, v2, Landroidx/core/app/NotificationCompat$Builder;->mContext:Landroid/content/Context;
 
-    invoke-virtual {v1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+    invoke-virtual {v2}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-direct {v7, v1, p2}, Landroid/widget/RemoteViews;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v2, p2}, Landroid/widget/RemoteViews;-><init>(Ljava/lang/String;I)V
 
     iget-object p2, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
@@ -909,25 +906,25 @@
 
     iget-object p2, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
-    iget-object v1, p2, Landroidx/core/app/NotificationCompat$Builder;->mLargeIcon:Landroidx/core/graphics/drawable/IconCompat;
+    iget-object v2, p2, Landroidx/core/app/NotificationCompat$Builder;->mLargeIcon:Landroidx/core/graphics/drawable/IconCompat;
 
-    const/4 v8, 0x0
+    const/4 v7, 0x0
 
-    if-eqz v1, :cond_0
+    if-eqz v2, :cond_0
 
     sget p2, Landroidx/core/R$id;->icon:I
 
-    invoke-virtual {v7, p2, v8}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+    invoke-virtual {v1, p2, v7}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
-    iget-object v1, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
+    iget-object v2, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
-    iget-object v1, v1, Landroidx/core/app/NotificationCompat$Builder;->mLargeIcon:Landroidx/core/graphics/drawable/IconCompat;
+    iget-object v2, v2, Landroidx/core/app/NotificationCompat$Builder;->mLargeIcon:Landroidx/core/graphics/drawable/IconCompat;
 
-    invoke-virtual {p0, v1, v8}, Landroidx/core/app/NotificationCompat$Style;->createColoredBitmap(Landroidx/core/graphics/drawable/IconCompat;I)Landroid/graphics/Bitmap;
+    invoke-virtual {p0, v2, v7}, Landroidx/core/app/NotificationCompat$Style;->createColoredBitmap(Landroidx/core/graphics/drawable/IconCompat;I)Landroid/graphics/Bitmap;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-virtual {v7, p2, v1}, Landroid/widget/RemoteViews;->setImageViewBitmap(ILandroid/graphics/Bitmap;)V
+    invoke-virtual {v1, p2, v2}, Landroid/widget/RemoteViews;->setImageViewBitmap(ILandroid/graphics/Bitmap;)V
 
     if-eqz p1, :cond_1
 
@@ -955,25 +952,25 @@
 
     sub-int p2, p1, p2
 
-    iget-object v1, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
+    iget-object v2, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
-    iget-object v2, v1, Landroidx/core/app/NotificationCompat$Builder;->mNotification:Landroid/app/Notification;
+    iget-object v3, v2, Landroidx/core/app/NotificationCompat$Builder;->mNotification:Landroid/app/Notification;
 
-    iget v2, v2, Landroid/app/Notification;->icon:I
+    iget v3, v3, Landroid/app/Notification;->icon:I
 
-    invoke-virtual {v1}, Landroidx/core/app/NotificationCompat$Builder;->getColor()I
+    invoke-virtual {v2}, Landroidx/core/app/NotificationCompat$Builder;->getColor()I
 
-    move-result v1
+    move-result v2
 
-    invoke-direct {p0, v2, p1, p2, v1}, Landroidx/core/app/NotificationCompat$Style;->createIconWithBackground(IIII)Landroid/graphics/Bitmap;
+    invoke-direct {p0, v3, p1, p2, v2}, Landroidx/core/app/NotificationCompat$Style;->createIconWithBackground(IIII)Landroid/graphics/Bitmap;
 
     move-result-object p1
 
     sget p2, Landroidx/core/R$id;->right_icon:I
 
-    invoke-virtual {v7, p2, p1}, Landroid/widget/RemoteViews;->setImageViewBitmap(ILandroid/graphics/Bitmap;)V
+    invoke-virtual {v1, p2, p1}, Landroid/widget/RemoteViews;->setImageViewBitmap(ILandroid/graphics/Bitmap;)V
 
-    invoke-virtual {v7, p2, v8}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+    invoke-virtual {v1, p2, v7}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
     goto :goto_0
 
@@ -988,7 +985,7 @@
 
     sget p1, Landroidx/core/R$id;->icon:I
 
-    invoke-virtual {v7, p1, v8}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+    invoke-virtual {v1, p1, v7}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
     sget p2, Landroidx/core/R$dimen;->notification_large_icon_width:I
 
@@ -996,35 +993,35 @@
 
     move-result p2
 
-    sget v1, Landroidx/core/R$dimen;->notification_big_circle_margin:I
+    sget v2, Landroidx/core/R$dimen;->notification_big_circle_margin:I
 
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v1
-
-    sub-int/2addr p2, v1
-
-    sget v1, Landroidx/core/R$dimen;->notification_small_icon_size_as_large:I
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
-
-    move-result v1
-
-    iget-object v2, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
-
-    iget-object v3, v2, Landroidx/core/app/NotificationCompat$Builder;->mNotification:Landroid/app/Notification;
-
-    iget v3, v3, Landroid/app/Notification;->icon:I
-
-    invoke-virtual {v2}, Landroidx/core/app/NotificationCompat$Builder;->getColor()I
+    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
     move-result v2
 
-    invoke-direct {p0, v3, p2, v1, v2}, Landroidx/core/app/NotificationCompat$Style;->createIconWithBackground(IIII)Landroid/graphics/Bitmap;
+    sub-int/2addr p2, v2
+
+    sget v2, Landroidx/core/R$dimen;->notification_small_icon_size_as_large:I
+
+    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v2
+
+    iget-object v3, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
+
+    iget-object v4, v3, Landroidx/core/app/NotificationCompat$Builder;->mNotification:Landroid/app/Notification;
+
+    iget v4, v4, Landroid/app/Notification;->icon:I
+
+    invoke-virtual {v3}, Landroidx/core/app/NotificationCompat$Builder;->getColor()I
+
+    move-result v3
+
+    invoke-direct {p0, v4, p2, v2, v3}, Landroidx/core/app/NotificationCompat$Style;->createIconWithBackground(IIII)Landroid/graphics/Bitmap;
 
     move-result-object p2
 
-    invoke-virtual {v7, p1, p2}, Landroid/widget/RemoteViews;->setImageViewBitmap(ILandroid/graphics/Bitmap;)V
+    invoke-virtual {v1, p1, p2}, Landroid/widget/RemoteViews;->setImageViewBitmap(ILandroid/graphics/Bitmap;)V
 
     :cond_1
     :goto_0
@@ -1036,7 +1033,7 @@
 
     sget p2, Landroidx/core/R$id;->title:I
 
-    invoke-virtual {v7, p2, p1}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-virtual {v1, p2, p1}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
 
     :cond_2
     iget-object p1, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
@@ -1047,43 +1044,43 @@
 
     if-eqz p1, :cond_3
 
-    sget v1, Landroidx/core/R$id;->text:I
+    sget v2, Landroidx/core/R$id;->text:I
 
-    invoke-virtual {v7, v1, p1}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-virtual {v1, v2, p1}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
 
     move p1, p2
 
     goto :goto_1
 
     :cond_3
-    move p1, v8
+    move p1, v7
 
     :goto_1
-    iget-object v1, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
+    iget-object v2, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
-    iget-object v2, v1, Landroidx/core/app/NotificationCompat$Builder;->mContentInfo:Ljava/lang/CharSequence;
+    iget-object v3, v2, Landroidx/core/app/NotificationCompat$Builder;->mContentInfo:Ljava/lang/CharSequence;
 
-    const/16 v9, 0x8
+    const/16 v8, 0x8
 
-    if-eqz v2, :cond_4
+    if-eqz v3, :cond_4
 
     sget p1, Landroidx/core/R$id;->info:I
 
-    invoke-virtual {v7, p1, v2}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-virtual {v1, p1, v3}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
 
-    invoke-virtual {v7, p1, v8}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+    invoke-virtual {v1, p1, v7}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
     :goto_2
     move p1, p2
 
-    move v10, p1
+    move v9, p1
 
     goto :goto_4
 
     :cond_4
-    iget v1, v1, Landroidx/core/app/NotificationCompat$Builder;->mNumber:I
+    iget v2, v2, Landroidx/core/app/NotificationCompat$Builder;->mNumber:I
 
-    if-lez v1, :cond_6
+    if-lez v2, :cond_6
 
     sget p1, Landroidx/core/R$integer;->status_bar_notification_info_maxnum:I
 
@@ -1091,21 +1088,21 @@
 
     move-result p1
 
-    iget-object v1, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
+    iget-object v2, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
-    iget v1, v1, Landroidx/core/app/NotificationCompat$Builder;->mNumber:I
+    iget v2, v2, Landroidx/core/app/NotificationCompat$Builder;->mNumber:I
 
-    if-le v1, p1, :cond_5
+    if-le v2, p1, :cond_5
 
     sget p1, Landroidx/core/R$id;->info:I
 
-    sget v1, Landroidx/core/R$string;->status_bar_notification_info_overflow:I
+    sget v2, Landroidx/core/R$string;->status_bar_notification_info_overflow:I
 
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object v2
 
-    invoke-virtual {v7, p1, v1}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-virtual {v1, p1, v2}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
 
     goto :goto_3
 
@@ -1114,56 +1111,56 @@
 
     move-result-object p1
 
-    sget v1, Landroidx/core/R$id;->info:I
+    sget v2, Landroidx/core/R$id;->info:I
 
-    iget-object v2, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
+    iget-object v3, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
-    iget v2, v2, Landroidx/core/app/NotificationCompat$Builder;->mNumber:I
+    iget v3, v3, Landroidx/core/app/NotificationCompat$Builder;->mNumber:I
 
-    int-to-long v2, v2
+    int-to-long v3, v3
 
-    invoke-virtual {p1, v2, v3}, Ljava/text/NumberFormat;->format(J)Ljava/lang/String;
+    invoke-virtual {p1, v3, v4}, Ljava/text/NumberFormat;->format(J)Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-virtual {v7, v1, p1}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-virtual {v1, v2, p1}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
 
     :goto_3
     sget p1, Landroidx/core/R$id;->info:I
 
-    invoke-virtual {v7, p1, v8}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+    invoke-virtual {v1, p1, v7}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
     goto :goto_2
 
     :cond_6
-    sget v1, Landroidx/core/R$id;->info:I
+    sget v2, Landroidx/core/R$id;->info:I
 
-    invoke-virtual {v7, v1, v9}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+    invoke-virtual {v1, v2, v8}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
-    move v10, v8
+    move v9, v7
 
     :goto_4
-    iget-object v1, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
+    iget-object v2, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
-    iget-object v1, v1, Landroidx/core/app/NotificationCompat$Builder;->mSubText:Ljava/lang/CharSequence;
+    iget-object v2, v2, Landroidx/core/app/NotificationCompat$Builder;->mSubText:Ljava/lang/CharSequence;
 
-    if-eqz v1, :cond_9
+    if-eqz v2, :cond_9
 
-    sget v2, Landroidx/core/R$id;->text:I
+    sget v3, Landroidx/core/R$id;->text:I
 
-    invoke-virtual {v7, v2, v1}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-virtual {v1, v3, v2}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
 
-    iget-object v1, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
+    iget-object v2, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
-    iget-object v1, v1, Landroidx/core/app/NotificationCompat$Builder;->mContentText:Ljava/lang/CharSequence;
+    iget-object v2, v2, Landroidx/core/app/NotificationCompat$Builder;->mContentText:Ljava/lang/CharSequence;
 
-    if-eqz v1, :cond_8
+    if-eqz v2, :cond_8
 
-    sget v3, Landroidx/core/R$id;->text2:I
+    sget v4, Landroidx/core/R$id;->text2:I
 
-    invoke-virtual {v7, v3, v1}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
+    invoke-virtual {v1, v4, v2}, Landroid/widget/RemoteViews;->setTextViewText(ILjava/lang/CharSequence;)V
 
-    invoke-virtual {v7, v3, v8}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+    invoke-virtual {v1, v4, v7}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
     if-eqz p3, :cond_7
 
@@ -1175,7 +1172,7 @@
 
     int-to-float p3, p3
 
-    invoke-virtual {v7, v2, v8, p3}, Landroid/widget/RemoteViews;->setTextViewTextSize(IIF)V
+    invoke-virtual {v1, v3, v7, p3}, Landroid/widget/RemoteViews;->setTextViewTextSize(IIF)V
 
     :cond_7
     sget v2, Landroidx/core/R$id;->line1:I
@@ -1188,8 +1185,6 @@
 
     const/4 v4, 0x0
 
-    move-object v1, v7
-
     invoke-virtual/range {v1 .. v6}, Landroid/widget/RemoteViews;->setViewPadding(IIIII)V
 
     goto :goto_5
@@ -1197,7 +1192,7 @@
     :cond_8
     sget p3, Landroidx/core/R$id;->text2:I
 
-    invoke-virtual {v7, p3, v9}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+    invoke-virtual {v1, p3, v8}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
     :cond_9
     :goto_5
@@ -1205,11 +1200,11 @@
 
     invoke-virtual {p3}, Landroidx/core/app/NotificationCompat$Builder;->getWhenIfShowing()J
 
-    move-result-wide v0
+    move-result-wide v2
 
-    const-wide/16 v2, 0x0
+    const-wide/16 v4, 0x0
 
-    cmp-long p3, v0, v2
+    cmp-long p3, v2, v4
 
     if-eqz p3, :cond_b
 
@@ -1221,33 +1216,33 @@
 
     sget p3, Landroidx/core/R$id;->chronometer:I
 
-    invoke-virtual {v7, p3, v8}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+    invoke-virtual {v1, p3, v7}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
     iget-object v0, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
     invoke-virtual {v0}, Landroidx/core/app/NotificationCompat$Builder;->getWhenIfShowing()J
 
-    move-result-wide v0
+    move-result-wide v2
 
     invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
 
-    move-result-wide v2
+    move-result-wide v4
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
-    move-result-wide v4
+    move-result-wide v9
 
-    sub-long/2addr v2, v4
+    sub-long/2addr v4, v9
 
-    add-long/2addr v2, v0
+    add-long/2addr v4, v2
 
     const-string/jumbo v0, "setBase"
 
-    invoke-virtual {v7, p3, v0, v2, v3}, Landroid/widget/RemoteViews;->setLong(ILjava/lang/String;J)V
+    invoke-virtual {v1, p3, v0, v4, v5}, Landroid/widget/RemoteViews;->setLong(ILjava/lang/String;J)V
 
     const-string/jumbo v0, "setStarted"
 
-    invoke-virtual {v7, p3, v0, p2}, Landroid/widget/RemoteViews;->setBoolean(ILjava/lang/String;Z)V
+    invoke-virtual {v1, p3, v0, p2}, Landroid/widget/RemoteViews;->setBoolean(ILjava/lang/String;Z)V
 
     iget-object p0, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
@@ -1255,29 +1250,29 @@
 
     if-eqz p0, :cond_c
 
-    invoke-static {v7, p3, p0}, Landroidx/core/app/NotificationCompat$Style$Api24Impl;->setChronometerCountDown(Landroid/widget/RemoteViews;IZ)V
+    invoke-static {v1, p3, p0}, Landroidx/core/app/NotificationCompat$Style$Api24Impl;->setChronometerCountDown(Landroid/widget/RemoteViews;IZ)V
 
     goto :goto_6
 
     :cond_a
     sget p3, Landroidx/core/R$id;->time:I
 
-    invoke-virtual {v7, p3, v8}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+    invoke-virtual {v1, p3, v7}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
     iget-object p0, p0, Landroidx/core/app/NotificationCompat$Style;->mBuilder:Landroidx/core/app/NotificationCompat$Builder;
 
     invoke-virtual {p0}, Landroidx/core/app/NotificationCompat$Builder;->getWhenIfShowing()J
 
-    move-result-wide v0
+    move-result-wide v2
 
     const-string/jumbo p0, "setTime"
 
-    invoke-virtual {v7, p3, p0, v0, v1}, Landroid/widget/RemoteViews;->setLong(ILjava/lang/String;J)V
+    invoke-virtual {v1, p3, p0, v2, v3}, Landroid/widget/RemoteViews;->setLong(ILjava/lang/String;J)V
 
     goto :goto_6
 
     :cond_b
-    move p2, v10
+    move p2, v9
 
     :cond_c
     :goto_6
@@ -1285,15 +1280,15 @@
 
     if-eqz p2, :cond_d
 
-    move p2, v8
+    move p2, v7
 
     goto :goto_7
 
     :cond_d
-    move p2, v9
+    move p2, v8
 
     :goto_7
-    invoke-virtual {v7, p0, p2}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+    invoke-virtual {v1, p0, p2}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
     sget p0, Landroidx/core/R$id;->line3:I
 
@@ -1302,12 +1297,12 @@
     goto :goto_8
 
     :cond_e
-    move v8, v9
+    move v7, v8
 
     :goto_8
-    invoke-virtual {v7, p0, v8}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
+    invoke-virtual {v1, p0, v7}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
-    return-object v7
+    return-object v1
 .end method
 
 .method public build()Landroid/app/Notification;
@@ -1323,12 +1318,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 

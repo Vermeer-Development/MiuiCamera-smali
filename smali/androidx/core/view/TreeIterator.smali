@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Ljava/util/Iterator;
-.implements LAf/a;
+.implements LDf/a;
 
 
 # annotations
@@ -16,7 +16,7 @@
         "Ljava/lang/Object;",
         "Ljava/util/Iterator<",
         "TT;>;",
-        "LAf/a;"
+        "LDf/a;"
     }
 .end annotation
 
@@ -32,9 +32,9 @@
         "Lkotlin/Function1;",
         "getChildIterator",
         "<init>",
-        "(Ljava/util/Iterator;Lzf/l;)V",
+        "(Ljava/util/Iterator;LCf/l;)V",
         "item",
-        "Lkf/A;",
+        "Lnf/x;",
         "prepareNextIterator",
         "(Ljava/lang/Object;)V",
         "",
@@ -42,7 +42,7 @@
         "()Z",
         "next",
         "()Ljava/lang/Object;",
-        "Lzf/l;",
+        "LCf/l;",
         "",
         "stack",
         "Ljava/util/List;",
@@ -61,10 +61,10 @@
 
 
 # instance fields
-.field private final getChildIterator:Lzf/l;
+.field private final getChildIterator:LCf/l;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/l<",
+            "LCf/l<",
             "TT;",
             "Ljava/util/Iterator<",
             "TT;>;>;"
@@ -93,14 +93,14 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/Iterator;Lzf/l;)V
+.method public constructor <init>(Ljava/util/Iterator;LCf/l;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/util/Iterator<",
             "+TT;>;",
-            "Lzf/l<",
+            "LCf/l<",
             "-TT;+",
             "Ljava/util/Iterator<",
             "+TT;>;>;)V"
@@ -109,7 +109,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, Landroidx/core/view/TreeIterator;->getChildIterator:Lzf/l;
+    iput-object p2, p0, Landroidx/core/view/TreeIterator;->getChildIterator:LCf/l;
 
     new-instance p2, Ljava/util/ArrayList;
 
@@ -130,9 +130,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, Landroidx/core/view/TreeIterator;->getChildIterator:Lzf/l;
+    iget-object v0, p0, Landroidx/core/view/TreeIterator;->getChildIterator:LCf/l;
 
-    invoke-interface {v0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -154,7 +154,7 @@
 
     iput-object p1, p0, Landroidx/core/view/TreeIterator;->iterator:Ljava/util/Iterator;
 
-    goto :goto_1
+    return-void
 
     :cond_0
     :goto_0
@@ -178,7 +178,7 @@
 
     iget-object p1, p0, Landroidx/core/view/TreeIterator;->stack:Ljava/util/List;
 
-    invoke-static {p1}, Llf/t;->X(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {p1}, Lof/u;->Z(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -188,12 +188,11 @@
 
     iget-object p1, p0, Landroidx/core/view/TreeIterator;->stack:Ljava/util/List;
 
-    invoke-static {p1}, Llf/r;->F(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {p1}, Lof/s;->H(Ljava/util/List;)Ljava/lang/Object;
 
     goto :goto_0
 
     :cond_1
-    :goto_1
     return-void
 .end method
 

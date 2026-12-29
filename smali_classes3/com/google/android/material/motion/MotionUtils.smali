@@ -50,7 +50,7 @@
 
     const-string v0, "Motion easing control point value must be between 0 and 1; instead got: "
 
-    invoke-static {v0, p0}, LA/T;->h(Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/s2;->e(Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p0
 
@@ -70,7 +70,7 @@
 
     add-int/2addr p1, v0
 
-    invoke-static {v0, p1, p0}, LA/T;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, p0}, LM4/w;->f(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -183,7 +183,7 @@
 
     const-string v1, "Invalid motion easing type: "
 
-    invoke-static {v1, p0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -216,13 +216,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -259,12 +258,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

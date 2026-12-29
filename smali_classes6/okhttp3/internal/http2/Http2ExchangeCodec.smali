@@ -37,7 +37,7 @@
         "Lokio/Sink;",
         "createRequestBody",
         "(Lokhttp3/Request;J)Lokio/Sink;",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeRequestHeaders",
         "(Lokhttp3/Request;)V",
         "flushRequest",
@@ -163,13 +163,13 @@
 
     const-string v5, "proxy-connection"
 
-    const-string/jumbo v6, "te"
+    const-string v6, "te"
 
-    const-string/jumbo v7, "transfer-encoding"
+    const-string v7, "transfer-encoding"
 
     const-string v8, "encoding"
 
-    const-string/jumbo v9, "upgrade"
+    const-string v9, "upgrade"
 
     const-string v10, ":method"
 
@@ -187,7 +187,7 @@
 
     const-string v7, "encoding"
 
-    const-string/jumbo v8, "upgrade"
+    const-string v8, "upgrade"
 
     const-string v1, "connection"
 
@@ -197,9 +197,9 @@
 
     const-string v4, "proxy-connection"
 
-    const-string/jumbo v5, "te"
+    const-string v5, "te"
 
-    const-string/jumbo v6, "transfer-encoding"
+    const-string v6, "transfer-encoding"
 
     filled-new-array/range {v1 .. v8}, [Ljava/lang/String;
 
@@ -293,14 +293,13 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     sget-object v0, Lokhttp3/internal/http2/ErrorCode;->CANCEL:Lokhttp3/internal/http2/ErrorCode;
 
     invoke-virtual {p0, v0}, Lokhttp3/internal/http2/Http2Stream;->closeLater(Lokhttp3/internal/http2/ErrorCode;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -411,7 +410,7 @@
     :cond_1
     new-instance p0, Ljava/io/IOException;
 
-    const-string/jumbo p1, "stream wasn\'t created"
+    const-string p1, "stream wasn\'t created"
 
     invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
 
@@ -433,14 +432,13 @@
 
     const-wide/16 p0, 0x0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     invoke-static {p1}, Lokhttp3/internal/Util;->headersContentLength(Lokhttp3/Response;)J
 
     move-result-wide p0
 
-    :goto_0
     return-wide p0
 .end method
 

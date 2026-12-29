@@ -147,13 +147,12 @@
 
     aget-object p0, p0, v0
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x0
 
-    :goto_1
     return-object p0
 .end method
 

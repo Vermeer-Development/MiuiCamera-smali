@@ -183,6 +183,8 @@
 
     invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v0, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     const-string v2, "  HPBFDumper <filename>"
 
     invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
@@ -248,7 +250,7 @@
 .end method
 
 .method public dumpCONTENTSguessed(Lorg/apache/poi/poifs/filesystem/DirectoryNode;)V
-    .locals 18
+    .locals 19
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Ljava/io/IOException;
@@ -270,6 +272,8 @@
     const-string v3, ""
 
     invoke-virtual {v2, v3}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v2, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -307,9 +311,7 @@
 
     new-array v10, v2, [I
 
-    const/4 v11, 0x0
-
-    move v12, v11
+    const/4 v12, 0x0
 
     :goto_0
     const/4 v13, 0x4
@@ -322,61 +324,63 @@
 
     aget-byte v15, v1, v15
 
-    const/16 v2, 0x18
+    const/16 p1, 0x0
 
-    if-ne v15, v2, :cond_0
+    const/16 v11, 0x18
 
-    add-int/lit8 v2, v14, 0x21
+    if-ne v15, v11, :cond_0
 
-    aget-byte v2, v1, v2
+    add-int/lit8 v11, v14, 0x21
 
-    if-nez v2, :cond_0
+    aget-byte v11, v1, v11
 
-    new-instance v2, Ljava/lang/String;
+    if-nez v11, :cond_0
+
+    new-instance v11, Ljava/lang/String;
 
     add-int/lit8 v15, v14, 0x22
 
-    invoke-direct {v2, v1, v15, v13}, Ljava/lang/String;-><init>([BII)V
+    invoke-direct {v11, v1, v15, v13}, Ljava/lang/String;-><init>([BII)V
 
-    aput-object v2, v4, v12
+    aput-object v11, v4, v12
 
-    add-int/lit8 v2, v14, 0x26
+    add-int/lit8 v11, v14, 0x26
 
-    invoke-static {v1, v2}, Lorg/apache/poi/util/LittleEndian;->getUShort([BI)I
+    invoke-static {v1, v11}, Lorg/apache/poi/util/LittleEndian;->getUShort([BI)I
 
-    move-result v2
+    move-result v11
 
-    aput v2, v6, v12
+    aput v11, v6, v12
 
-    add-int/lit8 v2, v14, 0x28
+    add-int/lit8 v11, v14, 0x28
 
-    invoke-static {v1, v2}, Lorg/apache/poi/util/LittleEndian;->getUShort([BI)I
+    invoke-static {v1, v11}, Lorg/apache/poi/util/LittleEndian;->getUShort([BI)I
 
-    move-result v2
+    move-result v11
 
-    aput v2, v7, v12
+    aput v11, v7, v12
 
-    add-int/lit8 v2, v14, 0x2a
+    add-int/lit8 v11, v14, 0x2a
 
-    invoke-static {v1, v2}, Lorg/apache/poi/util/LittleEndian;->getUShort([BI)I
+    invoke-static {v1, v11}, Lorg/apache/poi/util/LittleEndian;->getUShort([BI)I
 
-    move-result v2
+    move-result v11
 
-    aput v2, v8, v12
+    aput v11, v8, v12
 
-    new-instance v2, Ljava/lang/String;
+    new-instance v11, Ljava/lang/String;
 
     add-int/lit8 v15, v14, 0x2c
 
-    invoke-direct {v2, v1, v15, v13}, Ljava/lang/String;-><init>([BII)V
+    invoke-direct {v11, v1, v15, v13}, Ljava/lang/String;-><init>([BII)V
 
-    aput-object v2, v5, v12
+    aput-object v11, v5, v12
 
-    add-int/lit8 v2, v14, 0x30
+    add-int/lit8 v11, v14, 0x30
 
     move-object v15, v3
 
-    invoke-static {v1, v2}, Lorg/apache/poi/util/LittleEndian;->getUInt([BI)J
+    invoke-static {v1, v11}, Lorg/apache/poi/util/LittleEndian;->getUInt([BI)J
 
     move-result-wide v2
 
@@ -411,9 +415,11 @@
     :cond_1
     move-object v15, v3
 
-    aget v2, v9, v11
+    const/16 p1, 0x0
 
-    aget v3, v10, v11
+    aget v2, v9, p1
+
+    aget v3, v10, p1
 
     div-int/lit8 v3, v3, 0x2
 
@@ -421,14 +427,14 @@
 
     move-result-object v2
 
-    move v3, v11
+    move/from16 v3, p1
 
     :goto_2
-    const-string v12, ")"
+    const-string v11, ")"
 
-    const-string v14, " ("
+    const-string v12, " ("
 
-    const-string v11, "\t"
+    const-string v14, "\t"
 
     const/16 v13, 0x14
 
@@ -438,292 +444,276 @@
 
     move-result-object v13
 
-    move-object/from16 v16, v13
+    move-object/from16 v16, v4
 
-    const/16 v13, 0xa
+    const/16 v4, 0xa
 
-    if-ge v3, v13, :cond_2
+    if-ge v3, v4, :cond_2
 
-    const-string v13, "0"
+    const-string v4, "0"
 
-    invoke-static {v3, v13}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v3}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v13
 
-    :goto_3
-    move-object/from16 v16, v15
-
-    goto :goto_4
-
     :cond_2
-    move-object/from16 v13, v16
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    goto :goto_3
+    move/from16 v17, v3
 
-    :goto_4
-    sget-object v15, Ljava/lang/System;->out:Ljava/io/PrintStream;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     const-string v13, " "
 
-    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v3
 
-    invoke-virtual {v15, v0}, Ljava/io/PrintStream;->print(Ljava/lang/String;)V
+    invoke-virtual {v4, v3}, Ljava/io/PrintStream;->print(Ljava/lang/String;)V
 
-    aget-object v0, v4, v3
+    aget-object v3, v16, v17
 
-    if-nez v0, :cond_3
+    if-nez v3, :cond_3
 
-    const-string v0, "(not present)"
+    sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-virtual {v15, v0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    const-string v4, "(not present)"
 
-    move-object/from16 v17, v1
+    invoke-virtual {v3, v4}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    goto :goto_5
+    move-object/from16 v18, v5
+
+    goto :goto_3
 
     :cond_3
-    new-instance v0, Ljava/lang/StringBuilder;
+    sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-direct {v0, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    move-object/from16 v17, v1
+    invoke-direct {v4, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    aget-object v1, v4, v3
+    move-object/from16 v18, v5
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    aget-object v5, v16, v17
 
-    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    aget v1, v6, v3
+    invoke-virtual {v4, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    aget v5, v6, v17
 
-    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    aget v1, v7, v3
+    invoke-virtual {v4, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    aget v5, v7, v17
 
-    invoke-virtual {v0, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    aget v1, v8, v3
+    invoke-virtual {v4, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    aget v5, v8, v17
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    move-result-object v0
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v15, v0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    move-result-object v4
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    invoke-direct {v0, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    aget-object v1, v5, v3
+    new-instance v4, Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v4, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    const-string v1, " from: "
+    aget-object v5, v18, v17
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    aget v1, v9, v3
+    const-string v5, " from: "
 
-    invoke-static {v0, v14, v1}, LE5/a;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    aget v1, v9, v3
+    aget v5, v9, v17
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-static {v4, v12, v5}, LC/G;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
-    const-string v1, "), len: "
+    aget v5, v9, v17
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    aget v1, v10, v3
+    const-string v5, "), len: "
 
-    invoke-static {v0, v14, v1}, LE5/a;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    aget v1, v10, v3
+    aget v5, v10, v17
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-static {v4, v12, v5}, LC/G;->g(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
-    invoke-virtual {v0, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    aget v5, v10, v17
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    move-result-object v0
+    invoke-virtual {v4, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v15, v0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    :goto_5
-    add-int/lit8 v3, v3, 0x1
+    move-result-object v4
 
-    const/4 v11, 0x0
+    invoke-virtual {v3, v4}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    :goto_3
+    add-int/lit8 v3, v17, 0x1
+
+    move-object/from16 v4, v16
+
+    move-object/from16 v5, v18
 
     const/4 v13, 0x4
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v15, v16
-
-    move-object/from16 v1, v17
 
     goto/16 :goto_2
 
     :cond_4
-    move-object/from16 v17, v1
+    move-object/from16 v16, v4
 
-    move-object/from16 v16, v15
-
-    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
-
-    const-string v1, "TEXT:"
-
-    move-object/from16 v3, v16
-
-    invoke-static {v0, v3, v1, v2, v3}, LA/P;->j(Ljava/io/PrintStream;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-
-    const/4 v0, 0x0
-
-    const/16 v1, 0x14
-
-    :goto_6
-    if-ge v0, v1, :cond_6
-
-    aget-object v2, v4, v0
-
-    if-nez v2, :cond_5
-
-    const/4 v10, 0x4
-
-    move-object/from16 v7, p0
-
-    move-object/from16 v8, v17
-
-    goto/16 :goto_7
-
-    :cond_5
-    aget v2, v9, v0
+    move-object/from16 v18, v5
 
     sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v15}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
+    sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    aget-object v7, v4, v0
+    const-string v4, "TEXT:"
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v4}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    const-string v7, " -> "
+    sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    aget-object v7, v5, v0
+    sget-object v2, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v15}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    const-string v7, " @ "
+    move/from16 v2, p1
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/16 v13, 0x14
 
-    invoke-static {v2}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+    :goto_4
+    if-ge v2, v13, :cond_6
+
+    aget-object v3, v16, v2
+
+    if-nez v3, :cond_5
+
+    const/4 v6, 0x4
+
+    goto :goto_5
+
+    :cond_5
+    aget v3, v9, v2
+
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
+
+    aget-object v6, v16, v2
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v6, " -> "
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    aget-object v6, v18, v2
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v6, " @ "
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {v3}, Ljava/lang/Integer;->toHexString(I)Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    invoke-direct {v5, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    const/4 v6, 0x4
+
+    invoke-direct {v0, v1, v3, v6}, Lorg/apache/poi/hpbf/dev/HPBFDumper;->dumpBytes([BII)Ljava/lang/String;
 
     move-result-object v7
 
-    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v7, v4}, LC/S1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/io/PrintStream;)V
 
-    invoke-virtual {v6, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    invoke-virtual {v6, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v5, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    add-int/lit8 v7, v3, 0x4
 
-    move-result-object v6
+    invoke-direct {v0, v1, v7, v6}, Lorg/apache/poi/hpbf/dev/HPBFDumper;->dumpBytes([BII)Ljava/lang/String;
 
-    invoke-virtual {v3, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    move-result-object v7
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    invoke-static {v5, v7, v4}, LC/S1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/io/PrintStream;)V
 
-    invoke-direct {v6, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    const/4 v10, 0x4
+    new-instance v5, Ljava/lang/StringBuilder;
 
-    move-object/from16 v7, p0
+    invoke-direct {v5, v14}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    move-object/from16 v8, v17
+    add-int/lit8 v3, v3, 0x8
 
-    invoke-direct {v7, v8, v2, v10}, Lorg/apache/poi/hpbf/dev/HPBFDumper;->dumpBytes([BII)Ljava/lang/String;
+    invoke-direct {v0, v1, v3, v6}, Lorg/apache/poi/hpbf/dev/HPBFDumper;->dumpBytes([BII)Ljava/lang/String;
 
-    move-result-object v13
+    move-result-object v3
 
-    invoke-virtual {v6, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v3, v4}, LC/S1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/io/PrintStream;)V
 
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    move-result-object v6
+    const-string v4, "\t(etc)"
 
-    invoke-virtual {v3, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {v3, v4}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v6, Ljava/lang/StringBuilder;
+    :goto_5
+    add-int/lit8 v2, v2, 0x1
 
-    invoke-direct {v6, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    add-int/lit8 v13, v2, 0x4
-
-    invoke-direct {v7, v8, v13, v10}, Lorg/apache/poi/hpbf/dev/HPBFDumper;->dumpBytes([BII)Ljava/lang/String;
-
-    move-result-object v13
-
-    invoke-virtual {v6, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v6
-
-    invoke-virtual {v3, v6}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
-
-    new-instance v6, Ljava/lang/StringBuilder;
-
-    invoke-direct {v6, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    add-int/lit8 v2, v2, 0x8
-
-    invoke-direct {v7, v8, v2, v10}, Lorg/apache/poi/hpbf/dev/HPBFDumper;->dumpBytes([BII)Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v3, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
-
-    const-string v2, "\t(etc)"
-
-    invoke-virtual {v3, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
-
-    :goto_7
-    add-int/lit8 v0, v0, 0x1
-
-    move-object/from16 v17, v8
-
-    goto/16 :goto_6
+    goto :goto_4
 
     :cond_6
     return-void
@@ -749,6 +739,8 @@
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     new-instance v2, Ljava/lang/StringBuilder;
 
     const-string v3, "CONTENTS - "
@@ -768,6 +760,8 @@
     move-result-object v2
 
     invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -789,13 +783,7 @@
 
     move-result-object v3
 
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-static {v2, v3, v0}, LC/S1;->j(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/io/PrintStream;)V
 
     const/16 v0, 0x20
 
@@ -841,7 +829,7 @@
 
     const-string v8, " "
 
-    invoke-static {v3, v8}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v8}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v3
 
@@ -917,6 +905,8 @@
 
     invoke-virtual {p0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object p0, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     invoke-static {p1, v3, v2}, Lorg/apache/poi/util/StringUtil;->getFromUnicodeLE([BII)Ljava/lang/String;
 
     move-result-object p1
@@ -952,6 +942,8 @@
     const-string v1, ""
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -1001,6 +993,8 @@
     const-string v1, ""
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -1074,6 +1068,8 @@
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "EscherDelayStm - "
@@ -1123,6 +1119,8 @@
     const-string v1, ""
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+
+    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v1, Ljava/lang/StringBuilder;
 

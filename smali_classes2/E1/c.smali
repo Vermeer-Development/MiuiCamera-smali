@@ -1,118 +1,60 @@
-.class public final LE1/c;
-.super Lc1/a;
+.class public final synthetic LE1/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/lang/Runnable;
 
-# virtual methods
-.method public final B(Lc1/e;)I
+
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Landroid/view/View;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/view/View;I)V
     .locals 0
 
-    iget-object p0, p0, Lc1/d;->a:Ljava/lang/String;
+    iput p2, p0, LE1/c;->a:I
 
-    const-string p1, "getOperatingMode: SESSION_OPERATION_MODE_ALGO_UP_HD"
+    iput-object p1, p0, LE1/c;->b:Landroid/view/View;
 
-    invoke-static {p0, p1}, Lcom/android/camera/log/LogK;->i(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const p0, 0x9004
-
-    return p0
-.end method
-
-.method public final getModuleId()I
-    .locals 0
-
-    const/16 p0, 0xaf
-
-    return p0
-.end method
-
-.method public final j(Ls3/j;)V
-    .locals 3
-
-    invoke-super {p0, p1}, Lc1/d;->j(Ls3/j;)V
-
-    invoke-interface {p1}, Ls3/j;->getCapabilities()LZ5/d;
-
-    move-result-object v0
-
-    invoke-static {v0}, LZ5/e;->q0(LZ5/d;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    invoke-static {}, LZ/a;->j()Lf0/q0;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Lf0/q0;->B()Z
-
-    move-result v0
-
-    const-string/jumbo v1, "updateSessionParams: is200M = "
-
-    invoke-static {v1, v0}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
-
-    move-result-object v1
-
-    const/4 v2, 0x0
-
-    new-array v2, v2, [Ljava/lang/Object;
-
-    iget-object p0, p0, Lc1/d;->a:Ljava/lang/String;
-
-    invoke-static {p0, v1, v2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-interface {p1}, Ls3/j;->C0()LZ5/H;
-
-    move-result-object p0
-
-    iget-object p0, p0, LZ5/H;->b:LZ5/Z0;
-
-    sget-object p1, Ln6/j;->G:Ln6/K;
-
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v0
-
-    invoke-virtual {p0, p1, v0}, LZ5/Z0;->a(Ln6/K;Ljava/lang/Object;)V
-
-    :cond_0
     return-void
 .end method
 
-.method public final y(Lc1/e;)I
-    .locals 0
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "!supportAlgoUp"
-        type = 0x0
-    .end annotation
 
-    invoke-virtual {p1}, Lc1/q;->a()Z
+# virtual methods
+.method public final run()V
+    .locals 1
 
-    move-result p0
+    iget v0, p0, LE1/c;->a:I
 
-    if-eqz p0, :cond_1
+    packed-switch v0, :pswitch_data_0
 
-    invoke-static {}, Lcom/android/camera/data/data/l;->a0()Z
+    const/16 v0, 0x80
 
-    move-result p0
+    iget-object p0, p0, LE1/c;->b:Landroid/view/View;
 
-    if-eqz p0, :cond_0
+    invoke-virtual {p0, v0}, Landroid/view/View;->sendAccessibilityEvent(I)V
 
-    const p0, 0x8007
+    return-void
 
-    goto :goto_0
+    :pswitch_0
+    const/16 v0, 0x80
 
-    :cond_0
-    const p0, 0x8005
+    iget-object p0, p0, LE1/c;->b:Landroid/view/View;
 
-    goto :goto_0
+    invoke-virtual {p0, v0}, Landroid/view/View;->sendAccessibilityEvent(I)V
 
-    :cond_1
-    const p0, 0x80f3
+    return-void
 
-    :goto_0
-    return p0
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

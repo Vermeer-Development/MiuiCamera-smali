@@ -75,9 +75,9 @@
 
 # virtual methods
 .method public buildFUFeaturesData$lib_core_release()Lcom/faceunity/core/entity/FUFeaturesData;
-    .locals 11
+    .locals 10
 
-    new-instance v10, Lcom/faceunity/core/entity/FUFeaturesData;
+    new-instance v0, Lcom/faceunity/core/entity/FUFeaturesData;
 
     invoke-virtual {p0}, Lcom/faceunity/core/model/BaseSingleModel;->getMModelId$lib_core_release()J
 
@@ -99,11 +99,9 @@
 
     const/4 v6, 0x0
 
-    move-object v0, v10
-
     invoke-direct/range {v0 .. v9}, Lcom/faceunity/core/entity/FUFeaturesData;-><init>(JLcom/faceunity/core/entity/FUBundleData;Ljava/util/LinkedHashMap;Ljava/util/LinkedHashMap;Ljava/util/ArrayList;ZILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public final getControlBundle()Lcom/faceunity/core/entity/FUBundleData;

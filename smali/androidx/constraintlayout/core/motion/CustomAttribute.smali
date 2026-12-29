@@ -143,7 +143,7 @@
 
     const/high16 v2, 0x3f000000    # 0.5f
 
-    invoke-static {v1, p1, p2, v2}, LA/y3;->a(FFFF)F
+    invoke-static {v1, p1, p2, v2}, LA2/l;->c(FFFF)F
 
     move-result v3
 
@@ -323,7 +323,7 @@
 
     if-nez p0, :cond_1
 
-    move v0, v2
+    return v2
 
     :cond_1
     return v0
@@ -337,7 +337,7 @@
 
     if-nez p0, :cond_2
 
-    move v0, v2
+    return v2
 
     :cond_2
     return v0
@@ -349,7 +349,7 @@
 
     if-ne p0, p1, :cond_3
 
-    move v0, v2
+    return v2
 
     :cond_3
     return v0
@@ -361,7 +361,7 @@
 
     if-ne p0, p1, :cond_4
 
-    move v0, v2
+    return v2
 
     :cond_4
     return v0
@@ -373,7 +373,7 @@
 
     if-ne p0, p1, :cond_5
 
-    move v0, v2
+    return v2
 
     :cond_5
     return v0
@@ -385,7 +385,7 @@
 
     if-ne p0, p1, :cond_6
 
-    move v0, v2
+    return v2
 
     :cond_6
     :goto_0
@@ -475,12 +475,11 @@
 
     const/high16 p0, 0x3f800000    # 1.0f
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 
     nop
@@ -514,21 +513,21 @@
 
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_1
+    return-void
 
     :pswitch_0
     iget p0, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mFloatValue:F
 
     aput p0, p1, v1
 
-    goto :goto_1
+    return-void
 
     :pswitch_1
     iget p0, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mFloatValue:F
 
     aput p0, p1, v1
 
-    goto :goto_1
+    return-void
 
     :pswitch_2
     iget p0, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mIntegerValue:I
@@ -537,7 +536,7 @@
 
     aput p0, p1, v1
 
-    goto :goto_1
+    return-void
 
     :pswitch_3
     iget p0, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mColorValue:I
@@ -614,7 +613,7 @@
 
     aput p0, p1, v0
 
-    goto :goto_1
+    return-void
 
     :pswitch_4
     new-instance p0, Ljava/lang/RuntimeException;
@@ -640,7 +639,6 @@
     :goto_0
     aput p0, p1, v1
 
-    :goto_1
     return-void
 
     nop
@@ -767,7 +765,7 @@
 
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_0
+    return-void
 
     .line 10
     :pswitch_0
@@ -779,7 +777,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mFloatValue:F
 
-    goto :goto_0
+    return-void
 
     .line 11
     :pswitch_1
@@ -791,7 +789,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mFloatValue:F
 
-    goto :goto_0
+    return-void
 
     .line 12
     :pswitch_2
@@ -803,7 +801,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mColorValue:I
 
-    goto :goto_0
+    return-void
 
     .line 13
     :pswitch_3
@@ -811,7 +809,7 @@
 
     iput-object p1, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mStringValue:Ljava/lang/String;
 
-    goto :goto_0
+    return-void
 
     .line 14
     :pswitch_4
@@ -823,7 +821,7 @@
 
     iput-boolean p1, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mBooleanValue:Z
 
-    goto :goto_0
+    return-void
 
     .line 15
     :pswitch_5
@@ -835,7 +833,6 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mIntegerValue:I
 
-    :goto_0
     return-void
 
     :pswitch_data_0
@@ -871,7 +868,7 @@
 
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_1
+    return-void
 
     .line 2
     :pswitch_0
@@ -879,7 +876,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mFloatValue:F
 
-    goto :goto_1
+    return-void
 
     .line 3
     :pswitch_1
@@ -887,7 +884,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mFloatValue:F
 
-    goto :goto_1
+    return-void
 
     .line 4
     :pswitch_2
@@ -930,7 +927,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mColorValue:I
 
-    goto :goto_1
+    return-void
 
     .line 6
     :pswitch_3
@@ -962,7 +959,7 @@
     :goto_0
     iput-boolean v1, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mBooleanValue:Z
 
-    goto :goto_1
+    return-void
 
     .line 8
     :pswitch_5
@@ -972,7 +969,6 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/motion/CustomAttribute;->mIntegerValue:I
 
-    :goto_1
     return-void
 
     :pswitch_data_0

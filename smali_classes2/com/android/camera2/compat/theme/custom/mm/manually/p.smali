@@ -30,16 +30,16 @@
 
     packed-switch p0, :pswitch_data_0
 
-    check-cast p1, LV3/d0;
+    check-cast p1, LX3/d0;
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspaceBottom;->pj(LV3/d0;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/FragmentManualWorkspace;->ej(LX3/d0;)V
 
     return-void
 
     :pswitch_0
-    check-cast p1, LV3/s0;
+    check-cast p1, LX3/s0;
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$OnItemTouchListener;->c(LV3/s0;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$OnItemTouchListener;->h(LX3/s0;)V
 
     return-void
 

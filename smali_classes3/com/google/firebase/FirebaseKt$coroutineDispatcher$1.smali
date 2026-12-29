@@ -71,7 +71,7 @@
 
 
 # virtual methods
-.method public final create(Lcom/google/firebase/components/ComponentContainer;)LSg/B;
+.method public final create(Lcom/google/firebase/components/ComponentContainer;)LVg/B;
     .locals 0
 
     .line 2
@@ -86,7 +86,7 @@
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, Lcom/google/firebase/FirebaseKt$coroutineDispatcher$1;->create(Lcom/google/firebase/components/ComponentContainer;)LSg/B;
+    invoke-virtual {p0, p1}, Lcom/google/firebase/FirebaseKt$coroutineDispatcher$1;->create(Lcom/google/firebase/components/ComponentContainer;)LVg/B;
 
     move-result-object p0
 

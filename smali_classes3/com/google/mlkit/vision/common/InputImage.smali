@@ -13,9 +13,6 @@
     }
 .end annotation
 
-.annotation build Ljavax/annotation/concurrent/Immutable;
-.end annotation
-
 
 # static fields
 .field public static final IMAGE_FORMAT_BITMAP:I = -0x1
@@ -279,7 +276,7 @@
 .end method
 
 .method public static fromByteArray([BIIII)Lcom/google/mlkit/vision/common/InputImage;
-    .locals 11
+    .locals 10
     .param p0    # [B
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -295,7 +292,7 @@
 
     move-result-wide v2
 
-    new-instance v10, Lcom/google/mlkit/vision/common/InputImage;
+    new-instance v4, Lcom/google/mlkit/vision/common/InputImage;
 
     invoke-static {p0}, Lcom/google/android/gms/common/internal/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -307,8 +304,6 @@
 
     move-result-object v5
 
-    move-object v4, v10
-
     move v6, p1
 
     move v7, p2
@@ -319,25 +314,27 @@
 
     invoke-direct/range {v4 .. v9}, Lcom/google/mlkit/vision/common/InputImage;-><init>(Ljava/nio/ByteBuffer;IIII)V
 
+    move-object p1, v4
+
+    move v5, v6
+
+    move v4, v7
+
+    move v7, v8
+
+    move v0, v9
+
     array-length v6, p0
 
     const/4 v1, 0x2
 
-    move v0, p4
-
-    move v4, p2
-
-    move v5, p1
-
-    move v7, p3
-
     invoke-static/range {v0 .. v7}, Lcom/google/mlkit/vision/common/InputImage;->zzc(IIJIIII)V
 
-    return-object v10
+    return-object p1
 .end method
 
 .method public static fromByteBuffer(Ljava/nio/ByteBuffer;IIII)Lcom/google/mlkit/vision/common/InputImage;
-    .locals 11
+    .locals 10
     .param p0    # Ljava/nio/ByteBuffer;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -353,9 +350,7 @@
 
     move-result-wide v2
 
-    new-instance v10, Lcom/google/mlkit/vision/common/InputImage;
-
-    move-object v4, v10
+    new-instance v4, Lcom/google/mlkit/vision/common/InputImage;
 
     move-object v5, p0
 
@@ -369,23 +364,27 @@
 
     invoke-direct/range {v4 .. v9}, Lcom/google/mlkit/vision/common/InputImage;-><init>(Ljava/nio/ByteBuffer;IIII)V
 
-    invoke-virtual {p0}, Ljava/nio/Buffer;->limit()I
+    move-object p0, v4
 
-    move-result v6
+    move v4, v7
+
+    move v7, v8
+
+    move v0, v9
+
+    invoke-virtual {v5}, Ljava/nio/Buffer;->limit()I
+
+    move-result p1
 
     const/4 v1, 0x3
 
-    move v0, p4
+    move v5, v6
 
-    move v4, p2
-
-    move v5, p1
-
-    move v7, p3
+    move v6, p1
 
     invoke-static/range {v0 .. v7}, Lcom/google/mlkit/vision/common/InputImage;->zzc(IIJIIII)V
 
-    return-object v10
+    return-object p0
 .end method
 
 .method public static fromFilePath(Landroid/content/Context;Landroid/net/Uri;)Lcom/google/mlkit/vision/common/InputImage;
@@ -648,10 +647,14 @@
 
     invoke-direct {v0, v1, v4}, Lcom/google/mlkit/vision/common/InputImage;-><init>(Landroid/graphics/Bitmap;I)V
 
+    move-object v7, p0
+
+    move v10, p1
+
+    move-object p0, v0
+
     :goto_1
     move v6, p2
-
-    move-object p2, v0
 
     goto :goto_3
 
@@ -683,7 +686,7 @@
     goto :goto_2
 
     :cond_4
-    new-instance v0, Lcom/google/mlkit/vision/common/InputImage;
+    new-instance v6, Lcom/google/mlkit/vision/common/InputImage;
 
     invoke-virtual {p0}, Landroid/media/Image;->getWidth()I
 
@@ -693,8 +696,6 @@
 
     move-result v9
 
-    move-object v6, v0
-
     move-object v7, p0
 
     move v10, p1
@@ -703,46 +704,48 @@
 
     invoke-direct/range {v6 .. v11}, Lcom/google/mlkit/vision/common/InputImage;-><init>(Landroid/media/Image;IIILandroid/graphics/Matrix;)V
 
-    invoke-virtual {p0}, Landroid/media/Image;->getPlanes()[Landroid/media/Image$Plane;
+    invoke-virtual {v7}, Landroid/media/Image;->getPlanes()[Landroid/media/Image$Plane;
 
-    move-result-object p2
+    move-result-object p0
 
-    aget-object p2, p2, v4
+    aget-object p0, p0, v4
 
-    invoke-virtual {p2}, Landroid/media/Image$Plane;->getBuffer()Ljava/nio/ByteBuffer;
+    invoke-virtual {p0}, Landroid/media/Image$Plane;->getBuffer()Ljava/nio/ByteBuffer;
 
-    move-result-object p2
+    move-result-object p0
 
-    invoke-virtual {p2}, Ljava/nio/Buffer;->limit()I
+    invoke-virtual {p0}, Ljava/nio/Buffer;->limit()I
 
-    move-result p2
+    move-result p0
 
-    mul-int/lit8 p2, p2, 0x3
+    mul-int/lit8 p0, p0, 0x3
 
-    div-int/lit8 p2, p2, 0x2
+    div-int/lit8 p2, p0, 0x2
+
+    move-object p0, v6
 
     goto :goto_1
 
     :goto_3
-    invoke-virtual {p0}, Landroid/media/Image;->getFormat()I
+    invoke-virtual {v7}, Landroid/media/Image;->getFormat()I
 
     move-result v0
 
-    invoke-virtual {p0}, Landroid/media/Image;->getHeight()I
+    invoke-virtual {v7}, Landroid/media/Image;->getHeight()I
 
     move-result v4
 
-    invoke-virtual {p0}, Landroid/media/Image;->getWidth()I
+    invoke-virtual {v7}, Landroid/media/Image;->getWidth()I
 
     move-result v5
 
     const/4 v1, 0x5
 
-    move v7, p1
+    move v7, v10
 
     invoke-static/range {v0 .. v7}, Lcom/google/mlkit/vision/common/InputImage;->zzc(IIJIIII)V
 
-    return-object p2
+    return-object p0
 .end method
 
 .method private static zzc(IIJIIII)V

@@ -175,7 +175,7 @@
 
     :cond_0
     :try_start_0
-    const-string v1, "performStopActivity"
+    const-string/jumbo v1, "performStopActivity"
 
     const-class v2, Landroid/os/IBinder;
 
@@ -220,7 +220,7 @@
 
     :cond_0
     :try_start_0
-    const-string v1, "performStopActivity"
+    const-string/jumbo v1, "performStopActivity"
 
     const-class v2, Landroid/os/IBinder;
 
@@ -283,15 +283,15 @@
 
     sget-object v5, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
-    sget-object v10, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+    sget-object v6, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
     const-class v7, Landroid/content/res/Configuration;
 
     const-class v8, Landroid/content/res/Configuration;
 
-    move-object v6, v10
+    move-object v9, v6
 
-    move-object v9, v10
+    move-object v10, v6
 
     filled-new-array/range {v2 .. v10}, [Ljava/lang/Class;
 

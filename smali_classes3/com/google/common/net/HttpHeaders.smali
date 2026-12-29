@@ -38,6 +38,8 @@
 
 .field public static final ACCESS_CONTROL_ALLOW_ORIGIN:Ljava/lang/String; = "Access-Control-Allow-Origin"
 
+.field public static final ACCESS_CONTROL_ALLOW_PRIVATE_NETWORK:Ljava/lang/String; = "Access-Control-Allow-Private-Network"
+
 .field public static final ACCESS_CONTROL_EXPOSE_HEADERS:Ljava/lang/String; = "Access-Control-Expose-Headers"
 
 .field public static final ACCESS_CONTROL_MAX_AGE:Ljava/lang/String; = "Access-Control-Max-Age"
@@ -109,9 +111,6 @@
 .field public static final EXPIRES:Ljava/lang/String; = "Expires"
 
 .field public static final FOLLOW_ONLY_WHEN_PRERENDER_SHOWN:Ljava/lang/String; = "Follow-Only-When-Prerender-Shown"
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-.end field
 
 .field public static final FORWARDED:Ljava/lang/String; = "Forwarded"
 
@@ -143,6 +142,10 @@
 
 .field public static final MAX_FORWARDS:Ljava/lang/String; = "Max-Forwards"
 
+.field public static final NO_VARY_SEARCH:Ljava/lang/String; = "No-Vary-Search"
+
+.field public static final OBSERVE_BROWSING_TOPICS:Ljava/lang/String; = "Observe-Browsing-Topics"
+
 .field public static final ORIGIN:Ljava/lang/String; = "Origin"
 
 .field public static final ORIGIN_ISOLATION:Ljava/lang/String; = "Origin-Isolation"
@@ -164,14 +167,8 @@
 .field public static final PROXY_AUTHORIZATION:Ljava/lang/String; = "Proxy-Authorization"
 
 .field public static final PUBLIC_KEY_PINS:Ljava/lang/String; = "Public-Key-Pins"
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-.end field
 
 .field public static final PUBLIC_KEY_PINS_REPORT_ONLY:Ljava/lang/String; = "Public-Key-Pins-Report-Only"
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-.end field
 
 .field public static final PURPOSE:Ljava/lang/String; = "Purpose"
 
@@ -191,6 +188,10 @@
 
 .field public static final SAVE_DATA:Ljava/lang/String; = "Save-Data"
 
+.field public static final SEC_BROWSING_TOPICS:Ljava/lang/String; = "Sec-Browsing-Topics"
+
+.field public static final SEC_CH_DPR:Ljava/lang/String; = "Sec-CH-DPR"
+
 .field public static final SEC_CH_PREFERS_COLOR_SCHEME:Ljava/lang/String; = "Sec-CH-Prefers-Color-Scheme"
 
 .field public static final SEC_CH_UA:Ljava/lang/String; = "Sec-CH-UA"
@@ -199,7 +200,14 @@
 
 .field public static final SEC_CH_UA_BITNESS:Ljava/lang/String; = "Sec-CH-UA-Bitness"
 
+.field public static final SEC_CH_UA_FORM_FACTOR:Ljava/lang/String; = "Sec-CH-UA-Form-Factor"
+
 .field public static final SEC_CH_UA_FULL_VERSION:Ljava/lang/String; = "Sec-CH-UA-Full-Version"
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
+
+.field public static final SEC_CH_UA_FULL_VERSION_LIST:Ljava/lang/String; = "Sec-CH-UA-Full-Version-List"
 
 .field public static final SEC_CH_UA_MOBILE:Ljava/lang/String; = "Sec-CH-UA-Mobile"
 
@@ -208,6 +216,12 @@
 .field public static final SEC_CH_UA_PLATFORM:Ljava/lang/String; = "Sec-CH-UA-Platform"
 
 .field public static final SEC_CH_UA_PLATFORM_VERSION:Ljava/lang/String; = "Sec-CH-UA-Platform-Version"
+
+.field public static final SEC_CH_UA_WOW64:Ljava/lang/String; = "Sec-CH-UA-WoW64"
+
+.field public static final SEC_CH_VIEWPORT_HEIGHT:Ljava/lang/String; = "Sec-CH-Viewport-Height"
+
+.field public static final SEC_CH_VIEWPORT_WIDTH:Ljava/lang/String; = "Sec-CH-Viewport-Width"
 
 .field public static final SEC_FETCH_DEST:Ljava/lang/String; = "Sec-Fetch-Dest"
 
@@ -248,11 +262,10 @@
 .field public static final SET_COOKIE2:Ljava/lang/String; = "Set-Cookie2"
 
 .field public static final SOURCE_MAP:Ljava/lang/String; = "SourceMap"
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-.end field
 
 .field public static final STRICT_TRANSPORT_SECURITY:Ljava/lang/String; = "Strict-Transport-Security"
+
+.field public static final SUPPORTS_LOADING_MODE:Ljava/lang/String; = "Supports-Loading-Mode"
 
 .field public static final TE:Ljava/lang/String; = "TE"
 
@@ -297,9 +310,6 @@
 .field public static final X_DNS_PREFETCH_CONTROL:Ljava/lang/String; = "X-DNS-Prefetch-Control"
 
 .field public static final X_DOWNLOAD_OPTIONS:Ljava/lang/String; = "X-Download-Options"
-    .annotation build Lcom/google/common/annotations/Beta;
-    .end annotation
-.end field
 
 .field public static final X_DO_NOT_TRACK:Ljava/lang/String; = "X-Do-Not-Track"
 

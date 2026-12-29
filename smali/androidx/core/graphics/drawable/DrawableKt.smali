@@ -23,7 +23,7 @@
         "top",
         "right",
         "bottom",
-        "Lkf/A;",
+        "Lnf/x;",
         "updateBounds",
         "(Landroid/graphics/drawable/Drawable;IIII)V",
         "core-ktx_release"

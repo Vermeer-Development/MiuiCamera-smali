@@ -75,14 +75,14 @@
 
     invoke-static {p0, p1, p2}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;II)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-ltz p1, :cond_1
 
     invoke-static {p0, p1}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;I)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-ltz p2, :cond_2
@@ -90,7 +90,6 @@
     invoke-static {p0, p2}, Landroid/text/Selection;->setSelection(Landroid/text/Spannable;I)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -107,7 +106,7 @@
 
     if-eqz v0, :cond_0
 
-    return-object p1
+    goto :goto_1
 
     :cond_0
     invoke-static {}, Landroidx/emoji2/text/EmojiCompat;->get()Landroidx/emoji2/text/EmojiCompat;
@@ -128,7 +127,7 @@
 
     if-eq v0, p2, :cond_5
 
-    return-object p1
+    goto :goto_1
 
     :cond_1
     if-nez p6, :cond_2
@@ -149,7 +148,7 @@
 
     if-ne p1, p0, :cond_2
 
-    goto :goto_1
+    return-object p1
 
     :cond_2
     if-eqz p1, :cond_4

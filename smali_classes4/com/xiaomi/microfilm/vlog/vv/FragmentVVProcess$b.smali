@@ -39,7 +39,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess$b;->a:Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;
 
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;->f0:Landroid/view/View;
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentVVProcess;->e0:Landroid/view/View;
 
     const/16 v0, 0x8
 

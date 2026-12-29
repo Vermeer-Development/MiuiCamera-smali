@@ -880,7 +880,7 @@
 .end method
 
 .method public createAnimators(Landroid/view/ViewGroup;Landroidx/transition/TransitionValuesMaps;Landroidx/transition/TransitionValuesMaps;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
-    .locals 12
+    .locals 11
     .param p1    # Landroid/view/ViewGroup;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -916,78 +916,84 @@
         }
     .end annotation
 
-    move-object v0, p0
-
     invoke-virtual {p0}, Landroidx/transition/Transition;->getStartDelay()J
 
-    move-result-wide v1
+    move-result-wide v0
 
-    iget-object v3, v0, Landroidx/transition/TransitionSet;->mTransitions:Ljava/util/ArrayList;
+    iget-object v2, p0, Landroidx/transition/TransitionSet;->mTransitions:Ljava/util/ArrayList;
 
-    invoke-virtual {v3}, Ljava/util/ArrayList;->size()I
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
 
-    move-result v3
+    move-result v2
 
-    const/4 v4, 0x0
+    const/4 v3, 0x0
 
     :goto_0
-    if-ge v4, v3, :cond_3
+    if-ge v3, v2, :cond_3
 
-    iget-object v5, v0, Landroidx/transition/TransitionSet;->mTransitions:Ljava/util/ArrayList;
+    iget-object v4, p0, Landroidx/transition/TransitionSet;->mTransitions:Ljava/util/ArrayList;
 
-    invoke-virtual {v5, v4}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v4, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v4
 
-    move-object v6, v5
+    move-object v5, v4
 
-    check-cast v6, Landroidx/transition/Transition;
+    check-cast v5, Landroidx/transition/Transition;
 
-    const-wide/16 v7, 0x0
+    const-wide/16 v6, 0x0
 
-    cmp-long v5, v1, v7
+    cmp-long v4, v0, v6
 
-    if-lez v5, :cond_2
+    if-lez v4, :cond_0
 
-    iget-boolean v5, v0, Landroidx/transition/TransitionSet;->mPlayTogether:Z
+    iget-boolean v4, p0, Landroidx/transition/TransitionSet;->mPlayTogether:Z
 
-    if-nez v5, :cond_0
+    if-nez v4, :cond_1
 
-    if-nez v4, :cond_2
+    if-nez v3, :cond_0
+
+    goto :goto_2
 
     :cond_0
-    invoke-virtual {v6}, Landroidx/transition/Transition;->getStartDelay()J
+    :goto_1
+    move-object v6, p1
 
-    move-result-wide v9
+    move-object v7, p2
 
-    cmp-long v5, v9, v7
+    move-object v8, p3
 
-    if-lez v5, :cond_1
+    move-object v9, p4
 
-    add-long/2addr v9, v1
+    move-object/from16 v10, p5
 
-    invoke-virtual {v6, v9, v10}, Landroidx/transition/Transition;->setStartDelay(J)Landroidx/transition/Transition;
+    goto :goto_3
+
+    :cond_1
+    :goto_2
+    invoke-virtual {v5}, Landroidx/transition/Transition;->getStartDelay()J
+
+    move-result-wide v8
+
+    cmp-long v4, v8, v6
+
+    if-lez v4, :cond_2
+
+    add-long/2addr v8, v0
+
+    invoke-virtual {v5, v8, v9}, Landroidx/transition/Transition;->setStartDelay(J)Landroidx/transition/Transition;
 
     goto :goto_1
 
-    :cond_1
-    invoke-virtual {v6, v1, v2}, Landroidx/transition/Transition;->setStartDelay(J)Landroidx/transition/Transition;
-
     :cond_2
-    :goto_1
-    move-object v7, p1
+    invoke-virtual {v5, v0, v1}, Landroidx/transition/Transition;->setStartDelay(J)Landroidx/transition/Transition;
 
-    move-object v8, p2
+    goto :goto_1
 
-    move-object v9, p3
+    :goto_3
+    invoke-virtual/range {v5 .. v10}, Landroidx/transition/Transition;->createAnimators(Landroid/view/ViewGroup;Landroidx/transition/TransitionValuesMaps;Landroidx/transition/TransitionValuesMaps;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
 
-    move-object/from16 v10, p4
-
-    move-object/from16 v11, p5
-
-    invoke-virtual/range {v6 .. v11}, Landroidx/transition/Transition;->createAnimators(Landroid/view/ViewGroup;Landroidx/transition/TransitionValuesMaps;Landroidx/transition/TransitionValuesMaps;Ljava/util/ArrayList;Ljava/util/ArrayList;)V
-
-    add-int/lit8 v4, v4, 0x1
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
@@ -1925,7 +1931,7 @@
 
     invoke-virtual {p0}, Landroidx/transition/Transition;->runAnimators()V
 
-    goto :goto_2
+    return-void
 
     :cond_2
     iget-object p0, p0, Landroidx/transition/TransitionSet;->mTransitions:Ljava/util/ArrayList;
@@ -1952,7 +1958,6 @@
     goto :goto_1
 
     :cond_3
-    :goto_2
     return-void
 .end method
 
@@ -1991,7 +1996,7 @@
 .end method
 
 .method public setCurrentPlayTimeMillis(JJ)V
-    .locals 18
+    .locals 19
     .annotation build Landroidx/annotation/RequiresApi;
         value = 0x22
     .end annotation
@@ -2002,7 +2007,7 @@
 
     move-wide/from16 v3, p3
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/transition/Transition;->getTotalDurationMillis()J
+    invoke-virtual {v0}, Landroidx/transition/Transition;->getTotalDurationMillis()J
 
     move-result-wide v5
 
@@ -2010,7 +2015,7 @@
 
     const-wide/16 v8, 0x0
 
-    if-eqz v7, :cond_2
+    if-eqz v7, :cond_1
 
     cmp-long v7, v1, v8
 
@@ -2018,63 +2023,64 @@
 
     cmp-long v7, v3, v8
 
-    if-ltz v7, :cond_1
+    if-ltz v7, :cond_f
 
     :cond_0
     cmp-long v7, v1, v5
 
-    if-lez v7, :cond_2
+    if-lez v7, :cond_1
 
     cmp-long v7, v3, v5
 
-    if-lez v7, :cond_2
+    if-lez v7, :cond_1
+
+    goto/16 :goto_5
 
     :cond_1
-    return-void
-
-    :cond_2
     cmp-long v7, v1, v3
 
     const/4 v10, 0x0
 
-    if-gez v7, :cond_3
+    const/4 v11, 0x1
 
-    const/4 v12, 0x1
+    if-gez v7, :cond_2
+
+    move v12, v11
 
     goto :goto_0
 
-    :cond_3
+    :cond_2
     move v12, v10
 
     :goto_0
     cmp-long v13, v1, v8
 
-    if-ltz v13, :cond_4
+    if-ltz v13, :cond_3
 
     cmp-long v14, v3, v8
 
-    if-ltz v14, :cond_5
+    if-ltz v14, :cond_4
 
-    :cond_4
+    :cond_3
     cmp-long v14, v1, v5
 
-    if-gtz v14, :cond_6
+    if-gtz v14, :cond_5
 
     cmp-long v14, v3, v5
 
-    if-lez v14, :cond_6
+    if-lez v14, :cond_5
 
-    :cond_5
+    :cond_4
     iput-boolean v10, v0, Landroidx/transition/Transition;->mEnded:Z
 
     sget-object v14, Landroidx/transition/Transition$TransitionNotification;->ON_START:Landroidx/transition/Transition$TransitionNotification;
 
     invoke-virtual {v0, v14, v12}, Landroidx/transition/Transition;->notifyListeners(Landroidx/transition/Transition$TransitionNotification;Z)V
 
-    :cond_6
+    :cond_5
     iget-boolean v14, v0, Landroidx/transition/TransitionSet;->mPlayTogether:Z
 
-    if-eqz v14, :cond_8
+    if-eqz v14, :cond_7
 
     :goto_1
     iget-object v7, v0, Landroidx/transition/TransitionSet;->mTransitions:Ljava/util/ArrayList;
@@ -2083,7 +2089,7 @@
 
     move-result v7
 
-    if-ge v10, v7, :cond_7
+    if-ge v10, v7, :cond_6
 
     iget-object v7, v0, Landroidx/transition/TransitionSet;->mTransitions:Ljava/util/ArrayList;
 
@@ -2099,17 +2105,17 @@
 
     goto :goto_1
 
-    :cond_7
-    move/from16 v16, v12
+    :cond_6
+    move-wide/from16 v16, v8
 
     goto :goto_4
 
-    :cond_8
+    :cond_7
     invoke-direct {v0, v3, v4}, Landroidx/transition/TransitionSet;->indexOfTransition(J)I
 
     move-result v10
 
-    if-ltz v7, :cond_a
+    if-ltz v7, :cond_9
 
     :goto_2
     iget-object v7, v0, Landroidx/transition/TransitionSet;->mTransitions:Ljava/util/ArrayList;
@@ -2118,7 +2124,7 @@
 
     move-result v7
 
-    if-ge v10, v7, :cond_7
+    if-ge v10, v7, :cond_6
 
     iget-object v7, v0, Landroidx/transition/TransitionSet;->mTransitions:Ljava/util/ArrayList;
 
@@ -2130,32 +2136,32 @@
 
     iget-wide v14, v7, Landroidx/transition/Transition;->mSeekOffsetInParent:J
 
-    move/from16 v16, v12
+    move-wide/from16 v16, v8
 
-    sub-long v11, v1, v14
+    sub-long v8, v1, v14
 
-    cmp-long v17, v11, v8
+    cmp-long v18, v8, v16
 
-    if-gez v17, :cond_9
+    if-gez v18, :cond_8
 
     goto :goto_4
 
-    :cond_9
+    :cond_8
     sub-long v14, v3, v14
 
-    invoke-virtual {v7, v11, v12, v14, v15}, Landroidx/transition/Transition;->setCurrentPlayTimeMillis(JJ)V
+    invoke-virtual {v7, v8, v9, v14, v15}, Landroidx/transition/Transition;->setCurrentPlayTimeMillis(JJ)V
 
     add-int/lit8 v10, v10, 0x1
 
-    move/from16 v12, v16
+    move-wide/from16 v8, v16
 
     goto :goto_2
 
-    :cond_a
-    move/from16 v16, v12
+    :cond_9
+    move-wide/from16 v16, v8
 
     :goto_3
-    if-ltz v10, :cond_c
+    if-ltz v10, :cond_b
 
     iget-object v7, v0, Landroidx/transition/TransitionSet;->mTransitions:Ljava/util/ArrayList;
 
@@ -2165,61 +2171,58 @@
 
     check-cast v7, Landroidx/transition/Transition;
 
-    iget-wide v11, v7, Landroidx/transition/Transition;->mSeekOffsetInParent:J
+    iget-wide v8, v7, Landroidx/transition/Transition;->mSeekOffsetInParent:J
 
-    sub-long v14, v1, v11
+    sub-long v14, v1, v8
 
-    sub-long v11, v3, v11
+    sub-long v8, v3, v8
 
-    invoke-virtual {v7, v14, v15, v11, v12}, Landroidx/transition/Transition;->setCurrentPlayTimeMillis(JJ)V
+    invoke-virtual {v7, v14, v15, v8, v9}, Landroidx/transition/Transition;->setCurrentPlayTimeMillis(JJ)V
 
-    cmp-long v7, v14, v8
+    cmp-long v7, v14, v16
 
-    if-ltz v7, :cond_b
+    if-ltz v7, :cond_a
 
     goto :goto_4
 
-    :cond_b
+    :cond_a
     add-int/lit8 v10, v10, -0x1
 
     goto :goto_3
 
-    :cond_c
+    :cond_b
     :goto_4
     iget-object v7, v0, Landroidx/transition/Transition;->mParent:Landroidx/transition/TransitionSet;
 
-    if-eqz v7, :cond_10
+    if-eqz v7, :cond_f
 
     cmp-long v1, v1, v5
 
-    if-lez v1, :cond_d
+    if-lez v1, :cond_c
 
     cmp-long v2, v3, v5
 
-    if-lez v2, :cond_e
+    if-lez v2, :cond_d
+
+    :cond_c
+    if-gez v13, :cond_f
+
+    cmp-long v2, v3, v16
+
+    if-ltz v2, :cond_f
 
     :cond_d
-    if-gez v13, :cond_10
+    if-lez v1, :cond_e
 
-    cmp-long v2, v3, v8
-
-    if-ltz v2, :cond_10
+    iput-boolean v11, v0, Landroidx/transition/Transition;->mEnded:Z
 
     :cond_e
-    if-lez v1, :cond_f
-
-    const/4 v1, 0x1
-
-    iput-boolean v1, v0, Landroidx/transition/Transition;->mEnded:Z
-
-    :cond_f
     sget-object v1, Landroidx/transition/Transition$TransitionNotification;->ON_END:Landroidx/transition/Transition$TransitionNotification;
 
-    move/from16 v11, v16
+    invoke-virtual {v0, v1, v12}, Landroidx/transition/Transition;->notifyListeners(Landroidx/transition/Transition$TransitionNotification;Z)V
 
-    invoke-virtual {v0, v1, v11}, Landroidx/transition/Transition;->notifyListeners(Landroidx/transition/Transition$TransitionNotification;Z)V
-
-    :cond_10
+    :cond_f
+    :goto_5
     return-void
 .end method
 
@@ -2419,14 +2422,14 @@
 
     iput-boolean p1, p0, Landroidx/transition/TransitionSet;->mPlayTogether:Z
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p0, Landroid/util/AndroidRuntimeException;
 
     const-string v0, "Invalid parameter for TransitionSet ordering: "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -2437,7 +2440,6 @@
     :cond_1
     iput-boolean v0, p0, Landroidx/transition/TransitionSet;->mPlayTogether:Z
 
-    :goto_0
     return-object p0
 .end method
 
@@ -2581,7 +2583,7 @@
 
     const-string v2, "\n"
 
-    invoke-static {v0, v2}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v2}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 

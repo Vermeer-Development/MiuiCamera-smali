@@ -84,9 +84,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Ljava/util/Collections;->emptyMap()Ljava/util/Map;
-
-    move-result-object p2
+    sget-object p2, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     :goto_0
     iput-object p2, p0, Lcom/google/android/exoplayer2/text/ttml/TtmlSubtitle;->globalStyles:Ljava/util/Map;
@@ -187,13 +185,12 @@
 
     if-ge p1, p0, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, -0x1
+    const/4 p0, -0x1
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method public getRoot()Lcom/google/android/exoplayer2/text/ttml/TtmlNode;

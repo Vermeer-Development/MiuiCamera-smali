@@ -43,7 +43,7 @@
         "()I",
         "dest",
         "flags",
-        "Lkf/A;",
+        "Lnf/x;",
         "writeToParcel",
         "(Landroid/os/Parcel;I)V",
         "Landroid/content/IntentSender;",
@@ -174,7 +174,7 @@
 .method public constructor <init>(Landroid/os/Parcel;)V
     .locals 3
 
-    const-string v0, "parcel"
+    const-string/jumbo v0, "parcel"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

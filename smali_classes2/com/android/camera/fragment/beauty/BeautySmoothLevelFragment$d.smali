@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ls5/a$b;
+.implements Lu5/a$b;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/beauty/BeautySmoothLevelFragment;->getButtons()[Ls5/a;
+    value = Lcom/android/camera/fragment/beauty/BeautySmoothLevelFragment;->getButtons()[Lu5/a;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -34,14 +34,14 @@
 
 
 # virtual methods
-.method public final a(Landroid/view/View;)V
+.method public final b(Landroid/view/View;)V
     .locals 2
 
     new-instance v0, Lcom/android/camera/fragment/beauty/BeautySmoothLevelFragment$e;
 
     iget-object p0, p0, Lcom/android/camera/fragment/beauty/BeautySmoothLevelFragment$d;->a:Lcom/android/camera/fragment/beauty/BeautySmoothLevelFragment;
 
-    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BeautySmoothLevelFragment;->e:Lf0/b0;
+    iget-object p0, p0, Lcom/android/camera/fragment/beauty/BeautySmoothLevelFragment;->e:Lh0/g0;
 
     invoke-direct {v0}, Lmiuix/animation/listener/TransitionListener;-><init>()V
 
@@ -51,7 +51,7 @@
 
     iput-object v1, v0, Lcom/android/camera/fragment/beauty/BeautySmoothLevelFragment$e;->a:Ljava/lang/ref/WeakReference;
 
-    invoke-static {p1, v0}, LM/i;->f(Landroid/view/View;Lmiuix/animation/listener/TransitionListener;)V
+    invoke-static {p1, v0}, LO/h;->f(Landroid/view/View;Lmiuix/animation/listener/TransitionListener;)V
 
     return-void
 .end method

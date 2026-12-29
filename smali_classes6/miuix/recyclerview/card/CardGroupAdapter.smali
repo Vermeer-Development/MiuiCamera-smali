@@ -203,7 +203,7 @@
 
     invoke-virtual {v5, p0, v6}, Landroid/util/SparseIntArray;->put(II)V
 
-    goto :goto_2
+    return-void
 
     :cond_5
     if-ne v0, v8, :cond_6
@@ -211,7 +211,6 @@
     invoke-virtual {v5, p0, v7}, Landroid/util/SparseIntArray;->put(II)V
 
     :cond_6
-    :goto_2
     return-void
 .end method
 
@@ -234,7 +233,7 @@
 
     move-result-object p1
 
-    sget v0, LMi/j;->miuix_recyclerview_card_group_radius:I
+    sget v0, LQi/i;->miuix_recyclerview_card_group_radius:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -318,9 +317,9 @@
 
     if-eqz v3, :cond_3
 
-    new-instance v3, LNi/a;
+    new-instance v3, LRi/a;
 
-    invoke-direct {v3, v1, v2, v7}, LNi/a;-><init>(IFLandroid/view/View;)V
+    invoke-direct {v3, v1, v2, v7}, LRi/a;-><init>(IFLandroid/view/View;)V
 
     const-wide/16 v1, 0x0
 
@@ -336,7 +335,7 @@
     goto :goto_2
 
     :cond_3
-    invoke-static {v1, v2, v7}, LNi/b;->a(IFLandroid/view/View;)V
+    invoke-static {v1, v2, v7}, LRi/b;->a(IFLandroid/view/View;)V
 
     :goto_2
     invoke-virtual {p0}, Lmiuix/recyclerview/card/CardGroupAdapter;->f()Z
@@ -451,7 +450,7 @@
 
     if-nez v1, :cond_8
 
-    return-void
+    goto/16 :goto_7
 
     :cond_8
     sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
@@ -478,7 +477,7 @@
 
     move-result-object v2
 
-    sget v6, LMi/h;->cardGroupItemForegroundEffect:I
+    sget v6, LQi/g;->cardGroupItemForegroundEffect:I
 
     filled-new-array {v6}, [I
 
@@ -536,7 +535,7 @@
 
     invoke-virtual {v2}, Landroid/content/res/TypedArray;->recycle()V
 
-    goto :goto_7
+    return-void
 
     :cond_c
     iget-object v2, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;

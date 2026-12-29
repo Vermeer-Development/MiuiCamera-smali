@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/b1;
+.implements LX3/b1;
 
 
 # annotations
@@ -17,7 +17,7 @@
 # instance fields
 .field public a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
-.field public b:Lq2/d;
+.field public b:Ls2/c;
 
 
 # direct methods
@@ -31,188 +31,6 @@
 
 
 # virtual methods
-.method public final Wc()V
-    .locals 6
-
-    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    const/4 v1, 0x0
-
-    new-array v1, v1, [Ljava/lang/Object;
-
-    const-string v2, "applyData"
-
-    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->b()Ljava/util/Optional;
-
-    move-result-object v0
-
-    new-instance v1, LA/l;
-
-    const/16 v2, 0x11
-
-    invoke-direct {v1, v2}, LA/l;-><init>(I)V
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, v1}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lq2/d;
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    iget-object v1, v0, Lq2/d;->a:Lcom/android/camera/data/data/c;
-
-    iget-object v2, v0, Lq2/d;->b:Lq2/b;
-
-    iget-boolean v3, v0, Lq2/d;->d:Z
-
-    iget v4, v0, Lq2/d;->e:I
-
-    iget-object v5, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->b:Lq2/d;
-
-    if-eqz v5, :cond_1
-
-    iget v5, v5, Lq2/d;->e:I
-
-    if-eq v5, v4, :cond_2
-
-    :cond_1
-    iput-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->b:Lq2/d;
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
-
-    invoke-virtual {v0, v4}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setType(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
-
-    invoke-virtual {v0, v2}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setSlideSwitchListener(Lq2/c;)V
-
-    :cond_2
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
-
-    invoke-virtual {v0, v1, v4, v3}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->k(Lcom/android/camera/data/data/c;IZ)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
-
-    sget-object v1, LY/d;->c:LY/d;
-
-    const v2, 0x7f060ac8
-
-    const/4 v4, 0x1
-
-    invoke-virtual {v1, v2, v4}, LY/d;->a(IZ)I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setIndicatorColor(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
-
-    sget-object v1, LY/d;->c:LY/d;
-
-    const v5, 0x7f060aaa
-
-    invoke-virtual {v1, v5, v4}, LY/d;->a(IZ)I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setSelectColor(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
-
-    invoke-static {}, Lcom/android/camera/data/data/l;->W()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_3
-
-    sget-object v1, LY/d;->c:LY/d;
-
-    const v2, 0x7f06005a
-
-    invoke-virtual {v1, v2, v4}, LY/d;->a(IZ)I
-
-    move-result v1
-
-    goto :goto_0
-
-    :cond_3
-    sget-object v1, LY/d;->c:LY/d;
-
-    invoke-virtual {v1, v2, v4}, LY/d;->a(IZ)I
-
-    move-result v1
-
-    :goto_0
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setBackgroundColor(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
-
-    invoke-virtual {v0}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->getBackgroundPaint()Landroid/graphics/Paint;
-
-    move-result-object v0
-
-    const/16 v1, 0x33
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setAlpha(I)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
-
-    invoke-virtual {v0}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->getBackgroundPaint()Landroid/graphics/Paint;
-
-    move-result-object v0
-
-    sget-object v1, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
-
-    invoke-virtual {v0}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->getBackgroundPaint()Landroid/graphics/Paint;
-
-    move-result-object v0
-
-    const/high16 v1, 0x40a00000    # 5.0f
-
-    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setStrokeWidth(F)V
-
-    if-eqz v3, :cond_4
-
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
-
-    sget-object v1, LY/d;->c:LY/d;
-
-    const v2, 0x7f060aa8
-
-    invoke-virtual {v1, v2, v4}, LY/d;->a(IZ)I
-
-    move-result v1
-
-    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setNormalColor(I)V
-
-    :cond_4
-    iget-object p0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
-
-    invoke-virtual {p0}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->f()V
-
-    return-void
-.end method
-
 .method public final getFragmentId()I
     .locals 0
 
@@ -254,6 +72,188 @@
     return-void
 .end method
 
+.method public final id()V
+    .locals 6
+
+    iget-object v0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    new-array v1, v1, [Ljava/lang/Object;
+
+    const-string v2, "applyData"
+
+    invoke-static {v0, v2, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    invoke-virtual {p0}, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->getCameraMainViewModel()Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/xiaomi/camera/base/viewmodels/CameraMainViewModel;->b()Ljava/util/Optional;
+
+    move-result-object v0
+
+    new-instance v1, LC/b3;
+
+    const/16 v2, 0x8
+
+    invoke-direct {v1, v2}, LC/b3;-><init>(I)V
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Ljava/util/Optional;->orElse(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ls2/c;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v1, v0, Ls2/c;->a:Lcom/android/camera/data/data/c;
+
+    iget-object v2, v0, Ls2/c;->b:Ls2/a;
+
+    iget-boolean v3, v0, Ls2/c;->d:Z
+
+    iget v4, v0, Ls2/c;->e:I
+
+    iget-object v5, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->b:Ls2/c;
+
+    if-eqz v5, :cond_1
+
+    iget v5, v5, Ls2/c;->e:I
+
+    if-eq v5, v4, :cond_2
+
+    :cond_1
+    iput-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->b:Ls2/c;
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+
+    invoke-virtual {v0, v4}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setType(I)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+
+    invoke-virtual {v0, v2}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setSlideSwitchListener(Ls2/b;)V
+
+    :cond_2
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+
+    invoke-virtual {v0, v1, v4, v3}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->k(Lcom/android/camera/data/data/c;IZ)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+
+    sget-object v1, La0/d;->c:La0/d;
+
+    const v2, 0x7f060ac8
+
+    const/4 v4, 0x1
+
+    invoke-virtual {v1, v2, v4}, La0/d;->a(IZ)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setIndicatorColor(I)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+
+    sget-object v1, La0/d;->c:La0/d;
+
+    const v5, 0x7f060aaa
+
+    invoke-virtual {v1, v5, v4}, La0/d;->a(IZ)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setSelectColor(I)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+
+    invoke-static {}, Lcom/android/camera/data/data/k;->W()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    sget-object v1, La0/d;->c:La0/d;
+
+    const v2, 0x7f06005a
+
+    invoke-virtual {v1, v2, v4}, La0/d;->a(IZ)I
+
+    move-result v1
+
+    goto :goto_0
+
+    :cond_3
+    sget-object v1, La0/d;->c:La0/d;
+
+    invoke-virtual {v1, v2, v4}, La0/d;->a(IZ)I
+
+    move-result v1
+
+    :goto_0
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setBackgroundColor(I)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+
+    invoke-virtual {v0}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->getBackgroundPaint()Landroid/graphics/Paint;
+
+    move-result-object v0
+
+    const/16 v1, 0x33
+
+    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setAlpha(I)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+
+    invoke-virtual {v0}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->getBackgroundPaint()Landroid/graphics/Paint;
+
+    move-result-object v0
+
+    sget-object v1, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
+
+    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+
+    invoke-virtual {v0}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->getBackgroundPaint()Landroid/graphics/Paint;
+
+    move-result-object v0
+
+    const/high16 v1, 0x40a00000    # 5.0f
+
+    invoke-virtual {v0, v1}, Landroid/graphics/Paint;->setStrokeWidth(F)V
+
+    if-eqz v3, :cond_4
+
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+
+    sget-object v1, La0/d;->c:La0/d;
+
+    const v2, 0x7f060aa8
+
+    invoke-virtual {v1, v2, v4}, La0/d;->a(IZ)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->setNormalColor(I)V
+
+    :cond_4
+    iget-object p0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
+
+    invoke-virtual {p0}, Lcom/android/camera/ui/TopAlertSlideSwitchButton;->f()V
+
+    return-void
+.end method
+
 .method public final initView(Landroid/view/View;)V
     .locals 1
     .param p1    # Landroid/view/View;
@@ -273,7 +273,7 @@
 
     iput-object p1, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentSwitchButtons;->Wc()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentSwitchButtons;->id()V
 
     return-void
 .end method
@@ -283,7 +283,7 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->notifyThemeChanged(II)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentSwitchButtons;->Wc()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentSwitchButtons;->id()V
 
     return-void
 .end method
@@ -303,21 +303,21 @@
 
     invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentSwitchButtons;->show()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentSwitchButtons;->vd()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentSwitchButtons;->yd()V
 
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    const-class v0, LV3/b1;
+    const-class v0, LX3/b1;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -329,7 +329,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result v0
 
@@ -343,11 +343,11 @@
 
     iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->a:Lcom/android/camera/ui/TopAlertSlideSwitchButton;
 
-    new-instance v1, LA/k;
+    new-instance v1, LB2/k;
 
     const/16 v2, 0x13
 
-    invoke-direct {v1, p0, v2}, LA/k;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LB2/k;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -355,16 +355,16 @@
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/b1;
+    const-class v0, LX3/b1;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -388,15 +388,15 @@
 
     invoke-static {p1, v0, p2}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, LV3/d0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/d0;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance p2, LA3/C0;
+    new-instance p2, LC/a0;
 
-    const/4 v0, 0x6
+    const/16 v0, 0xd
 
-    invoke-direct {p2, v0}, LA3/C0;-><init>(I)V
+    invoke-direct {p2, v0}, LC/a0;-><init>(I)V
 
     invoke-virtual {p1, p2}, Ljava/util/Optional;->map(Ljava/util/function/Function;)Ljava/util/Optional;
 
@@ -414,7 +414,7 @@
 
     move-result p1
 
-    invoke-static {}, Ls0/b;->P()Z
+    invoke-static {}, Lu0/b;->P()Z
 
     move-result p2
 
@@ -430,15 +430,15 @@
     invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentSwitchButtons;->hide()V
 
     :goto_0
-    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentSwitchButtons;->vd()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/FragmentSwitchButtons;->yd()V
 
     return-void
 .end method
 
-.method public final vd()V
+.method public final yd()V
     .locals 4
 
-    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->b:Lq2/d;
+    iget-object v0, p0, Lcom/android/camera/fragment/FragmentSwitchButtons;->b:Ls2/c;
 
     if-eqz v0, :cond_2
 
@@ -450,7 +450,7 @@
 
     check-cast v1, Landroid/widget/FrameLayout$LayoutParams;
 
-    iget-object v0, v0, Lq2/d;->c:Lq2/d$b;
+    iget-object v0, v0, Ls2/c;->c:Ls2/c$b;
 
     invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
 
@@ -473,7 +473,7 @@
 
     iput v2, v1, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
 
-    invoke-static {}, Ls0/b;->i()I
+    invoke-static {}, Lu0/b;->i()I
 
     move-result v0
 
@@ -505,18 +505,18 @@
 
     iput v2, v1, Landroid/widget/FrameLayout$LayoutParams;->bottomMargin:I
 
-    goto :goto_0
+    return-void
 
     :cond_1
     const/16 v0, 0x31
 
     iput v0, v1, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
 
-    invoke-static {}, Ls0/b;->E()I
+    invoke-static {}, Lu0/b;->E()I
 
     move-result v0
 
-    invoke-static {}, Ls0/b;->H()I
+    invoke-static {}, Lu0/b;->H()I
 
     move-result v3
 

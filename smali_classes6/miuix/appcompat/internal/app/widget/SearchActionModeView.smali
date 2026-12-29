@@ -38,36 +38,38 @@
 
 .field public c:Landroid/view/ViewGroup;
 
+.field public c0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
+
 .field public d:Z
 
-.field public d0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
+.field public d0:Landroid/view/View;
 
-.field public e:Lni/h$b;
+.field public e:Lri/h$b;
 
 .field public e0:Landroid/view/View;
 
-.field public f:Lni/h$b;
+.field public f:Lri/h$b;
 
-.field public f0:Landroid/view/View;
+.field public f0:Landroid/widget/FrameLayout;
 
 .field public final g:I
 
-.field public g0:Landroid/widget/FrameLayout;
+.field public g0:Ljava/util/ArrayList;
 
 .field public h:Z
 
-.field public h0:Ljava/util/ArrayList;
+.field public h0:Lmiuix/view/j$a;
 
-.field public i:LUh/b;
+.field public i:LYh/b;
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 .end field
 
-.field public i0:Lmiuix/view/j$a;
+.field public i0:Landroid/view/View$OnClickListener;
 
 .field public j:I
 
-.field public j0:Landroid/view/View$OnClickListener;
+.field public j0:F
 
 .field public k:Ljava/lang/ref/WeakReference;
     .annotation system Ldalvik/annotation/Signature;
@@ -79,7 +81,7 @@
     .end annotation
 .end field
 
-.field public k0:F
+.field public k0:Z
 
 .field public l:Ljava/lang/ref/WeakReference;
     .annotation system Ldalvik/annotation/Signature;
@@ -103,7 +105,7 @@
     .end annotation
 .end field
 
-.field public m0:Z
+.field public m0:I
 
 .field public n:Ljava/lang/ref/WeakReference;
     .annotation system Ldalvik/annotation/Signature;
@@ -127,7 +129,7 @@
     .end annotation
 .end field
 
-.field public o0:I
+.field public final o0:I
 
 .field public p:Ljava/lang/ref/WeakReference;
     .annotation system Ldalvik/annotation/Signature;
@@ -151,7 +153,7 @@
 
 .field public s:I
 
-.field public final s0:I
+.field public s0:Z
 
 .field public t:I
 
@@ -159,17 +161,15 @@
 
 .field public u:I
 
-.field public u0:Z
+.field public final u0:Landroid/graphics/Rect;
 
-.field public final v0:Landroid/graphics/Rect;
+.field public v0:Z
 
 .field public w:I
 
-.field public w0:Z
+.field public final w0:Lmiuix/appcompat/internal/app/widget/SearchActionModeView$a;
 
 .field public x:Z
-
-.field public final x0:Lmiuix/appcompat/internal/app/widget/SearchActionModeView$a;
 
 .field public y:I
 
@@ -186,9 +186,9 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e:Lni/h$b;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e:Lri/h$b;
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f:Lni/h$b;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f:Lri/h$b;
 
     const/4 v0, 0x2
 
@@ -202,27 +202,27 @@
 
     const v0, 0x7fffffff
 
-    iput v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->n0:I
+    iput v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->m0:I
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->t0:Z
+    iput-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->s0:Z
 
-    iput-boolean p2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->u0:Z
+    iput-boolean p2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->t0:Z
 
     new-instance v1, Landroid/graphics/Rect;
 
     invoke-direct {v1}, Landroid/graphics/Rect;-><init>()V
 
-    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->v0:Landroid/graphics/Rect;
+    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->u0:Landroid/graphics/Rect;
 
-    iput-boolean p2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->w0:Z
+    iput-boolean p2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->v0:Z
 
     new-instance v1, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$a;
 
     invoke-direct {v1, p0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$a;-><init>(Lmiuix/appcompat/internal/app/widget/SearchActionModeView;)V
 
-    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->x0:Lmiuix/appcompat/internal/app/widget/SearchActionModeView$a;
+    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->w0:Lmiuix/appcompat/internal/app/widget/SearchActionModeView$a;
 
     const/4 v1, 0x0
 
@@ -232,9 +232,21 @@
 
     move-result-object v1
 
-    sget v2, LCh/a$f;->miuix_appcompat_search_view_default_height:I
+    sget v2, LGh/a$f;->miuix_appcompat_search_view_default_height:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v1
+
+    iput v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->o0:I
+
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    sget v2, LGh/a$f;->miuix_appcompat_search_mode_bg_padding_top:I
+
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
     move-result v1
 
@@ -244,7 +256,7 @@
 
     move-result-object v1
 
-    sget v2, LCh/a$f;->miuix_appcompat_search_mode_bg_padding_top:I
+    sget v2, LGh/a$f;->miuix_appcompat_search_mode_bg_padding:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
 
@@ -252,19 +264,7 @@
 
     iput v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->q0:I
 
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v1
-
-    sget v2, LCh/a$f;->miuix_appcompat_search_mode_bg_padding:I
-
-    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelOffset(I)I
-
-    move-result v1
-
-    iput v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->r0:I
-
-    sget v1, LWh/k;->a:I
+    sget v1, Lai/k;->a:I
 
     new-instance v1, Landroid/util/TypedValue;
 
@@ -290,7 +290,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, LWh/k;->n(Landroid/content/Context;)Z
+    invoke-static {p1}, Lai/k;->n(Landroid/content/Context;)Z
 
     move-result p1
 
@@ -304,7 +304,7 @@
     const/16 p1, 0x1b
 
     :goto_0
-    iput p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->s0:I
+    iput p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->r0:I
 
     iput p2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->j:I
 
@@ -433,7 +433,7 @@
 
     iput p0, v0, Landroid/graphics/Rect;->right:I
 
-    goto :goto_1
+    return-object v0
 
     :cond_2
     iget p0, v1, Landroidx/core/graphics/Insets;->left:I
@@ -444,7 +444,6 @@
 
     iput p0, v0, Landroid/graphics/Rect;->right:I
 
-    :goto_1
     return-object v0
 .end method
 
@@ -455,10 +454,10 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     if-nez v0, :cond_1
 
@@ -466,10 +465,10 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     :cond_1
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     invoke-virtual {v0, p1}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
 
@@ -477,11 +476,12 @@
 
     if-nez v0, :cond_2
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_2
+    :goto_0
     return-void
 .end method
 
@@ -504,7 +504,7 @@
     :goto_0
     if-nez p1, :cond_2
 
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Landroid/view/View;
 
     if-eqz p1, :cond_1
 
@@ -515,32 +515,32 @@
 
     move-result-object p1
 
-    sget-object v1, Ljj/a;->b:Ljj/a$a;
+    sget-object v1, Lnj/a;->b:Lnj/a$a;
 
-    invoke-virtual {v1, p1}, LWh/m;->b(Landroid/content/Context;)Ljava/lang/Object;
+    invoke-virtual {v1, p1}, Lai/m;->b(Landroid/content/Context;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Ljj/a;
+    check-cast p1, Lnj/a;
 
     iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->a:Landroid/widget/EditText;
 
     invoke-virtual {p0}, Landroid/view/View;->requestFocus()Z
 
-    iget-object p1, p1, Ljj/a;->a:Landroid/view/inputmethod/InputMethodManager;
+    iget-object p1, p1, Lnj/a;->a:Landroid/view/inputmethod/InputMethodManager;
 
     invoke-virtual {p1, p0}, Landroid/view/inputmethod/InputMethodManager;->viewClicked(Landroid/view/View;)V
 
     invoke-virtual {p1, p0, v0}, Landroid/view/inputmethod/InputMethodManager;->showSoftInput(Landroid/view/View;I)Z
 
-    goto :goto_1
+    return-void
 
     :cond_2
     iget p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->t:I
 
     if-nez p1, :cond_3
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Landroid/view/View;
 
     if-eqz p0, :cond_3
 
@@ -549,7 +549,6 @@
     invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
     :cond_3
-    :goto_1
     return-void
 .end method
 
@@ -598,7 +597,19 @@
     return-void
 .end method
 
-.method public final c(Z)V
+.method public final c(LQh/b;)V
+    .locals 0
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d:Z
+
+    invoke-virtual {p0, p1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->j(Z)V
+
+    return-void
+.end method
+
+.method public final d(Z)V
     .locals 5
 
     const/4 v0, 0x2
@@ -680,7 +691,7 @@
 
     if-eqz p1, :cond_5
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     if-nez v1, :cond_1
 
@@ -688,10 +699,10 @@
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     :cond_1
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     new-instance v4, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$e;
 
@@ -703,7 +714,7 @@
 
     if-eqz v1, :cond_2
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     new-instance v4, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$c;
 
@@ -711,7 +722,7 @@
 
     invoke-virtual {v1, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     new-instance v4, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$b;
 
@@ -719,7 +730,7 @@
 
     invoke-virtual {v1, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     new-instance v4, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$f;
 
@@ -734,7 +745,7 @@
 
     if-eqz v1, :cond_3
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     new-instance v4, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$d;
 
@@ -802,13 +813,13 @@
 
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->b()V
 
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->c0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
     if-eqz p1, :cond_7
 
     invoke-virtual {p1, v2}, Lmiuix/appcompat/internal/app/widget/ActionBarView;->setLifecycleOwner(Landroidx/lifecycle/LifecycleOwner;)V
 
-    iput-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
+    iput-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->c0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
     :cond_7
     iput-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->M:Lmiuix/appcompat/internal/app/widget/ActionBarContainer;
@@ -818,7 +829,7 @@
     goto :goto_4
 
     :cond_8
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     if-nez v1, :cond_9
 
@@ -842,7 +853,7 @@
 
     check-cast v2, Lmiuix/view/a;
 
-    invoke-interface {v2, p1}, Lmiuix/view/a;->d(Z)V
+    invoke-interface {v2, p1}, Lmiuix/view/a;->e(Z)V
 
     goto :goto_2
 
@@ -857,7 +868,7 @@
 
     if-nez p1, :cond_b
 
-    iput-boolean v3, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->w0:Z
+    iput-boolean v3, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->v0:Z
 
     iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->a:Landroid/widget/EditText;
 
@@ -883,7 +894,7 @@
 
     invoke-virtual {p1, p0, v3}, Landroid/view/inputmethod/InputMethodManager;->hideSoftInputFromWindow(Landroid/os/IBinder;I)Z
 
-    goto :goto_5
+    return-void
 
     :cond_b
     iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->a:Landroid/widget/EditText;
@@ -900,16 +911,15 @@
 
     if-nez p1, :cond_c
 
-    iput-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->w0:Z
+    iput-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->v0:Z
 
-    goto :goto_5
+    return-void
 
     :cond_c
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->x0:Lmiuix/appcompat/internal/app/widget/SearchActionModeView$a;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->w0:Lmiuix/appcompat/internal/app/widget/SearchActionModeView$a;
 
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$a;->run()V
 
-    :goto_5
     return-void
 
     :array_0
@@ -925,7 +935,7 @@
     .end array-data
 .end method
 
-.method public final d(Landroid/widget/TextView;Landroid/widget/TextView;)V
+.method public final e(Landroid/widget/TextView;Landroid/widget/TextView;)V
     .locals 4
 
     if-eqz p1, :cond_2
@@ -943,7 +953,7 @@
 
     move-result-object v1
 
-    sget v2, LCh/a$f;->miuix_appcompat_search_edit_text_size:I
+    sget v2, LGh/a$f;->miuix_appcompat_search_edit_text_size:I
 
     invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -963,7 +973,7 @@
 
     div-float/2addr v1, v2
 
-    iget p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->s0:I
+    iget p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->r0:I
 
     int-to-float v3, p0
 
@@ -982,7 +992,7 @@
 
     move-result-object p1
 
-    sget v0, LCh/a$f;->miuix_appcompat_search_action_mode_cancel_text_size:I
+    sget v0, LGh/a$f;->miuix_appcompat_search_action_mode_cancel_text_size:I
 
     invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -1007,7 +1017,7 @@
     return-void
 .end method
 
-.method public final e()V
+.method public final f()V
     .locals 2
 
     iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->a:Landroid/widget/EditText;
@@ -1027,7 +1037,7 @@
     invoke-virtual {v0}, Landroid/animation/ObjectAnimator;->cancel()V
 
     :cond_0
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Landroid/widget/FrameLayout;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f0:Landroid/widget/FrameLayout;
 
     if-eqz p0, :cond_1
 
@@ -1039,7 +1049,7 @@
     return-void
 .end method
 
-.method public final f(II)V
+.method public final g(II)V
     .locals 3
 
     invoke-direct {p0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->getContentView()Landroid/view/View;
@@ -1067,18 +1077,6 @@
     invoke-virtual {v0, v1, p1, v2, p2}, Landroid/view/View;->setPaddingRelative(IIII)V
 
     :cond_0
-    return-void
-.end method
-
-.method public final g(LMh/b;)V
-    .locals 0
-
-    const/4 p1, 0x1
-
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d:Z
-
-    invoke-virtual {p0, p1}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->j(Z)V
-
     return-void
 .end method
 
@@ -1124,7 +1122,7 @@
 
     move-result v3
 
-    sget v4, LCh/a$h;->action_bar_container:I
+    sget v4, LGh/a$h;->action_bar_container:I
 
     if-ne v3, v4, :cond_1
 
@@ -1157,7 +1155,7 @@
 
     iget v0, v0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
-    iput v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->o0:I
+    iput v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->n0:I
 
     if-lez v0, :cond_3
 
@@ -1171,7 +1169,7 @@
 
     add-int/2addr v1, v2
 
-    iget v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->o0:I
+    iget v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->n0:I
 
     add-int/2addr v1, v2
 
@@ -1194,7 +1192,7 @@
 .method public getActionBarView()Lmiuix/appcompat/internal/app/widget/ActionBarView;
     .locals 2
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->c0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
     if-nez v0, :cond_1
 
@@ -1216,7 +1214,7 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    sget v1, LCh/a$h;->action_bar:I
+    sget v1, LGh/a$h;->action_bar:I
 
     invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -1224,10 +1222,10 @@
 
     check-cast v0, Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->c0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
     :cond_1
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->c0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
     return-object p0
 .end method
@@ -1235,7 +1233,7 @@
 .method public getAnimationProgress()F
     .locals 0
 
-    iget p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->k0:F
+    iget p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->j0:F
 
     return p0
 .end method
@@ -1243,7 +1241,7 @@
 .method public getCustomView()Landroid/view/View;
     .locals 0
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f0:Landroid/view/View;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
 
     return-object p0
 .end method
@@ -1251,7 +1249,7 @@
 .method public getDimView()Landroid/view/View;
     .locals 5
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Landroid/view/View;
 
     if-nez v0, :cond_4
 
@@ -1292,7 +1290,7 @@
 
     move-result v3
 
-    sget v4, LCh/a$h;->search_mask_vs:I
+    sget v4, LGh/a$h;->search_mask_vs:I
 
     if-ne v3, v4, :cond_1
 
@@ -1317,22 +1315,22 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Landroid/view/View;
 
     goto :goto_3
 
     :cond_3
-    sget v1, LCh/a$h;->search_mask:I
+    sget v1, LGh/a$h;->search_mask:I
 
     invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
     move-result-object v0
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Landroid/view/View;
 
     :cond_4
     :goto_3
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Landroid/widget/FrameLayout;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f0:Landroid/widget/FrameLayout;
 
     if-eqz v0, :cond_5
 
@@ -1341,7 +1339,7 @@
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
     :cond_5
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Landroid/view/View;
 
     return-object p0
 .end method
@@ -1396,7 +1394,7 @@
 
     move-result v3
 
-    sget v4, LCh/a$h;->split_action_bar:I
+    sget v4, LGh/a$h;->split_action_bar:I
 
     if-ne v3, v4, :cond_1
 
@@ -1425,7 +1423,7 @@
 .method public getViewHeight()I
     .locals 0
 
-    iget p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->p0:I
+    iget p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->o0:I
 
     return p0
 .end method
@@ -1465,7 +1463,7 @@
 
     if-eqz v1, :cond_1
 
-    sget v0, LCh/a$h;->view_pager:I
+    sget v0, LGh/a$h;->view_pager:I
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -1503,22 +1501,22 @@
 
     iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->M:Lmiuix/appcompat/internal/app/widget/ActionBarContainer;
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->c0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     if-eqz v1, :cond_1
 
     invoke-virtual {v1}, Ljava/util/ArrayList;->clear()V
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     :cond_1
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i0:Lmiuix/view/j$a;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Lmiuix/view/j$a;
 
     if-eqz v1, :cond_2
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i0:Lmiuix/view/j$a;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Lmiuix/view/j$a;
 
     :cond_2
     iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->Q:Lmiuix/appcompat/internal/app/widget/ActionBarContainer;
@@ -1549,7 +1547,7 @@
 
     if-eqz v0, :cond_1
 
-    iget-boolean v0, v0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->v0:Z
+    iget-boolean v0, v0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->u0:Z
 
     goto :goto_1
 
@@ -1557,11 +1555,11 @@
     move v0, v1
 
     :goto_1
-    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i:LUh/b;
+    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i:LYh/b;
 
     if-eqz v2, :cond_3
 
-    iget-boolean v3, v2, LUh/b;->a:Z
+    iget-boolean v3, v2, LYh/b;->a:Z
 
     if-eqz v3, :cond_3
 
@@ -1572,7 +1570,7 @@
     if-eqz v0, :cond_3
 
     :cond_2
-    invoke-virtual {v2}, LUh/b;->a()I
+    invoke-virtual {v2}, LYh/b;->a()I
 
     move-result v0
 
@@ -1584,12 +1582,11 @@
 
     iput p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->j:I
 
-    goto :goto_2
+    return-void
 
     :cond_3
     iput v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->j:I
 
-    :goto_2
     return-void
 .end method
 
@@ -1598,7 +1595,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->p:Ljava/lang/ref/WeakReference;
@@ -1644,7 +1641,7 @@
 
     if-eq v0, v1, :cond_3
 
-    return-void
+    goto :goto_1
 
     :cond_3
     if-eqz p1, :cond_4
@@ -1682,6 +1679,7 @@
     invoke-virtual {p1}, Landroid/view/View;->requestLayout()V
 
     :cond_4
+    :goto_1
     return-void
 .end method
 
@@ -1694,7 +1692,7 @@
 
     invoke-direct {v0, v1, v1, v1, v1}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    iget-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->t0:Z
+    iget-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->s0:Z
 
     if-eqz v1, :cond_0
 
@@ -1702,7 +1700,7 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->v0:Landroid/graphics/Rect;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->u0:Landroid/graphics/Rect;
 
     invoke-virtual {v1, v0}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
 
@@ -1721,11 +1719,11 @@
 
     add-int/2addr p1, v1
 
-    iget-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->u0:Z
+    iget-boolean v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->t0:Z
 
     if-nez v1, :cond_2
 
-    iget-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->t0:Z
+    iget-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->s0:Z
 
     if-eqz v2, :cond_1
 
@@ -1741,7 +1739,7 @@
     :goto_0
     const/4 v2, 0x1
 
-    iput-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->u0:Z
+    iput-boolean v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->t0:Z
 
     goto :goto_1
 
@@ -1763,15 +1761,15 @@
 
     iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->b:Landroid/widget/TextView;
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f:Lni/h$b;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f:Lri/h$b;
 
-    iget v2, v0, Lni/h$b;->a:I
+    iget v2, v0, Lri/h$b;->a:I
 
-    iget v3, v0, Lni/h$b;->b:I
+    iget v3, v0, Lri/h$b;->b:I
 
-    iget v4, v0, Lni/h$b;->c:I
+    iget v4, v0, Lri/h$b;->c:I
 
-    iget v0, v0, Lni/h$b;->d:I
+    iget v0, v0, Lri/h$b;->d:I
 
     invoke-virtual {p1, v2, v3, v4, v0}, Landroid/widget/TextView;->setPaddingRelative(IIII)V
 
@@ -1803,7 +1801,7 @@
 
     move-result-object v2
 
-    sget v3, LCh/a$f;->miuix_appcompat_search_action_mode_cancel_text_margin_end:I
+    sget v3, LGh/a$f;->miuix_appcompat_search_action_mode_cancel_text_margin_end:I
 
     invoke-virtual {v2, v3}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
 
@@ -1887,7 +1885,7 @@
 
     const/4 p1, 0x1
 
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->m0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->l0:Z
 
     return-void
 .end method
@@ -1895,11 +1893,11 @@
 .method public final onAnimationEnd(Landroid/animation/Animator;)V
     .locals 3
 
-    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->m0:Z
+    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->l0:Z
 
     if-eqz p1, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     const/4 p1, 0x0
@@ -1908,7 +1906,7 @@
 
     iget-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->C:Z
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     if-nez v1, :cond_1
 
@@ -1932,7 +1930,7 @@
 
     check-cast v2, Lmiuix/view/a;
 
-    invoke-interface {v2, v0}, Lmiuix/view/a;->f(Z)V
+    invoke-interface {v2, v0}, Lmiuix/view/a;->g(Z)V
 
     goto :goto_0
 
@@ -1994,6 +1992,7 @@
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h()V
 
     :cond_7
+    :goto_3
     return-void
 .end method
 
@@ -2008,7 +2007,7 @@
 
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->m0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->l0:Z
 
     iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->C:Z
 
@@ -2025,7 +2024,7 @@
 .method public final onClick(Landroid/view/View;)V
     .locals 2
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->j0:Landroid/view/View$OnClickListener;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i0:Landroid/view/View$OnClickListener;
 
     if-eqz v0, :cond_1
 
@@ -2033,7 +2032,7 @@
 
     move-result v0
 
-    sget v1, LCh/a$h;->search_text_cancel:I
+    sget v1, LGh/a$h;->search_text_cancel:I
 
     if-eq v0, v1, :cond_0
 
@@ -2041,12 +2040,12 @@
 
     move-result v0
 
-    sget v1, LCh/a$h;->search_mask:I
+    sget v1, LGh/a$h;->search_mask:I
 
     if-ne v0, v1, :cond_1
 
     :cond_0
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->j0:Landroid/view/View$OnClickListener;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i0:Landroid/view/View$OnClickListener;
 
     invoke-interface {p0, p1}, Landroid/view/View$OnClickListener;->onClick(Landroid/view/View;)V
 
@@ -2061,17 +2060,17 @@
 
     const p1, 0x7fffffff
 
-    iput p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->n0:I
+    iput p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->m0:I
 
     iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->a:Landroid/widget/EditText;
 
     iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->b:Landroid/widget/TextView;
 
-    invoke-virtual {p0, p1, v0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d(Landroid/widget/TextView;Landroid/widget/TextView;)V
+    invoke-virtual {p0, p1, v0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e(Landroid/widget/TextView;Landroid/widget/TextView;)V
 
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->u0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->t0:Z
 
     return-void
 .end method
@@ -2083,7 +2082,7 @@
 
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->b()V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->c0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
     const/4 v1, 0x0
 
@@ -2091,7 +2090,7 @@
 
     invoke-virtual {v0, v1}, Lmiuix/appcompat/internal/app/widget/ActionBarView;->setLifecycleOwner(Landroidx/lifecycle/LifecycleOwner;)V
 
-    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
+    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->c0:Lmiuix/appcompat/internal/app/widget/ActionBarView;
 
     :cond_0
     iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->M:Lmiuix/appcompat/internal/app/widget/ActionBarContainer;
@@ -2100,7 +2099,7 @@
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->w0:Z
+    iput-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->v0:Z
 
     return-void
 .end method
@@ -2112,11 +2111,11 @@
 
     invoke-super {p0}, Landroid/view/View;->onFinishInflate()V
 
-    new-instance v1, Lni/h$b;
+    new-instance v1, Lri/h$b;
 
-    invoke-direct {v1, p0}, Lni/h$b;-><init>(Landroid/view/View;)V
+    invoke-direct {v1, p0}, Lri/h$b;-><init>(Landroid/view/View;)V
 
-    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e:Lni/h$b;
+    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e:Lri/h$b;
 
     invoke-virtual {p0}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
 
@@ -2130,29 +2129,29 @@
 
     invoke-virtual {v1, v2}, Landroid/graphics/drawable/Drawable;->getPadding(Landroid/graphics/Rect;)Z
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e:Lni/h$b;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e:Lri/h$b;
 
     iget v3, v2, Landroid/graphics/Rect;->top:I
 
-    iput v3, v1, Lni/h$b;->b:I
+    iput v3, v1, Lri/h$b;->b:I
 
     iget v2, v2, Landroid/graphics/Rect;->bottom:I
 
-    iput v2, v1, Lni/h$b;->d:I
+    iput v2, v1, Lri/h$b;->d:I
 
     :cond_0
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e:Lni/h$b;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e:Lri/h$b;
 
-    iget v2, v1, Lni/h$b;->b:I
+    iget v2, v1, Lri/h$b;->b:I
 
     if-nez v2, :cond_1
 
-    iget v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->q0:I
+    iget v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->p0:I
 
-    iput v2, v1, Lni/h$b;->b:I
+    iput v2, v1, Lri/h$b;->b:I
 
     :cond_1
-    sget v1, LCh/a$h;->search_text_cancel:I
+    sget v1, LGh/a$h;->search_text_cancel:I
 
     invoke-virtual {p0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -2164,15 +2163,15 @@
 
     invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    new-instance v1, Lni/h$b;
+    new-instance v1, Lri/h$b;
 
     iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->b:Landroid/widget/TextView;
 
-    invoke-direct {v1, v2}, Lni/h$b;-><init>(Landroid/view/View;)V
+    invoke-direct {v1, v2}, Lri/h$b;-><init>(Landroid/view/View;)V
 
-    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f:Lni/h$b;
+    iput-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f:Lri/h$b;
 
-    sget v1, LCh/a$h;->search_container:I
+    sget v1, LGh/a$h;->search_container:I
 
     invoke-virtual {p0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -2196,7 +2195,7 @@
 
     iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->b:Landroid/widget/TextView;
 
-    invoke-virtual {p0, v1, v2}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d(Landroid/widget/TextView;Landroid/widget/TextView;)V
+    invoke-virtual {p0, v1, v2}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e(Landroid/widget/TextView;Landroid/widget/TextView;)V
 
     iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->c:Landroid/view/ViewGroup;
 
@@ -2228,9 +2227,9 @@
 
     invoke-interface {v1, v2, v0}, Lmiuix/animation/ITouchStyle;->handleTouchOf(Landroid/view/View;[Lmiuix/animation/base/AnimConfig;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e:Lni/h$b;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e:Lri/h$b;
 
-    iget v0, v0, Lni/h$b;->b:I
+    iget v0, v0, Lri/h$b;->b:I
 
     iput v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->r:I
 
@@ -2261,7 +2260,7 @@
 
     invoke-super/range {p0 .. p5}, Landroid/widget/FrameLayout;->onLayout(ZIIII)V
 
-    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
+    iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Landroid/view/View;
 
     if-eqz p1, :cond_0
 
@@ -2282,15 +2281,21 @@
     :cond_0
     iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->H:Landroid/animation/ObjectAnimator;
 
-    if-eqz p1, :cond_1
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Landroid/animation/ObjectAnimator;->isRunning()Z
 
     move-result p1
 
-    if-nez p1, :cond_2
+    if-nez p1, :cond_1
+
+    goto :goto_0
 
     :cond_1
+    return-void
+
+    :cond_2
+    :goto_0
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object p1
@@ -2307,7 +2312,6 @@
 
     invoke-virtual {p0, p1, p2}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->k(FI)V
 
-    :cond_2
     return-void
 .end method
 
@@ -2332,15 +2336,15 @@
 
     if-eqz p1, :cond_0
 
-    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->w0:Z
+    iget-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->v0:Z
 
     if-eqz p1, :cond_0
 
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->w0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->v0:Z
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->x0:Lmiuix/appcompat/internal/app/widget/SearchActionModeView$a;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->w0:Lmiuix/appcompat/internal/app/widget/SearchActionModeView$a;
 
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView$a;->run()V
 
@@ -2382,7 +2386,7 @@
 
     if-eqz p1, :cond_0
 
-    sget v0, LCh/a$h;->search_mode_stub:I
+    sget v0, LGh/a$h;->search_mode_stub:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -2436,7 +2440,7 @@
 .method public setAnimatedViewListener(Lmiuix/view/j$a;)V
     .locals 0
 
-    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i0:Lmiuix/view/j$a;
+    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Lmiuix/view/j$a;
 
     return-void
 .end method
@@ -2444,11 +2448,11 @@
 .method public setAnimationProgress(F)V
     .locals 2
 
-    iput p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->k0:F
+    iput p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->j0:F
 
     iget-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->C:Z
 
-    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->h0:Ljava/util/ArrayList;
+    iget-object p0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Ljava/util/ArrayList;
 
     if-nez p0, :cond_0
 
@@ -2501,11 +2505,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->l0:Z
+    iget-boolean v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->k0:Z
 
     if-nez v0, :cond_0
 
-    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f0:Landroid/view/View;
+    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
 
     new-instance p1, Landroid/view/ViewGroup$LayoutParams;
 
@@ -2521,23 +2525,23 @@
 
     invoke-direct {v0, v1}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Landroid/widget/FrameLayout;
+    iput-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f0:Landroid/widget/FrameLayout;
 
     invoke-virtual {v0, p1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Landroid/widget/FrameLayout;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f0:Landroid/widget/FrameLayout;
 
-    sget v1, LCh/a$h;->searchActionMode_customFrameLayout:I
+    sget v1, LGh/a$h;->searchActionMode_customFrameLayout:I
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setId(I)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Landroid/widget/FrameLayout;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f0:Landroid/widget/FrameLayout;
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f0:Landroid/view/View;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
 
     invoke-virtual {v0, v1, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Landroid/widget/FrameLayout;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f0:Landroid/widget/FrameLayout;
 
     const/4 v1, 0x0
 
@@ -2545,30 +2549,30 @@
 
     invoke-virtual {p0}, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->getDimView()Landroid/view/View;
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->e0:Landroid/view/View;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->d0:Landroid/view/View;
 
     check-cast v0, Landroid/view/ViewGroup;
 
-    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->g0:Landroid/widget/FrameLayout;
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->f0:Landroid/widget/FrameLayout;
 
     invoke-virtual {v0, v1, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     const/4 p1, 0x1
 
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->l0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->k0:Z
 
     :cond_0
     return-void
 .end method
 
-.method public setExtraPaddingPolicy(LUh/b;)V
+.method public setExtraPaddingPolicy(LYh/b;)V
     .locals 1
 
-    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i:LUh/b;
+    iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i:LYh/b;
 
     if-eq v0, p1, :cond_0
 
-    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i:LUh/b;
+    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i:LYh/b;
 
     invoke-virtual {p0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
@@ -2593,7 +2597,7 @@
 .method public setFitWindowInsetsEnabled(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->t0:Z
+    iput-boolean p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->s0:Z
 
     return-void
 .end method
@@ -2601,7 +2605,7 @@
 .method public setOnBackClickListener(Landroid/view/View$OnClickListener;)V
     .locals 0
 
-    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->j0:Landroid/view/View$OnClickListener;
+    iput-object p1, p0, Lmiuix/appcompat/internal/app/widget/SearchActionModeView;->i0:Landroid/view/View$OnClickListener;
 
     return-void
 .end method
@@ -2633,11 +2637,11 @@
 
     check-cast v0, Landroid/view/View;
 
-    instance-of v0, v0, LYh/a;
+    instance-of v0, v0, Lci/a;
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     new-instance v0, Ljava/lang/ref/WeakReference;
@@ -2673,5 +2677,6 @@
     iget p0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
     :cond_1
+    :goto_0
     return-void
 .end method

@@ -4,7 +4,7 @@
 
 # interfaces
 .implements Lcom/android/camera/ui/MotionDetectionView$a;
-.implements LV3/U0;
+.implements LX3/U0;
 
 
 # static fields
@@ -23,7 +23,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -43,7 +43,7 @@
 
 # virtual methods
 .method public final B4()V
-    .locals 2
+    .locals 1
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
         key = "isSupportMotionDetectionEnable"
@@ -56,7 +56,7 @@
 
     const/16 v0, 0xac
 
-    invoke-static {v0}, Lcom/android/camera/data/data/l;->E(I)Z
+    invoke-static {v0}, Lcom/android/camera/data/data/k;->E(I)Z
 
     move-result v0
 
@@ -66,11 +66,9 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v0, LA7/m;
+    new-instance v0, Lcom/android/camera/ui/X;
 
-    const/4 v1, 0x2
-
-    invoke-direct {v0, p0, v1}, LA7/m;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v0, p0}, Lcom/android/camera/ui/X;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
 
     invoke-virtual {p0, v0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -178,7 +176,7 @@
     return-object v2
 .end method
 
-.method public final Sh(I)V
+.method public final Uh(I)V
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentSlowMotionView;->a:Lcom/android/camera/ui/MotionDetectionView;
@@ -203,7 +201,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {p1}, Lcom/android/camera/data/data/l;->E(I)Z
+    invoke-static {p1}, Lcom/android/camera/data/data/k;->E(I)Z
 
     move-result p1
 
@@ -213,11 +211,11 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance p1, Lcom/android/camera/ui/X;
+    new-instance p1, LMi/m;
 
-    const/4 v0, 0x0
+    const/4 v0, 0x1
 
-    invoke-direct {p1, p0, v0}, Lcom/android/camera/ui/X;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v0}, LMi/m;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, p1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
@@ -225,7 +223,7 @@
 
     invoke-virtual {p1, p2}, Landroid/graphics/Paint;->setAlpha(I)V
 
-    iput-boolean p3, p0, Lcom/android/camera/ui/MotionDetectionView;->h0:Z
+    iput-boolean p3, p0, Lcom/android/camera/ui/MotionDetectionView;->g0:Z
 
     invoke-virtual {p0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
 
@@ -282,7 +280,7 @@
 
     iget p1, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {p1}, Lcom/android/camera/data/data/l;->E(I)Z
+    invoke-static {p1}, Lcom/android/camera/data/data/k;->E(I)Z
 
     move-result p1
 
@@ -298,46 +296,7 @@
     return-void
 .end method
 
-.method public final provideAnimateElement(ILjava/util/List;I)V
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(I",
-            "Ljava/util/List<",
-            "Lio/reactivex/Completable;",
-            ">;I)V"
-        }
-    .end annotation
-
-    invoke-super {p0, p1, p2, p3}, Lcom/android/camera/fragment/BaseFragment;->provideAnimateElement(ILjava/util/List;I)V
-
-    iget-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentSlowMotionView;->a:Lcom/android/camera/ui/MotionDetectionView;
-
-    if-eqz p1, :cond_1
-
-    iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-static {p0}, Lcom/android/camera/data/data/l;->E(I)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_0
-
-    const/4 p0, 0x0
-
-    goto :goto_0
-
-    :cond_0
-    const/16 p0, 0x8
-
-    :goto_0
-    invoke-virtual {p1, p0}, Landroid/view/View;->setVisibility(I)V
-
-    :cond_1
-    return-void
-.end method
-
-.method public final q4(Z)V
+.method public final p4(Z)V
     .locals 13
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -349,17 +308,17 @@
 
     if-eqz v0, :cond_1
 
-    new-instance v1, LA3/L0;
+    new-instance v1, LC/g1;
 
-    const/16 v2, 0x15
+    const/16 v2, 0x17
 
-    invoke-direct {v1, v0, v2}, LA3/L0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, v0, v2}, LC/g1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     const/4 v1, 0x0
 
-    iput-boolean v1, v0, Lcom/android/camera/ui/MotionDetectionView;->h0:Z
+    iput-boolean v1, v0, Lcom/android/camera/ui/MotionDetectionView;->g0:Z
 
     iget-object v2, v0, Lcom/android/camera/ui/MotionDetectionView;->i:Landroid/graphics/Paint;
 
@@ -383,9 +342,9 @@
 
     invoke-direct {v0, v2, v3}, Landroid/view/animation/AlphaAnimation;-><init>(FF)V
 
-    new-instance v2, Lij/j;
+    new-instance v2, Lmj/j;
 
-    invoke-direct {v2}, Lij/j;-><init>()V
+    invoke-direct {v2}, Lmj/j;-><init>()V
 
     invoke-virtual {v0, v2}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
 
@@ -393,7 +352,7 @@
 
     invoke-virtual {v0, v2, v3}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    new-instance v2, Landroid/view/animation/ScaleAnimation;
+    new-instance v4, Landroid/view/animation/ScaleAnimation;
 
     const/4 v9, 0x1
 
@@ -411,27 +370,25 @@
 
     const/high16 v12, 0x3f000000    # 0.5f
 
-    move-object v4, v2
-
     invoke-direct/range {v4 .. v12}, Landroid/view/animation/ScaleAnimation;-><init>(FFFFIFIF)V
 
-    const-wide/16 v3, 0x1f4
+    const-wide/16 v2, 0x1f4
 
-    invoke-virtual {v2, v3, v4}, Landroid/view/animation/Animation;->setDuration(J)V
+    invoke-virtual {v4, v2, v3}, Landroid/view/animation/Animation;->setDuration(J)V
 
-    new-instance v3, Lij/j;
+    new-instance v2, Lmj/j;
 
-    invoke-direct {v3}, Lij/j;-><init>()V
+    invoke-direct {v2}, Lmj/j;-><init>()V
 
-    invoke-virtual {v2, v3}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
+    invoke-virtual {v4, v2}, Landroid/view/animation/Animation;->setInterpolator(Landroid/view/animation/Interpolator;)V
 
-    iget-object v3, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentSlowMotionView;->a:Lcom/android/camera/ui/MotionDetectionView;
+    iget-object v2, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentSlowMotionView;->a:Lcom/android/camera/ui/MotionDetectionView;
 
-    invoke-virtual {v3, v0}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
+    invoke-virtual {v2, v0}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
 
     iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentSlowMotionView;->a:Lcom/android/camera/ui/MotionDetectionView;
 
-    invoke-virtual {v0, v2}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
+    invoke-virtual {v0, v4}, Landroid/view/View;->startAnimation(Landroid/view/animation/Animation;)V
 
     iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentSlowMotionView;->a:Lcom/android/camera/ui/MotionDetectionView;
 
@@ -449,16 +406,55 @@
     return-void
 .end method
 
-.method public final register(LS3/f;)V
+.method public final provideAnimateElement(ILjava/util/List;I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I",
+            "Ljava/util/List<",
+            "Lio/reactivex/Completable;",
+            ">;I)V"
+        }
+    .end annotation
+
+    invoke-super {p0, p1, p2, p3}, Lcom/android/camera/fragment/BaseFragment;->provideAnimateElement(ILjava/util/List;I)V
+
+    iget-object p1, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentSlowMotionView;->a:Lcom/android/camera/ui/MotionDetectionView;
+
+    if-eqz p1, :cond_1
+
+    iget p0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-static {p0}, Lcom/android/camera/data/data/k;->E(I)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x0
+
+    goto :goto_0
+
+    :cond_0
+    const/16 p0, 0x8
+
+    :goto_0
+    invoke-virtual {p1, p0}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public final register(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
 
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/U0;
+    const-class v0, LX3/U0;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -479,7 +475,7 @@
 
     const-string v3, "  , right: "
 
-    invoke-static {v1, p1, v2, p2, v3}, LA/T;->m(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, p1, v2, p2, v3}, LJ1/d;->h(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -525,15 +521,15 @@
 
     iput-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentSlowMotionView;->b:Landroid/graphics/Rect;
 
-    new-instance p0, LUb/h;
+    new-instance p0, LWb/h;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     const-string p1, "key_common"
 
-    iput-object p1, p0, LUb/h;->a:Ljava/lang/String;
+    iput-object p1, p0, LWb/h;->a:Ljava/lang/String;
 
-    new-instance p1, LUb/f;
+    new-instance p1, LWb/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
@@ -541,54 +537,148 @@
 
     invoke-direct {p2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p2, p1, LUb/f;->a:Ljava/util/LinkedHashMap;
+    iput-object p2, p1, LWb/f;->a:Ljava/util/LinkedHashMap;
 
     new-instance p2, Ljava/util/LinkedHashMap;
 
     invoke-direct {p2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p2, p1, LUb/f;->b:Ljava/util/LinkedHashMap;
+    iput-object p2, p1, LWb/f;->b:Ljava/util/LinkedHashMap;
 
     new-instance p2, Ljava/util/LinkedHashMap;
 
     invoke-direct {p2}, Ljava/util/LinkedHashMap;-><init>()V
 
-    iput-object p2, p1, LUb/f;->e:Ljava/util/LinkedHashMap;
+    iput-object p2, p1, LWb/f;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p1, p0, LUb/h;->b:LUb/f;
+    iput-object p1, p0, LWb/h;->b:LWb/f;
 
     const-string p1, "attr_motion_detection_rect"
 
     const-string p2, "on"
 
-    invoke-virtual {p0, p2, p1}, LUb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0, p2, p1}, LWb/h;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance p1, LH4/f;
+    new-instance p1, LJ4/f;
 
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {p0, p1}, LUb/h;->b(LUb/e;)V
+    invoke-virtual {p0, p1}, LWb/h;->b(LWb/e;)V
 
-    invoke-virtual {p0}, LUb/h;->d()V
+    invoke-virtual {p0}, LWb/h;->d()V
 
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    sget-object p1, LS3/g$a;->a:LS3/g;
+    sget-object p1, LU3/g$a;->a:LU3/g;
 
-    const-class v0, LV3/U0;
+    const-class v0, LX3/U0;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
 
-.method public final yh(I)V
+.method public final wa(I)V
+    .locals 2
+    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
+        ignore = false
+        key = "isSupportMotionDetectionEnable"
+        type = 0x2
+    .end annotation
+
+    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentSlowMotionView;->a:Lcom/android/camera/ui/MotionDetectionView;
+
+    if-eqz v0, :cond_1
+
+    invoke-static {p1}, Lcom/android/camera/data/data/k;->E(I)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_1
+
+    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentSlowMotionView;->a:Lcom/android/camera/ui/MotionDetectionView;
+
+    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->i:Landroid/graphics/Paint;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setAlpha(I)V
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/android/camera/ui/MotionDetectionView;->g0:Z
+
+    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
+
+    invoke-static {p1}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
+
+    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
+
+    if-nez p1, :cond_0
+
+    const/4 p1, 0x3
+
+    new-array p1, p1, [F
+
+    fill-array-data p1, :array_0
+
+    invoke-static {p1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
+
+    const-wide/16 v0, 0x3e8
+
+    invoke-virtual {p1, v0, v1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
+
+    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
+
+    const/4 v0, -0x1
+
+    invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->setRepeatCount(I)V
+
+    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
+
+    new-instance v0, Lmj/f;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
+
+    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
+
+    new-instance v0, Lcom/android/camera/ui/W;
+
+    invoke-direct {v0, p0}, Lcom/android/camera/ui/W;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
+
+    invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
+
+    :cond_0
+    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->d0:Landroid/animation/ValueAnimator;
+
+    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->start()V
+
+    invoke-virtual {p0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
+
+    :cond_1
+    return-void
+
+    :array_0
+    .array-data 4
+        0x0
+        0x3f800000    # 1.0f
+        0x0
+    .end array-data
+.end method
+
+.method public final zh(I)V
     .locals 1
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -600,7 +690,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {p1}, Lcom/android/camera/data/data/l;->E(I)Z
+    invoke-static {p1}, Lcom/android/camera/data/data/k;->E(I)Z
 
     move-result p1
 
@@ -610,17 +700,17 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance p1, LA3/L0;
+    new-instance p1, LC/g1;
 
-    const/16 v0, 0x15
+    const/16 v0, 0x17
 
-    invoke-direct {p1, p0, v0}, LA3/L0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p1, p0, v0}, LC/g1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {p0, p1}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
 
     const/4 p1, 0x0
 
-    iput-boolean p1, p0, Lcom/android/camera/ui/MotionDetectionView;->h0:Z
+    iput-boolean p1, p0, Lcom/android/camera/ui/MotionDetectionView;->g0:Z
 
     iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->i:Landroid/graphics/Paint;
 
@@ -638,98 +728,4 @@
 
     :cond_0
     return-void
-.end method
-
-.method public final za(I)V
-    .locals 2
-    .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
-        ignore = false
-        key = "isSupportMotionDetectionEnable"
-        type = 0x2
-    .end annotation
-
-    iget-object v0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentSlowMotionView;->a:Lcom/android/camera/ui/MotionDetectionView;
-
-    if-eqz v0, :cond_1
-
-    invoke-static {p1}, Lcom/android/camera/data/data/l;->E(I)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_1
-
-    iget-object p0, p0, Lcom/xiaomi/microfilm/vlog/vv/FragmentSlowMotionView;->a:Lcom/android/camera/ui/MotionDetectionView;
-
-    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->i:Landroid/graphics/Paint;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setAlpha(I)V
-
-    const/4 p1, 0x1
-
-    iput-boolean p1, p0, Lcom/android/camera/ui/MotionDetectionView;->h0:Z
-
-    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->e0:Landroid/animation/ValueAnimator;
-
-    invoke-static {p1}, Lcom/android/camera/ui/MotionDetectionView;->a(Landroid/animation/ValueAnimator;)V
-
-    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->e0:Landroid/animation/ValueAnimator;
-
-    if-nez p1, :cond_0
-
-    const/4 p1, 0x3
-
-    new-array p1, p1, [F
-
-    fill-array-data p1, :array_0
-
-    invoke-static {p1}, Landroid/animation/ValueAnimator;->ofFloat([F)Landroid/animation/ValueAnimator;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->e0:Landroid/animation/ValueAnimator;
-
-    const-wide/16 v0, 0x3e8
-
-    invoke-virtual {p1, v0, v1}, Landroid/animation/ValueAnimator;->setDuration(J)Landroid/animation/ValueAnimator;
-
-    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->e0:Landroid/animation/ValueAnimator;
-
-    const/4 v0, -0x1
-
-    invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->setRepeatCount(I)V
-
-    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->e0:Landroid/animation/ValueAnimator;
-
-    new-instance v0, Lij/f;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->setInterpolator(Landroid/animation/TimeInterpolator;)V
-
-    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->e0:Landroid/animation/ValueAnimator;
-
-    new-instance v0, Lcom/android/camera/ui/W;
-
-    invoke-direct {v0, p0}, Lcom/android/camera/ui/W;-><init>(Lcom/android/camera/ui/MotionDetectionView;)V
-
-    invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
-
-    :cond_0
-    iget-object p1, p0, Lcom/android/camera/ui/MotionDetectionView;->e0:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->start()V
-
-    invoke-virtual {p0}, Lcom/android/camera/ui/MotionDetectionView;->h()V
-
-    :cond_1
-    return-void
-
-    :array_0
-    .array-data 4
-        0x0
-        0x3f800000    # 1.0f
-        0x0
-    .end array-data
 .end method

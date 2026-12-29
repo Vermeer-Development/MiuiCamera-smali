@@ -79,7 +79,7 @@
 
     invoke-direct {v0, p0}, Lcom/google/gson/internal/$Gson$Types$GenericArrayTypeImpl;-><init>(Ljava/lang/reflect/Type;)V
 
-    move-object p0, v0
+    return-object v0
 
     :cond_0
     return-object p0
@@ -205,12 +205,11 @@
 
     check-cast p0, Ljava/lang/Class;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -232,13 +231,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -322,13 +320,10 @@
 
     if-eqz p0, :cond_3
 
-    goto :goto_0
+    return v0
 
     :cond_3
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 
     :cond_4
     instance-of v1, p0, Ljava/lang/reflect/GenericArrayType;
@@ -404,18 +399,15 @@
 
     if-eqz p0, :cond_8
 
-    goto :goto_1
+    return v0
 
     :cond_8
-    move v0, v2
-
-    :goto_1
-    return v0
+    return v2
 
     :cond_9
     instance-of v1, p0, Ljava/lang/reflect/TypeVariable;
 
-    if-eqz v1, :cond_c
+    if-eqz v1, :cond_b
 
     instance-of v1, p1, Ljava/lang/reflect/TypeVariable;
 
@@ -452,15 +444,9 @@
 
     if-eqz p0, :cond_b
 
-    goto :goto_2
-
-    :cond_b
-    move v0, v2
-
-    :goto_2
     return v0
 
-    :cond_c
+    :cond_b
     return v2
 .end method
 
@@ -477,7 +463,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     check-cast p0, Ljava/lang/Class;
@@ -486,7 +472,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -921,12 +906,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1037,26 +1021,21 @@
 
     check-cast v2, Ljava/lang/reflect/Type;
 
+    .line 5
+    sget-object v3, Ljava/lang/Void;->TYPE:Ljava/lang/Class;
+
     if-eqz v2, :cond_2
 
-    .line 5
-    sget-object p0, Ljava/lang/Void;->TYPE:Ljava/lang/Class;
+    if-ne v2, v3, :cond_1
 
-    if-ne v2, p0, :cond_1
-
-    goto :goto_0
+    return-object p2
 
     :cond_1
-    move-object p2, v2
-
-    :goto_0
-    return-object p2
+    return-object v2
 
     .line 6
     :cond_2
-    sget-object p2, Ljava/lang/Void;->TYPE:Ljava/lang/Class;
-
-    invoke-interface {p3, v1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, v1, v3}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     if-nez v0, :cond_3
 
@@ -1070,7 +1049,7 @@
 
     if-ne p2, v1, :cond_0
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     .line 8
     :cond_4
@@ -1107,7 +1086,7 @@
 
     move-object p2, v1
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     .line 12
     :cond_5
@@ -1115,10 +1094,10 @@
 
     move-result-object p0
 
-    :goto_1
+    :goto_0
     move-object p2, p0
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     .line 13
     :cond_6
@@ -1146,7 +1125,7 @@
 
     if-eqz p1, :cond_7
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     .line 18
     :cond_7
@@ -1154,7 +1133,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    goto :goto_0
 
     .line 19
     :cond_8
@@ -1194,7 +1173,7 @@
     .line 25
     array-length v6, v5
 
-    :goto_2
+    :goto_1
     if-ge v2, v6, :cond_b
 
     .line 26
@@ -1233,7 +1212,7 @@
     :cond_a
     add-int/lit8 v2, v2, 0x1
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_b
     if-eqz v1, :cond_e
@@ -1247,7 +1226,7 @@
 
     move-result-object p0
 
-    goto :goto_1
+    goto :goto_0
 
     .line 31
     :cond_c
@@ -1290,7 +1269,7 @@
 
     move-result-object p2
 
-    goto :goto_3
+    goto :goto_2
 
     .line 39
     :cond_d
@@ -1316,7 +1295,7 @@
     move-result-object p2
 
     :cond_e
-    :goto_3
+    :goto_2
     if-eqz v0, :cond_f
 
     .line 43
@@ -1346,7 +1325,7 @@
 
     if-nez v0, :cond_0
 
-    return-object p2
+    goto :goto_0
 
     :cond_0
     invoke-static {p0, p1, v0}, Lcom/google/gson/internal/$Gson$Types;->getGenericSupertype(Ljava/lang/reflect/Type;Ljava/lang/Class;Ljava/lang/Class;)Ljava/lang/reflect/Type;
@@ -1376,6 +1355,7 @@
     return-object p0
 
     :cond_1
+    :goto_0
     return-object p2
 .end method
 
@@ -1468,13 +1448,12 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method

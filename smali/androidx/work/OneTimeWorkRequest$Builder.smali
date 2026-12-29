@@ -35,8 +35,8 @@
         "workerClass",
         "<init>",
         "(Ljava/lang/Class;)V",
-        "LGf/d;",
-        "(LGf/d;)V",
+        "LJf/d;",
+        "(LJf/d;)V",
         "Landroidx/work/InputMerger;",
         "inputMerger",
         "setInputMerger",
@@ -60,12 +60,12 @@
 
 
 # direct methods
-.method public constructor <init>(LGf/d;)V
+.method public constructor <init>(LJf/d;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LGf/d<",
+            "LJf/d<",
             "+",
             "Landroidx/work/ListenableWorker;",
             ">;)V"
@@ -77,7 +77,7 @@
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    invoke-static {p1}, Lnc/f;->l(LGf/d;)Ljava/lang/Class;
+    invoke-static {p1}, LBf/a;->i(LJf/d;)Ljava/lang/Class;
 
     move-result-object p1
 

@@ -105,12 +105,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -197,12 +196,11 @@
 
     invoke-virtual {p1}, Landroid/graphics/Canvas;->restore()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-interface {p2, p1}, Lcom/google/android/material/canvas/CanvasCompat$CanvasOperation;->run(Landroid/graphics/Canvas;)V
 
-    :goto_0
     return-void
 .end method
 

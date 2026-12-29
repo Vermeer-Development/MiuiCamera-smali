@@ -171,7 +171,7 @@
     :catchall_0
     move-exception v0
 
-    goto/16 :goto_3
+    goto/16 :goto_2
 
     .line 11
     :cond_2
@@ -287,17 +287,9 @@
     .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_0
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
-    goto :goto_2
-
-    :catchall_1
-    move-exception p0
-
-    goto :goto_4
-
     .line 26
     :catch_0
     :cond_4
-    :goto_2
     :try_start_4
     iget-object p0, p0, Landroidx/print/PrintHelper$1;->val$bitmap:Landroid/graphics/Bitmap;
 
@@ -363,7 +355,7 @@
     return-object v0
 
     .line 36
-    :goto_3
+    :goto_2
     invoke-virtual {p1}, Landroid/graphics/pdf/PdfDocument;->close()V
 
     .line 37
@@ -396,7 +388,9 @@
     :try_end_a
     .catchall {:try_start_a .. :try_end_a} :catchall_1
 
-    :goto_4
+    :catchall_1
+    move-exception p0
+
     return-object p0
 .end method
 
@@ -428,7 +422,7 @@
 
     invoke-virtual {p0}, Landroid/print/PrintDocumentAdapter$WriteResultCallback;->onWriteCancelled()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     if-nez p1, :cond_1
@@ -444,7 +438,7 @@
 
     invoke-virtual {p0, p1}, Landroid/print/PrintDocumentAdapter$WriteResultCallback;->onWriteFinished([Landroid/print/PageRange;)V
 
-    goto :goto_0
+    return-void
 
     .line 5
     :cond_1
@@ -461,6 +455,5 @@
 
     invoke-virtual {p0, p1}, Landroid/print/PrintDocumentAdapter$WriteResultCallback;->onWriteFailed(Ljava/lang/CharSequence;)V
 
-    :goto_0
     return-void
 .end method

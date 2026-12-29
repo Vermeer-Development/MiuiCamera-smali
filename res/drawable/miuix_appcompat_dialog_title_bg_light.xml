@@ -2,6 +2,6 @@
 <shape android:shape="rectangle"
   xmlns:android="http://schemas.android.com/apk/res/android">
     <solid android:color="#fff7f7f7" />
-    <size android:height="@dimen/cpb" />
-    <corners android:topLeftRadius="@dimen/cny" android:topRightRadius="@dimen/cny" />
+    <size android:height="@dimen/cpf" />
+    <corners android:topLeftRadius="@dimen/co2" android:topRightRadius="@dimen/co2" />
 </shape>

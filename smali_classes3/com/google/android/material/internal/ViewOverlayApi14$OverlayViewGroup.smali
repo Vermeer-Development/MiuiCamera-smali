@@ -543,28 +543,22 @@
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    goto :goto_0
 
     :catch_0
     move-exception p0
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     goto :goto_0
 
     :catch_1
     move-exception p0
 
-    goto :goto_1
-
-    :goto_0
-    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
-
-    goto :goto_2
-
-    :goto_1
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_0
-    :goto_2
+    :goto_0
     const/4 p0, 0x0
 
     return-object p0
@@ -662,12 +656,11 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method

@@ -23,7 +23,7 @@
         "",
         "",
         "tables",
-        "Lkf/A;",
+        "Lnf/x;",
         "onInvalidation",
         "([Ljava/lang/String;)V",
         "room-runtime_release"
@@ -106,11 +106,11 @@
 
     iget-object p0, p0, Landroidx/room/MultiInstanceInvalidationClient$callback$1;->this$0:Landroidx/room/MultiInstanceInvalidationClient;
 
-    new-instance v1, LAb/b;
+    new-instance v1, LA2/v;
 
-    const/4 v2, 0x6
+    const/4 v2, 0x4
 
-    invoke-direct {v1, v2, p0, p1}, LAb/b;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, LA2/v;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-interface {v0, v1}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
 

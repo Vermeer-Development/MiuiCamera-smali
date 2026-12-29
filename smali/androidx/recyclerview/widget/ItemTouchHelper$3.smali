@@ -24,37 +24,29 @@
 
 # direct methods
 .method public constructor <init>(Landroidx/recyclerview/widget/ItemTouchHelper;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIFFFFILandroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
-    .locals 8
+    .locals 0
 
-    move-object v0, p0
+    iput-object p1, p0, Landroidx/recyclerview/widget/ItemTouchHelper$3;->this$0:Landroidx/recyclerview/widget/ItemTouchHelper;
 
-    move-object v1, p1
+    iput p9, p0, Landroidx/recyclerview/widget/ItemTouchHelper$3;->val$swipeDir:I
 
-    iput-object v1, v0, Landroidx/recyclerview/widget/ItemTouchHelper$3;->this$0:Landroidx/recyclerview/widget/ItemTouchHelper;
+    iput-object p10, p0, Landroidx/recyclerview/widget/ItemTouchHelper$3;->val$prevSelected:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    move/from16 v1, p9
+    move-object p1, p2
 
-    iput v1, v0, Landroidx/recyclerview/widget/ItemTouchHelper$3;->val$swipeDir:I
+    move p2, p3
 
-    move-object/from16 v1, p10
+    move p3, p4
 
-    iput-object v1, v0, Landroidx/recyclerview/widget/ItemTouchHelper$3;->val$prevSelected:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    move p4, p5
 
-    move-object v1, p2
+    move p5, p6
 
-    move v2, p3
+    move p6, p7
 
-    move v3, p4
+    move p7, p8
 
-    move v4, p5
-
-    move v5, p6
-
-    move v6, p7
-
-    move/from16 v7, p8
-
-    invoke-direct/range {v0 .. v7}, Landroidx/recyclerview/widget/ItemTouchHelper$RecoverAnimation;-><init>(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIFFFF)V
+    invoke-direct/range {p0 .. p7}, Landroidx/recyclerview/widget/ItemTouchHelper$RecoverAnimation;-><init>(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;IIFFFF)V
 
     return-void
 .end method
@@ -70,7 +62,7 @@
 
     if-eqz p1, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     iget p1, p0, Landroidx/recyclerview/widget/ItemTouchHelper$3;->val$swipeDir:I
@@ -127,5 +119,6 @@
     invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/ItemTouchHelper;->removeChildDrawingOrderCallbackIfNecessary(Landroid/view/View;)V
 
     :cond_3
+    :goto_1
     return-void
 .end method

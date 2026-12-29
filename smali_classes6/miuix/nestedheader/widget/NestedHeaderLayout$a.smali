@@ -51,13 +51,13 @@
 
     if-eqz p1, :cond_0
 
-    sget p1, Lmiuix/nestedheader/widget/NestedHeaderLayout;->I0:I
+    sget p1, Lmiuix/nestedheader/widget/NestedHeaderLayout;->H0:I
 
     const/4 p1, 0x1
 
     const/4 p2, 0x0
 
-    invoke-virtual {p0, p1, p2, p2, p2}, Lmiuix/nestedheader/widget/NestedHeaderLayout;->o(ZZZZ)V
+    invoke-virtual {p0, p1, p2, p2}, Lmiuix/nestedheader/widget/NestedHeaderLayout;->o(ZZZ)V
 
     invoke-virtual {p0}, Lmiuix/nestedheader/widget/NestedScrollingLayout;->getScrollingProgress()I
 
@@ -65,7 +65,7 @@
 
     add-int/2addr p1, p5
 
-    iget p2, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout;->y0:I
+    iget p2, p0, Lmiuix/nestedheader/widget/NestedHeaderLayout;->x0:I
 
     neg-int p2, p2
 

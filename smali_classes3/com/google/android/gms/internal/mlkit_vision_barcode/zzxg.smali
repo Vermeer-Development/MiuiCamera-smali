@@ -227,7 +227,7 @@
 
     const-string v1, ", confidenceScore=0.0}"
 
-    invoke-static {v0, v1, p0}, LJ/b;->g(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
+    invoke-static {v0, v1, p0}, LB2/m;->h(Ljava/lang/StringBuilder;Ljava/lang/String;F)Ljava/lang/String;
 
     move-result-object p0
 

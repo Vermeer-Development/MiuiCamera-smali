@@ -226,12 +226,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -252,22 +251,21 @@
 
     invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v1, LA/o1;
+    new-instance v1, Lcom/uber/rxdogtag/t;
 
-    const/16 v2, 0x1d
+    const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, LA/o1;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, Lcom/uber/rxdogtag/t;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {v0, v1}, Lcom/uber/rxdogtag/RxDogTag;->guardedDelegateCall(Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/uber/rxdogtag/DogTagObserver;->delegate:Lio/reactivex/Observer;
 
     invoke-interface {p0}, Lio/reactivex/Observer;->onComplete()V
 
-    :goto_0
     return-void
 .end method
 
@@ -296,7 +294,7 @@
 
     invoke-interface {v0, p0}, Lio/reactivex/Observer;->onError(Ljava/lang/Throwable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v1, p0, Lcom/uber/rxdogtag/DogTagObserver;->config:Lcom/uber/rxdogtag/RxDogTag$Configuration;
@@ -315,12 +313,12 @@
 
     invoke-static {v0, v1}, Lcom/uber/rxdogtag/RxDogTag;->guardedDelegateCall(Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-interface {v0, p1}, Lio/reactivex/Observer;->onError(Ljava/lang/Throwable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object v0, p0, Lcom/uber/rxdogtag/DogTagObserver;->config:Lcom/uber/rxdogtag/RxDogTag$Configuration;
@@ -329,7 +327,6 @@
 
     invoke-static {v0, p0, p1, v2}, Lcom/uber/rxdogtag/RxDogTag;->reportError(Lcom/uber/rxdogtag/RxDogTag$Configuration;Ljava/lang/Throwable;Ljava/lang/Throwable;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -357,14 +354,13 @@
 
     invoke-static {v0, v1}, Lcom/uber/rxdogtag/RxDogTag;->guardedDelegateCall(Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/uber/rxdogtag/DogTagObserver;->delegate:Lio/reactivex/Observer;
 
     invoke-interface {p0, p1}, Lio/reactivex/Observer;->onNext(Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -387,13 +383,12 @@
 
     invoke-static {v0, v1}, Lcom/uber/rxdogtag/RxDogTag;->guardedDelegateCall(Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p0, Lcom/uber/rxdogtag/DogTagObserver;->delegate:Lio/reactivex/Observer;
 
     invoke-interface {p0, p1}, Lio/reactivex/Observer;->onSubscribe(Lio/reactivex/disposables/Disposable;)V
 
-    :goto_0
     return-void
 .end method

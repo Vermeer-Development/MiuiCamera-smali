@@ -40,11 +40,6 @@
 
     return-object p0
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_0
-
     :cond_0
     invoke-virtual {v0}, Lorg/apache/poi/hpsf/PropertySet;->isDocumentSummaryInformation()Z
 
@@ -63,7 +58,9 @@
     :cond_1
     return-object v0
 
-    :goto_0
+    :catch_0
+    move-exception p0
+
     new-instance v0, Ljava/rmi/UnexpectedException;
 
     invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;

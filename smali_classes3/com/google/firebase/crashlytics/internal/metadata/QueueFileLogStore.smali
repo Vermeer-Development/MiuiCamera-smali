@@ -64,7 +64,7 @@
 
     if-nez v2, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     if-nez p3, :cond_1
@@ -103,15 +103,7 @@
 
     move-result-object p3
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_2
-
     :cond_2
-    :goto_0
     const-string v1, "\r"
 
     invoke-virtual {p3, v1, v0}, Ljava/lang/String;->replaceAll(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
@@ -150,7 +142,7 @@
 
     invoke-virtual {p2, p1}, Lcom/google/firebase/crashlytics/internal/metadata/QueueFile;->add([B)V
 
-    :goto_1
+    :goto_0
     iget-object p1, p0, Lcom/google/firebase/crashlytics/internal/metadata/QueueFileLogStore;->logFile:Lcom/google/firebase/crashlytics/internal/metadata/QueueFile;
 
     invoke-virtual {p1}, Lcom/google/firebase/crashlytics/internal/metadata/QueueFile;->isEmpty()Z
@@ -175,9 +167,11 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    goto :goto_0
 
-    :goto_2
+    :catch_0
+    move-exception p0
+
     invoke-static {}, Lcom/google/firebase/crashlytics/internal/Logger;->getLogger()Lcom/google/firebase/crashlytics/internal/Logger;
 
     move-result-object p1
@@ -187,6 +181,7 @@
     invoke-virtual {p1, p2, p0}, Lcom/google/firebase/crashlytics/internal/Logger;->e(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_3
+    :goto_1
     return-void
 .end method
 
@@ -279,7 +274,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception v0
@@ -305,7 +300,6 @@
     invoke-virtual {v1, p0, v0}, Lcom/google/firebase/crashlytics/internal/Logger;->e(Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -381,13 +375,12 @@
 
     invoke-direct {v0, p0, v1}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method public writeToLog(JLjava/lang/String;)V

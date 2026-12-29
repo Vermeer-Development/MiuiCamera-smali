@@ -36,7 +36,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/android/camera/data/data/B;",
+            "Lcom/android/camera/data/data/A;",
             ">;"
         }
     .end annotation
@@ -53,10 +53,10 @@
             "(",
             "Landroid/content/Context;",
             "Ljava/util/List<",
-            "Lcom/android/camera/data/data/B;",
+            "Lcom/android/camera/data/data/A;",
             ">;",
             "Ljava/util/List<",
-            "Lcom/android/camera/data/data/B;",
+            "Lcom/android/camera/data/data/A;",
             ">;III)V"
         }
     .end annotation
@@ -184,11 +184,11 @@
 
     iput-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM;->mFunctionAdapter:Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleSideAdapterMM;
 
-    new-instance v1, LI2/y;
+    new-instance v1, LMi/h;
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2}, LI2/y;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LMi/h;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, v1}, Lcom/android/camera/fragment/beauty/MakeupSingleCheckAdapter;->setOnItemClickListener(Landroid/widget/AdapterView$OnItemClickListener;)V
 
@@ -263,19 +263,11 @@
 .end method
 
 .method private synthetic lambda$initSubRecyclerView$0(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
-    .locals 6
+    .locals 0
 
-    iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM;->mFunctionClickListener:Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM$onFunctionClickListener;
+    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM;->mFunctionClickListener:Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM$onFunctionClickListener;
 
-    move-object v1, p1
-
-    move-object v2, p2
-
-    move v3, p3
-
-    move-wide v4, p4
-
-    invoke-interface/range {v0 .. v5}, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM$onFunctionClickListener;->onFunctionClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
+    invoke-interface/range {p0 .. p5}, Lcom/android/camera2/compat/theme/custom/mm/beauty/MakeupSingleCheckAdapterMM$onFunctionClickListener;->onFunctionClick(Landroid/widget/AdapterView;Landroid/view/View;IJ)V
 
     return-void
 .end method
@@ -348,7 +340,7 @@
 
     if-eq v0, v2, :cond_0
 
-    goto/16 :goto_0
+    return-void
 
     .line 4
     :cond_0
@@ -372,7 +364,7 @@
     move-result v0
 
     .line 6
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v1
 
@@ -416,7 +408,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_0
+    return-void
 
     .line 12
     :cond_2
@@ -443,7 +435,7 @@
     move-result v0
 
     .line 15
-    invoke-static {}, Ls0/b;->l()I
+    invoke-static {}, Lu0/b;->l()I
 
     move-result v1
 
@@ -487,7 +479,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    goto :goto_0
+    return-void
 
     .line 21
     :cond_4
@@ -500,9 +492,8 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LM/i;->m([Landroid/view/View;)V
+    invoke-static {p0}, LO/h;->m([Landroid/view/View;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -558,13 +549,13 @@
     move-result-object p2
 
     .line 6
-    invoke-static {}, Ls0/b;->U()Z
+    invoke-static {}, Lu0/b;->U()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {}, Ls0/b;->Y()Z
+    invoke-static {}, Lu0/b;->Y()Z
 
     move-result v0
 

@@ -55,13 +55,13 @@
     goto :goto_0
 
     :cond_0
-    sget-object v0, LY/d;->c:LY/d;
+    sget-object v0, La0/d;->c:La0/d;
 
     const/4 v1, 0x1
 
     const v2, 0x7f06093b
 
-    invoke-virtual {v0, v2, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v0, v2, v1}, La0/d;->a(IZ)I
 
     move-result v0
 

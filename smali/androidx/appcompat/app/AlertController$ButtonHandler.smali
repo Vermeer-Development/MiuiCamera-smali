@@ -68,7 +68,7 @@
 
     if-eq v0, p0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object p0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -77,7 +77,7 @@
 
     invoke-interface {p0}, Landroid/content/DialogInterface;->dismiss()V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object v0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
@@ -96,6 +96,5 @@
 
     invoke-interface {v0, p0, p1}, Landroid/content/DialogInterface$OnClickListener;->onClick(Landroid/content/DialogInterface;I)V
 
-    :goto_0
     return-void
 .end method

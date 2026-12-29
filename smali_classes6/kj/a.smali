@@ -3,415 +3,151 @@
 .source "SourceFile"
 
 
+# annotations
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+
 # static fields
-.field public static final Capability:[I
-
-.field public static final Capability_queryPatterns:I = 0x0
-
-.field public static final Capability_shortcutMatchRequired:I = 0x1
-
-.field public static final ColorStateListItem:[I
-
-.field public static final ColorStateListItem_alpha:I = 0x3
-
-.field public static final ColorStateListItem_android_alpha:I = 0x1
-
-.field public static final ColorStateListItem_android_color:I = 0x0
-
-.field public static final ColorStateListItem_android_lStar:I = 0x2
-
-.field public static final ColorStateListItem_lStar:I = 0x4
-
-.field public static final FontFamily:[I
-
-.field public static final FontFamilyFont:[I
-
-.field public static final FontFamilyFont_android_font:I = 0x0
-
-.field public static final FontFamilyFont_android_fontStyle:I = 0x2
-
-.field public static final FontFamilyFont_android_fontVariationSettings:I = 0x4
-
-.field public static final FontFamilyFont_android_fontWeight:I = 0x1
-
-.field public static final FontFamilyFont_android_ttcIndex:I = 0x3
-
-.field public static final FontFamilyFont_font:I = 0x5
-
-.field public static final FontFamilyFont_fontStyle:I = 0x6
-
-.field public static final FontFamilyFont_fontVariationSettings:I = 0x7
-
-.field public static final FontFamilyFont_fontWeight:I = 0x8
-
-.field public static final FontFamilyFont_ttcIndex:I = 0x9
-
-.field public static final FontFamily_fontProviderAuthority:I = 0x0
-
-.field public static final FontFamily_fontProviderCerts:I = 0x1
-
-.field public static final FontFamily_fontProviderFetchStrategy:I = 0x2
-
-.field public static final FontFamily_fontProviderFetchTimeout:I = 0x3
-
-.field public static final FontFamily_fontProviderPackage:I = 0x4
-
-.field public static final FontFamily_fontProviderQuery:I = 0x5
-
-.field public static final FontFamily_fontProviderSystemFontFamily:I = 0x6
-
-.field public static final Fragment:[I
-
-.field public static final FragmentContainerView:[I
-
-.field public static final FragmentContainerView_android_name:I = 0x0
-
-.field public static final FragmentContainerView_android_tag:I = 0x1
-
-.field public static final Fragment_android_id:I = 0x1
-
-.field public static final Fragment_android_name:I = 0x0
-
-.field public static final Fragment_android_tag:I = 0x2
-
-.field public static final GradientColor:[I
-
-.field public static final GradientColorItem:[I
-
-.field public static final GradientColorItem_android_color:I = 0x0
-
-.field public static final GradientColorItem_android_offset:I = 0x1
-
-.field public static final GradientColor_android_centerColor:I = 0x7
-
-.field public static final GradientColor_android_centerX:I = 0x3
-
-.field public static final GradientColor_android_centerY:I = 0x4
-
-.field public static final GradientColor_android_endColor:I = 0x1
-
-.field public static final GradientColor_android_endX:I = 0xa
-
-.field public static final GradientColor_android_endY:I = 0xb
-
-.field public static final GradientColor_android_gradientRadius:I = 0x5
-
-.field public static final GradientColor_android_startColor:I = 0x0
-
-.field public static final GradientColor_android_startX:I = 0x8
-
-.field public static final GradientColor_android_startY:I = 0x9
-
-.field public static final GradientColor_android_tileMode:I = 0x6
-
-.field public static final GradientColor_android_type:I = 0x2
-
-.field public static final Level:[I
-
-.field public static final Level_maxLevel:I = 0x0
-
-.field public static final Level_minLevel:I = 0x1
-
-.field public static final Level_targetLevel:I = 0x2
-
-.field public static final MiuixInsets:[I
-
-.field public static final MiuixInsets_miuixMarginLeftSystemWindowInsets:I = 0x0
-
-.field public static final MiuixInsets_miuixMarginRightSystemWindowInsets:I = 0x1
-
-.field public static final MiuixInsets_miuixMarginTopSystemWindowInsets:I = 0x2
-
-.field public static final MiuixInsets_miuixPaddingBottomSystemWindowInsets:I = 0x3
-
-.field public static final MiuixInsets_miuixPaddingLeftSystemWindowInsets:I = 0x4
-
-.field public static final MiuixInsets_miuixPaddingRightSystemWindowInsets:I = 0x5
-
-.field public static final MiuixInsets_miuixPaddingTopSystemWindowInsets:I = 0x6
-
-.field public static final MiuixManifest:[I
-
-.field public static final MiuixManifestModule:[I
-
-.field public static final MiuixManifestModule_dependencyType:I = 0x0
-
-.field public static final MiuixManifestModule_maxLevel:I = 0x1
-
-.field public static final MiuixManifestModule_minLevel:I = 0x2
-
-.field public static final MiuixManifestModule_name:I = 0x3
-
-.field public static final MiuixManifestModule_targetLevel:I = 0x4
-
-.field public static final MiuixManifestUsesSdk:[I
-
-.field public static final MiuixManifestUsesSdk_maxLevel:I = 0x0
-
-.field public static final MiuixManifestUsesSdk_minLevel:I = 0x1
-
-.field public static final MiuixManifestUsesSdk_targetLevel:I = 0x2
-
-.field public static final MiuixManifest_level:I = 0x0
-
-.field public static final MiuixManifest_moduleContent:I = 0x1
-
-.field public static final MiuixManifest_name:I = 0x2
-
-.field public static final RecyclerView:[I
-
-.field public static final RecyclerView_android_clipToPadding:I = 0x1
-
-.field public static final RecyclerView_android_descendantFocusability:I = 0x2
-
-.field public static final RecyclerView_android_orientation:I = 0x0
-
-.field public static final RecyclerView_fastScrollEnabled:I = 0x3
-
-.field public static final RecyclerView_fastScrollHorizontalThumbDrawable:I = 0x4
-
-.field public static final RecyclerView_fastScrollHorizontalTrackDrawable:I = 0x5
-
-.field public static final RecyclerView_fastScrollVerticalThumbDrawable:I = 0x6
-
-.field public static final RecyclerView_fastScrollVerticalTrackDrawable:I = 0x7
-
-.field public static final RecyclerView_layoutManager:I = 0x8
-
-.field public static final RecyclerView_reverseLayout:I = 0x9
-
-.field public static final RecyclerView_spanCount:I = 0xa
-
-.field public static final RecyclerView_stackFromEnd:I = 0xb
-
-.field public static final ResponsiveSpec:[I
-
-.field public static final ResponsiveSpec_android_id:I = 0x0
-
-.field public static final ResponsiveSpec_effectiveScreenOrientation:I = 0x1
-
-.field public static final ResponsiveSpec_hideInScreenMode:I = 0x2
-
-.field public static final ViewPager2:[I
-
-.field public static final ViewPager2_android_orientation:I
+.field public static final a:Lmiuix/theme/token/MaterialDayNightToken;
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+.end field
 
 
 # direct methods
-.method public static constructor <clinit>()V
+.method static constructor <clinit>()V
     .locals 8
 
-    const v0, 0x7f0406b4
-
-    const v1, 0x7f04072d
-
-    filled-new-array {v0, v1}, [I
-
-    move-result-object v0
-
-    sput-object v0, Lkj/a;->Capability:[I
-
-    const v0, 0x7f040098
-
-    const v1, 0x7f04045f
-
-    const v2, 0x10101a5
-
-    const v3, 0x101031f
-
-    const v4, 0x1010647
-
-    filled-new-array {v2, v3, v4, v0, v1}, [I
-
-    move-result-object v0
-
-    sput-object v0, Lkj/a;->ColorStateListItem:[I
-
-    const/4 v0, 0x7
-
-    new-array v1, v0, [I
-
-    fill-array-data v1, :array_0
-
-    sput-object v1, Lkj/a;->FontFamily:[I
+    new-instance v0, Lmiuix/theme/token/MaterialToken;
 
     const/16 v1, 0xa
 
-    new-array v1, v1, [I
+    invoke-direct {v0, v1}, Lmiuix/theme/token/MaterialToken;-><init>(I)V
 
-    fill-array-data v1, :array_1
+    const-string v2, "blur-extraheavy"
 
-    sput-object v1, Lkj/a;->FontFamilyFont:[I
+    iput-object v2, v0, Lmiuix/theme/token/MaterialToken;->b:Ljava/lang/String;
 
-    const v1, 0x1010003
+    const-string v3, "light"
 
-    const v3, 0x10100d0
+    iput-object v3, v0, Lmiuix/theme/token/MaterialToken;->c:Ljava/lang/String;
 
-    const v4, 0x10100d1
+    sget-object v3, Ljj/e;->g:Ljj/e;
 
-    filled-new-array {v1, v3, v4}, [I
+    const/4 v4, 0x1
 
-    move-result-object v5
+    iput v4, v0, Lmiuix/theme/token/MaterialToken;->d:I
 
-    sput-object v5, Lkj/a;->Fragment:[I
+    iget-object v5, v3, Ljj/e;->a:[I
 
-    filled-new-array {v1, v4}, [I
+    iput-object v5, v0, Lmiuix/theme/token/MaterialToken;->e:[I
 
-    move-result-object v1
+    iget-object v5, v3, Ljj/e;->b:[I
 
-    sput-object v1, Lkj/a;->FragmentContainerView:[I
+    iput-object v5, v0, Lmiuix/theme/token/MaterialToken;->f:[I
 
-    const/16 v1, 0xc
+    const/4 v5, 0x0
 
-    new-array v4, v1, [I
+    iput-object v5, v0, Lmiuix/theme/token/MaterialToken;->g:[F
 
-    fill-array-data v4, :array_2
+    iget-object v6, v3, Ljj/e;->c:[I
 
-    sput-object v4, Lkj/a;->GradientColor:[I
+    const/4 v7, 0x0
 
-    const v4, 0x1010514
+    if-eqz v6, :cond_0
 
-    filled-new-array {v2, v4}, [I
+    iput v4, v0, Lmiuix/theme/token/MaterialToken;->h:I
 
-    move-result-object v2
+    iput-object v6, v0, Lmiuix/theme/token/MaterialToken;->i:[I
 
-    sput-object v2, Lkj/a;->GradientColorItem:[I
+    iget-object v3, v3, Ljj/e;->d:[I
 
-    const v2, 0x7f040540
+    iput-object v3, v0, Lmiuix/theme/token/MaterialToken;->j:[I
 
-    const v4, 0x7f040562
+    iput-object v5, v0, Lmiuix/theme/token/MaterialToken;->k:[F
 
-    const v5, 0x7f040843
+    goto :goto_0
 
-    filled-new-array {v2, v4, v5}, [I
+    :cond_0
+    iput v7, v0, Lmiuix/theme/token/MaterialToken;->h:I
 
-    move-result-object v6
+    :goto_0
+    iput v4, v0, Lmiuix/theme/token/MaterialToken;->l:I
 
-    sput-object v6, Lkj/a;->Level:[I
+    iput v4, v0, Lmiuix/theme/token/MaterialToken;->m:I
 
-    new-array v0, v0, [I
+    iput v4, v0, Lmiuix/theme/token/MaterialToken;->n:I
 
-    fill-array-data v0, :array_3
+    iput v7, v0, Lmiuix/theme/token/MaterialToken;->o:I
 
-    sput-object v0, Lkj/a;->MiuixInsets:[I
+    const/16 v3, 0x42
 
-    const v0, 0x7f0404c4
+    iput v3, v0, Lmiuix/theme/token/MaterialToken;->p:I
 
-    const v6, 0x7f0405b0
+    new-instance v6, Lmiuix/theme/token/MaterialToken;
 
-    const v7, 0x7f0405e1
+    invoke-direct {v6, v1}, Lmiuix/theme/token/MaterialToken;-><init>(I)V
 
-    filled-new-array {v0, v6, v7}, [I
+    iput-object v2, v6, Lmiuix/theme/token/MaterialToken;->b:Ljava/lang/String;
 
-    move-result-object v0
+    const-string v1, "dark"
 
-    sput-object v0, Lkj/a;->MiuixManifest:[I
+    iput-object v1, v6, Lmiuix/theme/token/MaterialToken;->c:Ljava/lang/String;
 
-    const v0, 0x7f04029e
+    sget-object v1, Ljj/e;->h:Ljj/e;
 
-    filled-new-array {v0, v2, v4, v7, v5}, [I
+    iput v4, v6, Lmiuix/theme/token/MaterialToken;->d:I
 
-    move-result-object v0
+    iget-object v2, v1, Ljj/e;->a:[I
 
-    sput-object v0, Lkj/a;->MiuixManifestModule:[I
+    iput-object v2, v6, Lmiuix/theme/token/MaterialToken;->e:[I
 
-    filled-new-array {v2, v4, v5}, [I
+    iget-object v2, v1, Ljj/e;->b:[I
 
-    move-result-object v0
+    iput-object v2, v6, Lmiuix/theme/token/MaterialToken;->f:[I
 
-    sput-object v0, Lkj/a;->MiuixManifestUsesSdk:[I
+    iput-object v5, v6, Lmiuix/theme/token/MaterialToken;->g:[F
 
-    const v0, 0x10100c4
+    iget-object v2, v1, Ljj/e;->c:[I
 
-    new-array v1, v1, [I
+    if-eqz v2, :cond_1
 
-    fill-array-data v1, :array_4
+    iput v4, v6, Lmiuix/theme/token/MaterialToken;->h:I
 
-    sput-object v1, Lkj/a;->RecyclerView:[I
+    iput-object v2, v6, Lmiuix/theme/token/MaterialToken;->i:[I
 
-    const v1, 0x7f040302
+    iget-object v1, v1, Ljj/e;->d:[I
 
-    const v2, 0x7f0403d4
+    iput-object v1, v6, Lmiuix/theme/token/MaterialToken;->j:[I
 
-    filled-new-array {v3, v1, v2}, [I
+    iput-object v5, v6, Lmiuix/theme/token/MaterialToken;->k:[F
 
-    move-result-object v1
+    goto :goto_1
 
-    sput-object v1, Lkj/a;->ResponsiveSpec:[I
+    :cond_1
+    iput v7, v6, Lmiuix/theme/token/MaterialToken;->h:I
 
-    filled-new-array {v0}, [I
+    :goto_1
+    iput v4, v6, Lmiuix/theme/token/MaterialToken;->l:I
 
-    move-result-object v0
+    iput v4, v6, Lmiuix/theme/token/MaterialToken;->m:I
 
-    sput-object v0, Lkj/a;->ViewPager2:[I
+    iput v4, v6, Lmiuix/theme/token/MaterialToken;->n:I
+
+    iput v7, v6, Lmiuix/theme/token/MaterialToken;->o:I
+
+    iput v3, v6, Lmiuix/theme/token/MaterialToken;->p:I
+
+    new-instance v1, Lmiuix/theme/token/MaterialDayNightToken;
+
+    invoke-direct {v1, v0, v6}, Lmiuix/theme/token/MaterialDayNightToken;-><init>(Lmiuix/theme/token/MaterialToken;Lmiuix/theme/token/MaterialToken;)V
+
+    sput-object v1, Lkj/a;->a:Lmiuix/theme/token/MaterialDayNightToken;
+
+    sget-object v0, Ljj/e;->e:Ljj/e;
+
+    sget-object v0, Ljj/e;->e:Ljj/e;
 
     return-void
-
-    :array_0
-    .array-data 4
-        0x7f040395
-        0x7f040396
-        0x7f040397
-        0x7f040398
-        0x7f040399
-        0x7f04039a
-        0x7f04039b
-    .end array-data
-
-    :array_1
-    .array-data 4
-        0x1010532
-        0x1010533
-        0x101053f
-        0x101056f
-        0x1010570
-        0x7f040393
-        0x7f04039c
-        0x7f04039d
-        0x7f04039e
-        0x7f040934
-    .end array-data
-
-    :array_2
-    .array-data 4
-        0x101019d
-        0x101019e
-        0x10101a1
-        0x10101a2
-        0x10101a3
-        0x10101a4
-        0x1010201
-        0x101020b
-        0x1010510
-        0x1010511
-        0x1010512
-        0x1010513
-    .end array-data
-
-    :array_3
-    .array-data 4
-        0x7f040593
-        0x7f040594
-        0x7f040595
-        0x7f040596
-        0x7f040597
-        0x7f040598
-        0x7f040599
-    .end array-data
-
-    :array_4
-    .array-data 4
-        0x10100c4
-        0x10100eb
-        0x10100f1
-        0x7f040352
-        0x7f040353
-        0x7f040354
-        0x7f040355
-        0x7f040356
-        0x7f040472
-        0x7f0406d5
-        0x7f040773
-        0x7f0407c1
-    .end array-data
 .end method

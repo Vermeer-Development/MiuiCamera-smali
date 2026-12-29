@@ -173,7 +173,7 @@
 .end method
 
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 8
+    .locals 6
     .param p1    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
@@ -184,9 +184,9 @@
     .end param
 
     .line 3
-    sget v6, Lcom/google/android/material/button/MaterialButton;->DEF_STYLE_RES:I
+    sget v4, Lcom/google/android/material/button/MaterialButton;->DEF_STYLE_RES:I
 
-    invoke-static {p1, p2, p3, v6}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
+    invoke-static {p1, p2, p3, v4}, Lcom/google/android/material/theme/overlay/MaterialThemeOverlay;->wrap(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
 
     move-result-object p1
 
@@ -210,122 +210,118 @@
     .line 7
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v7
+    move-result-object v0
 
     .line 8
     sget-object v2, Lcom/google/android/material/R$styleable;->MaterialButton:[I
 
     new-array v5, p1, [I
 
-    move-object v0, v7
-
     move-object v1, p2
 
     move v3, p3
 
-    move v4, v6
-
     .line 9
     invoke-static/range {v0 .. v5}, Lcom/google/android/material/internal/ThemeEnforcement;->obtainStyledAttributes(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
-    move-result-object v0
+    move-result-object p2
 
     .line 10
-    sget v1, Lcom/google/android/material/R$styleable;->MaterialButton_iconPadding:I
+    sget p3, Lcom/google/android/material/R$styleable;->MaterialButton_iconPadding:I
 
-    invoke-virtual {v0, v1, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result v1
+    move-result p3
 
-    iput v1, p0, Lcom/google/android/material/button/MaterialButton;->iconPadding:I
+    iput p3, p0, Lcom/google/android/material/button/MaterialButton;->iconPadding:I
 
     .line 11
-    sget v1, Lcom/google/android/material/R$styleable;->MaterialButton_iconTintMode:I
+    sget p3, Lcom/google/android/material/R$styleable;->MaterialButton_iconTintMode:I
 
     const/4 v2, -0x1
 
     .line 12
-    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getInt(II)I
 
-    move-result v1
+    move-result p3
 
     sget-object v2, Landroid/graphics/PorterDuff$Mode;->SRC_IN:Landroid/graphics/PorterDuff$Mode;
 
     .line 13
-    invoke-static {v1, v2}, Lcom/google/android/material/internal/ViewUtils;->parseTintMode(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
+    invoke-static {p3, v2}, Lcom/google/android/material/internal/ViewUtils;->parseTintMode(ILandroid/graphics/PorterDuff$Mode;)Landroid/graphics/PorterDuff$Mode;
 
-    move-result-object v1
+    move-result-object p3
 
-    iput-object v1, p0, Lcom/google/android/material/button/MaterialButton;->iconTintMode:Landroid/graphics/PorterDuff$Mode;
+    iput-object p3, p0, Lcom/google/android/material/button/MaterialButton;->iconTintMode:Landroid/graphics/PorterDuff$Mode;
 
     .line 14
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object p3
 
     sget v2, Lcom/google/android/material/R$styleable;->MaterialButton_iconTint:I
 
     .line 15
-    invoke-static {v1, v0, v2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {p3, p2, v2}, Lcom/google/android/material/resources/MaterialResources;->getColorStateList(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
-    move-result-object v1
+    move-result-object p3
 
-    iput-object v1, p0, Lcom/google/android/material/button/MaterialButton;->iconTint:Landroid/content/res/ColorStateList;
+    iput-object p3, p0, Lcom/google/android/material/button/MaterialButton;->iconTint:Landroid/content/res/ColorStateList;
 
     .line 16
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    move-result-object v1
+    move-result-object p3
 
     sget v2, Lcom/google/android/material/R$styleable;->MaterialButton_icon:I
 
-    invoke-static {v1, v0, v2}, Lcom/google/android/material/resources/MaterialResources;->getDrawable(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {p3, p2, v2}, Lcom/google/android/material/resources/MaterialResources;->getDrawable(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v1
+    move-result-object p3
 
-    iput-object v1, p0, Lcom/google/android/material/button/MaterialButton;->icon:Landroid/graphics/drawable/Drawable;
+    iput-object p3, p0, Lcom/google/android/material/button/MaterialButton;->icon:Landroid/graphics/drawable/Drawable;
 
     .line 17
-    sget v1, Lcom/google/android/material/R$styleable;->MaterialButton_iconGravity:I
+    sget p3, Lcom/google/android/material/R$styleable;->MaterialButton_iconGravity:I
 
     const/4 v2, 0x1
 
-    invoke-virtual {v0, v1, v2}, Landroid/content/res/TypedArray;->getInteger(II)I
+    invoke-virtual {p2, p3, v2}, Landroid/content/res/TypedArray;->getInteger(II)I
 
-    move-result v1
+    move-result p3
 
-    iput v1, p0, Lcom/google/android/material/button/MaterialButton;->iconGravity:I
+    iput p3, p0, Lcom/google/android/material/button/MaterialButton;->iconGravity:I
 
     .line 18
-    sget v1, Lcom/google/android/material/R$styleable;->MaterialButton_iconSize:I
+    sget p3, Lcom/google/android/material/R$styleable;->MaterialButton_iconSize:I
 
-    invoke-virtual {v0, v1, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p2, p3, p1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
-    move-result v1
+    move-result p3
 
-    iput v1, p0, Lcom/google/android/material/button/MaterialButton;->iconSize:I
+    iput p3, p0, Lcom/google/android/material/button/MaterialButton;->iconSize:I
 
     .line 19
-    invoke-static {v7, p2, p3, v6}, Lcom/google/android/material/shape/ShapeAppearanceModel;->builder(Landroid/content/Context;Landroid/util/AttributeSet;II)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
+    invoke-static {v0, v1, v3, v4}, Lcom/google/android/material/shape/ShapeAppearanceModel;->builder(Landroid/content/Context;Landroid/util/AttributeSet;II)Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;
 
-    move-result-object p2
+    move-result-object p3
 
-    invoke-virtual {p2}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->build()Lcom/google/android/material/shape/ShapeAppearanceModel;
+    invoke-virtual {p3}, Lcom/google/android/material/shape/ShapeAppearanceModel$Builder;->build()Lcom/google/android/material/shape/ShapeAppearanceModel;
 
-    move-result-object p2
+    move-result-object p3
 
     .line 20
-    new-instance p3, Lcom/google/android/material/button/MaterialButtonHelper;
+    new-instance v0, Lcom/google/android/material/button/MaterialButtonHelper;
 
-    invoke-direct {p3, p0, p2}, Lcom/google/android/material/button/MaterialButtonHelper;-><init>(Lcom/google/android/material/button/MaterialButton;Lcom/google/android/material/shape/ShapeAppearanceModel;)V
+    invoke-direct {v0, p0, p3}, Lcom/google/android/material/button/MaterialButtonHelper;-><init>(Lcom/google/android/material/button/MaterialButton;Lcom/google/android/material/shape/ShapeAppearanceModel;)V
 
-    iput-object p3, p0, Lcom/google/android/material/button/MaterialButton;->materialButtonHelper:Lcom/google/android/material/button/MaterialButtonHelper;
+    iput-object v0, p0, Lcom/google/android/material/button/MaterialButton;->materialButtonHelper:Lcom/google/android/material/button/MaterialButtonHelper;
 
     .line 21
-    invoke-virtual {p3, v0}, Lcom/google/android/material/button/MaterialButtonHelper;->loadFromAttributes(Landroid/content/res/TypedArray;)V
+    invoke-virtual {v0, p2}, Lcom/google/android/material/button/MaterialButtonHelper;->loadFromAttributes(Landroid/content/res/TypedArray;)V
 
     .line 22
-    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 23
     iget p2, p0, Lcom/google/android/material/button/MaterialButton;->iconPadding:I
@@ -572,13 +568,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -598,7 +593,9 @@
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
     :goto_0
@@ -623,13 +620,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -644,13 +640,12 @@
 
     if-ne p0, v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return v0
+    return p0
 .end method
 
 .method private isUsingOriginalBackground()Z
@@ -668,12 +663,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -692,7 +686,7 @@
 
     invoke-static {p0, v0, v1, v1, v1}, Landroidx/core/widget/TextViewCompat;->setCompoundDrawablesRelative(Landroid/widget/TextView;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/material/button/MaterialButton;->isIconEnd()Z
@@ -705,7 +699,7 @@
 
     invoke-static {p0, v1, v1, v0, v1}, Landroidx/core/widget/TextViewCompat;->setCompoundDrawablesRelative(Landroid/widget/TextView;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-direct {p0}, Lcom/google/android/material/button/MaterialButton;->isIconTop()Z
@@ -719,7 +713,6 @@
     invoke-static {p0, v1, v0, v1, v1}, Landroidx/core/widget/TextViewCompat;->setCompoundDrawablesRelative(Landroid/widget/TextView;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -865,7 +858,7 @@
 
     iget-object v0, p0, Lcom/google/android/material/button/MaterialButton;->icon:Landroid/graphics/drawable/Drawable;
 
-    if-eqz v0, :cond_d
+    if-eqz v0, :cond_c
 
     invoke-virtual {p0}, Landroid/widget/TextView;->getLayout()Landroid/text/Layout;
 
@@ -873,7 +866,7 @@
 
     if-nez v0, :cond_0
 
-    goto/16 :goto_4
+    goto/16 :goto_3
 
     :cond_0
     invoke-direct {p0}, Lcom/google/android/material/button/MaterialButton;->isIconStart()Z
@@ -899,7 +892,7 @@
 
     move-result p1
 
-    if-eqz p1, :cond_b
+    if-eqz p1, :cond_c
 
     iput v2, p0, Lcom/google/android/material/button/MaterialButton;->iconLeft:I
 
@@ -959,13 +952,13 @@
 
     iget p2, p0, Lcom/google/android/material/button/MaterialButton;->iconTop:I
 
-    if-eq p2, p1, :cond_b
+    if-eq p2, p1, :cond_c
 
     iput p1, p0, Lcom/google/android/material/button/MaterialButton;->iconTop:I
 
     invoke-direct {p0, v2}, Lcom/google/android/material/button/MaterialButton;->updateIcon(Z)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
     :goto_0
@@ -979,17 +972,17 @@
 
     const/4 v3, 0x1
 
-    if-eq v0, v3, :cond_c
+    if-eq v0, v3, :cond_b
 
     const/4 v4, 0x3
 
-    if-eq v0, v4, :cond_c
+    if-eq v0, v4, :cond_b
 
     if-ne v0, v1, :cond_5
 
     sget-object v1, Landroid/text/Layout$Alignment;->ALIGN_NORMAL:Landroid/text/Layout$Alignment;
 
-    if-eq p2, v1, :cond_c
+    if-eq p2, v1, :cond_b
 
     :cond_5
     const/4 v1, 0x4
@@ -1000,7 +993,7 @@
 
     if-ne p2, v0, :cond_6
 
-    goto :goto_3
+    goto :goto_2
 
     :cond_6
     iget v0, p0, Lcom/google/android/material/button/MaterialButton;->iconSize:I
@@ -1066,24 +1059,22 @@
     :cond_a
     iget p2, p0, Lcom/google/android/material/button/MaterialButton;->iconLeft:I
 
-    if-eq p2, p1, :cond_b
+    if-eq p2, p1, :cond_c
 
     iput p1, p0, Lcom/google/android/material/button/MaterialButton;->iconLeft:I
 
     invoke-direct {p0, v2}, Lcom/google/android/material/button/MaterialButton;->updateIcon(Z)V
 
-    :cond_b
-    :goto_2
     return-void
 
-    :cond_c
-    :goto_3
+    :cond_b
+    :goto_2
     iput v2, p0, Lcom/google/android/material/button/MaterialButton;->iconLeft:I
 
     invoke-direct {p0, v2}, Lcom/google/android/material/button/MaterialButton;->updateIcon(Z)V
 
-    :cond_d
-    :goto_4
+    :cond_c
+    :goto_3
     return-void
 .end method
 
@@ -1193,12 +1184,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1299,12 +1289,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1352,12 +1341,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1378,12 +1366,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1468,12 +1455,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1804,12 +1790,11 @@
 
     invoke-virtual {p0, p1}, Lcom/google/android/material/button/MaterialButtonHelper;->setBackgroundColor(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroid/view/View;->setBackgroundColor(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1844,7 +1829,7 @@
 
     invoke-super {p0, p1}, Landroidx/appcompat/widget/AppCompatButton;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p0}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
@@ -1857,12 +1842,11 @@
 
     invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->setState([I)Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-super {p0, p1}, Landroidx/appcompat/widget/AppCompatButton;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1981,7 +1965,7 @@
 
     if-eqz p1, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     const/4 p1, 0x1
@@ -2019,6 +2003,7 @@
     iput-boolean p1, p0, Lcom/google/android/material/button/MaterialButton;->broadcasting:Z
 
     :cond_3
+    :goto_1
     return-void
 .end method
 
@@ -2562,12 +2547,11 @@
 
     invoke-virtual {p0, p1}, Lcom/google/android/material/button/MaterialButtonHelper;->setSupportBackgroundTintList(Landroid/content/res/ColorStateList;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroidx/appcompat/widget/AppCompatButton;->setSupportBackgroundTintList(Landroid/content/res/ColorStateList;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -2593,12 +2577,11 @@
 
     invoke-virtual {p0, p1}, Lcom/google/android/material/button/MaterialButtonHelper;->setSupportBackgroundTintMode(Landroid/graphics/PorterDuff$Mode;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1}, Landroidx/appcompat/widget/AppCompatButton;->setSupportBackgroundTintMode(Landroid/graphics/PorterDuff$Mode;)V
 
-    :goto_0
     return-void
 .end method
 

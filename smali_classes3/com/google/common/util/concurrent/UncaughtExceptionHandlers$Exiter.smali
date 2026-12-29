@@ -83,16 +83,22 @@
 
     invoke-virtual {v1, v2, p1, p2}, Ljava/util/logging/Logger;->log(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
     :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Error; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    :goto_0
     iget-object p0, p0, Lcom/google/common/util/concurrent/UncaughtExceptionHandlers$Exiter;->runtime:Ljava/lang/Runtime;
 
     invoke-virtual {p0, v0}, Ljava/lang/Runtime;->exit(I)V
 
-    goto :goto_1
+    return-void
 
     :catchall_0
+    move-exception p1
+
+    goto :goto_0
+
+    :catch_0
     move-exception p1
 
     :try_start_1
@@ -104,22 +110,23 @@
 
     invoke-virtual {v1, p2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object p2, Ljava/lang/System;->err:Ljava/io/PrintStream;
+
     invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-virtual {v1, p1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    invoke-virtual {p2, p1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
     :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    goto :goto_0
+    iget-object p0, p0, Lcom/google/common/util/concurrent/UncaughtExceptionHandlers$Exiter;->runtime:Ljava/lang/Runtime;
 
-    :goto_1
+    invoke-virtual {p0, v0}, Ljava/lang/Runtime;->exit(I)V
+
     return-void
 
-    :catchall_1
-    move-exception p1
-
+    :goto_0
     iget-object p0, p0, Lcom/google/common/util/concurrent/UncaughtExceptionHandlers$Exiter;->runtime:Ljava/lang/Runtime;
 
     invoke-virtual {p0, v0}, Ljava/lang/Runtime;->exit(I)V

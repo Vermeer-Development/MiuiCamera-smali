@@ -208,93 +208,85 @@
 
     sput-object v9, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->NFC:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 
-    new-instance v10, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+    move-object v8, v9
 
-    const/16 v8, 0x9
+    new-instance v9, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+
+    const/16 v10, 0x9
 
     const/16 v11, 0x80
 
     const-string v12, "IDB"
 
-    invoke-direct {v10, v12, v8, v11}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v9, v12, v10, v11}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;-><init>(Ljava/lang/String;II)V
 
-    sput-object v10, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->IDB:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+    sput-object v9, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->IDB:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 
-    new-instance v11, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+    new-instance v10, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 
-    const/16 v8, 0xa
+    const/16 v11, 0xa
 
     const/16 v12, 0x100
 
     const-string v13, "WLAN_P2P"
 
-    invoke-direct {v11, v13, v8, v12}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v10, v13, v11, v12}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;-><init>(Ljava/lang/String;II)V
 
-    sput-object v11, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->WLAN_P2P:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+    sput-object v10, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->WLAN_P2P:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 
-    new-instance v12, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+    new-instance v11, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 
-    const/16 v8, 0xb
+    const/16 v12, 0xb
 
     const/16 v13, 0x200
 
     const-string v14, "WLAN_SOFTAP"
 
-    invoke-direct {v12, v14, v8, v13}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v11, v14, v12, v13}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;-><init>(Ljava/lang/String;II)V
 
-    sput-object v12, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->WLAN_SOFTAP:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+    sput-object v11, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->WLAN_SOFTAP:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 
-    new-instance v13, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+    new-instance v12, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 
-    const/16 v8, 0xc
+    const/16 v13, 0xc
 
     const/16 v14, 0x400
 
     const-string v15, "WLAN_GC_SOFTAP"
 
-    invoke-direct {v13, v15, v8, v14}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v12, v15, v13, v14}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;-><init>(Ljava/lang/String;II)V
 
-    sput-object v13, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->WLAN_GC_SOFTAP:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+    sput-object v12, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->WLAN_GC_SOFTAP:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 
-    new-instance v14, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+    new-instance v13, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 
-    const-string v8, "UNKNOWN"
+    const-string v14, "UNKNOWN"
 
     const/16 v15, 0xd
 
-    move-object/from16 v16, v13
+    move-object/from16 v16, v0
 
-    const/4 v13, -0x1
+    const/4 v0, -0x1
 
-    invoke-direct {v14, v8, v15, v13}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v13, v14, v15, v0}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;-><init>(Ljava/lang/String;II)V
 
-    sput-object v14, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->UNKNOWN:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+    sput-object v13, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->UNKNOWN:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 
-    new-instance v15, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+    new-instance v14, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 
-    const-string v8, "UNRECOGNIZED"
+    const-string v15, "UNRECOGNIZED"
 
-    move-object/from16 v17, v14
+    move-object/from16 v17, v1
 
-    const/16 v14, 0xe
+    const/16 v1, 0xe
 
-    invoke-direct {v15, v8, v14, v13}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;-><init>(Ljava/lang/String;II)V
+    invoke-direct {v14, v15, v1, v0}, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;-><init>(Ljava/lang/String;II)V
 
-    sput-object v15, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->UNRECOGNIZED:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
+    sput-object v14, Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;->UNRECOGNIZED:Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 
-    move-object v8, v9
+    move-object/from16 v0, v16
 
-    move-object v9, v10
-
-    move-object v10, v11
-
-    move-object v11, v12
-
-    move-object/from16 v12, v16
-
-    move-object/from16 v13, v17
-
-    move-object v14, v15
+    move-object/from16 v1, v17
 
     filled-new-array/range {v0 .. v14}, [Lcom/xiaomi/idm/api/proto/IDMServiceProto$ConnParam$ConnType;
 

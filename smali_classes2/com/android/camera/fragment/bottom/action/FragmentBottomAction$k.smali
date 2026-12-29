@@ -34,9 +34,9 @@
 .method public final onAnimationEnd(Landroid/animation/Animator;)V
     .locals 6
 
-    iget-object p1, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$k;->a:Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
+    iget-object v5, p0, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction$k;->a:Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;
 
-    iget-object v0, p1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->f:LV1/M;
+    iget-object v0, v5, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->f:LX1/J;
 
     const/4 v2, 0x1
 
@@ -46,15 +46,13 @@
 
     const/4 v4, 0x0
 
-    move-object v5, p1
+    invoke-virtual/range {v0 .. v5}, LX1/J;->b(Ljava/util/List;ZIZLandroid/view/View$OnClickListener;)V
 
-    invoke-virtual/range {v0 .. v5}, LV1/M;->b(Ljava/util/List;ZIZLandroid/view/View$OnClickListener;)V
+    iget-object p1, v5, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->t:Landroid/animation/ValueAnimator;
 
-    iget-object v0, p1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->t:Landroid/animation/ValueAnimator;
+    invoke-virtual {p1, p0}, Landroid/animation/ValueAnimator;->removeListener(Landroid/animation/Animator$AnimatorListener;)V
 
-    invoke-virtual {v0, p0}, Landroid/animation/ValueAnimator;->removeListener(Landroid/animation/Animator$AnimatorListener;)V
-
-    iget-object v0, p1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->k0:LV1/M;
+    iget-object v0, v5, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->j0:LX1/J;
 
     if-eqz v0, :cond_0
 
@@ -66,19 +64,17 @@
 
     const/4 v4, 0x0
 
-    move-object v5, p1
+    invoke-virtual/range {v0 .. v5}, LX1/J;->b(Ljava/util/List;ZIZLandroid/view/View$OnClickListener;)V
 
-    invoke-virtual/range {v0 .. v5}, LV1/M;->b(Ljava/util/List;ZIZLandroid/view/View$OnClickListener;)V
-
-    iget-object p0, p1, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->k0:LV1/M;
+    iget-object p0, v5, Lcom/android/camera/fragment/bottom/action/FragmentBottomAction;->j0:LX1/J;
 
     const/16 p1, 0xc7
 
-    iput p1, p0, LV1/M;->e:I
+    iput p1, p0, LX1/J;->e:I
 
-    iget-object p0, p0, LV1/M;->b:Lcom/airbnb/lottie/LottieAnimationView;
+    iget-object p0, p0, LX1/J;->b:Lcom/airbnb/lottie/LottieAnimationView;
 
-    const p1, 0x7f08089f
+    const p1, 0x7f0808a3
 
     invoke-virtual {p0, p1}, Lcom/airbnb/lottie/LottieAnimationView;->setImageResource(I)V
 

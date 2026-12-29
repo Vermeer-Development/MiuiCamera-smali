@@ -47,9 +47,6 @@
             "+TInputT;>;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 
@@ -105,26 +102,10 @@
     return-void
 .end method
 
-.method public static synthetic access$002(Lcom/google/common/util/concurrent/AggregateFuture;Lcom/google/common/collect/ImmutableCollection;)Lcom/google/common/collect/ImmutableCollection;
+.method public static synthetic a(Lcom/google/common/util/concurrent/AggregateFuture;Lcom/google/common/collect/ImmutableCollection;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/google/common/util/concurrent/AggregateFuture;->futures:Lcom/google/common/collect/ImmutableCollection;
-
-    return-object p1
-.end method
-
-.method public static synthetic access$100(Lcom/google/common/util/concurrent/AggregateFuture;ILjava/util/concurrent/Future;)V
-    .locals 0
-
-    invoke-direct {p0, p1, p2}, Lcom/google/common/util/concurrent/AggregateFuture;->collectValueFromNonCancelledFuture(ILjava/util/concurrent/Future;)V
-
-    return-void
-.end method
-
-.method public static synthetic access$200(Lcom/google/common/util/concurrent/AggregateFuture;Lcom/google/common/collect/ImmutableCollection;)V
-    .locals 0
-
-    invoke-direct {p0, p1}, Lcom/google/common/util/concurrent/AggregateFuture;->decrementCountAndMaybeComplete(Lcom/google/common/collect/ImmutableCollection;)V
+    invoke-direct {p0, p1}, Lcom/google/common/util/concurrent/AggregateFuture;->lambda$init$1(Lcom/google/common/collect/ImmutableCollection;)V
 
     return-void
 .end method
@@ -168,6 +149,14 @@
     return p0
 .end method
 
+.method public static synthetic b(Lcom/google/common/util/concurrent/AggregateFuture;Lcom/google/common/util/concurrent/ListenableFuture;I)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, Lcom/google/common/util/concurrent/AggregateFuture;->lambda$init$0(Lcom/google/common/util/concurrent/ListenableFuture;I)V
+
+    return-void
+.end method
+
 .method private collectValueFromNonCancelledFuture(ILjava/util/concurrent/Future;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
@@ -185,17 +174,18 @@
 
     invoke-virtual {p0, p1, p2}, Lcom/google/common/util/concurrent/AggregateFuture;->collectOneValue(ILjava/lang/Object;)V
     :try_end_0
-    .catch Ljava/util/concurrent/ExecutionException; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .catch Ljava/util/concurrent/ExecutionException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Error; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_2
+    return-void
 
-    :catchall_0
+    :catch_0
     move-exception p1
 
     goto :goto_0
 
-    :catch_0
+    :catch_1
     move-exception p1
 
     goto :goto_1
@@ -218,10 +208,6 @@
 
 .method private decrementCountAndMaybeComplete(Lcom/google/common/collect/ImmutableCollection;)V
     .locals 3
-    .param p1    # Lcom/google/common/collect/ImmutableCollection;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -298,6 +284,55 @@
     return-void
 .end method
 
+.method private synthetic lambda$init$0(Lcom/google/common/util/concurrent/ListenableFuture;I)V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    :try_start_0
+    invoke-interface {p1}, Ljava/util/concurrent/Future;->isCancelled()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    iput-object v0, p0, Lcom/google/common/util/concurrent/AggregateFuture;->futures:Lcom/google/common/collect/ImmutableCollection;
+
+    const/4 p1, 0x0
+
+    invoke-virtual {p0, p1}, Lcom/google/common/util/concurrent/AbstractFuture$TrustedFuture;->cancel(Z)Z
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    goto :goto_1
+
+    :cond_0
+    invoke-direct {p0, p2, p1}, Lcom/google/common/util/concurrent/AggregateFuture;->collectValueFromNonCancelledFuture(ILjava/util/concurrent/Future;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :goto_0
+    invoke-direct {p0, v0}, Lcom/google/common/util/concurrent/AggregateFuture;->decrementCountAndMaybeComplete(Lcom/google/common/collect/ImmutableCollection;)V
+
+    return-void
+
+    :goto_1
+    invoke-direct {p0, v0}, Lcom/google/common/util/concurrent/AggregateFuture;->decrementCountAndMaybeComplete(Lcom/google/common/collect/ImmutableCollection;)V
+
+    throw p1
+.end method
+
+.method private synthetic lambda$init$1(Lcom/google/common/collect/ImmutableCollection;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/google/common/util/concurrent/AggregateFuture;->decrementCountAndMaybeComplete(Lcom/google/common/collect/ImmutableCollection;)V
+
+    return-void
+.end method
+
 .method private static log(Ljava/lang/Throwable;)V
     .locals 3
 
@@ -324,10 +359,6 @@
 
 .method private processCompleted(Lcom/google/common/collect/ImmutableCollection;)V
     .locals 3
-    .param p1    # Lcom/google/common/collect/ImmutableCollection;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -537,9 +568,9 @@
 
     add-int/lit8 v3, v1, 0x1
 
-    new-instance v4, Lcom/google/common/util/concurrent/AggregateFuture$1;
+    new-instance v4, Lcom/google/common/util/concurrent/k;
 
-    invoke-direct {v4, p0, v2, v1}, Lcom/google/common/util/concurrent/AggregateFuture$1;-><init>(Lcom/google/common/util/concurrent/AggregateFuture;Lcom/google/common/util/concurrent/ListenableFuture;I)V
+    invoke-direct {v4, p0, v2, v1}, Lcom/google/common/util/concurrent/k;-><init>(Lcom/google/common/util/concurrent/AggregateFuture;Lcom/google/common/util/concurrent/ListenableFuture;I)V
 
     invoke-static {}, Lcom/google/common/util/concurrent/MoreExecutors;->directExecutor()Ljava/util/concurrent/Executor;
 
@@ -564,9 +595,9 @@
     const/4 v0, 0x0
 
     :goto_1
-    new-instance v1, Lcom/google/common/util/concurrent/AggregateFuture$2;
+    new-instance v1, Lcom/google/common/util/concurrent/l;
 
-    invoke-direct {v1, p0, v0}, Lcom/google/common/util/concurrent/AggregateFuture$2;-><init>(Lcom/google/common/util/concurrent/AggregateFuture;Lcom/google/common/collect/ImmutableCollection;)V
+    invoke-direct {v1, p0, v0}, Lcom/google/common/util/concurrent/l;-><init>(Lcom/google/common/util/concurrent/AggregateFuture;Lcom/google/common/collect/ImmutableCollection;)V
 
     iget-object p0, p0, Lcom/google/common/util/concurrent/AggregateFuture;->futures:Lcom/google/common/collect/ImmutableCollection;
 
@@ -601,26 +632,20 @@
 
 .method public final pendingToString()Ljava/lang/String;
     .locals 2
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 
     iget-object v0, p0, Lcom/google/common/util/concurrent/AggregateFuture;->futures:Lcom/google/common/collect/ImmutableCollection;
 
     if-eqz v0, :cond_0
 
-    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Ljava/lang/String;->length()I
-
-    move-result v0
-
-    add-int/lit8 v0, v0, 0x8
+    new-instance p0, Ljava/lang/StringBuilder;
 
     const-string v1, "futures="
 
-    invoke-static {v0, v1, p0}, LB3/d;->a(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-direct {p0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

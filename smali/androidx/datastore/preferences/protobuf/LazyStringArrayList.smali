@@ -159,9 +159,7 @@
     invoke-direct {p0, p1}, Landroidx/datastore/preferences/protobuf/AbstractProtobufList;-><init>(Z)V
 
     .line 3
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     iput-object p1, p0, Landroidx/datastore/preferences/protobuf/LazyStringArrayList;->list:Ljava/util/List;
 

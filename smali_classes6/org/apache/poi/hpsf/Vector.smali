@@ -138,7 +138,7 @@
 
     const-string p1, "Vector is too long -- "
 
-    invoke-static {v0, v1, p1}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, p1}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

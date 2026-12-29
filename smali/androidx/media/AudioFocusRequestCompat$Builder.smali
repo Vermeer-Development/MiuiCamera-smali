@@ -145,7 +145,7 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v0, Landroidx/media/AudioFocusRequestCompat;
+    new-instance v1, Landroidx/media/AudioFocusRequestCompat;
 
     iget v2, p0, Landroidx/media/AudioFocusRequestCompat$Builder;->mFocusGain:I
 
@@ -157,11 +157,9 @@
 
     iget-boolean v6, p0, Landroidx/media/AudioFocusRequestCompat$Builder;->mPauseOnDuck:Z
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v6}, Landroidx/media/AudioFocusRequestCompat;-><init>(ILandroid/media/AudioManager$OnAudioFocusChangeListener;Landroid/os/Handler;Landroidx/media/AudioAttributesCompat;Z)V
 
-    return-object v0
+    return-object v1
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -218,7 +216,7 @@
 
     const-string v0, "Illegal audio focus gain type "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 

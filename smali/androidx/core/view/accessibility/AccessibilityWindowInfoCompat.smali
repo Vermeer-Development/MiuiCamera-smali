@@ -57,7 +57,7 @@
 
     iput-object v0, p0, Landroidx/core/view/accessibility/AccessibilityWindowInfoCompat;->mInfo:Ljava/lang/Object;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 v0, 0x0
@@ -65,7 +65,6 @@
     .line 4
     iput-object v0, p0, Landroidx/core/view/accessibility/AccessibilityWindowInfoCompat;->mInfo:Ljava/lang/Object;
 
-    :goto_0
     return-void
 .end method
 
@@ -111,7 +110,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     .line 2
     :cond_0
@@ -129,7 +128,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -230,13 +228,10 @@
 
     if-nez p0, :cond_3
 
-    goto :goto_0
+    return v0
 
     :cond_3
-    move v0, v1
-
-    :goto_0
-    return v0
+    return v1
 
     :cond_4
     iget-object p1, p1, Landroidx/core/view/accessibility/AccessibilityWindowInfoCompat;->mInfo:Ljava/lang/Object;
@@ -443,7 +438,7 @@
 
     invoke-static {p0, p1}, Landroidx/core/view/accessibility/AccessibilityWindowInfoCompat$Api33Impl;->getRegionInScreen(Landroid/view/accessibility/AccessibilityWindowInfo;Landroid/graphics/Region;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Landroid/graphics/Rect;
@@ -458,7 +453,6 @@
 
     invoke-virtual {p1, v0}, Landroid/graphics/Region;->set(Landroid/graphics/Rect;)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -579,14 +573,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 

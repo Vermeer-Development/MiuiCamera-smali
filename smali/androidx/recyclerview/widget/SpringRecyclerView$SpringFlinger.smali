@@ -66,14 +66,19 @@
 
     move-result v1
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
-    if-eqz v1, :cond_1
+    if-eqz v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    invoke-virtual {p0, v0, v1}, Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;->springBack(II)V
+    return-void
 
     :cond_1
+    :goto_0
+    invoke-virtual {p0, v0, v1}, Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;->springBack(II)V
+
     return-void
 .end method
 
@@ -115,7 +120,7 @@
     :cond_0
     invoke-virtual {p0, p1, p2, v0, v1}, Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;->overFling(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     iget-object v0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
@@ -141,7 +146,6 @@
     :cond_2
     invoke-super {p0, p1, p2}, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->fling(II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -162,9 +166,9 @@
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->resetFlingPosition()V
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->mOverScroller:Lyi/d;
+    iget-object v0, p0, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->mOverScroller:LCi/d;
 
-    neg-int v4, p1
+    neg-int v3, p1
 
     iget-object p0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
@@ -172,20 +176,20 @@
 
     move-result v6
 
-    iget-object v1, v0, Lyi/d;->b:Lyi/b;
+    iget-object v1, v0, LCi/d;->b:LCi/b;
 
-    iget p0, v1, Lyi/d$a;->h:I
+    iget p0, v1, LCi/d$a;->h:I
 
     if-nez p0, :cond_1
 
-    iget-object p0, v1, Lyi/b;->r:Lyi/b$b;
+    iget-object p0, v1, LCi/b;->r:LCi/b$b;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {v1}, Lyi/b;->h()V
+    invoke-virtual {v1}, LCi/b;->h()V
 
     :cond_0
-    iget-wide p0, v1, Lyi/d$a;->d:D
+    iget-wide p0, v1, LCi/d$a;->d:D
 
     double-to-float p0, p0
 
@@ -193,9 +197,9 @@
 
     const/4 v2, 0x0
 
-    move v3, v4
+    move v4, v3
 
-    invoke-virtual/range {v1 .. v6}, Lyi/b;->j(IIIII)V
+    invoke-virtual/range {v1 .. v6}, LCi/b;->j(IIIII)V
 
     :cond_1
     return-void
@@ -218,9 +222,9 @@
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->resetFlingPosition()V
 
-    iget-object v0, p0, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->mOverScroller:Lyi/d;
+    iget-object v0, p0, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->mOverScroller:LCi/d;
 
-    neg-int v4, p1
+    neg-int v3, p1
 
     iget-object p0, p0, Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
@@ -228,20 +232,20 @@
 
     move-result v6
 
-    iget-object v1, v0, Lyi/d;->c:Lyi/b;
+    iget-object v1, v0, LCi/d;->c:LCi/b;
 
-    iget p0, v1, Lyi/d$a;->h:I
+    iget p0, v1, LCi/d$a;->h:I
 
     if-nez p0, :cond_1
 
-    iget-object p0, v1, Lyi/b;->r:Lyi/b$b;
+    iget-object p0, v1, LCi/b;->r:LCi/b$b;
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {v1}, Lyi/b;->h()V
+    invoke-virtual {v1}, LCi/b;->h()V
 
     :cond_0
-    iget-wide p0, v1, Lyi/d$a;->d:D
+    iget-wide p0, v1, LCi/d$a;->d:D
 
     double-to-float p0, p0
 
@@ -249,9 +253,9 @@
 
     const/4 v2, 0x0
 
-    move v3, v4
+    move v4, v3
 
-    invoke-virtual/range {v1 .. v6}, Lyi/b;->j(IIIII)V
+    invoke-virtual/range {v1 .. v6}, LCi/b;->j(IIIII)V
 
     :cond_1
     return-void
@@ -299,7 +303,7 @@
 
     invoke-virtual {v3, v4}, Landroidx/recyclerview/widget/SpringRecyclerView;->setScrollState(I)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->resetFlingPosition()V
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->resetFlingPosition()V
 
     invoke-static/range {p1 .. p1}, Ljava/lang/Integer;->signum(I)I
 
@@ -374,7 +378,7 @@
     goto :goto_2
 
     :goto_3
-    iget-object v6, v0, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->mOverScroller:Lyi/d;
+    iget-object v6, v0, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->mOverScroller:LCi/d;
 
     iget-object v1, v0, Landroidx/recyclerview/widget/SpringRecyclerView$SpringFlinger;->this$0:Landroidx/recyclerview/widget/SpringRecyclerView;
 
@@ -396,9 +400,9 @@
 
     move/from16 v10, p2
 
-    invoke-virtual/range {v6 .. v16}, Lyi/d;->b(IIIIIIIIII)V
+    invoke-virtual/range {v6 .. v16}, LCi/d;->b(IIIIIIIIII)V
 
-    invoke-virtual/range {p0 .. p0}, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->postOnAnimation()V
+    invoke-virtual {v0}, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->postOnAnimation()V
 
     return-void
 .end method
@@ -430,21 +434,21 @@
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->resetFlingPosition()V
 
-    iget-object v2, p0, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->mOverScroller:Lyi/d;
+    iget-object v2, p0, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->mOverScroller:LCi/d;
 
-    neg-int v6, p1
+    neg-int v5, p1
 
-    neg-int v8, p2
+    neg-int v7, p2
 
     const/4 v3, 0x0
 
     const/4 v4, 0x0
 
-    move v5, v6
+    move v6, v5
 
-    move v7, v8
+    move v8, v7
 
-    invoke-virtual/range {v2 .. v8}, Lyi/d;->d(IIIIII)Z
+    invoke-virtual/range {v2 .. v8}, LCi/d;->d(IIIIII)Z
 
     invoke-virtual {p0}, Landroidx/recyclerview/widget/RemixRecyclerView$ViewFlinger;->postOnAnimation()V
 

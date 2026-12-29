@@ -39,7 +39,7 @@
 
     invoke-static {p0, v0, v2, v3, v1}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
 
-    move-object p0, v2
+    return-object v2
 
     :cond_0
     return-object p0

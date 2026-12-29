@@ -7,20 +7,24 @@
 
 
 # instance fields
-.field public final synthetic a:Lb0/B0;
+.field public final synthetic a:Ljava/lang/String;
 
-.field public final synthetic b:I
+.field public final synthetic b:Ljava/lang/String;
+
+.field public final synthetic c:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lb0/B0;I)V
+.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;Z)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/android/camera/features/mode/capture/l;->a:Lb0/B0;
+    iput-object p1, p0, Lcom/android/camera/features/mode/capture/l;->a:Ljava/lang/String;
 
-    iput p2, p0, Lcom/android/camera/features/mode/capture/l;->b:I
+    iput-object p2, p0, Lcom/android/camera/features/mode/capture/l;->b:Ljava/lang/String;
+
+    iput-boolean p3, p0, Lcom/android/camera/features/mode/capture/l;->c:Z
 
     return-void
 .end method
@@ -30,15 +34,15 @@
 .method public final accept(Ljava/lang/Object;)V
     .locals 2
 
-    check-cast p1, LV3/v0;
+    check-cast p1, LX3/B;
 
-    iget-object v0, p0, Lcom/android/camera/features/mode/capture/l;->a:Lb0/B0;
+    iget-object v0, p0, Lcom/android/camera/features/mode/capture/l;->a:Ljava/lang/String;
 
-    iget p0, p0, Lcom/android/camera/features/mode/capture/l;->b:I
+    iget-object v1, p0, Lcom/android/camera/features/mode/capture/l;->b:Ljava/lang/String;
 
-    const/4 v1, 0x0
+    iget-boolean p0, p0, Lcom/android/camera/features/mode/capture/l;->c:Z
 
-    invoke-interface {p1, v0, p0, v1}, LV3/v0;->uc(Lb0/B0;IZ)V
+    invoke-interface {p1, v0, v1, p0}, LX3/B;->i9(Ljava/lang/String;Ljava/lang/String;Z)V
 
     return-void
 .end method

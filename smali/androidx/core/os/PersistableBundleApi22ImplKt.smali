@@ -23,7 +23,7 @@
         "key",
         "",
         "value",
-        "Lkf/A;",
+        "Lnf/x;",
         "putBoolean",
         "(Landroid/os/PersistableBundle;Ljava/lang/String;Z)V",
         "",

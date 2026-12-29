@@ -32,7 +32,7 @@
         "sql",
         "",
         "bindArgs",
-        "Lkf/A;",
+        "Lnf/x;",
         "execPerConnectionSQL",
         "(Landroid/database/sqlite/SQLiteDatabase;Ljava/lang/String;[Ljava/lang/Object;)V",
         "sqlite-framework_release"

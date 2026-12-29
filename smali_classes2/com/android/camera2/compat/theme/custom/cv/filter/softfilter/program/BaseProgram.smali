@@ -157,18 +157,18 @@
     return-void
 .end method
 
-.method public drawTexture(LQ0/b;ZLp6/g;II)V
+.method public drawTexture(LS0/b;ZLr6/g;II)V
     .locals 9
 
     if-eqz p2, :cond_0
 
     move-object v0, p1
 
-    check-cast v0, LQ0/c;
+    check-cast v0, LS0/c;
 
-    iget-object v0, v0, LQ0/c;->c:Lp6/b;
+    iget-object v0, v0, LS0/c;->c:Lr6/b;
 
-    invoke-virtual {v0}, Lp6/b;->d()I
+    invoke-virtual {v0}, Lr6/b;->d()I
 
     move-result v0
 
@@ -177,9 +177,9 @@
     :cond_0
     move-object v0, p1
 
-    check-cast v0, LQ0/g;
+    check-cast v0, LS0/g;
 
-    iget-object v0, v0, LQ0/g;->b:Landroid/graphics/Rect;
+    iget-object v0, v0, LS0/g;->b:Landroid/graphics/Rect;
 
     invoke-virtual {v0}, Landroid/graphics/Rect;->width()I
 
@@ -188,31 +188,31 @@
     :goto_0
     if-eqz p2, :cond_1
 
-    check-cast p1, LQ0/c;
+    check-cast p1, LS0/c;
 
-    iget-object p1, p1, LQ0/c;->c:Lp6/b;
+    iget-object p1, p1, LS0/c;->c:Lr6/b;
 
-    invoke-virtual {p1}, Lp6/b;->a()I
+    invoke-virtual {p1}, Lr6/b;->a()I
 
     move-result p1
 
     goto :goto_1
 
     :cond_1
-    check-cast p1, LQ0/g;
+    check-cast p1, LS0/g;
 
-    iget-object p1, p1, LQ0/g;->b:Landroid/graphics/Rect;
+    iget-object p1, p1, LS0/g;->b:Landroid/graphics/Rect;
 
     invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
 
     move-result p1
 
     :goto_1
-    check-cast p3, Lp6/a;
+    check-cast p3, Lr6/a;
 
-    iget-object p2, p3, Lp6/a;->c:LP0/f;
+    iget-object p2, p3, Lr6/a;->c:LR0/g;
 
-    invoke-virtual {p2}, LP0/f;->b()V
+    invoke-virtual {p2}, LR0/g;->b()V
 
     iget p2, p0, Lcom/android/camera2/compat/theme/custom/cv/filter/softfilter/program/BaseProgram;->mProgram:I
 
@@ -230,13 +230,13 @@
 
     invoke-static {p0, p0, p4, p5}, Landroid/opengl/GLES20;->glViewport(IIII)V
 
-    int-to-float p0, v0
+    int-to-float v4, v0
 
-    int-to-float p1, p1
+    int-to-float v6, p1
 
-    iget-object p2, p3, Lp6/a;->c:LP0/f;
+    iget-object p0, p3, Lr6/a;->c:LR0/g;
 
-    iget-object v1, p2, LP0/f;->d:[F
+    iget-object v1, p0, LR0/g;->d:[F
 
     const/high16 v7, -0x40800000    # -1.0f
 
@@ -248,13 +248,9 @@
 
     const/4 v5, 0x0
 
-    move v4, p0
-
-    move v6, p1
-
     invoke-static/range {v1 .. v8}, Landroid/opengl/Matrix;->orthoM([FIFFFFFF)V
 
-    invoke-virtual {p2, p0, p1}, LP0/f;->f(FF)V
+    invoke-virtual {p0, v4, v6}, LR0/g;->f(FF)V
 
     return-void
 
@@ -333,13 +329,13 @@
 
     invoke-static/range {v4 .. v12}, Landroid/opengl/GLES20;->glTexImage2D(IIIIIIIILjava/nio/Buffer;)V
 
-    const-string v1, "glTexture textureSize="
+    const-string p1, "glTexture textureSize="
 
-    const-string/jumbo v2, "x"
+    const-string/jumbo p2, "x"
 
-    const-string v3, " id="
+    const-string v1, " id="
 
-    invoke-static {p1, p2, v1, v2, v3}, LA/N;->f(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v7, v8, p1, p2, v1}, LIg/v0;->n(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -375,9 +371,9 @@
 
     if-nez v0, :cond_0
 
-    sget-object v0, LUe/i;->b:[F
+    sget-object v0, LWe/i;->b:[F
 
-    invoke-static {v0}, LUe/i;->b([F)Ljava/nio/FloatBuffer;
+    invoke-static {v0}, LWe/i;->b([F)Ljava/nio/FloatBuffer;
 
     move-result-object v0
 
@@ -388,9 +384,9 @@
 
     if-nez v0, :cond_1
 
-    sget-object v0, LUe/i;->d:[F
+    sget-object v0, LWe/i;->d:[F
 
-    invoke-static {v0}, LUe/i;->b([F)Ljava/nio/FloatBuffer;
+    invoke-static {v0}, LWe/i;->b([F)Ljava/nio/FloatBuffer;
 
     move-result-object v0
 

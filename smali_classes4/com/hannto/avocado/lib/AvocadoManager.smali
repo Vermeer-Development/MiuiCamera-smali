@@ -63,37 +63,37 @@
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance v3, Lc2/f;
+    new-instance v3, LGe/g;
 
-    invoke-direct {v3, p3}, Lc2/f;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v3, p3}, LGe/g;-><init>(Ljava/lang/Object;)V
 
-    invoke-static {}, Lf/g;->a()Lf/g;
+    invoke-static {}, Lh/h;->a()Lh/h;
 
     move-result-object p0
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance p0, Lf/b;
+    new-instance v0, Lh/b;
 
-    new-instance v4, LLe/a;
+    new-instance v4, LI1/l;
 
-    invoke-direct {v4, v3}, LLe/a;-><init>(Lc2/f;)V
+    const/4 p0, 0x2
 
-    new-instance v5, Lf/f;
+    invoke-direct {v4, v3, p0}, LI1/l;-><init>(Ljava/lang/Object;I)V
 
-    invoke-direct {v5, v3}, Lf/f;-><init>(Lc2/f;)V
+    new-instance v5, Lh/g;
 
-    move-object v0, p0
+    invoke-direct {v5, v3}, Lh/g;-><init>(LGe/g;)V
 
     move-object v1, p1
 
     move v2, p2
 
-    invoke-direct/range {v0 .. v5}, Lf/b;-><init>(Ljava/lang/String;ILc2/f;LLe/a;Lf/f;)V
+    invoke-direct/range {v0 .. v5}, Lh/b;-><init>(Ljava/lang/String;ILGe/g;LI1/l;Lh/g;)V
 
-    sget-object p1, Lf/g;->a:Lw7/d;
+    sget-object p0, Lh/h;->a:Ly7/d;
 
-    invoke-virtual {p1, p0}, Lw7/d;->a(Lw7/c;)V
+    invoke-virtual {p0, v0}, Ly7/d;->a(Ly7/c;)V
 
     return-void
 .end method
@@ -117,7 +117,7 @@
 
     const-string p0, "path = "
 
-    invoke-static {p0, p2}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -125,13 +125,13 @@
 
     new-array v1, p4, [Ljava/lang/Object;
 
-    invoke-static {p0, v1}, LX8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p0, v1}, LZ8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
 
     new-instance p0, Lcom/hannto/avocado/lib/wlan/PrintJobBean;
 
     invoke-direct {p0}, Lcom/hannto/avocado/lib/wlan/PrintJobBean;-><init>()V
 
-    invoke-static {p2}, Lf/h;->a(Ljava/lang/String;)[B
+    invoke-static {p2}, Lh/i;->a(Ljava/lang/String;)[B
 
     move-result-object v1
 
@@ -203,7 +203,7 @@
 
     invoke-virtual {p1, p2}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->setMethod(Ljava/lang/String;)V
 
-    invoke-static {}, LA8/b;->a()I
+    invoke-static {}, Llc/c;->a()I
 
     move-result p2
 
@@ -221,7 +221,7 @@
 
     new-array p2, p4, [Ljava/lang/Object;
 
-    invoke-static {p0, p2}, LX8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p0, p2}, LZ8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Ljava/lang/String;->getBytes()[B
 
@@ -229,9 +229,7 @@
 
     invoke-virtual {p1}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->getId()I
 
-    move-result p1
-
-    invoke-static {p0, p1, v0}, LSg/I;->a([BILcom/hannto/avocado/lib/RequestListener;)V
+    invoke-static {p0, v0}, Llj/b;->a([BLcom/hannto/avocado/lib/RequestListener;)V
 
     return-void
 .end method
@@ -262,7 +260,7 @@
 
     invoke-virtual {p1, p0}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->setParams(Ljava/lang/Object;)V
 
-    invoke-static {}, LA8/b;->a()I
+    invoke-static {}, Llc/c;->a()I
 
     move-result p0
 
@@ -282,9 +280,7 @@
 
     invoke-virtual {p1}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->getId()I
 
-    move-result p1
-
-    invoke-static {p0, p1, p2}, LSg/I;->a([BILcom/hannto/avocado/lib/RequestListener;)V
+    invoke-static {p0, p2}, Llj/b;->a([BLcom/hannto/avocado/lib/RequestListener;)V
 
     return-void
 .end method
@@ -304,7 +300,7 @@
     if-ne p0, p2, :cond_6
 
     :cond_0
-    sget-object p0, Lf/d;->g:Lf/d;
+    sget-object p0, Lh/d;->g:Lh/d;
 
     const-string v0, "usb"
 
@@ -314,7 +310,7 @@
 
     check-cast v0, Landroid/hardware/usb/UsbManager;
 
-    iput-object v0, p0, Lf/d;->a:Landroid/hardware/usb/UsbManager;
+    iput-object v0, p0, Lh/d;->a:Landroid/hardware/usb/UsbManager;
 
     invoke-virtual {v0}, Landroid/hardware/usb/UsbManager;->getDeviceList()Ljava/util/HashMap;
 
@@ -332,7 +328,7 @@
 
     invoke-interface {p3, v2, p0}, Lcom/hannto/avocado/lib/ConnectUsbDeviceCallback;->onConnect(ZLjava/lang/String;)V
 
-    goto/16 :goto_4
+    return-void
 
     :cond_1
     invoke-virtual {v0}, Ljava/util/HashMap;->values()Ljava/util/Collection;
@@ -384,7 +380,7 @@
 
     new-array v4, v2, [Ljava/lang/Object;
 
-    invoke-static {v3, v4}, LX8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v3, v4}, LZ8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {v1}, Landroid/hardware/usb/UsbDevice;->getProductId()I
 
@@ -400,9 +396,9 @@
 
     if-ne v3, v4, :cond_5
 
-    iput-object v1, p0, Lf/d;->b:Landroid/hardware/usb/UsbDevice;
+    iput-object v1, p0, Lh/d;->b:Landroid/hardware/usb/UsbDevice;
 
-    iget-object v3, p0, Lf/d;->a:Landroid/hardware/usb/UsbManager;
+    iget-object v3, p0, Lh/d;->a:Landroid/hardware/usb/UsbManager;
 
     invoke-virtual {v3, v1}, Landroid/hardware/usb/UsbManager;->hasPermission(Landroid/hardware/usb/UsbDevice;)Z
 
@@ -410,15 +406,15 @@
 
     if-nez v1, :cond_4
 
-    iget-object v1, p0, Lf/d;->b:Landroid/hardware/usb/UsbDevice;
+    iget-object v1, p0, Lh/d;->b:Landroid/hardware/usb/UsbDevice;
 
-    iget-object v3, p0, Lf/d;->a:Landroid/hardware/usb/UsbManager;
+    iget-object v3, p0, Lh/d;->a:Landroid/hardware/usb/UsbManager;
 
-    new-instance v4, Lf/c;
+    new-instance v4, Lh/c;
 
-    invoke-direct {v4, v1, p3}, Lf/c;-><init>(Landroid/hardware/usb/UsbDevice;Lcom/hannto/avocado/lib/ConnectUsbDeviceCallback;)V
+    invoke-direct {v4, v1, p3}, Lh/c;-><init>(Landroid/hardware/usb/UsbDevice;Lcom/hannto/avocado/lib/ConnectUsbDeviceCallback;)V
 
-    iput-object v4, p0, Lf/d;->f:Lf/c;
+    iput-object v4, p0, Lh/d;->f:Lh/c;
 
     new-instance v4, Landroid/content/IntentFilter;
 
@@ -440,7 +436,7 @@
 
     if-lt v6, v7, :cond_2
 
-    iget-object v7, p0, Lf/d;->f:Lf/c;
+    iget-object v7, p0, Lh/d;->f:Lh/c;
 
     const/4 v8, 0x2
 
@@ -449,7 +445,7 @@
     goto :goto_1
 
     :cond_2
-    iget-object v7, p0, Lf/d;->f:Lf/c;
+    iget-object v7, p0, Lh/d;->f:Lh/c;
 
     invoke-virtual {p1, v7, v4}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;)Landroid/content/Intent;
 
@@ -486,9 +482,9 @@
     goto/16 :goto_0
 
     :cond_4
-    iget-object v1, p0, Lf/d;->b:Landroid/hardware/usb/UsbDevice;
+    iget-object v1, p0, Lh/d;->b:Landroid/hardware/usb/UsbDevice;
 
-    invoke-virtual {p0, v1, p3}, Lf/d;->a(Landroid/hardware/usb/UsbDevice;Lcom/hannto/avocado/lib/ConnectUsbDeviceCallback;)Z
+    invoke-virtual {p0, v1, p3}, Lh/d;->a(Landroid/hardware/usb/UsbDevice;Lcom/hannto/avocado/lib/ConnectUsbDeviceCallback;)Z
 
     goto/16 :goto_0
 
@@ -497,12 +493,11 @@
 
     const-string v3, "connect==>"
 
-    invoke-static {v3, v1}, LX8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v3, v1}, LZ8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
 
     goto/16 :goto_0
 
     :cond_6
-    :goto_4
     return-void
 .end method
 
@@ -510,15 +505,15 @@
     .locals 3
 
     .line 1
-    new-instance v0, Lv7/a;
+    new-instance v0, Lx7/a;
 
-    invoke-direct {v0, p0, p8, p1}, Lv7/a;-><init>(Lcom/hannto/avocado/lib/AvocadoManager;Lcom/hannto/avocado/lib/SendFileListener;Ljava/lang/String;)V
+    invoke-direct {v0, p0, p8, p1}, Lx7/a;-><init>(Lcom/hannto/avocado/lib/AvocadoManager;Lcom/hannto/avocado/lib/SendFileListener;Ljava/lang/String;)V
 
     .line 2
     const-string p0, "path = "
 
     .line 3
-    invoke-static {p0, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -527,13 +522,13 @@
     .line 4
     new-array v1, p8, [Ljava/lang/Object;
 
-    invoke-static {p0, v1}, LX8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p0, v1}, LZ8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
 
     new-instance p0, Lcom/hannto/avocado/lib/wlan/PrintJobBean;
 
     invoke-direct {p0}, Lcom/hannto/avocado/lib/wlan/PrintJobBean;-><init>()V
 
-    invoke-static {p1}, Lf/h;->a(Ljava/lang/String;)[B
+    invoke-static {p1}, Lh/i;->a(Ljava/lang/String;)[B
 
     move-result-object v1
 
@@ -627,7 +622,7 @@
 
     invoke-virtual {p1, p2}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->setMethod(Ljava/lang/String;)V
 
-    invoke-static {}, LA8/b;->a()I
+    invoke-static {}, Llc/c;->a()I
 
     move-result p2
 
@@ -645,7 +640,7 @@
 
     new-array p2, p8, [Ljava/lang/Object;
 
-    invoke-static {p0, p2}, LX8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p0, p2}, LZ8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Ljava/lang/String;->getBytes()[B
 
@@ -653,9 +648,7 @@
 
     invoke-virtual {p1}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->getId()I
 
-    move-result p1
-
-    invoke-static {p0, p1, v0}, LSg/I;->a([BILcom/hannto/avocado/lib/RequestListener;)V
+    invoke-static {p0, v0}, Llj/b;->a([BLcom/hannto/avocado/lib/RequestListener;)V
 
     return-void
 .end method
@@ -690,7 +683,7 @@
 
     invoke-virtual {v0, v1}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->setMethod(Ljava/lang/String;)V
 
-    invoke-static {}, LA8/b;->a()I
+    invoke-static {}, Llc/c;->a()I
 
     move-result v1
 
@@ -712,9 +705,7 @@
 
     invoke-virtual {v0}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->getId()I
 
-    move-result v0
-
-    invoke-static {p0, v0, p1}, LSg/I;->a([BILcom/hannto/avocado/lib/RequestListener;)V
+    invoke-static {p0, p1}, Llj/b;->a([BLcom/hannto/avocado/lib/RequestListener;)V
 
     return-void
 .end method
@@ -724,7 +715,7 @@
 
     const-string p0, "device_status"
 
-    invoke-static {p0, p1}, LF0/j;->d(Ljava/lang/String;Lcom/hannto/avocado/lib/RequestListener;)V
+    invoke-static {p0, p1}, LA/b;->g(Ljava/lang/String;Lcom/hannto/avocado/lib/RequestListener;)V
 
     return-void
 .end method
@@ -734,7 +725,7 @@
 
     const-string p0, "getJobInfo() jobId = "
 
-    invoke-static {p1, p0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -742,7 +733,7 @@
 
     new-array v1, v0, [Ljava/lang/Object;
 
-    invoke-static {p0, v1}, LX8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p0, v1}, LZ8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
 
     new-instance p0, Ljava/util/ArrayList;
 
@@ -762,7 +753,7 @@
 
     invoke-virtual {p1, v1}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->setMethod(Ljava/lang/String;)V
 
-    invoke-static {}, LA8/b;->a()I
+    invoke-static {}, Llc/c;->a()I
 
     move-result v1
 
@@ -780,7 +771,7 @@
 
     new-array v0, v0, [Ljava/lang/Object;
 
-    invoke-static {p0, v0}, LX8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p0, v0}, LZ8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {p0}, Ljava/lang/String;->getBytes()[B
 
@@ -788,9 +779,7 @@
 
     invoke-virtual {p1}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->getId()I
 
-    move-result p1
-
-    invoke-static {p0, p1, p2}, LSg/I;->a([BILcom/hannto/avocado/lib/RequestListener;)V
+    invoke-static {p0, p2}, Llj/b;->a([BLcom/hannto/avocado/lib/RequestListener;)V
 
     return-void
 .end method
@@ -824,7 +813,7 @@
 
     new-array v1, v0, [Ljava/lang/Object;
 
-    invoke-static {p0, v1}, LX8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p0, v1}, LZ8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
 
     new-instance p0, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;
 
@@ -834,7 +823,7 @@
 
     invoke-virtual {p0, v1}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->setMethod(Ljava/lang/String;)V
 
-    invoke-static {}, LA8/b;->a()I
+    invoke-static {}, Llc/c;->a()I
 
     move-result v1
 
@@ -852,7 +841,7 @@
 
     new-array v0, v0, [Ljava/lang/Object;
 
-    invoke-static {p1, v0}, LX8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {p1, v0}, LZ8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {p1}, Ljava/lang/String;->getBytes()[B
 
@@ -860,9 +849,7 @@
 
     invoke-virtual {p0}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->getId()I
 
-    move-result p0
-
-    invoke-static {p1, p0, p2}, LSg/I;->a([BILcom/hannto/avocado/lib/RequestListener;)V
+    invoke-static {p1, p2}, Llj/b;->a([BLcom/hannto/avocado/lib/RequestListener;)V
 
     return-void
 .end method
@@ -872,7 +859,7 @@
 
     const-string p0, "mixed_status"
 
-    invoke-static {p0, p1}, LF0/j;->d(Ljava/lang/String;Lcom/hannto/avocado/lib/RequestListener;)V
+    invoke-static {p0, p1}, LA/b;->g(Ljava/lang/String;Lcom/hannto/avocado/lib/RequestListener;)V
 
     return-void
 .end method
@@ -897,7 +884,7 @@
 
     :cond_1
     :goto_0
-    sget-object p0, Lf/d;->g:Lf/d;
+    sget-object p0, Lh/d;->g:Lh/d;
 
     const-string v0, "usb"
 
@@ -907,7 +894,7 @@
 
     check-cast p1, Landroid/hardware/usb/UsbManager;
 
-    iput-object p1, p0, Lf/d;->a:Landroid/hardware/usb/UsbManager;
+    iput-object p1, p0, Lh/d;->a:Landroid/hardware/usb/UsbManager;
 
     invoke-virtual {p1}, Landroid/hardware/usb/UsbManager;->getDeviceList()Ljava/util/HashMap;
 
@@ -972,7 +959,7 @@
 
     new-array v2, v2, [Ljava/lang/Object;
 
-    invoke-static {v1, v2}, LX8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v1, v2}, LZ8/b;->b(Ljava/lang/String;[Ljava/lang/Object;)V
 
     invoke-virtual {p1}, Landroid/hardware/usb/UsbDevice;->getProductId()I
 
@@ -1030,7 +1017,7 @@
 
     invoke-virtual {v0, p0}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->setParams(Ljava/lang/Object;)V
 
-    invoke-static {}, LA8/b;->a()I
+    invoke-static {}, Llc/c;->a()I
 
     move-result p0
 
@@ -1050,9 +1037,7 @@
 
     invoke-virtual {v0}, Lcom/hannto/avocado/lib/wlan/PrintJobEvent;->getId()I
 
-    move-result v0
-
-    invoke-static {p0, v0, p1}, LSg/I;->a([BILcom/hannto/avocado/lib/RequestListener;)V
+    invoke-static {p0, p1}, Llj/b;->a([BLcom/hannto/avocado/lib/RequestListener;)V
 
     return-void
 .end method

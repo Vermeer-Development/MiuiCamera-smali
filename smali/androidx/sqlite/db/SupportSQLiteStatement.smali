@@ -14,7 +14,7 @@
     d2 = {
         "Landroidx/sqlite/db/SupportSQLiteStatement;",
         "Landroidx/sqlite/db/SupportSQLiteProgram;",
-        "Lkf/A;",
+        "Lnf/x;",
         "execute",
         "()V",
         "",

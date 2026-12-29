@@ -138,7 +138,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {p0, v0}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->b(Landroid/os/Parcelable;Landroid/support/v4/media/session/b;)Landroid/support/v4/media/session/MediaSessionCompat$Token;
+    invoke-static {p0, v0}, Landroid/support/v4/media/session/MediaSessionCompat$Token;->a(Landroid/os/Parcelable;Landroid/support/v4/media/session/b;)Landroid/support/v4/media/session/MediaSessionCompat$Token;
 
     move-result-object p0
 
@@ -270,7 +270,7 @@
 
     invoke-virtual {v1, v0, p0}, Landroid/widget/RemoteViews;->setOnClickPendingIntent(ILandroid/app/PendingIntent;)V
 
-    goto :goto_1
+    return-object v1
 
     :cond_1
     sget p0, Landroidx/media/R$id;->cancel_action:I
@@ -279,7 +279,6 @@
 
     invoke-virtual {v1, p0, v0}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
-    :goto_1
     return-object v1
 .end method
 
@@ -427,7 +426,7 @@
 
     invoke-virtual {v0, v2, v1, p0}, Landroid/widget/RemoteViews;->setInt(ILjava/lang/String;I)V
 
-    goto :goto_2
+    return-object v0
 
     :cond_3
     sget p0, Landroidx/media/R$id;->end_padder:I
@@ -438,7 +437,6 @@
 
     invoke-virtual {v0, p0, v3}, Landroid/widget/RemoteViews;->setViewVisibility(II)V
 
-    :goto_2
     return-object v0
 .end method
 
@@ -451,12 +449,11 @@
 
     sget p0, Landroidx/media/R$layout;->notification_template_big_media_narrow:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     sget p0, Landroidx/media/R$layout;->notification_template_big_media:I
 
-    :goto_0
     return p0
 .end method
 

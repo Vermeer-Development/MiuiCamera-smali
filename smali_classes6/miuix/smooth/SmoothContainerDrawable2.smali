@@ -252,12 +252,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -527,7 +526,7 @@
     :try_start_0
     const-class v0, Landroid/graphics/drawable/Drawable;
 
-    const-string/jumbo v1, "setSmoothCornerEnabled"
+    const-string v1, "setSmoothCornerEnabled"
 
     sget-object v2, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
@@ -543,7 +542,7 @@
 
     move-result-object v3
 
-    invoke-static {v0, p0, v1, v2, v3}, LQi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
+    invoke-static {v0, p0, v1, v2, v3}, LUi/a;->e(Ljava/lang/Class;Ljava/lang/Object;Ljava/lang/String;[Ljava/lang/Class;[Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -554,7 +553,7 @@
 
     new-instance v1, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v2, "setDrawableSmoothCornerEnable fail "
+    const-string v2, "setDrawableSmoothCornerEnable fail "
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -894,7 +893,7 @@
 
     iput-object v15, v0, Lmiuix/smooth/SmoothContainerDrawable2;->d:[F
 
-    invoke-virtual/range {p0 .. p0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
+    invoke-virtual {v0}, Landroid/graphics/drawable/Drawable;->invalidateSelf()V
 
     :cond_2
     sget v10, Lmiuix/smooth/a;->MiuixSmoothContainerDrawable2_miuix_strokeWidth:I
@@ -1007,7 +1006,7 @@
 
     iput-object v3, v12, Lmiuix/smooth/SmoothContainerDrawable2$ContainerState;->mChildDrawableWrapper:Lmiuix/smooth/SmoothContainerDrawable2$ChildDrawableWrapper;
 
-    goto :goto_3
+    return-void
 
     :cond_9
     new-instance v0, Lorg/xmlpull/v1/XmlPullParserException;
@@ -1035,7 +1034,6 @@
     throw v0
 
     :cond_a
-    :goto_3
     return-void
 .end method
 

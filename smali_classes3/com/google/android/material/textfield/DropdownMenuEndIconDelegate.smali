@@ -330,13 +330,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -594,19 +593,18 @@
 
     invoke-virtual {p0}, Landroid/widget/AutoCompleteTextView;->showDropDown()V
 
-    goto :goto_1
+    return-void
 
     :cond_3
     iget-object p0, p0, Lcom/google/android/material/textfield/DropdownMenuEndIconDelegate;->autoCompleteTextView:Landroid/widget/AutoCompleteTextView;
 
     invoke-virtual {p0}, Landroid/widget/AutoCompleteTextView;->dismissDropDown()V
 
-    goto :goto_1
+    return-void
 
     :cond_4
     iput-boolean v1, p0, Lcom/google/android/material/textfield/DropdownMenuEndIconDelegate;->dropdownPopupDirty:Z
 
-    :goto_1
     return-void
 .end method
 
@@ -688,12 +686,11 @@
 
     sget p0, Lcom/google/android/material/R$drawable;->mtrl_dropdown_arrow:I
 
-    goto :goto_0
+    return p0
 
     :cond_0
     sget p0, Lcom/google/android/material/R$drawable;->mtrl_ic_arrow_drop_down:I
 
-    :goto_0
     return p0
 .end method
 
@@ -728,12 +725,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

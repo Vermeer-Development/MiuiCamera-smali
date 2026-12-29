@@ -5,7 +5,7 @@
 # interfaces
 .implements Landroid/content/DialogInterface$OnKeyListener;
 .implements Landroid/view/View$OnClickListener;
-.implements LV3/Y;
+.implements LX3/Y;
 
 
 # instance fields
@@ -23,7 +23,115 @@
 
 
 # virtual methods
-.method public final J9(Landroid/view/View;)V
+.method public final Ga()V
+    .locals 5
+    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
+    .end annotation
+
+    invoke-static {}, LX3/h;->a()LX3/h;
+
+    move-result-object v0
+
+    invoke-interface {v0, p0}, LX3/h;->f4(LX3/Y;)V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/android/camera/Camera;
+
+    iget-boolean v0, p0, Lcom/android/camera/ActivityBase;->m:Z
+
+    if-eqz v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    iget-boolean v0, p0, Lcom/android/camera/ActivityBase;->k:Z
+
+    if-eqz v0, :cond_2
+
+    :goto_0
+    return-void
+
+    :cond_2
+    iget-object v0, p0, Lcom/android/camera/Camera;->V0:Ljava/lang/String;
+
+    const-string v1, "onAwaken"
+
+    const/4 v2, 0x0
+
+    new-array v3, v2, [Ljava/lang/Object;
+
+    invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iget-object v0, p0, Lcom/android/camera/ActivityBase;->x0:Lcom/android/camera/ActivityBase$c;
+
+    new-instance v1, LC/R0;
+
+    const/4 v3, 0x0
+
+    invoke-direct {v1, v3}, LC/R0;-><init>(I)V
+
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->S()LC/o2;
+
+    move-result-object v0
+
+    iget-object v1, v0, LC/o2;->x:Ljava/lang/Object;
+
+    monitor-enter v1
+
+    :try_start_0
+    iget v3, v0, LC/o2;->E:I
+
+    const/16 v4, 0xe
+
+    if-ne v3, v4, :cond_3
+
+    iput v2, v0, LC/o2;->E:I
+
+    iput-boolean v2, v0, LC/o2;->B:Z
+
+    goto :goto_1
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_2
+
+    :cond_3
+    :goto_1
+    monitor-exit v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    iget-object v0, p0, Lcom/android/camera/Camera;->o1:Lcom/android/camera/module/loader/base/StartControl;
+
+    invoke-virtual {p0, v0}, Lcom/android/camera/Camera;->Ef(Lcom/android/camera/module/loader/base/StartControl;)V
+
+    return-void
+
+    :goto_2
+    :try_start_1
+    monitor-exit v1
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw p0
+.end method
+
+.method public final V9(Landroid/view/View;)V
     .locals 2
 
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
@@ -52,126 +160,24 @@
 
     iget v1, p1, Landroid/view/ViewGroup$LayoutParams;->width:I
 
-    if-ne v1, v0, :cond_0
+    if-ne v1, v0, :cond_1
 
     iget v1, p1, Landroid/view/ViewGroup$LayoutParams;->height:I
 
-    if-eq v1, p0, :cond_1
+    if-eq v1, p0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     iput v0, p1, Landroid/view/ViewGroup$LayoutParams;->width:I
 
     iput p0, p1, Landroid/view/ViewGroup$LayoutParams;->height:I
 
-    :cond_1
     return-void
-.end method
-
-.method public final X9()V
-    .locals 5
-    .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
-    .end annotation
-
-    invoke-static {}, LV3/h;->a()LV3/h;
-
-    move-result-object v0
-
-    invoke-interface {v0, p0}, LV3/h;->a2(LV3/Y;)V
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
-
-    move-result-object p0
-
-    check-cast p0, Lcom/android/camera/Camera;
-
-    iget-boolean v0, p0, Lcom/android/camera/ActivityBase;->m:Z
-
-    if-eqz v0, :cond_1
-
-    return-void
-
-    :cond_1
-    iget-boolean v0, p0, Lcom/android/camera/ActivityBase;->k:Z
-
-    if-eqz v0, :cond_2
-
-    return-void
-
-    :cond_2
-    iget-object v0, p0, Lcom/android/camera/Camera;->W0:Ljava/lang/String;
-
-    const-string v1, "onAwaken"
-
-    const/4 v2, 0x0
-
-    new-array v3, v2, [Ljava/lang/Object;
-
-    invoke-static {v0, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iget-object v0, p0, Lcom/android/camera/ActivityBase;->y0:Lcom/android/camera/ActivityBase$c;
-
-    new-instance v1, LA/c;
-
-    const/4 v3, 0x1
-
-    invoke-direct {v1, v3}, LA/c;-><init>(I)V
-
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
-
-    invoke-virtual {p0}, Lcom/android/camera/ActivityBase;->R()LA/L2;
-
-    move-result-object v0
-
-    iget-object v1, v0, LA/L2;->x:Ljava/lang/Object;
-
-    monitor-enter v1
-
-    :try_start_0
-    iget v3, v0, LA/L2;->E:I
-
-    const/16 v4, 0xe
-
-    if-ne v3, v4, :cond_3
-
-    iput v2, v0, LA/L2;->E:I
-
-    iput-boolean v2, v0, LA/L2;->B:Z
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
-    :cond_3
-    :goto_0
-    monitor-exit v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    iget-object v0, p0, Lcom/android/camera/Camera;->p1:Lcom/android/camera/module/loader/base/StartControl;
-
-    invoke-virtual {p0, v0}, Lcom/android/camera/Camera;->Df(Lcom/android/camera/module/loader/base/StartControl;)V
-
-    return-void
-
-    :goto_1
-    :try_start_1
-    monitor-exit v1
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    throw p0
 .end method
 
 .method public final onActivityCreated(Landroid/os/Bundle;)V
@@ -191,13 +197,13 @@
 
     invoke-virtual {v0, p0, p0}, Landroid/view/Window;->setLayout(II)V
 
-    invoke-static {}, Ls0/e;->r()Z
+    invoke-static {}, Lu0/d;->r()Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    invoke-static {v0}, Lt6/a;->e(Landroid/view/Window;)V
+    invoke-static {v0}, Lv6/a;->e(Landroid/view/Window;)V
 
     :cond_0
     return-void
@@ -210,7 +216,7 @@
 
     invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->dismissAllowingStateLoss()V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/HibernationFragment;->X9()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/HibernationFragment;->Ga()V
 
     const/4 p0, 0x1
 
@@ -233,7 +239,7 @@
 
     invoke-super {p0, p1}, Landroidx/fragment/app/DialogFragment;->onCancel(Landroid/content/DialogInterface;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/HibernationFragment;->X9()V
+    invoke-virtual {p0}, Lcom/android/camera/fragment/dialog/HibernationFragment;->Ga()V
 
     return-void
 .end method
@@ -249,14 +255,13 @@
 
     if-eq p1, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x5
 
     invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dialog/HibernationFragment;->onBackEvent(I)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -276,7 +281,7 @@
 
     iget-object p1, p0, Lcom/android/camera/fragment/dialog/HibernationFragment;->a:Landroid/widget/LinearLayout;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dialog/HibernationFragment;->J9(Landroid/view/View;)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/fragment/dialog/HibernationFragment;->V9(Landroid/view/View;)V
 
     return-void
 .end method
@@ -312,11 +317,11 @@
     .annotation build Landroidx/annotation/Nullable;
     .end annotation
 
-    sget-boolean p3, LG7/b;->i:Z
+    sget-boolean p3, LI7/c;->i:Z
 
-    sget-object p3, LG7/b$b;->a:LG7/b;
+    sget-object p3, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {p3}, LG7/b;->v()V
+    invoke-virtual {p3}, LI7/c;->v()V
 
     const p3, 0x7f0e00d0
 
@@ -344,7 +349,7 @@
 
     iput-object p2, p0, Lcom/android/camera/fragment/dialog/HibernationFragment;->a:Landroid/widget/LinearLayout;
 
-    invoke-static {}, Ls0/b;->Z()Z
+    invoke-static {}, Lu0/b;->Z()Z
 
     move-result p2
 
@@ -352,7 +357,7 @@
 
     iget-object p2, p0, Lcom/android/camera/fragment/dialog/HibernationFragment;->a:Landroid/widget/LinearLayout;
 
-    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/dialog/HibernationFragment;->J9(Landroid/view/View;)V
+    invoke-virtual {p0, p2}, Lcom/android/camera/fragment/dialog/HibernationFragment;->V9(Landroid/view/View;)V
 
     :cond_0
     return-object p1
@@ -361,13 +366,13 @@
 .method public final onDestroyView()V
     .locals 1
 
-    invoke-static {}, LV3/h;->a()LV3/h;
+    invoke-static {}, LX3/h;->a()LX3/h;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0, p0}, LV3/h;->a2(LV3/Y;)V
+    invoke-interface {v0, p0}, LX3/h;->f4(LX3/Y;)V
 
     :cond_0
     invoke-super {p0}, Landroidx/fragment/app/DialogFragment;->onDestroyView()V
@@ -432,13 +437,13 @@
 
     invoke-super {p0, p1, p2}, Landroidx/fragment/app/Fragment;->onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-static {}, LV3/h;->a()LV3/h;
+    invoke-static {}, LX3/h;->a()LX3/h;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-interface {p1, p0}, LV3/h;->kc(LV3/Y;)V
+    invoke-interface {p1, p0}, LX3/h;->u5(LX3/Y;)V
 
     :cond_0
     return-void

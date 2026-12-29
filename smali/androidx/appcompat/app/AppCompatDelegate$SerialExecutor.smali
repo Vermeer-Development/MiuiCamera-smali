@@ -98,9 +98,9 @@
     :try_start_0
     iget-object v1, p0, Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;->mTasks:Ljava/util/Queue;
 
-    new-instance v2, Landroidx/appcompat/app/b;
+    new-instance v2, Landroidx/appcompat/app/a;
 
-    invoke-direct {v2, p0, p1}, Landroidx/appcompat/app/b;-><init>(Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;Ljava/lang/Runnable;)V
+    invoke-direct {v2, p0, p1}, Landroidx/appcompat/app/a;-><init>(Landroidx/appcompat/app/AppCompatDelegate$SerialExecutor;Ljava/lang/Runnable;)V
 
     invoke-interface {v1, v2}, Ljava/util/Queue;->add(Ljava/lang/Object;)Z
 

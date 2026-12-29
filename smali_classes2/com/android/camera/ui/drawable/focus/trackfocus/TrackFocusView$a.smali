@@ -56,37 +56,36 @@
 
     if-eq p1, p0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget-object p0, v0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Lj5/b;
+    iget-object p0, v0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Ll5/b;
 
-    iget-object p1, p0, Lj5/b;->e:Landroid/graphics/RectF;
+    iget-object p1, p0, Ll5/b;->e:Landroid/graphics/RectF;
 
     invoke-virtual {p1}, Landroid/graphics/RectF;->setEmpty()V
 
-    iput-boolean v3, p0, Lj5/b;->m:Z
+    iput-boolean v3, p0, Ll5/b;->m:Z
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    iget-object p1, v0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Lj5/b;
+    iget-object p1, v0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Ll5/b;
 
-    iput-boolean v3, p1, Lj5/b;->m:Z
+    iput-boolean v3, p1, Ll5/b;->m:Z
 
     const-wide/16 v2, 0xbb8
 
     invoke-virtual {p0, v1, v2, v3}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
 
-    goto :goto_0
+    return-void
 
     :cond_2
-    iget-object p0, v0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Lj5/b;
+    iget-object p0, v0, Lcom/android/camera/ui/drawable/focus/trackfocus/TrackFocusView;->f:Ll5/b;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iput-boolean v1, p0, Lj5/b;->m:Z
+    iput-boolean v1, p0, Ll5/b;->m:Z
 
-    :goto_0
     return-void
 .end method

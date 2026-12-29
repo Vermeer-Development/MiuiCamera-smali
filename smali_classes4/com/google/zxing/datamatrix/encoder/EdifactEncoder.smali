@@ -28,7 +28,7 @@
 
     invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/16 v0, 0x40
@@ -45,12 +45,11 @@
 
     invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    goto :goto_0
+    return-void
 
     :cond_1
     invoke-static {p0}, Lcom/google/zxing/datamatrix/encoder/HighLevelEncoder;->illegalCharacter(C)V
 
-    :goto_0
     return-void
 .end method
 

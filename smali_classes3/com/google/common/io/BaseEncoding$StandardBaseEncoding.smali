@@ -17,24 +17,20 @@
 # instance fields
 .field final alphabet:Lcom/google/common/io/BaseEncoding$Alphabet;
 
-.field private transient lowerCase:Lcom/google/common/io/BaseEncoding;
+.field private volatile ignoreCase:Lcom/google/common/io/BaseEncoding;
     .annotation runtime Lcom/google/errorprone/annotations/concurrent/LazyInit;
     .end annotation
+.end field
 
-    .annotation runtime Ljavax/annotation/CheckForNull;
+.field private volatile lowerCase:Lcom/google/common/io/BaseEncoding;
+    .annotation runtime Lcom/google/errorprone/annotations/concurrent/LazyInit;
     .end annotation
 .end field
 
 .field final paddingChar:Ljava/lang/Character;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
-.field private transient upperCase:Lcom/google/common/io/BaseEncoding;
+.field private volatile upperCase:Lcom/google/common/io/BaseEncoding;
     .annotation runtime Lcom/google/errorprone/annotations/concurrent/LazyInit;
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -42,10 +38,6 @@
 # direct methods
 .method public constructor <init>(Lcom/google/common/io/BaseEncoding$Alphabet;Ljava/lang/Character;)V
     .locals 1
-    .param p2    # Ljava/lang/Character;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 2
     invoke-direct {p0}, Lcom/google/common/io/BaseEncoding;-><init>()V
@@ -97,10 +89,6 @@
 
 .method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Character;)V
     .locals 1
-    .param p3    # Ljava/lang/Character;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 1
     new-instance v0, Lcom/google/common/io/BaseEncoding$Alphabet;
@@ -320,15 +308,19 @@
     :cond_4
     new-instance p0, Lcom/google/common/io/BaseEncoding$DecodingException;
 
-    invoke-interface {p2}, Ljava/lang/CharSequence;->length()I
-
-    move-result p1
-
-    const/16 p2, 0x20
+    new-instance p1, Ljava/lang/StringBuilder;
 
     const-string v0, "Invalid input length "
 
-    invoke-static {p2, p1, v0}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-interface {p2}, Ljava/lang/CharSequence;->length()I
+
+    move-result p2
+
+    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p1
 
@@ -340,6 +332,9 @@
 .method public decodingStream(Ljava/io/Reader;)Ljava/io/InputStream;
     .locals 1
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
+    .end annotation
+
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
     .end annotation
 
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
@@ -538,6 +533,9 @@
     .annotation build Lcom/google/common/annotations/GwtIncompatible;
     .end annotation
 
+    .annotation build Lcom/google/common/annotations/J2ktIncompatible;
+    .end annotation
+
     invoke-static {p1}, Lcom/google/common/base/Preconditions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
     new-instance v0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding$1;
@@ -549,10 +547,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 3
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;
 
@@ -576,13 +570,15 @@
 
     iget-object p1, p1, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;->paddingChar:Ljava/lang/Character;
 
-    invoke-static {p0, p1}, Lcom/google/common/base/Objects;->equal(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p0, p1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p0
 
     if-eqz p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v1
@@ -599,17 +595,48 @@
 
     iget-object p0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;->paddingChar:Ljava/lang/Character;
 
-    filled-new-array {p0}, [Ljava/lang/Object;
-
-    move-result-object p0
-
-    invoke-static {p0}, Lcom/google/common/base/Objects;->hashCode([Ljava/lang/Object;)I
+    invoke-static {p0}, Ljava/util/Objects;->hashCode(Ljava/lang/Object;)I
 
     move-result p0
 
     xor-int/2addr p0, v0
 
     return p0
+.end method
+
+.method public ignoreCase()Lcom/google/common/io/BaseEncoding;
+    .locals 2
+
+    iget-object v0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;->ignoreCase:Lcom/google/common/io/BaseEncoding;
+
+    if-nez v0, :cond_1
+
+    iget-object v0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;->alphabet:Lcom/google/common/io/BaseEncoding$Alphabet;
+
+    invoke-virtual {v0}, Lcom/google/common/io/BaseEncoding$Alphabet;->ignoreCase()Lcom/google/common/io/BaseEncoding$Alphabet;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;->alphabet:Lcom/google/common/io/BaseEncoding$Alphabet;
+
+    if-ne v0, v1, :cond_0
+
+    move-object v0, p0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v1, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;->paddingChar:Ljava/lang/Character;
+
+    invoke-virtual {p0, v0, v1}, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;->newInstance(Lcom/google/common/io/BaseEncoding$Alphabet;Ljava/lang/Character;)Lcom/google/common/io/BaseEncoding;
+
+    move-result-object v0
+
+    :goto_0
+    iput-object v0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;->ignoreCase:Lcom/google/common/io/BaseEncoding;
+
+    :cond_1
+    return-object v0
 .end method
 
 .method public lowerCase()Lcom/google/common/io/BaseEncoding;
@@ -695,10 +722,6 @@
 
 .method public newInstance(Lcom/google/common/io/BaseEncoding$Alphabet;Ljava/lang/Character;)Lcom/google/common/io/BaseEncoding;
     .locals 0
-    .param p2    # Ljava/lang/Character;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     new-instance p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;
 
@@ -714,7 +737,7 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object v0, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;->alphabet:Lcom/google/common/io/BaseEncoding$Alphabet;
@@ -725,7 +748,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -740,11 +762,7 @@
 
     iget-object v1, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;->alphabet:Lcom/google/common/io/BaseEncoding$Alphabet;
 
-    invoke-virtual {v1}, Lcom/google/common/io/BaseEncoding$Alphabet;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     iget-object v1, p0, Lcom/google/common/io/BaseEncoding$StandardBaseEncoding;->alphabet:Lcom/google/common/io/BaseEncoding$Alphabet;
 

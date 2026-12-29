@@ -34,7 +34,7 @@
 
     new-instance v1, Lcom/google/android/exoplayer2/scheduler/Requirements;
 
-    const-string/jumbo v2, "requirements"
+    const-string v2, "requirements"
 
     invoke-virtual {v0, v2}, Landroid/os/PersistableBundle;->getInt(Ljava/lang/String;)I
 
@@ -48,7 +48,7 @@
 
     if-nez v1, :cond_0
 
-    const-string/jumbo p1, "service_action"
+    const-string p1, "service_action"
 
     invoke-virtual {v0, p1}, Landroid/os/PersistableBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -60,7 +60,7 @@
 
     check-cast p1, Ljava/lang/String;
 
-    const-string/jumbo v1, "service_package"
+    const-string v1, "service_package"
 
     invoke-virtual {v0, v1}, Landroid/os/PersistableBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 
@@ -89,7 +89,7 @@
 
     const-string v2, "PlatformScheduler"
 
-    invoke-static {v1, v0, v2}, LA/Y;->h(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, v0, v2}, LB2/m;->m(ILjava/lang/String;Ljava/lang/String;)V
 
     const/4 v0, 0x1
 

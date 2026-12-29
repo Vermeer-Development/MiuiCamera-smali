@@ -467,12 +467,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -492,13 +491,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -542,7 +540,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     invoke-interface {p1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
@@ -589,6 +587,7 @@
     goto :goto_0
 
     :cond_1
+    :goto_1
     return-void
 .end method
 
@@ -1205,22 +1204,22 @@
     .end param
 
     .line 1
-    instance-of v0, p1, Landroidx/emoji2/text/SpannableBuilder;
+    instance-of v1, p1, Landroidx/emoji2/text/SpannableBuilder;
 
-    if-eqz v0, :cond_0
+    if-eqz v1, :cond_0
 
     .line 2
-    move-object v1, p1
+    move-object v0, p1
 
-    check-cast v1, Landroidx/emoji2/text/SpannableBuilder;
+    check-cast v0, Landroidx/emoji2/text/SpannableBuilder;
 
-    invoke-virtual {v1}, Landroidx/emoji2/text/SpannableBuilder;->beginBatchEdit()V
+    invoke-virtual {v0}, Landroidx/emoji2/text/SpannableBuilder;->beginBatchEdit()V
 
     .line 3
     :cond_0
-    const-class v1, Landroidx/emoji2/text/EmojiSpan;
+    const-class v0, Landroidx/emoji2/text/EmojiSpan;
 
-    if-nez v0, :cond_3
+    if-nez v1, :cond_3
 
     :try_start_0
     instance-of v2, p1, Landroid/text/Spannable;
@@ -1244,7 +1243,7 @@
 
     add-int/lit8 v4, p3, 0x1
 
-    invoke-interface {v2, v3, v4, v1}, Landroid/text/Spanned;->nextSpanTransition(IILjava/lang/Class;)I
+    invoke-interface {v2, v3, v4, v0}, Landroid/text/Spanned;->nextSpanTransition(IILjava/lang/Class;)I
 
     move-result v2
 
@@ -1254,13 +1253,19 @@
     new-instance v2, Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;
 
     invoke-direct {v2, p1}, Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;-><init>(Ljava/lang/CharSequence;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     goto :goto_1
 
     :catchall_0
-    move-exception p0
+    move-exception v0
 
-    goto/16 :goto_4
+    move-object p0, v0
+
+    move-object v3, p1
+
+    goto/16 :goto_6
 
     :cond_2
     const/4 v2, 0x0
@@ -1270,6 +1275,7 @@
     .line 7
     :cond_3
     :goto_0
+    :try_start_1
     new-instance v2, Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;
 
     move-object v3, p1
@@ -1277,6 +1283,8 @@
     check-cast v3, Landroid/text/Spannable;
 
     invoke-direct {v2, v3}, Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;-><init>(Landroid/text/Spannable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_2
 
     :goto_1
     const/4 v3, 0x0
@@ -1284,7 +1292,8 @@
     if-eqz v2, :cond_5
 
     .line 8
-    invoke-virtual {v2, p2, p3, v1}, Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;->getSpans(IILjava/lang/Class;)[Ljava/lang/Object;
+    :try_start_2
+    invoke-virtual {v2, p2, p3, v0}, Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;->getSpans(IILjava/lang/Class;)[Ljava/lang/Object;
 
     move-result-object v4
 
@@ -1333,117 +1342,147 @@
     invoke-static {v9, p3}, Ljava/lang/Math;->max(II)I
 
     move-result p3
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     add-int/lit8 v6, v6, 0x1
 
     goto :goto_2
 
     :cond_5
-    move v4, p3
+    move v4, p2
 
-    if-eq p2, v4, :cond_b
+    move v5, p3
+
+    if-eq v4, v5, :cond_6
 
     .line 17
+    :try_start_3
     invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
 
-    move-result p3
+    move-result p2
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_2
 
-    if-lt p2, p3, :cond_6
-
-    goto :goto_3
+    if-lt v4, p2, :cond_7
 
     :cond_6
-    const p3, 0x7fffffff
+    move-object v3, p1
 
-    if-eq p4, p3, :cond_7
-
-    if-eqz v2, :cond_7
-
-    .line 18
-    invoke-virtual {v2}, Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;->length()I
-
-    move-result p3
-
-    invoke-virtual {v2, v3, p3, v1}, Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;->getSpans(IILjava/lang/Class;)[Ljava/lang/Object;
-
-    move-result-object p3
-
-    check-cast p3, [Landroidx/emoji2/text/EmojiSpan;
-
-    array-length p3, p3
-
-    sub-int/2addr p4, p3
+    goto :goto_5
 
     :cond_7
-    move v5, p4
+    const p2, 0x7fffffff
+
+    if-eq p4, p2, :cond_8
+
+    if-eqz v2, :cond_8
+
+    .line 18
+    :try_start_4
+    invoke-virtual {v2}, Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;->length()I
+
+    move-result p2
+
+    invoke-virtual {v2, v3, p2, v0}, Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;->getSpans(IILjava/lang/Class;)[Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, [Landroidx/emoji2/text/EmojiSpan;
+
+    array-length p2, p2
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_0
+
+    sub-int/2addr p4, p2
+
+    :cond_8
+    move v6, p4
 
     .line 19
-    new-instance v7, Landroidx/emoji2/text/EmojiProcessor$EmojiProcessAddSpanCallback;
+    :try_start_5
+    new-instance v8, Landroidx/emoji2/text/EmojiProcessor$EmojiProcessAddSpanCallback;
 
-    iget-object p3, p0, Landroidx/emoji2/text/EmojiProcessor;->mSpanFactory:Landroidx/emoji2/text/EmojiCompat$SpanFactory;
+    iget-object p2, p0, Landroidx/emoji2/text/EmojiProcessor;->mSpanFactory:Landroidx/emoji2/text/EmojiCompat$SpanFactory;
 
-    invoke-direct {v7, v2, p3}, Landroidx/emoji2/text/EmojiProcessor$EmojiProcessAddSpanCallback;-><init>(Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;Landroidx/emoji2/text/EmojiCompat$SpanFactory;)V
+    invoke-direct {v8, v2, p2}, Landroidx/emoji2/text/EmojiProcessor$EmojiProcessAddSpanCallback;-><init>(Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;Landroidx/emoji2/text/EmojiCompat$SpanFactory;)V
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_2
 
-    move-object v1, p0
+    move-object v2, p0
 
-    move-object v2, p1
+    move-object v3, p1
 
-    move v3, p2
+    move v7, p5
 
-    move v6, p5
-
-    invoke-direct/range {v1 .. v7}, Landroidx/emoji2/text/EmojiProcessor;->process(Ljava/lang/CharSequence;IIIZLandroidx/emoji2/text/EmojiProcessor$EmojiProcessCallback;)Ljava/lang/Object;
+    :try_start_6
+    invoke-direct/range {v2 .. v8}, Landroidx/emoji2/text/EmojiProcessor;->process(Ljava/lang/CharSequence;IIIZLandroidx/emoji2/text/EmojiProcessor$EmojiProcessCallback;)Ljava/lang/Object;
 
     move-result-object p0
 
     check-cast p0, Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;
 
-    if-eqz p0, :cond_9
+    if-eqz p0, :cond_a
 
     .line 20
     invoke-virtual {p0}, Landroidx/emoji2/text/UnprecomputeTextOnModificationSpannable;->getUnwrappedSpannable()Landroid/text/Spannable;
 
     move-result-object p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_1
 
-    if-eqz v0, :cond_8
+    if-eqz v1, :cond_9
 
     .line 21
+    move-object p1, v3
+
     check-cast p1, Landroidx/emoji2/text/SpannableBuilder;
 
     invoke-virtual {p1}, Landroidx/emoji2/text/SpannableBuilder;->endBatchEdit()V
 
-    :cond_8
+    :cond_9
     return-object p0
 
-    :cond_9
-    if-eqz v0, :cond_a
+    :catchall_1
+    move-exception v0
 
-    move-object p0, p1
+    :goto_3
+    move-object p0, v0
 
-    check-cast p0, Landroidx/emoji2/text/SpannableBuilder;
-
-    invoke-virtual {p0}, Landroidx/emoji2/text/SpannableBuilder;->endBatchEdit()V
+    goto :goto_6
 
     :cond_a
-    return-object p1
-
-    :cond_b
-    :goto_3
-    if-eqz v0, :cond_c
-
-    move-object p0, p1
-
-    check-cast p0, Landroidx/emoji2/text/SpannableBuilder;
-
-    invoke-virtual {p0}, Landroidx/emoji2/text/SpannableBuilder;->endBatchEdit()V
-
-    :cond_c
-    return-object p1
+    if-eqz v1, :cond_b
 
     :goto_4
-    if-eqz v0, :cond_d
+    move-object p1, v3
+
+    check-cast p1, Landroidx/emoji2/text/SpannableBuilder;
+
+    invoke-virtual {p1}, Landroidx/emoji2/text/SpannableBuilder;->endBatchEdit()V
+
+    :cond_b
+    return-object v3
+
+    :catchall_2
+    move-exception v0
+
+    move-object v3, p1
+
+    goto :goto_3
+
+    :goto_5
+    if-eqz v1, :cond_c
+
+    goto :goto_4
+
+    :cond_c
+    return-object v3
+
+    :goto_6
+    if-eqz v1, :cond_d
+
+    move-object p1, v3
 
     check-cast p1, Landroidx/emoji2/text/SpannableBuilder;
 

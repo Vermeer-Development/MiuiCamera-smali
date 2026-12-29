@@ -139,6 +139,9 @@
 # virtual methods
 .method public allowsSelfLoops(Z)Lcom/google/common/graph/GraphBuilder;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(Z)",
@@ -206,6 +209,9 @@
 
 .method public expectedNodeCount(I)Lcom/google/common/graph/GraphBuilder;
     .locals 0
+    .annotation build Lcom/google/errorprone/annotations/CanIgnoreReturnValue;
+    .end annotation
+
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(I)",

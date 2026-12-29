@@ -23,20 +23,18 @@
 # instance fields
 .field public a:Landroid/content/Context;
 
-.field public b:Landroidx/recyclerview/widget/RecyclerView$Adapter;
+.field public b:Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;
 
 
 # virtual methods
 .method public final getItemCount()I
     .locals 0
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Landroidx/recyclerview/widget/RecyclerView$Adapter;
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;
 
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->getItemCount()I
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;->getItemCount()I
 
-    move-result p0
-
-    add-int/lit8 p0, p0, 0x2
+    const/4 p0, 0x2
 
     return p0
 .end method
@@ -46,9 +44,9 @@
 
     if-lez p1, :cond_0
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Landroidx/recyclerview/widget/RecyclerView$Adapter;
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;
 
-    invoke-virtual {p0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->getItemCount()I
+    invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;->getItemCount()I
 
     move-result v0
 
@@ -56,16 +54,15 @@
 
     add-int/lit8 p1, p1, -0x1
 
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->getItemId(I)J
+    invoke-virtual {p0, p1}, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;->getItemId(I)J
 
     move-result-wide p0
 
-    goto :goto_0
+    return-wide p0
 
     :cond_0
     const-wide/16 p0, -0x1
 
-    :goto_0
     return-wide p0
 .end method
 
@@ -76,24 +73,20 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->getItemCount()I
 
-    move-result v0
-
-    add-int/lit8 v0, v0, -0x1
+    const/4 v0, 0x1
 
     if-ne p1, v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Landroidx/recyclerview/widget/RecyclerView$Adapter;
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;
 
-    add-int/lit8 p1, p1, -0x1
+    sub-int/2addr p1, v0
 
-    invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->getItemViewType(I)I
+    invoke-virtual {p0, p1}, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;->getItemViewType(I)I
 
-    move-result p0
-
-    return p0
+    return p1
 
     :cond_1
     :goto_0
@@ -111,7 +104,7 @@
 
     invoke-super {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->onAttachedToRecyclerView(Landroidx/recyclerview/widget/RecyclerView;)V
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Landroidx/recyclerview/widget/RecyclerView$Adapter;
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;
 
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->onAttachedToRecyclerView(Landroidx/recyclerview/widget/RecyclerView;)V
 
@@ -125,20 +118,22 @@
 
     invoke-virtual {p0}, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->getItemCount()I
 
-    move-result v0
-
-    add-int/lit8 v0, v0, -0x1
+    const/4 v0, 0x1
 
     if-ne p2, v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Landroidx/recyclerview/widget/RecyclerView$Adapter;
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;
 
-    add-int/lit8 p2, p2, -0x1
+    sub-int/2addr p2, v0
 
-    invoke-virtual {p0, p1, p2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->onBindViewHolder(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
+    invoke-virtual {p0, p1, p2}, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;->onBindViewHolder(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V
+
+    const/4 p0, 0x0
+
+    throw p0
 
     :cond_1
     :goto_0
@@ -177,9 +172,9 @@
     return-object p0
 
     :cond_0
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Landroidx/recyclerview/widget/RecyclerView$Adapter;
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;
 
-    invoke-virtual {p0, p1, p2}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->onCreateViewHolder(Landroid/view/ViewGroup;I)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    invoke-virtual {p0, p1, p2}, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;->onCreateViewHolder(Landroid/view/ViewGroup;I)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
     move-result-object p0
 
@@ -195,7 +190,7 @@
 
     invoke-super {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->onDetachedFromRecyclerView(Landroidx/recyclerview/widget/RecyclerView;)V
 
-    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Landroidx/recyclerview/widget/RecyclerView$Adapter;
+    iget-object p0, p0, Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectHorizontalView$b;->b:Lcom/xiaomi/mimoji/common/widget/autoselectview/AutoSelectAdapter;
 
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->onDetachedFromRecyclerView(Landroidx/recyclerview/widget/RecyclerView;)V
 

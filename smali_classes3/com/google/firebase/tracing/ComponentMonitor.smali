@@ -99,9 +99,9 @@
 
     if-eqz v1, :cond_0
 
-    new-instance v2, Lu7/a;
+    new-instance v2, Lw7/a;
 
-    invoke-direct {v2, v1, v0}, Lu7/a;-><init>(Ljava/lang/String;Lcom/google/firebase/components/Component;)V
+    invoke-direct {v2, v1, v0}, Lw7/a;-><init>(Ljava/lang/String;Lcom/google/firebase/components/Component;)V
 
     invoke-virtual {v0, v2}, Lcom/google/firebase/components/Component;->withFactory(Lcom/google/firebase/components/ComponentFactory;)Lcom/google/firebase/components/Component;
 

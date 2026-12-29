@@ -56,9 +56,7 @@
 
     invoke-static {v0, v1, p2, p3}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;J)V
 
-    new-instance v0, Lcom/google/common/util/concurrent/AbstractScheduledService$Scheduler$1;
-
-    move-object v2, v0
+    new-instance v2, Lcom/google/common/util/concurrent/AbstractScheduledService$Scheduler$1;
 
     move-wide v3, p0
 
@@ -68,7 +66,7 @@
 
     invoke-direct/range {v2 .. v7}, Lcom/google/common/util/concurrent/AbstractScheduledService$Scheduler$1;-><init>(JJLjava/util/concurrent/TimeUnit;)V
 
-    return-object v0
+    return-object v2
 .end method
 
 .method public static newFixedRateSchedule(JJLjava/util/concurrent/TimeUnit;)Lcom/google/common/util/concurrent/AbstractScheduledService$Scheduler;
@@ -94,9 +92,7 @@
 
     invoke-static {v0, v1, p2, p3}, Lcom/google/common/base/Preconditions;->checkArgument(ZLjava/lang/String;J)V
 
-    new-instance v0, Lcom/google/common/util/concurrent/AbstractScheduledService$Scheduler$2;
-
-    move-object v2, v0
+    new-instance v2, Lcom/google/common/util/concurrent/AbstractScheduledService$Scheduler$2;
 
     move-wide v3, p0
 
@@ -106,7 +102,7 @@
 
     invoke-direct/range {v2 .. v7}, Lcom/google/common/util/concurrent/AbstractScheduledService$Scheduler$2;-><init>(JJLjava/util/concurrent/TimeUnit;)V
 
-    return-object v0
+    return-object v2
 .end method
 
 

@@ -4,10 +4,10 @@
 
 
 # annotations
-.annotation build Lcom/google/common/annotations/Beta;
+.annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
-.annotation build Lcom/google/common/annotations/GwtIncompatible;
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
 .end annotation
 
 .annotation runtime Lcom/google/common/math/ElementTypesAreNonnullByDefault;
@@ -96,7 +96,7 @@
 .end method
 
 .method private static checkIndex(II)V
-    .locals 2
+    .locals 1
 
     if-ltz p0, :cond_0
 
@@ -107,11 +107,9 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const/16 v0, 0x46
+    const-string v0, "Quantile indexes must be between 0 and the scale, which is "
 
-    const-string v1, "Quantile indexes must be between 0 and the scale, which is "
-
-    invoke-static {v0, p1, v1}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -375,7 +373,7 @@
 
     invoke-static {p0, v0, p1}, Lcom/google/common/math/Quantiles;->swap([DII)V
 
-    goto :goto_3
+    return-void
 
     :cond_3
     if-eq v6, v1, :cond_4
@@ -383,7 +381,6 @@
     invoke-static {p0, p1, p2}, Lcom/google/common/math/Quantiles;->swap([DII)V
 
     :cond_4
-    :goto_3
     return-void
 .end method
 
@@ -500,33 +497,25 @@
     :cond_1
     add-int/lit8 v0, v0, 0x1
 
-    move v3, v0
+    move p1, v0
 
     :goto_1
-    if-gt v3, p2, :cond_2
+    if-gt p1, p2, :cond_2
 
-    aget p1, p0, v3
+    aget p4, p0, p1
 
-    if-ne p1, v1, :cond_2
+    if-ne p4, v1, :cond_2
 
-    add-int/lit8 v3, v3, 0x1
+    add-int/lit8 p1, p1, 0x1
 
     goto :goto_1
 
     :cond_2
-    if-gt v3, p2, :cond_3
+    if-gt p1, p2, :cond_3
 
-    add-int/lit8 v6, v1, 0x1
+    add-int/lit8 p4, v1, 0x1
 
-    move-object v2, p0
-
-    move v4, p2
-
-    move-object v5, p3
-
-    move v7, p5
-
-    invoke-static/range {v2 .. v7}, Lcom/google/common/math/Quantiles;->selectAllInPlace([III[DII)V
+    invoke-static/range {p0 .. p5}, Lcom/google/common/math/Quantiles;->selectAllInPlace([III[DII)V
 
     :cond_3
     return-void
@@ -535,7 +524,7 @@
 .method private static selectInPlace(I[DII)V
     .locals 5
 
-    if-ne p0, p2, :cond_3
+    if-ne p0, p2, :cond_2
 
     add-int/lit8 p0, p2, 0x1
 
@@ -560,27 +549,26 @@
     goto :goto_0
 
     :cond_1
-    if-eq v0, p2, :cond_2
+    if-eq v0, p2, :cond_4
 
     invoke-static {p1, v0, p2}, Lcom/google/common/math/Quantiles;->swap([DII)V
 
-    :cond_2
     return-void
 
-    :cond_3
+    :cond_2
     :goto_1
-    if-le p3, p2, :cond_5
+    if-le p3, p2, :cond_4
 
     invoke-static {p1, p2, p3}, Lcom/google/common/math/Quantiles;->partition([DII)I
 
     move-result v0
 
-    if-lt v0, p0, :cond_4
+    if-lt v0, p0, :cond_3
 
     add-int/lit8 p3, v0, -0x1
 
-    :cond_4
-    if-gt v0, p0, :cond_3
+    :cond_3
+    if-gt v0, p0, :cond_2
 
     add-int/lit8 v0, v0, 0x1
 
@@ -588,7 +576,7 @@
 
     goto :goto_1
 
-    :cond_5
+    :cond_4
     return-void
 .end method
 

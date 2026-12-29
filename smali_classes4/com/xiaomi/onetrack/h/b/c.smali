@@ -151,14 +151,12 @@
 
     invoke-static {v1}, Lcom/xiaomi/onetrack/util/o;->b(Ljava/io/Closeable;)V
 
-    move-object v1, p0
-
-    goto :goto_0
+    return-object p0
 
     :catchall_0
     move-exception p0
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_0
     move-exception p0
@@ -186,10 +184,9 @@
 
     invoke-static {v1}, Lcom/xiaomi/onetrack/util/o;->b(Ljava/io/Closeable;)V
 
-    :goto_0
     return-object v1
 
-    :goto_1
+    :goto_0
     invoke-static {v1}, Lcom/xiaomi/onetrack/util/o;->b(Ljava/io/Closeable;)V
 
     throw p0

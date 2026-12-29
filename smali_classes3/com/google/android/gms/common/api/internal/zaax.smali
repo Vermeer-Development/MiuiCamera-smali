@@ -8,9 +8,6 @@
 
 # instance fields
 .field private final zaa:Lcom/google/android/gms/common/api/internal/zabi;
-    .annotation runtime Lorg/checkerframework/checker/initialization/qual/NotOnlyInitialized;
-    .end annotation
-.end field
 
 
 # direct methods
@@ -89,9 +86,7 @@
 
     iget-object p0, p0, Lcom/google/android/gms/common/api/internal/zabi;->zag:Lcom/google/android/gms/common/api/internal/zabe;
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object v0
+    sget-object v0, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     iput-object v0, p0, Lcom/google/android/gms/common/api/internal/zabe;->zad:Ljava/util/Set;
 

@@ -69,13 +69,13 @@
 
     iput-object v4, p0, Lcom/miui/extravideo/interpolation/MediaInterpolator;->mInterpolatorJNI:Lcom/miui/extravideo/interpolation/InterpolatorJNI;
 
-    move v5, p1
-
-    move v6, p2
-
     move v7, p1
 
     move v8, p2
+
+    move v5, p1
+
+    move v6, p2
 
     move v9, p3
 
@@ -151,12 +151,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

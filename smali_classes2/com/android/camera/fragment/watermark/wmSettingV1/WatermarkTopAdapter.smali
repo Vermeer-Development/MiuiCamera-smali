@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LF2/b;
+.implements LH2/b;
 
 
 # annotations
@@ -18,13 +18,13 @@
         "Landroidx/recyclerview/widget/RecyclerView$Adapter<",
         "Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;",
         ">;",
-        "LF2/b;"
+        "LH2/b;"
     }
 .end annotation
 
 
 # instance fields
-.field public a:Lcom/android/camera/fragment/top/a0;
+.field public a:Lcom/android/camera/fragment/top/W;
 
 .field public b:Ljava/util/ArrayList;
 
@@ -60,7 +60,7 @@
 
     check-cast p1, Landroid/widget/FrameLayout$LayoutParams;
 
-    const v1, 0x7f080763
+    const v1, 0x7f080764
 
     invoke-virtual {v0, v1}, Landroid/content/Context;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
@@ -131,7 +131,7 @@
 
 
 # virtual methods
-.method public final Q3()V
+.method public final S3()V
     .locals 11
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -153,20 +153,20 @@
 
     if-nez v1, :cond_0
 
-    return-void
+    goto/16 :goto_1
 
     :cond_0
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getApplication()Landroid/app/Application;
 
     move-result-object v1
 
-    invoke-static {v1}, Lb3/d;->f(Landroid/content/Context;)Z
+    invoke-static {v1}, Ld3/e;->e(Landroid/content/Context;)Z
 
     move-result v1
 
     const-string v2, "onPunchInLocationChanged->isAllowShowLocation->"
 
-    invoke-static {v2, v1}, LA/P;->f(Ljava/lang/String;Z)Ljava/lang/String;
+    invoke-static {v2, v1}, LAc/N;->f(Ljava/lang/String;Z)Ljava/lang/String;
 
     move-result-object v2
 
@@ -174,17 +174,17 @@
 
     invoke-static {v3, v2, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {}, Lq3/b;->j()Lq3/b;
+    invoke-static {}, Ls3/b;->j()Ls3/b;
 
     move-result-object v2
 
-    iget-object v2, v2, Lq3/b;->a:Lq3/a;
+    iget-object v2, v2, Ls3/b;->a:Ls3/a;
 
-    invoke-interface {v2}, Lq3/a;->b()Landroid/location/Location;
+    invoke-interface {v2}, Ls3/a;->b()Landroid/location/Location;
 
     move-result-object v2
 
-    invoke-static {v2}, Lxa/a;->d(Landroid/location/Location;)Ljava/lang/String;
+    invoke-static {v2}, Lza/a;->d(Landroid/location/Location;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -194,7 +194,7 @@
 
     if-eqz v4, :cond_1
 
-    invoke-static {}, Lb3/d;->b()Ljava/lang/String;
+    invoke-static {}, Ld3/e;->b()Ljava/lang/String;
 
     move-result-object v2
 
@@ -215,7 +215,7 @@
 
     const/4 v5, 0x0
 
-    invoke-static {v4, v5}, Lb3/d;->d(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v5}, Ld3/e;->c(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -225,7 +225,7 @@
 
     const-string v6, "complete_address"
 
-    invoke-static {v5, v6}, Lb3/d;->d(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v6}, Ld3/e;->c(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -286,16 +286,17 @@
 
     move-result-object v7
 
-    check-cast v7, LF2/g;
+    check-cast v7, LH2/h;
 
-    iget-object v8, v7, LF2/g;->f:Lcom/xiaomi/cam/watermark/b;
+    iget-object v8, v7, LH2/h;->f:Lcom/xiaomi/cam/watermark/b;
 
     if-nez v8, :cond_2
 
+    :goto_1
     return-void
 
     :cond_2
-    invoke-virtual {v8}, Lcom/xiaomi/cam/watermark/b;->r()Ljava/lang/String;
+    invoke-virtual {v8}, Lcom/xiaomi/cam/watermark/b;->u()Ljava/lang/String;
 
     move-result-object v9
 
@@ -309,7 +310,7 @@
 
     if-eqz v1, :cond_4
 
-    invoke-virtual {v8}, Lcom/xiaomi/cam/watermark/b;->n0()Ljava/lang/String;
+    invoke-virtual {v8}, Lcom/xiaomi/cam/watermark/b;->z0()Ljava/lang/String;
 
     move-result-object v9
 
@@ -321,43 +322,45 @@
 
     iget-object v9, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
 
-    invoke-virtual {v8, v9, v2, v5}, Lcom/xiaomi/cam/watermark/b;->Z(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v8, v9, v2, v5}, Lcom/xiaomi/cam/watermark/b;->l0(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_3
     iget-object v9, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
 
-    invoke-virtual {v8, v9, v2, v4}, Lcom/xiaomi/cam/watermark/b;->Z(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v8, v9, v2, v4}, Lcom/xiaomi/cam/watermark/b;->l0(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_1
+    goto :goto_2
 
     :cond_4
-    invoke-virtual {v8, v0}, Lcom/xiaomi/cam/watermark/b;->j(Z)V
+    invoke-virtual {v8, v0}, Lcom/xiaomi/cam/watermark/b;->k(Z)V
 
-    :goto_1
-    invoke-virtual {v8}, Lcom/xiaomi/cam/watermark/b;->F()Z
+    :goto_2
+    invoke-virtual {v8}, Lcom/xiaomi/cam/watermark/b;->J()Z
 
     move-result v9
 
     if-eqz v9, :cond_7
 
-    iget-object v9, v8, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
-
-    invoke-virtual {v9}, Lx9/M;->o()Ljava/util/LinkedHashMap;
+    invoke-virtual {v8}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
 
     move-result-object v9
 
-    new-instance v10, LF2/e;
+    invoke-virtual {v9}, Ly9/M;->n()Ljava/util/LinkedHashMap;
 
-    invoke-direct {v10, v1, v8, v2, v4}, LF2/e;-><init>(ZLcom/xiaomi/cam/watermark/b;Ljava/lang/String;Ljava/lang/String;)V
+    move-result-object v9
+
+    new-instance v10, LH2/e;
+
+    invoke-direct {v10, v1, v8, v2, v4}, LH2/e;-><init>(ZLcom/xiaomi/cam/watermark/b;Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {v9, v10}, Ljava/util/LinkedHashMap;->forEach(Ljava/util/function/BiConsumer;)V
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_5
-    invoke-static {v8}, Lb3/d;->e(Lcom/xiaomi/cam/watermark/b;)Ljava/lang/String;
+    invoke-static {v8}, Ld3/e;->d(Lcom/xiaomi/cam/watermark/b;)Ljava/lang/String;
 
     move-result-object v9
 
@@ -367,28 +370,26 @@
 
     move-result-object v10
 
-    invoke-virtual {v8, v10, v9}, Lcom/xiaomi/cam/watermark/b;->Y(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-virtual {v8, v10, v9}, Lcom/xiaomi/cam/watermark/b;->k0(Landroid/content/Context;Ljava/lang/String;)V
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_6
-    invoke-virtual {v8, v0}, Lcom/xiaomi/cam/watermark/b;->j(Z)V
+    invoke-virtual {v8, v0}, Lcom/xiaomi/cam/watermark/b;->k(Z)V
 
     :cond_7
-    :goto_2
-    new-instance v9, LF2/f;
+    :goto_3
+    new-instance v9, LH2/f;
+
+    invoke-direct {v9, p0, v8}, LH2/f;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;Lcom/xiaomi/cam/watermark/b;)V
+
+    new-instance v8, LH2/g;
 
     const/4 v10, 0x0
 
-    invoke-direct {v9, p0, v8, v10}, LF2/f;-><init>(LF2/b;Lcom/xiaomi/cam/watermark/b;I)V
+    invoke-direct {v8, v10, p0, v7}, LH2/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    new-instance v8, LA3/s;
-
-    const/4 v10, 0x1
-
-    invoke-direct {v8, v10, p0, v7}, LA3/s;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
-    invoke-static {v9, v8}, Lb3/a;->a(Ljava/util/concurrent/Callable;Ljava/util/function/Consumer;)V
+    invoke-static {v9, v8}, Ld3/b;->a(Ljava/util/concurrent/Callable;Ljava/util/function/Consumer;)V
 
     goto :goto_0
 
@@ -406,7 +407,7 @@
         }
     .end annotation
 
-    sget-object v0, LH2/e$c;->a:LH2/e;
+    sget-object v0, LJ2/d$c;->a:LJ2/d;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -416,7 +417,7 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, LH2/e;->h(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, LJ2/d;->h(Ljava/lang/String;)V
 
     iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
 
@@ -450,7 +451,7 @@
 
     move-result-object v1
 
-    check-cast v1, LF2/g;
+    check-cast v1, LH2/h;
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
@@ -466,7 +467,7 @@
     const/4 v2, 0x0
 
     :goto_1
-    iput-boolean v2, v1, LF2/g;->a:Z
+    iput-boolean v2, v1, LH2/h;->a:Z
 
     goto :goto_0
 
@@ -506,9 +507,9 @@
 
     move-result-object p0
 
-    check-cast p0, LF2/g;
+    check-cast p0, LH2/h;
 
-    iput-object p2, p0, LF2/g;->c:Landroid/graphics/Bitmap;
+    iput-object p2, p0, LH2/h;->c:Landroid/graphics/Bitmap;
 
     :cond_1
     :goto_0
@@ -529,63 +530,60 @@
         .end annotation
     .end param
 
-    move-object v4, p1
+    check-cast p1, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;
 
-    check-cast v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
 
-    iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
+    if-nez v0, :cond_0
 
-    if-nez p1, :cond_0
-
-    goto/16 :goto_a
+    goto :goto_0
 
     :cond_0
-    iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->b:Ljava/util/ArrayList;
+    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->b:Ljava/util/ArrayList;
 
-    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    invoke-virtual {v0, p2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object v0
 
-    move-object v3, p1
+    check-cast v0, LH2/h;
 
-    check-cast v3, LF2/g;
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    new-instance p1, Ljava/lang/StringBuilder;
+    const-string v2, "onBindViewHolder: name > "
 
-    const-string v0, "onBindViewHolder: name > "
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iget-object v2, v0, LH2/h;->g:Ljava/lang/String;
 
-    iget-object v0, v3, LF2/g;->g:Ljava/lang/String;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object v1
 
-    move-result-object p1
+    const/4 v2, 0x0
 
-    const/4 v0, 0x0
+    new-array v3, v2, [Ljava/lang/Object;
 
-    new-array v1, v0, [Ljava/lang/Object;
+    const-string v4, "WatermarkTopAdapter"
 
-    const-string v2, "WatermarkTopAdapter"
+    invoke-static {v4, v1, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-static {v2, p1, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    iget-object v1, v0, LH2/h;->c:Landroid/graphics/Bitmap;
 
-    iget-object p1, v3, LF2/g;->c:Landroid/graphics/Bitmap;
+    if-nez v1, :cond_1
 
-    if-nez p1, :cond_1
-
-    goto/16 :goto_a
+    :goto_0
+    return-void
 
     :cond_1
-    iget-object v1, v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;->a:Lcom/android/camera/fragment/watermark/wmSettingV1/view/CustomBorderImageView;
+    iget-object v3, p1, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;->a:Lcom/android/camera/fragment/watermark/wmSettingV1/view/CustomBorderImageView;
 
-    invoke-virtual {v1, p1}, Lcom/android/camera/fragment/watermark/wmSettingV1/view/CustomBorderImageView;->setRoundBackground(Landroid/graphics/Bitmap;)V
+    invoke-virtual {v3, v1}, Lcom/android/camera/fragment/watermark/wmSettingV1/view/CustomBorderImageView;->setRoundBackground(Landroid/graphics/Bitmap;)V
 
-    iget-object v1, v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;->a:Lcom/android/camera/fragment/watermark/wmSettingV1/view/CustomBorderImageView;
+    iget-object v3, p1, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;->a:Lcom/android/camera/fragment/watermark/wmSettingV1/view/CustomBorderImageView;
 
-    invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+    invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v5
 
@@ -605,33 +603,33 @@
 
     iput v6, v5, Landroid/widget/FrameLayout$LayoutParams;->height:I
 
-    invoke-virtual {p1}, Landroid/graphics/Bitmap;->getWidth()I
+    invoke-virtual {v1}, Landroid/graphics/Bitmap;->getWidth()I
 
     move-result v7
 
     mul-int/2addr v7, v6
 
-    invoke-virtual {p1}, Landroid/graphics/Bitmap;->getHeight()I
+    invoke-virtual {v1}, Landroid/graphics/Bitmap;->getHeight()I
 
-    move-result p1
+    move-result v1
 
-    div-int/2addr v7, p1
+    div-int/2addr v7, v1
 
     iput v7, v5, Landroid/widget/FrameLayout$LayoutParams;->width:I
 
-    invoke-virtual {v1, v5}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {v3, v5}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object p1, v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;->c:Landroid/widget/TextView;
+    iget-object v1, p1, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;->c:Landroid/widget/TextView;
 
     const/4 v5, 0x1
 
-    invoke-virtual {p1, v5}, Landroid/widget/TextView;->setSelected(Z)V
+    invoke-virtual {v1, v5}, Landroid/widget/TextView;->setSelected(Z)V
 
-    iget-object v6, v3, LF2/g;->d:Ljava/lang/String;
+    iget-object v6, v0, LH2/h;->d:Ljava/lang/String;
 
-    iget-object v7, v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;->d:Lcom/android/camera/fragment/watermark/wmSettingV1/view/WatermarkItemCheckBox;
+    iget-object v7, p1, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;->d:Lcom/android/camera/fragment/watermark/wmSettingV1/view/WatermarkItemCheckBox;
 
-    if-eqz v6, :cond_2
+    if-eqz v6, :cond_3
 
     const-string v8, "onBindViewHolder: "
 
@@ -639,59 +637,89 @@
 
     move-result-object v8
 
-    new-array v9, v0, [Ljava/lang/Object;
+    new-array v9, v2, [Ljava/lang/Object;
 
-    invoke-static {v2, v8, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v4, v8, v9}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual {p1, v6}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    iget-object v4, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
 
-    invoke-virtual {v7, v6}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+    invoke-static {v4}, Llc/N;->b(Landroid/content/Context;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_2
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    const-string/jumbo v8, "\u200f\u2066"
+
+    invoke-direct {v4, v8}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v4, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string/jumbo v8, "\u2069"
+
+    invoke-virtual {v4, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v1, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+
+    goto :goto_1
 
     :cond_2
-    iget-boolean v2, v3, LF2/g;->a:Z
+    invoke-virtual {v1, v6}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object v8, v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;->b:Landroid/widget/ImageView;
-
-    if-eqz v2, :cond_4
-
-    iget-boolean v2, v3, LF2/g;->b:Z
-
-    if-nez v2, :cond_3
-
-    invoke-virtual {v8, v0}, Landroid/widget/ImageView;->setVisibility(I)V
+    :goto_1
+    invoke-virtual {v7, v6}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
     :cond_3
+    iget-boolean v4, v0, LH2/h;->a:Z
+
+    iget-object v8, p1, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;->b:Landroid/widget/ImageView;
+
+    if-eqz v4, :cond_5
+
+    iget-boolean v4, v0, LH2/h;->b:Z
+
+    if-nez v4, :cond_4
+
+    invoke-virtual {v8, v2}, Landroid/widget/ImageView;->setVisibility(I)V
+
+    :cond_4
     invoke-virtual {v7, v5}, Lcom/android/camera/fragment/watermark/wmSettingV1/view/WatermarkItemCheckBox;->setChecked(Z)V
 
-    iget-object v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
+    iget-object v4, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
 
     filled-new-array {v6}, [Ljava/lang/Object;
 
     move-result-object v6
 
-    const v9, 0x7f141228
+    const v9, 0x7f1413b9
 
-    invoke-virtual {v2, v9, v6}, Landroid/content/Context;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v4, v9, v6}, Landroid/content/Context;->getString(I[Ljava/lang/Object;)Ljava/lang/String;
 
-    move-result-object v2
+    move-result-object v4
 
-    invoke-virtual {v7, v2}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
+    invoke-virtual {v7, v4}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
+    goto :goto_2
 
-    :cond_4
-    const/16 v2, 0x8
+    :cond_5
+    const/16 v4, 0x8
 
-    invoke-virtual {v8, v2}, Landroid/widget/ImageView;->setVisibility(I)V
+    invoke-virtual {v8, v4}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    invoke-virtual {v7, v0}, Lcom/android/camera/fragment/watermark/wmSettingV1/view/WatermarkItemCheckBox;->setChecked(Z)V
+    invoke-virtual {v7, v2}, Lcom/android/camera/fragment/watermark/wmSettingV1/view/WatermarkItemCheckBox;->setChecked(Z)V
 
     invoke-virtual {v7, v6}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :goto_0
-    sget-object v2, LY/a;->f:LY/a;
+    :goto_2
+    sget-object v4, La0/a;->f:La0/a;
 
-    invoke-virtual {v2}, LY/a;->m()Z
+    invoke-virtual {v4}, La0/a;->m()Z
 
     move-result v6
 
@@ -699,9 +727,9 @@
 
     const v10, 0x7f060b0a
 
-    if-eqz v6, :cond_5
+    if-eqz v6, :cond_6
 
-    const v6, 0x7f080764
+    const v6, 0x7f080765
 
     invoke-virtual {v8, v6}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -711,12 +739,12 @@
 
     move-result v6
 
-    invoke-virtual {p1, v6}, Landroid/widget/TextView;->setTextColor(I)V
+    invoke-virtual {v1, v6}, Landroid/widget/TextView;->setTextColor(I)V
 
-    goto :goto_1
+    goto :goto_3
 
-    :cond_5
-    const v6, 0x7f080763
+    :cond_6
+    const v6, 0x7f080764
 
     invoke-virtual {v8, v6}, Landroid/widget/ImageView;->setImageResource(I)V
 
@@ -726,75 +754,75 @@
 
     move-result v6
 
-    invoke-virtual {p1, v6}, Landroid/widget/TextView;->setTextColor(I)V
+    invoke-virtual {v1, v6}, Landroid/widget/TextView;->setTextColor(I)V
 
-    :goto_1
-    iget-object v6, v3, LF2/g;->c:Landroid/graphics/Bitmap;
+    :goto_3
+    iget-object v6, v0, LH2/h;->c:Landroid/graphics/Bitmap;
 
     invoke-static {v6, v8}, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->g(Landroid/graphics/Bitmap;Landroid/widget/ImageView;)V
 
-    sget-object v6, Lx9/H;->a:Lx9/H;
+    sget-object v6, Ly9/I;->m:Ly9/I;
 
-    invoke-static {}, Lx9/H;->f()Z
-
-    move-result v6
-
-    if-eqz v6, :cond_6
-
-    invoke-static {}, LW9/s;->c()Z
+    invoke-virtual {v6}, Ly9/H;->f()Z
 
     move-result v6
 
-    if-eqz v6, :cond_6
+    if-eqz v6, :cond_7
 
-    goto :goto_2
+    invoke-static {}, LY9/o;->c()Z
 
-    :cond_6
-    move v5, v0
+    move-result v6
 
-    :goto_2
-    iget-object v6, v4, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;->e:Landroid/view/View;
-
-    if-eqz v5, :cond_7
-
-    invoke-static {v6}, LM/i;->i(Landroid/view/View;)V
-
-    goto :goto_3
-
-    :cond_7
-    invoke-static {v6}, LM/i;->d(Landroid/view/View;)V
-
-    :goto_3
-    invoke-virtual {v2}, LY/a;->m()Z
-
-    move-result v2
-
-    iget-boolean v8, v3, LF2/g;->a:Z
-
-    if-eqz v5, :cond_8
-
-    const/high16 v5, 0x3f800000    # 1.0f
+    if-eqz v6, :cond_7
 
     goto :goto_4
 
-    :cond_8
-    const v5, 0x3e99999a    # 0.3f
+    :cond_7
+    move v5, v2
 
     :goto_4
-    if-eqz v6, :cond_9
+    iget-object v6, p1, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;->e:Landroid/view/View;
 
-    invoke-virtual {v6, v5}, Landroid/view/View;->setAlpha(F)V
+    if-eqz v5, :cond_8
 
-    :cond_9
-    if-eqz v7, :cond_e
+    invoke-static {v6}, LO/h;->i(Landroid/view/View;)V
 
-    iget-object v5, v7, Lcom/android/camera/fragment/watermark/wmSettingV1/view/WatermarkItemCheckBox;->d:Lmiuix/visual/check/BorderLayout;
+    goto :goto_5
 
-    if-nez v5, :cond_a
+    :cond_8
+    invoke-static {v6}, LO/h;->d(Landroid/view/View;)V
+
+    :goto_5
+    invoke-virtual {v4}, La0/a;->m()Z
+
+    move-result v4
+
+    iget-boolean v8, v0, LH2/h;->a:Z
+
+    if-eqz v5, :cond_9
+
+    const/high16 v5, 0x3f800000    # 1.0f
 
     goto :goto_6
 
+    :cond_9
+    const v5, 0x3e99999a    # 0.3f
+
+    :goto_6
+    if-eqz v6, :cond_a
+
+    invoke-virtual {v6, v5}, Landroid/view/View;->setAlpha(F)V
+
     :cond_a
+    if-eqz v7, :cond_f
+
+    iget-object v5, v7, Lcom/android/camera/fragment/watermark/wmSettingV1/view/WatermarkItemCheckBox;->d:Lmiuix/visual/check/BorderLayout;
+
+    if-nez v5, :cond_b
+
+    goto :goto_8
+
+    :cond_b
     invoke-virtual {v7}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
 
     move-result-object v5
@@ -807,106 +835,97 @@
 
     move-result-object v11
 
-    const v12, 0x7f080d26
+    const v12, 0x7f080d2a
 
     invoke-static {v5, v12, v11}, Landroidx/core/content/res/ResourcesCompat;->getDrawable(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Landroid/graphics/drawable/Drawable;
 
     move-result-object v5
 
-    if-nez v5, :cond_b
+    if-nez v5, :cond_c
 
-    goto :goto_6
+    goto :goto_8
 
-    :cond_b
-    if-eqz v2, :cond_c
+    :cond_c
+    if-eqz v4, :cond_d
 
     invoke-static {}, Lcom/android/camera/data/data/s;->x()I
 
     move-result v11
 
-    invoke-static {v11, v0}, LY/a;->e(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {v11, v2}, La0/a;->e(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object v11
 
     invoke-virtual {v5, v11}, Landroid/graphics/drawable/Drawable;->setColorFilter(Landroid/graphics/ColorFilter;)V
 
-    goto :goto_5
+    goto :goto_7
 
-    :cond_c
+    :cond_d
     invoke-virtual {v5}, Landroid/graphics/drawable/Drawable;->clearColorFilter()V
 
-    :goto_5
+    :goto_7
     iget-object v7, v7, Lcom/android/camera/fragment/watermark/wmSettingV1/view/WatermarkItemCheckBox;->d:Lmiuix/visual/check/BorderLayout;
 
     invoke-virtual {v7, v5}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
-    if-eqz v8, :cond_d
+    if-eqz v8, :cond_e
 
-    const/16 v0, 0xff
-
-    :cond_d
-    invoke-virtual {v5, v0}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
+    const/16 v2, 0xff
 
     :cond_e
-    :goto_6
-    iget-object v0, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
-
-    if-eqz v2, :cond_f
-
-    invoke-virtual {v0, v10}, Landroid/content/Context;->getColor(I)I
-
-    move-result v0
-
-    goto :goto_7
+    invoke-virtual {v5, v2}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
 
     :cond_f
-    invoke-virtual {v0, v9}, Landroid/content/Context;->getColor(I)I
-
-    move-result v0
-
-    :goto_7
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTextColor(I)V
-
-    if-eqz v2, :cond_10
-
-    iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
-
-    const v0, 0x7f060b09
-
     :goto_8
-    invoke-virtual {p1, v0}, Landroid/content/Context;->getColor(I)I
+    iget-object v2, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
 
-    move-result p1
+    if-eqz v4, :cond_10
+
+    invoke-virtual {v2, v10}, Landroid/content/Context;->getColor(I)I
+
+    move-result v2
 
     goto :goto_9
 
     :cond_10
-    iget-object p1, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
+    invoke-virtual {v2, v9}, Landroid/content/Context;->getColor(I)I
 
-    const v0, 0x7f060b08
-
-    goto :goto_8
+    move-result v2
 
     :goto_9
-    invoke-virtual {v1, p1}, Lcom/android/camera/fragment/watermark/wmSettingV1/view/CustomBorderImageView;->setBorderColor(I)V
+    invoke-virtual {v1, v2}, Landroid/widget/TextView;->setTextColor(I)V
+
+    if-eqz v4, :cond_11
+
+    iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
+
+    const v2, 0x7f060b09
+
+    :goto_a
+    invoke-virtual {v1, v2}, Landroid/content/Context;->getColor(I)I
+
+    move-result v1
+
+    goto :goto_b
+
+    :cond_11
+    iget-object v1, p0, Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;->c:Landroid/content/Context;
+
+    const v2, 0x7f060b08
+
+    goto :goto_a
+
+    :goto_b
+    invoke-virtual {v3, v1}, Lcom/android/camera/fragment/watermark/wmSettingV1/view/CustomBorderImageView;->setBorderColor(I)V
 
     invoke-virtual {v6}, Landroid/view/View;->getWidth()I
 
-    new-instance p1, LF2/c;
+    new-instance v1, LH2/c;
 
-    const/4 v5, 0x0
+    invoke-direct {v1, p0, p2, v0, p1}, LH2/c;-><init>(Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter;ILH2/h;Lcom/android/camera/fragment/watermark/wmSettingV1/WatermarkTopAdapter$ViewHolder;)V
 
-    move-object v0, p1
+    invoke-virtual {v6, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    move-object v1, p0
-
-    move v2, p2
-
-    invoke-direct/range {v0 .. v5}, LF2/c;-><init>(Ljava/lang/Object;ILjava/lang/Object;Ljava/lang/Object;I)V
-
-    invoke-virtual {v6, p1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
-
-    :goto_a
     return-void
 .end method
 
@@ -923,7 +942,7 @@
 
     const/4 p2, 0x0
 
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

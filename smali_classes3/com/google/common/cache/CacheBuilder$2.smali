@@ -1,9 +1,6 @@
 .class Lcom/google/common/cache/CacheBuilder$2;
-.super Ljava/lang/Object;
+.super Lcom/google/common/base/Ticker;
 .source "SourceFile"
-
-# interfaces
-.implements Lcom/google/common/base/Supplier;
 
 
 # annotations
@@ -16,45 +13,22 @@
     name = null
 .end annotation
 
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "Ljava/lang/Object;",
-        "Lcom/google/common/base/Supplier<",
-        "Lcom/google/common/cache/AbstractCache$StatsCounter;",
-        ">;"
-    }
-.end annotation
-
 
 # direct methods
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lcom/google/common/base/Ticker;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public get()Lcom/google/common/cache/AbstractCache$StatsCounter;
-    .locals 0
+.method public read()J
+    .locals 2
 
-    .line 2
-    new-instance p0, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;
+    const-wide/16 v0, 0x0
 
-    invoke-direct {p0}, Lcom/google/common/cache/AbstractCache$SimpleStatsCounter;-><init>()V
-
-    return-object p0
-.end method
-
-.method public bridge synthetic get()Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Lcom/google/common/cache/CacheBuilder$2;->get()Lcom/google/common/cache/AbstractCache$StatsCounter;
-
-    move-result-object p0
-
-    return-object p0
+    return-wide v0
 .end method

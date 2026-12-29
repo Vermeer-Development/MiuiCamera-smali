@@ -24,7 +24,7 @@
         "()V",
         "Landroidx/sqlite/db/SupportSQLiteDatabase;",
         "db",
-        "Lkf/A;",
+        "Lnf/x;",
         "onOpenPrepackagedDatabase",
         "(Landroidx/sqlite/db/SupportSQLiteDatabase;)V",
         "room-runtime_release"

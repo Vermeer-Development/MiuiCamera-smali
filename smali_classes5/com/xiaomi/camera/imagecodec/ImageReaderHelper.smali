@@ -51,74 +51,73 @@
 
     const-string p0, "-default"
 
-    invoke-static {p1, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :pswitch_0
     const-string p0, "-jpeg"
 
-    invoke-static {p1, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :pswitch_1
     const-string p0, "-videosnap"
 
-    invoke-static {p1, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :pswitch_2
     const-string p0, "-raw"
 
-    invoke-static {p1, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :pswitch_3
     const-string p0, "-yuv"
 
-    invoke-static {p1, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :pswitch_4
     const-string p0, "-imagepool"
 
-    invoke-static {p1, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :pswitch_5
     const-string p0, "-effect"
 
-    invoke-static {p1, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    goto :goto_1
+    return-object p0
 
     :pswitch_6
     const-string p0, "-orignal"
 
-    invoke-static {p1, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    :goto_1
     return-object p0
 
     :pswitch_data_0
@@ -187,7 +186,7 @@
     :goto_0
     if-nez p2, :cond_0
 
-    return-void
+    goto :goto_1
 
     :cond_0
     const/4 v0, 0x1
@@ -204,26 +203,20 @@
     .catch Ljava/lang/IllegalAccessException; {:try_start_1 .. :try_end_1} :catch_2
     .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_1 .. :try_end_1} :catch_1
 
-    goto :goto_3
+    goto :goto_1
 
     :catch_1
     move-exception p0
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     goto :goto_1
 
     :catch_2
     move-exception p0
 
-    goto :goto_2
+    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
     :goto_1
-    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
-
-    goto :goto_3
-
-    :goto_2
-    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
-
-    :goto_3
     return-void
 .end method

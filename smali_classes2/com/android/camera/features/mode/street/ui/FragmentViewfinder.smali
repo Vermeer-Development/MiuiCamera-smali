@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LV3/r1;
+.implements LX3/r1;
 
 
 # instance fields
@@ -25,7 +25,7 @@
 
 .field public i:Z
 
-.field public j:LI7/a;
+.field public j:LK7/a;
 
 .field public k:Ljava/util/ArrayList;
     .annotation system Ldalvik/annotation/Signature;
@@ -57,7 +57,7 @@
     .end annotation
 .end field
 
-.field public final n:LO1/x;
+.field public final n:LQ1/x;
 
 
 # direct methods
@@ -70,7 +70,7 @@
 
     const/high16 v1, -0x40800000    # -1.0f
 
-    invoke-static {v0, v1}, Lic/f;->d(Ljava/lang/String;F)F
+    invoke-static {v0, v1}, Lkc/f;->d(Ljava/lang/String;F)F
 
     move-result v0
 
@@ -98,16 +98,16 @@
 
     iput-boolean v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->i:Z
 
-    new-instance v0, LO1/x;
+    new-instance v0, LQ1/x;
 
-    invoke-direct {v0, p0}, LO1/x;-><init>(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)V
+    invoke-direct {v0, p0}, LQ1/x;-><init>(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)V
 
-    iput-object v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->n:LO1/x;
+    iput-object v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->n:LQ1/x;
 
     return-void
 .end method
 
-.method public static synthetic Wc(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)Ljava/lang/String;
+.method public static synthetic id(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -115,7 +115,7 @@
     return-object p0
 .end method
 
-.method public static synthetic vd(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)Ljava/lang/String;
+.method public static synthetic yd(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)Ljava/lang/String;
     .locals 0
 
     iget-object p0, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
@@ -125,7 +125,7 @@
 
 
 # virtual methods
-.method public final Pd(Ljava/util/ArrayList;Landroid/view/View;Z)V
+.method public final Rd(Ljava/util/ArrayList;Landroid/view/View;Z)V
     .locals 5
     .annotation build Landroid/annotation/SuppressLint;
         value = {
@@ -194,7 +194,7 @@
 
     if-eqz p3, :cond_2
 
-    invoke-static {v3}, Ls0/e;->b(F)I
+    invoke-static {v3}, Lu0/d;->b(F)I
 
     move-result p3
 
@@ -206,7 +206,7 @@
     goto :goto_2
 
     :cond_2
-    invoke-static {v3}, Ls0/e;->b(F)I
+    invoke-static {v3}, Lu0/d;->b(F)I
 
     move-result p3
 
@@ -264,23 +264,23 @@
     add-float/2addr v2, p3
 
     :goto_3
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object p3
 
-    const-class v1, Lf0/s0;
+    const-class v1, Lh0/y0;
 
-    invoke-virtual {p3, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p3, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p3
 
-    check-cast p3, Lf0/s0;
+    check-cast p3, Lh0/y0;
 
-    invoke-virtual {p3}, Lf0/s0;->b()I
+    invoke-virtual {p3}, Lh0/y0;->b()I
 
     move-result p3
 
-    invoke-static {p3}, Ls0/b;->p(I)Landroid/graphics/Rect;
+    invoke-static {p3}, Lu0/b;->p(I)Landroid/graphics/Rect;
 
     move-result-object p3
 
@@ -339,7 +339,7 @@
     return-void
 .end method
 
-.method public final Xd(I)V
+.method public final ae(I)V
     .locals 11
     .annotation build Lcom/android/camera/jacoco/JacocoForceIgnore;
     .end annotation
@@ -355,11 +355,11 @@
     goto/16 :goto_1
 
     :cond_0
-    sget-boolean v0, LG7/b;->i:Z
+    sget-boolean v0, LI7/c;->i:Z
 
-    sget-object v0, LG7/b$b;->a:LG7/b;
+    sget-object v0, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v0}, LG7/b;->b()Landroid/util/SparseArray;
+    invoke-virtual {v0}, LI7/c;->b()Landroid/util/SparseArray;
 
     move-result-object v1
 
@@ -378,11 +378,11 @@
 
     move-result-object p1
 
-    check-cast p1, LI7/a;
+    check-cast p1, LK7/a;
 
-    iput-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->j:LI7/a;
+    iput-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->j:LK7/a;
 
-    iget p1, p1, LI7/a;->c:F
+    iget p1, p1, LK7/a;->c:F
 
     iget v1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->c:F
 
@@ -394,12 +394,12 @@
 
     if-nez p1, :cond_2
 
-    return-void
+    goto/16 :goto_1
 
     :cond_2
     iget-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->f:Lcom/android/camera/features/mode/street/ui/ViewfinderView;
 
-    iget-object v0, v0, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v0, v0, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -409,9 +409,9 @@
 
     invoke-virtual {p1}, Landroid/view/View;->invalidate()V
 
-    iget-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->j:LI7/a;
+    iget-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->j:LK7/a;
 
-    iget p1, p1, LI7/a;->c:F
+    iget p1, p1, LK7/a;->c:F
 
     iput p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->c:F
 
@@ -425,7 +425,7 @@
 
     iget-object v3, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->b:Landroid/graphics/PointF;
 
-    const-class v4, Lb0/m0;
+    const-class v4, Ld0/l0;
 
     if-gez p1, :cond_3
 
@@ -433,19 +433,19 @@
 
     iput v1, v3, Landroid/graphics/PointF;->y:F
 
-    invoke-virtual {p0, v1, v1}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->re(FF)V
+    invoke-virtual {p0, v1, v1}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->ve(FF)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object p0
-
-    invoke-virtual {p0, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p0
 
-    check-cast p0, Lb0/m0;
+    invoke-virtual {p0, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    invoke-virtual {p0, v2}, Lb0/m0;->h(Landroid/graphics/RectF;)V
+    move-result-object p0
+
+    check-cast p0, Ld0/l0;
+
+    invoke-virtual {p0, v2}, Ld0/l0;->h(Landroid/graphics/RectF;)V
 
     return-void
 
@@ -591,17 +591,17 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->g:Landroid/animation/ValueAnimator;
 
-    new-instance v0, LO1/C;
+    new-instance v0, LQ1/C;
 
-    invoke-direct {v0, p0}, LO1/C;-><init>(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)V
+    invoke-direct {v0, p0}, LQ1/C;-><init>(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)V
 
     invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
     iget-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->g:Landroid/animation/ValueAnimator;
 
-    new-instance v0, LO1/D;
+    new-instance v0, LQ1/D;
 
-    invoke-direct {v0, p0}, LO1/D;-><init>(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)V
+    invoke-direct {v0, p0}, LQ1/D;-><init>(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)V
 
     invoke-virtual {p1, v0}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
@@ -616,19 +616,19 @@
 
     iget v1, v3, Landroid/graphics/PointF;->y:F
 
-    invoke-virtual {p0, p1, v1}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->re(FF)V
+    invoke-virtual {p0, p1, v1}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->ve(FF)V
 
-    invoke-static {}, LZ/a;->a()Lb0/a1;
-
-    move-result-object p1
-
-    invoke-virtual {p1, v4}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p1
 
-    check-cast p1, Lb0/m0;
+    invoke-virtual {p1, v4}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
-    invoke-virtual {p1, v2}, Lb0/m0;->h(Landroid/graphics/RectF;)V
+    move-result-object p1
+
+    check-cast p1, Ld0/l0;
+
+    invoke-virtual {p1, v2}, Ld0/l0;->h(Landroid/graphics/RectF;)V
 
     iget-object p1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
 
@@ -665,115 +665,19 @@
     invoke-static {p1, v1, v0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :goto_0
-    invoke-virtual {p0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->oe()V
+    invoke-virtual {p0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->se()V
 
     :cond_6
     :goto_1
     return-void
+
+    nop
 
     :array_0
     .array-data 4
         0x0
         0x3f800000    # 1.0f
     .end array-data
-.end method
-
-.method public final fe(Ljava/util/ArrayList;)V
-    .locals 6
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/util/ArrayList<",
-            "Landroid/graphics/RectF;",
-            ">;)V"
-        }
-    .end annotation
-
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v0
-
-    const v1, 0x7f071303
-
-    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimension(I)F
-
-    move-result v0
-
-    new-instance v1, Landroid/graphics/RectF;
-
-    iget-object p0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->e:Landroid/graphics/RectF;
-
-    iget v2, p0, Landroid/graphics/RectF;->left:F
-
-    sub-float v3, v2, v0
-
-    iget v4, p0, Landroid/graphics/RectF;->top:F
-
-    sub-float v5, v4, v0
-
-    add-float/2addr v2, v0
-
-    add-float/2addr v4, v0
-
-    invoke-direct {v1, v3, v5, v2, v4}, Landroid/graphics/RectF;-><init>(FFFF)V
-
-    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    new-instance v1, Landroid/graphics/RectF;
-
-    iget v2, p0, Landroid/graphics/RectF;->left:F
-
-    sub-float v3, v2, v0
-
-    iget v4, p0, Landroid/graphics/RectF;->bottom:F
-
-    sub-float v5, v4, v0
-
-    add-float/2addr v2, v0
-
-    add-float/2addr v4, v0
-
-    invoke-direct {v1, v3, v5, v2, v4}, Landroid/graphics/RectF;-><init>(FFFF)V
-
-    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    new-instance v1, Landroid/graphics/RectF;
-
-    iget v2, p0, Landroid/graphics/RectF;->right:F
-
-    sub-float v3, v2, v0
-
-    iget v4, p0, Landroid/graphics/RectF;->top:F
-
-    sub-float v5, v4, v0
-
-    add-float/2addr v2, v0
-
-    add-float/2addr v4, v0
-
-    invoke-direct {v1, v3, v5, v2, v4}, Landroid/graphics/RectF;-><init>(FFFF)V
-
-    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    new-instance v1, Landroid/graphics/RectF;
-
-    iget v2, p0, Landroid/graphics/RectF;->right:F
-
-    sub-float v3, v2, v0
-
-    iget p0, p0, Landroid/graphics/RectF;->bottom:F
-
-    sub-float v4, p0, v0
-
-    add-float/2addr v2, v0
-
-    add-float/2addr p0, v0
-
-    invoke-direct {v1, v3, v4, v2, p0}, Landroid/graphics/RectF;-><init>(FFFF)V
-
-    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    return-void
 .end method
 
 .method public final getFragmentId()I
@@ -930,351 +834,101 @@
     return-void
 .end method
 
-.method public final me()V
-    .locals 3
+.method public final je(Ljava/util/ArrayList;)V
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/ArrayList<",
+            "Landroid/graphics/RectF;",
+            ">;)V"
+        }
+    .end annotation
 
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-static {v0}, Lcom/android/camera/module/O;->n(I)Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
 
     move-result-object v0
 
-    const-class v1, Lf0/s0;
+    const v1, 0x7f071303
 
-    invoke-virtual {v0, v1}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Lf0/s0;
-
-    invoke-virtual {v0}, Lf0/s0;->b()I
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimension(I)F
 
     move-result v0
-
-    invoke-static {v0}, Ls0/b;->p(I)Landroid/graphics/Rect;
-
-    move-result-object v0
-
-    iput-object v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->d:Landroid/graphics/Rect;
-
-    iget-object v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->f:Lcom/android/camera/features/mode/street/ui/ViewfinderView;
-
-    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v0
-
-    check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
-
-    iget-object v1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->d:Landroid/graphics/Rect;
-
-    iget v2, v1, Landroid/graphics/Rect;->top:I
-
-    iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
-
-    iget v2, v1, Landroid/graphics/Rect;->left:I
-
-    iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
-
-    const/4 v2, -0x1
-
-    iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->width:I
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
-
-    move-result v1
-
-    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->height:I
-
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-static {v0}, Lcom/android/camera/data/data/l;->k(I)I
-
-    move-result v0
-
-    invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->Xd(I)V
-
-    return-void
-.end method
-
-.method public final oe()V
-    .locals 10
-
-    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
-
-    invoke-static {v0}, Lcom/android/camera/module/O;->n(I)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_9
-
-    iget-object v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->j:LI7/a;
-
-    iget v0, v0, LI7/a;->d:I
-
-    if-gez v0, :cond_0
-
-    goto/16 :goto_4
-
-    :cond_0
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    iget-object v1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->j:LI7/a;
-
-    iget v1, v1, LI7/a;->d:I
-
-    const/4 v2, 0x1
-
-    const/4 v3, 0x0
-
-    if-eq v1, v2, :cond_3
-
-    const/4 v2, 0x2
-
-    if-eq v1, v2, :cond_2
-
-    const/4 v2, 0x3
-
-    if-eq v1, v2, :cond_1
-
-    goto/16 :goto_3
-
-    :cond_1
-    invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->fe(Ljava/util/ArrayList;)V
 
     new-instance v1, Landroid/graphics/RectF;
 
-    iget-object v2, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->e:Landroid/graphics/RectF;
+    iget-object p0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->e:Landroid/graphics/RectF;
 
-    iget v4, v2, Landroid/graphics/RectF;->left:F
+    iget v2, p0, Landroid/graphics/RectF;->left:F
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    sub-float v3, v2, v0
 
-    move-result-object v5
+    iget v4, p0, Landroid/graphics/RectF;->top:F
 
-    const v6, 0x7f071305
+    sub-float v5, v4, v0
 
-    invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getDimension(I)F
+    add-float/2addr v2, v0
 
-    move-result v5
+    add-float/2addr v4, v0
 
-    sub-float/2addr v4, v5
+    invoke-direct {v1, v3, v5, v2, v4}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    iget v5, v2, Landroid/graphics/RectF;->top:F
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {v2}, Landroid/graphics/RectF;->height()F
+    new-instance v1, Landroid/graphics/RectF;
 
-    move-result v7
+    iget v2, p0, Landroid/graphics/RectF;->left:F
 
-    const v8, 0x3e99999a    # 0.3f
+    sub-float v3, v2, v0
 
-    mul-float/2addr v7, v8
+    iget v4, p0, Landroid/graphics/RectF;->bottom:F
 
-    add-float/2addr v7, v5
+    sub-float v5, v4, v0
 
-    iget v5, v2, Landroid/graphics/RectF;->left:F
+    add-float/2addr v2, v0
 
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+    add-float/2addr v4, v0
 
-    move-result-object v9
+    invoke-direct {v1, v3, v5, v2, v4}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    invoke-virtual {v9, v6}, Landroid/content/res/Resources;->getDimension(I)F
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    move-result v6
+    new-instance v1, Landroid/graphics/RectF;
 
-    const/high16 v9, 0x40000000    # 2.0f
+    iget v2, p0, Landroid/graphics/RectF;->right:F
 
-    mul-float/2addr v6, v9
+    sub-float v3, v2, v0
 
-    add-float/2addr v6, v5
+    iget v4, p0, Landroid/graphics/RectF;->top:F
 
-    iget v5, v2, Landroid/graphics/RectF;->bottom:F
+    sub-float v5, v4, v0
 
-    invoke-virtual {v2}, Landroid/graphics/RectF;->height()F
+    add-float/2addr v2, v0
 
-    move-result v2
+    add-float/2addr v4, v0
 
-    mul-float/2addr v2, v8
+    invoke-direct {v1, v3, v5, v2, v4}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    sub-float/2addr v5, v2
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-direct {v1, v4, v7, v6, v5}, Landroid/graphics/RectF;-><init>(FFFF)V
+    new-instance v1, Landroid/graphics/RectF;
 
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    iget v2, p0, Landroid/graphics/RectF;->right:F
 
-    goto :goto_3
+    sub-float v3, v2, v0
 
-    :cond_2
-    invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->fe(Ljava/util/ArrayList;)V
+    iget p0, p0, Landroid/graphics/RectF;->bottom:F
 
-    goto :goto_3
+    sub-float v4, p0, v0
 
-    :cond_3
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+    add-float/2addr v2, v0
 
-    move-result-object v1
+    add-float/2addr p0, v0
 
-    if-nez v1, :cond_4
+    invoke-direct {v1, v3, v4, v2, p0}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    return-void
+    invoke-virtual {p1, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :cond_4
-    iget-object v4, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->k:Ljava/util/ArrayList;
-
-    invoke-virtual {v4}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    move-result-object v4
-
-    :goto_0
-    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v5
-
-    if-eqz v5, :cond_5
-
-    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Ljava/lang/Integer;
-
-    invoke-virtual {v5}, Ljava/lang/Integer;->intValue()I
-
-    move-result v5
-
-    invoke-virtual {v1, v5}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
-
-    move-result-object v5
-
-    invoke-virtual {p0, v0, v5, v2}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->Pd(Ljava/util/ArrayList;Landroid/view/View;Z)V
-
-    goto :goto_0
-
-    :cond_5
-    iget-object v4, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->l:Ljava/util/ArrayList;
-
-    invoke-virtual {v4}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    move-result-object v4
-
-    :goto_1
-    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v5
-
-    if-eqz v5, :cond_6
-
-    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, Ljava/lang/Integer;
-
-    invoke-virtual {v5}, Ljava/lang/Integer;->intValue()I
-
-    move-result v5
-
-    invoke-virtual {v1, v5}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
-
-    move-result-object v5
-
-    invoke-virtual {p0, v0, v5, v3}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->Pd(Ljava/util/ArrayList;Landroid/view/View;Z)V
-
-    goto :goto_1
-
-    :cond_6
-    const v4, 0x7f0b08cd
-
-    invoke-virtual {v1, v4}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
-
-    move-result-object v1
-
-    check-cast v1, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/TopBarRecyclerView;
-
-    if-eqz v1, :cond_7
-
-    move v4, v3
-
-    :goto_2
-    invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
-
-    move-result v5
-
-    if-ge v4, v5, :cond_7
-
-    invoke-virtual {v1, v4}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v5
-
-    invoke-virtual {p0, v0, v5, v2}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->Pd(Ljava/util/ArrayList;Landroid/view/View;Z)V
-
-    add-int/lit8 v4, v4, 0x1
-
-    goto :goto_2
-
-    :cond_7
-    :goto_3
-    iget-object v1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->m:Ljava/util/ArrayList;
-
-    if-eqz v1, :cond_8
-
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_9
-
-    :cond_8
-    iget-object v1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
-
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    const-string/jumbo v4, "updateCoverBlockDirectly cropRatio:"
-
-    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v4, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->c:F
-
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    const-string v4, " count:"
-
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    move-result v4
-
-    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    new-array v3, v3, [Ljava/lang/Object;
-
-    invoke-static {v1, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    iput-object v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->m:Ljava/util/ArrayList;
-
-    iget-object p0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->f:Lcom/android/camera/features/mode/street/ui/ViewfinderView;
-
-    iput-object v0, p0, Lcom/android/camera/features/mode/street/ui/ViewfinderView;->e:Ljava/util/ArrayList;
-
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    :cond_9
-    :goto_4
     return-void
 .end method
 
@@ -1283,7 +937,7 @@
 
     if-nez p3, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->oe()V
+    invoke-virtual {p0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->se()V
 
     :cond_0
     return-void
@@ -1300,7 +954,7 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->n:LO1/x;
+    iget-object v1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->n:LQ1/x;
 
     invoke-virtual {v0, v1}, Landroid/view/ViewTreeObserver;->removeOnGlobalLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
 
@@ -1356,7 +1010,7 @@
     :cond_1
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->u0(Z)V
+    invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->t0(Z)V
 
     return-void
 .end method
@@ -1384,93 +1038,12 @@
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
 
-    invoke-virtual {p0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->me()V
+    invoke-virtual {p0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->qe()V
 
     return-void
 .end method
 
-.method public final re(FF)V
-    .locals 2
-
-    iget-object v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->e:Landroid/graphics/RectF;
-
-    if-nez v0, :cond_0
-
-    return-void
-
-    :cond_0
-    iput p1, v0, Landroid/graphics/RectF;->left:F
-
-    iput p2, v0, Landroid/graphics/RectF;->top:F
-
-    iget-object v1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->d:Landroid/graphics/Rect;
-
-    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
-
-    move-result v1
-
-    int-to-float v1, v1
-
-    sub-float/2addr v1, p1
-
-    iput v1, v0, Landroid/graphics/RectF;->right:F
-
-    iget-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->d:Landroid/graphics/Rect;
-
-    invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
-
-    move-result p1
-
-    int-to-float p1, p1
-
-    sub-float/2addr p1, p2
-
-    iput p1, v0, Landroid/graphics/RectF;->bottom:F
-
-    iget-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->f:Lcom/android/camera/features/mode/street/ui/ViewfinderView;
-
-    invoke-virtual {p1, v0}, Lcom/android/camera/features/mode/street/ui/ViewfinderView;->setViewfinderRect(Landroid/graphics/RectF;)V
-
-    invoke-virtual {p0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->oe()V
-
-    return-void
-.end method
-
-.method public final register(LS3/f;)V
-    .locals 1
-
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LS3/f;)V
-
-    const-class v0, LV3/r1;
-
-    check-cast p1, LS3/g;
-
-    invoke-virtual {p1, v0, p0}, LS3/g;->a(Ljava/lang/Class;LS3/a;)V
-
-    return-void
-.end method
-
-.method public final ri()V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->i:Z
-
-    sget-boolean v0, LG7/b;->i:Z
-
-    sget-object v0, LG7/b$b;->a:LG7/b;
-
-    invoke-virtual {v0}, LG7/b;->h()I
-
-    move-result v0
-
-    invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->Xd(I)V
-
-    return-void
-.end method
-
-.method public final sb(ZZ)V
+.method public final qb(ZZ)V
     .locals 7
     .annotation build Lcom/android/camera/jacoco/JacocoIgnore;
         ignore = false
@@ -1484,17 +1057,17 @@
 
     const/4 v2, 0x1
 
-    invoke-static {}, LZ5/e;->Q2()Z
+    invoke-static {}, Lb6/d;->L2()Z
 
     move-result v3
 
     if-eqz v3, :cond_b
 
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Le0/o;->O()Z
+    invoke-virtual {v3}, Lg0/s;->O()Z
 
     move-result v3
 
@@ -1513,15 +1086,15 @@
     goto/16 :goto_6
 
     :cond_0
-    sget-object v3, LG7/b$b;->a:LG7/b;
+    sget-object v3, LI7/c$b;->a:LI7/c;
 
-    invoke-virtual {v3}, LG7/b;->b()Landroid/util/SparseArray;
+    invoke-virtual {v3}, LI7/c;->b()Landroid/util/SparseArray;
 
     move-result-object v3
 
     iget v4, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
 
-    invoke-static {v4}, Lcom/android/camera/data/data/l;->k(I)I
+    invoke-static {v4}, Lcom/android/camera/data/data/k;->k(I)I
 
     move-result v4
 
@@ -1540,16 +1113,16 @@
 
     move-result-object v4
 
-    check-cast v4, LI7/a;
+    check-cast v4, LK7/a;
 
-    iput-object v4, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->j:LI7/a;
+    iput-object v4, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->j:LK7/a;
 
     if-nez v4, :cond_2
 
-    return-void
+    goto/16 :goto_6
 
     :cond_2
-    iget-object v4, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->n:LO1/x;
+    iget-object v4, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->n:LQ1/x;
 
     if-eqz p1, :cond_4
 
@@ -1566,9 +1139,9 @@
 
     move-result-object v6
 
-    check-cast v6, LI7/a;
+    check-cast v6, LK7/a;
 
-    iget v6, v6, LI7/a;->d:I
+    iget v6, v6, LK7/a;->d:I
 
     if-ne v6, v2, :cond_3
 
@@ -1651,9 +1224,9 @@
 
     iput-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->h:Landroid/animation/ValueAnimator;
 
-    new-instance p2, LO1/A;
+    new-instance p2, LQ1/A;
 
-    invoke-direct {p2, p0}, LO1/A;-><init>(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)V
+    invoke-direct {p2, p0}, LQ1/A;-><init>(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)V
 
     invoke-virtual {p1, p2}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
@@ -1670,9 +1243,9 @@
 
     iput-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->h:Landroid/animation/ValueAnimator;
 
-    new-instance p2, LO1/B;
+    new-instance p2, LQ1/B;
 
-    invoke-direct {p2, p0}, LO1/B;-><init>(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)V
+    invoke-direct {p2, p0}, LQ1/B;-><init>(Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;)V
 
     invoke-virtual {p1, p2}, Landroid/animation/ValueAnimator;->addListener(Landroid/animation/Animator$AnimatorListener;)V
 
@@ -1693,9 +1266,9 @@
 
     iget-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->h:Landroid/animation/ValueAnimator;
 
-    new-instance p2, LO1/y;
+    new-instance p2, LQ1/y;
 
-    invoke-direct {p2, p0, v1}, LO1/y;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {p2, p0, v1}, LQ1/y;-><init>(Landroid/view/View$OnCreateContextMenuListener;I)V
 
     invoke-virtual {p1, p2}, Landroid/animation/ValueAnimator;->addUpdateListener(Landroid/animation/ValueAnimator$AnimatorUpdateListener;)V
 
@@ -1730,36 +1303,38 @@
     :goto_4
     invoke-virtual {p2, v3}, Landroid/view/View;->setAlpha(F)V
 
-    invoke-static {}, LV3/v0;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/v0;->impl()Ljava/util/Optional;
 
     move-result-object p2
 
-    new-instance v0, LF3/q;
+    new-instance v0, LC/F0;
 
-    invoke-direct {v0, v2, p0, p1}, LF3/q;-><init>(ILcom/android/camera/fragment/BaseFragment;Z)V
+    invoke-direct {v0, p0, p1, v2}, LC/F0;-><init>(Ljava/lang/Object;ZI)V
 
     invoke-virtual {p2, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
     :goto_5
-    invoke-static {}, LZ/a;->a()Lb0/a1;
+    invoke-static {}, Lb0/a;->a()Ld0/X0;
 
     move-result-object p1
 
-    const-class p2, Lb0/m0;
+    const-class p2, Ld0/l0;
 
-    invoke-virtual {p1, p2}, Lea/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lb0/m0;
+    check-cast p1, Ld0/l0;
 
     iget-object p0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->e:Landroid/graphics/RectF;
 
-    invoke-virtual {p1, p0}, Lb0/m0;->h(Landroid/graphics/RectF;)V
+    invoke-virtual {p1, p0}, Ld0/l0;->h(Landroid/graphics/RectF;)V
 
     :cond_b
     :goto_6
     return-void
+
+    nop
 
     :array_0
     .array-data 4
@@ -1774,7 +1349,389 @@
     .end array-data
 .end method
 
-.method public final u0(Z)V
+.method public final qe()V
+    .locals 3
+
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-static {v0}, Lcom/android/camera/module/J;->n(I)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
+
+    move-result-object v0
+
+    const-class v1, Lh0/y0;
+
+    invoke-virtual {v0, v1}, Lga/b;->v(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lh0/y0;
+
+    invoke-virtual {v0}, Lh0/y0;->b()I
+
+    move-result v0
+
+    invoke-static {v0}, Lu0/b;->p(I)Landroid/graphics/Rect;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->d:Landroid/graphics/Rect;
+
+    iget-object v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->f:Lcom/android/camera/features/mode/street/ui/ViewfinderView;
+
+    invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/FrameLayout$LayoutParams;
+
+    iget-object v1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->d:Landroid/graphics/Rect;
+
+    iget v2, v1, Landroid/graphics/Rect;->top:I
+
+    iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->topMargin:I
+
+    iget v2, v1, Landroid/graphics/Rect;->left:I
+
+    iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->leftMargin:I
+
+    const/4 v2, -0x1
+
+    iput v2, v0, Landroid/widget/FrameLayout$LayoutParams;->width:I
+
+    invoke-virtual {v1}, Landroid/graphics/Rect;->height()I
+
+    move-result v1
+
+    iput v1, v0, Landroid/widget/FrameLayout$LayoutParams;->height:I
+
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-static {v0}, Lcom/android/camera/data/data/k;->k(I)I
+
+    move-result v0
+
+    invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->ae(I)V
+
+    return-void
+.end method
+
+.method public final register(LU3/f;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->register(LU3/f;)V
+
+    const-class v0, LX3/r1;
+
+    check-cast p1, LU3/g;
+
+    invoke-virtual {p1, v0, p0}, LU3/g;->a(Ljava/lang/Class;LU3/a;)V
+
+    return-void
+.end method
+
+.method public final se()V
+    .locals 10
+
+    iget v0, p0, Lcom/android/camera/fragment/BaseFragment;->mCurrentMode:I
+
+    invoke-static {v0}, Lcom/android/camera/module/J;->n(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_9
+
+    iget-object v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->j:LK7/a;
+
+    iget v0, v0, LK7/a;->d:I
+
+    if-gez v0, :cond_0
+
+    goto/16 :goto_4
+
+    :cond_0
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iget-object v1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->j:LK7/a;
+
+    iget v1, v1, LK7/a;->d:I
+
+    const/4 v2, 0x1
+
+    const/4 v3, 0x0
+
+    if-eq v1, v2, :cond_3
+
+    const/4 v2, 0x2
+
+    if-eq v1, v2, :cond_2
+
+    const/4 v2, 0x3
+
+    if-eq v1, v2, :cond_1
+
+    goto/16 :goto_3
+
+    :cond_1
+    invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->je(Ljava/util/ArrayList;)V
+
+    new-instance v1, Landroid/graphics/RectF;
+
+    iget-object v2, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->e:Landroid/graphics/RectF;
+
+    iget v4, v2, Landroid/graphics/RectF;->left:F
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v5
+
+    const v6, 0x7f071305
+
+    invoke-virtual {v5, v6}, Landroid/content/res/Resources;->getDimension(I)F
+
+    move-result v5
+
+    sub-float/2addr v4, v5
+
+    iget v5, v2, Landroid/graphics/RectF;->top:F
+
+    invoke-virtual {v2}, Landroid/graphics/RectF;->height()F
+
+    move-result v7
+
+    const v8, 0x3e99999a    # 0.3f
+
+    mul-float/2addr v7, v8
+
+    add-float/2addr v7, v5
+
+    iget v5, v2, Landroid/graphics/RectF;->left:F
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v9
+
+    invoke-virtual {v9, v6}, Landroid/content/res/Resources;->getDimension(I)F
+
+    move-result v6
+
+    const/high16 v9, 0x40000000    # 2.0f
+
+    mul-float/2addr v6, v9
+
+    add-float/2addr v6, v5
+
+    iget v5, v2, Landroid/graphics/RectF;->bottom:F
+
+    invoke-virtual {v2}, Landroid/graphics/RectF;->height()F
+
+    move-result v2
+
+    mul-float/2addr v2, v8
+
+    sub-float/2addr v5, v2
+
+    invoke-direct {v1, v4, v7, v6, v5}, Landroid/graphics/RectF;-><init>(FFFF)V
+
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_3
+
+    :cond_2
+    invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->je(Ljava/util/ArrayList;)V
+
+    goto :goto_3
+
+    :cond_3
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getActivity()Landroidx/fragment/app/FragmentActivity;
+
+    move-result-object v1
+
+    if-nez v1, :cond_4
+
+    goto/16 :goto_4
+
+    :cond_4
+    iget-object v4, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->k:Ljava/util/ArrayList;
+
+    invoke-virtual {v4}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v4
+
+    :goto_0
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_5
+
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ljava/lang/Integer;
+
+    invoke-virtual {v5}, Ljava/lang/Integer;->intValue()I
+
+    move-result v5
+
+    invoke-virtual {v1, v5}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+
+    move-result-object v5
+
+    invoke-virtual {p0, v0, v5, v2}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->Rd(Ljava/util/ArrayList;Landroid/view/View;Z)V
+
+    goto :goto_0
+
+    :cond_5
+    iget-object v4, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->l:Ljava/util/ArrayList;
+
+    invoke-virtual {v4}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    move-result-object v4
+
+    :goto_1
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_6
+
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Ljava/lang/Integer;
+
+    invoke-virtual {v5}, Ljava/lang/Integer;->intValue()I
+
+    move-result v5
+
+    invoke-virtual {v1, v5}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+
+    move-result-object v5
+
+    invoke-virtual {p0, v0, v5, v3}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->Rd(Ljava/util/ArrayList;Landroid/view/View;Z)V
+
+    goto :goto_1
+
+    :cond_6
+    const v4, 0x7f0b08cd
+
+    invoke-virtual {v1, v4}, Landroid/app/Activity;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/android/camera2/compat/theme/custom/mm/top/extratopbar/TopBarRecyclerView;
+
+    if-eqz v1, :cond_7
+
+    move v4, v3
+
+    :goto_2
+    invoke-virtual {v1}, Landroid/view/ViewGroup;->getChildCount()I
+
+    move-result v5
+
+    if-ge v4, v5, :cond_7
+
+    invoke-virtual {v1, v4}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
+
+    move-result-object v5
+
+    invoke-virtual {p0, v0, v5, v2}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->Rd(Ljava/util/ArrayList;Landroid/view/View;Z)V
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_2
+
+    :cond_7
+    :goto_3
+    iget-object v1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->m:Ljava/util/ArrayList;
+
+    if-eqz v1, :cond_8
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_9
+
+    :cond_8
+    iget-object v1, p0, Lcom/xiaomi/camera/base/ui/fragments/BaseFragmentV2;->TAG:Ljava/lang/String;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    const-string/jumbo v4, "updateCoverBlockDirectly cropRatio:"
+
+    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v4, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->c:F
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    const-string v4, " count:"
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v4
+
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    new-array v3, v3, [Ljava/lang/Object;
+
+    invoke-static {v1, v2, v3}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    iput-object v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->m:Ljava/util/ArrayList;
+
+    iget-object p0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->f:Lcom/android/camera/features/mode/street/ui/ViewfinderView;
+
+    iput-object v0, p0, Lcom/android/camera/features/mode/street/ui/ViewfinderView;->e:Ljava/util/ArrayList;
+
+    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+
+    :cond_9
+    :goto_4
+    return-void
+.end method
+
+.method public final si()V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->i:Z
+
+    sget-boolean v0, LI7/c;->i:Z
+
+    sget-object v0, LI7/c$b;->a:LI7/c;
+
+    invoke-virtual {v0}, LI7/c;->h()I
+
+    move-result v0
+
+    invoke-virtual {p0, v0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->ae(I)V
+
+    return-void
+.end method
+
+.method public final t0(Z)V
     .locals 0
 
     iget-object p0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->f:Lcom/android/camera/features/mode/street/ui/ViewfinderView;
@@ -1794,16 +1751,16 @@
     return-void
 .end method
 
-.method public final unRegister(LS3/f;)V
+.method public final unRegister(LU3/f;)V
     .locals 1
 
-    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LS3/f;)V
+    invoke-super {p0, p1}, Lcom/android/camera/fragment/AbstractFragment;->unRegister(LU3/f;)V
 
-    const-class v0, LV3/r1;
+    const-class v0, LX3/r1;
 
-    check-cast p1, LS3/g;
+    check-cast p1, LU3/g;
 
-    invoke-virtual {p1, v0, p0}, LS3/g;->b(Ljava/lang/Class;LS3/a;)V
+    invoke-virtual {p1, v0, p0}, LU3/g;->b(Ljava/lang/Class;LU3/a;)V
 
     return-void
 .end method
@@ -1817,7 +1774,54 @@
 
     invoke-super {p0, p1, p2}, Lcom/android/camera/fragment/AbstractFragment;->updateView(Landroid/view/View;Landroid/os/Bundle;)V
 
-    invoke-virtual {p0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->me()V
+    invoke-virtual {p0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->qe()V
+
+    return-void
+.end method
+
+.method public final ve(FF)V
+    .locals 2
+
+    iget-object v0, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->e:Landroid/graphics/RectF;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, v0, Landroid/graphics/RectF;->left:F
+
+    iput p2, v0, Landroid/graphics/RectF;->top:F
+
+    iget-object v1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->d:Landroid/graphics/Rect;
+
+    invoke-virtual {v1}, Landroid/graphics/Rect;->width()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    sub-float/2addr v1, p1
+
+    iput v1, v0, Landroid/graphics/RectF;->right:F
+
+    iget-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->d:Landroid/graphics/Rect;
+
+    invoke-virtual {p1}, Landroid/graphics/Rect;->height()I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    sub-float/2addr p1, p2
+
+    iput p1, v0, Landroid/graphics/RectF;->bottom:F
+
+    iget-object p1, p0, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->f:Lcom/android/camera/features/mode/street/ui/ViewfinderView;
+
+    invoke-virtual {p1, v0}, Lcom/android/camera/features/mode/street/ui/ViewfinderView;->setViewfinderRect(Landroid/graphics/RectF;)V
+
+    invoke-virtual {p0}, Lcom/android/camera/features/mode/street/ui/FragmentViewfinder;->se()V
 
     return-void
 .end method

@@ -2,506 +2,282 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/view/MenuItem;
-
 
 # instance fields
-.field public final a:I
+.field public a:Landroid/content/Context;
 
-.field public b:Ljava/lang/CharSequence;
+.field public b:Landroid/widget/LinearLayout;
 
-.field public c:Ljava/lang/CharSequence;
+.field public c:LQh/c;
 
-.field public d:Landroid/content/Intent;
+.field public d:LQh/d;
 
-.field public e:C
+.field public e:Z
 
-.field public f:C
+.field public f:F
 
-.field public g:Landroid/graphics/drawable/Drawable;
+.field public g:Z
 
-.field public final h:Landroid/content/Context;
+.field public h:F
 
-.field public i:I
+.field public i:F
 
+.field public j:Z
 
-# direct methods
-.method public constructor <init>(Landroid/content/Context;ILjava/lang/CharSequence;)V
-    .locals 1
+.field public k:I
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    const/16 v0, 0x10
-
-    iput v0, p0, LOh/a;->i:I
-
-    iput-object p1, p0, LOh/a;->h:Landroid/content/Context;
-
-    iput p2, p0, LOh/a;->a:I
-
-    iput-object p3, p0, LOh/a;->b:Ljava/lang/CharSequence;
-
-    return-void
-.end method
+.field public l:LOh/a$a;
 
 
 # virtual methods
-.method public final collapseActionView()Z
-    .locals 0
+.method public final a()F
+    .locals 7
 
-    const/4 p0, 0x0
+    iget v0, p0, LOh/a;->f:F
 
-    return p0
-.end method
+    iget-object v1, p0, LOh/a;->a:Landroid/content/Context;
 
-.method public final expandActionView()Z
-    .locals 0
+    invoke-virtual {v1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
-    const/4 p0, 0x0
+    move-result-object v1
 
-    return p0
-.end method
+    iget-object v2, p0, LOh/a;->b:Landroid/widget/LinearLayout;
 
-.method public final getActionProvider()Landroid/view/ActionProvider;
-    .locals 0
+    invoke-virtual {v2}, Landroid/view/View;->getMeasuredHeight()I
 
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    move-result v2
 
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
+    iget-object v3, p0, LOh/a;->c:LQh/c;
 
-    throw p0
-.end method
+    invoke-virtual {v3}, Landroid/view/View;->getMeasuredHeight()I
 
-.method public final getActionView()Landroid/view/View;
-    .locals 0
+    move-result v3
 
-    const/4 p0, 0x0
+    sub-int/2addr v2, v3
 
-    return-object p0
-.end method
+    iget-object v3, p0, LOh/a;->d:LQh/d;
 
-.method public final getAlphabeticShortcut()C
-    .locals 0
+    invoke-virtual {v3}, Landroid/view/View;->getPaddingTop()I
 
-    iget-char p0, p0, LOh/a;->f:C
+    move-result v3
 
-    return p0
-.end method
+    sub-int/2addr v2, v3
 
-.method public final getGroupId()I
-    .locals 0
+    iget-object v3, p0, LOh/a;->d:LQh/d;
 
-    const/4 p0, 0x0
+    invoke-virtual {v3}, Landroid/view/View;->getPaddingBottom()I
 
-    return p0
-.end method
+    move-result v3
 
-.method public final getIcon()Landroid/graphics/drawable/Drawable;
-    .locals 0
+    sub-int/2addr v2, v3
 
-    iget-object p0, p0, LOh/a;->g:Landroid/graphics/drawable/Drawable;
+    if-gtz v2, :cond_0
 
-    return-object p0
-.end method
+    return v0
 
-.method public final getIntent()Landroid/content/Intent;
-    .locals 0
+    :cond_0
+    new-instance v3, Landroid/text/TextPaint;
 
-    iget-object p0, p0, LOh/a;->d:Landroid/content/Intent;
+    iget-object p0, p0, LOh/a;->d:LQh/d;
 
-    return-object p0
-.end method
+    invoke-virtual {p0}, Landroid/widget/TextView;->getPaint()Landroid/text/TextPaint;
 
-.method public final getItemId()I
-    .locals 0
+    move-result-object p0
 
-    iget p0, p0, LOh/a;->a:I
+    invoke-direct {v3, p0}, Landroid/text/TextPaint;-><init>(Landroid/graphics/Paint;)V
 
-    return p0
-.end method
+    invoke-virtual {v3, v0}, Landroid/graphics/Paint;->setTextSize(F)V
 
-.method public final getMenuInfo()Landroid/view/ContextMenu$ContextMenuInfo;
-    .locals 0
+    invoke-virtual {v3}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
 
-    const/4 p0, 0x0
+    move-result-object p0
 
-    return-object p0
-.end method
+    iget v4, p0, Landroid/graphics/Paint$FontMetrics;->descent:F
 
-.method public final getNumericShortcut()C
-    .locals 0
+    iget p0, p0, Landroid/graphics/Paint$FontMetrics;->ascent:F
 
-    iget-char p0, p0, LOh/a;->e:C
+    sub-float/2addr v4, p0
 
-    return p0
-.end method
+    float-to-double v4, v4
 
-.method public final getOrder()I
-    .locals 0
+    invoke-static {v4, v5}, Ljava/lang/Math;->ceil(D)D
 
-    const/4 p0, 0x0
+    move-result-wide v4
 
-    return p0
-.end method
+    double-to-int p0, v4
 
-.method public final getSubMenu()Landroid/view/SubMenu;
-    .locals 0
+    const/high16 v4, 0x40000000    # 2.0f
 
-    const/4 p0, 0x0
+    div-float v4, v0, v4
 
-    return-object p0
-.end method
+    invoke-virtual {v1}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
 
-.method public final getTitle()Ljava/lang/CharSequence;
-    .locals 0
+    move-result-object v1
 
-    iget-object p0, p0, LOh/a;->b:Ljava/lang/CharSequence;
+    iget v1, v1, Landroid/util/DisplayMetrics;->scaledDensity:F
 
-    return-object p0
-.end method
+    :goto_0
+    if-le p0, v2, :cond_1
 
-.method public final getTitleCondensed()Ljava/lang/CharSequence;
-    .locals 0
+    cmpl-float p0, v0, v4
 
-    iget-object p0, p0, LOh/a;->c:Ljava/lang/CharSequence;
+    if-ltz p0, :cond_1
 
-    return-object p0
-.end method
+    sub-float/2addr v0, v1
 
-.method public final hasSubMenu()Z
-    .locals 0
+    invoke-virtual {v3, v0}, Landroid/graphics/Paint;->setTextSize(F)V
 
-    const/4 p0, 0x0
+    invoke-virtual {v3}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
 
-    return p0
-.end method
+    move-result-object p0
 
-.method public final isActionViewExpanded()Z
-    .locals 0
+    iget v5, p0, Landroid/graphics/Paint$FontMetrics;->descent:F
 
-    const/4 p0, 0x0
+    iget p0, p0, Landroid/graphics/Paint$FontMetrics;->ascent:F
 
-    return p0
-.end method
+    sub-float/2addr v5, p0
 
-.method public final isCheckable()Z
-    .locals 1
+    float-to-double v5, v5
 
-    iget p0, p0, LOh/a;->i:I
+    invoke-static {v5, v6}, Ljava/lang/Math;->ceil(D)D
 
-    const/4 v0, 0x1
+    move-result-wide v5
 
-    and-int/2addr p0, v0
-
-    if-eqz p0, :cond_0
+    double-to-int p0, v5
 
     goto :goto_0
 
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
+    :cond_1
     return v0
 .end method
 
-.method public final isChecked()Z
-    .locals 0
+.method public final b(Ljava/lang/CharSequence;)V
+    .locals 4
 
-    iget p0, p0, LOh/a;->i:I
+    iget-object v0, p0, LOh/a;->d:LQh/d;
 
-    and-int/lit8 p0, p0, 0x2
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    if-eqz p0, :cond_0
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    const/4 p0, 0x1
+    move-result p1
 
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
-.end method
-
-.method public final isEnabled()Z
-    .locals 0
-
-    iget p0, p0, LOh/a;->i:I
-
-    and-int/lit8 p0, p0, 0x10
-
-    if-eqz p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
-.end method
-
-.method public final isVisible()Z
-    .locals 0
-
-    iget p0, p0, LOh/a;->i:I
-
-    and-int/lit8 p0, p0, 0x8
-
-    if-nez p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
-.end method
-
-.method public final setActionProvider(Landroid/view/ActionProvider;)Landroid/view/MenuItem;
-    .locals 0
-
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    throw p0
-.end method
-
-.method public final setActionView(I)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 2
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    throw p0
-.end method
-
-.method public final setActionView(Landroid/view/View;)Landroid/view/MenuItem;
-    .locals 0
-
-    .line 1
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    throw p0
-.end method
-
-.method public final setAlphabeticShortcut(C)Landroid/view/MenuItem;
-    .locals 0
-
-    iput-char p1, p0, LOh/a;->f:C
-
-    return-object p0
-.end method
-
-.method public final setCheckable(Z)Landroid/view/MenuItem;
-    .locals 1
-
-    iget v0, p0, LOh/a;->i:I
-
-    and-int/lit8 v0, v0, -0x2
-
-    or-int/2addr p1, v0
-
-    iput p1, p0, LOh/a;->i:I
-
-    return-object p0
-.end method
-
-.method public final setChecked(Z)Landroid/view/MenuItem;
-    .locals 1
-
-    iget v0, p0, LOh/a;->i:I
-
-    and-int/lit8 v0, v0, -0x3
+    const/4 v0, 0x0
 
     if-eqz p1, :cond_0
 
-    const/4 p1, 0x2
+    const/16 p1, 0x8
 
     goto :goto_0
 
     :cond_0
-    const/4 p1, 0x0
+    move p1, v0
 
     :goto_0
-    or-int/2addr p1, v0
+    iget-object v1, p0, LOh/a;->d:LQh/d;
 
-    iput p1, p0, LOh/a;->i:I
+    invoke-virtual {v1, p1}, Landroid/view/View;->setVisibility(I)V
 
-    return-object p0
-.end method
+    const/4 v1, 0x1
 
-.method public final setEnabled(Z)Landroid/view/MenuItem;
-    .locals 1
+    if-nez p1, :cond_1
 
-    iget v0, p0, LOh/a;->i:I
+    move p1, v1
 
-    and-int/lit8 v0, v0, -0x11
+    goto :goto_1
 
-    if-eqz p1, :cond_0
+    :cond_1
+    move p1, v0
 
-    const/16 p1, 0x10
+    :goto_1
+    iget-object v2, p0, LOh/a;->c:LQh/c;
 
-    goto :goto_0
+    if-eqz v2, :cond_4
 
-    :cond_0
-    const/4 p1, 0x0
+    iget-boolean v3, p0, LOh/a;->j:Z
 
-    :goto_0
-    or-int/2addr p1, v0
+    if-nez v3, :cond_2
 
-    iput p1, p0, LOh/a;->i:I
+    goto :goto_2
 
-    return-object p0
-.end method
+    :cond_2
+    if-eqz p1, :cond_3
 
-.method public final setIcon(I)Landroid/view/MenuItem;
-    .locals 1
+    invoke-virtual {v2}, Landroid/widget/TextView;->getMaxLines()I
 
-    .line 2
-    iget-object v0, p0, LOh/a;->h:Landroid/content/Context;
+    move-result v2
 
-    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    if-le v2, v1, :cond_3
 
-    move-result-object v0
+    iget-object p1, p0, LOh/a;->c:LQh/c;
 
-    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p1, v1}, Landroid/widget/TextView;->setSingleLine(Z)V
 
-    move-result-object p1
+    iget-object p0, p0, LOh/a;->c:LQh/c;
 
-    iput-object p1, p0, LOh/a;->g:Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p0, v1}, Landroid/widget/TextView;->setMaxLines(I)V
 
-    return-object p0
-.end method
+    return-void
 
-.method public final setIcon(Landroid/graphics/drawable/Drawable;)Landroid/view/MenuItem;
-    .locals 0
+    :cond_3
+    if-nez p1, :cond_4
 
-    .line 1
-    iput-object p1, p0, LOh/a;->g:Landroid/graphics/drawable/Drawable;
+    iget-object p1, p0, LOh/a;->c:LQh/c;
 
-    return-object p0
-.end method
+    invoke-virtual {p1}, Landroid/widget/TextView;->getMaxLines()I
 
-.method public final setIntent(Landroid/content/Intent;)Landroid/view/MenuItem;
-    .locals 0
+    move-result p1
 
-    iput-object p1, p0, LOh/a;->d:Landroid/content/Intent;
+    if-ne p1, v1, :cond_4
 
-    return-object p0
-.end method
+    iget-object p1, p0, LOh/a;->c:LQh/c;
 
-.method public final setNumericShortcut(C)Landroid/view/MenuItem;
-    .locals 0
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setSingleLine(Z)V
 
-    iput-char p1, p0, LOh/a;->e:C
+    iget-object p1, p0, LOh/a;->c:LQh/c;
 
-    return-object p0
-.end method
+    iget p0, p0, LOh/a;->k:I
 
-.method public final setOnActionExpandListener(Landroid/view/MenuItem$OnActionExpandListener;)Landroid/view/MenuItem;
-    .locals 0
+    invoke-virtual {p1, p0}, Landroid/widget/TextView;->setMaxLines(I)V
 
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    invoke-direct {p0}, Ljava/lang/UnsupportedOperationException;-><init>()V
-
-    throw p0
-.end method
-
-.method public final setOnMenuItemClickListener(Landroid/view/MenuItem$OnMenuItemClickListener;)Landroid/view/MenuItem;
-    .locals 0
-
-    return-object p0
-.end method
-
-.method public final setShortcut(CC)Landroid/view/MenuItem;
-    .locals 0
-
-    iput-char p1, p0, LOh/a;->e:C
-
-    iput-char p2, p0, LOh/a;->f:C
-
-    return-object p0
-.end method
-
-.method public final setShowAsAction(I)V
-    .locals 0
-
+    :cond_4
+    :goto_2
     return-void
 .end method
 
-.method public final setShowAsActionFlags(I)Landroid/view/MenuItem;
-    .locals 0
+.method public final c(Ljava/lang/CharSequence;)V
+    .locals 2
 
-    return-object p0
-.end method
+    iget-object v0, p0, LOh/a;->c:LQh/c;
 
-.method public final setTitle(I)Landroid/view/MenuItem;
-    .locals 1
-
-    .line 2
-    iget-object v0, p0, LOh/a;->h:Landroid/content/Context;
-
-    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    invoke-virtual {v0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+    invoke-static {p1, v0}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
 
-    move-result-object p1
+    move-result v0
 
-    iput-object p1, p0, LOh/a;->b:Ljava/lang/CharSequence;
+    if-nez v0, :cond_0
 
-    return-object p0
-.end method
+    iget-object v0, p0, LOh/a;->c:LQh/c;
 
-.method public final setTitle(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
-    .locals 0
+    invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    .line 1
-    iput-object p1, p0, LOh/a;->b:Ljava/lang/CharSequence;
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    return-object p0
-.end method
+    move-result p1
 
-.method public final setTitleCondensed(Ljava/lang/CharSequence;)Landroid/view/MenuItem;
-    .locals 0
+    const/4 v0, 0x1
 
-    iput-object p1, p0, LOh/a;->c:Ljava/lang/CharSequence;
+    xor-int/2addr p1, v0
 
-    return-object p0
-.end method
+    iget-object v1, p0, LOh/a;->b:Landroid/widget/LinearLayout;
 
-.method public final setVisible(Z)Landroid/view/MenuItem;
-    .locals 2
+    invoke-virtual {v1, p1}, Landroid/view/View;->setEnabled(Z)V
 
-    iget v0, p0, LOh/a;->i:I
-
-    const/16 v1, 0x8
-
-    and-int/2addr v0, v1
-
-    if-eqz p1, :cond_0
-
-    const/4 v1, 0x0
+    iput-boolean v0, p0, LOh/a;->g:Z
 
     :cond_0
-    or-int p1, v0, v1
-
-    iput p1, p0, LOh/a;->i:I
-
-    return-object p0
+    return-void
 .end method

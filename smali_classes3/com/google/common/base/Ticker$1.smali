@@ -28,7 +28,7 @@
 .method public read()J
     .locals 2
 
-    invoke-static {}, Lcom/google/common/base/Platform;->systemNanoTime()J
+    invoke-static {}, Ljava/lang/System;->nanoTime()J
 
     move-result-wide v0
 

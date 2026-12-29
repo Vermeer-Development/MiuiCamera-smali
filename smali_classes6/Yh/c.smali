@@ -4,5 +4,5 @@
 
 
 # virtual methods
-.method public abstract j(FF)V
+.method public abstract H7()Z
 .end method

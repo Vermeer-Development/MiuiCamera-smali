@@ -253,7 +253,7 @@
 
     invoke-virtual {p1, p0}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
 
-    goto/16 :goto_1
+    return-object p1
 
     .line 5
     :cond_0
@@ -301,10 +301,7 @@
 
     invoke-virtual {v0, p0}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
 
-    :goto_0
-    move-object p1, v0
-
-    goto :goto_1
+    return-object v0
 
     .line 10
     :cond_1
@@ -358,7 +355,7 @@
 
     invoke-virtual {v0, p0}, Landroid/content/Intent;->setType(Ljava/lang/String;)Landroid/content/Intent;
 
-    goto :goto_0
+    return-object v0
 
     .line 16
     :cond_3
@@ -413,7 +410,6 @@
     invoke-virtual {p1, p2, p0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;[Ljava/lang/String;)Landroid/content/Intent;
 
     :cond_5
-    :goto_1
     return-object p1
 .end method
 
@@ -501,14 +497,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Llf/t;->R(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {p0}, Lof/u;->T(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 
     check-cast p0, Landroid/net/Uri;
 
     :cond_1
-    move-object v0, p0
+    return-object p0
 
     :cond_2
     return-object v0

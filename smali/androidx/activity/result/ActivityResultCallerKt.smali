@@ -18,12 +18,12 @@
         "Landroidx/activity/result/ActivityResultRegistry;",
         "registry",
         "Lkotlin/Function1;",
-        "Lkf/A;",
+        "Lnf/x;",
         "callback",
         "Landroidx/activity/result/ActivityResultLauncher;",
         "registerForActivityResult",
-        "(Landroidx/activity/result/ActivityResultCaller;Landroidx/activity/result/contract/ActivityResultContract;Ljava/lang/Object;Landroidx/activity/result/ActivityResultRegistry;Lzf/l;)Landroidx/activity/result/ActivityResultLauncher;",
-        "(Landroidx/activity/result/ActivityResultCaller;Landroidx/activity/result/contract/ActivityResultContract;Ljava/lang/Object;Lzf/l;)Landroidx/activity/result/ActivityResultLauncher;",
+        "(Landroidx/activity/result/ActivityResultCaller;Landroidx/activity/result/contract/ActivityResultContract;Ljava/lang/Object;Landroidx/activity/result/ActivityResultRegistry;LCf/l;)Landroidx/activity/result/ActivityResultLauncher;",
+        "(Landroidx/activity/result/ActivityResultCaller;Landroidx/activity/result/contract/ActivityResultContract;Ljava/lang/Object;LCf/l;)Landroidx/activity/result/ActivityResultLauncher;",
         "activity_release"
     }
     k = 0x2
@@ -37,23 +37,23 @@
 
 
 # direct methods
-.method public static synthetic a(Lzf/l;Ljava/lang/Object;)V
+.method public static synthetic a(LCf/l;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {p0, p1}, Landroidx/activity/result/ActivityResultCallerKt;->registerForActivityResult$lambda$0(Lzf/l;Ljava/lang/Object;)V
+    invoke-static {p0, p1}, Landroidx/activity/result/ActivityResultCallerKt;->registerForActivityResult$lambda$0(LCf/l;Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public static synthetic b(Lzf/l;Ljava/lang/Object;)V
+.method public static synthetic b(LCf/l;Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {p0, p1}, Landroidx/activity/result/ActivityResultCallerKt;->registerForActivityResult$lambda$1(Lzf/l;Ljava/lang/Object;)V
+    invoke-static {p0, p1}, Landroidx/activity/result/ActivityResultCallerKt;->registerForActivityResult$lambda$1(LCf/l;Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public static final registerForActivityResult(Landroidx/activity/result/ActivityResultCaller;Landroidx/activity/result/contract/ActivityResultContract;Ljava/lang/Object;Landroidx/activity/result/ActivityResultRegistry;Lzf/l;)Landroidx/activity/result/ActivityResultLauncher;
+.method public static final registerForActivityResult(Landroidx/activity/result/ActivityResultCaller;Landroidx/activity/result/contract/ActivityResultContract;Ljava/lang/Object;LCf/l;)Landroidx/activity/result/ActivityResultLauncher;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -65,13 +65,64 @@
             "Landroidx/activity/result/ActivityResultCaller;",
             "Landroidx/activity/result/contract/ActivityResultContract<",
             "TI;TO;>;TI;",
-            "Landroidx/activity/result/ActivityResultRegistry;",
-            "Lzf/l<",
+            "LCf/l<",
             "TO;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroidx/activity/result/ActivityResultLauncher<",
-            "Lkf/A;",
+            "Lnf/x;",
+            ">;"
+        }
+    .end annotation
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "contract"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "callback"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 3
+    new-instance v0, LAc/n;
+
+    invoke-direct {v0, p3}, LAc/n;-><init>(Ljava/lang/Object;)V
+
+    invoke-interface {p0, p1, v0}, Landroidx/activity/result/ActivityResultCaller;->registerForActivityResult(Landroidx/activity/result/contract/ActivityResultContract;Landroidx/activity/result/ActivityResultCallback;)Landroidx/activity/result/ActivityResultLauncher;
+
+    move-result-object p0
+
+    .line 4
+    new-instance p3, Landroidx/activity/result/ActivityResultCallerLauncher;
+
+    invoke-direct {p3, p0, p1, p2}, Landroidx/activity/result/ActivityResultCallerLauncher;-><init>(Landroidx/activity/result/ActivityResultLauncher;Landroidx/activity/result/contract/ActivityResultContract;Ljava/lang/Object;)V
+
+    return-object p3
+.end method
+
+.method public static final registerForActivityResult(Landroidx/activity/result/ActivityResultCaller;Landroidx/activity/result/contract/ActivityResultContract;Ljava/lang/Object;Landroidx/activity/result/ActivityResultRegistry;LCf/l;)Landroidx/activity/result/ActivityResultLauncher;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<I:",
+            "Ljava/lang/Object;",
+            "O:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Landroidx/activity/result/ActivityResultCaller;",
+            "Landroidx/activity/result/contract/ActivityResultContract<",
+            "TI;TO;>;TI;",
+            "Landroidx/activity/result/ActivityResultRegistry;",
+            "LCf/l<",
+            "TO;",
+            "Lnf/x;",
+            ">;)",
+            "Landroidx/activity/result/ActivityResultLauncher<",
+            "Lnf/x;",
             ">;"
         }
     .end annotation
@@ -93,9 +144,11 @@
     invoke-static {p4, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    new-instance v0, LKa/a;
+    new-instance v0, LAc/m;
 
-    invoke-direct {v0, p4}, LKa/a;-><init>(Ljava/lang/Object;)V
+    const/4 v1, 0x4
+
+    invoke-direct {v0, p4, v1}, LAc/m;-><init>(Ljava/lang/Object;I)V
 
     invoke-interface {p0, p1, p3, v0}, Landroidx/activity/result/ActivityResultCaller;->registerForActivityResult(Landroidx/activity/result/contract/ActivityResultContract;Landroidx/activity/result/ActivityResultRegistry;Landroidx/activity/result/ActivityResultCallback;)Landroidx/activity/result/ActivityResultLauncher;
 
@@ -109,77 +162,26 @@
     return-object p3
 .end method
 
-.method public static final registerForActivityResult(Landroidx/activity/result/ActivityResultCaller;Landroidx/activity/result/contract/ActivityResultContract;Ljava/lang/Object;Lzf/l;)Landroidx/activity/result/ActivityResultLauncher;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "<I:",
-            "Ljava/lang/Object;",
-            "O:",
-            "Ljava/lang/Object;",
-            ">(",
-            "Landroidx/activity/result/ActivityResultCaller;",
-            "Landroidx/activity/result/contract/ActivityResultContract<",
-            "TI;TO;>;TI;",
-            "Lzf/l<",
-            "TO;",
-            "Lkf/A;",
-            ">;)",
-            "Landroidx/activity/result/ActivityResultLauncher<",
-            "Lkf/A;",
-            ">;"
-        }
-    .end annotation
-
-    const-string v0, "<this>"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "contract"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v0, "callback"
-
-    invoke-static {p3, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 3
-    new-instance v0, LB2/a;
-
-    invoke-direct {v0, p3}, LB2/a;-><init>(Ljava/lang/Object;)V
-
-    invoke-interface {p0, p1, v0}, Landroidx/activity/result/ActivityResultCaller;->registerForActivityResult(Landroidx/activity/result/contract/ActivityResultContract;Landroidx/activity/result/ActivityResultCallback;)Landroidx/activity/result/ActivityResultLauncher;
-
-    move-result-object p0
-
-    .line 4
-    new-instance p3, Landroidx/activity/result/ActivityResultCallerLauncher;
-
-    invoke-direct {p3, p0, p1, p2}, Landroidx/activity/result/ActivityResultCallerLauncher;-><init>(Landroidx/activity/result/ActivityResultLauncher;Landroidx/activity/result/contract/ActivityResultContract;Ljava/lang/Object;)V
-
-    return-object p3
-.end method
-
-.method private static final registerForActivityResult$lambda$0(Lzf/l;Ljava/lang/Object;)V
+.method private static final registerForActivityResult$lambda$0(LCf/l;Ljava/lang/Object;)V
     .locals 1
 
     const-string v0, "$callback"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method
 
-.method private static final registerForActivityResult$lambda$1(Lzf/l;Ljava/lang/Object;)V
+.method private static final registerForActivityResult$lambda$1(LCf/l;Ljava/lang/Object;)V
     .locals 1
 
     const-string v0, "$callback"
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-interface {p0, p1}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     return-void
 .end method

@@ -131,11 +131,11 @@
 .end method
 
 .method public constructor <init>()V
-    .locals 8
+    .locals 7
 
     invoke-direct {p0}, Landroid/app/Service;-><init>()V
 
-    new-instance v7, Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;
+    new-instance v0, Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;
 
     const/4 v5, 0x0
 
@@ -147,31 +147,29 @@
 
     const/4 v4, -0x1
 
-    move-object v0, v7
-
     move-object v1, p0
 
     invoke-direct/range {v0 .. v6}, Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;-><init>(Landroidx/media/MediaBrowserServiceCompat;Ljava/lang/String;IILandroid/os/Bundle;Landroidx/media/MediaBrowserServiceCompat$ServiceCallbacks;)V
 
-    iput-object v7, p0, Landroidx/media/MediaBrowserServiceCompat;->mConnectionFromFwk:Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;
+    iput-object v0, v1, Landroidx/media/MediaBrowserServiceCompat;->mConnectionFromFwk:Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;
 
-    new-instance v0, Ljava/util/ArrayList;
+    new-instance p0, Ljava/util/ArrayList;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {p0}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, p0, Landroidx/media/MediaBrowserServiceCompat;->mPendingConnections:Ljava/util/ArrayList;
+    iput-object p0, v1, Landroidx/media/MediaBrowserServiceCompat;->mPendingConnections:Ljava/util/ArrayList;
 
-    new-instance v0, Landroidx/collection/ArrayMap;
+    new-instance p0, Landroidx/collection/ArrayMap;
 
-    invoke-direct {v0}, Landroidx/collection/ArrayMap;-><init>()V
+    invoke-direct {p0}, Landroidx/collection/ArrayMap;-><init>()V
 
-    iput-object v0, p0, Landroidx/media/MediaBrowserServiceCompat;->mConnections:Landroidx/collection/ArrayMap;
+    iput-object p0, v1, Landroidx/media/MediaBrowserServiceCompat;->mConnections:Landroidx/collection/ArrayMap;
 
-    new-instance v0, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;
+    new-instance p0, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;
 
-    invoke-direct {v0, p0}, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;-><init>(Landroidx/media/MediaBrowserServiceCompat;)V
+    invoke-direct {p0, v1}, Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;-><init>(Landroidx/media/MediaBrowserServiceCompat;)V
 
-    iput-object v0, p0, Landroidx/media/MediaBrowserServiceCompat;->mHandler:Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;
+    iput-object p0, v1, Landroidx/media/MediaBrowserServiceCompat;->mHandler:Landroidx/media/MediaBrowserServiceCompat$ServiceHandler;
 
     return-void
 .end method
@@ -335,9 +333,7 @@
 
     :cond_4
     :goto_0
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 .end method
@@ -480,7 +476,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p1, "options cannot be null in notifyChildrenChanged"
+    const-string/jumbo p1, "options cannot be null in notifyChildrenChanged"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -490,7 +486,7 @@
     :cond_1
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p1, "parentId cannot be null in notifyChildrenChanged"
+    const-string/jumbo p1, "parentId cannot be null in notifyChildrenChanged"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -529,7 +525,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p1, "parentId cannot be null in notifyChildrenChanged"
+    const-string/jumbo p1, "parentId cannot be null in notifyChildrenChanged"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -562,7 +558,7 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p1, "options cannot be null in notifyChildrenChanged"
+    const-string/jumbo p1, "options cannot be null in notifyChildrenChanged"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -572,7 +568,7 @@
     :cond_1
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p1, "parentId cannot be null in notifyChildrenChanged"
+    const-string/jumbo p1, "parentId cannot be null in notifyChildrenChanged"
 
     invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
@@ -817,7 +813,7 @@
 
     new-instance p3, Ljava/lang/StringBuilder;
 
-    const-string p4, "onCustomAction must call detach() or sendResult() or sendError() before returning for action="
+    const-string/jumbo p4, "onCustomAction must call detach() or sendResult() or sendError() before returning for action="
 
     invoke-direct {p3, p4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -839,11 +835,11 @@
 .end method
 
 .method public performLoadChildren(Ljava/lang/String;Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;Landroid/os/Bundle;Landroid/os/Bundle;)V
-    .locals 8
+    .locals 7
 
-    new-instance v7, Landroidx/media/MediaBrowserServiceCompat$1;
+    new-instance v0, Landroidx/media/MediaBrowserServiceCompat$1;
 
-    move-object v0, v7
+    move-object v4, p1
 
     move-object v1, p0
 
@@ -851,31 +847,29 @@
 
     move-object v3, p2
 
-    move-object v4, p1
-
     move-object v5, p3
 
     move-object v6, p4
 
     invoke-direct/range {v0 .. v6}, Landroidx/media/MediaBrowserServiceCompat$1;-><init>(Landroidx/media/MediaBrowserServiceCompat;Ljava/lang/Object;Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;Ljava/lang/String;Landroid/os/Bundle;Landroid/os/Bundle;)V
 
-    iput-object p2, p0, Landroidx/media/MediaBrowserServiceCompat;->mCurConnection:Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;
+    iput-object v3, v1, Landroidx/media/MediaBrowserServiceCompat;->mCurConnection:Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;
 
-    if-nez p3, :cond_0
+    if-nez v5, :cond_0
 
-    invoke-virtual {p0, p1, v7}, Landroidx/media/MediaBrowserServiceCompat;->onLoadChildren(Ljava/lang/String;Landroidx/media/MediaBrowserServiceCompat$Result;)V
+    invoke-virtual {v1, v2, v0}, Landroidx/media/MediaBrowserServiceCompat;->onLoadChildren(Ljava/lang/String;Landroidx/media/MediaBrowserServiceCompat$Result;)V
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0, p1, v7, p3}, Landroidx/media/MediaBrowserServiceCompat;->onLoadChildren(Ljava/lang/String;Landroidx/media/MediaBrowserServiceCompat$Result;Landroid/os/Bundle;)V
+    invoke-virtual {v1, v2, v0, v5}, Landroidx/media/MediaBrowserServiceCompat;->onLoadChildren(Ljava/lang/String;Landroidx/media/MediaBrowserServiceCompat$Result;Landroid/os/Bundle;)V
 
     :goto_0
-    const/4 p3, 0x0
+    const/4 p0, 0x0
 
-    iput-object p3, p0, Landroidx/media/MediaBrowserServiceCompat;->mCurConnection:Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;
+    iput-object p0, v1, Landroidx/media/MediaBrowserServiceCompat;->mCurConnection:Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;
 
-    invoke-virtual {v7}, Landroidx/media/MediaBrowserServiceCompat$Result;->isDone()Z
+    invoke-virtual {v0}, Landroidx/media/MediaBrowserServiceCompat$Result;->isDone()Z
 
     move-result p0
 
@@ -886,17 +880,17 @@
     :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    new-instance p3, Ljava/lang/StringBuilder;
+    new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string p4, "onLoadChildren must call detach() or sendResult() before returning for package="
+    const-string/jumbo p2, "onLoadChildren must call detach() or sendResult() before returning for package="
 
-    invoke-direct {p3, p4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object p2, p2, Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;->pkg:Ljava/lang/String;
+    iget-object p2, v3, Landroidx/media/MediaBrowserServiceCompat$ConnectionRecord;->pkg:Ljava/lang/String;
 
-    const-string p4, " id="
+    const-string p3, " id="
 
-    invoke-static {p3, p2, p4, p1}, Landroidx/appcompat/app/h;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p3, v2}, LIg/v0;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -931,9 +925,9 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string p2, "onLoadItem must call detach() or sendResult() before returning for id="
+    const-string/jumbo p2, "onLoadItem must call detach() or sendResult() before returning for id="
 
-    invoke-static {p2, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -968,9 +962,9 @@
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string p2, "onSearch must call detach() or sendResult() before returning for query="
+    const-string/jumbo p2, "onSearch must call detach() or sendResult() before returning for query="
 
-    invoke-static {p2, p1}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

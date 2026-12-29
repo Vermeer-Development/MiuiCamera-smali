@@ -23,25 +23,25 @@
 
 .field public static final clearTop:I = 0x7f0401c3
 
-.field public static final finishPrimaryWithSecondary:I = 0x7f040365
+.field public static final finishPrimaryWithSecondary:I = 0x7f040367
 
-.field public static final finishSecondaryWithPrimary:I = 0x7f040366
+.field public static final finishSecondaryWithPrimary:I = 0x7f040368
 
-.field public static final placeholderActivityName:I = 0x7f040643
+.field public static final placeholderActivityName:I = 0x7f040645
 
-.field public static final primaryActivityName:I = 0x7f040698
+.field public static final primaryActivityName:I = 0x7f04069a
 
-.field public static final secondaryActivityAction:I = 0x7f0406f9
+.field public static final secondaryActivityAction:I = 0x7f0406fb
 
-.field public static final secondaryActivityName:I = 0x7f0406fa
+.field public static final secondaryActivityName:I = 0x7f0406fc
 
-.field public static final splitLayoutDirection:I = 0x7f04077f
+.field public static final splitLayoutDirection:I = 0x7f040781
 
-.field public static final splitMinSmallestWidth:I = 0x7f040780
+.field public static final splitMinSmallestWidth:I = 0x7f040782
 
-.field public static final splitMinWidth:I = 0x7f040781
+.field public static final splitMinWidth:I = 0x7f040783
 
-.field public static final splitRatio:I = 0x7f040782
+.field public static final splitRatio:I = 0x7f040784
 
 
 # direct methods

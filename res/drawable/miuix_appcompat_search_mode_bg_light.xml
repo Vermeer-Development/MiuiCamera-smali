@@ -3,7 +3,7 @@
   xmlns:android="http://schemas.android.com/apk/res/android">
     <item>
         <shape>
-            <padding android:left="@dimen/ctd" android:top="@dimen/ctf" android:right="@dimen/ctd" android:bottom="@dimen/cte" />
+            <padding android:left="@dimen/cth" android:top="@dimen/ctj" android:right="@dimen/cth" android:bottom="@dimen/cti" />
         </shape>
     </item>
 </layer-list>

@@ -43,7 +43,7 @@
 
     const-string v3, "ShaderManager"
 
-    invoke-static {v3, v2}, LK3/a;->i(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v2}, Llj/b;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     const/4 v2, 0x0
 
@@ -74,7 +74,7 @@
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
     :try_start_2
-    sget v5, LN5/a;->a:I
+    sget v5, LP5/b;->a:I
 
     invoke-static {}, Landroid/opengl/GLES20;->glCreateProgram()I
 
@@ -92,7 +92,7 @@
 
     const-string v6, "MIGL"
 
-    invoke-static {v6, v1}, LK3/a;->i(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v6, v1}, Llj/b;->d(Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-static {v5, v4}, Landroid/opengl/GLES20;->glAttachShader(II)V
 
@@ -114,9 +114,9 @@
 
     if-eqz v1, :cond_0
 
-    invoke-static {v4}, LN5/a;->h(I)V
+    invoke-static {v4}, LP5/b;->h(I)V
 
-    invoke-static {p0}, LN5/a;->h(I)V
+    invoke-static {p0}, LP5/b;->h(I)V
 
     return v5
 
@@ -126,7 +126,7 @@
 
     move-result-object v1
 
-    invoke-static {v5, v3}, LN5/a;->g(ILjava/lang/String;)V
+    invoke-static {v5, v3}, LP5/b;->g(ILjava/lang/String;)V
 
     new-instance v2, Ljava/lang/RuntimeException;
 
@@ -167,9 +167,9 @@
     move p0, v2
 
     :goto_1
-    invoke-static {v2}, LN5/a;->h(I)V
+    invoke-static {v2}, LP5/b;->h(I)V
 
-    invoke-static {p0}, LN5/a;->h(I)V
+    invoke-static {p0}, LP5/b;->h(I)V
 
     throw v0
 .end method
@@ -177,7 +177,7 @@
 .method public static b(ILjava/lang/String;)I
     .locals 3
 
-    sget v0, LN5/a;->a:I
+    sget v0, LP5/b;->a:I
 
     invoke-static {p0}, Landroid/opengl/GLES20;->glCreateShader(I)I
 
@@ -208,7 +208,7 @@
 
     move-result-object p1
 
-    invoke-static {v0}, LN5/a;->h(I)V
+    invoke-static {v0}, LP5/b;->h(I)V
 
     new-instance v0, Ljava/lang/RuntimeException;
 
@@ -216,7 +216,7 @@
 
     const-string v2, "): "
 
-    invoke-static {p0, v1, v2, p1}, LA/Q;->e(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v1, v2, p1}, LC/L;->e(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

@@ -145,7 +145,7 @@
 
     invoke-virtual {v2, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance v2, Lij/g;
+    new-instance v2, Lmj/g;
 
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
@@ -321,7 +321,7 @@
 
     invoke-virtual {p2, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    new-instance p2, Lij/g;
+    new-instance p2, Lmj/g;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
@@ -333,9 +333,7 @@
 
     move-result-object p2
 
-    new-instance p3, Lcom/android/camera/litegallery/GalleryItemAnimator$b;
-
-    move-object v3, p3
+    new-instance v3, Lcom/android/camera/litegallery/GalleryItemAnimator$b;
 
     move-object v4, p0
 
@@ -343,7 +341,7 @@
 
     invoke-direct/range {v3 .. v9}, Lcom/android/camera/litegallery/GalleryItemAnimator$b;-><init>(Lcom/android/camera/litegallery/GalleryItemAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILandroid/view/View;ILandroid/view/ViewPropertyAnimator;)V
 
-    invoke-virtual {p2, p3}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
+    invoke-virtual {p2, v3}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
     move-result-object p0
 

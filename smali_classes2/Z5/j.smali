@@ -1,120 +1,83 @@
-.class public final synthetic LZ5/j;
-.super Ljava/lang/Object;
+.class public final LZ5/j;
+.super LY5/f;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/util/function/Consumer;
-
-
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:LZ5/H;
-
-
-# direct methods
-.method public synthetic constructor <init>(LZ5/H;I)V
-    .locals 0
-
-    iput p2, p0, LZ5/j;->a:I
-
-    iput-object p1, p0, LZ5/j;->b:LZ5/H;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
+.method public final d5()Landroid/util/Range;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Landroid/util/Range<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+
+    sget-object p0, LX5/b;->d:Landroid/util/Range;
+
+    return-object p0
+.end method
+
+.method public final g1()V
     .locals 2
 
-    iget v0, p0, LZ5/j;->a:I
+    iget-object v0, p0, LY5/f;->b:Ljava/lang/ref/WeakReference;
 
-    check-cast p1, LZ5/a;
-
-    iget-object p0, p0, LZ5/j;->b:LZ5/H;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    packed-switch v0, :pswitch_data_0
-
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
-
-    move-result-object p1
-
-    iget-object p0, p0, LZ5/H;->a:LZ5/I;
-
-    invoke-static {p1, p0}, LZ5/L;->X(Landroid/hardware/camera2/CaptureRequest$Builder;LZ5/I;)V
-
-    return-void
-
-    :pswitch_0
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
 
     move-result-object v0
 
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
+    check-cast v0, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;
 
-    move-result-object p1
+    sget-boolean v1, LI7/c;->i:Z
 
-    iget-object p0, p0, LZ5/H;->a:LZ5/I;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
-    invoke-static {p1, p0, v0}, LZ5/L;->T(LZ5/d;LZ5/I;Landroid/hardware/camera2/CaptureRequest$Builder;)V
+    invoke-virtual {v1}, LI7/c;->j0()Z
 
-    return-void
+    move-result v1
 
-    :pswitch_1
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
+    if-nez v1, :cond_0
 
-    move-result-object v0
-
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
-
-    move-result-object p1
-
-    iget-object p0, p0, LZ5/H;->a:LZ5/I;
-
-    const/4 v1, 0x1
-
-    invoke-static {v1, p1, p0, v0}, LZ5/L;->c0(ILZ5/d;LZ5/I;Landroid/hardware/camera2/CaptureRequest$Builder;)V
+    invoke-super {p0}, LY5/f;->g1()V
 
     return-void
 
-    :pswitch_2
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
+    :cond_0
+    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getCameraManager()Lu3/k;
 
-    move-result-object v0
+    move-result-object p0
 
-    invoke-virtual {p1}, LZ5/a;->p()LZ5/d;
+    invoke-interface {p0}, Lu3/k;->v0()Lb6/a;
 
-    move-result-object p1
+    move-result-object p0
 
-    iget-object p0, p0, LZ5/H;->a:LZ5/I;
+    if-eqz p0, :cond_1
 
-    invoke-static {p1, p0, v0}, LZ5/L;->e0(LZ5/d;LZ5/I;Landroid/hardware/camera2/CaptureRequest$Builder;)V
+    invoke-virtual {v0}, Lcom/android/camera/module/BaseModule;->getCameraManager()Lu3/k;
 
+    move-result-object p0
+
+    invoke-interface {p0}, Lu3/k;->v0()Lb6/a;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->applyZoomForDevices(Lb6/a;)V
+
+    invoke-virtual {v0}, Lcom/xiaomi/microfilm/dualcam/mode/DualVideoModuleBase;->getSubCamera2Device()Ljava/util/Optional;
+
+    move-result-object p0
+
+    new-instance v0, LA2/s;
+
+    const/16 v1, 0x10
+
+    invoke-direct {v0, v1}, LA2/s;-><init>(I)V
+
+    invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
+
+    :cond_1
     return-void
-
-    :pswitch_3
-    invoke-virtual {p1}, LZ5/a;->B()Landroid/hardware/camera2/CaptureRequest$Builder;
-
-    move-result-object p1
-
-    iget-object p0, p0, LZ5/H;->a:LZ5/I;
-
-    invoke-static {p1, p0}, LZ5/L;->R0(Landroid/hardware/camera2/CaptureRequest$Builder;LZ5/I;)V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

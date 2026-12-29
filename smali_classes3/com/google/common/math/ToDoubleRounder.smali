@@ -7,6 +7,9 @@
 .annotation build Lcom/google/common/annotations/GwtIncompatible;
 .end annotation
 
+.annotation build Lcom/google/common/annotations/J2ktIncompatible;
+.end annotation
+
 .annotation runtime Lcom/google/common/math/ElementTypesAreNonnullByDefault;
 .end annotation
 
@@ -85,24 +88,22 @@
 
     packed-switch v2, :pswitch_data_0
 
-    goto :goto_1
+    goto :goto_0
 
     :pswitch_0
     new-instance p0, Ljava/lang/ArithmeticException;
 
-    invoke-static {p1}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    new-instance p2, Ljava/lang/StringBuilder;
 
-    move-result-object p1
+    invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    move-result p2
+    const-string p1, " cannot be represented precisely as a double"
 
-    add-int/lit8 p2, p2, 0x2c
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v0, " cannot be represented precisely as a double"
-
-    invoke-static {p2, p1, v0}, LB3/d;->a(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p1
 
@@ -111,32 +112,28 @@
     throw p0
 
     :pswitch_1
-    return-wide v0
-
-    :pswitch_2
     cmpl-double p0, v0, v5
 
     if-nez p0, :cond_0
 
-    goto :goto_0
-
-    :cond_0
-    const-wide v5, -0x10000000000001L
-
-    :goto_0
     return-wide v5
 
-    :pswitch_3
+    :cond_0
+    const-wide p0, -0x10000000000001L
+
+    return-wide p0
+
+    :pswitch_2
     cmpl-double p0, v0, v5
 
     if-nez p0, :cond_1
 
-    move-wide v3, v7
+    return-wide v7
 
     :cond_1
     return-wide v3
 
-    :pswitch_4
+    :pswitch_3
     invoke-virtual {p0, p1}, Lcom/google/common/math/ToDoubleRounder;->sign(Ljava/lang/Number;)I
 
     move-result p0
@@ -148,7 +145,7 @@
     return-wide p0
 
     :cond_2
-    :goto_1
+    :goto_0
     sget-object v2, Ljava/math/RoundingMode;->UNNECESSARY:Ljava/math/RoundingMode;
 
     invoke-virtual {p0, v0, v1, v2}, Lcom/google/common/math/ToDoubleRounder;->toX(DLjava/math/RoundingMode;)Ljava/lang/Number;
@@ -181,22 +178,22 @@
 
     throw p0
 
-    :pswitch_5
+    :pswitch_4
     if-nez v7, :cond_3
 
     const/4 p0, 0x1
 
-    goto :goto_2
+    goto :goto_1
 
     :cond_3
     const/4 p0, 0x0
 
-    :goto_2
+    :goto_1
     invoke-static {p0}, Lcom/google/common/math/MathPreconditions;->checkRoundingUnnecessary(Z)V
 
     return-wide v0
 
-    :pswitch_6
+    :pswitch_5
     invoke-virtual {p0, p1}, Lcom/google/common/math/ToDoubleRounder;->sign(Ljava/lang/Number;)I
 
     move-result p0
@@ -205,56 +202,52 @@
 
     if-gtz v7, :cond_4
 
-    goto :goto_3
+    goto/16 :goto_5
 
     :cond_4
     invoke-static {v0, v1}, Ljava/lang/Math;->nextUp(D)D
 
-    move-result-wide v0
+    move-result-wide p0
 
-    :goto_3
-    return-wide v0
+    return-wide p0
 
     :cond_5
     if-ltz v7, :cond_6
 
-    goto :goto_4
+    goto/16 :goto_5
 
     :cond_6
     invoke-static {v0, v1}, Lcom/google/common/math/DoubleUtils;->nextDown(D)D
 
-    move-result-wide v0
+    move-result-wide p0
 
-    :goto_4
-    return-wide v0
+    return-wide p0
 
-    :pswitch_7
+    :pswitch_6
     if-gtz v7, :cond_7
 
-    goto :goto_5
+    goto/16 :goto_5
 
     :cond_7
     invoke-static {v0, v1}, Ljava/lang/Math;->nextUp(D)D
 
-    move-result-wide v0
+    move-result-wide p0
 
-    :goto_5
-    return-wide v0
+    return-wide p0
 
-    :pswitch_8
+    :pswitch_7
     if-ltz v7, :cond_8
 
-    goto :goto_6
+    goto/16 :goto_5
 
     :cond_8
     invoke-static {v0, v1}, Lcom/google/common/math/DoubleUtils;->nextDown(D)D
 
-    move-result-wide v0
+    move-result-wide p0
 
-    :goto_6
-    return-wide v0
+    return-wide p0
 
-    :pswitch_9
+    :pswitch_8
     if-ltz v7, :cond_a
 
     invoke-static {v0, v1}, Ljava/lang/Math;->nextUp(D)D
@@ -265,7 +258,7 @@
 
     if-nez v5, :cond_9
 
-    return-wide v0
+    goto/16 :goto_5
 
     :cond_9
     sget-object v5, Ljava/math/RoundingMode;->CEILING:Ljava/math/RoundingMode;
@@ -274,7 +267,7 @@
 
     move-result-object v5
 
-    goto :goto_7
+    goto :goto_2
 
     :cond_a
     invoke-static {v0, v1}, Lcom/google/common/math/DoubleUtils;->nextDown(D)D
@@ -285,7 +278,7 @@
 
     if-nez v3, :cond_b
 
-    return-wide v0
+    goto/16 :goto_5
 
     :cond_b
     sget-object v3, Ljava/math/RoundingMode;->FLOOR:Ljava/math/RoundingMode;
@@ -304,7 +297,7 @@
 
     move-wide v0, v11
 
-    :goto_7
+    :goto_2
     invoke-virtual {p0, p1, v2}, Lcom/google/common/math/ToDoubleRounder;->minus(Ljava/lang/Number;Ljava/lang/Number;)Ljava/lang/Number;
 
     move-result-object v2
@@ -321,12 +314,12 @@
 
     if-gez v2, :cond_c
 
-    return-wide v0
+    goto :goto_3
 
     :cond_c
     if-lez v2, :cond_d
 
-    return-wide v3
+    goto :goto_4
 
     :cond_d
     invoke-virtual {p2}, Ljava/lang/Enum;->ordinal()I
@@ -337,50 +330,41 @@
 
     const/4 v2, 0x2
 
-    if-eq p2, v2, :cond_12
+    if-eq p2, v2, :cond_10
 
     const/4 v2, 0x3
 
-    if-eq p2, v2, :cond_10
+    if-eq p2, v2, :cond_f
 
     const/4 v2, 0x4
 
-    if-ne p2, v2, :cond_f
+    if-ne p2, v2, :cond_e
 
-    invoke-virtual {p0, p1}, Lcom/google/common/math/ToDoubleRounder;->sign(Ljava/lang/Number;)I
-
-    move-result p0
-
-    if-ltz p0, :cond_e
-
-    move-wide v0, v3
-
-    :cond_e
-    return-wide v0
-
-    :cond_f
-    new-instance p0, Ljava/lang/AssertionError;
-
-    invoke-direct {p0, v10}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
-
-    throw p0
-
-    :cond_10
     invoke-virtual {p0, p1}, Lcom/google/common/math/ToDoubleRounder;->sign(Ljava/lang/Number;)I
 
     move-result p0
 
     if-ltz p0, :cond_11
 
-    goto :goto_8
+    goto :goto_4
 
-    :cond_11
-    move-wide v0, v3
+    :cond_e
+    new-instance p0, Ljava/lang/AssertionError;
 
-    :goto_8
-    return-wide v0
+    invoke-direct {p0, v10}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
 
-    :cond_12
+    throw p0
+
+    :cond_f
+    invoke-virtual {p0, p1}, Lcom/google/common/math/ToDoubleRounder;->sign(Ljava/lang/Number;)I
+
+    move-result p0
+
+    if-ltz p0, :cond_12
+
+    goto :goto_3
+
+    :cond_10
     invoke-static {v0, v1}, Ljava/lang/Double;->doubleToRawLongBits(D)J
 
     move-result-wide p0
@@ -393,70 +377,70 @@
 
     cmp-long p0, p0, v5
 
-    if-nez p0, :cond_13
+    if-nez p0, :cond_12
 
-    goto :goto_9
-
-    :cond_13
-    move-wide v0, v3
-
-    :goto_9
+    :cond_11
+    :goto_3
     return-wide v0
 
-    :pswitch_a
+    :cond_12
+    :goto_4
+    return-wide v3
+
+    :pswitch_9
     invoke-virtual {p0, p1}, Lcom/google/common/math/ToDoubleRounder;->sign(Ljava/lang/Number;)I
 
     move-result p0
 
-    if-ltz p0, :cond_15
+    if-ltz p0, :cond_14
 
-    if-ltz v7, :cond_14
+    if-ltz v7, :cond_13
 
-    goto :goto_a
+    goto :goto_5
 
-    :cond_14
+    :cond_13
     invoke-static {v0, v1}, Lcom/google/common/math/DoubleUtils;->nextDown(D)D
 
-    move-result-wide v0
+    move-result-wide p0
 
-    :goto_a
+    return-wide p0
+
+    :cond_14
+    if-gtz v7, :cond_15
+
+    :goto_5
+    :pswitch_a
     return-wide v0
 
     :cond_15
-    if-gtz v7, :cond_16
-
-    goto :goto_b
-
-    :cond_16
     invoke-static {v0, v1}, Ljava/lang/Math;->nextUp(D)D
 
-    move-result-wide v0
+    move-result-wide p0
 
-    :goto_b
-    return-wide v0
+    return-wide p0
 
     :pswitch_data_0
     .packed-switch 0x1
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
+        :pswitch_3
+        :pswitch_3
+        :pswitch_3
         :pswitch_3
         :pswitch_2
         :pswitch_1
+        :pswitch_a
         :pswitch_0
     .end packed-switch
 
     :pswitch_data_1
     .packed-switch 0x1
-        :pswitch_a
         :pswitch_9
-        :pswitch_9
-        :pswitch_9
+        :pswitch_8
+        :pswitch_8
         :pswitch_8
         :pswitch_7
         :pswitch_6
         :pswitch_5
+        :pswitch_4
     .end packed-switch
 .end method
 

@@ -50,9 +50,6 @@
             "TN;>;TV;)TV;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end method
 
 .method public abstract putEdgeValue(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
@@ -63,9 +60,6 @@
         value = {
             "(TN;TN;TV;)TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 
@@ -80,9 +74,6 @@
             "TN;>;)TV;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end method
 
 .method public abstract removeEdge(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
@@ -93,9 +84,6 @@
         value = {
             "(TN;TN;)TV;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 

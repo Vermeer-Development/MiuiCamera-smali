@@ -60,43 +60,41 @@
 
     aget v1, p1, v0
 
-    const/4 v2, 0x0
-
     if-eqz v1, :cond_7
 
     invoke-virtual {p0}, Lmiuix/spring/view/SpringHelper$c;->a()Z
 
-    move-result v3
+    move-result v2
 
-    if-eqz v3, :cond_7
+    if-eqz v2, :cond_7
 
-    iget v3, p0, Lmiuix/spring/view/SpringHelper$c;->a:F
+    iget v2, p0, Lmiuix/spring/view/SpringHelper$c;->a:F
 
-    const/4 v4, 0x0
+    const/4 v3, 0x0
 
-    cmpl-float v5, v3, v4
+    cmpl-float v4, v2, v3
 
-    if-nez v5, :cond_0
+    if-nez v4, :cond_0
 
     goto :goto_1
 
     :cond_0
-    float-to-int v3, v3
+    float-to-int v2, v2
 
-    invoke-static {v3}, Ljava/lang/Integer;->signum(I)I
+    invoke-static {v2}, Ljava/lang/Integer;->signum(I)I
 
-    move-result v3
+    move-result v2
 
-    mul-int/2addr v3, v1
+    mul-int/2addr v2, v1
 
-    if-lez v3, :cond_1
+    if-lez v2, :cond_1
 
-    return v2
+    goto :goto_1
 
     :cond_1
     iget v2, p0, Lmiuix/spring/view/SpringHelper$c;->a:F
 
-    iget v3, p0, Lmiuix/spring/view/SpringHelper$c;->b:F
+    iget v4, p0, Lmiuix/spring/view/SpringHelper$c;->b:F
 
     invoke-static {v2}, Ljava/lang/Math;->signum(F)F
 
@@ -139,17 +137,17 @@
 
     iget v7, p0, Lmiuix/spring/view/SpringHelper$c;->b:F
 
-    sub-float/2addr v7, v3
+    sub-float/2addr v7, v4
 
     add-float/2addr v7, v6
 
-    float-to-int v3, v7
+    float-to-int v4, v7
 
-    int-to-float v6, v3
+    int-to-float v6, v4
 
     mul-float/2addr v5, v6
 
-    cmpl-float v5, v5, v4
+    cmpl-float v5, v5, v3
 
     if-ltz v5, :cond_4
 
@@ -163,7 +161,7 @@
     goto :goto_0
 
     :cond_4
-    iput v4, p0, Lmiuix/spring/view/SpringHelper$c;->a:F
+    iput v3, p0, Lmiuix/spring/view/SpringHelper$c;->a:F
 
     aget v1, p2, v0
 
@@ -178,11 +176,11 @@
     :goto_0
     iget p2, p0, Lmiuix/spring/view/SpringHelper$c;->a:F
 
-    cmpl-float v1, p2, v4
+    cmpl-float v1, p2, v3
 
     if-nez v1, :cond_5
 
-    iput v4, p0, Lmiuix/spring/view/SpringHelper$c;->b:F
+    iput v3, p0, Lmiuix/spring/view/SpringHelper$c;->b:F
 
     :cond_5
     if-nez p3, :cond_6
@@ -206,7 +204,7 @@
     iput p3, p0, Lmiuix/spring/view/SpringHelper$c;->b:F
 
     :cond_6
-    aput v3, p1, v0
+    aput v4, p1, v0
 
     const/4 p0, 0x1
 
@@ -214,7 +212,9 @@
 
     :cond_7
     :goto_1
-    return v2
+    const/4 p0, 0x0
+
+    return p0
 .end method
 
 .method public final d(II[I)Z
@@ -329,7 +329,7 @@
 
     aput p2, p3, p0
 
-    move v1, v0
+    return v0
 
     :cond_3
     return v1

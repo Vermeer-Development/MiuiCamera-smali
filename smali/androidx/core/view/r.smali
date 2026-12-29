@@ -4,42 +4,38 @@
 
 
 # direct methods
-.method public static bridge synthetic a()I
+.method public static synthetic a(Landroid/graphics/Insets;Landroid/graphics/Insets;)Landroid/view/WindowInsetsAnimation$Bounds;
     .locals 1
 
-    invoke-static {}, Landroid/view/WindowInsets$Type;->navigationBars()I
+    new-instance v0, Landroid/view/WindowInsetsAnimation$Bounds;
 
-    move-result v0
+    invoke-direct {v0, p0, p1}, Landroid/view/WindowInsetsAnimation$Bounds;-><init>(Landroid/graphics/Insets;Landroid/graphics/Insets;)V
 
-    return v0
+    return-object v0
 .end method
 
-.method public static bridge synthetic b(Landroid/app/ApplicationExitInfo;)I
+.method public static bridge synthetic b(Landroid/view/WindowInsets$Builder;ILandroid/graphics/Insets;)V
     .locals 0
 
-    invoke-virtual {p0}, Landroid/app/ApplicationExitInfo;->getReason()I
+    invoke-virtual {p0, p1, p2}, Landroid/view/WindowInsets$Builder;->setInsets(ILandroid/graphics/Insets;)Landroid/view/WindowInsets$Builder;
+
+    return-void
+.end method
+
+.method public static bridge synthetic c(Landroid/view/WindowInsetsController;I)V
+    .locals 0
+
+    invoke-interface {p0, p1}, Landroid/view/WindowInsetsController;->setSystemBarsBehavior(I)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic d(Landroid/util/SparseArray;I)Z
+    .locals 0
+
+    invoke-virtual {p0, p1}, Landroid/util/SparseArray;->contains(I)Z
 
     move-result p0
 
     return p0
-.end method
-
-.method public static bridge synthetic c(Landroid/view/WindowInsetsAnimation$Bounds;)Landroid/graphics/Insets;
-    .locals 0
-
-    invoke-virtual {p0}, Landroid/view/WindowInsetsAnimation$Bounds;->getLowerBound()Landroid/graphics/Insets;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static bridge synthetic d(Landroid/view/View;)Landroid/view/WindowInsetsController;
-    .locals 0
-
-    invoke-virtual {p0}, Landroid/view/View;->getWindowInsetsController()Landroid/view/WindowInsetsController;
-
-    move-result-object p0
-
-    return-object p0
 .end method

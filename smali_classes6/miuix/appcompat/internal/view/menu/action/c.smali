@@ -17,7 +17,7 @@
 
 # virtual methods
 .method public final c(Landroid/content/Context;)Landroid/view/View;
-    .locals 12
+    .locals 10
 
     iget-object v0, p0, Lmiuix/appcompat/internal/view/menu/a;->h:Lmiuix/appcompat/internal/view/menu/i;
 
@@ -32,15 +32,15 @@
     :cond_0
     iget-object v3, p0, Lmiuix/appcompat/internal/view/menu/a;->c:Lmiuix/appcompat/internal/view/menu/d;
 
-    sget v10, LCh/a$h;->more:I
+    sget v5, LGh/a$h;->more:I
 
-    sget v2, LCh/a$k;->more:I
+    sget v2, LGh/a$k;->more:I
 
     invoke-virtual {p1, v2}, Landroid/content/Context;->getString(I)Ljava/lang/String;
 
     move-result-object v8
 
-    new-instance v11, Lmiuix/appcompat/internal/view/menu/f;
+    new-instance v2, Lmiuix/appcompat/internal/view/menu/f;
 
     const/4 v7, 0x0
 
@@ -50,61 +50,57 @@
 
     const/4 v6, 0x0
 
-    move-object v2, v11
-
-    move v5, v10
-
     invoke-direct/range {v2 .. v9}, Lmiuix/appcompat/internal/view/menu/f;-><init>(Lmiuix/appcompat/internal/view/menu/d;IIIILjava/lang/CharSequence;I)V
 
-    iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/a;->c:Lmiuix/appcompat/internal/view/menu/d;
+    iget-object v3, p0, Lmiuix/appcompat/internal/view/menu/a;->c:Lmiuix/appcompat/internal/view/menu/d;
 
-    invoke-virtual {v2}, Lmiuix/appcompat/internal/view/menu/d;->w()V
+    invoke-virtual {v3}, Lmiuix/appcompat/internal/view/menu/d;->w()V
 
-    sget v2, LCh/a$c;->endActionMoreButtonIcon:I
+    sget v3, LGh/a$c;->endActionMoreButtonIcon:I
 
-    filled-new-array {v2}, [I
-
-    move-result-object v2
-
-    invoke-virtual {p1, v2}, Landroid/content/Context;->obtainStyledAttributes([I)Landroid/content/res/TypedArray;
-
-    move-result-object p1
-
-    const/4 v2, 0x0
-
-    invoke-virtual {p1, v2}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
+    filled-new-array {v3}, [I
 
     move-result-object v3
 
-    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
-
-    invoke-virtual {v11, v3}, Lmiuix/appcompat/internal/view/menu/f;->setIcon(Landroid/graphics/drawable/Drawable;)Landroid/view/MenuItem;
-
-    new-instance p1, LOh/c;
-
-    invoke-direct {p1, p0}, LOh/c;-><init>(Lmiuix/appcompat/internal/view/menu/action/c;)V
-
-    iput-object p1, v11, Lmiuix/appcompat/internal/view/menu/f;->q:Landroid/view/MenuItem$OnMenuItemClickListener;
-
-    iget-object p1, p0, Lmiuix/appcompat/internal/view/menu/a;->c:Lmiuix/appcompat/internal/view/menu/d;
-
-    iput-boolean v2, p1, Lmiuix/appcompat/internal/view/menu/d;->p:Z
-
-    invoke-virtual {p0, v11, v1, v0}, Lmiuix/appcompat/internal/view/menu/action/a;->h(Lmiuix/appcompat/internal/view/menu/f;Landroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
+    invoke-virtual {p1, v3}, Landroid/content/Context;->obtainStyledAttributes([I)Landroid/content/res/TypedArray;
 
     move-result-object p1
 
-    invoke-virtual {p1, v10}, Landroid/view/View;->setId(I)V
+    const/4 v3, 0x0
 
-    iput-object v11, p0, Lmiuix/appcompat/internal/view/menu/action/c;->A:Lmiuix/appcompat/internal/view/menu/f;
+    invoke-virtual {p1, v3}, Landroid/content/res/TypedArray;->getDrawable(I)Landroid/graphics/drawable/Drawable;
 
-    new-instance p0, LNh/f;
+    move-result-object v4
+
+    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
+
+    invoke-virtual {v2, v4}, Lmiuix/appcompat/internal/view/menu/f;->setIcon(Landroid/graphics/drawable/Drawable;)Landroid/view/MenuItem;
+
+    new-instance p1, LSh/c;
+
+    invoke-direct {p1, p0}, LSh/c;-><init>(Lmiuix/appcompat/internal/view/menu/action/c;)V
+
+    iput-object p1, v2, Lmiuix/appcompat/internal/view/menu/f;->q:Landroid/view/MenuItem$OnMenuItemClickListener;
+
+    iget-object p1, p0, Lmiuix/appcompat/internal/view/menu/a;->c:Lmiuix/appcompat/internal/view/menu/d;
+
+    iput-boolean v3, p1, Lmiuix/appcompat/internal/view/menu/d;->p:Z
+
+    invoke-virtual {p0, v2, v1, v0}, Lmiuix/appcompat/internal/view/menu/action/a;->h(Lmiuix/appcompat/internal/view/menu/f;Landroid/view/View;Landroid/view/ViewGroup;)Landroid/view/View;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v5}, Landroid/view/View;->setId(I)V
+
+    iput-object v2, p0, Lmiuix/appcompat/internal/view/menu/action/c;->A:Lmiuix/appcompat/internal/view/menu/f;
+
+    new-instance p0, LRh/f;
 
     invoke-direct {p0}, Landroidx/core/view/AccessibilityDelegateCompat;-><init>()V
 
     invoke-static {p1, p0}, Landroidx/core/view/ViewCompat;->setAccessibilityDelegate(Landroid/view/View;Landroidx/core/view/AccessibilityDelegateCompat;)V
 
-    sget p0, LCh/a$h;->action_menu_item_child_icon:I
+    sget p0, LGh/a$h;->action_menu_item_child_icon:I
 
     invoke-virtual {p1, p0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -112,10 +108,10 @@
 
     if-eqz p0, :cond_1
 
-    iput-object p0, v11, Lmiuix/appcompat/internal/view/menu/f;->v:Landroid/view/View;
+    iput-object p0, v2, Lmiuix/appcompat/internal/view/menu/f;->v:Landroid/view/View;
 
     :cond_1
-    iput-object p1, v11, Lmiuix/appcompat/internal/view/menu/f;->u:Landroid/view/View;
+    iput-object p1, v2, Lmiuix/appcompat/internal/view/menu/f;->u:Landroid/view/View;
 
     return-object p1
 .end method
@@ -131,7 +127,7 @@
 
     move-result-object p0
 
-    sget v0, LCh/a$i;->action_bar_end_menu_max_item_count:I
+    sget v0, LGh/a$i;->action_bar_end_menu_max_item_count:I
 
     invoke-virtual {p0, v0}, Landroid/content/res/Resources;->getInteger(I)I
 
@@ -146,7 +142,7 @@
 .end method
 
 .method public final e(Lmiuix/appcompat/internal/view/menu/j;)Z
-    .locals 7
+    .locals 6
 
     invoke-virtual {p1}, Lmiuix/appcompat/internal/view/menu/d;->hasVisibleItems()Z
 
@@ -159,7 +155,7 @@
     return p0
 
     :cond_0
-    new-instance v6, Lmiuix/appcompat/internal/view/menu/action/c$a;
+    new-instance v0, Lmiuix/appcompat/internal/view/menu/action/c$a;
 
     iget-object v2, p0, Lmiuix/appcompat/internal/view/menu/a;->b:Landroid/content/Context;
 
@@ -167,15 +163,13 @@
 
     iget-object v5, p0, Lmiuix/appcompat/internal/view/menu/action/a;->w:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
 
-    move-object v0, v6
-
     move-object v1, p0
 
     move-object v3, p1
 
     invoke-direct/range {v0 .. v5}, Lmiuix/appcompat/internal/view/menu/action/c$a;-><init>(Lmiuix/appcompat/internal/view/menu/action/c;Landroid/content/Context;Lmiuix/appcompat/internal/view/menu/j;Landroid/view/View;Landroid/view/View;)V
 
-    invoke-virtual {v6}, Lmiuix/appcompat/internal/view/menu/g;->d()Z
+    invoke-virtual {v0}, Lmiuix/appcompat/internal/view/menu/g;->d()Z
 
     const/4 p0, 0x1
 
@@ -185,7 +179,7 @@
 .method public final l(Landroid/view/View;)V
     .locals 0
 
-    invoke-static {p1}, Lni/h;->c(Landroid/view/View;)Z
+    invoke-static {p1}, Lri/h;->c(Landroid/view/View;)Z
 
     return-void
 .end method
@@ -221,7 +215,7 @@
 
     if-nez p0, :cond_1
 
-    move v0, v1
+    return v1
 
     :cond_1
     return v0

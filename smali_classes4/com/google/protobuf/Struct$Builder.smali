@@ -180,9 +180,9 @@
 
     move-result-object p0
 
-    move-object p2, p0
+    check-cast p0, Lcom/google/protobuf/Value;
 
-    check-cast p2, Lcom/google/protobuf/Value;
+    return-object p0
 
     :cond_0
     return-object p2

@@ -127,13 +127,12 @@
 
     if-gt p0, p1, :cond_0
 
-    goto :goto_0
+    return p1
 
     :cond_0
-    const/4 p1, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return p1
+    return p0
 .end method
 
 .method private pickPivotInVariables([ZLandroidx/constraintlayout/core/SolverVariable;)Landroidx/constraintlayout/core/SolverVariable;
@@ -574,7 +573,7 @@
 
     if-gtz p3, :cond_1
 
-    if-lez p7, :cond_6
+    if-lez p7, :cond_5
 
     :cond_1
     neg-int p1, p3
@@ -585,7 +584,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/ArrayRow;->constantValue:F
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     const/4 v1, 0x0
@@ -606,7 +605,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/ArrayRow;->constantValue:F
 
-    goto :goto_0
+    return-object p0
 
     :cond_3
     cmpl-float v1, p4, v0
@@ -627,7 +626,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/core/ArrayRow;->constantValue:F
 
-    goto :goto_0
+    return-object p0
 
     :cond_4
     iget-object v1, p0, Landroidx/constraintlayout/core/ArrayRow;->variables:Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;
@@ -656,11 +655,17 @@
 
     invoke-interface {p1, p6, v0}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    if-gtz p3, :cond_5
+    if-gtz p3, :cond_6
 
-    if-lez p7, :cond_6
+    if-lez p7, :cond_5
+
+    goto :goto_0
 
     :cond_5
+    return-object p0
+
+    :cond_6
+    :goto_0
     neg-int p1, p3
 
     int-to-float p1, p1
@@ -675,8 +680,6 @@
 
     iput p2, p0, Landroidx/constraintlayout/core/ArrayRow;->constantValue:F
 
-    :cond_6
-    :goto_0
     return-object p0
 .end method
 
@@ -806,7 +809,7 @@
 
     invoke-interface {p2, p8, p1}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     :goto_0
@@ -838,7 +841,6 @@
 
     invoke-interface {p1, p8, v1}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    :goto_1
     return-object p0
 .end method
 
@@ -876,7 +878,7 @@
 
     invoke-interface {p1, p5, v2}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_1
     cmpl-float v0, p3, v0
@@ -891,7 +893,7 @@
 
     invoke-interface {p1, p7, v2}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_2
     div-float/2addr p1, p2
@@ -918,7 +920,7 @@
 
     invoke-interface {p2, p6, p1}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    goto :goto_1
+    return-object p0
 
     :cond_3
     :goto_0
@@ -938,7 +940,6 @@
 
     invoke-interface {p1, p6, v2}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    :goto_1
     return-object p0
 .end method
 
@@ -961,7 +962,7 @@
 
     invoke-interface {p2, p1, v0}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     int-to-float p2, p2
@@ -976,7 +977,6 @@
 
     invoke-interface {p2, p1, v0}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1016,7 +1016,7 @@
 
     invoke-interface {p1, p2, p3}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    goto :goto_0
+    return-object p0
 
     .line 8
     :cond_2
@@ -1029,7 +1029,6 @@
 
     invoke-interface {p1, p2, v1}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1092,7 +1091,7 @@
 
     invoke-interface {p1, p3, p4}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    goto :goto_0
+    return-object p0
 
     .line 5
     :cond_2
@@ -1110,7 +1109,6 @@
 
     invoke-interface {p1, p3, v1}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1151,7 +1149,7 @@
 
     invoke-interface {p1, p3, v1}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    goto :goto_0
+    return-object p0
 
     :cond_2
     iget-object v0, p0, Landroidx/constraintlayout/core/ArrayRow;->variables:Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;
@@ -1166,7 +1164,6 @@
 
     invoke-interface {p1, p3, p4}, Landroidx/constraintlayout/core/ArrayRow$ArrayRowVariables;->put(Landroidx/constraintlayout/core/SolverVariable;F)V
 
-    :goto_0
     return-object p0
 .end method
 
@@ -1269,12 +1266,11 @@
     :cond_0
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1369,12 +1365,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -1527,7 +1522,7 @@
     :goto_0
     const-string v1, " = "
 
-    invoke-static {v0, v1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1543,7 +1538,7 @@
 
     if-eqz v1, :cond_1
 
-    invoke-static {v0}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -1610,7 +1605,7 @@
 
     const-string v1, "- "
 
-    invoke-static {v0, v1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1624,7 +1619,7 @@
 
     const-string v1, " + "
 
-    invoke-static {v0, v1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1633,7 +1628,7 @@
     :cond_5
     const-string v1, " - "
 
-    invoke-static {v0, v1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1647,7 +1642,7 @@
 
     if-nez v1, :cond_7
 
-    invoke-static {v0, v6}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v6}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1685,9 +1680,11 @@
 
     const-string p0, "0.0"
 
-    invoke-static {v0, p0}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_9
     return-object v0
@@ -1896,7 +1893,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto/16 :goto_4
 
     :cond_0
     const/4 v0, 0x0
@@ -2036,5 +2033,6 @@
     iput-boolean v2, p1, Landroidx/constraintlayout/core/LinearSystem;->hasSimpleDefinition:Z
 
     :cond_9
+    :goto_4
     return-void
 .end method

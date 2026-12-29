@@ -293,12 +293,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -331,16 +330,21 @@
     .line 2
     iget-boolean v0, p0, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->force_defaults:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
-    if-eq p2, p3, :cond_1
+    if-eq p2, p3, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-virtual {p0, p2}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->addBoolean(Z)V
 
     invoke-virtual {p0, p1}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->slot(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -380,16 +384,21 @@
     .line 2
     iget-boolean v0, p0, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->force_defaults:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
-    if-eq p2, p3, :cond_1
+    if-eq p2, p3, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-virtual {p0, p2}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->addByte(B)V
 
     invoke-virtual {p0, p1}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->slot(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -414,18 +423,23 @@
     .line 2
     iget-boolean v0, p0, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->force_defaults:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     cmpl-double p4, p2, p4
 
-    if-eqz p4, :cond_1
+    if-eqz p4, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-virtual {p0, p2, p3}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->addDouble(D)V
 
     invoke-virtual {p0, p1}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->slot(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -450,20 +464,25 @@
     .line 2
     iget-boolean v0, p0, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->force_defaults:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     float-to-double v0, p2
 
     cmpl-double p3, v0, p3
 
-    if-eqz p3, :cond_1
+    if-eqz p3, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-virtual {p0, p2}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->addFloat(F)V
 
     invoke-virtual {p0, p1}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->slot(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -488,16 +507,21 @@
     .line 2
     iget-boolean v0, p0, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->force_defaults:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
-    if-eq p2, p3, :cond_1
+    if-eq p2, p3, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-virtual {p0, p2}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->addInt(I)V
 
     invoke-virtual {p0, p1}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->slot(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -507,18 +531,23 @@
     .line 2
     iget-boolean v0, p0, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->force_defaults:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
     cmp-long p4, p2, p4
 
-    if-eqz p4, :cond_1
+    if-eqz p4, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-virtual {p0, p2, p3}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->addLong(J)V
 
     invoke-virtual {p0, p1}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->slot(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -568,16 +597,21 @@
     .line 4
     iget-boolean v0, p0, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->force_defaults:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
-    if-eq p2, p3, :cond_1
+    if-eq p2, p3, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-virtual {p0, p2}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->addOffset(I)V
 
     invoke-virtual {p0, p1}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->slot(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -587,16 +621,21 @@
     .line 2
     iget-boolean v0, p0, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->force_defaults:Z
 
-    if-nez v0, :cond_0
+    if-nez v0, :cond_1
 
-    if-eq p2, p3, :cond_1
+    if-eq p2, p3, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-void
+
+    :cond_1
+    :goto_0
     invoke-virtual {p0, p2}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->addShort(S)V
 
     invoke-virtual {p0, p1}, Landroidx/emoji2/text/flatbuffer/FlatBufferBuilder;->slot(I)V
 
-    :cond_1
     return-void
 .end method
 
@@ -1784,7 +1823,7 @@
 
     const-string v0, " must be set"
 
-    invoke-static {p1, p2, v0}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, v0}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

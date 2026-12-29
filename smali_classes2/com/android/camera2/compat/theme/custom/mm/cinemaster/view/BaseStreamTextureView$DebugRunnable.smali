@@ -52,9 +52,9 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView$DebugRunnable;->this$0:Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;
 
-    iget-object v0, v0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LJ9/d;
+    iget-object v0, v0, Lcom/android/camera2/compat/theme/custom/mm/cinemaster/view/BaseStreamTextureView;->player:LK9/d;
 
-    invoke-virtual {v0}, LJ9/i;->b()Ljava/lang/String;
+    invoke-virtual {v0}, LK9/i;->b()Ljava/lang/String;
 
     move-result-object v0
 

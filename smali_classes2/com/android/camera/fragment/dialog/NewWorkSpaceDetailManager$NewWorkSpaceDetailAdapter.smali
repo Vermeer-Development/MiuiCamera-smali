@@ -567,7 +567,7 @@
 
     move-result-object v3
 
-    invoke-static {v1, v3}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v1, v3}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     iget-object v3, p2, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mContentDescription:Ljava/lang/String;
 
@@ -781,7 +781,7 @@
     move-result-object v11
 
     .line 11
-    invoke-static {v7, v11}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v7, v11}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     .line 12
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
@@ -797,7 +797,7 @@
     move-result-object v11
 
     .line 13
-    invoke-static {v8, v11}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v8, v11}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     .line 14
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
@@ -813,19 +813,19 @@
     move-result-object v11
 
     .line 15
-    invoke-static {v9, v11}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v9, v11}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     const/4 v11, 0x5
 
     if-nez p0, :cond_4
 
     .line 16
-    invoke-static {}, LZ/a;->j()Lf0/q0;
+    invoke-static {}, Lb0/a;->i()Lh0/w0;
 
     move-result-object v12
 
     .line 17
-    iget-boolean v12, v12, Lf0/q0;->F:Z
+    iget-boolean v12, v12, Lh0/w0;->F:Z
 
     if-eqz v12, :cond_4
 
@@ -838,7 +838,7 @@
 
     invoke-static {v3, v7, v8, p1}, Lcom/android/camera/fragment/dialog/NewWorkSpaceDetailManager$NewWorkSpaceDetailAdapter;->h(Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;Landroid/widget/TextView;Landroid/widget/TextView;Lcom/android/camera/fragment/CommonRecyclerViewHolder;)V
 
-    goto/16 :goto_3
+    return-void
 
     :cond_2
     if-gt v11, p2, :cond_3
@@ -863,7 +863,7 @@
 
     invoke-static {v3, v6, v7, v10, v9}, Lcom/android/camera/fragment/dialog/NewWorkSpaceDetailManager$NewWorkSpaceDetailAdapter;->g(Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;Lcom/android/camera/ui/ColorImageView;Landroid/widget/TextView;Landroid/widget/FrameLayout;Landroid/widget/TextView;)V
 
-    goto/16 :goto_3
+    return-void
 
     .line 21
     :cond_3
@@ -1063,7 +1063,7 @@
     .line 53
     invoke-virtual {v6, p0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    goto/16 :goto_3
+    return-void
 
     :cond_4
     if-eqz p0, :cond_5
@@ -1083,7 +1083,7 @@
 
     invoke-static {v3, v7, v8, p1}, Lcom/android/camera/fragment/dialog/NewWorkSpaceDetailManager$NewWorkSpaceDetailAdapter;->h(Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;Landroid/widget/TextView;Landroid/widget/TextView;Lcom/android/camera/fragment/CommonRecyclerViewHolder;)V
 
-    goto/16 :goto_3
+    return-void
 
     .line 55
     :cond_6
@@ -1097,7 +1097,7 @@
 
     invoke-static {v3, v6, v7, v10, v9}, Lcom/android/camera/fragment/dialog/NewWorkSpaceDetailManager$NewWorkSpaceDetailAdapter;->g(Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;Lcom/android/camera/ui/ColorImageView;Landroid/widget/TextView;Landroid/widget/FrameLayout;Landroid/widget/TextView;)V
 
-    goto/16 :goto_3
+    return-void
 
     .line 56
     :cond_7
@@ -1139,7 +1139,7 @@
     move-result-object v0
 
     .line 60
-    invoke-static {p1, v0}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     .line 61
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mValueName:Ljava/lang/String;
@@ -1159,7 +1159,7 @@
     .line 64
     invoke-virtual {p2, p0}, Landroid/view/View;->setAlpha(F)V
 
-    goto/16 :goto_3
+    return-void
 
     .line 65
     :cond_8
@@ -1176,7 +1176,7 @@
 
     invoke-virtual {p0, p1, p2, v0}, Lcom/android/camera/fragment/dialog/NewWorkSpaceDetailManager$NewWorkSpaceDetailAdapter;->bindAddOrDetailItemLayout(Lcom/android/camera/fragment/CommonRecyclerViewHolder;Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;Z)V
 
-    goto/16 :goto_3
+    return-void
 
     :cond_9
     const p0, 0x7f0b0538
@@ -1268,7 +1268,7 @@
     move-result-object v1
 
     .line 79
-    invoke-static {p2, v1}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {p2, v1}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     .line 80
     invoke-static {}, Lcom/android/camera2/compat/theme/MiThemeCompat;->getImpl()Lcom/android/camera2/compat/theme/MiThemeInterface;
@@ -1284,7 +1284,7 @@
     move-result-object v1
 
     .line 81
-    invoke-static {v0, v1}, Lq6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Ls6/a;->e(Landroid/widget/TextView;Ljava/lang/String;)V
 
     .line 82
     iget-object v1, p0, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceItem$SpaceDataItem;->mContentDescription:Ljava/lang/String;
@@ -1369,7 +1369,7 @@
     const p0, 0x7f0e01d0
 
     .line 3
-    invoke-static {p1, p0, p1, v0}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, v0}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
@@ -1382,7 +1382,7 @@
     const-string p2, "Unsupported paramsType: "
 
     .line 5
-    invoke-static {p0, p2}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1395,7 +1395,7 @@
     const p0, 0x7f0e01d3
 
     .line 7
-    invoke-static {p1, p0, p1, v0}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, v0}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 
@@ -1405,7 +1405,7 @@
     const p0, 0x7f0e01d2
 
     .line 8
-    invoke-static {p1, p0, p1, v0}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, v0}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

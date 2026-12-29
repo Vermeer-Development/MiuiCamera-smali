@@ -20,14 +20,8 @@
 
 # instance fields
 .field volatile next:Lcom/google/common/util/concurrent/AbstractFuture$Waiter;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 .field volatile thread:Ljava/lang/Thread;
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
-.end field
 
 
 # direct methods
@@ -78,10 +72,6 @@
 # virtual methods
 .method public setNext(Lcom/google/common/util/concurrent/AbstractFuture$Waiter;)V
     .locals 1
-    .param p1    # Lcom/google/common/util/concurrent/AbstractFuture$Waiter;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-static {}, Lcom/google/common/util/concurrent/AbstractFuture;->access$200()Lcom/google/common/util/concurrent/AbstractFuture$AtomicHelper;
 

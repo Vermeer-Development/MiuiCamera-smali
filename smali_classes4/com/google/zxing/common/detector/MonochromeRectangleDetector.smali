@@ -196,386 +196,335 @@
 
     aput v0, p0, p3
 
-    goto :goto_8
+    return-object p0
 
     :cond_e
     const/4 p0, 0x0
 
-    :goto_8
     return-object p0
 .end method
 
 .method private findCornerFromCenter(IIIIIIIII)Lcom/google/zxing/ResultPoint;
-    .locals 15
+    .locals 13
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/zxing/NotFoundException;
         }
     .end annotation
 
-    move/from16 v0, p1
+    move/from16 v0, p5
 
-    move/from16 v1, p5
+    const/4 v1, 0x0
 
-    const/4 v2, 0x0
+    move v3, p1
 
-    move/from16 v9, p8
-
-    move v11, v0
-
-    move v10, v1
+    move v8, v0
 
     :goto_0
-    if-ge v10, v9, :cond_a
+    move/from16 v6, p8
 
-    move/from16 v12, p7
+    if-ge v8, v6, :cond_a
 
-    if-lt v10, v12, :cond_a
+    move/from16 v5, p7
 
-    move/from16 v13, p4
+    if-lt v8, v5, :cond_a
 
-    if-ge v11, v13, :cond_a
+    move/from16 v11, p4
 
-    move/from16 v14, p3
+    if-ge v3, v11, :cond_a
 
-    if-lt v11, v14, :cond_a
+    move/from16 v10, p3
+
+    if-lt v3, v10, :cond_a
 
     if-nez p2, :cond_0
 
-    const/4 v8, 0x1
+    const/4 v12, 0x1
 
-    move-object v3, p0
+    move-object v7, p0
 
-    move v4, v10
+    move/from16 v9, p9
 
-    move/from16 v5, p9
+    invoke-direct/range {v7 .. v12}, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->blackWhiteRange(IIIIZ)[I
 
-    move/from16 v6, p3
+    move-result-object v2
 
-    move/from16 v7, p4
-
-    invoke-direct/range {v3 .. v8}, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->blackWhiteRange(IIIIZ)[I
-
-    move-result-object v3
+    move-object v7, v2
 
     goto :goto_1
 
     :cond_0
-    const/4 v8, 0x0
+    const/4 v7, 0x0
 
-    move-object v3, p0
+    move-object v2, p0
 
-    move v4, v11
+    move/from16 v4, p9
 
-    move/from16 v5, p9
+    invoke-direct/range {v2 .. v7}, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->blackWhiteRange(IIIIZ)[I
 
-    move/from16 v6, p7
-
-    move/from16 v7, p8
-
-    invoke-direct/range {v3 .. v8}, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->blackWhiteRange(IIIIZ)[I
-
-    move-result-object v3
+    move-result-object v7
 
     :goto_1
-    if-nez v3, :cond_9
+    if-nez v7, :cond_9
 
-    if-eqz v2, :cond_8
+    if-eqz v1, :cond_8
 
-    const/4 v3, 0x0
+    const/4 p0, 0x0
 
-    const/4 v4, 0x1
+    const/4 v2, 0x1
 
     if-nez p2, :cond_4
 
-    sub-int v10, v10, p6
+    sub-int v8, v8, p6
 
-    aget v1, v2, v3
+    aget v0, v1, p0
 
-    if-ge v1, v0, :cond_3
+    if-ge v0, p1, :cond_3
 
-    aget v5, v2, v4
+    aget v3, v1, v2
 
-    if-le v5, v0, :cond_2
+    if-le v3, p1, :cond_2
 
-    new-instance v0, Lcom/google/zxing/ResultPoint;
+    new-instance p1, Lcom/google/zxing/ResultPoint;
 
     if-lez p6, :cond_1
 
     goto :goto_2
 
     :cond_1
-    move v3, v4
+    move p0, v2
 
     :goto_2
-    aget v1, v2, v3
+    aget p0, v1, p0
 
-    int-to-float v1, v1
+    int-to-float p0, p0
 
-    int-to-float v2, v10
+    int-to-float v0, v8
 
-    invoke-direct {v0, v1, v2}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
+    invoke-direct {p1, p0, v0}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
 
-    return-object v0
+    return-object p1
 
     :cond_2
-    new-instance v0, Lcom/google/zxing/ResultPoint;
+    new-instance p0, Lcom/google/zxing/ResultPoint;
 
-    int-to-float v1, v1
+    int-to-float p1, v0
 
-    int-to-float v2, v10
+    int-to-float v0, v8
 
-    invoke-direct {v0, v1, v2}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
+    invoke-direct {p0, p1, v0}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
 
-    return-object v0
+    return-object p0
 
     :cond_3
-    new-instance v0, Lcom/google/zxing/ResultPoint;
+    new-instance p0, Lcom/google/zxing/ResultPoint;
 
-    aget v1, v2, v4
+    aget p1, v1, v2
 
-    int-to-float v1, v1
+    int-to-float p1, p1
 
-    int-to-float v2, v10
+    int-to-float v0, v8
 
-    invoke-direct {v0, v1, v2}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
+    invoke-direct {p0, p1, v0}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
 
-    return-object v0
+    return-object p0
 
     :cond_4
-    sub-int v11, v11, p2
+    sub-int/2addr v3, p2
 
-    aget v0, v2, v3
+    aget p1, v1, p0
 
-    if-ge v0, v1, :cond_7
+    if-ge p1, v0, :cond_7
 
-    aget v5, v2, v4
+    aget v4, v1, v2
 
-    if-le v5, v1, :cond_6
+    if-le v4, v0, :cond_6
 
-    new-instance v0, Lcom/google/zxing/ResultPoint;
+    new-instance p1, Lcom/google/zxing/ResultPoint;
 
-    int-to-float v1, v11
+    int-to-float v0, v3
 
     if-gez p2, :cond_5
 
     goto :goto_3
 
     :cond_5
-    move v3, v4
+    move p0, v2
 
     :goto_3
-    aget v2, v2, v3
+    aget p0, v1, p0
 
-    int-to-float v2, v2
+    int-to-float p0, p0
 
-    invoke-direct {v0, v1, v2}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
+    invoke-direct {p1, v0, p0}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
 
-    return-object v0
+    return-object p1
 
     :cond_6
-    new-instance v1, Lcom/google/zxing/ResultPoint;
+    new-instance p0, Lcom/google/zxing/ResultPoint;
 
-    int-to-float v2, v11
+    int-to-float v0, v3
+
+    int-to-float p1, p1
+
+    invoke-direct {p0, v0, p1}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
+
+    return-object p0
+
+    :cond_7
+    new-instance p0, Lcom/google/zxing/ResultPoint;
+
+    int-to-float p1, v3
+
+    aget v0, v1, v2
 
     int-to-float v0, v0
 
-    invoke-direct {v1, v2, v0}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
+    invoke-direct {p0, p1, v0}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
 
-    return-object v1
-
-    :cond_7
-    new-instance v0, Lcom/google/zxing/ResultPoint;
-
-    int-to-float v1, v11
-
-    aget v2, v2, v4
-
-    int-to-float v2, v2
-
-    invoke-direct {v0, v1, v2}, Lcom/google/zxing/ResultPoint;-><init>(FF)V
-
-    return-object v0
+    return-object p0
 
     :cond_8
     invoke-static {}, Lcom/google/zxing/NotFoundException;->getNotFoundInstance()Lcom/google/zxing/NotFoundException;
 
-    move-result-object v0
+    move-result-object p0
 
-    throw v0
+    throw p0
 
     :cond_9
-    add-int v10, v10, p6
+    add-int v8, v8, p6
 
-    add-int v11, v11, p2
+    add-int/2addr v3, p2
 
-    move-object v2, v3
+    move-object v1, v7
 
     goto/16 :goto_0
 
     :cond_a
     invoke-static {}, Lcom/google/zxing/NotFoundException;->getNotFoundInstance()Lcom/google/zxing/NotFoundException;
 
-    move-result-object v0
+    move-result-object p0
 
-    throw v0
+    throw p0
 .end method
 
 
 # virtual methods
 .method public detect()[Lcom/google/zxing/ResultPoint;
-    .locals 23
+    .locals 16
     .annotation system Ldalvik/annotation/Throws;
         value = {
             Lcom/google/zxing/NotFoundException;
         }
     .end annotation
 
-    move-object/from16 v10, p0
+    move-object/from16 v0, p0
 
-    iget-object v0, v10, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->image:Lcom/google/zxing/common/BitMatrix;
+    iget-object v1, v0, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->image:Lcom/google/zxing/common/BitMatrix;
 
-    invoke-virtual {v0}, Lcom/google/zxing/common/BitMatrix;->getHeight()I
-
-    move-result v11
-
-    iget-object v0, v10, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->image:Lcom/google/zxing/common/BitMatrix;
-
-    invoke-virtual {v0}, Lcom/google/zxing/common/BitMatrix;->getWidth()I
-
-    move-result v12
-
-    div-int/lit8 v13, v11, 0x2
-
-    div-int/lit8 v14, v12, 0x2
-
-    div-int/lit16 v0, v11, 0x100
-
-    const/4 v15, 0x1
-
-    invoke-static {v15, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v9
-
-    div-int/lit16 v0, v12, 0x100
-
-    invoke-static {v15, v0}, Ljava/lang/Math;->max(II)I
+    invoke-virtual {v1}, Lcom/google/zxing/common/BitMatrix;->getHeight()I
 
     move-result v8
 
-    neg-int v7, v9
+    iget-object v1, v0, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->image:Lcom/google/zxing/common/BitMatrix;
 
-    div-int/lit8 v16, v14, 0x2
+    invoke-virtual {v1}, Lcom/google/zxing/common/BitMatrix;->getWidth()I
+
+    move-result v4
+
+    div-int/lit8 v5, v8, 0x2
+
+    div-int/lit8 v1, v4, 0x2
+
+    div-int/lit16 v2, v8, 0x100
+
+    const/4 v10, 0x1
+
+    invoke-static {v10, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v11
+
+    div-int/lit16 v2, v4, 0x100
+
+    invoke-static {v10, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v12
+
+    neg-int v6, v11
+
+    div-int/lit8 v9, v1, 0x2
 
     const/4 v2, 0x0
 
-    const/16 v17, 0x0
+    const/4 v3, 0x0
 
-    const/16 v18, 0x0
-
-    move-object/from16 v0, p0
-
-    move v1, v14
-
-    move/from16 v3, v17
-
-    move v4, v12
-
-    move v5, v13
-
-    move v6, v7
-
-    move/from16 v19, v7
-
-    move/from16 v7, v18
-
-    move/from16 v20, v8
-
-    move v8, v11
-
-    move/from16 v18, v9
-
-    move/from16 v9, v16
+    const/4 v7, 0x0
 
     invoke-direct/range {v0 .. v9}, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->findCornerFromCenter(IIIIIIIII)Lcom/google/zxing/ResultPoint;
 
-    move-result-object v0
+    move-result-object v2
 
-    invoke-virtual {v0}, Lcom/google/zxing/ResultPoint;->getY()F
+    move v13, v6
+
+    move v14, v9
+
+    invoke-virtual {v2}, Lcom/google/zxing/ResultPoint;->getY()F
 
     move-result v0
 
     float-to-int v0, v0
 
-    add-int/lit8 v21, v0, -0x1
+    add-int/lit8 v7, v0, -0x1
 
-    move/from16 v9, v20
+    neg-int v2, v12
 
-    neg-int v2, v9
-
-    div-int/lit8 v20, v13, 0x2
+    div-int/lit8 v9, v5, 0x2
 
     const/4 v6, 0x0
 
     move-object/from16 v0, p0
 
-    move/from16 v7, v21
-
-    move/from16 v17, v9
-
-    move/from16 v9, v20
-
     invoke-direct/range {v0 .. v9}, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->findCornerFromCenter(IIIIIIIII)Lcom/google/zxing/ResultPoint;
 
-    move-result-object v9
+    move-result-object v15
 
-    invoke-virtual {v9}, Lcom/google/zxing/ResultPoint;->getX()F
+    invoke-virtual {v15}, Lcom/google/zxing/ResultPoint;->getX()F
 
     move-result v0
 
     float-to-int v0, v0
 
-    add-int/lit8 v22, v0, -0x1
+    add-int/lit8 v3, v0, -0x1
 
     move-object/from16 v0, p0
 
-    move/from16 v2, v17
-
-    move/from16 v3, v22
-
-    move-object v12, v9
-
-    move/from16 v9, v20
+    move v2, v12
 
     invoke-direct/range {v0 .. v9}, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->findCornerFromCenter(IIIIIIIII)Lcom/google/zxing/ResultPoint;
 
-    move-result-object v9
+    move-result-object v12
 
-    invoke-virtual {v9}, Lcom/google/zxing/ResultPoint;->getX()F
+    invoke-virtual {v12}, Lcom/google/zxing/ResultPoint;->getX()F
 
     move-result v0
 
     float-to-int v0, v0
 
-    add-int/lit8 v17, v0, 0x1
+    add-int/lit8 v4, v0, 0x1
 
     const/4 v2, 0x0
 
     move-object/from16 v0, p0
 
-    move/from16 v4, v17
+    move v6, v11
 
-    move/from16 v6, v18
-
-    move-object v11, v9
-
-    move/from16 v9, v16
+    move v9, v14
 
     invoke-direct/range {v0 .. v9}, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->findCornerFromCenter(IIIIIIIII)Lcom/google/zxing/ResultPoint;
 
-    move-result-object v9
+    move-result-object v11
 
-    invoke-virtual {v9}, Lcom/google/zxing/ResultPoint;->getY()F
+    invoke-virtual {v11}, Lcom/google/zxing/ResultPoint;->getY()F
 
     move-result v0
 
@@ -583,21 +532,17 @@
 
     add-int/lit8 v8, v0, 0x1
 
-    div-int/lit8 v15, v14, 0x4
+    div-int/lit8 v9, v1, 0x4
 
     move-object/from16 v0, p0
 
-    move/from16 v6, v19
-
-    move-object v10, v9
-
-    move v9, v15
+    move v6, v13
 
     invoke-direct/range {v0 .. v9}, Lcom/google/zxing/common/detector/MonochromeRectangleDetector;->findCornerFromCenter(IIIIIIIII)Lcom/google/zxing/ResultPoint;
 
     move-result-object v0
 
-    filled-new-array {v0, v12, v11, v10}, [Lcom/google/zxing/ResultPoint;
+    filled-new-array {v0, v15, v12, v11}, [Lcom/google/zxing/ResultPoint;
 
     move-result-object v0
 

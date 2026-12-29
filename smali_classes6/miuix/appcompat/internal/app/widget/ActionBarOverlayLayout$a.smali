@@ -39,7 +39,7 @@
 
     iget-object v0, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$a;->a:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
 
-    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->J0:Landroid/widget/Scroller;
+    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->I0:Landroid/widget/Scroller;
 
     invoke-virtual {v1}, Landroid/widget/Scroller;->computeScrollOffset()Z
 
@@ -49,7 +49,7 @@
 
     iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->e:Lmiuix/appcompat/app/ActionBar;
 
-    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->J0:Landroid/widget/Scroller;
+    iget-object v1, v0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->I0:Landroid/widget/Scroller;
 
     invoke-virtual {v1}, Landroid/widget/Scroller;->isFinished()Z
 

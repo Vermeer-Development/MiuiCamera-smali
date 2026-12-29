@@ -11,31 +11,31 @@
     d2 = {
         "Lkotlin/Function1;",
         "Landroid/text/SpannableStringBuilder;",
-        "Lkf/A;",
+        "Lnf/x;",
         "builderAction",
         "Landroid/text/SpannedString;",
         "buildSpannedString",
-        "(Lzf/l;)Landroid/text/SpannedString;",
+        "(LCf/l;)Landroid/text/SpannedString;",
         "",
         "",
         "spans",
         "inSpans",
-        "(Landroid/text/SpannableStringBuilder;[Ljava/lang/Object;Lzf/l;)Landroid/text/SpannableStringBuilder;",
+        "(Landroid/text/SpannableStringBuilder;[Ljava/lang/Object;LCf/l;)Landroid/text/SpannableStringBuilder;",
         "span",
-        "(Landroid/text/SpannableStringBuilder;Ljava/lang/Object;Lzf/l;)Landroid/text/SpannableStringBuilder;",
+        "(Landroid/text/SpannableStringBuilder;Ljava/lang/Object;LCf/l;)Landroid/text/SpannableStringBuilder;",
         "bold",
-        "(Landroid/text/SpannableStringBuilder;Lzf/l;)Landroid/text/SpannableStringBuilder;",
+        "(Landroid/text/SpannableStringBuilder;LCf/l;)Landroid/text/SpannableStringBuilder;",
         "italic",
         "underline",
         "",
         "color",
-        "(Landroid/text/SpannableStringBuilder;ILzf/l;)Landroid/text/SpannableStringBuilder;",
+        "(Landroid/text/SpannableStringBuilder;ILCf/l;)Landroid/text/SpannableStringBuilder;",
         "backgroundColor",
         "strikeThrough",
         "",
         "proportion",
         "scale",
-        "(Landroid/text/SpannableStringBuilder;FLzf/l;)Landroid/text/SpannableStringBuilder;",
+        "(Landroid/text/SpannableStringBuilder;FLCf/l;)Landroid/text/SpannableStringBuilder;",
         "superscript",
         "subscript",
         "core-ktx_release"
@@ -51,7 +51,7 @@
 
 
 # direct methods
-.method public static final backgroundColor(Landroid/text/SpannableStringBuilder;ILzf/l;)Landroid/text/SpannableStringBuilder;
+.method public static final backgroundColor(Landroid/text/SpannableStringBuilder;ILCf/l;)Landroid/text/SpannableStringBuilder;
     .locals 2
     .param p1    # I
         .annotation build Landroidx/annotation/ColorInt;
@@ -62,10 +62,10 @@
             "(",
             "Landroid/text/SpannableStringBuilder;",
             "I",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/SpannableStringBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/SpannableStringBuilder;"
         }
@@ -79,7 +79,7 @@
 
     move-result p1
 
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
@@ -92,16 +92,16 @@
     return-object p0
 .end method
 
-.method public static final bold(Landroid/text/SpannableStringBuilder;Lzf/l;)Landroid/text/SpannableStringBuilder;
+.method public static final bold(Landroid/text/SpannableStringBuilder;LCf/l;)Landroid/text/SpannableStringBuilder;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/text/SpannableStringBuilder;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/SpannableStringBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/SpannableStringBuilder;"
         }
@@ -117,7 +117,7 @@
 
     move-result v1
 
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
@@ -130,15 +130,15 @@
     return-object p0
 .end method
 
-.method public static final buildSpannedString(Lzf/l;)Landroid/text/SpannedString;
+.method public static final buildSpannedString(LCf/l;)Landroid/text/SpannedString;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/SpannableStringBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/SpannedString;"
         }
@@ -148,7 +148,7 @@
 
     invoke-direct {v0}, Landroid/text/SpannableStringBuilder;-><init>()V
 
-    invoke-interface {p0, v0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, v0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     new-instance p0, Landroid/text/SpannedString;
 
@@ -157,7 +157,7 @@
     return-object p0
 .end method
 
-.method public static final color(Landroid/text/SpannableStringBuilder;ILzf/l;)Landroid/text/SpannableStringBuilder;
+.method public static final color(Landroid/text/SpannableStringBuilder;ILCf/l;)Landroid/text/SpannableStringBuilder;
     .locals 2
     .param p1    # I
         .annotation build Landroidx/annotation/ColorInt;
@@ -168,10 +168,10 @@
             "(",
             "Landroid/text/SpannableStringBuilder;",
             "I",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/SpannableStringBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/SpannableStringBuilder;"
         }
@@ -185,7 +185,7 @@
 
     move-result p1
 
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
@@ -198,17 +198,17 @@
     return-object p0
 .end method
 
-.method public static final inSpans(Landroid/text/SpannableStringBuilder;Ljava/lang/Object;Lzf/l;)Landroid/text/SpannableStringBuilder;
+.method public static final inSpans(Landroid/text/SpannableStringBuilder;Ljava/lang/Object;LCf/l;)Landroid/text/SpannableStringBuilder;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/text/SpannableStringBuilder;",
             "Ljava/lang/Object;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/SpannableStringBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/SpannableStringBuilder;"
         }
@@ -220,7 +220,7 @@
     move-result v0
 
     .line 5
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 6
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
@@ -234,7 +234,7 @@
     return-object p0
 .end method
 
-.method public static final inSpans(Landroid/text/SpannableStringBuilder;[Ljava/lang/Object;Lzf/l;)Landroid/text/SpannableStringBuilder;
+.method public static final inSpans(Landroid/text/SpannableStringBuilder;[Ljava/lang/Object;LCf/l;)Landroid/text/SpannableStringBuilder;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -242,10 +242,10 @@
             "Landroid/text/SpannableStringBuilder;",
             "[",
             "Ljava/lang/Object;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/SpannableStringBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/SpannableStringBuilder;"
         }
@@ -257,7 +257,7 @@
     move-result v0
 
     .line 2
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 3
     array-length p2, p1
@@ -285,16 +285,16 @@
     return-object p0
 .end method
 
-.method public static final italic(Landroid/text/SpannableStringBuilder;Lzf/l;)Landroid/text/SpannableStringBuilder;
+.method public static final italic(Landroid/text/SpannableStringBuilder;LCf/l;)Landroid/text/SpannableStringBuilder;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/text/SpannableStringBuilder;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/SpannableStringBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/SpannableStringBuilder;"
         }
@@ -310,7 +310,7 @@
 
     move-result v1
 
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
@@ -323,17 +323,17 @@
     return-object p0
 .end method
 
-.method public static final scale(Landroid/text/SpannableStringBuilder;FLzf/l;)Landroid/text/SpannableStringBuilder;
+.method public static final scale(Landroid/text/SpannableStringBuilder;FLCf/l;)Landroid/text/SpannableStringBuilder;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/text/SpannableStringBuilder;",
             "F",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/SpannableStringBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/SpannableStringBuilder;"
         }
@@ -347,7 +347,7 @@
 
     move-result p1
 
-    invoke-interface {p2, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
@@ -360,16 +360,16 @@
     return-object p0
 .end method
 
-.method public static final strikeThrough(Landroid/text/SpannableStringBuilder;Lzf/l;)Landroid/text/SpannableStringBuilder;
+.method public static final strikeThrough(Landroid/text/SpannableStringBuilder;LCf/l;)Landroid/text/SpannableStringBuilder;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/text/SpannableStringBuilder;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/SpannableStringBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/SpannableStringBuilder;"
         }
@@ -383,7 +383,7 @@
 
     move-result v1
 
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
@@ -396,16 +396,16 @@
     return-object p0
 .end method
 
-.method public static final subscript(Landroid/text/SpannableStringBuilder;Lzf/l;)Landroid/text/SpannableStringBuilder;
+.method public static final subscript(Landroid/text/SpannableStringBuilder;LCf/l;)Landroid/text/SpannableStringBuilder;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/text/SpannableStringBuilder;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/SpannableStringBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/SpannableStringBuilder;"
         }
@@ -419,7 +419,7 @@
 
     move-result v1
 
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
@@ -432,16 +432,16 @@
     return-object p0
 .end method
 
-.method public static final superscript(Landroid/text/SpannableStringBuilder;Lzf/l;)Landroid/text/SpannableStringBuilder;
+.method public static final superscript(Landroid/text/SpannableStringBuilder;LCf/l;)Landroid/text/SpannableStringBuilder;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/text/SpannableStringBuilder;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/SpannableStringBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/SpannableStringBuilder;"
         }
@@ -455,7 +455,7 @@
 
     move-result v1
 
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 
@@ -468,16 +468,16 @@
     return-object p0
 .end method
 
-.method public static final underline(Landroid/text/SpannableStringBuilder;Lzf/l;)Landroid/text/SpannableStringBuilder;
+.method public static final underline(Landroid/text/SpannableStringBuilder;LCf/l;)Landroid/text/SpannableStringBuilder;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Landroid/text/SpannableStringBuilder;",
-            "Lzf/l<",
+            "LCf/l<",
             "-",
             "Landroid/text/SpannableStringBuilder;",
-            "Lkf/A;",
+            "Lnf/x;",
             ">;)",
             "Landroid/text/SpannableStringBuilder;"
         }
@@ -491,7 +491,7 @@
 
     move-result v1
 
-    invoke-interface {p1, p0}, Lzf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p0}, LCf/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     invoke-virtual {p0}, Landroid/text/SpannableStringBuilder;->length()I
 

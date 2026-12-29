@@ -1,64 +1,35 @@
 .class public final LMi/f;
-.super Ljava/lang/Object;
+.super Lmiuix/animation/listener/TransitionListener;
 .source "SourceFile"
-
-# interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final synthetic a:Landroidx/recyclerview/widget/RecyclerView;
-
-.field public final synthetic b:Lmiuix/recyclerview/card/CardTouchHelperCallback;
+.field public final synthetic a:LMi/d;
 
 
 # direct methods
-.method public constructor <init>(Lmiuix/recyclerview/card/CardTouchHelperCallback;Landroidx/recyclerview/widget/RecyclerView;)V
+.method public constructor <init>(LMi/d;)V
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()V"
-        }
-    .end annotation
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LMi/f;->a:LMi/d;
 
-    iput-object p1, p0, LMi/f;->b:Lmiuix/recyclerview/card/CardTouchHelperCallback;
-
-    iput-object p2, p0, LMi/f;->a:Landroidx/recyclerview/widget/RecyclerView;
+    invoke-direct {p0}, Lmiuix/animation/listener/TransitionListener;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 1
-    .param p1    # Landroid/animation/ValueAnimator;
-        .annotation build Landroidx/annotation/NonNull;
-        .end annotation
-    .end param
+.method public final onComplete(Ljava/lang/Object;)V
+    .locals 0
 
-    iget-object v0, p0, LMi/f;->a:Landroidx/recyclerview/widget/RecyclerView;
+    invoke-super {p0, p1}, Lmiuix/animation/listener/TransitionListener;->onComplete(Ljava/lang/Object;)V
 
-    if-eqz v0, :cond_0
+    iget-object p0, p0, LMi/f;->a:LMi/d;
 
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
+    iget-object p0, p0, LMi/d;->c:Lmiuix/animation/Folme$ObjectFolmeImpl;
 
-    move-result-object p1
+    invoke-virtual {p0}, Lmiuix/animation/Folme$SimpleFolmeImpl;->end()V
 
-    check-cast p1, Ljava/lang/Integer;
-
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
-
-    move-result p1
-
-    iget-object p0, p0, LMi/f;->b:Lmiuix/recyclerview/card/CardTouchHelperCallback;
-
-    iput p1, p0, Lmiuix/recyclerview/card/CardTouchHelperCallback;->m:I
-
-    invoke-virtual {v0}, Landroid/view/View;->invalidate()V
-
-    :cond_0
     return-void
 .end method

@@ -203,7 +203,7 @@
     goto :goto_3
 
     :cond_5
-    const-string/jumbo v5, "unicast"
+    const-string v5, "unicast"
 
     invoke-virtual {v2, v5}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -224,7 +224,7 @@
     goto :goto_3
 
     :cond_6
-    const-string/jumbo v5, "ttl"
+    const-string v5, "ttl"
 
     invoke-virtual {v2, v5}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -258,7 +258,7 @@
     :cond_7
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo v0, "ttl < 0 || ttl > 255"
+    const-string v0, "ttl < 0 || ttl > 255"
 
     invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 

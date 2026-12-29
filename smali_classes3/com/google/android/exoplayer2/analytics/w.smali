@@ -9,18 +9,22 @@
 # instance fields
 .field public final synthetic a:Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-.field public final synthetic b:J
+.field public final synthetic b:I
+
+.field public final synthetic c:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;J)V
+.method public synthetic constructor <init>(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IJ)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Lcom/google/android/exoplayer2/analytics/w;->a:Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-    iput-wide p2, p0, Lcom/google/android/exoplayer2/analytics/w;->b:J
+    iput p2, p0, Lcom/google/android/exoplayer2/analytics/w;->b:I
+
+    iput-wide p3, p0, Lcom/google/android/exoplayer2/analytics/w;->c:J
 
     return-void
 .end method
@@ -28,15 +32,17 @@
 
 # virtual methods
 .method public final invoke(Ljava/lang/Object;)V
-    .locals 3
+    .locals 4
 
     check-cast p1, Lcom/google/android/exoplayer2/analytics/AnalyticsListener;
 
     iget-object v0, p0, Lcom/google/android/exoplayer2/analytics/w;->a:Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;
 
-    iget-wide v1, p0, Lcom/google/android/exoplayer2/analytics/w;->b:J
+    iget v1, p0, Lcom/google/android/exoplayer2/analytics/w;->b:I
 
-    invoke-static {v0, v1, v2, p1}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->H(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;JLcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
+    iget-wide v2, p0, Lcom/google/android/exoplayer2/analytics/w;->c:J
+
+    invoke-static {v0, v1, v2, v3, p1}, Lcom/google/android/exoplayer2/analytics/DefaultAnalyticsCollector;->P(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;IJLcom/google/android/exoplayer2/analytics/AnalyticsListener;)V
 
     return-void
 .end method

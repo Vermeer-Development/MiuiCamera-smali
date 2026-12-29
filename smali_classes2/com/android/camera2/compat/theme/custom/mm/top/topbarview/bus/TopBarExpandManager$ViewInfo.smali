@@ -44,7 +44,7 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager$ViewInfo;->top:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroid/view/View;->getLeft()I
@@ -59,6 +59,5 @@
 
     iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/topbarview/bus/TopBarExpandManager$ViewInfo;->top:I
 
-    :goto_0
     return-void
 .end method

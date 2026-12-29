@@ -50,13 +50,13 @@
 
     iget-object v0, p2, Lcom/android/camera/data/data/d;->p:Ljava/lang/String;
 
-    invoke-static {v0}, LP0/e;->f(Ljava/lang/String;)Z
+    invoke-static {v0}, LR0/f;->f(Ljava/lang/String;)Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    iget-object p2, p2, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/p;
+    iget-object p2, p2, Lcom/android/camera/data/data/d;->a:Lcom/android/camera/data/data/o;
 
     check-cast p2, Lcom/android/camera/data/data/b;
 
@@ -107,11 +107,11 @@
 
     move-result p1
 
-    sget-object p2, LY/d;->c:LY/d;
+    sget-object p2, La0/d;->c:La0/d;
 
     const v0, 0x7f060ab5
 
-    invoke-virtual {p2, v0, p1}, LY/d;->a(IZ)I
+    invoke-virtual {p2, v0, p1}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -119,7 +119,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p1, v0}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {p1, v0}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object p1
 
@@ -133,15 +133,15 @@
     invoke-virtual {p1}, Landroid/widget/ImageView;->clearColorFilter()V
 
     :goto_1
-    invoke-static {}, Ls0/b;->S()Z
+    invoke-static {}, Lu0/b;->S()Z
 
     move-result p1
 
-    const p2, 0x7f0808b4
+    const p2, 0x7f0808b8
 
     if-eqz p1, :cond_4
 
-    invoke-static {}, Lcom/android/camera/features/mode/capture/w;->c()Z
+    invoke-static {}, Lcom/android/camera/features/mode/capture/E;->c()Z
 
     move-result p1
 
@@ -157,25 +157,25 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectStillItemHolder;->a:Landroid/widget/ImageView;
 
-    const p1, 0x7f0808b7
+    const p1, 0x7f0808bb
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundResource(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_3
     iget-object p0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectStillItemHolder;->a:Landroid/widget/ImageView;
 
     invoke-virtual {p0, p2}, Landroid/view/View;->setBackgroundResource(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_4
-    sget-boolean p1, Ls0/e;->n:Z
+    sget-boolean p1, Lu0/d;->n:Z
 
     if-eqz p1, :cond_5
 
-    invoke-static {}, Ls0/b;->R()Z
+    invoke-static {}, Lu0/b;->R()Z
 
     move-result p1
 
@@ -196,13 +196,12 @@
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundResource(I)V
 
-    goto :goto_2
+    return-void
 
     :cond_6
     iget-object p0, p0, Lcom/android/camera/fragment/BaseFilterItemAdapter$EffectStillItemHolder;->a:Landroid/widget/ImageView;
 
     invoke-virtual {p0, p2}, Landroid/view/View;->setBackgroundResource(I)V
 
-    :goto_2
     return-void
 .end method

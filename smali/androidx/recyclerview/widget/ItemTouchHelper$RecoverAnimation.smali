@@ -231,7 +231,7 @@
     :cond_0
     iget v2, p0, Landroidx/recyclerview/widget/ItemTouchHelper$RecoverAnimation;->mFraction:F
 
-    invoke-static {v1, v0, v2, v0}, LA/y3;->a(FFFF)F
+    invoke-static {v1, v0, v2, v0}, LA2/l;->c(FFFF)F
 
     move-result v0
 
@@ -256,17 +256,16 @@
 
     iput v0, p0, Landroidx/recyclerview/widget/ItemTouchHelper$RecoverAnimation;->mY:F
 
-    goto :goto_1
+    return-void
 
     :cond_1
     iget v2, p0, Landroidx/recyclerview/widget/ItemTouchHelper$RecoverAnimation;->mFraction:F
 
-    invoke-static {v1, v0, v2, v0}, LA/y3;->a(FFFF)F
+    invoke-static {v1, v0, v2, v0}, LA2/l;->c(FFFF)F
 
     move-result v0
 
     iput v0, p0, Landroidx/recyclerview/widget/ItemTouchHelper$RecoverAnimation;->mY:F
 
-    :goto_1
     return-void
 .end method

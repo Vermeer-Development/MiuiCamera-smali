@@ -318,11 +318,11 @@
 
     move-object/from16 v14, p1
 
+    move/from16 v18, v9
+
     move/from16 v16, v10
 
     move/from16 v17, v11
-
-    move/from16 v18, v9
 
     move-object/from16 v19, v12
 

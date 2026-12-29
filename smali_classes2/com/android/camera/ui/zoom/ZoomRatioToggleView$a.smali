@@ -37,32 +37,31 @@
 .method public final run()V
     .locals 1
 
-    sget-object v0, LA/t2;->f:LA/t2;
+    sget-object v0, LC/a2;->f:LC/a2;
 
-    iget-boolean v0, v0, LA/t2;->d:Z
+    iget-boolean v0, v0, LC/a2;->d:Z
 
     iget-object p0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView$a;->a:Lcom/android/camera/ui/zoom/ZoomRatioToggleView;
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
     invoke-virtual {p0}, Landroid/view/View;->isShown()Z
 
     move-result v0
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->d:Ljava/lang/CharSequence;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->announceForAccessibility(Ljava/lang/CharSequence;)V
 
-    goto :goto_0
-
     :cond_0
+    return-void
+
+    :cond_1
     iget-object v0, p0, Lcom/android/camera/ui/zoom/ZoomRatioToggleView;->d:Ljava/lang/CharSequence;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    :cond_1
-    :goto_0
     return-void
 .end method

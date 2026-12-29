@@ -525,13 +525,12 @@
     :cond_0
     iput p1, p0, Lcom/xiaomi/camera/imagecodec/ReprocessData;->mJpegQuality:I
 
-    goto :goto_1
+    return-void
 
     :cond_1
     :goto_0
     iput v1, p0, Lcom/xiaomi/camera/imagecodec/ReprocessData;->mJpegQuality:I
 
-    :goto_1
     return-void
 .end method
 

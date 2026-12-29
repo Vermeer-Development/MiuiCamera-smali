@@ -328,7 +328,9 @@
 
     move-result-wide v2
 
-    add-long/2addr v0, v2
+    add-long/2addr v2, v0
+
+    return-wide v2
 
     :cond_1
     return-wide v0
@@ -355,7 +357,7 @@
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "v=0\r\n"
+    const-string v1, "v=0\r\n"
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -421,7 +423,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string/jumbo v1, "t=0 0\r\na=recvonly\r\n"
+    const-string v1, "t=0 0\r\na=recvonly\r\n"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -464,7 +466,7 @@
     :cond_2
     new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string/jumbo v0, "setDestination() has not been called !"
+    const-string v0, "setDestination() has not been called !"
 
     invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
@@ -529,12 +531,11 @@
     :cond_1
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_2
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -950,7 +951,7 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_4
+    return-void
 
     :goto_2
     const/4 v1, 0x0
@@ -971,7 +972,6 @@
     throw v0
 
     :cond_4
-    :goto_4
     return-void
 .end method
 
@@ -1049,7 +1049,7 @@
 
     if-eqz p0, :cond_0
 
-    move v0, v1
+    return v1
 
     :cond_0
     return v0
@@ -1059,7 +1059,7 @@
 
     if-eqz p0, :cond_2
 
-    move v0, v1
+    return v1
 
     :cond_2
     return v0

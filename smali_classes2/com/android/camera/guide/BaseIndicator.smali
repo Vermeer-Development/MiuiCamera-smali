@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final a:Ld3/j;
+.field public final a:Lf3/j;
 
 .field public final b:Landroid/graphics/Paint;
 
@@ -32,7 +32,7 @@
 
     invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
-    new-instance v0, Ld3/j;
+    new-instance v0, Lf3/j;
 
     invoke-virtual {p0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
@@ -44,29 +44,29 @@
 
     const/4 v4, -0x1
 
-    iput v4, v0, Ld3/j;->f:I
+    iput v4, v0, Lf3/j;->f:I
 
     const/high16 v4, -0x1000000
 
-    iput v4, v0, Ld3/j;->g:I
+    iput v4, v0, Lf3/j;->g:I
 
     invoke-static {}, Lcom/xiaomi/camera/basic/Global;->getContext()Landroid/content/Context;
 
     move-result-object v4
 
-    invoke-static {v4}, Ljc/N;->b(Landroid/content/Context;)Z
+    invoke-static {v4}, Llc/N;->b(Landroid/content/Context;)Z
 
     move-result v4
 
-    iput-boolean v4, v0, Ld3/j;->h:Z
+    iput-boolean v4, v0, Lf3/j;->h:Z
 
-    iput-boolean v2, v0, Ld3/j;->i:Z
+    iput-boolean v2, v0, Lf3/j;->i:Z
 
-    iput v1, v0, Ld3/j;->k:I
+    iput v1, v0, Lf3/j;->k:I
 
-    iput v1, v0, Ld3/j;->l:I
+    iput v1, v0, Lf3/j;->l:I
 
-    iput-object v3, v0, Ld3/j;->j:Landroid/widget/FrameLayout$LayoutParams;
+    iput-object v3, v0, Lf3/j;->j:Landroid/widget/FrameLayout$LayoutParams;
 
     if-nez v3, :cond_0
 
@@ -76,10 +76,10 @@
 
     invoke-direct {v1, v2, v2}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
-    iput-object v1, v0, Ld3/j;->j:Landroid/widget/FrameLayout$LayoutParams;
+    iput-object v1, v0, Lf3/j;->j:Landroid/widget/FrameLayout$LayoutParams;
 
     :cond_0
-    iget-object v1, v0, Ld3/j;->j:Landroid/widget/FrameLayout$LayoutParams;
+    iget-object v1, v0, Lf3/j;->j:Landroid/widget/FrameLayout$LayoutParams;
 
     const/16 v2, 0x51
 
@@ -107,11 +107,11 @@
 
     move-result v1
 
-    iput v1, v0, Ld3/j;->a:I
+    iput v1, v0, Lf3/j;->a:I
 
-    iput v1, v0, Ld3/j;->m:I
+    iput v1, v0, Lf3/j;->m:I
 
-    iput v1, v0, Ld3/j;->b:I
+    iput v1, v0, Lf3/j;->b:I
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -123,9 +123,9 @@
 
     move-result p1
 
-    iput p1, v0, Ld3/j;->e:I
+    iput p1, v0, Lf3/j;->e:I
 
-    iput-object v0, p0, Lcom/android/camera/guide/BaseIndicator;->a:Ld3/j;
+    iput-object v0, p0, Lcom/android/camera/guide/BaseIndicator;->a:Lf3/j;
 
     return-void
 .end method
@@ -141,11 +141,11 @@
 .method public onPageChanged(II)V
     .locals 1
 
-    iget-object v0, p0, Lcom/android/camera/guide/BaseIndicator;->a:Ld3/j;
+    iget-object v0, p0, Lcom/android/camera/guide/BaseIndicator;->a:Lf3/j;
 
-    iput p1, v0, Ld3/j;->c:I
+    iput p1, v0, Lf3/j;->c:I
 
-    invoke-virtual {v0, p2}, Ld3/j;->a(I)V
+    invoke-virtual {v0, p2}, Lf3/j;->a(I)V
 
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
@@ -167,13 +167,13 @@
 .method public onPageSelected(I)V
     .locals 2
 
-    iget-object v0, p0, Lcom/android/camera/guide/BaseIndicator;->a:Ld3/j;
+    iget-object v0, p0, Lcom/android/camera/guide/BaseIndicator;->a:Lf3/j;
 
-    iget v1, v0, Ld3/j;->d:I
+    iget v1, v0, Lf3/j;->d:I
 
     if-eq p1, v1, :cond_0
 
-    invoke-virtual {v0, p1}, Ld3/j;->a(I)V
+    invoke-virtual {v0, p1}, Lf3/j;->a(I)V
 
     invoke-virtual {p0}, Landroid/view/View;->invalidate()V
 

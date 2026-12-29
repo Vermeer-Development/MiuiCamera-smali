@@ -27,11 +27,11 @@
         "I",
         "getDefaultCacheDuration",
         "()I",
-        "LQg/f;",
+        "LTg/f;",
         "sanitizeRegex",
-        "LQg/f;",
+        "LTg/f;",
         "getSanitizeRegex",
-        "()LQg/f;",
+        "()LTg/f;",
         "com.google.firebase-firebase-sessions"
     }
     k = 0x1
@@ -75,10 +75,10 @@
     return p0
 .end method
 
-.method public final getSanitizeRegex()LQg/f;
+.method public final getSanitizeRegex()LTg/f;
     .locals 0
 
-    invoke-static {}, Lcom/google/firebase/sessions/settings/RemoteSettings;->access$getSanitizeRegex$cp()LQg/f;
+    invoke-static {}, Lcom/google/firebase/sessions/settings/RemoteSettings;->access$getSanitizeRegex$cp()LTg/f;
 
     move-result-object p0
 

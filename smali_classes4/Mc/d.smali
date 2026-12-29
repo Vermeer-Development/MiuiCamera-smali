@@ -1,275 +1,106 @@
 .class public final LMc/d;
-.super LMc/o;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # instance fields
-.field public u:Ljava/lang/String;
+.field public a:Ljava/lang/String;
+
+.field public final b:Ljava/util/ArrayList;
+
+.field public final c:Ljava/util/ArrayList;
+
+.field public final d:Ljava/util/ArrayList;
+
+.field public final e:Ljava/util/ArrayList;
+
+.field public f:Ljava/lang/String;
+
+.field public final g:Ljava/util/ArrayList;
+
+.field public final h:Ljava/util/ArrayList;
+
+.field public final i:Ljava/util/ArrayList;
+
+.field public j:Ljava/util/Map;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public k:Lorg/json/JSONArray;
+
+.field public final l:Ljava/util/LinkedHashMap;
 
 
 # direct methods
 .method public constructor <init>()V
-    .locals 0
-
-    invoke-direct {p0}, LMc/o;-><init>()V
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final c(Lorg/json/JSONObject;Lx9/L;)V
-    .locals 2
-
-    invoke-super {p0, p1, p2}, LMc/o;->c(Lorg/json/JSONObject;Lx9/L;)V
-
-    iget-object p1, p0, LMc/o;->p:Ljava/lang/String;
-
-    const-string p2, "="
-
-    const/4 v0, 0x6
-
-    const/4 v1, 0x0
-
-    invoke-static {p1, p2, v1, v1, v0}, LQg/p;->P(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
-
-    move-result p2
-
-    add-int/lit8 p2, p2, 0x1
-
-    invoke-virtual {p1, p2}, Ljava/lang/String;->substring(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    const-string p2, "this as java.lang.String).substring(startIndex)"
-
-    invoke-static {p1, p2}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iput-object p1, p0, LMc/d;->u:Ljava/lang/String;
-
-    const/16 p1, 0x23
-
-    const p2, 0x3fe66666    # 1.8f
-
-    const-string v0, "1/60"
-
-    const/16 v1, 0xc8
-
-    invoke-virtual {p0, p1, v0, p2, v1}, LMc/d;->j(ILjava/lang/String;FI)V
-
-    return-void
-.end method
-
-.method public final g(Lorg/json/JSONObject;)V
     .locals 1
 
-    invoke-super {p0, p1}, LMc/o;->g(Lorg/json/JSONObject;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iget-object p0, p0, LMc/d;->u:Ljava/lang/String;
+    new-instance v0, Ljava/util/ArrayList;
 
-    if-eqz p0, :cond_0
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    const-string v0, "@exif="
+    iput-object v0, p0, LMc/d;->b:Ljava/util/ArrayList;
 
-    invoke-virtual {v0, p0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    new-instance v0, Ljava/util/ArrayList;
 
-    move-result-object p0
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    const-string v0, "text"
+    iput-object v0, p0, LMc/d;->c:Ljava/util/ArrayList;
 
-    invoke-virtual {p1, v0, p0}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+    new-instance v0, Ljava/util/ArrayList;
 
-    return-void
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    :cond_0
-    const-string p0, "exifFormat"
+    iput-object v0, p0, LMc/d;->d:Ljava/util/ArrayList;
 
-    invoke-static {p0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
+    new-instance v0, Ljava/util/ArrayList;
 
-    const/4 p0, 0x0
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    throw p0
-.end method
+    iput-object v0, p0, LMc/d;->e:Ljava/util/ArrayList;
 
-.method public final j(ILjava/lang/String;FI)V
-    .locals 6
+    const-string v0, ""
 
-    iget-object v0, p0, LMc/d;->u:Ljava/lang/String;
+    iput-object v0, p0, LMc/d;->f:Ljava/lang/String;
 
-    if-eqz v0, :cond_8
+    new-instance v0, Ljava/util/ArrayList;
 
-    const-string v1, "updateExifString start: "
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    const-string v2, " (focal:"
+    iput-object v0, p0, LMc/d;->g:Ljava/util/ArrayList;
 
-    const-string v3, " aperture:"
+    new-instance v0, Ljava/util/ArrayList;
 
-    invoke-static {v1, v0, v2, p1, v3}, LA/N;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    move-result-object v1
+    iput-object v0, p0, LMc/d;->h:Ljava/util/ArrayList;
 
-    invoke-virtual {v1, p3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/util/ArrayList;
 
-    const-string v2, " speed:"
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-object v0, p0, LMc/d;->i:Ljava/util/ArrayList;
 
-    invoke-virtual {v1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/util/LinkedHashMap;
 
-    const-string v2, " iso:"
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-object v0, p0, LMc/d;->j:Ljava/util/Map;
 
-    invoke-virtual {v1, p4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    new-instance v0, Ljava/util/LinkedHashMap;
 
-    const-string v2, ")"
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v1
-
-    const-string v2, "WmExifView"
-
-    invoke-static {v2, v1}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    const-string v1, "@{focal}"
-
-    const/4 v3, 0x0
-
-    invoke-static {v0, v1, v3}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
-
-    move-result v4
-
-    const-string v5, ""
-
-    if-eqz v4, :cond_1
-
-    if-lez p1, :cond_0
-
-    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-static {v0, v1, p1}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    goto :goto_0
-
-    :cond_0
-    iput-object v5, p0, LMc/o;->p:Ljava/lang/String;
+    iput-object v0, p0, LMc/d;->l:Ljava/util/LinkedHashMap;
 
     return-void
-
-    :cond_1
-    :goto_0
-    const-string p1, "@{aperture}"
-
-    invoke-static {v0, p1, v3}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_3
-
-    const/4 v1, 0x0
-
-    cmpl-float v1, p3, v1
-
-    if-lez v1, :cond_2
-
-    sget-object v1, LOc/a;->a:LQg/f;
-
-    invoke-static {p3}, LOc/a$a;->b(F)Ljava/lang/String;
-
-    move-result-object p3
-
-    invoke-static {v0, p1, p3}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    goto :goto_1
-
-    :cond_2
-    iput-object v5, p0, LMc/o;->p:Ljava/lang/String;
-
-    return-void
-
-    :cond_3
-    :goto_1
-    const-string p1, "@{speed}"
-
-    invoke-static {v0, p1, v3}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
-
-    move-result p3
-
-    if-eqz p3, :cond_5
-
-    invoke-virtual {p2}, Ljava/lang/String;->length()I
-
-    move-result p3
-
-    if-lez p3, :cond_4
-
-    invoke-static {v0, p1, p2}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    goto :goto_2
-
-    :cond_4
-    iput-object v5, p0, LMc/o;->p:Ljava/lang/String;
-
-    return-void
-
-    :cond_5
-    :goto_2
-    const-string p1, "@{iso}"
-
-    invoke-static {v0, p1, v3}, LQg/p;->J(Ljava/lang/CharSequence;Ljava/lang/String;Z)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_7
-
-    if-lez p4, :cond_6
-
-    invoke-static {p4}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    move-result-object p2
-
-    invoke-static {v0, p1, p2}, LQg/l;->G(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-
-    goto :goto_3
-
-    :cond_6
-    iput-object v5, p0, LMc/o;->p:Ljava/lang/String;
-
-    return-void
-
-    :cond_7
-    :goto_3
-    iput-object v0, p0, LMc/o;->p:Ljava/lang/String;
-
-    const-string p0, "updateExifString end: "
-
-    invoke-virtual {p0, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {v2, p0}, LF7/f;->b(Ljava/lang/String;Ljava/lang/String;)V
-
-    return-void
-
-    :cond_8
-    const-string p0, "exifFormat"
-
-    invoke-static {p0}, Lkotlin/jvm/internal/l;->n(Ljava/lang/String;)V
-
-    const/4 p0, 0x0
-
-    throw p0
 .end method

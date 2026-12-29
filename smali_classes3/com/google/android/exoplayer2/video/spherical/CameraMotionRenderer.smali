@@ -161,12 +161,11 @@
 
     iput-object p2, p0, Lcom/google/android/exoplayer2/video/spherical/CameraMotionRenderer;->listener:Lcom/google/android/exoplayer2/video/spherical/CameraMotionListener;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-super {p0, p1, p2}, Lcom/google/android/exoplayer2/BaseRenderer;->handleMessage(ILjava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -352,7 +351,7 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
@@ -361,6 +360,5 @@
 
     move-result p0
 
-    :goto_0
     return p0
 .end method

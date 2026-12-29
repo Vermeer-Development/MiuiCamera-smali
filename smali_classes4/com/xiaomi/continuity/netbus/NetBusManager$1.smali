@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/xiaomi/continuity/netbus/NetBusManager;->a(Lyc/c;)Landroid/os/ResultReceiver;
+    value = Lcom/xiaomi/continuity/netbus/NetBusManager;->a(LAc/c;)Landroid/os/ResultReceiver;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -17,20 +17,20 @@
 # instance fields
 .field public final synthetic a:Ljava/lang/String;
 
-.field public final synthetic b:Lyc/c;
+.field public final synthetic b:LAc/c;
 
 .field public final synthetic c:Lcom/xiaomi/continuity/netbus/NetBusManager;
 
 
 # direct methods
-.method public constructor <init>(Lcom/xiaomi/continuity/netbus/NetBusManager;Ljava/lang/String;Lyc/c;)V
+.method public constructor <init>(Lcom/xiaomi/continuity/netbus/NetBusManager;Ljava/lang/String;LAc/c;)V
     .locals 0
 
     iput-object p1, p0, Lcom/xiaomi/continuity/netbus/NetBusManager$1;->c:Lcom/xiaomi/continuity/netbus/NetBusManager;
 
     iput-object p2, p0, Lcom/xiaomi/continuity/netbus/NetBusManager$1;->a:Ljava/lang/String;
 
-    iput-object p3, p0, Lcom/xiaomi/continuity/netbus/NetBusManager$1;->b:Lyc/c;
+    iput-object p3, p0, Lcom/xiaomi/continuity/netbus/NetBusManager$1;->b:LAc/c;
 
     const/4 p1, 0x0
 
@@ -80,9 +80,9 @@
 
     const-string v4, "%s result code:%s, message:%s, data:%s"
 
-    invoke-static {v2, v4, v0}, Lzc/a;->c(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v4, v0}, LBc/a;->c(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    iget-object v0, p0, Lcom/xiaomi/continuity/netbus/NetBusManager$1;->b:Lyc/c;
+    iget-object v0, p0, Lcom/xiaomi/continuity/netbus/NetBusManager$1;->b:LAc/c;
 
     if-nez p1, :cond_0
 
@@ -90,21 +90,20 @@
 
     move-result-object p0
 
-    invoke-virtual {v0, p0}, Lyc/c;->e(Landroid/os/Parcelable;)V
+    invoke-virtual {v0, p0}, LAc/c;->e(Landroid/os/Parcelable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p2, v1}, Landroid/os/Bundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
-    invoke-virtual {v0, p1, p2}, Lyc/c;->b(ILjava/lang/String;)V
+    invoke-virtual {v0, p1, p2}, LAc/c;->b(ILjava/lang/String;)V
 
     iget-object p0, p0, Lcom/xiaomi/continuity/netbus/NetBusManager$1;->c:Lcom/xiaomi/continuity/netbus/NetBusManager;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    :goto_0
     return-void
 .end method

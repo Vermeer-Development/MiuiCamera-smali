@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
@@ -19,9 +19,9 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Ljava/lang/Integer;",
-        "Lkf/A;",
+        "Lnf/x;",
         ">;"
     }
 .end annotation
@@ -33,7 +33,7 @@
     d2 = {
         "",
         "instanceId",
-        "Lkf/A;",
+        "Lnf/x;",
         "invoke",
         "(I)V",
         "<anonymous>"
@@ -86,7 +86,7 @@
 
     invoke-virtual {p0, p1}, Lcom/faceunity/core/avatar/control/AvatarController$setInstanceAnimationGraphParam$1;->invoke(I)V
 
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
 
     return-object p0
 .end method
@@ -112,7 +112,7 @@
 
     invoke-virtual {v0, p1, p0}, Lcom/faceunity/core/avatar/control/BaseAvatarController;->switchLogicNode(II)V
 
-    goto :goto_0
+    return-void
 
     .line 4
     :cond_0
@@ -124,6 +124,5 @@
 
     invoke-virtual {p1, v0, p0, v0}, Lcom/faceunity/core/support/FUSDKController;->setInstanceAnimationGraphParam(ILjava/lang/String;I)I
 
-    :goto_0
     return-void
 .end method

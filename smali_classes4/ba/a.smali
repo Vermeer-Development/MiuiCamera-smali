@@ -1,89 +1,77 @@
-.class public final synthetic Lba/a;
+.class public final Lba/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroidx/activity/result/ActivityResultCallback;
 
+# static fields
+.field public static final alphabet_table:I = 0x7f030005
 
-# instance fields
-.field public final synthetic a:Lkotlin/jvm/internal/C;
+.field public static final alphabet_table_with_starred:I = 0x7f030006
 
-.field public final synthetic b:Landroidx/fragment/app/FragmentActivity;
+.field public static final am_pms:I = 0x7f030007
 
-.field public final synthetic c:Lcom/xiaomi/camera/cta/requester/CTARequester$startCTAForResult$observer$1;
+.field public static final chinese_days:I = 0x7f03000b
 
-.field public final synthetic d:Lcom/xiaomi/camera/cta/requester/e$a;
+.field public static final chinese_digits:I = 0x7f03000c
 
-.field public final synthetic e:Lcom/xiaomi/camera/cta/requester/CtaViewModel;
+.field public static final chinese_leap_months:I = 0x7f03000d
 
+.field public static final chinese_months:I = 0x7f03000e
 
-# direct methods
-.method public synthetic constructor <init>(Lkotlin/jvm/internal/C;Landroidx/fragment/app/FragmentActivity;Lcom/xiaomi/camera/cta/requester/CTARequester$startCTAForResult$observer$1;Lcom/xiaomi/camera/cta/requester/e$a;Lcom/xiaomi/camera/cta/requester/CtaViewModel;)V
-    .locals 0
+.field public static final chinese_symbol_animals:I = 0x7f03000f
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.field public static final detailed_am_pms:I = 0x7f030017
 
-    iput-object p1, p0, Lba/a;->a:Lkotlin/jvm/internal/C;
+.field public static final earthly_branches:I = 0x7f030018
 
-    iput-object p2, p0, Lba/a;->b:Landroidx/fragment/app/FragmentActivity;
+.field public static final eras:I = 0x7f030019
 
-    iput-object p3, p0, Lba/a;->c:Lcom/xiaomi/camera/cta/requester/CTARequester$startCTAForResult$observer$1;
+.field public static final heavenly_stems:I = 0x7f03001b
 
-    iput-object p4, p0, Lba/a;->d:Lcom/xiaomi/camera/cta/requester/e$a;
+.field public static final magic_assets_white_list:I = 0x7f03001f
 
-    iput-object p5, p0, Lba/a;->e:Lcom/xiaomi/camera/cta/requester/CtaViewModel;
+.field public static final magic_resource_white_list:I = 0x7f030020
 
-    return-void
-.end method
+.field public static final magic_string_white_list:I = 0x7f030021
 
+.field public static final manual_picture_style_desc_custom_official_d0_parameters:I = 0x7f030022
 
-# virtual methods
-.method public final onActivityResult(Ljava/lang/Object;)V
-    .locals 2
+.field public static final manual_picture_style_desc_custom_official_d1_parameters:I = 0x7f030023
 
-    check-cast p1, Landroidx/activity/result/ActivityResult;
+.field public static final manual_picture_style_desc_custom_official_d2_parameters:I = 0x7f030024
 
-    const-string v0, "it"
+.field public static final manual_picture_style_desc_custom_official_d3_parameters:I = 0x7f030025
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+.field public static final months:I = 0x7f030026
 
-    iget-object v0, p0, Lba/a;->a:Lkotlin/jvm/internal/C;
+.field public static final months_short:I = 0x7f030027
 
-    iget-object v0, v0, Lkotlin/jvm/internal/C;->a:Ljava/lang/Object;
+.field public static final months_shortest:I = 0x7f030028
 
-    check-cast v0, Landroidx/activity/result/ActivityResultLauncher;
+.field public static final multi_floating_package_allow_list:I = 0x7f030029
 
-    if-eqz v0, :cond_0
+.field public static final pref_camera_contrast_entryvalues:I = 0x7f03002e
 
-    invoke-virtual {v0}, Landroidx/activity/result/ActivityResultLauncher;->unregister()V
+.field public static final pref_camera_handle_function_customize_button_entryvalues:I = 0x7f030032
 
-    :cond_0
-    iget-object v0, p0, Lba/a;->b:Landroidx/fragment/app/FragmentActivity;
+.field public static final pref_camera_handle_function_customize_snap_entryvalues:I = 0x7f030036
 
-    invoke-virtual {v0}, Landroidx/activity/ComponentActivity;->getLifecycle()Landroidx/lifecycle/Lifecycle;
+.field public static final pref_camera_handle_function_customize_wheel_entryvalues:I = 0x7f03003a
 
-    move-result-object v0
+.field public static final pref_camera_handle_function_customize_zoom_entryvalues:I = 0x7f03003e
 
-    iget-object v1, p0, Lba/a;->c:Lcom/xiaomi/camera/cta/requester/CTARequester$startCTAForResult$observer$1;
+.field public static final pref_camera_iso_entryvalues:I = 0x7f030041
 
-    invoke-virtual {v0, v1}, Landroidx/lifecycle/Lifecycle;->removeObserver(Landroidx/lifecycle/LifecycleObserver;)V
+.field public static final pref_camera_iso_entryvalues_new:I = 0x7f030042
 
-    iget-object v0, p0, Lba/a;->d:Lcom/xiaomi/camera/cta/requester/e$a;
+.field public static final pref_camera_metering_weight_entry_values:I = 0x7f030047
 
-    invoke-virtual {v0, p1}, Lcom/xiaomi/camera/cta/requester/e$a;->onActivityResult(Ljava/lang/Object;)V
+.field public static final pref_camera_sharpness_entryvalues:I = 0x7f030048
 
-    new-instance v0, Lcom/xiaomi/camera/cta/requester/CtaViewModel$a$c;
+.field public static final solar_terms:I = 0x7f030062
 
-    invoke-virtual {p1}, Landroidx/activity/result/ActivityResult;->getResultCode()I
+.field public static final week_days:I = 0x7f030065
 
-    move-result p1
+.field public static final week_days_short:I = 0x7f030066
 
-    invoke-direct {v0, p1}, Lcom/xiaomi/camera/cta/requester/CtaViewModel$a$c;-><init>(I)V
-
-    iget-object p0, p0, Lba/a;->e:Lcom/xiaomi/camera/cta/requester/CtaViewModel;
-
-    invoke-virtual {p0, v0}, Lcom/xiaomi/camera/cta/requester/CtaViewModel;->a(Lcom/xiaomi/camera/cta/requester/CtaViewModel$a;)V
-
-    return-void
-.end method
+.field public static final week_days_shortest:I = 0x7f030067

@@ -156,7 +156,9 @@
     :goto_3
     invoke-virtual {p0, v1, p2, p3, p4}, Lorg/apache/poi/hslf/model/SlideMaster;->getStyleAttribute(IILjava/lang/String;Z)Lorg/apache/poi/hslf/model/textproperties/TextProp;
 
-    move-result-object v2
+    move-result-object p0
+
+    return-object p0
 
     :cond_7
     return-object v2
@@ -195,7 +197,7 @@
 
     iput-object p1, p0, Lorg/apache/poi/hslf/model/SlideMaster;->_runs:[Lorg/apache/poi/hslf/model/TextRun;
 
-    goto :goto_0
+    return-void
 
     :cond_0
     array-length v1, v0
@@ -214,7 +216,6 @@
 
     iput-object v2, p0, Lorg/apache/poi/hslf/model/SlideMaster;->_runs:[Lorg/apache/poi/hslf/model/TextRun;
 
-    :goto_0
     return-void
 .end method
 

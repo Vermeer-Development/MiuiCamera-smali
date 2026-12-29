@@ -43,7 +43,7 @@
     :cond_0
     invoke-virtual {p1, p0, p0, p4, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     if-nez p2, :cond_2
@@ -53,6 +53,5 @@
     :cond_2
     invoke-virtual {p1, p4, p0, p0, p0}, Landroid/graphics/Rect;->set(IIII)V
 
-    :goto_0
     return-void
 .end method

@@ -110,9 +110,7 @@
 
     if-nez p1, :cond_0
 
-    invoke-static {}, Ljava/util/Collections;->emptySet()Ljava/util/Set;
-
-    move-result-object p1
+    sget-object p1, Ljava/util/Collections;->EMPTY_SET:Ljava/util/Set;
 
     goto :goto_0
 

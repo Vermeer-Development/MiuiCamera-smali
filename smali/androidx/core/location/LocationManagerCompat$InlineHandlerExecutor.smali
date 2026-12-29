@@ -65,7 +65,7 @@
 
     invoke-interface {p1}, Ljava/lang/Runnable;->run()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Landroidx/core/location/LocationManagerCompat$InlineHandlerExecutor;->mHandler:Landroid/os/Handler;
@@ -82,7 +82,6 @@
 
     if-eqz p1, :cond_1
 
-    :goto_0
     return-void
 
     :cond_1

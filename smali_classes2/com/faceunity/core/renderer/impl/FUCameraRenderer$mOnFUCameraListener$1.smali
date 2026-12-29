@@ -25,7 +25,7 @@
         "Lcom/faceunity/core/camera/listener/OnFUCameraListener;",
         "Lcom/faceunity/core/camera/entity/FUCameraPreviewData;",
         "previewData",
-        "Lkf/A;",
+        "Lnf/x;",
         "onPreviewFrame",
         "(Lcom/faceunity/core/camera/entity/FUCameraPreviewData;)V",
         "lib_core_release"
@@ -117,30 +117,30 @@
 
     invoke-static {v0}, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->access$getMFUCameraInputDataLock$p(Lcom/faceunity/core/renderer/impl/FUCameraRenderer;)Ljava/lang/Object;
 
-    move-result-object v0
+    move-result-object v1
 
-    monitor-enter v0
+    monitor-enter v1
 
     :try_start_0
-    iget-object v1, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer$mOnFUCameraListener$1;->this$0:Lcom/faceunity/core/renderer/impl/FUCameraRenderer;
+    iget-object v0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer$mOnFUCameraListener$1;->this$0:Lcom/faceunity/core/renderer/impl/FUCameraRenderer;
 
-    invoke-static {v1}, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->access$getMFUCameraInputData$p(Lcom/faceunity/core/renderer/impl/FUCameraRenderer;)Lcom/faceunity/core/entity/FURenderInputData;
+    invoke-static {v0}, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->access$getMFUCameraInputData$p(Lcom/faceunity/core/renderer/impl/FUCameraRenderer;)Lcom/faceunity/core/entity/FURenderInputData;
 
-    move-result-object v1
+    move-result-object v0
 
     invoke-virtual {p1}, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;->getWidth()I
 
     move-result v2
 
-    invoke-virtual {v1, v2}, Lcom/faceunity/core/entity/FURenderInputData;->setWidth(I)V
+    invoke-virtual {v0, v2}, Lcom/faceunity/core/entity/FURenderInputData;->setWidth(I)V
 
     invoke-virtual {p1}, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;->getHeight()I
 
     move-result v2
 
-    invoke-virtual {v1, v2}, Lcom/faceunity/core/entity/FURenderInputData;->setHeight(I)V
+    invoke-virtual {v0, v2}, Lcom/faceunity/core/entity/FURenderInputData;->setHeight(I)V
 
-    new-instance v2, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;
+    new-instance v3, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;
 
     sget-object v4, Lcom/faceunity/core/enumeration/FUInputBufferEnum;->FU_FORMAT_NV21_BUFFER:Lcom/faceunity/core/enumeration/FUInputBufferEnum;
 
@@ -156,25 +156,23 @@
 
     const/4 v7, 0x0
 
-    move-object v3, v2
-
     invoke-direct/range {v3 .. v9}, Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;-><init>(Lcom/faceunity/core/enumeration/FUInputBufferEnum;[B[B[BILkotlin/jvm/internal/DefaultConstructorMarker;)V
 
-    invoke-virtual {v1, v2}, Lcom/faceunity/core/entity/FURenderInputData;->setImageBuffer(Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;)V
+    invoke-virtual {v0, v3}, Lcom/faceunity/core/entity/FURenderInputData;->setImageBuffer(Lcom/faceunity/core/entity/FURenderInputData$FUImageBuffer;)V
 
-    invoke-virtual {v1}, Lcom/faceunity/core/entity/FURenderInputData;->getRenderConfig()Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
+    invoke-virtual {v0}, Lcom/faceunity/core/entity/FURenderInputData;->getRenderConfig()Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;
 
-    move-result-object v1
+    move-result-object v0
 
     sget-object v2, Lcom/faceunity/core/enumeration/FUExternalInputEnum;->EXTERNAL_INPUT_TYPE_CAMERA:Lcom/faceunity/core/enumeration/FUExternalInputEnum;
 
-    invoke-virtual {v1, v2}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setExternalInputType(Lcom/faceunity/core/enumeration/FUExternalInputEnum;)V
+    invoke-virtual {v0, v2}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setExternalInputType(Lcom/faceunity/core/enumeration/FUExternalInputEnum;)V
 
     invoke-virtual {p1}, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;->getCameraOrientation()I
 
     move-result v2
 
-    invoke-virtual {v1, v2}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setInputOrientation(I)V
+    invoke-virtual {v0, v2}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setInputOrientation(I)V
 
     iget-object v2, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer$mOnFUCameraListener$1;->this$0:Lcom/faceunity/core/renderer/impl/FUCameraRenderer;
 
@@ -182,15 +180,15 @@
 
     move-result v2
 
-    invoke-virtual {v1, v2}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setDeviceOrientation(I)V
+    invoke-virtual {v0, v2}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setDeviceOrientation(I)V
 
     invoke-virtual {p1}, Lcom/faceunity/core/camera/entity/FUCameraPreviewData;->getCameraFacing()Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;
 
     move-result-object p1
 
-    invoke-virtual {v1, p1}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setCameraFacing(Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;)V
+    invoke-virtual {v0, p1}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setCameraFacing(Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;)V
 
-    invoke-virtual {v1}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->getCameraFacing()Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;
+    invoke-virtual {v0}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->getCameraFacing()Lcom/faceunity/core/camera/enumeration/FUCameraFacingEnum;
 
     move-result-object p1
 
@@ -200,36 +198,38 @@
 
     sget-object p1, Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;->CCROT90_FLIPHORIZONTAL:Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;
 
-    invoke-virtual {v1, p1}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setInputTextureMatrix(Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;)V
+    invoke-virtual {v0, p1}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setInputTextureMatrix(Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;)V
 
-    invoke-virtual {v1, p1}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setInputBufferMatrix(Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;)V
+    invoke-virtual {v0, p1}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setInputBufferMatrix(Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;)V
 
     goto :goto_0
 
     :catchall_0
-    move-exception p0
+    move-exception v0
+
+    move-object p0, v0
 
     goto :goto_1
 
     :cond_3
     sget-object p1, Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;->CCROT270:Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;
 
-    invoke-virtual {v1, p1}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setInputTextureMatrix(Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;)V
+    invoke-virtual {v0, p1}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setInputTextureMatrix(Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;)V
 
-    invoke-virtual {v1, p1}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setInputBufferMatrix(Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;)V
+    invoke-virtual {v0, p1}, Lcom/faceunity/core/entity/FURenderInputData$FURenderConfig;->setInputBufferMatrix(Lcom/faceunity/core/enumeration/FUTransformMatrixEnum;)V
 
     :goto_0
     iget-object p1, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer$mOnFUCameraListener$1;->this$0:Lcom/faceunity/core/renderer/impl/FUCameraRenderer;
 
-    const/4 v1, 0x1
+    const/4 v0, 0x1
 
-    invoke-static {p1, v1}, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->access$setMFUCameraPrepare$p(Lcom/faceunity/core/renderer/impl/FUCameraRenderer;Z)V
+    invoke-static {p1, v0}, Lcom/faceunity/core/renderer/impl/FUCameraRenderer;->access$setMFUCameraPrepare$p(Lcom/faceunity/core/renderer/impl/FUCameraRenderer;Z)V
 
-    sget-object p1, Lkf/A;->a:Lkf/A;
+    sget-object p1, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    monitor-exit v0
+    monitor-exit v1
 
     iget-object p0, p0, Lcom/faceunity/core/renderer/impl/FUCameraRenderer$mOnFUCameraListener$1;->this$0:Lcom/faceunity/core/renderer/impl/FUCameraRenderer;
 
@@ -245,7 +245,7 @@
     return-void
 
     :goto_1
-    monitor-exit v0
+    monitor-exit v1
 
     throw p0
 .end method

@@ -31,7 +31,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/common/collect/MapMakerInternalMap;II)V
+.method public constructor <init>(Lcom/google/common/collect/MapMakerInternalMap;I)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -41,11 +41,11 @@
             "Lcom/google/common/collect/MapMakerInternalMap$StrongKeyStrongValueEntry<",
             "TK;TV;>;",
             "Lcom/google/common/collect/MapMakerInternalMap$StrongKeyStrongValueSegment<",
-            "TK;TV;>;>;II)V"
+            "TK;TV;>;>;I)V"
         }
     .end annotation
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/google/common/collect/MapMakerInternalMap$Segment;-><init>(Lcom/google/common/collect/MapMakerInternalMap;II)V
+    invoke-direct {p0, p1, p2}, Lcom/google/common/collect/MapMakerInternalMap$Segment;-><init>(Lcom/google/common/collect/MapMakerInternalMap;I)V
 
     return-void
 .end method

@@ -107,7 +107,9 @@
     .line 8
     invoke-virtual {p0}, Ljava/lang/Integer;->intValue()I
 
-    move-result p2
+    move-result p0
+
+    return p0
 
     :cond_0
     return p2
@@ -225,12 +227,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -348,7 +349,7 @@
 
     invoke-direct {p1, v1, v2, v0, p0}, Lcom/google/android/material/color/ColorRoles;-><init>(IIII)V
 
-    goto :goto_0
+    return-object p1
 
     .line 7
     :cond_0
@@ -382,7 +383,6 @@
 
     invoke-direct {p1, v1, v2, v3, p0}, Lcom/google/android/material/color/ColorRoles;-><init>(IIII)V
 
-    :goto_0
     return-object p1
 .end method
 
@@ -446,13 +446,10 @@
     :goto_0
     if-nez p0, :cond_1
 
-    goto :goto_1
+    return-object p2
 
     :cond_1
-    move-object p2, p0
-
-    :goto_1
-    return-object p2
+    return-object p0
 .end method
 
 .method public static getColorStateListOrNull(Landroid/content/Context;I)Landroid/content/res/ColorStateList;
@@ -661,12 +658,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 

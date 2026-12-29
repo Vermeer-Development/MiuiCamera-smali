@@ -41,7 +41,7 @@
         "view",
         "Landroid/view/ViewGroup;",
         "container",
-        "Lkf/A;",
+        "Lnf/x;",
         "applyState",
         "(Landroid/view/View;Landroid/view/ViewGroup;)V",
         "Companion",
@@ -278,7 +278,7 @@
     :cond_1
     invoke-virtual {p1, p2}, Landroid/view/View;->setVisibility(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_2
     invoke-static {v3}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
@@ -308,7 +308,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setVisibility(I)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_4
     invoke-static {v3}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
@@ -383,7 +383,7 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_9
     invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;

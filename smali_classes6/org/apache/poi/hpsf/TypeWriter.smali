@@ -111,7 +111,7 @@
 
     if-nez p1, :cond_0
 
-    return-void
+    goto :goto_2
 
     :cond_0
     const/4 v0, 0x0
@@ -181,6 +181,7 @@
     goto :goto_1
 
     :cond_2
+    :goto_2
     return-void
 .end method
 
@@ -215,7 +216,7 @@
 
     const-string v1, " cannot be represented by 4 bytes."
 
-    invoke-static {p1, p2, v0, v1}, LE5/a;->f(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0, v1}, LAc/d0;->h(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -257,7 +258,7 @@
 
     const-string v1, " cannot be represented by 2 bytes."
 
-    invoke-static {v0, p1, v1}, LA/P2;->d(Ljava/lang/String;ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LC/H;->g(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

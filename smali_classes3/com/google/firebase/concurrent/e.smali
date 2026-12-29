@@ -34,13 +34,13 @@
 .method public final run()V
     .locals 2
 
-    iget-object v0, p0, Lcom/google/firebase/concurrent/e;->c:Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;
+    iget-object v0, p0, Lcom/google/firebase/concurrent/e;->a:Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;
 
-    iget-object v1, p0, Lcom/google/firebase/concurrent/e;->a:Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;
+    iget-object v1, p0, Lcom/google/firebase/concurrent/e;->b:Ljava/lang/Runnable;
 
-    iget-object p0, p0, Lcom/google/firebase/concurrent/e;->b:Ljava/lang/Runnable;
+    iget-object p0, p0, Lcom/google/firebase/concurrent/e;->c:Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;
 
-    invoke-static {v1, p0, v0}, Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;->f(Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;Ljava/lang/Runnable;Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;)V
+    invoke-static {v0, v1, p0}, Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;->f(Lcom/google/firebase/concurrent/DelegatingScheduledExecutorService;Ljava/lang/Runnable;Lcom/google/firebase/concurrent/DelegatingScheduledFuture$Completer;)V
 
     return-void
 .end method

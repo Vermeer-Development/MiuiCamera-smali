@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/a;
+.implements LCf/a;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lokhttp3/Handshake;-><init>(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;Lzf/a;)V
+    value = Lokhttp3/Handshake;-><init>(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;LCf/a;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/a<",
+        "LCf/a<",
         "Ljava/util/List<",
         "+",
         "Ljava/security/cert/Certificate;",
@@ -48,10 +48,10 @@
 
 
 # instance fields
-.field final synthetic $peerCertificatesFn:Lzf/a;
+.field final synthetic $peerCertificatesFn:LCf/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lzf/a<",
+            "LCf/a<",
             "Ljava/util/List<",
             "Ljava/security/cert/Certificate;",
             ">;>;"
@@ -61,12 +61,12 @@
 
 
 # direct methods
-.method public constructor <init>(Lzf/a;)V
+.method public constructor <init>(LCf/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lzf/a<",
+            "LCf/a<",
             "+",
             "Ljava/util/List<",
             "+",
@@ -75,7 +75,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lokhttp3/Handshake$peerCertificates$2;->$peerCertificatesFn:Lzf/a;
+    iput-object p1, p0, Lokhttp3/Handshake$peerCertificates$2;->$peerCertificatesFn:LCf/a;
 
     const/4 p1, 0x0
 
@@ -110,9 +110,9 @@
 
     .line 2
     :try_start_0
-    iget-object p0, p0, Lokhttp3/Handshake$peerCertificates$2;->$peerCertificatesFn:Lzf/a;
+    iget-object p0, p0, Lokhttp3/Handshake$peerCertificates$2;->$peerCertificatesFn:LCf/a;
 
-    invoke-interface {p0}, Lzf/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LCf/a;->invoke()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -120,12 +120,11 @@
     :try_end_0
     .catch Ljavax/net/ssl/SSLPeerUnverifiedException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     .line 3
     :catch_0
-    sget-object p0, Llf/v;->a:Llf/v;
+    sget-object p0, Lof/w;->a:Lof/w;
 
-    :goto_0
     return-object p0
 .end method

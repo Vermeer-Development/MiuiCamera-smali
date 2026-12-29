@@ -246,13 +246,15 @@
 
 # virtual methods
 .method public dispatchDraw(Landroid/graphics/Canvas;)V
-    .locals 2
+    .locals 3
 
     iget-object v0, p0, Lcom/google/android/material/carousel/MaskableFrameLayout;->shapeableDelegate:Lcom/google/android/material/shape/ShapeableDelegate;
 
-    new-instance v1, LI2/o;
+    new-instance v1, LC/i1;
 
-    invoke-direct {v1, p0}, LI2/o;-><init>(Ljava/lang/Object;)V
+    const/4 v2, 0x3
+
+    invoke-direct {v1, p0, v2}, LC/i1;-><init>(Ljava/lang/Object;I)V
 
     invoke-virtual {v0, p1, v1}, Lcom/google/android/material/shape/ShapeableDelegate;->maybeClip(Landroid/graphics/Canvas;Lcom/google/android/material/canvas/CanvasCompat$CanvasOperation;)V
 
@@ -511,11 +513,11 @@
         .end annotation
     .end param
 
-    new-instance v0, LA/y3;
+    new-instance v0, LAc/u;
 
-    const/16 v1, 0xd
+    const/16 v1, 0xb
 
-    invoke-direct {v0, v1}, LA/y3;-><init>(I)V
+    invoke-direct {v0, v1}, LAc/u;-><init>(I)V
 
     invoke-virtual {p1, v0}, Lcom/google/android/material/shape/ShapeAppearanceModel;->withTransformedCornerSizes(Lcom/google/android/material/shape/ShapeAppearanceModel$CornerSizeUnaryOperator;)Lcom/google/android/material/shape/ShapeAppearanceModel;
 

@@ -45,7 +45,7 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "com.google.android.gms.common.internal.service.ICommonService"
@@ -60,14 +60,13 @@
 
     check-cast p0, Lcom/google/android/gms/common/internal/service/zal;
 
-    goto :goto_0
+    return-object p0
 
     :cond_1
     new-instance p0, Lcom/google/android/gms/common/internal/service/zal;
 
     invoke-direct {p0, p1}, Lcom/google/android/gms/common/internal/service/zal;-><init>(Landroid/os/IBinder;)V
 
-    :goto_0
     return-object p0
 .end method
 

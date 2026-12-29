@@ -4,26 +4,34 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/DefaultItemAnimator$d;
+.field public final synthetic a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-.field public final synthetic b:Landroid/view/ViewPropertyAnimator;
+.field public final synthetic b:I
 
 .field public final synthetic c:Landroid/view/View;
 
-.field public final synthetic d:Lcom/android/camera/fragment/DefaultItemAnimator;
+.field public final synthetic d:I
+
+.field public final synthetic e:Landroid/view/ViewPropertyAnimator;
+
+.field public final synthetic f:Lcom/android/camera/fragment/DefaultItemAnimator;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/fragment/DefaultItemAnimator;Lcom/android/camera/fragment/DefaultItemAnimator$d;Landroid/view/ViewPropertyAnimator;Landroid/view/View;)V
+.method public constructor <init>(Lcom/android/camera/fragment/DefaultItemAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;ILandroid/view/View;ILandroid/view/ViewPropertyAnimator;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/android/camera/fragment/m;->d:Lcom/android/camera/fragment/DefaultItemAnimator;
+    iput-object p1, p0, Lcom/android/camera/fragment/m;->f:Lcom/android/camera/fragment/DefaultItemAnimator;
 
-    iput-object p2, p0, Lcom/android/camera/fragment/m;->a:Lcom/android/camera/fragment/DefaultItemAnimator$d;
+    iput-object p2, p0, Lcom/android/camera/fragment/m;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    iput-object p3, p0, Lcom/android/camera/fragment/m;->b:Landroid/view/ViewPropertyAnimator;
+    iput p3, p0, Lcom/android/camera/fragment/m;->b:I
 
     iput-object p4, p0, Lcom/android/camera/fragment/m;->c:Landroid/view/View;
+
+    iput p5, p0, Lcom/android/camera/fragment/m;->d:I
+
+    iput-object p6, p0, Lcom/android/camera/fragment/m;->e:Landroid/view/ViewPropertyAnimator;
 
     invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
@@ -32,60 +40,62 @@
 
 
 # virtual methods
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
     .locals 2
 
-    iget-object p1, p0, Lcom/android/camera/fragment/m;->b:Landroid/view/ViewPropertyAnimator;
+    iget p1, p0, Lcom/android/camera/fragment/m;->b:I
+
+    const/4 v0, 0x0
+
+    iget-object v1, p0, Lcom/android/camera/fragment/m;->c:Landroid/view/View;
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->setTranslationX(F)V
+
+    :cond_0
+    iget p0, p0, Lcom/android/camera/fragment/m;->d:I
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {v1, v0}, Landroid/view/View;->setTranslationY(F)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 1
+
+    iget-object p1, p0, Lcom/android/camera/fragment/m;->e:Landroid/view/ViewPropertyAnimator;
 
     const/4 v0, 0x0
 
     invoke-virtual {p1, v0}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
-    const/high16 p1, 0x3f800000    # 1.0f
+    iget-object p1, p0, Lcom/android/camera/fragment/m;->f:Lcom/android/camera/fragment/DefaultItemAnimator;
 
-    iget-object v0, p0, Lcom/android/camera/fragment/m;->c:Landroid/view/View;
+    iget-object p0, p0, Lcom/android/camera/fragment/m;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    invoke-virtual {v0, p1}, Landroid/view/View;->setAlpha(F)V
+    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/SimpleItemAnimator;->dispatchMoveFinished(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
-    const/4 p1, 0x0
+    iget-object v0, p1, Lcom/android/camera/fragment/DefaultItemAnimator;->i:Ljava/util/ArrayList;
 
-    invoke-virtual {v0, p1}, Landroid/view/View;->setTranslationX(F)V
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
-    invoke-virtual {v0, p1}, Landroid/view/View;->setTranslationY(F)V
-
-    iget-object p1, p0, Lcom/android/camera/fragment/m;->a:Lcom/android/camera/fragment/DefaultItemAnimator$d;
-
-    iget-object v0, p1, Lcom/android/camera/fragment/DefaultItemAnimator$d;->b:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
-
-    const/4 v1, 0x0
-
-    iget-object p0, p0, Lcom/android/camera/fragment/m;->d:Lcom/android/camera/fragment/DefaultItemAnimator;
-
-    invoke-virtual {p0, v0, v1}, Landroidx/recyclerview/widget/SimpleItemAnimator;->dispatchChangeFinished(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Z)V
-
-    iget-object v0, p0, Lcom/android/camera/fragment/DefaultItemAnimator;->k:Ljava/util/ArrayList;
-
-    iget-object p1, p1, Lcom/android/camera/fragment/DefaultItemAnimator$d;->b:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
-
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
-
-    invoke-virtual {p0}, Lcom/android/camera/fragment/DefaultItemAnimator;->dispatchFinishedWhenDone()V
+    invoke-virtual {p1}, Lcom/android/camera/fragment/DefaultItemAnimator;->dispatchFinishedWhenDone()V
 
     return-void
 .end method
 
 .method public final onAnimationStart(Landroid/animation/Animator;)V
-    .locals 1
+    .locals 0
 
-    iget-object p1, p0, Lcom/android/camera/fragment/m;->a:Lcom/android/camera/fragment/DefaultItemAnimator$d;
+    iget-object p1, p0, Lcom/android/camera/fragment/m;->f:Lcom/android/camera/fragment/DefaultItemAnimator;
 
-    iget-object p1, p1, Lcom/android/camera/fragment/DefaultItemAnimator$d;->b:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+    iget-object p0, p0, Lcom/android/camera/fragment/m;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    const/4 v0, 0x0
-
-    iget-object p0, p0, Lcom/android/camera/fragment/m;->d:Lcom/android/camera/fragment/DefaultItemAnimator;
-
-    invoke-virtual {p0, p1, v0}, Landroidx/recyclerview/widget/SimpleItemAnimator;->dispatchChangeStarting(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Z)V
+    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/SimpleItemAnimator;->dispatchMoveStarting(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
     return-void
 .end method

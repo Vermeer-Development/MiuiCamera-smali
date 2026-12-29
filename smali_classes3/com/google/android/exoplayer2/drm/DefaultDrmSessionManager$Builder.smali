@@ -83,9 +83,9 @@
 
 # virtual methods
 .method public build(Lcom/google/android/exoplayer2/drm/MediaDrmCallback;)Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;
-    .locals 13
+    .locals 12
 
-    new-instance v12, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;
+    new-instance v0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;
 
     iget-object v1, p0, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager$Builder;->uuid:Ljava/util/UUID;
 
@@ -105,13 +105,11 @@
 
     const/4 v11, 0x0
 
-    move-object v0, v12
-
     move-object v3, p1
 
     invoke-direct/range {v0 .. v11}, Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager;-><init>(Ljava/util/UUID;Lcom/google/android/exoplayer2/drm/ExoMediaDrm$Provider;Lcom/google/android/exoplayer2/drm/MediaDrmCallback;Ljava/util/HashMap;Z[IZLcom/google/android/exoplayer2/upstream/LoadErrorHandlingPolicy;JLcom/google/android/exoplayer2/drm/DefaultDrmSessionManager$1;)V
 
-    return-object v12
+    return-object v0
 .end method
 
 .method public setKeyRequestParameters(Ljava/util/Map;)Lcom/google/android/exoplayer2/drm/DefaultDrmSessionManager$Builder;

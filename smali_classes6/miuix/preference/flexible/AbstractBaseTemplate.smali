@@ -74,25 +74,25 @@
 .method private checkMainViewVisibility(Landroid/view/ViewGroup;)V
     .locals 6
 
-    sget v0, Lai/a;->area_head:I
+    sget v0, Lei/a;->area_head:I
 
     invoke-virtual {p0, p1, v0}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 
     move-result-object v0
 
-    sget v1, Lai/a;->area_title:I
+    sget v1, Lei/a;->area_title:I
 
     invoke-virtual {p0, p1, v1}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 
     move-result-object v1
 
-    sget v2, Lai/a;->area_content:I
+    sget v2, Lei/a;->area_content:I
 
     invoke-virtual {p0, p1, v2}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 
     move-result-object v2
 
-    sget v3, Lai/a;->area_end:I
+    sget v3, Lei/a;->area_end:I
 
     invoke-virtual {p0, p1, v3}, Lmiuix/flexible/template/AbstractMarkTemplate;->findViewByAreaId(Landroid/view/ViewGroup;I)Landroid/view/View;
 
@@ -122,7 +122,7 @@
 
     int-to-float v0, v0
 
-    invoke-static {v5, v0}, LWh/k;->q(Landroid/content/Context;F)I
+    invoke-static {v5, v0}, Lai/k;->q(Landroid/content/Context;F)I
 
     move-result v0
 
@@ -201,7 +201,7 @@
 .method public abstract checkView(Landroid/view/ViewGroup;)V
 .end method
 
-.method public createLevelSupplier()Lci/a;
+.method public createLevelSupplier()Lgi/a;
     .locals 2
 
     new-instance v0, Lmiuix/preference/flexible/AbstractBaseTemplate$1;
@@ -246,13 +246,10 @@
     :goto_0
     if-nez p0, :cond_1
 
-    goto :goto_1
+    return-object p1
 
     :cond_1
-    move-object p1, p0
-
-    :goto_1
-    return-object p1
+    return-object p0
 .end method
 
 .method public onAddAuxiliaryViews(Landroid/view/ViewGroup;)V
@@ -270,7 +267,7 @@
 
     invoke-virtual {v0, p0}, Landroid/view/View;->setWillNotDraw(Z)V
 
-    sget p0, Lai/a;->view_auxiliary:I
+    sget p0, Lei/a;->view_auxiliary:I
 
     invoke-static {p0}, Lmiuix/flexible/template/AbstractMarkTemplate;->generateAuxiliaryLayoutParams(I)Lmiuix/flexible/view/HyperCellLayout$a;
 
@@ -426,20 +423,25 @@
     :cond_1
     iget v2, p0, Lmiuix/preference/flexible/AbstractBaseTemplate;->mTitlePreVisibility:I
 
-    if-ne v2, v0, :cond_2
+    if-ne v2, v0, :cond_3
 
     iget v0, p0, Lmiuix/preference/flexible/AbstractBaseTemplate;->mSummaryPreVisibility:I
 
-    if-eq v0, v1, :cond_3
+    if-eq v0, v1, :cond_2
+
+    goto :goto_1
 
     :cond_2
+    return-void
+
+    :cond_3
+    :goto_1
     iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
 
     check-cast p1, Landroid/view/ViewGroup;
 
     invoke-virtual {p0, p1}, Lmiuix/preference/flexible/AbstractBaseTemplate;->refreshLayout(Landroid/view/ViewGroup;)V
 
-    :cond_3
     return-void
 .end method
 

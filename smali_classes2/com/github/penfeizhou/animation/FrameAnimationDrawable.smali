@@ -10,7 +10,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "<Decoder:",
-        "Lp7/d<",
+        "Lr7/d<",
         "**>;>",
         "Landroid/graphics/drawable/Drawable;",
         "Landroidx/vectordrawable/graphics/drawable/Animatable2Compat;"

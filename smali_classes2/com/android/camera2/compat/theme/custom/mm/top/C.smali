@@ -3,34 +3,88 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lr2/f$c;
+.implements Lt2/e$c;
 
 
 # instance fields
-.field public final synthetic a:Lb0/N;
+.field public final synthetic a:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lb0/N;)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/C;->a:I
 
-    iput-object p1, p0, Lcom/android/camera2/compat/theme/custom/mm/top/C;->a:Lb0/N;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final updateResource(I)Lr2/g;
+.method public final updateResource(I)Lt2/f;
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/C;->a:Lb0/N;
+    iget p0, p0, Lcom/android/camera2/compat/theme/custom/mm/top/C;->a:I
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->A1(Lb0/N;I)Lr2/g;
+    packed-switch p0, :pswitch_data_0
+
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->m1(I)Lt2/f;
 
     move-result-object p0
 
     return-object p0
+
+    :pswitch_0
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->z8(I)Lt2/f;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_1
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopConfigItemUtil;->v3(I)Lt2/f;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_2
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->O0(I)Lt2/f;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_3
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->n0(I)Lt2/f;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_4
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->p1(I)Lt2/f;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_5
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/top/TopBarUtils;->z1(I)Lt2/f;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

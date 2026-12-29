@@ -73,13 +73,10 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return v0
 
     :cond_0
-    move v0, p1
-
-    :goto_0
-    return v0
+    return p1
 .end method
 
 .method private static obtainMaterialThemeOverlayId(Landroid/content/Context;Landroid/util/AttributeSet;II)I

@@ -1,5 +1,5 @@
 .class public final Lcom/xiaomi/microfilm/milive/mode/c;
-.super Lc1/b;
+.super Le1/b;
 .source "SourceFile"
 
 

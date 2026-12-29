@@ -70,7 +70,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 22
+    .locals 38
 
     new-instance v0, Lcom/google/protobuf/WireFormat$FieldType;
 
@@ -144,6 +144,8 @@
 
     const-string v15, "FIXED32"
 
+    move/from16 v16, v13
+
     const/4 v13, 0x6
 
     invoke-direct {v14, v15, v13, v11, v6}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
@@ -151,6 +153,8 @@
     sput-object v14, Lcom/google/protobuf/WireFormat$FieldType;->FIXED32:Lcom/google/protobuf/WireFormat$FieldType;
 
     new-instance v15, Lcom/google/protobuf/WireFormat$FieldType;
+
+    move/from16 v17, v13
 
     const/4 v13, 0x7
 
@@ -166,6 +170,8 @@
 
     const/16 v6, 0x8
 
+    move/from16 v20, v13
+
     sget-object v13, Lcom/google/protobuf/WireFormat$JavaType;->STRING:Lcom/google/protobuf/WireFormat$JavaType;
 
     const-string v3, "STRING"
@@ -178,6 +184,8 @@
 
     sget-object v13, Lcom/google/protobuf/WireFormat$JavaType;->MESSAGE:Lcom/google/protobuf/WireFormat$JavaType;
 
+    move/from16 v22, v6
+
     const-string v6, "GROUP"
 
     const/16 v8, 0x9
@@ -188,15 +196,19 @@
 
     new-instance v6, Lcom/google/protobuf/WireFormat$FieldType$3;
 
+    move/from16 v24, v8
+
     const-string v8, "MESSAGE"
+
+    move/from16 v25, v10
 
     const/16 v10, 0xa
 
-    move-object/from16 v16, v3
+    move-object/from16 v26, v0
 
-    const/4 v3, 0x2
+    const/4 v0, 0x2
 
-    invoke-direct {v6, v8, v10, v13, v3}, Lcom/google/protobuf/WireFormat$FieldType$3;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
+    invoke-direct {v6, v8, v10, v13, v0}, Lcom/google/protobuf/WireFormat$FieldType$3;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
 
     sput-object v6, Lcom/google/protobuf/WireFormat$FieldType;->MESSAGE:Lcom/google/protobuf/WireFormat$FieldType;
 
@@ -204,91 +216,105 @@
 
     const/16 v13, 0xb
 
+    move/from16 v27, v10
+
     sget-object v10, Lcom/google/protobuf/WireFormat$JavaType;->BYTE_STRING:Lcom/google/protobuf/WireFormat$JavaType;
 
-    move-object/from16 v17, v6
+    move-object/from16 v28, v1
 
-    const-string v6, "BYTES"
+    const-string v1, "BYTES"
 
-    invoke-direct {v8, v6, v13, v10, v3}, Lcom/google/protobuf/WireFormat$FieldType$4;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
+    invoke-direct {v8, v1, v13, v10, v0}, Lcom/google/protobuf/WireFormat$FieldType$4;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
 
     sput-object v8, Lcom/google/protobuf/WireFormat$FieldType;->BYTES:Lcom/google/protobuf/WireFormat$FieldType;
 
-    new-instance v3, Lcom/google/protobuf/WireFormat$FieldType;
+    new-instance v0, Lcom/google/protobuf/WireFormat$FieldType;
 
-    const-string v6, "UINT32"
+    const-string v1, "UINT32"
 
     const/16 v10, 0xc
 
+    move/from16 v29, v13
+
     const/4 v13, 0x0
 
-    invoke-direct {v3, v6, v10, v11, v13}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
+    invoke-direct {v0, v1, v10, v11, v13}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
 
-    sput-object v3, Lcom/google/protobuf/WireFormat$FieldType;->UINT32:Lcom/google/protobuf/WireFormat$FieldType;
+    sput-object v0, Lcom/google/protobuf/WireFormat$FieldType;->UINT32:Lcom/google/protobuf/WireFormat$FieldType;
 
-    new-instance v6, Lcom/google/protobuf/WireFormat$FieldType;
+    new-instance v1, Lcom/google/protobuf/WireFormat$FieldType;
+
+    move/from16 v30, v10
 
     const/16 v10, 0xd
 
-    move-object/from16 v18, v3
+    move-object/from16 v31, v0
 
-    sget-object v3, Lcom/google/protobuf/WireFormat$JavaType;->ENUM:Lcom/google/protobuf/WireFormat$JavaType;
+    sget-object v0, Lcom/google/protobuf/WireFormat$JavaType;->ENUM:Lcom/google/protobuf/WireFormat$JavaType;
 
-    move-object/from16 v19, v8
+    move-object/from16 v32, v2
 
-    const-string v8, "ENUM"
+    const-string v2, "ENUM"
 
-    invoke-direct {v6, v8, v10, v3, v13}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
+    invoke-direct {v1, v2, v10, v0, v13}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
 
-    sput-object v6, Lcom/google/protobuf/WireFormat$FieldType;->ENUM:Lcom/google/protobuf/WireFormat$FieldType;
+    sput-object v1, Lcom/google/protobuf/WireFormat$FieldType;->ENUM:Lcom/google/protobuf/WireFormat$FieldType;
 
-    new-instance v3, Lcom/google/protobuf/WireFormat$FieldType;
+    new-instance v0, Lcom/google/protobuf/WireFormat$FieldType;
 
-    const-string v8, "SFIXED32"
+    const-string v2, "SFIXED32"
 
     const/16 v13, 0xe
 
+    move/from16 v33, v10
+
     const/4 v10, 0x5
 
-    invoke-direct {v3, v8, v13, v11, v10}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
+    invoke-direct {v0, v2, v13, v11, v10}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
 
-    sput-object v3, Lcom/google/protobuf/WireFormat$FieldType;->SFIXED32:Lcom/google/protobuf/WireFormat$FieldType;
+    sput-object v0, Lcom/google/protobuf/WireFormat$FieldType;->SFIXED32:Lcom/google/protobuf/WireFormat$FieldType;
 
-    new-instance v8, Lcom/google/protobuf/WireFormat$FieldType;
+    new-instance v2, Lcom/google/protobuf/WireFormat$FieldType;
 
     const-string v10, "SFIXED64"
 
+    move/from16 v34, v13
+
     const/16 v13, 0xf
 
-    move-object/from16 v20, v3
+    move-object/from16 v35, v0
 
-    const/4 v3, 0x1
+    const/4 v0, 0x1
 
-    invoke-direct {v8, v10, v13, v5, v3}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
+    invoke-direct {v2, v10, v13, v5, v0}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
 
-    sput-object v8, Lcom/google/protobuf/WireFormat$FieldType;->SFIXED64:Lcom/google/protobuf/WireFormat$FieldType;
+    sput-object v2, Lcom/google/protobuf/WireFormat$FieldType;->SFIXED64:Lcom/google/protobuf/WireFormat$FieldType;
 
-    new-instance v3, Lcom/google/protobuf/WireFormat$FieldType;
+    new-instance v0, Lcom/google/protobuf/WireFormat$FieldType;
 
     const-string v10, "SINT32"
 
+    move/from16 v36, v13
+
     const/16 v13, 0x10
 
-    move-object/from16 v21, v8
+    move-object/from16 v37, v1
 
-    const/4 v8, 0x0
+    const/4 v1, 0x0
 
-    invoke-direct {v3, v10, v13, v11, v8}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
+    invoke-direct {v0, v10, v13, v11, v1}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
 
-    sput-object v3, Lcom/google/protobuf/WireFormat$FieldType;->SINT32:Lcom/google/protobuf/WireFormat$FieldType;
+    sput-object v0, Lcom/google/protobuf/WireFormat$FieldType;->SINT32:Lcom/google/protobuf/WireFormat$FieldType;
 
     new-instance v10, Lcom/google/protobuf/WireFormat$FieldType;
 
     const-string v11, "SINT64"
 
+    move/from16 v21, v13
+
     const/16 v13, 0x11
 
-    invoke-direct {v10, v11, v13, v5, v8}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
+    invoke-direct {v10, v11, v13, v5, v1}, Lcom/google/protobuf/WireFormat$FieldType;-><init>(Ljava/lang/String;ILcom/google/protobuf/WireFormat$JavaType;I)V
 
     sput-object v10, Lcom/google/protobuf/WireFormat$FieldType;->SINT64:Lcom/google/protobuf/WireFormat$FieldType;
 
@@ -296,71 +322,45 @@
 
     new-array v5, v5, [Lcom/google/protobuf/WireFormat$FieldType;
 
-    aput-object v0, v5, v8
+    aput-object v26, v5, v1
 
-    const/4 v0, 0x1
+    const/16 v18, 0x1
 
-    aput-object v1, v5, v0
+    aput-object v28, v5, v18
 
-    const/4 v0, 0x2
+    const/16 v23, 0x2
 
-    aput-object v2, v5, v0
+    aput-object v32, v5, v23
 
-    const/4 v0, 0x3
+    aput-object v7, v5, v25
 
-    aput-object v7, v5, v0
+    aput-object v9, v5, v16
 
-    const/4 v0, 0x4
+    const/16 v19, 0x5
 
-    aput-object v9, v5, v0
+    aput-object v12, v5, v19
 
-    const/4 v0, 0x5
+    aput-object v14, v5, v17
 
-    aput-object v12, v5, v0
+    aput-object v15, v5, v20
 
-    const/4 v0, 0x6
+    aput-object v4, v5, v22
 
-    aput-object v14, v5, v0
+    aput-object v3, v5, v24
 
-    const/4 v0, 0x7
+    aput-object v6, v5, v27
 
-    aput-object v15, v5, v0
+    aput-object v8, v5, v29
 
-    const/16 v0, 0x8
+    aput-object v31, v5, v30
 
-    aput-object v4, v5, v0
+    aput-object v37, v5, v33
 
-    const/16 v0, 0x9
+    aput-object v35, v5, v34
 
-    aput-object v16, v5, v0
+    aput-object v2, v5, v36
 
-    const/16 v0, 0xa
-
-    aput-object v17, v5, v0
-
-    const/16 v0, 0xb
-
-    aput-object v19, v5, v0
-
-    const/16 v0, 0xc
-
-    aput-object v18, v5, v0
-
-    const/16 v0, 0xd
-
-    aput-object v6, v5, v0
-
-    const/16 v0, 0xe
-
-    aput-object v20, v5, v0
-
-    const/16 v0, 0xf
-
-    aput-object v21, v5, v0
-
-    const/16 v0, 0x10
-
-    aput-object v3, v5, v0
+    aput-object v0, v5, v21
 
     aput-object v10, v5, v13
 

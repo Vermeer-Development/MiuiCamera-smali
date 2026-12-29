@@ -258,7 +258,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_4
 
     :cond_1
     const/4 v3, 0x0
@@ -284,7 +284,7 @@
     :goto_1
     if-nez p0, :cond_2
 
-    return-void
+    goto :goto_4
 
     :cond_2
     sget-boolean v0, Landroidx/appcompat/app/ResourcesFlusher;->sDrawableCacheFieldFetched:Z
@@ -348,6 +348,7 @@
     invoke-static {v3}, Landroidx/appcompat/app/ResourcesFlusher;->flushThemedResourcesCache(Ljava/lang/Object;)V
 
     :cond_5
+    :goto_4
     return-void
 .end method
 
@@ -394,7 +395,7 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_3
 
     :cond_1
     sget-boolean v3, Landroidx/appcompat/app/ResourcesFlusher;->sThemedResourceCache_mUnthemedEntriesFieldFetched:Z
@@ -431,7 +432,7 @@
 
     if-nez v0, :cond_3
 
-    return-void
+    goto :goto_3
 
     :cond_3
     :try_start_2
@@ -460,5 +461,6 @@
     invoke-virtual {p0}, Landroid/util/LongSparseArray;->clear()V
 
     :cond_4
+    :goto_3
     return-void
 .end method

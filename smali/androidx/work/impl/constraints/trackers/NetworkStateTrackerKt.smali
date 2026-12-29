@@ -248,15 +248,21 @@
 
     invoke-static {p0, v1}, Landroidx/work/impl/utils/NetworkApi21;->hasCapabilityCompat(Landroid/net/NetworkCapabilities;I)Z
 
-    move-result v0
+    move-result p0
     :try_end_0
     .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return p0
 
     :catch_0
     move-exception p0
 
+    goto :goto_0
+
+    :cond_0
+    return v0
+
+    :goto_0
     invoke-static {}, Landroidx/work/Logger;->get()Landroidx/work/Logger;
 
     move-result-object v1
@@ -267,7 +273,5 @@
 
     invoke-virtual {v1, v2, v3, p0}, Landroidx/work/Logger;->error(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :cond_0
-    :goto_0
     return v0
 .end method

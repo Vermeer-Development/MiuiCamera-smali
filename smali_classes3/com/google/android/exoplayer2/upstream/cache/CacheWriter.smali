@@ -103,17 +103,16 @@
 
     if-nez v4, :cond_0
 
-    goto :goto_0
+    return-wide v2
 
     :cond_0
     iget-object p0, p0, Lcom/google/android/exoplayer2/upstream/cache/CacheWriter;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
     iget-wide v2, p0, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    sub-long v2, v0, v2
+    sub-long/2addr v0, v2
 
-    :goto_0
-    return-wide v2
+    return-wide v0
 .end method
 
 .method private onNewBytesCached(J)V
@@ -152,7 +151,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_0
 
     :cond_0
     iput-wide p1, p0, Lcom/google/android/exoplayer2/upstream/cache/CacheWriter;->endPosition:J
@@ -172,6 +171,7 @@
     invoke-interface/range {v1 .. v7}, Lcom/google/android/exoplayer2/upstream/cache/CacheWriter$ProgressListener;->onProgress(JJJ)V
 
     :cond_1
+    :goto_0
     return-void
 .end method
 
@@ -427,13 +427,11 @@
 
     iget-object v2, p0, Lcom/google/android/exoplayer2/upstream/cache/CacheWriter;->dataSpec:Lcom/google/android/exoplayer2/upstream/DataSpec;
 
-    iget-wide v3, v2, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
+    move-object v4, v2
 
-    iget-wide v5, v2, Lcom/google/android/exoplayer2/upstream/DataSpec;->length:J
+    iget-wide v2, v4, Lcom/google/android/exoplayer2/upstream/DataSpec;->position:J
 
-    move-wide v2, v3
-
-    move-wide v4, v5
+    iget-wide v4, v4, Lcom/google/android/exoplayer2/upstream/DataSpec;->length:J
 
     invoke-interface/range {v0 .. v5}, Lcom/google/android/exoplayer2/upstream/cache/Cache;->getCachedBytes(Ljava/lang/String;JJ)J
 

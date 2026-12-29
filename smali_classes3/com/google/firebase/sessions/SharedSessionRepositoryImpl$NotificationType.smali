@@ -45,7 +45,7 @@
 
 
 # static fields
-.field private static final synthetic $ENTRIES:Lrf/a;
+.field private static final synthetic $ENTRIES:Luf/a;
 
 .field private static final synthetic $VALUES:[Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;
 
@@ -98,11 +98,11 @@
 
     sput-object v0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;->$VALUES:[Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;
 
-    invoke-static {v0}, Ljc/c;->s([Ljava/lang/Enum;)Lrf/b;
+    invoke-static {v0}, LLg/n;->f([Ljava/lang/Enum;)Luf/b;
 
     move-result-object v0
 
-    sput-object v0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;->$ENTRIES:Lrf/a;
+    sput-object v0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;->$ENTRIES:Luf/a;
 
     return-void
 .end method
@@ -120,18 +120,18 @@
     return-void
 .end method
 
-.method public static getEntries()Lrf/a;
+.method public static getEntries()Luf/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lrf/a<",
+            "Luf/a<",
             "Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;",
             ">;"
         }
     .end annotation
 
-    sget-object v0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;->$ENTRIES:Lrf/a;
+    sget-object v0, Lcom/google/firebase/sessions/SharedSessionRepositoryImpl$NotificationType;->$ENTRIES:Luf/a;
 
     return-object v0
 .end method

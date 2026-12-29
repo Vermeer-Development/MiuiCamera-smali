@@ -39,7 +39,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Landroidx/profileinstaller/b;
+    new-instance v0, Landroidx/appfunctions/internal/b;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 

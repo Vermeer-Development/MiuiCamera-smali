@@ -73,11 +73,11 @@
 
     sput-object v0, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->UNSET:Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
 
-    new-instance v0, LFa/b;
+    new-instance v0, LL8/f;
 
-    const/16 v1, 0x8
+    const/4 v1, 0x4
 
-    invoke-direct {v0, v1}, LFa/b;-><init>(I)V
+    invoke-direct {v0, v1}, LL8/f;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -178,79 +178,79 @@
 .end method
 
 .method private static synthetic lambda$static$0(Landroid/os/Bundle;)Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
-    .locals 11
+    .locals 14
 
-    new-instance v9, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
+    new-instance v0, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;
 
-    const/4 v0, 0x0
+    const/4 v1, 0x0
 
-    invoke-static {v0}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->keyForField(I)Ljava/lang/String;
+    invoke-static {v1}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->keyForField(I)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    const-wide v1, -0x7fffffffffffffffL    # -4.9E-324
+    const-wide v2, -0x7fffffffffffffffL    # -4.9E-324
 
-    invoke-virtual {p0, v0, v1, v2}, Landroid/os/Bundle;->getLong(Ljava/lang/String;J)J
+    invoke-virtual {p0, v1, v2, v3}, Landroid/os/Bundle;->getLong(Ljava/lang/String;J)J
 
-    move-result-wide v3
+    move-result-wide v4
 
-    const/4 v0, 0x1
+    const/4 v1, 0x1
 
-    invoke-static {v0}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->keyForField(I)Ljava/lang/String;
+    invoke-static {v1}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->keyForField(I)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {p0, v0, v1, v2}, Landroid/os/Bundle;->getLong(Ljava/lang/String;J)J
+    invoke-virtual {p0, v1, v2, v3}, Landroid/os/Bundle;->getLong(Ljava/lang/String;J)J
 
-    move-result-wide v5
+    move-result-wide v6
 
-    const/4 v0, 0x2
+    const/4 v1, 0x2
 
-    invoke-static {v0}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->keyForField(I)Ljava/lang/String;
+    invoke-static {v1}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->keyForField(I)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {p0, v0, v1, v2}, Landroid/os/Bundle;->getLong(Ljava/lang/String;J)J
+    invoke-virtual {p0, v1, v2, v3}, Landroid/os/Bundle;->getLong(Ljava/lang/String;J)J
 
-    move-result-wide v7
+    move-result-wide v1
 
-    const/4 v0, 0x3
+    const/4 v3, 0x3
 
-    invoke-static {v0}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->keyForField(I)Ljava/lang/String;
+    invoke-static {v3}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->keyForField(I)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v3
 
-    const v1, -0x800001
+    const v8, -0x800001
 
-    invoke-virtual {p0, v0, v1}, Landroid/os/Bundle;->getFloat(Ljava/lang/String;F)F
+    invoke-virtual {p0, v3, v8}, Landroid/os/Bundle;->getFloat(Ljava/lang/String;F)F
 
-    move-result v10
+    move-result v3
 
-    const/4 v0, 0x4
+    const/4 v9, 0x4
 
-    invoke-static {v0}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->keyForField(I)Ljava/lang/String;
+    invoke-static {v9}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;->keyForField(I)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object v9
 
-    invoke-virtual {p0, v0, v1}, Landroid/os/Bundle;->getFloat(Ljava/lang/String;F)F
+    invoke-virtual {p0, v9, v8}, Landroid/os/Bundle;->getFloat(Ljava/lang/String;F)F
 
-    move-result p0
+    move-result v8
 
-    move-object v0, v9
+    move-wide v10, v6
 
-    move-wide v1, v3
+    move v7, v3
 
-    move-wide v3, v5
+    move-wide v12, v4
 
-    move-wide v5, v7
+    move-wide v5, v1
 
-    move v7, v10
+    move-wide v1, v12
 
-    move v8, p0
+    move-wide v3, v10
 
     invoke-direct/range {v0 .. v8}, Lcom/google/android/exoplayer2/MediaItem$LiveConfiguration;-><init>(JJJFF)V
 
-    return-object v9
+    return-object v0
 .end method
 
 
@@ -332,13 +332,10 @@
 
     if-nez p0, :cond_2
 
-    goto :goto_0
+    return v0
 
     :cond_2
-    move v0, v2
-
-    :goto_0
-    return v0
+    return v2
 .end method
 
 .method public hashCode()I

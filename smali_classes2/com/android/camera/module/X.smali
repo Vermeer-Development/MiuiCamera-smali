@@ -3,42 +3,56 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lio/reactivex/functions/Function;
+.implements Ljava/util/function/Consumer;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/module/VideoModule;
+.field public final synthetic a:I
 
-.field public final synthetic b:Lio/reactivex/Single;
+.field public final synthetic b:Lcom/android/camera/module/VideoModule;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/android/camera/module/VideoModule;Lio/reactivex/Single;)V
+.method public synthetic constructor <init>(Lcom/android/camera/module/VideoModule;I)V
     .locals 0
 
+    iput p2, p0, Lcom/android/camera/module/X;->a:I
+
+    iput-object p1, p0, Lcom/android/camera/module/X;->b:Lcom/android/camera/module/VideoModule;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lcom/android/camera/module/X;->a:Lcom/android/camera/module/VideoModule;
-
-    iput-object p2, p0, Lcom/android/camera/module/X;->b:Lio/reactivex/Single;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final accept(Ljava/lang/Object;)V
     .locals 1
 
-    check-cast p1, Ljava/lang/Boolean;
+    iget v0, p0, Lcom/android/camera/module/X;->a:I
 
-    iget-object v0, p0, Lcom/android/camera/module/X;->a:Lcom/android/camera/module/VideoModule;
+    iget-object p0, p0, Lcom/android/camera/module/X;->b:Lcom/android/camera/module/VideoModule;
 
-    iget-object p0, p0, Lcom/android/camera/module/X;->b:Lio/reactivex/Single;
+    packed-switch v0, :pswitch_data_0
 
-    invoke-static {v0, p0, p1}, Lcom/android/camera/module/VideoModule;->Oi(Lcom/android/camera/module/VideoModule;Lio/reactivex/Single;Ljava/lang/Boolean;)Lio/reactivex/SingleSource;
+    check-cast p1, Lc4/a;
 
-    move-result-object p0
+    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->vi(Lcom/android/camera/module/VideoModule;Lc4/a;)V
 
-    return-object p0
+    return-void
+
+    :pswitch_0
+    check-cast p1, LX3/g;
+
+    invoke-static {p0, p1}, Lcom/android/camera/module/VideoModule;->Yi(Lcom/android/camera/module/VideoModule;LX3/g;)V
+
+    return-void
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

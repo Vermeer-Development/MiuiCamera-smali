@@ -44,13 +44,13 @@
 
     move-result-object v0
 
-    const/4 v1, 0x6
+    iget-object v1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$d;->b:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
 
-    iget-object v2, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$d;->b:Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;
+    const/4 v2, 0x6
 
     if-eq v0, p1, :cond_0
 
-    iget-object v0, v2, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->j:Landroid/view/Window$Callback;
+    iget-object v0, v1, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->j:Landroid/view/Window$Callback;
 
     if-eqz v0, :cond_0
 
@@ -58,19 +58,19 @@
 
     move-result-object v3
 
-    invoke-interface {v0, v1, v3}, Landroid/view/Window$Callback;->onPanelClosed(ILandroid/view/Menu;)V
+    invoke-interface {v0, v2, v3}, Landroid/view/Window$Callback;->onPanelClosed(ILandroid/view/Menu;)V
 
     :cond_0
     if-eqz p2, :cond_5
 
-    iget-object p2, v2, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->j:Landroid/view/Window$Callback;
+    iget-object p2, v1, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->j:Landroid/view/Window$Callback;
 
     if-eqz p2, :cond_1
 
-    invoke-interface {p2, v1, p1}, Landroid/view/Window$Callback;->onPanelClosed(ILandroid/view/Menu;)V
+    invoke-interface {p2, v2, p1}, Landroid/view/Window$Callback;->onPanelClosed(ILandroid/view/Menu;)V
 
     :cond_1
-    iget-object p1, v2, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->i0:Lmiuix/appcompat/internal/view/menu/e;
+    iget-object p1, v1, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->h0:Lmiuix/appcompat/internal/view/menu/e;
 
     const/4 p2, 0x0
 
@@ -85,9 +85,9 @@
     iput-object p2, p1, Lmiuix/appcompat/internal/view/menu/e;->b:Lmiuix/appcompat/app/AlertDialog;
 
     :cond_2
-    iput-object p2, v2, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->i0:Lmiuix/appcompat/internal/view/menu/e;
+    iput-object p2, v1, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->h0:Lmiuix/appcompat/internal/view/menu/e;
 
-    iput-object p2, v2, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->h0:LPh/a;
+    iput-object p2, v1, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout;->g0:LTh/a;
 
     :cond_3
     iget-object p1, p0, Lmiuix/appcompat/internal/app/widget/ActionBarOverlayLayout$d;->a:Lmiuix/appcompat/internal/view/menu/e;

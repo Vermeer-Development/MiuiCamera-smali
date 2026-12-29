@@ -54,21 +54,17 @@
 .end method
 
 .method private callOnConnectServiceStatus(Lcom/xiaomi/idm/api/IDMService;ILjava/lang/String;Lcom/xiaomi/idm/bean/EndPoint;Lcom/xiaomi/idm/bean/ConnParam;)V
-    .locals 9
+    .locals 8
 
     iget-object v0, p0, Lcom/xiaomi/idm/api/IDMServer$2;->this$0:Lcom/xiaomi/idm/api/IDMServer;
 
     iget-object v0, v0, Lcom/xiaomi/idm/api/IDMBase;->handler:Landroid/os/Handler;
 
-    new-instance v8, Lcom/xiaomi/idm/api/z;
-
-    move-object v1, v8
+    new-instance v1, Lcom/xiaomi/idm/api/z;
 
     move-object v2, p0
 
     move-object v3, p1
-
-    move-object v4, p5
 
     move v5, p2
 
@@ -76,9 +72,11 @@
 
     move-object v7, p4
 
+    move-object v4, p5
+
     invoke-direct/range {v1 .. v7}, Lcom/xiaomi/idm/api/z;-><init>(Lcom/xiaomi/idm/api/IDMServer$2;Lcom/xiaomi/idm/api/IDMService;Lcom/xiaomi/idm/bean/ConnParam;ILjava/lang/String;Lcom/xiaomi/idm/bean/EndPoint;)V
 
-    invoke-virtual {v0, v8}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     return-void
 .end method
@@ -166,7 +164,7 @@
 
     const-string v8, "] connected"
 
-    invoke-static {v2, p4, v8}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p4, v8}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -207,7 +205,7 @@
 
     const-string v3, "] disconnected"
 
-    invoke-static {v2, p4, v3}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p4, v3}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -242,7 +240,7 @@
 
     const-string p3, "]: onConnectServiceStatus: auto accept connection"
 
-    invoke-static {p2, p1, p3}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, p3}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -279,7 +277,7 @@
 
     const-string v5, "]: onRequest: registered service not found"
 
-    invoke-static {v4, p1, v5}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, p1, v5}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -329,7 +327,7 @@
 
     const-string v5, "]: onRequest: response is null"
 
-    invoke-static {v4, p1, v5}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, p1, v5}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -360,7 +358,7 @@
 
     const-string p2, "]: onRequest: mi connect service current unavailable"
 
-    invoke-static {p0, p1, p2}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -406,7 +404,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :catch_0
     move-exception p0
@@ -417,7 +415,6 @@
 
     invoke-static {v3, p1, p0}, Lcom/xiaomi/idm/util/LogUtil;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -464,7 +461,7 @@
 
     const-string v2, "]: onSubscribeEventStatus: subscriber info ins null, maybe from an old sdk, unable to reply subscribeEventResponse"
 
-    invoke-static {p0, p1, v2}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v2}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -495,7 +492,7 @@
 
     const-string v2, "]: onSubscribeEventStatus: mi_connect_service version too low to reply subscribeEventResponse"
 
-    invoke-static {p0, p1, v2}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v2}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -516,7 +513,7 @@
 
     if-nez p2, :cond_2
 
-    return-void
+    goto :goto_0
 
     :cond_2
     if-nez v2, :cond_3
@@ -591,7 +588,7 @@
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -914,7 +911,7 @@
 
     invoke-static {v5, p0, p1}, Lcom/xiaomi/idm/util/LogUtil;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_0
+    return-void
 
     .line 37
     :cond_1
@@ -960,7 +957,6 @@
     invoke-static {v5, p0, p1}, Lcom/xiaomi/idm/util/LogUtil;->w(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_2
-    :goto_0
     return-void
 .end method
 
@@ -1031,7 +1027,7 @@
 
     const-string v0, "]: onServiceChangedV1: oldServiceId is null"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1056,7 +1052,7 @@
 
     const-string v0, "]: onServiceChangedV1: newServiceId is null"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1294,7 +1290,7 @@
     const-string v1, "]: onAdvertisingResult: abort, ipcAdvertisingResultProtoBytes is null"
 
     .line 3
-    invoke-static {p0, p1, v1}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v1}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1341,7 +1337,7 @@
     const-string v1, "]: onAdvertisingResult: abort, ipcOnIDMAdvertisingResult parse failed"
 
     .line 8
-    invoke-static {p0, p1, v1}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v1}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1370,7 +1366,7 @@
     const-string v1, "]: onAdvertisingResult: abort, idmAdvertisingResult not set in ipcOnIDMAdvertisingResult"
 
     .line 12
-    invoke-static {p0, p1, v1}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v1}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1434,7 +1430,7 @@
 
     const-string p1, " not found"
 
-    invoke-static {p0, v3, p1}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v3, p1}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1469,67 +1465,70 @@
 
     invoke-static {v2, v7, v8}, Lcom/xiaomi/idm/api/IDMServer;->access$600(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/String;I)Ljava/lang/String;
 
+    move-result-object v9
+
+    iget-object v2, p0, Lcom/xiaomi/idm/api/IDMServer$2;->this$0:Lcom/xiaomi/idm/api/IDMServer;
+
+    iget-object v2, v2, Lcom/xiaomi/idm/api/IDMBase;->recvBlockTasks:Ljava/util/concurrent/ConcurrentHashMap;
+
+    invoke-virtual {v2, v9}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
     move-result-object v2
 
-    iget-object v3, p0, Lcom/xiaomi/idm/api/IDMServer$2;->this$0:Lcom/xiaomi/idm/api/IDMServer;
+    check-cast v2, Lcom/xiaomi/idm/task/RecvBlockTask;
 
-    iget-object v3, v3, Lcom/xiaomi/idm/api/IDMBase;->recvBlockTasks:Ljava/util/concurrent/ConcurrentHashMap;
+    if-nez v2, :cond_1
 
-    invoke-virtual {v3, v2}, Ljava/util/concurrent/ConcurrentHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    new-instance v2, Lcom/xiaomi/idm/task/RecvBlockTask;
 
-    move-result-object v3
+    invoke-direct {v2, v7, v8, p1}, Lcom/xiaomi/idm/task/RecvBlockTask;-><init>(Ljava/lang/String;II)V
 
-    check-cast v3, Lcom/xiaomi/idm/task/RecvBlockTask;
-
-    if-nez v3, :cond_1
-
-    new-instance v3, Lcom/xiaomi/idm/task/RecvBlockTask;
-
-    invoke-direct {v3, v7, v8, p1}, Lcom/xiaomi/idm/task/RecvBlockTask;-><init>(Ljava/lang/String;II)V
-
-    new-instance p1, Lcom/xiaomi/idm/api/IDMServer$2$1;
-
-    move-object v5, p1
+    new-instance v5, Lcom/xiaomi/idm/api/IDMServer$2$1;
 
     move-object v6, p0
 
-    move-object v9, v2
-
     invoke-direct/range {v5 .. v10}, Lcom/xiaomi/idm/api/IDMServer$2$1;-><init>(Lcom/xiaomi/idm/api/IDMServer$2;Ljava/lang/String;ILjava/lang/String;Lcom/xiaomi/idm/api/IDMService;)V
 
-    invoke-virtual {v3, p1}, Lcom/xiaomi/idm/task/CallFuture;->setCallBack(Lcom/xiaomi/idm/task/CallFuture$Callback;)V
+    invoke-virtual {v2, v5}, Lcom/xiaomi/idm/task/CallFuture;->setCallBack(Lcom/xiaomi/idm/task/CallFuture$Callback;)V
 
-    iget-object p1, p0, Lcom/xiaomi/idm/api/IDMServer$2;->this$0:Lcom/xiaomi/idm/api/IDMServer;
+    iget-object p0, v6, Lcom/xiaomi/idm/api/IDMServer$2;->this$0:Lcom/xiaomi/idm/api/IDMServer;
 
-    iget-object p1, p1, Lcom/xiaomi/idm/api/IDMBase;->recvBlockTasks:Ljava/util/concurrent/ConcurrentHashMap;
+    iget-object p0, p0, Lcom/xiaomi/idm/api/IDMBase;->recvBlockTasks:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-virtual {p1, v2, v3}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, v9, v2}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_0
 
     :cond_1
-    iget-object p0, p0, Lcom/xiaomi/idm/api/IDMServer$2;->this$0:Lcom/xiaomi/idm/api/IDMServer;
+    move-object v6, p0
+
+    :goto_0
+    iget-object p0, v6, Lcom/xiaomi/idm/api/IDMServer$2;->this$0:Lcom/xiaomi/idm/api/IDMServer;
 
     iget-object p0, p0, Lcom/xiaomi/idm/api/IDMBase;->handler:Landroid/os/Handler;
 
     new-instance p1, Lcom/xiaomi/idm/api/x;
 
-    invoke-direct {p1, v3, v0, v1, p2}, Lcom/xiaomi/idm/api/x;-><init>(Lcom/xiaomi/idm/task/RecvBlockTask;II[B)V
+    invoke-direct {p1, v2, v0, v1, p2}, Lcom/xiaomi/idm/api/x;-><init>(Lcom/xiaomi/idm/task/RecvBlockTask;II[B)V
 
     invoke-virtual {p0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     return-void
 
     :catch_0
-    new-instance p1, Ljava/lang/StringBuilder;
+    move-object v6, p0
 
-    const-string p2, "Id["
+    new-instance p0, Ljava/lang/StringBuilder;
 
-    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string p1, "Id["
 
-    iget-object p0, p0, Lcom/xiaomi/idm/api/IDMServer$2;->this$0:Lcom/xiaomi/idm/api/IDMServer;
+    invoke-direct {p0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p1, v6, Lcom/xiaomi/idm/api/IDMServer$2;->this$0:Lcom/xiaomi/idm/api/IDMServer;
 
     const-string p2, "]: onBlockReceived: param parse failed"
 
-    invoke-static {p0, p1, p2}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0, p2}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1631,7 +1630,7 @@
 
     const-string p0, "onBlockSendResult: no blockTask found for blockId="
 
-    invoke-static {p0, v0}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1680,7 +1679,7 @@
 
     invoke-virtual {p0, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    goto :goto_0
+    return-void
 
     :cond_2
     const-string v5, "onBlockSendResult: send block failed, \tblockId="
@@ -1689,7 +1688,7 @@
 
     const-string v7, "\tcode="
 
-    invoke-static {v5, v0, v6, v3, v7}, LA/Q;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v5, v0, v6, v3, v7}, LC/s2;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -1713,7 +1712,6 @@
 
     invoke-virtual {p0, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
-    :goto_0
     return-void
 
     :cond_3
@@ -1754,7 +1752,7 @@
 
     const-string v0, "]: onBlockSendResult: param parse failed"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1785,7 +1783,7 @@
     :try_end_0
     .catch Lcom/google/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -1799,7 +1797,6 @@
     invoke-static {p1, v0, p0}, Lcom/xiaomi/idm/util/LogUtil;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :cond_0
-    :goto_0
     return-void
 .end method
 
@@ -1816,7 +1813,7 @@
 
     const-string v3, "]: onConnectServiceStatus"
 
-    invoke-static {v2, v0, v3}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0, v3}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1838,7 +1835,7 @@
 
     const-string v0, "]: onConnectServiceStatus: abort, ipcOnConnectServiceRequestProtoBytes is null"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1859,7 +1856,9 @@
     goto :goto_0
 
     :catch_0
-    move-exception p1
+    move-exception v0
+
+    move-object p1, v0
 
     invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
@@ -1880,7 +1879,7 @@
 
     const-string v0, "]: onConnectServiceStatus: abort, ipcOnConnectServiceRequestProto parse failed"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1905,7 +1904,7 @@
 
     const-string v0, "]: onConnectServiceStatus: abort, connectServiceRequestProto not set in ipcOnConnectServiceRequestProto"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2045,7 +2044,7 @@
 
     const-string v3, "]: onNotifyEventResponse"
 
-    invoke-static {v2, v0, v3}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0, v3}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2067,7 +2066,7 @@
 
     const-string v0, "]: onNotifyEventResponse: abort, ipcOnNotifyEventResponseProtoBytes is null"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2109,7 +2108,7 @@
 
     const-string v0, "]: onNotifyEventResponse: ipcOnNotifyEventResponseProto parse failed"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2134,7 +2133,7 @@
 
     const-string v0, "]: onNotifyEventResponse: eventResponse not set in ipcOnNotifyEventResponseProto"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2268,7 +2267,7 @@
 
     const-string v6, "]: onNotifyEventResponse: event response does not match the co-response event request call"
 
-    invoke-static {v5, p1, v6}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, p1, v6}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -2381,7 +2380,7 @@
 
     const-string v3, "]: onOobInfoCreatedResult"
 
-    invoke-static {v2, v0, v3}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0, v3}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2403,7 +2402,7 @@
 
     const-string v0, "]: onOobInfoCreatedResult: abort, ipcOnNotifyEventResponseProtoBytes is null"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2445,7 +2444,7 @@
 
     const-string v0, "]: onOobInfoCreatedResult: ipcOnNotifyEventResponseProto parse failed"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2462,7 +2461,7 @@
 
     iget-object p0, p0, Lcom/xiaomi/idm/api/IDMServer$2;->this$0:Lcom/xiaomi/idm/api/IDMServer;
 
-    invoke-static {p0}, Lcom/xiaomi/idm/api/IDMServer;->access$500(Lcom/xiaomi/idm/api/IDMServer;)Lnj/c;
+    invoke-static {p0}, Lcom/xiaomi/idm/api/IDMServer;->access$500(Lcom/xiaomi/idm/api/IDMServer;)Lrj/c;
 
     move-result-object p0
 
@@ -2470,7 +2469,7 @@
 
     move-result-object v1
 
-    invoke-virtual {p0, v1}, Lnj/c;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lrj/c;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -2507,7 +2506,7 @@
 
     const-string v1, "onOobInfoCreatedResult: code="
 
-    invoke-static {v0, v1}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2553,7 +2552,7 @@
 
     const-string v3, "]: onRequest"
 
-    invoke-static {v2, v0, v3}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0, v3}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2575,7 +2574,7 @@
 
     const-string v0, "]: onRequest: abort, ipcOnRequestProtoBytes is null"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2617,7 +2616,7 @@
 
     const-string v0, "]: onRequest: abort, ipcOnRequestProto parse failed"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2642,7 +2641,7 @@
 
     const-string v0, "]: onRequest: abort, idmRequest not set in ipcOnRequestProto"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2738,7 +2737,7 @@
 
     const-string v6, "]: onRpcChannelConnected"
 
-    invoke-static {v5, v3, v6}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v3, v6}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -2881,7 +2880,7 @@
     :try_end_0
     .catch Lcom/google/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :goto_0
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -2890,7 +2889,6 @@
 
     invoke-static {v7, p1, p0}, Lcom/xiaomi/idm/util/LogUtil;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -2924,7 +2922,7 @@
 
     const-string v6, "]: onRpcChannelDisconnected"
 
-    invoke-static {v5, v3, v6}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v3, v6}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -3067,7 +3065,7 @@
     :try_end_0
     .catch Lcom/google/protobuf/InvalidProtocolBufferException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_1
+    return-void
 
     :goto_0
     invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
@@ -3076,7 +3074,6 @@
 
     invoke-static {v7, p1, p0}, Lcom/xiaomi/idm/util/LogUtil;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    :goto_1
     return-void
 .end method
 
@@ -3093,7 +3090,7 @@
 
     const-string v3, "]: onServiceChanged"
 
-    invoke-static {v2, v0, v3}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0, v3}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3115,7 +3112,7 @@
 
     const-string v0, "]: onServiceChanged: ipcOnServiceChangedProtoBytes is null"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3157,7 +3154,7 @@
 
     const-string v0, "]: onServiceChanged: ipcOnServiceChangedProto parse failed"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3202,7 +3199,7 @@
 
     const-string v0, "]: onSetEventCallback: ignore the onSetEventCallback call"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3230,7 +3227,7 @@
 
     const-string v3, "]: onSubscribeEventStatus"
 
-    invoke-static {v2, v0, v3}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v0, v3}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3252,7 +3249,7 @@
 
     const-string v0, "]: onSubscribeEventStatus: abort, ipcOnSubscribeEventRequestProtoBytes is null"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3294,7 +3291,7 @@
 
     const-string v0, "]: onSubscribeEventStatus: abort, ipcOnSubscribeEventRequestProto parse failed"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3319,7 +3316,7 @@
 
     const-string v0, "]: onSubscribeEventStatus: abort, subsEventRequestProto is not set in ipcOnSubscribeEventRequestProto"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -3390,7 +3387,7 @@
 
     const-string v0, "]: onSubscribeEventStatus: subscribe target service not found"
 
-    invoke-static {p0, p1, v0}, LA/l2;->d(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, v0}, LC/S1;->c(Lcom/xiaomi/idm/api/IDMServer;Ljava/lang/StringBuilder;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

@@ -150,11 +150,6 @@
 
     goto :goto_1
 
-    :catch_0
-    move-exception p0
-
-    goto :goto_3
-
     :cond_1
     iget-object v3, p0, Lcom/google/gson/internal/bind/TypeAdapters$EnumTypeAdapter;->nameToConstant:Ljava/util/Map;
 
@@ -174,7 +169,9 @@
     :cond_2
     return-void
 
-    :goto_3
+    :catch_0
+    move-exception p0
+
     new-instance p1, Ljava/lang/AssertionError;
 
     invoke-direct {p1, p0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V

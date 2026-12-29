@@ -23,7 +23,7 @@
         "",
         "Lkotlin/collections/ArrayList;",
         "array",
-        "Lkf/A;",
+        "Lnf/x;",
         "onPhotoLoaded",
         "(ILjava/util/ArrayList;)V",
         "onTemplateLoaded",

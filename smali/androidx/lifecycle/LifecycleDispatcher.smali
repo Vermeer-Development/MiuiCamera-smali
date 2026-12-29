@@ -21,7 +21,7 @@
         "()V",
         "Landroid/content/Context;",
         "context",
-        "Lkf/A;",
+        "Lnf/x;",
         "init",
         "(Landroid/content/Context;)V",
         "Ljava/util/concurrent/atomic/AtomicBoolean;",

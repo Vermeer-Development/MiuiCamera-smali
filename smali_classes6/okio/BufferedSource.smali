@@ -24,7 +24,7 @@
         "()Z",
         "",
         "byteCount",
-        "Lkf/A;",
+        "Lnf/x;",
         "require",
         "(J)V",
         "request",

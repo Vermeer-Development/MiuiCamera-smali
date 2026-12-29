@@ -254,10 +254,6 @@
 
 .method public equals(Ljava/lang/Object;)Z
     .locals 2
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     instance-of v0, p1, Lcom/google/common/collect/Cut;
 
@@ -276,7 +272,9 @@
 
     if-nez p0, :cond_0
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :catch_0
     :cond_0
@@ -290,9 +288,6 @@
             "Lcom/google/common/collect/DiscreteDomain<",
             "TC;>;)TC;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 
@@ -314,9 +309,6 @@
             "Lcom/google/common/collect/DiscreteDomain<",
             "TC;>;)TC;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end method
 

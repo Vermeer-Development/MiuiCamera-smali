@@ -24,10 +24,10 @@
 # instance fields
 .field private final config:Lcom/uber/rxdogtag/RxDogTag$Configuration;
 
-.field private final delegate:LHj/c;
+.field private final delegate:LKj/c;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LHj/c<",
+            "LKj/c<",
             "TT;>;"
         }
     .end annotation
@@ -37,13 +37,13 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/uber/rxdogtag/RxDogTag$Configuration;LHj/c;)V
+.method public constructor <init>(Lcom/uber/rxdogtag/RxDogTag$Configuration;LKj/c;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/uber/rxdogtag/RxDogTag$Configuration;",
-            "LHj/c<",
+            "LKj/c<",
             "TT;>;)V"
         }
     .end annotation
@@ -58,7 +58,7 @@
 
     iput-object p1, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->config:Lcom/uber/rxdogtag/RxDogTag$Configuration;
 
-    iput-object p2, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LHj/c;
+    iput-object p2, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LKj/c;
 
     return-void
 .end method
@@ -79,10 +79,10 @@
     return-void
 .end method
 
-.method public static synthetic c(Lcom/uber/rxdogtag/DogTagSubscriber;LHj/d;)V
+.method public static synthetic c(Lcom/uber/rxdogtag/DogTagSubscriber;LKj/d;)V
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/uber/rxdogtag/DogTagSubscriber;->lambda$onSubscribe$1(LHj/d;)V
+    invoke-direct {p0, p1}, Lcom/uber/rxdogtag/DogTagSubscriber;->lambda$onSubscribe$1(LKj/d;)V
 
     return-void
 .end method
@@ -150,9 +150,9 @@
 .method private synthetic lambda$onError$5(Ljava/lang/Throwable;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LHj/c;
+    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LKj/c;
 
-    invoke-interface {p0, p1}, LHj/c;->onError(Ljava/lang/Throwable;)V
+    invoke-interface {p0, p1}, LKj/c;->onError(Ljava/lang/Throwable;)V
 
     return-void
 .end method
@@ -174,9 +174,9 @@
 .method private synthetic lambda$onNext$3(Ljava/lang/Object;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LHj/c;
+    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LKj/c;
 
-    invoke-interface {p0, p1}, LHj/c;->onNext(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, LKj/c;->onNext(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -195,12 +195,12 @@
     return-void
 .end method
 
-.method private synthetic lambda$onSubscribe$1(LHj/d;)V
+.method private synthetic lambda$onSubscribe$1(LKj/d;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LHj/c;
+    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LKj/c;
 
-    invoke-interface {p0, p1}, LHj/c;->onSubscribe(LHj/d;)V
+    invoke-interface {p0, p1}, LKj/c;->onSubscribe(LKj/d;)V
 
     return-void
 .end method
@@ -210,7 +210,7 @@
 .method public hasCustomOnError()Z
     .locals 1
 
-    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LHj/c;
+    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LKj/c;
 
     instance-of v0, p0, Lio/reactivex/observers/LambdaConsumerIntrospection;
 
@@ -226,12 +226,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -250,33 +249,32 @@
 
     invoke-direct {v0, p0, v1}, Lcom/uber/rxdogtag/h;-><init>(Lio/reactivex/observers/LambdaConsumerIntrospection;I)V
 
-    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LHj/c;
+    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LKj/c;
 
     invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v1, LA/q0;
+    new-instance v1, LC/B2;
 
-    const/16 v2, 0x11
+    const/16 v2, 0x13
 
-    invoke-direct {v1, p0, v2}, LA/q0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p0, v2}, LC/B2;-><init>(Ljava/lang/Object;I)V
 
     invoke-static {v0, v1}, Lcom/uber/rxdogtag/RxDogTag;->guardedDelegateCall(Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LHj/c;
+    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LKj/c;
 
-    invoke-interface {p0}, LHj/c;->onComplete()V
+    invoke-interface {p0}, LKj/c;->onComplete()V
 
-    :goto_0
     return-void
 .end method
 
 .method public onError(Ljava/lang/Throwable;)V
     .locals 3
 
-    iget-object v0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LHj/c;
+    iget-object v0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LKj/c;
 
     instance-of v1, v0, Lcom/uber/rxdogtag/RxDogTagErrorReceiver;
 
@@ -296,9 +294,9 @@
 
     move-result-object p0
 
-    invoke-interface {v0, p0}, LHj/c;->onError(Ljava/lang/Throwable;)V
+    invoke-interface {v0, p0}, LKj/c;->onError(Ljava/lang/Throwable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v1, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->config:Lcom/uber/rxdogtag/RxDogTag$Configuration;
@@ -321,12 +319,12 @@
 
     invoke-static {v0, v1}, Lcom/uber/rxdogtag/RxDogTag;->guardedDelegateCall(Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
-    invoke-interface {v0, p1}, LHj/c;->onError(Ljava/lang/Throwable;)V
+    invoke-interface {v0, p1}, LKj/c;->onError(Ljava/lang/Throwable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iget-object v0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->config:Lcom/uber/rxdogtag/RxDogTag$Configuration;
@@ -335,7 +333,6 @@
 
     invoke-static {v0, p0, p1, v2}, Lcom/uber/rxdogtag/RxDogTag;->reportError(Lcom/uber/rxdogtag/RxDogTag$Configuration;Ljava/lang/Throwable;Ljava/lang/Throwable;Ljava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -367,18 +364,17 @@
 
     invoke-static {v0, v1}, Lcom/uber/rxdogtag/RxDogTag;->guardedDelegateCall(Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LHj/c;
+    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LKj/c;
 
-    invoke-interface {p0, p1}, LHj/c;->onNext(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, LKj/c;->onNext(Ljava/lang/Object;)V
 
-    :goto_0
     return-void
 .end method
 
-.method public onSubscribe(LHj/d;)V
+.method public onSubscribe(LKj/d;)V
     .locals 3
 
     iget-object v0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->config:Lcom/uber/rxdogtag/RxDogTag$Configuration;
@@ -401,13 +397,12 @@
 
     invoke-static {v0, v1}, Lcom/uber/rxdogtag/RxDogTag;->guardedDelegateCall(Lcom/uber/rxdogtag/RxDogTag$NonCheckingConsumer;Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
-    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LHj/c;
+    iget-object p0, p0, Lcom/uber/rxdogtag/DogTagSubscriber;->delegate:LKj/c;
 
-    invoke-interface {p0, p1}, LHj/c;->onSubscribe(LHj/d;)V
+    invoke-interface {p0, p1}, LKj/c;->onSubscribe(LKj/d;)V
 
-    :goto_0
     return-void
 .end method

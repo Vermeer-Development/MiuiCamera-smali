@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->w()V
+    value = Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;->x(ILandroid/graphics/Rect;Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -44,7 +44,11 @@
 
     invoke-super {p0, p1}, Landroidx/core/view/ViewPropertyAnimatorListenerAdapter;->onAnimationEnd(Landroid/view/View;)V
 
+    const/16 p1, 0x8
+
     iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$d;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
+
+    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
     const/4 p1, 0x0
 
@@ -60,11 +64,7 @@
 
     invoke-super {p0, p1}, Landroidx/core/view/ViewPropertyAnimatorListenerAdapter;->onAnimationStart(Landroid/view/View;)V
 
-    const/4 p1, 0x0
-
     iget-object p0, p0, Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout$d;->a:Lcom/android/camera/fragment/videoprompter/ArbitraryRectLayout;
-
-    invoke-virtual {p0, p1}, Landroid/view/View;->setVisibility(I)V
 
     const/4 p1, 0x1
 

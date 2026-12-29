@@ -80,11 +80,11 @@
 
     iget v0, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->matchConstraintsType:I
 
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_9
 
     const/4 v1, 0x1
 
-    if-eq v0, v1, :cond_7
+    if-eq v0, v1, :cond_8
 
     const/4 p2, 0x2
 
@@ -123,7 +123,7 @@
 
     if-ne v4, p2, :cond_1
 
-    goto/16 :goto_3
+    goto :goto_3
 
     :cond_1
     if-nez p1, :cond_2
@@ -135,7 +135,7 @@
 
     iget-boolean p2, p2, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->resolved:Z
 
-    if-eqz p2, :cond_9
+    if-eqz p2, :cond_7
 
     invoke-virtual {v0}, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->getDimensionRatio()F
 
@@ -175,7 +175,7 @@
 
     invoke-virtual {p0, p1}, Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;->resolve(I)V
 
-    goto :goto_3
+    return-void
 
     :cond_4
     iget-object p2, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->widget:Landroidx/constraintlayout/core/widgets/ConstraintWidget;
@@ -184,7 +184,7 @@
 
     move-result-object p2
 
-    if-eqz p2, :cond_9
+    if-eqz p2, :cond_7
 
     if-nez p1, :cond_5
 
@@ -200,7 +200,7 @@
 
     iget-boolean v0, p2, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->resolved:Z
 
-    if-eqz v0, :cond_9
+    if-eqz v0, :cond_7
 
     iget-object v0, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->widget:Landroidx/constraintlayout/core/widgets/ConstraintWidget;
 
@@ -232,9 +232,11 @@
 
     invoke-virtual {v0, p0}, Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;->resolve(I)V
 
-    goto :goto_3
-
     :cond_7
+    :goto_3
+    return-void
+
+    :cond_8
     iget-object v0, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->dimension:Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;
 
     iget v0, v0, Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;->wrapValue:I
@@ -251,9 +253,9 @@
 
     invoke-virtual {p0, p1}, Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;->resolve(I)V
 
-    goto :goto_3
+    return-void
 
-    :cond_8
+    :cond_9
     iget-object v0, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->dimension:Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;
 
     invoke-virtual {p0, p2, p1}, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->getLimitedDimension(II)I
@@ -262,8 +264,6 @@
 
     invoke-virtual {v0, p0}, Landroidx/constraintlayout/core/widgets/analyzer/DimensionDependency;->resolve(I)V
 
-    :cond_9
-    :goto_3
     return-void
 .end method
 
@@ -355,7 +355,7 @@
     :cond_0
     if-eq p0, p1, :cond_3
 
-    goto :goto_0
+    return p0
 
     :cond_1
     iget-object p0, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->widget:Landroidx/constraintlayout/core/widgets/ConstraintWidget;
@@ -377,8 +377,7 @@
     :cond_2
     if-eq p0, p1, :cond_3
 
-    :goto_0
-    move p1, p0
+    return p0
 
     :cond_3
     return p1
@@ -432,53 +431,52 @@
 
     if-eq p0, v1, :cond_1
 
-    goto :goto_0
+    return-object p1
 
     .line 5
     :cond_1
     iget-object p0, v0, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->verticalRun:Landroidx/constraintlayout/core/widgets/analyzer/VerticalWidgetRun;
 
     .line 6
-    iget-object p1, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->end:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
+    iget-object p0, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->end:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
 
-    goto :goto_0
+    return-object p0
 
     .line 7
     :cond_2
     iget-object p0, v0, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->verticalRun:Landroidx/constraintlayout/core/widgets/analyzer/VerticalWidgetRun;
 
     .line 8
-    iget-object p1, p0, Landroidx/constraintlayout/core/widgets/analyzer/VerticalWidgetRun;->baseline:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
+    iget-object p0, p0, Landroidx/constraintlayout/core/widgets/analyzer/VerticalWidgetRun;->baseline:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
 
-    goto :goto_0
+    return-object p0
 
     .line 9
     :cond_3
     iget-object p0, v0, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->verticalRun:Landroidx/constraintlayout/core/widgets/analyzer/VerticalWidgetRun;
 
     .line 10
-    iget-object p1, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->start:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
+    iget-object p0, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->start:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
 
-    goto :goto_0
+    return-object p0
 
     .line 11
     :cond_4
     iget-object p0, v0, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->horizontalRun:Landroidx/constraintlayout/core/widgets/analyzer/HorizontalWidgetRun;
 
     .line 12
-    iget-object p1, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->end:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
+    iget-object p0, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->end:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
 
-    goto :goto_0
+    return-object p0
 
     .line 13
     :cond_5
     iget-object p0, v0, Landroidx/constraintlayout/core/widgets/ConstraintWidget;->horizontalRun:Landroidx/constraintlayout/core/widgets/analyzer/HorizontalWidgetRun;
 
     .line 14
-    iget-object p1, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->start:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
+    iget-object p0, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->start:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
 
-    :goto_0
-    return-object p1
+    return-object p0
 .end method
 
 .method public final getTarget(Landroidx/constraintlayout/core/widgets/ConstraintAnchor;I)Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
@@ -536,20 +534,19 @@
 
     if-eq p0, v0, :cond_2
 
-    goto :goto_1
+    return-object p1
 
     .line 20
     :cond_2
-    iget-object p1, p2, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->end:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
+    iget-object p0, p2, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->end:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
 
-    goto :goto_1
+    return-object p0
 
     .line 21
     :cond_3
-    iget-object p1, p2, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->start:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
+    iget-object p0, p2, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->start:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
 
-    :goto_1
-    return-object p1
+    return-object p0
 .end method
 
 .method public getWrapDimension()J
@@ -654,7 +651,9 @@
 
     if-lt v3, p0, :cond_4
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_4
     return v1
@@ -751,7 +750,7 @@
 
     if-nez v3, :cond_2
 
-    return-void
+    goto :goto_1
 
     :cond_2
     iget v2, v2, Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;->value:I
@@ -882,10 +881,9 @@
 
     int-to-long p0, p1
 
-    :goto_0
     add-long/2addr v0, p0
 
-    goto :goto_1
+    return-wide v0
 
     :cond_0
     if-nez p1, :cond_1
@@ -896,7 +894,9 @@
 
     int-to-long p0, p0
 
-    goto :goto_0
+    add-long/2addr v0, p0
+
+    return-wide v0
 
     :cond_1
     iget-object p0, p0, Landroidx/constraintlayout/core/widgets/analyzer/WidgetRun;->end:Landroidx/constraintlayout/core/widgets/analyzer/DependencyNode;
@@ -907,7 +907,6 @@
 
     sub-long/2addr v0, p0
 
-    :goto_1
     return-wide v0
 
     :cond_2

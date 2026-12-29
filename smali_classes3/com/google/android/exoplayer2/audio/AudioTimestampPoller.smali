@@ -68,7 +68,7 @@
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->reset()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
@@ -79,7 +79,6 @@
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->updateState(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -112,7 +111,7 @@
 
     iput-wide v0, p0, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->sampleIntervalUs:J
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalStateException;
@@ -126,12 +125,12 @@
 
     iput-wide v0, p0, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->sampleIntervalUs:J
 
-    goto :goto_0
+    return-void
 
     :cond_2
     iput-wide v0, p0, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->sampleIntervalUs:J
 
-    goto :goto_0
+    return-void
 
     :cond_3
     const-wide/16 v2, 0x0
@@ -154,7 +153,6 @@
 
     iput-wide v0, p0, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->sampleIntervalUs:J
 
-    :goto_0
     return-void
 .end method
 
@@ -189,12 +187,11 @@
 
     move-result-wide v0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     const-wide/16 v0, -0x1
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -212,12 +209,11 @@
 
     move-result-wide v0
 
-    goto :goto_0
+    return-wide v0
 
     :cond_0
     const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
 
-    :goto_0
     return-wide v0
 .end method
 
@@ -232,12 +228,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -257,7 +252,9 @@
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
     :goto_0
@@ -274,7 +271,7 @@
 
     const/4 v1, 0x0
 
-    if-eqz v0, :cond_9
+    if-eqz v0, :cond_a
 
     iget-wide v2, p0, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->lastTimestampSampleTimeUs:J
 
@@ -286,7 +283,7 @@
 
     if-gez v2, :cond_0
 
-    goto/16 :goto_1
+    goto :goto_1
 
     :cond_0
     iput-wide p1, p0, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->lastTimestampSampleTimeUs:J
@@ -325,18 +322,18 @@
     throw p0
 
     :cond_2
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_9
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->reset()V
 
-    goto :goto_0
+    return v0
 
     :cond_3
-    if-nez v0, :cond_8
+    if-nez v0, :cond_9
 
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->reset()V
 
-    goto :goto_0
+    return v0
 
     :cond_4
     if-eqz v0, :cond_5
@@ -351,19 +348,19 @@
 
     cmp-long p2, v1, v3
 
-    if-lez p2, :cond_8
+    if-lez p2, :cond_9
 
     invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->updateState(I)V
 
-    goto :goto_0
+    return v0
 
     :cond_5
     invoke-virtual {p0}, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->reset()V
 
-    goto :goto_0
+    return v0
 
     :cond_6
-    if-eqz v0, :cond_7
+    if-eqz v0, :cond_8
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->audioTimestamp:Lcom/google/android/exoplayer2/audio/AudioTimestampPoller$AudioTimestampV19;
 
@@ -375,7 +372,7 @@
 
     cmp-long p1, p1, v2
 
-    if-ltz p1, :cond_9
+    if-ltz p1, :cond_7
 
     iget-object p1, p0, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->audioTimestamp:Lcom/google/android/exoplayer2/audio/AudioTimestampPoller$AudioTimestampV19;
 
@@ -387,9 +384,12 @@
 
     invoke-direct {p0, v4}, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->updateState(I)V
 
-    goto :goto_0
+    return v0
 
     :cond_7
+    return v1
+
+    :cond_8
     iget-wide v1, p0, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->initializeSystemTimeUs:J
 
     sub-long/2addr p1, v1
@@ -398,15 +398,15 @@
 
     cmp-long p1, p1, v1
 
-    if-lez p1, :cond_8
+    if-lez p1, :cond_9
 
     invoke-direct {p0, v3}, Lcom/google/android/exoplayer2/audio/AudioTimestampPoller;->updateState(I)V
 
-    :cond_8
-    :goto_0
-    move v1, v0
-
     :cond_9
+    :goto_0
+    return v0
+
+    :cond_a
     :goto_1
     return v1
 .end method

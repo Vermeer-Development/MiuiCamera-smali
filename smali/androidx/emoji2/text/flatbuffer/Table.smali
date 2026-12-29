@@ -347,12 +347,11 @@
 
     move-result p0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -398,7 +397,7 @@
 
     iput p1, p0, Landroidx/emoji2/text/flatbuffer/Table;->vtable_size:I
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p1, 0x0
@@ -412,7 +411,6 @@
     .line 7
     iput p1, p0, Landroidx/emoji2/text/flatbuffer/Table;->vtable_size:I
 
-    :goto_0
     return-void
 .end method
 

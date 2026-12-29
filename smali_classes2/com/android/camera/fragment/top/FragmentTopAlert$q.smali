@@ -36,13 +36,13 @@
 
     iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopAlert$q;->b:Lcom/android/camera/fragment/top/FragmentTopAlert;
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Gj(Lcom/android/camera/fragment/top/FragmentTopAlert;)V
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Hj(Lcom/android/camera/fragment/top/FragmentTopAlert;)V
 
-    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Tj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/customization/BGTintTextView;
+    invoke-static {p0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Uj(Lcom/android/camera/fragment/top/FragmentTopAlert;)Lcom/android/camera/customization/BGTintTextView;
 
     move-result-object v0
 
-    invoke-static {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Xj(Lcom/android/camera/fragment/top/FragmentTopAlert;Lcom/android/camera/customization/BGTintTextView;)V
+    invoke-static {p0, v0}, Lcom/android/camera/fragment/top/FragmentTopAlert;->Yj(Lcom/android/camera/fragment/top/FragmentTopAlert;Lcom/android/camera/customization/BGTintTextView;)V
 
     return-void
 .end method

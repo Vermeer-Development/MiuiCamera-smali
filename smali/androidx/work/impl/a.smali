@@ -34,13 +34,13 @@
 .method public final run()V
     .locals 2
 
-    iget-boolean v0, p0, Landroidx/work/impl/a;->c:Z
+    iget-object v0, p0, Landroidx/work/impl/a;->a:Landroidx/work/impl/Processor;
 
-    iget-object v1, p0, Landroidx/work/impl/a;->a:Landroidx/work/impl/Processor;
+    iget-object v1, p0, Landroidx/work/impl/a;->b:Landroidx/work/impl/model/WorkGenerationalId;
 
-    iget-object p0, p0, Landroidx/work/impl/a;->b:Landroidx/work/impl/model/WorkGenerationalId;
+    iget-boolean p0, p0, Landroidx/work/impl/a;->c:Z
 
-    invoke-static {v1, p0, v0}, Landroidx/work/impl/Processor;->b(Landroidx/work/impl/Processor;Landroidx/work/impl/model/WorkGenerationalId;Z)V
+    invoke-static {v0, v1, p0}, Landroidx/work/impl/Processor;->b(Landroidx/work/impl/Processor;Landroidx/work/impl/model/WorkGenerationalId;Z)V
 
     return-void
 .end method

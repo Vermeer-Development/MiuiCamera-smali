@@ -1,202 +1,151 @@
-.class public final LTe/c;
-.super LA5/a;
+.class public final enum LTe/c;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
 
-# instance fields
-.field public c:Ljava/lang/String;
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "LTe/c;",
+        ">;"
+    }
+.end annotation
 
-.field public d:Z
 
-.field public e:I
+# static fields
+.field public static final enum a:LTe/c;
 
-.field public f:I
+.field public static final enum b:LTe/c;
 
-.field public g:Z
+.field public static final enum c:LTe/c;
 
-.field public h:Z
+.field public static final enum d:LTe/c;
 
-.field public i:Z
+.field public static final enum e:LTe/c;
 
-.field public j:[F
+.field public static final enum f:LTe/c;
 
-.field public k:Z
+.field public static final enum g:LTe/c;
 
-.field public l:Z
-
-.field public m:Z
-
-.field public n:Z
-
-.field public o:Z
-
-.field public p:I
+.field public static final synthetic h:[LTe/c;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method static constructor <clinit>()V
+    .locals 9
 
-    const/4 v0, 0x3
+    new-instance v0, LTe/c;
 
-    const/4 v1, 0x0
+    const-string v1, "READ_PIXELS_TYPE_DEFAULT"
 
-    .line 1
-    invoke-direct {p0, v0, v1}, LA5/a;-><init>(IZ)V
+    const/4 v2, 0x0
 
-    .line 2
-    invoke-virtual {p0}, LTe/c;->g()V
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    return-void
-.end method
+    sput-object v0, LTe/c;->a:LTe/c;
 
-.method public constructor <init>(LRe/d;)V
-    .locals 2
+    new-instance v1, LTe/c;
 
-    const/4 v0, 0x3
+    const-string v2, "READ_PIXELS_TYPE_FILM"
 
-    const/4 v1, 0x0
+    const/4 v3, 0x1
 
-    .line 3
-    invoke-direct {p0, v0, v1}, LA5/a;-><init>(IZ)V
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    .line 4
-    iput-object p1, p0, LA5/a;->b:Ljava/lang/Object;
+    sput-object v1, LTe/c;->b:LTe/c;
 
-    .line 5
-    invoke-virtual {p0}, LTe/c;->g()V
+    new-instance v2, LTe/c;
 
-    return-void
-.end method
+    const-string v3, "READ_PIXELS_TYPE_AF_SALIENCY"
 
+    const/4 v4, 0x2
 
-# virtual methods
-.method public final g()V
-    .locals 3
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    const/4 v0, 0x0
+    sput-object v2, LTe/c;->c:LTe/c;
 
-    iput-object v0, p0, LTe/c;->c:Ljava/lang/String;
+    new-instance v3, LTe/c;
 
-    const/4 v1, 0x0
+    const-string v4, "READ_PIXELS_TYPE_AF_SALIENCY_SEPARATION"
 
-    iput-boolean v1, p0, LTe/c;->d:Z
+    const/4 v5, 0x3
 
-    iput v1, p0, LTe/c;->e:I
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    const/16 v2, 0x64
+    sput-object v3, LTe/c;->d:LTe/c;
 
-    iput v2, p0, LTe/c;->f:I
+    new-instance v4, LTe/c;
 
-    iput-boolean v1, p0, LTe/c;->g:Z
+    const-string v5, "READ_PIXELS_TYPE_FULL"
 
-    iput-boolean v1, p0, LTe/c;->i:Z
+    const/4 v6, 0x4
 
-    iput-object v0, p0, LTe/c;->j:[F
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    iput-boolean v1, p0, LTe/c;->k:Z
+    sput-object v4, LTe/c;->e:LTe/c;
 
-    iput-boolean v1, p0, LTe/c;->l:Z
+    new-instance v5, LTe/c;
 
-    iput v1, p0, LTe/c;->p:I
+    const-string v6, "READ_PIXES_TYPE_NO_EFFECT"
 
-    iput-boolean v1, p0, LTe/c;->m:Z
+    const/4 v7, 0x5
 
-    iput-boolean v1, p0, LTe/c;->n:Z
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    iput-boolean v1, p0, LTe/c;->o:Z
+    sput-object v5, LTe/c;->f:LTe/c;
 
-    return-void
-.end method
+    new-instance v6, LTe/c;
 
-.method public final toString()Ljava/lang/String;
-    .locals 12
-    .annotation build Landroidx/annotation/NonNull;
-    .end annotation
+    const-string v7, "READ_PIXES_TYPE_SHARE"
 
-    sget-object v0, Ljava/util/Locale;->ENGLISH:Ljava/util/Locale;
+    const/4 v8, 0x6
 
-    iget-object v0, p0, LTe/c;->c:Ljava/lang/String;
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    iget v1, p0, LTe/c;->e:I
+    sput-object v6, LTe/c;->g:LTe/c;
 
-    iget v2, p0, LTe/c;->f:I
-
-    iget-boolean v3, p0, LTe/c;->d:Z
-
-    iget-boolean v4, p0, LTe/c;->g:Z
-
-    iget-boolean v5, p0, LTe/c;->i:Z
-
-    iget-boolean v6, p0, LTe/c;->k:Z
-
-    iget-boolean v7, p0, LTe/c;->m:Z
-
-    iget-boolean v8, p0, LTe/c;->n:Z
-
-    iget-boolean p0, p0, LTe/c;->o:Z
-
-    const-string v9, "[FilterRendererAttribute] mLookupTableName:("
-
-    const-string v10, "), mLookupTableSize:("
-
-    const-string v11, ")mEffectDegree:("
-
-    invoke-static {v9, v0, v10, v1, v11}, LA/N;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+    filled-new-array/range {v0 .. v6}, [LTe/c;
 
     move-result-object v0
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    sput-object v0, LTe/c;->h:[LTe/c;
 
-    const-string v1, "), mNeedDark:("
+    return-void
+.end method
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+.method public constructor <init>()V
+    .locals 0
 
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    const/4 p0, 0x0
 
-    const-string v1, "), mNeedNoise:("
+    throw p0
+.end method
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+.method public static valueOf(Ljava/lang/String;)LTe/c;
+    .locals 1
 
-    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    const-class v0, LTe/c;
 
-    const-string v1, "),mNeedSharpen:("
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string v1, "),mSupportCloud:("
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, v6}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string v1, "),mNeedBlackSoft:("
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, v7}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string v1, "),mNeedWhiteSoft:("
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, v8}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string v1, "),mNeedSoftFocus:("
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    const-string p0, ")"
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     move-result-object p0
 
+    check-cast p0, LTe/c;
+
     return-object p0
+.end method
+
+.method public static values()[LTe/c;
+    .locals 1
+
+    sget-object v0, LTe/c;->h:[LTe/c;
+
+    invoke-virtual {v0}, [LTe/c;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [LTe/c;
+
+    return-object v0
 .end method

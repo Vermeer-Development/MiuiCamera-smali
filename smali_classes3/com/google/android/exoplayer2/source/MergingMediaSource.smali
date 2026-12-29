@@ -483,25 +483,25 @@
 
     if-eqz p2, :cond_1
 
-    new-instance p2, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;
+    new-instance v4, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;
 
-    iget-object p3, p0, Lcom/google/android/exoplayer2/source/MergingMediaSource;->clippedDurationsUs:Ljava/util/Map;
+    iget-object p2, p0, Lcom/google/android/exoplayer2/source/MergingMediaSource;->clippedDurationsUs:Ljava/util/Map;
 
-    iget-object p4, p1, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
+    iget-object p3, p1, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
-    invoke-interface {p3, p4}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p3}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object p3
+    move-result-object p2
 
-    check-cast p3, Ljava/lang/Long;
+    check-cast p2, Ljava/lang/Long;
 
-    invoke-static {p3}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p2}, Lcom/google/android/exoplayer2/util/Assertions;->checkNotNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object p3
+    move-result-object p2
 
-    check-cast p3, Ljava/lang/Long;
+    check-cast p2, Ljava/lang/Long;
 
-    invoke-virtual {p3}, Ljava/lang/Long;->longValue()J
+    invoke-virtual {p2}, Ljava/lang/Long;->longValue()J
 
     move-result-wide v9
 
@@ -509,17 +509,15 @@
 
     const-wide/16 v7, 0x0
 
-    move-object v4, p2
-
     invoke-direct/range {v4 .. v10}, Lcom/google/android/exoplayer2/source/ClippingMediaPeriod;-><init>(Lcom/google/android/exoplayer2/source/MediaPeriod;ZJJ)V
 
     iget-object p0, p0, Lcom/google/android/exoplayer2/source/MergingMediaSource;->clippedMediaPeriods:Lcom/google/common/collect/Multimap;
 
     iget-object p1, p1, Lcom/google/android/exoplayer2/source/MediaPeriodId;->periodUid:Ljava/lang/Object;
 
-    invoke-interface {p0, p1, p2}, Lcom/google/common/collect/Multimap;->put(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-interface {p0, p1, v4}, Lcom/google/common/collect/Multimap;->put(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-object v5, p2
+    return-object v4
 
     :cond_1
     return-object v5
@@ -542,12 +540,11 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object p0, Lcom/google/android/exoplayer2/source/MergingMediaSource;->EMPTY_MEDIA_ITEM:Lcom/google/android/exoplayer2/MediaItem;
 
-    :goto_0
     return-object p0
 .end method
 
@@ -563,13 +560,12 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-object p2
 
     :cond_0
-    const/4 p2, 0x0
+    const/4 p0, 0x0
 
-    :goto_0
-    return-object p2
+    return-object p0
 .end method
 
 .method public bridge synthetic getMediaPeriodIdForChildMediaPeriodId(Ljava/lang/Object;Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;)Lcom/google/android/exoplayer2/source/MediaSource$MediaPeriodId;
@@ -615,7 +611,7 @@
 
     if-eqz v0, :cond_0
 
-    return-void
+    goto :goto_1
 
     .line 3
     :cond_0
@@ -751,6 +747,7 @@
     invoke-virtual {p0, p1}, Lcom/google/android/exoplayer2/source/BaseMediaSource;->refreshSourceInfo(Lcom/google/android/exoplayer2/Timeline;)V
 
     :cond_6
+    :goto_1
     return-void
 .end method
 

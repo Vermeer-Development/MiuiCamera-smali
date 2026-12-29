@@ -19,12 +19,12 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;ILcom/xiaomi/continuity/channel/ChannelInnerListener;)V
+.method public constructor <init>(Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;Lcom/xiaomi/continuity/channel/ChannelInnerListener;)V
     .locals 0
 
     iput-object p1, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$b;->c:Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;
 
-    invoke-direct {p0, p3}, Lcom/xiaomi/continuity/channel/a;-><init>(Lcom/xiaomi/continuity/channel/ChannelInnerListener;)V
+    invoke-direct {p0, p2}, Lcom/xiaomi/continuity/channel/a;-><init>(Lcom/xiaomi/continuity/channel/ChannelInnerListener;)V
 
     return-void
 .end method
@@ -38,7 +38,7 @@
 
     iget-object v0, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$b;->c:Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;
 
-    invoke-virtual {v0, p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lwc/b;)V
+    invoke-virtual {v0, p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lyc/b;)V
 
     return-void
 .end method
@@ -50,7 +50,7 @@
 
     iget-object p1, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$b;->c:Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;
 
-    invoke-virtual {p1, p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lwc/b;)V
+    invoke-virtual {p1, p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lyc/b;)V
 
     return-void
 .end method
@@ -62,7 +62,7 @@
 
     iget-object p1, p0, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager$b;->c:Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;
 
-    invoke-virtual {p1, p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lwc/b;)V
+    invoke-virtual {p1, p0}, Lcom/xiaomi/continuity/channel/ContinuityConnectionManager;->removeServiceListener(Lyc/b;)V
 
     return-void
 .end method

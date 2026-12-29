@@ -49,9 +49,6 @@
             "TE;>;"
         }
     .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
-    .end annotation
 .end field
 
 .field transient entrySet:Ljava/util/Set;
@@ -61,9 +58,6 @@
             "Lcom/google/common/collect/Multiset$Entry<",
             "TE;>;>;"
         }
-    .end annotation
-
-    .annotation runtime Ljavax/annotation/CheckForNull;
     .end annotation
 .end field
 
@@ -296,10 +290,6 @@
 
 .method public remove(Ljava/lang/Object;I)I
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 2
     new-instance p0, Ljava/lang/UnsupportedOperationException;
@@ -311,10 +301,6 @@
 
 .method public remove(Ljava/lang/Object;)Z
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     .line 1
     new-instance p0, Ljava/lang/UnsupportedOperationException;

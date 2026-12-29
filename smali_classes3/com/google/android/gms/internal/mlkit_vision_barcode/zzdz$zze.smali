@@ -119,10 +119,6 @@
 
 .method public final zzc(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;)V
     .locals 0
-    .param p2    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zze;->zzb:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
@@ -143,10 +139,6 @@
 
 .method public final zze(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;)Z
     .locals 0
-    .param p2    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzd;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zze;->zzd:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
@@ -159,10 +151,6 @@
 
 .method public final zzf(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;Ljava/lang/Object;Ljava/lang/Object;)Z
     .locals 0
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zze;->zze:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
@@ -175,14 +163,6 @@
 
 .method public final zzg(Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;)Z
     .locals 0
-    .param p2    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p3    # Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zzj;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     iget-object p0, p0, Lcom/google/android/gms/internal/mlkit_vision_barcode/zzdz$zze;->zzc:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 

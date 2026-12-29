@@ -60,7 +60,7 @@
 
     invoke-virtual {p2}, Landroid/widget/ImageView;->clearColorFilter()V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const p0, 0x7f08048b
@@ -71,29 +71,28 @@
 
     invoke-virtual {p2, p0}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
 
-    sget-object p0, LY/a;->f:LY/a;
+    sget-object p0, La0/a;->f:La0/a;
 
-    invoke-virtual {p0}, LY/a;->h()Z
+    invoke-virtual {p0}, La0/a;->h()Z
 
     move-result p0
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
     const v0, 0x7f060ab5
 
-    invoke-virtual {p1, v0, p0}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v0, p0}, La0/d;->a(IZ)I
 
     move-result p0
 
     const/4 p1, 0x1
 
-    invoke-static {p0, p1}, LY/a;->c(IZ)Landroid/graphics/ColorFilter;
+    invoke-static {p0, p1}, La0/a;->c(IZ)Landroid/graphics/ColorFilter;
 
     move-result-object p0
 
     invoke-virtual {p2, p0}, Landroid/widget/ImageView;->setColorFilter(Landroid/graphics/ColorFilter;)V
 
-    :goto_0
     return-void
 .end method
 

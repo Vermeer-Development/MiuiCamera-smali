@@ -83,21 +83,20 @@
 
     if-eqz p0, :cond_2
 
-    invoke-static {v0}, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->b(Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;)Lhj/a;
+    invoke-static {v0}, Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;->b(Lmiuix/miuixbasewidget/widget/FilterSortView$TabView;)Llj/a;
 
     move-result-object p0
 
     const/16 p1, 0xcc
 
-    invoke-virtual {p0, p1}, Lhj/a;->a(I)V
+    invoke-virtual {p0, p1}, Llj/a;->a(I)V
 
-    goto :goto_1
+    return-void
 
     :cond_2
     sget p0, Lmiuix/view/g;->k:I
 
     invoke-static {p1, p0}, Lmiuix/view/HapticCompat;->performHapticFeedback(Landroid/view/View;I)Z
 
-    :goto_1
     return-void
 .end method

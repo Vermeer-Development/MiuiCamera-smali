@@ -99,27 +99,27 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {}, LV3/m1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/m1;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Lcom/android/camera/features/mode/cinematic/d;
+    new-instance v0, Lcom/android/camera/features/mode/cinematic/e;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/d;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/android/camera/features/mode/cinematic/e;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
-    invoke-static {}, LV3/u;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/u;->impl()Ljava/util/Optional;
 
     move-result-object p0
 
-    new-instance v0, Ldd/d;
+    new-instance v0, Le2/h;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x4
 
-    invoke-direct {v0, v1}, Ldd/d;-><init>(I)V
+    invoke-direct {v0, v1}, Le2/h;-><init>(I)V
 
     invoke-virtual {p0, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 

@@ -123,7 +123,7 @@
 .end method
 
 .method public static extractAttributes(Ljava/util/HashMap;Landroid/view/View;)Ljava/util/HashMap;
-    .locals 7
+    .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -238,9 +238,13 @@
 
     const/4 v6, 0x0
 
-    invoke-virtual {v1, v5, v6}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    new-array v7, v6, [Ljava/lang/Class;
+
+    invoke-virtual {v1, v5, v7}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     move-result-object v5
+
+    new-array v6, v6, [Ljava/lang/Object;
 
     invoke-virtual {v5, p1, v6}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -586,7 +590,7 @@
 .end method
 
 .method public static setAttributes(Landroid/view/View;Ljava/util/HashMap;)V
-    .locals 10
+    .locals 11
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -641,7 +645,7 @@
 
     const-string/jumbo v7, "set"
 
-    invoke-static {v7, v5}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v7, v5}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -661,15 +665,22 @@
     move-result v9
 
     aget v8, v8, v9
+    :try_end_0
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
+
+    sget-object v9, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
+
+    sget-object v10, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
     packed-switch v8, :pswitch_data_0
 
     goto :goto_0
 
     :pswitch_0
-    sget-object v8, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
-
-    filled-new-array {v8}, [Ljava/lang/Class;
+    :try_start_1
+    filled-new-array {v9}, [Ljava/lang/Class;
 
     move-result-object v8
 
@@ -707,9 +718,7 @@
     goto/16 :goto_4
 
     :pswitch_1
-    sget-object v8, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
-
-    filled-new-array {v8}, [Ljava/lang/Class;
+    filled-new-array {v9}, [Ljava/lang/Class;
 
     move-result-object v8
 
@@ -732,9 +741,7 @@
     goto :goto_0
 
     :pswitch_2
-    sget-object v8, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    filled-new-array {v8}, [Ljava/lang/Class;
+    filled-new-array {v10}, [Ljava/lang/Class;
 
     move-result-object v8
 
@@ -784,9 +791,7 @@
     goto/16 :goto_0
 
     :pswitch_4
-    sget-object v8, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    filled-new-array {v8}, [Ljava/lang/Class;
+    filled-new-array {v10}, [Ljava/lang/Class;
 
     move-result-object v8
 
@@ -855,9 +860,7 @@
     goto/16 :goto_0
 
     :pswitch_7
-    sget-object v8, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    filled-new-array {v8}, [Ljava/lang/Class;
+    filled-new-array {v10}, [Ljava/lang/Class;
 
     move-result-object v8
 
@@ -876,15 +879,15 @@
     move-result-object v6
 
     invoke-virtual {v8, p0, v6}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-    :try_end_0
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
+    :try_end_1
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_1 .. :try_end_1} :catch_2
+    .catch Ljava/lang/IllegalAccessException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_1 .. :try_end_1} :catch_0
 
     goto/16 :goto_0
 
     :goto_2
-    invoke-static {v1, v5, v0}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v5, v0}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -905,7 +908,7 @@
     goto/16 :goto_0
 
     :goto_3
-    invoke-static {v1, v5, v0}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v5, v0}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 
@@ -997,7 +1000,7 @@
 
 # virtual methods
 .method public applyCustom(Landroid/view/View;)V
-    .locals 8
+    .locals 9
 
     const-string v0, "\" not found on "
 
@@ -1017,7 +1020,7 @@
 
     const-string/jumbo v5, "set"
 
-    invoke-static {v5, v4}, LVa/a;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5, v4}, LC/H;->j(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -1037,15 +1040,22 @@
     move-result v7
 
     aget v6, v6, v7
+    :try_end_0
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
+
+    sget-object v7, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    sget-object v8, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
 
     packed-switch v6, :pswitch_data_0
 
     goto/16 :goto_4
 
     :pswitch_0
-    sget-object v6, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
-
-    filled-new-array {v6}, [Ljava/lang/Class;
+    :try_start_1
+    filled-new-array {v8}, [Ljava/lang/Class;
 
     move-result-object v6
 
@@ -1065,7 +1075,7 @@
 
     invoke-virtual {v6, p1, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto/16 :goto_4
+    return-void
 
     :catch_0
     move-exception p0
@@ -1083,9 +1093,7 @@
     goto/16 :goto_3
 
     :pswitch_1
-    sget-object v6, Ljava/lang/Float;->TYPE:Ljava/lang/Class;
-
-    filled-new-array {v6}, [Ljava/lang/Class;
+    filled-new-array {v8}, [Ljava/lang/Class;
 
     move-result-object v6
 
@@ -1105,7 +1113,7 @@
 
     invoke-virtual {v6, p1, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto/16 :goto_4
+    return-void
 
     :pswitch_2
     const-class v6, Landroid/graphics/drawable/Drawable;
@@ -1132,12 +1140,10 @@
 
     invoke-virtual {v6, p1, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto/16 :goto_4
+    return-void
 
     :pswitch_3
-    sget-object v6, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    filled-new-array {v6}, [Ljava/lang/Class;
+    filled-new-array {v7}, [Ljava/lang/Class;
 
     move-result-object v6
 
@@ -1157,7 +1163,7 @@
 
     invoke-virtual {v6, p1, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto/16 :goto_4
+    return-void
 
     :pswitch_4
     const-class v6, Ljava/lang/CharSequence;
@@ -1178,7 +1184,7 @@
 
     invoke-virtual {v6, p1, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto/16 :goto_4
+    return-void
 
     :pswitch_5
     sget-object v6, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
@@ -1203,12 +1209,10 @@
 
     invoke-virtual {v6, p1, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
-    goto/16 :goto_4
+    return-void
 
     :pswitch_6
-    sget-object v6, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
-    filled-new-array {v6}, [Ljava/lang/Class;
+    filled-new-array {v7}, [Ljava/lang/Class;
 
     move-result-object v6
 
@@ -1227,15 +1231,15 @@
     move-result-object p0
 
     invoke-virtual {v6, p1, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-    :try_end_0
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
+    :try_end_1
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_1 .. :try_end_1} :catch_2
+    .catch Ljava/lang/IllegalAccessException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_1 .. :try_end_1} :catch_0
 
-    goto :goto_4
+    return-void
 
     :goto_1
-    invoke-static {v1, v4, v0}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v4, v0}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -1256,7 +1260,7 @@
     goto :goto_4
 
     :goto_2
-    invoke-static {v1, v4, v0}, LA/Q;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, v4, v0}, LC/T1;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p1
 
@@ -1382,7 +1386,7 @@
 
     if-nez p0, :cond_1
 
-    move v0, v2
+    return v2
 
     :cond_1
     return v0
@@ -1396,7 +1400,7 @@
 
     if-nez p0, :cond_2
 
-    move v0, v2
+    return v2
 
     :cond_2
     return v0
@@ -1408,7 +1412,7 @@
 
     if-ne p0, p1, :cond_3
 
-    move v0, v2
+    return v2
 
     :cond_3
     return v0
@@ -1420,7 +1424,7 @@
 
     if-ne p0, p1, :cond_4
 
-    move v0, v2
+    return v2
 
     :cond_4
     return v0
@@ -1432,7 +1436,7 @@
 
     if-ne p0, p1, :cond_5
 
-    move v0, v2
+    return v2
 
     :cond_5
     return v0
@@ -1444,7 +1448,7 @@
 
     if-ne p0, p1, :cond_6
 
-    move v0, v2
+    return v2
 
     :cond_6
     :goto_0
@@ -1574,12 +1578,11 @@
 
     const/high16 p0, 0x3f800000    # 1.0f
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 
     nop
@@ -1613,21 +1616,21 @@
 
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_1
+    return-void
 
     :pswitch_0
     iget p0, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mFloatValue:F
 
     aput p0, p1, v1
 
-    goto :goto_1
+    return-void
 
     :pswitch_1
     iget p0, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mFloatValue:F
 
     aput p0, p1, v1
 
-    goto :goto_1
+    return-void
 
     :pswitch_2
     iget p0, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mIntegerValue:I
@@ -1636,7 +1639,7 @@
 
     aput p0, p1, v1
 
-    goto :goto_1
+    return-void
 
     :pswitch_3
     iget p0, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mColorValue:I
@@ -1713,7 +1716,7 @@
 
     aput p0, p1, v0
 
-    goto :goto_1
+    return-void
 
     :pswitch_4
     new-instance p0, Ljava/lang/RuntimeException;
@@ -1739,7 +1742,6 @@
     :goto_0
     aput p0, p1, v1
 
-    :goto_1
     return-void
 
     nop
@@ -1882,7 +1884,7 @@
 
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_0
+    return-void
 
     .line 10
     :pswitch_0
@@ -1894,7 +1896,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mFloatValue:F
 
-    goto :goto_0
+    return-void
 
     .line 11
     :pswitch_1
@@ -1906,7 +1908,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mFloatValue:F
 
-    goto :goto_0
+    return-void
 
     .line 12
     :pswitch_2
@@ -1918,7 +1920,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mColorValue:I
 
-    goto :goto_0
+    return-void
 
     .line 13
     :pswitch_3
@@ -1926,7 +1928,7 @@
 
     iput-object p1, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mStringValue:Ljava/lang/String;
 
-    goto :goto_0
+    return-void
 
     .line 14
     :pswitch_4
@@ -1938,7 +1940,7 @@
 
     iput-boolean p1, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mBooleanValue:Z
 
-    goto :goto_0
+    return-void
 
     .line 15
     :pswitch_5
@@ -1950,7 +1952,6 @@
 
     iput p1, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mIntegerValue:I
 
-    :goto_0
     return-void
 
     :pswitch_data_0
@@ -1984,7 +1985,7 @@
 
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_0
+    return-void
 
     .line 2
     :pswitch_0
@@ -1992,7 +1993,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mFloatValue:F
 
-    goto :goto_0
+    return-void
 
     .line 3
     :pswitch_1
@@ -2000,7 +2001,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mFloatValue:F
 
-    goto :goto_0
+    return-void
 
     .line 4
     :pswitch_2
@@ -2035,7 +2036,7 @@
 
     iput p1, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mColorValue:I
 
-    goto :goto_0
+    return-void
 
     .line 6
     :pswitch_3
@@ -2064,7 +2065,7 @@
     :cond_0
     iput-boolean v1, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mBooleanValue:Z
 
-    goto :goto_0
+    return-void
 
     .line 8
     :pswitch_5
@@ -2074,7 +2075,6 @@
 
     iput p1, p0, Landroidx/constraintlayout/widget/ConstraintAttribute;->mIntegerValue:I
 
-    :goto_0
     return-void
 
     nop

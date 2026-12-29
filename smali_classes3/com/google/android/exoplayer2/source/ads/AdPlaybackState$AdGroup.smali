@@ -63,11 +63,11 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LA/l2;
+    new-instance v0, LC/g2;
 
-    const/16 v1, 0x8
+    const/16 v1, 0xe
 
-    invoke-direct {v0, v1}, LA/l2;-><init>(I)V
+    invoke-direct {v0, v1}, LC/g2;-><init>(I)V
 
     sput-object v0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->CREATOR:Lcom/google/android/exoplayer2/Bundleable$Creator;
 
@@ -286,52 +286,48 @@
 
     move-result v11
 
-    new-instance p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
+    move-object p0, v2
 
-    if-nez v2, :cond_0
+    new-instance v2, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
 
-    new-array v2, v0, [I
+    if-nez p0, :cond_0
+
+    new-array p0, v0, [I
 
     :cond_0
-    move-object v7, v2
-
     if-nez v1, :cond_1
 
     new-array v1, v0, [Landroid/net/Uri;
 
-    goto :goto_0
+    :goto_0
+    move-object v7, v1
+
+    goto :goto_1
 
     :cond_1
-    new-array v2, v0, [Landroid/net/Uri;
+    new-array v7, v0, [Landroid/net/Uri;
 
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {v1, v7}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, [Landroid/net/Uri;
 
-    :goto_0
+    goto :goto_0
+
+    :goto_1
     if-nez v6, :cond_2
 
-    new-array v0, v0, [J
-
-    move-object v8, v0
-
-    goto :goto_1
+    new-array v6, v0, [J
 
     :cond_2
     move-object v8, v6
 
-    :goto_1
-    move-object v2, p0
-
-    move-object v6, v7
-
-    move-object v7, v1
+    move-object v6, p0
 
     invoke-direct/range {v2 .. v11}, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;-><init>(JI[I[Landroid/net/Uri;[JJZ)V
 
-    return-object p0
+    return-object v2
 .end method
 
 .method private static keyForField(I)Ljava/lang/String;
@@ -364,7 +360,7 @@
     :cond_0
     const/4 v1, 0x0
 
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -374,7 +370,7 @@
 
     if-eq v3, v2, :cond_1
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_1
     check-cast p1, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
@@ -437,16 +433,10 @@
 
     if-ne p0, p1, :cond_2
 
-    goto :goto_0
-
-    :cond_2
-    move v0, v1
-
-    :goto_0
     return v0
 
-    :cond_3
-    :goto_1
+    :cond_2
+    :goto_0
     return v1
 .end method
 
@@ -641,13 +631,12 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method
 
@@ -766,7 +755,7 @@
 
     check-cast v6, [Landroid/net/Uri;
 
-    new-instance v0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
+    new-instance v1, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
 
     iget-wide v2, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->timeUs:J
 
@@ -774,13 +763,11 @@
 
     iget-boolean v10, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->isServerSideInserted:Z
 
-    move-object v1, v0
-
     move v4, p1
 
     invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;-><init>(JI[I[Landroid/net/Uri;[JJZ)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public withAdDurationsUs([J)Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
@@ -830,7 +817,7 @@
     goto :goto_0
 
     :goto_1
-    new-instance p1, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
+    new-instance v0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
 
     iget-wide v1, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->timeUs:J
 
@@ -844,11 +831,9 @@
 
     iget-boolean v9, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->isServerSideInserted:Z
 
-    move-object v0, p1
-
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;-><init>(JI[I[Landroid/net/Uri;[JJZ)V
 
-    return-object p1
+    return-object v0
 .end method
 
 .method public withAdState(II)Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
@@ -965,7 +950,7 @@
     :goto_5
     aput v1, v11, v2
 
-    new-instance v1, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
+    new-instance v7, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
 
     iget-wide v8, v0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->timeUs:J
 
@@ -975,13 +960,11 @@
 
     iget-boolean v0, v0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->isServerSideInserted:Z
 
-    move-object v7, v1
-
     move/from16 v16, v0
 
     invoke-direct/range {v7 .. v16}, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;-><init>(JI[I[Landroid/net/Uri;[JJZ)V
 
-    return-object v1
+    return-object v7
 .end method
 
 .method public withAdUri(Landroid/net/Uri;I)Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
@@ -1043,7 +1026,7 @@
 
     aput p1, v6, p2
 
-    new-instance p1, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
+    new-instance v2, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
 
     iget-wide v3, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->timeUs:J
 
@@ -1053,11 +1036,9 @@
 
     iget-boolean v11, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->isServerSideInserted:Z
 
-    move-object v2, p1
-
     invoke-direct/range {v2 .. v11}, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;-><init>(JI[I[Landroid/net/Uri;[JJZ)V
 
-    return-object p1
+    return-object v2
 .end method
 
 .method public withAllAdsReset()Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
@@ -1126,7 +1107,7 @@
     goto :goto_0
 
     :cond_4
-    new-instance v0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
+    new-instance v1, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
 
     iget-wide v2, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->timeUs:J
 
@@ -1138,11 +1119,9 @@
 
     iget-boolean v10, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->isServerSideInserted:Z
 
-    move-object v1, v0
-
     invoke-direct/range {v1 .. v10}, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;-><init>(JI[I[Landroid/net/Uri;[JJZ)V
 
-    return-object v0
+    return-object v1
 .end method
 
 .method public withAllAdsSkipped()Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
@@ -1158,7 +1137,7 @@
 
     if-ne v0, v1, :cond_0
 
-    new-instance v0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
+    new-instance v3, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
 
     iget-wide v4, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->timeUs:J
 
@@ -1174,11 +1153,9 @@
 
     const/4 v6, 0x0
 
-    move-object v3, v0
-
     invoke-direct/range {v3 .. v12}, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;-><init>(JI[I[Landroid/net/Uri;[JJZ)V
 
-    return-object v0
+    return-object v3
 
     :cond_0
     iget-object v0, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->states:[I
@@ -1211,7 +1188,7 @@
     goto :goto_0
 
     :cond_3
-    new-instance v0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
+    new-instance v3, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
 
     iget-wide v4, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->timeUs:J
 
@@ -1223,19 +1200,17 @@
 
     iget-boolean v12, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->isServerSideInserted:Z
 
-    move-object v3, v0
-
     invoke-direct/range {v3 .. v12}, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;-><init>(JI[I[Landroid/net/Uri;[JJZ)V
 
-    return-object v0
+    return-object v3
 .end method
 
 .method public withContentResumeOffsetUs(J)Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
-    .locals 11
+    .locals 10
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
 
-    new-instance v10, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
+    new-instance v0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
 
     iget-wide v1, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->timeUs:J
 
@@ -1248,22 +1223,20 @@
     iget-object v6, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->durationsUs:[J
 
     iget-boolean v9, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->isServerSideInserted:Z
-
-    move-object v0, v10
 
     move-wide v7, p1
 
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;-><init>(JI[I[Landroid/net/Uri;[JJZ)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public withIsServerSideInserted(Z)Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
-    .locals 11
+    .locals 10
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
 
-    new-instance v10, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
+    new-instance v0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
 
     iget-wide v1, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->timeUs:J
 
@@ -1277,21 +1250,19 @@
 
     iget-wide v7, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->contentResumeOffsetUs:J
 
-    move-object v0, v10
-
     move v9, p1
 
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;-><init>(JI[I[Landroid/net/Uri;[JJZ)V
 
-    return-object v10
+    return-object v0
 .end method
 
 .method public withTimeUs(J)Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
-    .locals 11
+    .locals 10
     .annotation build Landroidx/annotation/CheckResult;
     .end annotation
 
-    new-instance v10, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
+    new-instance v0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;
 
     iget v3, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->count:I
 
@@ -1305,11 +1276,9 @@
 
     iget-boolean v9, p0, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;->isServerSideInserted:Z
 
-    move-object v0, v10
-
     move-wide v1, p1
 
     invoke-direct/range {v0 .. v9}, Lcom/google/android/exoplayer2/source/ads/AdPlaybackState$AdGroup;-><init>(JI[I[Landroid/net/Uri;[JJZ)V
 
-    return-object v10
+    return-object v0
 .end method

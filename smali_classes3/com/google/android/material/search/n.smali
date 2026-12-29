@@ -3,32 +3,32 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 
 
 # instance fields
-.field public final synthetic a:Lcom/google/android/material/search/SearchViewAnimationHelper;
+.field public final synthetic a:Landroidx/appcompat/graphics/drawable/DrawerArrowDrawable;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/google/android/material/search/SearchViewAnimationHelper;)V
+.method public synthetic constructor <init>(Landroidx/appcompat/graphics/drawable/DrawerArrowDrawable;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/google/android/material/search/n;->a:Lcom/google/android/material/search/SearchViewAnimationHelper;
+    iput-object p1, p0, Lcom/google/android/material/search/n;->a:Landroidx/appcompat/graphics/drawable/DrawerArrowDrawable;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
+.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/google/android/material/search/n;->a:Lcom/google/android/material/search/SearchViewAnimationHelper;
+    iget-object p0, p0, Lcom/google/android/material/search/n;->a:Landroidx/appcompat/graphics/drawable/DrawerArrowDrawable;
 
-    invoke-static {p0}, Lcom/google/android/material/search/SearchViewAnimationHelper;->d(Lcom/google/android/material/search/SearchViewAnimationHelper;)V
+    invoke-static {p0, p1}, Lcom/google/android/material/search/SearchViewAnimationHelper;->c(Landroidx/appcompat/graphics/drawable/DrawerArrowDrawable;Landroid/animation/ValueAnimator;)V
 
     return-void
 .end method

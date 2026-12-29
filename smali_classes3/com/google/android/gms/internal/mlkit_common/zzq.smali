@@ -131,10 +131,6 @@
 
 .method public final zza(Ljava/lang/String;Ljava/lang/Object;)Lcom/google/android/gms/internal/mlkit_common/zzq;
     .locals 2
-    .param p2    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     new-instance v0, Lcom/google/android/gms/internal/mlkit_common/zzo;
 

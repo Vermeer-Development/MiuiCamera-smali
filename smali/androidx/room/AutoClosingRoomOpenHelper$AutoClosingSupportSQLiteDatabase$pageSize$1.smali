@@ -50,7 +50,7 @@
 
     const-class v2, Landroidx/sqlite/db/SupportSQLiteDatabase;
 
-    const-string v3, "pageSize"
+    const-string/jumbo v3, "pageSize"
 
     invoke-direct {p0, v2, v3, v0, v1}, Lkotlin/jvm/internal/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 

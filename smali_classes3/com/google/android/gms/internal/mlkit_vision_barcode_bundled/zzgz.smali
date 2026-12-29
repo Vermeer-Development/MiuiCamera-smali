@@ -23,7 +23,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 10
+    .locals 11
 
     const-class v0, Ljava/lang/Class;
 
@@ -49,9 +49,9 @@
 
     invoke-static {v4}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgz;->zzv(Ljava/lang/Class;)Z
 
-    move-result v4
+    move-result v5
 
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
     if-nez v1, :cond_0
 
@@ -60,117 +60,117 @@
     :cond_0
     if-eqz v3, :cond_1
 
-    new-instance v5, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgx;
+    new-instance v6, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgx;
 
-    invoke-direct {v5, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgx;-><init>(Lsun/misc/Unsafe;)V
+    invoke-direct {v6, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgx;-><init>(Lsun/misc/Unsafe;)V
 
     goto :goto_0
 
     :cond_1
-    if-eqz v4, :cond_2
+    if-eqz v5, :cond_2
 
-    new-instance v5, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgw;
+    new-instance v6, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgw;
 
-    invoke-direct {v5, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgw;-><init>(Lsun/misc/Unsafe;)V
+    invoke-direct {v6, v1}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgw;-><init>(Lsun/misc/Unsafe;)V
 
     :cond_2
     :goto_0
-    sput-object v5, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgz;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgy;
+    sput-object v6, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgz;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgy;
 
     const-string v1, "getLong"
 
     const-class v3, Ljava/lang/reflect/Field;
 
-    const-string v4, "objectFieldOffset"
+    const-string v5, "objectFieldOffset"
 
-    const/4 v6, 0x1
+    const/4 v7, 0x1
 
-    const/4 v7, 0x0
+    const/4 v8, 0x0
 
-    const-class v8, Ljava/lang/Object;
+    const-class v9, Ljava/lang/Object;
 
-    if-nez v5, :cond_3
+    if-nez v6, :cond_3
 
     :goto_1
-    move v2, v7
+    move v6, v8
 
     goto :goto_2
 
     :cond_3
-    iget-object v5, v5, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgy;->zza:Lsun/misc/Unsafe;
+    iget-object v6, v6, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgy;->zza:Lsun/misc/Unsafe;
 
     :try_start_0
-    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v5
+    move-result-object v6
 
     filled-new-array {v3}, [Ljava/lang/Class;
 
-    move-result-object v9
+    move-result-object v10
 
-    invoke-virtual {v5, v4, v9}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v6, v5, v10}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    filled-new-array {v8, v2}, [Ljava/lang/Class;
+    filled-new-array {v9, v2}, [Ljava/lang/Class;
 
-    move-result-object v2
+    move-result-object v10
 
-    invoke-virtual {v5, v1, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v6, v1, v10}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     invoke-static {}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgz;->zzB()Ljava/lang/reflect/Field;
 
-    move-result-object v2
+    move-result-object v6
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    if-nez v2, :cond_4
+    if-nez v6, :cond_4
 
     goto :goto_1
 
     :cond_4
-    move v2, v6
+    move v6, v7
 
     goto :goto_2
 
     :catchall_0
-    move-exception v2
+    move-exception v6
 
-    invoke-static {v2}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgz;->zzh(Ljava/lang/Throwable;)V
+    invoke-static {v6}, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgz;->zzh(Ljava/lang/Throwable;)V
 
     goto :goto_1
 
     :goto_2
-    sput-boolean v2, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgz;->zzg:Z
+    sput-boolean v6, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgz;->zzg:Z
 
-    sget-object v2, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgz;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgy;
+    sget-object v6, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgz;->zzf:Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgy;
 
-    if-nez v2, :cond_5
+    if-nez v6, :cond_5
 
     :goto_3
-    move v0, v7
+    move v0, v8
 
     goto :goto_4
 
     :cond_5
-    iget-object v2, v2, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgy;->zza:Lsun/misc/Unsafe;
+    iget-object v6, v6, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgy;->zza:Lsun/misc/Unsafe;
 
     :try_start_1
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    move-result-object v2
+    move-result-object v6
 
     filled-new-array {v3}, [Ljava/lang/Class;
 
     move-result-object v3
 
-    invoke-virtual {v2, v4, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v6, v5, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     const-string v3, "arrayBaseOffset"
 
     filled-new-array {v0}, [Ljava/lang/Class;
 
-    move-result-object v4
+    move-result-object v5
 
-    invoke-virtual {v2, v3, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v6, v3, v5}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     const-string v3, "arrayIndexScale"
 
@@ -178,61 +178,57 @@
 
     move-result-object v0
 
-    invoke-virtual {v2, v3, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v6, v3, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     const-string v0, "getInt"
 
-    sget-object v3, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
+    filled-new-array {v9, v2}, [Ljava/lang/Class;
 
-    filled-new-array {v8, v3}, [Ljava/lang/Class;
+    move-result-object v3
 
-    move-result-object v4
-
-    invoke-virtual {v2, v0, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v6, v0, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     const-string v0, "putInt"
 
-    sget-object v4, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+    filled-new-array {v9, v2, v4}, [Ljava/lang/Class;
 
-    filled-new-array {v8, v3, v4}, [Ljava/lang/Class;
+    move-result-object v3
 
-    move-result-object v4
+    invoke-virtual {v6, v0, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    invoke-virtual {v2, v0, v4}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    filled-new-array {v8, v3}, [Ljava/lang/Class;
+    filled-new-array {v9, v2}, [Ljava/lang/Class;
 
     move-result-object v0
 
-    invoke-virtual {v2, v1, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v6, v1, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     const-string v0, "putLong"
 
-    filled-new-array {v8, v3, v3}, [Ljava/lang/Class;
+    filled-new-array {v9, v2, v2}, [Ljava/lang/Class;
 
     move-result-object v1
 
-    invoke-virtual {v2, v0, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v6, v0, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     const-string v0, "getObject"
 
-    filled-new-array {v8, v3}, [Ljava/lang/Class;
+    filled-new-array {v9, v2}, [Ljava/lang/Class;
 
     move-result-object v1
 
-    invoke-virtual {v2, v0, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v6, v0, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
     const-string v0, "putObject"
 
-    filled-new-array {v8, v3, v8}, [Ljava/lang/Class;
+    filled-new-array {v9, v2, v9}, [Ljava/lang/Class;
 
     move-result-object v1
 
-    invoke-virtual {v2, v0, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v6, v0, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    move v0, v6
+    move v0, v7
 
     goto :goto_4
 
@@ -318,10 +314,10 @@
     goto :goto_5
 
     :cond_7
-    move v6, v7
+    move v7, v8
 
     :goto_5
-    sput-boolean v6, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgz;->zzb:Z
+    sput-boolean v7, Lcom/google/android/gms/internal/mlkit_vision_barcode_bundled/zzgz;->zzb:Z
 
     return-void
 .end method
@@ -405,12 +401,11 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-object p0
 
     :catchall_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -606,12 +601,11 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    goto :goto_0
+    return-object v0
 
     :catchall_0
     const/4 v0, 0x0
 
-    :goto_0
     return-object v0
 .end method
 

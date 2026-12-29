@@ -63,7 +63,7 @@
 
     invoke-static {v0, p0}, Landroidx/core/view/ViewCompat;->postOnAnimation(Landroid/view/View;Ljava/lang/Runnable;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-boolean v0, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior$SettleRunnable;->dismiss:Z
@@ -81,6 +81,5 @@
     invoke-interface {v0, p0}, Lcom/google/android/material/behavior/SwipeDismissBehavior$OnDismissListener;->onDismiss(Landroid/view/View;)V
 
     :cond_1
-    :goto_0
     return-void
 .end method

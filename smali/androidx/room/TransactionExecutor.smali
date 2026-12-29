@@ -19,7 +19,7 @@
         "(Ljava/util/concurrent/Executor;)V",
         "Ljava/lang/Runnable;",
         "command",
-        "Lkf/A;",
+        "Lnf/x;",
         "execute",
         "(Ljava/lang/Runnable;)V",
         "scheduleNext",
@@ -142,11 +142,11 @@
     :try_start_0
     iget-object v1, p0, Landroidx/room/TransactionExecutor;->tasks:Ljava/util/ArrayDeque;
 
-    new-instance v2, LAb/u;
+    new-instance v2, LCb/t;
 
-    const/16 v3, 0x8
+    const/4 v3, 0x5
 
-    invoke-direct {v2, v3, p1, p0}, LAb/u;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p1, p0}, LCb/t;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v1, v2}, Ljava/util/ArrayDeque;->offer(Ljava/lang/Object;)Z
 
@@ -165,7 +165,7 @@
 
     :cond_0
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -214,7 +214,7 @@
 
     :cond_0
     :goto_0
-    sget-object p0, Lkf/A;->a:Lkf/A;
+    sget-object p0, Lnf/x;->a:Lnf/x;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

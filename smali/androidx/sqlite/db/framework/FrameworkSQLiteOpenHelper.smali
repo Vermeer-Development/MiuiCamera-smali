@@ -34,7 +34,7 @@
         "<init>",
         "(Landroid/content/Context;Ljava/lang/String;Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;ZZ)V",
         "enabled",
-        "Lkf/A;",
+        "Lnf/x;",
         "setWriteAheadLoggingEnabled",
         "(Z)V",
         "close",
@@ -43,10 +43,10 @@
         "Ljava/lang/String;",
         "Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;",
         "Z",
-        "Lkf/f;",
+        "Lnf/e;",
         "Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;",
         "lazyDelegate",
-        "Lkf/f;",
+        "Lnf/e;",
         "writeAheadLoggingEnabled",
         "getDelegate",
         "()Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;",
@@ -90,10 +90,10 @@
 
 .field private final context:Landroid/content/Context;
 
-.field private final lazyDelegate:Lkf/f;
+.field private final lazyDelegate:Lnf/e;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lkf/f<",
+            "Lnf/e<",
             "Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;",
             ">;"
         }
@@ -222,17 +222,17 @@
 
     invoke-direct {p1, p0}, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$lazyDelegate$1;-><init>(Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;)V
 
-    invoke-static {p1}, LF2/a;->B(Lzf/a;)Lkf/n;
+    invoke-static {p1}, LG2/v;->w(LCf/a;)Lnf/l;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;->lazyDelegate:Lkf/f;
+    iput-object p1, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;->lazyDelegate:Lnf/e;
 
     return-void
 .end method
 
 .method public synthetic constructor <init>(Landroid/content/Context;Ljava/lang/String;Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;ZZILkotlin/jvm/internal/DefaultConstructorMarker;)V
-    .locals 7
+    .locals 1
 
     and-int/lit8 p7, p6, 0x8
 
@@ -240,36 +240,18 @@
 
     if-eqz p7, :cond_0
 
-    move v5, v0
-
-    goto :goto_0
+    move p4, v0
 
     :cond_0
-    move v5, p4
+    and-int/lit8 p6, p6, 0x10
 
-    :goto_0
-    and-int/lit8 p4, p6, 0x10
+    if-eqz p6, :cond_1
 
-    if-eqz p4, :cond_1
-
-    move v6, v0
-
-    goto :goto_1
-
-    :cond_1
-    move v6, p5
-
-    :goto_1
-    move-object v1, p0
-
-    move-object v2, p1
-
-    move-object v3, p2
-
-    move-object v4, p3
+    move p5, v0
 
     .line 10
-    invoke-direct/range {v1 .. v6}, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;-><init>(Landroid/content/Context;Ljava/lang/String;Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;ZZ)V
+    :cond_1
+    invoke-direct/range {p0 .. p5}, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;-><init>(Landroid/content/Context;Ljava/lang/String;Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;ZZ)V
 
     return-void
 .end method
@@ -325,9 +307,9 @@
 .method private final getDelegate()Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper$OpenHelper;
     .locals 0
 
-    iget-object p0, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;->lazyDelegate:Lkf/f;
+    iget-object p0, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;->lazyDelegate:Lnf/e;
 
-    invoke-interface {p0}, Lkf/f;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lnf/e;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -339,7 +321,7 @@
 .method private static getDelegate$delegate(Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;)Ljava/lang/Object;
     .locals 0
 
-    iget-object p0, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;->lazyDelegate:Lkf/f;
+    iget-object p0, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;->lazyDelegate:Lnf/e;
 
     return-object p0
 .end method
@@ -349,9 +331,9 @@
 .method public close()V
     .locals 1
 
-    iget-object v0, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;->lazyDelegate:Lkf/f;
+    iget-object v0, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;->lazyDelegate:Lnf/e;
 
-    invoke-interface {v0}, Lkf/f;->isInitialized()Z
+    invoke-interface {v0}, Lnf/e;->isInitialized()Z
 
     move-result v0
 
@@ -413,9 +395,9 @@
         api = 0x10
     .end annotation
 
-    iget-object v0, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;->lazyDelegate:Lkf/f;
+    iget-object v0, p0, Landroidx/sqlite/db/framework/FrameworkSQLiteOpenHelper;->lazyDelegate:Lnf/e;
 
-    invoke-interface {v0}, Lkf/f;->isInitialized()Z
+    invoke-interface {v0}, Lnf/e;->isInitialized()Z
 
     move-result v0
 

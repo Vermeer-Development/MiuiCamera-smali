@@ -142,84 +142,80 @@
 .end method
 
 .method public interpolatorFrame([B[BLjava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/MediaParamsHolder;)V
-    .locals 18
+    .locals 14
 
-    move-object/from16 v0, p0
+    move-object/from16 v0, p7
 
-    move-object/from16 v1, p7
+    iget-object v1, p0, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoMediaInterpolator;->mWorkHandlerLock:Ljava/lang/Object;
 
-    iget-object v2, v0, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoMediaInterpolator;->mWorkHandlerLock:Ljava/lang/Object;
-
-    monitor-enter v2
+    monitor-enter v1
 
     :try_start_0
-    iget-object v3, v0, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoMediaInterpolator;->mInterpolatorJNI:Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoInterpolatorJNI;
+    iget-object v2, p0, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoMediaInterpolator;->mInterpolatorJNI:Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoInterpolatorJNI;
 
-    invoke-virtual {v3}, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoInterpolatorJNI;->isAlgoHandlerNull()Z
+    invoke-virtual {v2}, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoInterpolatorJNI;->isAlgoHandlerNull()Z
 
-    move-result v3
+    move-result v2
 
-    if-eqz v3, :cond_0
+    if-eqz v2, :cond_0
 
-    const-string v3, "XiaomiAlgoMediaInterpolator"
+    const-string v2, "XiaomiAlgoMediaInterpolator"
 
-    const-string v4, " reinit "
+    const-string v3, " reinit "
 
-    const/4 v5, 0x0
+    const/4 v4, 0x0
 
-    new-array v5, v5, [Ljava/lang/Object;
+    new-array v4, v4, [Ljava/lang/Object;
 
-    invoke-static {v3, v4, v5}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-static {v2, v3, v4}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    invoke-virtual/range {p0 .. p0}, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoMediaInterpolator;->init()V
+    invoke-virtual {p0}, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoMediaInterpolator;->init()V
 
     goto :goto_0
 
     :catchall_0
     move-exception v0
 
+    move-object p0, v0
+
     goto :goto_1
 
     :cond_0
     :goto_0
-    iget-object v6, v0, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoMediaInterpolator;->mInterpolatorJNI:Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoInterpolatorJNI;
+    iget-object v2, p0, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoMediaInterpolator;->mInterpolatorJNI:Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoInterpolatorJNI;
 
-    iget-wide v7, v0, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoMediaInterpolator;->mNativeContext:J
+    iget-wide v3, p0, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoMediaInterpolator;->mNativeContext:J
 
-    iget v15, v1, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/MediaParamsHolder;->videoWidth:I
+    iget v11, v0, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/MediaParamsHolder;->videoWidth:I
 
-    iget v0, v1, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/MediaParamsHolder;->videoHeight:I
+    iget v12, v0, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/MediaParamsHolder;->videoHeight:I
 
-    iget v1, v1, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/MediaParamsHolder;->stride:I
+    iget v13, v0, Lcom/miui/extravideoxmalgo/xaiomiAlogMedia/MediaParamsHolder;->stride:I
 
-    move-object/from16 v9, p1
+    move-object v5, p1
 
-    move-object/from16 v10, p2
+    move-object/from16 v6, p2
 
-    move-object/from16 v11, p3
+    move-object/from16 v7, p3
 
-    move-object/from16 v12, p4
+    move-object/from16 v8, p4
 
-    move-object/from16 v13, p5
+    move-object/from16 v9, p5
 
-    move-object/from16 v14, p6
+    move-object/from16 v10, p6
 
-    move/from16 v16, v0
+    invoke-virtual/range {v2 .. v13}, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoInterpolatorJNI;->Process(J[B[BLjava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;III)V
 
-    move/from16 v17, v1
-
-    invoke-virtual/range {v6 .. v17}, Lcom/miui/extravideoxmalgo/xiaomiAlgoInterpolator/XiaomiAlgoInterpolatorJNI;->Process(J[B[BLjava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;III)V
-
-    monitor-exit v2
+    monitor-exit v1
 
     return-void
 
     :goto_1
-    monitor-exit v2
+    monitor-exit v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    throw v0
+    throw p0
 .end method
 
 .method public unInit()V

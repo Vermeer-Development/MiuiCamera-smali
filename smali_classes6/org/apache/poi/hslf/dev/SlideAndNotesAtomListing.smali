@@ -74,19 +74,11 @@
 
     sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    const-string v5, "Found Slide at "
 
-    const-string v6, "Found Slide at "
+    invoke-static {v5, v1, v4}, LAc/N;->k(Ljava/lang/String;ILjava/io/PrintStream;)V
 
-    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v5, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -106,6 +98,8 @@
 
     invoke-virtual {v4, v5}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
+    sget-object v4, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
     new-instance v5, Ljava/lang/StringBuilder;
 
     const-string v6, "  Slide\'s notes ID is  "
@@ -124,7 +118,9 @@
 
     invoke-virtual {v4, v3}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    invoke-virtual {v4, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    invoke-virtual {v3, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     :cond_1
     instance-of v3, v0, Lorg/apache/poi/hslf/record/Notes;
@@ -139,19 +135,11 @@
 
     sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
-    new-instance v4, Ljava/lang/StringBuilder;
+    const-string v4, "Found Notes at "
 
-    const-string v5, "Found Notes at "
+    invoke-static {v4, v1, v3}, LAc/N;->k(Ljava/lang/String;ILjava/io/PrintStream;)V
 
-    invoke-direct {v4, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-virtual {v3, v4}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    sget-object v3, Ljava/lang/System;->out:Ljava/io/PrintStream;
 
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -171,12 +159,14 @@
 
     invoke-virtual {v3, v0}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    invoke-virtual {v3, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
+    sget-object v0, Ljava/lang/System;->out:Ljava/io/PrintStream;
+
+    invoke-virtual {v0, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
     :cond_2
     add-int/lit8 v1, v1, 0x1
 
-    goto/16 :goto_0
+    goto :goto_0
 
     :cond_3
     return-void

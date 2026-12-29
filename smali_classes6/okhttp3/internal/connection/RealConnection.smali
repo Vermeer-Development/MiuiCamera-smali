@@ -28,7 +28,7 @@
         "route",
         "<init>",
         "(Lokhttp3/internal/connection/RealConnectionPool;Lokhttp3/Route;)V",
-        "Lkf/A;",
+        "Lnf/x;",
         "noNewExchanges$okhttp",
         "()V",
         "noNewExchanges",
@@ -349,7 +349,9 @@
 
     if-eqz p0, :cond_0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     return v0
@@ -473,7 +475,7 @@
     :try_end_1
     .catch Ljava/lang/NullPointerException; {:try_start_1 .. :try_end_1} :catch_0
 
-    goto :goto_2
+    return-void
 
     :catch_0
     move-exception p0
@@ -482,7 +484,7 @@
 
     move-result-object p1
 
-    const-string/jumbo p2, "throw with null exception"
+    const-string p2, "throw with null exception"
 
     invoke-static {p1, p2}, Lkotlin/jvm/internal/l;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
@@ -490,7 +492,6 @@
 
     if-nez p1, :cond_2
 
-    :goto_2
     return-void
 
     :cond_2
@@ -631,7 +632,7 @@
 
     sget-object v6, Lokhttp3/Handshake;->Companion:Lokhttp3/Handshake$Companion;
 
-    const-string/jumbo v7, "sslSocketSession"
+    const-string v7, "sslSocketSession"
 
     invoke-static {v5, v7}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -743,7 +744,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LQg/h;->v(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, LTg/h;->k(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -805,7 +806,7 @@
 
     invoke-direct {v9, v0, v6, v2}, Lokhttp3/internal/connection/RealConnection$connectTls$1;-><init>(Lokhttp3/CertificatePinner;Lokhttp3/Handshake;Lokhttp3/Address;)V
 
-    invoke-direct {v1, v5, v7, v8, v9}, Lokhttp3/Handshake;-><init>(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;Lzf/a;)V
+    invoke-direct {v1, v5, v7, v8, v9}, Lokhttp3/Handshake;-><init>(Lokhttp3/TlsVersion;Lokhttp3/CipherSuite;Ljava/util/List;LCf/a;)V
 
     iput-object v1, p0, Lokhttp3/internal/connection/RealConnection;->handshake:Lokhttp3/Handshake;
 
@@ -821,7 +822,7 @@
 
     invoke-direct {v2, p0}, Lokhttp3/internal/connection/RealConnection$connectTls$2;-><init>(Lokhttp3/internal/connection/RealConnection;)V
 
-    invoke-virtual {v0, v1, v2}, Lokhttp3/CertificatePinner;->check$okhttp(Ljava/lang/String;Lzf/a;)V
+    invoke-virtual {v0, v1, v2}, Lokhttp3/CertificatePinner;->check$okhttp(Ljava/lang/String;LCf/a;)V
 
     invoke-virtual {p1}, Lokhttp3/ConnectionSpec;->supportsTlsExtensions()Z
 
@@ -1358,13 +1359,10 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    move-object v0, p0
-
-    :goto_0
-    return-object v0
+    return-object p0
 .end method
 
 .method private final establishProtocol(Lokhttp3/internal/connection/ConnectionSpecSelector;ILokhttp3/Call;Lokhttp3/EventListener;)V
@@ -1476,7 +1474,7 @@
 
     if-eqz v0, :cond_0
 
-    goto :goto_0
+    return v1
 
     :cond_0
     invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
@@ -1536,10 +1534,11 @@
 
     if-eqz v0, :cond_1
 
-    const/4 v1, 0x1
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_2
-    :goto_0
     return v1
 .end method
 
@@ -1738,7 +1737,7 @@
 
     if-eqz p0, :cond_4
 
-    move v3, v1
+    return v1
 
     :cond_4
     return v3
@@ -1753,37 +1752,34 @@
 
     if-nez p0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-static {p0}, Lokhttp3/internal/Util;->closeQuietly(Ljava/net/Socket;)V
 
-    :goto_0
     return-void
 .end method
 
 .method public final connect(IIIIZLokhttp3/Call;Lokhttp3/EventListener;)V
-    .locals 16
+    .locals 12
 
-    move-object/from16 v7, p0
+    move-object/from16 v2, p6
 
-    move-object/from16 v8, p6
-
-    move-object/from16 v9, p7
+    move-object/from16 v1, p7
 
     const-string v0, "call"
 
-    invoke-static {v8, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "eventListener"
 
-    invoke-static {v9, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v0, v7, Lokhttp3/internal/connection/RealConnection;->protocol:Lokhttp3/Protocol;
+    iget-object v0, p0, Lokhttp3/internal/connection/RealConnection;->protocol:Lokhttp3/Protocol;
 
     if-nez v0, :cond_c
 
-    iget-object v0, v7, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
+    iget-object v0, p0, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
 
     invoke-virtual {v0}, Lokhttp3/Route;->address()Lokhttp3/Address;
 
@@ -1793,31 +1789,31 @@
 
     move-result-object v0
 
-    new-instance v10, Lokhttp3/internal/connection/ConnectionSpecSelector;
+    new-instance v7, Lokhttp3/internal/connection/ConnectionSpecSelector;
 
-    invoke-direct {v10, v0}, Lokhttp3/internal/connection/ConnectionSpecSelector;-><init>(Ljava/util/List;)V
+    invoke-direct {v7, v0}, Lokhttp3/internal/connection/ConnectionSpecSelector;-><init>(Ljava/util/List;)V
 
-    iget-object v1, v7, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
+    iget-object v3, p0, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
 
-    invoke-virtual {v1}, Lokhttp3/Route;->address()Lokhttp3/Address;
+    invoke-virtual {v3}, Lokhttp3/Route;->address()Lokhttp3/Address;
 
-    move-result-object v1
+    move-result-object v3
 
-    invoke-virtual {v1}, Lokhttp3/Address;->sslSocketFactory()Ljavax/net/ssl/SSLSocketFactory;
+    invoke-virtual {v3}, Lokhttp3/Address;->sslSocketFactory()Ljavax/net/ssl/SSLSocketFactory;
 
-    move-result-object v1
+    move-result-object v3
 
-    if-nez v1, :cond_2
+    if-nez v3, :cond_2
 
-    sget-object v1, Lokhttp3/ConnectionSpec;->CLEARTEXT:Lokhttp3/ConnectionSpec;
+    sget-object v3, Lokhttp3/ConnectionSpec;->CLEARTEXT:Lokhttp3/ConnectionSpec;
 
-    invoke-interface {v0, v1}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+    invoke-interface {v0, v3}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    iget-object v0, v7, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
+    iget-object v0, p0, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
 
     invoke-virtual {v0}, Lokhttp3/Route;->address()Lokhttp3/Address;
 
@@ -1831,54 +1827,54 @@
 
     move-result-object v0
 
-    sget-object v1, Lokhttp3/internal/platform/Platform;->Companion:Lokhttp3/internal/platform/Platform$Companion;
+    sget-object v3, Lokhttp3/internal/platform/Platform;->Companion:Lokhttp3/internal/platform/Platform$Companion;
 
-    invoke-virtual {v1}, Lokhttp3/internal/platform/Platform$Companion;->get()Lokhttp3/internal/platform/Platform;
+    invoke-virtual {v3}, Lokhttp3/internal/platform/Platform$Companion;->get()Lokhttp3/internal/platform/Platform;
 
-    move-result-object v1
+    move-result-object v3
 
-    invoke-virtual {v1, v0}, Lokhttp3/internal/platform/Platform;->isCleartextTrafficPermitted(Ljava/lang/String;)Z
+    invoke-virtual {v3, v0}, Lokhttp3/internal/platform/Platform;->isCleartextTrafficPermitted(Ljava/lang/String;)Z
 
-    move-result v1
+    move-result v3
 
-    if-eqz v1, :cond_0
+    if-eqz v3, :cond_0
 
     goto :goto_0
 
     :cond_0
-    new-instance v1, Lokhttp3/internal/connection/RouteException;
+    new-instance p0, Lokhttp3/internal/connection/RouteException;
 
-    new-instance v2, Ljava/net/UnknownServiceException;
+    new-instance p1, Ljava/net/UnknownServiceException;
 
-    const-string v3, "CLEARTEXT communication to "
+    const-string p2, "CLEARTEXT communication to "
 
-    const-string v4, " not permitted by network security policy"
+    const-string p3, " not permitted by network security policy"
 
-    invoke-static {v3, v0, v4}, LA/S;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v0, p3}, LC/T1;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    move-result-object v0
+    move-result-object p2
 
-    invoke-direct {v2, v0}, Ljava/net/UnknownServiceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Ljava/net/UnknownServiceException;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v1, v2}, Lokhttp3/internal/connection/RouteException;-><init>(Ljava/io/IOException;)V
+    invoke-direct {p0, p1}, Lokhttp3/internal/connection/RouteException;-><init>(Ljava/io/IOException;)V
 
-    throw v1
+    throw p0
 
     :cond_1
-    new-instance v0, Lokhttp3/internal/connection/RouteException;
+    new-instance p0, Lokhttp3/internal/connection/RouteException;
 
-    new-instance v1, Ljava/net/UnknownServiceException;
+    new-instance p1, Ljava/net/UnknownServiceException;
 
-    const-string v2, "CLEARTEXT communication not enabled for client"
+    const-string p2, "CLEARTEXT communication not enabled for client"
 
-    invoke-direct {v1, v2}, Ljava/net/UnknownServiceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Ljava/net/UnknownServiceException;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v0, v1}, Lokhttp3/internal/connection/RouteException;-><init>(Ljava/io/IOException;)V
+    invoke-direct {p0, p1}, Lokhttp3/internal/connection/RouteException;-><init>(Ljava/io/IOException;)V
 
-    throw v0
+    throw p0
 
     :cond_2
-    iget-object v0, v7, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
+    iget-object v0, p0, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
 
     invoke-virtual {v0}, Lokhttp3/Route;->address()Lokhttp3/Address;
 
@@ -1888,262 +1884,275 @@
 
     move-result-object v0
 
-    sget-object v1, Lokhttp3/Protocol;->H2_PRIOR_KNOWLEDGE:Lokhttp3/Protocol;
+    sget-object v3, Lokhttp3/Protocol;->H2_PRIOR_KNOWLEDGE:Lokhttp3/Protocol;
 
-    invoke-interface {v0, v1}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+    invoke-interface {v0, v3}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
 
     move-result v0
 
     if-nez v0, :cond_b
 
     :goto_0
-    const/4 v11, 0x0
+    const/4 v8, 0x0
 
-    move-object v12, v11
+    move-object v9, v8
 
     :goto_1
     :try_start_0
-    iget-object v0, v7, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
+    iget-object v0, p0, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
 
     invoke-virtual {v0}, Lokhttp3/Route;->requiresTunnel()Z
 
     move-result v0
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_3
 
     if-eqz v0, :cond_4
 
-    move-object/from16 v1, p0
+    move v3, p2
 
-    move/from16 v2, p1
+    move v4, p3
 
-    move/from16 v3, p2
+    move-object v6, v1
 
-    move/from16 v4, p3
+    move-object v5, v2
 
-    move-object/from16 v5, p6
+    move-object v1, p0
 
-    move-object/from16 v6, p7
+    move v2, p1
 
+    :try_start_1
     invoke-direct/range {v1 .. v6}, Lokhttp3/internal/connection/RealConnection;->connectTunnel(IIILokhttp3/Call;Lokhttp3/EventListener;)V
+    :try_end_1
+    .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_1
 
-    iget-object v0, v7, Lokhttp3/internal/connection/RealConnection;->rawSocket:Ljava/net/Socket;
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+    move v10, v3
+
+    move-object v2, v5
+
+    move-object v1, v6
+
+    :try_start_2
+    iget-object v0, p0, Lokhttp3/internal/connection/RealConnection;->rawSocket:Ljava/net/Socket;
 
     if-nez v0, :cond_3
 
-    goto :goto_5
+    goto :goto_6
 
     :cond_3
-    move/from16 v13, p1
-
-    move/from16 v14, p2
-
     :goto_2
-    move/from16 v15, p4
+    move/from16 v11, p4
 
-    goto :goto_4
+    goto :goto_5
 
     :catch_0
     move-exception v0
 
-    move/from16 v13, p1
-
-    move/from16 v14, p2
-
     :goto_3
-    move/from16 v15, p4
+    move/from16 v11, p4
 
-    goto :goto_7
+    :goto_4
+    move-object v6, v0
+
+    goto :goto_8
+
+    :catch_1
+    move-exception v0
+
+    move v10, v3
+
+    move-object v2, v5
+
+    move-object v1, v6
+
+    goto :goto_3
 
     :cond_4
-    move/from16 v13, p1
+    move v10, p2
 
-    move/from16 v14, p2
-
-    :try_start_1
-    invoke-direct {v7, v13, v14, v8, v9}, Lokhttp3/internal/connection/RealConnection;->connectSocket(IILokhttp3/Call;Lokhttp3/EventListener;)V
-    :try_end_1
-    .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_2
+    invoke-direct {p0, p1, p2, v2, v1}, Lokhttp3/internal/connection/RealConnection;->connectSocket(IILokhttp3/Call;Lokhttp3/EventListener;)V
+    :try_end_2
+    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
 
     goto :goto_2
 
-    :goto_4
-    :try_start_2
-    invoke-direct {v7, v10, v15, v8, v9}, Lokhttp3/internal/connection/RealConnection;->establishProtocol(Lokhttp3/internal/connection/ConnectionSpecSelector;ILokhttp3/Call;Lokhttp3/EventListener;)V
+    :goto_5
+    :try_start_3
+    invoke-direct {p0, v7, v11, v2, v1}, Lokhttp3/internal/connection/RealConnection;->establishProtocol(Lokhttp3/internal/connection/ConnectionSpecSelector;ILokhttp3/Call;Lokhttp3/EventListener;)V
 
-    iget-object v0, v7, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
+    iget-object v0, p0, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
 
     invoke-virtual {v0}, Lokhttp3/Route;->socketAddress()Ljava/net/InetSocketAddress;
 
     move-result-object v0
 
-    iget-object v1, v7, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
+    iget-object v3, p0, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
 
-    invoke-virtual {v1}, Lokhttp3/Route;->proxy()Ljava/net/Proxy;
+    invoke-virtual {v3}, Lokhttp3/Route;->proxy()Ljava/net/Proxy;
 
-    move-result-object v1
+    move-result-object v3
 
-    iget-object v2, v7, Lokhttp3/internal/connection/RealConnection;->protocol:Lokhttp3/Protocol;
+    iget-object v4, p0, Lokhttp3/internal/connection/RealConnection;->protocol:Lokhttp3/Protocol;
 
-    invoke-virtual {v9, v8, v0, v1, v2}, Lokhttp3/EventListener;->connectEnd(Lokhttp3/Call;Ljava/net/InetSocketAddress;Ljava/net/Proxy;Lokhttp3/Protocol;)V
-    :try_end_2
-    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_1
+    invoke-virtual {v1, v2, v0, v3, v4}, Lokhttp3/EventListener;->connectEnd(Lokhttp3/Call;Ljava/net/InetSocketAddress;Ljava/net/Proxy;Lokhttp3/Protocol;)V
+    :try_end_3
+    .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_2
 
-    :goto_5
-    iget-object v0, v7, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
-
-    invoke-virtual {v0}, Lokhttp3/Route;->requiresTunnel()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_6
-
-    iget-object v0, v7, Lokhttp3/internal/connection/RealConnection;->rawSocket:Ljava/net/Socket;
-
-    if-eqz v0, :cond_5
-
-    goto :goto_6
-
-    :cond_5
-    new-instance v0, Lokhttp3/internal/connection/RouteException;
-
-    new-instance v1, Ljava/net/ProtocolException;
-
-    const-string v2, "Too many tunnel connections attempted: 21"
-
-    invoke-direct {v1, v2}, Ljava/net/ProtocolException;-><init>(Ljava/lang/String;)V
-
-    invoke-direct {v0, v1}, Lokhttp3/internal/connection/RouteException;-><init>(Ljava/io/IOException;)V
-
-    throw v0
-
-    :cond_6
     :goto_6
-    invoke-static {}, Ljava/lang/System;->nanoTime()J
+    iget-object p1, p0, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
 
-    move-result-wide v0
+    invoke-virtual {p1}, Lokhttp3/Route;->requiresTunnel()Z
 
-    iput-wide v0, v7, Lokhttp3/internal/connection/RealConnection;->idleAtNs:J
+    move-result p1
 
-    return-void
+    if-eqz p1, :cond_6
 
-    :catch_1
-    move-exception v0
+    iget-object p1, p0, Lokhttp3/internal/connection/RealConnection;->rawSocket:Ljava/net/Socket;
+
+    if-eqz p1, :cond_5
 
     goto :goto_7
+
+    :cond_5
+    new-instance p0, Lokhttp3/internal/connection/RouteException;
+
+    new-instance p1, Ljava/net/ProtocolException;
+
+    const-string p2, "Too many tunnel connections attempted: 21"
+
+    invoke-direct {p1, p2}, Ljava/net/ProtocolException;-><init>(Ljava/lang/String;)V
+
+    invoke-direct {p0, p1}, Lokhttp3/internal/connection/RouteException;-><init>(Ljava/io/IOException;)V
+
+    throw p0
+
+    :cond_6
+    :goto_7
+    invoke-static {}, Ljava/lang/System;->nanoTime()J
+
+    move-result-wide p1
+
+    iput-wide p1, p0, Lokhttp3/internal/connection/RealConnection;->idleAtNs:J
+
+    return-void
 
     :catch_2
     move-exception v0
 
+    goto :goto_4
+
+    :catch_3
+    move-exception v0
+
+    move v10, p2
+
     goto :goto_3
 
-    :goto_7
-    iget-object v1, v7, Lokhttp3/internal/connection/RealConnection;->socket:Ljava/net/Socket;
-
-    if-nez v1, :cond_7
-
-    goto :goto_8
-
-    :cond_7
-    invoke-static {v1}, Lokhttp3/internal/Util;->closeQuietly(Ljava/net/Socket;)V
-
     :goto_8
-    iget-object v1, v7, Lokhttp3/internal/connection/RealConnection;->rawSocket:Ljava/net/Socket;
+    iget-object v0, p0, Lokhttp3/internal/connection/RealConnection;->socket:Ljava/net/Socket;
 
-    if-nez v1, :cond_8
+    if-nez v0, :cond_7
 
     goto :goto_9
 
-    :cond_8
-    invoke-static {v1}, Lokhttp3/internal/Util;->closeQuietly(Ljava/net/Socket;)V
+    :cond_7
+    invoke-static {v0}, Lokhttp3/internal/Util;->closeQuietly(Ljava/net/Socket;)V
 
     :goto_9
-    iput-object v11, v7, Lokhttp3/internal/connection/RealConnection;->socket:Ljava/net/Socket;
+    iget-object v0, p0, Lokhttp3/internal/connection/RealConnection;->rawSocket:Ljava/net/Socket;
 
-    iput-object v11, v7, Lokhttp3/internal/connection/RealConnection;->rawSocket:Ljava/net/Socket;
+    if-nez v0, :cond_8
 
-    iput-object v11, v7, Lokhttp3/internal/connection/RealConnection;->source:Lokio/BufferedSource;
+    goto :goto_a
 
-    iput-object v11, v7, Lokhttp3/internal/connection/RealConnection;->sink:Lokio/BufferedSink;
+    :cond_8
+    invoke-static {v0}, Lokhttp3/internal/Util;->closeQuietly(Ljava/net/Socket;)V
 
-    iput-object v11, v7, Lokhttp3/internal/connection/RealConnection;->handshake:Lokhttp3/Handshake;
+    :goto_a
+    iput-object v8, p0, Lokhttp3/internal/connection/RealConnection;->socket:Ljava/net/Socket;
 
-    iput-object v11, v7, Lokhttp3/internal/connection/RealConnection;->protocol:Lokhttp3/Protocol;
+    iput-object v8, p0, Lokhttp3/internal/connection/RealConnection;->rawSocket:Ljava/net/Socket;
 
-    iput-object v11, v7, Lokhttp3/internal/connection/RealConnection;->http2Connection:Lokhttp3/internal/http2/Http2Connection;
+    iput-object v8, p0, Lokhttp3/internal/connection/RealConnection;->source:Lokio/BufferedSource;
 
-    const/4 v1, 0x1
+    iput-object v8, p0, Lokhttp3/internal/connection/RealConnection;->sink:Lokio/BufferedSink;
 
-    iput v1, v7, Lokhttp3/internal/connection/RealConnection;->allocationLimit:I
+    iput-object v8, p0, Lokhttp3/internal/connection/RealConnection;->handshake:Lokhttp3/Handshake;
 
-    iget-object v1, v7, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
+    iput-object v8, p0, Lokhttp3/internal/connection/RealConnection;->protocol:Lokhttp3/Protocol;
 
-    invoke-virtual {v1}, Lokhttp3/Route;->socketAddress()Ljava/net/InetSocketAddress;
+    iput-object v8, p0, Lokhttp3/internal/connection/RealConnection;->http2Connection:Lokhttp3/internal/http2/Http2Connection;
+
+    const/4 v0, 0x1
+
+    iput v0, p0, Lokhttp3/internal/connection/RealConnection;->allocationLimit:I
+
+    iget-object v0, p0, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
+
+    invoke-virtual {v0}, Lokhttp3/Route;->socketAddress()Ljava/net/InetSocketAddress;
 
     move-result-object v3
 
-    iget-object v1, v7, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
+    iget-object v0, p0, Lokhttp3/internal/connection/RealConnection;->route:Lokhttp3/Route;
 
-    invoke-virtual {v1}, Lokhttp3/Route;->proxy()Ljava/net/Proxy;
+    invoke-virtual {v0}, Lokhttp3/Route;->proxy()Ljava/net/Proxy;
 
     move-result-object v4
 
     const/4 v5, 0x0
 
-    move-object/from16 v1, p7
-
-    move-object/from16 v2, p6
-
-    move-object v6, v0
-
     invoke-virtual/range {v1 .. v6}, Lokhttp3/EventListener;->connectFailed(Lokhttp3/Call;Ljava/net/InetSocketAddress;Ljava/net/Proxy;Lokhttp3/Protocol;Ljava/io/IOException;)V
 
-    if-nez v12, :cond_9
+    if-nez v9, :cond_9
 
-    new-instance v12, Lokhttp3/internal/connection/RouteException;
+    new-instance v9, Lokhttp3/internal/connection/RouteException;
 
-    invoke-direct {v12, v0}, Lokhttp3/internal/connection/RouteException;-><init>(Ljava/io/IOException;)V
+    invoke-direct {v9, v6}, Lokhttp3/internal/connection/RouteException;-><init>(Ljava/io/IOException;)V
 
-    goto :goto_a
+    goto :goto_b
 
     :cond_9
-    invoke-virtual {v12, v0}, Lokhttp3/internal/connection/RouteException;->addConnectException(Ljava/io/IOException;)V
+    invoke-virtual {v9, v6}, Lokhttp3/internal/connection/RouteException;->addConnectException(Ljava/io/IOException;)V
 
-    :goto_a
+    :goto_b
     if-eqz p5, :cond_a
 
-    invoke-virtual {v10, v0}, Lokhttp3/internal/connection/ConnectionSpecSelector;->connectionFailed(Ljava/io/IOException;)Z
+    invoke-virtual {v7, v6}, Lokhttp3/internal/connection/ConnectionSpecSelector;->connectionFailed(Ljava/io/IOException;)Z
 
     move-result v0
 
     if-eqz v0, :cond_a
 
+    move-object/from16 v2, p6
+
+    move-object/from16 v1, p7
+
     goto/16 :goto_1
 
     :cond_a
-    throw v12
+    throw v9
 
     :cond_b
-    new-instance v0, Lokhttp3/internal/connection/RouteException;
+    new-instance p0, Lokhttp3/internal/connection/RouteException;
 
-    new-instance v1, Ljava/net/UnknownServiceException;
+    new-instance p1, Ljava/net/UnknownServiceException;
 
-    const-string v2, "H2_PRIOR_KNOWLEDGE cannot be used with HTTPS"
+    const-string p2, "H2_PRIOR_KNOWLEDGE cannot be used with HTTPS"
 
-    invoke-direct {v1, v2}, Ljava/net/UnknownServiceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Ljava/net/UnknownServiceException;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v0, v1}, Lokhttp3/internal/connection/RouteException;-><init>(Ljava/io/IOException;)V
+    invoke-direct {p0, p1}, Lokhttp3/internal/connection/RouteException;-><init>(Ljava/io/IOException;)V
 
-    throw v0
+    throw p0
 
     :cond_c
-    new-instance v0, Ljava/lang/IllegalStateException;
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    const-string v1, "already connected"
+    const-string p1, "already connected"
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    throw v0
+    throw p0
 .end method
 
 .method public final connectFailed$okhttp(Lokhttp3/OkHttpClient;Lokhttp3/Route;Ljava/io/IOException;)V
@@ -2665,12 +2674,11 @@
 
     const/4 p0, 0x1
 
-    goto :goto_0
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return p0
 .end method
 
@@ -2710,7 +2718,7 @@
 
     invoke-direct {v0, p1, p0, p2, v3}, Lokhttp3/internal/http2/Http2ExchangeCodec;-><init>(Lokhttp3/OkHttpClient;Lokhttp3/internal/connection/RealConnection;Lokhttp3/internal/http/RealInterceptorChain;Lokhttp3/internal/http2/Http2Connection;)V
 
-    goto :goto_0
+    return-object v0
 
     :cond_0
     invoke-virtual {p2}, Lokhttp3/internal/http/RealInterceptorChain;->readTimeoutMillis()I
@@ -2745,12 +2753,11 @@
 
     invoke-virtual {v0, v3, v4, v5}, Lokio/Timeout;->timeout(JLjava/util/concurrent/TimeUnit;)Lokio/Timeout;
 
-    new-instance v0, Lokhttp3/internal/http1/Http1ExchangeCodec;
+    new-instance p2, Lokhttp3/internal/http1/Http1ExchangeCodec;
 
-    invoke-direct {v0, p1, p0, v1, v2}, Lokhttp3/internal/http1/Http1ExchangeCodec;-><init>(Lokhttp3/OkHttpClient;Lokhttp3/internal/connection/RealConnection;Lokio/BufferedSource;Lokio/BufferedSink;)V
+    invoke-direct {p2, p1, p0, v1, v2}, Lokhttp3/internal/http1/Http1ExchangeCodec;-><init>(Lokhttp3/OkHttpClient;Lokhttp3/internal/connection/RealConnection;Lokio/BufferedSource;Lokio/BufferedSink;)V
 
-    :goto_0
-    return-object v0
+    return-object p2
 .end method
 
 .method public final newWebSocketStreams$okhttp(Lokhttp3/internal/connection/Exchange;)Lokhttp3/internal/ws/RealWebSocket$Streams;
@@ -2854,7 +2861,7 @@
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string/jumbo p1, "settings"
+    const-string p1, "settings"
 
     invoke-static {p2, p1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
@@ -2889,7 +2896,7 @@
         }
     .end annotation
 
-    const-string/jumbo p0, "stream"
+    const-string p0, "stream"
 
     invoke-static {p1, p0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LA/B3;
+.implements LC/a3;
 
 
 # static fields
@@ -118,11 +118,11 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mProcessPaint:Landroid/graphics/Paint;
 
-    sget-object v2, LY/d;->c:LY/d;
+    sget-object v2, La0/d;->c:La0/d;
 
     const v3, 0x7f060068
 
-    invoke-virtual {v2, v3, v1}, LY/d;->a(IZ)I
+    invoke-virtual {v2, v3, v1}, La0/d;->a(IZ)I
 
     move-result v2
 
@@ -148,11 +148,11 @@
 
     iget-object p0, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mBackgroundPaint:Landroid/graphics/Paint;
 
-    sget-object p1, LY/d;->c:LY/d;
+    sget-object p1, La0/d;->c:La0/d;
 
     const v0, 0x7f060057
 
-    invoke-virtual {p1, v0, v1}, LY/d;->a(IZ)I
+    invoke-virtual {p1, v0, v1}, La0/d;->a(IZ)I
 
     move-result p1
 
@@ -180,7 +180,7 @@
 .end method
 
 .method public onDraw(Landroid/graphics/Canvas;)V
-    .locals 18
+    .locals 19
 
     move-object/from16 v0, p0
 
@@ -231,7 +231,7 @@
 
     invoke-virtual {v4, v6, v7, v8, v5}, Landroid/graphics/RectF;->set(FFFF)V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/view/View;->getTag()Ljava/lang/Object;
+    invoke-virtual {v0}, Landroid/view/View;->getTag()Ljava/lang/Object;
 
     move-result-object v4
 
@@ -239,7 +239,7 @@
 
     if-nez v4, :cond_1
 
-    return-void
+    goto/16 :goto_0
 
     :cond_1
     invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
@@ -264,7 +264,7 @@
 
     invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
-    goto/16 :goto_0
+    return-void
 
     :cond_2
     invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
@@ -275,19 +275,19 @@
 
     if-ne v5, v6, :cond_3
 
-    iget-object v8, v0, Lcom/android/camera/ui/O;->mArcRectF:Landroid/graphics/RectF;
+    iget-object v2, v0, Lcom/android/camera/ui/O;->mArcRectF:Landroid/graphics/RectF;
 
-    const/4 v11, 0x0
+    const/4 v5, 0x0
 
-    iget-object v12, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mProcessPaint:Landroid/graphics/Paint;
+    iget-object v6, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mProcessPaint:Landroid/graphics/Paint;
 
-    const/4 v9, 0x0
+    const/4 v3, 0x0
 
-    const/high16 v10, 0x43b40000    # 360.0f
+    const/high16 v4, 0x43b40000    # 360.0f
 
-    move-object/from16 v7, p1
+    move-object/from16 v1, p1
 
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
+    invoke-virtual/range {v1 .. v6}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
     iget-object v1, v0, Lcom/android/camera/ui/O;->mArcRectF:Landroid/graphics/RectF;
 
@@ -303,7 +303,7 @@
 
     invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
-    goto :goto_0
+    return-void
 
     :cond_3
     invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
@@ -314,35 +314,37 @@
 
     if-ne v5, v6, :cond_4
 
-    iget-object v8, v0, Lcom/android/camera/ui/O;->mArcRectF:Landroid/graphics/RectF;
-
-    const/4 v11, 0x1
-
-    iget-object v12, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mBackgroundPaint:Landroid/graphics/Paint;
-
-    const/4 v9, 0x0
-
-    const/high16 v10, 0x43b40000    # 360.0f
-
-    move-object/from16 v7, p1
-
-    invoke-virtual/range {v7 .. v12}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
-
     iget-object v3, v0, Lcom/android/camera/ui/O;->mArcRectF:Landroid/graphics/RectF;
 
-    int-to-float v5, v1
+    const/4 v6, 0x1
 
-    const/4 v6, 0x0
+    iget-object v7, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mBackgroundPaint:Landroid/graphics/Paint;
 
-    iget-object v7, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mProcessPaint:Landroid/graphics/Paint;
+    const/4 v4, 0x0
 
-    const/high16 v4, -0x3d4c0000    # -90.0f
+    const/high16 v5, 0x43b40000    # 360.0f
 
     move-object/from16 v2, p1
 
     invoke-virtual/range {v2 .. v7}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
-    goto :goto_0
+    iget-object v2, v0, Lcom/android/camera/ui/O;->mArcRectF:Landroid/graphics/RectF;
+
+    int-to-float v3, v1
+
+    const/4 v4, 0x0
+
+    iget-object v5, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mProcessPaint:Landroid/graphics/Paint;
+
+    move-object v1, v2
+
+    const/high16 v2, -0x3d4c0000    # -90.0f
+
+    move-object/from16 v0, p1
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
+
+    return-void
 
     :cond_4
     invoke-virtual {v4}, Ljava/lang/Integer;->intValue()I
@@ -353,39 +355,39 @@
 
     if-ne v4, v5, :cond_5
 
-    iget-object v7, v0, Lcom/android/camera/ui/O;->mArcRectF:Landroid/graphics/RectF;
+    iget-object v14, v0, Lcom/android/camera/ui/O;->mArcRectF:Landroid/graphics/RectF;
 
-    const/4 v10, 0x1
+    const/16 v17, 0x1
 
-    iget-object v11, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mBackgroundPaint:Landroid/graphics/Paint;
+    iget-object v4, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mBackgroundPaint:Landroid/graphics/Paint;
 
-    const/4 v8, 0x0
+    const/4 v15, 0x0
 
-    const/high16 v9, 0x43b40000    # 360.0f
+    const/high16 v16, 0x43b40000    # 360.0f
 
-    move-object/from16 v6, p1
+    move-object/from16 v13, p1
 
-    invoke-virtual/range {v6 .. v11}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
+    move-object/from16 v18, v4
 
-    iget-object v13, v0, Lcom/android/camera/ui/O;->mArcRectF:Landroid/graphics/RectF;
+    invoke-virtual/range {v13 .. v18}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
+
+    iget-object v14, v0, Lcom/android/camera/ui/O;->mArcRectF:Landroid/graphics/RectF;
 
     int-to-float v1, v1
 
     const/high16 v4, 0x40000000    # 2.0f
 
-    div-float v15, v1, v4
+    div-float v16, v1, v4
 
-    const/16 v16, 0x0
+    const/16 v17, 0x0
 
     iget-object v1, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mProcessPaint:Landroid/graphics/Paint;
 
-    const/high16 v14, -0x3ccc0000    # -180.0f
+    const/high16 v15, -0x3ccc0000    # -180.0f
 
-    move-object/from16 v12, p1
+    move-object/from16 v18, v1
 
-    move-object/from16 v17, v1
-
-    invoke-virtual/range {v12 .. v17}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
+    invoke-virtual/range {v13 .. v18}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
     iget v1, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mPairSecondProgress:I
 
@@ -399,21 +401,23 @@
 
     move-result v1
 
-    iget-object v6, v0, Lcom/android/camera/ui/O;->mArcRectF:Landroid/graphics/RectF;
+    iget-object v2, v0, Lcom/android/camera/ui/O;->mArcRectF:Landroid/graphics/RectF;
 
     int-to-float v1, v1
 
-    div-float v8, v1, v4
+    div-float v3, v1, v4
 
-    const/4 v9, 0x0
+    const/4 v4, 0x0
 
-    iget-object v10, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mProcessPaint:Landroid/graphics/Paint;
+    iget-object v5, v0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mProcessPaint:Landroid/graphics/Paint;
 
-    const/4 v7, 0x0
+    move-object v1, v2
 
-    move-object/from16 v5, p1
+    const/4 v2, 0x0
 
-    invoke-virtual/range {v5 .. v10}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
+    move-object/from16 v0, p1
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawArc(Landroid/graphics/RectF;FFZLandroid/graphics/Paint;)V
 
     :cond_5
     :goto_0
@@ -441,11 +445,11 @@
 
     iget-object v0, p0, Lcom/android/camera2/compat/theme/custom/mm/beauty/BeautyProcessRing;->mProcessPaint:Landroid/graphics/Paint;
 
-    sget-object v1, LY/d;->c:LY/d;
+    sget-object v1, La0/d;->c:La0/d;
 
     const/4 v2, 0x0
 
-    invoke-virtual {v1, p1, v2}, LY/d;->a(IZ)I
+    invoke-virtual {v1, p1, v2}, La0/d;->a(IZ)I
 
     move-result p1
 

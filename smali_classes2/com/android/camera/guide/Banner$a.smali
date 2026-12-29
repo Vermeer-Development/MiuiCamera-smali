@@ -59,19 +59,19 @@
 
     if-eqz p0, :cond_4
 
-    invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getBannerConfig()Ld3/b;
+    invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getBannerConfig()Lf3/c;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Ld3/b;->c:Z
+    iget-boolean v0, v0, Lf3/c;->c:Z
 
     if-nez v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getBannerConfig()Ld3/b;
+    invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getBannerConfig()Lf3/c;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Ld3/b;->b:Z
+    iget-boolean v0, v0, Lf3/c;->b:Z
 
     if-eqz v0, :cond_4
 
@@ -82,18 +82,18 @@
 
     if-nez v0, :cond_1
 
-    return-void
+    goto :goto_1
 
     :cond_1
     invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getCurrentItem()I
 
     move-result v1
 
-    invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getBannerConfig()Ld3/b;
+    invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getBannerConfig()Lf3/c;
 
     move-result-object v2
 
-    iget-boolean v2, v2, Ld3/b;->c:Z
+    iget-boolean v2, v2, Lf3/c;->c:Z
 
     const/4 v3, 0x1
 
@@ -106,11 +106,11 @@
     goto :goto_0
 
     :cond_2
-    invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getBannerConfig()Ld3/b;
+    invoke-virtual {p0}, Lcom/android/camera/guide/Banner;->getBannerConfig()Lf3/c;
 
     move-result-object v2
 
-    iget-boolean v2, v2, Ld3/b;->b:Z
+    iget-boolean v2, v2, Lf3/c;->b:Z
 
     if-eqz v2, :cond_3
 
@@ -128,7 +128,7 @@
 
     iget-object v0, p0, Lcom/android/camera/guide/Banner;->d:Lcom/android/camera/guide/Banner$a;
 
-    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Ld3/b;
+    iget-object v1, p0, Lcom/android/camera/guide/Banner;->a:Lf3/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -139,5 +139,6 @@
     invoke-virtual {p0, v0, v1, v2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
     :cond_4
+    :goto_1
     return-void
 .end method

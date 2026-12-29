@@ -370,7 +370,7 @@
 
     move-result-object p0
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p1, p0, Lcom/google/firebase/crashlytics/internal/settings/DefaultSettingsSpiCall;->logger:Lcom/google/firebase/crashlytics/internal/Logger;
@@ -379,7 +379,7 @@
 
     const-string v2, ") from "
 
-    invoke-static {v0, v1, v2}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1, v2}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -395,7 +395,6 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -463,7 +462,7 @@
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-object p0
 
     :catch_0
     move-exception p1
@@ -476,7 +475,6 @@
 
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 
     :cond_0
@@ -513,12 +511,11 @@
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_1
+    return p0
 
     :cond_1
     :goto_0
     const/4 p0, 0x1
 
-    :goto_1
     return p0
 .end method

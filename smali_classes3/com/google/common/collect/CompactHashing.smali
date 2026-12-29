@@ -45,7 +45,7 @@
 .end method
 
 .method public static createTable(I)Ljava/lang/Object;
-    .locals 3
+    .locals 2
 
     const/4 v0, 0x2
 
@@ -86,11 +86,9 @@
     :cond_2
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    const/16 v1, 0x34
+    const-string v1, "must be power of 2 between 2^1 and 2^30: "
 
-    const-string v2, "must be power of 2 between 2^1 and 2^30: "
-
-    invoke-static {v1, p0, v2}, LA/Q;->d(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p0
 
@@ -155,18 +153,6 @@
 
 .method public static remove(Ljava/lang/Object;Ljava/lang/Object;ILjava/lang/Object;[I[Ljava/lang/Object;[Ljava/lang/Object;)I
     .locals 8
-    .param p0    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
-    .param p6    # [Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     invoke-static {p0}, Lcom/google/common/collect/Hashing;->smearedHash(Ljava/lang/Object;)I
 
@@ -229,7 +215,7 @@
 
     invoke-static {p3, v1, p0}, Lcom/google/common/collect/CompactHashing;->tableSet(Ljava/lang/Object;II)V
 
-    goto :goto_1
+    return v2
 
     :cond_2
     aget p1, p4, v4
@@ -240,7 +226,6 @@
 
     aput p0, p4, v4
 
-    :goto_1
     return v2
 
     :cond_3
@@ -275,7 +260,7 @@
 
     invoke-static {p0, v1}, Ljava/util/Arrays;->fill([BB)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     instance-of v0, p0, [S
@@ -286,14 +271,13 @@
 
     invoke-static {p0, v1}, Ljava/util/Arrays;->fill([SS)V
 
-    goto :goto_0
+    return-void
 
     :cond_1
     check-cast p0, [I
 
     invoke-static {p0, v1}, Ljava/util/Arrays;->fill([II)V
 
-    :goto_0
     return-void
 .end method
 
@@ -348,7 +332,7 @@
 
     aput-byte p2, p0, p1
 
-    goto :goto_0
+    return-void
 
     :cond_0
     instance-of v0, p0, [S
@@ -361,14 +345,13 @@
 
     aput-short p2, p0, p1
 
-    goto :goto_0
+    return-void
 
     :cond_1
     check-cast p0, [I
 
     aput p2, p0, p1
 
-    :goto_0
     return-void
 .end method
 

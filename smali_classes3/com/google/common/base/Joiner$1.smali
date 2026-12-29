@@ -51,16 +51,12 @@
 
 .method public toString(Ljava/lang/Object;)Ljava/lang/CharSequence;
     .locals 0
-    .param p1    # Ljava/lang/Object;
-        .annotation runtime Ljavax/annotation/CheckForNull;
-        .end annotation
-    .end param
 
     if-nez p1, :cond_0
 
     iget-object p0, p0, Lcom/google/common/base/Joiner$1;->val$nullText:Ljava/lang/String;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     iget-object p0, p0, Lcom/google/common/base/Joiner$1;->this$0:Lcom/google/common/base/Joiner;
@@ -69,7 +65,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 

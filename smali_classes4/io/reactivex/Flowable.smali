@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LHj/b;
+.implements LKj/b;
 
 
 # annotations
@@ -13,7 +13,7 @@
         "Ljava/lang/Object;",
         ">",
         "Ljava/lang/Object;",
-        "LHj/b<",
+        "LKj/b<",
         "TT;>;"
     }
 .end annotation
@@ -67,7 +67,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -96,7 +96,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v1, p0}, Lio/reactivex/internal/operators/flowable/FlowableAmb;-><init>([LHj/b;Ljava/lang/Iterable;)V
+    invoke-direct {v0, v1, p0}, Lio/reactivex/internal/operators/flowable/FlowableAmb;-><init>([LKj/b;Ljava/lang/Iterable;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -105,14 +105,14 @@
     return-object p0
 .end method
 
-.method public static varargs ambArray([LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs ambArray([LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">([",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -156,7 +156,7 @@
 
     aget-object p0, p0, v0
 
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -167,7 +167,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, Lio/reactivex/internal/operators/flowable/FlowableAmb;-><init>([LHj/b;Ljava/lang/Iterable;)V
+    invoke-direct {v0, p0, v1}, Lio/reactivex/internal/operators/flowable/FlowableAmb;-><init>([LKj/b;Ljava/lang/Iterable;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -184,7 +184,7 @@
     return v0
 .end method
 
-.method public static combineLatest(LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function9;)Lio/reactivex/Flowable;
+.method public static combineLatest(LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function9;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -209,23 +209,23 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT4;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT5;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT6;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT7;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT8;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT9;>;",
             "Lio/reactivex/functions/Function9<",
             "-TT1;-TT2;-TT3;-TT4;-TT5;-TT6;-TT7;-TT8;-TT9;+TR;>;)",
@@ -300,7 +300,7 @@
 
     const/16 v0, 0x9
 
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -338,14 +338,14 @@
 
     aput-object p8, v0, p0
 
-    invoke-static {p9, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p9, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static combineLatest(LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function8;)Lio/reactivex/Flowable;
+.method public static combineLatest(LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function8;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -368,21 +368,21 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT4;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT5;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT6;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT7;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT8;>;",
             "Lio/reactivex/functions/Function8<",
             "-TT1;-TT2;-TT3;-TT4;-TT5;-TT6;-TT7;-TT8;+TR;>;)",
@@ -452,7 +452,7 @@
 
     const/16 v0, 0x8
 
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -486,14 +486,14 @@
 
     aput-object p7, v0, p0
 
-    invoke-static {p8, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p8, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static combineLatest(LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function7;)Lio/reactivex/Flowable;
+.method public static combineLatest(LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function7;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -514,19 +514,19 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT4;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT5;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT6;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT7;>;",
             "Lio/reactivex/functions/Function7<",
             "-TT1;-TT2;-TT3;-TT4;-TT5;-TT6;-TT7;+TR;>;)",
@@ -591,7 +591,7 @@
 
     const/4 v0, 0x7
 
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -621,14 +621,14 @@
 
     aput-object p6, v0, p0
 
-    invoke-static {p7, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p7, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static combineLatest(LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function6;)Lio/reactivex/Flowable;
+.method public static combineLatest(LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function6;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -647,17 +647,17 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT4;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT5;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT6;>;",
             "Lio/reactivex/functions/Function6<",
             "-TT1;-TT2;-TT3;-TT4;-TT5;-TT6;+TR;>;)",
@@ -717,7 +717,7 @@
 
     const/4 v0, 0x6
 
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -743,14 +743,14 @@
 
     aput-object p5, v0, p0
 
-    invoke-static {p6, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p6, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static combineLatest(LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function5;)Lio/reactivex/Flowable;
+.method public static combineLatest(LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function5;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -767,15 +767,15 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT4;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT5;>;",
             "Lio/reactivex/functions/Function5<",
             "-TT1;-TT2;-TT3;-TT4;-TT5;+TR;>;)",
@@ -830,7 +830,7 @@
 
     const/4 v0, 0x5
 
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -852,14 +852,14 @@
 
     aput-object p4, v0, p0
 
-    invoke-static {p5, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p5, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static combineLatest(LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function4;)Lio/reactivex/Flowable;
+.method public static combineLatest(LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function4;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -874,13 +874,13 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT4;>;",
             "Lio/reactivex/functions/Function4<",
             "-TT1;-TT2;-TT3;-TT4;+TR;>;)",
@@ -930,7 +930,7 @@
 
     const/4 v0, 0x4
 
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -948,14 +948,14 @@
 
     aput-object p3, v0, p0
 
-    invoke-static {p4, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p4, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static combineLatest(LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function3;)Lio/reactivex/Flowable;
+.method public static combineLatest(LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function3;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -968,11 +968,11 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
             "Lio/reactivex/functions/Function3<",
             "-TT1;-TT2;-TT3;+TR;>;)",
@@ -1017,7 +1017,7 @@
 
     const/4 v0, 0x3
 
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -1031,14 +1031,14 @@
 
     aput-object p2, v0, p0
 
-    invoke-static {p3, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p3, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static combineLatest(LHj/b;LHj/b;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
+.method public static combineLatest(LKj/b;LKj/b;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1049,9 +1049,9 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT1;-TT2;+TR;>;)",
@@ -1089,7 +1089,7 @@
     const/4 v0, 0x2
 
     .line 17
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -1099,14 +1099,14 @@
 
     aput-object p1, v0, p0
 
-    invoke-static {p2, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p2, v0}, Lio/reactivex/Flowable;->combineLatest(Lio/reactivex/functions/Function;[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static varargs combineLatest(Lio/reactivex/functions/Function;[LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs combineLatest(Lio/reactivex/functions/Function;[LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1119,7 +1119,7 @@
             "-[",
             "Ljava/lang/Object;",
             "+TR;>;[",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -1142,7 +1142,7 @@
 
     move-result v0
 
-    invoke-static {p1, p0, v0}, Lio/reactivex/Flowable;->combineLatest([LHj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
+    invoke-static {p1, p0, v0}, Lio/reactivex/Flowable;->combineLatest([LKj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -1160,7 +1160,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -1205,7 +1205,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -1259,7 +1259,7 @@
     return-object p0
 .end method
 
-.method public static combineLatest([LHj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
+.method public static combineLatest([LKj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1268,7 +1268,7 @@
             "R:",
             "Ljava/lang/Object;",
             ">([",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -1295,14 +1295,14 @@
 
     move-result v0
 
-    invoke-static {p0, p1, v0}, Lio/reactivex/Flowable;->combineLatest([LHj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
+    invoke-static {p0, p1, v0}, Lio/reactivex/Flowable;->combineLatest([LKj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static combineLatest([LHj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
+.method public static combineLatest([LKj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1311,7 +1311,7 @@
             "R:",
             "Ljava/lang/Object;",
             ">([",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -1369,7 +1369,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, p2, v1}, Lio/reactivex/internal/operators/flowable/FlowableCombineLatest;-><init>([LHj/b;Lio/reactivex/functions/Function;IZ)V
+    invoke-direct {v0, p0, p1, p2, v1}, Lio/reactivex/internal/operators/flowable/FlowableCombineLatest;-><init>([LKj/b;Lio/reactivex/functions/Function;IZ)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -1378,7 +1378,7 @@
     return-object p0
 .end method
 
-.method public static varargs combineLatestDelayError(Lio/reactivex/functions/Function;I[LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs combineLatestDelayError(Lio/reactivex/functions/Function;I[LKj/b;)Lio/reactivex/Flowable;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1391,7 +1391,7 @@
             "-[",
             "Ljava/lang/Object;",
             "+TR;>;I[",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -1410,14 +1410,14 @@
     .end annotation
 
     .line 3
-    invoke-static {p2, p0, p1}, Lio/reactivex/Flowable;->combineLatestDelayError([LHj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
+    invoke-static {p2, p0, p1}, Lio/reactivex/Flowable;->combineLatestDelayError([LKj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static varargs combineLatestDelayError(Lio/reactivex/functions/Function;[LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs combineLatestDelayError(Lio/reactivex/functions/Function;[LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1430,7 +1430,7 @@
             "-[",
             "Ljava/lang/Object;",
             "+TR;>;[",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -1453,7 +1453,7 @@
 
     move-result v0
 
-    invoke-static {p1, p0, v0}, Lio/reactivex/Flowable;->combineLatestDelayError([LHj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
+    invoke-static {p1, p0, v0}, Lio/reactivex/Flowable;->combineLatestDelayError([LKj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -1471,7 +1471,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -1516,7 +1516,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -1567,7 +1567,7 @@
     return-object p0
 .end method
 
-.method public static combineLatestDelayError([LHj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
+.method public static combineLatestDelayError([LKj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1576,7 +1576,7 @@
             "R:",
             "Ljava/lang/Object;",
             ">([",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -1603,14 +1603,14 @@
 
     move-result v0
 
-    invoke-static {p0, p1, v0}, Lio/reactivex/Flowable;->combineLatestDelayError([LHj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
+    invoke-static {p0, p1, v0}, Lio/reactivex/Flowable;->combineLatestDelayError([LKj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static combineLatestDelayError([LHj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
+.method public static combineLatestDelayError([LKj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -1619,7 +1619,7 @@
             "R:",
             "Ljava/lang/Object;",
             ">([",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -1677,7 +1677,7 @@
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, p0, p1, p2, v1}, Lio/reactivex/internal/operators/flowable/FlowableCombineLatest;-><init>([LHj/b;Lio/reactivex/functions/Function;IZ)V
+    invoke-direct {v0, p0, p1, p2, v1}, Lio/reactivex/internal/operators/flowable/FlowableCombineLatest;-><init>([LKj/b;Lio/reactivex/functions/Function;IZ)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -1686,16 +1686,16 @@
     return-object p0
 .end method
 
-.method public static concat(LHj/b;)Lio/reactivex/Flowable;
+.method public static concat(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -1718,23 +1718,23 @@
 
     move-result v0
 
-    invoke-static {p0, v0}, Lio/reactivex/Flowable;->concat(LHj/b;I)Lio/reactivex/Flowable;
+    invoke-static {p0, v0}, Lio/reactivex/Flowable;->concat(LKj/b;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static concat(LHj/b;I)Lio/reactivex/Flowable;
+.method public static concat(LKj/b;I)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -1753,7 +1753,7 @@
     .end annotation
 
     .line 4
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -1768,16 +1768,16 @@
     return-object p0
 .end method
 
-.method public static concat(LHj/b;LHj/b;)Lio/reactivex/Flowable;
+.method public static concat(LKj/b;LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -1811,7 +1811,7 @@
     const/4 v0, 0x2
 
     .line 7
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -1821,25 +1821,25 @@
 
     aput-object p1, v0, p0
 
-    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static concat(LHj/b;LHj/b;LHj/b;)Lio/reactivex/Flowable;
+.method public static concat(LKj/b;LKj/b;LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -1878,7 +1878,7 @@
     const/4 v0, 0x3
 
     .line 11
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -1892,27 +1892,27 @@
 
     aput-object p2, v0, p0
 
-    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static concat(LHj/b;LHj/b;LHj/b;LHj/b;)Lio/reactivex/Flowable;
+.method public static concat(LKj/b;LKj/b;LKj/b;LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -1956,7 +1956,7 @@
     const/4 v0, 0x4
 
     .line 16
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -1974,7 +1974,7 @@
 
     aput-object p3, v0, p0
 
-    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -1990,7 +1990,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2036,14 +2036,14 @@
     return-object p0
 .end method
 
-.method public static varargs concatArray([LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs concatArray([LKj/b;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">([",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2082,7 +2082,7 @@
 
     aget-object p0, p0, v2
 
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -2091,7 +2091,7 @@
     :cond_1
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableConcatArray;
 
-    invoke-direct {v0, p0, v2}, Lio/reactivex/internal/operators/flowable/FlowableConcatArray;-><init>([LHj/b;Z)V
+    invoke-direct {v0, p0, v2}, Lio/reactivex/internal/operators/flowable/FlowableConcatArray;-><init>([LKj/b;Z)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -2100,14 +2100,14 @@
     return-object p0
 .end method
 
-.method public static varargs concatArrayDelayError([LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs concatArrayDelayError([LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">([",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2146,7 +2146,7 @@
 
     aget-object p0, p0, v0
 
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -2155,7 +2155,7 @@
     :cond_1
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableConcatArray;
 
-    invoke-direct {v0, p0, v1}, Lio/reactivex/internal/operators/flowable/FlowableConcatArray;-><init>([LHj/b;Z)V
+    invoke-direct {v0, p0, v1}, Lio/reactivex/internal/operators/flowable/FlowableConcatArray;-><init>([LKj/b;Z)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -2164,14 +2164,14 @@
     return-object p0
 .end method
 
-.method public static varargs concatArrayEager(II[LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs concatArrayEager(II[LKj/b;)Lio/reactivex/Flowable;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(II[",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2208,7 +2208,7 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEager;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEager;
 
     new-instance v2, Lio/reactivex/internal/operators/flowable/FlowableFromArray;
 
@@ -2220,29 +2220,27 @@
 
     sget-object v6, Lio/reactivex/internal/util/ErrorMode;->IMMEDIATE:Lio/reactivex/internal/util/ErrorMode;
 
-    move-object v1, v0
-
     move v4, p0
 
     move v5, p1
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEager;-><init>(Lio/reactivex/Flowable;Lio/reactivex/functions/Function;IILio/reactivex/internal/util/ErrorMode;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static varargs concatArrayEager([LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs concatArrayEager([LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">([",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2269,21 +2267,21 @@
 
     move-result v1
 
-    invoke-static {v0, v1, p0}, Lio/reactivex/Flowable;->concatArrayEager(II[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {v0, v1, p0}, Lio/reactivex/Flowable;->concatArrayEager(II[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static varargs concatArrayEagerDelayError(II[LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs concatArrayEagerDelayError(II[LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(II[",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2319,14 +2317,14 @@
     return-object p0
 .end method
 
-.method public static varargs concatArrayEagerDelayError([LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs concatArrayEagerDelayError([LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">([",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2353,23 +2351,23 @@
 
     move-result v1
 
-    invoke-static {v0, v1, p0}, Lio/reactivex/Flowable;->concatArrayEagerDelayError(II[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {v0, v1, p0}, Lio/reactivex/Flowable;->concatArrayEagerDelayError(II[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static concatDelayError(LHj/b;)Lio/reactivex/Flowable;
+.method public static concatDelayError(LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2394,23 +2392,23 @@
 
     const/4 v1, 0x1
 
-    invoke-static {p0, v0, v1}, Lio/reactivex/Flowable;->concatDelayError(LHj/b;IZ)Lio/reactivex/Flowable;
+    invoke-static {p0, v0, v1}, Lio/reactivex/Flowable;->concatDelayError(LKj/b;IZ)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static concatDelayError(LHj/b;IZ)Lio/reactivex/Flowable;
+.method public static concatDelayError(LKj/b;IZ)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;IZ)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2429,7 +2427,7 @@
     .end annotation
 
     .line 4
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -2453,7 +2451,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2495,16 +2493,16 @@
     return-object p0
 .end method
 
-.method public static concatEager(LHj/b;)Lio/reactivex/Flowable;
+.method public static concatEager(LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2531,23 +2529,23 @@
 
     move-result v1
 
-    invoke-static {p0, v0, v1}, Lio/reactivex/Flowable;->concatEager(LHj/b;II)Lio/reactivex/Flowable;
+    invoke-static {p0, v0, v1}, Lio/reactivex/Flowable;->concatEager(LKj/b;II)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static concatEager(LHj/b;II)Lio/reactivex/Flowable;
+.method public static concatEager(LKj/b;II)Lio/reactivex/Flowable;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;II)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2584,7 +2582,7 @@
     invoke-static {p2, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEagerPublisher;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEagerPublisher;
 
     invoke-static {}, Lio/reactivex/internal/functions/Functions;->identity()Lio/reactivex/functions/Function;
 
@@ -2592,17 +2590,15 @@
 
     sget-object v6, Lio/reactivex/internal/util/ErrorMode;->IMMEDIATE:Lio/reactivex/internal/util/ErrorMode;
 
-    move-object v1, v0
-
     move-object v2, p0
 
     move v4, p1
 
     move v5, p2
 
-    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEagerPublisher;-><init>(LHj/b;Lio/reactivex/functions/Function;IILio/reactivex/internal/util/ErrorMode;)V
+    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEagerPublisher;-><init>(LKj/b;Lio/reactivex/functions/Function;IILio/reactivex/internal/util/ErrorMode;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -2618,7 +2614,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2661,7 +2657,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;II)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2698,7 +2694,7 @@
     invoke-static {p2, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 10
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEager;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEager;
 
     new-instance v2, Lio/reactivex/internal/operators/flowable/FlowableFromIterable;
 
@@ -2710,15 +2706,13 @@
 
     sget-object v6, Lio/reactivex/internal/util/ErrorMode;->IMMEDIATE:Lio/reactivex/internal/util/ErrorMode;
 
-    move-object v1, v0
-
     move v4, p1
 
     move v5, p2
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEager;-><init>(Lio/reactivex/Flowable;Lio/reactivex/functions/Function;IILio/reactivex/internal/util/ErrorMode;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -2783,7 +2777,7 @@
             ">(",
             "Ljava/util/concurrent/Callable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -2873,9 +2867,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach;
 
     move-object v2, p0
 
@@ -2889,7 +2881,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableDoOnEach;-><init>(Lio/reactivex/Flowable;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;Lio/reactivex/functions/Action;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -3371,14 +3363,14 @@
     return-object p0
 .end method
 
-.method public static fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+.method public static fromPublisher(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -3418,7 +3410,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableFromPublisher;
 
-    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/flowable/FlowableFromPublisher;-><init>(LHj/b;)V
+    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/flowable/FlowableFromPublisher;-><init>(LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -3781,19 +3773,17 @@
     invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 4
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableInterval;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableInterval;
 
-    const-wide/16 v1, 0x0
+    const-wide/16 v2, 0x0
 
-    invoke-static {v1, v2, p0, p1}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v2, v3, p0, p1}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide p0
 
-    invoke-static {v1, v2, p2, p3}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v2, v3, p2, p3}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide v4
-
-    move-object v1, v0
 
     move-wide v2, p0
 
@@ -3803,7 +3793,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/flowable/FlowableInterval;-><init>(JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -3839,9 +3829,9 @@
 
     move-result-object v5
 
-    move-wide v0, p0
-
     move-wide v2, p0
+
+    move-wide v0, p0
 
     move-object v4, p2
 
@@ -3877,9 +3867,9 @@
         value = "custom"
     .end annotation
 
-    move-wide v0, p0
-
     move-wide v2, p0
+
+    move-wide v0, p0
 
     move-object v4, p2
 
@@ -3934,13 +3924,13 @@
 
     invoke-static/range {v0 .. v9}, Lio/reactivex/Flowable;->intervalRange(JJJJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public static intervalRange(JJJJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
-    .locals 16
+    .locals 15
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(JJJJ",
@@ -3999,15 +3989,15 @@
 
     sub-long/2addr v0, v6
 
-    add-long v6, v0, p0
+    add-long/2addr v0, p0
 
-    cmp-long v0, p0, v4
+    cmp-long v6, p0, v4
 
-    if-lez v0, :cond_2
+    if-lez v6, :cond_2
 
-    cmp-long v0, v6, v4
+    cmp-long v6, v0, v4
 
-    if-ltz v0, :cond_1
+    if-ltz v6, :cond_1
 
     goto :goto_0
 
@@ -4024,45 +4014,43 @@
     .line 4
     :cond_2
     :goto_0
-    const-string v0, "unit is null"
+    const-string v6, "unit is null"
 
-    invoke-static {v9, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v9, v6}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 5
-    const-string v0, "scheduler is null"
+    const-string v6, "scheduler is null"
 
-    invoke-static {v10, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {v10, v6}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+
+    move-wide v6, v0
 
     .line 6
-    new-instance v11, Lio/reactivex/internal/operators/flowable/FlowableIntervalRange;
+    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableIntervalRange;
 
     invoke-static {v4, v5, v2, v3}, Ljava/lang/Math;->max(JJ)J
 
-    move-result-wide v12
+    move-result-wide v1
 
-    move-wide/from16 v0, p6
+    move-wide/from16 v11, p6
 
-    invoke-static {v4, v5, v0, v1}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v4, v5, v11, v12}, Ljava/lang/Math;->max(JJ)J
 
-    move-result-wide v14
+    move-result-wide v3
 
-    move-object v0, v11
+    move-wide v13, v6
 
-    move-wide/from16 v1, p0
+    move-wide v7, v3
 
-    move-wide v3, v6
+    move-wide v3, v13
 
-    move-wide v5, v12
+    move-wide v5, v1
 
-    move-wide v7, v14
-
-    move-object/from16 v9, p8
-
-    move-object/from16 v10, p9
+    move-wide v1, p0
 
     invoke-direct/range {v0 .. v10}, Lio/reactivex/internal/operators/flowable/FlowableIntervalRange;-><init>(JJJJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)V
 
-    invoke-static {v11}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object v0
 
@@ -4075,7 +4063,7 @@
     const-string v3, "count >= 0 required but it was "
 
     .line 8
-    invoke-static {v0, v1, v3}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, v1, v3}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -4740,16 +4728,16 @@
     return-object p0
 .end method
 
-.method public static merge(LHj/b;)Lio/reactivex/Flowable;
+.method public static merge(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -4772,23 +4760,23 @@
 
     move-result v0
 
-    invoke-static {p0, v0}, Lio/reactivex/Flowable;->merge(LHj/b;I)Lio/reactivex/Flowable;
+    invoke-static {p0, v0}, Lio/reactivex/Flowable;->merge(LKj/b;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static merge(LHj/b;I)Lio/reactivex/Flowable;
+.method public static merge(LKj/b;I)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -4807,7 +4795,7 @@
     .end annotation
 
     .line 5
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -4822,16 +4810,16 @@
     return-object p0
 .end method
 
-.method public static merge(LHj/b;LHj/b;)Lio/reactivex/Flowable;
+.method public static merge(LKj/b;LKj/b;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -4865,7 +4853,7 @@
     const/4 v0, 0x2
 
     .line 8
-    new-array v1, v0, [LHj/b;
+    new-array v1, v0, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -4890,18 +4878,18 @@
     return-object p0
 .end method
 
-.method public static merge(LHj/b;LHj/b;LHj/b;)Lio/reactivex/Flowable;
+.method public static merge(LKj/b;LKj/b;LKj/b;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -4940,7 +4928,7 @@
     const/4 v0, 0x3
 
     .line 12
-    new-array v1, v0, [LHj/b;
+    new-array v1, v0, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -4969,20 +4957,20 @@
     return-object p0
 .end method
 
-.method public static merge(LHj/b;LHj/b;LHj/b;LHj/b;)Lio/reactivex/Flowable;
+.method public static merge(LKj/b;LKj/b;LKj/b;LKj/b;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5026,7 +5014,7 @@
     const/4 v0, 0x4
 
     .line 17
-    new-array v1, v0, [LHj/b;
+    new-array v1, v0, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -5068,7 +5056,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5111,7 +5099,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5154,7 +5142,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;II)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5190,14 +5178,14 @@
     return-object p0
 .end method
 
-.method public static varargs mergeArray(II[LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs mergeArray(II[LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(II[",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5233,14 +5221,14 @@
     return-object p0
 .end method
 
-.method public static varargs mergeArray([LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs mergeArray([LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">([",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5276,14 +5264,14 @@
     return-object p0
 .end method
 
-.method public static varargs mergeArrayDelayError(II[LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs mergeArrayDelayError(II[LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(II[",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5319,14 +5307,14 @@
     return-object p0
 .end method
 
-.method public static varargs mergeArrayDelayError([LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs mergeArrayDelayError([LKj/b;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">([",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5364,16 +5352,16 @@
     return-object p0
 .end method
 
-.method public static mergeDelayError(LHj/b;)Lio/reactivex/Flowable;
+.method public static mergeDelayError(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5396,23 +5384,23 @@
 
     move-result v0
 
-    invoke-static {p0, v0}, Lio/reactivex/Flowable;->mergeDelayError(LHj/b;I)Lio/reactivex/Flowable;
+    invoke-static {p0, v0}, Lio/reactivex/Flowable;->mergeDelayError(LKj/b;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static mergeDelayError(LHj/b;I)Lio/reactivex/Flowable;
+.method public static mergeDelayError(LKj/b;I)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5431,7 +5419,7 @@
     .end annotation
 
     .line 5
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -5448,16 +5436,16 @@
     return-object p0
 .end method
 
-.method public static mergeDelayError(LHj/b;LHj/b;)Lio/reactivex/Flowable;
+.method public static mergeDelayError(LKj/b;LKj/b;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5491,7 +5479,7 @@
     const/4 v0, 0x2
 
     .line 8
-    new-array v1, v0, [LHj/b;
+    new-array v1, v0, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -5516,18 +5504,18 @@
     return-object p0
 .end method
 
-.method public static mergeDelayError(LHj/b;LHj/b;LHj/b;)Lio/reactivex/Flowable;
+.method public static mergeDelayError(LKj/b;LKj/b;LKj/b;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5566,7 +5554,7 @@
     const/4 v0, 0x3
 
     .line 12
-    new-array v1, v0, [LHj/b;
+    new-array v1, v0, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -5595,20 +5583,20 @@
     return-object p0
 .end method
 
-.method public static mergeDelayError(LHj/b;LHj/b;LHj/b;LHj/b;)Lio/reactivex/Flowable;
+.method public static mergeDelayError(LKj/b;LKj/b;LKj/b;LKj/b;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5652,7 +5640,7 @@
     const/4 v0, 0x4
 
     .line 17
-    new-array v1, v0, [LHj/b;
+    new-array v1, v0, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -5694,7 +5682,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5739,7 +5727,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5784,7 +5772,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;II)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -5938,7 +5926,7 @@
 
     const-string v0, "count >= 0 required but it was "
 
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -6041,7 +6029,7 @@
 
     const-string p1, "count >= 0 required but it was "
 
-    invoke-static {p2, p3, p1}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, p1}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -6050,16 +6038,16 @@
     throw p0
 .end method
 
-.method public static sequenceEqual(LHj/b;LHj/b;)Lio/reactivex/Single;
+.method public static sequenceEqual(LKj/b;LKj/b;)Lio/reactivex/Single;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Single<",
             "Ljava/lang/Boolean;",
@@ -6087,23 +6075,23 @@
 
     move-result v1
 
-    invoke-static {p0, p1, v0, v1}, Lio/reactivex/Flowable;->sequenceEqual(LHj/b;LHj/b;Lio/reactivex/functions/BiPredicate;I)Lio/reactivex/Single;
+    invoke-static {p0, p1, v0, v1}, Lio/reactivex/Flowable;->sequenceEqual(LKj/b;LKj/b;Lio/reactivex/functions/BiPredicate;I)Lio/reactivex/Single;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static sequenceEqual(LHj/b;LHj/b;I)Lio/reactivex/Single;
+.method public static sequenceEqual(LKj/b;LKj/b;I)Lio/reactivex/Single;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;I)",
             "Lio/reactivex/Single<",
             "Ljava/lang/Boolean;",
@@ -6127,23 +6115,23 @@
 
     move-result-object v0
 
-    invoke-static {p0, p1, v0, p2}, Lio/reactivex/Flowable;->sequenceEqual(LHj/b;LHj/b;Lio/reactivex/functions/BiPredicate;I)Lio/reactivex/Single;
+    invoke-static {p0, p1, v0, p2}, Lio/reactivex/Flowable;->sequenceEqual(LKj/b;LKj/b;Lio/reactivex/functions/BiPredicate;I)Lio/reactivex/Single;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static sequenceEqual(LHj/b;LHj/b;Lio/reactivex/functions/BiPredicate;)Lio/reactivex/Single;
+.method public static sequenceEqual(LKj/b;LKj/b;Lio/reactivex/functions/BiPredicate;)Lio/reactivex/Single;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
             "Lio/reactivex/functions/BiPredicate<",
             "-TT;-TT;>;)",
@@ -6169,23 +6157,23 @@
 
     move-result v0
 
-    invoke-static {p0, p1, p2, v0}, Lio/reactivex/Flowable;->sequenceEqual(LHj/b;LHj/b;Lio/reactivex/functions/BiPredicate;I)Lio/reactivex/Single;
+    invoke-static {p0, p1, p2, v0}, Lio/reactivex/Flowable;->sequenceEqual(LKj/b;LKj/b;Lio/reactivex/functions/BiPredicate;I)Lio/reactivex/Single;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static sequenceEqual(LHj/b;LHj/b;Lio/reactivex/functions/BiPredicate;I)Lio/reactivex/Single;
+.method public static sequenceEqual(LKj/b;LKj/b;Lio/reactivex/functions/BiPredicate;I)Lio/reactivex/Single;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
             "Lio/reactivex/functions/BiPredicate<",
             "-TT;-TT;>;I)",
@@ -6232,7 +6220,7 @@
     .line 7
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableSequenceEqualSingle;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lio/reactivex/internal/operators/flowable/FlowableSequenceEqualSingle;-><init>(LHj/b;LHj/b;Lio/reactivex/functions/BiPredicate;I)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lio/reactivex/internal/operators/flowable/FlowableSequenceEqualSingle;-><init>(LKj/b;LKj/b;Lio/reactivex/functions/BiPredicate;I)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Single;)Lio/reactivex/Single;
 
@@ -6241,16 +6229,16 @@
     return-object p0
 .end method
 
-.method public static switchOnNext(LHj/b;)Lio/reactivex/Flowable;
+.method public static switchOnNext(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -6269,7 +6257,7 @@
     .end annotation
 
     .line 2
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -6284,16 +6272,16 @@
     return-object p0
 .end method
 
-.method public static switchOnNext(LHj/b;I)Lio/reactivex/Flowable;
+.method public static switchOnNext(LKj/b;I)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -6312,7 +6300,7 @@
     .end annotation
 
     .line 1
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -6327,16 +6315,16 @@
     return-object p0
 .end method
 
-.method public static switchOnNextDelayError(LHj/b;)Lio/reactivex/Flowable;
+.method public static switchOnNextDelayError(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -6359,23 +6347,23 @@
 
     move-result v0
 
-    invoke-static {p0, v0}, Lio/reactivex/Flowable;->switchOnNextDelayError(LHj/b;I)Lio/reactivex/Flowable;
+    invoke-static {p0, v0}, Lio/reactivex/Flowable;->switchOnNextDelayError(LKj/b;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static switchOnNextDelayError(LHj/b;I)Lio/reactivex/Flowable;
+.method public static switchOnNextDelayError(LKj/b;I)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -6394,7 +6382,7 @@
     .end annotation
 
     .line 2
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -6409,13 +6397,13 @@
     return-object p0
 .end method
 
-.method private timeout0(JLjava/util/concurrent/TimeUnit;LHj/b;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+.method private timeout0(JLjava/util/concurrent/TimeUnit;LKj/b;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
             "Ljava/util/concurrent/TimeUnit;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;",
             "Lio/reactivex/Scheduler;",
             ")",
@@ -6435,9 +6423,7 @@
     invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 3
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableTimeoutTimed;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableTimeoutTimed;
 
     move-object v2, p0
 
@@ -6445,20 +6431,20 @@
 
     move-object v5, p3
 
-    move-object v6, p5
-
     move-object v7, p4
 
-    invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/flowable/FlowableTimeoutTimed;-><init>(Lio/reactivex/Flowable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;LHj/b;)V
+    move-object v6, p5
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/flowable/FlowableTimeoutTimed;-><init>(Lio/reactivex/Flowable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;LKj/b;)V
+
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private timeout0(LHj/b;Lio/reactivex/functions/Function;LHj/b;)Lio/reactivex/Flowable;
+.method private timeout0(LKj/b;Lio/reactivex/functions/Function;LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -6467,13 +6453,13 @@
             "V:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "TV;>;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -6488,7 +6474,7 @@
     .line 5
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableTimeout;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lio/reactivex/internal/operators/flowable/FlowableTimeout;-><init>(Lio/reactivex/Flowable;LHj/b;Lio/reactivex/functions/Function;LHj/b;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lio/reactivex/internal/operators/flowable/FlowableTimeout;-><init>(Lio/reactivex/Flowable;LKj/b;Lio/reactivex/functions/Function;LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -6589,14 +6575,14 @@
     return-object p0
 .end method
 
-.method public static unsafeCreate(LHj/b;)Lio/reactivex/Flowable;
+.method public static unsafeCreate(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -6627,7 +6613,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableFromPublisher;
 
-    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/flowable/FlowableFromPublisher;-><init>(LHj/b;)V
+    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/flowable/FlowableFromPublisher;-><init>(LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -6658,7 +6644,7 @@
             "+TD;>;",
             "Lio/reactivex/functions/Function<",
             "-TD;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;",
             "Lio/reactivex/functions/Consumer<",
             "-TD;>;)",
@@ -6701,7 +6687,7 @@
             "+TD;>;",
             "Lio/reactivex/functions/Function<",
             "-TD;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;",
             "Lio/reactivex/functions/Consumer<",
             "-TD;>;Z)",
@@ -6751,7 +6737,7 @@
     return-object p0
 .end method
 
-.method public static zip(LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function9;)Lio/reactivex/Flowable;
+.method public static zip(LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function9;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -6776,23 +6762,23 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT4;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT5;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT6;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT7;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT8;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT9;>;",
             "Lio/reactivex/functions/Function9<",
             "-TT1;-TT2;-TT3;-TT4;-TT5;-TT6;-TT7;-TT8;-TT9;+TR;>;)",
@@ -6871,7 +6857,7 @@
 
     const/16 v1, 0x9
 
-    new-array v1, v1, [LHj/b;
+    new-array v1, v1, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -6909,14 +6895,14 @@
 
     aput-object p8, v1, p0
 
-    invoke-static {p9, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p9, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static zip(LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function8;)Lio/reactivex/Flowable;
+.method public static zip(LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function8;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -6939,21 +6925,21 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT4;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT5;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT6;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT7;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT8;>;",
             "Lio/reactivex/functions/Function8<",
             "-TT1;-TT2;-TT3;-TT4;-TT5;-TT6;-TT7;-TT8;+TR;>;)",
@@ -7027,7 +7013,7 @@
 
     const/16 v1, 0x8
 
-    new-array v1, v1, [LHj/b;
+    new-array v1, v1, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -7061,14 +7047,14 @@
 
     aput-object p7, v1, p0
 
-    invoke-static {p8, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p8, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static zip(LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function7;)Lio/reactivex/Flowable;
+.method public static zip(LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function7;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -7089,19 +7075,19 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT4;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT5;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT6;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT7;>;",
             "Lio/reactivex/functions/Function7<",
             "-TT1;-TT2;-TT3;-TT4;-TT5;-TT6;-TT7;+TR;>;)",
@@ -7170,7 +7156,7 @@
 
     const/4 v1, 0x7
 
-    new-array v1, v1, [LHj/b;
+    new-array v1, v1, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -7200,14 +7186,14 @@
 
     aput-object p6, v1, p0
 
-    invoke-static {p7, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p7, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static zip(LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function6;)Lio/reactivex/Flowable;
+.method public static zip(LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function6;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -7226,17 +7212,17 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT4;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT5;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT6;>;",
             "Lio/reactivex/functions/Function6<",
             "-TT1;-TT2;-TT3;-TT4;-TT5;-TT6;+TR;>;)",
@@ -7300,7 +7286,7 @@
 
     const/4 v1, 0x6
 
-    new-array v1, v1, [LHj/b;
+    new-array v1, v1, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -7326,14 +7312,14 @@
 
     aput-object p5, v1, p0
 
-    invoke-static {p6, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p6, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static zip(LHj/b;LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function5;)Lio/reactivex/Flowable;
+.method public static zip(LKj/b;LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function5;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -7350,15 +7336,15 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT4;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT5;>;",
             "Lio/reactivex/functions/Function5<",
             "-TT1;-TT2;-TT3;-TT4;-TT5;+TR;>;)",
@@ -7417,7 +7403,7 @@
 
     const/4 v1, 0x5
 
-    new-array v1, v1, [LHj/b;
+    new-array v1, v1, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -7439,14 +7425,14 @@
 
     aput-object p4, v1, p0
 
-    invoke-static {p5, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p5, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static zip(LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function4;)Lio/reactivex/Flowable;
+.method public static zip(LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function4;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -7461,13 +7447,13 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT4;>;",
             "Lio/reactivex/functions/Function4<",
             "-TT1;-TT2;-TT3;-TT4;+TR;>;)",
@@ -7521,7 +7507,7 @@
 
     const/4 v1, 0x4
 
-    new-array v1, v1, [LHj/b;
+    new-array v1, v1, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -7539,14 +7525,14 @@
 
     aput-object p3, v1, p0
 
-    invoke-static {p4, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p4, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static zip(LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function3;)Lio/reactivex/Flowable;
+.method public static zip(LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function3;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -7559,11 +7545,11 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT3;>;",
             "Lio/reactivex/functions/Function3<",
             "-TT1;-TT2;-TT3;+TR;>;)",
@@ -7612,7 +7598,7 @@
 
     const/4 v1, 0x3
 
-    new-array v1, v1, [LHj/b;
+    new-array v1, v1, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -7626,14 +7612,14 @@
 
     aput-object p2, v1, p0
 
-    invoke-static {p3, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p3, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static zip(LHj/b;LHj/b;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
+.method public static zip(LKj/b;LKj/b;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -7644,9 +7630,9 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT1;-TT2;+TR;>;)",
@@ -7690,7 +7676,7 @@
 
     const/4 v1, 0x2
 
-    new-array v1, v1, [LHj/b;
+    new-array v1, v1, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -7700,14 +7686,14 @@
 
     aput-object p1, v1, p0
 
-    invoke-static {p2, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p2, v2, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static zip(LHj/b;LHj/b;Lio/reactivex/functions/BiFunction;Z)Lio/reactivex/Flowable;
+.method public static zip(LKj/b;LKj/b;Lio/reactivex/functions/BiFunction;Z)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -7718,9 +7704,9 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT1;-TT2;+TR;>;Z)",
@@ -7764,7 +7750,7 @@
 
     const/4 v1, 0x2
 
-    new-array v1, v1, [LHj/b;
+    new-array v1, v1, [LKj/b;
 
     const/4 v2, 0x0
 
@@ -7774,14 +7760,14 @@
 
     aput-object p1, v1, p0
 
-    invoke-static {p2, p3, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p2, p3, v0, v1}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static zip(LHj/b;LHj/b;Lio/reactivex/functions/BiFunction;ZI)Lio/reactivex/Flowable;
+.method public static zip(LKj/b;LKj/b;Lio/reactivex/functions/BiFunction;ZI)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -7792,9 +7778,9 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT2;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT1;-TT2;+TR;>;ZI)",
@@ -7834,7 +7820,7 @@
 
     const/4 v0, 0x2
 
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -7844,14 +7830,14 @@
 
     aput-object p1, v0, p0
 
-    invoke-static {p2, p3, p4, v0}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p2, p3, p4, v0}, Lio/reactivex/Flowable;->zipArray(Lio/reactivex/functions/Function;ZI[LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static zip(LHj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
+.method public static zip(LKj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -7860,9 +7846,9 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -7893,7 +7879,7 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 5
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -7923,7 +7909,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -7959,7 +7945,7 @@
     invoke-static {p0, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 3
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableZip;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableZip;
 
     invoke-static {}, Lio/reactivex/Flowable;->bufferSize()I
 
@@ -7969,22 +7955,20 @@
 
     const/4 v2, 0x0
 
-    move-object v1, v0
-
     move-object v3, p0
 
     move-object v4, p1
 
-    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableZip;-><init>([LHj/b;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
+    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableZip;-><init>([LKj/b;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static varargs zipArray(Lio/reactivex/functions/Function;ZI[LHj/b;)Lio/reactivex/Flowable;
+.method public static varargs zipArray(Lio/reactivex/functions/Function;ZI[LKj/b;)Lio/reactivex/Flowable;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -7997,7 +7981,7 @@
             "-[",
             "Ljava/lang/Object;",
             "+TR;>;ZI[",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -8037,23 +8021,21 @@
 
     invoke-static {p2, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableZip;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableZip;
 
     const/4 v3, 0x0
 
-    move-object v1, v0
-
-    move-object v2, p3
-
     move-object v4, p0
-
-    move v5, p2
 
     move v6, p1
 
-    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableZip;-><init>([LHj/b;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
+    move v5, p2
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    move-object v2, p3
+
+    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableZip;-><init>([LKj/b;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
+
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -8071,7 +8053,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -8108,23 +8090,21 @@
 
     invoke-static {p3, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableZip;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableZip;
 
     const/4 v2, 0x0
-
-    move-object v1, v0
 
     move-object v3, p0
 
     move-object v4, p1
 
-    move v5, p3
-
     move v6, p2
 
-    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableZip;-><init>([LHj/b;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
+    move v5, p3
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableZip;-><init>([LKj/b;Ljava/lang/Iterable;Lio/reactivex/functions/Function;IZ)V
+
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -8175,12 +8155,12 @@
     return-object p0
 .end method
 
-.method public final ambWith(LHj/b;)Lio/reactivex/Flowable;
+.method public final ambWith(LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -8207,7 +8187,7 @@
 
     const/4 v0, 0x2
 
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -8217,7 +8197,7 @@
 
     aput-object p1, v0, p0
 
-    invoke-static {v0}, Lio/reactivex/Flowable;->ambArray([LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {v0}, Lio/reactivex/Flowable;->ambArray([LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -8387,7 +8367,7 @@
 
     if-eqz p0, :cond_0
 
-    move-object p1, p0
+    return-object p0
 
     :cond_0
     return-object p1
@@ -8602,7 +8582,7 @@
 
     if-eqz p0, :cond_0
 
-    move-object p1, p0
+    return-object p0
 
     :cond_0
     return-object p1
@@ -8631,7 +8611,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/flowable/BlockingFlowableLatest;
 
-    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/flowable/BlockingFlowableLatest;-><init>(LHj/b;)V
+    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/flowable/BlockingFlowableLatest;-><init>(LKj/b;)V
 
     return-object v0
 .end method
@@ -8687,7 +8667,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/flowable/BlockingFlowableNext;
 
-    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/flowable/BlockingFlowableNext;-><init>(LHj/b;)V
+    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/flowable/BlockingFlowableNext;-><init>(LKj/b;)V
 
     return-object v0
 .end method
@@ -8765,17 +8745,17 @@
     .end annotation
 
     .line 1
-    invoke-static {p0}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LHj/b;)V
+    invoke-static {p0}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LKj/b;)V
 
     return-void
 .end method
 
-.method public final blockingSubscribe(LHj/c;)V
+.method public final blockingSubscribe(LKj/c;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/c<",
+            "LKj/c<",
             "-TT;>;)V"
         }
     .end annotation
@@ -8789,7 +8769,7 @@
     .end annotation
 
     .line 8
-    invoke-static {p0, p1}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LHj/b;LHj/c;)V
+    invoke-static {p0, p1}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LKj/b;LKj/c;)V
 
     return-void
 .end method
@@ -8817,7 +8797,7 @@
 
     sget-object v1, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
 
-    invoke-static {p0, p1, v0, v1}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LHj/b;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;)V
+    invoke-static {p0, p1, v0, v1}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LKj/b;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;)V
 
     return-void
 .end method
@@ -8845,7 +8825,7 @@
 
     sget-object v1, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
 
-    invoke-static {p0, p1, v0, v1, p2}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LHj/b;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;I)V
+    invoke-static {p0, p1, v0, v1, p2}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LKj/b;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;I)V
 
     return-void
 .end method
@@ -8875,7 +8855,7 @@
     .line 4
     sget-object v0, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
 
-    invoke-static {p0, p1, p2, v0}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LHj/b;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;)V
+    invoke-static {p0, p1, p2, v0}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LKj/b;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;)V
 
     return-void
 .end method
@@ -8905,7 +8885,7 @@
     .line 5
     sget-object v0, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
 
-    invoke-static {p0, p1, p2, v0, p3}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LHj/b;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;I)V
+    invoke-static {p0, p1, p2, v0, p3}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LKj/b;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;I)V
 
     return-void
 .end method
@@ -8935,7 +8915,7 @@
     .end annotation
 
     .line 6
-    invoke-static {p0, p1, p2, p3}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LHj/b;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;)V
+    invoke-static {p0, p1, p2, p3}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LKj/b;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;)V
 
     return-void
 .end method
@@ -8965,7 +8945,7 @@
     .end annotation
 
     .line 7
-    invoke-static {p0, p1, p2, p3, p4}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LHj/b;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;I)V
+    invoke-static {p0, p1, p2, p3, p4}, Lio/reactivex/internal/operators/flowable/FlowableBlockingSubscribe;->subscribe(LKj/b;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Consumer;Lio/reactivex/functions/Action;I)V
 
     return-void
 .end method
@@ -9269,13 +9249,11 @@
     invoke-static {v9, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 13
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableBufferTimed;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableBufferTimed;
 
     const v10, 0x7fffffff
 
     const/4 v11, 0x0
-
-    move-object v1, v0
 
     move-object v2, p0
 
@@ -9285,11 +9263,11 @@
 
     invoke-direct/range {v1 .. v11}, Lio/reactivex/internal/operators/flowable/FlowableBufferTimed;-><init>(Lio/reactivex/Flowable;JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Ljava/util/concurrent/Callable;IZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public final buffer(JLjava/util/concurrent/TimeUnit;)Lio/reactivex/Flowable;
@@ -9509,8 +9487,6 @@
     .line 17
     const-string v0, "unit is null"
 
-    move-object v7, p3
-
     invoke-static {p3, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 18
@@ -9535,35 +9511,35 @@
     invoke-static {v10, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 21
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableBufferTimed;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableBufferTimed;
 
-    move-object v1, v0
+    move-wide v5, p1
 
     move-object v2, p0
 
     move-wide v3, p1
 
-    move-wide v5, p1
+    move-object v7, p3
 
     move/from16 v11, p7
 
     invoke-direct/range {v1 .. v11}, Lio/reactivex/internal/operators/flowable/FlowableBufferTimed;-><init>(Lio/reactivex/Flowable;JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Ljava/util/concurrent/Callable;IZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
-.method public final buffer(LHj/b;)Lio/reactivex/Flowable;
+.method public final buffer(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<B:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TB;>;)",
             "Lio/reactivex/Flowable<",
             "Ljava/util/List<",
@@ -9587,21 +9563,21 @@
 
     move-result-object v0
 
-    invoke-virtual {p0, p1, v0}, Lio/reactivex/Flowable;->buffer(LHj/b;Ljava/util/concurrent/Callable;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, p1, v0}, Lio/reactivex/Flowable;->buffer(LKj/b;Ljava/util/concurrent/Callable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final buffer(LHj/b;I)Lio/reactivex/Flowable;
+.method public final buffer(LKj/b;I)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<B:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TB;>;I)",
             "Lio/reactivex/Flowable<",
             "Ljava/util/List<",
@@ -9630,14 +9606,14 @@
 
     move-result-object p2
 
-    invoke-virtual {p0, p1, p2}, Lio/reactivex/Flowable;->buffer(LHj/b;Ljava/util/concurrent/Callable;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, p1, p2}, Lio/reactivex/Flowable;->buffer(LKj/b;Ljava/util/concurrent/Callable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final buffer(LHj/b;Ljava/util/concurrent/Callable;)Lio/reactivex/Flowable;
+.method public final buffer(LKj/b;Ljava/util/concurrent/Callable;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -9646,7 +9622,7 @@
             "U::",
             "Ljava/util/Collection<",
             "-TT;>;>(",
-            "LHj/b<",
+            "LKj/b<",
             "TB;>;",
             "Ljava/util/concurrent/Callable<",
             "TU;>;)",
@@ -9679,7 +9655,7 @@
     .line 33
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableBufferExactBoundary;
 
-    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/flowable/FlowableBufferExactBoundary;-><init>(Lio/reactivex/Flowable;LHj/b;Ljava/util/concurrent/Callable;)V
+    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/flowable/FlowableBufferExactBoundary;-><init>(Lio/reactivex/Flowable;LKj/b;Ljava/util/concurrent/Callable;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -9701,7 +9677,7 @@
             "+TTOpening;>;",
             "Lio/reactivex/functions/Function<",
             "-TTOpening;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TTClosing;>;>;)",
             "Lio/reactivex/Flowable<",
             "Ljava/util/List<",
@@ -9747,7 +9723,7 @@
             "+TTOpening;>;",
             "Lio/reactivex/functions/Function<",
             "-TTOpening;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TTClosing;>;>;",
             "Ljava/util/concurrent/Callable<",
             "TU;>;)",
@@ -9785,7 +9761,7 @@
     .line 27
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableBufferBoundary;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lio/reactivex/internal/operators/flowable/FlowableBufferBoundary;-><init>(Lio/reactivex/Flowable;LHj/b;Lio/reactivex/functions/Function;Ljava/util/concurrent/Callable;)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lio/reactivex/internal/operators/flowable/FlowableBufferBoundary;-><init>(Lio/reactivex/Flowable;LKj/b;Lio/reactivex/functions/Function;Ljava/util/concurrent/Callable;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -9803,7 +9779,7 @@
             ">(",
             "Ljava/util/concurrent/Callable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "TB;>;>;)",
             "Lio/reactivex/Flowable<",
             "Ljava/util/List<",
@@ -9845,7 +9821,7 @@
             "-TT;>;>(",
             "Ljava/util/concurrent/Callable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "TB;>;>;",
             "Ljava/util/concurrent/Callable<",
             "TU;>;)",
@@ -10121,11 +10097,11 @@
 
     check-cast p1, Lio/reactivex/FlowableTransformer;
 
-    invoke-interface {p1, p0}, Lio/reactivex/FlowableTransformer;->apply(Lio/reactivex/Flowable;)LHj/b;
+    invoke-interface {p1, p0}, Lio/reactivex/FlowableTransformer;->apply(Lio/reactivex/Flowable;)LKj/b;
 
     move-result-object p0
 
-    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0}, Lio/reactivex/Flowable;->fromPublisher(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -10141,7 +10117,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -10178,7 +10154,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -10476,7 +10452,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -10515,7 +10491,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;IZ)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -10607,7 +10583,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -10650,7 +10626,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;II)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -10687,11 +10663,9 @@
     invoke-static {p3, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEager;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEager;
 
     sget-object v6, Lio/reactivex/internal/util/ErrorMode;->IMMEDIATE:Lio/reactivex/internal/util/ErrorMode;
-
-    move-object v1, v0
 
     move-object v2, p0
 
@@ -10703,7 +10677,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEager;-><init>(Lio/reactivex/Flowable;Lio/reactivex/functions/Function;IILio/reactivex/internal/util/ErrorMode;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -10719,7 +10693,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;IIZ)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -10756,13 +10730,21 @@
     invoke-static {p3, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEager;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEager;
 
     if-eqz p4, :cond_0
 
     sget-object p4, Lio/reactivex/internal/util/ErrorMode;->END:Lio/reactivex/internal/util/ErrorMode;
 
     :goto_0
+    move-object v2, p0
+
+    move-object v3, p1
+
+    move v4, p2
+
+    move v5, p3
+
     move-object v6, p4
 
     goto :goto_1
@@ -10773,19 +10755,9 @@
     goto :goto_0
 
     :goto_1
-    move-object v1, v0
-
-    move-object v2, p0
-
-    move-object v3, p1
-
-    move v4, p2
-
-    move v5, p3
-
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableConcatMapEager;-><init>(Lio/reactivex/Flowable;Lio/reactivex/functions/Function;IILio/reactivex/internal/util/ErrorMode;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -10801,7 +10773,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;Z)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -11382,12 +11354,12 @@
     return-object p0
 .end method
 
-.method public final concatWith(LHj/b;)Lio/reactivex/Flowable;
+.method public final concatWith(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -11414,7 +11386,7 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 2
-    invoke-static {p0, p1}, Lio/reactivex/Flowable;->concat(LHj/b;LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0, p1}, Lio/reactivex/Flowable;->concat(LKj/b;LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -11701,9 +11673,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 6
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableDebounceTimed;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableDebounceTimed;
 
     move-object v2, p0
 
@@ -11715,7 +11685,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableDebounceTimed;-><init>(Lio/reactivex/Flowable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -11731,7 +11701,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -11801,7 +11771,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->switchIfEmpty(LHj/b;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->switchIfEmpty(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -11931,15 +11901,13 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 8
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableDelay;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableDelay;
 
-    const-wide/16 v1, 0x0
+    const-wide/16 v2, 0x0
 
-    invoke-static {v1, v2, p1, p2}, Ljava/lang/Math;->max(JJ)J
+    invoke-static {v2, v3, p1, p2}, Ljava/lang/Math;->max(JJ)J
 
     move-result-wide v3
-
-    move-object v1, v0
 
     move-object v2, p0
 
@@ -11951,7 +11919,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/flowable/FlowableDelay;-><init>(Lio/reactivex/Flowable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Z)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -12001,7 +11969,7 @@
     return-object p0
 .end method
 
-.method public final delay(LHj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
+.method public final delay(LKj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -12010,11 +11978,11 @@
             "V:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "TV;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -12033,7 +12001,7 @@
     .end annotation
 
     .line 9
-    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->delaySubscription(LHj/b;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->delaySubscription(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -12053,7 +12021,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -12155,21 +12123,21 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->delaySubscription(LHj/b;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->delaySubscription(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final delaySubscription(LHj/b;)Lio/reactivex/Flowable;
+.method public final delaySubscription(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<U:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -12198,7 +12166,7 @@
     .line 2
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableDelaySubscriptionOther;
 
-    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/flowable/FlowableDelaySubscriptionOther;-><init>(LHj/b;LHj/b;)V
+    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/flowable/FlowableDelaySubscriptionOther;-><init>(LKj/b;LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -12739,12 +12707,12 @@
     return-object p0
 .end method
 
-.method public final doOnEach(LHj/c;)Lio/reactivex/Flowable;
+.method public final doOnEach(LKj/c;)Lio/reactivex/Flowable;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/c<",
+            "LKj/c<",
             "-TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -12771,17 +12739,17 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 12
-    invoke-static {p1}, Lio/reactivex/internal/operators/flowable/FlowableInternalHelper;->subscriberOnNext(LHj/c;)Lio/reactivex/functions/Consumer;
+    invoke-static {p1}, Lio/reactivex/internal/operators/flowable/FlowableInternalHelper;->subscriberOnNext(LKj/c;)Lio/reactivex/functions/Consumer;
 
     move-result-object v0
 
     .line 13
-    invoke-static {p1}, Lio/reactivex/internal/operators/flowable/FlowableInternalHelper;->subscriberOnError(LHj/c;)Lio/reactivex/functions/Consumer;
+    invoke-static {p1}, Lio/reactivex/internal/operators/flowable/FlowableInternalHelper;->subscriberOnError(LKj/c;)Lio/reactivex/functions/Consumer;
 
     move-result-object v1
 
     .line 14
-    invoke-static {p1}, Lio/reactivex/internal/operators/flowable/FlowableInternalHelper;->subscriberOnComplete(LHj/c;)Lio/reactivex/functions/Action;
+    invoke-static {p1}, Lio/reactivex/internal/operators/flowable/FlowableInternalHelper;->subscriberOnComplete(LKj/c;)Lio/reactivex/functions/Action;
 
     move-result-object p1
 
@@ -12898,7 +12866,7 @@
             "(",
             "Lio/reactivex/functions/Consumer<",
             "-",
-            "LHj/d;",
+            "LKj/d;",
             ">;",
             "Lio/reactivex/functions/LongConsumer;",
             "Lio/reactivex/functions/Action;",
@@ -13024,7 +12992,7 @@
             "(",
             "Lio/reactivex/functions/Consumer<",
             "-",
-            "LHj/d;",
+            "LKj/d;",
             ">;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -13138,7 +13106,7 @@
     const-string v0, "index >= 0 required but it was "
 
     .line 3
-    invoke-static {p1, p2, v0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -13201,7 +13169,7 @@
     const-string p3, "index >= 0 required but it was "
 
     .line 12
-    invoke-static {p1, p2, p3}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p3}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -13255,7 +13223,7 @@
 
     const-string v0, "index >= 0 required but it was "
 
-    invoke-static {p1, p2, v0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -13404,7 +13372,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -13449,7 +13417,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -13492,7 +13460,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TU;>;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT;-TU;+TR;>;)",
@@ -13547,7 +13515,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TU;>;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT;-TU;+TR;>;I)",
@@ -13600,7 +13568,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TU;>;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT;-TU;+TR;>;Z)",
@@ -13655,7 +13623,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TU;>;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT;-TU;+TR;>;ZI)",
@@ -13708,7 +13676,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TU;>;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT;-TU;+TR;>;ZII)",
@@ -13772,17 +13740,17 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;",
             "Lio/reactivex/functions/Function<",
             "-",
             "Ljava/lang/Throwable;",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;",
             "Ljava/util/concurrent/Callable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -13823,7 +13791,7 @@
 
     invoke-direct {v0, p0, p1, p2, p3}, Lio/reactivex/internal/operators/flowable/FlowableMapNotification;-><init>(Lio/reactivex/Flowable;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;Ljava/util/concurrent/Callable;)V
 
-    invoke-static {v0}, Lio/reactivex/Flowable;->merge(LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {v0}, Lio/reactivex/Flowable;->merge(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -13839,16 +13807,16 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;",
             "Lio/reactivex/functions/Function<",
             "Ljava/lang/Throwable;",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;",
             "Ljava/util/concurrent/Callable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -13889,7 +13857,7 @@
 
     invoke-direct {v0, p0, p1, p2, p3}, Lio/reactivex/internal/operators/flowable/FlowableMapNotification;-><init>(Lio/reactivex/Flowable;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;Ljava/util/concurrent/Callable;)V
 
-    invoke-static {v0, p4}, Lio/reactivex/Flowable;->merge(LHj/b;I)Lio/reactivex/Flowable;
+    invoke-static {v0, p4}, Lio/reactivex/Flowable;->merge(LKj/b;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -13905,7 +13873,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;Z)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -13948,7 +13916,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;ZI)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -13979,7 +13947,7 @@
 .end method
 
 .method public final flatMap(Lio/reactivex/functions/Function;ZII)Lio/reactivex/Flowable;
-    .locals 7
+    .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
@@ -13987,7 +13955,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;ZII)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -14054,9 +14022,7 @@
 
     .line 12
     :cond_1
-    new-instance v6, Lio/reactivex/internal/operators/flowable/FlowableFlatMap;
-
-    move-object v0, v6
+    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableFlatMap;
 
     move-object v1, p0
 
@@ -14070,7 +14036,7 @@
 
     invoke-direct/range {v0 .. v5}, Lio/reactivex/internal/operators/flowable/FlowableFlatMap;-><init>(Lio/reactivex/Flowable;Lio/reactivex/functions/Function;ZII)V
 
-    invoke-static {v6}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -14908,11 +14874,9 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 8
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableGroupBy;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableGroupBy;
 
     const/4 v7, 0x0
-
-    move-object v1, v0
 
     move-object v2, p0
 
@@ -14920,13 +14884,13 @@
 
     move-object v4, p2
 
-    move v5, p4
-
     move v6, p3
+
+    move v5, p4
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/flowable/FlowableGroupBy;-><init>(Lio/reactivex/Flowable;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;IZLio/reactivex/functions/Function;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -14996,9 +14960,7 @@
     invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 13
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableGroupBy;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableGroupBy;
 
     move-object v2, p0
 
@@ -15006,15 +14968,15 @@
 
     move-object v4, p2
 
-    move v5, p4
-
     move v6, p3
+
+    move v5, p4
 
     move-object v7, p5
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/flowable/FlowableGroupBy;-><init>(Lio/reactivex/Flowable;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;IZLio/reactivex/functions/Function;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -15063,7 +15025,7 @@
     return-object p0
 .end method
 
-.method public final groupJoin(LHj/b;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
+.method public final groupJoin(LKj/b;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -15076,17 +15038,17 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TTRight;>;",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "TT",
             "LeftEnd;",
             ">;>;",
             "Lio/reactivex/functions/Function<",
             "-TTRight;+",
-            "LHj/b<",
+            "LKj/b<",
             "TTRightEnd;>;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT;-",
@@ -15127,9 +15089,7 @@
 
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableGroupJoin;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableGroupJoin;
 
     move-object v2, p0
 
@@ -15141,9 +15101,9 @@
 
     move-object v6, p4
 
-    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableGroupJoin;-><init>(Lio/reactivex/Flowable;LHj/b;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;Lio/reactivex/functions/BiFunction;)V
+    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableGroupJoin;-><init>(Lio/reactivex/Flowable;LKj/b;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;Lio/reactivex/functions/BiFunction;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -15239,7 +15199,7 @@
     return-object p0
 .end method
 
-.method public final join(LHj/b;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
+.method public final join(LKj/b;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -15252,17 +15212,17 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TTRight;>;",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "TT",
             "LeftEnd;",
             ">;>;",
             "Lio/reactivex/functions/Function<",
             "-TTRight;+",
-            "LHj/b<",
+            "LKj/b<",
             "TTRightEnd;>;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT;-TTRight;+TR;>;)",
@@ -15301,9 +15261,7 @@
 
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableJoin;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableJoin;
 
     move-object v2, p0
 
@@ -15315,9 +15273,9 @@
 
     move-object v6, p4
 
-    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableJoin;-><init>(Lio/reactivex/Flowable;LHj/b;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;Lio/reactivex/functions/BiFunction;)V
+    invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableJoin;-><init>(Lio/reactivex/Flowable;LKj/b;Lio/reactivex/functions/Function;Lio/reactivex/functions/Function;Lio/reactivex/functions/BiFunction;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -15354,7 +15312,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableLastSingle;
 
-    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/flowable/FlowableLastSingle;-><init>(LHj/b;Ljava/lang/Object;)V
+    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/flowable/FlowableLastSingle;-><init>(LKj/b;Ljava/lang/Object;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Single;)Lio/reactivex/Single;
 
@@ -15386,7 +15344,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableLastMaybe;
 
-    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/flowable/FlowableLastMaybe;-><init>(LHj/b;)V
+    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/flowable/FlowableLastMaybe;-><init>(LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Maybe;)Lio/reactivex/Maybe;
 
@@ -15420,7 +15378,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, Lio/reactivex/internal/operators/flowable/FlowableLastSingle;-><init>(LHj/b;Ljava/lang/Object;)V
+    invoke-direct {v0, p0, v1}, Lio/reactivex/internal/operators/flowable/FlowableLastSingle;-><init>(LKj/b;Ljava/lang/Object;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Single;)Lio/reactivex/Single;
 
@@ -15514,7 +15472,7 @@
 
     const-string v0, "count >= 0 required but it was "
 
-    invoke-static {p1, p2, v0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -15599,12 +15557,12 @@
     return-object p0
 .end method
 
-.method public final mergeWith(LHj/b;)Lio/reactivex/Flowable;
+.method public final mergeWith(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -15631,7 +15589,7 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 2
-    invoke-static {p0, p1}, Lio/reactivex/Flowable;->merge(LHj/b;LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {p0, p1}, Lio/reactivex/Flowable;->merge(LKj/b;LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -16105,23 +16063,21 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 6
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableOnBackpressureBuffer;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableOnBackpressureBuffer;
 
     sget-object v6, Lio/reactivex/internal/functions/Functions;->EMPTY_ACTION:Lio/reactivex/functions/Action;
-
-    move-object v1, v0
 
     move-object v2, p0
 
     move v3, p1
 
-    move v4, p3
-
     move v5, p2
+
+    move v4, p3
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableOnBackpressureBuffer;-><init>(Lio/reactivex/Flowable;IZZLio/reactivex/functions/Action;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -16165,23 +16121,21 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 9
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableOnBackpressureBuffer;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableOnBackpressureBuffer;
 
     move-object v2, p0
 
     move v3, p1
 
-    move v4, p3
-
     move v5, p2
+
+    move v4, p3
 
     move-object v6, p4
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableOnBackpressureBuffer;-><init>(Lio/reactivex/Flowable;IZZLio/reactivex/functions/Action;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -16226,9 +16180,7 @@
     invoke-static {p1, p2, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(JLjava/lang/String;)J
 
     .line 13
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableOnBackpressureBufferStrategy;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableOnBackpressureBufferStrategy;
 
     move-object v2, p0
 
@@ -16240,7 +16192,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableOnBackpressureBufferStrategy;-><init>(Lio/reactivex/Flowable;JLio/reactivex/functions/Action;Lio/reactivex/BackpressureOverflowStrategy;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -16390,12 +16342,12 @@
     return-object p0
 .end method
 
-.method public final onErrorResumeNext(LHj/b;)Lio/reactivex/Flowable;
+.method public final onErrorResumeNext(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -16442,7 +16394,7 @@
             "-",
             "Ljava/lang/Throwable;",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -16564,12 +16516,12 @@
     return-object p0
 .end method
 
-.method public final onExceptionResumeNext(LHj/b;)Lio/reactivex/Flowable;
+.method public final onExceptionResumeNext(LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -16665,7 +16617,7 @@
     .end annotation
 
     .line 1
-    invoke-static {p0}, Lio/reactivex/parallel/ParallelFlowable;->from(LHj/b;)Lio/reactivex/parallel/ParallelFlowable;
+    invoke-static {p0}, Lio/reactivex/parallel/ParallelFlowable;->from(LKj/b;)Lio/reactivex/parallel/ParallelFlowable;
 
     move-result-object p0
 
@@ -16699,7 +16651,7 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 3
-    invoke-static {p0, p1}, Lio/reactivex/parallel/ParallelFlowable;->from(LHj/b;I)Lio/reactivex/parallel/ParallelFlowable;
+    invoke-static {p0, p1}, Lio/reactivex/parallel/ParallelFlowable;->from(LKj/b;I)Lio/reactivex/parallel/ParallelFlowable;
 
     move-result-object p0
 
@@ -16738,7 +16690,7 @@
     invoke-static {p2, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 6
-    invoke-static {p0, p1, p2}, Lio/reactivex/parallel/ParallelFlowable;->from(LHj/b;II)Lio/reactivex/parallel/ParallelFlowable;
+    invoke-static {p0, p1, p2}, Lio/reactivex/parallel/ParallelFlowable;->from(LKj/b;II)Lio/reactivex/parallel/ParallelFlowable;
 
     move-result-object p0
 
@@ -16756,7 +16708,7 @@
             "-",
             "Lio/reactivex/Flowable<",
             "TT;>;+",
-            "LHj/b<",
+            "LKj/b<",
             "TR;>;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -16797,7 +16749,7 @@
             "-",
             "Lio/reactivex/Flowable<",
             "TT;>;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -17025,7 +16977,7 @@
     .line 5
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableReduceSeedSingle;
 
-    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/flowable/FlowableReduceSeedSingle;-><init>(LHj/b;Ljava/lang/Object;Lio/reactivex/functions/BiFunction;)V
+    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/flowable/FlowableReduceSeedSingle;-><init>(LKj/b;Ljava/lang/Object;Lio/reactivex/functions/BiFunction;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Single;)Lio/reactivex/Single;
 
@@ -17074,7 +17026,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableReduceWithSingle;
 
-    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/flowable/FlowableReduceWithSingle;-><init>(LHj/b;Ljava/util/concurrent/Callable;Lio/reactivex/functions/BiFunction;)V
+    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/flowable/FlowableReduceWithSingle;-><init>(LKj/b;Ljava/util/concurrent/Callable;Lio/reactivex/functions/BiFunction;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Single;)Lio/reactivex/Single;
 
@@ -17169,7 +17121,7 @@
     const-string v0, "times >= 0 required but it was "
 
     .line 5
-    invoke-static {p1, p2, v0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -17230,7 +17182,7 @@
             "Lio/reactivex/Flowable<",
             "Ljava/lang/Object;",
             ">;+",
-            "LHj/b<",
+            "LKj/b<",
             "*>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -17277,7 +17229,7 @@
             "-",
             "Lio/reactivex/Flowable<",
             "TT;>;+",
-            "LHj/b<",
+            "LKj/b<",
             "TR;>;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -17326,7 +17278,7 @@
             "-",
             "Lio/reactivex/Flowable<",
             "TT;>;+",
-            "LHj/b<",
+            "LKj/b<",
             "TR;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -17380,7 +17332,7 @@
             "-",
             "Lio/reactivex/Flowable<",
             "TT;>;+",
-            "LHj/b<",
+            "LKj/b<",
             "TR;>;>;IJ",
             "Ljava/util/concurrent/TimeUnit;",
             ")",
@@ -17423,7 +17375,7 @@
 .end method
 
 .method public final replay(Lio/reactivex/functions/Function;IJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
-    .locals 6
+    .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
@@ -17433,7 +17385,7 @@
             "-",
             "Lio/reactivex/Flowable<",
             "TT;>;+",
-            "LHj/b<",
+            "LKj/b<",
             "TR;>;>;IJ",
             "Ljava/util/concurrent/TimeUnit;",
             "Lio/reactivex/Scheduler;",
@@ -17477,18 +17429,18 @@
 
     invoke-static {p6, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    move-object v0, p0
+    move-object v1, p0
 
-    move v1, p2
+    move v2, p2
 
-    move-wide v2, p3
+    move-wide v3, p3
 
-    move-object v4, p5
+    move-object v5, p5
 
-    move-object v5, p6
+    move-object v6, p6
 
     .line 12
-    invoke-static/range {v0 .. v5}, Lio/reactivex/internal/operators/flowable/FlowableInternalHelper;->replayCallable(Lio/reactivex/Flowable;IJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)Ljava/util/concurrent/Callable;
+    invoke-static/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableInternalHelper;->replayCallable(Lio/reactivex/Flowable;IJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)Ljava/util/concurrent/Callable;
 
     move-result-object p0
 
@@ -17511,7 +17463,7 @@
             "-",
             "Lio/reactivex/Flowable<",
             "TT;>;+",
-            "LHj/b<",
+            "LKj/b<",
             "TR;>;>;I",
             "Lio/reactivex/Scheduler;",
             ")",
@@ -17578,7 +17530,7 @@
             "-",
             "Lio/reactivex/Flowable<",
             "TT;>;+",
-            "LHj/b<",
+            "LKj/b<",
             "TR;>;>;J",
             "Ljava/util/concurrent/TimeUnit;",
             ")",
@@ -17629,7 +17581,7 @@
             "-",
             "Lio/reactivex/Flowable<",
             "TT;>;+",
-            "LHj/b<",
+            "LKj/b<",
             "TR;>;>;J",
             "Ljava/util/concurrent/TimeUnit;",
             "Lio/reactivex/Scheduler;",
@@ -17691,7 +17643,7 @@
             "-",
             "Lio/reactivex/Flowable<",
             "TT;>;+",
-            "LHj/b<",
+            "LKj/b<",
             "TR;>;>;",
             "Lio/reactivex/Scheduler;",
             ")",
@@ -17849,7 +17801,7 @@
 .end method
 
 .method public final replay(IJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)Lio/reactivex/flowables/ConnectableFlowable;
-    .locals 6
+    .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(IJ",
@@ -17890,18 +17842,18 @@
     .line 36
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
-    move-object v0, p0
+    move-object v2, p5
 
-    move-wide v1, p2
+    move p5, p1
 
-    move-object v3, p4
+    move-wide p1, p2
 
-    move-object v4, p5
+    move-object p3, p4
 
-    move v5, p1
+    move-object p4, v2
 
     .line 37
-    invoke-static/range {v0 .. v5}, Lio/reactivex/internal/operators/flowable/FlowableReplay;->create(Lio/reactivex/Flowable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;I)Lio/reactivex/flowables/ConnectableFlowable;
+    invoke-static/range {p0 .. p5}, Lio/reactivex/internal/operators/flowable/FlowableReplay;->create(Lio/reactivex/Flowable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;I)Lio/reactivex/flowables/ConnectableFlowable;
 
     move-result-object p0
 
@@ -18190,7 +18142,7 @@
     const-string p3, "times >= 0 required but it was "
 
     .line 8
-    invoke-static {p1, p2, p3}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p3}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -18335,7 +18287,7 @@
             "Lio/reactivex/Flowable<",
             "Ljava/lang/Throwable;",
             ">;+",
-            "LHj/b<",
+            "LKj/b<",
             "*>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -18371,12 +18323,12 @@
     return-object p0
 .end method
 
-.method public final safeSubscribe(LHj/c;)V
+.method public final safeSubscribe(LKj/c;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/c<",
+            "LKj/c<",
             "-TT;>;)V"
         }
     .end annotation
@@ -18401,16 +18353,15 @@
 
     invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/FlowableSubscriber;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     new-instance v0, Lio/reactivex/subscribers/SafeSubscriber;
 
-    invoke-direct {v0, p1}, Lio/reactivex/subscribers/SafeSubscriber;-><init>(LHj/c;)V
+    invoke-direct {v0, p1}, Lio/reactivex/subscribers/SafeSubscriber;-><init>(LKj/c;)V
 
     invoke-virtual {p0, v0}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/FlowableSubscriber;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -18487,11 +18438,9 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 5
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableSampleTimed;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableSampleTimed;
 
     const/4 v7, 0x0
-
-    move-object v1, v0
 
     move-object v2, p0
 
@@ -18503,7 +18452,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/flowable/FlowableSampleTimed;-><init>(Lio/reactivex/Flowable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Z)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -18548,9 +18497,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 8
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableSampleTimed;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableSampleTimed;
 
     move-object v2, p0
 
@@ -18564,7 +18511,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/flowable/FlowableSampleTimed;-><init>(Lio/reactivex/Flowable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Z)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -18614,14 +18561,14 @@
     return-object p0
 .end method
 
-.method public final sample(LHj/b;)Lio/reactivex/Flowable;
+.method public final sample(LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<U:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -18652,7 +18599,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, p1, v1}, Lio/reactivex/internal/operators/flowable/FlowableSamplePublisher;-><init>(LHj/b;LHj/b;Z)V
+    invoke-direct {v0, p0, p1, v1}, Lio/reactivex/internal/operators/flowable/FlowableSamplePublisher;-><init>(LKj/b;LKj/b;Z)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -18661,14 +18608,14 @@
     return-object p0
 .end method
 
-.method public final sample(LHj/b;Z)Lio/reactivex/Flowable;
+.method public final sample(LKj/b;Z)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<U:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;Z)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -18697,7 +18644,7 @@
     .line 12
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableSamplePublisher;
 
-    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/flowable/FlowableSamplePublisher;-><init>(LHj/b;LHj/b;Z)V
+    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/flowable/FlowableSamplePublisher;-><init>(LKj/b;LKj/b;Z)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -19087,7 +19034,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->skipUntil(LHj/b;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->skipUntil(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -19123,7 +19070,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->skipUntil(LHj/b;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->skipUntil(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -19181,7 +19128,7 @@
     const-string v0, "count >= 0 required but it was "
 
     .line 4
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -19375,9 +19322,7 @@
     shl-int/lit8 v7, p6, 0x1
 
     .line 17
-    new-instance p6, Lio/reactivex/internal/operators/flowable/FlowableSkipLastTimed;
-
-    move-object v1, p6
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableSkipLastTimed;
 
     move-object v2, p0
 
@@ -19391,7 +19336,7 @@
 
     invoke-direct/range {v1 .. v8}, Lio/reactivex/internal/operators/flowable/FlowableSkipLastTimed;-><init>(Lio/reactivex/Flowable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;IZ)V
 
-    invoke-static {p6}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -19445,14 +19390,14 @@
     return-object p0
 .end method
 
-.method public final skipUntil(LHj/b;)Lio/reactivex/Flowable;
+.method public final skipUntil(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<U:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -19479,7 +19424,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableSkipUntil;
 
-    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/flowable/FlowableSkipUntil;-><init>(Lio/reactivex/Flowable;LHj/b;)V
+    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/flowable/FlowableSkipUntil;-><init>(Lio/reactivex/Flowable;LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -19641,12 +19586,12 @@
     return-object p0
 .end method
 
-.method public final startWith(LHj/b;)Lio/reactivex/Flowable;
+.method public final startWith(LKj/b;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -19675,7 +19620,7 @@
     const/4 v0, 0x2
 
     .line 3
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -19685,7 +19630,7 @@
 
     aput-object p0, v0, p1
 
-    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -19722,7 +19667,7 @@
 
     const/4 v0, 0x2
 
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -19732,7 +19677,7 @@
 
     aput-object p0, v0, p1
 
-    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -19775,7 +19720,7 @@
 
     const/4 v0, 0x2
 
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -19785,7 +19730,7 @@
 
     aput-object p0, v0, p1
 
-    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -19832,7 +19777,7 @@
     :cond_0
     const/4 v0, 0x2
 
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -19842,7 +19787,7 @@
 
     aput-object p0, v0, p1
 
-    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LHj/b;)Lio/reactivex/Flowable;
+    invoke-static {v0}, Lio/reactivex/Flowable;->concatArray([LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -20003,7 +19948,7 @@
             "Lio/reactivex/functions/Action;",
             "Lio/reactivex/functions/Consumer<",
             "-",
-            "LHj/d;",
+            "LKj/d;",
             ">;)",
             "Lio/reactivex/disposables/Disposable;"
         }
@@ -20054,12 +19999,12 @@
     return-object v0
 .end method
 
-.method public final subscribe(LHj/c;)V
+.method public final subscribe(LKj/c;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/c<",
+            "LKj/c<",
             "-TT;>;)V"
         }
     .end annotation
@@ -20082,7 +20027,7 @@
 
     invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/FlowableSubscriber;)V
 
-    goto :goto_0
+    return-void
 
     .line 13
     :cond_0
@@ -20093,11 +20038,10 @@
     .line 14
     new-instance v0, Lio/reactivex/internal/subscribers/StrictSubscriber;
 
-    invoke-direct {v0, p1}, Lio/reactivex/internal/subscribers/StrictSubscriber;-><init>(LHj/c;)V
+    invoke-direct {v0, p1}, Lio/reactivex/internal/subscribers/StrictSubscriber;-><init>(LKj/c;)V
 
     invoke-virtual {p0, v0}, Lio/reactivex/Flowable;->subscribe(Lio/reactivex/FlowableSubscriber;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -20126,7 +20070,7 @@
 
     .line 16
     :try_start_0
-    invoke-static {p0, p1}, Lio/reactivex/plugins/RxJavaPlugins;->onSubscribe(Lio/reactivex/Flowable;LHj/c;)LHj/c;
+    invoke-static {p0, p1}, Lio/reactivex/plugins/RxJavaPlugins;->onSubscribe(Lio/reactivex/Flowable;LKj/c;)LKj/c;
 
     move-result-object p1
 
@@ -20136,7 +20080,7 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 18
-    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->subscribeActual(LHj/c;)V
+    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->subscribeActual(LKj/c;)V
     :try_end_0
     .catch Ljava/lang/NullPointerException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -20146,15 +20090,7 @@
     :catchall_0
     move-exception p0
 
-    goto :goto_0
-
-    :catch_0
-    move-exception p0
-
-    goto :goto_1
-
     .line 19
-    :goto_0
     invoke-static {p0}, Lio/reactivex/exceptions/Exceptions;->throwIfFatal(Ljava/lang/Throwable;)V
 
     .line 20
@@ -20173,16 +20109,18 @@
     .line 23
     throw p1
 
+    :catch_0
+    move-exception p0
+
     .line 24
-    :goto_1
     throw p0
 .end method
 
-.method public abstract subscribeActual(LHj/c;)V
+.method public abstract subscribeActual(LKj/c;)V
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/c<",
+            "LKj/c<",
             "-TT;>;)V"
         }
     .end annotation
@@ -20282,12 +20220,12 @@
     return-object p0
 .end method
 
-.method public final subscribeWith(LHj/c;)LHj/c;
+.method public final subscribeWith(LKj/c;)LKj/c;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<E::",
-            "LHj/c<",
+            "LKj/c<",
             "-TT;>;>(TE;)TE;"
         }
     .end annotation
@@ -20303,17 +20241,17 @@
         value = "none"
     .end annotation
 
-    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->subscribe(LHj/c;)V
+    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->subscribe(LKj/c;)V
 
     return-object p1
 .end method
 
-.method public final switchIfEmpty(LHj/b;)Lio/reactivex/Flowable;
+.method public final switchIfEmpty(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -20340,7 +20278,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableSwitchIfEmpty;
 
-    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/flowable/FlowableSwitchIfEmpty;-><init>(Lio/reactivex/Flowable;LHj/b;)V
+    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/flowable/FlowableSwitchIfEmpty;-><init>(Lio/reactivex/Flowable;LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -20358,7 +20296,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -20397,7 +20335,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -20434,7 +20372,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;IZ)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -20591,7 +20529,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -20630,7 +20568,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "+TR;>;>;I)",
             "Lio/reactivex/Flowable<",
             "TR;>;"
@@ -20907,7 +20845,7 @@
     const-string v0, "count >= 0 required but it was "
 
     .line 3
-    invoke-static {p1, p2, v0}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v0}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -20945,7 +20883,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->takeUntil(LHj/b;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->takeUntil(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -20981,7 +20919,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->takeUntil(LHj/b;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, p1}, Lio/reactivex/Flowable;->takeUntil(LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -21059,7 +20997,7 @@
     const-string v0, "count >= 0 required but it was "
 
     .line 5
-    invoke-static {p1, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -21167,7 +21105,7 @@
 .end method
 
 .method public final takeLast(JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;ZI)Lio/reactivex/Flowable;
-    .locals 11
+    .locals 10
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(JJ",
@@ -21193,14 +21131,10 @@
         value = "custom"
     .end annotation
 
-    move-wide v2, p1
-
     .line 13
     const-string v0, "unit is null"
 
-    move-object/from16 v6, p5
-
-    invoke-static {v6, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 14
     const-string v0, "scheduler is null"
@@ -21218,14 +21152,12 @@
 
     const-wide/16 v0, 0x0
 
-    cmp-long v0, v2, v0
+    cmp-long v0, p1, v0
 
     if-ltz v0, :cond_0
 
     .line 16
-    new-instance v10, Lio/reactivex/internal/operators/flowable/FlowableTakeLastTimed;
-
-    move-object v0, v10
+    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableTakeLastTimed;
 
     move-object v1, p0
 
@@ -21233,17 +21165,13 @@
 
     move-wide v4, p3
 
-    move-object/from16 v6, p5
-
-    move-object/from16 v7, p6
-
-    move/from16 v8, p8
+    move-object v6, p5
 
     move/from16 v9, p7
 
     invoke-direct/range {v0 .. v9}, Lio/reactivex/internal/operators/flowable/FlowableTakeLastTimed;-><init>(Lio/reactivex/Flowable;JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;IZ)V
 
-    invoke-static {v10}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object v0
 
@@ -21256,7 +21184,7 @@
     const-string v1, "count >= 0 required but it was "
 
     .line 18
-    invoke-static {p1, p2, v1}, LA/H2;->b(JLjava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, v1}, LA2/l;->j(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -21498,14 +21426,14 @@
     return-object p0
 .end method
 
-.method public final takeUntil(LHj/b;)Lio/reactivex/Flowable;
+.method public final takeUntil(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<U:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -21534,7 +21462,7 @@
     .line 4
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableTakeUntil;
 
-    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/flowable/FlowableTakeUntil;-><init>(Lio/reactivex/Flowable;LHj/b;)V
+    invoke-direct {v0, p0, p1}, Lio/reactivex/internal/operators/flowable/FlowableTakeUntil;-><init>(Lio/reactivex/Flowable;LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -21802,9 +21730,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 4
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableThrottleFirstTimed;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableThrottleFirstTimed;
 
     move-object v2, p0
 
@@ -21816,7 +21742,7 @@
 
     invoke-direct/range {v1 .. v6}, Lio/reactivex/internal/operators/flowable/FlowableThrottleFirstTimed;-><init>(Lio/reactivex/Flowable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -22009,9 +21935,7 @@
     invoke-static {p4, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 6
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableThrottleLatest;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableThrottleLatest;
 
     move-object v2, p0
 
@@ -22025,7 +21949,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/flowable/FlowableThrottleLatest;-><init>(Lio/reactivex/Flowable;JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;Z)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -22327,20 +22251,20 @@
 
     move-object v3, p3
 
-    invoke-direct/range {v0 .. v5}, Lio/reactivex/Flowable;->timeout0(JLjava/util/concurrent/TimeUnit;LHj/b;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+    invoke-direct/range {v0 .. v5}, Lio/reactivex/Flowable;->timeout0(JLjava/util/concurrent/TimeUnit;LKj/b;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final timeout(JLjava/util/concurrent/TimeUnit;LHj/b;)Lio/reactivex/Flowable;
+.method public final timeout(JLjava/util/concurrent/TimeUnit;LKj/b;)Lio/reactivex/Flowable;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
             "Ljava/util/concurrent/TimeUnit;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -22379,7 +22303,7 @@
 
     move-object v5, p4
 
-    invoke-direct/range {v1 .. v6}, Lio/reactivex/Flowable;->timeout0(JLjava/util/concurrent/TimeUnit;LHj/b;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+    invoke-direct/range {v1 .. v6}, Lio/reactivex/Flowable;->timeout0(JLjava/util/concurrent/TimeUnit;LKj/b;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -22421,21 +22345,21 @@
     move-object v5, p4
 
     .line 9
-    invoke-direct/range {v0 .. v5}, Lio/reactivex/Flowable;->timeout0(JLjava/util/concurrent/TimeUnit;LHj/b;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+    invoke-direct/range {v0 .. v5}, Lio/reactivex/Flowable;->timeout0(JLjava/util/concurrent/TimeUnit;LKj/b;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final timeout(JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;LHj/b;)Lio/reactivex/Flowable;
-    .locals 6
+.method public final timeout(JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;LKj/b;)Lio/reactivex/Flowable;
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
             "Ljava/util/concurrent/TimeUnit;",
             "Lio/reactivex/Scheduler;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -22461,25 +22385,21 @@
 
     invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
-    move-object v0, p0
+    move-object v1, p5
 
-    move-wide v1, p1
+    move-object p5, p4
 
-    move-object v3, p3
-
-    move-object v4, p5
-
-    move-object v5, p4
+    move-object p4, v1
 
     .line 8
-    invoke-direct/range {v0 .. v5}, Lio/reactivex/Flowable;->timeout0(JLjava/util/concurrent/TimeUnit;LHj/b;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
+    invoke-direct/range {p0 .. p5}, Lio/reactivex/Flowable;->timeout0(JLjava/util/concurrent/TimeUnit;LKj/b;Lio/reactivex/Scheduler;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final timeout(LHj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
+.method public final timeout(LKj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -22488,11 +22408,11 @@
             "V:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "TV;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -22521,14 +22441,14 @@
     const/4 v0, 0x0
 
     .line 11
-    invoke-direct {p0, p1, p2, v0}, Lio/reactivex/Flowable;->timeout0(LHj/b;Lio/reactivex/functions/Function;LHj/b;)Lio/reactivex/Flowable;
+    invoke-direct {p0, p1, p2, v0}, Lio/reactivex/Flowable;->timeout0(LKj/b;Lio/reactivex/functions/Function;LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final timeout(LHj/b;Lio/reactivex/functions/Function;LHj/b;)Lio/reactivex/Flowable;
+.method public final timeout(LKj/b;Lio/reactivex/functions/Function;LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -22537,13 +22457,13 @@
             "V:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "TV;>;>;",
-            "LHj/b<",
+            "LKj/b<",
             "+TT;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -22575,7 +22495,7 @@
     invoke-static {p3, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 14
-    invoke-direct {p0, p1, p2, p3}, Lio/reactivex/Flowable;->timeout0(LHj/b;Lio/reactivex/functions/Function;LHj/b;)Lio/reactivex/Flowable;
+    invoke-direct {p0, p1, p2, p3}, Lio/reactivex/Flowable;->timeout0(LKj/b;Lio/reactivex/functions/Function;LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -22591,7 +22511,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "TV;>;>;)",
             "Lio/reactivex/Flowable<",
             "TT;>;"
@@ -22612,7 +22532,7 @@
     const/4 v0, 0x0
 
     .line 1
-    invoke-direct {p0, v0, p1, v0}, Lio/reactivex/Flowable;->timeout0(LHj/b;Lio/reactivex/functions/Function;LHj/b;)Lio/reactivex/Flowable;
+    invoke-direct {p0, v0, p1, v0}, Lio/reactivex/Flowable;->timeout0(LKj/b;Lio/reactivex/functions/Function;LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -22628,7 +22548,7 @@
             ">(",
             "Lio/reactivex/functions/Function<",
             "-TT;+",
-            "LHj/b<",
+            "LKj/b<",
             "TV;>;>;",
             "Lio/reactivex/Flowable<",
             "+TT;>;)",
@@ -22659,7 +22579,7 @@
     const/4 v0, 0x0
 
     .line 3
-    invoke-direct {p0, v0, p1, p2}, Lio/reactivex/Flowable;->timeout0(LHj/b;Lio/reactivex/functions/Function;LHj/b;)Lio/reactivex/Flowable;
+    invoke-direct {p0, v0, p1, p2}, Lio/reactivex/Flowable;->timeout0(LKj/b;Lio/reactivex/functions/Function;LKj/b;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -22901,7 +22821,7 @@
 
     invoke-direct {v0}, Lio/reactivex/internal/subscribers/FutureSubscriber;-><init>()V
 
-    invoke-virtual {p0, v0}, Lio/reactivex/Flowable;->subscribeWith(LHj/c;)LHj/c;
+    invoke-virtual {p0, v0}, Lio/reactivex/Flowable;->subscribeWith(LKj/c;)LKj/c;
 
     move-result-object p0
 
@@ -23447,7 +23367,7 @@
 
     new-instance v0, Lio/reactivex/internal/operators/observable/ObservableFromPublisher;
 
-    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/observable/ObservableFromPublisher;-><init>(LHj/b;)V
+    invoke-direct {v0, p0}, Lio/reactivex/internal/operators/observable/ObservableFromPublisher;-><init>(LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Observable;)Lio/reactivex/Observable;
 
@@ -23688,11 +23608,11 @@
 
     move-result v5
 
+    move-wide v3, p1
+
     move-object v0, p0
 
     move-wide v1, p1
-
-    move-wide v3, p1
 
     invoke-virtual/range {v0 .. v5}, Lio/reactivex/Flowable;->window(JJI)Lio/reactivex/Flowable;
 
@@ -23779,9 +23699,7 @@
     invoke-static {p5, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(ILjava/lang/String;)I
 
     .line 6
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableWindow;
-
-    move-object v1, v0
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableWindow;
 
     move-object v2, p0
 
@@ -23793,7 +23711,7 @@
 
     invoke-direct/range {v1 .. v7}, Lio/reactivex/internal/operators/flowable/FlowableWindow;-><init>(Lio/reactivex/Flowable;JJI)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
@@ -23933,8 +23851,6 @@
     .line 10
     const-string v0, "timespan"
 
-    move-wide v3, p1
-
     invoke-static {p1, p2, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(JLjava/lang/String;)J
 
     .line 11
@@ -23959,23 +23875,23 @@
     invoke-static {v7, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 14
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableWindowTimed;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableWindowTimed;
 
     const-wide v9, 0x7fffffffffffffffL
 
     const/4 v12, 0x0
 
-    move-object v1, v0
-
     move-object v2, p0
+
+    move-wide v3, p1
 
     invoke-direct/range {v1 .. v12}, Lio/reactivex/internal/operators/flowable/FlowableWindowTimed;-><init>(Lio/reactivex/Flowable;JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;JIZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public final window(JLjava/util/concurrent/TimeUnit;)Lio/reactivex/Flowable;
@@ -24250,9 +24166,9 @@
 
     invoke-virtual/range {v0 .. v8}, Lio/reactivex/Flowable;->window(JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;JZI)Lio/reactivex/Flowable;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
 .method public final window(JLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;JZI)Lio/reactivex/Flowable;
@@ -24312,35 +24228,33 @@
     invoke-static {v9, v10, v0}, Lio/reactivex/internal/functions/ObjectHelper;->verifyPositive(JLjava/lang/String;)J
 
     .line 25
-    new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableWindowTimed;
+    new-instance v1, Lio/reactivex/internal/operators/flowable/FlowableWindowTimed;
 
-    move-object v1, v0
+    move-wide v5, p1
 
     move-object v2, p0
 
     move-wide v3, p1
 
-    move-wide v5, p1
-
     move/from16 v12, p7
 
     invoke-direct/range {v1 .. v12}, Lio/reactivex/internal/operators/flowable/FlowableWindowTimed;-><init>(Lio/reactivex/Flowable;JJLjava/util/concurrent/TimeUnit;Lio/reactivex/Scheduler;JIZ)V
 
-    invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
+    invoke-static {v1}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
-    move-result-object v0
+    move-result-object p0
 
-    return-object v0
+    return-object p0
 .end method
 
-.method public final window(LHj/b;)Lio/reactivex/Flowable;
+.method public final window(LKj/b;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<B:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TB;>;)",
             "Lio/reactivex/Flowable<",
             "Lio/reactivex/Flowable<",
@@ -24364,21 +24278,21 @@
 
     move-result v0
 
-    invoke-virtual {p0, p1, v0}, Lio/reactivex/Flowable;->window(LHj/b;I)Lio/reactivex/Flowable;
+    invoke-virtual {p0, p1, v0}, Lio/reactivex/Flowable;->window(LKj/b;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final window(LHj/b;I)Lio/reactivex/Flowable;
+.method public final window(LKj/b;I)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<B:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TB;>;I)",
             "Lio/reactivex/Flowable<",
             "Lio/reactivex/Flowable<",
@@ -24413,7 +24327,7 @@
     .line 29
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableWindowBoundary;
 
-    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/flowable/FlowableWindowBoundary;-><init>(Lio/reactivex/Flowable;LHj/b;I)V
+    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/flowable/FlowableWindowBoundary;-><init>(Lio/reactivex/Flowable;LKj/b;I)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -24422,7 +24336,7 @@
     return-object p0
 .end method
 
-.method public final window(LHj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
+.method public final window(LKj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -24431,11 +24345,11 @@
             "V:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;",
             "Lio/reactivex/functions/Function<",
             "-TU;+",
-            "LHj/b<",
+            "LKj/b<",
             "TV;>;>;)",
             "Lio/reactivex/Flowable<",
             "Lio/reactivex/Flowable<",
@@ -24459,14 +24373,14 @@
 
     move-result v0
 
-    invoke-virtual {p0, p1, p2, v0}, Lio/reactivex/Flowable;->window(LHj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
+    invoke-virtual {p0, p1, p2, v0}, Lio/reactivex/Flowable;->window(LKj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final window(LHj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
+.method public final window(LKj/b;Lio/reactivex/functions/Function;I)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -24475,11 +24389,11 @@
             "V:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TU;>;",
             "Lio/reactivex/functions/Function<",
             "-TU;+",
-            "LHj/b<",
+            "LKj/b<",
             "TV;>;>;I)",
             "Lio/reactivex/Flowable<",
             "Lio/reactivex/Flowable<",
@@ -24519,7 +24433,7 @@
     .line 34
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableWindowBoundarySelector;
 
-    invoke-direct {v0, p0, p1, p2, p3}, Lio/reactivex/internal/operators/flowable/FlowableWindowBoundarySelector;-><init>(Lio/reactivex/Flowable;LHj/b;Lio/reactivex/functions/Function;I)V
+    invoke-direct {v0, p0, p1, p2, p3}, Lio/reactivex/internal/operators/flowable/FlowableWindowBoundarySelector;-><init>(Lio/reactivex/Flowable;LKj/b;Lio/reactivex/functions/Function;I)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -24537,7 +24451,7 @@
             ">(",
             "Ljava/util/concurrent/Callable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "TB;>;>;)",
             "Lio/reactivex/Flowable<",
             "Lio/reactivex/Flowable<",
@@ -24577,7 +24491,7 @@
             ">(",
             "Ljava/util/concurrent/Callable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "TB;>;>;I)",
             "Lio/reactivex/Flowable<",
             "Lio/reactivex/Flowable<",
@@ -24621,7 +24535,7 @@
     return-object p0
 .end method
 
-.method public final withLatestFrom(LHj/b;LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function5;)Lio/reactivex/Flowable;
+.method public final withLatestFrom(LKj/b;LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function5;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -24636,13 +24550,13 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "TT3;>;",
-            "LHj/b<",
+            "LKj/b<",
             "TT4;>;",
             "Lio/reactivex/functions/Function5<",
             "-TT;-TT1;-TT2;-TT3;-TT4;TR;>;)",
@@ -24693,7 +24607,7 @@
     const/4 v0, 0x4
 
     .line 18
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -24711,14 +24625,14 @@
 
     aput-object p4, v0, p1
 
-    invoke-virtual {p0, v0, p5}, Lio/reactivex/Flowable;->withLatestFrom([LHj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, v0, p5}, Lio/reactivex/Flowable;->withLatestFrom([LKj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final withLatestFrom(LHj/b;LHj/b;LHj/b;Lio/reactivex/functions/Function4;)Lio/reactivex/Flowable;
+.method public final withLatestFrom(LKj/b;LKj/b;LKj/b;Lio/reactivex/functions/Function4;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -24731,11 +24645,11 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "TT2;>;",
-            "LHj/b<",
+            "LKj/b<",
             "TT3;>;",
             "Lio/reactivex/functions/Function4<",
             "-TT;-TT1;-TT2;-TT3;TR;>;)",
@@ -24781,7 +24695,7 @@
     const/4 v0, 0x3
 
     .line 12
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -24795,14 +24709,14 @@
 
     aput-object p3, v0, p1
 
-    invoke-virtual {p0, v0, p4}, Lio/reactivex/Flowable;->withLatestFrom([LHj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, v0, p4}, Lio/reactivex/Flowable;->withLatestFrom([LKj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final withLatestFrom(LHj/b;LHj/b;Lio/reactivex/functions/Function3;)Lio/reactivex/Flowable;
+.method public final withLatestFrom(LKj/b;LKj/b;Lio/reactivex/functions/Function3;)Lio/reactivex/Flowable;
     .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -24813,9 +24727,9 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "TT1;>;",
-            "LHj/b<",
+            "LKj/b<",
             "TT2;>;",
             "Lio/reactivex/functions/Function3<",
             "-TT;-TT1;-TT2;TR;>;)",
@@ -24856,7 +24770,7 @@
     const/4 v0, 0x2
 
     .line 7
-    new-array v0, v0, [LHj/b;
+    new-array v0, v0, [LKj/b;
 
     const/4 v1, 0x0
 
@@ -24866,14 +24780,14 @@
 
     aput-object p2, v0, p1
 
-    invoke-virtual {p0, v0, p3}, Lio/reactivex/Flowable;->withLatestFrom([LHj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
+    invoke-virtual {p0, v0, p3}, Lio/reactivex/Flowable;->withLatestFrom([LKj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final withLatestFrom(LHj/b;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
+.method public final withLatestFrom(LKj/b;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -24882,7 +24796,7 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TU;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT;-TU;+TR;>;)",
@@ -24918,7 +24832,7 @@
     .line 3
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableWithLatestFrom;
 
-    invoke-direct {v0, p0, p2, p1}, Lio/reactivex/internal/operators/flowable/FlowableWithLatestFrom;-><init>(Lio/reactivex/Flowable;Lio/reactivex/functions/BiFunction;LHj/b;)V
+    invoke-direct {v0, p0, p2, p1}, Lio/reactivex/internal/operators/flowable/FlowableWithLatestFrom;-><init>(Lio/reactivex/Flowable;Lio/reactivex/functions/BiFunction;LKj/b;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -24936,7 +24850,7 @@
             ">(",
             "Ljava/lang/Iterable<",
             "+",
-            "LHj/b<",
+            "LKj/b<",
             "*>;>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -24983,14 +24897,14 @@
     return-object p0
 .end method
 
-.method public final withLatestFrom([LHj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
+.method public final withLatestFrom([LKj/b;Lio/reactivex/functions/Function;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<R:",
             "Ljava/lang/Object;",
             ">([",
-            "LHj/b<",
+            "LKj/b<",
             "*>;",
             "Lio/reactivex/functions/Function<",
             "-[",
@@ -25028,7 +24942,7 @@
     .line 21
     new-instance v0, Lio/reactivex/internal/operators/flowable/FlowableWithLatestFromMany;
 
-    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/flowable/FlowableWithLatestFromMany;-><init>(Lio/reactivex/Flowable;[LHj/b;Lio/reactivex/functions/Function;)V
+    invoke-direct {v0, p0, p1, p2}, Lio/reactivex/internal/operators/flowable/FlowableWithLatestFromMany;-><init>(Lio/reactivex/Flowable;[LKj/b;Lio/reactivex/functions/Function;)V
 
     invoke-static {v0}, Lio/reactivex/plugins/RxJavaPlugins;->onAssembly(Lio/reactivex/Flowable;)Lio/reactivex/Flowable;
 
@@ -25037,7 +24951,7 @@
     return-object p0
 .end method
 
-.method public final zipWith(LHj/b;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
+.method public final zipWith(LKj/b;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -25046,7 +24960,7 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TU;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT;-TU;+TR;>;)",
@@ -25075,14 +24989,14 @@
     invoke-static {p1, v0}, Lio/reactivex/internal/functions/ObjectHelper;->requireNonNull(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 5
-    invoke-static {p0, p1, p2}, Lio/reactivex/Flowable;->zip(LHj/b;LHj/b;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
+    invoke-static {p0, p1, p2}, Lio/reactivex/Flowable;->zip(LKj/b;LKj/b;Lio/reactivex/functions/BiFunction;)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final zipWith(LHj/b;Lio/reactivex/functions/BiFunction;Z)Lio/reactivex/Flowable;
+.method public final zipWith(LKj/b;Lio/reactivex/functions/BiFunction;Z)Lio/reactivex/Flowable;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -25091,7 +25005,7 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TU;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT;-TU;+TR;>;Z)",
@@ -25112,14 +25026,14 @@
     .end annotation
 
     .line 6
-    invoke-static {p0, p1, p2, p3}, Lio/reactivex/Flowable;->zip(LHj/b;LHj/b;Lio/reactivex/functions/BiFunction;Z)Lio/reactivex/Flowable;
+    invoke-static {p0, p1, p2, p3}, Lio/reactivex/Flowable;->zip(LKj/b;LKj/b;Lio/reactivex/functions/BiFunction;Z)Lio/reactivex/Flowable;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final zipWith(LHj/b;Lio/reactivex/functions/BiFunction;ZI)Lio/reactivex/Flowable;
+.method public final zipWith(LKj/b;Lio/reactivex/functions/BiFunction;ZI)Lio/reactivex/Flowable;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -25128,7 +25042,7 @@
             "R:",
             "Ljava/lang/Object;",
             ">(",
-            "LHj/b<",
+            "LKj/b<",
             "+TU;>;",
             "Lio/reactivex/functions/BiFunction<",
             "-TT;-TU;+TR;>;ZI)",
@@ -25149,7 +25063,7 @@
     .end annotation
 
     .line 7
-    invoke-static {p0, p1, p2, p3, p4}, Lio/reactivex/Flowable;->zip(LHj/b;LHj/b;Lio/reactivex/functions/BiFunction;ZI)Lio/reactivex/Flowable;
+    invoke-static {p0, p1, p2, p3, p4}, Lio/reactivex/Flowable;->zip(LKj/b;LKj/b;Lio/reactivex/functions/BiFunction;ZI)Lio/reactivex/Flowable;
 
     move-result-object p0
 

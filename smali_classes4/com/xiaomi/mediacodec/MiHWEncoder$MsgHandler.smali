@@ -58,7 +58,7 @@
 
     packed-switch v0, :pswitch_data_0
 
-    goto :goto_0
+    return-void
 
     :pswitch_0
     iget-object p0, p0, Lcom/xiaomi/mediacodec/MiHWEncoder$MsgHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWEncoder;
@@ -69,7 +69,7 @@
 
     invoke-static {p0, p1}, Lcom/xiaomi/mediacodec/MiHWEncoder;->access$800(Lcom/xiaomi/mediacodec/MiHWEncoder;Lcom/xiaomi/mediacodec/MoviePlayer$MediaFrame;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_1
     iget-object p0, p0, Lcom/xiaomi/mediacodec/MiHWEncoder$MsgHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWEncoder;
@@ -80,21 +80,21 @@
 
     invoke-static {p0, p1}, Lcom/xiaomi/mediacodec/MiHWEncoder;->access$700(Lcom/xiaomi/mediacodec/MiHWEncoder;Landroid/media/MediaFormat;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_2
     iget-object p0, p0, Lcom/xiaomi/mediacodec/MiHWEncoder$MsgHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWEncoder;
 
     invoke-static {p0}, Lcom/xiaomi/mediacodec/MiHWEncoder;->access$600(Lcom/xiaomi/mediacodec/MiHWEncoder;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_3
     iget-object p0, p0, Lcom/xiaomi/mediacodec/MiHWEncoder$MsgHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWEncoder;
 
     invoke-static {p0}, Lcom/xiaomi/mediacodec/MiHWEncoder;->access$500(Lcom/xiaomi/mediacodec/MiHWEncoder;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_4
     iget-object p0, p0, Lcom/xiaomi/mediacodec/MiHWEncoder$MsgHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWEncoder;
@@ -107,7 +107,7 @@
 
     invoke-static {p0, v0, v1, p1}, Lcom/xiaomi/mediacodec/MiHWEncoder;->access$400(Lcom/xiaomi/mediacodec/MiHWEncoder;JI)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_5
     iget-object p0, p0, Lcom/xiaomi/mediacodec/MiHWEncoder$MsgHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWEncoder;
@@ -118,7 +118,7 @@
 
     invoke-static {p0, v0, p1}, Lcom/xiaomi/mediacodec/MiHWEncoder;->access$300(Lcom/xiaomi/mediacodec/MiHWEncoder;II)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_6
     const-string v0, " TO update context"
@@ -133,14 +133,14 @@
 
     invoke-static {p0, p1}, Lcom/xiaomi/mediacodec/MiHWEncoder;->access$200(Lcom/xiaomi/mediacodec/MiHWEncoder;Lcom/xiaomi/mediacodec/EglBase$Context;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_7
     iget-object p0, p0, Lcom/xiaomi/mediacodec/MiHWEncoder$MsgHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWEncoder;
 
     invoke-static {p0}, Lcom/xiaomi/mediacodec/MiHWEncoder;->access$100(Lcom/xiaomi/mediacodec/MiHWEncoder;)V
 
-    goto :goto_0
+    return-void
 
     :pswitch_8
     iget-object p0, p0, Lcom/xiaomi/mediacodec/MiHWEncoder$MsgHandler;->this$0:Lcom/xiaomi/mediacodec/MiHWEncoder;
@@ -155,7 +155,6 @@
 
     invoke-static {p0, v0, v1, p1}, Lcom/xiaomi/mediacodec/MiHWEncoder;->access$000(Lcom/xiaomi/mediacodec/MiHWEncoder;Lcom/xiaomi/mediacodec/EglBase$Context;II)V
 
-    :goto_0
     return-void
 
     :pswitch_data_0

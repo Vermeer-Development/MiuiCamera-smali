@@ -2,38 +2,33 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/app/PendingIntent$OnFinished;
+
+
+# instance fields
+.field public final synthetic a:Landroidx/core/app/PendingIntentCompat$GatedCallback;
+
 
 # direct methods
-.method public static synthetic a()Landroid/media/metrics/PlaybackMetrics$Builder;
-    .locals 1
-
-    new-instance v0, Landroid/media/metrics/PlaybackMetrics$Builder;
-
-    invoke-direct {v0}, Landroid/media/metrics/PlaybackMetrics$Builder;-><init>()V
-
-    return-object v0
-.end method
-
-.method public static bridge synthetic b(Landroid/app/Notification$CallStyle;Landroid/app/Notification$Builder;)V
+.method public synthetic constructor <init>(Landroidx/core/app/PendingIntentCompat$GatedCallback;)V
     .locals 0
 
-    invoke-virtual {p0, p1}, Landroid/app/Notification$CallStyle;->setBuilder(Landroid/app/Notification$Builder;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Landroidx/core/app/b;->a:Landroidx/core/app/PendingIntentCompat$GatedCallback;
 
     return-void
 .end method
 
-.method public static bridge synthetic c(Landroid/media/metrics/PlaybackSession;Landroid/media/metrics/PlaybackMetrics;)V
+
+# virtual methods
+.method public final onSendFinished(Landroid/app/PendingIntent;Landroid/content/Intent;ILjava/lang/String;Landroid/os/Bundle;)V
     .locals 0
 
-    invoke-virtual {p0, p1}, Landroid/media/metrics/PlaybackSession;->reportPlaybackMetrics(Landroid/media/metrics/PlaybackMetrics;)V
+    iget-object p0, p0, Landroidx/core/app/b;->a:Landroidx/core/app/PendingIntentCompat$GatedCallback;
 
-    return-void
-.end method
-
-.method public static bridge synthetic d(Landroid/media/metrics/TrackChangeEvent$Builder;I)V
-    .locals 0
-
-    invoke-virtual {p0, p1}, Landroid/media/metrics/TrackChangeEvent$Builder;->setBitrate(I)Landroid/media/metrics/TrackChangeEvent$Builder;
+    invoke-static/range {p0 .. p5}, Landroidx/core/app/PendingIntentCompat$GatedCallback;->a(Landroidx/core/app/PendingIntentCompat$GatedCallback;Landroid/app/PendingIntent;Landroid/content/Intent;ILjava/lang/String;Landroid/os/Bundle;)V
 
     return-void
 .end method

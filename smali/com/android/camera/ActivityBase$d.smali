@@ -75,7 +75,13 @@
 
     move-result-object v0
 
-    invoke-static {p0, v0}, Ljc/e;->k(Landroid/graphics/Bitmap;Ljava/lang/String;)Z
+    const-string v2, "filePath"
+
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v2, 0x4
+
+    invoke-static {p0, v0, v2}, Llc/e;->k(Landroid/graphics/Bitmap;Ljava/lang/String;I)Z
 
     move-result v0
 
@@ -99,7 +105,7 @@
 
     const-string p0, "ms"
 
-    invoke-static {v4, v5, p0, v2}, LA/X;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+    invoke-static {v4, v5, p0, v2}, LC/L;->f(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
 
     move-result-object p0
 

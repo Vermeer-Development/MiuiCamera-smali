@@ -4,40 +4,50 @@
 
 
 # direct methods
-.method public static bridge synthetic a()I
+.method public static bridge synthetic a(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
+    .locals 0
+
+    invoke-virtual {p0, p1}, Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic b(Landroid/app/ApplicationExitInfo;)Ljava/io/InputStream;
+    .locals 0
+
+    invoke-virtual {p0}, Landroid/app/ApplicationExitInfo;->getTraceInputStream()Ljava/io/InputStream;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static bridge synthetic c(Landroid/view/WindowInsetsAnimation;F)V
+    .locals 0
+
+    invoke-virtual {p0, p1}, Landroid/view/WindowInsetsAnimation;->setFraction(F)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic d(Landroid/view/WindowInsetsController;)V
     .locals 1
 
-    invoke-static {}, Landroid/view/WindowInsets$Type;->displayCutout()I
+    const/16 v0, 0x8
 
-    move-result v0
+    invoke-interface {p0, v0, v0}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
 
-    return v0
+    return-void
 .end method
 
-.method public static bridge synthetic b(Landroid/view/WindowInsetsAnimationController;)Landroid/graphics/Insets;
-    .locals 0
+.method public static bridge synthetic e(Landroid/view/WindowManager$LayoutParams;)V
+    .locals 1
 
-    invoke-interface {p0}, Landroid/view/WindowInsetsAnimationController;->getShownStateInsets()Landroid/graphics/Insets;
+    const/4 v0, 0x0
 
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static bridge synthetic c(Landroidx/fragment/app/FragmentActivity;)Landroid/view/Display;
-    .locals 0
-
-    invoke-virtual {p0}, Landroidx/fragment/app/FragmentActivity;->getDisplay()Landroid/view/Display;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static bridge synthetic d(Landroid/view/WindowInsetsController;I)V
-    .locals 0
-
-    invoke-interface {p0, p1}, Landroid/view/WindowInsetsController;->hide(I)V
+    invoke-virtual {p0, v0}, Landroid/view/WindowManager$LayoutParams;->setFitInsetsSides(I)V
 
     return-void
 .end method

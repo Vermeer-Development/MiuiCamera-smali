@@ -98,7 +98,7 @@
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
-    goto :goto_0
+    return-object v2
 
     :catch_0
     move-exception p0
@@ -109,7 +109,6 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_0
     return-object v2
 
     :cond_0
@@ -132,7 +131,7 @@
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_1
 
-    goto :goto_3
+    goto :goto_2
 
     :catch_1
     move-exception p0
@@ -143,12 +142,12 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    goto :goto_3
+    goto :goto_2
 
     :catchall_0
     move-exception v1
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_2
     move-exception v1
@@ -169,9 +168,9 @@
     :try_end_5
     .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_1
 
-    goto :goto_3
+    goto :goto_2
 
-    :goto_1
+    :goto_0
     :try_start_6
     iget-object p0, p0, Lcom/xiaomi/onetrack/util/oaid/helpers/d;->b:Landroid/content/ServiceConnection;
 
@@ -179,7 +178,7 @@
     :try_end_6
     .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_3
 
-    goto :goto_2
+    goto :goto_1
 
     :catch_3
     move-exception p0
@@ -190,10 +189,10 @@
 
     invoke-static {v0, p0}, Lcom/xiaomi/onetrack/util/r;->a(Ljava/lang/String;Ljava/lang/String;)V
 
-    :goto_2
+    :goto_1
     throw v1
 
     :cond_1
-    :goto_3
+    :goto_2
     return-object v2
 .end method

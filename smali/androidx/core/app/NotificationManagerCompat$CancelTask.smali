@@ -96,7 +96,7 @@
 
     invoke-interface {p1, p0}, Landroid/support/v4/app/a;->cancelAll(Ljava/lang/String;)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     iget-object v0, p0, Landroidx/core/app/NotificationManagerCompat$CancelTask;->packageName:Ljava/lang/String;
@@ -107,7 +107,6 @@
 
     invoke-interface {p1, v0, v1, p0}, Landroid/support/v4/app/a;->cancel(Ljava/lang/String;ILjava/lang/String;)V
 
-    :goto_0
     return-void
 .end method
 
@@ -150,7 +149,7 @@
 
     const-string v1, "]"
 
-    invoke-static {v0, p0, v1}, LA/H2;->e(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p0, v1}, LM4/w;->i(Ljava/lang/StringBuilder;ZLjava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 

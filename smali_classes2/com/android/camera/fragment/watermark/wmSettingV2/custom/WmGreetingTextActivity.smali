@@ -63,42 +63,43 @@
 
 
 # virtual methods
-.method public final ej()Ljava/lang/String;
+.method public final fj()Ljava/lang/String;
     .locals 0
 
-    sget-object p0, Lx9/H;->a:Lx9/H;
+    sget-object p0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {p0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {p0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    iget-object p0, p0, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
-
-    if-eqz p0, :cond_0
-
-    invoke-virtual {p0}, Lx9/M;->j()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
 
     move-result-object p0
 
-    goto :goto_0
+    if-eqz p0, :cond_0
+
+    invoke-virtual {p0}, Ly9/M;->i()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 
     :cond_0
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 
-.method public final fj(Ljava/lang/String;)Ljava/lang/String;
+.method public final gj(Ljava/lang/String;)Ljava/lang/String;
     .locals 3
 
     const-string/jumbo v0, "text"
 
     invoke-static {p1, v0}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p1}, LQg/p;->g0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {p1}, LTg/p;->V(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object p1
 
@@ -117,7 +118,7 @@
     move-object p1, v1
 
     :cond_0
-    invoke-static {p1}, LQg/p;->g0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {p1}, LTg/p;->V(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object p1
 
@@ -129,46 +130,48 @@
 
     move-result v0
 
-    if-nez v0, :cond_3
+    if-nez v0, :cond_4
 
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    sget-object v0, Ly9/I;->m:Ly9/I;
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v2
 
     invoke-static {v2}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->L()Z
+    invoke-virtual {v2}, Lcom/xiaomi/cam/watermark/b;->T()Z
 
     move-result v2
 
     if-eqz v2, :cond_1
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v0, p0, v1}, Lcom/xiaomi/cam/watermark/b;->W(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-virtual {v0, p0, v1}, Lcom/xiaomi/cam/watermark/b;->i0(Landroid/content/Context;Ljava/lang/String;)V
 
-    goto :goto_0
+    return-object p1
 
     :cond_1
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v1
 
     invoke-static {v1}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    iget-object v1, v1, Lcom/xiaomi/cam/watermark/b;->g:Lx9/M;
-
-    invoke-virtual {v1}, Lx9/M;->j()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/xiaomi/cam/watermark/b;->H()Ly9/M;
 
     move-result-object v1
 
-    if-eqz v1, :cond_4
+    invoke-virtual {v1}, Ly9/M;->i()Ljava/lang/String;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_3
 
     invoke-virtual {v1}, Ljava/lang/String;->length()I
 
@@ -179,34 +182,34 @@
     goto :goto_0
 
     :cond_2
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v0, p0, v1}, Lcom/xiaomi/cam/watermark/b;->W(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-virtual {v0, p0, v1}, Lcom/xiaomi/cam/watermark/b;->i0(Landroid/content/Context;Ljava/lang/String;)V
 
     const/4 v0, 0x0
 
-    const v1, 0x7f140f4d
+    const v1, 0x7f1410b7
 
-    invoke-static {p0, v1, v0}, LA/g4;->c(Landroid/content/Context;IZ)V
-
-    goto :goto_0
+    invoke-static {p0, v1, v0}, LC/E3;->c(Landroid/content/Context;IZ)V
 
     :cond_3
-    sget-object v0, Lx9/H;->a:Lx9/H;
+    :goto_0
+    return-object p1
 
-    invoke-virtual {v0}, Lx9/H;->a()Lcom/xiaomi/cam/watermark/b;
+    :cond_4
+    sget-object v0, Ly9/I;->m:Ly9/I;
+
+    invoke-virtual {v0}, Ly9/H;->a()Lcom/xiaomi/cam/watermark/b;
 
     move-result-object v0
 
     invoke-static {v0}, Lkotlin/jvm/internal/l;->c(Ljava/lang/Object;)V
 
-    invoke-virtual {v0, p0, p1}, Lcom/xiaomi/cam/watermark/b;->W(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-virtual {v0, p0, p1}, Lcom/xiaomi/cam/watermark/b;->i0(Landroid/content/Context;Ljava/lang/String;)V
 
-    :cond_4
-    :goto_0
     return-object p1
 .end method

@@ -1,119 +1,81 @@
 .class public final LQi/b;
-.super Ljava/lang/Object;
+.super Landroid/animation/AnimatorListenerAdapter;
 .source "SourceFile"
 
 
+# instance fields
+.field public final synthetic a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+
+.field public final synthetic b:Landroid/view/View;
+
+.field public final synthetic c:Landroid/view/ViewPropertyAnimator;
+
+.field public final synthetic d:Lmiuix/recyclerview/card/CardDefaultItemAnimator;
+
+
 # direct methods
-.method public constructor <init>()V
+.method public constructor <init>(Landroid/view/View;Landroid/view/ViewPropertyAnimator;Landroidx/recyclerview/widget/RecyclerView$ViewHolder;Lmiuix/recyclerview/card/CardDefaultItemAnimator;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p4, p0, LQi/b;->d:Lmiuix/recyclerview/card/CardDefaultItemAnimator;
+
+    iput-object p3, p0, LQi/b;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
+
+    iput-object p1, p0, LQi/b;->b:Landroid/view/View;
+
+    iput-object p2, p0, LQi/b;->c:Landroid/view/ViewPropertyAnimator;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
     return-void
 .end method
 
-.method public static a(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/reflect/Field;
+
+# virtual methods
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
     .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/Class<",
-            "*>;",
-            "Ljava/lang/String;",
-            ")",
-            "Ljava/lang/reflect/Field;"
-        }
-    .end annotation
 
-    :try_start_0
-    invoke-virtual {p0, p1}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    iget-object p0, p0, LQi/b;->b:Landroid/view/View;
 
-    move-result-object p0
+    const/high16 p1, 0x3f800000    # 1.0f
 
-    const/4 p1, 0x1
+    invoke-virtual {p0, p1}, Landroid/view/View;->setAlpha(F)V
 
-    invoke-virtual {p0, p1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_0
-
-    return-object p0
-
-    :catch_0
-    move-exception p0
-
-    new-instance p1, Ljava/lang/RuntimeException;
-
-    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
-
-    throw p1
+    return-void
 .end method
 
-.method public static varargs b(Ljava/lang/Class;Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-    .locals 0
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "(",
-            "Ljava/lang/Class<",
-            "*>;",
-            "Ljava/lang/String;",
-            "[",
-            "Ljava/lang/Class<",
-            "*>;)",
-            "Ljava/lang/reflect/Method;"
-        }
-    .end annotation
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 1
 
-    :try_start_0
-    invoke-virtual {p0, p1, p2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    iget-object p1, p0, LQi/b;->c:Landroid/view/ViewPropertyAnimator;
 
-    move-result-object p0
+    const/4 v0, 0x0
 
-    const/4 p1, 0x1
+    invoke-virtual {p1, v0}, Landroid/view/ViewPropertyAnimator;->setListener(Landroid/animation/Animator$AnimatorListener;)Landroid/view/ViewPropertyAnimator;
 
-    invoke-virtual {p0, p1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
-    :try_end_0
-    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
+    iget-object p1, p0, LQi/b;->d:Lmiuix/recyclerview/card/CardDefaultItemAnimator;
 
-    return-object p0
+    iget-object p0, p0, LQi/b;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    :catch_0
-    move-exception p0
+    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/SimpleItemAnimator;->dispatchAddFinished(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
-    new-instance p1, Ljava/lang/RuntimeException;
+    iget-object v0, p1, Lmiuix/recyclerview/card/CardDefaultItemAnimator;->h:Ljava/util/ArrayList;
 
-    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+    invoke-virtual {v0, p0}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
-    throw p1
+    invoke-virtual {p1}, Lmiuix/recyclerview/card/CardDefaultItemAnimator;->dispatchFinishedWhenDone()V
+
+    return-void
 .end method
 
-.method public static varargs c(Ljava/lang/Object;Ljava/lang/reflect/Method;[Ljava/lang/Object;)Ljava/lang/Object;
+.method public final onAnimationStart(Landroid/animation/Animator;)V
     .locals 0
 
-    :try_start_0
-    invoke-virtual {p1, p0, p2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object p1, p0, LQi/b;->d:Lmiuix/recyclerview/card/CardDefaultItemAnimator;
 
-    move-result-object p0
-    :try_end_0
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
+    iget-object p0, p0, LQi/b;->a:Landroidx/recyclerview/widget/RecyclerView$ViewHolder;
 
-    return-object p0
+    invoke-virtual {p1, p0}, Landroidx/recyclerview/widget/SimpleItemAnimator;->dispatchAddStarting(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;)V
 
-    :catch_0
-    move-exception p0
-
-    new-instance p1, Ljava/lang/RuntimeException;
-
-    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
-
-    throw p1
-
-    :catch_1
-    move-exception p0
-
-    new-instance p1, Ljava/lang/RuntimeException;
-
-    invoke-direct {p1, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
-
-    throw p1
+    return-void
 .end method

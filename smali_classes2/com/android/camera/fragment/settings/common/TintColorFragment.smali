@@ -65,20 +65,20 @@
 
 
 # virtual methods
-.method public final Ug()V
+.method public final fh()V
     .locals 0
 
     return-void
 .end method
 
-.method public final Wc()V
+.method public final id()V
     .locals 9
 
     const-string v0, "category_tint_color_preview"
 
     const/4 v1, -0x1
 
-    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->jb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
+    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
 
     move-result-object v0
 
@@ -100,19 +100,19 @@
 
     const/16 v6, 0xe
 
-    invoke-direct {v2, v3, v5, v6}, Lcom/android/camera/preferences/tintcolor/TintColorPreviewPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    const/4 v7, 0x0
+
+    invoke-direct {v2, v3, v5, v6, v7}, Lcom/android/camera/preferences/tintcolor/TintColorPreviewPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     const-string v3, "pref_tint_color_preview"
 
     invoke-virtual {v2, v3}, Landroidx/preference/Preference;->setKey(Ljava/lang/String;)V
 
-    const/4 v3, 0x0
+    invoke-virtual {v2, v7}, Landroidx/preference/Preference;->setPersistent(Z)V
 
-    invoke-virtual {v2, v3}, Landroidx/preference/Preference;->setPersistent(Z)V
+    const v3, 0x7f1405a5
 
-    const v7, 0x7f14055c
-
-    invoke-virtual {p0, v7}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     move-result-object v8
 
@@ -122,7 +122,7 @@
 
     const-string v0, "category_tint_color_selector"
 
-    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->jb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
+    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
 
     move-result-object v0
 
@@ -138,15 +138,15 @@
 
     invoke-static {v8, v4}, Lkotlin/jvm/internal/l;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-direct {v2, v8, v5, v6}, Lcom/android/camera/preferences/tintcolor/TintColorSelectorPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    invoke-direct {v2, v8, v5, v6, v7}, Lcom/android/camera/preferences/tintcolor/TintColorSelectorPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     const-string v4, "pref_tint_color_selector"
 
     invoke-virtual {v2, v4}, Landroidx/preference/Preference;->setKey(Ljava/lang/String;)V
 
-    invoke-virtual {v2, v3}, Landroidx/preference/Preference;->setPersistent(Z)V
+    invoke-virtual {v2, v7}, Landroidx/preference/Preference;->setPersistent(Z)V
 
-    invoke-virtual {p0, v7}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+    invoke-virtual {p0, v3}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     move-result-object v3
 
@@ -158,13 +158,13 @@
 
     const-string v0, "category_tint_color_comment"
 
-    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->jb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
+    invoke-virtual {p0, v1, v0}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Nb(ILjava/lang/String;)Landroidx/preference/PreferenceCategory;
 
     move-result-object v0
 
     iget-object v1, p0, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->w:Landroidx/preference/PreferenceScreen;
 
-    const v2, 0x7f140f54
+    const v2, 0x7f1410c6
 
     invoke-virtual {p0, v2}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
@@ -172,7 +172,7 @@
 
     const-string v3, "pref_tint_color_comment"
 
-    invoke-virtual {p0, v0, v1, v3, v2}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Rc(Landroidx/preference/PreferenceCategory;Landroidx/preference/PreferenceScreen;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p0, v0, v1, v3, v2}, Lcom/android/camera/fragment/settings/BasePreferenceFragment;->Zc(Landroidx/preference/PreferenceCategory;Landroidx/preference/PreferenceScreen;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -238,15 +238,15 @@
     return p0
 .end method
 
-.method public final sf()I
+.method public final uf()I
     .locals 0
 
-    const p0, 0x7f140d42
+    const p0, 0x7f140e3f
 
     return p0
 .end method
 
-.method public final ui(ILjava/lang/String;)V
+.method public final vi(ILjava/lang/String;)V
     .locals 1
 
     const-string v0, "colorStr"
@@ -259,20 +259,20 @@
 
     iput p1, p0, Lcom/android/camera/preferences/tintcolor/TintColorPreviewPreference;->c:I
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/preferences/tintcolor/TintColorPreviewPreference;->h(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/preferences/tintcolor/TintColorPreviewPreference;->g(I)V
 
     :cond_0
-    invoke-static {}, LZ/a;->g()Le0/o;
+    invoke-static {}, Lb0/a;->f()Lg0/s;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lea/a;->f()Lea/a;
+    invoke-virtual {p0}, Lga/a;->f()Lga/a;
 
     const-string v0, "pref_tint_color"
 
-    invoke-virtual {p0, p1, v0}, Lea/a;->o(ILjava/lang/String;)Lea/a;
+    invoke-virtual {p0, p1, v0}, Lga/a;->o(ILjava/lang/String;)Lga/a;
 
-    invoke-virtual {p0}, Lea/a;->b()V
+    invoke-virtual {p0}, Lga/a;->b()V
 
     new-instance p0, Ljava/lang/StringBuilder;
 

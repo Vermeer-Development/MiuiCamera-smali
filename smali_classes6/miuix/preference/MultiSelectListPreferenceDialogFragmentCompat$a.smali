@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LJi/d;
+.implements LNi/d;
 
 
 # annotations
@@ -51,7 +51,7 @@
 
     iget-object p0, p0, Lmiuix/preference/MultiSelectListPreferenceDialogFragmentCompat$a;->a:Lmiuix/preference/MultiSelectListPreferenceDialogFragmentCompat;
 
-    invoke-virtual {p0, p1}, Lmiuix/preference/MultiSelectListPreferenceDialogFragmentCompat;->J9(Lmiuix/appcompat/app/AlertDialog$a;)V
+    invoke-virtual {p0, p1}, Lmiuix/preference/MultiSelectListPreferenceDialogFragmentCompat;->V9(Lmiuix/appcompat/app/AlertDialog$a;)V
 
     return-void
 .end method

@@ -83,7 +83,7 @@
 .end method
 
 .method public build()Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration;
-    .locals 7
+    .locals 6
 
     iget-object v3, p0, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration$Builder;->callback:Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;
 
@@ -116,7 +116,7 @@
 
     :cond_1
     :goto_0
-    new-instance v6, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration;
+    new-instance v0, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration;
 
     iget-object v1, p0, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration$Builder;->context:Landroid/content/Context;
 
@@ -126,11 +126,9 @@
 
     iget-boolean v5, p0, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration$Builder;->allowDataLossOnRecovery:Z
 
-    move-object v0, v6
-
     invoke-direct/range {v0 .. v5}, Landroidx/sqlite/db/SupportSQLiteOpenHelper$Configuration;-><init>(Landroid/content/Context;Ljava/lang/String;Landroidx/sqlite/db/SupportSQLiteOpenHelper$Callback;ZZ)V
 
-    return-object v6
+    return-object v0
 
     :cond_2
     new-instance p0, Ljava/lang/IllegalArgumentException;

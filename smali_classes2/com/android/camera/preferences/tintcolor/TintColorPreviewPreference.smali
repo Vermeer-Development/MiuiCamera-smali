@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements LJi/r;
+.implements LNi/r;
 
 
 # annotations
@@ -62,7 +62,7 @@
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 1
+    .locals 2
 
     .line 1
     const-string v0, "context"
@@ -71,13 +71,17 @@
 
     const/16 v0, 0xc
 
-    invoke-direct {p0, p1, p2, v0}, Lcom/android/camera/preferences/tintcolor/TintColorPreviewPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    const/4 v1, 0x0
+
+    invoke-direct {p0, p1, p2, v0, v1}, Lcom/android/camera/preferences/tintcolor/TintColorPreviewPreference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-    .locals 2
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    .locals 0
+
+    const/4 p4, 0x0
 
     and-int/lit8 p3, p3, 0x2
 
@@ -86,36 +90,29 @@
     const/4 p2, 0x0
 
     :cond_0
-    const p3, 0x7f04068e
-
-    const/4 v0, 0x0
+    const p3, 0x7f040690
 
     .line 2
-    const-string v1, "context"
-
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/l;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct {p0, p1, p2, p4, p3}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
 
     .line 3
-    invoke-direct {p0, p1, p2, v0, p3}, Landroidx/preference/Preference;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    sget-boolean p1, LI7/c;->i:Z
 
     .line 4
-    sget-boolean p1, LG7/b;->i:Z
+    sget-object p1, LI7/c$b;->a:LI7/c;
 
     .line 5
-    sget-object p1, LG7/b$b;->a:LG7/b;
-
-    .line 6
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 7
-    invoke-static {}, LG7/c;->d()Z
+    .line 6
+    invoke-static {}, LI7/d;->d()Z
 
     move-result p2
 
     if-eqz p2, :cond_1
 
-    .line 8
-    invoke-static {}, Ls0/e;->s()Z
+    .line 7
+    invoke-static {}, Lu0/d;->s()Z
 
     move-result p2
 
@@ -125,12 +122,12 @@
 
     goto :goto_0
 
-    .line 9
+    .line 8
     :cond_1
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 10
-    sget-boolean p1, LG7/c;->c:Z
+    .line 9
+    sget-boolean p1, LI7/d;->c:Z
 
     if-eqz p1, :cond_2
 
@@ -141,7 +138,7 @@
     :cond_2
     const p1, 0x7f0e01b1
 
-    .line 11
+    .line 10
     :goto_0
     invoke-virtual {p0, p1}, Landroidx/preference/Preference;->setLayoutResource(I)V
 
@@ -166,7 +163,7 @@
     return p0
 .end method
 
-.method public final h(I)V
+.method public final g(I)V
     .locals 5
 
     iget-object v0, p0, Lcom/android/camera/preferences/tintcolor/TintColorPreviewPreference;->a:Landroid/widget/ImageView;
@@ -177,52 +174,52 @@
 
     move-result-object v0
 
-    sget-boolean v1, LG7/b;->i:Z
+    sget-boolean v1, LI7/c;->i:Z
 
-    sget-object v1, LG7/b$b;->a:LG7/b;
+    sget-object v1, LI7/c$b;->a:LI7/c;
 
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {}, LG7/c;->d()Z
+    invoke-static {}, LI7/d;->d()Z
 
     move-result v2
 
     if-eqz v2, :cond_0
 
-    invoke-static {}, Ls0/e;->s()Z
+    invoke-static {}, Lu0/d;->s()Z
 
     move-result v2
 
     if-nez v2, :cond_0
 
-    const v2, 0x7f080d1b
+    const v2, 0x7f080d1f
 
     goto :goto_0
 
     :cond_0
     invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-boolean v2, LG7/c;->c:Z
+    sget-boolean v2, LI7/d;->c:Z
 
     if-eqz v2, :cond_1
 
-    const v2, 0x7f080d1d
+    const v2, 0x7f080d21
 
     goto :goto_0
 
     :cond_1
-    invoke-virtual {v1}, LG7/b;->s1()Z
+    invoke-virtual {v1}, LI7/c;->s1()Z
 
     move-result v2
 
     if-eqz v2, :cond_2
 
-    const v2, 0x7f080d1a
+    const v2, 0x7f080d1e
 
     goto :goto_0
 
     :cond_2
-    const v2, 0x7f080d1c
+    const v2, 0x7f080d20
 
     :goto_0
     invoke-static {v0, v2}, Landroidx/core/content/ContextCompat;->getDrawable(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
@@ -249,9 +246,9 @@
 
     if-eqz v3, :cond_3
 
-    iget-object v1, v1, LG7/b;->e:L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;
+    iget-object v1, v1, LI7/c;->e:LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;
 
-    invoke-virtual {v1}, L渭渡渣湠渣渧湠渪渫游渧渭渫湠渭渡渣渣渡渠湠渍渡渣渣渡渠;->m7()Z
+    invoke-virtual {v1}, LṣṯṭḮṭṩḮṤṥṶṩṣṥḮṣṯṭṭṯṮḮṃṯṭṭṯṮ;->o7()Z
 
     move-result v1
 
@@ -341,7 +338,7 @@
 
     iput-object v0, p0, Lcom/android/camera/preferences/tintcolor/TintColorPreviewPreference;->b:Lcom/android/camera/ui/StrokeAdaptiveTextView;
 
-    invoke-static {v0}, Lq6/a;->h(Landroid/widget/TextView;)V
+    invoke-static {v0}, Ls6/a;->h(Landroid/widget/TextView;)V
 
     const v0, 0x7f0b08ac
 
@@ -353,7 +350,7 @@
 
     check-cast v0, Lcom/android/camera/ui/StrokeAdaptiveTextView;
 
-    invoke-static {v0}, Lq6/a;->h(Landroid/widget/TextView;)V
+    invoke-static {v0}, Ls6/a;->h(Landroid/widget/TextView;)V
 
     const v0, 0x7f0b08aa
 
@@ -365,11 +362,11 @@
 
     check-cast p1, Lcom/android/camera/ui/StrokeAdaptiveTextView;
 
-    invoke-static {p1}, Lq6/a;->h(Landroid/widget/TextView;)V
+    invoke-static {p1}, Ls6/a;->h(Landroid/widget/TextView;)V
 
     iget p1, p0, Lcom/android/camera/preferences/tintcolor/TintColorPreviewPreference;->c:I
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/preferences/tintcolor/TintColorPreviewPreference;->h(I)V
+    invoke-virtual {p0, p1}, Lcom/android/camera/preferences/tintcolor/TintColorPreviewPreference;->g(I)V
 
     return-void
 .end method

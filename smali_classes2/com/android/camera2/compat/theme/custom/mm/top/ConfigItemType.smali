@@ -36,7 +36,7 @@
 
 
 # static fields
-.field private static final synthetic $ENTRIES:Lrf/a;
+.field private static final synthetic $ENTRIES:Luf/a;
 
 .field private static final synthetic $VALUES:[Lcom/android/camera2/compat/theme/custom/mm/top/ConfigItemType;
 
@@ -89,11 +89,11 @@
 
     sput-object v0, Lcom/android/camera2/compat/theme/custom/mm/top/ConfigItemType;->$VALUES:[Lcom/android/camera2/compat/theme/custom/mm/top/ConfigItemType;
 
-    invoke-static {v0}, Ljc/c;->s([Ljava/lang/Enum;)Lrf/b;
+    invoke-static {v0}, LLg/n;->f([Ljava/lang/Enum;)Luf/b;
 
     move-result-object v0
 
-    sput-object v0, Lcom/android/camera2/compat/theme/custom/mm/top/ConfigItemType;->$ENTRIES:Lrf/a;
+    sput-object v0, Lcom/android/camera2/compat/theme/custom/mm/top/ConfigItemType;->$ENTRIES:Luf/a;
 
     return-void
 .end method
@@ -111,18 +111,18 @@
     return-void
 .end method
 
-.method public static getEntries()Lrf/a;
+.method public static getEntries()Luf/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lrf/a<",
+            "Luf/a<",
             "Lcom/android/camera2/compat/theme/custom/mm/top/ConfigItemType;",
             ">;"
         }
     .end annotation
 
-    sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/top/ConfigItemType;->$ENTRIES:Lrf/a;
+    sget-object v0, Lcom/android/camera2/compat/theme/custom/mm/top/ConfigItemType;->$ENTRIES:Luf/a;
 
     return-object v0
 .end method

@@ -19,43 +19,47 @@
 .end method
 
 .method private static isFixedOrientation(Landroid/app/Activity;)Z
-    .locals 4
+    .locals 5
     .annotation build Landroid/annotation/SuppressLint;
         value = {
             "SoonBlockedPrivateApi"
         }
     .end annotation
 
+    const/4 v0, 0x0
+
     :try_start_0
-    const-class v0, Landroid/app/Activity;
+    const-class v1, Landroid/app/Activity;
 
-    const-string v1, "mActivityInfo"
+    const-string v2, "mActivityInfo"
 
-    invoke-virtual {v0, v1}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
+    invoke-virtual {v1, v2}, Ljava/lang/Class;->getDeclaredField(Ljava/lang/String;)Ljava/lang/reflect/Field;
 
-    move-result-object v0
+    move-result-object v1
 
-    const/4 v1, 0x1
+    const/4 v2, 0x1
 
-    invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    invoke-virtual {v1, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
-    invoke-virtual {v0, p0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, p0}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
-    const-class v0, Landroid/content/pm/ActivityInfo;
+    const-class v1, Landroid/content/pm/ActivityInfo;
 
-    const-string v2, "isFixedOrientation"
+    const-string v3, "isFixedOrientation"
 
-    const/4 v3, 0x0
+    new-array v4, v0, [Ljava/lang/Class;
 
-    invoke-virtual {v0, v2, v3}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    invoke-virtual {v1, v3, v4}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    move-result-object v0
+    move-result-object v1
 
-    invoke-virtual {v0, v1}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    invoke-virtual {v1, v2}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
-    invoke-virtual {v0, p0, v3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    new-array v2, v0, [Ljava/lang/Object;
+
+    invoke-virtual {v1, p0, v2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -70,13 +74,10 @@
     .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return p0
 
     :catch_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
+    return v0
 .end method
 
 .method private static isTranslucentOrFloating(Landroid/app/Activity;)Z
@@ -214,17 +215,22 @@
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/NoSuchFieldException; {:try_start_0 .. :try_end_0} :catch_0
 
-    if-nez p0, :cond_1
+    if-nez p0, :cond_2
 
-    if-nez v6, :cond_1
+    if-nez v6, :cond_2
 
-    if-eqz v2, :cond_2
+    if-eqz v2, :cond_1
+
+    goto :goto_1
 
     :cond_1
-    move v0, v3
+    return v0
+
+    :cond_2
+    :goto_1
+    return v3
 
     :catch_0
-    :cond_2
     return v0
 .end method
 

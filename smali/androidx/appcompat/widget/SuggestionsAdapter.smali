@@ -158,7 +158,7 @@
 .end method
 
 .method private formatUrl(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
-    .locals 8
+    .locals 7
 
     iget-object v0, p0, Landroidx/appcompat/widget/SuggestionsAdapter;->mUrlColor:Landroid/content/res/ColorStateList;
 
@@ -199,7 +199,7 @@
 
     invoke-direct {v0, p1}, Landroid/text/SpannableString;-><init>(Ljava/lang/CharSequence;)V
 
-    new-instance v7, Landroid/text/style/TextAppearanceSpan;
+    new-instance v1, Landroid/text/style/TextAppearanceSpan;
 
     iget-object v5, p0, Landroidx/appcompat/widget/SuggestionsAdapter;->mUrlColor:Landroid/content/res/ColorStateList;
 
@@ -211,8 +211,6 @@
 
     const/4 v4, 0x0
 
-    move-object v1, v7
-
     invoke-direct/range {v1 .. v6}, Landroid/text/style/TextAppearanceSpan;-><init>(Ljava/lang/String;IILandroid/content/res/ColorStateList;Landroid/content/res/ColorStateList;)V
 
     invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
@@ -221,9 +219,9 @@
 
     const/16 p1, 0x21
 
-    const/4 v1, 0x0
+    const/4 v2, 0x0
 
-    invoke-virtual {v0, v7, v1, p0, p1}, Landroid/text/SpannableString;->setSpan(Ljava/lang/Object;III)V
+    invoke-virtual {v0, v1, v2, p0, p1}, Landroid/text/SpannableString;->setSpan(Ljava/lang/Object;III)V
 
     return-object v0
 .end method
@@ -275,7 +273,7 @@
 
     const-string v1, " for "
 
-    invoke-static {v3, p0, v1}, LA3/h2;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, p0, v1}, LAc/N;->h(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -335,7 +333,7 @@
 
     if-nez p1, :cond_0
 
-    goto :goto_0
+    return-object v2
 
     :cond_0
     iget-object p0, p0, Landroidx/appcompat/widget/SuggestionsAdapter;->mProviderContext:Landroid/content/Context;
@@ -346,10 +344,9 @@
 
     invoke-virtual {p1, p0}, Landroid/graphics/drawable/Drawable$ConstantState;->newDrawable(Landroid/content/res/Resources;)Landroid/graphics/drawable/Drawable;
 
-    move-result-object v2
+    move-result-object p0
 
-    :goto_0
-    return-object v2
+    return-object p0
 
     :cond_1
     invoke-direct {p0, p1}, Landroidx/appcompat/widget/SuggestionsAdapter;->getActivityIcon(Landroid/content/ComponentName;)Landroid/graphics/drawable/Drawable;
@@ -358,14 +355,14 @@
 
     if-nez p1, :cond_2
 
-    goto :goto_1
+    goto :goto_0
 
     :cond_2
     invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getConstantState()Landroid/graphics/drawable/Drawable$ConstantState;
 
     move-result-object v2
 
-    :goto_1
+    :goto_0
     iget-object p0, p0, Landroidx/appcompat/widget/SuggestionsAdapter;->mOutsideDrawablesCache:Ljava/util/WeakHashMap;
 
     invoke-virtual {p0, v0, v2}, Ljava/util/WeakHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
@@ -459,7 +456,7 @@
     :catch_0
     move-exception p0
 
-    goto :goto_2
+    goto :goto_1
 
     :catch_1
     :try_start_2
@@ -506,7 +503,7 @@
     :try_end_4
     .catch Ljava/io/IOException; {:try_start_4 .. :try_end_4} :catch_2
 
-    goto :goto_0
+    return-object v2
 
     :catch_2
     move-exception p0
@@ -526,7 +523,6 @@
     :try_end_5
     .catch Ljava/io/FileNotFoundException; {:try_start_5 .. :try_end_5} :catch_0
 
-    :goto_0
     return-object v2
 
     :catchall_0
@@ -537,7 +533,7 @@
     :try_end_6
     .catch Ljava/io/IOException; {:try_start_6 .. :try_end_6} :catch_3
 
-    goto :goto_1
+    goto :goto_0
 
     :catch_3
     move-exception p0
@@ -555,7 +551,7 @@
 
     invoke-static {v0, v1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :goto_1
+    :goto_0
     throw v2
 
     :cond_1
@@ -577,7 +573,7 @@
     :try_end_7
     .catch Ljava/io/FileNotFoundException; {:try_start_7 .. :try_end_7} :catch_0
 
-    :goto_2
+    :goto_1
     new-instance v1, Ljava/lang/StringBuilder;
 
     const-string v2, "Icon not found: "
@@ -821,7 +817,7 @@
 
     invoke-virtual {p1, p3}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x0
@@ -834,7 +830,6 @@
 
     invoke-virtual {p2, p1, p0}, Landroid/graphics/drawable/Drawable;->setVisible(ZZ)Z
 
-    :goto_0
     return-void
 .end method
 
@@ -853,14 +848,13 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setVisibility(I)V
 
-    goto :goto_0
+    return-void
 
     :cond_0
     const/4 p0, 0x0
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setVisibility(I)V
 
-    :goto_0
     return-void
 .end method
 
@@ -1059,7 +1053,7 @@
 
     invoke-virtual {p0, v4}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    goto :goto_4
+    return-void
 
     :cond_9
     :goto_3
@@ -1081,7 +1075,6 @@
 
     invoke-virtual {p1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    :goto_4
     return-void
 .end method
 
@@ -1092,24 +1085,23 @@
 
     const-string v1, "SuggestionsAdapter"
 
-    if-eqz v0, :cond_1
+    if-eqz v0, :cond_0
 
     const-string p0, "Tried to change cursor after adapter was closed."
 
     invoke-static {v1, p0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    if-eqz p1, :cond_0
+    if-eqz p1, :cond_1
 
     invoke-interface {p1}, Landroid/database/Cursor;->close()V
 
-    :cond_0
     return-void
 
-    :cond_1
+    :cond_0
     :try_start_0
     invoke-super {p0, p1}, Landroidx/cursoradapter/widget/CursorAdapter;->changeCursor(Landroid/database/Cursor;)V
 
-    if-eqz p1, :cond_2
+    if-eqz p1, :cond_1
 
     const-string/jumbo v0, "suggest_text_1"
 
@@ -1161,7 +1153,7 @@
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto :goto_0
+    return-void
 
     :catch_0
     move-exception p0
@@ -1170,8 +1162,7 @@
 
     invoke-static {v1, p1, p0}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
 
-    :cond_2
-    :goto_0
+    :cond_1
     return-void
 .end method
 
@@ -1318,7 +1309,7 @@
 
     const-string v0, "Single path segment is not a resource ID: "
 
-    invoke-static {p1, v0}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1361,7 +1352,7 @@
 
     const-string v0, "No resource found for: "
 
-    invoke-static {p1, v0}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1374,7 +1365,7 @@
 
     const-string v0, "More than two path segments: "
 
-    invoke-static {p1, v0}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1387,7 +1378,7 @@
 
     const-string v0, "No path: "
 
-    invoke-static {p1, v0}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1400,7 +1391,7 @@
 
     const-string v0, "No package found for authority: "
 
-    invoke-static {p1, v0}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1413,7 +1404,7 @@
 
     const-string v0, "No authority: "
 
-    invoke-static {p1, v0}, LA/A2;->g(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, LC/G;->a(Landroid/net/Uri;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

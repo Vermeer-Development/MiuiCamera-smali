@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lzf/l;
+.implements LCf/l;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lokio/internal/ResourceFileSystem;->toJarRoot(Ljava/net/URL;)Lkf/j;
+    value = Lokio/internal/ResourceFileSystem;->toJarRoot(Ljava/net/URL;)Lnf/h;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lkotlin/jvm/internal/n;",
-        "Lzf/l<",
+        "LCf/l<",
         "Lokio/internal/ZipEntry;",
         "Ljava/lang/Boolean;",
         ">;"

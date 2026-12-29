@@ -57,8 +57,6 @@
         }
     .end annotation
 
-    move-object/from16 v15, p0
-
     move-object/from16 v0, p0
 
     move-object/from16 v1, p1
@@ -121,17 +119,15 @@
 
     move-result-object v8
 
-    new-instance p0, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
+    new-instance v7, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
 
     const-wide/16 v9, 0x0
 
     const-wide/16 v11, -0x1
 
-    move-object v7, p0
-
     invoke-direct/range {v7 .. v12}, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;-><init>(Ljava/lang/String;JJ)V
 
-    return-object p0
+    return-object v7
 
     :cond_0
     invoke-super {p0, p1}, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase;->getInitialization(Lcom/google/android/exoplayer2/source/dash/manifest/Representation;)Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
@@ -229,9 +225,9 @@
 .end method
 
 .method public getSegmentUrl(Lcom/google/android/exoplayer2/source/dash/manifest/Representation;J)Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
-    .locals 13
+    .locals 16
 
-    move-object v0, p0
+    move-object/from16 v0, p0
 
     iget-object v1, v0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$MultiSegmentBase;->segmentTimeline:Ljava/util/List;
 
@@ -252,7 +248,7 @@
     iget-wide v1, v1, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$SegmentTimelineElement;->startTime:J
 
     :goto_0
-    move-wide v5, v1
+    move-wide v8, v1
 
     goto :goto_1
 
@@ -268,33 +264,29 @@
     goto :goto_0
 
     :goto_1
-    iget-object v0, v0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$SegmentTemplate;->mediaTemplate:Lcom/google/android/exoplayer2/source/dash/manifest/UrlTemplate;
+    iget-object v3, v0, Lcom/google/android/exoplayer2/source/dash/manifest/SegmentBase$SegmentTemplate;->mediaTemplate:Lcom/google/android/exoplayer2/source/dash/manifest/UrlTemplate;
 
-    move-object v1, p1
+    move-object/from16 v0, p1
 
-    iget-object v1, v1, Lcom/google/android/exoplayer2/source/dash/manifest/Representation;->format:Lcom/google/android/exoplayer2/Format;
+    iget-object v0, v0, Lcom/google/android/exoplayer2/source/dash/manifest/Representation;->format:Lcom/google/android/exoplayer2/Format;
 
-    iget-object v2, v1, Lcom/google/android/exoplayer2/Format;->id:Ljava/lang/String;
+    iget-object v4, v0, Lcom/google/android/exoplayer2/Format;->id:Ljava/lang/String;
 
-    iget v4, v1, Lcom/google/android/exoplayer2/Format;->bitrate:I
+    iget v7, v0, Lcom/google/android/exoplayer2/Format;->bitrate:I
 
-    move-object v1, v2
+    move-wide/from16 v5, p2
 
-    move-wide v2, p2
+    invoke-virtual/range {v3 .. v9}, Lcom/google/android/exoplayer2/source/dash/manifest/UrlTemplate;->buildUri(Ljava/lang/String;JIJ)Ljava/lang/String;
 
-    invoke-virtual/range {v0 .. v6}, Lcom/google/android/exoplayer2/source/dash/manifest/UrlTemplate;->buildUri(Ljava/lang/String;JIJ)Ljava/lang/String;
+    move-result-object v11
 
-    move-result-object v8
+    new-instance v10, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
 
-    new-instance v0, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;
+    const-wide/16 v12, 0x0
 
-    const-wide/16 v9, 0x0
+    const-wide/16 v14, -0x1
 
-    const-wide/16 v11, -0x1
+    invoke-direct/range {v10 .. v15}, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;-><init>(Ljava/lang/String;JJ)V
 
-    move-object v7, v0
-
-    invoke-direct/range {v7 .. v12}, Lcom/google/android/exoplayer2/source/dash/manifest/RangedUri;-><init>(Ljava/lang/String;JJ)V
-
-    return-object v0
+    return-object v10
 .end method

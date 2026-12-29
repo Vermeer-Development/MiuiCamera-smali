@@ -27,11 +27,9 @@
 .end method
 
 .method public static create(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILcom/google/firebase/crashlytics/internal/DevelopmentPlatformProvider;)Lcom/google/firebase/crashlytics/internal/model/StaticSessionData$AppData;
-    .locals 8
+    .locals 7
 
-    new-instance v7, Lcom/google/firebase/crashlytics/internal/model/AutoValue_StaticSessionData_AppData;
-
-    move-object v0, v7
+    new-instance v0, Lcom/google/firebase/crashlytics/internal/model/AutoValue_StaticSessionData_AppData;
 
     move-object v1, p0
 
@@ -47,7 +45,7 @@
 
     invoke-direct/range {v0 .. v6}, Lcom/google/firebase/crashlytics/internal/model/AutoValue_StaticSessionData_AppData;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILcom/google/firebase/crashlytics/internal/DevelopmentPlatformProvider;)V
 
-    return-object v7
+    return-object v0
 .end method
 
 

@@ -198,7 +198,7 @@
 
     const-string v0, " ["
 
-    invoke-static {p2, v0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, v0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p2
 
@@ -218,7 +218,7 @@
 
     const-string p1, ", errorCode="
 
-    invoke-static {p0, p1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, p1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -241,7 +241,7 @@
 
     const-string p1, ", "
 
-    invoke-static {p0, p1, p3}, LB3/d;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, p3}, LA2/l;->l(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -258,7 +258,7 @@
 
     const-string p2, "\n  "
 
-    invoke-static {p0, p2}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p0, p2}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -281,7 +281,7 @@
     :cond_2
     const-string p1, "]"
 
-    invoke-static {p0, p1}, LA/H2;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LC/G;->b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -311,7 +311,7 @@
 
     const-string v1, ", period="
 
-    invoke-static {v0, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -341,7 +341,7 @@
 
     const-string v1, ", adGroup="
 
-    invoke-static {v0, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -357,7 +357,7 @@
 
     const-string v1, ", ad="
 
-    invoke-static {v0, v1}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v0
 
@@ -402,7 +402,7 @@
 
     const-string p1, ", "
 
-    invoke-static {v1, p0, p1, v0}, Landroidx/appcompat/app/h;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p0, p1, v0}, LIg/v0;->m(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -616,7 +616,7 @@
 
     const-string p0, "?"
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     sget-object v0, Lcom/google/android/exoplayer2/util/EventLogger;->TIME_FORMAT:Ljava/text/NumberFormat;
@@ -633,7 +633,6 @@
 
     move-result-object p0
 
-    :goto_0
     return-object p0
 .end method
 
@@ -668,12 +667,11 @@
 
     const-string p0, "[X]"
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     const-string p0, "[ ]"
 
-    :goto_0
     return-object p0
 .end method
 
@@ -765,7 +763,7 @@
 
     if-ge v0, v1, :cond_0
 
-    invoke-static {p2}, LA/c0;->e(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2}, LC/H;->k(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v1
 
@@ -1016,7 +1014,7 @@
 
     const-string/jumbo v0, "state="
 
-    invoke-static {p2, v0}, LA/P;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p2}, LC/S1;->e(Ljava/lang/String;I)Ljava/lang/String;
 
     move-result-object p2
 
@@ -1408,7 +1406,7 @@
 
     move-result-object p2
 
-    const-string/jumbo p3, "renderedFirstFrame"
+    const-string p3, "renderedFirstFrame"
 
     invoke-direct {p0, p1, p3, p2}, Lcom/google/android/exoplayer2/util/EventLogger;->logd(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;Ljava/lang/String;Ljava/lang/String;)V
 
@@ -1418,7 +1416,7 @@
 .method public onRepeatModeChanged(Lcom/google/android/exoplayer2/analytics/AnalyticsListener$EventTime;I)V
     .locals 1
 
-    const-string/jumbo v0, "repeatMode"
+    const-string v0, "repeatMode"
 
     invoke-static {p2}, Lcom/google/android/exoplayer2/util/EventLogger;->getRepeatModeString(I)Ljava/lang/String;
 
@@ -1462,7 +1460,7 @@
 
     const-string v0, ", "
 
-    invoke-static {p2, p3, v0}, LA/y3;->c(IILjava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p3, v0}, LA2/l;->h(IILjava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -1738,7 +1736,7 @@
 
     const-string v8, ", "
 
-    invoke-static {v3, v5, v7, v4, v8}, LA/N;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, v5, v7, v4, v8}, LB2/m;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v5
 

@@ -290,7 +290,7 @@
 
     check-cast p0, Lcom/bumptech/glide/request/Request;
 
-    goto :goto_0
+    return-object p0
 
     :cond_0
     new-instance p0, Ljava/lang/IllegalArgumentException;
@@ -304,7 +304,6 @@
     :cond_1
     const/4 p0, 0x0
 
-    :goto_0
     return-object p0
 .end method
 

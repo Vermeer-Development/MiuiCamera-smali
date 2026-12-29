@@ -87,13 +87,13 @@
 .end method
 
 .method private static writeInBackground(Landroid/content/Context;)V
-    .locals 8
+    .locals 7
     .param p0    # Landroid/content/Context;
         .annotation build Landroidx/annotation/NonNull;
         .end annotation
     .end param
 
-    new-instance v7, Ljava/util/concurrent/ThreadPoolExecutor;
+    new-instance v0, Ljava/util/concurrent/ThreadPoolExecutor;
 
     sget-object v5, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
@@ -107,17 +107,13 @@
 
     const/4 v1, 0x0
 
-    move-object v0, v7
-
     invoke-direct/range {v0 .. v6}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;)V
 
-    new-instance v0, LA/o1;
+    new-instance v1, LL9/d;
 
-    const/16 v1, 0xc
+    invoke-direct {v1, p0, v2}, LL9/d;-><init>(Landroid/content/Context;I)V
 
-    invoke-direct {v0, p0, v1}, LA/o1;-><init>(Ljava/lang/Object;I)V
-
-    invoke-virtual {v7, v0}, Ljava/util/concurrent/ThreadPoolExecutor;->execute(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/ThreadPoolExecutor;->execute(Ljava/lang/Runnable;)V
 
     return-void
 .end method
@@ -175,11 +171,11 @@
         value = 0x10
     .end annotation
 
-    new-instance v0, LAb/z;
+    new-instance v0, LA2/h;
 
-    const/4 v1, 0x3
+    const/4 v1, 0x4
 
-    invoke-direct {v0, v1, p0, p1}, LAb/z;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p0, p1}, LA2/h;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-static {v0}, Landroidx/profileinstaller/ProfileInstallerInitializer$Choreographer16Impl;->postFrameCallback(Ljava/lang/Runnable;)V
 
@@ -202,9 +198,7 @@
         }
     .end annotation
 
-    invoke-static {}, Ljava/util/Collections;->emptyList()Ljava/util/List;
-
-    move-result-object p0
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
     return-object p0
 .end method
@@ -240,11 +234,11 @@
 
     move-result v0
 
-    new-instance v1, LA/a0;
+    new-instance v1, Landroidx/profileinstaller/c;
 
-    const/16 v2, 0xb
+    const/4 v2, 0x0
 
-    invoke-direct {v1, p1, v2}, LA/a0;-><init>(Ljava/lang/Object;I)V
+    invoke-direct {v1, p1, v2}, Landroidx/profileinstaller/c;-><init>(Landroid/content/Context;I)V
 
     add-int/lit16 v0, v0, 0x1388
 

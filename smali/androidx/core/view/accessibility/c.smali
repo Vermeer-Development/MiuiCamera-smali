@@ -11,11 +11,3 @@
 
     return-object v0
 .end method
-
-.method public static bridge synthetic b(Landroid/media/Spatializer;Landroid/media/Spatializer$OnSpatializerStateChangedListener;)V
-    .locals 0
-
-    invoke-virtual {p0, p1}, Landroid/media/Spatializer;->removeOnSpatializerStateChangedListener(Landroid/media/Spatializer$OnSpatializerStateChangedListener;)V
-
-    return-void
-.end method

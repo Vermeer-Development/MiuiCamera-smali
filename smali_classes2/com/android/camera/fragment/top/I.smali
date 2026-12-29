@@ -1,39 +1,61 @@
 .class public final Lcom/android/camera/fragment/top/I;
-.super Ljava/lang/Object;
+.super Landroid/animation/AnimatorListenerAdapter;
 .source "SourceFile"
-
-# interfaces
-.implements Lf3/b$a;
 
 
 # instance fields
-.field public final synthetic a:Lcom/android/camera/fragment/top/FragmentTopMenu;
+.field public final synthetic a:Lcom/android/camera/fragment/top/J$b;
+
+.field public final synthetic b:Lcom/android/camera/fragment/top/J;
 
 
 # direct methods
-.method public constructor <init>(Lcom/android/camera/fragment/top/FragmentTopMenu;)V
+.method public constructor <init>(Lcom/android/camera/fragment/top/J;Lcom/android/camera/fragment/top/J$b;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lcom/android/camera/fragment/top/I;->b:Lcom/android/camera/fragment/top/J;
 
-    iput-object p1, p0, Lcom/android/camera/fragment/top/I;->a:Lcom/android/camera/fragment/top/FragmentTopMenu;
+    iput-object p2, p0, Lcom/android/camera/fragment/top/I;->a:Lcom/android/camera/fragment/top/J$b;
+
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/net/Uri;)V
+.method public final onAnimationCancel(Landroid/animation/Animator;)V
     .locals 0
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/I;->a:Lcom/android/camera/fragment/top/FragmentTopMenu;
+    iget-object p1, p0, Lcom/android/camera/fragment/top/I;->b:Lcom/android/camera/fragment/top/J;
 
-    iget-object p0, p0, Lcom/android/camera/fragment/top/FragmentTopMenu;->t0:Lcom/android/camera/shutterstyle/CustomShutterAdapter;
+    iget-object p1, p1, Lcom/android/camera/fragment/top/J;->c:Landroid/widget/TextView;
 
-    if-eqz p0, :cond_0
+    iget-object p0, p0, Lcom/android/camera/fragment/top/I;->a:Lcom/android/camera/fragment/top/J$b;
 
-    invoke-virtual {p0, p1}, Lcom/android/camera/shutterstyle/CustomShutterAdapter;->g(Landroid/net/Uri;)V
+    iget p0, p0, Lcom/android/camera/fragment/top/J$b;->a:I
 
-    :cond_0
+    int-to-float p0, p0
+
+    invoke-virtual {p1, p0}, Landroid/view/View;->setRotation(F)V
+
+    return-void
+.end method
+
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
+    .locals 0
+
+    iget-object p1, p0, Lcom/android/camera/fragment/top/I;->b:Lcom/android/camera/fragment/top/J;
+
+    iget-object p1, p1, Lcom/android/camera/fragment/top/J;->c:Landroid/widget/TextView;
+
+    iget-object p0, p0, Lcom/android/camera/fragment/top/I;->a:Lcom/android/camera/fragment/top/J$b;
+
+    iget p0, p0, Lcom/android/camera/fragment/top/J$b;->a:I
+
+    int-to-float p0, p0
+
+    invoke-virtual {p1, p0}, Landroid/view/View;->setRotation(F)V
+
     return-void
 .end method

@@ -10,9 +10,9 @@
 .method public final accept(Ljava/lang/Object;)V
     .locals 0
 
-    check-cast p1, LV3/s0;
+    check-cast p1, LX3/n;
 
-    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$OnItemTouchListener;->a(LV3/s0;)V
+    invoke-static {p1}, Lcom/android/camera2/compat/theme/custom/mm/manually/BaseWorkspaceFragment$11;->c(LX3/n;)V
 
     return-void
 .end method

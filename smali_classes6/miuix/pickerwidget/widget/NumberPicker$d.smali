@@ -42,7 +42,7 @@
 
     const-string v3, ""
 
-    if-nez v1, :cond_4
+    if-nez v1, :cond_3
 
     invoke-super/range {p0 .. p6}, Landroid/text/method/NumberKeyListener;->filter(Ljava/lang/CharSequence;IILandroid/text/Spanned;II)Ljava/lang/CharSequence;
 
@@ -94,13 +94,13 @@
     return-object p1
 
     :cond_1
-    invoke-virtual {v0, p1}, Lmiuix/pickerwidget/widget/NumberPicker;->f(Ljava/lang/String;)I
+    invoke-virtual {v0, p1}, Lmiuix/pickerwidget/widget/NumberPicker;->e(Ljava/lang/String;)I
 
     move-result p2
 
     iget p3, v0, Lmiuix/pickerwidget/widget/NumberPicker;->p:I
 
-    if-gt p2, p3, :cond_3
+    if-gt p2, p3, :cond_7
 
     invoke-virtual {p1}, Ljava/lang/String;->length()I
 
@@ -118,16 +118,12 @@
 
     if-le p1, p2, :cond_2
 
-    goto :goto_0
+    goto/16 :goto_2
 
     :cond_2
     return-object p0
 
     :cond_3
-    :goto_0
-    return-object v3
-
-    :cond_4
     invoke-interface {p1, p2, p3}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
 
     move-result-object p0
@@ -140,11 +136,11 @@
 
     move-result p1
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_4
 
-    return-object v3
+    goto :goto_2
 
-    :cond_5
+    :cond_4
     new-instance p1, Ljava/lang/StringBuilder;
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
@@ -187,8 +183,8 @@
 
     array-length p3, p2
 
-    :goto_1
-    if-ge v2, p3, :cond_8
+    :goto_0
+    if-ge v2, p3, :cond_7
 
     aget-object p4, p2, v2
 
@@ -200,7 +196,7 @@
 
     move-result p6
 
-    if-eqz p6, :cond_7
+    if-eqz p6, :cond_6
 
     invoke-virtual {p0}, Ljava/lang/String;->length()I
 
@@ -210,23 +206,23 @@
 
     move-result p1
 
-    iget-object p2, v0, Lmiuix/pickerwidget/widget/NumberPicker;->d0:Lmiuix/pickerwidget/widget/NumberPicker$i;
+    iget-object p2, v0, Lmiuix/pickerwidget/widget/NumberPicker;->c0:Lmiuix/pickerwidget/widget/NumberPicker$i;
 
-    if-nez p2, :cond_6
+    if-nez p2, :cond_5
 
     new-instance p2, Lmiuix/pickerwidget/widget/NumberPicker$i;
 
     invoke-direct {p2, v0}, Lmiuix/pickerwidget/widget/NumberPicker$i;-><init>(Lmiuix/pickerwidget/widget/NumberPicker;)V
 
-    iput-object p2, v0, Lmiuix/pickerwidget/widget/NumberPicker;->d0:Lmiuix/pickerwidget/widget/NumberPicker$i;
+    iput-object p2, v0, Lmiuix/pickerwidget/widget/NumberPicker;->c0:Lmiuix/pickerwidget/widget/NumberPicker$i;
 
-    goto :goto_2
+    goto :goto_1
 
-    :cond_6
+    :cond_5
     invoke-virtual {v0, p2}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
-    :goto_2
-    iget-object p2, v0, Lmiuix/pickerwidget/widget/NumberPicker;->d0:Lmiuix/pickerwidget/widget/NumberPicker$i;
+    :goto_1
+    iget-object p2, v0, Lmiuix/pickerwidget/widget/NumberPicker;->c0:Lmiuix/pickerwidget/widget/NumberPicker$i;
 
     iput p0, p2, Lmiuix/pickerwidget/widget/NumberPicker$i;->a:I
 
@@ -244,19 +240,20 @@
 
     return-object p0
 
-    :cond_7
+    :cond_6
     add-int/lit8 v2, v2, 0x1
 
-    goto :goto_1
+    goto :goto_0
 
-    :cond_8
+    :cond_7
+    :goto_2
     return-object v3
 .end method
 
 .method public final getAcceptedChars()[C
     .locals 0
 
-    sget-object p0, Lmiuix/pickerwidget/widget/NumberPicker;->W0:[C
+    sget-object p0, Lmiuix/pickerwidget/widget/NumberPicker;->V0:[C
 
     return-object p0
 .end method

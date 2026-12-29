@@ -81,17 +81,17 @@
 
     iput-object p2, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpandAdapterMM;->mExpandListener:Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpandAdapterMM$ExpandListener;
 
-    invoke-static {}, LZ/a;->i()Lha/a;
+    invoke-static {}, Lb0/a;->h()Lja/a;
 
     move-result-object p1
 
-    check-cast p1, Lj0/a$a;
+    check-cast p1, Ll0/a$a;
 
-    iget-object p1, p1, Lj0/a$a;->b:Le0/o;
+    iget-object p1, p1, Ll0/a$a;->b:Lg0/s;
 
-    iget p2, p1, Le0/o;->s:I
+    iget p2, p1, Lg0/s;->s:I
 
-    invoke-virtual {p1, p2}, Le0/o;->B(I)I
+    invoke-virtual {p1, p2}, Lg0/s;->B(I)I
 
     move-result p1
 
@@ -110,10 +110,10 @@
     return-void
 .end method
 
-.method public static synthetic f(Ljava/lang/String;LV3/f1;)V
+.method public static synthetic f(Ljava/lang/String;LX3/f1;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpandAdapterMM;->lambda$onClick$1(Ljava/lang/String;LV3/f1;)V
+    invoke-static {p0, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpandAdapterMM;->lambda$onClick$1(Ljava/lang/String;LX3/f1;)V
 
     return-void
 .end method
@@ -146,14 +146,14 @@
     return-void
 .end method
 
-.method private static synthetic lambda$onClick$1(Ljava/lang/String;LV3/f1;)V
+.method private static synthetic lambda$onClick$1(Ljava/lang/String;LX3/f1;)V
     .locals 3
 
     const/4 v0, 0x0
 
     const-wide/16 v1, 0xbb8
 
-    invoke-interface {p1, v0, p0, v1, v2}, LV3/f1;->alertRecommendTipHint(ILjava/lang/String;J)V
+    invoke-interface {p1, v0, p0, v1, v2}, LX3/f1;->alertRecommendTipHint(ILjava/lang/String;J)V
 
     return-void
 .end method
@@ -236,14 +236,13 @@
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
 
     :cond_0
     invoke-interface {p0}, Ljava/util/List;->size()I
 
     move-result p0
 
-    :goto_0
     return p0
 .end method
 
@@ -415,7 +414,7 @@
     invoke-virtual {v1, p0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     .line 12
-    invoke-static {v1}, LM/i;->n(Landroid/view/View;)V
+    invoke-static {v1}, LO/h;->n(Landroid/view/View;)V
 
     .line 13
     iget-object v3, p0, Lcom/android/camera2/compat/theme/custom/mm/top/MenuExpandAdapterMM;->mCurrentValue:Ljava/lang/String;
@@ -433,9 +432,9 @@
 
     .line 15
     :cond_2
-    sget-object p2, LA/t2;->f:LA/t2;
+    sget-object p2, LC/a2;->f:LC/a2;
 
-    iget-boolean p2, p2, LA/t2;->d:Z
+    iget-boolean p2, p2, LC/a2;->d:Z
 
     if-eqz p2, :cond_5
 
@@ -457,18 +456,18 @@
 
     move-result-object p1
 
-    const p2, 0x7f140102
+    const p2, 0x7f140105
 
     invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
 
     move-result-object p1
 
     .line 18
-    new-instance p2, Lcom/android/camera/fragment/top/P;
+    new-instance p2, Lcom/android/camera2/compat/theme/custom/mm/top/m;
 
-    const/4 v0, 0x1
+    const/4 v0, 0x0
 
-    invoke-direct {p2, v0, v1, v2, p1}, Lcom/android/camera/fragment/top/P;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p2, v0, v2, v1, p1}, Lcom/android/camera2/compat/theme/custom/mm/top/m;-><init>(ILjava/io/Serializable;Ljava/lang/Object;Ljava/lang/Object;)V
 
     const-wide/16 v2, 0x64
 
@@ -501,7 +500,7 @@
 
     invoke-virtual {v1, p1}, Landroid/view/View;->setAccessibilityDelegate(Landroid/view/View$AccessibilityDelegate;)V
 
-    goto :goto_2
+    return-void
 
     .line 23
     :cond_5
@@ -514,7 +513,6 @@
 
     invoke-virtual {v1, p0}, Landroid/view/View;->setEnabled(Z)V
 
-    :goto_2
     return-void
 .end method
 
@@ -570,15 +568,15 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, LV3/f1;->impl()Ljava/util/Optional;
+    invoke-static {}, LX3/f1;->impl()Ljava/util/Optional;
 
     move-result-object p1
 
-    new-instance v0, Lcom/android/camera/fragment/top/s;
+    new-instance v0, LC3/m1;
 
-    const/4 v1, 0x1
+    const/4 v1, 0x3
 
-    invoke-direct {v0, p0, v1}, Lcom/android/camera/fragment/top/s;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, p0, v1}, LC3/m1;-><init>(Ljava/lang/String;I)V
 
     invoke-virtual {p1, v0}, Ljava/util/Optional;->ifPresent(Ljava/util/function/Consumer;)V
 
@@ -633,7 +631,7 @@
     const/4 p2, 0x0
 
     .line 1
-    invoke-static {p1, p0, p1, p2}, Landroidx/appcompat/app/h;->g(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    invoke-static {p1, p0, p1, p2}, LC/H;->e(Landroid/view/ViewGroup;ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
     move-result-object p0
 

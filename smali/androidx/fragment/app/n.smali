@@ -28,9 +28,9 @@
 
     iget-object p0, p0, Landroidx/fragment/app/n;->a:Landroidx/fragment/app/FragmentManager;
 
-    check-cast p1, Ljava/lang/Integer;
+    check-cast p1, Landroidx/core/app/MultiWindowModeChangedInfo;
 
-    invoke-static {p0, p1}, Landroidx/fragment/app/FragmentManager;->a(Landroidx/fragment/app/FragmentManager;Ljava/lang/Integer;)V
+    invoke-static {p0, p1}, Landroidx/fragment/app/FragmentManager;->d(Landroidx/fragment/app/FragmentManager;Landroidx/core/app/MultiWindowModeChangedInfo;)V
 
     return-void
 .end method

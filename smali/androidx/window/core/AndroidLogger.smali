@@ -19,7 +19,7 @@
         "",
         "tag",
         "message",
-        "Lkf/A;",
+        "Lnf/x;",
         "debug",
         "(Ljava/lang/String;Ljava/lang/String;)V",
         "window_release"

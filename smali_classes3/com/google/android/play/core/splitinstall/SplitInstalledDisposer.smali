@@ -32,7 +32,7 @@
 
     invoke-direct {p0}, Landroid/os/Bundle;-><init>()V
 
-    const-string/jumbo v0, "session_id"
+    const-string v0, "session_id"
 
     const/4 v1, 0x0
 

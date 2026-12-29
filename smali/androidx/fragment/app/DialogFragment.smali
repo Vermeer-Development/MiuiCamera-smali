@@ -318,7 +318,7 @@
 
     iput p1, p0, Landroidx/fragment/app/DialogFragment;->mBackStackId:I
 
-    goto :goto_2
+    return-void
 
     :cond_4
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getParentFragmentManager()Landroidx/fragment/app/FragmentManager;
@@ -337,19 +337,18 @@
 
     invoke-virtual {p2}, Landroidx/fragment/app/FragmentTransaction;->commitNow()V
 
-    goto :goto_2
+    return-void
 
     :cond_5
     if-eqz p1, :cond_6
 
     invoke-virtual {p2}, Landroidx/fragment/app/FragmentTransaction;->commitAllowingStateLoss()I
 
-    goto :goto_2
+    return-void
 
     :cond_6
     invoke-virtual {p2}, Landroidx/fragment/app/FragmentTransaction;->commit()I
 
-    :goto_2
     return-void
 .end method
 
@@ -364,7 +363,7 @@
 
     if-nez v0, :cond_0
 
-    return-void
+    goto :goto_3
 
     :cond_0
     iget-boolean v0, p0, Landroidx/fragment/app/DialogFragment;->mDialogCreated:Z
@@ -447,7 +446,7 @@
     :goto_1
     iput-boolean v0, p0, Landroidx/fragment/app/DialogFragment;->mCreatingDialog:Z
 
-    goto :goto_3
+    return-void
 
     :goto_2
     iput-boolean v0, p0, Landroidx/fragment/app/DialogFragment;->mCreatingDialog:Z
@@ -714,7 +713,7 @@
 
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string v0, "onCreateDialog called for DialogFragment "
+    const-string/jumbo v0, "onCreateDialog called for DialogFragment "
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -840,7 +839,7 @@
 
     new-instance p1, Ljava/lang/StringBuilder;
 
-    const-string v0, "onDismiss called for DialogFragment "
+    const-string/jumbo v0, "onDismiss called for DialogFragment "
 
     invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
@@ -905,7 +904,7 @@
 
     const-string v3, "FragmentManager"
 
-    if-eqz v1, :cond_3
+    if-eqz v1, :cond_2
 
     iget-boolean v1, p0, Landroidx/fragment/app/DialogFragment;->mCreatingDialog:Z
 
@@ -943,7 +942,7 @@
     :cond_1
     iget-object p0, p0, Landroidx/fragment/app/DialogFragment;->mDialog:Landroid/app/Dialog;
 
-    if-eqz p0, :cond_2
+    if-eqz p0, :cond_4
 
     invoke-virtual {p0}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
 
@@ -951,18 +950,17 @@
 
     invoke-virtual {v0, p0}, Landroid/view/LayoutInflater;->cloneInContext(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
-    move-result-object v0
+    move-result-object p0
+
+    return-object p0
 
     :cond_2
-    return-object v0
-
-    :cond_3
     :goto_0
     invoke-static {v2}, Landroidx/fragment/app/FragmentManager;->isLoggingEnabled(I)Z
 
     move-result p1
 
-    if-eqz p1, :cond_5
+    if-eqz p1, :cond_4
 
     new-instance p1, Ljava/lang/StringBuilder;
 
@@ -978,7 +976,7 @@
 
     iget-boolean p0, p0, Landroidx/fragment/app/DialogFragment;->mShowsDialog:Z
 
-    if-nez p0, :cond_4
+    if-nez p0, :cond_3
 
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -994,9 +992,9 @@
 
     invoke-static {v3, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_1
+    return-object v0
 
-    :cond_4
+    :cond_3
     new-instance p0, Ljava/lang/StringBuilder;
 
     const-string v1, "mCreatingDialog = true: "
@@ -1011,8 +1009,7 @@
 
     invoke-static {v3, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    :cond_5
-    :goto_1
+    :cond_4
     return-object v0
 .end method
 
@@ -1372,7 +1369,7 @@
 
     const-string v2, "FragmentManager"
 
-    invoke-static {v1, v2, p2}, LA/N;->j(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
+    invoke-static {v1, v2, p2}, LC/T1;->l(Ljava/lang/StringBuilder;Ljava/lang/String;I)V
 
     :cond_0
     iput p1, p0, Landroidx/fragment/app/DialogFragment;->mStyle:I
@@ -1421,7 +1418,7 @@
 
     if-eq p2, v0, :cond_0
 
-    goto :goto_0
+    return-void
 
     :cond_0
     invoke-virtual {p1}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
@@ -1437,7 +1434,6 @@
     :cond_1
     invoke-virtual {p1, p0}, Landroid/app/Dialog;->requestWindowFeature(I)Z
 
-    :goto_0
     return-void
 .end method
 

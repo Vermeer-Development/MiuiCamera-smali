@@ -53,7 +53,7 @@
         "Landroid/app/Activity;",
         "activity",
         "requestCode",
-        "Lkf/A;",
+        "Lnf/x;",
         "pickImageFile",
         "(Landroid/app/Activity;I)V",
         "pickVideoFile",
@@ -161,7 +161,7 @@
 
     sget-object v3, Lcom/faceunity/toolbox/file/FUFileConstants;->DCIM_CUSTOM_DIR:Ljava/lang/String;
 
-    invoke-static {v2, v3, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -178,7 +178,7 @@
 
     sget-object v3, Lcom/faceunity/toolbox/file/FUFileConstants;->DCIM_PHOTO_DIR:Ljava/lang/String;
 
-    invoke-static {v2, v3, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -484,7 +484,7 @@
 
     sget-object v3, Lcom/faceunity/toolbox/file/FUFileConstants;->DCIM_CUSTOM_DIR:Ljava/lang/String;
 
-    invoke-static {v2, v3, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -501,7 +501,7 @@
 
     sget-object v3, Lcom/faceunity/toolbox/file/FUFileConstants;->DCIM_VIDEO_DIR:Ljava/lang/String;
 
-    invoke-static {v2, v3, v1}, LA/Y;->g(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, v1}, LC/s2;->f(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -743,13 +743,11 @@
 
     invoke-static {p0, v0}, Lkotlin/jvm/internal/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Landroid/graphics/YuvImage;
+    new-instance v1, Landroid/graphics/YuvImage;
 
     const/16 v3, 0x11
 
     const/4 v6, 0x0
-
-    move-object v1, v0
 
     move-object v2, p0
 
@@ -763,15 +761,15 @@
 
     invoke-direct {p0}, Ljava/io/ByteArrayOutputStream;-><init>()V
 
-    new-instance v1, Landroid/graphics/Rect;
+    new-instance p1, Landroid/graphics/Rect;
 
-    const/4 v2, 0x0
+    const/4 p2, 0x0
 
-    invoke-direct {v1, v2, v2, p1, p2}, Landroid/graphics/Rect;-><init>(IIII)V
+    invoke-direct {p1, p2, p2, v4, v5}, Landroid/graphics/Rect;-><init>(IIII)V
 
-    const/16 p1, 0x50
+    const/16 v0, 0x50
 
-    invoke-virtual {v0, v1, p1, p0}, Landroid/graphics/YuvImage;->compressToJpeg(Landroid/graphics/Rect;ILjava/io/OutputStream;)Z
+    invoke-virtual {v1, p1, v0, p0}, Landroid/graphics/YuvImage;->compressToJpeg(Landroid/graphics/Rect;ILjava/io/OutputStream;)Z
 
     invoke-virtual {p0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
 
@@ -783,7 +781,7 @@
 
     array-length p1, p1
 
-    invoke-static {p0, v2, p1}, Landroid/graphics/BitmapFactory;->decodeByteArray([BII)Landroid/graphics/Bitmap;
+    invoke-static {p0, p2, p1}, Landroid/graphics/BitmapFactory;->decodeByteArray([BII)Landroid/graphics/Bitmap;
 
     move-result-object p0
 
@@ -857,7 +855,7 @@
 
     const/16 v5, 0x80
 
-    invoke-static {v10, v14, v15, v5}, LA/y3;->b(IIII)I
+    invoke-static {v10, v14, v15, v5}, LC/s2;->c(IIII)I
 
     move-result v14
 
@@ -873,7 +871,7 @@
 
     const/16 v13, 0x70
 
-    invoke-static {v10, v13, v15, v5}, LA/y3;->b(IIII)I
+    invoke-static {v10, v13, v15, v5}, LC/s2;->c(IIII)I
 
     move-result v13
 
@@ -998,7 +996,7 @@
 
     invoke-static {v1, v0}, Lkotlin/jvm/internal/l;->g(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual/range {p0 .. p0}, Landroid/media/Image;->getCropRect()Landroid/graphics/Rect;
+    invoke-virtual {v1}, Landroid/media/Image;->getCropRect()Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -1010,7 +1008,7 @@
 
     move-result v3
 
-    invoke-virtual/range {p0 .. p0}, Landroid/media/Image;->getPlanes()[Landroid/media/Image$Plane;
+    invoke-virtual {v1}, Landroid/media/Image;->getPlanes()[Landroid/media/Image$Plane;
 
     move-result-object v1
 
@@ -1164,7 +1162,7 @@
     :cond_5
     const/4 v14, 0x1
 
-    invoke-static {v15, v14, v12, v7}, LA/c0;->a(IIII)I
+    invoke-static {v15, v14, v12, v7}, LA2/l;->f(IIII)I
 
     move-result v14
 
@@ -1325,7 +1323,7 @@
 
     invoke-static {p1}, Lcom/faceunity/toolbox/file/FUFileUtils;->createFileDir(Ljava/lang/String;)Z
 
-    invoke-static {p1, p0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -1387,7 +1385,7 @@
 
     invoke-static {p1}, Lcom/faceunity/toolbox/file/FUFileUtils;->createFileDir(Ljava/lang/String;)Z
 
-    invoke-static {p1, p0}, LA/y3;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p1, p0}, LC/g2;->i(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object p0
 
@@ -1528,11 +1526,12 @@
     .line 5
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    goto :goto_0
+    :goto_0
+    return-object p1
 
     .line 6
     :cond_0
-    new-instance p0, Lkf/p;
+    new-instance p0, Lnf/n;
 
     .line 7
     const-string p1, "null cannot be cast to non-null type android.graphics.drawable.BitmapDrawable"
@@ -1543,7 +1542,6 @@
     throw p0
 
     :cond_1
-    :goto_0
     return-object p1
 .end method
 
@@ -1819,17 +1817,23 @@
 
     const/16 v0, 0x5a
 
-    if-eq p1, v0, :cond_0
+    if-eq p1, v0, :cond_1
 
     const/16 v0, 0xb4
 
-    if-eq p1, v0, :cond_0
+    if-eq p1, v0, :cond_1
 
     const/16 v0, 0x10e
 
-    if-ne p1, v0, :cond_1
+    if-ne p1, v0, :cond_0
+
+    goto :goto_0
 
     :cond_0
+    return-object p0
+
+    :cond_1
+    :goto_0
     new-instance v6, Landroid/graphics/Matrix;
 
     invoke-direct {v6}, Landroid/graphics/Matrix;-><init>()V
@@ -1862,7 +1866,6 @@
 
     invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->b(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :cond_1
     return-object p0
 .end method
 
@@ -1970,7 +1973,7 @@
 .end method
 
 .method public final readNV21FromBitmap(Landroid/graphics/Bitmap;IIZ)[B
-    .locals 9
+    .locals 8
 
     const-string p0, "bitmap"
 
@@ -1979,7 +1982,7 @@
     mul-int p0, p2, p3
 
     .line 2
-    new-array v8, p0, [I
+    new-array v1, p0, [I
 
     const/4 v4, 0x0
 
@@ -1987,63 +1990,61 @@
 
     const/4 v2, 0x0
 
+    move v6, p2
+
     move-object v0, p1
 
-    move-object v1, v8
-
     move v3, p2
-
-    move v6, p2
 
     move v7, p3
 
     .line 3
     invoke-virtual/range {v0 .. v7}, Landroid/graphics/Bitmap;->getPixels([IIIIIII)V
 
-    int-to-float v0, p3
+    int-to-float p1, v7
 
-    const/4 v1, 0x2
+    const/4 p2, 0x2
 
-    int-to-float v2, v1
+    int-to-float p3, p2
 
-    div-float/2addr v0, v2
+    div-float/2addr p1, p3
 
-    float-to-double v3, v0
+    float-to-double v4, p1
 
     .line 4
-    invoke-static {v3, v4}, Ljava/lang/Math;->ceil(D)D
+    invoke-static {v4, v5}, Ljava/lang/Math;->ceil(D)D
 
-    move-result-wide v3
+    move-result-wide v4
 
-    double-to-int v0, v3
+    double-to-int p1, v4
 
-    mul-int/2addr v0, v1
+    mul-int/2addr p1, p2
 
-    int-to-float v1, p2
+    int-to-float p2, v3
 
-    div-float/2addr v1, v2
+    div-float/2addr p2, p3
 
-    float-to-double v1, v1
+    float-to-double p2, p2
 
-    invoke-static {v1, v2}, Ljava/lang/Math;->ceil(D)D
+    invoke-static {p2, p3}, Ljava/lang/Math;->ceil(D)D
 
-    move-result-wide v1
+    move-result-wide p2
 
-    double-to-int v1, v1
+    double-to-int p2, p2
 
-    mul-int/2addr v0, v1
+    mul-int/2addr p1, p2
 
-    add-int/2addr v0, p0
+    add-int/2addr p1, p0
 
-    new-array p0, v0, [B
+    new-array p0, p1, [B
 
     .line 5
-    invoke-static {p0, v8, p2, p3}, Lcom/faceunity/toolbox/media/FUMediaUtils;->changeYUV420SPToNV21([B[III)V
+    invoke-static {p0, v1, v3, v7}, Lcom/faceunity/toolbox/media/FUMediaUtils;->changeYUV420SPToNV21([B[III)V
 
     if-eqz p4, :cond_0
 
     .line 6
-    invoke-virtual {p1}, Landroid/graphics/Bitmap;->recycle()V
+    invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
 
     :cond_0
     return-object p0
